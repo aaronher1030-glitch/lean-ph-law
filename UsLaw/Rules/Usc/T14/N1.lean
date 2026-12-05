@@ -1,19 +1,18 @@
 import UsLaw.Kernel.Norm
+import UsLaw.Usc.T10.S0
 import UsLaw.Usc.T10.S1
-import UsLaw.Usc.T10.S2
+import UsLaw.Usc.T10.S10
+import UsLaw.Usc.T10.S11
+import UsLaw.Usc.T10.S12
 import UsLaw.Usc.T10.S3
+import UsLaw.Usc.T10.S6
+import UsLaw.Usc.T10.S8
+import UsLaw.Usc.T10.S9
 import UsLaw.Usc.T14.S0
 import UsLaw.Usc.T14.S1
-import UsLaw.Usc.T20.S5
-import UsLaw.Usc.T25.S7
-import UsLaw.Usc.T31.S0
-import UsLaw.Usc.T33.S3
-import UsLaw.Usc.T40.S0
-import UsLaw.Usc.T41.S0
-import UsLaw.Usc.T42.S19
-import UsLaw.Usc.T42.S20
-import UsLaw.Usc.T46.S0
-import UsLaw.Usc.T49.S3
+import UsLaw.Usc.T37.S0
+import UsLaw.Usc.T42.S25
+import UsLaw.Usc.T42.S28
 import UsLaw.Usc.T5.S0
 import UsLaw.Usc.T5.S1
 
@@ -278,7 +277,7 @@ noncomputable def c_s2504 : Coverage :=
       { loc := ⟨UsLaw.Usc.T14.«s2504», "b/1", some 10⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T14.«s2504», "b/2", some 11⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T14.«s2504», "c/1", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s2504», "c/1/A", some 14⟩, rules := [{ kind := .effect, who := "full month of service", what := "counted as one-twelfth of a year", refs := [⟨UsLaw.Usc.T14.«s2504», "a", some 0⟩, ⟨UsLaw.Usc.T14.«s2504», "b", some 9⟩], quote := "counted as ⁄12 of a year" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2504», "c/1/A", some 14⟩, rules := [{ kind := .effect, who := "full month of service", what := "counted as one-twelfth of a year", refs := [⟨UsLaw.Usc.T14.«s2504», "a", some 0⟩, ⟨UsLaw.Usc.T14.«s2504», "b", some 9⟩], quote := "⁄12 of a year" }] },
       { loc := ⟨UsLaw.Usc.T14.«s2504», "c/1/B", some 15⟩, rules := [{ kind := .effect, who := "fractional part of month", what := "disregarded in computing credited service years", refs := [⟨UsLaw.Usc.T14.«s2504», "a", some 0⟩, ⟨UsLaw.Usc.T14.«s2504», "b", some 9⟩], quote := "fractional part of a month shall" }] },
       { loc := ⟨UsLaw.Usc.T14.«s2504», "c/2", some 16⟩, rules := [{ kind := .effect, who := "retired pay", what := "rounded to next lower multiple of $1", exc := ["multiple of $1"], quote := "rounded to the next lower multiple" }] },
       { loc := ⟨UsLaw.Usc.T14.«s2504», "d", some 17⟩, rules := [{ kind := .right, who := "full TSP member", what := "continuation pay pursuant to law", refs := [⟨UsLaw.Usc.T14.«s2504», "a", some 0⟩, ⟨UsLaw.Usc.T14.«s2504», "b", some 9⟩, ⟨UsLaw.Usc.T14.«s2504», "c", some 12⟩], quote := "is entitled to continuation pay pursuant" }] }],
@@ -749,7 +748,7 @@ noncomputable def c_s2534 : Coverage :=
       { loc := ⟨UsLaw.Usc.T14.«s2534», "a/3", some 3⟩, rules := [{ kind := .effect, who := "any downgrade under paragraph (2)", what := "must be supported by clear and convincing evidence", refs := [⟨UsLaw.Usc.T14.«s2534», "a/2", some 2⟩], quote := "Any downgrade under paragraph (2) shall be" }] },
       { loc := ⟨UsLaw.Usc.T14.«s2534», "a/4", some 4⟩, rules := [{ kind := .prohibition, who := "board of review", what := "downgrade discharge if same action was considered prior to separation", refs := [⟨UsLaw.Usc.T14.«s2534», "a/2", some 2⟩], quote := "review board under paragraph (2) may not" }] },
       { loc := ⟨UsLaw.Usc.T14.«s2534», "b", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s2534», "b/1", some 6⟩, rules := [{ kind := .procedure, who := "board of review", what := "base review on Coast Guard, armed forces records and presented evidence", quote := "review by a board established under [ref]" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2534», "b/1", some 6⟩, rules := [{ kind := .procedure, who := "board of review", what := "base review on Coast Guard, armed forces records and presented evidence", quote := "review by a board established under section 1553 of title 10" }] },
       { loc := ⟨UsLaw.Usc.T14.«s2534», "b/2", some 7⟩, rules := [{ kind := .permission, who := "witness", what := "present evidence to the board in person or by affidavit", quote := "A witness may present evidence to the" }] },
       { loc := ⟨UsLaw.Usc.T14.«s2534», "b/3", some 8⟩, rules := [{ kind := .right, who := "person requesting review", what := "appear before board in person, by counsel, or accredited representative", quote := "person who requests a review under this section" }] },
       { loc := ⟨UsLaw.Usc.T14.«s2534», "b/4", some 9⟩, rules := [{ kind := .right, who := "former member of the Coast Guard", what := "receive written notice, copy records, and appear before board", cond := ["subject to downgrade review under subsection (a)"], refs := [⟨UsLaw.Usc.T14.«s2534», "a", some 0⟩], quote := "shall be notified in writing of such" }] }],
@@ -810,1053 +809,642 @@ noncomputable def c_s2537 : Coverage :=
       { loc := ⟨UsLaw.Usc.T14.«s2537», "e/2/D", some 20⟩, rules := [{ kind := .definition, who := "senior leader of the Coast Guard", what := "civilian member deemed equivalent to Senior Executive Service", quote := "any civilian member of the Coast Guard" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
 
-noncomputable def c_s301 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s301»,
+noncomputable def c_s2538 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2538»,
     items := [
-      { loc := ⟨UsLaw.Usc.T14.«s301», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s301», "a/1", some 1⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "two admirals", quote := "admirals (two);" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s301», "a/2", some 2⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "vice admirals", quote := "vice admirals;" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s301», "a/3", some 3⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "rear admirals", quote := "rear admirals;" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s301», "a/4", some 4⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "rear admirals (lower half)", quote := "rear admirals (lower half);" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s301», "a/5", some 5⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "captains", quote := "captains;" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s301», "a/6", some 6⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "commanders", quote := "commanders;" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s301», "a/7", some 7⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "lieutenant commanders", quote := "lieutenant commanders;" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s301», "a/8", some 8⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "lieutenants", quote := "lieutenants;" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s301», "a/9", some 9⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "lieutenants (junior grade)", quote := "lieutenants (junior grade);" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s301», "a/10", some 10⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "ensigns", quote := "ensigns;" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s301», "a/11", some 11⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "chief warrant officers", quote := "chief warrant officers;" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s301», "a/12", some 12⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "cadets", quote := "cadets;" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s301», "a/13", some 13⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "warrant officers", quote := "warrant officers; and" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s301», "a/14", some 14⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "enlisted members", quote := "enlisted members." }] },
-      { loc := ⟨UsLaw.Usc.T14.«s301», "b", some 15⟩, rules := [{ kind := .duty, who := "Coast Guard", what := "distributed in ratings established by Secretary", quote := "Enlisted members shall be distributed" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s302 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s302»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T14.«s302», "a", some 0⟩, rules := [{ kind := .power, who := "President", what := "appoint one Commandant for 4 years", quote := "President may appoint, by and with" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s302», "b", some 1⟩, rules := [{ kind := .power, who := "President", what := "reappoint Commandant for not over 4 years", cond := ["war or declared national emergency"], quote := "Commandant may be reappointed for" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s302», "c", some 2⟩, rules := [{ kind := .procedure, who := "Secretary", what := "alter start or end date of term", cond := ["death, retirement, resignation, reassignment, or need"], exc := ["term exceeds 4 years"], quote := "Secretary may alter the date" },
-        { kind := .duty, who := "President", what := "appoint Commandant from active duty list above captain", quote := "Commandant shall be appointed from" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s302», "d", some 3⟩, rules := [{ kind := .effect, who := "Commandant", what := "have the grade of admiral", when := "while so serving", quote := "while so serving shall have" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s303 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s303»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T14.«s303», "", none⟩, rules := [{ kind := .power, who := "President", what := "appoint one Vice Commandant", quote := "President may appoint, by and with" },
-        { kind := .duty, who := "Vice Commandant", what := "rank next after Commandant", quote := "shall rank next after the Commandant," },
-        { kind := .duty, who := "Vice Commandant", what := "perform duties prescribed by Commandant", quote := "shall perform such duties as" },
-        { kind := .duty, who := "Vice Commandant", what := "act as Commandant during absence, disability, vacancy", quote := "shall act as Commandant during" },
-        { kind := .duty, who := "President", what := "select Vice Commandant from officers above captain", quote := "Vice Commandant shall be selected from" },
-        { kind := .duty, who := "Commandant", what := "make recommendation for Vice Commandant appointment", quote := "Commandant shall make recommendation for" },
-        { kind := .effect, who := "Vice Commandant", what := "have grade, pay, allowances of admiral", when := "while so serving", quote := "have the grade of admiral with" },
-        { kind := .effect, who := "Vice Commandant", what := "appointment and grade effective assuming duty", quote := "appointment and grade of a Vice" },
-        { kind := .effect, who := "Vice Commandant", what := "appointment and grade terminate upon detachment", quote := "shall terminate on the date the" }] }],
-    worded := [none] }
-
-noncomputable def c_s304 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s304»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T14.«s304», "a/1", some 1⟩, rules := [{ kind := .right, who := "Commandant", what := "retired with grade of admiral at expiration", cond := ["not reappointed"], quote := "retired with the grade of admiral" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s304», "a/2", some 2⟩, rules := [{ kind := .right, who := "Vice Commandant", what := "retired with grade of admiral", cond := ["retired while serving", "served at least 2 years"], refs := [⟨UsLaw.Usc.T14.«s306», "d", some 3⟩], quote := "retired with the grade of admiral," }] },
-      { loc := ⟨UsLaw.Usc.T14.«s304», "b", some 3⟩, rules := [{ kind := .right, who := "Commandant or Vice Commandant", what := "placed on retired list as admiral", cond := ["retired for physical disability"], quote := "placed on the retired list with" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s304», "c", some 4⟩, rules := [{ kind := .power, who := "President", what := "retire officer with grade of admiral", cond := ["retired prior to term expiration"], quote := "may, in the discretion of the" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s304», "d", some 5⟩, rules := [{ kind := .effect, who := "retiree", what := "retirement subject to referenced provisions", quote := "Retirement under this section is subject" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s305 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s305»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T14.«s305», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s305», "a/1/A", some 2⟩, rules := [{ kind := .power, who := "President", what := "designate up to 5 positions of importance", scope := "Coast Guard", quote := "designate, within the Coast Guard, no" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s305», "a/1/A/i", some 3⟩, rules := [{ kind := .effect, who := "officer", what := "have grade, pay, allowances of vice admiral", when := "while so serving", quote := "grade of vice admiral, with the" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s305», "a/1/A/ii", some 4⟩, rules := [{ kind := .duty, who := "officer", what := "perform duties Commandant prescribes", when := "while so serving", quote := "shall perform such duties as the" },
-        { kind := .duty, who := "Coast Guard", what := "designate one position to oversee personnel", cond := ["President designates five positions"], quote := "one position shall oversee personnel management," }] },
-      { loc := ⟨UsLaw.Usc.T14.«s305», "a/1/B", some 5⟩, rules := [{ kind := .power, who := "President", what := "designate positions of importance and responsibility", scope := "executive branch outside CG and NOAA", quote := "designate, within the executive branch, other" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s305», "a/2", some 6⟩, rules := [{ kind := .power, who := "President", what := "appoint and reappoint active duty officer", quote := "President may appoint, by and with" },
-        { kind := .duty, who := "Commandant", what := "make recommendations for appointments", quote := "Commandant shall make recommendations for" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s305», "a/3/A", some 8⟩, rules := [{ kind := .duty, who := "Coast Guard", what := "designate vice admiral with 10 years experience", exc := ["a/3/B"], quote := "must have at least 10 years" },
-        { kind := .duty, who := "vice admiral", what := "serve as principal advisor to Commandant", exc := ["a/3/B"], quote := "serve as the principal advisor to" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s305», "a/3/B", some 9⟩, rules := [{ kind := .exemption, who := "vice admiral", what := "exempt from specialized experience requirements", cond := ["subordinate rear admiral possesses experience"], refs := [⟨UsLaw.Usc.T14.«s305», "a/3/A", some 8⟩], quote := "requirements of subparagraph (A) do not" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s305», "a/4", some 10⟩, rules := [{ kind := .duty, who := "Commandant", what := "consider all best qualified officers for recommendation", quote := "Commandant shall consider all officers determined" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s305», "b/1", some 12⟩, rules := [{ kind := .effect, who := "vice admiral", what := "appointment and grade effective on assumption", quote := "effective on the date the officer" },
-        { kind := .effect, who := "vice admiral", what := "appointment and grade terminate upon detachment", refs := [⟨UsLaw.Usc.T14.«s305», "b/2", some 13⟩], quote := "shall terminate on the date the" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s305», "b/2", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s305», "b/2/A", some 14⟩, rules := [{ kind := .effect, who := "officer", what := "continue grade of vice admiral under transfer", when := "not more than 60 days", refs := [⟨UsLaw.Usc.T14.«s305», "a", some 0⟩], quote := "while under orders transferring the officer" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s305», "b/2/B", some 15⟩, rules := [{ kind := .effect, who := "officer", what := "continue grade of vice admiral while hospitalized", when := "not more than 180 days", refs := [⟨UsLaw.Usc.T14.«s305», "a", some 0⟩], quote := "while hospitalized, beginning on the day" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s305», "b/2/C", some 16⟩, rules := [{ kind := .effect, who := "officer", what := "continue grade while awaiting orders", cond := ["Secretary exercises discretion"], when := "not more than 60 days", refs := [⟨UsLaw.Usc.T14.«s305», "a", some 0⟩], quote := "at the discretion of the Secretary," }] },
-      { loc := ⟨UsLaw.Usc.T14.«s305», "b/2/D", some 17⟩, rules := [{ kind := .effect, who := "officer", what := "continue grade while awaiting retirement", when := "not more than 60 days", refs := [⟨UsLaw.Usc.T14.«s305», "a", some 0⟩], quote := "while awaiting retirement, beginning on the" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s305», "c/1", some 19⟩, rules := [{ kind := .effect, who := "officer", what := "appointment does not vacate permanent grade", refs := [⟨UsLaw.Usc.T14.«s305», "a", some 0⟩], quote := "does not vacate the permanent grade" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s305», "c/2", some 20⟩, rules := [{ kind := .right, who := "officer", what := "considered for promotion to rear admiral", cond := ["serving above rear admiral", "permanent rear admiral (lower half)"], quote := "considered for promotion to the permanent" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s305», "d", some 21⟩, rules := [{ kind := .duty, who := "Commandant", what := "inform President of needed position qualifications", cond := ["vacancy occurs in designated position"], refs := [⟨UsLaw.Usc.T14.«s305», "a", some 0⟩], quote := "Commandant shall inform the President of" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 19, some 20, some 21] }
-
-noncomputable def c_s306 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s306»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T14.«s306», "a", some 0⟩, rules := [{ kind := .right, who := "officer", what := "placed on retired list at highest grade", cond := ["retired for physical disability"], exc := ["Commandant or Vice Commandant"], quote := "placed on the retired list with" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s306», "b", some 1⟩, rules := [{ kind := .power, who := "President", what := "retire officer with highest satisfactory grade", cond := ["retired while serving", "or served 2.5 years"], exc := ["Commandant or Vice Commandant"], quote := "may in the discretion of the" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s306», "c", some 2⟩, rules := [{ kind := .right, who := "officer", what := "retired in permanent grade", cond := ["served under 2.5 years", "retired lower"], exc := ["Commandant or Vice Commandant"], quote := "retired in his permanent grade if" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s306», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s306», "d/1", some 4⟩, rules := [{ kind := .effect, who := "officer", what := "continue grade while physical disability processing", when := "not more than 180 days", quote := "while being processed for physical disability" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s306», "d/2", some 5⟩, rules := [{ kind := .effect, who := "officer", what := "continue grade while awaiting retirement", when := "not more than 60 days", quote := "while awaiting retirement, beginning on the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s307 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s307»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T14.«s307», "", none⟩, rules := [{ kind := .effect, who := "officer", what := "rank, precedence, grade, pay continuity uninterrupted", cond := ["appointment terminated for reappointment"], quote := "shall not be interrupted by the" }] }],
-    worded := [none] }
-
-noncomputable def c_s308 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s308»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T14.«s308», "a", some 0⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "Chief Acquisition Officer", quote := "There shall be in the Coast" },
-        { kind := .power, who := "Commandant", what := "select Chief Acquisition Officer", quote := "selected by the Commandant who shall" },
-        { kind := .duty, who := "Chief Acquisition Officer", what := "serve at Assistant Commandant level", quote := "Chief Acquisition Officer shall serve at" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s308», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s308», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Chief Acquisition Officer and flag officers", what := "maintain Level III acquisition certification and experience", amt := "10 years experience, 4 years supervisory", refs := [⟨UsLaw.Usc.T14.«s308», "b/1/A", some 3⟩, ⟨UsLaw.Usc.T14.«s308», "b/1/B", some 4⟩, ⟨UsLaw.Usc.T14.«s308», "b/1/C", some 5⟩, ⟨UsLaw.Usc.T14.«s308», "b/1/D", some 6⟩, ⟨UsLaw.Usc.T14.«s308», "b/1/E", some 7⟩], quote := "shall be an acquisition professional with" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s308», "b/1/A", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s308», "b/1/B", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s308», "b/1/C", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s308», "b/1/D", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s308», "b/1/E", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s308», "b/2", some 8⟩, rules := [{ kind := .duty, who := "Commandant", what := "periodically publish designated positions list", refs := [⟨UsLaw.Usc.T14.«s308», "b/1", some 2⟩], quote := "Commandant shall periodically publish a list" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s308», "b/3", some 9⟩, rules := [{ kind := .definition, who := "Level 1 acquisition and Level 2 acquisition", what := "meanings given in chapter 11", quote := "has the meaning that term has" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s308», "c", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s308», "c/1", some 11⟩, rules := [{ kind := .duty, who := "Chief Acquisition Officer", what := "monitor performance and advise Commandant", quote := "monitoring the performance of acquisition projects" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s308», "c/2", some 12⟩, rules := [{ kind := .duty, who := "Chief Acquisition Officer", what := "maximize full and open competition", quote := "maximizing the use of full and" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s308», "c/3", some 13⟩, rules := [{ kind := .duty, who := "Chief Acquisition Officer", what := "make acquisition decisions with technical authority", quote := "making acquisition decisions in concurrence with" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s308», "c/4", some 14⟩, rules := [{ kind := .duty, who := "Chief Acquisition Officer", what := "ensure use of detailed performance specifications", quote := "ensuring the use of detailed performance" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s308», "c/5", some 15⟩, rules := [{ kind := .duty, who := "Chief Acquisition Officer", what := "manage Coast Guard acquisition policy direction", quote := "managing the direction of acquisition policy" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s308», "c/6", some 16⟩, rules := [{ kind := .duty, who := "Chief Acquisition Officer", what := "develop and maintain acquisition career program", quote := "developing and maintaining an acquisition career" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s308», "c/7", some 17⟩, rules := [{ kind := .duty, who := "Chief Acquisition Officer", what := "assess Coast Guard personnel acquisition requirements", quote := "assessing the requirements established for Coast" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s308», "c/8", some 18⟩, rules := [{ kind := .duty, who := "Chief Acquisition Officer", what := "develop hiring, training, and development plans", quote := "developing strategies and specific plans for" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s308», "c/9", some 19⟩, rules := [{ kind := .duty, who := "Chief Acquisition Officer", what := "report to Commandant on management progress", quote := "reporting to the Commandant, through the" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s308», "c/10/A", some 21⟩, rules := [{ kind := .duty, who := "Chief Acquisition Officer", what := "keep Commandant informed on major acquisitions", refs := [⟨UsLaw.Usc.T14.«s1171», "", none⟩], quote := "keeping the Commandant informed of the" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s308», "c/10/B", some 22⟩, rules := [{ kind := .duty, who := "Chief Acquisition Officer", what := "inform Commandant continuously of program developments", refs := [⟨UsLaw.Usc.T14.«s308», "c/10/B/i", some 23⟩, ⟨UsLaw.Usc.T14.«s308», "c/10/B/ii", some 24⟩], quote := "informing the Commandant on a continuing" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s308», "c/10/B/i", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s308», "c/10/B/ii", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s308», "c/10/C", some 25⟩, rules := [{ kind := .duty, who := "Chief Acquisition Officer", what := "ensure Commandant trade-off views are considered", quote := "ensuring that the views of the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 21, some 22, some 23, some 24, some 25] }
-
-noncomputable def c_s309 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s309»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T14.«s309», "a", some 0⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "Office of the Coast Guard Reserve", quote := "Office of the Coast Guard Reserve." },
-        { kind := .establishment, who := "Office of the Coast Guard Reserve", what := "Director of the Coast Guard Reserve", quote := "head of the Office is the" },
-        { kind := .duty, who := "Director of the Coast Guard Reserve", what := "principal adviser on Reserve matters", quote := "principal adviser to the Commandant on" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s309», "b", some 1⟩, rules := [{ kind := .power, who := "President", what := "appoint Director of Coast Guard Reserve", refs := [⟨UsLaw.Usc.T14.«s309», "b/1", some 2⟩, ⟨UsLaw.Usc.T14.«s309», "b/2", some 3⟩, ⟨UsLaw.Usc.T14.«s309», "b/3", some 4⟩], quote := "President, by and with the advice" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s309», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s309», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s309», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s309», "c", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s309», "c/1", some 6⟩, rules := [{ kind := .effect, who := "Director of the Coast Guard Reserve", what := "holds office for term determined by President", when := "normally 2 years, max 4 years", quote := "holds office for a term determined" },
-        { kind := .power, who := "President", what := "remove Director for cause at any time", quote := "removed from the position of Director" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s309», "c/2", some 7⟩, rules := [{ kind := .effect, who := "Director of the Coast Guard Reserve", what := "holds grade above Captain without vacating", quote := "holds a grade above Captain, without" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s309», "d", some 8⟩, rules := [{ kind := .duty, who := "Director of the Coast Guard Reserve", what := "responsible for Reserve budget preparation and execution", quote := "responsible for preparation, justification, and execution" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s309», "e", some 9⟩, rules := [{ kind := .duty, who := "Director of the Coast Guard Reserve", what := "submit annual report on Reserve state", quote := "submit to the Secretary of Homeland" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s310 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s310»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T14.«s310», "a", some 0⟩, rules := [{ kind := .establishment, who := "Coast Guard Investigative Service", what := "Director of Coast Guard Investigative Service", quote := "Director of the Coast Guard Investigative" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s310», "b", some 1⟩, rules := [{ kind := .duty, who := "Director of Coast Guard Investigative Service", what := "report directly to Commandant through Vice Commandant", quote := "report directly to and be under" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s311 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s311»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T14.«s311», "a", some 0⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "United States Coast Guard Band", quote := "United States Coast Guard Band shall" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s311», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "designate individual as band director", quote := "Secretary may designate as the director" },
-        { kind := .power, who := "President", what := "appoint band director to commissioned grade", cond := ["recommended by Secretary"], quote := "appointed by the President, by and" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s311», "c", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "determine initial commissioned grade of director", quote := "grade determined by the Secretary to" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s311», "d", some 3⟩, rules := [{ kind := .prohibition, who := "individual", what := "not be included on active duty list", quote := "not be included on the active" },
-        { kind := .duty, who := "individual", what := "promoted under referenced provisions", quote := "He shall be promoted under" },
-        { kind := .prohibition, who := "Coast Guard", what := "grade of director not higher than captain", quote := "grade of the director may not" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s311», "e", some 4⟩, rules := [{ kind := .power, who := "Secretary", what := "revoke designation as director", quote := "Secretary may revoke any designation as" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s311», "e/1", some 5⟩, rules := [{ kind := .right, who := "individual", what := "discharged from Coast Guard", cond := ["designation as director is revoked"], quote := "to be discharged from the Coast" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s311», "e/2", some 6⟩, rules := [{ kind := .right, who := "individual", what := "revert to former grade and status", cond := ["designation as director is revoked"], quote := "to revert to the grade and" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s312 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s312»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T14.«s312», "a", some 0⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "Western Alaska Oil Spill Planning Criteria Program", quote := "established within the Coast Guard a" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s312», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s312», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Commandant", what := "select permanent civilian Program Manager", when := "not later than 1 year after enactment; term not less than 5 years", refs := [⟨UsLaw.Usc.T14.«s312», "b/1/A", some 3⟩, ⟨UsLaw.Usc.T14.«s312», "b/1/B", some 4⟩], quote := "Commandant shall select a permanent civilian" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s312», "b/1/A", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s312», "b/1/B", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s312», "b/2", some 5⟩, rules := [{ kind := .prohibition, who := "Program Manager", what := "not have conflicts relating to regulated entities", quote := "shall not have conflicts of interest" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s312», "b/3", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s312», "b/3/A", some 7⟩, rules := [{ kind := .duty, who := "Program Manager", what := "develop guidance for criteria approval, drills, input", refs := [⟨UsLaw.Usc.T14.«s312», "b/3/A/i", some 8⟩, ⟨UsLaw.Usc.T14.«s312», "b/3/A/ii", some 9⟩], quote := "Program Manager shall develop guidance for" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s312», "b/3/A/i", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s312», "b/3/A/ii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s312», "b/3/B", some 10⟩, rules := [{ kind := .duty, who := "Program Manager", what := "assess criteria and identify methods", when := "not less frequently than once every 5 years", refs := [⟨UsLaw.Usc.T14.«s312», "b/3/B/i", some 11⟩, ⟨UsLaw.Usc.T14.«s312», "b/3/B/ii", some 12⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s312», "b/3/B/i", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s312», "b/3/B/ii", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s312», "b/3/C", some 13⟩, rules := [{ kind := .duty, who := "Program Manager", what := "increase quantity and frequency of onsite verifications", scope := "Coast Guard Arctic District", quote := "increasing, within the Coast Guard Arctic" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s312», "c", some 14⟩, rules := [{ kind := .duty, who := "Commandant", what := "enhance knowledge of Coast Guard personnel", refs := [⟨UsLaw.Usc.T14.«s312», "c/1", some 15⟩, ⟨UsLaw.Usc.T14.«s312», "c/2", some 27⟩], quote := "Commandant shall enhance the knowledge and" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s312», "c/1", some 15⟩, rules := [{ kind := .duty, who := "Commandant", what := "develop formalized training on the Program", refs := [⟨UsLaw.Usc.T14.«s312», "c/1/A", some 16⟩, ⟨UsLaw.Usc.T14.«s312», "c/1/B", some 23⟩, ⟨UsLaw.Usc.T14.«s312», "c/1/C", some 24⟩], quote := "developing formalized training on the Program" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s312», "c/1/A", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s312», "c/1/A/i", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s312», "c/1/A/ii", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s312», "c/1/A/iii", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s312», "c/1/A/iv", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s312», "c/1/A/v", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s312», "c/1/A/vi", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s312», "c/1/B", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s312», "c/1/C", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s312», "c/1/C/i", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s312», "c/1/C/ii", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s312», "c/2", some 27⟩, rules := [{ kind := .duty, who := "Commandant", what := "provide training to personnel involved in Program", quote := "providing such training to all Coast" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s312», "d", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s312», "d/1", some 29⟩, rules := [{ kind := .definition, who := "alternative planning criteria", what := "criteria submitted under 33 CFR 155.1065 or 155.5067", quote := "“alternative planning criteria” means criteria submitted" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s312», "d/2", some 30⟩, rules := [{ kind := .definition, who := "Tribe", what := "meaning given Indian Tribe in 25 USC 5304", quote := "“Tribe” has the meaning given" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s312», "d/3", some 31⟩, rules := [{ kind := .definition, who := "vessel response plan", what := "plan required to be submitted by owner", refs := [⟨UsLaw.Usc.T33.«s1321», "j/5", some 214⟩], quote := "“vessel response plan” means a plan" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s312», "d/4", some 32⟩, rules := [{ kind := .definition, who := "Western Alaska oil spill planning criteria", what := "criteria established under 33 USC 1321(j)(9)", refs := [⟨UsLaw.Usc.T33.«s1321», "j/9", some 248⟩], quote := "“Western Alaska oil spill planning criteria”" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32] }
-
-noncomputable def c_s313 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s313»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T14.«s313», "", none⟩, rules := [{ kind := .power, who := "President", what := "appoint flag officer as Chief of Staff", quote := "President, by and with the advice" }] }],
-    worded := [none] }
-
-noncomputable def c_s314 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s314»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T14.«s314», "", none⟩, rules := [{ kind := .power, who := "Commandant", what := "designate any officer as captain of port", quote := "designated by the Commandant as captain" }] }],
-    worded := [none] }
-
-noncomputable def c_s315 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s315»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T14.«s315», "", none⟩, rules := [{ kind := .duty, who := "Commandant", what := "appoint Director of Congressional Affairs above captain", quote := "Commandant shall appoint a Director of" },
-        { kind := .effect, who := "Director of Congressional Affairs", what := "separate and distinct from Public Affairs Director", quote := "separate and distinct from the Director" },
-        { kind := .duty, who := "Director of Congressional Affairs", what := "serve as principal advisor on congressional matters", quote := "principal advisor to the Commandant on" }] }],
-    worded := [none] }
-
-noncomputable def c_s316 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s316»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T14.«s316», "", none⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "Commandant Advisory Judge Advocate", quote := "Commandant Advisory Judge Advocate who is" },
-        { kind := .duty, who := "Coast Guard", what := "assign Commandant Advisory Judge Advocate to staff", when := "first regularly scheduled panel following enactment", quote := "assigned to the staff of the" },
-        { kind := .duty, who := "Commandant Advisory Judge Advocate", what := "perform legal duties assigned relating to Commandant", quote := "perform such duties relating to legal" }] }],
-    worded := [none] }
-
-noncomputable def c_s317 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s317»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T14.«s317», "a", some 0⟩, rules := [{ kind := .establishment, who := "Special Advisor to the Commandant for Tribal and Native Hawaiian Affairs", what := "establishment of Special Advisor to the Commandant", quote := "there shall be in the Coast Guard" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s317», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary and Commandant", what := "select Special Advisor through competitive search process", refs := [⟨UsLaw.Usc.T14.«s317», "a", some 0⟩], quote := "be selected by the Secretary and the" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s317», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Special Advisor to the Commandant for Tribal and Native Hawaiian Affairs", what := "have expertise in Federal Indian law and policy", refs := [⟨UsLaw.Usc.T14.«s317», "a", some 0⟩], quote := "have expertise in Federal Indian law and" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s317», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Special Advisor to the Commandant for Tribal and Native Hawaiian Affairs", what := "have expertise in legal and policy issues affecting Native Hawaiians", refs := [⟨UsLaw.Usc.T14.«s317», "a", some 0⟩], quote := "have expertise in legal and policy issues" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s317», "a/4", some 4⟩, rules := [{ kind := .duty, who := "Special Advisor to the Commandant for Tribal and Native Hawaiian Affairs", what := "have record of distinguished service and achievement", refs := [⟨UsLaw.Usc.T14.«s317», "a", some 0⟩], quote := "have an established record of distinguished service" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s317», "b", some 5⟩, rules := [{ kind := .effect, who := "position of Special Advisor", what := "career reserved position at GS-15 level or greater", refs := [⟨UsLaw.Usc.T14.«s317», "a", some 0⟩], quote := "shall be a career reserved position at" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s317», "c", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s317», "c/1", some 7⟩, rules := [{ kind := .duty, who := "Special Advisor to the Commandant for Tribal and Native Hawaiian Affairs", what := "ensure Federal government upholds trust responsibility and conducts consultation", refs := [⟨UsLaw.Usc.T14.«s317», "a", some 0⟩], quote := "ensure the Federal government upholds the Federal" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s317», "c/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s317», "c/2/A", some 9⟩, rules := [{ kind := .duty, who := "Special Advisor to the Commandant for Tribal and Native Hawaiian Affairs", what := "ensure meaningful and timely engagement with Native Hawaiian organizations", refs := [⟨UsLaw.Usc.T14.«s317», "a", some 0⟩], quote := "ensure meaningful and timely engagement with" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s317», "c/2/B", some 10⟩, rules := [{ kind := .duty, who := "Special Advisor to the Commandant for Tribal and Native Hawaiian Affairs", what := "ensure meaningful and timely engagement with Tribal organizations", refs := [⟨UsLaw.Usc.T14.«s317», "a", some 0⟩], quote := "Tribal organizations" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s317», "c/3", some 11⟩, rules := [{ kind := .duty, who := "Special Advisor to the Commandant for Tribal and Native Hawaiian Affairs", what := "advise Commandant on Coast Guard policies having Tribal implications", refs := [⟨UsLaw.Usc.T14.«s317», "a", some 0⟩], quote := "advise the Commandant on all policies of" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s317», "c/4", some 12⟩, rules := [{ kind := .duty, who := "Special Advisor to the Commandant for Tribal and Native Hawaiian Affairs", what := "work to ensure implementation of Federal consultation and engagement policies", refs := [⟨UsLaw.Usc.T14.«s317», "a", some 0⟩, ⟨UsLaw.Usc.T14.«s317», "c/4/A", some 13⟩, ⟨UsLaw.Usc.T14.«s317», "c/4/B", some 14⟩, ⟨UsLaw.Usc.T14.«s317», "c/4/C", some 15⟩], quote := "work to ensure that the policies of" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s317», "c/4/A", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s317», "c/4/B", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s317», "c/4/C", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s317», "c/5", some 16⟩, rules := [{ kind := .duty, who := "Special Advisor to the Commandant for Tribal and Native Hawaiian Affairs", what := "support Indian Tribes, Native Hawaiian organizations, and Tribal organizations", refs := [⟨UsLaw.Usc.T14.«s317», "a", some 0⟩], quote := "support Indian Tribes, Native Hawaiian organizations, and" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s317», "d", some 17⟩, rules := [{ kind := .prohibition, who := "officer or employee of Coast Guard or DHS", what := "interfere with Special Advisor direct independent advice", refs := [⟨UsLaw.Usc.T14.«s317», "a", some 0⟩], quote := "No officer or employee of the Coast" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s317», "e", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s317», "e/1", some 19⟩, rules := [{ kind := .definition, who := "Indian Tribe", what := "term defined in 25 USC 5304", refs := [⟨UsLaw.Usc.T25.«s5304», "", none⟩], quote := "has the meaning given such term in" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s317», "e/2", some 20⟩, rules := [{ kind := .definition, who := "Native Hawaiian organization", what := "term defined in 20 USC 7517 including DHHL and OHA", refs := [⟨UsLaw.Usc.T20.«s7517», "", none⟩], quote := "has the meaning given such term in" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s317», "e/3", some 21⟩, rules := [{ kind := .definition, who := "Tribal organization", what := "term defined in 25 USC 5304", refs := [⟨UsLaw.Usc.T25.«s5304», "", none⟩], quote := "has the meaning given the term in" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
-
-noncomputable def c_s318 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s318»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T14.«s318», "a", some 0⟩, rules := [{ kind := .power, who := "President", what := "appoint Coast Guard Judge Advocate General with Senate consent", quote := "appointed by the President, by and with" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s318», "b", some 1⟩, rules := [{ kind := .duty, who := "President", what := "appoint JAG from qualified judge advocate officers", amt := "8 years", refs := [⟨UsLaw.Usc.T14.«s318», "a", some 0⟩], quote := "shall be appointed from those officers who" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s318», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s318», "c/1", some 3⟩, rules := [{ kind := .effect, who := "Judge Advocate General", what := "legal adviser of Commandant and officers and agencies", refs := [⟨UsLaw.Usc.T14.«s318», "a", some 0⟩], quote := "is the legal adviser of the Commandant" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s318», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Judge Advocate General", what := "direct Coast Guard judge advocates in duties", refs := [⟨UsLaw.Usc.T14.«s318», "a", some 0⟩], quote := "shall direct the officers of the Coast" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s318», "c/3", some 5⟩, rules := [{ kind := .duty, who := "Judge Advocate General", what := "receive, revise, and record courts of inquiry and commissions proceedings", refs := [⟨UsLaw.Usc.T14.«s318», "a", some 0⟩], quote := "shall receive, revise, and have recorded" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s318», "d", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s318», "d/1", some 7⟩, rules := [{ kind := .power, who := "Commandant", what := "appoint Deputy Judge Advocate General from qualified SES civilians", amt := "4 years", refs := [⟨UsLaw.Usc.T14.«s318», "b", some 1⟩], quote := "shall be appointed by the Commandant, from" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s318», "d/2", some 8⟩, rules := [{ kind := .duty, who := "Deputy Judge Advocate General", what := "perform JAG duties during vacancy, absence, or disability", when := "vacancy, absence, or disability of JAG", refs := [⟨UsLaw.Usc.T14.«s318», "a", some 0⟩, ⟨UsLaw.Usc.T14.«s318», "b", some 1⟩], quote := "the Deputy Judge Advocate General shall perform" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s318», "d/3", some 9⟩, rules := [{ kind := .duty, who := "Commandant", what := "establish acting Deputy Judge Advocate", when := "vacancy of Deputy Judge Advocate General position", refs := [⟨UsLaw.Usc.T14.«s318», "b", some 1⟩], quote := "the Commandant shall establish an acting Deputy" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s318», "d/4", some 10⟩, rules := [{ kind := .duty, who := "Commandant", what := "ensure compliance with this section", when := "not later than 30 days after enactment", quote := "shall ensure compliance with this section not" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s318», "e", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s318», "e/1", some 12⟩, rules := [{ kind := .prohibition, who := "officer or employee of DHS", what := "interfere with Judge Advocate General independent legal advice", refs := [⟨UsLaw.Usc.T14.«s318», "a", some 0⟩], quote := "No officer or employee of the Department" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s318», "e/2", some 13⟩, rules := [{ kind := .prohibition, who := "officer or employee of DHS", what := "interfere with judge advocates independent legal advice to commanders", quote := "No officer or employee of the Department" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s331 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s331»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T14.«s331», "a", some 0⟩, rules := [{ kind := .power, who := "Commandant", what := "establish and operate centers of expertise for prevention and response", quote := "may establish and operate one or more" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s331», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s331», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s331», "b/1/A", some 3⟩, rules := [{ kind := .duty, who := "center", what := "promote, facilitate, and conduct education", refs := [⟨UsLaw.Usc.T14.«s331», "a", some 0⟩], quote := "promote, facilitate, and conduct" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s331», "b/1/B", some 4⟩, rules := [{ kind := .duty, who := "center", what := "promote, facilitate, and conduct training", refs := [⟨UsLaw.Usc.T14.«s331», "a", some 0⟩], quote := "training; and" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s331», "b/1/C", some 5⟩, rules := [{ kind := .duty, who := "center", what := "conduct activities authorized under section 504(a)(4)", refs := [⟨UsLaw.Usc.T14.«s331», "a", some 0⟩, ⟨UsLaw.Usc.T14.«s504», "a/4", some 4⟩], quote := "activities authorized under section 504(a)(4)" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s331», "b/2", some 6⟩, rules := [{ kind := .duty, who := "center", what := "be repository of information on operations, practices, and resources", refs := [⟨UsLaw.Usc.T14.«s331», "a", some 0⟩], quote := "be a repository of information on operations," }] },
-      { loc := ⟨UsLaw.Usc.T14.«s331», "b/3", some 7⟩, rules := [{ kind := .duty, who := "center", what := "perform and support center's established mission", refs := [⟨UsLaw.Usc.T14.«s331», "a", some 0⟩], quote := "perform and support the mission for which" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s331», "c", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s331», "c/1", some 9⟩, rules := [{ kind := .power, who := "Commandant", what := "agree with higher education institution official for joint operation", refs := [⟨UsLaw.Usc.T14.«s331», "a", some 0⟩], quote := "enter into an agreement with an appropriate" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s331», "c/2", some 10⟩, rules := [{ kind := .power, who := "Commandant", what := "agree with higher education institution official for administrative services", refs := [⟨UsLaw.Usc.T14.«s331», "a", some 0⟩], quote := "provide necessary administrative services for a center," }] },
-      { loc := ⟨UsLaw.Usc.T14.«s331», "d", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s331», "d/1", some 12⟩, rules := [{ kind := .power, who := "Commandant", what := "accept donations to defray costs or enhance center operation", exc := ["d/2"], refs := [⟨UsLaw.Usc.T14.«s331», "a", some 0⟩, ⟨UsLaw.Usc.T14.«s331», "d/2", some 13⟩], quote := "may accept, on behalf of a center," }] },
-      { loc := ⟨UsLaw.Usc.T14.«s331», "d/2", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s331», "d/2/A", some 14⟩, rules := [{ kind := .prohibition, who := "Commandant", what := "accept donation compromising or appearing to compromise fair objective performance", refs := [⟨UsLaw.Usc.T14.«s331», "d/1", some 12⟩], quote := "may not accept a donation under paragraph" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s331», "d/2/B", some 15⟩, rules := [{ kind := .prohibition, who := "Commandant", what := "accept donation compromising or appearing to compromise program integrity", refs := [⟨UsLaw.Usc.T14.«s331», "d/1", some 12⟩], quote := "may not accept a donation under paragraph" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s331», "d/3", some 16⟩, rules := [{ kind := .duty, who := "Commandant", what := "prescribe written guidance on foreign donation acceptance criteria", refs := [⟨UsLaw.Usc.T14.«s331», "d/2", some 13⟩], quote := "shall prescribe written guidance setting forth the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s332 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s332»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T14.«s332», "", none⟩, rules := [{ kind := .duty, who := "Commandant", what := "establish marine industry training program assigning personnel to private entity", quote := "shall, by policy, establish a program" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s332», "1", some 0⟩, rules := [{ kind := .duty, who := "Commandant", what := "include provisions consistent with 5 USC 3702-3704 for employees", refs := [⟨UsLaw.Usc.T14.«s332», "", none⟩, ⟨UsLaw.Usc.T14.«s332», "1/A", some 1⟩, ⟨UsLaw.Usc.T14.«s332», "1/B", some 2⟩, ⟨UsLaw.Usc.T14.«s332», "1/C", some 3⟩, ⟨UsLaw.Usc.T5.«s3702», "", none⟩, ⟨UsLaw.Usc.T5.«s3704», "", none⟩], quote := "shall include provisions, consistent with sections 3702" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s332», "1/A", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s332», "1/B", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s332», "1/C", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s332», "2", some 4⟩, rules := [{ kind := .duty, who := "Commandant", what := "determine assignment is effective use of Coast Guard funds", when := "before approving assignment to private entity", refs := [⟨UsLaw.Usc.T14.«s332», "", none⟩], quote := "shall require the Commandant, before approving the" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s333 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s333»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T14.«s333», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "a/1/A", some 2⟩, rules := [{ kind := .duty, who := "Commandant", what := "develop training course on workings of Congress", quote := "shall develop a training course on the" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "a/1/B", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "a/1/B/i", some 4⟩, rules := [{ kind := .duty, who := "Commandant", what := "offer Congress training course at least once each year", amt := "1 per year", refs := [⟨UsLaw.Usc.T14.«s333», "a/1/A", some 2⟩], quote := "shall be offered at least once each" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "a/1/B/ii", some 5⟩, rules := [{ kind := .permission, who := "Commandant", what := "provide Congress training course more than once a year", refs := [⟨UsLaw.Usc.T14.«s333», "a/1/A", some 2⟩], quote := "may be provided more than once a" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "a/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "a/2/A", some 7⟩, rules := [{ kind := .duty, who := "covered recipients", what := "receive Congress training course at least once each year", amt := "1 per year", refs := [⟨UsLaw.Usc.T14.«s333», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T14.«s333», "a/2/B", some 8⟩], quote := "shall receive the training developed under paragraph" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "a/2/B", some 8⟩, rules := [{ kind := .definition, who := "covered recipients", what := "flag officers, SES career reserved, and certain political appointees", refs := [⟨UsLaw.Usc.T14.«s333», "a/2/B/i", some 9⟩, ⟨UsLaw.Usc.T14.«s333», "a/2/B/ii", some 10⟩, ⟨UsLaw.Usc.T14.«s333», "a/2/B/iii", some 11⟩], quote := "the term “covered recipients” means" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "a/2/B/i", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "a/2/B/ii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "a/2/B/iii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "a/2/B/iii/I", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "a/2/B/iii/II", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "a/3", some 14⟩, rules := [{ kind := .duty, who := "Commandant", what := "include specified subject matter in Congress training course", refs := [⟨UsLaw.Usc.T14.«s333», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T14.«s333», "a/3/A", some 15⟩, ⟨UsLaw.Usc.T14.«s333», "a/3/B", some 16⟩, ⟨UsLaw.Usc.T14.«s333», "a/3/C", some 17⟩, ⟨UsLaw.Usc.T14.«s333», "a/3/D", some 23⟩, ⟨UsLaw.Usc.T14.«s333», "a/3/E", some 24⟩, ⟨UsLaw.Usc.T14.«s333», "a/3/F", some 25⟩, ⟨UsLaw.Usc.T14.«s333», "a/3/G", some 26⟩, ⟨UsLaw.Usc.T14.«s333», "a/3/H", some 27⟩, ⟨UsLaw.Usc.T14.«s333», "a/3/I", some 28⟩, ⟨UsLaw.Usc.T14.«s333», "a/3/J", some 29⟩], quote := "The training course required by this subsection" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "a/3/A", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "a/3/B", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "a/3/C", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "a/3/C/i", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "a/3/C/ii", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "a/3/C/iii", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "a/3/C/iv", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "a/3/C/v", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "a/3/D", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "a/3/E", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "a/3/F", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "a/3/G", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "a/3/H", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "a/3/I", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "a/3/J", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "a/3/J/i", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "a/3/J/ii", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "a/3/J/iii", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "a/3/J/iv", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "b", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "b/1", some 35⟩, rules := [{ kind := .duty, who := "Commandant", what := "develop and administer in person Congress training for required participants", refs := [⟨UsLaw.Usc.T14.«s333», "b/2", some 36⟩], quote := "shall develop a training course on the" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "b/2", some 36⟩, rules := [{ kind := .definition, who := "required participant", what := "specified Coast Guard congressional affairs and related personnel", refs := [⟨UsLaw.Usc.T14.«s333», "b/2/A", some 37⟩, ⟨UsLaw.Usc.T14.«s333», "b/2/B", some 42⟩, ⟨UsLaw.Usc.T14.«s333», "b/2/C", some 43⟩, ⟨UsLaw.Usc.T14.«s333», "b/2/D", some 44⟩], quote := "the term “required participant” means" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "b/2/A", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "b/2/A/i", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "b/2/A/ii", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "b/2/A/iii", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "b/2/A/iv", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "b/2/B", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "b/2/C", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "b/2/D", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "b/2/D/i", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "b/2/D/ii", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "b/2/D/iii", some 47⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "b/3", some 48⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "b/3/A", some 49⟩, rules := [{ kind := .duty, who := "Commandant", what := "include specified subject matter in congressional affairs training course", refs := [⟨UsLaw.Usc.T14.«s333», "b/1", some 35⟩, ⟨UsLaw.Usc.T14.«s333», "b/3/A/i", some 50⟩, ⟨UsLaw.Usc.T14.«s333», "b/3/A/ii", some 51⟩, ⟨UsLaw.Usc.T14.«s333», "b/3/A/iii", some 52⟩, ⟨UsLaw.Usc.T14.«s333», "b/3/A/iv", some 53⟩], quote := "The training course required under this subsection" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "b/3/A/i", some 50⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "b/3/A/ii", some 51⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "b/3/A/iii", some 52⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "b/3/A/iv", some 53⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "b/3/A/iv/I", some 54⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "b/3/A/iv/II", some 55⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "b/3/A/iv/III", some 56⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "b/3/A/iv/IV", some 57⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "b/4", some 58⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "b/4/A", some 59⟩, rules := [{ kind := .duty, who := "Commandant", what := "include multi-day detail in Office of Coordination upon written request", when := "at written request of receiving congressional office", refs := [⟨UsLaw.Usc.T14.«s333», "b/1", some 35⟩], quote := "shall include a multi-day detail within" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "b/4/B", some 60⟩, rules := [{ kind := .permission, who := "Commandant", what := "provide detail nonconsecutive with balance of training", refs := [⟨UsLaw.Usc.T14.«s333», "b/4/A", some 59⟩], quote := "A detail under this paragraph is not" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "b/5", some 61⟩, rules := [{ kind := .duty, who := "member of Coast Guard", what := "complete required training before reporting for duty", when := "before date reporting for duty", refs := [⟨UsLaw.Usc.T14.«s333», "b/1", some 35⟩, ⟨UsLaw.Usc.T14.«s333», "b/2", some 36⟩], quote := "shall complete the training required by this" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "c", some 62⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "c/1", some 63⟩, rules := [{ kind := .duty, who := "Commandant", what := "ensure at least 60 percent outside experts instruct courses", amt := "60%", refs := [⟨UsLaw.Usc.T14.«s333», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T14.«s333», "b/1", some 35⟩], quote := "shall ensure that not less than 60" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s333», "c/2", some 64⟩, rules := [{ kind := .permission, who := "Commandant", what := "accept pro bono educational and instructional services", refs := [⟨UsLaw.Usc.T14.«s333», "c/1", some 63⟩], quote := "shall seek, and may accept, educational" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64] }
-
-noncomputable def c_s334 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s334»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T14.«s334», "a", some 0⟩, rules := [{ kind := .power, who := "Commandant", what := "establish, accept, operate, maintain and support Museum in New London", scope := "New London, Connecticut", quote := "may establish, accept, operate, maintain and" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s334», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "expend Coast Guard appropriated funds on Museum activities", refs := [⟨UsLaw.Usc.T14.«s334», "b/1", some 2⟩, ⟨UsLaw.Usc.T14.«s334», "b/2", some 3⟩, ⟨UsLaw.Usc.T14.«s334», "b/3", some 4⟩], quote := "may expend funds appropriated to the Coast" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s334», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s334», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s334», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s334», "c", some 5⟩, rules := [{ kind := .duty, who := "Commandant", what := "submit Museum funding plan to congressional committees", when := "not later than 2 years after enactment; at least 90 days before accepting Museum", refs := [⟨UsLaw.Usc.T14.«s334», "a", some 0⟩, ⟨UsLaw.Usc.T14.«s334», "f", some 18⟩, ⟨UsLaw.Usc.T14.«s334», "c/1", some 6⟩, ⟨UsLaw.Usc.T14.«s334», "c/2", some 7⟩, ⟨UsLaw.Usc.T14.«s334», "c/3", some 8⟩, ⟨UsLaw.Usc.T14.«s334», "c/4", some 9⟩], quote := "shall submit to the Committee on Commerce," }] },
-      { loc := ⟨UsLaw.Usc.T14.«s334», "c/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s334», "c/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s334», "c/3", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s334», "c/4", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s334», "d", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s334», "d/1", some 11⟩, rules := [{ kind := .permission, who := "Association", what := "construct Museum described in subsection (a)", refs := [⟨UsLaw.Usc.T14.«s334», "a", some 0⟩, ⟨UsLaw.Usc.T14.«s334», "i/2", some 27⟩], quote := "The Association may construct the Museum" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s334», "d/2", some 12⟩, rules := [{ kind := .duty, who := "Association", what := "design and construct Museum in compliance with International Building Code 2018", scope := "Federal land", refs := [⟨UsLaw.Usc.T14.«s334», "a", some 0⟩], quote := "The Museum shall be designed and constructed" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s334», "e", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s334», "e/1", some 14⟩, rules := [{ kind := .power, who := "Commandant", what := "license Federal land to Association to construct Museum", refs := [⟨UsLaw.Usc.T14.«s334», "a", some 0⟩, ⟨UsLaw.Usc.T14.«s334», "i/2", some 27⟩], quote := "license Federal land to the Association for" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s334», "e/2/A", some 16⟩, rules := [{ kind := .power, who := "Commandant", what := "lease Museum from Association at nominal charge", refs := [⟨UsLaw.Usc.T14.«s334», "a", some 0⟩, ⟨UsLaw.Usc.T14.«s334», "i/2", some 27⟩], quote := "lease the Museum from the Association for" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s334», "e/2/B", some 17⟩, rules := [{ kind := .power, who := "Commandant", what := "authorize Association to generate revenue from Museum use", refs := [⟨UsLaw.Usc.T14.«s334», "a", some 0⟩, ⟨UsLaw.Usc.T14.«s334», "i/2", some 27⟩], quote := "authorize the Association to generate revenue from" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s334», "f", some 18⟩, rules := [{ kind := .duty, who := "Commandant", what := "accept Museum and vest title in United States", cond := ["f/1", "f/2"], when := "not earlier than 90 days after plan submission", refs := [⟨UsLaw.Usc.T14.«s334», "c", some 5⟩, ⟨UsLaw.Usc.T14.«s334», "d", some 10⟩, ⟨UsLaw.Usc.T14.«s334», "f/1", some 19⟩, ⟨UsLaw.Usc.T14.«s334», "f/2", some 20⟩], quote := "shall accept the Museum from the Association" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s334», "f/1", some 19⟩, rules := [{ kind := .duty, who := "Association", what := "demonstrate Museum meets design and construction requirements", refs := [⟨UsLaw.Usc.T14.«s334», "d", some 10⟩, ⟨UsLaw.Usc.T14.«s334», "f", some 18⟩], quote := "the Association demonstrates, in a manner" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s334», "f/2", some 20⟩, rules := [{ kind := .duty, who := "Association", what := "satisfy all financial obligations incident to Museum", refs := [⟨UsLaw.Usc.T14.«s334», "f", some 18⟩], quote := "all financial obligations of the Association incident" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s334», "g", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s334», "g/1", some 22⟩, rules := [{ kind := .power, who := "Secretary", what := "solicit and accept services related to Museum activities", refs := [⟨UsLaw.Usc.T14.«s334», "b", some 1⟩], quote := "solicit and accept such services; and" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s334», "g/2", some 23⟩, rules := [{ kind := .power, who := "Secretary", what := "contract or enter memoranda of agreement for Museum services", refs := [⟨UsLaw.Usc.T14.«s334», "b", some 1⟩], quote := "enter into contracts or memoranda of agreement" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s334», "h", some 24⟩, rules := [{ kind := .prohibition, who := "Commandant", what := "establish Museum except as set forth in this section", quote := "The Commandant may not establish a Museum" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s334», "i", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s334», "i/1", some 26⟩, rules := [{ kind := .definition, who := "Museum", what := "National Coast Guard Museum", quote := "The term “Museum” means the National" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s334», "i/2", some 27⟩, rules := [{ kind := .definition, who := "Association", what := "National Coast Guard Museum Association", quote := "The term “Association” means the National" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
-
-noncomputable def c_s335 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s335»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T14.«s335», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s335», "a/1", some 1⟩, rules := [{ kind := .definition, who := "environment, facility, person, release, removal, remedial, and response", what := "defined by section 101 CERCLA", refs := [⟨UsLaw.Usc.T42.«s9601», "", none⟩], quote := "have the same meaning they have" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s335», "a/2", some 2⟩, rules := [{ kind := .definition, who := "hazardous substance", what := "CERCLA section 101 definition plus FWPCA section 311 oil", refs := [⟨UsLaw.Usc.T42.«s9601», "", none⟩, ⟨UsLaw.Usc.T33.«s1321», "", none⟩], quote := "hazardous substance” has the same meaning" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s335», "a/3", some 3⟩, rules := [{ kind := .definition, who := "pollutant", what := "defined by section 502 FWPCA", refs := [⟨UsLaw.Usc.T33.«s1362», "", none⟩], quote := "pollutant” has the same meaning it" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s335», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s335», "b/1", some 5⟩, rules := [{ kind := .duty, who := "Secretary", what := "carry out environmental compliance and restoration program", scope := "current and former Coast Guard facilities", quote := "Secretary shall carry out a program" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s335», "b/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s335», "b/2/A", some 7⟩, rules := [{ kind := .purpose, who := "Program", what := "identify, investigate, clean up hazardous substance contamination", quote := "Identifying, investigating, and cleaning up contamination" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s335», "b/2/B", some 8⟩, rules := [{ kind := .purpose, who := "Program", what := "correct environmental damage posing imminent substantial danger", quote := "Correcting other environmental damage that poses" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s335», "b/2/C", some 9⟩, rules := [{ kind := .purpose, who := "Program", what := "demolish and remove unsafe buildings and structures", quote := "Demolishing and removing unsafe buildings" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s335», "b/2/D", some 10⟩, rules := [{ kind := .purpose, who := "Program", what := "prevent contamination at current Coast Guard facilities", quote := "Preventing contamination from hazardous substances" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s335», "b/3/A", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s335», "b/3/A/i", some 13⟩, rules := [{ kind := .duty, who := "Secretary", what := "respond to releases of hazardous substances and pollutants", scope := "owned, leased, or possessed facilities", quote := "respond to releases of hazardous substances" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s335», "b/3/A/ii", some 14⟩, rules := [{ kind := .duty, who := "Secretary", what := "respond to releases of hazardous substances and pollutants", scope := "formerly possessed facilities when contamination occurred", quote := "at each Coast Guard facility the" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s335», "b/3/A/iii", some 15⟩, rules := [{ kind := .duty, who := "Secretary", what := "respond to releases of hazardous substances and pollutants", scope := "vessels owned or operated by Coast Guard", quote := "on each vessel the Coast Guard" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s335», "b/3/B", some 16⟩, rules := [{ kind := .exemption, who := "Secretary", what := "response duty under subparagraph (A) does not apply", cond := ["responsible person responds under CERCLA section 122"], refs := [⟨UsLaw.Usc.T14.«s335», "b/3/A", some 12⟩, ⟨UsLaw.Usc.T42.«s9622», "", none⟩], quote := "does not apply to a removal" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s335», "b/3/C", some 17⟩, rules := [{ kind := .duty, who := "Secretary", what := "pay State permit fees to nongovernmental extent", exc := ["payment is responsibility of private person"], quote := "Secretary shall pay a fee or" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s335», "b/4", some 18⟩, rules := [{ kind := .power, who := "Secretary", what := "agree with agencies or contract with State/local governments", quote := "Secretary may agree with another Federal" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s335», "b/5", some 19⟩, rules := [{ kind := .duty, who := "Coast Guard", what := "apply CERCLA section 119 and indemnify response contractors", refs := [⟨UsLaw.Usc.T42.«s9619», "", none⟩], quote := "Coast Guard shall indemnify response action" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s335», "c", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s335», "c/1", some 21⟩, rules := [{ kind := .effect, who := "appropriated sums", what := "credited to Coast Guard account and available until expended", quote := "credited or transferred to an appropriate" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s335», "c/2", some 22⟩, rules := [{ kind := .permission, who := "Coast Guard", what := "obligate or expend funds from account for functions", quote := "Funds may be obligated or expended" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s335», "c/3", some 23⟩, rules := [{ kind := .duty, who := "President", what := "set forth separately Coast Guard environmental requested amount", when := "proposing annual budget", refs := [⟨UsLaw.Usc.T31.«s1105», "", none⟩], quote := "President shall set forth separately the" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s335», "c/4", some 24⟩, rules := [{ kind := .effect, who := "recovered amounts", what := "credited to Coast Guard account determined by Commandant", refs := [⟨UsLaw.Usc.T42.«s9607», "", none⟩], quote := "credited to an appropriate Coast Guard" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s335», "d", some 25⟩, rules := [{ kind := .duty, who := "Commandant", what := "submit prioritized list of eligible projects to committees", when := "concurrent with President's annual budget submission", quote := "Commandant shall submit to the Committee" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
-
-noncomputable def c_s336 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s336»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T14.«s336», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish unmanned system program under control of Commandant", when := "not later than 2 years after enactment", quote := "Secretary shall establish, under the control" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s336», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s336», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s336», "b/1/A", some 3⟩, rules := [{ kind := .duty, who := "Commandant", what := "retrofit up to 4 boats with autonomous control technology", amt := "up to 4 boats", quote := "Commandant shall conduct a project to" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s336», "b/1/B", some 4⟩, rules := [{ kind := .duty, who := "Commandant", what := "retrofit up to 4 boats with sensors and communication", amt := "up to 4 boats", quote := "sensors and methods of communication as" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s336», "b/2", some 5⟩, rules := [{ kind := .duty, who := "Commandant", what := "collect and evaluate operational data from retrofit", quote := "Commandant shall collect and evaluate field-collected" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s336», "b/3", some 6⟩, rules := [{ kind := .duty, who := "Commandant", what := "provide briefing on project and data evaluation to committees", when := "within 180 days after project completed", quote := "Commandant shall provide to the Committee" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s336», "c", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s336», "c/1", some 8⟩, rules := [{ kind := .definition, who := "unmanned system", what := "includes unmanned aircraft system defined in law", refs := [⟨UsLaw.Usc.T49.«s44801», "", none⟩], quote := "an unmanned aircraft system (as such" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s336», "c/2", some 9⟩, rules := [{ kind := .definition, who := "unmanned system", what := "includes unmanned marine surface system", quote := "an unmanned marine surface system" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s336», "c/3", some 10⟩, rules := [{ kind := .definition, who := "unmanned system", what := "includes unmanned marine subsurface system", quote := "an unmanned marine subsurface system" }] }],
+      { loc := ⟨UsLaw.Usc.T14.«s2538», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2538», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Coast Guard", what := "place notation of covered misconduct conviction/punishment in record", refs := [⟨UsLaw.Usc.T14.«s2539», "", none⟩], quote := "a notation to that effect shall be" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2538», "a/2", some 2⟩, rules := [{ kind := .purpose, who := "Congress", what := "alert commanders to reduce repeat offenses and inform promotion", refs := [⟨UsLaw.Usc.T14.«s2538», "a/1", some 1⟩], quote := "The purpose of the inclusion of information" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2538», "a/2/A", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2538», "a/2/B", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2538», "a/3", some 5⟩, rules := [{ kind := .prohibition, who := "Coast Guard", what := "place notation in restricted section of personnel service record", refs := [⟨UsLaw.Usc.T14.«s2538», "a/1", some 1⟩], quote := "A notation under paragraph (1) may not" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2538», "a/4", some 6⟩, rules := [{ kind := .right, who := "member of Coast Guard", what := "challenge or appeal placement or location of notation", refs := [⟨UsLaw.Usc.T14.«s2538», "a/1", some 1⟩], quote := "Nothing in this subsection may be construed" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2538», "b", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2538», "b/1", some 8⟩, rules := [{ kind := .duty, who := "commanding officer", what := "review history of covered misconduct in record of member", refs := [⟨UsLaw.Usc.T14.«s2538», "b/2", some 9⟩], quote := "the commanding officer of a unit or" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2538», "b/2", some 9⟩, rules := [{ kind := .definition, who := "covered member", what := "Coast Guard member having history of covered misconduct offenses", refs := [⟨UsLaw.Usc.T14.«s2538», "b/1", some 8⟩, ⟨UsLaw.Usc.T14.«s2539», "", none⟩], quote := "means a member of the Coast Guard" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2538», "c", some 10⟩, rules := [{ kind := .duty, who := "Commandant", what := "establish procedures to review military record for civilian suitability", quote := "the Commandant shall establish procedures that are" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
-noncomputable def c_s337 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s337»,
+noncomputable def c_s2539 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2539»,
     items := [
-      { loc := ⟨UsLaw.Usc.T14.«s337», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "establish and maintain Junior Reserve Officers' Training Corps units", quote := "Secretary of the department in which" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s337», "b", some 1⟩, rules := [{ kind := .effect, who := "chapter 102 of title 10", what := "applies to Coast Guard Junior Reserve Officers' Training Corps", exc := ["subsection (d) applies"], refs := [⟨UsLaw.Usc.T14.«s337», "d", some 5⟩], quote := "chapter 102 of title 10 shall apply" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s337», "b/1", some 2⟩, rules := [{ kind := .effect, who := "military department reference", what := "treated as department in which Coast Guard is operating", quote := "treated as a reference to the" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s337», "b/2", some 3⟩, rules := [{ kind := .effect, who := "Secretary reference", what := "treated as Secretary of department Coast Guard is in", quote := "treated as a reference to the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s337», "c", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "maintain Junior Reserve Officers' Training Corps in each district", when := "beginning December 31, 2025", amt := "not fewer than 1 per district", quote := "Secretary of the department in which" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s337», "d", some 5⟩, rules := [{ kind := .exemption, who := "unit", what := "chapter 102 requirements do not apply", cond := ["established before enactment", "unless Secretary determines appropriate"], quote := "requirements of chapter 102 of title" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+      { loc := ⟨UsLaw.Usc.T14.«s2539», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2539», "1", some 0⟩, rules := [{ kind := .definition, who := "covered misconduct", what := "rape and sexual assault under 10 USC 920(a),(b)", quote := "rape and sexual assault, as described in" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2539», "2", some 1⟩, rules := [{ kind := .definition, who := "covered misconduct", what := "sexual harassment under EO 14062 and UCMJ article 134", quote := "sexual harassment, as described in Executive Order" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2539», "3", some 2⟩, rules := [{ kind := .definition, who := "covered misconduct", what := "abusive and aggravated sexual contact under 10 USC 920(c),(d)", quote := "abusive sexual contact and aggravated sexual contact" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2539», "4", some 3⟩, rules := [{ kind := .definition, who := "covered misconduct", what := "wrongful broadcast, dissemination, or creation of content", refs := [⟨UsLaw.Usc.T10.«s917a», "", none⟩, ⟨UsLaw.Usc.T10.«s920c», "", none⟩], quote := "wrongful broadcast, dissemination, or creation of" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2539», "5", some 4⟩, rules := [{ kind := .definition, who := "covered misconduct", what := "child pornography offenses under UCMJ article 134", quote := "the child pornography offenses as described in" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2539», "6", some 5⟩, rules := [{ kind := .definition, who := "covered misconduct", what := "rape of child, sexual misconduct, and stalking", refs := [⟨UsLaw.Usc.T10.«s920b», "", none⟩, ⟨UsLaw.Usc.T10.«s920c», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s930», "", none⟩], quote := "rape and sexual assault of a child" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2539», "7", some 6⟩, rules := [{ kind := .definition, who := "covered misconduct", what := "domestic violence under UCMJ article 128b", quote := "domestic violence, as described in" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s338 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s338»,
+noncomputable def c_s2701 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2701»,
     items := [
-      { loc := ⟨UsLaw.Usc.T14.«s338», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s338», "1", some 0⟩, rules := [{ kind := .duty, who := "Commandant", what := "notify committees 180 days before redistricting Coast Guard Districts", when := "at least 180 days before implementing", quote := "Commandant shall notify the Committee on" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s338», "2", some 1⟩, rules := [{ kind := .duty, who := "Commandant", what := "notify committees 180 days before transferring district personnel/equipment", when := "at least 180 days before transferring", amt := "more than 10 percent", quote := "permanently transferring more than 10 percent" }] }],
+      { loc := ⟨UsLaw.Usc.T14.«s2701», "", none⟩, rules := [{ kind := .permission, who := "Coast Guard", what := "expend operations and support funds for recruiting activities", refs := [⟨UsLaw.Usc.T14.«s2701», "1", some 0⟩, ⟨UsLaw.Usc.T14.«s2701», "2", some 1⟩], quote := "The Coast Guard may expend operations and" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2701», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2701», "2", some 1⟩, rules := [] }],
     worded := [none, some 0, some 1] }
 
-noncomputable def c_s339 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s339»,
+noncomputable def c_s2702 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2702»,
     items := [
-      { loc := ⟨UsLaw.Usc.T14.«s339», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "ensure prevention and response career paths are identified and published", quote := "Secretary, acting through the Commandant, shall" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s339», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s339», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Coast Guard officer, member, or civilian", what := "have qualification equivalent to recognized classification society position", cond := ["assigned as marine inspector"], refs := [⟨UsLaw.Usc.T46.«s3316», "", none⟩], quote := "marine inspector shall have the training" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s339», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Coast Guard officer, member, or civilian", what := "have investigation training, experience, and qualifications", cond := ["assigned as marine casualty investigator"], quote := "marine casualty investigator shall have the" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s339», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s339», "b/3/A", some 5⟩, rules := [{ kind := .duty, who := "Coast Guard officer, member, or civilian", what := "have knowledge, skill, practical experience in commercial vessel construction/operation", cond := ["assigned as marine safety engineer"], quote := "marine safety engineer shall have knowledge" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s339», "b/3/B", some 6⟩, rules := [{ kind := .duty, who := "Coast Guard officer, member, or civilian", what := "have knowledge and experience judging vessel character, stability, safety", cond := ["assigned as marine safety engineer"], quote := "judging the character, strength, stability, and" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s339», "b/3/C", some 7⟩, rules := [{ kind := .duty, who := "Coast Guard officer, member, or civilian", what := "have knowledge and experience in vessel personnel qualifications", cond := ["assigned as marine safety engineer"], quote := "the qualifications and training of vessel" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s339», "b/4", some 8⟩, rules := [{ kind := .duty, who := "Coast Guard officer, member, or civilian", what := "have knowledge, skill, practical experience in maritime transportation management", cond := ["assigned as waterways operations manager"], quote := "waterways operations manager shall have knowledge" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s339», "b/5", some 9⟩, rules := [{ kind := .duty, who := "Coast Guard officer, member, or civilian", what := "have knowledge, skill, practical experience in port safety/security", cond := ["assigned as port/facility safety specialist"], quote := "port and facility safety and security" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s339», "c", some 10⟩, rules := [{ kind := .duty, who := "individual", what := "serve minimum one-year apprenticeship", exc := ["Commandant authorizes shorter period"], amt := "at least 1 year", quote := "individual in training to become a" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s339», "d", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s339», "d/1", some 12⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide qualifications, assignment history, tenure in management information system", quote := "Secretary, acting through the Commandant, shall establish" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s339», "d/2", some 13⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide military and civilian promotion rates in information system", quote := "Promotion rates for military and civilian" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s339», "e", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s339», "e/1", some 15⟩, rules := [{ kind := .establishment, who := "Chief of Prevention", what := "officer or GS-13 who is qualified marine inspector", scope := "each Coast Guard sector", quote := "There shall be in each Coast" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s339», "e/2", some 16⟩, rules := [{ kind := .establishment, who := "Chief of Prevention", what := "qualified investigator, engineer, manager, or port safety specialist", scope := "each Coast Guard sector", quote := "qualified marine casualty investigator, marine safety" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s339», "f", some 17⟩, rules := [{ kind := .duty, who := "individual", what := "hold letter of qualification of type being certified", cond := ["signing letter of qualification for safety personnel"], quote := "Each individual signing a letter of" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s339», "g", some 18⟩, rules := [{ kind := .establishment, who := "Chief of Response", what := "Lieutenant Commander or GS-13 civilian employee", scope := "each Coast Guard sector", quote := "There shall be in each Coast" }] }],
+      { loc := ⟨UsLaw.Usc.T14.«s2702», "", none⟩, rules := [{ kind := .permission, who := "Coast Guard", what := "expend funds for training personnel and instructional equipment", quote := "The Coast Guard may make expenditures for" }] }],
+    worded := [none] }
+
+noncomputable def c_s2703 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2703»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T14.«s2703», "", none⟩, rules := [{ kind := .power, who := "Commandant", what := "expend up to $50,000 per fiscal year for contingencies", amt := "$50,000 per fiscal year", quote := "The Commandant may expend for contingencies of" }] }],
+    worded := [none] }
+
+noncomputable def c_s2704 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2704»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T14.«s2704», "", none⟩, rules := [{ kind := .permission, who := "Coast Guard", what := "make expenditures for safety, health, and accident prevention", quote := "The Coast Guard may make such expenditures" }] }],
+    worded := [none] }
+
+noncomputable def c_s2706 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2706»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T14.«s2706», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2706», "a", some 0⟩, rules := [{ kind := .right, who := "veteran wartime member", what := "bear official title and wear uniform at ceremonies", when := "not in active service", quote := "any member who has served honorably in" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2706», "b", some 1⟩, rules := [{ kind := .right, who := "retired member", what := "wear uniform of member's rank or rating", quote := "any member on the retired list shall" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s2707 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2707»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T14.«s2707», "", none⟩, rules := [{ kind := .effect, who := "uniform protection laws", what := "apply to protection of Coast Guard uniform identically", quote := "The provisions of law relating to the" }] }],
+    worded := [none] }
+
+noncomputable def c_s2708 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2708»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T14.«s2708», "a", some 0⟩, rules := [{ kind := .permission, who := "Coast Guard", what := "purchase uniforms and related equipment for sale to officers", quote := "The Coast Guard may purchase uniforms, accouterments" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2708», "b", some 1⟩, rules := [{ kind := .permission, who := "Coast Guard", what := "purchase uniform clothing for sale to enlisted and withhold pay", quote := "The Coast Guard may purchase uniform clothing" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2708», "c", some 2⟩, rules := [{ kind := .permission, who := "Coast Guard", what := "provide cash allowance to pregnant officers for maternity uniforms", exc := ["maternity-related uniform items furnished by Coast Guard"], quote := "The Coast Guard may provide a cash" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s2709 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2709»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T14.«s2709», "", none⟩, rules := [{ kind := .permission, who := "Coast Guard", what := "procure and sell designated stores to authorized personnel", quote := "Such stores as the Secretary may designate" }] }],
+    worded := [none] }
+
+noncomputable def c_s2710 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2710»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T14.«s2710», "", none⟩, rules := [{ kind := .procedure, who := "Coast Guard", what := "safely deposit, sell unclaimed effects, and deposit proceeds", when := "unclaimed for 2 years from death", quote := "All moneys, articles of value, papers" }] }],
+    worded := [none] }
+
+noncomputable def c_s2711 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2711»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T14.«s2711», "a", some 0⟩, rules := [{ kind := .permission, who := "Coast Guard", what := "expend funds for apprehension and delivery of deserters", quote := "The Coast Guard may, pursuant to regulations" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2711», "b", some 1⟩, rules := [{ kind := .prohibition, who := "convicted wartime deserter", what := "enlist, be appointed, or commissioned in military service", exc := ["disability removed by board", "restored in war"], quote := "No individual who is convicted by court" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s2712 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2712»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T14.«s2712», "", none⟩, rules := [{ kind := .permission, who := "Coast Guard", what := "offer and pay rewards for apprehension of deserters", quote := "The Coast Guard may offer and pay" }] }],
+    worded := [none] }
+
+noncomputable def c_s2713 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2713»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T14.«s2713», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2713», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish database to record member training applicable to civilian work", quote := "establish a database to record all training" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2713», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "make unclassified training information available to States and employers", quote := "make unclassified information regarding such information" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2713», "b", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "format skill certification so employers can confirm authenticity", quote := "The Secretary shall ensure that a certification" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2713», "c", some 4⟩, rules := [{ kind := .permission, who := "State", what := "request Secretary confirm authenticity of skill certification", quote := "A State may request that the Secretary" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s2731 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2731»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T14.«s2731», "", none⟩, rules := [{ kind := .power, who := "President", what := "delegate award authority to Secretary and make award rules", quote := "The President may delegate to the Secretary" }] }],
+    worded := [none] }
+
+noncomputable def c_s2732 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2732»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T14.«s2732», "", none⟩, rules := [{ kind := .power, who := "President", what := "award medal of honor for gallantry in action", refs := [⟨UsLaw.Usc.T14.«s2732», "1", some 0⟩, ⟨UsLaw.Usc.T14.«s2732», "2", some 1⟩, ⟨UsLaw.Usc.T14.«s2732», "3", some 2⟩], quote := "The President may award, and present" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2732», "1", some 0⟩, rules := [{ kind := .power, who := "President", what := "award Medal of Honor for conspicuous gallantry against US enemy", quote := "while engaged in an action against an" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2732», "2", some 1⟩, rules := [{ kind := .power, who := "President", what := "award Medal of Honor in operations involving foreign force conflict", quote := "while engaged in military operations involving conflict" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2732», "3", some 2⟩, rules := [{ kind := .power, who := "President", what := "award Medal of Honor serving with friendly force in armed conflict", quote := "while serving with friendly foreign forces engaged" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s2733 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2733»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T14.«s2733», "", none⟩, rules := [{ kind := .right, who := "medal of honor recipient", what := "receive one duplicate medal of honor without charge", quote := "An individual awarded a medal of honor" }] }],
+    worded := [none] }
+
+noncomputable def c_s2734 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2734»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T14.«s2734», "", none⟩, rules := [{ kind := .duty, who := "President", what := "provide Medal of Honor Flag to medal recipient", refs := [⟨UsLaw.Usc.T14.«s2732», "", none⟩, ⟨UsLaw.Usc.T14.«s2743», "", none⟩], quote := "The President shall provide for the presentation" }] }],
+    worded := [none] }
+
+noncomputable def c_s2735 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2735»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T14.«s2735», "", none⟩, rules := [{ kind := .power, who := "President", what := "award Coast Guard cross for extraordinary heroism", exc := ["operating under Department of the Navy"], refs := [⟨UsLaw.Usc.T14.«s2735», "1", some 0⟩, ⟨UsLaw.Usc.T14.«s2735», "2", some 1⟩, ⟨UsLaw.Usc.T14.«s2735», "3", some 2⟩], quote := "The President may award a Coast Guard" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2735», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2735», "2", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2735», "3", some 2⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s2736 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2736»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T14.«s2736», "", none⟩, rules := [{ kind := .power, who := "President", what := "present distinguished service medal for exceptionally meritorious service", quote := "The President may present, but not in" }] }],
+    worded := [none] }
+
+noncomputable def c_s2737 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2737»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T14.«s2737», "", none⟩, rules := [{ kind := .power, who := "President", what := "award silver star medal for gallantry in action", exc := ["operating under Department of the Navy"], refs := [⟨UsLaw.Usc.T14.«s2737», "1", some 0⟩, ⟨UsLaw.Usc.T14.«s2737», "2", some 1⟩, ⟨UsLaw.Usc.T14.«s2737», "3", some 2⟩], quote := "The President may award a silver star" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2737», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2737», "2", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2737», "3", some 2⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s2738 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2738»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T14.«s2738», "", none⟩, rules := [{ kind := .power, who := "President", what := "present distinguished flying cross for heroism in aerial flight", quote := "The President may present, but not in" }] }],
+    worded := [none] }
+
+noncomputable def c_s2739 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2739»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T14.«s2739», "", none⟩, rules := [{ kind := .power, who := "President", what := "present Coast Guard medal for non-combat heroism", quote := "The President may present, but not in" }] }],
+    worded := [none] }
+
+noncomputable def c_s2740 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2740»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T14.«s2740», "", none⟩, rules := [{ kind := .power, who := "President", what := "award emblem or insignia for succeeding acts justifying awards", quote := "No more than one Coast Guard cross" }] }],
+    worded := [none] }
+
+noncomputable def c_s2741 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2741»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T14.«s2741», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2741», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "President", what := "award medal unless within 5 years after deed", quote := "the award is made within five years" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2741», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "President", what := "award medal unless recommended by superior within 3 years", quote := "a statement setting forth the deed or" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2741», "b", some 3⟩, rules := [{ kind := .permission, who := "President", what := "award medal within 2 years after determination if recommendation lost", when := "within two years after determination", refs := [⟨UsLaw.Usc.T14.«s2741», "b/1", some 4⟩, ⟨UsLaw.Usc.T14.«s2741», "b/2", some 5⟩], quote := "a medal of honor, Coast Guard cross" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2741», "b/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2741», "b/2", some 5⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s2742 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2742»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T14.«s2742», "", none⟩, rules := [{ kind := .prohibition, who := "President", what := "award medal to individual whose subsequent service was not honorable", quote := "No medal of honor, Coast Guard cross" }] }],
+    worded := [none] }
+
+noncomputable def c_s2743 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2743»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T14.«s2743», "", none⟩, rules := [{ kind := .permission, who := "President", what := "make posthumous award within 5 years to representative", when := "within 5 years from act", quote := "the award may be made and presented" }] }],
+    worded := [none] }
+
+noncomputable def c_s2744 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2744»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T14.«s2744», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "award gold or silver Life-saving medal for rescue", refs := [⟨UsLaw.Usc.T14.«s2744», "a/1", some 1⟩, ⟨UsLaw.Usc.T14.«s2744», "a/2", some 2⟩], quote := "The Secretary may, under regulations prescribed" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2744», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Life-saving medal", what := "medal is gold if rescue risks life with heroic daring", quote := "the medal shall be of gold" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2744», "a/2", some 2⟩, rules := [{ kind := .effect, who := "Life-saving medal", what := "medal is silver if rescue shows signal exertion", quote := "the medal shall be of silver" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2744», "b", some 3⟩, rules := [{ kind := .effect, who := "Life-saving medal eligibility", what := "rescue must occur in US waters or involve US party", quote := "In order for an individual to be" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2744», "c", some 4⟩, rules := [{ kind := .power, who := "Secretary", what := "award additional bar in lieu of second medal", quote := "No individual shall receive more than one" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s2745 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2745»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T14.«s2745», "", none⟩, rules := [{ kind := .duty, who := "Secretary", what := "replace lost, stolen, or destroyed medal without charge or cost-recovery", quote := "such medal, or bar, emblem, or" }] }],
+    worded := [none] }
+
+noncomputable def c_s2746 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2746»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T14.«s2746», "", none⟩, rules := [{ kind := .permission, who := "Coast Guard personnel", what := "receive medals authorized under other provisions of law", quote := "Coast Guard personnel, notwithstanding the provisions" }] }],
+    worded := [none] }
+
+noncomputable def c_s2747 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2747»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T14.«s2747», "", none⟩, rules := [{ kind := .power, who := "Coast Guard", what := "award trophies, badges, and cash prizes for excellence", quote := "The Coast Guard may award trophies, badges" }] }],
+    worded := [none] }
+
+noncomputable def c_s2748 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2748»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T14.«s2748», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "present a United States flag to member", when := "upon release for retirement", quote := "the Secretary shall present a United States" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2748», "b", some 1⟩, rules := [{ kind := .exemption, who := "member", what := "not eligible for presentation of a flag", cond := ["previously presented flag under this section or other law"], refs := [⟨UsLaw.Usc.T14.«s2748», "a", some 0⟩], quote := "member is not eligible for a presentation" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2748», "c", some 2⟩, rules := [{ kind := .effect, who := "recipient", what := "presentation of a flag shall be at no cost", quote := "shall be at no cost to the recipient" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s2761 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2761»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T14.«s2761», "", none⟩, rules := [{ kind := .permission, who := "Secretary", what := "furnish discharged individual civilian clothing and monetary allowance", cond := ["discharged pursuant to court-martial sentence", "would not otherwise have clothing or funds"], amt := "<= $25", quote := "Secretary may furnish individuals discharged pursuant" }] }],
+    worded := [none] }
+
+noncomputable def c_s2762 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2762»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T14.«s2762», "", none⟩, rules := [{ kind := .permission, who := "officer or cadet of the Coast Guard", what := "be paid actual expenses", cond := ["assigned shore patrol duty away from vessel"], quote := "may be paid his actual expenses" }] }],
+    worded := [none] }
+
+noncomputable def c_s2763 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2763»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T14.«s2763», "", none⟩, rules := [{ kind := .permission, who := "Secretary", what := "grant compensatory absence from duty", cond := ["serving at isolated duty stations", "conditions result in confinement or continuous duty"], quote := "Secretary may grant compensatory absence from duty" }] }],
+    worded := [none] }
+
+noncomputable def c_s2764 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2764»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T14.«s2764», "", none⟩, rules := [{ kind := .effect, who := "member", what := "monetary allowance available in place of transportation", cond := ["participates in designated program for privately owned/rental vehicle"], quote := "shall be available hereafter to pay a monetary" }] }],
+    worded := [none] }
+
+noncomputable def c_s2765 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2765»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T14.«s2765», "", none⟩, rules := [{ kind := .power, who := "Coast Guard", what := "authorize retroactive payment of pay and allowances", cond := ["entitlement delayed in vesting solely by error or oversight"], quote := "Coast Guard may authorize retroactive payment" }] }],
+    worded := [none] }
+
+noncomputable def c_s2766 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2766»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T14.«s2766», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "require travel allowances disbursed directly to card issuer", amt := "<= authorized travel expenses", quote := "Secretary may require that travel or transportation" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2766», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "establish requirements for deduction or withholding of pay", refs := [⟨UsLaw.Usc.T10.«s2784a», "", none⟩], quote := "Secretary may also establish requirements similar" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s2767 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2767»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T14.«s2767», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2767», "1", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "reimburse reasonable travel expenses of covered beneficiary", cond := ["covered beneficiary resides on certain island", "referred by primary care to specialty care provider"], refs := [⟨UsLaw.Usc.T10.«s1072», "2", some 1⟩, ⟨UsLaw.Usc.T10.«s1074i», "b", some 1⟩], quote := "Secretary shall reimburse the reasonable travel expenses" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2767», "2", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "reimburse reasonable travel expenses of covered beneficiary", cond := ["covered beneficiary resides on certain island", "manager determines required provider not on island"], refs := [⟨UsLaw.Usc.T10.«s1072», "2", some 1⟩, ⟨UsLaw.Usc.T10.«s1072», "7", some 32⟩], quote := "Secretary shall reimburse the reasonable travel expenses" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s2768 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2768»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T14.«s2768», "", none⟩, rules := [{ kind := .duty, who := "Commandant", what := "conduct annual audit of pay and allowances of transferred members", when := "completed by end of calendar year", quote := "Commandant shall conduct each calendar year an audit" }] }],
+    worded := [none] }
+
+noncomputable def c_s2769 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2769»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T14.«s2769», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "have remitted or cancelled individual's indebtedness", cond := ["incurred while member of Coast Guard", "remitting or cancelling in best interest of US"], refs := [⟨UsLaw.Usc.T14.«s2769», "1", some 0⟩, ⟨UsLaw.Usc.T14.«s2769», "2", some 1⟩], quote := "Secretary may have remitted or cancelled" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2769», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2769», "2", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s2770 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2770»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T14.«s2770», "", none⟩, rules := [{ kind := .permission, who := "Coast Guard personnel", what := "be assigned for special instruction and have expenses defrayed", quote := "personnel may be assigned for special instruction" }] }],
+    worded := [none] }
+
+noncomputable def c_s2771 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2771»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T14.«s2771», "", none⟩, rules := [{ kind := .permission, who := "Coast Guard personnel", what := "be directed to attend meetings and be reimbursed expenses", quote := "personnel may be directed to attend meetings" }] }],
+    worded := [none] }
+
+noncomputable def c_s2772 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2772»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T14.«s2772», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2772», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2772», "a/1/A", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "repay loan under part B of title IV", quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2772», "a/1/B", some 3⟩, rules := [{ kind := .power, who := "Secretary", what := "repay loan under part D of title IV", quote := "any loan made under part D" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2772», "a/1/C", some 4⟩, rules := [{ kind := .power, who := "Secretary", what := "repay loan under part E of title IV", quote := "any loan made under part E" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2772», "a/1/D", some 5⟩, rules := [{ kind := .power, who := "Secretary", what := "repay educational loan made by specified lenders", refs := [⟨UsLaw.Usc.T14.«s2772», "a/1/D/i", some 6⟩, ⟨UsLaw.Usc.T14.«s2772», "a/1/D/ii", some 7⟩, ⟨UsLaw.Usc.T14.«s2772», "a/1/D/iii", some 8⟩, ⟨UsLaw.Usc.T14.«s2772», "a/1/D/iv", some 9⟩], quote := "any loan incurred for educational purposes" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2772», "a/1/D/i", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2772», "a/1/D/ii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2772», "a/1/D/iii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2772», "a/1/D/iv", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2772», "a/2", some 10⟩, rules := [{ kind := .procedure, who := "Secretary", what := "repay loan based on each complete year of service", quote := "Repayment of any such loan shall be made" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2772», "a/3", some 11⟩, rules := [{ kind := .power, who := "Secretary", what := "repay loans for active duty service in specified specialty", refs := [⟨UsLaw.Usc.T14.«s2772», "a/1", some 1⟩], quote := "Secretary may repay loans described in paragraph (1)" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2772», "b", some 12⟩, rules := [{ kind := .effect, who := "borrower", what := "portion of loan repaid is greater of 33-1/3% or $1,500 yearly", amt := "33.333% or $1,500", refs := [⟨UsLaw.Usc.T14.«s2772», "a", some 0⟩], quote := "portion or amount of a loan that may" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2772», "c", some 13⟩, rules := [{ kind := .effect, who := "borrower", what := "interest on remainder of loan accrues and is paid", quote := "interest on the remainder of such loan shall" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2772», "d", some 14⟩, rules := [{ kind := .effect, who := "section", what := "does not authorize refunding any repayment of a loan", quote := "Nothing in this section shall be construed to" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2772», "e", some 15⟩, rules := [{ kind := .right, who := "individual", what := "eligible for fractional loan repayment upon qualifying transfer", refs := [⟨UsLaw.Usc.T14.«s2772», "a/3", some 11⟩, ⟨UsLaw.Usc.T10.«s2171», "a/2", some 10⟩, ⟨UsLaw.Usc.T10.«s2171», "g", some 16⟩], quote := "shall be eligible to have repaid a portion" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2772», "f", some 16⟩, rules := [{ kind := .duty, who := "Secretary", what := "prescribe schedule for allocation of funds", cond := ["funds insufficient for eligible repayments"], refs := [⟨UsLaw.Usc.T14.«s2772», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s2171», "", none⟩], quote := "Secretary shall prescribe a schedule for the allocation" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2772», "g", some 17⟩, rules := [{ kind := .effect, who := "member of the Coast Guard", what := "subject to repayment provisions upon failure to complete service", exc := ["individual described in subsection (e) transferring under referenced section"], refs := [⟨UsLaw.Usc.T14.«s2772», "e", some 15⟩, ⟨UsLaw.Usc.T10.«s2171», "", none⟩, ⟨UsLaw.Usc.T37.«s303a», "e", some 9⟩, ⟨UsLaw.Usc.T37.«s373», "", none⟩], quote := "shall be subject to the repayment provisions" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2772», "h", some 18⟩, rules := [{ kind := .power, who := "Secretary", what := "prescribe procedures for implementing this section", quote := "Secretary may prescribe procedures for implementing this" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
 
-noncomputable def c_s501 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s501»,
+noncomputable def c_s2773 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2773»,
     items := [
-      { loc := ⟨UsLaw.Usc.T14.«s501», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s501», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "establish, consolidate, change limits of, or discontinue districts", quote := "establish, change the limits of, consolidate" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s501», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "arrange with military department Secretaries for member instruction/training", quote := "arrange with the Secretaries of the" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s501», "c", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "construct or cause construction of shore establishments", quote := "construct, or cause to be constructed" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s501», "d", some 3⟩, rules := [{ kind := .power, who := "Secretary", what := "acquire, design, construct, accept, and dispose of vessels/aircraft/systems", refs := [⟨UsLaw.Usc.T40.«s101», "", none⟩, ⟨UsLaw.Usc.T41.«s101», "", none⟩], quote := "design or cause to be designed" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s501», "e", some 4⟩, rules := [{ kind := .power, who := "Secretary", what := "acquire land or interests in land, including gifts", quote := "acquire land or interests in land" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s501», "f", some 5⟩, rules := [{ kind := .power, who := "Secretary", what := "exchange land or interests in land in payment", quote := "exchange land or interests in land" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s501», "g", some 6⟩, rules := [{ kind := .power, who := "Secretary", what := "exercise Commandant's title powers when Secretary deems appropriate", quote := "exercise any of the powers vested" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s501», "h", some 7⟩, rules := [{ kind := .power, who := "Secretary", what := "do all things necessary to carry out title purposes", quote := "do any and all things necessary" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+      { loc := ⟨UsLaw.Usc.T14.«s2773», "a", some 0⟩, rules := [{ kind := .right, who := "enlisted members, civilian officers and crews, and working parties", what := "allowed ration or commutation thereof in money", quote := "shall be allowed a ration or commutation thereof" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2773», "b", some 1⟩, rules := [{ kind := .procedure, who := "Secretary", what := "pay money for commuted rations on proper vouchers", quote := "Money for commuted rations shall be paid" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2773», "c", some 2⟩, rules := [{ kind := .permission, who := "designated officer", what := "deposit commuted ration money in insured depositories or banks", quote := "may be deposited in general or limited depositories" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2773», "d", some 3⟩, rules := [{ kind := .prohibition, who := "individual", what := "not allowed ration or commutation if receiving subsistence allowance", quote := "no ration or commutation thereof shall be allowed" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s502 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s502»,
+noncomputable def c_s2774 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2774»,
     items := [
-      { loc := ⟨UsLaw.Usc.T14.«s502», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "confer or impose statutory powers and duties upon Commandant", quote := "authorized to confer or impose upon" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s502», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "promulgate regulations and orders to carry out applicable laws", quote := "Secretary may promulgate such regulations and" }] }],
+      { loc := ⟨UsLaw.Usc.T14.«s2774», "", none⟩, rules := [{ kind := .permission, who := "authorized messes", what := "purchase ration supplies with cash at not less than invoice", quote := "Ration supplies may be purchased by the cabin" }] }],
+    worded := [none] }
+
+noncomputable def c_s2775 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2775»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T14.«s2775», "", none⟩, rules := [{ kind := .permission, who := "Coast Guard", what := "furnish aircraft flight ration in kind during flight operations", exc := ["individual in travel status or granted per diem"], quote := "There may be furnished to officers, enlisted" }] }],
+    worded := [none] }
+
+noncomputable def c_s2776 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2776»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T14.«s2776», "", none⟩, rules := [{ kind := .permission, who := "Commandant", what := "pay sum upon discharge for good of service", cond := ["individual would otherwise be without funds"], amt := "<= $25", quote := "may, upon discharge, be paid a sum" }] }],
+    worded := [none] }
+
+noncomputable def c_s2777 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2777»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T14.«s2777», "", none⟩, rules := [{ kind := .permission, who := "Coast Guard", what := "furnish clothing and subsistence to destitute shipwrecked individuals", quote := "Coast Guard may furnish clothing and subsistence" }] }],
+    worded := [none] }
+
+noncomputable def c_s2778 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2778»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T14.«s2778», "", none⟩, rules := [{ kind := .power, who := "Commandant", what := "advance public funds to personnel for emergency shore duty", amt := "<= reasonable estimate of actual expenditures", quote := "Commandant, under regulations prescribed by the Secretary, may" }] }],
+    worded := [none] }
+
+noncomputable def c_s2779 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2779»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T14.«s2779», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "provide transportation to and from employment at reasonable fares", cond := ["necessary for effective conduct of Coast Guard affairs"], quote := "he may, at reasonable rates of fare" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2779», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Coast Guard", what := "provide transportation", exc := ["other facilities inadequate, effort made, and service efficient"], refs := [⟨UsLaw.Usc.T14.«s2779», "a", some 0⟩, ⟨UsLaw.Usc.T14.«s2779», "b/1", some 2⟩, ⟨UsLaw.Usc.T14.«s2779», "b/2", some 3⟩, ⟨UsLaw.Usc.T14.«s2779», "b/3", some 4⟩], quote := "Transportation may not be provided under subsection (a)" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2779», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2779», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2779», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2779», "c", some 5⟩, rules := [{ kind := .power, who := "Secretary", what := "buy, lease, charter, maintain, operate, or pool transportation equipment", refs := [⟨UsLaw.Usc.T14.«s2779», "a", some 0⟩, ⟨UsLaw.Usc.T14.«s2779», "c/1", some 6⟩, ⟨UsLaw.Usc.T14.«s2779», "c/2", some 7⟩, ⟨UsLaw.Usc.T14.«s2779», "c/3", some 8⟩], quote := "To provide transportation under subsection (a), the" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2779», "c/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2779», "c/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2779», "c/3", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2779», "d", some 9⟩, rules := [{ kind := .duty, who := "Secretary", what := "cover fares and proceeds into Treasury as miscellaneous receipts", refs := [⟨UsLaw.Usc.T14.«s2779», "a", some 0⟩, ⟨UsLaw.Usc.T14.«s2779», "c/3", some 8⟩], quote := "shall be covered into the Treasury as miscellaneous" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s2901 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2901»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T14.«s2901», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2901», "1", some 0⟩, rules := [{ kind := .power, who := "Commandant", what := "establish office for family policies, programs, and activities", quote := "to establish an office for the purpose" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2901», "2", some 1⟩, rules := [{ kind := .power, who := "Commandant", what := "implement and oversee family policies, programs, and activities", refs := [⟨UsLaw.Usc.T14.«s2901», "1", some 0⟩], quote := "to implement and oversee policies, programs, and" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2901», "3", some 2⟩, rules := [{ kind := .power, who := "Commandant", what := "perform other duties considered necessary", quote := "to perform such other duties as the Commandant" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s2902 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2902»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T14.«s2902», "a", some 0⟩, rules := [{ kind := .power, who := "Commandant", what := "survey Coast Guard members, retirees, families, and survivors", refs := [⟨UsLaw.Usc.T14.«s2902», "a/1", some 1⟩, ⟨UsLaw.Usc.T14.«s2902», "a/2", some 2⟩, ⟨UsLaw.Usc.T14.«s2902», "a/3", some 3⟩, ⟨UsLaw.Usc.T14.«s2902», "a/4", some 4⟩], quote := "Commandant, in order to determine the effectiveness" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2902», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2902», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2902», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2902», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2902», "b", some 5⟩, rules := [{ kind := .effect, who := "individual", what := "participation in survey shall be voluntary", refs := [⟨UsLaw.Usc.T14.«s2902», "a", some 0⟩], quote := "Participation in any survey conducted under subsection (a)" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2902», "c", some 6⟩, rules := [{ kind := .effect, who := "individual surveyed", what := "considered employee of United States for recordkeeping", refs := [⟨UsLaw.Usc.T14.«s2902», "a", some 0⟩, ⟨UsLaw.Usc.T5.«s552a», "", none⟩], quote := "shall be considered an employee of the United" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s2903 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2903»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T14.«s2903», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "carry out adoption expense reimbursement program for members", quote := "Secretary shall carry out a program under which" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2903», "b", some 1⟩, rules := [{ kind := .other, who := "section", what := "covers single parent, infant, intercountry, and special needs adoptions", refs := [⟨UsLaw.Usc.T42.«s673», "c", some 78⟩], quote := "An adoption for which expenses may be reimbursed" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2903», "c", some 2⟩, rules := [{ kind := .procedure, who := "Secretary", what := "pay adoption benefits only after adoption is final", quote := "Benefits paid under this section in the case" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2903», "d", some 3⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "pay benefit for expense paid under other government adoption program", quote := "benefit may not be paid under this section" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2903», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2903», "e/1", some 5⟩, rules := [{ kind := .effect, who := "member of the Coast Guard", what := "adoption expense reimbursement per child limited to $2,000", amt := "<= $2,000", quote := "Not more than $2,000 may be paid" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2903», "e/2", some 6⟩, rules := [{ kind := .effect, who := "member of the Coast Guard", what := "total adoption expense reimbursement limited to $5,000 per calendar year", amt := "<= $5,000", quote := "Not more than $5,000 may be paid" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2903», "f", some 7⟩, rules := [{ kind := .duty, who := "Secretary", what := "prescribe regulations to carry out this section", quote := "Secretary shall prescribe regulations to carry out this" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2903», "g", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2903», "g/1", some 9⟩, rules := [{ kind := .definition, who := "qualifying adoption expenses", what := "reasonable and necessary expenses directly related to legal adoption", exc := ["adopting parent travel", "arranged in violation of law"], refs := [⟨UsLaw.Usc.T14.«s2903», "g/1/A", some 10⟩, ⟨UsLaw.Usc.T14.«s2903», "g/1/B", some 11⟩, ⟨UsLaw.Usc.T14.«s2903», "g/2", some 12⟩, ⟨UsLaw.Usc.T14.«s2903», "g/3", some 17⟩], quote := "The term “qualifying adoption expenses” means reasonable" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2903», "g/1/A", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2903», "g/1/B", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2903», "g/2", some 12⟩, rules := [{ kind := .definition, who := "reasonable and necessary expenses", what := "includes agency fees, placement fees, certain legal fees, and medical expenses", refs := [⟨UsLaw.Usc.T14.«s2903», "g/2/A", some 13⟩, ⟨UsLaw.Usc.T14.«s2903», "g/2/B", some 14⟩, ⟨UsLaw.Usc.T14.«s2903», "g/2/C", some 15⟩, ⟨UsLaw.Usc.T14.«s2903», "g/2/D", some 16⟩, ⟨UsLaw.Usc.T10.«s1044», "", none⟩, ⟨UsLaw.Usc.T10.«s1044a», "", none⟩], quote := "The term “reasonable and necessary expenses” includes—" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2903», "g/2/A", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2903», "g/2/B", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2903», "g/2/C", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2903», "g/2/D", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2903», "g/3", some 17⟩, rules := [{ kind := .definition, who := "qualified adoption agency", what := "State, local, nonprofit voluntary, or other authorized adoption source", refs := [⟨UsLaw.Usc.T14.«s2903», "g/3/A", some 18⟩, ⟨UsLaw.Usc.T14.«s2903», "g/3/B", some 19⟩, ⟨UsLaw.Usc.T14.«s2903», "g/3/C", some 20⟩], quote := "The term “qualified adoption agency” means any" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2903», "g/3/A", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2903», "g/3/B", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2903», "g/3/C", some 20⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
+
+noncomputable def c_s2904 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2904»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T14.«s2904», "a", some 0⟩, rules := [{ kind := .power, who := "Commandant", what := "provide tuition assistance to eligible spouse", refs := [⟨UsLaw.Usc.T14.«s2904», "a/1", some 1⟩, ⟨UsLaw.Usc.T14.«s2904», "a/2", some 2⟩, ⟨UsLaw.Usc.T14.«s2904», "b/1", some 4⟩], quote := "Commandant may provide, subject to the availability" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2904», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2904», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2904», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2904», "b/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2904», "b/1/A", some 5⟩, rules := [{ kind := .definition, who := "eligible spouse", what := "spouse of Coast Guard member on active duty, including transitional compensation", refs := [⟨UsLaw.Usc.T10.«s1059», "", none⟩], quote := "term “eligible spouse” means the spouse of" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2904», "b/1/B", some 6⟩, rules := [{ kind := .exemption, who := "individual", what := "not an eligible spouse", cond := ["legally separated under order/statute", "eligible for military tuition assistance"], refs := [⟨UsLaw.Usc.T14.«s2904», "b/1/B/i", some 7⟩, ⟨UsLaw.Usc.T14.«s2904», "b/1/B/ii", some 8⟩], quote := "term “eligible spouse” does not include an" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2904», "b/1/B/i", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2904», "b/1/B/ii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2904», "b/2", some 9⟩, rules := [{ kind := .definition, who := "portable career", what := "occupation requiring education or training resulting in recognized credential", quote := "term “portable career” includes an occupation that" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s2905 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2905»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T14.«s2905», "a", some 0⟩, rules := [{ kind := .power, who := "Commandant", what := "establish youth sponsorship initiative within any Coast Guard unit", quote := "Commandant is authorized to establish, within any" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2905», "b", some 1⟩, rules := [{ kind := .duty, who := "initiative", what := "provide involvement in Coast Guard community, primarily preteens and teens", refs := [⟨UsLaw.Usc.T14.«s2905», "a", some 0⟩, ⟨UsLaw.Usc.T14.«s2905», "b/1", some 2⟩, ⟨UsLaw.Usc.T14.«s2905», "b/2", some 3⟩], quote := "An initiative established under subsection (a) shall—" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2905», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2905», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2905», "c", some 4⟩, rules := [{ kind := .power, who := "Commandant", what := "provide information on youth programs or contract with nonprofit entities", refs := [⟨UsLaw.Usc.T14.«s2905», "a", some 0⟩, ⟨UsLaw.Usc.T14.«s2905», "c/1", some 5⟩, ⟨UsLaw.Usc.T14.«s2905», "c/2", some 6⟩], quote := "In carrying out an initiative under subsection" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2905», "c/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2905», "c/2", some 6⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s2906 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2906»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T14.«s2906», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "provide primary and secondary schooling for dependents outside continental US", cond := ["local schools unable to provide adequately"], quote := "Secretary may provide, out of funds appropriated" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2906», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "provide transportation of dependents between schools and Coast Guard facility", cond := ["schools not accessible by regular public transportation"], quote := "he may provide, out of funds appropriated" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s504 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s504»,
+noncomputable def c_s2921 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2921»,
     items := [
-      { loc := ⟨UsLaw.Usc.T14.«s504», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s504», "a/1", some 1⟩, rules := [{ kind := .power, who := "Commandant", what := "maintain patrols and ice-breaking facilities", quote := "maintain water, land, and air" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s504», "a/2", some 2⟩, rules := [{ kind := .power, who := "Commandant", what := "manage, maintain, and operate Coast Guard shore establishments", quote := "establish and prescribe the purpose of" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s504», "a/3", some 3⟩, rules := [{ kind := .power, who := "Commandant", what := "assign and transfer vessels, aircraft, equipment, and supplies", quote := "assign vessels, aircraft, vehicles, aids" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s504», "a/4", some 4⟩, rules := [{ kind := .power, who := "Commandant", what := "conduct experiments and investigate plans, devices, and inventions", quote := "conduct experiments and investigate, or cause" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s504», "a/5", some 5⟩, rules := [{ kind := .power, who := "Commandant", what := "conduct investigations or studies assisting Coast Guard performance", quote := "conduct any investigations or studies that" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s504», "a/6", some 6⟩, rules := [{ kind := .power, who := "Commandant", what := "collect, publish, and distribute operational information", quote := "collect, publish, and distribute information" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s504», "a/7", some 7⟩, rules := [{ kind := .power, who := "Commandant", what := "provide specialized training to personnel and eligible spouses", refs := [⟨UsLaw.Usc.T14.«s2904», "", none⟩], quote := "conduct or make available to personnel" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s504», "a/8", some 8⟩, rules := [{ kind := .power, who := "Commandant", what := "acquire, equip, operate, maintain, and dispose of craft", quote := "design or cause to be designed" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s504», "a/9", some 9⟩, rules := [{ kind := .power, who := "Commandant", what := "acquire, accept, maintain, repair, and discontinue aids", quote := "acquire, accept as gift, maintain" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s504», "a/10", some 10⟩, rules := [{ kind := .power, who := "Commandant", what := "equip, operate, maintain, supply, and repair establishments", quote := "equip, operate, maintain, supply, and" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s504», "a/11", some 11⟩, rules := [{ kind := .power, who := "Commandant", what := "establish and maintain shops, depots, and yards", quote := "establish, equip, operate, and maintain" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s504», "a/12", some 12⟩, rules := [{ kind := .power, who := "Commandant", what := "accept and utilize voluntary emergency services", when := "in times of emergency", quote := "accept and utilize, in times of" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s504», "a/13", some 13⟩, rules := [{ kind := .power, who := "Commandant", what := "rent or lease unused Coast Guard real property", exc := ["exceeding five years"], refs := [⟨UsLaw.Usc.T14.«s2946», "", none⟩], quote := "rent or lease, under such terms" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s504», "a/14", some 14⟩, rules := [{ kind := .power, who := "Commandant", what := "grant permits, licenses, easements, and rights-of-way", cond := ["in the public interest"], quote := "grant, under such terms and conditions" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s504», "a/15", some 15⟩, rules := [{ kind := .power, who := "Commandant", what := "manage telephone and telegraph lines and related facilities", quote := "establish, install, abandon, re-establish, reroute" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s504», "a/16", some 16⟩, rules := [{ kind := .power, who := "Commandant", what := "manage radio transmitting and receiving stations", quote := "establish, install, abandon, reestablish, change" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s504», "a/17", some 17⟩, rules := [{ kind := .power, who := "Commandant", what := "provide medical and dental care for entitled personnel", quote := "provide medical and dental care for" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s504», "a/18", some 18⟩, rules := [{ kind := .power, who := "Commandant", what := "accept service of individual ordered to community service", quote := "accept, under terms and conditions the" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s504», "a/19", some 19⟩, rules := [{ kind := .power, who := "Commandant", what := "enter cooperative agreements for natural and historic resources", quote := "enter into cooperative agreements with States" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s504», "a/19/A", some 20⟩, rules := [{ kind := .duty, who := "parties to cooperative agreement", what := "contribute funds or services on a matching basis", refs := [⟨UsLaw.Usc.T14.«s504», "a/19", some 19⟩], quote := "cooperative agreements shall each provide for" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s504», "a/19/B", some 21⟩, rules := [{ kind := .effect, who := "individual providing voluntary services", what := "not considered Federal employee except for injuries and torts", refs := [⟨UsLaw.Usc.T14.«s504», "a/19", some 19⟩], quote := "individual providing voluntary services under this" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s504», "a/20", some 22⟩, rules := [{ kind := .power, who := "Commandant", what := "enter cooperative agreements with agencies and National Academy", quote := "enter into cooperative agreements with other" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s504», "a/21", some 23⟩, rules := [{ kind := .power, who := "Commandant", what := "require member request National Driver Register information", quote := "require that any member of the" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s504», "a/22", some 24⟩, rules := [{ kind := .power, who := "Commandant", what := "provide honorary recognition and pay for awards", quote := "provide for the honorary recognition of" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s504», "a/23", some 25⟩, rules := [{ kind := .power, who := "Commandant", what := "rent or lease commercial vehicles for funeral attendance", quote := "rent or lease, under such terms" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s504», "a/24", some 26⟩, rules := [{ kind := .power, who := "Commandant", what := "make recommendations to Congress relating to Coast Guard", when := "after informing the Secretary", quote := "make such recommendations to the Congress" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s504», "a/25", some 27⟩, rules := [{ kind := .power, who := "Commandant", what := "enter agreements to develop redundant positioning timing system", quote := "enter into cooperative agreements, contracts, and" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s504», "a/26", some 28⟩, rules := [{ kind := .power, who := "Commandant", what := "develop data workflows and processes to enhance operations", quote := "develop data workflows and processes for" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s504», "b/1", some 30⟩, rules := [{ kind := .power, who := "Commandant", what := "lease property up to 20 years", cond := ["described in paragraph (2)"], refs := [⟨UsLaw.Usc.T14.«s504», "a/13", some 13⟩, ⟨UsLaw.Usc.T14.«s504», "b/2", some 31⟩], quote := "lease described in paragraph (2) of" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s504», "b/2", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s504», "b/2/A", some 32⟩, rules := [{ kind := .definition, who := "lease referred to in paragraph (1)", what := "lease to Alumni Association for Alumni Center", refs := [⟨UsLaw.Usc.T14.«s504», "b/1", some 30⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s504», "b/2/B", some 33⟩, rules := [{ kind := .definition, who := "lease referred to in paragraph (1)", what := "lease under cooperative agreement needing over 5 years", refs := [⟨UsLaw.Usc.T14.«s504», "b/1", some 30⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s504», "c", some 34⟩, rules := [{ kind := .duty, who := "individual with highest rank meeting qualifications", what := "serve as principal marine safety advisor to Commandant", refs := [⟨UsLaw.Usc.T14.«s305», "a/3", some 7⟩, ⟨UsLaw.Usc.T14.«s504», "c/1", some 35⟩, ⟨UsLaw.Usc.T14.«s504», "c/2", some 36⟩, ⟨UsLaw.Usc.T14.«s504», "c/3", some 37⟩, ⟨UsLaw.Usc.T14.«s504», "c/4", some 38⟩, ⟨UsLaw.Usc.T14.«s504», "c/5", some 39⟩, ⟨UsLaw.Usc.T14.«s504», "c/6", some 40⟩, ⟨UsLaw.Usc.T14.«s504», "c/7", some 41⟩, ⟨UsLaw.Usc.T14.«s504», "c/8", some 42⟩, ⟨UsLaw.Usc.T14.«s504», "c/9", some 43⟩, ⟨UsLaw.Usc.T14.«s504», "c/10", some 44⟩, ⟨UsLaw.Usc.T14.«s504», "c/11", some 45⟩, ⟨UsLaw.Usc.T14.«s504», "c/12", some 46⟩, ⟨UsLaw.Usc.T14.«s504», "c/13", some 47⟩, ⟨UsLaw.Usc.T14.«s504», "c/14", some 48⟩, ⟨UsLaw.Usc.T14.«s504», "c/15", some 49⟩, ⟨UsLaw.Usc.T14.«s504», "c/16", some 50⟩], quote := "individual with the highest rank who" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s504», "c/1", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s504», "c/2", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s504», "c/3", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s504», "c/4", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s504», "c/5", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s504», "c/6", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s504», "c/7", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s504», "c/8", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s504», "c/9", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s504», "c/10", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s504», "c/11", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s504», "c/12", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s504», "c/13", some 47⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s504», "c/14", some 48⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s504», "c/15", some 49⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s504», "c/16", some 50⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s504», "d", some 51⟩, rules := [{ kind := .effect, who := "Coast Guard authority", what := "not affected by subsection (c)", refs := [⟨UsLaw.Usc.T14.«s504», "c", some 34⟩, ⟨UsLaw.Usc.T14.«s504», "d/1", some 52⟩, ⟨UsLaw.Usc.T14.«s504», "d/2", some 53⟩], quote := "Nothing in subsection (c) affects" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s504», "d/1", some 52⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s504», "d/2", some 53⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s504», "e", some 54⟩, rules := [{ kind := .effect, who := "Coast Guard and operating department", what := "operation and maintenance authority allocated to and vested in", quote := "All authority, including programmatic budget authority" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s504», "f", some 55⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s504», "f/1", some 56⟩, rules := [{ kind := .power, who := "Commandant", what := "lease submerged lands and tidelands without duration limit", refs := [⟨UsLaw.Usc.T14.«s504», "a/13", some 13⟩], quote := "Commandant may lease under subsection (a)(13)" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s504», "f/2", some 57⟩, rules := [{ kind := .prohibition, who := "Commandant", what := "lease submerged lands or tidelands", exc := ["all conditions in subparagraphs (A) through (D) met"], refs := [⟨UsLaw.Usc.T14.«s504», "f/1", some 56⟩, ⟨UsLaw.Usc.T14.«s504», "f/2/A", some 58⟩, ⟨UsLaw.Usc.T14.«s504», "f/2/B", some 59⟩, ⟨UsLaw.Usc.T14.«s504», "f/2/C", some 60⟩, ⟨UsLaw.Usc.T14.«s504», "f/2/D", some 61⟩], quote := "Commandant may lease submerged lands and" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s504», "f/2/A", some 58⟩, rules := [{ kind := .effect, who := "lease of submerged lands or tidelands", what := "must be for cash exclusively", refs := [⟨UsLaw.Usc.T14.«s504», "f/2", some 57⟩], quote := "lease is for cash exclusively" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s504», "f/2/B", some 59⟩, rules := [{ kind := .effect, who := "lease amount", what := "equal to fair market value of leased use", refs := [⟨UsLaw.Usc.T14.«s504», "f/2", some 57⟩], quote := "lease amount is equal to the" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s504», "f/2/C", some 60⟩, rules := [{ kind := .prohibition, who := "lease of submerged lands or tidelands", what := "permit Coast Guard use, support improvements, or obtain goods", refs := [⟨UsLaw.Usc.T14.«s504», "f/2", some 57⟩], quote := "lease does not provide authority to" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s504», "f/2/D", some 61⟩, rules := [{ kind := .duty, who := "Commandant", what := "deposit proceeds in Coast Guard Housing Fund", refs := [⟨UsLaw.Usc.T14.«s504», "f/2", some 57⟩, ⟨UsLaw.Usc.T14.«s2946», "", none⟩], quote := "proceeds from the lease are deposited" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61] }
+      { loc := ⟨UsLaw.Usc.T14.«s2921», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2921», "1", some 0⟩, rules := [{ kind := .definition, who := "child abuse and neglect", what := "meaning given in section 3 of Child Abuse Act", refs := [⟨UsLaw.Usc.T42.«s5101», "", none⟩], quote := "term “child abuse and neglect” has the meaning" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2921», "2", some 1⟩, rules := [{ kind := .definition, who := "child development center employee", what := "civilian employee employed to work in Coast Guard child development center", quote := "term “child development center employee” means a" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2921», "3", some 2⟩, rules := [{ kind := .definition, who := "Coast Guard child development center", what := "facility on Coast Guard property providing child care services", quote := "term “Coast Guard child development center” means" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2921», "4", some 3⟩, rules := [{ kind := .definition, who := "competitive service position", what := "position in the competitive service", refs := [⟨UsLaw.Usc.T5.«s2102», "", none⟩], quote := "term “competitive service position” means a position" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2921», "5", some 4⟩, rules := [{ kind := .definition, who := "family home daycare", what := "home-based child care services provided for member by certified compensated individual", refs := [⟨UsLaw.Usc.T14.«s2921», "5/A", some 5⟩, ⟨UsLaw.Usc.T14.«s2921», "5/B", some 6⟩], quote := "term “family home daycare” means home-based" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2921», "5/A", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2921», "5/B", some 6⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s505 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s505»,
+noncomputable def c_s2922 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2922»,
     items := [
-      { loc := ⟨UsLaw.Usc.T14.«s505», "", none⟩, rules := [{ kind := .duty, who := "Commandant", what := "execute powers and functions subject to Secretary's supervision", quote := "All powers and functions conferred upon" },
-        { kind := .power, who := "Commandant", what := "assign personnel to duty in US and foreign countries", exc := ["without consent of foreign country's government"], quote := "assign personnel of the Coast Guard" },
-        { kind := .power, who := "Commandant", what := "assign duties, authority, and issue rules and orders", quote := "issue rules, orders, and instructions" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Usc.T14.«s2922», "a/1", some 1⟩, rules := [{ kind := .permission, who := "Commandant", what := "make child development services available", quote := "The Commandant may make child development" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2922», "a/1/A", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2922», "a/1/B", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2922», "a/1/C", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2922», "a/1/D", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2922», "a/2", some 6⟩, rules := [{ kind := .effect, who := "child development service benefits", what := "supplement benefits provided under other laws", quote := "shall be in addition to benefits" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2922», "b/1", some 8⟩, rules := [{ kind := .permission, who := "Commandant", what := "use appropriated funds for child development services", quote := "authorized to use appropriated funds available" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2922», "b/2/A", some 10⟩, rules := [{ kind := .power, who := "Commandant", what := "establish fees for child development centers", quote := "authorized to establish, by regulations, fees" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2922», "b/2/B", some 11⟩, rules := [{ kind := .duty, who := "Commandant", what := "base fees on family income and initiative participation", exc := ["Commandant establishes lower rates on case-by-base basis"], refs := [⟨UsLaw.Usc.T14.«s2922», "b/2/A", some 10⟩, ⟨UsLaw.Usc.T14.«s2925», "b", some 6⟩], quote := "Fees to be charged, pursuant to subparagraph" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2922», "b/2/C", some 12⟩, rules := [{ kind := .power, who := "Commandant", what := "collect and expend fees for center services", quote := "authorized to collect and expend fees" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2922», "b/2/D", some 13⟩, rules := [{ kind := .permission, who := "Commandant", what := "discount center fees for additional children", cond := ["active duty member has multiple attending children"], quote := "Commandant may modify the fees to be" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2922», "b/3", some 14⟩, rules := [{ kind := .permission, who := "Commandant", what := "use appropriated funds for family home daycare assistance", quote := "authorized to use appropriated funds available" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2922», "b/4", some 15⟩, rules := [{ kind := .duty, who := "Commandant", what := "maintain two or more housing units for daycare", quote := "Commandant shall ensure that, in a" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2922», "c", some 16⟩, rules := [{ kind := .duty, who := "Secretary", what := "promulgate regulations establishing income-based fees", quote := "Secretary shall promulgate regulations to implement" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
 
-noncomputable def c_s506 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s506»,
+noncomputable def c_s2923 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2923»,
     items := [
-      { loc := ⟨UsLaw.Usc.T14.«s506», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Homeland Security", what := "make prospective payment to Secretary of Defense for care", refs := [⟨UsLaw.Usc.T14.«s506», "a/1", some 1⟩, ⟨UsLaw.Usc.T14.«s506», "a/2", some 2⟩], quote := "Secretary of Homeland Security shall make" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s506», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary of Homeland Security", what := "pay actuarially valued treatment or care amount prospective to DoD", refs := [⟨UsLaw.Usc.T10.«s1085», "", none⟩], quote := "make a prospective payment to the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s506», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Secretary of Homeland Security", what := "make prospective payment where section 1085 reimbursement otherwise applied", refs := [⟨UsLaw.Usc.T10.«s1085», "", none⟩], quote := "reimbursement would otherwise be made under section" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s506», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s506», "b/1", some 4⟩, rules := [{ kind := .effect, who := "prospective payment for members and dependents", what := "derived from amounts appropriated for operations and support", refs := [⟨UsLaw.Usc.T14.«s506», "a", some 0⟩], quote := "derived from amounts appropriated for the" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s506», "b/2", some 5⟩, rules := [{ kind := .effect, who := "prospective payment for former members and dependents", what := "derived from amounts appropriated for retired pay", refs := [⟨UsLaw.Usc.T14.«s506», "a", some 0⟩], quote := "derived from amounts appropriated for retired" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s506», "b/3", some 6⟩, rules := [{ kind := .effect, who := "prospective payment amount", what := "determined under procedures established by Secretary of Defense", refs := [⟨UsLaw.Usc.T14.«s506», "a", some 0⟩], quote := "determined under procedures established by the" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s506», "b/4", some 7⟩, rules := [{ kind := .duty, who := "Secretary of Homeland Security", what := "pay prospective payment during fiscal year care provided", refs := [⟨UsLaw.Usc.T14.«s506», "a", some 0⟩], quote := "paid during the fiscal year in" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s506», "b/5", some 8⟩, rules := [{ kind := .effect, who := "prospective payment amount", what := "subject to adjustment or reconciliation during or after year", refs := [⟨UsLaw.Usc.T14.«s506», "a", some 0⟩], quote := "subject to adjustment or reconciliation as" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s506», "c", some 9⟩, rules := [{ kind := .prohibition, who := "Secretary of Homeland Security", what := "make prospective payment when Coast Guard operates in Navy", when := "during period operating in Navy", quote := "No prospective payment shall be made" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s506», "d", some 10⟩, rules := [{ kind := .effect, who := "prospective payment", what := "not required for care provided under TRICARE program", quote := "This section shall not be construed" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+      { loc := ⟨UsLaw.Usc.T14.«s2923», "a", some 0⟩, rules := [{ kind := .duty, who := "Commandant", what := "require each center to meet operational standards", refs := [⟨UsLaw.Usc.T14.«s2923», "a/1", some 1⟩, ⟨UsLaw.Usc.T14.«s2923», "a/2", some 2⟩], quote := "Commandant shall require each Coast Guard" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2923», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2923», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2923», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2923», "b/1", some 4⟩, rules := [{ kind := .duty, who := "Commandant", what := "ensure unannounced inspection of centers biannually", quote := "Commandant shall ensure that each Coast" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2923», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2923», "b/2/A", some 6⟩, rules := [{ kind := .duty, who := "representative of installation", what := "carry out one biannual inspection", refs := [⟨UsLaw.Usc.T14.«s2923», "b/1", some 4⟩], quote := "1 shall be carried out by" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2923», "b/2/B", some 7⟩, rules := [{ kind := .duty, who := "representative of work-life programs", what := "carry out one biannual inspection", refs := [⟨UsLaw.Usc.T14.«s2923», "b/1", some 4⟩], quote := "1 shall be carried out by" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2923», "c", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2923», "c/1", some 9⟩, rules := [{ kind := .duty, who := "Commandant", what := "maintain and publicize reporting means for centers", refs := [⟨UsLaw.Usc.T14.«s2923», "c/1/A", some 10⟩, ⟨UsLaw.Usc.T14.«s2923», "c/1/B", some 13⟩, ⟨UsLaw.Usc.T14.«s2923», "c/1/C", some 14⟩], quote := "Commandant shall maintain and publicize a" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2923», "c/1/A", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2923», "c/1/A/i", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2923», "c/1/A/ii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2923», "c/1/B", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2923», "c/1/C", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2923», "c/2", some 15⟩, rules := [{ kind := .duty, who := "Commandant", what := "ensure reporting may be done anonymously", refs := [⟨UsLaw.Usc.T14.«s2923», "c/1", some 9⟩], quote := "Commandant shall ensure that an individual" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2923», "c/3", some 16⟩, rules := [{ kind := .power, who := "Commandant", what := "establish procedures for investigating reports", refs := [⟨UsLaw.Usc.T14.«s2923», "c/1", some 9⟩], quote := "Commandant shall establish procedures for investigating" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
 
-noncomputable def c_s507 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s507»,
+noncomputable def c_s2924 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2924»,
     items := [
-      { loc := ⟨UsLaw.Usc.T14.«s507», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "appoint department civilian employees as appellate military judges", quote := "Secretary may appoint civilian employees of" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Usc.T14.«s2924», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2924», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Commandant", what := "establish training program for center employees", quote := "Commandant shall establish a training program" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2924», "a/2", some 2⟩, rules := [{ kind := .duty, who := "center employee", what := "complete training program within 6 months", when := "not later than 6 months after hiring", refs := [⟨UsLaw.Usc.T14.«s2924», "a/1", some 1⟩], quote := "complete the training program established under" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2924», "a/3", some 3⟩, rules := [{ kind := .duty, who := "training program", what := "include minimum instruction requirements", refs := [⟨UsLaw.Usc.T14.«s2924», "a/1", some 1⟩, ⟨UsLaw.Usc.T14.«s2924», "a/3/A", some 4⟩, ⟨UsLaw.Usc.T14.«s2924», "a/3/B", some 5⟩, ⟨UsLaw.Usc.T14.«s2924», "a/3/C", some 6⟩, ⟨UsLaw.Usc.T14.«s2924», "a/3/D", some 7⟩], quote := "training program established under paragraph (1)" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2924», "a/3/A", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2924», "a/3/B", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2924», "a/3/C", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2924», "a/3/D", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2924», "a/4", some 8⟩, rules := [{ kind := .permission, who := "Commandant", what := "use Department of Defense training programs", quote := "Commandant may use Department of Defense" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2924», "b", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2924», "b/1", some 10⟩, rules := [{ kind := .duty, who := "Commandant", what := "require at least one training specialist per center", quote := "Commandant shall require that at least" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2924», "b/2", some 11⟩, rules := [{ kind := .duty, who := "training and curriculum specialist", what := "perform training, oversight, and lesson duties", refs := [⟨UsLaw.Usc.T14.«s2924», "b/1", some 10⟩, ⟨UsLaw.Usc.T14.«s2924», "b/2/A", some 12⟩, ⟨UsLaw.Usc.T14.«s2924», "b/2/B", some 13⟩, ⟨UsLaw.Usc.T14.«s2924», "b/2/C", some 14⟩, ⟨UsLaw.Usc.T14.«s2924», "b/2/D", some 15⟩, ⟨UsLaw.Usc.T14.«s2924», "b/2/E", some 16⟩], quote := "duties of the specialist described in" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2924», "b/2/A", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2924», "b/2/B", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2924», "b/2/C", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2924», "b/2/D", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2924», "b/2/E", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2924», "b/3", some 17⟩, rules := [{ kind := .effect, who := "training and curriculum specialist", what := "be in competitive service position", refs := [⟨UsLaw.Usc.T14.«s2924», "b/1", some 10⟩], quote := "Each specialist described in paragraph (1)" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
 
-noncomputable def c_s508 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s508»,
+noncomputable def c_s2925 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2925»,
     items := [
-      { loc := ⟨UsLaw.Usc.T14.«s508», "a", some 0⟩, rules := [{ kind := .permission, who := "health-care professional", what := "practice profession in any State or territory", cond := ["practice is within authorized Federal duties"], scope := "any State, DC, Commonwealth, territory, possession", refs := [⟨UsLaw.Usc.T14.«s508», "b", some 1⟩], quote := "may practice the health profession or" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s508», "b", some 1⟩, rules := [{ kind := .definition, who := "health-care professional described in this subsection", what := "individual meeting status and license criteria", refs := [⟨UsLaw.Usc.T14.«s508», "b/1/A", some 3⟩, ⟨UsLaw.Usc.T14.«s508», "b/1/B", some 4⟩, ⟨UsLaw.Usc.T14.«s508», "b/1/C", some 5⟩, ⟨UsLaw.Usc.T14.«s508», "b/1/D", some 6⟩, ⟨UsLaw.Usc.T14.«s508», "b/2/A", some 8⟩, ⟨UsLaw.Usc.T14.«s508», "b/2/B", some 9⟩], quote := "health-care professional described in this subsection" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s508», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s508», "b/1/A", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s508», "b/1/B", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s508», "b/1/C", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s508», "b/1/D", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s508», "b/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s508», "b/2/A", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s508», "b/2/B", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s508», "c", some 10⟩, rules := [{ kind := .definition, who := "license and health-care professional", what := "terms have meanings given in referenced section", quote := "terms “license” and “health-care professional”" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s509 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s509»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T14.«s509», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s509», "a/1", some 1⟩, rules := [{ kind := .power, who := "Commandant", what := "establish space-available transportation program on aircraft", refs := [⟨UsLaw.Usc.T14.«s509», "c", some 9⟩], quote := "Commandant may establish a program to" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s509», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Commandant", what := "develop policy for program operation", when := "not later than 1 year after establishment", refs := [⟨UsLaw.Usc.T14.«s509», "a/1", some 1⟩], quote := "Commandant shall develop a policy for" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s509», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s509», "b/1", some 4⟩, rules := [{ kind := .duty, who := "Commandant", what := "operate program in budget-neutral manner", refs := [⟨UsLaw.Usc.T14.«s509», "a/1", some 1⟩], quote := "Commandant shall operate the program in" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s509», "b/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s509», "b/2/A", some 6⟩, rules := [{ kind := .prohibition, who := "Coast Guard", what := "use additional funds or flight hours for transportation", exc := ["de minimis expenditures under subparagraph (B)"], refs := [⟨UsLaw.Usc.T14.«s509», "b/2/B", some 7⟩], quote := "no additional funds may be used" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s509», "b/2/B", some 7⟩, rules := [{ kind := .permission, who := "Commandant", what := "make de minimis resource expenditures for administration", refs := [⟨UsLaw.Usc.T14.«s509», "b/2/A", some 6⟩], quote := "Commandant may make de minimis expenditures" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s509», "b/3", some 8⟩, rules := [{ kind := .exemption, who := "eligible individuals", what := "travel without reimbursing the Coast Guard", refs := [⟨UsLaw.Usc.T14.«s509», "c", some 9⟩], quote := "not be required to reimburse the" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s509», "c", some 9⟩, rules := [{ kind := .effect, who := "eligible individuals", what := "categories described in paragraphs (1) through (6) eligible", refs := [⟨UsLaw.Usc.T14.«s509», "c/1", some 10⟩, ⟨UsLaw.Usc.T14.«s509», "c/2", some 11⟩, ⟨UsLaw.Usc.T14.«s509», "c/3", some 12⟩, ⟨UsLaw.Usc.T14.«s509», "c/4", some 13⟩, ⟨UsLaw.Usc.T14.«s509», "c/5", some 14⟩, ⟨UsLaw.Usc.T14.«s509», "c/6", some 15⟩, ⟨UsLaw.Usc.T14.«s509», "d", some 16⟩, ⟨UsLaw.Usc.T14.«s509», "f", some 30⟩], quote := "categories of eligible individuals described in" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s509», "c/1", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s509», "c/2", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s509», "c/3", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s509», "c/4", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s509», "c/5", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s509», "c/6", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s509», "d", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s509», "d/1", some 17⟩, rules := [{ kind := .duty, who := "Commandant", what := "establish order of priority for eligible individuals", refs := [⟨UsLaw.Usc.T14.«s509», "c", some 9⟩], quote := "establish an order of priority for" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s509», "d/2", some 18⟩, rules := [{ kind := .duty, who := "Commandant", what := "prioritize active-duty armed forces members and dependents", refs := [⟨UsLaw.Usc.T14.«s509», "c/1", some 10⟩], quote := "give priority in consideration of transportation" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s509», "d/3", some 19⟩, rules := [{ kind := .duty, who := "Commandant", what := "implement policies ensuring cost control, safety, and efficiency", refs := [⟨UsLaw.Usc.T14.«s509», "b", some 3⟩], quote := "implement policies aimed at ensuring cost" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s509», "e", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s509», "e/1", some 21⟩, rules := [{ kind := .duty, who := "Commandant", what := "provide specialty care travel priority for eligible individuals", refs := [⟨UsLaw.Usc.T14.«s509», "e/2", some 22⟩, ⟨UsLaw.Usc.T14.«s509», "e/3", some 25⟩, ⟨UsLaw.Usc.T14.«s509», "e/4", some 26⟩], quote := "Commandant shall provide transportation for an" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s509», "e/2", some 22⟩, rules := [{ kind := .effect, who := "individual covered", what := "subsection (c)(3) retiree in territory referred for specialty care", refs := [⟨UsLaw.Usc.T14.«s509», "c/3", some 12⟩, ⟨UsLaw.Usc.T14.«s509», "e/1", some 21⟩], quote := "paragraph (1) applies with respect" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s509», "e/2/A", some 23⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T14.«s509», "e/2/B", some 24⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T14.«s509», "e/3", some 25⟩, rules := [{ kind := .effect, who := "retired reserve member under eligibility age", what := "covered only if enrolled in Retired Reserve TRICARE", refs := [⟨UsLaw.Usc.T14.«s509», "e/1", some 21⟩, ⟨UsLaw.Usc.T14.«s509», "e/2", some 22⟩], quote := "paragraph (1) applies to the individual" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s509», "e/4", some 26⟩, rules := [{ kind := .other, who := "priority for space-available transportation", what := "applies to travel for specialty care and return travel", refs := [⟨UsLaw.Usc.T14.«s509», "e/1", some 21⟩], quote := "priority for space-available transportation required" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s509», "e/4/A", some 27⟩, rules := [{ kind := .duty, who := "Coast Guard", what := "apply space-available priority to travel for specialty care", refs := [⟨UsLaw.Usc.T14.«s509», "e/2", some 22⟩], quote := "priority for space-available transportation required by" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s509», "e/4/B", some 28⟩, rules := [{ kind := .duty, who := "Coast Guard", what := "apply space-available priority to return travel", refs := [⟨UsLaw.Usc.T14.«s509», "e/2", some 22⟩], quote := "priority for space-available transportation required by" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s509», "e/5", some 29⟩, rules := [{ kind := .definition, who := "primary care provider and specialty care provider", what := "medical or dental professional providing chapter 55 care", quote := "terms “primary care provider” and “specialty" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s509», "f", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s509», "f/1", some 31⟩, rules := [{ kind := .prohibition, who := "Coast Guard", what := "prioritize totally disabled veteran over active-duty member", refs := [⟨UsLaw.Usc.T14.«s509», "c/1", some 10⟩, ⟨UsLaw.Usc.T14.«s509», "c/4", some 13⟩], quote := "Travel may not be provided under" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s509», "f/2", some 32⟩, rules := [{ kind := .effect, who := "subsection (c)(4)", what := "not construed to require retrofitting or preempt aircraft commander", refs := [⟨UsLaw.Usc.T14.«s509», "c/4", some 13⟩, ⟨UsLaw.Usc.T14.«s509», "f/2/A", some 33⟩, ⟨UsLaw.Usc.T14.«s509», "f/2/B", some 34⟩], quote := "Subsection (c)(4) may not be" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s509», "f/2/A", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s509», "f/2/B", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s509», "g", some 35⟩, rules := [{ kind := .effect, who := "section authority", what := "additional to other space-available transportation authority", quote := "authority to provide transportation under the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35] }
-
-noncomputable def c_s510 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s510»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T14.«s510», "a", some 0⟩, rules := [{ kind := .power, who := "Administrator of General Services Administration", what := "transfer vessel or aircraft to eligible entity", cond := ["authorized by law", "on request by Commandant"], refs := [⟨UsLaw.Usc.T14.«s510», "d", some 7⟩], quote := "Administrator of the General Services Administration" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s510», "b", some 1⟩, rules := [{ kind := .prohibition, who := "General Services Administration", what := "convey vessel or aircraft", exc := ["eligible entity agrees to conditions in paragraphs (1)-(4)"], refs := [⟨UsLaw.Usc.T14.«s510», "b/1", some 2⟩, ⟨UsLaw.Usc.T14.«s510», "b/2", some 3⟩, ⟨UsLaw.Usc.T14.«s510», "b/3", some 4⟩, ⟨UsLaw.Usc.T14.«s510», "b/4", some 5⟩, ⟨UsLaw.Usc.T14.«s510», "d", some 7⟩], quote := "General Services Administration may not convey" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s510», "b/1", some 2⟩, rules := [{ kind := .duty, who := "eligible entity", what := "provide GSA documentation to process aircraft or vessels request", refs := [⟨UsLaw.Usc.T14.«s510», "b", some 1⟩], quote := "provide the documentation needed by the" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s510», "b/2", some 3⟩, rules := [{ kind := .duty, who := "eligible entity", what := "comply with special terms and restrictions under 41 CFR", refs := [⟨UsLaw.Usc.T14.«s510», "b", some 1⟩], quote := "comply with the special terms, conditions" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s510», "b/3", some 4⟩, rules := [{ kind := .duty, who := "eligible entity", what := "make vessel available to US Government during war or emergency", when := "in time of war or emergency", refs := [⟨UsLaw.Usc.T14.«s510», "b", some 1⟩], quote := "make the vessel available to the" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s510», "b/4", some 5⟩, rules := [{ kind := .duty, who := "eligible entity", what := "hold US harmless for post-conveyance hazardous materials claims", exc := ["claims from US use under paragraph (3)"], refs := [⟨UsLaw.Usc.T14.«s510», "b", some 1⟩, ⟨UsLaw.Usc.T14.«s510», "b/3", some 4⟩], quote := "hold the United States Government harmless" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s510», "c", some 6⟩, rules := [{ kind := .effect, who := "section", what := "does not affect obligations regarding hazardous materials", quote := "Nothing in this section amends or" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s510», "d", some 7⟩, rules := [{ kind := .definition, who := "eligible entity", what := "entity agreeing to comply with section conditions", refs := [⟨UsLaw.Usc.T14.«s510», "b", some 1⟩], quote := "term “eligible entity” means a" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s511 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s511»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T14.«s511», "a", some 0⟩, rules := [{ kind := .duty, who := "Commandant", what := "retain messages on Coast Guard message board", scope := "publicly available website", quote := "The Commandant shall designate as a record" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s511», "b", some 1⟩, rules := [{ kind := .duty, who := "Commandant", what := "retain instruction manuals for at least 15 years", amt := "15 years", quote := "The Commandant shall designate as a temporary" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s511», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s511», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Commandant", what := "submit annual report identifying recurrent reporting requirements", when := "annually", refs := [⟨UsLaw.Usc.T14.«s511», "c", some 2⟩, ⟨UsLaw.Usc.T14.«s511», "d/1", some 7⟩], quote := "identifies all current recurrent requirements" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s511», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Commandant", what := "submit report estimating total annual cost and hours", when := "annually", refs := [⟨UsLaw.Usc.T14.«s511», "c", some 2⟩, ⟨UsLaw.Usc.T14.«s511», "d/1", some 7⟩], quote := "estimates the total annual cost and staff" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s511», "c/3", some 5⟩, rules := [{ kind := .duty, who := "Commandant", what := "submit recommendations for sunset consolidation or automation", when := "annually", refs := [⟨UsLaw.Usc.T14.«s511», "c", some 2⟩, ⟨UsLaw.Usc.T14.«s511», "d/1", some 7⟩], quote := "provides recommendations to Congress for sunset" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s511», "d", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s511», "d/1", some 7⟩, rules := [{ kind := .definition, who := "appropriate congressional committees", what := "CST and T&I committees", quote := "CST and T&I" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s511», "d/2", some 8⟩, rules := [{ kind := .definition, who := "Coast Guard message board", what := "official platform for disseminating time-sensitive administrative information", quote := "The term “Coast Guard message board” means" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s521 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s521»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T14.«s521», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s521», "a/1", some 1⟩, rules := [{ kind := .permission, who := "Coast Guard", what := "perform acts necessary to rescue individuals and property", quote := "perform any and all acts necessary" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s521», "a/2", some 2⟩, rules := [{ kind := .permission, who := "Coast Guard", what := "protect disaster property and care for bodies", quote := "take charge of and protect all property" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s521», "a/3", some 3⟩, rules := [{ kind := .permission, who := "Coast Guard", what := "furnish supplies and services to succored individuals", quote := "furnish clothing, food, lodging, medicines" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s521», "a/4", some 4⟩, rules := [{ kind := .permission, who := "Coast Guard", what := "destroy or tow sunken or floating navigation dangers", quote := "destroy or tow into port sunken" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s521», "b/1", some 6⟩, rules := [{ kind := .permission, who := "Coast Guard", what := "render aid wherever personnel and facilities available", refs := [⟨UsLaw.Usc.T14.«s521», "b/2", some 7⟩], quote := "the Coast Guard may render aid" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s521», "b/2", some 7⟩, rules := [{ kind := .duty, who := "Commandant", what := "make full use of qualified resources in nonemergencies", cond := ["nonemergency cases"], quote := "The Commandant shall make full use" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s521», "c", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s521», "c/1", some 9⟩, rules := [{ kind := .penalty, who := "individual", what := "guilty of class D felony for false distress", cond := ["communicates false distress message willfully"], quote := "guilty of a class D felony" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s521», "c/2", some 10⟩, rules := [{ kind := .penalty, who := "individual", what := "civil penalty up to $10,000 for false distress", cond := ["communicates false distress message willfully"], amt := "$10,000", quote := "subject to a civil penalty of not" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s521», "c/3", some 11⟩, rules := [{ kind := .penalty, who := "individual", what := "liable for Coast Guard costs from false distress", cond := ["communicates false distress message willfully"], quote := "liable for all costs the Coast Guard" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s521», "d", some 12⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish helicopter rescue swimming program", quote := "The Secretary shall establish a helicopter" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s521», "e", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s521», "e/1", some 14⟩, rules := [{ kind := .penalty, who := "individual", what := "guilty of class E felony for signal interference", cond := ["operates device intending to interfere with signals"], quote := "guilty of a class E felony" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s521», "e/2", some 15⟩, rules := [{ kind := .penalty, who := "individual", what := "civil penalty up to $1,000 per day", cond := ["operates device intending to interfere with signals"], amt := "$1,000 per day", quote := "subject to a civil penalty of not" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s522 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s522»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T14.«s522», "a", some 0⟩, rules := [{ kind := .power, who := "Coast Guard", what := "conduct law enforcement searches seizures and arrests", scope := "high seas and waters under US jurisdiction", quote := "The Coast Guard may make inquiries" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s522», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s522», "b/1", some 2⟩, rules := [{ kind := .effect, who := "officers of the Coast Guard", what := "deemed agents of executive department administering law", cond := ["enforcing law under this section"], refs := [⟨UsLaw.Usc.T14.«s522», "a", some 0⟩], quote := "be deemed to be acting as agents" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s522», "b/2", some 3⟩, rules := [{ kind := .duty, who := "officers of the Coast Guard", what := "comply with rules of department administering law", cond := ["enforcing law under this section"], refs := [⟨UsLaw.Usc.T14.«s522», "a", some 0⟩], quote := "be subject to all the rules" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s522», "c", some 4⟩, rules := [{ kind := .other, who := "officers of the Coast Guard", what := "section provisions add to and do not limit powers", refs := [⟨UsLaw.Usc.T14.«s522», "a", some 0⟩, ⟨UsLaw.Usc.T14.«s522», "b", some 1⟩], quote := "The provisions of this section are in" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s523 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s523»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T14.«s523», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s523», "1", some 0⟩, rules := [{ kind := .permission, who := "members of the Coast Guard", what := "carry a firearm", scope := "performance of official duties", refs := [⟨UsLaw.Usc.T14.«s523», "", none⟩], quote := "carry a firearm" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s523», "2", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s523», "2/A", some 2⟩, rules := [{ kind := .power, who := "members of the Coast Guard", what := "make warrantless arrest for offense in presence", scope := "at a facility", refs := [⟨UsLaw.Usc.T14.«s523», "", none⟩], quote := "make an arrest without warrant for any" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s523», "2/B", some 3⟩, rules := [{ kind := .power, who := "members of the Coast Guard", what := "seize property as provided by law", scope := "at a facility", refs := [⟨UsLaw.Usc.T14.«s523», "", none⟩], quote := "seize property as otherwise provided by law" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s524 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s524»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T14.«s524», "", none⟩, rules := [{ kind := .power, who := "Coast Guard", what := "officers and members may enforce coastwise trade laws", quote := "Officers and members of the Coast Guard" },
-        { kind := .duty, who := "Secretary", what := "establish coastwise trade law enforcement program", quote := "The Secretary shall establish a program for" }] }],
-    worded := [none] }
-
-noncomputable def c_s525 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s525»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T14.«s525», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s525», "a/1/A", some 2⟩, rules := [{ kind := .permission, who := "special agent of the Coast Guard Investigative Service", what := "carry firearms", refs := [⟨UsLaw.Usc.T14.«s525», "a/2", some 7⟩, ⟨UsLaw.Usc.T14.«s525», "b", some 8⟩, ⟨UsLaw.Usc.T14.«s525», "c", some 9⟩], quote := "To carry firearms." }] },
-      { loc := ⟨UsLaw.Usc.T14.«s525», "a/1/B", some 3⟩, rules := [{ kind := .power, who := "special agent of the Coast Guard Investigative Service", what := "execute and serve federal warrants or process", refs := [⟨UsLaw.Usc.T14.«s525», "a/2", some 7⟩, ⟨UsLaw.Usc.T14.«s525», "b", some 8⟩, ⟨UsLaw.Usc.T14.«s525», "c", some 9⟩], quote := "To execute and serve any warrant" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s525», "a/1/C", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s525», "a/1/C/i", some 5⟩, rules := [{ kind := .power, who := "special agent of the Coast Guard Investigative Service", what := "arrest without warrant for offense in presence", refs := [⟨UsLaw.Usc.T14.«s525», "a/2", some 7⟩, ⟨UsLaw.Usc.T14.«s525», "b", some 8⟩, ⟨UsLaw.Usc.T14.«s525», "c", some 9⟩], quote := "any offense against the United States committed" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s525», "a/1/C/ii", some 6⟩, rules := [{ kind := .power, who := "special agent of the Coast Guard Investigative Service", what := "arrest without warrant for felony on probable cause", refs := [⟨UsLaw.Usc.T14.«s525», "a/2", some 7⟩, ⟨UsLaw.Usc.T14.«s525», "b", some 8⟩, ⟨UsLaw.Usc.T14.«s525», "c", some 9⟩], quote := "any felony cognizable under the laws" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s525», "a/2", some 7⟩, rules := [{ kind := .other, who := "special agent of the Coast Guard Investigative Service", what := "exercise authorities only under Coast Guard laws or exigency", exc := ["exigent circumstances"], refs := [⟨UsLaw.Usc.T14.«s525», "a/1", some 1⟩], quote := "The authorities provided in paragraph (1) shall" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s525», "b", some 8⟩, rules := [{ kind := .power, who := "Commandant", what := "designate criminal investigators to have law enforcement authority", refs := [⟨UsLaw.Usc.T14.«s525», "a/1", some 1⟩], quote := "The Commandant may designate to have the" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s525», "c", some 9⟩, rules := [{ kind := .procedure, who := "special agent of the Coast Guard Investigative Service", what := "exercise authority under Commandant and Attorney General guidelines", refs := [⟨UsLaw.Usc.T14.«s525», "a/1", some 1⟩], quote := "The authority provided under subsection (a) shall" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s526 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s526»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T14.«s526», "a/1", some 1⟩, rules := [{ kind := .power, who := "individual in command or in charge", what := "fire at or into vessel that fails to stop", exc := ["warning signal not yet fired"], refs := [⟨UsLaw.Usc.T14.«s526», "a/2", some 2⟩], quote := "fire at or into the vessel which" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s526», "a/2", some 2⟩, rules := [{ kind := .duty, who := "individual in command or in charge", what := "fire warning gun before firing into vessel", exc := ["warning signal would unreasonably endanger"], refs := [⟨UsLaw.Usc.T14.«s526», "a/1", some 1⟩], quote := "shall fire a gun as a warning" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s526», "b", some 3⟩, rules := [{ kind := .right, who := "individual in command", what := "indemnified from penalties or damages and admitted to bail", refs := [⟨UsLaw.Usc.T14.«s526», "a/1", some 1⟩], quote := "shall be indemnified from any penalties" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s526», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s526», "c/1", some 5⟩, rules := [{ kind := .definition, who := "authorized vessel or authorized aircraft", what := "Coast Guard vessel or aircraft", quote := "it is a Coast Guard vessel or" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s526», "c/2", some 6⟩, rules := [{ kind := .definition, who := "authorized vessel or authorized aircraft", what := "surface naval vessel or aircraft with assigned Coast Guard", quote := "it is a surface naval vessel or" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s526», "c/3", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s526», "c/3/A", some 8⟩, rules := [{ kind := .definition, who := "authorized vessel or authorized aircraft", what := "government noncommercial craft under tactical control with Coast Guard", refs := [⟨UsLaw.Usc.T14.«s526», "c/3/B", some 9⟩], quote := "the vessel or aircraft is under the" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s526», "c/3/B", some 9⟩, rules := [{ kind := .definition, who := "authorized vessel or authorized aircraft", what := "government noncommercial craft with assigned member on mission", refs := [⟨UsLaw.Usc.T14.«s526», "c/3/A", some 8⟩], quote := "at least one member of the Coast" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s527 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s527»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T14.«s527», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "control vessel anchorage and movement for Armed Forces safety", scope := "navigable waters of the United States", quote := "The Secretary may control the anchorage and" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s527», "b", some 1⟩, rules := [{ kind := .power, who := "senior officer present in command", what := "control anchorage or movement if Secretary does not act", cond := ["immediate action required", "Secretary does not exercise authority"], scope := "navigable waters of the United States", refs := [⟨UsLaw.Usc.T14.«s527», "a", some 0⟩], quote := "the senior officer present in command may" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s527», "c", some 2⟩, rules := [{ kind := .penalty, who := "person or vessel", what := "subject to Ports and Waterways Safety Act enforcement", cond := ["violates section, regulation, or order"], quote := "the person or vessel is subject to" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s527», "d", some 3⟩, rules := [{ kind := .definition, who := "navigable waters of the United States", what := "includes territorial sea in Proclamation No. 5928", quote := "“navigable waters of the United States” includes" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s527», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s527», "e/1", some 5⟩, rules := [{ kind := .definition, who := "vessel of the Armed Forces", what := "vessel owned or operated by Defense or Coast Guard", exc := ["time- or voyage-chartered vessel"], quote := "any vessel owned or operated by the" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s527», "e/2", some 6⟩, rules := [{ kind := .definition, who := "vessel of the Armed Forces", what := "Department of Transportation vessel designated as equivalent", quote := "any vessel owned and operated by the" }] }],
+      { loc := ⟨UsLaw.Usc.T14.«s2925», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2925», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Commandant", what := "require parent board formed at each center", quote := "Commandant shall require that there be" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2925», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2925», "a/2/A", some 3⟩, rules := [{ kind := .duty, who := "board of parents", what := "meet periodically with center staff and unit commander", refs := [⟨UsLaw.Usc.T14.«s2925», "a/1", some 1⟩], quote := "meet periodically with the staff of" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2925», "a/2/B", some 4⟩, rules := [{ kind := .duty, who := "board of parents", what := "coordinate parent participation initiative with center staff", refs := [⟨UsLaw.Usc.T14.«s2925», "a/1", some 1⟩, ⟨UsLaw.Usc.T14.«s2925», "b", some 6⟩], quote := "be responsible, together with the staff" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2925», "a/3", some 5⟩, rules := [{ kind := .exemption, who := "board of parents", what := "chapter 10 of title 5", refs := [⟨UsLaw.Usc.T14.«s2925», "a/1", some 1⟩], quote := "Chapter 10 of title 5 does" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2925», "b", some 6⟩, rules := [{ kind := .power, who := "Commandant", what := "establish parent participation initiative at each center", quote := "Commandant is authorized to establish a" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s528 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s528»,
+noncomputable def c_s2926 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2926»,
     items := [
-      { loc := ⟨UsLaw.Usc.T14.«s528», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s528», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s528», "1/A", some 1⟩, rules := [{ kind := .definition, who := "missions authorized to be performed", what := "security of high-risk facility including Commandant administrative control", quote := "a facility, including a facility that is" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s528», "1/B", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s528», "1/B/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s528», "1/B/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s528», "1/B/ii/I", some 5⟩, rules := [{ kind := .definition, who := "missions authorized to be performed", what := "assisting or escorting Department of Defense vessel", quote := "assisting or escorting a vessel of the" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s528», "1/B/ii/II", some 6⟩, rules := [{ kind := .definition, who := "missions authorized to be performed", what := "assisting or escorting security-significant or high-value vessel", quote := "assisting or escorting a vessel of national" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s528», "1/B/ii/III", some 7⟩, rules := [{ kind := .definition, who := "missions authorized to be performed", what := "mission under cross-referenced provision", quote := "[ref];" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s528», "1/B/ii/IV", some 8⟩, rules := [{ kind := .definition, who := "missions authorized to be performed", what := "presidential and vice presidential protection assistance", quote := "assistance in protecting the President or the" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s528», "1/B/ii/V", some 9⟩, rules := [{ kind := .definition, who := "missions authorized to be performed", what := "protection of National Special Security and SEAR events", quote := "protection of a National Special Security Event" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s528», "1/B/ii/VI", some 10⟩, rules := [{ kind := .definition, who := "missions authorized to be performed", what := "air defense of the United States", quote := "air defense of the United States, including" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s528», "1/B/ii/VII", some 11⟩, rules := [{ kind := .definition, who := "missions authorized to be performed", what := "search and rescue operation", quote := "a search and rescue operation; and" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s528», "2", some 12⟩, rules := [{ kind := .definition, who := "missions authorized to be performed", what := "missions directed by Secretary under Homeland Security Act", quote := "missions directed by the Secretary pursuant to" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+      { loc := ⟨UsLaw.Usc.T14.«s2926», "a", some 0⟩, rules := [{ kind := .duty, who := "Commandant", what := "ensure each family child care provider inspected quarterly", quote := "Commandant shall ensure that each family" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2926», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2926», "b/1", some 2⟩, rules := [{ kind := .duty, who := "representative of installation", what := "carry out three quarterly inspections annually", refs := [⟨UsLaw.Usc.T14.«s2926», "a", some 0⟩], quote := "3 inspections shall be carried out" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2926», "b/2", some 3⟩, rules := [{ kind := .duty, who := "representative of work-life programs", what := "carry out one quarterly inspection annually", refs := [⟨UsLaw.Usc.T14.«s2926», "a", some 0⟩], quote := "1 inspection shall be carried out" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s529 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s529»,
+noncomputable def c_s2927 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2927»,
     items := [
-      { loc := ⟨UsLaw.Usc.T14.«s529», "a", some 0⟩, rules := [{ kind := .duty, who := "Commandant", what := "publish monthly drug and person interdiction numbers online", when := "not later than 15th of month", quote := "the Commandant shall make available to the" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s529», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s529», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Commandant", what := "include drug incidents amounts types and sectors in report", refs := [⟨UsLaw.Usc.T14.«s529», "a", some 0⟩], quote := "The number of incidents in which drugs" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s529», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Commandant", what := "include persons numbers unaccompanied minors and sectors in report", refs := [⟨UsLaw.Usc.T14.«s529», "a", some 0⟩], quote := "The number of incidents in which persons" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s529», "c", some 4⟩, rules := [{ kind := .other, who := "Coast Guard", what := "not required to collect data or disclose protected info", refs := [⟨UsLaw.Usc.T14.«s529», "a", some 0⟩, ⟨UsLaw.Usc.T14.«s529», "b", some 1⟩], quote := "Nothing in this provision shall be construed" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s541 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s541»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T14.«s541», "a", some 0⟩, rules := [{ kind := .power, who := "Coast Guard", what := "establish, maintain, and operate aids to navigation", scope := "United States and specified waters", refs := [⟨UsLaw.Usc.T14.«s541», "a/1", some 1⟩, ⟨UsLaw.Usc.T14.«s541», "a/2", some 2⟩, ⟨UsLaw.Usc.T14.«s541», "a/3", some 3⟩], quote := "the Coast Guard may establish, maintain" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s541», "a/1", some 1⟩, rules := [{ kind := .power, who := "Coast Guard", what := "establish aids to maritime navigation", refs := [⟨UsLaw.Usc.T14.«s541», "a", some 0⟩], quote := "aids to maritime navigation required to serve" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s541», "a/2", some 2⟩, rules := [{ kind := .power, who := "Coast Guard", what := "establish military aids to air navigation", refs := [⟨UsLaw.Usc.T14.«s541», "a", some 0⟩], quote := "aids to air navigation required to serve" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s541», "a/3", some 3⟩, rules := [{ kind := .power, who := "Coast Guard", what := "establish electronic aids to navigation systems", refs := [⟨UsLaw.Usc.T14.«s541», "a", some 0⟩], quote := "electronic aids to navigation systems (a) required" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s541», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s541», "b/1", some 5⟩, rules := [{ kind := .power, who := "Commandant", what := "acquire sites for pierhead beacons by donation or purchase", quote := "acquire, by donation or purchase in behalf" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s541», "b/2", some 6⟩, rules := [{ kind := .duty, who := "Commandant", what := "properly mark all federal pierheads on specified lakes", cond := ["notified of completion"], scope := "northern and northwestern lakes", quote := "properly mark all pierheads belonging to the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s542 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s542»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T14.«s542», "", none⟩, rules := [{ kind := .prohibition, who := "person, public body, or instrumentality", what := "do not establish or maintain aids without authority", exc := ["armed services"], quote := "No person, or public body, or" },
-        { kind := .penalty, who := "violator", what := "misdemeanor and fine up to $1,500 per day", amt := "$1,500 per day", quote := "guilty of a misdemeanor and shall be" }] }],
-    worded := [none] }
-
-noncomputable def c_s543 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s543»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T14.«s543», "", none⟩, rules := [{ kind := .prohibition, who := "person, public body, or instrumentality", what := "do not interfere with aids or anchor obstructing range lights", exc := ["armed forces"], quote := "It shall be unlawful for any person" },
-        { kind := .penalty, who := "violator", what := "misdemeanor and fine up to $1,500 per day", amt := "$1,500 per day", quote := "guilty of a misdemeanor and shall be" }] }],
-    worded := [none] }
-
-noncomputable def c_s544 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s544»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T14.«s544», "", none⟩, rules := [{ kind := .duty, who := "Secretary", what := "prescribe and enforce rules for lights on structures", scope := "waters subject to US jurisdiction and high seas", quote := "The Secretary shall prescribe and enforce necessary" },
-        { kind := .penalty, who := "owner or operator", what := "misdemeanor and fine up to $1,500 per day", exc := ["agency of the United States"], amt := "$1,500 per day", quote := "commits a misdemeanor and shall be punished" }] }],
-    worded := [none] }
-
-noncomputable def c_s545 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s545»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T14.«s545», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "mark sunken vessels and obstructions to navigation", scope := "navigable waters or continental shelf waters", quote := "The Secretary may mark for the protection" },
-        { kind := .duty, who := "owner of obstruction", what := "pay United States for cost of marking", exc := ["obstruction removed or abandonment legally established"], quote := "The owner of such an obstruction shall" }] }],
-    worded := [none] }
-
-noncomputable def c_s546 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s546»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T14.«s546», "", none⟩, rules := [{ kind := .power, who := "Commandant", what := "accept and deposit private damage payments in special accounts", quote := "the Commandant may accept and deposit such" },
-        { kind := .procedure, who := "Commandant", what := "reimburse Coast Guard appropriations from special deposit account", cond := ["repair or replacement effected by Coast Guard"], quote := "appropriations bearing the cost thereof and current" }] }],
-    worded := [none] }
-
-noncomputable def c_s547 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s547»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T14.«s547», "", none⟩, rules := [{ kind := .permission, who := "Coast Guard", what := "offer and pay rewards for apprehending navigation aid interlopers", quote := "The Coast Guard may offer and pay" }] }],
-    worded := [none] }
-
-noncomputable def c_s548 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s548»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T14.«s548», "", none⟩, rules := [{ kind := .prohibition, who := "officer, enlisted member, or civilian member", what := "do not hold interest in lighthouse contracts or materials", scope := "connected with construction, operation, maintenance", quote := "No officer, enlisted member, or civilian member" }] }],
-    worded := [none] }
-
-noncomputable def c_s549 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s549»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T14.«s549», "a", some 0⟩, rules := [{ kind := .prohibition, who := "United States", what := "do not build aid without cession of State jurisdiction", quote := "No lighthouse, beacon, public pier, or" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s549», "b", some 1⟩, rules := [{ kind := .effect, who := "State cession", what := "deemed sufficient if reserving right to serve process", refs := [⟨UsLaw.Usc.T14.«s549», "a", some 0⟩], quote := "shall be deemed sufficient if the cession" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s549», "c", some 2⟩, rules := [{ kind := .effect, who := "process", what := "may be served in ceded place without reservation", refs := [⟨UsLaw.Usc.T14.«s549», "a", some 0⟩, ⟨UsLaw.Usc.T14.«s549», "b", some 1⟩], quote := "all process may be served and executed" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s550 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s550»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T14.«s550», "", none⟩, rules := [{ kind := .duty, who := "Commandant of the Coast Guard", what := "mark pierheads on northern and northwestern lakes", cond := ["notified of completion"], scope := "northern and northwestern lakes", quote := "The Commandant of the Coast Guard shall" }] }],
-    worded := [none] }
-
-noncomputable def c_s551 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s551»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T14.«s551», "", none⟩, rules := [{ kind := .duty, who := "Commandant of the Coast Guard", what := "provide establish and maintain marks for anchorage grounds", scope := "waters of the United States", quote := "The Commandant of the Coast Guard shall" }] }],
-    worded := [none] }
-
-noncomputable def c_s552 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s552»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T14.«s552», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish process for discontinuance of Coast Guard aid to navigation", quote := "Secretary shall establish a process" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s552», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s552», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "include procedures to notify public of aid discontinuance", refs := [⟨UsLaw.Usc.T14.«s552», "a", some 0⟩], quote := "to notify the public of any" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s552», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "include procedures safeguarding safety and maritime readiness against aid discontinuation", refs := [⟨UsLaw.Usc.T14.«s552», "a", some 0⟩], quote := "to safeguard against any discontinuation that" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s552», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s552», "c/1", some 5⟩, rules := [{ kind := .duty, who := "Secretary", what := "consult and consider recommendations of Navigation Safety Advisory Council", refs := [⟨UsLaw.Usc.T14.«s552», "a", some 0⟩], quote := "consult with and consider any recommendations" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s552», "c/2", some 6⟩, rules := [{ kind := .duty, who := "Secretary", what := "consult and consider recommendations of State public and specified stakeholders", refs := [⟨UsLaw.Usc.T14.«s552», "a", some 0⟩, ⟨UsLaw.Usc.T14.«s552», "c/2/A", some 7⟩, ⟨UsLaw.Usc.T14.«s552», "c/2/B", some 8⟩, ⟨UsLaw.Usc.T14.«s552», "c/2/C", some 9⟩, ⟨UsLaw.Usc.T14.«s552», "c/2/D", some 10⟩, ⟨UsLaw.Usc.T14.«s552», "c/2/E", some 11⟩, ⟨UsLaw.Usc.T14.«s552», "c/2/F", some 12⟩, ⟨UsLaw.Usc.T14.«s552», "c/2/G", some 13⟩, ⟨UsLaw.Usc.T14.«s552», "c/2/H", some 14⟩, ⟨UsLaw.Usc.T14.«s552», "c/2/I", some 15⟩, ⟨UsLaw.Usc.T14.«s552», "c/2/J", some 16⟩, ⟨UsLaw.Usc.T14.«s552», "c/2/K", some 17⟩, ⟨UsLaw.Usc.T14.«s552», "c/2/L", some 18⟩], quote := "the public of such State and" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s552», "c/2/A", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s552», "c/2/B", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s552», "c/2/C", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s552», "c/2/D", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s552», "c/2/E", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s552», "c/2/F", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s552», "c/2/G", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s552», "c/2/H", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s552», "c/2/I", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s552», "c/2/J", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s552», "c/2/K", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s552», "c/2/L", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s552», "d", some 19⟩, rules := [{ kind := .duty, who := "Secretary", what := "notify congressional committees of established aid discontinuance process", when := "within 30 days after process established", refs := [⟨UsLaw.Usc.T14.«s552», "a", some 0⟩], quote := "Secretary shall notify the Committee on" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s561 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s561»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T14.«s561», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s561», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s561», "a/1/A", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "contract for procurement of approved Polar Security Cutters", quote := "enter into one or more contracts" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s561», "a/1/B", some 3⟩, rules := [{ kind := .power, who := "Secretary", what := "contract for procurement of 3 additional Polar Security Cutters", quote := "3 additional Polar Security Cutters" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s561», "a/2", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "condition post-2019 contract obligations on availability of appropriations", refs := [⟨UsLaw.Usc.T14.«s561», "a/1", some 1⟩], quote := "subject to the availability of appropriations" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s561», "b", some 5⟩, rules := [{ kind := .duty, who := "Secretary", what := "facilitate icebreaker planning by allocating polar operations funds to Coast Guard", quote := "Secretary shall facilitate planning for the" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s561», "c", some 6⟩, rules := [{ kind := .permission, who := "Secretary", what := "seek reimbursement from benefiting entities for icebreaker operation and maintenance", quote := "Nothing in this section shall preclude" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s561», "d", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s561», "d/1", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s561», "d/1/A", some 9⟩, rules := [{ kind := .prohibition, who := "Commandant", what := "transfer, relinquish ownership of, dismantle, or recycle designated vessels", exc := ["after September 30, 2022"], refs := [⟨UsLaw.Usc.T14.«s561», "d/2", some 17⟩, ⟨UsLaw.Usc.T14.«s561», "g/1", some 27⟩, ⟨UsLaw.Usc.T14.«s561», "g/2", some 28⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s561», "d/1/B", some 10⟩, rules := [{ kind := .prohibition, who := "Commandant", what := "change current homeport of Polar Sea or Polar Star", exc := ["after September 30, 2022"], refs := [⟨UsLaw.Usc.T14.«s561», "d/2", some 17⟩, ⟨UsLaw.Usc.T14.«s561», "g/1", some 27⟩, ⟨UsLaw.Usc.T14.«s561», "g/2", some 28⟩], quote := "change the current homeport of" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s561», "d/1/C", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s561», "d/1/C/i", some 12⟩, rules := [{ kind := .prohibition, who := "Commandant", what := "expend funds for expenses associated with vessel decommissioning", exc := ["after September 30, 2022"], refs := [⟨UsLaw.Usc.T14.«s561», "d/2", some 17⟩, ⟨UsLaw.Usc.T14.«s561», "g/1", some 27⟩, ⟨UsLaw.Usc.T14.«s561», "g/2", some 28⟩], quote := "for any expenses directly or indirectly" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s561», "d/1/C/ii", some 13⟩, rules := [{ kind := .prohibition, who := "Commandant", what := "expend funds for personnel expenses associated with vessel decommissioning", exc := ["after September 30, 2022"], refs := [⟨UsLaw.Usc.T14.«s561», "d/2", some 17⟩, ⟨UsLaw.Usc.T14.«s561», "g/1", some 27⟩, ⟨UsLaw.Usc.T14.«s561», "g/2", some 28⟩], quote := "for any personnel expenses directly or" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s561», "d/1/C/iii", some 14⟩, rules := [{ kind := .prohibition, who := "Commandant", what := "expend funds for vessel decommissioning ceremony", exc := ["after September 30, 2022"], refs := [⟨UsLaw.Usc.T14.«s561», "d/2", some 17⟩, ⟨UsLaw.Usc.T14.«s561», "g/1", some 27⟩, ⟨UsLaw.Usc.T14.«s561», "g/2", some 28⟩], quote := "for any expenses associated with a" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s561», "d/1/C/iv", some 15⟩, rules := [{ kind := .prohibition, who := "Commandant", what := "expend funds to appoint decommissioning officer for designated vessels", exc := ["after September 30, 2022"], refs := [⟨UsLaw.Usc.T14.«s561», "d/2", some 17⟩, ⟨UsLaw.Usc.T14.«s561», "g/1", some 27⟩, ⟨UsLaw.Usc.T14.«s561», "g/2", some 28⟩], quote := "to appoint a decommissioning officer to" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s561», "d/1/C/v", some 16⟩, rules := [{ kind := .prohibition, who := "Commandant", what := "expend funds to place Polar Sea or Polar Star in inactive status", exc := ["after September 30, 2022"], refs := [⟨UsLaw.Usc.T14.«s561», "d/2", some 17⟩, ⟨UsLaw.Usc.T14.«s561», "g/1", some 27⟩, ⟨UsLaw.Usc.T14.«s561», "g/2", some 28⟩], quote := "to place the Polar Sea or" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s561», "d/2", some 17⟩, rules := [{ kind := .effect, who := "subsection (d)", what := "cease to have effect on September 30, 2022", refs := [⟨UsLaw.Usc.T14.«s561», "d/1", some 8⟩], quote := "This subsection shall cease to have" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s561», "e", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s561», "e/1", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s561», "e/1/A", some 20⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "expend FY2015–2024 funds for other-agency-based Polar Security Cutter design", exc := ["design funds appropriated before FY2016"], quote := "design activities related to a capability" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s561», "e/1/B", some 21⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "expend FY2015–2024 funds for other-agency-based cutter materials or production", quote := "long-lead-time materials, production, or postdelivery" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s561», "e/2", some 22⟩, rules := [{ kind := .exemption, who := "other-agency agreement funds", what := "exempt from limitation under paragraph (1)", refs := [⟨UsLaw.Usc.T14.«s561», "e/1", some 19⟩], quote := "shall not be treated as amounts" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s561», "f", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s561», "f/1", some 24⟩, rules := [{ kind := .duty, who := "Commandant", what := "conduct enhanced maintenance on Polar Star to extend life through 2025", cond := ["appropriations available"], refs := [⟨UsLaw.Usc.T14.«s561», "g/2", some 28⟩], quote := "Commandant shall conduct an enhanced maintenance" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s561», "f/2", some 25⟩, rules := [{ kind := .permission, who := "Commandant", what := "use funds made available under section 4902(1)(A) for maintenance program", refs := [⟨UsLaw.Usc.T14.«s561», "f/1", some 24⟩], quote := "Commandant may use funds made available" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s561», "g", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s561», "g/1", some 27⟩, rules := [{ kind := .definition, who := "Polar Sea", what := "Coast Guard Cutter Polar Sea (WAGB 11)", quote := "“Polar Sea” means Coast Guard Cutter" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s561», "g/2", some 28⟩, rules := [{ kind := .definition, who := "Polar Star", what := "Coast Guard Cutter Polar Star (WAGB 10)", quote := "“Polar Star” means Coast Guard Cutter" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s561», "g/3", some 29⟩, rules := [{ kind := .definition, who := "Healy", what := "Coast Guard Cutter Healy (WAGB 20)", quote := "“Healy” means Coast Guard Cutter Healy" }] }],
+      { loc := ⟨UsLaw.Usc.T14.«s2927», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2927», "a/1", some 1⟩, rules := [{ kind := .power, who := "Commandant", what := "operate child care subsidy program for eligible providers", refs := [⟨UsLaw.Usc.T14.«s2927», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T14.«s2927», "a/1/B", some 5⟩], quote := "Commandant may operate a child care" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2927», "a/1/A", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2927», "a/1/A/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2927», "a/1/A/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2927», "a/1/B", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2927», "a/2", some 6⟩, rules := [{ kind := .definition, who := "eligible provider", what := "provider meeting licensing, facility, or category standards", refs := [⟨UsLaw.Usc.T14.«s2927», "a/2/A", some 7⟩, ⟨UsLaw.Usc.T14.«s2927», "a/2/B", some 8⟩, ⟨UsLaw.Usc.T14.«s2927», "a/2/C", some 16⟩], quote := "A provider of child care services" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2927», "a/2/A", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2927», "a/2/B", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2927», "a/2/B/i", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2927», "a/2/B/ii", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2927», "a/2/B/ii/I", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2927», "a/2/B/ii/II", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2927», "a/2/B/ii/III", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2927», "a/2/B/ii/IV", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2927», "a/2/B/ii/V", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2927», "a/2/C", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2927», "a/3", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2927», "a/3/A", some 18⟩, rules := [{ kind := .permission, who := "Commandant", what := "provide financial assistance for in-home child care", quote := "Commandant may provide financial assistance to" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2927», "a/3/B", some 19⟩, rules := [{ kind := .duty, who := "Commandant", what := "establish policy and procedures for in-home childcare", refs := [⟨UsLaw.Usc.T14.«s2927», "a/3/B/i", some 20⟩, ⟨UsLaw.Usc.T14.«s2927», "a/3/B/ii", some 21⟩, ⟨UsLaw.Usc.T14.«s2927», "a/3/B/iii", some 22⟩], quote := "Commandant shall establish a policy and" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2927», "a/3/B/i", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2927», "a/3/B/ii", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2927», "a/3/B/iii", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2927», "a/3/B/iii/I", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2927», "a/3/B/iii/II", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2927», "b", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2927», "b/1", some 26⟩, rules := [{ kind := .duty, who := "Commandant", what := "provide subsidy assistance by direct payment", exc := ["b/3 applies"], refs := [⟨UsLaw.Usc.T14.«s2927», "a/1", some 1⟩, ⟨UsLaw.Usc.T14.«s2927», "b/3", some 28⟩], quote := "Commandant shall provide financial assistance under" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2927», "b/2", some 27⟩, rules := [{ kind := .duty, who := "Commandant", what := "establish direct payment policy within 180 days", refs := [⟨UsLaw.Usc.T14.«s2927», "b/1", some 26⟩], quote := "Commandant shall establish a policy to" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2927», "b/3", some 28⟩, rules := [{ kind := .permission, who := "Commandant", what := "pay subsidy assistance directly to eligible provider", cond := ["eligible member or individual approves in writing"], refs := [⟨UsLaw.Usc.T14.«s2927», "a/1", some 1⟩], quote := "Commandant may continue to provide financial" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2927», "b/4", some 29⟩, rules := [{ kind := .effect, who := "subsection (b)", what := "does not affect preexisting reimbursement arrangements", refs := [⟨UsLaw.Usc.T14.«s2927», "b/1", some 26⟩, ⟨UsLaw.Usc.T14.«s2927», "b/2", some 27⟩, ⟨UsLaw.Usc.T14.«s2927», "b/3", some 28⟩], quote := "Nothing in this subsection may be" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29] }
 
-noncomputable def c_s562 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s562»,
+noncomputable def c_s2941 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2941»,
     items := [
-      { loc := ⟨UsLaw.Usc.T14.«s562», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s562», "1", some 0⟩, rules := [{ kind := .duty, who := "adjudicating individual", what := "be qualified specialist in marine safety to judge appeal merits", exc := ["individual is Commandant", "meets paragraph (2)"], refs := [⟨UsLaw.Usc.T14.«s562», "2", some 1⟩], quote := "be a qualified specialist with the" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s562», "2", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s562», "2/A", some 2⟩, rules := [{ kind := .duty, who := "staff member", what := "meet marine safety qualification requirements of paragraph (1)", cond := ["adjudicating individual is not qualified specialist", "adjudicating individual is not Commandant"], refs := [⟨UsLaw.Usc.T14.«s562», "1", some 0⟩], quote := "meets the requirements of paragraph (1)" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s562», "2/B", some 3⟩, rules := [{ kind := .duty, who := "staff member", what := "actively advise individual adjudicating appeal", cond := ["adjudicating individual is not qualified specialist", "adjudicating individual is not Commandant"], quote := "actively advises the individual adjudicating the" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s562», "2/C", some 4⟩, rules := [{ kind := .duty, who := "staff member", what := "concur in writing on the decision on appeal", cond := ["adjudicating individual is not qualified specialist", "adjudicating individual is not Commandant"], quote := "concurs in writing on the decision" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+      { loc := ⟨UsLaw.Usc.T14.«s2941», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2941», "1", some 0⟩, rules := [{ kind := .definition, who := "construct", what := "to build, renovate, or improve military housing", quote := "term “construct” means to build, renovate," }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2941», "2", some 1⟩, rules := [{ kind := .definition, who := "construction", what := "building, renovating, or improving military housing", quote := "term “construction” means building, renovating, or" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2941», "3", some 2⟩, rules := [{ kind := .definition, who := "military unaccompanied housing", what := "military housing for members unaccompanied by dependents", quote := "“military unaccompanied housing” means military housing" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2941», "4", some 3⟩, rules := [{ kind := .definition, who := "United States", what := "includes Puerto Rico, Guam, Virgin Islands, DC", scope := "/us/usc/t14/ch29", quote := "“United States” includes the Commonwealth of" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s563 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s563»,
+noncomputable def c_s2942 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2942»,
     items := [
-      { loc := ⟨UsLaw.Usc.T14.«s563», "a", some 0⟩, rules := [{ kind := .duty, who := "Commandant", what := "notify specified entities before determining waterway is navigable for jurisdiction", when := "at least 90 days prior", refs := [⟨UsLaw.Usc.T14.«s563», "a/1", some 1⟩, ⟨UsLaw.Usc.T14.«s563», "a/2", some 2⟩, ⟨UsLaw.Usc.T14.«s563», "a/3", some 3⟩], quote := "Commandant shall provide notification regarding the" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s563», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s563», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s563», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s563», "b", some 4⟩, rules := [{ kind := .duty, who := "Commandant", what := "include specified analyses and cost estimate in notification to committees", refs := [⟨UsLaw.Usc.T14.«s563», "a/3", some 3⟩, ⟨UsLaw.Usc.T14.«s563», "b/1", some 5⟩, ⟨UsLaw.Usc.T14.«s563», "b/2", some 6⟩, ⟨UsLaw.Usc.T14.«s563», "b/3", some 7⟩], quote := "Each notification provided under subsection (a)" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s563», "b/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s563», "b/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s563», "b/3", some 7⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+      { loc := ⟨UsLaw.Usc.T14.«s2942», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "acquire or construct military family and unaccompanied housing", refs := [⟨UsLaw.Usc.T14.«s2942», "a/1", some 1⟩, ⟨UsLaw.Usc.T14.«s2942», "a/2", some 2⟩], quote := "Secretary may acquire or construct the" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2942», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2942», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2942», "b", some 3⟩, rules := [{ kind := .prohibition, who := "Congress", what := "appropriate funds without House and Senate committee approvals", scope := "/us/usc/t14/ch29", quote := "No appropriation shall be made to" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s564 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s564»,
+noncomputable def c_s2943 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2943»,
     items := [
-      { loc := ⟨UsLaw.Usc.T14.«s564», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s564», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Coast Guard vessel", what := "maintain written procedure ensuring sexual assault victims rapid examination access", when := "before embarking on prescheduled voyage", refs := [⟨UsLaw.Usc.T14.«s564», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T14.«s564», "a/1/B", some 3⟩, ⟨UsLaw.Usc.T14.«s564», "a/2", some 4⟩], quote := "shall have in place a written" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s564», "a/1/A", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s564», "a/1/B", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s564», "a/2", some 4⟩, rules := [{ kind := .duty, who := "Coast Guard vessel", what := "account for specified factors in sexual assault examination procedure", refs := [⟨UsLaw.Usc.T14.«s564», "a/1", some 1⟩, ⟨UsLaw.Usc.T14.«s564», "a/2/A", some 5⟩, ⟨UsLaw.Usc.T14.«s564», "a/2/B", some 6⟩, ⟨UsLaw.Usc.T14.«s564», "a/2/C", some 7⟩, ⟨UsLaw.Usc.T14.«s564», "a/2/D", some 8⟩, ⟨UsLaw.Usc.T14.«s564», "a/2/E", some 9⟩, ⟨UsLaw.Usc.T14.«s564», "a/2/F", some 10⟩, ⟨UsLaw.Usc.T14.«s564», "a/2/G", some 11⟩, ⟨UsLaw.Usc.T14.«s564», "a/2/H", some 12⟩, ⟨UsLaw.Usc.T14.«s564», "a/2/I", some 13⟩], quote := "operating procedure required by paragraph (1)" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s564», "a/2/A", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s564», "a/2/B", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s564», "a/2/C", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s564», "a/2/D", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s564», "a/2/E", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s564», "a/2/F", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s564», "a/2/G", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s564», "a/2/H", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s564», "a/2/I", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s564», "b", some 14⟩, rules := [{ kind := .duty, who := "Commandant", what := "report annually on sexual assault forensic examinations delayed over 3 days", quote := "Commandant shall submit to the Transportation" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+      { loc := ⟨UsLaw.Usc.T14.«s2943», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "lease housing facilities near installations as public quarters", quote := "Secretary is authorized to lease hous­ing" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2943», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2943», "b/1", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "designate inadequate public quarters as rental housing", quote := "designate as rental housing such housing" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2943», "b/2", some 3⟩, rules := [{ kind := .power, who := "Secretary", what := "lease inadequate housing to Coast Guard members", quote := "lease inadequate housing to members of" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2943», "c", some 4⟩, rules := [{ kind := .permission, who := "Commandant", what := "hire quarters for personnel lacking sufficient quarters", quote := "Commandant may hire quarters for personnel," }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s565 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s565»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T14.«s565», "", none⟩, rules := [{ kind := .duty, who := "Commandant", what := "ensure procured unmanned aircraft systems support Coast Guard primary duties", refs := [⟨UsLaw.Usc.T14.«s102», "", none⟩], quote := "Commandant shall ensure that such system" }] }],
-    worded := [none] }
-
-noncomputable def c_s701 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s701»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T14.«s701», "a", some 0⟩, rules := [{ kind := .permission, who := "Coast Guard", what := "utilize personnel and facilities to assist specified governmental entities", when := "requested by proper authority; especially qualified", quote := "Coast Guard may, when so requested" },
-        { kind := .power, who := "Commandant", what := "prescribe conditions including reimbursement for personnel and facilities provided", refs := [⟨UsLaw.Usc.T14.«s701», "a", some 0⟩], quote := "Commandant may prescribe conditions, including reimbursement" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s701», "b", some 1⟩, rules := [{ kind := .permission, who := "Coast Guard", what := "avail itself of personnel, advice, information, and facilities of other governments", cond := ["consent of head of agency concerned"], quote := "Coast Guard, with the consent of" },
-        { kind := .permission, who := "Coast Guard", what := "pay travel and per diem expenses for state or local employees", quote := "Coast Guard may make payments for" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s702 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s702»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T14.«s702», "", none⟩, rules := [{ kind := .permission, who := "Coast Guard", what := "exchange safety information with foreign governments and suggest collaboration", quote := "Coast Guard, through the Secretary, may" }] }],
-    worded := [none] }
-
-noncomputable def c_s703 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s703»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T14.«s703», "", none⟩, rules := [{ kind := .effect, who := "Coast Guard officers", what := "deemed officers of customs and subject to Treasury customs regulations", quote := "deemed to be officers of the" }] }],
-    worded := [none] }
-
-noncomputable def c_s704 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s704»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T14.«s704», "a", some 0⟩, rules := [{ kind := .permission, who := "Secretary of the Army or Air Force", what := "receive Coast Guard members for instruction in maintained schools", when := "requested by Secretary", quote := "at the request of the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s704», "b", some 1⟩, rules := [{ kind := .right, who := "Coast Guard members", what := "purchase quartermaster supplies from Army at Army prices", quote := "shall be permitted to purchase quartermaster" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s704», "c", some 2⟩, rules := [{ kind := .permission, who := "Secretary of the Army", what := "sell ordnance property to Coast Guard officers for public service", quote := "Articles of ordnance property may be" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def all : List Coverage := [c_s2162, c_s2163, c_s2164, c_s2165, c_s2166, c_s2181, c_s2182, c_s2301, c_s2302, c_s2303, c_s2304, c_s2305, c_s2306, c_s2307, c_s2308, c_s2309, c_s2310, c_s2311, c_s2312, c_s2313, c_s2314, c_s2315, c_s2316, c_s2317, c_s2318, c_s2319, c_s2501, c_s2502, c_s2503, c_s2504, c_s2505, c_s2506, c_s2507, c_s2508, c_s2509, c_s2510, c_s2511, c_s2512, c_s2513, c_s2514, c_s2515, c_s2516, c_s2517, c_s2518, c_s2519, c_s2521, c_s2531, c_s2532, c_s2533, c_s2534, c_s2535, c_s2536, c_s2537, c_s301, c_s302, c_s303, c_s304, c_s305, c_s306, c_s307, c_s308, c_s309, c_s310, c_s311, c_s312, c_s313, c_s314, c_s315, c_s316, c_s317, c_s318, c_s331, c_s332, c_s333, c_s334, c_s335, c_s336, c_s337, c_s338, c_s339, c_s501, c_s502, c_s504, c_s505, c_s506, c_s507, c_s508, c_s509, c_s510, c_s511, c_s521, c_s522, c_s523, c_s524, c_s525, c_s526, c_s527, c_s528, c_s529, c_s541, c_s542, c_s543, c_s544, c_s545, c_s546, c_s547, c_s548, c_s549, c_s550, c_s551, c_s552, c_s561, c_s562, c_s563, c_s564, c_s565, c_s701, c_s702, c_s703, c_s704]
+noncomputable def all : List Coverage := [c_s2162, c_s2163, c_s2164, c_s2165, c_s2166, c_s2181, c_s2182, c_s2301, c_s2302, c_s2303, c_s2304, c_s2305, c_s2306, c_s2307, c_s2308, c_s2309, c_s2310, c_s2311, c_s2312, c_s2313, c_s2314, c_s2315, c_s2316, c_s2317, c_s2318, c_s2319, c_s2501, c_s2502, c_s2503, c_s2504, c_s2505, c_s2506, c_s2507, c_s2508, c_s2509, c_s2510, c_s2511, c_s2512, c_s2513, c_s2514, c_s2515, c_s2516, c_s2517, c_s2518, c_s2519, c_s2521, c_s2531, c_s2532, c_s2533, c_s2534, c_s2535, c_s2536, c_s2537, c_s2538, c_s2539, c_s2701, c_s2702, c_s2703, c_s2704, c_s2706, c_s2707, c_s2708, c_s2709, c_s2710, c_s2711, c_s2712, c_s2713, c_s2731, c_s2732, c_s2733, c_s2734, c_s2735, c_s2736, c_s2737, c_s2738, c_s2739, c_s2740, c_s2741, c_s2742, c_s2743, c_s2744, c_s2745, c_s2746, c_s2747, c_s2748, c_s2761, c_s2762, c_s2763, c_s2764, c_s2765, c_s2766, c_s2767, c_s2768, c_s2769, c_s2770, c_s2771, c_s2772, c_s2773, c_s2774, c_s2775, c_s2776, c_s2777, c_s2778, c_s2779, c_s2901, c_s2902, c_s2903, c_s2904, c_s2905, c_s2906, c_s2921, c_s2922, c_s2923, c_s2924, c_s2925, c_s2926, c_s2927, c_s2941, c_s2942, c_s2943]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
 theorem ok0 : [c_s2162, c_s2163, c_s2164, c_s2165, c_s2166, c_s2181, c_s2182, c_s2301, c_s2302, c_s2303, c_s2304, c_s2305, c_s2306, c_s2307, c_s2308, c_s2309, c_s2310, c_s2311, c_s2312, c_s2313, c_s2314, c_s2315, c_s2316, c_s2317, c_s2318, c_s2319, c_s2501, c_s2502, c_s2503, c_s2504, c_s2505, c_s2506, c_s2507, c_s2508, c_s2509, c_s2510, c_s2511, c_s2512, c_s2513, c_s2514, c_s2515, c_s2516, c_s2517, c_s2518, c_s2519, c_s2521, c_s2531].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s2532, c_s2533, c_s2534, c_s2535, c_s2536, c_s2537, c_s301, c_s302, c_s303, c_s304, c_s305, c_s306, c_s307, c_s308, c_s309, c_s310, c_s311, c_s312, c_s313, c_s314, c_s315, c_s316].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s317, c_s318, c_s331, c_s332, c_s333, c_s334, c_s335, c_s336, c_s337, c_s338, c_s339, c_s501, c_s502, c_s504, c_s505, c_s506, c_s507].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s508, c_s509, c_s510, c_s511, c_s521, c_s522, c_s523, c_s524, c_s525, c_s526, c_s527, c_s528, c_s529, c_s541, c_s542, c_s543, c_s544, c_s545, c_s546, c_s547, c_s548, c_s549, c_s550, c_s551, c_s552, c_s561, c_s562, c_s563, c_s564, c_s565, c_s701, c_s702, c_s703, c_s704].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s2532, c_s2533, c_s2534, c_s2535, c_s2536, c_s2537, c_s2538, c_s2539, c_s2701, c_s2702, c_s2703, c_s2704, c_s2706, c_s2707, c_s2708, c_s2709, c_s2710, c_s2711, c_s2712, c_s2713, c_s2731, c_s2732, c_s2733, c_s2734, c_s2735, c_s2736, c_s2737, c_s2738, c_s2739, c_s2740, c_s2741, c_s2742, c_s2743, c_s2744, c_s2745, c_s2746, c_s2747, c_s2748, c_s2761, c_s2762, c_s2763, c_s2764, c_s2765, c_s2766, c_s2767, c_s2768, c_s2769, c_s2770, c_s2771, c_s2772, c_s2773, c_s2774, c_s2775, c_s2776, c_s2777, c_s2778, c_s2779].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s2901, c_s2902, c_s2903, c_s2904, c_s2905, c_s2906, c_s2921, c_s2922, c_s2923, c_s2924, c_s2925, c_s2926, c_s2927, c_s2941, c_s2942, c_s2943].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T14.N1

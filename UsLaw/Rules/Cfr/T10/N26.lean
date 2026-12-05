@@ -1,2603 +1,1380 @@
 import UsLaw.Kernel.Norm
+import UsLaw.Cfr.T10.S10
+import UsLaw.Cfr.T10.S11
+import UsLaw.Cfr.T10.S14
 import UsLaw.Cfr.T10.S2
 import UsLaw.Cfr.T10.S3
-import UsLaw.Cfr.T10.S4
-import UsLaw.Cfr.T10.S5
-import UsLaw.Cfr.T10.S7
-import UsLaw.Cfr.T10.S8
-import UsLaw.Cfr.T29.S15
-import UsLaw.Usc.T21.S1
+import UsLaw.Cfr.T26.S8
+import UsLaw.Cfr.T31.S17
+import UsLaw.Cfr.T31.S3
+import UsLaw.Cfr.T5.S12
+import UsLaw.Usc.T11.S0
+import UsLaw.Usc.T15.S1
+import UsLaw.Usc.T26.S4
+import UsLaw.Usc.T28.S1
+import UsLaw.Usc.T30.S2
+import UsLaw.Usc.T31.S0
+import UsLaw.Usc.T42.S13
+import UsLaw.Usc.T42.S21
+import UsLaw.Usc.T42.S23
 import UsLaw.Usc.T44.S0
+import UsLaw.Usc.T5.S1
 
 namespace UsLaw.Rules.Cfr.T10.N26
 open UsLaw
 
-noncomputable def c_s25_9 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s25.9»,
+noncomputable def c_s1303_103 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s1303.103»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s25.9», "", none⟩, rules := [{ kind := .procedure, who := "sender", what := "address communications to Director, Division of Facilities and Security", quote := "communications and reports concerning the regulations" },
-        { kind := .procedure, who := "sender of electronic submission", what := "submit in manner enabling single page processing and retrieval", quote := "Electronic submissions must be made in" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.103», "a", some 0⟩, rules := [{ kind := .right, who := "public", what := "use public reading area at Board office", refs := [⟨UsLaw.Cfr.T10.«s1303.103», "a/1", some 1⟩, ⟨UsLaw.Cfr.T10.«s1303.103», "a/2", some 2⟩, ⟨UsLaw.Cfr.T10.«s1303.103», "a/3", some 3⟩, ⟨UsLaw.Cfr.T10.«s1303.103», "a/4", some 4⟩], quote := "public reading area is available at" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.103», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.103», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.103», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.103», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.103», "b", some 5⟩, rules := [{ kind := .right, who := "public", what := "request documents through Web site, letter, or fax", refs := [⟨UsLaw.Cfr.T10.«s1303.103», "b", some 5⟩], quote := "Documents also may be requested through" },
+        { kind := .effect, who := "materials produced by Board", what := "in public domain unless otherwise noted", refs := [⟨UsLaw.Cfr.T10.«s1303.103», "b", some 5⟩], quote := "public domain unless otherwise noted" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.103», "c", some 6⟩, rules := [{ kind := .right, who := "public", what := "inspect Board records electronically at website", refs := [⟨UsLaw.Cfr.T10.«s1303.103», "c", some 6⟩], quote := "records are available electronically at the" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.103», "d", some 7⟩, rules := [{ kind := .right, who := "public", what := "inspect and copy specified Board records", refs := [⟨UsLaw.Cfr.T10.«s1303.103», "d/1", some 8⟩, ⟨UsLaw.Cfr.T10.«s1303.103», "d/2", some 9⟩, ⟨UsLaw.Cfr.T10.«s1303.103», "d/3", some 10⟩, ⟨UsLaw.Cfr.T10.«s1303.103», "d/4", some 11⟩, ⟨UsLaw.Cfr.T10.«s1303.103», "d/5", some 12⟩, ⟨UsLaw.Cfr.T10.«s1303.103», "d/6", some 13⟩, ⟨UsLaw.Cfr.T10.«s1303.103», "d/7", some 14⟩], quote := "Records of the Board available for" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.103», "d/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.103», "d/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.103», "d/3", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.103», "d/4", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.103», "d/5", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.103», "d/6", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.103», "d/7", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.103», "e", some 15⟩, rules := [{ kind := .duty, who := "Board", what := "impose copying costs in accordance with section 1303.108", refs := [⟨UsLaw.Cfr.T10.«s1303.108», "", none⟩], quote := "cost of copying information available in" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
 
-noncomputable def c_s26_1 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.1»,
+noncomputable def c_s1303_104 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s1303.104»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.1», "", none⟩, rules := [{ kind := .purpose, who := "10 CFR Part 26", what := "prescribes requirements and standards for fitness-for-duty programs", quote := "prescribes requirements and standards for the" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.104», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.104», "a", some 0⟩, rules := [{ kind := .exemption, who := "classified defense or foreign policy records", what := "exempt from FOIA disclosure requirements", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "Specifically authorized under the criteria established" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.104», "b", some 1⟩, rules := [{ kind := .exemption, who := "internal personnel rules and practices", what := "exempt from FOIA disclosure requirements", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "Related solely to the internal personnel" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.104», "c", some 2⟩, rules := [{ kind := .exemption, who := "records specifically exempted by statute", what := "exempt from FOIA disclosure requirements", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩, ⟨UsLaw.Cfr.T10.«s1303.104», "c/1", some 3⟩, ⟨UsLaw.Cfr.T10.«s1303.104», "c/2", some 4⟩], quote := "Specifically exempted from disclosure by another" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.104», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.104», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.104», "d", some 5⟩, rules := [{ kind := .exemption, who := "privileged trade secrets and financial information", what := "exempt from FOIA disclosure requirements", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "Trade secrets, and commercial or financial" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.104», "e", some 6⟩, rules := [{ kind := .exemption, who := "interagency or intra-agency memoranda", what := "exempt from FOIA disclosure requirements", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "Interagency or intra-agency memoranda or letters" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.104», "f", some 7⟩, rules := [{ kind := .exemption, who := "personnel, medical, or invasion of privacy files", what := "exempt from FOIA disclosure requirements", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "Personnel, medical, or similar files that" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.104», "g", some 8⟩, rules := [{ kind := .exemption, who := "law enforcement records", what := "exempt from FOIA disclosure to extent specified", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩, ⟨UsLaw.Cfr.T10.«s1303.104», "g/1", some 9⟩, ⟨UsLaw.Cfr.T10.«s1303.104», "g/2", some 10⟩, ⟨UsLaw.Cfr.T10.«s1303.104», "g/3", some 11⟩, ⟨UsLaw.Cfr.T10.«s1303.104», "g/4", some 12⟩, ⟨UsLaw.Cfr.T10.«s1303.104», "g/5", some 13⟩, ⟨UsLaw.Cfr.T10.«s1303.104», "g/6", some 14⟩], quote := "Records or information compiled for law" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.104», "g/1", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.104», "g/2", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.104», "g/3", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.104», "g/4", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.104», "g/5", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.104», "g/6", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.104», "h", some 15⟩, rules := [{ kind := .exemption, who := "financial institution reports", what := "exempt from FOIA disclosure requirements", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "Contained in or related to examination" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.104», "h/i", some 16⟩, rules := [{ kind := .exemption, who := "geological and geophysical data concerning wells", what := "exempt from FOIA disclosure requirements", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "Geological and geophysical information and data" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
 
-noncomputable def c_s26_101 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.101»,
+noncomputable def c_s1303_105 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s1303.105»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.101», "a", some 0⟩, rules := [{ kind := .duty, who := "collector", what := "begin confirmatory test within 30 minutes of initial", amt := "<= 30 minutes", quote := "The confirmatory test must begin as" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.101», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.101», "b/1", some 2⟩, rules := [{ kind := .duty, who := "collector", what := "conduct air blank on EBT before donor", quote := "conduct an air blank on the" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.101», "b/2", some 3⟩, rules := [{ kind := .duty, who := "collector", what := "verify reading is 0.00 or repeat", quote := "Verify that the reading is 0.00." },
-        { kind := .permission, who := "collector", what := "proceed with test", cond := ["air blank reading is 0.00"], quote := "the test may proceed." }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.101», "b/3", some 4⟩, rules := [{ kind := .permission, who := "collector", what := "proceed with test", cond := ["second air blank reading is 0.00"], quote := "the test may proceed." },
-        { kind := .duty, who := "collector", what := "remove EBT from service and use another", cond := ["second air blank exceeds 0.00"], quote := "take the EBT out of service" },
-        { kind := .prohibition, who := "collector", what := "not use EBT until calibrated within tolerance", cond := ["taken out of service under b/3"], quote := "may not be used for further" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.101», "b/4", some 5⟩, rules := [{ kind := .duty, who := "collector", what := "open mouthpiece in view of donor and insert", quote := "Open an individually wrapped or sealed" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.101», "b/5", some 6⟩, rules := [{ kind := .duty, who := "collector", what := "read EBT unique test number with donor", quote := "Read the unique test number displayed" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.101», "b/6", some 7⟩, rules := [{ kind := .duty, who := "collector", what := "instruct donor to blow into mouthpiece adequately", quote := "Instruct the donor to blow steadily" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.101», "b/7", some 8⟩, rules := [{ kind := .duty, who := "collector", what := "show result, record result, and document time", quote := "Show the donor the result displayed" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.101», "c", some 9⟩, rules := [{ kind := .duty, who := "collector", what := "collect only one breath specimen for confirmatory test", exc := ["problems in administering require additional collection"], quote := "collect only one breath specimen for" },
-        { kind := .duty, who := "collector", what := "rely on first successful collection specimen", cond := ["additional collection required"], quote := "rely on the breath specimen from" },
-        { kind := .prohibition, who := "licensee", what := "not require calculating average or combining breath results", quote := "may not require collectors to calculate" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.101», "d", some 10⟩, rules := [{ kind := .permission, who := "collector", what := "use same EBT for confirmatory testing", cond := ["EBT met requirements of 26.91b and c"], refs := [⟨UsLaw.Cfr.T10.«s26.91», "b", some 1⟩, ⟨UsLaw.Cfr.T10.«s26.91», "c", some 2⟩], quote := "the same EBT may be used" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.105», "a", some 0⟩, rules := [{ kind := .duty, who := "requestor", what := "submit written FOIA request", quote := "A written FOIA request must be submitted." }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.105», "a/1", some 1⟩, rules := [{ kind := .permission, who := "requestor", what := "write to NWTRB Designated FOIA Officer", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.105», "a/2", some 2⟩, rules := [{ kind := .permission, who := "requestor", what := "send e-mail request specifying FOIA request", quote := "Send an e-mail request to foia@nwtrb.gov" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.105», "a/3", some 3⟩, rules := [{ kind := .permission, who := "requestor", what := "submit request by fax", quote := "Fax: 703-235-4495." }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.105», "b", some 4⟩, rules := [{ kind := .duty, who := "requestor", what := "include written authorization or proof of death", cond := ["request is for records about someone else"], refs := [⟨UsLaw.Cfr.T10.«s1303.105», "b/1", some 5⟩, ⟨UsLaw.Cfr.T10.«s1303.105», "b/2", some 6⟩], quote := "you must include either:" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.105», "b/1", some 5⟩, rules := [{ kind := .other, who := "requestor", what := "provide written authorization signed by individual", quote := "Written authorization signed by the person" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.105», "b/2", some 6⟩, rules := [{ kind := .other, who := "requestor", what := "provide proof individual is deceased", quote := "Proof that the individual is deceased" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.105», "c", some 7⟩, rules := [{ kind := .effect, who := "request", what := "deemed received on date received by FOIA office", refs := [⟨UsLaw.Cfr.T10.«s1303.107», "", none⟩], quote := "A request will be considered received" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.105», "d", some 8⟩, rules := [{ kind := .duty, who := "requestor", what := "clearly describe records in sufficient detail", quote := "Each request must clearly describe the desired records" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.105», "e", some 9⟩, rules := [{ kind := .other, who := "requestor", what := "should include specific record information whenever possible", quote := "Whenever possible, requests should include specific" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.105», "f", some 10⟩, rules := [{ kind := .duty, who := "FOIA Officer", what := "advise of additional information needed or state insufficiency", cond := ["request does not clearly describe records"], quote := "he or she will either advise you" },
+        { kind := .right, who := "requestor", what := "provide additional information or modify request", cond := ["request does not clearly describe records"], quote := "The requestor will then be given" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.105», "g", some 11⟩, rules := [{ kind := .effect, who := "requestor", what := "deemed to commit to pay applicable fees", exc := ["requestor seeks fee waiver"], refs := [⟨UsLaw.Cfr.T10.«s1303.108», "", none⟩], quote := "Submitting a FOIA request shall be considered" },
+        { kind := .permission, who := "requestor", what := "specify willingness to pay fees up to amount", quote := "you may specify a willingness to pay" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.105», "h", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.105», "h/1", some 13⟩, rules := [{ kind := .exemption, who := "Board", what := "compile or create records solely for request", quote := "Compile or create records solely for the purpose" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.105», "h/2", some 14⟩, rules := [{ kind := .exemption, who := "Board", what := "provide records not yet in existence", quote := "Provide records not yet in existence" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.105», "h/3", some 15⟩, rules := [{ kind := .exemption, who := "Board", what := "restore records destroyed or disposed of", quote := "Restore records destroyed or otherwise disposed of" },
+        { kind := .duty, who := "FOIA Officer", what := "notify requestor records destroyed or disposed of", quote := "the FOIA Officer must notify the requestor" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
 
-noncomputable def c_s26_103 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.103»,
+noncomputable def c_s1303_106 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s1303.106»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.103», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.103», "a/1", some 1⟩, rules := [{ kind := .effect, who := "licensee", what := "confirmatory test result confirmed positive", cond := ["confirmatory test 0.04 percent BAC higher"], amt := ">= 0.04 percent BAC", refs := [⟨UsLaw.Cfr.T10.«s26.103», "a", some 0⟩], quote := "When the result of the confirmatory" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.103», "a/2", some 2⟩, rules := [{ kind := .effect, who := "licensee", what := "confirmatory test result confirmed positive", cond := ["BAC >= 0.03 percent", "in work status >= 1 hour"], amt := ">= 0.03 percent BAC", refs := [⟨UsLaw.Cfr.T10.«s26.103», "a", some 0⟩], quote := "When the result of the confirmatory" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.103», "a/3", some 3⟩, rules := [{ kind := .effect, who := "licensee", what := "confirmatory test result confirmed positive", cond := ["BAC >= 0.02 percent", "in work status >= 2 hours"], amt := ">= 0.02 percent BAC", refs := [⟨UsLaw.Cfr.T10.«s26.103», "a", some 0⟩], quote := "When the result of the confirmatory" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.103», "b", some 4⟩, rules := [{ kind := .duty, who := "collector", what := "declare test negative and inform FFD management", cond := ["BAC in [0.01, 0.02)", "work status >= 3 hours"], amt := ">= 0.01 percent BAC, < 0.02 percent BAC", quote := "declare the test result as negative" },
-        { kind := .prohibition, who := "licensee", what := "prohibit donor from performing duties subject to subpart", cond := ["BAC in [0.01, 0.02)", "work status >= 3 hours"], amt := ">= 0.01 percent BAC, < 0.02 percent BAC", quote := "prohibit the donor from performing any" },
-        { kind := .prohibition, who := "licensee", what := "not return donor to duties until determined fit", cond := ["BAC in [0.01, 0.02)", "work status >= 3 hours"], amt := ">= 0.01 percent BAC, < 0.02 percent BAC", quote := "may not return the individual to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.106», "", none⟩, rules := [{ kind := .power, who := "Executive Director or designated FOIA Officer", what := "grant or deny request and determine fees", quote := "authorized to grant or deny any request" },
+        { kind := .duty, who := "Board", what := "include only records in possession on search date", quote := "the Board will include only records" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.106», "a", some 0⟩, rules := [{ kind := .duty, who := "FOIA Officer", what := "notify requestor in writing", cond := ["no records are responsive to request"], quote := "the FOIA Officer will notify the requestor" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.106», "b", some 1⟩, rules := [{ kind := .duty, who := "FOIA Officer", what := "notify requestor in writing with required elements", cond := ["denying request in whole or part"], refs := [⟨UsLaw.Cfr.T10.«s1303.106», "b/1", some 2⟩, ⟨UsLaw.Cfr.T10.«s1303.106», "b/2", some 3⟩, ⟨UsLaw.Cfr.T10.«s1303.106», "b/3", some 4⟩], quote := "he/she will notify the requestor in writing." }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.106», "b/1", some 2⟩, rules := [{ kind := .other, who := "FOIA Officer", what := "include name and title of person denying", quote := "The name and title or position" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.106», "b/2", some 3⟩, rules := [{ kind := .other, who := "FOIA Officer", what := "include statement of reasons and FOIA exemptions", quote := "A brief statement of the reasons" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.106», "b/3", some 4⟩, rules := [{ kind := .other, who := "FOIA Officer", what := "include appeal statement and § 1303.114 requirements", refs := [⟨UsLaw.Cfr.T10.«s1303.114», "", none⟩], quote := "A statement that the denial may be appealed" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.106», "c", some 5⟩, rules := [{ kind := .duty, who := "Board", what := "refer requestor to issuing agency in writing", cond := ["request for record not produced by Board"], quote := "the Board shall refer the requestor" },
+        { kind := .duty, who := "Board", what := "determine if Board portion can be released", cond := ["co-mingled records requested"], quote := "the Board shall determine whether the portion" },
+        { kind := .duty, who := "Board", what := "redact non-public information from other federal agencies", when := "before releasing portion of co-mingled record", quote := "the Board shall redact the non-public" },
+        { kind := .duty, who := "Board", what := "inform requestor of redaction reason and refer", when := "before releasing portion of co-mingled record", quote := "Board shall inform the requestor of the reason" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.106», "d", some 6⟩, rules := [{ kind := .duty, who := "Board", what := "give requestor agency contact address and sections", when := "referring all or part of request", quote := "it shall give the requestor the address" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.106», "e", some 7⟩, rules := [{ kind := .duty, who := "Board", what := "provide response within deadline for non-referred parts", refs := [⟨UsLaw.Cfr.T10.«s1303.107», "", none⟩], quote := "The Board shall provide, within the FOIA deadline," },
+        { kind := .duty, who := "Board", what := "refer request and notify requestor promptly", when := "referral is determined appropriate", quote := "Requests will be referred to other agencies" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.106», "f", some 8⟩, rules := [{ kind := .power, who := "Board", what := "make agreements eliminating consultations or referrals", quote := "The Board may make agreements with other agencies" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
-noncomputable def c_s26_105 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.105»,
+noncomputable def c_s1303_107 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s1303.107»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.105», "a", some 0⟩, rules := [{ kind := .duty, who := "collector", what := "ask donor to remove unnecessary outer garments", quote := "ask the donor to remove any" },
-        { kind := .duty, who := "collector", what := "ensure personal belongings remain outside urination stall", quote := "ensure that all personal belongings such" },
-        { kind := .permission, who := "donor", what := "retain wallet", quote := "The donor may retain his or" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.105», "b", some 1⟩, rules := [{ kind := .duty, who := "collector", what := "ask donor to empty pockets and display items", quote := "ask the donor to empty his" },
-        { kind := .duty, who := "donor", what := "permit collector to observe pocket items", quote := "The donor shall permit the collector" },
-        { kind := .effect, who := "donor", what := "refusing to show pocket items is refusal to test", cond := ["donor refuses to show pocket items"], quote := "this is considered a refusal to" },
-        { kind := .duty, who := "collector", what := "contact MRO or FFD manager regarding observed collection", cond := ["suspect item brought with intent to adulterate"], quote := "contact the MRO or FFD program" },
-        { kind := .duty, who := "collector", what := "secure inadvertent item and continue normal collection", cond := ["item appears inadvertently brought"], quote := "secure the item and continue with" },
-        { kind := .permission, who := "donor", what := "place items back into pockets", cond := ["no adulterating items identified"], quote := "may place the items back into" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.105», "c", some 2⟩, rules := [{ kind := .duty, who := "collector", what := "instruct donor to wash and dry hands", quote := "instruct the donor to wash and" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.105», "d", some 3⟩, rules := [{ kind := .duty, who := "donor", what := "remain with collector after washing hands", quote := "the donor shall remain in the" },
-        { kind := .prohibition, who := "donor", what := "not access water, soap, or cleaning agents", when := "after washing hands before providing specimen", quote := "may not have access to any" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.105», "e", some 4⟩, rules := [{ kind := .permission, who := "collector", what := "select or allow donor to select collection container", quote := "may select, or allow the donor" },
-        { kind := .duty, who := "person", what := "unwrap container with both collector and donor present", quote := "Either the collector or the donor," },
-        { kind := .prohibition, who := "donor", what := "take nothing from kit into stall except container", quote := "may not take anything from the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s26_107 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.107»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.107», "a", some 0⟩, rules := [{ kind := .duty, who := "collector", what := "direct donor to stall, provide quantity, not flush", refs := [⟨UsLaw.Cfr.T10.«s26.109», "a", some 0⟩], quote := "direct the donor to go into" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.107», "a/1", some 1⟩, rules := [{ kind := .duty, who := "donor", what := "provide urine specimen in private area", exc := ["directly observed collection required"], refs := [⟨UsLaw.Cfr.T10.«s26.115», "", none⟩], quote := "The donor shall provide his or" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.107», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "not go with donor into room or stall", exc := ["directly observed collection"], quote := "no one may go with the" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.107», "a/3", some 3⟩, rules := [{ kind := .permission, who := "collector", what := "set reasonable time limit for voiding", quote := "The collector may set a reasonable" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.107», "b/1", some 5⟩, rules := [{ kind := .duty, who := "collector", what := "pay careful attention to donor during collection", exc := ["provided in 26.109(b)(1)"], refs := [⟨UsLaw.Cfr.T10.«s26.109», "b/1", some 2⟩], quote := "pay careful attention to the donor" },
-        { kind := .duty, who := "collector", what := "document subversion conduct and contact FFD management", cond := ["conduct indicating subversion is detected"], refs := [⟨UsLaw.Cfr.T10.«s26.115», "", none⟩], quote := "document a description of the conduct" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.107», "b/2", some 6⟩, rules := [{ kind := .duty, who := "person", what := "inform collector of donor conduct indicating subversion", cond := ["hydration monitor used"], refs := [⟨UsLaw.Cfr.T10.«s26.109», "b/1", some 2⟩], quote := "immediately inform the collector of any" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.107», "c", some 7⟩, rules := [{ kind := .permission, who := "donor", what := "wash hands after submitting specimen", quote := "the donor shall be permitted to" },
-        { kind := .duty, who := "collector", what := "inspect toilet bowl and room, then flush toilet", quote := "inspect the toilet bowl and room" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.107», "d", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.107», "d/1", some 9⟩, rules := [{ kind := .duty, who := "collector", what := "inform donor refusal to test was determined", cond := ["refusal to test is determined"], refs := [⟨UsLaw.Cfr.T10.«s26.107», "d", some 8⟩], quote := "Inform the donor that a refusal" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.107», "d/2", some 10⟩, rules := [{ kind := .duty, who := "collector", what := "terminate collection process", cond := ["refusal to test is determined"], refs := [⟨UsLaw.Cfr.T10.«s26.107», "d", some 8⟩], quote := "Terminate the collection process;" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.107», "d/3", some 11⟩, rules := [{ kind := .duty, who := "collector", what := "document refusal to test description on CCF", cond := ["refusal to test is determined"], refs := [⟨UsLaw.Cfr.T10.«s26.107», "d", some 8⟩], quote := "Document a description of the refusal" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.107», "d/4", some 12⟩, rules := [{ kind := .duty, who := "collector", what := "discard urine specimens provided by donor", cond := ["refusal to test is determined"], exc := ["specimen collected under 26.31(c)(3)"], refs := [⟨UsLaw.Cfr.T10.«s26.107», "d", some 8⟩, ⟨UsLaw.Cfr.T10.«s26.31», "c/3", some 14⟩], quote := "Discard any urine specimen(s) provided" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.107», "d/5", some 13⟩, rules := [{ kind := .duty, who := "collector", what := "immediately inform FFD program manager", cond := ["refusal to test is determined"], refs := [⟨UsLaw.Cfr.T10.«s26.107», "d", some 8⟩], quote := "Immediately inform the FFD program manager." }] }],
-    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s26_109 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.109»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.109», "a", some 0⟩, rules := [{ kind := .duty, who := "licensee", what := "establish predetermined quantity of urine", amt := ">= 30 mL", refs := [⟨UsLaw.Cfr.T10.«s26.165», "b", some 4⟩], quote := "establish a predetermined quantity of urine" },
-        { kind := .duty, who := "licensee", what := "include additional 15 mL in predetermined quantity", cond := ["collected specimens are to be split"], amt := "15 mL", quote := "must include an additional 15" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.109», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.109», "b/1", some 2⟩, rules := [{ kind := .duty, who := "collector", what := "encourage donor hydration until providing 30 mL", cond := ["first specimen is less than 30 mL"], amt := "<= 40 ounces over 3 hours", refs := [⟨UsLaw.Cfr.T10.«s26.109», "b", some 1⟩], quote := "encourage the donor to drink a" },
-        { kind := .permission, who := "collector", what := "assign hydration monitoring to another collector or monitor", cond := ["first specimen is less than 30 mL"], refs := [⟨UsLaw.Cfr.T10.«s26.109», "b", some 1⟩, ⟨UsLaw.Cfr.T10.«s26.85», "a", some 0⟩], quote := "assign responsibility for monitoring a donor" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.109», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "collector", what := "explain hydration process and behavior to monitor", cond := ["another collector or monitor is used"], refs := [⟨UsLaw.Cfr.T10.«s26.109», "b/1", some 2⟩], quote := "explain the hydration process and acceptable" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.109», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "collector", what := "record monitor name on Federal CCF", cond := ["another collector or monitor is used"], refs := [⟨UsLaw.Cfr.T10.«s26.109», "b/1", some 2⟩], quote := "record the name of the other" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.109», "b/1/iii", some 5⟩, rules := [{ kind := .permission, who := "collector", what := "perform other collections during donor hydration", cond := ["another collector or monitor is used"], refs := [⟨UsLaw.Cfr.T10.«s26.109», "b/1", some 2⟩], quote := "perform other collections while the donor" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.109», "b/2", some 6⟩, rules := [{ kind := .duty, who := "collector", what := "provide separate container for each successive specimen", cond := ["first specimen less than 30 mL"], refs := [⟨UsLaw.Cfr.T10.«s26.109», "b", some 1⟩], quote := "provide the donor with a separate" },
-        { kind := .effect, who := "collector", what := "collection must end", cond := ["donor provides specimen of at least 30 mL"], amt := ">= 30 mL", refs := [⟨UsLaw.Cfr.T10.«s26.109», "b", some 1⟩], quote := "Once the donor provides a specimen" },
-        { kind := .prohibition, who := "licensee", what := "not require additional specimens nor impose sanctions", cond := ["specimen >= 30 mL but < predetermined"], amt := ">= 30 mL", refs := [⟨UsLaw.Cfr.T10.«s26.109», "b", some 1⟩], quote := "may not require the donor to" },
-        { kind := .duty, who := "collector", what := "forward specimen to HHS-certified lab", cond := ["specimen >= 30 mL but < predetermined"], amt := ">= 30 mL", refs := [⟨UsLaw.Cfr.T10.«s26.109», "b", some 1⟩], quote := "forward the specimen to the HHS-certified" },
-        { kind := .permission, who := "licensee", what := "process specimen under usual testing procedures", cond := ["donor provides at least predetermined quantity"], refs := [⟨UsLaw.Cfr.T10.«s26.109», "b", some 1⟩], quote := "specimen may be processed under the" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.109», "b/3", some 7⟩, rules := [{ kind := .duty, who := "collector", what := "discontinue collection and notify manager for shy bladder", cond := ["specimen not >= 30 mL within 3 hours"], amt := "< 30 mL, 3 hours", refs := [⟨UsLaw.Cfr.T10.«s26.109», "b", some 1⟩, ⟨UsLaw.Cfr.T10.«s26.119», "", none⟩], quote := "discontinue the collection and notify the" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.109», "b/4", some 8⟩, rules := [{ kind := .prohibition, who := "person", what := "not combine specimens", refs := [⟨UsLaw.Cfr.T10.«s26.109», "b", some 1⟩], quote := "Neither the donor nor the collector" },
-        { kind := .duty, who := "collector", what := "discard specimens of less than 30 mL", cond := ["first specimen less than 30 mL"], exc := ["reason to believe specimen was tampered with"], amt := "< 30 mL", refs := [⟨UsLaw.Cfr.T10.«s26.109», "b", some 1⟩, ⟨UsLaw.Cfr.T10.«s26.111», "", none⟩], quote := "discard specimens of less than 30" },
-        { kind := .duty, who := "collector", what := "prepare suspect specimen for lab and contact management", cond := ["specimen in [15, 30) mL and suspected altered"], amt := ">= 15 mL, < 30 mL", refs := [⟨UsLaw.Cfr.T10.«s26.109», "b", some 1⟩, ⟨UsLaw.Cfr.T10.«s26.115», "", none⟩], quote := "prepare the suspect specimen for shipping" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s26_11 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.11», "", none⟩, rules := [{ kind := .duty, who := "sender", what := "submit communications by mail, hand delivery, or electronic submission", exc := ["otherwise specified in this part"], quote := "all communications, applications, and reports" },
-        { kind := .procedure, who := "sender", what := "send copies of all communications to regional office and resident inspector", quote := "Copies of all communications must be" }] }],
-    worded := [none] }
-
-noncomputable def c_s26_111 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.111»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.111», "a", some 0⟩, rules := [{ kind := .duty, who := "collector", what := "measure specimen temperature within 4 minutes", when := "immediately after donor provides specimen", amt := "<= 4 minutes", quote := "measure the temperature of the specimen." },
-        { kind := .duty, who := "collector", what := "use device reflecting temperature and not contaminating", quote := "temperature-measuring device used must accurately" },
-        { kind := .effect, who := "collector", what := "temperature outside 90-100F is reason to believe alteration", cond := ["temperature outside 90 °F to 100 °F"], amt := "90 °F to 100 °F", quote := "is a reason to believe the" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.111», "b", some 1⟩, rules := [{ kind := .duty, who := "collector", what := "inspect specimen color, clarity, contaminants", when := "immediately after donor provides specimen", quote := "inspect the specimen to determine its" },
-        { kind := .duty, who := "collector", what := "note unusual findings on CCF", quote := "note any unusual findings on the" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.111», "c", some 2⟩, rules := [{ kind := .duty, who := "collector", what := "contact FFD manager regarding suspected subversion", cond := ["reason to believe donor altered specimen"], refs := [⟨UsLaw.Cfr.T10.«s26.111», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s26.111», "b", some 1⟩], quote := "contact the FFD program manager, who" },
-        { kind := .power, who := "FFD program manager", what := "require donor to provide specimen under direct observation", refs := [⟨UsLaw.Cfr.T10.«s26.111», "c", some 2⟩], quote := "may require the donor to provide" },
-        { kind := .duty, who := "collector", what := "inform donor of option to volunteer observed specimen", refs := [⟨UsLaw.Cfr.T10.«s26.111», "c", some 2⟩], quote := "inform the donor that he or" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.111», "d", some 3⟩, rules := [{ kind := .duty, who := "licensee", what := "send suspect specimen directly to HHS lab", cond := ["suspect specimen 15 mL or more"], amt := ">= 15 mL", refs := [⟨UsLaw.Cfr.T10.«s26.111», "c", some 2⟩], quote := "must be sent directly to the" },
-        { kind := .prohibition, who := "licensee", what := "not test suspect specimen at licensee testing facility", cond := ["suspect specimen 15 mL or more"], amt := ">= 15 mL", refs := [⟨UsLaw.Cfr.T10.«s26.111», "c", some 2⟩], quote := "may not be subject to initial" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.111», "e", some 4⟩, rules := [{ kind := .duty, who := "licensee", what := "preserve as much suspect specimen as possible", exc := ["conditions described in 26.107(d)(4)"], refs := [⟨UsLaw.Cfr.T10.«s26.107», "d/4", some 12⟩], quote := "As much of the suspect specimen" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s26_113 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.113»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.113», "a", some 0⟩, rules := [{ kind := .permission, who := "licensee", what := "use split-specimen methods of collection", quote := "may, but are not required to," }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.113», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.113», "b/1", some 2⟩, rules := [{ kind := .duty, who := "collector", what := "instruct donor to urinate into specimen container", cond := ["specimen to be split into Bottle A and B"], refs := [⟨UsLaw.Cfr.T10.«s26.113», "b", some 1⟩], quote := "instruct the donor to urinate into" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.113», "b/2", some 3⟩, rules := [{ kind := .duty, who := "collector", what := "pour 30 mL into Bottle A and >= 15 mL into B", cond := ["specimen to be split", "in presence of donor"], amt := "30 mL, >= 15 mL", refs := [⟨UsLaw.Cfr.T10.«s26.113», "b", some 1⟩, ⟨UsLaw.Cfr.T10.«s26.111», "a", some 0⟩], quote := "split the urine specimen. The collector" },
-        { kind := .duty, who := "collector", what := "pour remaining urine into B and forward both to lab", cond := ["Bottle B quantity is less than 15 mL"], amt := "< 15 mL", refs := [⟨UsLaw.Cfr.T10.«s26.113», "b", some 1⟩], quote := "pour the remaining urine into Bottle" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.113», "b/3", some 4⟩, rules := [{ kind := .duty, who := "collector", what := "ask donor to observe split and maintain visual contact", cond := ["specimen to be split into Bottle A and B"], refs := [⟨UsLaw.Cfr.T10.«s26.113», "b", some 1⟩], quote := "ask the donor to observe the" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.113», "c", some 5⟩, rules := [{ kind := .permission, who := "licensee", what := "use aliquots for licensee testing or additional drugs", cond := ["sufficient urine available after splitting A and B"], quote := "may use aliquots of the specimen" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s26_115 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.115»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.115», "a", some 0⟩, rules := [{ kind := .duty, who := "licensee or entity", what := "provide for donor privacy during urine specimen collection", exc := ["directed by subpart", "observed collection warranted"], refs := [⟨UsLaw.Cfr.T10.«s26.115», "a/1", some 1⟩, ⟨UsLaw.Cfr.T10.«s26.115», "a/2", some 2⟩, ⟨UsLaw.Cfr.T10.«s26.115», "a/3", some 3⟩, ⟨UsLaw.Cfr.T10.«s26.115», "a/4", some 4⟩, ⟨UsLaw.Cfr.T10.«s26.115», "a/5", some 5⟩], quote := "Procedures for collecting urine specimens must provide" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.115», "a/1", some 1⟩, rules := [{ kind := .effect, who := "grounds for directly observed collection", what := "donor presented substituted, adulterated, or invalid specimen without explanation", quote := "The donor has presented, at this or" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.115», "a/2", some 2⟩, rules := [{ kind := .effect, who := "grounds for directly observed collection", what := "donor presented specimen outside required temperature range", quote := "The donor has presented, at this collection" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.115», "a/3", some 3⟩, rules := [{ kind := .effect, who := "grounds for directly observed collection", what := "collector or monitor observes conduct indicating subversion attempt", refs := [⟨UsLaw.Cfr.T10.«s26.109», "b/1", some 2⟩], quote := "The collector, or the hydration monitor" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.115», "a/4", some 4⟩, rules := [{ kind := .effect, who := "grounds for directly observed collection", what := "directly observed collection is required under § 26.69", refs := [⟨UsLaw.Cfr.T10.«s26.69», "", none⟩], quote := "A directly observed collection is required" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.115», "a/5", some 5⟩, rules := [{ kind := .effect, who := "grounds for directly observed collection", what := "donor requests retest and specimen unavailable outside donor's control", refs := [⟨UsLaw.Cfr.T10.«s26.165», "f/2", some 24⟩], quote := "The donor requests a retest and" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.115», "b", some 6⟩, rules := [{ kind := .duty, who := "collector", what := "obtain agreement of FFD manager or MRO before observed collection", quote := "the collector shall obtain the agreement of" },
-        { kind := .duty, who := "collector", what := "ensure specimen collected under direct observation as soon as practicable", when := "after obtaining agreement", quote := "the collector shall ensure that a specimen" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.115», "c", some 7⟩, rules := [{ kind := .duty, who := "collector", what := "explain reason for direct observation to donor", refs := [⟨UsLaw.Cfr.T10.«s26.115», "a", some 0⟩], quote := "The collector shall explain to the donor" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.115», "d", some 8⟩, rules := [{ kind := .duty, who := "collector", what := "complete new Federal CCF for directly observed collection specimen", quote := "The collector shall complete a new Federal" },
-        { kind := .duty, who := "collector", what := "record observation and reasons on Federal CCF", quote := "The collector shall record that the collection" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.115», "e", some 9⟩, rules := [{ kind := .duty, who := "collector", what := "ensure observer is same gender as donor", quote := "The collector shall ensure that the observer" },
-        { kind := .prohibition, who := "person of opposite gender", what := "act as observer under any conditions", quote := "A person of the opposite gender may not" },
-        { kind := .permission, who := "collector", what := "use observer who is not collector or qualified collector", quote := "The observer may be a different person" },
-        { kind := .duty, who := "collector", what := "instruct observer on collection procedures in presence of donor", cond := ["observer is not qualified collector"], refs := [⟨UsLaw.Cfr.T10.«s26.115», "f", some 10⟩], quote := "the collector shall, in the presence" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.115», "f", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.115», "f/1", some 11⟩, rules := [{ kind := .duty, who := "observer", what := "instruct donor to adjust clothing to expose waist to knees", quote := "The observer shall instruct the donor to" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.115», "f/2", some 12⟩, rules := [{ kind := .duty, who := "observer", what := "watch donor urinate into collection container", quote := "The observer shall watch the donor urinate" },
-        { kind := .permission, who := "observer", what := "use reflective mirror to assist observation", cond := ["room configuration insufficient for direct observation"], quote := "A reflective mirror may be used to" },
-        { kind := .prohibition, who := "observer", what := "use video camera to assist observation process", quote := "the use of a video camera to" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.115», "f/3", some 13⟩, rules := [{ kind := .prohibition, who := "observer", what := "touch or handle collection container", cond := ["observer is not collector"], quote := "the observer may not touch or handle" },
-        { kind := .duty, who := "observer", what := "maintain visual contact with specimen until handed to collector", cond := ["observer is not collector"], quote := "shall maintain visual contact with the specimen" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.115», "f/4", some 14⟩, rules := [{ kind := .duty, who := "collector", what := "record observer's name on Federal CCF", cond := ["observer is not collector"], quote := "the collector shall record the observer's name" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.115», "g", some 15⟩, rules := [{ kind := .effect, who := "donor's refusal", what := "constitute an act to subvert testing process", cond := ["donor declines allowed or required directly observed collection"], quote := "the donor's refusal constitutes an act" },
-        { kind := .duty, who := "collector", what := "follow procedures in § 26.107(d)", cond := ["donor declines directly observed collection"], refs := [⟨UsLaw.Cfr.T10.«s26.107», "d", some 8⟩], quote := "the collector shall follow the procedures in" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.115», "h", some 16⟩, rules := [{ kind := .duty, who := "collector", what := "inform FFD program manager or designee", cond := ["directly observed collection should have been performed but was not"], quote := "the collector shall inform the FFD program" },
-        { kind := .duty, who := "FFD program manager or designee", what := "ensure directly observed collection is immediately performed", cond := ["directly observed collection was omitted"], quote := "The FFD program manager or designee shall" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s26_117 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.117»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.117», "a", some 0⟩, rules := [{ kind := .duty, who := "donor and collector", what := "keep donor's specimens in view before sealing and labeling", quote := "both the donor and the collector shall" },
-        { kind := .duty, who := "collector", what := "ask donor to observe transfer and sealing of container", cond := ["specimen or aliquot transferred to another container"], quote := "the collector shall ask the donor to" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.117», "b", some 1⟩, rules := [{ kind := .duty, who := "collector and donor", what := "be present together during procedures in section", quote := "Both the collector and the donor shall" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.117», "c", some 2⟩, rules := [{ kind := .duty, who := "collector", what := "place identification label securely on each container", quote := "The collector shall place an identification label" },
-        { kind := .duty, who := "collector", what := "apply tamper-evident seal on container if separate from label", quote := "The collector shall also apply a tamper-evident" },
-        { kind := .duty, who := "collector", what := "securely seal specimen bottle to prevent undetected tampering", quote := "The specimen bottle must be securely sealed" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.117», "d", some 3⟩, rules := [{ kind := .duty, who := "donor", what := "initial identification labels on specimen bottles", quote := "The donor shall initial the identification label(s)" },
-        { kind := .duty, who := "collector", what := "ask donor to read and sign certification statement on CCF", quote := "The collector shall also ask the donor" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.117», "e", some 4⟩, rules := [{ kind := .duty, who := "collector", what := "complete Federal CCFs and certify proper completion of collection", quote := "The collector shall complete the Federal CCF(s)" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.117», "f", some 5⟩, rules := [{ kind := .duty, who := "collector", what := "package specimens and Federal CCFs for transfer", quote := "The specimens and Federal CCFs must be" },
-        { kind := .duty, who := "collector", what := "appropriately safeguard specimens during temporary storage", exc := ["specimens immediately prepared for transfer"], quote := "they must be appropriately safeguarded during temporary" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.117», "g", some 6⟩, rules := [{ kind := .duty, who := "collector", what := "maintain control of specimens and custody documents", exc := ["as provided in § 26.109(b)(1)(ii)"], refs := [⟨UsLaw.Cfr.T10.«s26.109», "b/1/ii", some 4⟩], quote := "the specimens and custody documents must be" },
-        { kind := .prohibition, who := "collector", what := "leave collection site before securing specimens with labels and seals", quote := "The collector may not leave the collection" },
-        { kind := .duty, who := "collector", what := "secure or take sealed specimens and CCFs", cond := ["collector momentarily leaves workstation"], quote := "the sealed specimens and Federal CCFs must" },
-        { kind := .duty, who := "collector", what := "package and secure specimens before leaving site for extended period", cond := ["collector leaving for extended period"], quote := "the specimens must be packaged for transfer" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.117», "h", some 7⟩, rules := [{ kind := .duty, who := "licensee or entity", what := "immediately transfer, safeguard, or personally control sealed specimen container", quote := "The specimen(s) sealed in a shipping container" },
-        { kind := .permission, who := "licensee or entity", what := "ship several specimens via courier in locked or sealed container", quote := "licensees and other entities may ship several" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.117», "i", some 8⟩, rules := [{ kind := .duty, who := "collection site personnel", what := "ensure Federal CCF is packaged with associated specimen bottle", quote := "Collection site personnel shall ensure that a" },
-        { kind := .duty, who := "collection site personnel", what := "place specimen bottles and CCFs in second tamper-evident shipping container", exc := ["collection site and testing facility co-located"], quote := "must be placed in a second, tamper-evident" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.117», "j", some 9⟩, rules := [{ kind := .duty, who := "collection site personnel", what := "arrange to transfer collected specimens to testing facility or laboratory", quote := "Collection site personnel shall arrange to transfer" },
-        { kind := .duty, who := "licensee or entity", what := "take actions to minimize false negative results from degradation", quote := "Licensees and other entities shall take appropriate" },
-        { kind := .duty, who := "licensee or entity", what := "maintain urine specimens cooled to not more than 6 °C", cond := ["unshifted within 24 hours or suspected of tampering"], amt := "<= 6 °C", quote := "must be maintained cooled to not more" },
-        { kind := .duty, who := "licensee or entity", what := "store oral fluid specimens under conditions specified by manufacturer", quote := "Oral fluid specimens shall be stored under" },
-        { kind := .duty, who := "licensee or entity", what := "ship specimens as soon as practical, within 2 business days", exc := ["unusual circumstances"], amt := "2 business days", quote := "Specimens must be shipped from the collection" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.117», "k", some 10⟩, rules := [{ kind := .exemption, who := "couriers, express carriers, and postal service personnel", what := "document chain of custody on Federal CCFs during transit", quote := "there is no requirement that such personnel" },
-        { kind := .duty, who := "licensee or entity", what := "maintain custody accountability during shipment via carrier tracking system", quote := "Custody accountability of the shipping containers during" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s26_119 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.119»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.119», "a", some 0⟩, rules := [{ kind := .duty, who := "FFD program personnel", what := "direct donor to obtain physician evaluation within 5 business days", cond := ["donor provided <30 mL urine within 3 hours"], amt := "5 business days", quote := "FFD program personnel shall direct the donor" },
-        { kind := .permission, who := "MRO", what := "perform evaluation of donor", cond := ["MRO has appropriate expertise"], quote := "The MRO may perform this evaluation if" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.119», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.119», "b/1", some 2⟩, rules := [{ kind := .duty, who := "MRO", what := "inform examining physician donor was unable to provide sufficient urine", cond := ["another physician performs evaluation"], quote := "The donor was required to take a" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.119», "b/2", some 3⟩, rules := [{ kind := .duty, who := "MRO", what := "inform examining physician of consequences of refusing drug test", cond := ["another physician performs evaluation"], quote := "The potential consequences of refusing to take" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.119», "b/3", some 4⟩, rules := [{ kind := .duty, who := "MRO", what := "instruct examining physician to agree to paragraphs (c) through (f)", cond := ["another physician performs evaluation"], refs := [⟨UsLaw.Cfr.T10.«s26.119», "c", some 5⟩, ⟨UsLaw.Cfr.T10.«s26.119», "d", some 8⟩, ⟨UsLaw.Cfr.T10.«s26.119», "e", some 9⟩, ⟨UsLaw.Cfr.T10.«s26.119», "f", some 10⟩], quote := "The physician must agree to follow the" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.119», "c", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.119», "c/1", some 6⟩, rules := [{ kind := .effect, who := "physician determination", what := "medical condition precluded donor from providing sufficient urine", quote := "A medical condition has, or with a" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.119», "c/2", some 7⟩, rules := [{ kind := .effect, who := "physician determination", what := "inadequate basis to determine medical condition precluded sufficient urine", quote := "There is an inadequate basis for determining" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.119», "d", some 8⟩, rules := [{ kind := .definition, who := "medical condition", what := "physiological condition or documented pre-existing psychological disorder excluding dehydration or anxiety", scope := "/us/cfr/t10/s26.119", quote := "a medical condition includes an ascertainable physiological" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.119», "e", some 9⟩, rules := [{ kind := .duty, who := "examining physician", what := "provide written statement of determination and basis to MRO", quote := "The physician who conducts this evaluation shall" },
-        { kind := .prohibition, who := "examining physician", what := "include detailed medical info beyond what explains determination", quote := "This statement may not include detailed information" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.119», "f", some 10⟩, rules := [{ kind := .duty, who := "examining physician", what := "set forth permanent disability determination and reasons in written statement", cond := ["donor's disability highly likely prevents urine provision indefinitely"], quote := "the physician shall set forth this determination" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.119», "g", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.119», "g/1", some 12⟩, rules := [{ kind := .duty, who := "MRO", what := "declare donor has not violated FFD policy", cond := ["MRO concurs with physician determination of medical condition"], quote := "the MRO shall declare that the donor" },
-        { kind := .prohibition, who := "licensee or other entity", what := "take further action with respect to donor", cond := ["MRO concurs with physician determination of medical condition"], quote := "the licensee or other entity shall take" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.119», "g/2", some 13⟩, rules := [{ kind := .duty, who := "MRO", what := "declare there has been a refusal to test", cond := ["MRO determines medical condition could not have precluded urine"], quote := "then the MRO shall declare that there" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.119», "g/3", some 14⟩, rules := [{ kind := .duty, who := "MRO", what := "authorize tailored alternative evaluation process for drug testing", cond := ["MRO determines condition prevents urine for indefinite period"], quote := "then the MRO shall authorize an alternative" }] }],
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.107», "a", some 0⟩, rules := [{ kind := .duty, who := "Board", what := "respond to requests in order of receipt", exc := ["expedited or unusual circumstances"], quote := "The Board shall normally respond to requests" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.107», "b", some 1⟩, rules := [{ kind := .duty, who := "Board", what := "send acknowledgment letter or e-mail", when := "on receipt of request", refs := [⟨UsLaw.Cfr.T10.«s1303.108», "", none⟩], quote := "the Board shall send an acknowledgment letter" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.107», "c", some 2⟩, rules := [{ kind := .duty, who := "Board", what := "determine whether to grant or deny request", when := "within 20 business days from receipt", quote := "The Board shall have 20 business days" },
+        { kind := .duty, who := "Board", what := "notify requestor in writing of determination", when := "once grant or denial determination made", quote := "it shall notify the requestor in writing." },
+        { kind := .duty, who := "Board", what := "advise requestor of fees and disclose records", when := "promptly on payment of fees", refs := [⟨UsLaw.Cfr.T10.«s1303.108», "", none⟩], quote := "The Board shall advise the requestor of any fees" },
+        { kind := .duty, who := "Board", what := "mark deleted amount unless causing protected harm", when := "records disclosed in part", quote := "Records disclosed in part shall be marked" },
+        { kind := .duty, who := "Board", what := "indicate location of deleted information on record", cond := ["technically feasible", "records disclosed in part"], quote := "The location of the information deleted also shall" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.107», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.107», "d/1", some 4⟩, rules := [{ kind := .duty, who := "Board", what := "notify requestor explaining circumstances and completion date", cond := ["statutory time limits cannot be met"], quote := "the Board shall promptly notify the requestor" },
+        { kind := .duty, who := "Board", what := "provide opportunity to modify or arrange time", cond := ["extension is for over 10 working days"], refs := [⟨UsLaw.Cfr.T10.«s1303.107», "d/1/i", some 5⟩, ⟨UsLaw.Cfr.T10.«s1303.107», "d/1/ii", some 6⟩], quote := "the Board shall provide the requestor with an opportunity" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.107», "d/1/i", some 5⟩, rules := [{ kind := .other, who := "requestor", what := "modify request to process within time limits", quote := "Modify the request so that it can" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.107», "d/1/ii", some 6⟩, rules := [{ kind := .other, who := "requestor", what := "arrange alternative time period for processing", quote := "Arrange an alternative time period for processing" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.107», "d/2", some 7⟩, rules := [{ kind := .permission, who := "Board", what := "aggregate multiple related requests", cond := ["single request involving unusual circumstances"], quote := "they may be aggregated." },
+        { kind := .prohibition, who := "Board", what := "aggregate multiple requests involving unrelated matters", quote := "Multiple requests involving unrelated matters will not" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.107», "e", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.107», "e/1", some 9⟩, rules := [{ kind := .duty, who := "Board", what := "give expedited processing to requests and appeals", cond := ["qualifying imminent threat or public urgency"], refs := [⟨UsLaw.Cfr.T10.«s1303.107», "e/1/i", some 10⟩, ⟨UsLaw.Cfr.T10.«s1303.107», "e/1/ii", some 11⟩], quote := "Requests and appeals shall be taken out of order" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.107», "e/1/i", some 10⟩, rules := [{ kind := .other, who := "requestor", what := "circumstance posing imminent threat to life or safety", quote := "Circumstances that could reasonably be expected to pose" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.107», "e/1/ii", some 11⟩, rules := [{ kind := .other, who := "requestor", what := "urgency to inform public by news disseminator", quote := "An urgency to inform the public about" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.107», "e/2", some 12⟩, rules := [{ kind := .permission, who := "requestor", what := "request expedited processing initially or later", quote := "Requests for expedited processing may be made" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.107», "e/3", some 13⟩, rules := [{ kind := .duty, who := "requestor", what := "include statement explaining basis for expedited processing", quote := "Requests for expedited processing must include a statement" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.107», "e/4", some 14⟩, rules := [{ kind := .duty, who := "Board", what := "decide expedited request and notify requestor", when := "within 10 calendar days of receipt", quote := "the Board shall decide whether to grant" },
+        { kind := .duty, who := "Board", what := "process request as soon as practicable", cond := ["expedited treatment is granted"], quote := "the request shall be processed as soon" },
+        { kind := .duty, who := "Board", what := "act on appeal expeditiously", cond := ["expedited processing is denied"], quote := "an appeal of that decision shall be acted" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
 
-noncomputable def c_s26_121 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.121»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.121», "", none⟩, rules := [{ kind := .purpose, who := "NRC", what := "requirements for licensee testing facilities performing initial urine tests", quote := "This subpart contains requirements for facilities that" },
-        { kind := .effect, who := "subpart", what := "cease to have effect on January 8, 2027", exc := ["NRC determines cessation deadline should be extended"], when := "January 8, 2027", quote := "This subpart shall cease to have effect" },
-        { kind := .duty, who := "NRC", what := "publish document in Federal Register announcing determination", quote := "The NRC will publish a document in" }] }],
-    worded := [none] }
-
-noncomputable def c_s26_123 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.123»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.123», "", none⟩, rules := [{ kind := .duty, who := "licensee testing facility", what := "have capability at same premises for validity and drug testing", quote := "Each licensee testing facility shall have the" }] }],
-    worded := [none] }
-
-noncomputable def c_s26_125 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.125»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.125», "a", some 0⟩, rules := [{ kind := .duty, who := "licensee testing facility", what := "have qualified individuals responsible for operations and supervision", quote := "Each licensee testing facility shall have one" },
-        { kind := .duty, who := "operations and supervision individuals", what := "have required degree, training, experience, and understanding", quote := "The designated individual(s) shall have at" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.125», "b", some 1⟩, rules := [{ kind := .duty, who := "technicians and staff", what := "have necessary training, skills, and documented proficiency", quote := "Other technicians or non-technical staff shall have" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.125», "c", some 2⟩, rules := [{ kind := .duty, who := "licensee testing facility", what := "maintain required records, certifications, and data in personnel files", quote := "Licensee testing facility personnel files must include" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s26_127 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.127»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.127», "a", some 0⟩, rules := [{ kind := .duty, who := "licensee testing facility", what := "develop, implement, maintain procedures for accession, shipment, and testing", quote := "Licensee testing facilities shall develop, implement, and" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.127», "b", some 1⟩, rules := [{ kind := .duty, who := "licensee testing facility", what := "maintain written chain of custody procedures from receipt to disposition", quote := "Written chain of custody procedures must describe" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.127», "c", some 2⟩, rules := [{ kind := .duty, who := "licensee testing facility", what := "maintain written standard operating procedures for each assay and test", refs := [⟨UsLaw.Cfr.T10.«s26.127», "c/1", some 3⟩, ⟨UsLaw.Cfr.T10.«s26.127», "c/2", some 4⟩, ⟨UsLaw.Cfr.T10.«s26.127», "c/3", some 5⟩, ⟨UsLaw.Cfr.T10.«s26.127», "c/4", some 6⟩, ⟨UsLaw.Cfr.T10.«s26.127», "c/5", some 7⟩, ⟨UsLaw.Cfr.T10.«s26.127», "c/6", some 8⟩, ⟨UsLaw.Cfr.T10.«s26.127», "c/7", some 9⟩, ⟨UsLaw.Cfr.T10.«s26.127», "c/8", some 10⟩, ⟨UsLaw.Cfr.T10.«s26.127», "c/9", some 11⟩, ⟨UsLaw.Cfr.T10.«s26.127», "c/10", some 12⟩, ⟨UsLaw.Cfr.T10.«s26.127», "c/11", some 13⟩, ⟨UsLaw.Cfr.T10.«s26.127», "c/12", some 14⟩], quote := "Licensee testing facilities shall develop, implement, and" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.127», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.127», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.127», "c/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.127», "c/4", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.127», "c/5", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.127», "c/6", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.127», "c/7", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.127», "c/8", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.127», "c/9", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.127», "c/10", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.127», "c/11", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.127», "c/12", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.127», "d", some 15⟩, rules := [{ kind := .duty, who := "licensee testing facility", what := "maintain written procedures for instrument and test setup and operation", refs := [⟨UsLaw.Cfr.T10.«s26.127», "d/1", some 16⟩, ⟨UsLaw.Cfr.T10.«s26.127», "d/2", some 17⟩, ⟨UsLaw.Cfr.T10.«s26.127», "d/3", some 18⟩], quote := "Licensee testing facilities shall develop, implement, and" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.127», "d/1", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.127», "d/2", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.127», "d/3", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.127», "e", some 19⟩, rules := [{ kind := .duty, who := "licensee testing facility", what := "maintain written procedures for remedial actions when tests exceed limits", quote := "Licensee testing facilities shall develop, implement, and" },
-        { kind := .duty, who := "licensee testing facility", what := "maintain documentation of procedures followed and corrective actions taken", quote := "Each facility shall maintain documentation that these" },
-        { kind := .duty, who := "licensee testing facility", what := "maintain systems to verify and document all testing and reporting", quote := "In addition, each facility shall have systems" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s26_129 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.129»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.129», "a", some 0⟩, rules := [{ kind := .duty, who := "licensee testing facility", what := "be secure at all times", quote := "must be secure at all times" },
-        { kind := .duty, who := "licensee or other entity", what := "control access to licensee testing facility", quote := "shall have sufficient security measures" },
-        { kind := .duty, who := "licensee or other entity", what := "limit secured area access to authorized individuals", quote := "Access to these secured areas must" },
-        { kind := .duty, who := "licensee testing facility", what := "escort authorized visitors and maintenance personnel", quote := "All authorized visitors and maintenance" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.129», "b", some 1⟩, rules := [{ kind := .duty, who := "licensee testing facility personnel", what := "inspect package for tampering and compare containers", when := "specimens are received", quote := "shall inspect each package for evidence" },
-        { kind := .duty, who := "licensee testing facility personnel", what := "attempt to resolve discrepancies in specimen information", quote := "shall attempt to resolve any discrepancies" },
-        { kind := .duty, who := "licensee testing facility personnel", what := "obtain memorandum from collector documenting discrepancy correction", when := "resolving any discrepancies", quote := "shall obtain a memorandum for the" },
-        { kind := .duty, who := "licensee testing facility personnel", what := "ensure memorandum accompanies specimen to HHS-certified laboratory", cond := ["specimen must be transferred"], refs := [⟨UsLaw.Cfr.T10.«s26.129», "b", some 1⟩], quote := "This memorandum must accompany the specimen(s)" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.129», "b/1", some 2⟩, rules := [{ kind := .duty, who := "licensee testing facility personnel", what := "report specimen tampering indications to senior management", when := "no later than 8 hours", quote := "must be reported to senior licensee" },
-        { kind := .duty, who := "licensee or other entity management", what := "initiate investigation to determine if tampering occurred", when := "in response to a report", refs := [⟨UsLaw.Cfr.T10.«s26.129», "b/1", some 2⟩], quote := "shall initiate an investigation to determine" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.129», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "licensee or other entity management", what := "ensure corrective actions are taken", cond := ["investigation determines tampering occurred"], refs := [⟨UsLaw.Cfr.T10.«s26.129», "b/1", some 2⟩], quote := "shall ensure that corrective actions are" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.129», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "licensee testing facility", what := "reject specimen for testing", cond := ["specimen integrity or identity in question"], quote := "shall reject the specimen for testing" },
-        { kind := .duty, who := "licensee or other entity", what := "ensure another collection occurs as soon as practical", cond := ["specimen integrity or identity in question"], exc := ["split collection intact seal and 15 mL"], amt := ">= 15 mL", quote := "shall ensure that another collection occurs" },
-        { kind := .duty, who := "licensee testing facility", what := "forward intact specimen to HHS-certified laboratory", cond := ["split collection intact seal and 15 mL"], amt := ">= 15 mL", quote := "shall forward the intact specimen for" },
-        { kind := .prohibition, who := "licensee testing facility", what := "conduct any testing at licensee testing facility", cond := ["split collection intact seal and 15 mL"], amt := ">= 15 mL", quote := "may not conduct any testing at" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.129», "b/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.129», "b/2/i", some 6⟩, rules := [{ kind := .duty, who := "MRO", what := "cancel testing and report cancelled test result", cond := ["CCF lacks collector ID without conclusive evidence"], refs := [⟨UsLaw.Cfr.T10.«s26.129», "b/2", some 5⟩], quote := "cancel the testing of a donor's" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.129», "b/2/ii", some 7⟩, rules := [{ kind := .duty, who := "MRO", what := "cancel testing and report cancelled test result", cond := ["bottle seal ID numbers do not match CCF"], refs := [⟨UsLaw.Cfr.T10.«s26.129», "b/2", some 5⟩], quote := "cancel the testing of a donor's" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.129», "b/2/iii", some 8⟩, rules := [{ kind := .duty, who := "MRO", what := "cancel testing and report cancelled test result", cond := ["bottle seal broken and intact specimen nonexistent"], refs := [⟨UsLaw.Cfr.T10.«s26.129», "b/2", some 5⟩, ⟨UsLaw.Cfr.T10.«s26.129», "b/1/ii", some 4⟩], quote := "cancel the testing of a donor's" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.129», "b/2/iv", some 9⟩, rules := [{ kind := .duty, who := "MRO", what := "cancel testing and report cancelled test result", cond := ["leaked, < 15 mL, intact specimen nonexistent"], amt := "< 15 mL", refs := [⟨UsLaw.Cfr.T10.«s26.129», "b/2", some 5⟩, ⟨UsLaw.Cfr.T10.«s26.129», "b/1/ii", some 4⟩], quote := "cancel the testing of a donor's" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.129», "b/2/v", some 10⟩, rules := [{ kind := .duty, who := "MRO", what := "cancel testing and report cancelled test result", refs := [⟨UsLaw.Cfr.T10.«s26.129», "b/2", some 5⟩, ⟨UsLaw.Cfr.T10.«s26.165», "f/2", some 24⟩], quote := "As required under § 26.165(f)(2)" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.129», "c", some 11⟩, rules := [{ kind := .duty, who := "licensee testing facility", what := "retain specimen containers within accession area until finished", quote := "shall retain specimen containers within the" },
-        { kind := .duty, who := "licensee testing facility personnel", what := "use aliquots and chain of custody tracking", when := "conducting validity and drug tests", quote := "shall use aliquots of the specimen" },
-        { kind := .duty, who := "licensee testing facility", what := "keep original bottles and CCFs in secure storage", quote := "original specimen bottles and the original" },
-        { kind := .permission, who := "licensee testing facility personnel", what := "discard specimens and aliquots after negative tests", when := "validity screening and drug tests negative", quote := "may discard specimens and aliquots as" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.129», "d", some 12⟩, rules := [{ kind := .duty, who := "licensee testing facility", what := "track custody, protect donor identity, document transfers", quote := "procedure for tracking custody and control" },
-        { kind := .duty, who := "licensee testing facility personnel", what := "document date, purpose, and handlers each transfer", when := "specimen or aliquot handled or transferred", quote := "shall document the date and purpose" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.129», "e", some 13⟩, rules := [{ kind := .duty, who := "licensee testing facility", what := "ship positive or questionable specimens to HHS lab", when := "as soon as reasonably practical", quote := "must be shipped to an HHS-certified" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.129», "f", some 14⟩, rules := [{ kind := .duty, who := "licensee testing facility personnel", what := "minimize false negative results from specimen degradation", quote := "shall take appropriate and prudent actions" },
-        { kind := .duty, who := "licensee testing facility", what := "maintain specimen cooled to <= 6 °C", cond := ["questionable validity, positive, or unanalyzed 24h"], amt := "<= 6 °C", quote := "shall maintain the specimen cooled to" },
-        { kind := .duty, who := "licensee testing facility", what := "maintain Bottle B cooled until HHS negative or forwarded", cond := ["associated Bottle A is positive or questionable"], amt := "<= 6 °C", refs := [⟨UsLaw.Cfr.T10.«s26.135», "c", some 2⟩], quote := "must also be maintained cooled (as" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.129», "g", some 15⟩, rules := [{ kind := .duty, who := "licensee testing facility personnel", what := "package original Federal CCF with associated specimen bottle", quote := "shall ensure that the original Federal" },
-        { kind := .duty, who := "licensee testing facility personnel", what := "transfer bottles to HHS lab in tamper-evident container", quote := "must be placed in a second," }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.129», "h", some 16⟩, rules := [{ kind := .exemption, who := "courier, express carrier, and postal personnel", what := "document chain of custody on Federal CCFs", quote := "not required to document chain of" },
-        { kind := .duty, who := "courier, express carrier, or postal service", what := "maintain custody accountability via tracking system", when := "during shipment", quote := "Custody accountability of the shipping containers" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s26_131 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.131»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.131», "a", some 0⟩, rules := [{ kind := .duty, who := "licensee testing facility", what := "base validity result on screening or initial test", quote := "must be based on performing either" },
-        { kind := .duty, who := "licensee testing facility", what := "forward questionable validity specimen to HHS-certified laboratory", quote := "shall forward any specimen that yields" },
-        { kind := .exemption, who := "licensee testing facility", what := "perform validity screening tests before initial validity tests", quote := "need not perform validity screening tests" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.131», "b", some 1⟩, rules := [{ kind := .duty, who := "licensee testing facility", what := "test each specimen for creatinine, pH, and oxidants", quote := "shall test each urine specimen for" },
-        { kind := .prohibition, who := "licensees and other entities", what := "specify more stringent validity cutoff levels than section", refs := [⟨UsLaw.Cfr.T10.«s26.131», "", none⟩], quote := "may not specify more stringent cutoff" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.131», "b/1", some 2⟩, rules := [{ kind := .duty, who := "licensee testing facility", what := "forward specimen to HHS-certified lab", cond := ["creatinine less than 20 mg per dL"], amt := "< 20 mg/dL", refs := [⟨UsLaw.Cfr.T10.«s26.131», "b", some 1⟩], quote := "forward the specimen to the HHS-certified" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.131», "b/2", some 3⟩, rules := [{ kind := .duty, who := "licensee testing facility", what := "forward specimen to HHS-certified lab", cond := ["pH less than 4.5 or >= 9"], amt := "< 4.5, >= 9", refs := [⟨UsLaw.Cfr.T10.«s26.131», "b", some 1⟩], quote := "forward the specimen to the HHS-certified" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.131», "b/3", some 4⟩, rules := [{ kind := .duty, who := "licensee testing facility", what := "forward specimen to HHS-certified lab", cond := ["oxidant or nitrite-equivalents >= 200 mcg/mL"], amt := ">= 200 mcg/mL", refs := [⟨UsLaw.Cfr.T10.«s26.131», "b", some 1⟩], quote := "forward the specimen to the HHS-certified" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.131», "b/4", some 5⟩, rules := [{ kind := .duty, who := "licensee testing facility", what := "forward specimen to HHS-certified lab", cond := ["oxidizing adulterant or chromium (VI) >= 50 mcg/mL"], amt := ">= 50 mcg/mL", refs := [⟨UsLaw.Cfr.T10.«s26.131», "b", some 1⟩], quote := "forward the specimen to the HHS-certified" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.131», "b/5", some 6⟩, rules := [{ kind := .duty, who := "licensee testing facility", what := "forward specimen to HHS-certified lab", cond := ["halogen present or odor indicates halogen"], refs := [⟨UsLaw.Cfr.T10.«s26.131», "b", some 1⟩], quote := "forward the specimen to the HHS-certified" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.131», "b/6", some 7⟩, rules := [{ kind := .duty, who := "licensee testing facility", what := "forward specimen to HHS-certified lab", cond := ["glutaraldehyde present or characteristic immunoassay response"], refs := [⟨UsLaw.Cfr.T10.«s26.131», "b", some 1⟩], quote := "forward the specimen to the HHS-certified" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.131», "b/7", some 8⟩, rules := [{ kind := .duty, who := "licensee testing facility", what := "forward specimen to HHS-certified lab", cond := ["surfactant >= 100 mcg/mL or foam/shake test positive"], amt := ">= 100 mcg/mL", refs := [⟨UsLaw.Cfr.T10.«s26.131», "b", some 1⟩], quote := "forward the specimen to the HHS-certified" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.131», "b/8", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.131», "b/8/i", some 10⟩, rules := [{ kind := .duty, who := "licensee testing facility", what := "forward specimen to HHS-certified lab", cond := ["specimen shows abnormal physical characteristics"], refs := [⟨UsLaw.Cfr.T10.«s26.131», "b", some 1⟩, ⟨UsLaw.Cfr.T10.«s26.131», "b/8", some 9⟩], quote := "forward the specimen to the HHS-certified" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.131», "b/8/ii", some 11⟩, rules := [{ kind := .duty, who := "licensee testing facility", what := "forward specimen to HHS-certified lab", cond := ["characteristic reactions or responses of adulterant obtained"], refs := [⟨UsLaw.Cfr.T10.«s26.131», "b", some 1⟩, ⟨UsLaw.Cfr.T10.«s26.131», "b/8", some 9⟩], quote := "forward the specimen to the HHS-certified" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.131», "b/8/iii", some 12⟩, rules := [{ kind := .duty, who := "licensee testing facility", what := "forward specimen to HHS-certified lab", cond := ["possible unidentified interfering substance or adulterant on aliquots"], refs := [⟨UsLaw.Cfr.T10.«s26.131», "b", some 1⟩, ⟨UsLaw.Cfr.T10.«s26.131», "b/8", some 9⟩], quote := "forward the specimen to the HHS-certified" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s26_133 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.133»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.133», "", none⟩, rules := [{ kind := .permission, who := "licensees and other entities", what := "specify more stringent cutoff levels for drugs", quote := "may specify more stringent cutoff levels" },
-        { kind := .duty, who := "licensees and other entities", what := "use Table 1 cutoff levels for initial testing", exc := ["more stringent cutoff levels specified"], quote := "Otherwise, the following cutoff levels must" }] }],
-    worded := [none] }
-
-noncomputable def c_s26_135 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.135»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.135», "a", some 0⟩, rules := [{ kind := .duty, who := "licensee testing facility", what := "analyze specimen aliquots per split-specimen procedures", cond := ["FFD program follows split-specimen procedures"], refs := [⟨UsLaw.Cfr.T10.«s26.113», "", none⟩], quote := "shall analyze aliquots of the specimen" },
-        { kind := .duty, who := "licensee testing facility", what := "store Bottles A and B securely until testing complete", exc := ["forwarded under paragraph (b)"], refs := [⟨UsLaw.Cfr.T10.«s26.135», "b", some 1⟩], quote := "shall store Bottles A and B" },
-        { kind := .permission, who := "licensee testing facility", what := "discard both Bottle A and Bottle B", cond := ["tests negative and Bottle A not forwarded"], quote := "may discard both Bottle A and" },
-        { kind := .duty, who := "licensee testing facility", what := "forward Bottle A to HHS lab and retain Bottle B", cond := ["test results positive or questionable validity"], refs := [⟨UsLaw.Cfr.T10.«s26.159», "i", some 17⟩], quote := "shall forward Bottle A to the" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.135», "b", some 1⟩, rules := [{ kind := .duty, who := "MRO", what := "ensure Bottle B forwarded to different HHS laboratory", cond := ["Bottle A positive, retained, and donor requests"], refs := [⟨UsLaw.Cfr.T10.«s26.165», "b", some 4⟩], quote := "MRO shall ensure that Bottle B" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.135», "c", some 2⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "maintain Bottle B frozen <= -20 °C >= 1 year", cond := ["Bottle A non-negative and donor does not request"], amt := "<= -20 °C, >= 1 year", quote := "shall ensure that Bottle B is" },
-        { kind := .duty, who := "licensee testing facility", what := "ensure proper storage conditions during prolonged power failure", cond := ["facility elects to retain Bottle B"], refs := [⟨UsLaw.Cfr.T10.«s26.135», "c", some 2⟩], quote := "shall ensure proper storage conditions in" },
-        { kind := .permission, who := "licensee or other entity", what := "discard Bottle B after 1 year", exc := ["under legal challenge or requested by NRC"], when := "after end of 1 year", refs := [⟨UsLaw.Cfr.T10.«s26.135», "c", some 2⟩], quote := "may discard Bottle B, with the" },
-        { kind := .duty, who := "licensee testing facility", what := "retain specimens under legal challenge or NRC request | until: specimen is no longer needed", quote := "licensee testing facility shall retain any" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s26_137 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.137»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "a", some 0⟩, rules := [{ kind := .duty, who := "licensee testing facility", what := "maintain quality assurance program covering all testing steps", quote := "Each licensee testing facility shall have a quality assurance program" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "b/1", some 2⟩, rules := [{ kind := .permission, who := "licensee testing facilities", what := "rely on validity screening tests to determine initial test needs", refs := [⟨UsLaw.Cfr.T10.«s26.137», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T10.«s26.137», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T10.«s26.137», "b/1/iii", some 10⟩], quote := "Licensee testing facilities may rely on validity screening tests" },
-        { kind := .duty, who := "licensees and other entities", what := "ensure HHS-certified lab can conduct confirmatory tests for adulterants", quote := "Licensees and other entities shall ensure that the HHS-certified laboratory" },
-        { kind := .duty, who := "licensee testing facilities", what := "use only validity screening tests meeting criteria", refs := [⟨UsLaw.Cfr.T10.«s26.137», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T10.«s26.137», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T10.«s26.137», "b/1/iii", some 10⟩], quote := "Licensee testing facilities shall use only validity screening tests" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "b/1/i", some 3⟩, rules := [{ kind := .other, who := "validity screening test", what := "be placed by lot number on SAMHSA approved list", quote := "Either the test, by lot number, has been placed" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "b/1/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "b/1/ii/A", some 5⟩, rules := [{ kind := .duty, who := "creatinine validity screening test", what := "use a 20 mg/dL cutoff concentration", amt := "20 mg/dL", quote := "The creatinine validity screening test must use a 20 mg/dL cutoff" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "b/1/ii/B", some 6⟩, rules := [{ kind := .duty, who := "pH specimen validity screening test", what := "determine if pH is under 4.5 or 9 or greater", amt := "4.5, 9", quote := "A pH specimen validity screening test must be able to determine" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "b/1/ii/C", some 7⟩, rules := [{ kind := .duty, who := "oxidant screening tests", what := "determine specified cutoffs for nitrites, chromium, or halogens", quote := "An oxidant validity screening test must be able to determine" },
-        { kind := .duty, who := "licensees and other entities", what := "establish performance testing requirements for additional adulterant screening tests", quote := "Licensees and other entities who use validity screening tests for additional adulterants shall establish" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "b/1/ii/D", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "conduct validation studies documenting performance around cutoffs", quote := "The manufacturer has conducted validation studies to document" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "b/1/ii/E", some 9⟩, rules := [{ kind := .duty, who := "licensee testing facility", what := "submit three consecutive sets of confirmed performance testing samples", quote := "The licensee testing facility shall submit three consecutive sets" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "b/1/iii", some 10⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "verify test remains on SAMHSA list or ensure annual validation", refs := [⟨UsLaw.Cfr.T10.«s26.137», "b/1/ii/D", some 8⟩], quote := "the licensee or other entity shall verify that the test" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "b/2", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "b/2/i", some 12⟩, rules := [{ kind := .duty, who := "licensee testing facility personnel", what := "test negative and cutoff quality control samples per 8-hour period", when := "beginning of 8-hour period", quote := "licensee testing facility personnel shall test a minimum of one quality control sample" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "b/2/ii", some 13⟩, rules := [{ kind := .duty, who := "licensee testing facility personnel", what := "challenge validity screening test with QC sample after 10 specimens", quote := "licensee testing facility personnel shall also challenge each validity screening test" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "b/3", some 14⟩, rules := [{ kind := .duty, who := "licensee testing facility", what := "submit at least one in 10 negative specimens to HHS lab", amt := "1 in 10", quote := "The licensee testing facility shall also submit at least one specimen" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "b/4", some 15⟩, rules := [{ kind := .duty, who := "licensee testing facility", what := "store validity tests per instructions and not after expiration date", quote := "Licensee testing facilities shall store specimen validity tests" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "c", some 16⟩, rules := [{ kind := .permission, who := "licensee testing facility", what := "perform initial validity testing on questionable validity specimens", quote := "the licensee testing facility may either perform initial validity testing" },
-        { kind := .duty, who := "licensee testing facility", what := "forward questionable validity specimen to HHS-certified laboratory", exc := ["performs initial validity testing"], quote := "shall forward the specimen to the HHS-certified laboratory" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "d", some 17⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "ensure HHS lab capable of confirmatory testing for initial adulterants", quote := "Licensees and other entities shall ensure that the HHS-certified laboratory" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "d/1", some 18⟩, rules := [{ kind := .duty, who := "licensee testing facility", what := "measure creatinine to 1 decimal place with required controls", amt := "3-20 mg/dL, 21-25 mg/dL", quote := "Creatinine concentration must be measured to 1 decimal place." }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "d/2", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "d/2/i", some 20⟩, rules := [{ kind := .duty, who := "colorimetric pH tests and pH meters", what := "have dynamic range 2-12 and measure to 1 decimal place", amt := "2 to 12", quote := "Colorimetric pH tests must have a dynamic range" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "d/2/ii", some 21⟩, rules := [{ kind := .duty, who := "initial colorimetric pH test", what := "include specified calibrators at 3 and 11 and five controls", refs := [⟨UsLaw.Cfr.T10.«s26.137», "d/2/ii/A", some 22⟩, ⟨UsLaw.Cfr.T10.«s26.137», "d/2/ii/B", some 23⟩, ⟨UsLaw.Cfr.T10.«s26.137», "d/2/ii/C", some 24⟩, ⟨UsLaw.Cfr.T10.«s26.137», "d/2/ii/D", some 25⟩, ⟨UsLaw.Cfr.T10.«s26.137», "d/2/ii/E", some 26⟩, ⟨UsLaw.Cfr.T10.«s26.137», "d/2/ii/F", some 27⟩, ⟨UsLaw.Cfr.T10.«s26.137», "d/2/ii/G", some 28⟩], quote := "An initial colorimetric pH test must have the following calibrators and controls" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "d/2/ii/A", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "d/2/ii/B", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "d/2/ii/C", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "d/2/ii/D", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "d/2/ii/E", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "d/2/ii/F", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "d/2/ii/G", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "d/2/iii", some 29⟩, rules := [{ kind := .duty, who := "initial pH meter test", what := "include specified calibrators and controls when no screening test used", refs := [⟨UsLaw.Cfr.T10.«s26.137», "d/2/iii/A", some 30⟩, ⟨UsLaw.Cfr.T10.«s26.137», "d/2/iii/B", some 31⟩, ⟨UsLaw.Cfr.T10.«s26.137», "d/2/iii/C", some 32⟩, ⟨UsLaw.Cfr.T10.«s26.137», "d/2/iii/D", some 33⟩, ⟨UsLaw.Cfr.T10.«s26.137», "d/2/iii/E", some 34⟩, ⟨UsLaw.Cfr.T10.«s26.137», "d/2/iii/F", some 35⟩, ⟨UsLaw.Cfr.T10.«s26.137», "d/2/iii/G", some 36⟩], quote := "an initial pH meter test must have the following calibrators and controls" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "d/2/iii/A", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "d/2/iii/B", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "d/2/iii/C", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "d/2/iii/D", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "d/2/iii/E", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "d/2/iii/F", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "d/2/iii/G", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "d/2/iv", some 37⟩, rules := [{ kind := .duty, who := "initial pH meter test", what := "include calibrators and controls for low pH screening results", refs := [⟨UsLaw.Cfr.T10.«s26.137», "d/2/iv/A", some 38⟩, ⟨UsLaw.Cfr.T10.«s26.137», "d/2/iv/B", some 39⟩, ⟨UsLaw.Cfr.T10.«s26.137», "d/2/iv/C", some 40⟩, ⟨UsLaw.Cfr.T10.«s26.137», "d/2/iv/D", some 41⟩], quote := "an initial pH meter test must have the following calibrators and controls when" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "d/2/iv/A", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "d/2/iv/B", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "d/2/iv/C", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "d/2/iv/D", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "d/2/v", some 42⟩, rules := [{ kind := .duty, who := "initial pH meter test", what := "include calibrators and controls for high pH screening results", refs := [⟨UsLaw.Cfr.T10.«s26.137», "d/2/v/A", some 43⟩, ⟨UsLaw.Cfr.T10.«s26.137», "d/2/v/B", some 44⟩, ⟨UsLaw.Cfr.T10.«s26.137», "d/2/v/C", some 45⟩, ⟨UsLaw.Cfr.T10.«s26.137», "d/2/v/D", some 46⟩], quote := "an initial pH meter test must have the following calibrators and controls when the screening test result indicates" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "d/2/v/A", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "d/2/v/B", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "d/2/v/C", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "d/2/v/D", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "d/3", some 47⟩, rules := [{ kind := .duty, who := "licensee testing facility", what := "include specified calibrator and controls for oxidizing adulterant tests", quote := "Initial tests for oxidizing adulterants must include a calibrator" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "d/4", some 48⟩, rules := [{ kind := .duty, who := "licensee testing facility", what := "include calibrator and positive/negative controls for other adulterants", quote := "Initial tests for other adulterants must include an appropriate calibrator" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "d/5", some 49⟩, rules := [{ kind := .duty, who := "licensee testing facility", what := "include at least one quality control sample per analytical run", quote := "Each analytical run performed to conduct initial validity testing shall include" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "d/6", some 50⟩, rules := [{ kind := .duty, who := "licensee testing facility", what := "submit at least one in 10 negative specimens to HHS lab", amt := "1 in 10", quote := "submit at least one specimen out of every 10 donor specimens" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "e/1", some 52⟩, rules := [{ kind := .duty, who := "licensee testing facility", what := "use FDA-cleared immunoassay for initial drug tests", quote := "Any initial drug test performed by a licensee testing facility must use" },
-        { kind := .prohibition, who := "licensee testing facilities", what := "use pending non-instrumented immunoassay devices for initial drug testing", quote := "Licensee testing facilities may not use non-instrumented immunoassay testing devices" },
-        { kind := .prohibition, who := "licensees and other entities", what := "take management actions on drug results from validity non-instrumented devices", quote := "may not take management actions on the basis of any drug test results" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "e/2", some 53⟩, rules := [{ kind := .duty, who := "licensee testing facility", what := "discard negative specimens unless HHS-certified negative/valid for pooling", quote := "Licensee testing facilities shall discard negative specimens or may pool them" },
-        { kind := .prohibition, who := "licensee testing facility", what := "retain donor-identifying info for specimens pooled for internal QC", quote := "Licensee testing facilities may not retain any information linking donors" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "e/3", some 54⟩, rules := [{ kind := .permission, who := "licensee testing facilities", what := "perform multiple initial drug tests meeting part cutoffs and QC", quote := "Licensee testing facilities may perform multiple initial drug tests" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "e/4", some 55⟩, rules := [{ kind := .exemption, who := "licensee testing facilities", what := "need not assess false positive rates for initial drug tests", quote := "Licensee testing facilities need not assess their false positive testing rates" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "e/5", some 56⟩, rules := [{ kind := .duty, who := "licensee testing facility", what := "submit at least 5% of negative drug screens to HHS lab", amt := ">= 5%", quote := "licensee testing facilities shall submit to the HHS-certified laboratory a minimum of 5 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "e/6", some 57⟩, rules := [{ kind := .duty, who := "licensee testing facility", what := "include at least 10% QC samples in initial drug runs", amt := ">= 10%", refs := [⟨UsLaw.Cfr.T10.«s26.137», "e/6/i", some 58⟩, ⟨UsLaw.Cfr.T10.«s26.137», "e/6/ii", some 59⟩, ⟨UsLaw.Cfr.T10.«s26.137», "e/6/iii", some 60⟩, ⟨UsLaw.Cfr.T10.«s26.137», "e/6/iv", some 61⟩], quote := "A minimum of 10 percent of the total specimens in each analytical run" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "e/6/i", some 58⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "e/6/ii", some 59⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "e/6/iii", some 60⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "e/6/iv", some 61⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "e/7", some 62⟩, rules := [{ kind := .duty, who := "licensee testing facility", what := "document procedures preventing carryover contamination between specimens", quote := "Licensee testing facilities shall document the implementation of procedures" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "f", some 63⟩, rules := [{ kind := .duty, who := "licensee testing facility", what := "investigate testing errors and unsatisfactory performance", quote := "Each licensee testing facility shall investigate any testing errors" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "f/1", some 64⟩, rules := [{ kind := .duty, who := "licensee testing facility", what := "determine facts and identify root cause of error when possible", quote := "the investigation must determine relevant facts and identify the root cause" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "f/2", some 65⟩, rules := [{ kind := .duty, who := "licensee testing facility", what := "correct controllable causes of errors or unsatisfactory performance", quote := "The licensee testing facility shall take action to correct the cause" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "f/3", some 66⟩, rules := [{ kind := .duty, who := "licensee testing facility", what := "forward donor specimens to HHS and take corrective action on QC false negatives", refs := [⟨UsLaw.Cfr.T10.«s26.137», "b", some 1⟩, ⟨UsLaw.Cfr.T10.«s26.137», "d", some 17⟩, ⟨UsLaw.Cfr.T10.«s26.137», "e", some 51⟩], quote := "the licensee testing facility shall forward all donor specimens from that analytical run" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "f/4", some 67⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "take corrective actions when false negative confirmed by HHS lab", refs := [⟨UsLaw.Cfr.T10.«s26.137», "b/3", some 14⟩, ⟨UsLaw.Cfr.T10.«s26.137», "d/6", some 50⟩, ⟨UsLaw.Cfr.T10.«s26.137», "e/5", some 56⟩], quote := "the licensee or other entity shall implement corrective actions before resuming" },
-        { kind := .permission, who := "licensee or other entity", what := "re-collect and test specimens from donors with potentially inaccurate results", quote := "the licensee or other entity may re-collect and test specimens" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "f/5", some 68⟩, rules := [{ kind := .duty, who := "licensee testing facility management", what := "sign, date, and report error investigation and corrective action records", quote := "A record of the investigative findings and the corrective actions taken" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "g", some 69⟩, rules := [{ kind := .duty, who := "licensee testing facility", what := "ensure pipettes and measuring devices meet accuracy verification requirements", quote := "Volumetric pipettes and measuring devices must be certified for accuracy" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.137», "h", some 70⟩, rules := [{ kind := .duty, who := "licensee testing facility", what := "prepare and label calibrators and controls as prescribed", quote := "Calibrators and controls must be prepared using pure drug reference materials" },
-        { kind := .prohibition, who := "licensee testing facility", what := "prepare calibrators and controls from same stock solution", quote := "Calibrators and controls may not be prepared from the same stock solution." }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70] }
-
-noncomputable def c_s26_139 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.139»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.139», "a", some 0⟩, rules := [{ kind := .duty, who := "licensee testing facility", what := "report valid and negative initial test results as negative", quote := "The licensee testing facility shall report as negative all specimens" },
-        { kind := .prohibition, who := "licensee testing facility", what := "report initial positive drug results to management", exc := ["permitted under § 26.75(h)"], refs := [⟨UsLaw.Cfr.T10.«s26.75», "h", some 9⟩], quote := "positive test results from initial drug tests at the licensee testing facility may not be reported" },
-        { kind := .prohibition, who := "licensee testing facility", what := "report questionable validity results or positive drug results on questionable specimens", quote := "the licensee testing facility may not report results from validity screening" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.139», "b", some 1⟩, rules := [{ kind := .duty, who := "licensee testing facility", what := "limit access to initial test results to authorized personnel", refs := [⟨UsLaw.Cfr.T10.«s26.37», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.75», "h", some 9⟩], quote := "access to the results of initial tests must be limited" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.139», "c", some 2⟩, rules := [{ kind := .duty, who := "licensee testing facility", what := "provide qualified personnel to testify in proceedings based on results", quote := "The licensee testing facility shall provide qualified personnel, when required" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.139», "d", some 3⟩, rules := [{ kind := .duty, who := "licensee testing facility", what := "prepare annual report information for NRC", refs := [⟨UsLaw.Cfr.T10.«s26.717», "", none⟩], quote := "The licensee testing facility shall prepare the information required" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.139», "e", some 4⟩, rules := [{ kind := .duty, who := "licensee testing facility", what := "present annual report data at specified or more stringent cutoffs", quote := "The data in the annual report to the NRC must be presented" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.139», "f", some 5⟩, rules := [{ kind := .duty, who := "designated FFD program official", what := "use test results to evaluate program effectiveness and trends", quote := "The designated FFD program official shall use the available information" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s26_151 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.151»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.151», "", none⟩, rules := [{ kind := .purpose, who := "NRC", what := "establish requirements for HHS-certified laboratories under part", quote := "This subpart contains requirements for the HHS-certified laboratories" }] }],
-    worded := [none] }
-
-noncomputable def c_s26_153 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.153»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.153», "a", some 0⟩, rules := [{ kind := .duty, who := "Licensees and other entities", what := "use only HHS-certified laboratories as defined in § 26.5", refs := [⟨UsLaw.Cfr.T10.«s26.5», "", none⟩], quote := "shall use only HHS-certified laboratories" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.153», "b", some 1⟩, rules := [{ kind := .duty, who := "HHS-certified laboratories", what := "have capability at same premises for initial and confirmatory tests", quote := "shall have the capability, at the same premises" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.153», "c", some 2⟩, rules := [{ kind := .prohibition, who := "HHS-certified laboratory", what := "subcontract or perform work with outside personnel and equipment", exc := ["authorized by licensee or other entity"], quote := "may not subcontract and shall perform all work" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.153», "d", some 3⟩, rules := [{ kind := .duty, who := "Licensees and other entities", what := "use only HHS-certified laboratories agreeing to follow specified procedures", quote := "shall use only HHS-certified laboratories that agree" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.153», "e", some 4⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "ensure pre-award inspection and evaluation of laboratory drug testing", when := "before awarding a contract", quote := "shall ensure that qualified personnel conduct" },
-        { kind := .permission, who := "licensee or other entity", what := "begin using another HHS-certified laboratory used by another entity", cond := ["HHS-certified laboratory loses certification", "permitted by § 26.41(g)(5)"], refs := [⟨UsLaw.Cfr.T10.«s26.41», "g/5", some 16⟩], quote := "may immediately begin using another HHS-certified laboratory" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.153», "f", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.153», "f/1", some 6⟩, rules := [{ kind := .duty, who := "Laboratory facilities", what := "comply with applicable provisions of State licensor requirements", quote := "Laboratory facilities shall comply with the applicable" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.153», "f/2", some 7⟩, rules := [{ kind := .duty, who := "laboratory", what := "make available qualified personnel to testify in administrative proceedings", cond := ["proceeding based on urinalysis results reported by laboratory"], quote := "laboratory shall make available qualified personnel to testify" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.153», "f/3", some 8⟩, rules := [{ kind := .duty, who := "laboratory", what := "maintain test records in confidence and protect privacy", refs := [⟨UsLaw.Cfr.T10.«s26.37», "", none⟩], quote := "shall maintain test records in confidence" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.153», "f/4", some 9⟩, rules := [{ kind := .right, who := "tested employee or designated representative", what := "access laboratory records related to test and certification proceedings", when := "on written request", refs := [⟨UsLaw.Cfr.T10.«s26.37», "d", some 11⟩], quote := "shall, on written request, have access" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.153», "f/5", some 10⟩, rules := [{ kind := .prohibition, who := "laboratory", what := "enter potential conflict of interest relationship with entity MRO", refs := [⟨UsLaw.Cfr.T10.«s26.183», "b", some 1⟩], quote := "may not enter into any relationship" },
-        { kind := .prohibition, who := "laboratory", what := "derive financial benefit by having entity use specific MRO", quote := "may not derive any financial benefit" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.153», "f/6", some 11⟩, rules := [{ kind := .duty, who := "laboratory", what := "permit NRC and entity representatives to inspect laboratory anytime", quote := "shall permit representatives of the NRC" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.153», "g", some 12⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "provide memorandum to laboratory explaining why non-Federal CCF used", cond := ["using form other than current Federal CCF"], quote := "shall provide a memorandum to the laboratory" },
-        { kind := .duty, who := "licensees and other entities", what := "ensure non-Federal CCF contains all required Federal CCF information", cond := ["using form other than current Federal CCF"], quote := "must ensure, at a minimum, that the form" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s26_157 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.157»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.157», "a", some 0⟩, rules := [{ kind := .duty, who := "HHS-certified laboratories", what := "develop, implement, and maintain procedures documenting specimen handling", quote := "HHS-certified laboratories shall develop, implement, and maintain" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.157», "b", some 1⟩, rules := [] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s26_159 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.159»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.159», "a", some 0⟩, rules := [{ kind := .duty, who := "HHS-certified laboratories", what := "be secure at all times and control access to premises", quote := "shall be secure at all times" },
-        { kind := .duty, who := "HHS-certified laboratories", what := "ensure authorized visitors, maintenance, and service personnel escorted", exc := ["authorized inspection/audit personnel", "emergency personnel"], quote := "shall be escorted at all times" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.159», "b", some 1⟩, rules := [{ kind := .duty, who := "laboratory personnel", what := "inspect package for tampering and compare bottles to Federal CCFs", when := "shipment of specimens is received", quote := "laboratory personnel shall inspect each package" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.159», "b/1", some 2⟩, rules := [{ kind := .duty, who := "laboratory personnel", what := "report tampering or discrepancies to entity and note on CCFs", when := "within 24 hours of discovery", quote := "must be reported to the licensee" },
-        { kind := .duty, who := "licensee or other entity", what := "ensure investigation is initiated to determine whether tampering occurred", when := "notified of tampering or discrepancies", quote := "shall ensure that an investigation is initiated" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.159», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "ensure corrective actions are taken", cond := ["investigation determines tampering occurred"], quote := "shall ensure that corrective actions are taken" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.159», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "laboratory", what := "reject specimens for testing", cond := ["entity has reason to question integrity and identity"], quote := "laboratory shall reject the specimens for testing" },
-        { kind := .duty, who := "licensee or other entity", what := "ensure another collection occurs as soon as practical", cond := ["entity has reason to question integrity and identity"], exc := ["intact split specimen Bottle A or B exists with 15 mL"], quote := "shall ensure that another collection occurs" },
-        { kind := .duty, who := "licensee testing facility", what := "forward intact specimen to HHS-certified laboratory", cond := ["licensee testing facility retained intact split specimen Bottle B"], quote := "shall forward the intact specimen for testing" },
-        { kind := .prohibition, who := "licensee testing facility", what := "conduct testing at licensee testing facility", cond := ["licensee testing facility retained intact split specimen Bottle B"], quote := "may not conduct any testing at the licensee" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.159», "b/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.159», "b/2/i", some 6⟩, rules := [{ kind := .duty, who := "MRO", what := "cancel testing and report cancelled test to entity", cond := ["CCF lacks collector ID and site cannot provide conclusive identity"], quote := "requiring the MRO to cancel the testing" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.159», "b/2/ii", some 7⟩, rules := [{ kind := .duty, who := "MRO", what := "cancel testing and report cancelled test to entity", cond := ["bottle seal ID numbers do not match Federal CCF"], quote := "requiring the MRO to cancel the testing" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.159», "b/2/iii", some 8⟩, rules := [{ kind := .duty, who := "MRO", what := "cancel testing and report cancelled test to entity", cond := ["bottle seal broken/tampered and intact specimen does not exist"], refs := [⟨UsLaw.Cfr.T10.«s26.159», "b/1/ii", some 4⟩], quote := "requiring the MRO to cancel the testing" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.159», "b/2/iv", some 9⟩, rules := [{ kind := .duty, who := "MRO", what := "cancel testing and report cancelled test to entity", cond := ["bottle leaked with under 15 mL and intact specimen absent"], refs := [⟨UsLaw.Cfr.T10.«s26.159», "b/1/ii", some 4⟩], quote := "requiring the MRO to cancel the testing" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.159», "b/2/v", some 10⟩, rules := [{ kind := .duty, who := "MRO", what := "cancel testing and report cancelled test to entity", refs := [⟨UsLaw.Cfr.T10.«s26.165», "f/2", some 24⟩], quote := "As required under § 26.165(f)(2)" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.159», "c", some 11⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "retain specimen bottles within accession area until analyses completed", quote := "HHS-certified laboratory shall retain specimen bottles" },
-        { kind := .duty, who := "laboratory personnel", what := "use aliquots and internal chain of custody forms for tests", quote := "Laboratory personnel shall use aliquots and laboratory" },
-        { kind := .duty, who := "HHS-certified laboratory", what := "keep original specimen and original Federal CCF in secure storage", quote := "original Federal CCF must remain in secure storage" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.159», "d", some 12⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "provide internal chain of custody form allowing donor identification", quote := "internal chain of custody form must allow" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.159», "e", some 13⟩, rules := [{ kind := .duty, who := "laboratory personnel", what := "document date, purpose, and every individual handling specimen on form", when := "each time specimen handled or transferred", quote := "shall document the date and purpose" },
-        { kind := .duty, who := "Authorized technicians", what := "sign and complete chain of custody forms as specimens received", quote := "shall sign and complete chain of custody forms" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.159», "f", some 14⟩, rules := [{ kind := .duty, who := "laboratory personnel", what := "ensure copy of Federal CCF packaged with transferred specimen aliquot", cond := ["specimen to be transferred to second laboratory"], quote := "laboratory personnel shall ensure that a copy" },
-        { kind := .duty, who := "laboratory personnel", what := "place transferred specimens and CCFs in tamper-evident shipping container", cond := ["specimen to be transferred to second laboratory"], quote := "must be placed in a second, tamper-evident" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.159», "g", some 15⟩, rules := [{ kind := .exemption, who := "Couriers, express carriers, and postal service personnel", what := "documenting chain of custody on Federal CCFs during transit", quote := "are not required to document chain of custody" },
-        { kind := .duty, who := "courier, express carrier, or postal service", what := "maintain custody accountability of shipping containers via tracking system", when := "during shipment", quote := "Custody accountability of the shipping containers during shipment must be maintained" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.159», "h", some 16⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "place specimens in secure refrigeration units at 6 °C or less", cond := ["specimen not tested within 7 days of arrival"], quote := "must be placed in secure refrigeration units" },
-        { kind := .duty, who := "laboratory", what := "ensure proper storage conditions during prolonged power failure", quote := "laboratory shall ensure proper storage conditions" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.159», "i", some 17⟩, rules := [{ kind := .duty, who := "laboratories", what := "place positive, adulterated, substituted, or invalid specimens in frozen storage", exc := ["authorized in writing by licensee or entity"], amt := "-20 °C or less", quote := "laboratories shall retain and place in properly secured" },
-        { kind := .duty, who := "laboratories", what := "store positive, adulterated, substituted, or invalid specimens", amt := "at least 1 year", quote := "such specimens must be stored for 1 year" },
-        { kind := .permission, who := "licensee, other entity, or NRC", what := "ask laboratory to retain specimen for additional period", when := "within 1-year period", quote := "may ask the laboratory to retain the specimen" },
-        { kind := .permission, who := "laboratory", what := "discard specimen at end of 1 year", cond := ["no retention request received"], quote := "laboratory may discard the specimen at the end" },
-        { kind := .duty, who := "laboratory", what := "retain specimens under review or legal challenge until not needed", quote := "laboratory shall retain any specimens under review" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.159», "j", some 18⟩, rules := [{ kind := .duty, who := "laboratory", what := "discard valid specimen testing negative on initial or confirmatory tests", quote := "laboratory shall discard a valid specimen" },
-        { kind := .permission, who := "laboratory", what := "pool negative valid specimens for internal quality control program | after: certifying specimens are negative and valid", quote := "may pool such specimens for use in" },
-        { kind := .prohibition, who := "laboratory", what := "retain information linking donors to specimens pooled for quality control", quote := "may not retain any information linking donors" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s26_161 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.161»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.161», "a", some 0⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "base validity test result on initial and confirmatory aliquot tests", cond := ["reported as adulterated, substituted, dilute, or invalid"], quote := "must be based on performing an initial validity test" },
-        { kind := .duty, who := "Licensees and other entities", what := "ensure laboratory conducts confirmatory testing for oxidizing and other adulterants", quote := "Licensees and other entities shall ensure that the HHS-certified laboratory" },
-        { kind := .exemption, who := "HHS-certified laboratory", what := "confirmatory validity testing of specimen", cond := ["initial validity test results indicate specimen is valid"], refs := [⟨UsLaw.Cfr.T10.«s26.161», "c", some 10⟩, ⟨UsLaw.Cfr.T10.«s26.161», "d", some 19⟩, ⟨UsLaw.Cfr.T10.«s26.161», "e", some 20⟩, ⟨UsLaw.Cfr.T10.«s26.161», "f", some 21⟩], quote := "need not perform confirmatory validity testing" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.161», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.161», "b/1", some 2⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "determine creatinine concentration in initial validity testing", quote := "Determine the creatinine concentration" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.161», "b/2", some 3⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "determine specific gravity if creatinine concentration under 20 mg/dL", quote := "Determine the specific gravity of every specimen" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.161», "b/3", some 4⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "determine pH in initial validity testing", quote := "Determine the pH" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.161», "b/4", some 5⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "perform one or more initial validity tests for oxidizing adulterants", quote := "Perform one or more initial validity tests" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.161», "b/5", some 6⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "perform additional validity tests based on observed indicators", cond := ["abnormal characteristics, adulterant reactions, or unidentified interferents observed"], refs := [⟨UsLaw.Cfr.T10.«s26.161», "b/5/i", some 7⟩, ⟨UsLaw.Cfr.T10.«s26.161», "b/5/ii", some 8⟩, ⟨UsLaw.Cfr.T10.«s26.161», "b/5/iii", some 9⟩], quote := "Perform additional validity tests, the choice of which" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.161», "b/5/i", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.161», "b/5/ii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.161», "b/5/iii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.161», "c", some 10⟩, rules := [{ kind := .duty, who := "laboratory", what := "report specimen as adulterated", cond := ["validity testing yields any criteria in paragraphs (c)(1) through (c)(8)"], refs := [⟨UsLaw.Cfr.T10.«s26.161», "c/1", some 11⟩, ⟨UsLaw.Cfr.T10.«s26.161», "c/2", some 12⟩, ⟨UsLaw.Cfr.T10.«s26.161», "c/3", some 13⟩, ⟨UsLaw.Cfr.T10.«s26.161», "c/4", some 14⟩, ⟨UsLaw.Cfr.T10.«s26.161», "c/5", some 15⟩, ⟨UsLaw.Cfr.T10.«s26.161», "c/6", some 16⟩, ⟨UsLaw.Cfr.T10.«s26.161», "c/7", some 17⟩, ⟨UsLaw.Cfr.T10.«s26.161», "c/8", some 18⟩], quote := "laboratory shall report a specimen as adulterated" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.161», "c/1", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.161», "c/2", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.161», "c/3", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.161», "c/4", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.161», "c/5", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.161», "c/6", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.161», "c/7", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.161», "c/8", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.161», "d", some 19⟩, rules := [{ kind := .duty, who := "laboratory", what := "report specimen as substituted", cond := ["creatinine under 2 mg/dL and specific gravity <=1.0010 or >=1.0200"], quote := "laboratory shall report a specimen as substituted" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.161», "e", some 20⟩, rules := [{ kind := .duty, who := "laboratory", what := "report specimen as dilute", cond := ["creatinine 2 to <20 mg/dL and specific gravity >1.0010 to <1.0030"], quote := "laboratory shall report a specimen as dilute" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.161», "f", some 21⟩, rules := [{ kind := .duty, who := "laboratory", what := "report specimen as invalid", cond := ["validity testing yields any results in paragraphs (f)(1) through (f)(12)"], refs := [⟨UsLaw.Cfr.T10.«s26.161», "f/1", some 22⟩, ⟨UsLaw.Cfr.T10.«s26.161», "f/2", some 23⟩, ⟨UsLaw.Cfr.T10.«s26.161», "f/3", some 24⟩, ⟨UsLaw.Cfr.T10.«s26.161», "f/4", some 25⟩, ⟨UsLaw.Cfr.T10.«s26.161», "f/5", some 26⟩, ⟨UsLaw.Cfr.T10.«s26.161», "f/6", some 27⟩, ⟨UsLaw.Cfr.T10.«s26.161», "f/7", some 28⟩, ⟨UsLaw.Cfr.T10.«s26.161», "f/8", some 29⟩, ⟨UsLaw.Cfr.T10.«s26.161», "f/9", some 30⟩, ⟨UsLaw.Cfr.T10.«s26.161», "f/10", some 31⟩, ⟨UsLaw.Cfr.T10.«s26.161», "f/11", some 32⟩, ⟨UsLaw.Cfr.T10.«s26.161», "f/12", some 33⟩], quote := "laboratory shall report a specimen as invalid" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.161», "f/1", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.161», "f/2", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.161», "f/3", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.161», "f/4", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.161», "f/5", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.161», "f/6", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.161», "f/7", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.161», "f/8", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.161», "f/9", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.161», "f/10", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.161», "f/11", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.161», "f/12", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.161», "g", some 34⟩, rules := [{ kind := .duty, who := "laboratory personnel", what := "consult with MRO and send specimen to another HHS-certified laboratory", cond := ["unidentifiable interfering substance or adulterant suspected"], quote := "shall consult with the licensee's or other entity's MRO" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.161», "h", some 35⟩, rules := [{ kind := .permission, who := "Licensees and other entities", what := "use more stringent cutoff levels for validity tests", cond := ["testing is performed at an HHS-certified laboratory"], quote := "may use more stringent cutoff levels for validity tests" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35] }
-
-noncomputable def c_s26_163 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.163»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.163», "a/1", some 1⟩, rules := [{ kind := .duty, who := "HHS-certified laboratories", what := "apply specified cutoff levels for initial drug testing", exc := ["a/2 applies", "more stringent cutoff levels established"], refs := [⟨UsLaw.Cfr.T10.«s26.163», "a/2", some 2⟩], quote := "shall apply the following cutoff levels" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.163», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.163», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "compare immunoassay responses of specimen to cutoff calibrator", cond := ["specimen dilute or collected under direct observation"], refs := [⟨UsLaw.Cfr.T10.«s26.115», "a/1", some 1⟩, ⟨UsLaw.Cfr.T10.«s26.115», "a/2", some 2⟩, ⟨UsLaw.Cfr.T10.«s26.115», "a/3", some 3⟩, ⟨UsLaw.Cfr.T10.«s26.115», "a/5", some 5⟩], quote := "shall compare the immunoassay responses" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.163», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "conduct confirmatory testing to LOQ for those drugs", cond := ["immunoassay response at least 40 percent cutoff"], quote := "shall conduct confirmatory drug testing" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.163», "a/2/iii", some 5⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "report numerical values from special analysis to MRO", quote := "shall report the numerical values obtained" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.163», "b/1", some 7⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "subject positive initial specimen to confirmatory testing using specified cutoffs", exc := ["a/2 applies", "more stringent cutoff levels established"], refs := [⟨UsLaw.Cfr.T10.«s26.163», "a/2", some 2⟩], quote := "must be subject to confirmatory testing" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.163», "b/2", some 8⟩, rules := [{ kind := .duty, who := "confirmatory drug test", what := "provide quantitative result", quote := "must provide a quantitative result" },
-        { kind := .permission, who := "HHS-certified laboratory", what := "record result as exceeding range or dilute aliquot", when := "concentration exceeds linear range of standard curve", quote := "laboratory may record the result" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 7, some 8] }
-
-noncomputable def c_s26_165 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.165»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.165», "a/1", some 1⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "perform initial and confirmatory testing of Bottle A", cond := ["specimen split and not initially tested at facility"], quote := "shall perform initial and confirmatory validity" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.165», "a/2", some 2⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "perform initial and confirmatory testing of Bottle A", cond := ["specimen initially tested at facility with positive/questionable results"], quote := "shall perform initial and confirmatory testing" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.165», "a/3", some 3⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "forward Bottle B to laboratory or maintain secure storage", refs := [⟨UsLaw.Cfr.T10.«s26.135», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s26.135», "c", some 2⟩], quote := "Bottle B must either be forwarded" },
-        { kind := .permission, who := "licensee testing facility or HHS-certified laboratory", what := "discard specimens in Bottles A and B", cond := ["Bottle A is valid and free of drugs"], quote := "may discard the specimens in Bottles" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.165», "b/1", some 5⟩, rules := [{ kind := .permission, who := "donor", what := "request through MRO retest of aliquot or Bottle B", cond := ["confirmed positive, adulterated, or substituted result reported"], quote := "donor may request (through the MRO)" },
-        { kind := .prohibition, who := "donor", what := "request retest of single specimen or Bottle B", cond := ["invalid test result reported"], quote := "donor may not request that an aliquot" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.165», "b/2", some 6⟩, rules := [{ kind := .duty, who := "MRO", what := "inform donor of right to request retest within 3 days", quote := "MRO shall inform the donor that" },
-        { kind := .duty, who := "MRO", what := "provide specific instructions for making retest request", quote := "shall provide the donor with specific instructions" },
-        { kind := .duty, who := "MRO", what := "maintain ability to receive donor calls during 3-day period", quote := "shall have the ability to receive" },
-        { kind := .permission, who := "donor", what := "make retest request orally or in writing", quote := "donor's request may be oral or" },
-        { kind := .duty, who := "MRO", what := "document date and time donor request was received", quote := "MRO shall document in his or" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.165», "b/3", some 7⟩, rules := [{ kind := .prohibition, who := "any entity other than MRO", what := "order retesting of single specimen or Bottle B split specimen", exc := ["permitted in § 26.185(l)"], refs := [⟨UsLaw.Cfr.T10.«s26.185», "l", some 37⟩], quote := "No entity, other than the MRO" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.165», "b/4", some 8⟩, rules := [{ kind := .permission, who := "donor", what := "present documentation showing circumstances unavoidably prevented timely request", cond := ["retest not requested within 3 business days"], quote := "donor may present to the MRO" },
-        { kind := .duty, who := "MRO", what := "direct retesting of specimen as if timely requested", cond := ["legitimate reason for failure to contact MRO"], quote := "MRO shall direct the retesting of" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.165», "b/5", some 9⟩, rules := [{ kind := .duty, who := "MRO", what := "ensure forwarding of specimen to second laboratory", when := "within 1 business day following donor request", refs := [⟨UsLaw.Cfr.T10.«s26.165», "b/3", some 7⟩, ⟨UsLaw.Cfr.T10.«s26.165», "b/4", some 8⟩], quote := "MRO shall ensure that the HHS-certified" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.165», "b/6", some 10⟩, rules := [{ kind := .duty, who := "second HHS-certified laboratory", what := "provide quantitative test results to MRO", quote := "shall provide quantitative test results to" },
-        { kind := .duty, who := "MRO", what := "provide quantitative test results to donor", quote := "MRO shall provide them to the" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.165», "c/1", some 12⟩, rules := [{ kind := .duty, who := "second laboratory", what := "use confirmatory drug test for reported positive drugs", refs := [⟨UsLaw.Cfr.T10.«s26.163», "a/2", some 2⟩], quote := "second laboratory shall use its confirmatory" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.165», "c/2", some 13⟩, rules := [{ kind := .duty, who := "second laboratory retest", what := "provide data sufficient to reconfirm presence down to LOD", quote := "must provide data sufficient to reconfirm" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.165», "c/3", some 14⟩, rules := [{ kind := .duty, who := "second laboratory", what := "conduct specimen validity tests to determine non-reconfirmation reason", cond := ["fails to reconfirm presence of drug"], quote := "second laboratory shall attempt to determine" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.165», "c/4", some 15⟩, rules := [{ kind := .duty, who := "second laboratory", what := "report all results to MRO", quote := "shall report all results to the" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.165», "d", some 16⟩, rules := [{ kind := .duty, who := "second laboratory", what := "use required confirmatory validity test and criteria to reconfirm adulterant", refs := [⟨UsLaw.Cfr.T10.«s26.161», "c", some 10⟩], quote := "shall use the required confirmatory validity" },
-        { kind := .permission, who := "second laboratory", what := "conduct only confirmatory validity test needed to reconfirm adulterant", quote := "second laboratory may only conduct the" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.165», "e", some 17⟩, rules := [{ kind := .duty, who := "second laboratory", what := "use confirmatory creatinine and specific gravity tests to reconfirm substitution", quote := "shall use its confirmatory creatinine and" },
-        { kind := .permission, who := "second laboratory", what := "conduct only confirmatory tests needed to reconfirm substitution", quote := "second laboratory may only conduct the" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.165», "f/1", some 19⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "administratively withdraw individual's authorization pending retest results", cond := ["donor requests testing of Bottle B or retest"], quote := "shall administratively withdraw the individual's authorization" },
-        { kind := .duty, who := "licensee or other entity", what := "impose appropriate subpart D sanctions", cond := ["retest reconfirms original result"], quote := "shall impose the appropriate sanctions specified" },
-        { kind := .duty, who := "MRO", what := "report cancelled test result to licensee or entity", cond := ["retest results are negative"], quote := "MRO shall report a cancelled test" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.165», "f/1/i", some 20⟩, rules := [{ kind := .prohibition, who := "licensee or other entity", what := "impose any sanctions on individual", cond := ["retest results are negative"], quote := "May not impose any sanctions on" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.165», "f/1/ii", some 21⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "eliminate from records matters linking individual to temporary action", cond := ["retest results are negative"], quote := "Shall eliminate from the donor's personnel" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.165», "f/1/iii", some 22⟩, rules := [{ kind := .prohibition, who := "licensee or other entity", what := "disclose temporary administrative action in response to inquiries", cond := ["retest results are negative"], refs := [⟨UsLaw.Cfr.T10.«s26.63», "", none⟩], quote := "May not disclose the temporary administrative" },
-        { kind := .duty, who := "licensee or other entity", what := "provide file access to audit personnel or NRC inspectors", refs := [⟨UsLaw.Cfr.T10.«s26.41», "", none⟩], quote := "access to the system of files" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.165», "f/1/iv", some 23⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "provide written statement that records have not been retained", cond := ["retest results are negative"], refs := [⟨UsLaw.Cfr.T10.«s26.713», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.715», "", none⟩], quote := "Shall provide the tested individual with" },
-        { kind := .duty, who := "licensee or other entity", what := "inform individual in writing temporary action will not be disclosed", cond := ["retest results are negative"], quote := "shall inform the individual in writing" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.165», "f/2", some 24⟩, rules := [{ kind := .duty, who := "MRO", what := "cancel test and report requirement for directly observed recollection", cond := ["specimen unavailable for retest outside donor's control"], quote := "MRO shall cancel the test, report" },
-        { kind := .right, who := "donor", what := "receive no prior notice of recollection requirement", quote := "donor shall receive no notice of" },
-        { kind := .duty, who := "licensee or other entity", what := "continue administrative withdrawal of authorization until second results received", refs := [⟨UsLaw.Cfr.T10.«s26.165», "f/1", some 19⟩], quote := "licensee or other entity shall continue" },
-        { kind := .duty, who := "licensee or other entity", what := "eliminate records linking donor to original result and temporary action", quote := "shall eliminate from the donor's personnel" },
-        { kind := .prohibition, who := "licensee or other entity", what := "impose sanctions on donor for cancelled test", quote := "may not impose any sanctions on" },
-        { kind := .duty, who := "licensee or other entity", what := "impose subpart D sanctions without considering cancelled test", cond := ["second specimen test results are positive, adulterated, or substituted"], refs := [⟨UsLaw.Cfr.T10.«s26.129», "b/2", some 5⟩, ⟨UsLaw.Cfr.T10.«s26.159», "b/2", some 5⟩], quote := "shall impose the appropriate sanctions specified" }] }],
-    worded := [some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 19, some 20, some 21, some 22, some 23, some 24] }
-
-noncomputable def c_s26_167 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.167»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "a", some 0⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "maintain quality assurance program encompassing testing process", quote := "Each HHS-certified laboratory shall have" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "b", some 1⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "include appropriate calibrators and controls in analytical run", quote := "must include the appropriate calibrators and" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "c/1/i", some 4⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "measure creatinine concentration to one decimal place", quote := "creatinine concentration must be measured to" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "c/1/ii", some 5⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "include calibrator at 2 mg/dL for initial creatinine test", amt := "2 mg/dL", quote := "initial creatinine test must have a" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "c/1/iii", some 6⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "include specified three controls for initial creatinine test", quote := "initial creatinine test must have a" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "c/1/iv", some 7⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "include specified calibrator and controls for confirmatory creatinine test", cond := ["specimens have creatinine concentration under 2 mg/dL"], quote := "confirmatory creatinine test (performed on those" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "c/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "c/2/i", some 9⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "report specific gravity to four decimal places and interface/document", quote := "refractometer must report and display the" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "c/2/ii", some 10⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "include calibrator or control at 1.0000", amt := "1.0000", quote := "must have a calibrator or control" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "c/2/iii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "c/2/iii/A", some 12⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "include one control targeted at 1.0020", amt := "1.0020", refs := [⟨UsLaw.Cfr.T10.«s26.167», "c/2/iii", some 11⟩], quote := "One control targeted at 1.0020" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "c/2/iii/B", some 13⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "include one control in range 1.0040 to 1.0180", amt := "1.0040 to 1.0180", refs := [⟨UsLaw.Cfr.T10.«s26.167», "c/2/iii", some 11⟩], quote := "One control in the range of" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "c/2/iii/C", some 14⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "include one control from 1.0200 to 1.0250", amt := "1.0200 to 1.0250", refs := [⟨UsLaw.Cfr.T10.«s26.167», "c/2/iii", some 11⟩], quote := "One control equal to or greater" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "c/3", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "c/3/i", some 16⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "ensure pH meters and colorimetric tests measure pH to tenth", quote := "must be capable of measuring pH" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "c/3/ii", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "c/3/ii/A", some 18⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "include control below lower decision point in pH screening", refs := [⟨UsLaw.Cfr.T10.«s26.167», "c/3/ii", some 17⟩], quote := "One control below the lower decision" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "c/3/ii/B", some 19⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "include control between decision points in pH screening", refs := [⟨UsLaw.Cfr.T10.«s26.167», "c/3/ii", some 17⟩], quote := "One control between the decision points" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "c/3/ii/C", some 20⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "include control above upper decision point in pH screening", refs := [⟨UsLaw.Cfr.T10.«s26.167», "c/3/ii", some 17⟩], quote := "One control above the upper decision" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "c/3/iii", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "c/3/iii/A", some 22⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "include calibrator at 4 in initial pH meter test", cond := ["pH screening test is not used"], refs := [⟨UsLaw.Cfr.T10.«s26.167», "c/3/iii", some 21⟩], quote := "One calibrator at 4" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "c/3/iii/B", some 23⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "include calibrator at 7 in initial pH meter test", cond := ["pH screening test is not used"], refs := [⟨UsLaw.Cfr.T10.«s26.167», "c/3/iii", some 21⟩], quote := "One calibrator at 7" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "c/3/iii/C", some 24⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "include calibrator at 10 in initial pH meter test", cond := ["pH screening test is not used"], refs := [⟨UsLaw.Cfr.T10.«s26.167», "c/3/iii", some 21⟩], quote := "One calibrator at 10" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "c/3/iii/D", some 25⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "include control in range 2 to 2.8", cond := ["pH screening test is not used"], refs := [⟨UsLaw.Cfr.T10.«s26.167», "c/3/iii", some 21⟩], quote := "One control in the range of 2 to 2.8" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "c/3/iii/E", some 26⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "include control in range 3.2 to 4", cond := ["pH screening test is not used"], refs := [⟨UsLaw.Cfr.T10.«s26.167», "c/3/iii", some 21⟩], quote := "One control in the range of 3.2 to 4" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "c/3/iii/F", some 27⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "include control in range 10 to 10.8", cond := ["pH screening test is not used"], refs := [⟨UsLaw.Cfr.T10.«s26.167», "c/3/iii", some 21⟩], quote := "One control in the range of 10 to 10.8" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "c/3/iii/G", some 28⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "include control in range 11.2 to 12", cond := ["pH screening test is not used"], refs := [⟨UsLaw.Cfr.T10.«s26.167», "c/3/iii", some 21⟩], quote := "One control in the range of 11.2 to 12" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "c/3/iv", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "c/3/iv/A", some 30⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "include calibrator at 4 in pH meter test", cond := ["screening indicates pH below lower decision point"], refs := [⟨UsLaw.Cfr.T10.«s26.167», "c/3/iv", some 29⟩], quote := "One calibrator at 4" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "c/3/iv/B", some 31⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "include calibrator at 7 in pH meter test", cond := ["screening indicates pH below lower decision point"], refs := [⟨UsLaw.Cfr.T10.«s26.167», "c/3/iv", some 29⟩], quote := "One calibrator at 7" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "c/3/iv/C", some 32⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "include control in range 2 to 2.8", cond := ["screening indicates pH below lower decision point"], refs := [⟨UsLaw.Cfr.T10.«s26.167», "c/3/iv", some 29⟩], quote := "One control in the range of 2 to 2.8" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "c/3/iv/D", some 33⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "include control in range 3.2 to 4", cond := ["screening indicates pH below lower decision point"], refs := [⟨UsLaw.Cfr.T10.«s26.167», "c/3/iv", some 29⟩], quote := "One control in the range of 3.2 to 4" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "c/3/v", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "c/3/v/A", some 35⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "include calibrator at 7 in pH meter test", cond := ["screening indicates pH above upper decision point"], refs := [⟨UsLaw.Cfr.T10.«s26.167», "c/3/v", some 34⟩], quote := "One calibrator at 7" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "c/3/v/B", some 36⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "include calibrator at 10 in pH meter test", cond := ["screening indicates pH above upper decision point"], refs := [⟨UsLaw.Cfr.T10.«s26.167», "c/3/v", some 34⟩], quote := "One calibrator at 10" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "c/3/v/C", some 37⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "include control in range 10 to 10.8", cond := ["screening indicates pH above upper decision point"], refs := [⟨UsLaw.Cfr.T10.«s26.167», "c/3/v", some 34⟩], quote := "One control in the range of 10 to 10.8" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "c/3/v/D", some 38⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "include control in range 11.2 to 12", cond := ["screening indicates pH above upper decision point"], refs := [⟨UsLaw.Cfr.T10.«s26.167», "c/3/v", some 34⟩], quote := "One control in the range of 11.2 to 12" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "c/3/vi", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "c/3/vi/A", some 40⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "include calibrator at 3 in initial colorimetric pH test", refs := [⟨UsLaw.Cfr.T10.«s26.167», "c/3/vi", some 39⟩], quote := "One calibrator at 3" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "c/3/vi/B", some 41⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "include calibrator at 11 in initial colorimetric pH test", refs := [⟨UsLaw.Cfr.T10.«s26.167», "c/3/vi", some 39⟩], quote := "One calibrator at 11" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "c/3/vi/C", some 42⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "include control in range 2 to 2.8", refs := [⟨UsLaw.Cfr.T10.«s26.167», "c/3/vi", some 39⟩], quote := "One control in the range of 2 to 2.8" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "c/3/vi/D", some 43⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "include control in range 3.2 to 4", refs := [⟨UsLaw.Cfr.T10.«s26.167», "c/3/vi", some 39⟩], quote := "One control in the range of 3.2 to 4" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "c/3/vi/E", some 44⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "include control in range 4.5 to 9", refs := [⟨UsLaw.Cfr.T10.«s26.167», "c/3/vi", some 39⟩], quote := "One control in the range of 4.5 to 9" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "c/3/vi/F", some 45⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "include control in range 10 to 10.8", refs := [⟨UsLaw.Cfr.T10.«s26.167», "c/3/vi", some 39⟩], quote := "One control in the range of 10 to 10.8" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "c/3/vi/G", some 46⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "include control in range 11.2 to 12", refs := [⟨UsLaw.Cfr.T10.«s26.167», "c/3/vi", some 39⟩], quote := "One control in the range of 11.2 to 12" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "c/4", some 47⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "c/4/i", some 48⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "include specified calibrator and controls in initial oxidizing adulterant test", refs := [⟨UsLaw.Cfr.T10.«s26.161», "c", some 10⟩, ⟨UsLaw.Cfr.T10.«s26.161», "f", some 21⟩], quote := "Initial tests for oxidizing adulterants must" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "c/4/ii", some 49⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "use different method and specified calibrator/controls in confirmatory test", refs := [⟨UsLaw.Cfr.T10.«s26.161», "c", some 10⟩, ⟨UsLaw.Cfr.T10.«s26.161», "f", some 21⟩], quote := "confirmatory test for a specific oxidizing" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "c/5", some 50⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "include specified calibrator and three controls for nitrite tests", quote := "initial and confirmatory nitrite tests must" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "c/6", some 51⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "c/6/i", some 52⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "satisfy § 26.161(a) for initial and confirmatory tests", refs := [⟨UsLaw.Cfr.T10.«s26.161», "a", some 0⟩], quote := "must satisfy the requirements in §" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "c/6/ii", some 53⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "use different analytical principle or reaction for confirmatory test", quote := "confirmatory test for “other” adulterants must" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "c/6/iii", some 54⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "include calibrator, negative control, and measurable control", quote := "initial and confirmatory tests for “other”" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "d/1", some 56⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "use FDA-compliant immunoassay for initial drug test", quote := "must use an immunoassay that meets" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "d/2", some 57⟩, rules := [{ kind := .permission, who := "HHS-certified laboratory", what := "perform multiple initial drug tests for same drug or class", cond := ["all tests meet cutoffs and QC"], quote := "HHS-certified laboratories may perform multiple initial" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "d/3", some 58⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "d/3/i", some 59⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "include certified drug-free control in initial testing run", refs := [⟨UsLaw.Cfr.T10.«s26.167», "d/3", some 58⟩], quote := "At least one control certified to" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "d/3/ii", some 60⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "include positive control targeted 25 percent above cutoff", refs := [⟨UsLaw.Cfr.T10.«s26.167», "d/3", some 58⟩], quote := "At least one positive control with" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "d/3/iii", some 61⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "include positive control targeted at 75 percent of cutoff", refs := [⟨UsLaw.Cfr.T10.«s26.167», "d/3", some 58⟩], quote := "targeted at 75 percent of" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "d/3/iv", some 62⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "include sufficient calibrators to ensure linearity near cutoff", refs := [⟨UsLaw.Cfr.T10.«s26.167», "d/3", some 58⟩], quote := "sufficient number of calibrators to ensure" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "d/3/v", some 63⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "include control that appears as donor specimen to analysts", refs := [⟨UsLaw.Cfr.T10.«s26.167», "d/3", some 58⟩], quote := "At least one control that appears" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "d/4", some 64⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "ensure quality control samples comprise at least 10 percent of specimens", amt := "10 percent", refs := [⟨UsLaw.Cfr.T10.«s26.167», "d/3/i", some 59⟩, ⟨UsLaw.Cfr.T10.«s26.167», "d/3/ii", some 60⟩, ⟨UsLaw.Cfr.T10.«s26.167», "d/3/iii", some 61⟩, ⟨UsLaw.Cfr.T10.«s26.167», "d/3/iv", some 62⟩], quote := "minimum of 10 percent of the" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "e/1", some 66⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "perform confirmatory tests using GC/MS or permitted federal methodologies", quote := "Confirmatory tests for drugs and drug" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "e/2", some 67⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "ensure quality control samples comprise at least 10 percent of specimens", amt := "10 percent", quote := "minimum of 10 percent of the" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "e/3", some 68⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "e/3/i", some 69⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "include certified drug-free control in confirmatory testing run", refs := [⟨UsLaw.Cfr.T10.«s26.167», "e/3", some 68⟩], quote := "At least one control certified to" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "e/3/ii", some 70⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "include calibrator with drug concentration at cutoff", refs := [⟨UsLaw.Cfr.T10.«s26.167», "e/3", some 68⟩], quote := "calibrator with its drug concentration at" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "e/3/iii", some 71⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "include positive control targeted at 25 percent above cutoff", refs := [⟨UsLaw.Cfr.T10.«s26.167», "e/3", some 68⟩], quote := "targeted at 25 percent above the" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "e/3/iv", some 72⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "include control targeted at or below 40 percent of cutoff", refs := [⟨UsLaw.Cfr.T10.«s26.167», "e/3", some 68⟩], quote := "targeted at or below 40 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "f", some 73⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "ensure laboratory investigates testing errors or unsatisfactory performance", refs := [⟨UsLaw.Cfr.T10.«s26.168», "", none⟩], quote := "licensee or other entity shall ensure" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "f/1", some 74⟩, rules := [{ kind := .duty, who := "licensee or other entity and laboratory", what := "determine facts, identify root causes, and take corrective actions", quote := "shall take action to correct the" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "f/2", some 75⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "require laboratory corrective action for false positive error", quote := "licensee or other entity shall require" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "f/3", some 76⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "instruct laboratory to provide QC data upon technical false positive", quote := "licensee or other entity shall instruct" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "g", some 77⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "certify or verify pipettes and measuring devices for accuracy", quote := "Volumetric pipettes and measuring devices must" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.167», "h", some 78⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "prepare, label, and separate calibrators and controls per requirements", quote := "Laboratory calibrators and controls must be" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78] }
-
-noncomputable def c_s26_168 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.168»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.168», "a", some 0⟩, rules := [{ kind := .duty, who := "licensee and other entity", what := "submit blind performance test samples to HHS-certified laboratory", quote := "Each licensee and other entity shall" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.168», "a/1", some 1⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "submit blind samples at 20 percent or 30 samples", when := "during initial 90-day contract period", amt := "at least 20 percent", quote := "each licensee or other entity shall" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.168», "a/2", some 2⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "submit blind samples quarterly at 1 percent or 10 samples", when := "following initial 90-day period", amt := "minimum of one percent", quote := "submitted per quarter must be a" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.168», "a/3", some 3⟩, rules := [{ kind := .duty, who := "licensee and other entity", what := "attempt to submit blind samples corresponding to specimen frequency", quote := "licensees and other entities should attempt" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.168», "b", some 4⟩, rules := [{ kind := .duty, who := "licensee and other entity", what := "submit approximately 60 percent drug-positive blind samples quarterly", exc := ["b/1", "b/2"], amt := "approximately 60 percent", refs := [⟨UsLaw.Cfr.T10.«s26.168», "b/1", some 5⟩, ⟨UsLaw.Cfr.T10.«s26.168», "b/2", some 6⟩], quote := "Approximately 60 percent of the blind" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.168», "b/1", some 5⟩, rules := [{ kind := .duty, who := "licensee and other entity", what := "submit marijuana-positive blind samples at least twice each quarter", refs := [⟨UsLaw.Cfr.T10.«s26.168», "b", some 4⟩], quote := "submit blind performance test samples that" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.168», "b/2", some 6⟩, rules := [{ kind := .duty, who := "licensee and other entity", what := "submit cocaine-positive sample instead of PCP in two quarters yearly", refs := [⟨UsLaw.Cfr.T10.«s26.168», "b", some 4⟩], quote := "submit an additional blind performance test" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.168», "c", some 7⟩, rules := [{ kind := .duty, who := "licensee and other entity", what := "ensure positive blind samples match testing drugs and concentrations", refs := [⟨UsLaw.Cfr.T10.«s26.168», "g/2", some 13⟩], quote := "positive blind performance test samples must" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.168», "d", some 8⟩, rules := [{ kind := .duty, who := "licensee and other entity", what := "submit approximately 10 percent false negative challenge blind samples quarterly", amt := "approximately 10 percent", refs := [⟨UsLaw.Cfr.T10.«s26.168», "g/3", some 14⟩], quote := "approximately 10 percent of the blind" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.168», "e", some 9⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "submit validity challenge blind samples quarterly at 20 percent or three", amt := "20 percent", refs := [⟨UsLaw.Cfr.T10.«s26.168», "g/4", some 15⟩, ⟨UsLaw.Cfr.T10.«s26.168», "g/5", some 16⟩, ⟨UsLaw.Cfr.T10.«s26.168», "g/6", some 17⟩], quote := "submit blind performance test samples each" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.168», "f", some 10⟩, rules := [{ kind := .duty, who := "licensee and other entity", what := "submit approximately 10 percent negative blind samples quarterly", amt := "approximately 10 percent", refs := [⟨UsLaw.Cfr.T10.«s26.168», "g/1", some 12⟩], quote := "Approximately 10 percent of the blind" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.168», "g", some 11⟩, rules := [{ kind := .duty, who := "licensee and other entity", what := "use only supplier-certified blind performance test samples", refs := [⟨UsLaw.Cfr.T10.«s26.168», "g/1", some 12⟩, ⟨UsLaw.Cfr.T10.«s26.168», "g/2", some 13⟩, ⟨UsLaw.Cfr.T10.«s26.168», "g/3", some 14⟩, ⟨UsLaw.Cfr.T10.«s26.168», "g/4", some 15⟩, ⟨UsLaw.Cfr.T10.«s26.168», "g/5", some 16⟩, ⟨UsLaw.Cfr.T10.«s26.168», "g/6", some 17⟩], quote := "Licensees and other entities shall use" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.168», "g/1", some 12⟩, rules := [{ kind := .definition, who := "negative blind performance test sample", what := "certified sample containing no measurable target drug analyte", refs := [⟨UsLaw.Cfr.T10.«s26.168», "g", some 11⟩], quote := "negative blind performance test sample may" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.168», "g/2", some 13⟩, rules := [{ kind := .definition, who := "drug positive blind performance test sample", what := "certified sample with target drug between 150 and 200 percent cutoff", refs := [⟨UsLaw.Cfr.T10.«s26.168», "g", some 11⟩], quote := "These samples must contain a measurable" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.168», "g/3", some 14⟩, rules := [{ kind := .definition, who := "false negative challenge blind performance test sample", what := "sample with target drug between 130 and 155 percent cutoff", refs := [⟨UsLaw.Cfr.T10.«s26.168», "g", some 11⟩], quote := "This blind performance test sample must" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.168», "g/4", some 15⟩, rules := [{ kind := .definition, who := "adulterated blind performance test sample", what := "sample meeting specified pH, oxidant, chromium, halogen, or adulterant cutoffs", refs := [⟨UsLaw.Cfr.T10.«s26.168», "g", some 11⟩], quote := "adulterated blind performance test sample must" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.168», "g/5", some 16⟩, rules := [{ kind := .definition, who := "dilute blind performance test sample", what := "sample with creatinine 5 to 20 mg/dL and specific gravity 1.0010 to 1.0030", refs := [⟨UsLaw.Cfr.T10.«s26.168», "g", some 11⟩], quote := "dilute blind performance test sample must" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.168», "g/6", some 17⟩, rules := [{ kind := .definition, who := "substituted blind performance test sample", what := "sample with creatinine under 2 mg/dL and specific gravity under 1.0010 or 1.0200+", refs := [⟨UsLaw.Cfr.T10.«s26.168», "g", some 11⟩], quote := "substituted blind performance test sample must" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.168», "h", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.168», "h/1", some 19⟩, rules := [{ kind := .duty, who := "licensee and other entity", what := "ensure sample lots placed in service only after confirmation", refs := [⟨UsLaw.Cfr.T10.«s26.168», "h", some 18⟩], quote := "Ensure that all blind performance test" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.168», "h/2", some 20⟩, rules := [{ kind := .duty, who := "licensee and other entity", what := "ensure supplier provides expiration date for each blind sample", refs := [⟨UsLaw.Cfr.T10.«s26.168», "h", some 18⟩], quote := "Ensure that the supplier provides the" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.168», "h/3", some 21⟩, rules := [{ kind := .duty, who := "licensee and other entity", what := "require supplier bi-monthly check and discard out-of-parameter lots", refs := [⟨UsLaw.Cfr.T10.«s26.168», "h", some 18⟩], quote := "require the supplier to check each" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.168», "h/3/i", some 22⟩, rules := [{ kind := .duty, who := "licensee and other entity", what := "ensure blind samples are indistinguishable from donor specimens", quote := "Licensees and other entities shall ensure" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
-
-noncomputable def c_s26_169 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.169»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.169», "a", some 0⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "report test results to MRO", when := "within 5 business days after receiving specimen", quote := "report test results to the licensee's" },
-        { kind := .duty, who := "Certifying Scientist", what := "certify test result as correct before reporting to MRO", quote := "certify the result as correct" },
-        { kind := .duty, who := "test report", what := "identify required substances, results, cutoffs, tampering, and IDs", quote := "The report must identify the substances" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.169», "b", some 1⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "test and report results only for more stringent cutoffs", cond := ["entity specifies more stringent cutoff levels"], quote := "report the results of the initial" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.169», "c", some 2⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "report as negative all specimens negative on tests", quote := "report as negative all specimens" },
-        { kind := .duty, who := "HHS-certified laboratory", what := "report positive, adulterated, substituted, dilute, or invalid specimens", quote := "must be reported to the MRO" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.169», "c/1", some 3⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "report all positive, adulterated, substituted, dilute, invalid results", quote := "report all positive, adulterated, substituted, dilute" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.169», "c/2", some 4⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "provide numerical values upon MRO request", cond := ["specimen has positive test result"], quote := "provide numerical values if the MRO" },
-        { kind := .permission, who := "MRO", what := "request positive confirmatory test results generally or case-by-case", quote := "request for positive confirmatory test results" },
-        { kind := .duty, who := "HHS-certified laboratory", what := "provide quantitative values for morphine or codeine >= 15,000 ng/mL", quote := "routinely provide quantitative values for confirmatory" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.169», "c/3", some 5⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "provide numerical values supporting adulterated or substituted result", cond := ["specimen is adulterated or substituted"], quote := "provide the MRO with the numerical" },
-        { kind := .prohibition, who := "MRO", what := "disclose numerical values to licensee or entity", exc := ["permitted in § 26.37(b)"], refs := [⟨UsLaw.Cfr.T10.«s26.37», "b", some 1⟩], quote := "may not disclose the numerical values" },
-        { kind := .duty, who := "HHS-certified laboratory", what := "report creatinine none detected and specific gravity values", cond := ["creatinine values below LOD"], quote := "report to the MRO “creatinine: none" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.169», "c/4", some 6⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory and MRO", what := "contact MRO and decide if retesting is useful", cond := ["specimen has invalid result"], quote := "contact the MRO and both will" },
-        { kind := .permission, who := "HHS-certified laboratory", what := "contact MRO through any secure electronic means", quote := "contact may occur through any secure" },
-        { kind := .duty, who := "HHS-certified laboratory", what := "report invalid result to MRO", cond := ["no further testing is necessary"], quote := "report the invalid result to the" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.169», "c/5", some 7⟩, rules := [{ kind := .permission, who := "HHS-certified laboratory", what := "report standard exceeding statements or diluted aliquot value", cond := ["concentration exceeds linear range"], quote := "may report to the MRO that" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.169», "d", some 8⟩, rules := [{ kind := .prohibition, who := "MRO and MRO staff", what := "disclose quantitative test results to licensee or entity", exc := ["permitted under § 26.37(b)"], refs := [⟨UsLaw.Cfr.T10.«s26.37», "b", some 1⟩], quote := "may not disclose quantitative test results" },
-        { kind := .duty, who := "MRO and MRO staff", what := "report only specified qualitative specimen test status", exc := ["permitted under § 26.37(b)"], refs := [⟨UsLaw.Cfr.T10.«s26.37», "b", some 1⟩], quote := "shall report only whether the specimen" },
-        { kind := .exemption, who := "HHS-certified laboratory and MRO", what := "disclosure prohibition does not preclude providing program performance data", refs := [⟨UsLaw.Cfr.T10.«s26.717», "", none⟩], quote := "does not preclude either the HHS-certified" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.169», "e", some 9⟩, rules := [{ kind := .permission, who := "HHS-certified laboratory", what := "transmit results to MRO by secure electronic means", quote := "transmit results to the MRO by" },
-        { kind := .prohibition, who := "HHS-certified laboratory", what := "provide results orally by telephone", quote := "may not provide results orally by" },
-        { kind := .duty, who := "licensee or other entity", what := "ensure data transmission security and authorized access", quote := "ensure the security of the data" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.169», "f", some 10⟩, rules := [{ kind := .permission, who := "HHS-certified laboratory", what := "transmit report or CCF copy by specified means", cond := ["negative test results"], quote := "may fax, courier, mail, or" },
-        { kind := .duty, who := "HHS-certified laboratory", what := "transmit legible copy of completed Federal CCF", cond := ["positive, adulterated, substituted, dilute, invalid results"], quote := "shall fax, courier, mail, or" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.169», "g", some 11⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "retain original CCF and transmit signed copy to MRO", cond := ["positive, adulterated, substituted, dilute, invalid result"], quote := "retain the original Federal CCF and" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.169», "h", some 12⟩, rules := [{ kind := .duty, who := "HHS-certified laboratory", what := "provide annual statistical testing summary lacking personal identifiers", quote := "provide to the licensee's or other" },
-        { kind := .prohibition, who := "HHS-certified laboratory", what := "send summary report", cond := ["entity has fewer than 10 specimen results"], when := "in 1-year period", quote := "may not send a summary report" },
-        { kind := .duty, who := "summary report", what := "include test results reported within the year period", quote := "must include test results that were" },
-        { kind := .duty, who := "HHS-certified laboratory", what := "send summary report to licensee or entity", when := "within 14 calendar days after year end", quote := "send the summary report to the" },
-        { kind := .duty, who := "HHS-certified laboratory", what := "present statistics for part cutoffs or entity's stringent cutoffs", quote := "statistics must be presented either for" },
-        { kind := .duty, who := "HHS-certified laboratory", what := "make available quantitative results for tested specimens when requested", quote := "make available quantitative results for all" },
-        { kind := .duty, who := "summary report", what := "include drug test results for additional drugs tested", cond := ["program tests beyond § 26.31(d) drugs"], refs := [⟨UsLaw.Cfr.T10.«s26.31», "d", some 20⟩], quote := "summary must include drug test results" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.169», "h/1", some 13⟩, rules := [{ kind := .duty, who := "summary report", what := "report total number of specimens received", quote := "Total number of specimens received" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.169», "h/2", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.169», "h/2/i", some 15⟩, rules := [{ kind := .duty, who := "summary report", what := "report number of specimens reported as negative", quote := "Negative, and" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.169», "h/2/ii", some 16⟩, rules := [{ kind := .duty, who := "summary report", what := "report number of specimens reported as negative and dilute", quote := "Negative and dilute" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.169», "h/3", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.169», "h/3/i", some 18⟩, rules := [{ kind := .duty, who := "summary report", what := "report positive confirmatory count for marijuana metabolite", quote := "Marijuana metabolite (as THCA)" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.169», "h/3/ii", some 19⟩, rules := [{ kind := .duty, who := "summary report", what := "report positive confirmatory count for cocaine metabolite", quote := "Cocaine metabolite (as benzoylecgonine)" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.169», "h/3/iii", some 20⟩, rules := [{ kind := .duty, who := "summary report", what := "report positive confirmatory count for total opioids", quote := "Opioids (total)" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.169», "h/3/iii/A", some 21⟩, rules := [{ kind := .duty, who := "summary report", what := "report positive confirmatory count for codeine", quote := "Codeine;" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.169», "h/3/iii/B", some 22⟩, rules := [{ kind := .duty, who := "summary report", what := "report positive confirmatory count for morphine", quote := "Morphine;" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.169», "h/3/iii/C", some 23⟩, rules := [{ kind := .duty, who := "summary report", what := "report positive confirmatory count for 6-AM", quote := "6-acetylmorphine (6-AM);" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.169», "h/3/iii/D", some 24⟩, rules := [{ kind := .duty, who := "summary report", what := "report positive confirmatory count for hydrocodone", quote := "Hydrocodone;" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.169», "h/3/iii/E", some 25⟩, rules := [{ kind := .duty, who := "summary report", what := "report positive confirmatory count for hydromorphone", quote := "Hydromorphone;" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.169», "h/3/iii/F", some 26⟩, rules := [{ kind := .duty, who := "summary report", what := "report positive confirmatory count for oxycodone", quote := "Oxycodone; and" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.169», "h/3/iii/G", some 27⟩, rules := [{ kind := .duty, who := "summary report", what := "report positive confirmatory count for oxymorphone", quote := "Oxymorphone;" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.169», "h/3/iv", some 28⟩, rules := [{ kind := .duty, who := "summary report", what := "report positive confirmatory count for phencyclidine", quote := "Phencyclidine (PCP);" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.169», "h/3/v", some 29⟩, rules := [{ kind := .duty, who := "summary report", what := "report positive confirmatory count for amphetamines total", quote := "Amphetamines (total);" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.169», "h/3/v/A", some 30⟩, rules := [{ kind := .duty, who := "summary report", what := "report positive confirmatory count for amphetamine", quote := "Amphetamine;" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.169», "h/3/v/B", some 31⟩, rules := [{ kind := .duty, who := "summary report", what := "report positive confirmatory count for methamphetamine", quote := "Methamphetamine;" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.169», "h/3/v/C", some 32⟩, rules := [{ kind := .duty, who := "summary report", what := "report positive confirmatory count for MDMA", quote := "Methylenedioxymethamphetamine (MDMA); and" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.169», "h/3/v/D", some 33⟩, rules := [{ kind := .duty, who := "summary report", what := "report positive confirmatory count for MDA", quote := "Methylenedioxyamphetamine (MDA);" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.169», "h/4", some 34⟩, rules := [{ kind := .duty, who := "summary report", what := "report total number of specimens reported as adulterated", quote := "Total number of specimens reported as adulterated" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.169», "h/5", some 35⟩, rules := [{ kind := .duty, who := "summary report", what := "report total number of specimens reported as substituted", quote := "Total number of specimens reported as substituted" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.169», "h/6", some 36⟩, rules := [{ kind := .duty, who := "summary report", what := "report total number reported as positive and dilute", refs := [⟨UsLaw.Cfr.T10.«s26.163», "a/2", some 2⟩], quote := "Total number of specimens reported as positive and dilute" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.169», "h/7", some 37⟩, rules := [{ kind := .duty, who := "summary report", what := "report total number of specimens reported as invalid", quote := "Total number of specimens reported as invalid" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.169», "h/8", some 38⟩, rules := [{ kind := .duty, who := "summary report", what := "report number of specimens rejected and reason", quote := "Number of specimens reported as rejected" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38] }
-
-noncomputable def c_s26_181 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.181»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.181», "", none⟩, rules := [{ kind := .purpose, who := "subpart", what := "state requirements for donor FFD violation and fitness determination", quote := "This subpart contains requirements for determining" }] }],
-    worded := [none] }
-
-noncomputable def c_s26_183 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.183»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.183», "a", some 0⟩, rules := [{ kind := .duty, who := "MRO", what := "be knowledgeable of part and entity FFD policies", quote := "knowledgeable of this part and of" },
-        { kind := .duty, who := "MRO", what := "be licensed physician holding MD or DO degree", quote := "physician holding either a Doctor of" },
-        { kind := .duty, who := "MRO", what := "have passed nationally-recognized MRO certification board examination", quote := "passed an examination administered by a" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.183», "b", some 1⟩, rules := [{ kind := .permission, who := "MRO", what := "be employee or contractor of licensee or other entity", quote := "employee of the licensee or other" },
-        { kind := .prohibition, who := "MRO", what := "be employee, agent, or financial stakeholder in lab or LTF operator", quote := "may not be an employee or" },
-        { kind := .prohibition, who := "MRO", what := "derive financial benefit or have conflict of interest agreements", quote := "may not derive any financial benefit" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.183», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.183», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.183», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.183», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.183», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.183», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.183», "c", some 8⟩, rules := [{ kind := .duty, who := "MRO", what := "review test results, identify subversion, and assist FFD management", quote := "primary role of the MRO is" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.183», "c/1", some 9⟩, rules := [{ kind := .duty, who := "MRO", what := "examine alternate medical explanations for non-negative test results", quote := "examine alternate medical explanations for any" },
-        { kind := .duty, who := "MRO", what := "review donor medical records concerning legitimate alternate explanations", quote := "review all medical records that the" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.183», "c/2", some 10⟩, rules := [{ kind := .permission, who := "MRO", what := "consider only properly stored and tested part-compliant specimen results", quote := "only consider the results of tests" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.183», "d", some 11⟩, rules := [{ kind := .permission, who := "administrative support staff", what := "be employees of entity, MRO, or MRO services contractor", quote := "Individuals who provide administrative support to" },
-        { kind := .permission, who := "entity employees serving MRO staff", what := "perform other entity duties outside MRO direction", quote := "perform other duties for the licensee" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.183», "d/1", some 12⟩, rules := [{ kind := .duty, who := "MRO", what := "be directly responsible for MRO staff activities under MRO direction", quote := "directly responsible for all administrative, technical" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.183», "d/1/i", some 13⟩, rules := [{ kind := .duty, who := "MRO staff duties", what := "be maintained independent from other licensee or entity activities", quote := "duties of MRO staff must be" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.183», "d/1/ii", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.183», "d/1/ii/A", some 15⟩, rules := [{ kind := .duty, who := "MRO", what := "ensure staff procedures meet NRC, HHS, and professional standards", quote := "procedures being performed by MRO staff" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.183», "d/1/ii/B", some 16⟩, rules := [{ kind := .duty, who := "MRO", what := "ensure records and personal information remain confidential", quote := "Records and other donor personal information" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.183», "d/1/ii/C", some 17⟩, rules := [{ kind := .duty, who := "MRO", what := "ensure data transmission is secure", quote := "Data transmission is secure" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.183», "d/1/ii/D", some 18⟩, rules := [{ kind := .duty, who := "MRO", what := "ensure drug test results are reported only as required", quote := "reported to the licensee's or other" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.183», "d/1/iii", some 19⟩, rules := [{ kind := .prohibition, who := "MRO", what := "delegate staff direction responsibilities to anyone except another MRO", quote := "may not delegate any of his" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.183», "d/2", some 20⟩, rules := [{ kind := .permission, who := "MRO staff", what := "perform routine administrative support functions", quote := "perform routine administrative support functions, including" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.183», "d/2/i", some 21⟩, rules := [{ kind := .permission, who := "MRO staff", what := "receive, review, and report negative test results to representative", quote := "receive, review, and report negative test" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.183», "d/2/ii", some 22⟩, rules := [{ kind := .duty, who := "MRO staff", what := "limit reviews of non-negative results to CCF error checks", quote := "reviews of positive, adulterated, substituted, invalid" },
-        { kind := .permission, who := "MRO staff", what := "resolve CCF errors requiring corrective actions", quote := "staff may resolve errors in Federal" },
-        { kind := .duty, who := "MRO staff", what := "forward Federal CCFs to MRO for review and approval", quote := "forward the Federal CCFs to the" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.183», "d/2/iii", some 23⟩, rules := [{ kind := .prohibition, who := "MRO staff", what := "interview donors or request medical information from donor", quote := "staff may not conduct interviews with" },
-        { kind := .right, who := "MRO", what := "exclusively request and review donor medical information", quote := "Only the MRO may request and" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.183», "d/2/iv", some 24⟩, rules := [{ kind := .prohibition, who := "MRO staff", what := "report or discuss unconfirmed non-negative results outside MRO team", quote := "Staff may not report nor discuss" },
-        { kind := .duty, who := "MRO staff", what := "limit confirmed result discussions to entity personnel excluding quantitatives", quote := "discussions of confirmed positive, adulterated, substituted" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
-
-noncomputable def c_s26_185 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.185»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.185», "a", some 0⟩, rules := [{ kind := .duty, who := "MRO", what := "review test results before reporting to licensee or entity", refs := [⟨UsLaw.Cfr.T10.«s26.185», "", none⟩], quote := "The MRO shall review all positive, adulterated," }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.185», "b", some 1⟩, rules := [{ kind := .prohibition, who := "MRO or MRO staff", what := "report initial test results received from HHS-certified laboratory to licensee", refs := [⟨UsLaw.Cfr.T10.«s26.185», "", none⟩], quote := "Neither the MRO nor MRO staff may" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.185», "c", some 2⟩, rules := [{ kind := .duty, who := "MRO", what := "offer donor opportunity to discuss test result or other occurrence", exc := ["/us/cfr/t10/s26.185/d"], refs := [⟨UsLaw.Cfr.T10.«s26.185», "d", some 3⟩], quote := "the MRO shall give the donor an" },
-        { kind := .duty, who := "MRO", what := "immediately notify licensee or entity representative of FFD policy violation", when := "after discussion", refs := [⟨UsLaw.Cfr.T10.«s26.185», "", none⟩], quote := "the MRO shall immediately notify the licensee's" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.185», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.185», "d/1", some 4⟩, rules := [{ kind := .power, who := "MRO", what := "determine violation without discussion", cond := ["donor expressly declined opportunity to discuss"], refs := [⟨UsLaw.Cfr.T10.«s26.185», "d", some 3⟩], quote := "The MRO may determine that a positive," }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.185», "d/2", some 5⟩, rules := [{ kind := .power, who := "MRO", what := "determine violation without discussion", cond := ["contacted donor instructed to call MRO", "elapsed time exceeds 1 business day"], refs := [⟨UsLaw.Cfr.T10.«s26.185», "d", some 3⟩], quote := "The MRO may determine that a positive," }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.185», "d/3", some 6⟩, rules := [{ kind := .power, who := "MRO", what := "determine violation without discussion", cond := ["MRO unable to contact donor despite reasonable efforts"], refs := [⟨UsLaw.Cfr.T10.«s26.185», "d", some 3⟩], quote := "The MRO may determine that a positive," }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.185», "e", some 7⟩, rules := [{ kind := .right, who := "donor", what := "present documenting circumstances preventing contact", when := "within 30 days of notification", refs := [⟨UsLaw.Cfr.T10.«s26.185», "", none⟩], quote := "donor may, on subsequent notification of the" },
-        { kind := .power, who := "MRO", what := "reopen violation determination procedure and modify initial determination", refs := [⟨UsLaw.Cfr.T10.«s26.185», "", none⟩], quote := "the MRO may reopen the procedure for" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.185», "f/1", some 9⟩, rules := [{ kind := .duty, who := "MRO", what := "consult with laboratory regarding utility of additional testing", cond := ["HHS-certified laboratory reports invalid result"], refs := [⟨UsLaw.Cfr.T10.«s26.185», "", none⟩], quote := "the MRO shall consult with the laboratory" },
-        { kind := .duty, who := "HHS-certified laboratory", what := "forward specimen to second laboratory for additional testing", cond := ["MRO and laboratory agree further testing useful"], refs := [⟨UsLaw.Cfr.T10.«s26.185», "", none⟩], quote := "the HHS-certified laboratory shall forward the specimen" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.185», "f/2", some 10⟩, rules := [{ kind := .duty, who := "MRO", what := "contact donor to determine acceptable medical explanation for invalid result", cond := ["further testing not useful", "no technical explanation"], refs := [⟨UsLaw.Cfr.T10.«s26.185», "", none⟩], quote := "the MRO shall contact the donor and" },
-        { kind := .duty, who := "MRO", what := "report result is not violation but negative not obtained", cond := ["acceptable medical explanation exists"], refs := [⟨UsLaw.Cfr.T10.«s26.185», "", none⟩], quote := "the MRO shall report to the licensee" },
-        { kind := .duty, who := "licensee or other entity", what := "collect second urine specimen without direct observation", cond := ["medical reason is temporary condition"], refs := [⟨UsLaw.Cfr.T10.«s26.185», "", none⟩], quote := "the licensee or other entity shall collect" },
-        { kind := .power, who := "MRO", what := "authorize alternative drug testing method", cond := ["medical reason similarly affects another urine specimen"], refs := [⟨UsLaw.Cfr.T10.«s26.185», "", none⟩], quote := "the MRO may authorize an alternative method" },
-        { kind := .prohibition, who := "licensee or other entity", what := "impose sanctions for invalid test result due to medical condition", refs := [⟨UsLaw.Cfr.T10.«s26.185», "", none⟩], quote := "Licensees and other entities may not impose" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.185», "f/3", some 11⟩, rules := [{ kind := .duty, who := "MRO", what := "consider evidence of elapsed time or high temperature accounting for pH", cond := ["no technical or medical explanation", "pH is 9.0 to 9.5"], refs := [⟨UsLaw.Cfr.T10.«s26.185», "", none⟩], quote := "the MRO shall consider whether there is" },
-        { kind := .duty, who := "MRO", what := "report cancelled result, cancel result, direct second unobserved collection", cond := ["acceptable explanation exists for high pH", "no donor action"], refs := [⟨UsLaw.Cfr.T10.«s26.185», "", none⟩], quote := "the MRO shall report a cancelled test" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.185», "f/4", some 12⟩, rules := [{ kind := .duty, who := "MRO", what := "require second collection as soon as practical under direct observation", cond := ["further testing not useful", "no legitimate technical or medical explanation"], refs := [⟨UsLaw.Cfr.T10.«s26.185», "", none⟩], quote := "the MRO shall require that a second" },
-        { kind := .duty, who := "licensee or other entity", what := "rely on MRO review of directly observed collection results", refs := [⟨UsLaw.Cfr.T10.«s26.185», "", none⟩], quote := "The licensee or other entity shall rely" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.185», "g/1", some 14⟩, rules := [{ kind := .duty, who := "MRO", what := "determine test results positive and donor violated FFD policy", cond := ["specimen dilute with drugs detected", "no legitimate medical explanation"], refs := [⟨UsLaw.Cfr.T10.«s26.185», "g/3", some 19⟩], quote := "the MRO shall determine that the drug" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.185», "g/2", some 15⟩, rules := [{ kind := .duty, who := "MRO", what := "determine whether positive and dilute specimen is refusal to test", cond := ["special analysis positive", "no medical explanation", "exam conducted"], refs := [⟨UsLaw.Cfr.T10.«s26.163», "a/2", some 2⟩, ⟨UsLaw.Cfr.T10.«s26.185», "g/3", some 19⟩, ⟨UsLaw.Cfr.T10.«s26.185», "j", some 26⟩], quote := "the MRO shall determine whether the positive" },
-        { kind := .duty, who := "MRO", what := "determine drug test positive and FFD policy violated", cond := ["no sufficient reason to believe subversion attempt"], refs := [⟨UsLaw.Cfr.T10.«s26.185», "", none⟩], quote := "he or she shall determine that the" },
-        { kind := .duty, who := "MRO", what := "consider listed circumstances when determining if donor attempted subversion", refs := [⟨UsLaw.Cfr.T10.«s26.185», "g/2/i", some 16⟩, ⟨UsLaw.Cfr.T10.«s26.185», "g/2/ii", some 17⟩, ⟨UsLaw.Cfr.T10.«s26.185», "g/2/iii", some 18⟩], quote := "the MRO shall also consider the following" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.185», "g/2/i", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.185», "g/2/ii", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.185», "g/2/iii", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.185», "g/3", some 19⟩, rules := [{ kind := .duty, who := "MRO or designee physician", what := "conduct clinical examination for abuse required in paragraph (j)", cond := ["drugs detected in dilute specimen are opioids or prescription/OTC"], exc := ["laboratory confirms presence of 6-AM"], refs := [⟨UsLaw.Cfr.T10.«s26.185», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s26.185», "j", some 26⟩], quote := "shall conduct the clinical examination for abuse" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.185», "g/4", some 20⟩, rules := [{ kind := .exemption, who := "MRO", what := "review not required for negative and dilute specimens", refs := [⟨UsLaw.Cfr.T10.«s26.185», "", none⟩], quote := "An MRO review is not required for" },
-        { kind := .prohibition, who := "licensee or other entity", what := "take administrative action or impose sanctions for negative dilute specimen", refs := [⟨UsLaw.Cfr.T10.«s26.185», "", none⟩], quote := "The licensee or other entity may not" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.185», "h/1", some 22⟩, rules := [{ kind := .duty, who := "MRO", what := "contact donor and offer opportunity to provide legitimate medical explanation", cond := ["laboratory reports specimen as substituted"], refs := [⟨UsLaw.Cfr.T10.«s26.185», "", none⟩], quote := "the MRO shall contact the donor and" },
-        { kind := .duty, who := "donor", what := "provide legitimate medical evidence within 5 business days", when := "within 5 business days", refs := [⟨UsLaw.Cfr.T10.«s26.185», "", none⟩], quote := "who must provide legitimate medical evidence within" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.185», "h/2", some 23⟩, rules := [{ kind := .duty, who := "MRO", what := "report to licensee or other entity that specimen was substituted", cond := ["no legitimate medical explanation for substituted result"], refs := [⟨UsLaw.Cfr.T10.«s26.185», "", none⟩], quote := "the MRO shall report to the licensee" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.185», "h/3", some 24⟩, rules := [{ kind := .duty, who := "MRO", what := "report to licensee or other entity that no violation occurred", cond := ["legitimate medical explanation", "no drugs detected"], refs := [⟨UsLaw.Cfr.T10.«s26.185», "", none⟩], quote := "the MRO shall report to the licensee" },
-        { kind := .duty, who := "MRO", what := "contact donor and offer opportunity to provide medical explanation", cond := ["laboratory reports specimen adulterated"], when := "within 5 business days", refs := [⟨UsLaw.Cfr.T10.«s26.185», "", none⟩], quote := "the MRO shall contact the donor and" },
-        { kind := .duty, who := "donor", what := "provide legitimate medical evidence within 5 business days", when := "within 5 business days", refs := [⟨UsLaw.Cfr.T10.«s26.185», "", none⟩], quote := "who must provide legitimate medical evidence within" },
-        { kind := .duty, who := "MRO", what := "report to licensee or other entity that specimen is adulterated", cond := ["no legitimate medical explanation for adulterated result"], refs := [⟨UsLaw.Cfr.T10.«s26.185», "", none⟩], quote := "the MRO shall report to the licensee" },
-        { kind := .duty, who := "MRO", what := "report to licensee or entity no FFD violation occurred", cond := ["legitimate medical explanation", "no drugs detected"], refs := [⟨UsLaw.Cfr.T10.«s26.185», "", none⟩], quote := "the MRO shall report to the licensee" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.185», "j/1", some 27⟩, rules := [{ kind := .duty, who := "MRO or designee physician", what := "determine clinical evidence donor illegally used morphine or codeine", cond := ["no legitimate medical explanation for positive opioid confirmatory result"], exc := ["6-AM confirmed", "concentration >= 15000 ng/mL without explanation"], refs := [⟨UsLaw.Cfr.T10.«s26.185», "", none⟩], quote := "the MRO or his/her designee, who" },
-        { kind := .prohibition, who := "MRO", what := "determine consumption of food products is legitimate medical explanation", cond := ["morphine or codeine at or above 15,000 ng/mL"], refs := [⟨UsLaw.Cfr.T10.«s26.185», "", none⟩], quote := "The MRO may not determine that the" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.185», "j/2", some 28⟩, rules := [{ kind := .duty, who := "MRO", what := "determine whether clinical evidence of abuse exists", cond := ["positive confirmatory result for non-opioid prescription/OTC drugs", "no explanation"], refs := [⟨UsLaw.Cfr.T10.«s26.185», "", none⟩], quote := "the MRO shall determine whether there is" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.185», "j/3", some 29⟩, rules := [{ kind := .duty, who := "MRO", what := "report donor misused prescription medication", cond := ["donor used another's prescription", "no clinical abuse evidence"], refs := [⟨UsLaw.Cfr.T10.«s26.185», "", none⟩], quote := "the MRO shall report to the licensee" },
-        { kind := .duty, who := "MRO", what := "report donor violated FFD policy", cond := ["donor used another's prescription", "clinical abuse evidence found"], refs := [⟨UsLaw.Cfr.T10.«s26.185», "", none⟩], quote := "the MRO shall report to the licensee" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.185», "j/4", some 30⟩, rules := [{ kind := .power, who := "MRO", what := "consider use of medication from foreign country", refs := [⟨UsLaw.Cfr.T10.«s26.185», "j/4/i", some 31⟩, ⟨UsLaw.Cfr.T10.«s26.185», "j/4/ii", some 32⟩, ⟨UsLaw.Cfr.T10.«s26.185», "j/4/iii", some 33⟩], quote := "the MRO may consider the use of" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.185», "j/4/i", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.185», "j/4/ii", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.185», "j/4/iii", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.185», "j/5", some 34⟩, rules := [{ kind := .prohibition, who := "MRO", what := "consider consumption of foods or supplements as legitimate medical explanation", refs := [⟨UsLaw.Cfr.T10.«s26.163», "", none⟩], quote := "The MRO may not consider consumption of" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.185», "j/6", some 35⟩, rules := [{ kind := .prohibition, who := "MRO", what := "consider Schedule I drug use as legitimate medical explanation", refs := [⟨UsLaw.Usc.T21.«s812», "", none⟩], quote := "The MRO may not consider the use" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.185», "k", some 36⟩, rules := [{ kind := .effect, who := "donor", what := "donor has not violated FFD policy", cond := ["legitimate medical explanation", "prescribed manner and dosage", "reliable and trustworthy"], refs := [⟨UsLaw.Cfr.T10.«s26.185», "", none⟩], quote := "then the donor has not violated the" },
-        { kind := .duty, who := "MRO", what := "report to licensee or entity that no FFD policy violation occurred", cond := ["legitimate medical explanation", "prescribed manner and dosage", "reliable and trustworthy"], refs := [⟨UsLaw.Cfr.T10.«s26.185», "", none⟩], quote := "The MRO shall report to the licensee" },
-        { kind := .duty, who := "MRO", what := "ensure determination of fitness is performed", cond := ["drug use or condition poses potential risk to safety"], refs := [⟨UsLaw.Cfr.T10.«s26.185», "", none⟩], quote := "he or she shall ensure that a" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.185», "l", some 37⟩, rules := [{ kind := .power, who := "MRO", what := "order retesting of original specimen aliquot or split specimen Bottle B", refs := [⟨UsLaw.Cfr.T10.«s26.185», "", none⟩], quote := "only the MRO is authorized to order" },
-        { kind := .duty, who := "second HHS-certified laboratory", what := "perform retesting", cond := ["retesting ordered by MRO"], refs := [⟨UsLaw.Cfr.T10.«s26.185», "", none⟩], quote := "Retesting must be performed by a second" },
-        { kind := .power, who := "MRO", what := "authorize reanalysis or split specimen analysis on donor request", refs := [⟨UsLaw.Cfr.T10.«s26.185», "", none⟩], quote := "MRO is also the only individual who" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.185», "m", some 38⟩, rules := [{ kind := .power, who := "MRO", what := "determine result scientifically insufficient and declare no FFD violation occurred", refs := [⟨UsLaw.Cfr.T10.«s26.185», "", none⟩], quote := "the MRO may determine that a positive," },
-        { kind := .power, who := "MRO", what := "request retesting of original specimen before declaring result scientifically insufficient", refs := [⟨UsLaw.Cfr.T10.«s26.185», "", none⟩], quote := "In this situation, the MRO may request" },
-        { kind := .duty, who := "licensee testing facility and HHS-certified laboratory", what := "assist in review process by making personnel available for consultation", cond := ["requested by MRO"], refs := [⟨UsLaw.Cfr.T10.«s26.185», "", none⟩], quote := "The licensee testing facility and the HHS-certified" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.185», "n", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.185», "n/1", some 40⟩, rules := [{ kind := .power, who := "MRO", what := "report FFD policy violation to licensee or entity", cond := ["second laboratory reconfirms positive test results"], refs := [⟨UsLaw.Cfr.T10.«s26.185», "n", some 39⟩], quote := "the MRO may report an FFD policy" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.185», "n/2", some 41⟩, rules := [{ kind := .power, who := "MRO", what := "report FFD policy violation to licensee or entity", cond := ["second laboratory reconfirms adulterated, substituted, or invalid results"], refs := [⟨UsLaw.Cfr.T10.«s26.185», "n", some 39⟩], quote := "the MRO may report an FFD policy" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.185», "n/3", some 42⟩, rules := [{ kind := .duty, who := "MRO", what := "report that no FFD policy violation has occurred", cond := ["second laboratory does not reconfirm positive test results"], refs := [⟨UsLaw.Cfr.T10.«s26.185», "n", some 39⟩], quote := "the MRO shall report that no FFD" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.185», "n/4", some 43⟩, rules := [{ kind := .duty, who := "MRO", what := "report that no FFD policy violation has occurred", cond := ["second laboratory does not reconfirm adulterated, substituted, or invalid results"], refs := [⟨UsLaw.Cfr.T10.«s26.185», "n", some 39⟩], quote := "the MRO shall report that no FFD" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.185», "o", some 44⟩, rules := [{ kind := .duty, who := "MRO", what := "review test results of individual considered for re-authorization after first violation", refs := [⟨UsLaw.Cfr.T10.«s26.185», "", none⟩], quote := "The MRO is responsible for reviewing drug" },
-        { kind := .duty, who := "MRO", what := "request quantitation of test results and information from HHS-certified laboratory", refs := [⟨UsLaw.Cfr.T10.«s26.185», "", none⟩], quote := "the MRO shall request from the HHS-certified" },
-        { kind := .duty, who := "HHS-certified laboratory", what := "provide quantitation of test results and necessary information", refs := [⟨UsLaw.Cfr.T10.«s26.185», "", none⟩], quote := "and the laboratory shall provide, quantitation" },
-        { kind := .duty, who := "MRO", what := "determine whether confirmatory result indicates further marijuana use or residual metabolites", cond := ["first violation for marijuana and confirmatory assay yields positive result"], refs := [⟨UsLaw.Cfr.T10.«s26.185», "", none⟩], quote := "the MRO shall determine whether the confirmatory" },
-        { kind := .duty, who := "MRO", what := "declare drug test result negative", cond := ["test result indicates no further marijuana use occurred"], refs := [⟨UsLaw.Cfr.T10.«s26.185», "", none⟩], quote := "the MRO shall declare the drug test" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.185», "p", some 45⟩, rules := [{ kind := .duty, who := "MRO", what := "complete review and notify licensee representative within 10 business days", when := "within 10 business days of initial result", refs := [⟨UsLaw.Cfr.T10.«s26.185», "", none⟩], quote := "The MRO shall complete his or her" },
-        { kind := .duty, who := "MRO", what := "notify licensee or entity of review results in writing ensuring confidentiality", refs := [⟨UsLaw.Cfr.T10.«s26.185», "", none⟩], quote := "The MRO shall notify the licensee or" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 22, some 23, some 24, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45] }
-
-noncomputable def c_s26_187 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.187»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.187», "a", some 0⟩, rules := [{ kind := .duty, who := "SAE", what := "meet requirements of this section", quote := "shall meet the requirements of this section" },
-        { kind := .permission, who := "MRO", what := "serve as both MRO and SAE", cond := ["MRO meets requirements of this section"], quote := "may serve as both an MRO" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.187», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.187», "b/1", some 2⟩, rules := [{ kind := .effect, who := "SAE", what := "meet credentials requirement via licensed physician", refs := [⟨UsLaw.Cfr.T10.«s26.187», "b", some 1⟩], quote := "A licensed physician" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.187», "b/2", some 3⟩, rules := [{ kind := .effect, who := "SAE", what := "meet credentials requirement via licensed/certified social worker", refs := [⟨UsLaw.Cfr.T10.«s26.187», "b", some 1⟩], quote := "licensed or certified social worker" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.187», "b/3", some 4⟩, rules := [{ kind := .effect, who := "SAE", what := "meet credentials requirement via licensed/certified psychologist", refs := [⟨UsLaw.Cfr.T10.«s26.187», "b", some 1⟩], quote := "licensed or certified psychologist" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.187», "b/4", some 5⟩, rules := [{ kind := .effect, who := "SAE", what := "meet credentials requirement via certified EAP", refs := [⟨UsLaw.Cfr.T10.«s26.187», "b", some 1⟩], quote := "employee assistance professional" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.187», "b/5", some 6⟩, rules := [{ kind := .effect, who := "SAE", what := "meet credentials requirement via certified addiction counselor", refs := [⟨UsLaw.Cfr.T10.«s26.187», "b", some 1⟩], quote := "alcohol and drug abuse counselor certified" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.187», "c", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.187», "c/1", some 8⟩, rules := [{ kind := .duty, who := "SAE", what := "have knowledge/experience in substance abuse disorders", refs := [⟨UsLaw.Cfr.T10.«s26.187», "c", some 7⟩], quote := "Demonstrated knowledge of and clinical experience" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.187», "c/2", some 9⟩, rules := [{ kind := .duty, who := "SAE", what := "have knowledge of SAE function regarding public interest", refs := [⟨UsLaw.Cfr.T10.«s26.187», "c", some 7⟩], quote := "Knowledge of the SAE function as" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.187», "c/3", some 10⟩, rules := [{ kind := .duty, who := "SAE", what := "have knowledge of this part and changes", refs := [⟨UsLaw.Cfr.T10.«s26.187», "c", some 7⟩], quote := "Knowledge of this part and any" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.187», "d", some 11⟩, rules := [{ kind := .duty, who := "SAE", what := "receive qualification training on specified subjects", refs := [⟨UsLaw.Cfr.T10.«s26.187», "d/1", some 12⟩, ⟨UsLaw.Cfr.T10.«s26.187», "d/2", some 13⟩, ⟨UsLaw.Cfr.T10.«s26.187», "d/3", some 14⟩, ⟨UsLaw.Cfr.T10.«s26.187», "d/4", some 15⟩, ⟨UsLaw.Cfr.T10.«s26.187», "d/5", some 16⟩, ⟨UsLaw.Cfr.T10.«s26.187», "d/6", some 17⟩, ⟨UsLaw.Cfr.T10.«s26.187», "d/7", some 18⟩, ⟨UsLaw.Cfr.T10.«s26.187», "d/8", some 19⟩], quote := "SAEs shall receive qualification training on" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.187», "d/1", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.187», "d/2", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.187», "d/3", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.187», "d/4", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.187», "d/5", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.187», "d/6", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.187», "d/7", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.187», "d/8", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.187», "e", some 20⟩, rules := [{ kind := .duty, who := "SAE", what := "complete at least 12 CPE hours", when := "each 3-year period after initial qualification training", amt := "12 CPE hours", refs := [⟨UsLaw.Cfr.T10.«s26.187», "e/1", some 21⟩, ⟨UsLaw.Cfr.T10.«s26.187», "e/2", some 22⟩], quote := "the SAE shall complete continuing education" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.187», "e/1", some 21⟩, rules := [{ kind := .duty, who := "SAE", what := "include specified developments since qualification training in CPE", refs := [⟨UsLaw.Cfr.T10.«s26.187», "e", some 20⟩], quote := "This continuing education must include material" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.187», "e/2", some 22⟩, rules := [{ kind := .duty, who := "SAE", what := "include documented assessment tools in CPE activities", refs := [⟨UsLaw.Cfr.T10.«s26.187», "e", some 20⟩], quote := "Continuing education activities must include documented" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.187», "f", some 23⟩, rules := [{ kind := .duty, who := "SAE", what := "maintain documentation of currently meeting requirements", quote := "The SAE shall maintain documentation showing" },
-        { kind := .duty, who := "SAE", what := "provide documentation on request to specified entities", refs := [⟨UsLaw.Cfr.T10.«s26.37», "", none⟩], quote := "The SAE shall provide this documentation" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.187», "g", some 24⟩, rules := [{ kind := .duty, who := "SAE", what := "evaluate individuals and make fitness/treatment recommendations", quote := "The SAE shall evaluate individuals who" },
-        { kind := .duty, who := "SAE", what := "protect public health, safety, and defense by evaluations", quote := "The SAE's function is to protect" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.187», "g/1", some 25⟩, rules := [{ kind := .power, who := "SAE", what := "make determinations of fitness in specified circumstances", refs := [⟨UsLaw.Cfr.T10.«s26.187», "g/1/i", some 26⟩, ⟨UsLaw.Cfr.T10.«s26.187», "g/1/ii", some 27⟩, ⟨UsLaw.Cfr.T10.«s26.187», "g/1/iii", some 28⟩], quote := "authorized to make determinations of fitness" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.187», "g/1/i", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.187», "g/1/ii", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.187», "g/1/iii", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.187», "g/2", some 29⟩, rules := [{ kind := .duty, who := "SAE", what := "serve as referral source to education/treatment program", quote := "the SAE shall serve as a" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.187», "g/2/i", some 30⟩, rules := [{ kind := .prohibition, who := "SAE", what := "refer individual to private practice or financially interested entity", exc := ["g/2/ii"], quote := "the SAE may not refer an" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.187», "g/2/ii", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.187», "g/2/ii/A", some 32⟩, rules := [{ kind := .permission, who := "SAE", what := "refer individual to operated public agency", refs := [⟨UsLaw.Cfr.T10.«s26.187», "g/2/i", some 30⟩], quote := "A public agency (e.g., treatment facility)" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.187», "g/2/ii/B", some 33⟩, rules := [{ kind := .permission, who := "SAE", what := "refer individual to contracted provider of licensee/entity", refs := [⟨UsLaw.Cfr.T10.«s26.187», "g/2/i", some 30⟩], quote := "person or organization under contract to" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.187», "g/2/ii/C", some 34⟩, rules := [{ kind := .permission, who := "SAE", what := "refer individual to sole source under health insurance", refs := [⟨UsLaw.Cfr.T10.«s26.187», "g/2/i", some 30⟩], quote := "The sole source of therapeutically appropriate treatment under" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.187», "g/2/ii/D", some 35⟩, rules := [{ kind := .permission, who := "SAE", what := "refer individual to sole source reasonably available", refs := [⟨UsLaw.Cfr.T10.«s26.187», "g/2/i", some 30⟩], quote := "The sole source of therapeutically appropriate treatment reasonably" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35] }
-
-noncomputable def c_s26_189 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.189»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.189», "a", some 0⟩, rules := [{ kind := .definition, who := "determination of fitness", what := "process entered when fitness issues or policy violations indicated", refs := [⟨UsLaw.Cfr.T10.«s26.4», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s26.4», "b", some 6⟩, ⟨UsLaw.Cfr.T10.«s26.4», "c", some 7⟩, ⟨UsLaw.Cfr.T10.«s26.4», "d", some 8⟩, ⟨UsLaw.Cfr.T10.«s26.4», "e", some 14⟩, ⟨UsLaw.Cfr.T10.«s26.4», "f", some 28⟩, ⟨UsLaw.Cfr.T10.«s26.4», "g", some 29⟩], quote := "A determination of fitness is the" },
-        { kind := .duty, who := "professional", what := "make fitness determination only within specific areas of expertise", quote := "A determination of fitness must be" },
-        { kind := .prohibition, who := "professional", what := "perform determination regarding fitness issues outside expertise", quote := "may not perform a determination of" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.189», "a/1", some 1⟩, rules := [{ kind := .power, who := "SAE", what := "determine fitness regarding substance abuse and return-to-duty", refs := [⟨UsLaw.Cfr.T10.«s26.187», "", none⟩], quote := "may determine the fitness of an" },
-        { kind := .duty, who := "SAE", what := "determine fitness for authorization after unfavorable termination/denial", refs := [⟨UsLaw.Cfr.T10.«s26.187», "", none⟩], quote := "shall determine an individual's fitness to" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.189», "a/2", some 2⟩, rules := [{ kind := .power, who := "clinical psychologist", what := "determine fitness regarding non-substance-abuse mental issues", quote := "A clinical psychologist may determine the" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.189», "a/3", some 3⟩, rules := [{ kind := .power, who := "psychiatrist", what := "determine fitness regarding valid psychoactive medication use", quote := "A psychiatrist may determine the fitness" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.189», "a/4", some 4⟩, rules := [{ kind := .power, who := "physician", what := "determine fitness regarding illness, fatigue, injury, or legal medications", quote := "A physician may determine the fitness" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.189», "a/5", some 5⟩, rules := [{ kind := .power, who := "MRO", what := "determine fitness regarding substance abuse, illness, fatigue, or medications", quote := "MRO may determine the fitness of" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.189», "b", some 6⟩, rules := [{ kind := .duty, who := "licensee", what := "make determination of fitness in specified circumstances", refs := [⟨UsLaw.Cfr.T10.«s26.189», "b/1", some 7⟩, ⟨UsLaw.Cfr.T10.«s26.189», "b/2", some 8⟩, ⟨UsLaw.Cfr.T10.«s26.189», "b/3", some 9⟩, ⟨UsLaw.Cfr.T10.«s26.189», "b/4", some 10⟩], quote := "determination of fitness must be made" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.189», "b/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.189», "b/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.189», "b/3", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.189», "b/4", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.189», "c", some 11⟩, rules := [{ kind := .procedure, who := "professional", what := "conduct for-cause determination through face-to-face interaction", quote := "must be conducted through face-to-face" },
-        { kind := .prohibition, who := "professional", what := "use electronic means of communication for for-cause determination", quote := "Electronic means of communication may not" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.189», "c/1", some 12⟩, rules := [{ kind := .duty, who := "professional", what := "determine individual fit for duty", cond := ["neither conclusive violation nor impairment concern"], quote := "the individual must be determined to" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.189», "c/2", some 13⟩, rules := [{ kind := .duty, who := "professional", what := "determine individual unfit for duty", cond := ["no conclusive violation but significant impairment concern"], quote := "the subject individual must be determined" },
-        { kind := .effect, who := "individual", what := "determination of unfit is not violation and incurs no sanctions", quote := "This result does not constitute a" },
-        { kind := .duty, who := "professional", what := "consult management to identify required protective actions", quote := "shall consult with the licensee's or" },
-        { kind := .duty, who := "licensee", what := "implement required actions to protect workplace/public safety", quote := "Licensee or other entity management personnel" },
-        { kind := .permission, who := "licensee", what := "refer subject individual to EAP", quote := "the subject individual may also be" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.189», "d", some 14⟩, rules := [{ kind := .prohibition, who := "individual", what := "seek second determination of fitness after qualified professional evaluation", quote := "Neither the individual nor licensees and" },
-        { kind := .permission, who := "professional", what := "modify evaluation and recommendations based on new information", quote := "professional may modify his or her" },
-        { kind := .power, who := "professional", what := "modify initial evaluation and recommendations", exc := ["original professional no longer employed or contracted"], quote := "only that professional is authorized to" },
-        { kind := .duty, who := "licensee", what := "assist in arranging consultation between original and new professional", when := "reasonably practicable", quote := "licensees and other entities shall assist" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s26_201 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.201»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.201», "a", some 0⟩, rules := [{ kind := .effect, who := "this subpart", what := "apply to licensees in § 26.3(a), (c), (d), (f)", exc := ["§ 26.202 applies", "subparts K and M implemented"], refs := [⟨UsLaw.Cfr.T10.«s26.3», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s26.3», "c", some 2⟩, ⟨UsLaw.Cfr.T10.«s26.3», "d", some 8⟩, ⟨UsLaw.Cfr.T10.«s26.3», "f", some 10⟩, ⟨UsLaw.Cfr.T10.«s26.202», "", none⟩], quote := "The requirements in this subpart, with" },
-        { kind := .effect, who := "/us/cfr/t10/s26.203", what := "apply to individuals in § 26.4(a) through (c)", refs := [⟨UsLaw.Cfr.T10.«s26.4», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s26.4», "b", some 6⟩, ⟨UsLaw.Cfr.T10.«s26.4», "c", some 7⟩, ⟨UsLaw.Cfr.T10.«s26.211», "", none⟩], quote := "requirements in §§ 26.203 and 26.211" },
-        { kind := .effect, who := "/us/cfr/t10/s26.205", what := "apply to individuals in § 26.4(a)", refs := [⟨UsLaw.Cfr.T10.«s26.4», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s26.207», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.209», "", none⟩], quote := "requirements in § 26.205 through § 26.209" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.201», "b", some 1⟩, rules := [{ kind := .effect, who := "this subpart", what := "apply to § 26.3(f) entities implementing under § 26.605", exc := ["§ 26.203 applies"], refs := [⟨UsLaw.Cfr.T10.«s26.3», "f", some 10⟩, ⟨UsLaw.Cfr.T10.«s26.605», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.203», "", none⟩], quote := "The requirements in this subpart, with the exception of § 26.203" },
-        { kind := .effect, who := "/us/cfr/t10/s26.202", what := "apply to § 26.4(a)-(c) individuals and part 53 operators", refs := [⟨UsLaw.Cfr.T10.«s26.4», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s26.4», "b", some 6⟩, ⟨UsLaw.Cfr.T10.«s26.4», "c", some 7⟩, ⟨UsLaw.Cfr.T10.«s26.211», "", none⟩], quote := "requirements in §§ 26.202 and 26.211" },
-        { kind := .effect, who := "/us/cfr/t10/s26.205", what := "apply to individuals in § 26.4(a) under part 53", refs := [⟨UsLaw.Cfr.T10.«s26.4», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s26.207», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.209», "", none⟩], quote := "requirements in §§ 26.205 through 26.209" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s26_202 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.202»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.202», "a", some 0⟩, rules := [{ kind := .duty, who := "licensee", what := "establish fatigue policy and incorporate into § 26.606(a) policy", refs := [⟨UsLaw.Cfr.T10.«s26.606», "a", some 0⟩], quote := "Licensees must establish a policy for" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.202», "b", some 1⟩, rules := [{ kind := .duty, who := "licensee", what := "develop, implement, and maintain fatigue procedures", refs := [⟨UsLaw.Cfr.T10.«s26.606», "b", some 8⟩, ⟨UsLaw.Cfr.T10.«s26.202», "b/1", some 2⟩, ⟨UsLaw.Cfr.T10.«s26.202», "b/2", some 6⟩, ⟨UsLaw.Cfr.T10.«s26.202», "b/3", some 7⟩, ⟨UsLaw.Cfr.T10.«s26.202», "b/4", some 8⟩], quote := "licensees must develop, implement, and maintain" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.202», "b/1", some 2⟩, rules := [{ kind := .duty, who := "licensee", what := "describe fatigue self-declaration process in procedures", refs := [⟨UsLaw.Cfr.T10.«s26.4», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s26.4», "b", some 6⟩, ⟨UsLaw.Cfr.T10.«s26.4», "c", some 7⟩, ⟨UsLaw.Cfr.T10.«s26.202», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T10.«s26.202», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T10.«s26.202», "b/1/iii", some 5⟩], quote := "Describe the process to be followed" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.202», "b/1/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.202», "b/1/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.202», "b/1/iii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.202», "b/2", some 6⟩, rules := [{ kind := .duty, who := "licensee", what := "describe work hour controls implementation process in procedures", refs := [⟨UsLaw.Cfr.T10.«s26.205», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.4», "a", some 0⟩], quote := "Describe the process for implementing the" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.202», "b/3", some 7⟩, rules := [{ kind := .duty, who := "licensee", what := "describe fatigue assessments process in procedures", refs := [⟨UsLaw.Cfr.T10.«s26.211», "", none⟩], quote := "Describe the process to be followed in conducting" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.202», "b/4", some 8⟩, rules := [{ kind := .duty, who := "licensee", what := "describe disciplinary actions following fatigue assessment in procedures", quote := "Describe the disciplinary actions that the" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.202», "c", some 9⟩, rules := [{ kind := .duty, who := "licensee", what := "include specified fatigue KAs in training and assessments", refs := [⟨UsLaw.Cfr.T10.«s26.608», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.202», "c/1", some 10⟩, ⟨UsLaw.Cfr.T10.«s26.202», "c/2", some 11⟩], quote := "Licensees must include the following KAs" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.202», "c/1", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.202», "c/2", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.202», "d", some 12⟩, rules := [{ kind := .duty, who := "licensee", what := "retain specified fatigue records for 3+ years or proceeding end", amt := "3 years", refs := [⟨UsLaw.Cfr.T10.«s26.202», "d/1", some 13⟩, ⟨UsLaw.Cfr.T10.«s26.202», "d/2", some 14⟩, ⟨UsLaw.Cfr.T10.«s26.202», "d/3", some 15⟩, ⟨UsLaw.Cfr.T10.«s26.202», "d/4", some 16⟩, ⟨UsLaw.Cfr.T10.«s26.202», "d/5", some 17⟩], quote := "Licensees must retain the following records" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.202», "d/1", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.202», "d/2", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.202», "d/3", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.202», "d/4", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.202», "d/5", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.202», "e", some 18⟩, rules := [{ kind := .duty, who := "licensee", what := "report fatigue data in annual FFD performance report", refs := [⟨UsLaw.Cfr.T10.«s26.617», "b/2", some 3⟩, ⟨UsLaw.Cfr.T10.«s26.202», "e/1", some 19⟩, ⟨UsLaw.Cfr.T10.«s26.202», "e/2", some 23⟩], quote := "Licensees must include the following information" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.202», "e/1", some 19⟩, rules := [{ kind := .duty, who := "licensee", what := "report summary of work hour control waivers per site", refs := [⟨UsLaw.Cfr.T10.«s26.205», "d/1", some 9⟩, ⟨UsLaw.Cfr.T10.«s26.205», "d/5/i", some 24⟩, ⟨UsLaw.Cfr.T10.«s26.205», "d/7", some 27⟩, ⟨UsLaw.Cfr.T10.«s26.4», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s26.202», "e/1/i", some 20⟩, ⟨UsLaw.Cfr.T10.«s26.202», "e/1/ii", some 21⟩, ⟨UsLaw.Cfr.T10.«s26.202», "e/1/iii", some 22⟩], quote := "A summary for each nuclear power" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.202», "e/1/i", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.202», "e/1/ii", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.202», "e/1/iii", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.202», "e/2", some 23⟩, rules := [{ kind := .duty, who := "licensee", what := "report summary of corrective actions from data analyses", quote := "A summary of corrective actions, if" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.202», "f", some 24⟩, rules := [{ kind := .duty, who := "licensee", what := "audit worker fatigue management under § 26.615", refs := [⟨UsLaw.Cfr.T10.«s26.615», "", none⟩], quote := "Licensees must audit the management of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
-
-noncomputable def c_s26_203 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.203»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.203», "a", some 0⟩, rules := [{ kind := .duty, who := "licensee", what := "establish fatigue policy and incorporate into § 26.27(b) policy", refs := [⟨UsLaw.Cfr.T10.«s26.27», "b", some 1⟩], quote := "Licensees shall establish a policy for" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.203», "b", some 1⟩, rules := [{ kind := .duty, who := "licensee", what := "develop, implement, and maintain fatigue procedures", refs := [⟨UsLaw.Cfr.T10.«s26.27», "c", some 18⟩, ⟨UsLaw.Cfr.T10.«s26.203», "b/1", some 2⟩, ⟨UsLaw.Cfr.T10.«s26.203», "b/2", some 6⟩, ⟨UsLaw.Cfr.T10.«s26.203», "b/3", some 7⟩, ⟨UsLaw.Cfr.T10.«s26.203», "b/4", some 8⟩], quote := "licensees shall develop, implement, and maintain" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.203», "b/1", some 2⟩, rules := [{ kind := .duty, who := "licensee", what := "describe fatigue self-declaration process in procedures", refs := [⟨UsLaw.Cfr.T10.«s26.4», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s26.4», "b", some 6⟩, ⟨UsLaw.Cfr.T10.«s26.4», "c", some 7⟩, ⟨UsLaw.Cfr.T10.«s26.203», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T10.«s26.203», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T10.«s26.203», "b/1/iii", some 5⟩], quote := "Describe the process to be followed" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.203», "b/1/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.203», "b/1/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.203», "b/1/iii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.203», "b/2", some 6⟩, rules := [{ kind := .duty, who := "licensee", what := "describe work hour controls implementation process in procedures", refs := [⟨UsLaw.Cfr.T10.«s26.205», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.4», "a", some 0⟩], quote := "Describe the process for implementing the" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.203», "b/3", some 7⟩, rules := [{ kind := .duty, who := "licensee", what := "describe fatigue assessments process in procedures", refs := [⟨UsLaw.Cfr.T10.«s26.211», "", none⟩], quote := "Describe the process to be followed in conducting" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.203», "b/4", some 8⟩, rules := [{ kind := .duty, who := "licensee", what := "describe disciplinary actions following fatigue assessment in procedures", quote := "Describe the disciplinary actions that the" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.203», "c", some 9⟩, rules := [{ kind := .duty, who := "licensee", what := "include specified fatigue KAs in training and examination", refs := [⟨UsLaw.Cfr.T10.«s26.29», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s26.29», "b", some 11⟩, ⟨UsLaw.Cfr.T10.«s26.203», "c/1", some 10⟩, ⟨UsLaw.Cfr.T10.«s26.203», "c/2", some 11⟩], quote := "Licensees shall add the following KAs" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.203», "c/1", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.203», "c/2", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.203», "d", some 12⟩, rules := [{ kind := .duty, who := "licensee", what := "retain specified fatigue records for 3+ years or proceeding end", amt := "3 years", refs := [⟨UsLaw.Cfr.T10.«s26.203», "d/1", some 13⟩, ⟨UsLaw.Cfr.T10.«s26.203», "d/2", some 14⟩, ⟨UsLaw.Cfr.T10.«s26.203», "d/3", some 15⟩, ⟨UsLaw.Cfr.T10.«s26.203», "d/4", some 16⟩, ⟨UsLaw.Cfr.T10.«s26.203», "d/5", some 17⟩], quote := "Licensees shall retain the following records" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.203», "d/1", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.203», "d/2", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.203», "d/3", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.203», "d/4", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.203», "d/5", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.203», "e", some 18⟩, rules := [{ kind := .duty, who := "licensee", what := "report fatigue data in annual FFD performance report", refs := [⟨UsLaw.Cfr.T10.«s26.717», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.203», "e/1", some 19⟩, ⟨UsLaw.Cfr.T10.«s26.203», "e/2", some 23⟩], quote := "Licensees shall include the following information" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.203», "e/1", some 19⟩, rules := [{ kind := .duty, who := "licensee", what := "report summary of work hour control waivers per site", refs := [⟨UsLaw.Cfr.T10.«s26.205», "d/1", some 9⟩, ⟨UsLaw.Cfr.T10.«s26.205», "d/5/i", some 24⟩, ⟨UsLaw.Cfr.T10.«s26.205», "d/7", some 27⟩, ⟨UsLaw.Cfr.T10.«s26.4», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s26.203», "e/1/i", some 20⟩, ⟨UsLaw.Cfr.T10.«s26.203», "e/1/ii", some 21⟩, ⟨UsLaw.Cfr.T10.«s26.203», "e/1/iii", some 22⟩], quote := "A summary for each nuclear power" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.203», "e/1/i", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.203», "e/1/ii", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.203», "e/1/iii", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.203», "e/2", some 23⟩, rules := [{ kind := .duty, who := "licensee", what := "report summary of corrective actions from data analyses", quote := "A summary of corrective actions, if" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.203», "f", some 24⟩, rules := [{ kind := .duty, who := "licensee", what := "audit worker fatigue management under § 26.41", refs := [⟨UsLaw.Cfr.T10.«s26.41», "", none⟩], quote := "Licensees shall audit the management of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
-
-noncomputable def c_s26_205 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.205»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.205», "a", some 0⟩, rules := [{ kind := .duty, who := "individual", what := "comply with work hour controls", cond := ["individual performs duties in § 26.4(a)(1)-(5)"], refs := [⟨UsLaw.Cfr.T10.«s26.4», "a/1", some 1⟩, ⟨UsLaw.Cfr.T10.«s26.4», "a/5", some 5⟩], quote := "shall be subject to the requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.205», "b", some 1⟩, rules := [{ kind := .duty, who := "licensee", what := "calculate work hours as duties performed", exc := ["excluded under (b)(1) through (b)(5)"], refs := [⟨UsLaw.Cfr.T10.«s26.205», "b/1", some 2⟩, ⟨UsLaw.Cfr.T10.«s26.205», "b/5", some 6⟩], quote := "shall calculate the work hours" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.205», "b/1", some 2⟩, rules := [{ kind := .permission, who := "licensee", what := "exclude shift turnover from work hours", quote := "may exclude shift turnover" },
-        { kind := .definition, who := "shift turnover", what := "activities necessary to safely transfer responsibilities", quote := "Shift turnover includes only those activities" },
-        { kind := .prohibition, who := "licensee", what := "exclude within-shift turnover or holdover hours", quote := "may not exclude work hours worked" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.205», "b/2", some 3⟩, rules := [{ kind := .permission, who := "licensee", what := "exclude rest breaks with sleep accommodations", quote := "may exclude from the calculation" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.205», "b/3", some 4⟩, rules := [{ kind := .duty, who := "licensee", what := "include all work hours when starting duties", cond := ["beginning or resuming § 26.4(a) duties"], refs := [⟨UsLaw.Cfr.T10.«s26.4», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s26.205», "d", some 8⟩], quote := "shall include in the calculation" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.205», "b/4", some 5⟩, rules := [{ kind := .permission, who := "licensee", what := "exclude unscheduled hours for unannounced drills", quote := "may exclude from the calculation" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.205», "b/5", some 6⟩, rules := [{ kind := .permission, who := "licensee", what := "exclude incidental off-site work under nominal limit", amt := "30 minutes", refs := [⟨UsLaw.Cfr.T10.«s26.205», "d/2", some 13⟩, ⟨UsLaw.Cfr.T10.«s26.205», "d/3", some 16⟩, ⟨UsLaw.Cfr.T10.«s26.205», "d/5", some 23⟩, ⟨UsLaw.Cfr.T10.«s26.205», "d/7", some 27⟩], quote := "may exclude from the calculation" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.205», "c", some 7⟩, rules := [{ kind := .duty, who := "licensee", what := "schedule work hours to prevent fatigue", quote := "shall schedule the work hours" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.205», "d", some 8⟩, rules := [{ kind := .duty, who := "licensee", what := "control work hours of subject individuals", quote := "shall control the work hours" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.205», "d/1", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.205», "d/1/i", some 10⟩, rules := [{ kind := .duty, who := "licensee", what := "limit individual work hours", exc := ["permitted in § 26.207"], amt := "16 hours in 24 hours", refs := [⟨UsLaw.Cfr.T10.«s26.207», "", none⟩], quote := "16 work hours in any 24-hour" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.205», "d/1/ii", some 11⟩, rules := [{ kind := .duty, who := "licensee", what := "limit individual work hours", exc := ["permitted in § 26.207"], amt := "26 hours in 48 hours", refs := [⟨UsLaw.Cfr.T10.«s26.207», "", none⟩], quote := "26 work hours in any 48-hour" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.205», "d/1/iii", some 12⟩, rules := [{ kind := .duty, who := "licensee", what := "limit individual work hours", exc := ["permitted in § 26.207"], amt := "72 hours in 7 days", refs := [⟨UsLaw.Cfr.T10.«s26.207», "", none⟩], quote := "72 work hours in any 7-day" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.205», "d/2", some 13⟩, rules := [{ kind := .definition, who := "break", what := "interval between work periods without duties", quote := "break is defined as an interval" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.205», "d/2/i", some 14⟩, rules := [{ kind := .duty, who := "licensee", what := "provide 10-hour or scheduled 8-hour break", exc := ["permitted in § 26.207"], amt := "10 hours or 8 hours", refs := [⟨UsLaw.Cfr.T10.«s26.207», "", none⟩], quote := "10-hour break between successive work" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.205», "d/2/ii", some 15⟩, rules := [{ kind := .duty, who := "licensee", what := "provide 34-hour break", exc := ["permitted in § 26.207"], amt := "34 hours per 9 days", refs := [⟨UsLaw.Cfr.T10.«s26.207», "", none⟩], quote := "34-hour break in any 9-day" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.205», "d/3", some 16⟩, rules := [{ kind := .duty, who := "licensee", what := "provide minimum days off or follow (d)(7)", refs := [⟨UsLaw.Cfr.T10.«s26.205», "d/7", some 27⟩], quote := "shall either ensure that individuals have" },
-        { kind := .definition, who := "day off", what := "calendar day without starting a work shift", quote := "day off is defined as a calendar" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.205», "d/3/i", some 17⟩, rules := [{ kind := .duty, who := "licensee", what := "provide 1 day off per week average", cond := ["working 8-hour shift schedule"], amt := "1 day per week", quote := "at least 1 day off per week" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.205», "d/3/ii", some 18⟩, rules := [{ kind := .duty, who := "licensee", what := "provide 2 days off per week average", cond := ["working 10-hour shift schedule"], amt := "2 days per week", quote := "at least 2 days off per week" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.205», "d/3/iii", some 19⟩, rules := [{ kind := .duty, who := "licensee", what := "provide 2.5 days off per week average", cond := ["working 12-hour shifts in § 26.4(a)(1)-(3)"], amt := "2.5 days per week", refs := [⟨UsLaw.Cfr.T10.«s26.4», "a/1", some 1⟩, ⟨UsLaw.Cfr.T10.«s26.4», "a/3", some 3⟩], quote := "at least 2.5 days off per week" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.205», "d/3/iv", some 20⟩, rules := [{ kind := .duty, who := "licensee", what := "provide 2 days off per week average", cond := ["working 12-hour shifts in § 26.4(a)(4)"], amt := "2 days per week", refs := [⟨UsLaw.Cfr.T10.«s26.4», "a/4", some 4⟩], quote := "at least 2 days off per week" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.205», "d/3/v", some 21⟩, rules := [{ kind := .duty, who := "licensee", what := "provide 3 days off per week average", cond := ["working 12-hour shifts in § 26.4(a)(5)"], amt := "3 days per week", refs := [⟨UsLaw.Cfr.T10.«s26.4», "a/5", some 5⟩], quote := "at least 3 days off per week" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.205», "d/4", some 22⟩, rules := [{ kind := .exemption, who := "licensee", what := "minimum days off or (d)(7) requirements", cond := ["outage activities during first 60 outage days"], amt := "60 days", refs := [⟨UsLaw.Cfr.T10.«s26.205», "d/3", some 16⟩, ⟨UsLaw.Cfr.T10.«s26.205», "d/7", some 27⟩, ⟨UsLaw.Cfr.T10.«s26.4», "a/1", some 1⟩, ⟨UsLaw.Cfr.T10.«s26.4», "a/4", some 4⟩], quote := "need not meet the requirements of § 26.205(d)(3)" },
-        { kind := .duty, who := "licensee", what := "provide outage minimum days off", cond := ["outage activities during first 60 outage days"], amt := "3 days per 15; 1 per 7", refs := [⟨UsLaw.Cfr.T10.«s26.4», "a/1", some 1⟩, ⟨UsLaw.Cfr.T10.«s26.4», "a/4", some 4⟩], quote := "shall ensure that the individuals specified" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.205», "d/5", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.205», "d/5/i", some 24⟩, rules := [{ kind := .exemption, who := "licensee", what := "minimum days off or (d)(7) requirements", cond := ["security outage/outage first 60 days"], amt := "60 days", refs := [⟨UsLaw.Cfr.T10.«s26.205», "d/3", some 16⟩, ⟨UsLaw.Cfr.T10.«s26.205», "d/7", some 27⟩, ⟨UsLaw.Cfr.T10.«s26.4», "a/5", some 5⟩], quote := "need not meet the requirements of § 26.205(d)(3)" },
-        { kind := .duty, who := "licensee", what := "provide security personnel 4 days off", cond := ["security outage/outage first 60 days"], amt := "4 days per 15 days", refs := [⟨UsLaw.Cfr.T10.«s26.4», "a/5", some 5⟩], quote := "shall ensure that these individuals have" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.205», "d/5/ii", some 25⟩, rules := [{ kind := .exemption, who := "licensee", what := "days off requirements under (d)(3), (d)(5)(i), (d)(7)", cond := ["unplanned outage or increased threat first 60 days"], amt := "60 days", refs := [⟨UsLaw.Cfr.T10.«s26.205», "d/3", some 16⟩, ⟨UsLaw.Cfr.T10.«s26.205», "d/5/i", some 24⟩, ⟨UsLaw.Cfr.T10.«s26.205», "d/7", some 27⟩], quote := "need not meet the requirements of § 26.205(d)(3)" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.205», "d/6", some 26⟩, rules := [{ kind := .permission, who := "licensee", what := "extend 60-day outage relief periods", cond := ["worked not more than 48 hours"], amt := "7-day increments", refs := [⟨UsLaw.Cfr.T10.«s26.205», "d/4", some 22⟩, ⟨UsLaw.Cfr.T10.«s26.205», "d/5", some 23⟩], quote := "may be extended for each individual" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.205», "d/7", some 27⟩, rules := [{ kind := .permission, who := "licensee", what := "comply with maximum average work hours alternative", refs := [⟨UsLaw.Cfr.T10.«s26.205», "d/3", some 16⟩], quote := "may, as an alternative to complying" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.205», "d/7/i", some 28⟩, rules := [{ kind := .prohibition, who := "individual", what := "work over 54-hour weekly average", amt := "54 hours per week", quote := "may not work more than a weekly" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.205», "d/7/ii", some 29⟩, rules := [{ kind := .duty, who := "licensee", what := "account for crossing-midnight shift hours", quote := "shall either consider the hours worked" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.205», "d/7/iii", some 30⟩, rules := [{ kind := .duty, who := "licensee", what := "state shift counting system in FFD policy", refs := [⟨UsLaw.Cfr.T10.«s26.27», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.203», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s26.202», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s26.606», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.205», "d/7/ii", some 29⟩], quote := "shall state, in its FFD policy" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.205», "d/8", some 31⟩, rules := [{ kind := .duty, who := "licensee", what := "state selected work hour control system", refs := [⟨UsLaw.Cfr.T10.«s26.27», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.203», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s26.202», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s26.606», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.205», "d/3", some 16⟩, ⟨UsLaw.Cfr.T10.«s26.205», "d/7", some 27⟩], quote := "shall state, in its FFD policy" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.205», "e", some 32⟩, rules := [{ kind := .duty, who := "licensee", what := "conduct annual review within 30 days", amt := "30 days; 1 per year", quote := "shall evaluate the effectiveness of their" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.205», "e/1", some 33⟩, rules := [{ kind := .duty, who := "licensee", what := "review actual work hours and performance", refs := [⟨UsLaw.Cfr.T10.«s26.205», "c", some 7⟩, ⟨UsLaw.Cfr.T10.«s26.205», "e/1/i", some 34⟩, ⟨UsLaw.Cfr.T10.«s26.205», "e/1/iii", some 36⟩], quote := "Review the actual work hours and" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.205», "e/1/i", some 34⟩, rules := [{ kind := .other, who := "licensee", what := "include 54-hour exceedances in annual review", refs := [⟨UsLaw.Cfr.T10.«s26.205», "d/3", some 16⟩, ⟨UsLaw.Cfr.T10.«s26.205», "d/7", some 27⟩], quote := "Individuals whose actual hours worked during" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.205», "e/1/ii", some 35⟩, rules := [{ kind := .other, who := "licensee", what := "include multiple-waiver individuals in annual review", quote := "Individuals who were granted more than" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.205», "e/1/iii", some 36⟩, rules := [{ kind := .other, who := "licensee", what := "include assessed individuals in annual review", refs := [⟨UsLaw.Cfr.T10.«s26.211», "", none⟩], quote := "Individuals who were assessed for fatigue" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.205», "e/2", some 37⟩, rules := [{ kind := .duty, who := "licensee", what := "review hours and waivers to evaluate staffing", refs := [⟨UsLaw.Cfr.T10.«s26.205», "", none⟩], quote := "Review individuals' hours worked and the" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.205», "e/3", some 38⟩, rules := [{ kind := .duty, who := "licensee", what := "document review methods and results", quote := "Document the methods used to conduct" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.205», "e/4", some 39⟩, rules := [{ kind := .duty, who := "licensee", what := "record, trend, and correct work hour problems", quote := "Record, trend, and correct, under" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39] }
-
-noncomputable def c_s26_207 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.207»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.207», "a", some 0⟩, rules := [{ kind := .permission, who := "licensee", what := "grant waiver of work hour controls", refs := [⟨UsLaw.Cfr.T10.«s26.205», "d/1", some 9⟩, ⟨UsLaw.Cfr.T10.«s26.205», "d/5/i", some 24⟩, ⟨UsLaw.Cfr.T10.«s26.205», "d/7", some 27⟩], quote := "may grant a waiver of one" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.207», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.207», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "licensee", what := "obtain shift or senior manager waiver determination", quote := "An operations shift manager determines that" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.207», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "licensee", what := "conduct supervisory fatigue assessment for waiver", refs := [⟨UsLaw.Cfr.T10.«s26.29», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.203», "c", some 9⟩, ⟨UsLaw.Cfr.T10.«s26.202», "c", some 9⟩, ⟨UsLaw.Cfr.T10.«s26.608», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.3», "f", some 10⟩], quote := "A supervisor assesses the individual face-to-face" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.207», "a/2", some 4⟩, rules := [{ kind := .duty, who := "licensee", what := "rely on waivers only for unavoidable circumstances", quote := "shall rely on the granting of" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.207», "a/3", some 5⟩, rules := [{ kind := .prohibition, who := "licensee", what := "perform assessment over 4 hours before work", amt := "4 hours", refs := [⟨UsLaw.Cfr.T10.«s26.207», "a/1/ii", some 3⟩], quote := "may not perform the face-to-face" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.207», "a/4", some 6⟩, rules := [{ kind := .duty, who := "licensee", what := "document bases for individual waivers", refs := [⟨UsLaw.Cfr.T10.«s26.207», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T10.«s26.207», "a/1/ii", some 3⟩], quote := "shall document the bases for individual" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.207», "b", some 7⟩, rules := [{ kind := .permission, who := "licensee", what := "exclude tactical exercise shifts from calculations", refs := [⟨UsLaw.Cfr.T10.«s26.205», "d/3", some 16⟩, ⟨UsLaw.Cfr.T10.«s26.205», "d/7", some 27⟩], quote := "may exclude shifts worked by security" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.207», "c", some 8⟩, rules := [{ kind := .exemption, who := "licensee", what := "compliance with waived § 26.205 requirements", cond := ["NRC gives written notice for security"], refs := [⟨UsLaw.Cfr.T10.«s26.205», "", none⟩], quote := "need not meet the specified requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.207», "d", some 9⟩, rules := [{ kind := .exemption, who := "licensee", what := "compliance with § 26.205(c) and (d)", cond := ["during declared plant emergency"], refs := [⟨UsLaw.Cfr.T10.«s26.205», "c", some 7⟩, ⟨UsLaw.Cfr.T10.«s26.205», "d", some 8⟩], quote := "need not meet the requirements of § 26.205(c)" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s26_209 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.209»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.209», "a", some 0⟩, rules := [{ kind := .duty, who := "licensee", what := "stop individual declaring fatigue from duties", exc := ["required to continue under other requirements"], refs := [⟨UsLaw.Cfr.T10.«s26.205», "d/1", some 9⟩, ⟨UsLaw.Cfr.T10.«s26.205», "d/5/i", some 24⟩, ⟨UsLaw.Cfr.T10.«s26.205», "d/7", some 27⟩, ⟨UsLaw.Cfr.T10.«s26.4», "a", some 0⟩], quote := "shall immediately stop the individual from" },
-        { kind := .duty, who := "licensee", what := "relieve individual who must continue duties", cond := ["required to continue until relieved"], refs := [⟨UsLaw.Cfr.T10.«s26.4», "a", some 0⟩], quote := "shall immediately take action to relieve" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.209», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.209», "b/1", some 2⟩, rules := [{ kind := .permission, who := "licensee", what := "reassign individual to other duties", cond := ["fatigue assessment shows fit"], refs := [⟨UsLaw.Cfr.T10.«s26.4», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s26.211», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.209», "a", some 0⟩], quote := "May reassign the individual to duties" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.209», "b/2", some 3⟩, rules := [{ kind := .duty, who := "licensee", what := "require 10-hour break before returning", amt := "10 hours", refs := [⟨UsLaw.Cfr.T10.«s26.4», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s26.209», "a", some 0⟩], quote := "Shall permit or require the individual" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s26_21 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.21»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.21», "", none⟩, rules := [{ kind := .duty, who := "covered licensees and entities", what := "establish, implement, and maintain FFD programs", refs := [⟨UsLaw.Cfr.T10.«s26.3», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.4», "", none⟩], quote := "shall establish, implement, and maintain FFD" },
-        { kind := .permission, who := "covered licensees and entities", what := "rely on FFD program or elements of C/V", cond := ["C/V FFD program satisfies part 26"], refs := [⟨UsLaw.Cfr.T10.«s26.5», "", none⟩], quote := "Licensees and other entities may rely" }] }],
-    worded := [none] }
-
-noncomputable def c_s26_211 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.211»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.211», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.211», "a/1", some 1⟩, rules := [{ kind := .duty, who := "licensee", what := "conduct for-cause fatigue assessment", exc := ["break period", "or non-fatigue reason"], refs := [⟨UsLaw.Cfr.T10.«s26.31», "c", some 11⟩, ⟨UsLaw.Cfr.T10.«s26.77», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.607», "b", some 1⟩, ⟨UsLaw.Cfr.T10.«s26.619», "", none⟩], quote := "fatigue assessment must be conducted in" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.211», "a/2", some 2⟩, rules := [{ kind := .duty, who := "licensee", what := "conduct assessment upon self-declaration", exc := ["10-hour rest break given"], amt := "10 hours", quote := "fatigue assessment must be conducted in" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.211», "a/3", some 3⟩, rules := [{ kind := .duty, who := "licensee", what := "conduct post-event fatigue assessment", refs := [⟨UsLaw.Cfr.T10.«s26.31», "c", some 11⟩, ⟨UsLaw.Cfr.T10.«s26.607», "b/4", some 11⟩], quote := "fatigue assessment must be conducted in" },
-        { kind := .prohibition, who := "licensee", what := "delay medical treatment for fatigue assessment", quote := "may not delay necessary medical treatment" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.211», "a/4", some 4⟩, rules := [{ kind := .duty, who := "licensee", what := "reassess individual returning within 10 hours", amt := "10 hours", quote := "shall reassess the individual for fatigue" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.211», "b", some 5⟩, rules := [{ kind := .duty, who := "supervisor", what := "conduct face-to-face assessment", refs := [⟨UsLaw.Cfr.T10.«s26.29», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.203», "c", some 9⟩, ⟨UsLaw.Cfr.T10.«s26.202», "c", some 9⟩, ⟨UsLaw.Cfr.T10.«s26.608», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.3», "f", some 10⟩], quote := "Only supervisors and FFD program personnel" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.211», "b/1", some 6⟩, rules := [{ kind := .prohibition, who := "observer", what := "conduct for-cause fatigue assessment", quote := "may not conduct the fatigue assessment" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.211», "b/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.211», "b/2/i", some 8⟩, rules := [{ kind := .prohibition, who := "supervisor", what := "conduct post-event assessment if involved", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.211», "b/2/ii", some 9⟩, rules := [{ kind := .prohibition, who := "supervisor", what := "conduct post-event assessment if assessed", when := "within 24 hours", quote := "Performed, within 24 hours before" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.211», "b/2/iii", some 10⟩, rules := [{ kind := .prohibition, who := "supervisor", what := "conduct post-event assessment if approved waiver", refs := [⟨UsLaw.Cfr.T10.«s26.205», "d/1", some 9⟩, ⟨UsLaw.Cfr.T10.«s26.205», "d/5/i", some 24⟩, ⟨UsLaw.Cfr.T10.«s26.205», "d/7", some 27⟩], quote := "Evaluated or approved a waiver of" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.211», "c", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.211», "c/1", some 12⟩, rules := [{ kind := .duty, who := "licensee", what := "address acute, cumulative, and circadian fatigue", refs := [⟨UsLaw.Cfr.T10.«s26.211», "c/1/i", some 13⟩, ⟨UsLaw.Cfr.T10.«s26.211», "c/1/iii", some 15⟩], quote := "must address the following factors" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.211», "c/1/i", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.211», "c/1/ii", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.211», "c/1/iii", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.211», "c/2", some 16⟩, rules := [{ kind := .duty, who := "individual", what := "provide complete, accurate fatigue information", refs := [⟨UsLaw.Cfr.T10.«s26.211», "c/1", some 12⟩], quote := "Individuals shall provide complete and accurate" },
-        { kind := .duty, who := "licensee", what := "limit inquiries to necessary personal info", refs := [⟨UsLaw.Cfr.T10.«s26.211», "c/1", some 12⟩], quote := "Licensees shall limit any inquiries to" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.211», "d", some 17⟩, rules := [{ kind := .prohibition, who := "licensee", what := "find individual fit solely from hours limits", refs := [⟨UsLaw.Cfr.T10.«s26.205», "d/1", some 9⟩, ⟨UsLaw.Cfr.T10.«s26.205», "d/2", some 13⟩, ⟨UsLaw.Cfr.T10.«s26.205», "d/3", some 16⟩, ⟨UsLaw.Cfr.T10.«s26.205», "d/5", some 23⟩, ⟨UsLaw.Cfr.T10.«s26.205», "d/7", some 27⟩], quote := "may not conclude that fatigue has" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.211», "e", some 18⟩, rules := [{ kind := .duty, who := "licensee", what := "implement necessary controls after assessment", quote := "shall determine and implement the controls" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.211», "f", some 19⟩, rules := [{ kind := .duty, who := "licensee", what := "document fatigue assessments, causes, and controls", quote := "Licensees shall document the results of" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.211», "g", some 20⟩, rules := [{ kind := .duty, who := "licensee", what := "prepare annual fatigue assessment summary", refs := [⟨UsLaw.Cfr.T10.«s26.4», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s26.4», "c", some 7⟩, ⟨UsLaw.Cfr.T10.«s26.211», "g/1", some 21⟩, ⟨UsLaw.Cfr.T10.«s26.211», "g/4", some 24⟩], quote := "shall also prepare an annual summary" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.211», "g/1", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.211», "g/2", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.211», "g/3", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.211», "g/4", some 24⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
-
-noncomputable def c_s26_23 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.23»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.23», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.23», "a", some 0⟩, rules := [{ kind := .duty, who := "FFD programs", what := "provide reasonable assurance individuals avoid substance abuse", quote := "Provide reasonable assurance that individuals are" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.23», "b", some 1⟩, rules := [{ kind := .duty, who := "FFD programs", what := "provide assurance individuals are not under influence or impaired", quote := "Provide reasonable assurance that individuals are not" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.23», "c", some 2⟩, rules := [{ kind := .duty, who := "FFD programs", what := "provide measures for early detection of unfit individuals", quote := "Provide reasonable measures for the early" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.23», "d", some 3⟩, rules := [{ kind := .duty, who := "FFD programs", what := "provide assurance workplaces are free of illegal drugs and alcohol", quote := "Provide reasonable assurance that the workplaces" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.23», "e", some 4⟩, rules := [{ kind := .duty, who := "FFD programs", what := "provide assurance effects of fatigue and degraded alertness are managed", quote := "Provide reasonable assurance that the effects" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s26_27 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.27»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.27», "a", some 0⟩, rules := [{ kind := .duty, who := "licensee and other entity", what := "establish, implement, and maintain written FFD policies and procedures", quote := "Each licensee and other entity shall" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.27», "b", some 1⟩, rules := [{ kind := .duty, who := "licensee and other entity", what := "make clear, concise FFD policy readily available in current form", quote := "FFD policy statement must be clear" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.27», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.27», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "written policy statement", what := "describe consequences of use, sale, or possession of illegal drugs", quote := "Describe the consequences of the following" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.27», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "written policy statement", what := "describe consequences of abuse of legal drugs and alcohol", quote := "The abuse of legal drugs and" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.27», "b/1/iii", some 5⟩, rules := [{ kind := .duty, who := "written policy statement", what := "describe consequences of misuse of prescription and over-the-counter drugs", quote := "The misuse of prescription and over-the-counter" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.27», "b/2", some 6⟩, rules := [{ kind := .duty, who := "written policy statement", what := "describe random testing reporting deadline requirement", quote := "Describe the requirement that individuals who" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.27», "b/3", some 7⟩, rules := [{ kind := .duty, who := "written policy statement", what := "describe actions constituting refusal to test and consequences of subversion", quote := "Describe the actions that constitute a" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.27», "b/4", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.27», "b/4/i", some 9⟩, rules := [{ kind := .duty, who := "written policy statement", what := "prohibit alcohol consumption within 5 hours preceding arrival", exc := ["permitted under paragraph (c)(3)"], refs := [⟨UsLaw.Cfr.T10.«s26.27», "c/3", some 26⟩], quote := "Within an abstinence period of 5" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.27», "b/4/ii", some 10⟩, rules := [{ kind := .duty, who := "written policy statement", what := "prohibit alcohol consumption during any tour of duty", quote := "During the period of any tour" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.27», "b/5", some 11⟩, rules := [{ kind := .duty, who := "written policy statement", what := "convey that 5-hour abstinence may not be sufficient for fitness", quote := "Convey that abstinence from alcohol for" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.27», "b/6", some 12⟩, rules := [{ kind := .duty, who := "written policy statement", what := "address other factors affecting FFD including stress, fatigue, and illness", quote := "Address other factors that could affect" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.27», "b/7", some 13⟩, rules := [{ kind := .duty, who := "written policy statement", what := "describe assistance programs for drug, alcohol, fatigue, or other problems", quote := "Provide a description of any program" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.27», "b/8", some 14⟩, rules := [{ kind := .duty, who := "written policy statement", what := "describe consequences of violating the policy", quote := "Describe the consequences of violating the" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.27», "b/9", some 15⟩, rules := [{ kind := .duty, who := "written policy statement", what := "describe individual responsibility to report legal actions", refs := [⟨UsLaw.Cfr.T10.«s26.5», "", none⟩], quote := "Describe the individual's responsibility to report legal" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.27», "b/10", some 16⟩, rules := [{ kind := .duty, who := "written policy statement", what := "describe responsibilities of managers, supervisors, escorts to report concerns", quote := "Describe the responsibilities of managers, supervisors," }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.27», "b/11", some 17⟩, rules := [{ kind := .duty, who := "written policy statement", what := "describe individual responsibility to report FFD concerns", quote := "Describe the individual's responsibility to report FFD" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.27», "c", some 18⟩, rules := [{ kind := .duty, who := "licensee and other entity", what := "prepare, implement, and maintain written procedures implementing FFD policy", quote := "Each licensee and other entity shall" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.27», "c/1", some 19⟩, rules := [{ kind := .duty, who := "written procedures", what := "describe testing methods and privacy, due process, and specimen protections", quote := "Describe the methods and techniques to" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.27», "c/2", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.27», "c/2/i", some 21⟩, rules := [{ kind := .duty, who := "written procedures", what := "describe actions when individuals involved with illegal drugs", quote := "Been involved in the use, sale," }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.27», "c/2/ii", some 22⟩, rules := [{ kind := .duty, who := "written procedures", what := "describe actions when individuals consumed alcohol in violation of rules", quote := "Consumed alcohol to excess before the" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.27», "c/2/iii", some 23⟩, rules := [{ kind := .duty, who := "written procedures", what := "describe actions when individuals attempted to subvert testing process", quote := "Attempted to subvert the testing process" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.27», "c/2/iv", some 24⟩, rules := [{ kind := .duty, who := "written procedures", what := "describe actions when individuals refused to provide test specimen", quote := "Refused to provide a specimen for" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.27», "c/2/v", some 25⟩, rules := [{ kind := .duty, who := "written procedures", what := "describe actions when individuals had legal action taken", refs := [⟨UsLaw.Cfr.T10.«s26.5», "", none⟩], quote := "Had legal action taken relating to" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.27», "c/3", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.27», "c/3/i", some 27⟩, rules := [{ kind := .duty, who := "written procedures", what := "require unscheduled tour call-in individual to state fitness and alcohol consumption", quote := "procedure must require the individual who" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.27», "c/3/ii", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.27», "c/3/ii/A", some 29⟩, rules := [{ kind := .duty, who := "written procedures", what := "require determination of fitness by breath alcohol analysis or other means", cond := ["call-in individual consumed alcohol in abstinence period"], quote := "Require a determination of fitness by" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.27», "c/3/ii/B", some 30⟩, rules := [{ kind := .permission, who := "licensee or other entity", what := "assign call-in individual to duties", cond := ["fitness determination indicates individual is fit"], quote := "Permit the licensee or other entity" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.27», "c/3/ii/C", some 31⟩, rules := [{ kind := .prohibition, who := "licensee or other entity", what := "assign call-in individual to duties", cond := ["individual not responding to emergency", "fitness determination indicates impairment"], quote := "Prohibit the licensee or other entity" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.27», "c/3/ii/D", some 32⟩, rules := [{ kind := .duty, who := "written procedures", what := "require controls and conditions for impaired emergency call-in individual", cond := ["individual needed to respond to emergency"], refs := [⟨UsLaw.Cfr.T10.«s26.27», "b/4/i", some 9⟩], quote := "require the establishment of controls and" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.27», "c/3/ii/E", some 33⟩, rules := [{ kind := .duty, who := "written procedures", what := "state no sanctions imposed for alcohol consumption before unscheduled call-in", quote := "State that no sanctions may be" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.27», "c/3/iii", some 34⟩, rules := [{ kind := .duty, who := "written procedures", what := "require controls and conditions if call-in individual reports other unfitness", cond := ["call-in individual called in"], quote := "require the establishment of controls and conditions" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.27», "c/4", some 35⟩, rules := [{ kind := .duty, who := "written procedures", what := "require individuals with FFD concerns to contact designated personnel", quote := "procedure must require that individuals who" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.27», "d", some 36⟩, rules := [{ kind := .power, who := "NRC", what := "review written policy and procedures", when := "at any time", quote := "NRC may, at any time, review" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36] }
-
-noncomputable def c_s26_29 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.29»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.29», "a", some 0⟩, rules := [{ kind := .duty, who := "licensee and other entity", what := "ensure individuals subject to subpart have specified KAs", refs := [⟨UsLaw.Cfr.T10.«s26.29», "a/1", some 1⟩, ⟨UsLaw.Cfr.T10.«s26.29», "a/2", some 2⟩, ⟨UsLaw.Cfr.T10.«s26.29», "a/3", some 3⟩, ⟨UsLaw.Cfr.T10.«s26.29», "a/4", some 4⟩, ⟨UsLaw.Cfr.T10.«s26.29», "a/5", some 5⟩, ⟨UsLaw.Cfr.T10.«s26.29», "a/6", some 6⟩, ⟨UsLaw.Cfr.T10.«s26.29», "a/7", some 7⟩, ⟨UsLaw.Cfr.T10.«s26.29», "a/8", some 8⟩, ⟨UsLaw.Cfr.T10.«s26.29», "a/9", some 9⟩, ⟨UsLaw.Cfr.T10.«s26.29», "a/10", some 10⟩], quote := "Licensees and other entities shall ensure" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.29», "a/1", some 1⟩, rules := [{ kind := .other, who := "individual", what := "possess knowledge of applicable policy, procedures, and consequences", quote := "Knowledge of the policy and procedures" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.29», "a/2", some 2⟩, rules := [{ kind := .other, who := "individual", what := "possess knowledge of role and responsibilities under FFD program", quote := "Knowledge of the individual's role and" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.29», "a/3", some 3⟩, rules := [{ kind := .other, who := "individual", what := "possess knowledge of roles and responsibilities of others", quote := "Knowledge of the roles and responsibilities" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.29», "a/4", some 4⟩, rules := [{ kind := .other, who := "individual", what := "possess knowledge of available EAP services", quote := "Knowledge of the EAP services available" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.29», "a/5", some 5⟩, rules := [{ kind := .other, who := "individual", what := "possess knowledge of hazards of drug and alcohol abuse", quote := "Knowledge of the personal and public" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.29», "a/6", some 6⟩, rules := [{ kind := .other, who := "individual", what := "possess knowledge of adverse effects on job performance", quote := "Knowledge of the potential adverse effects" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.29», "a/7", some 7⟩, rules := [{ kind := .other, who := "individual", what := "possess knowledge of factors affecting test results", quote := "Knowledge of the prescription and over-the-counter" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.29», "a/8", some 8⟩, rules := [{ kind := .other, who := "individual", what := "possess ability to recognize illegal drugs and drug activities", quote := "Ability to recognize illegal drugs and" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.29», "a/9", some 9⟩, rules := [{ kind := .other, who := "individual", what := "possess ability to detect degradation, impairment, or behavioral changes", quote := "Ability to observe and detect performance" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.29», "a/10", some 10⟩, rules := [{ kind := .other, who := "individual", what := "possess knowledge of reporting responsibility and ability to take action", quote := "Knowledge of the individual's responsibility to" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.29», "b", some 11⟩, rules := [{ kind := .duty, who := "individual", what := "pass comprehensive examination addressing all KAs", amt := "80 percent passing score", refs := [⟨UsLaw.Cfr.T10.«s26.29», "a", some 0⟩], quote := "Individuals who are subject to this" },
-        { kind := .duty, who := "licensee and other entity", what := "provide remedial training and testing for failed examinations", cond := ["individual fails to score 80 percent"], amt := "80 percent", quote := "Remedial training and testing are required" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.29», "c", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.29», "c/1", some 13⟩, rules := [{ kind := .duty, who := "licensee and other entity", what := "ensure training is completed or current before granting authorization", refs := [⟨UsLaw.Cfr.T10.«s26.55», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.57», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.59», "", none⟩], quote := "Training must be completed before the" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.29», "c/2", some 14⟩, rules := [{ kind := .duty, who := "individual", what := "complete refresher training nominally every 12 months", exc := ["passes comprehensive annual examination"], amt := "12 months", refs := [⟨UsLaw.Cfr.T10.«s26.29», "b", some 11⟩], quote := "Individuals shall complete refresher training on" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.29», "c/3", some 15⟩, rules := [{ kind := .duty, who := "licensee and other entity", what := "monitor training completion and provide qualified instructor or expert", quote := "licensee or other entity shall monitor" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.29», "d", some 16⟩, rules := [{ kind := .permission, who := "licensee and other entity", what := "accept training from another qualifying program", cond := ["within past 12 months trained or passed examination"], amt := "12 months", refs := [⟨UsLaw.Cfr.T10.«s26.29», "b", some 11⟩], quote := "Licensees and other entities may accept" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s26_3 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.3», "a", some 0⟩, rules := [{ kind := .duty, who := "nuclear power reactor operating licensees and combined license holders", what := "comply with Part 26 except subpart K", refs := [⟨UsLaw.Cfr.T10.«s50.57», "", none⟩, ⟨UsLaw.Cfr.T10.«s52.103», "g", some 8⟩], quote := "shall comply with the requirements of this" },
-        { kind := .duty, who := "newly authorized nuclear reactor licensees and combined license holders", what := "implement FFD program before receiving fuel assemblies", when := "before receipt of fuel assemblies", refs := [⟨UsLaw.Cfr.T10.«s50.57», "", none⟩, ⟨UsLaw.Cfr.T10.«s52.103», "g", some 8⟩], quote := "shall implement the FFD program before" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.3», "b", some 1⟩, rules := [{ kind := .duty, who := "licensees and certificate holders with formula quantities of SSNM", what := "comply with Part 26 except subparts I and K", quote := "shall comply with the requirements of this" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.3», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.3», "c/1", some 3⟩, rules := [{ kind := .duty, who := "combined license applicants issued certain limited work authorizations", what := "comply with Part 26 except subpart I; full compliance upon fuel receipt", refs := [⟨UsLaw.Cfr.T10.«s50.10», "e", some 29⟩], quote := "shall comply with the requirements of this" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.3», "c/2", some 4⟩, rules := [{ kind := .duty, who := "combined license holders before section 52.103(g) finding", what := "comply with Part 26 except subpart I; full compliance upon fuel receipt", refs := [⟨UsLaw.Cfr.T10.«s52.103», "g", some 8⟩], quote := "shall comply with the requirements of this" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.3», "c/3", some 5⟩, rules := [{ kind := .duty, who := "construction permit applicants issued certain limited work authorizations", what := "comply with Part 26 except subpart I; full compliance upon fuel receipt", refs := [⟨UsLaw.Cfr.T10.«s50.10», "e", some 29⟩], quote := "shall comply with the requirements of this" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.3», "c/4", some 6⟩, rules := [{ kind := .duty, who := "construction permit holders", what := "comply with Part 26 except subpart I; full compliance upon fuel receipt", quote := "shall comply with the requirements of this" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.3», "c/5", some 7⟩, rules := [{ kind := .duty, who := "early site permit holders issued certain limited work authorizations", what := "comply with Part 26 except subpart I; full compliance upon fuel receipt", refs := [⟨UsLaw.Cfr.T10.«s50.10», "e", some 29⟩], quote := "shall comply with the requirements of this" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.3», "d", some 8⟩, rules := [{ kind := .duty, who := "contractor and vendor entities implementing FFD program elements", what := "comply with requirements of Part 26", refs := [⟨UsLaw.Cfr.T10.«s26.3», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s26.3», "b", some 1⟩, ⟨UsLaw.Cfr.T10.«s26.3», "c", some 2⟩, ⟨UsLaw.Cfr.T10.«s26.3», "f", some 10⟩], quote := "shall comply with the requirements of this" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.3», "e", some 9⟩, rules := [{ kind := .exemption, who := "spent fuel storage or non-power facility licensees with irradiated SSNM", what := "Part 26 does not apply", quote := "This part does not apply to" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.3», "f", some 10⟩, rules := [{ kind := .duty, who := "Part 53 applicants and non-ML licensees", what := "implement subpart M or Part 26 except subparts K and M", when := "no later than start of construction", quote := "must implement the requirements in subpart" },
-        { kind := .duty, who := "Part 53 manufacturing license holders", what := "implement subpart M or Part 26 except subparts K and M", when := "before commencing manufactured reactor assembly", quote := "must implement the requirements in subpart" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s26_31 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.31»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.31», "a", some 0⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "implement drug and alcohol testing programs", quote := "shall implement drug and alcohol testing" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.31», "b/1", some 2⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "select, monitor, and maintain honesty of FFD personnel", refs := [⟨UsLaw.Cfr.T10.«s26.4», "g", some 29⟩], quote := "shall carefully select and monitor FFD" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.31», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "complete background, credit, criminal checks, and psychological assessments", when := "before assignment", quote := "shall complete appropriate background investigations" },
-        { kind := .duty, who := "licensees and other entities", what := "update credit, criminal history checks, and psychological assessments", when := "nominally every 5 years", quote := "must be updated nominally every 5" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.31», "b/1/ii", some 4⟩, rules := [{ kind := .prohibition, who := "individuals with personal relationship with donor", what := "perform assessment or evaluation procedures", quote := "may not perform any assessment or" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.31», "b/1/iii", some 5⟩, rules := [{ kind := .permission, who := "collector with personal relationship with donor", what := "collect specimens from donor", cond := ["integrity assured through paragraph (b)(1)(iii) means"], exc := ["directly observed collection required"], refs := [⟨UsLaw.Cfr.T10.«s26.31», "b/1/iii/A", some 6⟩, ⟨UsLaw.Cfr.T10.«s26.31», "b/1/iii/B", some 7⟩], quote := "may collect specimens from the donor" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.31», "b/1/iii/A", some 6⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "monitor collection with designated non-related individual", quote := "collection must be monitored by an" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.31», "b/1/iii/B", some 7⟩, rules := [{ kind := .duty, who := "designated collection monitors", what := "be trained to monitor collections and specimen preparation", quote := "shall be trained to monitor specimen" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.31», "b/1/iv", some 8⟩, rules := [{ kind := .prohibition, who := "collector or direct observation observer", what := "have personal relationship with donor", cond := ["specimen collected under direct observation"], refs := [⟨UsLaw.Cfr.T10.«s26.115», "e", some 9⟩], quote := "may not have a personal relationship" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.31», "b/1/v", some 9⟩, rules := [{ kind := .duty, who := "FFD program personnel", what := "be subject to behavioral observation program", quote := "shall be subject to a behavioral" },
-        { kind := .duty, who := "MRO and MRO staff", what := "be subject to behavioral observation", when := "on site at facility", quote := "shall be subject to behavioral observation" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.31», "b/2", some 10⟩, rules := [{ kind := .permission, who := "licensees and other entities", what := "rely on 49 CFR Part 40 organization for collections", refs := [⟨UsLaw.Cfr.T10.«s26.4», "g", some 29⟩], quote := "may rely on a local hospital" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.31», "c", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.31», "c/1", some 12⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "administer pre-access drug and alcohol tests", quote := "In order to grant initial, updated" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.31», "c/2", some 13⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "administer for-cause drug and alcohol tests", refs := [⟨UsLaw.Cfr.T10.«s26.5», "", none⟩], quote := "In response to an individual's observed" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.31», "c/3", some 14⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "administer post-event tests to human error individuals", when := "as soon as practical after event", refs := [⟨UsLaw.Cfr.T10.«s26.31», "c/3/i", some 15⟩, ⟨UsLaw.Cfr.T10.«s26.31», "c/3/ii", some 16⟩, ⟨UsLaw.Cfr.T10.«s26.31», "c/3/iii", some 17⟩], quote := "As soon as practical after an" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.31», "c/3/i", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.31», "c/3/ii", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.31», "c/3/iii", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.31», "c/4", some 18⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "administer follow-up drug and alcohol tests", quote := "As part of a follow-up plan" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.31», "c/5", some 19⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "administer random drug and alcohol tests", quote := "On a statistically random and unannounced" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.31», "d", some 20⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "test for marijuana, cocaine, opioids, amphetamines, PCP, and alcohol", quote := "shall test for marijuana metabolite, cocaine" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.31», "d/i", some 21⟩, rules := [{ kind := .permission, who := "licensees and other entities", what := "consult with local authorities regarding additional drugs of abuse", refs := [⟨UsLaw.Cfr.T10.«s26.31», "d", some 20⟩], quote := "may consult with local law enforcement" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.31», "d/i/A", some 22⟩, rules := [{ kind := .permission, who := "licensee or other entity", what := "add Schedule I through V drugs to testing panel", refs := [⟨UsLaw.Cfr.T10.«s26.31», "d/i", some 21⟩, ⟨UsLaw.Usc.T21.«s812», "", none⟩], quote := "may add other drugs identified under" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.31», "d/i/B", some 23⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "establish appropriate cutoff limits for additional substances", quote := "shall establish appropriate cutoff limits for" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.31», "d/i/C", some 24⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "establish rigorous testing procedures for additional substances", quote := "shall establish rigorous testing procedures for" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.31», "d/i/D", some 25⟩, rules := [{ kind := .prohibition, who := "licensee or other entity", what := "analyze drugs except panel drugs unless assay and cutoffs certified", exc := ["HHS Guidelines revised", "NRC approved before April 30, 2008"], refs := [⟨UsLaw.Cfr.T10.«s26.31», "d", some 20⟩], quote := "may not conduct an analysis for" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.31», "d/ii", some 26⟩, rules := [{ kind := .permission, who := "licensees and other entities", what := "test for suspected abused Schedule I through V drugs", cond := ["conducting post-event, followup, or for-cause testing"], refs := [⟨UsLaw.Cfr.T10.«s26.31», "c", some 11⟩, ⟨UsLaw.Usc.T21.«s812», "", none⟩], quote := "may test for any drugs listed" },
-        { kind := .duty, who := "licensees and other entities", what := "have assay and cutoff levels certified by forensic toxicologist", cond := ["additional drugs not in FFD program panel"], refs := [⟨UsLaw.Cfr.T10.«s26.31», "d/i/D", some 25⟩], quote := "must be certified by a forensic" },
-        { kind := .prohibition, who := "licensees and other entities", what := "consider test results below cutoff levels for subpart D action", exc := ["special analyses performed under § 26.163(a)(2)"], refs := [⟨UsLaw.Cfr.T10.«s26.163», "a/2", some 2⟩], quote := "may not be considered when determining" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.31», "d/iii", some 27⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "document additional drugs tested in written policies and procedures", quote := "shall document the additional drug(s) for" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.31», "i", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.31», "i/A", some 29⟩, rules := [{ kind := .duty, who := "FFD program", what := "conceal collection times or create appearance of collections 4 days/week", quote := "Take reasonable steps to either conceal" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.31», "i/B", some 30⟩, rules := [{ kind := .duty, who := "FFD program", what := "collect random specimens on unpredictable schedule", quote := "Collect specimens on an unpredictable schedule" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.31», "ii", some 31⟩, rules := [{ kind := .duty, who := "FFD program", what := "administer random testing on nominal weekly frequency", quote := "administered by the FFD program on" },
-        { kind := .duty, who := "selected individuals", what := "report to collection site within program policy time period", quote := "Require individuals who are selected for" },
-        { kind := .duty, who := "FFD program", what := "ensure equal probability of selection for testing population", quote := "Ensure that all individuals in the" },
-        { kind := .duty, who := "licensee or other entity", what := "test unavailable selected individuals at earliest practical unannounced opportunity", quote := "shall be tested at the earliest" },
-        { kind := .effect, who := "individual completing test", what := "immediately eligible for another unannounced test", quote := "completing a test is immediately eligible" },
-        { kind := .duty, who := "licensee or other entity", what := "ensure annual random tests equal at least 50 percent of population", quote := "Ensure that the sampling process used" },
-        { kind := .duty, who := "licensee or other entity", what := "perform urine drug and validity testing in HHS-certified lab", exc := ["validity screening or initial tests under paragraph (d)(3)(ii)"], refs := [⟨UsLaw.Cfr.T10.«s26.31», "ii", some 31⟩], quote := "must be performed in a laboratory" },
-        { kind := .duty, who := "HHS-certified laboratories", what := "perform initial validity and initial drug testing on urine specimens", quote := "must be subject to initial validity" },
-        { kind := .duty, who := "HHS-certified laboratories", what := "perform initial drug testing on oral fluid specimens", quote := "Oral fluid specimens sent to HHS-certified" },
-        { kind := .duty, who := "HHS-certified laboratories", what := "perform confirmatory testing on positive or questionable validity specimens", exc := ["invalid specimens that cannot be tested"], quote := "must be subject to confirmatory testing" },
-        { kind := .duty, who := "licensees and other entities", what := "ensure laboratories report results for all sent specimens", quote := "shall ensure that laboratories report results" },
-        { kind := .permission, who := "licensees and other entities", what := "conduct validity screening, initial validity, and initial drug tests", cond := ["staff trained, qualified, and quality controls implemented"], quote := "may conduct validity screening, initial validity" },
-        { kind := .duty, who := "licensees and other entities", what := "apply cutoff levels specified in § 26.163", refs := [⟨UsLaw.Cfr.T10.«s26.163», "a/1", some 1⟩, ⟨UsLaw.Cfr.T10.«s26.163», "b/1", some 7⟩], quote := "shall apply the cutoff levels specified" },
-        { kind := .permission, who := "licensees and other entities", what := "implement programs with lower cutoff levels", quote := "may implement programs with lower cutoff" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.31», "ii/A", some 32⟩, rules := [{ kind := .effect, who := "individual", what := "subject to management actions and sanctions under lower cutoff levels", cond := ["MRO determines FFD policy violation"], quote := "shall be subject to all management" },
-        { kind := .duty, who := "licensee or other entity", what := "document more stringent cutoff levels in written policies and procedures", quote := "shall document the more stringent cutoff" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.31», "ii/B", some 33⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "uniformly apply cutoff levels to all tests and individuals", exc := ["permitted in §§ 26.31(d)(1)(ii), 26.163(a)(2), or 26.165(c)(2)"], refs := [⟨UsLaw.Cfr.T10.«s26.163», "a/1", some 1⟩, ⟨UsLaw.Cfr.T10.«s26.163», "b/1", some 7⟩, ⟨UsLaw.Cfr.T10.«s26.31», "d/ii", some 26⟩, ⟨UsLaw.Cfr.T10.«s26.163», "a/2", some 2⟩, ⟨UsLaw.Cfr.T10.«s26.165», "c/2", some 13⟩], quote := "shall uniformly apply the cutoff levels" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.31», "ii/C", some 34⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "obtain forensic toxicologist certification for more stringent cutoff levels", exc := ["revised HHS Guidelines implemented", "NRC approved before April 30, 2008"], refs := [⟨UsLaw.Cfr.T10.«s26.31», "d/i/D", some 25⟩], quote := "must be evaluated and certified, in" },
-        { kind := .duty, who := "licensee or other entity", what := "administer initial alcohol tests by breath or oral fluids analysis", refs := [⟨UsLaw.Cfr.T10.«s26.91», "a", some 0⟩], quote := "Initial tests for alcohol must be" },
-        { kind := .duty, who := "licensee or other entity", what := "perform confirmatory alcohol test with EBT", cond := ["initial test shows BAC of 0.02 or greater"], refs := [⟨UsLaw.Cfr.T10.«s26.91», "b", some 1⟩], quote := "confirmatory test for alcohol must be" },
-        { kind := .power, who := "MRO", what := "authorize alternative evaluation process for drug and alcohol testing", cond := ["medical condition makes specimen collection difficult or hazardous"], quote := "may authorize an alternative evaluation process" },
-        { kind := .prohibition, who := "licensee or other entity", what := "delay medical treatment to conduct drug and alcohol testing", cond := ["individual requires medical attention"], quote := "treatment may not be delayed to" },
-        { kind := .prohibition, who := "licensee or other entity", what := "use NRC-collected specimens for other analysis or tests", exc := ["written permission of donor"], quote := "may not be used to conduct" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34] }
-
-noncomputable def c_s26_33 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.33»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.33», "", none⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "ensure individuals subject to subpart receive behavioral observation", quote := "shall ensure that the individuals who" },
-        { kind := .duty, who := "behavioral observation observers", what := "be trained under § 26.29", refs := [⟨UsLaw.Cfr.T10.«s26.29», "", none⟩], quote := "must be performed by individuals who" },
-        { kind := .duty, who := "individuals subject to subpart", what := "report FFD concerns to personnel designated in FFD policy", quote := "shall report any FFD concerns about" }] }],
-    worded := [none] }
-
-noncomputable def c_s26_35 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.35»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.35», "a", some 0⟩, rules := [{ kind := .duty, who := "each licensee and other entity", what := "maintain an EAP", quote := "shall maintain an EAP to strengthen" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.35», "b", some 1⟩, rules := [{ kind := .exemption, who := "licensees and other entities", what := "provide EAP services", scope := "C/V employees or unauthorized applicants", quote := "need not provide EAP services to" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.35», "c", some 2⟩, rules := [{ kind := .duty, who := "EAP staff", what := "protect identity and privacy of individuals seeking assistance", exc := ["individual waives in writing", "immediate hazard determined"], quote := "shall protect the identity and privacy" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.35», "c/1", some 3⟩, rules := [{ kind := .prohibition, who := "licensees and other entities", what := "require EAP to routinely report self-referrals or assistance sought", quote := "may not require the EAP to" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.35», "c/2", some 4⟩, rules := [{ kind := .duty, who := "EAP personnel", what := "inform FFD program management of immediate hazard", cond := ["individual determined to pose immediate hazard"], refs := [⟨UsLaw.Cfr.T10.«s26.35», "c/2/i", some 5⟩, ⟨UsLaw.Cfr.T10.«s26.35», "c/2/ii", some 6⟩, ⟨UsLaw.Cfr.T10.«s26.35», "c/2/iii", some 7⟩], quote := "shall so inform FFD program management" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.35», "c/2/i", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.35», "c/2/ii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.35», "c/2/iii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.35», "c/3", some 8⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "implement §§ 26.69(d), 26.77(b), or 26.606(b)(2)(vii) requirements", cond := ["report received from EAP personnel"], refs := [⟨UsLaw.Cfr.T10.«s26.35», "c/2", some 4⟩, ⟨UsLaw.Cfr.T10.«s26.69», "d", some 26⟩, ⟨UsLaw.Cfr.T10.«s26.77», "b", some 1⟩, ⟨UsLaw.Cfr.T10.«s26.606», "b/2/vii", some 21⟩], quote := "must ensure that the requirements of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s26_37 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.37»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.37», "a", some 0⟩, rules := [{ kind := .duty, who := "each licensee or other entity", what := "establish, use, and maintain privacy protection file system", quote := "shall establish, use, and maintain" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.37», "b", some 1⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "obtain signed consent before disclosing personal information", exc := ["disclosure to individuals listed in paragraphs (b)(1) through (8)"], refs := [⟨UsLaw.Cfr.T10.«s26.37», "b/1", some 2⟩, ⟨UsLaw.Cfr.T10.«s26.37», "b/2", some 3⟩, ⟨UsLaw.Cfr.T10.«s26.37», "b/3", some 4⟩, ⟨UsLaw.Cfr.T10.«s26.37», "b/4", some 5⟩, ⟨UsLaw.Cfr.T10.«s26.37», "b/5", some 6⟩, ⟨UsLaw.Cfr.T10.«s26.37», "b/6", some 7⟩, ⟨UsLaw.Cfr.T10.«s26.37», "b/7", some 8⟩, ⟨UsLaw.Cfr.T10.«s26.37», "b/8", some 9⟩], quote := "shall obtain a signed consent that" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.37», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.37», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.37», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.37», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.37», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.37», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.37», "b/7", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.37», "b/8", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.37», "c", some 10⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "disclose personal information to entities legitimately seeking authorization decisions", cond := ["signed release obtained from subject individual"], quote := "must be disclosed to other licensees" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.37», "d", some 11⟩, rules := [{ kind := .duty, who := "FFD program possessing records", what := "promptly provide copies of FFD records", when := "upon receipt of written request", quote := "shall promptly provide copies of all" },
-        { kind := .duty, who := "licensee or other entity", what := "obtain laboratory certification records and provide to individual", when := "on request", quote := "shall obtain records related to the" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.37», "e", some 12⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "require contracts and testing procedures to maintain test records confidential", exc := ["as provided in paragraphs (b), (c), and (d)"], refs := [⟨UsLaw.Cfr.T10.«s26.37», "b", some 1⟩, ⟨UsLaw.Cfr.T10.«s26.37», "c", some 10⟩, ⟨UsLaw.Cfr.T10.«s26.37», "d", some 11⟩], quote := "must require test records to be" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.37», "f", some 13⟩, rules := [{ kind := .effect, who := "section 26.37", what := "does not authorize withholding evidence of criminal conduct from police", quote := "does not authorize the licensee or" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s26_39 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.39»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.39», "a", some 0⟩, rules := [{ kind := .duty, who := "licensee and other entity subject to this subpart", what := "establish review procedures for FFD policy violations", quote := "shall establish procedures for the review" },
-        { kind := .duty, who := "licensee and other entity subject to this subpart", what := "provide objective impartial review of FFD policy violation", quote := "must provide for an objective and" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.39», "b", some 1⟩, rules := [{ kind := .duty, who := "review procedure", what := "provide notice of grounds for determination to individual", quote := "must provide notice to the individual" },
-        { kind := .duty, who := "review procedure", what := "provide opportunity to respond and submit relevant information", quote := "must provide an opportunity for the" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.39», "c", some 2⟩, rules := [{ kind := .duty, who := "review procedure", what := "ensure reviewer is not associated with FFD administration", refs := [⟨UsLaw.Cfr.T10.«s26.4», "g", some 29⟩], quote := "must ensure that the individual who" },
-        { kind := .permission, who := "management personnel", what := "conduct the FFD policy violation review", quote := "Individuals who conduct the review may" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.39», "d", some 3⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "update records and delete or correct inaccurate information", cond := ["review finds in favor of individual"], quote := "shall update the relevant records to" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.39», "e", some 4⟩, rules := [{ kind := .duty, who := "C/V", what := "ensure required review procedure is provided to individual", cond := ["C/V administers relying FFD program", "C/V determines violation by employee, subcontractor, applicant"], quote := "shall ensure that the review procedure" },
-        { kind := .exemption, who := "licensees and other entities relying on C/V program", what := "provide review procedure to C/V personnel", cond := ["C/V administers own program", "violation determined under C/V program"], quote := "need not provide the review procedure" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s26_4 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.4», "a", some 0⟩, rules := [{ kind := .duty, who := "specified unescorted access personnel performing certain duties", what := "subject to FFD program meeting Part 26 requirements", refs := [⟨UsLaw.Cfr.T10.«s26.3», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s26.3», "c", some 2⟩, ⟨UsLaw.Cfr.T10.«s26.3», "f", some 10⟩, ⟨UsLaw.Cfr.T10.«s26.4», "a/1", some 1⟩, ⟨UsLaw.Cfr.T10.«s26.4», "a/2", some 2⟩, ⟨UsLaw.Cfr.T10.«s26.4», "a/3", some 3⟩, ⟨UsLaw.Cfr.T10.«s26.4», "a/4", some 4⟩, ⟨UsLaw.Cfr.T10.«s26.4», "a/5", some 5⟩], quote := "shall be subject to an FFD" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.4», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.4», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.4», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.4», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.4», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.4», "b", some 6⟩, rules := [{ kind := .duty, who := "unescorted access personnel not performing paragraph (a) duties", what := "subject to FFD program meeting specified Part 26 requirements", refs := [⟨UsLaw.Cfr.T10.«s26.3», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s26.3», "c", some 2⟩, ⟨UsLaw.Cfr.T10.«s26.205», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.209», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.4», "a", some 0⟩], quote := "shall be subject to an FFD" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.4», "c", some 7⟩, rules := [{ kind := .duty, who := "individuals physically reporting to emergency facilities or directing safety remotely", what := "subject to FFD program meeting specified Part 26 requirements", refs := [⟨UsLaw.Cfr.T10.«s26.3», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s26.3», "c", some 2⟩, ⟨UsLaw.Cfr.T10.«s26.3», "f", some 10⟩, ⟨UsLaw.Cfr.T10.«s26.205», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.209», "", none⟩], quote := "shall be subject to an FFD" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.4», "d", some 8⟩, rules := [{ kind := .duty, who := "SSNM personnel having specified access or activities", what := "subject to FFD program meeting Part 26 except subparts I, K", refs := [⟨UsLaw.Cfr.T10.«s26.3», "b", some 1⟩, ⟨UsLaw.Cfr.T10.«s26.4», "d/1", some 9⟩, ⟨UsLaw.Cfr.T10.«s26.4», "d/2", some 10⟩, ⟨UsLaw.Cfr.T10.«s26.4», "d/3", some 11⟩, ⟨UsLaw.Cfr.T10.«s26.4», "d/4", some 12⟩, ⟨UsLaw.Cfr.T10.«s26.4», "d/5", some 13⟩], quote := "shall be subject to an FFD" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.4», "d/1", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.4», "d/2", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.4», "d/3", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.4», "d/4", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.4», "d/5", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.4», "e", some 14⟩, rules := [{ kind := .duty, who := "construction site personnel performing specified duties", what := "subject to specified FFD program requirements", when := "when construction activities begin", refs := [⟨UsLaw.Cfr.T10.«s26.3», "c", some 2⟩, ⟨UsLaw.Cfr.T10.«s26.3», "f", some 10⟩, ⟨UsLaw.Cfr.T10.«s26.5», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.4», "e/1", some 15⟩, ⟨UsLaw.Cfr.T10.«s26.4», "e/2", some 16⟩, ⟨UsLaw.Cfr.T10.«s26.4», "e/3", some 17⟩, ⟨UsLaw.Cfr.T10.«s26.4», "e/4", some 18⟩, ⟨UsLaw.Cfr.T10.«s26.4», "e/5", some 19⟩, ⟨UsLaw.Cfr.T10.«s26.4», "e/6", some 20⟩], quote := "shall be subject to an FFD" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.4», "e/1", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.4», "e/2", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.4», "e/3", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.4», "e/4", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.4», "e/5", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.4», "e/6", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.4», "e/6/i", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.4», "e/6/ii", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.4», "e/6/iii", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.4», "e/6/iv", some 24⟩, rules := [{ kind := .permission, who := "licensees and other entities", what := "rely on qualified organizations under 49 CFR Part 40 for testing collections", quote := "may rely on a local hospital" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.4», "e/6/v", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.4», "e/6/vi", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.4», "e/6/vii", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.4», "f", some 28⟩, rules := [{ kind := .duty, who := "individuals constructing safety- or security-related SSCs", what := "subject to FFD program under subpart K, M, or Part 26", quote := "shall be subject to an FFD" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.4», "g", some 29⟩, rules := [{ kind := .duty, who := "FFD program operations personnel having specified access or activities", what := "subject to FFD program meeting Part 26 except subparts I, K, M", refs := [⟨UsLaw.Cfr.T10.«s26.3», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s26.3», "b", some 1⟩, ⟨UsLaw.Cfr.T10.«s26.3», "c", some 2⟩, ⟨UsLaw.Cfr.T10.«s26.3», "d", some 8⟩, ⟨UsLaw.Cfr.T10.«s26.4», "g/1", some 30⟩, ⟨UsLaw.Cfr.T10.«s26.4», "g/2", some 31⟩, ⟨UsLaw.Cfr.T10.«s26.4», "g/3", some 32⟩, ⟨UsLaw.Cfr.T10.«s26.4», "g/4", some 33⟩, ⟨UsLaw.Cfr.T10.«s26.4», "g/5", some 34⟩], quote := "shall be subject to an FFD" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.4», "g/1", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.4», "g/2", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.4», "g/3", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.4», "g/4", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.4», "g/5", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.4», "h", some 35⟩, rules := [{ kind := .duty, who := "applicants for authorization under paragraphs (a) through (d)", what := "subject to specified testing and procedural requirements", refs := [⟨UsLaw.Cfr.T10.«s26.4», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s26.4», "b", some 6⟩, ⟨UsLaw.Cfr.T10.«s26.4», "c", some 7⟩, ⟨UsLaw.Cfr.T10.«s26.4», "d", some 8⟩, ⟨UsLaw.Cfr.T10.«s26.31», "c/1", some 12⟩, ⟨UsLaw.Cfr.T10.«s26.35», "b", some 1⟩, ⟨UsLaw.Cfr.T10.«s26.37», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.39», "", none⟩], quote := "shall be subject to §§ 26.31(c)(1)" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.4», "h/i", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.4», "h/i/1", some 37⟩, rules := [{ kind := .exemption, who := "offsite service providers called on to provide FFD services", what := "not subject to FFD program under Part 26", quote := "are not subject to an FFD" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.4», "h/i/2", some 38⟩, rules := [{ kind := .exemption, who := "NRC employees, law enforcement, and emergency personnel responding onsite", what := "not subject to FFD program under Part 26", quote := "are not subject to an FFD" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.4», "h/i/3", some 39⟩, rules := [{ kind := .exemption, who := "SSNM transporter personnel subject to DOT random testing programs", what := "not subject to FFD program under Part 26", quote := "are not subject to an FFD" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.4», "h/i/4", some 40⟩, rules := [{ kind := .exemption, who := "personnel of FFD programs regulated by another Federal agency or State", what := "not subject to FFD program under Part 26", cond := ["not employed by licensee and workplace offsite"], refs := [⟨UsLaw.Cfr.T10.«s26.4», "j", some 41⟩, ⟨UsLaw.Cfr.T10.«s26.31», "b/2", some 10⟩, ⟨UsLaw.Cfr.T10.«s26.405», "e", some 14⟩], quote := "are not subject to an FFD" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.4», "j", some 41⟩, rules := [{ kind := .exemption, who := "individuals subject to other Federal or State programs", what := "covered only by FFD elements not included in other program", cond := ["conditions (1) through (5) are met"], refs := [⟨UsLaw.Cfr.T10.«s26.4», "j/1", some 42⟩, ⟨UsLaw.Cfr.T10.«s26.4», "j/2", some 43⟩, ⟨UsLaw.Cfr.T10.«s26.4», "j/3", some 44⟩, ⟨UsLaw.Cfr.T10.«s26.4», "j/4", some 45⟩, ⟨UsLaw.Cfr.T10.«s26.4», "j/5", some 46⟩], quote := "need be covered by only those" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.4», "j/1", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.4», "j/2", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.4», "j/3", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.4», "j/4", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.4», "j/5", some 46⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46] }
-
-noncomputable def c_s26_401 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.401»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.401», "a", some 0⟩, rules := [{ kind := .permission, who := "licensee", what := "implement Subpart K FFD program", refs := [⟨UsLaw.Cfr.T10.«s26.3», "c", some 2⟩, ⟨UsLaw.Cfr.T10.«s26.4», "f", some 28⟩], quote := "may establish, implement, and maintain" },
-        { kind := .duty, who := "licensee", what := "subject individuals to subparts A-H, N, O", cond := ["not electing subpart K FFD program"], refs := [⟨UsLaw.Cfr.T10.«s26.3», "c", some 2⟩, ⟨UsLaw.Cfr.T10.«s26.4», "f", some 28⟩], quote := "shall be subject to an FFD" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.401», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "submit FFD program description with application", quote := "shall submit a description of the" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.401», "c", some 2⟩, rules := [{ kind := .effect, who := "licensee", what := "not prohibited from applying full Part 26", refs := [⟨UsLaw.Cfr.T10.«s26.3», "c", some 2⟩, ⟨UsLaw.Cfr.T10.«s26.4», "f", some 28⟩], quote := "Nothing in this subpart prohibits the" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s26_403 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.403»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.403», "a", some 0⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "provide clear written FFD policy statement to subject individuals", quote := "shall ensure that a clear, concise, written" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.403», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.403», "b/1", some 2⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "maintain procedures addressing testing methods, privacy, integrity, and validity", quote := "develop, implement, and maintain written procedures" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.403», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.403», "b/2/i", some 4⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "maintain procedures addressing actions when individuals involved in illegal drugs", quote := "immediate and followup actions that will be taken" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.403», "b/2/ii", some 5⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "maintain procedures addressing actions when individuals consume excess alcohol", quote := "immediate and followup actions that will be taken" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.403», "b/2/iii", some 6⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "maintain procedures addressing actions when individuals attempt test subversion", quote := "immediate and followup actions that will be taken" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.403», "b/2/iv", some 7⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "maintain procedures addressing actions when individuals refuse specimen analysis", quote := "immediate and followup actions that will be taken" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.403», "b/2/v", some 8⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "maintain procedures addressing actions when individuals face drug legal action", quote := "immediate and followup actions that will be taken" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.403», "b/3", some 9⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "maintain procedures for concerns regarding drug use, alcohol, or impairment", quote := "process to be followed if an individual's behavior" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s26_405 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.405»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.405», "a", some 0⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "perform drug and alcohol testing complying with section requirements", quote := "shall perform drug and alcohol testing that complies" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.405», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.405», "b/1", some 2⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "administer random testing ensuring unpredictable specimen collection time periods", cond := ["licensee or other entity elects random testing"], refs := [⟨UsLaw.Cfr.T10.«s26.4», "f", some 28⟩], quote := "Be administered in a manner that provides" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.405», "b/2", some 3⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "require selected individuals report to collection site promptly", cond := ["licensee or other entity elects random testing"], refs := [⟨UsLaw.Cfr.T10.«s26.4», "f", some 28⟩], quote := "Require individuals who are selected for random" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.405», "b/3", some 4⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "ensure equal selection probability for subject population on given day", cond := ["licensee or other entity elects random testing"], refs := [⟨UsLaw.Cfr.T10.«s26.4», "f", some 28⟩], quote := "Ensure that all individuals in the population" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.405», "b/4", some 5⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "provide immediate eligibility for another random test after completing test", cond := ["licensee or other entity elects random testing"], refs := [⟨UsLaw.Cfr.T10.«s26.4», "f", some 28⟩], quote := "Provide that an individual completing a test" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.405», "c", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.405», "c/1", some 7⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "test individuals before assignment to safety- or security-related SSC construction", refs := [⟨UsLaw.Cfr.T10.«s26.4», "f", some 28⟩], quote := "Pre-assignment. Before assignment to construct or direct" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.405», "c/2", some 8⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "test individuals for-cause upon observed behavior, condition, or credible information", refs := [⟨UsLaw.Cfr.T10.«s26.4», "f", some 28⟩, ⟨UsLaw.Cfr.T10.«s26.5», "", none⟩], quote := "For-cause. In response to an individual's observed" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.405», "c/3", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.405», "c/3/i", some 10⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "test human error committer post-accident resulting in recordable illness/injury", refs := [⟨UsLaw.Cfr.T10.«s26.4», "f", some 28⟩, ⟨UsLaw.Cfr.T29.«s1904.7», "", none⟩], quote := "The individual(s) who committed the human error(s)" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.405», "c/3/ii", some 11⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "test human error committer post-accident resulting in significant SSC damage", refs := [⟨UsLaw.Cfr.T10.«s26.4», "f", some 28⟩], quote := "Significant damage, during construction, to any" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.405», "c/4", some 12⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "test individuals under followup plan verifying continued abstinence", refs := [⟨UsLaw.Cfr.T10.«s26.4», "f", some 28⟩], quote := "Followup. As part of a followup plan" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.405», "d", some 13⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "test specimens for specified drugs and alcohol, and test urine validity", quote := "At a minimum, licensees and other entities" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.405», "e", some 14⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "protect donor privacy, specimen integrity, and implement quality controls", quote := "must protect the donor's privacy and the integrity" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.405», "f", some 15⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "perform drug and validity urine testing at HHS-certified laboratory", exc := ["validity screening and initial tests at licensee facilities"], quote := "must be performed in a laboratory that is certified" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.405», "g", some 16⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "provide MRO review of non-negative test results before suitability reporting", refs := [⟨UsLaw.Cfr.T10.«s26.419», "", none⟩], quote := "shall provide for an MRO review of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s26_406 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.406»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.406», "a", some 0⟩, rules := [{ kind := .effect, who := "§ 26.406", what := "section applies only if random testing under § 26.405(b) not elected", refs := [⟨UsLaw.Cfr.T10.«s26.4», "f", some 28⟩, ⟨UsLaw.Cfr.T10.«s26.405», "b", some 1⟩], quote := "apply only if a licensee or other entity does" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.406», "b", some 1⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "implement fitness monitoring program deterring and detecting substance abuse and impairment", quote := "shall implement a fitness monitoring program to deter" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.406», "c", some 2⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "establish monitor procedures and train monitors to implement program", refs := [⟨UsLaw.Cfr.T10.«s26.406», "b", some 1⟩], quote := "shall establish procedures that monitors shall follow" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.406», "d", some 3⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "monitor fitness of specified individuals effectively during safety/security SSC construction", refs := [⟨UsLaw.Cfr.T10.«s26.4», "f", some 28⟩], quote := "shall ensure that the fitness of individuals specified" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s26_407 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.407»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.407», "", none⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "ensure behavioral observation during safety- or security-related SSC construction", exc := ["licensee or other entity implemented fitness monitoring program under § 26.406"], refs := [⟨UsLaw.Cfr.T10.«s26.4», "f", some 28⟩, ⟨UsLaw.Cfr.T10.«s26.406», "", none⟩], quote := "shall ensure that these individuals are subject to" }] }],
-    worded := [none] }
-
-noncomputable def c_s26_409 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.409»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.409», "", none⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "establish sanctions prohibiting SSC construction assignment for FFD policy violations", exc := ["individual determined not to pose risk to public health/safety/security"], refs := [⟨UsLaw.Cfr.T10.«s26.4», "f", some 28⟩], quote := "shall establish sanctions for FFD policy violations that" }] }],
-    worded := [none] }
-
-noncomputable def c_s26_41 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.41»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.41», "a", some 0⟩, rules := [{ kind := .duty, who := "licensee and other entity subject to this subpart", what := "maintain responsibility for continuing effectiveness of FFD program", quote := "is responsible for the continuing effectiveness" },
-        { kind := .duty, who := "licensee and other entity subject to this subpart", what := "ensure programs audited and corrective actions taken", quote := "shall ensure that these programs are" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.41», "b", some 1⟩, rules := [{ kind := .duty, who := "licensee and other entity subject to this subpart", what := "ensure entire FFD program audited nominally every 24 months", amt := "at least every 24 months", quote := "shall ensure that the entire FFD" },
-        { kind := .duty, who := "licensees and other entities", what := "determine frequency, scope, depth of additional auditing activities", quote := "are responsible for determining the appropriate" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.41», "c/1", some 3⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "audit offsite C/V services and HHS-certified laboratories", amt := "nominal 12-month frequency", quote := "must be audited on a nominal" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.41», "c/2", some 4⟩, rules := [{ kind := .exemption, who := "licensees and other entities subject to this subpart", what := "duplicate areas inspected in recent HHS certification inspection", quote := "need not duplicate areas inspected in" },
-        { kind := .duty, who := "licensee and other entity", what := "review HHS certification inspection records to identify unaddressed areas", quote := "shall review the HHS certification inspection" },
-        { kind := .duty, who := "licensee or other entity", what := "ensure unaddressed areas are audited nominally every 12 months", amt := "nominal 12-month frequency", quote := "shall ensure that any such areas" },
-        { kind := .exemption, who := "licensees and other entities", what := "audit non-routinely involved FFD service providers", quote := "need not audit organizations and professionals" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.41», "d/1", some 6⟩, rules := [{ kind := .duty, who := "contracts with C/Vs and HHS-certified laboratories", what := "reserve right to audit and review relevant documentation", quote := "must reserve the right to audit" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.41», "d/2", some 7⟩, rules := [{ kind := .duty, who := "contracts with C/Vs and HHS-certified laboratories", what := "permit obtaining and taking away needed documents and data", quote := "must also permit the licensee or" },
-        { kind := .permission, who := "HHS-certified laboratory", what := "reasonably limit use and dissemination of copied documents", quote := "may reasonably limit the use and" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.41», "d/3", some 8⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "ensure completion of pre-award inspections or audits of laboratory", exc := ["paragraph (g)(5) applies"], when := "before awarding contract", refs := [⟨UsLaw.Cfr.T10.«s26.41», "g/5", some 16⟩], quote := "shall ensure completion of pre-award inspections" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.41», "e", some 9⟩, rules := [{ kind := .duty, who := "audits", what := "focus on effectiveness and be conducted by qualified individuals", quote := "Audits must focus on the effectiveness" },
-        { kind := .duty, who := "individuals performing audit", what := "be independent from FFD management and implementing personnel", quote := "shall be independent from both the" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.41», "f", some 10⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "document audit results and report to senior management", quote := "must be documented and reported to" },
-        { kind := .duty, who := "audit report", what := "identify adverse conditions, causes, and recommended corrective actions", quote := "Each audit report must identify conditions" },
-        { kind := .duty, who := "licensee or other entity", what := "review findings, take corrective actions, and document resolution", quote := "shall review the audit findings and" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.41», "g", some 11⟩, rules := [{ kind := .permission, who := "licensees and other entities", what := "jointly conduct audits or accept audits conducted by others", cond := ["audit addresses obtained services"], quote := "may jointly conduct audits, or may" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.41», "g/1", some 12⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "review audit records to identify uncovered areas", quote := "shall review audit records and reports" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.41», "g/2", some 13⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "ensure unaddressed relied-upon elements and services are audited", quote := "shall ensure that FFD program elements" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.41», "g/3", some 14⟩, rules := [{ kind := .exemption, who := "sharing licensees and other entities", what := "re-audit same C/V or laboratory for same period", quote := "need not re-audit the same C/V" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.41», "g/4", some 15⟩, rules := [{ kind := .duty, who := "sharing licensee and other entity", what := "maintain copy of shared audit and HHS inspection records", quote := "shall maintain a copy of the" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.41», "g/5", some 16⟩, rules := [{ kind := .permission, who := "licensee or other entity", what := "use another HHS-certified laboratory audited within past 12 months", cond := ["laboratory loses certification in whole or part"], when := "immediately", amt := "within past 12 months", quote := "is permitted to immediately use another" },
-        { kind := .duty, who := "licensee or other entity", what := "ensure audit of areas not audited within past 12 months", when := "within 3 months after change", amt := "3 months", quote := "shall ensure that an audit is" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s26_411 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.411»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.411», "a", some 0⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "establish files and procedures protecting personal information with highest privacy", quote := "shall establish and maintain a system of files" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.411», "b", some 1⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "obtain signed consent before disclosing personal information", exc := ["disclosure to entities in § 26.37(b) or review decisionmakers"], refs := [⟨UsLaw.Cfr.T10.«s26.37», "b/1", some 2⟩, ⟨UsLaw.Cfr.T10.«s26.37», "b/2", some 3⟩, ⟨UsLaw.Cfr.T10.«s26.37», "b/3", some 4⟩, ⟨UsLaw.Cfr.T10.«s26.37», "b/4", some 5⟩, ⟨UsLaw.Cfr.T10.«s26.37», "b/5", some 6⟩, ⟨UsLaw.Cfr.T10.«s26.37», "b/6", some 7⟩, ⟨UsLaw.Cfr.T10.«s26.37», "b/8", some 9⟩, ⟨UsLaw.Cfr.T10.«s26.413», "", none⟩], quote := "shall obtain a signed consent that authorizes the" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s26_413 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.413»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.413», "", none⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "establish procedures for objective, impartial review of FFD policy violations", refs := [⟨UsLaw.Cfr.T10.«s26.4», "f", some 28⟩], quote := "shall establish and implement procedures for the review" }] }],
-    worded := [none] }
-
-noncomputable def c_s26_415 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.415»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.415», "a", some 0⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "ensure audits performed to assure continuing effectiveness of FFD program", quote := "shall ensure that audits are performed to assure" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.415», "b", some 1⟩, rules := [{ kind := .duty, who := "licensee and other entity", what := "ensure audits conducted at necessary frequency and corrective actions taken", quote := "shall ensure that these programs are audited at" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.415», "c", some 2⟩, rules := [{ kind := .exemption, who := "licensees and other entities", what := "need not audit HHS-certified labs or DOT Part 40 compliant services", quote := "need not audit HHS-certified laboratories or the" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s26_417 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.417»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.417», "a", some 0⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "maintain administration records available for NRC inspection and legal proceedings", quote := "shall ensure that records pertaining to the administration" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.417», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.417», "b/1", some 2⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "report intentional integrity compromises or programmatic failures to NRC within 24 hours", when := "within 24 hours after discovery", refs := [⟨UsLaw.Cfr.T10.«s73.1200», "", none⟩], quote := "Reports to the NRC Operations Center by telephone" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.417», "b/2", some 3⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "make annual program performance reports for the FFD program", quote := "Annual program performance reports for the FFD program." }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s26_419 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.419»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.419», "", none⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "maintain procedures for evaluating suitability and fitness before assigning SSC construction", quote := "shall develop, implement, and maintain procedures for" }] }],
-    worded := [none] }
-
-noncomputable def c_s26_5 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.5», "", none⟩, rules := [{ kind := .definition, who := "acute fatigue", what := "fatigue from causes occurring within the past 24 hours", quote := "fatigue from causes (e.g., restricted sleep" },
-        { kind := .definition, who := "adulterated specimen", what := "urine specimen altered as shown by abnormal or foreign constituents", quote := "urine specimen that has been altered, as" },
-        { kind := .definition, who := "alertness", what := "ability to remain awake and sustain attention", quote := "ability to remain awake and sustain attention" },
-        { kind := .definition, who := "aliquot", what := "portion of a specimen used for testing", quote := "portion of a specimen that is used" },
-        { kind := .definition, who := "analytical run", what := "process of testing urine specimens for validity or drugs", quote := "process of testing a group of urine" },
-        { kind := .definition, who := "authorization", what := "determination that individual met requirements for access or duties", refs := [⟨UsLaw.Cfr.T10.«s26.3», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.4», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s26.4», "b", some 6⟩, ⟨UsLaw.Cfr.T10.«s26.4», "c", some 7⟩, ⟨UsLaw.Cfr.T10.«s26.4», "d", some 8⟩, ⟨UsLaw.Cfr.T10.«s26.4», "e", some 14⟩, ⟨UsLaw.Cfr.T10.«s26.4», "f", some 28⟩, ⟨UsLaw.Cfr.T10.«s26.4», "g", some 29⟩], quote := "individual has met the requirements of this" },
-        { kind := .definition, who := "best effort", what := "documented actions taken to obtain suitable inquiry and employment information", quote := "documented actions that a licensee or other" },
-        { kind := .definition, who := "biological marker", what := "endogenous substance used to validate biological specimen donor", scope := "/us/cfr/t10/pt26/subptM", quote := "endogenous substance that is used to validate" },
-        { kind := .definition, who := "blood alcohol concentration", what := "mass of alcohol in a volume of blood", quote := "mass of alcohol in a volume of" },
-        { kind := .definition, who := "calibrator", what := "solution of known concentration used to define expected outcomes", quote := "solution of known concentration in the appropriate" },
-        { kind := .definition, who := "cancelled test", what := "test result reported by MRO when specimen invalid or rejected", refs := [⟨UsLaw.Cfr.T10.«s26.91», "", none⟩], quote := "test result reported by the MRO to" },
-        { kind := .definition, who := "carryover", what := "effect when test result affected by preceding sample or specimen", quote := "effect that occurs when a test result" },
-        { kind := .definition, who := "Category IA material", what := "SSNM directly usable in manufacture of nuclear explosive device", exc := ["1", "2", "3"], quote := "SSNM that is directly usable in the" },
-        { kind := .definition, who := "Certifying Scientist", what := "individual at HHS-certified laboratory responsible for verifying custody and reliability", quote := "" },
-        { kind := .definition, who := "chain of custody", what := "procedures to account for specimen integrity by tracking handling", quote := "" },
-        { kind := .definition, who := "change", what := "action resulting in modification of, addition to, or removal", scope := "/us/cfr/t10/s26.603/e", quote := "" },
-        { kind := .definition, who := "circadian variation in alertness and performance", what := "alertness and cognitive or motor changes cycling over 24 hours", quote := "" },
-        { kind := .definition, who := "collection site", what := "designated place where individuals present themselves to provide specimens", quote := "" },
-        { kind := .definition, who := "collector", what := "person trained in collection procedures who assists donor and receives specimen", scope := "/us/cfr/t10/pt26/subptE", quote := "" },
-        { kind := .definition, who := "Commission", what := "Nuclear Regulatory Commission or its duly authorized representatives", quote := "" },
-        { kind := .definition, who := "confirmatory drug or alcohol test", what := "second analytical procedure identifying presence of alcohol, drug, or metabolite", quote := "" },
-        { kind := .definition, who := "confirmatory validity test", what := "second test on different aliquot supporting validity test result", quote := "" },
-        { kind := .definition, who := "confirmed test result", what := "test result demonstrating drug or alcohol violation or testing subversion", quote := "" },
-        { kind := .definition, who := "Consortium/Third-party administrator", what := "contractor or vendor coordinating FFD program elements for licensees", refs := [⟨UsLaw.Cfr.T10.«s26.607», "b/2/vi", some 9⟩], quote := "" },
-        { kind := .definition, who := "constructing or construction activities", what := "tasks involved in building nuclear power plant at construction location", refs := [⟨UsLaw.Cfr.T10.«s26.3», "f", some 10⟩, ⟨UsLaw.Cfr.T10.«s53.020», "", none⟩], quote := "" },
-        { kind := .definition, who := "contractor/vendor", what := "company or individual not employed by entity providing work", refs := [⟨UsLaw.Cfr.T10.«s26.3», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s26.3», "b", some 1⟩, ⟨UsLaw.Cfr.T10.«s26.3», "c", some 2⟩, ⟨UsLaw.Cfr.T10.«s26.3», "f", some 10⟩], quote := "" },
-        { kind := .definition, who := "control", what := "sample used to evaluate whether procedure operates within tolerance", quote := "" },
-        { kind := .definition, who := "cumulative fatigue", what := "increase in fatigue over consecutive sleep-wake periods", quote := "" },
-        { kind := .definition, who := "cutoff level", what := "concentration or decision criteria for designating and reporting test results", quote := "" },
-        { kind := .definition, who := "dilute specimen", what := "urine specimen with creatinine and specific gravity lower than expected", quote := "" },
-        { kind := .definition, who := "directing", what := "exercise of control over work activity by directly involved individual", quote := "" },
-        { kind := .definition, who := "donor", what := "individual from whom a specimen is collected", quote := "" },
-        { kind := .definition, who := "Eight (8)-hour shift schedule", what := "schedule averaging not more than 9 hours per workday", amt := "9 hours", quote := "" },
-        { kind := .definition, who := "employment action", what := "change in job, removal, or mandated treatment plan for drugs/alcohol", quote := "" },
-        { kind := .definition, who := "fatigue", what := "degradation in cognitive and motor functioning resulting from inadequate rest", quote := "" },
-        { kind := .definition, who := "Federal custody and control form", what := "unexpired HHS-approved form published in Federal Register for specimen handling", quote := "" },
-        { kind := .definition, who := "formula quantity", what := "SSNM combination of 5000 grams or more computed by formula", amt := "5000 grams", quote := "" },
-        { kind := .definition, who := "HHS-certified laboratory", what := "laboratory certified to meet standards of HHS Guidelines", quote := "" },
-        { kind := .definition, who := "illegal drug", what := "any Schedule I to V drug unless used pursuant to prescription", refs := [⟨UsLaw.Usc.T21.«s812», "", none⟩], quote := "" },
-        { kind := .definition, who := "illicit substance", what := "substance causing impairment and possible addiction that is not illegal drug", quote := "" },
-        { kind := .definition, who := "increased threat condition", what := "increase in protective measure level promulgated by NRC Advisory", when := "previous 60 days", quote := "" },
-        { kind := .definition, who := "initial drug test", what := "test differentiating negative specimens from those requiring confirmatory testing", quote := "" },
-        { kind := .definition, who := "initial validity test", what := "first test determining whether specimen is adulterated, dilute, substituted, invalid", quote := "" },
-        { kind := .definition, who := "invalid result", what := "result reported by HHS-certified laboratory under § 26.161(f) when indeterminate", refs := [⟨UsLaw.Cfr.T10.«s26.161», "f", some 21⟩], quote := "" },
-        { kind := .definition, who := "legal action", what := "formal law enforcement or court action regarding drugs or alcohol", quote := "" },
-        { kind := .definition, who := "licensee testing facility", what := "drug and specimen validity testing facility operated by licensee", quote := "" },
-        { kind := .definition, who := "limit of detection", what := "lowest concentration of analyte reliably detectable by analytical procedure", quote := "" },
-        { kind := .definition, who := "limit of quantitation", what := "lowest concentration at which analyte identity and concentration accurately established", quote := "" },
-        { kind := .definition, who := "lot", what := "units manufactured from same starting materials within specified period", quote := "" },
-        { kind := .definition, who := "maintenance", what := "modification, surveillance, post-maintenance testing, and corrective and preventive maintenance", scope := "/us/cfr/t10/s26.4/a/4", quote := "" },
-        { kind := .definition, who := "Medical Review Officer", what := "licensed physician with training to interpret and evaluate test results", quote := "" },
-        { kind := .definition, who := "nominal", what := "limited flexibility of 25 percent permitted for recurring required deadline", amt := "25 percent", refs := [⟨UsLaw.Cfr.T10.«s26.29», "c/2", some 14⟩, ⟨UsLaw.Cfr.T10.«s26.41», "c/1", some 3⟩], quote := "" },
-        { kind := .definition, who := "other entity", what := "non-NRC-licensed organization subject to part under § 26.3(a)-(c), (f)", refs := [⟨UsLaw.Cfr.T10.«s26.3», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s26.3», "b", some 1⟩, ⟨UsLaw.Cfr.T10.«s26.3», "c", some 2⟩, ⟨UsLaw.Cfr.T10.«s26.3», "f", some 10⟩], quote := "" },
-        { kind := .definition, who := "oxidizing adulterant", what := "substance acting alone or in combination to oxidize drugs or metabolites", quote := "" },
-        { kind := .definition, who := "positive result", what := "drug or alcohol test result equal to or exceeding cutoff", refs := [⟨UsLaw.Cfr.T10.«s26.163», "a/2", some 2⟩], quote := "" },
-        { kind := .definition, who := "potentially disqualifying FFD information", what := "information demonstrating FFD policy violation, drug/alcohol acts, or subversion", refs := [⟨UsLaw.Cfr.T10.«s26.35», "c/2", some 4⟩, ⟨UsLaw.Cfr.T10.«s26.63», "d", some 9⟩, ⟨UsLaw.Cfr.T10.«s26.65», "g", some 21⟩, ⟨UsLaw.Cfr.T10.«s26.67», "c", some 4⟩, ⟨UsLaw.Cfr.T10.«s26.69», "f", some 33⟩, ⟨UsLaw.Cfr.T10.«s26.75», "b", some 1⟩, ⟨UsLaw.Cfr.T10.«s26.75», "c", some 2⟩, ⟨UsLaw.Cfr.T10.«s26.75», "d", some 3⟩, ⟨UsLaw.Cfr.T10.«s26.75», "e", some 4⟩, ⟨UsLaw.Cfr.T10.«s26.5», "4", some 3⟩, ⟨UsLaw.Cfr.T10.«s26.5», "5", some 4⟩, ⟨UsLaw.Cfr.T10.«s26.5», "6", some 5⟩, ⟨UsLaw.Cfr.T10.«s26.5», "7", some 6⟩, ⟨UsLaw.Cfr.T10.«s26.5», "8", some 7⟩], quote := "" },
-        { kind := .definition, who := "protected area", what := "area encompassed by physical barriers and to which access is controlled", quote := "" },
-        { kind := .definition, who := "quality control sample", what := "sample used to evaluate whether analytical procedure operates within tolerance", quote := "" },
-        { kind := .definition, who := "questionable validity", what := "validity screening or initial validity test results indicating potential tampering", quote := "" },
-        { kind := .definition, who := "reduction in FFD program effectiveness", what := "change reducing ability to satisfy site-specific FFD program performance", scope := "/us/cfr/t10/pt26/subptM", quote := "" },
-        { kind := .definition, who := "rejected for testing", what := "result reported to MRO when no tests can be performed", quote := "" },
-        { kind := .definition, who := "Responsible Person", what := "person at HHS-certified laboratory assuming responsibility for day-to-day management", quote := "" },
-        { kind := .definition, who := "reviewing official", what := "designated employee responsible for evaluating potentially disqualifying FFD information", refs := [⟨UsLaw.Cfr.T10.«s26.3», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s26.3», "b", some 1⟩, ⟨UsLaw.Cfr.T10.«s26.3», "c", some 2⟩, ⟨UsLaw.Cfr.T10.«s26.3», "f", some 10⟩, ⟨UsLaw.Cfr.T10.«s26.189», "", none⟩], quote := "" },
-        { kind := .definition, who := "safety-related structures, systems, and components", what := "SSCs relied on during and following design-basis events", refs := [⟨UsLaw.Cfr.T10.«s26.3», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s26.3», "b", some 1⟩, ⟨UsLaw.Cfr.T10.«s26.3», "c", some 2⟩, ⟨UsLaw.Cfr.T10.«s26.3», "d", some 8⟩, ⟨UsLaw.Cfr.T10.«s26.3», "f", some 10⟩, ⟨UsLaw.Cfr.T10.«s50.34», "a/1", some 1⟩, ⟨UsLaw.Cfr.T10.«s53.020», "", none⟩], quote := "" },
-        { kind := .definition, who := "security-related SSCs", what := "SSCs relied on to implement physical security and safeguards plans", refs := [⟨UsLaw.Cfr.T10.«s26.3», "c/1", some 3⟩, ⟨UsLaw.Cfr.T10.«s26.3», "c/2", some 4⟩, ⟨UsLaw.Cfr.T10.«s26.3», "c/3", some 5⟩, ⟨UsLaw.Cfr.T10.«s26.3», "c/4", some 6⟩, ⟨UsLaw.Cfr.T10.«s26.3», "c/5", some 7⟩, ⟨UsLaw.Cfr.T10.«s26.3», "d", some 8⟩, ⟨UsLaw.Cfr.T10.«s26.3», "f", some 10⟩], quote := "" },
-        { kind := .definition, who := "shift cycle", what := "series of consecutive work shifts and days off repeating regularly", quote := "" },
-        { kind := .definition, who := "special nuclear material", what := "definition given in 10 CFR 70.4", refs := [⟨UsLaw.Cfr.T10.«s70.4», "", none⟩], quote := "" },
-        { kind := .definition, who := "standard", what := "reference material of known purity or known concentration solution", quote := "" },
-        { kind := .definition, who := "strategic special nuclear material", what := "uranium-235 enriched to 20 percent or more, uranium-233, or plutonium", amt := "20 percent", quote := "" },
-        { kind := .definition, who := "substance abuse", what := "use, sale, or possession of illegal drugs or abuse of drugs/alcohol", quote := "" },
-        { kind := .definition, who := "substituted specimen", what := "specimen submitted in place of urine with abnormal creatinine/gravity values", quote := "" },
-        { kind := .definition, who := "subversion and subvert the testing process", what := "willful act to avoid testing or cause inaccurate test result", quote := "" },
-        { kind := .definition, who := "supervises or manages", what := "exercise of control over work activity without direct execution", quote := "" },
-        { kind := .definition, who := "Ten (10)-hour shift schedule", what := "schedule averaging more than 9 but not over 11 hours", amt := "9 hours, 11 hours", quote := "" },
-        { kind := .definition, who := "transporter", what := "general licensee authorized to possess formula quantities of SSNM in carriage", quote := "" },
-        { kind := .definition, who := "Twelve (12)-hour shift schedule", what := "schedule averaging more than 11 but not over 12 hours", amt := "11 hours, 12 hours", quote := "" },
-        { kind := .definition, who := "unit outage", what := "reactor unit disconnected from electrical grid or regular operating loads", quote := "" },
-        { kind := .definition, who := "validity screening test", what := "test determining need for initial validity testing by visual or machine", quote := "" },
-        { kind := .definition, who := "validity screening test lot", what := "group of validity screening tests made from same starting material", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.5», "1", some 0⟩, rules := [{ kind := .definition, who := "Category IA material exclusion", what := "dimensions large enough to preclude hiding item on individual", amt := "2 meters, 1 meter, 25 centimeters", quote := "dimensions are large enough (at least 2" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.5», "2", some 1⟩, rules := [{ kind := .definition, who := "Category IA material exclusion", what := "encapsulated item total weight cannot be carried inconspicuously by one person", amt := "50 kilograms", quote := "total weight of an encapsulated item of" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.5», "3", some 2⟩, rules := [{ kind := .definition, who := "Category IA material exclusion", what := "container quantity requires protracted diversions to accumulate 5 formula kilograms", amt := "0.05 formula kilograms, 5 formula kilograms", quote := "quantity of SSNM (less than 0.05" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.5», "4", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.5», "5", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.5», "6", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.5», "7", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.5», "8", some 7⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s26_51 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.51»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.51», "", none⟩, rules := [{ kind := .effect, who := "requirements in this subpart", what := "apply to specified entities, individuals, and electing programs", refs := [⟨UsLaw.Cfr.T10.«s26.3», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.4», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.605», "", none⟩], quote := "The requirements in this subpart apply" }] }],
-    worded := [none] }
-
-noncomputable def c_s26_53 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.53»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.53», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.53», "a", some 0⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "ensure subpart requirements met before granting authorization", quote := "shall ensure that the requirements in" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.53», "b", some 1⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "implement requirements based on total days authorization interrupted", quote := "shall implement the requirements for either" },
-        { kind := .duty, who := "licensees and other entities", what := "implement applicable requirements in § 26.69", cond := ["potentially disqualifying FFD information disclosed or discovered"], refs := [⟨UsLaw.Cfr.T10.«s26.69», "", none⟩], quote := "shall implement the applicable requirements in" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.53», "c", some 2⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "ensure individual met training requirements before granting authorization", when := "before granting authorization", refs := [⟨UsLaw.Cfr.T10.«s26.29», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.203», "c", some 9⟩], quote := "shall ensure that an individual has" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.53», "d", some 3⟩, rules := [{ kind := .permission, who := "licensees and other entities", what := "rely on transferring FFD program to satisfy requirements", quote := "may rely on the transferring FFD" },
-        { kind := .permission, who := "individual maintaining authorization", what := "maintain authorization under receiving, transferring, or combined programs", quote := "may maintain his or her authorization" },
-        { kind := .duty, who := "receiving FFD program", what := "ensure transferring program elements remain current", quote := "shall ensure that the program elements" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.53», "e", some 4⟩, rules := [{ kind := .permission, who := "licensees and other entities in § 26.3(a)-(c) and (f)", what := "rely on C/V FFD program or elements", cond := ["C/V program or elements meet part requirements"], refs := [⟨UsLaw.Cfr.T10.«s26.3», "", none⟩], quote := "may also rely on a C/V's" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.53», "e/1", some 5⟩, rules := [{ kind := .permission, who := "C/V's FFD program", what := "grant and maintain individual's authorization under C/V program", refs := [⟨UsLaw.Cfr.T10.«s26.5», "", none⟩], quote := "may grant and maintain an individual's" },
-        { kind := .power, who := "licensee or other entity in § 26.3(a)-(c) and (f)", what := "grant or maintain specified access or duties authorization", refs := [⟨UsLaw.Cfr.T10.«s26.4», "", none⟩], quote := "only a licensee or other entity" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.53», "e/2", some 6⟩, rules := [{ kind := .duty, who := "C/V", what := "inform affected licensee or entity of denial or termination", cond := ["C/V denies or unfavorably terminates authorization of performing individual"], refs := [⟨UsLaw.Cfr.T10.«s26.4», "", none⟩], quote := "then the C/V shall inform" },
-        { kind := .duty, who := "licensee or other entity", what := "deny or terminate authorization immediately or implement § 26.69", when := "on day information received from C/V", refs := [⟨UsLaw.Cfr.T10.«s26.69», "", none⟩], quote := "shall deny or unfavorably terminate" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.53», "e/3", some 7⟩, rules := [{ kind := .permission, who := "licensee or other entity in § 26.3(a)-(c) and (f)", what := "grant and maintain authorization for individual under C/V program", refs := [⟨UsLaw.Cfr.T10.«s26.4», "", none⟩], quote := "may grant authorization to the individual" },
-        { kind := .duty, who := "receiving licensee's or entity's FFD program", what := "ensure C/V program elements remain current", quote := "shall ensure that the program elements" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.53», "f", some 8⟩, rules := [{ kind := .prohibition, who := "licensees and other entities", what := "rely on subpart K program elements", exc := ["construction FFD program elements satisfy applicable part requirements"], quote := "may not rely on that program" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.53», "g", some 9⟩, rules := [{ kind := .duty, who := "licensees and other entities in § 26.3(a), (c), (d), (f)", what := "identify program violations to relying licensees", refs := [⟨UsLaw.Cfr.T10.«s26.3», "", none⟩], quote := "shall identify any violation of any" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.53», "h", some 10⟩, rules := [{ kind := .prohibition, who := "licensees and other entities in § 26.3(a), (c), (d), (f)", what := "initiate actions under subpart without individual's written consent", refs := [⟨UsLaw.Cfr.T10.«s26.3», "", none⟩], quote := "may not initiate any actions under" },
-        { kind := .right, who := "individual", what := "withdraw written consent at any time", when := "at any time", quote := "may withdraw his or her consent" },
-        { kind := .prohibition, who := "licensee or other entity", what := "initiate unstarted authorization elements after consent withdrawn", cond := ["individual withdraws consent"], quote := "may not initiate any elements of" },
-        { kind := .duty, who := "licensee or other entity", what := "complete and document authorization elements in progress when consent withdrawn", cond := ["individual withdraws consent"], quote := "shall complete and document any elements" },
-        { kind := .duty, who := "licensee or other entity", what := "record application, withdrawal, reasons, and completed information", cond := ["individual withdraws consent"], quote := "shall record the individual's application for" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.53», "h/1", some 11⟩, rules := [{ kind := .duty, who := "licensee or other entity applied to", what := "inform individual that consent withdrawal withdraws application", quote := "Withdrawal of his or her consent" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.53», "h/2", some 12⟩, rules := [{ kind := .duty, who := "licensee or other entity applied to", what := "inform individual that other entities have access to withdrawal info", quote := "Other licensees and entities will have" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.53», "h/2/i", some 13⟩, rules := [{ kind := .duty, who := "licensees and other entities in § 26.3(a), (c), (d), (f)", what := "inform applicant in writing that specified actions warrant denial", refs := [⟨UsLaw.Cfr.T10.«s26.3», "", none⟩], quote := "shall inform, in writing, any" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.53», "h/3", some 14⟩, rules := [{ kind := .effect, who := "specified action", what := "constitute sufficient cause for denial or unfavorable termination", refs := [⟨UsLaw.Cfr.T10.«s26.53», "h/2/i", some 13⟩], quote := "Refusal to provide written consent for" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.53», "h/4", some 15⟩, rules := [{ kind := .effect, who := "specified action", what := "constitute sufficient cause for denial or unfavorable termination", refs := [⟨UsLaw.Cfr.T10.«s26.53», "h/2/i", some 13⟩, ⟨UsLaw.Cfr.T10.«s26.5», "", none⟩], quote := "Failure to report any legal actions" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s26_55 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.55»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.55», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.55», "a/1", some 1⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "obtain and review self-disclosure under § 26.61", when := "before granting initial authorization", refs := [⟨UsLaw.Cfr.T10.«s26.61», "", none⟩], quote := "A self-disclosure has been obtained" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.55», "a/2", some 2⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "complete suitable inquiry under § 26.63", when := "before granting initial authorization", refs := [⟨UsLaw.Cfr.T10.«s26.63», "", none⟩], quote := "A suitable inquiry has been completed" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.55», "a/3", some 3⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "subject individual to pre-access drug and alcohol testing", when := "before granting initial authorization", refs := [⟨UsLaw.Cfr.T10.«s26.65», "", none⟩], quote := "The individual has been subject to" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.55», "a/4", some 4⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "subject individual to random drug and alcohol testing", when := "before granting initial authorization", refs := [⟨UsLaw.Cfr.T10.«s26.67», "", none⟩], quote := "The individual is subject to random" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.55», "b", some 5⟩, rules := [{ kind := .prohibition, who := "licensee or other entity", what := "grant authorization if potentially disqualifying FFD information disclosed", exc := ["granted under § 26.69"], refs := [⟨UsLaw.Cfr.T10.«s26.69», "", none⟩], quote := "may not grant authorization to the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s26_57 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.57»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.57», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.57», "a/1", some 1⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "obtain and review self-disclosure under § 26.61", when := "before granting authorization update", refs := [⟨UsLaw.Cfr.T10.«s26.61», "", none⟩], quote := "A self-disclosure has been obtained" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.57», "a/2", some 2⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "complete suitable inquiry under § 26.63", when := "before granting authorization update", refs := [⟨UsLaw.Cfr.T10.«s26.63», "", none⟩], quote := "A suitable inquiry has been completed" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.57», "a/3", some 3⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "subject individual to pre-access drug and alcohol testing", when := "before granting authorization update", refs := [⟨UsLaw.Cfr.T10.«s26.65», "", none⟩], quote := "The individual has been subject to" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.57», "a/4", some 4⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "subject individual to random drug and alcohol testing", when := "before granting authorization update", refs := [⟨UsLaw.Cfr.T10.«s26.67», "", none⟩], quote := "The individual is subject to random" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.57», "b", some 5⟩, rules := [{ kind := .prohibition, who := "licensee or other entity", what := "grant authorization if potentially disqualifying FFD information disclosed", exc := ["granted under § 26.69"], refs := [⟨UsLaw.Cfr.T10.«s26.69», "", none⟩], quote := "may not grant authorization to the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s26_59 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.59»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.59», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.59», "a/1", some 1⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "obtain and review self-disclosure under § 26.61", when := "to grant authorization reinstatement", refs := [⟨UsLaw.Cfr.T10.«s26.61», "", none⟩], quote := "A self-disclosure has been obtained" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.59», "a/2", some 2⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "complete suitable inquiry within 5 business days of reinstatement", amt := "5 business days", refs := [⟨UsLaw.Cfr.T10.«s26.63», "", none⟩], quote := "A suitable inquiry has been completed" },
-        { kind := .permission, who := "licensee or other entity", what := "maintain authorization for additional 5 business days", cond := ["delay beyond control", "no disqualifying info in 5 years"], amt := "5 business days", quote := "may maintain the individual's authorization for" },
-        { kind := .duty, who := "licensee or other entity", what := "administratively withdraw authorization until suitable inquiry completed", cond := ["inquiry not completed within 10 business days"], amt := "10 business days", quote := "shall administratively withdraw the individual's" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.59», "a/3", some 3⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "subject individual to pre-access drug and alcohol testing", when := "to grant authorization reinstatement", refs := [⟨UsLaw.Cfr.T10.«s26.65», "", none⟩], quote := "The individual has been subject to" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.59», "a/4", some 4⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "subject individual to random drug and alcohol testing", when := "to grant authorization reinstatement", refs := [⟨UsLaw.Cfr.T10.«s26.67», "", none⟩], quote := "The individual is subject to random" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.59», "b", some 5⟩, rules := [{ kind := .prohibition, who := "licensee or other entity", what := "record administrative withdrawal as unfavorable termination or disclose it", cond := ["authorization administratively withdrawn under (a)(2)"], refs := [⟨UsLaw.Cfr.T10.«s26.59», "a/2", some 2⟩, ⟨UsLaw.Cfr.T10.«s26.63», "", none⟩], quote := "may not record the administrative action" },
-        { kind := .exemption, who := "individual", what := "disclose administrative withdrawal in self-disclosure requests", exc := ["authorization subsequently denied or terminated unfavorably"], quote := "may not be required to disclose" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.59», "c", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.59», "c/1", some 7⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "obtain and review self-disclosure under § 26.61", when := "before granting authorization reinstatement", refs := [⟨UsLaw.Cfr.T10.«s26.61», "", none⟩], quote := "A self-disclosure has been obtained" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.59», "c/2", some 8⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "subject individual to pre-access drug and alcohol testing", cond := ["authorization interrupted for more than 5 days"], amt := "more than 5 days", refs := [⟨UsLaw.Cfr.T10.«s26.65», "", none⟩], quote := "The individual has been subject to" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.59», "c/3", some 9⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "subject individual to random drug and alcohol testing", when := "before granting authorization reinstatement", refs := [⟨UsLaw.Cfr.T10.«s26.67», "", none⟩], quote := "The individual is subject to random" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.59», "d", some 10⟩, rules := [{ kind := .prohibition, who := "licensee or other entity", what := "grant authorization if potentially disqualifying FFD information disclosed", exc := ["granted under § 26.69"], refs := [⟨UsLaw.Cfr.T10.«s26.69», "", none⟩], quote := "may not grant authorization to the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s26_601 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.601»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.601», "a", some 0⟩, rules := [{ kind := .permission, who := "licensee or other entity in § 26.3(f)", what := "establish FFD program satisfying subpart requirements for specified individuals", refs := [⟨UsLaw.Cfr.T10.«s26.3», "f", some 10⟩, ⟨UsLaw.Cfr.T10.«s26.4», "", none⟩], quote := "may establish, implement, and maintain a fitness-for-duty" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.601», "b", some 1⟩, rules := [{ kind := .duty, who := "licensee or other entity in § 26.3(f)", what := "maintain FFD program under § 26.605(a) or (b)", cond := ["elects subpart FFD", "demonstrates compliance with § 73.100(a)(1)(i)"], refs := [⟨UsLaw.Cfr.T10.«s26.3», "f", some 10⟩, ⟨UsLaw.Cfr.T10.«s73.100», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T10.«s26.605», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s26.605», "b", some 26⟩], quote := "must establish, implement, and maintain an FFD program" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.601», "c", some 2⟩, rules := [{ kind := .duty, who := "licensee or other entity in § 26.3(f)", what := "maintain FFD program under § 26.605(a) and (b)", cond := ["elects subpart FFD", "lacks compliance with § 73.100(a)(1)(i)"], refs := [⟨UsLaw.Cfr.T10.«s26.3», "f", some 10⟩, ⟨UsLaw.Cfr.T10.«s73.100», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T10.«s26.605», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s26.605», "b", some 26⟩], quote := "must establish, implement, and maintain an FFD program" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s26_603 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.603»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.603», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.603», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "state in FSAR whether compliance with § 73.100(a)(1)(i) is demonstrated", refs := [⟨UsLaw.Cfr.T10.«s73.100», "a/1/i", some 2⟩], quote := "Whether the applicant demonstrates compliance with" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.603», "a/2", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "state in FSAR the applicable implementation provision for FFD program", refs := [⟨UsLaw.Cfr.T10.«s26.605», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s26.605», "b", some 26⟩], quote := "A statement whether the FFD program will" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.603», "a/3", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "discuss in FSAR FFD program applicability and offsite facility implementation", refs := [⟨UsLaw.Cfr.T10.«s26.4», "", none⟩], quote := "A discussion of the applicability of the FFD" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.603», "a/4", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "describe in FSAR testing, fitness determinations, facilities, specimens, and sanctions", quote := "A description of the drug and alcohol testing" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.603», "b", some 5⟩, rules := [{ kind := .duty, who := "licensees and other entities in § 26.3(f)", what := "maintain FFD program until certification docketing or ML expiration", refs := [⟨UsLaw.Cfr.T10.«s26.3», "f", some 10⟩, ⟨UsLaw.Cfr.T10.«s53.1070», "", none⟩], quote := "FFD program must be maintained until the" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.603», "c", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.603», "e/1", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.603», "e/1/i", some 9⟩, rules := [{ kind := .permission, who := "licensee or other entity", what := "make FFD program changes if retaining non-reduction effectiveness analysis", quote := "licensee or other entity may make changes" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.603», "e/1/ii", some 10⟩, rules := [{ kind := .permission, who := "licensee or other entity", what := "make FFD program changes if necessitated by rule, lab, or guidance changes", quote := "licensee or other entity may make changes" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.603», "e/2", some 11⟩, rules := [{ kind := .duty, who := "licensee or other entity desiring effectiveness-decreasing change", what := "implement mitigating strategy ensuring FFD program satisfies performance objectives", refs := [⟨UsLaw.Cfr.T10.«s26.23», "", none⟩], quote := "must implement a mitigating strategy so the FFD" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.603», "e/3", some 12⟩, rules := [{ kind := .prohibition, who := "licensee or other entity", what := "reduce minimum drug testing panel via change control process", exc := ["change involves phencyclidine"], refs := [⟨UsLaw.Cfr.T10.«s26.607», "c/1", some 18⟩, ⟨UsLaw.Cfr.T10.«s26.603», "e/1/ii", some 10⟩], quote := "change control process may not be used" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.603», "e/4", some 13⟩, rules := [{ kind := .duty, who := "licensee", what := "retain change record for at least 5 years and summarize in annual report", amt := "at least 5 years", refs := [⟨UsLaw.Cfr.T10.«s26.617», "b/2", some 3⟩, ⟨UsLaw.Cfr.T10.«s26.717», "", none⟩], quote := "licensee must retain a record of each change" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s26_605 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.605»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.605», "a/1", some 1⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "maintain FFD program under paragraph (a) before starting specified activities", refs := [⟨UsLaw.Cfr.T10.«s26.605», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T10.«s26.605», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T10.«s26.605», "a/1/iii", some 4⟩], quote := "must establish, implement, and maintain an FFD" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.605», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.605», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.605», "a/1/iii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.605», "a/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.605», "a/2/i", some 6⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "apply paragraph (a) FFD program to individuals described in § 26.4", refs := [⟨UsLaw.Cfr.T10.«s26.4», "", none⟩], quote := "Apply to those individuals described in § 26.4" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.605», "a/2/ii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.605», "a/2/ii/A", some 8⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "implement § 26.23 for performance objectives", refs := [⟨UsLaw.Cfr.T10.«s26.23», "", none⟩], quote := "Section 26.23, for performance objectives;" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.605», "a/2/ii/B", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.605», "a/2/ii/B/1", some 10⟩, rules := [{ kind := .duty, who := "licensee or other entity demonstrating § 73.100(a)(1)(i) compliance", what := "implement § 26.35 before fuel loading, reactor receipt, or security/safety work", refs := [⟨UsLaw.Cfr.T10.«s26.35», "", none⟩, ⟨UsLaw.Cfr.T10.«s73.100», "a/1/i", some 2⟩], quote := "Section 26.35, for employee assistance programs:" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.605», "a/2/ii/B/2", some 11⟩, rules := [{ kind := .duty, who := "licensee or other entity not demonstrating § 73.100(a)(1)(i) compliance", what := "implement § 26.35 before starting assembly or non-operational testing under ML", refs := [⟨UsLaw.Cfr.T10.«s26.35», "", none⟩, ⟨UsLaw.Cfr.T10.«s73.100», "a/1/i", some 2⟩], quote := "Section 26.35, for employee assistance programs:" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.605», "a/2/ii/C", some 12⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "implement § 26.603 for general provisions", refs := [⟨UsLaw.Cfr.T10.«s26.603», "", none⟩], quote := "Section 26.603, for general provisions;" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.605», "a/2/ii/D", some 13⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "implement § 26.606 for written policy and procedures", refs := [⟨UsLaw.Cfr.T10.«s26.606», "", none⟩], quote := "Section 26.606, for written policy and procedures;" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.605», "a/2/ii/E", some 14⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "implement § 26.607 for drug and alcohol testing", refs := [⟨UsLaw.Cfr.T10.«s26.607», "", none⟩], quote := "Section 26.607, for drug and alcohol testing;" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.605», "a/2/ii/F", some 15⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "implement § 26.608 for FFD program training", refs := [⟨UsLaw.Cfr.T10.«s26.608», "", none⟩], quote := "Section 26.608, for FFD program training;" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.605», "a/2/ii/G", some 16⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "implement § 26.609 for behavioral observation", refs := [⟨UsLaw.Cfr.T10.«s26.609», "", none⟩], quote := "Section 26.609, for behavioral observation;" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.605», "a/2/ii/H", some 17⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "implement § 26.610 for sanctions", refs := [⟨UsLaw.Cfr.T10.«s26.610», "", none⟩], quote := "Section 26.610, for sanctions;" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.605», "a/2/ii/I", some 18⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "implement § 26.611 for protection of information", refs := [⟨UsLaw.Cfr.T10.«s26.611», "", none⟩], quote := "Section 26.611, for protection of information;" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.605», "a/2/ii/J", some 19⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "implement § 26.613 for the appeals process", refs := [⟨UsLaw.Cfr.T10.«s26.613», "", none⟩], quote := "Section 26.613, for the appeals process;" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.605», "a/2/ii/K", some 20⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "implement § 26.615 for audits", refs := [⟨UsLaw.Cfr.T10.«s26.615», "", none⟩], quote := "Section 26.615, for audits;" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.605», "a/2/ii/L", some 21⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "implement § 26.617 for recordkeeping, reporting, and FFD program performance", refs := [⟨UsLaw.Cfr.T10.«s26.617», "", none⟩], quote := "Section 26.617, for recordkeeping, reporting, and" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.605», "a/2/ii/M", some 22⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "implement § 26.619 for suitability and fitness determinations", refs := [⟨UsLaw.Cfr.T10.«s26.619», "", none⟩], quote := "Section 26.619, for suitability and fitness" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.605», "a/2/ii/N", some 23⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "implement subpart A for administrative provisions", quote := "Subpart A, for administrative provisions;" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.605», "a/2/ii/O", some 24⟩, rules := [{ kind := .duty, who := "ML holder authorizing reactor assembly or non-operational testing", what := "implement subpart I for managing fatigue", quote := "Subpart I, for managing fatigue, in the" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.605», "a/2/ii/P", some 25⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "implement subpart O for inspections, violations, and penalties", quote := "Subpart O, for inspections, violations, and penalties." }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.605», "b/1", some 27⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "maintain FFD program under paragraph (b) before earliest specified occurrence", refs := [⟨UsLaw.Cfr.T10.«s26.605», "b/1/i", some 28⟩, ⟨UsLaw.Cfr.T10.«s26.605», "b/1/ii", some 29⟩, ⟨UsLaw.Cfr.T10.«s26.605», "b/1/iii", some 30⟩, ⟨UsLaw.Cfr.T10.«s73.100», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T10.«s26.5», "", none⟩], quote := "must establish, implement, and maintain an FFD" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.605», "b/1/i", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.605», "b/1/ii", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.605», "b/1/iii", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.605», "b/2", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.605», "b/2/i", some 32⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "apply paragraph (b) FFD program to individuals described in § 26.4", refs := [⟨UsLaw.Cfr.T10.«s26.4», "", none⟩], quote := "Apply to those individuals described in § 26.4" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.605», "b/2/ii", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.605», "b/2/ii/A", some 34⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "implement § 26.23 for performance objectives", refs := [⟨UsLaw.Cfr.T10.«s26.23», "", none⟩], quote := "Section 26.23, for performance objectives;" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.605», "b/2/ii/B", some 35⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "implement § 26.35 for employee assistance programs", refs := [⟨UsLaw.Cfr.T10.«s26.35», "", none⟩], quote := "Section 26.35, for employee assistance programs;" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.605», "b/2/ii/C", some 36⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "implement § 26.603 for general provisions", refs := [⟨UsLaw.Cfr.T10.«s26.603», "", none⟩], quote := "Section 26.603, for general provisions;" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.605», "b/2/ii/D", some 37⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "implement § 26.606 for written policy and procedures", refs := [⟨UsLaw.Cfr.T10.«s26.606», "", none⟩], quote := "Section 26.606, for written policy and procedures;" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.605», "b/2/ii/E", some 38⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "implement § 26.607 for drug and alcohol testing", refs := [⟨UsLaw.Cfr.T10.«s26.607», "", none⟩], quote := "Section 26.607, for drug and alcohol testing;" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.605», "b/2/ii/F", some 39⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "implement § 26.608 for FFD program training", refs := [⟨UsLaw.Cfr.T10.«s26.608», "", none⟩], quote := "Section 26.608, for FFD program training;" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.605», "b/2/ii/G", some 40⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "implement § 26.609 for behavioral observation", refs := [⟨UsLaw.Cfr.T10.«s26.609», "", none⟩], quote := "Section 26.609, for behavioral observation;" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.605», "b/2/ii/H", some 41⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "implement § 26.611 for protection of information", refs := [⟨UsLaw.Cfr.T10.«s26.611», "", none⟩], quote := "Section 26.611, for protection of information;" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.605», "b/2/ii/I", some 42⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "implement § 26.613 for the appeals process", refs := [⟨UsLaw.Cfr.T10.«s26.613», "", none⟩], quote := "Section 26.613, for the appeals process;" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.605», "b/2/ii/J", some 43⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "implement § 26.615 for audits", refs := [⟨UsLaw.Cfr.T10.«s26.615», "", none⟩], quote := "Section 26.615, for audits;" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.605», "b/2/ii/K", some 44⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "implement subpart A for administrative provisions", quote := "Subpart A, for administrative provisions;" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.605», "b/2/ii/L", some 45⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "implement subpart C for granting and maintaining authorization", quote := "Subpart C, for granting and maintaining" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.605», "b/2/ii/M", some 46⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "implement subpart D for management actions and sanctions", quote := "Subpart D, for management actions and" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.605», "b/2/ii/N", some 47⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "implement subpart H for policy violations and fitness", exc := ["using HHS Guidelines for MRO drug evaluation and fitness"], quote := "Subpart H, for determining fitness-for-duty Policy" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.605», "b/2/ii/O", some 48⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "implement subpart I for managing fatigue", quote := "Subpart I, for managing fatigue;" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.605», "b/2/ii/P", some 49⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "implement subpart N for recordkeeping and reporting requirements", quote := "Subpart N, for recordkeeping and reporting" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.605», "b/2/ii/Q", some 50⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "implement subpart O for inspections, violations, and penalties", quote := "Subpart O, for inspections, violations, and" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50] }
-
-noncomputable def c_s26_606 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.606»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.606», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.606», "a/1", some 1⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "provide written FFD policy statement to each subject individual", when := "before individual is subject to testing", quote := "A written FFD policy statement is provided" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.606», "a/2", some 2⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "describe performance objectives in § 26.23 in FFD policy", refs := [⟨UsLaw.Cfr.T10.«s26.23», "", none⟩], quote := "policy statement describes the performance objectives" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.606», "a/3", some 3⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "describe minimum days off or maximum average work hours", refs := [⟨UsLaw.Cfr.T10.«s26.205», "d/3", some 16⟩, ⟨UsLaw.Cfr.T10.«s26.205», "d/7", some 27⟩], quote := "describes the minimum days off requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.606», "a/4", some 4⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "write FFD policy statement in sufficient detail", refs := [⟨UsLaw.Cfr.T10.«s26.606», "b", some 8⟩], quote := "FFD policy statement must be written" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.606», "a/5", some 5⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "describe individual's reporting and notification responsibilities in FFD policy", quote := "describes the individual's responsibilities to report" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.606», "a/6", some 6⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "prohibit alcohol consumption within 5 hours preceding arrival", amt := "5 hours", quote := "prohibit the consumption of alcohol" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.606», "a/7", some 7⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "convey that 5-hour alcohol abstinence is a minimum", amt := "5 hours", quote := "convey that abstinence from alcohol for" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.606», "b", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.606», "b/1", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.606», "b/1/i", some 10⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "address collection, testing, shipping, and temporary storage methods", quote := "The methods and techniques to collect" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.606», "b/1/ii", some 11⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "address urine specimen volumes, split techniques, and acceptability", refs := [⟨UsLaw.Cfr.T10.«s26.111», "", none⟩], quote := "urine specimen volumes, techniques for split" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.606», "b/1/iii", some 12⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "address privacy protection, specimen integrity, and valid test results", quote := "Protecting the privacy of an individual" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.606», "b/1/iv", some 13⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "specify HHS Guideline revision and sections implemented", cond := ["electing to use HHS Guidelines"], quote := "If the licensee or other entity elects" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.606», "b/2", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.606», "b/2/i", some 15⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "address actions and procedures for illegal substance use, sale, possession", quote := "Have been involved in the use" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.606», "b/2/ii", some 16⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "address actions and procedures for impairment by substances or alcohol", quote := "Are impaired by any illegal substances" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.606», "b/2/iii", some 17⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "address actions and procedures for testing process subversion attempts", quote := "Attempted to subvert the testing process" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.606», "b/2/iv", some 18⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "address actions and procedures for refusal to test or follow instructions", quote := "Refused to provide a specimen" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.606», "b/2/v", some 19⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "address actions and procedures for legal action taken regarding substances", quote := "Had legal action taken relating to" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.606», "b/2/vi", some 20⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "address actions and procedures when individual cannot be trusted", quote := "Demonstrated character or actions indicating that" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.606», "b/2/vii", some 21⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "address actions and procedures for immediate hazards notified by EAP", refs := [⟨UsLaw.Cfr.T10.«s26.35», "c/2", some 4⟩], quote := "Have a condition or have taken actions" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.606», "b/3", some 22⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "address process when behavior or condition raises fitness concern", quote := "The process, including the duties and" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.606», "b/4", some 23⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "address operation and oversight of collection facility", quote := "Operation and oversight of any onsite" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.606», "b/5", some 24⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "address fatigue management requirements under § 26.202(b) and § 26.205(d)", refs := [⟨UsLaw.Cfr.T10.«s26.202», "b", some 1⟩, ⟨UsLaw.Cfr.T10.«s26.205», "d/3", some 16⟩, ⟨UsLaw.Cfr.T10.«s26.205», "d/7", some 27⟩], quote := "The fatigue management requirements in § 26.202(b)" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.606», "b/6", some 25⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "address measures to prevent subversion of tests", quote := "Measures to prevent subversion of drug" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
-
-noncomputable def c_s26_607 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.607»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "", none⟩, rules := [{ kind := .duty, who := "Licensees and other entities", what := "perform drug and alcohol testing complying with requirements", quote := "must perform drug and alcohol testing" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "a", some 0⟩, rules := [{ kind := .duty, who := "Licensees and other entities", what := "use split specimen collections of oral fluid or urine", refs := [⟨UsLaw.Cfr.T10.«s26.607», "b", some 1⟩], quote := "Split specimen collections of oral fluid" },
-        { kind := .duty, who := "Licensees and other entities", what := "obtain donor permission to test split specimen B", exc := ["ordered by MRO to resolve invalid result"], quote := "Testing of the split specimen" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Licensees and other entities", what := "conduct pre-access drug and alcohol test", when := "before performing roles or unescorted access", refs := [⟨UsLaw.Cfr.T10.«s26.4», "", none⟩], quote := "pre-access test must be conducted" },
-        { kind := .duty, who := "Licensees and other entities", what := "conduct pre-access test no more than 14 days before access", quote := "no more than 14 days before" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "b/2/i", some 4⟩, rules := [{ kind := .duty, who := "Licensees and other entities", what := "administer random testing ensuring unpredictable collection times", quote := "provides reasonable assurance that individuals" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "b/2/ii", some 5⟩, rules := [{ kind := .duty, who := "Licensees and other entities", what := "require individuals selected for random testing to report promptly", quote := "Require individuals who are selected" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "b/2/iii", some 6⟩, rules := [{ kind := .duty, who := "Licensees and other entities", what := "ensure equal probability of selection for random testing population", quote := "have an equal probability of" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "b/2/iv", some 7⟩, rules := [{ kind := .duty, who := "Licensees and other entities", what := "ensure tested individual is immediately eligible for another test", quote := "immediately eligible for another random" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "b/2/v", some 8⟩, rules := [{ kind := .duty, who := "Licensees and other entities", what := "conduct annual random tests equal to at least 50 percent", amt := "50 percent", quote := "equal to at least 50 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "b/2/vi", some 9⟩, rules := [{ kind := .duty, who := "licensee", what := "use C/TPA to manage random testing pool", cond := ["paragraph (b)(2)(v) cannot be implemented without predictable outcomes"], refs := [⟨UsLaw.Cfr.T10.«s26.607», "b/2/v", some 8⟩], quote := "licensee must use a consortium/third-party administrator" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "b/3", some 10⟩, rules := [{ kind := .duty, who := "Licensees and other entities", what := "conduct for-cause drug and alcohol tests onsite for observed behavior", refs := [⟨UsLaw.Cfr.T10.«s26.5», "", none⟩], quote := "tests must be conducted onsite in response" },
-        { kind := .duty, who := "Licensees and other entities", what := "conduct onsite for-cause testing upon credible information or portal screening", refs := [⟨UsLaw.Cfr.T10.«s26.607», "j", some 52⟩], quote := "must be conducted onsite after receiving" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "b/4", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "b/4/i", some 12⟩, rules := [{ kind := .duty, who := "Licensees and other entities", what := "conduct post-event test as soon as practical after human error", exc := ["individual requires offsite medical care"], refs := [⟨UsLaw.Cfr.T10.«s26.4», "", none⟩], quote := "As soon as practical after an event" },
-        { kind := .duty, who := "licensee or other entity", what := "test individuals who committed or directed the error", quote := "test the individual(s) who committed" },
-        { kind := .exemption, who := "individuals affected whose actions likely did not cause or contribute", what := "need not be tested post-event", quote := "need not test individuals who were affected" },
-        { kind := .duty, who := "licensee or other entity", what := "describe in procedures what constitutes a human error", quote := "describe in its procedures what constitutes" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "b/4/ii", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "b/4/ii/A", some 14⟩, rules := [{ kind := .duty, who := "Licensees and other entities", what := "conduct post-event test within 4 hours if illness or injury", exc := ["immediate medical intervention precludes conduct"], quote := "Within 4 hours of an event" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "b/4/ii/B", some 15⟩, rules := [{ kind := .duty, who := "Licensees and other entities", what := "conduct post-event test within 4 hours if safety or security damage", exc := ["immediate medical intervention precludes conduct"], quote := "Damage to any safety- or security-related" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "b/5", some 16⟩, rules := [{ kind := .effect, who := "individual who violated FFD policy", what := "be subject to follow-up series of tests", quote := "subject to a follow-up series" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "c/1", some 18⟩, rules := [{ kind := .duty, who := "Licensees and other entities", what := "test urine or oral fluid for specified substances", exc := ["as allowed by § 26.603(e)(3)"], refs := [⟨UsLaw.Cfr.T10.«s26.603», "e/3", some 12⟩], quote := "tested for the substances listed in" },
-        { kind := .duty, who := "Licensees and other entities", what := "subject all urine specimens to validity testing", quote := "urine specimens must be subject to" },
-        { kind := .permission, who := "Licensees and other entities", what := "subject oral fluid specimens to validity testing", quote := "specimens may be subject to validity" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "c/2", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "c/2/i", some 20⟩, rules := [{ kind := .duty, who := "Licensees and other entities", what := "implement § 26.115 for collecting urine under direct observation", refs := [⟨UsLaw.Cfr.T10.«s26.115», "", none⟩], quote := "Section 26.115, for collecting a urine" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "c/2/ii", some 21⟩, rules := [{ kind := .duty, who := "Licensees and other entities", what := "implement § 26.119 for determining shy bladder", refs := [⟨UsLaw.Cfr.T10.«s26.119», "", none⟩], quote := "Section 26.119, for determining “shy”" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "c/2/iii", some 22⟩, rules := [{ kind := .duty, who := "Licensees and other entities", what := "implement § 26.163 for drug and metabolite cutoff levels", refs := [⟨UsLaw.Cfr.T10.«s26.163», "", none⟩], quote := "Section 26.163, for cutoff levels" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "c/3", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "c/3/i", some 24⟩, rules := [{ kind := .duty, who := "Licensees and other entities", what := "implement § 26.91 for acceptable alcohol testing devices and methods", refs := [⟨UsLaw.Cfr.T10.«s26.91», "", none⟩], quote := "Section 26.91, for acceptable devices" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "c/3/ii", some 25⟩, rules := [{ kind := .duty, who := "Licensees and other entities", what := "implement § 26.93 for preparing for alcohol testing", refs := [⟨UsLaw.Cfr.T10.«s26.93», "", none⟩], quote := "Section 26.93, for preparing for" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "c/3/iii", some 26⟩, rules := [{ kind := .duty, who := "Licensees and other entities", what := "implement § 26.95 for conducting initial breath alcohol test", refs := [⟨UsLaw.Cfr.T10.«s26.95», "", none⟩], quote := "Section 26.95, for conducting an initial" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "c/3/iv", some 27⟩, rules := [{ kind := .duty, who := "Licensees and other entities", what := "implement § 26.97 for collecting oral fluid specimens", refs := [⟨UsLaw.Cfr.T10.«s26.97», "", none⟩], quote := "Section 26.97, for collecting oral fluid" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "c/3/v", some 28⟩, rules := [{ kind := .duty, who := "Licensees and other entities", what := "implement § 26.99 for determining need for confirmatory alcohol test", refs := [⟨UsLaw.Cfr.T10.«s26.99», "", none⟩], quote := "Section 26.99, for determining the need" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "c/3/vi", some 29⟩, rules := [{ kind := .duty, who := "Licensees and other entities", what := "implement § 26.101 for conducting confirmatory alcohol test", refs := [⟨UsLaw.Cfr.T10.«s26.101», "", none⟩], quote := "Section 26.101, for conducting a confirmatory" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "c/3/vii", some 30⟩, rules := [{ kind := .duty, who := "Licensees and other entities", what := "implement § 26.103 for determining confirmed positive alcohol test result", refs := [⟨UsLaw.Cfr.T10.«s26.103», "", none⟩], quote := "Section 26.103, for determining a confirmed" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "c/4", some 31⟩, rules := [{ kind := .duty, who := "Licensees and other entities", what := "perform drug testing at HHS-certified laboratory", refs := [⟨UsLaw.Cfr.T10.«s26.607», "b", some 1⟩, ⟨UsLaw.Cfr.T10.«s26.185», "", none⟩], quote := "performed at an HHS-certified laboratory" },
-        { kind := .power, who := "Licensees and other entities", what := "use only HHS-certified laboratory urine and oral fluid results for sanctions", quote := "Only HHS-certified laboratory test results" },
-        { kind := .duty, who := "licensee or other entity", what := "contract with primary and back-up HHS-certified laboratories", quote := "establish and maintain a contract with" },
-        { kind := .duty, who := "licensee or other entity", what := "include inspection, audit, and document access terms in laboratory contracts", quote := "These contracts must stipulate that" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "d", some 32⟩, rules := [{ kind := .duty, who := "FFD programs", what := "protect donor privacy, specimen integrity, and implement quality controls", quote := "procedures of FFD programs must protect" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "e", some 33⟩, rules := [{ kind := .permission, who := "licensee or other entity", what := "conduct non-mandatory onsite collections and alcohol tests at licensed offsite facility", refs := [⟨UsLaw.Cfr.T10.«s26.607», "b/3", some 10⟩, ⟨UsLaw.Cfr.T10.«s26.607», "b/4", some 11⟩], quote := "collections and alcohol testing may be" },
-        { kind := .duty, who := "licensee or other entity", what := "audit offsite collection facilities initially and biennially", quote := "must audit these facilities, if used" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "f", some 34⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "use immunoassay or HHS-specified alternative technology for initial test", quote := "must use an immunoassay, or an" },
-        { kind := .duty, who := "licensee or other entity", what := "subject non-negative initial validity or drug specimens to confirmatory testing", exc := ["invalid specimens that cannot be tested"], quote := "must be subject to confirmatory testing" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "g/1", some 36⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "handle oral fluid specimens pursuant to established procedures", cond := ["electing to use oral fluid"], refs := [⟨UsLaw.Cfr.T10.«s26.606», "b/1/iv", some 13⟩], quote := "performed in accordance with licensee- or" },
-        { kind := .prohibition, who := "licensee or other entity", what := "use oral fluid device expiring before specimen collection date", quote := "device must not expire before the" },
-        { kind := .duty, who := "licensee or other entity", what := "apply HHS Guidelines cutoffs or toxicologist-determined cutoffs for oral fluid", quote := "cutoffs, and biological markers, if applicable" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "g/2", some 37⟩, rules := [{ kind := .permission, who := "sites requiring C/TPA for random testing", what := "use virtual collection of oral fluid specimens", refs := [⟨UsLaw.Cfr.T10.«s26.607», "b/2/vi", some 9⟩], quote := "virtual collection of oral fluid specimens" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "g/2/i", some 38⟩, rules := [{ kind := .duty, who := "specimen collector", what := "meet § 26.85 requirements for virtual collection", refs := [⟨UsLaw.Cfr.T10.«s26.85», "", none⟩], quote := "completing the virtual collection must meet" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "g/2/ii", some 39⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "complete oral fluid collection as described under §§ 26.97 and 26.99", refs := [⟨UsLaw.Cfr.T10.«s26.97», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.99», "", none⟩], quote := "process must be completed as described" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "g/2/iii", some 40⟩, rules := [{ kind := .permission, who := "virtual collector", what := "use virtual collection monitor to assist in activities and observations", quote := "virtual collection monitor) may be needed" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "g/2/iv", some 41⟩, rules := [{ kind := .duty, who := "virtual specimen collector", what := "explain collection process and instruct virtual collection monitor", cond := ["virtual collection monitor is used"], quote := "must explain the collection process to" },
-        { kind := .duty, who := "virtual specimen collector", what := "record monitor's name on Federal CCF or alcohol document", cond := ["virtual collection monitor is used"], quote := "monitor's name must be recorded on" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "g/2/v", some 42⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "ensure video teleconference clarity prevents donor subversion", quote := "communication method(s) must provide sufficient" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "g/2/vi", some 43⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "maintain collection kit materials securely until collection initiated", quote := "materials must be maintained in a" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "g/2/vii", some 44⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "describe virtual collection process in written FFD procedures", quote := "FFD procedures must describe in detail" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "g/2/viii", some 45⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "address problem collections in virtual collection procedure", quote := "procedure must address problem collections, such" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "g/2/ix", some 46⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "include steps in virtual collection procedure for EBT breath collection", refs := [⟨UsLaw.Cfr.T10.«s26.99», "b", some 1⟩, ⟨UsLaw.Cfr.T10.«s26.101», "", none⟩], quote := "procedure must include steps to collect" },
-        { kind := .duty, who := "licensee or other entity", what := "remove donor requiring confirmatory alcohol testing from duty", quote := "donor with an oral fluid specimen" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "h", some 47⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "h/i", some 48⟩, rules := [{ kind := .permission, who := "licensee or other entity", what := "use hair testing at HHS-certified lab solely to inform pre-access reliability", refs := [⟨UsLaw.Cfr.T10.«s26.607», "b/1", some 2⟩], quote := "testing of hair specimens may only" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "h/i/1", some 49⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "describe hair testing in FFD policy and procedure", cond := ["hair testing is used"], quote := "this process must be described in" },
-        { kind := .duty, who := "licensee or other entity", what := "evaluate only Schedule I or II drugs in hair panel", refs := [⟨UsLaw.Usc.T21.«s812», "", none⟩], quote := "panel of drugs and drug metabolites" },
-        { kind := .duty, who := "licensee or other entity", what := "handle hair specimens in accordance with HHS Guidelines", quote := "shipment of the specimen to an" },
-        { kind := .duty, who := "designated FFD program personnel", what := "conduct hair specimen collection, storage, shipping, and custody", quote := "program personnel must conduct the collection" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "h/i/2", some 50⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "establish hair testing cutoffs under HHS Guidelines or toxicologist review", when := "before conducting hair testing", quote := "cutoffs must be the cutoffs established" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "h/i/3", some 51⟩, rules := [{ kind := .effect, who := "confirmed positive hair test results", what := "be considered potentially disqualifying FFD information until review", refs := [⟨UsLaw.Cfr.T10.«s26.613», "", none⟩], quote := "considered potentially disqualifying FFD information" },
-        { kind := .prohibition, who := "licensee or other entity", what := "issue sanctions for hair test violation", exc := ["individual attempted to subvert the testing process"], refs := [⟨UsLaw.Cfr.T10.«s26.5», "", none⟩], quote := "Sanctions under this subpart must not" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "j", some 52⟩, rules := [{ kind := .permission, who := "Licensees and other entities", what := "use non-invasive portal instrument to screen for drugs and alcohol", quote := "non-invasive testing instrument may be used" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "j/1", some 53⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "operate portal screening instrument in accordance with manufacturer specifications", quote := "operated in accordance with the manufacturer's" },
-        { kind := .duty, who := "licensee or other entity", what := "subject individual detecting at or above setpoint to for-cause testing", refs := [⟨UsLaw.Cfr.T10.«s26.607», "b/3", some 10⟩], quote := "individual screened by the instrument must" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "j/2", some 54⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "verify annually accuracy of portal area screening for positive substances", quote := "Annually, the licensee or other entity" },
-        { kind := .prohibition, who := "licensee or other entity", what := "continue portal screening for substance failing 85 percent confirmation rate", when := "until corrective actions improve accuracy", amt := "85 percent", refs := [⟨UsLaw.Cfr.T10.«s26.607», "j/1", some 53⟩], quote := "licensee or other entity cannot continue" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "j/3", some 55⟩, rules := [{ kind := .prohibition, who := "licensee or other entity", what := "issue sanction based solely on portal area screening detection", quote := "sanction under this part may not" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "k", some 56⟩, rules := [{ kind := .permission, who := "designated MRO", what := "order blood specimen testing for valid medical reason", quote := "testing of blood specimens may only" },
-        { kind := .duty, who := "licensee or other entity", what := "test blood specimen at laboratory satisfying HHS-comparable quality control", quote := "subject to testing by a laboratory" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "l", some 57⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "use Federal CCF for urine, oral fluid, and hair drug testing", quote := "licensee or other entity must use" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "m", some 58⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "m/1", some 59⟩, rules := [{ kind := .duty, who := "Licensees or other entities", what := "require designated MRO to review non-negative confirmatory drug and validity results", when := "before reporting results for authorization assessment", refs := [⟨UsLaw.Cfr.T10.«s26.619», "", none⟩], quote := "designated MRO to review positive, positive" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "m/2", some 60⟩, rules := [{ kind := .duty, who := "Licensees or other entities", what := "require MRO to satisfy § 26.183 and pass clinical training session", exc := ["MRO performed duties for 3 continuous years in last 10 years"], refs := [⟨UsLaw.Cfr.T10.«s26.183», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.185», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.187», "", none⟩], quote := "require their MRO to satisfy the" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "m/3", some 61⟩, rules := [{ kind := .duty, who := "Licensees or other entities", what := "require MRO to attend training session at least every 5 years", quote := "attend a medical- or clinical-based training" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "m/4", some 62⟩, rules := [{ kind := .duty, who := "Licensees or other entities", what := "require MRO to determine specimen validity under § 26.185 or HHS Guidelines", refs := [⟨UsLaw.Cfr.T10.«s26.185», "", none⟩], quote := "determine whether a biological specimen is" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "m/4/i", some 63⟩, rules := [{ kind := .permission, who := "MRO", what := "use State, Federal, or certification organization guidance to inform determination", cond := ["§ 26.185 or HHS Guidelines are insufficient"], refs := [⟨UsLaw.Cfr.T10.«s26.185», "", none⟩], quote := "guidance issued by a State agency" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "m/4/ii", some 64⟩, rules := [{ kind := .exemption, who := "MRO", what := "need not review alcohol test results", refs := [⟨UsLaw.Cfr.T10.«s26.607», "c/3/vi", some 29⟩, ⟨UsLaw.Cfr.T10.«s26.607», "c/3/vii", some 30⟩], quote := "need not review alcohol test results" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "m/5", some 65⟩, rules := [{ kind := .duty, who := "Licensees or other entities", what := "require MRO to approve alternative specimen when donor cannot provide specimen", quote := "determine and approve the use of" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "m/6", some 66⟩, rules := [{ kind := .duty, who := "Licensees or other entities", what := "require MRO to review all test results associated with drug violations", quote := "review all specimen test results associated" },
-        { kind := .power, who := "MRO", what := "test specimen for biological marker, adulterants, or additional drugs", quote := "authorized to test a specimen for" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "n", some 67⟩, rules := [{ kind := .prohibition, who := "Licensees and other entities", what := "use NRC specimens for unauthorized analyses or tests", exc := ["written permission of the donor"], quote := "may not be used to conduct" },
-        { kind := .prohibition, who := "Licensees and other entities", what := "passively sample and analyze biological specimens differently than described", quote := "No biological specimens may be passively" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.607», "o", some 68⟩, rules := [{ kind := .duty, who := "licensee- or other entity-designated and -trained personnel", what := "conduct all onsite specimen collections", exc := ["collection by portal area screening instrument"], refs := [⟨UsLaw.Cfr.T10.«s26.607», "j", some 52⟩], quote := "must be conducted by licensee- or" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68] }
-
-noncomputable def c_s26_608 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.608»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.608», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Individuals", what := "be trained in FFD policy, fatigue management, and responsibilities", quote := "Individuals must be trained in the" },
-        { kind := .duty, who := "Individuals who collect specimens", what := "be trained in specimen collector duties and responsibilities", quote := "must also be trained in specimen" },
-        { kind := .duty, who := "commercial nuclear plant licensees and entities", what := "use systems approach to training for individuals in § 26.4", refs := [⟨UsLaw.Cfr.T10.«s26.4», "", none⟩, ⟨UsLaw.Cfr.T10.«s53.725», "", none⟩, ⟨UsLaw.Cfr.T10.«s53.830», "", none⟩], quote := "must use a systems approach to" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.608», "a/2", some 2⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "include behavioral observation program training detecting physiological behaviors or conditions", refs := [⟨UsLaw.Cfr.T10.«s26.608», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T10.«s26.608», "a/2/ii", some 4⟩, ⟨UsLaw.Cfr.T10.«s26.608», "a/2/iii", some 5⟩, ⟨UsLaw.Cfr.T10.«s26.608», "a/2/iv", some 6⟩], quote := "training must include training on the" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.608», "a/2/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.608», "a/2/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.608», "a/2/iii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.608», "a/2/iv", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.608», "a/3", some 7⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "explain consequences of individual FFD policy violations in training", refs := [⟨UsLaw.Cfr.T10.«s26.608», "a/3/i", some 8⟩, ⟨UsLaw.Cfr.T10.«s26.608», "a/3/ii", some 9⟩, ⟨UsLaw.Cfr.T10.«s26.608», "a/3/iii", some 10⟩, ⟨UsLaw.Cfr.T10.«s26.608», "a/3/iv", some 11⟩], quote := "Training must explain that an individual's" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.608», "a/3/i", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.608», "a/3/ii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.608», "a/3/iii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.608», "a/3/iv", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.608», "b", some 12⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "conduct training and trainee assessment before pre-access testing", quote := "trainee assessment must be conducted before" },
-        { kind := .duty, who := "licensee or other entity", what := "conduct refresher training and assessments on nominal 24-month frequency", quote := "conducted on a nominal 24-month frequency" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.608», "c", some 13⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "periodically evaluate and revise FFD training program", quote := "periodically evaluate its FFD training program" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s26_609 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.609»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.609», "a", some 0⟩, rules := [{ kind := .duty, who := "Licensees and other entities", what := "ensure individuals are subject to and perform behavioral observation", quote := "ensure that the individuals who are" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.609», "b", some 1⟩, rules := [{ kind := .duty, who := "Licensees and other entities", what := "require individuals to report concerning behaviors or activities", quote := "must require all individuals subject to" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.609», "c", some 2⟩, rules := [{ kind := .procedure, who := "Licensees and other entities", what := "perform behavioral observation visually, in-person, or remotely", quote := "Behavioral observation must be performed visually," }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.609», "d", some 3⟩, rules := [{ kind := .duty, who := "Licensees and other entities", what := "implement streaming system to conduct behavioral observation of operators", cond := ["task loading precludes effective behavioral observation"], refs := [⟨UsLaw.Cfr.T10.«s26.609», "c", some 2⟩], quote := "must implement a live video and" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s26_61 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.61»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.61», "a", some 0⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "obtain written self-disclosure and employment history from applicant", refs := [⟨UsLaw.Cfr.T10.«s26.61», "a/1", some 1⟩, ⟨UsLaw.Cfr.T10.«s26.61», "a/2", some 2⟩], quote := "ensure that a written self-disclosure" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.61», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "licensee or other entity", what := "need not obtain self-disclosure or employment history", cond := ["prior authorization terminated favorably", "continuous BOP with arrest reporting"], quote := "need not obtain the self-disclosure" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.61», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "licensee or other entity", what := "need not obtain employment history", cond := ["last authorization terminated favorably within past 30 days"], quote := "need not obtain the employment history" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.61», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.61», "b/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.61», "b/1/i", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "state whether individual violated FFD policy", quote := "Violated a licensee's or other entity's" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.61», "b/1/ii", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "state whether authorization denied or terminated unfavorably under specified sections", refs := [⟨UsLaw.Cfr.T10.«s26.35», "c/2", some 4⟩, ⟨UsLaw.Cfr.T10.«s26.63», "d", some 9⟩, ⟨UsLaw.Cfr.T10.«s26.65», "g", some 21⟩, ⟨UsLaw.Cfr.T10.«s26.67», "c", some 4⟩, ⟨UsLaw.Cfr.T10.«s26.69», "f", some 33⟩, ⟨UsLaw.Cfr.T10.«s26.75», "b", some 1⟩], quote := "Had authorization denied or terminated unfavorably" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.61», "b/1/iii", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "state whether individual used, sold, or possessed illegal drugs", quote := "Used, sold, or possessed illegal drugs" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.61», "b/1/iv", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "state whether individual abused legal drugs or alcohol", quote := "Abused legal drugs or alcohol" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.61», "b/1/v", some 9⟩, rules := [{ kind := .duty, who := "applicant", what := "state whether individual subverted drug or alcohol testing program", quote := "Subverted or attempted to subvert" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.61», "b/1/vi", some 10⟩, rules := [{ kind := .duty, who := "applicant", what := "state whether individual refused drug or alcohol test", quote := "Refused to take a drug" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.61», "b/1/vii", some 11⟩, rules := [{ kind := .duty, who := "applicant", what := "state whether individual subject to substance abuse treatment plan", exc := ["self-referral"], quote := "Been subject to a plan" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.61», "b/1/viii", some 12⟩, rules := [{ kind := .duty, who := "applicant", what := "state whether legal or employment action taken for drug/alcohol use", refs := [⟨UsLaw.Cfr.T10.«s26.5», "", none⟩], quote := "Had legal action or employment action" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.61», "b/2", some 13⟩, rules := [{ kind := .duty, who := "applicant", what := "address specific type, duration, and resolution of disclosed matters", quote := "Address the specific type, duration, and" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.61», "b/3", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.61», "b/3/i", some 15⟩, rules := [{ kind := .duty, who := "applicant", what := "address past 5 years in self-disclosure", quote := "The past 5 years" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.61», "b/3/ii", some 16⟩, rules := [{ kind := .duty, who := "applicant", what := "address period since eighteenth birthday in self-disclosure", quote := "Since the individual's eighteenth birthday" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.61», "b/3/iii", some 17⟩, rules := [{ kind := .duty, who := "applicant", what := "address period since last authorization termination in self-disclosure", cond := ["authorization favorably terminated within past 3 years"], quote := "Since the individual's last period" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.61», "c", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.61», "c/1", some 19⟩, rules := [{ kind := .duty, who := "individual", what := "list employers for past 3 years with employment dates", quote := "The past 3 years" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.61», "c/2", some 20⟩, rules := [{ kind := .duty, who := "individual", what := "list employers since eighteenth birthday with employment dates", quote := "Since the individual's eighteenth birthday" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.61», "c/3", some 21⟩, rules := [{ kind := .duty, who := "individual", what := "list employers since last authorization termination with employment dates", cond := ["authorization favorably terminated within past 3 years"], quote := "Since authorization was last terminated" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
-
-noncomputable def c_s26_610 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.610»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.610», "a", some 0⟩, rules := [{ kind := .duty, who := "Licensees and other entities", what := "establish sanctions prohibiting assignment or authorization for policy violations", refs := [⟨UsLaw.Cfr.T10.«s26.4», "", none⟩], quote := "must establish sanctions for FFD policy" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.610», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.610», "b/1", some 2⟩, rules := [{ kind := .penalty, who := "Licensees and other entities", what := "deny access for minimum 14 days", cond := ["first confirmed positive drug or alcohol test"], refs := [⟨UsLaw.Cfr.T10.«s26.610», "b", some 1⟩], quote := "A minimum 14-day denial of" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.610», "b/2", some 3⟩, rules := [{ kind := .penalty, who := "Licensees and other entities", what := "deny access for minimum 3 years", cond := ["second confirmed positive drug or alcohol test"], refs := [⟨UsLaw.Cfr.T10.«s26.610», "b", some 1⟩], quote := "A minimum 3-year denial of" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.610», "b/3", some 4⟩, rules := [{ kind := .penalty, who := "Licensees and other entities", what := "deny access for minimum 5 years", cond := ["illegal drug sale, use, possession, or alcohol consumption"], refs := [⟨UsLaw.Cfr.T10.«s26.610», "b", some 1⟩], quote := "A minimum 5-year denial of" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.610», "b/4", some 5⟩, rules := [{ kind := .penalty, who := "Licensees and other entities", what := "permanently deny access", cond := ["third positive test or test subversion attempt"], refs := [⟨UsLaw.Cfr.T10.«s26.610», "b", some 1⟩], quote := "A permanent denial of access for" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s26_611 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.611»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.611», "a", some 0⟩, rules := [{ kind := .duty, who := "Licensees and other entities", what := "establish and maintain file system and procedures preventing disclosure", quote := "must establish and maintain a system" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.611», "b", some 1⟩, rules := [{ kind := .duty, who := "Licensees and other entities", what := "obtain signed consent documenting program acceptance and authorizing disclosure", exc := ["disclosure under specified exceptions"], refs := [⟨UsLaw.Cfr.T10.«s26.37», "b/1", some 2⟩, ⟨UsLaw.Cfr.T10.«s26.37», "b/2", some 3⟩, ⟨UsLaw.Cfr.T10.«s26.37», "b/3", some 4⟩, ⟨UsLaw.Cfr.T10.«s26.37», "b/4", some 5⟩, ⟨UsLaw.Cfr.T10.«s26.37», "b/5", some 6⟩, ⟨UsLaw.Cfr.T10.«s26.37», "b/6", some 7⟩, ⟨UsLaw.Cfr.T10.«s26.37», "b/8", some 9⟩, ⟨UsLaw.Cfr.T10.«s26.613», "", none⟩], quote := "must obtain a signed consent that" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s26_613 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.613»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.613», "", none⟩, rules := [{ kind := .duty, who := "Licensees and other entities", what := "establish and implement procedures for objective review of violations", refs := [⟨UsLaw.Cfr.T10.«s26.4», "", none⟩], quote := "must establish and implement procedures for" }] }],
-    worded := [none] }
-
-noncomputable def c_s26_615 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.615»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.615», "a", some 0⟩, rules := [{ kind := .duty, who := "Licensees and other entities", what := "audit programs and take prompt corrective actions", quote := "must audit their programs at a" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.615», "b", some 1⟩, rules := [{ kind := .duty, who := "Licensees and other entities", what := "revise subject matter, scope, and frequency of audits", refs := [⟨UsLaw.Cfr.T10.«s26.617», "b/3", some 4⟩, ⟨UsLaw.Cfr.T10.«s26.617», "d", some 6⟩, ⟨UsLaw.Cfr.T10.«s26.617», "e", some 7⟩], quote := "scope, and frequency of audits must" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.615», "c", some 2⟩, rules := [{ kind := .permission, who := "Licensees and other entities", what := "conduct joint audits or accept audits of C/Vs", quote := "may conduct joint audits or accept" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.615», "d", some 3⟩, rules := [{ kind := .duty, who := "Licensees and other entities", what := "audit HHS-certified laboratories and state-licensed collection or testing facilities", exc := ["lab drug panel is equivalent to HHS certification"], quote := "must audit HHS-certified laboratories unless the" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s26_617 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.617»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.617», "a", some 0⟩, rules := [{ kind := .duty, who := "Licensees and other entities", what := "maintain program administration records and retain them until license termination", refs := [⟨UsLaw.Cfr.T10.«s26.717», "", none⟩], quote := "must ensure that records pertaining to" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.617», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.617», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Licensees and other entities", what := "report intentional integrity acts and programmatic failures within 24 hours", refs := [⟨UsLaw.Cfr.T10.«s73.1200», "", none⟩], quote := "Reports to the NRC Operations Center" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.617», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Licensees and other entities", what := "submit annual FFD program performance data before March 1", refs := [⟨UsLaw.Cfr.T10.«s26.717», "b", some 1⟩], quote := "must submit FFD program performance data" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.617», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Licensees and other entities", what := "report testing errors within 30 days of investigation completion", refs := [⟨UsLaw.Cfr.T10.«s26.613», "", none⟩], quote := "Reports on drug and alcohol testing" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.617», "c", some 5⟩, rules := [{ kind := .duty, who := "Licensees and other entities", what := "describe individual violations and program weaknesses upon request", refs := [⟨UsLaw.Cfr.T10.«s26.611», "", none⟩, ⟨UsLaw.Cfr.T10.«s73.120», "", none⟩], quote := "must describe in sufficient detail to" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.617», "d", some 6⟩, rules := [{ kind := .duty, who := "Licensees and other entities", what := "analyze performance data at least annually and correct weaknesses", quote := "must analyze FFD program performance data" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.617», "e", some 7⟩, rules := [{ kind := .duty, who := "Licensees and other entities", what := "document, trend, and correct non-reportable programmatic weaknesses", quote := "must document, trend, and correct non-reportable" },
-        { kind := .prohibition, who := "Licensees and other entities", what := "track or trend test results permitting individual identification", quote := "may not track or trend drug" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s26_619 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.619»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.619», "", none⟩, rules := [{ kind := .duty, who := "Licensees and other entities", what := "develop, implement, and maintain procedures for suitability and fitness", quote := "must develop, implement, and maintain" },
-        { kind := .duty, who := "Licensees and other entities", what := "perform for-cause suitability or fitness determinations face-to-face or remotely", quote := "determination conducted for cause must be" },
-        { kind := .permission, who := "Licensees and other entities", what := "use trained person present in-person to support fitness determination", cond := ["for-cause testing under § 26.607(b)(3) or fatigue assessment"], refs := [⟨UsLaw.Cfr.T10.«s26.29», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.211», "a/1", some 1⟩, ⟨UsLaw.Cfr.T10.«s26.607», "b/3", some 10⟩, ⟨UsLaw.Cfr.T10.«s26.608», "", none⟩], quote := "may be supported by someone who" }] }],
-    worded := [none] }
-
-noncomputable def c_s26_63 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.63»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.63», "a", some 0⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "ensure suitable inquiry conducted on best effort basis", exc := ["a/1", "a/2", "a/3"], refs := [⟨UsLaw.Cfr.T10.«s26.63», "a/1", some 1⟩, ⟨UsLaw.Cfr.T10.«s26.63», "a/2", some 2⟩, ⟨UsLaw.Cfr.T10.«s26.63», "a/3", some 3⟩], quote := "ensure that a suitable inquiry has been" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.63», "a/1", some 1⟩, rules := [{ kind := .effect, who := "licensees and other entities", what := "exception condition: individual previously held authorization under this part", quote := "The individual previously held authorization" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.63», "a/2", some 2⟩, rules := [{ kind := .effect, who := "licensees and other entities", what := "exception condition: last authorization verified terminated favorably", quote := "verified that the individual's last period" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.63», "a/3", some 3⟩, rules := [{ kind := .effect, who := "licensees and other entities", what := "exception condition: individual subject to BOP throughout interruption", quote := "subject to a behavioral observation program" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.63», "b", some 4⟩, rules := [{ kind := .permission, who := "licensees and other entities", what := "rely on info, determinations of fitness, and reviews from other entities", refs := [⟨UsLaw.Cfr.T10.«s26.189», "", none⟩], quote := "may rely on the information that" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.63», "c", some 5⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "conduct inquiry by questioning former employers and current claimed employer", cond := ["employment history required under § 26.61"], refs := [⟨UsLaw.Cfr.T10.«s26.61», "", none⟩], quote := "ensure that the suitable inquiry has" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.63», "c/1", some 6⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "ascertain termination reason, rehire eligibility, and fitness information", quote := "ascertain the reason for termination, eligibility" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.63», "c/2", some 7⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "request military characterization of service, separation reason, and disciplinary actions", quote := "shall request a characterization of service" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.63», "c/3", some 8⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "document refusal and obtain alternate confirmation if employer unresponsive within 3 days", amt := "3 business days, 1 alternate source", quote := "document this refusal, inability, or unwillingness" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.63», "d", some 9⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "disclose authorization denial/unfavorable termination and underlying information", cond := ["legitimately seeking entity obtains signed release"], refs := [⟨UsLaw.Cfr.T10.«s26.3», "", none⟩], quote := "shall disclose whether the subject individual's" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.63», "e", some 10⟩, rules := [{ kind := .permission, who := "licensee or other entity", what := "obtain suitable inquiry information and documents electronically", quote := "may obtain information and documents by" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.63», "f", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.63», "f/1", some 12⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "conduct inquiry covering 3 years or since 18th birthday", refs := [⟨UsLaw.Cfr.T10.«s26.63», "f", some 11⟩], quote := "The period of the suitable inquiry must" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.63», "f/2", some 13⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "conduct inquiry for update covering period since authorization terminated", refs := [⟨UsLaw.Cfr.T10.«s26.63», "f", some 11⟩], quote := "The period of the suitable inquiry must be the period since" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.63», "f/3", some 14⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "conduct inquiry for reinstatement covering period since authorization terminated", refs := [⟨UsLaw.Cfr.T10.«s26.63», "f", some 11⟩], quote := "period of the suitable inquiry must be the period since authorization was terminated. The licensee" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s26_65 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.65»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.65», "a", some 0⟩, rules := [{ kind := .purpose, who := "licensee or other entity", what := "set pre-access testing requirements for granting authorization", quote := "This section contains pre-access testing requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.65», "b", some 1⟩, rules := [{ kind := .permission, who := "licensee or other entity", what := "rely on negative pre-access tests conducted within preceding 30 days", amt := "30 days", quote := "may rely on the results of" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.65», "c", some 2⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "verify negative pre-access drug and alcohol tests within 30 days", exc := ["c/1", "c/2"], amt := "30 days, 365 days", refs := [⟨UsLaw.Cfr.T10.«s26.65», "c/1", some 3⟩, ⟨UsLaw.Cfr.T10.«s26.65», "c/2", some 4⟩], quote := "shall verify that the results of" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.65», "c/1", some 3⟩, rules := [{ kind := .exemption, who := "licensee or other entity", what := "need not conduct pre-access testing", cond := ["continuously subject to random testing and BOP since termination"], quote := "need not conduct pre-access testing if" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.65», "c/2", some 4⟩, rules := [{ kind := .exemption, who := "licensee or other entity", what := "need not conduct pre-access testing", cond := ["relies on prior negative tests and continuous testing/BOP thereafter"], quote := "relies on negative results from drug" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.65», "d/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.65», "d/1/i", some 7⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "verify negative alcohol test and collect drug specimen within 30 days", amt := "30 days, 365 days", refs := [⟨UsLaw.Cfr.T10.«s26.65», "d/2", some 9⟩], quote := "Verify that the individual has negative" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.65», "d/1/ii", some 8⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "verify negative drug results within 5 days or administratively withdraw", amt := "5 business days", quote := "Verify that the drug test results" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.65», "d/2", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.65», "d/2/i", some 10⟩, rules := [{ kind := .exemption, who := "licensee or other entity", what := "need not conduct pre-access testing", cond := ["continuous random testing and BOP since termination"], quote := "need not conduct pre-access testing of" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.65», "d/2/ii", some 11⟩, rules := [{ kind := .exemption, who := "licensee or other entity", what := "need not conduct pre-access testing", cond := ["prior negative tests and continuous testing and BOP"], quote := "relies on negative results from drug" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.65», "e/1", some 13⟩, rules := [{ kind := .exemption, who := "licensee or other entity", what := "need not conduct pre-access testing", cond := ["interrupted 5 or fewer days, or continuous testing and BOP"], amt := "5 days", quote := "need not conduct pre-access testing before" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.65», "e/2", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.65», "e/2/i", some 15⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "subject individual to random selection for pre-access testing", amt := "5 days, 30 days", refs := [⟨UsLaw.Cfr.T10.«s26.65», "e/1", some 13⟩], quote := "subject the individual to random selection" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.65», "e/2/ii", some 16⟩, rules := [{ kind := .exemption, who := "licensee or other entity", what := "need not perform pre-access testing", cond := ["individual not selected for random pre-access testing"], refs := [⟨UsLaw.Cfr.T10.«s26.65», "e/2/i", some 15⟩], quote := "need not perform pre-access drug" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.65», "e/2/iii", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.65», "e/2/iii/A", some 18⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "verify negative alcohol test and collect drug specimen before reinstatement", quote := "Verify that the individual has negative results" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.65», "e/2/iii/B", some 19⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "verify negative drug results within 5 days or administratively withdraw", amt := "5 business days", quote := "Verify that the drug test results are negative" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.65», "f", some 20⟩, rules := [{ kind := .prohibition, who := "licensee or other entity", what := "not record administrative withdrawal of authorization as unfavorable termination", refs := [⟨UsLaw.Cfr.T10.«s26.65», "d/1/ii", some 8⟩, ⟨UsLaw.Cfr.T10.«s26.65», "e/2/iii/B", some 19⟩], quote := "may not record the administrative action" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.65», "g", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.65», "g/1", some 22⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "deny authorization if test results confirmed positive, adulterated, or substituted", refs := [⟨UsLaw.Cfr.T10.«s26.75», "b", some 1⟩, ⟨UsLaw.Cfr.T10.«s26.75», "d", some 3⟩, ⟨UsLaw.Cfr.T10.«s26.75», "e/2", some 6⟩, ⟨UsLaw.Cfr.T10.«s26.75», "g", some 8⟩], quote := "Deny authorization to the individual, as" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.65», "g/2", some 23⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "terminate reinstated authorization if test results confirmed positive, adulterated, substituted", refs := [⟨UsLaw.Cfr.T10.«s26.75», "e/1", some 5⟩, ⟨UsLaw.Cfr.T10.«s26.75», "f", some 7⟩], quote := "Terminate the individual's authorization, if it" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.65», "g/3", some 24⟩, rules := [{ kind := .permission, who := "licensee or other entity", what := "grant authorization under § 26.69 upon positive/adulterated/substituted test", refs := [⟨UsLaw.Cfr.T10.«s26.69», "", none⟩], quote := "Grant authorization to the individual under" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
-
-noncomputable def c_s26_67 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.67»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.67», "a", some 0⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "subject individual to random testing under § 26.31(d)(2) upon specimen collection", exc := ["a/1", "a/2"], refs := [⟨UsLaw.Cfr.T10.«s26.65», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.69», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.67», "a/1", some 1⟩, ⟨UsLaw.Cfr.T10.«s26.67», "a/2", some 2⟩], quote := "shall subject the individual to random" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.67», "a/1", some 1⟩, rules := [{ kind := .effect, who := "licensee or other entity", what := "random testing exception if authorization not granted", quote := "does not grant authorization to the" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.67», "a/2", some 2⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "subject individual to random testing upon arrival for in-processing", cond := ["licensee relies on prior pre-access tests"], quote := "shall subject the individual to random testing when" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.67», "b", some 3⟩, rules := [{ kind := .permission, who := "licensee or other entity", what := "grant authorization before random testing completed", cond := ["individual met all other authorization requirements"], refs := [⟨UsLaw.Cfr.T10.«s26.65», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.69», "", none⟩], quote := "may grant authorization before random testing" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.67», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.67», "c/1", some 5⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "deny authorization if test confirmed positive, adulterated, or substituted", refs := [⟨UsLaw.Cfr.T10.«s26.75», "b", some 1⟩, ⟨UsLaw.Cfr.T10.«s26.75», "d", some 3⟩, ⟨UsLaw.Cfr.T10.«s26.75», "e/2", some 6⟩, ⟨UsLaw.Cfr.T10.«s26.75», "g", some 8⟩], quote := "Deny authorization to the individual, as" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.67», "c/2", some 6⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "terminate granted authorization if test confirmed positive, adulterated, or substituted", refs := [⟨UsLaw.Cfr.T10.«s26.75», "e/1", some 5⟩, ⟨UsLaw.Cfr.T10.«s26.75», "f", some 7⟩], quote := "Terminate the individual's authorization, if it" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.67», "c/3", some 7⟩, rules := [{ kind := .permission, who := "licensee or other entity", what := "grant authorization under § 26.69 upon positive/adulterated/substituted test", refs := [⟨UsLaw.Cfr.T10.«s26.69», "", none⟩], quote := "Grant authorization to the individual under" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s26_69 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.69»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.69», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.69», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.69», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.69», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.69», "b/1", some 4⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "review self-disclosure and employment history and verify no undisclosed FFD information", refs := [⟨UsLaw.Cfr.T10.«s26.69», "b", some 3⟩], quote := "Obtain and review a self-disclosure" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.69», "b/2", some 5⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "complete inquiry with claimed employers and review prior denial records", refs := [⟨UsLaw.Cfr.T10.«s26.69», "b/1", some 4⟩], quote := "Complete a suitable inquiry with every" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.69», "b/3", some 6⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "verify individual abstained from substance abuse for past 5 years", cond := ["subject to 5-year denial"], refs := [⟨UsLaw.Cfr.T10.«s26.69», "b", some 3⟩], quote := "verify that he or she has" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.69», "b/4", some 7⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "ensure SAE fitness determination concludes individual is fit", refs := [⟨UsLaw.Cfr.T10.«s26.69», "b", some 3⟩], quote := "Ensure that an SAE has conducted" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.69», "b/4/i", some 8⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "ensure SAE treatment and testing plans are developed before granting authorization", cond := ["authorization denied for first confirmed positive result"], refs := [⟨UsLaw.Cfr.T10.«s26.69», "b", some 3⟩], quote := "ensure that clinically appropriate treatment and" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.69», "b/4/ii", some 9⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "ensure SAE treatment and testing recommendations are initiated before granting authorization", cond := ["individual subject to 5-year denial"], refs := [⟨UsLaw.Cfr.T10.«s26.69», "b", some 3⟩], quote := "ensure that any recommendations for treatment" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.69», "b/4/iii", some 10⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "verify individual complies with and completes followup testing and treatment plans", refs := [⟨UsLaw.Cfr.T10.«s26.69», "b", some 3⟩], quote := "Verify that the individual is in" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.69», "b/5", some 11⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "perform pre-access testing under direct observation and verify negative results", when := "within 10 business days before granting authorization", refs := [⟨UsLaw.Cfr.T10.«s26.69», "b", some 3⟩], quote := "perform a pre-access alcohol test, collect" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.69», "b/6", some 12⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "ensure unannounced testing quarterly for 3 years and verify 15 negative results", cond := ["authorization denied for first confirmed positive result"], refs := [⟨UsLaw.Cfr.T10.«s26.31», "c", some 11⟩], quote := "ensure that the individual is subject" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.69», "b/6/i", some 13⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "ensure at least one unannounced test during any authorized quarter", cond := ["authorization not held continuously during 3-year period"], refs := [⟨UsLaw.Cfr.T10.«s26.69», "b/6", some 12⟩], quote := "ensure that at least one unannounced" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.69», "b/6/ii", some 14⟩, rules := [{ kind := .permission, who := "licensee or other entity", what := "extend followup testing program up to 5 calendar years", cond := ["15 tests not completed within 3 years"], refs := [⟨UsLaw.Cfr.T10.«s26.69», "b/6", some 12⟩], quote := "followup testing program may be extended" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.69», "b/6/iii", some 15⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "ensure SAE conducts fitness determination and implement SAE recommendations", cond := ["15 tests not completed within 5-year period"], refs := [⟨UsLaw.Cfr.T10.«s26.69», "b/6", some 12⟩], quote := "ensure that an SAE conducts a" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.69», "b/7", some 16⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "verify required and subsequent tests indicate no further substance abuse", refs := [⟨UsLaw.Cfr.T10.«s26.69», "b", some 3⟩], quote := "Verify that any drug and alcohol" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.69», "c", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.69», "c/1", some 18⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "obtain and review self-disclosure and employment history for shortest specified period", refs := [⟨UsLaw.Cfr.T10.«s26.69», "c", some 17⟩], quote := "Obtain and review a self-disclosure and" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.69», "c/1/i", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.69», "c/1/ii", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.69», "c/1/iii", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.69», "c/2", some 22⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "complete suitable inquiry and review past 5 years FFD records", refs := [⟨UsLaw.Cfr.T10.«s26.69», "c/1", some 18⟩], quote := "Complete a suitable inquiry with every" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.69», "c/3", some 23⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "verify qualified professional indicated individual is fit for duties", cond := ["reviewing official determines fitness determination required"], refs := [⟨UsLaw.Cfr.T10.«s26.189», "a", some 0⟩], quote := "verify that a professional with the" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.69», "c/4", some 24⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "ensure individual complies with or completed treatment and testing plans", refs := [⟨UsLaw.Cfr.T10.«s26.69», "c", some 17⟩], quote := "Ensure that the individual is in" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.69», "c/5", some 25⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "verify negative pre-access test results and subject individual to random testing", refs := [⟨UsLaw.Cfr.T10.«s26.69», "c", some 17⟩], quote := "Verify that the results of pre-access" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.69», "d", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.69», "d/1", some 27⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "ensure designated reviewing official completes review of circumstances", refs := [⟨UsLaw.Cfr.T10.«s26.69», "d", some 26⟩], quote := "Ensure that the licensee's or other" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.69», "d/2", some 28⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "verify qualified professional indicated individual is fit for duties", cond := ["reviewing official concludes fitness determination required"], refs := [⟨UsLaw.Cfr.T10.«s26.189», "a", some 0⟩], quote := "verify that a professional with the" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.69», "d/3", some 29⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "implement fitness determination recommendations and ensure compliance", cond := ["reviewing official determines maintaining authorization warranted"], refs := [⟨UsLaw.Cfr.T10.«s26.69», "d", some 26⟩], quote := "implement any recommendations for treatment and" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.69», "e", some 30⟩, rules := [{ kind := .permission, who := "licensee or other entity", what := "rely on followup testing, treatment plans, and fitness determinations", refs := [⟨UsLaw.Cfr.T10.«s26.189», "", none⟩], quote := "Licensees and other entities may rely" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.69», "e/1", some 31⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "identify plan to subsequent entities or ensure compliance and monitoring", refs := [⟨UsLaw.Cfr.T10.«s26.69», "b", some 3⟩, ⟨UsLaw.Cfr.T10.«s26.69», "c", some 17⟩, ⟨UsLaw.Cfr.T10.«s26.69», "d", some 26⟩], quote := "ensure that information documenting the treatment" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.69», "e/2", some 32⟩, rules := [{ kind := .permission, who := "receiving licensee or entity", what := "rely on previous determination of fitness without further review", cond := ["previous entity determined successful completion and favorable termination"], quote := "receiving licensee or entity may rely" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.69», "f", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.69», "f/1", some 34⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "deny authorization to individual", cond := ["confirmed positive, adulterated, or substituted test result"], refs := [⟨UsLaw.Cfr.T10.«s26.75», "b", some 1⟩, ⟨UsLaw.Cfr.T10.«s26.75», "d", some 3⟩, ⟨UsLaw.Cfr.T10.«s26.75», "e/2", some 6⟩, ⟨UsLaw.Cfr.T10.«s26.75», "g", some 8⟩], quote := "Deny authorization to the individual, as" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.69», "f/2", some 35⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "terminate individual's authorization", cond := ["confirmed positive, adulterated, or substituted test result"], refs := [⟨UsLaw.Cfr.T10.«s26.75», "e/1", some 5⟩, ⟨UsLaw.Cfr.T10.«s26.75», "f", some 7⟩], quote := "Terminate the individual's authorization, if it" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35] }
-
-noncomputable def c_s26_7 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.7», "", none⟩, rules := [{ kind := .prohibition, who := "NRC employee or officer", what := "binding Commission to regulation interpretation", exc := ["authorized by Commission in writing", "written interpretation by General Counsel"], quote := "no interpretation of the meaning of the" },
-        { kind := .effect, who := "§ 26.7", what := "cease to have effect", exc := ["NRC determines deadline extended after public input"], when := "on January 8, 2027", amt := "5 years", refs := [⟨UsLaw.Cfr.T10.«s26.7», "", none⟩], quote := "This section shall cease to have effect" },
-        { kind := .duty, who := "NRC", what := "publish document in Federal Register announcing determination", quote := "NRC will publish a document in the" }] }],
-    worded := [none] }
-
-noncomputable def c_s26_709 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.709»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.709», "a", some 0⟩, rules := [{ kind := .effect, who := "subpart", what := "applies to FFD programs specified in § 26.3(a) through (d)", exc := ["FFD programs implemented under subpart K"], refs := [⟨UsLaw.Cfr.T10.«s26.3», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s26.3», "b", some 1⟩, ⟨UsLaw.Cfr.T10.«s26.3», "c", some 2⟩, ⟨UsLaw.Cfr.T10.«s26.3», "d", some 8⟩], quote := "apply to the FFD programs of" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.709», "b", some 1⟩, rules := [{ kind := .effect, who := "subpart", what := "applies to FFD programs specified in § 26.3(f) electing out", cond := ["electing not subpart M or electing § 26.605(b)"], refs := [⟨UsLaw.Cfr.T10.«s26.3», "f", some 10⟩, ⟨UsLaw.Cfr.T10.«s26.605», "b", some 26⟩], quote := "apply to the FFD programs of" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s26_71 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.71»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.71», "a", some 0⟩, rules := [{ kind := .permission, who := "individual", what := "maintain authorization", cond := ["conditions in paragraphs (a)(1) through (a)(4) met"], refs := [⟨UsLaw.Cfr.T10.«s26.71», "a/1", some 1⟩, ⟨UsLaw.Cfr.T10.«s26.71», "a/2", some 2⟩, ⟨UsLaw.Cfr.T10.«s26.71», "a/3", some 3⟩, ⟨UsLaw.Cfr.T10.«s26.71», "a/4", some 4⟩], quote := "Individuals may maintain authorization under the" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.71», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.71», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.71», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.71», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.71», "b", some 5⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "terminate individual's authorization", cond := ["not subject to compliant FFD program over 30 continuous days"], quote := "licensee or other entity shall terminate" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s26_711 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.711»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.711», "a", some 0⟩, rules := [{ kind := .duty, who := "Licensees and other entities", what := "maintain records and submit reports to NRC", quote := "Each licensee and other entity shall" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.711», "b", some 1⟩, rules := [{ kind := .permission, who := "Licensees and other entities", what := "store and archive all records electronically", cond := ["meets accuracy, alteration prevention, and retrieval criteria"], refs := [⟨UsLaw.Cfr.T10.«s26.711», "b/1", some 2⟩, ⟨UsLaw.Cfr.T10.«s26.711», "b/2", some 3⟩, ⟨UsLaw.Cfr.T10.«s26.711», "b/3", some 4⟩], quote := "All records may be stored and" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.711», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.711», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.711», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.711», "c", some 5⟩, rules := [{ kind := .duty, who := "Licensees and other entities", what := "inform individuals of right to review and provide correction opportunity", refs := [⟨UsLaw.Cfr.T10.«s26.3», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s26.3», "c", some 2⟩, ⟨UsLaw.Cfr.T10.«s26.3», "d", some 8⟩, ⟨UsLaw.Cfr.T10.«s26.3», "f", some 10⟩], quote := "shall inform each individual of his" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.711», "d", some 6⟩, rules := [{ kind := .duty, who := "Licensees and other entities", what := "ensure accurate information is retained, shared, corrected, and updated", refs := [⟨UsLaw.Cfr.T10.«s26.3», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s26.3», "c", some 2⟩, ⟨UsLaw.Cfr.T10.«s26.3», "d", some 8⟩, ⟨UsLaw.Cfr.T10.«s26.3», "f", some 10⟩], quote := "shall ensure that only correct and" },
-        { kind := .power, who := "reviewing official", what := "evaluate updated information and deny or terminate authorization", refs := [⟨UsLaw.Cfr.T10.«s26.3», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s26.3», "c", some 2⟩, ⟨UsLaw.Cfr.T10.«s26.3», "d", some 8⟩, ⟨UsLaw.Cfr.T10.«s26.3», "f", some 10⟩], quote := "reviewing official shall evaluate the information" }] }],
+noncomputable def c_s1303_108 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s1303.108»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.108», "a", some 0⟩, rules := [{ kind := .duty, who := "Board", what := "charge for processing requests under paragraph (c)", exc := ["fees limited or waiver granted"], refs := [⟨UsLaw.Cfr.T10.«s1303.109», "", none⟩, ⟨UsLaw.Cfr.T10.«s1303.111», "", none⟩, ⟨UsLaw.Cfr.T10.«s1303.108», "c", some 10⟩], quote := "The Board shall charge for processing requests" },
+        { kind := .duty, who := "requestor", what := "pay fees before record copies are sent", quote := "Fees must be paid before the copies" },
+        { kind := .permission, who := "requestor", what := "pay fees by check or money order", quote := "Fees may be paid by check or" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.108», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.108», "b/1", some 2⟩, rules := [{ kind := .definition, who := "Commercial use request", what := "request furthering commercial, trade, or profit interests", quote := "A request from, or on behalf of," },
+        { kind := .duty, who := "Board", what := "ask requestor for clarification on commercial use", cond := ["Board doubts stated use or nature implies"], quote := "the Board shall ask the requestor" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.108», "b/2", some 3⟩, rules := [{ kind := .definition, who := "Direct costs", what := "expenses incurred searching, duplicating, and reviewing records", quote := "Expenses that the Board incurs in searching" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.108», "b/3", some 4⟩, rules := [{ kind := .definition, who := "Duplication", what := "making copy of record to respond to FOIA", quote := "Making a copy of a record or" },
+        { kind := .duty, who := "Board", what := "honor format preference if readily reproducible", quote := "The Board shall honor a requestor's preference" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.108», "b/4", some 5⟩, rules := [{ kind := .definition, who := "Educational institution", what := "school having program of scholarly research", quote := "A public or private school, an undergraduate," }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.108», "b/5", some 6⟩, rules := [{ kind := .definition, who := "Noncommercial scientific institution", what := "noncommercial institution operated solely for scientific research", refs := [⟨UsLaw.Cfr.T10.«s1303.108», "b/1", some 2⟩], quote := "An institution that is not operated on" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.108», "b/6", some 7⟩, rules := [{ kind := .definition, who := "Representative of the news media", what := "person actively reporting for entity providing news", quote := "Any person actively reporting for an entity" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.108», "b/7", some 8⟩, rules := [{ kind := .definition, who := "Review", what := "examining and processing record to determine exemptions", quote := "Examining a record to determine whether any" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.108», "b/8", some 9⟩, rules := [{ kind := .definition, who := "Search", what := "process of looking for and retrieving records", quote := "The process of looking for and retrieving" },
+        { kind := .duty, who := "Board", what := "ensure searches done efficiently and least expensively", quote := "The Board shall ensure that searches are" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.108», "c", some 10⟩, rules := [{ kind := .duty, who := "Board", what := "charge search, duplication, and review fees", exc := ["waiver or reduction granted under § 1303.111"], refs := [⟨UsLaw.Cfr.T10.«s1303.109», "", none⟩, ⟨UsLaw.Cfr.T10.«s1303.111», "", none⟩, ⟨UsLaw.Cfr.T10.«s1303.108», "c/1", some 11⟩, ⟨UsLaw.Cfr.T10.«s1303.108», "c/1/ii", some 13⟩], quote := "the Board shall charge the following fees" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.108», "c/1", some 11⟩, rules := [{ kind := .duty, who := "Board", what := "charge search fees subject to § 1303.109", refs := [⟨UsLaw.Cfr.T10.«s1303.109», "", none⟩], quote := "Search fees shall be charged for all" },
+        { kind := .permission, who := "Board", what := "charge for search time even if no records", quote := "Board may charge for time spent searching" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.108», "c/1/ii", some 13⟩, rules := [{ kind := .effect, who := "fee", what := "clerical personnel search fee", amt := "$5 per quarter hour", quote := "fee will be $5." },
+        { kind := .effect, who := "fee", what := "professional personnel search fee", amt := "$8 per quarter hour", quote := "fee will be $8 for each quarter hour." },
+        { kind := .effect, who := "fee", what := "managerial personnel search fee", amt := "$10 per quarter hour", quote := "fee will be $10 for each quarter hour." },
+        { kind := .duty, who := "Board", what := "charge direct costs for computer searches", refs := [⟨UsLaw.Cfr.T10.«s1303.109», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s1303.109», "b", some 6⟩], quote := "requestors will be charged the direct costs" },
+        { kind := .effect, who := "fee", what := "paper duplication fee", amt := "$0.10 per b&w page, $0.20 per color page", quote := "10 cents per page for black and" },
+        { kind := .duty, who := "Board", what := "charge direct costs for other duplication forms", refs := [⟨UsLaw.Cfr.T10.«s1303.109», "", none⟩, ⟨UsLaw.Cfr.T10.«s1303.111», "", none⟩], quote := "the Board shall charge the direct costs of producing" },
+        { kind := .duty, who := "Board", what := "charge review fees for commercial use requests", refs := [⟨UsLaw.Cfr.T10.«s1303.108», "c/1", some 11⟩], quote := "review fees shall be charged as stated" },
+        { kind := .prohibition, who := "Board", what := "impose charges for review at administrative appeal", quote := "Charges shall not be imposed for review" },
+        { kind := .duty, who := "Board", what := "charge cost to review previously withheld records", cond := ["exemption determined not to apply"], refs := [⟨UsLaw.Cfr.T10.«s1303.108», "c/1", some 11⟩], quote := "The cost of that review shall be charged." }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13] }
+
+noncomputable def c_s1303_109 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s1303.109»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.109», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.109», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "Board", what := "charge search or review fees to specified institutions", refs := [⟨UsLaw.Cfr.T10.«s1303.108», "b/4", some 5⟩, ⟨UsLaw.Cfr.T10.«s1303.108», "b/5", some 6⟩, ⟨UsLaw.Cfr.T10.«s1303.108», "b/6", some 7⟩], quote := "No search or review fee shall be charged" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.109», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Board", what := "provide 100 pages and 2 hours search", exc := ["requestor is a commercial user"], refs := [⟨UsLaw.Cfr.T10.«s1303.109», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T10.«s1303.109», "a/2/ii", some 4⟩], quote := "The Board shall provide without charge, to" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.109», "a/2/i", some 3⟩, rules := [{ kind := .other, who := "Board", what := "provide first 100 black-and-white pages free", amt := "100 pages", quote := "The first 100 pages of black" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.109», "a/2/ii", some 4⟩, rules := [{ kind := .other, who := "Board", what := "provide first two clerical search hours free", amt := "2 hours", quote := "The first two hours of search by" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.109», "a/3", some 5⟩, rules := [{ kind := .prohibition, who := "Board", what := "charge fee when total fee is $14 or less", amt := "$14.00", quote := "When the total fee for a request" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.109», "b", some 6⟩, rules := [{ kind := .prohibition, who := "Board", what := "charge non-commercial users unless exceeding threshold", amt := "$14.00", refs := [⟨UsLaw.Cfr.T10.«s1303.109», "a/2", some 2⟩, ⟨UsLaw.Cfr.T10.«s1303.109», "a/3", some 5⟩], quote := "All requestors seeking records for a non-commercial" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s26_713 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.713»,
+noncomputable def c_s1303_110 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s1303.110»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.713», "a", some 0⟩, rules := [{ kind := .duty, who := "licensee and other entity", what := "retain specified records for at least 5 years", refs := [⟨UsLaw.Cfr.T10.«s26.713», "a/1", some 1⟩, ⟨UsLaw.Cfr.T10.«s26.713», "a/2", some 2⟩, ⟨UsLaw.Cfr.T10.«s26.713», "a/3", some 3⟩, ⟨UsLaw.Cfr.T10.«s26.713», "a/4", some 4⟩], quote := "shall retain the following records for" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.713», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.713», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.713», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.713», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.713», "b", some 5⟩, rules := [{ kind := .duty, who := "licensee and other entity", what := "retain training and audit records for at least 3 years", refs := [⟨UsLaw.Cfr.T10.«s26.713», "b/1", some 6⟩, ⟨UsLaw.Cfr.T10.«s26.713», "b/2", some 7⟩], quote := "shall retain the following records for" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.713», "b/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.713», "b/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.713», "c", some 8⟩, rules := [{ kind := .duty, who := "Licensees and other entities", what := "retain 5-year and permanent denial records for 40 years", refs := [⟨UsLaw.Cfr.T10.«s26.75», "b", some 1⟩, ⟨UsLaw.Cfr.T10.«s26.75», "c", some 2⟩, ⟨UsLaw.Cfr.T10.«s26.75», "d", some 3⟩, ⟨UsLaw.Cfr.T10.«s26.75», "e/2", some 6⟩, ⟨UsLaw.Cfr.T10.«s26.75», "g", some 8⟩], quote := "shall ensure the retention and availability" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.713», "d", some 9⟩, rules := [{ kind := .duty, who := "Licensees and other entities", what := "retain superseded policies and procedures for at least 5 years", refs := [⟨UsLaw.Cfr.T10.«s26.27», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.39», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.203», "b", some 1⟩], quote := "shall retain any superseded versions of" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.713», "e", some 10⟩, rules := [{ kind := .duty, who := "Licensees and other entities", what := "retain service agreements for life of agreement or legal proceedings", quote := "shall retain written agreements for the" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.713», "f", some 11⟩, rules := [{ kind := .duty, who := "Licensees and other entities", what := "retain personnel investigation records for length of employment or contract", refs := [⟨UsLaw.Cfr.T10.«s26.31», "b/1/i", some 3⟩], quote := "shall retain records of the background" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.713», "g", some 12⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "retain assay and cutoff scientific suitability documentation", quote := "shall retain documentation certifying the scientific" }] }],
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.110», "a", some 0⟩, rules := [{ kind := .duty, who := "Board", what := "advise requestor in writing of applicable fees", quote := "The Board shall advise the requetor in" },
+        { kind := .duty, who := "Board", what := "advise partial fee estimate may be partial", cond := ["only part of fee readily estimated"], quote := "Board shall advise the requestor that this" },
+        { kind := .effect, who := "request", what := "not deemed received until firm payment commitment", when := "after fee estimate is sent", quote := "request shall not be considered received until" },
+        { kind := .duty, who := "requestor", what := "make fee commitment in writing within 60 days", when := "within 60 days of notice", quote := "Any such agreement must be made by" },
+        { kind := .effect, who := "request", what := "closed", cond := ["requestor fails to provide fee commitment"], when := "after 60 days of notice", quote := "the request shall be closed." },
+        { kind := .permission, who := "Board", what := "give requestor opportunity to modify request", quote := "requestor may be given an opportunity to work" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.110», "b", some 1⟩, rules := [{ kind := .duty, who := "Board", what := "pay special service costs", exc := ["previous arrangements made with requestor"], quote := "the Board shall pay the costs of providing" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.110», "c", some 2⟩, rules := [{ kind := .power, who := "Board", what := "charge interest on unpaid bill", when := "starting 31st day following billing date", refs := [⟨UsLaw.Usc.T31.«s3717», "", none⟩], quote := "The Board may charge interest on any unpaid" },
+        { kind := .duty, who := "Board", what := "follow Debt Collection Act of 1982", quote := "The Board shall follow the provisions of" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.110», "d", some 3⟩, rules := [{ kind := .power, who := "Board", what := "aggregate multiple requests to charge fees", cond := ["reasonably believes requests divided to avoid fees"], quote := "the Board may aggregate the requests and" },
+        { kind := .effect, who := "Board", what := "presume same-type requests within 30 days avoid fees", quote := "The Board shall assume that multiple requests" },
+        { kind := .power, who := "Board", what := "aggregate requests separated by over 30 days", cond := ["solid basis exists determining aggregation warranted"], quote := "the Board shall aggregate them only if" },
+        { kind := .prohibition, who := "Board", what := "aggregate multiple requests involving unrelated matters", quote := "Multiple requests involving unrelated matters shall not" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.110», "e", some 4⟩, rules := [{ kind := .duty, who := "Board", what := "require proof of payment and advance payment", cond := ["requestor previously failed to pay properly charged fee"], quote := "the Board shall require proof that full" },
+        { kind := .effect, who := "request", what := "not deemed received until advance payment made", cond := ["advance payment required"], quote := "the request is not considered received until" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s1303_111 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s1303.111»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.111», "a", some 0⟩, rules := [{ kind := .duty, who := "Board", what := "furnish records without charge or at reduced charge", cond := ["public interest met and not commercial interest"], refs := [⟨UsLaw.Cfr.T10.«s1303.111», "a/1", some 1⟩, ⟨UsLaw.Cfr.T10.«s1303.111», "a/2", some 2⟩], quote := "Records shall be furnished without charge" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.111», "a/1", some 1⟩, rules := [{ kind := .other, who := "Board", what := "disclosure is likely to contribute to public understanding", quote := "Disclosure is in the public interest and" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.111», "a/2", some 2⟩, rules := [{ kind := .other, who := "Board", what := "disclosure is not primarily in requestor commercial interest", quote := "Disclosure is not primarily in the commercial" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.111», "b", some 3⟩, rules := [{ kind := .duty, who := "Board", what := "consider public interest factors", refs := [⟨UsLaw.Cfr.T10.«s1303.111», "b/1", some 4⟩, ⟨UsLaw.Cfr.T10.«s1303.111», "b/2", some 5⟩, ⟨UsLaw.Cfr.T10.«s1303.111», "b/3", some 6⟩, ⟨UsLaw.Cfr.T10.«s1303.111», "b/4", some 7⟩], quote := "the Board shall consider:" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.111», "b/1", some 4⟩, rules := [{ kind := .other, who := "Board", what := "consider whether records concern federal government activities", quote := "Do the requested records concern identifiable activities" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.111», "b/2", some 5⟩, rules := [{ kind := .other, who := "Board", what := "consider whether disclosure contributes to public understanding", quote := "Will the disclosure contribute to an understanding" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.111», "b/3", some 6⟩, rules := [{ kind := .other, who := "Board", what := "consider whether disclosure contributes to reasonably broad audience", quote := "Would the disclosure contribute to the understanding" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.111», "b/4", some 7⟩, rules := [{ kind := .other, who := "Board", what := "consider whether disclosure contributes significantly", quote := "Is the disclosure likely to contribute significantly" },
+        { kind := .prohibition, who := "Board", what := "make value judgments about importance of information", quote := "Board shall not make value judgments about" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.111», "c", some 8⟩, rules := [{ kind := .duty, who := "Board", what := "consider commercial interest factors", refs := [⟨UsLaw.Cfr.T10.«s1303.111», "c/1", some 9⟩, ⟨UsLaw.Cfr.T10.«s1303.111», "c/2", some 10⟩], quote := "In determining whether the second requirement is" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.111», "c/1", some 9⟩, rules := [{ kind := .duty, who := "Board", what := "consider commercial interest furthered by disclosure", refs := [⟨UsLaw.Cfr.T10.«s1303.111», "a/2", some 2⟩], quote := "The Board shall consider the commercial interest" },
+        { kind := .right, who := "requestor", what := "provide additional information regarding commercial interest", quote := "requestors shall be given an opportunity to provide" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.111», "c/2", some 10⟩, rules := [{ kind := .effect, who := "fee waiver", what := "justified if public interest exceeds commercial interest", refs := [⟨UsLaw.Cfr.T10.«s1303.111», "b", some 3⟩], quote := "A fee waiver is justified if the" },
+        { kind := .effect, who := "Board", what := "presume news media requestors primarily serve public interest", quote := "Board shall presume that when news media" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.111», "d", some 11⟩, rules := [{ kind := .duty, who := "Board", what := "grant fee waiver only for qualifying records", cond := ["only some records satisfy waiver requirements"], quote := "a waiver shall be granted only for" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.111», "e", some 12⟩, rules := [{ kind := .duty, who := "requestor", what := "address waiver factors in request", refs := [⟨UsLaw.Cfr.T10.«s1303.111», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s1303.111», "b", some 3⟩], quote := "Requests for a waiver or a reduction" },
+        { kind := .power, who := "Board", what := "negotiate with requestor to optimize administrative resources", quote := "may negotiate with the requestor to find" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
-noncomputable def c_s26_715 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.715»,
+noncomputable def c_s1303_112 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s1303.112»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.715», "a", some 0⟩, rules := [{ kind := .duty, who := "Collection sites, testing facilities, and HHS laboratories", what := "maintain and make available testing documentation for 2 years", quote := "shall maintain and make available documentation" },
-        { kind := .power, who := "NRC or licensee or entity", what := "extend 2-year retention period by written notification", quote := "period may be extended on written" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.715», "b", some 1⟩, rules := [{ kind := .duty, who := "Collection sites, testing facilities, and HHS laboratories", what := "retain enumerated testing records and materials", refs := [⟨UsLaw.Cfr.T10.«s26.715», "b/1", some 2⟩, ⟨UsLaw.Cfr.T10.«s26.715», "b/2", some 3⟩, ⟨UsLaw.Cfr.T10.«s26.715», "b/3", some 4⟩, ⟨UsLaw.Cfr.T10.«s26.715», "b/4", some 5⟩, ⟨UsLaw.Cfr.T10.«s26.715», "b/5", some 6⟩, ⟨UsLaw.Cfr.T10.«s26.715», "b/6", some 7⟩, ⟨UsLaw.Cfr.T10.«s26.715», "b/7", some 8⟩, ⟨UsLaw.Cfr.T10.«s26.715», "b/8", some 9⟩, ⟨UsLaw.Cfr.T10.«s26.715», "b/9", some 10⟩, ⟨UsLaw.Cfr.T10.«s26.715», "b/10", some 11⟩, ⟨UsLaw.Cfr.T10.«s26.715», "b/11", some 12⟩, ⟨UsLaw.Cfr.T10.«s26.715», "b/12", some 13⟩, ⟨UsLaw.Cfr.T10.«s26.715», "b/13", some 14⟩, ⟨UsLaw.Cfr.T10.«s26.715», "b/14", some 15⟩], quote := "Documentation that must be retained includes," }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.715», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.715», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.715», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.715», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.715», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.715», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.715», "b/7", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.715», "b/8", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.715», "b/9", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.715», "b/10", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.715», "b/11", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.715», "b/12", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.715», "b/13", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.715», "b/14", some 15⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.112», "a", some 0⟩, rules := [{ kind := .duty, who := "Board", what := "notify requestor of denial determination in writing", cond := ["denying request in any respect"], refs := [⟨UsLaw.Cfr.T10.«s1303.112», "a/1", some 1⟩, ⟨UsLaw.Cfr.T10.«s1303.112», "a/2", some 7⟩, ⟨UsLaw.Cfr.T10.«s1303.112», "a/3", some 8⟩], quote := "the Board shall notify the requestor" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.112», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Denials of requests", what := "determination withholding, nonexistence, format, non-record, or non-Board", refs := [⟨UsLaw.Cfr.T10.«s1303.112», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T10.«s1303.112», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T10.«s1303.112», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T10.«s1303.112», "a/1/iv", some 5⟩, ⟨UsLaw.Cfr.T10.«s1303.112», "a/1/v", some 6⟩], quote := "Denials of requests, consisting of a determination:" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.112», "a/1/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.112», "a/1/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.112», "a/1/iii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.112», "a/1/iv", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.112», "a/1/v", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.112», "a/2", some 7⟩, rules := [{ kind := .definition, who := "Denials of requests", what := "determination on disputed fee or fee waiver denial", quote := "A determination on any disputed fee matter," }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.112», "a/3", some 8⟩, rules := [{ kind := .definition, who := "Denials of requests", what := "denial of request for expedited processing", quote := "A denial of a request for expedited" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.112», "b", some 9⟩, rules := [{ kind := .duty, who := "Director of Administration, Deputy Director, or designee", what := "sign denial letter and include required contents", refs := [⟨UsLaw.Cfr.T10.«s1303.112», "b/1", some 10⟩, ⟨UsLaw.Cfr.T10.«s1303.112», "b/2", some 11⟩, ⟨UsLaw.Cfr.T10.«s1303.112», "b/3", some 12⟩, ⟨UsLaw.Cfr.T10.«s1303.112», "b/4", some 13⟩], quote := "The denial letter shall be signed by" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.112», "b/1", some 10⟩, rules := [{ kind := .other, who := "denial letter", what := "include name and title of person responsible", quote := "The name and title of the person" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.112», "b/2", some 11⟩, rules := [{ kind := .other, who := "denial letter", what := "include brief statement of reasons and FOIA exemptions", quote := "A brief statement of the reason(s)" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.112», "b/3", some 12⟩, rules := [{ kind := .other, who := "denial letter", what := "include volume estimate of withheld records", exc := ["estimate would harm exemption-protected interest"], quote := "An estimate of the volume of records" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.112», "b/4", some 13⟩, rules := [{ kind := .other, who := "denial letter", what := "include statement of appeal and § 1303.114 requirements", refs := [⟨UsLaw.Cfr.T10.«s1303.114», "", none⟩], quote := "A statement that the denial may be appealed" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 
-noncomputable def c_s26_717 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.717»,
+noncomputable def c_s1303_113 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s1303.113»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.717», "a", some 0⟩, rules := [{ kind := .duty, who := "Licensees and other entities", what := "collect and compile FFD program performance data", quote := "shall collect and compile FFD program" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.717», "b", some 1⟩, rules := [{ kind := .duty, who := "Licensees and other entities", what := "include enumerated items in FFD program performance data", refs := [⟨UsLaw.Cfr.T10.«s26.717», "b/1", some 2⟩, ⟨UsLaw.Cfr.T10.«s26.717», "b/2", some 3⟩, ⟨UsLaw.Cfr.T10.«s26.717», "b/3", some 4⟩, ⟨UsLaw.Cfr.T10.«s26.717», "b/4", some 5⟩, ⟨UsLaw.Cfr.T10.«s26.717», "b/5", some 6⟩, ⟨UsLaw.Cfr.T10.«s26.717», "b/6", some 7⟩, ⟨UsLaw.Cfr.T10.«s26.717», "b/7", some 8⟩, ⟨UsLaw.Cfr.T10.«s26.717», "b/8", some 9⟩, ⟨UsLaw.Cfr.T10.«s26.717», "b/9", some 10⟩, ⟨UsLaw.Cfr.T10.«s26.31», "c", some 11⟩, ⟨UsLaw.Cfr.T10.«s26.163», "a/2", some 2⟩, ⟨UsLaw.Cfr.T10.«s26.203», "e/1", some 19⟩, ⟨UsLaw.Cfr.T10.«s26.203», "e/2", some 23⟩], quote := "performance data must include the following" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.717», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.717», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.717», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.717», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.717», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.717», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.717», "b/7", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.717», "b/8", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.717», "b/9", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.717», "c", some 11⟩, rules := [{ kind := .duty, who := "Licensees and other entities", what := "analyze data annually, correct weaknesses, and retain records 3 years", quote := "shall analyze the data at least" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.717», "d", some 12⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "report positive initial marijuana or cocaine test results by stage", cond := ["authorization terminated or administrative action taken"], quote := "shall also report these test results" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.717», "e", some 13⟩, rules := [{ kind := .duty, who := "Licensees and other entities", what := "submit FFD performance data to NRC annually before March 1", quote := "shall submit the FFD program performance" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.717», "f", some 14⟩, rules := [{ kind := .permission, who := "Licensees and other entities", what := "submit FFD program performance data in consolidated report", cond := ["data presented separately for each site"], quote := "may submit the FFD program performance" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.717», "g", some 15⟩, rules := [{ kind := .duty, who := "C/V maintaining testing program", what := "submit required reporting information to NRC directly or through licensees", quote := "shall submit the required information either" },
-        { kind := .duty, who := "Licensees, other entities, and C/Vs", what := "share information to ensure complete and non-duplicated reports", quote := "shall share information to ensure that" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.113», "a", some 0⟩, rules := [{ kind := .procedure, who := "the Board", what := "disclose business information under FOIA only under this section", quote := "disclosed under the FOIA only under" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.113», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.113», "b/1", some 2⟩, rules := [{ kind := .definition, who := "Business information", what := "commercial or financial records that may be protected under Exemption 4", refs := [⟨UsLaw.Usc.T5.«s552», "b/4", some 127⟩], quote := "commercial or financial records obtained by" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.113», "b/2", some 3⟩, rules := [{ kind := .definition, who := "Submitter", what := "person or entity from which Board obtains business records", quote := "any person or entity from which" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.113», "c", some 4⟩, rules := [{ kind := .duty, who := "submitters of business information", what := "designate record parts protected under Exemption 4 by marking material", refs := [⟨UsLaw.Usc.T5.«s552», "b/4", some 127⟩], quote := "designate any part of the record" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.113», "d", some 5⟩, rules := [{ kind := .duty, who := "the Board", what := "give submitter prompt written notice of request or appeal", exc := ["h"], refs := [⟨UsLaw.Cfr.T10.«s1303.113», "e", some 6⟩, ⟨UsLaw.Cfr.T10.«s1303.113», "h", some 18⟩, ⟨UsLaw.Cfr.T10.«s1303.113», "f", some 9⟩], quote := "provide a business submitter with prompt" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.113», "e", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.113», "e/1", some 7⟩, rules := [{ kind := .duty, who := "the Board", what := "give notice to submitter", cond := ["submitter designated information protected under Exemption 4"], refs := [⟨UsLaw.Usc.T5.«s552», "b/4", some 127⟩], quote := "designated that the information is considered" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.113», "e/2", some 8⟩, rules := [{ kind := .duty, who := "the Board", what := "give notice to submitter", cond := ["Board believes information may be protected under Exemption 4"], refs := [⟨UsLaw.Usc.T5.«s552», "b/4", some 127⟩], quote := "reason to believe that the information" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.113», "f/1", some 10⟩, rules := [{ kind := .duty, who := "submitter", what := "respond to notice within 30 days", refs := [⟨UsLaw.Cfr.T10.«s1303.113», "d", some 5⟩], quote := "have 30 days to respond to" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.113», "f/1/i", some 11⟩, rules := [{ kind := .duty, who := "submitter objecting to disclosure", what := "submit detailed statement of grounds under FOIA exemption", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "grounds for withholding any of the" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.113», "f/1/ii", some 12⟩, rules := [{ kind := .duty, who := "submitter objecting to disclosure", what := "state why information is privileged or confidential under Exemption 4", refs := [⟨UsLaw.Usc.T5.«s552», "b/4", some 127⟩], quote := "reason why the information is a" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.113», "f/2", some 13⟩, rules := [{ kind := .effect, who := "the Board", what := "assume submitter has no objection if no response in 30 days", refs := [⟨UsLaw.Cfr.T10.«s1303.113», "d", some 5⟩], quote := "assume that the submitter has no" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.113», "g", some 14⟩, rules := [{ kind := .duty, who := "the Board", what := "consider objections and give written notice before disclosing records", refs := [⟨UsLaw.Cfr.T10.«s1303.113», "g/1", some 15⟩, ⟨UsLaw.Cfr.T10.«s1303.113», "g/2", some 16⟩, ⟨UsLaw.Cfr.T10.«s1303.113», "g/3", some 17⟩], quote := "consider a submitter's objections and specific" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.113», "g/1", some 15⟩, rules := [{ kind := .duty, who := "the Board", what := "include statement of reasons objections were not sustained in notice", quote := "statement of the reason(s) the submitter's" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.113», "g/2", some 16⟩, rules := [{ kind := .duty, who := "the Board", what := "include description of business records to be disclosed", quote := "description of the business records to" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.113», "g/3", some 17⟩, rules := [{ kind := .duty, who := "the Board", what := "include specified disclosure date subsequent to notice", quote := "specified disclosure date at a reasonable" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.113», "h", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.113», "h/1", some 19⟩, rules := [{ kind := .exemption, who := "the Board", what := "paragraphs (d) and (g) notice requirements do not apply", cond := ["Board determines information should not be disclosed"], refs := [⟨UsLaw.Cfr.T10.«s1303.113», "d", some 5⟩, ⟨UsLaw.Cfr.T10.«s1303.113», "g", some 14⟩], quote := "Board determines that the information should" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.113», "h/2", some 20⟩, rules := [{ kind := .exemption, who := "the Board", what := "paragraphs (d) and (g) notice requirements do not apply", cond := ["information published legally or officially made public"], refs := [⟨UsLaw.Cfr.T10.«s1303.113», "d", some 5⟩, ⟨UsLaw.Cfr.T10.«s1303.113», "g", some 14⟩], quote := "published legally or has been officially" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.113», "h/3", some 21⟩, rules := [{ kind := .exemption, who := "the Board", what := "paragraphs (d) and (g) notice requirements do not apply", cond := ["disclosure required by statute or regulation under EO 12600"], refs := [⟨UsLaw.Cfr.T10.«s1303.113», "d", some 5⟩, ⟨UsLaw.Cfr.T10.«s1303.113», "g", some 14⟩], quote := "disclosure of the information is required" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.113», "h/4", some 22⟩, rules := [{ kind := .duty, who := "the Board", what := "promptly notify submitter under paragraph (g) guidelines", cond := ["objection appears frivolous"], refs := [⟨UsLaw.Cfr.T10.«s1303.113», "f", some 9⟩, ⟨UsLaw.Cfr.T10.«s1303.113», "g", some 14⟩], quote := "objection made by the submitter under" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.113», "i", some 23⟩, rules := [{ kind := .duty, who := "the Board", what := "promptly notify submitter when requestor files FOIA lawsuit", quote := "promptly notify the submitter" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.113», "j", some 24⟩, rules := [{ kind := .duty, who := "the Board", what := "notify requestor of notice, intent to disclose, or lawsuit", refs := [⟨UsLaw.Cfr.T10.«s1303.113», "d", some 5⟩, ⟨UsLaw.Cfr.T10.«s1303.113», "g", some 14⟩], quote := "also shall notify the requestor(s)" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
 
-noncomputable def c_s26_719 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.719»,
+noncomputable def c_s1303_114 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s1303.114»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.719», "a", some 0⟩, rules := [{ kind := .duty, who := "each licensee and entity subject to this subpart", what := "inform NRC of FFD violations, failures, and testing errors", refs := [⟨UsLaw.Cfr.T10.«s73.1200», "", none⟩], quote := "shall inform the NRC of significant violations" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.719», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.719», "b/1", some 2⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "report illegal drug or alcohol use, sale, presence", when := "within 24 hours after discovery", refs := [⟨UsLaw.Cfr.T10.«s26.719», "b", some 1⟩], quote := "must be reported to the NRC Operations Center" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.719», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.719», "b/2/i", some 4⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "report covered acts involving controlled substances", when := "within 24 hours after discovery", refs := [⟨UsLaw.Cfr.T10.«s26.719», "b", some 1⟩, ⟨UsLaw.Cfr.T10.«s26.719», "b/2", some 3⟩], quote := "Involve the use, sale, or possession" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.719», "b/2/ii", some 5⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "report covered acts violating FFD policy", when := "within 24 hours after discovery", refs := [⟨UsLaw.Cfr.T10.«s26.719», "b", some 1⟩, ⟨UsLaw.Cfr.T10.«s26.719», "b/2", some 3⟩, ⟨UsLaw.Cfr.T10.«s26.5», "", none⟩], quote := "Result in a determination that the individual" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.719», "b/2/iii", some 6⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "report covered acts involving alcohol consumption", when := "within 24 hours after discovery", refs := [⟨UsLaw.Cfr.T10.«s26.719», "b", some 1⟩, ⟨UsLaw.Cfr.T10.«s26.719», "b/2", some 3⟩], quote := "Involve the consumption of alcohol within" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.719», "b/3", some 7⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "report intentional act casting doubt on FFD integrity", when := "within 24 hours after discovery", refs := [⟨UsLaw.Cfr.T10.«s26.719», "b", some 1⟩], quote := "Any intentional act that casts doubt" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.719», "b/4", some 8⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "report FFD programmatic failure, degradation, or vulnerability", when := "within 24 hours after discovery", refs := [⟨UsLaw.Cfr.T10.«s26.719», "b", some 1⟩], quote := "Any programmatic failure, degradation, or discovered" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.719», "c/1", some 10⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "submit report of incident and corrective actions", when := "within 30 days of completing investigation", refs := [⟨UsLaw.Cfr.T10.«s26.39», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.185», "", none⟩], quote := "shall submit to the NRC a report" },
-        { kind := .duty, who := "NRC", what := "ensure HHS is notified of finding", cond := ["error involves HHS-certified laboratory"], refs := [⟨UsLaw.Cfr.T10.«s26.719», "c/1", some 10⟩], quote := "NRC shall ensure that HHS is notified" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.719», "c/2", some 11⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "notify NRC", cond := ["false positive error occurs on blind test"], when := "within 24 hours after discovery", refs := [⟨UsLaw.Cfr.T10.«s26.719», "c/2", some 11⟩], quote := "shall notify the NRC within 24 hours" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.719», "c/3", some 12⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "notify NRC", cond := ["false negative error occurs on QA check"], when := "within 24 hours after discovery", refs := [⟨UsLaw.Cfr.T10.«s26.137», "b", some 1⟩], quote := "shall notify the NRC within 24 hours" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.719», "d", some 13⟩, rules := [{ kind := .duty, who := "licensees and other entities", what := "document, trend, and correct non-reportable programmatic weaknesses", quote := "shall document, trend, and correct non-reportable" },
-        { kind := .prohibition, who := "licensees and other entities", what := "track or trend results identifying individuals", quote := "may not track or trend drug and alcohol" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13] }
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.114», "a/1", some 1⟩, rules := [{ kind := .permission, who := "requester", what := "appeal adverse determination to Board's Executive Director", refs := [⟨UsLaw.Cfr.T10.«s1303.114», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T10.«s1303.114», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T10.«s1303.114», "a/1/iii", some 4⟩], quote := "may appeal to the Board's Executive" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.114», "a/1/i", some 2⟩, rules := [{ kind := .procedure, who := "requester", what := "appeal by mail to designated Clarendon Blvd address", quote := "By mail to: U.S. Nuclear" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.114», "a/1/ii", some 3⟩, rules := [{ kind := .procedure, who := "requester", what := "appeal by e-mail to foia@nwtrb.gov with specified subject line", quote := "By e-mail to: foia@nwtrb.gov specifying" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.114», "a/1/iii", some 4⟩, rules := [{ kind := .procedure, who := "requester", what := "appeal by fax to 703-235-4495", quote := "By fax to: 703-235-4495" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.114», "a/2", some 5⟩, rules := [{ kind := .duty, who := "requester", what := "submit written appeal received within 30 days of response date", quote := "must be in writing and must" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.114», "b", some 6⟩, rules := [{ kind := .duty, who := "the Board", what := "notify requestors in writing of appeal decision", quote := "notified in writing of the decision" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.114», "c", some 7⟩, rules := [{ kind := .duty, who := "person desiring court review", what := "first appeal adverse determination under this section", quote := "determination must first be appealed under" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.114», "d", some 8⟩, rules := [{ kind := .effect, who := "adverse determination by Executive Director", what := "constitutes final action of the Board", quote := "final action of the Board" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.114», "e", some 9⟩, rules := [{ kind := .prohibition, who := "the Board", what := "act on appeal if request becomes matter of FOIA litigation", quote := "appeal will not be acted on" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
 
-noncomputable def c_s26_73 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.73»,
+noncomputable def c_s1303_115 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s1303.115»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.73», "", none⟩, rules := [{ kind := .effect, who := "subpart requirements", what := "apply to specified licensees, entities, and categories of individuals", refs := [⟨UsLaw.Cfr.T10.«s26.3», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.4», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.605», "b", some 26⟩], quote := "The requirements in this subpart apply" }] }],
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.115», "", none⟩, rules := [{ kind := .duty, who := "the Board", what := "preserve all request correspondence and copies until authorized", quote := "preserve all correspondence pertaining to the" }] }],
     worded := [none] }
 
-noncomputable def c_s26_75 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.75»,
+noncomputable def c_s1303_116 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s1303.116»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.75», "a", some 0⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "impose defined minimum sanctions for drug and alcohol FFD violations", exc := ["more stringent sanctions except as in paragraph (h)"], refs := [⟨UsLaw.Cfr.T10.«s26.75», "h", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.75», "b", some 1⟩, rules := [{ kind := .effect, who := "subversion of testing process", what := "results in immediate unfavorable termination and permanent denial of authorization", refs := [⟨UsLaw.Cfr.T10.«s26.31», "c", some 11⟩], quote := "must result in the immediate unfavorable" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.75», "c", some 2⟩, rules := [{ kind := .effect, who := "drug/alcohol violations in protected areas, facilities, vehicles, or duties", what := "results in immediate unfavorable termination and 5-year authorization denial", amt := "minimum 5 years", quote := "immediately have his or her authorization" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.75», "d", some 3⟩, rules := [{ kind := .effect, who := "resignation or withdrawal before termination for first confirmed positive result", what := "results in immediate denial of authorization for minimum 5 years", amt := "minimum 5 years", quote := "immediately have his or her authorization" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.75», "e", some 4⟩, rules := [{ kind := .effect, who := "confirmed positive drug or alcohol test result", what := "presumed offsite drug or alcohol use violating FFD policy", exc := ["other evidence indicates on-site use"], quote := "must be presumed to be an" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.75», "e/1", some 5⟩, rules := [{ kind := .effect, who := "first violation involving confirmed positive test result", what := "results in immediate unfavorable termination for at least 14 days", amt := "at least 14 days", quote := "immediate unfavorable termination of the individual's" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.75», "e/2", some 6⟩, rules := [{ kind := .effect, who := "subsequent confirmed positive drug or alcohol test result", what := "results in denial of authorization for minimum 5 years", amt := "minimum 5 years", quote := "denial of authorization for a minimum" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.75», "f", some 7⟩, rules := [{ kind := .exemption, who := "misuse of prescription and over-the-counter drugs", what := "exempt from paragraph (e)", exc := ["MRO determines misuse represents substance abuse"], refs := [⟨UsLaw.Cfr.T10.«s26.75», "e", some 4⟩], quote := "Paragraph (e) of this section does" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.75», "g", some 8⟩, rules := [{ kind := .effect, who := "subsequent drug and alcohol violation after 5-year denial", what := "results immediately in permanent denial of authorization", refs := [⟨UsLaw.Cfr.T10.«s26.75», "c", some 2⟩, ⟨UsLaw.Cfr.T10.«s26.75», "d", some 3⟩, ⟨UsLaw.Cfr.T10.«s26.75», "e/2", some 6⟩, ⟨UsLaw.Cfr.T10.«s26.75», "f", some 7⟩], quote := "must immediately result in permanent denial" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.75», "h", some 9⟩, rules := [{ kind := .prohibition, who := "licensee or other entity", what := "terminate authorization or take administrative action solely on initial drug test", exc := ["valid marijuana/cocaine initial positive or evidence indicates impairment"], refs := [⟨UsLaw.Cfr.T10.«s26.189», "", none⟩], quote := "A licensee or other entity may" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.75», "h/i", some 10⟩, rules := [{ kind := .permission, who := "licensee testing facility personnel", what := "inform management of positive initial test results for marijuana/cocaine", quote := "licensee testing facility personnel may inform" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.75», "h/i/1", some 11⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "ensure at least 85 percent of initial positive specimens confirmed positive", cond := ["temporary administrative action taken"], amt := "at least 85 percent", refs := [⟨UsLaw.Cfr.T10.«s26.717», "", none⟩], quote := "at least 85 percent of the" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.75», "h/i/2", some 12⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "ensure donor suffers no loss of compensation or benefits", when := "during period of temporary administrative action", quote := "There is no loss of compensation" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.75», "h/i/3", some 13⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "eliminate from records matter linking donor to temporary administrative action", when := "immediately on receipt of negative report", quote := "Immediately on receipt of a negative" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.75», "h/i/4", some 14⟩, rules := [{ kind := .prohibition, who := "licensee or other entity", what := "disclose temporary administrative action if initial result not confirmed by MRO", refs := [⟨UsLaw.Cfr.T10.«s26.63», "", none⟩], quote := "may not disclose the temporary administrative" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.75», "i", some 15⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "provide access to files and records to auditors and NRC inspectors", refs := [⟨UsLaw.Cfr.T10.«s26.41», "", none⟩], quote := "access to the system of files" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.75», "ii", some 16⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "provide donor written statement of non-retention and non-disclosure of action", refs := [⟨UsLaw.Cfr.T10.«s26.713», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.715», "", none⟩], quote := "provide the donor with a written" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s26_77 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.77»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.77», "a", some 0⟩, rules := [{ kind := .purpose, who := "§", what := "defines management actions for individuals showing indications of possible unfitness", quote := "defines management actions that licensees and" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.77», "b", some 1⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "take immediate action preventing individual from performing duties", cond := ["individual appears impaired or fitness is questionable"], exc := ["permitted under §§ 26.27(c)(3), 26.207, and 26.209"], refs := [⟨UsLaw.Cfr.T10.«s26.27», "c/3", some 26⟩, ⟨UsLaw.Cfr.T10.«s26.207», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.209», "", none⟩], quote := "take immediate action to prevent the" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.77», "b/1", some 2⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "perform drug and alcohol testing and require negative results before return", cond := ["reasonable suspicion of possible substance abuse"], quote := "perform drug and alcohol testing. The" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.77», "b/2", some 3⟩, rules := [{ kind := .duty, who := "licensee or C/V", what := "ensure fatigue assessment is conducted under § 26.211", cond := ["certain condition results solely from fatigue"], refs := [⟨UsLaw.Cfr.T10.«s26.211», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.189», "", none⟩], quote := "ensure that a fatigue assessment is" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.77», "b/3", some 4⟩, rules := [{ kind := .permission, who := "licensee or other entity", what := "permit individual to return to duties", cond := ["indications of impairment without suspicion of substance abuse/fatigue"], when := "after conditions resolved and determination of fitness indicates fit", quote := "permit the individual to return to" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.77», "c", some 5⟩, rules := [{ kind := .prohibition, who := "licensee or other entity", what := "deny access to NRC employee or contractor suspected of impairment", quote := "may not deny access but shall" },
-        { kind := .duty, who := "licensee or other entity", what := "escort NRC individual and immediately notify Regional Administrator or Operations Center", cond := ["reasonable belief NRC employee/contractor is under influence/unfit"], quote := "escort the individual. In any such" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s26_8 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.8», "a", some 0⟩, rules := [{ kind := .prohibition, who := "NRC", what := "conduct or sponsor information collection", exc := ["displays valid OMB control number"], refs := [⟨UsLaw.Usc.T44.«s3501», "", none⟩], quote := "NRC may not conduct or sponsor" },
-        { kind := .exemption, who := "person", what := "responding to collection of information", exc := ["displays valid OMB control number"], refs := [⟨UsLaw.Usc.T44.«s3501», "", none⟩], quote := "a person is not required to" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.8», "b", some 1⟩, rules := [{ kind := .other, who := "OMB", what := "approved information collection requirements in listed sections", refs := [⟨UsLaw.Cfr.T10.«s26.9», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.27», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.29», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.31», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.33», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.35», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.37», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.39», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.41», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.53», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.55», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.57», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.59», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.61», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.63», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.65», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.67», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.69», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.75», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.77», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.85», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.87», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.89», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.91», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.93», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.95», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.97», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.99», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.101», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.103», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.107», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.109», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.111», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.113», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.115», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.117», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.119», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.125», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.127», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.129», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.135», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.137», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.139», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.153», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.157», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.159», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.163», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.165», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.167», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.168», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.169», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.183», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.185», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.187», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.189», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.202», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.203», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.205», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.207», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.211», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.401», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.403», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.405», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.406», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.407», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.411», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.413», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.415», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.417», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.603», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.605», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.606», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.607», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.608», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.609», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.611», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.613», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.617», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.619», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.711», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.713», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.715», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.717», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.719», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.821», "", none⟩], quote := "approved information collection requirements contained" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s26_81 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.81»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.81», "", none⟩, rules := [{ kind := .purpose, who := "NRC", what := "subpart governs specimen collections for drug and alcohol testing", scope := "/us/cfr/t10/pt26/subptE", refs := [⟨UsLaw.Cfr.T10.«s26.3», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s26.3», "d", some 8⟩, ⟨UsLaw.Cfr.T10.«s26.4», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s26.4», "d", some 8⟩, ⟨UsLaw.Cfr.T10.«s26.4», "g", some 29⟩], quote := "" },
-        { kind := .duty, who := "licensee or entity in § 26.3(c)", what := "conduct testing under this subpart or 49 CFR part 40", scope := "/us/cfr/t10/s26.4/e, /us/cfr/t10/s26.4/f", refs := [⟨UsLaw.Cfr.T10.«s26.3», "c", some 2⟩, ⟨UsLaw.Cfr.T10.«s26.4», "e", some 14⟩, ⟨UsLaw.Cfr.T10.«s26.4», "f", some 28⟩], quote := "" },
-        { kind := .exemption, who := "licensee or other entity", what := "exempt from subpart for collections under 49 CFR part 40", refs := [⟨UsLaw.Cfr.T10.«s26.4», "j", some 41⟩, ⟨UsLaw.Cfr.T10.«s26.31», "b/2", some 10⟩], quote := "" },
-        { kind := .effect, who := "licensee or entity in § 26.3(f)", what := "subpart applies if electing not to implement subpart M", scope := "/us/cfr/t10/s26.4", refs := [⟨UsLaw.Cfr.T10.«s26.3», "f", some 10⟩, ⟨UsLaw.Cfr.T10.«s26.605», "", none⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T10.«s1303.116», "", none⟩, rules := [{ kind := .effect, who := "part 1303", what := "does not entitle person to service or disclosure not under FOIA", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "Nothing in this part shall be" }] }],
     worded := [none] }
 
-noncomputable def c_s26_821 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.821»,
+noncomputable def c_s1304_101 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s1304.101»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.821», "a", some 0⟩, rules := [{ kind := .duty, who := "licensee and other entity subject to this part", what := "permit NRC representatives to inspect premises, activities, personnel, records", quote := "shall permit duly authorized NRC representatives" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.821», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.821», "b/1", some 2⟩, rules := [{ kind := .duty, who := "licensees or other entities and their C/Vs", what := "show licensee or other entity is responsible for FFD", scope := "written agreements", refs := [⟨UsLaw.Cfr.T10.«s26.821», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.821», "b/2", some 3⟩, rules := [{ kind := .duty, who := "licensees or other entities and their C/Vs", what := "show authorized NRC representatives may inspect records", scope := "written agreements", refs := [⟨UsLaw.Cfr.T10.«s26.821», "b", some 1⟩], quote := "Duly authorized NRC representatives may inspect" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.101», "", none⟩, rules := [{ kind := .purpose, who := "part 1304", what := "set policies and procedures for systems of records under Privacy Act", refs := [⟨UsLaw.Usc.T5.«s552a», "", none⟩], quote := "sets forth the policies and procedures" }] }],
+    worded := [none] }
 
-noncomputable def c_s26_823 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.823»,
+noncomputable def c_s1304_102 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s1304.102»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.823», "a", some 0⟩, rules := [{ kind := .effect, who := "injunction or court order", what := "available to prohibit violation of covered acts or regulations", refs := [⟨UsLaw.Cfr.T10.«s26.823», "a/1", some 1⟩, ⟨UsLaw.Cfr.T10.«s26.823», "a/2", some 2⟩, ⟨UsLaw.Cfr.T10.«s26.823», "a/3", some 3⟩], quote := "may be obtained to prohibit a violation" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.823», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.823», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.823», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.823», "b", some 4⟩, rules := [{ kind := .effect, who := "court order", what := "available for payment of civil penalty under section 234", refs := [⟨UsLaw.Cfr.T10.«s26.823», "b/1", some 5⟩, ⟨UsLaw.Cfr.T10.«s26.823», "b/2", some 6⟩, ⟨UsLaw.Cfr.T10.«s26.823», "b/3", some 7⟩, ⟨UsLaw.Cfr.T10.«s26.823», "b/4", some 8⟩, ⟨UsLaw.Cfr.T10.«s26.823», "b/5", some 9⟩], quote := "may be obtained for the payment" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.823», "b/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.823», "b/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.823», "b/3", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.823», "b/4", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.823», "b/5", some 9⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.102», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.102», "a", some 0⟩, rules := [{ kind := .definition, who := "Agency", what := "executive department, military department, government corporation, or executive branch establishment", quote := "executive department, military department, government" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.102», "b", some 1⟩, rules := [{ kind := .definition, who := "Individual", what := "citizen of United States or alien lawfully admitted for permanent residence", quote := "citizen of the United States or" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.102», "c", some 2⟩, rules := [{ kind := .definition, who := "Maintain", what := "collect, use, store, or disseminate records, including exercising control", quote := "collect, use, store, or disseminate" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.102», "d", some 3⟩, rules := [{ kind := .definition, who := "Record", what := "item, collection, or grouping of information about an individual", quote := "any item, collection, or grouping of" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.102», "e", some 4⟩, rules := [{ kind := .definition, who := "System of records", what := "group of records from which information is retrievable by identifier", quote := "group of records under the control" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.102», "f", some 5⟩, rules := [{ kind := .definition, who := "Routine use", what := "use of record for purpose compatible with purpose collected", quote := "use of a record for a" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.102», "g", some 6⟩, rules := [{ kind := .definition, who := "Designated Privacy Act Officer", what := "person named by Board to administer Privacy Act regulations", refs := [⟨UsLaw.Cfr.T10.«s1304.102», "g/1", some 7⟩, ⟨UsLaw.Cfr.T10.«s1304.102», "g/2", some 8⟩], quote := "person named by the board to" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.102», "g/1", some 7⟩, rules := [{ kind := .effect, who := "Designated Privacy Act Officer", what := "is officer having custody or responsibility for agency records", quote := "having custody of, or responsibility for" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.102», "g/2", some 8⟩, rules := [{ kind := .effect, who := "Designated Privacy Act Officer", what := "is officer having responsibility for authorizing or denying record production", refs := [⟨UsLaw.Usc.T5.«s552a», "", none⟩], quote := "responsibility for authorizing or denying production" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.102», "h", some 9⟩, rules := [{ kind := .definition, who := "Executive Director", what := "chief operating officer of the Board", quote := "chief operating officer of the Board" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.102», "i", some 10⟩, rules := [{ kind := .definition, who := "Member", what := "individual appointed to serve on the Board by the President", quote := "appointed to serve on the Board" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.102», "j", some 11⟩, rules := [{ kind := .definition, who := "Days", what := "standard working days, excluding weekends and federal holidays", quote := "standard working days, excluding weekends" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.102», "k", some 12⟩, rules := [{ kind := .definition, who := "Act", what := "the Privacy Act of 1974", refs := [⟨UsLaw.Usc.T5.«s552a», "", none⟩], quote := "Privacy Act of 1974" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
-noncomputable def c_s26_825 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.825»,
+noncomputable def c_s1304_103 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s1304.103»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.825», "a", some 0⟩, rules := [{ kind := .effect, who := "Part 26 regulations", what := "issued under section 161b, 161i, or 161o for section 223", exc := ["listed in paragraph (b)"], refs := [⟨UsLaw.Cfr.T10.«s26.825», "b", some 1⟩], quote := "all of the regulations in Part 26" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.825», "b", some 1⟩, rules := [{ kind := .exemption, who := "listed sections of Part 26", what := "not issued under sections 161b, 161i, or 161o", refs := [⟨UsLaw.Cfr.T10.«s26.1», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.3», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.5», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.7», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.8», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.9», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.11», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.51», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.81», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.121», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.151», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.181», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.201», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.601», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.823», "", none⟩, ⟨UsLaw.Cfr.T10.«s26.825», "", none⟩], quote := "The regulations in this part that are not" }] }],
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.103», "a", some 0⟩, rules := [{ kind := .permission, who := "person", what := "file request regarding records about self in person, writing, or online", refs := [⟨UsLaw.Cfr.T10.«s1304.103», "b", some 1⟩, ⟨UsLaw.Cfr.T10.«s1304.103», "c", some 2⟩, ⟨UsLaw.Cfr.T10.«s1304.103», "d", some 3⟩, ⟨UsLaw.Cfr.T10.«s1304.103», "e", some 4⟩], quote := "file a request in person or" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.103», "b", some 1⟩, rules := [{ kind := .procedure, who := "person", what := "submit in-person request to Privacy Act Officer marked as required", quote := "marked “Privacy Act Request” on each" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.103», "c", some 2⟩, rules := [{ kind := .procedure, who := "person", what := "send written request to Privacy Act Officer marked as required", quote := "Requests in writing may be sent" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.103», "d", some 3⟩, rules := [{ kind := .procedure, who := "person", what := "submit request via website using Contact NWTRB icon", quote := "Web site at www.nwtrb.gov, using" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.103», "e", some 4⟩, rules := [{ kind := .procedure, who := "person", what := "make telephone request by calling Privacy Act Officer at 703-235-4473", quote := "calling the Board's Privacy Act Officer" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s1304_104 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s1304.104»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.104», "a", some 0⟩, rules := [{ kind := .duty, who := "the Board", what := "maintain only necessary and relevant information about individuals with accuracy", exc := ["retired records"], quote := "maintain only such information about an" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.104», "b", some 1⟩, rules := [{ kind := .prohibition, who := "the Board", what := "maintain records describing individual's First Amendment rights exercise", exc := ["authorized by statute or subject", "authorized law enforcement activity"], quote := "not maintain any record about any" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s26_83 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.83»,
+noncomputable def c_s1304_105 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s1304.105»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.83», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.83», "a", some 0⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "collect breath or oral fluids for initial alcohol tests", exc := ["permitted under § 26.31(d)(5)"], quote := "" },
-        { kind := .duty, who := "licensee or other entity", what := "collect breath for confirmatory alcohol tests", exc := ["permitted under § 26.31(d)(5)"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.83», "b", some 1⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "collect only urine for initial and confirmatory drug tests", exc := ["permitted under § 26.31(d)(5)", "policy permits oral fluid under § 26.115(a)"], refs := [⟨UsLaw.Cfr.T10.«s26.115», "a/1", some 1⟩, ⟨UsLaw.Cfr.T10.«s26.115», "a/5", some 5⟩], quote := "" },
-        { kind := .duty, who := "licensee or other entity", what := "collect and test same specimen type for each condition", refs := [⟨UsLaw.Cfr.T10.«s26.115», "a/1", some 1⟩, ⟨UsLaw.Cfr.T10.«s26.115», "a/5", some 5⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.105», "a", some 0⟩, rules := [{ kind := .procedure, who := "requester", what := "include name, address, telephone, system of records, and helpful info", refs := [⟨UsLaw.Cfr.T10.«s1304.105», "a/1", some 1⟩, ⟨UsLaw.Cfr.T10.«s1304.105», "a/2", some 2⟩, ⟨UsLaw.Cfr.T10.«s1304.105», "a/3", some 3⟩], quote := "include the following information" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.105», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "requester", what := "include full name, address, and telephone number in record request", quote := "Full name, address, and telephone" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.105», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "requester", what := "include system of records containing desired information in request", quote := "The system of records containing the" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.105», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "requester", what := "include other information believed to help locate the record", quote := "Any other information that the requester" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.105», "b", some 4⟩, rules := [{ kind := .procedure, who := "person", what := "request access to own records in writing to Privacy Act Officer", quote := "request access to his or her" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.105», "c", some 5⟩, rules := [{ kind := .procedure, who := "person", what := "request access via website using Contact NWTRB icon", quote := "transmitted through the Board's Web site" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.105», "d", some 6⟩, rules := [{ kind := .permission, who := "person", what := "examine and request copies of own records on Board's premises", quote := "examine and request copies of his" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.105», "e", some 7⟩, rules := [{ kind := .duty, who := "requester", what := "provide proof of identification before viewing records", quote := "Before viewing the records, proof of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s1304_106 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s1304.106»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.106», "", none⟩, rules := [{ kind := .duty, who := "Privacy Act Officer", what := "ascertain record existence and exemption status and provide non-exempt info", refs := [⟨UsLaw.Cfr.T10.«s1304.115», "", none⟩], quote := "ascertain: Whether the records identified by" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.106», "a", some 0⟩, rules := [{ kind := .duty, who := "Privacy Act Officer", what := "acknowledge written request within 5 days and respond within 15 days", when := "within 5 and 15 working days", quote := "acknowledge its receipt and will advise" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.106», "b", some 1⟩, rules := [{ kind := .duty, who := "Privacy Act Officer", what := "arrange appointment within 15 days of in-person or telephone request", when := "within 15 days", refs := [⟨UsLaw.Cfr.T10.«s1304.105», "", none⟩], quote := "contact the requestor and arrange an" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.106», "c", some 2⟩, rules := [{ kind := .duty, who := "Privacy Act Officer", what := "inform requester litigation records are not subject to release", refs := [⟨UsLaw.Usc.T5.«s552a», "d/5", some 62⟩], quote := "not subject to release under the" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s1304_107 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s1304.107»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.107», "", none⟩, rules := [{ kind := .effect, who := "the Board", what := "charge copying fee, first 100 black-and-white pages free", amt := "$0.10 per page b/w, $0.20 per page color", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "fee will not be charged for" }] }],
+    worded := [none] }
+
+noncomputable def c_s1304_108 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s1304.108»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.108», "", none⟩, rules := [{ kind := .permission, who := "requester", what := "file written appeal to Executive Director within 20 working days response", when := "within 20 working days of receipt", quote := "file an appeal in writing" }] }],
+    worded := [none] }
+
+noncomputable def c_s1304_109 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s1304.109»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.109», "a", some 0⟩, rules := [{ kind := .right, who := "person", what := "request correction of own record covered under Privacy Act", refs := [⟨UsLaw.Usc.T5.«s552a», "", none⟩], quote := "entitled to request correction of his" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.109», "b", some 1⟩, rules := [{ kind := .duty, who := "Privacy Act Officer", what := "acknowledge within 5 working days and endeavor response within 20 days", when := "within 5 working days", quote := "acknowledged by the Privacy Act Officer" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s1304_110 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s1304.110»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.110», "a", some 0⟩, rules := [{ kind := .prohibition, who := "the Board", what := "disclose record in system of records without written consent", exc := ["a/1", "a/2", "a/3", "a/4", "a/5", "a/6", "a/7", "a/8", "a/9", "a/10", "a/11", "a/12"], refs := [⟨UsLaw.Cfr.T10.«s1304.110», "a/1", some 1⟩, ⟨UsLaw.Cfr.T10.«s1304.110», "a/2", some 2⟩, ⟨UsLaw.Cfr.T10.«s1304.110», "a/3", some 3⟩, ⟨UsLaw.Cfr.T10.«s1304.110», "a/4", some 4⟩, ⟨UsLaw.Cfr.T10.«s1304.110», "a/5", some 5⟩, ⟨UsLaw.Cfr.T10.«s1304.110», "a/6", some 6⟩, ⟨UsLaw.Cfr.T10.«s1304.110», "a/7", some 7⟩, ⟨UsLaw.Cfr.T10.«s1304.110», "a/8", some 8⟩, ⟨UsLaw.Cfr.T10.«s1304.110», "a/9", some 9⟩, ⟨UsLaw.Cfr.T10.«s1304.110», "a/10", some 10⟩, ⟨UsLaw.Cfr.T10.«s1304.110», "a/11", some 11⟩, ⟨UsLaw.Cfr.T10.«s1304.110», "a/12", some 12⟩], quote := "not disclose any record that is" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.110», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "the Board", what := "disclosure permitted if required by employee in official duties", quote := "Required by an employee or agent" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.110», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "the Board", what := "disclosure permitted if required under FOIA", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "Required under the provisions of the" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.110», "a/3", some 3⟩, rules := [{ kind := .exemption, who := "the Board", what := "disclosure permitted for routine use published in Federal Register", quote := "For a routine use as published" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.110», "a/4", some 4⟩, rules := [{ kind := .exemption, who := "the Board", what := "disclosure permitted to Census Bureau under title 13", quote := "To the Census Bureau for planning" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.110», "a/5", some 5⟩, rules := [{ kind := .exemption, who := "the Board", what := "disclosure permitted for non-identifiable statistical research or reporting", quote := "solely as a statistical research or" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.110», "a/6", some 6⟩, rules := [{ kind := .exemption, who := "the Board", what := "disclosure permitted to NARA for preservation or evaluation", quote := "To the National Archives and Records" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.110», "a/7", some 7⟩, rules := [{ kind := .exemption, who := "the Board", what := "disclosure permitted for civil or criminal law enforcement activity", quote := "civil or criminal law enforcement activity" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.110», "a/8", some 8⟩, rules := [{ kind := .exemption, who := "the Board", what := "disclosure permitted upon showing of compelling health or safety circumstances", quote := "compelling circumstances affecting the health or" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.110», "a/9", some 9⟩, rules := [{ kind := .exemption, who := "the Board", what := "disclosure permitted to Congress or authorized congressional committee", quote := "To either House of Congress, or" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.110», "a/10", some 10⟩, rules := [{ kind := .exemption, who := "the Board", what := "disclosure permitted to Comptroller General for official GAO duties", quote := "To the Comptroller General, or any" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.110», "a/11", some 11⟩, rules := [{ kind := .exemption, who := "the Board", what := "disclosure permitted pursuant to court order", quote := "Pursuant to an order of a" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.110», "a/12", some 12⟩, rules := [{ kind := .exemption, who := "the Board", what := "disclosure permitted to consumer reporting agency under 31 USC 3711(e)", refs := [⟨UsLaw.Usc.T31.«s3711», "e", some 11⟩], quote := "To a consumer reporting agency in" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.110», "b", some 13⟩, rules := [{ kind := .duty, who := "the Board", what := "make reasonable efforts to ensure record accuracy before third-party dissemination", exc := ["FOIA disseminations"], refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩, ⟨UsLaw.Cfr.T10.«s1304.110», "a/2", some 2⟩], quote := "ensure that the records are, or" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s1304_111 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s1304.111»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.111», "a", some 0⟩, rules := [{ kind := .duty, who := "the Board", what := "maintain log of date, nature, purpose, and recipient of disclosures", exc := ["disclosures to employees or under FOIA"], refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "maintain a log containing the date" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.111», "b", some 1⟩, rules := [{ kind := .duty, who := "the Board", what := "retain disclosure accounting for at least 5 years or record life", amt := "5 years", quote := "retain the accounting of each disclosure" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.111», "c", some 2⟩, rules := [{ kind := .duty, who := "the Board", what := "make disclosure accounting available to individual upon request", exc := ["law enforcement disclosures"], refs := [⟨UsLaw.Usc.T5.«s552a», "b/7", some 39⟩, ⟨UsLaw.Cfr.T10.«s1304.105», "", none⟩, ⟨UsLaw.Cfr.T10.«s1304.110», "a/7", some 7⟩], quote := "make the accounting of disclosures of" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s1304_112 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s1304.112»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.112», "a", some 0⟩, rules := [{ kind := .duty, who := "the Board", what := "publish information about significant additions or changes to systems", quote := "publish information about any significant additions" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.112», "b", some 1⟩, rules := [{ kind := .duty, who := "the Board", what := "publish notice of intent to amend at least 30 days prior", when := "at least 30 days before", quote := "publish a notice of intent to" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s1304_113 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s1304.113»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.113», "a", some 0⟩, rules := [{ kind := .duty, who := "the Board", what := "ensure system personnel are informed and employees receive privacy training", quote := "ensure that all persons involved in" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.113», "b", some 1⟩, rules := [{ kind := .duty, who := "the Board", what := "inform all employees of civil remedies under Privacy Act", refs := [⟨UsLaw.Usc.T5.«s552a», "g/1", some 96⟩], quote := "All employees shall be informed of" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s1304_114 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s1304.114»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.114», "", none⟩, rules := [{ kind := .duty, who := "Board", what := "maintain adequate technical, physical, and security safeguards", quote := "maintaining adequate technical, physical, and security safeguards" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.114», "a/1", some 1⟩, rules := [{ kind := .permission, who := "anyone", what := "use, hold, or store records in system", cond := ["facilities prevent unauthorized access"], quote := "may be used, held, or stored" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.114», "a/2", some 2⟩, rules := [{ kind := .permission, who := "person whose duties require access", what := "access and use system of records", cond := ["for routine uses or other permitted uses"], quote := "shall be permitted only to persons" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.114», "a/3", some 3⟩, rules := [{ kind := .permission, who := "individual to whom record pertains", what := "access records within system of records", exc := ["access by Board employees or agents", "upon written request"], quote := "access to records within a system" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.114», "a/4", some 4⟩, rules := [{ kind := .duty, who := "Board", what := "ensure persons requiring access are adequately trained", quote := "ensure that all persons whose duties require" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.114», "a/5", some 5⟩, rules := [{ kind := .duty, who := "Board", what := "dispose and destroy identifiable personal records by shredding", refs := [⟨UsLaw.Cfr.T10.«s1304.114», "a/5", some 5⟩], quote := "shall be done by shredding" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.114», "b/1", some 7⟩, rules := [{ kind := .permission, who := "Board", what := "process, store, or maintain identifiable personal information", cond := ["facilities or conditions prevent unauthorized access"], quote := "may be processed, stored, or maintained" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.114», "b/2", some 8⟩, rules := [{ kind := .duty, who := "Board", what := "limit access to automated systems and maintain controls", quote := "shall be limited to those persons" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.114», "b/3", some 9⟩, rules := [{ kind := .duty, who := "person requiring access", what := "be adequately trained in security and privacy", quote := "shall be adequately trained in the security" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.114», "b/4", some 10⟩, rules := [{ kind := .duty, who := "Board", what := "dispose of identifiable personal data per specified methods", quote := "shall be done by shredding, burning" }] }],
+    worded := [none, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s1304_115 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s1304.115»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.115», "", none⟩, rules := [{ kind := .other, who := "Board", what := "has no exempt systems of records", quote := "currently has no exempt systems of records" }] }],
+    worded := [none] }
+
+noncomputable def c_s1304_116 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s1304.116»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s1304.116», "", none⟩, rules := [{ kind := .prohibition, who := "Board", what := "sell or rent an individual's name or address", exc := ["specifically authorized by law"], quote := "shall not sell or rent an individual's" }] }],
+    worded := [none] }
+
+noncomputable def c_s14_1 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s14.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s14.1», "a", some 0⟩, rules := [{ kind := .definition, who := "Nuclear Regulatory Commission", what := "agency established by section 201(a) of ERA", scope := "/us/cfr/t10/p14", quote := "mean the agency established by section" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s14.1», "b", some 1⟩, rules := [{ kind := .effect, who := "regulations in this part", what := "supplement DOJ regulations in 28 CFR 14 and 15", quote := "supplement the Department of Justice's regulations" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s14.1», "c", some 2⟩, rules := [{ kind := .effect, who := "regulations in this part", what := "apply to administrative FTCA claims against United States", when := "asserted on or after effective date", quote := "apply to administrative claims under the" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s14_15 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s14.15»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s14.15», "", none⟩, rules := [{ kind := .duty, who := "claimant", what := "mail or deliver claim to employee's office", quote := "claimant shall mail or deliver the" },
+        { kind := .duty, who := "claimant", what := "file claim with OGC if office unknown", cond := ["office of employment is not known"], quote := "claimant shall file the claim with" }] }],
+    worded := [none] }
+
+noncomputable def c_s14_33 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s14.33»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s14.33», "", none⟩, rules := [{ kind := .power, who := "General Counsel", what := "adjust determine compromise and settle claim", refs := [⟨UsLaw.Usc.T28.«s2672», "", none⟩], quote := "shall exercise the authority to adjust" }] }],
+    worded := [none] }
+
+noncomputable def c_s140_1 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s140.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s140.1», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "NRC", what := "provide procedures and requirements for licensee financial protection and indemnification", quote := "provide appropriate procedures and requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.1», "b", some 1⟩, rules := [{ kind := .purpose, who := "NRC", what := "provide procedures and requirements for uranium enrichment facility liability insurance", quote := "liability insurance required of uranium" }] }],
     worded := [none, some 0, some 1] }
 
-noncomputable def c_s26_85 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.85»,
+noncomputable def c_s140_10 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s140.10»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.85», "a", some 0⟩, rules := [{ kind := .duty, who := "collector", what := "be knowledgeable of requirements, policy, and keep current", quote := "" },
-        { kind := .duty, who := "collector", what := "receive qualification training and demonstrate proficiency before serving", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.85», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.85», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.85», "a/2/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.85», "a/2/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.85», "a/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.85», "a/4", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.85», "a/5", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.85», "b", some 8⟩, rules := [{ kind := .permission, who := "medical professional, technologist, or technician", what := "serve as collector without meeting qualification requirements", cond := ["b/1", "b/2", "b/3", "b/4", "b/5"], refs := [⟨UsLaw.Cfr.T10.«s26.85», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s26.85», "b/1", some 9⟩, ⟨UsLaw.Cfr.T10.«s26.85», "b/2", some 10⟩, ⟨UsLaw.Cfr.T10.«s26.85», "b/3", some 11⟩, ⟨UsLaw.Cfr.T10.«s26.85», "b/4", some 12⟩, ⟨UsLaw.Cfr.T10.«s26.85», "b/5", some 13⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.85», "b/1", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.85», "b/2", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.85», "b/3", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.85», "b/4", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.85», "b/5", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.85», "c", some 14⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "ensure qualified collection personnel are available to testify", refs := [⟨UsLaw.Cfr.T10.«s26.85», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.85», "d", some 15⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "include specified qualification, training, evaluation, and background records", scope := "collection site personnel files", refs := [⟨UsLaw.Cfr.T10.«s26.31», "b", some 1⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s26_87 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.87»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.87», "a", some 0⟩, rules := [{ kind := .duty, who := "FFD program", what := "maintain designated collection sites with necessary personnel, equipment, storage", quote := "" },
-        { kind := .permission, who := "FFD program", what := "use properly equipped mobile facility meeting requirements as collection site", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.87», "b", some 1⟩, rules := [{ kind := .duty, who := "collector", what := "provide visual privacy for alcohol results and oral fluid", quote := "" },
-        { kind := .duty, who := "collector", what := "provide individual privacy for urine submission", exc := ["directly observed collection is required"], quote := "" },
-        { kind := .prohibition, who := "unauthorized personnel", what := "be present for specimen collection", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.87», "c", some 2⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "ensure contracts permit unannounced NRC and entity inspections/audits", scope := "collection site services contracts", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.87», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.87», "d/1", some 4⟩, rules := [{ kind := .prohibition, who := "unauthorized personnel", what := "enter collection or storage areas of designated collection site", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.87», "d/2", some 5⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "secure dedicated collection site at all times", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.87», "d/3", some 6⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "secure area and post authorized-personnel sign during collection", cond := ["site cannot be dedicated solely to collections"], when := "during collection time period", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.87», "e", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.87», "e/1", some 8⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "place bluing/coloring agents in standing water sources", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.87», "e/2", some 9⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "render unusable or eliminate other water sources in enclosure", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.87», "e/3", some 10⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "remove or secure potential specimen contaminants from site", quote := "" },
-        { kind := .duty, who := "collector", what := "inspect enclosure before each collection for subversive materials", when := "before each collection", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.87», "f", some 11⟩, rules := [{ kind := .permission, who := "licensee or other entity", what := "use public, onsite, or hospital room if site inaccessible", refs := [⟨UsLaw.Cfr.T10.«s26.87», "f/1", some 12⟩, ⟨UsLaw.Cfr.T10.«s26.87», "f/2", some 13⟩, ⟨UsLaw.Cfr.T10.«s26.87», "f/3", some 14⟩, ⟨UsLaw.Cfr.T10.«s26.87», "f/4", some 15⟩, ⟨UsLaw.Cfr.T10.«s26.87», "f/5", some 16⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.87», "f/1", some 12⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "secure facility visually and post sign or assign monitor", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.87», "f/2", some 13⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "place water coloring agent in toilet and accessible standing water", cond := ["practical and urine specimen collected"], refs := [⟨UsLaw.Cfr.T10.«s26.87», "e/1", some 8⟩], quote := "" },
-        { kind := .duty, who := "collector", what := "instruct donor not to flush toilet", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.87», "f/3", some 14⟩, rules := [{ kind := .duty, who := "collector", what := "accompany donor to collection area outside stall or door", cond := ["urine collection"], quote := "" },
-        { kind := .duty, who := "collector", what := "select and instruct same-gender person if collector unavailable", cond := ["collector of same gender not available"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.87», "f/4", some 15⟩, rules := [{ kind := .duty, who := "collector", what := "inspect toilet bowl, flush toilet, and instruct donor on chain-of-custody", when := "upon obtaining possession of urine specimen", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.87», "f/5", some 16⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "keep specimen under direct control of authorized individual", cond := ["continuous physical security is impractical"], refs := [⟨UsLaw.Cfr.T10.«s26.117», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s26_89 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.89»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.89», "a", some 0⟩, rules := [{ kind := .duty, who := "collector", what := "inform FFD management when individual does not appear timely", quote := "" },
-        { kind := .duty, who := "FFD program management", what := "determine if tardiness or failure to appear constitutes policy violation", quote := "" },
-        { kind := .duty, who := "licensee or other entity", what := "impose sanctions in § 26.75(b) for subversion attempt", cond := ["tardiness or failure represents subversion attempt"], refs := [⟨UsLaw.Cfr.T10.«s26.75», "b", some 1⟩], quote := "" },
-        { kind := .duty, who := "licensee or other entity", what := "test individual at earliest practical opportunity without imposing sanctions", cond := ["tardiness or failure is not subversion attempt"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.89», "b", some 1⟩, rules := [{ kind := .duty, who := "donor", what := "provide acceptable identification before testing", when := "before testing", refs := [⟨UsLaw.Cfr.T10.«s26.89», "b/1", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.89», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "licensee or other entity", what := "accept faxes or photocopies of identification", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.89», "b/2", some 3⟩, rules := [{ kind := .duty, who := "collector", what := "proceed with test and immediately notify FFD program management", cond := ["donor lacks acceptable ID", "not pre-access testing"], quote := "" },
-        { kind := .duty, who := "FFD program management", what := "verify identity via supervisor or other steps", when := "informed donor lacks ID", quote := "" },
-        { kind := .prohibition, who := "donor", what := "leave collection site except under supervision before identity established | until: identity has been established", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.89», "b/3", some 4⟩, rules := [{ kind := .prohibition, who := "collector", what := "proceed with collection if donor lacks ID for pre-access test", cond := ["donor lacks acceptable ID for pre-access testing"], quote := "" },
-        { kind := .duty, who := "collector", what := "inform FFD program management when ID is not presented", cond := ["donor lacks acceptable ID for pre-access testing"], quote := "" },
-        { kind := .duty, who := "FFD program management", what := "investigate if lack of ID represents subversion attempt", when := "informed donor lacks ID for pre-access testing", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.89», "b/4", some 5⟩, rules := [{ kind := .duty, who := "collector", what := "explain procedure, show forms, and ask donor to sign consent", quote := "" },
-        { kind := .prohibition, who := "licensee or other entity", what := "require donor to list prescription or over-the-counter medications", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.89», "c", some 6⟩, rules := [{ kind := .duty, who := "collector", what := "inform donor refusal to cooperate brings subversion sanctions", refs := [⟨UsLaw.Cfr.T10.«s26.75», "b", some 1⟩], quote := "" },
-        { kind := .duty, who := "collector", what := "inform FFD program management if donor refuses to cooperate", cond := ["donor refuses to cooperate"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.89», "d", some 7⟩, rules := [{ kind := .duty, who := "collector", what := "conduct only one collection procedure at any given time", exc := ["as described in § 26.109(b)(1)"], refs := [⟨UsLaw.Cfr.T10.«s26.109», "b/1", some 2⟩], quote := "" },
-        { kind := .effect, who := "collection procedure", what := "completed upon sealing, dating, initialing CCF, or refusal determination", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s26_9 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.9», "", none⟩, rules := [{ kind := .power, who := "Commission", what := "grant exemptions from part 26 regulations", cond := ["authorized by law", "not endanger life or property", "otherwise in public interest"], quote := "Commission may grant such exemptions" }] }],
+      { loc := ⟨UsLaw.Cfr.T10.«s140.10», "", none⟩, rules := [{ kind := .effect, who := "Subpart B", what := "apply to nuclear reactor applicants, licensees, and plutonium plants", exc := ["found to be Federal agencies", "found to be nonprofit educational institutions"], quote := "This subpart applies to each" }] }],
     worded := [none] }
 
-noncomputable def c_s26_91 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.91»,
+noncomputable def c_s140_107 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s140.107»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.91», "a", some 0⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "use only NHTSA-approved ASDs listed in current CPL", quote := "" },
-        { kind := .permission, who := "licensee or other entity", what := "use listed ASD for initial alcohol tests only", quote := "" },
-        { kind := .prohibition, who := "licensee or other entity", what := "use ASD for confirmatory alcohol tests", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.91», "b", some 1⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "use listed non-asterisk EBT meeting paragraph (c) for confirmation", refs := [⟨UsLaw.Cfr.T10.«s26.91», "c", some 2⟩], quote := "" },
-        { kind := .permission, who := "licensee or other entity", what := "use listed EBT meeting paragraph (c) for initial tests", refs := [⟨UsLaw.Cfr.T10.«s26.91», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.91», "c", some 2⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "use listed EBT with capabilities (1)–(6) for confirmation", refs := [⟨UsLaw.Cfr.T10.«s26.91», "c/1", some 3⟩, ⟨UsLaw.Cfr.T10.«s26.91», "c/2", some 4⟩, ⟨UsLaw.Cfr.T10.«s26.91», "c/3", some 5⟩, ⟨UsLaw.Cfr.T10.«s26.91», "c/4", some 6⟩, ⟨UsLaw.Cfr.T10.«s26.91», "c/5", some 7⟩, ⟨UsLaw.Cfr.T10.«s26.91», "c/6", some 8⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.91», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.91», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.91», "c/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.91», "c/4", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.91», "c/5", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.91», "c/6", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.91», "d/1", some 10⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "implement most recent NHTSA quality assurance plan for ASDs", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.91», "d/2", some 11⟩, rules := [{ kind := .prohibition, who := "licensee or other entity", what := "use expired ASD or ASD failing quality control checks", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.91», "d/3", some 12⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "follow paragraph (e) use and care requirements for qualifying ASDs", refs := [⟨UsLaw.Cfr.T10.«s26.91», "e/1", some 14⟩, ⟨UsLaw.Cfr.T10.«s26.91», "e/5", some 20⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.91», "e/1", some 14⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "implement manufacturer use/care instructions and QA plan for EBT", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.91», "e/2", some 15⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "use only NHTSA CPL calibrating units for calibration checks", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.91», "e/3", some 16⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "take failed EBT out of service until repaired and calibrated", cond := ["EBT fails external calibration check"], quote := "" },
-        { kind := .prohibition, who := "licensee or other entity", what := "use failed EBT before repair and passing calibration check", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.91», "e/4", some 17⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "implement cancellation procedure under (i) or post-test calibration under (ii)", refs := [⟨UsLaw.Cfr.T10.«s26.91», "e/4/i", some 18⟩, ⟨UsLaw.Cfr.T10.«s26.91», "e/4/ii", some 19⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.91», "e/4/i", some 18⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "cancel confirmed positives obtained after last passed calibration", cond := ["EBT fails external calibration check and option elected"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.91», "e/4/ii", some 19⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "conduct post-positive calibration check in presence of donor", cond := ["option elected"], when := "after every confirmed positive test result", quote := "" },
-        { kind := .duty, who := "licensee or other entity", what := "cancel result and retest on different EBT if calibration fails", cond := ["post-test calibration check fails"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.91», "e/5", some 20⟩, rules := [{ kind := .duty, who := "licensee or other entity", what := "ensure EBT service is performed only by certified individuals", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
+      { loc := ⟨UsLaw.Cfr.T10.«s140.107», "", none⟩, rules := [{ kind := .other, who := "licensee and NRC", what := "enter into indemnity agreement pursuant to Atomic Energy Act", quote := "is entered into by and between" }] }],
+    worded := [none] }
 
-noncomputable def c_s26_93 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.93»,
+noncomputable def c_s140_108 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s140.108»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.93», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.93», "a/1", some 1⟩, rules := [{ kind := .duty, who := "collector", what := "inquire about eating, drinking, or foreign mouth objects", when := "immediately before collecting alcohol specimen", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.93», "a/2", some 2⟩, rules := [{ kind := .permission, who := "collector", what := "proceed with alcohol testing", cond := ["donor states no prohibited activities in past 15 min"], refs := [⟨UsLaw.Cfr.T10.«s26.93», "a/1", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.93», "a/3", some 3⟩, rules := [{ kind := .duty, who := "collector", what := "inform donor of 15-minute waiting period requirement", cond := ["donor engaged in prohibited activities"], refs := [⟨UsLaw.Cfr.T10.«s26.93», "a/1", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.93», "a/4", some 4⟩, rules := [{ kind := .duty, who := "collector", what := "explain benefit of avoiding activities during collection", refs := [⟨UsLaw.Cfr.T10.«s26.93», "a/1", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.93», "a/5", some 5⟩, rules := [{ kind := .duty, who := "collector", what := "explain testing will occur after waiting period regardless of compliance", refs := [⟨UsLaw.Cfr.T10.«s26.93», "a/3", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.93», "a/6", some 6⟩, rules := [{ kind := .duty, who := "collector", what := "document communication of instructions to donor", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.93», "b", some 7⟩, rules := [{ kind := .duty, who := "collector", what := "begin for-cause testing as soon as reasonably practical", exc := ["15-minute waiting period is necessary"], quote := "" },
-        { kind := .prohibition, who := "collector", what := "delay for-cause alcohol testing to collect drug specimen", when := "for-cause alcohol testing required", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+      { loc := ⟨UsLaw.Cfr.T10.«s140.108», "", none⟩, rules := [{ kind := .effect, who := "licensee and Commission", what := "form of indemnity agreement applies to plutonium processing licensees", quote := "This Indemnity Agreement No." }] }],
+    worded := [none] }
 
-noncomputable def c_s26_95 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.95»,
+noncomputable def c_s140_109 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s140.109»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.95», "a", some 0⟩, rules := [{ kind := .duty, who := "collector", what := "perform initial breath test as soon as practical", when := "after negative declaration or 15-minute period elapses", refs := [⟨UsLaw.Cfr.T10.«s26.93», "a/1", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.95», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.95», "b/1", some 2⟩, rules := [{ kind := .duty, who := "collector", what := "select or allow donor to select sealed mouthpiece", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.95», "b/2", some 3⟩, rules := [{ kind := .duty, who := "collector", what := "open mouthpiece in donor view and insert into device", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.95», "b/3", some 4⟩, rules := [{ kind := .duty, who := "collector", what := "instruct donor to blow steadily and forcefully into mouthpiece", amt := "at least 6 seconds", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.95», "b/4", some 5⟩, rules := [{ kind := .duty, who := "collector", what := "show displayed or printed test result to donor", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.95», "b/5", some 6⟩, rules := [{ kind := .duty, who := "collector", what := "ensure test result record associates with donor securely", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.95», "c", some 7⟩, rules := [{ kind := .duty, who := "collector", what := "collect only one breath specimen for initial test", exc := ["problems in administration require additional collection"], amt := "1 breath specimen", quote := "" },
-        { kind := .duty, who := "collector", what := "rely on first successful test result to determine confirmation need", cond := ["additional collection is required"], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+      { loc := ⟨UsLaw.Cfr.T10.«s140.109», "", none⟩, rules := [{ kind := .effect, who := "Nuclear Energy Liability Insurance Association master policy", what := "incorporates secondary financial protection terms, conditions, certificates, and forms", quote := "Nuclear Energy Liability Insurance Association master policy" }] }],
+    worded := [none] }
 
-noncomputable def c_s26_97 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.97»,
+noncomputable def c_s140_11 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s140.11»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.97», "a", some 0⟩, rules := [{ kind := .duty, who := "collector", what := "perform oral fluid collection per manufacturer's instructions", refs := [⟨UsLaw.Cfr.T10.«s26.607», "g/2", some 37⟩], quote := "shall perform the oral fluid specimen" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.97», "a/1", some 1⟩, rules := [{ kind := .duty, who := "collector", what := "check expiration date and show to donor", quote := "Check the expiration date on the" },
-        { kind := .prohibition, who := "collector", what := "not use device after its expiration date", quote := "may not be used after its" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.97», "a/2", some 2⟩, rules := [{ kind := .duty, who := "collector", what := "open sealed device package in presence of donor", quote := "Open an individually wrapped or sealed" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.97», "a/3", some 3⟩, rules := [{ kind := .duty, who := "collector", what := "offer donor choice of using device", quote := "Offer the donor the choice of" },
-        { kind := .duty, who := "collector", what := "instruct donor on proper device insertion", cond := ["donor chooses to use device"], quote := "instruct the donor to insert the" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.97», "a/4", some 4⟩, rules := [{ kind := .duty, who := "collector", what := "insert device and gather oral fluids", cond := ["donor refuses or device failed activation"], quote := "insert the device into the donor's" },
-        { kind := .duty, who := "collector", what := "wear single-use gloves and change each collection", quote := "wear single-use examination or similar gloves" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.97», "a/5", some 5⟩, rules := [{ kind := .duty, who := "collector", what := "follow manufacturer steps to ensure device activated", when := "device is removed from mouth", quote := "follow the manufacturer's instructions regarding necessary" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.97», "b", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.97», "b/1", some 7⟩, rules := [{ kind := .duty, who := "collector", what := "discard device and conduct collection with new device", refs := [⟨UsLaw.Cfr.T10.«s26.97», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s26.607», "g/2", some 37⟩], quote := "Discard the device and conduct a" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.97», "b/2", some 8⟩, rules := [{ kind := .duty, who := "collector", what := "record reason for new specimen collection", refs := [⟨UsLaw.Cfr.T10.«s26.97», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s26.607», "g/2", some 37⟩], quote := "Record the reason for the new" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.97», "b/3", some 9⟩, rules := [{ kind := .duty, who := "collector", what := "offer choice of device user", exc := ["donor was responsible for needing new collection"], refs := [⟨UsLaw.Cfr.T10.«s26.97», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s26.607», "g/2", some 37⟩], quote := "Offer the donor the choice of" },
-        { kind := .duty, who := "collector", what := "use device to conduct specimen collection", cond := ["collector concludes donor was responsible"], refs := [⟨UsLaw.Cfr.T10.«s26.97», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s26.607», "g/2", some 37⟩], quote := "shall use the device to conduct" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.97», "b/4", some 10⟩, rules := [{ kind := .duty, who := "collector", what := "repeat procedures in paragraph a", refs := [⟨UsLaw.Cfr.T10.«s26.97», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s26.607», "g/2", some 37⟩], quote := "Repeat the procedures in paragraph (a)" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.97», "c", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.97», "c/1", some 12⟩, rules := [{ kind := .duty, who := "collector", what := "end collection and document failure reasons", cond := ["second collection attempt could not complete"], refs := [⟨UsLaw.Cfr.T10.«s26.97», "b", some 6⟩], quote := "End the collection of oral fluids" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.97», "c/2", some 13⟩, rules := [{ kind := .duty, who := "collector", what := "immediately conduct another specimen collection", cond := ["second collection attempt could not complete"], refs := [⟨UsLaw.Cfr.T10.«s26.97», "b", some 6⟩], quote := "Immediately conduct another specimen collection (i.e.," }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.97», "d", some 14⟩, rules := [{ kind := .duty, who := "collector", what := "read result within 15 minutes of test", when := "no sooner than manufacturer instructs", quote := "shall read the result displayed on" },
-        { kind := .duty, who := "collector", what := "show reading, record result, and record ASD use", quote := "show the device and its reading" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.97», "e", some 15⟩, rules := [{ kind := .prohibition, who := "person", what := "not reuse materials used in collecting oral fluids", quote := "may not be re-used." }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+      { loc := ⟨UsLaw.Cfr.T10.«s140.11», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.11», "a/1", some 1⟩, rules := [{ kind := .duty, who := "licensee", what := "maintain financial protection", amt := "$1,000,000", quote := "In the amount of $1,000,000" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.11», "a/2", some 2⟩, rules := [{ kind := .duty, who := "licensee", what := "maintain financial protection", amt := "$1,500,000", quote := "In the amount of $1,500,000" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.11», "a/3", some 3⟩, rules := [{ kind := .duty, who := "licensee", what := "maintain financial protection", exc := ["testing facility", "licensed under section 104b"], amt := "$2,500,000", quote := "In the amount of $2,500,000" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.11», "a/4", some 4⟩, rules := [{ kind := .duty, who := "licensee", what := "maintain primary and secondary financial protection", amt := "sum of $500,000,000 and secondary", quote := "In an amount equal to" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.11», "b", some 5⟩, rules := [{ kind := .effect, who := "primary financial protection", what := "is highest amount required for one reactor", cond := ["covers all reactors at location"], quote := "highest amount which would otherwise" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s26_99 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s26.99»,
+noncomputable def c_s140_12 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s140.12»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s26.99», "a", some 0⟩, rules := [{ kind := .duty, who := "collector", what := "declare initial test result as negative", cond := ["test result less than 0.02 BAC"], amt := "< 0.02 percent BAC", quote := "declare the test result as negative." }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s26.99», "b", some 1⟩, rules := [{ kind := .duty, who := "collector", what := "record conclusion time and inform donor confirmatory needed", cond := ["test result 0.02 BAC or higher"], amt := ">= 0.02 percent BAC", quote := "ensure that the time at which" }] }],
+      { loc := ⟨UsLaw.Cfr.T10.«s140.12», "a", some 0⟩, rules := [{ kind := .duty, who := "licensee", what := "maintain financial protection per formula", exc := ["determined in § 140.11"], amt := "$4,500,000 to $74,000,000", refs := [⟨UsLaw.Cfr.T10.«s140.11», "", none⟩], quote := "Each licensee is required to have" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.12», "b/1", some 2⟩, rules := [{ kind := .effect, who := "financial protection", what := "equals B times P", quote := "The formula is: x = B" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.12», "b/2", some 3⟩, rules := [{ kind := .definition, who := "formula variables", what := "defined as dollars, base amount, population factor", quote := "In the formula: x = Amount" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.12», "b/3", some 4⟩, rules := [{ kind := .effect, who := "base amount of financial protection", what := "is $185 times maximum thermal kilowatts", amt := "$185 per thermal kilowatt", quote := "The base amount of financial" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.12», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.12», "b/4/i", some 6⟩, rules := [{ kind := .procedure, who := "licensee", what := "determine area for population factor step 1", quote := "Step 1. The area to" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.12», "b/4/ii", some 7⟩, rules := [{ kind := .procedure, who := "licensee", what := "compute population quotients and determine factor", quote := "Step 2. Identify all minor" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.12», "c", some 8⟩, rules := [{ kind := .effect, who := "total financial protection", what := "is highest amount required for one reactor", cond := ["covers all reactors at location"], quote := "highest amount which would otherwise" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.12», "d", some 9⟩, rules := [{ kind := .effect, who := "calculated financial protection", what := "adjusted to next highest multiple of $100,000", exc := ["amount is multiple of $100,000"], amt := "next highest $100,000 multiple", quote := "adjusted to the next highest multiple" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s140_13 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s140.13»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s140.13», "", none⟩, rules := [{ kind := .duty, who := "permit or combined license holder", what := "maintain financial protection and file proof", amt := "$1,000,000", refs := [⟨UsLaw.Cfr.T10.«s140.15», "", none⟩], quote := "have and maintain financial protection in" }] }],
+    worded := [none] }
+
+noncomputable def c_s140_13a : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s140.13a»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s140.13a», "a", some 0⟩, rules := [{ kind := .duty, who := "part 70 license holder", what := "maintain financial protection and file proof", amt := "$200,000,000", refs := [⟨UsLaw.Cfr.T10.«s140.14», "", none⟩, ⟨UsLaw.Cfr.T10.«s140.15», "", none⟩], quote := "have and maintain financial protection in" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.13a», "b", some 1⟩, rules := [{ kind := .effect, who := "total financial protection", what := "is highest amount required for one plant", cond := ["covers all plants at location"], quote := "highest amount which would otherwise" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s30_1 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s30.1»,
+noncomputable def c_s140_13b : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s140.13b»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s30.1», "", none⟩, rules := [{ kind := .purpose, who := "this part", what := "prescribes rules governing domestic byproduct material licensing and exemptions", refs := [⟨UsLaw.Cfr.T10.«s30.10», "", none⟩], quote := "This part prescribes rules applicable to all" }] }],
+      { loc := ⟨UsLaw.Cfr.T10.«s140.13b», "", none⟩, rules := [{ kind := .duty, who := "license holder", what := "maintain liability insurance and file proof", refs := [⟨UsLaw.Cfr.T10.«s140.15», "", none⟩], quote := "required to have and maintain liability" }] }],
     worded := [none] }
 
-noncomputable def c_s30_2 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s30.2»,
+noncomputable def c_s140_14 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s140.14»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s30.2», "", none⟩, rules := [{ kind := .effect, who := "specific requirement in another part of this chapter", what := "governs over conflicting requirement in this part", quote := "specific requirement governs" }] }],
+      { loc := ⟨UsLaw.Cfr.T10.«s140.14», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.14», "a/1", some 1⟩, rules := [{ kind := .permission, who := "licensee", what := "furnish protection as private liability insurance", refs := [⟨UsLaw.Cfr.T10.«s140.14», "a", some 0⟩], quote := "An effective policy of liability" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.14», "a/2", some 2⟩, rules := [{ kind := .permission, who := "licensee", what := "furnish protection through adequate resources", refs := [⟨UsLaw.Cfr.T10.«s140.14», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s140.11», "", none⟩, ⟨UsLaw.Cfr.T10.«s140.12», "", none⟩, ⟨UsLaw.Cfr.T10.«s140.13», "", none⟩, ⟨UsLaw.Cfr.T10.«s140.13a», "", none⟩], quote := "Adequate resources to provide the" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.14», "a/3", some 3⟩, rules := [{ kind := .permission, who := "licensee", what := "furnish other approved type of protection", refs := [⟨UsLaw.Cfr.T10.«s140.14», "a", some 0⟩], quote := "Such other type of financial" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.14», "a/4", some 4⟩, rules := [{ kind := .permission, who := "licensee", what := "furnish any combination of protection types", refs := [⟨UsLaw.Cfr.T10.«s140.14», "a", some 0⟩], quote := "Any combination of the foregoing." }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.14», "b", some 5⟩, rules := [{ kind := .prohibition, who := "licensee", what := "substitute financial protection type without written approval", quote := "shall not substitute one type" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s140_15 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s140.15»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s140.15», "a/1", some 1⟩, rules := [{ kind := .duty, who := "licensee", what := "provide true copy of liability insurance policy", refs := [⟨UsLaw.Cfr.T10.«s140.91», "", none⟩], quote := "shall provide proof of financial" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.15», "a/2", some 2⟩, rules := [{ kind := .permission, who := "licensee", what := "provide declarations page copy with insurer certificate", cond := ["policy form filed with Commission"], refs := [⟨UsLaw.Cfr.T10.«s140.91», "", none⟩], quote := "Such proof may alternatively, consist" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.15», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Commission", what := "accept qualifying form of liability insurance", quote := "Commission will accept any other" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.15», "b", some 4⟩, rules := [{ kind := .duty, who := "licensee", what := "file adequate resources proof with statements", refs := [⟨UsLaw.Cfr.T10.«s140.14», "a/2", some 2⟩, ⟨UsLaw.Cfr.T10.«s140.15», "b/1", some 5⟩], quote := "applicant or licensee shall file" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.15», "b/1", some 5⟩, rules := [{ kind := .procedure, who := "licensee", what := "file three years audited financial statements", refs := [⟨UsLaw.Cfr.T10.«s140.15», "b", some 4⟩], quote := "Annual financial statements for the" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.15», "b/2", some 6⟩, rules := [{ kind := .procedure, who := "licensee", what := "file recent statements if older statements exist", when := "older than 90 days prior", refs := [⟨UsLaw.Cfr.T10.«s140.15», "b/1", some 5⟩], quote := "similar financial statements, prepared as" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.15», "c", some 7⟩, rules := [{ kind := .power, who := "Commission", what := "require additional proof or financial information", quote := "Commission may require any licensee" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.15», "d", some 8⟩, rules := [{ kind := .effect, who := "proof of financial protection", what := "subject to approval of Commission", quote := "Proof of financial protection shall" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.15», "e", some 9⟩, rules := [{ kind := .duty, who := "licensee", what := "promptly notify Commission of material changes", quote := "licensee shall promptly notify the" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s140_16 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s140.16»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s140.16», "", none⟩, rules := [{ kind := .procedure, who := "Commission", what := "review proof and evidence approval in license", quote := "Commission will review proof of" }] }],
     worded := [none] }
 
-noncomputable def all : List Coverage := [c_s25_9, c_s26_1, c_s26_101, c_s26_103, c_s26_105, c_s26_107, c_s26_109, c_s26_11, c_s26_111, c_s26_113, c_s26_115, c_s26_117, c_s26_119, c_s26_121, c_s26_123, c_s26_125, c_s26_127, c_s26_129, c_s26_131, c_s26_133, c_s26_135, c_s26_137, c_s26_139, c_s26_151, c_s26_153, c_s26_157, c_s26_159, c_s26_161, c_s26_163, c_s26_165, c_s26_167, c_s26_168, c_s26_169, c_s26_181, c_s26_183, c_s26_185, c_s26_187, c_s26_189, c_s26_201, c_s26_202, c_s26_203, c_s26_205, c_s26_207, c_s26_209, c_s26_21, c_s26_211, c_s26_23, c_s26_27, c_s26_29, c_s26_3, c_s26_31, c_s26_33, c_s26_35, c_s26_37, c_s26_39, c_s26_4, c_s26_401, c_s26_403, c_s26_405, c_s26_406, c_s26_407, c_s26_409, c_s26_41, c_s26_411, c_s26_413, c_s26_415, c_s26_417, c_s26_419, c_s26_5, c_s26_51, c_s26_53, c_s26_55, c_s26_57, c_s26_59, c_s26_601, c_s26_603, c_s26_605, c_s26_606, c_s26_607, c_s26_608, c_s26_609, c_s26_61, c_s26_610, c_s26_611, c_s26_613, c_s26_615, c_s26_617, c_s26_619, c_s26_63, c_s26_65, c_s26_67, c_s26_69, c_s26_7, c_s26_709, c_s26_71, c_s26_711, c_s26_713, c_s26_715, c_s26_717, c_s26_719, c_s26_73, c_s26_75, c_s26_77, c_s26_8, c_s26_81, c_s26_821, c_s26_823, c_s26_825, c_s26_83, c_s26_85, c_s26_87, c_s26_89, c_s26_9, c_s26_91, c_s26_93, c_s26_95, c_s26_97, c_s26_99, c_s30_1, c_s30_2]
+noncomputable def c_s140_17 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s140.17»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s140.17», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.17», "a", some 0⟩, rules := [{ kind := .power, who := "Commission", what := "require proof regarding insurer authorization and solvency", quote := "Commission may require proof that" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.17», "b", some 1⟩, rules := [{ kind := .duty, who := "licensee", what := "notify Commission of renewal or alternative proof", when := "at least 30 days prior", quote := "licensee shall notify the Commission" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s140_18 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s140.18»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s140.18», "", none⟩, rules := [{ kind := .power, who := "Commission", what := "require financial information from adequate-resource licensees", refs := [⟨UsLaw.Cfr.T10.«s140.14», "a/2", some 2⟩], quote := "Commission may require such licensee" }] }],
+    worded := [none] }
+
+noncomputable def c_s140_19 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s140.19»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s140.19», "", none⟩, rules := [{ kind := .power, who := "Commission", what := "suspend, revoke license or issue orders", cond := ["financial protection maintained is inadequate"], quote := "Commission may suspend or revoke" }] }],
+    worded := [none] }
+
+noncomputable def c_s140_2 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s140.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s140.2», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.2», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Part 140", what := "apply to reactor license applicants and holders", quote := "applicant for or holder of a license" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.2», "a/2", some 2⟩, rules := [{ kind := .effect, who := "Part 140", what := "apply to production and utilization facility applicants and licensees", when := "extraordinary nuclear occurrence occurs", quote := "With respect to an extraordinary nuclear" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.2», "a/3", some 3⟩, rules := [{ kind := .effect, who := "Part 140", what := "apply to plutonium processing and fuel fabrication licensees", quote := "possess and use plutonium in" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.2», "a/4", some 4⟩, rules := [{ kind := .effect, who := "Part 140", what := "apply to uranium enrichment facility construction and operation licensees", quote := "construct and operate a uranium enrichment" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.2», "b/1", some 6⟩, rules := [{ kind := .exemption, who := "person subject to subpart C or D", what := "Subpart B of Part 140 does not apply", quote := "Subpart B of this part does" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.2», "b/2", some 7⟩, rules := [{ kind := .permission, who := "applicant or licensee", what := "apply for a finding of subpart C or D applicability", quote := "apply for a finding that such" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.2», "c", some 8⟩, rules := [{ kind := .procedure, who := "Commission", what := "follow Subpart E procedures and criteria for extraordinary nuclear occurrences", quote := "procedures the Commission will follow" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8] }
+
+noncomputable def c_s140_20 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s140.20»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s140.20», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.20», "a/1/i", some 2⟩, rules := [{ kind := .effect, who := "indemnity agreement", what := "effective on operating license date", refs := [⟨UsLaw.Cfr.T10.«s140.20», "a", some 0⟩], quote := "effective date of the license" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.20», "a/1/ii", some 3⟩, rules := [{ kind := .effect, who := "indemnity agreement", what := "effective on Commission finding date", refs := [⟨UsLaw.Cfr.T10.«s140.20», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s52.103», "g", some 8⟩, ⟨UsLaw.Cfr.T10.«s53.1452», "g", some 8⟩], quote := "date that the Commission makes" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.20», "a/1/iii", some 4⟩, rules := [{ kind := .effect, who := "indemnity agreement", what := "effective on special nuclear material license date", refs := [⟨UsLaw.Cfr.T10.«s140.20», "a", some 0⟩], quote := "possess and store special nuclear" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.20», "a/2", some 5⟩, rules := [{ kind := .effect, who := "indemnity agreement", what := "effective on August 1 1977 or license", refs := [⟨UsLaw.Cfr.T10.«s140.20», "a", some 0⟩], quote := "August 1, 1977 or" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.20», "b", some 6⟩, rules := [{ kind := .power, who := "Commission", what := "pay unpaid deferred premiums and recover", quote := "Commission reserves the right to" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.20», "c", some 7⟩, rules := [{ kind := .duty, who := "Commission", what := "require immediate financial statements upon nonpayment", quote := "Commission shall require the immediate" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.20», "d", some 8⟩, rules := [{ kind := .effect, who := "unpaid deferred premium payment", what := "creates lien in favor of United States", refs := [⟨UsLaw.Cfr.T10.«s140.20», "b", some 6⟩], quote := "payment by the Commission shall" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.20», "e", some 9⟩, rules := [{ kind := .power, who := "Commission", what := "suspend or terminate license for non-reimbursement", when := "after 120 days failure", quote := "Commission will take appropriate steps" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.20», "f/1/i", some 12⟩, rules := [{ kind := .effect, who := "indemnity agreement general forms", what := "referenced in appendices B and C", refs := [⟨UsLaw.Cfr.T10.«s140.14», "a/2", some 2⟩, ⟨UsLaw.Cfr.T10.«s140.92», "", none⟩, ⟨UsLaw.Cfr.T10.«s140.93», "", none⟩], quote := "general form of indemnity agreement" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.20», "f/1/ii", some 13⟩, rules := [{ kind := .effect, who := "indemnity agreement general forms", what := "referenced in appendices G and H", refs := [⟨UsLaw.Cfr.T10.«s140.14», "a/2", some 2⟩, ⟨UsLaw.Cfr.T10.«s140.107», "", none⟩, ⟨UsLaw.Cfr.T10.«s140.108», "", none⟩], quote := "general form of indemnity agreement" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.20», "f/2", some 14⟩, rules := [{ kind := .effect, who := "indemnity agreement form", what := "contains required modifications for particular licensee", refs := [⟨UsLaw.Cfr.T10.«s140.92», "", none⟩, ⟨UsLaw.Cfr.T10.«s140.93», "", none⟩, ⟨UsLaw.Cfr.T10.«s140.107», "", none⟩, ⟨UsLaw.Cfr.T10.«s140.108», "", none⟩], quote := "form of indemnity agreement to" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.20», "f/3", some 15⟩, rules := [{ kind := .duty, who := "licensee", what := "execute amending agreements required by Commission", quote := "Each licensee who has executed" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s140_21 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s140.21»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s140.21», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.21», "a", some 0⟩, rules := [{ kind := .permission, who := "licensee", what := "provide guarantee as surety bond", refs := [⟨UsLaw.Cfr.T10.«s140.21», "", none⟩], quote := "Surety bond," }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.21», "b", some 1⟩, rules := [{ kind := .permission, who := "licensee", what := "provide guarantee as letter of credit", refs := [⟨UsLaw.Cfr.T10.«s140.21», "", none⟩], quote := "Letter of credit," }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.21», "c", some 2⟩, rules := [{ kind := .permission, who := "licensee", what := "provide guarantee as revolving credit/term loan", refs := [⟨UsLaw.Cfr.T10.«s140.21», "", none⟩], quote := "Revolving credit/term loan arrangement," }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.21», "d", some 3⟩, rules := [{ kind := .permission, who := "licensee", what := "provide guarantee as escrow deposits", refs := [⟨UsLaw.Cfr.T10.«s140.21», "", none⟩], quote := "Maintenance of escrow deposits of" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.21», "e", some 4⟩, rules := [{ kind := .permission, who := "licensee", what := "provide guarantee as certified financial statement", refs := [⟨UsLaw.Cfr.T10.«s140.21», "", none⟩], quote := "Annual certified financial statement showing" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.21», "f", some 5⟩, rules := [{ kind := .permission, who := "licensee", what := "provide Commission-approved guarantee type", refs := [⟨UsLaw.Cfr.T10.«s140.21», "", none⟩], quote := "Such other type of guarantee" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s140_22 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s140.22»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s140.22», "", none⟩, rules := [{ kind := .duty, who := "licensee", what := "execute indemnity and reimbursement agreement", refs := [⟨UsLaw.Cfr.T10.«s140.11», "a/4", some 4⟩, ⟨UsLaw.Cfr.T10.«s140.92», "", none⟩, ⟨UsLaw.Cfr.T10.«s140.93», "", none⟩], quote := "Each licensee required to have" }] }],
+    worded := [none] }
+
+noncomputable def c_s140_3 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s140.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s140.3», "", none⟩, rules := [{ kind := .definition, who := "Act", what := "Atomic Energy Act of 1954, as amended", quote := "Act means the Atomic Energy" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.3», "1", some 0⟩, rules := [{ kind := .definition, who := "Person", what := "entity including individuals, corporations, agencies, and foreign governments", quote := "Any individual, corporation, partnership, firm" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.3», "2", some 1⟩, rules := [{ kind := .definition, who := "Person", what := "legal successor, representative, agent, or agency of person", quote := "Any legal successor, representative, agent" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.3», "2/i", some 2⟩, rules := [{ kind := .definition, who := "Plutonium processing and fuel fabrication plant", what := "plant manufacturing plutonium reactor fuel or conducting related R&D", quote := "Plutonium processing and fuel fabrication" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.3», "2/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.3», "2/iii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.3», "2/iv", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.3», "2/v", some 6⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s140_4 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s140.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s140.4», "", none⟩, rules := [{ kind := .effect, who := "Commission", what := "recognize only General Counsel written interpretation as binding", exc := ["specifically authorized by Commission in writing"], quote := "no interpretations of the meaning" }] }],
+    worded := [none] }
+
+noncomputable def c_s140_5 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s140.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s140.5», "", none⟩, rules := [{ kind := .procedure, who := "applicant or licensee", what := "send communications and reports to specified NRC addresses", quote := "all communications and reports concerning" }] }],
+    worded := [none] }
+
+noncomputable def c_s140_51 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s140.51»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s140.51», "", none⟩, rules := [{ kind := .purpose, who := "subpart", what := "applies only to Federal agency licensees", quote := "This subpart applies only to" }] }],
+    worded := [none] }
+
+noncomputable def c_s140_52 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s140.52»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s140.52», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.52», "a/1", some 1⟩, rules := [{ kind := .effect, who := "indemnity agreement", what := "effective on operating license date", refs := [⟨UsLaw.Cfr.T10.«s140.52», "a", some 0⟩], quote := "effective date of the license" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.52», "a/2", some 2⟩, rules := [{ kind := .effect, who := "indemnity agreement", what := "effective on special nuclear material license date", refs := [⟨UsLaw.Cfr.T10.«s140.52», "a", some 0⟩], quote := "effective date of the license" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.52», "b/1", some 4⟩, rules := [{ kind := .effect, who := "indemnity agreement general form", what := "contained in § 140.94 appendix D", refs := [⟨UsLaw.Cfr.T10.«s140.94», "", none⟩], quote := "general form of indemnity agreement" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.52», "b/2", some 5⟩, rules := [{ kind := .effect, who := "indemnity agreement form", what := "contains required modifications for particular licensee", refs := [⟨UsLaw.Cfr.T10.«s140.94», "", none⟩], quote := "form of indemnity agreement to" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.52», "b/3", some 6⟩, rules := [{ kind := .duty, who := "licensee", what := "enter amending agreements required by Commission", refs := [⟨UsLaw.Cfr.T10.«s140.94», "", none⟩], quote := "Each licensee who has executed" }] }],
+    worded := [some 0, some 1, some 2, some 4, some 5, some 6] }
+
+noncomputable def c_s140_6 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s140.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s140.6», "a", some 0⟩, rules := [{ kind := .duty, who := "licensee", what := "furnish written notice of bodily injury or property damage promptly", refs := [⟨UsLaw.Cfr.T10.«s140.5», "", none⟩], quote := "written notice containing particulars sufficient" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.6», "b", some 1⟩, rules := [{ kind := .power, who := "Commission", what := "require records and reports necessary for Part 140 administration", quote := "require any person subject to" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s140_7 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s140.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s140.7», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.7», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "reactor licensee", what := "pay annual fee based on authorized thermal capacity", amt := "$30/yr/1000kW", quote := "fee of $30 per year" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.7», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "reactor licensee", what := "pay annual fee based on authorized thermal capacity", amt := "$24/yr/1000kW", quote := "fee of $24 per year" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.7», "a/1/iii", some 4⟩, rules := [{ kind := .duty, who := "reactor licensee", what := "pay annual fee based on authorized thermal capacity", amt := "$18/yr/1000kW", quote := "fee of $18 per year" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.7», "a/1/iv", some 5⟩, rules := [{ kind := .duty, who := "reactor licensee", what := "pay annual fee based on authorized thermal capacity", amt := "$12/yr/1000kW", quote := "fee of $12 per year" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.7», "a/1/v", some 6⟩, rules := [{ kind := .duty, who := "reactor licensee", what := "pay annual fee based on authorized thermal capacity", amt := "$6/yr/1000kW", quote := "fee of $6 per year" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.7», "a/2", some 7⟩, rules := [{ kind := .duty, who := "reactor licensee", what := "pay minimum annual fee of $100 per nuclear reactor", amt := "$100/yr", quote := "No fee will be less than" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.7», "b", some 8⟩, rules := [{ kind := .duty, who := "reactor manufacturing licensee", what := "report maximum number of temporary reactors operated at location", quote := "report to the Commission the maximum" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.7», "c", some 9⟩, rules := [{ kind := .duty, who := "plutonium plant licensee", what := "pay annual fee of $5,000 for indemnification", amt := "$5000/yr", quote := "pay to the Commission a fee" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.7», "d", some 10⟩, rules := [{ kind := .procedure, who := "payer", what := "make indemnity fee payments in U.S. funds to NRC", quote := "Indemnity fee payments are to" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s140_71 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s140.71»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s140.71», "", none⟩, rules := [{ kind := .purpose, who := "subpart", what := "applies to nonprofit educational institution licensees", exc := ["licensee is Federal agency"], quote := "This subpart applies only to" }] }],
+    worded := [none] }
+
+noncomputable def c_s140_72 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s140.72»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s140.72», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.72», "a/1", some 1⟩, rules := [{ kind := .effect, who := "indemnity agreement", what := "effective on operating license date", refs := [⟨UsLaw.Cfr.T10.«s140.72», "a", some 0⟩], quote := "effective date of the license" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.72», "a/2", some 2⟩, rules := [{ kind := .effect, who := "indemnity agreement", what := "effective on special nuclear material license date", refs := [⟨UsLaw.Cfr.T10.«s140.72», "a", some 0⟩], quote := "effective date of the license" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.72», "b/1", some 4⟩, rules := [{ kind := .effect, who := "indemnity agreement general form", what := "contained in § 140.95 appendix E", refs := [⟨UsLaw.Cfr.T10.«s140.95», "", none⟩], quote := "general form of indemnity agreement" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.72», "b/2", some 5⟩, rules := [{ kind := .effect, who := "indemnity agreement form", what := "contains required modifications for particular licensee", refs := [⟨UsLaw.Cfr.T10.«s140.95», "", none⟩], quote := "form of indemnity agreement to" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.72», "b/3", some 6⟩, rules := [{ kind := .duty, who := "licensee", what := "enter amending agreements required by Commission", refs := [⟨UsLaw.Cfr.T10.«s140.95», "", none⟩], quote := "Each licensee who has executed" }] }],
+    worded := [some 0, some 1, some 2, some 4, some 5, some 6] }
+
+noncomputable def c_s140_8 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s140.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s140.8», "", none⟩, rules := [{ kind := .power, who := "Commission", what := "grant specific exemptions from Part 140 requirements", quote := "grant such exemptions from the" }] }],
+    worded := [none] }
+
+noncomputable def c_s140_81 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s140.81»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s140.81», "a", some 0⟩, rules := [{ kind := .effect, who := "this subpart", what := "applies to applicants, licensees, and other indemnified persons", quote := "This subpart applies to applicants" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.81», "b", some 1⟩, rules := [{ kind := .purpose, who := "Commission", what := "set criteria for extraordinary nuclear occurrence and waiver conditions", quote := "One purpose of this subpart" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.81», "b/1", some 2⟩, rules := [{ kind := .purpose, who := "Commission", what := "set substantial discharge criteria separate from safety limits", quote := "The system is to come into effect" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.81», "b/2", some 3⟩, rules := [{ kind := .purpose, who := "Commission", what := "decide substantial damages based on criteria distinct from discharge", quote := "It is the purpose of the second part" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.81», "b/3", some 4⟩, rules := [{ kind := .purpose, who := "Commission", what := "ensure occurrence is exceptional before waivers apply", quote := "The first part of the test" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.81», "b/4", some 5⟩, rules := [{ kind := .purpose, who := "claimant and defendant", what := "extraordinary nuclear occurrence determination eases burden without determining recovery", quote := "The presence or absence of an extraordinary" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s140_82 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s140.82»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s140.82», "a", some 0⟩, rules := [{ kind := .power, who := "Commission", what := "initiate determination of extraordinary nuclear occurrence on own motion", quote := "Commission may initiate, on its own motion" },
+        { kind := .right, who := "affected person or licensee or insurer", what := "petition Commission for determination of extraordinary nuclear occurrence", quote := "any affected person, or any licensee" },
+        { kind := .duty, who := "Commission", what := "publish Federal Register notice requesting information about alleged event", cond := ["insufficient information available within 7 days"], when := "within 7 days after notification", quote := "Commission will publish a notice in the Federal Register" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.82», "b", some 1⟩, rules := [{ kind := .duty, who := "Commission", what := "designate staff to assemble information and prepare determination report", when := "procedure initiated under paragraph (a)", refs := [⟨UsLaw.Cfr.T10.«s140.82», "a", some 0⟩], quote := "Commission will designate members of the principal staff" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s140_83 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s140.83»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s140.83», "", none⟩, rules := [{ kind := .duty, who := "Commission", what := "determine that there has been extraordinary nuclear occurrence", cond := ["criteria in §§ 140.84 and 140.85 met"], refs := [⟨UsLaw.Cfr.T10.«s140.84», "", none⟩, ⟨UsLaw.Cfr.T10.«s140.85», "", none⟩], quote := "it will make the determination that there" },
+        { kind := .effect, who := "alleged event", what := "deemed not an extraordinary nuclear occurrence", cond := ["notice published and no determination made within 90 days"], exc := ["time extended by published notice"], when := "within 90 days thereafter", refs := [⟨UsLaw.Cfr.T10.«s140.82», "a", some 0⟩], quote := "alleged event will be deemed not to be" },
+        { kind := .power, who := "Commission", what := "extend time for determination by notice in Federal Register", quote := "time for the making of a determination may be extended" }] }],
+    worded := [none] }
+
+noncomputable def c_s140_84 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s140.84»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s140.84», "", none⟩, rules := [{ kind := .duty, who := "Commission", what := "determine substantial offsite discharge or radiation levels occurred", cond := ["material released or offsite radiation occurs", "finding under (a) or (b) made"], refs := [⟨UsLaw.Cfr.T10.«s140.84», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s140.84», "b", some 4⟩], quote := "Commission will determine that there has been" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.84», "a", some 0⟩, rules := [{ kind := .procedure, who := "Commission", what := "evaluate projected doses against specified critical organ levels", refs := [⟨UsLaw.Cfr.T10.«s140.84», "a/1", some 1⟩, ⟨UsLaw.Cfr.T10.«s140.84», "a/2", some 2⟩, ⟨UsLaw.Cfr.T10.«s140.84», "a/3", some 3⟩], quote := "dose or in a projected dose in excess" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.84», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.84», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.84», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.84», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.84», "b/1", some 5⟩, rules := [{ kind := .procedure, who := "Commission", what := "evaluate facility offsite surface contamination over at least 100 square meters", amt := ">= 100 square meters", quote := "Surface contamination of at least a total" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.84», "b/2", some 6⟩, rules := [{ kind := .procedure, who := "Commission", what := "evaluate transportation offsite surface contamination against Column 2 values", quote := "Surface contamination of any offsite property has occurred" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s140_85 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s140.85»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s140.85», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.85», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Commission", what := "determine event resulted or will probably result in substantial damages", cond := ["event caused death or hospitalization of >= 5 offsite persons"], when := "within 30 days of event", refs := [⟨UsLaw.Cfr.T10.«s140.85», "a", some 0⟩], quote := "death or hospitalization, within 30 days" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.85», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Commission", what := "determine event resulted or will probably result in substantial damages", cond := ["offsite damage >= $2,500,000 to one or >= $5,000,000 aggregate"], amt := "$2,500,000; $5,000,000", refs := [⟨UsLaw.Cfr.T10.«s140.85», "a", some 0⟩], quote := "$2,500,000 or more of damage offsite" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.85», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Commission", what := "determine event resulted or will probably result in substantial damages", cond := ["offsite damage >= $5,000 each for >= 50 persons and >= $1,000,000 aggregate"], amt := "$5,000; $1,000,000", refs := [⟨UsLaw.Cfr.T10.«s140.85», "a", some 0⟩], quote := "$5,000 or more of damage offsite has been" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.85», "b", some 4⟩, rules := [{ kind := .definition, who := "damage", what := "damage from hazardous properties of material based on specified estimates", refs := [⟨UsLaw.Cfr.T10.«s140.85», "a/2", some 2⟩, ⟨UsLaw.Cfr.T10.«s140.85», "a/3", some 3⟩, ⟨UsLaw.Cfr.T10.«s140.85», "b/1", some 5⟩, ⟨UsLaw.Cfr.T10.«s140.85», "b/2", some 6⟩, ⟨UsLaw.Cfr.T10.«s140.85», "b/3", some 7⟩, ⟨UsLaw.Cfr.T10.«s140.85», "b/4", some 8⟩], quote := "“damage” shall be that arising out of" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.85», "b/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.85», "b/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.85», "b/3", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.85», "b/4", some 8⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s140_87 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s140.87»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s140.87», "a", some 0⟩, rules := [{ kind := .power, who := "Commission", what := "obtain injunction or court order to prevent violation", refs := [⟨UsLaw.Cfr.T10.«s140.87», "a/1", some 1⟩, ⟨UsLaw.Cfr.T10.«s140.87», "a/2", some 2⟩, ⟨UsLaw.Cfr.T10.«s140.87», "a/3", some 3⟩], quote := "Commission may obtain an injunction or other" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.87», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.87», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.87», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.87», "b", some 4⟩, rules := [{ kind := .power, who := "Commission", what := "obtain court order for payment of civil penalty", refs := [⟨UsLaw.Cfr.T10.«s140.87», "b/1/i", some 6⟩, ⟨UsLaw.Cfr.T10.«s140.87», "b/1/ii", some 7⟩, ⟨UsLaw.Cfr.T10.«s140.87», "b/1/iii", some 8⟩, ⟨UsLaw.Cfr.T10.«s140.87», "b/1/iv", some 9⟩, ⟨UsLaw.Cfr.T10.«s140.87», "b/2", some 10⟩], quote := "Commission may obtain a court order for" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.87», "b/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.87», "b/1/i", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.87», "b/1/ii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.87», "b/1/iii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.87», "b/1/iv", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.87», "b/2", some 10⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s140_89 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s140.89»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s140.89», "a", some 0⟩, rules := [{ kind := .penalty, who := "violator", what := "subject to criminal sanctions under AEA section 223", exc := ["section listed in paragraph (b)"], refs := [⟨UsLaw.Cfr.T10.«s140.89», "b", some 1⟩], quote := "provides for criminal sanctions for willful violation" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.89», "b", some 1⟩, rules := [{ kind := .exemption, who := "sections listed", what := "exempt from criminal sanctions under AEA section 223", quote := "regulations in part 140 that are not issued" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s140_9 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s140.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s140.9», "", none⟩, rules := [{ kind := .duty, who := "Commission", what := "publish notice of intent to enter into nonstandard indemnity agreement", quote := "publish in the Federal Register a" }] }],
+    worded := [none] }
+
+noncomputable def c_s140_91 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s140.91»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s140.91», "", none⟩, rules := [{ kind := .purpose, who := "Commission", what := "considers exemplary policy text and licensee variations for financial protection compliance", refs := [⟨UsLaw.Usc.T42.«s2210», "", none⟩], quote := "variations on this text submitted by the licensee" }] }],
+    worded := [none] }
+
+noncomputable def c_s140_92 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s140.92»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s140.92», "", none⟩, rules := [{ kind := .other, who := "Commission", what := "provide form of indemnity agreement with licensees furnishing insurance policies", quote := "This indemnity agreement ________ is entered into" }] }],
+    worded := [none] }
+
+noncomputable def c_s140_93 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s140.93»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s140.93», "", none⟩, rules := [{ kind := .effect, who := "indemnity agreement form", what := "standard terms apply between licensee and Nuclear Regulatory Commission", quote := "This indemnity agreement No. __________ is entered" }] }],
+    worded := [none] }
+
+noncomputable def c_s140_94 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s140.94»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s140.94», "", none⟩, rules := [{ kind := .procedure, who := "the Commission and licensee", what := "form indemnity agreement pursuant to subsection 170(c)", refs := [⟨UsLaw.Usc.T42.«s2210», "c", some 18⟩], quote := "This indemnity agreement No. D______" }] }],
+    worded := [none] }
+
+noncomputable def c_s140_95 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s140.95»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s140.95», "", none⟩, rules := [{ kind := .effect, who := "licensee and Commission", what := "form of agreement is executed pursuant to section 170(k) of the Act", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s140_96 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s140.96»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s140.96», "", none⟩, rules := [] }],
+    worded := [none] }
+
+noncomputable def c_s140_9a : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s140.9a»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s140.9a», "a", some 0⟩, rules := [{ kind := .effect, who := "NRC", what := "display valid OMB control number for information collections", refs := [⟨UsLaw.Usc.T44.«s3501», "", none⟩], quote := "displays a currently valid OMB" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s140.9a», "b", some 1⟩, rules := [{ kind := .other, who := "NRC", what := "specify approved information collection requirements in Part 140", quote := "approved information collection requirements contained" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s15_1 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s15.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s15.1», "a", some 0⟩, rules := [{ kind := .effect, who := "this part", what := "applies to claims for debts owed to US", refs := [⟨UsLaw.Cfr.T10.«s15.1», "a/1", some 1⟩, ⟨UsLaw.Cfr.T10.«s15.1», "a/2", some 2⟩, ⟨UsLaw.Cfr.T10.«s15.1», "a/3", some 3⟩], quote := "applies to claims for the payment" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.1», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "NRC", what := "collects compromises suspends offsets and terminates claims", quote := "Collects, compromises, suspends, offsets, and" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.1», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "NRC", what := "determines and collects interest and charges", quote := "Determines and collects interest and other" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.1», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "NRC", what := "refers delinquent claims over 180 days", amt := "180 days", quote := "Refers unpaid claims over 180 days" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.1», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.1», "b/1", some 5⟩, rules := [{ kind := .other, who := "employee pay claim", what := "covered by 10 CFR part 16", refs := [⟨UsLaw.Usc.T5.«s5584», "", none⟩], quote := "covered by the provisions of 10" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.1», "b/2", some 6⟩, rules := [{ kind := .other, who := "civil penalty claim", what := "governed by 10 CFR 2.205", refs := [⟨UsLaw.Cfr.T10.«s2.205», "", none⟩], quote := "civil penalties imposed by the NRC" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.1», "b/3", some 7⟩, rules := [{ kind := .other, who := "board claim", what := "does not prevent negotiation and settlement", quote := "nothing in this part prevents negotiation" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.1», "c", some 8⟩, rules := [{ kind := .effect, who := "NRC", what := "not limited to collection remedies in revised FCCS", quote := "not limited to collection remedies contained" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s15_11 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s15.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s15.11», "", none⟩, rules := [{ kind := .power, who := "NRC", what := "demand return of property or service performance", refs := [⟨UsLaw.Cfr.T10.«s15.11», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s15.11», "b", some 1⟩], quote := "NRC may demand:" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.11», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.11», "b", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s15_13 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s15.13»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s15.13», "", none⟩, rules := [{ kind := .duty, who := "NRC", what := "consider transaction or contract liability as single claim", refs := [⟨UsLaw.Usc.T31.«s3711», "a/2", some 2⟩, ⟨UsLaw.Cfr.T10.«s15.7», "", none⟩], quote := "NRC shall consider a debtor's liability" },
+        { kind := .prohibition, who := "NRC", what := "not subdivide claim to avoid monetary limitation", refs := [⟨UsLaw.Usc.T31.«s3711», "a/2", some 2⟩, ⟨UsLaw.Cfr.T10.«s15.7», "", none⟩], quote := "claim may not be subdivided to" }] }],
+    worded := [none] }
+
+noncomputable def c_s15_2 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s15.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s15.2», "", none⟩, rules := [{ kind := .definition, who := "Administrative offset", what := "withholding money payable to debtor to satisfy debt", quote := "Administrative offset means withholding money payable" },
+        { kind := .definition, who := "Administrative wage garnishment", what := "withholding from disposable pay to pay creditor", quote := "Administrative wage garnishment is the process" },
+        { kind := .definition, who := "Claim", what := "amount determined by agency official owed to US", quote := "Claim and debt are used synonymously" },
+        { kind := .definition, who := "debt", what := "amount determined by agency official owed to US", quote := "Claim and debt are used synonymously" },
+        { kind := .definition, who := "Cross-servicing", what := "Treasury or collection center taking collection action", quote := "Cross-servicing means that the Treasury or" },
+        { kind := .definition, who := "Delinquent", what := "debt unpaid by date in written demand", quote := "Delinquent. A debt is considered delinquent" },
+        { kind := .definition, who := "Federal agencies", what := "agencies of executive legislative judicial branches and corporations", quote := "Federal agencies include agencies of the" },
+        { kind := .definition, who := "License", what := "any license permit or approval issued by Commission", quote := "License means any license, permit, or" },
+        { kind := .definition, who := "Payment in full", what := "payment of total debt including interest and costs", quote := "Payment in full means payment of" },
+        { kind := .definition, who := "Recoupment", what := "special method for adjusting debts arising under transaction", quote := "Recoupment is a special method for" },
+        { kind := .definition, who := "Salary offset", what := "administrative offset under 5 U.S.C. 5514 from pay", refs := [⟨UsLaw.Usc.T5.«s5514», "", none⟩], quote := "Salary offset means an administrative offset" },
+        { kind := .definition, who := "Tax refund offset", what := "withholding or reducing tax refund to satisfy debt", quote := "Tax refund offset means withholding or reducing" },
+        { kind := .definition, who := "Treasury", what := "Department of the Treasury", scope := "/us/cfr/t10/p15", quote := "Treasury as used in 10 CFR" },
+        { kind := .definition, who := "Withholding order", what := "order for withholding or garnishment of pay", quote := "Withholding order means any order for" }] }],
+    worded := [none] }
+
+noncomputable def c_s15_20 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s15.20»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s15.20», "a", some 0⟩, rules := [{ kind := .duty, who := "NRC", what := "take aggressive prompt action to collect debts", quote := "NRC shall take aggressive action to" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.20», "b", some 1⟩, rules := [{ kind := .duty, who := "Treasury or center", what := "service collect compromise suspend or terminate referred debt", refs := [⟨UsLaw.Usc.T31.«s3711», "g", some 40⟩], quote := "must be serviced, collected, or compromised" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.20», "c", some 2⟩, rules := [{ kind := .duty, who := "NRC", what := "cooperate with other agencies in debt collection", quote := "NRC shall cooperate with other agencies" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.20», "d", some 3⟩, rules := [{ kind := .permission, who := "NRC", what := "consider referring debts under 120 days delinquent", amt := "120 days", quote := "consider referring debts that are less" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.20», "e", some 4⟩, rules := [{ kind := .duty, who := "NRC", what := "transfer debt delinquent 120 days to Treasury", exc := ["litigation asset sale contractor offset or exempt"], amt := "120 days", refs := [⟨UsLaw.Cfr.T10.«s15.20», "e/1", some 5⟩, ⟨UsLaw.Cfr.T10.«s15.20», "e/2", some 6⟩, ⟨UsLaw.Cfr.T10.«s15.20», "e/3", some 7⟩, ⟨UsLaw.Cfr.T10.«s15.20», "e/4", some 8⟩, ⟨UsLaw.Cfr.T10.«s15.20», "e/5", some 9⟩, ⟨UsLaw.Cfr.T10.«s15.20», "e/6", some 10⟩], quote := "shall transfer any debt that has" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.20», "e/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.20», "e/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.20», "e/3", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.20», "e/4", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.20», "e/5", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.20», "e/6", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.20», "f", some 11⟩, rules := [{ kind := .power, who := "center operating agency", what := "charge fee for services on referred debts", quote := "authorized to charge a fee for" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s15_21 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s15.21»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s15.21», "a", some 0⟩, rules := [{ kind := .duty, who := "NRC", what := "make written demands specifying basis amount and details", refs := [⟨UsLaw.Cfr.T10.«s15.21», "a/1", some 1⟩, ⟨UsLaw.Cfr.T10.«s15.21», "a/2", some 2⟩, ⟨UsLaw.Cfr.T10.«s15.21», "a/3", some 3⟩, ⟨UsLaw.Cfr.T10.«s15.21», "a/4", some 4⟩, ⟨UsLaw.Cfr.T10.«s15.21», "a/5", some 5⟩, ⟨UsLaw.Cfr.T10.«s15.21», "a/6", some 6⟩, ⟨UsLaw.Cfr.T10.«s15.21», "a/7", some 7⟩], quote := "shall make appropriate written demands upon" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.21», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.21», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.21», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.21», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.21», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.21», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.21», "a/7", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.21», "b", some 8⟩, rules := [{ kind := .duty, who := "NRC", what := "normally send two demand letters spaced 30 days", exc := ["alternative remedies better refusal or futility"], amt := "30 days", refs := [⟨UsLaw.Cfr.T10.«s15.21», "b/1", some 9⟩, ⟨UsLaw.Cfr.T10.«s15.21», "b/2", some 10⟩, ⟨UsLaw.Cfr.T10.«s15.21», "b/3", some 11⟩], quote := "normally send two demand letters to" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.21», "b/1", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.21», "b/2", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.21», "b/3", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.21», "b/3/i", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.21», "b/3/ii", some 13⟩, rules := [{ kind := .duty, who := "NRC", what := "transfer eligible debt delinquent 180 days to Treasury", amt := "180 days", quote := "delinquent for 180 days or more" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.21», "b/3/iii", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.21», "b/3/iv", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.21», "b/3/v", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.21», "b/3/vi", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.21», "c", some 18⟩, rules := [{ kind := .duty, who := "NRC", what := "normally send one written demand to employee debtor", refs := [⟨UsLaw.Cfr.T10.«s15.33», "", none⟩], quote := "normally send only one written demand" },
+        { kind := .power, who := "NRC", what := "follow other collection procedures if payment not obtained", refs := [⟨UsLaw.Cfr.T10.«s15.33», "", none⟩], quote := "may follow other collection procedures described" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.21», "d", some 19⟩, rules := [{ kind := .effect, who := "failure to state demand matter", what := "not a debtor defense nor bar to proceeding", refs := [⟨UsLaw.Cfr.T10.«s15.21», "", none⟩], quote := "failure to state in a letter" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.21», "e", some 20⟩, rules := [{ kind := .duty, who := "NRC", what := "cease collection action immediately upon bankruptcy notice", exc := ["automatic stay lifted or no longer effective"], refs := [⟨UsLaw.Usc.T11.«s362», "", none⟩], quote := "will cease collection action immediately unless" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
+
+noncomputable def c_s15_23 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s15.23»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s15.23», "a", some 0⟩, rules := [{ kind := .duty, who := "NRC", what := "make reasonable telephone or internet efforts", cond := ["debtor has not responded to demands"], quote := "NRC shall make reasonable efforts" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.23», "b", some 1⟩, rules := [{ kind := .permission, who := "NRC", what := "undertake an investigation to locate debtor", cond := ["whereabouts problem or debtor uncontactable by telephone"], quote := "NRC may undertake an investigation" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.23», "c", some 2⟩, rules := [{ kind := .permission, who := "NRC", what := "obtain consumer credit information from private firms", refs := [⟨UsLaw.Usc.T15.«s1681f», "", none⟩], quote := "may obtain consumer credit information" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s15_25 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s15.25»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s15.25», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.25», "a/1", some 1⟩, rules := [{ kind := .permission, who := "NRC", what := "seek interview with debtor at NRC offices", cond := ["matter involved in claim needs clarification"], quote := "NRC may seek an interview" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.25», "a/2", some 2⟩, rules := [{ kind := .permission, who := "NRC", what := "seek interview with debtor at NRC offices", cond := ["info needed concerning debtor circumstances"], quote := "NRC may seek an interview" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.25», "a/3", some 3⟩, rules := [{ kind := .permission, who := "NRC", what := "seek interview with debtor at NRC offices", cond := ["agreement for payment might be negotiated"], quote := "NRC may seek an interview" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.25», "b", some 4⟩, rules := [{ kind := .duty, who := "NRC", what := "grant an interview upon debtor request", quote := "NRC shall grant an interview" },
+        { kind := .prohibition, who := "NRC", what := "reimburse a debtor's interview expenses", quote := "NRC will not reimburse a debtor's" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s15_26 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s15.26»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s15.26», "a", some 0⟩, rules := [{ kind := .permission, who := "NRC", what := "report debt delinquent 90 days to credit agency", cond := ["all conditions of paragraph are met"], refs := [⟨UsLaw.Cfr.T10.«s15.37», "", none⟩, ⟨UsLaw.Cfr.T10.«s15.26», "a/1", some 1⟩, ⟨UsLaw.Cfr.T10.«s15.26», "a/2", some 4⟩, ⟨UsLaw.Cfr.T10.«s15.26», "a/3", some 9⟩, ⟨UsLaw.Cfr.T10.«s15.26», "a/4", some 10⟩], quote := "NRC may report a debt" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.26», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.26», "a/1/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.26», "a/1/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.26», "a/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.26», "a/2/i", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.26», "a/2/ii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.26», "a/2/iii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.26», "a/2/iv", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.26», "a/3", some 9⟩, rules := [{ kind := .duty, who := "NRC", what := "reconsider initial decision when debtor requested review", refs := [⟨UsLaw.Cfr.T10.«s15.26», "a/2/iv", some 8⟩], quote := "NRC has reconsidered its initial decision" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.26», "a/4", some 10⟩, rules := [{ kind := .duty, who := "NRC", what := "take reasonable action to locate unlocated debtor", refs := [⟨UsLaw.Cfr.T10.«s15.26», "a/2", some 4⟩], quote := "NRC has taken reasonable action" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.26», "b", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.26», "b/1", some 12⟩, rules := [{ kind := .duty, who := "NRC", what := "promptly disclose substantial change to credit agency", cond := ["substantial change in condition or amount"], quote := "Promptly disclose that fact(s) to" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.26», "b/2", some 13⟩, rules := [{ kind := .duty, who := "NRC", what := "promptly verify or correct info on request", cond := ["substantial change in condition or amount"], quote := "Promptly verify or correct information about" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.26», "b/3", some 14⟩, rules := [{ kind := .duty, who := "NRC", what := "obtain compliance assurances from consumer reporting agency", cond := ["substantial change in condition or amount"], quote := "Obtain assurances from the consumer reporting" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.26», "c", some 15⟩, rules := [{ kind := .effect, who := "information disclosed", what := "limited to identity, amount/status/history, and NRC activity", refs := [⟨UsLaw.Cfr.T10.«s15.26», "c/1", some 16⟩, ⟨UsLaw.Cfr.T10.«s15.26», "c/2", some 17⟩, ⟨UsLaw.Cfr.T10.«s15.26», "c/3", some 18⟩], quote := "information the NRC discloses to the" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.26», "c/1", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.26», "c/2", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.26», "c/3", some 18⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
+
+noncomputable def c_s15_27 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s15.27»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s15.27», "", none⟩, rules := [{ kind := .duty, who := "NRC", what := "accomplish collection by offset under specified rules", cond := ["debtor employed by Federal government or military"], refs := [⟨UsLaw.Usc.T5.«s5514», "", none⟩], quote := "collection by offset must be accomplished" }] }],
+    worded := [none] }
+
+noncomputable def c_s15_29 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s15.29»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s15.29», "", none⟩, rules := [{ kind := .permission, who := "NRC", what := "suspend or revoke license permit or approval", cond := ["non-bankruptcy", "inexcusable failure to pay"], quote := "NRC may suspend or revoke any" },
+        { kind := .duty, who := "NRC", what := "issue order or demand before suspending/revoking", exc := ["bankruptcy case"], quote := "NRC shall issue to the debtor" },
+        { kind := .duty, who := "NRC", what := "allow debtor at most 30 days", amt := "at most 30 days", quote := "NRC shall allow the debtor no" },
+        { kind := .permission, who := "NRC", what := "revoke license permit or approval at period end", quote := "NRC may revoke the license, permit" },
+        { kind := .duty, who := "debtor", what := "make new application with fees after revocation", cond := ["license revoked under part"], quote := "new application, with appropriate fees, must" },
+        { kind := .prohibition, who := "NRC", what := "consider application unless delinquent debts paid", exc := ["all previous delinquent debts paid in full"], quote := "NRC may not consider an application" },
+        { kind := .effect, who := "license suspension or revocation", what := "applicable to state-administered Federal programs", quote := "suspension or revocation of a license," },
+        { kind := .duty, who := "NRC", what := "seek legal advice from General Counsel", cond := ["bankruptcy cases"], quote := "NRC will seek legal advice from" }] }],
+    worded := [none] }
+
+noncomputable def c_s15_3 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s15.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s15.3», "", none⟩, rules := [{ kind := .permission, who := "person", what := "address communications to Secretary of NRC", quote := "communications concerning the regulations in this" },
+        { kind := .duty, who := "sender", what := "make electronic submissions enabling NRC single-page processing", cond := ["submitting electronically"], quote := "Electronic submissions must be made in" }] }],
+    worded := [none] }
+
+noncomputable def c_s15_31 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s15.31»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s15.31», "a/1", some 1⟩, rules := [{ kind := .permission, who := "debtor", what := "submit dispute of debt within 45 days", when := "within 45 days from demand letter", quote := "debtor may submit a dispute of" },
+        { kind := .duty, who := "debtor", what := "explain why debt incorrect and submit dispute", quote := "debtor shall explain why the debt" },
+        { kind := .duty, who := "debtor", what := "complete and submit NRC Form 529", cond := ["disputes related to part 170 fees"], quote := "debtor must complete and submit an" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.31», "a/2", some 2⟩, rules := [{ kind := .duty, who := "debtor", what := "submit NRC Form 529 within 45 days", cond := ["disputes associated with EO 14300 cap"], when := "within 45 days of written communication", quote := "debtor must complete and submit an" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.31», "b", some 3⟩, rules := [{ kind := .duty, who := "NRC", what := "acknowledge receipt to debtor's contact person", when := "following receipt of dispute", quote := "NRC will acknowledge receipt to the" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.31», "c", some 4⟩, rules := [{ kind := .duty, who := "NRC", what := "consider facts involved in dispute", quote := "NRC will consider the facts involved" },
+        { kind := .permission, who := "NRC", what := "extend interest waiver period pending determination", cond := ["dispute potentially raises an error"], refs := [⟨UsLaw.Cfr.T10.«s15.37», "j", some 9⟩], quote := "NRC may extend the interest waiver" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.31», "d", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.31», "d/1", some 6⟩, rules := [{ kind := .duty, who := "NRC", what := "notify dispute contact", cond := ["dispute has identified an error"], quote := "Notify the dispute contact" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.31», "d/2", some 7⟩, rules := [{ kind := .duty, who := "NRC", what := "make corrections to charges or demand letter", cond := ["dispute has identified an error"], quote := "Make corrections to the charges or" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.31», "d/3", some 8⟩, rules := [{ kind := .duty, who := "NRC", what := "issue revised demand letter", cond := ["dispute has identified an error"], quote := "Issue a revised demand letter" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s15_32 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s15.32»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s15.32», "", none⟩, rules := [{ kind := .permission, who := "NRC", what := "contract for collection services", cond := ["debts not subject to DCIA transfer"], quote := "NRC may contract for collection services" },
+        { kind := .duty, who := "NRC", what := "contract for collection services under 31 CFR", when := "appropriate", quote := "NRC shall contract for collection services" }] }],
+    worded := [none] }
+
+noncomputable def c_s15_33 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s15.33»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s15.33», "a/1", some 1⟩, rules := [{ kind := .permission, who := "NRC", what := "collect by centralized offset on liquidated claim", refs := [⟨UsLaw.Usc.T5.«s5514», "", none⟩], quote := "NRC may administratively undertake collection" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.33», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.33», "a/2/i", some 3⟩, rules := [{ kind := .exemption, who := "debts under Social Security Act", what := "section does not apply", exc := ["as provided in 42 U.S.C. 404"], refs := [⟨UsLaw.Usc.T42.«s404», "", none⟩], quote := "Debts arising under the Social Security" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.33», "a/2/ii", some 4⟩, rules := [{ kind := .exemption, who := "payments under Social Security Act", what := "section does not apply", exc := ["as provided in 31 U.S.C. 3716(c)"], refs := [⟨UsLaw.Usc.T31.«s3716», "c", some 8⟩], quote := "Payments made under the Social Security" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.33», "a/2/iii", some 5⟩, rules := [{ kind := .exemption, who := "Internal Revenue Code or tariff claims", what := "section does not apply", quote := "Debts arising under, or payments made" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.33», "a/2/iv", some 6⟩, rules := [{ kind := .exemption, who := "Federal salary offsets", what := "section does not apply to extent inconsistent", refs := [⟨UsLaw.Usc.T5.«s5514», "", none⟩, ⟨UsLaw.Usc.T31.«s3716», "", none⟩], quote := "Offsets against Federal salaries to the" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.33», "a/2/v", some 7⟩, rules := [{ kind := .exemption, who := "offsets against judgments under 3728", what := "section does not apply", refs := [⟨UsLaw.Usc.T31.«s3728», "", none⟩], quote := "Offsets under 31 U.S.C. 3728" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.33», "a/2/vi", some 8⟩, rules := [{ kind := .exemption, who := "offsets prohibited by law", what := "section does not apply", quote := "Offsets or recoupments under common law" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.33», "a/2/vii", some 9⟩, rules := [{ kind := .exemption, who := "judicial proceedings offsets", what := "section does not apply", quote := "Offsets in the course of judicial" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.33», "a/3", some 10⟩, rules := [{ kind := .permission, who := "NRC", what := "collect by offset under common law/statute", cond := ["not subject to 31 U.S.C. 3716"], refs := [⟨UsLaw.Usc.T31.«s3716», "", none⟩], quote := "may be collected by administrative offset" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.33», "a/4", some 11⟩, rules := [{ kind := .prohibition, who := "NRC", what := "initiate offset more than 10 years accrued", exc := ["material facts unknown", "fee collection deferred"], refs := [⟨UsLaw.Usc.T31.«s3716», "", none⟩], quote := "NRC may not initiate administrative offset" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.33», "a/5", some 12⟩, rules := [{ kind := .duty, who := "NRC", what := "seek advice from General Counsel", cond := ["bankruptcy cases"], quote := "NRC will seek legal advice from" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.33», "b/1", some 14⟩, rules := [{ kind := .duty, who := "NRC", what := "refer delinquent nontax debts to Treasury", cond := ["past due legally enforceable over 120 days"], quote := "NRC is required to refer past" },
+        { kind := .permission, who := "NRC", what := "refer debts under 120 days delinquent", quote := "Debts that are less than 120" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.33», "b/2", some 15⟩, rules := [{ kind := .duty, who := "Federal disbursing officials", what := "compare debtor TINs and offset matching payments", refs := [⟨UsLaw.Cfr.T10.«s15.33», "b/1", some 14⟩], quote := "must be compared to the names" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.33», "b/3", some 16⟩, rules := [{ kind := .duty, who := "Federal disbursing officials", what := "notify debtor in writing of offset", quote := "Federal disbursing officials will notify the" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.33», "c/1", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.33», "c/1/i", some 19⟩, rules := [{ kind := .duty, who := "NRC", what := "send written notice before offset", exc := ["omitted under paragraph (c)(1)(iii)"], refs := [⟨UsLaw.Usc.T31.«s3716», "", none⟩, ⟨UsLaw.Cfr.T10.«s15.33», "c/1/iii", some 24⟩], quote := "Offsets may be initiated only after" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.33», "c/1/ii", some 20⟩, rules := [{ kind := .duty, who := "NRC", what := "afford inspection, review, and repayment agreement", exc := ["omitted under paragraph (c)(1)(iii)"], refs := [⟨UsLaw.Cfr.T10.«s15.33», "c/1/ii/A", some 21⟩, ⟨UsLaw.Cfr.T10.«s15.33», "c/1/ii/B", some 22⟩, ⟨UsLaw.Cfr.T10.«s15.33», "c/1/ii/C", some 23⟩, ⟨UsLaw.Cfr.T10.«s15.33», "c/1/iii", some 24⟩], quote := "debtor has been given" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.33», "c/1/ii/A", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.33», "c/1/ii/B", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.33», "c/1/ii/C", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.33», "c/1/iii", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.33», "c/1/iii/A", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.33», "c/1/iii/B", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.33», "c/1/iii/C", some 27⟩, rules := [{ kind := .duty, who := "NRC", what := "give notice and review as practicable", cond := ["prior notice omitted", "non-centralized offset"], refs := [⟨UsLaw.Cfr.T10.«s15.33», "d", some 35⟩], quote := "NRC shall give the debtor notice" },
+        { kind := .duty, who := "NRC", what := "refund money found not owed", cond := ["prior notice omitted", "non-centralized offset"], refs := [⟨UsLaw.Cfr.T10.«s15.33», "d", some 35⟩], quote := "shall refund any money ultimately found" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.33», "c/1/iv", some 28⟩, rules := [{ kind := .exemption, who := "NRC", what := "need not duplicate prior notice and review", cond := ["agency previously gave required notice/review"], refs := [⟨UsLaw.Cfr.T31.«s901.2», "", none⟩], quote := "NRC need not duplicate the notice" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.33», "c/2", some 29⟩, rules := [{ kind := .duty, who := "NRC", what := "certify debt is past due enforceable and lawful", when := "referring delinquent debts to Treasury", refs := [⟨UsLaw.Usc.T31.«s3716», "a", some 0⟩], quote := "NRC shall certify, in a form" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.33», "c/2/i", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.33», "c/2/ii", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.33», "c/3", some 32⟩, rules := [{ kind := .exemption, who := "prohibited payments", what := "exempt from centralized administrative offset", quote := "Payments that are prohibited by law" },
+        { kind := .duty, who := "Treasury", what := "exempt means-tested payments from centralized offset", cond := ["requested in writing by head of agency"], quote := "Treasury shall exempt payments under means-tested" },
+        { kind := .power, who := "Treasury", what := "exempt other payment classes from centralized offset", cond := ["written request by head of agency"], quote := "Treasury may exempt other classes of" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.33», "c/4", some 33⟩, rules := [{ kind := .effect, who := "specified benefit payments", what := "offset only in accordance with Treasury regulations", refs := [⟨UsLaw.Usc.T42.«s301», "", none⟩, ⟨UsLaw.Usc.T30.«s921», "", none⟩, ⟨UsLaw.Cfr.T31.«s285.4», "", none⟩], quote := "may be offset only in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.33», "c/5", some 34⟩, rules := [{ kind := .power, who := "Treasury", what := "waive Computer Matching Act provisions", cond := ["certification that due process requirements met"], refs := [⟨UsLaw.Usc.T31.«s3716», "f", some 44⟩, ⟨UsLaw.Usc.T5.«s552a», "o", some 135⟩, ⟨UsLaw.Cfr.T10.«s15.33», "c/2", some 29⟩], quote := "Treasury may waive the provisions of" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.33», "d/1", some 36⟩, rules := [{ kind := .permission, who := "NRC", what := "collect through non-centralized administrative offset", cond := ["centralized offset not available or appropriate"], quote := "nontax delinquent debts may be collected" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.33», "d/2", some 37⟩, rules := [{ kind := .duty, who := "NRC", what := "afford due process and certify to Treasury", when := "before requesting non-centralized administrative offset", refs := [⟨UsLaw.Cfr.T10.«s15.33», "c/1", some 18⟩], quote := "offsets may occur only after" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.33», "d/2/i", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.33», "d/2/ii", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.33», "d/3", some 40⟩, rules := [{ kind := .duty, who := "Treasury", what := "comply with NRC offset requests", exc := ["contrary to law or best interests"], quote := "Treasury shall comply with offset requests" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.33», "d/4", some 41⟩, rules := [{ kind := .duty, who := "NRC", what := "apply recovered amounts under best interests", when := "collecting multiple debts by non-centralized offset", quote := "NRC will apply the recovered amounts" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.33», "e", some 42⟩, rules := [{ kind := .duty, who := "NRC", what := "request OPM offset benefit payments", when := "upon providing written certification to OPM", refs := [⟨UsLaw.Cfr.T5.«s831.1801», "", none⟩, ⟨UsLaw.Cfr.T10.«s15.33», "c/1", some 18⟩], quote := "NRC will request OPM to" },
+        { kind := .duty, who := "OPM", what := "identify and flag debtor's account", when := "upon receipt of request", quote := "OPM will identify and “flag”" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.33», "f/1", some 44⟩, rules := [{ kind := .duty, who := "NRC", what := "provide debtor reasonable oral hearing opportunity", cond := ["debtor requests reconsideration and credibility at issue"], refs := [⟨UsLaw.Cfr.T10.«s16.9», "", none⟩], quote := "NRC shall provide the debtor with" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.33», "f/2", some 45⟩, rules := [{ kind := .exemption, who := "NRC", what := "oral hearing not required to be formal", exc := ["otherwise required by law"], quote := "oral hearing under this section is" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.33», "f/3", some 46⟩, rules := [{ kind := .exemption, who := "NRC", what := "oral hearing not required for routine systems", quote := "section does not require an oral" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.33», "f/4", some 47⟩, rules := [{ kind := .duty, who := "NRC", what := "accord debtor a paper hearing", cond := ["oral hearing not required"], quote := "NRC shall accord the debtor a" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 44, some 45, some 46, some 47] }
+
+noncomputable def c_s15_35 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s15.35»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s15.35», "a", some 0⟩, rules := [{ kind := .duty, who := "NRC", what := "make every effort to collect before delinquency", quote := "NRC shall make every effort to" },
+        { kind := .duty, who := "NRC", what := "impose interest, penalties, and costs", cond := ["claim paid in lump sum post-delinquency"], refs := [⟨UsLaw.Cfr.T10.«s15.37», "", none⟩], quote := "NRC shall impose charges for interest" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.35», "b", some 1⟩, rules := [{ kind := .permission, who := "NRC", what := "arrange payment in regular installments", cond := ["debtor furnishes satisfactory evidence of inability"], quote := "payment in regular installments may be" },
+        { kind := .duty, who := "debtor", what := "arrange installments in writing with charges", exc := ["claim under 5 U.S.C. 5514"], refs := [⟨UsLaw.Usc.T5.«s5514», "", none⟩], quote := "all installment payment arrangements must be" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.35», "b/1", some 2⟩, rules := [{ kind := .duty, who := "debtor", what := "include debt acceleration provision upon default", quote := "installment agreement must contain a provision" },
+        { kind := .permission, who := "NRC", what := "ask debtor to execute security agreement", cond := ["financial statement discloses unencumbered assets"], quote := "debtor may be asked to secure" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.35», "b/2", some 3⟩, rules := [{ kind := .duty, who := "NRC", what := "apply payment in United States best interests", cond := ["debtor owes more than one debt"], quote := "NRC will apply the payment to" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.35», "c", some 4⟩, rules := [{ kind := .duty, who := "debtor", what := "make payment payable to NRC", exc := ["DOJ arrangements, court order, or directed"], refs := [⟨UsLaw.Cfr.T10.«s15.35», "c/1", some 5⟩, ⟨UsLaw.Cfr.T10.«s15.35», "c/2", some 6⟩, ⟨UsLaw.Cfr.T10.«s15.35», "c/3", some 7⟩], quote := "Payment of a debt is to" },
+        { kind := .duty, who := "debtor", what := "make payments in U.S. funds electronically", quote := "payments are to be made in" },
+        { kind := .permission, who := "Federal agencies", what := "make payment by IPAC", quote := "Federal agencies may also make payment" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.35», "c/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.35», "c/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.35», "c/3", some 7⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s15_37 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s15.37»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s15.37», "a", some 0⟩, rules := [{ kind := .duty, who := "NRC", what := "assess interest penalties and costs on debts", refs := [⟨UsLaw.Cfr.T31.«s901.9», "", none⟩], quote := "assess interest, penalties, and administrative costs" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.37», "b", some 1⟩, rules := [{ kind := .duty, who := "NRC", what := "mail or hand-deliver written notice to debtor", exc := ["charges included in agreement"], refs := [⟨UsLaw.Cfr.T31.«s901.2», "", none⟩, ⟨UsLaw.Cfr.T31.«s901.9», "", none⟩], quote := "mail or hand-deliver a written notice" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.37», "c", some 2⟩, rules := [{ kind := .effect, who := "interest", what := "accrue from initial written demand date", exc := ["different date specified"], quote := "Interest begins to accrue from the date" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.37», "d", some 3⟩, rules := [{ kind := .duty, who := "NRC", what := "assess interest based on Treasury funds rate", exc := ["different rate prescribed"], quote := "assess interest based upon the rate" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.37», "e", some 4⟩, rules := [{ kind := .effect, who := "interest", what := "compute only on principal at fixed rate", exc := ["debtor defaults and seeks new agreement"], quote := "computed only on the principal" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.37», "f", some 5⟩, rules := [{ kind := .duty, who := "NRC", what := "assess charges covering delinquent debt administrative costs", quote := "assess against a debtor charges to cover" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.37», "g", some 6⟩, rules := [{ kind := .duty, who := "NRC", what := "assess 6 percent annual penalty charge", cond := ["debt delinquent over 90 days"], amt := "6 percent a year", quote := "assess a penalty charge of 6 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.37», "h", some 7⟩, rules := [{ kind := .procedure, who := "NRC", what := "apply payments to charges then interest then principal", quote := "applied first to outstanding penalty and administrative" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.37», "i", some 8⟩, rules := [{ kind := .duty, who := "NRC", what := "waive collection of interest", cond := ["paid in full within 30 days"], when := "within 30 days after accrual began", quote := "waive collection of interest on the debt" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.37», "j", some 9⟩, rules := [{ kind := .permission, who := "NRC", what := "waive interest during consideration of disputed debt", cond := ["requested within initial 30-day waiver period", "dispute potentially raises error"], refs := [⟨UsLaw.Cfr.T10.«s15.31», "", none⟩], quote := "waive interest during the period a debt" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.37», "k", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.37», "k/1", some 11⟩, rules := [{ kind := .permission, who := "NRC", what := "waive interest penalties and costs", cond := ["debtor unable to pay within reasonable time"], quote := "unable to pay any significant sum" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.37», "k/2", some 12⟩, rules := [{ kind := .permission, who := "NRC", what := "waive interest penalties and costs", cond := ["collection will jeopardize principal collection"], quote := "jeopardize collection of the principal of the" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.37», "k/3", some 13⟩, rules := [{ kind := .permission, who := "NRC", what := "waive interest penalties and costs", cond := ["NRC unable to enforce collection within reasonable time"], quote := "unable to enforce collection in full" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.37», "k/4", some 14⟩, rules := [{ kind := .permission, who := "NRC", what := "waive interest penalties and costs", cond := ["collection against equity or not in best interests"], quote := "against equity and good conscience or not" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.37», "l", some 15⟩, rules := [{ kind := .power, who := "NRC", what := "impose interest and charges under common law", cond := ["debts not subject to 31 USC 3717"], refs := [⟨UsLaw.Usc.T31.«s3717», "", none⟩], quote := "impose interest and related charges on debts" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s15_38 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s15.38»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s15.38», "", none⟩, rules := [{ kind := .permission, who := "NRC", what := "institute credit investigation of debtor", when := "following receipt of knowledge of debt", refs := [⟨UsLaw.Cfr.T10.«s15.38», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s15.38», "b", some 1⟩, ⟨UsLaw.Cfr.T10.«s15.38», "c", some 2⟩, ⟨UsLaw.Cfr.T10.«s15.38», "d", some 3⟩, ⟨UsLaw.Cfr.T10.«s15.38», "e", some 4⟩], quote := "institute a credit investigation of the debtor" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.38», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.38», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.38», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.38», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.38», "e", some 4⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s15_39 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s15.39»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s15.39», "", none⟩, rules := [{ kind := .duty, who := "NRC", what := "seek legal advice and stop collection activity", exc := ["automatic stay lifted or not in effect"], when := "NRC learns bankruptcy petition filed", refs := [⟨UsLaw.Usc.T11.«s362», "", none⟩], quote := "immediately seek legal advice from its Office" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.39», "a", some 0⟩, rules := [{ kind := .procedure, who := "NRC", what := "file proof of claim with court or Trustee", quote := "proof of claim usually will be filed" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.39», "b", some 1⟩, rules := [{ kind := .permission, who := "NRC", what := "seek relief from automatic stay regarding security", cond := ["NRC is secured creditor"], refs := [⟨UsLaw.Usc.T11.«s362», "", none⟩], quote := "seek relief from the automatic stay regarding" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.39», "c", some 2⟩, rules := [{ kind := .duty, who := "NRC", what := "seek legal advice on freezing payments or recoupment", refs := [⟨UsLaw.Usc.T11.«s362», "", none⟩], quote := "seek legal advice from its Office of the" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s15_41 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s15.41»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s15.41», "a", some 0⟩, rules := [{ kind := .permission, who := "NRC", what := "compromise claim within monetary limitation", cond := ["not referred to DOJ for litigation"], quote := "compromise a claim not in excess of" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.41», "b", some 1⟩, rules := [{ kind := .duty, who := "NRC", what := "refer acceptable compromise over $100000 to DOJ", cond := ["principal balance exceeds $100000", "acceptable to NRC"], amt := "> $100,000", quote := "refer the debt to the Civil Division" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s15_43 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s15.43»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s15.43», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.43», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.43», "a/1", some 1⟩, rules := [{ kind := .permission, who := "NRC", what := "compromise claim", cond := ["debtor unable to pay within reasonable time"], quote := "unable to pay the full amount within" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.43», "a/2", some 2⟩, rules := [{ kind := .permission, who := "NRC", what := "compromise claim", cond := ["debtor refuses and Government unable to enforce collection"], quote := "refuses to pay the claim in full" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.43», "b", some 3⟩, rules := [{ kind := .permission, who := "NRC", what := "compromise claim", cond := ["real doubt concerning ability to prove case"], quote := "real doubt concerning the Government's ability" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.43», "c", some 4⟩, rules := [{ kind := .permission, who := "NRC", what := "compromise claim", cond := ["cost of collecting does not justify full collection"], refs := [⟨UsLaw.Cfr.T31.«s902.2», "", none⟩], quote := "cost of collecting the claim does not" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.43», "d", some 5⟩, rules := [{ kind := .duty, who := "NRC", what := "determine inability enforcement ability and compromise amounts", quote := "determine the debtor's inability to pay" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.43», "e", some 6⟩, rules := [{ kind := .duty, who := "NRC", what := "structure installment compromise as legally enforceable agreement", cond := ["compromise payable in installments"], refs := [⟨UsLaw.Cfr.T10.«s15.43», "e/1", some 7⟩, ⟨UsLaw.Cfr.T10.«s15.43», "e/2", some 8⟩], quote := "must be in the form of a" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.43», "e/1", some 7⟩, rules := [{ kind := .duty, who := "NRC", what := "require defaulted installment debt become immediately due", quote := "entire balance of the debt becomes immediately" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.43», "e/2", some 8⟩, rules := [{ kind := .right, who := "Government", what := "enforce any security interest upon default", quote := "Government has the right to enforce any" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s15_45 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s15.45»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s15.45», "a", some 0⟩, rules := [{ kind := .permission, who := "NRC", what := "accept debtor profits or corporate stock in compromise", refs := [⟨UsLaw.Cfr.T10.«s15.60», "", none⟩], quote := "accept a percentage of a debtor's profits" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.45», "b", some 1⟩, rules := [{ kind := .duty, who := "NRC", what := "pursue collection against all jointly and severally liable debtors", quote := "pursue collection activity against all debtors, as" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s15_47 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s15.47»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s15.47», "", none⟩, rules := [{ kind := .effect, who := "accepted compromise", what := "bind debtor and United States officials agencies courts", exc := ["obtained by fraud misrepresentation false claim mistake"], quote := "final and conclusive on the debtor and" }] }],
+    worded := [none] }
+
+noncomputable def c_s15_49 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s15.49»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s15.49», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.49», "a/1", some 1⟩, rules := [{ kind := .effect, who := "debtor", what := "released from non-tax liability upon full compromise payment", quote := "released from further non-tax liability on the" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.49», "a/2", some 2⟩, rules := [{ kind := .effect, who := "Government", what := "released from claims arising from same transaction", quote := "released and discharged from any and all" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.49», "b", some 3⟩, rules := [{ kind := .effect, who := "debtor", what := "deemed to have waived all transaction-related claims", cond := ["mutual release not executed"], exc := ["prohibited by law"], quote := "deemed to have waived any and all claims" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s15_5 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s15.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s15.5», "a", some 0⟩, rules := [{ kind := .effect, who := "debt procedures", what := "apply to debt resulting from NRC activities or referred", refs := [⟨UsLaw.Cfr.T10.«s15.5», "a/1", some 1⟩, ⟨UsLaw.Cfr.T10.«s15.5», "a/2", some 2⟩], quote := "generally apply to any claim for" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.5», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.5», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.5», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.5», "b/1", some 4⟩, rules := [{ kind := .exemption, who := "licensing civil penalty", what := "procedures do not apply", exc := ["10 CFR 2.205 provides otherwise"], refs := [⟨UsLaw.Cfr.T10.«s2.205», "", none⟩], quote := "claim based on a civil monetary" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.5», "b/2", some 5⟩, rules := [{ kind := .exemption, who := "fraud claim", what := "procedures do not apply", quote := "claim as to which there is" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.5», "b/3", some 6⟩, rules := [{ kind := .exemption, who := "antitrust claim", what := "procedures do not apply", quote := "claim based in whole or in" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.5», "b/4", some 7⟩, rules := [{ kind := .exemption, who := "IRC claim", what := "procedures do not apply", quote := "claim under the Internal Revenue Code" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.5», "b/5", some 8⟩, rules := [{ kind := .exemption, who := "interagency claim", what := "procedures do not apply", quote := "claim between Federal agencies. Federal agencies" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.5», "b/6", some 9⟩, rules := [{ kind := .exemption, who := "salary offset claim", what := "procedures do not apply", refs := [⟨UsLaw.Usc.T5.«s5514», "", none⟩], quote := "claim once it becomes subject to" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.5», "b/7", some 10⟩, rules := [{ kind := .exemption, who := "bankruptcy claim", what := "procedures do not apply", quote := "claim involving bankruptcy is covered by" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s15_51 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s15.51»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s15.51», "", none⟩, rules := [{ kind := .permission, who := "NRC", what := "suspend or terminate collection action under $100000", amt := "<= $100,000", quote := "suspend or terminate collection action on a" }] }],
+    worded := [none] }
+
+noncomputable def c_s15_53 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s15.53»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s15.53», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.53», "a", some 0⟩, rules := [{ kind := .permission, who := "NRC", what := "suspend collection activity", cond := ["NRC cannot locate debtor"], quote := "NRC cannot locate the debtor" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.53», "b", some 1⟩, rules := [{ kind := .permission, who := "NRC", what := "suspend collection activity", cond := ["debtor financial condition not expected to improve"], quote := "debtor's financial condition is not expected to" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.53», "c", some 2⟩, rules := [{ kind := .permission, who := "NRC", what := "suspend collection activity", cond := ["debtor requested review or disputed debt"], quote := "requested a review of the debt or" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.53», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.53», "d/1", some 4⟩, rules := [{ kind := .permission, who := "NRC", what := "suspend collection activity", cond := ["prospects justify retention", "statute of limitations not expired"], quote := "statute of limitations has not expired" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.53», "d/2", some 5⟩, rules := [{ kind := .permission, who := "NRC", what := "suspend collection activity", cond := ["prospects justify retention", "administrative offset available"], refs := [⟨UsLaw.Usc.T31.«s3716», "e/1", some 42⟩], quote := "Future collection can be effected by administrative" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.53», "d/3", some 6⟩, rules := [{ kind := .permission, who := "NRC", what := "suspend collection activity", cond := ["prospects justify retention", "debtor agrees to pay interest"], quote := "debtor agrees to pay interest on the" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.53», "e/1", some 8⟩, rules := [{ kind := .duty, who := "NRC", what := "suspend collection activity", cond := ["governing statute prohibits collection during review"], quote := "suspend collection activity during the time required" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.53», "e/2", some 9⟩, rules := [{ kind := .permission, who := "NRC", what := "suspend collection activity on case-by-case basis", cond := ["statute does not prohibit collection pending review"], exc := ["request is frivolous or for delay"], quote := "use discretion, on a case-by-case basis" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.53», "f", some 10⟩, rules := [{ kind := .duty, who := "NRC", what := "suspend collection activity on debt", cond := ["bankruptcy petition filed"], exc := ["automatic stay lifted or not in effect"], refs := [⟨UsLaw.Usc.T11.«s362», "", none⟩, ⟨UsLaw.Usc.T11.«s1201», "", none⟩, ⟨UsLaw.Usc.T11.«s1301», "", none⟩], quote := "collection activity on a debt must be" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10] }
+
+noncomputable def c_s15_55 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s15.55»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s15.55», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.55», "a", some 0⟩, rules := [{ kind := .permission, who := "NRC", what := "terminate collection activity", cond := ["unable to collect substantial amount"], quote := "unable to collect any substantial amount through" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.55», "b", some 1⟩, rules := [{ kind := .permission, who := "NRC", what := "terminate collection activity", cond := ["unable to locate debtor"], quote := "unable to locate the debtor" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.55», "c", some 2⟩, rules := [{ kind := .permission, who := "NRC", what := "terminate collection activity", cond := ["collection costs anticipated to exceed recoverable amount"], quote := "Costs of collection are anticipated to exceed" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.55», "d", some 3⟩, rules := [{ kind := .permission, who := "NRC", what := "terminate collection activity", cond := ["debt legally meritless or enforcement barred"], quote := "legally without merit or enforcement of the" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.55», "e", some 4⟩, rules := [{ kind := .permission, who := "NRC", what := "terminate collection activity", cond := ["debt cannot be substantiated"], quote := "debt cannot be substantiated" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.55», "f", some 5⟩, rules := [{ kind := .permission, who := "NRC", what := "terminate collection activity", cond := ["debt discharged in bankruptcy"], quote := "debt against the debtor has been discharged" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s15_57 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s15.57»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s15.57», "a", some 0⟩, rules := [{ kind := .effect, who := "termination of collection activity", what := "cease active collection of debt", refs := [⟨UsLaw.Cfr.T10.«s15.57», "a/1", some 1⟩, ⟨UsLaw.Cfr.T10.«s15.57», "a/2", some 2⟩, ⟨UsLaw.Cfr.T10.«s15.57», "a/3", some 3⟩, ⟨UsLaw.Cfr.T10.«s15.57», "a/4", some 4⟩], quote := "ceases active collection of the debt" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.57», "a/1", some 1⟩, rules := [{ kind := .permission, who := "NRC", what := "retain account record to sell debt", cond := ["Treasury determines sale in best interests"], quote := "Selling the debt, if the Treasury determines" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.57», "a/2", some 2⟩, rules := [{ kind := .permission, who := "NRC", what := "retain account record for subsequent collection", cond := ["debtor status changes or new tool available"], quote := "Pursuing collection at a subsequent date in" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.57», "a/3", some 3⟩, rules := [{ kind := .permission, who := "NRC", what := "retain account record for offset against future assets", quote := "Offsetting against future income or assets not" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.57», "a/4", some 4⟩, rules := [{ kind := .permission, who := "NRC", what := "retain account record to screen future applicants", quote := "Screening future applicants for prior indebtedness" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.57», "b", some 5⟩, rules := [{ kind := .permission, who := "NRC", what := "continue collection activity for reorganization plan payments", cond := ["debt discharged in bankruptcy"], quote := "continue collection activity, subject to the provisions" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s15_59 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s15.59»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s15.59», "", none⟩, rules := [{ kind := .permission, who := "NRC", what := "refer debts for litigation", cond := ["significant enforcement policy or judgment prerequisite involved"], quote := "refer debts for litigation, although termination of" }] }],
+    worded := [none] }
+
+noncomputable def c_s15_60 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s15.60»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s15.60», "a", some 0⟩, rules := [{ kind := .duty, who := "NRC", what := "take collection steps and terminate before discharging", refs := [⟨UsLaw.Usc.T31.«s3711», "g", some 40⟩, ⟨UsLaw.Cfr.T10.«s15.55», "", none⟩, ⟨UsLaw.Cfr.T10.«s15.57», "", none⟩], quote := "take all appropriate steps to collect the" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.60», "b", some 1⟩, rules := [{ kind := .prohibition, who := "NRC", what := "discharge debt before meeting 31 USC 3711(i) requirements", refs := [⟨UsLaw.Usc.T31.«s3711», "i", some 83⟩], quote := "may not discharge a debt until the" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.60», "c", some 2⟩, rules := [{ kind := .duty, who := "NRC", what := "report debt discharge to IRS", refs := [⟨UsLaw.Usc.T26.«s6050P», "", none⟩, ⟨UsLaw.Cfr.T26.«s1.6050P-1», "", none⟩], quote := "report the discharge to the IRS in" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.60», "d", some 3⟩, rules := [{ kind := .duty, who := "NRC", what := "request litigation counsel release liens securing discharged debt", quote := "request that litigation counsel release any liens" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s15_61 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s15.61»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s15.61», "a", some 0⟩, rules := [{ kind := .duty, who := "NRC", what := "refer uncollectible aggressive collection debts to DOJ", quote := "promptly refer debts that are subject to" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.61», "b", some 1⟩, rules := [{ kind := .duty, who := "NRC", what := "terminate administrative collection and direct inquiries to DOJ", when := "debt referred to DOJ", refs := [⟨UsLaw.Cfr.T10.«s15.61», "a", some 0⟩], quote := "terminate the use of any administrative collection" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s15_65 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s15.65»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s15.65», "", none⟩, rules := [{ kind := .permission, who := "NRC", what := "refer debtor substantial written compromise offer to DOJ", quote := "refer a debtor's firm written offer of" }] }],
+    worded := [none] }
+
+noncomputable def c_s15_67 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s15.67»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s15.67», "a", some 0⟩, rules := [{ kind := .duty, who := "NRC", what := "complete CCLR with Certificate of Indebtedness", exc := ["excepted by DOJ"], quote := "complete the CCLR accompanied by a Certificate" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.67», "b", some 1⟩, rules := [{ kind := .duty, who := "NRC", what := "indicate requested DOJ actions on CCLR", quote := "indicate the actions it wishes DOJ to" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.67», "c", some 2⟩, rules := [{ kind := .duty, who := "NRC", what := "notify liable person of potential litigation", when := "before referring debt to DOJ for litigation", quote := "notify each person determined to be liable" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.67», "d", some 3⟩, rules := [{ kind := .duty, who := "NRC", what := "preserve files and records needed by DOJ", quote := "preserve all files and records that DOJ" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.67», "e", some 4⟩, rules := [{ kind := .permission, who := "NRC", what := "refer claims under $2500 for litigation", exc := ["ordinarily claims under $2500"], amt := "< $2,500", refs := [⟨UsLaw.Cfr.T10.«s15.67», "f", some 5⟩], quote := "ordinarily not refer for litigation claims of" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.67», "f", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.67», "f/1", some 6⟩, rules := [{ kind := .permission, who := "NRC", what := "refer claim under minimum amount", cond := ["important to ensure compliance with NRC policies"], quote := "Litigation to collect a smaller claim is" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.67», "f/2", some 7⟩, rules := [{ kind := .permission, who := "NRC", what := "refer claim under minimum amount", cond := ["referred solely to secure judgment lien"], refs := [⟨UsLaw.Usc.T28.«s3201», "", none⟩], quote := "referred solely to secure a judgment against" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.67», "f/3", some 8⟩, rules := [{ kind := .permission, who := "NRC", what := "refer claim under minimum amount", cond := ["debtor has clear ability to pay"], quote := "debtor has the clear ability to pay" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s15_7 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s15.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s15.7», "", none⟩, rules := [{ kind := .power, who := "NRC", what := "compromise suspend or terminate collection on eligible claims", amt := "$100,000", refs := [⟨UsLaw.Usc.T31.«s3711», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s15.7», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s15.7», "b", some 1⟩], quote := "authority to compromise a claim, or" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.7», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.7», "b", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s15_8 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s15.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s15.8», "", none⟩, rules := [{ kind := .exemption, who := "this part", what := "exempt from Paperwork Reduction Act requirements", refs := [⟨UsLaw.Usc.T44.«s3501», "", none⟩], quote := "not subject to the requirements of" }] }],
+    worded := [none] }
+
+noncomputable def c_s15_9 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s15.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s15.9», "a", some 0⟩, rules := [{ kind := .power, who := "NRC", what := "apply FCCS provisions not included in part", quote := "does not prevent the NRC from" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s15.9», "b", some 1⟩, rules := [{ kind := .prohibition, who := "debtor", what := "not use NRC failure to comply as defense", quote := "debtor may not use the failure" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s150_1 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s150.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s150.1», "", none⟩, rules := [{ kind := .purpose, who := "Commission", what := "provide exemptions and define continuing Commission regulatory authority", quote := "provide certain exemptions to persons in" },
+        { kind := .effect, who := "all persons", what := "Act and Commission regulations apply where Commission regulatory authority continues", scope := "Agreement States and offshore waters", quote := "apply to all persons in Agreement" }] }],
+    worded := [none] }
+
+noncomputable def c_s150_10 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s150.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s150.10», "", none⟩, rules := [{ kind := .exemption, who := "person in Agreement State", what := "exempt from Commission licensing requirements and licensee regulations", exc := ["Federal government agencies", "§§ 150.15, 150.16, 150.17, 150.17a, or 150.19 apply"], quote := "any person in an Agreement State" }] }],
+    worded := [none] }
+
+noncomputable def c_s150_11 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s150.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s150.11», "a", some 0⟩, rules := [{ kind := .definition, who := "special nuclear material in quantities not sufficient to form a critical mass", what := "enriched U-235 <= 350g, U-233 <= 200g, Pu <= 200g, or combination sum <= 1", quote := "special nuclear material in quantities not" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s150.11», "b", some 1⟩, rules := [{ kind := .procedure, who := "person", what := "include total authorized quantity at plant when computing critical mass formula", refs := [⟨UsLaw.Cfr.T10.«s150.11», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s150.10», "", none⟩], quote := "include in the quantity computed according" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s150_14 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s150.14»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s150.14», "", none⟩, rules := [{ kind := .duty, who := "persons in Agreement States", what := "meet physical protection requirements of § 73.67", cond := ["SNM low strategic significance > 15 grams equation"], refs := [⟨UsLaw.Cfr.T10.«s73.67», "", none⟩], quote := "shall meet the physical protection requirements" }] }],
+    worded := [none] }
+
+noncomputable def c_s150_15 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s150.15»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s150.15», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s150.15», "a/1", some 1⟩, rules := [{ kind := .effect, who := "persons in Agreement States", what := "not exempt for construction and operation of production or utilization facility", refs := [⟨UsLaw.Cfr.T10.«s150.15», "a", some 0⟩], quote := "construction and operation of any production" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s150.15», "a/2", some 2⟩, rules := [{ kind := .effect, who := "persons in Agreement States", what := "not exempt for export or import of materials or facilities", refs := [⟨UsLaw.Cfr.T10.«s150.15», "a", some 0⟩], quote := "export from or import into the" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s150.15», "a/3", some 3⟩, rules := [{ kind := .effect, who := "persons in Agreement States", what := "not exempt for ocean or sea disposal of waste materials", refs := [⟨UsLaw.Cfr.T10.«s150.15», "a", some 0⟩], quote := "disposal into the ocean or sea" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s150.15», "a/4", some 4⟩, rules := [{ kind := .effect, who := "persons in Agreement States", what := "not exempt for transfer, storage, or disposal of irradiated reactor wastes", exc := ["contaminated equipment"], refs := [⟨UsLaw.Cfr.T10.«s150.15», "a", some 0⟩], quote := "transfer, storage or disposal of radioactive" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s150.15», "a/5", some 5⟩, rules := [{ kind := .effect, who := "persons in Agreement States", what := "not exempt for disposal of hazardous materials designated by Commission", refs := [⟨UsLaw.Cfr.T10.«s150.15», "a", some 0⟩], quote := "disposal of such other byproduct, source," }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s150.15», "a/6", some 6⟩, rules := [{ kind := .effect, who := "persons in Agreement States", what := "not exempt for transfer of products whose subsequent use is exempt", refs := [⟨UsLaw.Cfr.T10.«s150.15», "a", some 0⟩], quote := "transfer of possession or control by" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s150.15», "a/7", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s150.15», "a/7/i", some 8⟩, rules := [{ kind := .effect, who := "persons in Agreement States", what := "not exempt for storage of spent fuel in ISFSI under part 72", refs := [⟨UsLaw.Cfr.T10.«s150.15», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s150.15», "a/7", some 7⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s150.15», "a/7/ii", some 9⟩, rules := [{ kind := .effect, who := "persons in Agreement States", what := "not exempt for storage of spent fuel or HLW in MRS under part 72", refs := [⟨UsLaw.Cfr.T10.«s150.15», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s150.15», "a/7", some 7⟩], quote := "Spent fuel and high-level radioactive waste" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s150.15», "a/7/iii", some 10⟩, rules := [{ kind := .effect, who := "persons in Agreement States", what := "not exempt for storage of originated GTCC waste in ISFSI or MRS", refs := [⟨UsLaw.Cfr.T10.«s150.15», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s150.15», "a/7", some 7⟩], quote := "Greater than Class C (GTCC) waste," }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s150.15», "a/8", some 11⟩, rules := [{ kind := .effect, who := "persons in Agreement States", what := "not exempt for licensed GTCC waste originating in Part 50/52/53 facility", refs := [⟨UsLaw.Cfr.T10.«s150.15», "a", some 0⟩], quote := "Greater than Class C waste, as" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s150.15», "a/9", some 12⟩, rules := [{ kind := .effect, who := "persons in Agreement States", what := "not exempt from Safeguards information protection requirements", refs := [⟨UsLaw.Cfr.T10.«s150.15», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s73.21», "", none⟩, ⟨UsLaw.Cfr.T10.«s73.22», "", none⟩, ⟨UsLaw.Cfr.T10.«s73.23», "", none⟩], quote := "requirements for the protection of Safeguards" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s150.15», "b", some 13⟩, rules := [{ kind := .power, who := "Commission", what := "require license or exemption to transfer products containing source, byproduct, SNM", quote := "Commission may from time to time" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def all : List Coverage := [c_s1303_103, c_s1303_104, c_s1303_105, c_s1303_106, c_s1303_107, c_s1303_108, c_s1303_109, c_s1303_110, c_s1303_111, c_s1303_112, c_s1303_113, c_s1303_114, c_s1303_115, c_s1303_116, c_s1304_101, c_s1304_102, c_s1304_103, c_s1304_104, c_s1304_105, c_s1304_106, c_s1304_107, c_s1304_108, c_s1304_109, c_s1304_110, c_s1304_111, c_s1304_112, c_s1304_113, c_s1304_114, c_s1304_115, c_s1304_116, c_s14_1, c_s14_15, c_s14_33, c_s140_1, c_s140_10, c_s140_107, c_s140_108, c_s140_109, c_s140_11, c_s140_12, c_s140_13, c_s140_13a, c_s140_13b, c_s140_14, c_s140_15, c_s140_16, c_s140_17, c_s140_18, c_s140_19, c_s140_2, c_s140_20, c_s140_21, c_s140_22, c_s140_3, c_s140_4, c_s140_5, c_s140_51, c_s140_52, c_s140_6, c_s140_7, c_s140_71, c_s140_72, c_s140_8, c_s140_81, c_s140_82, c_s140_83, c_s140_84, c_s140_85, c_s140_87, c_s140_89, c_s140_9, c_s140_91, c_s140_92, c_s140_93, c_s140_94, c_s140_95, c_s140_96, c_s140_9a, c_s15_1, c_s15_11, c_s15_13, c_s15_2, c_s15_20, c_s15_21, c_s15_23, c_s15_25, c_s15_26, c_s15_27, c_s15_29, c_s15_3, c_s15_31, c_s15_32, c_s15_33, c_s15_35, c_s15_37, c_s15_38, c_s15_39, c_s15_41, c_s15_43, c_s15_45, c_s15_47, c_s15_49, c_s15_5, c_s15_51, c_s15_53, c_s15_55, c_s15_57, c_s15_59, c_s15_60, c_s15_61, c_s15_65, c_s15_67, c_s15_7, c_s15_8, c_s15_9, c_s150_1, c_s150_10, c_s150_11, c_s150_14, c_s150_15]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s25_9, c_s26_1, c_s26_101, c_s26_103, c_s26_105, c_s26_107, c_s26_109, c_s26_11, c_s26_111, c_s26_113, c_s26_115, c_s26_117, c_s26_119, c_s26_121, c_s26_123, c_s26_125, c_s26_127, c_s26_129, c_s26_131, c_s26_133, c_s26_135, c_s26_137, c_s26_139, c_s26_151, c_s26_153, c_s26_157, c_s26_159, c_s26_161].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s26_163, c_s26_165, c_s26_167, c_s26_168, c_s26_169, c_s26_181, c_s26_183, c_s26_185, c_s26_187, c_s26_189, c_s26_201, c_s26_202].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s26_203, c_s26_205, c_s26_207, c_s26_209, c_s26_21, c_s26_211, c_s26_23, c_s26_27, c_s26_29, c_s26_3, c_s26_31, c_s26_33, c_s26_35, c_s26_37, c_s26_39, c_s26_4, c_s26_401, c_s26_403, c_s26_405].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s26_406, c_s26_407, c_s26_409, c_s26_41, c_s26_411, c_s26_413, c_s26_415, c_s26_417, c_s26_419, c_s26_5, c_s26_51, c_s26_53, c_s26_55, c_s26_57, c_s26_59, c_s26_601, c_s26_603, c_s26_605, c_s26_606, c_s26_607, c_s26_608, c_s26_609, c_s26_61, c_s26_610, c_s26_611, c_s26_613, c_s26_615, c_s26_617].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok4 : [c_s26_619, c_s26_63, c_s26_65, c_s26_67, c_s26_69, c_s26_7, c_s26_709, c_s26_71, c_s26_711, c_s26_713, c_s26_715, c_s26_717, c_s26_719, c_s26_73, c_s26_75, c_s26_77, c_s26_8, c_s26_81, c_s26_821, c_s26_823, c_s26_825, c_s26_83, c_s26_85, c_s26_87, c_s26_89, c_s26_9, c_s26_91, c_s26_93, c_s26_95, c_s26_97, c_s26_99, c_s30_1, c_s30_2].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s1303_103, c_s1303_104, c_s1303_105, c_s1303_106, c_s1303_107, c_s1303_108, c_s1303_109, c_s1303_110, c_s1303_111, c_s1303_112, c_s1303_113, c_s1303_114, c_s1303_115, c_s1303_116, c_s1304_101, c_s1304_102, c_s1304_103, c_s1304_104, c_s1304_105, c_s1304_106, c_s1304_107, c_s1304_108, c_s1304_109, c_s1304_110, c_s1304_111, c_s1304_112, c_s1304_113, c_s1304_114, c_s1304_115, c_s1304_116, c_s14_1, c_s14_15, c_s14_33, c_s140_1, c_s140_10, c_s140_107, c_s140_108, c_s140_109, c_s140_11, c_s140_12, c_s140_13, c_s140_13a, c_s140_13b, c_s140_14, c_s140_15, c_s140_16, c_s140_17, c_s140_18, c_s140_19, c_s140_2, c_s140_20].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s140_21, c_s140_22, c_s140_3, c_s140_4, c_s140_5, c_s140_51, c_s140_52, c_s140_6, c_s140_7, c_s140_71, c_s140_72, c_s140_8, c_s140_81, c_s140_82, c_s140_83, c_s140_84, c_s140_85, c_s140_87, c_s140_89, c_s140_9, c_s140_91, c_s140_92, c_s140_93, c_s140_94, c_s140_95, c_s140_96, c_s140_9a, c_s15_1, c_s15_11, c_s15_13, c_s15_2, c_s15_20, c_s15_21, c_s15_23, c_s15_25, c_s15_26, c_s15_27, c_s15_29, c_s15_3, c_s15_31, c_s15_32, c_s15_33, c_s15_35, c_s15_37, c_s15_38, c_s15_39, c_s15_41, c_s15_43, c_s15_45, c_s15_47, c_s15_49, c_s15_5, c_s15_51, c_s15_53, c_s15_55].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s15_57, c_s15_59, c_s15_60, c_s15_61, c_s15_65, c_s15_67, c_s15_7, c_s15_8, c_s15_9, c_s150_1, c_s150_10, c_s150_11, c_s150_14, c_s150_15].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T10.N26

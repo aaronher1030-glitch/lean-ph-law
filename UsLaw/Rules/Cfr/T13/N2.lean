@@ -4,19 +4,451 @@ import UsLaw.Cfr.T13.S1
 import UsLaw.Cfr.T13.S2
 import UsLaw.Cfr.T13.S3
 import UsLaw.Cfr.T13.S4
-import UsLaw.Cfr.T17.S6
-import UsLaw.Cfr.T48.S0
-import UsLaw.Cfr.T5.S12
+import UsLaw.Cfr.T17.S4
+import UsLaw.Cfr.T48.S8
+import UsLaw.Cfr.T5.S1
 import UsLaw.Usc.T11.S0
-import UsLaw.Usc.T15.S0
-import UsLaw.Usc.T15.S1
-import UsLaw.Usc.T15.S2
-import UsLaw.Usc.T20.S3
-import UsLaw.Usc.T26.S1
-import UsLaw.Usc.T43.S3
+import UsLaw.Usc.T15.S6
+import UsLaw.Usc.T15.S8
+import UsLaw.Usc.T20.S2
+import UsLaw.Usc.T26.S2
+import UsLaw.Usc.T26.S3
+import UsLaw.Usc.T43.S1
 
 namespace UsLaw.Rules.Cfr.T13.N2
 open UsLaw
+
+noncomputable def c_s108_1640 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s108.1640»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1640», "", none⟩, rules := [{ kind := .duty, who := "CRA, broker, dealer, and Pooler", what := "make books and records available to SBA during business hours", quote := "shall make all books, records and related" }] }],
+    worded := [none] }
+
+noncomputable def c_s108_1700 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s108.1700»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1700», "", none⟩, rules := [{ kind := .power, who := "SBA", what := "sell, assign, transfer, or dispose of Debentures", quote := "SBA may sell, assign, transfer, or" },
+        { kind := .duty, who := "NMVC Company", what := "make payments as directed and indemnify SBA for disposal losses", quote := "NMVC Company will make all payments" },
+        { kind := .effect, who := "NMVC Company", what := "liability capped at liability under security plus costs and fees", quote := "up to the amount of the NMVC" }] }],
+    worded := [none] }
+
+noncomputable def c_s108_1710 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s108.1710»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1710», "", none⟩, rules := [{ kind := .power, who := "SBA", what := "collect or compromise claims relating to obligations held or guaranteed", quote := "SBA may, upon such conditions and for" }] }],
+    worded := [none] }
+
+noncomputable def c_s108_1720 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s108.1720»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1720», "", none⟩, rules := [{ kind := .effect, who := "guarantee", what := "SBA guarantee of Debentures is unconditional irrespective of defenses", quote := "such guarantee will be unconditional, irrespective of" },
+        { kind := .duty, who := "SBA", what := "make timely payments of principal and interest pursuant to guarantee", quote := "SBA will make timely payments of principal" }] }],
+    worded := [none] }
+
+noncomputable def c_s108_1810 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s108.1810»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "a", some 0⟩, rules := [{ kind := .effect, who := "NMVC Company", what := "agree to terms, conditions and remedies in section", quote := "By issuing Debentures, you automatically agree" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "b", some 1⟩, rules := [{ kind := .effect, who := "occurrence of event in paragraph (b)", what := "cause remedies in paragraph (c) to take effect immediately", refs := [⟨UsLaw.Cfr.T13.«s108.1810», "b", some 1⟩, ⟨UsLaw.Cfr.T13.«s108.1810», "c", some 5⟩], quote := "causes the remedies in paragraph (c)" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "b/1", some 2⟩, rules := [{ kind := .effect, who := "equitable or legal insolvency", what := "constitute automatic event of default", refs := [⟨UsLaw.Cfr.T13.«s108.1810», "b", some 1⟩], quote := "You become equitably or legally insolvent." }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "b/2", some 3⟩, rules := [{ kind := .effect, who := "voluntary assignment for benefit of creditors", what := "constitute automatic event of default", exc := ["approved in writing by SBA"], refs := [⟨UsLaw.Cfr.T13.«s108.1810», "b", some 1⟩], quote := "You make a voluntary assignment for" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "b/3", some 4⟩, rules := [{ kind := .effect, who := "bankruptcy or reorganization proceeding", what := "constitute automatic event of default", exc := ["involuntary action dismissed within 60 days"], refs := [⟨UsLaw.Cfr.T13.«s108.1810», "b", some 1⟩], quote := "You file a petition to begin" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "c", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "c/1", some 6⟩, rules := [{ kind := .effect, who := "indebtedness on Debentures", what := "become immediately due and payable without notice", when := "occurrence of event in paragraph (b)", refs := [⟨UsLaw.Cfr.T13.«s108.1810», "b", some 1⟩], quote := "the entire indebtedness evidenced by your" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "c/2", some 7⟩, rules := [{ kind := .effect, who := "NMVC Company", what := "consent to appointment of SBA or designee as receiver", when := "occurrence of event in paragraph (b)", refs := [⟨UsLaw.Cfr.T13.«s108.1810», "b", some 1⟩], quote := "You automatically consent to the appointment" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "d", some 8⟩, rules := [{ kind := .power, who := "SBA", what := "avail itself of remedies in paragraph (e)", cond := ["occurrence of event in paragraph (d)"], refs := [⟨UsLaw.Cfr.T13.«s108.1810», "d", some 8⟩, ⟨UsLaw.Cfr.T13.«s108.1810», "e", some 18⟩], quote := "SBA may avail itself of one" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "d/1", some 9⟩, rules := [{ kind := .effect, who := "fraudulent act causing detriment to SBA", what := "constitute event of default with notice", refs := [⟨UsLaw.Cfr.T13.«s108.1810», "d", some 8⟩], quote := "You commit a fraudulent act that" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "d/2", some 10⟩, rules := [{ kind := .effect, who := "fraudulent transfer or obligation under 11 U.S.C. 548", what := "constitute event of default with notice", refs := [⟨UsLaw.Cfr.T13.«s108.1810», "d", some 8⟩, ⟨UsLaw.Usc.T11.«s548», "", none⟩], quote := "You make any transfer or incur" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "d/3", some 11⟩, rules := [{ kind := .effect, who := "willful violation of § 108.730", what := "constitute event of default with notice", refs := [⟨UsLaw.Cfr.T13.«s108.1810», "d", some 8⟩, ⟨UsLaw.Cfr.T13.«s108.730», "", none⟩], quote := "You willfully violate § 108.730." }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "d/4", some 12⟩, rules := [{ kind := .effect, who := "willful violation of Act, regulations, or Participation Agreement", what := "constitute event of default with notice", refs := [⟨UsLaw.Cfr.T13.«s108.1810», "d", some 8⟩], quote := "You willfully violate one or more" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "d/5", some 13⟩, rules := [{ kind := .effect, who := "repeated behavior causing same event of default", what := "constitute event of default with notice", when := "after notice of default under (f)", refs := [⟨UsLaw.Cfr.T13.«s108.1810», "d", some 8⟩, ⟨UsLaw.Cfr.T13.«s108.1810», "f", some 21⟩], quote := "you engage in similar behavior that" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "d/6", some 14⟩, rules := [{ kind := .effect, who := "willful violation of § 108.410 causing transfer of Control", what := "constitute event of default with notice", refs := [⟨UsLaw.Cfr.T13.«s108.1810», "d", some 8⟩, ⟨UsLaw.Cfr.T13.«s108.410», "", none⟩], quote := "You willfully violate § 108.410, and" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "d/7", some 15⟩, rules := [{ kind := .effect, who := "failure to take required steps under paragraph (h)", what := "constitute event of default with notice", refs := [⟨UsLaw.Cfr.T13.«s108.1810», "d", some 8⟩, ⟨UsLaw.Cfr.T13.«s108.1810», "h", some 40⟩], quote := "You fail to take appropriate steps," }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "d/8", some 16⟩, rules := [{ kind := .effect, who := "failure to notify SBA of event of default", what := "constitute event of default with notice", refs := [⟨UsLaw.Cfr.T13.«s108.1810», "d", some 8⟩], quote := "You fail to notify SBA as" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "d/9", some 17⟩, rules := [{ kind := .effect, who := "failure to notify SBA in writing within 10 days of default", what := "constitute event of default with notice", refs := [⟨UsLaw.Cfr.T13.«s108.1810», "d", some 8⟩], quote := "You fail to notify SBA in" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "e", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "e/1", some 19⟩, rules := [{ kind := .power, who := "SBA", what := "declare indebtedness on Debentures immediately due and payable", when := "written notice of event under (d)", refs := [⟨UsLaw.Cfr.T13.«s108.1810», "d", some 8⟩], quote := "SBA may declare the entire indebtedness" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "e/2", some 20⟩, rules := [{ kind := .power, who := "SBA", what := "institute proceedings for appointment of SBA as receiver", when := "written notice of event under (d)", refs := [⟨UsLaw.Cfr.T13.«s108.1810», "d", some 8⟩], quote := "SBA may avail itself of any" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "f", some 21⟩, rules := [{ kind := .power, who := "SBA", what := "avail itself of remedies in paragraph (g)", cond := ["occurrence of event in paragraph (f)"], refs := [⟨UsLaw.Cfr.T13.«s108.1810», "f", some 21⟩, ⟨UsLaw.Cfr.T13.«s108.1810», "g/1", some 34⟩], quote := "SBA may avail itself of one" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "f/1", some 22⟩, rules := [{ kind := .effect, who := "incurring excess Management Expenses without prior written consent", what := "constitute event of default with opportunity to cure", refs := [⟨UsLaw.Cfr.T13.«s108.1810», "f", some 21⟩, ⟨UsLaw.Cfr.T13.«s108.510», "", none⟩, ⟨UsLaw.Cfr.T13.«s108.520», "", none⟩], quote := "you incur Management Expenses in excess" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "f/2", some 23⟩, rules := [{ kind := .effect, who := "improper Distribution to shareholders or partners", what := "constitute event of default with opportunity to cure", exc := ["prior written consent of SBA", "permitted under f/2/i or f/2/ii"], refs := [⟨UsLaw.Cfr.T13.«s108.1810», "f", some 21⟩, ⟨UsLaw.Cfr.T13.«s108.1810», "f/2/i", some 24⟩, ⟨UsLaw.Cfr.T13.«s108.1810», "f/2/ii", some 25⟩], quote := "You make any Distribution to your" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "f/2/i", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "f/2/ii", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "f/3", some 26⟩, rules := [{ kind := .effect, who := "failure to make timely payment under security or obligation", what := "constitute event of default with opportunity to cure", exc := ["approved by SBA"], refs := [⟨UsLaw.Cfr.T13.«s108.1810», "f", some 21⟩], quote := "you fail to make timely payment" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "f/4", some 27⟩, rules := [{ kind := .effect, who := "failure to maintain Regulatory Capital or unpermitted reduction", what := "constitute event of default with opportunity to cure", exc := ["prior written consent of SBA", "permitted by § 108.585"], refs := [⟨UsLaw.Cfr.T13.«s108.1810», "f", some 21⟩, ⟨UsLaw.Cfr.T13.«s108.585», "", none⟩], quote := "You fail to maintain the minimum" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "f/5", some 28⟩, rules := [{ kind := .effect, who := "condition of Capital Impairment under § 108.1830", what := "constitute event of default with opportunity to cure", refs := [⟨UsLaw.Cfr.T13.«s108.1810», "f", some 21⟩, ⟨UsLaw.Cfr.T13.«s108.1830», "", none⟩], quote := "You have a condition of Capital" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "f/6", some 29⟩, rules := [{ kind := .effect, who := "acceleration of obligation greater than $100,000", what := "constitute event of default with opportunity to cure", exc := ["paid within grace period", "contested in good faith"], amt := "> $100,000", refs := [⟨UsLaw.Cfr.T13.«s108.1810», "f", some 21⟩], quote := "An obligation of yours that is" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "f/7", some 30⟩, rules := [{ kind := .effect, who := "violation or nonperformance of SBA security or agreement", what := "constitute event of default with opportunity to cure", refs := [⟨UsLaw.Cfr.T13.«s108.1810», "f", some 21⟩], quote := "You violate or fail to perform" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "f/8", some 31⟩, rules := [{ kind := .effect, who := "noncompliance with substantive provisions of Act or regulations", what := "constitute event of default with opportunity to cure", exc := ["covered by paragraph (d)(5)"], refs := [⟨UsLaw.Cfr.T13.«s108.1810», "f", some 21⟩, ⟨UsLaw.Cfr.T13.«s108.1810», "d/5", some 13⟩], quote := "SBA determines that you have violated" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "f/9", some 32⟩, rules := [{ kind := .effect, who := "failure to maintain management and ownership diversity", what := "constitute event of default with opportunity to cure", refs := [⟨UsLaw.Cfr.T13.«s108.1810», "f", some 21⟩, ⟨UsLaw.Cfr.T13.«s108.150», "", none⟩], quote := "You fail to maintain diversity between" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "g/1", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "g/1/i", some 35⟩, rules := [{ kind := .power, who := "SBA", what := "declare indebtedness on Debentures immediately due and payable", when := "written notice under (f)", refs := [⟨UsLaw.Cfr.T13.«s108.1810», "f", some 21⟩, ⟨UsLaw.Cfr.T13.«s108.1810», "g/2", some 37⟩], quote := "SBA may declare the entire indebtedness" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "g/1/ii", some 36⟩, rules := [{ kind := .power, who := "SBA", what := "institute proceedings for receiver appointment under § 363(c)", when := "written notice under (f)", refs := [⟨UsLaw.Cfr.T13.«s108.1810», "f", some 21⟩, ⟨UsLaw.Cfr.T13.«s108.1810», "g/2", some 37⟩], quote := "SBA may avail itself of any" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "g/2", some 37⟩, rules := [{ kind := .prohibition, who := "SBA", what := "invoke remedies in paragraph (g)(1)", exc := ["given >= 15 days to cure", "default uncured to SBA satisfaction"], refs := [⟨UsLaw.Cfr.T13.«s108.1810», "g/1", some 34⟩, ⟨UsLaw.Cfr.T13.«s108.1810», "g/1/i", some 35⟩, ⟨UsLaw.Cfr.T13.«s108.1810», "g/1/ii", some 36⟩, ⟨UsLaw.Cfr.T13.«s108.1810», "g/2/i", some 38⟩, ⟨UsLaw.Cfr.T13.«s108.1810», "g/2/ii", some 39⟩], quote := "SBA may invoke the remedies in" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "g/2/i", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "g/2/ii", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "h", some 40⟩, rules := [{ kind := .power, who := "SBA", what := "deny Leverage and require actions after written notice", cond := ["repeated failure to comply with non-substantive provisions"], when := "until cured to SBA satisfaction", refs := [⟨UsLaw.Cfr.T13.«s108.1810», "h", some 40⟩], quote := "SBA, after written notification to you" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "h/i", some 41⟩, rules := [{ kind := .duty, who := "NMVC Company", what := "include specified consent provisions in Articles", refs := [⟨UsLaw.Cfr.T13.«s108.1810», "h/i/1", some 42⟩, ⟨UsLaw.Cfr.T13.«s108.1810», "h/i/2", some 43⟩, ⟨UsLaw.Cfr.T13.«s108.1810», "h/i/3", some 44⟩], quote := "The Articles of each NMVC Company" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "h/i/1", some 42⟩, rules := [{ kind := .power, who := "SBA", what := "require replacement of officers or majority of board", cond := ["event in (d)(1)-(6) or (f)(1)-(3) occurs", "Corporate NMVC Company"], refs := [⟨UsLaw.Cfr.T13.«s108.1810», "d/1", some 9⟩, ⟨UsLaw.Cfr.T13.«s108.1810», "d/6", some 14⟩, ⟨UsLaw.Cfr.T13.«s108.1810», "f/1", some 22⟩, ⟨UsLaw.Cfr.T13.«s108.1810», "f/3", some 26⟩], quote := "to require you to replace, with" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "h/i/2", some 43⟩, rules := [{ kind := .power, who := "SBA", what := "require removal of responsible persons, general partner, or manager", cond := ["event in (d)(1)-(6) or (f)(1)-(3) occurs", "Partnership or LLC NMVC Company"], refs := [⟨UsLaw.Cfr.T13.«s108.1810», "d/1", some 9⟩, ⟨UsLaw.Cfr.T13.«s108.1810», "d/6", some 14⟩, ⟨UsLaw.Cfr.T13.«s108.1810», "f/1", some 22⟩, ⟨UsLaw.Cfr.T13.«s108.1810», "f/3", some 26⟩], quote := "to require you to remove the" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "h/i/3", some 44⟩, rules := [{ kind := .power, who := "SBA", what := "obtain appointment of receiver to continue operations", cond := ["event in (d)(1)-(6) or (f)(1)-(3) occurs"], refs := [⟨UsLaw.Cfr.T13.«s108.1810», "d/1", some 9⟩, ⟨UsLaw.Cfr.T13.«s108.1810», "d/6", some 14⟩, ⟨UsLaw.Cfr.T13.«s108.1810», "f/1", some 22⟩, ⟨UsLaw.Cfr.T13.«s108.1810», "f/3", some 26⟩], quote := "to obtain the appointment of SBA" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44] }
+
+noncomputable def c_s108_1830 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s108.1830»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1830», "a", some 0⟩, rules := [{ kind := .effect, who := "Capital Impairment condition", what := "constitute noncompliance with Leverage terms subjecting NMVC to § 108.1810(g)", refs := [⟨UsLaw.Cfr.T13.«s108.1810», "g", some 33⟩], quote := "As a result, SBA has the" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1830», "b", some 1⟩, rules := [{ kind := .definition, who := "Capital Impairment condition", what := "Capital Impairment Percentage exceeds 70 percent", amt := "> 70%", refs := [⟨UsLaw.Cfr.T13.«s108.1840», "", none⟩], quote := "You have a condition of Capital" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1830», "c", some 2⟩, rules := [{ kind := .duty, who := "NMVC Company", what := "determine Capital Impairment quarterly and notify SBA promptly if impaired", when := "end of each fiscal quarter", quote := "You must determine whether you have" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1830», "d", some 3⟩, rules := [{ kind := .power, who := "SBA", what := "make own determination of Capital Impairment condition at any time", quote := "SBA may make its own determination" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s108_1840 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s108.1840»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1840», "a", some 0⟩, rules := [{ kind := .procedure, who := "NMVC Company", what := "determine Capital Impairment Percentage and compare to maximum", refs := [⟨UsLaw.Cfr.T13.«s108.1830», "b", some 1⟩], quote := "This section contains the procedures you" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1840», "b", some 1⟩, rules := [{ kind := .effect, who := "Capital Impairment Percentage", what := "equal zero", cond := ["preliminary impairment test amounts both zero or greater"], refs := [⟨UsLaw.Cfr.T13.«s108.1840», "b/1", some 2⟩, ⟨UsLaw.Cfr.T13.«s108.1840», "b/2", some 3⟩, ⟨UsLaw.Cfr.T13.«s108.1840», "c/1", some 5⟩], quote := "If you satisfy the preliminary impairment" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1840», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1840», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1840», "c/1", some 5⟩, rules := [{ kind := .procedure, who := "NMVC Company", what := "compute Adjusted Unrealized Gain if Unrealized Gain, else continue to (c)(2)", refs := [⟨UsLaw.Cfr.T13.«s108.1840», "c/2", some 6⟩, ⟨UsLaw.Cfr.T13.«s108.1840», "d/1", some 10⟩], quote := "compute your Adjusted Unrealized Gain using" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1840», "c/2", some 6⟩, rules := [{ kind := .procedure, who := "NMVC Company", what := "add Net Realized Earnings, Includible Non-cash Gains, and loss or gain", refs := [⟨UsLaw.Cfr.T13.«s108.1840», "c/3", some 7⟩, ⟨UsLaw.Cfr.T13.«s108.1840», "c/4", some 8⟩], quote := "Add together your Undistributed Net Realized" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1840», "c/3", some 7⟩, rules := [{ kind := .effect, who := "Capital Impairment Percentage", what := "equal zero", cond := ["sum in paragraph (c)(2) is zero or greater"], refs := [⟨UsLaw.Cfr.T13.«s108.1840», "c/2", some 6⟩], quote := "If the sum in paragraph (c)(2)" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1840», "c/4", some 8⟩, rules := [{ kind := .effect, who := "Capital Impairment Percentage", what := "equal (|sum| / Regulatory Capital) * 100", cond := ["sum in paragraph (c)(2) less than zero"], refs := [⟨UsLaw.Cfr.T13.«s108.1840», "c/2", some 6⟩], quote := "drop the negative sign, divide by" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1840», "d/1", some 10⟩, rules := [{ kind := .definition, who := "Net Appreciation", what := "Unrealized Appreciation minus Unrealized Depreciation", refs := [⟨UsLaw.Cfr.T13.«s108.1840», "d/1", some 10⟩], quote := "This is your “Net Appreciation”." }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1840», "d/2", some 11⟩, rules := [{ kind := .definition, who := "Class 1 Appreciation", what := "Unrealized Appreciation on Publicly Traded and Marketable securities", refs := [⟨UsLaw.Cfr.T13.«s108.1840», "d/2", some 11⟩], quote := "This is your ”Class I Appreciation”." }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1840», "d/3", some 12⟩, rules := [{ kind := .definition, who := "Class 2 Appreciation", what := "Unrealized Appreciation meeting specified criteria on non-publicly traded securities", refs := [⟨UsLaw.Cfr.T13.«s108.1840», "d/3/i", some 13⟩, ⟨UsLaw.Cfr.T13.«s108.1840», "d/3/ii", some 14⟩, ⟨UsLaw.Cfr.T13.«s108.1840», "d/3/iii", some 15⟩], quote := "this is your “Class 2 Appreciation”" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1840», "d/3/i", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1840», "d/3/ii", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1840», "d/3/iii", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1840», "d/4", some 16⟩, rules := [{ kind := .procedure, who := "NMVC Company", what := "perform appropriate computation from table in § 107.1840(d)(4)", refs := [⟨UsLaw.Cfr.T13.«s107.1840», "d/4", some 16⟩], quote := "Perform the appropriate computation from the" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1840», "d/5", some 17⟩, rules := [{ kind := .procedure, who := "NMVC Company", what := "reduce computed gain by estimated income tax expense", refs := [⟨UsLaw.Cfr.T13.«s108.1840», "d/4", some 16⟩, ⟨UsLaw.Cfr.T13.«s108.1840», "d/6", some 18⟩], quote := "Reduce the gain computed in paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1840», "d/6", some 18⟩, rules := [{ kind := .duty, who := "NMVC Company", what := "reduce Adjusted Unrealized Gain by related borrowing on pledged securities", cond := ["source securities pledged or encumbered"], refs := [⟨UsLaw.Cfr.T13.«s108.1840», "d/5", some 17⟩], quote := "you must reduce the Adjusted Unrealized" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
+
+noncomputable def c_s108_1900 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s108.1900»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1900», "", none⟩, rules := [{ kind := .prohibition, who := "NMVC Company", what := "terminate participation without prior written approval and repayment offer or plan", refs := [⟨UsLaw.Cfr.T13.«s108.1900», "", none⟩], quote := "You may not terminate your participation" }] }],
+    worded := [none] }
+
+noncomputable def c_s108_1910 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s108.1910»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1910», "", none⟩, rules := [{ kind := .effect, who := "SBA inaction or waiver", what := "not constitute waiver of right, remedy, or succeeding breach", refs := [⟨UsLaw.Cfr.T13.«s108.1810», "", none⟩], quote := "SBA's failure to exercise or delay" }] }],
+    worded := [none] }
+
+noncomputable def c_s108_1920 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s108.1920»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1920», "a", some 0⟩, rules := [{ kind := .permission, who := "NMVC Company", what := "file application with SBA for exemption from requirement", exc := ["requirement is mandated by the Act"], quote := "You may file an application in" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1920», "b", some 1⟩, rules := [{ kind := .duty, who := "NMVC Company", what := "accompany exemption application with supporting evidence", refs := [⟨UsLaw.Cfr.T13.«s108.1920», "b/1", some 2⟩, ⟨UsLaw.Cfr.T13.«s108.1920», "b/2", some 3⟩], quote := "Your application must be accompanied by" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1920», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1920», "b/2", some 3⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s108_1930 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s108.1930»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1930», "", none⟩, rules := [{ kind := .effect, who := "transaction legality", what := "governed by regulations in effect at consummation regardless of changes", quote := "The legality of a transaction covered" }] }],
+    worded := [none] }
+
+noncomputable def c_s108_1940 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s108.1940»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1940», "a", some 0⟩, rules := [{ kind := .power, who := "SBA", what := "consider designating additional census tracts as LI Areas", refs := [⟨UsLaw.Cfr.T13.«s108.1940», "b", some 1⟩], quote := "SBA may consider whether to designate" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1940», "b", some 1⟩, rules := [{ kind := .procedure, who := "SBA", what := "consider listed distress, unmet need, and population factors", refs := [⟨UsLaw.Cfr.T13.«s108.1940», "b/1", some 2⟩, ⟨UsLaw.Cfr.T13.«s108.1940», "b/2", some 3⟩, ⟨UsLaw.Cfr.T13.«s108.1940», "b/3", some 4⟩], quote := "SBA will consider one or more" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1940», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1940», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1940», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1940», "c/1", some 6⟩, rules := [{ kind := .duty, who := "SBA", what := "publish Federal Register notice and request public comments", cond := ["SBA decides to consider LI Area designation"], quote := "SBA will publish in the Federal" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1940», "c/2", some 7⟩, rules := [{ kind := .duty, who := "SBA", what := "consider submitted evidence, research, comments, and relevant info", when := "making final LI Area designation decision", quote := "In making a final decision on" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.1940», "c/3", some 8⟩, rules := [{ kind := .duty, who := "SBA", what := "publish notice in Federal Register upon designating LI Area", cond := ["SBA designates additional LI Area"], quote := "If SBA designates a particular census" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8] }
+
+noncomputable def c_s108_20 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s108.20»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s108.20», "", none⟩, rules := [{ kind := .duty, who := "NMVC Companies", what := "comply with applicable SBA regulations and guidelines", quote := "All NMVC Companies must comply with" }] }],
+    worded := [none] }
+
+noncomputable def c_s108_200 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s108.200»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s108.200», "", none⟩, rules := [{ kind := .duty, who := "Applicant", what := "meet capital requirements to qualify as NMVC Company and receive Leverage", refs := [⟨UsLaw.Cfr.T13.«s108.200», "", none⟩, ⟨UsLaw.Cfr.T13.«s108.230», "", none⟩], quote := "You must meet the requirements of" }] }],
+    worded := [none] }
+
+noncomputable def c_s108_2000 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s108.2000»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s108.2000», "a", some 0⟩, rules := [{ kind := .other, who := "NMVC Company", what := "Operational Assistance grant regulations found in subparts D, E, §§ 108.2010-108.2040", refs := [⟨UsLaw.Cfr.T13.«s108.2010», "", none⟩, ⟨UsLaw.Cfr.T13.«s108.2040», "", none⟩], quote := "Regulations governing Operational Assistance grants to" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.2000», "b", some 1⟩, rules := [{ kind := .other, who := "SSBIC", what := "Operational Assistance grant regulations found in §§ 108.2001 through 108.2040", refs := [⟨UsLaw.Cfr.T13.«s108.2001», "", none⟩, ⟨UsLaw.Cfr.T13.«s108.2040», "", none⟩], quote := "Regulations governing Operational Assistance grants to" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s108_2001 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s108.2001»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s108.2001», "a", some 0⟩, rules := [{ kind := .duty, who := "SBA", what := "publish NOFA in Federal Register for SSBIC Operational Assistance grants", quote := "SBA will publish a NOFA in" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.2001», "b", some 1⟩, rules := [{ kind := .procedure, who := "SSBIC", what := "apply for Operational Assistance grant using SBA packet", quote := "An SSBIC must apply for an" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s108_2002 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s108.2002»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s108.2002», "", none⟩, rules := [{ kind := .right, who := "SSBIC", what := "eligible to apply for Operational Assistance grant", cond := ["meets capital increase, matching, and plan conditions"], refs := [⟨UsLaw.Cfr.T13.«s108.2002», "a", some 0⟩, ⟨UsLaw.Cfr.T13.«s108.2002», "b", some 1⟩, ⟨UsLaw.Cfr.T13.«s108.2002», "c", some 2⟩], quote := "An SSBIC is eligible to apply" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.2002», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.2002», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.2002», "c", some 2⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s108_2003 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s108.2003»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s108.2003», "", none⟩, rules := [{ kind := .duty, who := "SSBIC", what := "pay $5,000 grant issuance fee to SBA with application", amt := "$5,000", quote := "An SSBIC must pay to SBA" }] }],
+    worded := [none] }
+
+noncomputable def c_s108_2004 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s108.2004»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s108.2004», "", none⟩, rules := [{ kind := .duty, who := "SSBIC", what := "submit application specifying amounts and plan per § 108.2005", refs := [⟨UsLaw.Cfr.T13.«s108.2004», "a", some 0⟩, ⟨UsLaw.Cfr.T13.«s108.2004», "b", some 1⟩, ⟨UsLaw.Cfr.T13.«s108.2005», "", none⟩], quote := "Each application submitted by an SSBIC" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.2004», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.2004», "b", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s108_2005 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s108.2005»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s108.2005», "a", some 0⟩, rules := [{ kind := .duty, who := "SSBIC", what := "describe plan to use grant funds for Operational Assistance", quote := "The SSBIC must describe how it" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.2005», "b", some 1⟩, rules := [{ kind := .duty, who := "SSBIC", what := "describe matching resources plan with in-kind not exceeding 50 percent", amt := "<= 50%", quote := "The SSBIC must include a detailed" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.2005», "c", some 2⟩, rules := [{ kind := .duty, who := "SSBIC", what := "identify specific LI Areas in application plan", quote := "The SSBIC must identify the specific" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.2005», "d", some 3⟩, rules := [{ kind := .duty, who := "SSBIC", what := "describe amount of Low-Income Investments intended in LI Areas", quote := "The SSBIC must describe the amount" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.2005», "e", some 4⟩, rules := [{ kind := .duty, who := "SSBIC", what := "provide past track record information in application plan", quote := "The SSBIC must provide information concerning" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.2005», "f", some 5⟩, rules := [{ kind := .duty, who := "SSBIC", what := "provide market analysis of identified LI Areas", quote := "The SSBIC must provide an analysis" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.2005», "g", some 6⟩, rules := [{ kind := .duty, who := "SSBIC", what := "describe plan to raise Regulatory Capital in application", quote := "The SSBIC must include a detailed" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.2005», "h", some 7⟩, rules := [{ kind := .duty, who := "SSBIC", what := "describe criteria and economic measurements to evaluate program objectives", refs := [⟨UsLaw.Cfr.T13.«s108.2005», "h/1", some 8⟩, ⟨UsLaw.Cfr.T13.«s108.2005», "h/2", some 9⟩, ⟨UsLaw.Cfr.T13.«s108.2005», "h/3", some 10⟩], quote := "The SSBIC must describe the criteria" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.2005», "h/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.2005», "h/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.2005», "h/3", some 10⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s108_2006 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s108.2006»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s108.2006», "", none⟩, rules := [{ kind := .power, who := "SBA", what := "evaluate and select SSBICs for Operational Assistance grants at its discretion", quote := "solely at SBA's discretion" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.2006», "a", some 0⟩, rules := [{ kind := .duty, who := "SBA", what := "consider strength of SSBIC application and Operational Assistance proposal", quote := "strength of the SSBIC's application" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.2006», "b", some 1⟩, rules := [{ kind := .duty, who := "SBA", what := "consider regulatory compliance status and past track record", quote := "regulatory compliance status and past track" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.2006», "c", some 2⟩, rules := [{ kind := .duty, who := "SBA", what := "consider likelihood and timeframe to raise Regulatory Capital and match", refs := [⟨UsLaw.Cfr.T13.«s108.2005», "b", some 1⟩, ⟨UsLaw.Cfr.T13.«s108.2005», "g", some 6⟩], quote := "likelihood that and the time frame" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.2006», "d", some 3⟩, rules := [{ kind := .duty, who := "SBA", what := "consider need for Low-Income Investments in target LI Areas", quote := "need for Low-Income Investments in" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.2006», "e", some 4⟩, rules := [{ kind := .duty, who := "SBA", what := "consider SSBIC's demonstrated understanding of target LI Area markets", quote := "demonstrated understanding of the markets" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.2006», "f", some 5⟩, rules := [{ kind := .duty, who := "SBA", what := "consider extent proposed activities promote economic development, wealth, and jobs", quote := "promote economic development and the creation" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.2006», "g", some 6⟩, rules := [{ kind := .duty, who := "SBA", what := "consider likelihood SSBIC fulfills application goals and NMVC objectives", quote := "fulfill the goals described in its" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.2006», "h", some 7⟩, rules := [{ kind := .duty, who := "SBA", what := "consider application strength compared to other SSBICs and Applicants", quote := "compared to applications submitted by other" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s108_2007 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s108.2007»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s108.2007», "", none⟩, rules := [{ kind := .effect, who := "selected SSBIC", what := "receives grant award", cond := ["increases Regulatory Capital by SBA date", "raises required matching resources"], refs := [⟨UsLaw.Cfr.T13.«s108.2004», "a", some 0⟩, ⟨UsLaw.Cfr.T13.«s108.2030», "d/2", some 14⟩], quote := "will receive a grant award only" }] }],
+    worded := [none] }
+
+noncomputable def c_s108_2010 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s108.2010»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s108.2010», "a", some 0⟩, rules := [{ kind := .duty, who := "SSBIC receiving grant", what := "use grant funds and matching resources only for post-12/21/2000 Low-Income Investments", quote := "must use both grant funds awarded" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.2010», "b", some 1⟩, rules := [{ kind := .duty, who := "NMVC Company", what := "use at least 80 percent of grant funds for LI Area Smaller Enterprises", amt := ">= 80%", quote := "must use at least 80 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.2010», "c", some 2⟩, rules := [{ kind := .prohibition, who := "NMVC Company or SSBIC receiving grant", what := "use grant funds or matching resources for general and administrative expense", refs := [⟨UsLaw.Cfr.T48.«s2.101», "", none⟩], quote := "must not use either grant funds" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s108_2020 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s108.2020»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s108.2020», "a", some 0⟩, rules := [{ kind := .right, who := "NMVC Company", what := "receive Operational Assistance grant equal to raised matching resources", refs := [⟨UsLaw.Cfr.T13.«s108.380», "a/1/i/B", some 4⟩, ⟨UsLaw.Cfr.T13.«s108.2030», "", none⟩], quote := "eligible for an Operational Assistance grant award equal" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.2020», "b", some 1⟩, rules := [{ kind := .right, who := "SSBIC", what := "receive Operational Assistance grant equal to raised matching resources", refs := [⟨UsLaw.Cfr.T13.«s108.2007», "", none⟩, ⟨UsLaw.Cfr.T13.«s108.2030», "", none⟩], quote := "eligible for an Operational Assistance grant award equal" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.2020», "c", some 2⟩, rules := [{ kind := .duty, who := "SBA", what := "make pro rata reductions in grant awards", cond := ["available funds are insufficient"], refs := [⟨UsLaw.Cfr.T13.«s108.2020», "a", some 0⟩, ⟨UsLaw.Cfr.T13.«s108.2020», "b", some 1⟩], quote := "SBA will make pro rata reductions" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s108_2030 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s108.2030»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s108.2030», "a", some 0⟩, rules := [{ kind := .duty, who := "NMVC Company or SSBIC", what := "match Operational Assistance grant funds dollar for dollar", amt := "1:1", quote := "must be matched on a dollar" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.2030», "b/1", some 2⟩, rules := [{ kind := .definition, who := "allowable source", what := "any source other than SBA", quote := "Any source other than SBA is" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.2030», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "NMVC Company or SSBIC", what := "use resources used for other Federal program legal requirements for match", quote := "Neither a NMVC Company nor a" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.2030», "b/3", some 4⟩, rules := [{ kind := .permission, who := "NMVC Company or SSBIC", what := "designate portion of Private Capital as match if segregated or buys annuity", refs := [⟨UsLaw.Cfr.T13.«s108.2030», "c/2/iv", some 11⟩], quote := "portion of Private Capital may be" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.2030», "c/1", some 6⟩, rules := [{ kind := .duty, who := "NMVC Company or SSBIC", what := "limit in-kind matching contributions to at most 50 percent of total match", amt := "<= 50%", quote := "In-kind contributions cannot exceed 50 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.2030», "c/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.2030», "c/2/i", some 8⟩, rules := [{ kind := .effect, who := "matching resources", what := "may be in the form of cash", quote := "Cash;" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.2030», "c/2/ii", some 9⟩, rules := [{ kind := .effect, who := "matching resources", what := "may be in the form of in-kind contributions", quote := "In-kind contributions;" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.2030», "c/2/iii", some 10⟩, rules := [{ kind := .effect, who := "matching resources", what := "may be binding multiyear commitments not exceeding grant term or 10 years", amt := "<= 10 years", quote := "Binding commitments for cash or in-kind" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.2030», "c/2/iv", some 11⟩, rules := [{ kind := .effect, who := "matching resources", what := "may be non-Regulatory Capital annuity not exceeding grant term or 10 years", amt := "<= 10 years", quote := "An annuity, purchased with funds other" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.2030», "d", some 12⟩, rules := [{ kind := .duty, who := "NMVC Company or SSBIC", what := "raise matching resources required under § 108.380(a)(1)(i)(B) or equal to grant request", refs := [⟨UsLaw.Cfr.T13.«s108.380», "a/1/i/B", some 4⟩, ⟨UsLaw.Cfr.T13.«s108.2004», "a", some 0⟩], quote := "amount of matching resources required of" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s108_2040 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s108.2040»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s108.2040», "a", some 0⟩, rules := [{ kind := .duty, who := "NMVC Company", what := "comply with reporting, recordkeeping rules, OMB Circular A-110, and grant document", refs := [⟨UsLaw.Cfr.T5.«s1310.3», "", none⟩], quote := "comply with all reporting, record retention," }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.2040», "b", some 1⟩, rules := [{ kind := .duty, who := "SSBIC receiving grant", what := "comply with Circular A-110, grant document, § 108.630(f), and § 108.640 filing", refs := [⟨UsLaw.Cfr.T13.«s108.630», "f", some 7⟩, ⟨UsLaw.Cfr.T13.«s108.640», "", none⟩], quote := "must comply with all reporting, record" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s108_210 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s108.210»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s108.210», "", none⟩, rules := [{ kind := .duty, who := "Applicant", what := "have required Regulatory Capital and Leverageable Capital", amt := ">= $5000000; >= $500000", quote := "You must have Regulatory Capital of" }] }],
+    worded := [none] }
+
+noncomputable def c_s108_230 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s108.230»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s108.230», "a", some 0⟩, rules := [{ kind := .definition, who := "Private Capital", what := "contributed capital plus unfunded binding commitments by Institutional Investors", quote := "Private Capital means the contributed capital" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.230», "b", some 1⟩, rules := [{ kind := .definition, who := "contributed capital", what := "paid-in capital and surplus subject to paragraph (c)", refs := [⟨UsLaw.Cfr.T13.«s108.230», "c", some 2⟩], quote := "contributed capital means the paid-in capital" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.230», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.230», "c/1", some 3⟩, rules := [{ kind := .effect, who := "borrowed funds", what := "excluded from Private Capital", quote := "Funds borrowed by a NMVC Company" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.230», "c/2", some 4⟩, rules := [{ kind := .effect, who := "Leverage funds", what := "excluded from Private Capital", quote := "Funds obtained through the issuance of" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.230», "c/3", some 5⟩, rules := [{ kind := .effect, who := "Federal agency funds", what := "excluded from Private Capital", quote := "Funds obtained directly from any Federal" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.230», "c/4", some 6⟩, rules := [{ kind := .effect, who := "commitment over 10 percent from sub-$10M Institutional Investor", what := "excluded from Private Capital", amt := "> 10%", quote := "exceeds 10 percent of such Institutional" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.230», "c/5", some 7⟩, rules := [{ kind := .effect, who := "commitment with questionable collectability", what := "excluded from Private Capital", quote := "collectability of the commitment is questionable" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.230», "d", some 8⟩, rules := [{ kind := .effect, who := "non-cash capital contribution", what := "excluded from Private Capital unless approved prior organizational or Management Expenses", refs := [⟨UsLaw.Cfr.T13.«s108.230», "d", some 8⟩], quote := "Private Capital does not include capital" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.230», "e", some 9⟩, rules := [{ kind := .prohibition, who := "NMVC Company", what := "accept capital contribution from borrowed funds of 10 percent equity owner", exc := ["net worth twice borrowed", "SBA approval"], amt := ">= 10%", refs := [⟨UsLaw.Cfr.T13.«s108.230», "e/1", some 10⟩, ⟨UsLaw.Cfr.T13.«s108.230», "e/2", some 11⟩], quote := "You may not accept any capital" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.230», "e/1", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.230», "e/2", some 11⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s108_30 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s108.30»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s108.30», "", none⟩, rules := [{ kind := .effect, who := "NMVC Company", what := "be subject to Act and 13 CFR parts 108 and 112", quote := "NMVC Company is subject to all" }] }],
+    worded := [none] }
+
+noncomputable def c_s108_300 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s108.300»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s108.300», "a", some 0⟩, rules := [{ kind := .duty, who := "SBA", what := "publish NOFA in Federal Register advising of available funds", quote := "SBA will publish a NOFA in" },
+        { kind := .permission, who := "entity", what := "submit application for designation as NMVC Company", quote := "An entity may then submit an" },
+        { kind := .duty, who := "Applicant", what := "comply with regulations and NOFA requirements", quote := "an Applicant must comply with both" },
+        { kind := .power, who := "SBA", what := "specify limitations and rules in NOFA for funding round", quote := "The NOFA may specify limitations, special" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.300», "b", some 1⟩, rules := [{ kind := .duty, who := "Applicant", what := "apply using application packet provided by SBA", quote := "An Applicant must apply for designation" },
+        { kind := .power, who := "SBA", what := "request clarifying or technical information upon receiving application", quote := "SBA may request clarifying or technical" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s108_310 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s108.310»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s108.310», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.310», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.310», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Applicant", what := "indicate proposed Regulatory Capital amount of at least $5,000,000", amt := ">= $5000000", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.310», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Applicant", what := "indicate proposed matching resources for Operational Assistance grant", amt := ">= $1500000 or >= 30%", refs := [⟨UsLaw.Cfr.T13.«s108.2030», "", none⟩, ⟨UsLaw.Cfr.T13.«s108.310», "a/1", some 1⟩], quote := "specific amount of binding commitments for" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.310», "b", some 3⟩, rules := [{ kind := .duty, who := "Applicant", what := "submit comprehensive business plan covering at least five years", amt := ">= 5 years", refs := [⟨UsLaw.Cfr.T13.«s108.320», "", none⟩], quote := "submit a comprehensive business plan covering" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.310», "c", some 4⟩, rules := [{ kind := .duty, who := "Applicant", what := "address conformance and requested allocation under New Markets Tax Credit", quote := "Applicant must address if and to" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s108_320 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s108.320»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s108.320», "a", some 0⟩, rules := [{ kind := .duty, who := "Applicant", what := "include required descriptions in executive summary", refs := [⟨UsLaw.Cfr.T13.«s108.320», "a/1", some 1⟩, ⟨UsLaw.Cfr.T13.«s108.320», "a/2", some 2⟩, ⟨UsLaw.Cfr.T13.«s108.320», "a/3", some 3⟩, ⟨UsLaw.Cfr.T13.«s108.320», "a/4", some 4⟩], quote := "executive summary must include a description" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.320», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.320», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.320», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.320», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.320», "b", some 5⟩, rules := [{ kind := .duty, who := "Applicant", what := "provide management team background, qualifications, and reputation information", quote := "An Applicant must provide information generally" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.320», "c", some 6⟩, rules := [{ kind := .duty, who := "Applicant", what := "provide LI Areas market analysis and demand analysis", quote := "An Applicant must provide an analysis" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.320», "d", some 7⟩, rules := [{ kind := .duty, who := "Applicant", what := "submit underwriting, portfolio monitoring, and internal controls information", quote := "An Applicant must submit information concerning" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.320», "e", some 8⟩, rules := [{ kind := .duty, who := "Applicant", what := "include detailed description of Regulatory Capital raising plan", quote := "Applicant must include a detailed description" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.320», "f", some 9⟩, rules := [{ kind := .duty, who := "Applicant", what := "describe plan for providing Operational Assistance with grant funds", quote := "An Applicant must describe how it" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.320», "g", some 10⟩, rules := [{ kind := .duty, who := "Applicant", what := "include detailed description of plan to obtain matching resources", amt := "in-kind <= 50%", refs := [⟨UsLaw.Cfr.T13.«s108.2030», "b/1", some 2⟩], quote := "include a detailed description of how" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.320», "h", some 11⟩, rules := [{ kind := .duty, who := "Applicant", what := "describe projected capital and leverage investments in LI Areas", quote := "describe the amount of its total" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.320», "i", some 12⟩, rules := [{ kind := .duty, who := "Applicant", what := "describe criteria and economic measurements evaluating NMVC program objectives", refs := [⟨UsLaw.Cfr.T13.«s108.320», "i/1", some 13⟩, ⟨UsLaw.Cfr.T13.«s108.320», "i/2", some 14⟩, ⟨UsLaw.Cfr.T13.«s108.320», "i/3", some 15⟩, ⟨UsLaw.Cfr.T13.«s108.320», "i/4", some 16⟩], quote := "describe the criteria and economic measurements" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.320», "i/1", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.320», "i/2", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.320», "i/3", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.320», "i/4", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.320», "j", some 17⟩, rules := [{ kind := .duty, who := "Applicant", what := "submit information regarding management and strength of affiliates", quote := "Applicant must submit information regarding the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s108_330 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s108.330»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s108.330», "", none⟩, rules := [{ kind := .duty, who := "Applicant", what := "pay $5,000 grant issuance fee to SBA with application", amt := "$5000", quote := "Applicant must pay to SBA a" },
+        { kind := .duty, who := "SBA", what := "refund grant issuance fee if Applicant not conditionally approved or designated", quote := "SBA will refund this fee to" }] }],
+    worded := [none] }
+
+noncomputable def c_s108_340 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s108.340»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s108.340», "", none⟩, rules := [{ kind := .power, who := "SBA", what := "evaluate and select Applicant at SBA's discretion", refs := [⟨UsLaw.Cfr.T13.«s108.340», "a", some 0⟩, ⟨UsLaw.Cfr.T13.«s108.340», "b", some 1⟩, ⟨UsLaw.Cfr.T13.«s108.340», "c", some 2⟩, ⟨UsLaw.Cfr.T13.«s108.340», "d", some 3⟩], quote := "SBA will evaluate and select an" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.340», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.340», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.340», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.340», "d", some 3⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s108_350 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s108.350»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s108.350», "", none⟩, rules := [{ kind := .prohibition, who := "SBA", what := "consider incomplete or ineligible application", quote := "SBA will not consider any application" },
+        { kind := .power, who := "SBA", what := "request additional eligibility or application information at discretion", quote := "SBA, at its sole discretion, may" }] }],
+    worded := [none] }
+
+noncomputable def c_s108_360 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s108.360»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s108.360», "", none⟩, rules := [{ kind := .duty, who := "SBA", what := "evaluate and select Applicant considering specified criteria", refs := [⟨UsLaw.Cfr.T13.«s108.360», "a", some 0⟩, ⟨UsLaw.Cfr.T13.«s108.360», "b", some 1⟩, ⟨UsLaw.Cfr.T13.«s108.360», "c", some 2⟩, ⟨UsLaw.Cfr.T13.«s108.360», "d", some 3⟩, ⟨UsLaw.Cfr.T13.«s108.360», "e", some 4⟩, ⟨UsLaw.Cfr.T13.«s108.360», "f", some 5⟩, ⟨UsLaw.Cfr.T13.«s108.360», "g", some 6⟩, ⟨UsLaw.Cfr.T13.«s108.360», "h/1", some 8⟩, ⟨UsLaw.Cfr.T13.«s108.360», "h/2", some 9⟩, ⟨UsLaw.Cfr.T13.«s108.360», "i", some 10⟩, ⟨UsLaw.Cfr.T13.«s108.360», "j", some 11⟩, ⟨UsLaw.Cfr.T13.«s108.360», "k", some 12⟩], quote := "SBA will evaluate and select an" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.360», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.360», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.360», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.360», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.360», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.360», "f", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.360», "g", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.360», "h", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.360», "h/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.360», "h/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.360», "i", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.360», "j", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.360», "k", some 12⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s108_370 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s108.370»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s108.370», "", none⟩, rules := [{ kind := .power, who := "SBA", what := "conditionally approve selected eligible and complete Applicants", quote := "SBA will select a number of" },
+        { kind := .duty, who := "SBA", what := "give conditionally approved applicant compliance period up to two years", amt := "<= 2 years", quote := "specific period of time, not to" }] }],
+    worded := [none] }
+
+noncomputable def c_s108_380 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s108.380»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s108.380», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.380», "a/1", some 1⟩, rules := [{ kind := .duty, who := "SBA", what := "grant final approval if capital raised and agreement entered", refs := [⟨UsLaw.Cfr.T13.«s108.380», "a/1/i/A", some 3⟩, ⟨UsLaw.Cfr.T13.«s108.380», "a/1/i/B", some 4⟩, ⟨UsLaw.Cfr.T13.«s108.380», "a/1/ii", some 5⟩], quote := "Grant final approval to participate in" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.380», "a/1/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.380», "a/1/i/A", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.380», "a/1/i/B", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.380», "a/1/ii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.380», "a/2", some 6⟩, rules := [{ kind := .duty, who := "SBA", what := "revoke conditional approval if requirements not met", quote := "Revoke SBA's conditional approval of" },
+        { kind := .prohibition, who := "entity", what := "participate or represent as Conditionally Approved NMVC Company after revocation", quote := "must not participate in the NMVC" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.380», "b", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.380», "b/1/i", some 9⟩, rules := [{ kind := .power, who := "SBA", what := "deem matching resources requirement satisfied upon good cause showing", refs := [⟨UsLaw.Cfr.T13.«s108.380», "a/1/i/B", some 4⟩, ⟨UsLaw.Cfr.T13.«s108.380», "b/1/ii", some 10⟩], quote := "consider a Conditionally Approved NMVC Company" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.380», "b/1/ii", some 10⟩, rules := [{ kind := .permission, who := "Conditionally Approved NMVC Company", what := "submit exception request with good cause evidence before period expiration", refs := [⟨UsLaw.Cfr.T13.«s108.380», "b/1/i", some 9⟩], quote := "may submit to SBA a request" },
+        { kind := .prohibition, who := "SBA", what := "designate company if Regulatory Capital not raised in time", quote := "Under no circumstances will SBA designate" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10] }
+
+noncomputable def c_s108_40 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s108.40»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s108.40», "a", some 0⟩, rules := [{ kind := .effect, who := "center headings", what := "have no regulatory effect", quote := "have no regulatory effect." }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.40», "b", some 1⟩, rules := [{ kind := .effect, who := "terms defined in § 108.50", what := "have initial capitalization in part 108", refs := [⟨UsLaw.Cfr.T13.«s108.50», "", none⟩], quote := "have initial capitalization in this part" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.40», "c", some 2⟩, rules := [{ kind := .definition, who := "you", what := "NMVC Company", exc := ["otherwise noted"], quote := "pronoun “you” as used in this" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s108_400 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s108.400»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s108.400», "", none⟩, rules := [{ kind := .duty, who := "NMVC Company", what := "obtain SBA approval for ownership change of 10 percent or more", amt := ">= 10%", quote := "You must obtain SBA's prior written" }] }],
+    worded := [none] }
+
+noncomputable def c_s108_410 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s108.410»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s108.410», "", none⟩, rules := [{ kind := .duty, who := "NMVC Company", what := "obtain SBA prior written approval for change in Control", quote := "You must obtain SBA's prior written" }] }],
+    worded := [none] }
 
 noncomputable def c_s108_420 : Coverage :=
   { sec := UsLaw.Cfr.T13.«s108.420»,
@@ -460,12 +892,12 @@ noncomputable def c_s108_720 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T13.«s108.720», "e", some 19⟩, rules := [{ kind := .prohibition, who := "NMVC Company", what := "finance acquisition of farmland", refs := [⟨UsLaw.Cfr.T13.«s108.720», "e", some 19⟩], quote := "You are not permitted to finance the acquisition" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s108.720», "f", some 20⟩, rules := [{ kind := .prohibition, who := "NMVC Company", what := "finance business where proceeds oppose public interest", quote := "You are not permitted to finance any business if" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s108.720», "g", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.720», "g/i", some 22⟩, rules := [{ kind := .prohibition, who := "NMVC Company", what := "finance business if funds used substantially for foreign operation", quote := "The funds will be used substantially" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.720», "g/ii", some 23⟩, rules := [{ kind := .prohibition, who := "NMVC Company", what := "finance business with over 49% foreign employees or assets", exc := ["specific domestic purpose shown", "or g/ii"], amt := "49%", quote := "more than 49 percent of" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.720», "h", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.720», "h/1", some 25⟩, rules := [{ kind := .prohibition, who := "NMVC Company", what := "provide funds to purchase stock in NMVC Company/SBIC", quote := "To purchase stock in or" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.720», "h/2", some 26⟩, rules := [{ kind := .prohibition, who := "NMVC Company", what := "provide funds to repay debt incurred to invest in NMVC/SBIC", quote := "To repay an indebtedness incurred" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26] }
+      { loc := ⟨UsLaw.Cfr.T13.«s108.720», "g/1/i", some 23⟩, rules := [{ kind := .prohibition, who := "NMVC Company", what := "finance business if funds used substantially for foreign operation", quote := "The funds will be used substantially" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.720», "g/1/ii", some 24⟩, rules := [{ kind := .prohibition, who := "NMVC Company", what := "finance business with over 49% foreign employees or assets", exc := ["specific domestic purpose shown", "or g/ii"], amt := "49%", quote := "more than 49 percent of" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.720», "h", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.720», "h/1", some 27⟩, rules := [{ kind := .prohibition, who := "NMVC Company", what := "provide funds to purchase stock in NMVC Company/SBIC", quote := "To purchase stock in or" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.720», "h/2", some 28⟩, rules := [{ kind := .prohibition, who := "NMVC Company", what := "provide funds to repay debt incurred to invest in NMVC/SBIC", quote := "To repay an indebtedness incurred" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 23, some 24, some 26, some 27, some 28] }
 
 noncomputable def c_s108_730 : Coverage :=
   { sec := UsLaw.Cfr.T13.«s108.730»,
@@ -486,18 +918,21 @@ noncomputable def c_s108_730 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T13.«s108.730», "b/2", some 13⟩, rules := [{ kind := .prohibition, who := "Associates", what := "receive unpermitted compensation or thing of value regarding Assistance", exc := ["SBA prior written approval", "or 108.825(c)"], refs := [⟨UsLaw.Cfr.T13.«s108.825», "c", some 5⟩], quote := "Receive from a Small Business" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s108.730», "c", some 14⟩, rules := [{ kind := .duty, who := "NMVC Company", what := "comply with Federal and State conflict and fiduciary laws", quote := "You are also bound by" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s108.730», "d", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.730», "d/i", some 16⟩, rules := [{ kind := .effect, who := "NMVC Company", what := "usual Associate Lending Institution credit facility qualifies for d/3", quote := "Your Associate is a Lending" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.730», "d/ii", some 17⟩, rules := [{ kind := .effect, who := "NMVC Company", what := "Associate investing on same terms and timing qualifies for d/3", quote := "Your Associate invests in the" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.730», "d/iii", some 18⟩, rules := [{ kind := .effect, who := "NMVC Company", what := "both entities being NMVC companies qualifies for d/3", quote := "Both you and your Associate" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.730», "e", some 19⟩, rules := [{ kind := .permission, who := "NMVC Company", what := "designate Associate to serve in management of Small Business", refs := [⟨UsLaw.Cfr.T13.«s108.600», "", none⟩, ⟨UsLaw.Cfr.T13.«s108.730», "e/1", some 20⟩, ⟨UsLaw.Cfr.T13.«s108.730», "e/2", some 21⟩], quote := "you may designate an Associate" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.730», "e/1", some 20⟩, rules := [{ kind := .prohibition, who := "Associate", what := "have interest in concern exceeding paragraph (a)(1) limits", exc := ["SBA prior written approval"], refs := [⟨UsLaw.Cfr.T13.«s108.730», "a/1", some 1⟩], quote := "Have any other direct or" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.730», "e/2", some 21⟩, rules := [{ kind := .prohibition, who := "Associate", what := "receive unpermitted income or value from Portfolio Concern", exc := ["SBA prior written approval"], refs := [⟨UsLaw.Cfr.T13.«s108.730», "e", some 19⟩], quote := "Receive any income or anything" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.730», "f", some 22⟩, rules := [{ kind := .exemption, who := "1940 or 1980 Act Company", what := "SBA approval excused for SEC-exempted conflict transaction; notification required", refs := [⟨UsLaw.Cfr.T13.«s108.730», "", none⟩], quote := "you need not obtain SBA's" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.730», "g", some 23⟩, rules := [{ kind := .prohibition, who := "NMVC Company personnel", what := "obtain options in Financed Small Business", exc := ["g/1", "g/2", "g/3"], refs := [⟨UsLaw.Cfr.T13.«s108.730», "g/1", some 24⟩, ⟨UsLaw.Cfr.T13.«s108.730», "g/2", some 25⟩, ⟨UsLaw.Cfr.T13.«s108.730», "g/3", some 26⟩], quote := "may obtain options in a" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.730», "g/1", some 24⟩, rules := [{ kind := .permission, who := "NMVC Company personnel", what := "obtain options if participating pari passu with NMVC Company", refs := [⟨UsLaw.Cfr.T13.«s108.730», "g", some 23⟩], quote := "They participate in the Financing" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.730», "g/2", some 25⟩, rules := [{ kind := .permission, who := "NMVC Company personnel", what := "obtain options if SBA gives prior written approval", refs := [⟨UsLaw.Cfr.T13.«s108.730», "g", some 23⟩], quote := "SBA gives its prior written" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.730», "g/3", some 26⟩, rules := [{ kind := .permission, who := "NMVC Company personnel", what := "obtain options as board compensation matching outside director fees", refs := [⟨UsLaw.Cfr.T13.«s108.730», "g", some 23⟩], quote := "The options received are compensation" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26] }
+      { loc := ⟨UsLaw.Cfr.T13.«s108.730», "d/3/i", some 19⟩, rules := [{ kind := .effect, who := "NMVC Company", what := "usual Associate Lending Institution credit facility qualifies for d/3", refs := [⟨UsLaw.Cfr.T13.«s108.730», "d/3", some 18⟩], quote := "Your Associate is a Lending" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.730», "d/3/ii", some 20⟩, rules := [{ kind := .effect, who := "NMVC Company", what := "Associate investing on same terms and timing qualifies for d/3", refs := [⟨UsLaw.Cfr.T13.«s108.730», "d/3", some 18⟩], quote := "Your Associate invests in the" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.730», "d/3/iii", some 21⟩, rules := [{ kind := .effect, who := "NMVC Company", what := "both entities being NMVC companies qualifies for d/3", refs := [⟨UsLaw.Cfr.T13.«s108.730», "d/3", some 18⟩], quote := "Both you and your Associate" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.730», "e", some 22⟩, rules := [{ kind := .permission, who := "NMVC Company", what := "designate Associate to serve in management of Small Business", refs := [⟨UsLaw.Cfr.T13.«s108.600», "", none⟩, ⟨UsLaw.Cfr.T13.«s108.730», "e/1", some 23⟩, ⟨UsLaw.Cfr.T13.«s108.730», "e/2", some 24⟩], quote := "you may designate an Associate" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.730», "e/1", some 23⟩, rules := [{ kind := .prohibition, who := "Associate", what := "have interest in concern exceeding paragraph (a)(1) limits", exc := ["SBA prior written approval"], refs := [⟨UsLaw.Cfr.T13.«s108.730», "a/1", some 1⟩], quote := "Have any other direct or" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.730», "e/2", some 24⟩, rules := [{ kind := .prohibition, who := "Associate", what := "receive unpermitted income or value from Portfolio Concern", exc := ["SBA prior written approval"], refs := [⟨UsLaw.Cfr.T13.«s108.730», "e", some 22⟩], quote := "Receive any income or anything" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.730», "f", some 25⟩, rules := [{ kind := .exemption, who := "1940 or 1980 Act Company", what := "SBA approval excused for SEC-exempted conflict transaction; notification required", refs := [⟨UsLaw.Cfr.T13.«s108.730», "", none⟩], quote := "you need not obtain SBA's" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.730», "g", some 26⟩, rules := [{ kind := .prohibition, who := "NMVC Company personnel", what := "obtain options in Financed Small Business", exc := ["g/1", "g/2", "g/3"], refs := [⟨UsLaw.Cfr.T13.«s108.730», "g/1", some 27⟩, ⟨UsLaw.Cfr.T13.«s108.730», "g/2", some 28⟩, ⟨UsLaw.Cfr.T13.«s108.730», "g/3", some 29⟩], quote := "may obtain options in a" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.730», "g/1", some 27⟩, rules := [{ kind := .permission, who := "NMVC Company personnel", what := "obtain options if participating pari passu with NMVC Company", refs := [⟨UsLaw.Cfr.T13.«s108.730», "g", some 26⟩], quote := "They participate in the Financing" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.730», "g/2", some 28⟩, rules := [{ kind := .permission, who := "NMVC Company personnel", what := "obtain options if SBA gives prior written approval", refs := [⟨UsLaw.Cfr.T13.«s108.730», "g", some 26⟩], quote := "SBA gives its prior written" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.730», "g/3", some 29⟩, rules := [{ kind := .permission, who := "NMVC Company personnel", what := "obtain options as board compensation matching outside director fees", refs := [⟨UsLaw.Cfr.T13.«s108.730», "g", some 26⟩], quote := "The options received are compensation" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.730», "d/1", some 16⟩, rules := [{ kind := .prohibition, who := "NMVC Company", what := "finance business with 5% Associate equity without prior approval", exc := ["prior written approval", "or a/1", "or d/3"], amt := "5%", refs := [⟨UsLaw.Cfr.T13.«s108.730», "a/1", some 1⟩, ⟨UsLaw.Cfr.T13.«s108.730», "d/3", some 18⟩], quote := "Without SBA's prior written approval" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.730», "d/2", some 17⟩, rules := [{ kind := .duty, who := "NMVC Company", what := "demonstrate co-Financing with Associate is fair and equitable", refs := [⟨UsLaw.Cfr.T13.«s108.730», "d/3", some 18⟩], quote := "you must be able to" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.730», "d/3", some 18⟩, rules := [{ kind := .exemption, who := "NMVC Company", what := "transactions meeting criteria exempt from d/1 approval or presumed fair", refs := [⟨UsLaw.Cfr.T13.«s108.730», "d/1", some 16⟩, ⟨UsLaw.Cfr.T13.«s108.730», "d/2", some 17⟩, ⟨UsLaw.Cfr.T13.«s108.730», "d/3/i", some 19⟩, ⟨UsLaw.Cfr.T13.«s108.730», "d/3/ii", some 20⟩, ⟨UsLaw.Cfr.T13.«s108.730», "d/3/iii", some 21⟩], quote := "A Financing that falls into" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29] }
 
 noncomputable def c_s108_740 : Coverage :=
   { sec := UsLaw.Cfr.T13.«s108.740»,
@@ -516,10 +951,13 @@ noncomputable def c_s108_760 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T13.«s108.760», "a/1", some 1⟩, rules := [{ kind := .permission, who := "NMVC Company", what := "provide additional Financing before public offering subject to overline", refs := [⟨UsLaw.Cfr.T13.«s108.740», "", none⟩, ⟨UsLaw.Cfr.T13.«s108.760», "a", some 0⟩], quote := "you may provide additional Financing" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s108.760», "a/2", some 2⟩, rules := [{ kind := .permission, who := "NMVC Company", what := "exercise pre-IPO purchase rights and fund pre-IPO Commitments", refs := [⟨UsLaw.Cfr.T13.«s108.760», "a", some 0⟩], quote := "you may exercise any stock" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s108.760», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.760», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.760», "c/1", some 5⟩, rules := [{ kind := .permission, who := "NMVC Company", what := "retain investment when activity changes over 1 year later", when := "more than one year", refs := [⟨UsLaw.Cfr.T13.«s108.760», "c", some 4⟩], quote := "Retain your investment" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.760», "c/2", some 6⟩, rules := [{ kind := .permission, who := "NMVC Company", what := "provide additional Financing to protect investment subject to overline", when := "more than one year", refs := [⟨UsLaw.Cfr.T13.«s108.740», "", none⟩, ⟨UsLaw.Cfr.T13.«s108.760», "c", some 4⟩], quote := "Provide additional Financing to the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+      { loc := ⟨UsLaw.Cfr.T13.«s108.760», "c", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.760», "c/1", some 8⟩, rules := [{ kind := .permission, who := "NMVC Company", what := "retain investment when activity changes over 1 year later", when := "more than one year", refs := [⟨UsLaw.Cfr.T13.«s108.760», "c", some 7⟩], quote := "Retain your investment" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.760», "c/2", some 9⟩, rules := [{ kind := .permission, who := "NMVC Company", what := "provide additional Financing to protect investment subject to overline", when := "more than one year", refs := [⟨UsLaw.Cfr.T13.«s108.740», "", none⟩, ⟨UsLaw.Cfr.T13.«s108.760», "c", some 7⟩], quote := "Provide additional Financing to the" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.760», "b/1", some 4⟩, rules := [{ kind := .prohibition, who := "NMVC Company", what := "keep investment if activity changes within 1 year of initial financing", exc := ["SBA written approval"], when := "within one year", refs := [⟨UsLaw.Cfr.T13.«s108.760», "b/2", some 5⟩], quote := "you may not keep your" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.760», "b/2", some 5⟩, rules := [{ kind := .procedure, who := "NMVC Company", what := "submit evidence of unforeseen circumstances for retention approval", refs := [⟨UsLaw.Cfr.T13.«s108.760», "b/1", some 4⟩], quote := "your request must include sufficient" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s108.760», "b/3", some 6⟩, rules := [{ kind := .permission, who := "NMVC Company", what := "provide additional Financing to protect investment if retention approved", refs := [⟨UsLaw.Cfr.T13.«s108.760», "b/2", some 5⟩, ⟨UsLaw.Cfr.T13.«s108.740», "", none⟩], quote := "you may provide additional Financing to the Portfolio" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 7, some 8, some 9] }
 
 noncomputable def c_s108_800 : Coverage :=
   { sec := UsLaw.Cfr.T13.«s108.800»,
@@ -580,417 +1018,6 @@ noncomputable def c_s108_900 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T13.«s108.900», "e/2", some 11⟩, rules := [{ kind := .permission, who := "your Associate", what := "charge market rate investment banking fees on unprovided portion", quote := "Your Associate may charge market rate investment" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s108.900», "f", some 12⟩, rules := [{ kind := .duty, who := "you", what := "keep record of hours spent and amounts charged", quote := "You must keep a record of hours" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12] }
-
-noncomputable def c_p112_app_Appendix_A_to_Part_112 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«p112/app-Appendix-A-to-Part-112»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«p112/app-Appendix-A-to-Part-112», "", none⟩, rules := [{ kind := .other, who := "Federal financial assistance programs", what := "lists SBA financial assistance programs and authorities subject to part 112", quote := "Name of Federal financial assistance Authority" }] }],
-    worded := [none] }
-
-noncomputable def c_p113_app_Appendix_A_to_Subpart_A_of_Part_113 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«p113/app-Appendix-A-to-Subpart-A-of-Part-113»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«p113/app-Appendix-A-to-Subpart-A-of-Part-113», "", none⟩, rules := [{ kind := .effect, who := "program listing", what := "lists authorities governing SBA financial and nonfinancial programs under subpart A", quote := "Name of program Authority Financial Programs" }] }],
-    worded := [none] }
-
-noncomputable def c_p117_app_Appendix_A_to_Part_11_1 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«p117/app-Appendix-A-to-Part-11-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«p117/app-Appendix-A-to-Part-11-1», "", none⟩, rules := [{ kind := .other, who := "SBA", what := "authorities governing Federal financial assistance programs under part", quote := "Type of Federal financial assistance Authority" }] }],
-    worded := [none] }
-
-noncomputable def c_s108_1120 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s108.1120»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1120», "", none⟩, rules := [{ kind := .duty, who := "you", what := "comply with Act, regulations, and Participation Agreement for Leverage", quote := "To be eligible for Leverage, you must" }] }],
-    worded := [none] }
-
-noncomputable def c_s108_1130 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s108.1130»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1130», "", none⟩, rules := [{ kind := .effect, who := "NMVC Company", what := "pays no fee for issuance of Debentures", amt := "$0", quote := "There is no fee for the issuance" }] }],
-    worded := [none] }
-
-noncomputable def c_s108_1140 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s108.1140»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1140», "", none⟩, rules := [{ kind := .effect, who := "you", what := "agree automatically to remedies under § 108.1810 upon Leverage issuance", refs := [⟨UsLaw.Cfr.T13.«s108.1810», "", none⟩], quote := "you automatically agree to the terms and" }] }],
-    worded := [none] }
-
-noncomputable def c_s108_1150 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s108.1150»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1150», "", none⟩, rules := [{ kind := .prohibition, who := "NMVC Company", what := "outstanding Debentures face amount must not exceed 150 percent of Leverageable Capital", amt := "<= 150%", quote := "may not exceed 150 percent of" }] }],
-    worded := [none] }
-
-noncomputable def c_s108_1200 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s108.1200»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1200», "a", some 0⟩, rules := [{ kind := .permission, who := "you", what := "apply for conditional commitment and draw down Leverage", refs := [⟨UsLaw.Cfr.T13.«s108.1200», "", none⟩, ⟨UsLaw.Cfr.T13.«s108.1240», "", none⟩], quote := "you may apply for SBA's conditional" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1200», "b", some 1⟩, rules := [{ kind := .duty, who := "SBA", what := "notify NMVC Company when accepting requests and send application package", quote := "SBA will notify you when it is" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1200», "c", some 2⟩, rules := [{ kind := .effect, who := "Leverage commitment", what := "amount must be multiple of $5,000", amt := "multiple of $5,000", quote := "must be a multiple of $5,000" },
-        { kind := .power, who := "SBA", what := "determine minimum dollar amount for Leverage commitments", quote := "SBA, in its discretion, may determine" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1200», "d", some 3⟩, rules := [{ kind := .effect, who := "Leverage commitment", what := "lapses automatically on expiration date stated in commitment letter", quote := "SBA's Leverage commitment will automatically lapse" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s108_1220 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s108.1220»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1220», "a", some 0⟩, rules := [{ kind := .duty, who := "you", what := "file Form 468 Short Form and no-adverse-change statement", cond := ["more than 90 days since Form 468 filing"], refs := [⟨UsLaw.Cfr.T13.«s108.1220», "a/1", some 1⟩, ⟨UsLaw.Cfr.T13.«s108.1220», "a/2", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1220», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1220», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1220», "b", some 3⟩, rules := [{ kind := .effect, who := "you", what := "ineligible for draw if noncompliant with section", quote := "You will not be eligible for a" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s108_1230 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s108.1230»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1230», "a", some 0⟩, rules := [{ kind := .power, who := "SBA", what := "guarantee and sell Debenture upon NMVC Company draw request", quote := "you authorize SBA, or any agent or" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1230», "b", some 1⟩, rules := [{ kind := .effect, who := "draw", what := "amount must be multiple of $5,000", amt := "multiple of $5,000", quote := "The amount of a draw must be" },
-        { kind := .power, who := "SBA", what := "determine minimum dollar amount for draws by Federal Register notice", quote := "SBA, in its discretion, may determine" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1230», "c", some 2⟩, rules := [{ kind := .right, who := "you", what := "eligible for draw only if compliant with Act, regulations, agreement", exc := ["c/i", "c/ii"], refs := [⟨UsLaw.Cfr.T13.«s108.1230», "c/i", some 3⟩, ⟨UsLaw.Cfr.T13.«s108.1230», "c/ii", some 4⟩], quote := "You are eligible to make a draw" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1230», "c/i", some 3⟩, rules := [{ kind := .exemption, who := "you", what := "eligible for draw if violations non-substantive and non-repeated", quote := "SBA determines that your outstanding violations are" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1230», "c/ii", some 4⟩, rules := [{ kind := .exemption, who := "you", what := "eligible for draw if agreed course of action resolves violations", quote := "You have agreed with SBA on a" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1230», "d", some 5⟩, rules := [{ kind := .permission, who := "you", what := "request draw at any time during commitment term with documentation", refs := [⟨UsLaw.Cfr.T13.«s108.1230», "d/1", some 6⟩, ⟨UsLaw.Cfr.T13.«s108.1230», "d/2", some 7⟩, ⟨UsLaw.Cfr.T13.«s108.1230», "d/3", some 8⟩, ⟨UsLaw.Cfr.T13.«s108.1230», "d/4", some 13⟩], quote := "You may request a draw at any" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1230», "d/1", some 6⟩, rules := [{ kind := .procedure, who := "you", what := "submit statement certifying no material adverse change with draw request", refs := [⟨UsLaw.Cfr.T13.«s108.1220», "", none⟩], quote := "A statement certifying that there has been" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1230», "d/2", some 7⟩, rules := [{ kind := .procedure, who := "you", what := "submit preliminary Form 468 Short Form if over 30 days post-fiscal-year", refs := [⟨UsLaw.Cfr.T13.«s108.630», "a", some 0⟩], quote := "a preliminary unaudited annual financial statement" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1230», "d/3", some 8⟩, rules := [{ kind := .procedure, who := "you", what := "submit statement of compliance or listing violations executed by authorized individual", refs := [⟨UsLaw.Cfr.T13.«s108.1230», "d/3/i", some 9⟩, ⟨UsLaw.Cfr.T13.«s108.1230», "d/3/ii", some 10⟩, ⟨UsLaw.Cfr.T13.«s108.1230», "d/3/iii", some 11⟩, ⟨UsLaw.Cfr.T13.«s108.1230», "d/3/iv", some 12⟩], quote := "A statement certifying that to the best" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1230», "d/3/i", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1230», "d/3/ii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1230», "d/3/iii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1230», "d/3/iv", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1230», "d/4", some 13⟩, rules := [{ kind := .procedure, who := "you", what := "submit statement explaining proceeds needed to fund Small Businesses or liquidity", quote := "A statement that the proceeds are needed" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1230», "e/1", some 15⟩, rules := [{ kind := .duty, who := "you", what := "file SBA Form 1031 within 30 calendar days after closing", when := "within 30 calendar days after closing", quote := "Within 30 calendar days after the" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1230», "e/2", some 16⟩, rules := [{ kind := .duty, who := "you", what := "submit written explanation if planned Financing unclosed within 60 days", when := "within 60 calendar days after date", refs := [⟨UsLaw.Cfr.T13.«s108.1230», "d/4", some 13⟩], quote := "you must give SBA a written explanation" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1230», "e/3", some 17⟩, rules := [{ kind := .penalty, who := "you", what := "lose eligibility for additional draws upon noncompliance with paragraph (e)", refs := [⟨UsLaw.Cfr.T13.«s108.1230», "e/1", some 15⟩, ⟨UsLaw.Cfr.T13.«s108.1230», "e/2", some 16⟩, ⟨UsLaw.Cfr.T13.«s108.1810», "", none⟩], quote := "you will not be eligible for additional" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17] }
-
-noncomputable def c_s108_1240 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s108.1240»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1240», "a", some 0⟩, rules := [{ kind := .power, who := "SBA", what := "arrange third-party sale and pooling of Debenture upon draw request", refs := [⟨UsLaw.Cfr.T13.«s108.1240», "a/1", some 1⟩, ⟨UsLaw.Cfr.T13.«s108.1240», "a/2", some 2⟩], quote := "you authorize SBA, or any agent or" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1240», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1240», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1240», "b", some 3⟩, rules := [{ kind := .effect, who := "Debenture", what := "sale price to third party may be discounted from face amount", quote := "sale price may be an amount discounted" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s108_1600 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s108.1600»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1600», "a", some 0⟩, rules := [{ kind := .power, who := "SBA", what := "issue TCs and guarantee principal and interest", quote := "Section 356 of the Act authorizes" },
-        { kind := .effect, who := "United States", what := "full faith and credit pledged to TC guarantee payments", quote := "The full faith and credit of the" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1600», "b", some 1⟩, rules := [{ kind := .power, who := "SBA", what := "arrange public or private Debenture financings under guarantee authority", quote := "SBA in its discretion may arrange for" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1600», "c", some 2⟩, rules := [{ kind := .effect, who := "TC", what := "provides pass-through of Debenture principal and interest to holders", quote := "TCs shall provide for a pass-through" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1600», "d", some 3⟩, rules := [{ kind := .power, who := "SBA", what := "approve formation, size, composition, rates, and charges of Pools/Trusts", quote := "SBA shall approve the formation of each" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s108_1610 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s108.1610»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1610», "a", some 0⟩, rules := [{ kind := .effect, who := "NMVC Company", what := "Debenture prepayment right established by security terms", quote := "The rights, if any, of a" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1610», "b", some 1⟩, rules := [{ kind := .effect, who := "SBA", what := "rights to purchase or prepay Debenture established by Guaranty Agreement", quote := "SBA's rights to purchase or prepay" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1610», "c", some 2⟩, rules := [{ kind := .effect, who := "SBA", what := "guarantee reduced proportionally by prepayment of backing Debenture", quote := "Any prepayment of a Debenture pursuant to" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1610», "d", some 3⟩, rules := [{ kind := .effect, who := "SBA", what := "discharged from guarantee obligation to extent of Debenture prepayment", quote := "SBA shall be discharged from its guarantee" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1610», "e", some 4⟩, rules := [{ kind := .effect, who := "Debenture", what := "interest accrues only through date of prepayment", quote := "Interest on prepaid Debentures shall accrue only" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1610», "f", some 5⟩, rules := [{ kind := .effect, who := "TC", what := "redeemed upon total Debenture prepayment with pro rata pass-through", quote := "the TCs backed by such Trust or" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s108_1620 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s108.1620»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1620», "a", some 0⟩, rules := [{ kind := .power, who := "SBA", what := "appoint agents to market and service Debentures or TCs", quote := "SBA may appoint or cause to be" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1620», "a/1", some 1⟩, rules := [{ kind := .power, who := "SBA", what := "require NMVC Company to appoint Selling Agent", refs := [⟨UsLaw.Cfr.T13.«s108.1620», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T13.«s108.1620», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T13.«s108.1620», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T13.«s108.1620», "a/1/iv", some 5⟩], quote := "SBA may cause each NMVC Company" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1620», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1620», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1620», "a/1/iii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1620», "a/1/iv", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1620», "a/2", some 6⟩, rules := [{ kind := .duty, who := "SBA", what := "appoint Fiscal Agent to monitor markets, Poolers, and agents", refs := [⟨UsLaw.Cfr.T13.«s108.1620», "a/2/i", some 7⟩, ⟨UsLaw.Cfr.T13.«s108.1620», "a/2/ii", some 8⟩, ⟨UsLaw.Cfr.T13.«s108.1620», "a/2/iii", some 9⟩, ⟨UsLaw.Cfr.T13.«s108.1620», "a/2/iv", some 10⟩], quote := "SBA shall appoint a Fiscal Agent to" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1620», "a/2/i", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1620», "a/2/ii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1620», "a/2/iii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1620», "a/2/iv", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1620», "a/3", some 11⟩, rules := [{ kind := .duty, who := "Central Registration Agent", what := "perform Pool and TC administration duties as SBA agent", refs := [⟨UsLaw.Cfr.T13.«s108.1620», "a/3/i", some 12⟩, ⟨UsLaw.Cfr.T13.«s108.1620», "a/3/ii", some 13⟩, ⟨UsLaw.Cfr.T13.«s108.1620», "a/3/iii", some 14⟩, ⟨UsLaw.Cfr.T13.«s108.1620», "a/3/iv", some 15⟩, ⟨UsLaw.Cfr.T13.«s108.1620», "a/3/v", some 16⟩, ⟨UsLaw.Cfr.T13.«s108.1620», "a/3/vi", some 17⟩, ⟨UsLaw.Cfr.T13.«s108.1620», "a/3/vii", some 18⟩, ⟨UsLaw.Cfr.T13.«s108.1620», "a/3/viii", some 19⟩, ⟨UsLaw.Cfr.T13.«s108.1620», "a/3/ix", some 20⟩], quote := "the CRA, as SBA's agent, will" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1620», "a/3/i", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1620», "a/3/ii", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1620», "a/3/iii", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1620», "a/3/iv", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1620», "a/3/v", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1620», "a/3/vi", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1620», "a/3/vii", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1620», "a/3/viii", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1620», "a/3/ix", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1620», "b", some 21⟩, rules := [{ kind := .power, who := "SBA", what := "locate purchasers and negotiate Debenture and TC sales directly or via agent", quote := "Either SBA or an agent appointed by" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
-
-noncomputable def c_s108_1630 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s108.1630»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1630», "a", some 0⟩, rules := [{ kind := .duty, who := "broker, dealer, and Pooler", what := "maintain regulatory good standing, SBA standing, and fidelity bond", refs := [⟨UsLaw.Cfr.T13.«s108.1630», "c", some 5⟩], quote := "Each broker, dealer, and Pool or" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1630», "b", some 1⟩, rules := [{ kind := .duty, who := "SBA", what := "exclude broker or dealer from Debentures or TCs under listed conditions", refs := [⟨UsLaw.Cfr.T13.«s108.1630», "b/1", some 2⟩, ⟨UsLaw.Cfr.T13.«s108.1630», "b/2", some 3⟩, ⟨UsLaw.Cfr.T13.«s108.1630», "b/3", some 4⟩], quote := "SBA shall exclude from the sale and" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1630», "b/1", some 2⟩, rules := [{ kind := .duty, who := "SBA", what := "suspend broker or dealer whose securities business authority is revoked/suspended", quote := "SBA will suspend such broker or dealer" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1630», "b/2", some 3⟩, rules := [{ kind := .power, who := "SBA", what := "suspend charged broker or dealer and terminate upon conviction", quote := "such broker or dealer may be suspended" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1630», "b/3", some 4⟩, rules := [{ kind := .power, who := "SBA", what := "terminate participation of broker or dealer following adverse civil judgment", quote := "participation in the market for Debentures or" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1630», "c", some 5⟩, rules := [{ kind := .procedure, who := "SBA", what := "conduct suspension proceedings under part 134 on 10 business days notice", when := "at least 10 business days prior", refs := [⟨UsLaw.Cfr.T13.«s108.1630», "b/1", some 2⟩, ⟨UsLaw.Cfr.T13.«s108.1630», "b/2", some 3⟩, ⟨UsLaw.Cfr.T13.«s108.1630», "b/3", some 4⟩], quote := "SBA shall give written notice at least" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s108_1640 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s108.1640»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1640», "", none⟩, rules := [{ kind := .duty, who := "CRA, broker, dealer, and Pooler", what := "make books and records available to SBA during business hours", quote := "shall make all books, records and related" }] }],
-    worded := [none] }
-
-noncomputable def c_s108_1700 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s108.1700»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1700», "", none⟩, rules := [{ kind := .power, who := "SBA", what := "sell, assign, transfer, or dispose of Debentures", quote := "SBA may sell, assign, transfer, or" },
-        { kind := .duty, who := "NMVC Company", what := "make payments as directed and indemnify SBA for disposal losses", quote := "NMVC Company will make all payments" },
-        { kind := .effect, who := "NMVC Company", what := "liability capped at liability under security plus costs and fees", quote := "up to the amount of the NMVC" }] }],
-    worded := [none] }
-
-noncomputable def c_s108_1710 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s108.1710»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1710», "", none⟩, rules := [{ kind := .power, who := "SBA", what := "collect or compromise claims relating to obligations held or guaranteed", quote := "SBA may, upon such conditions and for" }] }],
-    worded := [none] }
-
-noncomputable def c_s108_1720 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s108.1720»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1720», "", none⟩, rules := [{ kind := .effect, who := "guarantee", what := "SBA guarantee of Debentures is unconditional irrespective of defenses", quote := "such guarantee will be unconditional, irrespective of" },
-        { kind := .duty, who := "SBA", what := "make timely payments of principal and interest pursuant to guarantee", quote := "SBA will make timely payments of principal" }] }],
-    worded := [none] }
-
-noncomputable def c_s108_1810 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s108.1810»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "a", some 0⟩, rules := [{ kind := .effect, who := "NMVC Company", what := "agree to terms, conditions and remedies in section", quote := "By issuing Debentures, you automatically agree" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "b", some 1⟩, rules := [{ kind := .effect, who := "occurrence of event in paragraph (b)", what := "cause remedies in paragraph (c) to take effect immediately", refs := [⟨UsLaw.Cfr.T13.«s108.1810», "b", some 1⟩, ⟨UsLaw.Cfr.T13.«s108.1810», "c", some 5⟩], quote := "causes the remedies in paragraph (c)" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "b/1", some 2⟩, rules := [{ kind := .effect, who := "equitable or legal insolvency", what := "constitute automatic event of default", refs := [⟨UsLaw.Cfr.T13.«s108.1810», "b", some 1⟩], quote := "You become equitably or legally insolvent." }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "b/2", some 3⟩, rules := [{ kind := .effect, who := "voluntary assignment for benefit of creditors", what := "constitute automatic event of default", exc := ["approved in writing by SBA"], refs := [⟨UsLaw.Cfr.T13.«s108.1810», "b", some 1⟩], quote := "You make a voluntary assignment for" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "b/3", some 4⟩, rules := [{ kind := .effect, who := "bankruptcy or reorganization proceeding", what := "constitute automatic event of default", exc := ["involuntary action dismissed within 60 days"], refs := [⟨UsLaw.Cfr.T13.«s108.1810», "b", some 1⟩], quote := "You file a petition to begin" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "c", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "c/1", some 6⟩, rules := [{ kind := .effect, who := "indebtedness on Debentures", what := "become immediately due and payable without notice", when := "occurrence of event in paragraph (b)", refs := [⟨UsLaw.Cfr.T13.«s108.1810», "b", some 1⟩], quote := "the entire indebtedness evidenced by your" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "c/2", some 7⟩, rules := [{ kind := .effect, who := "NMVC Company", what := "consent to appointment of SBA or designee as receiver", when := "occurrence of event in paragraph (b)", refs := [⟨UsLaw.Cfr.T13.«s108.1810», "b", some 1⟩], quote := "You automatically consent to the appointment" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "d", some 8⟩, rules := [{ kind := .power, who := "SBA", what := "avail itself of remedies in paragraph (e)", cond := ["occurrence of event in paragraph (d)"], refs := [⟨UsLaw.Cfr.T13.«s108.1810», "d", some 8⟩, ⟨UsLaw.Cfr.T13.«s108.1810», "e", some 18⟩], quote := "SBA may avail itself of one" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "d/1", some 9⟩, rules := [{ kind := .effect, who := "fraudulent act causing detriment to SBA", what := "constitute event of default with notice", refs := [⟨UsLaw.Cfr.T13.«s108.1810», "d", some 8⟩], quote := "You commit a fraudulent act that" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "d/2", some 10⟩, rules := [{ kind := .effect, who := "fraudulent transfer or obligation under 11 U.S.C. 548", what := "constitute event of default with notice", refs := [⟨UsLaw.Cfr.T13.«s108.1810», "d", some 8⟩, ⟨UsLaw.Usc.T11.«s548», "", none⟩], quote := "You make any transfer or incur" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "d/3", some 11⟩, rules := [{ kind := .effect, who := "willful violation of § 108.730", what := "constitute event of default with notice", refs := [⟨UsLaw.Cfr.T13.«s108.1810», "d", some 8⟩, ⟨UsLaw.Cfr.T13.«s108.730», "", none⟩], quote := "You willfully violate § 108.730." }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "d/4", some 12⟩, rules := [{ kind := .effect, who := "willful violation of Act, regulations, or Participation Agreement", what := "constitute event of default with notice", refs := [⟨UsLaw.Cfr.T13.«s108.1810», "d", some 8⟩], quote := "You willfully violate one or more" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "d/5", some 13⟩, rules := [{ kind := .effect, who := "repeated behavior causing same event of default", what := "constitute event of default with notice", when := "after notice of default under (f)", refs := [⟨UsLaw.Cfr.T13.«s108.1810», "d", some 8⟩, ⟨UsLaw.Cfr.T13.«s108.1810», "f", some 21⟩], quote := "you engage in similar behavior that" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "d/6", some 14⟩, rules := [{ kind := .effect, who := "willful violation of § 108.410 causing transfer of Control", what := "constitute event of default with notice", refs := [⟨UsLaw.Cfr.T13.«s108.1810», "d", some 8⟩, ⟨UsLaw.Cfr.T13.«s108.410», "", none⟩], quote := "You willfully violate § 108.410, and" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "d/7", some 15⟩, rules := [{ kind := .effect, who := "failure to take required steps under paragraph (h)", what := "constitute event of default with notice", refs := [⟨UsLaw.Cfr.T13.«s108.1810», "d", some 8⟩, ⟨UsLaw.Cfr.T13.«s108.1810», "h", some 40⟩], quote := "You fail to take appropriate steps," }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "d/8", some 16⟩, rules := [{ kind := .effect, who := "failure to notify SBA of event of default", what := "constitute event of default with notice", refs := [⟨UsLaw.Cfr.T13.«s108.1810», "d", some 8⟩], quote := "You fail to notify SBA as" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "d/9", some 17⟩, rules := [{ kind := .effect, who := "failure to notify SBA in writing within 10 days of default", what := "constitute event of default with notice", refs := [⟨UsLaw.Cfr.T13.«s108.1810», "d", some 8⟩], quote := "You fail to notify SBA in" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "e", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "e/1", some 19⟩, rules := [{ kind := .power, who := "SBA", what := "declare indebtedness on Debentures immediately due and payable", when := "written notice of event under (d)", refs := [⟨UsLaw.Cfr.T13.«s108.1810», "d", some 8⟩], quote := "SBA may declare the entire indebtedness" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "e/2", some 20⟩, rules := [{ kind := .power, who := "SBA", what := "institute proceedings for appointment of SBA as receiver", when := "written notice of event under (d)", refs := [⟨UsLaw.Cfr.T13.«s108.1810», "d", some 8⟩], quote := "SBA may avail itself of any" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "f", some 21⟩, rules := [{ kind := .power, who := "SBA", what := "avail itself of remedies in paragraph (g)", cond := ["occurrence of event in paragraph (f)"], refs := [⟨UsLaw.Cfr.T13.«s108.1810», "f", some 21⟩, ⟨UsLaw.Cfr.T13.«s108.1810», "g/1", some 34⟩], quote := "SBA may avail itself of one" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "f/1", some 22⟩, rules := [{ kind := .effect, who := "incurring excess Management Expenses without prior written consent", what := "constitute event of default with opportunity to cure", refs := [⟨UsLaw.Cfr.T13.«s108.1810», "f", some 21⟩, ⟨UsLaw.Cfr.T13.«s108.510», "", none⟩, ⟨UsLaw.Cfr.T13.«s108.520», "", none⟩], quote := "you incur Management Expenses in excess" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "f/2", some 23⟩, rules := [{ kind := .effect, who := "improper Distribution to shareholders or partners", what := "constitute event of default with opportunity to cure", exc := ["prior written consent of SBA", "permitted under f/2/i or f/2/ii"], refs := [⟨UsLaw.Cfr.T13.«s108.1810», "f", some 21⟩, ⟨UsLaw.Cfr.T13.«s108.1810», "f/2/i", some 24⟩, ⟨UsLaw.Cfr.T13.«s108.1810», "f/2/ii", some 25⟩], quote := "You make any Distribution to your" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "f/2/i", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "f/2/ii", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "f/3", some 26⟩, rules := [{ kind := .effect, who := "failure to make timely payment under security or obligation", what := "constitute event of default with opportunity to cure", exc := ["approved by SBA"], refs := [⟨UsLaw.Cfr.T13.«s108.1810», "f", some 21⟩], quote := "you fail to make timely payment" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "f/4", some 27⟩, rules := [{ kind := .effect, who := "failure to maintain Regulatory Capital or unpermitted reduction", what := "constitute event of default with opportunity to cure", exc := ["prior written consent of SBA", "permitted by § 108.585"], refs := [⟨UsLaw.Cfr.T13.«s108.1810», "f", some 21⟩, ⟨UsLaw.Cfr.T13.«s108.585», "", none⟩], quote := "You fail to maintain the minimum" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "f/5", some 28⟩, rules := [{ kind := .effect, who := "condition of Capital Impairment under § 108.1830", what := "constitute event of default with opportunity to cure", refs := [⟨UsLaw.Cfr.T13.«s108.1810», "f", some 21⟩, ⟨UsLaw.Cfr.T13.«s108.1830», "", none⟩], quote := "You have a condition of Capital" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "f/6", some 29⟩, rules := [{ kind := .effect, who := "acceleration of obligation greater than $100,000", what := "constitute event of default with opportunity to cure", exc := ["paid within grace period", "contested in good faith"], amt := "> $100,000", refs := [⟨UsLaw.Cfr.T13.«s108.1810», "f", some 21⟩], quote := "An obligation of yours that is" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "f/7", some 30⟩, rules := [{ kind := .effect, who := "violation or nonperformance of SBA security or agreement", what := "constitute event of default with opportunity to cure", refs := [⟨UsLaw.Cfr.T13.«s108.1810», "f", some 21⟩], quote := "You violate or fail to perform" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "f/8", some 31⟩, rules := [{ kind := .effect, who := "noncompliance with substantive provisions of Act or regulations", what := "constitute event of default with opportunity to cure", exc := ["covered by paragraph (d)(5)"], refs := [⟨UsLaw.Cfr.T13.«s108.1810», "f", some 21⟩, ⟨UsLaw.Cfr.T13.«s108.1810», "d/5", some 13⟩], quote := "SBA determines that you have violated" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "f/9", some 32⟩, rules := [{ kind := .effect, who := "failure to maintain management and ownership diversity", what := "constitute event of default with opportunity to cure", refs := [⟨UsLaw.Cfr.T13.«s108.1810», "f", some 21⟩, ⟨UsLaw.Cfr.T13.«s108.150», "", none⟩], quote := "You fail to maintain diversity between" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "g/1", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "g/1/i", some 35⟩, rules := [{ kind := .power, who := "SBA", what := "declare indebtedness on Debentures immediately due and payable", when := "written notice under (f)", refs := [⟨UsLaw.Cfr.T13.«s108.1810», "f", some 21⟩, ⟨UsLaw.Cfr.T13.«s108.1810», "g/2", some 37⟩], quote := "SBA may declare the entire indebtedness" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "g/1/ii", some 36⟩, rules := [{ kind := .power, who := "SBA", what := "institute proceedings for receiver appointment under § 363(c)", when := "written notice under (f)", refs := [⟨UsLaw.Cfr.T13.«s108.1810», "f", some 21⟩, ⟨UsLaw.Cfr.T13.«s108.1810», "g/2", some 37⟩], quote := "SBA may avail itself of any" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "g/2", some 37⟩, rules := [{ kind := .prohibition, who := "SBA", what := "invoke remedies in paragraph (g)(1)", exc := ["given >= 15 days to cure", "default uncured to SBA satisfaction"], refs := [⟨UsLaw.Cfr.T13.«s108.1810», "g/1", some 34⟩, ⟨UsLaw.Cfr.T13.«s108.1810», "g/1/i", some 35⟩, ⟨UsLaw.Cfr.T13.«s108.1810», "g/1/ii", some 36⟩, ⟨UsLaw.Cfr.T13.«s108.1810», "g/2/i", some 38⟩, ⟨UsLaw.Cfr.T13.«s108.1810», "g/2/ii", some 39⟩], quote := "SBA may invoke the remedies in" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "g/2/i", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "g/2/ii", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "h", some 40⟩, rules := [{ kind := .power, who := "SBA", what := "deny Leverage and require actions after written notice", cond := ["repeated failure to comply with non-substantive provisions"], when := "until cured to SBA satisfaction", refs := [⟨UsLaw.Cfr.T13.«s108.1810», "h", some 40⟩], quote := "SBA, after written notification to you" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "h/i", some 41⟩, rules := [{ kind := .duty, who := "NMVC Company", what := "include specified consent provisions in Articles", refs := [⟨UsLaw.Cfr.T13.«s108.1810», "h/i/1", some 42⟩, ⟨UsLaw.Cfr.T13.«s108.1810», "h/i/2", some 43⟩, ⟨UsLaw.Cfr.T13.«s108.1810», "h/i/3", some 44⟩], quote := "The Articles of each NMVC Company" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "h/i/1", some 42⟩, rules := [{ kind := .power, who := "SBA", what := "require replacement of officers or majority of board", cond := ["event in (d)(1)-(6) or (f)(1)-(3) occurs", "Corporate NMVC Company"], refs := [⟨UsLaw.Cfr.T13.«s108.1810», "d/1", some 9⟩, ⟨UsLaw.Cfr.T13.«s108.1810», "d/6", some 14⟩, ⟨UsLaw.Cfr.T13.«s108.1810», "f/1", some 22⟩, ⟨UsLaw.Cfr.T13.«s108.1810», "f/3", some 26⟩], quote := "to require you to replace, with" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "h/i/2", some 43⟩, rules := [{ kind := .power, who := "SBA", what := "require removal of responsible persons, general partner, or manager", cond := ["event in (d)(1)-(6) or (f)(1)-(3) occurs", "Partnership or LLC NMVC Company"], refs := [⟨UsLaw.Cfr.T13.«s108.1810», "d/1", some 9⟩, ⟨UsLaw.Cfr.T13.«s108.1810», "d/6", some 14⟩, ⟨UsLaw.Cfr.T13.«s108.1810», "f/1", some 22⟩, ⟨UsLaw.Cfr.T13.«s108.1810», "f/3", some 26⟩], quote := "to require you to remove the" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1810», "h/i/3", some 44⟩, rules := [{ kind := .power, who := "SBA", what := "obtain appointment of receiver to continue operations", cond := ["event in (d)(1)-(6) or (f)(1)-(3) occurs"], refs := [⟨UsLaw.Cfr.T13.«s108.1810», "d/1", some 9⟩, ⟨UsLaw.Cfr.T13.«s108.1810», "d/6", some 14⟩, ⟨UsLaw.Cfr.T13.«s108.1810», "f/1", some 22⟩, ⟨UsLaw.Cfr.T13.«s108.1810», "f/3", some 26⟩], quote := "to obtain the appointment of SBA" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44] }
-
-noncomputable def c_s108_1830 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s108.1830»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1830», "a", some 0⟩, rules := [{ kind := .effect, who := "Capital Impairment condition", what := "constitute noncompliance with Leverage terms subjecting NMVC to § 108.1810(g)", refs := [⟨UsLaw.Cfr.T13.«s108.1810», "g", some 33⟩], quote := "As a result, SBA has the" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1830», "b", some 1⟩, rules := [{ kind := .definition, who := "Capital Impairment condition", what := "Capital Impairment Percentage exceeds 70 percent", amt := "> 70%", refs := [⟨UsLaw.Cfr.T13.«s108.1840», "", none⟩], quote := "You have a condition of Capital" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1830», "c", some 2⟩, rules := [{ kind := .duty, who := "NMVC Company", what := "determine Capital Impairment quarterly and notify SBA promptly if impaired", when := "end of each fiscal quarter", quote := "You must determine whether you have" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1830», "d", some 3⟩, rules := [{ kind := .power, who := "SBA", what := "make own determination of Capital Impairment condition at any time", quote := "SBA may make its own determination" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s108_1840 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s108.1840»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1840», "a", some 0⟩, rules := [{ kind := .procedure, who := "NMVC Company", what := "determine Capital Impairment Percentage and compare to maximum", refs := [⟨UsLaw.Cfr.T13.«s108.1830», "b", some 1⟩], quote := "This section contains the procedures you" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1840», "b", some 1⟩, rules := [{ kind := .effect, who := "Capital Impairment Percentage", what := "equal zero", cond := ["preliminary impairment test amounts both zero or greater"], refs := [⟨UsLaw.Cfr.T13.«s108.1840», "b/1", some 2⟩, ⟨UsLaw.Cfr.T13.«s108.1840», "b/2", some 3⟩, ⟨UsLaw.Cfr.T13.«s108.1840», "c/1", some 5⟩], quote := "If you satisfy the preliminary impairment" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1840», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1840», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1840», "c/1", some 5⟩, rules := [{ kind := .procedure, who := "NMVC Company", what := "compute Adjusted Unrealized Gain if Unrealized Gain, else continue to (c)(2)", refs := [⟨UsLaw.Cfr.T13.«s108.1840», "c/2", some 6⟩, ⟨UsLaw.Cfr.T13.«s108.1840», "d/1", some 10⟩], quote := "compute your Adjusted Unrealized Gain using" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1840», "c/2", some 6⟩, rules := [{ kind := .procedure, who := "NMVC Company", what := "add Net Realized Earnings, Includible Non-cash Gains, and loss or gain", refs := [⟨UsLaw.Cfr.T13.«s108.1840», "c/3", some 7⟩, ⟨UsLaw.Cfr.T13.«s108.1840», "c/4", some 8⟩], quote := "Add together your Undistributed Net Realized" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1840», "c/3", some 7⟩, rules := [{ kind := .effect, who := "Capital Impairment Percentage", what := "equal zero", cond := ["sum in paragraph (c)(2) is zero or greater"], refs := [⟨UsLaw.Cfr.T13.«s108.1840», "c/2", some 6⟩], quote := "If the sum in paragraph (c)(2)" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1840», "c/4", some 8⟩, rules := [{ kind := .effect, who := "Capital Impairment Percentage", what := "equal (|sum| / Regulatory Capital) * 100", cond := ["sum in paragraph (c)(2) less than zero"], refs := [⟨UsLaw.Cfr.T13.«s108.1840», "c/2", some 6⟩], quote := "drop the negative sign, divide by" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1840», "d/1", some 10⟩, rules := [{ kind := .definition, who := "Net Appreciation", what := "Unrealized Appreciation minus Unrealized Depreciation", refs := [⟨UsLaw.Cfr.T13.«s108.1840», "d/1", some 10⟩], quote := "This is your “Net Appreciation”." }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1840», "d/2", some 11⟩, rules := [{ kind := .definition, who := "Class 1 Appreciation", what := "Unrealized Appreciation on Publicly Traded and Marketable securities", refs := [⟨UsLaw.Cfr.T13.«s108.1840», "d/2", some 11⟩], quote := "This is your ”Class I Appreciation”." }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1840», "d/3", some 12⟩, rules := [{ kind := .definition, who := "Class 2 Appreciation", what := "Unrealized Appreciation meeting specified criteria on non-publicly traded securities", refs := [⟨UsLaw.Cfr.T13.«s108.1840», "d/3/i", some 13⟩, ⟨UsLaw.Cfr.T13.«s108.1840», "d/3/ii", some 14⟩, ⟨UsLaw.Cfr.T13.«s108.1840», "d/3/iii", some 15⟩], quote := "this is your “Class 2 Appreciation”" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1840», "d/3/i", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1840», "d/3/ii", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1840», "d/3/iii", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1840», "d/4", some 16⟩, rules := [{ kind := .procedure, who := "NMVC Company", what := "perform appropriate computation from table in § 107.1840(d)(4)", refs := [⟨UsLaw.Cfr.T13.«s107.1840», "d/4", some 16⟩], quote := "Perform the appropriate computation from the" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1840», "d/5", some 17⟩, rules := [{ kind := .procedure, who := "NMVC Company", what := "reduce computed gain by estimated income tax expense", refs := [⟨UsLaw.Cfr.T13.«s108.1840», "d/4", some 16⟩, ⟨UsLaw.Cfr.T13.«s108.1840», "d/6", some 18⟩], quote := "Reduce the gain computed in paragraph" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1840», "d/6", some 18⟩, rules := [{ kind := .duty, who := "NMVC Company", what := "reduce Adjusted Unrealized Gain by related borrowing on pledged securities", cond := ["source securities pledged or encumbered"], refs := [⟨UsLaw.Cfr.T13.«s108.1840», "d/5", some 17⟩], quote := "you must reduce the Adjusted Unrealized" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s108_1900 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s108.1900»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1900», "", none⟩, rules := [{ kind := .prohibition, who := "NMVC Company", what := "terminate participation without prior written approval and repayment offer or plan", refs := [⟨UsLaw.Cfr.T13.«s108.1900», "", none⟩], quote := "You may not terminate your participation" }] }],
-    worded := [none] }
-
-noncomputable def c_s108_1910 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s108.1910»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1910», "", none⟩, rules := [{ kind := .effect, who := "SBA inaction or waiver", what := "not constitute waiver of right, remedy, or succeeding breach", refs := [⟨UsLaw.Cfr.T13.«s108.1810», "", none⟩], quote := "SBA's failure to exercise or delay" }] }],
-    worded := [none] }
-
-noncomputable def c_s108_1920 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s108.1920»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1920», "a", some 0⟩, rules := [{ kind := .permission, who := "NMVC Company", what := "file application with SBA for exemption from requirement", exc := ["requirement is mandated by the Act"], quote := "You may file an application in" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1920», "b", some 1⟩, rules := [{ kind := .duty, who := "NMVC Company", what := "accompany exemption application with supporting evidence", refs := [⟨UsLaw.Cfr.T13.«s108.1920», "b/1", some 2⟩, ⟨UsLaw.Cfr.T13.«s108.1920», "b/2", some 3⟩], quote := "Your application must be accompanied by" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1920», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1920», "b/2", some 3⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s108_1930 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s108.1930»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1930», "", none⟩, rules := [{ kind := .effect, who := "transaction legality", what := "governed by regulations in effect at consummation regardless of changes", quote := "The legality of a transaction covered" }] }],
-    worded := [none] }
-
-noncomputable def c_s108_1940 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s108.1940»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1940», "a", some 0⟩, rules := [{ kind := .power, who := "SBA", what := "consider designating additional census tracts as LI Areas", refs := [⟨UsLaw.Cfr.T13.«s108.1940», "b", some 1⟩], quote := "SBA may consider whether to designate" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1940», "b", some 1⟩, rules := [{ kind := .procedure, who := "SBA", what := "consider listed distress, unmet need, and population factors", refs := [⟨UsLaw.Cfr.T13.«s108.1940», "b/1", some 2⟩, ⟨UsLaw.Cfr.T13.«s108.1940», "b/2", some 3⟩, ⟨UsLaw.Cfr.T13.«s108.1940», "b/3", some 4⟩], quote := "SBA will consider one or more" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1940», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1940», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1940», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1940», "c/1", some 6⟩, rules := [{ kind := .duty, who := "SBA", what := "publish Federal Register notice and request public comments", cond := ["SBA decides to consider LI Area designation"], quote := "SBA will publish in the Federal" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1940», "c/2", some 7⟩, rules := [{ kind := .duty, who := "SBA", what := "consider submitted evidence, research, comments, and relevant info", when := "making final LI Area designation decision", quote := "In making a final decision on" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.1940», "c/3", some 8⟩, rules := [{ kind := .duty, who := "SBA", what := "publish notice in Federal Register upon designating LI Area", cond := ["SBA designates additional LI Area"], quote := "If SBA designates a particular census" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8] }
-
-noncomputable def c_s108_2000 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s108.2000»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s108.2000», "a", some 0⟩, rules := [{ kind := .other, who := "NMVC Company", what := "Operational Assistance grant regulations found in subparts D, E, §§ 108.2010-108.2040", refs := [⟨UsLaw.Cfr.T13.«s108.2010», "", none⟩, ⟨UsLaw.Cfr.T13.«s108.2040», "", none⟩], quote := "Regulations governing Operational Assistance grants to" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.2000», "b", some 1⟩, rules := [{ kind := .other, who := "SSBIC", what := "Operational Assistance grant regulations found in §§ 108.2001 through 108.2040", refs := [⟨UsLaw.Cfr.T13.«s108.2001», "", none⟩, ⟨UsLaw.Cfr.T13.«s108.2040», "", none⟩], quote := "Regulations governing Operational Assistance grants to" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s108_2001 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s108.2001»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s108.2001», "a", some 0⟩, rules := [{ kind := .duty, who := "SBA", what := "publish NOFA in Federal Register for SSBIC Operational Assistance grants", quote := "SBA will publish a NOFA in" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.2001», "b", some 1⟩, rules := [{ kind := .procedure, who := "SSBIC", what := "apply for Operational Assistance grant using SBA packet", quote := "An SSBIC must apply for an" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s108_2002 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s108.2002»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s108.2002», "", none⟩, rules := [{ kind := .right, who := "SSBIC", what := "eligible to apply for Operational Assistance grant", cond := ["meets capital increase, matching, and plan conditions"], refs := [⟨UsLaw.Cfr.T13.«s108.2002», "a", some 0⟩, ⟨UsLaw.Cfr.T13.«s108.2002», "b", some 1⟩, ⟨UsLaw.Cfr.T13.«s108.2002», "c", some 2⟩], quote := "An SSBIC is eligible to apply" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.2002», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.2002», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.2002», "c", some 2⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s108_2003 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s108.2003»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s108.2003», "", none⟩, rules := [{ kind := .duty, who := "SSBIC", what := "pay $5,000 grant issuance fee to SBA with application", amt := "$5,000", quote := "An SSBIC must pay to SBA" }] }],
-    worded := [none] }
-
-noncomputable def c_s108_2004 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s108.2004»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s108.2004», "", none⟩, rules := [{ kind := .duty, who := "SSBIC", what := "submit application specifying amounts and plan per § 108.2005", refs := [⟨UsLaw.Cfr.T13.«s108.2004», "a", some 0⟩, ⟨UsLaw.Cfr.T13.«s108.2004», "b", some 1⟩, ⟨UsLaw.Cfr.T13.«s108.2005», "", none⟩], quote := "Each application submitted by an SSBIC" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.2004», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.2004», "b", some 1⟩, rules := [] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s108_2005 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s108.2005»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s108.2005», "a", some 0⟩, rules := [{ kind := .duty, who := "SSBIC", what := "describe plan to use grant funds for Operational Assistance", quote := "The SSBIC must describe how it" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.2005», "b", some 1⟩, rules := [{ kind := .duty, who := "SSBIC", what := "describe matching resources plan with in-kind not exceeding 50 percent", amt := "<= 50%", quote := "The SSBIC must include a detailed" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.2005», "c", some 2⟩, rules := [{ kind := .duty, who := "SSBIC", what := "identify specific LI Areas in application plan", quote := "The SSBIC must identify the specific" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.2005», "d", some 3⟩, rules := [{ kind := .duty, who := "SSBIC", what := "describe amount of Low-Income Investments intended in LI Areas", quote := "The SSBIC must describe the amount" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.2005», "e", some 4⟩, rules := [{ kind := .duty, who := "SSBIC", what := "provide past track record information in application plan", quote := "The SSBIC must provide information concerning" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.2005», "f", some 5⟩, rules := [{ kind := .duty, who := "SSBIC", what := "provide market analysis of identified LI Areas", quote := "The SSBIC must provide an analysis" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.2005», "g", some 6⟩, rules := [{ kind := .duty, who := "SSBIC", what := "describe plan to raise Regulatory Capital in application", quote := "The SSBIC must include a detailed" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.2005», "h", some 7⟩, rules := [{ kind := .duty, who := "SSBIC", what := "describe criteria and economic measurements to evaluate program objectives", refs := [⟨UsLaw.Cfr.T13.«s108.2005», "h/1", some 8⟩, ⟨UsLaw.Cfr.T13.«s108.2005», "h/2", some 9⟩, ⟨UsLaw.Cfr.T13.«s108.2005», "h/3", some 10⟩], quote := "The SSBIC must describe the criteria" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.2005», "h/1", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.2005», "h/2", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.2005», "h/3", some 10⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s108_2006 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s108.2006»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s108.2006», "", none⟩, rules := [{ kind := .power, who := "SBA", what := "evaluate and select SSBICs for Operational Assistance grants at its discretion", quote := "solely at SBA's discretion" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.2006», "a", some 0⟩, rules := [{ kind := .duty, who := "SBA", what := "consider strength of SSBIC application and Operational Assistance proposal", quote := "strength of the SSBIC's application" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.2006», "b", some 1⟩, rules := [{ kind := .duty, who := "SBA", what := "consider regulatory compliance status and past track record", quote := "regulatory compliance status and past track" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.2006», "c", some 2⟩, rules := [{ kind := .duty, who := "SBA", what := "consider likelihood and timeframe to raise Regulatory Capital and match", refs := [⟨UsLaw.Cfr.T13.«s108.2005», "b", some 1⟩, ⟨UsLaw.Cfr.T13.«s108.2005», "g", some 6⟩], quote := "likelihood that and the time frame" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.2006», "d", some 3⟩, rules := [{ kind := .duty, who := "SBA", what := "consider need for Low-Income Investments in target LI Areas", quote := "need for Low-Income Investments in" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.2006», "e", some 4⟩, rules := [{ kind := .duty, who := "SBA", what := "consider SSBIC's demonstrated understanding of target LI Area markets", quote := "demonstrated understanding of the markets" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.2006», "f", some 5⟩, rules := [{ kind := .duty, who := "SBA", what := "consider extent proposed activities promote economic development, wealth, and jobs", quote := "promote economic development and the creation" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.2006», "g", some 6⟩, rules := [{ kind := .duty, who := "SBA", what := "consider likelihood SSBIC fulfills application goals and NMVC objectives", quote := "fulfill the goals described in its" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.2006», "h", some 7⟩, rules := [{ kind := .duty, who := "SBA", what := "consider application strength compared to other SSBICs and Applicants", quote := "compared to applications submitted by other" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s108_2007 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s108.2007»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s108.2007», "", none⟩, rules := [{ kind := .effect, who := "selected SSBIC", what := "receives grant award", cond := ["increases Regulatory Capital by SBA date", "raises required matching resources"], refs := [⟨UsLaw.Cfr.T13.«s108.2004», "a", some 0⟩], quote := "will receive a grant award only" }] }],
-    worded := [none] }
-
-noncomputable def c_s108_2010 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s108.2010»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s108.2010», "a", some 0⟩, rules := [{ kind := .duty, who := "SSBIC receiving grant", what := "use grant funds and matching resources only for post-12/21/2000 Low-Income Investments", quote := "must use both grant funds awarded" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.2010», "b", some 1⟩, rules := [{ kind := .duty, who := "NMVC Company", what := "use at least 80 percent of grant funds for LI Area Smaller Enterprises", amt := ">= 80%", quote := "must use at least 80 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.2010», "c", some 2⟩, rules := [{ kind := .prohibition, who := "NMVC Company or SSBIC receiving grant", what := "use grant funds or matching resources for general and administrative expense", refs := [⟨UsLaw.Cfr.T48.«s2.101», "", none⟩], quote := "must not use either grant funds" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s108_2020 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s108.2020»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s108.2020», "a", some 0⟩, rules := [{ kind := .right, who := "NMVC Company", what := "receive Operational Assistance grant equal to raised matching resources", refs := [⟨UsLaw.Cfr.T13.«s108.380», "a/1/i/B", some 4⟩, ⟨UsLaw.Cfr.T13.«s108.2030», "", none⟩], quote := "eligible for an Operational Assistance grant award equal" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.2020», "b", some 1⟩, rules := [{ kind := .right, who := "SSBIC", what := "receive Operational Assistance grant equal to raised matching resources", refs := [⟨UsLaw.Cfr.T13.«s108.2007», "", none⟩, ⟨UsLaw.Cfr.T13.«s108.2030», "", none⟩], quote := "eligible for an Operational Assistance grant award equal" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.2020», "c", some 2⟩, rules := [{ kind := .duty, who := "SBA", what := "make pro rata reductions in grant awards", cond := ["available funds are insufficient"], refs := [⟨UsLaw.Cfr.T13.«s108.2020», "a", some 0⟩, ⟨UsLaw.Cfr.T13.«s108.2020», "b", some 1⟩], quote := "SBA will make pro rata reductions" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s108_2030 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s108.2030»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s108.2030», "a", some 0⟩, rules := [{ kind := .duty, who := "NMVC Company or SSBIC", what := "match Operational Assistance grant funds dollar for dollar", amt := "1:1", quote := "must be matched on a dollar" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.2030», "b/1", some 2⟩, rules := [{ kind := .definition, who := "allowable source", what := "any source other than SBA", quote := "Any source other than SBA is" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.2030», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "NMVC Company or SSBIC", what := "use resources used for other Federal program legal requirements for match", quote := "Neither a NMVC Company nor a" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.2030», "b/3", some 4⟩, rules := [{ kind := .permission, who := "NMVC Company or SSBIC", what := "designate portion of Private Capital as match if segregated or buys annuity", refs := [⟨UsLaw.Cfr.T13.«s108.2030», "c/2/iv", some 11⟩], quote := "portion of Private Capital may be" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.2030», "c/1", some 6⟩, rules := [{ kind := .duty, who := "NMVC Company or SSBIC", what := "limit in-kind matching contributions to at most 50 percent of total match", amt := "<= 50%", quote := "In-kind contributions cannot exceed 50 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.2030», "c/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.2030», "c/2/i", some 8⟩, rules := [{ kind := .effect, who := "matching resources", what := "may be in the form of cash", quote := "Cash;" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.2030», "c/2/ii", some 9⟩, rules := [{ kind := .effect, who := "matching resources", what := "may be in the form of in-kind contributions", quote := "In-kind contributions;" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.2030», "c/2/iii", some 10⟩, rules := [{ kind := .effect, who := "matching resources", what := "may be binding multiyear commitments not exceeding grant term or 10 years", amt := "<= 10 years", quote := "Binding commitments for cash or in-kind" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.2030», "c/2/iv", some 11⟩, rules := [{ kind := .effect, who := "matching resources", what := "may be non-Regulatory Capital annuity not exceeding grant term or 10 years", amt := "<= 10 years", quote := "An annuity, purchased with funds other" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.2030», "d", some 12⟩, rules := [{ kind := .duty, who := "NMVC Company or SSBIC", what := "raise matching resources required under § 108.380(a)(1)(i)(B) or equal to grant request", refs := [⟨UsLaw.Cfr.T13.«s108.380», "a/1/i/B", some 4⟩, ⟨UsLaw.Cfr.T13.«s108.2004», "a", some 0⟩], quote := "amount of matching resources required of" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s108_2040 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s108.2040»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s108.2040», "a", some 0⟩, rules := [{ kind := .duty, who := "NMVC Company", what := "comply with reporting, recordkeeping rules, OMB Circular A-110, and grant document", refs := [⟨UsLaw.Cfr.T5.«s1310.3», "", none⟩], quote := "comply with all reporting, record retention," }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s108.2040», "b", some 1⟩, rules := [{ kind := .duty, who := "SSBIC receiving grant", what := "comply with Circular A-110, grant document, § 108.630(f), and § 108.640 filing", refs := [⟨UsLaw.Cfr.T13.«s108.630», "f", some 7⟩, ⟨UsLaw.Cfr.T13.«s108.640», "", none⟩], quote := "must comply with all reporting, record" }] }],
-    worded := [some 0, some 1] }
 
 noncomputable def c_s109_10 : Coverage :=
   { sec := UsLaw.Cfr.T13.«s109.10»,
@@ -1393,28 +1420,10 @@ noncomputable def c_s113_110 : Coverage :=
         { kind := .duty, who := "recipient", what := "provide descriptions of modifications and remedial steps to designated official", refs := [⟨UsLaw.Cfr.T13.«s113.110», "c/2", some 4⟩, ⟨UsLaw.Cfr.T13.«s113.110», "c/3", some 5⟩], quote := "shall provide to the designated agency" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s113_115 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s113.115»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s113.115», "a", some 0⟩, rules := [{ kind := .duty, who := "Federal agencies", what := "ensure applications or awards contain satisfactory assurance of compliance", refs := [⟨UsLaw.Cfr.T13.«s113.110», "a", some 0⟩], quote := "Federal agencies must ensure that applications" },
-        { kind := .effect, who := "assurance of compliance", what := "deemed not satisfactory if applicant fails to commit to remedial action", refs := [⟨UsLaw.Cfr.T13.«s113.110», "a", some 0⟩], quote := "assurance of compliance with these Title" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s113.115», "b/1", some 2⟩, rules := [{ kind := .effect, who := "assurance", what := "obligates recipient or transferee while real property provides education program", cond := ["assistance extended to provide real property"], quote := "such assurance shall obligate the recipient" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s113.115», "b/2", some 3⟩, rules := [{ kind := .effect, who := "assurance", what := "obligates recipient while retaining ownership or possession of personal property", cond := ["assistance extended to provide personal property"], quote := "such assurance shall obligate the recipient" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s113.115», "b/3", some 4⟩, rules := [{ kind := .effect, who := "assurance", what := "obligates recipient for period during which assistance is extended", exc := ["assistance provides real or personal property"], quote := "such assurance shall obligate the recipient" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s113.115», "c/1", some 6⟩, rules := [{ kind := .duty, who := "applicant or recipient", what := "include in assurance statement of compliance with nondiscrimination statutes", refs := [⟨UsLaw.Cfr.T13.«s113.115», "a", some 0⟩], quote := "shall include that the applicant or" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s113.115», "c/2", some 7⟩, rules := [{ kind := .power, who := "designated agency official", what := "specify extent assurances are required of subgrantees, contractors, or successors", refs := [⟨UsLaw.Cfr.T13.«s113.115», "a", some 0⟩], quote := "designated agency official will specify the" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 6, some 7] }
-
-noncomputable def c_s113_120 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s113.120»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s113.120», "", none⟩, rules := [{ kind := .effect, who := "transferor and transferee", what := "deemed recipients subject to 13 CFR 113.205 through 113.235(a)", cond := ["property transferred without properly accounting for Federal share"], refs := [⟨UsLaw.Cfr.T13.«s113.205», "", none⟩, ⟨UsLaw.Cfr.T13.«s113.235», "a", some 0⟩], quote := "both the transferor and the transferee" }] }],
-    worded := [none] }
-
-noncomputable def all : List Coverage := [c_s108_420, c_s108_430, c_s108_440, c_s108_450, c_s108_460, c_s108_470, c_s108_50, c_s108_500, c_s108_502, c_s108_503, c_s108_504, c_s108_506, c_s108_507, c_s108_509, c_s108_510, c_s108_520, c_s108_530, c_s108_550, c_s108_585, c_s108_600, c_s108_610, c_s108_620, c_s108_630, c_s108_640, c_s108_650, c_s108_660, c_s108_680, c_s108_690, c_s108_691, c_s108_692, c_s108_700, c_s108_710, c_s108_720, c_s108_730, c_s108_740, c_s108_760, c_s108_800, c_s108_820, c_s108_825, c_s108_885, c_s108_900, c_p112_app_Appendix_A_to_Part_112, c_p113_app_Appendix_A_to_Subpart_A_of_Part_113, c_p117_app_Appendix_A_to_Part_11_1, c_s108_1120, c_s108_1130, c_s108_1140, c_s108_1150, c_s108_1200, c_s108_1220, c_s108_1230, c_s108_1240, c_s108_1600, c_s108_1610, c_s108_1620, c_s108_1630, c_s108_1640, c_s108_1700, c_s108_1710, c_s108_1720, c_s108_1810, c_s108_1830, c_s108_1840, c_s108_1900, c_s108_1910, c_s108_1920, c_s108_1930, c_s108_1940, c_s108_2000, c_s108_2001, c_s108_2002, c_s108_2003, c_s108_2004, c_s108_2005, c_s108_2006, c_s108_2007, c_s108_2010, c_s108_2020, c_s108_2030, c_s108_2040, c_s109_10, c_s109_100, c_s109_15, c_s109_20, c_s109_300, c_s109_310, c_s109_320, c_s109_330, c_s109_340, c_s109_350, c_s109_360, c_s109_400, c_s109_410, c_s109_420, c_s109_430, c_s109_440, c_s109_450, c_s109_460, c_s109_500, c_s109_510, c_s109_520, c_s109_530, c_s112_1, c_s112_10, c_s112_11, c_s112_12, c_s112_2, c_s112_3, c_s112_4, c_s112_5, c_s112_6, c_s112_7, c_s112_8, c_s112_9, c_s113_1, c_s113_100, c_s113_105, c_s113_110, c_s113_115, c_s113_120]
+noncomputable def all : List Coverage := [c_s108_1640, c_s108_1700, c_s108_1710, c_s108_1720, c_s108_1810, c_s108_1830, c_s108_1840, c_s108_1900, c_s108_1910, c_s108_1920, c_s108_1930, c_s108_1940, c_s108_20, c_s108_200, c_s108_2000, c_s108_2001, c_s108_2002, c_s108_2003, c_s108_2004, c_s108_2005, c_s108_2006, c_s108_2007, c_s108_2010, c_s108_2020, c_s108_2030, c_s108_2040, c_s108_210, c_s108_230, c_s108_30, c_s108_300, c_s108_310, c_s108_320, c_s108_330, c_s108_340, c_s108_350, c_s108_360, c_s108_370, c_s108_380, c_s108_40, c_s108_400, c_s108_410, c_s108_420, c_s108_430, c_s108_440, c_s108_450, c_s108_460, c_s108_470, c_s108_50, c_s108_500, c_s108_502, c_s108_503, c_s108_504, c_s108_506, c_s108_507, c_s108_509, c_s108_510, c_s108_520, c_s108_530, c_s108_550, c_s108_585, c_s108_600, c_s108_610, c_s108_620, c_s108_630, c_s108_640, c_s108_650, c_s108_660, c_s108_680, c_s108_690, c_s108_691, c_s108_692, c_s108_700, c_s108_710, c_s108_720, c_s108_730, c_s108_740, c_s108_760, c_s108_800, c_s108_820, c_s108_825, c_s108_885, c_s108_900, c_s109_10, c_s109_100, c_s109_15, c_s109_20, c_s109_300, c_s109_310, c_s109_320, c_s109_330, c_s109_340, c_s109_350, c_s109_360, c_s109_400, c_s109_410, c_s109_420, c_s109_430, c_s109_440, c_s109_450, c_s109_460, c_s109_500, c_s109_510, c_s109_520, c_s109_530, c_s112_1, c_s112_10, c_s112_11, c_s112_12, c_s112_2, c_s112_3, c_s112_4, c_s112_5, c_s112_6, c_s112_7, c_s112_8, c_s112_9, c_s113_1, c_s113_100, c_s113_105, c_s113_110]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s108_420, c_s108_430, c_s108_440, c_s108_450, c_s108_460, c_s108_470, c_s108_50, c_s108_500, c_s108_502, c_s108_503, c_s108_504, c_s108_506, c_s108_507, c_s108_509, c_s108_510, c_s108_520, c_s108_530, c_s108_550, c_s108_585, c_s108_600, c_s108_610, c_s108_620, c_s108_630, c_s108_640, c_s108_650, c_s108_660, c_s108_680, c_s108_690, c_s108_691, c_s108_692, c_s108_700, c_s108_710, c_s108_720, c_s108_730, c_s108_740, c_s108_760, c_s108_800, c_s108_820, c_s108_825, c_s108_885, c_s108_900, c_p112_app_Appendix_A_to_Part_112, c_p113_app_Appendix_A_to_Subpart_A_of_Part_113, c_p117_app_Appendix_A_to_Part_11_1, c_s108_1120, c_s108_1130, c_s108_1140, c_s108_1150, c_s108_1200, c_s108_1220, c_s108_1230].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s108_1240, c_s108_1600, c_s108_1610, c_s108_1620, c_s108_1630, c_s108_1640, c_s108_1700, c_s108_1710, c_s108_1720, c_s108_1810, c_s108_1830, c_s108_1840, c_s108_1900, c_s108_1910, c_s108_1920, c_s108_1930, c_s108_1940, c_s108_2000, c_s108_2001, c_s108_2002, c_s108_2003, c_s108_2004, c_s108_2005, c_s108_2006, c_s108_2007, c_s108_2010, c_s108_2020, c_s108_2030, c_s108_2040, c_s109_10, c_s109_100, c_s109_15, c_s109_20, c_s109_300, c_s109_310, c_s109_320, c_s109_330, c_s109_340, c_s109_350, c_s109_360, c_s109_400, c_s109_410, c_s109_420, c_s109_430, c_s109_440, c_s109_450, c_s109_460, c_s109_500, c_s109_510, c_s109_520, c_s109_530, c_s112_1, c_s112_10].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s112_11, c_s112_12, c_s112_2, c_s112_3, c_s112_4, c_s112_5, c_s112_6, c_s112_7, c_s112_8, c_s112_9, c_s113_1, c_s113_100, c_s113_105, c_s113_110, c_s113_115, c_s113_120].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s108_1640, c_s108_1700, c_s108_1710, c_s108_1720, c_s108_1810, c_s108_1830, c_s108_1840, c_s108_1900, c_s108_1910, c_s108_1920, c_s108_1930, c_s108_1940, c_s108_20, c_s108_200, c_s108_2000, c_s108_2001, c_s108_2002, c_s108_2003, c_s108_2004, c_s108_2005, c_s108_2006, c_s108_2007, c_s108_2010, c_s108_2020, c_s108_2030, c_s108_2040, c_s108_210, c_s108_230, c_s108_30, c_s108_300, c_s108_310, c_s108_320, c_s108_330, c_s108_340, c_s108_350, c_s108_360, c_s108_370, c_s108_380, c_s108_40, c_s108_400, c_s108_410, c_s108_420, c_s108_430, c_s108_440, c_s108_450, c_s108_460, c_s108_470, c_s108_50, c_s108_500, c_s108_502, c_s108_503, c_s108_504, c_s108_506, c_s108_507, c_s108_509, c_s108_510, c_s108_520].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s108_530, c_s108_550, c_s108_585, c_s108_600, c_s108_610, c_s108_620, c_s108_630, c_s108_640, c_s108_650, c_s108_660, c_s108_680, c_s108_690, c_s108_691, c_s108_692, c_s108_700, c_s108_710, c_s108_720, c_s108_730, c_s108_740, c_s108_760, c_s108_800, c_s108_820, c_s108_825, c_s108_885, c_s108_900, c_s109_10, c_s109_100, c_s109_15, c_s109_20, c_s109_300, c_s109_310, c_s109_320, c_s109_330, c_s109_340, c_s109_350, c_s109_360, c_s109_400, c_s109_410, c_s109_420, c_s109_430, c_s109_440, c_s109_450, c_s109_460, c_s109_500, c_s109_510, c_s109_520].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s109_530, c_s112_1, c_s112_10, c_s112_11, c_s112_12, c_s112_2, c_s112_3, c_s112_4, c_s112_5, c_s112_6, c_s112_7, c_s112_8, c_s112_9, c_s113_1, c_s113_100, c_s113_105, c_s113_110].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T13.N2

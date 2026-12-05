@@ -7,10 +7,10 @@ import UsLaw.Cfr.T30.S12
 import UsLaw.Cfr.T30.S13
 import UsLaw.Cfr.T30.S14
 import UsLaw.Cfr.T30.S15
-import UsLaw.Cfr.T30.S18
-import UsLaw.Cfr.T30.S19
+import UsLaw.Cfr.T30.S16
 import UsLaw.Cfr.T30.S2
 import UsLaw.Cfr.T30.S3
+import UsLaw.Cfr.T30.S4
 import UsLaw.Cfr.T30.S5
 import UsLaw.Cfr.T30.S6
 import UsLaw.Cfr.T30.S7
@@ -50,8 +50,8 @@ noncomputable def f_0da2098eebcb : Fault := { id := "0da2098eebcb", kind := .typ
 noncomputable def f_555f12c4ce33 : Fault := { id := "555f12c4ce33", kind := .typo, site := ⟨UsLaw.Cfr.T30.«s250.1715», "b/2", some 3⟩, words := "require you to tests other plug(s).", evidence := .reading "require you to tests other plug(s)." "Typo 'to tests' should be 'to test'.", note := "Typo 'to tests' should be 'to test'." }
 /-- /us/cfr/t30/s250.198/d: The URL 'www./webstore.ansi.org/' contains an erroneous slash after 'www.'. -/
 noncomputable def f_2c72e2b24d61 : Fault := { id := "2c72e2b24d61", kind := .typo, site := ⟨UsLaw.Cfr.T30.«s250.198», "d", some 14⟩, words := "website: www./webstore.ansi.org/:", evidence := .reading "website: www./webstore.ansi.org/:" "The URL 'www./webstore.ansi.org/' contains an erroneous slash after 'www.'.", note := "The URL 'www./webstore.ansi.org/' contains an erroneous slash after 'www.'." }
-/-- /us/cfr/t30/s250.198/ii/H: A semicolon is missing between 'reaffirmed September 2021' and 'into § 250.1202(a)'. -/
-noncomputable def f_6e64d42409ef : Fault := { id := "6e64d42409ef", kind := .typo, site := ⟨UsLaw.Cfr.T30.«s250.198», "ii/H", some 28⟩, words := "reaffirmed September 2021 into § 250.1202(a)", evidence := .reading "reaffirmed September 2021 into § 250.1202(a)" "A semicolon is missing between 'reaffirmed September 2021' and 'into § 250.1202(a)'.", note := "A semicolon is missing between 'reaffirmed September 2021' and 'into § 250.1202(a)'." }
+/-- /us/cfr/t30/s250.198/e/1/iv/H: A semicolon is missing between 'reaffirmed September 2021' and 'into § 250.1202(a)'. -/
+noncomputable def f_6e64d42409ef : Fault := { id := "6e64d42409ef", kind := .typo, site := ⟨UsLaw.Cfr.T30.«s250.198», "e/1/iv/H", some 37⟩, words := "reaffirmed September 2021 into § 250.1202(a)", evidence := .reading "reaffirmed September 2021 into § 250.1202(a)" "A semicolon is missing between 'reaffirmed September 2021' and 'into § 250.1202(a)'.", note := "A semicolon is missing between 'reaffirmed September 2021' and 'into § 250.1202(a)'." }
 /-- /us/cfr/t30/s250.199/b: Duplicated word 'parts' in 'parts 30 CFR Parts 251, 252'. -/
 noncomputable def f_9331298386d2 : Fault := { id := "9331298386d2", kind := .typo, site := ⟨UsLaw.Cfr.T30.«s250.199», "b", some 1⟩, words := "parts 30 CFR Parts 251, 252", evidence := .reading "parts 30 CFR Parts 251, 252" "Duplicated word 'parts' in 'parts 30 CFR Parts 251, 252'.", note := "Duplicated word 'parts' in 'parts 30 CFR Parts 251, 252'." }
 /-- /us/cfr/t30/s250.228/a/5/ii: 'tew' is a typographical error for 'new' in 'tew or unusual technology failure'. -/
@@ -62,8 +62,8 @@ noncomputable def f_d963f5dedf80 : Fault := { id := "d963f5dedf80", kind := .typ
 noncomputable def f_8b8fbc354c28 : Fault := { id := "8b8fbc354c28", kind := .typo, site := ⟨UsLaw.Cfr.T30.«s250.465», "a", some 0⟩, words := "In all cases, or you must meet", evidence := .reading "In all cases, or you must meet" "Extraneous 'or' in 'In all cases, or you must meet' breaks the sentence's grammar.", note := "Extraneous 'or' in 'In all cases, or you must meet' breaks the sentence's grammar." }
 /-- /us/cfr/t30/s250.490/c/1: Missing opening quotation mark before 'H2S present,'. -/
 noncomputable def f_42c43dc7e0f4 : Fault := { id := "42c43dc7e0f4", kind := .typo, site := ⟨UsLaw.Cfr.T30.«s250.490», "c/1", some 7⟩, words := "Classifications are “H2S absent,” H2S present,”", evidence := .reading "Classifications are “H2S absent,” H2S present,”" "Missing opening quotation mark before 'H2S present,'.", note := "Missing opening quotation mark before 'H2S present,'." }
-/-- /us/cfr/t30/s250.490/ii/F/m/3: Typo 'in over 20 ppm' instead of 'is over 20 ppm'. -/
-noncomputable def f_3090309f8121 : Fault := { id := "3090309f8121", kind := .typo, site := ⟨UsLaw.Cfr.T30.«s250.490», "ii/F/m/3", some 91⟩, words := "detected by air sensors in over 20 ppm", evidence := .reading "detected by air sensors in over 20 ppm" "Typo 'in over 20 ppm' instead of 'is over 20 ppm'.", note := "Typo 'in over 20 ppm' instead of 'is over 20 ppm'." }
+/-- /us/cfr/t30/s250.490/m/3: Typo 'in over 20 ppm' instead of 'is over 20 ppm'. -/
+noncomputable def f_3090309f8121 : Fault := { id := "3090309f8121", kind := .typo, site := ⟨UsLaw.Cfr.T30.«s250.490», "m/3", some 163⟩, words := "detected by air sensors in over 20 ppm", evidence := .reading "detected by air sensors in over 20 ppm" "Typo 'in over 20 ppm' instead of 'is over 20 ppm'.", note := "Typo 'in over 20 ppm' instead of 'is over 20 ppm'." }
 /-- /us/cfr/t30/s250.614/b: 'hold' is an obvious typographical error for 'hole', which is used throughout the rest of the section. -/
 noncomputable def f_d249b2ca464d : Fault := { id := "d249b2ca464d", kind := .typo, site := ⟨UsLaw.Cfr.T30.«s250.614», "b", some 1⟩, words := "required to fill the hold", evidence := .reading "required to fill the hold" "'hold' is an obvious typographical error for 'hole', which is used throughout the rest of the section.", note := "'hold' is an obvious typographical error for 'hole', which is used throughout the rest of the section." }
 /-- /us/cfr/t30/s250.737/a/4/iv: Citation '(a)(4)(i)(iii)' omits a connector such as 'through' between paragraphs (i) and (iii). -/
@@ -206,8 +206,8 @@ noncomputable def f_112f44b96fcd : Fault := { id := "112f44b96fcd", kind := .typ
 noncomputable def f_3b42c1d0b99e : Fault := { id := "3b42c1d0b99e", kind := .typo, site := ⟨UsLaw.Cfr.T30.«s780.21», "h", some 24⟩, words := "address and potential adverse", evidence := .reading "address and potential adverse" "\"address and potential adverse\" is a typo for \"address any potential adverse\".", note := "\"address and potential adverse\" is a typo for \"address any potential adverse\"." }
 /-- /us/cfr/t30/s780.23/b: "relationship of the proposed use of existing" is a typo for "to existing". -/
 noncomputable def f_9af8f40677ef : Fault := { id := "9af8f40677ef", kind := .typo, site := ⟨UsLaw.Cfr.T30.«s780.23», "b", some 5⟩, words := "proposed use of existing land", evidence := .reading "proposed use of existing land" "\"relationship of the proposed use of existing\" is a typo for \"to existing\".", note := "\"relationship of the proposed use of existing\" is a typo for \"to existing\"." }
-/-- /us/cfr/t30/s780.25/ii: The text says 'size of other criteria' instead of 'size or other criteria', as used elsewhere in the section. -/
-noncomputable def f_f982b8d8c6a6 : Fault := { id := "f982b8d8c6a6", kind := .typo, site := ⟨UsLaw.Cfr.T30.«s780.25», "ii", some 2⟩, words := "size of other criteria of the Mine Safety", evidence := .reading "size of other criteria of the Mine Safety" "The text says 'size of other criteria' instead of 'size or other criteria', as used elsewhere in the section.", note := "The text says 'size of other criteria' instead of 'size or other criteria', as used elsewhere in the section." }
+/-- /us/cfr/t30/s780.25/a/1: The text says 'size of other criteria' instead of 'size or other criteria', as used elsewhere in the section. -/
+noncomputable def f_f982b8d8c6a6 : Fault := { id := "f982b8d8c6a6", kind := .typo, site := ⟨UsLaw.Cfr.T30.«s780.25», "a/1", some 1⟩, words := "size of other criteria of the Mine Safety", evidence := .reading "size of other criteria of the Mine Safety" "The text says 'size of other criteria' instead of 'size or other criteria', as used elsewhere in the section.", note := "The text says 'size of other criteria' instead of 'size or other criteria', as used elsewhere in the section." }
 /-- /us/cfr/t30/s784.16/c/2: "meeting the size of other criteria" is a typo for "size or other criteria". -/
 noncomputable def f_e3336e8ec16b : Fault := { id := "e3336e8ec16b", kind := .typo, site := ⟨UsLaw.Cfr.T30.«s784.16», "c/2", some 20⟩, words := "meeting the size of other criteria", evidence := .reading "meeting the size of other criteria" "\"meeting the size of other criteria\" is a typo for \"size or other criteria\".", note := "\"meeting the size of other criteria\" is a typo for \"size or other criteria\"." }
 /-- /us/cfr/t30/s784.22/b/3/iii: Uses 'pyrite sulfur' instead of 'pyritic sulfur', which is used earlier in the same clause and in paragraph (b)(2)(iii). -/

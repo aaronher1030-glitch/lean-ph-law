@@ -1,24 +1,11 @@
 import UsLaw.Kernel.Fault
+import UsLaw.Cfr.T40.A1
+import UsLaw.Cfr.T40.A2
+import UsLaw.Cfr.T40.A3
+import UsLaw.Cfr.T40.A4
 import UsLaw.Cfr.T40.S0
-import UsLaw.Cfr.T40.S22
-import UsLaw.Cfr.T40.S26
-import UsLaw.Cfr.T40.S27
-import UsLaw.Cfr.T40.S28
-import UsLaw.Cfr.T40.S29
-import UsLaw.Cfr.T40.S30
-import UsLaw.Cfr.T40.S31
-import UsLaw.Cfr.T40.S32
-import UsLaw.Cfr.T40.S33
-import UsLaw.Cfr.T40.S35
-import UsLaw.Cfr.T40.S36
-import UsLaw.Cfr.T40.S37
-import UsLaw.Cfr.T40.S40
-import UsLaw.Cfr.T40.S41
-import UsLaw.Cfr.T40.S80
-import UsLaw.Cfr.T40.S81
-import UsLaw.Cfr.T40.S82
-import UsLaw.Cfr.T40.S83
-import UsLaw.Cfr.T40.S84
+import UsLaw.Cfr.T40.S1
+import UsLaw.Cfr.T40.S2
 
 namespace UsLaw.Faults.Cfr.Typo.F58
 open UsLaw
@@ -124,7 +111,7 @@ noncomputable def f_e0a984c91342 : Fault := { id := "e0a984c91342", kind := .typ
 /-- /us/cfr/t40/s1033.250/b/3/iv: The sentence duplicates 'the date and purpose of each test' and repeats 'part' in 'part 40 CFR part 1065'. -/
 noncomputable def f_088e3ad88f6b : Fault := { id := "088e3ad88f6b", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s1033.250», "b/3/iv", some 10⟩, words := "part 40 CFR part 1065, and the date and purpose of each test.", evidence := .reading "part 40 CFR part 1065, and the date and purpose of each test." "The sentence duplicates 'the date and purpose of each test' and repeats 'part' in 'part 40 CFR part 1065'.", note := "The sentence duplicates 'the date and purpose of each test' and repeats 'part' in 'part 40 CFR part 1065'." }
 /-- /us/cfr/t40/s1033.340/j: Inverted word order 'as may we allow' instead of 'as we may allow'. -/
-noncomputable def f_a44c8d9b89f3 : Fault := { id := "a44c8d9b89f3", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s1033.340», "j", some 23⟩, words := "period as may we allow)", evidence := .reading "period as may we allow)" "Inverted word order 'as may we allow' instead of 'as we may allow'.", note := "Inverted word order 'as may we allow' instead of 'as we may allow'." }
+noncomputable def f_a44c8d9b89f3 : Fault := { id := "a44c8d9b89f3", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s1033.340», "j", some 25⟩, words := "period as may we allow)", evidence := .reading "period as may we allow)" "Inverted word order 'as may we allow' instead of 'as we may allow'.", note := "Inverted word order 'as may we allow' instead of 'as we may allow'." }
 /-- /us/cfr/t40/s1033.515/c/2/i: The phrase 'within 5 seconds of the minimum sampling time for the test mode is reached' is ungrammatical. -/
 noncomputable def f_6a376539905a : Fault := { id := "6a376539905a", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s1033.515», "c/2/i", some 5⟩, words := "sampling time for the test mode is reached", evidence := .reading "sampling time for the test mode is reached" "The phrase 'within 5 seconds of the minimum sampling time for the test mode is reached' is ungrammatical.", note := "The phrase 'within 5 seconds of the minimum sampling time for the test mode is reached' is ungrammatical." }
 /-- /us/cfr/t40/s1033.520/e/2: The phrase 'within 5 seconds of the sampling time for the test mode is reached' is ungrammatical. -/
@@ -138,7 +125,7 @@ noncomputable def f_bc93624517e6 : Fault := { id := "bc93624517e6", kind := .typ
 /-- /us/cfr/t40/s1036.115/h/4: Missing preposition 'to' in 'due abnormal conditions'. -/
 noncomputable def f_d8f25e385d5a : Fault := { id := "d8f25e385d5a", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s1036.115», "h/4", some 22⟩, words := "or power due abnormal conditions", evidence := .reading "or power due abnormal conditions" "Missing preposition 'to' in 'due abnormal conditions'.", note := "Missing preposition 'to' in 'due abnormal conditions'." }
 /-- /us/cfr/t40/s1036.150/k/1: 'Engine must be certified' is missing the plural 's' (or an article). -/
-noncomputable def f_a30d3ad5bc04 : Fault := { id := "a30d3ad5bc04", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s1036.150», "k/1", some 16⟩, words := "Engine must be certified in separate engine families", evidence := .reading "Engine must be certified in separate engine families" "'Engine must be certified' is missing the plural 's' (or an article).", note := "'Engine must be certified' is missing the plural 's' (or an article)." }
+noncomputable def f_a30d3ad5bc04 : Fault := { id := "a30d3ad5bc04", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s1036.150», "k/1", some 19⟩, words := "Engine must be certified in separate engine families", evidence := .reading "Engine must be certified in separate engine families" "'Engine must be certified' is missing the plural 's' (or an article).", note := "'Engine must be certified' is missing the plural 's' (or an article)." }
 /-- /us/cfr/t40/s1036.230/f/3: Typographical error: 'for with' should read 'for which'. -/
 noncomputable def f_845ecee4130c : Fault := { id := "845ecee4130c", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s1036.230», "f/3", some 17⟩, words := "engines for with the powertrain maps", evidence := .reading "engines for with the powertrain maps" "Typographical error: 'for with' should read 'for which'.", note := "Typographical error: 'for with' should read 'for which'." }
 /-- /us/cfr/t40/s1036.231/e: Extraneous doubled preposition 'under in' before 'paragraph (b)'. -/
@@ -194,7 +181,7 @@ noncomputable def f_7be40e82d86a : Fault := { id := "7be40e82d86a", kind := .typ
 /-- /us/cfr/t40/s1045.115/d: Typo 'your' instead of 'you' in 'If your rely on an altitude kit'. -/
 noncomputable def f_7131a3307a24 : Fault := { id := "7131a3307a24", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s1045.115», "d", some 3⟩, words := "If your rely on an altitude kit", evidence := .reading "If your rely on an altitude kit" "Typo 'your' instead of 'you' in 'If your rely on an altitude kit'.", note := "Typo 'your' instead of 'you' in 'If your rely on an altitude kit'." }
 /-- /us/cfr/t40/s1045.145/o: Missing the preposition 'of' in 'under the provisions § 1045.660'. -/
-noncomputable def f_4d607ea13882 : Fault := { id := "4d607ea13882", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s1045.145», "o", some 4⟩, words := "under the provisions § 1045.660.", evidence := .reading "under the provisions § 1045.660." "Missing the preposition 'of' in 'under the provisions § 1045.660'.", note := "Missing the preposition 'of' in 'under the provisions § 1045.660'." }
+noncomputable def f_4d607ea13882 : Fault := { id := "4d607ea13882", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s1045.145», "o", some 1009⟩, words := "under the provisions § 1045.660.", evidence := .reading "under the provisions § 1045.660." "Missing the preposition 'of' in 'under the provisions § 1045.660'.", note := "Missing the preposition 'of' in 'under the provisions § 1045.660'." }
 /-- /us/cfr/t40/s1045.250/b/3/iv: The text erroneously duplicates the word 'part' in 'part 40 CFR part 1065'. -/
 noncomputable def f_ed6c3d0ee0db : Fault := { id := "ed6c3d0ee0db", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s1045.250», "b/3/iv", some 11⟩, words := "part 40 CFR part 1065", evidence := .reading "part 40 CFR part 1065" "The text erroneously duplicates the word 'part' in 'part 40 CFR part 1065'.", note := "The text erroneously duplicates the word 'part' in 'part 40 CFR part 1065'." }
 /-- /us/cfr/t40/s1045.515/c/2/i: The phrase 'one of following criteria are true' omits 'the' and pairs singular 'one' with plural 'are'. -/

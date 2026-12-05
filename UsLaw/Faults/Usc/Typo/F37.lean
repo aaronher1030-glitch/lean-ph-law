@@ -2,8 +2,8 @@ import UsLaw.Kernel.Fault
 import UsLaw.Usc.T34.S1
 import UsLaw.Usc.T34.S2
 import UsLaw.Usc.T35.S0
-import UsLaw.Usc.T36.S0
 import UsLaw.Usc.T36.S1
+import UsLaw.Usc.T36.S3
 import UsLaw.Usc.T37.S0
 import UsLaw.Usc.T38.S0
 import UsLaw.Usc.T38.S1

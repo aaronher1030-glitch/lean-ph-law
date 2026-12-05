@@ -1,1120 +1,1232 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Cfr.T30.S0
+import UsLaw.Cfr.T2.S1
+import UsLaw.Cfr.T2.S2
+import UsLaw.Cfr.T30.S11
+import UsLaw.Cfr.T30.S2
+import UsLaw.Cfr.T30.S4
 import UsLaw.Cfr.T30.S5
 import UsLaw.Cfr.T30.S6
+import UsLaw.Cfr.T30.S7
+import UsLaw.Usc.T16.S1
+import UsLaw.Usc.T18.S0
+import UsLaw.Usc.T18.S1
+import UsLaw.Usc.T30.S0
+import UsLaw.Usc.T42.S27
+import UsLaw.Usc.T43.S0
+import UsLaw.Usc.T43.S1
 
 namespace UsLaw.Rules.Cfr.T30.N40
 open UsLaw
 
-noncomputable def c_s75_512 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.512»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.512», "", none⟩, rules := [{ kind := .duty, who := "qualified person", what := "frequently examine, test, and properly maintain all electric equipment", quote := "All electric equipment shall be frequently examined" },
-        { kind := .duty, who := "operator", what := "remove electric equipment with potentially dangerous condition from service", when := "potentially dangerous condition is found", quote := "such equipment shall be removed from service" },
-        { kind := .duty, who := "operator", what := "keep examination record and make available to Secretary and miners", quote := "record of such examinations shall be kept" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_512_1 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.512-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.512-1», "", none⟩, rules := [{ kind := .definition, who := "qualified person", what := "individual meeting requirements of § 75.153", refs := [⟨UsLaw.Cfr.T30.«s75.153», "", none⟩, ⟨UsLaw.Cfr.T30.«s75.512», "", none⟩], quote := "individual must meet the requirements of § 75.153" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_512_2 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.512-2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.512-2», "", none⟩, rules := [{ kind := .duty, who := "qualified person", what := "make examinations and tests under § 75.512 at least weekly", when := "at least weekly", refs := [⟨UsLaw.Cfr.T30.«s75.512», "", none⟩], quote := "examinations and tests required by § 75.512" },
-        { kind := .duty, who := "qualified person", what := "examine permissible equipment to verify permissible condition", quote := "Permissible equipment shall be examined to see" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_513 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.513»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.513», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "ensure conductors have sufficient size, capacity, and heat-resistant construction", quote := "All electric conductors shall be sufficient in" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_513_1 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.513-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.513-1», "", none⟩, rules := [{ kind := .effect, who := "electric conductor", what := "insufficient size if smaller than National Electric Code 1968", refs := [⟨UsLaw.Cfr.T30.«s75.513», "", none⟩], quote := "not of sufficient size to have adequate" },
-        { kind := .duty, who := "operator", what := "ensure permissible equipment and trailing cables meet Bureau schedules", quote := "trailing cables that are required to be" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_514 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.514»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.514», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "ensure conductor connections or splices are efficient with suitable connectors", quote := "connections or splices in conductors shall be" },
-        { kind := .duty, who := "operator", what := "reinsulate wire connections or splices to equal original protection", quote := "shall be reinsulated at least to the" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_515 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.515»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.515», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "route cables into metal frames only through proper fittings", quote := "Cables shall enter metal frames of motors" },
-        { kind := .duty, who := "operator", what := "substantially bush frame pass-through holes with insulated bushings", when := "insulated wires other than cables pass through", quote := "holes shall be substantially bushed with insulated" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_516 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.516»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.516», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "support power wires on well-insulated insulators without combustible contact", exc := ["trailing cables, high-voltage cables, or ground/return wires"], quote := "All power wires (except trailing cables on" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_516_1 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.516-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.516-1», "", none⟩, rules := [{ kind := .definition, who := "well-insulated insulators", what := "well-installed insulators", refs := [⟨UsLaw.Cfr.T30.«s75.516», "", none⟩], quote := "Well-insulated insulators is interpreted to mean well-installed" },
-        { kind := .permission, who := "operator", what := "use insulated J-hooks to suspend cables for temporary or permanent installation", amt := "<= 6 months for power cables", quote := "Insulated J-hooks may be used to" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_516_2 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.516-2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.516-2», "a", some 0⟩, rules := [{ kind := .duty, who := "coal mine operator", what := "support communication wires on insulated hangers or J-hooks", quote := "supported on insulated hangers or insulated" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.516-2», "b", some 1⟩, rules := [{ kind := .duty, who := "coal mine operator", what := "insulate and support or protect communication cables", refs := [⟨UsLaw.Cfr.T30.«s75.517-1», "", none⟩], quote := "insulated as required by § 75.517-1" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.516-2», "c", some 2⟩, rules := [{ kind := .duty, who := "coal mine operator", what := "install communication wires and cables opposite trolley wires in track entries", exc := ["cable buried under paragraph (b)"], scope := "track entries", refs := [⟨UsLaw.Cfr.T30.«s75.516-2», "b", some 1⟩], quote := "installed on the side of the" },
-        { kind := .duty, who := "coal mine operator", what := "provide additional insulation where communication circuits cross power conductors", quote := "Additional insulation shall be provided for" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.516-2», "d", some 3⟩, rules := [{ kind := .definition, who := "communication cable", what := "two or more insulated conductors covered by abrasion-resistant covering", quote := "communication cable means two or more" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s75_517 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.517»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.517», "", none⟩, rules := [{ kind := .duty, who := "coal mine operator", what := "adequately insulate and fully protect power wires and cables", exc := ["trolley wires, trolley feeder wires, bare signal wires"], quote := "insulated adequately and fully protected." }] }],
-    worded := [none] }
-
-noncomputable def c_s75_517_1 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.517-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.517-1», "", none⟩, rules := [{ kind := .duty, who := "coal mine operator", what := "provide insulation with dielectric strength at least circuit voltage", when := "installed on or after March 30, 1970", quote := "insulation with a dielectric strength at" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_517_2 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.517-2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.517-2», "a", some 0⟩, rules := [{ kind := .duty, who := "coal mine operator", what := "file bare power wire insulation plans with District Manager", when := "on or before December 31, 1970", quote := "plans for the insulation of existing" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.517-2», "b", some 1⟩, rules := [{ kind := .duty, who := "District Manager", what := "notify operator in writing of approval or required revisions", quote := "notify the operator in writing of" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.517-2», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.517-2», "c/1", some 3⟩, rules := [{ kind := .duty, who := "coal mine operator", what := "include company, mine, and official details in plan", quote := "Name and address of the company" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.517-2», "c/2", some 4⟩, rules := [{ kind := .duty, who := "coal mine operator", what := "include map of power wires and cables requiring insulation", quote := "Map or diagram indicating location of" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.517-2», "c/3", some 5⟩, rules := [{ kind := .duty, who := "coal mine operator", what := "include total length of bare power wires requiring insulation", quote := "Total length of bare power wires" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.517-2», "c/4", some 6⟩, rules := [{ kind := .duty, who := "coal mine operator", what := "include schedule for replacement or insulation in plan", quote := "Schedule for the replacement or insulation" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.517-2», "c/5", some 7⟩, rules := [{ kind := .duty, who := "coal mine operator", what := "include type of insulation and voltage rating in plan", quote := "Type of insulation to be used" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.517-2», "d", some 8⟩, rules := [{ kind := .duty, who := "District Manager", what := "follow criteria in approving insulation plans", quote := "guided by the following criteria in" },
-        { kind := .power, who := "District Manager", what := "approve non-conforming insulation providing equivalent protection", quote := "may be approved provided the operator" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.517-2», "d/1", some 9⟩, rules := [{ kind := .duty, who := "coal mine operator", what := "provide insulation adequate for applied circuit voltage", quote := "adequate for the applied voltage of" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.517-2», "d/2", some 10⟩, rules := [{ kind := .duty, who := "coal mine operator", what := "ensure tubing dielectric strength equals circuit voltage and seal joints", cond := ["tubing is used for insulation"], quote := "dielectric strength at least equal to" },
-        { kind := .permission, who := "coal mine operator", what := "seal butt ends with moisture resistant insulating tape", cond := ["tubing is used for insulation"], quote := "butt ends may be sealed with" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.517-2», "d/3", some 11⟩, rules := [{ kind := .duty, who := "coal mine operator", what := "apply self-adhesive moisture resistant tape half-lapped meeting circuit voltage", cond := ["tape is used for insulation"], quote := "applied half-lapped and one thickness of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s75_518 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.518»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.518», "", none⟩, rules := [{ kind := .duty, who := "coal mine operator", what := "install automatic circuit-breakers or fuses protecting against overload and shorts", quote := "Automatic circuit-breaking devices or fuses of" },
-        { kind := .duty, who := "coal mine operator", what := "provide three-phase motors with overload protection deenergizing all phases", quote := "Three-phase motors on all electric equipment" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_518_1 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.518-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.518-1», "", none⟩, rules := [{ kind := .effect, who := "non-conforming device", what := "fails short circuit and overload protection requirements of § 75.518", exc := ["conforms to National Electric Code, 1968"], refs := [⟨UsLaw.Cfr.T30.«s75.518», "", none⟩], quote := "does not meet the requirement of" },
-        { kind := .duty, who := "coal mine operator", what := "comply with Bureau of Mines schedules for permissible equipment", scope := "electric face equipment and trailing cables", quote := "must meet the requirements of the" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_518_2 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.518-2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.518-2», "", none⟩, rules := [{ kind := .exemption, who := "coal mine operator", what := "omit separate short circuit or overload protection for incandescent lamps", cond := ["not touching combustibles", "powered from DC/trolley", "within 8 feet"], amt := "<= 8 feet", quote := "need not be provided with separate" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_519 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.519»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.519», "", none⟩, rules := [{ kind := .duty, who := "coal mine operator", what := "install underground disconnecting switches within 500 feet of mine entries", amt := "<= 500 feet", scope := "main power circuits", quote := "disconnecting switches shall be installed underground" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_519_1 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.519-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.519-1», "", none⟩, rules := [{ kind := .duty, who := "coal mine operator", what := "install surface disconnecting switch within 500 feet of entry", amt := "<= 500 feet", scope := "main power circuits", refs := [⟨UsLaw.Cfr.T30.«s75.519», "", none⟩], quote := "switch be installed on the surface" },
-        { kind := .duty, who := "coal mine operator", what := "install underground disconnecting switch within 500 feet of shaft/borehole", amt := "<= 500 feet", scope := "main power circuits", refs := [⟨UsLaw.Cfr.T30.«s75.519», "", none⟩], quote := "switch be installed underground within 500" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_520 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.520»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.520», "", none⟩, rules := [{ kind := .duty, who := "coal mine operator", what := "provide electric equipment with safely designed, constructed, installed controls", quote := "provided with switches or other controls" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_521 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.521»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.521», "", none⟩, rules := [{ kind := .duty, who := "coal mine operator", what := "install approved lightning arresters within 100 feet of mine entry", amt := "<= 100 feet", scope := "ungrounded exposed power/phone wires underground", quote := "equipped with suitable lightning arresters of" },
-        { kind := .duty, who := "coal mine operator", what := "connect arresters to surface grounding medium separated from neutral grounds", amt := ">= 25 feet", quote := "separated from neutral grounds by a" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_522 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.522»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.522», "", none⟩, rules := [{ kind := .prohibition, who := "anyone", what := "use unapproved lighting device in coal mine", quote := "No device for the purpose of" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_522_1 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.522-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.522-1», "a", some 0⟩, rules := [{ kind := .permission, who := "coal mine operator", what := "use incandescent lamps to illuminate underground areas", exc := ["areas inby the last open crosscut"], quote := "incandescent lamps may be used to" },
-        { kind := .duty, who := "coal mine operator", what := "install lamps in weatherproof sockets away from combustibles", scope := "track or belt entry special areas", quote := "installed in weather-proof sockets located in" },
-        { kind := .duty, who := "coal mine operator", what := "use substantial construction lamps fitted with glass enclosure", scope := "other illuminated places", quote := "Lamps used in all other places" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.522-1», "b", some 1⟩, rules := [{ kind := .permission, who := "coal mine operator", what := "use glass-enclosed incandescent or fluorescent lamps inside underground structures", exc := ["magazines for explosives and detonators"], scope := "inside underground structures", quote := "fluorescent lamps may be used inside" },
-        { kind := .duty, who := "coal mine operator", what := "install underground structure lighting circuits on insulators or in conduit/armor", scope := "inside underground structures", quote := "lighting circuits shall consist of cables" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s75_523 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.523»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.523», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "require emergency quick-deenergizing devices on electric face equipment", quote := "may require in any mine that" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_523_1 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.523-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.523-1», "a", some 0⟩, rules := [{ kind := .duty, who := "coal mine operator", what := "provide emergency quick-deenergizing device for tramming motors", exc := ["cab meeting part requirements", "approved alternate device"], when := "on and after dates in paragraphs (a)(1)-(2)", refs := [⟨UsLaw.Cfr.T30.«s75.523-1», "a/1", some 1⟩, ⟨UsLaw.Cfr.T30.«s75.523-1», "a/2", some 2⟩, ⟨UsLaw.Cfr.T30.«s75.523-1», "b", some 3⟩, ⟨UsLaw.Cfr.T30.«s75.523-1», "c", some 4⟩], quote := "provided with a device that will" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.523-1», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.523-1», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.523-1», "b", some 3⟩, rules := [{ kind := .exemption, who := "self-propelled electric face equipment", what := "quick-deenergization device requirement", cond := ["equipped with substantially constructed cab"], refs := [⟨UsLaw.Cfr.T30.«s75.523-1», "a", some 0⟩], quote := "shall not be required to be" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.523-1», "c", some 4⟩, rules := [{ kind := .permission, who := "coal mine operator", what := "apply to Director of Technical Support for alternate deenergization devices", refs := [⟨UsLaw.Cfr.T30.«s75.523-2», "", none⟩], quote := "may apply to the Director of" },
-        { kind := .power, who := "Director of Technical Support", what := "approve alternate deenergization devices if performance is equivalent", refs := [⟨UsLaw.Cfr.T30.«s75.523-2», "", none⟩], quote := "may approve such devices if he" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s75_523_2 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.523-2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.523-2», "a", some 0⟩, rules := [{ kind := .duty, who := "coal mine operator", what := "provide tramming motor deenergization by designated switch mechanisms", refs := [⟨UsLaw.Cfr.T30.«s75.523-1», "a", some 0⟩], quote := "shall be provided by" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.523-2», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.523-2», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.523-2», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.523-2», "b", some 4⟩, rules := [{ kind := .duty, who := "coal mine operator", what := "actuate switch by bar/lever accessible from all operating locations", quote := "actuated by a bar or lever" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.523-2», "c", some 5⟩, rules := [{ kind := .duty, who := "coal mine operator", what := "ensure <= 2-inch movement and <= 15-pound force deenergizes motors", amt := "<= 2 inches, <= 15 pounds", quote := "Movement of not more than 2" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s75_523_3 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.523-3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.523-3», "a", some 0⟩, rules := [{ kind := .duty, who := "coal mine operator", what := "equip rubber-tired electric haulage equipment with automatic emergency-parking brakes", exc := ["personnel carriers"], quote := "equipped with automatic emergency-parking brakes in" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.523-3», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.523-3», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.523-3», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.523-3», "a/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.523-3», "b", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.523-3», "b/1", some 6⟩, rules := [{ kind := .duty, who := "coal mine operator", what := "ensure automatic emergency-parking brakes activate immediately by deenergization device", refs := [⟨UsLaw.Cfr.T30.«s75.523-1», "", none⟩, ⟨UsLaw.Cfr.T30.«s75.523-2», "", none⟩], quote := "activated immediately by the emergency deenergization" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.523-3», "b/2", some 7⟩, rules := [{ kind := .duty, who := "coal mine operator", what := "ensure automatic emergency-parking brakes engage within 5.0 seconds of deenergization", amt := "<= 5.0 seconds", quote := "Engage automatically within 5.0 seconds" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.523-3», "b/3", some 8⟩, rules := [{ kind := .duty, who := "coal mine operator", what := "ensure brakes stop fully loaded equipment on maximum grade", quote := "fully loaded to a complete stop" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.523-3», "b/4", some 9⟩, rules := [{ kind := .duty, who := "coal mine operator", what := "ensure brakes hold equipment stationary despite leakage or energy exhaustion", quote := "Hold the equipment stationary despite any" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.523-3», "b/5", some 10⟩, rules := [{ kind := .duty, who := "coal mine operator", what := "ensure brakes release only by dedicated manual control", quote := "Release only by a manual control" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.523-3», "c", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.523-3», "c/1", some 12⟩, rules := [{ kind := .duty, who := "coal mine operator", what := "provide operator compartment control to manually apply brakes without deenergizing", quote := "Apply the brakes manually without deenergizing" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.523-3», "c/2", some 13⟩, rules := [{ kind := .duty, who := "coal mine operator", what := "provide operator compartment control to release and reengage brakes unenergized", quote := "Release and reengage the brakes without" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.523-3», "d", some 14⟩, rules := [{ kind := .duty, who := "coal mine operator", what := "equip electric face equipment with parking brake operable from tramming stations", exc := ["covered by paragraph (a)"], when := "on and after November 24, 1989", refs := [⟨UsLaw.Cfr.T30.«s75.523-3», "a", some 0⟩], quote := "equipped with a means incorporated on" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.523-3», "d/1", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.523-3», "d/2", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.523-3», "e", some 17⟩, rules := [{ kind := .duty, who := "coal mine operator", what := "apply required brake systems when operator is not at controls", exc := ["during movement of disabled equipment"], refs := [⟨UsLaw.Cfr.T30.«s75.523-3», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s75.523-3», "d", some 14⟩], quote := "brake systems required by paragraphs (a)" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s75_524 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.524»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.524», "", none⟩, rules := [{ kind := .duty, who := "coal mine operator", what := "ensure current between equipment frames does not exceed one ampere", amt := "<= 1 ampere, 0.1 ohm", quote := "shall not exceed one ampere as" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_600 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.600»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.600», "", none⟩, rules := [{ kind := .duty, who := "coal mine operator", what := "use flame-resistant trailing cables meeting Secretary requirements", quote := "meet the requirements established by the" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_600_1 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.600-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.600-1», "", none⟩, rules := [{ kind := .duty, who := "coal mine operator", what := "use trailing cables accepted or approved by MSHA as flame-resistant", quote := "Cables shall be accepted or approved" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_601 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.601»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.601», "", none⟩, rules := [{ kind := .duty, who := "coal mine operator", what := "provide trailing cable short circuit protection via approved circuit breaker/device", quote := "Short circuit protection for trailing cables" },
-        { kind := .duty, who := "coal mine operator", what := "plainly mark and design disconnecting devices to visually show disconnection", quote := "Disconnecting devices used to disconnect power" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_601_1 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.601-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.601-1», "", none⟩, rules := [{ kind := .duty, who := "coal mine operator", what := "set trailing cable circuit breakers at or below maximum allowable settings", quote := "set so as not to exceed" },
-        { kind := .power, who := "authorized representative of the Secretary", what := "permit higher circuit breaker settings for justified special applications", quote := "higher settings may be permitted by" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_601_2 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.601-2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.601-2», "", none⟩, rules := [{ kind := .prohibition, who := "coal mine operator", what := "employ fuses for trailing cable short circuit protection without approval", exc := ["specifically approved by Secretary"], quote := "Fuses shall not be employed to" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_601_3 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.601-3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.601-3», "", none⟩, rules := [{ kind := .effect, who := "dual element fuses", what := "meet trailing cable short circuit protection requirements", cond := ["adequate current-interrupting capacity", "ratings do not exceed table"], refs := [⟨UsLaw.Cfr.T30.«s75.601», "", none⟩], quote := "meet the requirements for short circuit" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_602 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.602»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.602», "", none⟩, rules := [{ kind := .duty, who := "coal mine operator", what := "provide means preventing connection of trailing cable to wrong breaker", cond := ["two or more cables junction to distribution center"], quote := "means shall be provided to assure" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_603 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.603»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.603», "", none⟩, rules := [{ kind := .permission, who := "coal mine operator", what := "make one temporary splice in trailing cable", amt := "1", quote := "One temporary splice may be made" },
-        { kind := .duty, who := "coal mine operator", what := "limit use of temporarily spliced trailing cable to 24 hours", amt := "24 hours", quote := "only be used for the next" },
-        { kind := .prohibition, who := "coal mine operator", what := "make temporary splice in trailing cable within 25 feet of machine", exc := ["cable reel equipment"], amt := "25 feet", quote := "No temporary splice shall be made" },
-        { kind := .duty, who := "coal mine operator", what := "make temporary splices mechanically strong, well insulated, and workmanlike", quote := "Temporary splices in trailing cables shall" },
-        { kind := .prohibition, who := "coal mine operator", what := "use trailing or hand cables with exposed wires or heating/sparking splices", quote := "Trailing cables or hand cables which" },
-        { kind := .definition, who := "splice", what := "mechanical joining of one or more severed conductors", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_604 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.604»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.604», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.604», "a", some 0⟩, rules := [{ kind := .duty, who := "coal mine operator", what := "make permanent splices mechanically strong with adequate conductivity and flexibility", quote := "Mechanically strong with adequate electrical" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.604», "b", some 1⟩, rules := [{ kind := .duty, who := "coal mine operator", what := "effectively insulate and seal permanent splices against moisture", quote := "Effectively insulated and sealed so as" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.604», "c", some 2⟩, rules := [{ kind := .duty, who := "coal mine operator", what := "treat permanent splices to provide flame-resistance and outer jacket bonding", quote := "Vulcanized or otherwise treated with suitable" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.604», "d", some 3⟩, rules := [{ kind := .duty, who := "coal mine operator", what := "make permanent splices using MSHA-accepted/approved flame-resistant splice kits", quote := "Made using splice kits accepted or" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s75_605 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.605»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.605», "", none⟩, rules := [{ kind := .duty, who := "coal mine operator", what := "clamp trailing cables to machines to protect cables and prevent strain", quote := "Trailing cables shall be clamped to" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_606 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.606»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.606», "", none⟩, rules := [{ kind := .duty, who := "coal mine operator", what := "adequately protect trailing cables against damage from mobile equipment", quote := "adequately protected to prevent damage by" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_607 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.607»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.607», "", none⟩, rules := [{ kind := .prohibition, who := "coal mine operator", what := "make or break trailing cable or power cable connections under load", scope := "junction boxes", quote := "connections to junction boxes shall not" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_700 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.700»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.700», "", none⟩, rules := [{ kind := .duty, who := "coal mine operator", what := "maintain electrical continuity and ground metallic sheaths, armors, and conduits", quote := "All metallic sheaths, armors, and" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_700_1 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.700-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.700-1», "", none⟩, rules := [{ kind := .effect, who := "grounding method", what := "approved in resistance grounded systems", cond := ["solid connection made to neutral conductor"], quote := "approved if a solid connection is" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.700-1», "a", some 0⟩, rules := [{ kind := .effect, who := "grounding method", what := "approved in other systems", cond := ["solid connection to low-resistance borehole casing"], quote := "A solid connection to a borehole" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.700-1», "b", some 1⟩, rules := [{ kind := .effect, who := "grounding method", what := "approved in other systems", cond := ["solid connection to low-resistance metal waterlines"], quote := "A solid connection to metal waterlines" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.700-1», "c", some 2⟩, rules := [{ kind := .effect, who := "grounding method", what := "approved in other systems", cond := ["solid connection to surface ground field grounding conductor"], quote := "A solid connection to a grounding" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.700-1», "d", some 3⟩, rules := [{ kind := .power, who := "authorized representative of the Secretary", what := "approve other grounding methods ensuring no earth potential difference", quote := "Any other method of grounding, approved" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s75_701 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.701»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.701», "", none⟩, rules := [{ kind := .duty, who := "coal mine operator", what := "ground electric equipment metallic enclosures by approved methods", quote := "Metallic frames, casings, and other" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_701_1 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.701-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.701-1», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.701-1», "a", some 0⟩, rules := [{ kind := .effect, who := "grounding method", what := "approved for ungrounded AC equipment", cond := ["solid connection to feeding grounded metallic sheath, armor, conduit"], quote := "A solid connection between the metallic" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.701-1», "b", some 1⟩, rules := [{ kind := .effect, who := "grounding method", what := "approved for ungrounded AC equipment", cond := ["solid connection to low-resistance borehole casing"], quote := "A solid connection to a borehole" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.701-1», "c", some 2⟩, rules := [{ kind := .effect, who := "grounding method", what := "approved for ungrounded AC equipment", cond := ["solid connection to low-resistance metal waterlines"], quote := "A solid connection to metal waterlines" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.701-1», "d", some 3⟩, rules := [{ kind := .effect, who := "grounding method", what := "approved for ungrounded AC equipment", cond := ["solid connection to surface low-resistance ground field conductor"], quote := "A solid connection to a grounding" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.701-1», "e", some 4⟩, rules := [{ kind := .power, who := "authorized representative of the Secretary", what := "approve other grounding methods ensuring no earth potential difference", quote := "Any other method of grounding, approved" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s75_701_2 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.701-2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.701-2», "", none⟩, rules := [{ kind := .duty, who := "coal mine operator", what := "ground single-phase 110-220V equipment only to transformer grounded center tap", scope := "single-phase 110-220-volt circuits feeding equipment", quote := "only method of grounding that will" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_701_3 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.701-3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.701-3», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.701-3», "a", some 0⟩, rules := [{ kind := .permission, who := "operator", what := "ground enclosures via solid connection to mine track", scope := "/us/cfr/t30/s75.701-3/§", quote := "A solid connection to the mine track" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.701-3», "b", some 1⟩, rules := [{ kind := .permission, who := "operator", what := "ground enclosures via solid connection to grounded power conductor", scope := "/us/cfr/t30/s75.701-3/§", quote := "A solid connection to the grounded" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.701-3», "c", some 2⟩, rules := [{ kind := .permission, who := "operator", what := "employ silicon diode grounding", cond := ["installed per § 75.703-3(d)"], scope := "/us/cfr/t30/s75.701-3/§", refs := [⟨UsLaw.Cfr.T30.«s75.703-3», "d", some 3⟩], quote := "Silicon diode grounding; however, this method" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.701-3», "d", some 3⟩, rules := [{ kind := .permission, who := "operator", what := "use any other method approved by authorized representative", scope := "/us/cfr/t30/s75.701-3/§", quote := "Any other method, approved by an" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s75_701_4 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.701-4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.701-4», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.701-4», "a", some 0⟩, rules := [{ kind := .effect, who := "grounding wire", what := "approved if cross-sectional area at least half power conductor's", cond := ["power conductor is No. 6 A.W.G. or larger"], scope := "/us/cfr/t30/s75.701-4/§", quote := "cross-sectional area (size) of the grounding wire" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.701-4», "b", some 1⟩, rules := [{ kind := .effect, who := "grounding wire", what := "approved if cross-sectional area equals power conductor's area", cond := ["power conductor is less than No. 6 A.W.G."], scope := "/us/cfr/t30/s75.701-4/§", quote := "cross-sectional area (size) of the grounding wire" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s75_701_5 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.701-5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.701-5», "", none⟩, rules := [{ kind := .effect, who := "attachment of grounding wires", what := "approved if separate suitable clamps provide solid connection", quote := "attachment of grounding wires to a mine" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_702 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.702»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.702», "", none⟩, rules := [{ kind := .power, who := "Secretary or authorized representative", what := "permit methods other than grounding providing no less effective protection", quote := "Methods other than grounding which provide" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_702_1 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.702-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.702-1», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "use method other than grounding to ensure against potential difference", exc := ["approved by authorized representative of Secretary"], quote := "no method other than grounding may be" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_703 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.703»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.703», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "effectively ground frames and enclosures or maintain at safe voltages", quote := "frames of all offtrack direct-current machines" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_703_1 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.703-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.703-1», "", none⟩, rules := [{ kind := .effect, who := "grounding offtrack machine", what := "requirements of § 75.703 met if grounded to same medium", refs := [⟨UsLaw.Cfr.T30.«s75.703», "", none⟩], quote := "requirements of § 75.703 will be" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_703_2 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.703-2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.703-2», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.703-2», "a", some 0⟩, rules := [{ kind := .permission, who := "operator", what := "ground offtrack machine to grounded polarity of DC system", quote := "grounded polarity of the direct-current power" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.703-2», "b", some 1⟩, rules := [{ kind := .permission, who := "operator", what := "ground to AC medium with separate grounding conductor", cond := ["fed by ungrounded DC portable rectifier"], quote := "alternating current grounding medium where such" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s75_703_3 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.703-3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.703-3», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.703-3», "a", some 0⟩, rules := [{ kind := .effect, who := "trailing cable separate grounding conductor", what := "meets requirements of § 75.703 for mobile/portable equipment", refs := [⟨UsLaw.Cfr.T30.«s75.703», "", none⟩], quote := "use of a separate grounding conductor" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.703-3», "b", some 1⟩, rules := [{ kind := .effect, who := "power cable separate ground conductor", what := "meets requirements of § 75.703 for stationary equipment", refs := [⟨UsLaw.Cfr.T30.«s75.703», "", none⟩], quote := "use of a separate ground conductor" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.703-3», "c", some 2⟩, rules := [{ kind := .effect, who := "separate external ground conductor", what := "meets requirements of § 75.703 for stationary equipment", refs := [⟨UsLaw.Cfr.T30.«s75.703», "", none⟩], quote := "use of a separate external ground" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.703-3», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.703-3», "d/1", some 4⟩, rules := [{ kind := .prohibition, who := "operator", what := "install silicon diodes except on DC system with grounded polarity", quote := "Installation of silicon diodes shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.703-3», "d/2", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "provide diodes rated at least 400A forward and 400V PIV", cond := ["nominal circuit voltage is 250V"], amt := "400 amperes, 400 PIV", quote := "forward current rating of 400 amperes" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.703-3», "d/3", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "provide diodes rated at least 250A forward and 800V PIV", cond := ["nominal circuit voltage is 550V"], amt := "250 amperes, 800 PIV", quote := "forward current rating of 250 amperes" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.703-3», "d/4", some 7⟩, rules := [{ kind := .prohibition, who := "operator", what := "use fuses exceeding 150 percent of nominal diode current", cond := ["fuses used at outby trailing cable end"], amt := "150 percent", quote := "rating of such fuses must not" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.703-3», "d/5", some 8⟩, rules := [{ kind := .prohibition, who := "operator", what := "set instantaneous trip exceeding 300 percent of diode current", cond := ["circuit breakers used at outby trailing cable"], amt := "300 percent", quote := "instantaneous trip setting shall not exceed" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.703-3», "d/6", some 9⟩, rules := [{ kind := .duty, who := "operator", what := "install overcurrent devices to open coil when fault current <=25%", amt := "25 percent", quote := "Overcurrent devices must be used and" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.703-3», "d/7", some 10⟩, rules := [{ kind := .duty, who := "operator", what := "use suitable diode and solidly connect threaded base to frame", quote := "silicon diode installed must be suitable" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.703-3», "d/8", some 11⟩, rules := [{ kind := .duty, who := "operator", what := "install polarizing diode in machine control circuit", quote := "polarizing diode must be installed in" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.703-3», "d/9", some 12⟩, rules := [{ kind := .duty, who := "operator", what := "place diodes and overcurrent devices in explosion proof compartments", cond := ["installed on permissible equipment"], quote := "must be placed in explosion proof" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.703-3», "d/10", some 13⟩, rules := [{ kind := .duty, who := "operator", what := "provide continuous miner grounding diodes rated at least 750 amperes", amt := "750 amperes", quote := "nominal diode current rating must be" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.703-3», "d/11", some 14⟩, rules := [{ kind := .duty, who := "operator", what := "test, examine, and maintain grounding diodes per § 75.512", refs := [⟨UsLaw.Cfr.T30.«s75.512», "", none⟩], quote := "All grounding diodes shall be tested," }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s75_703_4 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.703-4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.703-4», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "obtain approval from authorized representative for other safe voltage methods", quote := "must be approved by an authorized" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_704 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.704»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.704», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "ground stationary high-voltage equipment frames by approved methods", cond := ["receiving power from ungrounded delta systems"], quote := "frames of all stationary high-voltage equipment" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_704_1 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.704-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.704-1», "", none⟩, rules := [{ kind := .effect, who := "methods in § 75.701-1", what := "approved for grounding equipment frames under § 75.704", refs := [⟨UsLaw.Cfr.T30.«s75.701-1», "", none⟩, ⟨UsLaw.Cfr.T30.«s75.704», "", none⟩], quote := "methods of grounding stated in § 75.701-1" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_705 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.705»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.705», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "deenergize and ground high-voltage lines before work", exc := ["surface lines repaired by qualified person per safeguards"], quote := "High-voltage lines, both on the surface" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_705_1 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.705-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.705-1», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "work on energized high-voltage lines underground", refs := [⟨UsLaw.Cfr.T30.«s75.705», "", none⟩], quote := "specifically prohibits work on energized high-voltage" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.705-1», "b", some 1⟩, rules := [{ kind := .duty, who := "qualified person", what := "visually determine disconnecting devices open and conductors connected to ground", refs := [⟨UsLaw.Cfr.T30.«s75.153», "", none⟩], quote := "No high-voltage line, either on the" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.705-1», "c", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "work on surface line on shared pole until conditions met", refs := [⟨UsLaw.Cfr.T30.«s75.705-2», "", none⟩, ⟨UsLaw.Cfr.T30.«s75.705-10», "", none⟩], quote := "No work shall be performed on" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.705-1», "d", some 3⟩, rules := [{ kind := .permission, who := "person", what := "perform work on energized surface high-voltage lines", cond := ["in accordance with §§ 75.705-2 through 75.705-10"], refs := [⟨UsLaw.Cfr.T30.«s75.705-2», "", none⟩, ⟨UsLaw.Cfr.T30.«s75.705-10», "", none⟩], quote := "Work may be performed on energized" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s75_705_10 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.705-10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.705-10», "", none⟩, rules := [{ kind := .duty, who := "person", what := "wear required protective equipment and use insulated stick from ground", refs := [⟨UsLaw.Cfr.T30.«s75.705-5», "", none⟩, ⟨UsLaw.Cfr.T30.«s75.705-6», "", none⟩], quote := "any person performing such work must" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_705_11 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.705-11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.705-11», "", none⟩, rules := [{ kind := .permission, who := "operator", what := "use grounded messenger wires as grounding medium for ungrounded systems", quote := "grounded messenger wires used to suspend" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_705_2 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.705-2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.705-2», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.705-2», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.705-2», "a/1", some 1⟩, rules := [{ kind := .effect, who := "repair", what := "allowed only if operator determines cannot schedule during deenergized period", quote := "repairs cannot be scheduled during a" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.705-2», "a/2", some 2⟩, rules := [{ kind := .effect, who := "repair", what := "allowed only if nominal voltage no greater than 15,000 volts", amt := "15,000 volts", quote := "phase-to-phase nominal voltage no greater than" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.705-2», "a/3", some 3⟩, rules := [{ kind := .effect, who := "repair", what := "allowed only with live line tools if voltage >= 5,000V", amt := "5,000 volts", quote := "performed only with the use of" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.705-2», "a/4", some 4⟩, rules := [{ kind := .effect, who := "repair", what := "allowed only if operator determines weather will not interfere", quote := "Weather conditions will not interfere with" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.705-2», "b", some 5⟩, rules := [{ kind := .duty, who := "designated person", what := "prepare and file required repair plan and information with operator", refs := [⟨UsLaw.Cfr.T30.«s75.154», "", none⟩, ⟨UsLaw.Cfr.T30.«s75.705-2», "b/1", some 6⟩, ⟨UsLaw.Cfr.T30.«s75.705-2», "b/2", some 7⟩, ⟨UsLaw.Cfr.T30.«s75.705-2», "b/3", some 8⟩, ⟨UsLaw.Cfr.T30.«s75.705-2», "b/4", some 9⟩, ⟨UsLaw.Cfr.T30.«s75.705-2», "b/5", some 10⟩], quote := "operator has designated a person qualified" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.705-2», "b/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.705-2», "b/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.705-2», "b/3", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.705-2», "b/4", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.705-2», "b/5", some 10⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s75_705_3 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.705-3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.705-3», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "maintain record of repairs on energized high-voltage surface lines", refs := [⟨UsLaw.Cfr.T30.«s75.705-2», "", none⟩], quote := "Any operator designating and assigning qualified" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_705_4 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.705-4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.705-4», "", none⟩, rules := [{ kind := .prohibition, who := "operator", what := "allow simultaneous work within reach on different phases or potentials", quote := "such persons shall not be allowed" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_705_5 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.705-5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.705-5», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "install protective equipment covering bare conductors from below before repair", amt := "20,000 volts", quote := "protective equipment shall be used to" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_705_6 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.705-6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.705-6», "", none⟩, rules := [{ kind := .duty, who := "person performing work", what := "wear required protective clothing continuously and inspect twice daily", quote := "All persons performing work on energized" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_705_7 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.705-7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.705-7», "", none⟩, rules := [{ kind := .duty, who := "person", what := "visually inspect equipment before use and discard and replace damaged items", quote := "Each person shall visually inspect protective" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_705_8 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.705-8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.705-8», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.705-8», "a/1", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "electrically test rubber gloves once each month", when := "once each month", quote := "Rubber gloves, once each month" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.705-8», "a/2", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "electrically test rubber sleeves once every 3 months", when := "once every 3 months", quote := "Rubber sleeves, once every 3 months" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.705-8», "a/3", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "electrically test rubber blankets once every 6 months", when := "once every 6 months", quote := "Rubber blankets, once every 6 months" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.705-8», "a/4", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "electrically test insulator hoods and line hose once a year", when := "once a year", quote := "Insulator hoods and line hose, once" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.705-8», "a/5", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "electrically test other electric protective equipment once a year", when := "once a year", quote := "Other electric protective equipment, once a" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.705-8», "b", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "roll blankets, store hose and hoods naturally, not invert gloves", quote := "Rubber gloves shall not be stored" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s75_705_9 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.705-9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.705-9», "", none⟩, rules := [{ kind := .duty, who := "person", what := "operate switches with insulated tools and wear rubber gloves if grounded", quote := "Disconnecting or cutout switches on energized" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_706 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.706»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.706», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "deenergize underground power circuits when not in use on idle days", exc := ["rectifiers and transformers"], quote := "power circuits underground shall be deenergized" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_800 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.800»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.800», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "protect underground high-voltage circuits with circuit breakers with specified protections", quote := "High-voltage circuits entering the underground area" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_800_1 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.800-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.800-1», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "locate circuit breakers protecting underground high-voltage circuits on surface", quote := "Circuit breakers protecting high-voltage circuits entering" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_800_2 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.800-2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.800-2», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.800-2», "a", some 0⟩, rules := [{ kind := .permission, who := "operator", what := "use ground check relays for undervoltage protection", cond := ["relay trips at 40 to 60 percent nominal voltage"], amt := "40 percent to 60 percent", refs := [⟨UsLaw.Cfr.T30.«s75.800», "", none⟩], quote := "Ground check relays may be used" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.800-2», "b", some 1⟩, rules := [{ kind := .effect, who := "ground trip relays", what := "acceptable as grounded phase protection on resistance grounded systems", refs := [⟨UsLaw.Cfr.T30.«s75.800», "", none⟩], quote := "Ground trip relays on resistance grounded" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.800-2», "c", some 2⟩, rules := [{ kind := .permission, who := "operator", what := "use one circuit breaker for multiple branch circuits", cond := ["adjusted for overcurrent of smallest conductor"], refs := [⟨UsLaw.Cfr.T30.«s75.800», "", none⟩], quote := "One circuit breaker may be used" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s75_800_3 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.800-3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.800-3», "a", some 0⟩, rules := [{ kind := .duty, who := "qualified person", what := "test and examine circuit breakers and auxiliary devices monthly", when := "at least once each month", refs := [⟨UsLaw.Cfr.T30.«s75.153», "", none⟩], quote := "tested and examined at least once" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.800-3», "b", some 1⟩, rules := [{ kind := .duty, who := "qualified person", what := "break ground check continuity and actuate two relays during tests", amt := "2 relays", quote := "Tests shall include: (1) Breaking continuity" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.800-3», "c", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "visually observe components and carry out repairs immediately", quote := "Examination shall include visual observation of" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s75_800_4 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.800-4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.800-4», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "record each test, examination, repair, or adjustment of circuit breakers", quote := "operator shall make a record of" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.800-4», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "make records in secure book or secure computer system", quote := "records shall be made in a" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.800-4», "c", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "retain records at surface for one year and provide access", when := "for at least one year", quote := "records shall be retained at a" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s75_801 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.801»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.801», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "provide grounding resistor limiting external voltage drop to <= 100V", amt := "100 volts", quote := "grounding resistor, where required, shall be" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_802 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.802»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.802», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "ground neutral through resistor and extend grounding circuit with conductors", exc := ["permitted under paragraph (b)"], refs := [⟨UsLaw.Cfr.T30.«s75.802», "b", some 1⟩], quote := "circuits extending underground and supplying portable," }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.802», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary or authorized representative", what := "permit ungrounded high-voltage circuits extended underground to stationary equipment", cond := ["conditions in (b)(1) or (b)(2), and (b)(3) met"], refs := [⟨UsLaw.Cfr.T30.«s75.802», "b/1", some 2⟩, ⟨UsLaw.Cfr.T30.«s75.802», "b/2", some 3⟩, ⟨UsLaw.Cfr.T30.«s75.802», "b/3", some 4⟩], quote := "Secretary or his authorized representative may" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.802», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.802», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.802», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.802», "c", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "install visible disconnecting devices within 100 feet of entrance", amt := "100 feet", quote := "Within 100 feet of the point" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s75_803 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.803»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.803», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "include fail safe ground check circuit causing breaker to open", when := "On and after September 30, 1970", quote := "high-voltage, resistance grounded systems shall include" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_803_1 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.803-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.803-1», "", none⟩, rules := [{ kind := .prohibition, who := "operator", what := "exceed 96 volts for ground check circuits", amt := "96 volts", refs := [⟨UsLaw.Cfr.T30.«s75.803», "", none⟩], quote := "maximum voltage used for ground check" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_803_2 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.803-2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.803-2», "", none⟩, rules := [{ kind := .effect, who := "ground check system without pilot check wires", what := "approved only if fail safe design opens breaker on broken continuity", quote := "Ground check systems not employing pilot" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_804 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.804»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.804», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "equip underground cables with shields, ground conductors, and check conductor", amt := ">= half power conductor size, >= No. 8 AWG, >= No. 10 AWG", quote := "Underground high-voltage cables used in resistance" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.804», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "ensure cables are adequate and splices provide continuity", quote := "All such cables shall be adequate" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s75_805 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.805»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.805», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "use adequate three-phase metallic shell couplers with sequenced uncoupling pins", quote := "Couplers that are used with medium-voltage" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_806 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.806»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.806», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "connect single-phase loads phase-to-phase", quote := "Single-phase loads, such as transformer primaries," }] }],
-    worded := [none] }
-
-noncomputable def c_s75_807 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.807»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.807», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "install underground transmission cables in inspected courses with specified protections", amt := "6 1/2 feet", quote := "All underground high-voltage transmission cables" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_808 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.808»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.808», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "install visible disconnecting devices at beginning of branch lines", quote := "Disconnecting devices shall be installed at" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_809 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.809»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.809», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "mark underground circuit breakers and disconnecting switches for identification", quote := "Circuit breakers and disconnecting switches underground" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_810 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.810»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.810», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "prohibit temporary splices and make permanent splices per specifications", refs := [⟨UsLaw.Cfr.T30.«s75.604», "", none⟩], quote := "high-voltage cables used as trailing cables," }] }],
-    worded := [none] }
-
-noncomputable def c_s75_811 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.811»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.811», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "effectively ground frames, structures, and enclosures to high-voltage ground", quote := "Frames, supporting structures and enclosures of" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_812 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.812»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.812», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "deenergize power centers and portable transformers before moving them", quote := "Power centers and portable transformers shall" },
-        { kind := .power, who := "Secretary", what := "permit movement of energized power centers and transformers under specified conditions", quote := "the Secretary may permit such centers" },
-        { kind := .duty, who := "examiner", what := "keep record of pre-movement examinations of energized centers and transformers", quote := "A record shall be kept of" },
-        { kind := .prohibition, who := "anyone", what := "move or handle high-voltage non-trailing cables while energized", exc := ["moving permitted energized centers/transformers with qualified person"], quote := "High-voltage cables, other than trailing" },
-        { kind := .duty, who := "operator", what := "require qualified person wear approved insulated wireman gloves when moving cables", cond := ["moving energized high-voltage cables attached to centers/transformers"], quote := "the operator of such mine shall" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_812_1 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.812-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.812-1», "", none⟩, rules := [{ kind := .definition, who := "qualified person", what := "person meeting requirements of § 75.153", refs := [⟨UsLaw.Cfr.T30.«s75.153», "", none⟩, ⟨UsLaw.Cfr.T30.«s75.812», "", none⟩], quote := "qualified person within the meaning of" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_812_2 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.812-2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.812-2», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "maintain record of examinations under § 75.812", refs := [⟨UsLaw.Cfr.T30.«s75.812», "", none⟩], quote := "operator shall maintain a record of" },
-        { kind := .duty, who := "operator", what := "keep examination record in Secretary-approved book", quote := "record shall be kept in a" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_813 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.813»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.813», "", none⟩, rules := [{ kind := .effect, who := "§§ 75.814 through 75.822", what := "apply to high-voltage longwall circuits and equipment", refs := [⟨UsLaw.Cfr.T30.«s75.814», "", none⟩, ⟨UsLaw.Cfr.T30.«s75.822», "", none⟩], quote := "Sections 75.814 through 75.822 of" },
-        { kind := .effect, who := "existing 30 CFR standards", what := "apply to longwall circuits and equipment where appropriate", quote := "All other existing standards in 30" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_814 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.814»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.814», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.814», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "operator", what := "short-circuit device setting must not exceed specified limits", quote := "Current settings of short-circuit protective devices" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.814», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "operator", what := "motor-starter cable short-circuit time-delay must not exceed 0.25-second", amt := "<= 0.25 seconds", quote := "Time-delay settings of short-circuit protective devices" },
-        { kind := .prohibition, who := "operator", what := "motor and shearer short-circuit time-delay must not exceed 3 cycles", amt := "<= 3 cycles", quote := "Time delay settings of short-circuit protective" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.814», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.814», "a/3/i", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "limit ground-fault currents to at most 6.5 amperes", cond := ["circuit nominal voltage is 2,400V or less"], amt := "<= 6.5 amperes", quote := "6.5 amperes when the nominal voltage" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.814», "a/3/ii", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "limit ground-fault currents to at most 3.75 amperes", cond := ["circuit nominal voltage exceeds 2,400V"], amt := "<= 3.75 amperes", quote := "3.75 amperes when the nominal voltage" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.814», "a/4", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.814», "a/4/i", some 7⟩, rules := [{ kind := .duty, who := "operator", what := "provide ground-fault protection setting deenergization at <=40% resistor rating", amt := "<= 40 percent", quote := "Ground-fault protection set to cause deenergization" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.814», "a/4/ii", some 8⟩, rules := [{ kind := .duty, who := "operator", what := "provide backup ground-fault detection device causing deenergization", quote := "backup ground-fault detection device to cause" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.814», "a/4/iii", some 9⟩, rules := [{ kind := .duty, who := "operator", what := "provide thermal protection for grounding resistor deenergizing center", quote := "Thermal protection for the grounding resistor" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.814», "a/5", some 10⟩, rules := [{ kind := .duty, who := "operator", what := "provide motor and shearer circuits with instantaneous ground-fault protection", amt := "<= 0.125 ampere", quote := "High-voltage motor and shearer circuits must" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.814», "a/6", some 11⟩, rules := [{ kind := .prohibition, who := "operator", what := "time-delay of coordinating ground-fault protective devices exceed 0.25-second", amt := "<= 0.25 seconds", quote := "Time-delay settings of ground-fault protective" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.814», "a/7", some 12⟩, rules := [{ kind := .duty, who := "operator", what := "provide undervoltage protection preventing automatic restarting of equipment", quote := "Undervoltage protection must be provided by" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.814», "b", some 13⟩, rules := [{ kind := .duty, who := "operator", what := "use single window-type current transformers encircling phase conductors", refs := [⟨UsLaw.Cfr.T30.«s75.814», "a/4/i", some 7⟩, ⟨UsLaw.Cfr.T30.«s75.814», "a/5", some 10⟩], quote := "Current transformers used for the ground-fault" },
-        { kind := .prohibition, who := "operator", what := "not pass safety grounding conductors through ground-fault transformers", quote := "Equipment safety grounding conductors must not" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.814», "c", some 14⟩, rules := [{ kind := .duty, who := "operator", what := "provide test circuit injecting primary current <=50% resistor rating", amt := "<= 50 percent", refs := [⟨UsLaw.Cfr.T30.«s75.814», "a/4/i", some 7⟩, ⟨UsLaw.Cfr.T30.«s75.814», "a/5", some 10⟩], quote := "Each ground-fault current device specified in" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.814», "d", some 15⟩, rules := [{ kind := .prohibition, who := "circuit-interrupting devices", what := "not reclose automatically", quote := "Circuit-interrupting devices must not reclose automatically." }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.814», "e", some 16⟩, rules := [{ kind := .duty, who := "operator", what := "provide ground-wire monitoring on multi-cable common bus enclosures", quote := "each cable must be provided with" },
-        { kind := .duty, who := "ground-wire monitoring circuits", what := "cause deenergization of each cable upon severed conductor", quote := "monitoring circuits must cause deenergization of" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.814», "e/1", some 17⟩, rules := [{ kind := .duty, who := "circuit-interrupting device", what := "be electrically interlocked to open when cable disconnected", cond := ["one device protects parallel connected cables"], when := "on or after May 10, 2002", quote := "device must be electrically interlocked with" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.814», "e/2", some 18⟩, rules := [{ kind := .duty, who := "circuit-interrupting devices", what := "be mechanically and electrically interlocked", cond := ["multiple devices protect parallel connected cables"], when := "on or after May 10, 2002", quote := "devices must be mechanically and electrically" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s75_815 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.815»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.815», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "equip section power center with main disconnecting device", quote := "section power center must be equipped" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.815», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "maintain motor-starter disconnecting devices per § 18.53(f) approval requirements", refs := [⟨UsLaw.Cfr.T30.«s18.53», "f", some 5⟩], quote := "Disconnecting devices for motor-starter enclosures must" },
-        { kind := .duty, who := "operator", what := "provide disconnect device compartment with caution label", quote := "compartment for the disconnect device must" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.815», "c", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "rate disconnecting devices for max phase-to-phase voltage and full-load", quote := "Disconnecting devices must be rated for" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.815», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.815», "d/1", some 4⟩, rules := [{ kind := .duty, who := "disconnecting device", what := "allow visual observation of open contacts without removing cover", quote := "Visual observation determines that the contacts" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.815», "d/2", some 5⟩, rules := [{ kind := .duty, who := "disconnecting device", what := "allow grounding of load power conductors in open position", quote := "All load power conductors can be" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.815», "d/3", some 6⟩, rules := [{ kind := .duty, who := "disconnecting device", what := "be lockable in open position", quote := "device can be locked in the" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.815», "e", some 7⟩, rules := [{ kind := .duty, who := "operator", what := "ensure disconnecting devices can interrupt full-load current or interrupt automatically", exc := ["installed in explosion-proof enclosures"], quote := "Disconnecting devices, except those installed in" },
-        { kind := .duty, who := "operator", what := "maintain explosion-proof disconnecting devices per § 18.53(f)(2)(iv) approval requirements", refs := [⟨UsLaw.Cfr.T30.«s18.53», "f/2/iv", some 11⟩], quote := "Disconnecting devices installed in explosion-proof enclosures" }] }],
+noncomputable def c_s556_301 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.301»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s556.301», "", none⟩, rules := [{ kind := .duty, who := "BOEM", what := "issue Call for Information and Nominations", quote := "BOEM issues a Call for Information" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.301», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.301», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.301», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.301», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.301», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.301», "f", some 5⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s556_302 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.302»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s556.302», "a", some 0⟩, rules := [{ kind := .duty, who := "Director", what := "develop recommendation of areas proposed for leasing", quote := "the Director will develop a recommendation" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.302», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Director", what := "consider available information in developing recommendation", quote := "the Director will consider available information" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.302», "a/2", some 2⟩, rules := [{ kind := .permission, who := "Director", what := "include areas without indicated interest in recommendation", quote := "The Director, on his/her own motion" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.302», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Director", what := "announce area identified in Federal Register", cond := ["approved by Secretary"], quote := "the Director will announce the area" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.302», "b", some 4⟩, rules := [{ kind := .duty, who := "BOEM", what := "evaluate identified area for environmental effects", quote := "BOEM will evaluate the area(s) identified" },
+        { kind := .permission, who := "BOEM", what := "develop measures to mitigate adverse impacts", quote := "may develop measures to mitigate adverse" },
+        { kind := .permission, who := "Director", what := "hold public hearings on environmental analysis", quote := "The Director may hold public hearings" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.302», "c", some 5⟩, rules := [{ kind := .duty, who := "BOEM", what := "seek to inform public of area changes", quote := "BOEM will seek to inform the public" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.302», "d", some 6⟩, rules := [{ kind := .duty, who := "Director", what := "provide indications of interest and comments upon request", quote := "the Director will provide relative indications" },
+        { kind := .prohibition, who := "Director", what := "identify any particular area with particular party", quote := "no information transmitted will identify any" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.302», "e", some 7⟩, rules := [{ kind := .procedure, who := "Director", what := "replace recommendation with statement of factors considered", cond := ["supplemental sale under § 556.308"], refs := [⟨UsLaw.Cfr.T30.«s556.308», "", none⟩], quote := "the Director's recommendation will be replaced" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
 
-noncomputable def c_s75_816 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.816»,
+noncomputable def c_s556_303 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.303»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.816», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.816», "a/1", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "guard high-voltage cables where persons regularly work or travel", quote := "Where persons regularly work or travel" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.816», "a/2", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "guard high-voltage cables where leaving handling or support systems", quote := "Where the cables leave cable handling" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.816», "b", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "construct guarding to minimize contact and protect cables from damage", quote := "Guarding must minimize the possibility of" },
-        { kind := .duty, who := "operator", what := "make guarding of grounded metal or nonconductive flame-resistant material", quote := "guarding must be made of grounded" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T30.«s556.303», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.303», "a", some 0⟩, rules := [{ kind := .duty, who := "BOEM", what := "provide leasing schedule and resource estimate to governor", refs := [⟨UsLaw.Usc.T43.«s1337», "g/1", some 76⟩], quote := "BOEM provides the governor of the" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.303», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.303», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.303», "b", some 3⟩, rules := [{ kind := .duty, who := "BOEM", what := "provide characteristics and field identification upon request", refs := [⟨UsLaw.Usc.T43.«s1337», "g/1", some 76⟩], quote := "BOEM will provide to that governor" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.303», "b/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.303», "b/2", some 5⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s75_817 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.817»,
+noncomputable def c_s556_304 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.304»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.817», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "provide longwall equipment with protective cable-handling and support systems", quote := "Longwall mining equipment must be provided" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T30.«s556.304», "a", some 0⟩, rules := [{ kind := .duty, who := "Director", what := "develop mitigation measures for proposed notice of sale", quote := "The Director will, in consultation with" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.304», "b", some 1⟩, rules := [{ kind := .duty, who := "Director", what := "submit proposed notice of sale to Secretary", quote := "A proposed notice of sale will" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.304», "c", some 2⟩, rules := [{ kind := .duty, who := "BOEM", what := "send proposed notice to governors and publish", cond := ["approved by Secretary"], quote := "BOEM will send a proposed notice" },
+        { kind := .procedure, who := "proposed notice of sale", what := "contain description of area, terms, and stipulations", quote := "contains a description of the area" }] }],
+    worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s75_818 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.818»,
+noncomputable def c_s556_305 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.305»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.818», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "handle energized high-voltage cables", exc := ["motor or shearer cables need training"], quote := "Energized high-voltage cables must not" },
-        { kind := .duty, who := "person", what := "use shock-protective personal protective equipment to train cables", when := "cables need to be trained", quote := "high-voltage insulated gloves, mitts, hooks," }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.818», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.818», "b/1", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "ensure insulated PPE has Class 1 rating meeting ASTM F496-97", amt := ">= 7,500 volts", quote := "voltage rating of at least Class" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.818», "b/2", some 3⟩, rules := [{ kind := .duty, who := "person", what := "examine insulated personal protective equipment before each use", when := "before each use", quote := "Be examined before each use for" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.818», "b/3", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "remove from underground or destroy damaged or defective insulated PPE", when := "damaged or defective", quote := "Be removed from the underground area" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.818», "b/4", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "electrically test insulated PPE every 6 months per ASTM F496-97", when := "every 6 months", quote := "Be electrically tested every 6 months" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s556.305», "a", some 0⟩, rules := [{ kind := .permission, who := "governor of affected State", what := "submit comments on proposed notice of sale", when := "within 60 days after receiving notice", quote := "governors of affected States may submit" },
+        { kind := .permission, who := "local government", what := "comment to BOEM directly", quote := "Local governments may comment to BOEM" },
+        { kind := .duty, who := "local government", what := "send comments to governor of their State", quote := "must also send their comments to" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.305», "b", some 1⟩, rules := [{ kind := .duty, who := "BOEM", what := "provide consistency determination under CZMA", refs := [⟨UsLaw.Usc.T16.«s1456», "", none⟩], quote := "BOEM will provide a consistency determination" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s556_306 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.306»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s556.306», "a", some 0⟩, rules := [{ kind := .duty, who := "Director or governor of coastal State", what := "notify other party in writing of determination", quote := "Director or the governor will notify" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.306», "b", some 1⟩, rules := [{ kind := .duty, who := "Director", what := "provide identification of areas, schedule, and resource estimate", quote := "Director will provide to the governor" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.306», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.306», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.306», "c", some 4⟩, rules := [{ kind := .duty, who := "Director", what := "provide characteristics and field identification upon request", quote := "Director will provide to such governor" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.306», "c/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.306», "c/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.306», "d", some 7⟩, rules := [{ kind := .permission, who := "Director and governor of coastal State", what := "enter agreement for equitable disposition of revenues", refs := [⟨UsLaw.Usc.T43.«s1337», "g/3", some 82⟩, ⟨UsLaw.Usc.T43.«s1337», "g/2", some 81⟩], quote := "Director and the governor of the" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.306», "e", some 8⟩, rules := [{ kind := .permission, who := "BOEM", what := "proceed with leasing of tracts", cond := ["agreement not entered within 90 days"], quote := "BOEM may nevertheless proceed with the" },
+        { kind := .duty, who := "BOEM", what := "deposit revenues in separate account in Treasury", cond := ["agreement not entered within 90 days"], amt := "27%", refs := [⟨UsLaw.Usc.T43.«s1337», "g/2", some 81⟩], quote := "all revenues will be deposited in" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s556_307 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.307»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s556.307», "a", some 0⟩, rules := [{ kind := .duty, who := "BOEM", what := "consider all comments and recommendations received", quote := "BOEM will consider all comments and" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.307», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "accept recommendations of State or local government", cond := ["comments provide reasonable balance", "consultation opportunity provided"], refs := [⟨UsLaw.Usc.T43.«s1332», "", none⟩, ⟨UsLaw.Usc.T43.«s1801», "", none⟩], quote := "Secretary will accept the recommendations of" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.307», "c", some 2⟩, rules := [{ kind := .duty, who := "BOEM", what := "send written reasons for determination to governor", quote := "BOEM will send to each governor" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s556_308 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.308»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s556.308», "a", some 0⟩, rules := [{ kind := .duty, who := "BOEM", what := "publish final notice of sale", when := "at least 30 days before sale", quote := "BOEM publishes a final notice of" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.308», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.308», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.308», "b", some 3⟩, rules := [{ kind := .procedure, who := "BOEM", what := "offer oil and gas tracts by competitive bid", quote := "Oil and gas tracts are offered" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.308», "c", some 4⟩, rules := [{ kind := .prohibition, who := "BOEM", what := "offer oil and gas tract exceeding 5,760 acres", exc := ["BOEM finds larger area necessary"], amt := "5760 acres", quote := "no individual tract for oil and" },
+        { kind := .duty, who := "BOEM", what := "specify tract size in final notice of sale", cond := ["area larger than 5,760 acres necessary"], amt := "5760 acres", quote := "the size of any such tract" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.308», "d", some 5⟩, rules := [{ kind := .procedure, who := "final notice of sale", what := "reference or link to OCS lease form", quote := "The final notice of sale references" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s75_819 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.819»,
+noncomputable def c_s556_309 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.309»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.819», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "maintain motor-starter enclosure separation and interlocks per § 18.53(a),(b)", refs := [⟨UsLaw.Cfr.T30.«s18.53», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s18.53», "b", some 1⟩], quote := "Compartment separation and cover interlock switches" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s556.309», "a", some 0⟩, rules := [{ kind := .permission, who := "BOEM", what := "offer block in unscheduled sale", exc := ["prohibited under paragraph (c)"], refs := [⟨UsLaw.Cfr.T30.«s556.309», "c", some 5⟩, ⟨UsLaw.Cfr.T30.«s556.309», "a/1", some 1⟩, ⟨UsLaw.Cfr.T30.«s556.309», "a/2", some 2⟩, ⟨UsLaw.Cfr.T30.«s556.309», "a/3", some 3⟩], quote := "BOEM may offer a block within" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.309», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.309», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.309», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.309», "b", some 4⟩, rules := [{ kind := .permission, who := "BOEM", what := "disclose classification of block as development block", quote := "BOEM may disclose the classification of" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.309», "c", some 5⟩, rules := [{ kind := .prohibition, who := "BOEM", what := "offer blocks in Central or Western Gulf unscheduled", scope := "Central or Western Gulf of Mexico", quote := "Blocks in the Central or Western" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s556_400 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.400»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s556.400», "", none⟩, rules := [{ kind := .duty, who := "bidder, record title holder, operating rights owner", what := "obtain qualification number from BOEM", quote := "must first obtain a qualification number" }] }],
     worded := [none] }
 
-noncomputable def c_s75_820 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.820»,
+noncomputable def c_s556_401 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.401»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.820», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "perform electrical work on longwall equipment unless qualified under § 75.153", refs := [⟨UsLaw.Cfr.T30.«s75.153», "", none⟩], quote := "performed only by persons qualified under" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.820», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.820», "b/1", some 2⟩, rules := [{ kind := .duty, who := "qualified person", what := "deenergize circuit or equipment with circuit-interrupting device", when := "prior to performing electrical work", refs := [⟨UsLaw.Cfr.T30.«s75.820», "d", some 9⟩], quote := "Deenergize the circuit or equipment with" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.820», "b/2", some 3⟩, rules := [{ kind := .duty, who := "qualified person", what := "open disconnecting device and ground conductors on high-voltage circuits", when := "prior to performing electrical work", refs := [⟨UsLaw.Cfr.T30.«s75.820», "d", some 9⟩], quote := "Open the circuit disconnecting device. On" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.820», "b/3", some 4⟩, rules := [{ kind := .duty, who := "qualified person", what := "lock out disconnecting device with individual padlock", when := "prior to performing electrical work", refs := [⟨UsLaw.Cfr.T30.«s75.820», "d", some 9⟩], quote := "Lock out the disconnecting device with" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.820», "b/4", some 5⟩, rules := [{ kind := .duty, who := "qualified person", what := "tag disconnecting device identifying worker and circuit", when := "prior to performing electrical work", refs := [⟨UsLaw.Cfr.T30.«s75.820», "d", some 9⟩], quote := "Tag the disconnecting device to identify" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.820», "c", some 6⟩, rules := [{ kind := .prohibition, who := "person", what := "remove padlock or tag installed by another person", exc := ["installer unavailable and authorized person removes per conditions"], refs := [⟨UsLaw.Cfr.T30.«s75.820», "c/1", some 7⟩, ⟨UsLaw.Cfr.T30.«s75.820», "c/2", some 8⟩], quote := "Each padlock and tag must be" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.820», "c/1", some 7⟩, rules := [{ kind := .duty, who := "person", what := "be qualified under paragraph (a) to remove lock and tag", refs := [⟨UsLaw.Cfr.T30.«s75.820», "a", some 0⟩], quote := "authorized person is qualified under paragraph" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.820», "c/2", some 8⟩, rules := [{ kind := .duty, who := "operator", what := "ensure lock installer is aware of removal before resuming work", quote := "operator ensures that the person who" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.820», "d", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.820», "d/1", some 10⟩, rules := [{ kind := .prohibition, who := "person", what := "troubleshoot and test energized circuits on high-voltage circuits", scope := "low- and medium-voltage only", quote := "On low- and medium-voltage circuits;" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.820», "d/2", some 11⟩, rules := [{ kind := .prohibition, who := "person", what := "troubleshoot and test energized circuits for non-voltage/current purposes", scope := "determine voltages and currents only", quote := "purpose of troubleshooting and testing is" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.820», "d/3", some 12⟩, rules := [{ kind := .duty, who := "qualified person", what := "wear required protective gloves when circuit exceeds 40 volts", amt := "> 40 volts", quote := "persons qualified to perform electrical work" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.820», "d/4", some 13⟩, rules := [{ kind := .duty, who := "operator", what := "ensure rubber insulating gloves are rated for nominal circuit voltage", cond := ["voltage > 120V nominal and not intrinsically safe"], amt := "> 120 volts", quote := "Rubber insulating gloves must be rated" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.820», "e", some 14⟩, rules := [{ kind := .duty, who := "qualified person", what := "deenergize, disconnect, ground, lockout, tag adjacent high-voltage circuit", when := "before troubleshooting low/medium circuit in same compartment", refs := [⟨UsLaw.Cfr.T30.«s75.820», "b", some 1⟩], quote := "Before troubleshooting and testing a low-" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.820», "f", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.820», "f/1", some 16⟩, rules := [{ kind := .permission, who := "operator", what := "deenergize high-voltage belt entry cables prior to conveyor work", when := "prior to installation/removal of conveyor structure", quote := "Prior to the installation or removal" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.820», "f/2", some 17⟩, rules := [{ kind := .permission, who := "operator", what := "guard high-voltage belt entry cables per § 75.816", when := "prior to installation/removal of conveyor structure", refs := [⟨UsLaw.Cfr.T30.«s75.816», "", none⟩], quote := "Guarded in accordance with § 75.816" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.820», "f/3", some 18⟩, rules := [{ kind := .permission, who := "operator", what := "locate high-voltage belt entry cables at least 6.5 feet above floor", when := "prior to installation/removal of conveyor structure", amt := ">= 6.5 feet", quote := "Located at least 6.5 feet above" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
+      { loc := ⟨UsLaw.Cfr.T30.«s556.401», "a", some 0⟩, rules := [{ kind := .right, who := "applicant", what := "qualify to hold lease and obtain number", cond := ["applicant submits required evidence"], refs := [⟨UsLaw.Cfr.T30.«s556.402», "", none⟩, ⟨UsLaw.Cfr.T30.«s556.401», "a/1", some 1⟩, ⟨UsLaw.Cfr.T30.«s556.401», "a/2", some 2⟩, ⟨UsLaw.Cfr.T30.«s556.401», "a/3", some 3⟩, ⟨UsLaw.Cfr.T30.«s556.401», "a/4", some 4⟩, ⟨UsLaw.Cfr.T30.«s556.401», "a/5", some 5⟩, ⟨UsLaw.Cfr.T30.«s556.401», "a/6", some 6⟩, ⟨UsLaw.Cfr.T30.«s556.401», "a/7", some 7⟩], quote := "You may become qualified to hold" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.401», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.401», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.401», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.401», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.401», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.401», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.401», "a/7", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.401», "b", some 8⟩, rules := [{ kind := .penalty, who := "applicant", what := "face penalties of 18 U.S.C. 1001", refs := [⟨UsLaw.Usc.T18.«s1001», "", none⟩, ⟨UsLaw.Cfr.T30.«s556.401», "a/1", some 1⟩, ⟨UsLaw.Cfr.T30.«s556.401», "a/2", some 2⟩, ⟨UsLaw.Cfr.T30.«s556.401», "a/3", some 3⟩, ⟨UsLaw.Cfr.T30.«s556.401», "a/4", some 4⟩, ⟨UsLaw.Cfr.T30.«s556.401», "a/5", some 5⟩, ⟨UsLaw.Cfr.T30.«s556.401», "a/6", some 6⟩], quote := "are subject to the penalties of" },
+        { kind := .permission, who := "BOEM", what := "issue qualification number", cond := ["evidence acceptable to BOEM provided"], quote := "BOEM may issue you a qualification" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
-noncomputable def c_s75_821 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.821»,
+noncomputable def c_s556_402 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.402»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.821», "a", some 0⟩, rules := [{ kind := .duty, who := "qualified person", what := "test and examine high-voltage longwall equipment at least every 7 days", when := "at least once every 7 days", refs := [⟨UsLaw.Cfr.T30.«s75.153», "", none⟩, ⟨UsLaw.Cfr.T30.«s75.814», "c", some 14⟩], quote := "At least once every 7 days," }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.821», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "examine and test ground-wire monitor at least every 30 days", when := "at least once each 30 days", quote := "examined and tested at least once" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.821», "c", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "remove hazardous equipment immediately from service or repair immediately", when := "examination reveals hazard", quote := "equipment must be removed from service" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.821», "d", some 3⟩, rules := [{ kind := .duty, who := "person", what := "certify examinations and tests by signature and date upon completion", when := "at completion of examinations and tests", quote := "certify by signature and date that" },
-        { kind := .duty, who := "operator", what := "record unsafe conditions and corrective action, keeping records one year", amt := ">= 1 year", quote := "record must be made of any" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s556.402», "a", some 0⟩, rules := [{ kind := .permission, who := "applicant", what := "present existing qualification number to BOEM", quote := "you may present that number to" },
+        { kind := .duty, who := "applicant", what := "provide required information to qualify", exc := ["qualification number already issued"], refs := [⟨UsLaw.Cfr.T30.«s556.402», "b", some 1⟩, ⟨UsLaw.Cfr.T30.«s556.402», "c", some 2⟩], quote := "you must provide the information in" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.402», "b", some 1⟩, rules := [{ kind := .duty, who := "natural person", what := "submit evidence of citizenship, nationality, or resident status", refs := [⟨UsLaw.Cfr.T30.«s556.401», "a/1", some 1⟩, ⟨UsLaw.Cfr.T30.«s556.401», "a/2", some 2⟩], quote := "A natural person must be a" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.402», "c", some 2⟩, rules := [{ kind := .duty, who := "non-natural person", what := "submit evidence of authorization and binding persons", refs := [⟨UsLaw.Cfr.T30.«s556.402», "d", some 6⟩, ⟨UsLaw.Cfr.T30.«s556.402», "c/1", some 3⟩, ⟨UsLaw.Cfr.T30.«s556.402», "c/2", some 4⟩, ⟨UsLaw.Cfr.T30.«s556.402», "c/3", some 5⟩], quote := "A person who is not a" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.402», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.402», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.402», "c/3", some 5⟩, rules := [{ kind := .duty, who := "non-natural person", what := "maintain and update information on authority to bind", quote := "You must maintain and regularly update" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.402», "d", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.402», "d/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.402», "d/1/i", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.402», "d/1/ii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.402», "d/1/ii/A", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.402», "d/1/ii/B", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.402», "d/1/ii/C", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.402», "d/2", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.402», "d/2/i", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.402», "d/2/ii", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.402», "d/2/iii", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.402», "d/2/iv", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.402», "d/3", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.402», "d/3/i", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.402», "d/3/ii", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.402», "d/3/iii", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.402», "d/3/iv", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.402», "d/4", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.402», "d/4/i", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.402», "d/4/ii", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.402», "e", some 26⟩, rules := [{ kind := .duty, who := "non-natural person", what := "submit evidence certified by highest level of management", cond := ["person type not listed in (c) or (d)"], refs := [⟨UsLaw.Cfr.T30.«s556.402», "c", some 2⟩, ⟨UsLaw.Cfr.T30.«s556.402», "d", some 6⟩], quote := "evidence of such eligibility will be" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.402», "f", some 27⟩, rules := [{ kind := .duty, who := "qualification number holder", what := "ensure qualification number not used outside operating rules", quote := "is responsible to ensure that it" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.402», "g", some 28⟩, rules := [{ kind := .penalty, who := "submitting person", what := "face penalties under 18 U.S.C. 1001", refs := [⟨UsLaw.Usc.T18.«s1001», "", none⟩, ⟨UsLaw.Cfr.T30.«s556.402», "c", some 2⟩, ⟨UsLaw.Cfr.T30.«s556.402», "d", some 6⟩, ⟨UsLaw.Cfr.T30.«s556.402», "e", some 26⟩], quote := "submitted subject to 18 U.S.C." }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.402», "h", some 29⟩, rules := [{ kind := .prohibition, who := "person", what := "hold leases on OCS | until: evidence accepted and qualification number issued", quote := "A person may not hold leases" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.402», "h/i", some 30⟩, rules := [{ kind := .permission, who := "applicant", what := "meet corporate seal requirement per § 556.107", refs := [⟨UsLaw.Cfr.T30.«s556.107», "", none⟩], quote := "you may meet the requirement as" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30] }
+
+noncomputable def c_s556_403 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.403»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s556.403», "", none⟩, rules := [{ kind := .effect, who := "person", what := "disqualified from acquiring OCS lease or interest", cond := ["condition in (a), (b), or (c) met"], refs := [⟨UsLaw.Cfr.T30.«s556.403», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s556.403», "b", some 1⟩, ⟨UsLaw.Cfr.T30.«s556.403», "c", some 2⟩], quote := "You may be disqualified from acquiring" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.403», "a", some 0⟩, rules := [{ kind := .effect, who := "person", what := "disqualified from acquiring lease", cond := ["excluded from Federal non-procurement transaction"], exc := ["Department approves exception"], quote := "You or your principals are excluded" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.403», "b", some 1⟩, rules := [{ kind := .effect, who := "person", what := "disqualified from acquiring lease", cond := ["Secretary finds failure of due diligence"], refs := [⟨UsLaw.Usc.T43.«s1337», "d", some 72⟩], quote := "Secretary finds, after notice and hearing" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.403», "c", some 2⟩, rules := [{ kind := .power, who := "BOEM", what := "disqualify person based on unacceptable operating performance", quote := "BOEM disqualifies you from acquiring a" },
+        { kind := .duty, who := "BOEM", what := "provide adequate notice and hearing opportunity", exc := ["BSEE already provided notice and hearing"], quote := "BOEM will give you adequate notice" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s556_404 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.404»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s556.404», "", none⟩, rules := [{ kind := .duty, who := "person", what := "comply with non-procurement debarment regulations", quote := "You must comply with the Department's" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.404», "a", some 0⟩, rules := [{ kind := .duty, who := "person", what := "notify BOEM of exclusion disqualification conviction or indictment", exc := ["disclosed and received Department exception"], when := "before signing lease or becoming operator", refs := [⟨UsLaw.Cfr.T2.«s180.135», "", none⟩, ⟨UsLaw.Cfr.T2.«s1400.137», "", none⟩], quote := "You must notify BOEM if you" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.404», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.404», "b/1", some 2⟩, rules := [{ kind := .duty, who := "person", what := "verify lower tier person is not excluded or disqualified", when := "before entering covered transaction", refs := [⟨UsLaw.Cfr.T2.«s180.200», "", none⟩], quote := "Verify that the person is not" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.404», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.404», "b/2/i", some 4⟩, rules := [{ kind := .duty, who := "person", what := "require lower tier person to comply with debarment rules", when := "before entering covered transaction", quote := "Comply with 2 CFR part 180," }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.404», "b/2/ii", some 5⟩, rules := [{ kind := .duty, who := "person", what := "require lower tier person flow down compliance obligations", when := "before entering covered transaction", quote := "Include the obligation to comply with" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.404», "c", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.404», "c/1", some 7⟩, rules := [{ kind := .duty, who := "person", what := "immediately notify BOEM in writing of failure to disclose", when := "after entering covered transaction", quote := "immediately notify BOEM in writing if" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.404», "c/2", some 8⟩, rules := [{ kind := .duty, who := "person", what := "immediately notify BOEM in writing of meeting exclusion criteria", when := "after entering covered transaction", refs := [⟨UsLaw.Cfr.T2.«s180.800», "", none⟩], quote := "Due to changed circumstances, you or" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s556_405 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.405»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s556.405», "", none⟩, rules := [{ kind := .duty, who := "person", what := "notify BOEM of merger name change or business form change", when := "within one year of effective date or filing", quote := "You must notify BOEM of any" }] }],
+    worded := [none] }
+
+noncomputable def c_s556_500 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.500»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s556.500», "a", some 0⟩, rules := [{ kind := .duty, who := "bidder", what := "submit separate sealed bid for entire tract or unit", quote := "You must submit a separate sealed" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.500», "b", some 1⟩, rules := [{ kind := .duty, who := "BOEM", what := "require deposit for each bid", quote := "BOEM requires a deposit for each" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.500», "c", some 2⟩, rules := [{ kind := .effect, who := "bid deposit", what := "20 percent of bid amount", exc := ["otherwise specified in final notice"], amt := "20%", quote := "the bid deposit amount will be" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.500», "d", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "submit bid on OCS tract", cond := ["Secretary finds noncompliance with diligence requirements"], refs := [⟨UsLaw.Usc.T43.«s1337», "d", some 72⟩], quote := "You may not submit a bid" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.500», "e", some 4⟩, rules := [{ kind := .effect, who := "high bid rejection", what := "final departmental decision subject only to reconsideration", refs := [⟨UsLaw.Cfr.T30.«s556.517», "", none⟩], quote := "the decision is final for the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s556_501 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.501»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s556.501», "", none⟩, rules := [{ kind := .duty, who := "BOEM", what := "evaluate every bid to ensure fair market value", refs := [⟨UsLaw.Usc.T43.«s1344», "a/4", some 12⟩, ⟨UsLaw.Usc.T43.«s1352», "a/1/A", some 2⟩], quote := "BOEM must evaluate every bid to" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.501», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.501», "a/1", some 1⟩, rules := [{ kind := .duty, who := "bidder", what := "list geophysical surveys and info used in bid decision", cond := ["GDIS required"], refs := [⟨UsLaw.Cfr.T30.«s551.12», "b", some 3⟩, ⟨UsLaw.Cfr.T30.«s551.12», "c", some 6⟩], quote := "A list of geophysical surveys or" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.501», "a/2", some 2⟩, rules := [{ kind := .duty, who := "bidder", what := "provide complete record and areal extent maps of surveys", cond := ["GDIS required"], refs := [⟨UsLaw.Cfr.T30.«s551.12», "b", some 3⟩, ⟨UsLaw.Cfr.T30.«s551.12», "c", some 6⟩], quote := "An accurate and complete record of" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.501», "b", some 3⟩, rules := [{ kind := .duty, who := "bidder", what := "submit GDIS even without reliance on proprietary data", cond := ["GDIS required"], quote := "GDIS must be submitted even if" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.501», "c", some 4⟩, rules := [{ kind := .duty, who := "bidder", what := "submit GDIS in separate sealed envelope or electronic format", quote := "The bidder must submit each GDIS" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.501», "d", some 5⟩, rules := [{ kind := .duty, who := "BOEM", what := "describe additional bidding info requirements in final notice", cond := ["BOEM requires additional info"], quote := "describe the additional information requirements in" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.501», "e", some 6⟩, rules := [{ kind := .duty, who := "BOEM", what := "reimburse bidders for compliance costs", refs := [⟨UsLaw.Cfr.T30.«s550.196», "", none⟩, ⟨UsLaw.Cfr.T30.«s551.13», "", none⟩], quote := "BOEM will reimburse bidders for the" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.501», "f", some 7⟩, rules := [{ kind := .effect, who := "noncompliant bid", what := "deemed incomplete and invalid", quote := "Bids that are not made in" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s556_511 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.511»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s556.511», "", none⟩, rules := [{ kind := .purpose, who := "BOEM", what := "implement joint bidding restrictions under EPCA", refs := [⟨UsLaw.Usc.T42.«s6213», "", none⟩], quote := "BOEM implements 42 U.S.C. 6213" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.511», "a", some 0⟩, rules := [{ kind := .duty, who := "BOEM", what := "publish restricted joint bidders list twice yearly", quote := "BOEM publishes twice yearly in the" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.511», "a/1", some 1⟩, rules := [{ kind := .definition, who := "restricted joint bidders list", what := "persons exceeding 1.6 million barrels average daily production", amt := "1600000 barrels", quote := "Consists of the persons chargeable with" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.511», "a/2", some 2⟩, rules := [{ kind := .effect, who := "restricted joint bidders list", what := "based on filed statement of production", refs := [⟨UsLaw.Cfr.T30.«s556.513», "", none⟩], quote := "Is based upon the statement of" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.511», "b", some 3⟩, rules := [{ kind := .duty, who := "BOEM", what := "send copy of listing order to restricted bidder", quote := "BOEM will send you a copy" },
+        { kind := .right, who := "restricted bidder", what := "appeal listing order to Interior Board of Land Appeals", quote := "You may appeal this order to" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.511», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.511», "c/1", some 5⟩, rules := [{ kind := .prohibition, who := "restricted bidder", what := "bid jointly with person in other restricted bidder group", when := "during applicable 6-month bidding period", quote := "Jointly with another person in any" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.511», "c/2", some 6⟩, rules := [{ kind := .prohibition, who := "restricted bidder", what := "bid separately if agreed to resulting joint lease ownership", when := "during 6-month bidding period", quote := "Separately during the 6-month bidding period" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.511», "d", some 7⟩, rules := [{ kind := .prohibition, who := "restricted bidder", what := "make pre-bidding agreement conveying potential lease interest to restricted bidder", quote := "make any pre-bidding agreement for the" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.511», "e", some 8⟩, rules := [{ kind := .prohibition, who := "person", what := "make pre-bidding conveyance agreement to multiple restricted bidder groups", quote := "prohibited from making any pre-bidding agreement" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.511», "f", some 9⟩, rules := [{ kind := .prohibition, who := "bidder", what := "unlawful combination with or intimidation of bidders", refs := [⟨UsLaw.Usc.T18.«s1860», "", none⟩], quote := "prohibited from unlawful combination with, or" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s556_512 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.512»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s556.512», "", none⟩, rules := [{ kind := .effect, who := "specified bid", what := "disqualified and rejected in its entirety", quote := "The following bids for any oil" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.512», "a", some 0⟩, rules := [{ kind := .effect, who := "joint bid", what := "disqualified if submitted by restricted joint bidders", refs := [⟨UsLaw.Cfr.T30.«s556.512», "", none⟩], quote := "A joint bid submitted by two" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.512», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.512», "b/1", some 2⟩, rules := [{ kind := .effect, who := "joint bid", what := "disqualified if non-reporting high producer joins bid", amt := "1600000 barrels", refs := [⟨UsLaw.Cfr.T30.«s556.512», "", none⟩, ⟨UsLaw.Cfr.T30.«s556.513», "", none⟩], quote := "One or more of those persons" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.512», "b/2", some 3⟩, rules := [{ kind := .effect, who := "joint bid", what := "disqualified if participant failed to file detailed production report", refs := [⟨UsLaw.Cfr.T30.«s556.512», "", none⟩, ⟨UsLaw.Cfr.T30.«s556.513», "", none⟩], quote := "Any of those persons have failed" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.512», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.512», "c/1", some 5⟩, rules := [{ kind := .effect, who := "bid", what := "disqualified if pre-agreed to convey partial interest between restricted bidders", exc := ["expressly required by law"], refs := [⟨UsLaw.Cfr.T30.«s556.512», "", none⟩], quote := "For the assignment, transfer, sale, or" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.512», "c/2", some 6⟩, rules := [{ kind := .effect, who := "bid", what := "disqualified if pre-agreed to convey partial fractional interest between restricted bidders", exc := ["expressly required by law"], refs := [⟨UsLaw.Cfr.T30.«s556.512», "", none⟩], quote := "For the assignment, sale, transfer or" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.512», "c/3", some 7⟩, rules := [{ kind := .effect, who := "bid", what := "disqualified if non-restricted person agrees to convey tract interest to restricted bidders", exc := ["expressly required by law"], refs := [⟨UsLaw.Cfr.T30.«s556.512», "", none⟩], quote := "For the assignment, sale, transfer, or other conveyance of any" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.512», "c/4", some 8⟩, rules := [{ kind := .effect, who := "bid", what := "disqualified if conveyance party exceeds production threshold without filing statement", exc := ["expressly required by law"], amt := "1600000 barrels", refs := [⟨UsLaw.Cfr.T30.«s556.512», "", none⟩, ⟨UsLaw.Cfr.T30.«s556.513», "", none⟩], quote := "where any party to the conveyance" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.512», "d", some 9⟩, rules := [{ kind := .effect, who := "bid", what := "disqualified if submitted by person filing false production report", refs := [⟨UsLaw.Cfr.T30.«s556.512», "", none⟩], quote := "A bid submitted by or in" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s556_513 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.513»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s556.513», "a", some 0⟩, rules := [{ kind := .duty, who := "person", what := "file statement of production specifying daily production exceeded threshold", cond := ["average daily production exceeded 1.6 million barrels"], amt := "1600000 barrels", refs := [⟨UsLaw.Cfr.T30.«s556.514», "", none⟩], quote := "You must file a statement of" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.513», "b", some 1⟩, rules := [{ kind := .definition, who := "prior production period", what := "preceding July through December or January through June", quote := "The prior production periods are as" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.513», "c", some 2⟩, rules := [{ kind := .duty, who := "person", what := "file statement of production by March 17 or September 17", quote := "You must file the statement of" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.513», "d", some 3⟩, rules := [{ kind := .power, who := "BOEM", what := "require detailed report of production", cond := ["required to file statement of production"], quote := "BOEM may require you to submit" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.513», "d/1", some 4⟩, rules := [{ kind := .duty, who := "person", what := "list crude oil natural gas liquids and gas produced worldwide", scope := "detailed report of production", quote := "detailed report of production must list" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.513», "d/1/i", some 5⟩, rules := [{ kind := .procedure, who := "crude oil measurement", what := "custody transfer delivery volumes adjusted for inventories and BS&W", scope := "detailed report of production", quote := "established by measurement of volumes delivered" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.513», "d/1/ii", some 6⟩, rules := [{ kind := .procedure, who := "natural gas liquids measurement", what := "include gas liquefied at separators field facilities or plants", scope := "detailed report of production", quote := "include gas liquefied at surface separators," }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.513», "d/1/iii", some 7⟩, rules := [{ kind := .procedure, who := "natural gas measurement", what := "include adjustments for returned gas liquids removal and non-hydrocarbon gases", scope := "detailed report of production", quote := "include adjustments, where applicable, to" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.513», "d/2", some 8⟩, rules := [{ kind := .duty, who := "person", what := "submit detailed report within 30 days of request", when := "within 30 days of request", quote := "You must submit the detailed report" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.513», "d/3", some 9⟩, rules := [{ kind := .power, who := "BOEM", what := "inspect and copy production records to verify statement", quote := "BOEM may inspect and copy any" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.513», "e", some 10⟩, rules := [{ kind := .power, who := "Department", what := "cancel lease awarded in reliance upon misrepresented statement of production", cond := ["statement of production misrepresents chargeable production"], quote := "Department may cancel any lease awarded" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s556_514 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.514»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s556.514», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.514», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "chargeable production", what := "sum average daily production using statutory conversion factors", amt := "60 °F", refs := [⟨UsLaw.Usc.T42.«s6213», "b/2", some 3⟩, ⟨UsLaw.Usc.T42.«s6213», "b/3", some 4⟩], quote := "Your average daily production in barrels" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.514», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "chargeable production", what := "sum proportionate share of production owned by interest-related persons", quote := "Your proportionate share of the average" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.514», "b", some 3⟩, rules := [{ kind := .procedure, who := "production", what := "includes 100 percent of production from subsidiaries and parent persons", refs := [⟨UsLaw.Cfr.T30.«s556.514», "a/1", some 1⟩], quote := "your production includes 100 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.514», "b/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.514», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.514», "b/3", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.514», "b/4", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.514», "c", some 8⟩, rules := [{ kind := .definition, who := "interest", what := "at least five percent ownership or control of person", amt := "5%", refs := [⟨UsLaw.Cfr.T30.«s556.514», "a/2", some 2⟩], quote := "interest means at least a five" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.514», "c/1", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.514», "c/2", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.514», "d", some 11⟩, rules := [{ kind := .definition, who := "subsidiary", what := "person 50 percent or more voting stock owned or controlled", amt := "50%", quote := "subsidiary means a person, 50 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.514», "e", some 12⟩, rules := [{ kind := .effect, who := "chargeable production", what := "includes production from production payments and working or royalty interests", quote := "production chargeable to you includes, but" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.514», "f", some 13⟩, rules := [{ kind := .duty, who := "person", what := "adjust production for BS&W, non-hydrocarbons, liquids, and returned gas", quote := "production must be measured with appropriate" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.514», "f/1", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.514», "f/2", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.514», "f/3", some 16⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s556_515 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.515»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s556.515», "", none⟩, rules := [{ kind := .power, who := "BOEM", what := "exempt person from reporting or joint bidding restrictions", cond := ["extremely high costs in area preclude exploration and development"], refs := [⟨UsLaw.Cfr.T30.«s556.511», "", none⟩, ⟨UsLaw.Cfr.T30.«s556.512», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s556.512», "b", some 1⟩, ⟨UsLaw.Cfr.T30.«s556.512», "c", some 4⟩, ⟨UsLaw.Cfr.T30.«s556.513», "", none⟩], quote := "BOEM may exempt you from some" }] }],
+    worded := [none] }
+
+noncomputable def c_s556_516 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.516»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s556.516», "a", some 0⟩, rules := [{ kind := .duty, who := "BOEM", what := "publicly open sealed bids at specified time and place", quote := "BOEM opens the sealed bids at" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.516», "b", some 1⟩, rules := [{ kind := .power, who := "BOEM", what := "reject any and all bids received regardless of amount", quote := "BOEM reserves the right to reject" },
+        { kind := .duty, who := "BOEM", what := "accept or reject all bids within 90 days", when := "within 90 days of opening", quote := "BOEM accepts or rejects all bids" },
+        { kind := .duty, who := "BOEM", what := "notify bidders in writing prior to expiration of period", cond := ["extending 90-day period"], quote := "BOEM will notify bidder(s) in writing" },
+        { kind := .effect, who := "unaccepted bid", what := "deemed rejected if not accepted within prescribed period", quote := "Any bid not accepted within the" },
+        { kind := .duty, who := "BOEM", what := "refund deposit with accrued interest upon bid rejection", cond := ["bid is rejected"], quote := "BOEM will refund any money deposited" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.516», "c", some 2⟩, rules := [{ kind := .duty, who := "BOEM", what := "notify bidders submitting tie high bids", cond := ["highest bids are a tie"], quote := "BOEM will notify the bidders who" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.516», "c/1", some 3⟩, rules := [{ kind := .permission, who := "tie bidders", what := "agree to accept lease jointly and notify BOEM", when := "within 15 days after notification", quote := "Agree to accept the lease jointly." }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.516», "c/2", some 4⟩, rules := [{ kind := .permission, who := "tie bidders", what := "agree among themselves which bidder accepts lease", when := "within 15 days after notification", quote := "Agree between/among themselves which bidder will" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.516», "d", some 5⟩, rules := [{ kind := .duty, who := "BOEM", what := "reject all tie bids", cond := ["no agreement submitted"], refs := [⟨UsLaw.Cfr.T30.«s556.516», "c", some 2⟩], quote := "BOEM will reject all the tie" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.516», "e", some 6⟩, rules := [{ kind := .effect, who := "Attorney General", what := "30 days to review lease sale before BOEM accepts bids", when := "within 30 days", quote := "Attorney General, in consultation with the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s556_517 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.517»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s556.517», "a", some 0⟩, rules := [{ kind := .effect, who := "authorized officer decision", what := "final Department action subject only to reconsideration by Director", refs := [⟨UsLaw.Cfr.T30.«s556.517», "b", some 1⟩], quote := "decision of the authorized officer on" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.517», "b", some 1⟩, rules := [{ kind := .permission, who := "rejected bidder", what := "file written request for reconsideration with Director", when := "within 15 days of bid rejection", quote := "you may file a written request" },
+        { kind := .right, who := "rejected bidder", what := "receive written response affirming or reversing rejection", quote := "You will receive a written response" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.517», "c", some 2⟩, rules := [{ kind := .prohibition, who := "rejected bidder", what := "appeal Director reconsideration decision to IBLA", quote := "not subject to appeal to the" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s556_520 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.520»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s556.520», "a", some 0⟩, rules := [{ kind := .duty, who := "BOEM", what := "provide lease copies to high bidder upon bid acceptance", cond := ["BOEM accepts bid"], quote := "BOEM will provide you with the" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.520», "a/1", some 1⟩, rules := [{ kind := .duty, who := "high bidder", what := "execute all lease copies", when := "within 11 business days after receipt", quote := "Execute all copies of the lease;" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.520», "a/2", some 2⟩, rules := [{ kind := .duty, who := "high bidder", what := "pay first year's rental", when := "within 11 business days after receipt", quote := "Pay the first year's rental;" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.520», "a/3", some 3⟩, rules := [{ kind := .duty, who := "high bidder", what := "pay balance of bonus bid", exc := ["deferred under paragraph (b)"], when := "within 11 business days after receipt", refs := [⟨UsLaw.Cfr.T30.«s556.520», "b", some 6⟩], quote := "Pay the balance of the bonus" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.520», "a/4", some 4⟩, rules := [{ kind := .duty, who := "high bidder", what := "comply with subpart I bonding requirements", when := "within 11 business days after receipt", quote := "Comply with subpart I of this" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.520», "a/5", some 5⟩, rules := [{ kind := .duty, who := "high bidder", what := "return executed lease copies and required security to BOEM", when := "within 11 business days after receipt", quote := "Return all copies of the executed" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.520», "b", some 6⟩, rules := [{ kind := .power, who := "BOEM", what := "defer bonus bid payment up to five years", cond := ["provided in final notice of sale"], amt := "up to 5 years", quote := "BOEM may defer any part of" },
+        { kind := .duty, who := "high bidder", what := "provide bond guaranteeing deferred bonus bid payment", cond := ["bonus bid deferred"], quote := "You must provide a bond acceptable" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.520», "c", some 7⟩, rules := [{ kind := .penalty, who := "high bidder", what := "forfeiture of deposit", cond := ["failing to execute pay or return within 11 days"], amt := "deposit", quote := "your deposit will be forfeited." },
+        { kind := .duty, who := "BOEM", what := "return deposit with interest", cond := ["tract withdrawn before lease executed"], quote := "BOEM will return any deposit with" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.520», "d", some 8⟩, rules := [{ kind := .duty, who := "high bidder", what := "include authorization evidence from registered person when using agent", cond := ["agent executes lease"], refs := [⟨UsLaw.Cfr.T30.«s556.402», "c/3", some 5⟩], quote := "include evidence with the executed copies" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.520», "e", some 9⟩, rules := [{ kind := .duty, who := "BOEM", what := "send fully executed lease to lessee", when := "after compliance and execution", quote := "BOEM will send you a fully" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s556_521 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.521»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s556.521», "", none⟩, rules := [{ kind := .effect, who := "lease", what := "effective first day of month following execution date", quote := "Your lease is effective on the" },
+        { kind := .permission, who := "lessee", what := "request lease effective first day of execution month", when := "before BOEM executes lease", quote := "You may request in writing, before" }] }],
+    worded := [none] }
+
+noncomputable def c_s556_522 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.522»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s556.522», "", none⟩, rules := [{ kind := .duty, who := "BOEM", what := "state terms and conditions in final notice and lease instrument", quote := "The terms and conditions of the" },
+        { kind := .duty, who := "Director", what := "approve forms for oil gas and sulfur leases", quote := "issued on forms approved by the" }] }],
+    worded := [none] }
+
+noncomputable def c_s556_600 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.600»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s556.600», "a", some 0⟩, rules := [{ kind := .effect, who := "oil and gas lease", what := "primary term is five years", exc := ["deeper water or adverse conditions require longer term"], amt := "5 years", refs := [⟨UsLaw.Cfr.T30.«s556.600», "a/1", some 1⟩, ⟨UsLaw.Cfr.T30.«s556.600», "a/2", some 2⟩], quote := "primary term of an oil and" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.600», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.600», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.600», "b", some 3⟩, rules := [{ kind := .power, who := "BOEM", what := "specify primary term longer than 5 years not exceeding 10", cond := ["adverse conditions criteria met"], amt := "up to 10 years", refs := [⟨UsLaw.Cfr.T30.«s556.600», "a/1", some 1⟩, ⟨UsLaw.Cfr.T30.«s556.600», "a/2", some 2⟩], quote := "it may specify a longer primary" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.600», "c", some 4⟩, rules := [{ kind := .duty, who := "BOEM", what := "specify primary term in final notice and lease instrument", quote := "BOEM will specify the primary term" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.600», "d", some 5⟩, rules := [{ kind := .effect, who := "oil and gas lease", what := "expires at end of primary term unless maintained", refs := [⟨UsLaw.Cfr.T30.«s556.601», "", none⟩], quote := "The lease will expire at the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s556_601 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.601»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s556.601», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.601», "a", some 0⟩, rules := [{ kind := .permission, who := "lessee", what := "maintain lease by producing oil or gas in paying quantities", refs := [⟨UsLaw.Cfr.T30.«s556.601», "", none⟩], quote := "You are producing oil or gas" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.601», "b", some 1⟩, rules := [{ kind := .permission, who := "lessee", what := "maintain lease by approved drilling or reworking operations", refs := [⟨UsLaw.Cfr.T30.«s556.601», "", none⟩, ⟨UsLaw.Cfr.T30.«s250.180», "", none⟩], quote := "You are conducting approved drilling or" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.601», "c", some 2⟩, rules := [{ kind := .permission, who := "lessee", what := "maintain lease by operations on adjacent well directionally entering lease", refs := [⟨UsLaw.Cfr.T30.«s556.601», "", none⟩, ⟨UsLaw.Cfr.T30.«s256.71», "", none⟩], quote := "producing from, or drilling or reworking," }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.601», "d", some 3⟩, rules := [{ kind := .permission, who := "lessee", what := "maintain lease by making compensatory payments", refs := [⟨UsLaw.Cfr.T30.«s556.601», "", none⟩, ⟨UsLaw.Cfr.T30.«s256.72», "", none⟩], quote := "You make compensatory payments on your" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.601», "e", some 4⟩, rules := [{ kind := .permission, who := "lessee", what := "maintain lease by inclusion in BSEE-approved unit", refs := [⟨UsLaw.Cfr.T30.«s556.601», "", none⟩], quote := "Your lease is included in a" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.601», "f", some 5⟩, rules := [{ kind := .permission, who := "lessee", what := "maintain lease through suspension of production or operations", exc := ["gross negligence or willful violation"], refs := [⟨UsLaw.Cfr.T30.«s556.601», "", none⟩, ⟨UsLaw.Cfr.T30.«s250.168», "", none⟩, ⟨UsLaw.Cfr.T30.«s250.180», "", none⟩], quote := "subject to a suspension of production" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s556_602 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.602»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s556.602», "a", some 0⟩, rules := [{ kind := .effect, who := "sulfur lease", what := "primary term not more than 10 years", amt := "up to 10 years", quote := "primary term of not more than" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.602», "b", some 1⟩, rules := [{ kind := .duty, who := "BOEM", what := "announce primary term prior to lease sale", quote := "BOEM will announce the primary" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.602», "c", some 2⟩, rules := [{ kind := .effect, who := "sulfur lease", what := "expires at end of primary term unless maintained", refs := [⟨UsLaw.Cfr.T30.«s556.603», "", none⟩], quote := "The lease will expire at the" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s556_603 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.603»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s556.603», "", none⟩, rules := [{ kind := .permission, who := "lessee", what := "maintain sulfur lease through production operations or BSEE suspension", exc := ["gross negligence or willful violation"], quote := "You may maintain your sulfur lease" }] }],
+    worded := [none] }
+
+noncomputable def c_s556_604 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.604»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s556.604», "a", some 0⟩, rules := [{ kind := .duty, who := "record title owner", what := "perform all administrative and operating lease obligations", quote := "responsible for all administrative and operating" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.604», "b/1", some 2⟩, rules := [{ kind := .effect, who := "record title owner", what := "owns operating rights to the lease", exc := ["operating rights severed by sublease"], quote := "owns operating rights to the lease" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.604», "b/2", some 3⟩, rules := [{ kind := .effect, who := "sublease of operating rights", what := "creates operating rights interest in sublessee", quote := "creates an operating rights interest" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.604», "c", some 4⟩, rules := [{ kind := .permission, who := "record title owner", what := "sublease operating rights up to two depth divisions", scope := "within any given aliquot", quote := "may sublease operating rights for" },
+        { kind := .effect, who := "unleased depth division", what := "remains part of lessee's record title interest", cond := ["subleased divisions exclude entire depth"], quote := "remains part of the lessee/sublessor's" },
+        { kind := .duty, who := "record title owner", what := "define subleased depth intervals with abutting beginning and ending", quote := "must be defined by a beginning" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.604», "d", some 5⟩, rules := [{ kind := .effect, who := "current and prior record title owner", what := "jointly and severally liable for non-monetary obligations", when := "accruing while holding record title interest", refs := [⟨UsLaw.Cfr.T30.«s556.604», "e", some 6⟩], quote := "jointly and severally liable, along with" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.604», "e", some 6⟩, rules := [{ kind := .duty, who := "assignee record title owner", what := "remedy existing environmental or operational problems on lease", refs := [⟨UsLaw.Cfr.T30.«s556.604», "d", some 5⟩], quote := "responsible for remedying all existing environmental" },
+        { kind := .right, who := "assignee record title owner", what := "subrogation against prior lessees", quote := "with subrogation rights against prior" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.604», "f", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.604», "f/1", some 8⟩, rules := [{ kind := .effect, who := "record title owner", what := "primarily liable for pro-rata share of monetary obligations", refs := [⟨UsLaw.Usc.T30.«s1712», "a", some 0⟩], quote := "primarily liable under 30 U.S.C. 1712(a)" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.604», "f/2", some 9⟩, rules := [{ kind := .effect, who := "record title owner", what := "secondarily liable for monetary obligations from severed operating rights", refs := [⟨UsLaw.Usc.T30.«s1712», "a", some 0⟩], quote := "obligation is secondary to that of" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s556_605 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.605»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s556.605», "a", some 0⟩, rules := [{ kind := .right, who := "operating rights owner", what := "enter leased area to explore, develop, produce resources", quote := "right to enter the leased area" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.605», "b", some 1⟩, rules := [{ kind := .right, who := "operating rights owner", what := "authorize another party to conduct operations", exc := ["otherwise prohibited"], quote := "right to authorize another party" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.605», "c", some 2⟩, rules := [{ kind := .procedure, who := "operating rights owner", what := "file designation of operator under § 550.143", when := "designating new operator", refs := [⟨UsLaw.Cfr.T30.«s550.143», "", none⟩], quote := "must file a designation of operator" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.605», "d", some 3⟩, rules := [{ kind := .effect, who := "operating rights owner", what := "liable only for obligations from appertaining portion accrued during ownership", quote := "only liable for obligations arising from" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.605», "e", some 4⟩, rules := [{ kind := .effect, who := "operating rights owner", what := "jointly and severally liable for accrued non-monetary lease obligations", quote := "jointly and severally liable with other" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.605», "f", some 5⟩, rules := [{ kind := .duty, who := "assignee operating rights owner", what := "remedy existing environmental or operational problems on appertaining portion", quote := "responsible, with subrogation rights against prior" },
+        { kind := .right, who := "assignee operating rights owner", what := "subrogation against prior operating rights owners", quote := "subrogation rights against prior operating rights" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.605», "g", some 6⟩, rules := [{ kind := .effect, who := "operating rights owner", what := "primarily liable for monetary obligations on appertaining portion", refs := [⟨UsLaw.Cfr.T30.«s556.604», "f/2", some 9⟩], quote := "primarily liable for monetary obligations pertaining" },
+        { kind := .effect, who := "record title owner", what := "secondarily liable for monetary obligations on subleased portion", refs := [⟨UsLaw.Cfr.T30.«s556.604», "f/2", some 9⟩], quote := "record title owners are secondarily liable" },
+        { kind := .effect, who := "each operating rights owner", what := "primarily liable for pro-rata share of monetary obligations", cond := ["more than one operating rights owner"], quote := "primarily liable for its pro-rata share" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s556_606 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.606»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s556.606», "a", some 0⟩, rules := [{ kind := .effect, who := "BOEM", what := "reserves ownership of and right to extract helium", quote := "reserves the ownership of, and the" },
+        { kind := .duty, who := "lessee", what := "deliver requested helium-containing gas to designated BOEM location", refs := [⟨UsLaw.Usc.T43.«s1341», "f", some 5⟩], quote := "must deliver all or a specified" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.606», "b", some 1⟩, rules := [{ kind := .duty, who := "BOEM", what := "determine reasonable compensation and pay lessee for extraction losses", quote := "determine reasonable compensation and pay you" },
+        { kind := .power, who := "BOEM", what := "erect, maintain, and operate helium extraction equipment on lease", quote := "may erect, maintain, and operate" },
+        { kind := .duty, who := "BOEM", what := "conduct helium extraction without causing substantial gas delivery delays", quote := "conducted in a manner to not cause" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s556_700 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.700»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s556.700», "a", some 0⟩, rules := [{ kind := .permission, who := "lessee", what := "assign whole or partial record title interest", cond := ["approved by BOEM"], quote := "may assign your whole, or a" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.700», "b", some 1⟩, rules := [{ kind := .permission, who := "lessee", what := "sever all or portion of operating rights", cond := ["approved by BOEM"], quote := "may sever all, or a portion" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.700», "c", some 2⟩, rules := [{ kind := .duty, who := "lessee", what := "request approval of each assignment and sublease", quote := "must request approval of each assignment" },
+        { kind := .duty, who := "transferor", what := "describe transferred record title interest by aliquot parts", quote := "must describe, by aliquot parts, the" },
+        { kind := .duty, who := "transferor", what := "describe severed operating rights by aliquot parts and depth levels", quote := "must describe, by officially designated aliquot" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s556_701 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.701»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s556.701», "a", some 0⟩, rules := [{ kind := .duty, who := "Regional Director", what := "provide form to record assignment or severance", quote := "Regional Director will provide the form" },
+        { kind := .procedure, who := "applicant", what := "submit two original transfer instruments within 90 days after execution", when := "within 90 days after execution", refs := [⟨UsLaw.Cfr.T30.«s556.106», "", none⟩], quote := "submit to BOEM two originals of" },
+        { kind := .procedure, who := "applicant", what := "pay service fee listed in § 556.106 via pay.gov", refs := [⟨UsLaw.Cfr.T30.«s556.106», "", none⟩], quote := "pay the service fee listed in" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.701», "b", some 1⟩, rules := [{ kind := .duty, who := "BOEM", what := "consult with and consider views of Attorney General", when := "before approving assignment or transfer", quote := "must consult with, and consider the" },
+        { kind := .power, who := "Secretary of the Interior", what := "act on assignment if Attorney General silent for 30 days", when := "after 30 days of request", quote := "Secretary may act on an assignment" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.701», "c", some 2⟩, rules := [{ kind := .procedure, who := "new owner or sublessee", what := "file designation of operator with assignment approval request", refs := [⟨UsLaw.Cfr.T30.«s550.143», "", none⟩], quote := "must file a designation of operator" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s556_702 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.702»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s556.702», "a", some 0⟩, rules := [{ kind := .effect, who := "assigned and retained portions", what := "segregate into separate and distinct leases", cond := ["all owners assign 100 percent of aliquots"], refs := [⟨UsLaw.Cfr.T30.«s556.703», "", none⟩], quote := "become segregated into separate and distinct" },
+        { kind := .effect, who := "assignee", what := "becomes record title owner of segregated new lease", quote := "assignee(s) becomes the record title owner(s)" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.702», "b", some 1⟩, rules := [{ kind := .effect, who := "transfer of undivided interest", what := "does not segregate lease", cond := ["transfer is less than 100 percent"], quote := "will not segregate the portions of" },
+        { kind := .effect, who := "transfer of undivided interest", what := "creates joint ownership in transferred lease portion", quote := "" },
+        { kind := .effect, who := "transfer of undivided interest", what := "subject to approval by BOEM", quote := "transfer of an undivided interest is" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s556_703 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.703»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s556.703», "a", some 0⟩, rules := [{ kind := .effect, who := "segregated lease", what := "financial assurance requirements of subpart I apply separately", quote := "financial assurance requirements of subpart I" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.703», "b", some 1⟩, rules := [{ kind := .effect, who := "segregated lease", what := "original royalty, minimum royalty, and rental provisions apply separately", quote := "rental provisions of the original lease" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.703», "c", some 2⟩, rules := [{ kind := .duty, who := "BOEM", what := "equitably allocate unused royalty suspension or relief among segregated leases", amt := "up to total remaining amount", quote := "allocate among the segregated leases, on" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.703», "d", some 3⟩, rules := [{ kind := .effect, who := "segregated lease", what := "continues in effect for primary term and per § 556.601", refs := [⟨UsLaw.Cfr.T30.«s556.601», "", none⟩], quote := "continue in full force and effect" },
+        { kind := .effect, who := "noncompliant segregated lease", what := "expires regardless of compliance of other segregated lease", refs := [⟨UsLaw.Cfr.T30.«s556.601», "", none⟩], quote := "does not continue in force even" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s75_822 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.822»,
+noncomputable def c_s556_704 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.704»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.822», "", none⟩, rules := [{ kind := .permission, who := "operator", what := "use type SHD cable with >= No. 16 AWG ground-check conductor", refs := [⟨UsLaw.Cfr.T30.«s75.804», "", none⟩], quote := "high-voltage cables for use on longwalls" },
-        { kind := .duty, who := "operator", what := "use longwall cables MSHA accepted under part 18 or part 7", quote := "cables must be MSHA accepted as" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s556.704», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.704», "a/1", some 1⟩, rules := [{ kind := .power, who := "BOEM", what := "disapprove transfer when party fails compliance or financial assurance", quote := "BOEM may disapprove an assignment or" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.704», "a/2", some 2⟩, rules := [{ kind := .power, who := "BOEM", what := "disapprove transfer unacceptable as to form, content, or transferee qualifications", refs := [⟨UsLaw.Cfr.T30.«s556.401», "", none⟩], quote := "transfer that is not acceptable as" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.704», "a/3", some 3⟩, rules := [{ kind := .power, who := "BOEM", what := "disapprove transfer not conforming to regulations or applicable laws", quote := "transfer does not conform to these" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.704», "b", some 4⟩, rules := [{ kind := .effect, who := "transfer", what := "void if made pursuant to bid-disqualifying prelease agreement", refs := [⟨UsLaw.Cfr.T30.«s556.511», "c", some 4⟩, ⟨UsLaw.Cfr.T30.«s556.511», "d", some 7⟩, ⟨UsLaw.Cfr.T30.«s556.511», "e", some 8⟩], quote := "transfer will be void if it" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s556_705 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.705»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s556.705», "a", some 0⟩, rules := [{ kind := .procedure, who := "heir or devisee", what := "submit court order, or will and death certificate or affidavits", quote := "must submit evidence by means of" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.705», "b", some 1⟩, rules := [{ kind := .procedure, who := "heir or devisee", what := "submit evidence of succession and leaseholding qualifications", quote := "submit evidence that he/she is the" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.705», "c", some 2⟩, rules := [{ kind := .effect, who := "unqualified heir or devisee", what := "recognized as successor in interest", exc := ["qualified under subpart D"], quote := "recognized as the successor in interest" },
+        { kind := .duty, who := "unqualified heir or devisee", what := "divest lease interest to qualified person within two years", when := "within two years", quote := "divest him/herself of this interest" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s556_706 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.706»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s556.706», "", none⟩, rules := [{ kind := .prohibition, who := "transferor", what := "transfer interests in multiple leases to different parties via same instrument", quote := "may not transfer interests in more" },
+        { kind := .procedure, who := "transferor", what := "submit duplicate executed forms, cover letter, and fee payment", when := "transferring multiple leases simultaneously", quote := "submit duplicate, originally executed forms for" }] }],
     worded := [none] }
 
-noncomputable def c_s75_823 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.823»,
+noncomputable def c_s556_707 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.707»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.823», "", none⟩, rules := [{ kind := .effect, who := "§§ 75.823 through 75.834", what := "apply to 2,400 volt continuous mining machines and circuits", amt := "2,400 volts", refs := [⟨UsLaw.Cfr.T30.«s75.823», "", none⟩, ⟨UsLaw.Cfr.T30.«s75.834», "", none⟩], quote := "Sections 75.823 through 75.834 of" },
-        { kind := .definition, who := "qualified person", what := "person meeting the requirements of § 75.153", refs := [⟨UsLaw.Cfr.T30.«s75.153», "", none⟩], quote := "qualified person” as used in these" },
-        { kind := .effect, who := "other 30 CFR standards", what := "apply to continuous mining circuits where appropriate", quote := "Other standards in 30 CFR apply" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s556.707», "", none⟩, rules := [{ kind := .prohibition, who := "transferor", what := "transfer different lease interest types to different parties via same instrument", quote := "may not transfer different types of" },
+        { kind := .procedure, who := "transferor", what := "submit duplicate forms, cover letter, and fee payment for each", quote := "submit duplicate, originally executed forms for" }] }],
     worded := [none] }
 
-noncomputable def c_s75_824 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.824»,
+noncomputable def c_s556_708 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.708»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.824», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.824», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.824», "a/1/i", some 2⟩, rules := [{ kind := .prohibition, who := "operator", what := "trailing cable short-circuit current setting exceed specified limits", quote := "current setting of the device must" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.824», "a/1/ii", some 3⟩, rules := [{ kind := .prohibition, who := "operator", what := "short-circuit time-delay setting exceed 0.050 seconds", amt := "<= 0.050 seconds", quote := "time-delay setting must not exceed 0.050" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.824», "a/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.824», "a/2/i", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "limit ground-fault current to no more than 0.5 ampere", amt := "<= 0.5 ampere", quote := "Neutral grounding resistors must limit the" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.824», "a/2/ii", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "set continuous miner ground-fault de-energization at <= 0.125 ampere", amt := "<= 0.125 ampere, <= 0.050 seconds", quote := "Ground-fault devices must cause de-energization" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.824», "a/2/iii", some 7⟩, rules := [{ kind := .duty, who := "look-ahead circuits", what := "detect ground fault and prevent circuit-interrupting device closing", quote := "Look-ahead circuits must detect a ground-fault" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.824», "a/2/iv", some 8⟩, rules := [{ kind := .duty, who := "backup ground-fault devices", what := "cause de-energization at <= 40 percent voltage across resistor", amt := "<= 40 percent, <= 0.25 seconds", quote := "Backup ground-fault devices must cause de-energization" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.824», "a/2/v", some 9⟩, rules := [{ kind := .duty, who := "thermal devices", what := "detect sustained ground-fault and de-energize incoming power", amt := "<= 50 percent, <= 302 °F", quote := "Thermal devices must detect a sustained" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.824», "a/2/vi", some 10⟩, rules := [{ kind := .duty, who := "operator", what := "use single window-type current transformer encircling all phase conductors", quote := "single window-type current transformer that encircles" },
-        { kind := .prohibition, who := "operator", what := "not pass equipment grounding conductors through current transformer", quote := "Equipment grounding conductors must not pass" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.824», "a/2/vii", some 11⟩, rules := [{ kind := .duty, who := "operator", what := "provide test circuit injecting <= 50 percent resistor current rating", amt := "<= 50 percent", quote := "test circuit for the ground-fault" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.824», "a/3", some 12⟩, rules := [{ kind := .duty, who := "under-voltage device", what := "de-energize circuit on loss of voltage and prevent restarting", quote := "under-voltage device must operate on a" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.824», "b", some 13⟩, rules := [{ kind := .prohibition, who := "circuit-interrupting devices", what := "not re-close automatically", quote := "Circuit-interrupting devices must not re-close" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.824», "c", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.824», "c/1", some 15⟩, rules := [{ kind := .duty, who := "operator", what := "move continuous miner immediately to supported roof upon phase fault", when := "grounded-phase fault indicated", quote := "machine must be moved immediately to" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.824», "c/2", some 16⟩, rules := [{ kind := .duty, who := "operator", what := "locate and correct grounded-phase condition before resuming operation", when := "grounded-phase fault indicated", quote := "grounded-phase condition must be located and" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s75_825 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.825»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.825», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "equip continuous miner power center with main disconnecting switch", quote := "power center supplying high voltage power" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.825», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "equip power center with disconnecting device for each continuous miner", refs := [⟨UsLaw.Cfr.T30.«s75.825», "a", some 0⟩], quote := "power center must be equipped with" },
-        { kind := .definition, who := "disconnecting device", what := "disconnecting switch or cable coupler", quote := "disconnecting device is defined as a" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.825», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.825», "c/1", some 3⟩, rules := [{ kind := .duty, who := "disconnecting switches", what := "be rated for maximum phase-to-phase circuit voltage", quote := "Rated for the maximum phase-to-phase voltage" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.825», "c/2", some 4⟩, rules := [{ kind := .duty, who := "disconnecting switches", what := "be rated for full-load circuit current", quote := "Rated for the full-load current of" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.825», "c/3", some 5⟩, rules := [{ kind := .duty, who := "disconnecting switches", what := "allow visual verification without cover removal that contacts open", quote := "Allow for visual observation, without removing" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.825», "c/4", some 6⟩, rules := [{ kind := .duty, who := "disconnecting switches", what := "ground load side power conductors when in open/grounded position", quote := "Ground all power conductors on the" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.825», "c/5", some 7⟩, rules := [{ kind := .duty, who := "disconnecting switches", what := "be lockable only in open and grounded position", quote := "Can only be locked out in" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.825», "c/6", some 8⟩, rules := [{ kind := .duty, who := "disconnecting switches", what := "interrupt full-load current safely or cause automatic interruption", quote := "Safely interrupts the full-load current of" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.825», "d", some 9⟩, rules := [{ kind := .duty, who := "operator", what := "provide high-voltage access compartments with barriers or covers", quote := "All compartments that provide access to" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.825», "e", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.825», "e/1", some 11⟩, rules := [{ kind := .duty, who := "control circuit", what := "be powered only via auxiliary switch in test position", when := "main disconnecting switch in open position", quote := "control circuit can only be powered" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.825», "e/2", some 12⟩, rules := [{ kind := .duty, who := "control circuit", what := "be powered only via auxiliary switch in normal position", when := "main disconnecting switch in closed position", quote := "control circuit can only be powered" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.825», "f", some 13⟩, rules := [{ kind := .duty, who := "operator", what := "equip high-voltage covers or removable barriers with two interlock switches", amt := ">= 2 interlock switches", quote := "Each cover or removable barrier providing" },
-        { kind := .duty, who := "interlock switches", what := "automatically de-energize incoming circuit upon barrier removal", exc := ["auxiliary switch is on test position"], quote := "cause the interlock switches to automatically" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.825», "g", some 14⟩, rules := [{ kind := .duty, who := "operator", what := "equip power center with externally accessible emergency stop switch", quote := "power center must be equipped with an externally" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.825», "h", some 15⟩, rules := [{ kind := .duty, who := "operator", what := "equip power center with dry-stored grounding stick and location label", quote := "power center must be equipped with a grounding stick" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.825», "h/i", some 16⟩, rules := [{ kind := .duty, who := "operator", what := "display caution label on all energized high-voltage access compartments", quote := "compartments providing access to energized high-voltage" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s75_826 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.826»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.826», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.826», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "ensure trailing cables meet existing and machine approval requirements", quote := "Meet existing trailing cable requirements and" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.826», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "ensure trailing cables meet § 75.804 or have >= No. 16 AWG center conductor", refs := [⟨UsLaw.Cfr.T30.«s75.804», "", none⟩], quote := "Meet existing ground-check conductor requirements" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s75_827 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.827»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.827», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.827», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "guard cable from coupler for 10 feet inby power center", amt := "10 feet", quote := "From the power center cable coupler" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.827», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "guard cable from gland for 10 feet outby strain clamp", amt := "10 feet", quote := "From the entrance gland for a" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.827», "a/1/iii", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "guard high-voltage cable where damageable by moving equipment", quote := "At any location where the cable" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.827», "a/2", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "construct guarding from nonconductive flame-resistant material or grounded metal", quote := "Guarding must be constructed using nonconductive" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.827», "b", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.827», "b/1", some 7⟩, rules := [{ kind := .permission, who := "operator", what := "suspend cable from mine roof when equipment crosses cable", when := "equipment must cross cable", quote := "Suspended from the mine roof; or" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.827», "b/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.827», "b/2/i", some 9⟩, rules := [{ kind := .duty, who := "cable crossover", what := "have minimum length of 33 inches", amt := ">= 33 inches", quote := "minimum length of 33 inches;" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.827», "b/2/ii", some 10⟩, rules := [{ kind := .duty, who := "cable crossover", what := "have minimum width of 17 inches", amt := ">= 17 inches", quote := "minimum width of 17 inches;" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.827», "b/2/iii", some 11⟩, rules := [{ kind := .duty, who := "cable crossover", what := "have minimum height of 3 inches", amt := ">= 3 inches", quote := "minimum height of 3 inches;" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.827», "b/2/iv", some 12⟩, rules := [{ kind := .duty, who := "cable crossover", what := "have cable placement area >= 2.5 inches high by 4.25 inches wide", amt := ">= 2.5 inches, >= 4.25 inches", quote := "minimum cable placement area of two" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.827», "b/2/v", some 13⟩, rules := [{ kind := .duty, who := "cable crossover", what := "be made of nonconductive material", quote := "Made of nonconductive material;" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.827», "b/2/vi", some 14⟩, rules := [{ kind := .duty, who := "cable crossover", what := "be made of distinctive color material other than black", quote := "distinctive color. The color black must" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.827», "b/2/vii", some 15⟩, rules := [{ kind := .duty, who := "cable crossover", what := "have minimum compressive strength of 6,400 psi", amt := ">= 6,400 psi", quote := "minimum compressive strength of 6,400" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s75_828 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.828»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.828», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "de-energize trailing cable prior to pulling with other equipment", quote := "must be de-energized prior to" },
-        { kind := .duty, who := "mine operator", what := "follow manufacturer's recommended pulling procedures when pulling cable", quote := "recommended pulling procedures must be followed" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s556.708», "", none⟩, rules := [{ kind := .prohibition, who := "transferor", what := "transfer record title in multiple leases to same party via same instrument", quote := "may not transfer your record title" },
+        { kind := .procedure, who := "transferor", what := "submit separate executed forms, cover letter, and separate fees", when := "transferring multiple leases simultaneously", quote := "submit separate, originally executed forms for" }] }],
     worded := [none] }
 
-noncomputable def c_s75_829 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.829»,
+noncomputable def c_s556_709 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.709»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.829», "a", some 0⟩, rules := [{ kind := .procedure, who := "mine operator", what := "tram continuous mining machine per movement requirements of § 75.812", refs := [⟨UsLaw.Cfr.T30.«s75.812», "", none⟩], quote := "must be done in accordance with" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.829», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "mine operator", what := "locate power source in areas requiring permissible equipment", quote := "must not be located in areas" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.829», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "mine operator", what := "use continuous mining machine for mining or cutting", exc := ["power center used per §§ 75.823-75.828 and 75.830-75.833"], refs := [⟨UsLaw.Cfr.T30.«s75.823», "", none⟩, ⟨UsLaw.Cfr.T30.«s75.824», "", none⟩, ⟨UsLaw.Cfr.T30.«s75.825», "", none⟩, ⟨UsLaw.Cfr.T30.«s75.826», "", none⟩, ⟨UsLaw.Cfr.T30.«s75.827», "", none⟩, ⟨UsLaw.Cfr.T30.«s75.828», "", none⟩, ⟨UsLaw.Cfr.T30.«s75.830», "", none⟩, ⟨UsLaw.Cfr.T30.«s75.831», "", none⟩, ⟨UsLaw.Cfr.T30.«s75.832», "", none⟩, ⟨UsLaw.Cfr.T30.«s75.833», "", none⟩], quote := "must not be used for mining" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.829», "a/3", some 3⟩, rules := [{ kind := .duty, who := "mine operator", what := "comply with §§ 75.600-1, 75.907, and 75.826 for cables", refs := [⟨UsLaw.Cfr.T30.«s75.600-1», "", none⟩, ⟨UsLaw.Cfr.T30.«s75.907», "", none⟩, ⟨UsLaw.Cfr.T30.«s75.826», "", none⟩], quote := "must comply with §§ 75.600-1" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.829», "a/4", some 4⟩, rules := [{ kind := .duty, who := "mine operator", what := "mechanically secure energized high-voltage cable onboard mining machine", cond := ["using power sources in (c)(2) or (c)(3)"], refs := [⟨UsLaw.Cfr.T30.«s75.829», "c/2", some 12⟩], quote := "must be mechanically secured onboard" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.829», "b", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.829», "b/1", some 6⟩, rules := [{ kind := .duty, who := "qualified person", what := "activate ground-fault and ground-wire monitor test circuits of power sources", when := "prior to tramming continuous mining machine", refs := [⟨UsLaw.Cfr.T30.«s75.829», "c", some 8⟩, ⟨UsLaw.Cfr.T30.«s75.832», "f", some 10⟩, ⟨UsLaw.Cfr.T30.«s75.832», "g", some 11⟩], quote := "must activate the ground-fault and ground-wire" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.829», "b/2", some 7⟩, rules := [{ kind := .duty, who := "person designated by mine operator", what := "activate test circuit for grounded-phase detection circuit", when := "prior to tramming continuous mining machine", refs := [⟨UsLaw.Cfr.T30.«s75.832», "f", some 10⟩], quote := "must activate the test circuit for" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.829», "c", some 8⟩, rules := [{ kind := .permission, who := "mine operator", what := "use listed power sources to tram continuous mining machine", refs := [⟨UsLaw.Cfr.T30.«s75.825», "", none⟩, ⟨UsLaw.Cfr.T30.«s75.829», "c/1", some 9⟩, ⟨UsLaw.Cfr.T30.«s75.829», "c/2", some 12⟩], quote := "following power sources may be used" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.829», "c/1", some 9⟩, rules := [{ kind := .definition, who := "medium-voltage power source", what := "source that supplies 995 volts through trailing cable", quote := "A medium-voltage power source is" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.829», "c/1/i", some 10⟩, rules := [{ kind := .prohibition, who := "mine operator", what := "use medium-voltage power source to back-feed high-voltage circuits", quote := "Not be used to back-feed" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.829», "c/1/ii", some 11⟩, rules := [{ kind := .duty, who := "mine operator", what := "ensure medium-voltage power source meets applicable medium-voltage circuit requirements", quote := "Meet all applicable requirements for" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.829», "c/2", some 12⟩, rules := [{ kind := .definition, who := "step-up transformer", what := "transformer that steps up low or medium voltage to high voltage", quote := "A step-up transformer is" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.829», "c/2/i", some 13⟩, rules := [{ kind := .duty, who := "mine operator", what := "ensure low or medium voltage trailing cable meets part 75", quote := "must meet the applicable requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.829», "c/2/ii", some 14⟩, rules := [{ kind := .duty, who := "mine operator", what := "ensure step-up transformer high-voltage circuit output meets § 75.824", refs := [⟨UsLaw.Cfr.T30.«s75.824», "", none⟩], quote := "must meet the applicable provisions" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.829», "c/2/iii", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.829», "c/2/iii/A", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.829», "c/2/iii/A/1", some 17⟩, rules := [{ kind := .duty, who := "mine operator", what := "securely mount step-up transformer enclosure on continuous mining machine", quote := "Securely mounted to minimize vibration" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.829», "c/2/iii/A/2", some 18⟩, rules := [{ kind := .duty, who := "mine operator", what := "securely mount enclosure on sled/cart connected by tow-bar", quote := "A sled/cart that must be" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.829», "c/2/iii/B", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.829», "c/2/iii/B/1", some 20⟩, rules := [{ kind := .duty, who := "mine operator", what := "connect enclosure to incoming ground conductor of trailing cable", quote := "Connected to the incoming ground" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.829», "c/2/iii/B/2", some 21⟩, rules := [{ kind := .duty, who := "mine operator", what := "bond enclosure to mining machine frame with No. 1/0 conductor", amt := ">= No. 1/0 A.W.G.", quote := "Bonded by a No. 1/0" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.829», "c/2/iii/B/3", some 22⟩, rules := [{ kind := .duty, who := "mine operator", what := "bond enclosure to metallic shell of each cable coupler", amt := ">= No. 1/0 A.W.G.", quote := "Bonded by a No. 1/0 A.W.G. or" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.829», "c/2/iii/C", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.829», "c/2/iii/C/1", some 24⟩, rules := [{ kind := .duty, who := "mine operator", what := "equip enclosure with at least two interlocks per cover", amt := ">= 2 switches", quote := "At least two interlock switches" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.829», "c/2/iii/C/2", some 25⟩, rules := [{ kind := .duty, who := "mine operator", what := "equip enclosure with external emergency stop switch to remove power", quote := "An external emergency stop switch" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
-
-noncomputable def c_s75_830 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.830»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.830», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Splicing", what := "mechanical joining of severed conductors including replacement of insulation shielding jacket", quote := "Splicing means the mechanical joining" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.830», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Repair", what := "to fix damage to any cable component other than the conductor", quote := "Repair means to fix damage" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.830», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.830», "a/3/i", some 4⟩, rules := [{ kind := .duty, who := "qualified person", what := "make splices and repairs to high-voltage trailing cables", quote := "Only by a qualified person" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.830», "a/3/ii", some 5⟩, rules := [{ kind := .duty, who := "qualified person", what := "make splices and repairs in workman-like manner", quote := "In a workman-like manner" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.830», "a/3/iii", some 6⟩, rules := [{ kind := .procedure, who := "qualified person", what := "make splices and repairs in accordance with § 75.810", refs := [⟨UsLaw.Cfr.T30.«s75.810», "", none⟩], quote := "In accordance with § 75.810" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.830», "a/3/iv", some 7⟩, rules := [{ kind := .duty, who := "qualified person", what := "use only MSHA-approved high-voltage kits with outer-jacket instructions", quote := "Using only MSHA-approved high-voltage kits" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.830», "b/1", some 9⟩, rules := [{ kind := .prohibition, who := "mine operator", what := "splice high-voltage trailing cable within 35 feet of mining machine", scope := "within 35 feet of machine", quote := "within 35 feet of the continuous" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.830», "b/2", some 10⟩, rules := [{ kind := .effect, who := "high-voltage trailing cable", what := "at most four splices allowed from miner outby for 300 feet", amt := "<= 4 splices", scope := "300 feet outby continuous miner", quote := "Only four (4) splices will" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10] }
-
-noncomputable def c_s75_831 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.831»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.831», "a", some 0⟩, rules := [{ kind := .duty, who := "qualified person", what := "de-energize power center and follow disconnecting procedures", when := "prior to electrical work other than troubleshooting", refs := [⟨UsLaw.Cfr.T30.«s75.831», "a/1", some 1⟩, ⟨UsLaw.Cfr.T30.«s75.831», "a/2", some 4⟩], quote := "must de-energize the power center" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.831», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.831», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "qualified person", what := "open, ground, lock out and tag disconnecting switch", cond := ["trailing cable disconnecting switch is provided"], quote := "Open and ground the power" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.831», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "qualified person", what := "lock out and tag plug to power receptacle", cond := ["trailing cable disconnecting switch is provided"], quote := "Lock out and tag the plug" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.831», "a/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.831», "a/2/i", some 5⟩, rules := [{ kind := .duty, who := "qualified person", what := "remove plug from power receptacle and connect to grounding receptacle", cond := ["cable coupler used as disconnecting device"], quote := "Remove the plug from the" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.831», "a/2/ii", some 6⟩, rules := [{ kind := .duty, who := "qualified person", what := "lock out and tag plug to grounding receptacle", cond := ["cable coupler used as disconnecting device"], quote := "Lock out and tag the plug to" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.831», "a/2/iii", some 7⟩, rules := [{ kind := .duty, who := "qualified person", what := "place dust cover over power receptacle", cond := ["cable coupler used as disconnecting device"], quote := "Place a dust cover over" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.831», "b", some 8⟩, rules := [{ kind := .permission, who := "qualified person", what := "disconnect de-energized high-voltage cable from power center during troubleshooting", quote := "de-energized high-voltage cable may be" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.831», "b/1", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.831», "b/1/i", some 10⟩, rules := [{ kind := .duty, who := "qualified person", what := "open and ground conductors, lock out and tag disconnecting switch", cond := ["trailing cable disconnecting switch is provided"], when := "prior to troubleshooting and testing trailing cables", quote := "Open and ground power conductors" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.831», "b/1/ii", some 11⟩, rules := [{ kind := .duty, who := "qualified person", what := "disconnect plug from power receptacle", cond := ["trailing cable disconnecting switch is provided"], when := "prior to troubleshooting and testing trailing cables", quote := "Disconnect the plug from the" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.831», "b/1/iii", some 12⟩, rules := [{ kind := .duty, who := "qualified person", what := "lock out and tag plug", cond := ["trailing cable disconnecting switch is provided"], when := "prior to troubleshooting and testing trailing cables", quote := "Lock out and tag the plug" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.831», "b/1/iv", some 13⟩, rules := [{ kind := .duty, who := "qualified person", what := "place dust cover over power receptacle", cond := ["trailing cable disconnecting switch is provided"], when := "prior to troubleshooting and testing trailing cables", quote := "Place a dust cover over the power" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.831», "b/2", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.831», "b/2/i", some 15⟩, rules := [{ kind := .duty, who := "qualified person", what := "remove plug from power receptacle and connect to grounding receptacle", cond := ["cable coupler used as disconnecting device"], when := "prior to troubleshooting and testing trailing cables", quote := "connect it to the grounding receptacle" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.831», "b/2/ii", some 16⟩, rules := [{ kind := .duty, who := "qualified person", what := "remove plug from grounding receptacle and install lock and tag", cond := ["cable coupler used as disconnecting device"], when := "prior to troubleshooting and testing trailing cables", quote := "install a lock and tag on" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.831», "b/2/iii", some 17⟩, rules := [{ kind := .duty, who := "qualified person", what := "place dust cover over power receptacle", cond := ["cable coupler used as disconnecting device"], when := "prior to troubleshooting and testing trailing cables", quote := "Place a dust cover over the" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.831», "c", some 18⟩, rules := [{ kind := .prohibition, who := "person", what := "troubleshoot and test energized circuits unless all specified conditions are met", refs := [⟨UsLaw.Cfr.T30.«s75.831», "c/1", some 19⟩, ⟨UsLaw.Cfr.T30.«s75.831», "c/2", some 20⟩, ⟨UsLaw.Cfr.T30.«s75.831», "c/3", some 21⟩, ⟨UsLaw.Cfr.T30.«s75.831», "c/4", some 22⟩], quote := "must be performed only" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.831», "c/1", some 19⟩, rules := [{ kind := .other, who := "person", what := "energized circuit troubleshooting performed only on low- and medium-voltage circuits", quote := "On low- and medium-voltage circuits" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.831», "c/2", some 20⟩, rules := [{ kind := .other, who := "person", what := "troubleshooting purpose is to determine voltages and currents", quote := "purpose of troubleshooting and testing is" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.831», "c/3", some 21⟩, rules := [{ kind := .other, who := "person", what := "troubleshooting performed only by qualified persons", quote := "By qualified persons" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.831», "c/4", some 22⟩, rules := [{ kind := .duty, who := "qualified person", what := "use required protective gloves per voltage table when troubleshooting", quote := "using protective gloves in accordance with" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.831», "d", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.831», "d/1", some 24⟩, rules := [{ kind := .duty, who := "qualified person", what := "de-energize affected circuits before performing work inside power center compartment", exc := ["troubleshooting and testing energized circuits under (c)"], refs := [⟨UsLaw.Cfr.T30.«s75.831», "c", some 18⟩], quote := "De-energize affected circuits" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.831», "d/2", some 25⟩, rules := [{ kind := .duty, who := "qualified person", what := "open, lock out, and tag corresponding disconnecting switch", exc := ["troubleshooting and testing energized circuits under (c)"], refs := [⟨UsLaw.Cfr.T30.«s75.831», "c", some 18⟩], quote := "Open the corresponding disconnecting switch" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.831», "d/3", some 26⟩, rules := [{ kind := .duty, who := "qualified person", what := "visually verify contacts of disconnecting switch are open and grounded", exc := ["troubleshooting and testing energized circuits under (c)"], refs := [⟨UsLaw.Cfr.T30.«s75.831», "c", some 18⟩], quote := "Visually verify that the contacts" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.831», "d/4", some 27⟩, rules := [{ kind := .duty, who := "qualified person", what := "discharge all high-voltage capacitors and circuits", exc := ["troubleshooting and testing energized circuits under (c)"], refs := [⟨UsLaw.Cfr.T30.«s75.831», "c", some 18⟩], quote := "Discharge all high-voltage capacitors" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.831», "e/1", some 29⟩, rules := [{ kind := .duty, who := "qualified person", what := "install individual lock and tag and remove only self-installed lock and tag", cond := ["multiple qualified persons perform electrical work"], quote := "each person must install an" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.831», "e/2", some 30⟩, rules := [{ kind := .permission, who := "person authorized by operator", what := "remove lock and tag", cond := ["installer unavailable", "authorized person is qualified", "installer made aware"], refs := [⟨UsLaw.Cfr.T30.«s75.831», "e/2/i", some 31⟩, ⟨UsLaw.Cfr.T30.«s75.831», "e/2/ii", some 32⟩], quote := "may be removed by a" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.831», "e/2/i", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.831», "e/2/ii", some 32⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 29, some 30, some 31, some 32] }
-
-noncomputable def c_s75_832 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.832»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.832», "a", some 0⟩, rules := [{ kind := .duty, who := "qualified person", what := "examine high-voltage continuous mining machine at least once every 7 days", when := "at least once every 7 days", quote := "At least once every 7" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.832», "b", some 1⟩, rules := [{ kind := .duty, who := "qualified person", what := "activate ground-fault test circuit", when := "at least once every 7 days and prior to tramming", quote := "activate the ground-fault test circuit" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.832», "c", some 2⟩, rules := [{ kind := .duty, who := "qualified person", what := "examine and test ground-wire monitor circuit", when := "at least once every 7 days and prior to tramming", quote := "examine and test each high-voltage" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.832», "d/1", some 4⟩, rules := [{ kind := .duty, who := "qualified person", what := "de-energize and inspect entire length of high-voltage trailing cable", when := "once each day during first energized shift", quote := "de-energize and inspect the entire" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.832», "d/2", some 5⟩, rules := [{ kind := .duty, who := "person designated by mine operator", what := "de-energize and visually inspect trailing cable from machine to specified location", when := "at beginning of each energized shift", refs := [⟨UsLaw.Cfr.T30.«s75.832», "d/2/i", some 6⟩, ⟨UsLaw.Cfr.T30.«s75.832», "d/2/ii", some 7⟩, ⟨UsLaw.Cfr.T30.«s75.832», "d/2/iii", some 8⟩], quote := "de-energize and visually inspect the" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.832», "d/2/i", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.832», "d/2/ii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.832», "d/2/iii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.832», "e", some 9⟩, rules := [{ kind := .duty, who := "person designated by mine operator", what := "activate grounded-phase test circuit", cond := ["grounded-phase test circuit provided on machine"], when := "at beginning of each production shift", quote := "activate the test circuit at" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.832», "f", some 10⟩, rules := [{ kind := .duty, who := "mine operator", what := "immediately remove from service or repair equipment revealing hazard", cond := ["examination or test reveals fire shock ignition or operational hazard"], quote := "must be immediately removed from" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.832», "g/1", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.832», "g/1/i", some 13⟩, rules := [{ kind := .duty, who := "person conducting examinations and tests", what := "certify by signature and date completion of tests under (a)-(c)", refs := [⟨UsLaw.Cfr.T30.«s75.832», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s75.832», "b", some 1⟩, ⟨UsLaw.Cfr.T30.«s75.832», "c", some 2⟩], quote := "Certify by signature and date" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.832», "g/1/ii", some 14⟩, rules := [{ kind := .duty, who := "person conducting examinations and tests", what := "record any unsafe condition found under (a)-(c)", refs := [⟨UsLaw.Cfr.T30.«s75.832», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s75.832», "b", some 1⟩, ⟨UsLaw.Cfr.T30.«s75.832», "c", some 2⟩], quote := "Make a record of any" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.832», "g/2", some 15⟩, rules := [{ kind := .duty, who := "person taking corrective action", what := "record corrective actions taken", quote := "Any corrective action(s) must be" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.832», "g/3", some 16⟩, rules := [{ kind := .duty, who := "mine foreman or equivalent mine official", what := "countersign record by end of next regularly scheduled working shift", quote := "must be countersigned by the" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.832», "g/4", some 17⟩, rules := [{ kind := .duty, who := "mine operator", what := "maintain records securely in book or computer system not susceptible to alteration", quote := "Records must be maintained in" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.832», "g/5", some 18⟩, rules := [{ kind := .duty, who := "mine operator", what := "keep certifications and records for at least 1 year and make available", when := "for at least 1 year", quote := "must be kept for at" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s75_833 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.833»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.833», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "miners", what := "handle energized trailing cables", exc := ["wearing high-voltage insulating gloves or using insulated tools"], refs := [⟨UsLaw.Cfr.T30.«s75.833», "c", some 4⟩, ⟨UsLaw.Cfr.T30.«s75.833», "d", some 9⟩], quote := "Miners must not handle energized" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.833», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "miners", what := "handle energized high-voltage cables with any body parts except by hand", quote := "except by hand in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.833», "b", some 3⟩, rules := [{ kind := .duty, who := "mine operator", what := "make high-voltage insulating gloves or insulated cable handling tools available", quote := "Each mine operator must make" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.833», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.833», "c/1", some 5⟩, rules := [{ kind := .duty, who := "mine operator", what := "ensure rubber gloves rated >= Class 1 and tested every 30 days", when := "every 30 days", amt := ">= 7,500 volts", quote := "voltage rating of at least" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.833», "c/2", some 6⟩, rules := [{ kind := .duty, who := "miners", what := "air-test rubber glove portion at beginning of each shift", when := "at beginning of each shift", quote := "must be air-tested at the" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.833», "c/3", some 7⟩, rules := [{ kind := .duty, who := "miners", what := "visually examine leather protector and rubber insulating gloves before each use", when := "before each use", quote := "visually examined before each use" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.833», "c/4", some 8⟩, rules := [{ kind := .duty, who := "mine operator", what := "remove from underground or destroy damaged rubber gloves, maintain/replace leather protectors", quote := "Damaged rubber gloves must be" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.833», "d", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.833», "d/1", some 10⟩, rules := [{ kind := .duty, who := "mine operator", what := "ensure insulated cable handling tools rated and maintained for >= 7,500 volts", amt := ">= 7,500 volts", quote := "withstand at least 7,500" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.833», "d/2", some 11⟩, rules := [{ kind := .duty, who := "mine operator", what := "ensure insulated cable handling tools are designed and manufactured for cable handling", quote := "Designed and manufactured for cable" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.833», "d/3", some 12⟩, rules := [{ kind := .duty, who := "miners", what := "visually examine insulated cable handling tools before each use", when := "before each use", quote := "Visually examined before each use" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.833», "d/4", some 13⟩, rules := [{ kind := .duty, who := "mine operator", what := "remove from underground or destroy damaged or defective insulated tools", quote := "Removed from the underground area" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s75_834 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.834»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.834», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.834», "a", some 0⟩, rules := [{ kind := .duty, who := "mine operator", what := "provide specialized high-voltage maintenance training specified in part 48 plan", quote := "Training for miners who perform" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.834», "b", some 1⟩, rules := [{ kind := .duty, who := "mine operator", what := "provide specialized high-voltage vicinity safety training specified in part 48 plan", quote := "Training for personnel who work" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s75_900 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.900»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.900», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "protect low- and medium-voltage three-phase AC circuits with suitable circuit breakers", quote := "shall be protected by suitable" },
-        { kind := .duty, who := "mine operator", what := "equip circuit breakers with undervoltage, grounded phase, short circuit, overcurrent protection", quote := "equipped with devices to provide" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s556.709», "", none⟩, rules := [{ kind := .permission, who := "transferor", what := "transfer record title in one lease to multiple parties using same instrument", quote := "transfer your record title interest in" },
+        { kind := .procedure, who := "transferor", what := "submit duplicate originals, cover letter, and separate fee for each", quote := "submitted in duplicate originals, accompanied by" }] }],
     worded := [none] }
 
-noncomputable def c_s75_900_1 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.900-1»,
+noncomputable def c_s556_710 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.710»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.900-1», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "locate underground circuit breakers in accessible, safe roof, clear areas", quote := "shall be located in areas" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s556.710», "", none⟩, rules := [{ kind := .effect, who := "assignor", what := "remains liable for lease obligations accrued before assignment approval", quote := "assignor you remain liable for all" },
+        { kind := .power, who := "BOEM or BSEE", what := "require assignor compliance for pre-approval accrued obligations", cond := ["assignee fails to perform"], quote := "require you to bring the lease" }] }],
     worded := [none] }
 
-noncomputable def c_s75_900_2 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.900-2»,
+noncomputable def c_s556_711 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.711»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.900-2», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.900-2», "a", some 0⟩, rules := [{ kind := .permission, who := "mine operator", what := "use ground check relays for undervoltage protection", cond := ["relay coils trip breaker when voltage drops to 40-60 percent"], amt := "40% to 60%", refs := [⟨UsLaw.Cfr.T30.«s75.900», "", none⟩], quote := "Ground check relays may be" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.900-2», "b", some 1⟩, rules := [{ kind := .permission, who := "mine operator", what := "use one undervoltage device at source transformer for each receiving circuit", refs := [⟨UsLaw.Cfr.T30.«s75.900», "", none⟩], quote := "One undervoltage device installed in" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.900-2», "c", some 2⟩, rules := [{ kind := .permission, who := "mine operator", what := "use one circuit breaker to protect multiple branch circuits", cond := ["adjusted for overcurrent of smallest conductor"], refs := [⟨UsLaw.Cfr.T30.«s75.900», "", none⟩], quote := "One circuit breaker may be" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.900-2», "d", some 3⟩, rules := [{ kind := .permission, who := "mine operator", what := "use shunt trip, series trip, or undervoltage release breakers", cond := ["tripping elements set per National Electric Code 1968"], refs := [⟨UsLaw.Cfr.T30.«s75.900», "", none⟩], quote := "Circuit breakers with shunt trip" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s556.711», "a", some 0⟩, rules := [{ kind := .effect, who := "record title holder", what := "remains liable for all lease obligations accruing after sublease", refs := [⟨UsLaw.Cfr.T30.«s556.604», "e", some 6⟩, ⟨UsLaw.Cfr.T30.«s556.604», "f", some 7⟩], quote := "remains liable for all obligations of" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.711», "b", some 1⟩, rules := [{ kind := .effect, who := "record title holder", what := "nonmonetary liability unaffected by sublease or subsequent assignments", quote := "Neither the sublease of operating rights" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.711», "c", some 2⟩, rules := [{ kind := .effect, who := "sublessee and subsequent assignee", what := "primarily liable for monetary obligations upon sublease approval", refs := [⟨UsLaw.Usc.T30.«s1712», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s556.604», "f/2", some 9⟩], quote := "become primarily liable for monetary obligations" },
+        { kind := .effect, who := "record title holder", what := "secondarily liable for monetary obligations upon sublease approval", refs := [⟨UsLaw.Usc.T30.«s1712», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s556.604», "f/2", some 9⟩], quote := "remains secondarily liable for them" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s556_712 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.712»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s556.712», "", none⟩, rules := [{ kind := .effect, who := "transfer", what := "effective 12:01 a.m. first day of month following BOEM approval", exc := ["earlier approved effective date requested"], quote := "effective at 12:01 a.m. on" },
+        { kind := .effect, who := "transferor", what := "not relieved of obligations accrued before approval date by earlier effective date", quote := "does not relieve you of obligations" }] }],
+    worded := [none] }
+
+noncomputable def c_s556_713 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.713»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s556.713», "", none⟩, rules := [{ kind := .effect, who := "assignee", what := "liable for all obligations accruing after effective date of assignment", quote := "liable for all obligations that accrue" },
+        { kind := .duty, who := "assignee", what := "comply with lease terms, OCSLA regulations, remedy problems, and abandon wells", quote := "must comply with all the terms" }] }],
+    worded := [none] }
+
+noncomputable def c_s556_714 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.714»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s556.714», "a", some 0⟩, rules := [{ kind := .procedure, who := "restricted joint bidder assignor", what := "file acquisition agreements or timing and nature description", when := "prior to approval of partial assignment", quote := "file, prior to the approval of" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.714», "b", some 1⟩, rules := [{ kind := .duty, who := "restricted joint bidder assignor", what := "submit certified statement attesting to transfer agreement details", refs := [⟨UsLaw.Usc.T18.«s1001», "", none⟩], quote := "submitted together with a certified statement" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.714», "c", some 2⟩, rules := [{ kind := .power, who := "BOEM", what := "request Attorney General opinion before acting on partial transfer", quote := "request the opinion of the Attorney" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.714», "d", some 3⟩, rules := [{ kind := .permission, who := "applicant", what := "request confidential treatment of submission made pursuant to this part", refs := [⟨UsLaw.Cfr.T30.«s556.104», "", none⟩], quote := "request that any submission to BOEM" },
+        { kind := .duty, who := "BOEM", what := "treat confidentiality request in accordance with § 556.104 and 43 CFR part 2", refs := [⟨UsLaw.Cfr.T30.«s556.104», "", none⟩], quote := "treat this request for confidentiality in" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s556_715 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.715»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s556.715», "a", some 0⟩, rules := [{ kind := .permission, who := "person", what := "create, transfer, or assign economic interests without BOEM approval", quote := "create, transfer, or assign economic" },
+        { kind := .procedure, who := "person", what := "send BOEM copy and fee within 90 days after execution", when := "within 90 days after execution", refs := [⟨UsLaw.Cfr.T30.«s556.106», "", none⟩], quote := "send BOEM a copy of each" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.715», "b", some 1⟩, rules := [{ kind := .permission, who := "person", what := "submit other non-approval legal documents for recordkeeping purposes", quote := "submit other legal documents to BOEM" },
+        { kind := .procedure, who := "submitter", what := "pay service fee listed in § 556.106 via pay.gov", refs := [⟨UsLaw.Cfr.T30.«s556.106», "", none⟩], quote := "pay the service fee listed in" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s556_716 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.716»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s556.716», "a", some 0⟩, rules := [{ kind := .exemption, who := "transferor", what := "submit new designation of operator form", cond := ["transfer only changes percentage ownership without parties/operator changes"], quote := "not need to submit a new" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.716», "b", some 1⟩, rules := [{ kind := .duty, who := "transferor", what := "submit new designation of operator forms under § 550.143", exc := ["covered by paragraph (a)"], refs := [⟨UsLaw.Cfr.T30.«s550.143», "", none⟩], quote := "submit new designation of operator forms" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s556_800 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.800»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s556.800», "", none⟩, rules := [{ kind := .permission, who := "operating rights owner", what := "assign all or part of operating rights", cond := ["approved by BOEM"], quote := "assign all or part of its" },
+        { kind := .duty, who := "operating rights owner", what := "describe transferred interest by aliquot parts and depth levels", quote := "describe, by officially designated aliquot parts" }] }],
+    worded := [none] }
+
+noncomputable def c_s556_801 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.801»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s556.801», "a", some 0⟩, rules := [{ kind := .duty, who := "Regional Director", what := "provide form to document operating rights assignment", quote := "Regional Director will provide the form" },
+        { kind := .procedure, who := "applicant", what := "request approval and submit two originals within 90 days with fee", when := "within 90 days after execution", refs := [⟨UsLaw.Cfr.T30.«s556.106», "", none⟩], quote := "submit to BOEM two originals of" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.801», "b", some 1⟩, rules := [{ kind := .procedure, who := "new operating rights owner", what := "file designation of operator with assignment approval request", refs := [⟨UsLaw.Cfr.T30.«s550.143», "", none⟩], quote := "file a designation of operator, in" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.801», "c", some 2⟩, rules := [{ kind := .effect, who := "undivided interest assignment", what := "creates joint ownership in operating rights", quote := "creates a joint ownership in the" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.801», "d", some 3⟩, rules := [{ kind := .power, who := "BOEM", what := "consult with Attorney General before approving sublease or reassignment", quote := "BOEM may consult with and consider" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s556_802 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.802»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s556.802», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.802», "a", some 0⟩, rules := [{ kind := .power, who := "BOEM", what := "disapprove operating rights transfer when party is noncompliant", quote := "disapprove a transfer of all or" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.802», "b", some 1⟩, rules := [{ kind := .power, who := "BOEM", what := "disapprove operating rights transfer unacceptable as to form or content", refs := [⟨UsLaw.Cfr.T30.«s556.401», "", none⟩], quote := "attempts a transfer that is not" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.802», "c", some 2⟩, rules := [{ kind := .power, who := "BOEM", what := "disapprove operating rights transfer failing to conform to regulations", quote := "transfer does not conform to these" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s556_803 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.803»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s556.803», "", none⟩, rules := [{ kind := .prohibition, who := "transferor", what := "assign operating rights in multiple leases using same instrument", quote := "may not assign operating rights interests" },
+        { kind := .procedure, who := "transferor", what := "submit two executed forms, cover letter, and fee per transfer", when := "transferring multiple leases simultaneously", quote := "submit two originally executed forms for" }] }],
+    worded := [none] }
+
+noncomputable def c_s556_804 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.804»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s556.804», "", none⟩, rules := [{ kind := .permission, who := "assignor", what := "assign operating rights in one lease to multiple parties simultaneously", quote := "assign your operating rights interest in" },
+        { kind := .procedure, who := "assignor", what := "submit duplicate originals, cover letter, and separate fee per transfer", quote := "submitted in duplicate originals, accompanied by" }] }],
+    worded := [none] }
+
+noncomputable def c_s556_805 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.805»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s556.805», "", none⟩, rules := [{ kind := .effect, who := "assignor", what := "remains liable for lease obligations accrued during ownership period", quote := "remains liable for all obligations of" },
+        { kind := .power, who := "BOEM or BSEE", what := "require assignor compliance for pre-approval accrued obligations", cond := ["assignee fails to perform"], quote := "require the assignor to bring the" }] }],
+    worded := [none] }
+
+noncomputable def c_s556_806 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.806»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s556.806», "", none⟩, rules := [{ kind := .effect, who := "assignment of operating rights", what := "effective 12:01 a.m. first day of month following approval", exc := ["earlier approved effective date requested"], quote := "effective at 12:01 a.m. on" },
+        { kind := .effect, who := "assignor", what := "not relieved of obligations accrued before approval date by earlier effective date", quote := "does not relieve you of obligations" }] }],
+    worded := [none] }
+
+noncomputable def c_s556_807 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.807»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s556.807», "", none⟩, rules := [{ kind := .effect, who := "assignee", what := "liable for all obligations accruing after assignment effective date", quote := "liable for all obligations that accrue" },
+        { kind := .duty, who := "assignee", what := "comply with lease and OCSLA regulations, remedy problems, abandon wells", quote := "must comply with all the terms" }] }],
+    worded := [none] }
+
+noncomputable def c_s556_808 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.808»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s556.808», "a", some 0⟩, rules := [{ kind := .permission, who := "operating rights owner", what := "create, transfer, or assign economic interests without BOEM approval", quote := "may create, transfer, or assign economic interests" },
+        { kind := .duty, who := "operating rights owner", what := "send BOEM copy of instrument creating or transferring interests", when := "within 90 days after last party executes", refs := [⟨UsLaw.Cfr.T30.«s556.106», "", none⟩], quote := "must send BOEM a copy of each" },
+        { kind := .duty, who := "operating rights owner", what := "pay service fee listed in § 556.106 with documents", refs := [⟨UsLaw.Cfr.T30.«s556.106», "", none⟩], quote := "must pay the service fee listed in § 556.106" },
+        { kind := .duty, who := "operating rights owner", what := "include evidence of payment via pay.gov in submission", quote := "submission must include evidence of payment via pay.gov" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.808», "b", some 1⟩, rules := [{ kind := .permission, who := "person", what := "submit other legal documents to BOEM for exempt transactions", quote := "may also submit other legal documents to BOEM" },
+        { kind := .duty, who := "person submitting documents", what := "pay service fee listed in § 556.106 with submissions", cond := ["submitting documents for record purposes not required by regulations"], refs := [⟨UsLaw.Cfr.T30.«s556.106», "", none⟩], quote := "must pay the service fee listed in § 556.106" },
+        { kind := .duty, who := "person submitting documents", what := "include evidence of payment via pay.gov in submission", cond := ["submitting documents for record purposes not required by regulations"], quote := "submission must include evidence of payment via pay.gov" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s556_810 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.810»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s556.810», "a", some 0⟩, rules := [{ kind := .exemption, who := "transferor", what := "need not submit new designation of operator form", cond := ["transfer only changes percentage ownership", "no new parties, aliquots, depths involved", "no operator change"], quote := "will not need to submit a new designation" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.810», "b", some 1⟩, rules := [{ kind := .duty, who := "transferor", what := "submit new designation of operator forms under § 550.143", exc := ["transfer falls within paragraph (a)"], refs := [⟨UsLaw.Cfr.T30.«s550.143», "", none⟩, ⟨UsLaw.Cfr.T30.«s556.810», "a", some 0⟩], quote := "must submit new designation of operator forms" },
+        { kind := .duty, who := "transferor of multiple interests", what := "comply with requirement for each interest not falling within (a)", cond := ["transferring multiple operating rights interests"], refs := [⟨UsLaw.Cfr.T30.«s556.810», "a", some 0⟩], quote := "must comply with this requirement for each interest" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s556_900 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.900»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s556.900», "", none⟩, rules := [{ kind := .purpose, who := "BOEM", what := "establish financial assurance requirements for OCS oil, gas, sulfur lessee", quote := "establishes financial assurance requirements for the lessee" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.900», "a", some 0⟩, rules := [{ kind := .duty, who := "lessee", what := "comply with one option in (a)(1) through (3)", when := "before BOEM issues new lease", refs := [⟨UsLaw.Cfr.T30.«s556.900», "a/1", some 1⟩, ⟨UsLaw.Cfr.T30.«s556.900», "a/2", some 2⟩, ⟨UsLaw.Cfr.T30.«s556.900», "a/3", some 3⟩], quote := "you or another lessee for the lease must" },
+        { kind := .duty, who := "lessee", what := "provide supplemental financial assurance and comply with (a)(1) through (3)", when := "before BOEM approves record title assignment", refs := [⟨UsLaw.Cfr.T30.«s556.900», "a/1", some 1⟩, ⟨UsLaw.Cfr.T30.«s556.900», "a/2", some 2⟩, ⟨UsLaw.Cfr.T30.«s556.900», "a/3", some 3⟩], quote := "must provide any supplemental financial assurance required" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.900», "a/1", some 1⟩, rules := [{ kind := .duty, who := "lessee", what := "maintain $50,000 lease bond guaranteeing compliance with lease terms", amt := "$50,000", quote := "Maintain with the Regional Director a $50,000" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.900», "a/2", some 2⟩, rules := [{ kind := .duty, who := "lessee", what := "maintain $300,000 area-wide bond guaranteeing compliance across area leases", amt := "$300,000", quote := "Maintain a $300,000 area-wide bond" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.900», "a/3", some 3⟩, rules := [{ kind := .duty, who := "lessee", what := "maintain lease or area-wide bond required in § 556.901", refs := [⟨UsLaw.Cfr.T30.«s556.901», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s556.901», "b", some 8⟩], quote := "Maintain a lease or area-wide bond" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.900», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.900», "b/1", some 5⟩, rules := [{ kind := .definition, who := "area", what := "Gulf of America and area offshore Atlantic Coast", quote := "Gulf of America and the area offshore" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.900», "b/2", some 6⟩, rules := [{ kind := .definition, who := "area", what := "area offshore Pacific Coast States California, Oregon, Washington, Hawaii", quote := "area offshore the Pacific Coast States" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.900», "b/3", some 7⟩, rules := [{ kind := .definition, who := "area", what := "area offshore Coast of Alaska", quote := "area offshore the Coast of Alaska" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.900», "c", some 8⟩, rules := [{ kind := .effect, who := "lease bond requirement", what := "satisfied if operator or operating rights owner provides required bond", refs := [⟨UsLaw.Cfr.T30.«s556.900», "a/1", some 1⟩, ⟨UsLaw.Cfr.T30.«s556.901», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s556.901», "b", some 8⟩], quote := "may be satisfied if your operator" },
+        { kind := .permission, who := "operator or operating rights owner", what := "use areawide bond to satisfy lessee bond obligation", quote := "may use an areawide bond under this" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.900», "d", some 9⟩, rules := [{ kind := .effect, who := "surety's remaining liability", what := "reduced by amount of payment made to United States", refs := [⟨UsLaw.Cfr.T30.«s556.900», "e", some 10⟩], quote := "remaining liability under the bond or alternative" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.900», "e", some 10⟩, rules := [{ kind := .duty, who := "lessee", what := "provide additional bond coverage meeting subpart within directed period", cond := ["value of bond or security reduced"], when := "within 6 months or shorter directed period", quote := "must provide additional bond coverage sufficient" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.900», "f", some 11⟩, rules := [{ kind := .permission, who := "lessee", what := "pledge Treasury securities instead of bond", quote := "may pledge United States Department of the" },
+        { kind := .duty, who := "lessee", what := "pledge Treasury securities negotiable for cash equal to bond value", quote := "must be negotiable for an amount of" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.900», "f/1", some 12⟩, rules := [{ kind := .duty, who := "pledgor of Treasury securities", what := "monitor value of pledged Treasury securities", quote := "must monitor their value" },
+        { kind := .duty, who := "pledgor of Treasury securities", what := "pledge additional Treasury securities to raise value to required amount", cond := ["market value falls below required coverage"], quote := "must pledge additional Treasury securities to raise" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.900», "f/2", some 13⟩, rules := [{ kind := .duty, who := "pledgor of Treasury securities", what := "include authority for Regional Director to sell and use proceeds", quote := "must include authority for the Regional Director" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.900», "g", some 14⟩, rules := [{ kind := .permission, who := "lessee", what := "provide alternative financial assurance protecting US to same extent", cond := ["Regional Director determines equal protection"], quote := "may provide alternative types of financial assurance" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.900», "g/1", some 15⟩, rules := [{ kind := .duty, who := "pledgor of alternative security", what := "monitor alternative security's value", quote := "must monitor the security's value" },
+        { kind := .duty, who := "pledgor of alternative security", what := "pledge additional securities to raise value to required amount", cond := ["market value falls below required coverage"], quote := "must pledge additional securities to raise the" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.900», "g/2", some 16⟩, rules := [{ kind := .duty, who := "pledgor of alternative security", what := "include authority for Regional Director to sell and use proceeds", quote := "must include authority for the Regional Director" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.900», "h", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.900», "h/1", some 18⟩, rules := [{ kind := .power, who := "Regional Director", what := "assess penalties under part 550, subpart N", cond := ["lessee fails to replace deficient or provide supplemental assurance"], quote := "Assess penalties under part 550, subpart" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.900», "h/2", some 19⟩, rules := [{ kind := .power, who := "Regional Director", what := "request BSEE to suspend production and operations under § 250.173", cond := ["lessee fails to replace deficient or provide supplemental assurance"], refs := [⟨UsLaw.Cfr.T30.«s250.173», "", none⟩], quote := "Request BSEE to suspend production and other" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.900», "h/3", some 20⟩, rules := [{ kind := .power, who := "Regional Director", what := "initiate action to cancel lease", cond := ["lessee fails to replace deficient or provide supplemental assurance"], quote := "Initiate action to cancel your lease" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.900», "h/3/i", some 21⟩, rules := [{ kind := .effect, who := "area-wide lease surety bond", what := "may be called to cover defaulted obligations on associated RUEs", cond := ["amended or obtained to cover RUE requirements"], quote := "area-wide lease surety bond may be called" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
+
+noncomputable def c_s556_901 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.901»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s556.901», "a", some 0⟩, rules := [{ kind := .duty, who := "lessee", what := "provide financial assurance before commencing lease exploration activities", quote := "must provide the following financial assurance before" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.901», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "lessee", what := "furnish Regional Director $200,000 lease exploration financial assurance", amt := "$200,000", quote := "must furnish the Regional Director $200,000" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.901», "a/1/ii", some 3⟩, rules := [{ kind := .power, who := "Regional Director", what := "authorize submitting $200,000 lease exploration bond after EP submission", cond := ["before approval of drilling activities under EP"], amt := "$200,000", quote := "Regional Director may authorize you to submit" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.901», "a/1/iii", some 4⟩, rules := [{ kind := .permission, who := "lessee", what := "satisfy bond requirement by providing new or increasing existing bond", refs := [⟨UsLaw.Cfr.T30.«s556.901», "a", some 0⟩], quote := "may satisfy the bond requirement of this" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.901», "a/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.901», "a/2/i", some 6⟩, rules := [{ kind := .exemption, who := "lessee", what := "exempt from submitting $200,000 bond if maintaining $1 million areawide bond", amt := "$1,000,000", refs := [⟨UsLaw.Cfr.T30.«s556.901», "a/1", some 1⟩], quote := "need not be submitted and maintained if" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.901», "a/2/ii", some 7⟩, rules := [{ kind := .exemption, who := "lessee", what := "exempt from submitting $200,000 bond if maintaining bond under (b)(2)", refs := [⟨UsLaw.Cfr.T30.«s556.901», "a/1", some 1⟩, ⟨UsLaw.Cfr.T30.«s556.901», "b/2", some 15⟩], quote := "Furnishes and maintains a bond pursuant to" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.901», "b", some 8⟩, rules := [{ kind := .duty, who := "lessee", what := "provide financial assurance before lease development and production activities commence", quote := "what financial assurance you must provide before" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.901», "b/1/i", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.901», "b/1/i/A", some 11⟩, rules := [{ kind := .duty, who := "lessee", what := "furnish Regional Director $500,000 development financial assurance", when := "by earliest of DPP/DOCD submission or lease assignment request", amt := "$500,000", quote := "must furnish the Regional Director $500,000" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.901», "b/1/i/B", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.901», "b/1/ii", some 13⟩, rules := [{ kind := .power, who := "Regional Director", what := "authorize submitting $500,000 development bond after submitting DPP or DOCD", cond := ["before approval of platform installation or drilling"], amt := "$500,000", quote := "Regional Director may authorize you to submit" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.901», "b/1/iii", some 14⟩, rules := [{ kind := .permission, who := "lessee", what := "satisfy bond requirement by providing new or increasing existing bond", refs := [⟨UsLaw.Cfr.T30.«s556.901», "b", some 8⟩], quote := "may satisfy the bond requirement of this" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.901», "b/2", some 15⟩, rules := [{ kind := .exemption, who := "lessee", what := "exempt from submitting $500,000 bond if maintaining $3 million areawide bond", amt := "$3,000,000", refs := [⟨UsLaw.Cfr.T30.«s556.901», "b/1", some 9⟩], quote := "need not submit and maintain a $500,000" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.901», "c", some 16⟩, rules := [{ kind := .power, who := "Regional Director", what := "accept financial assurance below prescribed amount but not below decommissioning", cond := ["lessee demonstrates satisfying obligations for less than required amount"], refs := [⟨UsLaw.Cfr.T30.«s556.901», "a/1", some 1⟩, ⟨UsLaw.Cfr.T30.«s556.901», "b/1", some 9⟩], quote := "Regional Director may accept financial assurance" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.901», "d", some 17⟩, rules := [{ kind := .power, who := "Regional Director", what := "determine supplemental financial assurance is required", refs := [⟨UsLaw.Cfr.T30.«s550.166», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s550.1011», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s556.900», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s556.901», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s556.901», "b", some 8⟩], quote := "Regional Director may determine that supplemental" },
+        { kind := .power, who := "Regional Director", what := "require supplemental financial assurance if lessee meets none of (d)(1)-(4)", refs := [⟨UsLaw.Cfr.T30.«s556.901», "d/1", some 18⟩, ⟨UsLaw.Cfr.T30.«s556.901», "d/2", some 19⟩, ⟨UsLaw.Cfr.T30.«s556.901», "d/3", some 22⟩, ⟨UsLaw.Cfr.T30.«s556.901», "d/4", some 23⟩], quote := "Regional Director may require you to provide" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.901», "d/1", some 18⟩, rules := [{ kind := .effect, who := "BOEM", what := "apply highest credit rating among NRSROs for financial assurance requirements", cond := ["differing credit ratings provided by NRSROs"], quote := "BOEM will apply the highest rating" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.901», "d/2", some 19⟩, rules := [{ kind := .power, who := "Regional Director", what := "determine proxy credit rating reflecting creditworthiness equivalent to investment grade", quote := "proxy credit rating determined by the Regional" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.901», "d/2/i", some 20⟩, rules := [{ kind := .effect, who := "audited financial information", what := "must cover continuous 12-month period within 24 months prior", when := "within 24 months prior to determination receipt", quote := "must cover a continuous twelve-month period" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.901», "d/2/ii", some 21⟩, rules := [{ kind := .power, who := "Regional Director", what := "include total value of offshore decommissioning liabilities in proxy rating", quote := "Regional Director may include the total value" },
+        { kind := .duty, who := "lessee", what := "provide information Regional Director determines necessary to evaluate decommissioning liabilities", when := "upon request of Regional Director", quote := "you must provide the information that the" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.901», "d/3", some 22⟩, rules := [{ kind := .effect, who := "co-lessee credit rating", what := "allows Regional Director to not require assurance to extent liabilities shared", cond := ["co-lessee meets criterion in (d)(1) or (2)"], refs := [⟨UsLaw.Cfr.T30.«s556.901», "d/1", some 18⟩, ⟨UsLaw.Cfr.T30.«s556.901», "d/2", some 19⟩], quote := "presence of such co-lessee or co-grant" },
+        { kind := .power, who := "Regional Director", what := "require supplemental financial assurance for decommissioning obligations co-lessee not liable for", refs := [⟨UsLaw.Cfr.T30.«s556.901», "d/1", some 18⟩, ⟨UsLaw.Cfr.T30.«s556.901», "d/2", some 19⟩], quote := "Regional Director may require you to provide" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.901», "d/4", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.901», "d/4/i", some 24⟩, rules := [{ kind := .effect, who := "BOEM", what := "use BSEE P70 probabilistic decommissioning estimate for reserve discounting", cond := ["BSEE-generated probabilistic estimates are available"], quote := "BOEM will use the estimate at the" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.901», "d/4/ii", some 25⟩, rules := [{ kind := .effect, who := "BOEM", what := "use BSEE-generated deterministic estimate", cond := ["no BSEE probabilistic estimate available"], quote := "BOEM will use the BSEE-generated deterministic" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.901», "e", some 26⟩, rules := [{ kind := .permission, who := "lessee", what := "satisfy supplemental assurance demand by increasing existing or providing additional assurance", quote := "may satisfy the Regional Director's demand for" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.901», "f", some 27⟩, rules := [{ kind := .duty, who := "Regional Director", what := "use BSEE P70 probabilistic estimate to determine supplemental assurance amount", cond := ["no lessee or co-lessee meets criterion in (d)(1) or (2)"], refs := [⟨UsLaw.Cfr.T30.«s556.901», "d/1", some 18⟩, ⟨UsLaw.Cfr.T30.«s556.901», "d/2", some 19⟩], quote := "Regional Director will use the BSEE" },
+        { kind := .effect, who := "lessee", what := "remains liable for full costs of decommissioning regardless of supplemental requirement", quote := "you remain liable for the full costs" },
+        { kind := .effect, who := "surety", what := "remains liable for decommissioning up to limit of assurance provided", quote := "your surety remains liable for the full" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.901», "g", some 28⟩, rules := [{ kind := .power, who := "Regional Director", what := "adjust amount of supplemental financial assurance required", cond := ["cumulative potential obligations and liabilities increase or decrease"], quote := "Regional Director may adjust the amount of" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.901», "g/1", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.901», "g/1/i", some 30⟩, rules := [{ kind := .duty, who := "Regional Director", what := "notify lessee and assurance provider of proposed adjustment", cond := ["Regional Director proposes adjustment"], quote := "Notify you and your financial assurance provider" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.901», "g/1/ii", some 31⟩, rules := [{ kind := .duty, who := "Regional Director", what := "give lessee opportunity to submit written or oral comment", cond := ["Regional Director proposes adjustment"], quote := "Give you an opportunity to submit written" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.901», "g/2", some 32⟩, rules := [{ kind := .duty, who := "lessee", what := "submit evidence of projected royalties and decommissioning costs", cond := ["requesting reduction or opposing proposed adjustment"], quote := "you must submit evidence to the Regional" },
+        { kind := .power, who := "Regional Director", what := "reduce amount of financial assurance required upon review of submission", quote := "Regional Director may reduce the amount of" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.901», "h", some 33⟩, rules := [{ kind := .permission, who := "lessee", what := "request providing supplemental financial assurance in three equal installments", when := "during first 3 years from June 24, 2024", quote := "may, upon receipt of a demand letter" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.901», "h/1", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.901», "h/1/i", some 35⟩, rules := [{ kind := .duty, who := "lessee", what := "provide initial one-third supplemental financial assurance within specified timeframe", cond := ["Regional Director allows phased supplemental assurance"], when := "within specified timeframe or 60 days of receipt", quote := "must provide the initial one-third of" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.901», "h/1/ii", some 36⟩, rules := [{ kind := .duty, who := "lessee", what := "provide second one-third supplemental financial assurance to BOEM", cond := ["Regional Director allows phased supplemental assurance"], when := "within 24 months of receipt of demand", quote := "must provide the second one-third of" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.901», "h/1/iii", some 37⟩, rules := [{ kind := .duty, who := "lessee", what := "provide final one-third supplemental financial assurance to BOEM", cond := ["Regional Director allows phased supplemental assurance"], when := "within 36 months of receipt of demand", quote := "must provide the final one-third of" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.901», "h/2", some 38⟩, rules := [{ kind := .duty, who := "Regional Director", what := "notify lessee of failure to timely provide phased supplemental assurance", cond := ["lessee fails to timely provide assurance"], quote := "Regional Director will notify you of such" },
+        { kind := .effect, who := "lessee", what := "loses eligibility for phased assurance and full remaining balance becomes due", cond := ["lessee fails to timely provide phased assurance"], when := "10 calendar days after notification receipt", quote := "remaining amount due will become due 10" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38] }
+
+noncomputable def c_s556_902 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.902»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s556.902», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.902», "a/1", some 1⟩, rules := [{ kind := .duty, who := "financial assurance provider", what := "make financial assurance payable upon demand to Regional Director", quote := "Be payable upon demand to the Regional" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.902», "a/2", some 2⟩, rules := [{ kind := .duty, who := "financial assurance provider", what := "guarantee compliance with lease/grant obligations, regulations, BOEM and BSEE orders", quote := "Guarantee compliance with all your obligations under" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.902», "a/3", some 3⟩, rules := [{ kind := .duty, who := "financial assurance provider", what := "guarantee compliance of all record title owners, operating rights owners, operators, grant-holders", exc := ["stated otherwise in § 556.905(b)"], refs := [⟨UsLaw.Cfr.T30.«s556.905», "b", some 3⟩], quote := "guarantee compliance with the obligations of all" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.902», "b", some 4⟩, rules := [{ kind := .duty, who := "person furnishing bonds or pledges", what := "furnish bonds and pledges on form approved by Director", quote := "must be on a form or in" },
+        { kind := .duty, who := "surety", what := "be certified by Treasury and listed in current Treasury Circular 570", quote := "must be issued by a surety that" },
+        { kind := .right, who := "person", what := "obtain copy of current Treasury Circular 570 from Surety Bond Branch", quote := "You may obtain a copy of the" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.902», "c", some 5⟩, rules := [{ kind := .duty, who := "principal and surety", what := "execute bond with corporate officer signature and corporate seal", quote := "You and a qualified surety must execute" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.902», "d", some 6⟩, rules := [{ kind := .duty, who := "bond", what := "be non-cancellable and continue in effect despite state law cancellation", exc := ["provided in § 556.906"], refs := [⟨UsLaw.Cfr.T30.«s556.906», "", none⟩], quote := "Bonds must be non-cancellable, except" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.902», "e", some 7⟩, rules := [{ kind := .duty, who := "lease bond", what := "be surety bond, Treasury pledge, approved security, or combination", refs := [⟨UsLaw.Cfr.T30.«s556.902», "e/1", some 8⟩, ⟨UsLaw.Cfr.T30.«s556.902», "e/2", some 9⟩, ⟨UsLaw.Cfr.T30.«s556.902», "e/3", some 10⟩, ⟨UsLaw.Cfr.T30.«s556.902», "e/4", some 11⟩], quote := "Lease bonds must be:" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.902», "e/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.902», "e/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.902», "e/3", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.902», "e/4", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.902», "f", some 12⟩, rules := [{ kind := .permission, who := "person", what := "submit computer-reproduced bond executed on approved form", refs := [⟨UsLaw.Cfr.T30.«s556.902», "b", some 4⟩], quote := "may submit a bond to the Regional" },
+        { kind := .effect, who := "bond omitting terms", what := "deemed to contain omitted terms and conditions of approved form", cond := ["reproduced document omits terms on Director-approved form"], refs := [⟨UsLaw.Cfr.T30.«s556.902», "b", some 4⟩], quote := "will be deemed to contain the omitted" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.902», "g", some 13⟩, rules := [{ kind := .permission, who := "person", what := "request informal resolution of supplemental financial assurance dispute under § 590.6", refs := [⟨UsLaw.Cfr.T30.«s590.6», "", none⟩], quote := "may request an informal resolution of your" },
+        { kind := .right, who := "person", what := "right to request phased supplemental financial assurance unaffected by dispute resolution", refs := [⟨UsLaw.Cfr.T30.«s556.901», "h", some 33⟩], quote := "will not affect your right to request" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.902», "h", some 14⟩, rules := [{ kind := .permission, who := "person", what := "file appeal of supplemental financial assurance demand with IBLA under part 590", quote := "may file an appeal of a supplemental" },
+        { kind := .duty, who := "appellant", what := "post appeal surety bond equal to stayed demand before stay effective", cond := ["requesting IBLA stay demand pending appeal"], quote := "must post an appeal surety bond equal" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s556_903 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.903»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s556.903», "a", some 0⟩, rules := [{ kind := .duty, who := "person", what := "replace financial assurance from bankrupt, insolvent, suspended, or revoked provider", cond := ["surety, guarantor, or financial institution insolvent, bankrupt, suspended, or revoked"], quote := "financial assurance coverage from such surety, guarantor" },
+        { kind := .duty, who := "person", what := "notify Regional Director of insolvency, bankruptcy, suspension, or revocation of provider", when := "within 72 hours of learning of event", quote := "must notify the Regional Director within 72" },
+        { kind := .duty, who := "person", what := "provide substitute financial assurance from different provider in required amount", when := "within 30 calendar days of learning of event", refs := [⟨UsLaw.Cfr.T30.«s556.900», "", none⟩, ⟨UsLaw.Cfr.T30.«s556.901», "", none⟩, ⟨UsLaw.Cfr.T30.«s550.166», "", none⟩, ⟨UsLaw.Cfr.T30.«s550.1011», "", none⟩], quote := "must provide other financial assurance from a" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.903», "b", some 1⟩, rules := [{ kind := .duty, who := "person", what := "notify Regional Director of action alleging insolvency, bankruptcy, suspension, revocation", when := "within 72 hours of learning of action", quote := "must notify the Regional Director within 72" },
+        { kind := .duty, who := "financial assurance instrument", what := "require surety, guarantor, or institution to notify obligor and BOEM", quote := "must require the surety, guarantor, or" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s556_904 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.904»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s556.904», "a", some 0⟩, rules := [{ kind := .power, who := "Regional Director", what := "authorize establishing decommissioning account in federally insured institution for supplemental assurance", refs := [⟨UsLaw.Cfr.T30.«s556.901», "d", some 17⟩, ⟨UsLaw.Cfr.T30.«s550.166», "b", some 4⟩, ⟨UsLaw.Cfr.T30.«s550.1011», "d", some 3⟩], quote := "Regional Director may authorize you to establish" },
+        { kind := .prohibition, who := "account holder", what := "withdraw funds from decommissioning account without written approval of Regional Director", quote := "funds may not be withdrawn without the" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.904», "a/1", some 1⟩, rules := [{ kind := .duty, who := "funds in account", what := "be used only for decommissioning obligations and payable on demand to BOEM", quote := "Funds in the account must be used" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.904», "a/2", some 2⟩, rules := [{ kind := .duty, who := "account holder", what := "fully fund account to cover BSEE-estimated decommissioning costs per schedule", quote := "must fully fund the account to cover" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.904», "a/3", some 3⟩, rules := [{ kind := .duty, who := "account holder", what := "immediately submit and maintain surety bond or assurance for remaining demand", cond := ["missed payment not corrected within 30 days"], quote := "must immediately submit, and subsequently maintain" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.904», "b", some 4⟩, rules := [{ kind := .effect, who := "interest on decommissioning account", what := "becomes principal unless Regional Director authorizes payment to depositor in writing", quote := "interest paid on funds in a decommissioning" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.904», "c", some 5⟩, rules := [{ kind := .power, who := "Regional Director", what := "authorize or require creating overriding royalty, production payment, or revenue stream", quote := "Regional Director may authorize or require you" },
+        { kind := .effect, who := "revenue stream obligation", what := "may be associated with production from lease other than secured lease", quote := "obligation may be associated with oil and" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.904», "d", some 6⟩, rules := [{ kind := .power, who := "BOEM", what := "provide funds from decommissioning account to party performing decommissioning under order", quote := "BOEM may provide funds from the decommissioning" },
+        { kind := .duty, who := "BOEM", what := "distribute funds upon presentation of paid invoices for reasonable necessary costs", quote := "BOEM will distribute the funds from the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s556_905 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.905»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s556.905», "a", some 0⟩, rules := [{ kind := .power, who := "Regional Director", what := "accept third-party guarantee to satisfy supplemental assurance demand", cond := ["guarantor meets credit rating criterion", "agreement contains paragraph (d) provisions"], refs := [⟨UsLaw.Cfr.T30.«s556.905», "a/1", some 1⟩, ⟨UsLaw.Cfr.T30.«s556.905», "a/2", some 2⟩, ⟨UsLaw.Cfr.T30.«s556.905», "d", some 7⟩, ⟨UsLaw.Cfr.T30.«s556.901», "d", some 17⟩, ⟨UsLaw.Cfr.T30.«s550.166», "b", some 4⟩, ⟨UsLaw.Cfr.T30.«s550.1011», "d", some 3⟩], quote := "Regional Director may accept a third-party guarantee" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.905», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.905», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.905», "b", some 3⟩, rules := [{ kind := .permission, who := "third-party guarantor", what := "limit cumulative obligations to fixed dollar amount or specific lease obligations", refs := [⟨UsLaw.Cfr.T30.«s556.902», "a/3", some 3⟩], quote := "third-party guarantor may, as agreed to" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.905», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.905», "c/1", some 5⟩, rules := [{ kind := .duty, who := "lessee", what := "notify Regional Director", when := "within 72 hours of so learning", refs := [⟨UsLaw.Cfr.T30.«s556.905», "a/1", some 1⟩], quote := "Notify the Regional Director" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.905», "c/2", some 6⟩, rules := [{ kind := .duty, who := "lessee", what := "submit and maintain financial assurance covering obligations previously secured", when := "within 72 hours of so learning", refs := [⟨UsLaw.Cfr.T30.«s556.905», "a/1", some 1⟩], quote := "Submit, and subsequently maintain, a surety bond" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.905», "d", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.905», "d/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.905», "d/1/i", some 9⟩, rules := [{ kind := .duty, who := "guarantor", what := "take corrective action to bring lease or grant into compliance", cond := ["lessee fails to comply with lease or regulations"], quote := "Take corrective action to bring the lease" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.905», "d/1/ii", some 10⟩, rules := [{ kind := .duty, who := "guarantor", what := "provide sufficient funds for Regional Director to complete corrective action", cond := ["lessee fails to comply with lease or regulations"], when := "within 7 calendar days", quote := "Be liable under the third-party guarantee agreement" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.905», "d/2", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.905», "d/2/i", some 12⟩, rules := [{ kind := .duty, who := "guarantor", what := "notify lessee and Regional Director", cond := ["guarantor wishes to terminate period of liability"], when := "at least 90 calendar days before proposed termination", quote := "Notify you and the Regional Director at least" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.905», "d/2/ii", some 13⟩, rules := [{ kind := .duty, who := "guarantor", what := "obtain Regional Director approval for liability period termination", cond := ["guarantor wishes to terminate period of liability"], quote := "Obtain the Regional Director's approval for the termination" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.905», "d/2/iii", some 14⟩, rules := [{ kind := .duty, who := "guarantor", what := "remain liable for accrued liabilities and responsible for work performed", cond := ["guarantor wishes to terminate period of liability"], quote := "Remain liable for all liabilities that accrued" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.905», "d/3", some 15⟩, rules := [{ kind := .duty, who := "lessee", what := "provide acceptable replacement financial assurance", when := "before termination of period of liability", quote := "you must provide acceptable replacement financial assurance" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.905», "e", some 16⟩, rules := [{ kind := .duty, who := "BOEM", what := "cancel third-party guarantee under terms of § 556.906(b) or (d)(3)", cond := ["lessee or guarantor requests BOEM cancel guarantee"], refs := [⟨UsLaw.Cfr.T30.«s556.906», "b", some 3⟩], quote := "BOEM will cancel the guarantee under the same" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.905», "f", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.905», "f/1", some 18⟩, rules := [{ kind := .duty, who := "guarantor", what := "execute third-party guarantee agreement with all bound persons and parties", quote := "third-party guarantee agreement must be executed" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.905», "f/2", some 19⟩, rules := [{ kind := .effect, who := "third-party guarantee agreement", what := "bind each executing person and party jointly and severally", quote := "must bind, jointly and severally, each person" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.905», "f/3", some 20⟩, rules := [{ kind := .duty, who := "corporate officers", what := "two authorized corporate officers must sign third-party guarantee agreement", when := "guarantor is corporate entity", quote := "two corporate officers who are authorized to bind" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.905», "g", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.905», "g/1", some 22⟩, rules := [{ kind := .duty, who := "corporate guarantor", what := "provide copies of authorization of signatory corporate officials to Regional Director", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.905», "g/2", some 23⟩, rules := [{ kind := .duty, who := "corporate guarantor", what := "provide affidavit certifying agreement is valid under applicable laws to Regional Director", quote := "An affidavit certifying that the agreement is valid" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.905», "g/3", some 24⟩, rules := [{ kind := .duty, who := "corporate guarantor", what := "provide corporate authorization to enter into third-party guarantee to Regional Director", quote := "Each corporation's corporate authorization to enter into" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.905», "h", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.905», "h/1", some 26⟩, rules := [{ kind := .effect, who := "third-party guarantee agreement", what := "bind each partner or party with beneficial interest in guarantor", cond := ["guarantor or bound party is partnership, joint venture, syndicate"], quote := "Bind each partner or party who has a beneficial" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.905», "h/2", some 27⟩, rules := [{ kind := .effect, who := "third-party guarantee agreement", what := "provide each member is jointly and severally liable for obligations", cond := ["guarantor or bound party is partnership, joint venture, syndicate"], quote := "Provide that each member of the partnership" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.905», "i", some 28⟩, rules := [{ kind := .effect, who := "third-party guarantee agreement", what := "provide guarantor will take corrective action or provide funds upon forfeiture", refs := [⟨UsLaw.Cfr.T30.«s556.907», "", none⟩], quote := "The third-party guarantee agreement must provide that" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.905», "j", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.905», "j/1", some 32⟩, rules := [{ kind := .effect, who := "third-party guarantee agreement", what := "provide guarantor will not challenge Regional Director default determination", quote := "Will not challenge the determination" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.905», "j/2", some 33⟩, rules := [{ kind := .effect, who := "third-party guarantee agreement", what := "provide guarantor will remedy default to extent covered by guarantee", quote := "Will remedy the default to the extent covered" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.905», "k", some 34⟩, rules := [{ kind := .effect, who := "third-party guarantee agreement", what := "deemed to contain all terms in paragraphs (d), (i), and (j)", refs := [⟨UsLaw.Cfr.T30.«s556.905», "d", some 7⟩, ⟨UsLaw.Cfr.T30.«s556.905», "i", some 28⟩, ⟨UsLaw.Cfr.T30.«s556.905», "j", some 31⟩], quote := "Each third-party guarantee agreement is deemed to contain" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 31, some 32, some 33, some 34] }
+
+noncomputable def c_s556_906 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.906»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s556.906», "", none⟩, rules := [{ kind := .definition, who := "terminating the period of liability", what := "ends the period during which obligations continue to accrue", quote := "Terminating the period of liability ends the period" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.906», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.906», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Regional Director", what := "terminate period of liability under financial assurance within 90 calendar days", when := "within 90 calendar days after BOEM receives request", quote := "Regional Director will terminate the period of liability" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.906», "a/2", some 2⟩, rules := [{ kind := .duty, who := "lessee", what := "provide replacement financial assurance of equivalent amount", cond := ["continuing operations or decommissioning obligations unmet"], when := "within 90 calendar days after BOEM receives request", quote := "you must provide replacement financial assurance" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.906», "b", some 3⟩, rules := [{ kind := .duty, who := "Regional Director", what := "cancel previous financial assurance and release provider from liability", cond := ["replacement financial assurance meets conditions in paragraphs (b)(1)-(3)"], refs := [⟨UsLaw.Cfr.T30.«s556.906», "b/1", some 4⟩, ⟨UsLaw.Cfr.T30.«s556.906», "b/2", some 5⟩, ⟨UsLaw.Cfr.T30.«s556.906», "b/3", some 6⟩], quote := "Regional Director will cancel your previous financial assurance" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.906», "b/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.906», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.906», "b/3", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.906», "c", some 7⟩, rules := [{ kind := .effect, who := "financial assurance provider", what := "continues responsible for accrued obligations until satisfied and under paragraph (d)", cond := ["period terminated and assurance not replaced under paragraph (b)"], refs := [⟨UsLaw.Cfr.T30.«s556.906», "b", some 3⟩, ⟨UsLaw.Cfr.T30.«s556.906», "c/1", some 8⟩, ⟨UsLaw.Cfr.T30.«s556.906», "c/2", some 9⟩, ⟨UsLaw.Cfr.T30.«s556.906», "d", some 10⟩], quote := "financial assurance provider will continue to be responsible" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.906», "c/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.906», "c/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.906», "d", some 10⟩, rules := [{ kind := .duty, who := "BOEM", what := "cancel financial assurance or Regional Director return pledged financial assurance per table", quote := "BOEM will cancel the financial assurance for your" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.906», "e", some 11⟩, rules := [{ kind := .power, who := "Regional Director", what := "reinstate financial assurance as if no cancellation had occurred", cond := ["payment rescinded or bankrupt, or representation materially false"], refs := [⟨UsLaw.Cfr.T30.«s556.906», "e/1", some 12⟩, ⟨UsLaw.Cfr.T30.«s556.906», "e/2", some 13⟩], quote := "Regional Director may reinstate your financial assurance" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.906», "e/1", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.906», "e/2", some 13⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s556_907 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s556.907»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s556.907», "", none⟩, rules := [{ kind := .purpose, who := "§ 556.907", what := "explains how a bond or other financial assurance may be forfeited", quote := "This section explains how a bond or other" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.907», "a", some 0⟩, rules := [{ kind := .duty, who := "Regional Director", what := "call for forfeiture of bond or financial assurance", cond := ["party refuses or unable to comply, or defaults on conditions"], refs := [⟨UsLaw.Cfr.T30.«s556.907», "a/1", some 1⟩, ⟨UsLaw.Cfr.T30.«s556.907», "a/2", some 2⟩], quote := "Regional Director will call for forfeiture of all" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.907», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.907», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.907», "b", some 3⟩, rules := [{ kind := .permission, who := "Regional Director", what := "pursue forfeiture without making demands against other owners or persons", quote := "Regional Director may pursue forfeiture of your surety" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.907», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.907», "c/1", some 5⟩, rules := [{ kind := .duty, who := "Regional Director", what := "notify provider in writing of determination to call for forfeiture", refs := [⟨UsLaw.Cfr.T30.«s556.907», "c/1/i", some 6⟩, ⟨UsLaw.Cfr.T30.«s556.907», "c/1/ii", some 7⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.907», "c/1/i", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.907», "c/1/ii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.907», "c/2", some 8⟩, rules := [{ kind := .duty, who := "Regional Director", what := "advise that forfeiture may be avoided within five business days", refs := [⟨UsLaw.Cfr.T30.«s556.907», "c/2/i", some 9⟩, ⟨UsLaw.Cfr.T30.«s556.907», "c/2/ii", some 10⟩], quote := "Advise you and your financial assurance provider that" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.907», "c/2/i", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.907», "c/2/ii", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.907», "d", some 11⟩, rules := [{ kind := .power, who := "Regional Director", what := "cause forfeiture of financial assurance provided for compliance", cond := ["lessee is in default under paragraph (a)(1) or (2)"], refs := [⟨UsLaw.Cfr.T30.«s556.907», "a/1", some 1⟩, ⟨UsLaw.Cfr.T30.«s556.907», "a/2", some 2⟩], quote := "Regional Director may cause the forfeiture of any" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.907», "e", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.907», "e/1", some 13⟩, rules := [{ kind := .duty, who := "Regional Director", what := "collect forfeited amount", cond := ["Regional Director determines financial assurance is forfeited"], quote := "Collect the forfeited amount" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.907», "e/2", some 14⟩, rules := [{ kind := .duty, who := "Regional Director", what := "use collected funds to bring lease or grant into compliance", cond := ["Regional Director determines financial assurance is forfeited"], quote := "Use the funds collected to bring your lease" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.907», "f", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.907», "f/1", some 16⟩, rules := [{ kind := .power, who := "Regional Director", what := "take or direct action to obtain full compliance", cond := ["collected amount insufficient for full cost of corrective action"], quote := "Take or direct action to obtain full compliance" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.907», "f/2", some 17⟩, rules := [{ kind := .power, who := "Regional Director", what := "recover excess costs from lessee, co-owners, co-holders, or guarantor", cond := ["collected amount insufficient for full cost of corrective action"], quote := "Recover from you, any other record title owner" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.907», "g", some 18⟩, rules := [{ kind := .duty, who := "Regional Director", what := "return excess collected funds to party from whom collected", cond := ["collected amount exceeds corrective action costs"], quote := "Regional Director will return the excess funds" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s556.907», "h", some 19⟩, rules := [{ kind := .permission, who := "Regional Director", what := "pay forfeited funds to co-lessee, predecessor, or third party performing corrective action", quote := "Regional Director may pay the funds from the" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
+
+noncomputable def c_s56_1 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.1», "", none⟩, rules := [{ kind := .purpose, who := "Part 56", what := "set mandatory safety and health standards for surface mines", scope := "surface metal or nonmetal mines", quote := "sets forth mandatory safety and health" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_1000 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.1000»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.1000», "", none⟩, rules := [{ kind := .duty, who := "owner, operator, or person in charge of mine", what := "notify nearest MSHA district office before commencing operations", when := "before starting operations", quote := "shall notify the nearest MSHA" },
+        { kind := .procedure, who := "owner, operator, or person in charge of mine", what := "include mine name, location, company, address, person, and operation schedule", quote := "notification shall include the mine" },
+        { kind := .duty, who := "person in charge of mine", what := "notify nearest district office upon mine closure and indicate status", when := "When any mine is closed", quote := "shall notify the nearest district" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_10001 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.10001»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.10001», "", none⟩, rules := [{ kind := .prohibition, who := "operator", what := "overload buckets", quote := "Buckets shall not be overloaded" },
+        { kind := .duty, who := "operator", what := "regulate feed to prevent spillage", quote := "feed shall be regulated to prevent" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_10002 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.10002»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.10002», "", none⟩, rules := [{ kind := .duty, who := "competent person", what := "inspect and maintain carriers, ropes, and brakes", quote := "performed by competent persons according to" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_10003 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.10003»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.10003», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "correct hazardous defects before equipment is used", quote := "hazardous defects shall be corrected before" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_10004 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.10004»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.10004», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "provide automatic fail-safe and positive-action brakes on tramways", quote := "Positive-action-type brakes and devices which" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_10005 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.10005»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.10005», "", none⟩, rules := [{ kind := .prohibition, who := "track cable connections", what := "obstruct passage of carriage wheels", quote := "Track cable connections shall not obstruct" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_10006 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.10006»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.10006», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "protect towers from swaying buckets", quote := "Towers shall be suitably protected from" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_10007 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.10007»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.10007», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "provide guard nets where tramways pass over travelways", quote := "Guard nets or other suitable protection" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_10008 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.10008»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.10008», "", none⟩, rules := [{ kind := .prohibition, who := "non-maintenance person", what := "ride aerial tramways", exc := ["required safety features are provided"], refs := [⟨UsLaw.Cfr.T30.«s56.10008», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s56.10008», "b", some 1⟩, ⟨UsLaw.Cfr.T30.«s56.10008», "c", some 2⟩, ⟨UsLaw.Cfr.T30.«s56.10008», "d", some 3⟩], quote := "Persons other than maintenance persons shall" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.10008», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.10008», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.10008», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.10008», "d", some 3⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s75_900_3 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.900-3»,
+noncomputable def c_s56_10009 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.10009»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.900-3», "", none⟩, rules := [{ kind := .duty, who := "qualified person", what := "test and visually examine low- and medium-voltage AC circuit breakers monthly", when := "at least once each month", refs := [⟨UsLaw.Cfr.T30.«s75.153», "", none⟩], quote := "shall be tested and examined" },
-        { kind := .effect, who := "circuit breaker test", what := "actuating auxiliaries or control circuits causing breaker to open is proper test", quote := "shall be considered a proper" },
-        { kind := .duty, who := "mine operator", what := "immediately perform indicated repairs or adjustments on circuit breakers and auxiliaries", quote := "shall be carried out immediately" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s56.10009», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "ride loaded buckets", quote := "Persons shall not ride loaded buckets" }] }],
     worded := [none] }
 
-noncomputable def c_s75_900_4 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.900-4»,
+noncomputable def c_s56_10010 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.10010»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.900-4», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "maintain written record of circuit breaker tests, examinations, repairs, or adjustments", quote := "shall maintain a written record" },
-        { kind := .duty, who := "operator", what := "keep circuit breaker test records in book approved by Secretary", quote := "kept in a book approved" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s56.10010», "", none⟩, rules := [{ kind := .duty, who := "tramway operator", what := "ascertain everyone clear before starting aerial tramway", scope := "where possible", quote := "aerial tramways shall not be started" }] }],
     worded := [none] }
 
-noncomputable def c_s75_901 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.901»,
+noncomputable def c_s56_11001 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.11001»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.901», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.901», "a", some 0⟩, rules := [{ kind := .duty, who := "mine operator", what := "ground neutral of underground three-phase circuits through resistor at power center", exc := ["permitted ungrounded circuits feed stationary equipment in armor/conduit"], amt := "<= 25 amperes", quote := "grounded through a suitable resistor" },
-        { kind := .power, who := "Secretary", what := "permit ungrounded low- and medium-voltage circuits feeding stationary equipment", cond := ["circuits are steel armored or in grounded rigid steel conduit"], quote := "Secretary or his authorized representative" },
-        { kind := .duty, who := "mine operator", what := "ensure grounding resistor is rated for continuous fault current and phase-to-phase voltage", quote := "grounding resistor shall be rated" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.901», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.901», "b/1", some 2⟩, rules := [{ kind := .duty, who := "mine operator", what := "use diesel engine approved under 30 CFR part 7, subpart E", quote := "must be approved under 30" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.901», "b/2", some 3⟩, rules := [{ kind := .duty, who := "mine operator", what := "provide grounding resistor limiting ground-fault current to <= 0.5 amperes", amt := "<= 0.5 amperes", quote := "limit the ground-fault current to" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.901», "b/2/i", some 4⟩, rules := [{ kind := .duty, who := "mine operator", what := "locate resistor between wye generator neutral and generator frame", cond := ["standard wye-connected generator used"], quote := "Between the wye-connected generator neutral" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.901», "b/2/ii", some 5⟩, rules := [{ kind := .duty, who := "mine operator", what := "locate resistors at generator neutral-frame and transformer secondary-frame", cond := ["isolation transformer is used"], quote := "when an isolation transformer(s) is" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.901», "b/2/iii", some 6⟩, rules := [{ kind := .duty, who := "mine operator", what := "locate resistor between wye generator neutral and frame with auto-transformer", cond := ["auto-transformer is used"], quote := "when an auto-transformer is used" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.901», "b/3", some 7⟩, rules := [{ kind := .duty, who := "mine operator", what := "equip generator three-phase output with relay tripping and shutting down engine", amt := "<= 90 milliamperes", quote := "equipped with a sensitive ground" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.901», "b/4", some 8⟩, rules := [{ kind := .duty, who := "mine operator", what := "equip equipment three-phase supply with instantaneous ground-fault relay tripping breaker and engine", amt := "<= 90 milliamps", quote := "equipped with an instantaneous sensitive" },
-        { kind := .duty, who := "mine operator", what := "install single window-type current transformers encircling all three phase conductors", quote := "Current transformers used for the" },
-        { kind := .prohibition, who := "mine operator", what := "pass safety grounding conductors through or connect in series with CTs", quote := "must not pass through or" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.901», "b/5", some 9⟩, rules := [{ kind := .duty, who := "mine operator", what := "provide three-phase circuit interrupting devices with specified multi-function protection", quote := "provided with a means to" },
-        { kind := .duty, who := "mine operator", what := "adjust instantaneous trip unit to <= 75% minimum short-circuit current or § 75.601-1 setting", amt := "<= 75 percent", refs := [⟨UsLaw.Cfr.T30.«s75.601-1», "", none⟩], quote := "adjusted to trip at not" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.901», "b/6", some 10⟩, rules := [{ kind := .prohibition, who := "mine operator", what := "exceed equipment portable cable lengths specified in table 9", quote := "must not exceed the length(s)" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.901», "b/7", some 11⟩, rules := [{ kind := .duty, who := "mine operator", what := "maintain legible permanent labels on instantaneous trip unit or near interrupting device", quote := "Permanent label(s) listing the maximum" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.901», "b/8", some 12⟩, rules := [{ kind := .duty, who := "mine operator", what := "limit supply to only one circuit interrupting device at a time", when := "moving equipment in, out, or around mine", quote := "limited to the use of" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.901», "b/9", some 13⟩, rules := [{ kind := .duty, who := "mine operator", what := "provide MSHA-accepted ground wire monitor or No. 1/0 external bonding conductor", amt := ">= No. 1/0 A.W.G.", refs := [⟨UsLaw.Cfr.T30.«s75.902», "", none⟩], quote := "ground wire monitor system that" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.901», "b/10", some 14⟩, rules := [{ kind := .duty, who := "mine operator", what := "ensure trailing cables from generator to equipment comply with § 75.907", refs := [⟨UsLaw.Cfr.T30.«s75.907», "", none⟩], quote := "must comply with § 75.907" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.901», "b/11", some 15⟩, rules := [{ kind := .duty, who := "mine operator", what := "provide strain relief device on each end of trailing cables", quote := "strain relief device must be" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.901», "b/12", some 16⟩, rules := [{ kind := .duty, who := "qualified electrician", what := "perform functional test of ground fault and ground wire monitor systems", when := "prior to moving equipment or performing work", refs := [⟨UsLaw.Cfr.T30.«s75.153», "", none⟩], quote := "functional test of each ground" },
-        { kind := .prohibition, who := "qualified electrician", what := "test ground-fault circuit by subjecting it to actual grounded phase condition", quote := "tested without subjecting the circuit" },
-        { kind := .duty, who := "mine operator", what := "maintain test records and make available to Secretary and miners", quote := "record of each test must" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s75_902 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.902»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.902», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "include fail-safe ground check circuit continuously monitoring grounding circuit", when := "on or before September 30, 1970", scope := "low- and medium-voltage resistance grounded systems", quote := "low- and medium-voltage resistance grounded systems" },
-        { kind := .power, who := "Secretary", what := "extend time up to 12 months on mine-by-mine basis", cond := ["equipment is not available"], amt := "12 months", quote := "extension of time, not in excess" },
-        { kind := .duty, who := "operator", what := "construct couplers so ground check breaks first and grounds last", scope := "cable couplers", quote := "ground check continuity conductor shall be broken" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s56.11001», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "provide and maintain safe access to all workplaces", quote := "Safe means of access shall be" }] }],
     worded := [none] }
 
-noncomputable def c_s75_902_1 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.902-1»,
+noncomputable def c_s56_11002 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.11002»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.902-1», "", none⟩, rules := [{ kind := .prohibition, who := "operator", what := "exceed 40 volts for ground check circuits", amt := "40 volts", quote := "shall not exceed 40 volts" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s56.11002», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "provide substantial crossovers, walkways, ramps, and stairs with handrails", quote := "Crossovers, elevated walkways, elevated ramps, and" },
+        { kind := .duty, who := "operator", what := "provide toeboards where necessary", quote := "Where necessary, toeboards shall be" }] }],
     worded := [none] }
 
-noncomputable def all : List Coverage := [c_s75_512, c_s75_512_1, c_s75_512_2, c_s75_513, c_s75_513_1, c_s75_514, c_s75_515, c_s75_516, c_s75_516_1, c_s75_516_2, c_s75_517, c_s75_517_1, c_s75_517_2, c_s75_518, c_s75_518_1, c_s75_518_2, c_s75_519, c_s75_519_1, c_s75_520, c_s75_521, c_s75_522, c_s75_522_1, c_s75_523, c_s75_523_1, c_s75_523_2, c_s75_523_3, c_s75_524, c_s75_600, c_s75_600_1, c_s75_601, c_s75_601_1, c_s75_601_2, c_s75_601_3, c_s75_602, c_s75_603, c_s75_604, c_s75_605, c_s75_606, c_s75_607, c_s75_700, c_s75_700_1, c_s75_701, c_s75_701_1, c_s75_701_2, c_s75_701_3, c_s75_701_4, c_s75_701_5, c_s75_702, c_s75_702_1, c_s75_703, c_s75_703_1, c_s75_703_2, c_s75_703_3, c_s75_703_4, c_s75_704, c_s75_704_1, c_s75_705, c_s75_705_1, c_s75_705_10, c_s75_705_11, c_s75_705_2, c_s75_705_3, c_s75_705_4, c_s75_705_5, c_s75_705_6, c_s75_705_7, c_s75_705_8, c_s75_705_9, c_s75_706, c_s75_800, c_s75_800_1, c_s75_800_2, c_s75_800_3, c_s75_800_4, c_s75_801, c_s75_802, c_s75_803, c_s75_803_1, c_s75_803_2, c_s75_804, c_s75_805, c_s75_806, c_s75_807, c_s75_808, c_s75_809, c_s75_810, c_s75_811, c_s75_812, c_s75_812_1, c_s75_812_2, c_s75_813, c_s75_814, c_s75_815, c_s75_816, c_s75_817, c_s75_818, c_s75_819, c_s75_820, c_s75_821, c_s75_822, c_s75_823, c_s75_824, c_s75_825, c_s75_826, c_s75_827, c_s75_828, c_s75_829, c_s75_830, c_s75_831, c_s75_832, c_s75_833, c_s75_834, c_s75_900, c_s75_900_1, c_s75_900_2, c_s75_900_3, c_s75_900_4, c_s75_901, c_s75_902, c_s75_902_1]
+noncomputable def c_s56_11003 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.11003»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.11003», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "provide substantial ladders and maintain in good condition", quote := "Ladders shall be of substantial construction" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_11004 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.11004»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.11004», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "provide portable rigid ladders with suitable bases", quote := "Portable rigid ladders shall be provided" },
+        { kind := .duty, who := "ladder user", what := "place portable rigid ladders securely when used", quote := "placed securely when used" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_11005 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.11005»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.11005», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "anchor fixed ladders and provide 3-inch toe clearance", amt := ">= 3 inches", quote := "Fixed ladders shall be anchored securely" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_11006 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.11006»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.11006», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "project fixed ladders 3 feet above landings or provide handholds", amt := ">= 3 feet", quote := "Fixed ladders shall project at least" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_11007 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.11007»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.11007», "", none⟩, rules := [{ kind := .prohibition, who := "operator", what := "paint wooden ladder components except with transparent finish", quote := "Wooden components of ladders shall not" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_11008 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.11008»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.11008», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "conspicuously mark hazardous restricted clearances", quote := "restricted clearance shall be conspicuously marked" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_11009 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.11009»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.11009», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "provide outboard-railed walkways along elevated conveyor belts", quote := "Walkways with outboard railings shall be" },
+        { kind := .duty, who := "operator", what := "make inclined railed walkways nonskid or cleated", quote := "Inclined railed walkways shall be nonskid" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_11010 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.11010»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.11010», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "provide 7-foot vertical stairstep clearance or warning signs", amt := ">= 7 feet", quote := "Vertical clearance above stair steps shall" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_11011 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.11011»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.11011», "", none⟩, rules := [{ kind := .duty, who := "ladder climber", what := "face ladder and keep both hands free", quote := "face the ladders and have both" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_11012 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.11012»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.11012», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "protect travelway openings with railings, barriers, covers, or signals", quote := "Openings above, below, or near travelways" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_11013 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.11013»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.11013», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "provide crossovers where necessary to cross conveyors", quote := "Crossovers shall be provided where it" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_11014 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.11014»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.11014», "", none⟩, rules := [{ kind := .duty, who := "person crossing conveyor", what := "cross moving conveyors only at designated crossover points", quote := "Moving conveyors shall be crossed only" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_11016 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.11016»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.11016», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "sand, salt, or clear snow and ice promptly", quote := "Regularly used walkways and travelways shall" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_11017 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.11017»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.11017», "", none⟩, rules := [{ kind := .prohibition, who := "fixed ladder", what := "incline backwards", quote := "Fixed ladders shall not incline backwards" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_11025 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.11025»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.11025», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "provide offset and railed landings every 30 feet", exc := ["backguards or equivalent protection provided"], amt := "<= every 30 feet", scope := "fixed ladders except on mobile equipment", quote := "Fixed ladders, except on mobile equipment" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_11026 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.11026»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.11026», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "provide backguards, cages, or protection for steep ladders", amt := "70 to 90 degrees, >= 30 feet long, <= 7 feet from bottom", quote := "Fixed ladders 70 degrees to 90" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_11027 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.11027»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.11027», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "maintain substantial scaffolds and platforms with handrails", quote := "Scaffolds and working platforms shall be" },
+        { kind := .duty, who := "operator", what := "properly lay floor boards and avoid overloading", quote := "Floor boards shall be laid properly" },
+        { kind := .duty, who := "operator", what := "provide working platforms with toeboards when necessary", quote := "Working platforms shall be provided with" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_12001 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.12001»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.12001», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "protect circuits against excessive overload with fuses/breakers", quote := "Circuits shall be protected against excessive" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_12002 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.12002»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.12002», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "provide electric equipment and circuits with approved switches/controls", quote := "Electric equipment and circuits shall be" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_12003 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.12003»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.12003», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "provide overload or short circuit protection for trailing cables", quote := "Individual overload protection or short circuit" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_12004 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.12004»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.12004», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "size conductors to prevent normal rise damaging insulating materials", quote := "Electrical conductors shall be of a sufficient" },
+        { kind := .duty, who := "mine operator", what := "protect electrical conductors exposed to mechanical damage", quote := "Electrical conductors exposed to mechanical damage" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_12005 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.12005»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.12005», "", none⟩, rules := [{ kind := .prohibition, who := "equipment operator", what := "not run over power conductors with mobile equipment", exc := ["conductors are properly bridged or protected"], quote := "Mobile equipment shall not run over power" },
+        { kind := .prohibition, who := "person", what := "not drag loads over power conductors", exc := ["conductors are properly bridged or protected"], quote := "nor shall loads be dragged over power" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_12006 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.12006»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.12006», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "provide distribution boxes with branch circuit disconnecting devices", quote := "Distribution boxes shall be provided with a" },
+        { kind := .duty, who := "mine operator", what := "equip disconnecting devices to visually show open and deenergized", quote := "disconnecting devices shall be equipped or designed" },
+        { kind := .duty, who := "mine operator", what := "label distribution box showing circuit controlled by each device", quote := "distribution box shall be labeled to show" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_12007 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.12007»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.12007», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "not make or break junction box connections under load", quote := "connections to junction boxes shall not be" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_12008 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.12008»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.12008», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "insulate power wires and cables entering electrical compartments", quote := "Power wires and cables shall be insulated" },
+        { kind := .duty, who := "mine operator", what := "route cables through proper fittings entering frames and compartments", quote := "Cables shall enter metal frames of motors" },
+        { kind := .duty, who := "mine operator", what := "bush holes with insulated bushings when wires pass frames", cond := ["insulated wires other than cables pass"], quote := "holes shall be substantially bushed with" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_12010 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.12010»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.12010», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "protect signal wire from contacting energized power sources", quote := "signal wire shall be protected, by isolation" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_12011 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.12011»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.12011», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "cover insulate or place conductors preventing low potential contact", quote := "High-potential electrical conductors shall be covered" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_12012 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.12012»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.12012», "", none⟩, rules := [{ kind := .prohibition, who := "mine operator", what := "not allow accessible bare signal wire potential exceed 48V", amt := "48 volts", quote := "signal wires accessible to contact by persons" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_12013 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.12013»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.12013», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.12013», "a", some 0⟩, rules := [{ kind := .duty, who := "person", what := "make cable splices mechanically strong near original conductivity", refs := [⟨UsLaw.Cfr.T30.«s56.12013», "", none⟩], quote := "Mechanically strong with electrical conductivity as near" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.12013», "b", some 1⟩, rules := [{ kind := .duty, who := "person", what := "insulate cable splices equal to original and seal moisture", refs := [⟨UsLaw.Cfr.T30.«s56.12013», "", none⟩], quote := "Insulated to a degree at least equal" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.12013», "c", some 2⟩, rules := [{ kind := .duty, who := "person", what := "provide cable splices damage protection and jacket bonding", refs := [⟨UsLaw.Cfr.T30.«s56.12013», "", none⟩], quote := "Provided with damage protection as near as" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s56_12014 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.12014»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.12014», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "not move power cables over 150V with equipment", exc := ["sleds or slings insulated from equipment used"], amt := "150 volts", quote := "shall not be moved with equipment unless" },
+        { kind := .duty, who := "person", what := "use insulated hooks tongs ropes slings moving energized cables", exc := ["suitable protection for persons provided by other means"], quote := "insulated hooks, tongs, ropes, or slings" },
+        { kind := .permission, who := "person", what := "pull cable with powered equipment if mechanically attached and insulated", quote := "This does not prohibit pulling or dragging" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_12016 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.12016»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.12016», "", none⟩, rules := [{ kind := .duty, who := "person", what := "deenergize electrically powered equipment before performing mechanical work", quote := "Electrically powered equipment shall be deenergized before" },
+        { kind := .duty, who := "person", what := "lock out switches or prevent energizing without worker knowledge", quote := "Power switches shall be locked out or" },
+        { kind := .duty, who := "individual", what := "post signed warning notices at power switch before work", quote := "Suitable warning notices shall be posted at" },
+        { kind := .duty, who := "person", what := "remove preventive devices only if installer or authorized personnel", quote := "Such locks or preventive devices shall be" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_12017 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.12017»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.12017», "", none⟩, rules := [{ kind := .duty, who := "person", what := "deenergize power circuits before work", exc := ["hot-line tools are used"], quote := "Power circuits shall be deenergized before work" },
+        { kind := .duty, who := "individual", what := "post suitable warning signs before work on power circuits", quote := "Suitable warning signs shall be posted by" },
+        { kind := .duty, who := "person", what := "lock out switches preventing energizing without worker knowledge", quote := "Switches shall be locked out or other" },
+        { kind := .duty, who := "person", what := "remove locks signs or devices only if installer or authorized", quote := "Such locks, signs, or preventative devices" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_12018 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.12018»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.12018», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "label principal power switches showing controlled units", exc := ["identification can be made readily by location"], quote := "Principal power switches shall be labeled to" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_12019 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.12019»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.12019», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "provide suitable clearance at stationary electrical equipment or switchgear", cond := ["access is necessary"], quote := "suitable clearance shall be provided at stationary" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_12020 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.12020»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.12020», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "keep nonconductive material at switchboards and switches presenting hazards", quote := "nonconductive material shall be kept in place" },
+        { kind := .permission, who := "mine operator", what := "use grounded metal plates kept at switch non-current potential", quote := "metal plates on which a person normally" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_12021 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.12021»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.12021», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "post suitable danger signs at all major electrical installations", quote := "Suitable danger signs shall be posted at" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_12022 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.12022»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.12022», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "enter major electrical installations unless authorized", quote := "shall be entered only by authorized persons" }] }],
+    worded := [none] }
+
+noncomputable def all : List Coverage := [c_s556_301, c_s556_302, c_s556_303, c_s556_304, c_s556_305, c_s556_306, c_s556_307, c_s556_308, c_s556_309, c_s556_400, c_s556_401, c_s556_402, c_s556_403, c_s556_404, c_s556_405, c_s556_500, c_s556_501, c_s556_511, c_s556_512, c_s556_513, c_s556_514, c_s556_515, c_s556_516, c_s556_517, c_s556_520, c_s556_521, c_s556_522, c_s556_600, c_s556_601, c_s556_602, c_s556_603, c_s556_604, c_s556_605, c_s556_606, c_s556_700, c_s556_701, c_s556_702, c_s556_703, c_s556_704, c_s556_705, c_s556_706, c_s556_707, c_s556_708, c_s556_709, c_s556_710, c_s556_711, c_s556_712, c_s556_713, c_s556_714, c_s556_715, c_s556_716, c_s556_800, c_s556_801, c_s556_802, c_s556_803, c_s556_804, c_s556_805, c_s556_806, c_s556_807, c_s556_808, c_s556_810, c_s556_900, c_s556_901, c_s556_902, c_s556_903, c_s556_904, c_s556_905, c_s556_906, c_s556_907, c_s56_1, c_s56_1000, c_s56_10001, c_s56_10002, c_s56_10003, c_s56_10004, c_s56_10005, c_s56_10006, c_s56_10007, c_s56_10008, c_s56_10009, c_s56_10010, c_s56_11001, c_s56_11002, c_s56_11003, c_s56_11004, c_s56_11005, c_s56_11006, c_s56_11007, c_s56_11008, c_s56_11009, c_s56_11010, c_s56_11011, c_s56_11012, c_s56_11013, c_s56_11014, c_s56_11016, c_s56_11017, c_s56_11025, c_s56_11026, c_s56_11027, c_s56_12001, c_s56_12002, c_s56_12003, c_s56_12004, c_s56_12005, c_s56_12006, c_s56_12007, c_s56_12008, c_s56_12010, c_s56_12011, c_s56_12012, c_s56_12013, c_s56_12014, c_s56_12016, c_s56_12017, c_s56_12018, c_s56_12019, c_s56_12020, c_s56_12021, c_s56_12022]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s75_512, c_s75_512_1, c_s75_512_2, c_s75_513, c_s75_513_1, c_s75_514, c_s75_515, c_s75_516, c_s75_516_1, c_s75_516_2, c_s75_517, c_s75_517_1, c_s75_517_2, c_s75_518, c_s75_518_1, c_s75_518_2, c_s75_519, c_s75_519_1, c_s75_520, c_s75_521, c_s75_522, c_s75_522_1, c_s75_523, c_s75_523_1, c_s75_523_2, c_s75_523_3, c_s75_524, c_s75_600, c_s75_600_1, c_s75_601, c_s75_601_1, c_s75_601_2, c_s75_601_3, c_s75_602, c_s75_603, c_s75_604, c_s75_605, c_s75_606, c_s75_607, c_s75_700, c_s75_700_1, c_s75_701, c_s75_701_1, c_s75_701_2, c_s75_701_3, c_s75_701_4, c_s75_701_5, c_s75_702, c_s75_702_1, c_s75_703, c_s75_703_1, c_s75_703_2, c_s75_703_3, c_s75_703_4, c_s75_704, c_s75_704_1, c_s75_705, c_s75_705_1, c_s75_705_10, c_s75_705_11, c_s75_705_2, c_s75_705_3, c_s75_705_4, c_s75_705_5, c_s75_705_6, c_s75_705_7, c_s75_705_8, c_s75_705_9, c_s75_706, c_s75_800, c_s75_800_1, c_s75_800_2, c_s75_800_3, c_s75_800_4, c_s75_801, c_s75_802, c_s75_803, c_s75_803_1, c_s75_803_2, c_s75_804, c_s75_805, c_s75_806, c_s75_807, c_s75_808, c_s75_809, c_s75_810, c_s75_811, c_s75_812, c_s75_812_1, c_s75_812_2, c_s75_813, c_s75_814, c_s75_815, c_s75_816, c_s75_817, c_s75_818, c_s75_819, c_s75_820, c_s75_821, c_s75_822, c_s75_823, c_s75_824, c_s75_825, c_s75_826].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s75_827, c_s75_828, c_s75_829, c_s75_830, c_s75_831, c_s75_832, c_s75_833, c_s75_834, c_s75_900, c_s75_900_1, c_s75_900_2, c_s75_900_3, c_s75_900_4, c_s75_901, c_s75_902, c_s75_902_1].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s556_301, c_s556_302, c_s556_303, c_s556_304, c_s556_305, c_s556_306, c_s556_307, c_s556_308, c_s556_309, c_s556_400, c_s556_401, c_s556_402, c_s556_403, c_s556_404, c_s556_405, c_s556_500, c_s556_501, c_s556_511, c_s556_512, c_s556_513, c_s556_514, c_s556_515, c_s556_516, c_s556_517, c_s556_520, c_s556_521, c_s556_522, c_s556_600, c_s556_601, c_s556_602, c_s556_603, c_s556_604, c_s556_605, c_s556_606, c_s556_700, c_s556_701, c_s556_702, c_s556_703, c_s556_704, c_s556_705, c_s556_706, c_s556_707, c_s556_708, c_s556_709, c_s556_710, c_s556_711, c_s556_712, c_s556_713, c_s556_714, c_s556_715, c_s556_716, c_s556_800, c_s556_801, c_s556_802, c_s556_803, c_s556_804, c_s556_805, c_s556_806, c_s556_807, c_s556_808, c_s556_810, c_s556_900].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s556_901, c_s556_902, c_s556_903, c_s556_904, c_s556_905, c_s556_906, c_s556_907, c_s56_1, c_s56_1000, c_s56_10001, c_s56_10002, c_s56_10003, c_s56_10004, c_s56_10005, c_s56_10006, c_s56_10007, c_s56_10008, c_s56_10009, c_s56_10010, c_s56_11001, c_s56_11002, c_s56_11003, c_s56_11004, c_s56_11005, c_s56_11006, c_s56_11007, c_s56_11008, c_s56_11009, c_s56_11010, c_s56_11011, c_s56_11012, c_s56_11013, c_s56_11014, c_s56_11016, c_s56_11017, c_s56_11025, c_s56_11026, c_s56_11027, c_s56_12001, c_s56_12002, c_s56_12003, c_s56_12004, c_s56_12005, c_s56_12006, c_s56_12007, c_s56_12008, c_s56_12010, c_s56_12011, c_s56_12012, c_s56_12013, c_s56_12014, c_s56_12016, c_s56_12017, c_s56_12018, c_s56_12019, c_s56_12020, c_s56_12021, c_s56_12022].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T30.N40

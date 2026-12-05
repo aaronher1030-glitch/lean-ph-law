@@ -38,16 +38,25 @@ def lits(xs):
 index = {k: tuple(v) for k, v in json.load(open(B / "lean_index.json", encoding="utf-8")).items()}
 if (B / "const_index.json").exists():
     index.update({k: tuple(v) for k, v in json.load(open(B / "const_index.json", encoding="utf-8")).items()})
-CORPORA = [c for c in ("const", "usc", "cfr") if (B / f"sections/{c}.jsonl").exists()]
+EXTC = ("stat", "pres", "scotus", "guid")      # the corpora beyond the codes (gen_ext.py)
+if (B / "ext/lean_index.json").exists():
+    index.update({k: tuple(v) for k, v in json.load(open(B / "ext/lean_index.json", encoding="utf-8")).items()})
+CORPORA = [c for c in ("const", "usc", "cfr") + EXTC if (B / f"sections/{c}.jsonl").exists()]
+STATS = B / "rules_stats.json"
+if "--stats" in sys.argv:
+    STATS = Path(sys.argv[sys.argv.index("--stats") + 1])
 if "--corpora" in sys.argv:
     CORPORA = [c for c in CORPORA if c in sys.argv[sys.argv.index("--corpora") + 1].split(",")]
 pos = {}        # section id -> {path: position of its first entry in the Lean `Sec`}
-for ln in open(B / "struct.jsonl", encoding="utf-8"):
-    sid, st, subs = json.loads(ln)
-    d = {}
-    for i, (p, _) in enumerate(subs):
-        d.setdefault(p, i)
-    pos[sid] = d
+for f in (B / "struct.jsonl", B / "ext/struct.jsonl"):
+    if not f.exists():
+        continue
+    for ln in open(f, encoding="utf-8"):
+        sid, st, subs = json.loads(ln)
+        d = {}
+        for i, (p, _) in enumerate(subs):
+            d.setdefault(p, i)
+        pos[sid] = d
 worded = {}     # section id -> [paths with words of their own], in order ("" = the section's own words)
 for corpus in CORPORA:
     for ln in open(B / f"sections/{corpus}.jsonl", encoding="utf-8"):
@@ -81,9 +90,15 @@ def ref_loc(ref, sid):
         return None
     if ref.startswith("/us/"):
         m = SECRE.match(ref)
-        if not m or m.group(1) not in index:
-            return None
-        s, p = m.group(1), m.group(2) or ""
+        if m and m.group(1) in index:
+            s, p = m.group(1), m.group(2) or ""
+        else:
+            # a unit of the other corpora: the longest prefix that is one
+            parts = ref.split("/")
+            k = next((k for k in range(len(parts), 3, -1) if "/".join(parts[:k]) in index and "/".join(parts[:k]) in pos), None)
+            if k is None:
+                return None
+            s, p = "/".join(parts[:k]), "/".join(parts[k:])
     else:
         p = ref.strip("()").replace(")(", "/").replace("(", "").replace(")", "")
         s = sid
@@ -92,6 +107,67 @@ def ref_loc(ref, sid):
     if s not in pos or not has(s, p):
         return None
     return lloc(index[s][0], s, p), index[s][1]
+
+
+# The Code's words behind the reader's text: the reader saw each link as "[ref]" and no footnote marks, so a quote is
+# given back in the official words: each "[ref]" replaced by the words of the link, and a quote that runs across an
+# OLRC footnote mark (which the official text prints inside the words: "section 4605¹ of title") cut there, keeping
+# its longest piece. Only Code provisions carry either.
+MARKED = {}       # provision id -> (reader's text, [(position, link words)], [footnote positions])
+BY_SEC = defaultdict(list)
+if "usc" in CORPORA:
+    for f in sorted((B / "usc").glob("t*.json")):
+        for pr in json.load(open(f, encoding="utf-8"))["provisions"]:
+            t = pr.get("text") or ""
+            if "⟦REF⟧" not in t and "†" not in t:
+                continue
+            out, links, cuts, k = "", [], [], 0
+            words = [w for _, w in pr.get("refwords", [])]
+            for piece in re.split("(⟦REF⟧|†)", t):
+                if piece == "⟦REF⟧":
+                    links.append((len(out), words[k] if k < len(words) else None))
+                    out += "[ref]"
+                    k += 1
+                elif piece == "†":
+                    cuts.append(len(out))
+                else:
+                    out += piece
+            pid = canon(pr["id"])
+            MARKED[pid] = (out, links, cuts)
+            m = SECRE.match(pid)
+            if m:
+                BY_SEC[m.group(1)].append(pid)
+
+
+def official_quote(sid, p, q):
+    """The quote in the Code's own words (see MARKED), or None when it is not found where the reader read it."""
+    pid = f"{sid}/{p}" if p else sid
+    for cand in [pid] + [x for x in BY_SEC.get(sid, []) if x != pid]:
+        if cand not in MARKED:
+            continue
+        text, links, cuts = MARKED[cand]
+        a = text.find(q)
+        if a < 0:
+            continue
+        b = a + len(q)
+        inner = [c for c in cuts if a < c < b]
+        if inner:   # the longest piece between footnote marks
+            bounds = [a] + inner + [b]
+            a, b = max(zip(bounds, bounds[1:]), key=lambda x: len(text[x[0]:x[1]].strip()))
+            stats["quote cut at an OLRC footnote mark"] += 1
+        out, at = "", a
+        for pos, w in links:
+            if a <= pos < b:
+                out += text[at:pos]
+                if w:
+                    out += w
+                    stats["quote: link given in the Code's words"] += 1
+                else:
+                    return None
+                at = pos + len("[ref]")
+        out += text[at:b]
+        return re.sub(r"\s+", " ", out).strip()
+    return None
 
 
 def norm_text(n, sid, imports):
@@ -104,6 +180,13 @@ def norm_text(n, sid, imports):
         else:
             stats["reference dropped (not in structure)"] += 1
     q = n.get("q", "") if n.get("_q", True) is not False else ""
+    if q and sid.startswith("/us/usc/") and sid in BY_SEC:
+        oq = official_quote(sid, n.get("p", ""), re.sub(r"\s+", " ", q).strip())
+        if oq is not None:
+            q = oq
+        elif "[ref]" in q:   # not found where it was read: the longest piece without a link
+            q = max(q.split("[ref]"), key=lambda x: len(x.strip())).strip()
+            stats["quote: link not found, cut at it"] += 1
     if not q:
         stats["quote not found word for word (left empty)"] += 1
     stats["norms kept"] += 1
@@ -166,15 +249,19 @@ def gen(corpus, rows_by_title):
     for t, rows in sorted(rows_by_title.items(), key=lambda kv: (len(kv[0]), kv[0])):
         if ONLY is not None and f"{corpus}:{t}" not in ONLY:
             continue
-        ns = f"UsLaw.Rules.{corpus.capitalize()}" + (f".T{t}" if t else "")
-        d = L / "UsLaw" / "Rules" / corpus.capitalize() / (f"T{t}" if t else "")
+        tt = t if corpus in EXTC else (f"T{t}" if t else "")
+        ns = f"UsLaw.Rules.{corpus.capitalize()}" + (f".{tt}" if tt else "")
+        d = L / "UsLaw" / "Rules" / corpus.capitalize() / tt
         d.mkdir(parents=True, exist_ok=True)
         sids = sorted(rows, key=lambda s: index[s][1] + s)
         for k in range(0, len(sids), PER_FILE):
-            imports, defs, names, sizes = set(), [], [], []
+            imports, defs, names, sizes, used = set(), [], [], [], set()
             for sid in sids[k:k + PER_FILE]:
                 imports.add(index[sid][1])
                 lname = "c_" + re.sub(r"[^0-9A-Za-z]", "_", sid[len("/us/const/"):] if corpus == "const" else sid.split("/", 4)[4])
+                while lname in used:        # '§ 1-1' and '§ 1.1' in one file
+                    lname += "_"
+                used.add(lname)
                 parts = coverage(sid, rows[sid], imports)
                 for j, body in enumerate(parts):
                     nm = lname if len(parts) == 1 else f"{lname}__part{j + 1}"
@@ -219,7 +306,11 @@ for corpus in CORPORA:
         if "error" in r or sid not in index or sid not in pos:
             stats["section parts with no usable reading"] += 1
             continue
-        t = "" if corpus == "const" else re.match(r"/us/(?:usc|cfr)/t([^/]+)/", sid).group(1).lower()
+        if corpus in EXTC:
+            q = sid.split("/")
+            t = {"stat": "C" + q[3], "pres": q[3].capitalize(), "scotus": "OT" + q[3], "guid": "Y" + q[3]}[corpus]
+        else:
+            t = "" if corpus == "const" else re.match(r"/us/(?:usc|cfr)/t([^/]+)/", sid).group(1).lower()
         by[t][sid].append(r)
     gen(corpus, by)
 
@@ -231,7 +322,9 @@ for r, ms in roots.items():
 if ONLY is None:
     # the root imports every rule root present on disk (a run over some corpora keeps the others)
     have = sorted({".".join(p.relative_to(L).with_suffix("").parts) for p in (L / "UsLaw" / "Rules").glob("*/T*.lean")}
+                  | {".".join(p.relative_to(L).with_suffix("").parts) for c in EXTC
+                     for p in (L / "UsLaw" / "Rules" / c.capitalize()).glob("*.lean")}
                   | ({"UsLaw.Rules.Const"} if (L / "UsLaw" / "Rules" / "Const.lean").exists() else set()))
     (L / "UsLaw" / "Rules.lean").write_text("\n".join(f"import {r}" for r in have) + "\n", encoding="utf-8")
-(B / "rules_stats.json").write_text(json.dumps(dict(stats), indent=1), encoding="utf-8")
+STATS.write_text(json.dumps(dict(stats), indent=1), encoding="utf-8")
 print(json.dumps(dict(stats), indent=1))

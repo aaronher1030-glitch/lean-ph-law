@@ -1,1215 +1,674 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Cfr.T15.S1
 import UsLaw.Cfr.T19.S0
 import UsLaw.Cfr.T19.S1
+import UsLaw.Cfr.T19.S10
 import UsLaw.Cfr.T19.S2
 import UsLaw.Cfr.T19.S3
+import UsLaw.Cfr.T19.S4
 import UsLaw.Cfr.T19.S5
 import UsLaw.Cfr.T19.S6
 import UsLaw.Cfr.T19.S7
+import UsLaw.Cfr.T19.S8
+import UsLaw.Cfr.T7.S30
 import UsLaw.Usc.T19.S0
-import UsLaw.Usc.T19.S1
 import UsLaw.Usc.T19.S3
-import UsLaw.Usc.T46.S1
-import UsLaw.Usc.T46.S2
-import UsLaw.Usc.T46.S3
-import UsLaw.Usc.T48.S1
-import UsLaw.Usc.T50.S4
 
 namespace UsLaw.Rules.Cfr.T19.N2
 open UsLaw
 
-noncomputable def c_s4_70 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s4.70»,
+noncomputable def c_s10_3030 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.3030»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s4.70», "", none⟩, rules := [{ kind := .prohibition, who := "port director", what := "grant clearance to vessel subject to PHS foreign quarantine regulations", quote := "No clearance will be granted to" }] }],
+      { loc := ⟨UsLaw.Cfr.T19.«s10.3030», "", none⟩, rules := [{ kind := .effect, who := "penalties for customs violations", what := "apply to violations relating to CTPA", scope := "U.S. importers, exporters, and producers", quote := "will also apply to U.S. importers" }] }],
     worded := [none] }
 
-noncomputable def c_s4_71 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s4.71»,
+noncomputable def c_s10_3031 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.3031»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s4.71», "", none⟩, rules := [{ kind := .duty, who := "vessel master or agent", what := "file export inspection certificate before clearance of livestock vessel", quote := "export inspection certificate issued by the" }] }],
+      { loc := ⟨UsLaw.Cfr.T19.«s10.3031», "", none⟩, rules := [{ kind := .exemption, who := "importer", what := "exempt from 19 U.S.C. 1592 penalties", cond := ["promptly and voluntarily made corrected claim"], refs := [⟨UsLaw.Cfr.T19.«s10.3003», "c", some 4⟩, ⟨UsLaw.Usc.T19.«s1592», "", none⟩], quote := "will not be subject to civil" }] }],
     worded := [none] }
 
-noncomputable def c_s4_72 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s4.72»,
+noncomputable def c_s10_3032 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.3032»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s4.72», "a", some 0⟩, rules := [{ kind := .prohibition, who := "port director", what := "grant clearance to vessel carrying meat without required export certificates", quote := "No clearance shall be granted to" },
-        { kind := .permission, who := "port director", what := "clear vessel on shipper statement if export certificate unavailable", quote := "vessel may be cleared on the" },
-        { kind := .duty, who := "vessel master or agent", what := "file duplicate certificate with Customs within § 4.75 period", cond := ["shipper statement used for clearance"], refs := [⟨UsLaw.Cfr.T19.«s4.75», "", none⟩], quote := "duplicate of the certificate must be" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.72», "b", some 1⟩, rules := [{ kind := .prohibition, who := "port director", what := "grant clearance to vessel carrying uninspected animal fats for export", exc := ["furnished with exporter certificate that article is inedible"], quote := "No clearance shall be granted to" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s4_73 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s4.73»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s4.73», "a", some 0⟩, rules := [{ kind := .prohibition, who := "port director", what := "not grant clearance to any vessel", cond := ["departure or voyage would violate neutrality laws"], quote := "Clearance shall not be granted" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.73», "b", some 1⟩, rules := [{ kind := .duty, who := "port director", what := "refuse clearance for and detain armed warlike vessel", cond := ["probable vessel intended to commit hostilities"], exc := ["President decision received", "owners give double value bond"], quote := "port director shall refuse clearance for" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.73», "c", some 2⟩, rules := [{ kind := .duty, who := "port director", what := "promptly communicate merchant vessel arming facts to Headquarters", cond := ["US at peace", "belligerent merchant vessel alters status"], quote := "promptly communicate all the facts" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.73», "d", some 3⟩, rules := [{ kind := .duty, who := "port director", what := "withhold clearance and report facts promptly to Headquarters", cond := ["US not party", "vessel carrying supplies to belligerent"], quote := "withhold the clearance of such vessel" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s4_74 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s4.74»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s4.74», "", none⟩, rules := [{ kind := .prohibition, who := "port director", what := "not grant clearance to any vessel", cond := ["departure violates Defense Production Act orders"], quote := "Clearance shall not be granted" }] }],
+      { loc := ⟨UsLaw.Cfr.T19.«s10.3032», "", none⟩, rules := [{ kind := .exemption, who := "exporter or producer in the United States", what := "exempt from 19 U.S.C. 1592 penalties", cond := ["promptly and voluntarily notified incorrect certification"], refs := [⟨UsLaw.Cfr.T19.«s10.3009», "b", some 1⟩, ⟨UsLaw.Usc.T19.«s1592», "", none⟩], quote := "Civil or administrative penalties provided for" }] }],
     worded := [none] }
 
-noncomputable def c_s4_75 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s4.75»,
+noncomputable def c_s10_3033 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.3033»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s4.75», "a", some 0⟩, rules := [{ kind := .permission, who := "CBP port director", what := "accept pro forma manifest on CBP Form 1300", cond := ["complete cargo declaration or EEI unavailable", "international carrier bond on file"], exc := ["vessel cleared for country listed in c"], refs := [⟨UsLaw.Cfr.T19.«s4.75», "c", some 2⟩, ⟨UsLaw.Cfr.T19.«s4.63», "", none⟩, ⟨UsLaw.Cfr.T19.«s113.64», "", none⟩, ⟨UsLaw.Usc.T46.«s60105», "", none⟩], quote := "port director may accept in lieu thereof" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.75», "b", some 1⟩, rules := [{ kind := .duty, who := "master or vessel's agent", what := "submit complete Cargo Declaration Outward, EEI, and Form 1300", when := "within four business days after clearance", refs := [⟨UsLaw.Cfr.T19.«s4.63», "", none⟩], quote := "must submit to the director of each port" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.75», "c", some 2⟩, rules := [{ kind := .prohibition, who := "port director", what := "not clear vessel for listed countries", exc := ["complete outward foreign manifest and EEI filed"], quote := "no vessel will be cleared for any port" }] }],
+      { loc := ⟨UsLaw.Cfr.T19.«s10.3033», "a", some 0⟩, rules := [{ kind := .definition, who := "“Promptly and voluntarily”", what := "deemed done promptly and voluntarily if conditions met", exc := ["fraud or subsequent incorrect claims apply"], refs := [⟨UsLaw.Cfr.T19.«s10.3033», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T19.«s10.3033», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T19.«s10.3033», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T19.«s10.3033», "a/2", some 5⟩, ⟨UsLaw.Cfr.T19.«s10.3033», "a/3", some 6⟩, ⟨UsLaw.Cfr.T19.«s10.3033», "b", some 7⟩], quote := "will be deemed to have been" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.3033», "a/1/i", some 2⟩, rules := [{ kind := .other, who := "importer, exporter, or producer", what := "action done before formal investigation commenced", refs := [⟨UsLaw.Cfr.T19.«s162.74», "g", some 17⟩], quote := "Done before the commencement of a" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.3033», "a/1/ii", some 3⟩, rules := [{ kind := .other, who := "importer, exporter, or producer", what := "action done before specified events occurred", refs := [⟨UsLaw.Cfr.T19.«s162.74», "i/1/i", some 21⟩], quote := "Done before any of the events" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.3033», "a/1/iii", some 4⟩, rules := [{ kind := .other, who := "importer, exporter, or producer", what := "action done within 30 days of awareness", quote := "Done within 30 days after the" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.3033», "a/2", some 5⟩, rules := [{ kind := .duty, who := "person", what := "accompany correction with required statement", refs := [⟨UsLaw.Cfr.T19.«s10.3033», "c", some 10⟩], quote := "Accompanied by a statement setting forth" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.3033», "a/3", some 6⟩, rules := [{ kind := .duty, who := "importer", what := "tender actual loss of duties and processing fees", refs := [⟨UsLaw.Cfr.T19.«s10.3033», "d", some 15⟩], quote := "tender of any actual loss of" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.3033», "b", some 7⟩, rules := [{ kind := .prohibition, who := "person who acted fraudulently", what := "make voluntary correction of claim or certification", quote := "may not make a voluntary correction" },
+        { kind := .prohibition, who := "importer", what := "make voluntary correction of subsequent incorrect claims", quote := "may not make a voluntary correction" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.3033», "c", some 10⟩, rules := [{ kind := .duty, who := "person", what := "submit statement with corrected claim or certification", refs := [⟨UsLaw.Cfr.T19.«s10.3033», "c/1", some 11⟩, ⟨UsLaw.Cfr.T19.«s10.3033», "c/2", some 12⟩, ⟨UsLaw.Cfr.T19.«s10.3033», "c/3", some 13⟩, ⟨UsLaw.Cfr.T19.«s10.3033», "c/4", some 14⟩], quote := "each corrected claim or certification must" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.3033», "c/1", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.3033», "c/2", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.3033», "c/3", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.3033», "c/4", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.3033», "d", some 15⟩, rules := [{ kind := .duty, who := "U.S. importer making corrected claim", what := "tender actual loss of duties", when := "at claim or within 30 days", quote := "must tender any actual loss of" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s10_3034 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.3034»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s10.3034», "a", some 0⟩, rules := [{ kind := .right, who := "returned good after repair or alteration", what := "eligible for duty-free treatment", cond := ["requirements of section met"], refs := [⟨UsLaw.Cfr.T19.«s10.3034», "b", some 1⟩, ⟨UsLaw.Cfr.T19.«s10.3034», "c", some 2⟩], quote := "are eligible for duty-free treatment, provided" },
+        { kind := .definition, who := "“repairs or alterations”", what := "restoration, addition, renovation, cleaning, without altering identity", quote := "“repairs or alterations” means restoration, addition" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.3034», "b", some 1⟩, rules := [{ kind := .exemption, who := "incomplete goods finished in Colombia", what := "ineligible for duty-free treatment after repair", refs := [⟨UsLaw.Cfr.T19.«s10.3034», "a", some 0⟩], quote := "will not apply to goods which" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.3034», "c", some 2⟩, rules := [{ kind := .procedure, who := "importer", what := "apply documentation rules of § 10.8", refs := [⟨UsLaw.Cfr.T19.«s10.8», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s10.8», "b", some 3⟩, ⟨UsLaw.Cfr.T19.«s10.8», "c", some 4⟩], quote := "The provisions of paragraphs (a), (b)" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s4_76 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s4.76»,
+noncomputable def c_s10_304 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.304»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s4.76», "a", some 0⟩, rules := [{ kind := .effect, who := "sea carrier certified to use module", what := "meets outward cargo declaration filing requirements", cond := ["adheres to module procedures and trade regulations"], exc := ["otherwise provided in § 4.75 or § 4.84"], refs := [⟨UsLaw.Cfr.T19.«s4.63», "", none⟩, ⟨UsLaw.Cfr.T19.«s4.75», "", none⟩, ⟨UsLaw.Cfr.T19.«s4.84», "", none⟩], quote := "meets the outward cargo declaration filing requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.76», "b", some 1⟩, rules := [{ kind := .duty, who := "carriers and their agents", what := "report accurate and timely information and respond to notifications", refs := [⟨UsLaw.Cfr.T15.«s30.10», "", none⟩, ⟨UsLaw.Cfr.T19.«s4.75», "", none⟩, ⟨UsLaw.Cfr.T19.«s4.84», "", none⟩], quote := "responsible for reporting accurate and timely information" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.76», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.76», "c/1", some 3⟩, rules := [{ kind := .duty, who := "participant carriers", what := "transmit booking information via AES", when := "no later than 72 hours prior to departure", quote := "Booking information will be transmitted to Customs" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.76», "c/2", some 4⟩, rules := [{ kind := .duty, who := "participant carriers", what := "inform Customs when cargo received", quote := "carrier will inform Customs so that Customs" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.76», "c/3", some 5⟩, rules := [{ kind := .duty, who := "participant carriers", what := "notify Customs of date and time of departure", when := "no later than first calendar day following departure", quote := "carrier will notify Customs of the date" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.76», "c/4", some 6⟩, rules := [{ kind := .duty, who := "participant carriers", what := "submit manifest information to Customs via AES", exc := ["foreign port listed in § 4.75(c)"], when := "within 10 calendar days after departure", refs := [⟨UsLaw.Cfr.T19.«s4.75», "c", some 2⟩, ⟨UsLaw.Cfr.T19.«s4.84», "", none⟩], quote := "submit the manifest information to Customs via AES" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.76», "d", some 7⟩, rules := [{ kind := .effect, who := "outbound vessel manifest electronic submissions", what := "subject to penalties and liquidated damages for paper manifests", quote := "All penalties and liquidated damages that apply" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s4_7a : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s4.7a»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7a», "", none⟩, rules := [{ kind := .procedure, who := "person", what := "complete inward manifest forms as prescribed", refs := [⟨UsLaw.Cfr.T19.«s4.7», "a", some 0⟩], quote := "completed as follows" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7a», "a", some 0⟩, rules := [{ kind := .duty, who := "carrier", what := "list sea or ship's stores on CBP Form 1303", quote := "shall be listed on the Ship's Stores Declaration" },
-        { kind := .permission, who := "carrier", what := "describe less than whole packages as sundry small broken stores", quote := "may be described as “sundry small and broken stores.”" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7a», "b/1", some 2⟩, rules := [{ kind := .duty, who := "carrier", what := "show crew declaration number or None in item 7", quote := "shall be shown in item No. 7" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7a», "b/2", some 3⟩, rules := [{ kind := .other, who := "person", what := "see part 148 subpart G for CBP Form 5129 preparation", quote := "see subpart G of part 148" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7a», "b/3", some 4⟩, rules := [{ kind := .penalty, who := "carrier", what := "unmanifested articles forfeited and master penalized value thereof", refs := [⟨UsLaw.Usc.T19.«s1584», "", none⟩], quote := "shall be subject to forfeiture and the master" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7a», "c/1", some 6⟩, rules := [{ kind := .duty, who := "carrier", what := "list all inward foreign cargo and FROB on Form 1302", quote := "must list all the inward foreign cargo" },
-        { kind := .definition, who := "FROB", what := "cargo laden foreign, intended foreign discharge, remaining aboard", quote := "“FROB” means cargo which is laden" },
-        { kind := .procedure, who := "carrier", what := "complete columns and check arrival block on Cargo Declaration", refs := [⟨UsLaw.Usc.T19.«s1202», "", none⟩], quote := "The block designated “Arrival” at the top" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7a», "c/2/i", some 8⟩, rules := [{ kind := .procedure, who := "carrier", what := "list container bills of lading sequentially with container numbers", cond := ["inward foreign cargo shipped by container"], quote := "each bill of lading shall be listed" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7a», "c/2/ii", some 9⟩, rules := [{ kind := .permission, who := "carrier", what := "submit separate list of container bills of lading", refs := [⟨UsLaw.Cfr.T19.«s4.7a», "c/2/ii/A", some 10⟩, ⟨UsLaw.Cfr.T19.«s4.7a», "c/2/ii/B", some 11⟩], quote := "separate list of the bills of lading" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7a», "c/2/ii/A", some 10⟩, rules := [{ kind := .procedure, who := "carrier", what := "list container numbers in alphanumeric sequence by discharge port", cond := ["separate list procedure is used"], quote := "Each container number shall be listed" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7a», "c/2/ii/B", some 11⟩, rules := [{ kind := .procedure, who := "carrier", what := "list bills of lading opposite or under container numbers", cond := ["separate list procedure is used"], quote := "The number of each bill of lading" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7a», "c/2/iii", some 12⟩, rules := [{ kind := .duty, who := "issuer", what := "include unique identifier up to 16 characters on bill", quote := "shall contain a unique identifier" },
-        { kind := .prohibition, who := "issuer", what := "reuse unique identifier for another bill within 3 years", when := "within 3 years after issuance", quote := "shall not be used by the carrier" },
-        { kind := .duty, who := "carrier", what := "reconcile discrepancies between cargo declarations and entries", quote := "Carriers and broker/importers will be responsible" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7a», "c/3", some 13⟩, rules := [{ kind := .duty, who := "CBP officer", what := "accept Cargo Declaration based on shipper-furnished containerized cargo information", quote := "CBP officers shall accept a Cargo Declaration" },
-        { kind := .effect, who := "master", what := "words of qualification do not limit master's declaration responsibility", quote := "shall not limit the responsibility of a master" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7a», "c/3/i", some 14⟩, rules := [{ kind := .permission, who := "carrier", what := "place specified load and count statement on declaration", cond := ["Cargo Declaration covers only containerized or palletized cargo"], quote := "the following statement may be placed" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7a», "c/3/ii", some 15⟩, rules := [{ kind := .permission, who := "carrier", what := "use abbreviation SLAC and place specified statement on declaration", cond := ["declaration covers conventional and containerized cargo"], quote := "use of the abbreviation “SLAC”" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7a», "c/3/iii", some 16⟩, rules := [{ kind := .procedure, who := "carrier", what := "place statements on last page and avoid vague expressions", refs := [⟨UsLaw.Cfr.T19.«s4.7a», "c/3/i", some 14⟩, ⟨UsLaw.Cfr.T19.«s4.7a», "c/3/ii", some 15⟩], quote := "shall be placed on the last page" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7a», "c/4", some 17⟩, rules := [{ kind := .duty, who := "carrier", what := "state required cargo declaration information for inward foreign cargo", refs := [⟨UsLaw.Cfr.T19.«s4.7a», "c/4/i", some 18⟩, ⟨UsLaw.Cfr.T19.«s4.7a», "c/4/ii", some 19⟩, ⟨UsLaw.Cfr.T19.«s4.7a», "c/4/iii", some 20⟩, ⟨UsLaw.Cfr.T19.«s4.7a», "c/4/iv", some 21⟩, ⟨UsLaw.Cfr.T19.«s4.7a», "c/4/v", some 22⟩, ⟨UsLaw.Cfr.T19.«s4.7a», "c/4/vi", some 23⟩, ⟨UsLaw.Cfr.T19.«s4.7a», "c/4/vii", some 24⟩, ⟨UsLaw.Cfr.T19.«s4.7a», "c/4/viii", some 25⟩, ⟨UsLaw.Cfr.T19.«s4.7a», "c/4/ix", some 26⟩, ⟨UsLaw.Cfr.T19.«s4.7a», "c/4/x", some 27⟩, ⟨UsLaw.Cfr.T19.«s4.7a», "c/4/xi", some 28⟩, ⟨UsLaw.Cfr.T19.«s4.7a», "c/4/xii", some 29⟩, ⟨UsLaw.Cfr.T19.«s4.7a», "c/4/xiii", some 30⟩, ⟨UsLaw.Cfr.T19.«s4.7a», "c/4/xiv", some 31⟩, ⟨UsLaw.Cfr.T19.«s4.7a», "c/4/xv", some 32⟩, ⟨UsLaw.Cfr.T19.«s4.7a», "c/4/xvi", some 35⟩], quote := "the Cargo Declaration, must state the following" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7a», "c/4/i", some 18⟩, rules := [{ kind := .duty, who := "carrier", what := "state last foreign port before departing for United States", quote := "The last foreign port before the vessel departs" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7a», "c/4/ii", some 19⟩, rules := [{ kind := .duty, who := "carrier", what := "state carrier SCAC code", refs := [⟨UsLaw.Cfr.T19.«s4.7a», "c/2/iii", some 12⟩], quote := "The carrier SCAC code" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7a», "c/4/iii", some 20⟩, rules := [{ kind := .duty, who := "carrier", what := "state carrier-assigned voyage number", quote := "The carrier-assigned voyage number" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7a», "c/4/iv", some 21⟩, rules := [{ kind := .duty, who := "carrier", what := "state scheduled arrival date at first U.S. port", quote := "The date the vessel is scheduled to arrive" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7a», "c/4/v", some 22⟩, rules := [{ kind := .duty, who := "carrier", what := "manifest numbers and quantities of lowest external packaging unit", quote := "The numbers and quantities from the carrier's" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7a», "c/4/vi", some 23⟩, rules := [{ kind := .duty, who := "carrier", what := "state first foreign port carrier takes possession of cargo", quote := "The first foreign port where the carrier takes" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7a», "c/4/vii", some 24⟩, rules := [{ kind := .duty, who := "carrier", what := "state precise cargo description or 6-digit HTS and weight", quote := "A precise description (or the Harmonized Tariff" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7a», "c/4/viii", some 25⟩, rules := [{ kind := .duty, who := "carrier", what := "state shipper's complete name and address or identification number", quote := "The shipper's complete name and address" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7a», "c/4/ix", some 26⟩, rules := [{ kind := .duty, who := "carrier", what := "state consignee's complete name and address or identification number", quote := "The complete name and address of the consignee" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7a», "c/4/x", some 27⟩, rules := [{ kind := .duty, who := "carrier", what := "state vessel name, country of documentation, and official number", quote := "The vessel name, country of documentation" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7a», "c/4/xi", some 28⟩, rules := [{ kind := .duty, who := "carrier", what := "state foreign port where cargo is laden on board", quote := "The foreign port where the cargo is laden" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7a», "c/4/xii", some 29⟩, rules := [{ kind := .duty, who := "carrier", what := "state hazardous material code when hazardous materials are shipped", cond := ["such materials are being shipped"], quote := "Internationally recognized hazardous material code" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7a», "c/4/xiii", some 30⟩, rules := [{ kind := .duty, who := "carrier", what := "state container numbers for containerized shipments", cond := ["containerized shipments"], quote := "Container numbers (for containerized shipments)" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7a», "c/4/xiv", some 31⟩, rules := [{ kind := .duty, who := "carrier", what := "state seal numbers for all seals affixed to containers", quote := "The seal numbers for all seals affixed" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7a», "c/4/xv", some 32⟩, rules := [{ kind := .duty, who := "carrier", what := "report date of departure from foreign as vessel log reflects", refs := [⟨UsLaw.Cfr.T19.«s4.7a», "c/4/xv/A", some 33⟩, ⟨UsLaw.Cfr.T19.«s4.7a», "c/4/xv/B", some 34⟩], quote := "Date of departure from foreign" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7a», "c/4/xv/A", some 33⟩, rules := [{ kind := .procedure, who := "carrier", what := "report departure date within 24 hours after departing foreign port", cond := ["vessel arrives in US over 24 hours later"], when := "no later than 24 hours after departure", quote := "No later than 24 hours after departure" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7a», "c/4/xv/B", some 34⟩, rules := [{ kind := .procedure, who := "carrier", what := "report departure date no later than presenting unlade permit", cond := ["vessel arrives under 24 hours after foreign departure"], when := "no later than presentation of permit", refs := [⟨UsLaw.Cfr.T19.«s4.7a», "c/4/xv", some 32⟩], quote := "No later than the presentation of the permit" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7a», "c/4/xvi", some 35⟩, rules := [{ kind := .duty, who := "carrier", what := "report time of departure from foreign per vessel log", refs := [⟨UsLaw.Cfr.T19.«s4.7a», "c/4/xv", some 32⟩], quote := "Time of departure from foreign" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7a», "c/5", some 36⟩, rules := [{ kind := .duty, who := "carrier", what := "list unaccompanied baggage on CBP Form 1302 or EDI", quote := "Unaccompanied baggage must be listed" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7a», "d", some 37⟩, rules := [{ kind := .procedure, who := "carrier", what := "complete Crew List per section 4.7b and DHS regulations", refs := [⟨UsLaw.Cfr.T19.«s4.7b», "", none⟩], quote := "completed in accordance with § 4.7b" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7a», "e/1", some 39⟩, rules := [{ kind := .procedure, who := "carrier", what := "complete Passenger List per sections 4.7b, 4.50, and DHS regulations", refs := [⟨UsLaw.Cfr.T19.«s4.7b», "", none⟩, ⟨UsLaw.Cfr.T19.«s4.50», "", none⟩], quote := "completed in accordance with §§ 4.7b, 4.50" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7a», "e/2", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7a», "f", some 41⟩, rules := [{ kind := .penalty, who := "master", what := "civil penalties and bond damages for manifest failure or forgery", amt := "$5,000", refs := [⟨UsLaw.Usc.T19.«s1436», "", none⟩], quote := "may be liable for civil penalties" },
-        { kind := .penalty, who := "NVOCC", what := "liquidated damages for failed or false electronic transmission", amt := "$5,000", refs := [⟨UsLaw.Cfr.T19.«s4.7», "b/3/ii", some 6⟩, ⟨UsLaw.Cfr.T19.«s113.64», "c", some 2⟩], quote := "liable for liquidated damages as provided in § 113.64(c)" }] }],
-    worded := [none, some 0, some 2, some 3, some 4, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 39, some 40, some 41] }
-
-noncomputable def c_s4_7b : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s4.7b»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7b», "a", some 0⟩, rules := [{ kind := .definition, who := "Appropriate official", what := "master, commanding officer, authorized agent, owner, or consignee", quote := "“Appropriate official” means the master" },
-        { kind := .definition, who := "Carrier", what := "appropriate official", refs := [⟨UsLaw.Cfr.T19.«s4.7b», "a", some 0⟩], quote := "See “Appropriate official.”" },
-        { kind := .definition, who := "Commercial vessel", what := "civilian vessel used to transport persons or property for hire", quote := "“Commercial vessel” means any civilian vessel" },
-        { kind := .definition, who := "Crew member", what := "person serving in good faith required for normal voyage operation", quote := "“Crew member” means a person serving on board" },
-        { kind := .definition, who := "Emergency", what := "urgent mechanical, medical, or security situation necessitating detour", quote := "“Emergency” means, with respect to a vessel" },
-        { kind := .definition, who := "Ferry", what := "vessel transporting passengers or vehicles between places within 300 miles", quote := "“Ferry” means any vessel which is being" },
-        { kind := .definition, who := "Passenger", what := "person transported on commercial vessel who is not crew member", quote := "“Passenger” means any person being transported" },
-        { kind := .definition, who := "United States", what := "continental US, Alaska, Hawaii, PR, Guam, Virgin Islands, CNMI", quote := "“United States” means the continental United States" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7b», "b", some 1⟩, rules := [{ kind := .duty, who := "appropriate official", what := "transmit electronic passenger arrival manifest and crew member arrival manifest", exc := ["c"], quote := "must transmit to Customs and Border Protection" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7b», "b/i", some 2⟩, rules := [{ kind := .procedure, who := "appropriate official", what := "transmit electronic arrival manifest via CBP-approved EDI system", refs := [⟨UsLaw.Cfr.T19.«s4.7b», "b/ii", some 3⟩], quote := "Must be transmitted to CPB at the" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7b», "b/ii", some 3⟩, rules := [{ kind := .procedure, who := "appropriate official", what := "set forth information specified in manifest", refs := [⟨UsLaw.Cfr.T19.«s4.7b», "ii/B", some 10⟩], quote := "Must set forth the information specified" },
-        { kind := .duty, who := "appropriate official", what := "transmit arrival manifest to CBP Data Center", refs := [⟨UsLaw.Cfr.T19.«s4.7b», "b/ii/A", some 4⟩, ⟨UsLaw.Cfr.T19.«s4.7b», "b/ii/B", some 5⟩, ⟨UsLaw.Cfr.T19.«s4.7b», "b/ii/C", some 6⟩, ⟨UsLaw.Cfr.T19.«s4.7b», "b/ii/D", some 7⟩], quote := "transmit each electronic arrival manifest required" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7b», "b/ii/A", some 4⟩, rules := [{ kind := .procedure, who := "appropriate official", what := "transmit manifest at least 96 hours before entering destination", cond := ["voyage is 96 hours or more"], when := "at least 96 hours before entering", quote := "at least 96 hours before entering" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7b», "b/ii/B", some 5⟩, rules := [{ kind := .procedure, who := "appropriate official", what := "transmit manifest prior to departure of vessel", cond := ["voyage is between 24 and 96 hours"], when := "prior to departure of the vessel", quote := "prior to departure of the vessel" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7b», "b/ii/C", some 6⟩, rules := [{ kind := .procedure, who := "appropriate official", what := "transmit manifest at least 24 hours before entering destination", cond := ["voyage is less than 24 hours"], when := "at least 24 hours before entering", quote := "at least 24 hours before entering" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7b», "b/ii/D", some 7⟩, rules := [{ kind := .procedure, who := "appropriate official", what := "transmit manifest before entering diverted U.S. port", cond := ["vessel diverted due to emergency"], when := "before vessel enters diverted port", quote := "before the vessel enters the U.S. port" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7b», "ii", some 8⟩, rules := [{ kind := .duty, who := "appropriate official", what := "transmit amended manifest for crew member boarding after initial submission", refs := [⟨UsLaw.Cfr.T19.«s4.7b», "ii/A", some 9⟩, ⟨UsLaw.Cfr.T19.«s4.7b», "ii/B", some 10⟩], quote := "must transmit amended manifest information to CBP" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7b», "ii/A", some 9⟩, rules := [{ kind := .procedure, who := "appropriate official", what := "transmit amended manifest at least 24 hours before entering destination", cond := ["remaining voyage time is 24 hours or more"], when := "at least 24 hours before entering", quote := "at least 24 hours before entering" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7b», "ii/B", some 10⟩, rules := [{ kind := .procedure, who := "appropriate official", what := "transmit amended manifest at least 12 hours before entering destination", exc := ["remaining voyage time is 24 hours or more"], when := "at least 12 hours before entering", quote := "at least 12 hours before the vessel" },
-        { kind := .duty, who := "appropriate official", what := "include required passenger and crew information in arrival manifest", refs := [⟨UsLaw.Cfr.T19.«s4.7b», "ii/B/i", some 11⟩, ⟨UsLaw.Cfr.T19.«s4.7b», "ii/B/ii", some 12⟩, ⟨UsLaw.Cfr.T19.«s4.7b», "ii/B/iii", some 13⟩, ⟨UsLaw.Cfr.T19.«s4.7b», "ii/B/iv", some 14⟩, ⟨UsLaw.Cfr.T19.«s4.7b», "ii/B/v", some 15⟩, ⟨UsLaw.Cfr.T19.«s4.7b», "ii/B/vi", some 16⟩, ⟨UsLaw.Cfr.T19.«s4.7b», "ii/B/vii", some 17⟩, ⟨UsLaw.Cfr.T19.«s4.7b», "ii/B/viii", some 18⟩, ⟨UsLaw.Cfr.T19.«s4.7b», "ii/B/ix", some 19⟩, ⟨UsLaw.Cfr.T19.«s4.7b», "ii/B/x", some 20⟩, ⟨UsLaw.Cfr.T19.«s4.7b», "ii/B/xi", some 21⟩, ⟨UsLaw.Cfr.T19.«s4.7b», "ii/B/xii", some 22⟩, ⟨UsLaw.Cfr.T19.«s4.7b», "ii/B/xiii", some 23⟩, ⟨UsLaw.Cfr.T19.«s4.7b», "ii/B/xiv", some 24⟩, ⟨UsLaw.Cfr.T19.«s4.7b», "ii/B/xv", some 25⟩, ⟨UsLaw.Cfr.T19.«s4.7b», "ii/B/xvi", some 26⟩, ⟨UsLaw.Cfr.T19.«s4.7b», "ii/B/xvii", some 27⟩, ⟨UsLaw.Cfr.T19.«s4.7b», "ii/B/xix", some 28⟩, ⟨UsLaw.Cfr.T19.«s4.7b», "ii/B/xx", some 29⟩, ⟨UsLaw.Cfr.T19.«s4.7b», "ii/B/xxi", some 30⟩], quote := "must contain the following information" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7b», "ii/B/i", some 11⟩, rules := [{ kind := .duty, who := "appropriate official", what := "report full name of passenger and crew member", quote := "Full name (last, first, and, if" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7b», "ii/B/ii", some 12⟩, rules := [{ kind := .duty, who := "appropriate official", what := "report date of birth of passenger and crew member", quote := "Date of birth;" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7b», "ii/B/iii", some 13⟩, rules := [{ kind := .duty, who := "appropriate official", what := "report gender of passenger and crew member", quote := "Gender (F = female; M = male);" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7b», "ii/B/iv", some 14⟩, rules := [{ kind := .duty, who := "appropriate official", what := "report citizenship of passenger and crew member", quote := "Citizenship;" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7b», "ii/B/v", some 15⟩, rules := [{ kind := .duty, who := "appropriate official", what := "report country of residence of passenger and crew member", quote := "Country of residence;" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7b», "ii/B/vi", some 16⟩, rules := [{ kind := .duty, who := "appropriate official", what := "report status on board the vessel", quote := "Status on board the vessel;" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7b», "ii/B/vii", some 17⟩, rules := [{ kind := .duty, who := "appropriate official", what := "report travel document type", quote := "Travel document type (e.g., P =" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7b», "ii/B/viii", some 18⟩, rules := [{ kind := .duty, who := "appropriate official", what := "report passport number", cond := ["passport is required"], quote := "Passport number, if a passport is required;" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7b», "ii/B/ix", some 19⟩, rules := [{ kind := .duty, who := "appropriate official", what := "report passport country of issuance", cond := ["passport is required"], quote := "Passport country of issuance, if a passport" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7b», "ii/B/x", some 20⟩, rules := [{ kind := .duty, who := "appropriate official", what := "report passport expiration date", cond := ["passport is required"], quote := "Passport expiration date, if a passport" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7b», "ii/B/xi", some 21⟩, rules := [{ kind := .duty, who := "appropriate official", what := "report alien registration number", cond := ["applicable"], quote := "Alien registration number, where applicable;" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7b», "ii/B/xii", some 22⟩, rules := [{ kind := .duty, who := "appropriate official", what := "report address while in United States", exc := ["US citizen, permanent resident, crew, or in transit"], quote := "Address while in the United States" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7b», "ii/B/xiii", some 23⟩, rules := [{ kind := .duty, who := "appropriate official", what := "report Passenger Name Record locator", cond := ["available"], quote := "Passenger Name Record locator, if available;" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7b», "ii/B/xiv", some 24⟩, rules := [{ kind := .duty, who := "appropriate official", what := "report foreign port or place where US transportation began", quote := "Foreign port/place where transportation to the United" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7b», "ii/B/xv", some 25⟩, rules := [{ kind := .duty, who := "appropriate official", what := "report port or place of first arrival", quote := "Port/place of first arrival (CBP port code);" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7b», "ii/B/xvi", some 26⟩, rules := [{ kind := .duty, who := "appropriate official", what := "report final foreign port of destination for in-transit persons", quote := "Final foreign port/place of destination for in-transit" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7b», "ii/B/xvii", some 27⟩, rules := [{ kind := .duty, who := "appropriate official", what := "report vessel name and country of registry or flag", quote := "Vessel name; (xviii) Vessel country of registry/flag;" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7b», "ii/B/xix", some 28⟩, rules := [{ kind := .duty, who := "appropriate official", what := "report IMO number or other official vessel number", quote := "International Maritime Organization number or other official" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7b», "ii/B/xx", some 29⟩, rules := [{ kind := .duty, who := "appropriate official", what := "report voyage number", cond := ["multiple arrivals on same calendar day"], quote := "Voyage number (applicable only for multiple arrivals" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7b», "ii/B/xxi", some 30⟩, rules := [{ kind := .duty, who := "appropriate official", what := "report date of vessel arrival", quote := "Date of vessel arrival." }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7b», "ii/B/c", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7b», "ii/B/c/1", some 32⟩, rules := [{ kind := .exemption, who := "commercial vessel", what := "passenger and crew member manifests not required for ferry", cond := ["arriving commercial vessel is operating as ferry"], quote := "No passenger or crew member manifest is required" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7b», "ii/B/c/2", some 33⟩, rules := [{ kind := .exemption, who := "commercial vessel", what := "passenger manifest not required if vessel is not transporting passengers", cond := ["arriving commercial vessel not transporting passengers"], quote := "only a crew member manifest is required;" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7b», "ii/B/c/3", some 34⟩, rules := [{ kind := .exemption, who := "commercial vessel", what := "passenger manifest not required for active duty military on DOD charter", cond := ["active duty military on DOD commercial charter"], quote := "No passenger manifest is required for active" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7b», "ii/B/d", some 35⟩, rules := [{ kind := .duty, who := "carrier", what := "compare collected travel document info with presented document for validity", refs := [⟨UsLaw.Cfr.T19.«s4.7b», "ii/B", some 10⟩], quote := "responsible for comparing the travel document presented" },
-        { kind := .power, who := "CBP", what := "share electronic arrival manifest information with other Federal agencies", quote := "may, upon request, be shared with" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35] }
-
-noncomputable def c_s4_7c : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s4.7c»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7c», "", none⟩, rules := [{ kind := .duty, who := "incoming carrier", what := "submit vessel stow plan via CBP-approved electronic data interchange", exc := ["vessel exclusively carries break bulk or bulk cargo"], refs := [⟨UsLaw.Cfr.T19.«s4.7c», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s4.7c», "b", some 1⟩, ⟨UsLaw.Cfr.T19.«s4.7c», "c", some 5⟩, ⟨UsLaw.Cfr.T19.«s4.7», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s4.7», "b/4", some 8⟩, ⟨UsLaw.Cfr.T19.«s4.7d», "", none⟩], quote := "must submit a vessel stow plan consisting" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7c», "a", some 0⟩, rules := [{ kind := .procedure, who := "CBP", what := "receive stow plan no later than 48 hours post-departure", when := "within 48 hours after vessel departs", quote := "must receive the stow plan no later" },
-        { kind := .procedure, who := "CBP", what := "receive stow plan prior to arrival at first US port", cond := ["voyage duration is under 48 hours"], when := "prior to arrival at first port", quote := "must receive the stow plan prior to arrival" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7c», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7c», "b/1", some 2⟩, rules := [{ kind := .duty, who := "carrier", what := "report vessel name including IMO number", quote := "Vessel name (including international maritime organization" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7c», "b/2", some 3⟩, rules := [{ kind := .duty, who := "carrier", what := "report vessel operator", quote := "Vessel operator; and" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7c», "b/3", some 4⟩, rules := [{ kind := .duty, who := "carrier", what := "report voyage number", quote := "Voyage number." }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7c», "c", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7c», "c/1", some 6⟩, rules := [{ kind := .duty, who := "carrier", what := "report container operator for each container", quote := "Container operator;" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7c», "c/2", some 7⟩, rules := [{ kind := .duty, who := "carrier", what := "report equipment number for each container", quote := "Equipment number;" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7c», "c/3", some 8⟩, rules := [{ kind := .duty, who := "carrier", what := "report equipment size and type for each container", quote := "Equipment size and type;" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7c», "c/4", some 9⟩, rules := [{ kind := .duty, who := "carrier", what := "report stow position for each container", quote := "Stow position;" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7c», "c/5", some 10⟩, rules := [{ kind := .duty, who := "carrier", what := "report hazmat code if applicable for each container", cond := ["applicable"], quote := "Hazmat code (if applicable);" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7c», "c/6", some 11⟩, rules := [{ kind := .duty, who := "carrier", what := "report port of lading for each container", quote := "Port of lading; and" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7c», "c/7", some 12⟩, rules := [{ kind := .duty, who := "carrier", what := "report port of discharge for each container", quote := "Port of discharge." }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7c», "d", some 13⟩, rules := [{ kind := .duty, who := "ocean carrier", what := "comply with vessel stow plan requirements", when := "on and after January 26, 2010", quote := "all affected ocean carriers must comply" },
-        { kind := .power, who := "CBP", what := "delay general compliance date by notice in Federal Register", quote := "CBP may, at its sole discretion, delay" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s4_7d : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s4.7d»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7d», "a", some 0⟩, rules := [{ kind := .duty, who := "incoming carrier", what := "submit container status messages regarding specified events", cond := ["carrier creates or collects CSM in equipment tracking system"], refs := [⟨UsLaw.Cfr.T19.«s4.7d», "b", some 1⟩, ⟨UsLaw.Cfr.T19.«s4.7d», "c", some 11⟩], quote := "incoming carrier must submit messages regarding" },
-        { kind := .exemption, who := "carrier", what := "create or collect CSMs not otherwise created or maintained", quote := "There is no requirement that a carrier" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7d», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7d», "b/1", some 2⟩, rules := [{ kind := .duty, who := "carrier", what := "report confirmation of booking for container destined to U.S. port", cond := ["carrier creates or collects CSM reporting that event"], quote := "When the booking relating to a" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7d», "b/2", some 3⟩, rules := [{ kind := .duty, who := "carrier", what := "report terminal gate inspection of container destined to U.S. port", cond := ["carrier creates or collects CSM reporting that event"], quote := "When a container which is destined to arrive within the limits of a port in the United States by vessel undergoes a terminal gate inspection" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7d», "b/3", some 4⟩, rules := [{ kind := .duty, who := "carrier", what := "report facility arrival or departure of container destined to U.S. port", cond := ["carrier creates or collects CSM reporting that event"], quote := "arrives or departs a facility" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7d», "b/4", some 5⟩, rules := [{ kind := .duty, who := "carrier", what := "report loading or unloading of container destined to U.S. port", cond := ["carrier creates or collects CSM reporting that event"], quote := "loaded on or unloaded from a conveyance" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7d», "b/5", some 6⟩, rules := [{ kind := .duty, who := "carrier", what := "report departure or arrival of vessel transporting U.S.-destined container", cond := ["carrier creates or collects CSM reporting that event"], quote := "departs from or arrives at a port" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7d», "b/6", some 7⟩, rules := [{ kind := .duty, who := "carrier", what := "report intra-terminal movement of container destined to U.S. port", cond := ["carrier creates or collects CSM reporting that event"], quote := "undergoes an intra-terminal movement" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7d», "b/7", some 8⟩, rules := [{ kind := .duty, who := "carrier", what := "report order to stuff or strip container destined to U.S. port", cond := ["carrier creates or collects CSM reporting that event"], quote := "is ordered stuffed or stripped" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7d», "b/8", some 9⟩, rules := [{ kind := .duty, who := "carrier", what := "report confirmation of stuffing or stripping of U.S.-destined container", cond := ["carrier creates or collects CSM reporting that event"], quote := "is confirmed stuffed or stripped" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7d», "b/9", some 10⟩, rules := [{ kind := .duty, who := "carrier", what := "report heavy repair stop of container destined to U.S. port", cond := ["carrier creates or collects CSM reporting that event"], quote := "is stopped for heavy repair" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7d», "c", some 11⟩, rules := [{ kind := .duty, who := "carrier", what := "transmit CSM to CBP within 24 hours after system entry", refs := [⟨UsLaw.Cfr.T19.«s4.7d», "b", some 1⟩], quote := "transmit the CSM to CBP no later" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7d», "d", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7d», "d/1", some 13⟩, rules := [{ kind := .duty, who := "carrier", what := "include event code in report of event", quote := "Event code being reported, as defined" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7d», "d/2", some 14⟩, rules := [{ kind := .duty, who := "carrier", what := "include container number in report of event", quote := "Container number" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7d», "d/3", some 15⟩, rules := [{ kind := .duty, who := "carrier", what := "include date and time of event in report", quote := "Date and time of the event" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7d», "d/4", some 16⟩, rules := [{ kind := .duty, who := "carrier", what := "include container status (empty or full) in report", quote := "Status of the container (empty or full)" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7d», "d/5", some 17⟩, rules := [{ kind := .duty, who := "carrier", what := "include event location in report of event", quote := "Location where the event took place" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7d», "d/6", some 18⟩, rules := [{ kind := .duty, who := "carrier", what := "include associated vessel identification in report", cond := ["container is associated with specific vessel"], quote := "Vessel identification associated with the message" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7d», "e", some 19⟩, rules := [{ kind := .permission, who := "carrier", what := "transmit container status messages beyond required events", refs := [⟨UsLaw.Cfr.T19.«s4.7d», "b", some 1⟩], quote := "carrier may transmit other container status" },
-        { kind := .effect, who := "CBP", what := "access and use additional container status message data transmitted", quote := "authorizes Customs and Border Protection (CBP) to" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.7d», "f", some 20⟩, rules := [{ kind := .duty, who := "affected ocean carriers", what := "comply with section requirements on and after January 26, 2010", exc := ["delayed by CBP under paragraph (f)(2)"], refs := [⟨UsLaw.Cfr.T19.«s4.7d», "f", some 20⟩], quote := "all affected ocean carriers must comply" },
-        { kind := .power, who := "CBP", what := "delay general compliance date by notice in Federal Register", refs := [⟨UsLaw.Cfr.T19.«s4.7d», "f", some 20⟩], quote := "CBP may, at its sole discretion, delay" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
-
-noncomputable def c_s4_8 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s4.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s4.8», "a", some 0⟩, rules := [{ kind := .effect, who := "preliminary entry", what := "allow arriving vessel to commence lading and unlading prior to formal entry", quote := "Preliminary entry allows a U.S. or" },
-        { kind := .permission, who := "arriving vessel", what := "accomplish preliminary entry electronically or by approved communication means", quote := "Preliminary entry may be accomplished electronically" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.8», "b", some 1⟩, rules := [{ kind := .procedure, who := "vessel", what := "make preliminary entry in compliance with § 4.30", refs := [⟨UsLaw.Cfr.T19.«s4.30», "", none⟩], quote := "Preliminary entry must be made in compliance" },
-        { kind := .power, who := "Customs", what := "grant preliminary entry prior to, at, or subsequent to arrival", quote := "may be granted prior to, at, or" },
-        { kind := .effect, who := "preliminary vessel entry", what := "conditioned upon presentation and acceptance of complete manifest", when := "at or subsequent to arrival", refs := [⟨UsLaw.Cfr.T19.«s4.7», "", none⟩, ⟨UsLaw.Cfr.T19.«s4.7», "b/2", some 3⟩, ⟨UsLaw.Cfr.T19.«s4.7», "b/4", some 8⟩], quote := "conditioned upon the presentation to and acceptance" },
-        { kind := .procedure, who := "vessels seeking preliminary entry in advance", what := "present electronic complete CBP Form 1302 and CBP Form 3171", when := "no less than 48 hours prior", refs := [⟨UsLaw.Cfr.T19.«s4.7», "b/2", some 3⟩, ⟨UsLaw.Cfr.T19.«s4.7», "b/4", some 8⟩], quote := "Vessels seeking preliminary entry in advance of" },
-        { kind := .effect, who := "CBP Form 3171", what := "serve as notice of intended date of arrival", quote := "CBP Form 3171 will also serve" },
-        { kind := .power, who := "port director", what := "allow presentation of forms less than 48 hours prior to arrival", cond := ["voyage under 48 hours or reasonable circumstances"], quote := "port director may allow for the presentation" },
-        { kind := .effect, who := "advance preliminary entry", what := "become effective upon arrival at port granting preliminary entry", quote := "Preliminary entry granted in advance of arrival" },
-        { kind := .duty, who := "Customs", what := "receive confirmation of estimated time of arrival acceptable to port director", quote := "Customs must receive confirmation of a vessel's" }] }],
+      { loc := ⟨UsLaw.Cfr.T19.«s10.304», "a", some 0⟩, rules := [{ kind := .prohibition, who := "goods", what := "considered originating if only simple packaging combining or dilution", quote := "No goods shall be considered originating" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.304», "b", some 1⟩, rules := [{ kind := .prohibition, who := "goods", what := "considered originating if sole object was circumventing Chapter 3", quote := "No goods shall be considered to be" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s4_80 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s4.80»,
+noncomputable def c_s10_305 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.305»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s4.80», "a", some 0⟩, rules := [{ kind := .prohibition, who := "vessel", what := "not transport passenger or merchandise between coastwise points", exc := ["citizen-owned and documented or exempt"], refs := [⟨UsLaw.Cfr.T19.«s4.80», "a/1", some 1⟩, ⟨UsLaw.Cfr.T19.«s4.80», "a/2", some 2⟩, ⟨UsLaw.Cfr.T19.«s4.80», "a/3", some 3⟩], quote := "No vessel shall transport" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.80», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.80», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.80», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.80», "b/1", some 5⟩, rules := [{ kind := .penalty, who := "person transporting merchandise illegally", what := "forfeiture of merchandise or monetary amount up to value", refs := [⟨UsLaw.Usc.T46.«s55102», "", none⟩], quote := "penalty imposed for the illegal transportation" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.80», "b/2", some 6⟩, rules := [{ kind := .penalty, who := "person unlawfully transporting passengers", what := "civil penalty of $300 or $996 per passenger", amt := "$300; $996", refs := [⟨UsLaw.Usc.T46.«s55103», "", none⟩], quote := "penalty imposed for the unlawful transportation" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.80», "c", some 7⟩, rules := [{ kind := .permission, who := "US vessel or foreign vessel", what := "proceed between coastwise points for foreign cargo, passengers, ballast", refs := [⟨UsLaw.Cfr.T19.«s4.81a», "", none⟩, ⟨UsLaw.Cfr.T19.«s4.93», "", none⟩], quote := "proceed between points in the United States" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.80», "d", some 8⟩, rules := [{ kind := .prohibition, who := "corporation-owned vessel under 46 U.S.C. 12118", what := "not be used in trade other than coastwise", refs := [⟨UsLaw.Usc.T46.«s12118», "", none⟩, ⟨UsLaw.Usc.T46.«s50501», "", none⟩], quote := "shall be used in any trade other than" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.80», "e", some 9⟩, rules := [{ kind := .prohibition, who := "rebuilt or foreign-sold US vessel", what := "not have right to engage in coastwise trade", cond := ["sold foreign or not rebuilt in US"], refs := [⟨UsLaw.Cfr.T19.«s4.80», "e/1", some 10⟩, ⟨UsLaw.Cfr.T19.«s4.80», "e/2", some 11⟩], quote := "will have the right to engage in" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.80», "e/1", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.80», "e/2", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.80», "f", some 12⟩, rules := [{ kind := .prohibition, who := "foreign-built vessel", what := "not engage in coastwise trade or American fisheries", exc := ["owned and documented on February 1 1920"], refs := [⟨UsLaw.Usc.T46.«s56101», "", none⟩, ⟨UsLaw.Usc.T46.«s57109», "", none⟩], quote := "shall engage in the coastwise trade" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.80», "g", some 13⟩, rules := [{ kind := .prohibition, who := "vessel documented under 50 U.S.C. 198", what := "not engage in coastwise trade without valid unexpired permit", refs := [⟨UsLaw.Usc.T50.«s198», "", none⟩], quote := "shall not engage in the coastwise trade" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.80», "h", some 14⟩, rules := [{ kind := .permission, who := "oil spill response vessel", what := "be documented with limited coastwise endorsement", cond := ["at least 50 percent owned by citizen"], refs := [⟨UsLaw.Usc.T46.«s12117», "", none⟩, ⟨UsLaw.Usc.T46.«s55102», "", none⟩], quote := "may be documented with a limited coastwise" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.80», "h/i", some 15⟩, rules := [{ kind := .penalty, who := "undocumented vessel employed in trade", what := "civil penalty of $500 or $1,659 per arrival port", amt := "$500; $1659", refs := [⟨UsLaw.Cfr.T19.«s4.0», "c", some 2⟩, ⟨UsLaw.Usc.T19.«s1706a», "", none⟩], quote := "liable to a civil penalty of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+      { loc := ⟨UsLaw.Cfr.T19.«s10.305», "a", some 0⟩, rules := [{ kind := .definition, who := "direct cost of processing and direct cost of assembling", what := "costs directly incurred in or reasonably allocated to production", refs := [⟨UsLaw.Cfr.T19.«s10.305», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T19.«s10.305», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T19.«s10.305», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T19.«s10.305», "a/1/iv", some 5⟩, ⟨UsLaw.Cfr.T19.«s10.305», "a/1/v", some 6⟩, ⟨UsLaw.Cfr.T19.«s10.305», "a/1/vi", some 7⟩], quote := "mean the costs directly incurred in" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.305», "a/1/i", some 2⟩, rules := [{ kind := .definition, who := "direct cost of processing or assembling", what := "includes cost of all production labor benefits and training", quote := "The cost of all labor, including" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.305», "a/1/ii", some 3⟩, rules := [{ kind := .definition, who := "direct cost of processing or assembling", what := "includes cost of inspecting and testing goods", quote := "The cost of inspecting and testing" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.305», "a/1/iii", some 4⟩, rules := [{ kind := .definition, who := "direct cost of processing or assembling", what := "includes energy fuel dies molds tooling depreciation and maintenance", quote := "The cost of energy, fuel, dies" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.305», "a/1/iv", some 5⟩, rules := [{ kind := .definition, who := "direct cost of processing or assembling", what := "includes development design and engineering costs", quote := "Development, design, and engineering costs" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.305», "a/1/v", some 6⟩, rules := [{ kind := .definition, who := "direct cost of processing or assembling", what := "includes real property rent interest depreciation insurance maintenance taxes utilities", quote := "Rent, mortgage interest, depreciation on buildings" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.305», "a/1/vi", some 7⟩, rules := [{ kind := .definition, who := "direct cost of processing or assembling", what := "includes royalty licensing or like payments for right to goods", quote := "Royalty, licensing, or other like payments" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.305», "a/2/i", some 9⟩, rules := [{ kind := .exemption, who := "general expense of doing business", what := "excluded from direct costs of processing or assembling", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.305», "a/2/ii", some 10⟩, rules := [{ kind := .exemption, who := "specified expenses and profit", what := "excluded from direct costs of processing or assembling", quote := "Brokerage charges relating to the importation" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.305», "b/1/i", some 23⟩, rules := [{ kind := .definition, who := "value of materials originating in United States or Canada", what := "price paid by producer for originating or third-country materials", quote := "The price paid by the producer" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.305», "b/1/ii", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.305», "b/1/ii/A", some 25⟩, rules := [{ kind := .definition, who := "value of materials originating in United States or Canada", what := "includes freight insurance packing and transport costs to producer", refs := [⟨UsLaw.Cfr.T19.«s10.305», "b/1/i", some 23⟩], quote := "Freight, insurance, packing and all other" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.305», "b/1/ii/B", some 26⟩, rules := [{ kind := .definition, who := "value of materials originating in United States or Canada", what := "includes duties taxes and brokerage fees paid", quote := "Duties, taxes and brokerage fees on" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.305», "b/1/ii/C", some 27⟩, rules := [{ kind := .definition, who := "value of materials originating in United States or Canada", what := "includes cost of waste or spoilage less renewable scrap", quote := "The cost of waste or spoilage" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.305», "b/1/ii/D", some 28⟩, rules := [{ kind := .definition, who := "value of materials originating in United States or Canada", what := "includes GATT Article 8 paragraph 1(b) goods and services", refs := [⟨UsLaw.Cfr.T19.«s10.305», "b/1/i", some 23⟩, ⟨UsLaw.Cfr.T19.«s10.305», "b/1/ii", some 24⟩], quote := "The value of goods and services" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.305», "c", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.305», "c/1", some 34⟩, rules := [{ kind := .definition, who := "value of goods when exported to United States", what := "includes price paid for all materials and related costs", refs := [⟨UsLaw.Cfr.T19.«s10.305», "c", some 33⟩], quote := "The price paid by the producer" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.305», "c/2", some 39⟩, rules := [{ kind := .definition, who := "value of goods when exported to United States", what := "includes direct cost of processing or direct cost of assembling", refs := [⟨UsLaw.Cfr.T19.«s10.305», "c", some 33⟩], quote := "The direct cost of processing or" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 23, some 24, some 25, some 26, some 27, some 28, some 33, some 34, some 39] }
 
-noncomputable def c_s4_80a : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s4.80a»,
+noncomputable def c_s10_306 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.306»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s4.80a», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.80a», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Coastwise port", what := "port in US, territories, or possessions embraced within coastwise laws", quote := "Coastwise port means a port" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.80a», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Nearby foreign port", what := "foreign port in North America, Central America, Bermuda, West Indies", quote := "Nearby foreign port means any foreign port" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.80a», "a/3", some 3⟩, rules := [{ kind := .definition, who := "Distant foreign port", what := "any foreign port that is not a nearby port", quote := "Distant foreign port means any foreign port" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.80a», "a/4", some 4⟩, rules := [{ kind := .definition, who := "Embark and disembark", what := "passenger boarding or leaving vessel for specific voyage", quote := "Embark means a passenger boarding" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.80a», "a/5", some 5⟩, rules := [{ kind := .definition, who := "Passenger", what := "passenger as defined in § 4.50(b)", refs := [⟨UsLaw.Cfr.T19.«s4.50», "b", some 1⟩], quote := "Passenger has the meaning defined in" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.80a», "b", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.80a», "b/1", some 7⟩, rules := [{ kind := .effect, who := "voyage solely to coastwise ports", what := "violates coastwise law if passenger disembarks or goes ashore", refs := [⟨UsLaw.Usc.T46.«s55103», "", none⟩], quote := "there is a violation of the coastwise" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.80a», "b/2", some 8⟩, rules := [{ kind := .effect, who := "voyage to coastwise and nearby foreign ports", what := "violates coastwise law if passenger disembarks at different port", refs := [⟨UsLaw.Usc.T46.«s55103», "", none⟩], quote := "there is a violation of the coastwise" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.80a», "b/3", some 9⟩, rules := [{ kind := .exemption, who := "voyage to distant foreign port", what := "coastwise law prohibition does not apply", cond := ["passenger proceeded with vessel to distant foreign port"], refs := [⟨UsLaw.Usc.T46.«s55103», "", none⟩], quote := "there is no violation of the coastwise" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.80a», "c", some 10⟩, rules := [{ kind := .exemption, who := "passenger vessel between Puerto Rico and other US ports", what := "exempt from coastwise transportation prohibition", exc := ["finding under 46 U.S.C. 55104 that US vessel available"], refs := [⟨UsLaw.Usc.T46.«s55104», "", none⟩], quote := "exception to the prohibition in this section" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.80a», "d", some 11⟩, rules := [{ kind := .right, who := "foreign vessel owner or interested person", what := "request advisory ruling from CBP on contemplated voyage", refs := [⟨UsLaw.Usc.T46.«s55103», "", none⟩], quote := "may request from Headquarters, U.S. Customs" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s4_80b : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s4.80b»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s4.80b», "a", some 0⟩, rules := [{ kind := .effect, who := "merchandise laden and unladen at coastwise points", what := "constitutes coastwise transportation of merchandise", exc := ["manufactured into new product at intermediate foreign port"], quote := "coastwise transportation of merchandise takes place" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.80b», "b", some 1⟩, rules := [{ kind := .right, who := "interested parties", what := "request advisory ruling from CBP on new and different product", quote := "Interested parties may request an advisory ruling" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s4_81 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s4.81»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s4.81», "a", some 0⟩, rules := [{ kind := .exemption, who := "vessel", what := "not required to report arrival, enter, clear, or obtain permit", cond := ["documented coastwise or citizen-owned exempt", "domestic products or ballast", "points in United States"], exc := ["provided in sections 4.83, 4.84", "transporting merchandise to noncontiguous territory"], refs := [⟨UsLaw.Cfr.T19.«s4.83», "", none⟩, ⟨UsLaw.Cfr.T19.«s4.84», "", none⟩], quote := "No vessel which is documented with a" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.81», "b", some 1⟩, rules := [{ kind := .duty, who := "master", what := "report vessel arrival as provided in § 4.2", cond := ["carrying bonded merchandise"], refs := [⟨UsLaw.Cfr.T19.«s4.2», "", none⟩], quote := "the master shall report its arrival as" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.81», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.81», "d", some 3⟩, rules := [{ kind := .duty, who := "master", what := "deposit traveling Crew's Effects Declaration with port director", when := "upon arrival at each US port", refs := [⟨UsLaw.Cfr.T19.«s4.85», "b", some 1⟩, ⟨UsLaw.Cfr.T19.«s4.85», "c", some 4⟩, ⟨UsLaw.Cfr.T19.«s4.85», "e", some 8⟩], quote := "The traveling Crew's Effects Declaration, Customs" },
-        { kind := .duty, who := "master", what := "surrender Crew's Effects Declaration to Customs officer or director", when := "departing directly for foreign port", quote := "finally surrendered to the appropriate Customs officer" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.81», "e", some 4⟩, rules := [{ kind := .duty, who := "master", what := "apply to port director for permit to proceed", cond := ["foreign vessel departing in ballast or § 4.93"], refs := [⟨UsLaw.Cfr.T19.«s4.93», "", none⟩], quote := "the master must apply to the port" },
-        { kind := .duty, who := "master", what := "insert specified phrase in item 16 of Form 1300", cond := ["vessel proceeding in ballast"], quote := "the words “No merchandise on board” shall" },
-        { kind := .duty, who := "master", what := "manifest § 4.93 articles on Cargo Declaration in triplicate", cond := ["transporting articles in accordance with § 4.93"], refs := [⟨UsLaw.Cfr.T19.«s4.93», "", none⟩, ⟨UsLaw.Cfr.T19.«s4.93», "c", some 6⟩], quote := "articles to be transported in accordance with" },
-        { kind := .duty, who := "port director", what := "return duplicate Form 1300 and two Cargo Declaration copies", when := "permit granted", refs := [⟨UsLaw.Cfr.T19.«s4.85», "b", some 1⟩, ⟨UsLaw.Cfr.T19.«s4.93», "", none⟩], quote := "duplicate copy, together with two copies of" },
-        { kind := .procedure, who := "port director", what := "place crew declarations in sealed envelope returned to master", quote := "will be placed in a sealed envelope" },
-        { kind := .duty, who := "master", what := "execute receipt for returned unused crewmembers' declarations", quote := "master must execute a receipt for all" },
-        { kind := .duty, who := "master", what := "report arrival to port director", when := "immediately upon arrival at next US port", quote := "master must report his arrival to the" },
-        { kind := .duty, who := "master", what := "make entry by filing specified documents", when := "within 48 hours of arrival", refs := [⟨UsLaw.Cfr.T19.«s4.93», "", none⟩], quote := "must make entry within 48 hours" },
-        { kind := .duty, who := "master", what := "deliver traveling Crew's Effects Declaration and crewmembers' declarations", quote := "returned at the prior port to the" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.81», "f", some 5⟩, rules := [{ kind := .permission, who := "master, licensed deck officer, or purser", what := "appear in person or deliver documents via personal representative", quote := "may appear in person at the customhouse" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.81», "g", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.81», "g/1", some 7⟩, rules := [{ kind := .duty, who := "owner or operator", what := "obtain permit to proceed on Form 1300", when := "beginning coastwise movement with inward foreign cargo", scope := "LASH-type barge", quote := "a permit to proceed on the Vessel" },
-        { kind := .permission, who := "owner or operator", what := "use single permit for all barges to same port", scope := "LASH-type barges", quote := "single permit to proceed may be used" },
-        { kind := .duty, who := "owner or operator", what := "attach inward foreign manifest of cargo to each permit", scope := "LASH-type barge", quote := "inward foreign manifest of the cargo in" },
-        { kind := .duty, who := "owner or operator", what := "report arrival and make entry by presenting required documents", when := "immediately upon arrival at port of unlading", scope := "LASH-type barge", quote := "report of arrival and entry must be" },
-        { kind := .duty, who := "owner or operator", what := "obtain new permit to proceed with attached manifests", cond := ["only part of inward foreign cargo unladen"], scope := "LASH-type barge", quote := "If only part of the inward foreign" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.81», "g/2", some 8⟩, rules := [{ kind := .duty, who := "owner or operator", what := "present permit to proceed on CBP Form 1300", when := "beginning coastwise movement with export cargo", scope := "LASH-type barge", quote := "permit to proceed on the Vessel Entrance" },
-        { kind := .permission, who := "owner or operator", what := "present single permit for all barges in same tow", scope := "LASH-type barges", quote := "single permit to proceed may be presented" },
-        { kind := .duty, who := "owner or operator", what := "file required Electronic Export Information at lading port", scope := "LASH-type barge", quote := "Required Electronic Export Information (EEI) for" },
-        { kind := .duty, who := "owner or operator", what := "report arrival immediately and make entry within 48 hours", when := "at next port", scope := "LASH-type barge", quote := "report of arrival must be made immediately" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.81», "g/3", some 9⟩, rules := [{ kind := .permission, who := "owner or operator", what := "use single permit for all barges in same tow", cond := ["proceeding between US ports under paragraph (e)"], scope := "foreign LASH-type barges", refs := [⟨UsLaw.Cfr.T19.«s4.81», "e", some 4⟩], quote := "single permit to proceed may be used" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.81», "g/4", some 10⟩, rules := [{ kind := .permission, who := "master", what := "designate in writing barge owner or operator as representative", refs := [⟨UsLaw.Cfr.T19.«s4.81», "f", some 5⟩], quote := "may designate in writing the owner or" },
-        { kind := .permission, who := "owner or operator", what := "designate representatives to deliver permit-to-proceed documents", quote := "owner or operator of the barges may" },
-        { kind := .permission, who := "representative", what := "forward obtained documents to representative at another place", quote := "may be forwarded by any suitable means" },
-        { kind := .permission, who := "owner or operator", what := "execute blanket designation in writing on behalf of masters", quote := "blanket designation in writing from the owner" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.81», "g/5", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.81», "g/6", some 12⟩, rules := [{ kind := .effect, who := "LASH-type barge", what := "sections 101.4(a) and (b) of this chapter apply", cond := ["proceeding to non-port of entry place"], refs := [⟨UsLaw.Cfr.T19.«s101.4», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s101.4», "b", some 1⟩], quote := "§ 101.4(a) and (b) of this" },
-        { kind := .prohibition, who := "person", what := "unlade merchandise from LASH-type barge without permit or license", exc := ["permit or special license obtained under § 4.30"], refs := [⟨UsLaw.Cfr.T19.«s4.30», "", none⟩], quote := "No merchandise shall be unladen from" },
-        { kind := .permission, who := "person", what := "use single permit to unlade for barges in same tow", quote := "single permit to unlade may be used" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s4_81a : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s4.81a»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s4.81a», "a", some 0⟩, rules := [{ kind := .permission, who := "LASH-type barge", what := "transport inward foreign and export cargo between coastwise points", cond := ["merchandise transferred from another barge of same owner"], exc := ["between continental US and noncontiguous areas"], refs := [⟨UsLaw.Cfr.T19.«s4.81», "g", some 6⟩], quote := "may transport inward foreign and export cargo" },
-        { kind := .duty, who := "master or owner", what := "include statement of ownership in permit to proceed", quote := "permit to proceed shall include a statement" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.81a», "b", some 1⟩, rules := [{ kind := .effect, who := "nation", what := "found to extend reciprocal privileges to US LASH-type barges", refs := [⟨UsLaw.Cfr.T19.«s4.81a», "a", some 0⟩], quote := "following nations have been found to extend" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s4_82 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s4.82»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s4.82», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel", what := "obtain permit to proceed or clearance at US lading port", cond := ["touches at foreign port during coastwise voyage"], refs := [⟨UsLaw.Cfr.T19.«s4.61», "", none⟩, ⟨UsLaw.Cfr.T19.«s4.63», "", none⟩, ⟨UsLaw.Cfr.T19.«s4.87», "", none⟩], quote := "shall obtain a permit to proceed or" },
-        { kind := .duty, who := "master", what := "show only cargo for foreign destination on Form 1302-A", refs := [⟨UsLaw.Cfr.T19.«s4.63», "", none⟩], quote := "shall show only the cargo for foreign" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.82», "b", some 1⟩, rules := [{ kind := .duty, who := "master", what := "present coastwise Cargo Declaration in triplicate to port director", quote := "master must also present to the port" },
-        { kind := .duty, who := "port director", what := "certify two copies and return them to master", quote := "port director will certify the two copies" },
-        { kind := .prohibition, who := "master", what := "show bonded merchandise under part 18 on coastwise declaration", quote := "is not to be shown on the" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.82», "c", some 2⟩, rules := [{ kind := .duty, who := "master", what := "report arrival, enter vessel, and pay tonnage taxes", when := "upon arrival from foreign port at subsequent US port", refs := [⟨UsLaw.Cfr.T19.«s4.7», "", none⟩], quote := "report of arrival and entry of the" },
-        { kind := .duty, who := "master", what := "present Cargo Declaration and certified coastwise Cargo Declaration copies", refs := [⟨UsLaw.Cfr.T19.«s4.7», "", none⟩], quote := "master shall present Cargo Declaration in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.82», "d", some 3⟩, rules := [{ kind := .effect, who := "merchandise", what := "subject to Customs examination and treatment to protect revenue", when := "upon arrival at subsequent US port", quote := "subject to such Customs examination and treatment" },
-        { kind := .effect, who := "article", what := "treated as imported merchandise", cond := ["not identified as coastwise cargo"], quote := "shall be treated as imported merchandise" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s4_83 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s4.83»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s4.83», "", none⟩, rules := [{ kind := .effect, who := "vessel", what := "subject to usual requirements for manifesting, clearing, entry, and taxes", cond := ["touches at foreign port between Great Lakes and US"], quote := "subject to the usual requirements for manifesting" },
-        { kind := .exemption, who := "vessel", what := "not deemed to touch at foreign port", cond := ["boarded by Canadian authorities on St. Lawrence River"], exc := ["stores landed or taken or other business transacted"], quote := "are not deemed to have touched at" }] }],
-    worded := [none] }
-
-noncomputable def c_s4_84 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s4.84»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s4.84», "a", some 0⟩, rules := [{ kind := .prohibition, who := "foreign vessel", what := "depart noncontiguous or State/DC port without granted clearance", refs := [⟨UsLaw.Cfr.T19.«s4.61», "", none⟩, ⟨UsLaw.Cfr.T19.«s4.90», "a/4", some 4⟩, ⟨UsLaw.Cfr.T19.«s4.90», "a/5", some 5⟩, ⟨UsLaw.Cfr.T19.«s4.90», "a/6", some 6⟩], quote := "No foreign vessel will depart from a" },
-        { kind := .permission, who := "shipper or master", what := "lade and ship merchandise without filing EEI", cond := ["laden in noncontiguous territory other than PR for US"], quote := "merchandise may be laden and shipped without" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.84», "b", some 1⟩, rules := [{ kind := .duty, who := "master", what := "immediately report arrival and make entry within 48 hours", cond := ["foreign vessel arriving from or at non-coastwise noncontiguous territory"], quote := "immediately report its arrival and make entry" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.84», "c/1", some 3⟩, rules := [{ kind := .prohibition, who := "vessel", what := "depart without filing complete manifest and required EEI", cond := ["transporting merchandise between States/DC and noncontiguous territory"], exc := ["approved bond filed under 15 CFR 30.47"], quote := "will not be permitted to depart without" },
-        { kind := .permission, who := "CBP officer", what := "grant permission to depart orally", quote := "permission to depart will be granted orally" },
-        { kind := .prohibition, who := "CBP officer", what := "grant permission to depart prior to filing manifest and EEI", exc := ["appropriate bond is on file"], quote := "permission will not be granted unless the" },
-        { kind := .duty, who := "CBP officer", what := "keep simplified record to assure manifest and EEI filed", cond := ["permission to depart granted under bond"], quote := "CBP officer will keep a simplified record" },
-        { kind := .exemption, who := "vessel", what := "Form 1300 not required to obtain permission to depart", refs := [⟨UsLaw.Cfr.T19.«s4.63», "a", some 0⟩], quote := "Form 1300 (see § 4.63(a)), required" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.84», "c/2", some 4⟩, rules := [{ kind := .duty, who := "vessel", what := "file complete manifest and EEI within one business day", cond := ["transporting merchandise from State/DC to Puerto Rico"], when := "within one business day after arrival", refs := [⟨UsLaw.Cfr.T19.«s4.2», "b", some 1⟩], quote := "must file a complete manifest, when required" },
-        { kind := .duty, who := "vessel", what := "file appropriate bond for timely production of documents", cond := ["manifest and EEI not filed within one business day"], quote := "an appropriate bond must be filed with" },
-        { kind := .duty, who := "CBP officer", what := "keep simplified record to ensure filing within seven business days", cond := ["bond is filed"], quote := "CBP officer will keep a simplified record" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.84», "d", some 5⟩, rules := [{ kind := .duty, who := "master", what := "immediately report arrival and file Cargo Declaration", cond := ["arriving from noncontiguous territory other than Puerto Rico"], refs := [⟨UsLaw.Cfr.T19.«s4.7», "", none⟩, ⟨UsLaw.Cfr.T19.«s4.9», "", none⟩], quote := "master must immediately report its arrival and" },
-        { kind := .exemption, who := "vessel of the United States", what := "not required to make entry", cond := ["arriving from noncontiguous territory other than Puerto Rico"], quote := "will not be required to make entry" },
-        { kind := .duty, who := "master", what := "prepare, produce, and file Cargo Declaration under § 4.85", cond := ["proceeding directly to another US or PR port"], refs := [⟨UsLaw.Cfr.T19.«s4.85», "", none⟩], quote := "master must prepare, produce, and file" },
-        { kind := .exemption, who := "vessel", what := "permit to proceed on Form 1300 not required", cond := ["proceeding directly to another US or PR port"], quote := "no permit to proceed on the Vessel" },
-        { kind := .prohibition, who := "person", what := "unlade cargo without filed declarations and issued permit to unlade", refs := [⟨UsLaw.Cfr.T19.«s4.30», "", none⟩], quote := "No cargo shall be unladen from any" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.84», "e", some 6⟩, rules := [{ kind := .prohibition, who := "vessel", what := "bring guano from US guano island", exc := ["entitled to engage in coastwise trade"], refs := [⟨UsLaw.Usc.T48.«s1411», "", none⟩], quote := "No vessel shall bring guano to the" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.84», "f", some 7⟩, rules := [{ kind := .prohibition, who := "CBP officer", what := "grant clearance or permit demise-chartered corporation-owned vessel to depart", cond := ["corporation citizen under 46 U.S.C. 883-1", "noncontiguous trade"], quote := "be granted clearance or permitted to depart" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s4_85 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s4.85»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s4.85», "a", some 0⟩, rules := [{ kind := .permission, who := "vessel", what := "proceed with cargo or passengers from port to port", cond := ["international carrier bond on Form 301 is filed"], refs := [⟨UsLaw.Cfr.T19.«s113.64», "", none⟩], quote := "may proceed with such cargo or passengers" },
-        { kind := .exemption, who := "vessel", what := "no additional bond required at subsequent ports of entry", quote := "No additional bond shall be required at" },
-        { kind := .duty, who := "master", what := "obtain certified copy of complete inward foreign manifest", when := "before vessel departs port of first arrival", quote := "master shall obtain from the port director" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.85», "b/1", some 2⟩, rules := [{ kind := .duty, who := "master", what := "present application in triplicate on Form 1300 for permit", when := "before proceeding from one domestic port to another", refs := [⟨UsLaw.Cfr.T19.«s4.85», "a", some 0⟩], quote := "master must present to the director of" },
-        { kind := .duty, who := "port director", what := "endorse specified legend on Form 1300 when granting permit", quote := "following legend must be endorsed on the" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.85», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "port director", what := "attach duplicate to traveling manifest and return triplicate to master", quote := "duplicate must be attached to the traveling" },
-        { kind := .duty, who := "master", what := "insert “To load only” on Form 1300", cond := ["no inward foreign cargo or passengers discharged next port"], quote := "that fact must be indicated on Customs" },
-        { kind := .procedure, who := "port director", what := "place crew declarations in sealed envelope delivered to master", quote := "will be placed in a sealed envelope" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.85», "c/1", some 5⟩, rules := [{ kind := .duty, who := "master", what := "immediately report arrival and make entry within 48 hours", when := "arrival at next and succeeding domestic ports", quote := "master must immediately report its arrival and" },
-        { kind := .duty, who := "master", what := "deliver vessel document, permit, traveling manifest, and crew declarations", when := "making entry at succeeding domestic port", refs := [⟨UsLaw.Cfr.T19.«s4.85», "b", some 1⟩], quote := "he must deliver to the port director" },
-        { kind := .duty, who := "master", what := "present abstract manifest and required declarations", when := "making entry at succeeding domestic port", refs := [⟨UsLaw.Cfr.T19.«s4.86», "", none⟩], quote := "master must also present an abstract manifest" },
-        { kind := .duty, who := "master", what := "electronically update Form I-418 passenger data elements", cond := ["passengers manifested for discharge at that port"], quote := "master must also update the data elements" },
-        { kind := .permission, who := "master", what := "omit Cargo Declaration or Passenger List from abstract manifest", cond := ["no inward foreign cargo or passengers discharged"], quote := "Cargo Declaration or Passenger List may be" },
-        { kind := .duty, who := "master", what := "place specified legend in item 15 of Form 1300", cond := ["no inward foreign cargo or passengers discharged"], quote := "following legend must be placed in item" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.85», "c/2", some 6⟩, rules := [{ kind := .effect, who := "traveling manifest and Form 1300", what := "serve as copy of abstract manifest at final surrender port", quote := "will serve the purpose of a copy" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.85», "d", some 7⟩, rules := [{ kind := .duty, who := "master", what := "have abstract manifest ready for presentation to boarding officer", cond := ["boarding required before permit or special license issued"], refs := [⟨UsLaw.Cfr.T19.«s4.85», "c", some 4⟩], quote := "abstract manifest described in paragraph (c)" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.85», "e", some 8⟩, rules := [{ kind := .duty, who := "master", what := "surrender traveling manifest to director of final domestic discharge port", exc := ["residue foreign cargo remains for foreign port discharge"], refs := [⟨UsLaw.Cfr.T19.«s4.89», "", none⟩], quote := "traveling manifest shall be surrendered to the" },
-        { kind := .duty, who := "master", what := "surrender traveling Crew's Effects Declaration to port director", when := "departing directly for a foreign port", quote := "traveling Crew's Effects Declaration shall be" }] }],
-    worded := [some 0, some 2, some 3, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s4_86 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s4.86»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s4.86», "a", some 0⟩, rules := [{ kind := .duty, who := "master, owner, or agent", what := "show cargo as destined for optional coast on Form 1302", cond := ["unable to designate specific ports of residue cargo discharge"], refs := [⟨UsLaw.Cfr.T19.«s4.7», "b", some 1⟩], quote := "filed on entry in accordance with § 4.7(b)" },
-        { kind := .duty, who := "master, owner, or agent", what := "note traveling manifest similarly with optional coast destination", quote := "traveling manifest shall be similarly noted." },
-        { kind := .duty, who := "master, owner, or agent", what := "designate residue cargo discharge ports", when := "upon arrival at first port on next coast", quote := "must designate the port or ports of" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.86», "b", some 1⟩, rules := [{ kind := .duty, who := "master", what := "furnish original Cargo Declaration designating specific ports of discharge", when := "upon entry at first port on that coast", quote := "master shall furnish with the other papers" },
-        { kind := .duty, who := "Customs officer", what := "amend traveling manifest to agree with Cargo Declaration", quote := "traveling manifest shall be amended to agree" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s4_87 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s4.87»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s4.87», "a", some 0⟩, rules := [{ kind := .permission, who := "foreign vessel or documented vessel with registry", what := "proceed from port to port to lade cargo or passengers", scope := "US", refs := [⟨UsLaw.Cfr.T19.«s4.87», "a", some 0⟩], quote := "may proceed from port to port" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.87», "b", some 1⟩, rules := [{ kind := .duty, who := "master", what := "present Form 1300 in duplicate and Form 1302A", when := "applying for clearance from port of lading", refs := [⟨UsLaw.Cfr.T19.«s4.63», "a", some 0⟩], quote := "master must present to the port director" },
-        { kind := .duty, who := "master", what := "clearly indicate all previous ports of lading on Form 1300", refs := [⟨UsLaw.Cfr.T19.«s4.87», "b", some 1⟩], quote := "must clearly indicate all previous ports" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.87», "c", some 2⟩, rules := [{ kind := .duty, who := "port director", what := "grant permit to proceed by endorsement on Form 1300", cond := ["compliance with applicable provisions of § 4.61"], refs := [⟨UsLaw.Cfr.T19.«s4.61», "", none⟩, ⟨UsLaw.Cfr.T19.«s4.85», "b", some 1⟩], quote := "port director will grant the permit" },
-        { kind := .duty, who := "port director", what := "return one copy of Form 1300 to master", refs := [⟨UsLaw.Cfr.T19.«s4.87», "c", some 2⟩], quote := "One copy will be returned" },
-        { kind := .duty, who := "port director", what := "return vessel's document if on deposit", refs := [⟨UsLaw.Cfr.T19.«s4.87», "c", some 2⟩], quote := "together with the vessel's document if" },
-        { kind := .duty, who := "port director", what := "place Form 1304 and unused declarations in sealed envelope", refs := [⟨UsLaw.Cfr.T19.«s4.87», "c", some 2⟩], quote := "placed in a sealed envelope addressed" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.87», "d", some 3⟩, rules := [{ kind := .duty, who := "master", what := "immediately report arrival", when := "arrival at domestic port", refs := [⟨UsLaw.Cfr.T19.«s4.87», "d", some 3⟩], quote := "master must immediately report arrival" },
-        { kind := .duty, who := "master", what := "make entry presenting document, permit, Form 1304, and Form 1303", when := "within 48 hours of arrival", refs := [⟨UsLaw.Cfr.T19.«s4.87», "d", some 3⟩], quote := "make entry within 48 hours" },
-        { kind := .duty, who := "master", what := "execute a Vessel Entrance or Clearance Statement", refs := [⟨UsLaw.Cfr.T19.«s4.87», "d", some 3⟩], quote := "master must also execute a Vessel" },
-        { kind := .duty, who := "master", what := "deliver traveling Form 1304 and unused declarations to port director", refs := [⟨UsLaw.Cfr.T19.«s4.87», "d", some 3⟩], quote := "will be delivered by him to" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.87», "e", some 4⟩, rules := [{ kind := .duty, who := "port director", what := "grant clearance at final port of departure", refs := [⟨UsLaw.Cfr.T19.«s4.61», "", none⟩], quote := "Clearance shall be granted at the" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.87», "f", some 5⟩, rules := [{ kind := .permission, who := "port director", what := "grant clearance on Form 1300 in accordance with § 4.75", cond := ["Form 1302A or EEI citations not available before departure"], refs := [⟨UsLaw.Cfr.T19.«s4.63», "", none⟩, ⟨UsLaw.Cfr.T19.«s4.75», "", none⟩, ⟨UsLaw.Cfr.T19.«s4.75», "c", some 2⟩], quote := "clearance on the Vessel Entrance or Clearance" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.87», "g", some 6⟩, rules := [{ kind := .duty, who := "owner or agent of vessel", what := "deliver Form 1302A and EEI to port director", cond := ["paragraph (f) procedure followed at port"], when := "within 4 business days after clearance", refs := [⟨UsLaw.Cfr.T19.«s4.63», "", none⟩, ⟨UsLaw.Cfr.T19.«s4.87», "f", some 5⟩], quote := "must deliver to the director of that" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s4_88 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s4.88»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s4.88», "a", some 0⟩, rules := [{ kind := .exemption, who := "foreign vessel or documented vessel with registry", what := "unlade merchandise manifested for foreign destination", cond := ["suitable bond on Form 301 is on file"], refs := [⟨UsLaw.Cfr.T19.«s113.64», "", none⟩], quote := "shall not be required to unlade" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.88», "b", some 1⟩, rules := [{ kind := .duty, who := "port director", what := "designate merchandise items for which foreign landing certificates are required", refs := [⟨UsLaw.Cfr.T19.«s4.88», "b", some 1⟩], quote := "port director shall designate the items" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.88», "c", some 2⟩, rules := [{ kind := .permission, who := "master", what := "declare cargo retained on board on Form 1302-A", cond := ["vessel clears directly foreign from first port of arrival"], refs := [⟨UsLaw.Cfr.T19.«s4.63», "", none⟩], quote := "may be declared on the Cargo" },
-        { kind := .duty, who := "master", what := "describe each landed or retained foreign cargo item on Form 1302-A", cond := ["any such cargo has been landed"], refs := [⟨UsLaw.Cfr.T19.«s4.63», "a", some 0⟩], quote := "Cargo Declaration shall describe each item" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.88», "d", some 3⟩, rules := [{ kind := .procedure, who := "master", what := "follow procedure like § 4.85 for foreign residue cargo", cond := ["proceeding to other US ports with foreign residue cargo"], refs := [⟨UsLaw.Cfr.T19.«s4.85», "", none⟩], quote := "procedure like that set forth in" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s4_89 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s4.89»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s4.89», "a", some 0⟩, rules := [{ kind := .permission, who := "vessel", what := "touch at intermediate foreign ports to lade or discharge", cond := ["proceeding from port to port under § 4.85, 4.86, 4.87"], refs := [⟨UsLaw.Cfr.T19.«s4.85», "", none⟩, ⟨UsLaw.Cfr.T19.«s4.86», "", none⟩, ⟨UsLaw.Cfr.T19.«s4.87», "", none⟩], quote := "may touch at an intermediate foreign" },
-        { kind := .duty, who := "vessel", what := "obtain clearance from last US port before intermediate foreign touch", refs := [⟨UsLaw.Cfr.T19.«s4.89», "a", some 0⟩], quote := "vessel shall obtain clearance from the" },
-        { kind := .duty, who := "master", what := "show cargo for foreign destination on Form 1302-A", refs := [⟨UsLaw.Cfr.T19.«s4.63», "", none⟩, ⟨UsLaw.Cfr.T19.«s4.88», "c", some 2⟩], quote := "Cargo Declaration Outward With Commercial Forms" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.89», "b", some 1⟩, rules := [{ kind := .duty, who := "master", what := "present Form 1302 and obtain permit on Form 1300", refs := [⟨UsLaw.Cfr.T19.«s4.85», "", none⟩, ⟨UsLaw.Cfr.T19.«s4.86», "", none⟩, ⟨UsLaw.Cfr.T19.«s4.87», "", none⟩], quote := "master shall also present to the" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.89», "c", some 2⟩, rules := [{ kind := .duty, who := "master", what := "report arrival and make entry at next US port", when := "upon arrival after touching foreign port", refs := [⟨UsLaw.Cfr.T19.«s4.89», "c", some 2⟩], quote := "report of arrival and entry shall" },
-        { kind := .duty, who := "master", what := "list intermediate foreign port cargo on Form 1302", when := "at time of entry", refs := [⟨UsLaw.Cfr.T19.«s4.89», "c", some 2⟩], quote := "Cargo Declaration, Customs Form 1302, filed" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.89», "d", some 3⟩, rules := [{ kind := .duty, who := "master", what := "present permit on Form 1300 and last port Form 1302", refs := [⟨UsLaw.Cfr.T19.«s4.85», "", none⟩, ⟨UsLaw.Cfr.T19.«s4.86», "", none⟩, ⟨UsLaw.Cfr.T19.«s4.87», "", none⟩], quote := "master shall also present to the" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s4_9 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s4.9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s4.9», "a", some 0⟩, rules := [{ kind := .definition, who := "American vessel", what := "vessel of United States or entitled to documentation except for size", refs := [⟨UsLaw.Cfr.T19.«s4.0», "b", some 1⟩, ⟨UsLaw.Cfr.T19.«s4.0», "c", some 2⟩], quote := "term “American vessel” means a vessel of" },
-        { kind := .permission, who := "vessel", what := "transmit formal entry information electronically pursuant to CBP-authorized system", quote := "information necessary for formal entry may be" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.9», "b", some 1⟩, rules := [{ kind := .duty, who := "American vessels", what := "make entry when arriving directly from domestic ports with unentered foreign merchandise", quote := "Entry of such vessels is required when" },
-        { kind := .procedure, who := "American vessels", what := "report arrival and present completed CBP Form 1300 to satisfy entry", refs := [⟨UsLaw.Cfr.T19.«s4.2», "", none⟩], quote := "satisfies all entry requirements for the subject" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.9», "c", some 2⟩, rules := [{ kind := .duty, who := "master of foreign vessel", what := "exhibit vessel document to port director on or before entry", quote := "master of any foreign vessel will exhibit" },
-        { kind := .permission, who := "master of foreign vessel", what := "deliver document to consul of vessel's nation after net tonnage noted", quote := "document may be delivered to the consul" },
-        { kind := .duty, who := "master of foreign vessel", what := "certify delivery of document to consul to port director", cond := ["document delivered to consul"], quote := "vessel master will certify to the port" },
-        { kind := .duty, who := "master of foreign vessel", what := "deposit document in customhouse", exc := ["delivered to consul"], quote := "document will be deposited in the customhouse" },
-        { kind := .prohibition, who := "customhouse or consul", what := "deliver document to foreign vessel master until clearance granted", refs := [⟨UsLaw.Cfr.T19.«s4.61», "", none⟩], quote := "document will not be delivered to the" },
-        { kind := .prohibition, who := "foreign consul", what := "deliver deposited document to foreign vessel master before port clearance produced", refs := [⟨UsLaw.Usc.T19.«s1434», "", none⟩], quote := "not be lawful for any foreign consul" },
-        { kind := .penalty, who := "foreign consul", what := "fine for unlawfully delivering foreign vessel document to master", amt := "not more than $5,000", refs := [⟨UsLaw.Usc.T19.«s1438», "", none⟩], quote := "liable to a fine of not more" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.9», "d", some 3⟩, rules := [{ kind := .penalty, who := "master", what := "civil penalties for failure to make required entry or transmitting false document", refs := [⟨UsLaw.Usc.T19.«s1436», "", none⟩], quote := "liable for certain civil penalties as provided" },
-        { kind := .penalty, who := "vessel", what := "seizure and forfeiture for use in connection with entry violation", quote := "vessel used in connection with any such" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s4_90 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s4.90»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s4.90», "a", some 0⟩, rules := [{ kind := .permission, who := "vessel", what := "proceed port to port for two or more simultaneous transactions", refs := [⟨UsLaw.Cfr.T19.«s4.90», "a/1", some 1⟩, ⟨UsLaw.Cfr.T19.«s4.90», "a/2", some 2⟩, ⟨UsLaw.Cfr.T19.«s4.90», "a/3", some 3⟩, ⟨UsLaw.Cfr.T19.«s4.90», "a/4", some 4⟩, ⟨UsLaw.Cfr.T19.«s4.90», "a/5", some 5⟩, ⟨UsLaw.Cfr.T19.«s4.90», "a/6", some 6⟩], quote := "may proceed from port to port" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.90», "a/1", some 1⟩, rules := [{ kind := .permission, who := "vessel", what := "proceed from port to port engaging simultaneously in coastwise trade", refs := [⟨UsLaw.Cfr.T19.«s4.80», "", none⟩], quote := "Coastwise trade (§ 4.80)." }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.90», "a/2", some 2⟩, rules := [{ kind := .permission, who := "vessel", what := "proceed between ports engaging simultaneously in touching at foreign port", refs := [⟨UsLaw.Cfr.T19.«s4.82», "", none⟩], quote := "Touching at a foreign port while" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.90», "a/3", some 3⟩, rules := [{ kind := .permission, who := "vessel", what := "proceed between ports engaging simultaneously in trade with noncontiguous territory", refs := [⟨UsLaw.Cfr.T19.«s4.84», "", none⟩], quote := "Trade with noncontiguous territory of the" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.90», "a/4", some 4⟩, rules := [{ kind := .permission, who := "vessel", what := "proceed between ports engaging simultaneously in carriage of residue cargo", refs := [⟨UsLaw.Cfr.T19.«s4.85», "", none⟩, ⟨UsLaw.Cfr.T19.«s4.86», "", none⟩], quote := "Carriage of residue cargo or passengers" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.90», "a/5", some 5⟩, rules := [{ kind := .permission, who := "vessel", what := "proceed between ports engaging simultaneously in carriage of foreign-laden cargo", refs := [⟨UsLaw.Cfr.T19.«s4.87», "", none⟩], quote := "Carriage of cargo or passengers laden" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.90», "a/6", some 6⟩, rules := [{ kind := .permission, who := "vessel", what := "proceed between ports engaging simultaneously in foreign residue cargo carriage", refs := [⟨UsLaw.Cfr.T19.«s4.88», "", none⟩], quote := "Carriage of residue cargo for foreign" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.90», "b", some 7⟩, rules := [{ kind := .duty, who := "master", what := "indicate each simultaneous transaction type in Form 1300 clearance application", refs := [⟨UsLaw.Cfr.T19.«s4.90», "b", some 7⟩], quote := "master shall indicate each type of" },
-        { kind := .duty, who := "master", what := "conform simultaneously to all regulations for each transaction", refs := [⟨UsLaw.Cfr.T19.«s4.90», "b", some 7⟩], quote := "master shall conform simultaneously to all" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.90», "c", some 8⟩, rules := [{ kind := .prohibition, who := "foreign vessel", what := "engage in coastwise trade or trade with noncontiguous territory", refs := [⟨UsLaw.Cfr.T19.«s4.90», "c", some 8⟩], quote := "not authorized by this section to" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.90», "d", some 9⟩, rules := [{ kind := .permission, who := "documented vessel", what := "engage in transactions (2), (4), (5), or (6)", cond := ["vessel's document has a registry"], refs := [⟨UsLaw.Cfr.T19.«s4.90», "a/2", some 2⟩, ⟨UsLaw.Cfr.T19.«s4.90», "a/4", some 4⟩, ⟨UsLaw.Cfr.T19.«s4.90», "a/5", some 5⟩, ⟨UsLaw.Cfr.T19.«s4.90», "a/6", some 6⟩], quote := "may engage in transactions (2), (4)" },
-        { kind := .prohibition, who := "documented vessel", what := "engage in transactions (1) or (3)", exc := ["permitted by endorsement on Certificate of Documentation"], refs := [⟨UsLaw.Cfr.T19.«s4.90», "a/1", some 1⟩, ⟨UsLaw.Cfr.T19.«s4.90», "a/3", some 3⟩], quote := "shall not engage in transactions (1)" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.90», "e", some 10⟩, rules := [{ kind := .effect, who := "single entry bond", what := "covers all other transactions of like nature on current voyage", cond := ["filed at any port and applicable to current voyage"], refs := [⟨UsLaw.Cfr.T19.«s113.64», "", none⟩], quote := "shall cover all other transactions engaged" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s4_91 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s4.91»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s4.91», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or agent of vessel", what := "immediately notify port director granting permit of diversion", cond := ["vessel with permit to proceed diverted en route"], refs := [⟨UsLaw.Cfr.T19.«s4.81», "e", some 4⟩, ⟨UsLaw.Cfr.T19.«s4.85», "", none⟩, ⟨UsLaw.Cfr.T19.«s4.87», "", none⟩, ⟨UsLaw.Cfr.T19.«s4.88», "", none⟩], quote := "immediately shall give notice of the" },
-        { kind := .effect, who := "notification by port director", what := "amends permit, authorizes proceeding, and filed with Form 1300", refs := [⟨UsLaw.Cfr.T19.«s4.91», "a", some 0⟩], quote := "notification by the port director shall" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.91», "b", some 1⟩, rules := [{ kind := .duty, who := "owner or agent of vessel", what := "immediately notify clearance port director of diversion", cond := ["foreign-cleared vessel diverted en route to US port"], refs := [⟨UsLaw.Cfr.T19.«s4.60», "", none⟩], quote := "owner or agent of the vessel" },
-        { kind := .effect, who := "notification by port director", what := "constitutes permit to proceed coastwise to new destination", refs := [⟨UsLaw.Cfr.T19.«s4.91», "b", some 1⟩], quote := "notification by the port director shall" },
-        { kind := .duty, who := "master", what := "immediately report arrival", when := "arrival at new destination", refs := [⟨UsLaw.Cfr.T19.«s4.91», "b", some 1⟩], quote := "master shall immediately report arrival" },
-        { kind := .duty, who := "master", what := "make entry presenting documents (1) through (5)", when := "within 48 hours of arrival at new destination", refs := [⟨UsLaw.Cfr.T19.«s4.91», "b", some 1⟩], quote := "also make entry within 48 hours" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.91», "c", some 2⟩, rules := [{ kind := .power, who := "port director", what := "grant Form 3171 application to transship cargo and passengers", cond := ["case of necessity", "vessel fulfills specified conditions"], refs := [⟨UsLaw.Cfr.T19.«s4.85», "", none⟩, ⟨UsLaw.Cfr.T19.«s4.87», "", none⟩, ⟨UsLaw.Cfr.T19.«s4.88», "", none⟩], quote := "port director may grant an application" },
-        { kind := .duty, who := "carrier", what := "use separate traveling manifest for transshipped cargo or passengers", cond := ["inward foreign cargo or passengers transshipped to another vessel"], refs := [⟨UsLaw.Cfr.T19.«s4.91», "c", some 2⟩], quote := "separate traveling manifest (Cargo Declaration, Customs" },
-        { kind := .duty, who := "carrier", what := "make cross-reference on separate traveling manifest regarding other manifests", refs := [⟨UsLaw.Cfr.T19.«s4.91», "c", some 2⟩], quote := "appropriate cross-reference shall be made on" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s4_92 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s4.92»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s4.92», "", none⟩, rules := [{ kind := .prohibition, who := "vessel", what := "tow vessel other than vessel in distress between US points", exc := ["documented for coastwise trade or tonnage-exempt"], scope := "points embraced within coastwise laws", refs := [⟨UsLaw.Cfr.T19.«s4.80», "", none⟩, ⟨UsLaw.Usc.T46.«s55111», "", none⟩], quote := "No vessel other than a vessel" },
-        { kind := .penalty, who := "owner or master of towing vessel", what := "fine", when := "violation occurring on or before November 2, 2015", amt := "$350 to $1100", refs := [⟨UsLaw.Usc.T46.«s55111», "", none⟩], quote := "penalties for violation of this provision" },
-        { kind := .penalty, who := "towing vessel", what := "penalty", when := "violation occurring on or before November 2, 2015", amt := "$60 per ton of towed vessel", refs := [⟨UsLaw.Usc.T46.«s55111», "", none⟩], quote := "further penalty against the towing vessel" },
-        { kind := .penalty, who := "owner or master of towing vessel", what := "fine", when := "violation occurring after November 2, 2015", amt := "$1161 to $3650", refs := [⟨UsLaw.Usc.T46.«s55111», "", none⟩], quote := "penalties for violation of this section" },
-        { kind := .penalty, who := "towing vessel", what := "penalty", when := "violation occurring after November 2, 2015", amt := "$198 per ton of towed vessel", refs := [⟨UsLaw.Usc.T46.«s55111», "", none⟩], quote := "further penalty against the towing vessel" }] }],
-    worded := [none] }
-
-noncomputable def c_s4_93 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s4.93»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s4.93», "a", some 0⟩, rules := [{ kind := .permission, who := "non-coastwise US vessels and vessels of reciprocal nations", what := "transport specified articles between US coastwise points", refs := [⟨UsLaw.Cfr.T19.«s4.93», "a/1", some 1⟩, ⟨UsLaw.Cfr.T19.«s4.93», "a/2", some 2⟩], quote := "may transport the following articles between" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.93», "a/1", some 1⟩, rules := [{ kind := .permission, who := "qualifying vessel", what := "transport empty containers, barges, equipment, and international instruments coastwise", cond := ["owned/leased by vessel owner/operator and used in foreign trade"], refs := [⟨UsLaw.Usc.T19.«s1322», "a", some 0⟩], quote := "may transport the following articles between" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.93», "a/2", some 2⟩, rules := [{ kind := .permission, who := "qualifying vessel", what := "transport stevedoring equipment and material without charge for foreign trade cargo", cond := ["owned or leased by vessel owner, operator, or stevedoring company"], quote := "Stevedoring equipment and material, if such" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.93», "b/1", some 4⟩, rules := [{ kind := .effect, who := "listed nations", what := "found to extend reciprocal privileges for vans and tanks", refs := [⟨UsLaw.Cfr.T19.«s4.93», "a", some 0⟩], quote := "following nations have been found to" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.93», "b/2", some 5⟩, rules := [{ kind := .effect, who := "listed nations", what := "found to extend reciprocal privileges for other articles in (a)", refs := [⟨UsLaw.Cfr.T19.«s4.93», "a", some 0⟩], quote := "following nations have been found to" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.93», "c", some 6⟩, rules := [{ kind := .duty, who := "foreign vessel", what := "describe paragraph (a) articles on Form 1302 and include statement", refs := [⟨UsLaw.Cfr.T19.«s4.93», "a/1", some 1⟩, ⟨UsLaw.Cfr.T19.«s4.93», "a/2", some 2⟩], quote := "required to be filed under this" },
-        { kind := .power, who := "port director", what := "permit Form 1302 omitting identifying numbers or symbols", cond := ["satisfied control exists and statement provided on entry"], refs := [⟨UsLaw.Cfr.T19.«s4.93», "c", some 6⟩], quote := "may permit the use of a" },
-        { kind := .penalty, who := "violator", what := "penalties under section 584 of Tariff Act of 1930", cond := ["violation of this paragraph"], refs := [⟨UsLaw.Usc.T19.«s1584», "", none⟩], quote := "Applicable penalties under section 584, Tariff" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 6] }
-
-noncomputable def c_s4_94 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s4.94»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s4.94», "a", some 0⟩, rules := [{ kind := .duty, who := "pleasure-licensed documented vessel or undocumented American pleasure vessel", what := "be used exclusively for pleasure", refs := [⟨UsLaw.Cfr.T19.«s4.94», "a", some 0⟩], quote := "used exclusively for pleasure and shall" },
-        { kind := .prohibition, who := "pleasure-licensed documented vessel or undocumented American pleasure vessel", what := "transport merchandise or carry passengers for pay", refs := [⟨UsLaw.Cfr.T19.«s4.94», "a", some 0⟩], quote := "shall not transport merchandise nor carry" },
-        { kind := .exemption, who := "non-trading pleasure vessel violating no customs or navigation laws", what := "clearance and entry requirements", cond := ["vessel has not visited hovering vessel or received merchandise"], refs := [⟨UsLaw.Cfr.T19.«s4.94», "a", some 0⟩], quote := "without clearing and is not subject" },
-        { kind := .duty, who := "master", what := "immediately report arrival to Customs when arriving from foreign place", refs := [⟨UsLaw.Cfr.T19.«s4.94», "a", some 0⟩], quote := "immediately report arrival to Customs when" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.94», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary of the Treasury", what := "issue cruising license to foreign yacht", cond := ["satisfied foreign country grants reciprocal entry and clearance privileges"], refs := [⟨UsLaw.Cfr.T19.«s4.94», "b", some 1⟩], quote := "cruising license may be issued to" },
-        { kind := .effect, who := "listed foreign countries", what := "yachts of US found granted reciprocal privileges", refs := [⟨UsLaw.Cfr.T19.«s4.94», "b", some 1⟩], quote := "made to appear to the satisfaction" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.94», "c", some 2⟩, rules := [{ kind := .duty, who := "yacht owner or master", what := "file application with port director to obtain cruising license", refs := [⟨UsLaw.Cfr.T19.«s4.94», "b", some 1⟩, ⟨UsLaw.Cfr.T19.«s4.94», "d", some 3⟩], quote := "there shall be filed with the" },
-        { kind := .duty, who := "port director", what := "issue cruising license for period not exceeding one year", cond := ["application approved"], refs := [⟨UsLaw.Cfr.T19.«s4.94», "d", some 3⟩], quote := "port director will issue a cruising" },
-        { kind := .duty, who := "master", what := "immediately report arrival at nearest Customs facility", when := "arrival at US port or US Virgin Islands", refs := [⟨UsLaw.Usc.T19.«s1433», "", none⟩], quote := "comply with 19 U.S.C. 1433" },
-        { kind := .duty, who := "individuals aboard yacht", what := "remain on board until directed otherwise by Customs officer", refs := [⟨UsLaw.Usc.T19.«s1459», "", none⟩], quote := "Individuals shall remain on board until" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.94», "d", some 3⟩, rules := [{ kind := .procedure, who := "port director", what := "use prescribed text for cruising license", refs := [⟨UsLaw.Cfr.T19.«s4.94», "d", some 3⟩], quote := "Cruising licenses shall be in the" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.94», "e", some 4⟩, rules := [{ kind := .duty, who := "foreign-flag yacht without cruising license", what := "comply with laws applicable to foreign vessels", refs := [⟨UsLaw.Cfr.T19.«s4.94», "e", some 4⟩], quote := "required to comply with the laws" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s4_94a : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s4.94a»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s4.94a», "a", some 0⟩, rules := [{ kind := .effect, who := "dutiable vessel", what := "qualify for deferral of entry completion and duty deposit", cond := ["used primarily for recreation", "exceeding 79 feet in length", "imported for sale at boat show"], when := "at time of importation", quote := "may qualify at the time of importation" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.94a», "a/1", some 1⟩, rules := [{ kind := .duty, who := "importer of record", what := "certify in writing vessel imported pursuant to 19 USC 1484b", refs := [⟨UsLaw.Usc.T19.«s1484b», "", none⟩], quote := "must certify to Customs in writing that" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.94a», "a/2", some 2⟩, rules := [{ kind := .duty, who := "importer of record", what := "post single entry bond per appendix C of part 113", refs := [⟨UsLaw.Cfr.T19.«s4.94a», "a/1", some 1⟩], quote := "must be accompanied by the posting of" },
-        { kind := .effect, who := "bond", what := "have duration of 6 months without extensions", quote := "bond will have a duration of 6" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.94a», "a/3", some 3⟩, rules := [{ kind := .power, who := "Customs", what := "determine whether vessel may be released", when := "after filing certification and posting bond", quote := "will permit Customs to determine whether the" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.94a», "a/4", some 4⟩, rules := [{ kind := .duty, who := "importer of record", what := "carry out transactions in same port of entry", refs := [⟨UsLaw.Cfr.T19.«s4.94a», "b", some 6⟩, ⟨UsLaw.Cfr.T19.«s4.94a», "c", some 7⟩, ⟨UsLaw.Cfr.T19.«s4.94a», "d", some 8⟩], quote := "must be carried out in the" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.94a», "a/5", some 5⟩, rules := [{ kind := .prohibition, who := "vessel", what := "receive cruising license under § 4.94", refs := [⟨UsLaw.Cfr.T19.«s4.94», "", none⟩], quote := "will not be eligible for issuance of" },
-        { kind := .duty, who := "vessel", what := "comply with entry and clearance laws between ports", when := "during 6-month bond period", quote := "must comply with the laws respecting vessel" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.94a», "b", some 6⟩, rules := [{ kind := .duty, who := "importer of record", what := "inform Customs in writing of exportation", cond := ["vessel not sold but exported within 6 months"], when := "within 30 calendar days after exportation", refs := [⟨UsLaw.Cfr.T19.«s4.94a», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s4.94a», "a/2", some 2⟩], quote := "must inform Customs in writing of that" },
-        { kind := .effect, who := "bond", what := "be returned to importer of record without duty required", cond := ["exported within 6-month bond period"], refs := [⟨UsLaw.Cfr.T19.«s4.94a», "a/2", some 2⟩], quote := "bond posted with Customs will be returned" },
-        { kind := .prohibition, who := "exported vessel", what := "reenter under paragraph (a) for 3 months", when := "for 3 months after exportation", refs := [⟨UsLaw.Cfr.T19.«s4.94a», "a", some 0⟩], quote := "will be precluded from reentry under the" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.94a», "c", some 7⟩, rules := [{ kind := .duty, who := "importer of record", what := "complete entry and deposit appropriate duty", cond := ["sale completed within 6-month bond period"], when := "within 15 calendar days after sale", refs := [⟨UsLaw.Cfr.T19.«s4.94a», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s4.94a», "a/2", some 2⟩], quote := "must complete the entry by filing" },
-        { kind := .effect, who := "bond", what := "be returned to importer of record", when := "upon entry completion and deposit of duty", quote := "bond posted with Customs will be returned" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.94a», "d", some 8⟩, rules := [{ kind := .duty, who := "importer of record", what := "complete entry and deposit appropriate duty", cond := ["6-month bond period expires without sale or exportation"], when := "within 15 calendar days after expiration", refs := [⟨UsLaw.Cfr.T19.«s4.94a», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s4.94a», "a/2", some 2⟩], quote := "must complete the entry by filing" },
-        { kind := .effect, who := "bond", what := "be returned to importer of record", when := "upon entry completion and deposit of duty", quote := "bond posted with Customs will be returned" },
-        { kind := .power, who := "Center director", what := "require new bond on Customs Form 301", when := "upon entry completion and deposit of duty", refs := [⟨UsLaw.Cfr.T19.«s113.62», "", none⟩], quote := "may be required by the Center director" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s4_95 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s4.95»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s4.95», "", none⟩, rules := [{ kind := .duty, who := "customhouse", what := "prepare permanent records of vessel entries, clearances, and permits", quote := "Permanent records shall be prepared at each" },
-        { kind := .duty, who := "customhouse", what := "amend Customs Form 1401 to show new destination", cond := ["vessel is diverted"], refs := [⟨UsLaw.Cfr.T19.«s4.91», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s4.91», "b", some 1⟩], quote := "Customs Form 1401 shall be amended" },
-        { kind := .right, who := "public", what := "inspect permanent vessel entry and clearance records", quote := "These records shall be open to public" }] }],
-    worded := [none] }
-
-noncomputable def c_s4_96 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s4.96»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s4.96», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.96», "a/1", some 1⟩, rules := [{ kind := .definition, who := "convention vessel", what := "Canadian fishing vessel engaged only in North Pacific halibut fishery", quote := "The term “convention vessel” means a" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.96», "a/2", some 2⟩, rules := [{ kind := .definition, who := "nonconvention fishing vessel", what := "non-convention vessel employed in fishing meeting foreign or undocumented criteria", refs := [⟨UsLaw.Cfr.T19.«s4.96», "a/1", some 1⟩, ⟨UsLaw.Cfr.T19.«s4.96», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T19.«s4.96», "a/2/ii", some 4⟩, ⟨UsLaw.Cfr.T19.«s4.96», "a/2/iii", some 5⟩], quote := "The term “nonconvention fishing vessel” means" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.96», "a/2/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.96», "a/2/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.96», "a/2/iii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.96», "a/3", some 6⟩, rules := [{ kind := .definition, who := "nonconvention cargo vessel", what := "non-fishing vessel engaged in fish transportation meeting foreign or undocumented criteria", refs := [⟨UsLaw.Cfr.T19.«s4.96», "a/3/i", some 7⟩, ⟨UsLaw.Cfr.T19.«s4.96», "a/3/ii", some 8⟩], quote := "The term “nonconvention cargo vessel” means" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.96», "a/3/i", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.96», "a/3/ii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.96», "a/4", some 9⟩, rules := [{ kind := .definition, who := "treaty vessel", what := "Canadian fishing vessel engaged in albacore tuna fishery", quote := "The term “treaty vessel” means a" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.96», "a/5", some 10⟩, rules := [{ kind := .definition, who := "fishing", what := "planting, cultivating, taking, or transporting marine products", quote := "The term “fishing” means the planting" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.96», "b", some 11⟩, rules := [{ kind := .prohibition, who := "foreign-flag vessel", what := "land high-seas catch or processed fish products in port", exc := ["otherwise provided by treaty or convention"], refs := [⟨UsLaw.Cfr.T19.«s4.96», "d", some 13⟩, ⟨UsLaw.Cfr.T19.«s4.96», "g", some 16⟩], quote := "no foreign-flag vessel shall, whether" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.96», "c", some 12⟩, rules := [{ kind := .duty, who := "vessel of the United States", what := "have Certificate of Documentation endorsed with fishery license", cond := ["to be employed in the fisheries"], quote := "must have a Certificate of Documentation endorsed" },
-        { kind := .definition, who := "fisheries", what := "processing, storing, transporting, planting, cultivating, catching, or harvesting marine products", scope := "navigable waters or exclusive economic zone", quote := "“Fisheries” includes processing, storing, transporting" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.96», "d", some 13⟩, rules := [{ kind := .permission, who := "convention vessel", what := "enter Pacific coast port of entry to land halibut and sablefish", quote := "may come into a port of entry" },
-        { kind := .permission, who := "convention vessel", what := "enter port or place to secure supplies, equipment, or repairs", refs := [⟨UsLaw.Cfr.T19.«s101.4», "b", some 1⟩], quote := "may come into any other port of" },
-        { kind := .prohibition, who := "convention vessel", what := "land catch at non-Pacific ports or places outside ports", quote := "but shall not land its catch" },
-        { kind := .duty, who := "convention vessel", what := "comply with usual foreign vessel entry and departure requirements", quote := "shall comply with the usual requirements applicable" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.96», "e", some 14⟩, rules := [{ kind := .permission, who := "nonconvention fishing vessel", what := "enter port or place to secure supplies, equipment, or repairs", exc := ["treaty vessel"], refs := [⟨UsLaw.Cfr.T19.«s101.4», "b", some 1⟩], quote := "may come into a port of entry" },
-        { kind := .prohibition, who := "nonconvention fishing vessel", what := "land catch in the United States", exc := ["treaty vessel"], quote := "but shall not land its catch" },
-        { kind := .duty, who := "nonconvention fishing vessel", what := "comply with usual foreign vessel requirements", exc := ["treaty vessel"], quote := "shall comply with the usual requirements applicable" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.96», "f", some 15⟩, rules := [{ kind := .prohibition, who := "nonconvention cargo vessel", what := "land high seas catch or fish taken from fishing vessels", quote := "shall not be permitted to land in" },
-        { kind := .permission, who := "nonconvention cargo vessel", what := "land fish taken on board at place other than high seas", quote := "but may land fish taken on board" },
-        { kind := .duty, who := "master", what := "satisfy port director that fish were not taken on high seas", when := "before fish may be landed", quote := "master shall satisfy the port director that" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.96», "g", some 16⟩, rules := [{ kind := .permission, who := "treaty vessel", what := "enter Annex B port or place to land albacore tuna", quote := "may come into a port or place" },
-        { kind := .permission, who := "treaty vessel", what := "enter other port or place for supplies, equipment, or repairs", refs := [⟨UsLaw.Cfr.T19.«s101.4», "b", some 1⟩], quote := "may come into any other port of" },
-        { kind := .prohibition, who := "treaty vessel", what := "land catch at ports or places other than Annex B", quote := "but shall not land its catch" },
-        { kind := .duty, who := "treaty vessel", what := "comply with usual foreign vessel requirements", quote := "shall comply with the usual requirements applicable" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.96», "h", some 17⟩, rules := [{ kind := .duty, who := "vessel arriving in distress", what := "comply with usual requirements applicable to foreign vessels in distress", quote := "shall be subject to the usual requirements" },
-        { kind := .permission, who := "vessel arriving in distress", what := "secure supplies, equipment, or repairs while in United States", quote := "supplies, equipment, or repairs may be" },
-        { kind := .prohibition, who := "vessel arriving in distress", what := "land fish in the United States", exc := ["port director allows landing due to spoilage"], quote := "fish shall not be landed unless the" },
-        { kind := .power, who := "port director", what := "allow landing, transshipment, or disposal of catch to prevent spoilage", cond := ["master shows catch cannot reach foreign port"], quote := "port director may allow the vessel upon" },
-        { kind := .permission, who := "convention vessel", what := "land halibut and sablefish at Pacific port of entry in distress", quote := "landing its catch of halibut and incidentally-caught" },
-        { kind := .permission, who := "foreign cargo vessel", what := "land non-high-seas cargo of fish when arriving in distress", quote := "landing its cargo of fish taken on" },
-        { kind := .permission, who := "treaty vessel", what := "land albacore tuna catch at Pacific port of entry in distress", quote := "landing its catch of albacore tuna at" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s4_97 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s4.97»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s4.97», "a", some 0⟩, rules := [{ kind := .prohibition, who := "vessel", what := "engage in salvage operation in territorial waters", exc := ["US vessel, citizen-owned motorboat, paragraph (d)/(e) vessel, or application granted"], refs := [⟨UsLaw.Cfr.T19.«s4.97», "b", some 1⟩, ⟨UsLaw.Cfr.T19.«s4.97», "d", some 3⟩, ⟨UsLaw.Cfr.T19.«s4.97», "e", some 4⟩], quote := "Only a vessel of the United States" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.97», "b", some 1⟩, rules := [{ kind := .duty, who := "Commissioner of Customs", what := "cause immediate investigation into availability of suitable domestic vessel", when := "upon receipt of application", refs := [⟨UsLaw.Cfr.T19.«s4.97», "a", some 0⟩], quote := "Commissioner of Customs will cause an investigation" },
-        { kind := .power, who := "Commissioner of Customs", what := "grant salvage application", cond := ["no suitable domestic vessel available and facts warrant"], quote := "he will grant the application" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.97», "c", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "report operation fully to nearest port director", cond := ["salvage application is granted"], when := "as soon as possible after operation", quote := "applicant shall make a full report of" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.97», "d", some 3⟩, rules := [{ kind := .permission, who := "Canadian vessel", what := "engage in salvage operations in designated territorial waters", quote := "A Canadian vessel may engage in salvage" },
-        { kind := .duty, who := "owner or master", what := "report salvage operation to director of nearest port", cond := ["Canadian vessel engages in salvage operation"], when := "as soon as possible", quote := "shall make a full report of the" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.97», "e", some 4⟩, rules := [{ kind := .permission, who := "Mexican vessel", what := "engage in salvage operation on Mexican vessel in designated waters", quote := "A Mexican vessel may engage in a" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s4_98 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s4.98»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s4.98», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Customs Service", what := "publish revised schedule of navigation fees periodically in Federal Register", quote := "Customs Service shall publish a General Notice" },
-        { kind := .effect, who := "fee schedule", what := "remain in effect until changed", quote := "fee schedule shall remain in effect until" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.98», "a/2", some 2⟩, rules := [{ kind := .effect, who := "navigation fees", what := "be calculated under 19 CFR 24.17(d) based on GS-9 step 5", refs := [⟨UsLaw.Cfr.T19.«s24.17», "d", some 15⟩], quote := "fees shall be calculated in accordance with" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.98», "a/3", some 3⟩, rules := [{ kind := .duty, who := "requesting party", what := "pay only reimbursable overtime charge instead of both overtime and fee", cond := ["reimbursable overtime is payable under statute"], refs := [⟨UsLaw.Usc.T19.«s267», "", none⟩, ⟨UsLaw.Usc.T19.«s1451», "", none⟩, ⟨UsLaw.Cfr.T19.«s24.16», "", none⟩, ⟨UsLaw.Cfr.T19.«s4.98», "a/1", some 1⟩], quote := "shall pay only the applicable overtime charge" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.98», "a/4", some 4⟩, rules := [{ kind := .duty, who := "Customs offices", what := "make revised fee schedule available to the public", quote := "revised fee schedule shall be made available" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.98», "a/5", some 5⟩, rules := [{ kind := .duty, who := "Customs Service", what := "designate respective fees by applicable fee number in correspondence", quote := "fees shall be designated in correspondence and" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.98», "b", some 6⟩, rules := [{ kind := .duty, who := "Customs Service", what := "collect Fee 1 at first port of entry only", exc := ["entering directly from noncontiguous territory or northern/northwestern frontier"], quote := "Fee 1 shall be collected at" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.98», "c", some 7⟩, rules := [{ kind := .duty, who := "Customs Service", what := "collect Fee 2 at final port of departure from United States", exc := ["clearing for noncontiguous territory or frontier otherwise than by sea"], quote := "Fee 2 shall be collected at" },
-        { kind := .duty, who := "Customs Service", what := "collect Fee 2 on first clearance each year for daily trips", cond := ["daily trips between US and Canada on interior waters"], quote := "collected only upon the first clearance each" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.98», "d", some 8⟩, rules := [{ kind := .duty, who := "Customs Service", what := "collect Fee 3 for granting permit to proceed to another port", quote := "Fee 3 shall be collected for" },
-        { kind := .duty, who := "Customs Service", what := "collect Fee 3 from foreign vessel clearing for noncontiguous territory", quote := "collected from a foreign vessel clearing directly" },
-        { kind := .exemption, who := "foreign vessel", what := "Fee 3 does not apply when proceeding via foreign port", cond := ["proceeding by sea to another port via foreign port"], quote := "fee shall not be collected in" },
-        { kind := .effect, who := "simultaneous vessel transactions", what := "only one fee shall be collected", quote := "Only one fee shall be collected in" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.98», "e", some 9⟩, rules := [{ kind := .duty, who := "Customs Service", what := "collect Fee 4 for receiving manifest arriving from another port", quote := "Fee 4 shall be collected for" },
-        { kind := .duty, who := "Customs Service", what := "collect Fee 4 from foreign vessel entering from noncontiguous territory", quote := "collected from a foreign vessel entering directly" },
-        { kind := .exemption, who := "foreign vessel", what := "Fee 4 does not apply when arriving via foreign port", cond := ["arriving by sea from another port via foreign port"], quote := "fee shall not be collected in the" },
-        { kind := .effect, who := "simultaneous vessel transactions", what := "only one fee shall be collected", quote := "Only one fee shall be collected in the" },
-        { kind := .duty, who := "Customs Service", what := "collect Fee 5 at each port where post entry is required", refs := [⟨UsLaw.Cfr.T19.«s4.12», "a/3", some 3⟩], quote := "Fee 5 shall be collected from" },
-        { kind := .permission, who := "vessel", what := "supplement original post entry with additional post entries", quote := "original post entry may be supplemented by" },
-        { kind := .duty, who := "Customs Service", what := "collect separate fee for each supplemental post entry", quote := "separate fee shall be collected for each" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.98», "f", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.98», "g", some 11⟩, rules := [{ kind := .duty, who := "Customs Service", what := "collect Fee 7 from foreign vessels only", quote := "Fee 7 shall be collected from" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.98», "h", some 12⟩, rules := [{ kind := .duty, who := "Customs Service", what := "collect Fee 8 for each copy of official document furnished", exc := ["furnished to a Government officer"], quote := "Fee 8 shall be collected for" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.98», "i", some 13⟩, rules := [{ kind := .effect, who := "private and commercial vessels", what := "subject to arrival fees set forth in § 24.22", refs := [⟨UsLaw.Cfr.T19.«s24.22», "", none⟩], quote := "may be subject to the payment of" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.98», "j", some 14⟩, rules := [{ kind := .effect, who := "commercial vessel", what := "harbor maintenance fee in § 24.24 may be assessed", cond := ["loading or unloading merchandise or passengers"], refs := [⟨UsLaw.Cfr.T19.«s24.24», "", none⟩], quote := "may cause the harbor maintenance fee" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s4_99 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s4.99»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s4.99», "a", some 0⟩, rules := [{ kind := .duty, who := "Customs", what := "accept privately or foreign printed Forms 1300, 1302, 1302-A, 1303, 1304", cond := ["conforming to official forms in wording, style, size, paper"], refs := [⟨UsLaw.Cfr.T19.«s4.99», "a/1", some 1⟩, ⟨UsLaw.Cfr.T19.«s4.99», "a/2", some 2⟩], quote := "printed by private parties or foreign governments" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.99», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.99», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.99», "a/2/i", some 3⟩, rules := [{ kind := .permission, who := "printer", what := "print forms on metric A4 size paper", quote := "Each form may be printed on metric" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.99», "a/2/ii", some 4⟩, rules := [{ kind := .permission, who := "printer", what := "increase vertical format of specified forms up to 14 inches", quote := "vertical format of Customs Forms 1300" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.99», "a/2/iii", some 5⟩, rules := [{ kind := .permission, who := "printer", what := "reduce Customs Form 1302 to not less than specified sizes", quote := "Customs Form 1302 may be reduced" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.99», "b", some 6⟩, rules := [{ kind := .permission, who := "printer", what := "omit instructions from reverse side of privately printed forms", quote := "instructions may be omitted from the privately" },
-        { kind := .duty, who := "user", what := "follow instructions on official Customs forms", quote := "but the instructions shall be followed" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.99», "c", some 7⟩, rules := [{ kind := .power, who := "port director", what := "accept computer printout instead of Form 1302 at port", quote := "port director, in his discretion, may" },
-        { kind := .duty, who := "private party or foreign government", what := "obtain approval from Headquarters before multi-port use of computer printouts", quote := "must obtain specific approval from Headquarters, U.S." }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.99», "d", some 8⟩, rules := [{ kind := .prohibition, who := "party", what := "use noncompliant forms", exc := ["specific approval of Commissioner of Customs is obtained"], quote := "are not acceptable without the specific approval" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s7_1 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s7.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s7.1», "a", some 0⟩, rules := [{ kind := .duty, who := "withdrawer", what := "state kind and quantity of imported merchandise and containers used", cond := ["spirits and wines withdrawn for shipment to Puerto Rico"], refs := [⟨UsLaw.Cfr.T19.«s144.41», "", none⟩], quote := "warehouse withdrawal shall contain on the face" },
-        { kind := .duty, who := "withdrawer", what := "endorse warehouse withdrawal that no imported merchandise or containers used", cond := ["no imported merchandise or containers have been used"], quote := "warehouse withdrawal shall bear an endorsement" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s7.1», "b", some 1⟩, rules := [{ kind := .duty, who := "forwarder", what := "forward spirits and wines under regulations governing merchandise in bond", quote := "spirits and wines shall be forwarded in" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s7.1», "c", some 2⟩, rules := [{ kind := .duty, who := "shipper", what := "make regular entry for foreign-grown coffee shipped to Puerto Rico", quote := "regular entry shall be made for all" },
-        { kind := .exemption, who := "shipper", what := "special Customs invoices not required for foreign-grown coffee to PR", quote := "special Customs invoices shall not be required" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s7_11 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s7.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s7.11», "", none⟩, rules := [{ kind := .permission, who := "foreign articles", what := "enter Guantanamo Bay Naval Station area free of duty", quote := "Articles of foreign origin may enter the" },
-        { kind := .effect, who := "foreign articles entering US from Guantanamo", what := "subject to duty upon subsequent entry into United States", quote := "articles shall be subject to duty upon" }] }],
-    worded := [none] }
-
-noncomputable def c_s7_2 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s7.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s7.2», "a", some 0⟩, rules := [{ kind := .effect, who := "goods imported from insular possessions", what := "subject to HTSUS column 1 duty rates", exc := ["provided otherwise in § 7.3 or part 148"], refs := [⟨UsLaw.Cfr.T19.«s7.3», "", none⟩], quote := "goods imported therefrom are subject to the" },
-        { kind := .right, who := "goods imported from Northern Mariana Islands", what := "entitled to same tariff treatment as Guam imports", refs := [⟨UsLaw.Cfr.T19.«s7.3», "", none⟩], quote := "entitled to the same tariff treatment as imports" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s7.2», "b", some 1⟩, rules := [{ kind := .exemption, who := "importations into specified insular areas", what := "exempt from Tariff Act of 1930 and regulations", quote := "are not governed by the Tariff Act" },
-        { kind := .effect, who := "customs administration of specified areas", what := "placed under respective territorial or military entities", quote := "customs administration of Guam is under the" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s7.2», "c", some 2⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "administer customs laws of US Virgin Islands through CBP", refs := [⟨UsLaw.Cfr.T19.«s7.2», "c", some 2⟩], quote := "administers the customs laws of the U.S." },
-        { kind := .effect, who := "importation of goods into US Virgin Islands", what := "governed by Virgin Islands law", quote := "is governed by Virgin Islands law" },
-        { kind := .duty, who := "persons importing into US Virgin Islands", what := "use US laws and regulations as guide", cond := ["no applicable Virgin Islands or US law"], quote := "U.S. laws and regulations shall be used" },
-        { kind := .power, who := "Virgin Islands legislature", what := "establish tariff classification and duty rates on imports", quote := "established by the Virgin Islands legislature" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s7_3 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s7.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s7.3», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s7.3», "a/1", some 1⟩, rules := [{ kind := .right, who := "goods from insular possession", what := "eligible for duty-free entry into customs territory", exc := ["provided in chapter notes or 19 USC 2703 note"], refs := [⟨UsLaw.Cfr.T19.«s7.3», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T19.«s7.3», "a/1/ii", some 3⟩], quote := "goods which are the growth or product" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s7.3», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s7.3», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s7.3», "a/2", some 4⟩, rules := [{ kind := .right, who := "goods previously imported with paid duties", what := "eligible for duty-free entry on return", refs := [⟨UsLaw.Cfr.T19.«s7.3», "a/2/i", some 5⟩, ⟨UsLaw.Cfr.T19.«s7.3», "a/2/ii", some 6⟩], quote := "Goods previously imported into the customs territory" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s7.3», "a/2/i", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s7.3», "a/2/ii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s7.3», "b", some 7⟩, rules := [{ kind := .definition, who := "growth or product of insular possession", what := "goods wholly grown/produced or new article of commerce", refs := [⟨UsLaw.Cfr.T19.«s7.3», "b/1", some 8⟩, ⟨UsLaw.Cfr.T19.«s7.3», "b/2", some 9⟩], quote := "considered to be the growth or product" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s7.3», "b/1", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s7.3», "b/2", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s7.3», "c", some 10⟩, rules := [{ kind := .definition, who := "foreign materials", what := "material in paragraph (b)(2) goods with exceptions", refs := [⟨UsLaw.Cfr.T19.«s7.3», "b/2", some 9⟩, ⟨UsLaw.Cfr.T19.«s7.3», "c/1", some 11⟩, ⟨UsLaw.Cfr.T19.«s7.3», "c/2", some 12⟩, ⟨UsLaw.Cfr.T19.«s7.3», "c/3", some 13⟩], quote := "term “foreign materials” covers any material" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s7.3», "c/1", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s7.3», "c/2", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s7.3», "c/3", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s7.3», "c/3/i", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s7.3», "c/3/ii", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s7.3», "d", some 16⟩, rules := [{ kind := .procedure, who := "customs officer", what := "compare landed foreign material cost against final appraised value", refs := [⟨UsLaw.Cfr.T19.«s7.3», "d/1", some 17⟩, ⟨UsLaw.Cfr.T19.«s7.3», "d/2", some 20⟩, ⟨UsLaw.Usc.T19.«s1401a», "", none⟩], quote := "determination of whether goods contain foreign materials" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s7.3», "d/1", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s7.3», "d/1/i", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s7.3», "d/1/ii", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s7.3», "d/2", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s7.3», "e", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s7.3», "e/i", some 22⟩, rules := [{ kind := .definition, who := "direct shipment", what := "proceeding directly without passing through foreign territory", refs := [⟨UsLaw.Cfr.T19.«s7.3», "e", some 21⟩], quote := "without passing through any foreign territory" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s7.3», "e/ii", some 23⟩, rules := [{ kind := .definition, who := "direct shipment", what := "proceeding through foreign territory with docs showing destination", refs := [⟨UsLaw.Cfr.T19.«s7.3», "e", some 21⟩], quote := "documents show the insular possession or the" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s7.3», "e/iii", some 24⟩, rules := [{ kind := .definition, who := "direct shipment", what := "proceeding through foreign territory under specified customs conditions", refs := [⟨UsLaw.Cfr.T19.«s7.3», "e", some 21⟩, ⟨UsLaw.Cfr.T19.«s7.3», "e/iii/A", some 25⟩, ⟨UsLaw.Cfr.T19.«s7.3», "e/iii/B", some 26⟩, ⟨UsLaw.Cfr.T19.«s7.3», "e/iii/C", some 27⟩], quote := "Remained under the control of the customs" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s7.3», "e/iii/A", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s7.3», "e/iii/B", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s7.3», "e/iii/C", some 27⟩, rules := [{ kind := .power, who := "Center director", what := "require submission of direct shipment evidence documents", when := "within 60 days of entry date", quote := "Center director may require that appropriate shipping" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s7.3», "f/1", some 29⟩, rules := [{ kind := .duty, who := "importer", what := "possess completed CBP Form 3229 certificate of origin", exc := ["informal entry or Center director satisfied"], when := "at time of entry or entry summary", refs := [⟨UsLaw.Cfr.T19.«s7.3», "a/1", some 1⟩, ⟨UsLaw.Cfr.T19.«s143.21», "", none⟩], quote := "importer must have in his possession at" },
-        { kind := .duty, who := "importer", what := "provide CBP Form 3229 upon request", refs := [⟨UsLaw.Cfr.T19.«s7.3», "a/1", some 1⟩], quote := "importer must provide CBP Form 3229, or" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s7.3», "f/2", some 30⟩, rules := [{ kind := .duty, who := "importer", what := "file shipper and importer declarations with entry summary", exc := ["informal entry or Center director satisfied"], refs := [⟨UsLaw.Cfr.T19.«s7.3», "a/2", some 4⟩, ⟨UsLaw.Cfr.T19.«s7.3», "f/2/i", some 31⟩, ⟨UsLaw.Cfr.T19.«s7.3», "f/2/ii", some 32⟩, ⟨UsLaw.Cfr.T19.«s143.21», "", none⟩], quote := "declarations must be filed with the entry/entry" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s7.3», "f/2/i", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s7.3», "f/2/ii", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s7.3», "g", some 33⟩, rules := [{ kind := .permission, who := "person withdrawing merchandise", what := "withdraw bonded warehouse goods for insular possession shipment", refs := [⟨UsLaw.Usc.T19.«s1557», "", none⟩], quote := "Merchandise may be withdrawn from a bonded" },
-        { kind := .prohibition, who := "CBP", what := "allow drawback on US goods shipped to insular possession", refs := [⟨UsLaw.Usc.T19.«s1313», "", none⟩], quote := "No drawback may be allowed under section" },
-        { kind := .prohibition, who := "CBP", what := "allow internal-revenue tax drawback on tax-paid alcohol goods", scope := "Wake Island, Midway Islands, Johnston Atoll", refs := [⟨UsLaw.Usc.T19.«s1313», "", none⟩], quote := "No drawback of internal-revenue tax is allowable" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 29, some 30, some 31, some 32, some 33] }
-
-noncomputable def c_s7_4 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s7.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s7.4», "a", some 0⟩, rules := [{ kind := .power, who := "ITA Form ITA-360", what := "authorize watch producer to request duty refund from CBP", refs := [⟨UsLaw.Cfr.T19.«s7.4», "b", some 1⟩], quote := "authorizes a producer of watches in the" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s7.4», "b", some 1⟩, rules := [{ kind := .prohibition, who := "claimant", what := "use Form ITA-360 to secure duty refunds", refs := [⟨UsLaw.Cfr.T19.«s7.4», "a", some 0⟩], quote := "Form ITA-360 may not be used" },
-        { kind := .duty, who := "claimant", what := "present properly executed authenticated Form ITA-361 to CBP", refs := [⟨UsLaw.Cfr.T19.«s7.4», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s7.4», "c", some 2⟩, rules := [{ kind := .permission, who := "insular producer", what := "transfer entitlement or request duty refund to itself", refs := [⟨UsLaw.Cfr.T19.«s7.4», "c/1", some 3⟩, ⟨UsLaw.Cfr.T19.«s7.4», "c/2", some 4⟩], quote := "insular producer may either" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s7.4», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s7.4», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s7.4», "d", some 5⟩, rules := [{ kind := .duty, who := "claimant", what := "file Form ITA-361 with import entry copy at port", refs := [⟨UsLaw.Cfr.T19.«s7.4», "b", some 1⟩], quote := "claimant must file Form ITA-361 with" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s7.4», "e", some 6⟩, rules := [{ kind := .duty, who := "claimant", what := "complete and submit Form ITA-361 declaration to CBP", refs := [⟨UsLaw.Cfr.T19.«s7.4», "b", some 1⟩], quote := "claimant also must complete and submit to" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s7.4», "f", some 7⟩, rules := [{ kind := .effect, who := "refund request", what := "subject to 1 percent fee deduction for CBP reimbursement", amt := "1 percent", quote := "fee of 1 percent will be deducted" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s7.4», "g", some 8⟩, rules := [{ kind := .effect, who := "Form ITA-360", what := "expires 1 year from date of issuance", amt := "1 year", quote := "Form ITA-360 expires 1 year from" },
-        { kind := .duty, who := "claimant", what := "file Form ITA-361 refund request within 1-year period", when := "within 1 year from ITA-360 issuance", refs := [⟨UsLaw.Cfr.T19.«s7.4», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s7.4», "b", some 1⟩], quote := "Any refund request on Form ITA-361" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s7.4», "h", some 9⟩, rules := [{ kind := .duty, who := "CBP", what := "process only refund requests complying with 15 CFR 303", quote := "CBP will process only those refund requests" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s10_1001 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s10.1001»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1001», "", none⟩, rules := [{ kind := .purpose, who := "this subpart", what := "implements duty preference under UKFTA and Act", refs := [⟨UsLaw.Usc.T19.«s3805», "", none⟩], quote := "This subpart implements the duty preference" }] }],
-    worded := [none] }
-
-noncomputable def c_s10_1002 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s10.1002»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1002», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1002», "a", some 0⟩, rules := [{ kind := .definition, who := "Claim for preferential tariff treatment", what := "claim of duty rate and fee exemption", quote := "“Claim for preferential tariff treatment” means" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1002», "b", some 1⟩, rules := [{ kind := .definition, who := "Claim of origin", what := "claim that good originates or satisfies rules", quote := "“Claim of origin” means a claim" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1002», "c", some 2⟩, rules := [{ kind := .definition, who := "Customs duty", what := "customs duty and charges with specified exclusions", refs := [⟨UsLaw.Cfr.T19.«s10.1002», "c/1", some 3⟩, ⟨UsLaw.Cfr.T19.«s10.1002», "c/2", some 4⟩, ⟨UsLaw.Cfr.T19.«s10.1002», "c/3", some 5⟩], quote := "“Customs duty” includes any customs or" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1002», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1002», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1002», "c/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1002», "d", some 6⟩, rules := [{ kind := .definition, who := "Customs Valuation Agreement", what := "WTO Agreement on Implementation of Article VII", quote := "“Customs Valuation Agreement” means the Agreement" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1002», "e", some 7⟩, rules := [{ kind := .definition, who := "Days", what := "calendar days", quote := "“Days” means calendar days;" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1002», "f", some 8⟩, rules := [{ kind := .definition, who := "Enterprise", what := "entity constituted or organized under applicable law", quote := "“Enterprise” means any entity constituted or" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1002», "g", some 9⟩, rules := [{ kind := .definition, who := "Enterprise of a Party", what := "enterprise constituted or organized under Party law", quote := "“Enterprise of a Party” means an" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1002», "h", some 10⟩, rules := [{ kind := .definition, who := "GATT 1994", what := "General Agreement on Tariffs and Trade 1994", quote := "“GATT 1994” means the General" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1002», "i", some 11⟩, rules := [{ kind := .definition, who := "Goods of a Party", what := "domestic products under GATT 1994 or agreed", quote := "“Goods of a Party” means domestic" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1002», "j", some 12⟩, rules := [{ kind := .definition, who := "Harmonized System", what := "Harmonized Commodity Description and Coding System", quote := "“Harmonized System” means the Harmonized" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1002», "k", some 13⟩, rules := [{ kind := .definition, who := "Heading", what := "first four digits under Harmonized System", quote := "“Heading” means the first four digits" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1002», "l", some 14⟩, rules := [{ kind := .definition, who := "HTSUS", what := "Harmonized Tariff Schedule of United States", quote := "“HTSUS” means the Harmonized Tariff" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1002», "m", some 15⟩, rules := [{ kind := .definition, who := "Identical goods", what := "goods same in all origin rule respects", quote := "“Identical goods” means goods that" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1002», "n", some 16⟩, rules := [{ kind := .definition, who := "Indirect material", what := "good used in production but not incorporated", refs := [⟨UsLaw.Cfr.T19.«s10.1002», "n/1", some 17⟩, ⟨UsLaw.Cfr.T19.«s10.1002», "n/2", some 18⟩, ⟨UsLaw.Cfr.T19.«s10.1002», "n/3", some 19⟩, ⟨UsLaw.Cfr.T19.«s10.1002», "n/4", some 20⟩, ⟨UsLaw.Cfr.T19.«s10.1002», "n/5", some 21⟩, ⟨UsLaw.Cfr.T19.«s10.1002», "n/6", some 22⟩, ⟨UsLaw.Cfr.T19.«s10.1002», "n/7", some 23⟩, ⟨UsLaw.Cfr.T19.«s10.1002», "n/8", some 24⟩], quote := "“Indirect material” means a good used" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1002», "n/1", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1002», "n/2", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1002», "n/3", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1002», "n/4", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1002», "n/5", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1002», "n/6", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1002», "n/7", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1002», "n/8", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1002», "o", some 25⟩, rules := [{ kind := .definition, who := "Korea", what := "Republic of Korea", quote := "“Korea” means the Republic of Korea." }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1002», "p", some 26⟩, rules := [{ kind := .definition, who := "Originating", what := "qualifying under UKFTA rules of origin", quote := "“Originating” means qualifying for preferential" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1002», "q", some 27⟩, rules := [{ kind := .definition, who := "Party", what := "United States or Republic of Korea", quote := "“Party” means the United States or" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1002», "r", some 28⟩, rules := [{ kind := .definition, who := "Person", what := "natural person or enterprise", quote := "“Person” means a natural person or" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1002», "s", some 29⟩, rules := [{ kind := .definition, who := "Person of a Party", what := "national or enterprise of Party", quote := "“Person of a Party” means a national" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1002», "t", some 30⟩, rules := [{ kind := .definition, who := "Preferential tariff treatment", what := "duty rate and fee exemption under UKFTA", quote := "“Preferential tariff treatment” means the duty" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1002», "u", some 31⟩, rules := [{ kind := .definition, who := "Subheading", what := "first six digits under Harmonized System", quote := "“Subheading” means the first six digits" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1002», "v", some 32⟩, rules := [{ kind := .definition, who := "Textile or apparel good", what := "good listed in ATC Annex", quote := "“Textile or apparel good” means a" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1002», "w", some 33⟩, rules := [{ kind := .definition, who := "Territory", what := "specified land and maritime areas of Parties", refs := [⟨UsLaw.Cfr.T19.«s10.1002», "w/1", some 34⟩, ⟨UsLaw.Cfr.T19.«s10.1002», "w/2", some 35⟩], quote := "“Territory” means:" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1002», "w/1", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1002», "w/2", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1002», "w/2/i", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1002», "w/2/ii", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1002», "w/2/iii", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1002», "x", some 39⟩, rules := [{ kind := .definition, who := "WTO", what := "World Trade Organization", quote := "“WTO” means the World Trade Organization;" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1002», "y", some 40⟩, rules := [{ kind := .definition, who := "WTO Agreement", what := "Marrakesh Agreement Establishing WTO of 1994", quote := "“WTO Agreement” means the Marrakesh" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40] }
-
-noncomputable def c_s10_1003 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s10.1003»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1003», "a", some 0⟩, rules := [{ kind := .permission, who := "importer", what := "claim UKFTA preferential tariff treatment", refs := [⟨UsLaw.Cfr.T19.«s10.1003», "a/1", some 1⟩, ⟨UsLaw.Cfr.T19.«s10.1003», "a/2", some 2⟩], quote := "An importer may make a claim" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1003», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1003», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1003», "b", some 3⟩, rules := [{ kind := .procedure, who := "importer", what := "include KR prefix on entry summary", quote := "The claim is made by including" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1003», "c", some 4⟩, rules := [{ kind := .duty, who := "importer", what := "correct claim and pay duties due", when := "within 30 days after discovering error", refs := [⟨UsLaw.Cfr.T19.«s10.1031», "", none⟩, ⟨UsLaw.Cfr.T19.«s10.1033», "", none⟩], quote := "the importer must, within 30 calendar" },
-        { kind := .duty, who := "importer", what := "submit statement specifying correction to CBP", refs := [⟨UsLaw.Cfr.T19.«s10.1031», "", none⟩, ⟨UsLaw.Cfr.T19.«s10.1033», "", none⟩], quote := "The importer must submit a statement" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s10_1004 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s10.1004»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1004», "a", some 0⟩, rules := [{ kind := .duty, who := "importer", what := "submit copy of certification upon request", refs := [⟨UsLaw.Cfr.T19.«s10.1003», "b", some 3⟩], quote := "must submit, at the request of" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1004», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "certification", what := "be in writing or transmitted electronically", quote := "Need not be in a prescribed format" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1004», "a/2", some 2⟩, rules := [{ kind := .duty, who := "importer", what := "possess certification when claim is made", cond := ["certification forms basis for claim"], quote := "Must be in the possession of" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1004», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1004», "a/3/i", some 4⟩, rules := [{ kind := .procedure, who := "certification", what := "include legal name, address, telephone, email of relevant parties", quote := "Must include the following information" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1004», "a/3/ii", some 5⟩, rules := [{ kind := .procedure, who := "certification", what := "include contact info of signing official or agent", cond := ["different from paragraph (a)(3)(i)"], refs := [⟨UsLaw.Cfr.T19.«s10.1004», "a/3/i", some 4⟩], quote := "of the responsible official or authorized" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1004», "a/3/iii", some 6⟩, rules := [{ kind := .procedure, who := "certification", what := "include description of good related to invoice and HS", quote := "A description of the good for" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1004», "a/3/iv", some 7⟩, rules := [{ kind := .procedure, who := "certification", what := "include HTSUS tariff classification to six or more digits", quote := "The HTSUS tariff classification, to six" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1004», "a/3/v", some 8⟩, rules := [{ kind := .procedure, who := "certification", what := "include applicable rule of origin from General Note 33", quote := "The applicable rule of origin set" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1004», "a/3/vi", some 9⟩, rules := [{ kind := .procedure, who := "certification", what := "include date of certification", quote := "Date of certification" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1004», "a/3/vii", some 10⟩, rules := [{ kind := .procedure, who := "certification", what := "include blanket period not exceeding 12 months", cond := ["blanket certification for multiple shipments"], quote := "In case of a blanket certification" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1004», "a/4", some 11⟩, rules := [{ kind := .procedure, who := "certification", what := "include specified certification statement", quote := "Must include a statement, in substantially" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1004», "b", some 12⟩, rules := [{ kind := .duty, who := "responsible official or authorized agent", what := "sign and date certification", refs := [⟨UsLaw.Cfr.T19.«s10.1004», "a", some 0⟩], quote := "must be signed and dated by" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1004», "c", some 13⟩, rules := [{ kind := .duty, who := "person completing certification", what := "complete certification in English or Korean", refs := [⟨UsLaw.Cfr.T19.«s10.1004», "a", some 0⟩], quote := "must be completed in either the" },
-        { kind := .power, who := "Center director", what := "require importer submit English translation of certification", cond := ["certification completed in Korean"], refs := [⟨UsLaw.Cfr.T19.«s10.1004», "a", some 0⟩], quote := "may require the importer to submit" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1004», "d/1", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1004», "d/1/i", some 16⟩, rules := [{ kind := .permission, who := "exporter or producer", what := "prepare certification based on knowledge good is originating", quote := "A certification may be prepared by" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1004», "d/1/ii", some 17⟩, rules := [{ kind := .permission, who := "exporter", what := "prepare certification based on producer written or electronic certification", quote := "In the case of an exporter" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1004», "d/2", some 18⟩, rules := [{ kind := .prohibition, who := "Center director", what := "require exporter or producer provide certification to another person", quote := "may not require an exporter or" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1004», "e", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1004», "e/1", some 20⟩, rules := [{ kind := .permission, who := "certification", what := "apply to single shipment of good into US", refs := [⟨UsLaw.Cfr.T19.«s10.1004», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1004», "e/2", some 21⟩, rules := [{ kind := .permission, who := "certification", what := "apply to multiple identical goods shipments within blanket period", amt := "<= 12 months", refs := [⟨UsLaw.Cfr.T19.«s10.1004», "a", some 0⟩], quote := "Multiple shipments of identical goods into" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1004», "f", some 22⟩, rules := [{ kind := .effect, who := "properly completed certification", what := "valid for four years following issuance date", amt := "4 years", quote := "accepted as valid for four years" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
-
-noncomputable def c_s10_1005 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s10.1005»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1005», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1005», "a/1", some 1⟩, rules := [{ kind := .effect, who := "importer", what := "deemed to certify good eligible under UKFTA", refs := [⟨UsLaw.Cfr.T19.«s10.1003», "b", some 3⟩], quote := "Will be deemed to have certified" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1005», "a/2", some 2⟩, rules := [{ kind := .duty, who := "importer", what := "be responsible for truthfulness of claim and certification", refs := [⟨UsLaw.Cfr.T19.«s10.1003», "b", some 3⟩, ⟨UsLaw.Cfr.T19.«s10.1004», "", none⟩], quote := "Is responsible for the truthfulness of" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1005», "a/3", some 3⟩, rules := [{ kind := .duty, who := "importer", what := "submit requested supporting documents and ensure truthfulness", refs := [⟨UsLaw.Cfr.T19.«s10.1003», "b", some 3⟩], quote := "Is responsible for submitting any supporting" },
-        { kind := .duty, who := "importer", what := "provide or arrange exporter/producer submission of supporting info", cond := ["exporter or producer certification forms basis"], refs := [⟨UsLaw.Cfr.T19.«s10.1003», "b", some 3⟩], quote := "the importer will provide to CBP" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1005», "b", some 4⟩, rules := [{ kind := .effect, who := "importer", what := "responsibility not relieved by reliance on exporter or producer", refs := [⟨UsLaw.Cfr.T19.«s10.1005», "a", some 0⟩], quote := "will not relieve the importer of" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1005», "c", some 5⟩, rules := [{ kind := .exemption, who := "importer", what := "exempt from civil or administrative penalties under 19 USC 1592", cond := ["promptly voluntarily corrects claim and pays duty"], refs := [⟨UsLaw.Usc.T19.«s1592», "", none⟩, ⟨UsLaw.Cfr.T19.«s10.1031», "", none⟩, ⟨UsLaw.Cfr.T19.«s10.1033», "", none⟩], quote := "will not be subject to civil" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s10_1006 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s10.1006»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1006», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1006», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "importer", what := "exempt from submitting copy of certification", exc := ["paragraph (b) applies"], refs := [⟨UsLaw.Cfr.T19.«s10.1004», "", none⟩, ⟨UsLaw.Cfr.T19.«s10.1006», "b", some 3⟩], quote := "will not be required to submit" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1006», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "importer", what := "exempt from submitting copy of certification", cond := ["originating goods value <= $2,500"], exc := ["paragraph (b) applies"], amt := "$2,500", refs := [⟨UsLaw.Cfr.T19.«s10.1004», "", none⟩, ⟨UsLaw.Cfr.T19.«s10.1006», "b", some 3⟩], quote := "commercial importation for which the value" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1006», "b", some 3⟩, rules := [{ kind := .duty, who := "Center director", what := "notify importer to submit copy of certification", cond := ["importation part of evasion series"], refs := [⟨UsLaw.Cfr.T19.«s10.1006», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s10.1004», "", none⟩], quote := "the Center director will notify the" },
-        { kind := .duty, who := "importer", what := "submit copy of certification within 30 days of notice", when := "within 30 days of notice", refs := [⟨UsLaw.Cfr.T19.«s10.1004», "", none⟩], quote := "The importer must submit such a" },
-        { kind := .effect, who := "claim for preferential tariff treatment", what := "denied", cond := ["importer fails to timely submit certification"], quote := "Failure to timely submit a copy" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s10_1007 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s10.1007»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1007», "a", some 0⟩, rules := [{ kind := .duty, who := "importer", what := "maintain records demonstrating UKFTA qualification for five years", when := "5 years from importation date", amt := ">= 5 years", refs := [⟨UsLaw.Cfr.T19.«s10.1003», "b", some 3⟩], quote := "must maintain for a minimum of" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1007», "b", some 1⟩, rules := [{ kind := .duty, who := "importer", what := "maintain records as provided in § 163.5", refs := [⟨UsLaw.Cfr.T19.«s10.1007», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s163.5», "", none⟩], quote := "must be maintained by importers as" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s10_1008 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s10.1008»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1008», "a", some 0⟩, rules := [{ kind := .power, who := "Center director", what := "deny preferential tariff treatment to imported good", cond := ["importer fails to comply with subpart"], refs := [⟨UsLaw.Cfr.T19.«s10.1004», "", none⟩], quote := "Center director may deny preferential tariff" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1008», "b", some 1⟩, rules := [{ kind := .power, who := "Center director", what := "deny preferential tariff treatment to originating good transshipped", cond := ["importer fails to demonstrate conditions met"], refs := [⟨UsLaw.Cfr.T19.«s10.1025», "a", some 0⟩], quote := "Center director nevertheless may deny preferential" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s10_1009 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s10.1009»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1009», "a", some 0⟩, rules := [{ kind := .duty, who := "person issuing certification", what := "provide copy of certification to CBP upon request", quote := "must provide a copy of the" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1009», "b", some 1⟩, rules := [{ kind := .duty, who := "person issuing certification", what := "promptly notify recipients of changes affecting accuracy", cond := ["reason to believe certification contains incorrect info"], quote := "must promptly notify every person to" },
-        { kind := .duty, who := "person issuing certification", what := "notify CBP in writing or via EDI specifying correction", cond := ["reason to believe certification contains incorrect info"], refs := [⟨UsLaw.Cfr.T19.«s10.1032», "", none⟩, ⟨UsLaw.Cfr.T19.«s10.1033», "", none⟩], quote := "Notification of an incorrect certification must" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1009», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1009», "c/i", some 3⟩, rules := [{ kind := .duty, who := "person issuing certification", what := "maintain purchase, cost, value, payment records for 5 years", amt := ">= 5 years", quote := "maintain, for a period of at" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1009», "c/ii", some 4⟩, rules := [{ kind := .duty, who := "person issuing certification", what := "maintain material purchase, cost, payment records for 5 years", amt := ">= 5 years", quote := "The purchase, cost, and value" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1009», "c/iii", some 5⟩, rules := [{ kind := .duty, who := "person issuing certification", what := "maintain production records of exported good for 5 years", amt := ">= 5 years", quote := "The production of the good in" },
-        { kind := .duty, who := "person issuing certification", what := "maintain records as provided in § 163.5", refs := [⟨UsLaw.Cfr.T19.«s163.5», "", none⟩, ⟨UsLaw.Cfr.T19.«s10.1009», "c/i", some 3⟩, ⟨UsLaw.Cfr.T19.«s10.1009», "c/ii", some 4⟩], quote := "must be maintained as provided in" },
-        { kind := .duty, who := "person maintaining records", what := "store and make records available for CBP inspection", quote := "must be stored and made available" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s10_1010 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s10.1010»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1010», "", none⟩, rules := [{ kind := .right, who := "importer", what := "file refund claim for excess duties within one year", cond := ["good would have qualified but no claim made"], when := "within one year after importation", amt := "1 year", refs := [⟨UsLaw.Cfr.T19.«s10.1011», "", none⟩], quote := "importer of that good may file" },
-        { kind := .power, who := "CBP", what := "refund excess duties by liquidation or reliquidation", refs := [⟨UsLaw.Cfr.T19.«s10.1008», "", none⟩, ⟨UsLaw.Cfr.T19.«s10.1012», "c", some 2⟩], quote := "CBP may refund any excess duties" }] }],
-    worded := [none] }
-
-noncomputable def c_s10_1011 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s10.1011»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1011», "a", some 0⟩, rules := [{ kind := .procedure, who := "post-importation refund claim", what := "be filed with CBP at port or electronically", quote := "must be filed with CBP, either" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1011», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1011», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "post-importation refund claim", what := "present originating good declaration with entry number and date", quote := "A post-importation claim for a refund" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1011», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "post-importation refund claim", what := "present certification copy or qualifying origin information", refs := [⟨UsLaw.Cfr.T19.«s10.1004», "", none⟩], quote := "A copy of a written or" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1011», "b/3", some 4⟩, rules := [{ kind := .procedure, who := "post-importation refund claim", what := "present statement identifying recipients of entry summary documentation", quote := "A written statement indicating whether the" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1011», "b/4", some 5⟩, rules := [{ kind := .procedure, who := "post-importation refund claim", what := "present statement indicating whether protest filed with number/date", quote := "A written statement indicating whether or" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s10_1012 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s10.1012»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1012», "a", some 0⟩, rules := [{ kind := .duty, who := "Center director", what := "determine liquidation status after receiving post-importation claim", refs := [⟨UsLaw.Cfr.T19.«s10.1011», "", none⟩], quote := "Center director will determine whether the" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1012», "b", some 1⟩, rules := [{ kind := .duty, who := "Center director", what := "suspend action on claim pending final protest decision", cond := ["protest relating to good not finally decided"], refs := [⟨UsLaw.Cfr.T19.«s10.1011», "", none⟩], quote := "will suspend action on the claim" },
-        { kind := .duty, who := "Center director", what := "suspend action on claim pending CIT judicial review", cond := ["summons involving tariff classification/dutiability filed"], refs := [⟨UsLaw.Cfr.T19.«s10.1011», "", none⟩], quote := "will suspend action on the claim filed" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1012», "c", some 2⟩, rules := [{ kind := .duty, who := "Center director", what := "account for refund claim in unliquidated entry liquidation", cond := ["claim allowed and entry unliquidated"], refs := [⟨UsLaw.Cfr.T19.«s10.1011», "", none⟩], quote := "will take into account the claim" },
-        { kind := .duty, who := "Center director", what := "reliquidate liquidated entry to effect duty refund", cond := ["claim allowed and entry liquidated"], refs := [⟨UsLaw.Cfr.T19.«s10.1011», "", none⟩], quote := "the entry must be reliquidated" },
-        { kind := .duty, who := "Center director", what := "reliquidate entry taking into account refund claim", cond := ["entry otherwise reliquidated from protest/judicial review"], refs := [⟨UsLaw.Cfr.T19.«s10.1011», "", none⟩], quote := "Center director will reliquidate the" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1012», "d", some 3⟩, rules := [{ kind := .power, who := "Center director", what := "deny post-importation refund claim", cond := ["claim untimely, noncompliant, or non-originating"], refs := [⟨UsLaw.Cfr.T19.«s10.1008», "", none⟩, ⟨UsLaw.Cfr.T19.«s10.1011», "", none⟩, ⟨UsLaw.Cfr.T19.«s10.1026», "", none⟩], quote := "Center director may deny a claim" },
-        { kind := .duty, who := "Center director", what := "deny claim in unliquidated entry liquidation and provide notice", cond := ["refund claim denied and entry unliquidated"], quote := "will deny the claim in connection" },
-        { kind := .power, who := "Center director", what := "deny claim without reliquidating liquidated entry", cond := ["refund claim denied and entry liquidated"], quote := "claim may be denied without reliquidation" },
-        { kind := .duty, who := "Center director", what := "provide written or electronic notice of claim denial", cond := ["refund claim denied on liquidated entry"], quote := "Center director will provide notice of" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s10_1013 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s10.1013»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "a", some 0⟩, rules := [{ kind := .definition, who := "Adjusted value", what := "value under Customs Valuation Agreement excluding specified items", refs := [⟨UsLaw.Cfr.T19.«s10.1013», "a/1", some 1⟩, ⟨UsLaw.Cfr.T19.«s10.1013», "a/2", some 2⟩], quote := "“Adjusted value” means the value determined" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "a/1", some 1⟩, rules := [{ kind := .effect, who := "costs, charges, or expenses", what := "excluded from adjusted value", quote := "incurred for transportation, insurance and related" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "a/2", some 2⟩, rules := [{ kind := .effect, who := "packing materials and containers for shipment", what := "excluded from adjusted value", refs := [⟨UsLaw.Cfr.T19.«s10.1013», "m", some 36⟩], quote := "The value of packing materials and" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "b/1", some 4⟩, rules := [{ kind := .definition, who := "Class of motor vehicles", what := "motor vehicles classified under specified subheadings and headings", quote := "Motor vehicles classified under subheading 8701.20" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "b/2", some 5⟩, rules := [{ kind := .definition, who := "Class of motor vehicles", what := "motor vehicles classified under 8701.10 or 8701.30 through 8701.90", quote := "Motor vehicles classified under subheading 8701.10" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "b/3", some 6⟩, rules := [{ kind := .definition, who := "Class of motor vehicles", what := "specified passenger transport or cargo vehicles", quote := "Motor vehicles for the transport of" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "b/4", some 7⟩, rules := [{ kind := .definition, who := "Class of motor vehicles", what := "motor vehicles classified under subheading 8703.21 through 8703.90", quote := "Motor vehicles classified under subheading 8703.21" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "c", some 8⟩, rules := [{ kind := .definition, who := "Exporter", what := "person exporting goods from territory of a Party", quote := "“Exporter” means a person who exports" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "d", some 9⟩, rules := [{ kind := .definition, who := "Fungible goods or materials", what := "goods or materials commercially interchangeable with essentially identical properties", quote := "“Fungible goods or materials” means goods" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "e", some 10⟩, rules := [{ kind := .definition, who := "Generally Accepted Accounting Principles", what := "recognized consensus or authoritative support on accounting in Party territory", quote := "“Generally Accepted Accounting Principles” means the" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "f", some 11⟩, rules := [{ kind := .definition, who := "Good", what := "any merchandise, product, article, or material", quote := "“Good” means any merchandise, product, article" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "g", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "g/1", some 13⟩, rules := [{ kind := .definition, who := "Goods wholly obtained or produced entirely in Party territory", what := "plants and plant products grown and harvested or gathered", quote := "Plants and plant products grown, and" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "g/2", some 14⟩, rules := [{ kind := .definition, who := "Goods wholly obtained or produced entirely in Party territory", what := "live animals born and raised in Party territory", quote := "Live animals born and raised in" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "g/3", some 15⟩, rules := [{ kind := .definition, who := "Goods wholly obtained or produced entirely in Party territory", what := "goods obtained in Party territory from live animals", quote := "Goods obtained in the territory of" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "g/4", some 16⟩, rules := [{ kind := .definition, who := "Goods wholly obtained or produced entirely in Party territory", what := "goods obtained from hunting, trapping, fishing, or aquaculture", quote := "Goods obtained from hunting, trapping, fishing" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "g/5", some 17⟩, rules := [{ kind := .definition, who := "Goods wholly obtained or produced entirely in Party territory", what := "minerals and other natural resources extracted or taken", refs := [⟨UsLaw.Cfr.T19.«s10.1013», "g/1", some 13⟩, ⟨UsLaw.Cfr.T19.«s10.1013», "g/2", some 14⟩, ⟨UsLaw.Cfr.T19.«s10.1013», "g/3", some 15⟩, ⟨UsLaw.Cfr.T19.«s10.1013», "g/4", some 16⟩], quote := "Minerals and other natural resources not" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "g/6", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "g/6/i", some 19⟩, rules := [{ kind := .definition, who := "Goods wholly obtained or produced entirely in Party territory", what := "marine life taken outside Parties by Korean vessel", quote := "A vessel that is registered or" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "g/6/ii", some 20⟩, rules := [{ kind := .definition, who := "Goods wholly obtained or produced entirely in Party territory", what := "marine life taken outside Parties by US documented vessel", quote := "A vessel that is documented under" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "g/7", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "g/7/i", some 22⟩, rules := [{ kind := .definition, who := "Goods wholly obtained or produced entirely in Party territory", what := "goods produced on Korean factory ships from specified marine life", refs := [⟨UsLaw.Cfr.T19.«s10.1013», "g/6", some 18⟩], quote := "Is registered or recorded with Korea" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "g/7/ii", some 23⟩, rules := [{ kind := .definition, who := "Goods wholly obtained or produced entirely in Party territory", what := "goods produced on US factory ships from specified marine life", refs := [⟨UsLaw.Cfr.T19.«s10.1013», "g/6", some 18⟩], quote := "Is a vessel that is documented" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "g/8", some 24⟩, rules := [{ kind := .definition, who := "Goods wholly obtained or produced entirely in Party territory", what := "seabed or subsoil goods taken under Party exploitation rights", quote := "Goods taken by a Party or" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "g/9", some 25⟩, rules := [{ kind := .definition, who := "Goods wholly obtained or produced entirely in Party territory", what := "outer space goods obtained by Party person without non-Party processing", quote := "Goods taken from outer space, provided" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "g/10", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "g/10/i", some 27⟩, rules := [{ kind := .definition, who := "Goods wholly obtained or produced entirely in Party territory", what := "waste and scrap derived from Party manufacturing or processing", quote := "Manufacturing or processing operations in the" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "g/10/ii", some 28⟩, rules := [{ kind := .definition, who := "Goods wholly obtained or produced entirely in Party territory", what := "waste and scrap derived from Party used goods for recovery", quote := "Used goods collected in the territory" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "g/11", some 29⟩, rules := [{ kind := .definition, who := "Goods wholly obtained or produced entirely in Party territory", what := "recovered goods from used goods used for remanufactured goods", quote := "Recovered goods derived in the territory" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "g/12", some 30⟩, rules := [{ kind := .definition, who := "Goods wholly obtained or produced entirely in Party territory", what := "goods produced exclusively from specified goods or their derivatives", refs := [⟨UsLaw.Cfr.T19.«s10.1013», "g/1", some 13⟩, ⟨UsLaw.Cfr.T19.«s10.1013», "g/2", some 14⟩, ⟨UsLaw.Cfr.T19.«s10.1013», "g/3", some 15⟩, ⟨UsLaw.Cfr.T19.«s10.1013», "g/4", some 16⟩, ⟨UsLaw.Cfr.T19.«s10.1013», "g/5", some 17⟩, ⟨UsLaw.Cfr.T19.«s10.1013», "g/6", some 18⟩, ⟨UsLaw.Cfr.T19.«s10.1013», "g/7", some 21⟩, ⟨UsLaw.Cfr.T19.«s10.1013», "g/8", some 24⟩, ⟨UsLaw.Cfr.T19.«s10.1013», "g/9", some 25⟩, ⟨UsLaw.Cfr.T19.«s10.1013», "g/10", some 26⟩], quote := "Goods produced in the territory of" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "h", some 31⟩, rules := [{ kind := .definition, who := "Material", what := "good used in production of another good", quote := "“Material” means a good that is" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "i", some 32⟩, rules := [{ kind := .definition, who := "Model line", what := "group of motor vehicles having same platform or model name", quote := "“Model line” means a group of" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "j", some 33⟩, rules := [{ kind := .definition, who := "Net cost", what := "total cost minus specified excluded costs", quote := "“Net cost” means total cost minus" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "k", some 34⟩, rules := [{ kind := .definition, who := "Non-allowable interest costs", what := "interest costs exceeding 700 basis points above central government rate", amt := "700 basis points", quote := "“Non-allowable interest costs” means interest" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "l", some 35⟩, rules := [{ kind := .definition, who := "Non-originating good or non-originating material", what := "good or material not qualifying as originating", quote := "“Non-originating good” or “non-originating material”" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "m", some 36⟩, rules := [{ kind := .definition, who := "Packing materials and containers for shipment", what := "goods protecting goods in transit excluding retail packaging materials", quote := "“Packing materials and containers for shipment”" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "n", some 37⟩, rules := [{ kind := .definition, who := "Producer", what := "person engaging in production of a good in Party territory", quote := "“Producer” means a person who engages" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "o", some 38⟩, rules := [{ kind := .definition, who := "Production", what := "growing, mining, harvesting, fishing, breeding, raising, trapping, hunting, manufacturing, processing, assembling, disassembling", quote := "“Production” means growing, mining, harvesting" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "p", some 39⟩, rules := [{ kind := .definition, who := "Reasonably allocate", what := "apportion in manner appropriate under Generally Accepted Accounting Principles", quote := "“Reasonably allocate” means to apportion" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "q", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "q/1", some 41⟩, rules := [{ kind := .effect, who := "historical evidence of importer or exporter non-compliance", what := "constitutes reasonable suspicion basis", quote := "Historical evidence of non-compliance with laws" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "q/2", some 42⟩, rules := [{ kind := .effect, who := "historical evidence of non-compliance by mover of goods", what := "constitutes reasonable suspicion basis", quote := "Historical evidence of non-compliance with laws or regulations governing importations by a manufacturer" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "q/3", some 43⟩, rules := [{ kind := .effect, who := "historical evidence of product sector non-compliance", what := "constitutes reasonable suspicion basis", quote := "Historical evidence that some or all" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "q/4", some 44⟩, rules := [{ kind := .effect, who := "agreed sufficient information", what := "constitutes reasonable suspicion basis", quote := "Other information that the requesting Party" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "r", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "r/1", some 46⟩, rules := [{ kind := .effect, who := "disassembly of used goods into individual parts", what := "required to constitute recovered goods", quote := "The disassembly of used goods into" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "r/2", some 47⟩, rules := [{ kind := .effect, who := "cleaning, inspecting, testing, or processing to sound working condition", what := "required to constitute recovered goods", quote := "The cleaning, inspecting, testing, or" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "s", some 48⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "s/1", some 49⟩, rules := [{ kind := .effect, who := "comprised of recovered goods", what := "condition for remanufactured goods", refs := [⟨UsLaw.Cfr.T19.«s10.1013», "r", some 45⟩], quote := "Are entirely or partially comprised of" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "s/2", some 50⟩, rules := [{ kind := .effect, who := "similar life expectancy and warranty", what := "condition for remanufactured goods", quote := "Have a similar life expectancy and" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "t", some 51⟩, rules := [{ kind := .definition, who := "Royalties", what := "consideration payments for intellectual property or designs excluding specified service payments", refs := [⟨UsLaw.Cfr.T19.«s10.1013», "t/1", some 52⟩, ⟨UsLaw.Cfr.T19.«s10.1013», "t/2", some 53⟩], quote := "“Royalties” means payments of any kind" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "t/1", some 52⟩, rules := [{ kind := .effect, who := "personnel training payments", what := "excluded from royalties", quote := "Personnel training, without regard to where" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "t/2", some 53⟩, rules := [{ kind := .effect, who := "engineering, tooling, software design, and similar computer services", what := "excluded from royalties if performed in Party territory", quote := "If performed in the territory of" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "u", some 54⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "u/1", some 55⟩, rules := [{ kind := .effect, who := "advertising, promotion, displays, catalogs, trademark protection, and restocking", what := "constitutes sales promotion, marketing, and after-sales service costs", quote := "Sales and marketing promotion; media advertising" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "u/2", some 56⟩, rules := [{ kind := .effect, who := "incentives and rebates", what := "constitutes sales promotion, marketing, and after-sales service costs", quote := "Sales and marketing incentives; consumer, retailer" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "u/3", some 57⟩, rules := [{ kind := .effect, who := "compensation, benefits, and expenses for sales and service personnel", what := "constitutes sales promotion, marketing, and after-sales service costs", quote := "Salaries and wages, sales commissions, bonuses" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "u/4", some 58⟩, rules := [{ kind := .effect, who := "recruiting and training of sales and after-sales personnel", what := "constitutes sales promotion, marketing, and after-sales service costs", cond := ["separately identified on financial statements or cost accounts"], quote := "Recruiting and training of sales promotion" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "u/5", some 59⟩, rules := [{ kind := .effect, who := "product liability insurance", what := "constitutes sales promotion, marketing, and after-sales service costs", quote := "Product liability insurance;" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "u/6", some 60⟩, rules := [{ kind := .effect, who := "office supplies", what := "constitutes sales promotion, marketing, and after-sales service costs", cond := ["separately identified on financial statements or cost accounts"], quote := "Office supplies for sales promotion, marketing" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "u/7", some 61⟩, rules := [{ kind := .effect, who := "communications expenses", what := "constitutes sales promotion, marketing, and after-sales service costs", cond := ["separately identified on financial statements or cost accounts"], quote := "Telephone, mail and other communications, where" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "u/8", some 62⟩, rules := [{ kind := .effect, who := "rent and depreciation of offices and distribution centers", what := "constitutes sales promotion, marketing, and after-sales service costs", quote := "Rent and depreciation of sales promotion" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "u/9", some 63⟩, rules := [{ kind := .effect, who := "insurance, taxes, utilities, and repair and maintenance", what := "constitutes sales promotion, marketing, and after-sales service costs", cond := ["separately identified on financial statements or cost accounts"], quote := "Property insurance premiums, taxes, cost of" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "u/10", some 64⟩, rules := [{ kind := .effect, who := "payments for warranty repairs", what := "constitutes sales promotion, marketing, and after-sales service costs", quote := "Payments by the producer to other" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "v", some 65⟩, rules := [{ kind := .definition, who := "Self-produced material", what := "originating material produced by producer and used in that good", quote := "“Self-produced material” means an originating" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "w", some 66⟩, rules := [{ kind := .definition, who := "Shipping and packing costs", what := "costs of packing and shipping from direct shipment point", quote := "“Shipping and packing costs” means the" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "x", some 67⟩, rules := [{ kind := .definition, who := "Total cost", what := "all product, period, and other costs excluding profits and profit taxes", quote := "“Total cost” means all product costs" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "y", some 68⟩, rules := [{ kind := .definition, who := "Used", what := "utilized or consumed in the production of goods", quote := "“Used” means utilized or consumed in" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1013», "z", some 69⟩, rules := [{ kind := .definition, who := "Value", what := "value of good or material for calculating customs duties or subpart", quote := "“Value” means the value of a" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69] }
-
-noncomputable def c_s10_1014 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s10.1014»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1014», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1014», "a", some 0⟩, rules := [{ kind := .effect, who := "good", what := "originates under UKFTA", cond := ["wholly obtained or produced entirely in Party territory"], scope := "customs territory of the United States", quote := "wholly obtained or produced entirely in" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1014», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1014», "b/1", some 2⟩, rules := [{ kind := .effect, who := "good", what := "originates under UKFTA", cond := ["produced entirely in Party territory", "non-originating materials undergo tariff shift and meet requirements"], scope := "customs territory of the United States", quote := "Each non-originating material used in the" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1014», "b/2", some 3⟩, rules := [{ kind := .effect, who := "good", what := "originates under UKFTA", cond := ["produced entirely in Party territory", "satisfies regional value content and other requirements"], scope := "customs territory of the United States", quote := "satisfies any applicable regional value content" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1014», "c", some 4⟩, rules := [{ kind := .effect, who := "good", what := "originates under UKFTA", cond := ["produced entirely in Party territory exclusively from originating materials"], scope := "customs territory of the United States", quote := "produced entirely in the territory of one or both of the Parties exclusively" }] }],
+      { loc := ⟨UsLaw.Cfr.T19.«s10.306», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.306», "a", some 0⟩, rules := [{ kind := .effect, who := "goods", what := "considered directly shipped to U.S. from Canada", cond := ["shipped without passage through third country"], quote := "shipped directly from Canada to the United States" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.306», "b", some 1⟩, rules := [{ kind := .effect, who := "goods shipped through third country", what := "considered directly shipped to U.S. from Canada", cond := ["b/1", "b/2", "b/3"], refs := [⟨UsLaw.Cfr.T19.«s10.306», "b/1", some 2⟩, ⟨UsLaw.Cfr.T19.«s10.306», "b/2", some 3⟩, ⟨UsLaw.Cfr.T19.«s10.306», "b/3", some 4⟩], quote := "shipped through the territory of a third country" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.306», "b/1", some 2⟩, rules := [{ kind := .effect, who := "goods", what := "did not enter commerce of any third country", quote := "did not enter the commerce of" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.306», "b/2", some 3⟩, rules := [{ kind := .effect, who := "goods", what := "underwent no operations other than unloading reloading or preservation", quote := "did not undergo any operation other" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.306», "b/3", some 4⟩, rules := [{ kind := .effect, who := "shipping and export documents", what := "show United States as final destination", quote := "show the United States as the" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s10_1015 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s10.1015»,
+noncomputable def c_s10_307 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.307»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1015», "a", some 0⟩, rules := [{ kind := .duty, who := "importer, exporter, or producer", what := "calculate regional value content by build-down or build-up method", exc := ["paragraph (d) applies"], refs := [⟨UsLaw.Cfr.T19.«s10.1015», "b", some 1⟩, ⟨UsLaw.Cfr.T19.«s10.1015», "c", some 2⟩, ⟨UsLaw.Cfr.T19.«s10.1015», "d", some 3⟩], quote := "regional value content of such good must be calculated" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1015», "b", some 1⟩, rules := [{ kind := .procedure, who := "importer, exporter, or producer", what := "calculate RVC under build-down formula RVC = ((AV - VNM)/AV) * 100", refs := [⟨UsLaw.Cfr.T19.«s10.1013», "a", some 0⟩], quote := "RVC = ((AV − VNM)/AV) × 100" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1015», "c", some 2⟩, rules := [{ kind := .procedure, who := "importer, exporter, or producer", what := "calculate RVC under build-up formula RVC = (VOM/AV) * 100", refs := [⟨UsLaw.Cfr.T19.«s10.1013», "a", some 0⟩], quote := "RVC = (VOM/AV) × 100" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1015», "d", some 3⟩, rules := [{ kind := .permission, who := "importer, exporter, or producer", what := "calculate regional value content using net cost method for automotive goods", refs := [⟨UsLaw.Cfr.T19.«s10.1015», "d/i", some 4⟩, ⟨UsLaw.Cfr.T19.«s10.1015», "d/ii", some 5⟩, ⟨UsLaw.Cfr.T19.«s10.1015», "d/iii", some 6⟩], quote := "may be calculated by the importer" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1015», "d/i", some 4⟩, rules := [{ kind := .procedure, who := "importer, exporter, or producer", what := "calculate net cost by subtracting non-allowable costs then allocating net cost", quote := "Calculating the total cost incurred with" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1015», "d/ii", some 5⟩, rules := [{ kind := .procedure, who := "importer, exporter, or producer", what := "calculate net cost by allocating total cost then subtracting non-allowable costs", quote := "reasonably allocating the total cost to" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1015», "d/iii", some 6⟩, rules := [{ kind := .procedure, who := "importer, exporter, or producer", what := "calculate net cost by reasonably allocating costs excluding non-allowable costs", quote := "Reasonably allocating each cost that forms" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1015», "ii", some 7⟩, rules := [{ kind := .permission, who := "importer, exporter, or producer", what := "average motor vehicle amounts over fiscal year using category", refs := [⟨UsLaw.Cfr.T19.«s10.1015», "ii/A", some 8⟩, ⟨UsLaw.Cfr.T19.«s10.1015», "ii/B", some 9⟩, ⟨UsLaw.Cfr.T19.«s10.1015», "ii/C", some 10⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1015», "ii/A", some 8⟩, rules := [{ kind := .effect, who := "motor vehicle category", what := "same model line, same class, and same plant", quote := "The same model line of motor" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1015», "ii/B", some 9⟩, rules := [{ kind := .effect, who := "motor vehicle category", what := "same class and same plant", quote := "The same class of motor vehicles," }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1015», "ii/C", some 10⟩, rules := [{ kind := .effect, who := "motor vehicle category", what := "same model line produced in Party territory", quote := "The same model line of motor vehicles produced" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+      { loc := ⟨UsLaw.Cfr.T19.«s10.307», "a", some 0⟩, rules := [{ kind := .permission, who := "person", what := "claim preference by prefixing symbol CA to subheading", quote := "preference in accordance with the Agreement" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.307», "b", some 1⟩, rules := [{ kind := .effect, who := "unclassified", what := "liquidation at rate otherwise applicable", when := "failure to make a timely claim", refs := [⟨UsLaw.Cfr.T19.«s10.307», "a", some 0⟩], quote := "result in liquidation at the rate" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.307», "c", some 2⟩, rules := [{ kind := .duty, who := "person", what := "base claim on properly completed Exporter's Certificate", refs := [⟨UsLaw.Cfr.T19.«s10.307», "a", some 0⟩], quote := "shall be based on the Exporter's" },
+        { kind := .duty, who := "person", what := "make Exporter's Certificate available and present upon request", refs := [⟨UsLaw.Cfr.T19.«s10.307», "a", some 0⟩], quote := "must be available at the time" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.307», "d", some 3⟩, rules := [{ kind := .duty, who := "exporter", what := "prepare Exporter's Certificate of Origin on Customs Form 353", exc := ["using approved computerized or other format"], refs := [⟨UsLaw.Cfr.T19.«s10.307», "c", some 2⟩], quote := "prepared on Customs Form 353" },
+        { kind := .permission, who := "exporter", what := "use approved computerized or other format", refs := [⟨UsLaw.Cfr.T19.«s10.307», "c", some 2⟩], quote := "exporter may use an approved computerized" },
+        { kind := .duty, who := "exporter", what := "include same information and certification as Form 353", cond := ["using alternative format"], refs := [⟨UsLaw.Cfr.T19.«s10.307», "c", some 2⟩], quote := "Alternative formats must contain the same" },
+        { kind := .permission, who := "exporter", what := "use blanket Exporter's Certificate of Origin", cond := ["able to verify goods qualify"], amt := "<= 12 months", refs := [⟨UsLaw.Cfr.T19.«s10.307», "c", some 2⟩], quote := "blanket Exporter's Certificate of Origin" },
+        { kind := .prohibition, who := "exporter", what := "average costs over blanket certification period", refs := [⟨UsLaw.Cfr.T19.«s10.307», "c", some 2⟩], quote := "does not allow an exporter to" },
+        { kind := .duty, who := "exporter", what := "retain supporting records permitting eligibility review", refs := [⟨UsLaw.Cfr.T19.«s10.308», "", none⟩, ⟨UsLaw.Cfr.T19.«s10.307», "c", some 2⟩], quote := "exporter must retain supporting records" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.307», "e", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.307», "e/1", some 7⟩, rules := [{ kind := .power, who := "Center director", what := "waive Exporter's Certificate of Origin for informal entry", refs := [⟨UsLaw.Cfr.T19.«s10.307», "e/1/i", some 8⟩, ⟨UsLaw.Cfr.T19.«s10.307», "e/1/ii", some 9⟩, ⟨UsLaw.Cfr.T19.«s143.21», "", none⟩, ⟨UsLaw.Cfr.T19.«s143.22», "", none⟩], quote := "Exporter's Certificate of Origin may be" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.307», "e/1/i", some 8⟩, rules := [{ kind := .duty, who := "person", what := "include specified certification statement on invoice or release document", cond := ["commercial goods qualify for informal entry"], refs := [⟨UsLaw.Cfr.T19.«s10.307», "e/1", some 7⟩], quote := "must include the following statement" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.307», "e/1/ii", some 9⟩, rules := [{ kind := .exemption, who := "noncommercial goods importation", what := "exempt from documentation requirements", cond := ["legally marked Made in Canada or proven originating", "no evidence to contrary"], refs := [⟨UsLaw.Cfr.T19.«s10.307», "e/1", some 7⟩], quote := "exempt from documentation requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.307», "e/2", some 10⟩, rules := [{ kind := .power, who := "Center director", what := "waive submission of evidence of direct shipment", cond := ["satisfied goods were imported directly and qualify"], refs := [⟨UsLaw.Cfr.T19.«s10.307», "c", some 2⟩], quote := "Center director may waive the submission" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 6, some 7, some 8, some 9, some 10] }
 
-noncomputable def c_s10_1016 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s10.1016»,
+noncomputable def c_s10_308 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.308»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1016», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1016», "a/1", some 1⟩, rules := [{ kind := .effect, who := "imported material", what := "adjusted value of the material", exc := ["/us/cfr/t19/s10.1024"], refs := [⟨UsLaw.Cfr.T19.«s10.1024», "", none⟩, ⟨UsLaw.Cfr.T19.«s10.1018», "", none⟩], quote := "the adjusted value of the material" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1016», "a/2", some 2⟩, rules := [{ kind := .effect, who := "acquired material", what := "value under Customs Valuation Agreement with reasonable modifications", exc := ["/us/cfr/t19/s10.1024"], refs := [⟨UsLaw.Cfr.T19.«s10.1024», "", none⟩, ⟨UsLaw.Cfr.T19.«s10.1018», "", none⟩], quote := "the value, determined in accordance with" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1016», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1016», "a/3/i", some 4⟩, rules := [{ kind := .effect, who := "self-produced material", what := "costs incurred in production plus normal course profit", exc := ["/us/cfr/t19/s10.1024"], refs := [⟨UsLaw.Cfr.T19.«s10.1024», "", none⟩, ⟨UsLaw.Cfr.T19.«s10.1018», "", none⟩], quote := "All the costs incurred in the production" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1016», "a/3/ii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1016», "b", some 6⟩, rules := [{ kind := .other, who := "producer", what := "examples illustrating application of paragraph (a)(2) principles", refs := [⟨UsLaw.Cfr.T19.«s10.1016», "a/2", some 2⟩], quote := "The following examples illustrate application of" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1016», "c", some 7⟩, rules := [{ kind := .permission, who := "producer", what := "add specified transport expenses to originating material value", refs := [⟨UsLaw.Cfr.T19.«s10.1016», "a", some 0⟩], quote := "may be added to the value" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1016», "c/i", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1016», "c/ii", some 9⟩, rules := [{ kind := .permission, who := "producer", what := "add non-refundable duties, taxes, and brokerage fees", refs := [⟨UsLaw.Cfr.T19.«s10.1016», "a", some 0⟩], quote := "Duties, taxes, and customs brokerage fees" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1016», "c/iii", some 10⟩, rules := [{ kind := .permission, who := "producer", what := "add net waste and spoilage costs", refs := [⟨UsLaw.Cfr.T19.«s10.1016», "a", some 0⟩], quote := "The cost of waste and spoilage" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1016», "i", some 11⟩, rules := [{ kind := .permission, who := "producer", what := "deduct freight, insurance, packing from non-originating material value", refs := [⟨UsLaw.Cfr.T19.«s10.1016», "a", some 0⟩], quote := "The costs of freight" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1016», "ii", some 12⟩, rules := [{ kind := .permission, who := "producer", what := "deduct duties, taxes, waste, or originating material costs", refs := [⟨UsLaw.Cfr.T19.«s10.1016», "a", some 0⟩], quote := "Duties, taxes, and customs brokerage fees" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s10_1017 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s10.1017»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1017», "a", some 0⟩, rules := [{ kind := .effect, who := "originating goods or materials", what := "deemed to originate in territory of incorporating Party", quote := "will be considered to originate in" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1017», "b", some 1⟩, rules := [{ kind := .effect, who := "good", what := "originating good if meeting section 10.1014 and General Note 33", refs := [⟨UsLaw.Cfr.T19.«s10.1014», "", none⟩], quote := "is an originating good if the good" }] }],
+      { loc := ⟨UsLaw.Cfr.T19.«s10.308», "a", some 0⟩, rules := [{ kind := .duty, who := "importer of record", what := "retain exporter's certificate of origin for 5 years", when := "requested by appropriate Customs official", amt := "5 years", refs := [⟨UsLaw.Cfr.T19.«s10.307», "d", some 3⟩], quote := "shall retain the exporter's certificate of" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.308», "b", some 1⟩, rules := [{ kind := .duty, who := "person exporting merchandise to Canada", what := "make, keep, and render exportation records for 5 years", amt := "5 years", quote := "shall make, keep, and render" },
+        { kind := .duty, who := "person exporting merchandise to Canada", what := "submit records directly to requesting official", when := "appropriate Customs official requests submission", refs := [⟨UsLaw.Cfr.T19.«s10.308», "b", some 1⟩], quote := "submitted directly to the requesting official" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s10_1018 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s10.1018»,
+noncomputable def c_s10_309 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.309»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1018», "a", some 0⟩, rules := [{ kind := .effect, who := "non-conforming good", what := "originating good if non-originating materials meet percentage and requirements", exc := ["b", "c"], refs := [⟨UsLaw.Cfr.T19.«s10.1018», "b", some 4⟩, ⟨UsLaw.Cfr.T19.«s10.1018», "c", some 22⟩, ⟨UsLaw.Cfr.T19.«s10.1018», "a/1", some 1⟩, ⟨UsLaw.Cfr.T19.«s10.1018», "a/2", some 2⟩, ⟨UsLaw.Cfr.T19.«s10.1018», "a/3", some 3⟩], quote := "is an originating good if" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1018», "a/1", some 1⟩, rules := [{ kind := .effect, who := "non-originating materials", what := "value does not exceed 10 percent of good adjusted value", amt := "<= 10%", quote := "does not exceed 10 percent of" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1018», "a/2", some 2⟩, rules := [{ kind := .duty, who := "importer", what := "include non-originating materials value in regional value content", quote := "is included in the value of" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1018», "a/3", some 3⟩, rules := [{ kind := .duty, who := "good", what := "meet all other applicable requirements of General Note 33", quote := "meets all other applicable requirements of" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1018», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1018», "b/1", some 5⟩, rules := [{ kind := .exemption, who := "Chapter 3 material", what := "section paragraph (a) does not apply", refs := [⟨UsLaw.Cfr.T19.«s10.1018», "a", some 0⟩], quote := "Paragraph (a) of this section does" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1018», "b/2", some 6⟩, rules := [{ kind := .exemption, who := "Chapter 4 material or dairy preparation", what := "section paragraph (a) does not apply", refs := [⟨UsLaw.Cfr.T19.«s10.1018», "a", some 0⟩], quote := "Paragraph (a) of this section does" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1018», "b/3", some 7⟩, rules := [{ kind := .exemption, who := "non-originating dairy material", what := "section paragraph (a) does not apply to listed goods", refs := [⟨UsLaw.Cfr.T19.«s10.1018», "a", some 0⟩], quote := "which is used in the production" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1018», "b/3/i", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1018», "b/3/ii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1018», "b/3/iii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1018», "b/3/iv", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1018», "b/3/v", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1018», "b/3/vi", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1018», "b/4", some 14⟩, rules := [{ kind := .exemption, who := "Chapter 7 material", what := "section paragraph (a) does not apply to listed goods", refs := [⟨UsLaw.Cfr.T19.«s10.1018», "a", some 0⟩], quote := "Paragraph (a) of this section does" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1018», "b/5", some 15⟩, rules := [{ kind := .exemption, who := "rice material", what := "section paragraph (a) does not apply to listed goods", refs := [⟨UsLaw.Cfr.T19.«s10.1018», "a", some 0⟩], quote := "Paragraph (a) of this section does" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1018», "b/6", some 16⟩, rules := [{ kind := .exemption, who := "citrus material", what := "section paragraph (a) does not apply to listed goods", refs := [⟨UsLaw.Cfr.T19.«s10.1018», "a", some 0⟩], quote := "Paragraph (a) of this section does" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1018», "b/7", some 17⟩, rules := [{ kind := .exemption, who := "peaches, pears, or apricots", what := "section paragraph (a) does not apply to heading 2008", refs := [⟨UsLaw.Cfr.T19.«s10.1018», "a", some 0⟩], quote := "Paragraph (a) of this section does" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1018», "b/8", some 18⟩, rules := [{ kind := .exemption, who := "Chapter 15 material", what := "section paragraph (a) does not apply to listed goods", refs := [⟨UsLaw.Cfr.T19.«s10.1018», "a", some 0⟩], quote := "Paragraph (a) of this section does" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1018», "b/9", some 19⟩, rules := [{ kind := .exemption, who := "heading 1701 material", what := "section paragraph (a) does not apply to headings 1701-1703", refs := [⟨UsLaw.Cfr.T19.«s10.1018», "a", some 0⟩], quote := "Paragraph (a) of this section does" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1018», "b/10", some 20⟩, rules := [{ kind := .exemption, who := "Chapter 17 material", what := "section paragraph (a) does not apply to subheading 1806.10", refs := [⟨UsLaw.Cfr.T19.«s10.1018», "a", some 0⟩], quote := "Paragraph (a) of this section does" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1018», "b/11", some 21⟩, rules := [{ kind := .exemption, who := "agricultural non-originating material", what := "section paragraph (a) does not apply unless different subheading", exc := ["b/1, b/2, b/3, b/4, b/5, b/6, b/7, b/8, b/9, b/10"], refs := [⟨UsLaw.Cfr.T19.«s10.1018», "a", some 0⟩], quote := "unless the non-originating material is provided" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1018», "c", some 22⟩, rules := [{ kind := .effect, who := "textile or apparel good", what := "originating good if non-originating fiber weight is 7 percent or less", exc := ["c/2"], amt := "<= 7%", quote := "will nevertheless be considered to be" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
-
-noncomputable def c_s10_1019 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s10.1019»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1019», "a", some 0⟩, rules := [{ kind := .permission, who := "person", what := "claim origin based on physical segregation or inventory management method", quote := "may base the claim either on" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1019», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1019», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1019», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1019», "a/4", some 4⟩, rules := [{ kind := .definition, who := "inventory management method", what := "averaging, LIFO, FIFO, or GAAP-recognized method", refs := [⟨UsLaw.Cfr.T19.«s10.1019», "a/1", some 1⟩, ⟨UsLaw.Cfr.T19.«s10.1019», "a/2", some 2⟩, ⟨UsLaw.Cfr.T19.«s10.1019», "a/3", some 3⟩], quote := "the term “inventory management method” means" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1019», "b", some 5⟩, rules := [{ kind := .duty, who := "person", what := "use selected inventory management method throughout the fiscal year", refs := [⟨UsLaw.Cfr.T19.«s10.1019», "a", some 0⟩], quote := "must continue to use that method" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s10_1020 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s10.1020»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1020», "a", some 0⟩, rules := [{ kind := .effect, who := "accessories, spare parts, or tools", what := "treated as originating and disregarded for tariff classification change", cond := ["a/1", "a/2"], refs := [⟨UsLaw.Cfr.T19.«s10.1020», "a/1", some 1⟩, ⟨UsLaw.Cfr.T19.«s10.1020», "a/2", some 2⟩], quote := "will be treated as originating goods" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1020», "a/1", some 1⟩, rules := [{ kind := .effect, who := "accessories, spare parts, or tools", what := "classified with and not invoiced separately from the good", quote := "classified with, and not invoiced separately" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1020», "a/2", some 2⟩, rules := [{ kind := .effect, who := "accessories, spare parts, or tools", what := "quantities and value customary for the good", quote := "customary for the good" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1020», "b", some 3⟩, rules := [{ kind := .effect, who := "accessories, spare parts, or tools", what := "value included in regional value content calculation", refs := [⟨UsLaw.Cfr.T19.«s10.1015», "", none⟩], quote := "taken into account as originating or" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s10_1021 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s10.1021»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1021», "", none⟩, rules := [{ kind := .effect, who := "goods put up in sets", what := "not considered originating goods unless meeting origin criteria", exc := ["a", "b"], refs := [⟨UsLaw.Cfr.T19.«s10.1021», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s10.1021», "b", some 1⟩], quote := "will not be considered to be" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1021», "a", some 0⟩, rules := [{ kind := .effect, who := "set", what := "originating if each good in set is originating", quote := "Each of the goods in the" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1021», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1021», "b/1", some 2⟩, rules := [{ kind := .effect, who := "textile or apparel set", what := "originating if non-originating goods do not exceed 10 percent", amt := "<= 10%", quote := "10 percent of the adjusted value" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1021», "b/2", some 3⟩, rules := [{ kind := .effect, who := "non-textile set", what := "originating if non-originating goods do not exceed 15 percent", amt := "<= 15%", quote := "15 percent of the adjusted value" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s10_1022 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s10.1022»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1022», "a", some 0⟩, rules := [{ kind := .effect, who := "retail packaging materials and containers", what := "disregarded in determining tariff classification change", cond := ["classified with the good"], quote := "will be disregarded in determining whether" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1022», "b", some 1⟩, rules := [{ kind := .effect, who := "retail packaging materials and containers", what := "value taken into account for regional value content calculation", cond := ["good subject to RVC"], quote := "value of such packaging materials and" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s10_1023 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s10.1023»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1023», "a", some 0⟩, rules := [{ kind := .effect, who := "packing materials and containers for shipment", what := "disregarded in determining tariff classification change", refs := [⟨UsLaw.Cfr.T19.«s10.1013», "m", some 36⟩], quote := "are to be disregarded in determining" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1023», "b", some 1⟩, rules := [{ kind := .effect, who := "packing materials and containers for shipment", what := "value disregarded in determining regional value content", refs := [⟨UsLaw.Cfr.T19.«s10.1013», "m", some 36⟩], quote := "disregarded in determining the regional value" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s10_1024 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s10.1024»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1024», "", none⟩, rules := [{ kind := .effect, who := "indirect material", what := "disregarded for determining whether a good is originating", refs := [⟨UsLaw.Cfr.T19.«s10.1002», "n", some 16⟩], quote := "will be disregarded for the purpose" }] }],
+      { loc := ⟨UsLaw.Cfr.T19.«s10.309», "", none⟩, rules := [{ kind := .effect, who := "preference evidence", what := "subject to verification deemed necessary by Customs official", quote := "Any evidence of country of origin" },
+        { kind := .power, who := "Center director", what := "refuse to grant preference claim", cond := ["requested information is not provided"], quote := "Center director may refuse to grant" }] }],
     worded := [none] }
 
-noncomputable def c_s10_1025 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s10.1025»,
+noncomputable def c_s10_31 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.31»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1025», "a", some 0⟩, rules := [{ kind := .effect, who := "good", what := "loses originating status if further produced or outside customs control", refs := [⟨UsLaw.Cfr.T19.«s10.1014», "", none⟩, ⟨UsLaw.Cfr.T19.«s10.1025», "a/1", some 1⟩, ⟨UsLaw.Cfr.T19.«s10.1025», "a/2", some 2⟩], quote := "will not be considered an originating" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1025», "a/1", some 1⟩, rules := [{ kind := .effect, who := "good", what := "disqualified if undergoing further production outside territories of Parties", exc := ["unloading, reloading, or preservation operations"], quote := "Undergoes further production or any other" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1025», "a/2", some 2⟩, rules := [{ kind := .effect, who := "good", what := "disqualified if not remaining under customs control in non-Party", quote := "Does not remain under the control" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1025», "b", some 3⟩, rules := [{ kind := .power, who := "CBP", what := "require importer to demonstrate transit conditions were met", refs := [⟨UsLaw.Cfr.T19.«s10.1025», "a", some 0⟩], quote := "may be required to demonstrate, to" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T19.«s10.31», "a/1", some 1⟩, rules := [{ kind := .duty, who := "importer", what := "enter temporary articles on Form 3461 or 7533", exc := ["covered by A.T.A. or TECRO/AIT carnet"], refs := [⟨UsLaw.Cfr.T19.«s142.3», "", none⟩], quote := "shall be made on Customs Form" },
+        { kind := .permission, who := "importer", what := "use informal entry form", cond := ["s10.36 or s10.36a applies", "aggregate value not over $250"], refs := [⟨UsLaw.Cfr.T19.«s10.31», "a/1", some 1⟩, ⟨UsLaw.Cfr.T19.«s10.36», "", none⟩, ⟨UsLaw.Cfr.T19.«s10.36a», "", none⟩], quote := "may be used" },
+        { kind := .duty, who := "importer", what := "file entry summary Form 7501", cond := ["entry made on Form 3461 or 7533"], when := "within 10 days after entry", quote := "shall be filed within 10 days" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.31», "a/2", some 2⟩, rules := [{ kind := .effect, who := "Form 7501 or electronic equivalent", what := "serves as both entry and entry summary", cond := ["filed at time of entry"], quote := "shall serve as both the entry" },
+        { kind := .exemption, who := "importer", what := "need not file Form 3461 or 7533", cond := ["Form 7501 filed at time of entry"], quote := "shall not be required" },
+        { kind := .duty, who := "importer", what := "file Form 7501 in original only", exc := ["entry under subheading 9813.00.05 HTSUS"], quote := "shall be in original only" },
+        { kind := .duty, who := "importer", what := "file duplicate copy of Form 7501", cond := ["entry under subheading 9813.00.05 HTSUS"], quote := "which require a duplicate copy" },
+        { kind := .effect, who := "carnet importation voucher", what := "serves as entry", cond := ["articles entered under carnet"], quote := "shall serve as the entry" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.31», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.31», "a/3/i", some 4⟩, rules := [{ kind := .duty, who := "importer", what := "include claimed HTSUS subheading number in entry summary", quote := "The HTSUS subheading number under which" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.31», "a/3/ii", some 5⟩, rules := [{ kind := .duty, who := "importer", what := "include detailed statement of intended use in entry summary", quote := "A statement of the use to" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.31», "a/3/iii", some 6⟩, rules := [{ kind := .duty, who := "importer", what := "include declaration articles not for other use or sale", quote := "A declaration that the articles are" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.31», "b", some 7⟩, rules := [{ kind := .power, who := "port director", what := "admit nonresident vehicle or craft for contest without entry", cond := ["satisfied as to identity and good faith"], quote := "may admit a vehicle or craft" },
+        { kind := .duty, who := "port director", what := "take formal entry and bond", cond := ["vehicle likely to remain beyond 90 days"], quote := "formal entry and bond shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.31», "c", some 8⟩, rules := [{ kind := .duty, who := "CBP", what := "accept entry and exportation security at any presented port", cond := ["importer desires stay beyond 90 days"], quote := "shall be accepted at any port" },
+        { kind := .effect, who := "allowed stay period", what := "computed from date of original arrival in United States", quote := "shall be computed from the date" },
+        { kind := .effect, who := "estimated duties for bond", what := "estimated duties required if entered for consumption at arrival", refs := [⟨UsLaw.Cfr.T19.«s10.31», "f", some 11⟩], quote := "shall be the estimated duties which" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.31», "d", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.31», "e", some 10⟩, rules := [{ kind := .duty, who := "importer", what := "describe each article in detail in entry or invoice", quote := "Describe each article in detail" },
+        { kind := .duty, who := "importer", what := "set forth value of each article in entry", quote := "set forth the value of each" },
+        { kind := .duty, who := "importer", what := "set forth distinguishing marks or numbers on entry", quote := "set forth any marks or numbers" },
+        { kind := .duty, who := "importer", what := "show registration, engine or motor, and body numbers", cond := ["vehicle, aircraft, or boat under 9813.00.05"], refs := [⟨UsLaw.Cfr.T19.«s10.36a», "", none⟩], quote := "shall also be shown on the" },
+        { kind := .duty, who := "Customs officer", what := "examine imported articles occasionally or when warranted", quote := "Examination of the imported articles shall" },
+        { kind := .prohibition, who := "Customs officer", what := "examine for purpose of appraisement or appraise articles", quote := "No examination for the purpose of" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.31», "f", some 11⟩, rules := [{ kind := .duty, who := "importer", what := "give bond on Form 301 for double duties", exc := ["exceptions apply", "Center director requires larger amount"], refs := [⟨UsLaw.Cfr.T19.«s113.62», "", none⟩], quote := "a bond shall be given on" },
+        { kind := .duty, who := "importer", what := "give bond equal to 110 percent of duties", cond := ["entered under 9813.00.20, 9813.00.25, or 9813.00.50"], amt := "110%", quote := "shall be in an amount equal" },
+        { kind := .permission, who := "importer", what := "file carnet in lieu of Form 301 bond", quote := "may be filed in lieu of" },
+        { kind := .permission, who := "CBP", what := "accept cash deposit in bond amount in lieu of sureties", quote := "Cash deposits in the amount of" },
+        { kind := .duty, who := "importer", what := "give modified bond without surety or cash deposit", cond := ["entered without formal entry", "bond less than $25"], amt := "<$25", refs := [⟨UsLaw.Cfr.T19.«s10.36», "", none⟩, ⟨UsLaw.Cfr.T19.«s10.36a», "", none⟩], quote := "shall be without surety or cash" },
+        { kind := .exemption, who := "originating good from listed country", what := "exempt from bond or security requirement", cond := ["entered by national or resident of listed country"], quote := "no bond or other security will" },
+        { kind := .duty, who := "national of Canada or Mexico", what := "provide bond without surety for 110 percent of duties", cond := ["non-originating display or sports article"], amt := "110%", quote := "shall be without surety or cash" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.31», "g", some 12⟩, rules := [{ kind := .permission, who := "importer", what := "claim free entry under Chapter 98 Subchapter XIII", cond := ["previously entered under other law", "unreleased or inadvertent"], quote := "Claim for free entry under Chapter" },
+        { kind := .effect, who := "stay period under bond", what := "computed from date of importation", cond := ["entry amended to free entry"], quote := "shall be computed from the date" },
+        { kind := .permission, who := "importer", what := "claim free entry within reasonable time for informal mail", quote := "such a claim may be made" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.31», "h", some 13⟩, rules := [{ kind := .permission, who := "CBP", what := "release articles to importer", when := "after entry and bond accepted", quote := "articles may be released to the" },
+        { kind := .prohibition, who := "CBP", what := "liquidate temporary importation entry", quote := "The entry shall not be liquidated" },
+        { kind := .duty, who := "TIB importer", what := "file consumption entry or pay liquidated damages", cond := ["9813.00.05 good exported to Canada or Mexico"], refs := [⟨UsLaw.Cfr.T19.«s181.53», "", none⟩, ⟨UsLaw.Cfr.T19.«s182.53», "", none⟩], quote := "may be required to file an" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 
-noncomputable def c_s10_1026 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s10.1026»,
+noncomputable def c_s10_310 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.310»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1026», "a", some 0⟩, rules := [{ kind := .power, who := "Center director", what := "verify claims and deny preferential tariff treatment upon deficiency", refs := [⟨UsLaw.Cfr.T19.«s10.1003», "b", some 3⟩, ⟨UsLaw.Cfr.T19.«s10.1011», "", none⟩, ⟨UsLaw.Cfr.T19.«s10.1026», "a/1", some 1⟩, ⟨UsLaw.Cfr.T19.«s10.1026», "a/2", some 2⟩, ⟨UsLaw.Cfr.T19.«s10.1026», "a/3", some 3⟩, ⟨UsLaw.Cfr.T19.«s10.1026», "a/4", some 4⟩], quote := "may deny the claim for preferential" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1026», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "CBP", what := "verify claim via written requests for information", quote := "Written requests for information from the" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1026», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "CBP", what := "verify claim via written questionnaires", quote := "Written questionnaires to the importer, exporter" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1026», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "CBP", what := "verify claim via premises visits in Korea", quote := "Visits to the premises of the" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1026», "a/4", some 4⟩, rules := [{ kind := .procedure, who := "CBP", what := "verify claim via other agreed procedures", quote := "Such other procedures to which the" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1026», "b", some 5⟩, rules := [{ kind := .duty, who := "CBP", what := "apply Generally Accepted Accounting Principles of country of production", quote := "CBP will apply and accept the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+      { loc := ⟨UsLaw.Cfr.T19.«s10.310», "a", some 0⟩, rules := [{ kind := .permission, who := "manufacturer", what := "elect to average value-content calculation over 12-month financial year", amt := "12 months", refs := [⟨UsLaw.Cfr.T19.«s10.310», "b", some 1⟩, ⟨UsLaw.Cfr.T19.«s10.311», "", none⟩], quote := "manufacturer may elect to average" },
+        { kind := .duty, who := "manufacturer", what := "declare election to average before importing vehicles", refs := [⟨UsLaw.Cfr.T19.«s10.310», "b", some 1⟩, ⟨UsLaw.Cfr.T19.«s10.311», "", none⟩], quote := "declare its election to average before" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.310», "b", some 1⟩, rules := [{ kind := .effect, who := "election to average", what := "binding at first entry for entire period", refs := [⟨UsLaw.Cfr.T19.«s10.310», "a", some 0⟩], quote := "binding at the time of the" },
+        { kind := .effect, who := "vehicle entries", what := "subject to liquidation at duty rate otherwise applying", cond := ["annual report fails to verify originating", "manufacturer fails to comply with reporting"], refs := [⟨UsLaw.Cfr.T19.«s10.310», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s10.311», "", none⟩], quote := "subject to liquidation in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.310», "c", some 2⟩, rules := [{ kind := .permission, who := "importer of vehicles", what := "base preference claim on copy of declaration of election", refs := [⟨UsLaw.Cfr.T19.«s10.310», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s10.307», "c", some 2⟩], quote := "claim for preference based on a" }] }],
+    worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s10_1027 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s10.1027»,
+noncomputable def c_s10_311 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.311»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1027», "a", some 0⟩, rules := [{ kind := .power, who := "CBP", what := "request Republic of Korea conduct verification", quote := "CBP may request that the government" },
-        { kind := .power, who := "CBP", what := "take appropriate action including suspending liquidation", cond := ["verification being conducted", "directed by President"], refs := [⟨UsLaw.Cfr.T19.«s10.1027», "a", some 0⟩], quote := "CBP, if directed by the President" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1027», "a/i", some 1⟩, rules := [{ kind := .power, who := "CBP", what := "deny preferential tariff treatment to good", cond := ["negative determination or unresolved after 12 months", "directed by President", "insufficient or incorrect information"], when := "within 12 months after request", refs := [⟨UsLaw.Cfr.T19.«s10.1027», "a", some 0⟩], quote := "Denying the application of preferential tariff" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1027», "a/ii", some 2⟩, rules := [{ kind := .power, who := "CBP", what := "deny entry to textile or apparel good", cond := ["negative determination or unresolved after 12 months", "directed by President", "insufficient or incorrect information"], when := "within 12 months after request", refs := [⟨UsLaw.Cfr.T19.«s10.1027», "a", some 0⟩], quote := "Denying entry to the textile or" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1027», "b", some 3⟩, rules := [{ kind := .power, who := "CBP", what := "request Republic of Korea conduct verification", cond := ["reasonable suspicion of unlawful activity"], quote := "CBP may request that the government" },
-        { kind := .power, who := "CBP", what := "take appropriate action including suspending liquidation", cond := ["verification being conducted", "directed by President"], refs := [⟨UsLaw.Cfr.T19.«s10.1027», "b", some 3⟩], quote := "CBP, if directed by the President" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1027», "b/i", some 4⟩, rules := [{ kind := .power, who := "CBP", what := "deny preferential tariff treatment to goods", cond := ["negative determination or unresolved after 12 months", "directed by President", "insufficient or incorrect information"], when := "within 12 months after request", refs := [⟨UsLaw.Cfr.T19.«s10.1027», "b", some 3⟩], quote := "Denying the application of preferential tariff" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1027», "b/ii", some 5⟩, rules := [{ kind := .power, who := "CBP", what := "deny entry to textile or apparel goods", cond := ["negative determination or unresolved after 12 months", "directed by President", "insufficient or incorrect information"], when := "within 12 months after request", refs := [⟨UsLaw.Cfr.T19.«s10.1027», "b", some 3⟩], quote := "Denying entry to any textile or" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1027», "c", some 6⟩, rules := [{ kind := .permission, who := "U.S. officials", what := "undertake or assist in verification visits in Korea", scope := "territory of Korea", quote := "U.S. officials may undertake or assist" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1027», "d", some 7⟩, rules := [{ kind := .power, who := "CBP", what := "deny preferential tariff treatment or deny entry", cond := ["enterprise does not consent to verification"], quote := "CBP may deny preferential tariff treatment" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1027», "e", some 8⟩, rules := [{ kind := .duty, who := "CBP", what := "notify government of Republic of Korea", when := "before taking action under (a) or (b)", refs := [⟨UsLaw.Cfr.T19.«s10.1027», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s10.1027», "b", some 3⟩], quote := "CBP will notify the government of" },
-        { kind := .power, who := "CBP", what := "continue appropriate action under paragraph (a) or (b) | until: receives sufficient information", refs := [⟨UsLaw.Cfr.T19.«s10.1027», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s10.1027», "b", some 3⟩], quote := "CBP may continue to take appropriate" },
-        { kind := .power, who := "CBP", what := "make public identity of person engaged in circumvention", quote := "CBP may make public the identity" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s10_1028 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s10.1028»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1028», "", none⟩, rules := [{ kind := .duty, who := "CBP", what := "issue written negative origin determination to importer", cond := ["CBP determines claim should be denied"], refs := [⟨UsLaw.Cfr.T19.«s10.1028», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s10.1028», "b", some 1⟩, ⟨UsLaw.Cfr.T19.«s10.1028», "c", some 2⟩], quote := "it will issue a determination in" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1028», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1028», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1028», "c", some 2⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T19.«s10.311», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.311», "a", some 0⟩, rules := [{ kind := .duty, who := "manufacturer electing to average", what := "submit CBP Form 355 to Regulatory Audit Detroit", refs := [⟨UsLaw.Cfr.T19.«s10.311», "", none⟩], quote := "submitted by the manufacturer to the" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.311», "b", some 1⟩, rules := [{ kind := .duty, who := "manufacturer electing to average", what := "submit CBP Form 356 quarterly report within 30 days", when := "within 30 days after quarter end", refs := [⟨UsLaw.Cfr.T19.«s10.311», "", none⟩], quote := "submit the information required on the" },
+        { kind := .permission, who := "manufacturer electing to average", what := "submit quarterly report in approved alternative format", refs := [⟨UsLaw.Cfr.T19.«s10.311», "", none⟩], quote := "may submit the information required on" },
+        { kind := .duty, who := "manufacturer electing to average", what := "include same information as CBP Form 356", cond := ["alternative format used"], refs := [⟨UsLaw.Cfr.T19.«s10.311», "", none⟩], quote := "Alternative formats must contain the same" },
+        { kind := .duty, who := "manufacturer electing to average", what := "submit negative quarterly reports", refs := [⟨UsLaw.Cfr.T19.«s10.311», "", none⟩], quote := "Negative quarterly reports are required" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.311», "c", some 2⟩, rules := [{ kind := .duty, who := "manufacturer electing to average", what := "submit CBP Form 357 annual report within 90 days", when := "within 90 days of financial year end", refs := [⟨UsLaw.Cfr.T19.«s10.311», "", none⟩, ⟨UsLaw.Cfr.T19.«s10.311», "a", some 0⟩], quote := "submitted to the U.S. Customs" },
+        { kind := .permission, who := "manufacturer electing to average", what := "submit annual report in approved alternative format", refs := [⟨UsLaw.Cfr.T19.«s10.311», "", none⟩], quote := "manufacturer may submit the information required" },
+        { kind := .duty, who := "manufacturer electing to average", what := "include same information as CBP Form 357", cond := ["alternative format used"], refs := [⟨UsLaw.Cfr.T19.«s10.311», "", none⟩], quote := "Alternative formats must contain the same" }] }],
     worded := [none, some 0, some 1, some 2] }
 
-noncomputable def c_s10_1029 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s10.1029»,
+noncomputable def c_s10_33 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.33»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1029», "", none⟩, rules := [{ kind := .power, who := "CBP", what := "suspend preferential tariff treatment under UKFTA to entries | until: CBP determines representations conform", cond := ["pattern of false or unsupported representations"], quote := "CBP may suspend preferential tariff treatment" }] }],
+      { loc := ⟨UsLaw.Cfr.T19.«s10.33», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.33», "a", some 0⟩, rules := [{ kind := .permission, who := "CBP", what := "classify theatrical animals as theatrical properties", cond := ["imported for theaters or menageries"], scope := "HTSUS 9817.00.98", quote := "may be classified as theatrical properties" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.33», "b", some 1⟩, rules := [{ kind := .definition, who := "theatrical scenery, properties and apparel", what := "theatrical scenery, properties, and apparel excluding motion-picture films", scope := "HTSUS 9817.00.98", refs := [⟨UsLaw.Cfr.T19.«s10.68», "", none⟩], quote := "shall not be construed to include" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s10_35 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.35»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s10.35», "a", some 0⟩, rules := [{ kind := .prohibition, who := "importer", what := "remove wearing apparel models from establishment for copying or use", scope := "HTSUS 9813.00.10", quote := "shall not be removed from the" },
+        { kind := .prohibition, who := "person other than importer or employee", what := "use wearing apparel models in establishment for copying", scope := "HTSUS 9813.00.10", quote := "nor be used in the importer's" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.35», "b", some 1⟩, rules := [{ kind := .duty, who := "importer", what := "state material, color, lining, and trimming on invoice", scope := "HTSUS 9813.00.10, 9813.00.25", quote := "Invoices covering models of women's wearing" },
+        { kind := .duty, who := "importer", what := "state trimming application and total garment value on invoice", scope := "HTSUS 9813.00.10, 9813.00.25", quote := "Invoices shall also contain a statement" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s10_36 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.36»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s10.36», "a", some 0⟩, rules := [{ kind := .permission, who := "commercial traveler or nonresident", what := "enter samples or professional equipment on baggage declaration", scope := "HTSUS 9813.00.20, 9813.00.50", refs := [⟨UsLaw.Cfr.T19.«s10.31», "c", some 8⟩], quote := "may be entered on the importer's" },
+        { kind := .power, who := "inspector", what := "examine and determine bond amount for baggage declaration entry", quote := "The examination may be made by" },
+        { kind := .duty, who := "commercial traveler", what := "furnish special Customs invoice or descriptive list", cond := ["samples exceed $500 in value"], amt := ">$500", quote := "special Customs invoice or a descriptive" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.36», "b", some 1⟩, rules := [{ kind := .permission, who := "examining officer", what := "certify and return entry and list copy to manager", cond := ["side trips to contiguous country contemplated"], scope := "HTSUS 9817.00.98", quote := "may be certified by the examining" },
+        { kind := .procedure, who := "theatrical exhibition manager", what := "cancel bond by exporting effects before expiration of stay", refs := [⟨UsLaw.Cfr.T19.«s10.38», "", none⟩], quote := "Cancellation of the bond shall be" },
+        { kind := .power, who := "Headquarters, U.S. Customs and Border Protection", what := "accord similar side-trip treatment to other Chapter 98 articles", quote := "Similar treatment may be accorded articles" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.36», "c", some 2⟩, rules := [{ kind := .permission, who := "examining officer", what := "certify and return baggage declaration and list to traveler", cond := ["side trips to contiguous country contemplated"], quote := "may be certified by the examining" },
+        { kind := .procedure, who := "commercial traveler", what := "cancel bond by exporting samples before expiration of stay", refs := [⟨UsLaw.Cfr.T19.«s10.38», "", none⟩], quote := "Cancellation of the bond shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.36», "d", some 3⟩, rules := [{ kind := .prohibition, who := "CBP", what := "accord baggage declaration clearance under bond without surety", cond := ["failed to comply with bond through fraud"], quote := "shall not be accorded to a" },
+        { kind := .duty, who := "noncompliant traveler or nonresident", what := "file formal entry with bond supported by surety", scope := "HTSUS 9813.00.20, 9813.00.50", quote := "shall be required to file a" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s10_36a : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.36a»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s10.36a», "a", some 0⟩, rules := [{ kind := .permission, who := "vehicle, boat, or aircraft operator", what := "enter repair article on baggage declaration", scope := "HTSUS 9813.00.05", refs := [⟨UsLaw.Cfr.T19.«s10.31», "f", some 11⟩, ⟨UsLaw.Cfr.T19.«s10.36a», "d", some 3⟩], quote := "may be entered on the operator's" },
+        { kind := .permission, who := "towing or transporting vehicle operator", what := "make entry for transported vehicle, aircraft, or boat", quote := "operator of the towing or transporting" },
+        { kind := .effect, who := "bond supporting entry", what := "without surety or cash deposit", exc := ["two or more entered at once", "prior noncompliance"], refs := [⟨UsLaw.Cfr.T19.«s10.31», "f", some 11⟩, ⟨UsLaw.Cfr.T19.«s10.36a», "d", some 3⟩], quote := "shall be without surety or cash" },
+        { kind := .power, who := "inspector", what := "examine to determine bond amount", quote := "examination may be made by an" },
+        { kind := .prohibition, who := "importer", what := "use baggage declaration privilege", cond := ["two or more vehicles, boats, or aircraft entered"], scope := "HTSUS 9813.00.05", quote := "privilege accorded by this paragraph shall" },
+        { kind := .duty, who := "importer", what := "file formal entry with bond supported by surety", cond := ["two or more vehicles, boats, or aircraft entered"], scope := "HTSUS 9813.00.05", quote := "importer must file a formal entry" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.36a», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "identify article and include s10.31(a) and (e) data", refs := [⟨UsLaw.Cfr.T19.«s10.31», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s10.31», "e", some 10⟩], quote := "must include the data prescribed in" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.36a», "c", some 2⟩, rules := [{ kind := .procedure, who := "importer", what := "export repair article in accordance with s10.38", refs := [⟨UsLaw.Cfr.T19.«s10.38», "", none⟩], quote := "Exportation shall be effected in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.36a», "d", some 3⟩, rules := [{ kind := .prohibition, who := "CBP", what := "grant baggage declaration clearance under bond without surety", cond := ["operator failed to comply with prior bond"], quote := "shall not be granted to an" },
+        { kind := .duty, who := "noncompliant individual", what := "file formal entry with bond supported by surety", scope := "HTSUS 9813.00.05", quote := "shall be required to file a" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s10_37 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.37»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s10.37», "", none⟩, rules := [{ kind := .permission, who := "Center director", what := "extend allowed stay period for up to two 1-year periods", exc := ["exported or destroyed", "liquidated damages assessed"], quote := "may be extended for not more" },
+        { kind := .duty, who := "applicant", what := "submit written application on Form 3173", quote := "upon written application on CBP form" },
+        { kind := .duty, who := "CBP", what := "refer untimely extension request to Commercial and Trade Facilitation Division", quote := "Any untimely request for an extension" },
+        { kind := .duty, who := "CBP", what := "refer excess relief request to Border Security and Trade Compliance Division", quote := "Any request for relief from a" },
+        { kind := .prohibition, who := "CBP", what := "grant extension of carnet validity period", quote := "No extension of the period for" }] }],
     worded := [none] }
 
-noncomputable def c_s10_1030 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s10.1030»,
+noncomputable def c_s10_38 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.38»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1030», "", none⟩, rules := [{ kind := .effect, who := "penalties for customs violations", what := "apply to UKFTA violations", exc := ["otherwise provided in this subpart"], quote := "all criminal, civil, or administrative penalties" }] }],
+      { loc := ⟨UsLaw.Cfr.T19.«s10.38», "a", some 0⟩, rules := [{ kind := .permission, who := "exporter", what := "export entered articles at port of entry or another port", quote := "may be exported at the port" },
+        { kind := .duty, who := "exporter", what := "file duplicate Form 3495 in advance of exportation", quote := "An application on Customs Form 3495" },
+        { kind := .duty, who := "port director", what := "notify applicant on Form 3495 where articles sent", cond := ["examination and identification warranted"], quote := "applicant shall be notified on a" },
+        { kind := .duty, who := "exporter", what := "file reexportation voucher and present carnet for certification", cond := ["carnet used for entry"], quote := "reexportation voucher of the carnet shall" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.38», "b", some 1⟩, rules := [{ kind := .duty, who := "parties in interest", what := "pay all delivery, cording, sealing, and transfer expenses", quote := "All expenses in connection with the" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.38», "c", some 2⟩, rules := [{ kind := .duty, who := "exporter", what := "file Form 3495 in triplicate with certified entry or invoice", cond := ["exportation at port other than entry port"], quote := "application on Customs Form 3495 shall" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.38», "d", some 3⟩, rules := [{ kind := .duty, who := "exporter", what := "forward goods under transportation and exportation entry", cond := ["examined at one port and exported from another"], quote := "shall be forwarded to the port" },
+        { kind := .duty, who := "exporter", what := "file Form 3495 in triplicate", cond := ["examined at one port and exported from another"], quote := "Customs Form 3495 shall be" },
+        { kind := .prohibition, who := "CBP", what := "examine carnet articles elsewhere than port of export", cond := ["entered under carnet"], quote := "Articles entered under a carnet shall" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.38», "e", some 4⟩, rules := [{ kind := .duty, who := "exporter", what := "mail package under Customs supervision after examination", cond := ["exported by mail or parcel post"], quote := "must be mailed under Customs supervision" },
+        { kind := .duty, who := "exporter", what := "endorse and sign waiver of right to withdraw from mails", cond := ["exported by mail or parcel post"], quote := "Waiver of the right to withdraw" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.38», "f", some 5⟩, rules := [{ kind := .duty, who := "port director", what := "cause fact of exportation to be verified by Enforcement", refs := [⟨UsLaw.Cfr.T19.«s18.7», "", none⟩, ⟨UsLaw.Cfr.T19.«s191.61», "", none⟩], quote := "port directors shall cause the fact" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.38», "g", some 6⟩, rules := [{ kind := .effect, who := "exportation requirement", what := "suspended for duration of seizure", cond := ["samples or tools seized other than by private suit"], scope := "HTSUS 9813.00.20, 9813.00.50", quote := "requirement of exportation shall be suspended" },
+        { kind := .duty, who := "exporter", what := "export articles promptly after release from seizure", quote := "The articles shall be exported promptly" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s10_39 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.39»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s10.39», "a", some 0⟩, rules := [{ kind := .permission, who := "Customs", what := "cancel charges against bonds", refs := [⟨UsLaw.Cfr.T19.«s113.55», "", none⟩], quote := "may be canceled in the manner" },
+        { kind := .effect, who := "completed reexportation counterfoil", what := "establishes that articles covered by carnet were exported", quote := "establishes that the articles covered" },
+        { kind := .prohibition, who := "Customs", what := "bring claim against guaranteeing association for failure to export", exc := ["under provisions of 114.26"], refs := [⟨UsLaw.Cfr.T19.«s114.26», "", none⟩], quote := "no claim shall be brought against" },
+        { kind := .prohibition, who := "Customs", what := "cancel bond charge for destroyed subheading 9813.00.30 articles", exc := ["certificate submitted and Center director satisfied"], quote := "bond charge shall not be canceled" },
+        { kind := .prohibition, who := "Customs", what := "cancel bond upon proof of destruction", exc := ["provided in paragraph c or destroyed under supervision"], refs := [⟨UsLaw.Cfr.T19.«s10.39», "c", some 2⟩, ⟨UsLaw.Cfr.T19.«s158.43», "", none⟩], quote := "shall not be canceled upon proof" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.39», "b", some 1⟩, rules := [{ kind := .permission, who := "Customs", what := "cancel bond upon certificate of lading", cond := ["exportation at other than port of entry"], quote := "bond may be canceled upon the" },
+        { kind := .power, who := "Center director", what := "require production of landing certificate", quote := "Center director may require the production" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.39», "c", some 2⟩, rules := [{ kind := .duty, who := "importer", what := "petition for relief from bond liability", cond := ["articles destroyed by casualty within bond period"], refs := [⟨UsLaw.Cfr.T19.«s10.39», "c", some 2⟩], quote := "petition for relief from liability under" },
+        { kind := .duty, who := "importer", what := "accompany petition with statement of destruction circumstances", quote := "petition shall be accompanied by a" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.39», "d/1", some 4⟩, rules := [{ kind := .duty, who := "Fines, Penalties, and Forfeitures Officer", what := "make written demand for double estimated duties", cond := ["article not exported or destroyed within period"], exc := ["different amount prescribed by 10.31(f)"], amt := "double estimated duties", refs := [⟨UsLaw.Cfr.T19.«s10.31», "f", some 11⟩], quote := "shall make a demand in writing" },
+        { kind := .duty, who := "Fines, Penalties, and Forfeitures Officer", what := "include statement that petition for relief may be filed", quote := "demand shall include a statement that" },
+        { kind := .definition, who := "estimated duties", what := "includes merchandise processing fees applicable to entry", scope := "/us/cfr/t19/s10.39", quote := "estimated duties shall include any merchandise" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.39», "d/2", some 5⟩, rules := [{ kind := .duty, who := "port director", what := "make written demand for liquidated damages", cond := ["carnet articles not exported or destroyed in period"], when := "promptly after expiration of period", amt := "110 percent of estimated duties", quote := "port director shall promptly after expiration" },
+        { kind := .right, who := "guaranteeing association", what := "furnish proof within 6 months from claim date", amt := "6 months", quote := "guaranteeing association shall have a period" },
+        { kind := .duty, who := "guaranteeing association", what := "pay liquidated damages", cond := ["proof not furnished within 6 months"], when := "forthwith", quote := "guaranteeing association shall forthwith pay" },
+        { kind := .effect, who := "payment", what := "must be refunded if proof furnished within 3 months", when := "within 3 months from payment", quote := "payment shall be refunded if the" },
+        { kind := .prohibition, who := "Customs", what := "make claim against guaranteeing association under carnet", when := "more than 1 year after validity", quote := "No claim for payment under a" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.39», "d/3", some 6⟩, rules := [{ kind := .effect, who := "Customs custody", what := "demand liquidated damages on merchandise not returned", amt := "double estimated duties; 110 percent for specified items", quote := "liquidated damages in an amount equal" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.39», "e", some 7⟩, rules := [{ kind := .power, who := "Fines, Penalties, and Forfeitures Officer", what := "cancel liability for liquidated damages", cond := ["proper entry and no intent to defraud"], quote := "may cancel the liability for the" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.39», "e/1", some 8⟩, rules := [{ kind := .power, who := "Fines, Penalties, and Forfeitures Officer", what := "cancel liquidated damages without collection", cond := ["evidence shows entitlement to free entry as returned"], refs := [⟨UsLaw.Cfr.T19.«s10.39», "e", some 7⟩], quote := "without the collection of liquidated damages" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.39», "e/2", some 9⟩, rules := [{ kind := .power, who := "Fines, Penalties, and Forfeitures Officer", what := "cancel liquidated damages upon lesser payment or without collection", cond := ["exported or destroyed late under Customs supervision"], refs := [⟨UsLaw.Cfr.T19.«s10.39», "e", some 7⟩], quote := "upon the payment of such lesser" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.39», "e/3", some 10⟩, rules := [{ kind := .power, who := "Fines, Penalties, and Forfeitures Officer", what := "cancel liquidated damages upon lesser payment or without collection", cond := ["timely exported or destroyed without supervision with evidence"], refs := [⟨UsLaw.Cfr.T19.«s10.39», "e", some 7⟩], quote := "upon the payment of such lesser" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.39», "e/4", some 11⟩, rules := [{ kind := .power, who := "Fines, Penalties, and Forfeitures Officer", what := "cancel liquidated damages upon payment of ordinary duties", cond := ["amount determined less than full bond amount"], amt := "double duty or 110 percent", refs := [⟨UsLaw.Cfr.T19.«s10.39», "e", some 7⟩, ⟨UsLaw.Cfr.T19.«s10.31», "f", some 11⟩], quote := "Upon the payment of an amount" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.39», "f", some 12⟩, rules := [{ kind := .permission, who := "importer", what := "notify Customs in writing of anticipatory breach", when := "before bond period has expired", quote := "importer may indicate to Customs in" },
+        { kind := .duty, who := "importer", what := "pay full liquidated damages at notification of breach", when := "at time of written notification", quote := "importer shall pay to Customs the" },
+        { kind := .effect, who := "entry", what := "will be closed upon payment", when := "at written notification of breach", quote := "entry will be closed" },
+        { kind := .duty, who := "importer", what := "notify surety in writing of breach and payment", quote := "importer shall notify the surety in" },
+        { kind := .effect, who := "importer", what := "waives right to receive notice of claim", refs := [⟨UsLaw.Cfr.T19.«s172.1», "a", some 0⟩], quote := "importer waives his right to receive" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.39», "g", some 13⟩, rules := [{ kind := .duty, who := "Customs", what := "transmit original and supplemental petitions to Headquarters", cond := ["supplemental petition submitted"], quote := "original and the supplemental petitions shall" }] }],
+    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s10_4 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s10.4», "", none⟩, rules := [{ kind := .duty, who := "importer", what := "erase internal-revenue brands or marks under supervision", when := "before delivery from Customs custody", quote := "must be erased at the importer's expense" }] }],
     worded := [none] }
 
-noncomputable def c_s10_1031 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s10.1031»,
+noncomputable def c_s10_40 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.40»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1031», "", none⟩, rules := [{ kind := .exemption, who := "importer making corrected claim", what := "exempt from penalties under 19 U.S.C. 1592", cond := ["promptly and voluntarily made"], refs := [⟨UsLaw.Usc.T19.«s1592», "", none⟩, ⟨UsLaw.Cfr.T19.«s10.1003», "c", some 4⟩], quote := "will not be subject to civil" }] }],
+      { loc := ⟨UsLaw.Cfr.T19.«s10.40», "a", some 0⟩, rules := [{ kind := .duty, who := "Customs", what := "refund cash deposit to person in whose name entry made", cond := ["cash deposit made in lieu of surety"], when := "upon exportation in compliance with 10.38", refs := [⟨UsLaw.Cfr.T19.«s10.38», "", none⟩], quote := "shall be refunded to the person" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.40», "b", some 1⟩, rules := [{ kind := .duty, who := "Center director", what := "notify importer cash deposit will be transferred to regular account", cond := ["article not timely exported or destroyed"], exc := ["relief application filed within 60 days"], amt := "60 days", quote := "Center director shall notify the importer" },
+        { kind := .duty, who := "Customs", what := "defer transfer of cash deposit pending decision", cond := ["application for relief is timely filed"], quote := "transfer of the cash deposit to" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s10_401 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.401»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s10.401», "", none⟩, rules := [{ kind := .purpose, who := "unclassified", what := "implements duty preference and customs provisions under US-CFTA", quote := "subpart implements the duty preference and" }] }],
     worded := [none] }
 
-noncomputable def c_s10_1032 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s10.1032»,
+noncomputable def c_s10_402 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.402»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s10.1032», "", none⟩, rules := [{ kind := .exemption, who := "exporter or producer in United States", what := "exempt from penalties under 19 U.S.C. 1592", cond := ["promptly and voluntarily provides written notification"], refs := [⟨UsLaw.Usc.T19.«s1592», "", none⟩, ⟨UsLaw.Cfr.T19.«s10.1009», "b", some 1⟩], quote := "will not be imposed on an" }] }],
+      { loc := ⟨UsLaw.Cfr.T19.«s10.402», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.402», "a", some 0⟩, rules := [{ kind := .definition, who := "Certification", what := "certification under US-CFTA article 4.13 of qualifying good", quote := "certification established under article 4.13" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.402», "b", some 1⟩, rules := [{ kind := .definition, who := "Claim of origin", what := "claim that textile or apparel good is originating", quote := "claim that a textile or apparel" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.402», "c", some 2⟩, rules := [{ kind := .definition, who := "Claim for preferential tariff treatment", what := "claim that good is entitled to US-CFTA rate and MPF exemption", quote := "entitled to the duty rate applicable" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.402», "d", some 3⟩, rules := [{ kind := .definition, who := "Customs authority", what := "competent authority responsible for customs administration under Party law", quote := "competent authority that is responsible under" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.402», "e", some 4⟩, rules := [{ kind := .definition, who := "Customs Valuation Agreement", what := "WTO Agreement on Implementation of Article VII of GATT 1994", quote := "Agreement on Implementation of Article VII" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.402», "f", some 5⟩, rules := [{ kind := .definition, who := "Days", what := "calendar days", quote := "calendar days" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.402», "g", some 6⟩, rules := [{ kind := .definition, who := "Customs duty", what := "customs duty and charges on importation, excluding specific exceptions", refs := [⟨UsLaw.Cfr.T19.«s10.402», "g/1", some 7⟩, ⟨UsLaw.Cfr.T19.«s10.402», "g/2", some 8⟩, ⟨UsLaw.Cfr.T19.«s10.402», "g/3", some 9⟩], quote := "includes any customs or import duty" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.402», "g/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.402», "g/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.402», "g/3", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.402», "h", some 10⟩, rules := [{ kind := .definition, who := "Enterprise", what := "entity constituted or organized under applicable law", quote := "any entity constituted or organized under" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.402», "i", some 11⟩, rules := [{ kind := .definition, who := "GATT 1994", what := "General Agreement on Tariffs and Trade 1994", quote := "General Agreement on Tariffs and Trade" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.402», "j", some 12⟩, rules := [{ kind := .definition, who := "Goods", what := "domestic products under GATT 1994 or as agreed", quote := "domestic products as these are understood" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.402», "k", some 13⟩, rules := [{ kind := .definition, who := "Harmonized System (HS)", what := "Harmonized Commodity Description and Coding System as adopted by Parties", quote := "Harmonized Commodity Description and Coding System" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.402», "l", some 14⟩, rules := [{ kind := .definition, who := "Heading", what := "first four digits in HS tariff classification number", amt := "4 digits", quote := "first four digits in the tariff" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.402», "m", some 15⟩, rules := [{ kind := .definition, who := "HTSUS", what := "Harmonized Tariff Schedule of the United States promulgated by USITC", quote := "Harmonized Tariff Schedule of the United" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.402», "n", some 16⟩, rules := [{ kind := .definition, who := "Identical goods", what := "goods same in all respects relevant to rule of origin", quote := "same in all respects relevant to" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.402», "o", some 17⟩, rules := [{ kind := .definition, who := "Indirect material", what := "good used in production or maintenance not physically incorporated", refs := [⟨UsLaw.Cfr.T19.«s10.402», "o/1", some 18⟩, ⟨UsLaw.Cfr.T19.«s10.402», "o/2", some 19⟩, ⟨UsLaw.Cfr.T19.«s10.402», "o/3", some 20⟩, ⟨UsLaw.Cfr.T19.«s10.402», "o/4", some 21⟩, ⟨UsLaw.Cfr.T19.«s10.402», "o/5", some 22⟩, ⟨UsLaw.Cfr.T19.«s10.402», "o/6", some 23⟩, ⟨UsLaw.Cfr.T19.«s10.402», "o/7", some 24⟩, ⟨UsLaw.Cfr.T19.«s10.402», "o/8", some 25⟩], quote := "good used in the production, testing" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.402», "o/1", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.402», "o/2", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.402», "o/3", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.402», "o/4", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.402», "o/5", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.402», "o/6", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.402», "o/7", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.402», "o/8", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.402», "p", some 26⟩, rules := [{ kind := .definition, who := "Originating", what := "qualifying under US-CFTA Chapter Four rules of origin", quote := "qualifying under the rules of origin" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.402», "q", some 27⟩, rules := [{ kind := .definition, who := "Party", what := "the United States or the Republic of Chile", quote := "United States or the Republic of" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.402», "r", some 28⟩, rules := [{ kind := .definition, who := "Person", what := "a natural person or an enterprise", refs := [⟨UsLaw.Cfr.T19.«s10.402», "h", some 10⟩], quote := "natural person or an enterprise" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.402», "s", some 29⟩, rules := [{ kind := .definition, who := "Preferential tariff treatment", what := "duty rate applicable under US-CFTA and MPF exemption", quote := "duty rate applicable to an originating" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.402», "t", some 30⟩, rules := [{ kind := .definition, who := "Subheading", what := "first six digits in HS tariff classification number", amt := "6 digits", quote := "first six digits in the tariff" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.402», "u", some 31⟩, rules := [{ kind := .definition, who := "Tariff preference level", what := "quantitative limit for non-originating textiles receiving preferential treatment", refs := [⟨UsLaw.Cfr.T19.«s10.421», "", none⟩], quote := "quantitative limit for certain non-originating" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.402», "v", some 32⟩, rules := [{ kind := .definition, who := "Textile or apparel good", what := "good listed in WTO Agreement on Textiles and Clothing Annex", quote := "listed in the Annex to the" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.402», "w", some 33⟩, rules := [{ kind := .definition, who := "Territory", what := "territory of Chile or the United States", refs := [⟨UsLaw.Cfr.T19.«s10.402», "w/1", some 34⟩, ⟨UsLaw.Cfr.T19.«s10.402», "w/2", some 35⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.402», "w/1", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.402», "w/2", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.402», "w/2/i", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.402», "w/2/ii", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.402», "w/2/iii", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.402», "x", some 39⟩, rules := [{ kind := .definition, who := "WTO Agreement", what := "Marrakesh Agreement Establishing the World Trade Organization of April 15, 1994", quote := "Marrakesh Agreement Establishing the World" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39] }
+
+noncomputable def c_s10_41 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.41»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41», "a", some 0⟩, rules := [{ kind := .effect, who := "international traffic vehicles", what := "subject to treatment provided in part 123", quote := "shall be subject to the treatment" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41», "c", some 2⟩, rules := [{ kind := .effect, who := "foreign-owned aircraft", what := "subject to treatment provided in part 122", exc := ["entered under 10.31, 10.183, or paragraph d"], refs := [⟨UsLaw.Cfr.T19.«s10.31», "", none⟩, ⟨UsLaw.Cfr.T19.«s10.183», "", none⟩, ⟨UsLaw.Cfr.T19.«s10.41», "d", some 3⟩], quote := "shall be subject to the treatment" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41», "d", some 3⟩, rules := [{ kind := .effect, who := "domestic-transit foreign vehicle or vessel", what := "subject to treatment as importation of merchandise", exc := ["provided at listed sections"], refs := [⟨UsLaw.Cfr.T19.«s123.12», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s123.12», "b", some 3⟩, ⟨UsLaw.Cfr.T19.«s123.14», "c", some 2⟩, ⟨UsLaw.Cfr.T19.«s141.4», "b/4", some 5⟩], quote := "is subject to treatment as an" },
+        { kind := .duty, who := "importer", what := "make regular entry for vehicle, aircraft, or boat", exc := ["provided at listed sections"], refs := [⟨UsLaw.Cfr.T19.«s123.12», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s123.12», "b", some 3⟩, ⟨UsLaw.Cfr.T19.«s123.14», "c", some 2⟩, ⟨UsLaw.Cfr.T19.«s141.4», "b/4", some 5⟩], quote := "regular entry for such vehicle, aircraft" },
+        { kind := .penalty, who := "user", what := "liabilities under section 592 of Tariff Act", cond := ["vehicle used without proper entry made"], refs := [⟨UsLaw.Usc.T19.«s1592», "", none⟩], quote := "liabilities being incurred under section 592" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41», "f", some 5⟩, rules := [{ kind := .permission, who := "person", what := "place high-seas cable repair material in specially bonded tanks", cond := ["requiring storage in special tanks"], quote := "may be placed in tanks specially" },
+        { kind := .permission, who := "person", what := "withdraw high-seas cable material without duty or time limit", quote := "withdrawn therefrom for high-seas installation without" },
+        { kind := .exemption, who := "non-landed territorial-water international cables", what := "admitted without entry or payment of duty", quote := "shall be admitted without entry or" },
+        { kind := .exemption, who := "landed territorial-water international cables", what := "portion from water entry to land support duty-free", scope := "between entry to waters and land support", quote := "first point of support on land" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s10_410 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.410»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s10.410», "a", some 0⟩, rules := [{ kind := .duty, who := "U.S. importer", what := "make written declaration by prefixing CL to HTSUS subheading", when := "claiming preferential tariff treatment under US-CFTA", quote := "U.S. importer must make a" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.410», "b", some 1⟩, rules := [{ kind := .duty, who := "U.S. importer", what := "make corrected declaration and pay duties within 30 days", when := "within 30 calendar days after error discovery", amt := "30 days", refs := [⟨UsLaw.Cfr.T19.«s10.410», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s10.482», "", none⟩, ⟨UsLaw.Cfr.T19.«s10.483», "", none⟩], quote := "importer must, within 30 calendar" },
+        { kind := .procedure, who := "U.S. importer", what := "submit corrected declaration to original filing CBP office", refs := [⟨UsLaw.Cfr.T19.«s10.410», "a", some 0⟩], quote := "effected by submission of a letter" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s10_411 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.411»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s10.411», "a", some 0⟩, rules := [{ kind := .duty, who := "importer claiming preferential tariff treatment", what := "submit certification of origin or other information upon request", when := "at request of Center director", refs := [⟨UsLaw.Cfr.T19.«s10.411», "a/1", some 1⟩, ⟨UsLaw.Cfr.T19.«s10.411», "a/2", some 2⟩, ⟨UsLaw.Cfr.T19.«s10.411», "b", some 9⟩, ⟨UsLaw.Cfr.T19.«s10.411», "c", some 10⟩, ⟨UsLaw.Cfr.T19.«s10.411», "d", some 13⟩], quote := "importer who claims preferential tariff treatment" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.411», "a/1", some 1⟩, rules := [{ kind := .permission, who := "importer", what := "submit certification without prescribed format electronically or in writing", refs := [⟨UsLaw.Cfr.T19.«s10.411», "a", some 0⟩], quote := "Need not be in a prescribed" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.411», "a/2", some 2⟩, rules := [{ kind := .duty, who := "importer", what := "include required identifying, descriptive, and origin information", refs := [⟨UsLaw.Cfr.T19.«s10.411», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s10.411», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T19.«s10.411», "a/2/ii", some 4⟩, ⟨UsLaw.Cfr.T19.«s10.411», "a/2/iii", some 5⟩, ⟨UsLaw.Cfr.T19.«s10.411», "a/2/iv", some 6⟩, ⟨UsLaw.Cfr.T19.«s10.411», "a/2/v", some 7⟩, ⟨UsLaw.Cfr.T19.«s10.411», "a/2/vi", some 8⟩], quote := "Must include the following information" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.411», "a/2/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.411», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.411», "a/2/iii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.411», "a/2/iv", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.411», "a/2/v", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.411», "a/2/vi", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.411», "b", some 9⟩, rules := [{ kind := .duty, who := "importer", what := "include specified certification statement in substantially prescribed form", refs := [⟨UsLaw.Cfr.T19.«s10.411», "a", some 0⟩], quote := "must include a statement, in substantially" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.411», "c", some 10⟩, rules := [{ kind := .duty, who := "importer", what := "have certification signed and dated by responsible official or agent", refs := [⟨UsLaw.Cfr.T19.«s10.411», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s10.411», "c/1", some 11⟩, ⟨UsLaw.Cfr.T19.«s10.411», "c/2", some 12⟩], quote := "must be signed and dated by" },
+        { kind := .duty, who := "importer", what := "include signer's legal name and address on certification", refs := [⟨UsLaw.Cfr.T19.«s10.411», "a", some 0⟩], quote := "must include the legal name and" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.411», "c/1", some 11⟩, rules := [{ kind := .permission, who := "non-producer signer", what := "sign certification based on producer's certification", refs := [⟨UsLaw.Cfr.T19.«s10.411», "c", some 10⟩], quote := "certification that the good qualifies as" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.411», "c/2", some 12⟩, rules := [{ kind := .permission, who := "non-producer signer", what := "sign certification based on knowledge good qualifies", refs := [⟨UsLaw.Cfr.T19.«s10.411», "c", some 10⟩], quote := "Knowledge of the exporter or importer" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.411», "d", some 13⟩, rules := [{ kind := .duty, who := "importer", what := "complete certification in English or Spanish", refs := [⟨UsLaw.Cfr.T19.«s10.411», "a", some 0⟩], quote := "completed either in the English or" },
+        { kind := .duty, who := "importer", what := "provide written English translation upon request", cond := ["certification completed in Spanish"], when := "upon request of Center director", refs := [⟨UsLaw.Cfr.T19.«s10.411», "a", some 0⟩], quote := "provide to the Center director, upon" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.411», "e", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.411», "e/1", some 15⟩, rules := [{ kind := .permission, who := "importer", what := "apply certification to single importation", refs := [⟨UsLaw.Cfr.T19.«s10.411», "a", some 0⟩], quote := "single importation of a good into" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.411», "e/2", some 16⟩, rules := [{ kind := .permission, who := "importer", what := "apply certification to multiple importations across specified blanket period", amt := "<= 12 months", refs := [⟨UsLaw.Cfr.T19.«s10.411», "a", some 0⟩], quote := "Multiple importations of identical goods into" },
+        { kind := .duty, who := "importer", what := "specify blanket period in mm/dd/yyyy format on certification", cond := ["multiple shipments of identical goods"], refs := [⟨UsLaw.Cfr.T19.«s10.411», "e/2", some 16⟩], quote := "must specify the blanket period in" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.411», "f", some 17⟩, rules := [{ kind := .effect, who := "certification", what := "preference criterion must be selected from criteria A, B, or C", refs := [⟨UsLaw.Cfr.T19.«s10.411», "a/2/vi", some 8⟩, ⟨UsLaw.Cfr.T19.«s10.411», "f/1", some 18⟩, ⟨UsLaw.Cfr.T19.«s10.411», "f/2", some 19⟩, ⟨UsLaw.Cfr.T19.«s10.411», "f/3", some 22⟩], quote := "preference criterion to be included on" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.411», "f/1", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.411», "f/2", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.411», "f/2/i", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.411», "f/2/ii", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.411», "f/3", some 22⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
+
+noncomputable def c_s10_412 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.412»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s10.412», "a", some 0⟩, rules := [{ kind := .duty, who := "importer", what := "be responsible for truthfulness of declaration and submitted information", refs := [⟨UsLaw.Cfr.T19.«s10.410», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s10.411», "a", some 0⟩], quote := "is responsible for the truthfulness of" },
+        { kind := .duty, who := "CBP", what := "allow direct submission of confidential or sensitive information", quote := "CBP will allow for the direct" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.412», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.412», "b/1", some 2⟩, rules := [{ kind := .duty, who := "importer", what := "maintain records explaining origin conclusion and meeting origin rules", cond := ["making claim for preferential treatment"], refs := [⟨UsLaw.Cfr.T19.«s10.410», "", none⟩, ⟨UsLaw.Cfr.T19.«s10.411», "", none⟩], quote := "Must have records that explain how" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.412», "b/2", some 3⟩, rules := [{ kind := .duty, who := "importer", what := "demonstrate transshipment conditions were met if shipped through intermediate country", cond := ["required", "shipped through intermediate country"], refs := [⟨UsLaw.Cfr.T19.«s10.463», "", none⟩], quote := "May be required to demonstrate that" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.412», "c", some 4⟩, rules := [{ kind := .effect, who := "importer responsibility", what := "remains unaffected by relying on exporter or producer information", refs := [⟨UsLaw.Cfr.T19.«s10.412», "a", some 0⟩], quote := "will not relieve the importer of" },
+        { kind := .exemption, who := "US importer", what := "not subject to penalties for making corrected declaration voluntarily", cond := ["voluntarily makes a corrected declaration"], refs := [⟨UsLaw.Cfr.T19.«s10.481», "", none⟩], quote := "will not be subject to penalties" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s10_413 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.413»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s10.413», "", none⟩, rules := [{ kind := .effect, who := "certification", what := "accepted by CBP as valid for four years from signature", when := "four years from signature date", refs := [⟨UsLaw.Cfr.T19.«s10.411», "", none⟩], quote := "will be accepted by CBP as" },
+        { kind := .right, who := "importer", what := "receive at least five business days to submit corrected certification", cond := ["certification is illegible, defective, or incomplete"], when := "not less than 5 business days", refs := [⟨UsLaw.Cfr.T19.«s10.411», "", none⟩], quote := "will be given a period of" }] }],
     worded := [none] }
+
+noncomputable def c_s10_414 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.414»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s10.414», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.414», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "importer", what := "not required to submit certification for non-commercial importation", exc := ["exception under paragraph (b) applies"], refs := [⟨UsLaw.Cfr.T19.«s10.414», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s10.414», "b", some 3⟩, ⟨UsLaw.Cfr.T19.«s10.411», "a", some 0⟩], quote := "not be required to submit a" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.414», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "importer", what := "not required to submit certification for commercial importation value <= $2,500", exc := ["exception under paragraph (b) applies"], amt := "<= U.S. $2,500", refs := [⟨UsLaw.Cfr.T19.«s10.414», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s10.414», "b", some 3⟩, ⟨UsLaw.Cfr.T19.«s10.411», "a", some 0⟩], quote := "not be required to submit a" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.414», "b", some 3⟩, rules := [{ kind := .duty, who := "Center director", what := "notify importer in writing to submit certification or origin information", cond := ["importation planned to evade US-CFTA preference rules"], refs := [⟨UsLaw.Cfr.T19.«s10.414», "a", some 0⟩], quote := "will notify the importer in writing" },
+        { kind := .duty, who := "importer", what := "submit certification or information within 30 calendar days from notice", when := "within 30 calendar days from notice", quote := "must submit such a certification or" },
+        { kind := .penalty, who := "importer", what := "denial of claim for preferential tariff treatment", cond := ["failure to timely submit certification or information"], quote := "result in denial of the claim" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s10_415 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.415»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s10.415», "a", some 0⟩, rules := [{ kind := .duty, who := "importer", what := "maintain certification and origin records for five years after importation", when := "for five years after importation date", refs := [⟨UsLaw.Cfr.T19.«s10.415», "a/1", some 1⟩, ⟨UsLaw.Cfr.T19.«s10.415», "a/2", some 2⟩, ⟨UsLaw.Cfr.T19.«s10.415», "a/3", some 3⟩], quote := "must maintain, for five years after" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.415», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.415», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.415», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.415», "b", some 4⟩, rules := [{ kind := .duty, who := "importer", what := "maintain records as provided in § 163.5", refs := [⟨UsLaw.Cfr.T19.«s10.415», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s163.5», "", none⟩], quote := "must be maintained by importers as" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s10_416 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.416»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s10.416», "a", some 0⟩, rules := [{ kind := .power, who := "Center director", what := "deny preferential tariff treatment to imported good for noncompliance", cond := ["importer fails to comply with subpart requirements"], refs := [⟨UsLaw.Cfr.T19.«s10.411», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s10.413», "", none⟩], quote := "may deny preferential tariff treatment to" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.416», "b", some 1⟩, rules := [{ kind := .power, who := "Center director", what := "deny preferential tariff treatment if transshipment documents not provided", cond := ["transshipped and requested documents not provided"], refs := [⟨UsLaw.Cfr.T19.«s10.463», "", none⟩], quote := "may deny preferential tariff treatment to" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s10_41a : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.41a»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41a», "a/1", some 1⟩, rules := [{ kind := .effect, who := "specified articles", what := "designated as instruments of international traffic", quote := "designated as “instruments of international traffic”" },
+        { kind := .power, who := "Commissioner of Customs", what := "designate additional articles as instruments", quote := "authorized to designate as instruments" },
+        { kind := .permission, who := "applicant", what := "release instruments without entry or duty", refs := [⟨UsLaw.Cfr.T19.«s10.41a», "", none⟩], quote := "released without entry or the payment" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41a», "a/2", some 2⟩, rules := [{ kind := .permission, who := "person making entry", what := "enter foreign container repair components duty-free", cond := ["files required declaration", "Center director satisfied with declared intention"], quote := "entered or withdrawn from warehouse" },
+        { kind := .duty, who := "Center director", what := "be satisfied importer had declared intention", quote := "Center director must be satisfied that" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41a», "a/3", some 3⟩, rules := [{ kind := .definition, who := "instruments of international traffic", what := "normal accessories and equipment imported with container", quote := "“instruments of international traffic” includes" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41a», "b", some 4⟩, rules := [{ kind := .exemption, who := "person responsible", what := "container reexportation not required after authenticated accident", cond := ["subjected to duties", "or abandoned or destroyed under supervision"], refs := [⟨UsLaw.Cfr.T19.«s158.43», "c", some 2⟩], quote := "reexportation of a container, as defined" },
+        { kind := .duty, who := "person responsible", what := "pay import duties on salvaged parts", quote := "Any salvaged parts and materials shall" },
+        { kind := .duty, who := "person responsible", what := "pay duties on replaced non-reexported parts", exc := ["abandoned free or destroyed under supervision"], quote := "Replaced parts which are not reexported" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41a», "c", some 5⟩, rules := [{ kind := .procedure, who := "applicant", what := "file bond on Customs Form 301", refs := [⟨UsLaw.Cfr.T19.«s113.66», "", none⟩], quote := "filed a bond on Customs Form" },
+        { kind := .procedure, who := "applicant", what := "file release application at specified ports", quote := "required application may be filed at" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41a», "c/1", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "submit evidence current bond on file elsewhere", cond := ["application filed before approval established"], quote := "applicant must submit with the application" },
+        { kind := .duty, who := "Customs officer", what := "obtain evidence current bond on file elsewhere", cond := ["application filed before approval established", "applicant did not submit"], quote := "Customs officer to whom the application" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41a», "c/2", some 7⟩, rules := [{ kind := .exemption, who := "applicant", what := "certified copy of bond not required", cond := ["application filed after approval established"], quote := "certified copy of that bond need" },
+        { kind := .duty, who := "appropriate Customs officer", what := "release instruments upon determining approval established", cond := ["bond not subsequently discontinued"], refs := [⟨UsLaw.Cfr.T19.«s10.41a», "a", some 0⟩], quote := "instruments of international traffic will be" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41a», "c/3", some 8⟩, rules := [{ kind := .duty, who := "appropriate Customs officer", what := "determine whether bond approval established upon request", quote := "will determine whether or not the" },
+        { kind := .duty, who := "Customs officer", what := "advise applicant of required evidence", cond := ["bond approval has not been established"], quote := "Customs officer with whom the application" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41a», "d", some 9⟩, rules := [{ kind := .effect, who := "instrument", what := "subject to entry and duties", cond := ["foreign or improved US origin diverted"], quote := "becomes subject to entry and the" },
+        { kind := .exemption, who := "instrument of US origin", what := "not subject to entry or duty", cond := ["not increased in value or improved"], quote := "shall not be subject to entry" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41a», "e", some 10⟩, rules := [{ kind := .duty, who := "applicant for release", what := "promptly notify port director of abandonment/diversion", refs := [⟨UsLaw.Cfr.T19.«s10.41a», "a/1", some 1⟩, ⟨UsLaw.Cfr.T19.«s10.41a», "b", some 4⟩, ⟨UsLaw.Cfr.T19.«s10.41a», "d", some 9⟩], quote := "shall promptly notify a director of" },
+        { kind := .duty, who := "applicant for release", what := "file consumption entry and pay duties", cond := ["instrument diverted or withdrawn"], refs := [⟨UsLaw.Cfr.T19.«s10.41a», "a/1", some 1⟩, ⟨UsLaw.Cfr.T19.«s10.41a», "d", some 9⟩], quote := "shall file with CBP, either at" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41a», "f/1", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41a», "f/1/i", some 13⟩, rules := [{ kind := .permission, who := "user", what := "pick up/deliver loads while en route", cond := ["incidental to international traffic"], exc := ["j", "/us/cfr/t19/s10.41a/g/1, /us/cfr/t19/s10.41a/g/2, /us/cfr/t19/s10.41a/g/3"], quote := "Picking up and delivering loads at" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41a», "f/1/ii", some 14⟩, rules := [{ kind := .permission, who := "user", what := "pick up/deliver loads to export/departure", cond := ["incidental to international traffic"], exc := ["j", "/us/cfr/t19/s10.41a/g/1, /us/cfr/t19/s10.41a/g/2, /us/cfr/t19/s10.41a/g/3"], quote := "Picking up and delivering loads at" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41a», "f/2", some 15⟩, rules := [{ kind := .effect, who := "point-to-point uses", what := "not unpermitted diversion or withdrawal", refs := [⟨UsLaw.Cfr.T19.«s10.41a», "f/1/i", some 13⟩, ⟨UsLaw.Cfr.T19.«s10.41a», "f/1/ii", some 14⟩], quote := "Neither use as enumerated in paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41a», "g/1", some 17⟩, rules := [{ kind := .effect, who := "container", what := "deemed in international traffic", cond := ["container exits US within 365 days"], exc := ["j"], quote := "deemed to remain in international traffic" },
+        { kind := .effect, who := "container from Canada or Mexico", what := "deemed in international traffic beyond 365 days", cond := ["CBP grants extension", "exits before extension expires"], exc := ["j"], refs := [⟨UsLaw.Cfr.T19.«s10.41a», "a/1", some 1⟩], quote := "deemed to remain in international traffic beyond" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41a», "g/1/i", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41a», "g/1/ii", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41a», "g/2", some 20⟩, rules := [{ kind := .duty, who := "applicant for release", what := "keep records of international container movements", refs := [⟨UsLaw.Cfr.T19.«s10.41a», "a/1", some 1⟩], quote := "responsible for keeping and maintaining such" },
+        { kind := .duty, who := "applicant for release", what := "make movement records available for inspection", quote := "records shall be made available for" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41a», "g/3", some 21⟩, rules := [{ kind := .effect, who := "container", what := "considered removed from international traffic", cond := ["not exiting within 365 days/extension"], refs := [⟨UsLaw.Cfr.T19.«s10.41a», "g/1", some 17⟩], quote := "considered to have been removed from" },
+        { kind := .duty, who := "importer of record", what := "make entry for consumption", cond := ["container removed from international traffic"], when := "within 10 business days after month", quote := "entry for consumption must be made" },
+        { kind := .permission, who := "importer of record", what := "list multiple containers on one entry", cond := ["removed in the same month"], quote := "containers considered removed from international traffic" },
+        { kind := .duty, who := "importer of record", what := "complete entry using reasonable care", refs := [⟨UsLaw.Usc.T19.«s1484», "a/1/B", some 3⟩], quote := "importer of record is required, using" },
+        { kind := .duty, who := "importer of record", what := "use container value determined under valuation statute", refs := [⟨UsLaw.Usc.T19.«s1401a», "", none⟩], quote := "importer of record must use the" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41a», "h", some 22⟩, rules := [{ kind := .penalty, who := "applicant", what := "liquidated damages equal to domestic value", cond := ["failure to report or enter promptly"], refs := [⟨UsLaw.Usc.T19.«s1606», "", none⟩], quote := "liable for the payment of liquidated" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41a», "i", some 23⟩, rules := [{ kind := .exemption, who := "returned instrument", what := "foreign repairs not subject to entry/duty", refs := [⟨UsLaw.Cfr.T19.«s10.41a», "a", some 0⟩], quote := "any repairs which may have been" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41a», "j", some 24⟩, rules := [{ kind := .effect, who := "designated instruments", what := "subject to United States coastwise laws", refs := [⟨UsLaw.Cfr.T19.«s4.93», "", none⟩], quote := "subject to the application of the" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
+
+noncomputable def c_s10_41b : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.41b»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41b», "a", some 0⟩, rules := [{ kind := .permission, who := "person responsible", what := "release holders and containers without entry/duty", refs := [⟨UsLaw.Cfr.T19.«s10.41b», "", none⟩], quote := "released without entry or the payment" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41b», "b", some 1⟩, rules := [{ kind := .exemption, who := "shipping devices from Canada or Mexico", what := "serial numbering or marking not required", cond := ["port director approves", "transported in containers"], quote := "need not be serially numbered or" },
+        { kind := .duty, who := "person responsible", what := "include specified notation on manifest", cond := ["shipping devices exempt from marking"], refs := [⟨UsLaw.Cfr.T19.«s10.41b», "b", some 1⟩], quote := "following or similar notation shall appear" },
+        { kind := .duty, who := "importer", what := "accompany wood shipping devices with document", cond := ["required by USDA APHIS"], refs := [⟨UsLaw.Cfr.T7.«s319.40-3», "", none⟩], quote := "must be accompanied by an importer" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41b», "b/1", some 2⟩, rules := [{ kind := .permission, who := "importer or agent", what := "apply to port director for marking/entry exemption", quote := "may apply to a port director" },
+        { kind := .procedure, who := "applicant", what := "file application in only one port", quote := "Application may be filed in only" },
+        { kind := .duty, who := "applicant", what := "include information enumerated in paragraph (b)(2)", refs := [⟨UsLaw.Cfr.T19.«s10.41b», "b/2", some 3⟩], quote := "must contain the information enumerated in" },
+        { kind := .duty, who := "applicant", what := "tender and pay due duty cumulatively", when := "at time specified in approved application", quote := "Any duty which may be due" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41b», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41b», "b/2/i", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "describe covered devices, classification, origin, duty", quote := "Describe the types of shipping devices" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41b», "b/2/ii", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "identify intended arrival/departure ports and conveyances", quote := "Identify the intended ports where it" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41b», "b/2/iii", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "describe proposed accounting and reporting program", quote := "Describe the applicant's proposed program for" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41b», "b/2/iv", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "identify reporting and duty payment periods", amt := "payment period <= 90 days", quote := "Identify the reporting period (which shall" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41b», "b/2/v", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "describe inventory control and recordkeeping", quote := "Describe the type of inventory control" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41b», "b/2/vi", some 9⟩, rules := [{ kind := .duty, who := "applicant", what := "provide US location where records retained", quote := "Provide the location in the United" },
+        { kind := .duty, who := "person responsible", what := "keep supporting records for at least 3 years", when := "from date reports filed", amt := "at least 3 years", quote := "must be kept for a period" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41b», "b/3", some 10⟩, rules := [{ kind := .duty, who := "applicant", what := "file continuous bond with application", refs := [⟨UsLaw.Cfr.T19.«s113.66», "c", some 10⟩], quote := "application shall be filed along with" },
+        { kind := .power, who := "port director", what := "issue claim for liquidated damages", cond := ["application or bond conditions violated"], amt := "domestic value, or bond amount", quote := "port director may issue a claim" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41b», "b/4", some 11⟩, rules := [{ kind := .duty, who := "port director", what := "evaluate proposed accounting and reporting program", quote := "port director receiving the application shall" },
+        { kind := .power, who := "port director", what := "suggest amendments to applicant's proposal", quote := "port director may suggest amendments to" },
+        { kind := .duty, who := "port director", what := "notify applicant of decision in writing", exc := ["extended for good cause with notice"], when := "within 90 days of receipt", quote := "notify the applicant in writing of" },
+        { kind := .effect, who := "port director approval", what := "binding on all Customs ports nationwide", quote := "Approval of the application by the" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41b», "b/5", some 12⟩, rules := [{ kind := .duty, who := "port director", what := "specify denial reason and inform of appeal", cond := ["decision denies application in whole/part"], quote := "specify the reason for the denial" },
+        { kind := .right, who := "applicant", what := "appeal denial to Assistant Commissioner", when := "within 21 days of denial date", quote := "denial may be appealed to the" },
+        { kind := .duty, who := "Assistant Commissioner", what := "issue written decision on appeal", when := "within 30 days of receipt", quote := "Assistant Commissioner's decision shall be" },
+        { kind := .effect, who := "Assistant Commissioner decision", what := "constitutes final Customs determination", quote := "constitute the final Customs determination concerning" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41b», "b/6", some 13⟩, rules := [{ kind := .permission, who := "importer", what := "apply to amend approved application", cond := ["application is approved"], quote := "importer may later apply to amend" },
+        { kind := .procedure, who := "port director", what := "apply paragraph (b)(5) procedures upon denial/revocation", refs := [⟨UsLaw.Cfr.T19.«s10.41b», "b/5", some 12⟩], quote := "procedures described in paragraph (b)(5)" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41b», "b/7", some 14⟩, rules := [{ kind := .effect, who := "reporting program approval", what := "does not restrict other release methods", quote := "shall not limit or restrict the" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41b», "c", some 15⟩, rules := [{ kind := .duty, who := "owner", what := "place specified markings on US containers", cond := ["claiming free clearance under 9801.00.10"], refs := [⟨UsLaw.Cfr.T19.«s10.41b», "c/1", some 16⟩, ⟨UsLaw.Cfr.T19.«s10.41b», "c/2", some 17⟩, ⟨UsLaw.Cfr.T19.«s10.41b», "c/3", some 18⟩], quote := "owner shall place thereon the following" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41b», "c/1", some 16⟩, rules := [{ kind := .duty, who := "owner", what := "mark 9801.00.10 on holder or container", exc := ["permanently attached metal tag shows manufacturer"], quote := "9801.00.10, unless the holder or" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41b», "c/2", some 17⟩, rules := [{ kind := .duty, who := "owner", what := "mark owner name conspicuously on container", quote := "The name of the owner, either" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41b», "c/3", some 18⟩, rules := [{ kind := .duty, who := "owner", what := "mark unique consecutive serial number on container", quote := "serial number assigned by the owner" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41b», "d/1", some 20⟩, rules := [{ kind := .duty, who := "owner", what := "place specified markings on foreign containers", cond := ["claiming free clearance under 9803.00.50"], exc := ["d/2"], refs := [⟨UsLaw.Cfr.T19.«s10.41b», "d/1/i", some 21⟩, ⟨UsLaw.Cfr.T19.«s10.41b», "d/1/ii", some 22⟩, ⟨UsLaw.Cfr.T19.«s10.41b», "d/1/iii", some 23⟩, ⟨UsLaw.Cfr.T19.«s10.41b», "d/1/iv", some 24⟩], quote := "owner shall place thereon the following" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41b», "d/1/i", some 21⟩, rules := [{ kind := .duty, who := "owner", what := "mark 9803.00.50 on holder or container", quote := "9803.00.50." }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41b», "d/1/ii", some 22⟩, rules := [{ kind := .duty, who := "owner", what := "mark district, port, entry number, year", quote := "district and port code numbers of" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41b», "d/1/iii", some 23⟩, rules := [{ kind := .duty, who := "owner", what := "mark name of owner conspicuously", quote := "The name of the owner, either" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41b», "d/1/iv", some 24⟩, rules := [{ kind := .duty, who := "owner", what := "mark unique consecutive serial number", quote := "serial number assigned by the owner," }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41b», "d/2", some 25⟩, rules := [{ kind := .duty, who := "owner or operator", what := "place required markings on intermodal containers", cond := ["gross mass rating at least 18,120 kg"], amt := ">= 18120 kg", refs := [⟨UsLaw.Cfr.T19.«s10.41b», "d/2/i", some 26⟩, ⟨UsLaw.Cfr.T19.«s10.41b», "d/2/ii", some 27⟩], quote := "only the following clear, conspicuous and" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41b», "d/2/i", some 26⟩, rules := [{ kind := .duty, who := "owner or operator", what := "mark identity of owner or operator", quote := "identity of the owner or operator" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41b», "d/2/ii", some 27⟩, rules := [{ kind := .duty, who := "owner or operator", what := "mark unique consecutive serial number", quote := "serial number assigned by the owner or" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41b», "e", some 28⟩, rules := [{ kind := .duty, who := "owner", what := "ensure prescribed markings are clear and conspicuous", quote := "prescribed markings shall be clear and" },
+        { kind := .duty, who := "owner", what := "strike out markings upon withdrawal/transfer", exc := ["appropriate changes made for new owner"], quote := "markings will be stricken out or" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41b», "f", some 29⟩, rules := [{ kind := .duty, who := "owner", what := "keep status and disposition records for inspection", quote := "owner shall keep adequate records open" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41b», "g", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41b», "g/1", some 31⟩, rules := [{ kind := .effect, who := "procedure", what := "does not affect container manifesting requirements", quote := "requirements for outward or inward manifesting" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41b», "g/2", some 32⟩, rules := [{ kind := .effect, who := "procedure", what := "does not affect Commerce EEI filing requirements", quote := "requirements of the Department of Commerce" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41b», "g/3", some 33⟩, rules := [{ kind := .effect, who := "procedure", what := "does not affect coastwise laws application", quote := "treatment of articles covered herein under" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41b», "h", some 34⟩, rules := [{ kind := .duty, who := "carrier", what := "show intact in-bond container on manifest", quote := "shall appear on the inward foreign manifest" },
+        { kind := .effect, who := "intact in-bond container", what := "released under procedure at subsequent port", quote := "will be released under this procedure at" },
+        { kind := .permission, who := "carrier", what := "list non-intact container separately on manifest", quote := "may appear on the inward foreign manifest" },
+        { kind := .effect, who := "non-intact container", what := "released at port of arrival before movement", quote := "will be released under this procedure at the port of arrival" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41b», "h/i", some 35⟩, rules := [{ kind := .duty, who := "applicant", what := "file continuous bond with port director", refs := [⟨UsLaw.Cfr.T19.«s113.66», "", none⟩], quote := "continuous bond containing the conditions set" },
+        { kind := .duty, who := "port director", what := "issue claim for liquidated damages", cond := ["bond conditions are violated"], amt := "domestic value, or bond amount", refs := [⟨UsLaw.Usc.T19.«s1606», "", none⟩], quote := "port director shall issue a claim" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35] }
+
+noncomputable def c_s10_420 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.420»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s10.420», "", none⟩, rules := [{ kind := .right, who := "fabric or apparel good", what := "eligible for preferential tariff treatment under applicable TPL", cond := ["described in § 10.421", "non-originating"], refs := [⟨UsLaw.Cfr.T19.«s10.421», "", none⟩, ⟨UsLaw.Cfr.T19.«s10.451», "", none⟩], quote := "entitled to preferential tariff treatment under" },
+        { kind := .procedure, who := "importer", what := "include applicable Chapter 99 subheading above classification subheading", cond := ["making a TPL claim"], refs := [⟨UsLaw.Cfr.T19.«s10.421», "", none⟩], quote := "must include on the entry summary" }] }],
+    worded := [none] }
+
+noncomputable def c_s10_421 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.421»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s10.421», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.421», "a", some 0⟩, rules := [{ kind := .effect, who := "woven fabrics", what := "eligible for TPL claim if wholly formed in US or Chile", cond := ["wholly formed in US or Chile"], refs := [⟨UsLaw.Cfr.T19.«s10.421», "", none⟩, ⟨UsLaw.Cfr.T19.«s10.420», "", none⟩], quote := "eligible for a TPL claim filed" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.421», "b", some 1⟩, rules := [{ kind := .effect, who := "cotton or man-made fabric goods", what := "eligible for TPL claim if wholly formed in US or Chile", cond := ["wholly formed in US or Chile"], refs := [⟨UsLaw.Cfr.T19.«s10.421», "", none⟩, ⟨UsLaw.Cfr.T19.«s10.420», "", none⟩], quote := "eligible for a TPL claim filed" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.421», "c", some 2⟩, rules := [{ kind := .effect, who := "cotton or man-made apparel goods", what := "eligible for TPL claim if cut and assembled in US or Chile", cond := ["cut and sewn or assembled in US/Chile"], refs := [⟨UsLaw.Cfr.T19.«s10.421», "", none⟩, ⟨UsLaw.Cfr.T19.«s10.420», "", none⟩], quote := "eligible for a TPL claim filed" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s10_422 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.422»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s10.422», "a", some 0⟩, rules := [{ kind := .duty, who := "importer", what := "submit certificate of eligibility upon request demonstrating TPL satisfaction", cond := ["requested by Center director"], refs := [⟨UsLaw.Cfr.T19.«s10.422», "a/1", some 1⟩, ⟨UsLaw.Cfr.T19.«s10.422», "a/2", some 2⟩, ⟨UsLaw.Cfr.T19.«s10.422», "a/3", some 11⟩, ⟨UsLaw.Cfr.T19.«s10.421», "", none⟩], quote := "must submit, at the request of" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.422», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.422», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.422», "a/2/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.422», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.422», "a/2/iii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.422», "a/2/iv", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.422», "a/2/v", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.422», "a/2/vi", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.422», "a/2/vii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.422», "a/2/viii", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.422», "a/3", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.422», "b", some 12⟩, rules := [{ kind := .duty, who := "importer", what := "ensure certificate is signed and dated by responsible official or agent", refs := [⟨UsLaw.Cfr.T19.«s10.422», "a", some 0⟩], quote := "must be signed and dated by" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.422», "c", some 13⟩, rules := [{ kind := .duty, who := "importer", what := "complete certificate in English or Spanish", refs := [⟨UsLaw.Cfr.T19.«s10.422», "a", some 0⟩], quote := "must be completed either in the" },
+        { kind := .duty, who := "importer", what := "provide written English translation upon request if completed in Spanish", cond := ["completed in Spanish", "requested"], refs := [⟨UsLaw.Cfr.T19.«s10.422», "a", some 0⟩], quote := "must also provide to the Center" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.422», "d", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.422», "d/1", some 15⟩, rules := [{ kind := .permission, who := "importer", what := "apply certificate of eligibility to single importation", refs := [⟨UsLaw.Cfr.T19.«s10.422», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.422», "d/2", some 16⟩, rules := [{ kind := .permission, who := "importer", what := "apply certificate of eligibility to blanket period up to 12 months", amt := "<= 12 months", refs := [⟨UsLaw.Cfr.T19.«s10.422», "a", some 0⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s10_423 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.423»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s10.423», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.423», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "importer", what := "not required to submit certificate of eligibility for non-commercial importation", exc := ["exception under paragraph (b) applies"], refs := [⟨UsLaw.Cfr.T19.«s10.423», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s10.423», "b", some 3⟩], quote := "not be required to submit a" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.423», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "importer", what := "not required to submit certificate of eligibility for commercial value <= $2,500", exc := ["exception under paragraph (b) applies"], amt := "<= U.S. $2,500", refs := [⟨UsLaw.Cfr.T19.«s10.423», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s10.423», "b", some 3⟩], quote := "not be required to submit a" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.423», "b", some 3⟩, rules := [{ kind := .duty, who := "Center director", what := "notify importer in writing to submit valid certificate of eligibility", cond := ["importation planned to evade TPL preference rules"], refs := [⟨UsLaw.Cfr.T19.«s10.423», "a", some 0⟩], quote := "will notify the importer in writing" },
+        { kind := .duty, who := "importer", what := "submit certificate of eligibility within 30 calendar days from notice", when := "within 30 calendar days from notice", quote := "must submit such a certificate within" },
+        { kind := .penalty, who := "importer", what := "denial of claim for preferential tariff treatment", cond := ["failure to timely submit certificate"], quote := "result in denial of the claim" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s10_424 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.424»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s10.424», "a", some 0⟩, rules := [{ kind := .power, who := "Center director", what := "deny preferential tariff treatment to imported good for noncompliance", cond := ["importer fails to comply with subpart requirements"], refs := [⟨UsLaw.Cfr.T19.«s10.422», "", none⟩], quote := "may deny preferential tariff treatment to" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.424», "b", some 1⟩, rules := [{ kind := .power, who := "Center director", what := "deny preferential tariff treatment if transshipment documents not provided", cond := ["transshipped and requested documents not provided"], refs := [⟨UsLaw.Cfr.T19.«s10.425», "", none⟩], quote := "may deny preferential tariff treatment to" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s10_425 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.425»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s10.425», "a", some 0⟩, rules := [{ kind := .effect, who := "good", what := "ineligible for TPL preference if undergoing unpermitted production outside US/Chile", quote := "will not be considered eligible for" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.425», "b", some 1⟩, rules := [{ kind := .duty, who := "importer", what := "demonstrate no unauthorized production occurred outside US or Chile", cond := ["required by CBP"], refs := [⟨UsLaw.Cfr.T19.«s10.425», "a", some 0⟩], quote := "may be required to demonstrate, to" },
+        { kind := .permission, who := "importer", what := "submit documentary evidence to demonstrate compliance", refs := [⟨UsLaw.Cfr.T19.«s10.425», "a", some 0⟩], quote := "may demonstrate compliance with this section" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s10_43 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.43»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s10.43», "a", some 0⟩, rules := [{ kind := .power, who := "Center director", what := "require proof of duty-free institutional status", quote := "require appropriate proof of duty-free status" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.43», "b", some 1⟩, rules := [{ kind := .effect, who := "institution charter or evidence", what := "constitutes appropriate proof of duty-free status", quote := "Appropriate proof may be a copy" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s10_430 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.430»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s10.430», "a", some 0⟩, rules := [{ kind := .duty, who := "exporter or producer in US", what := "provide copy of certification of origin to CBP upon request", cond := ["signs certification for good exported to Chile"], quote := "must provide a copy of the" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.430», "b", some 1⟩, rules := [{ kind := .duty, who := "exporter or producer in US", what := "immediately notify all recipients in writing of any certification errors", when := "immediately after discovering error", quote := "must immediately after the date of" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.430», "c", some 2⟩, rules := [{ kind := .duty, who := "exporter or producer in US", what := "maintain origin records in US for at least five years", when := "at least 5 years after signature", refs := [⟨UsLaw.Cfr.T19.«s10.430», "c/1/i", some 4⟩, ⟨UsLaw.Cfr.T19.«s10.430», "c/1/ii", some 5⟩, ⟨UsLaw.Cfr.T19.«s10.430», "c/1/iii", some 6⟩], quote := "must maintain in the United States" },
+        { kind := .duty, who := "exporter or producer in US", what := "maintain records under GAAP and in manner provided in § 163.5", refs := [⟨UsLaw.Cfr.T19.«s163.5», "", none⟩], quote := "must be maintained in accordance with" },
+        { kind := .duty, who := "exporter or producer in US", what := "store and make records available for examination under part 163", quote := "must be stored and made available" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.430», "c/1/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.430», "c/1/ii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.430», "c/1/iii", some 6⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 4, some 5, some 6] }
 
 noncomputable def c_s10_431 : Coverage :=
   { sec := UsLaw.Cfr.T19.«s10.431»,
@@ -1243,10 +702,10 @@ noncomputable def c_s10_442 : Coverage :=
         { kind := .duty, who := "Center director", what := "suspend refund claim action pending CIT judicial review completion", cond := ["summons filed in Court of International Trade"], quote := "will suspend action on the claim" }] },
       { loc := ⟨UsLaw.Cfr.T19.«s10.442», "c", some 2⟩, rules := [{ kind := .duty, who := "Center director", what := "take refund claim into account when liquidating unliquidated entry", cond := ["claim allowed", "entry unliquidated"], quote := "will take into account the claim" },
         { kind := .duty, who := "Center director", what := "reliquidate liquidated entry to effect duty refund", cond := ["claim allowed", "entry liquidated"], quote := "entry must be reliquidated in order" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.442», "d", some 3⟩, rules := [{ kind := .power, who := "Center director", what := "deny refund claim for untimeliness, defect, or origin failure", refs := [⟨UsLaw.Cfr.T19.«s10.413», "", none⟩, ⟨UsLaw.Cfr.T19.«s10.441», "", none⟩, ⟨UsLaw.Cfr.T19.«s10.470», "", none⟩], quote := "may deny a claim for a" },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.442», "d", some 5⟩, rules := [{ kind := .power, who := "Center director", what := "deny refund claim for untimeliness, defect, or origin failure", refs := [⟨UsLaw.Cfr.T19.«s10.413», "", none⟩, ⟨UsLaw.Cfr.T19.«s10.441», "", none⟩, ⟨UsLaw.Cfr.T19.«s10.470», "", none⟩], quote := "may deny a claim for a" },
         { kind := .duty, who := "Center director", what := "deny claim upon liquidation and give written or electronic notice", cond := ["claim denied", "entry unliquidated"], quote := "will deny the claim in connection" },
         { kind := .duty, who := "Center director", what := "give written or electronic notice of denial for liquidated entry", cond := ["claim denied", "entry liquidated"], quote := "Center director will give the importer" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
+    worded := [some 0, some 1, some 2, some 5] }
 
 noncomputable def c_s10_450 : Coverage :=
   { sec := UsLaw.Cfr.T19.«s10.450»,
@@ -1394,6 +853,12 @@ noncomputable def c_s10_459 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T19.«s10.459», "c", some 13⟩, rules := [{ kind := .effect, who := "Textile or apparel good", what := "considered originating good", cond := ["non-originating fibers/yarns ≤ 7% weight", "elastomeric yarns wholly formed in Party"], amt := "7%", quote := "shall nonetheless be considered to be" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 
+noncomputable def c_s10_46 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.46»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s10.46», "", none⟩, rules := [{ kind := .duty, who := "Customs", what := "admit enumerated articles duty-free", cond := ["written request of bureau/department head submitted"], quote := "shall be admitted free of duty upon" }] }],
+    worded := [none] }
+
 noncomputable def c_s10_460 : Coverage :=
   { sec := UsLaw.Cfr.T19.«s10.460»,
     items := [
@@ -1480,6 +945,15 @@ noncomputable def c_s10_474 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T19.«s10.474», "", none⟩, rules := [{ kind := .power, who := "CBP", what := "deny subsequent preferential tariff treatment claims on identical goods", cond := ["information reveals pattern of false or unsupported representations"], exc := ["compliance is established to satisfaction of CBP"], quote := "CBP may deny subsequent claims for" }] }],
     worded := [none] }
 
+noncomputable def c_s10_48 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.48»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s10.48», "a", some 0⟩, rules := [{ kind := .duty, who := "importer", what := "state art originality and artist name on invoice", exc := ["officer satisfied statement not necessary"], quote := "invoices covering works of art claimed" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.48», "b", some 1⟩, rules := [{ kind := .duty, who := "importer", what := "file declaration of authenticity with entry", quote := "The following evidence shall be filed" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.48», "c", some 2⟩, rules := [{ kind := .power, who := "Center director", what := "waive the declaration requirement", refs := [⟨UsLaw.Cfr.T19.«s10.48», "b", some 1⟩], quote := "Center director may waive the declaration" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.48», "d", some 3⟩, rules := [{ kind := .duty, who := "importer", what := "provide evidence establishing authenticity of print works", exc := ["work bears genuine artist signature or mark"], quote := "In the absence of such a signature" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
 noncomputable def c_s10_480 : Coverage :=
   { sec := UsLaw.Cfr.T19.«s10.480»,
     items := [
@@ -1501,7 +975,7 @@ noncomputable def c_s10_482 : Coverage :=
 noncomputable def c_s10_483 : Coverage :=
   { sec := UsLaw.Cfr.T19.«s10.483»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s10.483», "a", some 0⟩, rules := [{ kind := .definition, who := "voluntarily", what := "correction made before formal investigation or specified event, with statement", refs := [⟨UsLaw.Cfr.T19.«s10.483», "a/1", some 1⟩, ⟨UsLaw.Cfr.T19.«s10.483», "a/2", some 2⟩, ⟨UsLaw.Cfr.T19.«s10.483», "a/3", some 3⟩, ⟨UsLaw.Cfr.T19.«s10.483», "a/4", some 4⟩, ⟨UsLaw.Cfr.T19.«s10.483», "a/5", some 5⟩, ⟨UsLaw.Cfr.T19.«s10.483», "c", some 7⟩, ⟨UsLaw.Cfr.T19.«s10.483», "e", some 15⟩, ⟨UsLaw.Cfr.T19.«s162.74», "i", some 13⟩], quote := "“Voluntarily” defined. For purposes of" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.483», "a", some 0⟩, rules := [{ kind := .definition, who := "voluntarily", what := "correction made before formal investigation or specified event, with statement", refs := [⟨UsLaw.Cfr.T19.«s10.483», "a/1", some 1⟩, ⟨UsLaw.Cfr.T19.«s10.483», "a/2", some 2⟩, ⟨UsLaw.Cfr.T19.«s10.483», "a/3", some 3⟩, ⟨UsLaw.Cfr.T19.«s10.483», "a/4", some 4⟩, ⟨UsLaw.Cfr.T19.«s10.483», "a/5", some 5⟩, ⟨UsLaw.Cfr.T19.«s10.483», "c", some 7⟩, ⟨UsLaw.Cfr.T19.«s10.483», "e", some 15⟩, ⟨UsLaw.Cfr.T19.«s162.74», "i/1/i", some 21⟩], quote := "“Voluntarily” defined. For purposes of" }] },
       { loc := ⟨UsLaw.Cfr.T19.«s10.483», "a/1", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T19.«s10.483», "a/2", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T19.«s10.483», "a/3", some 3⟩, rules := [] },
@@ -1521,6 +995,17 @@ noncomputable def c_s10_483 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T19.«s10.483», "f", some 16⟩, rules := [{ kind := .permission, who := "person failing voluntary requirements", what := "qualify for prior disclosure treatment under 19 U.S.C. 1592(c)(4)", refs := [⟨UsLaw.Usc.T19.«s1592», "c/4", some 33⟩, ⟨UsLaw.Cfr.T19.«s162.74», "", none⟩], quote := "may nevertheless qualify for prior disclosure" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
 
+noncomputable def c_s10_49 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.49»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s10.49», "a", some 0⟩, rules := [{ kind := .duty, who := "entrant", what := "file officer declaration and Customs Form 301 bond", quote := "There shall be filed in connection" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.49», "b", some 1⟩, rules := [{ kind := .power, who := "Center director", what := "require charter, evidence of character, or original order", quote := "Center director may require a copy" },
+        { kind := .duty, who := "society or institution", what := "file demanded document within 6 months after entry", when := "within 6 months after entry filing date", quote := "society or institution shall file, within 6 months" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.49», "c", some 2⟩, rules := [{ kind := .permission, who := "person", what := "transfer articles between institutions upon written application", cond := ["sureties assent in writing under seal or new bond filed"], quote := "may be transferred from one institution" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.49», "d", some 3⟩, rules := [{ kind := .duty, who := "CBP", what := "collect duties immediately upon unauthorized sale, transfer, or use", cond := ["sold, transferred, or used contrary to regulations within 5 years"], when := "within 5 years after date of entry", quote := "amount of the duties shall be collected" },
+        { kind := .effect, who := "bond liability", what := "terminated upon supervised export or destruction within 5 years", cond := ["articles exported or destroyed under Customs supervision"], when := "within such 5-year period", quote := "liability under the bond shall be treated" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
 noncomputable def c_s10_490 : Coverage :=
   { sec := UsLaw.Cfr.T19.«s10.490»,
     items := [
@@ -1529,6 +1014,19 @@ noncomputable def c_s10_490 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T19.«s10.490», "b", some 1⟩, rules := [{ kind := .exemption, who := "incomplete exported goods", what := "excluded from duty-free treatment under paragraph (a)", cond := ["Chile operation is performed as preparation of finished goods"], refs := [⟨UsLaw.Cfr.T19.«s10.490», "a", some 0⟩], quote := "will not apply to goods which" }] },
       { loc := ⟨UsLaw.Cfr.T19.«s10.490», "c", some 2⟩, rules := [{ kind := .effect, who := "§ 10.8(a), (b), and (c)", what := "apply to goods entered after repairs or alterations in Chile", refs := [⟨UsLaw.Cfr.T19.«s10.8», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s10.8», "b", some 3⟩, ⟨UsLaw.Cfr.T19.«s10.8», "c", some 4⟩], quote := "The provisions of § 10.8(a), (b)," }] }],
     worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s10_5 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s10.5», "a", some 0⟩, rules := [{ kind := .exemption, who := "importer", what := "exempt from duties on similar foreign containers", cond := ["shooks identity established under regulations"], quote := "exempt from any duties imposed by the" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.5», "b", some 1⟩, rules := [{ kind := .definition, who := "shook", what := "shooks ready to assemble without cutting", quote := "The term “shook” embraces only shooks" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.5», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.5», "d", some 3⟩, rules := [{ kind := .duty, who := "exporter", what := "file Form 4455 in triplicate with port director", when := "at least 6 hours before landing", quote := "shall file in triplicate with the director" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.5», "e", some 4⟩, rules := [{ kind := .duty, who := "port director", what := "complete Form 4455 and distribute copies", refs := [⟨UsLaw.Cfr.T19.«s10.5», "d", some 3⟩], quote := "shall be completed in triplicate by the" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.5», "f", some 5⟩, rules := [{ kind := .duty, who := "importer", what := "obtain and file Form 4455 or extract", cond := ["boxes shipped from person other than consignee"], refs := [⟨UsLaw.Cfr.T19.«s10.5», "d", some 3⟩, ⟨UsLaw.Cfr.T19.«s10.5», "e", some 4⟩], quote := "the importer shall be required to obtain" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.5», "g", some 6⟩, rules := [{ kind := .duty, who := "port director of exportation", what := "keep accounts of shooks and inform inquiry", refs := [⟨UsLaw.Cfr.T19.«s10.5», "d", some 3⟩], quote := "Accounts shall be kept by the director" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.5», "h", some 7⟩, rules := [{ kind := .duty, who := "port director", what := "keep record of exported cloth boards", quote := "A record of cloth boards of domestic" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
 
 noncomputable def c_s10_501 : Coverage :=
   { sec := UsLaw.Cfr.T19.«s10.501»,
@@ -1647,6 +1145,12 @@ noncomputable def c_s10_515 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T19.«s10.515», "b", some 1⟩, rules := [{ kind := .power, who := "Center director", what := "deny preferential treatment to originating good shipped through third country", cond := ["importer fails to provide satisfactory evidence requested"], refs := [⟨UsLaw.Cfr.T19.«s10.542», "", none⟩], quote := "Center director nevertheless may deny preferential" }] }],
     worded := [some 0, some 1] }
 
+noncomputable def c_s10_52 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.52»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s10.52», "", none⟩, rules := [{ kind := .power, who := "Center director", what := "require proof that window was professionally designed and for religious institution", quote := "Center director may, at his discretion, require" }] }],
+    worded := [none] }
+
 noncomputable def c_s10_520 : Coverage :=
   { sec := UsLaw.Cfr.T19.«s10.520»,
     items := [
@@ -1668,6 +1172,29 @@ noncomputable def c_s10_522 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T19.«s10.522», "", none⟩, rules := [{ kind := .duty, who := "importer", what := "submit certificate of eligibility issued by Government of Singapore", cond := ["claiming preferential tariff treatment on non-originating apparel"], refs := [⟨UsLaw.Cfr.T19.«s10.521», "", none⟩], quote := "must submit a certificate of eligibility" }] }],
     worded := [none] }
+
+noncomputable def c_s10_53 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.53»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s10.53», "a", some 0⟩, rules := [{ kind := .permission, who := "passenger or informal entrant", what := "enter antique articles free of duty upon entry declaration", cond := ["entrant is owner", "for personal use", "officer satisfied of age"], quote := "may be admitted free of duty upon" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.53», "b", some 1⟩, rules := [{ kind := .right, who := "importer", what := "duty-free admission of repaired antique without substantial additional material", refs := [⟨UsLaw.Cfr.T19.«s10.53», "e", some 4⟩], quote := "shall be admitted free of duty though" },
+        { kind := .duty, who := "appraiser", what := "appraise and report original and substantial added portions separately", cond := ["repaired with substantial amount of additional material"], quote := "original and added portions shall be appraised" },
+        { kind := .duty, who := "CBP", what := "assess duty on substantial portion added to antique", cond := ["repaired with substantial amount of additional material"], quote := "duty shall be assessed on the portion" },
+        { kind := .prohibition, who := "importer", what := "free entry under subheading 9706.00.00 if substantially changed", cond := ["addition changes article substantially or loses identity"], quote := "entire article shall be excluded from free" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.53», "c", some 2⟩, rules := [{ kind := .permission, who := "importer", what := "enter antique furniture for consumption at any port", exc := ["furniture admitted under paragraph (e)"], refs := [⟨UsLaw.Cfr.T19.«s10.53», "e", some 4⟩], quote := "may be entered for consumption at any" },
+        { kind := .definition, who := "furniture", what := "movable articles of convenience or decoration for furnishing", quote := "Furniture as used in this section" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.53», "d", some 3⟩, rules := [{ kind := .right, who := "importer", what := "claim free entry before entry liquidation", cond := ["not released from custody or described in subheading 9706.00.00"], when := "prior to liquidation of the entry", quote := "claim for the free entry of an" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.53», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.53», "e/1", some 5⟩, rules := [{ kind := .duty, who := "importer", what := "ensure article composed of listed endangered or threatened species", refs := [⟨UsLaw.Cfr.T19.«s10.53», "e", some 4⟩], quote := "composed in whole or in part of" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.53», "e/2", some 6⟩, rules := [{ kind := .duty, who := "importer", what := "ensure article is not less than 100 years of age", refs := [⟨UsLaw.Cfr.T19.«s10.53», "e", some 4⟩], quote := "not less than 100 years of" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.53», "e/3", some 7⟩, rules := [{ kind := .duty, who := "importer", what := "ensure article not repaired or modified with species part since 1973-12-28", when := "on or after December 28, 1973", refs := [⟨UsLaw.Cfr.T19.«s10.53», "e", some 4⟩], quote := "has not been repaired or modified with" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.53», "e/4", some 8⟩, rules := [{ kind := .duty, who := "importer", what := "enter article at port designated in 19 CFR 12.26", refs := [⟨UsLaw.Cfr.T19.«s10.53», "e", some 4⟩, ⟨UsLaw.Cfr.T19.«s12.26», "", none⟩], quote := "entered at a port designated in § 12.26" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.53», "e/5", some 9⟩, rules := [{ kind := .duty, who := "importer", what := "file USFWS Form 3-177 at time of entry", when := "at the time of entry", refs := [⟨UsLaw.Cfr.T19.«s10.53», "e", some 4⟩], quote := "Declaration for Importation or Exportation of Fish" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.53», "e/6", some 10⟩, rules := [{ kind := .duty, who := "importer", what := "meet requirements of paragraph (a) of this section", refs := [⟨UsLaw.Cfr.T19.«s10.53», "e", some 4⟩, ⟨UsLaw.Cfr.T19.«s10.53», "a", some 0⟩], quote := "importer meets the requirements of paragraph (a)" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.53», "f", some 11⟩, rules := [{ kind := .effect, who := "article imported for sale", what := "subject to additional duty if unauthentic as to antiquity", exc := ["claim withdrawn in writing before examination begins"], quote := "additional duty imposed by additional U.S. Note" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.53», "g", some 12⟩, rules := [{ kind := .exemption, who := "article", what := "additional duty if established that article not imported for sale", quote := "additional duty provided for in additional U.S." },
+        { kind := .power, who := "Customs officer", what := "accept owner statement that baggage or informal article not for sale", quote := "officer concerned may accept the statement" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
 noncomputable def c_s10_530 : Coverage :=
   { sec := UsLaw.Cfr.T19.«s10.530»,
@@ -1780,19 +1307,289 @@ noncomputable def c_s10_536 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T19.«s10.536», "a/3", some 3⟩, rules := [{ kind := .effect, who := "value of material", what := "sum of production expenses and reasonable profit", exc := ["provided in § 10.541"], refs := [⟨UsLaw.Cfr.T19.«s10.541», "", none⟩, ⟨UsLaw.Cfr.T19.«s10.536», "a/3/i", some 4⟩, ⟨UsLaw.Cfr.T19.«s10.536», "a/3/ii", some 5⟩], quote := "sum of:" }] },
       { loc := ⟨UsLaw.Cfr.T19.«s10.536», "a/3/i", some 4⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T19.«s10.536», "a/3/ii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.536», "b", some 6⟩, rules := [{ kind := .permission, who := "producer", what := "add specified expenses to originating material value", cond := ["not included under paragraph (a)"], refs := [⟨UsLaw.Cfr.T19.«s10.536», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s10.536», "b/i", some 7⟩, ⟨UsLaw.Cfr.T19.«s10.536», "b/ii", some 8⟩, ⟨UsLaw.Cfr.T19.«s10.536», "b/iii", some 9⟩], quote := "may be added to the value of" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.536», "b/i", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.536», "b/ii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.536», "b/iii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.536», "i", some 10⟩, rules := [{ kind := .permission, who := "producer", what := "deduct specified expenses from non-originating material value", cond := ["included under paragraph (a)"], refs := [⟨UsLaw.Cfr.T19.«s10.536», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.536», "ii", some 11⟩, rules := [{ kind := .duty, who := "person recording cost or value", what := "record and maintain according to applicable GAAP", quote := "must be recorded and maintained in accordance" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+      { loc := ⟨UsLaw.Cfr.T19.«s10.536», "b", some 6⟩, rules := [{ kind := .permission, who := "producer", what := "add specified expenses to originating material value", cond := ["not included under paragraph (a)"], refs := [⟨UsLaw.Cfr.T19.«s10.536», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s10.536», "b/1/i", some 8⟩, ⟨UsLaw.Cfr.T19.«s10.536», "b/1/ii", some 9⟩, ⟨UsLaw.Cfr.T19.«s10.536», "b/1/iii", some 10⟩], quote := "may be added to the value of" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.536», "b/1/i", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.536», "b/1/ii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.536», "b/1/iii", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.536», "b/2/i", some 12⟩, rules := [{ kind := .permission, who := "producer", what := "deduct specified expenses from non-originating material value", cond := ["included under paragraph (a)"], refs := [⟨UsLaw.Cfr.T19.«s10.536», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.536», "b/2/ii", some 13⟩, rules := [{ kind := .duty, who := "person recording cost or value", what := "record and maintain according to applicable GAAP", quote := "must be recorded and maintained in accordance" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 12, some 13] }
 
-noncomputable def all : List Coverage := [c_s4_70, c_s4_71, c_s4_72, c_s4_73, c_s4_74, c_s4_75, c_s4_76, c_s4_7a, c_s4_7b, c_s4_7c, c_s4_7d, c_s4_8, c_s4_80, c_s4_80a, c_s4_80b, c_s4_81, c_s4_81a, c_s4_82, c_s4_83, c_s4_84, c_s4_85, c_s4_86, c_s4_87, c_s4_88, c_s4_89, c_s4_9, c_s4_90, c_s4_91, c_s4_92, c_s4_93, c_s4_94, c_s4_94a, c_s4_95, c_s4_96, c_s4_97, c_s4_98, c_s4_99, c_s7_1, c_s7_11, c_s7_2, c_s7_3, c_s7_4, c_s10_1001, c_s10_1002, c_s10_1003, c_s10_1004, c_s10_1005, c_s10_1006, c_s10_1007, c_s10_1008, c_s10_1009, c_s10_1010, c_s10_1011, c_s10_1012, c_s10_1013, c_s10_1014, c_s10_1015, c_s10_1016, c_s10_1017, c_s10_1018, c_s10_1019, c_s10_1020, c_s10_1021, c_s10_1022, c_s10_1023, c_s10_1024, c_s10_1025, c_s10_1026, c_s10_1027, c_s10_1028, c_s10_1029, c_s10_1030, c_s10_1031, c_s10_1032, c_s10_431, c_s10_440, c_s10_441, c_s10_442, c_s10_450, c_s10_451, c_s10_452, c_s10_453, c_s10_454, c_s10_455, c_s10_456, c_s10_457, c_s10_458, c_s10_459, c_s10_460, c_s10_461, c_s10_462, c_s10_463, c_s10_470, c_s10_471, c_s10_472, c_s10_473, c_s10_474, c_s10_480, c_s10_481, c_s10_482, c_s10_483, c_s10_490, c_s10_501, c_s10_502, c_s10_510, c_s10_511, c_s10_512, c_s10_513, c_s10_514, c_s10_515, c_s10_520, c_s10_521, c_s10_522, c_s10_530, c_s10_531, c_s10_532, c_s10_533, c_s10_534, c_s10_535, c_s10_536]
+noncomputable def c_s10_537 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.537»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s10.537», "", none⟩, rules := [{ kind := .effect, who := "accessories, spare parts, or tools", what := "treated as originating and disregarded for tariff shift", cond := ["not invoiced separately", "quantities and value customary", "taken into account for RVC"], refs := [⟨UsLaw.Cfr.T19.«s10.537», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s10.537», "b", some 1⟩, ⟨UsLaw.Cfr.T19.«s10.537», "c", some 2⟩, ⟨UsLaw.Cfr.T19.«s10.535», "", none⟩], quote := "will be treated as originating goods if" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.537», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.537», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.537», "c", some 2⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s10_538 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.538»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s10.538», "a", some 0⟩, rules := [{ kind := .permission, who := "person claiming preferential treatment", what := "claim fungible good or material originating by segregation", quote := "may claim that a fungible good or" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.538», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.538», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.538», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.538», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.538», "b", some 5⟩, rules := [{ kind := .duty, who := "person selecting inventory management method", what := "continue to use method throughout fiscal year", refs := [⟨UsLaw.Cfr.T19.«s10.538», "a", some 0⟩], quote := "must continue to use that method for" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s10_539 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.539»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s10.539», "", none⟩, rules := [{ kind := .effect, who := "retail packaging materials and containers", what := "disregarded for tariff shift and accounted for RVC", cond := ["classified with good"], quote := "will be disregarded in determining whether all" }] }],
+    worded := [none] }
+
+noncomputable def c_s10_54 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.54»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s10.54», "", none⟩, rules := [{ kind := .right, who := "importer", what := "free entry for Gobelin and qualifying hand-woven tapestries", cond := ["fit only for wall hangings", "valued over $215 per square meter"], amt := "> $215 per square meter", quote := "shall be accorded free entry if of" }] }],
+    worded := [none] }
+
+noncomputable def c_s10_540 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.540»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s10.540», "a", some 0⟩, rules := [{ kind := .effect, who := "shipping packing materials and containers", what := "disregarded in determining tariff classification change", refs := [⟨UsLaw.Cfr.T19.«s10.530», "j", some 24⟩], quote := "disregarded in determining whether the non-originating" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.540», "b", some 1⟩, rules := [{ kind := .effect, who := "shipping packing materials and containers", what := "disregarded in determining regional value content", refs := [⟨UsLaw.Cfr.T19.«s10.530», "j", some 24⟩], quote := "disregarded in determining the regional value content" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s10_541 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.541»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s10.541», "", none⟩, rules := [{ kind := .effect, who := "indirect material", what := "considered originating material with value from accounting records", refs := [⟨UsLaw.Cfr.T19.«s10.502», "j", some 13⟩], quote := "considered to be an originating material without" }] }],
+    worded := [none] }
+
+noncomputable def c_s10_542 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.542»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s10.542», "a", some 0⟩, rules := [{ kind := .effect, who := "good", what := "not considered an originating good", cond := ["undergoes subsequent operation outside Parties"], exc := ["unloading, reloading, or preservation process"], quote := "not be considered an originating good by" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.542», "b", some 1⟩, rules := [{ kind := .power, who := "CBP", what := "require importer to demonstrate no unauthorized production", refs := [⟨UsLaw.Cfr.T19.«s10.542», "a", some 0⟩], quote := "may be required to demonstrate, to" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s10_543 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.543»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s10.543», "", none⟩, rules := [{ kind := .effect, who := "textile apparel article", what := "considered an originating good under SFTA", cond := ["cut and sewn from designated fabric", "designations published by November 15, 2002"], exc := ["provisions of § 10.531"], refs := [⟨UsLaw.Cfr.T19.«s10.531», "", none⟩], quote := "considered an originating good under the SFTA" }] }],
+    worded := [none] }
+
+noncomputable def c_s10_550 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.550»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s10.550», "a", some 0⟩, rules := [{ kind := .effect, who := "claim for preferential treatment", what := "subject to verification as Center director deems", refs := [⟨UsLaw.Cfr.T19.«s10.510», "a", some 0⟩], quote := "will be subject to such verification as" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.550», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.550», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.550», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.550», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.550», "a/5", some 5⟩, rules := [{ kind := .power, who := "Center director", what := "deny claim for preferential treatment", cond := ["provided with insufficient information"], refs := [⟨UsLaw.Cfr.T19.«s10.550», "a/1", some 1⟩, ⟨UsLaw.Cfr.T19.«s10.550», "a/2", some 2⟩, ⟨UsLaw.Cfr.T19.«s10.550», "a/3", some 3⟩, ⟨UsLaw.Cfr.T19.«s10.550», "a/4", some 4⟩], quote := "may deny the claim for preferential treatment" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.550», "b", some 6⟩, rules := [{ kind := .duty, who := "CBP", what := "apply and accept GAAP of country of production", when := "conducting verification of origin", quote := "CBP will apply and accept the Generally" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s10_551 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.551»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s10.551», "", none⟩, rules := [{ kind := .duty, who := "CBP", what := "issue written determination setting forth specified findings", cond := ["CBP denies claim for preferential treatment"], refs := [⟨UsLaw.Cfr.T19.«s10.510», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s10.550», "", none⟩, ⟨UsLaw.Cfr.T19.«s10.551», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s10.551», "b", some 1⟩, ⟨UsLaw.Cfr.T19.«s10.551», "c", some 2⟩], quote := "will issue a determination in writing or" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.551», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.551», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.551», "c", some 2⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s10_552 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.552»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s10.552», "a", some 0⟩, rules := [{ kind := .duty, who := "CBP", what := "request from enterprise and provide info to Singapore", cond := ["Singapore submits written request with required content"], quote := "CBP will promptly request from a U.S. enterprise" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.552», "b", some 1⟩, rules := [{ kind := .definition, who := "circumvention", what := "providing false claim or info violating customs laws", refs := [⟨UsLaw.Cfr.T19.«s10.554», "", none⟩], quote := "“circumvention” means providing a false claim" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s10_553 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.553»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s10.553», "a", some 0⟩, rules := [{ kind := .permission, who := "U.S. officials", what := "conduct site visits to enterprises in Singapore", scope := "territory of Singapore", quote := "U.S. officials may undertake to conduct" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.553», "b", some 1⟩, rules := [{ kind := .duty, who := "CBP", what := "exclude textile or apparel goods of non-consenting enterprise", cond := ["enterprise officials do not consent", "directed by CITA"], refs := [⟨UsLaw.Cfr.T19.«s10.553», "a", some 0⟩], quote := "CBP will, if directed by The Committee" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s10_554 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.554»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s10.554», "a", some 0⟩, rules := [{ kind := .duty, who := "CBP", what := "exclude textile or apparel goods of circumventory enterprise", cond := ["CITA finds circumvention", "directed by CITA"], refs := [⟨UsLaw.Cfr.T19.«s10.554», "b", some 1⟩], quote := "CBP will, if directed by CITA, exclude" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.554», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.554», "b/1", some 2⟩, rules := [{ kind := .effect, who := "exclusion from entry", what := "remain in effect for six months", cond := ["first finding"], when := "date of finding", amt := "6 months", refs := [⟨UsLaw.Cfr.T19.«s10.554», "a", some 0⟩], quote := "the applicable period is six months" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.554», "b/2", some 3⟩, rules := [{ kind := .effect, who := "exclusion from entry", what := "remain in effect for two years", cond := ["second finding"], when := "date of finding", amt := "2 years", refs := [⟨UsLaw.Cfr.T19.«s10.554», "a", some 0⟩], quote := "the applicable period is two years" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.554», "b/3", some 4⟩, rules := [{ kind := .effect, who := "exclusion from entry", what := "remain in effect for two years consecutively", cond := ["third or subsequent finding"], when := "date of finding or day after previous terminates", amt := "2 years", refs := [⟨UsLaw.Cfr.T19.«s10.554», "a", some 0⟩], quote := "the applicable period is two years" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s10_56 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.56»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s10.56», "a", some 0⟩, rules := [{ kind := .effect, who := "specified vegetable oils", what := "classifiable under specified subheadings if denatured or unfit for food", quote := "Olive, palm-kernel, rapeseed, sunflower, and sesame" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.56», "b", some 1⟩, rules := [{ kind := .duty, who := "appraising officer", what := "sample and test oil claimed denatured or unfit for food", when := "before importation", quote := "shall be sampled and tested by an" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.56», "c", some 2⟩, rules := [{ kind := .duty, who := "Customs Service", what := "circulate prescribed formulas to officers and publish in weekly Customs Bulletins", exc := ["proprietary mixtures"], quote := "Formulas prescribed by Headquarters, U.S. Customs" },
+        { kind := .duty, who := "Customs Service", what := "give appropriate notice of approved proprietary mixtures to officers", quote := "notice of their approval will be given" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.56», "d", some 3⟩, rules := [{ kind := .duty, who := "Customs Service", what := "prescribe additional formulas and consider submitted special denaturing formulas", quote := "will from time to time prescribe additional" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.56», "e", some 4⟩, rules := [{ kind := .power, who := "Center director", what := "require sample of authorized denaturant submitted to appraiser", quote := "Center director may, if he deems it" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.56», "f", some 5⟩, rules := [{ kind := .prohibition, who := "CBP", what := "release oil free of duty until appraiser reports proper denaturing", quote := "No such oil shall be released free" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s10_560 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.560»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s10.560», "", none⟩, rules := [{ kind := .effect, who := "penalties on U.S. importers", what := "apply for violations of SFTA laws and regulations", exc := ["otherwise provided in this subpart"], quote := "will also apply to U.S. importers" }] }],
+    worded := [none] }
+
+noncomputable def c_s10_561 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.561»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s10.561», "", none⟩, rules := [{ kind := .exemption, who := "importer", what := "not subject to penalties under 19 U.S.C. 1592", cond := ["makes corrected claim promptly and voluntarily"], refs := [⟨UsLaw.Cfr.T19.«s10.510», "b", some 1⟩, ⟨UsLaw.Usc.T19.«s1592», "", none⟩], quote := "will not be subject to civil or" }] }],
+    worded := [none] }
+
+noncomputable def c_s10_562 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.562»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s10.562», "a", some 0⟩, rules := [{ kind := .effect, who := "corrected claim or statement", what := "deemed done promptly and voluntarily", cond := ["requirements of (a)(1), (a)(2), and (a)(3) are met"], exc := ["fraud or subsequent incorrect claim applies"], refs := [⟨UsLaw.Cfr.T19.«s10.562», "b", some 9⟩, ⟨UsLaw.Cfr.T19.«s10.562», "c", some 12⟩, ⟨UsLaw.Cfr.T19.«s10.562», "e", some 18⟩], quote := "will be deemed to have been done" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.562», "a/1/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.562», "a/1/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.562», "a/1/ii/A", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.562», "a/1/ii/B", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.562», "a/1/ii/C", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.562», "a/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.562», "a/3", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.562», "b", some 9⟩, rules := [{ kind := .prohibition, who := "importer", what := "make voluntary correction of claim", cond := ["acted fraudulently or claims made after knowing invalidity"], refs := [⟨UsLaw.Cfr.T19.«s10.562», "a/1/ii/C", some 6⟩], quote := "may not make a voluntary correction" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.562», "c", some 12⟩, rules := [{ kind := .duty, who := "person making corrected claim", what := "submit accompanying statement containing specified details", refs := [⟨UsLaw.Cfr.T19.«s10.562», "c/1", some 13⟩, ⟨UsLaw.Cfr.T19.«s10.562», "c/2", some 14⟩, ⟨UsLaw.Cfr.T19.«s10.562», "c/3", some 15⟩, ⟨UsLaw.Cfr.T19.«s10.562», "c/4", some 16⟩], quote := "each corrected claim must be accompanied" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.562», "c/1", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.562», "c/2", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.562», "c/3", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.562», "c/4", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.562», "d", some 17⟩, rules := [{ kind := .effect, who := "person", what := "deemed to have submitted required statement", cond := ["submitted info includes substantially same specified info"], refs := [⟨UsLaw.Cfr.T19.«s10.562», "c", some 12⟩], quote := "will be deemed to have submitted" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.562», "e", some 18⟩, rules := [{ kind := .duty, who := "U.S. importer", what := "tender actual loss of duties", when := "at time of claim or within 30 days", quote := "must tender any actual loss of duties" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.562», "f", some 19⟩, rules := [{ kind := .permission, who := "person", what := "qualify for prior disclosure treatment under 19 U.S.C. 1592(c)(4)", cond := ["fails to meet requirements of this section"], refs := [⟨UsLaw.Usc.T19.«s1592», "c/4", some 33⟩, ⟨UsLaw.Cfr.T19.«s162.74», "", none⟩], quote := "may nevertheless qualify for prior disclosure" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
+
+noncomputable def c_s10_57 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.57»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s10.57», "", none⟩, rules := [{ kind := .duty, who := "importer", what := "claim classification as seed potatoes or seed corn at entry", when := "at the time of entry", quote := "Claim for classification as seed potatoes under" },
+        { kind := .effect, who := "seed potatoes or seed corn classification", what := "allowed only if white/Irish potatoes or corn with official tag", quote := "classification shall be allowed only if the" },
+        { kind := .duty, who := "foreign government", what := "tag container with seed certificate and identifying symbol", quote := "tag shall bear a certificate to the" }] }],
+    worded := [none] }
+
+noncomputable def c_s10_570 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.570»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s10.570», "a", some 0⟩, rules := [{ kind := .right, who := "returned goods", what := "eligible for duty-free treatment after repair or alteration", cond := ["requirements of section met"], scope := "Singapore", refs := [⟨UsLaw.Cfr.T19.«s10.570», "b", some 1⟩, ⟨UsLaw.Cfr.T19.«s10.570», "c", some 2⟩], quote := "are eligible for duty-free treatment" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.570», "b", some 1⟩, rules := [{ kind := .exemption, who := "incomplete goods requiring standard manufacturing operation", what := "excluded from duty-free repair or alteration treatment", refs := [⟨UsLaw.Cfr.T19.«s10.570», "a", some 0⟩], quote := "will not apply to goods which" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.570», "c", some 2⟩, rules := [{ kind := .procedure, who := "entry filer", what := "apply documentary requirements of § 10.8(a)-(c)", refs := [⟨UsLaw.Cfr.T19.«s10.8», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s10.8», "b", some 3⟩, ⟨UsLaw.Cfr.T19.«s10.8», "c", some 4⟩], quote := "provisions of paragraphs (a), (b), and (c)" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s10_58 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.58»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s10.58», "a", some 0⟩, rules := [{ kind := .duty, who := "importer", what := "indelibly mark cloth from selvage to selvage at specified intervals", amt := "<= 10.16 centimeters; 7.62 centimeters", quote := "cloth shall be indelibly marked from selvage" },
+        { kind := .definition, who := "Bolting cloths composed of silk imported expressly for milling purposes", what := "cloths suitable and used for grading, screening, bolting, or sifting materials", quote := "Bolting cloths composed of silk imported expressly" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.58», "b", some 1⟩, rules := [{ kind := .permission, who := "importer", what := "mark unmarked bolting cloths in public stores under customs supervision", quote := "may be so marked by the importers" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s10_581 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.581»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s10.581», "", none⟩, rules := [{ kind := .purpose, who := "this subpart", what := "implements duty preference and customs provisions under CAFTA-DR", refs := [⟨UsLaw.Usc.T19.«s4001», "", none⟩], quote := "This subpart implements the duty preference" }] }],
+    worded := [none] }
+
+noncomputable def c_s10_582 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.582»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s10.582», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.582», "a", some 0⟩, rules := [{ kind := .definition, who := "Claim for preferential tariff treatment", what := "claim of CAFTA-DR duty rate and fee exemption", quote := "“Claim for preferential tariff treatment” means" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.582», "b", some 1⟩, rules := [{ kind := .definition, who := "Claim of origin", what := "claim that textile or apparel good is originating", quote := "“Claim of origin” means a claim" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.582», "c", some 2⟩, rules := [{ kind := .definition, who := "Customs authority", what := "competent governmental unit administering customs laws", quote := "“Customs authority” means the competent" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.582», "d", some 3⟩, rules := [{ kind := .definition, who := "Customs duty", what := "import duty or charge excluding specified exceptions", refs := [⟨UsLaw.Cfr.T19.«s10.582», "d/1", some 4⟩, ⟨UsLaw.Cfr.T19.«s10.582», "d/2", some 5⟩, ⟨UsLaw.Cfr.T19.«s10.582», "d/3", some 6⟩], quote := "“Customs duty” includes any customs" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.582», "d/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.582», "d/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.582», "d/3", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.582», "e", some 7⟩, rules := [{ kind := .definition, who := "Customs Valuation Agreement", what := "Agreement on Implementation of Article VII of GATT 1994", quote := "“Customs Valuation Agreement” means the" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.582», "f", some 8⟩, rules := [{ kind := .definition, who := "Days", what := "calendar days", quote := "“Days” means calendar days" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.582», "g", some 9⟩, rules := [{ kind := .definition, who := "Enterprise", what := "entity constituted or organized under applicable law", quote := "“Enterprise” means any entity constituted" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.582», "h", some 10⟩, rules := [{ kind := .definition, who := "GATT 1994", what := "General Agreement on Tariffs and Trade 1994", quote := "“GATT 1994” means the General" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.582», "i", some 11⟩, rules := [{ kind := .definition, who := "Harmonized System", what := "Harmonized Commodity Description and Coding System with notes", quote := "“Harmonized System” means the Harmonized" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.582», "j", some 12⟩, rules := [{ kind := .definition, who := "Heading", what := "first four digits in Harmonized System classification", quote := "“Heading” means the first four" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.582», "k", some 13⟩, rules := [{ kind := .definition, who := "HTSUS", what := "Harmonized Tariff Schedule of the United States", quote := "“HTSUS” means the Harmonized Tariff" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.582», "l", some 14⟩, rules := [{ kind := .definition, who := "Identical goods", what := "goods produced in same country, same in all respects", quote := "“Identical goods” means goods that" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.582», "m", some 15⟩, rules := [{ kind := .definition, who := "Indirect material", what := "good used in production or maintenance not physically incorporated", refs := [⟨UsLaw.Cfr.T19.«s10.582», "m/1", some 16⟩, ⟨UsLaw.Cfr.T19.«s10.582», "m/2", some 17⟩, ⟨UsLaw.Cfr.T19.«s10.582», "m/3", some 18⟩, ⟨UsLaw.Cfr.T19.«s10.582», "m/4", some 19⟩, ⟨UsLaw.Cfr.T19.«s10.582», "m/5", some 20⟩, ⟨UsLaw.Cfr.T19.«s10.582», "m/6", some 21⟩, ⟨UsLaw.Cfr.T19.«s10.582», "m/7", some 22⟩, ⟨UsLaw.Cfr.T19.«s10.582», "m/8", some 23⟩], quote := "“Indirect material” means a good" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.582», "m/1", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.582», "m/2", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.582», "m/3", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.582», "m/4", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.582», "m/5", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.582», "m/6", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.582», "m/7", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.582», "m/8", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.582», "n", some 24⟩, rules := [{ kind := .definition, who := "Originating", what := "qualifying under CAFTA-DR Chapter 4 and GN 29", quote := "“Originating” means qualifying for preferential" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.582», "o", some 25⟩, rules := [{ kind := .definition, who := "Party", what := "United States or specified Central American nation", refs := [⟨UsLaw.Cfr.T19.«s10.582», "o/1", some 26⟩, ⟨UsLaw.Cfr.T19.«s10.582», "o/2", some 27⟩], quote := "“Party” means:" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.582», "o/1", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.582», "o/2", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.582», "p", some 28⟩, rules := [{ kind := .definition, who := "Person", what := "natural person or enterprise", quote := "“Person” means a natural person" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.582», "q", some 29⟩, rules := [{ kind := .definition, who := "Preferential tariff treatment", what := "duty rate applicable under CAFTA-DR and fee exemption", quote := "“Preferential tariff treatment” means the" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.582», "r", some 30⟩, rules := [{ kind := .definition, who := "Subheading", what := "first six digits in Harmonized System classification", quote := "“Subheading” means the first six" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.582», "s", some 31⟩, rules := [{ kind := .definition, who := "Tariff preference level", what := "quantitative limit for non-originating apparel qualifying for preferences", refs := [⟨UsLaw.Cfr.T19.«s10.606», "", none⟩, ⟨UsLaw.Cfr.T19.«s10.610», "", none⟩], quote := "“Tariff preference level” means a" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.582», "t", some 32⟩, rules := [{ kind := .definition, who := "Textile or apparel good", what := "good listed in ATC Annex except Annex 3.29", quote := "“Textile or apparel good” means" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.582», "u", some 33⟩, rules := [{ kind := .definition, who := "Territory", what := "territory of Party or customs/sovereign territory of US", refs := [⟨UsLaw.Cfr.T19.«s10.582», "u/1", some 34⟩, ⟨UsLaw.Cfr.T19.«s10.582», "u/2", some 35⟩], quote := "“Territory” means:" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.582», "u/1", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.582», "u/2", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.582», "u/2/i", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.582», "u/2/ii", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.582», "u/2/iii", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.582», "v", some 39⟩, rules := [{ kind := .definition, who := "WTO", what := "World Trade Organization", quote := "“WTO” means the World Trade" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.582», "w", some 40⟩, rules := [{ kind := .definition, who := "WTO Agreement", what := "Marrakesh Agreement Establishing the World Trade Organization", quote := "“WTO Agreement” means the Marrakesh" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40] }
+
+noncomputable def c_s10_583 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.583»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s10.583», "a", some 0⟩, rules := [{ kind := .permission, who := "importer", what := "claim CAFTA-DR tariff preference based on certification or knowledge", refs := [⟨UsLaw.Cfr.T19.«s10.583», "a/1", some 1⟩, ⟨UsLaw.Cfr.T19.«s10.583», "a/2", some 2⟩, ⟨UsLaw.Cfr.T19.«s10.584», "", none⟩], quote := "An importer may make a claim" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.583», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.583», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.583», "b", some 3⟩, rules := [{ kind := .procedure, who := "importer", what := "claim preference by prefixing P or P+ to subheading", quote := "The claim is made by including" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.583», "c", some 4⟩, rules := [{ kind := .duty, who := "importer", what := "correct invalid claim, pay duties, and submit statement", when := "within 30 calendar days after discovery", refs := [⟨UsLaw.Cfr.T19.«s10.621», "", none⟩, ⟨UsLaw.Cfr.T19.«s10.623», "", none⟩], quote := "the importer must, within 30 calendar" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s10_584 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.584»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s10.584», "a", some 0⟩, rules := [{ kind := .duty, who := "importer", what := "submit copy of certification meeting requirements", cond := ["requested by Center director"], refs := [⟨UsLaw.Cfr.T19.«s10.584», "a/1", some 1⟩, ⟨UsLaw.Cfr.T19.«s10.584», "a/2", some 2⟩, ⟨UsLaw.Cfr.T19.«s10.584», "a/3", some 3⟩, ⟨UsLaw.Cfr.T19.«s10.584», "a/4", some 9⟩], quote := "must submit, at the request of" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.584», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.584», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.584», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.584», "a/3/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.584», "a/3/ii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.584», "a/3/iii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.584», "a/3/iv", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.584», "a/3/v", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.584», "a/4", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.584», "b", some 10⟩, rules := [{ kind := .duty, who := "certification", what := "signed and dated by responsible official or authorized agent", refs := [⟨UsLaw.Cfr.T19.«s10.584», "a", some 0⟩], quote := "must be signed and dated by" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.584», "c", some 11⟩, rules := [{ kind := .duty, who := "certification preparer", what := "complete certification in English or language of exporting Party", refs := [⟨UsLaw.Cfr.T19.«s10.584», "a", some 0⟩], quote := "must be completed in either the" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.584», "d", some 12⟩, rules := [{ kind := .permission, who := "exporter or producer", what := "prepare certification based on knowledge or producer's certification", refs := [⟨UsLaw.Cfr.T19.«s10.584», "d/1", some 13⟩, ⟨UsLaw.Cfr.T19.«s10.584», "d/2", some 14⟩], quote := "A certification may be prepared by" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.584», "d/1", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.584», "d/2", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.584», "e", some 15⟩, rules := [{ kind := .effect, who := "certification", what := "apply to single shipment or blanket 12-month period", amt := "12 months", refs := [⟨UsLaw.Cfr.T19.«s10.584», "e/1", some 16⟩, ⟨UsLaw.Cfr.T19.«s10.584», "e/2", some 17⟩], quote := "may be applicable to:" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.584», "e/1", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.584», "e/2", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.584», "f", some 18⟩, rules := [{ kind := .effect, who := "properly completed certification", what := "valid for four years following signature date", amt := "4 years", refs := [⟨UsLaw.Cfr.T19.«s10.584», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s10.584», "b", some 10⟩], quote := "will be accepted as valid for" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
+
+noncomputable def c_s10_585 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s10.585»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s10.585», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.585», "a/1", some 1⟩, rules := [{ kind := .effect, who := "importer", what := "deemed to certify good eligible for preferential tariff treatment", refs := [⟨UsLaw.Cfr.T19.«s10.583», "b", some 3⟩], quote := "Will be deemed to have certified" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.585», "a/2", some 2⟩, rules := [{ kind := .duty, who := "importer", what := "be responsible for truthfulness of claim and certification info", refs := [⟨UsLaw.Cfr.T19.«s10.584», "", none⟩], quote := "Is responsible for the truthfulness" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.585», "a/3", some 3⟩, rules := [{ kind := .duty, who := "importer", what := "submit requested supporting documents and provide exporter/producer relied-on information", quote := "responsible for submitting any supporting documents" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.585», "b", some 4⟩, rules := [{ kind := .effect, who := "importer", what := "responsibility under paragraph (a) not relieved by exporter/producer information", refs := [⟨UsLaw.Cfr.T19.«s10.585», "a", some 0⟩], quote := "will not relieve the importer" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.585», "c", some 5⟩, rules := [{ kind := .exemption, who := "importer", what := "exempt from civil or administrative penalties under 19 USC 1592", cond := ["promptly and voluntarily corrects claim or certification", "pays any duty owing"], refs := [⟨UsLaw.Usc.T19.«s1592», "", none⟩, ⟨UsLaw.Cfr.T19.«s10.621», "", none⟩, ⟨UsLaw.Cfr.T19.«s10.623», "", none⟩], quote := "not be subject to civil or" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def all : List Coverage := [c_s10_3030, c_s10_3031, c_s10_3032, c_s10_3033, c_s10_3034, c_s10_304, c_s10_305, c_s10_306, c_s10_307, c_s10_308, c_s10_309, c_s10_31, c_s10_310, c_s10_311, c_s10_33, c_s10_35, c_s10_36, c_s10_36a, c_s10_37, c_s10_38, c_s10_39, c_s10_4, c_s10_40, c_s10_401, c_s10_402, c_s10_41, c_s10_410, c_s10_411, c_s10_412, c_s10_413, c_s10_414, c_s10_415, c_s10_416, c_s10_41a, c_s10_41b, c_s10_420, c_s10_421, c_s10_422, c_s10_423, c_s10_424, c_s10_425, c_s10_43, c_s10_430, c_s10_431, c_s10_440, c_s10_441, c_s10_442, c_s10_450, c_s10_451, c_s10_452, c_s10_453, c_s10_454, c_s10_455, c_s10_456, c_s10_457, c_s10_458, c_s10_459, c_s10_46, c_s10_460, c_s10_461, c_s10_462, c_s10_463, c_s10_470, c_s10_471, c_s10_472, c_s10_473, c_s10_474, c_s10_48, c_s10_480, c_s10_481, c_s10_482, c_s10_483, c_s10_49, c_s10_490, c_s10_5, c_s10_501, c_s10_502, c_s10_510, c_s10_511, c_s10_512, c_s10_513, c_s10_514, c_s10_515, c_s10_52, c_s10_520, c_s10_521, c_s10_522, c_s10_53, c_s10_530, c_s10_531, c_s10_532, c_s10_533, c_s10_534, c_s10_535, c_s10_536, c_s10_537, c_s10_538, c_s10_539, c_s10_54, c_s10_540, c_s10_541, c_s10_542, c_s10_543, c_s10_550, c_s10_551, c_s10_552, c_s10_553, c_s10_554, c_s10_56, c_s10_560, c_s10_561, c_s10_562, c_s10_57, c_s10_570, c_s10_58, c_s10_581, c_s10_582, c_s10_583, c_s10_584, c_s10_585]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s4_70, c_s4_71, c_s4_72, c_s4_73, c_s4_74, c_s4_75, c_s4_76, c_s4_7a, c_s4_7b, c_s4_7c, c_s4_7d, c_s4_8, c_s4_80, c_s4_80a, c_s4_80b, c_s4_81, c_s4_81a, c_s4_82, c_s4_83, c_s4_84, c_s4_85, c_s4_86, c_s4_87, c_s4_88, c_s4_89, c_s4_9, c_s4_90, c_s4_91, c_s4_92, c_s4_93, c_s4_94, c_s4_94a, c_s4_95, c_s4_96, c_s4_97, c_s4_98, c_s4_99, c_s7_1].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s7_11, c_s7_2, c_s7_3, c_s7_4, c_s10_1001, c_s10_1002, c_s10_1003, c_s10_1004, c_s10_1005, c_s10_1006, c_s10_1007, c_s10_1008, c_s10_1009, c_s10_1010, c_s10_1011, c_s10_1012, c_s10_1013, c_s10_1014, c_s10_1015, c_s10_1016, c_s10_1017, c_s10_1018, c_s10_1019, c_s10_1020, c_s10_1021, c_s10_1022, c_s10_1023, c_s10_1024, c_s10_1025, c_s10_1026].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s10_1027, c_s10_1028, c_s10_1029, c_s10_1030, c_s10_1031, c_s10_1032, c_s10_431, c_s10_440, c_s10_441, c_s10_442, c_s10_450, c_s10_451, c_s10_452, c_s10_453, c_s10_454, c_s10_455, c_s10_456, c_s10_457, c_s10_458, c_s10_459, c_s10_460, c_s10_461, c_s10_462, c_s10_463, c_s10_470, c_s10_471, c_s10_472, c_s10_473, c_s10_474, c_s10_480, c_s10_481, c_s10_482, c_s10_483, c_s10_490, c_s10_501, c_s10_502, c_s10_510, c_s10_511, c_s10_512, c_s10_513, c_s10_514, c_s10_515, c_s10_520, c_s10_521, c_s10_522, c_s10_530, c_s10_531, c_s10_532].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s10_533, c_s10_534, c_s10_535, c_s10_536].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s10_3030, c_s10_3031, c_s10_3032, c_s10_3033, c_s10_3034, c_s10_304, c_s10_305, c_s10_306, c_s10_307, c_s10_308, c_s10_309, c_s10_31, c_s10_310, c_s10_311, c_s10_33, c_s10_35, c_s10_36, c_s10_36a, c_s10_37, c_s10_38, c_s10_39, c_s10_4, c_s10_40, c_s10_401, c_s10_402, c_s10_41, c_s10_410, c_s10_411, c_s10_412, c_s10_413, c_s10_414, c_s10_415, c_s10_416, c_s10_41a, c_s10_41b, c_s10_420, c_s10_421, c_s10_422, c_s10_423, c_s10_424, c_s10_425, c_s10_43, c_s10_430, c_s10_431].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s10_440, c_s10_441, c_s10_442, c_s10_450, c_s10_451, c_s10_452, c_s10_453, c_s10_454, c_s10_455, c_s10_456, c_s10_457, c_s10_458, c_s10_459, c_s10_46, c_s10_460, c_s10_461, c_s10_462, c_s10_463, c_s10_470, c_s10_471, c_s10_472, c_s10_473, c_s10_474, c_s10_48, c_s10_480, c_s10_481, c_s10_482, c_s10_483, c_s10_49, c_s10_490, c_s10_5, c_s10_501, c_s10_502, c_s10_510, c_s10_511, c_s10_512, c_s10_513, c_s10_514, c_s10_515, c_s10_52, c_s10_520, c_s10_521, c_s10_522, c_s10_53, c_s10_530].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s10_531, c_s10_532, c_s10_533, c_s10_534, c_s10_535, c_s10_536, c_s10_537, c_s10_538, c_s10_539, c_s10_54, c_s10_540, c_s10_541, c_s10_542, c_s10_543, c_s10_550, c_s10_551, c_s10_552, c_s10_553, c_s10_554, c_s10_56, c_s10_560, c_s10_561, c_s10_562, c_s10_57, c_s10_570, c_s10_58, c_s10_581, c_s10_582, c_s10_583, c_s10_584, c_s10_585].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T19.N2

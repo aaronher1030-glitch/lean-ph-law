@@ -1,1004 +1,784 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Cfr.T7.S25
 import UsLaw.Cfr.T7.S26
-import UsLaw.Cfr.T7.S9
-import UsLaw.Usc.T7.S2
+import UsLaw.Cfr.T7.S27
 
 namespace UsLaw.Rules.Cfr.T7.N46
 open UsLaw
 
-noncomputable def c_s923_2 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s923.2»,
+noncomputable def c_s29_2530 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2530»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s923.2», "", none⟩, rules := [{ kind := .definition, who := "Act", what := "Public Act No. 10 as amended and reenacted", quote := "Act means Public Act No. 10" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2530», "", none⟩, rules := [{ kind := .definition, who := "Leaf structure", what := "cell development of leaf as indicated by porosity", quote := "cell development of a leaf" }] }],
     worded := [none] }
 
-noncomputable def c_s923_3 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s923.3»,
+noncomputable def c_s29_2531 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2531»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s923.3», "", none⟩, rules := [{ kind := .definition, who := "Person", what := "individual, partnership, corporation, association, or business unit", quote := "Person means an individual, partnership, corporation" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2531», "", none⟩, rules := [{ kind := .definition, who := "Length", what := "linear measurement of cured tobacco leaves", quote := "linear measurement of cured tobacco" }] }],
     worded := [none] }
 
-noncomputable def c_s923_10 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s923.10»,
+noncomputable def c_s29_2532 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2532»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s923.10», "", none⟩, rules := [{ kind := .definition, who := "Size", what := "greatest diameter through cherry center or Secretary-approved committee specification", quote := "Size means the greatest diameter, measured" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2532», "", none⟩, rules := [{ kind := .definition, who := "Lot", what := "pile, basket, bulk, or definite package unit", quote := "pile, basket, bulk, or more" }] }],
     worded := [none] }
 
-noncomputable def c_s923_11 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s923.11»,
+noncomputable def c_s29_2533 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2533»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s923.11», "", none⟩, rules := [{ kind := .definition, who := "Grower", what := "person producing cherries for market with proprietary interest", quote := "Grower is synonymous with producer and" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2533», "", none⟩, rules := [{ kind := .definition, who := "Maturity", what := "degree of ripeness", quote := "degree of ripeness" }] }],
     worded := [none] }
 
-noncomputable def c_s923_12 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s923.12»,
+noncomputable def c_s29_2534 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2534»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s923.12», "", none⟩, rules := [{ kind := .definition, who := "Handler", what := "person handling cherries, excluding common or contract carriers", quote := "Handler is synonymous with shipper and" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2534», "", none⟩, rules := [{ kind := .definition, who := "Mixed color or variegated (M)", what := "distinctly different colors mingled together or qualifying discolored leaf", refs := [⟨UsLaw.Cfr.T7.«s29.2632», "", none⟩], quote := "Distinctly different colors of the type" }] }],
     worded := [none] }
 
-noncomputable def c_s923_13 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s923.13»,
+noncomputable def c_s29_2535 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2535»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s923.13», "", none⟩, rules := [{ kind := .definition, who := "Handle", what := "place cherries in commerce outside production area", exc := ["transporting to packing facility within area"], refs := [⟨UsLaw.Cfr.T7.«s923.4», "", none⟩], quote := "Handle and ship are synonymous and" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2535», "", none⟩, rules := [{ kind := .definition, who := "Nested", what := "Type 22 or 23 tobacco arranged to conceal foreign matter or inferiority", refs := [⟨UsLaw.Cfr.T7.«s29.2638», "", none⟩], quote := "loaded, packed, or arranged to conceal" }] }],
     worded := [none] }
 
-noncomputable def c_s923_14 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s923.14»,
+noncomputable def c_s29_2536 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2536»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s923.14», "", none⟩, rules := [{ kind := .definition, who := "District", what := "specified production area subdivision or prescription under § 923.31(m)", refs := [⟨UsLaw.Cfr.T7.«s923.14», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s923.14», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s923.31», "m", some 12⟩], quote := "District means the applicable one of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.14», "a", some 0⟩, rules := [{ kind := .definition, who := "District 1", what := "Chelan, Okanogan, Douglas, Grant, Lincoln, Spokane, Pend Oreille, Stevens, Ferry", quote := "District 1 shall include the Counties" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.14», "b", some 1⟩, rules := [{ kind := .definition, who := "District 2", what := "Kittitas, Yakima, Klickitat, Benton, Adams, Franklin, Walla Walla, Whitman, Columbia, Garfield, Asotin", quote := "District 2 shall include the counties" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s923_142 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s923.142»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s923.142», "a", some 0⟩, rules := [{ kind := .effect, who := "reserve fund", what := "deemed appropriate and necessary for committee maintenance", amt := "<= approximately 1 fiscal year's expenses", refs := [⟨UsLaw.Cfr.T7.«s923.42», "", none⟩], quote := "establishment of a reserve fund of" },
-        { kind := .permission, who := "committee", what := "expend reserve funds for section 923.42 expenses", refs := [⟨UsLaw.Cfr.T7.«s923.42», "", none⟩], quote := "committee is authorized to expend any" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.142», "b", some 1⟩, rules := [{ kind := .definition, who := "Terms used in this section", what := "meaning given in marketing agreement and order", quote := "Terms used in this section shall" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s923_15 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s923.15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s923.15», "", none⟩, rules := [{ kind := .definition, who := "Export", what := "ship cherries beyond continental boundaries of United States", quote := "Export means to ship cherries beyond" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2536», "", none⟩, rules := [{ kind := .definition, who := "No grade", what := "designation for specified defective or contaminated tobacco lots", refs := [⟨UsLaw.Cfr.T7.«s29.2638», "", none⟩], quote := "designation applied to a lot" }] }],
     worded := [none] }
 
-noncomputable def c_s923_16 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s923.16»,
+noncomputable def c_s29_2537 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2537»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s923.16», "", none⟩, rules := [{ kind := .definition, who := "Pack", what := "arrangement, size, weight, count, or grade in container", refs := [⟨UsLaw.Cfr.T7.«s923.17», "", none⟩], quote := "Pack means the specific arrangement, size" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2537», "", none⟩, rules := [{ kind := .definition, who := "Offtype", what := "tobacco unclassifiable as Fire-cured Types 22, 23, or 96", refs := [⟨UsLaw.Cfr.T7.«s29.2638», "", none⟩], quote := "cannot be classified as Fire-cured" }] }],
     worded := [none] }
 
-noncomputable def c_s923_17 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s923.17»,
+noncomputable def c_s29_2538 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2538»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s923.17», "", none⟩, rules := [{ kind := .definition, who := "Container", what := "receptacle used in packaging or handling cherries", refs := [⟨UsLaw.Cfr.T7.«s923.5», "", none⟩], quote := "Container means a box, bag, crate" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2538», "", none⟩, rules := [{ kind := .definition, who := "Oil", what := "soft, semifluid constituent of tobacco", quote := "soft, semifluid constituent of tobacco" }] }],
     worded := [none] }
 
-noncomputable def c_s923_20 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s923.20»,
+noncomputable def c_s29_2539 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2539»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s923.20», "", none⟩, rules := [{ kind := .establishment, who := "Secretary", what := "Washington Cherry Marketing Committee of sixteen members and alternates", quote := "There is hereby established a Washington" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2539», "", none⟩, rules := [{ kind := .definition, who := "Order (case)", what := "state of tobacco with respect to moisture content", quote := "state of tobacco with respect" }] }],
     worded := [none] }
 
-noncomputable def c_s923_21 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s923.21»,
+noncomputable def c_s29_2540 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2540»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s923.21», "", none⟩, rules := [{ kind := .effect, who := "committee member", what := "term of two years beginning April 1, max three", amt := "2 years", quote := "The term of office of each" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2540», "", none⟩, rules := [{ kind := .definition, who := "Package", what := "hogshead, tierce, case, bale, or securely enclosed parcel", quote := "securely enclosed parcel or bundle" }] }],
     worded := [none] }
 
-noncomputable def c_s923_22 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s923.22»,
+noncomputable def c_s29_2541 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2541»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s923.22», "a", some 0⟩, rules := [{ kind := .permission, who := "growers and handlers", what := "submit nominations for initial members to Secretary", refs := [⟨UsLaw.Cfr.T7.«s923.20», "", none⟩], quote := "Nominations for each of the ten" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.22», "b/1", some 2⟩, rules := [{ kind := .duty, who := "committee", what := "hold annual nomination meetings by March 1 and report", when := "not later than March 1", quote := "The committee shall hold or cause" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.22», "b/2", some 3⟩, rules := [{ kind := .permission, who := "growers", what := "vote once per nominee in district where producing", refs := [⟨UsLaw.Cfr.T7.«s923.14», "", none⟩], quote := "Only growers, including duly authorized officers" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.22», "b/3", some 4⟩, rules := [{ kind := .permission, who := "handlers", what := "vote once per nominee in district where handling", refs := [⟨UsLaw.Cfr.T7.«s923.14», "", none⟩], quote := "Only handlers, including duly authorized officers" }] }],
-    worded := [some 0, some 2, some 3, some 4] }
-
-noncomputable def c_s923_23 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s923.23»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s923.23», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "select ten grower and six handler members and alternates", refs := [⟨UsLaw.Cfr.T7.«s923.20», "", none⟩, ⟨UsLaw.Cfr.T7.«s923.22», "", none⟩], quote := "the Secretary shall select the ten" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2541», "", none⟩, rules := [{ kind := .definition, who := "Packing", what := "lot of packages submitted together under common identification", quote := "lot of tobacco consisting of" }] }],
     worded := [none] }
 
-noncomputable def c_s923_236 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s923.236»,
+noncomputable def c_s29_2542 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2542»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s923.236», "", none⟩, rules := [{ kind := .effect, who := "assessment rate", what := "$0.20 per ton for Washington Cherry Committee", when := "on and after April 1, 2019", amt := "$0.20 per ton", quote := "assessment rate of $0.20 per" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2542», "", none⟩, rules := [{ kind := .definition, who := "Quality", what := "division of group or second factor of grade", quote := "division of a group or" }] }],
     worded := [none] }
 
-noncomputable def c_s923_24 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s923.24»,
+noncomputable def c_s29_2543 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2543»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s923.24», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "select members and alternates without nominations upon failure", refs := [⟨UsLaw.Cfr.T7.«s923.20», "", none⟩, ⟨UsLaw.Cfr.T7.«s923.22», "", none⟩], quote := "the Secretary may, without regard to" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2543», "", none⟩, rules := [{ kind := .definition, who := "Raw", what := "freshly harvested tobacco before curing process begins", quote := "Freshly harvested tobacco or tobacco" }] }],
     worded := [none] }
 
-noncomputable def c_s923_25 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s923.25»,
+noncomputable def c_s29_2544 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2544»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s923.25», "", none⟩, rules := [{ kind := .duty, who := "nominee", what := "qualify by filing written acceptance with USDA prior to selection", quote := "Any person prior to selection as" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2544», "", none⟩, rules := [{ kind := .definition, who := "Resweated", what := "condition of tobacco refermented under high heat/moisture or artificial sweat", quote := "passed through a second fermentation" }] }],
     worded := [none] }
 
-noncomputable def c_s923_26 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s923.26»,
+noncomputable def c_s29_2545 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2545»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s923.26», "", none⟩, rules := [{ kind := .procedure, who := "Secretary", what := "fill vacancies by nomination and selection or Secretary appointment", refs := [⟨UsLaw.Cfr.T7.«s923.20», "", none⟩, ⟨UsLaw.Cfr.T7.«s923.22», "", none⟩, ⟨UsLaw.Cfr.T7.«s923.23», "", none⟩], quote := "To fill any vacancy occasioned by" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2545», "", none⟩, rules := [{ kind := .definition, who := "Rework", what := "Type 22 or 23 tobacco needing sorting or preparation", refs := [⟨UsLaw.Cfr.T7.«s29.2638», "", none⟩], quote := "needs to be resorted or" }] }],
     worded := [none] }
 
-noncomputable def c_s923_27 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s923.27»,
+noncomputable def c_s29_2546 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2546»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s923.27», "", none⟩, rules := [{ kind := .duty, who := "alternate member", what := "act in place of member during absence or vacancy", refs := [⟨UsLaw.Cfr.T7.«s923.20», "", none⟩], quote := "An alternate member of the committee" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2546», "", none⟩, rules := [{ kind := .definition, who := "Semicured", what := "tobacco in curing process or partially cured", refs := [⟨UsLaw.Cfr.T7.«s29.2638», "", none⟩], quote := "partially but not thoroughly cured" }] }],
     worded := [none] }
 
-noncomputable def c_s923_30 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s923.30»,
+noncomputable def c_s29_2547 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2547»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s923.30», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.30», "a", some 0⟩, rules := [{ kind := .power, who := "committee", what := "administer provisions of this part", quote := "To administer the provisions of this" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.30», "b", some 1⟩, rules := [{ kind := .power, who := "committee", what := "receive, investigate, and report violation complaints to Secretary", quote := "To receive, investigate, and report to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.30», "c", some 2⟩, rules := [{ kind := .power, who := "committee", what := "make and adopt rules and regulations", quote := "To make and adopt rules and" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.30», "d", some 3⟩, rules := [{ kind := .power, who := "committee", what := "recommend amendments to this part to Secretary", quote := "To recommend to the Secretary amendments" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s923_31 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s923.31»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s923.31», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.31», "a", some 0⟩, rules := [{ kind := .duty, who := "committee", what := "select chairman and officers and define their duties", quote := "To select a chairman and such" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.31», "b", some 1⟩, rules := [{ kind := .duty, who := "committee", what := "appoint employees and agents, set compensation, define duties", quote := "To appoint such employees, agents, and" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.31», "c", some 2⟩, rules := [{ kind := .duty, who := "committee", what := "submit annual budget and assessment rate recommendation to Secretary", when := "after beginning of fiscal period", refs := [⟨UsLaw.Cfr.T7.«s923.7», "", none⟩, ⟨UsLaw.Cfr.T7.«s923.41», "", none⟩], quote := "To submit to the Secretary as" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.31», "d", some 3⟩, rules := [{ kind := .duty, who := "committee", what := "keep minutes, books, and records subject to Secretary examination", quote := "To keep minutes, books, and records" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.31», "e", some 4⟩, rules := [{ kind := .duty, who := "committee", what := "prepare periodic financial statements and make available for examination", quote := "To prepare periodic statements of the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.31», "f", some 5⟩, rules := [{ kind := .duty, who := "committee", what := "cause books to be audited annually by competent accountant", when := "at least once each fiscal year", refs := [⟨UsLaw.Cfr.T7.«s923.7», "", none⟩], quote := "To cause its books to be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.31», "g", some 6⟩, rules := [{ kind := .duty, who := "committee", what := "act as intermediary between Secretary and grower or handler", quote := "To act as intermediary between the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.31», "h", some 7⟩, rules := [{ kind := .duty, who := "committee", what := "investigate and assemble data on cherry growing, handling, marketing", refs := [⟨UsLaw.Cfr.T7.«s923.5», "", none⟩], quote := "To investigate and assemble data on" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.31», "i", some 8⟩, rules := [{ kind := .duty, who := "committee", what := "submit available information requested by Secretary", quote := "To submit to the Secretary such" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.31», "j", some 9⟩, rules := [{ kind := .duty, who := "committee", what := "notify producers and handlers of regulatory recommendation meetings", quote := "To notify producers and handlers of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.31», "k", some 10⟩, rules := [{ kind := .duty, who := "committee", what := "give Secretary same meeting notice as committee members", quote := "To give the Secretary the same" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.31», "l", some 11⟩, rules := [{ kind := .duty, who := "committee", what := "investigate compliance with provisions of this part", quote := "To investigate compliance with the provisions" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.31», "m", some 12⟩, rules := [{ kind := .power, who := "committee", what := "redefine districts and reapportion representation with Secretary approval", refs := [⟨UsLaw.Cfr.T7.«s923.14», "", none⟩, ⟨UsLaw.Cfr.T7.«s923.20», "", none⟩], quote := "redefine the districts into which the" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s923_32 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s923.32»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s923.32», "a", some 0⟩, rules := [{ kind := .procedure, who := "committee", what := "require twelve members for quorum and nine concurring votes", amt := "12 members, 9 votes", refs := [⟨UsLaw.Cfr.T7.«s923.20», "", none⟩], quote := "Twelve members of the committee, including" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.32», "b", some 1⟩, rules := [{ kind := .permission, who := "committee", what := "hold simultaneous meetings of assembled groups across multiple places", quote := "The committee may provide for simultaneous" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.32», "c", some 2⟩, rules := [{ kind := .permission, who := "committee", what := "vote by telegraph, telephone, or other communication means", exc := ["assembled meeting is held"], quote := "The committee may vote by telegraph" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s923_322 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s923.322»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s923.322», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.322», "a", some 0⟩, rules := [{ kind := .prohibition, who := "handler", what := "not handle non-light sweet cherries unless grading Washington No. 1", exc := ["otherwise provided in this section"], quote := "No handler shall handle, except" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.322», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.322», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "handler", what := "not handle Rainier/lightly colored cherries failing diameter tolerances", exc := ["otherwise provided in this section"], refs := [⟨UsLaw.Cfr.T7.«s923.322», "b", some 1⟩], quote := "at least 90 percent, by count" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.322», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "handler", what := "not handle other cherries failing diameter tolerances", exc := ["otherwise provided in this section"], refs := [⟨UsLaw.Cfr.T7.«s923.322», "b", some 1⟩], quote := "at least 90 percent, by count" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.322», "c", some 4⟩, rules := [{ kind := .prohibition, who := "handler", what := "not handle lightly colored sweet cherries failing soluble solids minimum", exc := ["otherwise provided in this section"], quote := "meet a minimum of 17 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.322», "d/1", some 6⟩, rules := [{ kind := .duty, who := "handler", what := "pack row count/size designations conforming to table", cond := ["containers marked with row count/size"], quote := "When containers of cherries are marked" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.322», "d/2", some 7⟩, rules := [{ kind := .duty, who := "handler", what := "ensure marked minimum diameter meets lot and container tolerances", cond := ["containers marked with minimum diameter"], quote := "When containers of cherries are marked" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.322», "e", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.322», "e/1", some 9⟩, rules := [{ kind := .duty, who := "handler", what := "ensure 90 percent exhibit blush and max 20 percent absent", cond := ["cherries marked as premium"], refs := [⟨UsLaw.Cfr.T7.«s923.322», "e", some 8⟩], quote := "90 percent, by count, of such" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.322», "e/2", some 10⟩, rules := [{ kind := .duty, who := "handler", what := "ensure cherries marked premium meet specified diameter tolerances", cond := ["cherries marked as premium"], refs := [⟨UsLaw.Cfr.T7.«s923.322», "e", some 8⟩], quote := "at least 90 percent, by count" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.322», "f/1", some 12⟩, rules := [{ kind := .procedure, who := "person", what := "apply for Special Purpose Shipment Certificate before packing outside area", refs := [⟨UsLaw.Cfr.T7.«s923.322», "ii", some 13⟩], quote := "Persons desiring to ship or receive" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.322», "ii", some 13⟩, rules := [{ kind := .duty, who := "applicant", what := "furnish weekly special purpose shipment report", when := "at close of business every Friday", refs := [⟨UsLaw.Cfr.T7.«s923.322», "ii/i", some 14⟩, ⟨UsLaw.Cfr.T7.«s923.322», "ii/ii", some 15⟩, ⟨UsLaw.Cfr.T7.«s923.322», "ii/iii", some 16⟩, ⟨UsLaw.Cfr.T7.«s923.322», "ii/iv", some 17⟩], quote := "Each approved applicant shall furnish" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.322», "ii/i", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.322», "ii/ii", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.322», "ii/iii", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.322», "ii/iv", some 17⟩, rules := [{ kind := .power, who := "committee", what := "rescind or deny Special Purpose Shipment Certificate approval", refs := [⟨UsLaw.Cfr.T7.«s923.322», "ii", some 13⟩], quote := "The committee may rescind or deny" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.322», "ii/iv/1", some 18⟩, rules := [{ kind := .exemption, who := "person", what := "handle home-use cherry shipment without regard to regulation", cond := ["under 100 pounds net and marked not for resale"], refs := [⟨UsLaw.Cfr.T7.«s923.322», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s923.322», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s923.322», "c", some 4⟩, ⟨UsLaw.Cfr.T7.«s923.322», "d/1", some 6⟩, ⟨UsLaw.Cfr.T7.«s923.322», "d/2", some 7⟩, ⟨UsLaw.Cfr.T7.«s923.322», "e", some 8⟩, ⟨UsLaw.Cfr.T7.«s923.322», "ii/iv/2", some 19⟩, ⟨UsLaw.Cfr.T7.«s923.322», "ii/iv/3", some 20⟩, ⟨UsLaw.Cfr.T7.«s923.41», "", none⟩, ⟨UsLaw.Cfr.T7.«s923.55», "", none⟩], quote := "may be handled without regard to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.322», "ii/iv/2", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.322», "ii/iv/3", some 20⟩, rules := [{ kind := .definition, who := "Washington No. 1 and diameter", what := "terms defined per Washington State Standards for Grades of Sweet Cherries", quote := "Washington No. 1 and diameter shall" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
-
-noncomputable def c_s923_33 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s923.33»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s923.33», "", none⟩, rules := [{ kind := .right, who := "committee member", what := "reimbursement of necessary expenses and compensation up to $10/day", amt := "$10 per day", quote := "The members of the committee, and" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2547», "", none⟩, rules := [{ kind := .definition, who := "Semifired (SF)", what := "tobacco partially or lightly smoked", quote := "partially or lightly smoked or" }] }],
     worded := [none] }
 
-noncomputable def c_s923_34 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s923.34»,
+noncomputable def c_s29_2548 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2548»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s923.34», "", none⟩, rules := [{ kind := .duty, who := "committee", what := "prepare and mail annual report to Secretary prior to year-end", when := "prior to last day of fiscal period", refs := [⟨UsLaw.Cfr.T7.«s923.7», "", none⟩], quote := "The committee shall, prior to the" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2548», "", none⟩, rules := [{ kind := .definition, who := "Side", what := "phase of quality, color, length, or peculiar characteristic", quote := "certain phase of quality, color" }] }],
     worded := [none] }
 
-noncomputable def c_s923_4 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s923.4»,
+noncomputable def c_s29_2549 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2549»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s923.4», "", none⟩, rules := [{ kind := .definition, who := "Production area", what := "specified Washington counties and all Washington counties east thereof", quote := "Production area means the counties of" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2549», "", none⟩, rules := [{ kind := .definition, who := "Size", what := "length of tobacco leaves excluding strip form", refs := [⟨UsLaw.Cfr.T7.«s29.2606», "", none⟩], quote := "length of tobacco leaves" }] }],
     worded := [none] }
 
-noncomputable def c_s923_40 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s923.40»,
+noncomputable def c_s29_2550 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2550»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s923.40», "", none⟩, rules := [{ kind := .power, who := "committee", what := "incur expenses found reasonable by Secretary for each fiscal period", refs := [⟨UsLaw.Cfr.T7.«s923.7», "", none⟩, ⟨UsLaw.Cfr.T7.«s923.41», "", none⟩], quote := "The committee is authorized to incur" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2550», "", none⟩, rules := [{ kind := .definition, who := "Sound", what := "free of damage", quote := "Free of damage" }] }],
     worded := [none] }
 
-noncomputable def c_s923_41 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s923.41»,
+noncomputable def c_s29_2551 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2551»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s923.41», "a", some 0⟩, rules := [{ kind := .duty, who := "first handler", what := "pay pro rata share of committee expenses upon demand", refs := [⟨UsLaw.Cfr.T7.«s923.41», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s923.40», "", none⟩], quote := "Each person who first handles cherries" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.41», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "fix or increase rate of assessment for fiscal period", refs := [⟨UsLaw.Cfr.T7.«s923.41», "a", some 0⟩], quote := "The Secretary shall fix the rate" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.41», "c", some 2⟩, rules := [{ kind := .effect, who := "handler", what := "unpaid assessments subject to interest or late payment charges", refs := [⟨UsLaw.Cfr.T7.«s923.41», "a", some 0⟩], quote := "assessment may be subject to an" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s923_42 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s923.42»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s923.42», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.42», "a/1", some 1⟩, rules := [{ kind := .duty, who := "committee", what := "credit refund against following fiscal period", exc := ["person demands repayment"], refs := [⟨UsLaw.Cfr.T7.«s923.42», "a/2", some 2⟩], quote := "each person entitled to a proportionate" },
-        { kind := .duty, who := "committee", what := "pay repayment to demanding person", when := "person demands repayment", quote := "in which event it shall be" },
-        { kind := .permission, who := "committee", what := "apply excess sums to person's outstanding obligations", quote := "may be applied by the committee" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.42», "a/2", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "permit carrying over excess funds as reserve", quote := "may determine that it is appropriate" },
-        { kind := .permission, who := "committee", what := "use reserve to finance operations prior to income", quote := "may also be used by the" },
-        { kind := .duty, who := "committee", what := "return used funds to reserve when available", quote := "shall be returned to the reserve" },
-        { kind := .power, who := "Secretary", what := "determine disposition of remaining liquidation funds", when := "upon termination of this part", quote := "shall be disposed of in such" },
-        { kind := .duty, who := "Secretary", what := "return liquidation funds pro rata to contributors", when := "upon termination of this part", quote := "such funds shall be returned pro" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.42», "b", some 3⟩, rules := [{ kind := .duty, who := "committee", what := "use funds solely for specified purposes", quote := "shall be used solely for the" },
-        { kind := .power, who := "Secretary", what := "require accounting for all receipts and disbursements", quote := "may at any time require the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.42», "c", some 4⟩, rules := [{ kind := .duty, who := "member of the committee", what := "account for receipts and deliver property to successor", when := "upon removal or expiration of term", quote := "such member shall account for all" },
-        { kind := .duty, who := "member of the committee", what := "execute instruments to vest title in successor", when := "upon removal or expiration of term", quote := "shall execute such assignments and other" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s923_43 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s923.43»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s923.43», "", none⟩, rules := [{ kind := .permission, who := "committee", what := "accept voluntary contributions", refs := [⟨UsLaw.Cfr.T7.«s923.45», "", none⟩], quote := "may accept voluntary contributions but these" },
-        { kind := .prohibition, who := "committee", what := "use voluntary contributions except under section 923.45", refs := [⟨UsLaw.Cfr.T7.«s923.45», "", none⟩], quote := "shall only be used to pay" },
-        { kind := .duty, who := "committee", what := "retain complete control of contributions use", quote := "committee shall retain complete control of" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2551», "", none⟩, rules := [{ kind := .definition, who := "Special factor", what := "authorized symbol or term showing peculiar side modifying grade", refs := [⟨UsLaw.Cfr.T7.«s29.2626», "", none⟩], quote := "symbol or term authorized to" }] }],
     worded := [none] }
 
-noncomputable def c_s923_45 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s923.45»,
+noncomputable def c_s29_2552 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2552»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s923.45», "", none⟩, rules := [{ kind := .power, who := "committee", what := "establish marketing research and development projects", refs := [⟨UsLaw.Cfr.T7.«s923.41», "", none⟩], quote := "may establish or provide for the" },
-        { kind := .duty, who := "committee", what := "pay project expenses from section 923.41 funds", refs := [⟨UsLaw.Cfr.T7.«s923.41», "", none⟩], quote := "shall be paid from funds collected" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2552», "", none⟩, rules := [{ kind := .definition, who := "Steam-dried", what := "unfermented tobacco prepared for storage by steam equipment", quote := "prepared for storage by means" }] }],
     worded := [none] }
 
-noncomputable def c_s923_5 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s923.5»,
+noncomputable def c_s29_2553 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2553»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s923.5», "", none⟩, rules := [{ kind := .definition, who := "Cherries", what := "all sweet cherries grown in production area (Prunus avium)", refs := [⟨UsLaw.Cfr.T7.«s923.4», "", none⟩], quote := "Cherries means all varieties of sweet" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2553», "", none⟩, rules := [{ kind := .definition, who := "Stem", what := "midrib or large central vein of tobacco leaf", quote := "midrib or large central vein" }] }],
     worded := [none] }
 
-noncomputable def c_s923_50 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s923.50»,
+noncomputable def c_s29_2554 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2554»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s923.50», "a", some 0⟩, rules := [{ kind := .duty, who := "committee", what := "submit marketing policy report to Secretary", when := "each season prior to recommendations", refs := [⟨UsLaw.Cfr.T7.«s923.51», "", none⟩], quote := "shall submit to the Secretary a" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.50», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.50», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.50», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.50», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.50», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.50», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.50», "a/7", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.50», "a/8", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.50», "b", some 9⟩, rules := [{ kind := .duty, who := "committee", what := "submit revised marketing policy report to Secretary", cond := ["advisable to modify policy substantially"], quote := "shall submit to the Secretary a" },
-        { kind := .duty, who := "committee", what := "publicly announce contents of marketing policy reports", quote := "shall publicly announce the contents of" },
-        { kind := .duty, who := "committee", what := "maintain policy report copies for examination", quote := "copies thereof shall be maintained in" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2554», "", none⟩, rules := [{ kind := .definition, who := "Stemmed", what := "form of tobacco with stems or midribs removed", quote := "stems or midribs have been" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_2555 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2555»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2555», "", none⟩, rules := [{ kind := .definition, who := "Strength", what := "stress tobacco leaf can bear without tearing", quote := "stress a tobacco leaf can" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_2556 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2556»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2556», "", none⟩, rules := [{ kind := .definition, who := "Strips", what := "sides of tobacco leaf without stem or lot thereof", quote := "sides of a tobacco leaf" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_2557 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2557»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2557», "", none⟩, rules := [{ kind := .definition, who := "Subgrade", what := "any grade modified by a special factor symbol", quote := "modified by a special factor" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_2558 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2558»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2558», "", none⟩, rules := [{ kind := .definition, who := "Sweated", what := "condition of tobacco passed through natural fermentation", quote := "passed through one or more" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_2559 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2559»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2559», "", none⟩, rules := [{ kind := .definition, who := "Sweating", what := "condition of tobacco in process of fermentation", quote := "in the process of fermentation" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_2560 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2560»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2560», "", none⟩, rules := [{ kind := .definition, who := "Tobacco", what := "cured tobacco before entering manufacturing processes", quote := "cured and stripped from the" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_2561 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2561»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2561», "", none⟩, rules := [{ kind := .definition, who := "Tobacco products", what := "manufactured tobacco", quote := "Manufactured tobacco, including cigarettes" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_2562 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2562»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2562», "", none⟩, rules := [{ kind := .definition, who := "Type", what := "division of class of tobacco with common characteristics", quote := "division of a class of" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_2563 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2563»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2563», "", none⟩, rules := [{ kind := .definition, who := "Type 22", what := "Eastern District Fire-cured tobacco produced in specified region", quote := "Eastern District Fire-cured" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_2564 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2564»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2564», "", none⟩, rules := [{ kind := .definition, who := "Type 23", what := "Western District Fire-cured or Dark-fired tobacco produced in specified region", quote := "Western District Fire-cured or Dark-fired" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_2565 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2565»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2565», "", none⟩, rules := [{ kind := .definition, who := "Type 96", what := "Foreign-grown Fire-cured tobacco produced outside United States", quote := "Foreign-grown Fire-cured produced in countries" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_2566 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2566»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2566», "", none⟩, rules := [{ kind := .definition, who := "Undried", what := "condition of unfermented tobacco not air-dried or steam-dried", quote := "not been air-dried or steam-dried" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_2567 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2567»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2567», "", none⟩, rules := [{ kind := .definition, who := "Uniformity", what := "consistency of tobacco lot expressed as percentage", refs := [⟨UsLaw.Cfr.T7.«s29.2630», "", none⟩], quote := "describes the consistency of a" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_2568 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2568»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2568», "", none⟩, rules := [{ kind := .definition, who := "Unsound (U)", what := "damaged under 20 percent", refs := [⟨UsLaw.Cfr.T7.«s29.2636», "", none⟩], quote := "Damaged under 20 percent" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_2569 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2569»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2569», "", none⟩, rules := [{ kind := .definition, who := "Unstemmed", what := "tobacco form with stems or midribs intact", quote := "stems or midribs have not" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_2570 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2570»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2570», "", none⟩, rules := [{ kind := .definition, who := "Wet (W)", what := "sound tobacco containing excessive moisture causing unsafe order", refs := [⟨UsLaw.Cfr.T7.«s29.2637», "", none⟩, ⟨UsLaw.Cfr.T7.«s29.2638», "", none⟩], quote := "containing excessive moisture to the" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_2571 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2571»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2571», "", none⟩, rules := [{ kind := .definition, who := "Width", what := "relative breadth of tobacco leaf in relation to length", refs := [⟨UsLaw.Cfr.T7.«s29.2601», "", none⟩], quote := "relative breadth of a tobacco" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_26 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.26»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s29.26», "", none⟩, rules := [{ kind := .definition, who := "Office of inspection", what := "A field office of tobacco inspection service of Division", quote := "A field office of the tobacco inspection service" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_2601 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2601»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2601», "", none⟩, rules := [{ kind := .effect, who := "tobacco elements of quality", what := "attributes and relative degrees arranged for determining tobacco quality", quote := "constitute quality are designated as" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_2606 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2606»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2606», "", none⟩, rules := [{ kind := .effect, who := "standard tobacco sizes", what := "standard leaf lengths are size 1, 2, or 3", quote := "The application of sizes is" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_2616 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2616»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2616», "", none⟩, rules := [{ kind := .duty, who := "official standard grades", what := "apply in accordance with §§ 29.2617 through 29.2639", refs := [⟨UsLaw.Cfr.T7.«s29.2617», "", none⟩, ⟨UsLaw.Cfr.T7.«s29.2639», "", none⟩], quote := "shall be in accordance with" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_2617 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2617»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2617», "", none⟩, rules := [{ kind := .duty, who := "inspector", what := "treat grade as subdivision of type and state both on certificate", quote := "type also shall be stated" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_2618 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2618»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2618», "", none⟩, rules := [{ kind := .duty, who := "inspector", what := "base grade determination on examination of lot or official sample", quote := "determination of a grade shall" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_2619 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2619»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2619», "", none⟩, rules := [{ kind := .duty, who := "inspector or sampler", what := "make required breaks and draw representative official sample", quote := "two or more breaks shall" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_2620 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2620»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2620», "", none⟩, rules := [{ kind := .duty, who := "standard grades", what := "must be clean", quote := "All standard grades must be" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_2621 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2621»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2621», "", none⟩, rules := [{ kind := .prohibition, who := "any person", what := "represent lot as grade if noncompliant upon reinspection", quote := "shall not thereafter be represented" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_2622 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2622»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2622», "", none⟩, rules := [{ kind := .duty, who := "grader", what := "place marginal tobacco in best corresponding color", quote := "placed in the color with" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_2623 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2623»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2623», "", none⟩, rules := [{ kind := .duty, who := "grader", what := "place two-grade tobacco in higher grade and marginal in lower", quote := "meets the specifications of two" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_2624 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2624»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2624», "", none⟩, rules := [{ kind := .effect, who := "lot of tobacco", what := "meets grade specifications if not lower in any quality degree", quote := "meets the specifications of a" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_2625 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2625»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2625», "", none⟩, rules := [{ kind := .duty, who := "grader", what := "consider lot as whole and overlook minor irregularities under one percent", quote := "lot as a whole shall" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_2626 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2626»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2626», "", none⟩, rules := [{ kind := .permission, who := "grader", what := "use approved special factor to show peculiar side", quote := "special factor approved by the" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_2627 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2627»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2627», "", none⟩, rules := [{ kind := .duty, who := "everyone", what := "conform interpretations to determinations approved by Director", quote := "shall be in accordance with" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_2628 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2628»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2628», "", none⟩, rules := [{ kind := .power, who := "Director", what := "restrict grade use during marketing season", quote := "restricted by the Director during" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_2629 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2629»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2629», "", none⟩, rules := [{ kind := .duty, who := "grader", what := "state length using standard sizes for A, B, C groups", exc := ["strip grades"], refs := [⟨UsLaw.Cfr.T7.«s29.2606», "", none⟩], quote := "Length shall be stated in" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_2630 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2630»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2630», "", none⟩, rules := [{ kind := .effect, who := "uniformity percentages", what := "govern portion of lot meeting each grade specification", quote := "percentages shall govern the portion" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_2631 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2631»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2631», "", none⟩, rules := [{ kind := .effect, who := "injury tolerance", what := "expressed in percentages based on affected leaf surface or injury degree", quote := "appraisal of injury shall be" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_2632 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2632»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2632», "", none⟩, rules := [{ kind := .duty, who := "grader", what := "designate qualifying B, C, or X tobacco as mixed (M)", cond := ["over 30 percent mixed color or variegated leaves"], quote := "classified as “mixed” and designated" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_2633 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2633»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2633», "", none⟩, rules := [{ kind := .duty, who := "grader", what := "designate tobacco as VF", cond := ["20 percent or more greenish or greenish/green combined"], amt := "20 percent", quote := "designated by the color symbol" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_2634 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2634»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2634», "", none⟩, rules := [{ kind := .duty, who := "grader", what := "designate tobacco as G", cond := ["20 percent or more green or noncrude green/crude combined"], amt := "20 percent", quote := "designated by the color symbol" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_2635 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2635»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2635», "", none⟩, rules := [{ kind := .duty, who := "grader", what := "restrict crude leaves and classify lots with 20% crude as Nondescript", amt := "20 percent", quote := "classified as Nondescript" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_2636 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2636»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2636», "", none⟩, rules := [{ kind := .duty, who := "grader", what := "designate tobacco damaged under 20% with U, 20% or more No-G", amt := "20 percent", quote := "placing the special factor “U”" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_2637 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2637»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2637», "", none⟩, rules := [{ kind := .duty, who := "grader", what := "designate qualifying wet sound tobacco with special factor W", exc := ["tobacco designated No-G"], refs := [⟨UsLaw.Cfr.T7.«s29.2638», "", none⟩], quote := "placing the special factor “W”" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_2638 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2638»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2638», "", none⟩, rules := [{ kind := .duty, who := "grader", what := "designate qualifying defective or contaminated tobacco as No-G", quote := "designated No Grade, using the" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_2639 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2639»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2639», "", none⟩, rules := [{ kind := .duty, who := "grader", what := "treat qualifying strip tobacco as subgrade with prefix S", quote := "placing the special factor “S”" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_2640 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2640»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2640», "", none⟩, rules := [{ kind := .duty, who := "grader", what := "treat qualifying semifired tobacco as subgrade with SF", exc := ["tobacco designated No-G"], refs := [⟨UsLaw.Cfr.T7.«s29.2638», "", none⟩], quote := "placing the special factor “SF”" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_2661 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2661»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2661», "", none⟩, rules := [{ kind := .effect, who := "Wrappers (A Group)", what := "specifications for wrapper grades A1F through A3D", quote := "consists of leaves usually grown" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_2662 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2662»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2662», "", none⟩, rules := [{ kind := .effect, who := "Heavy Leaf (B Group)", what := "specifications for heavy leaf grades B1F through B5G", quote := "consists of leaves which are" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_2663 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2663»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2663», "", none⟩, rules := [{ kind := .effect, who := "Thin Leaf (C Group)", what := "specifications for thin leaf grades C1L through C5G", quote := "consists of leaves that are" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_2664 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2664»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2664», "", none⟩, rules := [{ kind := .definition, who := "Lugs (X Group)", what := "leaves normally growing near stalk bottom, highly mature, with ground injury", quote := "This group consists of leaves" },
+        { kind := .definition, who := "X1L", what := "thin, ripe, firm, oily, normal strength, clear finish, 95% uniform", amt := "95% uniform, 5% injury", quote := "X1L Choice Light-brown Lugs. Thin," },
+        { kind := .definition, who := "X2L", what := "thin, ripe, firm, oily, normal strength, clear finish, 90% uniform", amt := "90% uniform, 10% injury", quote := "X2L Fine Light-brown Lugs. Thin," },
+        { kind := .definition, who := "X3L", what := "thin, ripe, firm, oily, normal dull finish, 80% uniform", amt := "80% uniform, 20% injury", quote := "X3L Good Light-brown Lugs. Thin," },
+        { kind := .definition, who := "X4L", what := "thin, mature, open, lean, weak, dull finish, 70% uniform", amt := "70% uniform, 30% injury", quote := "X4L Fair Light-brown Lugs. Thin," },
+        { kind := .definition, who := "X5L", what := "thin, mature, open, lean, weak, dull finish, 60% uniform", amt := "60% uniform, 40% injury", quote := "X5L Low Light-brown Lugs. Thin," },
+        { kind := .definition, who := "X1F", what := "medium body, ripe, firm, oily, normal strength, 95% uniform", amt := "95% uniform, 5% injury", quote := "X1F Choice Medium-brown Lugs. Medium" },
+        { kind := .definition, who := "X2F", what := "medium body, ripe, firm, oily, normal strength, 90% uniform", amt := "90% uniform, 10% injury", quote := "X2F Fine Medium-brown Lugs. Medium" },
+        { kind := .definition, who := "X3F", what := "medium body, ripe, firm, lean, weak, dull, 80% uniform", amt := "80% uniform, 20% injury", quote := "X3F Good Medium-brown Lugs. Medium" },
+        { kind := .definition, who := "X4F", what := "thin to medium, mature, open, lean, weak, 70% uniform", amt := "70% uniform, 30% injury", quote := "X4F Fair Medium-brown Lugs. Thin" },
+        { kind := .definition, who := "X5F", what := "thin to medium, mature, open, lean, weak, 60% uniform", amt := "60% uniform, 40% injury", quote := "X5F Low Medium-brown Lugs. Thin" },
+        { kind := .definition, who := "X1D", what := "medium to heavy body, ripe, firm, oily, 95% uniform", amt := "95% uniform, 5% injury", quote := "X1D Choice Dark-brown Lugs. Medium" },
+        { kind := .definition, who := "X2D", what := "medium to heavy body, ripe, firm, oily, 90% uniform", amt := "90% uniform, 10% injury", quote := "X2D Fine Dark-brown Lugs. Medium" },
+        { kind := .definition, who := "X3D", what := "medium to heavy, ripe, firm, lean, weak, 80% uniform", amt := "80% uniform, 20% injury", quote := "X3D Good Dark-brown Lugs. Medium" },
+        { kind := .definition, who := "X4D", what := "medium to heavy, mature, open, lean, weak, 70% uniform", amt := "70% uniform, 30% injury", quote := "X4D Fair Dark-brown Lugs. Medium" },
+        { kind := .definition, who := "X5D", what := "thin to heavy, mature, open, lean, weak, 60% uniform", amt := "60% uniform, 40% injury", quote := "X5D Low Dark-brown Lugs. Thin" },
+        { kind := .definition, who := "X3M", what := "thin to heavy, ripe, firm, lean, weak, 80% uniform", amt := "80% uniform, 20% injury", quote := "X3M Good Mixed Color or Variegated" },
+        { kind := .definition, who := "X4M", what := "thin to heavy, mature, close, lean, weak, 70% uniform", amt := "70% uniform, 30% injury", quote := "X4M Fair Mixed Color or Variegated" },
+        { kind := .definition, who := "X5M", what := "thin to heavy, mature, close, lean, weak, 60% uniform", amt := "60% uniform, 40% injury", quote := "X5M Low Mixed Color or Variegated" },
+        { kind := .definition, who := "X3VF", what := "medium body, mature, firm, lean, weak, 80% uniform", amt := "80% uniform, 20% injury", quote := "X3VF Good Greenish Medium-brown Lugs." },
+        { kind := .definition, who := "X4VF", what := "thin to medium, mature, close, lean, weak, 70% uniform", amt := "70% uniform, 30% injury", quote := "X4VF Fair Greenish Medium-brown Lugs." },
+        { kind := .definition, who := "X5VF", what := "thin to medium, mature, close, lean, weak, 60% uniform", amt := "60% uniform, 40% injury", quote := "X5VF Low Greenish Medium-brown Lugs." },
+        { kind := .definition, who := "X3G", what := "medium to heavy, mature, firm, weak, lean, 80% uniform", amt := "80% uniform, 20% injury", quote := "X3G Good Green Lugs. Medium" },
+        { kind := .definition, who := "X4G", what := "thin to medium, immature, close, lean, weak, 70% uniform", amt := "70% uniform, 30% injury", quote := "X4G Fair Green Lugs. Thin" },
+        { kind := .definition, who := "X5G", what := "thin to medium, immature, close, lean, weak, 60% uniform", amt := "60% uniform, 40% injury", quote := "X5G Low Green Lugs. Thin" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_2665 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2665»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2665», "", none⟩, rules := [{ kind := .definition, who := "Nondescript (N Group)", what := "extremely common tobacco failing minimum specs or exceeding lowest grade tolerance", exc := ["scrap group"], quote := "Extremely common tobacco which does not" },
+        { kind := .definition, who := "N1L", what := "thin to medium body and 60 percent injury tolerance", amt := "60% injury tolerance", quote := "N1L First Quality Light Colored Nondescript." },
+        { kind := .definition, who := "N1D", what := "medium to heavy body and 60 percent injury tolerance", amt := "60% injury tolerance", quote := "N1D First Quality Dark Colored Nondescript." },
+        { kind := .definition, who := "N1GL", what := "first quality crude green nondescript from C or B groups", amt := "60% crude leaves or injury", quote := "N1GL First Quality Crude Green Nondescript" },
+        { kind := .definition, who := "N1GX", what := "first quality crude green nondescript from X group", amt := "60% crude leaves or injury", quote := "N1GX First Quality Crude Green Nondescript" },
+        { kind := .definition, who := "N2", what := "nondescript of any group or color exceeding 60 percent tolerance", amt := "over 60% crude or injury", quote := "N2 Substandard Nondescript. Nondescript of" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_2666 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2666»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2666», "", none⟩, rules := [{ kind := .definition, who := "Scrap (S Group)", what := "byproduct of unstemmed and stemmed tobacco accumulating from handling", quote := "A byproduct of unstemmed and stemmed" },
+        { kind := .definition, who := "S", what := "tangled, whole, or broken unstemmed leaves, or web scrap", quote := "S Scrap. Tangled, whole, or broken" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_2686 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2686»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2686», "", none⟩, rules := [{ kind := .effect, who := "standard grades", what := "established standard grades for wrappers, leaf, lugs, nondescript, and scrap", quote := "6 Grades of Wrappers A1F A3F" },
+        { kind := .permission, who := "any person", what := "special factors U, W, S, and SF may apply to grades", quote := "Special factors “U”, “W”, “S”" },
+        { kind := .effect, who := "tobacco not covered by standard grades", what := "designated as No-G", quote := "Tobacco not covered by the standard" },
+        { kind := .effect, who := "standard sizes", what := "applicable standard sizes for standard tobacco grades specified", quote := "Standard Sizes Applicable A1, A2, A3" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_2696 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.2696»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s29.2696», "", none⟩, rules := [{ kind := .definition, who := "standard grademark symbols", what := "group, quality, and color symbols for standard grademarks", quote := "Groups A—Wrappers. B—Heavy Leaf. C—Thin Leaf." }] }],
+    worded := [none] }
+
+noncomputable def c_s29_27 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.27»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s29.27», "", none⟩, rules := [{ kind := .definition, who := "Certificate", what := "A certificate issued under the Act and regulations", quote := "A certificate issued under the Act and the regulations" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_28 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.28»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s29.28», "", none⟩, rules := [{ kind := .definition, who := "Interested party", what := "Owner, financially interested person, warehouseman, agent, or buyer/seller", quote := "The owner or other financially interested person" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_29 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.29»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s29.29», "", none⟩, rules := [{ kind := .definition, who := "Regulations", what := "Rules and regulations of the Secretary under the Act", quote := "Rules and regulations of the Secretary under the Act." }] }],
+    worded := [none] }
+
+noncomputable def c_s29_3 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s29.3», "a", some 0⟩, rules := [{ kind := .procedure, who := "applicant", what := "file application for tobacco inspection with Hearing Clerk", when := "by applicable deadline", refs := [⟨UsLaw.Cfr.T7.«s29.3», "h", some 7⟩], quote := "Applications for the extension of tobacco inspection to new markets" },
+        { kind := .duty, who := "Hearing Clerk", what := "reject applications not received on or before cutoff date", quote := "Applications which are not received by the Hearing Clerk" },
+        { kind := .prohibition, who := "applicant", what := "not submit application from same market for next season", exc := ["statement sets forth new facts showing substantial change"], refs := [⟨UsLaw.Cfr.T7.«s29.3», "h", some 7⟩], quote := "no application from the same auction market" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s29.3», "b", some 1⟩, rules := [{ kind := .procedure, who := "applicant", what := "submit written, signed application containing specified organization and location information", quote := "The application shall be in writing" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s29.3», "c", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "hold hearing on applications within 60 days of closing date", quote := "Following the closing date for filing applications" },
+        { kind := .duty, who := "Secretary", what := "issue notice of hearing, file with clerk, publish in Register", when := "not less than 5 days prior to hearing", quote := "Notice of hearing shall be issued by the Secretary" },
+        { kind := .duty, who := "Hearing Clerk", what := "mail copy of hearing notice to each applicant", when := "not less than 5 days prior to hearing", quote := "a copy shall be mailed by the Hearing Clerk" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s29.3», "d", some 3⟩, rules := [{ kind := .duty, who := "hearing officer", what := "preside over hearing and determine order of procedure", quote := "A hearing officer shall preside over each such hearing" },
+        { kind := .power, who := "hearing officer", what := "administer oaths, rule on evidence, and recess hearing", quote := "shall have power to administer oaths and affirmations" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s29.3», "e", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "present evidence relative to factors specified in § 29.2(a)", refs := [⟨UsLaw.Cfr.T7.«s29.2», "a", some 0⟩], quote := "Each applicant shall have the burden of presenting evidence" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s29.3», "f", some 5⟩, rules := [{ kind := .duty, who := "hearing officer", what := "transcribe proceedings verbatim under oath or affirmation", quote := "The proceedings at each such hearing shall be transcribed" },
+        { kind := .procedure, who := "person", what := "submit documentary exhibits in triplicate", quote := "All documentary exhibits shall be submitted in triplicate" },
+        { kind := .duty, who := "hearing officer", what := "exclude irrelevant, immaterial, or unreliable testimony and exhibits", quote := "The Hearing Officer shall, insofar as possible, exclude" },
+        { kind := .power, who := "hearing officer", what := "allow cross-examination in discretion to develop material facts", quote := "Cross-examination shall be allowed only to the extent" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s29.3», "g", some 6⟩, rules := [{ kind := .power, who := "presiding officer", what := "fix time within 20 days for filing briefs", cond := ["requested at hearing"], amt := "20 days", quote := "If requested at the hearing, the presiding officer" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s29.3», "h", some 7⟩, rules := [{ kind := .duty, who := "hearing officer", what := "certify transcript and transmit to Hearing Clerk for review committee", when := "as soon as practicable following close of hearing", quote := "Hearing Officer shall certify the transcript of the proceedings" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s29.3», "i", some 8⟩, rules := [{ kind := .duty, who := "review committee", what := "review applications, record, and data, and submit recommendation", quote := "The review committee shall review and consider the applications" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s29.3», "j", some 9⟩, rules := [{ kind := .duty, who := "Secretary", what := "issue final decision on each application", quote := "The Secretary shall issue the decision on each application" },
+        { kind := .power, who := "Secretary", what := "reconsider and vacate determination that additional services will be provided", cond := ["based on false fact or not bona fide"], quote := "any determination that additional services will be provided" },
+        { kind := .duty, who := "Hearing Clerk", what := "mail true copy of decision by certified mail to applicant", quote := "Such decision shall be filed with the Hearing Clerk" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
 
-noncomputable def c_s923_51 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s923.51»,
+noncomputable def c_s29_30 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.30»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s923.51», "a", some 0⟩, rules := [{ kind := .duty, who := "committee", what := "recommend regulation of cherry handling to Secretary", cond := ["committee deems it advisable"], refs := [⟨UsLaw.Cfr.T7.«s923.52», "", none⟩], quote := "it shall so recommend to the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.51», "b", some 1⟩, rules := [{ kind := .duty, who := "committee", what := "consider supply and demand factors for regulation", refs := [⟨UsLaw.Cfr.T7.«s923.51», "a", some 0⟩], quote := "shall give consideration to current information" },
-        { kind := .duty, who := "committee", what := "submit data, information, and requested info to Secretary", quote := "shall submit to the Secretary the" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s923_52 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s923.52»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s923.52», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "regulate handling of cherries", cond := ["regulations will tend to effectuate declared policy"], quote := "Secretary shall regulate, in the manner" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.52», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.52», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.52», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.52», "b", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "inform committee immediately of issued regulation", quote := "committee shall be informed immediately of" },
-        { kind := .duty, who := "committee", what := "promptly give notice of regulation to growers", quote := "shall promptly give notice thereof to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s923_53 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s923.53»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s923.53», "a", some 0⟩, rules := [{ kind := .duty, who := "committee", what := "recommend regulation modification, suspension, or termination", cond := ["changed conditions warrant action"], refs := [⟨UsLaw.Cfr.T7.«s923.52», "", none⟩], quote := "it shall so recommend to the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.53», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "modify, suspend, or terminate cherry regulation", cond := ["needed to effectuate declared policy"], quote := "he shall modify, suspend, or terminate" },
-        { kind := .power, who := "Secretary", what := "terminate modification or suspension of regulation", quote := "Secretary may terminate any such modification" },
-        { kind := .duty, who := "Secretary", what := "suspend or terminate regulation obstructing declared policy", cond := ["regulation obstructs or hinders declared policy"], quote := "he shall suspend or terminate such" },
-        { kind := .power, who := "Secretary", what := "terminate suspension of regulation", quote := "Secretary may terminate any such suspension" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s923_54 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s923.54»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s923.54», "a", some 0⟩, rules := [{ kind := .permission, who := "person", what := "handle cherries for specified special purposes", refs := [⟨UsLaw.Cfr.T7.«s923.41», "", none⟩, ⟨UsLaw.Cfr.T7.«s923.52», "", none⟩, ⟨UsLaw.Cfr.T7.«s923.53», "", none⟩, ⟨UsLaw.Cfr.T7.«s923.55», "", none⟩], quote := "any person may, without regard to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.54», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "relieve cherry handling from specified requirements", refs := [⟨UsLaw.Cfr.T7.«s923.41», "", none⟩, ⟨UsLaw.Cfr.T7.«s923.45», "", none⟩, ⟨UsLaw.Cfr.T7.«s923.52», "", none⟩, ⟨UsLaw.Cfr.T7.«s923.53», "", none⟩, ⟨UsLaw.Cfr.T7.«s923.55», "", none⟩], quote := "Secretary may relieve from any or" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.54», "c", some 2⟩, rules := [{ kind := .duty, who := "committee", what := "prescribe rules and safeguards with Secretary approval", quote := "committee shall, with the approval of" },
-        { kind := .power, who := "committee", what := "rescind or deny special purpose shipment certificate", cond := ["proof of unauthorized handling obtained"], quote := "committee may rescind or deny to" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s923_55 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s923.55»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s923.55», "", none⟩, rules := [{ kind := .duty, who := "handler", what := "cause cherries to be inspected and certified", exc := ["previously inspected without regrading or repacking"], when := "prior to handling regulated cherries", refs := [⟨UsLaw.Cfr.T7.«s923.52», "", none⟩, ⟨UsLaw.Cfr.T7.«s923.53», "", none⟩], quote := "each handler who handles cherries shall" },
-        { kind := .duty, who := "handler", what := "submit copy of inspection certificate to committee", when := "promptly after inspection and certification", quote := "shall submit, or cause to be" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.30», "", none⟩, rules := [{ kind := .definition, who := "Package", what := "A hogshead, tierce, case, bale, or enclosed bundle", quote := "A hogshead, tierce, case, bale, or other securely" }] }],
     worded := [none] }
 
-noncomputable def c_s923_6 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s923.6»,
+noncomputable def c_s29_3001 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.3001»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s923.6», "", none⟩, rules := [{ kind := .definition, who := "Varieties", what := "all classifications or subdivisions of Prunus avium", refs := [⟨UsLaw.Cfr.T7.«s923.5», "", none⟩], quote := "Varieties means and includes all classifications" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.3001», "", none⟩, rules := [{ kind := .effect, who := "defined words and phrases", what := "definitions in following standards have the indicated meanings assigned", refs := [⟨UsLaw.Cfr.T7.«s29.3002», "", none⟩, ⟨UsLaw.Cfr.T7.«s29.3078», "", none⟩], quote := "As used in these standards, the" }] }],
     worded := [none] }
 
-noncomputable def c_s923_60 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s923.60»,
+noncomputable def c_s29_3002 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.3002»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s923.60», "a", some 0⟩, rules := [{ kind := .duty, who := "handler", what := "furnish requested reports to committee", cond := ["committee requests with Secretary approval"], quote := "each handler shall furnish to the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.60», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.60», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.60», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.60», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.60», "b", some 5⟩, rules := [{ kind := .duty, who := "committee", what := "hold reports under protective custody without disclosing", quote := "reports shall be held under appropriate" },
-        { kind := .power, who := "committee", what := "compile general reports from handler data", quote := "Compilations of general reports from data" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.60», "c", some 6⟩, rules := [{ kind := .duty, who := "handler", what := "maintain cherry receipt and disposition records", when := "for at least two succeeding years", refs := [⟨UsLaw.Cfr.T7.«s923.60», "a", some 0⟩], quote := "Each handler shall maintain for at" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s923_61 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s923.61»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s923.61», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "handle cherries prohibited by the Secretary", quote := "no person shall handle cherries, the" },
-        { kind := .prohibition, who := "person", what := "handle cherries except in conformity with part", quote := "no person shall handle cherries except" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.3002», "", none⟩, rules := [{ kind := .definition, who := "Air-cured", what := "tobacco cured under natural atmospheric conditions without smoke or fume odor", quote := "Tobacco cured under natural atmospheric conditions." }] }],
     worded := [none] }
 
-noncomputable def c_s923_62 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s923.62»,
+noncomputable def c_s29_3003 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.3003»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s923.62», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "remove or suspend committee members, agents, or employees", when := "at any time", quote := "shall be subject to removal or" },
-        { kind := .power, who := "Secretary", what := "disapprove any act of the committee", when := "at any time", quote := "subject to the continuing right of" },
-        { kind := .effect, who := "committee action", what := "becomes null and void upon Secretary disapproval", exc := ["acts done in reliance beforehand"], quote := "disapproved action of the committee shall" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.3003», "", none⟩, rules := [{ kind := .definition, who := "Air-dried", what := "condition of unfermented tobacco customarily prepared for storage naturally", quote := "The condition of unfermented tobacco as" }] }],
     worded := [none] }
 
-noncomputable def c_s923_63 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s923.63»,
+noncomputable def c_s29_3004 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.3004»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s923.63», "", none⟩, rules := [{ kind := .effect, who := "provisions of this part", what := "become effective when declared by Secretary", refs := [⟨UsLaw.Cfr.T7.«s923.64», "", none⟩], quote := "shall become effective at such time" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.3004», "", none⟩, rules := [{ kind := .definition, who := "Body", what := "thickness and density of a leaf or weight per unit surface", refs := [⟨UsLaw.Cfr.T7.«s29.3101», "", none⟩], quote := "The thickness and density of a" }] }],
     worded := [none] }
 
-noncomputable def c_s923_64 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s923.64»,
+noncomputable def c_s29_3005 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.3005»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s923.64», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "terminate part provisions with one day notice", quote := "Secretary may at any time terminate" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.64», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "terminate or suspend part provisions failing policy", cond := ["provisions do not effectuate declared policy"], quote := "Secretary shall terminate or suspend the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.64», "c", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "terminate part provisions favored by grower majority", cond := ["majority produced over 50 percent volume"], quote := "Secretary shall terminate the provisions of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.64», "d", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "conduct grower referendum every six years", when := "every sixth year", quote := "Secretary shall conduct a referendum six" },
-        { kind := .power, who := "Secretary", what := "terminate subpart provisions if growers disfavor continuance", when := "at end of fiscal period", quote := "Secretary may terminate the provisions of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.64», "e", some 4⟩, rules := [{ kind := .effect, who := "provisions of this part", what := "terminate when authorizing statutory provisions cease", quote := "provisions of this part shall, in" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s923_65 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s923.65»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s923.65», "a", some 0⟩, rules := [{ kind := .duty, who := "committee", what := "continue as liquidating trustees of funds and property", when := "upon termination of this part", quote := "committee shall, for the purpose of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.65», "b", some 1⟩, rules := [{ kind := .duty, who := "trustees", what := "act as trustees until discharged by Secretary", quote := "continue in such capacity until discharged" },
-        { kind := .duty, who := "trustees", what := "account for receipts and deliver property as directed", quote := "account for all receipts and disbursements" },
-        { kind := .duty, who := "trustees", what := "execute assignments to vest title upon request", quote := "execute such assignments or other instruments" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.65», "c", some 2⟩, rules := [{ kind := .duty, who := "person", what := "fulfill obligations imposed upon committee and trustees", cond := ["funds, property, or claims transferred"], quote := "shall be subject to the same" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s923_66 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s923.66»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s923.66», "", none⟩, rules := [{ kind := .effect, who := "termination or amendment", what := "does not affect rights, violations, or remedies", exc := ["otherwise expressly provided by Secretary"], quote := "shall not (a) affect or waive" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.3005», "", none⟩, rules := [{ kind := .definition, who := "Burley, Type 31", what := "air-cured tobacco known as Burley produced principally in specified States", quote := "That type of air-cured tobacco, commonly" }] }],
     worded := [none] }
 
-noncomputable def c_s923_67 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s923.67»,
+noncomputable def c_s29_3006 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.3006»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s923.67», "", none⟩, rules := [{ kind := .effect, who := "benefits, privileges, and immunities", what := "cease upon termination of subpart", exc := ["acts done during subpart existence"], quote := "immunities conferred upon any person by" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.3006», "", none⟩, rules := [{ kind := .definition, who := "Burley, Type 93", what := "foreign-grown Burley air-cured tobacco produced outside the United States", quote := "That type of air-cured tobacco commonly" }] }],
     worded := [none] }
 
-noncomputable def c_s923_68 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s923.68»,
+noncomputable def c_s29_3007 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.3007»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s923.68», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "designate agents or representatives in writing", quote := "Secretary may, by designation in writing" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.3007», "", none⟩, rules := [{ kind := .definition, who := "Buff color (L)", what := "light yellow slightly shaded toward red", quote := "A light yellow slightly shaded toward" }] }],
     worded := [none] }
 
-noncomputable def c_s923_69 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s923.69»,
+noncomputable def c_s29_3008 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.3008»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s923.69», "", none⟩, rules := [{ kind := .effect, who := "provisions of this part", what := "do not derogate powers of Secretary or US", quote := "Nothing contained in the provisions of" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.3008», "", none⟩, rules := [{ kind := .definition, who := "Class", what := "major division of tobacco based on cure method or principal usage", quote := "A major division of tobacco based" }] }],
     worded := [none] }
 
-noncomputable def c_s923_7 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s923.7»,
+noncomputable def c_s29_3009 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.3009»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s923.7», "", none⟩, rules := [{ kind := .definition, who := "Fiscal period", what := "12-month period ending March 31 or approved alternate", quote := "Fiscal period is synonymous with fiscal" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.3009», "", none⟩, rules := [{ kind := .definition, who := "Clean", what := "tobacco containing only a normal amount of sand or soil", refs := [⟨UsLaw.Cfr.T7.«s29.3121», "", none⟩], quote := "Tobacco is described as clean when" }] }],
     worded := [none] }
 
-noncomputable def c_s923_70 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s923.70»,
+noncomputable def c_s29_3010 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.3010»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s923.70», "", none⟩, rules := [{ kind := .exemption, who := "committee members, alternates, employees, and agents", what := "exempt from personal liability for acts or omissions", exc := ["dishonesty, willful misconduct, or gross negligence"], quote := "No member or alternate member of" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.3010», "", none⟩, rules := [{ kind := .definition, who := "Color", what := "third factor of grade based on relative hues, saturations, values", quote := "The third factor of a grade," }] }],
     worded := [none] }
 
-noncomputable def c_s923_71 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s923.71»,
+noncomputable def c_s29_3011 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.3011»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s923.71», "", none⟩, rules := [{ kind := .effect, who := "invalid provision", what := "does not affect remainder of part", quote := "validity of the remainder of this" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.3011», "", none⟩, rules := [{ kind := .definition, who := "Color intensity", what := "varying degree of saturation or chroma describing strength of color", exc := ["variegated", "greenish and green tobaccos"], refs := [⟨UsLaw.Cfr.T7.«s29.3101», "", none⟩], quote := "The varying degree of saturation or" }] }],
     worded := [none] }
 
-noncomputable def c_s923_8 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s923.8»,
+noncomputable def c_s29_3012 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.3012»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s923.8», "", none⟩, rules := [{ kind := .definition, who := "Committee", what := "Washington Cherry Marketing Committee established pursuant to § 923.20", refs := [⟨UsLaw.Cfr.T7.«s923.20», "", none⟩], quote := "Committee means the Washington Cherry Marketing" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.3012», "", none⟩, rules := [{ kind := .definition, who := "Color symbols", what := "single color symbols applied to Burley: L, F, R, D, K, M, V, G", quote := "As applied to Burley, single color" }] }],
     worded := [none] }
 
-noncomputable def c_s923_9 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s923.9»,
+noncomputable def c_s29_3013 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.3013»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s923.9», "", none⟩, rules := [{ kind := .definition, who := "Grade", what := "officially established cherry grade defined in specified standards", refs := [⟨UsLaw.Cfr.T7.«s923.9», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s923.9», "b", some 1⟩], quote := "Grade means any one of the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.9», "a", some 0⟩, rules := [{ kind := .definition, who := "Grade", what := "officially established cherry grade in sweet cherry standards", refs := [⟨UsLaw.Cfr.T7.«s51.2646», "", none⟩], quote := "United States Standards for Sweet Cherries" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s923.9», "b", some 1⟩, rules := [{ kind := .definition, who := "Grade", what := "officially established cherry grade in Washington State standards", quote := "Standards for sweet cherries issued by" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s925_1 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s925.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s925.1», "", none⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of Agriculture of the United States or authorized delegate", quote := "Secretary means the Secretary of Agriculture" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.3013», "", none⟩, rules := [{ kind := .definition, who := "Combination color symbols", what := "Burley combination color symbols: FL, FR, VF, VR, GF, GR", refs := [⟨UsLaw.Cfr.T7.«s29.3118», "", none⟩, ⟨UsLaw.Cfr.T7.«s29.3119», "", none⟩], quote := "As applied to Burley, combination color" }] }],
     worded := [none] }
 
-noncomputable def c_s925_10 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s925.10»,
+noncomputable def c_s29_3014 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.3014»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s925.10», "", none⟩, rules := [{ kind := .definition, who := "Handle", what := "pack, sell, deliver, transport, or place grapes in commerce", exc := ["vine sales, or packinghouse transport unless § 925.52(a)(5) effective"], refs := [⟨UsLaw.Cfr.T7.«s925.52», "a/5", some 5⟩], quote := "Handle is synonymous with ship and" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.3014», "", none⟩, rules := [{ kind := .definition, who := "Condition", what := "tobacco state resulting from preparation method or fermentation degree", quote := "The state of tobacco which results" }] }],
     worded := [none] }
 
-noncomputable def c_s925_11 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s925.11»,
+noncomputable def c_s29_3015 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.3015»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s925.11», "", none⟩, rules := [{ kind := .definition, who := "Pack", what := "specific arrangement, weight, grade or size of grapes within container", quote := "Pack means the specific arrangement, weight" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.3015», "", none⟩, rules := [{ kind := .definition, who := "Crude", what := "subdegree of maturity characterized by hard and slick immaturity", cond := ["leaf crude to extent of 20%"], amt := "20% leaf surface", refs := [⟨UsLaw.Cfr.T7.«s29.3120», "", none⟩], quote := "A subdegree of maturity. Crude leaves" }] }],
     worded := [none] }
 
-noncomputable def c_s925_112 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s925.112»,
+noncomputable def c_s29_3016 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.3016»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s925.112», "", none⟩, rules := [{ kind := .definition, who := "fiscal period", what := "January 1 through December 31 of each year", quote := "fiscal period will mean January 1 through" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.3016», "", none⟩, rules := [{ kind := .definition, who := "Cured", what := "tobacco dried of its sap naturally or artificially", quote := "Tobacco dried of its sap by" }] }],
     worded := [none] }
 
-noncomputable def c_s925_12 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s925.12»,
+noncomputable def c_s29_3017 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.3017»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s925.12», "", none⟩, rules := [{ kind := .definition, who := "Fiscal period", what := "12-month period beginning December 1 or prescribed period", quote := "Fiscal period is synonymous with fiscal" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.3017», "", none⟩, rules := [{ kind := .definition, who := "Damage", what := "effect of mold, must, rot, or bacterial diseases", refs := [⟨UsLaw.Cfr.T7.«s29.3032», "", none⟩, ⟨UsLaw.Cfr.T7.«s29.3124», "", none⟩], quote := "The effect of mold, must, rot," }] }],
     worded := [none] }
 
-noncomputable def c_s925_13 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s925.13»,
+noncomputable def c_s29_3018 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.3018»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s925.13», "", none⟩, rules := [{ kind := .definition, who := "Container", what := "receptacle used in packing grapes for shipment as fresh grapes", quote := "Container means any lug, box, bag" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.3018», "", none⟩, rules := [{ kind := .definition, who := "Dark red color (D)", what := "dark reddish brown", quote := "A dark reddish brown." }] }],
     worded := [none] }
 
-noncomputable def c_s925_14 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s925.14»,
+noncomputable def c_s29_3019 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.3019»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s925.14», "", none⟩, rules := [{ kind := .definition, who := "Committee", what := "California Desert Grape Administrative Committee established under § 925.20", refs := [⟨UsLaw.Cfr.T7.«s925.20», "", none⟩], quote := "Committee means the California Desert Grape" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.3019», "", none⟩, rules := [{ kind := .definition, who := "Dirty", what := "containing abnormal amount of dirt or added dirt or sand", refs := [⟨UsLaw.Cfr.T7.«s29.3124», "", none⟩], quote := "The state of tobacco containing an" }] }],
     worded := [none] }
 
-noncomputable def c_s925_141 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s925.141»,
+noncomputable def c_s29_3020 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.3020»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s925.141», "a", some 0⟩, rules := [{ kind := .duty, who := "committee", what := "impose late payment charge on unpaid assessment balance", cond := ["payment not received or postmarked within 45 days of invoice"], amt := "5 percent", quote := "committee shall impose a late payment charge" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.141», "b", some 1⟩, rules := [{ kind := .duty, who := "committee", what := "impose monthly interest charge on delinquent assessment and late charge", cond := ["payment not received or postmarked within 45 days of invoice"], amt := "1 1/2 percent per month", refs := [⟨UsLaw.Cfr.T7.«s925.141», "a", some 0⟩], quote := "committee shall impose an interest charge on" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.141», "c", some 2⟩, rules := [{ kind := .duty, who := "committee", what := "promptly notify handler by registered mail of late and interest charges", refs := [⟨UsLaw.Cfr.T7.«s925.141», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s925.141», "b", some 1⟩], quote := "promptly notify the handler (by registered mail)" },
-        { kind := .effect, who := "unpaid late payment and interest charges", what := "accrue additional late payment and interest charges", cond := ["unpaid or unpostmarked within 45 days of notice"], refs := [⟨UsLaw.Cfr.T7.«s925.141», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s925.141», "b", some 1⟩], quote := "late payment and interest charges as provided" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s925_160 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s925.160»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s925.160», "a", some 0⟩, rules := [{ kind := .duty, who := "grape shipper", what := "furnish end-of-season grape shipment report to Committee", cond := ["requested by California Desert Grape Administrative Committee"], when := "within 10 days after last shipment or later", quote := "each shipper who ships grapes, shall" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.160», "b", some 1⟩, rules := [{ kind := .duty, who := "grape shipper", what := "furnish annual grape acreage survey to committee", cond := ["requested by California Desert Grape Administrative Committee"], quote := "each shipper who ships grapes shall furnish" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.160», "c", some 2⟩, rules := [{ kind := .duty, who := "handler donating grapes", what := "submit completed Food Donation Form to Committee", when := "within 2 days of receipt by charity", quote := "submit a completed Food Donation Form" },
-        { kind := .prohibition, who := "recipient charity", what := "not use donated grapes for resale", quote := "Any such grapes shall not be used" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s925_2 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s925.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s925.2», "", none⟩, rules := [{ kind := .definition, who := "Act", what := "Agricultural Marketing Agreement Act of 1937 as amended", refs := [⟨UsLaw.Usc.T7.«s601», "", none⟩], quote := "Act means Public Act No. 10" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.3020», "", none⟩, rules := [{ kind := .effect, who := "Elements of quality", what := "official Burley quality elements and degrees are shown in referenced section", refs := [⟨UsLaw.Cfr.T7.«s29.3101», "", none⟩], quote := "Elements of quality and the degrees" }] }],
     worded := [none] }
 
-noncomputable def c_s925_20 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s925.20»,
+noncomputable def c_s29_3021 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.3021»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s925.20», "a", some 0⟩, rules := [{ kind := .establishment, who := "Secretary", what := "California Desert Grape Committee consisting of 10 members and alternates", quote := "There is hereby established a California" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.20», "b", some 1⟩, rules := [{ kind := .prohibition, who := "handler entity", what := "not have more than two members and two alternates affiliated", quote := "Not more than two members and" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.20», "c", some 2⟩, rules := [{ kind := .power, who := "committee", what := "provide other allocation of producer or handler membership", cond := ["approved by Secretary"], refs := [⟨UsLaw.Cfr.T7.«s925.1», "", none⟩], quote := "provide such other allocation of producer" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s925_21 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s925.21»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s925.21», "", none⟩, rules := [{ kind := .effect, who := "members and alternates", what := "term of office is four fiscal periods until successor qualifies", refs := [⟨UsLaw.Cfr.T7.«s925.12», "", none⟩], quote := "The term of office of the" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.3021», "", none⟩, rules := [{ kind := .definition, who := "Fiber", what := "veins in a tobacco leaf including midrib, lateral, cross veins", quote := "The term applied to the veins" }] }],
     worded := [none] }
 
-noncomputable def c_s925_215 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s925.215»,
+noncomputable def c_s29_3022 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.3022»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s925.215», "", none⟩, rules := [{ kind := .effect, who := "assessment rate", what := "$0.030 per 18-pound lug for southeastern California grapes", when := "on and after January 1, 2025", amt := "$0.030 per 18-pound lug", scope := "designated area of southeastern California", quote := "assessment rate of $0.030 per 18-pound lug" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.3022», "", none⟩, rules := [{ kind := .definition, who := "Finish", what := "reflectance factor in color perception indicating sheen or shine", refs := [⟨UsLaw.Cfr.T7.«s29.3101», "", none⟩], quote := "The reflectance factor in color perception." }] }],
     worded := [none] }
 
-noncomputable def c_s925_22 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s925.22»,
+noncomputable def c_s29_3023 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.3023»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s925.22», "a", some 0⟩, rules := [{ kind := .permission, who := "Committee", what := "submit initial member and alternate nominations to Secretary", when := "no later than effective date", refs := [⟨UsLaw.Cfr.T7.«s925.20», "", none⟩], quote := "Nominations for each of the initial" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.22», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "cause nomination meetings of producers and handlers not later than November 15", when := "not later than November 15 of each year", quote := "The Secretary shall cause to be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.22», "c", some 2⟩, rules := [{ kind := .right, who := "producers", what := "participate and cast one vote in producer member and alternate nominations", quote := "Only producers, including duly authorized officers" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.22», "d", some 3⟩, rules := [{ kind := .right, who := "handlers", what := "participate and cast one vote in handler member and alternate nominations", quote := "Only handlers, including duly authorized officers" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.22», "e", some 4⟩, rules := [{ kind := .procedure, who := "producers and handlers", what := "nominate one member and alternate member by joint vote", quote := "One member and alternate member shall" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.22», "f", some 5⟩, rules := [{ kind := .duty, who := "committee", what := "nominate public member and prescribe nomination procedures and qualification requirements", cond := ["approved by Secretary"], refs := [⟨UsLaw.Cfr.T7.«s925.1», "", none⟩], quote := "The public member and alternate member" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s925_23 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s925.23»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s925.23», "", none⟩, rules := [{ kind := .duty, who := "Secretary", what := "select committee members and alternates from nominees or other qualified persons", refs := [⟨UsLaw.Cfr.T7.«s925.22», "", none⟩], quote := "The Secretary shall select members and" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.3023», "", none⟩, rules := [{ kind := .definition, who := "Foreign matter", what := "any extraneous substance including abnormal dirt or sand", refs := [⟨UsLaw.Cfr.T7.«s29.3124», "", none⟩], quote := "Any extraneous substance or material such" }] }],
     worded := [none] }
 
-noncomputable def c_s925_24 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s925.24»,
+noncomputable def c_s29_3024 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.3024»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s925.24», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "select members and alternates without nominations based on representation requirements", cond := ["nominations not made within time and manner specified"], refs := [⟨UsLaw.Cfr.T7.«s925.20», "", none⟩, ⟨UsLaw.Cfr.T7.«s925.22», "", none⟩], quote := "the Secretary may select the members" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.3024», "", none⟩, rules := [{ kind := .definition, who := "Form", what := "stage of preparation of tobacco such as unstemmed or stemmed", quote := "The stage of preparation of tobacco" }] }],
     worded := [none] }
 
-noncomputable def c_s925_25 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s925.25»,
+noncomputable def c_s29_3025 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.3025»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s925.25», "", none⟩, rules := [{ kind := .duty, who := "member or alternate member", what := "qualify by filing questionnaire agreeing to serve prior to selection", quote := "qualify by filing a qualifications questionnaire" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.3025», "", none⟩, rules := [{ kind := .definition, who := "General color", what := "color of tobacco considered in relation to type as whole", quote := "The color of tobacco considered in" }] }],
     worded := [none] }
 
-noncomputable def c_s925_26 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s925.26»,
+noncomputable def c_s29_3026 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.3026»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s925.26», "", none⟩, rules := [{ kind := .procedure, who := "Secretary", what := "fill vacancy for unexpired term per nomination or select without nominations", refs := [⟨UsLaw.Cfr.T7.«s925.20», "", none⟩, ⟨UsLaw.Cfr.T7.«s925.22», "", none⟩, ⟨UsLaw.Cfr.T7.«s925.23», "", none⟩], quote := "a successor for the unexpired term" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.3026», "", none⟩, rules := [{ kind := .definition, who := "General quality", what := "quality of tobacco considered in relation to type as whole", quote := "The quality of tobacco considered in" }] }],
     worded := [none] }
 
-noncomputable def c_s925_27 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s925.27»,
+noncomputable def c_s29_3027 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.3027»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s925.27», "", none⟩, rules := [{ kind := .power, who := "alternate member", what := "act in member's place during absence, request, or vacancy", quote := "An alternate member shall act in" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.3027», "", none⟩, rules := [{ kind := .definition, who := "Grade", what := "subdivision of a type according to group, quality, and color", quote := "A subdivision of a type according" }] }],
     worded := [none] }
 
-noncomputable def c_s925_28 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s925.28»,
+noncomputable def c_s29_3028 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.3028»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s925.28», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.28», "a", some 0⟩, rules := [{ kind := .power, who := "committee", what := "administer provisions of this part in accordance with terms", refs := [⟨UsLaw.Cfr.T7.«s925.28», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s925.28», "c", some 2⟩, ⟨UsLaw.Cfr.T7.«s925.28», "d", some 3⟩], quote := "To administer the provisions of this" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.28», "b", some 1⟩, rules := [{ kind := .power, who := "committee", what := "receive, investigate, and report complaints of violations to Secretary", refs := [⟨UsLaw.Cfr.T7.«s925.1», "", none⟩], quote := "To receive, investigate, and report" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.28», "c", some 2⟩, rules := [{ kind := .power, who := "committee", what := "make and adopt rules and regulations to effectuate part", quote := "To make and adopt rules and" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.28», "d", some 3⟩, rules := [{ kind := .power, who := "committee", what := "recommend amendments to this part to the Secretary", refs := [⟨UsLaw.Cfr.T7.«s925.1», "", none⟩], quote := "To recommend to the Secretary amendments" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s925_29 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s925.29»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s925.29», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.29», "a", some 0⟩, rules := [{ kind := .duty, who := "committee", what := "select chairman and officers and define their duties", quote := "To select a chairman and such" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.29», "b", some 1⟩, rules := [{ kind := .duty, who := "committee", what := "appoint employees, agents, representatives, define duties, and determine compensation", quote := "To appoint such employees, agents, and" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.29», "c", some 2⟩, rules := [{ kind := .duty, who := "committee", what := "submit annual budget, explanation report, and assessment rate recommendation to Secretary", refs := [⟨UsLaw.Cfr.T7.«s925.1», "", none⟩, ⟨UsLaw.Cfr.T7.«s925.12», "", none⟩, ⟨UsLaw.Cfr.T7.«s925.41», "", none⟩], quote := "To submit to the Secretary as" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.29», "d", some 3⟩, rules := [{ kind := .duty, who := "committee", what := "keep minutes, books, and records subject to examination by Secretary", refs := [⟨UsLaw.Cfr.T7.«s925.1», "", none⟩], quote := "To keep minutes, books, and records" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.29», "e", some 4⟩, rules := [{ kind := .duty, who := "committee", what := "prepare periodic financial statements and make available to growers and handlers", quote := "To prepare periodic statements of the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.29», "f", some 5⟩, rules := [{ kind := .duty, who := "committee", what := "audit books by public accountant annually and as requested by Secretary", when := "at least once each fiscal period", refs := [⟨UsLaw.Cfr.T7.«s925.1», "", none⟩, ⟨UsLaw.Cfr.T7.«s925.12», "", none⟩], quote := "To cause its books to be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.29», "g", some 6⟩, rules := [{ kind := .duty, who := "committee", what := "act as intermediary between Secretary and any grower or handler", refs := [⟨UsLaw.Cfr.T7.«s925.1», "", none⟩], quote := "To act as intermediary between the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.29», "h", some 7⟩, rules := [{ kind := .duty, who := "committee", what := "investigate and assemble data on grape growing, handling, and marketing", quote := "To investigate and assemble data on" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.29», "i", some 8⟩, rules := [{ kind := .duty, who := "committee", what := "submit same meeting notices to Secretary as given to members", refs := [⟨UsLaw.Cfr.T7.«s925.1», "", none⟩], quote := "To submit to the Secretary the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.29», "j", some 9⟩, rules := [{ kind := .duty, who := "committee", what := "submit requested available information to the Secretary", refs := [⟨UsLaw.Cfr.T7.«s925.1», "", none⟩], quote := "To submit to the Secretary such" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.29», "k", some 10⟩, rules := [{ kind := .duty, who := "committee", what := "investigate compliance with provisions of this part", quote := "To investigate compliance with the provisions" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s925_3 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s925.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s925.3», "", none⟩, rules := [{ kind := .definition, who := "Person", what := "individual, partnership, corporation, association, or any other business unit", quote := "Person means an individual, partnership, corporation" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.3028», "", none⟩, rules := [{ kind := .definition, who := "Grademark", what := "three symbols indicating group, quality, and color", quote := "A grademark normally consists of three" }] }],
     worded := [none] }
 
-noncomputable def c_s925_30 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s925.30»,
+noncomputable def c_s29_3029 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.3029»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s925.30», "a", some 0⟩, rules := [{ kind := .effect, who := "committee", what := "quorum requires six members and actions require six concurring votes", amt := "6 votes", quote := "Six members of the committee shall" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.30», "b", some 1⟩, rules := [{ kind := .permission, who := "committee", what := "vote by telephone, telegraph, or other communications promptly confirmed in writing", exc := ["assembled meeting held"], quote := "The committee may vote by telephone" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s925_304 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s925.304»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s925.304», "", none⟩, rules := [{ kind := .prohibition, who := "any person", what := "pack or repack specified grapes on listed holidays", exc := ["approved under paragraph e"], when := "April 10 through July 10", quote := "no person shall pack or repack" },
-        { kind := .prohibition, who := "any person", what := "handle non-exempt grapes failing specified requirements", when := "April 10 through July 10", quote := "nor handle any variety of grapes" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.304», "a", some 0⟩, rules := [{ kind := .duty, who := "handlers", what := "meet minimum grade and size requirements in (a)(1) or (a)(2)", exc := ["provided in paragraphs a 3 and 4"], refs := [⟨UsLaw.Cfr.T7.«s925.304», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s925.304», "a/2", some 2⟩, ⟨UsLaw.Cfr.T7.«s925.304», "a/3", some 3⟩, ⟨UsLaw.Cfr.T7.«s925.304», "a/4", some 4⟩], quote := "such grapes shall meet the minimum" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.304», "a/1", some 1⟩, rules := [{ kind := .effect, who := "grapes", what := "meet U.S. No. 1 Table grade standards with modified bunch tolerance", quote := "U.S. No. 1 Table, as set" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.304», "a/2", some 2⟩, rules := [{ kind := .effect, who := "grapes", what := "meet U.S. No. 1 Institutional grade standards with 33 percent tolerance", quote := "U.S. No. 1 Institutional, with the" },
-        { kind := .permission, who := "handlers", what := "mark conforming grapes as DGAC No. 1 Institutional", quote := "may be marked “DGAC No. 1" },
-        { kind := .prohibition, who := "handlers", what := "mark conforming grapes as Institutional Pack", quote := "shall not be marked “Institutional Pack.”" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.304», "a/3", some 3⟩, rules := [{ kind := .duty, who := "handlers", what := "ensure Perlette grapes meet ten-sixteenths inch minimum berry size", amt := "10/16 inch", quote := "Grapes of the Perlette variety shall" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.304», "a/4", some 4⟩, rules := [{ kind := .duty, who := "handlers", what := "ensure Flame Seedless grapes meet size and maturity criteria", amt := "10/16 inch", quote := "Grapes of the Flame Seedless variety" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.304», "b/1", some 6⟩, rules := [{ kind := .duty, who := "handlers", what := "pack grapes in specified clean containers", refs := [⟨UsLaw.Cfr.T7.«s925.304», "ii", some 7⟩], quote := "Such grapes shall be packed in" },
-        { kind := .permission, who := "handlers", what := "reuse clean reusable plastic containers", quote := "reusable plastic containers may be reused" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.304», "ii", some 7⟩, rules := [{ kind := .effect, who := "5 kilogram net weight containers", what := "designated for export only", amt := "5 kilograms", quote := "Containers with a net weight of" },
-        { kind := .power, who := "Committee", what := "approve other types and sizes of containers for research", quote := "approved by the Committee for experimental" },
-        { kind := .duty, who := "handlers", what := "meet 20-pound minimum net weight per container", exc := ["packed in bags, plastic, or paper", "packed in sawdust, cork, or excelsior"], amt := "20 pounds", quote := "The minimum net weight of grapes" },
-        { kind := .duty, who := "handlers", what := "meet 18-pound minimum net weight for bagged or wrapped grapes", amt := "18 pounds", quote := "shall meet a minimum net weight" },
-        { kind := .exemption, who := "master containers", what := "exempt from marking and minimum net weight requirements", cond := ["containing individual consumer packages"], quote := "master containers containing individual consumer packages" },
-        { kind := .duty, who := "handlers", what := "mark minimum net weight of 20 or 18 pounds", exc := ["master containers containing individual consumer packages"], amt := "20 or 18 pounds", quote := "shall be marked with the minimum" },
-        { kind := .duty, who := "handlers", what := "plainly mark containers with net weight, variety, and shipper name", quote := "plainly marked with the minimum net" },
-        { kind := .duty, who := "handlers", what := "plainly mark containers with lot stamp number", exc := ["containers in center tier of 3x3 pallet"], quote := "plainly marked with the lot stamp" },
-        { kind := .duty, who := "handlers", what := "affix lot stamp number to two USDA-approved pallet tags", cond := ["using pallets of reusable plastic containers"], quote := "shall have the lot stamp number" },
-        { kind := .permission, who := "handlers", what := "donate nonconforming grapes to charitable organizations", refs := [⟨UsLaw.Cfr.T7.«s925.55», "", none⟩, ⟨UsLaw.Cfr.T7.«s925.304», "a", some 0⟩], quote := "may donate such grapes to charitable" },
-        { kind := .prohibition, who := "recipients", what := "use donated grapes for resale", quote := "Any such grapes shall not be" },
-        { kind := .duty, who := "handlers", what := "submit Food Donation Form within 2 days of receipt", when := "within 2 days of receipt", refs := [⟨UsLaw.Cfr.T7.«s925.160», "c", some 2⟩], quote := "submit a completed Food Donation Form," },
-        { kind := .definition, who := "organically grown grapes", what := "grapes grown naturally without inorganic fertilizers or synthetic agricultural chemicals", quote := "Organically grown grapes (defined to mean" },
-        { kind := .exemption, who := "organically grown grapes", what := "exempt from minimum individual berry size requirements", cond := ["handler registered and certified", "container bears organically grown"], quote := "need not meet the minimum individual" },
-        { kind := .exemption, who := "handling grapes for processing", what := "exempt from paragraphs a, b, and c", cond := ["permit secured", "adequate processing facilities exist"], refs := [⟨UsLaw.Cfr.T7.«s925.304», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s925.304», "b", some 5⟩], quote := "The handling of grapes for processing" },
-        { kind := .power, who := "Secretary", what := "modify or suspend prohibition against packing on holidays", cond := ["upon recommendation of committee", "handling complies with committee procedures"], quote := "may be modified or suspended to" },
-        { kind := .effect, who := "incorporation by reference", what := "California Code of Regulations provisions incorporated as approved", quote := "are incorporated by reference. Copies of" },
-        { kind := .establishment, who := "Federal or Federal-State Inspection Service", what := "governmental inspection service for table grapes", quote := "Federal or Federal-State Inspection Service," },
-        { kind := .duty, who := "persons requesting inspection", what := "provide adequate facilities, equipment, and standard incidental supplies", quote := "must provide adequate facilities in which" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.304», "ii/1", some 8⟩, rules := [{ kind := .procedure, who := "applicant", what := "submit written request for suspension of packing holiday", when := "by noon Wednesday or 3 days prior", quote := "All requests for suspension of a" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.304», "ii/2", some 9⟩, rules := [{ kind := .duty, who := "Committee manager", what := "give reasonable notice of assembled meeting upon request", quote := "Committee manager shall promptly give reasonable" },
-        { kind := .duty, who := "Secretary's representative", what := "attend meeting via speakerphone or in person", quote := "representative of the Secretary shall attend" },
-        { kind := .duty, who := "Committee members", what := "cast all votes in person", quote := "all votes of the Committee members" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.304», "ii/3", some 10⟩, rules := [{ kind := .duty, who := "Committee members", what := "consider specified marketing and crop factors in suspension decision", quote := "Committee members shall consider marketing conditions" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.304», "ii/4", some 11⟩, rules := [{ kind := .duty, who := "Committee", what := "forward meeting documents immediately to Secretary's representative", when := "once a vote is taken", quote := "documents utilized during the meeting will" },
-        { kind := .duty, who := "Committee", what := "prepare and forward summary of action and reasons", when := "once a vote is taken", quote := "summary of the Committee's action and" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.304», "ii/5", some 12⟩, rules := [{ kind := .duty, who := "Secretary's representative", what := "notify Committee manager of suspension decision prior to holiday", when := "prior to commencement of holiday", quote := "Secretary's representative shall notify the Committee" },
-        { kind := .duty, who := "Committee manager", what := "notify handlers and producers of suspension decision", quote := "Committee manager shall notify handlers and" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s925_31 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s925.31»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s925.31», "", none⟩, rules := [{ kind := .permission, who := "committee", what := "reimburse members and alternates for necessarily incurred expenses without compensation", quote := "serve without compensation but may be" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.3029», "", none⟩, rules := [{ kind := .definition, who := "Green (G)", what := "color term applied to immature or crude tobacco", cond := ["green color affects 20% or more"], amt := "20% or more surface", refs := [⟨UsLaw.Cfr.T7.«s29.3119», "", none⟩], quote := "A color term applied to immature" }] }],
     worded := [none] }
 
-noncomputable def c_s925_32 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s925.32»,
+noncomputable def c_s29_3030 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.3030»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s925.32», "", none⟩, rules := [{ kind := .duty, who := "committee", what := "prepare and mail annual report to Secretary after fiscal period", refs := [⟨UsLaw.Cfr.T7.«s925.1», "", none⟩, ⟨UsLaw.Cfr.T7.«s925.12», "", none⟩], quote := "prepare and mail an annual report" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.3030», "", none⟩, rules := [{ kind := .definition, who := "Greenish (V)", what := "color term applied to greenish-tinged tobacco", cond := ["greenish tinge affects 20% or more"], amt := "20% or more surface", refs := [⟨UsLaw.Cfr.T7.«s29.3118», "", none⟩], quote := "A color term applied to greenish-tinged" }] }],
     worded := [none] }
 
-noncomputable def c_s925_4 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s925.4»,
+noncomputable def c_s29_3031 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.3031»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s925.4», "", none⟩, rules := [{ kind := .definition, who := "Grapes", what := "vinifera species table grapes grown in the production area", refs := [⟨UsLaw.Cfr.T7.«s925.5», "", none⟩], quote := "Grapes means any variety of vinifera" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.3031», "", none⟩, rules := [{ kind := .definition, who := "Group", what := "division of type covering related grades based on stalk position, quality", quote := "A division of a type covering" }] }],
     worded := [none] }
 
-noncomputable def c_s925_40 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s925.40»,
+noncomputable def c_s29_3032 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.3032»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s925.40», "", none⟩, rules := [{ kind := .power, who := "committee", what := "incur reasonable expenses approved by Secretary for maintenance and functioning", refs := [⟨UsLaw.Cfr.T7.«s925.1», "", none⟩, ⟨UsLaw.Cfr.T7.«s925.41», "", none⟩], quote := "authorized to incur such expenses as" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.3032», "", none⟩, rules := [{ kind := .definition, who := "Injury", what := "hurt or impairment from any cause except cured disease", refs := [⟨UsLaw.Cfr.T7.«s29.3017», "", none⟩, ⟨UsLaw.Cfr.T7.«s29.3101», "", none⟩, ⟨UsLaw.Cfr.T7.«s29.3115», "", none⟩], quote := "Hurt or impairment from any cause" }] }],
     worded := [none] }
 
-noncomputable def c_s925_41 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s925.41»,
+noncomputable def c_s29_3033 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.3033»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s925.41», "a", some 0⟩, rules := [{ kind := .duty, who := "first handler", what := "pay pro rata share of committee expenses upon demand", quote := "Each person who first handles grapes" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.41», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "fix or increase assessment rate to cover expenses and reserve fund", refs := [⟨UsLaw.Cfr.T7.«s925.1», "", none⟩], quote := "The Secretary shall fix the rate" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.41», "c", some 2⟩, rules := [{ kind := .effect, who := "handler", what := "unpaid assessments are subject to approved interest or late payment charge", refs := [⟨UsLaw.Cfr.T7.«s925.1», "", none⟩], quote := "Any assessment not paid by a" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s925_42 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s925.42»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s925.42», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.42», "a/1", some 1⟩, rules := [{ kind := .duty, who := "committee", what := "refund excess assessments proportionately to persons collected from", exc := ["retained in reserve per paragraph (a)(2)"], refs := [⟨UsLaw.Cfr.T7.«s925.42», "a/2", some 2⟩], quote := "it shall be refunded proportionately to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.42», "a/2", some 2⟩, rules := [{ kind := .power, who := "committee", what := "carry over excess assessments as reserve up to one fiscal period", cond := ["approved by Secretary"], refs := [⟨UsLaw.Cfr.T7.«s925.1», "", none⟩, ⟨UsLaw.Cfr.T7.«s925.12», "", none⟩], quote := "carry over such excess into subsequent" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.42», "b", some 3⟩, rules := [{ kind := .duty, who := "committee", what := "use funds solely for specified purposes and account for all funds", refs := [⟨UsLaw.Cfr.T7.«s925.1», "", none⟩], quote := "All funds received by the committee" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.42», "c", some 4⟩, rules := [{ kind := .duty, who := "member", what := "account for receipts and deliver property to committee upon removal/expiration", quote := "account for all receipts and disbursements" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s925_45 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s925.45»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s925.45», "", none⟩, rules := [{ kind := .power, who := "committee", what := "establish production research and market research and development projects", cond := ["approved by Secretary"], refs := [⟨UsLaw.Cfr.T7.«s925.1», "", none⟩], quote := "The committee, with the approval of" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.3033», "", none⟩, rules := [{ kind := .definition, who := "Leaf", what := "whole, unstemmed leaf or divided unit in strip form", quote := "Whole, unstemmed leaf. Leaf, when" }] }],
     worded := [none] }
 
-noncomputable def c_s925_5 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s925.5»,
+noncomputable def c_s29_3034 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.3034»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s925.5», "", none⟩, rules := [{ kind := .definition, who := "Production area", what := "Imperial County and designated eastern parts of Riverside and San Diego Counties", scope := "Imperial, Riverside, and San Diego Counties, California", quote := "Production area means Imperial County, California" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.3034», "", none⟩, rules := [{ kind := .definition, who := "Leaf scrap", what := "byproduct of unstemmed tobacco consisting of loose, broken leaves", quote := "A by-product of unstemmed tobacco." }] }],
     worded := [none] }
 
-noncomputable def c_s925_50 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s925.50»,
+noncomputable def c_s29_3035 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.3035»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s925.50», "", none⟩, rules := [{ kind := .duty, who := "committee", what := "submit marketing policy report to Secretary prior to § 925.51 recommendation", refs := [⟨UsLaw.Cfr.T7.«s925.1», "", none⟩, ⟨UsLaw.Cfr.T7.«s925.51», "", none⟩, ⟨UsLaw.Cfr.T7.«s925.50», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s925.50», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s925.50», "c", some 2⟩, ⟨UsLaw.Cfr.T7.«s925.50», "d", some 3⟩, ⟨UsLaw.Cfr.T7.«s925.50», "e", some 4⟩, ⟨UsLaw.Cfr.T7.«s925.50», "f", some 5⟩, ⟨UsLaw.Cfr.T7.«s925.50», "g", some 6⟩, ⟨UsLaw.Cfr.T7.«s925.50», "h", some 7⟩], quote := "submit to the Secretary a report" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.50», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.50», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.50», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.50», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.50», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.50», "f", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.50», "g", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.50», "h", some 7⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s925_51 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s925.51»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s925.51», "", none⟩, rules := [{ kind := .power, who := "committee", what := "recommend regulations to Secretary after complying with § 925.50", refs := [⟨UsLaw.Cfr.T7.«s925.1», "", none⟩, ⟨UsLaw.Cfr.T7.«s925.50», "", none⟩, ⟨UsLaw.Cfr.T7.«s925.52», "", none⟩], quote := "Upon complying with the requirements of" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.3035», "", none⟩, rules := [{ kind := .definition, who := "Leaf structure", what := "cell development of leaf indicated by porosity or solidity", refs := [⟨UsLaw.Cfr.T7.«s29.3101», "", none⟩], quote := "The cell development of a leaf" }] }],
     worded := [none] }
 
-noncomputable def c_s925_52 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s925.52»,
+noncomputable def c_s29_3036 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.3036»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s925.52», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.52», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "limit handling of any grade, size, quality, maturity, or pack", quote := "Limit the handling of any grade" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.52», "a/2", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "limit handling differently for different grape varieties", quote := "Limit the handling of any grade, size" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.52», "a/3", some 3⟩, rules := [{ kind := .power, who := "Secretary", what := "limit handling by establishing minimum standards of quality and maturity", when := "season average prices exceed parity level", quote := "minimum standards of quality and maturity" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.52», "a/4", some 4⟩, rules := [{ kind := .power, who := "Secretary", what := "fix container specifications used in handling grapes", quote := "Fix the size, capacity, weight, dimensions" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.52», "a/5", some 5⟩, rules := [{ kind := .power, who := "Secretary", what := "establish holidays prohibiting grape packing during specified periods", quote := "Establish holidays by prohibiting the packing" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.52», "b", some 6⟩, rules := [{ kind := .prohibition, who := "handler", what := "not handle grapes packed during prohibited packing periods", exc := ["handled under § 925.54"], refs := [⟨UsLaw.Cfr.T7.«s925.52», "a/5", some 5⟩, ⟨UsLaw.Cfr.T7.«s925.54», "", none⟩], quote := "No handler shall handle grapes that were" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s925_53 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s925.53»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s925.53», "a", some 0⟩, rules := [{ kind := .duty, who := "committee", what := "recommend to Secretary modification, suspension, or termination of regulations", refs := [⟨UsLaw.Cfr.T7.«s925.52», "", none⟩], quote := "it shall so recommend to the Secretary" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.53», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "modify, suspend, or terminate regulation", cond := ["regulation should be modified, suspended, or terminated", "or regulation obstructs declared policy of act"], quote := "the Secretary shall modify, suspend, or terminate" },
-        { kind := .power, who := "Secretary", what := "terminate modification or suspension of regulation", quote := "Secretary may terminate any such modification" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s925_54 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s925.54»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s925.54», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "modify, suspend, or terminate handling regulations for special purposes", refs := [⟨UsLaw.Cfr.T7.«s925.41», "", none⟩, ⟨UsLaw.Cfr.T7.«s925.52», "", none⟩, ⟨UsLaw.Cfr.T7.«s925.55», "", none⟩], quote := "may be modified, suspended, or terminated" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.54», "b", some 1⟩, rules := [{ kind := .duty, who := "committee", what := "prescribe rules, regulations, and safeguards with Secretary approval", quote := "The committee shall, with the approval" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s925_55 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s925.55»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s925.55», "a", some 0⟩, rules := [{ kind := .duty, who := "handler", what := "cause grapes to be inspected and certified prior to handling", exc := ["inspected and certified within period established under paragraph (b)"], refs := [⟨UsLaw.Cfr.T7.«s925.52», "", none⟩, ⟨UsLaw.Cfr.T7.«s925.55», "b", some 1⟩], quote := "cause such grapes to be inspected" },
-        { kind := .duty, who := "handler", what := "submit copy of inspection certificate to committee promptly after inspection", quote := "submit, or cause to be submitted" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.55», "b", some 1⟩, rules := [{ kind := .power, who := "committee", what := "establish period prior to shipment for required inspection", quote := "committee may, with the approval of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.55», "c", some 2⟩, rules := [{ kind := .power, who := "committee", what := "agree with inspection services regarding inspection costs", refs := [⟨UsLaw.Cfr.T7.«s925.55», "a", some 0⟩], quote := "committee may enter into an agreement" },
-        { kind := .power, who := "committee", what := "collect pro rata share of inspection costs from handlers", quote := "may collect from handlers their respective" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s925_6 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s925.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s925.6», "", none⟩, rules := [{ kind := .definition, who := "Varieties", what := "all classifications or subdivisions of Vitis vinifera table grapes", quote := "Varieties means and includes all classifications" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.3036», "", none⟩, rules := [{ kind := .definition, who := "Leaf surface", what := "smoothness or roughness of web or lamina of leaf", refs := [⟨UsLaw.Cfr.T7.«s29.3101», "", none⟩], quote := "The smoothness or roughness of the" }] }],
     worded := [none] }
 
-noncomputable def c_s925_60 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s925.60»,
+noncomputable def c_s29_3037 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s29.3037»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s925.60», "a", some 0⟩, rules := [{ kind := .duty, who := "handler", what := "furnish certified reports covering each grape shipment to committee", refs := [⟨UsLaw.Cfr.T7.«s925.60», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s925.60», "a/2", some 2⟩, ⟨UsLaw.Cfr.T7.«s925.60», "a/3", some 3⟩, ⟨UsLaw.Cfr.T7.«s925.60», "a/4", some 4⟩, ⟨UsLaw.Cfr.T7.«s925.60», "a/5", some 5⟩, ⟨UsLaw.Cfr.T7.«s925.60», "a/6", some 6⟩, ⟨UsLaw.Cfr.T7.«s925.60», "a/7", some 7⟩], quote := "Each handler shall furnish to the committee" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.60», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.60», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.60», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.60», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.60», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.60», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.60», "a/7", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.60», "b", some 8⟩, rules := [{ kind := .duty, who := "handler", what := "furnish other necessary information to committee upon approved request", quote := "each handler shall furnish to the committee" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.60», "c", some 9⟩, rules := [{ kind := .duty, who := "handler", what := "maintain grape transaction records for at least two succeeding fiscal periods", quote := "Each handler shall maintain for at least" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.60», "d", some 10⟩, rules := [{ kind := .prohibition, who := "designated committee employee", what := "not disclose proprietary handler data from reports and records", exc := ["requested by Secretary", "or combined into general non-identifying reports"], quote := "No such employee shall disclose to any" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s925_61 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s925.61»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s925.61», "", none⟩, rules := [{ kind := .prohibition, who := "handler", what := "not handle grapes except in conformity with part and regulations", quote := "no handler shall handle grapes except in" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.3037», "", none⟩, rules := [{ kind := .definition, who := "Length", what := "linear measurement of cured leaf from midrib butt to tip", exc := ["tobacco in strip form"], refs := [⟨UsLaw.Cfr.T7.«s29.3101», "", none⟩], quote := "The linear measurement of cured tobacco" }] }],
     worded := [none] }
 
-noncomputable def c_s925_62 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s925.62»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s925.62», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "remove or suspend committee members, agents, employees, or representatives", quote := "subject to removal or suspension by the" },
-        { kind := .power, who := "Secretary", what := "disapprove any regulation, decision, determination, or act of committee", quote := "continuing right of the Secretary to disapprove" },
-        { kind := .effect, who := "disapproved committee action", what := "deemed null and void upon disapproval", exc := ["acts done in reliance thereon prior to disapproval"], quote := "disapproved action of the committee shall be" }] }],
-    worded := [none] }
-
-noncomputable def c_s925_63 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s925.63»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s925.63», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "terminate or suspend part provisions when not effectuating declared policy", quote := "Secretary shall terminate or suspend the operation" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.63», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "terminate part provisions when favored by requisite majority of growers", when := "effective first day of December subsequent to announcement", quote := "Secretary shall terminate the provisions of this" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.63», "c", some 2⟩, rules := [{ kind := .effect, who := "part provisions", what := "terminate whenever authorizing statutory provisions cease", quote := "provisions of this part shall, in any" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s925_64 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s925.64»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s925.64», "a", some 0⟩, rules := [{ kind := .duty, who := "committee", what := "continue as trustees of committee funds and property after termination", quote := "committee shall, for the purpose of liquidating" },
-        { kind := .procedure, who := "trustees", what := "require concurrence of majority of trustees for any action", quote := "Any action by said trustees shall require" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.64», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.64», "b/1", some 2⟩, rules := [{ kind := .duty, who := "trustees", what := "continue as trustees until discharged by Secretary", quote := "Continue in such capacity until discharged by" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.64», "b/2", some 3⟩, rules := [{ kind := .duty, who := "trustees", what := "account for receipts and disbursements and deliver property and records", quote := "account for all receipts and disbursements and" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.64», "b/3", some 4⟩, rules := [{ kind := .duty, who := "trustees", what := "execute assignments vesting title to funds, property, and claims", cond := ["requested by Secretary"], quote := "execute such assignments or other instruments necessary" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.64», "c", some 5⟩, rules := [{ kind := .duty, who := "transferee", what := "subject to same obligations imposed upon committee and trustees", quote := "subject to the same obligation imposed upon" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s925_65 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s925.65»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s925.65», "", none⟩, rules := [{ kind := .effect, who := "termination or amendment", what := "not affect rights, liabilities, violations, or remedies", exc := ["expressly provided by Secretary"], refs := [⟨UsLaw.Cfr.T7.«s925.65», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s925.65», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s925.65», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.65», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.65», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s925.65», "c", some 2⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s925_66 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s925.66»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s925.66», "", none⟩, rules := [{ kind := .effect, who := "benefits, privileges, and immunities", what := "cease upon part termination", exc := ["acts done during existence of part"], quote := "conferred upon any person by virtue of" }] }],
-    worded := [none] }
-
-noncomputable def c_s925_67 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s925.67»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s925.67», "", none⟩, rules := [{ kind := .effect, who := "part provisions", what := "not in derogation of rights of Secretary or United States", quote := "Nothing contained in this part is, or" }] }],
-    worded := [none] }
-
-noncomputable def c_s925_68 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s925.68»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s925.68», "", none⟩, rules := [{ kind := .exemption, who := "committee members, alternates, employees, and agents", what := "not personally liable for errors in judgment, mistakes, or acts", exc := ["acts of dishonesty, willful misconduct, or gross negligence"], quote := "No member or alternate member of the" }] }],
-    worded := [none] }
-
-noncomputable def c_s925_69 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s925.69»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s925.69», "", none⟩, rules := [{ kind := .effect, who := "invalidity of provision or application", what := "does not affect validity of remainder of part", quote := "validity of the remainder of this part" }] }],
-    worded := [none] }
-
-noncomputable def c_s925_7 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s925.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s925.7», "", none⟩, rules := [{ kind := .definition, who := "Producer", what := "person producing grapes for fresh market with proprietary interest therein", quote := "Producer is synonymous with grower and" }] }],
-    worded := [none] }
-
-noncomputable def c_s925_8 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s925.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s925.8», "", none⟩, rules := [{ kind := .definition, who := "Handler", what := "person who handles grapes or causes grapes to be handled", exc := ["common or contract carrier of another's grapes"], refs := [⟨UsLaw.Cfr.T7.«s925.10», "", none⟩], quote := "Handler is synonymous with shipper and" }] }],
-    worded := [none] }
-
-noncomputable def c_s927_1 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s927.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s927.1», "", none⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of Agriculture or authorized delegate", quote := "Secretary means the Secretary of Agriculture" }] }],
-    worded := [none] }
-
-noncomputable def c_s927_10 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s927.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s927.10», "", none⟩, rules := [{ kind := .definition, who := "Production area", what := "States of Oregon and Washington", scope := "Oregon and Washington", quote := "Production area means and includes the" }] }],
-    worded := [none] }
-
-noncomputable def c_s927_100 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s927.100»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s927.100», "", none⟩, rules := [{ kind := .effect, who := "terms", what := "have same meaning as in marketing order", quote := "Each term used in this subpart" }] }],
-    worded := [none] }
-
-noncomputable def c_s927_102 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s927.102»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s927.102», "", none⟩, rules := [{ kind := .definition, who := "Order", what := "Marketing Order No. 927, as amended", refs := [⟨UsLaw.Cfr.T7.«s927.1», "", none⟩], quote := "Order means Marketing Order No. 927," }] }],
-    worded := [none] }
-
-noncomputable def c_s927_103 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s927.103»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s927.103», "", none⟩, rules := [{ kind := .definition, who := "Organically produced pears", what := "pears certified by registered or accredited organic organization", quote := "Organically produced pears means pears that" }] }],
-    worded := [none] }
-
-noncomputable def c_s927_105 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s927.105»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s927.105», "", none⟩, rules := [{ kind := .procedure, who := "submitter", what := "forward all communications to committee addresses", exc := ["otherwise prescribed or required"], quote := "all reports, applications, submittals, requests," }] }],
-    worded := [none] }
-
-noncomputable def c_s927_11 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s927.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s927.11», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s927.11», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s927.11», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Medford District", what := "Oregon counties except Hood River and Wasco", scope := "Medford District", quote := "Medford District shall include all the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s927.11», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Mid-Columbia District", what := "Hood River, Wasco, Skamania, and Klickitat counties", scope := "Mid-Columbia District", quote := "Mid-Columbia District shall include Hood River" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s927.11», "a/3", some 3⟩, rules := [{ kind := .definition, who := "Wenatchee District", what := "listed Washington counties and all Washington counties lying north", scope := "Wenatchee District", quote := "Wenatchee District shall include the counties" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s927.11», "a/4", some 4⟩, rules := [{ kind := .definition, who := "Yakima District", what := "Washington State territory not included in Wenatchee or Mid-Columbia", scope := "Yakima District", quote := "Yakima District shall include all of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s927.11», "b", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s927.11», "b/1", some 6⟩, rules := [{ kind := .definition, who := "District 1", what := "State of Washington for processing pear representation", scope := "Washington", quote := "The State of Washington." }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s927.11», "b/2", some 7⟩, rules := [{ kind := .definition, who := "District 2", what := "State of Oregon for processing pear representation", scope := "Oregon", quote := "The State of Oregon." }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s927.11», "c", some 8⟩, rules := [{ kind := .power, who := "Secretary", what := "reestablish districts within the production area", cond := ["recommended by Fresh or Processed Pear Committee"], refs := [⟨UsLaw.Cfr.T7.«s927.10», "", none⟩], quote := "Secretary, upon recommendation of the Fresh" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s927_12 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s927.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s927.12», "", none⟩, rules := [{ kind := .definition, who := "Export market", what := "destination outside 50 States or District of Columbia", quote := "Export market means any destination which" }] }],
-    worded := [none] }
-
-noncomputable def c_s927_120 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s927.120»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s927.120», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "handle non-conforming pears for charity, relief, or byproducts", exc := ["receiver certificate delivered showing actual use"], quote := "Pears which do not meet the" }] }],
-    worded := [none] }
-
-noncomputable def c_s927_121 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s927.121»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s927.121», "", none⟩, rules := [{ kind := .exemption, who := "gift pears", what := "exempt from order provisions", cond := ["in individual gift packages without resale"], quote := "There are exempted from the provisions" }] }],
-    worded := [none] }
-
-noncomputable def c_s927_122 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s927.122»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s927.122», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s927.122», "a", some 0⟩, rules := [{ kind := .exemption, who := "fresh pears", what := "exempt from specified regulations", cond := ["sold in person directly on premises or markets", "for home use", "under 220 pounds"], refs := [⟨UsLaw.Cfr.T7.«s927.122», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s927.122», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s927.122», "c", some 2⟩, ⟨UsLaw.Cfr.T7.«s927.41», "", none⟩, ⟨UsLaw.Cfr.T7.«s927.51», "", none⟩, ⟨UsLaw.Cfr.T7.«s927.60», "", none⟩, ⟨UsLaw.Cfr.T7.«s927.70», "", none⟩], quote := "fresh pears may be handled without" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s927.122», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s927.122», "c", some 2⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s927_123 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s927.123»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s927.123», "", none⟩, rules := [{ kind := .penalty, who := "delinquent payer", what := "pay late charge of greater of $25 or 2 percent", when := "more than 45 days after due", amt := "$25.00 or 2 percent", quote := "Payments received more than 45 days" },
-        { kind := .penalty, who := "delinquent payer", what := "pay 1 1/2 percent monthly interest charge", when := "more than 60 days after due", amt := "1.5 percent per month", quote := "Payments received more than 60 days" },
-        { kind := .procedure, who := "committees", what := "credit payment when received in committee office", quote := "Any amount paid shall be credited" }] }],
-    worded := [none] }
-
-noncomputable def c_s927_125 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s927.125»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s927.125», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s927.125», "a/1", some 1⟩, rules := [{ kind := .duty, who := "handler", what := "furnish shipment statement every other Friday", refs := [⟨UsLaw.Cfr.T7.«s927.125», "a/2", some 2⟩, ⟨UsLaw.Cfr.T7.«s927.125», "a/3", some 3⟩, ⟨UsLaw.Cfr.T7.«s927.125», "a/4", some 4⟩, ⟨UsLaw.Cfr.T7.«s927.125», "a/5", some 5⟩, ⟨UsLaw.Cfr.T7.«s927.125», "a/6", some 6⟩], quote := "Each handler shall furnish to the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s927.125», "a/2", some 2⟩, rules := [{ kind := .duty, who := "handler", what := "enclose assessment payment due with shipment statement", quote := "The assessment payment due and enclosed;" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s927.125», "a/3", some 3⟩, rules := [{ kind := .duty, who := "handler", what := "report date of each shipment on statement", quote := "The date of each shipment;" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s927.125», "a/4", some 4⟩, rules := [{ kind := .duty, who := "handler", what := "report ultimate destination by city and state/country", quote := "The ultimate destination by city and" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s927.125», "a/5", some 5⟩, rules := [{ kind := .duty, who := "handler", what := "report handler name and address on statement", quote := "The name and address of such" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s927.125», "a/6", some 6⟩, rules := [{ kind := .duty, who := "handler", what := "report other requested information on statement", quote := "Other information as may be requested" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s927.125», "b", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s927.125», "b/1", some 8⟩, rules := [{ kind := .duty, who := "handler", what := "furnish packout report each Friday", refs := [⟨UsLaw.Cfr.T7.«s927.125», "b/2", some 9⟩, ⟨UsLaw.Cfr.T7.«s927.125», "b/3", some 10⟩, ⟨UsLaw.Cfr.T7.«s927.125», "b/4", some 11⟩, ⟨UsLaw.Cfr.T7.«s927.125», "b/5", some 12⟩, ⟨UsLaw.Cfr.T7.«s927.125», "b/6", some 13⟩, ⟨UsLaw.Cfr.T7.«s927.125», "b/7", some 14⟩], quote := "Each handler shall furnish to the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s927.125», "b/2", some 9⟩, rules := [{ kind := .duty, who := "handler", what := "report cumulative packout quantity by variety", quote := "The quantity to date of the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s927.125», "b/3", some 10⟩, rules := [{ kind := .duty, who := "handler", what := "report quantity loose in storage by variety", quote := "The quantity of each variety or" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s927.125», "b/4", some 11⟩, rules := [{ kind := .duty, who := "handler", what := "report packout in CA storage and CA sold", quote := "The quantity of the packout in" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s927.125», "b/5", some 12⟩, rules := [{ kind := .duty, who := "handler", what := "report quantity shipped by variety on packout report", quote := "The quantity of each variety or" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s927.125», "b/6", some 13⟩, rules := [{ kind := .duty, who := "handler", what := "report handler name and address on packout report", quote := "The name and address of such" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s927.125», "b/7", some 14⟩, rules := [{ kind := .duty, who := "handler", what := "report other requested packout information", quote := "Other information as may be requested" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s927.125», "c", some 15⟩, rules := [{ kind := .duty, who := "handler", what := "furnish pear size and grade storage report", when := "upon request", quote := "Each handler shall furnish to the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s927.125», "d", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s927.125», "d/1", some 17⟩, rules := [{ kind := .permission, who := "handler", what := "furnish packout report on next date after harvest", cond := ["handler shipped less than 2,500 standard boxes", "in lieu of a and b"], amt := "2,500 boxes", refs := [⟨UsLaw.Cfr.T7.«s927.125», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s927.125», "b", some 7⟩], quote := "At completion of harvest, on the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s927.125», "d/2", some 18⟩, rules := [{ kind := .permission, who := "handler", what := "furnish shipment statement and packout report after 2,500 boxes", cond := ["handler shipped less than 2,500 standard boxes", "in lieu of a and b"], amt := "2,500 boxes", refs := [⟨UsLaw.Cfr.T7.«s927.125», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s927.125», "b", some 7⟩], quote := "After unreported shipments total 2,500" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s927.125», "d/3", some 19⟩, rules := [{ kind := .permission, who := "handler", what := "report after completion of non-CA storage shipments", cond := ["handler shipped less than 2,500 standard boxes", "in lieu of a and b"], refs := [⟨UsLaw.Cfr.T7.«s927.125», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s927.125», "b", some 7⟩], quote := "After completion of all shipments from" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s927.125», "d/4", some 20⟩, rules := [{ kind := .permission, who := "handler", what := "report at mid-season for CA storage", cond := ["handler shipped less than 2,500 standard boxes", "in lieu of a and b"], refs := [⟨UsLaw.Cfr.T7.«s927.125», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s927.125», "b", some 7⟩], quote := "At mid-season for C.A. storage," }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s927.125», "d/5", some 21⟩, rules := [{ kind := .permission, who := "handler", what := "report at completion of all seasonal shipments", cond := ["handler shipped less than 2,500 standard boxes", "in lieu of a and b"], refs := [⟨UsLaw.Cfr.T7.«s927.125», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s927.125», "b", some 7⟩], quote := "At the completion of all seasonal" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s927.125», "e", some 22⟩, rules := [{ kind := .duty, who := "handler", what := "specify variety and quantity on each bill of lading", quote := "Each handler shall specify on each" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
-
-noncomputable def c_s927_126 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s927.126»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s927.126», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s927.126», "a/1", some 1⟩, rules := [{ kind := .duty, who := "handler", what := "furnish processed pear assessment report annually", refs := [⟨UsLaw.Cfr.T7.«s927.126», "a/2", some 2⟩, ⟨UsLaw.Cfr.T7.«s927.126», "a/3", some 3⟩, ⟨UsLaw.Cfr.T7.«s927.126», "a/4", some 4⟩, ⟨UsLaw.Cfr.T7.«s927.126», "a/5", some 5⟩, ⟨UsLaw.Cfr.T7.«s927.126», "a/6", some 6⟩], quote := "Each handler shall furnish to the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s927.126», "a/2", some 2⟩, rules := [{ kind := .duty, who := "handler", what := "report quantity of each variety shipped", quote := "The quantity of each variety or" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s927.126», "a/3", some 3⟩, rules := [{ kind := .duty, who := "handler", what := "report crop year covered in report", quote := "The crop year covered in the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s927.126», "a/4", some 4⟩, rules := [{ kind := .duty, who := "handler", what := "enclose assessment payment due with processed report", quote := "The assessment payment due and enclosed;" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s927.126», "a/5", some 5⟩, rules := [{ kind := .duty, who := "handler", what := "report handler name and address on processed report", quote := "The name and address of such" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s927.126», "a/6", some 6⟩, rules := [{ kind := .duty, who := "handler", what := "report other information requested by processed committee", quote := "Other information as may be requested" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s927.126», "b", some 7⟩, rules := [{ kind := .duty, who := "handler", what := "specify variety and quantity on each bill of lading", quote := "Each handler shall specify on each" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def all : List Coverage := [c_s923_2, c_s923_3, c_s923_10, c_s923_11, c_s923_12, c_s923_13, c_s923_14, c_s923_142, c_s923_15, c_s923_16, c_s923_17, c_s923_20, c_s923_21, c_s923_22, c_s923_23, c_s923_236, c_s923_24, c_s923_25, c_s923_26, c_s923_27, c_s923_30, c_s923_31, c_s923_32, c_s923_322, c_s923_33, c_s923_34, c_s923_4, c_s923_40, c_s923_41, c_s923_42, c_s923_43, c_s923_45, c_s923_5, c_s923_50, c_s923_51, c_s923_52, c_s923_53, c_s923_54, c_s923_55, c_s923_6, c_s923_60, c_s923_61, c_s923_62, c_s923_63, c_s923_64, c_s923_65, c_s923_66, c_s923_67, c_s923_68, c_s923_69, c_s923_7, c_s923_70, c_s923_71, c_s923_8, c_s923_9, c_s925_1, c_s925_10, c_s925_11, c_s925_112, c_s925_12, c_s925_13, c_s925_14, c_s925_141, c_s925_160, c_s925_2, c_s925_20, c_s925_21, c_s925_215, c_s925_22, c_s925_23, c_s925_24, c_s925_25, c_s925_26, c_s925_27, c_s925_28, c_s925_29, c_s925_3, c_s925_30, c_s925_304, c_s925_31, c_s925_32, c_s925_4, c_s925_40, c_s925_41, c_s925_42, c_s925_45, c_s925_5, c_s925_50, c_s925_51, c_s925_52, c_s925_53, c_s925_54, c_s925_55, c_s925_6, c_s925_60, c_s925_61, c_s925_62, c_s925_63, c_s925_64, c_s925_65, c_s925_66, c_s925_67, c_s925_68, c_s925_69, c_s925_7, c_s925_8, c_s927_1, c_s927_10, c_s927_100, c_s927_102, c_s927_103, c_s927_105, c_s927_11, c_s927_12, c_s927_120, c_s927_121, c_s927_122, c_s927_123, c_s927_125, c_s927_126]
+noncomputable def all : List Coverage := [c_s29_2530, c_s29_2531, c_s29_2532, c_s29_2533, c_s29_2534, c_s29_2535, c_s29_2536, c_s29_2537, c_s29_2538, c_s29_2539, c_s29_2540, c_s29_2541, c_s29_2542, c_s29_2543, c_s29_2544, c_s29_2545, c_s29_2546, c_s29_2547, c_s29_2548, c_s29_2549, c_s29_2550, c_s29_2551, c_s29_2552, c_s29_2553, c_s29_2554, c_s29_2555, c_s29_2556, c_s29_2557, c_s29_2558, c_s29_2559, c_s29_2560, c_s29_2561, c_s29_2562, c_s29_2563, c_s29_2564, c_s29_2565, c_s29_2566, c_s29_2567, c_s29_2568, c_s29_2569, c_s29_2570, c_s29_2571, c_s29_26, c_s29_2601, c_s29_2606, c_s29_2616, c_s29_2617, c_s29_2618, c_s29_2619, c_s29_2620, c_s29_2621, c_s29_2622, c_s29_2623, c_s29_2624, c_s29_2625, c_s29_2626, c_s29_2627, c_s29_2628, c_s29_2629, c_s29_2630, c_s29_2631, c_s29_2632, c_s29_2633, c_s29_2634, c_s29_2635, c_s29_2636, c_s29_2637, c_s29_2638, c_s29_2639, c_s29_2640, c_s29_2661, c_s29_2662, c_s29_2663, c_s29_2664, c_s29_2665, c_s29_2666, c_s29_2686, c_s29_2696, c_s29_27, c_s29_28, c_s29_29, c_s29_3, c_s29_30, c_s29_3001, c_s29_3002, c_s29_3003, c_s29_3004, c_s29_3005, c_s29_3006, c_s29_3007, c_s29_3008, c_s29_3009, c_s29_3010, c_s29_3011, c_s29_3012, c_s29_3013, c_s29_3014, c_s29_3015, c_s29_3016, c_s29_3017, c_s29_3018, c_s29_3019, c_s29_3020, c_s29_3021, c_s29_3022, c_s29_3023, c_s29_3024, c_s29_3025, c_s29_3026, c_s29_3027, c_s29_3028, c_s29_3029, c_s29_3030, c_s29_3031, c_s29_3032, c_s29_3033, c_s29_3034, c_s29_3035, c_s29_3036, c_s29_3037]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s923_2, c_s923_3, c_s923_10, c_s923_11, c_s923_12, c_s923_13, c_s923_14, c_s923_142, c_s923_15, c_s923_16, c_s923_17, c_s923_20, c_s923_21, c_s923_22, c_s923_23, c_s923_236, c_s923_24, c_s923_25, c_s923_26, c_s923_27, c_s923_30, c_s923_31, c_s923_32, c_s923_322, c_s923_33, c_s923_34, c_s923_4, c_s923_40, c_s923_41, c_s923_42, c_s923_43, c_s923_45, c_s923_5, c_s923_50, c_s923_51, c_s923_52, c_s923_53, c_s923_54, c_s923_55, c_s923_6, c_s923_60, c_s923_61, c_s923_62, c_s923_63, c_s923_64, c_s923_65, c_s923_66, c_s923_67, c_s923_68, c_s923_69, c_s923_7, c_s923_70, c_s923_71, c_s923_8, c_s923_9, c_s925_1, c_s925_10, c_s925_11, c_s925_112, c_s925_12, c_s925_13, c_s925_14, c_s925_141, c_s925_160, c_s925_2, c_s925_20, c_s925_21, c_s925_215, c_s925_22, c_s925_23, c_s925_24, c_s925_25, c_s925_26, c_s925_27, c_s925_28, c_s925_29, c_s925_3, c_s925_30, c_s925_304, c_s925_31, c_s925_32, c_s925_4, c_s925_40, c_s925_41, c_s925_42, c_s925_45, c_s925_5, c_s925_50, c_s925_51, c_s925_52, c_s925_53, c_s925_54, c_s925_55, c_s925_6, c_s925_60, c_s925_61, c_s925_62, c_s925_63, c_s925_64, c_s925_65, c_s925_66, c_s925_67, c_s925_68, c_s925_69, c_s925_7, c_s925_8, c_s927_1, c_s927_10, c_s927_100, c_s927_102, c_s927_103, c_s927_105, c_s927_11, c_s927_12, c_s927_120, c_s927_121, c_s927_122, c_s927_123, c_s927_125].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s927_126].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s29_2530, c_s29_2531, c_s29_2532, c_s29_2533, c_s29_2534, c_s29_2535, c_s29_2536, c_s29_2537, c_s29_2538, c_s29_2539, c_s29_2540, c_s29_2541, c_s29_2542, c_s29_2543, c_s29_2544, c_s29_2545, c_s29_2546, c_s29_2547, c_s29_2548, c_s29_2549, c_s29_2550, c_s29_2551, c_s29_2552, c_s29_2553, c_s29_2554, c_s29_2555, c_s29_2556, c_s29_2557, c_s29_2558, c_s29_2559, c_s29_2560, c_s29_2561, c_s29_2562, c_s29_2563, c_s29_2564, c_s29_2565, c_s29_2566, c_s29_2567, c_s29_2568, c_s29_2569, c_s29_2570, c_s29_2571, c_s29_26, c_s29_2601, c_s29_2606, c_s29_2616, c_s29_2617, c_s29_2618, c_s29_2619, c_s29_2620, c_s29_2621, c_s29_2622, c_s29_2623, c_s29_2624, c_s29_2625, c_s29_2626, c_s29_2627, c_s29_2628, c_s29_2629, c_s29_2630, c_s29_2631, c_s29_2632, c_s29_2633, c_s29_2634, c_s29_2635, c_s29_2636, c_s29_2637, c_s29_2638, c_s29_2639, c_s29_2640, c_s29_2661, c_s29_2662, c_s29_2663, c_s29_2664, c_s29_2665, c_s29_2666, c_s29_2686, c_s29_2696, c_s29_27, c_s29_28, c_s29_29, c_s29_3, c_s29_30, c_s29_3001, c_s29_3002, c_s29_3003, c_s29_3004, c_s29_3005, c_s29_3006, c_s29_3007, c_s29_3008, c_s29_3009, c_s29_3010, c_s29_3011, c_s29_3012, c_s29_3013, c_s29_3014, c_s29_3015, c_s29_3016, c_s29_3017, c_s29_3018, c_s29_3019, c_s29_3020, c_s29_3021, c_s29_3022, c_s29_3023, c_s29_3024, c_s29_3025, c_s29_3026, c_s29_3027, c_s29_3028, c_s29_3029, c_s29_3030, c_s29_3031, c_s29_3032, c_s29_3033, c_s29_3034, c_s29_3035, c_s29_3036, c_s29_3037].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T7.N46

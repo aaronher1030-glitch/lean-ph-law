@@ -1,19 +1,16 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Cfr.T45.S3
+import UsLaw.Cfr.T45.S18
+import UsLaw.Cfr.T46.A0
+import UsLaw.Cfr.T46.S0
 import UsLaw.Cfr.T46.S1
-import UsLaw.Cfr.T46.S10
-import UsLaw.Cfr.T46.S11
-import UsLaw.Cfr.T46.S12
-import UsLaw.Cfr.T46.S13
-import UsLaw.Cfr.T46.S14
-import UsLaw.Cfr.T46.S15
-import UsLaw.Cfr.T46.S16
-import UsLaw.Cfr.T46.S17
-import UsLaw.Cfr.T46.S18
 import UsLaw.Cfr.T46.S2
-import UsLaw.Cfr.T46.S26
-import UsLaw.Cfr.T46.S27
-import UsLaw.Cfr.T46.S28
+import UsLaw.Cfr.T46.S3
+import UsLaw.Cfr.T46.S4
+import UsLaw.Cfr.T46.S5
+import UsLaw.Cfr.T46.S6
+import UsLaw.Cfr.T46.S7
+import UsLaw.Cfr.T46.S8
+import UsLaw.Cfr.T46.S9
 
 namespace UsLaw.Faults.Cfr.Typo.F91
 open UsLaw
@@ -69,7 +66,7 @@ noncomputable def f_b3d5a6a3818f : Fault := { id := "b3d5a6a3818f", kind := .typ
 /-- /us/cfr/t46/s11.516/c: A comma is erroneously used instead of a period in the citation to section 11.333. -/
 noncomputable def f_636412c64e0a : Fault := { id := "636412c64e0a", kind := .typo, site := ⟨UsLaw.Cfr.T46.«s11.516», "c", some 13⟩, words := "and 11,333 of this part.", evidence := .reading "and 11,333 of this part." "A comma is erroneously used instead of a period in the citation to section 11.333.", note := "A comma is erroneously used instead of a period in the citation to section 11.333." }
 /-- /us/cfr/t46/s110.10-1/j/15: Paragraph numbering skips from (j)(13) directly to (j)(15), omitting (j)(14). -/
-noncomputable def f_68deee4de489 : Fault := { id := "68deee4de489", kind := .typo, site := ⟨UsLaw.Cfr.T46.«s110.10-1», "j/15", some 63⟩, words := "(15) IEEE Std. 1580-2010", evidence := .reading "(15) IEEE Std. 1580-2010" "Paragraph numbering skips from (j)(13) directly to (j)(15), omitting (j)(14).", note := "Paragraph numbering skips from (j)(13) directly to (j)(15), omitting (j)(14)." }
+noncomputable def f_68deee4de489 : Fault := { id := "68deee4de489", kind := .typo, site := ⟨UsLaw.Cfr.T46.«s110.10-1», "j/15", some 65⟩, words := "(15) IEEE Std. 1580-2010", evidence := .reading "(15) IEEE Std. 1580-2010" "Paragraph numbering skips from (j)(13) directly to (j)(15), omitting (j)(14).", note := "Paragraph numbering skips from (j)(13) directly to (j)(15), omitting (j)(14)." }
 /-- /us/cfr/t46/s111.106-9/d/2: Paragraph (d)(2) writes "Class I Special Division 1 (Zone 1)" instead of "Class I Division 1 (Zone 1)" for paragraph (c)(9). -/
 noncomputable def f_9894c57a1d70 : Fault := { id := "9894c57a1d70", kind := .typo, site := ⟨UsLaw.Cfr.T46.«s111.106-9», "d/2", some 21⟩, words := "Class I Special Division 1 (Zone 1)", evidence := .reading "Class I Special Division 1 (Zone 1)" "Paragraph (d)(2) writes \"Class I Special Division 1 (Zone 1)\" instead of \"Class I Division 1 (Zone 1)\" for paragraph (c)(9).", note := "Paragraph (d)(2) writes \"Class I Special Division 1 (Zone 1)\" instead of \"Class I Division 1 (Zone 1)\" for paragraph (c)(9)." }
 /-- /us/cfr/t46/s111.30-19/b/1: Contains the doubled preposition 'within in'. -/
@@ -132,14 +129,14 @@ noncomputable def f_d990989e1e10 : Fault := { id := "d990989e1e10", kind := .typ
 noncomputable def f_f73b0cde1cfe : Fault := { id := "f73b0cde1cfe", kind := .typo, site := ⟨UsLaw.Cfr.T46.«s133.70», "a/4/i/E", some 16⟩, words := "deterioration from ultraviolent light.", evidence := .reading "deterioration from ultraviolent light." "\"ultraviolent\" is a clear misspelling of \"ultraviolet\".", note := "\"ultraviolent\" is a clear misspelling of \"ultraviolet\"." }
 /-- /us/cfr/t46/s137.202/a: Missing preposition 'with' in 'complies the requirements of this part.' -/
 noncomputable def f_d0f740ac9c73 : Fault := { id := "d0f740ac9c73", kind := .typo, site := ⟨UsLaw.Cfr.T46.«s137.202», "a", some 0⟩, words := "vessel complies the requirements of this", evidence := .reading "vessel complies the requirements of this" "Missing preposition 'with' in 'complies the requirements of this part.'", note := "Missing preposition 'with' in 'complies the requirements of this part.'" }
-/-- /us/cfr/t46/s137.220/h/3/i: Plural 'parts' is used before the single part number '140'. -/
-noncomputable def f_f3aa8eff110f : Fault := { id := "f3aa8eff110f", kind := .typo, site := ⟨UsLaw.Cfr.T46.«s137.220», "h/3/i", some 50⟩, words := "parts 140 of this subchapter", evidence := .reading "parts 140 of this subchapter" "Plural 'parts' is used before the single part number '140'.", note := "Plural 'parts' is used before the single part number '140'." }
+/-- /us/cfr/t46/s137.220/i: Plural 'parts' is used before the single part number '140'. -/
+noncomputable def f_f3aa8eff110f : Fault := { id := "f3aa8eff110f", kind := .typo, site := ⟨UsLaw.Cfr.T46.«s137.220», "i", some 50⟩, words := "parts 140 of this subchapter", evidence := .reading "parts 140 of this subchapter" "Plural 'parts' is used before the single part number '140'.", note := "Plural 'parts' is used before the single part number '140'." }
 /-- /us/cfr/t46/s137.310/a: "chosen to demonstrates" is a typographical error for "chosen to demonstrate". -/
 noncomputable def f_fa021838ce98 : Fault := { id := "fa021838ce98", kind := .typo, site := ⟨UsLaw.Cfr.T46.«s137.310», "a", some 0⟩, words := "chosen to demonstrates compliance", evidence := .reading "chosen to demonstrates compliance" "\"chosen to demonstrates\" is a typographical error for \"chosen to demonstrate\".", note := "\"chosen to demonstrates\" is a typographical error for \"chosen to demonstrate\"." }
 /-- /us/cfr/t46/s138.220: "paragrahs" is a misspelling of "paragraphs". -/
 noncomputable def f_ec5b83f6feff : Fault := { id := "ec5b83f6feff", kind := .typo, site := ⟨UsLaw.Cfr.T46.«s138.220», "", none⟩, words := "listed in paragrahs (a) through", evidence := .reading "listed in paragrahs (a) through" "\"paragrahs\" is a misspelling of \"paragraphs\".", note := "\"paragrahs\" is a misspelling of \"paragraphs\"." }
-/-- /us/cfr/t46/s138.220/ii/2/c: Missing conjunction "if" or "when" before "the owner or managing operator is using". -/
-noncomputable def f_6ab339b01409 : Fault := { id := "6ab339b01409", kind := .typo, site := ⟨UsLaw.Cfr.T46.«s138.220», "ii/2/c", some 12⟩, words := "assigned to carry out required surveys the owner", evidence := .reading "assigned to carry out required surveys the owner" "Missing conjunction \"if\" or \"when\" before \"the owner or managing operator is using\".", note := "Missing conjunction \"if\" or \"when\" before \"the owner or managing operator is using\"." }
+/-- /us/cfr/t46/s138.220/c: Missing conjunction "if" or "when" before "the owner or managing operator is using". -/
+noncomputable def f_6ab339b01409 : Fault := { id := "6ab339b01409", kind := .typo, site := ⟨UsLaw.Cfr.T46.«s138.220», "c", some 18⟩, words := "assigned to carry out required surveys the owner", evidence := .reading "assigned to carry out required surveys the owner" "Missing conjunction \"if\" or \"when\" before \"the owner or managing operator is using\".", note := "Missing conjunction \"if\" or \"when\" before \"the owner or managing operator is using\"." }
 /-- /us/cfr/t46/s14.213/c: 'sales' is a typographical error for 'sails'. -/
 noncomputable def f_7b5c502ac5b9 : Fault := { id := "7b5c502ac5b9", kind := .typo, site := ⟨UsLaw.Cfr.T46.«s14.213», "c", some 5⟩, words := "sales exclusively on bays", evidence := .reading "sales exclusively on bays" "'sales' is a typographical error for 'sails'.", note := "'sales' is a typographical error for 'sails'." }
 /-- /us/cfr/t46/s140.105/a: Missing preposition "of" after "With the exception". -/

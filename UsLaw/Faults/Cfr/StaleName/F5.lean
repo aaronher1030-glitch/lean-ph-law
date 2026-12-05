@@ -1,46 +1,47 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Cfr.T41.S0
-import UsLaw.Cfr.T42.S11
+import UsLaw.Cfr.T41.S9
+import UsLaw.Cfr.T42.A0
+import UsLaw.Cfr.T42.S0
+import UsLaw.Cfr.T42.S1
 import UsLaw.Cfr.T42.S12
-import UsLaw.Cfr.T42.S15
 import UsLaw.Cfr.T42.S17
-import UsLaw.Cfr.T42.S2
-import UsLaw.Cfr.T42.S20
+import UsLaw.Cfr.T42.S18
 import UsLaw.Cfr.T42.S21
-import UsLaw.Cfr.T42.S23
+import UsLaw.Cfr.T42.S3
+import UsLaw.Cfr.T42.S4
 import UsLaw.Cfr.T42.S5
 import UsLaw.Cfr.T42.S7
 import UsLaw.Cfr.T42.S8
-import UsLaw.Cfr.T42.S9
 import UsLaw.Cfr.T43.S0
 import UsLaw.Cfr.T43.S1
-import UsLaw.Cfr.T43.S12
+import UsLaw.Cfr.T43.S10
+import UsLaw.Cfr.T43.S11
 import UsLaw.Cfr.T43.S13
-import UsLaw.Cfr.T43.S14
-import UsLaw.Cfr.T43.S16
+import UsLaw.Cfr.T43.S15
 import UsLaw.Cfr.T43.S17
-import UsLaw.Cfr.T43.S2
-import UsLaw.Cfr.T43.S5
+import UsLaw.Cfr.T43.S6
+import UsLaw.Cfr.T43.S8
 import UsLaw.Cfr.T43.S9
-import UsLaw.Cfr.T44.S0
+import UsLaw.Cfr.T44.S1
 import UsLaw.Cfr.T44.S2
-import UsLaw.Cfr.T44.S3
 import UsLaw.Cfr.T45.S0
 import UsLaw.Cfr.T45.S1
-import UsLaw.Cfr.T45.S11
+import UsLaw.Cfr.T45.S10
 import UsLaw.Cfr.T45.S12
+import UsLaw.Cfr.T45.S13
+import UsLaw.Cfr.T45.S14
 import UsLaw.Cfr.T45.S15
 import UsLaw.Cfr.T45.S16
 import UsLaw.Cfr.T45.S17
 import UsLaw.Cfr.T45.S18
-import UsLaw.Cfr.T45.S2
 import UsLaw.Cfr.T45.S5
+import UsLaw.Cfr.T45.S6
 import UsLaw.Cfr.T45.S7
 import UsLaw.Cfr.T45.S8
 import UsLaw.Cfr.T45.S9
-import UsLaw.Cfr.T46.S1
-import UsLaw.Cfr.T46.S16
-import UsLaw.Cfr.T46.S19
+import UsLaw.Cfr.T46.S10
+import UsLaw.Cfr.T46.S3
+import UsLaw.Cfr.T46.S7
 
 namespace UsLaw.Faults.Cfr.StaleName.F5
 open UsLaw
@@ -65,14 +66,14 @@ noncomputable def f_d35a49f7a1e6 : Fault := { id := "d35a49f7a1e6", kind := .sta
 noncomputable def f_32a56bac7cf7 : Fault := { id := "32a56bac7cf7", kind := .staleName, site := ⟨UsLaw.Cfr.T42.«s1000.10», "", none⟩, words := "Trust Territory of the Pacific Islands", evidence := .reading "Trust Territory of the Pacific Islands" "The Trust Territory of the Pacific Islands was dissolved in 1994 and no longer exists.", note := "The Trust Territory of the Pacific Islands was dissolved in 1994 and no longer exists." }
 /-- /us/cfr/t42/s136.117/b: Senate Interior and Insular Affairs was renamed Energy and Natural Resources (1977); House committee became Natural Resources (1993). -/
 noncomputable def f_af727f0f0d3b : Fault := { id := "af727f0f0d3b", kind := .staleName, site := ⟨UsLaw.Cfr.T42.«s136.117», "b", some 1⟩, words := "Committees on Interior and Insular Affairs", evidence := .reading "Committees on Interior and Insular Affairs" "Senate Interior and Insular Affairs was renamed Energy and Natural Resources (1977); House committee became Natural Resources (1993).", note := "Senate Interior and Insular Affairs was renamed Energy and Natural Resources (1977); House committee became Natural Resources (1993)." }
-/-- /us/cfr/t42/s403.306: HCFA (misspelled HFCA) was renamed CMS in 2001, and CMS is used elsewhere in the same section. -/
-noncomputable def f_8cb0bb4763a1 : Fault := { id := "8cb0bb4763a1", kind := .staleName, site := ⟨UsLaw.Cfr.T42.«s403.306», "", none⟩, words := "HFCA will approve an application", evidence := .reading "HFCA will approve an application" "HCFA (misspelled HFCA) was renamed CMS in 2001, and CMS is used elsewhere in the same section.", note := "HCFA (misspelled HFCA) was renamed CMS in 2001, and CMS is used elsewhere in the same section." }
+/-- /us/cfr/t42/s403.306/a/1: HCFA (misspelled HFCA) was renamed CMS in 2001, and CMS is used elsewhere in the same section. -/
+noncomputable def f_8cb0bb4763a1 : Fault := { id := "8cb0bb4763a1", kind := .staleName, site := ⟨UsLaw.Cfr.T42.«s403.306», "a/1", some 1⟩, words := "HFCA will approve an application", evidence := .reading "HFCA will approve an application" "HCFA (misspelled HFCA) was renamed CMS in 2001, and CMS is used elsewhere in the same section.", note := "HCFA (misspelled HFCA) was renamed CMS in 2001, and CMS is used elsewhere in the same section." }
 /-- /us/cfr/t42/s405.2470/a/2: The General Accounting Office was renamed the Government Accountability Office in 2004. -/
 noncomputable def f_c73167507e53 : Fault := { id := "c73167507e53", kind := .staleName, site := ⟨UsLaw.Cfr.T42.«s405.2470», "a/2", some 2⟩, words := "General Accounting Office", evidence := .reading "General Accounting Office" "The General Accounting Office was renamed the Government Accountability Office in 2004.", note := "The General Accounting Office was renamed the Government Accountability Office in 2004." }
 /-- /us/cfr/t42/s411.356/a/1/ii: The National Association of Securities Dealers (NASD) was superseded by FINRA in 2007. -/
 noncomputable def f_db5f611ded31 : Fault := { id := "db5f611ded31", kind := .staleName, site := ⟨UsLaw.Cfr.T42.«s411.356», "a/1/ii", some 3⟩, words := "National Association of Securities Dealers", evidence := .reading "National Association of Securities Dealers" "The National Association of Securities Dealers (NASD) was superseded by FINRA in 2007.", note := "The National Association of Securities Dealers (NASD) was superseded by FINRA in 2007." }
 /-- /us/cfr/t42/s412.10/e: ProPAC was abolished and replaced by MedPAC under the Balanced Budget Act of 1997. -/
-noncomputable def f_bf03776a7322 : Fault := { id := "bf03776a7322", kind := .staleName, site := ⟨UsLaw.Cfr.T42.«s412.10», "e", some 8⟩, words := "Review by ProPAC.", evidence := .reading "Review by ProPAC." "ProPAC was abolished and replaced by MedPAC under the Balanced Budget Act of 1997.", note := "ProPAC was abolished and replaced by MedPAC under the Balanced Budget Act of 1997." }
+noncomputable def f_bf03776a7322 : Fault := { id := "bf03776a7322", kind := .staleName, site := ⟨UsLaw.Cfr.T42.«s412.10», "e", some 13⟩, words := "Review by ProPAC.", evidence := .reading "Review by ProPAC." "ProPAC was abolished and replaced by MedPAC under the Balanced Budget Act of 1997.", note := "ProPAC was abolished and replaced by MedPAC under the Balanced Budget Act of 1997." }
 /-- /us/cfr/t42/s417.150/2/i: The Postal Rate Commission was renamed the Postal Regulatory Commission in 2006 by the Postal Accountability and Enhancement Act. -/
 noncomputable def f_1820a89eddda : Fault := { id := "1820a89eddda", kind := .staleName, site := ⟨UsLaw.Cfr.T42.«s417.150», "2/i", some 2⟩, words := "including the United States Postal Service and Postal Rate Commission.", evidence := .reading "including the United States Postal Service and Postal Rate Commission." "The Postal Rate Commission was renamed the Postal Regulatory Commission in 2006 by the Postal Accountability and Enhancement Act.", note := "The Postal Rate Commission was renamed the Postal Regulatory Commission in 2006 by the Postal Accountability and Enhancement Act." }
 /-- /us/cfr/t42/s417.548/a: HCFA (misspelled HFCA) was renamed the Centers for Medicare & Medicaid Services (CMS) in 2001. -/
@@ -134,7 +135,7 @@ noncomputable def f_45f93811d48a : Fault := { id := "45f93811d48a", kind := .sta
 /-- /us/cfr/t43/s420.25: The Bureau of Sport Fisheries and Wildlife was renamed the U.S. Fish and Wildlife Service in 1974. -/
 noncomputable def f_785fb7370b7d : Fault := { id := "785fb7370b7d", kind := .staleName, site := ⟨UsLaw.Cfr.T43.«s420.25», "", none⟩, words := "the Bureau of Sport Fisheries and Wildlife", evidence := .reading "the Bureau of Sport Fisheries and Wildlife" "The Bureau of Sport Fisheries and Wildlife was renamed the U.S. Fish and Wildlife Service in 1974.", note := "The Bureau of Sport Fisheries and Wildlife was renamed the U.S. Fish and Wildlife Service in 1974." }
 /-- /us/cfr/t43/s6.2/e/4: 35 U.S.C. 266 (Act of March 3, 1883) was repealed in 1965 by Pub. L. 89-83, so it is no longer current law. -/
-noncomputable def f_90e10007abdf : Fault := { id := "90e10007abdf", kind := .staleName, site := ⟨UsLaw.Cfr.T43.«s6.2», "e/4", some 20⟩, words := "Act of March 3, 1883, as amended (35 U.S.C. 266)", evidence := .reading "Act of March 3, 1883, as amended (35 U.S.C. 266)" "35 U.S.C. 266 (Act of March 3, 1883) was repealed in 1965 by Pub. L. 89-83, so it is no longer current law.", note := "35 U.S.C. 266 (Act of March 3, 1883) was repealed in 1965 by Pub. L. 89-83, so it is no longer current law." }
+noncomputable def f_90e10007abdf : Fault := { id := "90e10007abdf", kind := .staleName, site := ⟨UsLaw.Cfr.T43.«s6.2», "e/4", some 22⟩, words := "Act of March 3, 1883, as amended (35 U.S.C. 266)", evidence := .reading "Act of March 3, 1883, as amended (35 U.S.C. 266)" "35 U.S.C. 266 (Act of March 3, 1883) was repealed in 1965 by Pub. L. 89-83, so it is no longer current law.", note := "35 U.S.C. 266 (Act of March 3, 1883) was repealed in 1965 by Pub. L. 89-83, so it is no longer current law." }
 /-- /us/cfr/t43/s9.2: The Trust Territory of the Pacific Islands ceased to exist in 1994 when Palau became independent. -/
 noncomputable def f_4bd210d5dd0a : Fault := { id := "4bd210d5dd0a", kind := .staleName, site := ⟨UsLaw.Cfr.T43.«s9.2», "", none⟩, words := "Trust Territory of the Pacific Islands", evidence := .reading "Trust Territory of the Pacific Islands" "The Trust Territory of the Pacific Islands ceased to exist in 1994 when Palau became independent.", note := "The Trust Territory of the Pacific Islands ceased to exist in 1994 when Palau became independent." }
 /-- /us/cfr/t43/s9239.2-2: 'District attorney of the United States' was renamed 'United States attorney' in 1948. -/
@@ -149,8 +150,8 @@ noncomputable def f_31d753969188 : Fault := { id := "31d753969188", kind := .sta
 noncomputable def f_6c6d6c654bd6 : Fault := { id := "6c6d6c654bd6", kind := .staleName, site := ⟨UsLaw.Cfr.T44.«s401.3», "", none⟩, words := "Federal Reports Act", evidence := .reading "Federal Reports Act" "The Federal Reports Act was replaced by the Paperwork Reduction Act of 1980.", note := "The Federal Reports Act was replaced by the Paperwork Reduction Act of 1980." }
 /-- /us/cfr/t44/s7.8: The United States Commissioner of Education was abolished in 1979 when the Department of Education was created. -/
 noncomputable def f_c4514996d5de : Fault := { id := "c4514996d5de", kind := .staleName, site := ⟨UsLaw.Cfr.T44.«s7.8», "", none⟩, words := "United States Commissioner of Education", evidence := .reading "United States Commissioner of Education" "The United States Commissioner of Education was abolished in 1979 when the Department of Education was created.", note := "The United States Commissioner of Education was abolished in 1979 when the Department of Education was created." }
-/-- /us/cfr/t44/s7.913/ii/B: The Canal Zone ceased to exist in 1979 and the Trust Territory of the Pacific Islands ended in 1994. -/
-noncomputable def f_7cd3d5f52008 : Fault := { id := "7cd3d5f52008", kind := .staleName, site := ⟨UsLaw.Cfr.T44.«s7.913», "ii/B", some 7⟩, words := "Canal Zone, the Trust Territory of", evidence := .reading "Canal Zone, the Trust Territory of" "The Canal Zone ceased to exist in 1979 and the Trust Territory of the Pacific Islands ended in 1994.", note := "The Canal Zone ceased to exist in 1979 and the Trust Territory of the Pacific Islands ended in 1994." }
+/-- /us/cfr/t44/s7.913/c/3/i/B: The Canal Zone ceased to exist in 1979 and the Trust Territory of the Pacific Islands ended in 1994. -/
+noncomputable def f_7cd3d5f52008 : Fault := { id := "7cd3d5f52008", kind := .staleName, site := ⟨UsLaw.Cfr.T44.«s7.913», "c/3/i/B", some 8⟩, words := "Canal Zone, the Trust Territory of", evidence := .reading "Canal Zone, the Trust Territory of" "The Canal Zone ceased to exist in 1979 and the Trust Territory of the Pacific Islands ended in 1994.", note := "The Canal Zone ceased to exist in 1979 and the Trust Territory of the Pacific Islands ended in 1994." }
 /-- /us/cfr/t45/s1110.4/c: The Department of Health, Education, and Welfare was split and redesignated in 1979-1980 into HHS and the Department of Education. -/
 noncomputable def f_228b0944bc1b : Fault := { id := "228b0944bc1b", kind := .staleName, site := ⟨UsLaw.Cfr.T45.«s1110.4», "c", some 5⟩, words := "Department of Health, Education, and Welfare", evidence := .reading "Department of Health, Education, and Welfare" "The Department of Health, Education, and Welfare was split and redesignated in 1979-1980 into HHS and the Department of Education.", note := "The Department of Health, Education, and Welfare was split and redesignated in 1979-1980 into HHS and the Department of Education." }
 /-- /us/cfr/t45/s1174.4: The Inspector General Act of 1978 (5 U.S.C. App. 3) was repealed and codified into 5 U.S.C. chapter 4 in December 2022. -/
@@ -206,9 +207,9 @@ noncomputable def f_26f8094580d5 : Fault := { id := "26f8094580d5", kind := .sta
 /-- /us/cfr/t45/s86.2/s: The U.S. Commissioner of Education was abolished by the Department of Education Organization Act of 1979. -/
 noncomputable def f_26f9e98ad22a : Fault := { id := "26f9e98ad22a", kind := .staleName, site := ⟨UsLaw.Cfr.T45.«s86.2», "s", some 43⟩, words := "United States Commissioner of Education", evidence := .reading "United States Commissioner of Education" "The U.S. Commissioner of Education was abolished by the Department of Education Organization Act of 1979.", note := "The U.S. Commissioner of Education was abolished by the Department of Education Organization Act of 1979." }
 /-- /us/cfr/t45/s91.4/d: The Trust Territory of the Pacific Islands was formally dissolved in 1994. -/
-noncomputable def f_2bf78c0f3097 : Fault := { id := "2bf78c0f3097", kind := .staleName, site := ⟨UsLaw.Cfr.T45.«s91.4», "d", some 7⟩, words := "the Trust Territory of the Pacific Islands", evidence := .reading "the Trust Territory of the Pacific Islands" "The Trust Territory of the Pacific Islands was formally dissolved in 1994.", note := "The Trust Territory of the Pacific Islands was formally dissolved in 1994." }
+noncomputable def f_2bf78c0f3097 : Fault := { id := "2bf78c0f3097", kind := .staleName, site := ⟨UsLaw.Cfr.T45.«s91.4», "d", some 8⟩, words := "the Trust Territory of the Pacific Islands", evidence := .reading "the Trust Territory of the Pacific Islands" "The Trust Territory of the Pacific Islands was formally dissolved in 1994.", note := "The Trust Territory of the Pacific Islands was formally dissolved in 1994." }
 /-- /us/cfr/t45/s91.4/d: The Canal Zone ceased to exist on October 1, 1979, under the Panama Canal Treaty of 1977. -/
-noncomputable def f_2003b9c12d73 : Fault := { id := "2003b9c12d73", kind := .staleName, site := ⟨UsLaw.Cfr.T45.«s91.4», "d", some 7⟩, words := "the Canal Zone", evidence := .reading "the Canal Zone" "The Canal Zone ceased to exist on October 1, 1979, under the Panama Canal Treaty of 1977.", note := "The Canal Zone ceased to exist on October 1, 1979, under the Panama Canal Treaty of 1977." }
+noncomputable def f_2003b9c12d73 : Fault := { id := "2003b9c12d73", kind := .staleName, site := ⟨UsLaw.Cfr.T45.«s91.4», "d", some 8⟩, words := "the Canal Zone", evidence := .reading "the Canal Zone" "The Canal Zone ceased to exist on October 1, 1979, under the Panama Canal Treaty of 1977.", note := "The Canal Zone ceased to exist on October 1, 1979, under the Panama Canal Treaty of 1977." }
 /-- /us/cfr/t46/s12.809/c: The Export Administration Act of 1979 (50 U.S.C. App. 2405(j)) was repealed by Pub. L. 115-232 in 2018. -/
 noncomputable def f_5c6a35c25a88 : Fault := { id := "5c6a35c25a88", kind := .staleName, site := ⟨UsLaw.Cfr.T46.«s12.809», "c", some 2⟩, words := "50 U.S.C. App. 2405(j)", evidence := .reading "50 U.S.C. App. 2405(j)" "The Export Administration Act of 1979 (50 U.S.C. App. 2405(j)) was repealed by Pub. L. 115-232 in 2018.", note := "The Export Administration Act of 1979 (50 U.S.C. App. 2405(j)) was repealed by Pub. L. 115-232 in 2018." }
 /-- /us/cfr/t46/s154.1400/a/1: The Mining Enforcement and Safety Administration (MESA) was abolished and replaced by MSHA in 1978. -/

@@ -1,31 +1,31 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Cfr.T12.S6
-import UsLaw.Cfr.T20.S9
-import UsLaw.Cfr.T21.S8
-import UsLaw.Cfr.T26.S11
-import UsLaw.Cfr.T27.S9
-import UsLaw.Cfr.T29.S17
-import UsLaw.Cfr.T31.S2
-import UsLaw.Cfr.T32.S3
-import UsLaw.Cfr.T33.S3
-import UsLaw.Cfr.T33.S7
-import UsLaw.Cfr.T36.S1
-import UsLaw.Cfr.T38.S6
-import UsLaw.Cfr.T40.S17
-import UsLaw.Cfr.T40.S30
-import UsLaw.Cfr.T40.S33
+import UsLaw.Cfr.T12.A0
+import UsLaw.Cfr.T20.S8
+import UsLaw.Cfr.T21.S9
+import UsLaw.Cfr.T26.S8
+import UsLaw.Cfr.T27.S7
+import UsLaw.Cfr.T29.S8
+import UsLaw.Cfr.T31.S4
+import UsLaw.Cfr.T32.S4
+import UsLaw.Cfr.T33.S0
+import UsLaw.Cfr.T33.S4
+import UsLaw.Cfr.T36.S0
+import UsLaw.Cfr.T38.S5
 import UsLaw.Cfr.T40.S37
-import UsLaw.Cfr.T40.S4
-import UsLaw.Cfr.T40.S42
+import UsLaw.Cfr.T40.S48
+import UsLaw.Cfr.T40.S5
+import UsLaw.Cfr.T40.S61
+import UsLaw.Cfr.T40.S72
+import UsLaw.Cfr.T40.S79
+import UsLaw.Cfr.T42.S17
 import UsLaw.Cfr.T42.S20
-import UsLaw.Cfr.T42.S23
 import UsLaw.Cfr.T45.S4
-import UsLaw.Cfr.T46.S13
-import UsLaw.Cfr.T47.S8
-import UsLaw.Cfr.T49.S0
+import UsLaw.Cfr.T46.S4
+import UsLaw.Cfr.T47.S9
 import UsLaw.Cfr.T49.S13
-import UsLaw.Cfr.T7.S30
-import UsLaw.Cfr.T7.S37
+import UsLaw.Cfr.T49.S3
+import UsLaw.Cfr.T7.S56
+import UsLaw.Cfr.T7.S6
 
 namespace UsLaw.Faults.Cfr.Circular.F0
 open UsLaw
@@ -36,12 +36,12 @@ noncomputable def f_f62dd892e502 : Fault := { id := "f62dd892e502", kind := .cir
 noncomputable def f_3d5c09b264c2 : Fault := { id := "3d5c09b264c2", kind := .circular, site := ⟨UsLaw.Cfr.T20.«s416.1015», "d", some 7⟩, words := "with respect to the disability of a child to whom paragraph (d) of this section does not apply", evidence := .reading "with respect to the disability of a child to whom paragraph (d) of this section does not apply" "Paragraph (d) self-referentially applies only to a child to whom paragraph (d) itself does not apply.", note := "Paragraph (d) self-referentially applies only to a child to whom paragraph (d) itself does not apply." }
 /-- /us/cfr/t21/s201.105/f: Paragraph (f) requires compliance with paragraph (f) itself, creating a circular self-reference. -/
 noncomputable def f_96d80bb5f3ac : Fault := { id := "96d80bb5f3ac", kind := .circular, site := ⟨UsLaw.Cfr.T21.«s201.105», "f", some 23⟩, words := "comply with paragraphs (e) and (f)", evidence := .reading "comply with paragraphs (e) and (f)" "Paragraph (f) requires compliance with paragraph (f) itself, creating a circular self-reference.", note := "Paragraph (f) requires compliance with paragraph (f) itself, creating a circular self-reference." }
-/-- /us/cfr/t26/s1.6038B-1T/ii/C: Paragraph (d)(2)(iii) of § 1.6038B-1T directs readers to § 1.6038B-1T(d)(2)(iii) introductory text, citing itself instead of § 1.6038B-1. -/
-noncomputable def f_d3ea02a09fc1 : Fault := { id := "d3ea02a09fc1", kind := .circular, site := ⟨UsLaw.Cfr.T26.«s1.6038B-1T», "ii/C", some 23⟩, words := "see § 1.6038B-1T(d)(2)(iii) introductory text", evidence := .reading "see § 1.6038B-1T(d)(2)(iii) introductory text" "Paragraph (d)(2)(iii) of § 1.6038B-1T directs readers to § 1.6038B-1T(d)(2)(iii) introductory text, citing itself instead of § 1.6038B-1.", note := "Paragraph (d)(2)(iii) of § 1.6038B-1T directs readers to § 1.6038B-1T(d)(2)(iii) introductory text, citing itself instead of § 1.6038B-1." }
+/-- /us/cfr/t26/s1.6038B-1T/d/2/ii/C: Paragraph (d)(2)(iii) of § 1.6038B-1T directs readers to § 1.6038B-1T(d)(2)(iii) introductory text, citing itself instead of § 1.6038B-1. -/
+noncomputable def f_d3ea02a09fc1 : Fault := { id := "d3ea02a09fc1", kind := .circular, site := ⟨UsLaw.Cfr.T26.«s1.6038B-1T», "d/2/ii/C", some 33⟩, words := "see § 1.6038B-1T(d)(2)(iii) introductory text", evidence := .reading "see § 1.6038B-1T(d)(2)(iii) introductory text" "Paragraph (d)(2)(iii) of § 1.6038B-1T directs readers to § 1.6038B-1T(d)(2)(iii) introductory text, citing itself instead of § 1.6038B-1.", note := "Paragraph (d)(2)(iii) of § 1.6038B-1T directs readers to § 1.6038B-1T(d)(2)(iii) introductory text, citing itself instead of § 1.6038B-1." }
 /-- /us/cfr/t27/s40.521/a/7: Paragraph (a)(7) circularly excludes purposes referred to in paragraph (a)(7) itself. -/
 noncomputable def f_7d6d8a265061 : Fault := { id := "7d6d8a265061", kind := .circular, site := ⟨UsLaw.Cfr.T27.«s40.521», "a/7", some 7⟩, words := "paragraphs (a)(4), (5), (6), and (7)", evidence := .reading "paragraphs (a)(4), (5), (6), and (7)" "Paragraph (a)(7) circularly excludes purposes referred to in paragraph (a)(7) itself.", note := "Paragraph (a)(7) circularly excludes purposes referred to in paragraph (a)(7) itself." }
-/-- /us/cfr/t29/s1926.66/c/iv: Paragraph (c)(1)(iv) is an exception to (c)(1) that circularly directs powder coating equipment back to paragraph (c)(1). -/
-noncomputable def f_77ce6210509f : Fault := { id := "77ce6210509f", kind := .circular, site := ⟨UsLaw.Cfr.T29.«s1926.66», "c/iv", some 17⟩, words := "Powder coating equipment shall conform to the requirements of paragraph (c)(1) of this section.", evidence := .reading "Powder coating equipment shall conform to the requirements of paragraph (c)(1) of this section." "Paragraph (c)(1)(iv) is an exception to (c)(1) that circularly directs powder coating equipment back to paragraph (c)(1).", note := "Paragraph (c)(1)(iv) is an exception to (c)(1) that circularly directs powder coating equipment back to paragraph (c)(1)." }
+/-- /us/cfr/t29/s1926.66/c/1/iv: Paragraph (c)(1)(iv) is an exception to (c)(1) that circularly directs powder coating equipment back to paragraph (c)(1). -/
+noncomputable def f_77ce6210509f : Fault := { id := "77ce6210509f", kind := .circular, site := ⟨UsLaw.Cfr.T29.«s1926.66», "c/1/iv", some 37⟩, words := "Powder coating equipment shall conform to the requirements of paragraph (c)(1) of this section.", evidence := .reading "Powder coating equipment shall conform to the requirements of paragraph (c)(1) of this section." "Paragraph (c)(1)(iv) is an exception to (c)(1) that circularly directs powder coating equipment back to paragraph (c)(1).", note := "Paragraph (c)(1)(iv) is an exception to (c)(1) that circularly directs powder coating equipment back to paragraph (c)(1)." }
 /-- /us/cfr/t31/s33.108/f/1: Paragraph (f)(1) defines completeness under paragraph (f) by requiring compliance with paragraphs (a) through (f), referencing itself. -/
 noncomputable def f_f99cf7e4683a : Fault := { id := "f99cf7e4683a", kind := .circular, site := ⟨UsLaw.Cfr.T31.«s33.108», "f/1", some 11⟩, words := "Complies with paragraphs (a) through (f)", evidence := .reading "Complies with paragraphs (a) through (f)" "Paragraph (f)(1) defines completeness under paragraph (f) by requiring compliance with paragraphs (a) through (f), referencing itself.", note := "Paragraph (f)(1) defines completeness under paragraph (f) by requiring compliance with paragraphs (a) through (f), referencing itself." }
 /-- /us/cfr/t32/s216.5/b/1/ii: Paragraph (b)(1)(ii) cites itself for inquiry management procedures instead of citing paragraph (b)(1)(i). -/

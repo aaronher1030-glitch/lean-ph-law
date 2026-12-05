@@ -1,1593 +1,3053 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Cfr.T17.S8
-import UsLaw.Cfr.T31.S17
+import UsLaw.Cfr.T49.S25
 import UsLaw.Cfr.T49.S26
-import UsLaw.Cfr.T49.S27
-import UsLaw.Cfr.T49.S28
-import UsLaw.Cfr.T5.S4
-import UsLaw.Usc.T10.S6
-import UsLaw.Usc.T12.S1
-import UsLaw.Usc.T15.S4
-import UsLaw.Usc.T16.S12
-import UsLaw.Usc.T26.S1
-import UsLaw.Usc.T29.S1
-import UsLaw.Usc.T31.S0
-import UsLaw.Usc.T32.S0
-import UsLaw.Usc.T42.S13
-import UsLaw.Usc.T45.S0
-import UsLaw.Usc.T49.S0
-import UsLaw.Usc.T49.S1
-import UsLaw.Usc.T5.S0
 import UsLaw.Usc.T5.S1
 
 namespace UsLaw.Rules.Cfr.T49.N48
 open UsLaw
 
-noncomputable def c_s826_35 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s826.35»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s826.35», "", none⟩, rules := [{ kind := .permission, who := "applicant, agency counsel", what := "parties may agree on proposed fee settlement before final action", quote := "agree on a proposed settlement of" },
-        { kind := .duty, who := "prevailing party, agency counsel", what := "application shall be filed with proposed settlement", cond := ["settlement agreed upon before application filed"], quote := "application shall be filed with the" }] }],
-    worded := [none] }
-
-noncomputable def c_s826_36 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s826.36»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s826.36», "a", some 0⟩, rules := [{ kind := .effect, who := "award determination", what := "award determination ordinarily made on written record", quote := "determination of an award will be" },
-        { kind := .power, who := "administrative law judge", what := "ALJ may order further proceedings", cond := ["necessary for full and fair resolution of issues"], quote := "administrative law judge assigned to the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s826.36», "b", some 1⟩, rules := [{ kind := .duty, who := "requesting party", what := "request for further proceedings must identify information and explain necessity", quote := "request that the administrative law judge" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s826_37 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s826.37»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s826.37», "", none⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "ALJ must issue initial decision within 60 days of proceedings", when := "within 60 days after proceedings completion", quote := "administrative law judge shall issue an" }] }],
-    worded := [none] }
-
-noncomputable def c_s826_38 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s826.38»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s826.38», "", none⟩, rules := [{ kind := .right, who := "applicant, agency counsel", what := "applicant or agency counsel may seek review of initial decision", quote := "Either the applicant or agency counsel" },
-        { kind := .power, who := "Board", what := "Board may review initial decision on own initiative", quote := "Board may decide to review the" },
-        { kind := .effect, who := "initial decision", what := "initial decision becomes final Board decision 30 days post-issuance", exc := ["review sought by party or taken by Board"], when := "30 days after issuance", quote := "become a final decision of the" },
-        { kind := .duty, who := "Board", what := "Board will issue final decision or remand application to ALJ", cond := ["review is taken"], quote := "Board will issue a final decision" }] }],
-    worded := [none] }
-
-noncomputable def c_s826_39 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s826.39»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s826.39», "", none⟩, rules := [{ kind := .right, who := "party", what := "party may seek judicial review of final Board award decision", refs := [⟨UsLaw.Usc.T5.«s504», "c/2", some 16⟩], quote := "Judicial review of final Board decisions" }] }],
-    worded := [none] }
-
-noncomputable def c_s826_4 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s826.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s826.4», "a", some 0⟩, rules := [{ kind := .right, who := "applicant", what := "applicant eligible for award of fees and expenses", cond := ["applicant party to adversary adjudication", "meets all conditions of eligibility"], refs := [⟨UsLaw.Usc.T5.«s551», "3", some 10⟩], quote := "To be eligible for an award" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s826.4», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s826.4», "b/1", some 2⟩, rules := [{ kind := .definition, who := "eligible applicant", what := "individual with net worth not more than $2 million", amt := "$2000000", quote := "individual with a net worth of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s826.4», "b/2", some 3⟩, rules := [{ kind := .definition, who := "eligible applicant", what := "sole owner of unincorporated business within worth and employee limits", amt := "$7000000, 500 employees", quote := "sole owner of an unincorporated business" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s826.4», "b/3", some 4⟩, rules := [{ kind := .definition, who := "eligible applicant", what := "section 501(c)(3) organization with not more than 500 employees", amt := "500 employees", refs := [⟨UsLaw.Usc.T26.«s501», "c/3", some 9⟩], quote := "charitable or other tax-exempt organization described" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s826.4», "b/4", some 5⟩, rules := [{ kind := .definition, who := "eligible applicant", what := "cooperative association with not more than 500 employees", amt := "500 employees", refs := [⟨UsLaw.Usc.T12.«s1141j», "a", some 0⟩], quote := "cooperative association as defined in section" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s826.4», "b/5", some 6⟩, rules := [{ kind := .definition, who := "eligible applicant", what := "entity with net worth not exceeding $7M and 500 employees", amt := "$7000000, 500 employees", quote := "Any other partnership, corporation, association" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s826.4», "c", some 7⟩, rules := [{ kind := .procedure, who := "applicant", what := "net worth and employees determined as of proceeding initiation date", quote := "determined as of the date the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s826.4», "d", some 8⟩, rules := [{ kind := .effect, who := "applicant", what := "applicant considered individual rather than sole owner", cond := ["prevailing issues related primarily to personal interests"], quote := "will be considered an “individual” rather" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s826.4», "e", some 9⟩, rules := [{ kind := .definition, who := "employees", what := "all persons regularly performing services for remuneration under direction", quote := "include all persons who regularly perform" },
-        { kind := .effect, who := "part-time employees", what := "part-time employees included on proportional basis", quote := "Part-time employees shall be included on" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s826.4», "f", some 10⟩, rules := [{ kind := .procedure, who := "applicant", what := "net worth and employees of applicant and affiliates aggregated", exc := ["ALJ determines treatment unjust and contrary to Act"], quote := "of its affiliates shall be aggregated" },
-        { kind := .definition, who := "affiliate", what := "entity controlling or controlled by applicant through majority voting interest", exc := ["ALJ determines treatment unjust and contrary to Act"], quote := "will be considered an affiliate for" },
-        { kind := .power, who := "administrative law judge", what := "ALJ may determine financial relationships constitute special circumstances", quote := "administrative law judge may determine that" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s826.4», "g", some 11⟩, rules := [{ kind := .prohibition, who := "applicant", what := "applicant participating primarily for ineligible entity is ineligible", cond := ["participating primarily for ineligible entity"], quote := "is not itself eligible for an" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s826_40 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s826.40»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s826.40», "", none⟩, rules := [{ kind := .duty, who := "Administrator", what := "Administrator must transmit award instructions within 5 days of decision", when := "within 5 days of service", quote := "Administrator shall transmit to the applicant" },
-        { kind := .duty, who := "Administrator", what := "Administrator must pay awarded amount within 60 days of information", exc := ["judicial review sought by any proceeding party"], when := "within 60 days of receiving information", quote := "Administrator will pay the applicant the" }] }],
-    worded := [none] }
-
-noncomputable def c_s826_5 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s826.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s826.5», "a", some 0⟩, rules := [{ kind := .right, who := "prevailing applicant", what := "prevailing applicant may receive award for fees and expenses", exc := ["agency position was substantially justified"], quote := "prevailing applicant may receive an award" },
-        { kind := .procedure, who := "agency counsel", what := "agency counsel bears burden of proof that award inappropriate", quote := "burden of proof that an award" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s826.5», "b", some 1⟩, rules := [{ kind := .duty, who := "Board", what := "award reduced or denied for undue protraction or injustice", cond := ["applicant protracted proceeding", "special circumstances make award unjust"], quote := "An award will be reduced or" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s826_6 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s826.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s826.6», "a", some 0⟩, rules := [{ kind := .effect, who := "award", what := "awards based on customary rates charged by professionals", quote := "Awards will be based on rates" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s826.6», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "Board", what := "fee award for attorney or agent must not exceed $75 indexed", amt := "$75", refs := [⟨UsLaw.Cfr.T49.«s821.6», "c", some 2⟩], quote := "No award for the fee of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s826.6», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "Board", what := "expert witness fee must not exceed highest agency rate", quote := "No award to compensate an expert" },
-        { kind := .permission, who := "Board", what := "award may include reasonable expenses of attorney, agent, or witness", cond := ["professional ordinarily charges clients separately for expenses"], quote := "award may also include the reasonable" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s826.6», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s826.6», "c/1", some 5⟩, rules := [{ kind := .procedure, who := "administrative law judge", what := "ALJ considers customary fee or fully allocated cost of services", quote := "customary fee for similar services, or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s826.6», "c/2", some 6⟩, rules := [{ kind := .procedure, who := "administrative law judge", what := "ALJ considers community prevailing rate for similar services", quote := "prevailing rate for similar services in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s826.6», "c/3", some 7⟩, rules := [{ kind := .procedure, who := "administrative law judge", what := "ALJ considers time actually spent in representation of applicant", quote := "time actually spent in the representation" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s826.6», "c/4", some 8⟩, rules := [{ kind := .procedure, who := "administrative law judge", what := "ALJ considers time reasonably spent given difficulty or complexity", quote := "time reasonably spent in light of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s826.6», "c/5", some 9⟩, rules := [{ kind := .procedure, who := "administrative law judge", what := "ALJ considers other factors bearing on value of services", quote := "Such other factors as may bear" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s826.6», "d", some 10⟩, rules := [{ kind := .permission, who := "Board", what := "reasonable cost of study, analysis, or test may be awarded", cond := ["charge within prevailing rate", "matter necessary for applicant case"], quote := "reasonable cost of any study, analysis" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s826_7 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s826.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s826.7», "a", some 0⟩, rules := [{ kind := .power, who := "Board", what := "Board may increase attorney fees beyond $75 cap by rulemaking", cond := ["special factors warrant increase"], refs := [⟨UsLaw.Cfr.T49.«s826.6», "", none⟩], quote := "may also be increased beyond the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s826.7», "b", some 1⟩, rules := [{ kind := .right, who := "person", what := "person may file petition for rulemaking to increase maximum rate", quote := "person may file with the Board" },
-        { kind := .duty, who := "petitioner", what := "petition shall identify rate, proceedings, and full reasons", quote := "petition shall identify the rate the" },
-        { kind := .duty, who := "Board", what := "Board must respond to petition within 60 days after filing", when := "within 60 days after filing", quote := "Board will respond to the petition" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s826_8 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s826.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s826.8», "", none⟩, rules := [{ kind := .duty, who := "Board", what := "award made against agency taking position not substantially justified", cond := ["applicant prevails over participating federal agency lacking substantial justification"], quote := "award shall be made against that" }] }],
-    worded := [none] }
-
-noncomputable def c_s830_1 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s830.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s830.1», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s830.1», "a", some 0⟩, rules := [{ kind := .effect, who := "Part 830", what := "rules apply to notification and reporting of aircraft occurrences", scope := "civil aircraft, certain public aircraft, foreign aircraft in US", quote := "Initial notification and later reporting of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s830.1», "b", some 1⟩, rules := [{ kind := .effect, who := "Part 830", what := "rules apply to preservation of aircraft wreckage, cargo, and records", scope := "civil and certain public aircraft accidents in US", quote := "Preservation of aircraft wreckage, mail, cargo" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_p1035_app_Appendix_A_to_Part_1035 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«p1035/app-Appendix-A-to-Part-1035»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«p1035/app-Appendix-A-to-Part-1035», "", none⟩, rules := [{ kind := .other, who := "common carriers", what := "sets uniform straight bill of lading standard form", quote := "Uniform Straight Bill of Lading Original—Not" }] }],
-    worded := [none] }
-
-noncomputable def c_p1035_app_Appendix_B_to_Part_1035 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«p1035/app-Appendix-B-to-Part-1035»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«p1035/app-Appendix-B-to-Part-1035», "", none⟩, rules := [{ kind := .effect, who := "carrier or party in possession", what := "liable as at common law for property loss or damage", quote := "liable as at common law" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«p1035/app-Appendix-B-to-Part-1035», "b", some 0⟩, rules := [{ kind := .exemption, who := "carrier or party in possession", what := "not liable for loss or damage caused by specified exempt acts", quote := "No carrier or party in possession" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«p1035/app-Appendix-B-to-Part-1035», "c", some 1⟩, rules := [{ kind := .permission, who := "carrier", what := "discharge quarantine property at owner expense or return to shipping point", cond := ["quarantine occurs"], quote := "property may be discharged at risk" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«p1035/app-Appendix-B-to-Part-1035», "d", some 2⟩, rules := [{ kind := .effect, who := "carrier", what := "preserves lawful rights to sell property when specified procedures impossible", cond := ["preceding sale procedures not possible"], quote := "right of the carrier at its option" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«p1035/app-Appendix-B-to-Part-1035», "e", some 3⟩, rules := [{ kind := .duty, who := "carrier", what := "apply sale proceeds to charges and pay balance to owner", quote := "proceeds of any sale made under this" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«p1035/app-Appendix-B-to-Part-1035», "f", some 4⟩, rules := [{ kind := .effect, who := "owner", what := "bears risk of property at stations without regularly appointed freight agents", quote := "entirely at risk of owner after" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s1001_1 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1001.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1001.1», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1001.1», "a/1", some 1⟩, rules := [{ kind := .right, who := "public", what := "inspect tariffs and railroad contract summaries at Board office", refs := [⟨UsLaw.Usc.T49.«s13702», "b", some 3⟩, ⟨UsLaw.Usc.T49.«s10709», "d", some 5⟩], quote := "Copies of tariffs and railroad" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1001.1», "a/2", some 2⟩, rules := [{ kind := .right, who := "public", what := "inspect annual and periodic reports at Board office", refs := [⟨UsLaw.Usc.T49.«s11145», "", none⟩], quote := "Annual and other periodic reports" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1001.1», "a/3", some 3⟩, rules := [{ kind := .right, who := "public", what := "inspect all docket files at Board office", quote := "All docket files, which include" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1001.1», "a/4", some 4⟩, rules := [{ kind := .right, who := "public", what := "inspect file and index of instruments or documents recorded", refs := [⟨UsLaw.Usc.T49.«s11301», "", none⟩], quote := "File and index of instruments" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1001.1», "a/5", some 5⟩, rules := [{ kind := .right, who := "public", what := "inspect Surface Transportation Board Administrative Issuances at Board office", quote := "Surface Transportation Board Administrative Issuances." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1001.1», "b", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1001.1», "b/1", some 7⟩, rules := [{ kind := .right, who := "public", what := "inspect and copy final decisions, opinions, and orders", quote := "Final decisions, including concurring and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1001.1», "b/2", some 8⟩, rules := [{ kind := .right, who := "public", what := "inspect and copy policy statements and interpretations not in FR", quote := "Those statements of policy and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1001.1», "b/3", some 9⟩, rules := [{ kind := .right, who := "public", what := "inspect and copy administrative staff manuals affecting public", quote := "Administrative staff manuals and instructions" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1001.1», "b/4", some 10⟩, rules := [{ kind := .right, who := "public", what := "inspect and copy released records likely to be requested again", refs := [⟨UsLaw.Usc.T5.«s552», "a/3", some 19⟩], quote := "Copies of all records, regardless" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1001.1», "c", some 11⟩, rules := [{ kind := .duty, who := "Board", what := "maintain and make available indexes of reading room documents", refs := [⟨UsLaw.Cfr.T49.«s1001.1», "b", some 6⟩], quote := "Board maintains, and makes available" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1001.1», "d", some 12⟩, rules := [{ kind := .right, who := "public", what := "view and download documents created on/after Nov 1, 1996 online", when := "created on/after November 1, 1996", refs := [⟨UsLaw.Cfr.T49.«s1001.1», "b", some 6⟩], quote := "available for viewing and downloading" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s1001_2 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1001.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1001.2», "", none⟩, rules := [{ kind := .duty, who := "Records Officer", what := "certify copies of and extracts from public records", quote := "will be certified by the" },
-        { kind := .duty, who := "requesting person", what := "clearly state material to be copied and whether certified", quote := "Persons requesting the Board to" },
-        { kind := .power, who := "Board", what := "charge for certification and preparation of copies", quote := "Charges will be made for" }] }],
-    worded := [none] }
-
-noncomputable def c_s1001_3 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1001.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1001.3», "a", some 0⟩, rules := [{ kind := .duty, who := "requester", what := "submit written request addressed to FOIA Officer", quote := "shall be in writing and" },
-        { kind := .duty, who := "FOIA Officer", what := "determine within 20 days whether requested record will be available", when := "within 20 days of receipt", quote := "FOIA Officer shall determine within" },
-        { kind := .duty, who := "FOIA Officer", what := "inform requesting party in writing with reasons and appeal rights", cond := ["request cannot be honored"], quote := "must inform the requesting party" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1001.3», "b", some 1⟩, rules := [{ kind := .right, who := "requesting party", what := "appeal FOIA Officer denial to Chairman within 90 days", when := "within 90 days of letter", refs := [⟨UsLaw.Usc.T5.«s552», "b", some 118⟩], quote := "appeal from such ruling may" },
-        { kind := .duty, who := "Chairman", what := "act in writing on appeal within 20 days", when := "within 20 days of receipt", refs := [⟨UsLaw.Usc.T5.«s552», "b", some 118⟩], quote := "Chairman shall act in writing" },
-        { kind := .power, who := "Chairman", what := "extend appeal response time limit by up to 10 working days", cond := ["unusual circumstances"], when := "max 10 working days", refs := [⟨UsLaw.Usc.T5.«s552», "a/6/B", some 74⟩], quote := "time limit may be extended," },
-        { kind := .duty, who := "Chairman", what := "notify requesting party of right to judicial review", cond := ["appeal is denied"], quote := "notify the requesting party of" },
-        { kind := .duty, who := "Board", what := "assess charges as provided in 49 CFR 1002.1", refs := [⟨UsLaw.Cfr.T49.«s1002.1», "", none⟩], quote := "Charges shall be made as" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1001.3», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1001.3», "c/1", some 3⟩, rules := [{ kind := .right, who := "requester", what := "seek dispute resolution from Board's FOIA Public Liaison", quote := "Requesters may seek dispute resolution" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1001.3», "c/2", some 4⟩, rules := [{ kind := .right, who := "requester", what := "seek dispute resolution from Office of Government Information Services", quote := "seek dispute resolution services from:" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s1001_4 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1001.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1001.4», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Board", what := "disclose confidential commercial information except in accordance with section", refs := [⟨UsLaw.Cfr.T49.«s1001.4», "", none⟩], quote := "shall not be disclosed pursuant" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1001.4», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Confidential commercial information", what := "submitter records arguably exempt under 5 U.S.C. 552(b)(4)", refs := [⟨UsLaw.Usc.T5.«s552», "b/4", some 127⟩], quote := "Confidential commercial information means records" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1001.4», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Submitter", what := "person or entity providing confidential commercial information to government", quote := "Submitter means any person or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1001.4», "b", some 3⟩, rules := [{ kind := .duty, who := "Board", what := "provide submitter prompt written notice of FOIA request", exc := ["paragraph (g) applies"], refs := [⟨UsLaw.Cfr.T49.«s1001.4», "c", some 4⟩, ⟨UsLaw.Cfr.T49.«s1001.4», "g", some 19⟩], quote := "Board, to the extent permitted" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1001.4», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1001.4», "c/1", some 5⟩, rules := [{ kind := .duty, who := "Board", what := "give notice to submitter", cond := ["Board reasonably believes disclosure causes substantial competitive harm"], quote := "Board has reason to believe" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1001.4», "c/2", some 6⟩, rules := [{ kind := .duty, who := "Board", what := "give notice to submitter", cond := ["submitter designated information in good faith as confidential"], quote := "information has been designated, in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1001.4», "d/1", some 8⟩, rules := [{ kind := .duty, who := "Board", what := "afford submitter reasonable time to provide detailed objection statement", refs := [⟨UsLaw.Cfr.T49.«s1001.4», "b", some 3⟩], quote := "afford a submitter a reasonable" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1001.4», "d/2", some 9⟩, rules := [{ kind := .duty, who := "Board", what := "notify requester that notice has been provided to submitter", refs := [⟨UsLaw.Cfr.T49.«s1001.4», "", none⟩], quote := "Board also shall notify the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1001.4», "e/1", some 11⟩, rules := [{ kind := .duty, who := "Board", what := "consider submitter objections prior to determining disclosure", quote := "Board shall consider carefully a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1001.4», "e/1/i", some 12⟩, rules := [{ kind := .duty, who := "Board", what := "provide submitter notice describing or copying information to disclose", cond := ["Board decides to disclose over objection"], quote := "description or copy of the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1001.4», "e/1/ii", some 13⟩, rules := [{ kind := .duty, who := "Board", what := "provide submitter notice of reasons disclosure objections were not sustained", cond := ["Board decides to disclose over objection"], quote := "reasons why the submitter's disclosure" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1001.4», "e/1/iii", some 14⟩, rules := [{ kind := .duty, who := "Board", what := "provide submitter notice of specific disclosure date", cond := ["Board decides to disclose over objection"], quote := "specific disclosure date, which shall" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1001.4», "e/2", some 15⟩, rules := [{ kind := .duty, who := "Board", what := "notify requester when notice of intent to disclose is given", refs := [⟨UsLaw.Cfr.T49.«s1001.4», "e/1", some 11⟩], quote := "Board shall notify the requester" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1001.4», "f/1", some 17⟩, rules := [{ kind := .duty, who := "Board", what := "promptly notify submitter when FOIA requester files suit", quote := "Board shall promptly notify the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1001.4», "f/2", some 18⟩, rules := [{ kind := .duty, who := "Board", what := "promptly notify requester when submitter files suit", quote := "Board shall promptly notify the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1001.4», "g", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1001.4», "g/1", some 20⟩, rules := [{ kind := .exemption, who := "Board", what := "submitter notice requirement", cond := ["Board determines information requested should not be disclosed"], refs := [⟨UsLaw.Cfr.T49.«s1001.4», "", none⟩], quote := "information requested should not be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1001.4», "g/2", some 21⟩, rules := [{ kind := .exemption, who := "Board", what := "submitter notice requirement", cond := ["information already published or officially made public"], refs := [⟨UsLaw.Cfr.T49.«s1001.4», "", none⟩], quote := "already has been published or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1001.4», "g/3", some 22⟩, rules := [{ kind := .exemption, who := "Board", what := "submitter notice requirement", cond := ["disclosure is required by law other than FOIA"], refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩, ⟨UsLaw.Cfr.T49.«s1001.4», "", none⟩], quote := "required by law (other than" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1001.4», "g/4", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1001.4», "g/4/i", some 24⟩, rules := [{ kind := .exemption, who := "Board", what := "submitter notice requirement", cond := ["disclosure required by notice-and-comment rule meeting criteria"], refs := [⟨UsLaw.Cfr.T49.«s1001.4», "g/4/ii", some 25⟩, ⟨UsLaw.Cfr.T49.«s1001.4», "g/4/iii", some 26⟩, ⟨UsLaw.Cfr.T49.«s1001.4», "", none⟩], quote := "Disclosure is required by a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1001.4», "g/4/ii", some 25⟩, rules := [{ kind := .exemption, who := "submitter notice", what := "does not apply if Board rule specifies narrow classes of records", refs := [⟨UsLaw.Cfr.T49.«s1001.4», "g", some 19⟩], quote := "Specifies narrow classes of records" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1001.4», "g/4/iii", some 26⟩, rules := [{ kind := .exemption, who := "submitter notice", what := "does not apply if Board rule provides exceptional notice for justification", refs := [⟨UsLaw.Cfr.T49.«s1001.4», "g", some 19⟩], quote := "Provides in exceptional circumstances for notice" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1001.4», "g/5", some 27⟩, rules := [{ kind := .exemption, who := "Board", what := "submitter notice requirement", cond := ["information not designated exempt and no harm expected"], refs := [⟨UsLaw.Cfr.T49.«s1001.4», "", none⟩], quote := "not designated by the submitter" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1001.4», "g/6", some 28⟩, rules := [{ kind := .exemption, who := "Board", what := "submitter notice requirement", cond := ["submitter's designation appears obviously frivolous"], refs := [⟨UsLaw.Cfr.T49.«s1001.4», "", none⟩], quote := "appears obviously frivolous; in such" },
-        { kind := .duty, who := "Board", what := "provide submitter written notice reasonable days prior to disclosure", cond := ["submitter's designation appears obviously frivolous"], quote := "provide the submitter only with" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 11, some 12, some 13, some 14, some 15, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28] }
-
-noncomputable def c_s1002_1 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1002.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.1», "", none⟩, rules := [{ kind := .procedure, who := "Surface Transportation Board", what := "furnish certifications, copies, and FOIA searches on specified basis", quote := "will be furnished on the following basis" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.1», "a", some 0⟩, rules := [{ kind := .effect, who := "requester", what := "fee for Certificate of the Records Officer is $26.00", amt := "$26.00", quote := "Certificate of the Records Officer, $26.00" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.1», "b", some 1⟩, rules := [{ kind := .effect, who := "requester", what := "examination rate for certified copies of tariffs is $56.00 per hour", amt := "$56.00 per hour", quote := "at the rate of $56.00 per hour" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.1», "c", some 2⟩, rules := [{ kind := .effect, who := "requester", what := "authenticity checking fee rate is $39.00 per hour", amt := "$39.00 per hour", quote := "at a rate of $39.00 per hour" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.1», "d", some 3⟩, rules := [{ kind := .effect, who := "requester", what := "fee is $.25 per exposure after first 100 pages, minimum $7.50", amt := "$.25 per exposure, minimum $7.50", quote := "at the rate of $.25 per letter" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.1», "e", some 4⟩, rules := [{ kind := .power, who := "Surface Transportation Board", what := "set off-site courier fees per courier service agreement", quote := "will be set at the rates set forth" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.1», "f", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.1», "f/1", some 6⟩, rules := [{ kind := .duty, who := "requester", what := "pay direct costs of search, review, and duplication for commercial requests", cond := ["records sought for commercial use"], quote := "requesters will be assessed the full and reasonable" },
-        { kind := .definition, who := "commercial use request", what := "request furthering commercial, trade, or profit interests", quote := "A “commercial use” request refers to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.1», "f/2", some 7⟩, rules := [{ kind := .duty, who := "educational or noncommercial scientific institution", what := "pay only duplication costs excluding first 100 pages", exc := ["records sought for commercial use"], quote := "will be assessed only for the cost" },
-        { kind := .definition, who := "Educational Institution", what := "preschool, school, or higher education institution operating scholarly research", quote := "The term “Educational Institution” refers to" },
-        { kind := .definition, who := "noncommercial scientific institution", what := "institution operated solely for noncommercial scientific research", quote := "The term “noncommercial scientific institution” refers to" },
-        { kind := .duty, who := "educational or noncommercial scientific institution", what := "show qualifying auspices and noncommercial scholarly or scientific research purpose", quote := "They must show that their request" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.1», "f/3", some 8⟩, rules := [{ kind := .duty, who := "representative of the news media", what := "pay only duplication costs excluding first 100 pages", cond := ["request is not made for commercial use"], quote := "will be assessed only for the cost" },
-        { kind := .effect, who := "request supporting news dissemination function", what := "not considered a request for a commercial use", quote := "shall not be considered a request" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.1», "f/4", some 9⟩, rules := [{ kind := .duty, who := "all other requesters", what := "pay full search and duplication costs excluding first 100 pages and two hours", quote := "All other requesters will be assessed fees" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.1», "f/5", some 10⟩, rules := [{ kind := .duty, who := "all requesters", what := "reasonably describe the records sought", quote := "All requesters must reasonably describe the records" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.1», "f/6", some 11⟩, rules := [{ kind := .effect, who := "Surface Transportation Board", what := "search and review hourly fees based on employee grade levels", quote := "search and review hourly fees will be based" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.1», "f/7", some 12⟩, rules := [{ kind := .effect, who := "requester", what := "fee is $.25 per exposure, minimum $7.50, or actual cost", amt := "$.25 per exposure, minimum $7.50", quote := "The fee for copies or computer printouts" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.1», "f/8", some 13⟩, rules := [{ kind := .exemption, who := "requester", what := "fee not assessed if collection cost equals or exceeds fee", cond := ["cost of collecting fee would be equal to or greater"], quote := "it will not be assessed" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.1», "f/9", some 14⟩, rules := [{ kind := .permission, who := "Surface Transportation Board", what := "charge fee for unproductive searches or exempt records", quote := "A fee may be charged for searches" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.1», "f/10", some 15⟩, rules := [{ kind := .duty, who := "Surface Transportation Board", what := "assess interest on unpaid bill accruing from billing date", refs := [⟨UsLaw.Usc.T31.«s3717», "", none⟩], quote := "Interest charges will be assessed on any unpaid bill" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.1», "f/11", some 16⟩, rules := [{ kind := .duty, who := "Surface Transportation Board", what := "notify requester of estimated fees if search exceeds $25", exc := ["advance willingness to pay whatever fee provided"], when := "search charges likely exceed $25", amt := "$25", quote := "requester will be notified of the estimated fees" },
-        { kind := .effect, who := "requester", what := "FOIA administrative time limits toll until written fee agreement", refs := [⟨UsLaw.Usc.T5.«s552», "a/6", some 63⟩], quote := "time limits prescribed in 5 U.S.C. 552(a)(6) will not begin" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.1», "f/12", some 17⟩, rules := [{ kind := .power, who := "Surface Transportation Board", what := "require advance payment if charges likely exceed $250", when := "charges likely exceed $250", amt := "$250", quote := "advance payment (before work is commenced or continued" },
-        { kind := .power, who := "Surface Transportation Board", what := "require delinquent requesters to pay past dues and advance estimate", quote := "may be required first to pay this amount" },
-        { kind := .effect, who := "requester", what := "FOIA administrative time limits toll until compliance with payment requirement", refs := [⟨UsLaw.Usc.T5.«s552», "a/6", some 63⟩], quote := "time limits prescribed in 5 U.S.C. 552(a)(6) also will not begin" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.1», "f/13", some 18⟩, rules := [{ kind := .duty, who := "Surface Transportation Board", what := "furnish documents without charge or at reduced charge", cond := ["disclosure is in public interest and not primarily commercial"], refs := [⟨UsLaw.Cfr.T49.«s1002.1», "f/13/i", some 19⟩, ⟨UsLaw.Cfr.T49.«s1002.1», "f/13/ii", some 20⟩, ⟨UsLaw.Cfr.T49.«s1002.1», "f/13/iii", some 21⟩, ⟨UsLaw.Cfr.T49.«s1002.1», "f/13/iv", some 22⟩, ⟨UsLaw.Cfr.T49.«s1002.1», "f/13/v", some 23⟩, ⟨UsLaw.Cfr.T49.«s1002.1», "f/13/vi", some 24⟩], quote := "Documents shall be furnished without any charge" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.1», "f/13/i", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.1», "f/13/ii", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.1», "f/13/iii", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.1», "f/13/iv", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.1», "f/13/v", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.1», "f/13/vi", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.1», "f/14", some 25⟩, rules := [{ kind := .exemption, who := "requester", what := "no fees assessed if FOIA officer untimely without unusual circumstances notice", quote := "No fees will be assessed if the FOIA" },
-        { kind := .effect, who := "FOIA Officer", what := "failure to meet time limit excused for 10 working days", cond := ["unusual circumstance exists and timely written notice given"], quote := "failure to meet the time limit may be excused" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.1», "f/15", some 26⟩, rules := [{ kind := .power, who := "FOIA Officer", what := "charge fees if >5000 pages needed and limitation attempts made", cond := ["unusual circumstances apply and >5,000 pages necessary"], quote := "fees may be charged if timely, written" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.1», "f/16", some 27⟩, rules := [{ kind := .effect, who := "Surface Transportation Board", what := "failure to comply with time limits excused per court order", cond := ["court determined exceptional circumstances exist"], quote := "failure to comply with time limits imposed by these regulations" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.1», "f/17", some 28⟩, rules := [{ kind := .prohibition, who := "requester", what := "avoid fees by filing multiple requests at the same time", quote := "Fees may not be avoided by filing multiple" },
-        { kind := .power, who := "FOIA Officer", what := "combine multiple requests and charge requester accordingly", cond := ["officer reasonably believes requests broken down to avoid fees"], quote := "requests will be combined, and the requester" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.1», "g", some 29⟩, rules := [{ kind := .duty, who := "requester", what := "pay fees via Board's electronic payment system", refs := [⟨UsLaw.Cfr.T49.«s1002.2», "a/2", some 2⟩], quote := "must be paid via the Board's electronic payment system" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.1», "h", some 30⟩, rules := [{ kind := .right, who := "public", what := "purchase transcript of testimony or oral argument from official reporter", quote := "may be purchased by the public from the Board's" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30] }
-
-noncomputable def c_s1002_2 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1002.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.2», "a/1", some 1⟩, rules := [{ kind := .duty, who := "filer", what := "pay filing fee at tender time", exc := ["specified otherwise in this section"], quote := "all filing fees will be payable" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.2», "a/2", some 2⟩, rules := [{ kind := .duty, who := "filer", what := "pay filing fees via Board's electronic system", refs := [⟨UsLaw.Cfr.T49.«s1002.2», "a/1", some 1⟩], quote := "must be paid via the Board's" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.2», "b", some 3⟩, rules := [{ kind := .effect, who := "filing", what := "deemed deficient", cond := ["not accompanied by appropriate fee or waiver"], quote := "Any filing that is not accompanied" },
-        { kind := .procedure, who := "Board", what := "hold filing for processing until waiver determination", cond := ["filer requests waiver without submitting fee"], quote := "filing is held for processing until" },
-        { kind := .procedure, who := "Board", what := "accept filing and refund fee if waiver granted", cond := ["filer requests waiver and submits fee"], quote := "filing is accepted and the Board" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.2», "c", some 4⟩, rules := [{ kind := .effect, who := "filer", what := "assess filing fee for listed proceedings", refs := [⟨UsLaw.Cfr.T49.«s1002.2», "f", some 20⟩, ⟨UsLaw.Cfr.T49.«s1002.2», "d", some 5⟩, ⟨UsLaw.Cfr.T49.«s1002.2», "e", some 11⟩], quote := "Fees will be assessed for every" },
-        { kind := .prohibition, who := "Board", what := "refund filing fee after acceptance", exc := ["individual exemption becomes general rulemaking"], quote := "filing fee will not be refunded" },
-        { kind := .duty, who := "Board", what := "refund filing fee", cond := ["individual exemption becomes general rulemaking"], quote := "Board will refund the filing fee" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.2», "d/1/i", some 7⟩, rules := [{ kind := .exemption, who := "applicant", what := "pay separate fees for related applications in one proceeding", exc := ["provided in paragraph (d)(1)(ii)"], refs := [⟨UsLaw.Cfr.T49.«s1002.2», "d/1/ii", some 8⟩], quote := "separate fees need not be paid" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.2», "d/1/ii", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "pay fee for each concurrent rail consolidation proceeding", refs := [⟨UsLaw.Cfr.T49.«s1002.2», "f", some 20⟩], quote := "applicable filing fee must be paid" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.2», "d/2", some 9⟩, rules := [{ kind := .effect, who := "applicant", what := "assess separate fee for passenger temporary authority application", quote := "separate fee will be assessed for" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.2», "d/3", some 10⟩, rules := [{ kind := .power, who := "Board", what := "reject related filings and refund fee", cond := ["filings embrace two or more severable matters"], quote := "Board may reject concurrently filed applications" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.2», "e", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.2», "e/1", some 12⟩, rules := [{ kind := .exemption, who := "filer", what := "fee waived for government agency or entity", exc := ["quasi-governmental, subsidized, or proprietary role"], quote := "filing fees are waived for an" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.2», "e/1/i", some 13⟩, rules := [{ kind := .procedure, who := "fee waiver applicant", what := "request fee waiver to Chief of Case Administration", when := "at time filing is submitted", quote := "fee waiver applicant may request a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.2», "e/1/ii", some 14⟩, rules := [{ kind := .procedure, who := "Board", what := "stamp filing waived or notify applicant of decision", quote := "Board will either stamp the relevant" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.2», "e/2", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.2», "e/2/i", some 16⟩, rules := [{ kind := .procedure, who := "fee waiver applicant", what := "request waiver or reduction to Chief of Case Administration", when := "at time filing is submitted", scope := "extraordinary situations", quote := "fee waiver applicant may request a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.2», "e/2/ii", some 17⟩, rules := [{ kind := .duty, who := "fee waiver applicant", what := "show waiver serves public interest or avoids hardship", scope := "extraordinary situations", quote := "fee waiver applicant must show the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.2», "e/2/iii", some 18⟩, rules := [{ kind := .duty, who := "Chief of Case Administration", what := "notify fee waiver applicant of waiver decision", scope := "extraordinary situations", quote := "Chief of Case Administration, Office of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.2», "e/3", some 19⟩, rules := [{ kind := .prohibition, who := "third party", what := "appeal fee waiver or reduction decision", quote := "No third-party appeals of fee" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.2», "f", some 20⟩, rules := [{ kind := .effect, who := "filer", what := "pay specified fee for designated proceeding", quote := "Schedule of filing fees. Type of" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
-
-noncomputable def c_s1002_3 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1002.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.3», "a", some 0⟩, rules := [{ kind := .duty, who := "Board", what := "update each fee at least once a year", quote := "shall be updated in accordance with" },
-        { kind := .power, who := "Board", what := "update any fee more than once a year", cond := ["additional update is found necessary"], quote := "may be updated more than once" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.3», "b", some 1⟩, rules := [{ kind := .duty, who := "Board", what := "publish updated fees in Federal Register", quote := "Updated fees shall be published in" },
-        { kind := .effect, who := "updated fee", what := "becomes effective 30 days after publication", quote := "shall become effective 30 days after" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.3», "c", some 2⟩, rules := [{ kind := .duty, who := "filer", what := "pay fee in effect at time of filing", quote := "shall pay the fee in effect" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.3», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.3», "d/1", some 4⟩, rules := [{ kind := .procedure, who := "Board", what := "update direct labor costs by wage percentage changes", quote := "Direct labor costs shall be updated" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.3», "d/2", some 5⟩, rules := [{ kind := .procedure, who := "Board", what := "develop and update operations overhead costs", quote := "Operations overhead shall be developed each" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.3», "d/3/i", some 7⟩, rules := [{ kind := .procedure, who := "Board", what := "develop and update office general and administrative costs", quote := "Office general and administrative costs shall" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.3», "d/3/ii", some 8⟩, rules := [{ kind := .procedure, who := "Board", what := "develop and update Board general and administrative costs", quote := "Board general and administrative costs shall" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.3», "d/4", some 9⟩, rules := [{ kind := .procedure, who := "Board", what := "adjust publication costs based on Federal Register changes", quote := "Publication costs shall be adjusted on" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.3», "e", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.3», "e/1", some 11⟩, rules := [{ kind := .procedure, who := "Board", what := "round fees between $1 and $30 to nearest $1", amt := "$1 to $30", quote := "Fees between $1-$30 will be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.3», "e/2", some 12⟩, rules := [{ kind := .procedure, who := "Board", what := "round fees between $30 and $100 to nearest $10", amt := "$30 to $100", quote := "Fees between $30-$100 will be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.3», "e/3", some 13⟩, rules := [{ kind := .procedure, who := "Board", what := "round fees between $100 and $999 to nearest $50", amt := "$100 to $999", quote := "Fees between $100-$999 will be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1002.3», "e/4", some 14⟩, rules := [{ kind := .procedure, who := "Board", what := "round fees above $1,000 to nearest $100", exc := ["copying, printing, or search fees"], amt := "> $1000", quote := "Fees above $1,000 will be" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s1003_1 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1003.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1003.1», "a", some 0⟩, rules := [{ kind := .effect, who := "printed forms", what := "prescribed for applications under ICA and regulations", quote := "Printed forms are prescribed for various" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1003.1», "b", some 1⟩, rules := [{ kind := .effect, who := "prescribed forms", what := "include instructions for their completion", quote := "All prescribed forms include instructions for" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1003.1», "c", some 2⟩, rules := [{ kind := .right, who := "requester", what := "obtain copies of prescribed forms except insurance forms", scope := "Washington, DC", quote := "Copies of all prescribed forms except" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s1004_1 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1004.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1004.1», "", none⟩, rules := [{ kind := .prohibition, who := "common carrier", what := "offer or cause undue preference or advantage", quote := "unlawful for any common carrier engaged" },
-        { kind := .effect, who := "gift or service", what := "of substantial value to shippers is a violation", quote := "Gifts or services or anything of" },
-        { kind := .prohibition, who := "carrier", what := "support rate increase requests with unlawful gift expenditures", quote := "Expenditures for such gifts may not" },
-        { kind := .duty, who := "Board", what := "take enforcement action to redress unlawful expenditures", quote := "Board shall take appropriate enforcement action" }] }],
-    worded := [none] }
-
-noncomputable def c_s1004_2 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1004.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1004.2», "", none⟩, rules := [{ kind := .power, who := "Board", what := "determine or give advisory opinion on routing lawfulness", quote := "Board may, at its discretion and" },
-        { kind := .prohibition, who := "person", what := "use interpretation to evade rates or shipper routing responsibility", quote := "interpretation must not be used to" },
-        { kind := .effect, who := "misrouting damages", what := "not considered overcharges", quote := "Damages caused by misrouting are not" }] }],
-    worded := [none] }
-
-noncomputable def c_s1005_1 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1005.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1005.1», "", none⟩, rules := [{ kind := .effect, who := "regulations", what := "govern processing of claims for loss, damage, or delay", scope := "interstate or foreign commerce", quote := "The regulations set forth in this" }] }],
-    worded := [none] }
-
-noncomputable def c_s1005_2 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1005.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1005.2», "a", some 0⟩, rules := [{ kind := .prohibition, who := "carrier", what := "voluntarily pay baggage or cargo claim", exc := ["properly filed per (b)", "within specified time limits", "complies with applicable law, contract, tariffs"], refs := [⟨UsLaw.Cfr.T49.«s1005.2», "b", some 1⟩], quote := "shall not be voluntarily paid" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1005.2», "b", some 1⟩, rules := [{ kind := .effect, who := "written or electronic claim communication", what := "deemed sufficient compliance for filing claims", cond := ["agreed if electronic", "filed within specified limits", "contains identifying facts", "asserts liability", "claims specified/determinable amount"], quote := "shall be considered as sufficient compliance" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1005.2», "c", some 2⟩, rules := [{ kind := .effect, who := "bad order or inspection reports standing alone", what := "not sufficient to comply with minimum filing requirements", refs := [⟨UsLaw.Cfr.T49.«s1005.2», "b", some 1⟩], quote := "shall, standing alone, not be considered" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1005.2», "d", some 3⟩, rules := [{ kind := .duty, who := "carrier", what := "determine baggage/shipment condition at delivery and loss extent", when := "claim presented for uncertain amount", quote := "shall determine the condition of" },
-        { kind := .prohibition, who := "carrier", what := "voluntarily pay claim for uncertain amount", exc := ["formal written claim filed per paragraph (b)"], refs := [⟨UsLaw.Cfr.T49.«s1005.2», "b", some 1⟩], quote := "It shall not, however, voluntarily pay" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1005.2», "e", some 4⟩, rules := [{ kind := .duty, who := "investigating carrier", what := "communicate with other carriers, notify claimants, require substantiation", cond := ["similar claim presented to other carriers"], quote := "shall communicate with each such other carrier" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s1005_3 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1005.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1005.3», "a", some 0⟩, rules := [{ kind := .duty, who := "carrier", what := "acknowledge claim receipt in writing or electronically", exc := ["paid or declined within 30 days"], when := "within 30 days after receipt", quote := "acknowledge the receipt of such claim" },
-        { kind := .duty, who := "carrier", what := "indicate required additional documentary evidence in acknowledgment", quote := "shall indicate in its acknowledgment" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1005.3», "b", some 1⟩, rules := [{ kind := .duty, who := "carrier", what := "create separate file and assign successive file number", when := "at time claim is received", quote := "create a separate file and assign" },
-        { kind := .duty, who := "carrier", what := "record receipt date on claim and in acknowledgment", when := "at time claim is received", quote := "cause the date of receipt to be recorded" },
-        { kind := .duty, who := "carrier", what := "note claim file number on shipping order and receipt", exc := ["orderly internal procedure established per (1)-(3)"], quote := "cause the claim file number to be noted" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1005_4 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1005.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1005.4», "a", some 0⟩, rules := [{ kind := .duty, who := "carrier", what := "promptly and thoroughly investigate claim", exc := ["investigation already made prior to receipt"], quote := "promptly and thoroughly investigated" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1005.4», "b", some 1⟩, rules := [{ kind := .duty, who := "claimant", what := "support claim with bill of lading, charges, and invoice", when := "necessary part of investigation", quote := "each claim shall be supported by" },
-        { kind := .duty, who := "carrier", what := "require claimant establish destination value", when := "not invoiced, price omitted, sold, or transferred at book value", quote := "require the claimant to establish" },
-        { kind := .duty, who := "carrier", what := "retain supporting documents for possible Board inspection", when := "determined necessary part of investigation", quote := "supporting documents are retained by the carriers" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1005.4», "c", some 2⟩, rules := [{ kind := .duty, who := "carrier", what := "obtain certified statement of non-receipt from consignee", when := "asserted loss of entire package/shipment cannot be authenticated", quote := "shall obtain from the consignee" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s1005_5 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1005.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1005.5», "", none⟩, rules := [{ kind := .duty, who := "carrier", what := "pay, decline, or offer compromise settlement", when := "within 120 days after receipt", quote := "pay, decline, or make a firm compromise" },
-        { kind := .duty, who := "carrier", what := "advise claimant of status and delay reason and retain copy", cond := ["claim not disposed of within 120 days"], when := "at 120 days and each succeeding 60-day period", quote := "advise the claimant in writing or electronically" }] }],
-    worded := [none] }
-
-noncomputable def c_s1005_6 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1005.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1005.6», "a", some 0⟩, rules := [{ kind := .duty, who := "carrier", what := "sell or dispose of property directly or via agent", exc := ["advised to contrary after giving notice"], when := "property damaged, not delivered, rejected, or refused", quote := "shall undertake to sell or dispose of" },
-        { kind := .duty, who := "carrier", what := "dispose of property protecting best interests of interested persons", quote := "shall only dispose of the property" },
-        { kind := .duty, who := "carrier", what := "make itemized record of property", quote := "shall make an itemized record" },
-        { kind := .duty, who := "carrier", what := "assign successive lot number and note on records", quote := "assign to each lot of such property" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1005.6», "b", some 1⟩, rules := [{ kind := .duty, who := "carrier", what := "fully reflect particulars of salvage transaction or relationship", when := "salvage disposed directly to agent/employee or related company", quote := "shall fully reflect the particulars" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1005.6», "c", some 2⟩, rules := [{ kind := .duty, who := "carrier", what := "record lot number, money recovered, and transmittal date", when := "upon receipt of claim involving processed salvage", quote := "shall record in its claim file thereon" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s1005_7 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1005.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1005.7», "", none⟩, rules := [{ kind := .duty, who := "carrier", what := "base claim settlement on comparison of net weights", when := "weight used as loss measure in rail transit of scrap", quote := "settlement of claims shall be based" }] }],
-    worded := [none] }
-
-noncomputable def c_s1007_1 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1007.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "Surface Transportation Board", what := "implement Privacy Act of 1974 for STB records", refs := [⟨UsLaw.Cfr.T49.«s1007.12», "", none⟩], quote := "implementing the Privacy Act of 1974" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.1», "b", some 1⟩, rules := [{ kind := .power, who := "Surface Transportation Board", what := "exempt certain systems of records from Privacy Act provisions", quote := "exempting certain Board systems of records" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1007_10 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1007.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.10», "", none⟩, rules := [{ kind := .duty, who := "the Board", what := "inform requested individuals of required statutory elements", refs := [⟨UsLaw.Cfr.T49.«s1007.10», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s1007.10», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s1007.10», "c", some 2⟩, ⟨UsLaw.Cfr.T49.«s1007.10», "d", some 3⟩], quote := "Board will inform each individual" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.10», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.10», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.10», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.10», "d", some 3⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s1007_11 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1007.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.11», "a", some 0⟩, rules := [{ kind := .duty, who := "the Board", what := "publish annual notice of records systems in Federal Register", when := "at least annually", refs := [⟨UsLaw.Cfr.T49.«s1007.11», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s1007.11», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s1007.11», "a/3", some 3⟩, ⟨UsLaw.Cfr.T49.«s1007.11», "a/4", some 4⟩, ⟨UsLaw.Cfr.T49.«s1007.11», "a/5", some 5⟩, ⟨UsLaw.Cfr.T49.«s1007.11», "a/6", some 6⟩, ⟨UsLaw.Cfr.T49.«s1007.11», "a/7", some 7⟩, ⟨UsLaw.Cfr.T49.«s1007.11», "a/8", some 8⟩, ⟨UsLaw.Cfr.T49.«s1007.11», "a/9", some 9⟩], quote := "Board will publish in the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.11», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.11», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.11», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.11», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.11», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.11», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.11», "a/7", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.11», "a/8", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.11», "a/9", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.11», "b", some 10⟩, rules := [{ kind := .procedure, who := "the Board", what := "provide copies of Federal Register notices", refs := [⟨UsLaw.Cfr.T49.«s1007.5», "e", some 4⟩], quote := "Copies of the notices as" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s1007_12 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1007.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.12», "a", some 0⟩, rules := [{ kind := .exemption, who := "law enforcement investigatory materials", what := "exempt from Privacy Act and rules", exc := ["denied right or benefit and no confidential source"], quote := "Investigatory materials compiled for law" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.12», "b", some 1⟩, rules := [{ kind := .exemption, who := "employment suitability investigatory material", what := "exempt to extent identifying confidential source", quote := "Investigatory material compiled solely for" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.12», "c", some 2⟩, rules := [{ kind := .exemption, who := "Office of Inspector General materials", what := "exempt from 5 U.S.C. 552a with exceptions", quote := "Complaints and investigatory materials compiled" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s1007_2 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1007.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.2», "", none⟩, rules := [{ kind := .definition, who := "Board", what := "Surface Transportation Board", quote := "Board means the Surface Transportation" },
-        { kind := .definition, who := "Chairman", what := "Presidentially appointed Board Member who heads the Board", quote := "Chairman means the Presidentially appointed" },
-        { kind := .definition, who := "Privacy Officer", what := "individual designated to handle Privacy Act matters", quote := "Privacy Officer refers to the individual" },
-        { kind := .definition, who := "Individual", what := "citizen of United States or lawful permanent resident alien", quote := "Individual means a citizen of the United States" },
-        { kind := .definition, who := "Maintain", what := "maintenance, collection, use, or dissemination of records", quote := "Maintain means the maintenance, collection" },
-        { kind := .definition, who := "Record", what := "grouping of personal information maintained by an agency", quote := "Record means any item, collection or grouping" },
-        { kind := .definition, who := "Statistical Record", what := "record maintained for statistical research or reporting only", quote := "Statistical Record means a record in a system" },
-        { kind := .definition, who := "System of records", what := "group of records retrieved by personal identifier", quote := "System of records means a group of any records" },
-        { kind := .definition, who := "Routine use", what := "use of record compatible with purpose of compilation", quote := "Routine use means, with respect to" },
-        { kind := .definition, who := "Agency", what := "executive or military department, Government corporation, or independent regulatory agency", quote := "Agency means any executive department" }] }],
-    worded := [none] }
-
-noncomputable def c_s1007_3 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1007.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.3», "a", some 0⟩, rules := [{ kind := .right, who := "individual", what := "request information on or access to records", refs := [⟨UsLaw.Cfr.T49.«s1007.3», "b", some 1⟩], quote := "may request information on whether" },
-        { kind := .duty, who := "individual", what := "direct all requests to Privacy Officer, STB", quote := "All requests shall be directed to the Privacy Officer" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.3», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.3», "b/1", some 2⟩, rules := [{ kind := .duty, who := "individual", what := "submit request in writing and signed", refs := [⟨UsLaw.Cfr.T49.«s1007.3», "a", some 0⟩], quote := "Be in writing and signed" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.3», "b/2", some 3⟩, rules := [{ kind := .duty, who := "individual", what := "include full name, addresses, and telephone numbers", refs := [⟨UsLaw.Cfr.T49.«s1007.3», "a", some 0⟩], quote := "Include the full name of the individual" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.3», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.3», "c/1", some 5⟩, rules := [{ kind := .duty, who := "individual", what := "specify title and identifying number from system notice", refs := [⟨UsLaw.Cfr.T49.«s1007.3», "a", some 0⟩], quote := "Specify the title and identifying number" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.3», "c/2", some 6⟩, rules := [{ kind := .duty, who := "individual", what := "provide additional identifying information required by notice", refs := [⟨UsLaw.Cfr.T49.«s1007.3», "a", some 0⟩], quote := "Provide such additional identifying information" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.3», "c/3", some 7⟩, rules := [{ kind := .duty, who := "individual", what := "describe specific information sought within system of records", refs := [⟨UsLaw.Cfr.T49.«s1007.3», "a", some 0⟩], quote := "Describe the specific information or kind" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.3», "c/4", some 8⟩, rules := [{ kind := .duty, who := "individual", what := "set forth unusual arrangements sought concerning access", refs := [⟨UsLaw.Cfr.T49.«s1007.3», "a", some 0⟩], quote := "Set forth any unusual arrangements sought" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.3», "d", some 9⟩, rules := [{ kind := .duty, who := "Surface Transportation Board", what := "respond in writing to request", when := "within ten days excluding weekends and holidays", quote := "respond in writing to a request made" },
-        { kind := .duty, who := "Surface Transportation Board", what := "acknowledge request and explain status", cond := ["definitive reply cannot be given within ten days"], quote := "request will be acknowledged and an explanation" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.3», "e", some 10⟩, rules := [{ kind := .duty, who := "Surface Transportation Board", what := "notify individual of access arrangements or contact staff", quote := "individual either will be notified in writing" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s1007_4 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1007.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.4», "", none⟩, rules := [{ kind := .duty, who := "Surface Transportation Board", what := "require reasonable identification of requester before access", refs := [⟨UsLaw.Cfr.T49.«s1007.3», "", none⟩, ⟨UsLaw.Cfr.T49.«s1007.5», "", none⟩], quote := "shall require reasonable identification" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.4», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.4», "a/1", some 1⟩, rules := [{ kind := .permission, who := "individual", what := "establish identity by submitting two pieces of identification", refs := [⟨UsLaw.Cfr.T49.«s1007.4», "", none⟩], quote := "Submitting with his written request" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.4», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.4», "a/2/i", some 3⟩, rules := [{ kind := .permission, who := "individual", what := "establish identity in person by presenting photo identification", refs := [⟨UsLaw.Cfr.T49.«s1007.4», "", none⟩], quote := "One piece of identification containing a photograph" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.4», "a/2/ii", some 4⟩, rules := [{ kind := .permission, who := "individual", what := "establish identity in person by presenting two identification pieces", refs := [⟨UsLaw.Cfr.T49.«s1007.4», "", none⟩], quote := "Two pieces of identification bearing the individual's name" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.4», "a/3", some 5⟩, rules := [{ kind := .permission, who := "individual", what := "establish identity by providing satisfactory proof", refs := [⟨UsLaw.Cfr.T49.«s1007.4», "", none⟩], quote := "Providing such other proof of identity" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.4», "b", some 6⟩, rules := [{ kind := .power, who := "Surface Transportation Board", what := "require additional identification before granting access", quote := "preclude the Board from requiring additional identification" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.4», "c", some 7⟩, rules := [{ kind := .exemption, who := "§", what := "requirements of section do not apply", cond := ["records available under Freedom of Information Act"], refs := [⟨UsLaw.Cfr.T49.«s1007.4», "", none⟩], quote := "requirements of this subsection shall not apply" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s1007_5 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1007.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.5», "a", some 0⟩, rules := [{ kind := .right, who := "individual", what := "review record and obtain copy", cond := ["requested per § 1007.3", "identified per § 1007.4"], refs := [⟨UsLaw.Cfr.T49.«s1007.3», "", none⟩, ⟨UsLaw.Cfr.T49.«s1007.4», "", none⟩, ⟨UsLaw.Cfr.T49.«s1007.5», "f", some 5⟩], quote := "shall be permitted to review the record" },
-        { kind := .permission, who := "individual", what := "be accompanied by person of choosing", cond := ["written authorization statement furnished"], quote := "persons of the individual's own choosing may accompany" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.5», "b", some 1⟩, rules := [{ kind := .permission, who := "Surface Transportation Board", what := "grant access at another office or different times", cond := ["good cause shown"], quote := "Board may grant access at another office" },
-        { kind := .permission, who := "Surface Transportation Board", what := "grant employee access via registered mail", quote := "may be granted by forwarding the information" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.5», "c", some 2⟩, rules := [{ kind := .prohibition, who := "Surface Transportation Board", what := "disclose non-pertaining portions of document", exc := ["available under Freedom of Information Act"], quote := "portion not pertaining to the individual shall not be disclosed" },
-        { kind := .duty, who := "Surface Transportation Board", what := "provide complete and accurate summary", cond := ["records cannot be provided in meaningful form"], quote := "Board shall provide to the individual a summary" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.5», "d", some 3⟩, rules := [{ kind := .power, who := "Privacy Officer", what := "determine medical records provided only to designated physician", quote := "Privacy Officer may determine that such information" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.5», "e", some 4⟩, rules := [{ kind := .permission, who := "individual", what := "direct copy requests to Privacy Officer or staff", quote := "Requests for copies of documents may be directed" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.5», "f", some 5⟩, rules := [{ kind := .effect, who := "copy fee", what := "charged at rate in 49 CFR 1002.1(d)", refs := [⟨UsLaw.Cfr.T49.«s1002.1», "d", some 3⟩], quote := "Fees for copies of records shall be charged" },
-        { kind := .effect, who := "computer request fee", what := "charged at actual cost for machine time", quote := "charged at the actual cost for machine time" },
-        { kind := .duty, who := "requester", what := "pay fees via Board electronic payment system", quote := "Payment must be made via the Board's" },
-        { kind := .power, who := "Privacy Officer", what := "waive fee provision", cond := ["determined in best interest of public"], quote := "Privacy Officer may waive the fee provision" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.5», "g", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.5», "g/1", some 7⟩, rules := [{ kind := .other, who := "individual", what := "access does not require disclosure of § 1007.12 records", refs := [⟨UsLaw.Cfr.T49.«s1007.12», "", none⟩, ⟨UsLaw.Cfr.T49.«s1007.3», "", none⟩], quote := "Require the disclosure of records exempted" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.5», "g/2", some 8⟩, rules := [{ kind := .other, who := "individual", what := "access not allowed for civil or criminal anticipation materials", refs := [⟨UsLaw.Cfr.T49.«s1007.3», "", none⟩], quote := "Allow an individual access to any information" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.5», "g/3", some 9⟩, rules := [{ kind := .other, who := "individual", what := "access does not require furnishing non-retrievable information", refs := [⟨UsLaw.Cfr.T49.«s1007.3», "", none⟩], quote := "Require the furnishing of information or records" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s1007_6 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1007.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.6», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Surface Transportation Board", what := "disclose personal record from system of records", exc := ["permitted under (a)(1)-(12)"], refs := [⟨UsLaw.Cfr.T49.«s1007.6», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s1007.6», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s1007.6», "a/3", some 3⟩, ⟨UsLaw.Cfr.T49.«s1007.6», "a/4", some 4⟩, ⟨UsLaw.Cfr.T49.«s1007.6», "a/5", some 5⟩, ⟨UsLaw.Cfr.T49.«s1007.6», "a/6", some 6⟩, ⟨UsLaw.Cfr.T49.«s1007.6», "a/7", some 7⟩, ⟨UsLaw.Cfr.T49.«s1007.6», "a/8", some 8⟩, ⟨UsLaw.Cfr.T49.«s1007.6», "a/9", some 9⟩, ⟨UsLaw.Cfr.T49.«s1007.6», "a/10", some 10⟩, ⟨UsLaw.Cfr.T49.«s1007.6», "a/11", some 11⟩, ⟨UsLaw.Cfr.T49.«s1007.6», "a/12", some 12⟩], quote := "Board shall not disclose to any agency" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.6», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "a", what := "individual consents in writing", refs := [⟨UsLaw.Cfr.T49.«s1007.6», "a", some 0⟩], quote := "individual to whom the record pertains has given" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.6», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "a", what := "disclosure to Board officers/employees needing it for duties", refs := [⟨UsLaw.Cfr.T49.«s1007.6», "a", some 0⟩], quote := "disclosure is to officers and employees" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.6», "a/3", some 3⟩, rules := [{ kind := .exemption, who := "a", what := "disclosure required under FOIA", refs := [⟨UsLaw.Cfr.T49.«s1007.6», "a", some 0⟩], quote := "Disclosure is required under the Freedom" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.6», "a/4", some 4⟩, rules := [{ kind := .exemption, who := "a", what := "disclosure for routine use per § 1007.2 and notice", refs := [⟨UsLaw.Cfr.T49.«s1007.6», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s1007.2», "", none⟩], quote := "Disclosure is for a routine use" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.6», "a/5", some 5⟩, rules := [{ kind := .exemption, who := "a", what := "disclosure to Bureau of the Census", refs := [⟨UsLaw.Cfr.T49.«s1007.6», "a", some 0⟩], quote := "disclosure is made to the Bureau" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.6», "a/6", some 6⟩, rules := [{ kind := .exemption, who := "a", what := "disclosure for statistical research under written assurance", refs := [⟨UsLaw.Cfr.T49.«s1007.6», "a", some 0⟩], quote := "disclosure is made to a recipient" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.6», "a/7", some 7⟩, rules := [{ kind := .exemption, who := "a", what := "disclosure for authorized civil or criminal law enforcement", refs := [⟨UsLaw.Cfr.T49.«s1007.6», "a", some 0⟩], quote := "disclosure is made to another agency" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.6», "a/8", some 8⟩, rules := [{ kind := .exemption, who := "a", what := "disclosure to National Archives and Records Administration", refs := [⟨UsLaw.Cfr.T49.«s1007.6», "a", some 0⟩], quote := "disclosure is made to the National Archives" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.6», "a/9", some 9⟩, rules := [{ kind := .exemption, who := "a", what := "disclosure for compelling circumstances affecting health or safety", refs := [⟨UsLaw.Cfr.T49.«s1007.6», "a", some 0⟩], quote := "disclosure is made to a person pursuant" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.6», "a/10", some 10⟩, rules := [{ kind := .exemption, who := "a", what := "disclosure to House, Senate, or congressional committee", refs := [⟨UsLaw.Cfr.T49.«s1007.6», "a", some 0⟩], quote := "disclosure is made to either House of Congress" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.6», "a/11", some 11⟩, rules := [{ kind := .exemption, who := "a", what := "disclosure to Comptroller General for GAO duties", refs := [⟨UsLaw.Cfr.T49.«s1007.6», "a", some 0⟩], quote := "disclosure is made to the Comptroller General" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.6», "a/12", some 12⟩, rules := [{ kind := .exemption, who := "a", what := "disclosure pursuant to order of competent court", refs := [⟨UsLaw.Cfr.T49.«s1007.6», "a", some 0⟩], quote := "Pursuant to the order of a court" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.6», "b", some 13⟩, rules := [{ kind := .duty, who := "Surface Transportation Board", what := "keep accurate disclosure accounting for at least five years", refs := [⟨UsLaw.Cfr.T49.«s1007.6», "b/1", some 14⟩, ⟨UsLaw.Cfr.T49.«s1007.6», "b/2", some 15⟩], quote := "keep for at least five years" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.6», "b/1", some 14⟩, rules := [{ kind := .duty, who := "Surface Transportation Board", what := "keep record of disclosures except (a)(1)-(3)", refs := [⟨UsLaw.Cfr.T49.«s1007.6», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s1007.6», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s1007.6», "a/3", some 3⟩], quote := "record shall be kept of all disclosures" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.6», "b/2", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.6», "b/2/i", some 16⟩, rules := [{ kind := .duty, who := "Surface Transportation Board", what := "include date, nature, and purpose of disclosure", refs := [⟨UsLaw.Cfr.T49.«s1007.6», "b", some 13⟩], quote := "date, nature, and purpose of each disclosure" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.6», "b/2/ii", some 17⟩, rules := [{ kind := .duty, who := "Surface Transportation Board", what := "include name and address of recipient", refs := [⟨UsLaw.Cfr.T49.«s1007.6», "b", some 13⟩], quote := "name and address of the person or agency" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.6», "c", some 18⟩, rules := [{ kind := .duty, who := "Surface Transportation Board", what := "make accounting available to individual upon written request", exc := ["disclosures under (a)(7) or exempt under § 1007.12"], refs := [⟨UsLaw.Cfr.T49.«s1007.6», "b", some 13⟩, ⟨UsLaw.Cfr.T49.«s1007.6», "a/7", some 7⟩, ⟨UsLaw.Cfr.T49.«s1007.12», "", none⟩], quote := "accounting described in paragraph (b) of this section will be made available" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.6», "d", some 19⟩, rules := [{ kind := .duty, who := "Surface Transportation Board", what := "inform prior recipients of amendment, correction, or dispute", cond := ["accounting made per paragraph (b)"], refs := [⟨UsLaw.Cfr.T49.«s1007.6», "b", some 13⟩, ⟨UsLaw.Cfr.T49.«s1007.8», "", none⟩, ⟨UsLaw.Cfr.T49.«s1007.9», "", none⟩], quote := "Board will inform any person or other agency" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s1007_7 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1007.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.7», "a", some 0⟩, rules := [{ kind := .duty, who := "the Board", what := "maintain only relevant and necessary information in records", quote := "maintain in its records only" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.7», "b", some 1⟩, rules := [{ kind := .prohibition, who := "the Board", what := "maintain First Amendment exercise records", exc := ["authorized by statute", "authorized by individual", "within authorized law enforcement activity"], quote := "maintain no record describing how" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.7», "c", some 2⟩, rules := [{ kind := .duty, who := "the Board", what := "collect information directly from subject individual", when := "may result in adverse determinations", quote := "collect information to the greatest" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.7», "d", some 3⟩, rules := [{ kind := .duty, who := "the Board", what := "maintain determination records with reasonable accuracy and completeness", quote := "maintain all records which are" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s1007_8 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1007.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.8», "a", some 0⟩, rules := [{ kind := .right, who := "individual", what := "request amendment of information in records", cond := ["believes information not accurate, relevant, complete"], refs := [⟨UsLaw.Cfr.T49.«s1007.8», "a", some 0⟩], quote := "may request amendment of information" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.8», "b", some 1⟩, rules := [{ kind := .procedure, who := "person", what := "meet requirements for record amendment request", refs := [⟨UsLaw.Cfr.T49.«s1007.3», "", none⟩, ⟨UsLaw.Cfr.T49.«s1007.4», "", none⟩], quote := "request for amendment may be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.8», "c", some 2⟩, rules := [{ kind := .duty, who := "the Board", what := "acknowledge request in writing", exc := ["individual notified within 10 days of compliance decision"], when := "within 10 days of receipt", quote := "Receipt of a request for" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.8», "d", some 3⟩, rules := [{ kind := .permission, who := "individual", what := "obtain assistance from Privacy Officer", quote := "Assistance in preparing a request" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.8», "e", some 4⟩, rules := [{ kind := .duty, who := "Privacy Officer or designee", what := "determine whether record inaccurate and amend accordingly", when := "upon receipt of amendment request", quote := "promptly determine whether the record" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.8», "f", some 5⟩, rules := [{ kind := .duty, who := "Privacy Officer or designee", what := "advise individual and notify prior recipients of correction", cond := ["request to amend record granted"], refs := [⟨UsLaw.Cfr.T49.«s1007.6», "b", some 13⟩], quote := "individual shall promptly be advised" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.8», "g", some 6⟩, rules := [{ kind := .duty, who := "Privacy Officer or designee", what := "notify individual of denial reasons and appeal procedures", cond := ["disagrees with amendment request"], refs := [⟨UsLaw.Cfr.T49.«s1007.9», "", none⟩], quote := "individual shall promptly be notified" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.8», "h", some 7⟩, rules := [{ kind := .procedure, who := "the Board", what := "process amendment request for other agency's records", quote := "request for amendment will be" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s1007_9 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1007.9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.9», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.9», "a/1", some 1⟩, rules := [{ kind := .right, who := "individual", what := "petition Chairman to review access denial", refs := [⟨UsLaw.Cfr.T49.«s1007.3», "", none⟩, ⟨UsLaw.Cfr.T49.«s1007.5», "", none⟩], quote := "To review a refusal to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.9», "a/2", some 2⟩, rules := [{ kind := .right, who := "individual", what := "petition Chairman to review amendment denial", refs := [⟨UsLaw.Cfr.T49.«s1007.8», "", none⟩], quote := "To review denial of a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.9», "a/3", some 3⟩, rules := [{ kind := .right, who := "individual", what := "petition Chairman to correct adverse determination", quote := "To correct any determination that" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.9», "a/4", some 4⟩, rules := [{ kind := .right, who := "individual", what := "petition Chairman to correct Privacy Act noncompliance", quote := "To correct a failure to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.9», "b", some 5⟩, rules := [{ kind := .procedure, who := "petitioner", what := "submit written petition with specific grounds and remedies", quote := "petition to the Chairman shall" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.9», "c", some 6⟩, rules := [{ kind := .duty, who := "Chairman", what := "determine petition within 30 days unless extended", exc := ["Chairman extends for good cause"], when := "within 30 days after receipt", refs := [⟨UsLaw.Cfr.T49.«s1007.9», "d", some 7⟩], quote := "Chairman will make a determination" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1007.9», "d", some 7⟩, rules := [{ kind := .procedure, who := "individual", what := "file statement of disagreement after denial", cond := ["Chairman declines to amend records"], quote := "individual may file with the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s1011_1 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1011.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "the Board", what := "describe organization and assignments of jurisdiction", quote := "This part describes the organization" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.1», "b", some 1⟩, rules := [{ kind := .definition, who := "matter", what := "any case, proceeding, question, or matter within jurisdiction", quote := "matter includes any case, proceeding" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1011_2 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1011.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.2», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.2», "a/1", some 1⟩, rules := [{ kind := .power, who := "the Board", what := "consider and dispose of rulemaking proceedings", quote := "All rulemaking and similar proceedings" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.2», "a/2", some 2⟩, rules := [{ kind := .power, who := "the Board", what := "consider and dispose of Board investigations", exc := ["ordered in individual situations"], quote := "All investigations and other proceedings" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.2», "a/3", some 3⟩, rules := [{ kind := .power, who := "the Board", what := "consider and dispose of administrative appeals", quote := "All administrative appeals in a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.2», "a/4", some 4⟩, rules := [{ kind := .power, who := "the Board", what := "consider and dispose of unassigned matters", quote := "All other matters submitted for" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.2», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.2», "a/5/i", some 6⟩, rules := [{ kind := .power, who := "the Board", what := "determine whether to reconsider decision challenged in court", exc := ["assigned under § 1011.4(a)(6)"], refs := [⟨UsLaw.Cfr.T49.«s1011.4», "a/6", some 6⟩], quote := "The determination of whether to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.2», "a/5/ii", some 7⟩, rules := [{ kind := .power, who := "the Board", what := "dispose of matters subject to adverse court decision", exc := ["assigned under § 1011.4(a)(6)"], refs := [⟨UsLaw.Cfr.T49.«s1011.4», "a/6", some 6⟩], quote := "The disposition of matters that" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.2», "a/5/iii", some 8⟩, rules := [{ kind := .power, who := "the Board", what := "determine whether to participate in court", exc := ["assigned under § 1011.4(a)(6)"], refs := [⟨UsLaw.Cfr.T49.«s1011.4», "a/6", some 6⟩], quote := "The determination of whether to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.2», "a/6", some 9⟩, rules := [{ kind := .power, who := "the Board", what := "dispose of matters involving general transportation importance", quote := "The disposition of all matters" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.2», "a/7", some 10⟩, rules := [{ kind := .power, who := "the Board", what := "decide appeals of designated initial decisions", refs := [⟨UsLaw.Cfr.T49.«s1011.7», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s1011.7», "b", some 36⟩], quote := "All appeals of initial decisions" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.2», "a/8", some 11⟩, rules := [{ kind := .power, who := "the Board", what := "assign proceedings to administrative law judges", quote := "The assignment of proceedings to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.2», "b", some 12⟩, rules := [{ kind := .power, who := "the Board", what := "bring before itself assigned matters", quote := "Board may bring before it" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s1011_3 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1011.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.3», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "President", what := "appoint Chairman of the Board", quote := "Chairman of the Board is" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.3», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "the Board", what := "elect Vice Chairman for one calendar year", amt := "1 calendar year", quote := "Vice Chairman is elected by" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.3», "a/3", some 3⟩, rules := [{ kind := .power, who := "Vice Chairman or designee", what := "act as Chairman", when := "in Chairman's absence", quote := "In the Chairman's absence, the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.3», "b/1", some 5⟩, rules := [{ kind := .power, who := "Chairman", what := "manage overall Board operations and policies", quote := "Chairman is the executive head" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.3», "b/1/i", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.3», "b/1/ii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.3», "b/1/iii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.3», "b/1/iv", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.3», "b/2", some 10⟩, rules := [{ kind := .power, who := "Chairman", what := "exercise executive and administrative functions of Board", quote := "Chairman of the Board exercises" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.3», "b/2/i", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.3», "b/2/ii", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.3», "b/2/iii", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.3», "b/3", some 14⟩, rules := [{ kind := .duty, who := "Chairman", what := "follow general Board policies and regulatory decisions", quote := "Chairman is governed by general" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.3», "b/4", some 15⟩, rules := [{ kind := .power, who := "Chairman", what := "appoint heads of offices with Board approval", quote := "appointment by the Chairman of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.3», "c/1", some 17⟩, rules := [{ kind := .duty, who := "Chairman", what := "preside at sessions and ensure official acts recorded", quote := "Chairman presides at all sessions" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.3», "c/2", some 18⟩, rules := [{ kind := .power, who := "Chairman", what := "call and schedule special Board sessions", quote := "Chairman may call the Board" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.3», "c/3", some 19⟩, rules := [{ kind := .power, who := "Chairman", what := "control argument calendar and conference agenda", quote := "Chairman exercises general control over" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.3», "c/4", some 20⟩, rules := [{ kind := .power, who := "Chairman", what := "act as correspondent and speak for Board", quote := "Chairman acts as correspondent and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.3», "c/5", some 21⟩, rules := [{ kind := .duty, who := "Chairman", what := "address work delay and initiate corrective measures", quote := "Chairman brings any delay or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.3», "c/6", some 22⟩, rules := [{ kind := .power, who := "Chairman", what := "appoint standing or ad hoc committees", quote := "Chairman may appoint such standing" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.3», "c/7", some 23⟩, rules := [{ kind := .power, who := "Chairman", what := "reassign proceedings or remove matters for Board consideration", quote := "Chairman may reassign related proceedings" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.3», "c/8", some 24⟩, rules := [{ kind := .power, who := "Chairman", what := "delegate functions to officer, employee, or administrative unit", quote := "Chairman may authorize any officer" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.3», "c/9", some 25⟩, rules := [{ kind := .power, who := "Chairman", what := "authorize and discontinue investigations before hearing", quote := "Chairman authorizes the institution of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.3», "c/10", some 26⟩, rules := [{ kind := .power, who := "Chairman", what := "approve publicly issued documents by offices", exc := ["formal decisions", "informal opinions", "court documents"], quote := "Chairman approves for publication all" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.3», "c/10/i", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.3», "c/10/ii", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.3», "c/10/iii", some 29⟩, rules := [] }],
-    worded := [some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29] }
-
-noncomputable def c_s1011_4 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1011.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.4», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.4», "a/1", some 1⟩, rules := [{ kind := .power, who := "Chairman", what := "enter reparation orders", quote := "Entry of reparation orders responsive" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.4», "a/2", some 2⟩, rules := [{ kind := .power, who := "Chairman", what := "grant time extensions and decide procedural matters", exc := ["appeals from hearing officer discovery decisions"], quote := "Extensions of time for compliance" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.4», "a/3", some 3⟩, rules := [{ kind := .power, who := "Chairman", what := "postpone effective date of orders challenged in court", quote := "Postponement of the effective date" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.4», "a/4", some 4⟩, rules := [{ kind := .power, who := "Chairman", what := "dismiss complaints and applications on unopposed motion", quote := "Dismissal of complaints and applications" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.4», "a/5", some 5⟩, rules := [{ kind := .power, who := "Chairman", what := "decide requests for access to waybills and statistics", quote := "Requests for access to waybills" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.4», "a/6", some 6⟩, rules := [{ kind := .power, who := "Chairman", what := "exercise control over FOIA and Privacy Act litigation", exc := ["judicial review of arbitrary withholding or willful violation"], refs := [⟨UsLaw.Cfr.T49.«s1011.4», "a/6/i", some 7⟩, ⟨UsLaw.Cfr.T49.«s1011.4», "a/6/ii", some 8⟩], quote := "Exercise of control over litigation" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.4», "a/6/i", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.4», "a/6/ii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.4», "a/7", some 9⟩, rules := [{ kind := .power, who := "Chairman", what := "authorize rail abandonment or service discontinuance", quote := "Issuance of certificates and decisions" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.4», "a/8", some 10⟩, rules := [{ kind := .power, who := "Chairman", what := "designate employees authorized to inspect and copy", quote := "Designation in writing of employees" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.4», "a/9", some 11⟩, rules := [{ kind := .power, who := "Chairman", what := "act alone in emergency situations", when := "only reasonably available Board member", quote := "Authority to act alone to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.4», "b", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.4», "b/1", some 13⟩, rules := [{ kind := .power, who := "Vice Chairman", what := "decide Accounting Board matters certified or removed", quote := "Matters within the jurisdiction of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.4», "b/2", some 14⟩, rules := [{ kind := .power, who := "Vice Chairman", what := "decide admission, disbarment, or discipline of practitioners", quote := "Matters involving the admission, disbarment" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.4», "c", some 15⟩, rules := [{ kind := .power, who := "Chairman, Vice Chairman, or Board Member", what := "certify assigned matter to the Board", quote := "may certify such matter to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.4», "d", some 16⟩, rules := [{ kind := .duty, who := "Chairman", what := "notify Board Members of stay petitions and decisions", refs := [⟨UsLaw.Cfr.T49.«s1011.4», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s1011.4», "a/3", some 3⟩], quote := "Chairman shall notify all Board" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s1011_5 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1011.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.5», "", none⟩, rules := [{ kind := .purpose, who := "Accounting Board", what := "establish scope of matters assigned to Accounting Board", refs := [⟨UsLaw.Cfr.T49.«s1011.5», "", none⟩], quote := "covers matters assigned to the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.5», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.5», "a/1", some 1⟩, rules := [{ kind := .power, who := "Accounting Board", what := "permit departures from uniform accounting and reporting rules", quote := "To permit departure from general" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.5», "a/2", some 2⟩, rules := [{ kind := .power, who := "Accounting Board", what := "prescribe depreciation rates for railroad and water carriers", quote := "To prescribe rates of depreciation" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.5», "a/3", some 3⟩, rules := [{ kind := .power, who := "Accounting Board", what := "issue special authorizations for carrier record destruction", quote := "To issue special authorizations permitted" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.5», "a/4", some 4⟩, rules := [{ kind := .power, who := "Accounting Board", what := "grant time extensions for filing certain reports", exc := ["public hearing testimony or conflicting affidavits involved"], quote := "To grant extensions of time" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.5», "b", some 5⟩, rules := [{ kind := .power, who := "Accounting Board", what := "certify assigned matter to the Board", quote := "board may certify any matter" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s1011_6 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1011.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.6», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "Chairman of the Surface Transportation Board", what := "provide delegations of authority to individual Board employees", quote := "provides for delegations of authority" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.6», "a/2", some 2⟩, rules := [{ kind := .power, who := "Chairman of the Board", what := "remove for disposition any matter delegated under this section", quote := "may remove for disposition any matter" },
-        { kind := .power, who := "Board employee", what := "refer delegated matter to Chairman for disposition", refs := [⟨UsLaw.Cfr.T49.«s1011.6», "a/2", some 2⟩], quote := "may be referred by the Board" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.6», "b", some 3⟩, rules := [{ kind := .duty, who := "Board", what := "decide appeals from decisions of employees acting under delegated authority", refs := [⟨UsLaw.Cfr.T49.«s1011.6», "", none⟩], quote := "Board will decide appeals from decisions" },
-        { kind := .procedure, who := "appellant", what := "file appeal within 10 days after employee's action", when := "within 10 days after employee action", quote := "Appeals must be filed within 10" },
-        { kind := .procedure, who := "replier", what := "file reply within 10 days after appeal due date", when := "within 10 days after due date", quote := "replies must be filed within 10" },
-        { kind := .effect, who := "appeal", what := "granted only in exceptional circumstances", refs := [⟨UsLaw.Cfr.T49.«s1011.6», "b", some 3⟩], quote := "will be granted only in exceptional" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.6», "c/1", some 5⟩, rules := [{ kind := .definition, who := "procedural matter", what := "includes hearing assignments, special hearing procedures, filing dates, consolidations, postponements, formal waivers, extensions; excludes interlocutory appeals and certain postponements", refs := [⟨UsLaw.Cfr.T49.«s1011.6», "c/1/i", some 6⟩, ⟨UsLaw.Cfr.T49.«s1011.6», "c/1/ii", some 7⟩, ⟨UsLaw.Cfr.T49.«s1011.6», "c/1/iii", some 8⟩, ⟨UsLaw.Cfr.T49.«s1011.6», "c/1/iv", some 9⟩], quote := "procedural matter includes, but is not" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.6», "c/1/i", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.6», "c/1/ii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.6», "c/1/iii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.6», "c/1/iv", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.6», "c/2", some 10⟩, rules := [{ kind := .power, who := "administrative law judges or Board Members", what := "dispose of procedural matters in proceedings assigned to them", exc := ["otherwise ordered by Board"], refs := [⟨UsLaw.Cfr.T49.«s1011.6», "c/1", some 5⟩], quote := "authority to dispose of procedural matters" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.6», "c/3/i", some 12⟩, rules := [{ kind := .power, who := "Chief Counsel", what := "dispose of routine procedural matters in modified procedure proceedings", exc := ["otherwise ordered by Board", "assigned to ALJ or Member"], refs := [⟨UsLaw.Cfr.T49.«s1011.6», "c/1", some 5⟩], quote := "authority to dispose of routine procedural" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.6», "c/3/ii", some 13⟩, rules := [{ kind := .power, who := "Chief Counsel", what := "decide whether complaint proceedings handled under modified procedure or oral hearings", exc := ["otherwise ordered by Chairman or Board majority"], quote := "Chief Counsel shall also have authority" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.6», "c/3/iii", some 14⟩, rules := [{ kind := .power, who := "Chief of Passenger Rail and Investigations", what := "dispose of routine procedural matters under 49 U.S.C. 24308", exc := ["otherwise ordered by Board"], refs := [⟨UsLaw.Cfr.T49.«s1011.6», "c/3/i", some 12⟩, ⟨UsLaw.Usc.T49.«s24308», "", none⟩], quote := "assigned the authority to dispose of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.6», "c/3/iv", some 15⟩, rules := [{ kind := .duty, who := "Chief Counsel or Chief of Passenger Rail and Investigations", what := "consult as necessary with Director of assigned Board office", refs := [⟨UsLaw.Cfr.T49.«s1011.6», "c/3/i", some 12⟩, ⟨UsLaw.Cfr.T49.«s1011.6», "c/3/iii", some 14⟩], quote := "shall consult, as necessary, with" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.6», "d", some 16⟩, rules := [{ kind := .power, who := "Chief Counsel", what := "dismiss complaint or application on request", exc := ["provided at 49 CFR 1113.3(b)(1)"], refs := [⟨UsLaw.Cfr.T49.«s1113.3», "b/1", some 4⟩], quote := "authority to dismiss a complaint on" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.6», "e", some 17⟩, rules := [{ kind := .power, who := "Director of the Office of Economics", what := "grant or deny access to waybills and reported statistics", quote := "Authority to grant or deny access" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.6», "f", some 18⟩, rules := [{ kind := .power, who := "Director of the Office of Economics", what := "grant or deny requests for use of certain accounts", quote := "Authority to grant or deny requests" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.6», "g", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.6», "g/1", some 20⟩, rules := [{ kind := .power, who := "Chief Counsel", what := "sign and transmit SBA certifications of no significant economic effect", refs := [⟨UsLaw.Usc.T5.«s601», "", none⟩], quote := "Sign and transmit to the Small" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.6», "g/2", some 21⟩, rules := [{ kind := .power, who := "Chief Counsel", what := "sign and transmit findings regarding waiver or delay of RFA analyses", refs := [⟨UsLaw.Usc.T5.«s601», "", none⟩], quote := "Sign and transmit findings regarding waiver" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.6», "h", some 22⟩, rules := [{ kind := .power, who := "Chief Counsel", what := "issue certificates and decisions authorizing Conrail abandonment or discontinuance", refs := [⟨UsLaw.Usc.T45.«s748», "", none⟩], quote := "Issuance of certificates and decisions authorizing" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.6», "h/i", some 23⟩, rules := [{ kind := .power, who := "administrative law judges", what := "hold telephonic evidentiary hearing on market dominance issues", refs := [⟨UsLaw.Cfr.T49.«s1111.12», "d", some 10⟩], quote := "authority to hold a telephonic evidentiary" }] }],
-    worded := [some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
-
-noncomputable def c_s1011_7 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1011.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.7», "a/1", some 1⟩, rules := [{ kind := .establishment, who := "Chief Counsel", what := "head Office of Chief Counsel and fulfill role of General Counsel", quote := "Chief Counsel shall head the Office" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.7», "a/2", some 2⟩, rules := [{ kind := .power, who := "Chief Counsel", what := "determine whether to waive specified filing fees", refs := [⟨UsLaw.Cfr.T49.«s1002.2», "f", some 20⟩], quote := "authority to determine (in consultation with" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.7», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.7», "a/3/i", some 4⟩, rules := [{ kind := .power, who := "Chief Counsel", what := "determine whether to designate abandonment proceedings for oral hearings", refs := [⟨UsLaw.Cfr.T49.«s1011.7», "a/3", some 3⟩], quote := "Whether to designate abandonment proceedings" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.7», "a/3/ii", some 5⟩, rules := [{ kind := .power, who := "Chief Counsel", what := "determine whether offers of financial assistance satisfy statutory standards", refs := [⟨UsLaw.Usc.T49.«s10904», "d", some 15⟩], quote := "Whether offers of financial assistance satisfy" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.7», "a/3/iii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.7», "a/3/iii/A", some 7⟩, rules := [{ kind := .power, who := "Chief Counsel", what := "determine whether to impose, modify, or remove environmental/historic preservation conditions", refs := [⟨UsLaw.Cfr.T49.«s1011.7», "a/3", some 3⟩], quote := "impose, modify, or remove environmental" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.7», "a/3/iii/B", some 8⟩, rules := [{ kind := .power, who := "Chief Counsel", what := "determine whether to impose public use conditions in abandonment proceedings", refs := [⟨UsLaw.Usc.T49.«s10905», "", none⟩, ⟨UsLaw.Cfr.T49.«s1152.28», "", none⟩], quote := "impose public use conditions under 49" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.7», "a/3/iv", some 9⟩, rules := [{ kind := .power, who := "Chief Counsel", what := "determine applicability of National Trails System Act and issue CITU/NITU", refs := [⟨UsLaw.Usc.T16.«s1247», "d", some 3⟩, ⟨UsLaw.Cfr.T49.«s1152.29», "", none⟩], quote := "determine whether the National Trails System" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.7», "a/3/v", some 10⟩, rules := [{ kind := .power, who := "Chief Counsel", what := "make findings and issue decisions for National Trails System Act administration", refs := [⟨UsLaw.Usc.T16.«s1247», "d", some 3⟩], quote := "make such findings and issue decisions" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.7», "a/3/vi", some 11⟩, rules := [{ kind := .power, who := "Chief Counsel", what := "determine whether to institute requested declaratory order proceedings", refs := [⟨UsLaw.Usc.T5.«s554», "e", some 20⟩], quote := "Whether to institute requested declaratory order" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.7», "a/3/vii", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.7», "a/3/vii/A", some 13⟩, rules := [{ kind := .power, who := "Chief Counsel", what := "issue decisions authorizing abandonment or discontinuance following subsidy discontinuation notice", when := "after 60 days notice", refs := [⟨UsLaw.Usc.T49.«s10904», "", none⟩], quote := "immediately issuing decisions authorizing abandonment" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.7», "a/3/vii/B", some 14⟩, rules := [{ kind := .power, who := "Chief Counsel", what := "vacate decision postponing exemption effective date following subsidy discontinuation notice", when := "after 60 days notice", refs := [⟨UsLaw.Usc.T49.«s10904», "", none⟩], quote := "immediately vacating the decision that postponed" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.7», "a/3/viii", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.7», "a/3/viii/A", some 16⟩, rules := [{ kind := .power, who := "Chief Counsel", what := "accept or reject feeder railroad development program applications", refs := [⟨UsLaw.Cfr.T49.«s1151.2», "", none⟩], quote := "Whether to accept or reject primary" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.7», "a/3/viii/B", some 17⟩, rules := [{ kind := .power, who := "Chief Counsel", what := "grant waivers from specific provisions of 49 CFR part 1151", quote := "Whether to grant waivers from specific" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.7», "a/3/ix", some 18⟩, rules := [{ kind := .power, who := "Chief Counsel", what := "issue decision making finding of no significant impact", refs := [⟨UsLaw.Cfr.T49.«s1105.10», "g", some 8⟩], quote := "issue a decision, under 49 CFR" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.7», "a/3/x", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.7», "a/3/x/A", some 20⟩, rules := [{ kind := .power, who := "Chief Counsel", what := "determine whether to issue acquisition, lease, and operation notices of exemption", refs := [⟨UsLaw.Usc.T49.«s10502», "", none⟩, ⟨UsLaw.Usc.T49.«s10901», "", none⟩, ⟨UsLaw.Usc.T49.«s10902», "", none⟩], quote := "acquisition, lease, and operation transactions" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.7», "a/3/x/B", some 21⟩, rules := [{ kind := .power, who := "Chief Counsel", what := "determine whether to issue connecting track construction notices of exemption", refs := [⟨UsLaw.Usc.T49.«s10502», "", none⟩, ⟨UsLaw.Usc.T49.«s10901», "", none⟩, ⟨UsLaw.Cfr.T49.«s1150.36», "", none⟩], quote := "connecting track constructions under 49" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.7», "a/3/x/C", some 22⟩, rules := [{ kind := .power, who := "Chief Counsel", what := "determine whether to issue rail transaction notices of exemption", refs := [⟨UsLaw.Usc.T49.«s10502», "", none⟩, ⟨UsLaw.Usc.T49.«s11323», "", none⟩, ⟨UsLaw.Cfr.T49.«s1180.2», "d", some 5⟩], quote := "rail transactions under 49 U.S.C." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.7», "a/3/x/D", some 23⟩, rules := [{ kind := .power, who := "Chief Counsel", what := "determine whether to issue abandonment and discontinuance notices of exemption", refs := [⟨UsLaw.Usc.T49.«s10502», "", none⟩, ⟨UsLaw.Usc.T49.«s10903», "", none⟩, ⟨UsLaw.Cfr.T49.«s1152.50», "", none⟩], quote := "abandonments and discontinuances under 49" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.7», "a/3/xi", some 24⟩, rules := [{ kind := .duty, who := "Chief Counsel", what := "issue notice of filing when abandonment application or exemption petition filed", refs := [⟨UsLaw.Cfr.T49.«s1152.24», "e/2", some 6⟩, ⟨UsLaw.Cfr.T49.«s1152.60», "", none⟩], quote := "Chief Counsel will issue a notice" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.7», "a/3/xii", some 25⟩, rules := [{ kind := .power, who := "Chief Counsel", what := "determine whether to issue notice of exemption for motor carrier transactions", refs := [⟨UsLaw.Usc.T49.«s13541», "", none⟩, ⟨UsLaw.Usc.T49.«s14303», "", none⟩], quote := "Whether to issue a notice of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.7», "a/3/xiii", some 26⟩, rules := [{ kind := .power, who := "Chief Counsel", what := "determine whether to issue rail modified certificates", quote := "issue rail modified certificates of public" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.7», "a/3/xiv", some 27⟩, rules := [{ kind := .power, who := "Chief Counsel", what := "determine whether to waive regulations at 49 CFR part 1152 subpart C", quote := "waive the regulations at 49 CFR" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.7», "a/3/xv", some 28⟩, rules := [{ kind := .power, who := "Chief Counsel", what := "reject filings for noncompliance with environmental rules", quote := "reject applications, petitions for exemption, and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.7», "a/3/xvi", some 29⟩, rules := [{ kind := .power, who := "Chief Counsel", what := "reject BNSF North Dakota abandonment applications exceeding 350-mile cap", quote := "reject applications by BNSF Railway Company" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.7», "a/3/xvii", some 30⟩, rules := [{ kind := .power, who := "Chief Counsel", what := "authorize parties upon mutual request to participate in mediation", quote := "authorize parties to a proceeding before" },
-        { kind := .power, who := "Chief Counsel", what := "authorize proceeding held in abeyance during mediation upon mutual request", quote := "authorize a proceeding to be held" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.7», "a/3/xix", some 31⟩, rules := [{ kind := .power, who := "Chief Counsel", what := "order arbitration of program-eligible matters or upon mutual request", quote := "order arbitration of program-eligible matters under" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.7», "a/3/xx", some 32⟩, rules := [{ kind := .power, who := "Chief Counsel", what := "delegate to Board staff necessary parties for accelerated emergency service proceedings", refs := [⟨UsLaw.Cfr.T49.«s1146.2», "", none⟩], quote := "delegate to Board staff any necessary" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.7», "a/3/xxi", some 33⟩, rules := [{ kind := .power, who := "Chief Counsel", what := "resolve discovery disputes in cases pending before Board", quote := "resolve discovery disputes raised in cases" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.7», "a/3/xxii", some 34⟩, rules := [{ kind := .power, who := "Chief Counsel", what := "grant and condition motor passenger carrier authority applications; direct error corrections", exc := ["opposed application or interim approval request"], refs := [⟨UsLaw.Usc.T49.«s14303», "", none⟩], quote := "grant and, when appropriate, condition" },
-        { kind := .power, who := "Chief Counsel", what := "determine whether to grant requests to waive advance notice requirements", refs := [⟨UsLaw.Cfr.T49.«s1150.32», "e", some 4⟩, ⟨UsLaw.Cfr.T49.«s1150.42», "e", some 4⟩], quote := "Whether to grant requests to waive" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.7», "a/4", some 35⟩, rules := [{ kind := .power, who := "Chief of Passenger Rail and Investigations", what := "direct parties under 49 U.S.C. 24308 to clarify, modify, or supplement evidence", refs := [⟨UsLaw.Usc.T49.«s24308», "", none⟩], quote := "delegated the authority to direct parties" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.7», "b", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.7», "b/1", some 37⟩, rules := [{ kind := .power, who := "Office of Public Assistance, Governmental Affairs, and Compliance", what := "reject tariffs and contract summaries violating statutes or rules", refs := [⟨UsLaw.Cfr.T49.«s1011.7», "b", some 36⟩], quote := "Reject tariffs and railroad transportation contract" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.7», "b/2", some 38⟩, rules := [{ kind := .power, who := "Office of Public Assistance, Governmental Affairs, and Compliance", what := "issue nonbinding informal opinions and interpretations on carrier tariffs on request", refs := [⟨UsLaw.Cfr.T49.«s1011.7», "b", some 36⟩], quote := "Issue, on written request, informal" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.7», "b/3", some 39⟩, rules := [{ kind := .power, who := "Office of Public Assistance, Governmental Affairs, and Compliance", what := "grant or withhold special tariff authority relieving from part 1312", quote := "Grant or withhold special tariff authority" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.7», "b/4", some 40⟩, rules := [{ kind := .power, who := "Office of Public Assistance, Governmental Affairs, and Compliance", what := "resolve disputes concerning applicability of motor common carrier rates", refs := [⟨UsLaw.Usc.T49.«s13710», "a/2", some 2⟩], quote := "Resolve any disputes that may arise" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.7», "b/5", some 41⟩, rules := [{ kind := .power, who := "Director of the Office of Public Assistance, Governmental Affairs, and Compliance", what := "issue emergency orders if no Board Member is reasonably available", refs := [⟨UsLaw.Usc.T49.«s11123», "", none⟩, ⟨UsLaw.Usc.T49.«s11124», "", none⟩], quote := "Issue orders by the Director in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.7», "b/6", some 42⟩, rules := [{ kind := .power, who := "Office of Public Assistance, Governmental Affairs, and Compliance", what := "issue nonbinding informal opinions and interpretations upon written request", refs := [⟨UsLaw.Cfr.T49.«s1011.7», "b", some 36⟩], quote := "Issue, on written request, informal opinions" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.7», "b/7", some 43⟩, rules := [{ kind := .duty, who := "Office of Public Assistance, Governmental Affairs, and Compliance", what := "perform assigned arbitration duties under part 1108 subpart B", quote := "Perform any arbitration duties specifically assigned" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43] }
-
-noncomputable def c_s1011_8 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1011.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.8», "a", some 0⟩, rules := [{ kind := .power, who := "Chief Counsel and Chief of Passenger Rail and Investigations", what := "use grant stamp procedures to approve uncontested relief requests", refs := [⟨UsLaw.Cfr.T49.«s1011.6», "", none⟩, ⟨UsLaw.Cfr.T49.«s1011.7», "", none⟩], quote := "may use the grant stamp procedures" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.8», "b", some 1⟩, rules := [{ kind := .power, who := "Chief Counsel and Chief of Passenger Rail and Investigations", what := "approve motion for protective order using grant stamp before reply period expires", refs := [⟨UsLaw.Cfr.T49.«s1011.8», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s1104.14», "", none⟩], quote := "motion for protective order filed under" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.8», "c", some 2⟩, rules := [{ kind := .procedure, who := "Board", what := "affix grant stamp with seal, dates, ID, signature, approval, notations", refs := [⟨UsLaw.Cfr.T49.«s1011.8», "a", some 0⟩], quote := "grant stamp shall be affixed to" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s1012_1 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1012.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1012.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "Surface Transportation Board", what := "establish meeting procedures pursuant to Sunshine Act and Interstate Commerce Act", refs := [⟨UsLaw.Usc.T5.«s552b», "g", some 30⟩], quote := "establish procedures under which meetings of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1012.1», "b", some 1⟩, rules := [{ kind := .definition, who := "meeting and conference", what := "deliberations of at least Board majority determining joint conduct of official business", quote := "words meeting and conference are used" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1012.1», "c", some 2⟩, rules := [{ kind := .duty, who := "Board", what := "make notation voting records available in reading room or upon request", quote := "Copies of the votes or statements" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s1012_2 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1012.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1012.2», "a", some 0⟩, rules := [{ kind := .procedure, who := "Surface Transportation Board", what := "hold meetings at Board offices unless advance alternative site notice given", quote := "Conferences, oral arguments, and other meetings" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1012.2», "b", some 1⟩, rules := [{ kind := .procedure, who := "Surface Transportation Board", what := "schedule regular conferences on first and third Tuesdays and arguments on Wednesdays", quote := "Regular Board conferences are held on" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1012.2», "c", some 2⟩, rules := [{ kind := .power, who := "Chairman of the Board", what := "schedule special Board conferences or oral arguments", quote := "Special Board conferences or oral arguments" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1012.2», "d", some 3⟩, rules := [{ kind := .procedure, who := "Surface Transportation Board", what := "schedule open portions of meeting at beginning before closed portions", quote := "portions of the meeting which are" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s1012_3 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1012.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1012.3», "a", some 0⟩, rules := [{ kind := .duty, who := "Surface Transportation Board", what := "give public notice of scheduled meeting by filing, posting, service, and publishing", exc := ["majority determines information is exempt under Act"], quote := "public notice of the scheduling of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1012.3», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1012.3», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "Surface Transportation Board", what := "include date, time, place, and subject matter in meeting notice", refs := [⟨UsLaw.Cfr.T49.«s1012.3», "a", some 0⟩], quote := "date, time, place, and subject" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1012.3», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "Surface Transportation Board", what := "include whether meeting is open to the public in notice", refs := [⟨UsLaw.Cfr.T49.«s1012.3», "a", some 0⟩], quote := "Whether it is open to the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1012.3», "b/3", some 4⟩, rules := [{ kind := .procedure, who := "Surface Transportation Board", what := "include closing explanation and attendee list with affiliations for closed meetings", refs := [⟨UsLaw.Cfr.T49.«s1012.3», "a", some 0⟩], quote := "If the meeting or any portion" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1012.3», "b/4", some 5⟩, rules := [{ kind := .procedure, who := "Surface Transportation Board", what := "post vote results and closing explanation within one working day", exc := ["Board finds information exempt under Act"], when := "within one working day after voting", refs := [⟨UsLaw.Cfr.T49.«s1012.3», "a", some 0⟩], quote := "statement of the vote or position" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1012.3», "b/5", some 6⟩, rules := [{ kind := .procedure, who := "Surface Transportation Board", what := "include name and telephone number of designated Board official in notice", refs := [⟨UsLaw.Cfr.T49.«s1012.3», "a", some 0⟩], quote := "name and telephone number of the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1012.3», "c", some 7⟩, rules := [{ kind := .duty, who := "Surface Transportation Board", what := "give public notice at least one week before scheduled meeting date", exc := ["provided in paragraph (d)"], refs := [⟨UsLaw.Cfr.T49.«s1012.3», "d", some 8⟩], quote := "public notice will be given at" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1012.3», "d", some 8⟩, rules := [{ kind := .power, who := "Board Members", what := "call meeting on short notice and post notice at earliest time", cond := ["majority determines by recorded vote business requires short notice"], refs := [⟨UsLaw.Cfr.T49.«s1012.3», "c", some 7⟩], quote := "meeting may be called on short" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1012.3», "e", some 9⟩, rules := [{ kind := .duty, who := "Surface Transportation Board", what := "post public notice of meeting scheduling changes at earliest practicable time", quote := "Changes in the scheduling of a" },
-        { kind := .power, who := "Board Members", what := "change agenda or open/closed status by recorded vote", cond := ["majority determines business requires change and no earlier announcement possible"], refs := [⟨UsLaw.Cfr.T49.«s1012.3», "e", some 9⟩], quote := "Changes in, or additions to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s1012_4 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1012.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1012.4», "a", some 0⟩, rules := [{ kind := .duty, who := "public", what := "participate as observers only; active participation prohibited", quote := "members of the public will be" },
-        { kind := .power, who := "presiding officer", what := "require person actively participating to leave meeting", refs := [⟨UsLaw.Cfr.T49.«s1012.4», "a", some 0⟩], quote := "may be required to leave the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1012.4», "b", some 1⟩, rules := [{ kind := .right, who := "public", what := "attend oral arguments", quote := "Oral arguments are always open to" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1012_5 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1012.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1012.5», "a", some 0⟩, rules := [{ kind := .duty, who := "Board", what := "make verbatim transcript, recording or minutes of closed meetings and retain", refs := [⟨UsLaw.Cfr.T49.«s1012.7», "d", some 3⟩], quote := "transcript, sound recording or minutes will" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1012.5», "b", some 1⟩, rules := [{ kind := .duty, who := "Board", what := "make closed meeting minutes, transcript or recording available free or for fee", exc := ["properly exempt from disclosure under Act"], quote := "Board will make available free of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1012.5», "c", some 2⟩, rules := [{ kind := .duty, who := "presiding officer", what := "cause statement regarding closed meeting details and Chief Counsel certification to be made", refs := [⟨UsLaw.Cfr.T49.«s1012.5», "c/1", some 3⟩, ⟨UsLaw.Cfr.T49.«s1012.5», "c/2", some 4⟩, ⟨UsLaw.Cfr.T49.«s1012.5», "c/3", some 5⟩, ⟨UsLaw.Cfr.T49.«s1012.5», "c/4", some 6⟩, ⟨UsLaw.Cfr.T49.«s1012.5», "c/5", some 7⟩], quote := "presiding officer shall cause to be" },
-        { kind := .duty, who := "Board", what := "retain statement regarding closed meeting details and Chief Counsel certification", refs := [⟨UsLaw.Cfr.T49.«s1012.5», "c/1", some 3⟩, ⟨UsLaw.Cfr.T49.«s1012.5», "c/2", some 4⟩, ⟨UsLaw.Cfr.T49.«s1012.5», "c/3", some 5⟩, ⟨UsLaw.Cfr.T49.«s1012.5», "c/4", some 6⟩, ⟨UsLaw.Cfr.T49.«s1012.5», "c/5", some 7⟩], quote := "Board shall retain, a statement setting" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1012.5», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1012.5», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1012.5», "c/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1012.5», "c/4", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1012.5», "c/5", some 7⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s1012_6 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1012.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1012.6», "a", some 0⟩, rules := [{ kind := .duty, who := "Board", what := "entertain petitions requesting opening or closing of meeting", quote := "" },
-        { kind := .procedure, who := "petitioner", what := "file petition for meeting of Board, Division, or committee", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1012.6», "b", some 1⟩, rules := [{ kind := .duty, who := "Board", what := "entertain interested person's petition to open closed meeting", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1012.6», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1012.6», "c/1", some 3⟩, rules := [{ kind := .permission, who := "Board", what := "entertain petition to close meeting", cond := ["subject involves accusing person of crime or censure"], refs := [⟨UsLaw.Cfr.T49.«s1012.6», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1012.6», "c/2", some 4⟩, rules := [{ kind := .permission, who := "Board", what := "entertain petition to close meeting", cond := ["subject discloses personal information causing privacy invasion"], refs := [⟨UsLaw.Cfr.T49.«s1012.6», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1012.6», "c/3", some 5⟩, rules := [{ kind := .permission, who := "Board", what := "entertain petition to close meeting", cond := ["subject discloses privileged trade secrets or financial info"], refs := [⟨UsLaw.Cfr.T49.«s1012.6», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1012.6», "c/4", some 6⟩, rules := [{ kind := .permission, who := "Board", what := "entertain petition to close meeting", cond := ["subject discloses specified law enforcement investigatory records"], refs := [⟨UsLaw.Cfr.T49.«s1012.6», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1012.6», "c/5", some 7⟩, rules := [{ kind := .permission, who := "Board", what := "entertain petition to close meeting", cond := ["subject discloses info risking significant securities speculation"], refs := [⟨UsLaw.Cfr.T49.«s1012.6», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1012.6», "d", some 8⟩, rules := [{ kind := .procedure, who := "Board", what := "dispose of petitions in advance of meeting date", quote := "" },
-        { kind := .permission, who := "Board", what := "dispose of petition as first order of business", cond := ["petition received under 3 working days prior"], quote := "" },
-        { kind := .procedure, who := "Board", what := "communicate decision orally through spokesperson to petitioner", cond := ["disposed of as first order of business"], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s1012_7 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1012.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1012.7», "a", some 0⟩, rules := [{ kind := .permission, who := "Board", what := "close meeting pursuant to this section", cond := ["majority of eligible Board Members vote to close"], refs := [⟨UsLaw.Cfr.T49.«s1012.7», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1012.7», "b", some 1⟩, rules := [{ kind := .permission, who := "Board", what := "take single vote closing 30-day series of meetings", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1012.7», "c", some 2⟩, rules := [{ kind := .duty, who := "Chief Counsel", what := "issue certification that meeting may properly be closed", refs := [⟨UsLaw.Cfr.T49.«s1012.7», "d", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1012.7», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1012.7», "d/1", some 4⟩, rules := [{ kind := .permission, who := "Board", what := "close meeting likely disclosing properly classified national defense matters", refs := [⟨UsLaw.Cfr.T49.«s1012.7», "d", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1012.7», "d/2", some 5⟩, rules := [{ kind := .permission, who := "Board", what := "close meeting likely relating solely to internal personnel rules", refs := [⟨UsLaw.Cfr.T49.«s1012.7», "d", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1012.7», "d/3", some 6⟩, rules := [{ kind := .permission, who := "Board", what := "close meeting likely disclosing statutory exempt matters without discretion", refs := [⟨UsLaw.Cfr.T49.«s1012.7», "d", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1012.7», "d/4", some 7⟩, rules := [{ kind := .permission, who := "Board", what := "close meeting likely disclosing privileged commercial or trade secrets", refs := [⟨UsLaw.Cfr.T49.«s1012.7», "d", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1012.7», "d/5", some 8⟩, rules := [{ kind := .permission, who := "Board", what := "close meeting likely involving crime accusation or formal censure", refs := [⟨UsLaw.Cfr.T49.«s1012.7», "d", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1012.7», "d/6", some 9⟩, rules := [{ kind := .permission, who := "Board", what := "close meeting likely disclosing unwarranted privacy invading personal info", refs := [⟨UsLaw.Cfr.T49.«s1012.7», "d", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1012.7», "d/7", some 10⟩, rules := [{ kind := .permission, who := "Board", what := "close meeting likely disclosing specified law enforcement investigatory records", refs := [⟨UsLaw.Cfr.T49.«s1012.7», "d", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1012.7», "d/8", some 11⟩, rules := [{ kind := .permission, who := "Board", what := "close meeting likely causing financial speculation or institutional instability", refs := [⟨UsLaw.Cfr.T49.«s1012.7», "d", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1012.7», "d/9", some 12⟩, rules := [{ kind := .permission, who := "Board", what := "close meeting likely frustrating implementation of proposed Board action", exc := ["action already public", "disclosure required by law prior"], refs := [⟨UsLaw.Cfr.T49.«s1012.7», "d", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1012.7», "d/10", some 13⟩, rules := [{ kind := .permission, who := "Board", what := "close meeting specifically concerning subpoena issuance", refs := [⟨UsLaw.Cfr.T49.«s1012.7», "d", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1012.7», "d/11", some 14⟩, rules := [{ kind := .permission, who := "Board", what := "close meeting specifically concerning civil action, proceeding, or arbitration", refs := [⟨UsLaw.Cfr.T49.«s1012.7», "d", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1012.7», "d/12", some 15⟩, rules := [{ kind := .permission, who := "Board", what := "close meeting specifically concerning formal adjudication or determination on record", refs := [⟨UsLaw.Cfr.T49.«s1012.7», "d", some 3⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s1013_1 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1013.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1013.1», "a", some 0⟩, rules := [{ kind := .procedure, who := "carrier", what := "establish independent voting trust before purchasing controlling block", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1013.1», "b", some 1⟩, rules := [{ kind := .duty, who := "trustee", what := "maintain complete independence from settlor in voting stock", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1013.1», "c", some 2⟩, rules := [{ kind := .prohibition, who := "trustee, settlor, affiliates", what := "have common officers, board members, or direct business arrangements", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1013.1», "d", some 3⟩, rules := [{ kind := .prohibition, who := "trustee", what := "use voting power creating dependence between settlor and carrier", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1013.1», "e", some 4⟩, rules := [{ kind := .right, who := "trustee", what := "receive cash dividends and turn them over to settlor", quote := "" },
-        { kind := .duty, who := "trustee", what := "receive and hold noncash dividends upon trust terms", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1013.1», "f", some 5⟩, rules := [{ kind := .duty, who := "settlor", what := "appoint successor trustee within 15 days of disqualification/resignation", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s1013_2 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1013.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1013.2», "a", some 0⟩, rules := [{ kind := .effect, who := "voting trust", what := "trust and trustee nomination are irrevocable during term", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1013.2», "b", some 1⟩, rules := [{ kind := .effect, who := "voting trust", what := "trust remains in effect until specified events occur", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1013.2», "c", some 2⟩, rules := [{ kind := .prohibition, who := "settlor", what := "control terminating events except by filing carrier control application", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1013.2», "d", some 3⟩, rules := [{ kind := .duty, who := "settlor", what := "include provisions ensuring termination avoids 49 U.S.C. 11323 violations", refs := [⟨UsLaw.Usc.T49.«s11323», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s1013_3 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1013.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1013.3», "a", some 0⟩, rules := [{ kind := .permission, who := "carrier", what := "submit copy of voting trust to Board for review", quote := "" },
-        { kind := .effect, who := "Board staff", what := "staff gives informal nonbinding opinion on control policy compliance", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1013.3», "b", some 1⟩, rules := [{ kind := .duty, who := "person establishing trust", what := "file copy of trust and modifying documents with Board", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1013.3», "c", some 2⟩, rules := [{ kind := .duty, who := "carrier filing Schedule 13D", what := "simultaneously file copy with Board along with supplements", refs := [⟨UsLaw.Cfr.T17.«s240.13d-1», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1013.3», "d", some 3⟩, rules := [{ kind := .penalty, who := "applicant", what := "deny control application for reporting failure", exc := ["failure unintentional", "denial substantially harms public interest and policy"], refs := [⟨UsLaw.Cfr.T49.«s1013.3», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s1013.3», "c", some 2⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s1014_101 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1014.101»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.101», "", none⟩, rules := [{ kind := .purpose, who := "agency", what := "effectuate statutory prohibition against discrimination on basis of handicap", refs := [⟨UsLaw.Usc.T29.«s794», "", none⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s1014_102 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1014.102»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.102», "", none⟩, rules := [{ kind := .other, who := "agency", what := "part applies to all agency conducted programs or activities", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s1014_103 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1014.103»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.103», "", none⟩, rules := [{ kind := .definition, who := "Assistant Attorney General", what := "Assistant Attorney General, Civil Rights Division, Department of Justice", quote := "" },
-        { kind := .definition, who := "Auxiliary aids", what := "services or devices enabling equal opportunity for impaired persons", quote := "" },
-        { kind := .definition, who := "Complete complaint", what := "written statement detailing alleged discriminatory action signed by complainant", quote := "" },
-        { kind := .definition, who := "Facility", what := "buildings, structures, equipment, roads, rolling stock, conveyances, or property", quote := "" },
-        { kind := .definition, who := "Handicapped person", what := "person having, recorded with, or regarded having substantial impairment", refs := [⟨UsLaw.Cfr.T49.«s1014.103», "1", some 0⟩, ⟨UsLaw.Cfr.T49.«s1014.103», "2", some 3⟩, ⟨UsLaw.Cfr.T49.«s1014.103», "3", some 4⟩, ⟨UsLaw.Cfr.T49.«s1014.103», "4", some 5⟩], quote := "" },
-        { kind := .definition, who := "Historic preservation programs", what := "agency programs having preservation of historic properties as primary", quote := "" },
-        { kind := .definition, who := "Historic properties", what := "properties listed or eligible for National Register or designated", quote := "" },
-        { kind := .definition, who := "Qualified handicapped person", what := "person eligible or capable of participation with essential requirements", refs := [⟨UsLaw.Cfr.T49.«s1014.140», "", none⟩], quote := "" },
-        { kind := .definition, who := "Section 504", what := "section 504 of Rehabilitation Act of 1973 as amended", refs := [⟨UsLaw.Usc.T29.«s794», "", none⟩], quote := "" },
-        { kind := .definition, who := "Substantial impairment", what := "significant loss of integrity, quality, or character from alteration", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.103», "1", some 0⟩, rules := [{ kind := .definition, who := "Physical or mental impairment", what := "physiological disorder or mental or psychological disorder specified", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.103», "1/i", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.103», "1/ii", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.103», "2", some 3⟩, rules := [{ kind := .definition, who := "Major life activities", what := "functions including caring for oneself, walking, seeing, and working", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.103», "3", some 4⟩, rules := [{ kind := .definition, who := "Has a record of such an impairment", what := "history of or misclassification as having limiting impairment", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.103», "4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.103», "4/i", some 6⟩, rules := [{ kind := .definition, who := "Is regarded as having an impairment", what := "having impairment not substantially limiting but treated as limiting", refs := [⟨UsLaw.Cfr.T49.«s1014.103», "4", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.103», "4/ii", some 7⟩, rules := [{ kind := .definition, who := "Is regarded as having an impairment", what := "having impairment limiting only due to others' attitudes", refs := [⟨UsLaw.Cfr.T49.«s1014.103», "4", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.103», "4/iii", some 8⟩, rules := [{ kind := .definition, who := "Is regarded as having an impairment", what := "having no impairment but treated by agency as impaired", refs := [⟨UsLaw.Cfr.T49.«s1014.103», "1", some 0⟩, ⟨UsLaw.Cfr.T49.«s1014.103», "4", some 5⟩], quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s1014_111 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1014.111»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.111», "", none⟩, rules := [{ kind := .duty, who := "agency", what := "make discrimination protection information available to interested persons", refs := [⟨UsLaw.Cfr.T49.«s1014.103», "", none⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s1014_130 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1014.130»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.130», "a", some 0⟩, rules := [{ kind := .prohibition, who := "agency", what := "exclude, deny benefits to, or discriminate against qualified handicapped", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.130», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.130», "b/1/i", some 3⟩, rules := [{ kind := .prohibition, who := "agency", what := "deny qualified handicapped person opportunity to participate or benefit", refs := [⟨UsLaw.Cfr.T49.«s1014.130», "b/1", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.130», "b/1/ii", some 4⟩, rules := [{ kind := .prohibition, who := "agency", what := "afford qualified handicapped person unequal opportunity to benefit", refs := [⟨UsLaw.Cfr.T49.«s1014.130», "b/1", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.130», "b/1/iii", some 5⟩, rules := [{ kind := .prohibition, who := "agency", what := "provide qualified handicapped person less effective aid or service", refs := [⟨UsLaw.Cfr.T49.«s1014.130», "b/1", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.130», "b/1/iv", some 6⟩, rules := [{ kind := .prohibition, who := "agency", what := "provide different or separate aid or services to handicapped", exc := ["necessary to provide equally effective aid or services"], refs := [⟨UsLaw.Cfr.T49.«s1014.130», "b/1", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.130», "b/1/v", some 7⟩, rules := [{ kind := .prohibition, who := "agency", what := "deny qualified handicapped person membership on planning/advisory boards", refs := [⟨UsLaw.Cfr.T49.«s1014.130», "b/1", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.130», "b/1/vi", some 8⟩, rules := [{ kind := .prohibition, who := "agency", what := "limit enjoyment of rights or privileges enjoyed by others", refs := [⟨UsLaw.Cfr.T49.«s1014.130», "b/1", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.130», "b/2", some 9⟩, rules := [{ kind := .prohibition, who := "agency", what := "deny participation in nonseparate programs despite separate programs", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.130», "b/3", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.130», "b/3/i", some 11⟩, rules := [{ kind := .prohibition, who := "agency", what := "utilize criteria or methods subjecting qualified handicapped to discrimination", refs := [⟨UsLaw.Cfr.T49.«s1014.130», "b/3", some 10⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.130», "b/3/ii", some 12⟩, rules := [{ kind := .prohibition, who := "agency", what := "utilize criteria or methods impairing program objectives for handicapped", refs := [⟨UsLaw.Cfr.T49.«s1014.130», "b/3", some 10⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.130», "b/4", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.130», "b/4/i", some 14⟩, rules := [{ kind := .prohibition, who := "agency", what := "select facility site having discriminatory or exclusionary effect", refs := [⟨UsLaw.Cfr.T49.«s1014.130», "b/4", some 13⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.130», "b/4/ii", some 15⟩, rules := [{ kind := .prohibition, who := "agency", what := "select facility site defeating program objectives for handicapped", refs := [⟨UsLaw.Cfr.T49.«s1014.130», "b/4", some 13⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.130», "b/5", some 16⟩, rules := [{ kind := .prohibition, who := "agency", what := "use discriminatory criteria in procurement contractor selection", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.130», "b/6", some 17⟩, rules := [{ kind := .prohibition, who := "agency", what := "administer licensing or certification program in discriminatory manner", quote := "" },
-        { kind := .exemption, who := "licensed or certified entities", what := "programs or activities of licensees/certified entities not covered", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.130», "c", some 18⟩, rules := [{ kind := .exemption, who := "agency", what := "excluding nonhandicapped or other class under limited statutory programs", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.130», "d", some 19⟩, rules := [{ kind := .duty, who := "agency", what := "administer programs in most integrated setting appropriate", quote := "" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s1014_140 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1014.140»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.140», "", none⟩, rules := [{ kind := .prohibition, who := "agency", what := "discriminate on basis of handicap in employment", quote := "" },
-        { kind := .effect, who := "agency", what := "29 CFR part 1613 procedures apply to federally conducted employment", refs := [⟨UsLaw.Usc.T29.«s791», "", none⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s1014_149 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1014.149»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.149», "", none⟩, rules := [{ kind := .prohibition, who := "agency", what := "discriminate against qualified handicapped person due to inaccessible facilities", exc := ["otherwise provided in § 1014.150"], refs := [⟨UsLaw.Cfr.T49.«s1014.150», "", none⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s1014_150 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1014.150»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.150», "a", some 0⟩, rules := [{ kind := .duty, who := "agency", what := "operate each program readily accessible to handicapped persons", quote := "shall operate each program or activity" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.150», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "agency", what := "make each existing facility accessible to handicapped persons", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.150», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "agency", what := "take action substantially impairing significant historic features", scope := "historic preservation programs", quote := "require the agency to take any action" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.150», "a/3", some 3⟩, rules := [{ kind := .exemption, who := "agency", what := "take action causing fundamental alteration or undue burdens", quote := "Require the agency to take any action" },
-        { kind := .duty, who := "agency", what := "prove compliance would cause alteration or undue burdens", cond := ["personnel believe alteration or burdens would occur"], refs := [⟨UsLaw.Cfr.T49.«s1014.150», "a", some 0⟩], quote := "has the burden of proving that compliance" },
-        { kind := .duty, who := "agency head or designee", what := "decide alteration or undue burdens with written reasons", quote := "decision that compliance would result in such" },
-        { kind := .duty, who := "agency", what := "take alternate action ensuring benefits and services", cond := ["action would result in alteration or burdens"], quote := "shall take any other action that would" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.150», "b", some 4⟩, rules := [{ kind := .permission, who := "agency", what := "comply through specified alternative accessibility methods", refs := [⟨UsLaw.Cfr.T49.«s1014.150», "", none⟩], quote := "may comply with the requirements of this" },
-        { kind := .exemption, who := "agency", what := "make structural changes where other methods are effective", refs := [⟨UsLaw.Cfr.T49.«s1014.150», "", none⟩], quote := "is not required to make structural changes" },
-        { kind := .duty, who := "agency", what := "meet Architectural Barriers Act standards when altering buildings", refs := [⟨UsLaw.Usc.T42.«s4151», "", none⟩], quote := "shall meet accessibility requirements to the extent" },
-        { kind := .duty, who := "agency", what := "prioritize methods offering programs in most integrated setting", refs := [⟨UsLaw.Cfr.T49.«s1014.150», "", none⟩], quote := "shall give priority to those methods that" },
-        { kind := .duty, who := "agency", what := "prioritize methods providing physical access in historic programs", scope := "historic preservation programs", refs := [⟨UsLaw.Cfr.T49.«s1014.150», "a", some 0⟩], quote := "shall give priority to methods that provide" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.150», "b/i", some 5⟩, rules := [{ kind := .effect, who := "audio-visual materials", what := "constitute alternative method of achieving program accessibility", refs := [⟨UsLaw.Cfr.T49.«s1014.150», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s1014.150», "a/3", some 3⟩], quote := "alternative methods of achieving program accessibility include—" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.150», "b/ii", some 6⟩, rules := [{ kind := .effect, who := "guide personnel", what := "constitute alternative method of achieving program accessibility", refs := [⟨UsLaw.Cfr.T49.«s1014.150», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s1014.150», "a/3", some 3⟩], quote := "Assigning persons to guide handicapped persons" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.150», "b/iii", some 7⟩, rules := [{ kind := .effect, who := "innovative methods", what := "constitute alternative method of achieving program accessibility", refs := [⟨UsLaw.Cfr.T49.«s1014.150», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s1014.150», "a/3", some 3⟩], quote := "Adopting other innovative methods." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.150», "c", some 8⟩, rules := [{ kind := .duty, who := "agency", what := "comply with section obligations by October 21 1986", exc := ["structural changes in facilities are undertaken"], when := "by October 21, 1986", refs := [⟨UsLaw.Cfr.T49.«s1014.150», "", none⟩], quote := "shall comply with the obligations established under" },
-        { kind := .duty, who := "agency", what := "complete structural changes as expeditiously as possible", when := "by August 22, 1989", quote := "such changes shall be made by August" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.150», "d", some 9⟩, rules := [{ kind := .duty, who := "agency", what := "develop transition plan setting forth steps for changes", cond := ["structural changes to facilities will be undertaken"], when := "by February 23, 1987", quote := "shall develop, by February 23, 1987" },
-        { kind := .duty, who := "agency", what := "provide opportunity for interested persons to submit comments", quote := "shall provide an opportunity to interested persons" },
-        { kind := .duty, who := "agency", what := "make copy of transition plan available for inspection", quote := "copy of the transition plan shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.150», "d/1", some 10⟩, rules := [{ kind := .duty, who := "transition plan", what := "identify physical obstacles limiting program accessibility", quote := "Identify physical obstacles in the agency's facilities" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.150», "d/2", some 11⟩, rules := [{ kind := .duty, who := "transition plan", what := "describe methods used to make facilities accessible", quote := "Describe in detail the methods that will" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.150», "d/3", some 12⟩, rules := [{ kind := .duty, who := "transition plan", what := "specify compliance schedule and annual steps if multiannual", refs := [⟨UsLaw.Cfr.T49.«s1014.150», "", none⟩], quote := "Specify the schedule for taking the steps" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.150», "d/4", some 13⟩, rules := [{ kind := .duty, who := "transition plan", what := "indicate official responsible for implementation of plan", quote := "Indicate the official responsible for implementation of" }] }],
+noncomputable def c_s571_225 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s571.225»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s571.225», "", none⟩, rules := [{ kind := .purpose, who := "NHTSA", what := "establish child restraint anchorage system requirements", quote := "establishes requirements for child restraint anchorage" },
+        { kind := .duty, who := "passenger cars, light trucks, multipurpose passenger vehicles, buses", what := "comply with standard No. 225", exc := ["walk-in van-type vehicles", "postal vehicles", "shuttle buses", "funeral coaches"], quote := "applies to passenger cars; to trucks" },
+        { kind := .exemption, who := "walk-in van-type vehicles, postal vehicles, shuttle buses, funeral coaches", what := "exempt from child restraint anchorage system standard", quote := "standard does not apply to walk-in" },
+        { kind := .definition, who := "Child restraint anchorage", what := "vehicle component transferring child restraint loads to vehicle structure", quote := "Child restraint anchorage means any vehicle" },
+        { kind := .definition, who := "Child restraint anchorage system", what := "vehicle system attaching child restraint at designated seating position", refs := [⟨UsLaw.Cfr.T49.«s571.225», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s571.225», "b", some 1⟩], quote := "Child restraint anchorage system means a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.225», "a", some 0⟩, rules := [{ kind := .definition, who := "Child restraint anchorage system", what := "includes two lower anchorages meeting S9", quote := "Two lower anchorages meeting the requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.225», "b", some 1⟩, rules := [{ kind := .definition, who := "Child restraint anchorage system", what := "includes a tether anchorage meeting S6", quote := "A tether anchorage meeting the requirements" },
+        { kind := .definition, who := "Child restraint fixture (CRF)", what := "fixture depicted in Figures 1 and 2", quote := "Child restraint fixture (CRF) means the" },
+        { kind := .definition, who := "Funeral coach", what := "vehicle with only front seats designed exclusively for casket", quote := "Funeral coach means a vehicle that contains" },
+        { kind := .definition, who := "Rear designated seating position", what := "designated seating position rearward of front seats", refs := [⟨UsLaw.Cfr.T49.«s571.3», "", none⟩], quote := "Rear designated seating position means any" },
+        { kind := .definition, who := "Seat bight", what := "area close to intersection of seat cushion and back", quote := "Seat bight means the area close" },
+        { kind := .definition, who := "SFAD 1", what := "Static Force Application Device 1 shown in Figures 12-16", quote := "SFAD 1 means Static Force Application" },
+        { kind := .definition, who := "SFAD 2", what := "Static Force Application Device 2 shown in Figures 17-18", quote := "SFAD 2 means Static Force Application" },
+        { kind := .definition, who := "Shuttle bus", what := "bus with only one row forward-facing rearward of front", quote := "Shuttle bus means a bus with only" },
+        { kind := .definition, who := "Tether anchorage", what := "user-ready permanently installed vehicle system accepting tether hook", quote := "Tether anchorage means a user-ready, permanently" },
+        { kind := .definition, who := "Tether strap", what := "strap secured to child restraint rigid seat back structure", quote := "Tether strap means a strap that is" },
+        { kind := .definition, who := "Tether hook", what := "device illustrated in Figure 11 of § 571.213", refs := [⟨UsLaw.Cfr.T49.«s571.213», "", none⟩], quote := "Tether hook means a device, illustrated" },
+        { kind := .duty, who := "vehicle manufacturer", what := "comply with configuration, location, marking and strength requirements", when := "manufactured on or after September 1, 1999", quote := "shall comply with the configuration, location" },
+        { kind := .duty, who := "vehicle seller", what := "deliver vehicle with written instructions in English", quote := "delivered with written information, in English" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.225», "b/1", some 2⟩, rules := [{ kind := .duty, who := "vehicle manufacturer", what := "equip child restraint anchorage system at ≥2 forward-facing rear positions", cond := ["vehicle has ≥3 forward-facing rear seating positions"], quote := "equipped with a child restraint anchorage system" },
+        { kind := .duty, who := "vehicle manufacturer", what := "install anchorage system at second row forward-facing position", cond := ["vehicle has ≥3 rows and forward-facing position available"], quote := "installed at a forward-facing seating position" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.225», "b/2", some 3⟩, rules := [{ kind := .duty, who := "vehicle manufacturer", what := "equip tether anchorage at third forward-facing rear designated seating position", cond := ["vehicle has ≥3 forward-facing rear seating positions"], quote := "equipped with a tether anchorage conforming" },
+        { kind := .duty, who := "vehicle manufacturer", what := "equip child restraint anchorage system at each forward-facing rear position", cond := ["vehicle has ≤2 forward-facing rear seating positions"], quote := "equipped with a child restraint anchorage system" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.225», "c", some 5⟩, rules := [{ kind := .duty, who := "vehicle manufacturer", what := "equip tether anchorage at each forward-facing front passenger position", cond := ["vehicle lacks forward-facing rear seating positions"], quote := "equipped with a tether anchorage conforming" },
+        { kind := .effect, who := "movable forward-facing rear designated seating position", what := "deemed forward-facing non-outboard designated seating position", quote := "considered as having a forward-facing non-outboard" },
+        { kind := .duty, who := "vehicle manufacturer", what := "equip movable seat with tether anchorage or child restraint anchorage system", cond := ["vehicle lacks another equipped forward-facing non-outboard position"], quote := "movable seat must be equipped with" },
+        { kind := .duty, who := "vehicle owner", what := "keep tether and lower anchorages available for use at all times", exc := ["seat removed or converted to alternate use"], quote := "available for use at all times" },
+        { kind := .exemption, who := "convertibles and school buses", what := "excluded from tether anchorage requirements", when := "manufactured before September 1, 2031", quote := "Convertibles and school buses are excluded" },
+        { kind := .permission, who := "vehicle manufacturer", what := "equip built-in child restraint system instead of tether or anchorage system", when := "manufactured before September 1, 2031", refs := [⟨UsLaw.Cfr.T49.«s571.213», "", none⟩, ⟨UsLaw.Cfr.T49.«s571.213b», "", none⟩], quote := "equipped with a built-in child restraint" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.225», "c/1", some 6⟩, rules := [{ kind := .duty, who := "vehicle manufacturer", what := "install child restraint anchorage system at front passenger designated seating position", cond := ["no rear seating position and no front air bag per part 555"], when := "manufactured before September 1, 2031", quote := "child restraint anchorage system installed at" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.225», "c/2", some 7⟩, rules := [{ kind := .duty, who := "vehicle manufacturer", what := "install child restraint anchorage system at front passenger position", cond := ["meets S4.5.4.1(b) of § 571.208 and no front air bag per part 555"], when := "manufactured before September 1, 2031", quote := "child restraint anchorage system installed at a front" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.225», "d", some 8⟩, rules := [{ kind := .prohibition, who := "vehicle manufacturer", what := "install child restraint anchorage system at front designated seating position", cond := ["vehicle lacks air bag on-off switch meeting S4.5.4"], quote := "shall not have any child restraint" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.225», "e", some 9⟩, rules := [{ kind := .exemption, who := "vehicle manufacturer", what := "position excluded from child restraint anchorage system requirement", cond := ["transmission or suspension components prevent location within S9.2 zone"], quote := "excluded from the requirement to provide" },
+        { kind := .duty, who := "vehicle manufacturer", what := "provide tether anchorage at front passenger designated seating position", cond := ["rear position excluded due to transmission or suspension interference"], quote := "must have a tether anchorage at" },
+        { kind := .exemption, who := "school buses", what := "excluded from requirements to be equipped with tether anchorages", when := "manufactured on or after September 1, 2031", quote := "School buses are excluded from the" },
+        { kind := .permission, who := "vehicle manufacturer", what := "equip built-in child restraint system instead of required anchorage system", when := "manufactured on or after September 1, 2031", refs := [⟨UsLaw.Cfr.T49.«s571.213b», "", none⟩], quote := "equipped with a built-in child restraint" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.225», "e/1", some 10⟩, rules := [{ kind := .duty, who := "vehicle manufacturer", what := "install child restraint anchorage system at front passenger seating position", cond := ["no rear seating position and no front air bag under part 555"], when := "manufactured on or after September 1, 2031", quote := "child restraint anchorage system installed at" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.225», "e/2", some 11⟩, rules := [{ kind := .duty, who := "vehicle manufacturer", what := "install child restraint anchorage system at front passenger seating position", cond := ["rear seats meet § 571.208 S4.5.4.1(b) and no front air bag"], when := "manufactured on or after September 1, 2031", quote := "child restraint anchorage system installed at" },
+        { kind := .prohibition, who := "vehicle manufacturer", what := "install child restraint anchorage system at front designated seating position", cond := ["vehicle lacks air bag on-off switch meeting § 571.208 S4.5.4"], quote := "shall not have any child restraint" },
+        { kind := .duty, who := "vehicle manufacturer", what := "meet tether anchorage configuration, accessibility, tool-free readiness, and exhaust sealing", quote := "Each tether anchorage shall: (a) Permit" },
+        { kind := .duty, who := "vehicle manufacturer", what := "meet tether anchorage rigid bar, tool-free accessibility, readiness, and sealing", exc := ["buses ≤10,000 lb GVWR or using routing device per S6.2.1.2"], quote := "Consist of a rigid bar of any" },
+        { kind := .duty, who := "vehicle manufacturer", what := "locate tether hook attachment part within shaded zone of figures 3-7", exc := ["exception under S6.2.1.2 applies"], quote := "located within the shaded zone shown" },
+        { kind := .permission, who := "vehicle manufacturer", what := "locate tether anchorage attachment part outside shaded zone", cond := ["meets S6.2.1.2(a) and routing device meets S6.2.1.2(b)"], quote := "at the manufacturer's option (with said" },
+        { kind := .procedure, who := "tester", what := "measure flexible or deployable routing device location using SFAD 2", amt := "55 N to 65 N", quote := "measurement of the location of the flexible" },
+        { kind := .duty, who := "vehicle manufacturer", what := "locate tether hook attachment part within shaded zone of figures 3-7", exc := ["exception under S6.2.2.2 applies"], quote := "located within the shaded zone shown in" },
+        { kind := .duty, who := "vehicle manufacturer", what := "locate tether hook attachment part outside 325 mm sphere around R-point", cond := ["vehicle has adjustable, removable, or no head restraints"], exc := ["exception under S6.2.2.2 applies"], quote := "located outside the zone created by" },
+        { kind := .permission, who := "vehicle manufacturer", what := "locate tether hook attachment part outside shaded zone", cond := ["meets S6.2.2.2(a) and routing device meets S6.2.2.2(b)"], quote := "manufacturer's option (with said option selected" },
+        { kind := .procedure, who := "tester", what := "measure flexible or deployable routing device location using SFAD 2", amt := "55 N to 65 N", quote := "measurement of the location of the flexible or deployable" },
+        { kind := .duty, who := "tether anchorage", what := "withstand S8 test without completely separating from vehicle seat or structure", quote := "must not separate completely from the vehicle" },
+        { kind := .power, who := "NHTSA", what := "apply test force simultaneously to multiple tether anchorages on seat assembly", exc := ["midpoints of adjacent positions are <400 mm apart"], amt := "≥400 mm", quote := "agency's option, be applied simultaneously" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.225», "e/2/i", some 12⟩, rules := [{ kind := .procedure, who := "tester", what := "determine midpoint of seating position for simultaneous testing", quote := "midpoint of the seating position lies in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.225», "e/2/ii", some 13⟩, rules := [{ kind := .procedure, who := "tester", what := "measure distance between vertical longitudinal planes passing through seating position midpoints", quote := "Measure the distance between the vertical longitudinal" },
+        { kind := .prohibition, who := "tester", what := "test tether anchorage with lower anchorages previously tested under this standard", quote := "will not be tested with the lower" },
+        { kind := .duty, who := "vehicle manufacturer", what := "permanently mark tether anchorage with figure 25 pictogram ≥20 mm high", quote := "permanent marking that: (1) Consists of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.225», "e/3", some 15⟩, rules := [{ kind := .duty, who := "vehicle manufacturer", what := "locate marking nearest edge ≤100 mm from tether anchorage bar", amt := "≤100 mm", quote := "nearest edge of the marking shall be" },
+        { kind := .prohibition, who := "vehicle manufacturer", what := "locate other occupant item attachment nearer to marking than tether anchorage", quote := "No other attachment feature to secure occupant" },
+        { kind := .permission, who := "vehicle manufacturer", what := "cover tether anchorage bar with tool-free removable cap or cover", cond := ["cap or cover permanently labeled with S6.4(a)(1) marking"], quote := "covered by a cap or cover that" },
+        { kind := .duty, who := "vehicle manufacturer", what := "permanently mark cargo cover with symbol for each accessible tether anchorage", cond := ["cargo cover must be moved or removed to access"], quote := "cargo cover must be permanently marked" },
+        { kind := .procedure, who := "tester", what := "adjust seats full rearward, downward, and upright for tether anchorage testing", quote := "adjusted to their full rearward and full" },
+        { kind := .procedure, who := "tester", what := "adjust head restraints per manufacturer instructions or to any position", quote := "adjusted in accordance with the manufacturer's" },
+        { kind := .procedure, who := "tester", what := "apply pull force increasing to 15,000 N over 24-30 seconds", amt := "15,000 N", quote := "Increase the pull force as linearly as" },
+        { kind := .duty, who := "lower anchorages", what := "consist of two straight horizontal transverse bars 6 mm ±.1 mm diameter", amt := "6 mm ±.1 mm", quote := "lower anchorages shall consist of two bars" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.225», "e/3/i", some 16⟩, rules := [{ kind := .duty, who := "lower anchorages", what := "have length of not less than 25 mm", amt := "≥25 mm", quote := "Not less than 25 mm in length" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.225», "e/3/ii", some 17⟩, rules := [{ kind := .duty, who := "lower anchorages", what := "have length not exceeding 60 mm between supports or structural members", amt := "≤60 mm", quote := "not more than 60 mm in length" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.225», "e/3/d", some 18⟩, rules := [{ kind := .prohibition, who := "lower anchorages", what := "be capable of being stowable or foldable", quote := "must not be capable of being stowable" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.225», "f", some 20⟩, rules := [{ kind := .duty, who := "lower anchorages", what := "be removable from vehicle only by use of a tool", quote := "only be removed by use of a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.225», "g", some 21⟩, rules := [{ kind := .duty, who := "lower anchorages", what := "deform not more than 5 mm when subjected to 100 N force", amt := "≤5 mm, 100 N", quote := "will not deform more than 5 mm" },
+        { kind := .duty, who := "lower anchorages", what := "align CRF bottom surface within pitch 15°±10°, roll 0°±5°, yaw 0°±10°", quote := "bottom surface shall have attitude angles within" },
+        { kind := .duty, who := "lower anchorages", what := "locate bar ≤70 mm behind CRF point Z and ≥120 mm behind SgRP", amt := "≤70 mm, ≥120 mm", quote := "Not more than 70 mm behind" },
+        { kind := .procedure, who := "tester", what := "place adjustable seats full rearward, downward, and back in nominal position", quote := "Place adjustable seat backs in the manufacturer's" },
+        { kind := .duty, who := "lower anchorages", what := "measure anchorage depth ≤25 mm using anchorage depth tool per S11(c)", amt := "≤25 mm", quote := "measures an anchorage depth of 25 mm" },
+        { kind := .duty, who := "lower anchorages", what := "measure clearance angle ≥54 degrees using clearance angle tool per S11(b)", amt := "≥54 degrees", quote := "measures a clearance angle of at least" },
+        { kind := .duty, who := "vehicle manufacturer", what := "design vehicle so CRF can attach to lower anchorages of each system", quote := "designed such that the CRF can be" },
+        { kind := .duty, who := "lower anchorages", what := "limit SFAD 2 horizontal displacement to ≤175 mm forward and ≤150 mm lateral", amt := "≤175 mm, ≤150 mm", quote := "not allow point X on SFAD 2" },
+        { kind := .power, who := "NHTSA", what := "test lower anchorages of multiple seating positions simultaneously", exc := ["midpoints of adjacent positions are <400 mm apart"], amt := "≥400 mm", quote := "lower anchorages may, at the agency's" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.225», "g/1", some 22⟩, rules := [{ kind := .procedure, who := "tester", what := "determine midpoint of seating position for lower anchorage simultaneous testing", quote := "midpoint of the seating position lies in the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.225», "g/2", some 23⟩, rules := [{ kind := .procedure, who := "tester", what := "measure distance between vertical longitudinal planes passing through adjacent seating midpoints", quote := "Measure the distance between the vertical longitudinal planes" },
+        { kind := .prohibition, who := "tester", what := "test lower anchorages previously tested under this standard", quote := "will not be tested if one or both" },
+        { kind := .duty, who := "vehicle manufacturer", what := "permanently mark circle ≥13 mm diameter for each lower anchorage bar", cond := ["S9.5.1(b) visibility requirement is not met"], amt := "≥13 mm", quote := "permanently marked with a circle: (1) That" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.225», "g/3", some 24⟩, rules := [{ kind := .duty, who := "vehicle manufacturer", what := "locate lower anchorage marking circle center per specified seat dimensions", quote := "located such that its center is on" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.225», "g/4", some 25⟩, rules := [{ kind := .permission, who := "vehicle manufacturer", what := "place lower anchorage marking circle on a tag", quote := "circle may be on a tag" },
+        { kind := .duty, who := "vehicle manufacturer", what := "configure vehicle so each bar or permanently attached guide device is visible", cond := ["S9.5.1(a) marking circle is not used"], quote := "configured such that the following is visible" },
+        { kind := .duty, who := "vehicle manufacturer", what := "permanently mark lower anchorages with figure 24 symbol ≥13 mm diameter", amt := "≥13 mm", quote := "permanently marked with a symbol that" },
+        { kind := .permission, who := "vehicle manufacturer", what := "cover lower anchorage bars with removable cap permanently marked with pictogram", quote := "covered by a removable cap or cover" },
+        { kind := .procedure, who := "tester", what := "adjust seats full rearward, downward, and back upright for S11 testing", quote := "Adjust vehicle seats to their full rearward" },
+        { kind := .procedure, who := "tester", what := "test lower anchorages with forward force up to 11,000 N", amt := "11,000 N", quote := "full force application of 11,000 N" },
+        { kind := .procedure, who := "tester", what := "test lower anchorages with lateral force up to 5,000 N", amt := "5,000 N", quote := "full force application of 5,000 N" },
+        { kind := .procedure, who := "tester", what := "measure clearance angle applying 67 N vertical force to tool", amt := "67 N", quote := "apply a vertical force of 67 N" },
+        { kind := .procedure, who := "tester", what := "measure anchorage depth using depth tool per S11(c) procedure", quote := "measure the anchorage depth, subtract 30 degrees" },
+        { kind := .duty, who := "vehicle manufacturer", what := "provide written instructions indicating equipped seating positions, markings, and tether attachment", quote := "Written instructions shall: (a) Indicate which" },
+        { kind := .duty, who := "vehicle manufacturer", what := "provide written instructions meeting S12.2 content and specified terminology", quote := "Written instructions shall: (a) Indicate which seating" },
+        { kind := .duty, who := "vehicle manufacturer", what := "provide certification information on child restraint anchorage usability upon OVSC request", when := "during production years ending August 31, 2029, and 2030", quote := "provide information identifying the vehicles (by make" },
+        { kind := .effect, who := "vehicle manufacturer", what := "designation of a vehicle as a certified vehicle is irrevocable", quote := "designation of a vehicle as a certified" },
+        { kind := .duty, who := "vehicle manufacturer", what := "certify ≥20% of production to updated usability requirements", when := "September 1, 2028 through August 31, 2029", amt := "≥20%", quote := "not less than 20 percent of" },
+        { kind := .duty, who := "vehicle manufacturer", what := "certify ≥50% of production to updated usability requirements", when := "September 1, 2029 through August 31, 2030", amt := "≥50%", quote := "not less than 50 percent of" },
+        { kind := .duty, who := "vehicle manufacturer", what := "certify 100% of production to updated usability requirements", when := "on or after September 1, 2030", amt := "100%", quote := "not less than 100 percent of" },
+        { kind := .effect, who := "imported vehicle produced by multiple manufacturers", what := "attributed to importer for production calculations", quote := "imported shall be attributed to the importer" },
+        { kind := .effect, who := "domestic vehicle produced by multiple manufacturers", what := "attributed to marketing manufacturer for production calculations", quote := "attributed to the manufacturer which markets the" },
+        { kind := .effect, who := "vehicle produced by multiple manufacturers", what := "attributed per express written contract reported to NHTSA", quote := "attributed to any one of the vehicle's" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17, some 18, some 20, some 21, some 22, some 23, some 24, some 25] }
+
+noncomputable def c_s571_226 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s571.226»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s571.226», "", none⟩, rules := [{ kind := .purpose, who := "ejection mitigation systems", what := "reduce likelihood of occupant ejection through side windows", quote := "This standard establishes requirements for ejection" },
+        { kind := .effect, who := "this standard", what := "applies to passenger cars, MPVs, trucks, buses under 4,536 kg", exc := ["walk-in vans, modified roofs, convertibles, doorless", "partition-equipped law/correc/taxi/limo by multiple/altered"], quote := "This standard applies to passenger cars" },
+        { kind := .definition, who := "ejection impactor", what := "device specified in S7.1 that strikes countermeasure", quote := "Ejection impactor means a device specified" },
+        { kind := .definition, who := "ejection impactor targeting point", what := "intersection of y-axis and outer surface of headform", quote := "Ejection impactor targeting point means the intersection" },
+        { kind := .definition, who := "ejection mitigation countermeasure", what := "vehicle-integrated non-seat-belt device reducing side window ejection", quote := "Ejection mitigation countermeasure means a device" },
+        { kind := .definition, who := "ejection propulsion mechanism", what := "device capable of propelling and constraining ejection impactor", quote := "Ejection propulsion mechanism means a device" },
+        { kind := .definition, who := "limited-line manufacturer", what := "manufacturer selling three or fewer carlines in US", refs := [⟨UsLaw.Cfr.T49.«s583.4», "", none⟩], quote := "Limited-line manufacturer means a manufacturer that" },
+        { kind := .definition, who := "modified roof", what := "replacement or added roof over occupant compartment", quote := "Modified roof means the replacement roof" },
+        { kind := .definition, who := "movable window", what := "daylight opening glazing designed to move while in motion", quote := "Movable window means a daylight opening" },
+        { kind := .definition, who := "side daylight opening", what := "locus of points where horizontal line is tangent", quote := "Side daylight opening means, other than" },
+        { kind := .definition, who := "small manufacturer", what := "original vehicle manufacturer producing fewer than 5,000 vehicles annually", quote := "Small manufacturer means an original vehicle" },
+        { kind := .definition, who := "target", what := "x-z plane projection of ejection headform face", quote := "Target means the x-z plane projection" },
+        { kind := .definition, who := "walk-in van", what := "special delivery vehicle with driver seat and sliding door", quote := "Walk-in van means a special cargo/mail" },
+        { kind := .definition, who := "zero displacement plane", what := "vertical plane tangent to headform touching inside glazing", quote := "Zero displacement plane means, a vertical" },
+        { kind := .duty, who := "each manufacturer", what := "meet S4.2 requirements for specified percentage of vehicle production", exc := ["S4.1.3 applies"], when := "manufactured September 1, 2013 to August 31, 2017", quote := "a percentage of each manufacturer's vehicle" },
+        { kind := .permission, who := "manufacturer", what := "certify non-phase-in vehicles as meeting standard requirements", quote := "Vehicles that are not subject to the" },
+        { kind := .duty, who := "each vehicle manufacturer", what := "ensure each vehicle meets S4.2 without advanced credits", exc := ["S4.1.3 applies"], when := "manufactured on or after September 1, 2017", quote := "each vehicle manufactured on or after September" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.226», "a", some 0⟩, rules := [{ kind := .exemption, who := "vehicles of small or limited-line manufacturers", what := "exempt from S4.1.1 phase-in requirements", refs := [⟨UsLaw.Cfr.T49.«s571.226», "", none⟩], quote := "Vehicles produced by a small manufacturer" },
+        { kind := .duty, who := "small or limited-line manufacturers", what := "ensure vehicles comply with S4.1.2", refs := [⟨UsLaw.Cfr.T49.«s571.226», "", none⟩], quote := "but are subject to S4.1.2." }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.226», "b", some 1⟩, rules := [{ kind := .exemption, who := "altered or multi-stage vehicles", what := "exempt from S4.2 requirements", when := "altered or manufactured before September 1, 2018", refs := [⟨UsLaw.Cfr.T49.«s567.7», "", none⟩, ⟨UsLaw.Cfr.T49.«s571.226», "", none⟩], quote := "Vehicles that are altered (within the meaning" },
+        { kind := .duty, who := "manufacturers of altered or multi-stage vehicles", what := "meet S4.2 requirements", when := "altered or manufactured on or after September 1, 2018", refs := [⟨UsLaw.Cfr.T49.«s571.226», "", none⟩], quote := "must meet the requirements of S4.2." },
+        { kind := .duty, who := "vehicle", what := "headform outboard surface must not displace over 100 mm", quote := "most outboard surface of the ejection headform" },
+        { kind := .prohibition, who := "vehicle", what := "must not use movable glazing as sole displacement compliance means", refs := [⟨UsLaw.Cfr.T49.«s571.226», "b", some 1⟩], quote := "No vehicle shall use movable glazing" },
+        { kind := .duty, who := "vehicle with rollover deployable countermeasure", what := "deploy countermeasure for opening being tested according to S5", quote := "must deploy the countermeasure for the side" },
+        { kind := .exemption, who := "side daylight opening", what := "impact test of S4.2.1 is not performed", cond := ["opening contains no target locations"], refs := [⟨UsLaw.Cfr.T49.«s571.226», "b", some 1⟩], quote := "the impact test of S4.2.1 is" },
+        { kind := .duty, who := "vehicle with rollover deployable countermeasure", what := "have monitoring system with readiness indicator visible to driver", refs := [⟨UsLaw.Cfr.T49.«s571.208», "", none⟩, ⟨UsLaw.Cfr.T49.«s571.226», "", none⟩], quote := "must have a monitoring system with a" },
+        { kind := .duty, who := "vehicle manufacturer", what := "include monitored elements list in written information under S4.2.3", refs := [⟨UsLaw.Cfr.T49.«s571.226», "b", some 1⟩], quote := "A list of the elements of the" },
+        { kind := .duty, who := "vehicle manufacturer", what := "describe rollover deployable countermeasure in owner manual or written info", quote := "must be described as such in the" },
+        { kind := .duty, who := "vehicle manufacturer", what := "include telltale discussion, monitored elements list, and instructions", refs := [⟨UsLaw.Cfr.T49.«s571.226», "b", some 1⟩], quote := "must include in written information a discussion" },
+        { kind := .duty, who := "vehicle manufacturer", what := "provide agency upon request sensor system discussion and algorithm info", quote := "vehicle manufacturer must make available to the" },
+        { kind := .procedure, who := "tester", what := "identify targets, zero displacement plane, pre-break glazing, test impact", refs := [⟨UsLaw.Cfr.T49.«s571.226», "b", some 1⟩], quote := "Demonstrate compliance with S4.2 of this" },
+        { kind := .procedure, who := "tester", what := "determine offset-line by projecting laterally and moving points 25±2 mm", quote := "Determine the location of an offset-line within" },
+        { kind := .procedure, who := "tester", what := "determine rearward edge of offset line by transverse vertical plane", refs := [⟨UsLaw.Cfr.T49.«s571.226», "b/1", some 2⟩, ⟨UsLaw.Cfr.T49.«s571.226», "b/2", some 3⟩], quote := "defines the rearward edge of the offset" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.226», "b/1", some 2⟩, rules := [{ kind := .effect, who := "vehicle with fewer than 3 rows", what := "rearward limit is 1,400 mm behind rearmost SgRP", amt := "1,400 mm", scope := "seats fixed forward-facing", quote := "For a vehicle with fewer than 3" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.226», "b/2", some 3⟩, rules := [{ kind := .effect, who := "vehicle with 3 or more rows", what := "rearward limit is 600 mm behind 3rd row SgRP", amt := "600 mm", scope := "seats fixed forward-facing", quote := "For a vehicle with 3 or more" },
+        { kind := .procedure, who := "tester", what := "determine rearmost limit for non-forward facing seats", amt := "1,400 mm; 600 mm", quote := "determine the location of a vertical transverse" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.226», "c", some 7⟩, rules := [{ kind := .effect, who := "vehicle with partition or bulkhead", what := "vertical plane 25 mm forward of partition defines rearward edge", cond := ["no designated seating positions behind partition", "plane is forward of S5.2.1.2 plane"], amt := "25 mm", refs := [⟨UsLaw.Cfr.T49.«s571.226», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s571.226», "b/1", some 2⟩, ⟨UsLaw.Cfr.T49.«s571.226», "b/2", some 3⟩], quote := "vertical transverse vehicle plane 25 mm forward" },
+        { kind := .procedure, who := "tester", what := "align target axes within ±1 degree and point y outboard", quote := "aligned within ±1 degree of the vehicle" },
+        { kind := .procedure, who := "tester", what := "place targets tangent within ±2 mm of offset-line at 2-3 points", quote := "Place targets at any location inside the" },
+        { kind := .procedure, who := "tester", what := "divide side daylight opening into four quadrants through geometric center", quote := "Divide the side daylight opening into four" },
+        { kind := .effect, who := "side daylight opening forward of B-pillar", what := "primary quadrants are forward-lower and rearward-upper", quote := "the primary quadrants are the forward-lower and" },
+        { kind := .effect, who := "side daylight opening rearward of B-pillar", what := "primary quadrants are forward-upper and rearward-lower", quote := "the primary quadrants are the forward-upper and" },
+        { kind := .procedure, who := "tester", what := "select primary target for each primary quadrant", quote := "primary target for that quadrant is the" },
+        { kind := .procedure, who := "tester", what := "place two secondary targets for front window opening", quote := "place one secondary target center rearward of" },
+        { kind := .procedure, who := "tester", what := "place two secondary targets for rear window opening", quote := "place one secondary target center rearward of" },
+        { kind := .procedure, who := "tester", what := "eliminate targets per Table 1 priority", cond := ["target z axes distance < 135 mm", "target x axes distance < 170 mm"], amt := "135 mm, 170 mm", quote := "eliminate the targets in the order of" },
+        { kind := .procedure, who := "tester", what := "reconstitute target bisecting remaining two targets", cond := ["only two targets remain", "distance between centers >= 360 mm"], amt := "360 mm", refs := [⟨UsLaw.Cfr.T49.«s571.226», "c", some 7⟩], quote := "place a target such that its center" },
+        { kind := .procedure, who := "tester", what := "reorient target by 90 degrees about y axis and repeat", cond := ["fewer than four targets remain in opening"], quote := "Reorient the target by rotating it 90" },
+        { kind := .procedure, who := "tester", what := "reorient target in 5 degree increments about y axis", cond := ["no targets remain after S5.2.5.2"], refs := [⟨UsLaw.Cfr.T49.«s571.226», "c", some 7⟩], quote := "reorient the target by rotating it in" },
+        { kind := .procedure, who := "tester", what := "determine zero displacement plane by advancing impactor until 20 N contact", amt := "20 N", refs := [⟨UsLaw.Cfr.T49.«s571.226», "c", some 7⟩], quote := "contact is made with the interior of" },
+        { kind := .procedure, who := "vehicle manufacturer", what := "remove, fully retract, or pre-break glazing prior to testing", refs := [⟨UsLaw.Cfr.T49.«s571.226», "c", some 7⟩, ⟨UsLaw.Cfr.T49.«s571.226», "d", some 8⟩, ⟨UsLaw.Cfr.T49.«s571.226», "e", some 9⟩], quote := "glazing covering the target location must be" },
+        { kind := .procedure, who := "tester", what := "mark horizontal and vertical 75±2 mm grids on glazing surfaces", amt := "75±2 mm, 37.5±2 mm", refs := [⟨UsLaw.Cfr.T49.«s571.226», "c", some 7⟩], quote := "Mark the outside surface of the window" },
+        { kind := .procedure, who := "tester", what := "apply spring center punch once at each inside mark location", amt := "150±25 N", refs := [⟨UsLaw.Cfr.T49.«s571.226», "c", some 7⟩], quote := "apply pressure to activate the spring in" },
+        { kind := .procedure, who := "tester", what := "use plywood piece as reaction surface opposite glazing", amt := "100±10 mm, 18 mm, 10 mm", quote := "Use a 100 ±10 mm ×" },
+        { kind := .procedure, who := "tester", what := "continue punching grid row by row rearward and upward", quote := "Continue the procedure with the center punch" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.226», "d", some 8⟩, rules := [{ kind := .procedure, who := "tester", what := "repeat center punch process on outside glazing surface", refs := [⟨UsLaw.Cfr.T49.«s571.226», "c", some 7⟩], quote := "Repeat the process on the outside surface" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.226», "e", some 9⟩, rules := [{ kind := .procedure, who := "tester", what := "halt breakage procedure and proceed with impact test", cond := ["punching causes glazing to disintegrate"], quote := "halt the breakage procedure and proceed with" },
+        { kind := .procedure, who := "tester", what := "propel impactor at 20±0.5 km/h 1.5±0.1s after deployment", cond := ["vehicle has rollover deployable countermeasure"], amt := "20±0.5 km/h, 1.5±0.1 s", refs := [⟨UsLaw.Cfr.T49.«s571.226», "c", some 7⟩], quote := "1.5 ±0.1 seconds after activation" },
+        { kind := .procedure, who := "tester", what := "propel impactor at 20±0.5 km/h at any time", cond := ["vehicle lacks rollover deployable countermeasure"], amt := "20±0.5 km/h", refs := [⟨UsLaw.Cfr.T49.«s571.226», "c", some 7⟩], quote := "propel the ejection impactor at any time" },
+        { kind := .procedure, who := "tester", what := "retract/remove glazing and propel impactor at 16±0.5 km/h after 6.0±0.1s", cond := ["vehicle has rollover deployable countermeasure"], amt := "16±0.5 km/h, 6.0±0.1 s", refs := [⟨UsLaw.Cfr.T49.«s571.226», "c", some 7⟩], quote := "6.0 ±0.1 seconds after activation" },
+        { kind := .definition, who := "ejection mitigation countermeasure deploying in rollover", what := "described as such in owner manual or manufacturer written info", quote := "An ejection mitigation countermeasure that deploys in" },
+        { kind := .procedure, who := "tester", what := "launch impactor with axes aligned within ±1 degree of vehicle axes", refs := [⟨UsLaw.Cfr.T49.«s571.226», "c", some 7⟩], quote := "aligned within ±1 degree of the vehicle" },
+        { kind := .procedure, who := "tester", what := "launch impactor rotated 90 degrees about headform y axis", refs := [⟨UsLaw.Cfr.T49.«s571.226», "c", some 7⟩, ⟨UsLaw.Cfr.T49.«s571.226», "e", some 9⟩], quote := "rotated by 90 degrees about the" },
+        { kind := .procedure, who := "tester", what := "launch impactor rotated in S5.2.5.3 determined increment", refs := [⟨UsLaw.Cfr.T49.«s571.226», "c", some 7⟩], quote := "rotated about the y axis of the" },
+        { kind := .procedure, who := "tester", what := "verify headform axes remain aligned within ±1 degree after test", refs := [⟨UsLaw.Cfr.T49.«s571.226», "e", some 9⟩], quote := "determine that x, y and z axes" },
+        { kind := .procedure, who := "tester", what := "support vehicle off suspension at attitude per S6.1(a)-(f)", refs := [⟨UsLaw.Cfr.T49.«s571.226», "f", some 10⟩], quote := "vehicle is supported off its suspension at" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.226», "f", some 10⟩, rules := [{ kind := .procedure, who := "tester", what := "support vehicle off suspension matching sill angle and height difference", amt := "1 degree, 5 mm", refs := [⟨UsLaw.Cfr.T49.«s571.226», "e", some 9⟩], quote := "Support the vehicle off its suspension such" },
+        { kind := .procedure, who := "tester", what := "fully close and latch but do not lock doors", exc := ["S6.2(b) or S6.2(c) applies"], refs := [⟨UsLaw.Cfr.T49.«s571.226», "f", some 10⟩], quote := "doors, including any rear hatchback or tailgate," },
+        { kind := .permission, who := "tester", what := "open or remove opposite side door during testing", quote := "any side door on the opposite side" },
+        { kind := .permission, who := "tester", what := "open or remove rear hatchback or tailgate during testing", quote := "any rear hatchback or tailgate may be" },
+        { kind := .permission, who := "tester", what := "remove or adjust steering components, seats, handles, mirrors", quote := "steering wheel, steering column, seats, grab" },
+        { kind := .permission, who := "tester", what := "remove or adjust other interior components and structures", refs := [⟨UsLaw.Cfr.T49.«s571.226», "f", some 10⟩], quote := "vehicle components and vehicle structures other than" },
+        { kind := .effect, who := "test conditions", what := "ambient temperature between 18C and 29C, humidity 10% to 70%", amt := "18 C to 29 C, 10% to 70%", quote := "ambient temperature is between 18 degrees C." },
+        { kind := .procedure, who := "tester", what := "expose headform to test conditions for >= 1 hour continuously", amt := "1 hour", refs := [⟨UsLaw.Cfr.T49.«s571.226», "f", some 10⟩], quote := "exposed to the conditions specified in S6.5(a)" },
+        { kind := .effect, who := "ejection mitigation test device", what := "consists of ejection impactor and ejection propulsion mechanism", quote := "ejection mitigation test device consists of an" },
+        { kind := .effect, who := "ejection impactor", what := "consists of headform attached to shaft with 18±0.05 kg mass", amt := "18±0.05 kg", quote := "ejection impactor has a mass of 18" },
+        { kind := .effect, who := "ejection headform", what := "has dimensions shown in Figure 1 and referenced drawing packages", refs := [⟨UsLaw.Cfr.T49.«s571.5», "", none⟩], quote := "ejection headform has the dimensions shown in" },
+        { kind := .duty, who := "ejection impactor targeting point", what := "must not deflect > 20 mm under 981±5 N force", amt := "20 mm, 981±5 N", quote := "ejection impactor targeting point must not deflect" },
+        { kind := .procedure, who := "tester", what := "measure dynamic friction coefficient across four 90-degree rotated orientations", quote := "Measure the dynamic coefficient of friction of" },
+        { kind := .procedure, who := "tester", what := "measure average force moving impactor 200 mm at 50±13 mm/s", amt := "200 mm, 50±13 mm/s, 100±0.5 kg", refs := [⟨UsLaw.Cfr.T49.«s571.226», "f", some 10⟩], quote := "Measure the average force necessary to move" },
+        { kind := .duty, who := "ejection impactor and propulsion mechanism", what := "maximum force average divided by normal weight must not exceed 0.25", amt := "0.25", refs := [⟨UsLaw.Cfr.T49.«s571.226», "f", some 10⟩], quote := "resulting value must not exceed 0.25." },
+        { kind := .duty, who := "ejection mitigation test device", what := "must deliver targeting point through 20 mm diameter cylinder", amt := "20 mm, 100 mm", refs := [⟨UsLaw.Cfr.T49.«s571.226», "e", some 9⟩], quote := "ejection mitigation test device can deliver the" },
+        { kind := .duty, who := "each manufacturer", what := "provide vehicle identification information to OVSC upon request", when := "production years ending August 31 of 2014-2016", refs := [⟨UsLaw.Cfr.T49.«s571.226», "", none⟩], quote := "provide information identifying the vehicles (by make," },
+        { kind := .effect, who := "manufacturer designation", what := "designation of vehicle as certified is irrevocable", quote := "designation of a vehicle as a certified" },
+        { kind := .duty, who := "manufacturer", what := "meet S4.2 for at least 25 percent of production", when := "September 1, 2013 to August 31, 2014", amt := "25 percent", refs := [⟨UsLaw.Cfr.T49.«s571.226», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s571.226», "f/1", some 11⟩, ⟨UsLaw.Cfr.T49.«s571.226», "f/2", some 12⟩], quote := "complying with S4.2 shall be not" },
+        { kind := .duty, who := "manufacturer", what := "meet S4.2 for at least 50 percent of production", when := "September 1, 2014 to August 31, 2015", amt := "50 percent", refs := [⟨UsLaw.Cfr.T49.«s571.226», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s571.226», "f/1", some 11⟩, ⟨UsLaw.Cfr.T49.«s571.226», "f/2", some 12⟩], quote := "complying with S4.2 shall be not" },
+        { kind := .duty, who := "manufacturer", what := "meet S4.2 for at least 75 percent of production", when := "September 1, 2015 to August 31, 2016", amt := "75 percent", refs := [⟨UsLaw.Cfr.T49.«s571.226», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s571.226», "f/1", some 11⟩, ⟨UsLaw.Cfr.T49.«s571.226», "f/2", some 12⟩], quote := "complying with S4.2 shall be not" },
+        { kind := .duty, who := "manufacturer", what := "meet S4.2 for at least 100 percent of production", when := "September 1, 2016 to August 31, 2017", amt := "100 percent", refs := [⟨UsLaw.Cfr.T49.«s571.226», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s571.226», "f/1", some 11⟩, ⟨UsLaw.Cfr.T49.«s571.226», "f/2", some 12⟩], quote := "complying with S4.2 shall be not" },
+        { kind := .effect, who := "multi-manufacturer vehicle", what := "attribute imported vehicle to importer for production calculations", refs := [⟨UsLaw.Cfr.T49.«s571.226», "f", some 10⟩], quote := "vehicle that is imported shall be attributed" },
+        { kind := .effect, who := "multi-manufacturer vehicle", what := "attribute US-made multi-manufacturer vehicle to marketing manufacturer", refs := [⟨UsLaw.Cfr.T49.«s571.226», "f", some 10⟩], quote := "attributed to the manufacturer that markets the" },
+        { kind := .effect, who := "multi-manufacturer vehicle", what := "attribute to manufacturer specified in written contract under Part 585", refs := [⟨UsLaw.Cfr.T49.«s571.226», "f", some 10⟩], quote := "attributed to any one of the vehicle's" },
+        { kind := .procedure, who := "manufacturer", what := "exclude standard-exempt vehicles when calculating average annual production", quote := "do not count any vehicle that is" },
+        { kind := .permission, who := "manufacturer", what := "count compliant vehicle manufactured March 1, 2011 to August 31, 2014", refs := [⟨UsLaw.Cfr.T49.«s571.226», "f", some 10⟩], quote := "manufacturer may count a vehicle if it" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.226», "f/1", some 11⟩, rules := [{ kind := .permission, who := "manufacturer", what := "count vehicle manufactured March 1, 2011 to August 31, 2015", cond := ["not counted toward S8.2"], refs := [⟨UsLaw.Cfr.T49.«s571.226», "f", some 10⟩, ⟨UsLaw.Cfr.T49.«s571.226», "f/2", some 12⟩], quote := "Is manufactured on or after March 1," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.226», "f/2", some 12⟩, rules := [{ kind := .permission, who := "manufacturer", what := "count vehicle manufactured March 1, 2011 to August 31, 2016", cond := ["not counted toward S8.2 or S8.3"], refs := [⟨UsLaw.Cfr.T49.«s571.226», "f", some 10⟩], quote := "Is manufactured on or after March 1, 2011 but before September 1, 2016" },
+        { kind := .permission, who := "manufacturer", what := "count vehicle manufactured March 1, 2011 to August 31, 2017", cond := ["not counted toward S8.2, S8.3, or S8.4"], refs := [⟨UsLaw.Cfr.T49.«s571.226», "f", some 10⟩], quote := "Is manufactured on or after March 1, 2011 but before September 1, 2017" },
+        { kind := .procedure, who := "manufacturer", what := "exclude exempt vehicles when calculating average annual production", quote := "each vehicle that is excluded from having" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s571_227 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s571.227»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s571.227», "", none⟩, rules := [{ kind := .purpose, who := "NHTSA", what := "reduce death and injuries from bus rollover structural collapse", quote := "The purpose of this standard" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.227», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.227», "a/1", some 1⟩, rules := [{ kind := .effect, who := "over-the-road buses", what := "standard applies to over-the-road buses", exc := ["b/1", "b/2"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.227», "a/2", some 2⟩, rules := [{ kind := .effect, who := "buses", what := "standard applies to non-over-the-road buses exceeding 26000 pounds GVWR", exc := ["b/1", "b/2"], amt := "> 11793 kg", quote := "Buses that are not over-the-road buses" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.227», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.227», "b/1", some 4⟩, rules := [{ kind := .exemption, who := "school, transit, and prison buses", what := "exempt from standard", refs := [⟨UsLaw.Cfr.T49.«s571.227», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s571.227», "a/2", some 2⟩], quote := "This standard does not apply to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.227», "b/2", some 5⟩, rules := [{ kind := .exemption, who := "small capacity buses", what := "exempt from standard", cond := ["designated seating positions rearward of driver <= 7"], refs := [⟨UsLaw.Cfr.T49.«s571.227», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s571.227», "a/2", some 2⟩], quote := "Buses with 7 or fewer designated seating positions" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.227», "b/2/i", some 6⟩, rules := [{ kind := .definition, who := "transverse vertical plane", what := "forward boundary plane for forward-facing seat", amt := "600 mm", quote := "For a forward-facing seat, 600 millimeters" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.227», "b/2/ii", some 7⟩, rules := [{ kind := .definition, who := "transverse vertical plane", what := "forward boundary plane for rearward-facing seat", quote := "For a rearward-facing seat, through" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.227», "b/2/iii", some 8⟩, rules := [{ kind := .definition, who := "survival space", what := "forward and rear boundaries of survival space", quote := "through the most forward point (relative" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.227», "b/3", some 10⟩, rules := [{ kind := .definition, who := "survival space", what := "outer boundary at transverse cross section", quote := "outer boundary of the survival space" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.227», "b/3/i", some 11⟩, rules := [{ kind := .definition, who := "Segment 1", what := "line segment extending vertically 500 mm above floor", amt := "500 mm, 150 mm", quote := "Segment 1 extends vertically from the floor" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.227», "b/3/ii", some 12⟩, rules := [{ kind := .definition, who := "Segment 2", what := "line segment extending 750 mm vertically and 250 mm inboard", amt := "750 mm, 250 mm", quote := "Segment 2 starts at the end point" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.227», "b/3/iii", some 13⟩, rules := [{ kind := .definition, who := "bus", what := "transit bus definition, test conditions, requirements, and procedures", refs := [⟨UsLaw.Cfr.T49.«s571.227», "c", some 14⟩, ⟨UsLaw.Cfr.T49.«s571.227», "d", some 15⟩], quote := "Segment 3 is a horizontal line" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.227», "c", some 14⟩, rules := [{ kind := .procedure, who := "test operator", what := "maintain rigid wheel support length minimum 500 mm", amt := ">= 500 mm", quote := "The length is a minimum of 500 mm" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.227», "d", some 15⟩, rules := [{ kind := .procedure, who := "test operator", what := "prepare vehicle and tilting platform for structural integrity testing", amt := "10 mm", refs := [⟨UsLaw.Cfr.T49.«s571.227», "e", some 16⟩, ⟨UsLaw.Cfr.T49.«s571.227», "f", some 17⟩], quote := "The top inboard edge has a radius" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.227», "e", some 16⟩, rules := [{ kind := .procedure, who := "test operator", what := "fully close and latch windows, doors, and emergency exits", quote := "Vehicle windows, doors, and emergency exits" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.227», "f", some 17⟩, rules := [{ kind := .procedure, who := "test operator", what := "tilt vehicle at rate not exceeding 5 degrees per second", amt := "<= 5 deg/s", quote := "Tilt the vehicle at a rate not" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s571_3 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s571.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s571.3», "a", some 0⟩, rules := [{ kind := .effect, who := "terms defined in section 102 of the Act", what := "used in their statutory meaning", scope := "/us/cfr/t49/s571", quote := "All terms defined in section 102" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.3», "b", some 1⟩, rules := [{ kind := .definition, who := "Act", what := "the National Traffic and Motor Vehicle Safety Act of 1966", scope := "/us/cfr/t49/s571", quote := "Act means the National Traffic and Motor" },
+        { kind := .definition, who := "Approved", what := "approved by the Secretary", exc := ["used with reference to another person"], scope := "/us/cfr/t49/s571", quote := "Approved, unless used with reference" },
+        { kind := .definition, who := "Boat trailer", what := "trailer with cradle-type mountings to transport and launch a boat", scope := "/us/cfr/t49/s571", quote := "Boat trailer means a trailer designed" },
+        { kind := .definition, who := "Bus", what := "motor vehicle with motive power designed for carrying more than 10 persons", exc := ["trailer"], scope := "/us/cfr/t49/s571", quote := "Bus means a motor vehicle with" },
+        { kind := .definition, who := "Curb weight", what := "weight of motor vehicle with standard equipment, maximum fluids, and specified options", scope := "/us/cfr/t49/s571", quote := "Curb weight means the weight of" },
+        { kind := .definition, who := "Designated seating capacity", what := "number of designated seating positions provided", scope := "/us/cfr/t49/s571", quote := "Designated seating capacity means the number" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.3», "b/1", some 2⟩, rules := [{ kind := .definition, who := "Designated seating position", what := "plan view location accommodating at least a 5th percentile adult female", exc := ["auxiliary seating accommodations"], when := "prior to September 1, 2011", scope := "/us/cfr/t49/s571", quote := "For vehicles manufactured prior to September" },
+        { kind := .duty, who := "passenger car, truck or multipurpose passenger vehicle bench seat", what := "have not less than three designated seating positions", cond := ["GVWR less than 4,536 kg", "greater than 127 cm hip room"], exc := ["center position cannot be used for seating"], when := "prior to September 1, 2011", scope := "/us/cfr/t49/s571", refs := [⟨UsLaw.Cfr.T49.«s571.5», "", none⟩], quote := "shall have not less than three" },
+        { kind := .effect, who := "location intended for securement of occupied wheelchair", what := "regarded as four designated seating positions", cond := ["vehicle sold or introduced to carry students"], when := "prior to September 1, 2011", scope := "/us/cfr/t49/s571", quote := "regarded as four designated seating positions." }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.3», "b/2", some 3⟩, rules := [{ kind := .definition, who := "Designated seating position", what := "seat location having seating surface width of at least 330 mm", when := "on and after September 1, 2011", scope := "/us/cfr/t49/s571", refs := [⟨UsLaw.Cfr.T49.«s571.10», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s571.10», "c", some 4⟩], quote := "designated seating position means a seat" },
+        { kind := .exemption, who := "seating location labeled in accordance with S4.4 of FMVSS No. 207", what := "not considered a designated seating position", cond := ["trucks or MPVs over 10,000 lbs, police, fire, ambulance, motor homes"], when := "on and after September 1, 2011", scope := "/us/cfr/t49/s571", quote := "will not be considered a designated" },
+        { kind := .effect, who := "location intended for securement of occupied wheelchair", what := "regarded as four designated seating positions", cond := ["vehicle sold or introduced to carry students"], when := "on and after September 1, 2011", scope := "/us/cfr/t49/s571", quote := "is regarded as four designated seating" },
+        { kind := .definition, who := "Driver", what := "occupant seated immediately behind the steering control system", scope := "/us/cfr/t49/s571", quote := "Driver means the occupant of a" },
+        { kind := .definition, who := "Driver air bag", what := "air bag installed for occupant of driver's designated seating position", scope := "/us/cfr/t49/s571", quote := "Driver air bag means the air" },
+        { kind := .definition, who := "Driver dummy", what := "test dummy positioned in driver's designated seating position", scope := "/us/cfr/t49/s571", quote := "Driver dummy means the test dummy" },
+        { kind := .definition, who := "Driver's designated seating position", what := "designated seating position providing immediate access to manually operated driving controls", scope := "/us/cfr/t49/s571", quote := "Driver's designated seating position means a" },
+        { kind := .definition, who := "Emergency brake", what := "mechanism designed to stop motor vehicle after service brake system failure", scope := "/us/cfr/t49/s571", quote := "Emergency brake means a mechanism designed" },
+        { kind := .definition, who := "5th percentile adult female", what := "person possessing specified dimensions and weight of 5th percentile adult female", scope := "/us/cfr/t49/s571", refs := [⟨UsLaw.Cfr.T49.«s571.5», "", none⟩], quote := "5th percentile adult female means a" },
+        { kind := .definition, who := "Firefighting vehicle", what := "vehicle designed exclusively for the purpose of fighting fires", scope := "/us/cfr/t49/s571", quote := "Firefighting vehicle means a vehicle designed" },
+        { kind := .definition, who := "Fixed collision barrier", what := "flat, vertical, unyielding surface meeting specified size, approach, and energy characteristics", scope := "/us/cfr/t49/s571", quote := "Fixed collision barrier means a flat," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.3», "b/3", some 4⟩, rules := [{ kind := .definition, who := "Forward control", what := "configuration with engine mostly behind windshield base and forward steering hub", scope := "/us/cfr/t49/s571", quote := "Forward control means a configuration in" },
+        { kind := .definition, who := "Full trailer", what := "trailer equipped with two or more axles supporting its entire weight", exc := ["pole trailer"], scope := "/us/cfr/t49/s571", quote := "Full trailer means a trailer, except" },
+        { kind := .definition, who := "Gross axle weight rating or GAWR", what := "manufacturer-specified load-carrying capacity of a single axle system", scope := "/us/cfr/t49/s571", quote := "Gross axle weight rating or GAWR" },
+        { kind := .definition, who := "Gross combination weight rating or GCWR", what := "manufacturer-specified loaded weight of a combination vehicle", scope := "/us/cfr/t49/s571", quote := "Gross combination weight rating or GCWR" },
+        { kind := .definition, who := "Gross vehicle weight rating or GVWR", what := "manufacturer-specified loaded weight of a single vehicle", scope := "/us/cfr/t49/s571", quote := "Gross vehicle weight rating or GVWR" },
+        { kind := .definition, who := "H-Point", what := "pivot center of torso and thigh on 3D measuring device", scope := "/us/cfr/t49/s571", refs := [⟨UsLaw.Cfr.T49.«s571.5», "", none⟩], quote := "H-Point means the pivot center of" },
+        { kind := .definition, who := "Head impact area", what := "nonglazed vehicle interior surfaces statically contactable by specified measuring device", scope := "/us/cfr/t49/s571", quote := "Head impact area means all nonglazed" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.3», "b/3/i", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.3», "b/3/ii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.3», "c", some 7⟩, rules := [{ kind := .definition, who := "Interior compartment door", what := "interior vehicle door installed as cover for storage space", scope := "/us/cfr/t49/s571", quote := "Interior compartment door means any door" },
+        { kind := .definition, who := "Longitudinal or longitudinally", what := "parallel to the longitudinal centerline of the vehicle", scope := "/us/cfr/t49/s571", quote := "Longitudinal or longitudinally means parallel to" },
+        { kind := .definition, who := "Low-speed vehicle (LSV)", what := "four-wheeled motor vehicle with speed 20-25 mph and GVWR under 3,000 lbs", scope := "/us/cfr/t49/s571", refs := [⟨UsLaw.Cfr.T49.«s571.3», "c/1", some 8⟩, ⟨UsLaw.Cfr.T49.«s571.3», "c/2", some 9⟩, ⟨UsLaw.Cfr.T49.«s571.3», "c/3", some 10⟩], quote := "Low-speed vehicle (LSV) means a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.3», "c/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.3», "c/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.3», "c/3", some 10⟩, rules := [{ kind := .definition, who := "Manually operated driving controls", what := "controls positioned and used for real-time manipulation of heading or speed", scope := "/us/cfr/t49/s571", refs := [⟨UsLaw.Cfr.T49.«s571.3», "c/3/i", some 11⟩, ⟨UsLaw.Cfr.T49.«s571.3», "c/3/ii", some 12⟩], quote := "Manually operated driving controls means a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.3», "c/3/i", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.3», "c/3/ii", some 12⟩, rules := [{ kind := .definition, who := "Motorcycle", what := "motor vehicle with motive power, seat/saddle, traveling on at most three wheels", scope := "/us/cfr/t49/s571", quote := "Motorcycle means a motor vehicle with" },
+        { kind := .definition, who := "Motor-driven cycle", what := "motorcycle with motor producing 5-brake horsepower or less", scope := "/us/cfr/t49/s571", quote := "Motor-driven cycle means a motorcycle with" },
+        { kind := .definition, who := "Motor home", what := "multipurpose passenger vehicle designed to provide temporary residential accommodations with specified facilities", scope := "/us/cfr/t49/s571", quote := "Motor home means a multipurpose passenger" },
+        { kind := .definition, who := "Multifunction school activity bus (MFSAB)", what := "school bus not including transporting students to and from home or stops", scope := "/us/cfr/t49/s571", quote := "Multifunction school activity bus (MFSAB)" },
+        { kind := .definition, who := "Multipurpose passenger vehicle", what := "motor vehicle for 10 persons or less on truck chassis or off-road", exc := ["low-speed vehicle or trailer"], scope := "/us/cfr/t49/s571", quote := "Multipurpose passenger vehicle means a motor" },
+        { kind := .definition, who := "Open-body type vehicle", what := "vehicle having no occupant compartment top or removable top", scope := "/us/cfr/t49/s571", quote := "Open-body type vehicle means a vehicle" },
+        { kind := .definition, who := "Outboard designated seating position", what := "designated seating position within 12 inches of innermost vehicle side surface", scope := "/us/cfr/t49/s571", quote := "Outboard designated seating position means a" },
+        { kind := .definition, who := "Overall vehicle width", what := "nominal design dimension of widest vehicle part exclusive of specified exterior items", scope := "/us/cfr/t49/s571", quote := "Overall vehicle width means the nominal" },
+        { kind := .definition, who := "Parking brake", what := "mechanism designed to prevent movement of a stationary motor vehicle", scope := "/us/cfr/t49/s571", quote := "Parking brake means a mechanism designed" },
+        { kind := .definition, who := "Passenger car", what := "motor vehicle carrying 10 persons or less", exc := ["LSV, MPV, motorcycle, or trailer"], scope := "/us/cfr/t49/s571", quote := "Passenger car means a motor vehicle" },
+        { kind := .definition, who := "Passenger seating position", what := "any designated seating position other than the driver's designated seating position", scope := "/us/cfr/t49/s571", quote := "Passenger seating position means any designated" },
+        { kind := .definition, who := "Pelvic impact area", what := "specified door or side panel area adjacent to outboard designated seating position", scope := "/us/cfr/t49/s571", quote := "Pelvic impact area means that area" },
+        { kind := .definition, who := "Pole trailer", what := "motor vehicle without motive power attached by reach or pole for long loads", scope := "/us/cfr/t49/s571", quote := "Pole trailer means a motor vehicle" },
+        { kind := .definition, who := "Recreation vehicle trailer", what := "non-cargo trailer designed to provide temporary residential accommodations with specified facilities", scope := "/us/cfr/t49/s571", quote := "Recreation vehicle trailer means a trailer," },
+        { kind := .definition, who := "Row", what := "set of seats whose outlines do not overlap viewed laterally", scope := "/us/cfr/t49/s571", quote := "Row means a set of one" },
+        { kind := .definition, who := "School bus", what := "bus sold or introduced to transport students to/from school or events", exc := ["common carrier in urban transportation"], scope := "/us/cfr/t49/s571", quote := "School bus means a bus that" },
+        { kind := .definition, who := "Seat outline", what := "outer limits of seat projected laterally onto vertical longitudinal plane", scope := "/us/cfr/t49/s571", quote := "Seat outline means the outer limits" },
+        { kind := .definition, who := "Seating reference point (SgRP)", what := "unique design H-point establishing rearmost design position and simulating torso/thigh pivot", scope := "/us/cfr/t49/s571", refs := [⟨UsLaw.Cfr.T49.«s571.5», "", none⟩, ⟨UsLaw.Cfr.T49.«s571.3», "c/4", some 13⟩], quote := "Seating reference point (SgRP) means" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.3», "c/4", some 13⟩, rules := [{ kind := .definition, who := "Semitrailer", what := "trailer constructed so substantial part of weight rests upon towing vehicle", exc := ["pole trailer"], scope := "/us/cfr/t49/s571", quote := "Semitrailer means a trailer, except a" },
+        { kind := .definition, who := "Service brake", what := "primary mechanism designed to stop a motor vehicle", scope := "/us/cfr/t49/s571", quote := "Service brake means the primary mechanism" },
+        { kind := .definition, who := "Speed attainable in 1 mile", what := "speed attainable accelerating at maximum rate from standing start for 1 mile", scope := "/us/cfr/t49/s571", quote := "Speed attainable in 1 mile means" },
+        { kind := .definition, who := "Speed attainable in 2 miles", what := "speed attainable accelerating at maximum rate from standing start for 2 miles", scope := "/us/cfr/t49/s571", quote := "Speed attainable in 2 miles means" },
+        { kind := .definition, who := "Steering control system", what := "manually operated driving control used to control vehicle heading and trim hardware", scope := "/us/cfr/t49/s571", quote := "Steering control system means the manually" },
+        { kind := .definition, who := "Torso line", what := "line connecting H-point and shoulder reference point", scope := "/us/cfr/t49/s571", refs := [⟨UsLaw.Cfr.T49.«s571.5», "", none⟩], quote := "Torso line means the line connecting" },
+        { kind := .definition, who := "Trailer", what := "motor vehicle designed for carrying persons or property and drawn by another", scope := "/us/cfr/t49/s571", quote := "Trailer means a motor vehicle with" },
+        { kind := .definition, who := "Trailer converter dolly", what := "trailer chassis with axle(s), lower fifth wheel half, and drawbar", scope := "/us/cfr/t49/s571", quote := "Trailer converter dolly means a trailer" },
+        { kind := .definition, who := "Truck", what := "motor vehicle designed primarily for transportation of property or special purpose equipment", exc := ["trailer"], scope := "/us/cfr/t49/s571", quote := "Truck means a motor vehicle with" },
+        { kind := .definition, who := "Truck tractor", what := "truck designed primarily for drawing other motor vehicles without independent load", scope := "/us/cfr/t49/s571", quote := "Truck tractor means a truck designed" },
+        { kind := .definition, who := "Unloaded vehicle weight", what := "weight of vehicle with maximum fluids, without cargo, occupants, or removable accessories", scope := "/us/cfr/t49/s571", quote := "Unloaded vehicle weight means the weight" },
+        { kind := .definition, who := "95th percentile adult male", what := "person possessing specified dimensions and weight of 95th percentile adult male", scope := "/us/cfr/t49/s571", refs := [⟨UsLaw.Cfr.T49.«s571.5», "", none⟩], quote := "95th percentile adult male means a" },
+        { kind := .definition, who := "Vehicle fuel tank capacity", what := "tank's unusable capacity plus usable capacity, excluding vapor and filler neck volume", scope := "/us/cfr/t49/s571", quote := "Vehicle fuel tank capacity means the" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 
-noncomputable def c_s1014_151 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1014.151»,
+noncomputable def c_s571_301 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s571.301»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.151», "", none⟩, rules := [{ kind := .duty, who := "agency", what := "design construct or alter buildings to be accessible", quote := "Each building or part of a building" },
-        { kind := .effect, who := "Architectural Barriers Act standards", what := "apply to buildings covered by this section", refs := [⟨UsLaw.Usc.T42.«s4151», "", none⟩], quote := "apply to buildings covered by this section." }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s571.301», "", none⟩, rules := [{ kind := .purpose, who := "National Highway Traffic Safety Administration", what := "reduce deaths and injuries from fuel spillage and ingestion", quote := "The purpose of this standard is" },
+        { kind := .effect, who := "passenger cars, MPVs, trucks, buses, schoolbuses", what := "standard applies to specified vehicles using fuel boiling over 0 °C", quote := "This standard applies to passenger cars" },
+        { kind := .definition, who := "Fuel spillage", what := "fall, flow, or run of fuel excluding capillary action", quote := "Fuel spillage means the fall, flow" },
+        { kind := .duty, who := "passenger car, MPV, truck, or bus", what := "meet fuel system integrity requirements of S6.1 through S6.4", cond := ["GVWR is 10,000 pounds or less"], refs := [⟨UsLaw.Cfr.T49.«s571.301», "", none⟩], quote := "shall meet the requirements of S6.1" },
+        { kind := .duty, who := "passenger car, MPV, truck, or bus", what := "meet anti-siphoning requirements of S6.6", cond := ["manufactured to use alcohol fuels"], refs := [⟨UsLaw.Cfr.T49.«s571.301», "", none⟩], quote := "shall also meet the requirements of" },
+        { kind := .duty, who := "schoolbus", what := "meet moving contoured barrier crash requirements of S6.5", cond := ["GVWR greater than 10,000 pounds"], refs := [⟨UsLaw.Cfr.T49.«s571.301», "", none⟩], quote := "shall meet the requirements of S6.5" },
+        { kind := .duty, who := "schoolbus", what := "meet anti-siphoning requirements of S6.6", cond := ["GVWR over 10,000 pounds", "uses alcohol fuels"], refs := [⟨UsLaw.Cfr.T49.«s571.301», "", none⟩], quote := "that is manufactured to use alcohol" },
+        { kind := .duty, who := "barrier crash test", what := "limit fuel spillage to 28 g, 142 g, and 28 g/min", amt := "28 g, 142 g", refs := [⟨UsLaw.Cfr.T49.«s571.301», "", none⟩], quote := "Fuel spillage in any fixed or" },
+        { kind := .duty, who := "rollover test", what := "limit fuel spillage to 142 g then 28 g/min", amt := "142 g, 28 g", refs := [⟨UsLaw.Cfr.T49.«s571.301», "", none⟩], quote := "Fuel spillage in any rollover test" },
+        { kind := .duty, who := "alcohol fuel vehicle", what := "meet anti-siphoning requirements of S6.6", cond := ["operates on alcohol fuel or 20 percent blend"], refs := [⟨UsLaw.Cfr.T49.«s571.301», "", none⟩], quote := "Each vehicle manufactured to operate on" },
+        { kind := .duty, who := "vehicle", what := "meet barrier crash test followed by static rollover without alteration", cond := ["GVWR is 4,536 kg or less"], refs := [⟨UsLaw.Cfr.T49.«s571.301», "", none⟩], quote := "Each vehicle with a GVWR of" },
+        { kind := .exemption, who := "particular vehicle", what := "not meet further requirements after single barrier and static rollover", refs := [⟨UsLaw.Cfr.T49.«s571.301», "", none⟩], quote := "A particular vehicle need not meet" },
+        { kind := .duty, who := "manufacturer", what := "select compliance option by vehicle certification and not change it", refs := [⟨UsLaw.Cfr.T49.«s571.301», "", none⟩], quote := "the manufacturer must select an option" },
+        { kind := .duty, who := "manufacturer", what := "provide compliance option information upon request from NHTSA", refs := [⟨UsLaw.Cfr.T49.«s571.301», "", none⟩], quote := "Each manufacturer must, upon request" },
+        { kind := .duty, who := "vehicle", what := "limit frontal barrier crash fuel spillage to S5.5 limits", cond := ["impacting fixed barrier up to 48 km/h"], refs := [⟨UsLaw.Cfr.T49.«s571.301», "", none⟩, ⟨UsLaw.Cfr.T49.«s571.208», "", none⟩], quote := "fuel spillage shall not exceed the" },
+        { kind := .duty, who := "vehicle", what := "limit rear moving barrier crash fuel spillage to S5.5 limits", cond := ["impacted rearward by deformable barrier at 80 km/h"], refs := [⟨UsLaw.Cfr.T49.«s571.301», "", none⟩], quote := "fuel spillage must not exceed the" },
+        { kind := .duty, who := "vehicle", what := "limit side moving barrier crash fuel spillage to S5.5 limits", cond := ["impacted laterally by deformable barrier at 53 km/h"], refs := [⟨UsLaw.Cfr.T49.«s571.301», "", none⟩, ⟨UsLaw.Cfr.T49.«s571.214», "", none⟩], quote := "fuel spillage shall not exceed the" },
+        { kind := .duty, who := "vehicle", what := "limit static rollover fuel spillage to S5.6 limits", when := "rotated on longitudinal axis following impact crash", refs := [⟨UsLaw.Cfr.T49.«s571.301», "", none⟩], quote := "fuel spillage shall not exceed the" },
+        { kind := .duty, who := "school bus", what := "limit moving contoured barrier crash fuel spillage to S5.5 limits", cond := ["GVWR exceeds 4,536 kg", "impacted up to 48 km/h"], refs := [⟨UsLaw.Cfr.T49.«s571.301», "", none⟩], quote := "fuel spillage shall not exceed the" },
+        { kind := .duty, who := "vehicle", what := "have means preventing specified hose from contacting liquid fuel surface", cond := ["alcohol fuel vehicle", "filled to 90–95 percent capacity"], refs := [⟨UsLaw.Cfr.T49.«s571.301», "", none⟩], quote := "Each vehicle shall have means that" },
+        { kind := .procedure, who := "test agency", what := "fill fuel tank to 90–95 percent capacity with Stoddard solvent", refs := [⟨UsLaw.Cfr.T49.«s571.301», "", none⟩, ⟨UsLaw.Cfr.T49.«s571.5», "", none⟩], quote := "The fuel tank is filled to" },
+        { kind := .procedure, who := "test agency", what := "fill fuel system other than fuel tank to normal operating level", refs := [⟨UsLaw.Cfr.T49.«s571.301», "", none⟩], quote := "The fuel system other than the" },
+        { kind := .procedure, who := "test agency", what := "operate electrically driven fuel pump at barrier crash", cond := ["normally runs when electrical system is activated"], refs := [⟨UsLaw.Cfr.T49.«s571.301», "", none⟩], quote := "if the vehicle has an electrically" },
+        { kind := .procedure, who := "test agency", what := "disengage parking brake and put transmission in neutral", exc := ["meeting requirements of S6.5, set parking brake"], refs := [⟨UsLaw.Cfr.T49.«s571.301», "", none⟩], quote := "The parking brake is disengaged and" },
+        { kind := .procedure, who := "test agency", what := "inflate tires to manufacturer specifications", refs := [⟨UsLaw.Cfr.T49.«s571.301», "", none⟩], quote := "Tires are inflated to manufacturer's specifications" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.301», "a", some 0⟩, rules := [{ kind := .procedure, who := "passenger car", what := "load to unloaded weight plus rated cargo and test dummies", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.301», "b", some 1⟩, rules := [{ kind := .procedure, who := "vehicle", what := "load to unloaded weight plus dummies plus lesser of 136kg or cargo", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.301», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.301», "c/1", some 3⟩, rules := [{ kind := .procedure, who := "vehicle", what := "be stationary at impact", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.301», "c/2", some 4⟩, rules := [{ kind := .procedure, who := "barrier", what := "mount deformable face 50 mm lower than standard height", refs := [⟨UsLaw.Cfr.T49.«s571.214», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.301», "c/3", some 5⟩, rules := [{ kind := .procedure, who := "barrier", what := "travel 80 ±1.0 km/h at impact", amt := "80 ±1.0 km/h", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.301», "c/4", some 6⟩, rules := [{ kind := .procedure, who := "barrier", what := "impact test vehicle with specified alignment, tolerance, and overlap", quote := "" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s571_302 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s571.302»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s571.302», "", none⟩, rules := [{ kind := .purpose, who := "National Highway Traffic Safety Administration", what := "reduce occupant deaths and injuries caused by vehicle fires", quote := "The purpose of this standard is" },
+        { kind := .effect, who := "passenger cars, multipurpose passenger vehicles, trucks, buses", what := "standard applies to specified motor vehicle types", quote := "This standard applies to passenger cars" },
+        { kind := .definition, who := "Occupant compartment air space", what := "space in occupant compartment normally containing refreshable air", quote := "Occupant compartment air space means the" },
+        { kind := .duty, who := "occupant compartment components", what := "meet requirements of S4.3", refs := [⟨UsLaw.Cfr.T49.«s571.302», "", none⟩], quote := "shall meet the requirements of S4.3" },
+        { kind := .duty, who := "material", what := "meet requirements of S4.3", cond := ["within 13 mm of occupant compartment air space"], refs := [⟨UsLaw.Cfr.T49.«s571.302», "", none⟩], quote := "shall meet the requirements of S4.3" },
+        { kind := .duty, who := "non-adhering material", what := "meet S4.3 requirements when tested separately", refs := [⟨UsLaw.Cfr.T49.«s571.302», "", none⟩], quote := "shall meet the requirements of S4.3" },
+        { kind := .duty, who := "adhering material", what := "meet S4.3 requirements when tested as composite", refs := [⟨UsLaw.Cfr.T49.«s571.302», "", none⟩], quote := "shall meet the requirements of S4.3" },
+        { kind := .duty, who := "material", what := "not burn or transmit flame front over 102 mm/min", when := "tested in accordance with S5", amt := "102 mm per minute", refs := [⟨UsLaw.Cfr.T49.«s571.302», "", none⟩], quote := "shall not burn, nor transmit" },
+        { kind := .exemption, who := "cut surface of specimen", what := "burn rate flame front transmission requirement does not apply", refs := [⟨UsLaw.Cfr.T49.«s571.302», "", none⟩], quote := "The requirement concerning transmission of a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.302», "b", some 0⟩, rules := [{ kind := .effect, who := "material", what := "meets burn-rate requirement of S4.3(a)", cond := ["stops burning before 60 seconds", "burned not more than 51 mm"], quote := "considered to meet the burn-rate requirement" },
+        { kind := .procedure, who := "tester", what := "conduct test in specified metal cabinet", quote := "The test is conducted in a" },
+        { kind := .procedure, who := "tester", what := "condition specimen for 24 hours at 21 °C, 50% humidity", quote := "specimen is conditioned for 24 hours" },
+        { kind := .procedure, who := "tester", what := "insert specimen between two matching U-shaped metal frames", quote := "inserted between two matching U-shaped frames" },
+        { kind := .procedure, who := "tester", what := "use bunsen burner with 10 mm tube and 38 mm flame", quote := "bunsen burner with a tube of" },
+        { kind := .procedure, who := "tester", what := "supply gas with flame temperature equivalent to natural gas", quote := "flame temperature equivalent to that of" },
+        { kind := .procedure, who := "specimen", what := "be rectangle 102 mm by 356 mm wherever possible", quote := "shall be a rectangle 102 mm" },
+        { kind := .procedure, who := "tester", what := "cut specimen in direction providing most adverse test results", quote := "cutting the material in the direction" },
+        { kind := .procedure, who := "tester", what := "comb napped or tufted material twice against nap", quote := "combed twice against the nap with" },
+        { kind := .procedure, who := "tester", what := "mount specimen held by U-shaped frame or wire supports", quote := "Mount the specimen so that both" },
+        { kind := .procedure, who := "tester", what := "place mounted specimen horizontally in cabinet center", quote := "Place the mounted specimen in a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.302», "c", some 1⟩, rules := [{ kind := .procedure, who := "tester", what := "position burner tip 19 mm below specimen bottom edge", quote := "center of the burner tip is" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.302», "d", some 2⟩, rules := [{ kind := .procedure, who := "tester", what := "expose specimen to flame for 15 seconds", quote := "Expose the specimen to the flame" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.302», "e", some 3⟩, rules := [{ kind := .procedure, who := "tester", what := "begin timing when flame reaches 38 mm from open end", quote := "Begin timing (without reference to the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.302», "f", some 4⟩, rules := [{ kind := .procedure, who := "tester", what := "measure time for flame to progress to 38 mm from end", quote := "Measure the time that it takes" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.302», "g", some 5⟩, rules := [{ kind := .procedure, who := "tester", what := "calculate burn rate by B = 60 × (D/T)", quote := "Calculate the burn rate from the" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s571_303 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s571.303»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s571.303», "", none⟩, rules := [{ kind := .purpose, who := "passenger cars, multipurpose passenger vehicles, trucks and buses", what := "reduce deaths and injuries occurring from fires", quote := "reduce deaths and injuries occurring from" },
+        { kind := .definition, who := "Bi-fuel CNG vehicle", what := "vehicle equipped with two independent fuel systems", quote := "Bi-fuel CNG vehicle means a vehicle" },
+        { kind := .definition, who := "CNG fuel container", what := "container designed to store CNG as motor fuel", quote := "CNG fuel container means a container" },
+        { kind := .definition, who := "CNG fuel system", what := "all components used to store or supply CNG", quote := "CNG fuel system means all components" },
+        { kind := .definition, who := "Dedicated CNG vehicle", what := "vehicle equipped with one fuel system operating on CNG", quote := "Dedicated CNG vehicle means a vehicle" },
+        { kind := .definition, who := "Dual-fuel CNG vehicle", what := "vehicle fueled by two fuels simultaneously including CNG", quote := "Dual-fuel CNG vehicle means a vehicle" },
+        { kind := .definition, who := "High pressure portion of a fuel system", what := "components from CNG container up to first pressure regulator", quote := "High pressure portion of a fuel" },
+        { kind := .definition, who := "Service pressure", what := "internal pressure when filled to capacity at 20 °C", quote := "Service pressure means the internal pressure" },
+        { kind := .duty, who := "passenger car, multipurpose passenger vehicle, truck, and bus", what := "meet requirements of S6, except S6.4", cond := ["GVWR of 10,000 pounds or less", "uses CNG as motor fuel"], refs := [⟨UsLaw.Cfr.T49.«s571.303», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s571.303», "b", some 3⟩, ⟨UsLaw.Cfr.T49.«s571.303», "c", some 4⟩], quote := "shall meet the requirements of S6, except S6.4." },
+        { kind := .duty, who := "school bus", what := "meet requirements of S6.4", cond := ["GVWR greater than 10,000 pounds", "uses CNG as motor fuel"], refs := [⟨UsLaw.Cfr.T49.«s571.303», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s571.303», "b", some 3⟩, ⟨UsLaw.Cfr.T49.«s571.303», "c", some 4⟩], quote := "shall meet the requirements of S6.4." }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.303», "a", some 0⟩, rules := [{ kind := .prohibition, who := "vehicle", what := "fuel system pressure drop must not exceed specified limits", when := "fixed or moving barrier crash through 60 minutes", refs := [⟨UsLaw.Cfr.T49.«s571.303», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s571.303», "a/2", some 2⟩], quote := "shall not exceed:" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.303», "a/1", some 1⟩, rules := [{ kind := .effect, who := "vehicle", what := "maximum pressure drop of 1062 kPa (154 psi)", refs := [⟨UsLaw.Cfr.T49.«s571.303», "a", some 0⟩], quote := "1062 kPa (154 psi), or" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.303», "a/2", some 2⟩, rules := [{ kind := .effect, who := "vehicle", what := "maximum pressure drop of 895 (T/VFS)", refs := [⟨UsLaw.Cfr.T49.«s571.303», "a", some 0⟩], quote := "895 (T/VFS); whichever is higher" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.303», "b", some 3⟩, rules := [{ kind := .duty, who := "bi-fuel or dual fuel CNG vehicle", what := "meet S5.2(a) for CNG and Standard 301 for other fuel", refs := [⟨UsLaw.Cfr.T49.«s571.303», "a", some 0⟩], quote := "test requirement in S5.2(a) shall apply" },
+        { kind := .duty, who := "CNG vehicle", what := "permanently label near refueling connection specified statements", amt := "letters >= 4.76 mm high", quote := "shall be permanently labeled, near the vehicle" },
+        { kind := .duty, who := "manufacturer", what := "provide purchaser written statement of S5.3.1 and S5.3.2", when := "delivered to first purchaser other than resale", amt := "not less than 10 point type", quote := "manufacturer shall provide the purchaser with a" },
+        { kind := .duty, who := "vehicle with GVWR 10000 pounds or less", what := "meet requirements of any applicable barrier crash test", quote := "shall meet the requirements of any applicable" },
+        { kind := .exemption, who := "vehicle", what := "need not meet further requirements after single barrier crash test", when := "subjected to single barrier crash test", quote := "need not meet further requirements after having" },
+        { kind := .duty, who := "vehicle", what := "fuel pressure drop shall not exceed limits of S5.2", when := "frontal barrier crash up to 30 mph", refs := [⟨UsLaw.Cfr.T49.«s571.303», "a", some 0⟩], quote := "fuel pressure drop shall not exceed the limits of S5.2." },
+        { kind := .duty, who := "vehicle", what := "fuel pressure drop shall not exceed limits of S5.2", when := "rear moving barrier crash up to 30 mph", refs := [⟨UsLaw.Cfr.T49.«s571.303», "a", some 0⟩], quote := "fuel pressure drop shall not exceed the limits of S5.2." },
+        { kind := .duty, who := "vehicle", what := "fuel pressure drop shall not exceed limits of S5.2", when := "lateral moving barrier crash up to 20 mph", refs := [⟨UsLaw.Cfr.T49.«s571.303», "a", some 0⟩], quote := "fuel pressure drop shall not exceed the limits of S5.2." },
+        { kind := .duty, who := "schoolbus with GVWR exceeding 10000 pounds", what := "fuel pressure drop shall not exceed limits of S5.2", when := "moving contoured barrier crash up to 30 mph", refs := [⟨UsLaw.Cfr.T49.«s571.303», "a", some 0⟩], quote := "fuel pressure drop shall not exceed the limits of S5.2." },
+        { kind := .procedure, who := "test operator", what := "fill container to 100 percent service pressure with nitrogen", quote := "Each fuel storage container is filled to" },
+        { kind := .procedure, who := "test operator", what := "fill fuel system other than container to normal operating pressures", quote := "fuel system other than each fuel storage" },
+        { kind := .procedure, who := "test operator", what := "operate electrically driven fuel pump during barrier crash", cond := ["normally runs when electrical system activated"], quote := "operating at the time of the barrier" },
+        { kind := .procedure, who := "test operator", what := "keep high pressure electric shutoff valve open during barrier crash", cond := ["normally open when electrical system activated"], quote := "open at the time of the barrier" },
+        { kind := .procedure, who := "test operator", what := "open electric shutoff valve for initial and 60-minute measurements", cond := ["valve prevents sensing of system pressure when closed"], amt := "period of one minute", quote := "must be open for both the initial" },
+        { kind := .procedure, who := "test operator", what := "disengage parking brake and put transmission in neutral", exc := ["meeting requirements of S6.4"], quote := "parking brake is disengaged and the transmission" },
+        { kind := .procedure, who := "test operator", what := "set parking brake", when := "meeting requirements of S6.4", quote := "in meeting the requirements of S6.4, the" },
+        { kind := .procedure, who := "test operator", what := "inflate tires to manufacturer specifications", quote := "Tires are inflated to manufacturer's specifications." },
+        { kind := .procedure, who := "test operator", what := "load passenger car to unloaded weight plus rated cargo and dummies", quote := "loaded to its unloaded vehicle weight plus" },
+        { kind := .procedure, who := "test operator", what := "load vehicle to unloaded weight plus dummies plus 300 lb or capacity", cond := ["multipurpose passenger vehicle, truck, or bus <= 10000 lb"], amt := "136.1 kg (300 lb)", quote := "loaded to its unloaded vehicle weight, plus" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.303», "c", some 4⟩, rules := [{ kind := .procedure, who := "test operator", what := "load schoolbus to unloaded weight plus 54.4 kg per seating position", cond := ["schoolbus with GVWR greater than 10,000 pounds"], amt := "54.4 kg (120 lb)", quote := "loaded to its unloaded vehicle weight, plus" },
+        { kind := .procedure, who := "test operator", what := "maintain ambient temperature variation within 5.6 °C during test", amt := "not to vary more than 5.6 °C", quote := "ambient temperature is not to vary more" },
+        { kind := .procedure, who := "test operator", what := "measure pressure drop at high pressure location per manufacturer recommendation", quote := "pressure drop measurement specified in S5.2 is" },
+        { kind := .procedure, who := "test operator", what := "apply lateral moving barrier conditions under 49 CFR 571.208 S8.2", refs := [⟨UsLaw.Cfr.T49.«s571.208», "", none⟩], quote := "lateral moving barrier crash test conditions are" },
+        { kind := .procedure, who := "test operator", what := "position barrier and vehicle per specifications for rear moving barrier", refs := [⟨UsLaw.Cfr.T49.«s571.208», "", none⟩], quote := "rear moving barrier test conditions are those" },
+        { kind := .procedure, who := "test operator", what := "apply moving contoured barrier test conditions under 49 CFR 571.301 S7.5", refs := [⟨UsLaw.Cfr.T49.«s571.301», "", none⟩], quote := "moving contoured barrier crash test conditions are" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s571_304 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s571.304»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s571.304», "", none⟩, rules := [{ kind := .purpose, who := "passenger car, multipurpose passenger vehicle, truck, and bus", what := "reduce deaths and injuries occurring from fuel leakage", quote := "purpose of this standard is to reduce" },
+        { kind := .definition, who := "Brazing", what := "welding processes producing coalescence by heating above 800 °F", quote := "Brazing means a group of welding" },
+        { kind := .definition, who := "Burst pressure", what := "highest internal pressure reached during burst test at 21 °C", quote := "Burst pressure means the highest internal" },
+        { kind := .definition, who := "CNG fuel container", what := "container designed to store CNG as motor fuel onboard", quote := "CNG fuel container means a container" },
+        { kind := .definition, who := "Fill pressure", what := "internal pressure of CNG container attained at time of filling", quote := "Fill pressure means the internal pressure" },
+        { kind := .definition, who := "Full wrapped", what := "applying reinforcement of filament or resin over entire liner", quote := "Full wrapped means applying the reinforcement" },
+        { kind := .definition, who := "Hoop wrapped", what := "winding filament in substantially circumferential pattern over cylindrical portion", quote := "Hoop wrapped means winding of filament" },
+        { kind := .definition, who := "Hydrostatic pressure", what := "internal pressure to which container is taken during S5.4.1 testing", quote := "Hydrostatic pressure means the internal pressure" },
+        { kind := .definition, who := "Liner", what := "inner gas tight container to which overwrap is applied", quote := "Liner means the inner gas tight" },
+        { kind := .definition, who := "Service pressure", what := "internal settled pressure at uniform gas temperature of 21 °C", quote := "Service pressure means the internal settled" },
+        { kind := .definition, who := "Type 1—Non-composite metallic container", what := "a metal container", quote := "Type 1—Non-composite metallic container means a metal container." },
+        { kind := .definition, who := "Type 2—Composite metallic hoop wrapped container", what := "metal liner reinforced with resin impregnated filament hoop wrapped", quote := "Type 2—Composite metallic hoop wrapped container means" },
+        { kind := .definition, who := "Type 3—Composite metallic full wrapped container", what := "metal liner reinforced with resin impregnated filament full wrapped", quote := "Type 3—Composite metallic full wrapped container means" },
+        { kind := .definition, who := "Type 4—Composite non-metallic full wrapped container", what := "resin impregnated continuous filament with non-metallic liner full wrapped", quote := "Type 4—Composite non-metallic full wrapped container means" },
+        { kind := .duty, who := "passenger car, multipurpose passenger vehicle, truck, and bus", what := "equip vehicle with CNG fuel container meeting S7 through S7.4", cond := ["uses CNG as motor fuel"], refs := [⟨UsLaw.Cfr.T49.«s571.304», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s571.304», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s571.304», "c", some 2⟩, ⟨UsLaw.Cfr.T49.«s571.304», "d", some 3⟩, ⟨UsLaw.Cfr.T49.«s571.304», "e", some 4⟩, ⟨UsLaw.Cfr.T49.«s571.304», "f", some 5⟩, ⟨UsLaw.Cfr.T49.«s571.304», "g", some 6⟩, ⟨UsLaw.Cfr.T49.«s571.304», "h", some 7⟩], quote := "equipped with a CNG fuel container that" },
+        { kind := .duty, who := "CNG fuel container", what := "meet requirements of S7 through S7.4", refs := [⟨UsLaw.Cfr.T49.«s571.304», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s571.304», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s571.304», "c", some 2⟩, ⟨UsLaw.Cfr.T49.«s571.304», "d", some 3⟩, ⟨UsLaw.Cfr.T49.«s571.304», "e", some 4⟩, ⟨UsLaw.Cfr.T49.«s571.304», "f", some 5⟩, ⟨UsLaw.Cfr.T49.«s571.304», "g", some 6⟩, ⟨UsLaw.Cfr.T49.«s571.304», "h", some 7⟩], quote := "Each CNG fuel container shall meet" },
+        { kind := .duty, who := "CNG fuel container", what := "must not leak when tested under S8.1", refs := [⟨UsLaw.Cfr.T49.«s571.304», "h", some 7⟩], quote := "shall not leak when tested in" },
+        { kind := .duty, who := "Type 1 CNG fuel container", what := "must not leak when subjected to burst pressure under S8.2", amt := ">= 2.25x or 3.5x service pressure", refs := [⟨UsLaw.Cfr.T49.«s571.304», "h", some 7⟩], quote := "shall not leak when subjected to" },
+        { kind := .duty, who := "Type 2, Type 3, or Type 4 CNG fuel container", what := "must not leak when subjected to burst pressure under S8.2", amt := ">= 2.25 times service pressure", refs := [⟨UsLaw.Cfr.T49.«s571.304», "h", some 7⟩], quote := "shall be not less than 2.25" },
+        { kind := .duty, who := "CNG fuel container", what := "equip container with pressure relief device", quote := "equipped with a pressure relief device." },
+        { kind := .duty, who := "CNG fuel container", what := "completely vent contents or not burst while retaining contents", when := "tested in accordance with S8.3", refs := [⟨UsLaw.Cfr.T49.«s571.304», "h", some 7⟩], quote := "completely vent its contents through a pressure" },
+        { kind := .duty, who := "CNG fuel container", what := "permanently label container with paragraphs (a) through (h) information", amt := "letters >= 6.35 mm high", refs := [⟨UsLaw.Cfr.T49.«s571.304», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s571.304», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s571.304», "c", some 2⟩, ⟨UsLaw.Cfr.T49.«s571.304», "d", some 3⟩, ⟨UsLaw.Cfr.T49.«s571.304», "e", some 4⟩, ⟨UsLaw.Cfr.T49.«s571.304», "f", some 5⟩, ⟨UsLaw.Cfr.T49.«s571.304», "g", some 6⟩, ⟨UsLaw.Cfr.T49.«s571.304», "h", some 7⟩], quote := "permanently labeled with the information specified in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.304», "a", some 0⟩, rules := [{ kind := .duty, who := "CNG fuel container manufacturer", what := "include contact statement inserting manufacturer name, address, and phone number", refs := [⟨UsLaw.Cfr.T49.«s571.304», "", none⟩], quote := "inserting the CNG fuel container manufacturer's" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.304», "b", some 1⟩, rules := [{ kind := .duty, who := "CNG fuel container manufacturer", what := "include manufacture statement inserting month and year of manufacture", refs := [⟨UsLaw.Cfr.T49.«s571.304», "", none⟩], quote := "inserting the month and year of manufacture" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.304», "c", some 2⟩, rules := [{ kind := .duty, who := "CNG fuel container manufacturer", what := "include statement of service pressure in kPa and psig", refs := [⟨UsLaw.Cfr.T49.«s571.304», "", none⟩], quote := "The statement: “Service pressure" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.304», "d", some 3⟩, rules := [{ kind := .effect, who := "DOT", what := "constitute certification by container manufacturer of standard compliance", quote := "constituting a certification by the CNG container" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.304», "e", some 4⟩, rules := [{ kind := .duty, who := "CNG fuel container manufacturer", what := "include container designation", refs := [⟨UsLaw.Cfr.T49.«s571.304», "", none⟩], quote := "The container designation (e.g., Type 1," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.304», "f", some 5⟩, rules := [{ kind := .duty, who := "CNG fuel container manufacturer", what := "include statement CNG Only", refs := [⟨UsLaw.Cfr.T49.«s571.304», "", none⟩], quote := "The statement: “CNG Only.”" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.304», "g", some 6⟩, rules := [{ kind := .duty, who := "CNG fuel container manufacturer", what := "include visual inspection statement with periodic intervals", refs := [⟨UsLaw.Cfr.T49.«s571.304», "", none⟩], quote := "This container should be visually inspected for" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.304», "h", some 7⟩, rules := [{ kind := .duty, who := "CNG fuel container manufacturer", what := "include statement inserting end month and year of service life", refs := [⟨UsLaw.Cfr.T49.«s571.304», "", none⟩], quote := "inserting the month and year that mark" },
+        { kind := .procedure, who := "test operator", what := "pressurize container to service pressure then <= 10% for 13,000 cycles", amt := "13,000 cycles", quote := "Hydrostatically pressurize the CNG container to the service" },
+        { kind := .procedure, who := "test operator", what := "pressurize container to 125% service pressure then <= 10% for 5,000 cycles", amt := "5,000 cycles", quote := "hydrostatically pressurize the CNG container to 125" },
+        { kind := .procedure, who := "test operator", what := "conduct pressure cycling at ambient temperature up to 10 cycles/minute", amt := "<= 10 cycles per minute", quote := "cycling rate for S8.1.1 and S8.1.2 shall" },
+        { kind := .procedure, who := "test operator", what := "hold pressure at minimum burst pressure for 10 seconds", amt := "10 seconds", quote := "held constant at the minimum burst pressure" },
+        { kind := .procedure, who := "test operator", what := "pressurize at rate up to 1379 kPa per second", amt := "<= 1,379 kPa (200 psi)/s", quote := "pressurization rate throughout the test shall be" },
+        { kind := .procedure, who := "test operator", what := "fill container with CNG and test at 100% and 25% service pressure", amt := "100% and 25% service pressure", quote := "Fill the CNG fuel container with compressed" },
+        { kind := .procedure, who := "test operator", what := "position container horizontal and bottom 100 mm above fire source", amt := "100 mm (4 inches)", quote := "Position the CNG fuel container so that" },
+        { kind := .procedure, who := "test operator", what := "position center of container over center of fire source", cond := ["length <= 1.65 meters and one PRD"], amt := "<= 1.65 meters (65 inches)", quote := "Position a CNG fuel container that is" },
+        { kind := .procedure, who := "test operator", what := "position fire source center 0.825 m from container end", cond := ["length > 1.65 meters and one PRD"], amt := "0.825 meters (32.5 inches)", quote := "center of the fire source is 0.825" },
+        { kind := .procedure, who := "test operator", what := "position fire source center midway between PRDs separated by greatest distance", cond := ["fitted with PRDs at multiple locations"], quote := "center of the fire source is the" },
+        { kind := .procedure, who := "test operator", what := "test thermally insulated container without PRDs twice at 100% service pressure", cond := ["length > 1.65 m, insulated, no PRD"], amt := "100 percent of service pressure", quote := "Test a CNG fuel container that is" },
+        { kind := .procedure, who := "test operator", what := "suspend three thermocouples 25 mm below container bottom", amt := "3 thermocouples, 25 mm", quote := "place three thermocouples so that they are" },
+        { kind := .procedure, who := "test operator", what := "shield valves, fittings, or PRDs using steel with 0.6 mm thickness", amt := ">= 0.6 mm nominal thickness", quote := "Use shielding to prevent the flame from" },
+        { kind := .procedure, who := "test operator", what := "maintain average flame temperature >= 430 °C starting 5 minutes post-ignition", exc := ["PRD releases before end of 5th minute"], amt := ">= 430 °C (800 °F)", quote := "maintain an average flame temperature of not" },
+        { kind := .procedure, who := "test operator", what := "record time, temperature, and pressure readings at 30-second intervals", amt := "30 second intervals", quote := "Record time, temperature, and pressure readings at" },
+        { kind := .procedure, who := "test operator", what := "expose container to fire for 20 minutes or until PRD releases", amt := "20 minutes", quote := "exposed to the fire source for 20" },
+        { kind := .prohibition, who := "test operator", what := "must not subject single container to more than one bonfire test", amt := "1 test per container", quote := "not subjected to more than one bonfire" },
+        { kind := .procedure, who := "test operator", what := "maintain average ambient wind velocity at container not exceeding 2.24 m/s", amt := "<= 2.24 m/s (5 mph)", quote := "average ambient wind velocity at the CNG" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s571_305 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s571.305»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s571.305», "", none⟩, rules := [{ kind := .purpose, who := "Congress", what := "state requirements for electrolyte spillage, device retention, and shock protection", quote := "S1. Scope. This standard specifies" },
+        { kind := .purpose, who := "Congress", what := "reduce deaths and injuries from electrolyte spillage, intrusion, and shock", quote := "S2. Purpose. The purpose of" },
+        { kind := .effect, who := "vehicle", what := "standard applies to specified vehicles manufactured before September 1, 2027", when := "manufactured before September 1, 2027", refs := [⟨UsLaw.Cfr.T49.«s571.305a», "", none⟩], quote := "S3. Application. This standard applies" },
+        { kind := .definition, who := "automatic disconnect", what := "device conductively separating high voltage source when triggered", quote := "Automatic disconnect means a device that" },
+        { kind := .definition, who := "charge connector", what := "conductive device establishing electrical connection to external power supply", quote := "Charge connector is a conductive device" },
+        { kind := .definition, who := "connector", what := "device providing connection/disconnection of high voltage electrical conductors", quote := "Connector means a device providing mechanical" },
+        { kind := .definition, who := "direct contact", what := "contact of persons with high voltage live parts", quote := "Direct contact is the contact of" },
+        { kind := .definition, who := "electric energy storage device", what := "high voltage source storing energy for vehicle propulsion", quote := "Electric energy storage device means a" },
+        { kind := .definition, who := "electric energy storage/conversion device", what := "high voltage source storing or converting vehicle propulsion energy", quote := "Electric energy storage/conversion device means a" },
+        { kind := .definition, who := "electric energy storage/conversion system", what := "assembly of electrical components storing/converting vehicle propulsion energy", quote := "Electric energy storage/conversion system means an" },
+        { kind := .definition, who := "electric power train", what := "assembly of electrically connected components including propulsion systems", quote := "Electric power train means an assembly" },
+        { kind := .definition, who := "electrical chassis", what := "conductive vehicle parts whose potential is taken as reference", quote := "Electrical chassis means conductive parts of" },
+        { kind := .definition, who := "electrical isolation", what := "resistance to chassis divided by working voltage", quote := "Electrical isolation of a high voltage" },
+        { kind := .definition, who := "electrical protection barrier", what := "part protecting against direct contact with live parts", quote := "Electrical protection barrier is the part" },
+        { kind := .definition, who := "exposed conductive part", what := "conductive part touchable under IPXXB not normally energized", quote := "Exposed conductive part is the conductive" },
+        { kind := .definition, who := "external electric power supply", what := "power supply external to vehicle providing charging electric power", quote := "External electric power supply is a" },
+        { kind := .definition, who := "fuel cell system", what := "system containing fuel cell stack and auxiliary management systems", quote := "Fuel cell system is a system" },
+        { kind := .definition, who := "high voltage live part", what := "live part of a high voltage source", quote := "High voltage live part means a" },
+        { kind := .definition, who := "high voltage source", what := "electric component with working voltage over 30 VAC/60 VDC", quote := "High voltage source means any electric" },
+        { kind := .definition, who := "indirect contact", what := "contact of persons with exposed conductive parts", quote := "Indirect contact is the contact of" },
+        { kind := .definition, who := "live part", what := "conductive part of vehicle electrically energized under normal operation", quote := "Live part is a conductive part" },
+        { kind := .definition, who := "luggage compartment", what := "space in vehicle for luggage accommodation separated by bulkheads", quote := "Luggage compartment is the space in" },
+        { kind := .definition, who := "passenger compartment", what := "space for occupant accommodation bounded by roof, floor, walls", quote := "Passenger compartment is the space for" },
+        { kind := .definition, who := "possible active driving mode", what := "mode when control activation causes power train movement", quote := "Possible active driving mode is the" },
+        { kind := .definition, who := "propulsion system", what := "assembly of components propelling vehicle using high voltage energy", quote := "Propulsion system means an assembly of" },
+        { kind := .definition, who := "protection degree IPXXB", what := "protection tested by probing barriers with jointed test finger", quote := "Protection degree IPXXB is protection from" },
+        { kind := .definition, who := "protection degree IPXXD", what := "protection tested by probing barriers with test wire probe", quote := "Protection degree IPXXD is protection from" },
+        { kind := .definition, who := "service disconnect", what := "device deactivating electrical circuit when conducting checks and services", quote := "Service disconnect is the device for" },
+        { kind := .definition, who := "VAC", what := "volts of alternating current expressed using root mean square", quote := "VAC means volts of alternating current" },
+        { kind := .definition, who := "VDC", what := "volts of direct current", quote := "VDC means volts of direct current" },
+        { kind := .definition, who := "vehicle charge inlet", what := "device into which charge connector is inserted", quote := "Vehicle charge inlet is the device" },
+        { kind := .definition, who := "working voltage", what := "highest root mean square voltage of voltage source", quote := "Working Voltage means the highest root" },
+        { kind := .duty, who := "vehicle", what := "meet requirements in S5.1, S5.2, and S5.3", refs := [⟨UsLaw.Cfr.T49.«s571.305», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s571.305», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s571.305», "b/1", some 2⟩, ⟨UsLaw.Cfr.T49.«s571.305», "b/2", some 3⟩, ⟨UsLaw.Cfr.T49.«s571.305», "b/3", some 4⟩, ⟨UsLaw.Cfr.T49.«s571.305», "c", some 6⟩, ⟨UsLaw.Cfr.T49.«s571.305», "c/1", some 7⟩, ⟨UsLaw.Cfr.T49.«s571.305», "c/2", some 8⟩, ⟨UsLaw.Cfr.T49.«s571.305», "c/3", some 9⟩], quote := "S5. General requirements. Each vehicle" },
+        { kind := .duty, who := "vehicle", what := "limit electrolyte spillage to 5.0 liters outside and none inside", amt := "5.0 liters", quote := "S5.1 Electrolyte spillage from propulsion" },
+        { kind := .duty, who := "vehicle", what := "meet requirements of applicable single barrier crash/static rollover test sequence", refs := [⟨UsLaw.Cfr.T49.«s571.305», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s571.305», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s571.305», "b/1", some 2⟩, ⟨UsLaw.Cfr.T49.«s571.305», "b/2", some 3⟩, ⟨UsLaw.Cfr.T49.«s571.305», "b/3", some 4⟩, ⟨UsLaw.Cfr.T49.«s571.305», "c", some 6⟩, ⟨UsLaw.Cfr.T49.«s571.305», "c/1", some 7⟩, ⟨UsLaw.Cfr.T49.«s571.305», "c/2", some 8⟩, ⟨UsLaw.Cfr.T49.«s571.305», "c/3", some 9⟩], quote := "" },
+        { kind := .exemption, who := "vehicle", what := "vehicle need not meet further tests after single crash/rollover sequence", quote := "" },
+        { kind := .duty, who := "vehicle", what := "meet S5.1, S5.2, and S5.3 in frontal barrier crash", refs := [⟨UsLaw.Cfr.T49.«s571.305», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s571.305», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s571.305», "b/1", some 2⟩, ⟨UsLaw.Cfr.T49.«s571.305», "b/2", some 3⟩, ⟨UsLaw.Cfr.T49.«s571.305», "b/3", some 4⟩, ⟨UsLaw.Cfr.T49.«s571.305», "c", some 6⟩, ⟨UsLaw.Cfr.T49.«s571.305», "c/1", some 7⟩, ⟨UsLaw.Cfr.T49.«s571.305», "c/2", some 8⟩, ⟨UsLaw.Cfr.T49.«s571.305», "c/3", some 9⟩], quote := "" },
+        { kind := .duty, who := "vehicle", what := "meet S5.1, S5.2, and S5.3 in rear moving barrier impact", refs := [⟨UsLaw.Cfr.T49.«s571.305», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s571.305», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s571.305», "b/1", some 2⟩, ⟨UsLaw.Cfr.T49.«s571.305», "b/2", some 3⟩, ⟨UsLaw.Cfr.T49.«s571.305», "b/3", some 4⟩, ⟨UsLaw.Cfr.T49.«s571.305», "c", some 6⟩, ⟨UsLaw.Cfr.T49.«s571.305», "c/1", some 7⟩, ⟨UsLaw.Cfr.T49.«s571.305», "c/2", some 8⟩, ⟨UsLaw.Cfr.T49.«s571.305», "c/3", some 9⟩], quote := "" },
+        { kind := .duty, who := "vehicle", what := "meet S5.1, S5.2, and S5.3 in side moving barrier impact", refs := [⟨UsLaw.Cfr.T49.«s571.214», "", none⟩, ⟨UsLaw.Cfr.T49.«s571.305», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s571.305», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s571.305», "b/1", some 2⟩, ⟨UsLaw.Cfr.T49.«s571.305», "b/2", some 3⟩, ⟨UsLaw.Cfr.T49.«s571.305», "b/3", some 4⟩, ⟨UsLaw.Cfr.T49.«s571.305», "c", some 6⟩, ⟨UsLaw.Cfr.T49.«s571.305», "c/1", some 7⟩, ⟨UsLaw.Cfr.T49.«s571.305», "c/2", some 8⟩, ⟨UsLaw.Cfr.T49.«s571.305», "c/3", some 9⟩], quote := "" },
+        { kind := .duty, who := "vehicle", what := "meet S5.1, S5.2, and S5.3 after static rollover successive increments", refs := [⟨UsLaw.Cfr.T49.«s571.305», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s571.305», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s571.305», "b/1", some 2⟩, ⟨UsLaw.Cfr.T49.«s571.305», "b/2", some 3⟩, ⟨UsLaw.Cfr.T49.«s571.305», "b/3", some 4⟩, ⟨UsLaw.Cfr.T49.«s571.305», "c", some 6⟩, ⟨UsLaw.Cfr.T49.«s571.305», "c/1", some 7⟩, ⟨UsLaw.Cfr.T49.«s571.305», "c/2", some 8⟩, ⟨UsLaw.Cfr.T49.«s571.305», "c/3", some 9⟩], quote := "" },
+        { kind := .procedure, who := "tester", what := "meet S5.1 through S5.3 under conditions S7.1 through S7.7", refs := [⟨UsLaw.Cfr.T49.«s571.305», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s571.305», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s571.305», "b/1", some 2⟩, ⟨UsLaw.Cfr.T49.«s571.305», "b/2", some 3⟩, ⟨UsLaw.Cfr.T49.«s571.305», "b/3", some 4⟩, ⟨UsLaw.Cfr.T49.«s571.305», "c", some 6⟩, ⟨UsLaw.Cfr.T49.«s571.305», "c/1", some 7⟩, ⟨UsLaw.Cfr.T49.«s571.305», "c/2", some 8⟩, ⟨UsLaw.Cfr.T49.«s571.305», "c/3", some 9⟩], quote := "" },
+        { kind := .procedure, who := "tester", what := "set electric energy storage device state-of-charge per (a), (b), or (c)", quote := "" },
+        { kind := .procedure, who := "tester", what := "keep power switch in activated or ready-to-drive position", quote := "" },
+        { kind := .procedure, who := "tester", what := "disengage parking brake and set neutral transmission, or set for S6.3", quote := "" },
+        { kind := .procedure, who := "tester", what := "inflate tires to manufacturer specifications", quote := "" },
+        { kind := .procedure, who := "tester", what := "load passenger car or MPV/truck/bus per specifications", quote := "" },
+        { kind := .procedure, who := "tester", what := "apply S7.4 of 571.301 to static rollover tests", quote := "" },
+        { kind := .procedure, who := "tester", what := "apply S7.3(b) and S7.6 of 571.301 to rear barrier test", quote := "" },
+        { kind := .procedure, who := "tester", what := "apply S8.9, S8.10, and S8.11 of 571.214 to side impact", quote := "" },
+        { kind := .procedure, who := "tester", what := "apply conditions S7.6.1 through S7.6.7 to measure electrical isolation", quote := "" },
+        { kind := .procedure, who := "tester", what := "connect energy system and energize propulsion system before barrier impact test", quote := "" },
+        { kind := .procedure, who := "tester", what := "use voltmeter with internal resistance of at least 10 MΩ", amt := "10 MΩ", quote := "" },
+        { kind := .procedure, who := "tester", what := "measure and record high voltage source voltage Vb per Figure 1", quote := "" },
+        { kind := .procedure, who := "tester", what := "measure voltage V1 between negative side and electrical chassis per Figure 2", quote := "" },
+        { kind := .procedure, who := "tester", what := "measure voltage V2 between positive side and electrical chassis per Figure 3", quote := "" },
+        { kind := .procedure, who := "tester", what := "insert Ro, measure V1', and calculate Ri and electrical isolation", cond := ["V1 >= V2"], quote := "" },
+        { kind := .procedure, who := "tester", what := "insert Ro, measure V2', and calculate Ri and electrical isolation", cond := ["V2 > V1"], quote := "" },
+        { kind := .procedure, who := "tester", what := "measure high voltage source voltages Vb, V1, and V2", quote := "" },
+        { kind := .procedure, who := "tester", what := "test on-board electrical isolation monitoring system readiness and warning per procedure", refs := [⟨UsLaw.Cfr.T49.«s571.305», "c/4", some 10⟩, ⟨UsLaw.Cfr.T49.«s571.305», "c/5", some 11⟩], quote := "" },
+        { kind := .procedure, who := "tester", what := "insert specified access probe into barriers with specified test force", quote := "" },
+        { kind := .permission, who := "tester", what := "connect low voltage supply with lamp to indicate live part contact", amt := "40 V to 50 V", quote := "" },
+        { kind := .duty, who := "tester", what := "evaluate protection against indirect contact using S9.2(a) or S9.2(b)", refs := [⟨UsLaw.Cfr.T49.«s571.305», "e/ii/1", some 16⟩, ⟨UsLaw.Cfr.T49.«s571.305», "e/ii/2", some 17⟩, ⟨UsLaw.Cfr.T49.«s571.305», "e/ii/3", some 18⟩, ⟨UsLaw.Cfr.T49.«s571.305», "e/ii/4", some 19⟩, ⟨UsLaw.Cfr.T49.«s571.305», "e/ii/5", some 20⟩], quote := "" },
+        { kind := .procedure, who := "tester", what := "measure resistance with resistance tester supplying at least 0.2 Amperes", amt := "0.2 Amperes", quote := "" },
+        { kind := .procedure, who := "tester", what := "connect voltmeter to measuring points and measure voltage", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.305», "a", some 0⟩, rules := [{ kind := .duty, who := "vehicle", what := "retain electric energy storage/conversion devices by at least one structural attachment", when := "during and after each test", quote := "Electric energy storage/conversion devices shall remain" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.305», "b", some 1⟩, rules := [{ kind := .prohibition, who := "vehicle", what := "electric energy storage/conversion devices outside occupant compartment must not enter compartment", when := "during and after each test", quote := "Electric energy storage/conversion devices located outside" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.305», "b/1", some 2⟩, rules := [{ kind := .duty, who := "AC high voltage source", what := "maintain electrical isolation greater than or equal to 500 ohms/volt", amt := "500 ohms/volt", quote := "500 ohms/volt for an AC high" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.305», "b/2", some 3⟩, rules := [{ kind := .duty, who := "AC high voltage source", what := "maintain electrical isolation of at least 100 ohms/volt", cond := ["conductively connected to DC source", "meets S5.3(c)(1) and S5.3(c)(2)"], amt := "100 ohms/volt", refs := [⟨UsLaw.Cfr.T49.«s571.305», "c/1", some 7⟩, ⟨UsLaw.Cfr.T49.«s571.305», "c/2", some 8⟩], quote := "100 ohms/volt for an AC high" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.305», "b/3", some 4⟩, rules := [{ kind := .duty, who := "DC high voltage source", what := "maintain electrical isolation of at least 100 ohms/volt", amt := "100 ohms/volt", quote := "100 ohms/volt for a DC high" },
+        { kind := .duty, who := "high voltage source", what := "maintain voltages V1, V2, and Vb at or below limits", amt := "30 VAC or 60 VDC", quote := "The voltages V1, V2, and Vb" },
+        { kind := .duty, who := "high voltage source", what := "display Figure 6 symbol on or near electric energy storage devices", quote := "" },
+        { kind := .exemption, who := "vehicle", what := "marking not required for barriers requiring tools or connectors or inlet", quote := "" },
+        { kind := .duty, who := "high voltage cables", what := "identify high voltage cables outside barriers with orange outer covering", quote := "" },
+        { kind := .duty, who := "service disconnect", what := "provide protection degree IPXXB if opened, disassembled, or removed without tools", quote := "" },
+        { kind := .duty, who := "high voltage live parts", what := "provide IPXXD in passenger/luggage compartment and IPXXB in other areas", quote := "" },
+        { kind := .duty, who := "connector", what := "provide direct contact protection per S5.4.1.4 when connected and per conditions", refs := [⟨UsLaw.Cfr.T49.«s571.305», "", none⟩], quote := "" },
+        { kind := .duty, who := "vehicle charge inlet", what := "provide direct contact protection connected and per S5.4.1.4 or fast voltage drop", when := "within 1 second", amt := "60 VDC or 30 VAC", refs := [⟨UsLaw.Cfr.T49.«s571.305», "", none⟩], quote := "" },
+        { kind := .duty, who := "electrical protection barrier", what := "maintain resistance between exposed conductive parts and chassis below 0.1 ohms", amt := "0.1 ohms", quote := "" },
+        { kind := .duty, who := "electrical protection barrier", what := "maintain resistance between simultaneously reachable exposed conductive parts below 0.2 ohms", amt := "0.2 ohms", scope := "within 2.5 meters", quote := "" },
+        { kind := .duty, who := "high voltage source", what := "maintain electrical isolation per (a), (b), or (c)", amt := "500 ohms/volt or 100 ohms/volt", refs := [⟨UsLaw.Cfr.T49.«s571.305», "", none⟩], quote := "" },
+        { kind := .exemption, who := "high voltage source", what := "exempt from S5.4.3.1 electrical isolation if chassis voltage is under threshold", cond := ["connected to component <= 60 VDC", "voltage to chassis <= 30 VAC/60 VDC"], refs := [⟨UsLaw.Cfr.T49.«s571.305», "b/3", some 4⟩], quote := "" },
+        { kind := .duty, who := "vehicle charge inlet", what := "maintain isolation to chassis of at least 500 ohms/volt when disconnected", amt := "500 ohms/volt", quote := "" },
+        { kind := .duty, who := "vehicle", what := "monitor DC high voltage sources with isolation monitoring system displaying warning", cond := ["vehicle with fuel cell system"], refs := [⟨UsLaw.Cfr.T49.«s571.305», "", none⟩], quote := "" },
+        { kind := .duty, who := "vehicle", what := "provide device connecting electrical chassis to earth ground before voltage application", cond := ["charged through conductive connection with grounded supply"], quote := "" },
+        { kind := .duty, who := "vehicle", what := "provide momentary indication to driver when first placed in active driving mode", exc := ["engine provides propulsion power upon initial placement"], quote := "" },
+        { kind := .duty, who := "vehicle", what := "inform driver by audible or visual signal if leaving vehicle in mode", quote := "" },
+        { kind := .prohibition, who := "vehicle", what := "prevent movement over 150 mm while charge connector is physically connected", amt := "150 mm", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.305», "c", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.305», "c/1", some 7⟩, rules := [{ kind := .duty, who := "high voltage source", what := "meet protection degree IPXXB under S9.1 test", refs := [⟨UsLaw.Cfr.T49.«s571.305», "", none⟩], quote := "The high voltage source (AC or DC)" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.305», "c/2", some 8⟩, rules := [{ kind := .duty, who := "electrical protection barrier", what := "maintain resistance to chassis below 0.1 ohms and between parts below 0.2", amt := "0.1 ohms and 0.2 ohms", scope := "within 2.5 meters", refs := [⟨UsLaw.Cfr.T49.«s571.305», "", none⟩], quote := "The resistance between exposed conductive parts" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.305», "c/3", some 9⟩, rules := [{ kind := .duty, who := "electrical protection barrier", what := "maintain voltage to chassis and between reachable exposed conductive parts <= 30VAC/60VDC", amt := "30 VAC or 60 VDC", scope := "within 2.5 meters", refs := [⟨UsLaw.Cfr.T49.«s571.305», "", none⟩], quote := "The voltage between exposed conductive parts" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.305», "c/4", some 10⟩, rules := [{ kind := .procedure, who := "tester", what := "insert specified resistor between positive terminal and electrical chassis", quote := "Insert a resistor with resistance Ro equal" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.305», "c/5", some 11⟩, rules := [{ kind := .duty, who := "electrical isolation monitoring system", what := "display warning visible to driver seated in designated seating position", quote := "The electrical isolation monitoring system indicator shall" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.305», "d", some 12⟩, rules := [{ kind := .permission, who := "tester", what := "inspect whether access probe touches live parts using mirror or fiberscope", quote := "A mirror or fiberscope may be used" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.305», "e", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.305», "e/i", some 14⟩, rules := [{ kind := .effect, who := "tester", what := "verify protection degree IPXXD or IPXXB if probe avoids touch and lamp off", quote := "The access probe does not touch high" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.305», "e/ii", some 15⟩, rules := [{ kind := .effect, who := "tester", what := "verify protection degree if stop face does not fully penetrate barrier", quote := "The stop face of the access probe" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.305», "e/ii/1", some 16⟩, rules := [{ kind := .procedure, who := "tester", what := "connect DC power supply, voltmeter, and ammeter per Figure 8", quote := "Connect the DC power supply, voltmeter and" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.305», "e/ii/2", some 17⟩, rules := [{ kind := .procedure, who := "tester", what := "adjust DC power supply current to more than 0.2 Amperes", amt := "0.2 Amperes", quote := "Adjust the voltage of the DC power" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.305», "e/ii/3", some 18⟩, rules := [{ kind := .procedure, who := "tester", what := "measure current I and voltage V", quote := "Measure the current I and the voltage" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.305», "e/ii/4", some 19⟩, rules := [{ kind := .procedure, who := "tester", what := "calculate resistance according to formula R = V / I", quote := "Calculate the resistance R according to the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.305», "e/ii/5", some 20⟩, rules := [{ kind := .permission, who := "tester", what := "calculate resistance between reachable parts using separately measured path resistances", scope := "within 2.5 meters", quote := "The resistance between two simultaneously reachable exposed" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.305», "e/c", some 21⟩, rules := [{ kind := .permission, who := "tester", what := "calculate voltage between reachable parts using separately measured chassis voltages", scope := "within 2.5 meters", quote := "The voltage between two simultaneously reachable exposed" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
+
+noncomputable def c_s571_305a : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s571.305a»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s571.305a», "", none⟩, rules := [{ kind := .purpose, who := "anyone", what := "specify protection requirements from electric shock, fire, explosion", scope := "/us/cfr/t49/s571.305a", quote := "S1. Scope. This standard specifies requirements" },
+        { kind := .purpose, who := "anyone", what := "reduce deaths and injuries from electrolyte leakage and shock", scope := "/us/cfr/t49/s571.305a", quote := "S2. Purpose. The purpose of this standard" },
+        { kind := .effect, who := "passenger cars, multipurpose passenger vehicles, trucks, and buses", what := "standard applies if working voltage and speed thresholds met", cond := ["propulsion working voltage > 60 VDC or > 30 VAC", "speed over 1.6 km > 40 km/h"], scope := "/us/cfr/t49/s571.305a", quote := "S3. Application. (a) This standard applies to passenger" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.305a», "b", some 0⟩, rules := [{ kind := .effect, who := "vehicles with GVWR <= 4,536 kg", what := "mandatory applicability begins September 1, 2027", when := "starting September 1, 2027", quote := "Mandatory applicability begins September 1, 2027, for vehicles" },
+        { kind := .effect, who := "vehicles with GVWR > 4,536 kg", what := "mandatory applicability begins September 1, 2028", when := "starting September 1, 2028", quote := "September 1, 2028, for vehicles with a gross vehicle" },
+        { kind := .effect, who := "small-volume manufacturers, final-stage manufacturers, and alterers", what := "one additional year provided to comply beyond standard dates", quote := "Small-volume manufacturers, final-stage manufacturers, and alterers are provided" },
+        { kind := .definition, who := "Active driving possible mode", what := "vehicle mode where accelerator pressure or brake release causes movement", quote := "Active driving possible mode means the vehicle mode" },
+        { kind := .definition, who := "Automatic disconnect", what := "device conductively separating high voltage source from electric power train", quote := "Automatic disconnect means a device that when triggered, conductively" },
+        { kind := .definition, who := "Breakout harness", what := "connector wires connected for testing to REESS on traction side", quote := "Breakout harness means connector wires that are connected" },
+        { kind := .definition, who := "Capacitor", what := "device used to store electrical energy with conductors and insulator", quote := "Capacitor means a device used to store electrical energy" },
+        { kind := .definition, who := "Charge connector", what := "conductive device establishing electrical connection to external power supply", quote := "Charge connector is a conductive device that, by insertion" },
+        { kind := .definition, who := "Chassis dynamometer", what := "mechanical device using fixed rollers to simulate road conditions", quote := "Chassis dynamometer means a mechanical device that uses" },
+        { kind := .definition, who := "Connector", what := "device providing mechanical connection/disconnection of high voltage conductors", quote := "Connector means a device providing mechanical connection and disconnection" },
+        { kind := .definition, who := "n C Rate", what := "constant current taking 1/n hours to charge/discharge REESS", quote := "n C Rate means the constant current of the REESS" },
+        { kind := .definition, who := "Direct contact", what := "contact of any person or persons with high voltage live parts", quote := "Direct contact is the contact of any person or persons" },
+        { kind := .definition, who := "Electric energy storage device", what := "high voltage source storing energy for vehicle propulsion", quote := "Electric energy storage device means a high voltage source" },
+        { kind := .definition, who := "Electric energy storage/conversion device", what := "high voltage source storing or converting energy for vehicle propulsion", quote := "Electric energy storage/conversion device means a high voltage source" },
+        { kind := .definition, who := "Electric energy storage/conversion system", what := "assembly of electrical components storing or converting propulsion energy", quote := "Electric energy storage/conversion system means an assembly of electrical" },
+        { kind := .definition, who := "Electric power train", what := "assembly of electrically connected components including storage/conversion and propulsion systems", quote := "Electric power train means an assembly of electrically connected" },
+        { kind := .definition, who := "Electrical chassis", what := "conductive parts whose electrical potential is reference and meet conditions", refs := [⟨UsLaw.Cfr.T49.«s571.305a», "b/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s571.305a», "b/2", some 2⟩], quote := "Electrical chassis means conductive parts of the vehicle" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.305a», "b/1", some 1⟩, rules := [{ kind := .effect, who := "conductive parts of the vehicle", what := "must be conductively linked together", quote := "Conductively linked together, and" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.305a», "b/2", some 2⟩, rules := [{ kind := .effect, who := "conductive parts of the vehicle", what := "must not be high voltage sources during normal vehicle operation", quote := "Not high voltage sources during normal vehicle operation." },
+        { kind := .definition, who := "Electrical isolation of a high voltage source in the vehicle", what := "electrical resistance to electrical chassis divided by working voltage", quote := "Electrical isolation of a high voltage source in the vehicle" },
+        { kind := .definition, who := "Electrical protection barrier", what := "part providing protection against direct contact with high voltage live parts", quote := "Electrical protection barrier is the part providing protection against" },
+        { kind := .definition, who := "Electrolyte leakage", what := "escape of liquid electrolyte from the REESS", quote := "Electrolyte leakage means the escape of liquid electrolyte from" },
+        { kind := .definition, who := "Exposed conductive part", what := "conductive part touchable under IPXXB not normally energized", quote := "Exposed conductive part is a conductive part that can be touched" },
+        { kind := .definition, who := "External charging mode", what := "vehicle mode when REESS charges connected to external supply", quote := "External charging mode means the vehicle mode when the REESS" },
+        { kind := .definition, who := "External electric power supply", what := "power supply external to vehicle charging energy storage device", quote := "External electric power supply is a power supply external to" },
+        { kind := .definition, who := "Fuel cell system", what := "system containing fuel cell stacks and associated processing/management systems", quote := "Fuel cell system is a system containing the fuel cell" },
+        { kind := .definition, who := "High voltage live part", what := "live part of a high voltage source", quote := "High voltage live part means a live part of a" },
+        { kind := .definition, who := "High voltage source", what := "electric component in power train with working voltage > 30 VAC/60 VDC", quote := "High voltage source means any electric component which is contained" },
+        { kind := .definition, who := "Indirect contact", what := "contact of any person or persons with exposed conductive parts", quote := "Indirect contact is the contact of any person or persons" },
+        { kind := .definition, who := "Live part", what := "conductive part of vehicle electrically energized under normal operation", quote := "Live part is a conductive part of the vehicle that is" },
+        { kind := .definition, who := "Luggage compartment", what := "space bounded by roof, floor, walls, bulkheads for luggage accommodation", quote := "Luggage compartment is the space in the vehicle for luggage" },
+        { kind := .definition, who := "Normal vehicle operation", what := "typical operation modes and conditions, excluding damage, fire, or maintenance", quote := "Normal vehicle operation includes operating modes and conditions that can" },
+        { kind := .definition, who := "Parking mode", what := "vehicle mode where power is turned off and vehicle stationary", quote := "Parking mode is the vehicle mode in which the vehicle" },
+        { kind := .definition, who := "Passenger compartment", what := "space for occupant accommodation bounded by roof, floor, and walls", quote := "Passenger compartment is the space for occupant accommodation that is" },
+        { kind := .definition, who := "Propulsion system", what := "assembly of components or circuits propelling vehicle using high voltage", quote := "Propulsion system means an assembly of electric or electro-mechanical" },
+        { kind := .definition, who := "Protection degree IPXXB", what := "protection from contact with live parts tested with jointed finger", quote := "Protection degree IPXXB is protection from contact with high" },
+        { kind := .definition, who := "Protection degree IPXXD", what := "protection from contact with live parts tested with test wire", quote := "Protection degree IPXXD is protection from contact with high" },
+        { kind := .definition, who := "Rechargeable Electrical Energy Storage System (REESS)", what := "rechargeable electric energy storage system providing energy for propulsion", quote := "Rechargeable Electrical Energy Storage System (REESS) means the rechargeable" },
+        { kind := .definition, who := "Rupture", what := "opening through casing permitting IPXXB probe to contact live parts", quote := "Rupture means an opening through the casing of the REESS" },
+        { kind := .definition, who := "Service disconnect", what := "device deactivating electrical circuit during checks and services of propulsion", quote := "Service disconnect is the device for deactivation of an electrical" },
+        { kind := .definition, who := "State of charge (SOC)", what := "available charge in REESS expressed as percentage of capacity", quote := "State of charge (SOC) means the available electrical charge" },
+        { kind := .definition, who := "Thermal event", what := "condition when REESS temperature significantly exceeds maximum operating temperature", quote := "Thermal event means the condition when the temperature within the" },
+        { kind := .definition, who := "Thermal runaway", what := "uncontrolled increase of cell temperature caused by exothermic reactions inside", quote := "Thermal runaway means an uncontrolled increase of cell temperature" },
+        { kind := .definition, who := "Thermal propagation", what := "sequential occurrence of thermal runaway triggered by a cell runaway", quote := "Thermal propagation means the sequential occurrence of thermal runaway" },
+        { kind := .definition, who := "VAC", what := "volts of alternating current expressed using root mean square value", quote := "VAC means volts of alternating current (AC) expressed using" },
+        { kind := .definition, who := "VDC", what := "volts of direct current (DC)", quote := "VDC means volts of direct current (DC)." },
+        { kind := .definition, who := "Vehicle charge inlet", what := "device on electric vehicle where charge connector is inserted", quote := "Vehicle charge inlet is the device on the electric vehicle" },
+        { kind := .definition, who := "Venting", what := "release of excessive internal pressure intended to preclude rupture/explosion", quote := "Venting means the release of excessive internal pressure from cell" },
+        { kind := .definition, who := "Working voltage", what := "highest root mean square voltage occurring across or between terminals", quote := "Working voltage means the highest root mean square voltage of" },
+        { kind := .duty, who := "vehicle with GVWR <= 4,536 kg", what := "meet requirements in S6, S8, S11, S13, and S14", quote := "Each vehicle with a GVWR of 4,536 kg or less shall meet" },
+        { kind := .duty, who := "heavy vehicle with GVWR > 4,536 kg other than school buses", what := "meet requirements in S6, S11, S13, and S14", quote := "Each heavy vehicle with a GVWR greater than 4,536 kg, other than" },
+        { kind := .duty, who := "school bus with GVWR > 4,536 kg", what := "meet requirements in S6, S8, S11, S13, and S14", quote := "Each school bus with a GVWR greater than 4,536 kg shall meet" },
+        { kind := .duty, who := "each vehicle to which standard applies", what := "meet requirements in S6.1 to S6.6 under S7 tests", quote := "Each vehicle to which this standard applies must meet the requirements" },
+        { kind := .duty, who := "vehicle manufacturer", what := "display figure 6 yellow/black symbol on or near high voltage devices", exc := ["barrier cannot be accessed without tools"], quote := "The symbol shown in figure 6 to this standard" },
+        { kind := .exemption, who := "electrical connectors or vehicle charge inlet", what := "symbol marking in figure 6 is not required", quote := "Markings are not required for electrical connectors or the vehicle" },
+        { kind := .duty, who := "vehicle manufacturer", what := "cover high voltage cables outside protection barriers with orange outer covering", quote := "Cables for high voltage sources which are not located within" },
+        { kind := .duty, who := "service disconnect opened without tools", what := "provide protection degree IPXXB under S7.3.1 procedures", quote := "For a service disconnect which can be opened, disassembled, or removed" },
+        { kind := .duty, who := "high voltage live parts inside passenger or luggage compartment", what := "provide protection degree IPXXD under S7.3.1 testing", quote := "Protection degree IPXXD shall be provided for high voltage live" },
+        { kind := .duty, who := "high voltage live parts outside passenger or luggage compartment", what := "provide protection degree IPXXB under S7.3.1 testing", exc := ["non-energized roof parts >= 3m wrap-around distance"], quote := "Protection degree IPXXB shall be provided for high voltage live parts in areas" },
+        { kind := .duty, who := "all connectors", what := "meet S6.1.4 when connected and satisfy separation conditions", refs := [⟨UsLaw.Cfr.T49.«s571.305a», "b/3", some 3⟩], quote := "All connectors shall provide direct contact protection by: (a)" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.305a», "b/3", some 3⟩, rules := [{ kind := .duty, who := "vehicle charge inlet", what := "meet S6.1.4 when connected and satisfy S6.1.6(a) or (b) direct contact", quote := "Direct contact protection for a vehicle charge inlet shall be provided" },
+        { kind := .duty, who := "exposed conductive parts of electrical protection barriers", what := "maintain resistance to electrical chassis less than 0.1 ohms", amt := "< 0.1 ohms", quote := "The resistance between all exposed conductive parts of electrical protection" },
+        { kind := .duty, who := "two simultaneously reachable exposed conductive parts < 2.5 meters apart", what := "maintain resistance less than 0.2 ohms under S7.3.2", amt := "< 0.2 ohms", quote := "The resistance between any two simultaneously reachable exposed conductive parts" },
+        { kind := .duty, who := "AC high voltage source", what := "maintain electrical isolation >= 500 ohms/volt under S7.2", amt := ">= 500 ohms/volt", quote := "500 ohms/volt for an AC high voltage source;" },
+        { kind := .duty, who := "AC high voltage source conductively connected to DC source", what := "maintain electrical isolation >= 100 ohms/volt if direct/indirect contact protected", amt := ">= 100 ohms/volt", quote := "100 ohms/volt for an AC high voltage source if" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.305a», "c", some 4⟩, rules := [{ kind := .duty, who := "DC high voltage source", what := "maintain electrical isolation >= 100 ohms/volt under S7.2", amt := ">= 100 ohms/volt", quote := "100 ohms/volt for a DC high voltage source." },
+        { kind := .exemption, who := "high voltage source connected to chassis <= 60 VDC component", what := "exempt from S6.3.1 isolation if source-to-chassis voltage <= 30 VAC/60 VDC", quote := "A high voltage source that is conductively connected to an" },
+        { kind := .duty, who := "vehicle charge inlet for AC external supply", what := "maintain electrical isolation to chassis >= 500 ohms/volt when disconnected", amt := ">= 500 ohms/volt", quote := "" },
+        { kind := .duty, who := "DC high voltage sources of vehicles with fuel cell system", what := "monitor with electrical isolation monitoring system that displays visual warning", quote := "DC high voltage sources of vehicles with a fuel cell" },
+        { kind := .duty, who := "electrical isolation monitoring visual warning", what := "provide visual warning to driver or front row occupants", quote := "the visual warning display must be provided to the driver." },
+        { kind := .duty, who := "motor vehicle charged conductively through grounded external supply", what := "provide device enabling chassis conductive connection to earth ground before charging", quote := "a device to enable conductive connection of the electrical chassis" },
+        { kind := .duty, who := "vehicle manufacturer", what := "give driver indication upon first placing in active driving possible mode", exc := ["engine provides propulsion power upon activation"], quote := "At least a momentary indication shall be given to the" },
+        { kind := .duty, who := "vehicle manufacturer", what := "inform leaving driver by auditory or visual signal if still active", quote := "When leaving the vehicle, the driver shall be informed by" },
+        { kind := .duty, who := "vehicle with externally chargeable electric energy storage device", what := "prohibit vehicle movement > 150 mm while charge connector connected", amt := "<= 150 mm", quote := "vehicle movement of more than 150 mm by" },
+        { kind := .procedure, who := "tester", what := "measure high voltage with voltmeter having internal resistance >= 10 MΩ", amt := ">= 10 MΩ", quote := "voltage is measured as shown in figure 1 to this" },
+        { kind := .procedure, who := "tester", what := "make post-crash isolation measurements at least 10 seconds post-impact", when := ">= 10 seconds post-impact", quote := "All post-crash voltage measurements for determining electrical isolation" },
+        { kind := .procedure, who := "tester", what := "make post-crash voltage and capacitor energy measurements 10-60 seconds post-impact", when := "10 to 60 seconds post-impact", quote := "All post-crash voltage measurements for determining the voltage levels" },
+        { kind := .procedure, who := "tester", what := "measure voltage from specified sides of automatic disconnect after test", quote := "S7.1.1 For a high voltage source that has" },
+        { kind := .procedure, who := "tester", what := "ensure Vb >= working voltage before vehicle crash test", amt := ">= working voltage", quote := "Before a vehicle crash test, Vb is equal to" },
+        { kind := .procedure, who := "tester", what := "measure V1 and V2 to electrical chassis as shown in figures", quote := "S7.1.3 Voltage V1 is measured between the negative" },
+        { kind := .procedure, who := "tester", what := "determine electrical isolation Ri inserting Ro and measuring V1' or V2'", quote := "S7.2 Test method for determining electrical isolation. Measure" },
+        { kind := .procedure, who := "tester", what := "evaluate direct contact barrier protection inserting probe with specified test force", amt := "9-11 N IPXXB, 1-2 N IPXXD", quote := "S7.3.1 Test method to evaluate protection from direct" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.305a», "d", some 5⟩, rules := [{ kind := .permission, who := "tester", what := "inspect probe contact using mirror or fiberscope", quote := "A mirror or fiberscope may be used to inspect whether" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.305a», "e", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.305a», "e/1", some 7⟩, rules := [{ kind := .effect, who := "IPXXD or IPXXB protection degree", what := "verified when access probe does not touch live parts", quote := "(1) The access probe does not touch high voltage" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.305a», "e/2", some 8⟩, rules := [{ kind := .effect, who := "IPXXD or IPXXB protection degree", what := "verified when stop face does not fully penetrate barrier", quote := "(2) The stop face of the access probe does" },
+        { kind := .procedure, who := "tester", what := "measure indirect contact resistance using resistance tester supplying >= 0.2 A", amt := ">= 0.2 A", quote := "S7.3.2 Test method to evaluate protection against indirect" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.305a», "e/3", some 9⟩, rules := [{ kind := .procedure, who := "tester", what := "measure indirect contact current I and voltage V under figure 8", quote := "(3) Measure the current I and the voltage V" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.305a», "e/4", some 10⟩, rules := [{ kind := .effect, who := "tester", what := "calculate resistance R = V/I", quote := "(4) Calculate the resistance R according to the formula," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.305a», "e/5", some 11⟩, rules := [{ kind := .permission, who := "tester", what := "calculate resistance between reachable parts using separately measured path resistances", quote := "(5) The resistance between two simultaneously reachable exposed conductive" },
+        { kind := .procedure, who := "tester", what := "measure voltage between exposed conductive parts and chassis or each other", quote := "S7.3.3 Test method to determine voltage between exposed" },
+        { kind := .procedure, who := "tester", what := "test on-board electrical isolation monitoring system prior to impact test", quote := "S7.4 Test method for evaluating on-board electrical isolation" },
+        { kind := .procedure, who := "tester", what := "measure capacitor voltages Vb, V1, V2 and calculate energy", quote := "S7.5 Test method for determining post-crash energy in capacitors." },
+        { kind := .duty, who := "vehicle with GVWR <= 4,536 kg", what := "meet post-crash safety requirements S8.1 through S8.4 under S9 tests", quote := "Each vehicle with a GVWR of 4,536 kg or" },
+        { kind := .duty, who := "school bus with GVWR > 4,536 kg", what := "meet post-crash safety requirements S8.1 through S8.4 under S9.5 test", quote := "Each school bus with a GVWR greater than 4,536" },
+        { kind := .prohibition, who := "vehicle", what := "fire or explosion in any vehicle part until 1 hour post-impact", when := "impact to 1 hour after test sequence", quote := "there shall be no evidence of fire or explosion in" },
+        { kind := .duty, who := "high voltage source", what := "meet electrical isolation, voltage limit, physical barrier, or capacitor energy", quote := "S8.2 Electrical safety. After each test specified in" },
+        { kind := .duty, who := "electric energy storage/conversion devices", what := "remain attached by at least one anchorage and not enter compartment", quote := "S8.3 Electric energy storage/conversion device retention. During and" },
+        { kind := .duty, who := "electric energy storage devices", what := "leak <= 5.0 L electrolyte and zero visible trace into passenger compartment", amt := "<= 5.0 L", quote := "S8.4 Electrolyte leakage from electric energy storage devices." },
+        { kind := .effect, who := "test vehicle", what := "subjected to single barrier crash test followed by static rollover", quote := "S9. Crash test specifications. A test vehicle with a" },
+        { kind := .procedure, who := "tester", what := "perform frontal, rear, side, static rollover, or moving barrier crash tests", quote := "S9.1 Frontal barrier crash. The test vehicle," },
+        { kind := .procedure, who := "tester", what := "set energy storage device state of charge per S10.1(a)-(c)", quote := "S10.1 State of charge. The electric energy storage" },
+        { kind := .procedure, who := "tester", what := "configure vehicle power switch, brakes, tires, and loading per S10.2", quote := "S10.2 Vehicle conditions. The switch or device that" },
+        { kind := .procedure, who := "tester", what := "rotate vehicle horizontally in 90° increments holding each for 5 minutes", quote := "S10.3 Static rollover test conditions. The vehicle is rotated" },
+        { kind := .procedure, who := "tester", what := "apply referenced conditions from § 571.301 and § 571.214 for crash tests", refs := [⟨UsLaw.Cfr.T49.«s571.301», "", none⟩, ⟨UsLaw.Cfr.T49.«s571.214», "", none⟩], quote := "S10.4 Rear moving barrier impact test conditions. The" },
+        { kind := .duty, who := "vehicle to which standard applies", what := "meet S11.1 during S12 tests and S11.2 warning requirement", quote := "Each vehicle to which the standard applies shall meet the" },
+        { kind := .prohibition, who := "REESS", what := "electrolyte leakage, rupture, venting, fire, or explosion during S12 tests", quote := "there shall be no evidence of electrolyte leakage, rupture," },
+        { kind := .duty, who := "high voltage sources", what := "maintain isolation resistance >= 100 ohms/volt measured after S12 tests", amt := ">= 100 ohms/volt", quote := "(b) The isolation resistance of the high voltage sources" },
+        { kind := .duty, who := "vehicle controls managing REESS", what := "provide visual warning to driver or front row occupants upon operational failure", quote := "S11.2 In the event of operational failure of the" },
+        { kind := .procedure, who := "tester", what := "conduct overcharge test at 10-30 °C with REESS at 90-95% SOC", quote := "S12.1 Overcharge test. The overcharge test is conducted" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.305a», "f", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.305a», "f/1", some 13⟩, rules := [{ kind := .procedure, who := "tester", what := "continue charging until overcharge protection control terminates current", quote := "overcharge protection control terminates the charge" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.305a», "f/2", some 14⟩, rules := [{ kind := .procedure, who := "tester", what := "continue charging until REESS temperature reaches 10 °C above maximum", quote := "REESS temperature is 10 °C above" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.305a», "f/3", some 15⟩, rules := [{ kind := .procedure, who := "tester", what := "continue charging until 12 hours have passed since start", quote := "12 hours have passed since" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.305a», "g", some 16⟩, rules := [{ kind := .procedure, who := "tester", what := "perform standard cycle in accordance with S12.6", cond := ["charge and discharge are permitted"], refs := [⟨UsLaw.Cfr.T49.«s571.305a», "j/3/i", some 29⟩], quote := "standard cycle is performed in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.305a», "h", some 17⟩, rules := [{ kind := .procedure, who := "tester", what := "observe vehicle for 1 hour for leakage, rupture, venting, fire, explosion", quote := "vehicle is observed for 1 hour" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.305a», "i", some 18⟩, rules := [{ kind := .duty, who := "manufacturer", what := "specify appropriate location and attachment points to connect breakout harness", scope := "S12.2 over-discharge test", quote := "manufacturer must specify an appropriate location(s)" },
+        { kind := .procedure, who := "tester", what := "connect external charge/discharge equipment to breakout harness", scope := "S12.2 over-discharge test", quote := "external charge/discharge equipment, with maximum voltage" },
+        { kind := .procedure, who := "tester", what := "set switch to activated position and discharge REESS under conditions", scope := "S12.2 over-discharge test", quote := "vehicle switch or device that provides" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.305a», "i/1", some 19⟩, rules := [{ kind := .procedure, who := "tester", what := "continue discharging until over-discharge protection control terminates discharge current", scope := "S12.2 over-discharge test", quote := "over-discharge protection control terminates the discharge" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.305a», "i/2", some 20⟩, rules := [{ kind := .procedure, who := "tester", what := "continue discharging until REESS temperature gradient is below 4 °C", scope := "S12.2 over-discharge test", quote := "temperature gradient of the REESS is" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.305a», "i/3", some 21⟩, rules := [{ kind := .procedure, who := "tester", what := "continue discharging until 25 percent working voltage, then perform cycle", scope := "S12.2 over-discharge test", refs := [⟨UsLaw.Cfr.T49.«s571.305a», "j/3/i", some 29⟩], quote := "vehicle is discharged to 25 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.305a», "i/3/i", some 22⟩, rules := [{ kind := .duty, who := "manufacturer", what := "specify appropriate location and attachment points to connect breakout harness", scope := "S12.3 overcurrent test", quote := "manufacturer must specify an appropriate location(s)" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.305a», "i/3/d", some 24⟩, rules := [{ kind := .procedure, who := "tester", what := "continue charging until over-current protection control terminates charge current", scope := "S12.3 overcurrent test", quote := "over-current protection control terminates the charge" },
+        { kind := .procedure, who := "tester", what := "continue charging until REESS temperature gradient is below 4 °C", scope := "S12.3 overcurrent test", refs := [⟨UsLaw.Cfr.T49.«s571.305a», "j/3/i", some 29⟩], quote := "temperature gradient of the REESS is" },
+        { kind := .procedure, who := "tester", what := "observe vehicle for 1 hour for leakage, rupture, venting, fire, explosion", scope := "S12.3 overcurrent test", quote := "vehicle is observed for 1 hour" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.305a», "j", some 25⟩, rules := [{ kind := .procedure, who := "tester", what := "conduct overtemperature test on chassis dynamometer until stopping condition met", scope := "S12.4 over-temperature test", quote := "overtemperature test is conducted at ambient" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.305a», "j/1", some 26⟩, rules := [{ kind := .procedure, who := "tester", what := "continue discharge/charge until vehicle terminates discharge/charge cycle", scope := "S12.4 over-temperature test", quote := "vehicle terminates the discharge/charge cycle" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.305a», "j/2", some 27⟩, rules := [{ kind := .procedure, who := "tester", what := "continue discharge/charge until REESS temperature gradient is below 4 °C", scope := "S12.4 over-temperature test", quote := "temperature gradient of the REESS is" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.305a», "j/3", some 28⟩, rules := [{ kind := .duty, who := "manufacturer", what := "specify appropriate location and attachment points to connect breakout harness", scope := "S12.5 external short circuit test", refs := [⟨UsLaw.Cfr.T49.«s571.305a», "j/3/i", some 29⟩], quote := "manufacturer must specify an appropriate location(s)" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.305a», "j/3/i", some 29⟩, rules := [{ kind := .duty, who := "vehicle", what := "provide auditory and visual warning to driver within 3 minutes", when := "in active driving possible mode", scope := "S13 warning", quote := "vehicle shall provide a warning to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.305a», "j/3/c", some 30⟩, rules := [{ kind := .duty, who := "vehicle", what := "maintain electrical isolation specified in S6.3.1 and S6.3.2", scope := "S14 water exposure safety", refs := [⟨UsLaw.Cfr.T49.«s571.305a», "j/3/c", some 30⟩], quote := "" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 24, some 25, some 26, some 27, some 28, some 29, some 30] }
+
+noncomputable def c_s571_307 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s571.307»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s571.307», "", none⟩, rules := [{ kind := .purpose, who := "motor vehicle hydrogen fuel systems", what := "reduce deaths and injuries occurring from fires", quote := "purpose of this standard is to reduce" },
+        { kind := .duty, who := "motor vehicle", what := "comply with standard requirements", when := "manufactured on or after September 1, 2028", scope := "compressed hydrogen gas propelled vehicles", quote := "applies to each motor vehicle manufactured on" },
+        { kind := .definition, who := "Check valve", what := "valve that prevents reverse flow", quote := "Check valve means a valve that" },
+        { kind := .definition, who := "Closure devices", what := "specified valves controlling hydrogen flow into/out of CHSS", quote := "Closure devices mean the check valve(s)" },
+        { kind := .definition, who := "Container", what := "pressure-bearing component storing continuous volume of hydrogen fuel", quote := "Container means a pressure-bearing component" },
+        { kind := .definition, who := "Container attachments", what := "non-pressure bearing parts providing support or protection to container", quote := "Container attachments mean non-pressure bearing parts" },
+        { kind := .definition, who := "Compressed hydrogen storage system (CHSS)", what := "system that stores compressed hydrogen fuel for vehicle", quote := "Compressed hydrogen storage system (CHSS) means" },
+        { kind := .definition, who := "Enclosed or semi-enclosed spaces", what := "passenger compartment, luggage compartment, and space under hood", quote := "Enclosed or semi-enclosed spaces means the" },
+        { kind := .definition, who := "Fuel cell system", what := "system containing fuel cell stacks and associated management systems", quote := "Fuel cell system means a system containing" },
+        { kind := .definition, who := "Fueling receptacle", what := "equipment to which fueling nozzle attaches to transfer fuel", quote := "Fueling receptacle means the equipment to" },
+        { kind := .definition, who := "Fuel lines", what := "all piping, tubing, joints, and related flow components", quote := "Fuel lines means all piping, tubing, joints" },
+        { kind := .definition, who := "Hydrogen concentration", what := "percentage of hydrogen molecules within mixture with air", quote := "Hydrogen concentration means the percentage of" },
+        { kind := .definition, who := "Hydrogen fuel system", what := "receptacle, CHSS, fuel cell or engine, lines, exhaust", quote := "Hydrogen fuel system means the fueling receptacle" },
+        { kind := .definition, who := "Luggage compartment", what := "bounded space in vehicle for luggage, cargo, or goods", quote := "Luggage compartment means the space in" },
+        { kind := .definition, who := "Maximum allowable working pressure (MAWP)", what := "highest gauge pressure permitted under normal operating conditions", quote := "Maximum allowable working pressure (MAWP) means" },
+        { kind := .definition, who := "Nominal working pressure (NWP)", what := "settled pressure when fully fueled at 15 °C", quote := "Nominal working pressure (NWP) means the" },
+        { kind := .definition, who := "Normal milliliter", what := "gas quantity occupying 1 mL at 0 °C, 1 atm", quote := "Normal milliliter means a quantity of" },
+        { kind := .definition, who := "Passenger compartment", what := "space for occupant accommodation bounded by roof, floor, walls", quote := "Passenger compartment means the space for" },
+        { kind := .definition, who := "Pressure relief device (PRD)", what := "device activated under specified conditions releasing hydrogen", quote := "Pressure relief device (PRD) means a device" },
+        { kind := .definition, who := "Rechargeable electrical energy storage system (REESS)", what := "rechargeable energy storage system providing electrical propulsion energy", quote := "Rechargeable electrical energy storage system (REESS)" },
+        { kind := .definition, who := "Service door", what := "door allowing occupant entry and exit under normal conditions", quote := "Service door means a door that allows" },
+        { kind := .definition, who := "Shut-off valve", what := "valve defaulting to closed position when unpowered", quote := "Shut-off valve means a valve between" },
+        { kind := .definition, who := "State of charge (SOC)", what := "density ratio of hydrogen between actual and NWP condition", quote := "State of charge (SOC) means the" },
+        { kind := .definition, who := "Thermally-activated pressure relief device (TPRD)", what := "non-reclosing PRD activated by temperature to open", quote := "Thermally-activated pressure relief device (TPRD) means" },
+        { kind := .duty, who := "compressed hydrogen fueling receptacle", what := "prevent reverse flow to the atmosphere", quote := "fueling receptacle shall prevent reverse flow" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.307», "b", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.307», "b/1", some 1⟩, rules := [{ kind := .duty, who := "motor vehicle", what := "display statement \"Compressed hydrogen gas only\" on label", quote := "statement, “Compressed hydrogen gas only.”" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.307», "b/2", some 2⟩, rules := [{ kind := .duty, who := "motor vehicle", what := "display service pressure statement on label", quote := "statement, “Service pressure ____________MPa (_________psig).”" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.307», "b/3", some 3⟩, rules := [{ kind := .duty, who := "motor vehicle", what := "display inspection and service life statement on label", quote := "statement, “See instructions on fuel container(s)" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.307», "c", some 4⟩, rules := [{ kind := .duty, who := "fueling receptacle", what := "ensure positive locking of the fueling nozzle", quote := "fueling receptacle shall ensure positive locking" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.307», "d", some 5⟩, rules := [{ kind := .duty, who := "fueling receptacle", what := "be protected from ingress of dirt and water", quote := "fueling receptacle shall be protected from" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.307», "e", some 6⟩, rules := [{ kind := .prohibition, who := "motor vehicle manufacturer", what := "install fueling receptacle in enclosed or semi-enclosed spaces", quote := "receptacle shall not be installed in" },
+        { kind := .duty, who := "outlet of vent line for TPRD", what := "be protected from ingress of dirt and water", cond := ["present"], quote := "outlet of the vent line for" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.307», "e/1", some 7⟩, rules := [{ kind := .prohibition, who := "hydrogen gas discharge from TPRD", what := "impinge upon enclosed or semi-enclosed spaces", quote := "discharge from TPRD(s) of the CHSS" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.307», "e/2", some 8⟩, rules := [{ kind := .prohibition, who := "hydrogen gas discharge from TPRD", what := "impinge upon any vehicle wheel housing", quote := "Any vehicle wheel housing;" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.307», "e/3", some 9⟩, rules := [{ kind := .prohibition, who := "hydrogen gas discharge from TPRD", what := "impinge upon container(s)", quote := "Container(s);" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.307», "e/4", some 10⟩, rules := [{ kind := .prohibition, who := "hydrogen gas discharge from TPRD", what := "impinge upon REESS(s)", quote := "REESS(s);" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.307», "e/5", some 11⟩, rules := [{ kind := .prohibition, who := "hydrogen gas discharge from TPRD", what := "impinge upon emergency exit(s) identified in FMVSS 217", refs := [⟨UsLaw.Cfr.T49.«s571.217», "", none⟩], quote := "Any emergency exit(s) as identified" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.307», "e/6", some 12⟩, rules := [{ kind := .prohibition, who := "hydrogen gas discharge from TPRD", what := "impinge upon any service door(s)", quote := "Any service door(s)." },
+        { kind := .prohibition, who := "hydrogen concentration at exhaust point of discharge", what := "exceed average 4.0 percent by volume per three seconds", refs := [⟨UsLaw.Cfr.T49.«s571.307», "h", some 15⟩], quote := "Exceed an average of 4.0 percent" },
+        { kind := .prohibition, who := "hydrogen concentration at exhaust point of discharge", what := "exceed 8.0 percent by volume at any time", refs := [⟨UsLaw.Cfr.T49.«s571.307», "h", some 15⟩], quote := "Exceed 8.0 percent by volume at" },
+        { kind := .duty, who := "motor vehicle", what := "provide warning within 10 seconds of first test gas", refs := [⟨UsLaw.Cfr.T49.«s571.307», "g", some 14⟩], quote := "warning in accordance with S5.1.6 shall" },
+        { kind := .duty, who := "main shut-off valve", what := "close within 10 seconds of second test gas", refs := [⟨UsLaw.Cfr.T49.«s571.307», "g", some 14⟩], quote := "main shut-off valve shall close within" },
+        { kind := .duty, who := "motor vehicle", what := "maintain enclosed spaces hydrogen concentration below 3.0 percent", refs := [⟨UsLaw.Cfr.T49.«s571.307», "g", some 14⟩], quote := "hydrogen concentration in the enclosed or" },
+        { kind := .prohibition, who := "hydrogen fuel system downstream of shut-off valves", what := "exhibit observable leakage", refs := [⟨UsLaw.Cfr.T49.«s571.307», "i", some 19⟩], quote := "shall not exhibit observable leakage." },
+        { kind := .duty, who := "motor vehicle", what := "provide driver or front occupants visual signal warning", quote := "warning shall be given to the driver" },
+        { kind := .duty, who := "motor vehicle with GVWR 4536 kg or less", what := "meet post-crash requirements in S5.2.1 through S5.2.4", refs := [⟨UsLaw.Cfr.T49.«s571.307», "e/6", some 12⟩, ⟨UsLaw.Cfr.T49.«s571.307», "i", some 19⟩], quote := "GVWR) of 4,536 kg or" },
+        { kind := .duty, who := "school bus with GVWR greater than 4536 kg", what := "meet post-crash requirements in S5.2.1 through S5.2.4", refs := [⟨UsLaw.Cfr.T49.«s571.307», "e/6", some 12⟩, ⟨UsLaw.Cfr.T49.«s571.307», "i", some 19⟩], quote := "school bus with a GVWR greater" },
+        { kind := .prohibition, who := "volumetric flow of hydrogen gas leakage", what := "exceed average 118 normal liters per minute", cond := ["hydrogen gas used for testing"], refs := [⟨UsLaw.Cfr.T49.«s571.307», "i", some 19⟩], quote := "not exceed an average of 118" },
+        { kind := .prohibition, who := "volumetric flow of helium gas leakage", what := "exceed average 88.5 normal litres per minute", cond := ["helium used for testing"], refs := [⟨UsLaw.Cfr.T49.«s571.307», "i", some 19⟩], quote := "not exceed an average of 88.5" },
+        { kind := .duty, who := "motor vehicle", what := "meet at least one of S5.2.2(a), (b), or (c)", refs := [⟨UsLaw.Cfr.T49.«s571.307», "e/6", some 12⟩], quote := "vehicle shall meet at least one of" },
+        { kind := .prohibition, who := "hydrogen gas leakage", what := "result in enclosed hydrogen concentration exceeding 4.0 percent", when := "60 minutes after impact", refs := [⟨UsLaw.Cfr.T49.«s571.307», "f", some 13⟩], quote := "result in a hydrogen concentration in the" },
+        { kind := .prohibition, who := "helium gas leakage", what := "result in enclosed helium concentration exceeding 3.0 percent", when := "60 minutes after impact", refs := [⟨UsLaw.Cfr.T49.«s571.307», "f", some 13⟩], quote := "result in a helium concentration in the" },
+        { kind := .duty, who := "shut-off valve of CHSS", what := "close within 5 seconds of the crash", quote := "shut-off valve of the CHSS shall" },
+        { kind := .duty, who := "container(s)", what := "remain attached to vehicle by at least one component anchorage", quote := "container(s) shall remain attached to the" },
+        { kind := .prohibition, who := "motor vehicle", what := "have fire in or around vehicle during test", quote := "shall be no fire in or around" },
+        { kind := .duty, who := "test vehicle with GVWR 4536 kg or less", what := "undergo one single barrier crash test", refs := [⟨UsLaw.Cfr.T49.«s571.307», "e/6", some 12⟩, ⟨UsLaw.Cfr.T49.«s571.307», "i", some 19⟩], quote := "subject to any one single barrier crash" },
+        { kind := .duty, who := "school bus with GVWR greater than 4536 kg", what := "undergo contoured barrier crash test of S6.1.4", refs := [⟨UsLaw.Cfr.T49.«s571.307», "e/6", some 12⟩, ⟨UsLaw.Cfr.T49.«s571.307», "i", some 19⟩], quote := "subject to the contoured barrier crash test" },
+        { kind := .exemption, who := "test vehicle", what := "need not meet further crash test requirements", cond := ["already subjected and evaluated to single barrier crash test"], quote := "vehicle need not meet further test requirements" },
+        { kind := .procedure, who := "test vehicle", what := "impact fixed collision barrier up to 48.0 km/h", refs := [⟨UsLaw.Cfr.T49.«s571.301», "", none⟩], quote := "traveling longitudinally forward at any speed up" },
+        { kind := .procedure, who := "test vehicle", what := "be impacted rearward by barrier moving up to 80.0 km/h", refs := [⟨UsLaw.Cfr.T49.«s571.301», "", none⟩], quote := "impacted from the rear by a barrier" },
+        { kind := .procedure, who := "test vehicle", what := "be impacted laterally by deformable barrier at 52.0-54.0 km/h", refs := [⟨UsLaw.Cfr.T49.«s571.214», "", none⟩], quote := "moving deformable barrier moving at any speed" },
+        { kind := .procedure, who := "test vehicle", what := "be impacted at any angle by contoured barrier up to 48.0 km/h", refs := [⟨UsLaw.Cfr.T49.«s571.301», "", none⟩], quote := "moving contoured barrier assembly, specified in" },
+        { kind := .procedure, who := "test operator", what := "measure initial and final pressure and temperature over calculated time interval", quote := "P0 (MPa), and temperature, T0" },
+        { kind := .procedure, who := "test operator", what := "calculate initial mass of hydrogen in CHSS using specified equations", quote := "initial mass of hydrogen M0 (g)" },
+        { kind := .procedure, who := "test operator", what := "calculate final mass of hydrogen in CHSS using specified equations", quote := "final mass of hydrogen in the CHSS" },
+        { kind := .procedure, who := "test operator", what := "calculate average hydrogen volumetric flow rate using equation 9", quote := "average hydrogen flow rate over the" },
+        { kind := .procedure, who := "test operator", what := "measure helium pressure and temperature over calculated time interval", quote := "helium pressure, P0 (MPa), and" },
+        { kind := .procedure, who := "test operator", what := "calculate initial mass of helium in CHSS using specified equations", quote := "initial mass of helium M0 (g)" },
+        { kind := .procedure, who := "test operator", what := "calculate final mass of helium in CHSS using specified equations", quote := "final mass of helium Mf (g)" },
+        { kind := .procedure, who := "test operator", what := "calculate average helium volumetric flow rate using equation 17", quote := "average helium flow rate over the time" },
+        { kind := .procedure, who := "sensor", what := "measure hydrogen, helium, or oxygen reduction", quote := "Sensors shall measure either the accumulation" },
+        { kind := .duty, who := "sensor", what := "have at least 5 percent accuracy and 25 percent full-scale capability", quote := "Sensors shall have an accuracy of" },
+        { kind := .procedure, who := "test operator", what := "locate sensors in passenger and luggage compartments at specified distances", quote := "sensors shall be located in the" },
+        { kind := .duty, who := "test operator", what := "securely mount sensors and protect from debris and projectiles", quote := "sensors shall be securely mounted on" },
+        { kind := .duty, who := "test vehicle", what := "be located indoors or outdoors protected from wind", quote := "vehicle shall be located either indoors" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.307», "f", some 13⟩, rules := [{ kind := .procedure, who := "test operator", what := "collect sensor data at least every 5 seconds for 60 minutes", quote := "Data from the sensors shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.307», "g", some 14⟩, rules := [{ kind := .procedure, who := "test operator", what := "compile data into three-data-point rolling average", refs := [⟨UsLaw.Cfr.T49.«s571.307», "e/6", some 12⟩], quote := "compiled into a three-data-point rolling" },
+        { kind := .procedure, who := "test operator", what := "operate vehicle propulsion system at least 5 minutes prior to testing", quote := "propulsion system shall be operated for" },
+        { kind := .procedure, who := "test operator", what := "use two specified mixtures of air and hydrogen gas", quote := "Two mixtures of air and hydrogen" },
+        { kind := .procedure, who := "test operator", what := "conduct test without influence of wind", quote := "test shall be conducted without influence" },
+        { kind := .procedure, who := "test operator", what := "enclose leakage detector with cover and attach gas induction hose", quote := "vehicle hydrogen leakage detector located in" },
+        { kind := .procedure, who := "test operator", what := "expose detector to continuous first test gas flow until warning turns on", quote := "exposed to continuous flow of the" },
+        { kind := .procedure, who := "test operator", what := "expose detector to second test gas flow until main shut-off closes", quote := "exposed to continuous flow of the second" },
+        { kind := .procedure, who := "test operator", what := "conduct enclosed spaces test without influence of wind", quote := "test shall be conducted without influence of" },
+        { kind := .procedure, who := "test operator", what := "prepare vehicle to simulate remotely controllable hydrogen releases", quote := "prepared to simulate remotely controllable hydrogen" },
+        { kind := .duty, who := "test operator", what := "install hydrogen concentration detector in enclosed or semi-enclosed spaces", quote := "concentration detector shall be installed in" },
+        { kind := .procedure, who := "test operator", what := "close vehicle doors, windows, and other covers", quote := "doors, windows and other covers are" },
+        { kind := .procedure, who := "test operator", what := "operate vehicle propulsion system for at least 5 minutes", quote := "propulsion system shall be operated for at" },
+        { kind := .procedure, who := "test operator", what := "simulate leak using remote controllable function", quote := "leak shall be simulated using the" },
+        { kind := .procedure, who := "test operator", what := "measure hydrogen concentration continuously until test end", quote := "concentration is measured continuously until the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.307», "h", some 15⟩, rules := [{ kind := .effect, who := "test for enclosed spaces and detection systems", what := "complete 5 minutes after leak or when concentration stable for 3 minutes", quote := "test is completed 5 minutes after" },
+        { kind := .procedure, who := "test operator", what := "operate propulsion system for at least 5 minutes before and during test", exc := ["deactivated during S6.5(c) steps"], refs := [⟨UsLaw.Cfr.T49.«s571.307», "h/1", some 16⟩, ⟨UsLaw.Cfr.T49.«s571.307», "h/2", some 17⟩, ⟨UsLaw.Cfr.T49.«s571.307», "h/3", some 18⟩], quote := "operated for at least five minutes" },
+        { kind := .procedure, who := "test operator", what := "place measurement device along centerline within 100 mm of exhaust", quote := "measuring section of the measuring device" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.307», "h/1", some 16⟩, rules := [{ kind := .procedure, who := "test operator", what := "shut down fuel cell system while measuring exhaust hydrogen concentration", quote := "fuel cell system shall be shut" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.307», "h/2", some 17⟩, rules := [{ kind := .procedure, who := "test operator", what := "immediately restart fuel cell system while measuring exhaust hydrogen concentration", quote := "fuel cell system shall be immediately" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.307», "h/3", some 18⟩, rules := [{ kind := .procedure, who := "test operator", what := "set vehicle to \"off\" after one minute and measure until shutdown", quote := "vehicle shall be set to the" },
+        { kind := .duty, who := "exhaust measurement device", what := "have resolution time under 300 milliseconds and response under 2 seconds", quote := "measurement device shall have a resolution" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.307», "i", some 19⟩, rules := [{ kind := .duty, who := "test operator", what := "fill vehicle CHSS to 90 to 100 percent NWP", quote := "CHSS shall be filled with hydrogen" },
+        { kind := .procedure, who := "test operator", what := "operate propulsion system for at least 5 minutes before and during test", quote := "propulsion system shall be operated for" },
+        { kind := .procedure, who := "test operator", what := "evaluate hydrogen leakage downstream of shut-off valves using liquid", quote := "evaluated at accessible sections of the" },
+        { kind := .duty, who := "test vehicle", what := "meet S5.2 requirements at all points within specified condition ranges", refs := [⟨UsLaw.Cfr.T49.«s571.307», "e/6", some 12⟩], quote := "requirements of S5.2 shall be met" },
+        { kind := .procedure, who := "test operator", what := "install CHSS instrumentation before crash test", exc := ["vehicle has accurate instrumentation"], quote := "instrumentation is installed in the CHSS" },
+        { kind := .procedure, who := "test operator", what := "purge CHSS before filling with hydrogen or helium gas", cond := ["necessary"], quote := "CHSS is then purged, if" },
+        { kind := .procedure, who := "test operator", what := "calculate target fill pressure using equation 18", quote := "target fill pressure Ptarget shall be" },
+        { kind := .duty, who := "test operator", what := "fill container(s) between 95.0 and 100.0 percent target fill pressure", quote := "container(s) shall be filled to any" },
+        { kind := .duty, who := "test operator", what := "maintain vehicle at rest between 2.0 and 3.0 hours before crash", refs := [⟨UsLaw.Cfr.T49.«s571.307», "e/6", some 12⟩], quote := "maintained at rest for any duration" },
+        { kind := .duty, who := "test operator", what := "keep shut-off valves in normal driving condition immediately prior to impact", quote := "valves located in the fuel system" },
+        { kind := .duty, who := "test operator", what := "disengage parking brake and put transmission in neutral prior to crash", quote := "parking brake is disengaged and the" },
+        { kind := .duty, who := "test operator", what := "inflate tires to manufacturer's specifications", quote := "Tires are inflated to manufacturer's specifications." },
+        { kind := .procedure, who := "test operator", what := "load passenger car to unloaded vehicle weight plus cargo capacity and dummies", refs := [⟨UsLaw.Cfr.T49.«s571.307», "e/6", some 12⟩], quote := "loaded to its unloaded vehicle weight" },
+        { kind := .procedure, who := "test operator", what := "load MPV, truck, or bus with GVWR 10,000 lbs or less as specified", refs := [⟨UsLaw.Cfr.T49.«s571.307», "e/6", some 12⟩], quote := "multipurpose passenger vehicle, truck, or" },
+        { kind := .procedure, who := "test operator", what := "load school bus with GVWR greater than 10,000 lbs as specified", refs := [⟨UsLaw.Cfr.T49.«s571.307», "e/6", some 12⟩], quote := "school bus with a GVWR greater than 10,000" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
+
+noncomputable def c_s571_308 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s571.308»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s571.308», "", none⟩, rules := [{ kind := .purpose, who := "CHSS", what := "specify requirements for compressed hydrogen storage systems", quote := "specifies requirements for compressed hydrogen storage" },
+        { kind := .purpose, who := "standard", what := "reduce deaths and injuries occurring from fires and explosions", quote := "reduce deaths and injuries occurring from fires" },
+        { kind := .effect, who := "vehicle", what := "standard applies to vehicle equipped with compressed hydrogen gas fuel", exc := ["only equipped with cryo-compressed or solid-state systems"], when := "manufactured on or after September 1, 2028", quote := "applies to each motor vehicle manufactured on" },
+        { kind := .definition, who := "BPO", what := "manufacturer-supplied median burst pressure for batch of new containers", quote := "BPO means the vehicle manufacturer-supplied median" },
+        { kind := .definition, who := "Burst", what := "to break apart or to break open", quote := "Burst means to break apart or" },
+        { kind := .definition, who := "Burst pressure", what := "highest pressure achieved for container tested per S6.2.2.1", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "Burst pressure means the highest pressure achieved" },
+        { kind := .definition, who := "Check valve", what := "valve that prevents reverse flow", quote := "Check valve means a valve that prevents" },
+        { kind := .definition, who := "Closure devices", what := "check valve, shut-off valve, and thermally-activated pressure relief device", quote := "Closure devices mean the check valve(s), shut-off" },
+        { kind := .definition, who := "Container", what := "pressure-bearing component of CHSS storing continuous volume of hydrogen", quote := "Container means a pressure-bearing component of" },
+        { kind := .definition, who := "Container attachments", what := "non-pressure bearing parts providing additional support or protection to container", quote := "Container attachments mean non-pressure bearing parts" },
+        { kind := .definition, who := "Compressed hydrogen storage system (CHSS)", what := "system that stores compressed hydrogen fuel for hydrogen-fueled vehicle", quote := "Compressed hydrogen storage system (CHSS) means" },
+        { kind := .definition, who := "Cryo-compressed hydrogen storage system", what := "system storing hydrogen by high pressure compression and simultaneous cooling", quote := "Cryo-compressed hydrogen storage system means a" },
+        { kind := .definition, who := "Hydrogen fuel system", what := "fueling receptacle, CHSS, fuel cell or engine, lines, exhausts", quote := "Hydrogen fuel system means the fueling receptacle" },
+        { kind := .definition, who := "Nominal working pressure (NWP)", what := "settled pressure in container or CHSS at 100% SOC, 15 °C", quote := "Nominal working pressure (NWP) means the" },
+        { kind := .definition, who := "Normal milliliter", what := "gas quantity occupying one milliliter at 0 °C, 1 atm", quote := "Normal milliliter means a quantity of gas" },
+        { kind := .definition, who := "Pressure relief device (PRD)", what := "device used to release hydrogen to prevent system failure", quote := "Pressure relief device (PRD) means a" },
+        { kind := .definition, who := "Service life (of a container)", what := "timeframe during which service usage is authorized by vehicle manufacturer", quote := "Service life (of a container) means" },
+        { kind := .definition, who := "Shut-off valve", what := "valve defaulting to closed position when unpowered", quote := "Shut-off valve means a valve between" },
+        { kind := .definition, who := "Solid-state hydrogen storage system", what := "system storing hydrogen at ambient temperatures and low pressures within solids", quote := "Solid-state hydrogen storage system means a" },
+        { kind := .definition, who := "State of charge (SOC)", what := "density ratio of hydrogen between actual condition and NWP condition", quote := "State of charge (SOC) means the" },
+        { kind := .definition, who := "Thermally-activated pressure relief device (TPRD)", what := "non-reclosing PRD activated by temperature to open and release hydrogen", quote := "Thermally-activated pressure relief device (TPRD) means" },
+        { kind := .definition, who := "TPRD sense point", what := "instrumentation that detects elevated temperature for activating a TPRD", quote := "TPRD sense point means instrumentation that" },
+        { kind := .duty, who := "vehicle CHSS", what := "include shut-off valve, check valve, and TPRD", quote := "Each vehicle CHSS shall include the following" },
+        { kind := .duty, who := "vehicle CHSS", what := "have a NWP of 70 MPa or less", amt := "<= 70 MPa", quote := "have a NWP of 70 MPa" },
+        { kind := .duty, who := "vehicle container, closure device, and CHSS", what := "meet applicable performance test requirements in Table 2", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "meet the applicable performance test requirements" },
+        { kind := .duty, who := "vehicle manufacturer", what := "specify in writing within 15 business days whether composite is glass", when := "upon request", quote := "specify upon request, in writing and within" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.308», "a", some 0⟩, rules := [{ kind := .duty, who := "container", what := "maintain burst pressure of not less than 2 times NWP", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "shall not be less than 2" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.308», "b", some 1⟩, rules := [{ kind := .duty, who := "container", what := "maintain burst pressure not less than 3.5 times NWP", cond := ["container has glass-fiber composite primary constituent"], refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "shall not be less than 3.5" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.308», "b/1", some 2⟩, rules := [{ kind := .duty, who := "container", what := "not leak nor burst for at least 7,500 cycles", cond := ["vehicle GVWR is 10,000 pounds or less"], refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "Shall not leak nor burst for at" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.308», "b/2", some 3⟩, rules := [{ kind := .duty, who := "container", what := "not burst for additional 14,500 cycles", cond := ["vehicle GVWR is 10,000 pounds or less"], refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "Thereafter shall not burst for an additional" },
+        { kind := .duty, who := "container", what := "not leak nor burst for at least 11,000 cycles", cond := ["vehicle GVWR is over 10,000 pounds"], refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "Shall not leak nor burst for at" },
+        { kind := .duty, who := "container", what := "not burst for additional 11,000 cycles", cond := ["vehicle GVWR is over 10,000 pounds"], refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "Thereafter shall not burst for an additional" },
+        { kind := .duty, who := "container", what := "not leak nor burst when subjected to durability test sequence", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "A new container shall not leak nor" },
+        { kind := .duty, who := "container", what := "achieve burst pressure not less than 0.8 times BPO", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "burst pressure of the container at the" },
+        { kind := .duty, who := "vehicle manufacturer", what := "specify BPO in writing within 15 business days", when := "upon request", quote := "specify upon request, in writing and within" },
+        { kind := .effect, who := "container", what := "deemed to have failed durability test", cond := ["drop test damage prevents further testing per S6.2.3.4"], refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "shall be considered to have failed to" },
+        { kind := .duty, who := "vehicle manufacturer", what := "specify center of gravity in writing within 15 business days", cond := ["asymmetric container"], when := "upon request", quote := "specify upon request, in writing, and within" },
+        { kind := .duty, who := "tester", what := "remove removable container attachments and retain unremovable ones during test", exc := ["all-metal container"], refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "Container attachments designed to be removed shall" },
+        { kind := .prohibition, who := "tester", what := "reinstall removed attachments for remainder of S5.1.2", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "removed shall not be reinstalled for the" },
+        { kind := .duty, who := "container", what := "undergo chemical exposure and ambient-temperature cycling per S6.2.3.4", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "exposed to chemicals in accordance with S6.2.3.4" },
+        { kind := .duty, who := "container", what := "undergo high temperature static pressure test per S6.2.3.5", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "pressurized to any pressure between (or equal" },
+        { kind := .duty, who := "container", what := "undergo extreme temperature pressure cycling test per S6.2.3.6", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "pressure cycled in accordance with S6.2.3.6" },
+        { kind := .duty, who := "container", what := "undergo residual pressure test per S6.2.3.1", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "hydraulically pressurized in accordance with S6.2.3.1" },
+        { kind := .duty, who := "CHSS", what := "meet permeation and leak requirements of S5.1.3.2 and not burst", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "meet the permeation and leak requirements specified" },
+        { kind := .duty, who := "CHSS container", what := "not burst during residual pressure test per S5.1.3.3", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "container of the CHSS shall not burst" },
+        { kind := .duty, who := "CHSS container", what := "achieve burst pressure not less than 0.8 times BPO", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "end of the sequence of tests in" },
+        { kind := .duty, who := "CHSS", what := "cycle hydrogen gas 500 cycles per Table 3", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "pressure cycled using hydrogen gas for 500" },
+        { kind := .duty, who := "CHSS", what := "discharge no more than 46 mL/h per litre capacity", amt := "<= 46 mL/h per litre", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "not discharge hydrogen more than 46 millilitres" },
+        { kind := .duty, who := "CHSS container", what := "hold hydraulic pressure between 1.800 and 1.850 times NWP", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "hydraulically pressurized in accordance with S6.2.3.1 to" },
+        { kind := .duty, who := "CHSS container", what := "not burst during fire test per S6.2.5", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "container shall not burst. The pressure inside" },
+        { kind := .duty, who := "CHSS", what := "depressurize to 1 MPa or less within specified fire time", amt := "<= 1 MPa", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "pressure inside the CHSS shall fall to" },
+        { kind := .prohibition, who := "CHSS", what := "produce jet flames greater than 0.5 m from leaks", amt := "<= 0.5 m", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "shall not result in jet flames greater" },
+        { kind := .duty, who := "TPRD", what := "vent continuously", cond := ["venting occurs through TPRD"], quote := "venting shall be continuous" },
+        { kind := .prohibition, who := "TPRD", what := "activate during specified test procedures", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "TPRD shall not activate at any point" },
+        { kind := .duty, who := "TPRD", what := "undergo sequential testing per S6.2.6.1.8, S6.2.6.1.9, and S6.2.6.1.10", cond := ["subjected to pressure cycling per S6.2.6.1.1"], refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "sequentially tested in accordance with S6.2.6.1.8, S6.2.6.1.9" },
+        { kind := .duty, who := "TPRD", what := "leak no more than 10 normal milliliters per hour", amt := "<= 10 NmL/hour", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "not exhibit leakage greater than 10 normal" },
+        { kind := .duty, who := "TPRD", what := "activate within 2 minutes of average new TPRD activation time", amt := "<= 2 minutes", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "activate within no more than 2 minutes" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.308», "b/3", some 7⟩, rules := [{ kind := .duty, who := "TPRD", what := "maintain flow rate of at least 90 percent baseline", amt := ">= 90%", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "flow rate of at least 90 percent" },
+        { kind := .duty, who := "TPRD", what := "activate in less than ten hours at specified activation temperature", amt := "< 10 hours", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "activate in less than ten hours when" },
+        { kind := .duty, who := "TPRD", what := "not activate in under 500 hours and leak <= 10 NmL/hour", amt := ">= 500 hours, <= 10 NmL/hour", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "not activate in less than 500 hours" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.308», "c", some 11⟩, rules := [{ kind := .duty, who := "TPRD", what := "undergo sequential testing per S6.2.6.1.8(a)(3), S6.2.6.1.9, and S6.2.6.1.10", cond := ["subjected to temperature cycling per S6.2.6.1.3"], refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "sequentially tested in accordance with S6.2.6.1.8(a)(3), S6.2.6.1.9" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.308», "c/1", some 12⟩, rules := [{ kind := .duty, who := "TPRD", what := "leak no more than 10 NmL/hour", amt := "<= 10 NmL/hour", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "not exhibit leakage greater than 10 NmL/hour" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.308», "c/2", some 13⟩, rules := [{ kind := .duty, who := "TPRD", what := "activate within 2 minutes of average new TPRD activation time", amt := "<= 2 minutes", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "activate within no more than 2 minutes" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.308», "c/3", some 14⟩, rules := [{ kind := .duty, who := "TPRD", what := "maintain flow rate of at least 90 percent baseline", amt := ">= 90%", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "flow rate of at least 90 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.308», "d", some 15⟩, rules := [{ kind := .duty, who := "TPRD", what := "undergo sequential testing per S6.2.6.1.8, S6.2.6.1.9, and S6.2.6.1.10", cond := ["subjected to salt corrosion testing per S6.2.6.1.4"], refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "sequentially tested in accordance with S6.2.6.1.8, S6.2.6.1.9" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.308», "d/1", some 16⟩, rules := [{ kind := .duty, who := "TPRD", what := "leak no more than 10 NmL/hour", amt := "<= 10 NmL/hour", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "not exhibit leakage greater than 10 NmL/hour" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.308», "d/2", some 17⟩, rules := [{ kind := .duty, who := "TPRD", what := "activate within 2 minutes of average new TPRD activation time", amt := "<= 2 minutes", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "activate within no more than 2 minutes" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.308», "d/3", some 18⟩, rules := [{ kind := .duty, who := "TPRD", what := "maintain flow rate of at least 90 percent baseline", amt := ">= 90%", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "flow rate of at least 90 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.308», "e", some 19⟩, rules := [{ kind := .duty, who := "TPRD", what := "not crack, soften, or swell and undergo sequential tests", cond := ["subjected to vehicle environment testing per S6.2.6.1.5"], refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "not show signs of cracking, softening, or" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.308», "e/1", some 20⟩, rules := [{ kind := .duty, who := "TPRD", what := "leak no more than 10 NmL/hour", amt := "<= 10 NmL/hour", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "not exhibit leakage greater than 10 NmL/hour" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.308», "e/2", some 21⟩, rules := [{ kind := .duty, who := "TPRD", what := "activate within 2 minutes of average new TPRD activation time", amt := "<= 2 minutes", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "activate within no more than 2 minutes" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.308», "e/3", some 22⟩, rules := [{ kind := .duty, who := "TPRD", what := "maintain flow rate of at least 90 percent baseline", amt := ">= 90%", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "flow rate of at least 90 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.308», "f", some 23⟩, rules := [{ kind := .prohibition, who := "TPRD", what := "exhibit visible cracking or delaminating", cond := ["subjected to stress corrosion cracking testing"], refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "not exhibit visible cracking or delaminating" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.308», "g", some 24⟩, rules := [{ kind := .duty, who := "TPRD", what := "undergo drop, vibration, and subsequent sequential testing", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "subjected to drop and vibration testing in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.308», "g/1", some 25⟩, rules := [{ kind := .duty, who := "TPRD", what := "leak no more than 10 NmL/hour", amt := "<= 10 NmL/hour", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "not exhibit leakage greater than 10 NmL/hour" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.308», "g/2", some 26⟩, rules := [{ kind := .duty, who := "TPRD", what := "activate within 2 minutes of average new TPRD activation time", amt := "<= 2 minutes", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "activate within no more than 2 minutes" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.308», "g/3", some 27⟩, rules := [{ kind := .duty, who := "TPRD", what := "maintain flow rate of at least 90 percent baseline", amt := ">= 90%", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "flow rate of at least 90 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.308», "h", some 28⟩, rules := [{ kind := .duty, who := "TPRD", what := "leak no more than 10 NmL/hour", amt := "<= 10 NmL/hour", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "not exhibit leakage greater than 10 NmL/hour" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.308», "h/i", some 29⟩, rules := [{ kind := .duty, who := "three new TPRDs", what := "differ in activation time by 2 minutes or less", amt := "<= 2 minutes", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "maximum difference in the activation time between" },
+        { kind := .duty, who := "check valve and shut-off valve", what := "not leak to prevent pressurization nor burst under 250% NWP", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "not leak to an extent that prevents" },
+        { kind := .duty, who := "check valve and shut-off valve", what := "leak no more than 10 NmL/hour", amt := "<= 10 NmL/hour", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "not exhibit leakage greater than 10 NmL/hour" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.308», "h/c/1", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.308», "i", some 32⟩, rules := [{ kind := .duty, who := "check valve", what := "reseat and prevent reverse flow after 13,500 ambient cycles", amt := "13,500 cycles", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "reseat and prevent reverse flow after each" },
+        { kind := .duty, who := "check valve", what := "reseat and prevent reverse flow after 750 high-temperature cycles", amt := "750 cycles", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "same check valve shall reseat and prevent" },
+        { kind := .duty, who := "check valve", what := "reseat and prevent reverse flow after 750 low-temperature cycles", amt := "750 cycles", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "reseat and prevent reverse flow after each cycle when subjected to 750 pressure cycles in accordance with S6.2.6.2.3 of this standard to any pressure between 80.0" },
+        { kind := .duty, who := "check valve", what := "undergo chatter flow testing per S6.2.6.2.4", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "subjected to chatter flow testing in accordance" },
+        { kind := .duty, who := "check valve", what := "leak no more than 10 NmL/hour", amt := "<= 10 NmL/hour", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "not exhibit leakage greater than 10 NmL/hour" },
+        { kind := .duty, who := "check valve", what := "not burst at < 250% NWP or < 80% baseline burst", exc := ["burst pressure exceeds 400 percent NWP"], refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "nor burst at less than 250 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.308», "v/i", some 34⟩, rules := [{ kind := .duty, who := "shut-off valve", what := "undergo 45,000 pressure cycles per S6.2.6.2.3", amt := "45,000 cycles", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "subjected to 45,000 pressure cycles in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.308», "v/ii", some 35⟩, rules := [{ kind := .duty, who := "shut-off valve", what := "undergo 2,500 high-temperature pressure cycles per S6.2.6.2.3", amt := "2,500 cycles", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "subjected to 2,500 pressure cycles in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.308», "v/iii", some 36⟩, rules := [{ kind := .duty, who := "shut-off valve", what := "undergo 2,500 low-temperature pressure cycles per S6.2.6.2.3", amt := "2,500 cycles", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "subjected to 2,500 pressure cycles in accordance with S6.2.6.2.3 of this standard to any pressure between 80.0" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.308», "v/iv", some 37⟩, rules := [{ kind := .duty, who := "shut-off valve", what := "undergo chatter flow testing per S6.2.6.2.4", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "subjected to chatter flow testing in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.308», "v/v", some 38⟩, rules := [{ kind := .duty, who := "shut-off valve", what := "leak no more than 10 NmL/hour", amt := "<= 10 NmL/hour", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "not exhibit leakage greater than 10 NmL/hour" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.308», "v/vi", some 39⟩, rules := [{ kind := .duty, who := "shut-off valve", what := "not burst at < 250% NWP or < 80% baseline burst", exc := ["burst pressure exceeds 400 percent NWP"], refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "nor burst at less than 250 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.308», "v/d", some 40⟩, rules := [{ kind := .duty, who := "valve", what := "undergo sequential leak and strength testing", cond := ["subjected to salt corrosion testing per S6.2.6.1.4"], refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "tested sequentially in accordance with S6.2.6.2.2 followed" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.308», "v/d/1", some 41⟩, rules := [{ kind := .duty, who := "valve", what := "leak no more than 10 NmL/hour", amt := "<= 10 NmL/hour", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "not exhibit leakage greater than 10 NmL/hour" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.308», "v/d/2", some 42⟩, rules := [{ kind := .duty, who := "valve", what := "not burst at < 250% NWP or < 80% baseline burst", exc := ["burst pressure exceeds 400 percent NWP"], refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "nor burst at less than 250 percent" },
+        { kind := .duty, who := "valve", what := "not show cracking, softening, swelling and undergo sequential tests", cond := ["subjected to vehicle environment testing"], refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "not show signs of cracking, softening, or" },
+        { kind := .duty, who := "valve", what := "leak no more than 10 NmL/hour", amt := "<= 10 NmL/hour", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "valve shall not exhibit leakage greater than" },
+        { kind := .duty, who := "valve", what := "not burst at < 250% NWP or < 80% baseline burst", exc := ["burst pressure exceeds 400 percent NWP"], refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "nor burst at less than 250 percent NWP, nor burst at less than 80 percent of the burst pressure of the new unit tested in accordance with S5.1.5.2(a) unless the burst pressure of the valve exceeds 400 percent" },
+        { kind := .duty, who := "shut-off valve", what := "have resistance >= 240 kΩ and meet electrical test requirements", amt := ">= 240 kΩ, <= 10 NmL/hour", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "minimum resistance of 240 kΩ between" },
+        { kind := .duty, who := "valve", what := "undergo sequential leak and strength testing", cond := ["subjected to vibration testing per S6.2.6.2.6"], refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "tested sequentially in accordance with S6.2.6.2.2 followed" },
+        { kind := .duty, who := "valve", what := "leak no more than 10 NmL/hour", amt := "<= 10 NmL/hour", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "valve shall not exhibit leakage greater than 10 NmL/hour; (2)" },
+        { kind := .duty, who := "valve", what := "not burst at < 250% NWP or < 80% baseline burst", exc := ["burst pressure exceeds 400 percent NWP"], refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "nor burst at less than 250 percent NWP, nor burst at less than 80 percent of the burst pressure of the new unit tested in accordance with S5.1.5.2(a) unless the burst pressure of the valve exceeds 400 percent NWP. (h)" },
+        { kind := .prohibition, who := "valve", what := "exhibit visible cracking or delaminating", cond := ["subjected to stress corrosion cracking testing"], refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "not exhibit visible cracking or delaminating when" },
+        { kind := .duty, who := "vehicle container", what := "bear permanent legible label with specified info for service life", quote := "permanently labeled with the information specified in" },
+        { kind := .duty, who := "vehicle container", what := "include manufacturer contact info on label", quote := "inserting the vehicle manufacturer's name, address" },
+        { kind := .duty, who := "vehicle container", what := "include serial number on label", quote := "container serial number" },
+        { kind := .duty, who := "vehicle container", what := "include month and year of manufacture on label", quote := "inserting the month and year of manufacture" },
+        { kind := .duty, who := "vehicle container", what := "include NWP on label not exceeding 70 MPa", amt := "<= 70 MPa", quote := "inserting the nominal working pressure which shall" },
+        { kind := .duty, who := "vehicle container", what := "include statement Compressed Hydrogen Gas Only on label", quote := "statement “Compressed Hydrogen Gas Only.”" },
+        { kind := .duty, who := "vehicle container", what := "include Do Not Use After date on label", quote := "mark the end of the vehicle manufacturer's" },
+        { kind := .duty, who := "vehicle container", what := "include inspection intervals on label based on vehicle GVWR", quote := "visually inspected for damage and deterioration after" },
+        { kind := .duty, who := "tester", what := "sample pressure cycling data at least at 1 Hz", amt := ">= 1 Hz", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "data sampling for pressure cycling under S6.2" },
+        { kind := .procedure, who := "tester", what := "perform container burst test", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "hydraulically pressurized until burst and the burst" },
+        { kind := .procedure, who := "tester", what := "perform container pressure cycling test", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "pressure cycled at any pressure between 1.0" },
+        { kind := .permission, who := "vehicle manufacturer", what := "specify hydraulic pressure cycle profile within specifications", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "manufacturer may specify a hydraulic pressure cycle" },
+        { kind := .duty, who := "vehicle manufacturer", what := "submit cycling profile in writing within 15 business days", when := "upon request", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "submit this profile to NHTSA immediately and" },
+        { kind := .power, who := "NHTSA", what := "determine hydraulic pressure cycle profile if manufacturer fails to submit", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "otherwise, NHTSA shall determine the profile" },
+        { kind := .procedure, who := "tester", what := "conduct drop impact test in one of four orientations", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "dropped in any one of the following" },
+        { kind := .procedure, who := "tester", what := "conduct surface damage test with cuts and pendulum impacts", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "surface damage test consists of surface cut" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.308», "v/d/3", some 43⟩, rules := [{ kind := .procedure, who := "tester", what := "expose container to specified chemical solutions and pressure cycle", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.308», "v/d/4", some 44⟩, rules := [{ kind := .procedure, who := "tester", what := "perform high temperature static pressure test", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.308», "v/d/5", some 45⟩, rules := [{ kind := .procedure, who := "tester", what := "perform extreme temperature pressure cycling test", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "pressure cycled from any pressure between 1.0" },
+        { kind := .procedure, who := "tester", what := "conduct ambient and extreme temperature gas pressure cycling test", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "pressure cycled from any pressure between 1.0 MPa and 2.0 MPa up to any pressure within the specified peak pressure range" },
+        { kind := .procedure, who := "tester", what := "conduct gas permeation test for 500 hours or steady state", amt := "<= 500 hours", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "continue for 500 hours or until" },
+        { kind := .procedure, who := "tester", what := "verify fire test configuration using pre-test checkout", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "pre-test checkout procedure in this section" },
+        { kind := .procedure, who := "tester", what := "conduct localized and engulfing fire test on CHSS", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "CHSS to be fire tested shall" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.308», "v/m", some 46⟩, rules := [{ kind := .effect, who := "engulfing fire zone", what := "includes localized zone and extends toward nearest TPRD up to 1.65 m", amt := "<= 1.65 m", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "engulfing fire zone includes the localized fire" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.308», "v/m/1", some 47⟩, rules := [{ kind := .procedure, who := "tester", what := "terminate fire test at 1 MPa or 60 minutes", cond := ["vehicle GVWR is 10,000 pounds or less"], amt := "60 minutes", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "total test time of 60 minutes" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.308», "v/m/2", some 48⟩, rules := [{ kind := .procedure, who := "tester", what := "terminate fire test at 1 MPa or 120 minutes", cond := ["vehicle GVWR is over 10,000 pounds"], amt := "120 minutes", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "total test time of 120 minutes" },
+        { kind := .procedure, who := "tester", what := "conduct TPRD pressure cycling test for 15,000 cycles", amt := "15,000 cycles", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "undergoes 15,000 internal pressure cycles at" },
+        { kind := .procedure, who := "tester", what := "conduct TPRD accelerated life test on two TPRDs", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "Two TPRDs undergo testing; one at" },
+        { kind := .procedure, who := "tester", what := "conduct TPRD temperature cycling test for 15 thermal cycles", amt := "15 cycles", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "repeated until 15 thermal cycles have" },
+        { kind := .procedure, who := "tester", what := "conduct salt corrosion test for 100 daily cycles", amt := "100 cycles", refs := [⟨UsLaw.Cfr.T49.«s571.5», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.308», "v/m/3", some 49⟩, rules := [{ kind := .procedure, who := "tester", what := "prepare salt solution with specified chemical components", refs := [⟨UsLaw.Cfr.T49.«s571.5», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.308», "v/m/4", some 50⟩, rules := [{ kind := .duty, who := "tester", what := "use reagent grade or food grade salts and ASTM Type IV water", refs := [⟨UsLaw.Cfr.T49.«s571.5», "", none⟩], quote := "Sodium Chloride must be reagent grade or" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.308», "v/m/5", some 51⟩, rules := [{ kind := .duty, who := "tester", what := "dissolve calcium chloride or sodium bicarbonate separately in water", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "calcium chloride or sodium bicarbonate material must" },
+        { kind := .procedure, who := "tester", what := "conduct vehicle environment test by exposing device to fluids", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "external surfaces of the closure device are" },
+        { kind := .procedure, who := "tester", what := "conduct stress corrosion cracking test in moist ammonia air mixture", amt := "240 to 242 hours", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "continuously exposed to a moist ammonia air" },
+        { kind := .procedure, who := "tester", what := "conduct TPRD drop and vibration test", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "dropped in free fall from any height" },
+        { kind := .procedure, who := "tester", what := "conduct TPRD leak test across temperature ranges", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "observed for leakage while immersed in a" },
+        { kind := .procedure, who := "tester", what := "conduct TPRD bench top activation test", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "inserted into the oven or chimney, the" },
+        { kind := .procedure, who := "tester", what := "conduct TPRD flow rate test", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "subjected to flow testing using hydrogen, air" },
+        { kind := .procedure, who := "tester", what := "conduct valve hydrostatic strength test", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "hydrostatic pressure is then increased at a" },
+        { kind := .procedure, who := "tester", what := "conduct valve leak test across temperature ranges", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "unit is observed for leakage while immersed" },
+        { kind := .procedure, who := "tester", what := "conduct valve extreme temperature pressure cycling test", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "valve unit is connected to a test" },
+        { kind := .procedure, who := "tester", what := "conduct valve chatter flow test for 24 to 26 hours", amt := "24 to 26 hours", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "subjected to between 24.0 hours and" },
+        { kind := .procedure, who := "tester", what := "conduct electrical testing on shut-off valve", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "solenoid valve is connected to a variable" },
+        { kind := .procedure, who := "tester", what := "conduct valve vibration test along three axes", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "vibrated for any duration between 30.0" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 7, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 31, some 32, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51] }
+
+noncomputable def c_s571_4 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s571.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s571.4», "", none⟩, rules := [{ kind := .definition, who := "any", what := "totality of items or values, any one selectable by Administration", scope := "/us/cfr/t49/s571", quote := "The word any, used in connection" }] }],
     worded := [none] }
 
-noncomputable def c_s1014_160 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1014.160»,
+noncomputable def c_s571_401 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s571.401»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.160», "a", some 0⟩, rules := [{ kind := .duty, who := "agency", what := "take appropriate steps to ensure effective communication", quote := "shall take appropriate steps to ensure effective" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.160», "a/1", some 1⟩, rules := [{ kind := .duty, who := "agency", what := "furnish appropriate auxiliary aids for equal program participation", quote := "shall furnish appropriate auxiliary aids where necessary" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.160», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "agency", what := "give primary consideration to requests of handicapped person", quote := "shall give primary consideration to the requests" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.160», "a/1/ii", some 3⟩, rules := [{ kind := .exemption, who := "agency", what := "provide individually prescribed or personal devices or readers", quote := "need not provide individually prescribed devices, readers" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.160», "a/2", some 4⟩, rules := [{ kind := .duty, who := "agency", what := "use TDDs or equally effective telecommunication systems", cond := ["communicating with applicants and beneficiaries by telephone"], quote := "telecommunication devices for deaf person (TDD's)" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.160», "b", some 5⟩, rules := [{ kind := .duty, who := "agency", what := "ensure interested persons can obtain accessibility information", quote := "shall ensure that interested persons, including persons" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.160», "c", some 6⟩, rules := [{ kind := .duty, who := "agency", what := "provide signage directing users to accessible facility information", scope := "primary entrance to inaccessible facilities", quote := "shall provide signage at a primary entrance" },
-        { kind := .duty, who := "agency", what := "use international symbol for accessibility at accessible entrances", scope := "primary entrance of accessible facility", quote := "international symbol for accessibility shall be used" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.160», "d", some 7⟩, rules := [{ kind := .exemption, who := "agency", what := "take action causing fundamental alteration or undue burdens", refs := [⟨UsLaw.Cfr.T49.«s1014.160», "", none⟩], quote := "does not require the agency to take" },
-        { kind := .duty, who := "agency", what := "prove compliance would cause alteration or undue burdens", cond := ["personnel believe alteration or burdens would occur"], refs := [⟨UsLaw.Cfr.T49.«s1014.160», "", none⟩], quote := "has the burden of proving that compliance" },
-        { kind := .duty, who := "agency head or designee", what := "decide alteration or undue burdens with written reasons", quote := "decision that compliance would result in such" },
-        { kind := .duty, who := "agency", what := "take alternate action ensuring maximum benefits and services", cond := ["action would result in alteration or burdens"], refs := [⟨UsLaw.Cfr.T49.«s1014.160», "", none⟩], quote := "shall take any other action that would" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s571.401», "", none⟩, rules := [{ kind := .purpose, who := "passenger cars with trunk compartments", what := "establish interior trunk release mechanism requirements", quote := "" },
+        { kind := .exemption, who := "passenger cars with back doors", what := "standard does not apply", refs := [⟨UsLaw.Cfr.T49.«s571.401», "", none⟩], quote := "" },
+        { kind := .definition, who := "back door", what := "cargo loading back end door or door system", quote := "" },
+        { kind := .definition, who := "trunk compartment", what := "cargo space satisfying specific separation and size requirements", refs := [⟨UsLaw.Cfr.T49.«s571.401», "1", some 0⟩, ⟨UsLaw.Cfr.T49.«s571.401», "2", some 1⟩, ⟨UsLaw.Cfr.T49.«s571.401», "3", some 2⟩, ⟨UsLaw.Cfr.T49.«s571.401», "4", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.401», "1", some 0⟩, rules := [{ kind := .definition, who := "trunk compartment condition", what := "space intended for carrying luggage or cargo", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.401», "2", some 1⟩, rules := [{ kind := .definition, who := "trunk compartment condition", what := "space wholly separated from occupant compartment", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.401», "3", some 2⟩, rules := [{ kind := .definition, who := "trunk compartment condition", what := "space having a trunk lid", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.401», "4", some 3⟩, rules := [{ kind := .definition, who := "trunk compartment condition", what := "space fits Part 572 Subpart C dummy with lid latched", quote := "" },
+        { kind := .definition, who := "trunk compartment exclusion", what := "sub-compartment within trunk compartment excluded", quote := "" },
+        { kind := .definition, who := "trunk lid", what := "moveable exterior cargo body panel not passenger entry point", quote := "" },
+        { kind := .duty, who := "passenger car with trunk compartment", what := "install internal automatic or manual trunk release mechanism", refs := [⟨UsLaw.Cfr.T49.«s571.401», "4/i", some 4⟩, ⟨UsLaw.Cfr.T49.«s571.401», "4/ii", some 5⟩, ⟨UsLaw.Cfr.T49.«s571.401», "4/iii", some 6⟩], quote := "" },
+        { kind := .permission, who := "passenger car manufacturer", what := "select compliance option between S4.2(a) or S4.2(b)", when := "at vehicle certification", quote := "" },
+        { kind := .prohibition, who := "passenger car manufacturer", what := "change compliance option after certifying vehicle", when := "after certifying vehicle", quote := "" },
+        { kind := .duty, who := "manual release mechanism", what := "include visible feature inside closed trunk", refs := [⟨UsLaw.Cfr.T49.«s571.401», "4", some 3⟩], quote := "" },
+        { kind := .duty, who := "automatic release mechanism", what := "unlatch lid within 5 minutes when person inside", refs := [⟨UsLaw.Cfr.T49.«s571.401», "4", some 3⟩], quote := "" },
+        { kind := .duty, who := "release mechanism", what := "completely release lid from all latching positions", exc := ["front trunk covered by S4.3(b)"], refs := [⟨UsLaw.Cfr.T49.«s571.401», "4/i", some 4⟩, ⟨UsLaw.Cfr.T49.«s571.401», "4/ii", some 5⟩, ⟨UsLaw.Cfr.T49.«s571.401», "4/iii", some 6⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.401», "4/i", some 4⟩, rules := [{ kind := .duty, who := "release mechanism", what := "release front trunk lid from all latching positions", cond := ["passenger car is stationary"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.401», "4/ii", some 5⟩, rules := [{ kind := .duty, who := "release mechanism", what := "release front trunk lid from primary latching position", cond := ["passenger car moving forward under 5 km/h"], amt := "5 km/h", quote := "" },
+        { kind := .permission, who := "release mechanism", what := "release front trunk lid from all latching positions", cond := ["passenger car moving forward under 5 km/h"], amt := "5 km/h", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.401», "4/iii", some 6⟩, rules := [{ kind := .duty, who := "release mechanism", what := "release front trunk lid from primary latching position", cond := ["passenger car moving forward at 5 km/h or more"], amt := "5 km/h", quote := "" },
+        { kind := .prohibition, who := "release mechanism", what := "release front trunk lid from secondary latching position", cond := ["passenger car moving forward at 5 km/h or more"], amt := "5 km/h", quote := "" },
+        { kind := .exemption, who := "front trunk passenger cars with front opening lids", what := "exempt from standard requirements until September 1, 2002", when := "until September 1, 2002", refs := [⟨UsLaw.Cfr.T49.«s571.401», "4/i", some 4⟩, ⟨UsLaw.Cfr.T49.«s571.401», "4/ii", some 5⟩, ⟨UsLaw.Cfr.T49.«s571.401», "4/iii", some 6⟩], quote := "" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s571_403 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s571.403»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s571.403», "", none⟩, rules := [{ kind := .purpose, who := "platform lifts", what := "prevent injuries and fatalities during lift operation", quote := "" },
+        { kind := .definition, who := "bridging device", what := "platform lift portion providing transition to vehicle floor", quote := "" },
+        { kind := .definition, who := "cycle", what := "sequence deploying, lowering, raising, and stowing lift", quote := "" },
+        { kind := .definition, who := "deploy", what := "platform movement from stowed or device movement to functional", quote := "" },
+        { kind := .definition, who := "floor reference plane", what := "plane perpendicular to reference plane and tangent to floor edge", quote := "" },
+        { kind := .definition, who := "gap", what := "discontinuity in plane surface or between adjacent surfaces", quote := "" },
+        { kind := .definition, who := "inner roll-stop", what := "platform edge device retaining mobility aids at vehicle floor", quote := "" },
+        { kind := .definition, who := "lift reference plane", what := "plane defined by two orthogonal axes at platform center", quote := "" },
+        { kind := .definition, who := "loading position", what := "lift position for passenger embarkation or disembarkation", quote := "" },
+        { kind := .definition, who := "longitudinal vehicle reference plane", what := "perpendicular plane containing level vehicle longitudinal axis", quote := "" },
+        { kind := .definition, who := "outer barrier", what := "wheelchair retention device traversed during ground loading", quote := "" },
+        { kind := .definition, who := "platform", what := "lift portion on which passenger or mobility aid rests", quote := "" },
+        { kind := .definition, who := "platform lift", what := "level change device used to assist vehicle entry/egress", quote := "" },
+        { kind := .definition, who := "platform reference plane", what := "plane tangent to platform surface at geometric center", quote := "" },
+        { kind := .definition, who := "platform surface", what := "passenger-carrying surface of lift platform", quote := "" },
+        { kind := .definition, who := "platform threshold area", what := "rectangular vehicle floor area extending 457 mm from edge", amt := "457 mm", quote := "" },
+        { kind := .definition, who := "private use lift", what := "platform lift certified to private use and all-lift requirements", refs := [⟨UsLaw.Cfr.T49.«s571.403», "c/1", some 5⟩], quote := "" },
+        { kind := .definition, who := "public use lift", what := "platform lift certified to public use and all-lift requirements", refs := [⟨UsLaw.Cfr.T49.«s571.403», "b/1", some 2⟩], quote := "" },
+        { kind := .definition, who := "range of passenger operation", what := "lift cycle portion between floor and ground loading positions", quote := "" },
+        { kind := .definition, who := "standard test load", what := "static test pallet mass for public or private lifts", amt := "272 kg, 181 kg", refs := [⟨UsLaw.Cfr.T49.«s571.403», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s571.403», "c", some 4⟩], quote := "" },
+        { kind := .definition, who := "stow", what := "platform or device movement to vehicle travel position", quote := "" },
+        { kind := .definition, who := "test pallet", what := "platform on which required test loads are placed", quote := "" },
+        { kind := .definition, who := "transverse vehicle reference plane", what := "perpendicular plane containing level vehicle transverse axis", quote := "" },
+        { kind := .definition, who := "wheelchair retention device", what := "device preventing wheelchairs leaving ground loading edge", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.403», "a", some 0⟩, rules := [{ kind := .duty, who := "platform lift", what := "comply with applicable lift requirements and all-lift requirements", refs := [⟨UsLaw.Cfr.T49.«s571.403», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s571.403», "c", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.403», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.403», "b/1", some 2⟩, rules := [{ kind := .duty, who := "public use lift", what := "comply with public use and all-lift requirements", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.403», "b/2", some 3⟩, rules := [{ kind := .duty, who := "public use lift", what := "bear certification label reading DOT—Public Use Lift", refs := [⟨UsLaw.Cfr.T49.«s571.403», "b/1", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.403», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.403», "c/1", some 5⟩, rules := [{ kind := .duty, who := "private use lift", what := "comply with private use and all-lift requirements", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.403», "c/2", some 6⟩, rules := [{ kind := .duty, who := "private use lift", what := "bear certification label reading DOT—Private Use Lift", refs := [⟨UsLaw.Cfr.T49.«s571.403», "c/1", some 5⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.403», "d", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "certify platform lift for large MPVs/buses as public use", cond := ["lift suitable for buses, school buses, large MPVs", "vehicle not motor home"], amt := "4,536 kg", refs := [⟨UsLaw.Cfr.T49.«s571.403», "b/1", some 2⟩], quote := "" },
+        { kind := .permission, who := "manufacturer", what := "choose certification option between public or private use lift", cond := ["lift suitable for all other vehicles"], when := "at vehicle certification", refs := [⟨UsLaw.Cfr.T49.«s571.403», "b/1", some 2⟩, ⟨UsLaw.Cfr.T49.«s571.403», "c/1", some 5⟩], quote := "" },
+        { kind := .prohibition, who := "manufacturer", what := "change lift certification option after initial certification", when := "after certifying vehicle", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.403», "e", some 8⟩, rules := [{ kind := .duty, who := "platform lift", what := "meet requirements at all points within specified ranges", scope := "all lifts", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.403», "f", some 9⟩, rules := [{ kind := .procedure, who := "NHTSA", what := "use test procedures in S7 to determine compliance", exc := ["compliance with S6.6, S6.7.5, S6.12 or S6.13"], quote := "test procedures in S7 are used" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s571_404 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s571.404»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s571.404», "", none⟩, rules := [{ kind := .purpose, who := "National Highway Traffic Safety Administration", what := "prevent injuries and fatalities during operation of platform lifts", quote := "purpose of this standard is to" },
+        { kind := .effect, who := "motor vehicles", what := "standard applies to certain vehicles manufactured on or after July 1, 2005", when := "on and after July 1, 2005", refs := [⟨UsLaw.Cfr.T49.«s571.403», "", none⟩], quote := "applies to motor vehicles manufactured on" },
+        { kind := .duty, who := "manufacturer", what := "equip specified buses and MPVs with certified public use lift", refs := [⟨UsLaw.Cfr.T49.«s571.403», "", none⟩], quote := "must be equipped with a public" },
+        { kind := .duty, who := "manufacturer", what := "equip lift-equipped motor vehicles with certified platform lift", refs := [⟨UsLaw.Cfr.T49.«s571.403», "", none⟩], quote := "must be equipped with a platform" },
+        { kind := .duty, who := "installer", what := "install platform lift according to instructions and verify vehicle type", refs := [⟨UsLaw.Cfr.T49.«s571.403», "", none⟩], quote := "must be installed in the vehicle" },
+        { kind := .duty, who := "installer", what := "ensure installed platform lift continues to comply with standard 403", refs := [⟨UsLaw.Cfr.T49.«s571.403», "", none⟩], quote := "must continue to comply with all" },
+        { kind := .duty, who := "manufacturer", what := "provide platform lighting satisfying minimum illumination thresholds", refs := [⟨UsLaw.Cfr.T49.«s571.403», "", none⟩], quote := "Public-use lifts must be provided with" },
+        { kind := .duty, who := "manufacturer", what := "include lift manufacturer inserts in vehicle owner's manual", cond := ["vehicle equipped with owner's manual"], refs := [⟨UsLaw.Cfr.T49.«s571.403», "", none⟩], quote := "owner's manual must contain the inserts" },
+        { kind := .duty, who := "installer", what := "permanently affix operating procedure instructions adjacent to lift controls", refs := [⟨UsLaw.Cfr.T49.«s571.403», "", none⟩], quote := "must be permanently affixed to a" },
+        { kind := .duty, who := "installer", what := "locate public use lift primary controls together providing unobstructed view", refs := [⟨UsLaw.Cfr.T49.«s571.403», "", none⟩], quote := "must be located together and in" },
+        { kind := .permission, who := "installer", what := "locate additional power controls and back-up controls in other positions", refs := [⟨UsLaw.Cfr.T49.«s571.403», "", none⟩], quote := "may be located in other positions." }] }],
+    worded := [none] }
+
+noncomputable def c_s571_5 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s571.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "a", some 0⟩, rules := [{ kind := .duty, who := "NHTSA", what := "publish Federal Register document and make material publicly available", cond := ["enforcing edition other than specified"], quote := "publish a document in the Federal Register" },
+        { kind := .right, who := "person", what := "inspect approved IBR material at NHTSA and NARA", quote := "available for inspection at NHTSA" },
+        { kind := .permission, who := "person", what := "obtain material from sources in section paragraphs", quote := "material may be obtained from the sources" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "b/1", some 2⟩, rules := [{ kind := .effect, who := "AATCC Test Method 30-1981", what := "incorporated by reference", scope := "/us/cfr/t49/s571.209", refs := [⟨UsLaw.Cfr.T49.«s571.209», "", none⟩], quote := "into § 571.209" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "b/2", some 3⟩, rules := [{ kind := .effect, who := "AATCC Gray Scale", what := "incorporated by reference", scope := "/us/cfr/t49/s571.209, /us/cfr/t49/s571.213", refs := [⟨UsLaw.Cfr.T49.«s571.209», "", none⟩, ⟨UsLaw.Cfr.T49.«s571.213», "", none⟩], quote := "into §§ 571.209; 571.213" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "b/3", some 4⟩, rules := [{ kind := .effect, who := "AATCC EP 1-2007", what := "incorporated by reference", scope := "/us/cfr/t49/s571.213b", refs := [⟨UsLaw.Cfr.T49.«s571.213b», "", none⟩], quote := "into § 571.213b" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "c", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "c/1", some 6⟩, rules := [{ kind := .effect, who := "ANSI S1.11-2004", what := "incorporated by reference", scope := "/us/cfr/t49/s571.141", refs := [⟨UsLaw.Cfr.T49.«s571.141», "", none⟩], quote := "into § 571.141" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "c/2", some 7⟩, rules := [{ kind := .effect, who := "ANSI/SAE Z26.1-1996", what := "incorporated by reference", scope := "/us/cfr/t49/s571.205", refs := [⟨UsLaw.Cfr.T49.«s571.205», "", none⟩], quote := "into § 571.205" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "c/3", some 8⟩, rules := [{ kind := .effect, who := "ANSI/RESNA Standard WC/Vol. 1-1998 Section 13", what := "incorporated by reference", scope := "/us/cfr/t49/s571.403", refs := [⟨UsLaw.Cfr.T49.«s571.403», "", none⟩], quote := "into § 571.403" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "d", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "d/1", some 10⟩, rules := [{ kind := .effect, who := "1985 Annual Book of ASTM Standards Vol 05.04", what := "incorporated by reference", scope := "/us/cfr/t49/s571.108", refs := [⟨UsLaw.Cfr.T49.«s571.108», "", none⟩], quote := "into § 571.108" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "d/2", some 11⟩, rules := [{ kind := .effect, who := "ASTM B117-64", what := "incorporated by reference", scope := "/us/cfr/t49/s571.125", refs := [⟨UsLaw.Cfr.T49.«s571.125», "", none⟩], quote := "into § 571.125" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "d/3", some 12⟩, rules := [{ kind := .effect, who := "ASTM B117-73 (Reapproved 1979)", what := "incorporated by reference", scope := "/us/cfr/t49/s571.108, /us/cfr/t49/s571.209", refs := [⟨UsLaw.Cfr.T49.«s571.108», "", none⟩, ⟨UsLaw.Cfr.T49.«s571.209», "", none⟩], quote := "into §§ 571.108; 571.209" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "d/4", some 13⟩, rules := [{ kind := .effect, who := "ASTM B117-97", what := "incorporated by reference", scope := "/us/cfr/t49/s571.403", refs := [⟨UsLaw.Cfr.T49.«s571.403», "", none⟩], quote := "into § 571.403" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "d/5", some 14⟩, rules := [{ kind := .effect, who := "ASTM B117-03", what := "incorporated by reference", scope := "/us/cfr/t49/s571.106, /us/cfr/t49/s571.111", refs := [⟨UsLaw.Cfr.T49.«s571.106», "", none⟩, ⟨UsLaw.Cfr.T49.«s571.111», "", none⟩], quote := "into §§ 571.106; 571.111" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "d/6", some 15⟩, rules := [{ kind := .effect, who := "ASTM B456-79", what := "incorporated by reference", scope := "/us/cfr/t49/s571.209", refs := [⟨UsLaw.Cfr.T49.«s571.209», "", none⟩], quote := "into § 571.209" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "d/7", some 16⟩, rules := [{ kind := .effect, who := "ASTM B456-95", what := "incorporated by reference", scope := "/us/cfr/t49/s571.403", refs := [⟨UsLaw.Cfr.T49.«s571.403», "", none⟩], quote := "into § 571.403" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "d/8", some 17⟩, rules := [{ kind := .effect, who := "ASTM C150-56", what := "incorporated by reference", scope := "/us/cfr/t49/s571.108", refs := [⟨UsLaw.Cfr.T49.«s571.108», "", none⟩], quote := "into § 571.108" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "d/9", some 18⟩, rules := [{ kind := .effect, who := "ASTM C150-77", what := "incorporated by reference", scope := "/us/cfr/t49/s571.108", refs := [⟨UsLaw.Cfr.T49.«s571.108», "", none⟩], quote := "into § 571.108" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "d/10", some 19⟩, rules := [{ kind := .effect, who := "ASTM D362-84", what := "incorporated by reference", scope := "/us/cfr/t49/s571.108", refs := [⟨UsLaw.Cfr.T49.«s571.108», "", none⟩], quote := "into § 571.108" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "d/11", some 20⟩, rules := [{ kind := .effect, who := "ASTM D445-65", what := "incorporated by reference", scope := "/us/cfr/t49/s571.116", refs := [⟨UsLaw.Cfr.T49.«s571.116», "", none⟩], quote := "into § 571.116" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "d/12", some 21⟩, rules := [{ kind := .effect, who := "ASTM D471-98", what := "incorporated by reference", scope := "/us/cfr/t49/s571.106", refs := [⟨UsLaw.Cfr.T49.«s571.106», "", none⟩], quote := "into § 571.106" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "d/13", some 22⟩, rules := [{ kind := .effect, who := "ASTM D484-71", what := "incorporated by reference", scope := "/us/cfr/t49/s571.301", refs := [⟨UsLaw.Cfr.T49.«s571.301», "", none⟩], quote := "into § 571.301" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "d/14", some 23⟩, rules := [{ kind := .effect, who := "ASTM D756-78", what := "incorporated by reference", scope := "/us/cfr/t49/s571.209", refs := [⟨UsLaw.Cfr.T49.«s571.209», "", none⟩], quote := "into § 571.209" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "d/15", some 24⟩, rules := [{ kind := .effect, who := "ASTM D1003-92", what := "incorporated by reference", scope := "/us/cfr/t49/s571.108", refs := [⟨UsLaw.Cfr.T49.«s571.108», "", none⟩], quote := "into § 571.108" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "d/16", some 25⟩, rules := [{ kind := .effect, who := "ASTM D1056-07", what := "incorporated by reference", scope := "/us/cfr/t49/s571.213, /us/cfr/t49/s571.213b", refs := [⟨UsLaw.Cfr.T49.«s571.213», "", none⟩, ⟨UsLaw.Cfr.T49.«s571.213b», "", none⟩], quote := "into §§ 571.213; 571.213b" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "d/17", some 26⟩, rules := [{ kind := .effect, who := "ASTM D1121-67", what := "incorporated by reference", scope := "/us/cfr/t49/s571.116", refs := [⟨UsLaw.Cfr.T49.«s571.116», "", none⟩], quote := "into § 571.116" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "d/18", some 27⟩, rules := [{ kind := .effect, who := "ASTM D1123-59", what := "incorporated by reference", scope := "/us/cfr/t49/s571.116", refs := [⟨UsLaw.Cfr.T49.«s571.116», "", none⟩], quote := "into § 571.116" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "d/19", some 28⟩, rules := [{ kind := .effect, who := "ASTM D1193-70", what := "incorporated by reference", scope := "/us/cfr/t49/s571.116", refs := [⟨UsLaw.Cfr.T49.«s571.116», "", none⟩], quote := "into § 571.116" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "d/20", some 29⟩, rules := [{ kind := .effect, who := "ASTM D1193-06 (Reapproved 2018)", what := "incorporated by reference", scope := "/us/cfr/t49/s571.308", refs := [⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "into § 571.308" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "d/21", some 30⟩, rules := [{ kind := .effect, who := "ASTM D1415-68", what := "incorporated by reference", scope := "/us/cfr/t49/s571.116", refs := [⟨UsLaw.Cfr.T49.«s571.116», "", none⟩], quote := "into § 571.116" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "d/22", some 31⟩, rules := [{ kind := .effect, who := "ASTM D2515-66", what := "incorporated by reference", scope := "/us/cfr/t49/s571.116", refs := [⟨UsLaw.Cfr.T49.«s571.116», "", none⟩], quote := "into § 571.116" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "d/23", some 32⟩, rules := [{ kind := .effect, who := "ASTM D3574-11", what := "incorporated by reference", scope := "/us/cfr/t49/s571.213b", refs := [⟨UsLaw.Cfr.T49.«s571.213b», "", none⟩], quote := "into § 571.213b" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "d/24", some 33⟩, rules := [{ kind := .effect, who := "ASTM D4329-99", what := "incorporated by reference", scope := "/us/cfr/t49/s571.106", refs := [⟨UsLaw.Cfr.T49.«s571.106», "", none⟩], quote := "into § 571.106" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "d/25", some 34⟩, rules := [{ kind := .effect, who := "ASTM D4956-90", what := "incorporated by reference", scope := "/us/cfr/t49/s571.108", refs := [⟨UsLaw.Cfr.T49.«s571.108», "", none⟩], quote := "into § 571.108" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "d/26", some 35⟩, rules := [{ kind := .effect, who := "ASTM E1-68", what := "incorporated by reference", scope := "/us/cfr/t49/s571.116", refs := [⟨UsLaw.Cfr.T49.«s571.116», "", none⟩], quote := "into § 571.116" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "d/27", some 36⟩, rules := [{ kind := .effect, who := "ASTM E4-79", what := "incorporated by reference", scope := "/us/cfr/t49/s571.209", refs := [⟨UsLaw.Cfr.T49.«s571.209», "", none⟩], quote := "into § 571.209" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "d/28", some 37⟩, rules := [{ kind := .effect, who := "ASTM E4-03", what := "incorporated by reference", scope := "/us/cfr/t49/s571.106", refs := [⟨UsLaw.Cfr.T49.«s571.106», "", none⟩], quote := "into § 571.106" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "d/29", some 38⟩, rules := [{ kind := .effect, who := "ASTM E8-89", what := "incorporated by reference", scope := "/us/cfr/t49/s571.221", refs := [⟨UsLaw.Cfr.T49.«s571.221», "", none⟩], quote := "into § 571.221" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "d/30", some 39⟩, rules := [{ kind := .effect, who := "ASTM E77-66", what := "incorporated by reference", scope := "/us/cfr/t49/s571.116", refs := [⟨UsLaw.Cfr.T49.«s571.116», "", none⟩], quote := "into § 571.116" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "d/31", some 40⟩, rules := [{ kind := .effect, who := "ASTM E274-65T", what := "incorporated by reference", scope := "/us/cfr/t49/s571.208, /us/cfr/t49/s571.301", refs := [⟨UsLaw.Cfr.T49.«s571.208», "", none⟩, ⟨UsLaw.Cfr.T49.«s571.301», "", none⟩], quote := "into §§ 571.208; 571.301" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "d/32", some 41⟩, rules := [{ kind := .effect, who := "ASTM E274-70", what := "incorporated by reference", scope := "/us/cfr/t49/s571.105, /us/cfr/t49/s571.122a", refs := [⟨UsLaw.Cfr.T49.«s571.105», "", none⟩, ⟨UsLaw.Cfr.T49.«s571.122a», "", none⟩], quote := "into §§ 571.105; 571.122a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "d/33", some 42⟩, rules := [{ kind := .effect, who := "ASTM E298-68", what := "incorporated by reference", scope := "/us/cfr/t49/s571.116", refs := [⟨UsLaw.Cfr.T49.«s571.116», "", none⟩], quote := "into § 571.116" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "d/34", some 43⟩, rules := [{ kind := .effect, who := "ASTM E308-66", what := "incorporated by reference", scope := "/us/cfr/t49/s571.108", refs := [⟨UsLaw.Cfr.T49.«s571.108», "", none⟩], quote := "into § 571.108" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "d/35", some 44⟩, rules := [{ kind := .effect, who := "ASTM E1337-19", what := "incorporated by reference", scope := "/us/cfr/t49/s571.105, /us/cfr/t49/s571.121, /us/cfr/t49/s571.122, /us/cfr/t49/s571.126, /us/cfr/t49/s571.127, /us/cfr/t49/s571.135, /us/cfr/t49/s571.136, /us/cfr/t49/s571.500", refs := [⟨UsLaw.Cfr.T49.«s571.105», "", none⟩, ⟨UsLaw.Cfr.T49.«s571.121», "", none⟩, ⟨UsLaw.Cfr.T49.«s571.122», "", none⟩, ⟨UsLaw.Cfr.T49.«s571.126», "", none⟩, ⟨UsLaw.Cfr.T49.«s571.127», "", none⟩, ⟨UsLaw.Cfr.T49.«s571.135», "", none⟩, ⟨UsLaw.Cfr.T49.«s571.136», "", none⟩, ⟨UsLaw.Cfr.T49.«s571.500», "", none⟩], quote := "into §§ 571.105; 571.121; 571.122; 571.126;" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "d/36", some 45⟩, rules := [{ kind := .effect, who := "ASTM F1805-20", what := "incorporated by reference", scope := "/us/cfr/t49/s571.139", refs := [⟨UsLaw.Cfr.T49.«s571.139», "", none⟩], quote := "into § 571.139" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "d/37", some 46⟩, rules := [{ kind := .effect, who := "ASTM G23-81", what := "incorporated by reference", scope := "/us/cfr/t49/s571.209", refs := [⟨UsLaw.Cfr.T49.«s571.209», "", none⟩], quote := "into § 571.209" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "d/38", some 47⟩, rules := [{ kind := .effect, who := "ASTM G151-97", what := "incorporated by reference", scope := "/us/cfr/t49/s571.106", refs := [⟨UsLaw.Cfr.T49.«s571.106», "", none⟩], quote := "into § 571.106" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "d/39", some 48⟩, rules := [{ kind := .effect, who := "ASTM G154-00", what := "incorporated by reference", scope := "/us/cfr/t49/s571.106", refs := [⟨UsLaw.Cfr.T49.«s571.106», "", none⟩], quote := "into § 571.106" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "e", some 49⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "e/1", some 50⟩, rules := [{ kind := .effect, who := "MIL-S-13192", what := "incorporated by reference", scope := "/us/cfr/t49/s571.214", refs := [⟨UsLaw.Cfr.T49.«s571.214», "", none⟩], quote := "into § 571.214" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "e/2", some 51⟩, rules := [{ kind := .effect, who := "MIL-S-13192P", what := "incorporated by reference", scope := "/us/cfr/t49/s571.208", refs := [⟨UsLaw.Cfr.T49.«s571.208», "", none⟩], quote := "into § 571.208" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "e/3", some 52⟩, rules := [{ kind := .effect, who := "MIL-S-21711E", what := "incorporated by reference", scope := "/us/cfr/t49/s571.208, /us/cfr/t49/s571.214", refs := [⟨UsLaw.Cfr.T49.«s571.208», "", none⟩, ⟨UsLaw.Cfr.T49.«s571.214», "", none⟩], quote := "into §§ 571.208; 571.214" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "f", some 53⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "f/1", some 54⟩, rules := [{ kind := .effect, who := "GSA Federal Specification L-S-300", what := "incorporated by reference", scope := "/us/cfr/t49/s571.108", refs := [⟨UsLaw.Cfr.T49.«s571.108», "", none⟩], quote := "into § 571.108" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "f/2", some 55⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "g", some 56⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "g/1", some 57⟩, rules := [{ kind := .effect, who := "IES LM 45", what := "incorporated by reference", scope := "/us/cfr/t49/s571.108", refs := [⟨UsLaw.Cfr.T49.«s571.108», "", none⟩], quote := "into § 571.108" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "g/2", some 58⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "h", some 59⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "h/1", some 60⟩, rules := [{ kind := .effect, who := "CIE 1931 Chromaticity Diagram", what := "incorporated by reference", scope := "/us/cfr/t49/s571.108", refs := [⟨UsLaw.Cfr.T49.«s571.108», "", none⟩], quote := "into § 571.108" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "h/2", some 61⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "i", some 62⟩, rules := [{ kind := .effect, who := "ISO 6270-2:2017(E) and ISO 7117:1995(E)", what := "incorporated by reference", scope := "/us/cfr/t49/s571.122, /us/cfr/t49/s571.308", refs := [⟨UsLaw.Cfr.T49.«s571.122», "", none⟩, ⟨UsLaw.Cfr.T49.«s571.308», "", none⟩], quote := "into § 571.308" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "i/3", some 65⟩, rules := [{ kind := .effect, who := "ISO 10844:1994(E)", what := "incorporated by reference", scope := "/us/cfr/t49/s571.141", refs := [⟨UsLaw.Cfr.T49.«s571.141», "", none⟩], quote := "into § 571.141" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "i/4", some 66⟩, rules := [{ kind := .effect, who := "ISO 10844: 2011(E)", what := "incorporated by reference", scope := "/us/cfr/t49/s571.141", refs := [⟨UsLaw.Cfr.T49.«s571.141», "", none⟩], quote := "into § 571.141" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "i/5", some 67⟩, rules := [{ kind := .effect, who := "ISO 10844: 2014(E)", what := "incorporated by reference", scope := "/us/cfr/t49/s571.141", refs := [⟨UsLaw.Cfr.T49.«s571.141», "", none⟩], quote := "into § 571.141" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "j", some 68⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "j/1", some 69⟩, rules := [{ kind := .effect, who := "DHEW Publication No. (HRA) 76-1074", what := "incorporated by reference", scope := "/us/cfr/t49/s571.3", refs := [⟨UsLaw.Cfr.T49.«s571.3», "", none⟩], quote := "into § 571.3" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "j/2", some 70⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "k", some 71⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "k/1", some 72⟩, rules := [{ kind := .effect, who := "Drawing Package NHTSA-213-2003", what := "incorporated by reference", scope := "/us/cfr/t49/s571.213", refs := [⟨UsLaw.Cfr.T49.«s571.213», "", none⟩], quote := "into § 571.213" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "k/2", some 73⟩, rules := [{ kind := .effect, who := "Drawing Package SAS-100-1000 with Addendum A", what := "incorporated by reference", scope := "/us/cfr/t49/s571.213", refs := [⟨UsLaw.Cfr.T49.«s571.213», "", none⟩], quote := "into § 571.213" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "k/3", some 74⟩, rules := [{ kind := .effect, who := "Parts List; Ejection Mitigation Headform Drawing Package", what := "incorporated by reference", scope := "/us/cfr/t49/s571.226", refs := [⟨UsLaw.Cfr.T49.«s571.226», "", none⟩], quote := "into § 571.226" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "k/4", some 75⟩, rules := [{ kind := .effect, who := "Parts List and Drawings; Ejection Mitigation Headform Drawing Package", what := "incorporated by reference", scope := "/us/cfr/t49/s571.226", refs := [⟨UsLaw.Cfr.T49.«s571.226», "", none⟩], quote := "into § 571.226" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "k/5", some 76⟩, rules := [{ kind := .effect, who := "NHTSA Standard Seat Assembly No. NHTSA-213a-2021", what := "incorporated by reference", scope := "/us/cfr/t49/s571.213a", refs := [⟨UsLaw.Cfr.T49.«s571.213a», "", none⟩], quote := "into § 571.213a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "k/6", some 77⟩, rules := [{ kind := .effect, who := "NHTSA Standard Seat Assembly No. NHTSA-213-2021", what := "incorporated by reference", scope := "/us/cfr/t49/s571.213b", refs := [⟨UsLaw.Cfr.T49.«s571.213b», "", none⟩], quote := "into § 571.213b" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "k/7", some 78⟩, rules := [{ kind := .effect, who := "Drawing No. 210-5000-1(L), -2(R), Leg Assembly", what := "incorporated by reference", scope := "/us/cfr/t49/s571.213b", refs := [⟨UsLaw.Cfr.T49.«s571.213b», "", none⟩], quote := "into § 571.213b" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "k/8", some 79⟩, rules := [{ kind := .effect, who := "Drawing Package for the FAD1", what := "incorporated by reference", scope := "/us/cfr/t49/s571.210", refs := [⟨UsLaw.Cfr.T49.«s571.210», "", none⟩], quote := "into § 571.210" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "k/9", some 80⟩, rules := [{ kind := .effect, who := "Drawing Package for the FAD2", what := "incorporated by reference", scope := "/us/cfr/t49/s571.210", refs := [⟨UsLaw.Cfr.T49.«s571.210», "", none⟩], quote := "into § 571.210" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "k/10", some 81⟩, rules := [{ kind := .effect, who := "Drawing Package, Anchorage Depth Tool", what := "incorporated by reference", scope := "/us/cfr/t49/s571.225", refs := [⟨UsLaw.Cfr.T49.«s571.225», "", none⟩], quote := "approved for § 571.225" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "k/11", some 82⟩, rules := [{ kind := .effect, who := "Drawing Package, Clearance Angle Tool", what := "incorporated by reference", scope := "/us/cfr/t49/s571.225", refs := [⟨UsLaw.Cfr.T49.«s571.225», "", none⟩], quote := "approved for § 571.225" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "l", some 83⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "l/1", some 84⟩, rules := [{ kind := .effect, who := "SAE Recommended Practice J100-1995", what := "incorporated by reference", scope := "/us/cfr/t49/s571.205", refs := [⟨UsLaw.Cfr.T49.«s571.205», "", none⟩], quote := "into § 571.205" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "l/2", some 85⟩, rules := [{ kind := .effect, who := "SAE Recommended Practice J211a", what := "incorporated by reference", scope := "/us/cfr/t49/s571.222", refs := [⟨UsLaw.Cfr.T49.«s571.222», "", none⟩], quote := "into § 571.222" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "l/3", some 86⟩, rules := [{ kind := .effect, who := "SAE Recommended Practice J211", what := "incorporated by reference", scope := "/us/cfr/t49/s571.218", refs := [⟨UsLaw.Cfr.T49.«s571.218», "", none⟩], quote := "into § 571.218" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "l/4", some 87⟩, rules := [{ kind := .effect, who := "SAE Recommended Practice J211/1", what := "incorporated by reference", scope := "/us/cfr/t49/s571.202a, /us/cfr/t49/s571.208, /us/cfr/t49/s571.213, /us/cfr/t49/s571.213a, /us/cfr/t49/s571.213b, /us/cfr/t49/s571.218, /us/cfr/t49/s571.403", refs := [⟨UsLaw.Cfr.T49.«s571.202a», "", none⟩, ⟨UsLaw.Cfr.T49.«s571.208», "", none⟩, ⟨UsLaw.Cfr.T49.«s571.213», "", none⟩, ⟨UsLaw.Cfr.T49.«s571.213a», "", none⟩, ⟨UsLaw.Cfr.T49.«s571.213b», "", none⟩, ⟨UsLaw.Cfr.T49.«s571.218», "", none⟩, ⟨UsLaw.Cfr.T49.«s571.403», "", none⟩], quote := "revised March 1995; §§ 571.202a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "l/5", some 88⟩, rules := [{ kind := .effect, who := "SAE Recommended Practice J211-1 DEC2003", what := "incorporated by reference", scope := "/us/cfr/t49/s571.206, /us/cfr/t49/s571.209", refs := [⟨UsLaw.Cfr.T49.«s571.206», "", none⟩, ⟨UsLaw.Cfr.T49.«s571.209», "", none⟩], quote := "into §§ 571.206; 571.209" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "l/6", some 89⟩, rules := [{ kind := .effect, who := "SAE Recommended Practice J227a", what := "incorporated by reference", scope := "/us/cfr/t49/s571.105, /us/cfr/t49/s571.135", refs := [⟨UsLaw.Cfr.T49.«s571.105», "", none⟩, ⟨UsLaw.Cfr.T49.«s571.135», "", none⟩], quote := "into §§ 571.105; 571.135" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "l/7", some 90⟩, rules := [{ kind := .effect, who := "SAE Standard J527a", what := "incorporated by reference", scope := "/us/cfr/t49/s571.116", refs := [⟨UsLaw.Cfr.T49.«s571.116», "", none⟩], quote := "into § 571.116" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "l/8", some 91⟩, rules := [{ kind := .effect, who := "SAE Recommended Practice J567b", what := "incorporated by reference", scope := "/us/cfr/t49/s571.108", refs := [⟨UsLaw.Cfr.T49.«s571.108», "", none⟩], quote := "into § 571.108" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "l/9", some 92⟩, rules := [{ kind := .effect, who := "SAE Recommended Practice J573d", what := "incorporated by reference", scope := "/us/cfr/t49/s571.108", refs := [⟨UsLaw.Cfr.T49.«s571.108», "", none⟩], quote := "into § 571.108" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "l/10", some 93⟩, rules := [{ kind := .effect, who := "SAE Recommended Practice J575-1983", what := "incorporated by reference", scope := "/us/cfr/t49/s571.131", refs := [⟨UsLaw.Cfr.T49.«s571.131», "", none⟩], quote := "into § 571.131" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "l/11", some 94⟩, rules := [{ kind := .effect, who := "SAE Recommended Practice J578", what := "incorporated by reference", scope := "/us/cfr/t49/s571.131", refs := [⟨UsLaw.Cfr.T49.«s571.131», "", none⟩], quote := "into § 571.131" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "l/12", some 95⟩, rules := [{ kind := .effect, who := "SAE Recommended Practice J578-1995", what := "incorporated by reference", scope := "/us/cfr/t49/s571.403", refs := [⟨UsLaw.Cfr.T49.«s571.403», "", none⟩], quote := "into § 571.403" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "l/13", some 96⟩, rules := [{ kind := .effect, who := "SAE Recommended Practice J592 JUN92", what := "incorporated by reference", scope := "/us/cfr/t49/s571.121", refs := [⟨UsLaw.Cfr.T49.«s571.121», "", none⟩], quote := "into § 571.121" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "l/14", some 97⟩, rules := [{ kind := .effect, who := "SAE Recommended Practice J592e-1972", what := "incorporated by reference", scope := "/us/cfr/t49/s571.121", refs := [⟨UsLaw.Cfr.T49.«s571.121», "", none⟩], quote := "into § 571.121" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "l/15", some 98⟩, rules := [{ kind := .effect, who := "SAE Recommended Practice J602-1963", what := "incorporated by reference", scope := "/us/cfr/t49/s571.108", refs := [⟨UsLaw.Cfr.T49.«s571.108», "", none⟩], quote := "into § 571.108" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "l/16", some 99⟩, rules := [{ kind := .effect, who := "SAE Recommended Practice J602-1980", what := "incorporated by reference", scope := "/us/cfr/t49/s571.108", refs := [⟨UsLaw.Cfr.T49.«s571.108», "", none⟩], quote := "into § 571.108" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "l/17", some 100⟩, rules := [{ kind := .effect, who := "SAE Recommended Practice J673", what := "incorporated by reference", scope := "/us/cfr/t49/s571.205", refs := [⟨UsLaw.Cfr.T49.«s571.205», "", none⟩], quote := "into § 571.205" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "l/18", some 101⟩, rules := [{ kind := .effect, who := "SAE Recommended Practice J726 SEP79", what := "incorporated by reference", scope := "/us/cfr/t49/s571.209", refs := [⟨UsLaw.Cfr.T49.«s571.209», "", none⟩], quote := "into § 571.209" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "l/19", some 102⟩, rules := [{ kind := .effect, who := "SAE Recommended Practice J759 JAN95", what := "incorporated by reference", scope := "/us/cfr/t49/s571.121", refs := [⟨UsLaw.Cfr.T49.«s571.121», "", none⟩], quote := "into § 571.121" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "l/20", some 103⟩, rules := [{ kind := .effect, who := "SAE Standard J787b", what := "incorporated by reference", scope := "/us/cfr/t49/s571.3", refs := [⟨UsLaw.Cfr.T49.«s571.3», "", none⟩], quote := "into § 571.3" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "l/21", some 104⟩, rules := [{ kind := .effect, who := "SAE Recommended Practice J800c", what := "incorporated by reference", scope := "/us/cfr/t49/s571.209", refs := [⟨UsLaw.Cfr.T49.«s571.209», "", none⟩], quote := "into § 571.209" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "l/22", some 105⟩, rules := [{ kind := .effect, who := "SAE Standard J826-1980", what := "incorporated by reference", scope := "/us/cfr/t49/s571.208, /us/cfr/t49/s571.214", refs := [⟨UsLaw.Cfr.T49.«s571.208», "", none⟩, ⟨UsLaw.Cfr.T49.«s571.214», "", none⟩], quote := "into §§ 571.208; 571.214" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "l/23", some 106⟩, rules := [{ kind := .effect, who := "SAE Standard J826 MAY87", what := "incorporated by reference", scope := "/us/cfr/t49/s571.3, /us/cfr/t49/s571.210", refs := [⟨UsLaw.Cfr.T49.«s571.3», "", none⟩, ⟨UsLaw.Cfr.T49.«s571.210», "", none⟩], quote := "into §§ 571.3; 571.210" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "l/24", some 107⟩, rules := [{ kind := .effect, who := "SAE Standard J826-1992", what := "incorporated by reference", scope := "/us/cfr/t49/s571.225", refs := [⟨UsLaw.Cfr.T49.«s571.225», "", none⟩], quote := "into § 571.225" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "l/25", some 108⟩, rules := [{ kind := .effect, who := "SAE Standard J826 JUL95", what := "incorporated by reference", scope := "/us/cfr/t49/s571.10, /us/cfr/t49/s571.111, /us/cfr/t49/s571.202, /us/cfr/t49/s571.202a, /us/cfr/t49/s571.216a", refs := [⟨UsLaw.Cfr.T49.«s571.10», "", none⟩, ⟨UsLaw.Cfr.T49.«s571.111», "", none⟩, ⟨UsLaw.Cfr.T49.«s571.202», "", none⟩, ⟨UsLaw.Cfr.T49.«s571.202a», "", none⟩, ⟨UsLaw.Cfr.T49.«s571.216a», "", none⟩], quote := "into §§ 571.10; 571.111; 571.202;" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "l/26", some 109⟩, rules := [{ kind := .effect, who := "SAE Recommended Practice J839b", what := "incorporated by reference", scope := "/us/cfr/t49/s571.201", refs := [⟨UsLaw.Cfr.T49.«s571.201», "", none⟩], quote := "into § 571.201" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "l/27", some 110⟩, rules := [{ kind := .effect, who := "SAE Recommended Practice J839-1991", what := "incorporated by reference", scope := "/us/cfr/t49/s571.206", refs := [⟨UsLaw.Cfr.T49.«s571.206», "", none⟩], quote := "into § 571.206" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "l/28", some 111⟩, rules := [{ kind := .effect, who := "SAE Recommended Practice J902", what := "incorporated by reference", scope := "/us/cfr/t49/s571.103", refs := [⟨UsLaw.Cfr.T49.«s571.103», "", none⟩], quote := "into § 571.103" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "l/29", some 112⟩, rules := [{ kind := .effect, who := "SAE Recommended Practice J902a", what := "incorporated by reference", scope := "/us/cfr/t49/s571.103", refs := [⟨UsLaw.Cfr.T49.«s571.103», "", none⟩], quote := "into § 571.103" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "l/30", some 113⟩, rules := [{ kind := .effect, who := "SAE Recommended Practice J903a", what := "incorporated by reference", scope := "/us/cfr/t49/s571.104", refs := [⟨UsLaw.Cfr.T49.«s571.104», "", none⟩], quote := "into § 571.104" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "l/31", some 114⟩, rules := [{ kind := .effect, who := "SAE Recommended Practice J921", what := "incorporated by reference", scope := "/us/cfr/t49/s571.201", refs := [⟨UsLaw.Cfr.T49.«s571.201», "", none⟩], quote := "into § 571.201" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "l/32", some 115⟩, rules := [{ kind := .effect, who := "SAE Recommended Practice J941", what := "incorporated by reference", scope := "/us/cfr/t49/s571.104", refs := [⟨UsLaw.Cfr.T49.«s571.104», "", none⟩], quote := "into § 571.104" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "l/33", some 116⟩, rules := [{ kind := .effect, who := "SAE Recommended Practice J941b", what := "incorporated by reference", scope := "/us/cfr/t49/s571.108", refs := [⟨UsLaw.Cfr.T49.«s571.108», "", none⟩], quote := "into § 571.108" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "l/34", some 117⟩, rules := [{ kind := .effect, who := "SAE Recommended Practice J942", what := "incorporated by reference", scope := "/us/cfr/t49/s571.104", refs := [⟨UsLaw.Cfr.T49.«s571.104», "", none⟩], quote := "into § 571.104" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "l/35", some 118⟩, rules := [{ kind := .effect, who := "SAE Recommended Practice J944 JUN80", what := "incorporated by reference", scope := "/us/cfr/t49/s571.203", refs := [⟨UsLaw.Cfr.T49.«s571.203», "", none⟩], quote := "into § 571.203" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "l/36", some 119⟩, rules := [{ kind := .effect, who := "SAE Standard J964 OCT84", what := "incorporated by reference", scope := "/us/cfr/t49/s571.111", refs := [⟨UsLaw.Cfr.T49.«s571.111», "", none⟩], quote := "into § 571.111" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "l/37", some 120⟩, rules := [{ kind := .effect, who := "SAE Recommended Practice J972", what := "incorporated by reference", scope := "/us/cfr/t49/s571.105", refs := [⟨UsLaw.Cfr.T49.«s571.105», "", none⟩], quote := "into § 571.105" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "l/38", some 121⟩, rules := [{ kind := .effect, who := "SAE Recommended Practice J977", what := "incorporated by reference", scope := "/us/cfr/t49/s571.201", refs := [⟨UsLaw.Cfr.T49.«s571.201», "", none⟩], quote := "into § 571.201" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "l/39", some 122⟩, rules := [{ kind := .effect, who := "SAE Recommended Practice J1100a", what := "incorporated by reference", scope := "/us/cfr/t49/s571.3", refs := [⟨UsLaw.Cfr.T49.«s571.3», "", none⟩], quote := "into § 571.3" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "l/40", some 123⟩, rules := [{ kind := .effect, who := "SAE Recommended Practice J1100 JUN84", what := "incorporated by reference", scope := "/us/cfr/t49/s571.3, /us/cfr/t49/s571.210", refs := [⟨UsLaw.Cfr.T49.«s571.3», "", none⟩, ⟨UsLaw.Cfr.T49.«s571.210», "", none⟩], quote := "into §§ 571.3; 571.210" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "l/41", some 124⟩, rules := [{ kind := .effect, who := "SAE Recommended Practice J1100-1993", what := "incorporated by reference", scope := "/us/cfr/t49/s571.225", refs := [⟨UsLaw.Cfr.T49.«s571.225», "", none⟩], quote := "into § 571.225" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "l/42", some 125⟩, rules := [{ kind := .effect, who := "SAE Recommended Practice J1100", what := "incorporated by reference", scope := "/us/cfr/t49/s571.3", refs := [⟨UsLaw.Cfr.T49.«s571.3», "", none⟩], quote := "into § 571.3" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "l/43", some 126⟩, rules := [{ kind := .effect, who := "SAE Recommended Practice J1133", what := "incorporated by reference", scope := "/us/cfr/t49/s571.131", refs := [⟨UsLaw.Cfr.T49.«s571.131», "", none⟩], quote := "into § 571.131" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "l/44", some 127⟩, rules := [{ kind := .effect, who := "SAE Standard J1703b", what := "incorporated by reference", scope := "/us/cfr/t49/s571.116", refs := [⟨UsLaw.Cfr.T49.«s571.116», "", none⟩], quote := "into § 571.116" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "l/45", some 128⟩, rules := [{ kind := .effect, who := "SAE Standard J1703 NOV83", what := "incorporated by reference", scope := "/us/cfr/t49/s571.116", refs := [⟨UsLaw.Cfr.T49.«s571.116», "", none⟩], quote := "into § 571.116" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "l/46", some 129⟩, rules := [{ kind := .effect, who := "SAE RM-66-04", what := "incorporated by reference", scope := "/us/cfr/t49/s571.106, /us/cfr/t49/s571.116", refs := [⟨UsLaw.Cfr.T49.«s571.106», "", none⟩, ⟨UsLaw.Cfr.T49.«s571.116», "", none⟩], quote := "into §§ 571.106; 571.116" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "l/47", some 130⟩, rules := [{ kind := .effect, who := "SAE Recommended Practice J2009", what := "incorporated by reference", scope := "/us/cfr/t49/s571.108", refs := [⟨UsLaw.Cfr.T49.«s571.108», "", none⟩], quote := "into § 571.108" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "l/48", some 131⟩, rules := [{ kind := .effect, who := "SAE J2400", what := "incorporated by reference", scope := "/us/cfr/t49/s571.127", refs := [⟨UsLaw.Cfr.T49.«s571.127», "", none⟩], quote := "into § 571.127" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "l/49", some 132⟩, rules := [{ kind := .effect, who := "SAE Standard J2889-1", what := "incorporated by reference", scope := "/us/cfr/t49/s571.141", refs := [⟨UsLaw.Cfr.T49.«s571.141», "", none⟩], quote := "into § 571.141" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "l/50", some 133⟩, rules := [{ kind := .effect, who := "SAE Aerospace-Automotive Drawing Standards", what := "incorporated by reference", scope := "/us/cfr/t49/s571.104, /us/cfr/t49/s571.202", refs := [⟨UsLaw.Cfr.T49.«s571.104», "", none⟩, ⟨UsLaw.Cfr.T49.«s571.202», "", none⟩], quote := "into §§ 571.104; 571.202" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "m", some 134⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "m/1", some 135⟩, rules := [{ kind := .effect, who := "UNECE Regulation 17", what := "incorporated by reference", scope := "/us/cfr/t49/s571.202", refs := [⟨UsLaw.Cfr.T49.«s571.202», "", none⟩], quote := "into § 571.202" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.5», "m/2", some 136⟩, rules := [{ kind := .effect, who := "UNECE Regulation 48", what := "incorporated by reference", scope := "/us/cfr/t49/s571.108", refs := [⟨UsLaw.Cfr.T49.«s571.108», "", none⟩], quote := "into § 571.108" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82, some 83, some 84, some 85, some 86, some 87, some 88, some 89, some 90, some 91, some 92, some 93, some 94, some 95, some 96, some 97, some 98, some 99, some 100, some 101, some 102, some 103, some 104, some 105, some 106, some 107, some 108, some 109, some 110, some 111, some 112, some 113, some 114, some 115, some 116, some 117, some 118, some 119, some 120, some 121, some 122, some 123, some 124, some 125, some 126, some 127, some 128, some 129, some 130, some 131, some 132, some 133, some 134, some 135, some 136] }
+
+noncomputable def c_s571_500 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s571.500»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s571.500», "", none⟩, rules := [{ kind := .purpose, who := "National Highway Traffic Safety Administration", what := "ensure low-speed vehicles are equipped with minimum appropriate safety equipment", quote := "purpose of this standard is to" },
+        { kind := .effect, who := "low-speed vehicles", what := "standard applies to low-speed vehicles", quote := "applies to low-speed vehicles." }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.500», "a", some 0⟩, rules := [{ kind := .prohibition, who := "low-speed vehicle", what := "attain maximum speed exceeding 40 km/h in 1.6 km", refs := [⟨UsLaw.Cfr.T49.«s571.500», "b/12", some 13⟩], quote := "shall not more than 40 kilometers" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.500», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.500», "b/1", some 2⟩, rules := [{ kind := .duty, who := "low-speed vehicle", what := "be equipped with headlamps", refs := [⟨UsLaw.Cfr.T49.«s571.500», "b", some 1⟩], quote := "Headlamps," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.500», "b/2", some 3⟩, rules := [{ kind := .duty, who := "low-speed vehicle", what := "be equipped with front and rear turn signal lamps", refs := [⟨UsLaw.Cfr.T49.«s571.500», "b", some 1⟩], quote := "Front and rear turn signal lamps," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.500», "b/3", some 4⟩, rules := [{ kind := .duty, who := "low-speed vehicle", what := "be equipped with taillamps", refs := [⟨UsLaw.Cfr.T49.«s571.500», "b", some 1⟩], quote := "Taillamps," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.500», "b/4", some 5⟩, rules := [{ kind := .duty, who := "low-speed vehicle", what := "be equipped with stop lamps", refs := [⟨UsLaw.Cfr.T49.«s571.500», "b", some 1⟩], quote := "Stop lamps," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.500», "b/5", some 6⟩, rules := [{ kind := .duty, who := "low-speed vehicle", what := "be equipped with specified reflex reflectors", refs := [⟨UsLaw.Cfr.T49.«s571.500», "b", some 1⟩], quote := "Reflex reflectors: one red on each" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.500», "b/6", some 7⟩, rules := [{ kind := .duty, who := "low-speed vehicle", what := "be equipped with specified driver and passenger/interior mirrors", refs := [⟨UsLaw.Cfr.T49.«s571.500», "b", some 1⟩], quote := "An exterior mirror mounted on the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.500», "b/7", some 8⟩, rules := [{ kind := .duty, who := "low-speed vehicle", what := "be equipped with a parking brake", refs := [⟨UsLaw.Cfr.T49.«s571.500», "b", some 1⟩], quote := "A parking brake," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.500», "b/8", some 9⟩, rules := [{ kind := .duty, who := "low-speed vehicle", what := "be equipped with a windshield conforming to standard 205", refs := [⟨UsLaw.Cfr.T49.«s571.500», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s571.205», "", none⟩], quote := "windshield that conforms to the Federal" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.500», "b/9", some 10⟩, rules := [{ kind := .duty, who := "low-speed vehicle", what := "be equipped with a VIN conforming to part 565", refs := [⟨UsLaw.Cfr.T49.«s571.500», "b", some 1⟩], quote := "VIN that conforms to the requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.500», "b/10", some 11⟩, rules := [{ kind := .duty, who := "low-speed vehicle", what := "be equipped with compliant seat belt at each designated position", refs := [⟨UsLaw.Cfr.T49.«s571.500», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s571.209», "", none⟩], quote := "seat belt assembly conforming to Sec." }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.500», "b/11", some 12⟩, rules := [{ kind := .duty, who := "low-speed vehicle", what := "comply with rear visibility requirements of FMVSS No. 111", refs := [⟨UsLaw.Cfr.T49.«s571.500», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s571.111», "", none⟩], quote := "comply with the rear visibility requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.500», "b/12", some 13⟩, rules := [{ kind := .duty, who := "low-speed vehicle", what := "be equipped with alert sound required by § 571.141", refs := [⟨UsLaw.Cfr.T49.«s571.500», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s571.141», "", none⟩], quote := "alert sound as required by §" },
+        { kind := .procedure, who := "tester", what := "test low-speed vehicle maximum speed under specified conditions", refs := [⟨UsLaw.Cfr.T49.«s571.500», "a", some 0⟩], quote := "Each vehicle must meet the performance" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s571_7 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s571.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s571.7», "a", some 0⟩, rules := [{ kind := .duty, who := "manufacturer", what := "comply with each standard set forth in subpart B", exc := ["/us/cfr/t49/s571.7/c", "/us/cfr/t49/s571.7/d"], when := "completed on or after effective date", refs := [⟨UsLaw.Cfr.T49.«s571.7», "c", some 2⟩, ⟨UsLaw.Cfr.T49.«s571.7», "d", some 3⟩], quote := "each standard set forth in subpart" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.7», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.7», "c", some 2⟩, rules := [{ kind := .exemption, who := "vehicle or item of equipment", what := "exempt from motor vehicle safety standards", cond := ["manufactured for and sold to Armed Forces", "conforms with contractual specifications"], quote := "No standard applies to a vehicle" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.7», "d", some 3⟩, rules := [{ kind := .exemption, who := "vehicle or item of equipment", what := "exempt from standards", cond := ["circumstances provided in section 108(b)(5)"], quote := "No standard applies to a vehicle" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.7», "e", some 4⟩, rules := [{ kind := .effect, who := "truck", what := "considered newly manufactured", cond := ["new cab used in truck assembly"], exc := ["engine transmission drive axle not new", "two components from same vehicle"], refs := [⟨UsLaw.Cfr.T49.«s571.7», "a", some 0⟩], quote := "truck will be considered newly manufactured" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.7», "f", some 5⟩, rules := [{ kind := .effect, who := "trailer", what := "considered newly manufactured", cond := ["new materials used in trailer assembly"], exc := ["trailer running gear not new", "VIN continued", "owned or leased by user"], refs := [⟨UsLaw.Cfr.T49.«s571.7», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s571.7», "f/1", some 6⟩, ⟨UsLaw.Cfr.T49.«s571.7», "f/2", some 7⟩], quote := "trailer will be considered newly manufactured" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.7», "f/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.7», "f/2", some 7⟩, rules := [] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
 
-noncomputable def c_s1014_170 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1014.170»,
+noncomputable def c_s571_8 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s571.8»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.170», "a", some 0⟩, rules := [{ kind := .effect, who := "this section", what := "apply to handicap discrimination allegations in agency programs", exc := ["provided in paragraph (b)"], refs := [⟨UsLaw.Cfr.T49.«s1014.170», "b", some 1⟩], quote := "this section applies to all allegations of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.170», "b", some 1⟩, rules := [{ kind := .duty, who := "agency", what := "process employment complaints under 29 CFR part 1613", refs := [⟨UsLaw.Usc.T29.«s791», "", none⟩], quote := "shall process complaints alleging violations of section" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.170», "c", some 2⟩, rules := [{ kind := .duty, who := "Equal Opportunity Officer", what := "coordinate implementation of this section", refs := [⟨UsLaw.Cfr.T49.«s1014.170», "", none⟩], quote := "Equal Opportunity Officer shall be responsible for" },
-        { kind := .permission, who := "person", what := "send complaints to Section of Personnel Services", quote := "Complaints may be sent to the Section" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.170», "d", some 3⟩, rules := [{ kind := .duty, who := "agency", what := "accept and investigate complete complaints within jurisdiction", quote := "shall accept and investigate all complete complaints" },
-        { kind := .procedure, who := "complainant", what := "file complete complaint within 180 days of discrimination", when := "within 180 days of alleged act", quote := "must be filed within 180 days" },
-        { kind := .power, who := "agency", what := "extend filing period for good cause", quote := "may extend this time period for good" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.170», "e", some 4⟩, rules := [{ kind := .duty, who := "agency", what := "notify complainant and refer non-jurisdictional complaint", cond := ["agency receives complaint outside its jurisdiction"], quote := "shall promptly notify the complainant and shall" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.170», "f", some 5⟩, rules := [{ kind := .duty, who := "agency", what := "notify Architectural and Transportation Barriers Compliance Board", when := "upon receipt of covered facility accessibility complaint", refs := [⟨UsLaw.Usc.T42.«s4151», "", none⟩, ⟨UsLaw.Usc.T29.«s792», "", none⟩], quote := "shall notify the Architectural and Transportation Barriers" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.170», "g", some 6⟩, rules := [{ kind := .duty, who := "agency", what := "notify complainant of investigation results by detailed letter", when := "within 180 days of complete complaint", refs := [⟨UsLaw.Cfr.T49.«s1014.170», "g/1", some 7⟩, ⟨UsLaw.Cfr.T49.«s1014.170», "g/2", some 8⟩, ⟨UsLaw.Cfr.T49.«s1014.170», "g/3", some 9⟩], quote := "shall notify the complainant of the results" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.170», "g/1", some 7⟩, rules := [{ kind := .duty, who := "agency", what := "include findings of fact and conclusions of law", refs := [⟨UsLaw.Cfr.T49.«s1014.170», "g", some 6⟩], quote := "Findings of fact and conclusions of law" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.170», "g/2", some 8⟩, rules := [{ kind := .duty, who := "agency", what := "include description of remedy for each violation found", refs := [⟨UsLaw.Cfr.T49.«s1014.170», "g", some 6⟩], quote := "A description of a remedy for each" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.170», "g/3", some 9⟩, rules := [{ kind := .duty, who := "agency", what := "include notice of right to appeal", refs := [⟨UsLaw.Cfr.T49.«s1014.170», "g", some 6⟩], quote := "A notice of the right to appeal." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.170», "h", some 10⟩, rules := [{ kind := .procedure, who := "complainant", what := "file appeal within 90 days of receiving notice", when := "within 90 days of receipt", refs := [⟨UsLaw.Cfr.T49.«s1014.170», "g", some 6⟩], quote := "must be filed by the complainant within" },
-        { kind := .power, who := "agency", what := "extend appeal time for good cause", quote := "agency may extend this time for good" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.170», "i", some 11⟩, rules := [{ kind := .duty, who := "head of agency", what := "accept and process timely appeals", quote := "Timely appeals shall be accepted and processed" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.170», "j", some 12⟩, rules := [{ kind := .duty, who := "head of agency", what := "notify complainant of appeal results within 60 days", when := "within 60 days of receipt", quote := "shall notify the complainant of the results" },
-        { kind := .duty, who := "head of agency", what := "determine appeal within 60 days of additional information", when := "within 60 days from additional information", quote := "shall have 60 days from the date" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.170», "k", some 13⟩, rules := [{ kind := .power, who := "Assistant Attorney General", what := "permit extension of investigation and appeal time limits", refs := [⟨UsLaw.Cfr.T49.«s1014.170», "g", some 6⟩, ⟨UsLaw.Cfr.T49.«s1014.170», "j", some 12⟩], quote := "may be extended with the permission of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1014.170», "l", some 14⟩, rules := [{ kind := .power, who := "agency", what := "delegate complaint investigation authority to other Federal agencies", quote := "may delegate its authority for conducting complaint" },
-        { kind := .prohibition, who := "agency", what := "delegate authority for making final determination", quote := "authority for making the final determination may" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s1016_101 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1016.101»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1016.101», "", none⟩, rules := [{ kind := .effect, who := "Equal Access to Justice Act", what := "provide awards to eligible parties in Board adjudications", refs := [⟨UsLaw.Usc.T5.«s504», "", none⟩], quote := "provides for the award of attorney fees" },
-        { kind := .permission, who := "eligible party", what := "receive award when prevailing over agency without justification", exc := ["position substantially justified or award unjust"], quote := "eligible party may receive an award when" }] }],
-    worded := [none] }
-
-noncomputable def c_s1016_102 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1016.102»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1016.102», "", none⟩, rules := [{ kind := .effect, who := "the Act", what := "apply to adversary adjudication pending after October 1 1981", quote := "applies to any adversary adjudication pending before" },
-        { kind := .effect, who := "prior statutory provisions", what := "apply to cases pending or filed before October 1984", cond := ["awards sought for specified pre-1984 cases"], quote := "prior statutory provisions (to the extent they" }] }],
-    worded := [none] }
-
-noncomputable def c_s1016_103 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1016.103»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1016.103», "a", some 0⟩, rules := [{ kind := .effect, who := "the Act", what := "apply to adversary adjudications with participating agency counsel", refs := [⟨UsLaw.Usc.T5.«s554», "", none⟩], quote := "applies to adversary adjudications conducted by the" },
-        { kind := .exemption, who := "rate fixing proceedings", what := "coverage under the Act", refs := [⟨UsLaw.Cfr.T49.«s1016.103», "", none⟩], quote := "establishing or fixing a rate are not" },
-        { kind := .exemption, who := "licensing grant or renewal proceedings", what := "coverage under the Act", refs := [⟨UsLaw.Cfr.T49.«s1016.103», "", none⟩], quote := "grant or renew licenses are also excluded" },
-        { kind := .effect, who := "license modification suspension or revocation proceedings", what := "covered if otherwise adversary adjudications", refs := [⟨UsLaw.Cfr.T49.«s1016.103», "", none⟩], quote := "modify, suspend, or revoke licenses are" },
-        { kind := .effect, who := "investigation and disciplinary proceedings", what := "covered Board proceedings under the Act", refs := [⟨UsLaw.Usc.T49.«s11701», "", none⟩, ⟨UsLaw.Usc.T49.«s13905», "", none⟩, ⟨UsLaw.Cfr.T49.«s1103.5», "", none⟩], quote := "types of Board proceedings covered by the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1016.103», "b", some 1⟩, rules := [{ kind := .power, who := "Board", what := "designate unlisted proceeding as adversary adjudication by order", refs := [⟨UsLaw.Cfr.T49.«s1016.103», "a", some 0⟩], quote := "may also designate a proceeding not listed" },
-        { kind := .effect, who := "Board failure to designate", what := "not preclude filing application claiming Act coverage", quote := "failure to designate a proceeding as an" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1016.103», "c", some 2⟩, rules := [{ kind := .effect, who := "fee award", what := "include only fees and expenses for covered issues", cond := ["proceeding includes covered and excluded matters"], quote := "award made will include only fees and" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s1016_104 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1016.104»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1016.104», "", none⟩, rules := [{ kind := .duty, who := "Board", what := "assign award application to official entering adversary decision", exc := ["otherwise ordered by Board in particular proceeding"], quote := "application for an award under this part" }] }],
-    worded := [none] }
-
-noncomputable def c_s1016_105 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1016.105»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1016.105», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "show party status adversary relation and prevailing on issues", refs := [⟨UsLaw.Usc.T5.«s504», "b/1/B", some 8⟩], quote := "applicant must be a party to the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1016.105», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1016.105», "b/1", some 2⟩, rules := [{ kind := .effect, who := "individual with net worth not exceeding $2000000", what := "eligible applicant for award", amt := "$2,000,000", quote := "individual whose net worth did not exceed" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1016.105», "b/2", some 3⟩, rules := [{ kind := .effect, who := "business entity not exceeding $7000000 and 500 employees", what := "eligible applicant for award", amt := "$7,000,000; 500 employees", quote := "net worth does not exceed $7 million" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1016.105», "b/3", some 4⟩, rules := [{ kind := .effect, who := "501(c)(3) organization or agricultural cooperative", what := "eligible applicant regardless of net worth", refs := [⟨UsLaw.Usc.T26.«s501», "c/3", some 9⟩, ⟨UsLaw.Usc.T12.«s1141j», "a", some 0⟩], quote := "may be a party regardless of the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1016.105», "c", some 5⟩, rules := [{ kind := .effect, who := "applicant net worth and employee count", what := "determined as of date proceeding was initiated", quote := "determined as of the date the proceeding" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1016.105», "d", some 6⟩, rules := [{ kind := .definition, who := "employees of an applicant", what := "all persons regularly performing services under direction and control", quote := "include all persons who regularly perform services" },
-        { kind := .effect, who := "part-time employees", what := "included on proportional basis", quote := "Part-time employees shall be included on" },
-        { kind := .effect, who := "motor carrier independent contractors and agents", what := "not employees of carriers under rules", quote := "Independent contractors under lease to motor carriers" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1016.105», "e", some 7⟩, rules := [{ kind := .duty, who := "Board", what := "aggregate net worth and employees of applicant and affiliates", refs := [⟨UsLaw.Cfr.T49.«s1016.105», "", none⟩], quote := "all of its affiliates shall be aggregated" },
-        { kind := .definition, who := "affiliate", what := "entity with direct or indirect majority voting ownership control", exc := ["adjudicative officer determines unjust and contrary"], quote := "considered an affiliate for purposes of this" },
-        { kind := .power, who := "adjudicative officer", what := "treat other financial relationships as special circumstances", quote := "adjudicative officer may determine that financial" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1016.105», "f", some 8⟩, rules := [{ kind := .exemption, who := "applicant participating primarily for ineligible entity", what := "eligibility for award", quote := "applicant that participates in a proceeding primarily" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s1016_106 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1016.106»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1016.106», "a", some 0⟩, rules := [{ kind := .right, who := "prevailing applicant", what := "receive award for fees and expenses incurred", exc := ["agency position was substantially justified"], quote := "prevailing applicant may receive an award for" },
-        { kind := .duty, who := "agency", what := "determine substantial justification solely on administrative record", quote := "determined on the basis of the administrative" },
-        { kind := .effect, who := "agency counsel", what := "bear burden of proving award should not be made", quote := "burden of proof that an award should" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1016.106», "b", some 1⟩, rules := [{ kind := .duty, who := "Board", what := "reduce or deny award for applicant protraction or injustice", cond := ["applicant unduly protracted or special circumstances exist"], quote := "award will be reduced or denied if" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s571.8», "a", some 0⟩, rules := [{ kind := .effect, who := "standard or amendment issued after September 1, 1971", what := "takes effect later of 2 years or specified date", exc := ["standard or amendment otherwise specifically provides"], scope := "firefighting vehicles", quote := "effective date of any standard or amendment" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s571.8», "b", some 1⟩, rules := [{ kind := .effect, who := "standard or amendment issued on or after September 1, 2006", what := "certification date is one year after last applicable date", exc := ["Congress directs otherwise", "agency expressly determines nonapplicability"], scope := "intermediate and final-stage manufacturers and alterers", quote := "date for manufacturer certification of compliance" },
+        { kind := .power, who := "NHTSA", what := "extend compliance effective date by more than one year", scope := "intermediate and final-stage manufacturers and alterers", quote := "precluding NHTSA from extending a compliance" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s1016_107 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1016.107»,
+noncomputable def c_s571_9 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s571.9»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1016.107», "a", some 0⟩, rules := [{ kind := .effect, who := "awards", what := "based on customary rates charged for services", quote := "based on rates customarily charged by persons" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1016.107», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Board", what := "award attorney or agent fee exceeding statutory limit", exc := ["higher fee is justified"], refs := [⟨UsLaw.Usc.T5.«s504», "b/1/A", some 7⟩], quote := "fee of an attorney or agent under" },
-        { kind := .permission, who := "Board", what := "include reasonable expenses of attorney agent or witness", cond := ["expenses are ordinarily charged separately to clients"], quote := "award may also include the reasonable expenses" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1016.107», "c", some 2⟩, rules := [{ kind := .duty, who := "adjudicative officer", what := "consider specified factors in determining fee reasonableness", refs := [⟨UsLaw.Cfr.T49.«s1016.107», "c/1", some 3⟩, ⟨UsLaw.Cfr.T49.«s1016.107», "c/2", some 4⟩, ⟨UsLaw.Cfr.T49.«s1016.107», "c/3", some 5⟩, ⟨UsLaw.Cfr.T49.«s1016.107», "c/4", some 6⟩, ⟨UsLaw.Cfr.T49.«s1016.107», "c/5", some 7⟩], quote := "adjudicative officer shall consider the following:" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1016.107», "c/1", some 3⟩, rules := [{ kind := .duty, who := "adjudicative officer", what := "consider customary fee or fully allocated cost of employee", refs := [⟨UsLaw.Cfr.T49.«s1016.107», "c", some 2⟩], quote := "customary fee for similar services, or, if" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1016.107», "c/2", some 4⟩, rules := [{ kind := .duty, who := "adjudicative officer", what := "consider prevailing community rate for similar services", refs := [⟨UsLaw.Cfr.T49.«s1016.107», "c", some 2⟩], quote := "prevailing rate for similar services in the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1016.107», "c/3", some 5⟩, rules := [{ kind := .duty, who := "adjudicative officer", what := "consider time actually spent representing applicant", refs := [⟨UsLaw.Cfr.T49.«s1016.107», "c", some 2⟩], quote := "time actually spent in the representation of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1016.107», "c/4", some 6⟩, rules := [{ kind := .duty, who := "adjudicative officer", what := "consider time reasonably spent given issue complexity", refs := [⟨UsLaw.Cfr.T49.«s1016.107», "c", some 2⟩], quote := "time reasonably spent in light of the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1016.107», "c/5", some 7⟩, rules := [{ kind := .duty, who := "adjudicative officer", what := "consider other factors bearing on service value", refs := [⟨UsLaw.Cfr.T49.«s1016.107», "c", some 2⟩], quote := "other factors as may bear on the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1016.107», "d", some 8⟩, rules := [{ kind := .permission, who := "Board", what := "award reasonable cost of necessary study test or analysis", cond := ["charge does not exceed prevailing rate"], quote := "reasonable cost of any study, analysis, engineering" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s1016_109 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1016.109»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1016.109», "", none⟩, rules := [{ kind := .duty, who := "Board", what := "make award against participating agency lacking substantial justification", cond := ["applicant prevails over another agency of United States"], quote := "award or an appropriate portion of the" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s571.9», "", none⟩, rules := [{ kind := .effect, who := "remainder of part and application to others", what := "not affected if any standard or application held invalid", quote := "remainder of the part and the application" }] }],
     worded := [none] }
 
-noncomputable def c_s1016_201 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1016.201»,
+noncomputable def c_s572_1 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1016.201», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "identify applicant proceeding and prevailing status in application", quote := "application for an award of fees and" },
-        { kind := .duty, who := "non-individual applicant", what := "state employee count and describe organization in application", exc := ["applicant is an individual"], quote := "state the number of employees of the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1016.201», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "state net worth not exceeding $2000000 or $7000000", exc := ["applicant meets exemption under (1) or (2)"], amt := "$2,000,000; $7,000,000", refs := [⟨UsLaw.Cfr.T49.«s1016.201», "b/1", some 2⟩, ⟨UsLaw.Cfr.T49.«s1016.201», "b/2", some 3⟩], quote := "application shall also include a statement that" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1016.201», "b/1", some 2⟩, rules := [{ kind := .exemption, who := "tax-exempt 501(c)(3) applicant", what := "omit net worth statement by attaching IRS ruling", refs := [⟨UsLaw.Usc.T26.«s501», "c/3", some 9⟩, ⟨UsLaw.Cfr.T49.«s1016.201», "b", some 1⟩], quote := "attaches a copy of a ruling by" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1016.201», "b/2", some 3⟩, rules := [{ kind := .exemption, who := "agricultural cooperative applicant", what := "omit net worth statement by stating cooperative status", refs := [⟨UsLaw.Usc.T12.«s1141j», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s1016.201», "b", some 1⟩], quote := "states that it is a cooperative association" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1016.201», "c", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "state amount of fees and expenses sought", quote := "application shall state the amount of fees" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1016.201», "d", some 5⟩, rules := [{ kind := .permission, who := "applicant", what := "include other matters for Board consideration in application", quote := "application may also include any other matters" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1016.201», "e", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "sign application and include written verification under penalty", quote := "application shall be signed by the applicant" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s1016_202 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1016.202»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1016.202», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "provide detailed exhibit showing applicant and affiliate net worth", refs := [⟨UsLaw.Cfr.T49.«s1016.105», "e", some 7⟩], quote := "Each applicant must provide with its application" },
-        { kind := .power, who := "adjudicative officer", what := "require applicant to file additional eligibility information", quote := "adjudicative officer may require an applicant" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1016.202», "b", some 1⟩, rules := [{ kind := .effect, who := "net worth exhibit", what := "included in public record of proceeding", exc := ["applicant files motion justifying confidentiality"], quote := "net worth exhibit will be included in" },
-        { kind := .permission, who := "applicant", what := "file motion to withhold exhibit portions from public disclosure", quote := "file a motion to withhold the information" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1016_203 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1016.203»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1016.203», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "accompany application with full documentation of claimed fees", quote := "application shall be accompanied by full documentation" },
-        { kind := .duty, who := "applicant", what := "submit itemized statement for each firm or individual", quote := "separate itemized statement shall be submitted for" },
-        { kind := .power, who := "adjudicative officer", what := "require applicant to provide substantiating vouchers or receipts", quote := "adjudicative officer may require the applicant" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s572.1», "", none⟩, rules := [{ kind := .purpose, who := "anthropomorphic test devices", what := "describe devices used for compliance testing of motor vehicles", quote := "This part describes the anthropomorphic test" }] }],
     worded := [none] }
 
-noncomputable def c_s1016_301 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1016.301»,
+noncomputable def c_s572_10 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.10»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1016.301», "a", some 0⟩, rules := [{ kind := .permission, who := "applicant", what := "file application", when := "prevailing; no later than 30 days", refs := [⟨UsLaw.Cfr.T49.«s1016.301», "c", some 2⟩], quote := "An application may be filed" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1016.301», "b", some 1⟩, rules := [{ kind := .duty, who := "adjudicative officer", what := "stay proceedings for award of fees", when := "review or reconsideration is sought", quote := "proceedings for the award of fees shall" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1016.301», "c", some 2⟩, rules := [{ kind := .other, who := "applicant", what := "consult appellate rules to determine finality", refs := [⟨UsLaw.Cfr.T49.«s1115.2», "", none⟩, ⟨UsLaw.Cfr.T49.«s1115.3», "", none⟩], quote := "see the Board's rules governing appellate" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s572.10», "a", some 0⟩, rules := [{ kind := .definition, who := "limbs", what := "assemblies SA 150 M070, M071, M080, M081 conforming to drawings", quote := "The limbs consist of the assemblies" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.10», "b", some 1⟩, rules := [{ kind := .duty, who := "femur", what := "maximum force shall be 1850-2500 lbs and exceed 1000 lbs 1.7ms", cond := ["knee impacted at 6.9 ft/sec per (c)"], amt := "1850-2500 lbs, 1.7 ms", refs := [⟨UsLaw.Cfr.T49.«s572.10», "c", some 2⟩], quote := "maximum force on the femur shall" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.10», "c", some 2⟩, rules := [{ kind := .procedure, who := "tester", what := "seat dummy, align probe, impact knee horizontally at specified velocity", amt := "6.9 ft/sec", refs := [⟨UsLaw.Cfr.T49.«s572.11», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s572.11», "i", some 13⟩], quote := "Seat the dummy without back support" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s1016_302 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1016.302»,
+noncomputable def c_s572_100 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.100»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1016.302», "", none⟩, rules := [{ kind := .procedure, who := "person", what := "file and serve application and pleadings", exc := ["/us/cfr/t49/s1016.202/b"], refs := [⟨UsLaw.Cfr.T49.«s1016.202», "b", some 1⟩], quote := "shall be filed and served on all" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T49.«s572.100», "a", some 0⟩, rules := [{ kind := .effect, who := "specified drawings and specifications", what := "incorporated by reference in subpart L", refs := [⟨UsLaw.Cfr.T49.«s572.101», "", none⟩], quote := "drawings and specifications referred to in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.100», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.100», "b/1", some 2⟩, rules := [{ kind := .effect, who := "specified drawings", what := "available from Reprographic Technologies", quote := "Drawing number 92041-001, “Head Form" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.100», "b/2", some 3⟩, rules := [{ kind := .effect, who := "Free-Motion Headform User's Manual", what := "available from NHTSA's Docket Section", refs := [⟨UsLaw.Cfr.T49.«s572.100», "a", some 0⟩], quote := "user's manual entitled “Free-Motion Headform" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.100», "b/3", some 4⟩, rules := [{ kind := .effect, who := "SAE J211 OCT 1988", what := "available from SAE Inc", quote := "SAE Recommended Practice J211, OCT" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s1016_303 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1016.303»,
+noncomputable def c_s572_101 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.101»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1016.303», "a", some 0⟩, rules := [{ kind := .permission, who := "agency counsel", what := "file answer to fee application", when := "within 30 days after service", quote := "counsel representing the agency against which" },
-        { kind := .effect, who := "agency", what := "treat failure to answer as consent to award", exc := ["extension requested", "statement under (b) filed"], refs := [⟨UsLaw.Cfr.T49.«s1016.303», "b", some 1⟩], quote := "failure to file an answer within the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1016.303», "b", some 1⟩, rules := [{ kind := .permission, who := "agency counsel and applicant", what := "jointly file statement of intent to negotiate", quote := "they may jointly file a statement of" },
-        { kind := .effect, who := "time for filing answer", what := "extend by 30 days", refs := [⟨UsLaw.Cfr.T49.«s1016.303», "a", some 0⟩], quote := "shall extend the time for filing" },
-        { kind := .power, who := "adjudicative officer", what := "grant further extensions", quote := "further extensions may be granted as justified" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1016.303», "c", some 2⟩, rules := [{ kind := .duty, who := "agency counsel", what := "explain objections and identify relied facts in answer", quote := "The answer shall explain in detail" },
-        { kind := .duty, who := "agency counsel", what := "include supporting affidavits or hearing request", cond := ["answer based on facts not in record"], refs := [⟨UsLaw.Cfr.T49.«s1016.307», "", none⟩], quote := "agency counsel shall include with the answer" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s1016_304 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1016.304»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1016.304», "", none⟩, rules := [{ kind := .permission, who := "applicant", what := "file reply", when := "within 15 days after answer service", quote := "Within 15 days after service of" },
-        { kind := .duty, who := "applicant", what := "include supporting affidavits or hearing request", cond := ["reply based on facts not in record"], refs := [⟨UsLaw.Cfr.T49.«s1016.307», "", none⟩], quote := "applicant shall include with the reply" }] }],
-    worded := [none] }
-
-noncomputable def c_s1016_305 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1016.305»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1016.305», "", none⟩, rules := [{ kind := .permission, who := "non-party person", what := "file comments on application or answer", when := "within 30 or 15 days", quote := "Any party to a proceeding other than" },
-        { kind := .prohibition, who := "non-party person", what := "broaden the issues in comments", quote := "commenting party may not broaden the issues" }] }],
-    worded := [none] }
-
-noncomputable def c_s1016_306 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1016.306»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1016.306», "", none⟩, rules := [{ kind := .permission, who := "applicant and agency counsel", what := "agree on proposed settlement of award", quote := "applicant and agency counsel may agree" },
-        { kind := .duty, who := "prevailing party", what := "file application together with proposed settlement", cond := ["settlement agreed before application filed"], quote := "application shall be filed with the proposed" }] }],
-    worded := [none] }
-
-noncomputable def c_s1016_307 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1016.307»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1016.307», "a", some 0⟩, rules := [{ kind := .effect, who := "award determination", what := "made on basis of written record ordinarily", quote := "determination of an award will be made" },
-        { kind := .power, who := "adjudicative officer", what := "order further proceedings when necessary", quote := "adjudicative officer may order further proceedings" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1016.307», "b", some 1⟩, rules := [{ kind := .duty, who := "person", what := "identify sought information and explain necessity", when := "requesting further proceedings", quote := "shall specifically identify the information sought or" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1016_308 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1016.308»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1016.308», "", none⟩, rules := [{ kind := .duty, who := "adjudicative officer", what := "issue decision on application", when := "within 50 days after proceedings completion", quote := "adjudicative officer shall issue a decision" },
-        { kind := .duty, who := "adjudicative officer", what := "include written findings conclusions and allocation explanations", quote := "decision shall include written findings and conclusions" }] }],
-    worded := [none] }
-
-noncomputable def c_s1016_309 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1016.309»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1016.309», "", none⟩, rules := [{ kind := .permission, who := "applicant or agency counsel", what := "seek review of initial decision", cond := ["adjudicative officer not entire Board"], refs := [⟨UsLaw.Cfr.T49.«s1115.2», "", none⟩], quote := "applicant or agency counsel may seek" },
-        { kind := .power, who := "Board", what := "review initial decision on own initiative", cond := ["adjudicative officer not entire Board"], refs := [⟨UsLaw.Cfr.T49.«s1115.2», "", none⟩], quote := "Board may review the decision on its" },
-        { kind := .effect, who := "initial decision", what := "becomes action of Board 20 days post-issuance", cond := ["no appeal is taken"], quote := "initial decision becomes the action of the" },
-        { kind := .effect, who := "review rules", what := "apply § 1115.3", cond := ["adjudicative officer is entire Board"], refs := [⟨UsLaw.Cfr.T49.«s1115.3», "", none⟩], quote := "If the adjudicative officer is the" }] }],
-    worded := [none] }
-
-noncomputable def c_s1016_310 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1016.310»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1016.310», "", none⟩, rules := [{ kind := .right, who := "person", what := "seek judicial review under 5 USC 504(c)(2)", refs := [⟨UsLaw.Usc.T5.«s504», "c/2", some 16⟩], quote := "Judicial review of final Board decisions on" }] }],
-    worded := [none] }
-
-noncomputable def c_s1016_311 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1016.311»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1016.311», "", none⟩, rules := [{ kind := .procedure, who := "applicant", what := "submit final decision copy and statement against review", quote := "An applicant seeking payment of an award" },
-        { kind := .procedure, who := "applicant", what := "submit to Chief Section of Financial Services", cond := ["award granted against Surface Transportation Board"], quote := "applicant shall make its submission to the" },
-        { kind := .duty, who := "Board", what := "pay amount awarded within 60 days", exc := ["judicial review sought"], when := "within 60 days of submission", quote := "Board will pay the amount awarded to" }] }],
-    worded := [none] }
-
-noncomputable def c_s1017_1 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1017.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "Surface Transportation Board", what := "implement Debt Collection Act of 1982", quote := "These regulations set forth guidelines for" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.1», "b", some 1⟩, rules := [{ kind := .procedure, who := "Surface Transportation Board", what := "administrative offset of Federal employee salary without consent", exc := ["employee consents to recovery"], quote := "provide procedures for administrative offset of a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.1», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.1», "c/1", some 3⟩, rules := [{ kind := .exemption, who := "debts or claims", what := "part 1017 does not apply", scope := "Social Security Act", quote := "The Social Security Act" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.1», "c/2", some 4⟩, rules := [{ kind := .exemption, who := "debts or claims", what := "part 1017 does not apply", scope := "Internal Revenue Code of 1954", quote := "The Internal Revenue Code of 1954" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.1», "c/3", some 5⟩, rules := [{ kind := .exemption, who := "debts or claims", what := "part 1017 does not apply", scope := "tariff laws", quote := "The tariff laws of the United" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.1», "c/4", some 6⟩, rules := [{ kind := .exemption, who := "debts or claims", what := "part 1017 does not apply", cond := ["offset explicitly governed by another statute"], quote := "Any case where a collection of a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.1», "d", some 7⟩, rules := [{ kind := .right, who := "employee", what := "request waiver or question debt with GAO", refs := [⟨UsLaw.Usc.T5.«s5584», "", none⟩, ⟨UsLaw.Usc.T10.«s2774», "", none⟩, ⟨UsLaw.Usc.T32.«s716», "", none⟩], quote := "not preclude an employee's requesting a waiver" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.1», "e", some 8⟩, rules := [{ kind := .other, who := "Board", what := "part 1018 governs non-government employee debt collection", quote := "Board's regulations governing debt collection for" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s1017_10 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1017.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.10», "a", some 0⟩, rules := [{ kind := .duty, who := "Board", what := "collect debts in one lump sum", cond := ["possible"], quote := "Debts will be collected in one" },
-        { kind := .duty, who := "Board", what := "collect debts in installments", cond := ["employee financially unable to pay lump-sum"], quote := "collection shall be made in installments." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.10», "b", some 1⟩, rules := [{ kind := .duty, who := "Board", what := "collect debts by pay account deduction", exc := ["alternative arrangements for repayment are made"], quote := "Debts shall be collected by deduction" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.10», "c", some 2⟩, rules := [{ kind := .duty, who := "Board", what := "make installment deductions over anticipated employment period", quote := "Installment deductions will be made over" },
-        { kind := .duty, who := "Board", what := "proportion installment deductions to debt and ability", quote := "size of installment deductions must bear" },
-        { kind := .prohibition, who := "Board", what := "deduct over 15 percent disposable pay", exc := ["employee agreed in writing"], amt := "15% disposable pay", quote := "shall not exceed 15 percent of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.10», "d", some 3⟩, rules := [{ kind := .permission, who := "Board", what := "offset unliquidated debts against separated employee payments", quote := "Unliquidated debts may be offset against" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s572.101», "a", some 0⟩, rules := [{ kind := .definition, who := "free motion headform", what := "component assembly shown in specified incorporated drawings", refs := [⟨UsLaw.Cfr.T49.«s572.100», "", none⟩], quote := "free motion headform consists of the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.101», "b", some 1⟩, rules := [{ kind := .effect, who := "procedures and sign convention", what := "set forth in Free-Motion Headform User's Manual", refs := [⟨UsLaw.Cfr.T49.«s572.100», "", none⟩], quote := "Disassembly, inspection, and assembly procedures" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.101», "c", some 2⟩, rules := [{ kind := .duty, who := "headform", what := "conform to part before and after dynamic test", refs := [⟨UsLaw.Cfr.T49.«s571.201», "", none⟩], quote := "structural properties of the headform are" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.101», "d", some 3⟩, rules := [{ kind := .duty, who := "tester", what := "record accelerometer outputs per SAE J211 Class 1000", refs := [⟨UsLaw.Cfr.T49.«s572.100», "", none⟩], quote := "outputs of accelerometers installed in the" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s1017_11 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1017.11»,
+noncomputable def c_s572_102 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.102»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.11», "a", some 0⟩, rules := [{ kind := .duty, who := "Board", what := "promptly refund amounts deducted", when := "debt waived, not owed, or ordered", quote := "Board shall promptly refund any amounts" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.11», "b", some 1⟩, rules := [{ kind := .duty, who := "creditor agency", what := "promptly return amounts deducted by Board", when := "debt waived, not owed, or ordered", quote := "creditor agency will promptly return any" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.11», "c", some 2⟩, rules := [{ kind := .prohibition, who := "Board", what := "pay interest on refunds", exc := ["required by law"], quote := "refunds under this subsection shall not" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T49.«s572.102», "a", some 0⟩, rules := [{ kind := .duty, who := "headform", what := "peak resultant accelerations between 225g and 275g", when := "dropped from height of 14.8 inches", amt := "14.8 inches, 225g to 275g, 15g", refs := [⟨UsLaw.Cfr.T49.«s572.102», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s572.100», "", none⟩], quote := "peak resultant accelerations at the location" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.102», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "tester", what := "soak headform at 19 to 26 C", amt := "19 to 26 degrees C., 10 to 70 percent, 4 hours", quote := "Soak the headform in a test" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.102», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "tester", what := "clean headform skin surface and impact plate", quote := "Clean the headform's skin surface and" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.102», "b/3", some 4⟩, rules := [{ kind := .procedure, who := "tester", what := "suspend headform with skull cap plate angled", amt := "28.5 ±0.5 degrees", quote := "Suspend the headform, as shown in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.102», "b/4", some 5⟩, rules := [{ kind := .procedure, who := "tester", what := "drop headform onto rigidly supported steel plate", amt := "2 inches, 2 feet square", quote := "Drop the headform from the specified" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.102», "b/5", some 6⟩, rules := [{ kind := .duty, who := "tester", what := "allow at least 3 hours between successive tests", amt := "3 hours", quote := "Allow at least 3 hours between" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s1017_12 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1017.12»,
+noncomputable def c_s572_103 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.103»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.12», "", none⟩, rules := [{ kind := .prohibition, who := "agency", what := "collect by salary offset", cond := ["debt outstanding over 10 years"], exc := ["material facts not reasonably known"], refs := [⟨UsLaw.Usc.T5.«s5514», "", none⟩], quote := "agency may not collect by salary" }] }],
-    worded := [none] }
-
-noncomputable def c_s1017_13 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1017.13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.13», "", none⟩, rules := [{ kind := .effect, who := "employee's involuntary payment", what := "not construed as waiver of rights", refs := [⟨UsLaw.Usc.T5.«s5514», "", none⟩], quote := "will not be construed as a" }] }],
-    worded := [none] }
-
-noncomputable def c_s1017_14 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1017.14»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.14», "a", some 0⟩, rules := [{ kind := .duty, who := "Board", what := "assess interest at Treasury funds rate", quote := "rate of interest assessed shall be" },
-        { kind := .power, who := "Board", what := "assess higher interest rate", cond := ["necessary to protect United States interests"], quote := "higher rate of interest can be" },
-        { kind := .duty, who := "Board", what := "maintain fixed interest rate for debt duration", exc := ["debtor defaulted and seeks new agreement"], quote := "initially assessed, shall remain fixed for" },
-        { kind := .power, who := "Board", what := "set new interest rate reflecting Treasury funds", when := "new agreement executed after default", quote := "Board may set a new interest" },
-        { kind := .duty, who := "Board", what := "waive interest paid within 30 days", when := "paid within 30 days of accrual", quote := "Board shall waive the collection of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.14», "b", some 1⟩, rules := [{ kind := .duty, who := "Board", what := "assess penalty charge up to 6 percent", cond := ["debt delinquent over 90 days"], amt := "<= 6% per year", quote := "Board shall assess a penalty charge" },
-        { kind := .effect, who := "penalty charge", what := "accrue from date debt became delinquent", quote := "shall accrue from the date that" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.14», "c", some 2⟩, rules := [{ kind := .duty, who := "Board", what := "assess administrative costs incurred from delinquent debt", quote := "Board shall assess against a debtor" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.14», "d", some 3⟩, rules := [{ kind := .duty, who := "agency", what := "apply partial payments to penalties, interest, principal", when := "debt paid in partial payments", quote := "amounts received by the agency shall" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s572.103», "a", some 0⟩, rules := [{ kind := .duty, who := "headform accelerometers", what := "conform to drawing SA572-S4 and drawing 92041-001", refs := [⟨UsLaw.Cfr.T49.«s572.100», "", none⟩], quote := "Headform accelerometers shall have dimensions, response" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.103», "b", some 1⟩, rules := [{ kind := .duty, who := "tester", what := "record accelerometer outputs per SAE J211 Class 1000", refs := [⟨UsLaw.Cfr.T49.«s572.100», "", none⟩], quote := "outputs of accelerometers installed in the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.103», "c", some 2⟩, rules := [{ kind := .duty, who := "instrumentation polarity coordinate signs", what := "conform to sign convention in User's Manual", refs := [⟨UsLaw.Cfr.T49.«s572.100», "", none⟩], quote := "Coordinate signs for instrumentation polarity conform" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.103», "d", some 3⟩, rules := [{ kind := .duty, who := "accelerometers mountings", what := "have no resonant frequency within 3 times channel", amt := "3 times channel class frequency", quote := "mountings for accelerometers shall have no" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s1017_2 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1017.2»,
+noncomputable def c_s572_11 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.11»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.2», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.2», "a", some 0⟩, rules := [{ kind := .definition, who := "Agency", what := "executive agency postal entity military judicial legislative entity", refs := [⟨UsLaw.Usc.T5.«s105», "", none⟩, ⟨UsLaw.Usc.T5.«s102», "", none⟩], quote := "An executive agency as defined at 5" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.2», "b", some 1⟩, rules := [{ kind := .definition, who := "Creditor agency", what := "agency to which debt is owed", quote := "agency to which the debt is owed" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.2», "c", some 2⟩, rules := [{ kind := .definition, who := "Debt", what := "money or property determined owed to United States", quote := "amount of money or property which has" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.2», "d", some 3⟩, rules := [{ kind := .definition, who := "Disposable pay", what := "pay remaining after required legal deductions", quote := "amount that remains from an employee's Federal" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.2», "e", some 4⟩, rules := [{ kind := .definition, who := "FCCS", what := "Federal Claims Collection Standards at 4 CFR 101.1", quote := "Federal Claims Collection Standards jointly published by" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.2», "f", some 5⟩, rules := [{ kind := .definition, who := "Hearing official", what := "official responsible for conducting properly requested hearing", quote := "official responsible for conducting a hearing which" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.2», "g", some 6⟩, rules := [{ kind := .definition, who := "Paying agency", what := "agency that employs debtor and authorizes current pay", quote := "agency that employs the individual who owes" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.2», "h", some 7⟩, rules := [{ kind := .definition, who := "Administrative offset", what := "withholding monies payable to or held for employee", quote := "withholding of monies payable by the United" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.2», "h/i", some 8⟩, rules := [{ kind := .definition, who := "Waiver", what := "cancellation forgiveness or non-recovery of alleged employee debt", quote := "cancellation, forgiveness, or non-recovery of a" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+      { loc := ⟨UsLaw.Cfr.T49.«s572.11», "a", some 0⟩, rules := [{ kind := .definition, who := "test probe", what := "cylinder 6 inches in diameter weighing 51.5 pounds", amt := "6 in dia, 51.5 lbs", quote := "test probe used for thoracic and" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.11», "b", some 1⟩, rules := [{ kind := .procedure, who := "dummy", what := "mount accelerometers in head form with sensitive axes intersecting specified", quote := "Accelerometers are mounted in the head" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.11», "c", some 2⟩, rules := [{ kind := .procedure, who := "dummy", what := "mount accelerometers in thorax bracket with sensitive axes intersecting specified", refs := [⟨UsLaw.Cfr.T49.«s572.11», "i", some 13⟩], quote := "Accelerometers are mounted in the thorax" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.11», "d", some 3⟩, rules := [{ kind := .procedure, who := "dummy", what := "mount force-sensing device axially in femur shaft 4.25 inches from knee", amt := "4.25 inches", quote := "force-sensing device is mounted axially" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.11», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.11», "e/1", some 5⟩, rules := [{ kind := .procedure, who := "data channels", what := "record head acceleration using Class 1000 data channel", refs := [⟨UsLaw.Cfr.T49.«s572.11», "e", some 4⟩], quote := "Head acceleration—Class 1000." }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.11», "e/2", some 6⟩, rules := [{ kind := .procedure, who := "data channels", what := "record pendulum acceleration using Class 60 data channel", refs := [⟨UsLaw.Cfr.T49.«s572.11», "e", some 4⟩], quote := "Pendulum acceleration—Class 60." }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.11», "e/3", some 7⟩, rules := [{ kind := .procedure, who := "data channels", what := "record thorax acceleration using Class 180 data channel", refs := [⟨UsLaw.Cfr.T49.«s572.11», "e", some 4⟩], quote := "Thorax acceleration—Class 180." }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.11», "e/4", some 8⟩, rules := [{ kind := .procedure, who := "data channels", what := "record thorax compression using Class 180 data channel", refs := [⟨UsLaw.Cfr.T49.«s572.11», "e", some 4⟩], quote := "Thorax compression—Class 180." }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.11», "e/5", some 9⟩, rules := [{ kind := .procedure, who := "data channels", what := "record femur force using Class 600 data channel", refs := [⟨UsLaw.Cfr.T49.«s572.11», "e", some 4⟩], quote := "Femur force—Class 600." }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.11», "f", some 10⟩, rules := [{ kind := .prohibition, who := "mountings for sensing devices", what := "not have resonance frequency within 3 times channel frequency range", amt := "3 times", quote := "mountings for sensing devices have no" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.11», "g", some 11⟩, rules := [{ kind := .procedure, who := "limb joints", what := "set at 1g barely restraining weight; movement force under 2g", amt := "1g, 2g", quote := "Limb joints are set at 1g" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.11», "h", some 12⟩, rules := [{ kind := .procedure, who := "tester", what := "conduct tests at 66°F-78°F and 10%-70% humidity after 4-hour soak", amt := "66°F-78°F, 10%-70%, 4 hours", quote := "Performance tests are conducted at any" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.11», "i", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.11», "i/1", some 14⟩, rules := [{ kind := .procedure, who := "tester", what := "place dummy on specified steel test surface", amt := "min 16 in", refs := [⟨UsLaw.Cfr.T49.«s572.11», "i", some 13⟩], quote := "dummy is placed on a flat" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.11», "i/2", some 15⟩, rules := [{ kind := .procedure, who := "tester", what := "adjust pelvis so upper surface of lumbar-pelvic adapter is horizontal", refs := [⟨UsLaw.Cfr.T49.«s572.11», "i", some 13⟩], quote := "pelvis is adjusted so that the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.11», "i/3", some 16⟩, rules := [{ kind := .procedure, who := "tester", what := "adjust shoulder yokes to midpoint of travel with upper surfaces horizontal", refs := [⟨UsLaw.Cfr.T49.«s572.11», "i", some 13⟩], quote := "shoulder yokes are adjusted so that" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.11», "i/4", some 17⟩, rules := [{ kind := .procedure, who := "tester", what := "adjust dummy so rear shoulders and buttocks tangent to vertical plane", refs := [⟨UsLaw.Cfr.T49.«s572.11», "i", some 13⟩], quote := "dummy is adjusted so that the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.11», "i/5", some 18⟩, rules := [{ kind := .procedure, who := "tester", what := "position upper legs with distance between knee bolt heads 11.6 inches", amt := "11.6 inches", refs := [⟨UsLaw.Cfr.T49.«s572.11», "i", some 13⟩], quote := "distance between the knee pivot bolt" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.11», "i/6", some 19⟩, rules := [{ kind := .procedure, who := "tester", what := "position lower legs so lines between knee and ankle pivots vertical", refs := [⟨UsLaw.Cfr.T49.«s572.11», "i", some 13⟩], quote := "lower legs are positioned in planes" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.11», "j", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.11», "j/1", some 21⟩, rules := [{ kind := .procedure, who := "tester", what := "adjust head occiput 1.7 inches forward of transverse vertical plane", amt := "1.7 inches", refs := [⟨UsLaw.Cfr.T49.«s572.11», "i", some 13⟩, ⟨UsLaw.Cfr.T49.«s572.11», "j", some 20⟩], quote := "head is adjusted and secured so" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.11», "j/2", some 22⟩, rules := [{ kind := .procedure, who := "tester", what := "adjust thorax so cavity rear surface is inclined 3° forward", amt := "3°", refs := [⟨UsLaw.Cfr.T49.«s572.11», "j", some 20⟩], quote := "rear surface of the chest accelerometer" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.11», "j/3", some 23⟩, rules := [{ kind := .procedure, who := "tester", what := "measure chest and waist circumference and chest depth", refs := [⟨UsLaw.Cfr.T49.«s572.11», "j", some 20⟩, ⟨UsLaw.Cfr.T49.«s572.11», "j/1", some 21⟩, ⟨UsLaw.Cfr.T49.«s572.11», "j/2", some 22⟩], quote := "Chest and waist circumference and chest" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.11», "j/4", some 24⟩, rules := [{ kind := .procedure, who := "tester", what := "remove chest skin and abdominal sac before following measurements", refs := [⟨UsLaw.Cfr.T49.«s572.11», "j", some 20⟩], quote := "chest skin and abdominal sac are" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.11», "j/5", some 25⟩, rules := [{ kind := .procedure, who := "tester", what := "measure seated height from seating surface to uppermost head-skin point", refs := [⟨UsLaw.Cfr.T49.«s572.11», "j", some 20⟩], quote := "Seated height is measured from the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.11», "j/6", some 26⟩, rules := [{ kind := .procedure, who := "tester", what := "measure shoulder pivot height from seating surface to arm elevation pivot", refs := [⟨UsLaw.Cfr.T49.«s572.11», "j", some 20⟩], quote := "Shoulder pivot height is measured from" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.11», "j/7", some 27⟩, rules := [{ kind := .procedure, who := "tester", what := "measure H-point locations from seating surface to holes in pelvis flesh", refs := [⟨UsLaw.Cfr.T49.«s572.11», "j", some 20⟩], quote := "H-point locations are measured from" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.11», "j/8", some 28⟩, rules := [{ kind := .procedure, who := "tester", what := "measure knee pivot distance from backline to knee pivot bolt head", refs := [⟨UsLaw.Cfr.T49.«s572.11», "j", some 20⟩], quote := "Knee pivot distance from the backline" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.11», "j/9", some 29⟩, rules := [{ kind := .procedure, who := "tester", what := "measure knee pivot distance from floor to bottom of heel", refs := [⟨UsLaw.Cfr.T49.«s572.11», "j", some 20⟩], quote := "Knee pivot distance from floor is" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.11», "j/10", some 30⟩, rules := [{ kind := .procedure, who := "tester", what := "measure shoulder width at arm pivot height with vertical arm centerlines", refs := [⟨UsLaw.Cfr.T49.«s572.11», "j", some 20⟩], quote := "Shoulder width measurement is taken at" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.11», "j/11", some 31⟩, rules := [{ kind := .procedure, who := "tester", what := "measure hip width at widest point of pelvic section", refs := [⟨UsLaw.Cfr.T49.«s572.11», "j", some 20⟩], quote := "Hip width measurement is taken at" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.11», "k", some 32⟩, rules := [{ kind := .duty, who := "tester", what := "separate tests of same component or dummy by at least 30 minutes", exc := ["otherwise noted"], amt := "30 minutes", quote := "separated in time by a period" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.11», "l", some 33⟩, rules := [{ kind := .prohibition, who := "dummy", what := "surfaces of dummy components not painted", exc := ["specified in part or subtended drawings"], quote := "Surfaces of dummy components are not" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33] }
 
-noncomputable def c_s1017_3 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1017.3»,
+noncomputable def c_s572_110 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.110»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.3», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.3», "a", some 0⟩, rules := [{ kind := .procedure, who := "Board", what := "follow regulations when owed debt by current employee", quote := "Board is owed a debt by a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.3», "b", some 1⟩, rules := [{ kind := .procedure, who := "Board", what := "follow regulations when owed debt by other agency employee", quote := "Board is owed a debt by an" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.3», "c", some 2⟩, rules := [{ kind := .procedure, who := "Board", what := "follow regulations when Board employee owes other agency", quote := "Board employs an individual who owes a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.3», "d", some 3⟩, rules := [{ kind := .procedure, who := "Board", what := "follow regulations when owed debt by separating employee", refs := [⟨UsLaw.Usc.T31.«s3716», "", none⟩], quote := "Board is owed a debt by an" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T49.«s572.110», "a", some 0⟩, rules := [{ kind := .effect, who := "Subpart M", what := "incorporates listed materials by reference", refs := [⟨UsLaw.Cfr.T49.«s572.110», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s572.110», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s572.110», "a/3", some 3⟩, ⟨UsLaw.Cfr.T49.«s572.110», "a/4", some 4⟩, ⟨UsLaw.Cfr.T49.«s572.110», "a/5", some 5⟩, ⟨UsLaw.Cfr.T49.«s572.110», "a/6", some 6⟩, ⟨UsLaw.Cfr.T49.«s572.110», "a/7", some 7⟩, ⟨UsLaw.Cfr.T49.«s572.110», "a/8", some 8⟩, ⟨UsLaw.Cfr.T49.«s572.110», "a/9", some 9⟩, ⟨UsLaw.Cfr.T49.«s572.110», "a/10", some 10⟩, ⟨UsLaw.Cfr.T49.«s572.110», "a/11", some 11⟩, ⟨UsLaw.Cfr.T49.«s572.110», "a/12", some 12⟩, ⟨UsLaw.Cfr.T49.«s572.110», "a/13", some 13⟩, ⟨UsLaw.Cfr.T49.«s572.110», "a/14", some 14⟩, ⟨UsLaw.Cfr.T49.«s572.110», "a/15", some 15⟩, ⟨UsLaw.Cfr.T49.«s572.110», "a/16", some 16⟩], quote := "The following materials are hereby incorporated" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.110», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.110», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.110», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.110», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.110», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.110», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.110», "a/7", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.110», "a/8", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.110», "a/9", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.110», "a/10", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.110», "a/11", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.110», "a/12", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.110», "a/13", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.110», "a/14", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.110», "a/15", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.110», "a/16", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.110», "b", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.110», "b/1", some 18⟩, rules := [{ kind := .procedure, who := "public", what := "may inspect incorporated materials at NHTSA or NARA", quote := "Copies of the materials may be" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.110», "b/2", some 19⟩, rules := [{ kind := .procedure, who := "public", what := "obtain listed parts lists, manual, drawings from Reprographic Technologies", refs := [⟨UsLaw.Cfr.T49.«s572.110», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s572.110», "a/14", some 14⟩], quote := "available from Reprographic Technologies" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.110», "b/3", some 20⟩, rules := [{ kind := .procedure, who := "public", what := "obtain SAE materials from Society of Automotive Engineers, Inc.", refs := [⟨UsLaw.Cfr.T49.«s572.110», "a/15", some 15⟩, ⟨UsLaw.Cfr.T49.«s572.110», "a/16", some 16⟩], quote := "available from the Society of Automotive" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
 
-noncomputable def c_s1017_4 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1017.4»,
+noncomputable def c_s572_111 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.111»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.4», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Board", what := "make deductions without 30 days prior written notice", quote := "Deductions shall not be made unless the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.4», "b", some 1⟩, rules := [{ kind := .procedure, who := "Board", what := "deliver written notice to current Federal employees", refs := [⟨UsLaw.Cfr.T49.«s1017.4», "b/1", some 2⟩, ⟨UsLaw.Cfr.T49.«s1017.4», "b/2", some 3⟩, ⟨UsLaw.Cfr.T49.«s1017.4», "b/3", some 4⟩, ⟨UsLaw.Cfr.T49.«s1017.4», "b/4", some 5⟩, ⟨UsLaw.Cfr.T49.«s1017.4», "b/5", some 6⟩, ⟨UsLaw.Cfr.T49.«s1017.4», "b/6", some 7⟩, ⟨UsLaw.Cfr.T49.«s1017.4», "b/7", some 8⟩, ⟨UsLaw.Cfr.T49.«s1017.4», "b/8", some 9⟩, ⟨UsLaw.Cfr.T49.«s1017.4», "b/9", some 10⟩, ⟨UsLaw.Cfr.T49.«s1017.4», "b/10", some 11⟩, ⟨UsLaw.Cfr.T49.«s1017.4», "b/11", some 12⟩, ⟨UsLaw.Cfr.T49.«s1017.4», "b/12", some 13⟩, ⟨UsLaw.Cfr.T49.«s1017.4», "b/13", some 14⟩], quote := "written notice to current Federal employees shall" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.4», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.4», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.4», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.4», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.4», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.4», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.4», "b/7", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.4», "b/8", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.4», "b/9", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.4», "b/10", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.4», "b/11", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.4», "b/12", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.4», "b/13", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.4», "c", some 15⟩, rules := [{ kind := .procedure, who := "Board", what := "send written certified notice to former Federal employees", refs := [⟨UsLaw.Cfr.T49.«s1017.4», "c/1", some 16⟩, ⟨UsLaw.Cfr.T49.«s1017.4», "c/2", some 17⟩, ⟨UsLaw.Cfr.T49.«s1017.4», "c/3", some 18⟩, ⟨UsLaw.Cfr.T49.«s1017.4», "c/4", some 19⟩, ⟨UsLaw.Cfr.T49.«s1017.4», "c/5", some 20⟩, ⟨UsLaw.Cfr.T49.«s1017.4», "c/6", some 21⟩, ⟨UsLaw.Cfr.T49.«s1017.4», "c/7", some 22⟩, ⟨UsLaw.Cfr.T49.«s1017.4», "c/8", some 23⟩, ⟨UsLaw.Cfr.T49.«s1017.4», "c/9", some 24⟩, ⟨UsLaw.Cfr.T49.«s1017.4», "c/10", some 25⟩, ⟨UsLaw.Cfr.T49.«s1017.4», "c/11", some 26⟩, ⟨UsLaw.Cfr.T49.«s1017.4», "c/12", some 27⟩], quote := "written notice to former Federal employees shall" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.4», "c/1", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.4», "c/2", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.4», "c/3", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.4», "c/4", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.4», "c/5", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.4», "c/6", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.4», "c/7", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.4», "c/8", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.4», "c/9", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.4», "c/10", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.4», "c/11", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.4», "c/12", some 27⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
+      { loc := ⟨UsLaw.Cfr.T49.«s572.111», "a", some 0⟩, rules := [{ kind := .definition, who := "dummy", what := "component parts and assemblies in drawing SA-SIDH3-M001", refs := [⟨UsLaw.Cfr.T49.«s572.32», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.33», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.41», "a/3", some 3⟩, ⟨UsLaw.Cfr.T49.«s572.41», "a/4", some 4⟩, ⟨UsLaw.Cfr.T49.«s572.41», "a/5", some 5⟩, ⟨UsLaw.Cfr.T49.«s572.41», "a/6", some 6⟩], quote := "The dummy consists of component parts" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.111», "a/1", some 1⟩, rules := [{ kind := .definition, who := "head assembly", what := "assembly specified in § 572.32 conforming to drawing 78051-61X rev. C", refs := [⟨UsLaw.Cfr.T49.«s572.32», "", none⟩], quote := "The head assembly consists of the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.111», "a/2", some 2⟩, rules := [{ kind := .definition, who := "neck assembly", what := "assembly specified in § 572.33 conforming to drawing 78051-90 rev. A", refs := [⟨UsLaw.Cfr.T49.«s572.33», "", none⟩], quote := "The neck assembly consists of the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.111», "a/3", some 3⟩, rules := [{ kind := .definition, who := "thorax assembly", what := "assembly shown as SID 053 conforming to SA-SID M030 rev. A", quote := "The thorax assembly consists of the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.111», "a/4", some 4⟩, rules := [{ kind := .definition, who := "lumbar spine", what := "assembly specified in § 572.9(a) conforming to SA-SID M050 rev. A", refs := [⟨UsLaw.Cfr.T49.«s572.9», "a", some 0⟩], quote := "The lumbar spine consists of the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.111», "a/5", some 5⟩, rules := [{ kind := .definition, who := "abdomen and pelvis", what := "assembly conforming to subtended drawings of SA 150 M060 and SA-SID-087", quote := "The abdomen and pelvis consist of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.111», "a/6", some 6⟩, rules := [{ kind := .definition, who := "lower limbs", what := "assemblies in § 572.10 conforming to listed drawing numbers", refs := [⟨UsLaw.Cfr.T49.«s572.10», "", none⟩], quote := "The lower limbs consist of the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.111», "a/7", some 7⟩, rules := [{ kind := .definition, who := "neck mounting adaptor bracket", what := "bracket conforming to drawing 96-SIDH3-001", quote := "The neck mounting adaptor bracket conforms" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.111», "a/8", some 8⟩, rules := [{ kind := .definition, who := "Upper and middle shoulder foams", what := "foams conforming to drawing 96-SIDH3-006", quote := "Upper and middle shoulder foams conform" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.111», "b", some 9⟩, rules := [{ kind := .duty, who := "user", what := "conform dummy to subpart before use in Standard 201 tests", quote := "dummy conforms to the specifications of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.111», "c", some 10⟩, rules := [{ kind := .other, who := "SIDH3 User's Manual", what := "sets forth procedures, external dimensions, weight, and drawing list", quote := "procedures, external dimensions, weight and drawing" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.111», "d", some 11⟩, rules := [{ kind := .effect, who := "signal outputs", what := "determine sign convention per SAE J1733 of 1994-12", quote := "Sign convention for signal outputs is" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
-noncomputable def c_s1017_5 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1017.5»,
+noncomputable def c_s572_112 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.112»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.5», "a", some 0⟩, rules := [{ kind := .duty, who := "Administrative Law Judge", what := "set hearing time date location considering employee convenience", refs := [⟨UsLaw.Cfr.T49.«s1017.4», "b/8", some 9⟩, ⟨UsLaw.Cfr.T49.«s1017.4», "c/7", some 22⟩], quote := "he/she shall set the time, date" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.5», "b", some 1⟩, rules := [{ kind := .duty, who := "hearing official", what := "document significant matters without verbatim transcript", quote := "significant matters discussed at the hearing shall" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.5», "c", some 2⟩, rules := [{ kind := .power, who := "Administrative Law Judge", what := "exclude irrelevant immaterial or repetitious evidence", quote := "Administrative Law Judge may exclude any evidence" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.5», "d", some 3⟩, rules := [{ kind := .right, who := "party", what := "present case by evidence and conduct cross-examination", quote := "Any party to a hearing under these" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.5», "e", some 4⟩, rules := [{ kind := .effect, who := "Board", what := "bears initial burden of proof on debt", quote := "Board has the initial burden of proof" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.5», "f", some 5⟩, rules := [{ kind := .effect, who := "employee", what := "bears ultimate burden of proof", quote := "employee requesting the hearing shall bear the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.5», "g", some 6⟩, rules := [{ kind := .duty, who := "employee", what := "prove no debt or cast sufficient doubt", quote := "evidence presented by the employee must prove" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.5», "h", some 7⟩, rules := [{ kind := .duty, who := "Administrative Law Judge", what := "consider employee financial situation regarding offset schedule", quote := "Administrative Law Judge shall take into consideration" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.5», "i", some 8⟩, rules := [{ kind := .right, who := "party", what := "appear in person and be represented by counsel", quote := "entitled to be accompanied, represented, and advised" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.5», "j", some 9⟩, rules := [{ kind := .duty, who := "Administrative Law Judge", what := "issue final written decision within 60 days", when := "within 60 days of petition filing", refs := [⟨UsLaw.Cfr.T49.«s1017.4», "b/10", some 11⟩, ⟨UsLaw.Cfr.T49.«s1017.4», "c/9", some 24⟩], quote := "Administrative Law Judge shall issue a final" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s1017_6 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1017.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.6», "", none⟩, rules := [{ kind := .effect, who := "employee", what := "denied hearing and subjected to offset", cond := ["employee meets condition in (a) or (b)"], refs := [⟨UsLaw.Cfr.T49.«s1017.6», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s1017.6», "b", some 1⟩], quote := "employee will not be granted a hearing" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.6», "a", some 0⟩, rules := [{ kind := .power, who := "Administrative Law Judge", what := "excuse late hearing petition filing", cond := ["delay beyond control or lack of notice"], refs := [⟨UsLaw.Cfr.T49.«s1017.4», "b/8", some 9⟩, ⟨UsLaw.Cfr.T49.«s1017.4», "c/9", some 24⟩], quote := "Administrative Law Judge excuses the late filing" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.6», "b", some 1⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s572.112», "", none⟩, rules := [{ kind := .definition, who := "head assembly", what := "head with neck transducer replacement and three mounted accelerometers", refs := [⟨UsLaw.Cfr.T49.«s572.36», "c", some 2⟩], quote := "The head assembly consists of the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.112», "a", some 0⟩, rules := [{ kind := .procedure, who := "tester", what := "soak, clean, suspend, drop head, and wait between tests", refs := [⟨UsLaw.Cfr.T49.«s572.112», "a", some 0⟩], quote := "Test procedure. (1) Soak the head" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.112», "b", some 1⟩, rules := [{ kind := .effect, who := "head assembly", what := "peak resultant acceleration 120-150 G's; unimodal curve; longitudinal acceleration ≤15 G's", cond := ["dropped in accordance with § 572.112(a)"], refs := [⟨UsLaw.Cfr.T49.«s572.112», "a", some 0⟩], quote := "measured peak resultant acceleration shall be" }] }],
     worded := [none, some 0, some 1] }
 
-noncomputable def c_s1017_7 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1017.7»,
+noncomputable def c_s572_113 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.113»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.7», "a", some 0⟩, rules := [{ kind := .duty, who := "Administrative Law Judge", what := "include facts, analysis, amount, and schedule in decision", refs := [⟨UsLaw.Cfr.T49.«s1017.7», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s1017.7», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s1017.7», "a/3", some 3⟩, ⟨UsLaw.Cfr.T49.«s1017.7», "a/4", some 4⟩], quote := "Written decisions provided after a request for" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.7», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.7», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.7», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.7», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.7», "b", some 5⟩, rules := [{ kind := .right, who := "employee", what := "request waiver or question debt with GAO post-decision", refs := [⟨UsLaw.Usc.T5.«s5584», "", none⟩, ⟨UsLaw.Usc.T10.«s2774», "", none⟩, ⟨UsLaw.Usc.T32.«s716», "", none⟩], quote := "decision does not preclude an employee from" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s572.113», "", none⟩, rules := [{ kind := .definition, who := "head/neck assembly", what := "specified parts with six-axis neck transducer installed per § 572.36(d)", refs := [⟨UsLaw.Cfr.T49.«s572.36», "d", some 3⟩], quote := "The head/neck assembly consists of the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.113», "a", some 0⟩, rules := [{ kind := .procedure, who := "tester", what := "soak, torque jamnut, mount, release pendulum, and wait between tests", refs := [⟨UsLaw.Cfr.T49.«s572.33», "", none⟩], quote := "Test procedure. (1) Soak the head" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.113», "b", some 1⟩, rules := [{ kind := .effect, who := "head/neck assembly", what := "deceleration pulse, head rotation 66-82 degrees, and moment 73-88 Nm", amt := "M = Mx + 0.01778 Fy", quote := "The pendulum deceleration pulse is to" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s572_114 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.114»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.114», "", none⟩, rules := [{ kind := .effect, who := "thorax for SID/HIII dummy", what := "identical to § 572.42 specifications and procedure substituting SID/HIII reference", refs := [⟨UsLaw.Cfr.T49.«s572.42», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.42», "a", some 0⟩], quote := "specifications and test procedure for the" }] }],
+    worded := [none] }
+
+noncomputable def c_s572_115 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.115»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.115», "", none⟩, rules := [{ kind := .effect, who := "lumbar spine and pelvis", what := "identical to § 572.42 specifications and procedure substituting SID/HIII reference", refs := [⟨UsLaw.Cfr.T49.«s572.42», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.42», "a", some 0⟩], quote := "specifications and test procedure for the" }] }],
+    worded := [none] }
+
+noncomputable def c_s572_116 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.116»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.116», "a", some 0⟩, rules := [{ kind := .effect, who := "lateral thoracic and pelvis impact test probe", what := "same as specified in § 572.44(a)", refs := [⟨UsLaw.Cfr.T49.«s572.44», "a", some 0⟩], quote := "test probe for lateral thoracic and" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.116», "b", some 1⟩, rules := [{ kind := .effect, who := "thorax accelerometer mounting", what := "same as specified in § 572.44(b)", refs := [⟨UsLaw.Cfr.T49.«s572.44», "b", some 1⟩], quote := "Accelerometer mounting in the thorax is" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.116», "c", some 2⟩, rules := [{ kind := .effect, who := "pelvis accelerometer mounting", what := "same as specified in § 572.44(c)", refs := [⟨UsLaw.Cfr.T49.«s572.44», "c", some 4⟩], quote := "Accelerometer mounting in the pelvis is" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.116», "d", some 3⟩, rules := [{ kind := .effect, who := "head accelerometer mounting", what := "same as specified in § 572.36(c)", refs := [⟨UsLaw.Cfr.T49.«s572.36», "c", some 2⟩], quote := "Head accelerometer mounting is the same" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.116», "e", some 4⟩, rules := [{ kind := .effect, who := "neck transducer mounting", what := "same as specified in § 572.36(d)", refs := [⟨UsLaw.Cfr.T49.«s572.36», "d", some 3⟩], quote := "Neck transducer mounting is the same" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.116», "f", some 5⟩, rules := [{ kind := .duty, who := "tester", what := "conform instrumentation and sensors to SAE Recommended Practice J211", quote := "Instrumentation and sensors used must conform" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.116», "g", some 6⟩, rules := [{ kind := .prohibition, who := "tester", what := "have resonance frequency within 3 times channel class frequency range", quote := "shall have no resonance frequency within" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.116», "h", some 7⟩, rules := [{ kind := .duty, who := "tester", what := "set limb joints between 1 to 2 g's; moving force ≤ 2 g's", quote := "Limb joints of the test dummy" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.116», "i", some 8⟩, rules := [{ kind := .duty, who := "tester", what := "conduct tests at 20.6-22.2 °C and 10-70% humidity after 4 hours exposure", quote := "Performance tests must be conducted at" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.116», "j", some 9⟩, rules := [{ kind := .duty, who := "tester", what := "position dummy the same as specified in § 572.44(h)", refs := [⟨UsLaw.Cfr.T49.«s572.114», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.115», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.44», "h", some 18⟩], quote := "dummy is positioned the same as" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s572_120 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.120»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.120», "a", some 0⟩, rules := [{ kind := .effect, who := "subpart", what := "incorporates listed materials by reference", refs := [⟨UsLaw.Cfr.T49.«s572.120», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s572.120», "a/2", some 9⟩, ⟨UsLaw.Cfr.T49.«s572.120», "a/3", some 10⟩, ⟨UsLaw.Cfr.T49.«s572.120», "a/4", some 11⟩], quote := "following materials are hereby incorporated into" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.120», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.120», "a/1/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.120», "a/1/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.120», "a/1/iii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.120», "a/1/iv", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.120», "a/1/v", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.120», "a/1/vi", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.120», "a/1/vii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.120», "a/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.120», "a/3", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.120», "a/4", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.120», "b", some 12⟩, rules := [{ kind := .procedure, who := "public", what := "may inspect incorporated materials at DOT, NARA, or Regulations.gov", quote := "Copies of the materials may be" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.120», "c", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.120», "c/1", some 14⟩, rules := [{ kind := .procedure, who := "public", what := "obtain drawings, parts list, and PADI document via Regulations.gov or Leet-Melbrook", refs := [⟨UsLaw.Cfr.T49.«s572.120», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s572.120», "a/2", some 9⟩], quote := "available in electronic format through www.Regulations.gov" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.120», "c/2", some 15⟩, rules := [{ kind := .procedure, who := "public", what := "obtain SAE materials from Society of Automotive Engineers, Inc.", refs := [⟨UsLaw.Cfr.T49.«s572.120», "a/3", some 10⟩, ⟨UsLaw.Cfr.T49.«s572.120», "a/4", some 11⟩], quote := "available from the Society of Automotive" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s572_121 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.121»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.121», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.121», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Hybrid III type 6-year-old dummy", what := "defined by technical drawings and specifications package P/N 127-0000", quote := "defined by drawings and specifications containing" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.121», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Hybrid III type 6-year-old dummy", what := "defined by PADI procedures manual incorporated in § 572.120", refs := [⟨UsLaw.Cfr.T49.«s572.120», "", none⟩], quote := "Procedures for Assembly, Disassembly, and Inspection" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.121», "b", some 3⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "permit metallic element contact between adjacent segments except under static conditions", quote := "there is no contact between metallic" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.121», "c", some 4⟩, rules := [{ kind := .duty, who := "user", what := "conform dummy to Subpart before use in specified standard tests", refs := [⟨UsLaw.Cfr.T49.«s572.121», "", none⟩], quote := "dummy must conform to this Subpart" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s572_122 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.122»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.122», "a", some 0⟩, rules := [{ kind := .definition, who := "head assembly", what := "complete head, six-axis neck transducer or structural replacement, pin, accelerometers", refs := [⟨UsLaw.Cfr.T49.«s572.122», "", none⟩], quote := "head assembly for this test consists" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.122», "b", some 1⟩, rules := [{ kind := .effect, who := "head assembly", what := "peak resultant acceleration 245-300 G; unimodal curve; lateral acceleration ≤15 g's", cond := ["dropped in accordance with paragraph (c)"], refs := [⟨UsLaw.Cfr.T49.«s572.122», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s572.122», "c", some 2⟩], quote := "peak resultant acceleration at the location" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.122», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.122», "c/1", some 3⟩, rules := [{ kind := .procedure, who := "tester", what := "soak head assembly at 18.9-25.6 °C and 10-70% humidity for ≥4 hours", quote := "Soak the head assembly in a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.122», "c/2", some 4⟩, rules := [{ kind := .procedure, who := "tester", what := "clean impact skin and plate surfaces prior to test", quote := "clean the impact surface of the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.122», "c/3", some 5⟩, rules := [{ kind := .procedure, who := "tester", what := "suspend head assembly at 376.0 ±1.0 mm oriented at 62 ±1 deg", quote := "Suspend the head assembly as shown" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.122», "c/4", some 6⟩, rules := [{ kind := .procedure, who := "tester", what := "drop head assembly onto horizontal steel plate with specified finish", quote := "Drop the head assembly from the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.122», "c/5", some 7⟩, rules := [{ kind := .procedure, who := "tester", what := "allow at least 2 hours between successive tests on head", quote := "Allow at least 2 hours between" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s572_123 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.123»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.123», "a", some 0⟩, rules := [{ kind := .definition, who := "neck assembly", what := "assembly of components shown in drawing 127-1015", quote := "neck assembly for the purposes of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.123», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.123», "b/1/i", some 3⟩, rules := [{ kind := .effect, who := "head-neck assembly", what := "Plane D rotates 74-92 degrees; peak moment 27 to 33 N-m", scope := "flexion", refs := [⟨UsLaw.Cfr.T49.«s572.123», "c", some 13⟩], quote := "Plane D, referenced in Figure N2," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.123», "b/1/ii", some 4⟩, rules := [{ kind := .effect, who := "positive moment", what := "decays to 5 N-m between 103 ms and 123 ms", scope := "flexion", refs := [⟨UsLaw.Cfr.T49.«s572.123», "c", some 13⟩], quote := "positive moment shall decay for the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.123», "b/1/iii", some 5⟩, rules := [{ kind := .effect, who := "moment", what := "calculated by Moment (N-m) = My−(0.01778m) × (FX)", amt := "Moment (N-m) = My−(0.01778m) × (FX)", scope := "flexion", quote := "calculated by the following formula: Moment" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.123», "b/1/iv", some 6⟩, rules := [{ kind := .definition, who := "My and FX", what := "My is y-axis moment; FX is measured shear force", scope := "flexion", quote := "My is the moment about the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.123», "b/2/i", some 8⟩, rules := [{ kind := .effect, who := "head-neck assembly", what := "Plane D rotates 85-103 degrees; peak moment −19 to −24 N-m", scope := "extension", refs := [⟨UsLaw.Cfr.T49.«s572.123», "c", some 13⟩], quote := "Plane D, referenced in Figure N3," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.123», "b/2/ii", some 9⟩, rules := [{ kind := .effect, who := "negative moment", what := "decays to −5 N-m between 123 ms and 147 ms", scope := "extension", refs := [⟨UsLaw.Cfr.T49.«s572.123», "c", some 13⟩], quote := "negative moment shall decay for the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.123», "b/2/iii", some 10⟩, rules := [{ kind := .effect, who := "moment", what := "calculated by Moment (N-m) = My−(0.01778m) × (FX)", amt := "Moment (N-m) = My−(0.01778m) × (FX)", scope := "extension", quote := "calculated by the following formula: Moment" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.123», "b/2/iv", some 11⟩, rules := [{ kind := .definition, who := "My and FX", what := "My is y-axis moment; FX is measured shear force", scope := "extension", quote := "My is the moment about the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.123», "b/3", some 12⟩, rules := [{ kind := .definition, who := "Time-zero", what := "time of initial contact between pendulum striker plate and honeycomb material", quote := "Time-zero is defined as the time" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.123», "c", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.123», "c/1", some 14⟩, rules := [{ kind := .procedure, who := "tester", what := "soak neck assembly at 20.6-22.2 °C and 10-70% humidity for ≥4 hours", quote := "Soak the neck assembly in a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.123», "c/2", some 15⟩, rules := [{ kind := .procedure, who := "tester", what := "torque jam nut on neck cable to 0.23 ±0.02 N-m", quote := "Torque the jam nut (drawing 9000341)" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.123», "c/3", some 16⟩, rules := [{ kind := .procedure, who := "tester", what := "mount head-neck assembly on pendulum with midsagittal plane vertical and coincident", refs := [⟨UsLaw.Cfr.T49.«s572.123», "b", some 1⟩], quote := "Mount the head-neck assembly, defined in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.123», "c/4", some 17⟩, rules := [{ kind := .procedure, who := "tester", what := "release pendulum freely to achieve specified impact velocity", quote := "Release the pendulum and allow it" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.123», "c/4/i", some 18⟩, rules := [{ kind := .procedure, who := "tester", what := "set all data channels to zero at initial contact time-zero", quote := "All data channels should be at" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.123», "c/4/ii", some 19⟩, rules := [{ kind := .procedure, who := "tester", what := "stop pendulum with acceleration pulse meeting Table B velocity change", quote := "Stop the pendulum from the initial" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
+
+noncomputable def c_s572_124 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.124»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.124», "a", some 0⟩, rules := [{ kind := .definition, who := "thorax", what := "part of torso assembly shown in drawing 127-2000", quote := "thorax consists of the part" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.124», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.124», "b/1", some 2⟩, rules := [{ kind := .effect, who := "dummy anterior thorax", what := "sternum displacement must be 38.0 to 46.0 mm", cond := ["anterior surface impacted per b"], refs := [⟨UsLaw.Cfr.T49.«s572.124», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s572.124», "c", some 4⟩, ⟨UsLaw.Cfr.T49.«s572.127», "", none⟩], quote := "maximum sternum displacement (compression) relative" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.124», "b/2", some 3⟩, rules := [{ kind := .effect, who := "dummy ribcage", what := "internal hysteresis shall be 65 to 85 percent", cond := ["anterior surface impacted per b"], refs := [⟨UsLaw.Cfr.T49.«s572.124», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s572.124», "b/1", some 2⟩], quote := "internal hysteresis of the ribcage" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.124», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.124», "c/1", some 5⟩, rules := [{ kind := .procedure, who := "tester", what := "soak dummy in controlled environment at specified temperature and humidity", when := "at least four hours prior to test", quote := "Soak the dummy in a controlled" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.124», "c/2", some 6⟩, rules := [{ kind := .procedure, who := "tester", what := "seat and orient dummy dressed as specified on seating surface", refs := [⟨UsLaw.Cfr.T49.«s572.124», "c/2", some 6⟩], quote := "Seat and orient the dummy" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.124», "c/3", some 7⟩, rules := [{ kind := .procedure, who := "tester", what := "establish impact point at chest midsagittal plane within specified limits", quote := "Establish the impact point at the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.124», "c/4", some 8⟩, rules := [{ kind := .procedure, who := "tester", what := "impact thorax with probe within 2 degrees of horizontal line", quote := "Impact the thorax with the test" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.124», "c/5", some 9⟩, rules := [{ kind := .procedure, who := "tester", what := "guide test probe during impact without significant non-longitudinal movement", quote := "Guide the test probe during impact" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.124», "c/6", some 10⟩, rules := [{ kind := .prohibition, who := "tester", what := "allow probe attachments or suspension hardware to contact dummy", scope := "during test", quote := "No suspension hardware, suspension cables, or" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s572_125 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.125»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.125», "a", some 0⟩, rules := [{ kind := .purpose, who := "tester", what := "determine stiffness effects of lumbar spine components on articulation", refs := [⟨UsLaw.Cfr.T49.«s572.125», "a", some 0⟩], quote := "test objective is to determine the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.125», "b/1", some 2⟩, rules := [{ kind := .effect, who := "dummy lumbar spine-abdomen assembly", what := "flex upper torso to 45±0.5 degrees under 147–200 N force", cond := ["force continuously applied per b/1", "tested per c"], refs := [⟨UsLaw.Cfr.T49.«s572.125», "c", some 4⟩], quote := "lumbar spine-abdomen assembly shall flex" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.125», "b/2", some 3⟩, rules := [{ kind := .effect, who := "dummy torso assembly", what := "return to within 8 degrees of initial position", cond := ["force continuously applied per b/1", "force removed"], refs := [⟨UsLaw.Cfr.T49.«s572.125», "b/1", some 2⟩], quote := "torso assembly must return to within" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.125», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.125», "c/1", some 5⟩, rules := [{ kind := .procedure, who := "tester", what := "soak dummy at specified temperature and humidity before test", when := "at least four hours prior", quote := "Soak the dummy in a controlled" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.125», "c/2", some 6⟩, rules := [{ kind := .procedure, who := "tester", what := "attach dummy to fixture in seated posture", quote := "Attach the dummy (with or without" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.125», "c/3", some 7⟩, rules := [{ kind := .procedure, who := "tester", what := "secure pelvis at instrument cavity rear face to fixture", quote := "Secure the pelvis at the pelvis" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.125», "c/4", some 8⟩, rules := [{ kind := .procedure, who := "tester", what := "flex thorax forward three times, bring vertical, wait 30 minutes", quote := "Flex the thorax forward three times" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.125», "c/5", some 9⟩, rules := [{ kind := .procedure, who := "tester", what := "remove support, wait two minutes, and measure initial orientation", quote := "Remove the external support and wait" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.125», "c/6", some 10⟩, rules := [{ kind := .procedure, who := "tester", what := "attach loading adapter bracket, pull cable, and load cell", quote := "Attach the loading adapter bracket to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.125», "c/7", some 11⟩, rules := [{ kind := .procedure, who := "tester", what := "apply tension force at specified rate to 45±0.5 degrees", quote := "Apply a tension force in the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.125», "c/8", some 12⟩, rules := [{ kind := .procedure, who := "tester", what := "maintain 45±0.5 degrees flexion for 10 seconds and record force", quote := "Continue to apply a force sufficient" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.125», "c/9", some 13⟩, rules := [{ kind := .procedure, who := "tester", what := "release force rapidly and measure return angle after 3 minutes", quote := "Release all force as rapidly as" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s572_126 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.126»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.126», "a", some 0⟩, rules := [{ kind := .definition, who := "knee assembly", what := "part of leg assembly drawing 127-4000-1 and -2", quote := "knee assembly is part of the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.126», "b", some 1⟩, rules := [{ kind := .effect, who := "knee assembly", what := "peak resistance force must be 2.0 to 3.0 kN", cond := ["tested per /us/cfr/t49/s572.127/c"], refs := [⟨UsLaw.Cfr.T49.«s572.127», "c", some 2⟩], quote := "peak resistance force as measured with" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.126», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.126», "c/1", some 3⟩, rules := [{ kind := .procedure, who := "tester", what := "soak knee assembly at specified temperature and humidity before test", when := "at least four hours prior", quote := "Soak the knee assembly in a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.126», "c/2", some 4⟩, rules := [{ kind := .procedure, who := "tester", what := "mount knee assembly to rigid fixture without foot or tibia contact", quote := "Mount the test material and secure" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.126», "c/3", some 5⟩, rules := [{ kind := .procedure, who := "tester", what := "align test probe within 2 degrees horizontal and collinear with femur", quote := "Align the test probe so that" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.126», "c/4", some 6⟩, rules := [{ kind := .procedure, who := "tester", what := "guide pendulum without significant lateral, vertical, or rotational movement", quote := "Guide the pendulum so that there" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.126», "c/5", some 7⟩, rules := [{ kind := .effect, who := "test probe", what := "velocity at contact shall be 2.1 ±0.03 m/s", quote := "test probe velocity at the time" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.126», "c/6", some 8⟩, rules := [{ kind := .prohibition, who := "tester", what := "allow probe attachments or suspension hardware to contact dummy", scope := "during testing", quote := "No suspension hardware, suspension cables, or" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s572_127 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.127»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.127», "a", some 0⟩, rules := [{ kind := .duty, who := "tester", what := "use thoracic test probe meeting specified material, mass, and dimensions", refs := [⟨UsLaw.Cfr.T49.«s572.124», "c/6", some 10⟩], quote := "test probe for thoracic impacts, except" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.127», "b", some 1⟩, rules := [{ kind := .duty, who := "tester", what := "use knee test probe meeting specified material, mass, and dimensions", refs := [⟨UsLaw.Cfr.T49.«s572.126», "c/6", some 8⟩], quote := "test probe for knee impacts, except" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.127», "c", some 2⟩, rules := [{ kind := .duty, who := "tester", what := "use head accelerometers meeting drawing SA572-S4 mounted per drawing 127-0000", quote := "Head accelerometers shall have dimensions, response" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.127», "d/1", some 4⟩, rules := [{ kind := .duty, who := "tester", what := "use upper neck transducer per SA572-S11 mounted per drawing 127-0000", quote := "upper neck force/moment transducer shall" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.127», "d/2", some 5⟩, rules := [{ kind := .permission, who := "tester", what := "use optional lower neck transducer per SA572-S26 mounted per drawing 127-0000", quote := "optional lower neck force/moment transducer" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.127», "e", some 6⟩, rules := [{ kind := .duty, who := "tester", what := "use thorax accelerometers specified in drawing SA572-S4 mounted per drawing 127-0000", quote := "thorax accelerometers shall have the dimensions" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.127», "f", some 7⟩, rules := [{ kind := .duty, who := "tester", what := "use chest deflection transducer per SA572-S50 mounted per drawing 127-0000", quote := "chest deflection transducer shall have the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.127», "g", some 8⟩, rules := [{ kind := .permission, who := "tester", what := "use optional lumbar spine transducer per SA572-S12 per drawing 127-0000", quote := "optional lumbar spine force-moment transducer" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.127», "h", some 9⟩, rules := [{ kind := .permission, who := "tester", what := "use optional iliac spine transducers per SA572-S13 per drawing 127-0000", quote := "optional iliac spine force transducers" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.127», "i", some 10⟩, rules := [{ kind := .permission, who := "tester", what := "use optional pelvis accelerometers per SA572-S4 per drawing 127-0000", quote := "optional pelvis accelerometers shall have" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.127», "j", some 11⟩, rules := [{ kind := .duty, who := "tester", what := "use femur force transducer per drawing SA72-S10 mounted per drawing 127-0000", quote := "femur force transducer shall have the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.127», "k", some 12⟩, rules := [{ kind := .duty, who := "tester", what := "record acceleration and force outputs in channels conforming to SAE J211", refs := [⟨UsLaw.Cfr.T49.«s572.127», "k/1", some 13⟩, ⟨UsLaw.Cfr.T49.«s572.127», "k/2", some 14⟩, ⟨UsLaw.Cfr.T49.«s572.127», "k/3", some 19⟩, ⟨UsLaw.Cfr.T49.«s572.127», "k/4", some 23⟩, ⟨UsLaw.Cfr.T49.«s572.127», "k/5", some 27⟩, ⟨UsLaw.Cfr.T49.«s572.127», "k/6", some 28⟩], quote := "outputs of acceleration and force-sensing devices" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.127», "k/1", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.127», "k/2", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.127», "k/2/i", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.127», "k/2/ii", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.127», "k/2/iii", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.127», "k/2/iv", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.127», "k/3", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.127», "k/3/i", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.127», "k/3/ii", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.127», "k/3/iii", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.127», "k/4", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.127», "k/4/i", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.127», "k/4/ii", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.127», "k/4/iii", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.127», "k/5", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.127», "k/6", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.127», "l", some 29⟩, rules := [{ kind := .duty, who := "tester", what := "conform coordinate signs for instrumentation polarity to SAE J1733", quote := "Coordinate signs for instrumentation polarity shall" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.127», "m", some 30⟩, rules := [{ kind := .duty, who := "tester", what := "provide sensing device mountings with resonance frequency at least 3x channel class", quote := "mountings for sensing devices shall have" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.127», "n", some 31⟩, rules := [{ kind := .duty, who := "tester", what := "set limb joints at 1G barely restraining horizontal limb weight", quote := "Limb joints must be set at" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.127», "o", some 32⟩, rules := [{ kind := .duty, who := "tester", what := "separate successive performance tests of same dummy/part by at least 30 minutes", exc := ["otherwise noted"], quote := "Performance tests of the same component" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.127», "p", some 33⟩, rules := [{ kind := .prohibition, who := "tester", what := "paint surfaces of dummy components", exc := ["specified in subpart or drawings"], quote := "Surfaces of dummy components may not" }] }],
+    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33] }
+
+noncomputable def c_s572_130 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.130»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.130», "", none⟩, rules := [{ kind := .procedure, who := "NHTSA", what := "publish document in Federal Register to enforce other editions of IBR material", refs := [⟨UsLaw.Cfr.T49.«s572.130», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s572.130», "b", some 4⟩], quote := "To enforce any edition other than" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.130», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.130», "a/1", some 1⟩, rules := [{ kind := .effect, who := "NHTSA", what := "incorporate by reference Engineering Drawings December 2022", refs := [⟨UsLaw.Cfr.T49.«s572.131», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.132», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.133», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.134», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.135», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.136», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.137», "", none⟩], quote := "Engineering Drawings, Part 572 Subpart O" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.130», "a/2", some 2⟩, rules := [{ kind := .effect, who := "NHTSA", what := "incorporate by reference Parts/Drawing List December 2022", refs := [⟨UsLaw.Cfr.T49.«s572.131», "", none⟩], quote := "Parts/Drawing List, Part 572 Subpart" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.130», "a/3", some 3⟩, rules := [{ kind := .effect, who := "NHTSA", what := "incorporate by reference PADI June 2022", refs := [⟨UsLaw.Cfr.T49.«s572.131», "", none⟩], quote := "Procedures for the Assembly, Disassembly, and" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.130», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.130», "b/1", some 5⟩, rules := [{ kind := .effect, who := "NHTSA", what := "incorporate by reference SAE J211-1 August 2022", refs := [⟨UsLaw.Cfr.T49.«s572.137», "", none⟩], quote := "SAE Recommended Practice J211-1, Instrumentation" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.130», "b/2", some 6⟩, rules := [{ kind := .effect, who := "NHTSA", what := "incorporate by reference SAE J211-2 April 2022", refs := [⟨UsLaw.Cfr.T49.«s572.137», "", none⟩], quote := "SAE Recommended Practice J211-2, Instrumentation" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.130», "b/3", some 7⟩, rules := [{ kind := .effect, who := "NHTSA", what := "incorporate by reference SAE J1733 November 2018", refs := [⟨UsLaw.Cfr.T49.«s572.137», "", none⟩], quote := "SAE J1733, Sign Convention for Vehicle" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s572_131 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.131»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.131», "a", some 0⟩, rules := [{ kind := .definition, who := "Hybrid III fifth percentile adult female crash test dummy", what := "dummy defined by specified drawings, Parts/Drawings List, and PADI", refs := [⟨UsLaw.Cfr.T49.«s572.131», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s572.131», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s572.131», "a/3", some 3⟩, ⟨UsLaw.Cfr.T49.«s572.130», "", none⟩], quote := "Hybrid III fifth percentile adult female" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.131», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.131», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.131», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.131», "b", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "join adjacent segments to prevent metallic contact throughout motion range", exc := ["contacts existing under static conditions"], quote := "Adjacent segments are joined in a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.131», "c", some 5⟩, rules := [{ kind := .duty, who := "tester", what := "ensure dummy conforms to subpart before use in test", refs := [⟨UsLaw.Cfr.T49.«s571.208», "", none⟩], quote := "structural properties of the dummy are" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s1017_8 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1017.8»,
+noncomputable def c_s572_132 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.132»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.8», "", none⟩, rules := [{ kind := .exemption, who := "Board", what := "except certain benefit coverage pay adjustments", cond := ["amount accumulated over four periods or less"], refs := [⟨UsLaw.Cfr.T49.«s1017.4», "", none⟩, ⟨UsLaw.Cfr.T49.«s1017.5», "", none⟩, ⟨UsLaw.Cfr.T49.«s1017.6», "", none⟩, ⟨UsLaw.Cfr.T49.«s1017.7», "", none⟩], quote := "Board shall except from the provisions of" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T49.«s572.132», "", none⟩, rules := [{ kind := .effect, who := "head assembly", what := "assemblies and drawings are contained in incorporated Engineering Drawings", refs := [⟨UsLaw.Cfr.T49.«s572.130», "", none⟩], quote := "All assemblies and drawings referenced in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.132», "a", some 0⟩, rules := [{ kind := .definition, who := "head assembly", what := "complete head, six-axis neck transducer or replacement, and 3 accelerometers", refs := [⟨UsLaw.Cfr.T49.«s572.132», "a", some 0⟩], quote := "head assembly for this test consists" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.132», "b", some 1⟩, rules := [{ kind := .effect, who := "head assembly", what := "peak resultant acceleration must be 250 to 300 G", cond := ["dropped per c"], refs := [⟨UsLaw.Cfr.T49.«s572.132», "c", some 2⟩], quote := "peak resultant acceleration at the location" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.132», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.132», "c/1", some 3⟩, rules := [{ kind := .procedure, who := "tester", what := "soak head assembly at specified temperature and humidity before test", when := "at least four hours prior", quote := "Soak the head assembly in a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.132», "c/2", some 4⟩, rules := [{ kind := .procedure, who := "tester", what := "clean head skin and impact plate with solvent before test", quote := "clean the impact surface of the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.132», "c/3", some 5⟩, rules := [{ kind := .procedure, who := "tester", what := "suspend and orient head assembly per Figure 19 at specified height", quote := "Suspend and orient the head assembly" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.132», "c/4", some 6⟩, rules := [{ kind := .procedure, who := "tester", what := "drop head assembly onto horizontal steel plate with specified finish", quote := "Drop the head assembly from the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.132», "c/5", some 7⟩, rules := [{ kind := .procedure, who := "tester", what := "allow at least 2 hours between successive tests on same head", quote := "Allow at least 2 hours between" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
 
-noncomputable def c_s1017_9 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1017.9»,
+noncomputable def c_s572_133 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.133»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.9», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.9», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Chief Section of Financial Services", what := "arrange hearing upon proper petition", quote := "Arrange for a hearing upon proper petitioning" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.9», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Chief Section of Financial Services", what := "certify debt details and compliance to paying agency", quote := "Certify in writing to the other Federal" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.9», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Chief Section of Financial Services", what := "advise paying agency of installment amount or percentage", quote := "advise the paying agency of the amount" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.9», "a/4", some 4⟩, rules := [{ kind := .duty, who := "Chief Section of Financial Services", what := "advise paying agency of action under 5 USC 5514(a)", refs := [⟨UsLaw.Usc.T5.«s5514», "a", some 0⟩], quote := "Advise the paying agency of any action" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.9», "a/5", some 5⟩, rules := [{ kind := .duty, who := "Board", what := "submit debt claim to paying agency", when := "employee in process of separating", refs := [⟨UsLaw.Cfr.T49.«s1017.9», "a/5/i", some 6⟩, ⟨UsLaw.Cfr.T49.«s1017.9», "a/5/ii", some 7⟩, ⟨UsLaw.Cfr.T49.«s1017.9», "a/5/iii", some 8⟩], quote := "Board must submit its debt claim to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.9», "a/5/i", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.9», "a/5/ii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.9», "a/5/iii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.9», "a/6", some 9⟩, rules := [{ kind := .permission, who := "Chief Section of Financial Services", what := "request offset from retirement funds upon separation", refs := [⟨UsLaw.Cfr.T49.«s1017.9», "a/5", some 5⟩], quote := "Chief, Section of Financial Services, may request" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.9», "b/1", some 11⟩, rules := [{ kind := .procedure, who := "Board", what := "schedule deductions upon receiving certified debt claim", quote := "deductions will be scheduled to begin at" },
-        { kind := .duty, who := "Board", what := "give written notice of certified claim to employee", quote := "employee must receive written notice that the" },
-        { kind := .prohibition, who := "Board", what := "review merits of creditor agency claim determination", quote := "Board shall not review the merits of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.9», "b/2", some 12⟩, rules := [{ kind := .duty, who := "Board", what := "return incomplete debt claim with required notice", refs := [⟨UsLaw.Usc.T5.«s5514», "", none⟩, ⟨UsLaw.Cfr.T5.«s550.1109», "", none⟩], quote := "Board must return the debt claim with" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.9», "b/3", some 13⟩, rules := [{ kind := .duty, who := "Board", what := "certify collected amount and transfer notice upon transfer", quote := "Board must certify the total amount collected" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13] }
+      { loc := ⟨UsLaw.Cfr.T49.«s572.133», "", none⟩, rules := [{ kind := .effect, who := "assemblies and drawings referenced in this section", what := "are contained in the Engineering Drawings", refs := [⟨UsLaw.Cfr.T49.«s572.130», "", none⟩], quote := "All assemblies and drawings referenced" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.133», "a", some 0⟩, rules := [{ kind := .definition, who := "neck assembly for the purposes of this test", what := "components shown in drawing 880105-250", quote := "The neck assembly for the purposes" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.133», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.133», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "Plane D", what := "rotate between 77 and 91 degrees", when := "tested under (c)", amt := "77 to 91 degrees", refs := [⟨UsLaw.Cfr.T49.«s572.133», "c", some 11⟩], quote := "Plane D, referenced in figure O1" },
+        { kind := .duty, who := "peak moment about the occipital condyles", what := "be between 69 and 83 N-m", when := "rotation within specified corridor", amt := "69 to 83 N-m", refs := [⟨UsLaw.Cfr.T49.«s572.133», "c", some 11⟩], quote := "may not be less than 69" },
+        { kind := .duty, who := "positive moment", what := "decay to 10 N-m between 80 and 100 ms", amt := "10 N-m, 80 to 100 ms", refs := [⟨UsLaw.Cfr.T49.«s572.133», "c", some 11⟩], quote := "positive moment shall decay for the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.133», "b/1/ii", some 4⟩, rules := [{ kind := .effect, who := "moment", what := "Moment (N-m) = My - (0.01778m) * (Fx)", quote := "Moment shall be calculated by the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.133», "b/1/iii", some 5⟩, rules := [{ kind := .definition, who := "My, Fx, and 0.01778m", what := "moment about y-axis, shear force, and distance", quote := "My is the moment about the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.133», "b/2/i", some 7⟩, rules := [{ kind := .duty, who := "Plane D", what := "rotate between 99 and 114 degrees", when := "tested under (c)", amt := "99 to 114 degrees", refs := [⟨UsLaw.Cfr.T49.«s572.133», "c", some 11⟩], quote := "Plane D, referenced in figure O2" },
+        { kind := .duty, who := "peak moment about the occipital condyles", what := "be between -53 and -65 N-m", when := "rotation within specified corridor", amt := "-65 to -53 N-m", refs := [⟨UsLaw.Cfr.T49.«s572.133», "c", some 11⟩], quote := "shall be not more than −53" },
+        { kind := .duty, who := "negative moment", what := "decay to -10 N-m between 94 and 114 ms", amt := "-10 N-m, 94 to 114 ms", refs := [⟨UsLaw.Cfr.T49.«s572.133», "c", some 11⟩], quote := "negative moment shall decay for the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.133», "b/2/ii", some 8⟩, rules := [{ kind := .effect, who := "moment", what := "Moment (N-m) = My - (0.01778m) * (Fx)", quote := "Moment shall be calculated by the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.133», "b/2/iii", some 9⟩, rules := [{ kind := .definition, who := "My, Fx, and 0.01778 m", what := "moment about y-axis, shear force, and distance", quote := "My is the moment about the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.133», "b/3", some 10⟩, rules := [{ kind := .definition, who := "Time-zero", what := "time of initial contact between pendulum striker plate and honeycomb", quote := "Time-zero is defined as the time" },
+        { kind := .duty, who := "data channels", what := "be at the zero level at time-zero", quote := "All data channels shall be at" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.133», "c", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.133», "c/1", some 12⟩, rules := [{ kind := .procedure, who := "tester", what := "soak neck assembly under specified conditions for at least four hours", amt := "20.6 to 22.2 deg C, 10 to 70 percent humidity, >= 4 hours", quote := "Soak the neck assembly in a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.133», "c/2", some 13⟩, rules := [{ kind := .procedure, who := "tester", what := "torque jam nut to 1.4 ±0.2 N-m", amt := "1.4 +- 0.2 N-m", quote := "Torque the jam nut (drawing 9000018)" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.133», "c/3", some 14⟩, rules := [{ kind := .procedure, who := "tester", what := "mount head-neck assembly on pendulum with midsagittal plane vertical and aligned", refs := [⟨UsLaw.Cfr.T49.«s572.133», "b", some 1⟩], quote := "Mount the head-neck assembly, defined" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.133», "c/4/i", some 16⟩, rules := [{ kind := .procedure, who := "tester", what := "release pendulum to achieve specified impact velocity", amt := "7.01 +- 0.12 m/s or 6.07 +- 0.12 m/s", quote := "Release the pendulum and allow it" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.133», "c/4/ii", some 17⟩, rules := [{ kind := .procedure, who := "tester", what := "stop pendulum with pulse meeting table 2 velocity change", refs := [⟨UsLaw.Cfr.T49.«s572.133», "", none⟩], quote := "Stop the pendulum from the initial" }] }],
+    worded := [none, some 0, some 1, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 16, some 17] }
 
-noncomputable def c_s1018_1 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1018.1»,
+noncomputable def c_s572_134 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.134»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.1», "a", some 0⟩, rules := [{ kind := .effect, who := "this part", what := "govern debt claims collection procedures", exc := ["different procedure specified"], refs := [⟨UsLaw.Usc.T31.«s3711», "", none⟩], quote := "This part applies to claims for" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.1», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.1», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.1», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.1», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.1», "b/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.1», "b/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.1», "b/3", some 7⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s572.134», "", none⟩, rules := [{ kind := .effect, who := "assemblies and drawings referenced in this section", what := "are contained in the Engineering Drawings", refs := [⟨UsLaw.Cfr.T49.«s572.130», "", none⟩], quote := "All assemblies and drawings referenced" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.134», "a", some 0⟩, rules := [{ kind := .definition, who := "thorax (upper torso) assembly", what := "part of torso assembly shown in drawing 880105-300", quote := "The thorax (upper torso) assembly consists" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.134», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.134», "b/1", some 2⟩, rules := [{ kind := .duty, who := "dummy", what := "have maximum sternum displacement between 50.0 mm and 58.0 mm", when := "tested under (c)", amt := "50.0 to 58.0 mm", refs := [⟨UsLaw.Cfr.T49.«s572.134», "c", some 5⟩], quote := "Maximum sternum displacement (compression) relative" },
+        { kind := .duty, who := "impact probe", what := "measure peak force between 3900 N and 4400 N", when := "within specified compression corridor", amt := "3900 to 4400 N", refs := [⟨UsLaw.Cfr.T49.«s572.134», "b/3", some 4⟩, ⟨UsLaw.Cfr.T49.«s572.137», "", none⟩], quote := "peak force, measured by the impact" },
+        { kind := .duty, who := "impact probe", what := "measure peak force not exceeding 4600 N", when := "between 18.0 mm and 50.0 mm displacement", amt := "<= 4600 N", quote := "peak force after 18.0 mm" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.134», "b/2", some 3⟩, rules := [{ kind := .duty, who := "dummy", what := "have internal hysteresis of ribcage between 69 and 85 percent", amt := "69 to 85 percent", refs := [⟨UsLaw.Cfr.T49.«s572.134», "b/1", some 2⟩], quote := "internal hysteresis of the ribcage in" },
+        { kind := .effect, who := "hysteresis", what := "ratio of loading-unloading curve area to loading curve area", quote := "hysteresis shall be calculated by determining" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.134», "b/3", some 4⟩, rules := [{ kind := .effect, who := "force", what := "product of impactor mass and its deceleration", quote := "force shall be calculated by the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.134», "c", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.134», "c/1", some 6⟩, rules := [{ kind := .duty, who := "dummy", what := "be clothed in specified cotton shirt and pants", amt := "<= 0.14 kg each", quote := "dummy is clothed in a form" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.134», "c/2", some 7⟩, rules := [{ kind := .procedure, who := "tester", what := "soak dummy under specified conditions for at least four hours", amt := "20.6 to 22.2 deg C, 10 to 70 percent humidity, >= 4 hours", quote := "Soak the dummy in a controlled" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.134», "c/3", some 8⟩, rules := [{ kind := .procedure, who := "tester", what := "seat and orient dummy on seating surface without back support", quote := "Seat and orient the dummy on" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.134», "c/4", some 9⟩, rules := [{ kind := .procedure, who := "tester", what := "establish impact point at chest midsagittal plane within specified limits", amt := "+- 2.5 mm, 12.7 +- 1.1 mm below rib 3", quote := "Establish the impact point at the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.134», "c/5", some 10⟩, rules := [{ kind := .procedure, who := "tester", what := "impact thorax with test probe within 2 degrees of horizontal", amt := "within 2 degrees", quote := "Impact the thorax with the test" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.134», "c/6", some 11⟩, rules := [{ kind := .procedure, who := "tester", what := "guide test probe without significant lateral, vertical or rotational movement", quote := "Guide the test probe during impact" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.134», "c/7", some 12⟩, rules := [{ kind := .prohibition, who := "tester", what := "allow probe attachments or suspension hardware to contact dummy", quote := "No suspension hardware, suspension cables, or" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s572_135 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.135»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.135», "", none⟩, rules := [{ kind := .effect, who := "assemblies and drawings referenced in this section", what := "are contained in the Engineering Drawings", refs := [⟨UsLaw.Cfr.T49.«s572.130», "", none⟩], quote := "All assemblies and drawings referenced" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.135», "a", some 0⟩, rules := [{ kind := .purpose, who := "torso flexion test", what := "determine stiffness effects of lumbar spine and abdominal insert", quote := "The test objective is to determine" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.135», "b/1", some 2⟩, rules := [{ kind := .duty, who := "dummy", what := "flex upper torso 45 ±0.5 degrees at 320 to 390 N", when := "subjected to force per (c)", amt := "45 +- 0.5 degrees, 320 to 390 N", refs := [⟨UsLaw.Cfr.T49.«s572.135», "c", some 4⟩], quote := "lumbar spine-abdomen assembly shall flex by" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.135», "b/2", some 3⟩, rules := [{ kind := .duty, who := "torso assembly", what := "return to within 8 degrees of initial position", when := "force is removed", amt := "<= 8 degrees", quote := "torso assembly must return to within" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.135», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.135», "c/1", some 5⟩, rules := [{ kind := .procedure, who := "tester", what := "soak dummy under specified conditions for at least four hours", amt := "18.9 to 25.6 deg C, 10 to 70 percent humidity, >= 4 hours", quote := "Soak the dummy in a controlled" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.135», "c/2", some 6⟩, rules := [{ kind := .procedure, who := "tester", what := "assemble complete dummy and attach to fixture in seated posture", quote := "Assemble the complete dummy (with or" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.135», "c/3", some 7⟩, rules := [{ kind := .procedure, who := "tester", what := "secure pelvis to fixture so mounting is rigid and surface horizontal", amt := "4 screws of 1/4 inch", quote := "Secure the pelvis to the fixture" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.135», "c/4", some 8⟩, rules := [{ kind := .procedure, who := "tester", what := "attach loading adapter bracket to spine of dummy", quote := "Attach the loading adapter bracket to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.135», "c/5", some 9⟩, rules := [{ kind := .procedure, who := "tester", what := "inspect and adjust seating of abdominal insert within pelvis cavity", quote := "Inspect and adjust, if necessary, the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.135», "c/6", some 10⟩, rules := [{ kind := .procedure, who := "tester", what := "flex upper torso three times, orient vertical, and wait 30 minutes", amt := "3 times to 30 degrees, 30 minutes", quote := "Flex the dummy's upper torso three" },
+        { kind := .duty, who := "tester", what := "support dummy's upper torso externally during 30-minute waiting period", quote := "dummy's upper torso shall be externally" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.135», "c/7", some 11⟩, rules := [{ kind := .procedure, who := "tester", what := "remove support, wait two minutes, and measure initial orientation angle", amt := "2 minutes", quote := "Remove all external support and wait" },
+        { kind := .duty, who := "dummy", what := "have initial orientation angle not exceeding 20 degrees", amt := "<= 20 degrees", quote := "initial orientation angle may not exceed" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.135», "c/8", some 12⟩, rules := [{ kind := .procedure, who := "tester", what := "attach pull cable and load cell", quote := "Attach the pull cable and the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.135», "c/9", some 13⟩, rules := [{ kind := .procedure, who := "tester", what := "apply tension force to pull cable at specified deflection rate", amt := "0.5 to 1.5 deg/s, up to 45 +- 0.5 deg", quote := "Apply a tension force in the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.135», "c/10", some 14⟩, rules := [{ kind := .procedure, who := "tester", what := "maintain 45 ±0.5 degrees flexion for 10 seconds and record force", amt := "10 seconds, 45 +- 0.5 degrees", quote := "Continue to apply a force sufficient" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.135», "c/11", some 15⟩, rules := [{ kind := .procedure, who := "tester", what := "release force rapidly and measure return angle after 3 minutes", amt := "3 minutes", refs := [⟨UsLaw.Cfr.T49.«s572.135», "c/6", some 10⟩], quote := "Release all force at the attachment" }] }],
+    worded := [none, some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s572_136 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.136»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.136», "", none⟩, rules := [{ kind := .effect, who := "assemblies and drawings referenced in this section", what := "are contained in the Engineering Drawings", refs := [⟨UsLaw.Cfr.T49.«s572.130», "", none⟩], quote := "All assemblies and drawings referenced" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.136», "a", some 0⟩, rules := [{ kind := .definition, who := "knee assembly for the purpose of this test", what := "part of leg assembly shown in drawing 880105-560", quote := "The knee assembly for the purpose" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.136», "b/1", some 2⟩, rules := [{ kind := .duty, who := "knee assembly", what := "exhibit peak resistance force between 3450 N and 4060 N", when := "tested under (c)", amt := "3450 to 4060 N", refs := [⟨UsLaw.Cfr.T49.«s572.136», "c", some 4⟩], quote := "peak resistance force as measured with" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.136», "b/2", some 3⟩, rules := [{ kind := .effect, who := "force", what := "product of impactor mass and its deceleration", quote := "force shall be calculated by the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.136», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.136», "c/1", some 5⟩, rules := [{ kind := .procedure, who := "tester", what := "soak knee assembly under specified conditions for at least four hours", amt := "18.9 to 25.6 deg C, 10 to 70 percent humidity, >= 4 hours", quote := "Soak the knee assembly in a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.136», "c/2", some 6⟩, rules := [{ kind := .procedure, who := "tester", what := "mount and secure test material to rigid fixture without foot/tibia contact", quote := "Mount the test material and secure" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.136», "c/3", some 7⟩, rules := [{ kind := .procedure, who := "tester", what := "align test probe within 2 degrees of horizontal and collinear with femur", amt := "within 2 degrees", quote := "Align the test probe so that" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.136», "c/4", some 8⟩, rules := [{ kind := .procedure, who := "tester", what := "guide pendulum without significant lateral, vertical or rotational movement", quote := "Guide the pendulum so that there" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.136», "c/5", some 9⟩, rules := [{ kind := .duty, who := "test probe", what := "have velocity of 2.1 ±0.03 m/s at time of contact", amt := "2.1 +- 0.03 m/s", quote := "test probe velocity at the time" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.136», "c/6", some 10⟩, rules := [{ kind := .prohibition, who := "tester", what := "allow probe attachments or suspension hardware to contact dummy", quote := "No suspension hardware, suspension cables, or" }] }],
+    worded := [none, some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s572_137 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.137»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.137», "", none⟩, rules := [{ kind := .effect, who := "assemblies and drawings referenced in this section", what := "are contained in the Engineering Drawings", refs := [⟨UsLaw.Cfr.T49.«s572.130», "", none⟩], quote := "All assemblies and drawings referenced" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.137», "a", some 0⟩, rules := [{ kind := .duty, who := "test probe for thoracic impacts", what := "meet specified construction, mass, dimension, and frequency specifications", amt := "13.97 +- 0.23 kg, >= 3646 kg-cm2, >= 1000 Hz", refs := [⟨UsLaw.Cfr.T49.«s572.134», "c/7", some 12⟩], quote := "test probe for thoracic impacts, except" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.137», "b", some 1⟩, rules := [{ kind := .duty, who := "test probe for knee impacts", what := "meet specified construction, mass, dimension, and frequency specifications", amt := "2.99 +- 0.23 kg, >= 209 kg-cm2, >= 1000 Hz", refs := [⟨UsLaw.Cfr.T49.«s572.136», "c/6", some 10⟩], quote := "test probe for knee impacts, except" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.137», "c", some 2⟩, rules := [{ kind := .duty, who := "head accelerometers", what := "meet drawing SA572-S4 and be mounted per drawing 880105-000", quote := "Head accelerometers shall have dimensions, response" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.137», "d", some 3⟩, rules := [{ kind := .duty, who := "upper neck force/moment transducer", what := "meet drawing SA572-S11 and be mounted per drawing 880105-000", quote := "upper neck force/moment transducer shall have" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.137», "e", some 4⟩, rules := [{ kind := .duty, who := "thorax accelerometers", what := "meet drawing SA572-S4 and be mounted per drawing 880105-000", quote := "thorax accelerometers shall have the dimensions" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.137», "f", some 5⟩, rules := [{ kind := .duty, who := "optional lumbar spine force-moment transducer", what := "meet drawing SA572-S15 and be mounted per drawing 880105-450", quote := "optional lumbar spine force-moment transducer shall" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.137», "g", some 6⟩, rules := [{ kind := .duty, who := "optional iliac spine force transducers", what := "meet drawing SA572-S16 and be mounted per drawing 880105-450", quote := "optional iliac spine force transducers shall" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.137», "h", some 7⟩, rules := [{ kind := .duty, who := "pelvis accelerometers", what := "meet drawing SA572-S4 and be mounted per drawing 880105-000", quote := "pelvis accelerometers shall have the dimensions" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.137», "i", some 8⟩, rules := [{ kind := .duty, who := "femur force transducer", what := "meet appropriate drawing and be mounted per drawing 880105-500", quote := "single axis femur force transducer (SA572-S14)" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.137», "j", some 9⟩, rules := [{ kind := .duty, who := "chest deflection transducer", what := "meet drawing SA572-S51 and be mounted per specified drawings", quote := "chest deflection transducer shall have the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.137», "k", some 10⟩, rules := [{ kind := .duty, who := "optional lower neck force/moment transducer", what := "meet drawing SA572-S27 and be mounted per drawing 880105-000", quote := "optional lower neck force/moment transducer shall" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.137», "l", some 11⟩, rules := [{ kind := .duty, who := "optional thoracic spine force/moment transducer", what := "meet drawing SA572-S28 and be mounted per drawing 880105-000", quote := "optional thoracic spine force/moment transducer shall" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.137», "m", some 12⟩, rules := [{ kind := .duty, who := "tester", what := "record sensing device outputs in data channels conforming to SAE standards", refs := [⟨UsLaw.Cfr.T49.«s572.130», "", none⟩], quote := "outputs of acceleration and force-sensing devices" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.137», "m/1", some 13⟩, rules := [{ kind := .duty, who := "head acceleration data channel", what := "conform to Class 1000", refs := [⟨UsLaw.Cfr.T49.«s572.137», "m", some 12⟩], quote := "Head acceleration—Class 1000" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.137», "m/2", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.137», "m/2/i", some 15⟩, rules := [{ kind := .duty, who := "neck force data channel", what := "conform to Class 1000", refs := [⟨UsLaw.Cfr.T49.«s572.137», "m", some 12⟩], quote := "Forces—Class 1000" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.137», "m/2/ii", some 16⟩, rules := [{ kind := .duty, who := "neck moment data channel", what := "conform to Class 600", refs := [⟨UsLaw.Cfr.T49.«s572.137», "m", some 12⟩], quote := "Moments—Class 600" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.137», "m/2/iii", some 17⟩, rules := [{ kind := .duty, who := "neck pendulum acceleration data channel", what := "conform to Class 180", refs := [⟨UsLaw.Cfr.T49.«s572.137», "m", some 12⟩], quote := "Pendulum acceleration—Class 180" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.137», "m/2/iv", some 18⟩, rules := [{ kind := .duty, who := "neck rotation potentiometer data channel", what := "conform to Class 60", cond := ["data channel is used"], refs := [⟨UsLaw.Cfr.T49.«s572.137», "m", some 12⟩], quote := "Rotation potentiometer—Class 60 (optional)" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.137», "m/3", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.137», "m/3/i", some 20⟩, rules := [{ kind := .duty, who := "rib acceleration data channel", what := "conform to Class 1000", refs := [⟨UsLaw.Cfr.T49.«s572.137», "m", some 12⟩], quote := "Rib acceleration—Class 1000" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.137», "m/3/ii", some 21⟩, rules := [{ kind := .duty, who := "spine and pendulum acceleration data channels", what := "conform to Class 180", refs := [⟨UsLaw.Cfr.T49.«s572.137», "m", some 12⟩], quote := "Spine and pendulum accelerations—Class 180" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.137», "m/3/iii", some 22⟩, rules := [{ kind := .duty, who := "sternum deflection data channel", what := "conform to Class 600", refs := [⟨UsLaw.Cfr.T49.«s572.137», "m", some 12⟩], quote := "Sternum deflection—Class 600" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.137», "m/3/iv", some 23⟩, rules := [{ kind := .duty, who := "thorax force data channel", what := "conform to Class 1000", refs := [⟨UsLaw.Cfr.T49.«s572.137», "m", some 12⟩], quote := "Forces—Class 1000" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.137», "m/3/v", some 24⟩, rules := [{ kind := .duty, who := "thorax moment data channel", what := "conform to Class 600", refs := [⟨UsLaw.Cfr.T49.«s572.137», "m", some 12⟩], quote := "Moments—Class 600" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.137», "m/4", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.137», "m/4/i", some 26⟩, rules := [{ kind := .duty, who := "lumbar force data channel", what := "conform to Class 1000", refs := [⟨UsLaw.Cfr.T49.«s572.137», "m", some 12⟩], quote := "Forces—Class 1000" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.137», "m/4/ii", some 27⟩, rules := [{ kind := .duty, who := "lumbar moment data channel", what := "conform to Class 600", refs := [⟨UsLaw.Cfr.T49.«s572.137», "m", some 12⟩], quote := "Moments—Class 600" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.137», "m/4/iii", some 28⟩, rules := [{ kind := .duty, who := "torso flexion pulling force data channel", what := "conform to Class 60", cond := ["data channel is used"], refs := [⟨UsLaw.Cfr.T49.«s572.137», "m", some 12⟩], quote := "Torso flexion pulling force—Class 60" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.137», "m/5", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.137», "m/5/i", some 30⟩, rules := [{ kind := .duty, who := "pelvis acceleration data channel", what := "conform to Class 1000", refs := [⟨UsLaw.Cfr.T49.«s572.137», "m", some 12⟩], quote := "Accelerations—Class 1000" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.137», "m/5/ii", some 31⟩, rules := [{ kind := .duty, who := "iliac wing force data channel", what := "conform to Class 180", refs := [⟨UsLaw.Cfr.T49.«s572.137», "m", some 12⟩], quote := "Iliac wing forces—Class 180" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.137», "m/6", some 32⟩, rules := [{ kind := .duty, who := "femur forces and knee pendulum data channels", what := "conform to Class 600", refs := [⟨UsLaw.Cfr.T49.«s572.137», "m", some 12⟩], quote := "Femur forces and knee pendulum—Class 600" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.137», "n", some 33⟩, rules := [{ kind := .duty, who := "tester", what := "conform coordinate signs for instrumentation polarity to SAE J1733", refs := [⟨UsLaw.Cfr.T49.«s572.130», "", none⟩], quote := "Coordinate signs for instrumentation polarity shall" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.137», "o", some 34⟩, rules := [{ kind := .duty, who := "mountings for sensing devices", what := "have resonance frequency >= 3 times applicable channel class frequency", quote := "mountings for sensing devices shall have" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.137», "p", some 35⟩, rules := [{ kind := .duty, who := "tester", what := "set limb joints at 1G barely restraining horizontal limb weight", amt := "1G", quote := "Limb joints must be set at" },
+        { kind := .duty, who := "dummy", what := "require no more than 2G force to move limb segment", amt := "<= 2G", quote := "force needed to move a limb" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.137», "q", some 36⟩, rules := [{ kind := .duty, who := "tester", what := "separate performance tests of same component or dummy by >= 30 minutes", exc := ["otherwise noted"], amt := ">= 30 minutes", quote := "Performance tests of the same component" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.137», "r", some 37⟩, rules := [{ kind := .prohibition, who := "dummy components", what := "have surfaces painted", exc := ["specified in subpart or subtended drawings"], quote := "Surfaces of dummy components may not" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37] }
+
+noncomputable def c_s572_140 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.140»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.140», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.140», "a/1", some 1⟩, rules := [{ kind := .effect, who := "drawings and specifications package", what := "is incorporated by reference in subpart P", refs := [⟨UsLaw.Cfr.T49.«s572.141», "", none⟩], quote := "drawings and specifications package entitled, “Parts" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.140», "a/1/i", some 2⟩, rules := [{ kind := .effect, who := "Drawing No. 210-1000", what := "is incorporated by reference in subpart P", refs := [⟨UsLaw.Cfr.T49.«s572.141», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.142», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.144», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.145», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.146», "", none⟩], quote := "Drawing No. 210-1000, Head Assembly," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.140», "a/1/ii", some 3⟩, rules := [{ kind := .effect, who := "Drawing No. 210-2001", what := "is incorporated by reference in subpart P", refs := [⟨UsLaw.Cfr.T49.«s572.141», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.143», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.144», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.145», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.146», "", none⟩], quote := "Drawing No. 210-2001, Neck Assembly," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.140», "a/1/iii", some 4⟩, rules := [{ kind := .effect, who := "Drawing No. TE-208-000", what := "is incorporated by reference in subpart P", refs := [⟨UsLaw.Cfr.T49.«s572.141», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.143», "", none⟩], quote := "Drawing No. TE-208-000, Headform," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.140», "a/1/iv", some 5⟩, rules := [{ kind := .effect, who := "Drawing No. 210-3000", what := "is incorporated by reference in subpart P", refs := [⟨UsLaw.Cfr.T49.«s572.141», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.144», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.145», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.146», "", none⟩], quote := "Drawing No. 210-3000, Upper/Lower Torso" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.140», "a/1/v", some 6⟩, rules := [{ kind := .effect, who := "Drawing No. 210-5000-1(L), -2(R)", what := "is incorporated by reference in subpart P", refs := [⟨UsLaw.Cfr.T49.«s572.141», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.144», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.145», "", none⟩], quote := "Drawing No. 210-5000-1(L), -2(R), Leg" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.140», "a/1/vi", some 7⟩, rules := [{ kind := .effect, who := "Drawing No. 210-6000-1(L), -2(R)", what := "is incorporated by reference in subpart P", refs := [⟨UsLaw.Cfr.T49.«s572.141», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.144», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.145», "", none⟩], quote := "Drawing No. 210-6000-1(L), -2(R), Arm" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.140», "a/2", some 8⟩, rules := [{ kind := .effect, who := "procedures manual", what := "is incorporated by reference in subpart P", refs := [⟨UsLaw.Cfr.T49.«s572.141», "", none⟩], quote := "procedures manual entitled “Procedures for" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.140», "a/3", some 9⟩, rules := [{ kind := .effect, who := "SAE Recommended Practice J211/1", what := "is incorporated by reference in subpart P", refs := [⟨UsLaw.Cfr.T49.«s572.146», "", none⟩], quote := "SAE Recommended Practice J211/1, Rev." }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.140», "a/4", some 10⟩, rules := [{ kind := .effect, who := "SAE J1733", what := "is incorporated by reference in subpart P", refs := [⟨UsLaw.Cfr.T49.«s572.146», "", none⟩], quote := "SAE J1733 1994-12 “Sign Convention" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.140», "a/5", some 11⟩, rules := [{ kind := .effect, who := "incorporated materials", what := "are approved by the Director of the Federal Register", quote := "Director of the Federal Register approved" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.140», "b", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.140», "b/1", some 13⟩, rules := [{ kind := .effect, who := "specified drawings package and PADI document", what := "are accessible and downloadable as specified", refs := [⟨UsLaw.Cfr.T49.«s572.140», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s572.140», "a/2", some 8⟩], quote := "drawings and specifications package referred" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.140», "b/2", some 14⟩, rules := [{ kind := .effect, who := "specified SAE materials", what := "are available from SAE", refs := [⟨UsLaw.Cfr.T49.«s572.140», "a/3", some 9⟩, ⟨UsLaw.Cfr.T49.«s572.140», "a/4", some 10⟩], quote := "SAE materials referred to in" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s572_141 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.141»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.141», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.141», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Hybrid III 3-year-old child dummy", what := "materials including technical drawings and specifications package 210-0000", refs := [⟨UsLaw.Cfr.T49.«s572.140», "a/1", some 1⟩], quote := "described by the following materials" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.141», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Hybrid III 3-year-old child dummy", what := "materials including Procedures for Assembly, Disassembly and Inspection document", refs := [⟨UsLaw.Cfr.T49.«s572.140», "a/2", some 8⟩], quote := "Procedures for Assembly, Disassembly and Inspection" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.141», "b", some 3⟩, rules := [{ kind := .effect, who := "Hybrid III 3-year-old child dummy", what := "made up of component assemblies set out in Table A", quote := "dummy is made up of the component" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.141», "c", some 4⟩, rules := [{ kind := .duty, who := "dummy fabricator", what := "join adjacent segments preventing metallic element contact except under static conditions", quote := "Adjacent segments are joined in a manner" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.141», "d", some 5⟩, rules := [{ kind := .effect, who := "dummy", what := "conforms to part only before use in specified compliance tests", quote := "conforms to this part in every respect" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s572_142 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.142»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.142», "a", some 0⟩, rules := [{ kind := .definition, who := "head assembly", what := "assembly consisting of specified drawings items for this test", refs := [⟨UsLaw.Cfr.T49.«s572.140», "a/1/i", some 2⟩], quote := "head assembly (refer to § 572.140(a)(1)(i)) for" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.142», "b", some 1⟩, rules := [{ kind := .effect, who := "head assembly", what := "peak acceleration between 250 g and 280 g, unimodal, lateral within ±15 G", cond := ["dropped 376.0±1.0 mm under paragraph (c)"], refs := [⟨UsLaw.Cfr.T49.«s572.142», "c", some 2⟩], quote := "peak resultant acceleration at the location" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.142», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.142», "c/1", some 3⟩, rules := [{ kind := .procedure, who := "test operator", what := "soak head assembly at 18.9-25.6 °C and 10-70% humidity for 4+ hours", quote := "Soak the head assembly in a controlled" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.142», "c/2", some 4⟩, rules := [{ kind := .procedure, who := "test operator", what := "clean impact surface of head skin and steel impact plate with solvent", quote := "clean the impact surface of the head" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.142», "c/3", some 5⟩, rules := [{ kind := .procedure, who := "test operator", what := "suspend head assembly vertically with lowest forehead point 376.0±1.0 mm from surface", quote := "Suspend the head assembly with its midsagittal" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.142», "c/4", some 6⟩, rules := [{ kind := .procedure, who := "test operator", what := "drop head assembly smoothly onto rigidly supported flat horizontal steel plate", quote := "Drop the head assembly from the specified" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.142», "c/5", some 7⟩, rules := [{ kind := .procedure, who := "test operator", what := "allow at least 2 hours between successive tests on same head", quote := "Allow at least 2 hours between successive" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
 
-noncomputable def c_s1018_2 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1018.2»,
+noncomputable def c_s572_143 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.143»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.2», "a", some 0⟩, rules := [{ kind := .definition, who := "Administrative offset", what := "withholding money payable to satisfy a debt", quote := "Administrative offset means withholding money payable" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.2», "b", some 1⟩, rules := [{ kind := .definition, who := "Claim and debt", what := "amount determined owed to the United States", quote := "Claim and debt are used synonymously" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.2», "c", some 2⟩, rules := [{ kind := .definition, who := "Delinquent", what := "debt unpaid by specified date without arrangements", quote := "A debt is considered delinquent if" },
-        { kind := .effect, who := "debt", what := "become delinquent upon payment agreement breach", quote := "debt becomes a delinquent debt." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.2», "d", some 3⟩, rules := [{ kind := .definition, who := "Payment in full", what := "payment of total debt including charges", quote := "Payment in full means payment of" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T49.«s572.143», "a", some 0⟩, rules := [{ kind := .definition, who := "neck and headform assembly", what := "assembly consisting of specified drawings and parts for this test", refs := [⟨UsLaw.Cfr.T49.«s572.140», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T49.«s572.140», "a/1/iii", some 4⟩], quote := "neck and headform assembly (refer to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.143», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.143», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.143», "b/1/i", some 3⟩, rules := [{ kind := .effect, who := "neck and headform assembly", what := "Plane D rotates 70-82 degrees with peak moment between 42-53 N-m", scope := "flexion", quote := "Plane D, referenced in Figure P2" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.143», "b/1/ii", some 4⟩, rules := [{ kind := .effect, who := "neck and headform assembly", what := "positive moment decays to 10 N-m between 60 ms and 80 ms", scope := "flexion", quote := "positive moment shall decay for the first" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.143», "b/1/iii", some 5⟩, rules := [{ kind := .definition, who := "moment and rotation data channels", what := "defined to be zero when neck and pendulum centerlines parallel", scope := "flexion", quote := "defined to be zero when the longitudinal" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.143», "b/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.143», "b/2/i", some 7⟩, rules := [{ kind := .effect, who := "neck and headform assembly", what := "Plane D rotates 83-93 degrees with peak moment between -43.7 and -53.3 N-m", scope := "extension", quote := "Plane D referenced in Figure P3" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.143», "b/2/ii", some 8⟩, rules := [{ kind := .effect, who := "neck and headform assembly", what := "negative moment decays to -10 N-m between 60 and 80 ms", scope := "extension", quote := "negative moment shall decay for the first" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.143», "b/2/iii", some 9⟩, rules := [{ kind := .definition, who := "moment and rotation data channels", what := "defined to be zero when neck and pendulum centerlines parallel", scope := "extension", quote := "defined to be zero when the longitudinal" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.143», "c/1", some 11⟩, rules := [{ kind := .procedure, who := "test operator", what := "soak neck assembly at 20.6-22.2 °C and 10-70% humidity for 4+ hours", quote := "Soak the neck assembly in a controlled" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.143», "c/2", some 12⟩, rules := [{ kind := .procedure, who := "test operator", what := "torque jam nut on neck cable between 0.2 N-m and 0.3 N-m", quote := "Torque the jam nut (drawing 9001336)" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.143», "c/3", some 13⟩, rules := [{ kind := .procedure, who := "test operator", what := "mount neck-headform assembly on pendulum aligned with plane of motion", refs := [⟨UsLaw.Cfr.T49.«s572.143», "a", some 0⟩], quote := "Mount the neck-headform assembly, defined in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.143», "c/4", some 14⟩, rules := [{ kind := .procedure, who := "test operator", what := "release pendulum freely to achieve specified impact velocity for flexion or extension", quote := "Release the pendulum and allow it to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.143», "c/4/i", some 15⟩, rules := [{ kind := .procedure, who := "test operator", what := "conduct test without inducing any torsion twisting of neck", quote := "test shall be conducted without inducing" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.143», "c/4/ii", some 16⟩, rules := [{ kind := .procedure, who := "test operator", what := "stop pendulum with pulse meeting velocity change in Table B", quote := "Stop the pendulum from the initial velocity" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.143», "c/4/iii", some 17⟩, rules := [{ kind := .definition, who := "time-zero", what := "time of initial contact between pendulum striker plate and honeycomb material", quote := "Time-zero is defined as the time" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
 
-noncomputable def c_s1018_20 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1018.20»,
+noncomputable def c_s572_144 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.144»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.20», "a", some 0⟩, rules := [{ kind := .duty, who := "Board", what := "make written demand specifying required items", refs := [⟨UsLaw.Cfr.T49.«s1018.20», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s1018.20», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s1018.20», "a/3", some 3⟩, ⟨UsLaw.Cfr.T49.«s1018.20», "a/4", some 4⟩, ⟨UsLaw.Cfr.T49.«s1018.20», "a/5", some 5⟩], quote := "Board shall make appropriate written demand" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.20», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.20», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.20», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.20», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.20», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.20», "b", some 6⟩, rules := [{ kind := .duty, who := "Board", what := "send three progressively stronger written demands", exc := ["alternative remedies better, refusal, or futility"], quote := "Board normally shall send three progressively" },
-        { kind := .permission, who := "Board", what := "include specified notices in demands", refs := [⟨UsLaw.Cfr.T49.«s1018.20», "b/1", some 7⟩, ⟨UsLaw.Cfr.T49.«s1018.20», "b/2", some 8⟩, ⟨UsLaw.Cfr.T49.«s1018.20», "b/3", some 9⟩], quote := "second and third demands may:" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.20», "b/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.20», "b/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.20», "b/3", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.20», "b/3/i", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.20», "b/3/ii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.20», "b/3/iii", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.20», "b/3/iv", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.20», "b/3/v", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.20», "b/3/vi", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.20», "c", some 16⟩, rules := [{ kind := .effect, who := "omitted demand letter matter", what := "not debtor defense nor impediment to proceeding", refs := [⟨UsLaw.Cfr.T49.«s1018.20», "", none⟩], quote := "failure to state in a letter" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s572.144», "a", some 0⟩, rules := [{ kind := .definition, who := "thorax assembly", what := "upper part of torso assembly shown in drawing 210-3000", refs := [⟨UsLaw.Cfr.T49.«s572.140», "a/1/iv", some 5⟩], quote := "thorax consists of the upper part of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.144», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.144», "b/1", some 2⟩, rules := [{ kind := .effect, who := "thorax assembly", what := "sternum displacement 32-38 mm, peak force 680-810 N, intermediate peak force ≤910 N", cond := ["anterior surface impacted per paragraph (b)"], refs := [⟨UsLaw.Cfr.T49.«s572.144», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s572.144», "b/3", some 4⟩, ⟨UsLaw.Cfr.T49.«s572.146», "a", some 0⟩], quote := "Maximum sternum displacement (compression) relative to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.144», "b/2", some 3⟩, rules := [{ kind := .effect, who := "ribcage", what := "internal hysteresis in each impact shall be between 65 and 85 percent", cond := ["anterior surface impacted per paragraph (b)"], refs := [⟨UsLaw.Cfr.T49.«s572.144», "b", some 1⟩], quote := "internal hysteresis of the ribcage in each" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.144», "b/3", some 4⟩, rules := [{ kind := .effect, who := "impact force", what := "calculated by product of impactor mass and deceleration", quote := "force shall be calculated by the product" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.144», "c", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.144», "c/1", some 6⟩, rules := [{ kind := .procedure, who := "test operator", what := "clothe test dummy in specified tight-fitting shirt and pants weighing ≤0.25 kg", quote := "test dummy is clothed in cotton-polyester-based" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.144», "c/2", some 7⟩, rules := [{ kind := .procedure, who := "test operator", what := "soak dummy at 20.6-22.2 °C and 10-70% humidity for at least 4 hours", quote := "Soak the dummy in a controlled environment" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.144», "c/3", some 8⟩, rules := [{ kind := .procedure, who := "test operator", what := "seat and orient dummy without back support with limbs and ribs positioned", quote := "Seat and orient the dummy on a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.144», "c/4", some 9⟩, rules := [{ kind := .procedure, who := "test operator", what := "establish impact point centered on rib No. 2 within specified tolerances", quote := "Establish the impact point at the chest" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.144», "c/5", some 10⟩, rules := [{ kind := .procedure, who := "test operator", what := "impact thorax with probe centerline within 2 degrees of horizontal plane", quote := "Impact the thorax with the test probe" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.144», "c/6", some 11⟩, rules := [{ kind := .procedure, who := "test operator", what := "guide test probe during impact without significant lateral, vertical or rotational movement", quote := "Guide the test probe during impact so" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.144», "c/7", some 12⟩, rules := [{ kind := .prohibition, who := "test operator", what := "allow suspension hardware, cables, or attachments to contact dummy during test", quote := "No suspension hardware, suspension cables, or" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s572_145 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.145»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.145», "a", some 0⟩, rules := [{ kind := .purpose, who := "NHTSA", what := "determine resistance of lumbar spine and abdomen to torso flexion articulation", refs := [⟨UsLaw.Cfr.T49.«s572.140», "a/1/iv", some 5⟩], quote := "test objective is to determine the resistance" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.145», "b/1", some 2⟩, rules := [{ kind := .effect, who := "lumbar spine-abdomen assembly", what := "flexes 45±0.5 degrees under pulling force between 130 N and 180 N", refs := [⟨UsLaw.Cfr.T49.«s572.145», "c", some 4⟩], quote := "lumbar spine-abdomen assembly shall flex by" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.145», "b/2", some 3⟩, rules := [{ kind := .effect, who := "upper torso assembly", what := "returns to within 10 degrees of initial position upon force removal", quote := "upper torso assembly returns to within 10" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.145», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.145», "c/1", some 5⟩, rules := [{ kind := .procedure, who := "test operator", what := "soak dummy at 18.9-25.6 °C and 10-70% humidity for at least 4 hours", quote := "Soak the dummy in a controlled environment" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.145», "c/2", some 6⟩, rules := [{ kind := .procedure, who := "test operator", what := "assemble complete dummy and seat on rigid flat-surface table", quote := "Assemble the complete dummy (with or without" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.145», "c/2/i", some 7⟩, rules := [{ kind := .procedure, who := "test operator", what := "unzip torso jacket and remove four bolts attaching lumbar load transducer", quote := "Unzip the torso jacket and remove the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.145», "c/2/ii", some 8⟩, rules := [{ kind := .procedure, who := "test operator", what := "position matching end of rigid pelvis attachment fixture around lumbar spine", quote := "Position the matching end of the rigid" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.145», "c/2/iii", some 9⟩, rules := [{ kind := .procedure, who := "test operator", what := "secure pelvis fixture to dummy and table with joining surface horizontal", quote := "Secure the fixture to the dummy with" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.145», "c/2/iv", some 10⟩, rules := [{ kind := .procedure, who := "test operator", what := "attach loading adapter bracket to upper torso and zip up jacket", quote := "Attach the loading adapter bracket to the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.145», "c/2/v", some 11⟩, rules := [{ kind := .procedure, who := "test operator", what := "point upper arms vertically downward and lower arms forward", quote := "Point the upper arms vertically downward and" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.145», "c/3/i", some 13⟩, rules := [{ kind := .procedure, who := "test operator", what := "flex thorax forward three times from vertical to 30±2 degrees", quote := "Flex the thorax forward three times from" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.145», "c/3/ii", some 14⟩, rules := [{ kind := .procedure, who := "test operator", what := "remove applied forces and support upper torso vertically for 30 minutes", quote := "Remove all externally applied flexion forces and" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.145», "c/4", some 15⟩, rules := [{ kind := .procedure, who := "test operator", what := "remove support and measure initial orientation angle of upper torso after 2 minutes", quote := "Remove the external support and after two" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.145», "c/5", some 16⟩, rules := [{ kind := .procedure, who := "test operator", what := "apply pulling force in midsagittal plane at 0.5-1.5 deg/s to 45±0.5 degrees", quote := "Attach the pull cable at the point" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.145», "c/6", some 17⟩, rules := [{ kind := .procedure, who := "test operator", what := "maintain 45±0.5 degrees flexion for 10 seconds and record highest force", quote := "Continue to apply a force sufficient to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.145», "c/7", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.145», "c/8", some 19⟩, rules := [{ kind := .procedure, who := "test operator", what := "release force rapidly and measure return angle after 3 to 4 minutes", refs := [⟨UsLaw.Cfr.T49.«s572.145», "c/4", some 15⟩], quote := "Release all force at the loading adaptor" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
+
+noncomputable def c_s572_146 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.146»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.146», "a", some 0⟩, rules := [{ kind := .duty, who := "test operator", what := "use rigid metallic thoracic impact probe conforming to specified dimensions and mass", refs := [⟨UsLaw.Cfr.T49.«s572.144», "c/7", some 12⟩], quote := "test probe for thoracic impacts, except" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.146», "b", some 1⟩, rules := [{ kind := .duty, who := "test operator", what := "use head accelerometers conforming to SA 572-S4 mounted per drawing 210-0000", quote := "Head accelerometers shall have the dimensions" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.146», "c", some 2⟩, rules := [{ kind := .duty, who := "test operator", what := "use neck force-moment transducer conforming to SA 572-S19 mounted per drawing 210-0000", quote := "neck force-moment transducer shall have the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.146», "d", some 3⟩, rules := [{ kind := .permission, who := "test operator", what := "mount optional shoulder force transducers conforming to drawing SA 572-S21", quote := "shoulder force transducers shall have the dimensions" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.146», "e", some 4⟩, rules := [{ kind := .duty, who := "test operator", what := "mount triaxial thorax accelerometers at T4 conforming to drawing SA 572-S4", quote := "thorax accelerometers shall have the dimensions" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.146», "f", some 5⟩, rules := [{ kind := .duty, who := "test operator", what := "mount chest deflection potentiometer conforming to SA-572-S50 per drawing 210-0000", quote := "chest deflection potentiometer shall have the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.146», "g", some 6⟩, rules := [{ kind := .permission, who := "test operator", what := "mount optional lumbar spine force/moment transducer conforming to drawing SA-572-S20", quote := "lumbar spine force/moment transducer may be" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.146», "h", some 7⟩, rules := [{ kind := .permission, who := "test operator", what := "mount optional pubic force transducer conforming to drawing SA-572-S18", quote := "pubic force transducer may be mounted" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.146», "i", some 8⟩, rules := [{ kind := .permission, who := "test operator", what := "mount optional acetabulum force transducers conforming to drawing SA-572-S22", quote := "acetabulum force transducers may be mounted" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.146», "j", some 9⟩, rules := [{ kind := .permission, who := "test operator", what := "mount optional anterior-superior iliac spine transducers conforming to drawing SA-572-S17", quote := "anterior-superior iliac spine transducers may be" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.146», "k", some 10⟩, rules := [{ kind := .permission, who := "test operator", what := "mount optional pelvis accelerometers in triaxial configuration conforming to SA-572-S4", quote := "pelvis accelerometers may be mounted in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.146», "l", some 11⟩, rules := [{ kind := .duty, who := "test operator", what := "record acceleration and force-sensing device outputs per SAE J211/1 channel classes", refs := [⟨UsLaw.Cfr.T49.«s572.140», "a/3", some 9⟩], quote := "outputs of acceleration and force-sensing devices" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.146», "l/1", some 12⟩, rules := [{ kind := .effect, who := "data channel class", what := "head acceleration is Class 1000", quote := "Head acceleration—Class 1000" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.146», "l/2", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.146», "l/2/i", some 14⟩, rules := [{ kind := .effect, who := "data channel class", what := "neck force is Class 1000", quote := "Force—Class 1000" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.146», "l/2/ii", some 15⟩, rules := [{ kind := .effect, who := "data channel class", what := "neck moments are Class 600", quote := "Moments—Class 600" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.146», "l/2/iii", some 16⟩, rules := [{ kind := .effect, who := "data channel class", what := "neck pendulum acceleration is Class 180", quote := "Pendulum acceleration—Class 180" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.146», "l/2/iv", some 17⟩, rules := [{ kind := .effect, who := "data channel class", what := "neck rotation potentiometer response is CFC 60", cond := ["used"], quote := "Rotation potentiometer response (if used)—CFC 60" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.146», "l/3", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.146», "l/3/i", some 19⟩, rules := [{ kind := .effect, who := "data channel class", what := "rib/sternum acceleration is Class 1000", quote := "Rib/sternum acceleration—Class 1000" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.146», "l/3/ii", some 20⟩, rules := [{ kind := .effect, who := "data channel class", what := "spine and pendulum accelerations are Class 180", quote := "Spine and pendulum accelerations—Class 180" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.146», "l/3/iii", some 21⟩, rules := [{ kind := .effect, who := "data channel class", what := "sternum deflection is Class 600", quote := "Sternum deflection—Class 600" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.146», "l/3/iv", some 22⟩, rules := [{ kind := .effect, who := "data channel class", what := "shoulder force is Class 180", quote := "Shoulder force—Class 180" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.146», "l/4", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.146», "l/4/i", some 24⟩, rules := [{ kind := .effect, who := "data channel class", what := "lumbar forces are Class 1000", quote := "Forces—Class 1000" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.146», "l/4/ii", some 25⟩, rules := [{ kind := .effect, who := "data channel class", what := "lumbar moments are Class 600", quote := "Moments—Class 600" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.146», "l/4/iii", some 26⟩, rules := [{ kind := .effect, who := "data channel class", what := "torso flexion pulling force is Class 60", cond := ["data channel is used"], quote := "Torso flexion pulling force—Class 60" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.146», "l/5", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.146», "l/5/i", some 28⟩, rules := [{ kind := .effect, who := "data channel class", what := "pelvis accelerations are Class 1000", quote := "Accelerations—Class 1000" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.146», "l/5/ii", some 29⟩, rules := [{ kind := .effect, who := "data channel class", what := "acetabulum and pubic symphysis are Class 1000", quote := "Acetabulum, pubic symphysis—Class 1000" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.146», "l/5/iii", some 30⟩, rules := [{ kind := .effect, who := "data channel class", what := "iliac wing forces are Class 180", quote := "Iliac wing forces—Class 180" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.146», "m", some 31⟩, rules := [{ kind := .duty, who := "test operator", what := "conform coordinate signs for instrumentation polarity to SAE J1733", refs := [⟨UsLaw.Cfr.T49.«s572.140», "a/4", some 10⟩], quote := "Coordinate signs for instrumentation polarity shall" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.146», "n", some 32⟩, rules := [{ kind := .duty, who := "test operator", what := "ensure sensing device mountings have resonance frequency ≥3 times channel class range", quote := "mountings for sensing devices shall have" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.146», "o", some 33⟩, rules := [{ kind := .duty, who := "test operator", what := "set limb joints at 1G, ensuring movement force does not exceed 2G", quote := "Limb joints shall be set at" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.146», "p", some 34⟩, rules := [{ kind := .duty, who := "test operator", what := "separate performance tests on same component or dummy by at least 30 minutes", exc := ["otherwise noted"], quote := "Performance tests of the same component" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.146», "q", some 35⟩, rules := [{ kind := .prohibition, who := "dummy fabricator", what := "paint surfaces of dummy components except as specified", quote := "Surfaces of dummy components are not" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35] }
+
+noncomputable def c_s572_15 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.15»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.15», "a", some 0⟩, rules := [{ kind := .definition, who := "dummy", what := "component assemblies specified in drawing SA 103C 001", quote := "The dummy consists of the component assemblies" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.15», "b", some 1⟩, rules := [{ kind := .effect, who := "incorporated materials", what := "incorporated in this part by reference", quote := "are hereby incorporated in this part by reference." }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.15», "c", some 2⟩, rules := [{ kind := .procedure, who := "any person", what := "examine or obtain materials incorporated by reference at specified locations", quote := "The materials incorporated by reference are available" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.15», "d", some 3⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "adjacent segments must not have metallic element contact except under static conditions", quote := "there is no contact between metallic elements" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.15», "e", some 4⟩, rules := [{ kind := .duty, who := "dummy", what := "conform to this part before and after vehicle tests", refs := [⟨UsLaw.Cfr.T49.«s571.213», "", none⟩], quote := "conforms to this part in every respect" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.15», "f", some 5⟩, rules := [{ kind := .permission, who := "dummy manufacturers or others", what := "obtain patterns of cast and molded parts on loan basis", quote := "can be obtained on a loan basis" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s572_150 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.150»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.150», "a", some 0⟩, rules := [{ kind := .effect, who := "Director of the Federal Register", what := "incorporates specified materials by reference into subpart R", quote := "following materials are incorporated by reference" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.150», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.150», "a/1/i", some 2⟩, rules := [{ kind := .effect, who := "NHTSA", what := "incorporates by reference Drawing No. 921022-001", refs := [⟨UsLaw.Cfr.T49.«s572.151», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.152», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.154», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.155», "", none⟩], quote := "Drawing No. 921022-001, Head Assembly, incorporated" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.150», "a/1/ii", some 3⟩, rules := [{ kind := .effect, who := "NHTSA", what := "incorporates by reference Drawing No. 921022-041", refs := [⟨UsLaw.Cfr.T49.«s572.151», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.153», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.154», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.155», "", none⟩], quote := "Drawing No. 921022-041, Neck Assembly, incorporated" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.150», "a/1/iii", some 4⟩, rules := [{ kind := .effect, who := "NHTSA", what := "incorporates by reference Drawing No. TE-3200-160", refs := [⟨UsLaw.Cfr.T49.«s572.151», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.153», "", none⟩], quote := "Drawing No. TE-3200-160, Headform, incorporated" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.150», "a/1/iv", some 5⟩, rules := [{ kind := .effect, who := "NHTSA", what := "incorporates by reference Drawing No. 921022-060", refs := [⟨UsLaw.Cfr.T49.«s572.151», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.154», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.155», "", none⟩], quote := "Drawing No. 921022-060, Torso Assembly, incorporated" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.150», "a/1/v", some 6⟩, rules := [{ kind := .effect, who := "NHTSA", what := "incorporates by reference Drawing No. 921022-055", refs := [⟨UsLaw.Cfr.T49.«s572.151», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.155», "", none⟩], quote := "Drawing No. 921022-055, Leg Assembly, incorporated" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.150», "a/1/vi", some 7⟩, rules := [{ kind := .effect, who := "NHTSA", what := "incorporates by reference Drawing No. 921022-054", refs := [⟨UsLaw.Cfr.T49.«s572.151», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.155», "", none⟩], quote := "Drawing No. 921022-054, Arm Assembly, incorporated" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.150», "a/2", some 8⟩, rules := [{ kind := .effect, who := "NHTSA", what := "incorporates by reference PADI manual for CRABI-12 Alpha version", refs := [⟨UsLaw.Cfr.T49.«s572.155», "", none⟩], quote := "procedures manual entitled “Procedures for Assembly" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.150», "a/3", some 9⟩, rules := [{ kind := .effect, who := "NHTSA", what := "incorporates by reference SAE Recommended Practice J211/1 Rev. Mar95", refs := [⟨UsLaw.Cfr.T49.«s572.155», "", none⟩], quote := "SAE Recommended Practice J211/1, Rev." }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.150», "a/4", some 10⟩, rules := [{ kind := .effect, who := "NHTSA", what := "incorporates by reference SAE J1733 1994-12", refs := [⟨UsLaw.Cfr.T49.«s572.155», "", none⟩], quote := "SAE J1733 1994-12 “Sign Convention" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.150», "b", some 11⟩, rules := [{ kind := .other, who := "interested person", what := "inspect incorporated materials at NHTSA or NARA", quote := "Copies of the materials may be" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.150», "c", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.150», "c/1", some 13⟩, rules := [{ kind := .other, who := "interested person", what := "obtain drawing package and procedures manual from Reprographic Technologies", refs := [⟨UsLaw.Cfr.T49.«s572.150», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s572.150», "a/2", some 8⟩], quote := "available from Reprographic Technologies, 9000" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.150», "c/2", some 14⟩, rules := [{ kind := .other, who := "interested person", what := "obtain SAE materials from Society of Automotive Engineers, Inc.", refs := [⟨UsLaw.Cfr.T49.«s572.150», "a/3", some 9⟩, ⟨UsLaw.Cfr.T49.«s572.150», "a/4", some 10⟩], quote := "SAE materials referred to paragraphs (a)(3)" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s572_151 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.151»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.151», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.151», "a/1", some 1⟩, rules := [{ kind := .definition, who := "12-month-old-infant crash test dummy", what := "drawings and specifications in package 921022-000", refs := [⟨UsLaw.Cfr.T49.«s572.150», "a/1", some 1⟩], quote := "Technical drawings and specifications package 921022-000" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.151», "a/2", some 2⟩, rules := [{ kind := .definition, who := "12-month-old-infant crash test dummy", what := "PADI document materials", refs := [⟨UsLaw.Cfr.T49.«s572.150», "a/2", some 8⟩], quote := "Procedures for Assembly, Disassembly and Inspection document" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.151», "b", some 3⟩, rules := [{ kind := .definition, who := "dummy", what := "component assemblies set out in Table A", quote := "The dummy consists of the component assemblies" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.151», "c", some 4⟩, rules := [{ kind := .duty, who := "dummy manufacturer", what := "join adjacent segments preventing metallic contact except statically", quote := "Adjacent segments of the dummy are joined" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.151», "d", some 5⟩, rules := [{ kind := .duty, who := "crash test dummy user", what := "ensure dummy conforms to subpart before use", quote := "the dummy shall conform to this Subpart" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s572_152 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.152»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.152», "a", some 0⟩, rules := [{ kind := .definition, who := "head assembly", what := "assembly 921022-001, mount block SA572-80, and accelerometers SA572-S4", refs := [⟨UsLaw.Cfr.T49.«s572.150», "a/1/i", some 2⟩], quote := "The head assembly (refer to § 572.150(a)(1)(i))" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.152», "b/1", some 2⟩, rules := [{ kind := .duty, who := "head assembly", what := "meet acceleration limits in frontal drop test", cond := ["dropped 376.0 ±1.0 mm per paragraph (c)(3)(i)"], amt := "100 g to 120 g", refs := [⟨UsLaw.Cfr.T49.«s572.152», "c/3/i", some 8⟩], quote := "the peak resultant acceleration measured at the head" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.152», "b/2", some 3⟩, rules := [{ kind := .duty, who := "head assembly", what := "meet acceleration limits in rear drop test", cond := ["dropped 376.0 ±1.0 mm per paragraph (c)(3)(ii)"], amt := "55 g to 71 g", refs := [⟨UsLaw.Cfr.T49.«s572.152», "c/3/ii", some 9⟩], quote := "the peak resultant acceleration measured at the head" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.152», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.152», "c/1", some 5⟩, rules := [{ kind := .procedure, who := "tester", what := "soak head assembly at specified temperature and humidity", amt := "4 hours", quote := "Soak the head assembly in a controlled environment" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.152», "c/2", some 6⟩, rules := [{ kind := .procedure, who := "tester", what := "clean impact surfaces with solvent before testing", quote := "clean the impact surface of the head skin" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.152», "c/3/i", some 8⟩, rules := [{ kind := .procedure, who := "tester", what := "suspend head assembly for frontal impact test", amt := "376.0 ±1.0 mm", quote := "suspend the head assembly with its midsagittal plane" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.152», "c/3/ii", some 9⟩, rules := [{ kind := .procedure, who := "tester", what := "suspend head assembly for rear impact test", amt := "376.0 ±1.0 mm", quote := "suspend the head assembly with its midsagittal plane" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.152», "c/4", some 10⟩, rules := [{ kind := .procedure, who := "tester", what := "drop head assembly onto specified steel plate", amt := "50.8 mm thick", quote := "Drop the head assembly from the specified height" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.152», "c/5", some 11⟩, rules := [{ kind := .procedure, who := "tester", what := "wait at least 2 hours between successive tests", exc := ["impacts on opposite side of head"], amt := "2 hours", refs := [⟨UsLaw.Cfr.T49.«s572.155», "m", some 27⟩], quote := "Allow at least 2 hours between successive tests" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s572_153 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.153»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.153», "a", some 0⟩, rules := [{ kind := .definition, who := "neck and headform assembly", what := "parts shown in CRABI neck test assembly TE-3200-100", refs := [⟨UsLaw.Cfr.T49.«s572.150», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T49.«s572.150», "a/1/iii", some 4⟩], quote := "The neck and headform assembly (refer to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.153», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.153», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "neck and headform assembly", what := "rotate 75 to 86 degrees and meet moment limits", amt := "36 N-m to 45 N-m", refs := [⟨UsLaw.Cfr.T49.«s572.153», "b", some 1⟩], quote := "Plane D referenced in Figure R3 of this" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.153», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "neck and headform assembly", what := "decay positive moment to 5 N-m between 60-80 ms", amt := "60 ms to 80 ms", quote := "positive moment about the occipital condyles shall decay" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.153», "b/1/iii", some 5⟩, rules := [{ kind := .effect, who := "Moment (N-m)", what := "My − (0.005842m) × (Fx)", quote := "Moment (N-m) = My − (0.005842m) × (Fx)" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.153», "b/2/i", some 7⟩, rules := [{ kind := .duty, who := "neck and headform assembly", what := "rotate 80 to 92 degrees and meet negative moment", amt := "-23 N-m to -12 N-m", refs := [⟨UsLaw.Cfr.T49.«s572.153», "b", some 1⟩], quote := "Plane D referenced in Figure R4 of this" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.153», "b/2/ii", some 8⟩, rules := [{ kind := .duty, who := "neck and headform assembly", what := "decay negative moment to -5 Nm between 76-90 ms", amt := "76 ms to 90 ms", quote := "negative moment about the occipital condyles shall decay" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.153», "b/2/iii", some 9⟩, rules := [{ kind := .effect, who := "Moment (N-m)", what := "My − (0.005842m) × (Fx)", quote := "Moment (N-m) = My − (0.005842m) × (Fx)" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.153», "c/1", some 11⟩, rules := [{ kind := .procedure, who := "tester", what := "soak neck assembly under specified temperature and humidity", amt := "4 hours", quote := "Soak the neck assembly in a controlled environment" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.153», "c/2", some 12⟩, rules := [{ kind := .procedure, who := "tester", what := "torque jam nut to 0.2 to 0.3 Nm", amt := "0.2 to 0.3 Nm", quote := "Torque the jam nut (drawing 9001336) on" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.153», "c/3", some 13⟩, rules := [{ kind := .procedure, who := "tester", what := "mount assembly on pendulum aligning midsagittal plane with motion", refs := [⟨UsLaw.Cfr.T49.«s572.153», "b", some 1⟩], quote := "Mount the neck-headform assembly, defined in paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.153», "c/3/i", some 14⟩, rules := [{ kind := .definition, who := "zero moment and rotation data channels", what := "state when neck and pendulum centerlines are parallel", quote := "moment and rotation data channels are defined to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.153», "c/3/ii", some 15⟩, rules := [{ kind := .procedure, who := "tester", what := "conduct test without inducing neck torsion", quote := "test shall be conducted without inducing any torsion" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.153», "c/4", some 16⟩, rules := [{ kind := .procedure, who := "tester", what := "release pendulum to achieve specified impact velocity", amt := "5.2 ±0.1 m/s", quote := "Release the pendulum and allow it to fall" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.153», "c/4/i", some 17⟩, rules := [{ kind := .definition, who := "Time-zero", what := "time of initial contact between striker plate and honeycomb", quote := "Time-zero is defined as the time of initial" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.153», "c/4/ii", some 18⟩, rules := [{ kind := .procedure, who := "tester", what := "stop pendulum with pulse meeting Table B velocity changes", quote := "Stop the pendulum from the initial velocity with" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
+
+noncomputable def c_s572_154 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.154»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.154», "a", some 0⟩, rules := [{ kind := .definition, who := "thorax", what := "part of torso assembly in drawing 921022-060", refs := [⟨UsLaw.Cfr.T49.«s572.150», "a/1/iv", some 5⟩], quote := "thorax consists of the part of the torso" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.154», "b", some 1⟩, rules := [{ kind := .duty, who := "thorax", what := "exhibit peak force between 1514 N and 1796 N", cond := ["completely assembled dummy impacted per paragraph (c)"], amt := "1514 N to 1796 N", refs := [⟨UsLaw.Cfr.T49.«s572.154», "c", some 2⟩, ⟨UsLaw.Cfr.T49.«s572.155», "a", some 0⟩], quote := "peak force, measured by the impact probe in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.154», "c/1", some 3⟩, rules := [{ kind := .procedure, who := "tester", what := "soak dummy at specified temperature and humidity", amt := "4 hours", quote := "Soak the dummy in a controlled environment at" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.154», "c/2", some 4⟩, rules := [{ kind := .duty, who := "tester", what := "clothe test dummy in specified sweat shirt and pants", amt := "0.25 kg max", quote := "test dummy is clothed in a cotton-polyester" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.154», "c/3", some 5⟩, rules := [{ kind := .procedure, who := "tester", what := "seat and orient dummy on level seating surface", quote := "Seat and orient the dummy on a level" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.154», "c/4", some 6⟩, rules := [{ kind := .procedure, who := "tester", what := "establish impact point at chest midsagittal plane", amt := "196 ±2.5 mm", quote := "Establish the impact point at the chest midsagittal" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.154», "c/5", some 7⟩, rules := [{ kind := .procedure, who := "tester", what := "impact thorax with probe aligned within 2 degrees horizontal", quote := "Impact the thorax with the test probe so" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.154», "c/6", some 8⟩, rules := [{ kind := .procedure, who := "tester", what := "guide probe to prevent significant lateral vertical rotational movement", quote := "Guide the test probe during impact so that" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.154», "c/7", some 9⟩, rules := [{ kind := .prohibition, who := "tester", what := "allow probe attachments to contact dummy during test", quote := "No suspension hardware, suspension cables, or any other" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s572_155 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.155»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.155», "a", some 0⟩, rules := [{ kind := .duty, who := "tester", what := "use test probe conforming to specified physical dimensions", amt := "2.86 ±0.02 kg", refs := [⟨UsLaw.Cfr.T49.«s572.154», "c/7", some 9⟩, ⟨UsLaw.Cfr.T49.«s572.151», "", none⟩], quote := "test probe for thoracic impacts, except for attachments" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.155», "b", some 1⟩, rules := [{ kind := .duty, who := "tester", what := "use head accelerometers specified in drawing SA572-S4", quote := "Head accelerometers shall have the dimensions, response" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.155», "c", some 2⟩, rules := [{ kind := .duty, who := "tester", what := "mount neck transducer specified in drawing SA572-S23", quote := "neck force-moment transducer shall have the dimensions" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.155», "d", some 3⟩, rules := [{ kind := .permission, who := "tester", what := "mount optional shoulder force transducers in torso assembly", quote := "allowed to be mounted as optional instrumentation in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.155», "e", some 4⟩, rules := [{ kind := .duty, who := "tester", what := "mount triaxial thorax accelerometers specified in drawing SA572-S4", quote := "thorax accelerometers shall have the dimensions, response" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.155», "f", some 5⟩, rules := [{ kind := .permission, who := "tester", what := "mount optional lumbar spine and lower neck transducer", quote := "allowed to be mounted as optional instrumentation in the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.155», "g", some 6⟩, rules := [{ kind := .permission, who := "tester", what := "mount optional triaxial pelvis accelerometers in pelvis", quote := "allowed to be mounted as optional instrumentation in the pelvis" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.155», "h", some 7⟩, rules := [{ kind := .permission, who := "tester", what := "mount optional pubic force transducer in torso assembly", quote := "allowed to be mounted as optional instrumentation in place" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.155», "i", some 8⟩, rules := [{ kind := .duty, who := "tester", what := "record sensor outputs in channels conforming to SAE J211/1", refs := [⟨UsLaw.Cfr.T49.«s572.150», "a/3", some 9⟩], quote := "outputs of acceleration and force-sensing devices installed" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.155», "i/1", some 9⟩, rules := [{ kind := .effect, who := "Head and headform acceleration", what := "channel Class 1000", quote := "Head and headform acceleration—Class 1000." }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.155», "i/2", some 10⟩, rules := [{ kind := .effect, who := "Neck forces", what := "channel Class 1000", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.155», "i/2/i", some 11⟩, rules := [{ kind := .effect, who := "Neck moments", what := "channel Class 600", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.155», "i/2/ii", some 12⟩, rules := [{ kind := .effect, who := "Thorax spine and pendulum accelerations", what := "channel Class 180", quote := "Spine and pendulum accelerations—Class 180;" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.155», "i/3/i", some 16⟩, rules := [{ kind := .effect, who := "Thorax shoulder forces", what := "channel Class 600", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.155», "i/3/ii", some 17⟩, rules := [{ kind := .effect, who := "Sensing device mountings", what := "no resonance frequency within 3 times channel class range", refs := [⟨UsLaw.Cfr.T49.«s572.150», "a/4", some 10⟩], quote := "mountings for sensing devices shall have no resonance" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.155», "l", some 26⟩, rules := [{ kind := .duty, who := "tester", what := "set limb joints at 1 g barely restraining limb", amt := "1 g to 2 g", quote := "Limb joints shall be set at l g" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.155», "m", some 27⟩, rules := [{ kind := .duty, who := "tester", what := "separate tests of same component by at least 30 minutes", exc := ["otherwise noted"], amt := "30 minutes", refs := [⟨UsLaw.Cfr.T49.«s572.150», "", none⟩], quote := "Performance tests of the same component, segment, assembly" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 16, some 17, some 26, some 27] }
+
+noncomputable def c_s572_16 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.16»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.16», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.16», "a/1", some 1⟩, rules := [{ kind := .definition, who := "head", what := "assembly SA 103C 010 conforming to drawing SA 103C 002(B), sheet 8", quote := "Each item specified on drawing SA 103C 002(B)" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.16», "a/2", some 2⟩, rules := [{ kind := .definition, who := "head", what := "assembly SA 103C 010 conforming to drawing SA 103C 002, sheet 8", quote := "Each item specified on drawing SA 103C 002, sheet 8." }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.16», "b", some 3⟩, rules := [{ kind := .duty, who := "head", what := "have peak resultant acceleration between 95g and 118g", cond := ["head is impacted by specified test probe at 7 fps"], amt := "95g to 118g", refs := [⟨UsLaw.Cfr.T49.«s572.21», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s572.21», "b", some 5⟩], quote := "peak resultant acceleration measured at the location" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.16», "b/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.16», "b/1/i", some 5⟩, rules := [{ kind := .duty, who := "head", what := "have unimodal curve at or above 50g for 1.3 to 2.0 milliseconds", cond := ["head assembly specified in paragraph (a)(1) tested"], amt := "1.3 ms to 2.0 ms", refs := [⟨UsLaw.Cfr.T49.«s572.16», "a/1", some 1⟩], quote := "not less than 1.3 milliseconds and" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.16», "b/1/ii", some 6⟩, rules := [{ kind := .duty, who := "head", what := "have unimodal curve at or above 50g for 2.0 to 3.0 milliseconds", cond := ["head assembly specified in paragraph (a)(2) tested"], amt := "2.0 ms to 3.0 ms", refs := [⟨UsLaw.Cfr.T49.«s572.16», "a/2", some 2⟩], quote := "not less than 2.0 milliseconds and" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.16», "b/2", some 7⟩, rules := [{ kind := .duty, who := "head", what := "exhibit lateral acceleration vector not exceeding 7g", amt := "7g", quote := "The lateral acceleration vector does not exceed" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.16», "c/1", some 9⟩, rules := [{ kind := .procedure, who := "tester", what := "seat and orient dummy and adjust limb joints", refs := [⟨UsLaw.Cfr.T49.«s572.21», "h", some 32⟩], quote := "Seat the dummy on a seating surface" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.16», "c/2", some 10⟩, rules := [{ kind := .procedure, who := "tester", what := "adjust test probe centerline to specified forehead point and alignment", quote := "Adjust the test probe so that its" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.16», "c/3", some 11⟩, rules := [{ kind := .procedure, who := "tester", what := "adjust dummy forehead surface area adjacent to probe centerline vertical", quote := "Adjust the dummy so that the surface" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.16», "c/4", some 12⟩, rules := [{ kind := .procedure, who := "tester", what := "impact head with probe centerline within 2 degrees horizontal midsagittal", quote := "Impact the head with the test probe" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.16», "c/5", some 13⟩, rules := [{ kind := .procedure, who := "tester", what := "guide probe during impact with no significant lateral vertical rotational movement", quote := "Guide the probe during impact so that" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.16», "c/6", some 14⟩, rules := [{ kind := .duty, who := "tester", what := "allow at least 20 minutes between successive head tests", amt := "20 minutes", quote := "Allow a time period of at least" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s572_160 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.160»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.160», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.160», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Director of the Federal Register", what := "incorporate package \"Parts List and Drawings\" dated June 2009", refs := [⟨UsLaw.Cfr.T49.«s572.161», "", none⟩], quote := "drawings and specifications package entitled, “Parts List" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.160», "a/1/i", some 2⟩, rules := [{ kind := .effect, who := "Director of the Federal Register", what := "incorporate Drawing No. 167-0000 Complete Assembly by reference", refs := [⟨UsLaw.Cfr.T49.«s572.161», "", none⟩], quote := "Drawing No. 167-0000, Complete Assembly, incorporated" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.160», "a/1/ii", some 3⟩, rules := [{ kind := .effect, who := "Director of the Federal Register", what := "incorporate Drawing No. 167-2000 Upper Torso Assembly", refs := [⟨UsLaw.Cfr.T49.«s572.161», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.164», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.165», "", none⟩], quote := "Drawing No. 167-2000, Upper Torso Assembly" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.160», "a/1/iii", some 4⟩, rules := [{ kind := .effect, who := "Director of the Federal Register", what := "incorporate Drawing No. 167-2020 Revision A Spine Box Weight", refs := [⟨UsLaw.Cfr.T49.«s572.161», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.164», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.165», "", none⟩], quote := "Drawing No. 167-2020, Revision A, Spine Box" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.160», "a/1/iv", some 5⟩, rules := [{ kind := .effect, who := "Director of the Federal Register", what := "incorporate Drawing No. 167-3000 Lower Torso Assembly", refs := [⟨UsLaw.Cfr.T49.«s572.161», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.165», "", none⟩], quote := "Drawing No. 167-3000, Lower Torso Assembly" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.160», "a/1/v", some 6⟩, rules := [{ kind := .effect, who := "Director of the Federal Register", what := "incorporate Drawing No. 167-3010 Revision A Lumbar Weight Base", refs := [⟨UsLaw.Cfr.T49.«s572.161», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.165», "", none⟩], quote := "Drawing No. 167-3010, Revision A, Lumbar Weight" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.160», "a/1/vi", some 7⟩, rules := [{ kind := .effect, who := "Director of the Federal Register", what := "incorporate Hybrid III Weighted Six-Year-Old Child Parts/Drawing List", refs := [⟨UsLaw.Cfr.T49.«s572.161», "", none⟩], quote := "Hybrid III Weighted Six-Year-Old Child Parts/Drawing List" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.160», "a/2", some 8⟩, rules := [{ kind := .effect, who := "Director of the Federal Register", what := "incorporate PADI manual revised June 2009 by reference", refs := [⟨UsLaw.Cfr.T49.«s572.161», "", none⟩], quote := "procedures manual entitled, “Procedures for Assembly, Disassembly" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.160», "a/3", some 9⟩, rules := [{ kind := .effect, who := "Director of the Federal Register", what := "approve incorporations by reference per 5 U.S.C. 552(a)", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "Director of the Federal Register approved the materials" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.160», "b", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.160», "b/1", some 11⟩, rules := [{ kind := .procedure, who := "public", what := "inspect or obtain incorporated drawings from docket center or vendor", refs := [⟨UsLaw.Cfr.T49.«s572.160», "a/1", some 1⟩], quote := "Drawings and Specifications for the Hybrid III Six-Year-Old" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.160», "b/2", some 12⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s572_161 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.161»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.161», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.161», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Hybrid III Six-Year-Old Weighted Child Test Dummy", what := "parts list and drawings package dated June 2009", refs := [⟨UsLaw.Cfr.T49.«s572.160», "", none⟩], quote := "“Parts List and Drawings, Part 572 Subpart" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.161», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Hybrid III Six-Year-Old Weighted Child Test Dummy", what := "head, neck, arm, and leg assemblies of subpart N", quote := "head, neck, arm, and leg assemblies specified" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.161», "a/3", some 3⟩, rules := [{ kind := .definition, who := "Hybrid III Six-Year-Old Weighted Child Test Dummy", what := "PADI manual revised June 2009 and assemblies", refs := [⟨UsLaw.Cfr.T49.«s572.160», "", none⟩], quote := "“Procedures for Assembly, Disassembly, And Inspection" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.161», "b", some 4⟩, rules := [{ kind := .duty, who := "dummy manufacturer", what := "join adjacent segments without metallic contact except statically", quote := "Adjacent segments are joined in a manner such" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.161», "c", some 5⟩, rules := [{ kind := .duty, who := "dummy user", what := "ensure dummy conforms to subparts before test use", refs := [⟨UsLaw.Cfr.T49.«s571.208», "", none⟩, ⟨UsLaw.Cfr.T49.«s571.213», "", none⟩], quote := "dummy must conform to Subpart S in every" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s572_162 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.162»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.162», "", none⟩, rules := [{ kind := .procedure, who := "tester", what := "assemble and test head assembly per 49 CFR 572.122", refs := [⟨UsLaw.Cfr.T49.«s572.122», "", none⟩], quote := "head assembly is assembled and tested as specified" }] }],
+    worded := [none] }
+
+noncomputable def c_s572_163 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.163»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.163», "", none⟩, rules := [{ kind := .procedure, who := "tester", what := "assemble and test neck assembly per 49 CFR 572.123", refs := [⟨UsLaw.Cfr.T49.«s572.123», "", none⟩], quote := "neck assembly is assembled and tested as specified" }] }],
+    worded := [none] }
+
+noncomputable def c_s572_164 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.164»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.164», "a", some 0⟩, rules := [{ kind := .definition, who := "thorax", what := "torso assembly shown in drawing 167-2000", refs := [⟨UsLaw.Cfr.T49.«s572.160», "", none⟩], quote := "thorax consists of the part of the torso" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.164», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.164», "b/1", some 2⟩, rules := [{ kind := .duty, who := "thorax", what := "meet sternum displacement and peak force corridors", cond := ["impacted by test probe per 49 CFR 572.124(c)"], amt := "38.0 mm to 46.0 mm", refs := [⟨UsLaw.Cfr.T49.«s572.164», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s572.127», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s572.124», "c", some 4⟩, ⟨UsLaw.Cfr.T49.«s572.124», "b/1", some 2⟩, ⟨UsLaw.Cfr.T49.«s572.127», "", none⟩], quote := "maximum sternum displacement relative to the spine" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.164», "b/2", some 3⟩, rules := [{ kind := .duty, who := "thorax", what := "ribcage internal hysteresis must be 65 to 85 percent", amt := "65% to 85%", refs := [⟨UsLaw.Cfr.T49.«s572.164», "b/1", some 2⟩], quote := "internal hysteresis of the ribcage in each impact" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.164», "c", some 4⟩, rules := [{ kind := .procedure, who := "tester", what := "test thorax assembly as specified in 49 CFR 572.124(c)", refs := [⟨UsLaw.Cfr.T49.«s572.124», "c", some 4⟩], quote := "thorax assembly is tested as specified in 49" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s572_165 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.165»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.165», "a", some 0⟩, rules := [{ kind := .purpose, who := "tester", what := "determine stiffness effects on articulation resistance between torso assemblies", refs := [⟨UsLaw.Cfr.T49.«s572.125», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s572.160», "", none⟩], quote := "test objective is to determine the stiffness effects" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.165», "b/1", some 2⟩, rules := [{ kind := .duty, who := "lumbar spine-abdomen assembly", what := "flex to 45 ±0.5 degrees at 88.6 N ±25 N force", cond := ["subjected to force per 49 CFR 572.125(c)"], amt := "88.6 N ±25 N", refs := [⟨UsLaw.Cfr.T49.«s572.125», "c", some 4⟩], quote := "lumbar spine-abdomen assembly must flex by an amount" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.165», "b/2", some 3⟩, rules := [{ kind := .duty, who := "torso assembly", what := "return to within 9 degrees of initial position", amt := "9 degrees", quote := "torso assembly must return to within 9 degrees" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.165», "c", some 4⟩, rules := [{ kind := .procedure, who := "tester", what := "test torso assemblies per 572.125(c) with orientation limit", amt := "32 degrees max", refs := [⟨UsLaw.Cfr.T49.«s572.125», "c", some 4⟩], quote := "initial torso orientation angle may not exceed 32" }] }],
+    worded := [some 0, some 2, some 3, some 4] }
+
+noncomputable def c_s572_166 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.166»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.166», "", none⟩, rules := [{ kind := .procedure, who := "tester", what := "assemble and test knee assembly per 49 CFR 572.126", refs := [⟨UsLaw.Cfr.T49.«s572.126», "", none⟩], quote := "knee assembly is assembled and tested as specified" }] }],
+    worded := [none] }
+
+noncomputable def c_s572_167 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.167»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.167», "", none⟩, rules := [{ kind := .procedure, who := "tester", what := "follow test conditions and instrumentation in 49 CFR 572.127", refs := [⟨UsLaw.Cfr.T49.«s572.127», "", none⟩], quote := "test conditions and instrumentation are as specified in" }] }],
+    worded := [none] }
+
+noncomputable def c_s572_17 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.17»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.17», "a/1", some 1⟩, rules := [{ kind := .definition, who := "neck", what := "assembly SA 103C 020 conforming to drawing SA 103C 002(B), sheet 9", refs := [⟨UsLaw.Cfr.T49.«s572.16», "a/1", some 1⟩], quote := "consists of the assembly designated as SA 103C 020" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.17», "a/2", some 2⟩, rules := [{ kind := .definition, who := "neck", what := "assembly SA 103C 020 conforming to drawing SA 103C 002, sheet 9", refs := [⟨UsLaw.Cfr.T49.«s572.16», "a/2", some 2⟩], quote := "consists of the assembly designated as SA 103C 020" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.17», "b", some 3⟩, rules := [{ kind := .duty, who := "head-neck assembly", what := "rotate specified degrees and chordal displacements, acceleration not exceeding 30g", cond := ["tested in accordance with paragraph (c)"], refs := [⟨UsLaw.Cfr.T49.«s572.17», "c", some 4⟩, ⟨UsLaw.Cfr.T49.«s572.21», "b", some 5⟩], quote := "the head shall rotate in reference to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.17», "c/1", some 5⟩, rules := [{ kind := .procedure, who := "tester", what := "mount head and neck on rigid pendulum", quote := "Mount the head and neck on a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.17», "c/2", some 6⟩, rules := [{ kind := .procedure, who := "tester", what := "release pendulum to achieve 17.00 ±1.0 fps velocity at impact", amt := "17.00 ±1.0 fps", quote := "Release the pendulum and allow it to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.17», "c/3", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.17», "c/3/i", some 8⟩, rules := [{ kind := .procedure, who := "tester", what := "establish 5g and 20g levels on a-t curve", quote := "Establish 5g and 20g levels on" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.17», "c/3/ii", some 9⟩, rules := [{ kind := .procedure, who := "tester", what := "establish t1, t2, t3, and t4 on a-t curve crossings", quote := "Establish t1 at the point where the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.17», "c/3/iii", some 10⟩, rules := [{ kind := .duty, who := "pendulum deceleration", what := "have t2 minus t1 not exceeding 4 milliseconds", amt := "4 milliseconds", quote := "t2-t1, shall be not more than" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.17», "c/3/iv", some 11⟩, rules := [{ kind := .duty, who := "pendulum deceleration", what := "have t3 minus t2 between 18 and 21 milliseconds", amt := "18 to 21 milliseconds", quote := "t3-t2, shall be not less than" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.17», "c/3/v", some 12⟩, rules := [{ kind := .duty, who := "pendulum deceleration", what := "have t4 minus t3 not exceeding 5 milliseconds", amt := "5 milliseconds", quote := "t4-t3, shall be not more than" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.17», "c/3/vi", some 13⟩, rules := [{ kind := .duty, who := "pendulum deceleration", what := "maintain average deceleration between t2 and t3 from 20g to 34g", amt := "20g to 34g", quote := "average deceleration between t2 and t3 shall" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.17», "c/4", some 14⟩, rules := [{ kind := .duty, who := "tester", what := "allow neck to flex without contact other than pendulum arm", quote := "Allow the neck to flex without contact" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.17», "c/5", some 15⟩, rules := [{ kind := .duty, who := "tester", what := "allow at least 1 hour between successive head and neck tests", amt := "1 hour", quote := "Allow a time period of at least" }] }],
+    worded := [some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s572_170 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.170»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.170», "a", some 0⟩, rules := [{ kind := .procedure, who := "NHTSA", what := "publish notice of change in Federal Register", cond := ["enforcing edition other than specified"], quote := "NHTSA must publish notice of change" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.170», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.170», "b/1", some 2⟩, rules := [{ kind := .effect, who := "Parts/Drawing List, Part 572 Subpart T", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T49.«s572.171», "", none⟩], quote := "IBR approved for § 572.171." }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.170», "b/2", some 3⟩, rules := [{ kind := .effect, who := "Parts List and Drawings package", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T49.«s572.171», "", none⟩], quote := "IBR approved for § 572.171, including:" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.170», "b/2/i", some 4⟩, rules := [{ kind := .effect, who := "Drawing No. 420-0000", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T49.«s572.171», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.172», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.173», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.174», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.176», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.177», "", none⟩], quote := "IBR approved for §§ 572.171, 572.172," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.170», "b/2/ii", some 5⟩, rules := [{ kind := .effect, who := "Drawing No. 420-1000", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T49.«s572.171», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.172», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.173», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.177», "", none⟩], quote := "IBR approved for § 572.171, § 572.172," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.170», "b/2/iii", some 6⟩, rules := [{ kind := .effect, who := "Drawing No. 420-2000", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T49.«s572.171», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.173», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.177», "", none⟩], quote := "IBR approved for §§ 572.171, 572.173," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.170», "b/2/iv", some 7⟩, rules := [{ kind := .effect, who := "Drawing No. 420-3000", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T49.«s572.171», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.174», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.175», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.177», "", none⟩], quote := "IBR approved for §§ 572.171, 572.174," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.170», "b/2/v", some 8⟩, rules := [{ kind := .effect, who := "Drawing No. 420-4000", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T49.«s572.171», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.174», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.175», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.177», "", none⟩], quote := "IBR approved for §§ 572.171, 572.174," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.170», "b/2/vi", some 9⟩, rules := [{ kind := .effect, who := "Drawing No. 420-5000-1", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T49.«s572.171», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.176», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.177», "", none⟩], quote := "IBR approved for §§ 572.171, 572.176," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.170», "b/2/vii", some 10⟩, rules := [{ kind := .effect, who := "Drawing No. 420-5000-2", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T49.«s572.171», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.176», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.177», "", none⟩], quote := "IBR approved for §§ 572.171, 572.176," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.170», "b/2/viii", some 11⟩, rules := [{ kind := .effect, who := "Drawing No. 420-7000-1", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T49.«s572.171», "", none⟩], quote := "IBR approved for § 572.171," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.170», "b/2/ix", some 12⟩, rules := [{ kind := .effect, who := "Drawing No. 420-7000-2", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T49.«s572.171», "", none⟩], quote := "IBR approved for § 572.171." }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.170», "b/3", some 13⟩, rules := [{ kind := .effect, who := "PADI procedures manual", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T49.«s572.171», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.177», "", none⟩], quote := "IBR approved for §§ 572.171 and 572.177." }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.170», "c", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.170», "c/1", some 15⟩, rules := [{ kind := .effect, who := "SAE Recommended Practice J211/1", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T49.«s572.177», "", none⟩], quote := "IBR approved for § 572.177." }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.170», "c/2", some 16⟩, rules := [{ kind := .effect, who := "SAE Information Report J1733", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T49.«s572.177», "", none⟩], quote := "IBR approved for § 572.177." }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
 
-noncomputable def c_s1018_21 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1018.21»,
+noncomputable def c_s572_171 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.171»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.21», "a", some 0⟩, rules := [{ kind := .duty, who := "Board", what := "make reasonable telephone efforts to determine intentions", cond := ["debtor not responded to written demands"], quote := "Board shall make reasonable efforts by" },
-        { kind := .permission, who := "Board", what := "telephone debtor residence between 8am and 9pm", cond := ["debtor unreachable at employment"], quote := "Board may telephone the debtor at" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.21», "b", some 1⟩, rules := [{ kind := .permission, who := "Board", what := "investigate or visit employment to locate debtor", quote := "Board may undertake an investigation to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.21», "c", some 2⟩, rules := [{ kind := .power, who := "Board", what := "obtain consumer credit information from private firms", refs := [⟨UsLaw.Usc.T15.«s1681f», "", none⟩], quote := "Board under 15 U.S.C. 1681(f)" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s1018_22 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1018.22»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.22», "a", some 0⟩, rules := [{ kind := .permission, who := "Board", what := "seek interview with debtor at Board offices", refs := [⟨UsLaw.Cfr.T49.«s1018.22», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s1018.22», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s1018.22», "a/3", some 3⟩], quote := "Board may seek an interview with" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.22», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.22», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.22», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.22», "b", some 4⟩, rules := [{ kind := .duty, who := "Board", what := "grant interview upon debtor's request", quote := "Board shall grant an interview with" },
-        { kind := .prohibition, who := "Board", what := "reimburse debtor's interview expenses", quote := "Board will not reimburse a debtor's" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s572.171», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.171», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Hybrid III 10-year-old Child Test Dummy", what := "parts in Parts/Drawing List, Part 572 Subpart T", refs := [⟨UsLaw.Cfr.T49.«s572.170», "", none⟩], quote := "defined by drawings and specifications containing" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.171», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Hybrid III 10-year-old Child Test Dummy", what := "drawings and specifications in Parts List and Drawings", refs := [⟨UsLaw.Cfr.T49.«s572.170», "", none⟩], quote := "defined by drawings and specifications containing" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.171», "a/3", some 3⟩, rules := [{ kind := .definition, who := "Hybrid III 10-year-old Child Test Dummy", what := "defined by PADI procedures manual and assemblies listed in Table A", refs := [⟨UsLaw.Cfr.T49.«s572.170», "", none⟩], quote := "defined by drawings and specifications containing" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.171», "b", some 4⟩, rules := [{ kind := .duty, who := "test dummy", what := "conform to this Subpart in every respect before use", when := "before use in any test", quote := "conforms to this Subpart in every respect" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s1018_23 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1018.23»,
+noncomputable def c_s572_172 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.172»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.23», "a", some 0⟩, rules := [{ kind := .power, who := "Board", what := "report 90-day delinquent debt to reporting agency", cond := ["conditions of paragraph met"], refs := [⟨UsLaw.Cfr.T49.«s1018.30», "", none⟩, ⟨UsLaw.Cfr.T49.«s1018.23», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s1018.23», "a/2", some 4⟩, ⟨UsLaw.Cfr.T49.«s1018.23», "a/3", some 9⟩, ⟨UsLaw.Cfr.T49.«s1018.23», "a/4", some 10⟩, ⟨UsLaw.Cfr.T49.«s1018.23», "a/5", some 11⟩], quote := "Board may report a debt that" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.23», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.23», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.23», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.23», "a/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.23», "a/2/i", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.23», "a/2/ii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.23», "a/2/iii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.23», "a/2/iv", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.23», "a/3", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.23», "a/4", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.23», "a/5", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.23», "b", some 12⟩, rules := [{ kind := .duty, who := "Board", what := "disclose changes, verify info, and obtain assurances", cond := ["substantial change in condition or amount"], refs := [⟨UsLaw.Cfr.T49.«s1018.23», "b/1", some 13⟩, ⟨UsLaw.Cfr.T49.«s1018.23», "b/2", some 14⟩, ⟨UsLaw.Cfr.T49.«s1018.23», "b/3", some 15⟩], quote := "Board shall:" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.23», "b/1", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.23», "b/2", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.23», "b/3", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.23», "c", some 16⟩, rules := [{ kind := .effect, who := "disclosed information", what := "limited to identifying, debt, and activity info", refs := [⟨UsLaw.Cfr.T49.«s1018.23», "c/1", some 17⟩, ⟨UsLaw.Cfr.T49.«s1018.23», "c/2", some 18⟩, ⟨UsLaw.Cfr.T49.«s1018.23», "c/3", some 19⟩], quote := "information the Board discloses to the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.23», "c/1", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.23», "c/2", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.23», "c/3", some 19⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s1018_24 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1018.24»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.24», "", none⟩, rules := [{ kind := .duty, who := "Board", what := "contact employing agency to arrange payment", cond := ["debtor federal employee", "salary offset unavailable"], refs := [⟨UsLaw.Usc.T5.«s5514», "", none⟩], quote := "Board shall contact the employing agency" }] }],
-    worded := [none] }
-
-noncomputable def c_s1018_25 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1018.25»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.25», "a", some 0⟩, rules := [{ kind := .duty, who := "Board", what := "freeze account past due over 90 days", quote := "Board will freeze the account until" },
-        { kind := .duty, who := "Board", what := "notify account holder account is frozen", quote := "Board will notify the account holder" },
-        { kind := .power, who := "Board", what := "refuse to maintain repeatedly delinquent account", quote := "Board reserves the right to refuse" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.25», "b", some 1⟩, rules := [{ kind := .power, who := "Board", what := "suspend or prohibit tariff filing privileges", cond := ["failure to satisfy tariff fee claims"], quote := "Board may suspend or prohibit a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.25», "c", some 2⟩, rules := [{ kind := .power, who := "Board", what := "suspend or revoke certificates, permits, or licenses", cond := ["inexcusable or repeated failure to pay"], quote := "Board may suspend or revoke any" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.25», "d", some 3⟩, rules := [{ kind := .duty, who := "Board", what := "issue order to show cause before suspension", quote := "Board shall issue to the account" },
-        { kind := .duty, who := "Board", what := "allow debtor up to 30 days payment", amt := "<= 30 days", quote := "Board shall allow the debtor no" },
-        { kind := .power, who := "Board", what := "suspend or revoke privileges upon willful noncompliance", when := "at end of show-cause period", quote := "Board may suspend or revoke any" },
-        { kind := .duty, who := "debtor", what := "reapply, pay fees, and pay debts", when := "privileges revoked under this part", quote := "new application with appropriate fees must" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.25», "e", some 4⟩, rules := [{ kind := .power, who := "Board", what := "impose other sanctions permitted by law", quote := "Board may impose other sanctions, where" },
-        { kind := .duty, who := "Board", what := "provide notice and hearing prior to sanctions", when := "before imposing other sanctions", quote := "Board will provide notice and a" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s1018_26 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1018.26»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.26», "a", some 0⟩, rules := [{ kind := .duty, who := "debtor", what := "explain dispute within 30 days of demand", when := "within 30 days of mailing", quote := "debtor who disputes a debt shall" },
-        { kind := .permission, who := "debtor", what := "submit supporting evidence with explanation", quote := "debtor may support the explanation by" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.26», "b", some 1⟩, rules := [{ kind := .power, who := "Board", what := "extend interest waiver period pending determination", refs := [⟨UsLaw.Cfr.T49.«s1018.30», "j", some 9⟩], quote := "Board may extend the interest waiver" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.26», "c", some 2⟩, rules := [{ kind := .power, who := "Board", what := "investigate dispute and arrange conference", quote := "Board may investigate the facts involved" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s1018_27 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1018.27»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.27», "", none⟩, rules := [{ kind := .power, who := "Board", what := "contract for collection services for delinquent debts", quote := "Board may contract for collection services" },
-        { kind := .duty, who := "Board", what := "contract in accordance with 4 CFR 102.6", cond := ["appropriate"], quote := "Board shall contract in accordance with" }] }],
-    worded := [none] }
-
-noncomputable def c_s1018_28 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1018.28»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.28», "a", some 0⟩, rules := [{ kind := .power, who := "Board", what := "undertake collection by offset on liquidated claims", refs := [⟨UsLaw.Cfr.T31.«s901.2», "", none⟩, ⟨UsLaw.Cfr.T31.«s901.3», "", none⟩, ⟨UsLaw.Usc.T5.«s5514», "", none⟩], quote := "Board may administratively undertake collection" },
-        { kind := .prohibition, who := "Board", what := "initiate offset over 10 years after accrual", exc := ["material facts not reasonably known"], quote := "Board may not initiate administrative offset" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.28», "b", some 1⟩, rules := [{ kind := .effect, who := "offset against retirement funds", what := "made pursuant to 31 CFR 901.3(e) and (d)", refs := [⟨UsLaw.Cfr.T31.«s901.3», "e", some 44⟩, ⟨UsLaw.Cfr.T49.«s1018.28», "d", some 3⟩], quote := "Collection by administrative offset of amounts" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.28», "c", some 2⟩, rules := [{ kind := .effect, who := "salary offset", what := "governed by 5 U.S.C. 5514", refs := [⟨UsLaw.Usc.T5.«s5514», "", none⟩], quote := "Salary offset is governed by 5" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.28», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.28», "d/1", some 4⟩, rules := [{ kind := .duty, who := "Board", what := "provide written notice and specified opportunities", when := "before offset is made", refs := [⟨UsLaw.Cfr.T49.«s1018.28», "d/1/i", some 5⟩, ⟨UsLaw.Cfr.T49.«s1018.28», "d/1/ii", some 6⟩, ⟨UsLaw.Cfr.T49.«s1018.28», "d/1/iii", some 7⟩, ⟨UsLaw.Cfr.T49.«s1018.28», "d/1/iv", some 8⟩, ⟨UsLaw.Cfr.T49.«s1018.28», "d/1/v", some 9⟩, ⟨UsLaw.Cfr.T49.«s1018.28», "d/1/vi", some 10⟩], quote := "Board shall provide the debtor written" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.28», "d/1/i", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.28», "d/1/ii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.28», "d/1/iii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.28», "d/1/iv", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.28», "d/1/v", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.28», "d/1/vi", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.28», "d/2", some 11⟩, rules := [{ kind := .duty, who := "Board", what := "provide written certification to funds-holding agencies", cond := ["other agencies holding debtor funds"], quote := "Board shall provide the other agencies" },
-        { kind := .duty, who := "Board", what := "request transfer of debtor funds for offset", cond := ["other agencies holding debtor funds"], quote := "Board shall request that funds which" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.28», "d/3", some 12⟩, rules := [{ kind := .power, who := "Board", what := "accept repayment agreement in lieu of offset", quote := "Board may accept a repayment or" },
-        { kind := .prohibition, who := "Board", what := "accept repayment agreement without hardship proof", cond := ["debt delinquent and undisputed"], quote := "accept a repayment or payment agreement" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.28», "d/4", some 13⟩, rules := [{ kind := .prohibition, who := "Board", what := "use administrative offset", cond := ["state/local debt, salary, or statute"], refs := [⟨UsLaw.Cfr.T49.«s1018.28», "d/4/i", some 14⟩, ⟨UsLaw.Cfr.T49.«s1018.28», "d/4/ii", some 15⟩, ⟨UsLaw.Cfr.T49.«s1018.28», "d/4/iii", some 16⟩, ⟨UsLaw.Usc.T5.«s5514», "", none⟩], quote := "Administrative offset is not authorized with" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.28», "d/4/i", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.28», "d/4/ii", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.28», "d/4/iii", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.28», "d/5", some 17⟩, rules := [{ kind := .power, who := "Board", what := "take any offset action under 4 CFR 102.3", quote := "Board reserves the right to take" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.28», "e", some 18⟩, rules := [{ kind := .duty, who := "Board", what := "use cooperative efforts including Army Holdup List", quote := "Board shall make appropriate use of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s1018_29 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1018.29»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.29», "a", some 0⟩, rules := [{ kind := .duty, who := "Board", what := "make every effort to collect claim in full", when := "before it becomes delinquent", refs := [⟨UsLaw.Cfr.T49.«s1018.30», "", none⟩], quote := "make every effort to collect a claim in full" },
-        { kind := .duty, who := "Board", what := "impose charges for interest, penalties, and administrative costs", refs := [⟨UsLaw.Cfr.T49.«s1018.30», "", none⟩], quote := "impose charges for interest, penalties, and administrative" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.29», "b", some 1⟩, rules := [{ kind := .permission, who := "Board", what := "arrange payment in regular installments", cond := ["debtor furnishes satisfactory evidence of inability to pay"], quote := "payment in regular installments may be arranged" },
-        { kind := .duty, who := "Board", what := "require written installment payment arrangements with interest", exc := ["claim described at 5 U.S.C. 5514"], refs := [⟨UsLaw.Usc.T5.«s5514», "", none⟩], quote := "installment payment arrangements must be in writing" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.29», "b/1", some 2⟩, rules := [{ kind := .permission, who := "Board", what := "use installment note forms including confess-judgement notes", quote := "Installment note forms including confess-judgement notes" },
-        { kind := .duty, who := "Board", what := "include provision accelerating debt payment upon debtor default", quote := "installment agreement must contain a provision accelerating" },
-        { kind := .permission, who := "Board", what := "ask debtor to secure payment of installment note", cond := ["financial statement discloses unencumbered assets or equity"], quote := "debtor may be asked to secure the payment" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.29», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Board", what := "follow debtor designation among multiple debts", cond := ["debtor designates application of voluntary installment payment"], quote := "Board shall follow that designation" },
-        { kind := .duty, who := "Board", what := "apply payment in best interest of United States", cond := ["debtor does not designate application of payment"], quote := "Board shall apply the payment to the various" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.29», "c", some 4⟩, rules := [{ kind := .duty, who := "payor", what := "make payment via Board electronic payment system", exc := ["c/1", "c/2", "c/3"], refs := [⟨UsLaw.Cfr.T49.«s1018.29», "c/1", some 5⟩, ⟨UsLaw.Cfr.T49.«s1018.29», "c/2", some 6⟩, ⟨UsLaw.Cfr.T49.«s1018.29», "c/3", some 7⟩], quote := "Payment of a debt to the Board" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.29», "c/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.29», "c/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1018.29», "c/3", some 7⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s572.172», "a", some 0⟩, rules := [{ kind := .definition, who := "head assembly", what := "complete head, six-axis neck transducer or replacement, and 3 accelerometers", refs := [⟨UsLaw.Cfr.T49.«s572.170», "", none⟩], quote := "head assembly for this test consists" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.172», "b", some 1⟩, rules := [{ kind := .duty, who := "head assembly", what := "have peak resultant acceleration between 250 G and 300 G", when := "dropped from 376.0 ±1.0 mm", amt := "250 G to 300 G", refs := [⟨UsLaw.Cfr.T49.«s572.172», "c", some 2⟩], quote := "peak resultant acceleration at the location" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.172», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.172», "c/1", some 3⟩, rules := [{ kind := .procedure, who := "tester", what := "soak head assembly at specified temperature and humidity for four hours", amt := "18.9 to 25.6 °C, 10 to 70 percent, 4 hours", quote := "Soak the head assembly in a controlled" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.172», "c/2", some 4⟩, rules := [{ kind := .procedure, who := "tester", what := "clean impact surfaces with isopropyl alcohol, trichloroethane, or equivalent", quote := "clean the impact surface of the skin" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.172», "c/3", some 5⟩, rules := [{ kind := .procedure, who := "tester", what := "suspend and orient head assembly with lowest forehead point specified height", amt := "376.0 ±1.0 mm", quote := "Suspend and orient the head assembly" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.172», "c/4", some 6⟩, rules := [{ kind := .procedure, who := "tester", what := "drop head assembly onto rigidly supported flat horizontal steel plate", amt := "50.8 mm thick, 610 mm square", quote := "Drop the head assembly from the specified" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.172», "c/5", some 7⟩, rules := [{ kind := .procedure, who := "tester", what := "allow at least 2 hours between successive tests on same head", amt := "2 hours", quote := "Allow at least 2 hours between successive" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
 
-noncomputable def all : List Coverage := [c_s826_35, c_s826_36, c_s826_37, c_s826_38, c_s826_39, c_s826_4, c_s826_40, c_s826_5, c_s826_6, c_s826_7, c_s826_8, c_s830_1, c_p1035_app_Appendix_A_to_Part_1035, c_p1035_app_Appendix_B_to_Part_1035, c_s1001_1, c_s1001_2, c_s1001_3, c_s1001_4, c_s1002_1, c_s1002_2, c_s1002_3, c_s1003_1, c_s1004_1, c_s1004_2, c_s1005_1, c_s1005_2, c_s1005_3, c_s1005_4, c_s1005_5, c_s1005_6, c_s1005_7, c_s1007_1, c_s1007_10, c_s1007_11, c_s1007_12, c_s1007_2, c_s1007_3, c_s1007_4, c_s1007_5, c_s1007_6, c_s1007_7, c_s1007_8, c_s1007_9, c_s1011_1, c_s1011_2, c_s1011_3, c_s1011_4, c_s1011_5, c_s1011_6, c_s1011_7, c_s1011_8, c_s1012_1, c_s1012_2, c_s1012_3, c_s1012_4, c_s1012_5, c_s1012_6, c_s1012_7, c_s1013_1, c_s1013_2, c_s1013_3, c_s1014_101, c_s1014_102, c_s1014_103, c_s1014_111, c_s1014_130, c_s1014_140, c_s1014_149, c_s1014_150, c_s1014_151, c_s1014_160, c_s1014_170, c_s1016_101, c_s1016_102, c_s1016_103, c_s1016_104, c_s1016_105, c_s1016_106, c_s1016_107, c_s1016_109, c_s1016_201, c_s1016_202, c_s1016_203, c_s1016_301, c_s1016_302, c_s1016_303, c_s1016_304, c_s1016_305, c_s1016_306, c_s1016_307, c_s1016_308, c_s1016_309, c_s1016_310, c_s1016_311, c_s1017_1, c_s1017_10, c_s1017_11, c_s1017_12, c_s1017_13, c_s1017_14, c_s1017_2, c_s1017_3, c_s1017_4, c_s1017_5, c_s1017_6, c_s1017_7, c_s1017_8, c_s1017_9, c_s1018_1, c_s1018_2, c_s1018_20, c_s1018_21, c_s1018_22, c_s1018_23, c_s1018_24, c_s1018_25, c_s1018_26, c_s1018_27, c_s1018_28, c_s1018_29]
+noncomputable def c_s572_173 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.173»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.173», "a", some 0⟩, rules := [{ kind := .definition, who := "neck assembly", what := "assembly of components shown in drawing 420-2000", refs := [⟨UsLaw.Cfr.T49.«s572.170», "", none⟩], quote := "neck assembly for the purposes of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.173», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.173», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "head-neck assembly", what := "meet specified Plane D rotation, peak moment, and positive moment decay", cond := ["tested under flexion according to paragraph (c)"], amt := "76 to 90 degrees, 50 to 62 N-m", refs := [⟨UsLaw.Cfr.T49.«s572.173», "c", some 11⟩], quote := "Plane D, referenced in Figure T2," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.173», "b/1/ii", some 4⟩, rules := [{ kind := .effect, who := "moment", what := "Moment (N-m) = My − (0.01778) × (FX)", quote := "Moment (N-m) = My − (0.01778) × (FX)." }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.173», "b/1/iii", some 5⟩, rules := [{ kind := .definition, who := "My, FX, and 0.01778", what := "y-axis moment, neck transducer shear force, and distance in meters", refs := [⟨UsLaw.Cfr.T49.«s572.170», "", none⟩], quote := "My is the moment about the y-axis" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.173», "b/2/i", some 7⟩, rules := [{ kind := .duty, who := "head-neck assembly", what := "meet specified Plane D rotation, peak moment, and moment decay", cond := ["tested under extension according to paragraph (c)"], amt := "96 to 115 degrees, −37 to −46 N-m", refs := [⟨UsLaw.Cfr.T49.«s572.173», "c", some 11⟩], quote := "Plane D, referenced in Figure T3," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.173», "b/2/ii", some 8⟩, rules := [{ kind := .effect, who := "moment", what := "Moment (N-m) = My − (0.01778) × (FX)", quote := "Moment (N-m) = My − (0.01778) × (FX)." }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.173», "b/2/iii", some 9⟩, rules := [{ kind := .definition, who := "My, FX, and 0.01778", what := "y-axis moment, neck transducer shear force, and distance in meters", refs := [⟨UsLaw.Cfr.T49.«s572.170», "", none⟩], quote := "My is the moment about the y-axis" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.173», "b/3", some 10⟩, rules := [{ kind := .definition, who := "time zero", what := "time of initial contact between pendulum striker plate and honeycomb material", quote := "Time zero is defined as the time" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.173», "c", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.173», "c/1", some 12⟩, rules := [{ kind := .procedure, who := "tester", what := "soak neck assembly at specified temperature and humidity for four hours", amt := "20.6 to 22.2 °C, 10 to 70 percent, 4 hours", quote := "Soak the neck assembly in a controlled" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.173», "c/2", some 13⟩, rules := [{ kind := .procedure, who := "tester", what := "torque neck cable hex nut to 0.9 ±0.2 N-m", amt := "0.9 ±0.2 N-m", quote := "Torque the hex nut (drawing 420-2000," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.173», "c/3", some 14⟩, rules := [{ kind := .procedure, who := "tester", what := "mount head-neck assembly on pendulum with bracket leading edge aligned", refs := [⟨UsLaw.Cfr.T49.«s572.173», "b", some 1⟩], quote := "Mount the head-neck assembly, defined in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.173», "c/4/i", some 16⟩, rules := [{ kind := .procedure, who := "tester", what := "release pendulum to achieve specified impact velocity for flexion or extension", amt := "6.1 ±0.12 m/s, 5.03 ±0.12 m/s", quote := "Release the pendulum and allow it to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.173», "c/4/ii", some 17⟩, rules := [{ kind := .procedure, who := "tester", what := "stop pendulum with pulse meeting specified velocity change in Table B", quote := "Stop the pendulum from the initial velocity" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 16, some 17] }
+
+noncomputable def c_s572_174 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.174»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.174», "a", some 0⟩, rules := [{ kind := .definition, who := "thorax", what := "part of torso assembly designated as upper torso", refs := [⟨UsLaw.Cfr.T49.«s572.170», "", none⟩], quote := "thorax consists of the part of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.174», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.174», "b/1", some 2⟩, rules := [{ kind := .duty, who := "dummy thorax", what := "exhibit sternum displacement 37 to 46 mm and peak force limits", when := "impacted by probe per section 572.177 at 6.00 ±0.12 m/s", amt := "37 to 46 mm, 2.0 to 2.45 kN", refs := [⟨UsLaw.Cfr.T49.«s572.177», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.174», "b/3", some 4⟩, ⟨UsLaw.Cfr.T49.«s572.174», "c", some 5⟩], quote := "Maximum sternum displacement (compression) relative to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.174», "b/2", some 3⟩, rules := [{ kind := .duty, who := "ribcage", what := "exhibit internal hysteresis of 69 to 85 percent", amt := "69 to 85 percent", quote := "internal hysteresis of the ribcage in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.174», "b/3", some 4⟩, rules := [{ kind := .effect, who := "force", what := "force = impactor mass × measured deceleration", quote := "force shall be calculated by the product" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.174», "c", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.174», "c/1", some 6⟩, rules := [{ kind := .procedure, who := "tester", what := "clothe dummy in cotton stretch sleeved shirt and pants under 0.14 kg", amt := "0.14 kg", quote := "dummy is clothed in a form" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.174», "c/2", some 7⟩, rules := [{ kind := .procedure, who := "tester", what := "torque lumbar cable to 0.9 ±0.2 N-m and set adjustment angles", amt := "0.9 ±0.2 N-m, 12 degrees, 16 degrees", refs := [⟨UsLaw.Cfr.T49.«s572.170», "", none⟩], quote := "Torque the lumbar cable (drawing 420-4130)" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.174», "c/3", some 8⟩, rules := [{ kind := .procedure, who := "tester", what := "soak dummy at specified temperature and humidity for four hours", amt := "20.6 to 22.2 °C, 10 to 70 percent, 4 hours", quote := "Soak the dummy in a controlled environment" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.174», "c/4", some 9⟩, rules := [{ kind := .procedure, who := "tester", what := "seat and orient dummy without back support with limbs horizontal forward", quote := "Seat and orient the dummy on a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.174», "c/5", some 10⟩, rules := [{ kind := .procedure, who := "tester", what := "establish impact point at chest midsagittal plane within specified tolerances", amt := "12.7 ±1.1 mm", quote := "Establish the impact point at the chest" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.174», "c/6", some 11⟩, rules := [{ kind := .procedure, who := "tester", what := "impact thorax so probe centerline falls within 2 degrees of horizontal", amt := "2 degrees", quote := "Impact the thorax with the test probe" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.174», "c/7", some 12⟩, rules := [{ kind := .procedure, who := "tester", what := "guide test probe without significant lateral, vertical, or rotational movement", quote := "Guide the test probe during impact so" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.174», "c/8", some 13⟩, rules := [{ kind := .prohibition, who := "tester", what := "allow probe attachments to contact dummy during test", quote := "No suspension hardware, suspension cables, or" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s572_175 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.175»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.175», "a", some 0⟩, rules := [{ kind := .purpose, who := "torso flexion test", what := "determine stiffness of specified molded lumbar, abdominal, and chest assemblies", refs := [⟨UsLaw.Cfr.T49.«s572.170», "", none⟩], quote := "test objective is to determine the stiffness" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.175», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.175», "b/1", some 2⟩, rules := [{ kind := .duty, who := "upper torso assembly", what := "flex 35 ±0.5 degrees under applied force of 180 to 250 N", when := "subjected to continuous force per paragraph (c)", amt := "35 ±0.5 degrees, 180 to 250 N", refs := [⟨UsLaw.Cfr.T49.«s572.175», "c", some 4⟩], quote := "lumbar spine-abdomen-chest flesh assembly shall flex" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.175», "b/2", some 3⟩, rules := [{ kind := .duty, who := "torso assembly", what := "return to within 8 degrees of initial position upon force removal", amt := "8 degrees", quote := "torso assembly must return to within 8" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.175», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.175», "c/1", some 5⟩, rules := [{ kind := .procedure, who := "tester", what := "torque lumbar cable to 0.9 ±0.2 N-m and set adjustment angles", amt := "0.9 ±0.2 N-m, 12 degrees, 16 degrees", refs := [⟨UsLaw.Cfr.T49.«s572.170», "", none⟩], quote := "Torque the lumbar cable (drawing 420-4130)" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.175», "c/2", some 6⟩, rules := [{ kind := .procedure, who := "tester", what := "soak dummy at specified temperature and humidity for four hours", amt := "20.6 to 22.2 °C, 10 to 70 percent, 4 hours", quote := "Soak the dummy in a controlled environment" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.175», "c/3", some 7⟩, rules := [{ kind := .procedure, who := "tester", what := "assemble dummy and attach to fixture in seated posture", quote := "Assemble the complete dummy (with or without" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.175», "c/4", some 8⟩, rules := [{ kind := .procedure, who := "tester", what := "secure pelvis to fixture so pelvic-lumbar joining surface is 18 degrees", amt := "18 degrees", quote := "Secure the pelvis to the fixture at" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.175», "c/5", some 9⟩, rules := [{ kind := .procedure, who := "tester", what := "attach loading adaptor bracket to spine of dummy", quote := "Attach the loading adaptor bracket to the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.175», "c/6", some 10⟩, rules := [{ kind := .procedure, who := "tester", what := "inspect and adjust seating of abdominal insert within pelvis cavity", quote := "Inspect and adjust, if necessary, the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.175», "c/7", some 11⟩, rules := [{ kind := .procedure, who := "tester", what := "flex upper torso three times to 30 degrees and wait 30 minutes", amt := "30 degrees, 30 minutes", quote := "Flex the dummy's upper torso three times" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.175», "c/8", some 12⟩, rules := [{ kind := .procedure, who := "tester", what := "remove external support, wait two minutes, and measure initial orientation angle", amt := "2 minutes, 20 degrees", quote := "Remove all external support and wait two" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.175», "c/9", some 13⟩, rules := [{ kind := .procedure, who := "tester", what := "attach pull cable and load cell", quote := "Attach the pull cable and the load" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.175», "c/10", some 14⟩, rules := [{ kind := .procedure, who := "tester", what := "apply tension force at 0.5 to 1.5 degrees per second", amt := "0.5 to 1.5 degrees per second, 35 ±0.5 degrees", quote := "Apply a tension force in the midsagittal" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.175», "c/11", some 15⟩, rules := [{ kind := .procedure, who := "tester", what := "maintain 35 ±0.5 degrees flexion for 10 seconds and record force", amt := "10 seconds, 35 ±0.5 degrees", quote := "Continue to apply a force sufficient to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.175», "c/12", some 16⟩, rules := [{ kind := .procedure, who := "tester", what := "release force rapidly and measure return angle three minutes after release", when := "three minutes after release", refs := [⟨UsLaw.Cfr.T49.«s572.175», "c/7", some 11⟩], quote := "Release all force at the attachment bracket" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s572_176 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.176»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.176», "a", some 0⟩, rules := [{ kind := .definition, who := "knee assembly", what := "part of leg assembly shown in drawing 420-5000", refs := [⟨UsLaw.Cfr.T49.«s572.170», "", none⟩], quote := "knee assembly for the purpose of this" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.176», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.176», "b/1", some 2⟩, rules := [{ kind := .duty, who := "knee assembly", what := "exhibit peak resistance force between 2.6 kN and 3.2 kN", when := "tested according to subsection (c)", amt := "2.6 to 3.2 kN", refs := [⟨UsLaw.Cfr.T49.«s572.176», "c", some 4⟩], quote := "peak resistance force as measured with the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.176», "b/2", some 3⟩, rules := [{ kind := .effect, who := "force", what := "force = impactor mass × deceleration", quote := "force shall be calculated by the product" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.176», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.176», "c/1", some 5⟩, rules := [{ kind := .procedure, who := "tester", what := "soak knee assembly at specified temperature and humidity for four hours", amt := "20.6 to 22.2 °C, 10 to 70 percent, 4 hours", quote := "Soak the knee assembly in a controlled" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.176», "c/2", some 6⟩, rules := [{ kind := .procedure, who := "tester", what := "mount and secure test material to rigid fixture without foot/tibia contact", quote := "Mount the test material and secure it" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.176», "c/3", some 7⟩, rules := [{ kind := .procedure, who := "tester", what := "align test probe within 2 degrees of horizontal and collinear with femur", amt := "2 degrees", quote := "Align the test probe so that throughout" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.176», "c/4", some 8⟩, rules := [{ kind := .procedure, who := "tester", what := "guide pendulum without significant movement at initial contact with knee", quote := "Guide the pendulum so that there is" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.176», "c/5", some 9⟩, rules := [{ kind := .procedure, who := "tester", what := "ensure test probe velocity at contact is 2.1 ±0.03 m/s", amt := "2.1 ±0.03 m/s", quote := "test probe velocity at the time of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.176», "c/6", some 10⟩, rules := [{ kind := .prohibition, who := "tester", what := "allow probe attachments to contact dummy during test", quote := "No suspension hardware, suspension cables, or" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s572_177 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.177»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.177», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.177», "a/1", some 1⟩, rules := [{ kind := .effect, who := "test probe for thoracic impacts", what := "has specified mass, inertia, dimensions, and properties", scope := "/us/cfr/t49/pt572/sbptT", refs := [⟨UsLaw.Cfr.T49.«s572.170», "", none⟩], quote := "test probe for thoracic impacts is of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.177», "a/2", some 2⟩, rules := [{ kind := .effect, who := "test probe for knee impacts", what := "has specified mass, inertia, dimensions, and properties", scope := "/us/cfr/t49/pt572/sbptT", refs := [⟨UsLaw.Cfr.T49.«s572.170», "", none⟩], quote := "test probe for knee impacts is of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.177», "a/3", some 3⟩, rules := [{ kind := .effect, who := "head accelerometers", what := "have dimensions, response characteristics, and mounting specified", scope := "/us/cfr/t49/pt572/sbptT", refs := [⟨UsLaw.Cfr.T49.«s572.170», "", none⟩], quote := "Head accelerometers have dimensions, response characteristics" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.177», "a/4", some 4⟩, rules := [{ kind := .effect, who := "upper neck force and moment transducer", what := "has dimensions, response characteristics, and mounting specified", scope := "/us/cfr/t49/pt572/sbptT", refs := [⟨UsLaw.Cfr.T49.«s572.170», "", none⟩], quote := "upper neck force and moment transducer" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.177», "a/5", some 5⟩, rules := [{ kind := .effect, who := "chest deflection transducer", what := "has dimensions, response characteristics, and mounting specified", scope := "/us/cfr/t49/pt572/sbptT", refs := [⟨UsLaw.Cfr.T49.«s572.170», "", none⟩], quote := "chest deflection transducer has the dimensions" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.177», "b", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.177», "b/1", some 7⟩, rules := [{ kind := .effect, who := "thorax CG accelerometers", what := "have specified dimensions, response characteristics, and mounting", scope := "/us/cfr/t49/pt572/sbptT", refs := [⟨UsLaw.Cfr.T49.«s572.170», "", none⟩], quote := "thorax CG accelerometers have the dimensions" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.177», "b/2", some 8⟩, rules := [{ kind := .effect, who := "lower neck force and moment transducer", what := "has specified dimensions, response characteristics, and mounting", scope := "/us/cfr/t49/pt572/sbptT", refs := [⟨UsLaw.Cfr.T49.«s572.170», "", none⟩], quote := "lower neck force and moment transducer" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.177», "b/3", some 9⟩, rules := [{ kind := .effect, who := "clavicle force transducers", what := "have specified dimensions, response characteristics, and mounting", scope := "/us/cfr/t49/pt572/sbptT", refs := [⟨UsLaw.Cfr.T49.«s572.170», "", none⟩], quote := "clavicle force transducers have the dimensions" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.177», "b/4", some 10⟩, rules := [{ kind := .effect, who := "IR-Tracc chest deflection transducers", what := "have specified dimensions, response characteristics, and mounting", scope := "/us/cfr/t49/pt572/sbptT", refs := [⟨UsLaw.Cfr.T49.«s572.170», "", none⟩], quote := "IR-Tracc chest deflection transducers have the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.177», "b/5", some 11⟩, rules := [{ kind := .effect, who := "spine and sternum accelerometers", what := "have specified dimensions, response characteristics, and mounting", scope := "/us/cfr/t49/pt572/sbptT", refs := [⟨UsLaw.Cfr.T49.«s572.170», "", none⟩], quote := "spine and sternum accelerometers have the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.177», "b/6", some 12⟩, rules := [{ kind := .effect, who := "lumbar spine force-moment transducer", what := "has specified dimensions, response characteristics, and mounting", scope := "/us/cfr/t49/pt572/sbptT", refs := [⟨UsLaw.Cfr.T49.«s572.170», "", none⟩], quote := "lumbar spine force-moment transducer has the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.177», "b/7", some 13⟩, rules := [{ kind := .effect, who := "iliac force transducers", what := "have specified dimensions, response characteristics, and mounting", scope := "/us/cfr/t49/pt572/sbptT", refs := [⟨UsLaw.Cfr.T49.«s572.170», "", none⟩], quote := "iliac force transducers have the dimensions" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.177», "b/8", some 14⟩, rules := [{ kind := .effect, who := "pelvis accelerometers", what := "have specified dimensions, response characteristics, and mounting", scope := "/us/cfr/t49/pt572/sbptT", refs := [⟨UsLaw.Cfr.T49.«s572.170», "", none⟩], quote := "pelvis accelerometers have the dimensions, response" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.177», "b/9", some 15⟩, rules := [{ kind := .effect, who := "femur force and moment transducers", what := "have specified dimensions, response characteristics, and mounting", scope := "/us/cfr/t49/pt572/sbptT", refs := [⟨UsLaw.Cfr.T49.«s572.170», "", none⟩], quote := "femur force and moment transducers (SA572-S10" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.177», "b/10", some 16⟩, rules := [{ kind := .effect, who := "tilt sensors", what := "have specified dimensions, response characteristics, and mounting", scope := "/us/cfr/t49/pt572/sbptT", refs := [⟨UsLaw.Cfr.T49.«s572.170», "", none⟩], quote := "tilt sensors have the dimensions and" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.177», "c", some 17⟩, rules := [{ kind := .duty, who := "person conducting test", what := "record transducer outputs in individual data channels conforming to SAE J211", refs := [⟨UsLaw.Cfr.T49.«s572.170», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.177», "c/1", some 18⟩, ⟨UsLaw.Cfr.T49.«s572.177», "c/2", some 19⟩, ⟨UsLaw.Cfr.T49.«s572.177», "c/3", some 20⟩, ⟨UsLaw.Cfr.T49.«s572.177», "c/4", some 21⟩, ⟨UsLaw.Cfr.T49.«s572.177», "c/5", some 22⟩, ⟨UsLaw.Cfr.T49.«s572.177», "c/6", some 23⟩, ⟨UsLaw.Cfr.T49.«s572.177», "c/7", some 24⟩, ⟨UsLaw.Cfr.T49.«s572.177», "c/8", some 25⟩, ⟨UsLaw.Cfr.T49.«s572.177», "c/9", some 26⟩, ⟨UsLaw.Cfr.T49.«s572.177», "c/10", some 27⟩, ⟨UsLaw.Cfr.T49.«s572.177», "c/11", some 28⟩, ⟨UsLaw.Cfr.T49.«s572.177», "c/12", some 29⟩, ⟨UsLaw.Cfr.T49.«s572.177», "c/13", some 30⟩, ⟨UsLaw.Cfr.T49.«s572.177», "c/14", some 31⟩, ⟨UsLaw.Cfr.T49.«s572.177», "c/15", some 32⟩, ⟨UsLaw.Cfr.T49.«s572.177», "c/16", some 33⟩, ⟨UsLaw.Cfr.T49.«s572.177», "c/17", some 34⟩, ⟨UsLaw.Cfr.T49.«s572.177», "c/18", some 35⟩, ⟨UsLaw.Cfr.T49.«s572.177», "c/19", some 36⟩], quote := "outputs of transducers installed in the dummy" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.177», "c/1", some 18⟩, rules := [{ kind := .effect, who := "pendulum acceleration data channel", what := "conforms to CFC 180", scope := "/us/cfr/t49/pt572/sbptT", quote := "Pendulum acceleration, CFC 180" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.177», "c/2", some 19⟩, rules := [{ kind := .effect, who := "pendulum D-plane rotation data channel", what := "conforms to CFC 60", cond := ["transducer is used"], scope := "/us/cfr/t49/pt572/sbptT", quote := "Pendulum D-plane rotation (if transducer is" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.177», "c/3", some 20⟩, rules := [{ kind := .effect, who := "torso flexion pulling force data channel", what := "conforms to CFC 60", cond := ["transducer is used"], scope := "/us/cfr/t49/pt572/sbptT", quote := "Torso flexion pulling force (if transducer" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.177», "c/4", some 21⟩, rules := [{ kind := .effect, who := "head acceleration data channel", what := "conforms to CFC 1000", scope := "/us/cfr/t49/pt572/sbptT", quote := "Head acceleration, CFC 1000" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.177», "c/5", some 22⟩, rules := [{ kind := .effect, who := "neck forces data channel", what := "conforms to CFC 1000 for upper and lower", scope := "/us/cfr/t49/pt572/sbptT", quote := "Neck forces, upper and lower, CFC" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.177», "c/6", some 23⟩, rules := [{ kind := .effect, who := "neck moments data channel", what := "conforms to CFC 600 for upper and lower", scope := "/us/cfr/t49/pt572/sbptT", quote := "Neck moments, upper and lower, CFC" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.177», "c/7", some 24⟩, rules := [{ kind := .effect, who := "thorax CG acceleration data channel", what := "conforms to CFC 180", scope := "/us/cfr/t49/pt572/sbptT", quote := "Thorax CG acceleration, CFC 180" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.177», "c/8", some 25⟩, rules := [{ kind := .effect, who := "sternum deflection data channel", what := "conforms to Class 600", scope := "/us/cfr/t49/pt572/sbptT", quote := "Sternum deflection, Class 600" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.177», "c/9", some 26⟩, rules := [{ kind := .effect, who := "sternum and rib accelerations data channels", what := "conform to Class 1000", scope := "/us/cfr/t49/pt572/sbptT", quote := "Sternum and rib accelerations, Class 1000" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.177», "c/10", some 27⟩, rules := [{ kind := .effect, who := "spine accelerations data channel", what := "conforms to CFC 180", scope := "/us/cfr/t49/pt572/sbptT", quote := "Spine accelerations, CFC 180" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.177», "c/11", some 28⟩, rules := [{ kind := .effect, who := "lumbar forces data channel", what := "conforms to CFC 1000", scope := "/us/cfr/t49/pt572/sbptT", quote := "Lumbar forces, CFC 1000" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.177», "c/12", some 29⟩, rules := [{ kind := .effect, who := "lumbar moments data channel", what := "conforms to CFC 600", scope := "/us/cfr/t49/pt572/sbptT", quote := "Lumbar moments, CFC 600" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.177», "c/13", some 30⟩, rules := [{ kind := .effect, who := "shoulder forces data channel", what := "conforms to CFC 180", scope := "/us/cfr/t49/pt572/sbptT", quote := "Shoulder forces, CFC 180" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.177», "c/14", some 31⟩, rules := [{ kind := .effect, who := "pelvis accelerations data channel", what := "conforms to CFC 1000", scope := "/us/cfr/t49/pt572/sbptT", quote := "Pelvis accelerations, CFC 1000" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.177», "c/15", some 32⟩, rules := [{ kind := .effect, who := "iliac forces data channel", what := "conforms to CFC 180", scope := "/us/cfr/t49/pt572/sbptT", quote := "Iliac forces, CFC 180" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.177», "c/16", some 33⟩, rules := [{ kind := .effect, who := "femur and tibia forces data channels", what := "conform to CFC 600", scope := "/us/cfr/t49/pt572/sbptT", quote := "Femur and tibia forces, CFC 600" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.177», "c/17", some 34⟩, rules := [{ kind := .effect, who := "femur and tibia moments data channels", what := "conform to CFC 600", scope := "/us/cfr/t49/pt572/sbptT", quote := "Femur and tibia moments, CFC 600" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.177», "c/18", some 35⟩, rules := [{ kind := .effect, who := "thorax probe acceleration data channel", what := "conforms to CFC 180", scope := "/us/cfr/t49/pt572/sbptT", quote := "Thorax probe acceleration, CFC 180" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.177», "c/19", some 36⟩, rules := [{ kind := .effect, who := "knee probe acceleration data channel", what := "conforms to CFC 600", scope := "/us/cfr/t49/pt572/sbptT", quote := "Knee probe acceleration, CFC 600" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.177», "d", some 37⟩, rules := [{ kind := .duty, who := "person conducting test", what := "conform coordinate signs for instrumentation polarity to SAE J1733", scope := "/us/cfr/t49/pt572/sbptT", refs := [⟨UsLaw.Cfr.T49.«s572.170», "", none⟩], quote := "Coordinate signs for instrumentation polarity are" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.177», "e", some 38⟩, rules := [{ kind := .effect, who := "mountings for sensing devices", what := "have no resonant frequency less than 3 times channel class", scope := "/us/cfr/t49/pt572/sbptT", quote := "mountings for sensing devices have no" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.177», "f", some 39⟩, rules := [{ kind := .duty, who := "person conducting test", what := "set limb joints at 1G restraining weight horizontally", amt := "1G, <= 2G", scope := "/us/cfr/t49/pt572/sbptT", quote := "Limb joints are set at one" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.177», "g", some 40⟩, rules := [{ kind := .duty, who := "person conducting test", what := "separate performance tests of same component or dummy by >= 30 minutes", exc := ["otherwise noted"], amt := ">= 30 minutes", scope := "/us/cfr/t49/pt572/sbptT", quote := "Performance tests of the same component" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.177», "h", some 41⟩, rules := [{ kind := .prohibition, who := "person conducting test", what := "not paint surfaces of dummy components", exc := ["specified in subpart or subtended drawings"], scope := "/us/cfr/t49/pt572/sbptT", quote := "Surfaces of dummy components may not" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41] }
+
+noncomputable def c_s572_18 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.18»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.18», "a", some 0⟩, rules := [{ kind := .definition, who := "thorax", what := "torso part SA 103C 030 conforming to drawing SA 103C 002", quote := "The thorax consists of the part of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.18», "b", some 1⟩, rules := [{ kind := .duty, who := "thorax", what := "exhibit specified resultant accelerations, unimodal duration, and lateral acceleration under 5g", cond := ["impacted by test probe at 13 fps"], amt := "50g to 70g", refs := [⟨UsLaw.Cfr.T49.«s572.18», "c", some 2⟩, ⟨UsLaw.Cfr.T49.«s572.21», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s572.21», "c", some 15⟩], quote := "peak resultant accelerations at the location of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.18», "c/1", some 3⟩, rules := [{ kind := .procedure, who := "tester", what := "seat and orient dummy and extend limbs horizontally forward", refs := [⟨UsLaw.Cfr.T49.«s572.21», "h", some 32⟩], quote := "With the dummy seated without back support" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.18», "c/2", some 4⟩, rules := [{ kind := .procedure, who := "tester", what := "establish chest impact point 1.5 inches below ribcage sternum bolt", amt := "1.5 inches", quote := "Establish the impact point at the chest" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.18», "c/3", some 5⟩, rules := [{ kind := .procedure, who := "tester", what := "adjust dummy thorax tangent plane vertical and parallel to probe face", quote := "Adjust the dummy so that the tangent" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.18», "c/4", some 6⟩, rules := [{ kind := .procedure, who := "tester", what := "align probe centerline within 2 degrees of horizontal midsagittal impact line", amt := "2 degrees", quote := "Place the longitudinal centerline of the test" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.18», "c/5", some 7⟩, rules := [{ kind := .procedure, who := "tester", what := "impact thorax with probe centerline within 2 degrees horizontal midsagittal line", amt := "2 degrees", quote := "Impact the thorax with the test probe" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.18», "c/6", some 8⟩, rules := [{ kind := .procedure, who := "tester", what := "guide probe during impact with no significant lateral vertical rotational movement", quote := "Guide the probe during impact so that" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.18», "c/7", some 9⟩, rules := [{ kind := .duty, who := "tester", what := "allow at least 20 minutes between successive chest tests", amt := "20 minutes", quote := "Allow a time period of at least" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s572_180 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.180»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.180», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.180», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Parts/Drawings List, Part 572 Subpart U, September 2009", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T49.«s572.181», "", none⟩], quote := "incorporated into this Subpart by reference" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.180», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.180», "a/2/i", some 3⟩, rules := [{ kind := .effect, who := "Drawing No. 175-0000", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T49.«s572.181», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.184», "", none⟩], quote := "Drawing No. 175-0000, ES-2re Dummy" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.180», "a/2/ii", some 4⟩, rules := [{ kind := .effect, who := "Drawing No. 175-1000", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T49.«s572.181», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.182», "", none⟩], quote := "Drawing No. 175-1000, Head Assembly" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.180», "a/2/iii", some 5⟩, rules := [{ kind := .effect, who := "Drawing No. 175-2000", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T49.«s572.181», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.183», "", none⟩], quote := "Drawing No. 175-2000, Neck Assembly" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.180», "a/2/iv", some 6⟩, rules := [{ kind := .effect, who := "Drawing No. 175-3000", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T49.«s572.181», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.184», "", none⟩], quote := "Drawing No. 175-3000, Shoulder Assembly" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.180», "a/2/v", some 7⟩, rules := [{ kind := .effect, who := "Drawing No. 175-3500", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T49.«s572.181», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.185», "", none⟩], quote := "Drawing No. 175-3500, Arm Assembly" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.180», "a/2/vi", some 8⟩, rules := [{ kind := .effect, who := "Drawing No. 175-3800", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T49.«s572.181», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.185», "", none⟩], quote := "Drawing No. 175-3800, Arm Assembly" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.180», "a/2/vii", some 9⟩, rules := [{ kind := .effect, who := "Drawing No. 175-4000", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T49.«s572.181», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.185», "", none⟩], quote := "Drawing No. 175-4000, Thorax Assembly" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.180», "a/2/viii", some 10⟩, rules := [{ kind := .effect, who := "Drawing No. 175-5000", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T49.«s572.181», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.186», "", none⟩], quote := "Drawing No. 175-5000, Abdominal Assembly" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.180», "a/2/ix", some 11⟩, rules := [{ kind := .effect, who := "Drawing No. 175-5500", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T49.«s572.181», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.187», "", none⟩], quote := "Drawing No. 175-5500, Lumbar Spine" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.180», "a/2/x", some 12⟩, rules := [{ kind := .effect, who := "Drawing No. 175-6000", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T49.«s572.181», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.188», "", none⟩], quote := "Drawing No. 175-6000, Pelvis Assembly" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.180», "a/2/xi", some 13⟩, rules := [{ kind := .effect, who := "Drawing No. 175-7000-1", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T49.«s572.181», "", none⟩], quote := "Drawing No. 175-7000-1, Leg Assembly" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.180», "a/2/xii", some 14⟩, rules := [{ kind := .effect, who := "Drawing No. 175-7000-2", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T49.«s572.181», "", none⟩], quote := "Drawing No. 175-7000-2, Leg Assembly" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.180», "a/2/xiii", some 15⟩, rules := [{ kind := .effect, who := "Drawing No. 175-8000", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T49.«s572.181», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.185», "", none⟩], quote := "Drawing No. 175-8000, Neoprene Body" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.180», "a/2/xiv", some 16⟩, rules := [{ kind := .effect, who := "Drawing No. 175-9000", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T49.«s572.181», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.183», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.187», "", none⟩], quote := "Drawing No. 175-9000, Headform Assembly" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.180», "a/3", some 17⟩, rules := [{ kind := .effect, who := "PADI procedures manual of February 2008", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T49.«s572.180», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s572.181», "a", some 0⟩], quote := "EuroSID-2re 50th Percentile Adult Male" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.180», "a/4", some 18⟩, rules := [{ kind := .effect, who := "SAE Recommended Practice J211, Rev. Mar 95", what := "incorporated by reference into Subpart U", scope := "/us/cfr/t49/pt572/sbptU", quote := "Society of Automotive Engineers (SAE) Recommended" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.180», "a/5", some 19⟩, rules := [{ kind := .effect, who := "SAE J1733 of 1994-12", what := "incorporated by reference into Subpart U", scope := "/us/cfr/t49/pt572/sbptU", quote := "SAE J1733 of 1994-12 “Sign" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.180», "b", some 20⟩, rules := [{ kind := .other, who := "interested person", what := "inspect incorporated materials at DOT, NARA, or Regulations.gov", quote := "Copies of the materials may be inspected" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.180», "c", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.180», "c/1", some 22⟩, rules := [{ kind := .other, who := "interested person", what := "obtain referenced parts/drawings and PADI from Regulations.gov or Leet-Melbrook", refs := [⟨UsLaw.Cfr.T49.«s572.180», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s572.180», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s572.180», "a/3", some 17⟩], quote := "available in electronic format through Regulations.gov" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.180», "c/2", some 23⟩, rules := [{ kind := .other, who := "interested person", what := "obtain referenced SAE materials from SAE, Inc.", refs := [⟨UsLaw.Cfr.T49.«s572.180», "a/4", some 18⟩, ⟨UsLaw.Cfr.T49.«s572.180», "a/5", some 19⟩], quote := "available from the Society of Automotive" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
+
+noncomputable def c_s572_181 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.181»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.181», "a", some 0⟩, rules := [{ kind := .definition, who := "ES-2re Side Impact Crash Test Dummy", what := "50th Percentile Adult Male defined by listed drawings and specifications", refs := [⟨UsLaw.Cfr.T49.«s572.181», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s572.181», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s572.181», "a/3", some 3⟩, ⟨UsLaw.Cfr.T49.«s572.181», "a/4", some 4⟩, ⟨UsLaw.Cfr.T49.«s572.181», "a/5", some 5⟩], quote := "ES-2re Side Impact Crash Test Dummy" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.181», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.181», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.181», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.181», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.181», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.181», "b", some 6⟩, rules := [{ kind := .effect, who := "ES-2re test dummy exterior dimensions", what := "shown in drawing 175-0000 sheet 3 of 6", refs := [⟨UsLaw.Cfr.T49.«s572.180», "", none⟩], quote := "Exterior dimensions of ES-2re test dummy" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.181», "c", some 7⟩, rules := [{ kind := .effect, who := "ES-2re body segment weights and head CG", what := "shown in drawing 175-0000 sheet 2 of 6", refs := [⟨UsLaw.Cfr.T49.«s572.180», "", none⟩], quote := "Weights of body segments (head, neck" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.181», "d", some 8⟩, rules := [{ kind := .effect, who := "adjacent dummy segments", what := "joined so no additional metallic contact occurs during motion", quote := "Adjacent segments are joined in a manner" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.181», "e", some 9⟩, rules := [{ kind := .duty, who := "person conducting test", what := "conform dummy to Subpart U before use in specified tests", scope := "/us/cfr/t49/pt572/sbptU", quote := "dummy conforms to this Subpart in every" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s572_182 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.182»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.182», "a", some 0⟩, rules := [{ kind := .effect, who := "head assembly", what := "consists of head, structural replacement, and three accelerometers", refs := [⟨UsLaw.Cfr.T49.«s572.189», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s572.182», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s572.182», "c/1", some 3⟩, ⟨UsLaw.Cfr.T49.«s572.182», "c/2", some 4⟩, ⟨UsLaw.Cfr.T49.«s572.182», "c/3", some 5⟩], quote := "head assembly consists of the head" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.182», "b", some 1⟩, rules := [{ kind := .procedure, who := "person testing head", what := "test head per procedure specified in 49 CFR 572.112(a)", refs := [⟨UsLaw.Cfr.T49.«s572.112», "a", some 0⟩], quote := "head shall be tested per procedure" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.182», "c/1", some 3⟩, rules := [{ kind := .effect, who := "head assembly", what := "measured peak resultant acceleration must be between 125 and 155 g", when := "dropped per 49 CFR 572.112(a)", amt := "125 g to 155 g", refs := [⟨UsLaw.Cfr.T49.«s572.112», "a", some 0⟩], quote := "measured peak resultant acceleration shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.182», "c/2", some 4⟩, rules := [{ kind := .effect, who := "resultant acceleration-time curve", what := "unimodal with post-main oscillations <= 15% of main pulse", amt := "<= 15%", quote := "resultant acceleration-time curve shall be unimodal" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.182», "c/3", some 5⟩, rules := [{ kind := .effect, who := "fore-and-aft head acceleration component", what := "not exceed 15 g's", amt := "<= 15 g's", quote := "fore-and-aft component of the head acceleration" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5] }
+
+noncomputable def c_s572_183 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.183»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.183», "a", some 0⟩, rules := [{ kind := .effect, who := "neck assembly", what := "consists of parts shown in drawing 175-2000", refs := [⟨UsLaw.Cfr.T49.«s572.183», "b/1", some 2⟩, ⟨UsLaw.Cfr.T49.«s572.183», "b/2", some 3⟩, ⟨UsLaw.Cfr.T49.«s572.183», "b/3", some 4⟩, ⟨UsLaw.Cfr.T49.«s572.183», "b/4", some 5⟩, ⟨UsLaw.Cfr.T49.«s572.183», "b/5", some 6⟩, ⟨UsLaw.Cfr.T49.«s572.183», "c/1", some 8⟩, ⟨UsLaw.Cfr.T49.«s572.183», "c/2", some 9⟩, ⟨UsLaw.Cfr.T49.«s572.183», "c/3", some 10⟩], quote := "neck assembly consists of parts shown" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.183», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "person testing neck", what := "soak neck-headform assembly in test environment specified in § 572.189(n)", refs := [⟨UsLaw.Cfr.T49.«s572.189», "n", some 26⟩], quote := "Soak the neck-headform assembly in a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.183», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "person testing neck", what := "attach neck-headform assembly to pendulum fixture and torque screws", amt := "88 ±5 in-lbs", quote := "Attach the neck-headform assembly to the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.183», "b/3", some 4⟩, rules := [{ kind := .procedure, who := "person testing neck", what := "release pendulum to achieve 3.4±0.1 m/s within corridor boundary", amt := "3.4±0.1 m/s", refs := [⟨UsLaw.Cfr.T49.«s572.33», "", none⟩], quote := "achieve an impact velocity of 3.4±0.1" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.183», "b/4", some 5⟩, rules := [{ kind := .procedure, who := "person testing neck", what := "allow neck to flex without assembly contacting any object", quote := "Allow the neck to flex without the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.183», "b/5", some 6⟩, rules := [{ kind := .definition, who := "time zero", what := "defined in § 572.189(j)", refs := [⟨UsLaw.Cfr.T49.«s572.189», "j", some 15⟩], quote := "Time zero is defined in § 572.189(j)" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.183», "c/1", some 8⟩, rules := [{ kind := .procedure, who := "person testing neck", what := "characterize pendulum deceleration pulse by integrating filtered acceleration response", quote := "pendulum deceleration pulse is to be characterized" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.183», "c/2", some 9⟩, rules := [{ kind := .effect, who := "headform reference plane lateral rotation", what := "maximum rotation 49 to 59 degrees occurring at 54-66 ms", amt := "49 to 59 degrees", refs := [⟨UsLaw.Cfr.T49.«s572.189», "c", some 2⟩], quote := "maximum rotation in the lateral direction" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.183», "c/3", some 10⟩, rules := [{ kind := .effect, who := "decaying headform rotation vs time curve", what := "cross zero angle between 53 ms and 88 ms post-peak", amt := "53 ms to 88 ms", quote := "decaying headform rotation vs. time curve" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10] }
+
+noncomputable def c_s572_184 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.184»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.184», "a", some 0⟩, rules := [{ kind := .effect, who := "shoulder assembly", what := "consists of 175-3000 and must meet paragraph (c) requirements", refs := [⟨UsLaw.Cfr.T49.«s572.184», "b/1", some 2⟩, ⟨UsLaw.Cfr.T49.«s572.184», "b/2", some 3⟩, ⟨UsLaw.Cfr.T49.«s572.184», "b/3", some 4⟩, ⟨UsLaw.Cfr.T49.«s572.184», "b/4", some 5⟩, ⟨UsLaw.Cfr.T49.«s572.184», "b/5", some 6⟩, ⟨UsLaw.Cfr.T49.«s572.184», "c", some 7⟩], quote := "shoulder (175-3000) is part of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.184», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "person testing shoulder", what := "soak dummy assembly without suit and foam pad per § 572.189(n)", refs := [⟨UsLaw.Cfr.T49.«s572.189», "n", some 26⟩], quote := "Soak the dummy assembly, without suit" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.184», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "person testing shoulder", what := "seat dummy without back support, align torso, and adjust elastic cord", amt := "27.5 to 32.5 N, 100 ±5 mm", quote := "dummy is seated, as shown in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.184», "b/3", some 4⟩, rules := [{ kind := .effect, who := "impactor", what := "is the same as defined in § 572.189(a)", refs := [⟨UsLaw.Cfr.T49.«s572.189», "a", some 0⟩], quote := "impactor is the same as defined" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.184», "b/4", some 5⟩, rules := [{ kind := .procedure, who := "person testing shoulder", what := "guide impactor horizontally within ±0.5 degrees and aligned with pivot bolt", amt := "±0.5 degrees, <= 5 mm", quote := "impactor is guided, if needed, so" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.184», "b/5", some 6⟩, rules := [{ kind := .procedure, who := "person testing shoulder", what := "impact dummy shoulder at 4.3±0.1 m/s", amt := "4.3±0.1 m/s", quote := "impactor impacts the dummy's shoulder at" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.184», "c", some 7⟩, rules := [{ kind := .effect, who := "impactor peak acceleration", what := "between 7.5 g's and 10.5 g's during pendulum dummy contact", amt := "7.5 g's to 10.5 g's", quote := "peak acceleration of the impactor is" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s572_185 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.185»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.185», "a", some 0⟩, rules := [{ kind := .duty, who := "thorax assembly", what := "meet requirements of both paragraphs (b) and (c)", quote := "dummy must meet the requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.185», "b", some 1⟩, rules := [{ kind := .duty, who := "rib modules", what := "meet performance requirements in paragraph (b)(2)", when := "subjected to procedures in paragraph (b)(1)", refs := [⟨UsLaw.Cfr.T49.«s572.185», "b/1", some 2⟩, ⟨UsLaw.Cfr.T49.«s572.185», "b/2", some 11⟩], quote := "rib modules shall meet performance" },
+        { kind := .duty, who := "tester", what := "test each rib at both drop heights", refs := [⟨UsLaw.Cfr.T49.«s572.185», "b/1/v/A", some 8⟩, ⟨UsLaw.Cfr.T49.«s572.185», "b/1/v/B", some 9⟩], quote := "Each rib is tested at both" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.185», "b/1/i", some 3⟩, rules := [{ kind := .procedure, who := "tester", what := "soak rib modules in test environment per § 572.189(n)", refs := [⟨UsLaw.Cfr.T49.«s572.189», "n", some 26⟩], quote := "Soak the rib modules (175-4002)" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.185», "b/1/ii", some 4⟩, rules := [{ kind := .procedure, who := "tester", what := "mount rib module rigidly in drop test fixture", quote := "Mount the rib module rigidly" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.185», "b/1/iii", some 5⟩, rules := [{ kind := .effect, who := "drop test fixture", what := "contain free fall guided mass of 7.78±0.01 kg", quote := "drop test fixture contains a free" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.185», "b/1/iv", some 6⟩, rules := [{ kind := .procedure, who := "tester", what := "align drop mass centerpoint to centerline within ±2.5 mm", quote := "Align the vertical longitudinal centerline" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.185», "b/1/v", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.185», "b/1/v/A", some 8⟩, rules := [{ kind := .procedure, who := "tester", what := "drop impacting mass from 459 ±5 mm", quote := "(A) 459 ±5 mm" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.185», "b/1/v/B", some 9⟩, rules := [{ kind := .procedure, who := "tester", what := "drop impacting mass from 815 ±8 mm", quote := "(B) 815 ±8 mm" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.185», "b/1/vi", some 10⟩, rules := [{ kind := .procedure, who := "tester", what := "wait at least 5 minutes between impacts in single cycle", quote := "not less than five (5) minutes" },
+        { kind := .procedure, who := "tester", what := "wait at least 30 minutes between cycles of same module", quote := "not less than thirty (30) minutes" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.185», "b/2", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.185», "b/2/i", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.185», "b/2/i/A", some 13⟩, rules := [{ kind := .effect, who := "rib module", what := "deflect between 36 mm and 40 mm", when := "impacted by mass dropped from 459 mm", quote := "Not less than 36 mm" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.185», "b/2/i/B", some 14⟩, rules := [{ kind := .effect, who := "rib module", what := "deflect between 46 mm and 51 mm", when := "impacted by mass dropped from 815 mm", quote := "Not less than 46 mm" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.185», "c", some 15⟩, rules := [{ kind := .duty, who := "thorax", what := "meet performance requirements in paragraph (c)(2)", when := "subjected to procedures in paragraph (c)(1)", refs := [⟨UsLaw.Cfr.T49.«s572.185», "c/1", some 16⟩, ⟨UsLaw.Cfr.T49.«s572.185», "c/2", some 23⟩], quote := "thorax shall meet the performance" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.185», "c/1/i", some 17⟩, rules := [{ kind := .procedure, who := "tester", what := "soak dummy assembly with specified components removed per § 572.189(n)", refs := [⟨UsLaw.Cfr.T49.«s572.189», "n", some 26⟩], quote := "Soak the dummy assembly (175-0000)" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.185», "c/1/ii", some 18⟩, rules := [{ kind := .procedure, who := "tester", what := "seat dummy on flat rigid surface covered by Teflon sheets", quote := "dummy is seated, as shown in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.185», "c/1/iii", some 19⟩, rules := [{ kind := .effect, who := "impactor", what := "be same as defined in § 572.189(a)", refs := [⟨UsLaw.Cfr.T49.«s572.189», "a", some 0⟩], quote := "impactor is the same as defined" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.185», "c/1/iv", some 20⟩, rules := [{ kind := .procedure, who := "tester", what := "guide impactor to specified angle and position limits", quote := "impactor is guided, if needed" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.185», "c/1/v", some 21⟩, rules := [{ kind := .procedure, who := "tester", what := "impact dummy thorax with impactor at 5.5 ±0.1 m/s", quote := "impactor impacts the dummy's thorax" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.185», "c/1/vi", some 22⟩, rules := [{ kind := .effect, who := "time zero", what := "be as defined in § 572.189(k)", refs := [⟨UsLaw.Cfr.T49.«s572.189», "k", some 20⟩], quote := "Time zero is defined in § 572.189(k)" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.185», "c/2/i", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.185», "c/2/i/A", some 25⟩, rules := [{ kind := .effect, who := "upper rib", what := "deflect between 34 mm and 41 mm", quote := "Upper rib not less than 34" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.185», "c/2/i/B", some 26⟩, rules := [{ kind := .effect, who := "middle rib", what := "deflect between 37 mm and 45 mm", quote := "Middle rib not less than 37" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.185», "c/2/i/C", some 27⟩, rules := [{ kind := .effect, who := "lower rib", what := "deflect between 37 mm and 44 mm", quote := "Lower rib not less than 37" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.185», "c/2/ii", some 28⟩, rules := [{ kind := .effect, who := "impactor force", what := "equal product of probe acceleration and mass", quote := "force shall be computed as the" },
+        { kind := .effect, who := "peak impactor force", what := "be between 5100 N and 6200 N", when := "after 6 ms from time zero", quote := "peak impactor force at any time" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 17, some 18, some 19, some 20, some 21, some 22, some 24, some 25, some 26, some 27, some 28] }
+
+noncomputable def c_s572_186 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.186»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.186», "a", some 0⟩, rules := [{ kind := .duty, who := "abdomen assembly", what := "meet performance requirements in (c)", when := "subjected to test procedures in (b)", refs := [⟨UsLaw.Cfr.T49.«s572.186», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s572.186», "c", some 8⟩], quote := "abdomen assembly shall meet performance" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.186», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.186», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "tester", what := "soak dummy assembly without suit and pad per § 572.189(n)", refs := [⟨UsLaw.Cfr.T49.«s572.189», "n", some 26⟩], quote := "Soak the dummy assembly (175-0000)" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.186», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "tester", what := "seat dummy as shown in Figure U5", quote := "dummy is seated as shown in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.186», "b/3", some 4⟩, rules := [{ kind := .effect, who := "abdomen impactor", what := "be probe per § 572.189(a) with specified block affixed", refs := [⟨UsLaw.Cfr.T49.«s572.189», "a", some 0⟩], quote := "abdomen impactor is the same as" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.186», "b/4", some 5⟩, rules := [{ kind := .procedure, who := "tester", what := "guide impactor to specified angle and alignment", quote := "impactor is guided, if needed" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.186», "b/5", some 6⟩, rules := [{ kind := .procedure, who := "tester", what := "impact dummy abdomen at 4.0 ±0.1 m/s", quote := "impactor impacts the dummy's abdomen" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.186», "b/6", some 7⟩, rules := [{ kind := .effect, who := "time zero", what := "be as defined in § 572.189(k)", refs := [⟨UsLaw.Cfr.T49.«s572.189», "k", some 20⟩], quote := "Time zero is defined in § 572.189(k)" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.186», "c", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.186», "c/1", some 9⟩, rules := [{ kind := .effect, who := "maximum sum of forces", what := "be between 2200 N and 2700 N", when := "between 10 ms and 12.3 ms from time zero", quote := "maximum sum of the forces of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.186», "c/2", some 10⟩, rules := [{ kind := .effect, who := "maximum impactor force", what := "be between 4000 N and 4800 N", when := "between 10.6 ms and 13.0 ms from time zero", quote := "Maximum impactor force (impact probe acceleration" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s572_187 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.187»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.187», "a", some 0⟩, rules := [{ kind := .duty, who := "lumbar spine-headform assembly", what := "meet performance requirements in (c)", when := "subjected to test procedures in (b)", refs := [⟨UsLaw.Cfr.T49.«s572.187», "b/1", some 2⟩, ⟨UsLaw.Cfr.T49.«s572.187», "c/1", some 8⟩], quote := "lumbar spine-headform assembly shall meet" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.187», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "tester", what := "soak lumbar spine-headform assembly per § 572.189(n)", refs := [⟨UsLaw.Cfr.T49.«s572.189», "n", some 26⟩], quote := "Soak the lumbar spine-headform assembly" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.187», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "tester", what := "attach assembly to pendulum fixture and torque nut to 50±5 in-lb", refs := [⟨UsLaw.Cfr.T49.«s572.183», "b/2", some 3⟩], quote := "Attach the lumbar spine-headform assembly" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.187», "b/3", some 4⟩, rules := [{ kind := .procedure, who := "tester", what := "release pendulum to achieve impact velocity of 6.05 ±0.1 m/s", quote := "Release the pendulum from a height" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.187», "b/4", some 5⟩, rules := [{ kind := .procedure, who := "tester", what := "allow lumbar spine to flex without contacting any object", quote := "Allow the lumbar spine to flex" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.187», "b/5", some 6⟩, rules := [{ kind := .effect, who := "time zero", what := "be as defined in § 572.189(j)", refs := [⟨UsLaw.Cfr.T49.«s572.189», "j", some 15⟩], quote := "Time zero is defined in § 572.189(j)" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.187», "c/1", some 8⟩, rules := [{ kind := .procedure, who := "tester", what := "characterize pendulum deceleration pulse by integrating filtered acceleration response", quote := "pendulum deceleration pulse is to be" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.187», "c/2", some 9⟩, rules := [{ kind := .effect, who := "maximum rotation", what := "be 45 to 55 degrees relative to pendulum axis", when := "between 39 and 53 ms from time zero", quote := "maximum rotation in the lateral direction" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.187», "c/3", some 10⟩, rules := [{ kind := .effect, who := "decaying headform rotation curve", what := "cross zero angle between 37 ms and 57 ms after peak", quote := "decaying headform rotation vs. time curve" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10] }
+
+noncomputable def c_s572_188 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.188»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.188», "a", some 0⟩, rules := [{ kind := .duty, who := "pelvis assembly", what := "meet performance requirements in (c)", when := "subjected to test procedures in (b)", refs := [⟨UsLaw.Cfr.T49.«s572.188», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s572.188», "c/1", some 9⟩], quote := "pelvis assembly shall meet performance" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.188», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.188», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "tester", what := "soak dummy assembly without suit and pad per § 572.189(n)", refs := [⟨UsLaw.Cfr.T49.«s572.189», "n", some 26⟩], quote := "Soak the dummy assembly (175-0000)" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.188», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "tester", what := "seat dummy as specified in Figure U6", quote := "dummy is seated as specified in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.188», "b/3", some 4⟩, rules := [{ kind := .effect, who := "pelvis impactor", what := "be as specified in § 572.189(a)", refs := [⟨UsLaw.Cfr.T49.«s572.189», "a", some 0⟩], quote := "pelvis impactor is the same as" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.188», "b/4", some 5⟩, rules := [{ kind := .procedure, who := "tester", what := "guide impactor to specified angle and alignment limits", quote := "impactor is guided, if needed" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.188», "b/5", some 6⟩, rules := [{ kind := .procedure, who := "tester", what := "impact dummy pelvis at 4.3 ±0.1 m/s", quote := "impactor impacts the dummy's pelvis" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.188», "b/6", some 7⟩, rules := [{ kind := .effect, who := "time zero", what := "be as defined in § 572.189(k)", refs := [⟨UsLaw.Cfr.T49.«s572.189», "k", some 20⟩], quote := "Time zero is defined in § 572.189(k)" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.188», "c/1", some 9⟩, rules := [{ kind := .effect, who := "impactor force", what := "be between 4,700 N and 5,400 N", when := "between 11.8 ms and 16.1 ms from time zero", quote := "impactor force (probe acceleration multiplied by" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.188», "c/2", some 10⟩, rules := [{ kind := .effect, who := "pubic symphysis load", what := "be between 1,230 N and 1,590 N", when := "between 12.2 ms and 17.0 ms from time zero", quote := "pubic symphysis load, measured with" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10] }
+
+noncomputable def c_s572_189 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.189»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.189», "a", some 0⟩, rules := [{ kind := .effect, who := "test probe", what := "meet specifications of § 572.36(a) and specified probe parameters", refs := [⟨UsLaw.Cfr.T49.«s572.36», "a", some 0⟩], quote := "test probe for lateral shoulder" },
+        { kind := .prohibition, who := "tester", what := "allow probe attachments or cables to contact dummy during test", quote := "No suspension hardware, suspension cables" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.189», "b", some 1⟩, rules := [{ kind := .effect, who := "accelerometers", what := "conform to specifications of SA572-S4", quote := "Accelerometers for the head, the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.189», "c", some 2⟩, rules := [{ kind := .effect, who := "rotary potentiometer", what := "conform to SA572-53", quote := "Rotary potentiometer for the neck" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.189», "d", some 3⟩, rules := [{ kind := .effect, who := "linear position transducer", what := "conform to SA572-S69", quote := "Linear position transducer for the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.189», "e", some 4⟩, rules := [{ kind := .effect, who := "load sensors", what := "conform to specifications of SA572-S75", quote := "Load sensors for the abdomen" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.189», "f", some 5⟩, rules := [{ kind := .effect, who := "load sensor", what := "conform to specifications of SA572-77", quote := "Load sensor for the pubic" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.189», "g", some 6⟩, rules := [{ kind := .effect, who := "load sensor", what := "conform to specifications of SA572-76", quote := "Load sensor for the lumbar" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.189», "h", some 7⟩, rules := [{ kind := .effect, who := "instrumentation and sensors", what := "conform to Recommended Practice SAE J-211", exc := ["noted otherwise"], quote := "Instrumentation and sensors conform to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.189», "i", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.189», "i/1", some 9⟩, rules := [{ kind := .effect, who := "head acceleration measurement", what := "be digitally filtered CFC 1000", quote := "Head acceleration—Digitally filtered CFC 1000" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.189», "i/2", some 10⟩, rules := [{ kind := .effect, who := "neck and lumbar spine rotations", what := "be digitally filtered CFC 180", quote := "Neck and lumbar spine rotations—Digitally" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.189», "i/3", some 11⟩, rules := [{ kind := .effect, who := "neck and lumbar pendulum accelerations", what := "be digitally filtered CFC 60", quote := "Neck and lumbar spine pendulum" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.189», "i/4", some 12⟩, rules := [{ kind := .effect, who := "specified impactor accelerations", what := "be digitally filtered CFC 180", quote := "Pelvis, shoulder, thorax without arm" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.189», "i/5", some 13⟩, rules := [{ kind := .effect, who := "abdominal and pubic symphysis force", what := "be digitally filtered at CFC 600", quote := "Abdominal and pubic symphysis force—Digitally" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.189», "i/6", some 14⟩, rules := [{ kind := .effect, who := "thorax deflection measurement", what := "be digitally filtered CFC 180", quote := "Thorax deflection—Digitally filtered CFC 180" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.189», "j/1", some 16⟩, rules := [{ kind := .procedure, who := "tester", what := "filter pendulum acceleration data using SAE J211 CFC 60 filter", quote := "Filter the pendulum acceleration data" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.189», "j/2", some 17⟩, rules := [{ kind := .procedure, who := "tester", what := "determine time when filtered acceleration first crosses −10 g", quote := "Determine the time when the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.189», "j/3", some 18⟩, rules := [{ kind := .effect, who := "T0", what := "T10 − Tm", quote := "Calculate time-zero: T0 = T10−Tm" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.189», "j/4", some 19⟩, rules := [{ kind := .procedure, who := "tester", what := "set data time-zero to sample number nearest calculated T0", quote := "Set the data time-zero to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.189», "k/1", some 21⟩, rules := [{ kind := .procedure, who := "tester", what := "filter pendulum acceleration data using SAE J211 CFC 180 filter", quote := "Filter the pendulum acceleration data using" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.189», "k/2", some 22⟩, rules := [{ kind := .procedure, who := "tester", what := "determine time when filtered data first crosses −1.0 m/s2", quote := "Determine the time when the filtered" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.189», "k/3", some 23⟩, rules := [{ kind := .procedure, who := "tester", what := "set data time-zero to sample number of new T0", quote := "Set the data time-zero to the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.189», "l", some 24⟩, rules := [{ kind := .effect, who := "accelerometer mountings", what := "have no resonance within 3 times applicable channel class range", quote := "Mountings for the head, spine" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.189», "m", some 25⟩, rules := [{ kind := .effect, who := "limb joints", what := "be set at force between 1 to 2 G's", quote := "Limb joints of the test dummy" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.189», "n", some 26⟩, rules := [{ kind := .procedure, who := "tester", what := "conduct tests at 20.6–22.2 °C and 10–70% relative humidity", exc := ["specified otherwise"], quote := "Performance tests are conducted, unless" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.189», "o", some 27⟩, rules := [{ kind := .procedure, who := "tester", what := "separate tests of same component or dummy by at least 30 minutes", exc := ["otherwise specified"], quote := "Certification tests of the same component" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 16, some 17, some 18, some 19, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
+
+noncomputable def c_s572_19 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.19»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.19», "a", some 0⟩, rules := [{ kind := .definition, who := "lumbar spine, abdomen and pelvis", what := "torso part SA 103C 030 conforming to drawing SA 103C 002", quote := "The lumbar spine, abdomen, and pelvis" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.19», "b", some 1⟩, rules := [{ kind := .duty, who := "lumbar spine assembly", what := "flex 40 degrees at 34 to 47 pounds and return within 5 degrees", cond := ["force continuously applied in accordance with paragraph (c)"], amt := "34 to 47 pounds", refs := [⟨UsLaw.Cfr.T49.«s572.19», "c", some 2⟩], quote := "lumbar spine assembly shall flex by an" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.19», "c/1", some 3⟩, rules := [{ kind := .procedure, who := "tester", what := "position dummy without lower legs upright seated with components clean dry", quote := "The dummy with lower legs removed is" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.19», "c/2", some 4⟩, rules := [{ kind := .procedure, who := "tester", what := "attach pelvis and legs, torque femur screws, and install neck adapter", amt := "50 inch pounds", quote := "Attach the pelvis to the seating surface" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.19», "c/3", some 5⟩, rules := [{ kind := .procedure, who := "tester", what := "flex thorax forward 50 degrees and return rearward to initial position", amt := "50 degrees", quote := "Flex the thorax forward 50 degrees and" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.19», "c/4", some 6⟩, rules := [{ kind := .procedure, who := "tester", what := "apply pull force to 40 degrees flexion, hold, release, and measure return", amt := "40 degrees", quote := "Apply a forward pull force in the" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s572_190 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.190»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.190», "a", some 0⟩, rules := [{ kind := .effect, who := "specified materials", what := "be incorporated into Subpart by reference", quote := "materials are hereby incorporated into this" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.190», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.190», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.190», "a/2/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.190», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.190», "a/2/iii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.190», "a/2/iv", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.190», "a/2/v", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.190», "a/2/vi", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.190», "a/2/vii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.190», "a/2/viii", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.190», "a/2/ix", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.190», "a/2/x", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.190», "a/2/xi", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.190», "a/2/xii", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.190», "a/2/xiii", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.190», "a/3", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.190», "a/4", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.190», "a/5", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.190», "b", some 19⟩, rules := [{ kind := .permission, who := "public", what := "inspect incorporated materials at DOT, NARA, or Regulations.gov", quote := "Copies of the materials may be" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.190», "c", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.190», "c/1", some 21⟩, rules := [{ kind := .effect, who := "specified drawing packages and PADI", what := "be available through Regulations.gov and Leet-Melbrook", quote := "incorporated materials are available as" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.190», "c/2", some 22⟩, rules := [{ kind := .effect, who := "SAE materials", what := "be available from Society of Automotive Engineers, Inc.", quote := "SAE materials referred to in paragraphs" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
+
+noncomputable def c_s572_191 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.191»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.191», "a", some 0⟩, rules := [{ kind := .definition, who := "SID-IIsD Side Impact Crash Test Dummy", what := "small adult female dummy defined by specified drawings, list, and manuals", refs := [⟨UsLaw.Cfr.T49.«s572.191», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s572.191», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s572.191», "a/3", some 3⟩, ⟨UsLaw.Cfr.T49.«s572.191», "a/4", some 4⟩, ⟨UsLaw.Cfr.T49.«s572.191», "a/5", some 5⟩], quote := "SID-IIsD Side Impact Crash Test Dummy" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.191», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.191», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.191», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.191», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.191», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.191», "b", some 6⟩, rules := [{ kind := .effect, who := "exterior dimensions", what := "be as shown in drawing 180-0000 sheet 3 of 5", quote := "Exterior dimensions of the SID-IIsD" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.191», "c", some 7⟩, rules := [{ kind := .effect, who := "weights and center of gravity locations", what := "be as shown in drawing 180-0000 sheet 4 of 5", quote := "Weights and center of gravity locations" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.191», "d", some 8⟩, rules := [{ kind := .effect, who := "adjacent segments", what := "be joined without additional contact between metallic elements", quote := "Adjacent segments are joined in a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.191», "e", some 9⟩, rules := [{ kind := .duty, who := "dummy", what := "conform to Subpart V before use in tests similar to Standard 214", refs := [⟨UsLaw.Cfr.T49.«s571.214», "", none⟩], quote := "dummy conforms to this Subpart in" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s572_192 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.192»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.192», "a", some 0⟩, rules := [{ kind := .duty, who := "head assembly", what := "meet performance requirements in (c)", when := "tested to procedure in (b)", refs := [⟨UsLaw.Cfr.T49.«s572.192», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s572.192», "c", some 2⟩], quote := "head assembly shall meet performance" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.192», "b", some 1⟩, rules := [{ kind := .procedure, who := "tester", what := "test head according to procedure in 49 CFR 572.112(a)", refs := [⟨UsLaw.Cfr.T49.«s572.112», "a", some 0⟩], quote := "head shall be tested according to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.192», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.192», "c/1", some 3⟩, rules := [{ kind := .effect, who := "peak resultant acceleration", what := "be between 115 g and 137 g", when := "dropped per § 572.112(a)", refs := [⟨UsLaw.Cfr.T49.«s572.112», "a", some 0⟩], quote := "measured peak resultant acceleration shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.192», "c/2", some 4⟩, rules := [{ kind := .effect, who := "post-pulse oscillations", what := "not exceed 15% zero to peak of main pulse", quote := "oscillations occurring after the main acceleration" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.192», "c/3", some 5⟩, rules := [{ kind := .effect, who := "longitudinal acceleration vector", what := "not exceed 15 g", quote := "longitudinal acceleration vector (anterior-posterior direction)" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s572_193 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.193»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.193», "a", some 0⟩, rules := [{ kind := .duty, who := "neck-headform assembly", what := "meet performance requirements in (c)", when := "subjected to test procedure in (b)", refs := [⟨UsLaw.Cfr.T49.«s572.193», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s572.193», "c", some 8⟩], quote := "neck-headform assembly shall meet the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.193», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.193», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "tester", what := "soak assembly per 49 CFR 572.200(j)", refs := [⟨UsLaw.Cfr.T49.«s572.200», "j", some 16⟩], quote := "Soak the assembly in a test" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.193», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "tester", what := "attach neck-headform assembly to pendulum test fixture", refs := [⟨UsLaw.Cfr.T49.«s572.33», "", none⟩], quote := "Attach the neck-headform assembly, as" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.193», "b/3", some 4⟩, rules := [{ kind := .procedure, who := "tester", what := "release pendulum to achieve velocity of 5.57 ±0.06 m/s", quote := "Release the pendulum from a height" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.193», "b/4", some 5⟩, rules := [{ kind := .procedure, who := "tester", what := "allow neck to flex without assembly contacting any object", quote := "neck flexes without the neck-headform" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.193», "b/5", some 6⟩, rules := [{ kind := .definition, who := "time zero", what := "time of initial contact between striker plate and deceleration mechanism", quote := "Time zero is defined as the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.193», "b/6", some 7⟩, rules := [{ kind := .procedure, who := "tester", what := "allow at least 30 minutes between tests on same neck", quote := "Allow a period of at least" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.193», "c", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.193», "c/1", some 9⟩, rules := [{ kind := .effect, who := "pendulum deceleration pulse", what := "meet specified peak delta-V velocity limits by time", quote := "pendulum deceleration pulse is characterized in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.193», "c/2", some 10⟩, rules := [{ kind := .effect, who := "maximum translation-rotation", what := "be 71 to 81 degrees with respect to pendulum axis", when := "between 50 and 70 ms from time zero", quote := "maximum translation-rotation of the midsagittal" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.193», "c/3", some 11⟩, rules := [{ kind := .effect, who := "peak occipital condyle moment", what := "be between −44 Nm and −36 Nm", quote := "Peak occipital condyle moment shall not" },
+        { kind := .effect, who := "Mx(oc)", what := "Mx + 0.01778 * Fy", quote := "Mx(oc) 1 = Mx + 0.01778Fy" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.193», "c/4", some 12⟩, rules := [{ kind := .effect, who := "decaying moment", what := "cross 0 Nm line between 102 ms and 126 ms after time zero", quote := "decaying moment shall cross the 0" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s572_194 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.194»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.194», "a", some 0⟩, rules := [{ kind := .duty, who := "tester", what := "dummy shall meet performance requirements of paragraph (c)", when := "subjected to test procedure in (b)", refs := [⟨UsLaw.Cfr.T49.«s572.194», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s572.194», "c", some 13⟩, ⟨UsLaw.Cfr.T49.«s572.200», "d", some 3⟩], quote := "the shoulder shall meet the performance" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.194», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "tester", what := "soak dummy assembly in test environment specified in 49 CFR 572.200(j)", refs := [⟨UsLaw.Cfr.T49.«s572.200», "j", some 16⟩], quote := "Soak the dummy assembly (180-0000)" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.194», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "tester", what := "seat dummy on certification bench covered with 2 mm PTFE sheet", quote := "Seat the dummy, outfitted with the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.194», "b/3", some 4⟩, rules := [{ kind := .procedure, who := "tester", what := "align outermost pelvis flesh tangent to plane within 10 mm of bench edge", quote := "Align the outermost portion of the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.194», "b/4", some 5⟩, rules := [{ kind := .procedure, who := "tester", what := "push dummy at knees and mid-sternum until back contacts seat back", quote := "Push the dummy at the knees" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.194», "b/5", some 6⟩, rules := [{ kind := .procedure, who := "tester", what := "maintain shoulder rib mount orientation fore-and-aft at 24.6 ±2.0 degrees horizontal", refs := [⟨UsLaw.Cfr.T49.«s572.194», "b/3", some 4⟩, ⟨UsLaw.Cfr.T49.«s572.194», "b/4", some 5⟩], quote := "top of the shoulder rib mount" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.194», "b/6", some 7⟩, rules := [{ kind := .procedure, who := "tester", what := "adjust leg orientation symmetrically, thighs touching seat, knees close, feet touching", quote := "Adjust orientation of the legs such" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.194», "b/7", some 8⟩, rules := [{ kind := .procedure, who := "tester", what := "orient arm forward at 90 ±2 degrees relative to spine box", quote := "Orient the arm to point forward" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.194», "b/8", some 9⟩, rules := [{ kind := .effect, who := "impactor", what := "impactor is specified in 49 CFR 572.200(a)", refs := [⟨UsLaw.Cfr.T49.«s572.200», "a", some 0⟩], quote := "The impactor is specified in 49" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.194», "b/9", some 10⟩, rules := [{ kind := .procedure, who := "tester", what := "guide impactor within ±1 degree horizontal and perpendicular, centerpoint within 2 mm", quote := "The impactor is guided, if needed," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.194», "b/10", some 11⟩, rules := [{ kind := .procedure, who := "tester", what := "impact dummy arm-shoulder at 4.3 ±0.1 m/s meeting paragraph (b)(9) requirements", refs := [⟨UsLaw.Cfr.T49.«s572.194», "b/9", some 10⟩], quote := "The dummy's arm-shoulder is impacted" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.194», "b/11", some 12⟩, rules := [{ kind := .procedure, who := "tester", what := "allow at least 30 minutes between successive shoulder assembly tests", amt := ">= 30 minutes", quote := "Allow a period of at least" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.194», "c", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.194», "c/1", some 14⟩, rules := [{ kind := .duty, who := "dummy shoulder", what := "shoulder shall compress between 28 mm and 37 mm", when := "impactor in contact with arm", amt := "28 mm to 37 mm", refs := [⟨UsLaw.Cfr.T49.«s572.194», "a", some 0⟩], quote := "the shoulder shall compress not less" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.194», "c/2", some 15⟩, rules := [{ kind := .duty, who := "dummy", what := "peak lateral acceleration of upper spine shall be 17 g to 22 g", amt := "17 g to 22 g", quote := "Peak lateral acceleration of the upper" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.194», "c/3", some 16⟩, rules := [{ kind := .duty, who := "impactor", what := "peak impactor acceleration shall be not less than 13 g and not more than 18 g", amt := "13 g to 18 g", quote := "Peak impactor acceleration shall be not" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s572_195 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.195»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.195», "a", some 0⟩, rules := [{ kind := .duty, who := "tester", what := "dummy thorax shall meet performance requirements of paragraph (c)", when := "subjected to test procedure in (b)", refs := [⟨UsLaw.Cfr.T49.«s572.195», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s572.195», "c", some 14⟩, ⟨UsLaw.Cfr.T49.«s572.200», "d", some 3⟩], quote := "the thorax shall meet performance requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.195», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "tester", what := "soak dummy assembly in test environment specified in 49 CFR 572.200(j)", refs := [⟨UsLaw.Cfr.T49.«s572.200», "j", some 16⟩], quote := "Soak the dummy assembly (180-0000)" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.195», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "tester", what := "seat dummy on certification bench covered with 2-mm-thick PTFE sheet", quote := "Seat the dummy, outfitted with the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.195», "b/3", some 4⟩, rules := [{ kind := .procedure, who := "tester", what := "align pelvis flesh tangent to plane within 10 mm of bench edge", quote := "Align the outermost portion of the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.195», "b/4", some 5⟩, rules := [{ kind := .procedure, who := "tester", what := "push dummy at knees and mid-sternum until back contacts seat back", quote := "Push the dummy at the knees" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.195», "b/5", some 6⟩, rules := [{ kind := .procedure, who := "tester", what := "maintain shoulder rib mount orientation fore-and-aft at 24.6 ±2.0 degrees horizontal", refs := [⟨UsLaw.Cfr.T49.«s572.195», "b/3", some 4⟩, ⟨UsLaw.Cfr.T49.«s572.195», "b/4", some 5⟩], quote := "top of the shoulder rib mount" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.195», "b/6", some 7⟩, rules := [{ kind := .procedure, who := "tester", what := "adjust leg orientation symmetrically, thighs touching seat, knees close, feet touching", quote := "Adjust orientation of the legs such" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.195», "b/7", some 8⟩, rules := [{ kind := .procedure, who := "tester", what := "orient arm downward to lowest detent parallel to spine box", quote := "Orient the arm downward to the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.195», "b/8", some 9⟩, rules := [{ kind := .effect, who := "impactor", what := "impactor is specified in 49 CFR 572.200(a)", refs := [⟨UsLaw.Cfr.T49.«s572.200», "a", some 0⟩], quote := "The impactor is specified in 49" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.195», "b/9", some 10⟩, rules := [{ kind := .procedure, who := "tester", what := "guide impactor within ±1 degree horizontal and perpendicular, centerpoint within 2 mm", quote := "The impactor is guided, if needed," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.195», "b/10", some 11⟩, rules := [{ kind := .procedure, who := "tester", what := "impact dummy arm at 6.7 ±0.1 m/s", amt := "6.7 ±0.1 m/s", quote := "The dummy's arm is impacted at" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.195», "b/11", some 12⟩, rules := [{ kind := .definition, who := "time zero", what := "time of contact between impact probe and arm", quote := "Time zero is defined as the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.195», "b/12", some 13⟩, rules := [{ kind := .procedure, who := "tester", what := "allow at least 30 minutes between successive thorax assembly tests", amt := ">= 30 minutes", quote := "Allow a period of at least" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.195», "c", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.195», "c/1", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.195», "c/1/i", some 16⟩, rules := [{ kind := .duty, who := "dummy shoulder", what := "shoulder deflection shall be 31 mm to 40 mm", when := "impactor in contact with arm", amt := "31 mm to 40 mm", quote := "Shoulder not less than 31 mm" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.195», "c/1/ii", some 17⟩, rules := [{ kind := .duty, who := "dummy thorax", what := "upper thorax rib deflection shall be 25 mm to 32 mm", when := "impactor in contact with arm", amt := "25 mm to 32 mm", quote := "Upper thorax rib not less than" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.195», "c/1/iii", some 18⟩, rules := [{ kind := .duty, who := "dummy thorax", what := "middle thorax rib deflection shall be 30 mm to 36 mm", when := "impactor in contact with arm", amt := "30 mm to 36 mm", quote := "Middle thorax rib not less than" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.195», "c/1/iv", some 19⟩, rules := [{ kind := .duty, who := "dummy thorax", what := "lower thorax rib deflection shall be 32 mm to 38 mm", when := "impactor in contact with arm", amt := "32 mm to 38 mm", quote := "Lower thorax rib not less than" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.195», "c/2", some 20⟩, rules := [{ kind := .duty, who := "dummy", what := "peak lateral acceleration of T1 is 34-43 g and T12 is 29-37 g", amt := "T1: 34-43 g; T12: 29-37 g", quote := "Peak lateral acceleration of the upper" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.195», "c/3", some 21⟩, rules := [{ kind := .duty, who := "impactor", what := "peak impactor acceleration after 5 ms shall be 30 g to 36 g", when := "after 5 ms after time zero", amt := "30 g to 36 g", refs := [⟨UsLaw.Cfr.T49.«s572.195», "b/11", some 12⟩], quote := "Peak impactor acceleration after 5 ms" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
+
+noncomputable def c_s572_196 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.196»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.196», "a", some 0⟩, rules := [{ kind := .duty, who := "tester", what := "dummy thorax shall meet performance requirements of paragraph (c)", when := "subjected to test procedure in (b)", refs := [⟨UsLaw.Cfr.T49.«s572.196», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s572.196», "c", some 12⟩, ⟨UsLaw.Cfr.T49.«s572.200», "d", some 3⟩], quote := "thorax shall meet the performance requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.196», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "tester", what := "soak dummy assembly in test environment specified in 49 CFR 572.200(j)", refs := [⟨UsLaw.Cfr.T49.«s572.200», "j", some 16⟩], quote := "Soak the dummy assembly (180-0000)" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.196», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "tester", what := "seat dummy on calibration bench covered with 2-mm-thick PTFE sheet", quote := "Seat the dummy, outfitted with the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.196», "b/3", some 4⟩, rules := [{ kind := .procedure, who := "tester", what := "align pelvis flesh tangent to plane within 10 mm of bench edge", quote := "Align the outermost portion of the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.196», "b/4", some 5⟩, rules := [{ kind := .procedure, who := "tester", what := "push dummy at knees and mid-sternum until back contacts seat back", quote := "Push the dummy at the knees" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.196», "b/5", some 6⟩, rules := [{ kind := .procedure, who := "tester", what := "maintain shoulder rib mount orientation fore-and-aft at 24.6 ±2.0 degrees horizontal", refs := [⟨UsLaw.Cfr.T49.«s572.196», "b/3", some 4⟩, ⟨UsLaw.Cfr.T49.«s572.196», "b/4", some 5⟩], quote := "top of the shoulder rib mount" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.196», "b/6", some 7⟩, rules := [{ kind := .procedure, who := "tester", what := "adjust leg orientation symmetrically, thighs touching seat, knees close, feet touching", quote := "Adjust orientation of the legs such" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.196», "b/7", some 8⟩, rules := [{ kind := .effect, who := "impactor", what := "impactor is specified in 49 CFR 572.200(a)", refs := [⟨UsLaw.Cfr.T49.«s572.200», "a", some 0⟩], quote := "The impactor is specified in 49" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.196», "b/8", some 9⟩, rules := [{ kind := .procedure, who := "tester", what := "guide impactor within 1 degree horizontal and perpendicular, centerpoint within 2 mm", quote := "The impactor is guided, if needed," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.196», "b/9", some 10⟩, rules := [{ kind := .procedure, who := "tester", what := "impact dummy thorax at 4.3 ±0.1 m/s", amt := "4.3 ±0.1 m/s", quote := "The dummy's thorax is impacted at" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.196», "b/10", some 11⟩, rules := [{ kind := .procedure, who := "tester", what := "allow at least 30 minutes between successive thorax assembly tests", amt := ">= 30 minutes", quote := "Allow a period of at least" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.196», "c", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.196», "c/1", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.196», "c/1/i", some 14⟩, rules := [{ kind := .duty, who := "dummy thorax", what := "upper thorax rib deflection shall be 32 mm to 40 mm", when := "impactor in contact with dummy thorax", amt := "32 mm to 40 mm", quote := "Upper thorax rib not less than" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.196», "c/1/ii", some 15⟩, rules := [{ kind := .duty, who := "dummy thorax", what := "middle thorax rib deflection shall be 39 mm to 45 mm", when := "impactor in contact with dummy thorax", amt := "39 mm to 45 mm", quote := "Middle thorax rib not less than" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.196», "c/1/iii", some 16⟩, rules := [{ kind := .duty, who := "dummy thorax", what := "lower thorax rib deflection shall be 35 mm to 43 mm", when := "impactor in contact with dummy thorax", amt := "35 mm to 43 mm", quote := "Lower thorax rib not less than" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.196», "c/2", some 17⟩, rules := [{ kind := .duty, who := "dummy", what := "peak acceleration of T1 is 13-17 g and T12 is 7-11 g", amt := "T1: 13-17 g; T12: 7-11 g", quote := "Peak acceleration of the upper spine" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.196», "c/3", some 18⟩, rules := [{ kind := .duty, who := "impactor", what := "peak impactor acceleration shall be 14 g to 18 g", amt := "14 g to 18 g", quote := "Peak impactor acceleration shall not be" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
+
+noncomputable def c_s572_197 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.197»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.197», "a", some 0⟩, rules := [{ kind := .duty, who := "tester", what := "dummy abdomen shall meet performance requirements of paragraph (c)", when := "subjected to test procedure in (b)", refs := [⟨UsLaw.Cfr.T49.«s572.197», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s572.197», "c", some 12⟩, ⟨UsLaw.Cfr.T49.«s572.200», "d", some 3⟩], quote := "abdomen shall meet performance requirements of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.197», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "tester", what := "soak dummy assembly in test environment specified in 49 CFR 572.200(j)", refs := [⟨UsLaw.Cfr.T49.«s572.200», "j", some 16⟩], quote := "Soak the dummy assembly (180-0000)" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.197», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "tester", what := "seat dummy on calibration bench covered with 2 mm thick PTFE sheet", quote := "Seat the dummy, outfitted with the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.197», "b/3", some 4⟩, rules := [{ kind := .procedure, who := "tester", what := "align pelvis flesh tangent to plane within 10 mm of bench edge", quote := "Align the outermost portion of the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.197», "b/4", some 5⟩, rules := [{ kind := .procedure, who := "tester", what := "push dummy at knees and mid-sternum until back contacts seat back", quote := "Push the dummy at the knees" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.197», "b/5", some 6⟩, rules := [{ kind := .procedure, who := "tester", what := "maintain shoulder rib mount orientation fore-and-aft at 24.6 ±2.0 degrees horizontal", refs := [⟨UsLaw.Cfr.T49.«s572.197», "b/3", some 4⟩, ⟨UsLaw.Cfr.T49.«s572.197», "b/4", some 5⟩], quote := "top of the shoulder rib mount" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.197», "b/6", some 7⟩, rules := [{ kind := .procedure, who := "tester", what := "adjust leg orientation symmetrically, thighs touching seat, knees close, feet touching", quote := "Adjust orientation of the legs such" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.197», "b/7", some 8⟩, rules := [{ kind := .effect, who := "impactor", what := "impactor is specified in 49 CFR 572.200(b)", refs := [⟨UsLaw.Cfr.T49.«s572.200», "b", some 1⟩], quote := "The impactor is specified in 49" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.197», "b/8", some 9⟩, rules := [{ kind := .procedure, who := "tester", what := "guide impactor within ±1 degree horizontal and perpendicular, centerpoint within 2 mm", quote := "The impactor is guided, if needed," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.197», "b/9", some 10⟩, rules := [{ kind := .procedure, who := "tester", what := "impact dummy abdomen at 4.3 ±0.1 m/s", amt := "4.3 ±0.1 m/s", quote := "The dummy's abdomen is impacted at" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.197», "b/10", some 11⟩, rules := [{ kind := .procedure, who := "tester", what := "allow at least 30 minutes between successive abdomen assembly tests", amt := ">= 30 minutes", quote := "Allow a period of at least" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.197», "c/1", some 13⟩, rules := [{ kind := .duty, who := "dummy abdomen", what := "upper abdominal rib deflects 36-47 mm, lower abdominal rib deflects 33-44 mm", when := "impact probe in contact with abdomen", amt := "upper: 36-47 mm; lower: 33-44 mm", quote := "deflection of the upper abdominal rib" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.197», "c/2", some 14⟩, rules := [{ kind := .duty, who := "dummy", what := "peak acceleration of lower spine T12 accelerometer shall be 9-14 g", amt := "9 g to 14 g", quote := "Peak acceleration of the lower spine" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.197», "c/3", some 15⟩, rules := [{ kind := .duty, who := "impactor", what := "peak impactor acceleration shall be not less than 12-16 g", amt := "12 g to 16 g", quote := "Peak impactor acceleration shall be not" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15] }
+
+noncomputable def c_s572_198 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.198»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.198», "a", some 0⟩, rules := [{ kind := .duty, who := "tester", what := "dummy pelvis shall meet performance requirements of paragraph (c)", when := "subjected to test procedure in (b)", refs := [⟨UsLaw.Cfr.T49.«s572.198», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s572.198», "c", some 14⟩, ⟨UsLaw.Cfr.T49.«s572.200», "d", some 3⟩], quote := "pelvis shall meet performance requirements of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.198», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "tester", what := "soak dummy assembly in test environment specified in 49 CFR 572.200(j)", refs := [⟨UsLaw.Cfr.T49.«s572.200», "j", some 16⟩], quote := "Soak the dummy assembly (180-0000)" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.198», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "tester", what := "seat dummy without jacket or underwear pants on bench with PTFE sheet", quote := "Seat the dummy, without the torso" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.198», "b/3", some 4⟩, rules := [{ kind := .procedure, who := "tester", what := "align pelvis flesh tangent to plane within 10 mm of bench edge", quote := "Align the outermost portion of the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.198», "b/4", some 5⟩, rules := [{ kind := .procedure, who := "tester", what := "push dummy at knees and mid-sternum until back contacts seat back", quote := "Push the dummy at the knees" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.198», "b/5", some 6⟩, rules := [{ kind := .procedure, who := "tester", what := "maintain shoulder rib mount orientation fore-and-aft at 24.6 ±1.0 degrees horizontal", refs := [⟨UsLaw.Cfr.T49.«s572.198», "b/3", some 4⟩, ⟨UsLaw.Cfr.T49.«s572.198», "b/4", some 5⟩], quote := "top of the shoulder rib mount" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.198», "b/6", some 7⟩, rules := [{ kind := .procedure, who := "tester", what := "adjust leg orientation symmetrically, thighs touching seat, knees close, feet touching", quote := "Adjust orientation of the legs such" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.198», "b/7", some 8⟩, rules := [{ kind := .procedure, who := "tester", what := "rotate arm downward to lowest detent parallel to spine box", quote := "Rotate the arm downward to the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.198», "b/8", some 9⟩, rules := [{ kind := .effect, who := "impactor", what := "impactor is specified in 49 CFR 572.200(a)", refs := [⟨UsLaw.Cfr.T49.«s572.200», "a", some 0⟩], quote := "The impactor is specified in 49" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.198», "b/9", some 10⟩, rules := [{ kind := .procedure, who := "tester", what := "guide impactor within ±1 degree horizontal and perpendicular, centerpoint within 2 mm", quote := "The impactor is guided, if needed," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.198», "b/10", some 11⟩, rules := [{ kind := .procedure, who := "tester", what := "impact dummy pelvis at acetabulum at 6.7 ±0.1 m/s", amt := "6.7 ±0.1 m/s", quote := "The dummy's pelvis is impacted at" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.198», "b/11", some 12⟩, rules := [{ kind := .definition, who := "time zero", what := "time of contact between impact probe and pelvis plug", quote := "Time zero is defined as the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.198», "b/12", some 13⟩, rules := [{ kind := .procedure, who := "tester", what := "allow at least 120 minutes between successive pelvis assembly tests", amt := ">= 120 minutes", quote := "Allow a period of at least" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.198», "c", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.198», "c/1", some 15⟩, rules := [{ kind := .duty, who := "impactor", what := "peak acceleration of impactor is 38 g to 47 g", when := "impactor in contact with pelvis", amt := "38 g to 47 g", quote := "Peak acceleration of the impactor is" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.198», "c/2", some 16⟩, rules := [{ kind := .duty, who := "dummy pelvis", what := "peak lateral acceleration of pelvis after 6 ms is 34-42 g", when := "after 6 ms after time zero", amt := "34 g to 42 g", refs := [⟨UsLaw.Cfr.T49.«s572.198», "b/11", some 12⟩], quote := "Peak lateral acceleration of the pelvis" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.198», "c/3", some 17⟩, rules := [{ kind := .duty, who := "dummy pelvis", what := "peak acetabulum force is 3.60 kN to 4.30 kN", when := "impactor in contact with pelvis", amt := "3.60 kN to 4.30 kN", quote := "Peak acetabulum force is not less" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s572_199 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.199»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.199», "a", some 0⟩, rules := [{ kind := .duty, who := "tester", what := "dummy pelvis shall meet performance requirements of paragraph (c)", when := "subjected to test procedure in (b)", refs := [⟨UsLaw.Cfr.T49.«s572.199», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s572.199», "c", some 13⟩, ⟨UsLaw.Cfr.T49.«s572.200», "d", some 3⟩], quote := "pelvis shall meet performance requirements of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.199», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "tester", what := "soak dummy assembly in test environment specified in 49 CFR 572.200(j)", refs := [⟨UsLaw.Cfr.T49.«s572.200», "j", some 16⟩], quote := "Soak the dummy assembly (180-0000)" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.199», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "tester", what := "seat dummy without jacket or underwear pants on surface with PTFE sheet", quote := "Seat the dummy, without the torso" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.199», "b/3", some 4⟩, rules := [{ kind := .procedure, who := "tester", what := "extend legs symmetrically touching surface, knees close, feet in full dorsiflexion", quote := "The legs are outstretched in front" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.199», "b/4", some 5⟩, rules := [{ kind := .procedure, who := "tester", what := "orient arm downward to lowest detent parallel to spine box", quote := "Orient the arm downward to the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.199», "b/5", some 6⟩, rules := [{ kind := .procedure, who := "tester", what := "keep dummy midsagittal plane vertical and lower neck load cell replacement horizontal", amt := "±1 degree", quote := "midsagittal plane of the dummy is" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.199», "b/6", some 7⟩, rules := [{ kind := .procedure, who := "tester", what := "maintain shoulder rib mount orientation fore-and-aft within ±1.0 degree relative to horizontal", amt := "±1.0 degree", refs := [⟨UsLaw.Cfr.T49.«s572.199», "b/3", some 4⟩, ⟨UsLaw.Cfr.T49.«s572.199», "b/4", some 5⟩, ⟨UsLaw.Cfr.T49.«s572.199», "b/5", some 6⟩], quote := "top of the shoulder rib mount" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.199», "b/7", some 8⟩, rules := [{ kind := .effect, who := "impactor", what := "pelvis impactor is specified in 49 CFR 572.200(c)", refs := [⟨UsLaw.Cfr.T49.«s572.200», "c", some 2⟩], quote := "The pelvis impactor is specified in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.199», "b/8", some 9⟩, rules := [{ kind := .procedure, who := "tester", what := "position dummy so impact probe aligns with iliac access hole and probe horizontal", amt := "88.9 mm", quote := "dummy is positioned with respect to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.199», "b/9", some 10⟩, rules := [{ kind := .procedure, who := "tester", what := "guide impactor within ±1 degree horizontal and perpendicular to midsagittal plane", quote := "The impactor is guided, if needed," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.199», "b/10", some 11⟩, rules := [{ kind := .procedure, who := "tester", what := "impact dummy pelvis at iliac location at 4.3 ±0.1 m/s", amt := "4.3 ±0.1 m/s", quote := "dummy's pelvis is impacted at the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.199», "b/11", some 12⟩, rules := [{ kind := .procedure, who := "tester", what := "allow at least 120 minutes between successive pelvis assembly tests", amt := ">= 120 minutes", quote := "Allow a period of at least" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.199», "c", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.199», "c/1", some 14⟩, rules := [{ kind := .duty, who := "impactor", what := "peak acceleration of impactor is 36 g to 45 g", when := "impactor in contact with pelvis", amt := "36 g to 45 g", quote := "Peak acceleration of the impactor is" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.199», "c/2", some 15⟩, rules := [{ kind := .duty, who := "dummy pelvis", what := "peak acceleration of pelvis is 28 g to 39 g", when := "impactor in contact with pelvis", amt := "28 g to 39 g", quote := "Peak acceleration of the pelvis is" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.199», "c/3", some 16⟩, rules := [{ kind := .duty, who := "dummy pelvis", what := "peak iliac force is 4.10 kN to 5.10 kN", when := "impactor in contact with pelvis", amt := "4.10 kN to 5.10 kN", quote := "Peak iliac force is not less" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s572_2 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.2», "", none⟩, rules := [{ kind := .purpose, who := "criteria", what := "describe measuring tools with sufficient precision for compliance testing", quote := "The design and performance criteria specified" }] }],
+    worded := [none] }
+
+noncomputable def c_s572_20 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.20»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.20», "", none⟩, rules := [{ kind := .definition, who := "limbs", what := "assemblies SA 103C 041 through 082 conforming to drawing SA 103C 002", quote := "The limbs consist of the assemblies shown" }] }],
+    worded := [none] }
+
+noncomputable def c_s572_200 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.200»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.200», "a", some 0⟩, rules := [{ kind := .effect, who := "test probe", what := "test probe conforms to 49 CFR 572.137(a) with specified face diameter and inertia", amt := "diameter 120.70 ±0.25 mm; inertia >= 3646 kg-cm 2", refs := [⟨UsLaw.Cfr.T49.«s572.137», "a", some 0⟩], quote := "test probe for shoulder, lateral thorax," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.200», "b", some 1⟩, rules := [{ kind := .effect, who := "test probe", what := "test probe conforms to 572.137(a) with specified face diameter and inertia", amt := "diameter 76.20 ±0.25 mm; inertia >= 3646 kg-cm 2", refs := [⟨UsLaw.Cfr.T49.«s572.137», "a", some 0⟩], quote := "test probe for the lateral abdomen" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.200», "c", some 2⟩, rules := [{ kind := .effect, who := "test probe", what := "test probe conforms to 49 CFR 572.137(a) with specified rectangular face and inertia", amt := "face 50.8 x 88.9 mm, depth >= 76 mm; inertia >= 5000 kg-cm 2", refs := [⟨UsLaw.Cfr.T49.«s572.137», "a", some 0⟩], quote := "test probe for the pelvis-iliac impact" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.200», "d", some 3⟩, rules := [{ kind := .effect, who := "accelerometer", what := "accelerometers conform to specifications of SA572-S4", quote := "Accelerometers for the head, the thoracic" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.200», "e", some 4⟩, rules := [{ kind := .effect, who := "rotary potentiometer", what := "rotary potentiometers conform to SA572-S51", quote := "Rotary potentiometers for the neck-headform assembly" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.200», "f", some 5⟩, rules := [{ kind := .effect, who := "instrumentation", what := "instrumentation and sensors conform to SAE J-211 (March 1995) unless noted", quote := "Instrumentation and sensors conform to the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.200», "g", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.200», "g/1", some 7⟩, rules := [{ kind := .duty, who := "tester", what := "filter head acceleration digitally at CFC 1000", quote := "Head acceleration—digitally filtered CFC 1000;" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.200», "g/2", some 8⟩, rules := [{ kind := .duty, who := "tester", what := "filter neck-headform translation-rotation digitally at CFC 60", quote := "Neck-headform assembly translation-rotation—digitally filtered CFC" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.200», "g/3", some 9⟩, rules := [{ kind := .duty, who := "tester", what := "filter neck pendulum, T1, T12, and pelvis accelerations digitally at CFC 180", quote := "Neck pendulum, T1 and T12 thoracic" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.200», "g/4", some 10⟩, rules := [{ kind := .duty, who := "tester", what := "filter neck forces and moments digitally at CFC 600", quote := "Neck forces (for the purpose of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.200», "g/5", some 11⟩, rules := [{ kind := .duty, who := "tester", what := "filter impactor accelerations digitally at CFC 180", quote := "Pelvis, shoulder, thorax and abdomen impactor" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.200», "g/6", some 12⟩, rules := [{ kind := .duty, who := "tester", what := "filter acetabulum and iliac wings forces digitally at CFC 600", quote := "Acetabulum and iliac wings forces—digitally filtered" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.200», "g/7", some 13⟩, rules := [{ kind := .duty, who := "tester", what := "filter shoulder, thorax, and abdomen deflection digitally at CFC 600", quote := "Shoulder, thorax, and abdomen deflection—digitally filtered" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.200», "h", some 14⟩, rules := [{ kind := .duty, who := "tester", what := "mountings shall have no resonant frequency within 3 times channel class range", quote := "Mountings for the head, thoracic spine" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.200», "i", some 15⟩, rules := [{ kind := .duty, who := "tester", what := "set leg joints at 1 to 2 g; moving force not to exceed 2 g", amt := "1 to 2 g; <= 2 g", quote := "Leg joints of the test dummy" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.200», "j", some 16⟩, rules := [{ kind := .procedure, who := "tester", what := "conduct tests at 20.6 to 22.2 °C and 10% to 70% humidity after 4 hours", amt := "20.6 to 22.2 °C; 10% to 70% humidity; 4 hours", quote := "Performance tests are conducted, unless specified" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.200», "k", some 17⟩, rules := [{ kind := .duty, who := "tester", what := "coordinate signs for instrumentation polarity shall conform to SAE J1733", refs := [⟨UsLaw.Cfr.T49.«s572.191», "a/5", some 5⟩], quote := "Coordinate signs for instrumentation polarity shall" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s572_21 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.21»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.21», "a/1", some 1⟩, rules := [{ kind := .definition, who := "test probe", what := "cylinder 3 inches diameter, 13.8 inches long, weighing 10 lbs 6 ozs", amt := "10 lbs. 6 ozs.", quote := "The test probe used for head and" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.21», "a/2", some 2⟩, rules := [{ kind := .permission, who := "tester", what := "instrument head and thorax assembly with Type A or Type C accelerometer", quote := "head and thorax assembly may be instrumented" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.21», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "Type A accelerometer", what := "accelerometer defined in drawing SA-572 S1", quote := "Type A accelerometer is defined in drawing" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.21», "a/2/ii", some 4⟩, rules := [{ kind := .definition, who := "Type C accelerometer", what := "accelerometer defined in drawing SA-572 S2", quote := "Type C accelerometer is defined in drawing" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.21», "b", some 5⟩, rules := [{ kind := .duty, who := "tester", what := "install triaxial accelerometer on head horizontal transverse bulkhead at reference point", refs := [⟨UsLaw.Cfr.T49.«s572.21», "a/2", some 2⟩], quote := "Install one of the triaxial accelerometers" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.21», "b/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.21», "b/1/i", some 7⟩, rules := [{ kind := .duty, who := "tester", what := "align Type C first sensitive axis parallel to bulkhead and midsagittal plane", quote := "Align one sensitive axis parallel to the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.21», "b/1/ii", some 8⟩, rules := [{ kind := .duty, who := "tester", what := "align Type C second sensitive axis horizontal and perpendicular to midsagittal plane", quote := "Align the second sensitive axis with the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.21», "b/1/iii", some 9⟩, rules := [{ kind := .duty, who := "tester", what := "align Type C third sensitive axis parallel to midsagittal and horizontal planes", quote := "Align the third sensitive axis so that" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.21», "b/1/iv", some 10⟩, rules := [{ kind := .duty, who := "tester", what := "position Type C head seismic mass centers within ±0.05 inches", amt := "±0.05 inches", quote := "All seismic mass centers are positioned with" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.21», "b/2", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.21», "b/2/i", some 12⟩, rules := [{ kind := .duty, who := "tester", what := "align Type A first sensitive axis parallel to bulkhead and midsagittal planes", quote := "Align one sensitive axis parallel to the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.21», "b/2/ii", some 13⟩, rules := [{ kind := .duty, who := "tester", what := "align Type A second sensitive axis horizontal and perpendicular to midsagittal plane", quote := "Align the second sensitive axis with the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.21», "b/2/iii", some 14⟩, rules := [{ kind := .duty, who := "tester", what := "align Type A third sensitive axis parallel to midsagittal and horizontal planes", quote := "Align the third sensitive axis so that" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.21», "c", some 15⟩, rules := [{ kind := .duty, who := "tester", what := "install triaxial accelerometer on thorax vertical transverse bulkhead at reference point", refs := [⟨UsLaw.Cfr.T49.«s572.21», "a/2", some 2⟩], quote := "Install one of the triaxial accelerometers" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.21», "c/1", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.21», "c/1/i", some 17⟩, rules := [{ kind := .duty, who := "tester", what := "align Type C thorax first axis parallel to bulkhead and midsagittal", quote := "Align one sensitive axis parallel to the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.21», "c/1/ii", some 18⟩, rules := [{ kind := .duty, who := "tester", what := "align Type C thorax second axis horizontal and perpendicular to midsagittal", quote := "Align the second sensitive axis so that" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.21», "c/1/iii", some 19⟩, rules := [{ kind := .duty, who := "tester", what := "align Type C thorax third axis parallel to midsagittal and horizontal", quote := "Align the third sensitive axis so that" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.21», "c/1/iv", some 20⟩, rules := [{ kind := .duty, who := "tester", what := "position Type C thorax seismic mass centers within ±0.05 inches", amt := "±0.05 inches", quote := "All seismic mass centers shall be positioned" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.21», "c/2", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.21», "c/2/i", some 22⟩, rules := [{ kind := .duty, who := "tester", what := "align Type A thorax first axis parallel to bulkhead and midsagittal", quote := "Align one sensitive axis parallel to the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.21», "c/2/ii", some 23⟩, rules := [{ kind := .duty, who := "tester", what := "align Type A thorax second axis horizontal and perpendicular to midsagittal", quote := "Align the second sensitive axis so that" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.21», "c/2/iii", some 24⟩, rules := [{ kind := .duty, who := "tester", what := "align Type A thorax third axis parallel to midsagittal and horizontal", quote := "Align the third sensitive axis so that" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.21», "d", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.21», "d/1", some 26⟩, rules := [{ kind := .duty, who := "tester", what := "record head acceleration data channels conforming to SAE J211a Class 1000", quote := "Head acceleration—Class 1000." }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.21», "d/2", some 27⟩, rules := [{ kind := .duty, who := "tester", what := "record pendulum acceleration data channels conforming to SAE J211a Class 60", quote := "Pendulum acceleration—Class 60." }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.21», "d/3", some 28⟩, rules := [{ kind := .duty, who := "tester", what := "record thorax acceleration data channels conforming to SAE J211a Class 180", quote := "Thorax acceleration—Class 180." }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.21», "e", some 29⟩, rules := [{ kind := .duty, who := "accelerometer mountings", what := "have no resonance frequency less than 3 times channel class cut-off", quote := "mountings for accelerometers have no resonance" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.21», "f", some 30⟩, rules := [{ kind := .duty, who := "tester", what := "set limb joints between 1-2g, movement force not exceeding 2g", amt := "1g to 2g", quote := "Limb joints are set at the force" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.21», "g", some 31⟩, rules := [{ kind := .duty, who := "tester", what := "conduct tests at 66-78 °F, 10-70% humidity after 4 hours exposure", amt := "66 °F to 78 °F", quote := "Performance tests are conducted at any temperature" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.21», "h", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.21», "h/1", some 33⟩, rules := [{ kind := .procedure, who := "tester", what := "place dummy on specified teflon sheeting with back support as applicable", amt := "40 microinches", refs := [⟨UsLaw.Cfr.T49.«s572.16», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.18», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.19», "", none⟩], quote := "dummy is placed on a flat, rigid," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.21», "h/2", some 34⟩, rules := [{ kind := .procedure, who := "tester", what := "adjust shoulder yokes to midpoint of anterior-posterior travel with surfaces horizontal", quote := "The shoulder yokes are adjusted so that" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.21», "h/3", some 35⟩, rules := [{ kind := .procedure, who := "tester", what := "adjust shoulders and buttocks tangent to transverse vertical plane for tests", refs := [⟨UsLaw.Cfr.T49.«s572.16», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.19», "", none⟩], quote := "The dummy is adjusted for head impact" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.21», "h/4", some 36⟩, rules := [{ kind := .procedure, who := "tester", what := "position arms and legs parallel to midsagittal plane", quote := "arms and legs are positioned so that" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.21», "i", some 37⟩, rules := [{ kind := .definition, who := "dummy dimensions", what := "dimensions specified in drawing SA 103C 002, sheets 22 through 26", quote := "The dummy's dimensions are specified in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.21», "j", some 38⟩, rules := [{ kind := .duty, who := "tester", what := "separate successive performance tests of same dummy component by at least 20 minutes", exc := ["otherwise specified"], amt := "20 minutes", quote := "separated in time by a period of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.21», "k", some 39⟩, rules := [{ kind := .prohibition, who := "tester", what := "do not paint dummy component surfaces except as specified", quote := "Surfaces of the dummy components are not" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39] }
+
+noncomputable def c_s572_210 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.210»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.210», "", none⟩, rules := [{ kind := .duty, who := "NHTSA", what := "publish document to enforce other edition", when := "enforcing any edition other than specified", quote := "NHTSA must publish a document" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.210», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.210», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Parts/Drawings List", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T49.«s572.211», "", none⟩], quote := "IBR approved for § 572.211." }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.210», "a/2", some 2⟩, rules := [{ kind := .effect, who := "Drawings and Specifications", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T49.«s572.211», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.212», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.213», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.214», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.215», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.216», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.217», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.218», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.219», "", none⟩], quote := "IBR approved for §§ 572.211, 572.212, 572.213, 572.214," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.210», "a/3", some 3⟩, rules := [{ kind := .effect, who := "PADI", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T49.«s572.211», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.215», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s572.216», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s572.219», "a", some 0⟩], quote := "IBR approved for §§ 572.211, 572.215(b)," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.210», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.210», "b/1", some 5⟩, rules := [{ kind := .effect, who := "SAE J211", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T49.«s572.219», "", none⟩], quote := "IBR approved for § 572.219;" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.210», "b/2", some 6⟩, rules := [{ kind := .effect, who := "SAE J1733", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T49.«s572.219», "", none⟩], quote := "IBR approved for § 572.219." }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s572_211 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.211»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.211», "a", some 0⟩, rules := [{ kind := .definition, who := "Q3s Three-Year-Old Child Test Dummy", what := "materials specified in referenced documents", refs := [⟨UsLaw.Cfr.T49.«s572.211», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s572.211», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s572.211», "a/3", some 3⟩, ⟨UsLaw.Cfr.T49.«s572.210», "", none⟩], quote := "defined by the following materials:" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.211», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.211», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.211», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.211», "b", some 4⟩, rules := [{ kind := .duty, who := "Q3s Three-Year-Old Child Test Dummy", what := "conform to this subpart in every respect", when := "before use in any test", quote := "dummy conforms to this subpart" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s572_212 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.212»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.212», "", none⟩, rules := [{ kind := .effect, who := "head assemblies and drawings", what := "contained in Drawings and Specifications", refs := [⟨UsLaw.Cfr.T49.«s572.210», "", none⟩], quote := "All assemblies and drawings referenced in this section" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.212», "a", some 0⟩, rules := [{ kind := .definition, who := "head assembly for this test", what := "specified complete head, accelerometer, and simulator", quote := "head assembly for this test consists of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.212», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.212», "b/1", some 2⟩, rules := [{ kind := .duty, who := "head assembly", what := "meet frontal qualification acceleration criteria", cond := ["tested under paragraph (c)"], refs := [⟨UsLaw.Cfr.T49.«s572.212», "c", some 4⟩, ⟨UsLaw.Cfr.T49.«s572.212», "c/3/i", some 8⟩, ⟨UsLaw.Cfr.T49.«s572.212», "c/4", some 10⟩], quote := "peak resultant acceleration at the location" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.212», "b/2", some 3⟩, rules := [{ kind := .duty, who := "head assembly", what := "meet lateral qualification acceleration criteria", cond := ["tested under paragraph (c)"], refs := [⟨UsLaw.Cfr.T49.«s572.212», "c", some 4⟩, ⟨UsLaw.Cfr.T49.«s572.212», "c/3/ii", some 9⟩, ⟨UsLaw.Cfr.T49.«s572.212», "c/4", some 10⟩], quote := "peak resultant acceleration at the location" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.212», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.212», "c/1", some 5⟩, rules := [{ kind := .procedure, who := "tester", what := "soak head assembly under specified conditions", when := "at least four hours prior to test", quote := "Soak the head assembly in a controlled environment" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.212», "c/2", some 6⟩, rules := [{ kind := .procedure, who := "tester", what := "clean impact skin and plate surface", when := "prior to test", quote := "clean the impact surface of the skin" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.212», "c/3/i", some 8⟩, rules := [{ kind := .procedure, who := "tester", what := "suspend and orient head for frontal test", quote := "suspend and orient the head assembly" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.212», "c/3/ii", some 9⟩, rules := [{ kind := .procedure, who := "tester", what := "suspend and orient head for lateral test", quote := "Suspend and orient the head assembly" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.212», "c/4", some 10⟩, rules := [{ kind := .procedure, who := "tester", what := "drop head assembly onto specified steel plate", quote := "Drop the head assembly from the specified height" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.212», "c/5", some 11⟩, rules := [{ kind := .procedure, who := "tester", what := "allow at least two hours between tests", when := "between successive tests on same head", quote := "Allow at least 2 hours between successive tests" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s572_213 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.213»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.213», "", none⟩, rules := [{ kind := .effect, who := "neck assemblies and drawings", what := "contained in Drawings and Specifications", refs := [⟨UsLaw.Cfr.T49.«s572.210», "", none⟩], quote := "All assemblies and drawings referenced in this section" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.213», "a/1", some 1⟩, rules := [{ kind := .definition, who := "neck and headform assembly", what := "assembly specified for fore-aft and lateral flexion", quote := "neck and headform assembly for the purposes of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.213», "a/2", some 2⟩, rules := [{ kind := .definition, who := "neck assembly", what := "assembly specified for neck torsion qualification test", quote := "neck assembly for the purposes of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.213», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.213», "b/1/i", some 5⟩, rules := [{ kind := .duty, who := "neck and headform assembly", what := "meet rotation and moment limits in fore-aft test", cond := ["tested under paragraph (c)"], refs := [⟨UsLaw.Cfr.T49.«s572.213», "c", some 20⟩], quote := "Plane D, referenced in figure W3" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.213», "b/1/ii", some 6⟩, rules := [{ kind := .duty, who := "neck and headform assembly", what := "cross zero angle within 45 to 55 ms", cond := ["tested under paragraph (c)"], refs := [⟨UsLaw.Cfr.T49.«s572.213», "c", some 20⟩], quote := "cross the zero angle with respect to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.213», "b/1/iii", some 7⟩, rules := [{ kind := .definition, who := "zero for instrumentation data channels", what := "state when neck and pendulum centerlines parallel", quote := "defined to be zero when the longitudinal centerline" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.213», "b/1/iv", some 8⟩, rules := [{ kind := .effect, who := "headform rotation", what := "Headform rotation (deg) = ∫[(Headform Angular Rate)y-(Pendulum Angular Rate)y]dt", quote := "Headform rotation shall be calculated by" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.213», "b/1/v", some 9⟩, rules := [{ kind := .definition, who := "angular rate terms", what := "measured angular rates about y-axis", quote := "angular rate about the y-axis" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.213», "b/2/i", some 11⟩, rules := [{ kind := .duty, who := "neck and headform assembly", what := "meet rotation and moment limits in lateral test", cond := ["tested under paragraph (c)"], refs := [⟨UsLaw.Cfr.T49.«s572.213», "c", some 20⟩], quote := "Plane D, referenced in Figure W4" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.213», "b/2/ii", some 12⟩, rules := [{ kind := .duty, who := "neck and headform assembly", what := "cross zero angle within 61 to 71 ms", cond := ["tested under paragraph (c)"], refs := [⟨UsLaw.Cfr.T49.«s572.213», "c", some 20⟩], quote := "cross the zero angle with respect to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.213», "b/2/iii", some 13⟩, rules := [{ kind := .definition, who := "zero for instrumentation data channels", what := "state when neck and pendulum centerlines parallel", quote := "defined to be zero when the longitudinal centerline" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.213», "b/2/iv", some 14⟩, rules := [{ kind := .effect, who := "headform rotation", what := "Headform rotation (deg) = ∫[(Headform Angular Rate)y-(Pendulum Angular Rate)y]dt", quote := "Headform rotation shall be calculated by" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.213», "b/2/v", some 15⟩, rules := [{ kind := .definition, who := "angular rate terms", what := "measured angular rates about y-axis", quote := "angular rate about the y-axis" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.213», "b/3/i", some 17⟩, rules := [{ kind := .duty, who := "neck twist fixture", what := "meet rotation and moment limits in torsion test", cond := ["tested under paragraph (c)"], refs := [⟨UsLaw.Cfr.T49.«s572.213», "c", some 20⟩], quote := "neck twist fixture (drawing DL210-200), referenced" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.213», "b/3/ii", some 18⟩, rules := [{ kind := .duty, who := "neck twist fixture", what := "cross zero angle within 85 to 102 ms", cond := ["tested under paragraph (c)"], refs := [⟨UsLaw.Cfr.T49.«s572.213», "c", some 20⟩], quote := "cross the zero angle with respect to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.213», "b/3/iii", some 19⟩, rules := [{ kind := .definition, who := "zero for instrumentation data channels", what := "state when zero pins installed without torsion", quote := "defined to be zero when the zero pins" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.213», "c", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.213», "c/1", some 21⟩, rules := [{ kind := .procedure, who := "tester", what := "soak neck assembly under specified conditions", when := "at least four hours prior to test", quote := "Soak the neck assembly in a controlled environment" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.213», "c/2/i", some 23⟩, rules := [{ kind := .procedure, who := "tester", what := "mount neck assembly for fore-aft test", refs := [⟨UsLaw.Cfr.T49.«s572.213», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s572.33», "", none⟩], quote := "mount the neck and headform assembly, defined" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.213», "c/2/ii", some 24⟩, rules := [{ kind := .procedure, who := "tester", what := "mount neck assembly for lateral flexion test", refs := [⟨UsLaw.Cfr.T49.«s572.213», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s572.33», "", none⟩], quote := "Mount the neck and headform assembly, defined" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.213», "c/2/iii", some 25⟩, rules := [{ kind := .procedure, who := "tester", what := "mount neck assembly for neck torsion test", refs := [⟨UsLaw.Cfr.T49.«s572.213», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s572.33», "", none⟩], quote := "Mount the neck assembly, defined in paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.213», "c/3/i", some 27⟩, rules := [{ kind := .procedure, who := "tester", what := "release pendulum to achieve specified velocity", refs := [⟨UsLaw.Cfr.T49.«s572.33», "", none⟩], quote := "Release the pendulum and allow it to fall" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.213», "c/3/ii", some 28⟩, rules := [{ kind := .procedure, who := "tester", what := "stop pendulum with pulse meeting table 1 limits", refs := [⟨UsLaw.Cfr.T49.«s572.213», "c/3/iii", some 29⟩], quote := "Stop the pendulum from the initial velocity" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.213», "c/3/iii", some 29⟩, rules := [{ kind := .definition, who := "time zero", what := "time of contact between striker and honeycomb", quote := "Time zero is defined as the time" }] }],
+    worded := [none, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 15, some 17, some 18, some 19, some 20, some 21, some 23, some 24, some 25, some 27, some 28, some 29] }
+
+noncomputable def c_s572_214 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.214»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.214», "", none⟩, rules := [{ kind := .effect, who := "shoulder assemblies and drawings", what := "contained in Drawings and Specifications", refs := [⟨UsLaw.Cfr.T49.«s572.210», "", none⟩], quote := "All assemblies and drawings referenced in this section" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.214», "a", some 0⟩, rules := [{ kind := .definition, who := "shoulder assembly for this test", what := "torso assembly with installed string pot assembly", quote := "shoulder assembly for this test consists of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.214», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.214», "b/1", some 2⟩, rules := [{ kind := .duty, who := "dummy", what := "meet lateral displacement and peak force requirements", cond := ["tested under paragraph (c)"], refs := [⟨UsLaw.Cfr.T49.«s572.214», "b/2", some 3⟩, ⟨UsLaw.Cfr.T49.«s572.214», "c", some 4⟩, ⟨UsLaw.Cfr.T49.«s572.219», "", none⟩], quote := "Maximum lateral shoulder displacement (compression) relative" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.214», "b/2", some 3⟩, rules := [{ kind := .effect, who := "force", what := "force = impactor mass * measured deceleration", quote := "force shall be calculated by the product" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.214», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.214», "c/1", some 5⟩, rules := [{ kind := .procedure, who := "tester", what := "clothe dummy only in Q3s suit", quote := "dummy is clothed in the Q3s suit" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.214», "c/2", some 6⟩, rules := [{ kind := .procedure, who := "tester", what := "soak dummy under specified conditions", when := "at least four hours prior to test", quote := "Soak the dummy in a controlled environment" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.214», "c/3", some 7⟩, rules := [{ kind := .procedure, who := "tester", what := "seat dummy on specified PTFE-covered qualification bench", refs := [⟨UsLaw.Cfr.T49.«s572.194», "", none⟩], quote := "Seat the dummy on the qualification bench" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.214», "c/4", some 8⟩, rules := [{ kind := .procedure, who := "tester", what := "position dummy ribs, legs, and arms on bench", quote := "Position the dummy on the bench as shown" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.214», "c/5", some 9⟩, rules := [{ kind := .definition, who := "target point of the impact", what := "specified point on shoulder above bolt line midpoint", quote := "target point of the impact is a point" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.214», "c/6", some 10⟩, rules := [{ kind := .procedure, who := "tester", what := "impact shoulder with probe aligned within specified tolerances", refs := [⟨UsLaw.Cfr.T49.«s572.214», "c/5", some 9⟩], quote := "Impact the shoulder with the test probe" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.214», "c/7", some 11⟩, rules := [{ kind := .procedure, who := "tester", what := "guide test probe during impact", quote := "Guide the test probe during impact so" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.214», "c/8", some 12⟩, rules := [{ kind := .prohibition, who := "tester", what := "allow attachments to probe to contact dummy", when := "during test", quote := "shall make contact with the dummy during" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s572_215 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.215»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.215», "", none⟩, rules := [{ kind := .effect, who := "thorax assemblies and drawings", what := "contained in Drawings and Specifications", refs := [⟨UsLaw.Cfr.T49.«s572.210», "", none⟩], quote := "All assemblies and drawings referenced in this section" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.215», "a", some 0⟩, rules := [{ kind := .definition, who := "thorax assembly for this test", what := "torso assembly with an IR-TRACC installed", quote := "thorax assembly for this test consists of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.215», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.215», "b/1", some 2⟩, rules := [{ kind := .duty, who := "dummy", what := "meet lateral displacement and peak force requirements", cond := ["tested under paragraph (c)"], refs := [⟨UsLaw.Cfr.T49.«s572.215», "b/2", some 3⟩, ⟨UsLaw.Cfr.T49.«s572.215», "c", some 5⟩, ⟨UsLaw.Cfr.T49.«s572.210», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.219», "", none⟩], quote := "Maximum lateral thorax displacement (compression) relative" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.215», "b/2", some 3⟩, rules := [{ kind := .effect, who := "force", what := "force = impactor mass * measured deceleration", quote := "force shall be calculated by the product" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.215», "b/3", some 4⟩, rules := [{ kind := .definition, who := "time zero", what := "time of contact between probe and arm", quote := "Time zero is defined as the time" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.215», "c", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.215», "c/1", some 6⟩, rules := [{ kind := .procedure, who := "tester", what := "clothe dummy only in Q3s suit", quote := "dummy is clothed in the Q3s suit" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.215», "c/2", some 7⟩, rules := [{ kind := .procedure, who := "tester", what := "soak dummy under specified conditions", when := "at least four hours prior to test", quote := "Soak the dummy in a controlled environment" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.215», "c/3", some 8⟩, rules := [{ kind := .procedure, who := "tester", what := "seat dummy on specified PTFE-covered qualification bench", refs := [⟨UsLaw.Cfr.T49.«s572.194», "", none⟩], quote := "Seat the dummy on the qualification bench" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.215», "c/4", some 9⟩, rules := [{ kind := .procedure, who := "tester", what := "position dummy ribs, legs, and arms on bench", refs := [⟨UsLaw.Cfr.T49.«s572.215», "c/5", some 10⟩], quote := "Position the dummy on the bench as shown" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.215», "c/5", some 10⟩, rules := [{ kind := .definition, who := "target point of the impact", what := "point where thorax projection line intersects upper arm", quote := "target point of the impact is the point" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.215», "c/6", some 11⟩, rules := [{ kind := .procedure, who := "tester", what := "impact arm with probe aligned within specified tolerances", refs := [⟨UsLaw.Cfr.T49.«s572.215», "c/5", some 10⟩], quote := "Impact the arm with the test probe" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.215», "c/7", some 12⟩, rules := [{ kind := .procedure, who := "tester", what := "guide test probe during impact", quote := "Guide the test probe during impact so" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.215», "c/8", some 13⟩, rules := [{ kind := .prohibition, who := "tester", what := "allow attachments to probe to contact dummy", when := "during test", quote := "shall make contact with the dummy during" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s572_216 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.216»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.216», "", none⟩, rules := [{ kind := .other, who := "test user", what := "reference Drawings and Specifications per § 572.210", refs := [⟨UsLaw.Cfr.T49.«s572.210», "", none⟩], quote := "All assemblies and drawings referenced in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.216», "a", some 0⟩, rules := [{ kind := .definition, who := "thorax assembly", what := "torso assembly with IR-TRACC installed", quote := "The thorax assembly for this test" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.216», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.216», "b/1", some 2⟩, rules := [{ kind := .duty, who := "test operator", what := "ensure maximum lateral thorax displacement is 24.5 mm to 30.5 mm", when := "thorax of assembled dummy impacted laterally", amt := "24.5 mm to 30.5 mm", refs := [⟨UsLaw.Cfr.T49.«s572.216», "b/2", some 3⟩, ⟨UsLaw.Cfr.T49.«s572.216», "c", some 4⟩, ⟨UsLaw.Cfr.T49.«s572.219», "", none⟩, ⟨UsLaw.Cfr.T49.«s572.210», "", none⟩], quote := "Maximum lateral thorax displacement (compression) relative" },
+        { kind := .duty, who := "test operator", what := "ensure peak impact probe force is 610 N to 754 N", when := "thorax of assembled dummy impacted laterally", amt := "610 N to 754 N", refs := [⟨UsLaw.Cfr.T49.«s572.216», "b/2", some 3⟩, ⟨UsLaw.Cfr.T49.«s572.216», "c", some 4⟩, ⟨UsLaw.Cfr.T49.«s572.219», "", none⟩], quote := "The peak force, measured by the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.216», "b/2", some 3⟩, rules := [{ kind := .effect, who := "force", what := "force = impactor mass * measured deceleration", quote := "The force shall be calculated by" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.216», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.216», "c/1", some 5⟩, rules := [{ kind := .duty, who := "test operator", what := "clothe dummy in Q3s suit without additional clothing or shoes", quote := "The dummy is clothed in the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.216», "c/2", some 6⟩, rules := [{ kind := .duty, who := "test operator", what := "soak dummy at 20.6 to 22.2 °C and 10-70% humidity", when := "at least four hours prior to test", amt := "20.6 to 22.2 °C", quote := "Soak the dummy in a controlled" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.216», "c/3", some 7⟩, rules := [{ kind := .procedure, who := "test operator", what := "seat dummy on qualification bench covered with PTFE sheets", refs := [⟨UsLaw.Cfr.T49.«s572.194», "", none⟩], quote := "Seat the dummy on the qualification" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.216», "c/4", some 8⟩, rules := [{ kind := .procedure, who := "test operator", what := "position dummy ribs, legs, knees, and arm as specified", amt := "40 mm", quote := "Position the dummy on the bench" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.216», "c/5", some 9⟩, rules := [{ kind := .definition, who := "target point of the impact", what := "midpoint between centers of two IR-TRACC bolt heads", quote := "The target point of the impact" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.216», "c/6", some 10⟩, rules := [{ kind := .duty, who := "test operator", what := "impact thorax with probe centerline horizontal and within 2 mm", amt := "2 mm", quote := "Impact the thorax with the test" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.216», "c/7", some 11⟩, rules := [{ kind := .duty, who := "test operator", what := "guide test probe during impact to prevent significant movement", quote := "Guide the test probe during impact" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.216», "c/8", some 12⟩, rules := [{ kind := .prohibition, who := "test operator", what := "allow probe attachments to contact dummy during test", quote := "No suspension hardware, suspension cables, or" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s572_217 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.217»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.217», "", none⟩, rules := [{ kind := .other, who := "test user", what := "reference Drawings and Specifications per § 572.210", refs := [⟨UsLaw.Cfr.T49.«s572.210», "", none⟩], quote := "All assemblies and drawings referenced in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.217», "a", some 0⟩, rules := [{ kind := .definition, who := "lumbar spine and headform assembly", what := "assembly consisting of headform, load cell, spine, and interface plates", quote := "The lumbar spine and headform assembly" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.217», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.217», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "test operator", what := "ensure Plane D rotates between 47.0 and 58.5 degrees", when := "tested per paragraph (c)", amt := "47.0 deg to 58.5 deg", refs := [⟨UsLaw.Cfr.T49.«s572.217», "c", some 13⟩], quote := "Plane D, referenced in figure W9" },
+        { kind := .duty, who := "test operator", what := "ensure peak moment is between 78.2 N-m and 96.2 N-m", when := "rotation is within specified angles", amt := "78.2 N-m to 96.2 N-m", refs := [⟨UsLaw.Cfr.T49.«s572.217», "c", some 13⟩], quote := "peak moment measured by the neck/lumbar" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.217», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "test operator", what := "ensure headform rotation curve crosses zero between 49 to 59 ms", when := "after peak rotation value is reached", amt := "49 to 59 ms", refs := [⟨UsLaw.Cfr.T49.«s572.217», "c", some 13⟩], quote := "The decaying headform rotation vs. time" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.217», "b/1/iii", some 5⟩, rules := [{ kind := .effect, who := "instrumentation data channels", what := "defined to be zero when lumbar spine and pendulum parallel", quote := "All instrumentation data channels are defined" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.217», "b/1/iv", some 6⟩, rules := [{ kind := .effect, who := "headform rotation", what := "Headform rotation = ∫ [(Headform Angular Rate)y−(Pendulum Angular Rate)y] dt", quote := "The headform rotation shall be calculated" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.217», "b/1/v", some 7⟩, rules := [{ kind := .definition, who := "(Headform Angular Rate)y and (Pendulum Angular Rate)y", what := "angular rates about y-axis measured on headform and pendulum plate", quote := "(Headform Angular Rate)y is the angular" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.217», "b/2/i", some 9⟩, rules := [{ kind := .duty, who := "test operator", what := "ensure Plane D rotates between 46.1 and 58.2 degrees", when := "tested per paragraph (c)", amt := "46.1 deg to 58.2 deg", refs := [⟨UsLaw.Cfr.T49.«s572.217», "c", some 13⟩], quote := "Plane D, referenced in figure W10," },
+        { kind := .duty, who := "test operator", what := "ensure peak moment is between 79.4 N-m and 98.1 N-m", when := "rotation is within specified angles", amt := "79.4 N-m to 98.1 N-m", refs := [⟨UsLaw.Cfr.T49.«s572.217», "c", some 13⟩], quote := "peak moment measured by the neck/lumbar transducer (drawing SA572-S8) shall have a value between 79.4 N-m" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.217», "b/2/ii", some 10⟩, rules := [{ kind := .duty, who := "test operator", what := "ensure headform rotation curve crosses zero between 48 to 59 ms", when := "after peak rotation value is reached", amt := "48 to 59 ms", refs := [⟨UsLaw.Cfr.T49.«s572.217», "c", some 13⟩], quote := "The decaying headform rotation vs. time curve shall cross the zero angle with respect to its initial position at time of impact relative to the pendulum centerline between 48 to 59 ms" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.217», "b/2/iii", some 11⟩, rules := [{ kind := .effect, who := "instrumentation data channels", what := "defined to be zero when lumbar spine and pendulum parallel", quote := "All instrumentation data channels are defined to be zero when the longitudinal centerline of the lumbar spine and pendulum are parallel." }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.217», "b/2/iv", some 12⟩, rules := [{ kind := .effect, who := "headform rotation", what := "Headform rotation = ∫ [(Headform Angular Rate)y−(Pendulum Angular Rate)y] dt", quote := "The headform rotation shall be calculated by the following formula with the integration beginning at time zero:" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.217», "c", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.217», "c/1", some 14⟩, rules := [{ kind := .duty, who := "test operator", what := "soak lumbar spine assembly at 20.6-22.2 °C and 10-70% humidity", when := "at least four hours prior to test", amt := "20.6 to 22.2 °C", quote := "Soak the lumbar spine assembly in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.217», "c/2/i", some 16⟩, rules := [{ kind := .procedure, who := "test operator", what := "mount lumbar spine and headform assembly on pendulum for fore-aft", refs := [⟨UsLaw.Cfr.T49.«s572.217», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s572.33», "", none⟩], quote := "mount the lumbar spine and headform" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.217», "c/2/ii", some 17⟩, rules := [{ kind := .procedure, who := "test operator", what := "mount lumbar spine and headform assembly on pendulum for lateral", refs := [⟨UsLaw.Cfr.T49.«s572.217», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s572.33», "", none⟩], quote := "Mount the lumbar spine and headform assembly, defined in paragraph (a)(1)" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.217», "c/3/i", some 19⟩, rules := [{ kind := .procedure, who := "test operator", what := "release pendulum to achieve impact velocity of 4.4 ± 0.1 m/s", amt := "4.4 ± 0.1 m/s", refs := [⟨UsLaw.Cfr.T49.«s572.33», "", none⟩], quote := "Release the pendulum and allow it" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.217», "c/3/ii", some 20⟩, rules := [{ kind := .procedure, who := "test operator", what := "stop pendulum with pulse meeting table 1 velocity change", refs := [⟨UsLaw.Cfr.T49.«s572.217», "c/3/iii", some 21⟩], quote := "Stop the pendulum from the initial" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.217», "c/3/iii", some 21⟩, rules := [{ kind := .definition, who := "time zero", what := "time of initial contact between pendulum striker and honeycomb", quote := "Time zero is defined as the" }] }],
+    worded := [none, some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 16, some 17, some 19, some 20, some 21] }
+
+noncomputable def c_s572_218 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.218»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.218», "", none⟩, rules := [{ kind := .other, who := "test user", what := "reference Drawings and Specifications per § 572.210", refs := [⟨UsLaw.Cfr.T49.«s572.210», "", none⟩], quote := "All assemblies and drawings referenced in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.218», "a", some 0⟩, rules := [{ kind := .permission, who := "test operator", what := "include pubic load cell or structural replacement in pelvis assembly", quote := "The pelvis assembly (drawing 020-7500) for" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.218», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.218», "b/1", some 2⟩, rules := [{ kind := .duty, who := "test operator", what := "ensure peak impact probe force is 1587 N to 1901 N", when := "pelvis of assembled dummy impacted laterally", amt := "1587 N to 1901 N", refs := [⟨UsLaw.Cfr.T49.«s572.218», "b/2", some 3⟩, ⟨UsLaw.Cfr.T49.«s572.218», "c", some 4⟩, ⟨UsLaw.Cfr.T49.«s572.219», "", none⟩], quote := "The peak force, measured by the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.218», "b/2", some 3⟩, rules := [{ kind := .effect, who := "force", what := "force = impactor mass * measured deceleration", quote := "The force shall be calculated by" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.218», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.218», "c/1", some 5⟩, rules := [{ kind := .duty, who := "test operator", what := "clothe dummy in Q3s suit without additional clothing or shoes", quote := "The dummy is clothed in the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.218», "c/2", some 6⟩, rules := [{ kind := .duty, who := "test operator", what := "soak dummy at 20.6 to 22.2 °C and 10-70% humidity", when := "at least four hours prior to test", amt := "20.6 to 22.2 °C", quote := "Soak the dummy in a controlled" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.218», "c/3", some 7⟩, rules := [{ kind := .procedure, who := "test operator", what := "seat dummy on qualification bench covered with PTFE sheets", refs := [⟨UsLaw.Cfr.T49.«s572.194», "", none⟩], quote := "Seat the dummy on the qualification" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.218», "c/4", some 8⟩, rules := [{ kind := .procedure, who := "test operator", what := "position dummy ribs, legs, knees, and arms as specified", amt := "40 mm", quote := "Position the dummy on the bench" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.218», "c/5", some 9⟩, rules := [{ kind := .procedure, who := "test operator", what := "establish impact point at pelvis center 185 mm from screw", amt := "185 mm", quote := "Establish the impact point at the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.218», "c/6", some 10⟩, rules := [{ kind := .duty, who := "test operator", what := "impact pelvis with probe centerline horizontal and within 2 mm", amt := "2 mm", quote := "Impact the pelvis with the test" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.218», "c/7", some 11⟩, rules := [{ kind := .duty, who := "test operator", what := "guide test probe during impact to prevent significant movement", quote := "Guide the test probe during impact" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.218», "c/8", some 12⟩, rules := [{ kind := .prohibition, who := "test operator", what := "allow probe attachments to contact dummy during test", quote := "No suspension hardware, suspension cables, or" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s572_219 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.219»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.219», "", none⟩, rules := [{ kind := .other, who := "test user", what := "reference Drawings and Specifications per § 572.210", refs := [⟨UsLaw.Cfr.T49.«s572.210», "", none⟩], quote := "All assemblies and drawings referenced in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.219», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.219», "a/1", some 1⟩, rules := [{ kind := .duty, who := "test equipment provider", what := "ensure test probe conforms to specifications", amt := "3.81 ± 0.02 kg", refs := [⟨UsLaw.Cfr.T49.«s572.210», "", none⟩], quote := "The test probe for shoulder, thorax," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.219», "a/2", some 2⟩, rules := [{ kind := .duty, who := "test equipment provider", what := "provide head accelerometers conforming to drawing SA572-S4", quote := "Head accelerometers have dimensions, response characteristics," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.219», "a/3", some 3⟩, rules := [{ kind := .duty, who := "test equipment provider", what := "provide neck force/moment transducer conforming to drawing SA572-S8", quote := "The upper neck force and moment" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.219», "a/4", some 4⟩, rules := [{ kind := .duty, who := "test equipment provider", what := "provide neck angular rate sensors conforming to drawing SA572-S58", quote := "The angular rate sensors for the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.219», "a/5", some 5⟩, rules := [{ kind := .duty, who := "test equipment provider", what := "provide shoulder deflection transducers conforming to drawing SA572-S38/S39", quote := "The string potentiometer shoulder deflection transducers" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.219», "a/6", some 6⟩, rules := [{ kind := .duty, who := "test equipment provider", what := "provide thorax deflection transducers conforming to drawing SA572-S37", quote := "The IR-TRACC thorax deflection transducers" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.219», "a/7", some 7⟩, rules := [{ kind := .duty, who := "test equipment provider", what := "provide lumbar force/moment transducer conforming to drawing SA572-S8", quote := "The lumbar spine force and moment" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.219», "a/8", some 8⟩, rules := [{ kind := .duty, who := "test equipment provider", what := "provide lumbar angular rate sensors conforming to drawing SA572-S58", quote := "The angular rate sensors for the fore-aft lumbar flexion" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.219», "b", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.219», "b/1", some 10⟩, rules := [{ kind := .duty, who := "test operator", what := "install head angular rate sensors during qualification procedures", cond := ["required for compliance testing"], quote := "The optional angular rate sensors for" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.219», "b/2", some 11⟩, rules := [{ kind := .duty, who := "test operator", what := "install upper spine accelerometers during qualification procedures", cond := ["required for compliance testing"], quote := "The upper spine accelerometers have the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.219», "b/3", some 12⟩, rules := [{ kind := .duty, who := "test operator", what := "install pelvis accelerometers during qualification procedures", cond := ["required for compliance testing"], quote := "The pelvis accelerometers have the dimensions," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.219», "b/4", some 13⟩, rules := [{ kind := .duty, who := "test operator", what := "install T1 accelerometer during qualification procedures", cond := ["required for compliance testing"], quote := "The T1 accelerometer has the dimensions," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.219», "b/5", some 14⟩, rules := [{ kind := .duty, who := "test operator", what := "install lower neck transducer during qualification procedures", cond := ["required for compliance testing"], quote := "The lower neck force and moment" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.219», "b/6", some 15⟩, rules := [{ kind := .duty, who := "test operator", what := "install tilt sensor during qualification procedures", cond := ["required for compliance testing"], quote := "The tilt sensor has the dimensions" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.219», "b/7", some 16⟩, rules := [{ kind := .duty, who := "test operator", what := "install pubic force transducers during qualification procedures", cond := ["required for compliance testing"], quote := "The pubic force transducers have the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.219», "c", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.219», "c/1", some 18⟩, rules := [{ kind := .duty, who := "test operator", what := "record pendulum acceleration at CFC 180", refs := [⟨UsLaw.Cfr.T49.«s572.219», "c", some 17⟩, ⟨UsLaw.Cfr.T49.«s572.210», "", none⟩], quote := "Pendulum acceleration, CFC 180," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.219», "c/2", some 19⟩, rules := [{ kind := .duty, who := "test operator", what := "record pendulum angular rate at CFC 60", refs := [⟨UsLaw.Cfr.T49.«s572.219», "c", some 17⟩, ⟨UsLaw.Cfr.T49.«s572.210», "", none⟩], quote := "Pendulum angular rate, CFC 60," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.219», "c/3", some 20⟩, rules := [{ kind := .duty, who := "test operator", what := "record neck twist fixture rotation at CFC 60", refs := [⟨UsLaw.Cfr.T49.«s572.219», "c", some 17⟩, ⟨UsLaw.Cfr.T49.«s572.210», "", none⟩], quote := "Neck twist fixture rotation, CFC 60," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.219», "c/4", some 21⟩, rules := [{ kind := .duty, who := "test operator", what := "record test probe acceleration at CFC 180", refs := [⟨UsLaw.Cfr.T49.«s572.219», "c", some 17⟩, ⟨UsLaw.Cfr.T49.«s572.210», "", none⟩], quote := "Test probe acceleration, CFC 180," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.219», "c/5", some 22⟩, rules := [{ kind := .duty, who := "test operator", what := "record head accelerations at CFC 1000", refs := [⟨UsLaw.Cfr.T49.«s572.219», "c", some 17⟩, ⟨UsLaw.Cfr.T49.«s572.210», "", none⟩], quote := "Head accelerations, CFC 1000," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.219», "c/6", some 23⟩, rules := [{ kind := .duty, who := "test operator", what := "record headform angular rate at CFC 60", refs := [⟨UsLaw.Cfr.T49.«s572.219», "c", some 17⟩, ⟨UsLaw.Cfr.T49.«s572.210», "", none⟩], quote := "Headform angular rate, CFC 60," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.219», "c/7", some 24⟩, rules := [{ kind := .duty, who := "test operator", what := "record neck moments at CFC 600", refs := [⟨UsLaw.Cfr.T49.«s572.219», "c", some 17⟩, ⟨UsLaw.Cfr.T49.«s572.210», "", none⟩], quote := "Neck moments, upper and lower, CFC" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.219», "c/8", some 25⟩, rules := [{ kind := .duty, who := "test operator", what := "record shoulder deflection at CFC 180", refs := [⟨UsLaw.Cfr.T49.«s572.219», "c", some 17⟩, ⟨UsLaw.Cfr.T49.«s572.210», "", none⟩], quote := "Shoulder deflection, CFC 180," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.219», "c/9", some 26⟩, rules := [{ kind := .duty, who := "test operator", what := "record thorax deflection at CFC 180", refs := [⟨UsLaw.Cfr.T49.«s572.219», "c", some 17⟩, ⟨UsLaw.Cfr.T49.«s572.210», "", none⟩], quote := "Thorax deflection, CFC 180," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.219», "c/10", some 27⟩, rules := [{ kind := .duty, who := "test operator", what := "record upper spine accelerations at CFC 180", refs := [⟨UsLaw.Cfr.T49.«s572.219», "c", some 17⟩, ⟨UsLaw.Cfr.T49.«s572.210», "", none⟩], quote := "Upper spine accelerations, CFC 180," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.219», "c/11", some 28⟩, rules := [{ kind := .duty, who := "test operator", what := "record T1 acceleration at CFC 180", refs := [⟨UsLaw.Cfr.T49.«s572.219», "c", some 17⟩, ⟨UsLaw.Cfr.T49.«s572.210», "", none⟩], quote := "T1 acceleration, CFC 180," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.219», "c/12", some 29⟩, rules := [{ kind := .duty, who := "test operator", what := "record pubic force at CFC 180", refs := [⟨UsLaw.Cfr.T49.«s572.219», "c", some 17⟩, ⟨UsLaw.Cfr.T49.«s572.210», "", none⟩], quote := "Pubic force, CFC 180," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.219», "c/13", some 30⟩, rules := [{ kind := .duty, who := "test operator", what := "record pelvis accelerations at CFC 1000", refs := [⟨UsLaw.Cfr.T49.«s572.219», "c", some 17⟩, ⟨UsLaw.Cfr.T49.«s572.210», "", none⟩], quote := "Pelvis accelerations, CFC 1000." }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.219», "d", some 31⟩, rules := [{ kind := .duty, who := "test operator", what := "conform coordinate signs for instrumentation polarity to SAE J1733", refs := [⟨UsLaw.Cfr.T49.«s572.210», "", none⟩], quote := "Coordinate signs for instrumentation polarity are" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.219», "e", some 32⟩, rules := [{ kind := .duty, who := "test operator", what := "ensure mountings for sensing devices have no resonant frequency below 3x class", quote := "The mountings for sensing devices have" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.219», "f", some 33⟩, rules := [{ kind := .duty, who := "test operator", what := "set limb joints at 1G and movement force not over 2G", amt := "1G, 2G", quote := "Limb joints are set at one" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.219», "g", some 34⟩, rules := [{ kind := .duty, who := "test operator", what := "separate performance tests on same component/dummy by at least 30 minutes", exc := ["otherwise noted"], amt := "30 minutes", quote := "Performance tests of the same component," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.219», "h", some 35⟩, rules := [{ kind := .prohibition, who := "test operator", what := "paint dummy component surfaces", exc := ["specified in subpart or subtended drawings"], quote := "Surfaces of dummy components may not" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35] }
+
+noncomputable def c_s572_25 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s572.25»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s572.25», "a", some 0⟩, rules := [{ kind := .definition, who := "infant dummy", what := "dummy specified in drawing SA 1001 and construction manual", quote := "infant dummy is specified in its entirety" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.25», "b", some 1⟩, rules := [{ kind := .effect, who := "incorporated materials", what := "incorporated in this part by reference", quote := "are hereby incorporated in this part by" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.25», "c", some 2⟩, rules := [{ kind := .procedure, who := "any person", what := "examine or obtain incorporated materials at specified locations", quote := "materials incorporated by reference are available for" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s572.25», "d", some 3⟩, rules := [{ kind := .duty, who := "infant dummy", what := "conform to this part before and after Standard No. 213 vehicle tests", refs := [⟨UsLaw.Cfr.T49.«s571.213», "", none⟩], quote := "conforms to this part in every respect" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def all : List Coverage := [c_s571_225, c_s571_226, c_s571_227, c_s571_3, c_s571_301, c_s571_302, c_s571_303, c_s571_304, c_s571_305, c_s571_305a, c_s571_307, c_s571_308, c_s571_4, c_s571_401, c_s571_403, c_s571_404, c_s571_5, c_s571_500, c_s571_7, c_s571_8, c_s571_9, c_s572_1, c_s572_10, c_s572_100, c_s572_101, c_s572_102, c_s572_103, c_s572_11, c_s572_110, c_s572_111, c_s572_112, c_s572_113, c_s572_114, c_s572_115, c_s572_116, c_s572_120, c_s572_121, c_s572_122, c_s572_123, c_s572_124, c_s572_125, c_s572_126, c_s572_127, c_s572_130, c_s572_131, c_s572_132, c_s572_133, c_s572_134, c_s572_135, c_s572_136, c_s572_137, c_s572_140, c_s572_141, c_s572_142, c_s572_143, c_s572_144, c_s572_145, c_s572_146, c_s572_15, c_s572_150, c_s572_151, c_s572_152, c_s572_153, c_s572_154, c_s572_155, c_s572_16, c_s572_160, c_s572_161, c_s572_162, c_s572_163, c_s572_164, c_s572_165, c_s572_166, c_s572_167, c_s572_17, c_s572_170, c_s572_171, c_s572_172, c_s572_173, c_s572_174, c_s572_175, c_s572_176, c_s572_177, c_s572_18, c_s572_180, c_s572_181, c_s572_182, c_s572_183, c_s572_184, c_s572_185, c_s572_186, c_s572_187, c_s572_188, c_s572_189, c_s572_19, c_s572_190, c_s572_191, c_s572_192, c_s572_193, c_s572_194, c_s572_195, c_s572_196, c_s572_197, c_s572_198, c_s572_199, c_s572_2, c_s572_20, c_s572_200, c_s572_21, c_s572_210, c_s572_211, c_s572_212, c_s572_213, c_s572_214, c_s572_215, c_s572_216, c_s572_217, c_s572_218, c_s572_219, c_s572_25]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s826_35, c_s826_36, c_s826_37, c_s826_38, c_s826_39, c_s826_4, c_s826_40, c_s826_5, c_s826_6, c_s826_7, c_s826_8, c_s830_1, c_p1035_app_Appendix_A_to_Part_1035, c_p1035_app_Appendix_B_to_Part_1035, c_s1001_1, c_s1001_2, c_s1001_3, c_s1001_4, c_s1002_1, c_s1002_2, c_s1002_3, c_s1003_1, c_s1004_1, c_s1004_2, c_s1005_1, c_s1005_2, c_s1005_3, c_s1005_4, c_s1005_5, c_s1005_6, c_s1005_7, c_s1007_1, c_s1007_10, c_s1007_11, c_s1007_12, c_s1007_2, c_s1007_3, c_s1007_4, c_s1007_5, c_s1007_6, c_s1007_7, c_s1007_8, c_s1007_9, c_s1011_1, c_s1011_2, c_s1011_3].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s1011_4, c_s1011_5, c_s1011_6, c_s1011_7, c_s1011_8, c_s1012_1, c_s1012_2, c_s1012_3, c_s1012_4, c_s1012_5, c_s1012_6, c_s1012_7, c_s1013_1, c_s1013_2, c_s1013_3, c_s1014_101, c_s1014_102, c_s1014_103, c_s1014_111, c_s1014_130, c_s1014_140, c_s1014_149, c_s1014_150, c_s1014_151, c_s1014_160, c_s1014_170, c_s1016_101, c_s1016_102, c_s1016_103, c_s1016_104, c_s1016_105, c_s1016_106, c_s1016_107, c_s1016_109, c_s1016_201, c_s1016_202, c_s1016_203, c_s1016_301, c_s1016_302, c_s1016_303, c_s1016_304, c_s1016_305, c_s1016_306, c_s1016_307, c_s1016_308, c_s1016_309, c_s1016_310, c_s1016_311, c_s1017_1, c_s1017_10, c_s1017_11, c_s1017_12, c_s1017_13].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s1017_14, c_s1017_2, c_s1017_3, c_s1017_4, c_s1017_5, c_s1017_6, c_s1017_7, c_s1017_8, c_s1017_9, c_s1018_1, c_s1018_2, c_s1018_20, c_s1018_21, c_s1018_22, c_s1018_23, c_s1018_24, c_s1018_25, c_s1018_26, c_s1018_27, c_s1018_28, c_s1018_29].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s571_225, c_s571_226, c_s571_227, c_s571_3, c_s571_301, c_s571_302, c_s571_303, c_s571_304, c_s571_305, c_s571_305a, c_s571_307, c_s571_308, c_s571_4, c_s571_401, c_s571_403, c_s571_404, c_s571_5].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s571_500, c_s571_7, c_s571_8, c_s571_9, c_s572_1, c_s572_10, c_s572_100, c_s572_101, c_s572_102, c_s572_103, c_s572_11, c_s572_110, c_s572_111, c_s572_112, c_s572_113, c_s572_114, c_s572_115, c_s572_116, c_s572_120, c_s572_121, c_s572_122, c_s572_123, c_s572_124, c_s572_125, c_s572_126, c_s572_127, c_s572_130, c_s572_131, c_s572_132, c_s572_133, c_s572_134].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s572_135, c_s572_136, c_s572_137, c_s572_140, c_s572_141, c_s572_142, c_s572_143, c_s572_144, c_s572_145, c_s572_146, c_s572_15, c_s572_150, c_s572_151, c_s572_152, c_s572_153, c_s572_154, c_s572_155, c_s572_16, c_s572_160, c_s572_161, c_s572_162, c_s572_163, c_s572_164, c_s572_165].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s572_166, c_s572_167, c_s572_17, c_s572_170, c_s572_171, c_s572_172, c_s572_173, c_s572_174, c_s572_175, c_s572_176, c_s572_177, c_s572_18, c_s572_180, c_s572_181, c_s572_182, c_s572_183, c_s572_184, c_s572_185, c_s572_186, c_s572_187, c_s572_188, c_s572_189, c_s572_19, c_s572_190].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok4 : [c_s572_191, c_s572_192, c_s572_193, c_s572_194, c_s572_195, c_s572_196, c_s572_197, c_s572_198, c_s572_199, c_s572_2, c_s572_20, c_s572_200, c_s572_21, c_s572_210, c_s572_211, c_s572_212, c_s572_213, c_s572_214, c_s572_215, c_s572_216, c_s572_217].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok5 : [c_s572_218, c_s572_219, c_s572_25].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T49.N48

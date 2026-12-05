@@ -32,7 +32,10 @@ POSITIVE = True     # bare "section N" is a section of this title
 
 def expand_range(ident):
     """'/us/usc/t26/s921...927' -> the identifiers of §§921-927 (a repealed run of sections is one element in the XML);
-    '/us/usc/t26/s54A...54F' -> §§54A-54F. Forms that cannot be enumerated give their two endpoints."""
+    '/us/usc/t26/s54A...54F' -> §§54A-54F. Forms that cannot be enumerated give their two endpoints. Several sections
+    stated as one element ('[§§ 1162, 1163. Repealed]') carry each identifier, separated by a space: each is given."""
+    if " " in ident.strip():
+        return [x for part in ident.split() for x in expand_range(part)]
     if "..." not in ident:
         return [ident]
     head, a = ident.rsplit("/s", 1)
@@ -76,8 +79,9 @@ def local(tag):
 
 
 def own_text(el):
-    """The element's own words (not its child provisions), with each <ref> replaced by a marker; and its hrefs."""
-    parts, hrefs, footnotes = [], [], []
+    """The element's own words (not its child provisions), with each <ref> replaced by a marker; its hrefs; and the
+    words of each <ref> the markers stand for, in order ([href, words]), so a quote can be given in the official words."""
+    parts, hrefs, footnotes, refwords = [], [], [], []
 
     def walk(e, inside):
         name = local(e.tag)
@@ -102,6 +106,7 @@ def own_text(el):
             if href.startswith("/us/usc/"):
                 hrefs.append(href)
             parts.append(REFMARK)
+            refwords.append([e.get("href") or "", re.sub(r"\s+", " ", "".join(e.itertext())).strip()])
             if e.tail:
                 parts.append(e.tail)
             return
@@ -123,7 +128,7 @@ def own_text(el):
         elif local(c.tag) not in STRUCT and local(c.tag) not in SKIP and local(c.tag) not in {"num", "heading"}:
             walk(c, False)
     text = re.sub(r"\s+", " ", "".join(parts)).strip()
-    return text, hrefs, footnotes
+    return text, hrefs, footnotes, refwords
 
 
 # "paragraph (2)", "paragraphs (1) and (2)", "subparagraph (A)(ii)", "paragraphs (1) through (4)",
@@ -630,7 +635,7 @@ def main(xml_dir, out_dir, release="?"):
             def col(el, kind, chain, node):
                 ids.write(f"{node['id']}\t{el.get('status') or 'in-force'}\n")
                 seen.add(node["id"])
-                if "..." in node["id"]:  # "s921...927": each member of a repealed run of sections, unless it exists
+                if "..." in node["id"] or " " in node["id"].strip():  # "s921...927", "s1162 s1163": each member, unless it exists
                     members.extend((i, el.get("status") or "in-force") for i in expand_range(node["id"]))
                 n[0] += 1
 
@@ -659,7 +664,7 @@ def one_title(xf, out_dir, release):
     def colt(el, kind, chain, node):
         num = el.find(NS + "num")
         head = el.find(NS + "heading")
-        text, hrefs, fns = own_text(el) if kind in LEVELS else ("", [], [])
+        text, hrefs, fns, refwords = own_text(el) if kind in LEVELS else ("", [], [], [])
         node.update({
             "parent": chain[-1]["id"] if chain else None,
             # the parent element itself (two paragraphs "(4)" enacted side by side share one identifier, and each
@@ -671,6 +676,7 @@ def one_title(xf, out_dir, release):
             "text": text,
             "refs": hrefs,
             "footnotes": fns,
+            "refwords": refwords,
         })
         # in force: the element and every element above it (not every element with the parent's identifier: the
         # repealed "[CHAPTER 38—REPEALED]" and the new chapter 38 share one identifier)
@@ -691,7 +697,7 @@ def one_title(xf, out_dir, release):
     # that identifier exists elsewhere ("§§ 4220 to 4225" repealed in one chapter, § 4221 in force in another)
     real = {p["id"] for p in provs}
     for p in list(provs):
-        if "..." in p["id"]:
+        if "..." in p["id"] or " " in p["id"].strip():
             for i in expand_range(p["id"]):
                 if i not in real:
                     real.add(i)

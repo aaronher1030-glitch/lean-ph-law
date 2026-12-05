@@ -1,8 +1,5 @@
+import UsLaw.Cfr.T12.A0
 import UsLaw.Cfr.T12.C0
-import UsLaw.Cfr.T12.C1
-import UsLaw.Cfr.T12.C2
-import UsLaw.Cfr.T12.C3
-import UsLaw.Cfr.T12.C4
 import UsLaw.Cfr.T12.Index
 import UsLaw.Cfr.T12.R0
 import UsLaw.Cfr.T12.R1
@@ -24,7 +21,18 @@ import UsLaw.Cfr.T12.R23
 import UsLaw.Cfr.T12.R24
 import UsLaw.Cfr.T12.R25
 import UsLaw.Cfr.T12.R26
+import UsLaw.Cfr.T12.R27
+import UsLaw.Cfr.T12.R28
+import UsLaw.Cfr.T12.R29
 import UsLaw.Cfr.T12.R3
+import UsLaw.Cfr.T12.R30
+import UsLaw.Cfr.T12.R31
+import UsLaw.Cfr.T12.R32
+import UsLaw.Cfr.T12.R33
+import UsLaw.Cfr.T12.R34
+import UsLaw.Cfr.T12.R35
+import UsLaw.Cfr.T12.R36
+import UsLaw.Cfr.T12.R37
 import UsLaw.Cfr.T12.R4
 import UsLaw.Cfr.T12.R5
 import UsLaw.Cfr.T12.R6
@@ -48,7 +56,6 @@ import UsLaw.Cfr.T12.S20
 import UsLaw.Cfr.T12.S21
 import UsLaw.Cfr.T12.S22
 import UsLaw.Cfr.T12.S23
-import UsLaw.Cfr.T12.S24
 import UsLaw.Cfr.T12.S3
 import UsLaw.Cfr.T12.S4
 import UsLaw.Cfr.T12.S5

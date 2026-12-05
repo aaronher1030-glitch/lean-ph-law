@@ -1,24 +1,27 @@
 import UsLaw.Kernel.Norm
+import UsLaw.Cfr.T39.A0
 import UsLaw.Cfr.T39.S0
-import UsLaw.Cfr.T5.S15
-import UsLaw.Usc.T18.S0
+import UsLaw.Cfr.T39.S2
+import UsLaw.Cfr.T5.S4
 import UsLaw.Usc.T18.S1
 import UsLaw.Usc.T18.S2
 import UsLaw.Usc.T18.S3
 import UsLaw.Usc.T18.S4
+import UsLaw.Usc.T19.S0
 import UsLaw.Usc.T19.S1
 import UsLaw.Usc.T20.S0
-import UsLaw.Usc.T21.S1
+import UsLaw.Usc.T21.S2
+import UsLaw.Usc.T21.S3
 import UsLaw.Usc.T28.S0
 import UsLaw.Usc.T28.S1
 import UsLaw.Usc.T28.S2
-import UsLaw.Usc.T29.S1
+import UsLaw.Usc.T29.S3
 import UsLaw.Usc.T31.S1
-import UsLaw.Usc.T36.S0
+import UsLaw.Usc.T36.S3
 import UsLaw.Usc.T39.S0
 import UsLaw.Usc.T40.S0
 import UsLaw.Usc.T49.S4
-import UsLaw.Usc.T5.S0
+import UsLaw.Usc.T5.S1
 
 namespace UsLaw.Rules.Cfr.T39.N0
 open UsLaw
@@ -28,6 +31,58 @@ noncomputable def c_p121_app_Appendix_A_to_Part_121 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T39.«p121/app-Appendix-A-to-Part-121», "", none⟩, rules := [{ kind := .effect, who := "service standard day ranges", what := "tables reflect service standard day ranges", refs := [⟨UsLaw.Cfr.T39.«s121.0», "", none⟩, ⟨UsLaw.Cfr.T39.«s121.1», "", none⟩, ⟨UsLaw.Cfr.T39.«s121.2», "", none⟩, ⟨UsLaw.Cfr.T39.«s121.3», "", none⟩, ⟨UsLaw.Cfr.T39.«s121.4», "", none⟩], quote := "tables reflect the service standard day ranges" }] }],
     worded := [none] }
+
+noncomputable def c_p3001_app_Appendix_A_to_Part_3001 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«p3001/app-Appendix-A-to-Part-3001»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T39.«p3001/app-Appendix-A-to-Part-3001», "", none⟩, rules := [{ kind := .purpose, who := "Congress", what := "express sense of Congress on Code of Ethics", quote := "sense of the Congress that the" }] }],
+    worded := [none] }
+
+noncomputable def c_p3011_app_Appendix_A_to_Subpart_C_of_Part_3011 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«p3011/app-Appendix-A-to-Subpart-C-of-Part-3011»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T39.«p3011/app-Appendix-A-to-Subpart-C-of-Part-3011», "", none⟩, rules := [{ kind := .procedure, who := "movant or person granted access", what := "complete template protective statement, compliance certification, and termination certification forms", quote := "You may delete the instructional text" }] }],
+    worded := [none] }
+
+noncomputable def c_p3011_app_Appendix_A_to_Subpart_D_of_Part_3011 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«p3011/app-Appendix-A-to-Subpart-D-of-Part-3011»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T39.«p3011/app-Appendix-A-to-Subpart-D-of-Part-3011», "", none⟩, rules := [{ kind := .permission, who := "any person", what := "use template form to request expired non-public materials", refs := [⟨UsLaw.Cfr.T39.«s3011.401», "b", some 1⟩], quote := "You may delete the instructional text" }] }],
+    worded := [none] }
+
+noncomputable def c_p3020_app_Appendix_A_to_Part_3020 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«p3020/app-Appendix-A-to-Part-3020»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T39.«p3020/app-Appendix-A-to-Part-3020», "", none⟩, rules := [{ kind := .procedure, who := "participants and Commission", what := "follow pro forma N-case procedural schedule", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_p775_app_Appendix_A_to_Part_775 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«p775/app-Appendix-A-to-Part-775»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T39.«p775/app-Appendix-A-to-Part-775», "", none⟩, rules := [{ kind := .effect, who := "Postal Service", what := "except listed administrative and routine actions from NEPA review", scope := "/us/cfr/t39/p775/app-Appendix-A-to-Part-775", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_p775_app_Appendix_B_to_Part_775 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«p775/app-Appendix-B-to-Part-775»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T39.«p775/app-Appendix-B-to-Part-775», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«p775/app-Appendix-B-to-Part-775», "a", some 0⟩, rules := [{ kind := .exemption, who := "Postal Service", what := "minor vehicle reassignments or deployments are categorical exclusions", quote := "Minor reassignment of motor vehicles" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«p775/app-Appendix-B-to-Part-775», "b", some 1⟩, rules := [{ kind := .exemption, who := "Postal Service", what := "equipment procurement, installation, operation, removal, disposal are categorical exclusions", refs := [⟨UsLaw.Cfr.T39.«s775.4», "e/3", some 19⟩], quote := "Procurement, installation, operation, removal or" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«p775/app-Appendix-B-to-Part-775», "c", some 2⟩, rules := [{ kind := .exemption, who := "Postal Service", what := "facility function changes are categorical exclusions", exc := ["listed as requiring an EA"], quote := "Postal facility function changes, unless the" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«p775/app-Appendix-B-to-Part-775», "d", some 3⟩, rules := [{ kind := .exemption, who := "Postal Service", what := "closure or consolidation of post offices are categorical exclusions", refs := [⟨UsLaw.Usc.T39.«s404», "d", some 11⟩], quote := "Closure or consolidation of post offices" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«p775/app-Appendix-B-to-Part-775», "e", some 4⟩, rules := [{ kind := .exemption, who := "Postal Service", what := "actions matching prior FONSI or EIS are categorical exclusions", quote := "Actions which have an insignificant effect" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«p775/app-Appendix-B-to-Part-775», "f", some 5⟩, rules := [{ kind := .exemption, who := "Postal Service", what := "vehicle procurement or fuel conversions are categorical exclusions", cond := ["meeting efficiency and emissions criteria"], quote := "Procurement and/or fuel conversion of" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«p775/app-Appendix-B-to-Part-775», "g", some 6⟩, rules := [{ kind := .exemption, who := "Postal Service", what := "processing network actions are categorical exclusions", cond := ["no significant adverse traffic or air impacts"], quote := "Processing network actions necessary to improve" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«p775/app-Appendix-B-to-Part-775», "h", some 7⟩, rules := [{ kind := .exemption, who := "Postal Service", what := "noise abatement measures are categorical exclusions", quote := "Noise abatement measures, such as" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«p775/app-Appendix-B-to-Part-775», "i", some 8⟩, rules := [{ kind := .exemption, who := "Postal Service", what := "multi-agency actions categorically excluded by other agency are excluded", quote := "Actions which require concurrence or approval" },
+        { kind := .exemption, who := "Postal Service", what := "purchase of occupied leased property is categorical exclusion", cond := ["planned uses match past uses"], quote := "Purchase of Postal Service occupied leased" },
+        { kind := .exemption, who := "Postal Service", what := "specified real estate actions are categorical exclusions", quote := "Acquisition or disposal of existing facilities" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«p775/app-Appendix-B-to-Part-775», "i/i", some 9⟩, rules := [{ kind := .exemption, who := "Postal Service", what := "property actions for preservation, conservation, park are categorical exclusions", quote := "Acquisition and disposal through sale, lease" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«p775/app-Appendix-B-to-Part-775», "j", some 10⟩, rules := [{ kind := .exemption, who := "exemption", what := "new construction projects are categorical exclusions", exc := ["listed as requiring an EA"], quote := "New construction of Postal Service owned" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«p775/app-Appendix-B-to-Part-775», "k", some 11⟩, rules := [{ kind := .exemption, who := "Postal Service", what := "facility expansions within boundaries or developed areas are excluded", exc := ["listed as requiring an EA"], quote := "Expansion or improvement of an existing" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«p775/app-Appendix-B-to-Part-775», "l", some 12⟩, rules := [{ kind := .exemption, who := "Postal Service", what := "construction under Corps permits is categorical exclusion", quote := "Construction and disturbance pursuant to a" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«p775/app-Appendix-B-to-Part-775», "m", some 13⟩, rules := [{ kind := .exemption, who := "Postal Service", what := "floodplain activities under part 776 are categorical exclusions", exc := ["listed as requiring an EA"], quote := "Any activity in floodplains being regulated" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 
 noncomputable def c_s1_1 : Coverage :=
   { sec := UsLaw.Cfr.T39.«s1.1»,
@@ -72,16 +127,16 @@ noncomputable def c_s10_4 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T39.«s10.4», "a", some 0⟩, rules := [{ kind := .duty, who := "Governors", what := "complete financial disclosure report upon nomination", when := "at time of nomination", quote := "" },
         { kind := .duty, who := "Governors", what := "file non-public financial disclosure reports annually", when := "annually", refs := [⟨UsLaw.Cfr.T5.«s2634.204», "c", some 4⟩], quote := "" },
         { kind := .duty, who := "Governor", what := "file public report in accordance with 5 CFR 2634.204(c)", cond := ["performs office duties for over 60 days"], refs := [⟨UsLaw.Cfr.T5.«s2634.204», "c", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s10.4», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Governor", what := "file financial disclosure report with Associate General Counsel", cond := ["in office over 60 consecutive days"], when := "on or before May 15", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s10.4», "b/2", some 3⟩, rules := [{ kind := .power, who := "Associate General Counsel", what := "grant extensions totaling not more than 90 days", cond := ["good cause shown"], amt := "90 days", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s10.4», "c", some 4⟩, rules := [{ kind := .duty, who := "report", what := "be full statement on form prescribed by officials", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s10.4», "d/1", some 6⟩, rules := [{ kind := .duty, who := "Associate General Counsel", what := "review report and approve or determine conflict", when := "within 60 days after filing", quote := "" },
+      { loc := ⟨UsLaw.Cfr.T39.«s10.4», "b/1", some 4⟩, rules := [{ kind := .duty, who := "Governor", what := "file financial disclosure report with Associate General Counsel", cond := ["in office over 60 consecutive days"], when := "on or before May 15", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s10.4», "b/2", some 5⟩, rules := [{ kind := .power, who := "Associate General Counsel", what := "grant extensions totaling not more than 90 days", cond := ["good cause shown"], amt := "90 days", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s10.4», "c", some 6⟩, rules := [{ kind := .duty, who := "report", what := "be full statement on form prescribed by officials", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s10.4», "d/1", some 8⟩, rules := [{ kind := .duty, who := "Associate General Counsel", what := "review report and approve or determine conflict", when := "within 60 days after filing", quote := "" },
         { kind := .duty, who := "Associate General Counsel", what := "inform Governor of determination", cond := ["conflict or appearance of conflict exists"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s10.4», "d/2", some 7⟩, rules := [{ kind := .duty, who := "Associate General Counsel", what := "request reporting Governor furnish additional information by specified date", cond := ["additional information is needed"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s10.4», "d/3", some 8⟩, rules := [{ kind := .duty, who := "Associate General Counsel", what := "refer name of Governor to Chairman or Vice Chairman", cond := ["reasonable cause of wrongful failure or falsification"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s10.4», "e", some 9⟩, rules := [{ kind := .duty, who := "Associate General Counsel", what := "retain report for six years and destroy thereafter", exc := ["needed for pending investigation"], amt := "6 years", quote := "" },
+      { loc := ⟨UsLaw.Cfr.T39.«s10.4», "d/2", some 9⟩, rules := [{ kind := .duty, who := "Associate General Counsel", what := "request reporting Governor furnish additional information by specified date", cond := ["additional information is needed"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s10.4», "d/3", some 10⟩, rules := [{ kind := .duty, who := "Associate General Counsel", what := "refer name of Governor to Chairman or Vice Chairman", cond := ["reasonable cause of wrongful failure or falsification"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s10.4», "e", some 11⟩, rules := [{ kind := .duty, who := "Associate General Counsel", what := "retain report for six years and destroy thereafter", exc := ["needed for pending investigation"], amt := "6 years", quote := "" },
         { kind := .prohibition, who := "Associate General Counsel", what := "make public the financial disclosure reports filed by Governors", exc := ["public report is required"], quote := "" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 6, some 7, some 8, some 9] }
+    worded := [some 0, some 4, some 5, some 6, some 8, some 9, some 10, some 11] }
 
 noncomputable def c_s11_1 : Coverage :=
   { sec := UsLaw.Cfr.T39.«s11.1»,
@@ -165,11 +220,11 @@ noncomputable def c_s121_2 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T39.«s121.2», "a/2", some 2⟩, rules := [{ kind := .effect, who := "end-to-end Periodicals pieces", what := "10- to 27-day service standard applies", cond := ["originating or destinating outside contiguous 48 states"], quote := "10- to 27-day service standard applies" }] },
       { loc := ⟨UsLaw.Cfr.T39.«s121.2», "b", some 3⟩, rules := [{ kind := .effect, who := "Periodicals pieces", what := "1-day service standard applies", cond := ["qualifying for DDU rate"], quote := "1-day (overnight) service standard applies to Periodicals pieces that qualify for a DDU rate" },
         { kind := .effect, who := "Periodicals pieces", what := "1-day service standard applies", cond := ["qualifying for DLPC rate", "not entered PR destined USVI", "not destined American Samoa", "not destined listed AK ZIP areas"], quote := "1-day (overnight) service standard applies to Periodicals pieces that qualify for a DLPC" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s121.2», "ii", some 4⟩, rules := [{ kind := .effect, who := "Periodicals pieces", what := "3-day service standard applies", cond := ["qualifying for DLPC rate", "entered PR destined USVI, or destined listed AK areas"], quote := "3-day service standard applies to Periodicals pieces" },
+      { loc := ⟨UsLaw.Cfr.T39.«s121.2», "b/2/ii", some 7⟩, rules := [{ kind := .effect, who := "Periodicals pieces", what := "3-day service standard applies", cond := ["qualifying for DLPC rate", "entered PR destined USVI, or destined listed AK areas"], quote := "3-day service standard applies to Periodicals pieces" },
         { kind := .effect, who := "Periodicals pieces", what := "4-day service standard applies", cond := ["qualifying for DLPC rate", "destined American Samoa"], quote := "4-day service standard applies to Periodicals pieces" },
         { kind := .effect, who := "Periodicals pieces", what := "2-day service standard applies", cond := ["qualifying for DRPDC rate", "entered and destined in contiguous 48 states"], quote := "2-day service standard applies to Periodicals pieces" },
         { kind := .effect, who := "Periodicals pieces", what := "8- to 10-day service standard applies", cond := ["qualifying for DRPDC rate", "entered contiguous 48, destined outside contiguous 48"], quote := "8- to 10-day service standard applies" }] }],
-    worded := [some 1, some 2, some 3, some 4] }
+    worded := [some 1, some 2, some 3, some 7] }
 
 noncomputable def c_s121_3 : Coverage :=
   { sec := UsLaw.Cfr.T39.«s121.3»,
@@ -358,13 +413,13 @@ noncomputable def c_s221_3 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T39.«s221.3», "c", some 11⟩, rules := [{ kind := .procedure, who := "nine governors", what := "appoint inspector general for a 7-year term", quote := "appointed for a 7-year term" },
         { kind := .duty, who := "inspector general", what := "run OIG, ensure independent audits, oversee Inspection Service, apprise governors and Congress", quote := "responsible for the operations of the OIG" },
         { kind := .exemption, who := "inspector general", what := "not directly responsible for designing, installing, or operating postal operations or programs", quote := "has no direct responsibility for designing" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s221.3», "c/i", some 12⟩, rules := [{ kind := .power, who := "inspector general", what := "access unrestricted all Postal Service operations, programs, records, and documents", quote := "unrestricted access to all Postal Service" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s221.3», "c/ii", some 13⟩, rules := [{ kind := .power, who := "inspector general", what := "access governors directly and promptly when necessary for OIG functions", quote := "direct and prompt access to the" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s221.3», "c/iii", some 14⟩, rules := [{ kind := .power, who := "inspector general", what := "administer oaths when necessary in performance of OIG functions", quote := "Administer oaths when necessary in performance" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s221.3», "c/iv", some 15⟩, rules := [{ kind := .power, who := "inspector general", what := "require by subpoena production of data, records, documents, and other evidence", quote := "Require by subpoena the production of" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s221.3», "c/v", some 16⟩, rules := [{ kind := .power, who := "inspector general", what := "select, appoint, and employ necessary officers and employees for OIG", quote := "Select, appoint, and employ such officers" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s221.3», "c/vi", some 17⟩, rules := [{ kind := .power, who := "inspector general", what := "obtain temporary or intermittent services of experts or consultants", quote := "Obtain the temporary or intermittent services" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+      { loc := ⟨UsLaw.Cfr.T39.«s221.3», "c/3/i", some 15⟩, rules := [{ kind := .power, who := "inspector general", what := "access unrestricted all Postal Service operations, programs, records, and documents", quote := "unrestricted access to all Postal Service" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s221.3», "c/3/ii", some 16⟩, rules := [{ kind := .power, who := "inspector general", what := "access governors directly and promptly when necessary for OIG functions", quote := "direct and prompt access to the" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s221.3», "c/3/iii", some 17⟩, rules := [{ kind := .power, who := "inspector general", what := "administer oaths when necessary in performance of OIG functions", quote := "Administer oaths when necessary in performance" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s221.3», "c/3/iv", some 18⟩, rules := [{ kind := .power, who := "inspector general", what := "require by subpoena production of data, records, documents, and other evidence", quote := "Require by subpoena the production of" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s221.3», "c/3/v", some 19⟩, rules := [{ kind := .power, who := "inspector general", what := "select, appoint, and employ necessary officers and employees for OIG", quote := "Select, appoint, and employ such officers" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s221.3», "c/3/vi", some 20⟩, rules := [{ kind := .power, who := "inspector general", what := "obtain temporary or intermittent services of experts or consultants", quote := "Obtain the temporary or intermittent services" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 15, some 16, some 17, some 18, some 19, some 20] }
 
 noncomputable def c_s221_4 : Coverage :=
   { sec := UsLaw.Cfr.T39.«s221.4»,
@@ -394,17 +449,17 @@ noncomputable def c_s221_5 : Coverage :=
         { kind := .power, who := "subordinate", what := "determine appeals within authority delegated by postmaster general", cond := ["postmaster general delegated authority"], quote := "subordinate may also determine appeals within" },
         { kind := .power, who := "postmaster general", what := "exercise powers of Postal Service as directed by Board of Governors", exc := ["conflicts with power reserved to Board"], quote := "exercises the powers of the Postal" },
         { kind := .power, who := "postmaster general", what := "direct any officer, employee, or agent to exercise postmaster general's powers", quote := "direct any officer, employee, or agent" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s221.5», "b", some 1⟩, rules := [{ kind := .procedure, who := "postmaster general and governors in office", what := "appoint and remove deputy postmaster general", quote := "appointed and can be removed by" },
+      { loc := ⟨UsLaw.Cfr.T39.«s221.5», "b", some 4⟩, rules := [{ kind := .procedure, who := "postmaster general and governors in office", what := "appoint and remove deputy postmaster general", quote := "appointed and can be removed by" },
         { kind := .duty, who := "deputy postmaster general", what := "report directly to postmaster general", quote := "reports directly to the postmaster general." }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s221.5», "c", some 2⟩, rules := [{ kind := .procedure, who := "postmaster general", what := "appoint chief operating officer and executive vice president", quote := "appointed by the postmaster general and" },
+      { loc := ⟨UsLaw.Cfr.T39.«s221.5», "c", some 5⟩, rules := [{ kind := .procedure, who := "postmaster general", what := "appoint chief operating officer and executive vice president", quote := "appointed by the postmaster general and" },
         { kind := .duty, who := "chief operating officer and executive vice president", what := "direct all processing, distribution, and customer service functions", quote := "directs all processing, distribution, and customer" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s221.5», "d", some 3⟩, rules := [{ kind := .procedure, who := "postmaster general", what := "appoint officers in charge of Headquarters organizational units", quote := "organizational units are appointed by the" },
+      { loc := ⟨UsLaw.Cfr.T39.«s221.5», "d", some 6⟩, rules := [{ kind := .procedure, who := "postmaster general", what := "appoint officers in charge of Headquarters organizational units", quote := "organizational units are appointed by the" },
         { kind := .duty, who := "officers in charge of Headquarters organizational units", what := "report to designated officer as postmaster general directs", quote := "report directly to the postmaster general" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s221.5», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s221.5», "e/1", some 5⟩, rules := [{ kind := .duty, who := "corporate officers", what := "plan, direct, and review programs", quote := "Program planning, direction, and review." }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s221.5», "e/2", some 6⟩, rules := [{ kind := .duty, who := "corporate officers", what := "establish policies, procedures, and standards", quote := "Establishment of policies, procedures, and standards." }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s221.5», "e/3", some 7⟩, rules := [{ kind := .duty, who := "corporate officers", what := "make operational determinations not delegated to district officials", quote := "Operational determinations not delegated to district" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+      { loc := ⟨UsLaw.Cfr.T39.«s221.5», "e", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s221.5», "e/1", some 8⟩, rules := [{ kind := .duty, who := "corporate officers", what := "plan, direct, and review programs", quote := "Program planning, direction, and review." }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s221.5», "e/2", some 9⟩, rules := [{ kind := .duty, who := "corporate officers", what := "establish policies, procedures, and standards", quote := "Establishment of policies, procedures, and standards." }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s221.5», "e/3", some 10⟩, rules := [{ kind := .duty, who := "corporate officers", what := "make operational determinations not delegated to district officials", quote := "Operational determinations not delegated to district" }] }],
+    worded := [some 0, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
 noncomputable def c_s221_6 : Coverage :=
   { sec := UsLaw.Cfr.T39.«s221.6»,
@@ -830,17 +885,22 @@ noncomputable def c_s233_11 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T39.«s233.11», "a", some 0⟩, rules := [{ kind := .power, who := "Postal Service", what := "provide for safe transportation of mail by aircraft and issue rules", refs := [⟨UsLaw.Usc.T39.«s5401», "", none⟩, ⟨UsLaw.Usc.T39.«s5402», "", none⟩], quote := "Postal Service is authorized to provide" },
         { kind := .purpose, who := "Postal Service", what := "prevent carriage of unauthorized explosives or destructive items onboard aircraft", quote := "To prevent and deter the carriage" },
         { kind := .permission, who := "Postal Service", what := "screen mail of sufficient weight to pose hazard to aviation", quote := "be screened by any means capable" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.11», "b", some 1⟩, rules := [{ kind := .permission, who := "Postal Service", what := "screen surface transported mail without warrant or consent in exigent circumstances", refs := [⟨UsLaw.Usc.T39.«s404», "", none⟩], quote := "Mail may be screened without a search warrant" },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.11», "b", some 4⟩, rules := [{ kind := .permission, who := "Postal Service", what := "screen surface transported mail without warrant or consent in exigent circumstances", refs := [⟨UsLaw.Usc.T39.«s404», "", none⟩], quote := "Mail may be screened without a search warrant" },
         { kind := .purpose, who := "Postal Service", what := "prevent and deter carriage of unauthorized explosives in surface mail", quote := "To prevent and deter the carriage of unauthorized" },
         { kind := .power, who := "Chief Postal Inspector or designee", what := "authorize screening of surface mail upon credible threat", quote := "Chief Postal Inspector or designee may" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.11», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.11», "c/1", some 3⟩, rules := [{ kind := .duty, who := "screening personnel", what := "screen mail without unreasonably delaying delivery", quote := "must be screened in a manner" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.11», "c/2", some 4⟩, rules := [{ kind := .permission, who := "Postal Service employees or authorized non-employees", what := "conduct mail screening as authorized by Chief Postal Inspector", quote := "mail screening may be conducted by" },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.11», "c", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.11», "c/1", some 9⟩, rules := [{ kind := .duty, who := "screening personnel", what := "screen mail without unreasonably delaying delivery", quote := "must be screened in a manner" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.11», "c/2", some 10⟩, rules := [{ kind := .permission, who := "Postal Service employees or authorized non-employees", what := "conduct mail screening as authorized by Chief Postal Inspector", quote := "mail screening may be conducted by" },
         { kind := .prohibition, who := "any person", what := "disclose information obtained from mail screening", exc := ["authorized by this part"], quote := "No information obtained from this mail" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.11», "c/3", some 5⟩, rules := [{ kind := .duty, who := "screening personnel", what := "exclude mail of insufficient weight from screening", quote := "must be excluded from such screening" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.11», "c/4", some 6⟩, rules := [{ kind := .duty, who := "screening personnel", what := "screen within limits without opening sealed mail or revealing correspondence", quote := "conducted without opening mail that is" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.11», "d", some 7⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+      { loc := ⟨UsLaw.Cfr.T39.«s233.11», "c/3", some 11⟩, rules := [{ kind := .duty, who := "screening personnel", what := "exclude mail of insufficient weight from screening", quote := "must be excluded from such screening" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.11», "c/4", some 12⟩, rules := [{ kind := .duty, who := "screening personnel", what := "screen within limits without opening sealed mail or revealing correspondence", quote := "conducted without opening mail that is" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.11», "d", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.11», "d/1", some 14⟩, rules := [{ kind := .permission, who := "Postal Service", what := "detain open remove process and treat reasonably suspected hazardous mail", quote := "may, without a search warrant, be detained" },
+        { kind := .duty, who := "Postal Service", what := "process suspected hazardous mail according to Inspection Service instructions", quote := "Such mail must be processed in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.11», "d/2", some 15⟩, rules := [{ kind := .duty, who := "screening personnel", what := "report indeterminate sealed mail to Postal Inspection Service and follow instructions", quote := "must be reported to the Postal" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.11», "d/3", some 16⟩, rules := [{ kind := .duty, who := "person opening sealed mail", what := "provide complete written and sworn statement to Chief Postal Inspector", refs := [⟨UsLaw.Cfr.T39.«s233.11», "d/1", some 14⟩, ⟨UsLaw.Cfr.T39.«s233.11», "d/2", some 15⟩], quote := "required to provide a complete written" },
+        { kind := .penalty, who := "person purporting to act", what := "subject to disciplinary action or criminal prosecution for non-reporting or unauthorized action", quote := "subject to disciplinary action or criminal" }] }],
+    worded := [some 0, some 4, some 8, some 9, some 10, some 11, some 12, some 13] }
 
 noncomputable def c_s233_12 : Coverage :=
   { sec := UsLaw.Cfr.T39.«s233.12»,
@@ -971,13 +1031,13 @@ noncomputable def c_s233_4 : Coverage :=
         { kind := .effect, who := "postal money orders", what := "be refunded to remitters under mail-stop orders", quote := "" },
         { kind := .procedure, who := "Postal Service", what := "publish notice of orders in the Postal Bulletin", quote := "" },
         { kind := .duty, who := "personnel processing mail for dispatch abroad", what := "forward mail addressed to foreign enterprises to designated post offices", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.4», "b", some 1⟩, rules := [{ kind := .power, who := "Judicial Officer", what := "order mail returned to the sender", refs := [⟨UsLaw.Usc.T39.«s3003», "", none⟩, ⟨UsLaw.Usc.T39.«s3004», "", none⟩], quote := "" },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.4», "b", some 3⟩, rules := [{ kind := .power, who := "Judicial Officer", what := "order mail returned to the sender", refs := [⟨UsLaw.Usc.T39.«s3003», "", none⟩, ⟨UsLaw.Usc.T39.«s3004», "", none⟩], quote := "" },
         { kind := .duty, who := "Chief Postal Inspector or his delegate", what := "give notice to addressee of withheld mail", refs := [⟨UsLaw.Usc.T39.«s3003», "", none⟩, ⟨UsLaw.Usc.T39.«s3004», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.4», "b/A", some 2⟩, rules := [{ kind := .right, who := "addressee", what := "obtain mail upon presenting proof of identity and right", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.4», "b/B", some 3⟩, rules := [{ kind := .right, who := "addressee", what := "petition Judicial Officer for return of mail", quote := "" },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.4», "b/2/i/A", some 7⟩, rules := [{ kind := .right, who := "addressee", what := "obtain mail upon presenting proof of identity and right", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.4», "b/2/i/B", some 8⟩, rules := [{ kind := .right, who := "addressee", what := "petition Judicial Officer for return of mail", quote := "" },
         { kind := .procedure, who := "Chief Postal Inspector or his delegate", what := "serve written notice by personal service or certified and first class mail", quote := "" },
         { kind := .procedure, who := "Postal Service", what := "publish notice of order in Postal Bulletin", refs := [⟨UsLaw.Usc.T39.«s3003», "", none⟩, ⟨UsLaw.Usc.T39.«s3004», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
+    worded := [some 0, some 3, some 7, some 8] }
 
 noncomputable def c_s233_5 : Coverage :=
   { sec := UsLaw.Cfr.T39.«s233.5»,
@@ -1006,20 +1066,20 @@ noncomputable def c_s233_6 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T39.«s233.6», "a", some 0⟩, rules := [{ kind := .other, who := "Postal Service", what := "supplement test purchase regulations under 39 U.S.C. 3005(e)", refs := [⟨UsLaw.Usc.T39.«s3005», "e", some 7⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T39.«s233.6», "b", some 1⟩, rules := [{ kind := .definition, who := "Test purchase", what := "acquisition of article or service sought through mails to investigate violations", quote := "" },
         { kind := .definition, who := "Test Purchase Request", what := "written document requesting sale of article or service containing specified information", refs := [⟨UsLaw.Usc.T39.«s3005», "e", some 7⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.6», "b/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.6», "b/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.6», "b/iii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.6», "b/iv", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.6», "b/v", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.6», "b/vi", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.6», "b/vii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.6», "c/1", some 10⟩, rules := [{ kind := .procedure, who := "person serving Test Purchase Request", what := "deliver original accompanied by check or money order", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.6», "c/2", some 11⟩, rules := [{ kind := .duty, who := "person serving Test Purchase Request", what := "make and sign record of service", quote := "" },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.6», "b/2/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.6», "b/2/ii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.6», "b/2/iii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.6», "b/2/iv", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.6», "b/2/v", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.6», "b/2/vi", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.6», "b/2/vii", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.6», "c/1", some 12⟩, rules := [{ kind := .procedure, who := "person serving Test Purchase Request", what := "deliver original accompanied by check or money order", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.6», "c/2", some 13⟩, rules := [{ kind := .duty, who := "person serving Test Purchase Request", what := "make and sign record of service", quote := "" },
         { kind := .duty, who := "person making request", what := "retain copy of request, record of service, and payment proof", quote := "" },
         { kind := .permission, who := "person making request", what := "make request by certified mail", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.6», "d", some 12⟩, rules := [{ kind := .establishment, who := "Chief Postal Inspector", what := "principal officer for administration of test purchases under section", quote := "" },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.6», "d", some 14⟩, rules := [{ kind := .establishment, who := "Chief Postal Inspector", what := "principal officer for administration of test purchases under section", quote := "" },
         { kind := .power, who := "Chief Inspector", what := "delegate authority regarding test purchases to postal inspectors", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12] }
+    worded := [some 0, some 1, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14] }
 
 noncomputable def c_s233_7 : Coverage :=
   { sec := UsLaw.Cfr.T39.«s233.7»,
@@ -1027,50 +1087,50 @@ noncomputable def c_s233_7 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T39.«s233.7», "a/1", some 1⟩, rules := [{ kind := .effect, who := "this section", what := "apply to Postal Service forfeitures", exc := ["seizures and forfeitures under 18 U.S.C. 983(i)"], refs := [⟨UsLaw.Usc.T18.«s983», "i", some 138⟩], quote := "apply to all forfeitures administered by" }] },
       { loc := ⟨UsLaw.Cfr.T39.«s233.7», "a/2", some 2⟩, rules := [{ kind := .effect, who := "this section", what := "apply to forfeiture actions commenced on or after date", when := "on or after May 31, 2012", quote := "apply to all forfeiture actions commenced" }] },
       { loc := ⟨UsLaw.Cfr.T39.«s233.7», "b", some 3⟩, rules := [{ kind := .power, who := "Chief Postal Inspector", what := "conduct administrative forfeitures and pay valid liens", refs := [⟨UsLaw.Usc.T18.«s981», "", none⟩, ⟨UsLaw.Usc.T18.«s983», "", none⟩, ⟨UsLaw.Usc.T18.«s2254», "", none⟩, ⟨UsLaw.Usc.T21.«s863», "c", some 5⟩, ⟨UsLaw.Usc.T21.«s881», "", none⟩, ⟨UsLaw.Usc.T31.«s5317», "", none⟩], quote := "authorized to conduct administrative forfeitures under" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "c/1", some 5⟩, rules := [{ kind := .definition, who := "Administrative forfeiture", what := "process of forfeiture by Postal Inspection Service", refs := [⟨UsLaw.Usc.T18.«s983», "", none⟩], quote := "means the process by which property" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "c/2", some 6⟩, rules := [{ kind := .definition, who := "Appraised value", what := "estimated market value at time and place of seizure", quote := "means the estimated market value of" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "c/3", some 7⟩, rules := [{ kind := .definition, who := "Appropriate official", what := "Chief Postal Inspector, designee, or notice-identified official", refs := [⟨UsLaw.Cfr.T39.«s233.7», "ii/ii/D", some 31⟩], quote := "means the Chief Postal Inspector or" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "c/4", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "c/4/i", some 9⟩, rules := [{ kind := .definition, who := "Contraband", what := "controlled substances and property subject to summary forfeiture", refs := [⟨UsLaw.Usc.T21.«s881», "f", some 41⟩, ⟨UsLaw.Usc.T21.«s881», "g", some 44⟩], quote := "Any controlled substance, hazardous raw material," }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "c/4/ii", some 10⟩, rules := [{ kind := .definition, who := "Contraband", what := "controlled substance imported or exported in violation of law", quote := "Any controlled substance imported into the" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "c/5", some 11⟩, rules := [{ kind := .definition, who := "Civil forfeiture proceeding", what := "civil judicial forfeiture action under 18 U.S.C. 983", refs := [⟨UsLaw.Usc.T18.«s983», "", none⟩], quote := "means a civil judicial forfeiture action" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "c/6", some 12⟩, rules := [{ kind := .definition, who := "Domestic value", what := "appraised value as defined in paragraph (c)(2)", refs := [⟨UsLaw.Cfr.T39.«s233.7», "c/2", some 6⟩], quote := "means the same as the term" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "c/7", some 13⟩, rules := [{ kind := .definition, who := "Expense", what := "all costs incurred regarding property under seizure or forfeiture", quote := "means all costs incurred to detain," }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "c/8", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "c/8/i", some 15⟩, rules := [{ kind := .procedure, who := "submitter", what := "claim deemed filed only when received by appropriate official", refs := [⟨UsLaw.Cfr.T39.«s233.7», "ii/ii/D", some 31⟩], quote := "not deemed filed until actually received" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "c/8/ii", some 16⟩, rules := [{ kind := .effect, who := "administrative forfeiture claim", what := "filed on date received by designated official", refs := [⟨UsLaw.Usc.T18.«s983», "a/3", some 29⟩], quote := "filed on the date when the" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "c/9", some 17⟩, rules := [{ kind := .definition, who := "Interested party", what := "person reasonably appearing to have interest in property", quote := "means any person who reasonably appears" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "c/10", some 18⟩, rules := [{ kind := .definition, who := "Judicial forfeiture", what := "civil or criminal District Court proceeding seeking forfeiture", quote := "means either a civil or a" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "c/11", some 19⟩, rules := [{ kind := .definition, who := "Mail", what := "regular or certified U.S. mail and carrier services", quote := "includes regular or certified U.S. mail," }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "c/12", some 20⟩, rules := [{ kind := .definition, who := "Nonjudicial forfeiture", what := "administrative forfeiture", refs := [⟨UsLaw.Cfr.T39.«s233.7», "b", some 3⟩], quote := "has the same meaning as administrative" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "c/13", some 21⟩, rules := [{ kind := .definition, who := "Person", what := "individual or legal entity capable of owning property", quote := "means an individual, partnership, corporation, joint" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "c/14", some 22⟩, rules := [{ kind := .definition, who := "Property subject to administrative forfeiture", what := "personal property described in 19 U.S.C. 1607(a)(1)-(4)", quote := "means any personal property of the" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "c/15", some 23⟩, rules := [{ kind := .definition, who := "Property subject to forfeiture", what := "all property authorized by Federal law to be forfeited", quote := "refers to all property that Federal" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "d", some 24⟩, rules := [{ kind := .power, who := "Postal Inspectors", what := "seize assets under Postal Inspection Service jurisdiction", quote := "may seize assets under any Federal" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "ii", some 25⟩, rules := [{ kind := .power, who := "Postal Inspection Service", what := "seek, obtain, and execute Federal seizure warrant", quote := "may seek and obtain a Federal" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "ii/i", some 26⟩, rules := [{ kind := .permission, who := "supervisory official within U.S. Attorney's Office", what := "grant exception to currency deposit requirement", cond := ["seized currency value less than $5,000"], amt := "$5,000", quote := "If the seized currency has a" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "ii/ii", some 27⟩, rules := [{ kind := .power, who := "Chief, AFMLS", what := "determine currency serves independent tangible evidentiary purpose", cond := ["seized currency value greater than $5,000"], amt := "$5,000", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "ii/ii/A", some 28⟩, rules := [{ kind := .procedure, who := "Appropriate Official", what := "publish notice weekly for three successive weeks in newspaper", scope := "judicial district of seizure", quote := "Publication once each week for at" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "ii/ii/B", some 29⟩, rules := [{ kind := .procedure, who := "Appropriate Official", what := "post notice on Government Internet site for 30 days", quote := "Posting a notice on an official" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "ii/ii/C", some 30⟩, rules := [{ kind := .procedure, who := "published notice", what := "state claim deadline at least 30 days after publication", amt := "30 days", quote := "State the deadline for filing a" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "ii/ii/D", some 31⟩, rules := [{ kind := .procedure, who := "published notice", what := "state identity of appropriate official and filing address", quote := "State the identity of the appropriate" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "ii/ii/E", some 32⟩, rules := [{ kind := .procedure, who := "personal written notice", what := "describe seized property", quote := "Describe the seized property." }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "ii/iii", some 33⟩, rules := [{ kind := .procedure, who := "Postal Inspection Service", what := "send personal written notice or terminate administrative forfeiture", cond := ["criminal indictment obtained before notice period expires"], quote := "seizing agency shall either:" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "ii/iii/A", some 34⟩, rules := [{ kind := .duty, who := "seizing agency", what := "send timely personal written notice and continue forfeiture", quote := "Send timely personal written notice and" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "ii/iii/B", some 35⟩, rules := [{ kind := .duty, who := "seizing agency", what := "terminate administrative forfeiture and notify custodian to return", refs := [⟨UsLaw.Cfr.T39.«s233.7», "ii/iii", some 33⟩], quote := "terminate the administrative forfeiture proceeding and" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "ii/l", some 36⟩, rules := [{ kind := .effect, who := "criminal case", what := "not barred by pending administrative forfeiture proceeding", quote := "does not bar the Government from" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "ii/m/1", some 38⟩, rules := [{ kind := .right, who := "claimant", what := "immediate release of seized property based on hardship", quote := "claimant may be entitled to immediate" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "ii/m/2", some 39⟩, rules := [{ kind := .duty, who := "person filing hardship release request", what := "file claim to seized property under paragraph (k)", refs := [⟨UsLaw.Cfr.T39.«s233.7», "ii/iii", some 33⟩, ⟨UsLaw.Usc.T18.«s983», "a", some 0⟩], quote := "Any person filing a request for" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "ii/m/3", some 40⟩, rules := [{ kind := .right, who := "claimant", what := "request immediate release based on hardship while forfeiture pending", refs := [⟨UsLaw.Cfr.T39.«s233.7», "ii/iii", some 33⟩], quote := "claimant may request immediate release of" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "ii/m/4", some 41⟩, rules := [{ kind := .duty, who := "claimant", what := "file written request establishing hardship release requirements", refs := [⟨UsLaw.Usc.T18.«s983», "f", some 100⟩], quote := "must file a written request with" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "ii/m/4/A", some 42⟩, rules := [{ kind := .prohibition, who := "claimant", what := "obtain hardship release of contraband, unlawful property, or currency", exc := ["currency constitutes assets of legitimate seized business"], quote := "Contraband, any property, the possession of" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "ii/m/4/B", some 43⟩, rules := [{ kind := .prohibition, who := "claimant", what := "obtain hardship release of property intended as evidence", quote := "Intended to be used as evidence" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "ii/m/4/C", some 44⟩, rules := [{ kind := .prohibition, who := "claimant", what := "obtain hardship release of property suited for illegal activities", quote := "particularly suited for use in illegal" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "ii/m/4/D", some 45⟩, rules := [{ kind := .prohibition, who := "claimant", what := "obtain hardship release of property likely used for crime", quote := "Likely to be used to commit" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "ii/m/5", some 46⟩, rules := [{ kind := .procedure, who := "claimant", what := "file petition in District Court if request denied", refs := [⟨UsLaw.Usc.T18.«s983», "f/3", some 108⟩, ⟨UsLaw.Cfr.T39.«s233.7», "c/3", some 7⟩], quote := "claimant may file a petition in" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "ii/m/6", some 47⟩, rules := [{ kind := .power, who := "Chief Counsel for Postal Inspection Service", what := "order destruction, sale, or other disposition before forfeiture", quote := "may order destruction, sale, or other" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47] }
+      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "c", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "c/1", some 8⟩, rules := [{ kind := .definition, who := "Administrative forfeiture", what := "process of forfeiture by Postal Inspection Service", refs := [⟨UsLaw.Usc.T18.«s983», "", none⟩], quote := "means the process by which property" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "c/2", some 9⟩, rules := [{ kind := .definition, who := "Appraised value", what := "estimated market value at time and place of seizure", quote := "means the estimated market value of" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "c/3", some 10⟩, rules := [{ kind := .definition, who := "Appropriate official", what := "Chief Postal Inspector, designee, or notice-identified official", refs := [⟨UsLaw.Cfr.T39.«s233.7», "j/1/ii/D", some 55⟩], quote := "means the Chief Postal Inspector or" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "c/4", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "c/4/i", some 12⟩, rules := [{ kind := .definition, who := "Contraband", what := "controlled substances and property subject to summary forfeiture", refs := [⟨UsLaw.Usc.T21.«s881», "f", some 41⟩, ⟨UsLaw.Usc.T21.«s881», "g", some 44⟩], quote := "Any controlled substance, hazardous raw material," }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "c/4/ii", some 13⟩, rules := [{ kind := .definition, who := "Contraband", what := "controlled substance imported or exported in violation of law", quote := "Any controlled substance imported into the" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "c/5", some 14⟩, rules := [{ kind := .definition, who := "Civil forfeiture proceeding", what := "civil judicial forfeiture action under 18 U.S.C. 983", refs := [⟨UsLaw.Usc.T18.«s983», "", none⟩], quote := "means a civil judicial forfeiture action" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "c/6", some 15⟩, rules := [{ kind := .definition, who := "Domestic value", what := "appraised value as defined in paragraph (c)(2)", refs := [⟨UsLaw.Cfr.T39.«s233.7», "c/2", some 9⟩], quote := "means the same as the term" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "c/7", some 16⟩, rules := [{ kind := .definition, who := "Expense", what := "all costs incurred regarding property under seizure or forfeiture", quote := "means all costs incurred to detain," }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "c/8", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "c/8/i", some 18⟩, rules := [{ kind := .procedure, who := "submitter", what := "claim deemed filed only when received by appropriate official", refs := [⟨UsLaw.Cfr.T39.«s233.7», "j/1/ii/D", some 55⟩], quote := "not deemed filed until actually received" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "c/8/ii", some 19⟩, rules := [{ kind := .effect, who := "administrative forfeiture claim", what := "filed on date received by designated official", refs := [⟨UsLaw.Usc.T18.«s983», "a/3", some 29⟩], quote := "filed on the date when the" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "c/9", some 20⟩, rules := [{ kind := .definition, who := "Interested party", what := "person reasonably appearing to have interest in property", quote := "means any person who reasonably appears" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "c/10", some 21⟩, rules := [{ kind := .definition, who := "Judicial forfeiture", what := "civil or criminal District Court proceeding seeking forfeiture", quote := "means either a civil or a" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "c/11", some 22⟩, rules := [{ kind := .definition, who := "Mail", what := "regular or certified U.S. mail and carrier services", quote := "includes regular or certified U.S. mail," }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "c/12", some 23⟩, rules := [{ kind := .definition, who := "Nonjudicial forfeiture", what := "administrative forfeiture", refs := [⟨UsLaw.Cfr.T39.«s233.7», "b", some 3⟩], quote := "has the same meaning as administrative" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "c/13", some 24⟩, rules := [{ kind := .definition, who := "Person", what := "individual or legal entity capable of owning property", quote := "means an individual, partnership, corporation, joint" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "c/14", some 25⟩, rules := [{ kind := .definition, who := "Property subject to administrative forfeiture", what := "personal property described in 19 U.S.C. 1607(a)(1)-(4)", quote := "means any personal property of the" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "c/15", some 26⟩, rules := [{ kind := .definition, who := "Property subject to forfeiture", what := "all property authorized by Federal law to be forfeited", quote := "refers to all property that Federal" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "d", some 27⟩, rules := [{ kind := .power, who := "Postal Inspectors", what := "seize assets under Postal Inspection Service jurisdiction", quote := "may seize assets under any Federal" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "d/2/ii", some 31⟩, rules := [{ kind := .power, who := "Postal Inspection Service", what := "seek, obtain, and execute Federal seizure warrant", quote := "may seek and obtain a Federal" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "f/2/i", some 36⟩, rules := [{ kind := .permission, who := "supervisory official within U.S. Attorney's Office", what := "grant exception to currency deposit requirement", cond := ["seized currency value less than $5,000"], amt := "$5,000", quote := "If the seized currency has a" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "f/2/ii", some 37⟩, rules := [{ kind := .power, who := "Chief, AFMLS", what := "determine currency serves independent tangible evidentiary purpose", cond := ["seized currency value greater than $5,000"], amt := "$5,000", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "j/1/i/A", some 49⟩, rules := [{ kind := .procedure, who := "Appropriate Official", what := "publish notice weekly for three successive weeks in newspaper", scope := "judicial district of seizure", quote := "Publication once each week for at" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "j/1/i/B", some 50⟩, rules := [{ kind := .procedure, who := "Appropriate Official", what := "post notice on Government Internet site for 30 days", quote := "Posting a notice on an official" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "j/1/ii/C", some 54⟩, rules := [{ kind := .procedure, who := "published notice", what := "state claim deadline at least 30 days after publication", amt := "30 days", quote := "State the deadline for filing a" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "j/1/ii/D", some 55⟩, rules := [{ kind := .procedure, who := "published notice", what := "state identity of appropriate official and filing address", quote := "State the identity of the appropriate" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "j/2/ii/E", some 63⟩, rules := [{ kind := .procedure, who := "personal written notice", what := "describe seized property", quote := "Describe the seized property." }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "j/3/iii", some 67⟩, rules := [{ kind := .procedure, who := "Postal Inspection Service", what := "send personal written notice or terminate administrative forfeiture", cond := ["criminal indictment obtained before notice period expires"], quote := "seizing agency shall either:" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "j/3/iii/A", some 68⟩, rules := [{ kind := .duty, who := "seizing agency", what := "send timely personal written notice and continue forfeiture", quote := "Send timely personal written notice and" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "j/3/iii/B", some 69⟩, rules := [{ kind := .duty, who := "seizing agency", what := "terminate administrative forfeiture and notify custodian to return", refs := [⟨UsLaw.Cfr.T39.«s233.7», "j/3/iii", some 67⟩], quote := "terminate the administrative forfeiture proceeding and" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "l", some 90⟩, rules := [{ kind := .effect, who := "criminal case", what := "not barred by pending administrative forfeiture proceeding", quote := "does not bar the Government from" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "m/1", some 92⟩, rules := [{ kind := .right, who := "claimant", what := "immediate release of seized property based on hardship", quote := "claimant may be entitled to immediate" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "m/2", some 93⟩, rules := [{ kind := .duty, who := "person filing hardship release request", what := "file claim to seized property under paragraph (k)", refs := [⟨UsLaw.Cfr.T39.«s233.7», "j/3/iii", some 67⟩, ⟨UsLaw.Usc.T18.«s983», "a", some 0⟩], quote := "Any person filing a request for" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "m/3", some 94⟩, rules := [{ kind := .right, who := "claimant", what := "request immediate release based on hardship while forfeiture pending", refs := [⟨UsLaw.Cfr.T39.«s233.7», "j/3/iii", some 67⟩], quote := "claimant may request immediate release of" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "m/4", some 95⟩, rules := [{ kind := .duty, who := "claimant", what := "file written request establishing hardship release requirements", refs := [⟨UsLaw.Usc.T18.«s983», "f", some 100⟩], quote := "must file a written request with" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "m/4/v/A", some 101⟩, rules := [{ kind := .prohibition, who := "claimant", what := "obtain hardship release of contraband, unlawful property, or currency", exc := ["currency constitutes assets of legitimate seized business"], quote := "Contraband, any property, the possession of" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "m/4/v/B", some 102⟩, rules := [{ kind := .prohibition, who := "claimant", what := "obtain hardship release of property intended as evidence", quote := "Intended to be used as evidence" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "m/4/v/C", some 103⟩, rules := [{ kind := .prohibition, who := "claimant", what := "obtain hardship release of property suited for illegal activities", quote := "particularly suited for use in illegal" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "m/4/v/D", some 104⟩, rules := [{ kind := .prohibition, who := "claimant", what := "obtain hardship release of property likely used for crime", quote := "Likely to be used to commit" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "m/5", some 105⟩, rules := [{ kind := .procedure, who := "claimant", what := "file petition in District Court if request denied", refs := [⟨UsLaw.Usc.T18.«s983», "f/3", some 108⟩, ⟨UsLaw.Cfr.T39.«s233.7», "c/3", some 10⟩], quote := "claimant may file a petition in" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.7», "m/6", some 106⟩, rules := [{ kind := .power, who := "Chief Counsel for Postal Inspection Service", what := "order destruction, sale, or other disposition before forfeiture", quote := "may order destruction, sale, or other" }] }],
+    worded := [some 1, some 2, some 3, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 31, some 36, some 37, some 49, some 50, some 54, some 55, some 63, some 67, some 68, some 69, some 90, some 92, some 93, some 94, some 95, some 101, some 102, some 103, some 104, some 105, some 106] }
 
 noncomputable def c_s233_8 : Coverage :=
   { sec := UsLaw.Cfr.T39.«s233.8»,
@@ -1146,50 +1206,50 @@ noncomputable def c_s233_9 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T39.«s233.9», "a", some 0⟩, rules := [{ kind := .purpose, who := "Postal Inspection Service", what := "set procedures for remission or mitigation", quote := "This section sets forth the procedures" },
         { kind := .power, who := "Chief Counsel", what := "perform remission and mitigation functions", scope := "administrative forfeitures", quote := "are performed by the Chief Counsel." }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "ii", some 1⟩, rules := [{ kind := .power, who := "Criminal Division", what := "perform remission and mitigation functions", scope := "judicial cases", refs := [⟨UsLaw.Cfr.T39.«s233.9», "a", some 0⟩], quote := "are performed by the Criminal Division" },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "a/2/ii", some 4⟩, rules := [{ kind := .power, who := "Criminal Division", what := "perform remission and mitigation functions", scope := "judicial cases", refs := [⟨UsLaw.Cfr.T39.«s233.9», "a", some 0⟩], quote := "are performed by the Criminal Division" },
         { kind := .power, who := "Chief, AFMLS", what := "grant remission and mitigation", scope := "judicial cases", refs := [⟨UsLaw.Cfr.T39.«s233.9», "a", some 0⟩], quote := "is delegated to the Chief, Asset" },
         { kind := .power, who := "Chief Counsel", what := "redelegate powers and responsibilities to staff", refs := [⟨UsLaw.Cfr.T39.«s233.9», "a", some 0⟩], quote := "may be re-delegated to attorneys" },
         { kind := .effect, who := "§", what := "govern petitions and supersede inconsistent regulations", refs := [⟨UsLaw.Cfr.T39.«s233.9», "a", some 0⟩], quote := "governs any petition for remission filed" },
         { kind := .effect, who := "§", what := "guide administration and not create entitlements", refs := [⟨UsLaw.Cfr.T39.«s233.9», "a", some 0⟩], quote := "are designed to guide the orderly" },
         { kind := .effect, who := "§", what := "apply to forfeitures on or after May 1, 2012", when := "on or after May 1, 2012", refs := [⟨UsLaw.Cfr.T39.«s233.9», "a", some 0⟩], quote := "apply to all forfeiture actions commenced" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "ii/1", some 2⟩, rules := [{ kind := .definition, who := "Administrative forfeiture", what := "process of property forfeiture without judicial proceedings", refs := [⟨UsLaw.Usc.T18.«s983», "", none⟩], quote := "means the process by which property" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "ii/2", some 3⟩, rules := [{ kind := .definition, who := "Appraised value", what := "estimated market value at seizure between willing parties", quote := "means the estimated market value of" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "ii/3", some 4⟩, rules := [{ kind := .definition, who := "Assets Forfeiture Fund", what := "applicable seizing agency forfeiture fund", quote := "means the Department of Justice Assets" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "ii/4", some 5⟩, rules := [{ kind := .definition, who := "Attorney General", what := "Attorney General of United States or designee", quote := "means the Attorney General of the" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "ii/5", some 6⟩, rules := [{ kind := .definition, who := "Beneficial owner", what := "person with actual use and interest in property", quote := "means a person with actual use" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "ii/6", some 7⟩, rules := [{ kind := .definition, who := "Chief, Asset Forfeiture and Money Laundering Section", what := "Chief of DOJ AFMLS", quote := "refer to the Chief of the" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "ii/7", some 8⟩, rules := [{ kind := .definition, who := "General creditor", what := "creditor with unsecured claim against property", quote := "means one whose claim or debt" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "ii/8", some 9⟩, rules := [{ kind := .definition, who := "Judgment creditor", what := "one holding unsatisfied judgment against debtor", quote := "means one who has obtained a" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "ii/9", some 10⟩, rules := [{ kind := .definition, who := "Judicial forfeiture", what := "district court proceeding resulting in forfeiture judgment", quote := "means either a civil or a" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "ii/10", some 11⟩, rules := [{ kind := .definition, who := "Lienholder", what := "creditor with qualifying secured right in property", quote := "means a creditor whose claim or" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "ii/10/i", some 12⟩, rules := [{ kind := .definition, who := "Lienholder", what := "lien established by operation of law or contract", refs := [⟨UsLaw.Cfr.T39.«s233.9», "ii/10", some 11⟩], quote := "Was established by operation of law" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "ii/10/ii", some 13⟩, rules := [{ kind := .definition, who := "Lienholder", what := "lien created from exchange of money, goods, or services", refs := [⟨UsLaw.Cfr.T39.«s233.9», "ii/10", some 11⟩], quote := "Was created as a result of" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "ii/10/iii", some 14⟩, rules := [{ kind := .definition, who := "Lienholder", what := "lien perfected against specific property forfeited", refs := [⟨UsLaw.Cfr.T39.«s233.9», "ii/10", some 11⟩], quote := "Is perfected against the specific property" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "ii/11", some 15⟩, rules := [{ kind := .definition, who := "Net equity", what := "lienholder unpaid principal and interest minus excluded charges", quote := "means the amount of a lienholder's" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "ii/12", some 16⟩, rules := [{ kind := .definition, who := "Nonjudicial forfeiture", what := "administrative forfeiture as defined in this section", quote := "has the same meaning as administrative" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "ii/13", some 17⟩, rules := [{ kind := .definition, who := "Owner", what := "person with primary title or actual beneficial use", quote := "means the person in who primary" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "ii/14", some 18⟩, rules := [{ kind := .definition, who := "Person", what := "individual or legal entity capable of owning property", quote := "means an individual, partnership, corporation, joint" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "ii/15", some 19⟩, rules := [{ kind := .definition, who := "Petition", what := "petition for remission, mitigation, proceeds, or value", quote := "means a petition for remission or" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "ii/16", some 20⟩, rules := [{ kind := .definition, who := "Petitioner", what := "person applying for remission, mitigation, proceeds, or value", quote := "means the person applying for remission," }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "ii/17", some 21⟩, rules := [{ kind := .definition, who := "Property", what := "real or personal property capable of being owned", quote := "means real or personal property of" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "ii/18", some 22⟩, rules := [{ kind := .definition, who := "Record", what := "qualifying arrests or criminal convictions", quote := "means a series of arrests for" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "ii/19", some 23⟩, rules := [{ kind := .definition, who := "Related crime", what := "crime similar to that causing seizure", quote := "means any crime similar in nature" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "ii/20", some 24⟩, rules := [{ kind := .definition, who := "Related offense", what := "RICO predicate or same scheme/conspiracy offense", quote := "as used in paragraph (h) of" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "ii/20/i", some 25⟩, rules := [{ kind := .definition, who := "Related offense", what := "any predicate offense charged in RICO count ordered forfeited", refs := [⟨UsLaw.Cfr.T39.«s233.9», "ii/20", some 24⟩], quote := "Any predicate offense charged in a" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "ii/20/ii", some 26⟩, rules := [{ kind := .definition, who := "Related offense", what := "offense committed in same scheme, design, or conspiracy", refs := [⟨UsLaw.Cfr.T39.«s233.9», "ii/20", some 24⟩], quote := "An offense committed as part of" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "ii/21", some 27⟩, rules := [{ kind := .definition, who := "Ruling Official", what := "official delegated decision making authority", quote := "means any official to whom decision" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "ii/22", some 28⟩, rules := [{ kind := .definition, who := "Seizing agency", what := "Federal agency seizing or adopting seizure", quote := "means any Federal agency that seized" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "ii/23", some 29⟩, rules := [{ kind := .definition, who := "Victim", what := "person incurring direct pecuniary loss from offense", quote := "means a person who has incurred" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "ii/24", some 30⟩, rules := [{ kind := .definition, who := "Violator", what := "person whose unlawful conduct subjected property to seizure", quote := "means the person whose use or" },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "b/1", some 9⟩, rules := [{ kind := .definition, who := "Administrative forfeiture", what := "process of property forfeiture without judicial proceedings", refs := [⟨UsLaw.Usc.T18.«s983», "", none⟩], quote := "means the process by which property" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "b/2", some 10⟩, rules := [{ kind := .definition, who := "Appraised value", what := "estimated market value at seizure between willing parties", quote := "means the estimated market value of" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "b/3", some 11⟩, rules := [{ kind := .definition, who := "Assets Forfeiture Fund", what := "applicable seizing agency forfeiture fund", quote := "means the Department of Justice Assets" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "b/4", some 12⟩, rules := [{ kind := .definition, who := "Attorney General", what := "Attorney General of United States or designee", quote := "means the Attorney General of the" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "b/5", some 13⟩, rules := [{ kind := .definition, who := "Beneficial owner", what := "person with actual use and interest in property", quote := "means a person with actual use" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "b/6", some 14⟩, rules := [{ kind := .definition, who := "Chief, Asset Forfeiture and Money Laundering Section", what := "Chief of DOJ AFMLS", quote := "refer to the Chief of the" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "b/7", some 15⟩, rules := [{ kind := .definition, who := "General creditor", what := "creditor with unsecured claim against property", quote := "means one whose claim or debt" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "b/8", some 16⟩, rules := [{ kind := .definition, who := "Judgment creditor", what := "one holding unsatisfied judgment against debtor", quote := "means one who has obtained a" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "b/9", some 17⟩, rules := [{ kind := .definition, who := "Judicial forfeiture", what := "district court proceeding resulting in forfeiture judgment", quote := "means either a civil or a" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "b/10", some 18⟩, rules := [{ kind := .definition, who := "Lienholder", what := "creditor with qualifying secured right in property", quote := "means a creditor whose claim or" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "b/10/i", some 19⟩, rules := [{ kind := .definition, who := "Lienholder", what := "lien established by operation of law or contract", refs := [⟨UsLaw.Cfr.T39.«s233.9», "b/10", some 18⟩], quote := "Was established by operation of law" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "b/10/ii", some 20⟩, rules := [{ kind := .definition, who := "Lienholder", what := "lien created from exchange of money, goods, or services", refs := [⟨UsLaw.Cfr.T39.«s233.9», "b/10", some 18⟩], quote := "Was created as a result of" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "b/10/iii", some 21⟩, rules := [{ kind := .definition, who := "Lienholder", what := "lien perfected against specific property forfeited", refs := [⟨UsLaw.Cfr.T39.«s233.9», "b/10", some 18⟩], quote := "Is perfected against the specific property" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "b/11", some 22⟩, rules := [{ kind := .definition, who := "Net equity", what := "lienholder unpaid principal and interest minus excluded charges", quote := "means the amount of a lienholder's" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "b/12", some 23⟩, rules := [{ kind := .definition, who := "Nonjudicial forfeiture", what := "administrative forfeiture as defined in this section", quote := "has the same meaning as administrative" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "b/13", some 24⟩, rules := [{ kind := .definition, who := "Owner", what := "person with primary title or actual beneficial use", quote := "means the person in who primary" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "b/14", some 25⟩, rules := [{ kind := .definition, who := "Person", what := "individual or legal entity capable of owning property", quote := "means an individual, partnership, corporation, joint" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "b/15", some 26⟩, rules := [{ kind := .definition, who := "Petition", what := "petition for remission, mitigation, proceeds, or value", quote := "means a petition for remission or" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "b/16", some 27⟩, rules := [{ kind := .definition, who := "Petitioner", what := "person applying for remission, mitigation, proceeds, or value", quote := "means the person applying for remission," }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "b/17", some 28⟩, rules := [{ kind := .definition, who := "Property", what := "real or personal property capable of being owned", quote := "means real or personal property of" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "b/18", some 29⟩, rules := [{ kind := .definition, who := "Record", what := "qualifying arrests or criminal convictions", quote := "means a series of arrests for" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "b/19", some 30⟩, rules := [{ kind := .definition, who := "Related crime", what := "crime similar to that causing seizure", quote := "means any crime similar in nature" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "b/20", some 31⟩, rules := [{ kind := .definition, who := "Related offense", what := "RICO predicate or same scheme/conspiracy offense", quote := "as used in paragraph (h) of" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "b/20/i", some 32⟩, rules := [{ kind := .definition, who := "Related offense", what := "any predicate offense charged in RICO count ordered forfeited", refs := [⟨UsLaw.Cfr.T39.«s233.9», "b/20", some 31⟩], quote := "Any predicate offense charged in a" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "b/20/ii", some 33⟩, rules := [{ kind := .definition, who := "Related offense", what := "offense committed in same scheme, design, or conspiracy", refs := [⟨UsLaw.Cfr.T39.«s233.9», "b/20", some 31⟩], quote := "An offense committed as part of" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "b/21", some 34⟩, rules := [{ kind := .definition, who := "Ruling Official", what := "official delegated decision making authority", quote := "means any official to whom decision" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "b/22", some 35⟩, rules := [{ kind := .definition, who := "Seizing agency", what := "Federal agency seizing or adopting seizure", quote := "means any Federal agency that seized" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "b/23", some 36⟩, rules := [{ kind := .definition, who := "Victim", what := "person incurring direct pecuniary loss from offense", quote := "means a person who has incurred" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "b/24", some 37⟩, rules := [{ kind := .definition, who := "Violator", what := "person whose unlawful conduct subjected property to seizure", quote := "means the person whose use or" },
         { kind := .procedure, who := "Postal Inspection Service", what := "include required contents in notice of seizure", scope := "administrative forfeitures", quote := "notice of seizure and intent to" },
         { kind := .right, who := "petitioner", what := "have petition considered before property is forfeited", exc := ["petitions to restore sale proceeds"], scope := "administrative forfeitures", quote := "Petitions shall be considered any time" },
         { kind := .duty, who := "petitioner", what := "be petitioner or authorized filer", scope := "administrative forfeitures", quote := "must be filed by a petitioner" },
         { kind := .prohibition, who := "fugitive", what := "file petition while evading prosecution after process issued", cond := ["after notice or knowledge of warrant"], scope := "administrative forfeitures", quote := "may not file a petition if," }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "ii/24/A", some 31⟩, rules := [{ kind := .prohibition, who := "person avoiding prosecution", what := "must not file petition if purposely leaving US jurisdiction", refs := [⟨UsLaw.Cfr.T39.«s233.9», "ii/24", some 30⟩], quote := "Purposely leaves the jurisdiction of the" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "ii/24/B", some 32⟩, rules := [{ kind := .prohibition, who := "person avoiding prosecution", what := "must not file petition if declining to enter US jurisdiction", refs := [⟨UsLaw.Cfr.T39.«s233.9», "ii/24", some 30⟩], quote := "Declines to enter or reenter the" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "ii/24/C", some 33⟩, rules := [{ kind := .prohibition, who := "corporation", what := "file petition if majority shareholder or filer evades", scope := "administrative forfeitures", quote := "applies to a petition filed by" },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "c/2/i/A", some 42⟩, rules := [{ kind := .prohibition, who := "person avoiding prosecution", what := "must not file petition if purposely leaving US jurisdiction", refs := [⟨UsLaw.Cfr.T39.«s233.9», "b/24", some 37⟩], quote := "Purposely leaves the jurisdiction of the" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "c/2/i/B", some 43⟩, rules := [{ kind := .prohibition, who := "person avoiding prosecution", what := "must not file petition if declining to enter US jurisdiction", refs := [⟨UsLaw.Cfr.T39.«s233.9», "b/24", some 37⟩], quote := "Declines to enter or reenter the" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "c/2/i/C", some 44⟩, rules := [{ kind := .prohibition, who := "corporation", what := "file petition if majority shareholder or filer evades", scope := "administrative forfeitures", quote := "applies to a petition filed by" },
         { kind := .duty, who := "petitioner", what := "include required identification and descriptions", scope := "administrative forfeitures", quote := "All petitions must include the following" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "ii/24/D", some 34⟩, rules := [{ kind := .duty, who := "petitioner", what := "support factual recitation or documentation with declaration", scope := "administrative forfeitures", refs := [⟨UsLaw.Usc.T28.«s1746», "", none⟩], quote := "Any factual recitation or documentation of" },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "c/3/i/D", some 54⟩, rules := [{ kind := .duty, who := "petitioner", what := "support factual recitation or documentation with declaration", scope := "administrative forfeitures", refs := [⟨UsLaw.Usc.T28.«s1746», "", none⟩], quote := "Any factual recitation or documentation of" },
         { kind := .duty, who := "petitioner", what := "furnish releasing instrument upon request", scope := "administrative forfeitures", quote := "petitioner shall also furnish the agency" },
         { kind := .procedure, who := "petitioner", what := "send sworn petition to official address", scope := "administrative forfeitures", refs := [⟨UsLaw.Usc.T28.«s1746», "", none⟩], quote := "A petition for remission or mitigation" },
         { kind := .procedure, who := "petitioner", what := "address petition to Asset Forfeiture Unit", cond := ["notice of seizure omits official address"], scope := "administrative forfeitures", quote := "the petition shall be addressed to" },
@@ -1207,7 +1267,7 @@ noncomputable def c_s233_9 : Coverage :=
         { kind := .right, who := "petitioner", what := "have petition considered before property is disposed of", exc := ["petitions to restore property"], scope := "judicial forfeitures", quote := "Petitions shall be considered any time after" },
         { kind := .duty, who := "petitioner", what := "be petitioner or authorized filer", scope := "judicial forfeitures", quote := "must be filed by a petitioner as" },
         { kind := .duty, who := "petitioner", what := "include required identification, docket, and property description", scope := "judicial forfeitures", quote := "All petitions must include the following information" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "ii/24/E", some 35⟩, rules := [{ kind := .duty, who := "petitioner", what := "support factual recitation or documentation with declaration", scope := "judicial forfeitures", refs := [⟨UsLaw.Usc.T28.«s1746», "", none⟩], quote := "Any factual recitation or documentation of any" },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "d/3/i/E", some 85⟩, rules := [{ kind := .duty, who := "petitioner", what := "support factual recitation or documentation with declaration", scope := "judicial forfeitures", refs := [⟨UsLaw.Usc.T28.«s1746», "", none⟩], quote := "Any factual recitation or documentation of any" },
         { kind := .duty, who := "petitioner", what := "furnish releasing instrument upon request", scope := "judicial forfeitures", quote := "petitioner, upon request, also shall furnish" },
         { kind := .procedure, who := "petitioner", what := "submit sworn petition to U.S. Attorney", scope := "judicial forfeitures", refs := [⟨UsLaw.Usc.T28.«s1746», "", none⟩], quote := "A petition for remission or mitigation of" },
         { kind := .duty, who := "U.S. Attorney", what := "direct investigation and forward report and recommendation", scope := "judicial forfeitures", quote := "Upon receipt of a petition, the" },
@@ -1272,12 +1332,12 @@ noncomputable def c_s233_9 : Coverage :=
         { kind := .permission, who := "attorney or legal guardian", what := "file petition with signed sworn statement of petitioner", quote := "petition for remission or mitigation may" },
         { kind := .prohibition, who := "Ruling Official", what := "send responses to attorney lacking written representation notice", quote := "Responses and notification of rulings shall" },
         { kind := .power, who := "Ruling Official", what := "permit consolidated petition filed by authorized petitioner", quote := "At the discretion of the Ruling" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "ii/24/E/i", some 36⟩, rules := [{ kind := .right, who := "victim", what := "eligible for remission if specific pecuniary loss directly caused", refs := [⟨UsLaw.Cfr.T39.«s233.9», "ii/24/E", some 35⟩], quote := "A pecuniary loss of a specific" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "ii/24/E/ii", some 37⟩, rules := [{ kind := .right, who := "victim", what := "eligible for remission if pecuniary loss directly results from illegal acts", refs := [⟨UsLaw.Cfr.T39.«s233.9», "ii/24/E", some 35⟩], quote := "The pecuniary loss is the direct" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "ii/24/E/iii", some 38⟩, rules := [{ kind := .right, who := "victim", what := "eligible for remission if victim did not contribute or participate", refs := [⟨UsLaw.Cfr.T39.«s233.9», "ii/24/E", some 35⟩], quote := "The victim did not knowingly contribute" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "ii/24/E/iv", some 39⟩, rules := [{ kind := .right, who := "victim", what := "eligible for remission if not compensated for wrongful loss", refs := [⟨UsLaw.Cfr.T39.«s233.9», "ii/24/E", some 35⟩], quote := "The victim has not in fact" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "ii/24/E/v", some 40⟩, rules := [{ kind := .right, who := "victim", what := "eligible for remission if lacking reasonable recourse to other assets", refs := [⟨UsLaw.Cfr.T39.«s233.9», "ii/24/E", some 35⟩], quote := "The victim does not have recourse" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40] }
+      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "h/2/i", some 153⟩, rules := [{ kind := .right, who := "victim", what := "eligible for remission if specific pecuniary loss directly caused", refs := [⟨UsLaw.Cfr.T39.«s233.9», "d/3/i/E", some 85⟩], quote := "A pecuniary loss of a specific" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "h/2/ii", some 154⟩, rules := [{ kind := .right, who := "victim", what := "eligible for remission if pecuniary loss directly results from illegal acts", refs := [⟨UsLaw.Cfr.T39.«s233.9», "d/3/i/E", some 85⟩], quote := "The pecuniary loss is the direct" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "h/2/iii", some 155⟩, rules := [{ kind := .right, who := "victim", what := "eligible for remission if victim did not contribute or participate", refs := [⟨UsLaw.Cfr.T39.«s233.9», "d/3/i/E", some 85⟩], quote := "The victim did not knowingly contribute" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "h/2/iv", some 156⟩, rules := [{ kind := .right, who := "victim", what := "eligible for remission if not compensated for wrongful loss", refs := [⟨UsLaw.Cfr.T39.«s233.9», "d/3/i/E", some 85⟩], quote := "The victim has not in fact" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s233.9», "h/2/v", some 157⟩, rules := [{ kind := .right, who := "victim", what := "eligible for remission if lacking reasonable recourse to other assets", refs := [⟨UsLaw.Cfr.T39.«s233.9», "d/3/i/E", some 85⟩], quote := "The victim does not have recourse" }] }],
+    worded := [some 0, some 4, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 42, some 43, some 44, some 54, some 85, some 153, some 154, some 155, some 156, some 157] }
 
 noncomputable def c_s235_1 : Coverage :=
   { sec := UsLaw.Cfr.T39.«s235.1»,
@@ -1335,32 +1395,32 @@ noncomputable def c_s241_3 : Coverage :=
   { sec := UsLaw.Cfr.T39.«s241.3»,
     items := [
       { loc := ⟨UsLaw.Cfr.T39.«s241.3», "a", some 0⟩, rules := [{ kind := .other, who := "Postal Service", what := "rules governing consideration whether an existing retail facility should be discontinued", quote := "establishes the rules governing the Postal" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s241.3», "a/A", some 1⟩, rules := [{ kind := .other, who := "Postal Service", what := "cover replacing USPS-operated facility with contractor-operated retail facility", quote := "Replace a USPS-operated Post Office, station" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s241.3», "a/B", some 2⟩, rules := [{ kind := .other, who := "Postal Service", what := "cover combining USPS-operated facility with another USPS-operated retail facility", quote := "Combine a USPS-operated Post Office, station" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s241.3», "a/C", some 3⟩, rules := [{ kind := .other, who := "Postal Service", what := "cover discontinuing USPS-operated facility without providing a replacement facility", quote := "Discontinue a USPS-operated Post Office, station" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s241.3», "ii", some 4⟩, rules := [{ kind := .exemption, who := "conversion or staffing change", what := "conversion or staffing change is not a discontinuance action", quote := "is not a discontinuance action subject" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s241.3», "ii/i", some 5⟩, rules := [{ kind := .definition, who := "USPS-operated retail facility", what := "any Postal Service employee-operated Post Office, station, or branch", quote := "includes any Postal Service employee-operated Post" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s241.3», "ii/ii", some 6⟩, rules := [{ kind := .definition, who := "contractor-operated retail facility", what := "contractor-operated facility offering retail postal services excluding USPS-operated facilities", quote := "includes any station, branch, community Post" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s241.3», "ii/iii", some 7⟩, rules := [{ kind := .definition, who := "Closing", what := "permanently discontinuing Post Office operations without providing replacement facility", quote := "permanently discontinued without providing a replacement" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s241.3», "ii/iv", some 8⟩, rules := [{ kind := .definition, who := "Consolidation", what := "converting USPS-operated retail facility into contractor-operated retail facility", quote := "converts a Postal Service-operated retail facility" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s241.3», "ii/v", some 9⟩, rules := [{ kind := .definition, who := "Discontinuance", what := "either a closure or a consolidation", quote := "means either a closure or a" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s241.3», "ii/vi", some 10⟩, rules := [{ kind := .definition, who := "Remotely Managed Post Office", what := "Post Office offering part-time window service under a postmaster's direction", quote := "is a Post Office that offers" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s241.3», "ii/vii", some 11⟩, rules := [{ kind := .power, who := "District Manager or Headquarters Vice President", what := "initiate feasibility study of USPS-operated facility for possible discontinuance", quote := "may initiate a feasibility study of" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s241.3», "ii/vii/A", some 12⟩, rules := [{ kind := .other, who := "Postal Service", what := "feasibility study may be based upon postmaster vacancy", quote := "A postmaster vacancy" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s241.3», "ii/vii/B", some 13⟩, rules := [{ kind := .other, who := "Postal Service", what := "feasibility study may be based upon emergency suspension circumstances", quote := "Emergency suspension of the USPS-operated retail" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s241.3», "ii/vii/C", some 14⟩, rules := [{ kind := .other, who := "Postal Service", what := "feasibility study may be based on earned workload below minimum", quote := "Earned workload below the minimum established" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s241.3», "ii/vii/D", some 15⟩, rules := [{ kind := .other, who := "Postal Service", what := "feasibility study may be based on insufficient customer demand", quote := "Insufficient customer demand, evidenced by declining" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s241.3», "ii/vii/E", some 16⟩, rules := [{ kind := .other, who := "Postal Service", what := "feasibility study may be based on reasonable alternate access availability", quote := "The availability of reasonable alternate access" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s241.3», "ii/vii/F", some 17⟩, rules := [{ kind := .prohibition, who := "Postal Service", what := "not use specified impermissible circumstances to justify feasibility study", quote := "may not be used to justify" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s241.3», "ii/c", some 18⟩, rules := [{ kind := .duty, who := "District Manager", what := "use specified standards, investigate, and may propose discontinuance", quote := "Must use the standards and procedures" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s241.3», "ii/c/A", some 19⟩, rules := [{ kind := .procedure, who := "District Manager", what := "contrast services available before and after proposed change", quote := "Contrast the services available before and" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s241.3», "ii/c/B", some 20⟩, rules := [{ kind := .procedure, who := "District Manager", what := "describe how changes respond to affected customer postal needs", quote := "Describe how the changes respond to" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s241.3», "ii/c/C", some 21⟩, rules := [{ kind := .procedure, who := "District Manager", what := "highlight advantageous and less advantageous customer service aspects", quote := "Highlight particular aspects of customer service" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s241.3», "ii/c/D", some 22⟩, rules := [{ kind := .procedure, who := "District Manager", what := "include specified appeal rights notice when facility is post office", quote := "The final determination will contain instructions" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s241.3», "ii/d", some 23⟩, rules := [{ kind := .duty, who := "District Manager", what := "prominently post written proposal and signed comment invitation in specified locations", quote := "must be posted prominently, with additional" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s241.3», "ii/d/A", some 24⟩, rules := [{ kind := .duty, who := "District Manager", what := "transmit revised proposal and entire record to Headquarters Vice President", cond := ["District Manager decides discontinuance justified"], quote := "Transmit the revised proposal and the" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s241.3», "ii/d/B", some 25⟩, rules := [{ kind := .duty, who := "District Manager", what := "certify that all documents in record are originals or true copies", cond := ["District Manager decides discontinuance justified"], quote := "Certify that all documents in the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
+      { loc := ⟨UsLaw.Cfr.T39.«s241.3», "a/1/i/A", some 3⟩, rules := [{ kind := .other, who := "Postal Service", what := "cover replacing USPS-operated facility with contractor-operated retail facility", quote := "Replace a USPS-operated Post Office, station" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s241.3», "a/1/i/B", some 4⟩, rules := [{ kind := .other, who := "Postal Service", what := "cover combining USPS-operated facility with another USPS-operated retail facility", quote := "Combine a USPS-operated Post Office, station" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s241.3», "a/1/i/C", some 5⟩, rules := [{ kind := .other, who := "Postal Service", what := "cover discontinuing USPS-operated facility without providing a replacement facility", quote := "Discontinue a USPS-operated Post Office, station" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s241.3», "a/1/ii", some 6⟩, rules := [{ kind := .exemption, who := "conversion or staffing change", what := "conversion or staffing change is not a discontinuance action", quote := "is not a discontinuance action subject" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s241.3», "a/2/i", some 9⟩, rules := [{ kind := .definition, who := "USPS-operated retail facility", what := "any Postal Service employee-operated Post Office, station, or branch", quote := "includes any Postal Service employee-operated Post" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s241.3», "a/2/ii", some 10⟩, rules := [{ kind := .definition, who := "contractor-operated retail facility", what := "contractor-operated facility offering retail postal services excluding USPS-operated facilities", quote := "includes any station, branch, community Post" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s241.3», "a/2/iii", some 11⟩, rules := [{ kind := .definition, who := "Closing", what := "permanently discontinuing Post Office operations without providing replacement facility", quote := "permanently discontinued without providing a replacement" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s241.3», "a/2/iv", some 12⟩, rules := [{ kind := .definition, who := "Consolidation", what := "converting USPS-operated retail facility into contractor-operated retail facility", quote := "converts a Postal Service-operated retail facility" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s241.3», "a/2/v", some 13⟩, rules := [{ kind := .definition, who := "Discontinuance", what := "either a closure or a consolidation", quote := "means either a closure or a" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s241.3», "a/2/vi", some 14⟩, rules := [{ kind := .definition, who := "Remotely Managed Post Office", what := "Post Office offering part-time window service under a postmaster's direction", quote := "is a Post Office that offers" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s241.3», "a/2/vii", some 15⟩, rules := [{ kind := .power, who := "District Manager or Headquarters Vice President", what := "initiate feasibility study of USPS-operated facility for possible discontinuance", quote := "may initiate a feasibility study of" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s241.3», "a/5/i/A", some 29⟩, rules := [{ kind := .other, who := "Postal Service", what := "feasibility study may be based upon postmaster vacancy", quote := "A postmaster vacancy" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s241.3», "a/5/i/B", some 30⟩, rules := [{ kind := .other, who := "Postal Service", what := "feasibility study may be based upon emergency suspension circumstances", quote := "Emergency suspension of the USPS-operated retail" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s241.3», "a/5/i/C", some 31⟩, rules := [{ kind := .other, who := "Postal Service", what := "feasibility study may be based on earned workload below minimum", quote := "Earned workload below the minimum established" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s241.3», "a/5/i/D", some 32⟩, rules := [{ kind := .other, who := "Postal Service", what := "feasibility study may be based on insufficient customer demand", quote := "Insufficient customer demand, evidenced by declining" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s241.3», "a/5/i/E", some 33⟩, rules := [{ kind := .other, who := "Postal Service", what := "feasibility study may be based on reasonable alternate access availability", quote := "The availability of reasonable alternate access" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s241.3», "a/5/i/F", some 34⟩, rules := [{ kind := .prohibition, who := "Postal Service", what := "not use specified impermissible circumstances to justify feasibility study", quote := "may not be used to justify" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s241.3», "c", some 53⟩, rules := [{ kind := .duty, who := "District Manager", what := "use specified standards, investigate, and may propose discontinuance", quote := "Must use the standards and procedures" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s241.3», "c/4/i/A", some 62⟩, rules := [{ kind := .procedure, who := "District Manager", what := "contrast services available before and after proposed change", quote := "Contrast the services available before and" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s241.3», "c/4/i/B", some 63⟩, rules := [{ kind := .procedure, who := "District Manager", what := "describe how changes respond to affected customer postal needs", quote := "Describe how the changes respond to" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s241.3», "c/4/i/C", some 64⟩, rules := [{ kind := .procedure, who := "District Manager", what := "highlight advantageous and less advantageous customer service aspects", quote := "Highlight particular aspects of customer service" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s241.3», "c/4/vii/D", some 74⟩, rules := [{ kind := .procedure, who := "District Manager", what := "include specified appeal rights notice when facility is post office", quote := "The final determination will contain instructions" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s241.3», "d", some 75⟩, rules := [{ kind := .duty, who := "District Manager", what := "prominently post written proposal and signed comment invitation in specified locations", quote := "must be posted prominently, with additional" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s241.3», "e/2/ii/A", some 100⟩, rules := [{ kind := .duty, who := "District Manager", what := "transmit revised proposal and entire record to Headquarters Vice President", cond := ["District Manager decides discontinuance justified"], quote := "Transmit the revised proposal and the" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s241.3», "e/2/ii/B", some 101⟩, rules := [{ kind := .duty, who := "District Manager", what := "certify that all documents in record are originals or true copies", cond := ["District Manager decides discontinuance justified"], quote := "Certify that all documents in the" }] }],
+    worded := [some 0, some 3, some 4, some 5, some 6, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 29, some 30, some 31, some 32, some 33, some 34, some 53, some 62, some 63, some 64, some 74, some 75, some 100, some 101] }
 
 noncomputable def c_s241_4 : Coverage :=
   { sec := UsLaw.Cfr.T39.«s241.4»,
@@ -1547,18 +1607,18 @@ noncomputable def c_s255_7 : Coverage :=
 noncomputable def c_s255_8 : Coverage :=
   { sec := UsLaw.Cfr.T39.«s255.8»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s255.8», "a", some 0⟩, rules := [{ kind := .permission, who := "Postal Service", what := "perform discretionary retrofit to facility if ABA standards inapplicable", refs := [⟨UsLaw.Cfr.T39.«s255.8», "a/i", some 1⟩, ⟨UsLaw.Cfr.T39.«s255.8», "a/ii", some 2⟩, ⟨UsLaw.Cfr.T39.«s255.8», "a/iii", some 3⟩, ⟨UsLaw.Cfr.T39.«s255.8», "a/iv", some 4⟩, ⟨UsLaw.Cfr.T39.«s255.8», "a/v", some 5⟩, ⟨UsLaw.Cfr.T39.«s255.8», "a/vi", some 6⟩, ⟨UsLaw.Cfr.T39.«s255.8», "a/vii", some 7⟩, ⟨UsLaw.Cfr.T39.«s255.8», "a/viii", some 8⟩], quote := "Postal Service may perform a discretionary retrofit" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s255.8», "a/i", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s255.8», "a/ii", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s255.8», "a/iii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s255.8», "a/iv", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s255.8», "a/v", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s255.8», "a/vi", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s255.8», "a/vii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s255.8», "a/viii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s255.8», "b/1", some 10⟩, rules := [{ kind := .permission, who := "public", what := "inquire or request discretionary alterations from facility local postal manager", quote := "requests for discretionary alterations of postal facilities" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s255.8», "b/2", some 11⟩, rules := [{ kind := .permission, who := "local postal manager", what := "make discretionary alteration on case-by-case basis", cond := ["modification to meet ABA standards not required"], refs := [⟨UsLaw.Cfr.T39.«s255.8», "a", some 0⟩, ⟨UsLaw.Cfr.T39.«s255.7», "", none⟩], quote := "discretionary alteration may be made on a" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11] }
+      { loc := ⟨UsLaw.Cfr.T39.«s255.8», "a", some 0⟩, rules := [{ kind := .permission, who := "Postal Service", what := "perform discretionary retrofit to facility if ABA standards inapplicable", refs := [⟨UsLaw.Cfr.T39.«s255.8», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T39.«s255.8», "a/2/ii", some 4⟩, ⟨UsLaw.Cfr.T39.«s255.8», "a/2/iii", some 5⟩, ⟨UsLaw.Cfr.T39.«s255.8», "a/2/iv", some 6⟩, ⟨UsLaw.Cfr.T39.«s255.8», "a/2/v", some 7⟩, ⟨UsLaw.Cfr.T39.«s255.8», "a/2/vi", some 8⟩, ⟨UsLaw.Cfr.T39.«s255.8», "a/2/vii", some 9⟩, ⟨UsLaw.Cfr.T39.«s255.8», "a/2/viii", some 10⟩], quote := "Postal Service may perform a discretionary retrofit" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s255.8», "a/2/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s255.8», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s255.8», "a/2/iii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s255.8», "a/2/iv", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s255.8», "a/2/v", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s255.8», "a/2/vi", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s255.8», "a/2/vii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s255.8», "a/2/viii", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s255.8», "b/1", some 12⟩, rules := [{ kind := .permission, who := "public", what := "inquire or request discretionary alterations from facility local postal manager", quote := "requests for discretionary alterations of postal facilities" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s255.8», "b/2", some 13⟩, rules := [{ kind := .permission, who := "local postal manager", what := "make discretionary alteration on case-by-case basis", cond := ["modification to meet ABA standards not required"], refs := [⟨UsLaw.Cfr.T39.«s255.8», "a", some 0⟩, ⟨UsLaw.Cfr.T39.«s255.7», "", none⟩], quote := "discretionary alteration may be made on a" }] }],
+    worded := [some 0, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13] }
 
 noncomputable def c_s255_9 : Coverage :=
   { sec := UsLaw.Cfr.T39.«s255.9»,
@@ -1573,8 +1633,8 @@ noncomputable def c_s259_1 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T39.«s259.1», "b", some 1⟩, rules := [{ kind := .duty, who := "Postal Service", what := "establish reasonable fees and charges for nonpostal services", quote := "Postal Service establishes reasonable fees and charges" }] },
       { loc := ⟨UsLaw.Cfr.T39.«s259.1», "c", some 2⟩, rules := [{ kind := .duty, who := "requesting agency", what := "make arrangements through national headquarters and Customer Services Department", exc := ["provided in paragraph (d)"], refs := [⟨UsLaw.Cfr.T39.«s259.1», "d", some 3⟩], quote := "arrangements for Postal Service participation in special" }] },
       { loc := ⟨UsLaw.Cfr.T39.«s259.1», "d", some 3⟩, rules := [{ kind := .prohibition, who := "Postal managers", what := "disclose name or address of postal patron or other person", exc := ["authorized in writing by USPS and compliant with law"], refs := [⟨UsLaw.Usc.T39.«s412», "", none⟩], quote := "Postal managers must not permit the name" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s259.1», "ii", some 4⟩, rules := [{ kind := .prohibition, who := "Postal Service", what := "conduct special surveys without authorization", refs := [⟨UsLaw.Cfr.T39.«s259.1», "c", some 2⟩], quote := "Do not conduct special surveys or otherwise" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
+      { loc := ⟨UsLaw.Cfr.T39.«s259.1», "d/3/ii", some 8⟩, rules := [{ kind := .prohibition, who := "Postal Service", what := "conduct special surveys without authorization", refs := [⟨UsLaw.Cfr.T39.«s259.1», "c", some 2⟩], quote := "Do not conduct special surveys or otherwise" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 8] }
 
 noncomputable def c_s259_2 : Coverage :=
   { sec := UsLaw.Cfr.T39.«s259.2»,
@@ -1755,125 +1815,10 @@ noncomputable def c_s264_1 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T39.«s264.1», "", none⟩, rules := [{ kind := .purpose, who := "Postal Service", what := "impose specific controls on custody of vital records", quote := "specific controls are required which" }] }],
     worded := [none] }
 
-noncomputable def c_s264_2 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s264.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s264.2», "", none⟩, rules := [{ kind := .duty, who := "Postal Service", what := "routinely maintain vital records at predesignated off-site locations", quote := "Vital records shall be routinely" }] }],
-    worded := [none] }
-
-noncomputable def c_s264_3 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s264.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s264.3», "a", some 0⟩, rules := [{ kind := .duty, who := "Manager, Records Office", what := "categorize vital records and maintain program with Emergency Coordinator", quote := "responsible for categorizing records as" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s264.3», "b", some 1⟩, rules := [{ kind := .duty, who := "Chief Postal Inspector", what := "establish and maintain program for off-site vital records", quote := "Chief Postal Inspector shall establish" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s264.3», "c", some 2⟩, rules := [{ kind := .duty, who := "Custodians", what := "follow vital records program procedures and forward records off-site", quote := "responsible for following vital records" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s264_4 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s264.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s264.4», "", none⟩, rules := [{ kind := .procedure, who := "Corporate Accounting / Emergency Coordinator", what := "provide procedures on vital records identification, processing, and transfer", quote := "Complete procedures concerning the identification" }] }],
-    worded := [none] }
-
-noncomputable def c_s265_1 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s265.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s265.1», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Postal Service", what := "FOIA regulations implement 5 U.S.C. 552 for Postal Service", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "regulations that implement the Freedom" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.1», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "Postal Service", what := "process individual records requests under part 266 and this subpart", refs := [⟨UsLaw.Usc.T5.«s552a», "", none⟩], quote := "processed under part 266 of" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.1», "a/3", some 3⟩, rules := [{ kind := .purpose, who := "Postal Service", what := "make official records available to public to maximum extent", refs := [⟨UsLaw.Usc.T5.«s552», "b", some 118⟩, ⟨UsLaw.Usc.T39.«s410», "c", some 15⟩], quote := "make its official records available" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.1», "a/4", some 4⟩, rules := [{ kind := .effect, who := "any person", what := "subpart confers no right to service or disclosure beyond FOIA", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "Nothing in this subpart shall" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.1», "b", some 5⟩, rules := [{ kind := .definition, who := "Record", what := "discrete grouping of recorded information in Postal Service custody", quote := "a discrete, distinct, or segregable" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.1», "b/A", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.1», "b/B", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.1», "ii", some 8⟩, rules := [{ kind := .definition, who := "Component", what := "any department or facility maintaining records, OIG, or Inspection Service", quote := "component means any department or" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s265_11 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s265.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s265.11», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "Postal Service", what := "produce records without subpoena duces tecum or court order", exc := ["required by Part 262"], quote := "produce other records of the Postal" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.11», "a/2", some 2⟩, rules := [{ kind := .effect, who := "employee time, leave, and payroll records", what := "subject to production under subpoena or court order", quote := "Time, leave, and payroll records" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.11», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Postal Service", what := "address injury record production requests to OWCP and notify attorney", cond := ["subpoena involves a job-connected injury"], quote := "Requests for authorization to produce these" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.11», "a/4", some 4⟩, rules := [{ kind := .power, who := "Postal Service and Regional Directors", what := "release medical information under delegated authority", quote := "Commission has delegated authority to the" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.11», "a/4/i", some 5⟩, rules := [{ kind := .prohibition, who := "Postal Service", what := "release employee medical information without employee authorization", exc := ["in response to subpoena or court order"], quote := "do not release any medical information" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.11», "a/4/ii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.11», "a/4/ii/A", some 7⟩, rules := [{ kind := .prohibition, who := "Postal Service official", what := "release severe condition medical information to employee or designee", cond := ["prudent physician would hesitate to inform person"], exc := ["to physician designated in writing"], quote := "do not release the medical information" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.11», "a/4/ii/B", some 8⟩, rules := [{ kind := .duty, who := "Postal Service official", what := "release medical information upon subpoena, court order, or written authorization", cond := ["condition would not cause hesitation to inform"], quote := "release it in response to a" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.11», "a/4/ii/C", some 9⟩, rules := [{ kind := .duty, who := "Postal Service official", what := "refer request to Civil Service Commission regional office", cond := ["Federal medical officer is not available"], quote := "refer the request to the Civil" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.11», "a/5", some 10⟩, rules := [{ kind := .prohibition, who := "Postal Service", what := "release records containing employee security or loyalty information", quote := "Do not release any records containing" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.11», "a/6", some 11⟩, rules := [{ kind := .duty, who := "Postal Service", what := "honor subpoenas or court orders only when authorized", quote := "Honor subpoenas or court orders only" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.11», "a/7", some 12⟩, rules := [{ kind := .prohibition, who := "Postal Service", what := "leave original records with court when complying with subpoena", quote := "do not leave the original records" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.11», "b", some 13⟩, rules := [] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s265_12 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s265.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "Postal Service", what := "establish procedures for employee receiving demand for testimony or records", quote := "This section establishes procedures to" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "a/1/iii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "a/2", some 5⟩, rules := [{ kind := .effect, who := "person", what := "confers no substantive or procedural right or benefit against Postal Service", quote := "does not create any right or" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "a/3", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "a/3/i", some 7⟩, rules := [{ kind := .exemption, who := "section", what := "does not apply to legal proceeding where United States is party", refs := [⟨UsLaw.Cfr.T39.«s265.12», "b/9", some 26⟩], quote := "legal proceeding in which the United" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "a/3/ii", some 8⟩, rules := [{ kind := .exemption, who := "section", what := "does not apply to demand made by Congress or committee", quote := "demand for testimony or records made" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "a/3/iii", some 9⟩, rules := [{ kind := .exemption, who := "section", what := "does not apply to private capacity appearance unrelated to official duties", quote := "appearance by an employee in his" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "a/3/iv", some 10⟩, rules := [{ kind := .exemption, who := "section", what := "does not apply to demand submitted to Postal Inspection Service", refs := [⟨UsLaw.Cfr.T39.«s265.13», "", none⟩], quote := "demand for testimony or records submitted" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "a/4", some 11⟩, rules := [{ kind := .effect, who := "request", what := "not exempt from confidentiality requirements including Privacy Act", refs := [⟨UsLaw.Usc.T5.«s552a», "", none⟩], quote := "does not exempt a request from" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "b", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "b/1", some 13⟩, rules := [{ kind := .definition, who := "Adjudicative authority", what := "court of law, judicial forums, mediation, arbitration, dispute resolution forums", quote := "Adjudicative authority includes, but is" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "b/1/i", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "b/1/ii", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "b/2", some 16⟩, rules := [{ kind := .definition, who := "Demand", what := "subpoena, subpoena duces tecum, request, order, or legal proceeding notice", quote := "Demand includes a subpoena, subpoena duces" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "b/3", some 17⟩, rules := [{ kind := .definition, who := "Employee", what := "current employee or official of Postal Service", quote := "Employee means a current employee or" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "b/4", some 18⟩, rules := [{ kind := .definition, who := "General Counsel", what := "Postal Service General Counsel, Chief Field Counsels, or authorized delegate", quote := "General Counsel means the General Counsel" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "b/5", some 19⟩, rules := [{ kind := .definition, who := "Legal proceeding", what := "proceeding before adjudicative authority, non-Congressional legislative proceeding, or administrative proceeding", quote := "Legal proceeding means:" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "b/5/i", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "b/5/ii", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "b/5/iii", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "b/6", some 23⟩, rules := [{ kind := .definition, who := "Private litigation", what := "legal proceeding to which United States is not party", refs := [⟨UsLaw.Cfr.T39.«s265.12», "b/9", some 26⟩], quote := "Private litigation means a legal proceeding" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "b/7", some 24⟩, rules := [{ kind := .definition, who := "Records custodian", what := "employee who maintains requested record", quote := "Records custodian means the employee who" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "b/8", some 25⟩, rules := [{ kind := .definition, who := "Testimony", what := "statements made in connection with legal proceeding", quote := "Testimony means statements made in connection" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "b/9", some 26⟩, rules := [{ kind := .definition, who := "United States", what := "federal government, agencies, establishments, instrumentalities, and Postal Service", quote := "United States means the federal government" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "c/1", some 28⟩, rules := [{ kind := .procedure, who := "party", what := "should submit request under FOIA or Privacy Act regulations", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩, ⟨UsLaw.Cfr.T39.«s265.1», "", none⟩, ⟨UsLaw.Cfr.T39.«s265.14», "", none⟩, ⟨UsLaw.Usc.T5.«s552a», "", none⟩, ⟨UsLaw.Cfr.T39.«s266.1», "", none⟩], quote := "should submit a request in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "c/2", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "c/2/i", some 30⟩, rules := [{ kind := .duty, who := "requester", what := "demand must be in writing", quote := "Be in writing;" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "c/2/ii", some 31⟩, rules := [{ kind := .duty, who := "requester", what := "demand must identify record or testimony, describe relevance, and explain unavailability", quote := "Identify the requested record and/or state" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "c/2/iii", some 32⟩, rules := [{ kind := .duty, who := "requester", what := "demand must contain summary and show documents cannot substitute", cond := ["testimony is requested"], quote := "contain a summary of the requested" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "c/3", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "c/3/i", some 34⟩, rules := [{ kind := .procedure, who := "requester", what := "serve employee or custodian, copy District Manager, 10 working days prior", cond := ["relating to current or former employee"], quote := "Service of a demand for testimony" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "c/3/ii", some 35⟩, rules := [{ kind := .procedure, who := "requester", what := "serve employee or custodian, copy General Counsel, 10 working days prior", exc := ["described in paragraph (c)(3)(i)"], refs := [⟨UsLaw.Cfr.T39.«s265.12», "c/3/i", some 34⟩], quote := "Service of a demand for testimony" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "d/1", some 37⟩, rules := [{ kind := .duty, who := "employee", what := "immediately notify General Counsel or Chief Field Counsel and request instructions", when := "after employee receives demand", refs := [⟨UsLaw.Cfr.T39.«s265.12», "b/4", some 18⟩], quote := "employee shall immediately notify the General" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "d/2", some 38⟩, rules := [{ kind := .prohibition, who := "employee", what := "must not give testimony or produce records without prior authorization", refs := [⟨UsLaw.Cfr.T39.«s265.12», "b/4", some 18⟩], quote := "may not give testimony or produce" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "d/3/i", some 40⟩, rules := [{ kind := .permission, who := "General Counsel", what := "allow employee to testify or produce records", cond := ["appropriate under procedural rules", "not contrary to US interest"], refs := [⟨UsLaw.Cfr.T39.«s265.12», "d/3/i/A", some 41⟩, ⟨UsLaw.Cfr.T39.«s265.12», "d/3/i/B", some 42⟩], quote := "may allow an employee to testify" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "d/3/i/A", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "d/3/i/B", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "d/3/ii", some 43⟩, rules := [{ kind := .prohibition, who := "employee", what := "must not give expert, opinion, hypothetical, speculative, or privileged testimony", exc := ["General Counsel waives expert prohibition on exceptional circumstances"], refs := [⟨UsLaw.Cfr.T39.«s265.12», "c/2", some 29⟩, ⟨UsLaw.Cfr.T39.«s265.12», "b/4", some 18⟩], quote := "prohibited from giving expert or opinion" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "d/4", some 44⟩, rules := [{ kind := .power, who := "General Counsel", what := "establish conditions under which employee may testify", quote := "may establish conditions under which the" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "d/5", some 45⟩, rules := [{ kind := .duty, who := "employee", what := "inform authority of regulations and request demand be stayed", when := "response required before General Counsel determines authorization", refs := [⟨UsLaw.Cfr.T39.«s265.12», "b/4", some 18⟩], quote := "employee or counsel for the employee" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "d/5/i", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "d/5/ii", some 47⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "d/6", some 48⟩, rules := [{ kind := .duty, who := "employee", what := "respectfully decline to comply citing Touhy and section regulations", cond := ["stay declined or compliance ordered regardless of instructions"], refs := [⟨UsLaw.Cfr.T39.«s265.12», "b/4", some 18⟩], quote := "respectfully decline to comply with the" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "d/7", some 49⟩, rules := [{ kind := .power, who := "General Counsel", what := "request assistance of Department of Justice or U.S. Attorney", quote := "may request the assistance of the" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "d/8", some 50⟩, rules := [{ kind := .power, who := "General Counsel", what := "grant waiver of any procedure described by this section", cond := ["necessary to promote significant US interest or good cause"], refs := [⟨UsLaw.Cfr.T39.«s265.12», "b/9", some 26⟩], quote := "grant a waiver of any procedure" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "d/9", some 51⟩, rules := [{ kind := .permission, who := "records custodian", what := "authenticate copies of records upon request", exc := ["strict compliance with subpoena duces tecum without General Counsel authorization"], refs := [⟨UsLaw.Cfr.T39.«s265.12», "b/4", some 18⟩, ⟨UsLaw.Cfr.T39.«s265.12», "b/7", some 24⟩], quote := "records custodian may authenticate, upon the" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "e", some 52⟩, rules := [{ kind := .prohibition, who := "Postal Service employee", what := "must not testify as expert or opinion witness for non-US party", exc := ["extraordinary circumstances and General Counsel expressly authorizes"], refs := [⟨UsLaw.Cfr.T39.«s265.12», "b/4", some 18⟩, ⟨UsLaw.Cfr.T39.«s265.12», "b/6", some 23⟩, ⟨UsLaw.Cfr.T39.«s265.12», "b/9", some 26⟩], quote := "No Postal Service employee may testify" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "f", some 53⟩, rules := [{ kind := .power, who := "General Counsel", what := "designate substitute Postal Service employee or permit named employee", refs := [⟨UsLaw.Cfr.T39.«s265.12», "b/4", some 18⟩], quote := "General Counsel, where appropriate, may" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "g/1", some 55⟩, rules := [{ kind := .power, who := "Postal Service", what := "charge private litigants fees not to exceed actual costs", amt := "<= actual costs", refs := [⟨UsLaw.Cfr.T39.«s265.12», "b/6", some 23⟩], quote := "Postal Service may charge fees, not" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "g/1/i", some 56⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "g/1/ii", some 57⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "g/1/iii", some 58⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "g/1/iv", some 59⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "g/2", some 60⟩, rules := [{ kind := .effect, who := "Postal Service", what := "employee time costs calculated on hourly pay, allowances, and benefits", refs := [⟨UsLaw.Cfr.T39.«s265.12», "g/1", some 55⟩], quote := "calculated on the hourly pay of" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "g/3", some 61⟩, rules := [{ kind := .power, who := "Postal Service", what := "estimate and collect costs before testimony is given", when := "before testimony is given", refs := [⟨UsLaw.Cfr.T39.«s265.12», "g/1", some 55⟩], quote := "costs may be estimated and collected" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "h", some 62⟩, rules := [{ kind := .effect, who := "section", what := "does not abrogate or modify Federal Rules of Civil Procedure service requirements", quote := "does not in any way abrogate" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 37, some 38, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62] }
-
-noncomputable def all : List Coverage := [c_p121_app_Appendix_A_to_Part_121, c_s1_1, c_s1_2, c_s10_1, c_s10_2, c_s10_3, c_s10_4, c_s11_1, c_s111_1, c_s111_3, c_s121_0, c_s121_1, c_s121_2, c_s121_3, c_s121_4, c_s122_1, c_s122_2, c_s2_1, c_s2_2, c_s2_3, c_s2_4, c_s2_5, c_s2_6, c_s20_1, c_s20_2, c_s20_4, c_s211_1, c_s211_2, c_s211_3, c_s211_4, c_s221_1, c_s221_2, c_s221_3, c_s221_4, c_s221_5, c_s221_6, c_s221_7, c_s222_1, c_s222_2, c_s222_3, c_s223_1, c_s223_2, c_s230_1, c_s230_10, c_s230_2, c_s230_3, c_s230_30, c_s230_31, c_s230_32, c_s230_33, c_s230_34, c_s230_35, c_s230_36, c_s230_37, c_s230_38, c_s230_39, c_s230_4, c_s230_40, c_s230_41, c_s230_42, c_s230_5, c_s230_6, c_s231_1, c_s231_2, c_s232_1, c_s233_1, c_s233_11, c_s233_12, c_s233_2, c_s233_3, c_s233_4, c_s233_5, c_s233_6, c_s233_7, c_s233_8, c_s233_9, c_s235_1, c_s235_2, c_s241_1, c_s241_2, c_s241_3, c_s241_4, c_s242_2, c_s243_2, c_s254_1, c_s254_2, c_s255_1, c_s255_2, c_s255_3, c_s255_4, c_s255_5, c_s255_6, c_s255_7, c_s255_8, c_s255_9, c_s259_1, c_s259_2, c_s261_1, c_s261_2, c_s261_3, c_s261_4, c_s262_1, c_s262_2, c_s262_3, c_s262_4, c_s262_5, c_s262_6, c_s262_7, c_s263_1, c_s263_2, c_s263_3, c_s263_4, c_s263_5, c_s264_1, c_s264_2, c_s264_3, c_s264_4, c_s265_1, c_s265_11, c_s265_12]
+noncomputable def all : List Coverage := [c_p121_app_Appendix_A_to_Part_121, c_p3001_app_Appendix_A_to_Part_3001, c_p3011_app_Appendix_A_to_Subpart_C_of_Part_3011, c_p3011_app_Appendix_A_to_Subpart_D_of_Part_3011, c_p3020_app_Appendix_A_to_Part_3020, c_p775_app_Appendix_A_to_Part_775, c_p775_app_Appendix_B_to_Part_775, c_s1_1, c_s1_2, c_s10_1, c_s10_2, c_s10_3, c_s10_4, c_s11_1, c_s111_1, c_s111_3, c_s121_0, c_s121_1, c_s121_2, c_s121_3, c_s121_4, c_s122_1, c_s122_2, c_s2_1, c_s2_2, c_s2_3, c_s2_4, c_s2_5, c_s2_6, c_s20_1, c_s20_2, c_s20_4, c_s211_1, c_s211_2, c_s211_3, c_s211_4, c_s221_1, c_s221_2, c_s221_3, c_s221_4, c_s221_5, c_s221_6, c_s221_7, c_s222_1, c_s222_2, c_s222_3, c_s223_1, c_s223_2, c_s230_1, c_s230_10, c_s230_2, c_s230_3, c_s230_30, c_s230_31, c_s230_32, c_s230_33, c_s230_34, c_s230_35, c_s230_36, c_s230_37, c_s230_38, c_s230_39, c_s230_4, c_s230_40, c_s230_41, c_s230_42, c_s230_5, c_s230_6, c_s231_1, c_s231_2, c_s232_1, c_s233_1, c_s233_11, c_s233_12, c_s233_2, c_s233_3, c_s233_4, c_s233_5, c_s233_6, c_s233_7, c_s233_8, c_s233_9, c_s235_1, c_s235_2, c_s241_1, c_s241_2, c_s241_3, c_s241_4, c_s242_2, c_s243_2, c_s254_1, c_s254_2, c_s255_1, c_s255_2, c_s255_3, c_s255_4, c_s255_5, c_s255_6, c_s255_7, c_s255_8, c_s255_9, c_s259_1, c_s259_2, c_s261_1, c_s261_2, c_s261_3, c_s261_4, c_s262_1, c_s262_2, c_s262_3, c_s262_4, c_s262_5, c_s262_6, c_s262_7, c_s263_1, c_s263_2, c_s263_3, c_s263_4, c_s263_5, c_s264_1]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_p121_app_Appendix_A_to_Part_121, c_s1_1, c_s1_2, c_s10_1, c_s10_2, c_s10_3, c_s10_4, c_s11_1, c_s111_1, c_s111_3, c_s121_0, c_s121_1, c_s121_2, c_s121_3, c_s121_4, c_s122_1, c_s122_2, c_s2_1, c_s2_2, c_s2_3, c_s2_4, c_s2_5, c_s2_6, c_s20_1, c_s20_2, c_s20_4, c_s211_1, c_s211_2, c_s211_3, c_s211_4, c_s221_1, c_s221_2, c_s221_3, c_s221_4, c_s221_5, c_s221_6, c_s221_7, c_s222_1, c_s222_2, c_s222_3, c_s223_1, c_s223_2, c_s230_1, c_s230_10, c_s230_2, c_s230_3, c_s230_30, c_s230_31, c_s230_32, c_s230_33, c_s230_34, c_s230_35, c_s230_36, c_s230_37, c_s230_38, c_s230_39, c_s230_4].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s230_40, c_s230_41, c_s230_42, c_s230_5, c_s230_6, c_s231_1, c_s231_2, c_s232_1, c_s233_1, c_s233_11, c_s233_12, c_s233_2, c_s233_3, c_s233_4, c_s233_5, c_s233_6, c_s233_7, c_s233_8].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s233_9, c_s235_1, c_s235_2, c_s241_1, c_s241_2, c_s241_3, c_s241_4, c_s242_2, c_s243_2, c_s254_1, c_s254_2, c_s255_1, c_s255_2, c_s255_3, c_s255_4, c_s255_5, c_s255_6, c_s255_7, c_s255_8, c_s255_9, c_s259_1, c_s259_2, c_s261_1, c_s261_2, c_s261_3, c_s261_4, c_s262_1, c_s262_2, c_s262_3, c_s262_4, c_s262_5, c_s262_6, c_s262_7, c_s263_1, c_s263_2, c_s263_3, c_s263_4, c_s263_5, c_s264_1, c_s264_2, c_s264_3, c_s264_4, c_s265_1].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s265_11, c_s265_12].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_p121_app_Appendix_A_to_Part_121, c_p3001_app_Appendix_A_to_Part_3001, c_p3011_app_Appendix_A_to_Subpart_C_of_Part_3011, c_p3011_app_Appendix_A_to_Subpart_D_of_Part_3011, c_p3020_app_Appendix_A_to_Part_3020, c_p775_app_Appendix_A_to_Part_775, c_p775_app_Appendix_B_to_Part_775, c_s1_1, c_s1_2, c_s10_1, c_s10_2, c_s10_3, c_s10_4, c_s11_1, c_s111_1, c_s111_3, c_s121_0, c_s121_1, c_s121_2, c_s121_3, c_s121_4, c_s122_1, c_s122_2, c_s2_1, c_s2_2, c_s2_3, c_s2_4, c_s2_5, c_s2_6, c_s20_1, c_s20_2, c_s20_4, c_s211_1, c_s211_2, c_s211_3, c_s211_4, c_s221_1, c_s221_2, c_s221_3, c_s221_4, c_s221_5, c_s221_6, c_s221_7, c_s222_1, c_s222_2, c_s222_3, c_s223_1, c_s223_2, c_s230_1, c_s230_10, c_s230_2, c_s230_3, c_s230_30, c_s230_31].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s230_32, c_s230_33, c_s230_34, c_s230_35, c_s230_36, c_s230_37, c_s230_38, c_s230_39, c_s230_4, c_s230_40, c_s230_41, c_s230_42, c_s230_5, c_s230_6, c_s231_1, c_s231_2, c_s232_1, c_s233_1, c_s233_11, c_s233_12, c_s233_2, c_s233_3, c_s233_4, c_s233_5, c_s233_6, c_s233_7, c_s233_8].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s233_9, c_s235_1, c_s235_2, c_s241_1, c_s241_2, c_s241_3, c_s241_4, c_s242_2, c_s243_2, c_s254_1, c_s254_2, c_s255_1, c_s255_2, c_s255_3, c_s255_4, c_s255_5, c_s255_6, c_s255_7, c_s255_8, c_s255_9, c_s259_1, c_s259_2, c_s261_1, c_s261_2, c_s261_3, c_s261_4, c_s262_1, c_s262_2, c_s262_3, c_s262_4, c_s262_5, c_s262_6, c_s262_7, c_s263_1, c_s263_2, c_s263_3, c_s263_4, c_s263_5, c_s264_1].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T39.N0

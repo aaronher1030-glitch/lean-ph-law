@@ -1,497 +1,497 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Cfr.T36.S10
 import UsLaw.Cfr.T36.S9
-import UsLaw.Usc.T17.S0
-import UsLaw.Usc.T22.S3
-import UsLaw.Usc.T44.S0
-import UsLaw.Usc.T5.S0
+import UsLaw.Cfr.T5.S11
+import UsLaw.Usc.T13.S0
+import UsLaw.Usc.T18.S1
+import UsLaw.Usc.T31.S0
+import UsLaw.Usc.T42.S24
+import UsLaw.Usc.T5.S1
 
 namespace UsLaw.Rules.Cfr.T36.N25
 open UsLaw
 
-noncomputable def c_s1256_100 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1256.100»,
+noncomputable def c_s902_55 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s902.55»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.100», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.100», "a", some 0⟩, rules := [{ kind := .duty, who := "NARA", what := "make available for examination USIA audiovisual records potentially copyrighted", refs := [⟨UsLaw.Cfr.T36.«s1256.100», "a", some 0⟩], quote := "are made available for examination in" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.100», "b", some 1⟩, rules := [{ kind := .duty, who := "NARA", what := "provide copies of USIA audiovisual records potentially copyrighted", refs := [⟨UsLaw.Cfr.T36.«s1256.100», "b/1", some 2⟩, ⟨UsLaw.Cfr.T36.«s1256.100», "b/2", some 3⟩, ⟨UsLaw.Cfr.T36.«s1256.100», "b/3", some 4⟩, ⟨UsLaw.Cfr.T36.«s1256.100», "c", some 5⟩, ⟨UsLaw.Cfr.T36.«s1256.100», "d", some 6⟩], quote := "Copies of USIA audiovisual records prepared" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.100», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.100», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.100», "b/3", some 4⟩, rules := [{ kind := .prohibition, who := "NARA", what := "providing copies of USIA audiovisual records before fees are paid", quote := "No copies of USIA audiovisual records" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.100», "c", some 5⟩, rules := [{ kind := .right, who := "requester", what := "obtain copies by submitting written evidence of necessary rights and fees", refs := [⟨UsLaw.Cfr.T36.«s1256.100», "c", some 5⟩], quote := "you may obtain copies of the" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.100», "d", some 6⟩, rules := [{ kind := .right, who := "requester", what := "obtain copies by submitting the specified certification statement", refs := [⟨UsLaw.Usc.T17.«s107», "", none⟩], quote := "persons seeking the release of such" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.100», "e", some 7⟩, rules := [{ kind := .duty, who := "NARA", what := "provide warning notice of copyright when providing copies", quote := "NARA must provide you with a" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.100», "f", some 8⟩, rules := [{ kind := .effect, who := "NARA", what := "section does not limit making copies for preservation and administrative purposes", quote := "Nothing in this section limits NARA's" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s1256_102 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1256.102»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.102», "", none⟩, rules := [{ kind := .prohibition, who := "NARA", what := "providing copies under subpart without payment of authorized fees", refs := [⟨UsLaw.Usc.T44.«s2116», "c", some 2⟩, ⟨UsLaw.Usc.T22.«s1461», "b/3", some 9⟩, ⟨UsLaw.Cfr.T36.«s1258.4», "b", some 4⟩], quote := "Copies of audiovisual records will only" }] }],
-    worded := [none] }
-
-noncomputable def c_s1256_2 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1256.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.2», "", none⟩, rules := [{ kind := .procedure, who := "requester", what := "address requests for FRC records to agency or director", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "Address requests for access to records" }] }],
-    worded := [none] }
-
-noncomputable def c_s1256_20 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1256.20»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.20», "a", some 0⟩, rules := [{ kind := .right, who := "researcher", what := "access most Federal archival records without FOIA request", quote := "Most Federal archival records are open" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.20», "b", some 1⟩, rules := [{ kind := .duty, who := "NARA", what := "screen records for FOIA exempt information", refs := [⟨UsLaw.Usc.T44.«s2108», "", none⟩], quote := "we must screen some records for" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1256_22 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1256.22»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.22», "a", some 0⟩, rules := [{ kind := .permission, who := "requester", what := "file FOIA request for restricted records", quote := "You may file a FOIA request." }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.22», "b", some 1⟩, rules := [{ kind := .permission, who := "requester", what := "file mandatory review request for classified information", refs := [⟨UsLaw.Cfr.T36.«s1256.74», "", none⟩], quote := "you may file a FOIA request" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1256_24 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1256.24»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.24», "a", some 0⟩, rules := [{ kind := .prohibition, who := "NARA", what := "grant access to census records under 72 years", amt := "72 years", refs := [⟨UsLaw.Usc.T44.«s2108», "b", some 1⟩], quote := "we do not grant access to" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.24», "b", some 1⟩, rules := [{ kind := .permission, who := "NARA", what := "provide masked or redacted copies of restricted records", quote := "NARA can make a copy of" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1256_26 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1256.26»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.26», "a", some 0⟩, rules := [{ kind := .procedure, who := "requester", what := "appeal FOIA access decisions under part 1250", quote := "For information on filing appeals for" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.26», "b", some 1⟩, rules := [{ kind := .procedure, who := "requester", what := "appeal mandatory review decisions under § 1260.54", refs := [⟨UsLaw.Cfr.T36.«s1260.54», "", none⟩], quote := "For information on filing appeals for" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1256_28 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1256.28»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.28», "a", some 0⟩, rules := [{ kind := .effect, who := "NARA", what := "access to records invading privacy is restricted", refs := [⟨UsLaw.Cfr.T36.«s1256.56», "", none⟩], quote := "Access to archival records containing information" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.28», "a/1", some 1⟩, rules := [{ kind := .power, who := "NARA", what := "may authorize research access to qualified researchers", exc := ["records contain statutory or classified information"], refs := [⟨UsLaw.Cfr.T36.«s1256.28», "", none⟩], quote := "NARA may authorize access to such records" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.28», "a/2", some 2⟩, rules := [{ kind := .duty, who := "NARA", what := "must make sanitized copy available to all researchers", cond := ["NARA can make copy with identifiers masked"], refs := [⟨UsLaw.Cfr.T36.«s1256.24», "", none⟩], quote := "NARA will make such a “sanitized” copy" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.28», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "NARA", what := "must not grant access to restricted census records", refs := [⟨UsLaw.Usc.T44.«s2108», "b", some 1⟩], quote := "NARA will not grant access to restricted" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.28», "b", some 4⟩, rules := [{ kind := .duty, who := "researchers", what := "must submit written request to NARA FOIA Officer", refs := [⟨UsLaw.Cfr.T36.«s1256.56», "", none⟩, ⟨UsLaw.Cfr.T36.«s1256.28», "b/1", some 5⟩, ⟨UsLaw.Cfr.T36.«s1256.28», "b/2", some 6⟩, ⟨UsLaw.Cfr.T36.«s1256.28», "b/3", some 7⟩, ⟨UsLaw.Cfr.T36.«s1256.28», "b/4", some 8⟩, ⟨UsLaw.Cfr.T36.«s1256.28», "b/5", some 9⟩, ⟨UsLaw.Cfr.T36.«s1256.28», "b/6", some 10⟩, ⟨UsLaw.Cfr.T36.«s1256.28», "b/7", some 11⟩, ⟨UsLaw.Cfr.T36.«s1256.28», "b/8", some 12⟩, ⟨UsLaw.Cfr.T36.«s1256.28», "b/9", some 13⟩, ⟨UsLaw.Cfr.T36.«s1256.28», "b/10", some 14⟩], quote := "must submit a written request to" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.28», "b/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.28», "b/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.28», "b/3", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.28», "b/4", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.28», "b/5", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.28», "b/6", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.28», "b/7", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.28», "b/8", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.28», "b/9", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.28», "b/10", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.28», "c", some 15⟩, rules := [{ kind := .duty, who := "NARA Access Review Committee", what := "must review access requests", refs := [⟨UsLaw.Cfr.T36.«s1256.28», "b", some 4⟩, ⟨UsLaw.Cfr.T36.«s1256.28», "c/1", some 16⟩], quote := "Requests made under paragraph (b) of this" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.28», "c/1", some 16⟩, rules := [{ kind := .duty, who := "NARA Access Review Committee", what := "must examine request under specified criteria", refs := [⟨UsLaw.Cfr.T36.«s1256.28», "c/1/i", some 17⟩, ⟨UsLaw.Cfr.T36.«s1256.28», "c/1/ii", some 18⟩, ⟨UsLaw.Cfr.T36.«s1256.28», "c/1/iii", some 19⟩, ⟨UsLaw.Cfr.T36.«s1256.28», "c/1/iv", some 20⟩, ⟨UsLaw.Cfr.T36.«s1256.28», "c/1/v", some 21⟩, ⟨UsLaw.Cfr.T36.«s1256.28», "c/1/vi", some 22⟩], quote := "The Committee will examine the request to" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.28», "c/1/i", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.28», "c/1/ii", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.28», "c/1/iii", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.28», "c/1/iv", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.28», "c/1/v", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.28», "c/1/vi", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.28», "c/2", some 23⟩, rules := [{ kind := .duty, who := "NARA Access Review Committee", what := "must issue written decision within 15 workdays", when := "within 15 workdays after completed request", quote := "The decision of the Committee will be" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.28», "d", some 24⟩, rules := [{ kind := .duty, who := "researchers and facility managers", what := "must agree in writing to confidentiality and conditions", refs := [⟨UsLaw.Cfr.T36.«s1256.28», "d/1", some 25⟩, ⟨UsLaw.Cfr.T36.«s1256.28», "d/2", some 26⟩, ⟨UsLaw.Cfr.T36.«s1256.28», "d/3", some 27⟩, ⟨UsLaw.Cfr.T36.«s1256.28», "d/4", some 28⟩, ⟨UsLaw.Cfr.T36.«s1256.28», "d/5", some 29⟩, ⟨UsLaw.Cfr.T36.«s1256.28», "d/6", some 30⟩, ⟨UsLaw.Cfr.T36.«s1256.28», "d/7", some 31⟩], quote := "must agree in writing to maintain the" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.28», "d/1", some 25⟩, rules := [{ kind := .prohibition, who := "researchers", what := "must not use records except for approved research", quote := "The records may not be used for" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.28», "d/2", some 26⟩, rules := [{ kind := .prohibition, who := "researchers", what := "must not transfer records or copies to unauthorized persons", refs := [⟨UsLaw.Cfr.T36.«s1256.28», "d", some 24⟩], quote := "records and any authorized copies of records" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.28», "d/3", some 27⟩, rules := [{ kind := .duty, who := "researchers", what := "must establish and follow approved safeguards", quote := "safeguards, as approved by NARA, to prevent" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.28», "d/4", some 28⟩, rules := [{ kind := .duty, who := "researchers", what := "must consult records at NARA facility where located", cond := ["required by NARA"], quote := "the records must be consulted at the" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.28», "d/5", some 29⟩, rules := [{ kind := .prohibition, who := "researchers", what := "notes must not contain individually identifiable information", quote := "researcher's notes must not contain any individually" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.28», "d/6", some 30⟩, rules := [{ kind := .prohibition, who := "researchers", what := "must not contact persons identified in records", quote := "Persons who are identified in the records" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.28», "d/7", some 31⟩, rules := [{ kind := .duty, who := "researchers", what := "must submit final research product to Deputy Archivist", when := "before publication or public presentation", quote := "final research product(s) must be provided" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.28», "e", some 32⟩, rules := [{ kind := .duty, who := "NARA", what := "must take steps to revoke research privileges", cond := ["researcher violated conditions of access"], refs := [⟨UsLaw.Cfr.T36.«s1256.28», "e/1", some 33⟩, ⟨UsLaw.Cfr.T36.«s1256.28», "e/2", some 34⟩, ⟨UsLaw.Cfr.T36.«s1256.28», "e/3", some 35⟩, ⟨UsLaw.Cfr.T36.«s1256.28», "e/4", some 36⟩, ⟨UsLaw.Cfr.T36.«s1256.28», "e/5", some 37⟩], quote := "we will take steps to revoke the" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.28», "e/1", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.28», "e/2", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.28», "e/3", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.28», "e/4", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.28», "e/5", some 37⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37] }
-
-noncomputable def c_s1256_30 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1256.30»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.30», "", none⟩, rules := [{ kind := .power, who := "Archivist", what := "may apply general restrictions to donated materials", refs := [⟨UsLaw.Cfr.T36.«s1256.36», "", none⟩], quote := "Archivist may apply general restrictions to donated" }] }],
-    worded := [none] }
-
-noncomputable def c_s1256_32 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1256.32»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.32», "a", some 0⟩, rules := [{ kind := .procedure, who := "requester", what := "may write to specified director regarding access", quote := "you may write to the appropriate director" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.32», "b", some 1⟩, rules := [{ kind := .right, who := "requester", what := "may request review of restricted documents", quote := "You may request a review of documents" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.32», "c", some 2⟩, rules := [{ kind := .right, who := "donor or representative", what := "reserves right to determine whether materials remain closed", refs := [⟨UsLaw.Cfr.T36.«s1256.36», "", none⟩], quote := "donor or his or her representative reserves" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.32», "d", some 3⟩, rules := [{ kind := .right, who := "requester", what := "may file mandatory review request for classified information", refs := [⟨UsLaw.Cfr.T36.«s1256.74», "", none⟩], quote := "you may file a mandatory review request" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s1256_34 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1256.34»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.34», "", none⟩, rules := [{ kind := .effect, who := "donated historical materials", what := "may be closed for long periods", quote := "Some donated historical materials are closed for" }] }],
-    worded := [none] }
-
-noncomputable def c_s1256_36 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1256.36»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.36», "a", some 0⟩, rules := [{ kind := .right, who := "requester", what := "may appeal denial of access to Deputy Archivist", refs := [⟨UsLaw.Cfr.T36.«s1256.36», "b", some 1⟩], quote := "you may write a letter addressed to" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.36», "b", some 1⟩, rules := [{ kind := .prohibition, who := "requester", what := "may not file new appeal for two years", cond := ["board determines document remains closed"], quote := "you may not file a new appeal for" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.36», "c", some 2⟩, rules := [{ kind := .prohibition, who := "requester", what := "cannot appeal decisions reserved to donor", quote := "you cannot appeal such decisions" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.36», "d", some 3⟩, rules := [{ kind := .other, who := "requester", what := "see § 1260.62 for White House mandatory review appeals", quote := "see § 1260.62 of this chapter" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s1256_40 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1256.40»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.40», "", none⟩, rules := [{ kind := .effect, who := "general restrictions", what := "apply to certain information or classes of records", refs := [⟨UsLaw.Cfr.T36.«s1256.46», "", none⟩, ⟨UsLaw.Cfr.T36.«s1256.48», "", none⟩, ⟨UsLaw.Cfr.T36.«s1256.50», "", none⟩, ⟨UsLaw.Cfr.T36.«s1256.52», "", none⟩, ⟨UsLaw.Cfr.T36.«s1256.54», "", none⟩, ⟨UsLaw.Cfr.T36.«s1256.56», "", none⟩, ⟨UsLaw.Cfr.T36.«s1256.58», "", none⟩, ⟨UsLaw.Cfr.T36.«s1256.60», "", none⟩, ⟨UsLaw.Cfr.T36.«s1256.62», "", none⟩], quote := "General restrictions apply to certain kinds of" }] }],
-    worded := [none] }
-
-noncomputable def c_s1256_42 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1256.42»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.42», "", none⟩, rules := [{ kind := .power, who := "Archivist of the United States", what := "imposes all general restrictions", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩, ⟨UsLaw.Usc.T44.«s2108», "", none⟩, ⟨UsLaw.Usc.T44.«s2111», "", none⟩], quote := "Archivist of the United States imposes all" }] }],
-    worded := [none] }
-
-noncomputable def c_s1256_44 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1256.44»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.44», "", none⟩, rules := [{ kind := .permission, who := "NARA", what := "may provide access to withheld records only to specified persons", refs := [⟨UsLaw.Cfr.T36.«s1256.44», "a", some 0⟩, ⟨UsLaw.Cfr.T36.«s1256.44», "b", some 1⟩, ⟨UsLaw.Cfr.T36.«s1256.44», "c", some 2⟩, ⟨UsLaw.Cfr.T36.«s1256.44», "d", some 3⟩], quote := "NARA may provide access to records withheld" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.44», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.44», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.44», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.44», "d", some 3⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s1256_46 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1256.46»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.46», "", none⟩, rules := [{ kind := .prohibition, who := "NARA", what := "cannot disclose properly classified national security information", refs := [⟨UsLaw.Usc.T5.«s552», "b/1", some 119⟩], quote := "NARA cannot disclose records containing information" }] }],
-    worded := [none] }
-
-noncomputable def c_s1256_48 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1256.48»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.48», "a", some 0⟩, rules := [{ kind := .permission, who := "NARA", what := "may withhold records on internal rules and practices", refs := [⟨UsLaw.Usc.T5.«s552», "b/2", some 121⟩, ⟨UsLaw.Cfr.T36.«s1256.48», "a/1", some 1⟩, ⟨UsLaw.Cfr.T36.«s1256.48», "a/2", some 2⟩], quote := "NARA may withhold from disclosure, in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.48», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.48», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.48», "b", some 3⟩, rules := [{ kind := .power, who := "Archivist of the United States", what := "may determine general restriction does not apply", quote := "Archivist of the United States may determine" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s1256_50 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1256.50»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.50», "", none⟩, rules := [{ kind := .duty, who := "NARA", what := "withholds records specifically exempted from disclosure by statute", refs := [⟨UsLaw.Usc.T5.«s552», "b/3", some 122⟩, ⟨UsLaw.Cfr.T36.«s1256.50», "a", some 0⟩, ⟨UsLaw.Cfr.T36.«s1256.50», "b", some 1⟩], quote := "NARA withholds records containing information that" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.50», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.50», "b", some 1⟩, rules := [] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s1256_52 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1256.52»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.52», "", none⟩, rules := [{ kind := .permission, who := "NARA", what := "may withhold privileged or confidential commercial or trade secret records", refs := [⟨UsLaw.Usc.T5.«s552», "b/4", some 127⟩, ⟨UsLaw.Cfr.T36.«s1256.52», "a", some 0⟩, ⟨UsLaw.Cfr.T36.«s1256.52», "b", some 1⟩, ⟨UsLaw.Cfr.T36.«s1250.82», "", none⟩], quote := "NARA may withhold records that contain trade" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.52», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.52», "b", some 1⟩, rules := [] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s1256_54 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1256.54»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.54», "a", some 0⟩, rules := [{ kind := .permission, who := "NARA", what := "may withhold inter-agency or intra-agency privileged records", refs := [⟨UsLaw.Usc.T5.«s552», "b/5", some 128⟩, ⟨UsLaw.Cfr.T36.«s1256.54», "a/1", some 1⟩, ⟨UsLaw.Cfr.T36.«s1256.54», "a/2", some 2⟩, ⟨UsLaw.Cfr.T36.«s1256.54», "a/3", some 3⟩], quote := "NARA may withhold information found in" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.54», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.54», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.54», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.54», "b", some 4⟩, rules := [{ kind := .power, who := "Archivist of the United States", what := "may determine general restriction does not apply", quote := "Archivist of the United States may determine" }] }],
+      { loc := ⟨UsLaw.Cfr.T36.«s902.55», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s902.55», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "record", what := "exempt from disclosure", refs := [⟨UsLaw.Cfr.T36.«s902.55», "a", some 0⟩], quote := "is within the statutory exemption" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s902.55», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "record", what := "exempt from disclosure", refs := [⟨UsLaw.Cfr.T36.«s902.55», "a", some 0⟩], quote := "is within the statutory exemption" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s902.55», "b", some 3⟩, rules := [{ kind := .purpose, who := "Corporation", what := "protect exchanges and prevent premature disclosure", quote := "This section has two distinct purposes." }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s902.55», "c", some 4⟩, rules := [{ kind := .duty, who := "Corporation", what := "disclose factual information", exc := ["inextricably intertwined with deliberative processes"], quote := "that information must be made available" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s1256_56 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1256.56»,
+noncomputable def c_s902_56 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s902.56»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.56», "a", some 0⟩, rules := [{ kind := .duty, who := "NARA", what := "will withhold records invading personal privacy", refs := [⟨UsLaw.Usc.T5.«s552», "b/6", some 129⟩, ⟨UsLaw.Cfr.T36.«s1256.56», "a/1", some 1⟩, ⟨UsLaw.Cfr.T36.«s1256.56», "a/2", some 2⟩], quote := "NARA will withhold records in personnel and" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.56», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.56», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.56», "b", some 3⟩, rules := [{ kind := .power, who := "Archivist of the United States", what := "may determine general restriction does not apply", refs := [⟨UsLaw.Cfr.T36.«s1256.56», "b/1", some 4⟩, ⟨UsLaw.Cfr.T36.«s1256.56», "b/2", some 5⟩], quote := "Archivist of the United States may determine" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.56», "b/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.56», "b/2", some 5⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T36.«s902.56», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s902.56», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "record", what := "exempt from disclosure", cond := ["disclosure would harm individual or invade privacy"], refs := [⟨UsLaw.Cfr.T36.«s902.56», "a", some 0⟩], quote := "is within the statutory exemption" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s902.56», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "record", what := "exempt from disclosure", cond := ["disclosure would harm individual or invade privacy"], refs := [⟨UsLaw.Cfr.T36.«s902.56», "a", some 0⟩], quote := "is within the statutory exemption" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s902.56», "a/3", some 3⟩, rules := [{ kind := .exemption, who := "record", what := "exempt from disclosure", cond := ["disclosure would harm individual or invade privacy"], refs := [⟨UsLaw.Cfr.T36.«s902.56», "a", some 0⟩], quote := "is within the statutory exemption" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s902.56», "b", some 4⟩, rules := [{ kind := .purpose, who := "Corporation", what := "balance privacy protection and public information", quote := "purpose of this section is" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s902_57 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s902.57»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s902.57», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s902.57», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "file", what := "exempt from disclosure", refs := [⟨UsLaw.Cfr.T36.«s902.57», "a", some 0⟩], quote := "within the statutory exemption" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s902.57», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "file", what := "exempt from disclosure", refs := [⟨UsLaw.Cfr.T36.«s902.57», "a", some 0⟩], quote := "within the statutory exemption" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s902.57», "a/3", some 3⟩, rules := [{ kind := .exemption, who := "file", what := "exempt from disclosure", refs := [⟨UsLaw.Cfr.T36.«s902.57», "a", some 0⟩], quote := "within the statutory exemption" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s902.57», "a/4", some 4⟩, rules := [{ kind := .exemption, who := "file", what := "exempt from disclosure", refs := [⟨UsLaw.Cfr.T36.«s902.57», "a", some 0⟩], quote := "within the statutory exemption" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s902.57», "a/5", some 5⟩, rules := [{ kind := .exemption, who := "file", what := "exempt from disclosure", refs := [⟨UsLaw.Cfr.T36.«s902.57», "a", some 0⟩], quote := "within the statutory exemption" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s902.57», "a/6", some 6⟩, rules := [{ kind := .exemption, who := "file", what := "exempt from disclosure", refs := [⟨UsLaw.Cfr.T36.«s902.57», "a", some 0⟩], quote := "within the statutory exemption" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s902.57», "b", some 7⟩, rules := [{ kind := .purpose, who := "Corporation", what := "protect law enforcement files from disclosure", quote := "purpose of this section is" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s902_58 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s902.58»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s902.58», "", none⟩, rules := [{ kind := .exemption, who := "material", what := "exempt from disclosure", quote := "is within the statutory exemption." }] }],
+    worded := [none] }
+
+noncomputable def c_s902_59 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s902.59»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s902.59», "", none⟩, rules := [{ kind := .exemption, who := "information", what := "exempt from disclosure", quote := "is within the statutory exemption." }] }],
+    worded := [none] }
+
+noncomputable def c_s902_60 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s902.60»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s902.60», "a", some 0⟩, rules := [{ kind := .duty, who := "Public Information Officer", what := "make initial record determination", when := "within 10 workdays of compliant request", refs := [⟨UsLaw.Cfr.T36.«s902.21», "", none⟩, ⟨UsLaw.Cfr.T36.«s902.62», "", none⟩], quote := "shall be made by the Public Information Offices" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s902.60», "b", some 1⟩, rules := [{ kind := .duty, who := "Administrative Officer", what := "immediately notify requester of disposition", quote := "Administrative Officer shall immediately notify" },
+        { kind := .duty, who := "Administrative Officer", what := "make record promptly available", cond := ["determination is to release record"], quote := "Administrative Officer shall make the record" },
+        { kind := .duty, who := "Public Information Officer", what := "immediately notify requester and provide information", cond := ["determination is to deny release"], refs := [⟨UsLaw.Cfr.T36.«s902.60», "b/1", some 2⟩, ⟨UsLaw.Cfr.T36.«s902.60», "b/2", some 3⟩, ⟨UsLaw.Cfr.T36.«s902.60», "b/3", some 4⟩], quote := "Public Information Officer shall immediately notify" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s902.60», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s902.60», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s902.60», "b/3", some 4⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s902_61 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s902.61»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s902.61», "", none⟩, rules := [{ kind := .duty, who := "Corporation", what := "decide appeal", when := "within twenty work days after receipt", refs := [⟨UsLaw.Cfr.T36.«s902.62», "", none⟩], quote := "will be made within twenty work days" }] }],
+    worded := [none] }
+
+noncomputable def c_s902_62 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s902.62»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s902.62», "a", some 0⟩, rules := [{ kind := .power, who := "Corporation", what := "extend time limits by written notice", when := "in unusual circumstances", amt := "up to 10 workdays", refs := [⟨UsLaw.Cfr.T36.«s902.60», "", none⟩, ⟨UsLaw.Cfr.T36.«s902.61», "", none⟩], quote := "time limits prescribed in §§ 902.60 and 902.61 may be extended" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s902.62», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s902.62», "b/1", some 2⟩, rules := [{ kind := .definition, who := "unusual circumstances", what := "need to search voluminous records in single request", refs := [⟨UsLaw.Cfr.T36.«s902.62», "b", some 1⟩], quote := "unusual circumstances means" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s902.62», "b/2", some 3⟩, rules := [{ kind := .definition, who := "unusual circumstances", what := "need to collect records from separate facilities", refs := [⟨UsLaw.Cfr.T36.«s902.62», "b", some 1⟩], quote := "unusual circumstances means" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s902.62», "b/3", some 4⟩, rules := [{ kind := .definition, who := "unusual circumstances", what := "need for consultation with another agency or components", refs := [⟨UsLaw.Cfr.T36.«s902.62», "b", some 1⟩], quote := "unusual circumstances means" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s902.62», "c", some 5⟩, rules := [{ kind := .effect, who := "requester", what := "has exhausted administrative remedies", cond := ["Corporation fails to comply with time limitations"], quote := "shall have exhausted his administrative remedies" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s1256_58 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1256.58»,
+noncomputable def c_s902_70 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s902.70»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.58», "a", some 0⟩, rules := [{ kind := .duty, who := "NARA", what := "will withhold law enforcement records unless conditions met", refs := [⟨UsLaw.Usc.T5.«s552», "b/7", some 130⟩, ⟨UsLaw.Cfr.T36.«s1256.58», "b", some 7⟩, ⟨UsLaw.Cfr.T36.«s1256.58», "a/1", some 1⟩, ⟨UsLaw.Cfr.T36.«s1256.58», "a/2", some 2⟩, ⟨UsLaw.Cfr.T36.«s1256.58», "a/3", some 3⟩, ⟨UsLaw.Cfr.T36.«s1256.58», "a/4", some 4⟩, ⟨UsLaw.Cfr.T36.«s1256.58», "a/5", some 5⟩, ⟨UsLaw.Cfr.T36.«s1256.58», "a/6", some 6⟩], quote := "NARA will withhold records compiled for law" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.58», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.58», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.58», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.58», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.58», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.58», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.58», "b", some 7⟩, rules := [{ kind := .power, who := "Archivist of the United States", what := "may determine general restriction does not apply", refs := [⟨UsLaw.Cfr.T36.«s1256.58», "b/1", some 8⟩, ⟨UsLaw.Cfr.T36.«s1256.58», "b/2", some 9⟩], quote := "Archivist of the United States may determine" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.58», "b/1", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.58», "b/2", some 9⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s1256_6 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1256.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.6», "", none⟩, rules := [{ kind := .procedure, who := "NARA", what := "handle defunct agency records per Subpart B", quote := "NARA handles access to archives and" }] }],
+      { loc := ⟨UsLaw.Cfr.T36.«s902.70», "", none⟩, rules := [{ kind := .duty, who := "Administrative Officer", what := "furnish written statement of denial reasons", when := "within time limitations of subpart G", quote := "he shall furnish a written statement" },
+        { kind := .right, who := "requester", what := "submit written appeal requesting reconsideration", cond := ["request for a record has been denied"], quote := "may submit a written appeal to the Corporation" }] }],
     worded := [none] }
 
-noncomputable def c_s1256_60 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1256.60»,
+noncomputable def c_s902_71 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s902.71»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.60», "a", some 0⟩, rules := [{ kind := .permission, who := "NARA", what := "may withhold records relating to financial institutions", refs := [⟨UsLaw.Usc.T5.«s552», "b/8", some 131⟩], quote := "NARA may withhold information in records contained" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.60», "b", some 1⟩, rules := [{ kind := .power, who := "Archivist of the United States", what := "may determine general restriction does not apply", quote := "Archivist of the United States may determine" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1256_62 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1256.62»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.62», "a", some 0⟩, rules := [{ kind := .permission, who := "NARA", what := "may withhold geological and geophysical information concerning wells", refs := [⟨UsLaw.Usc.T5.«s552», "b/9", some 132⟩], quote := "NARA may withhold information in records that" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.62», "b", some 1⟩, rules := [{ kind := .power, who := "Archivist of the United States", what := "may determine general restriction does not apply", quote := "Archivist of the United States may determine" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1256_70 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1256.70»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.70», "a", some 0⟩, rules := [{ kind := .effect, who := "classified information", what := "declassification and public access is governed by executive order", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "declassification of and public access to national" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.70», "b", some 1⟩, rules := [{ kind := .effect, who := "declassified documents", what := "public access may be restricted under other provisions", refs := [⟨UsLaw.Usc.T5.«s552», "b", some 118⟩, ⟨UsLaw.Cfr.T36.«s1256.30», "", none⟩, ⟨UsLaw.Cfr.T36.«s1256.32», "", none⟩, ⟨UsLaw.Cfr.T36.«s1256.34», "", none⟩, ⟨UsLaw.Cfr.T36.«s1256.36», "", none⟩, ⟨UsLaw.Usc.T44.«s2111», "", none⟩, ⟨UsLaw.Usc.T44.«s2201», "", none⟩], quote := "Public access to documents declassified in accordance" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1256_72 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1256.72»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.72», "a", some 0⟩, rules := [{ kind := .right, who := "requester", what := "may file FOIA request for Executive Branch records", refs := [⟨UsLaw.Cfr.T36.«s1256.74», "b", some 1⟩], quote := "You may file a FOIA request for" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.72», "b", some 1⟩, rules := [{ kind := .right, who := "requester", what := "may file mandatory review request for classified information", quote := "You may only file a mandatory review" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1256_74 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1256.74»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.74», "a", some 0⟩, rules := [{ kind := .procedure, who := "NARA", what := "processes FOIA requests for classified records under part 1250", quote := "NARA processes FOIA requests for access to" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.74», "b", some 1⟩, rules := [{ kind := .procedure, who := "NARA", what := "processes FOIA requests for Presidential records under part 1270", quote := "NARA processes requests for access to classified" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1256_76 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1256.76»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.76», "a", some 0⟩, rules := [{ kind := .right, who := "requester", what := "may request mandatory review of classified information", exc := ["reviewed within previous 2 years"], quote := "You may request mandatory review of classified" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.76», "b", some 1⟩, rules := [{ kind := .duty, who := "requester", what := "must address mandatory review request to appropriate staff", quote := "You must address your mandatory review request" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1256_78 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1256.78»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.78», "a", some 0⟩, rules := [{ kind := .other, who := "requester", what := "see part 1260 for mandatory review procedures", quote := "You may find our procedures for mandatory" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.78», "a/1", some 1⟩, rules := [{ kind := .duty, who := "NARA", what := "reviews and releases requested information", cond := ["agencies delegate declassification authority to Archivist"], quote := "NARA reviews for declassification and releases" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.78», "a/2", some 2⟩, rules := [{ kind := .duty, who := "NARA", what := "coordinates declassification review with original agency", cond := ["NARA lacks guidance from agencies"], quote := "we coordinate the declassification review with" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.78», "b", some 3⟩, rules := [{ kind := .duty, who := "NARA", what := "must notify requester that further action cannot proceed", cond := ["records not identifiable or volume interferes with equity"], quote := "we notify you that, unless you provide" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s1256_8 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1256.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.8», "", none⟩, rules := [{ kind := .procedure, who := "requester", what := "access Presidential records under part 1270", quote := "See 36 CFR part 1270" }] }],
+      { loc := ⟨UsLaw.Cfr.T36.«s902.71», "", none⟩, rules := [{ kind := .duty, who := "appellant", what := "include required information in appeal letter", refs := [⟨UsLaw.Cfr.T36.«s902.72», "", none⟩], quote := "shall contain a description of the record requested" },
+        { kind := .permission, who := "Corporation", what := "request additional details", cond := ["submitted information is insufficient"], quote := "Corporation may request additional details" }] }],
     worded := [none] }
 
-noncomputable def c_s1256_80 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1256.80»,
+noncomputable def c_s902_72 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s902.72»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.80», "a", some 0⟩, rules := [{ kind := .power, who := "NARA", what := "grant access to classified information to eligible persons", refs := [⟨UsLaw.Usc.T44.«s2205», "", none⟩], quote := "we may grant access to classified" },
-        { kind := .duty, who := "researcher or appointee", what := "contact NARA in advance", when := "at least 4 months before access", quote := "you must contact NARA in advance" },
-        { kind := .duty, who := "researcher or appointee", what := "qualify under special access provisions of 44 USC 2205", cond := ["seeking access to classified Presidential records"], refs := [⟨UsLaw.Usc.T44.«s2205», "", none⟩], quote := "you must first qualify under special" },
-        { kind := .duty, who := "NARA", what := "inform requester of agencies to apply to for permission", quote := "NARA informs you of the agencies" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.80», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.80», "b/1", some 2⟩, rules := [{ kind := .duty, who := "originating or responsible agency", what := "determine in writing that access is consistent with national security", quote := "Determines in writing that access is" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.80», "b/2", some 3⟩, rules := [{ kind := .duty, who := "originating or responsible agency", what := "take appropriate steps to protect classified information and safeguard it", quote := "Takes appropriate steps to protect classified" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.80», "c", some 4⟩, rules := [{ kind := .duty, who := "originating or responsible agency", what := "limit access granted to former appointees to specified items", quote := "The originating or responsible agency limits" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.80», "d", some 5⟩, rules := [{ kind := .power, who := "director", what := "issue instructions supplementing research room rules", quote := "a director may issue instructions supplementing" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s1256_90 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1256.90»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.90», "", none⟩, rules := [{ kind := .purpose, who := "subpart", what := "contain procedures governing public availability of certain transferred USIA records", refs := [⟨UsLaw.Usc.T22.«s1461», "b", some 1⟩], quote := "This subpart contains procedures governing the" }] }],
+      { loc := ⟨UsLaw.Cfr.T36.«s902.72», "", none⟩, rules := [{ kind := .duty, who := "appellant", what := "submit appeal in writing", when := "within thirty days of initial denial", refs := [⟨UsLaw.Cfr.T36.«s902.71», "", none⟩], quote := "An appeal must be submitted in writing" }] }],
     worded := [none] }
 
-noncomputable def c_s1256_92 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1256.92»,
+noncomputable def c_s902_73 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s902.73»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.92», "", none⟩, rules := [{ kind := .purpose, who := "subpart", what := "implement section 501 of US Information and Educational Exchange Act", refs := [⟨UsLaw.Usc.T22.«s1461», "", none⟩], quote := "This subpart implements section 501 of" }] }],
+      { loc := ⟨UsLaw.Cfr.T36.«s902.73», "", none⟩, rules := [{ kind := .duty, who := "appellant", what := "address appeal to Chairman of Board of Directors", quote := "An appeal shall be addressed to" }] }],
     worded := [none] }
 
-noncomputable def c_s1256_94 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1256.94»,
+noncomputable def c_s902_74 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s902.74»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.94», "", none⟩, rules := [{ kind := .definition, who := "Audiovisual records", what := "motion picture films, videotapes, sound recordings, and other foreign dissemination materials", quote := "“Audiovisual records” mean motion picture films" }] }],
-    worded := [none] }
-
-noncomputable def c_s1256_96 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1256.96»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.96», "", none⟩, rules := [{ kind := .effect, who := "USIA audiovisual records", what := "transfer governed by 44 USC 2107 and 36 CFR 1228", refs := [⟨UsLaw.Usc.T44.«s2107», "", none⟩], quote := "The provisions of 44 U.S.C. 2107" },
-        { kind := .duty, who := "Director of USIA", what := "transfer production or title files bearing on ownership of rights", when := "at time audiovisual records are transferred", quote := "the Director of USIA, in accordance" }] }],
-    worded := [none] }
-
-noncomputable def c_s1256_98 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1256.98»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.98», "", none⟩, rules := [{ kind := .duty, who := "NARA", what := "provide access to USIA audiovisual records after restriction period", quote := "NARA provides access to USIA audiovisual" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.98», "a", some 0⟩, rules := [{ kind := .prohibition, who := "anyone", what := "copying USIA audiovisual records prepared for dissemination abroad", when := "until at least 12 years after dissemination or preparation", quote := "No USIA audiovisual records in the" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1256.98», "b", some 1⟩, rules := [{ kind := .right, who := "person", what := "access USIA audiovisual records without copyright protection", cond := ["appropriate time has passed"], quote := "you may have access to USIA" },
-        { kind := .procedure, who := "NARA", what := "determine copyright status relying on records, files, evidence, or holders", refs := [⟨UsLaw.Cfr.T36.«s1256.100», "b", some 1⟩], quote := "To determine whether materials have copyright" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s1258_10 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1258.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.10», "a", some 0⟩, rules := [{ kind := .duty, who := "custodial units", what := "prepare justification proposal for proposed service and send through channels", refs := [⟨UsLaw.Cfr.T36.«s1258.10», "a/1", some 1⟩, ⟨UsLaw.Cfr.T36.«s1258.10», "a/2", some 2⟩, ⟨UsLaw.Cfr.T36.«s1258.10», "a/3", some 3⟩, ⟨UsLaw.Cfr.T36.«s1258.10», "a/4", some 4⟩, ⟨UsLaw.Cfr.T36.«s1258.10», "a/5", some 5⟩, ⟨UsLaw.Cfr.T36.«s1258.10», "a/6", some 6⟩], quote := "Custodial units prepare a justification proposal" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.10», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.10», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.10», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.10», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.10», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.10», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.10», "b", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.10», "b/1", some 8⟩, rules := [{ kind := .duty, who := "NATF staff", what := "assess potential customer base for proposed products and services", quote := "Assesses the potential customer base for" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.10», "b/2", some 9⟩, rules := [{ kind := .duty, who := "NATF", what := "notify proposing office that service is not approved and why", cond := ["potential demand does not warrant establishing fees"], quote := "NATF notifies the proposing office that" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.10», "b/3", some 10⟩, rules := [{ kind := .duty, who := "NATF", what := "prepare cost analysis and develop recommended fee", cond := ["potential demand warrants"], refs := [⟨UsLaw.Cfr.T36.«s1258.6», "", none⟩], quote := "NATF prepares a cost analysis following" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.10», "c/1", some 12⟩, rules := [{ kind := .duty, who := "NARA", what := "notify public of new records reproduction services online and through media", quote := "The public will be notified of" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.10», "c/2", some 13⟩, rules := [{ kind := .effect, who := "new records reproduction services fees", what := "have initial trial period of one year", amt := "1 year", quote := "New records reproduction services fees have" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.10», "c/3", some 14⟩, rules := [{ kind := .duty, who := "NATF", what := "assess validity of fees and make determination prior to trial expiration", when := "prior to expiration of trial period", refs := [⟨UsLaw.Cfr.T36.«s1258.10», "c/3/i", some 15⟩, ⟨UsLaw.Cfr.T36.«s1258.10», "c/3/ii", some 16⟩, ⟨UsLaw.Cfr.T36.«s1258.10», "c/3/iii", some 17⟩], quote := "Prior to the expiration of a" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.10», "c/3/i", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.10», "c/3/ii", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.10», "c/3/iii", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.10», "d", some 18⟩, rules := [{ kind := .duty, who := "NARA", what := "notify public of NATF determination and business case", quote := "The public will be notified of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s1258_12 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1258.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.12», "", none⟩, rules := [{ kind := .power, who := "Secretary of the NATF", what := "provide records reproductions or certifications without charge", refs := [⟨UsLaw.Cfr.T36.«s1258.12», "a", some 0⟩, ⟨UsLaw.Cfr.T36.«s1258.12», "b", some 1⟩, ⟨UsLaw.Cfr.T36.«s1258.12», "c", some 2⟩, ⟨UsLaw.Cfr.T36.«s1258.12», "d", some 3⟩, ⟨UsLaw.Cfr.T36.«s1258.12», "e", some 4⟩, ⟨UsLaw.Cfr.T36.«s1258.12», "f", some 5⟩], quote := "At the discretion of the Secretary" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.12», "a", some 0⟩, rules := [{ kind := .power, who := "appropriate director", what := "charge fee to Federal Government element if reimbursement necessary", quote := "a fee may be charged if" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.12», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.12», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.12», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.12», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.12», "f", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.12», "f/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.12», "f/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.12», "f/3", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.12», "f/4", some 9⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s1258_16 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1258.16»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.16», "", none⟩, rules := [{ kind := .duty, who := "NARA", what := "notify customer and request approval if reproduction is of questionable legibility", quote := "NARA will notify customers and ask" },
-        { kind := .prohibition, who := "NARA", what := "issuing refund if product is true representation of original", quote := "we will not issue a refund" },
-        { kind := .procedure, who := "customer", what := "contact NARA within 30 days of delivery date regarding errors", when := "within 30 days of delivery date", quote := "please contact us within 30 days" },
-        { kind := .duty, who := "NARA", what := "correct error and resend documents after verifying issue", quote := "we will correct the error and" },
-        { kind := .right, who := "customer", what := "receive refund if error cannot be corrected", quote := "If we cannot correct the error," }] }],
-    worded := [none] }
-
-noncomputable def c_s1258_18 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1258.18»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.18», "a", some 0⟩, rules := [{ kind := .other, who := "NARA", what := "schedule, payment methods, and ordering portal located at website", quote := "NARA's fee schedule, methods of" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.18», "b", some 1⟩, rules := [{ kind := .effect, who := "fee schedules", what := "Presidential library fees may differ because of regional cost variations", quote := "Fee schedules for reproductions made from" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.18», "c", some 2⟩, rules := [{ kind := .power, who := "NARA", what := "restrict customers to non-electrostatic duplication to preserve fragile records", quote := "NARA may restrict customers to photographic" }] }],
+      { loc := ⟨UsLaw.Cfr.T36.«s902.74», "a", some 0⟩, rules := [{ kind := .power, who := "Chairman", what := "act on appeal seeking disclosure reversal", quote := "Chairman shall have sole authority to act" },
+        { kind := .duty, who := "Chairman", what := "review appeal and provide written notice", refs := [⟨UsLaw.Cfr.T36.«s902.74», "b", some 1⟩], quote := "He shall review each appeal and provide" },
+        { kind := .effect, who := "Chairman", what := "decision is administratively final", quote := "decision of the Chairman as to the availability" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s902.74», "b", some 1⟩, rules := [{ kind := .duty, who := "Chairman", what := "provide reasons and judicial review notice", cond := ["decision sustains refusal to disclose"], refs := [⟨UsLaw.Usc.T5.«s552», "a/4/B", some 47⟩], quote := "notice of decision shall set forth" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s902.74», "c", some 2⟩, rules := [{ kind := .duty, who := "Chairman", what := "decide appeal", when := "within 20 workdays after receipt", refs := [⟨UsLaw.Cfr.T36.«s902.61», "", none⟩, ⟨UsLaw.Cfr.T36.«s902.62», "", none⟩], quote := "final decision on appeal shall be made" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s1258_2 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1258.2»,
+noncomputable def c_s902_80 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s902.80»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.2», "", none⟩, rules := [{ kind := .definition, who := "Accession", what := "method of acquiring archival records or donated materials from Governmental bodies", quote := "Accession means the method of acquiring" },
-        { kind := .definition, who := "Archival records", what := "records accessioned into NARA custody, donated materials, and retained custody materials", quote := "Archival records means records that have" },
-        { kind := .definition, who := "Certification", what := "affixing a seal certifying copies are a valid reproduction", quote := "Certification means affixing a seal to" },
-        { kind := .definition, who := "Cost", what := "total amount of money spent by NATF for providing services", quote := "Cost means the total amount of" },
-        { kind := .definition, who := "Custodial units", what := "Federal Records Centers, NPRC, nationwide archival operations, and Presidential Libraries", quote := "Custodial units mean NARA's Federal" },
-        { kind := .definition, who := "Fee", what := "price researchers pay for reproductions of records", quote := "Fee means the price researchers pay" },
-        { kind := .definition, who := "Records center records", what := "Federal records in NARA records centers but in creating agency custody", quote := "Records center records means Federal records" }] }],
+      { loc := ⟨UsLaw.Cfr.T36.«s902.80», "a", some 0⟩, rules := [{ kind := .purpose, who := "Corporation", what := "prescribe fees for FOIA services", quote := "This subpart prescribes fees for services performed" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s902.80», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Corporation", what := "charge fee for resolving legal or policy issues", quote := "fee shall not be charged for time spent" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s902_81 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s902.81»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s902.81», "", none⟩, rules := [{ kind := .permission, who := "payer", what := "pay fees in cash, check, draft, or money order", quote := "fees prescribed in this part may be paid" }] }],
     worded := [none] }
 
-noncomputable def c_s1258_4 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1258.4»,
+noncomputable def c_s902_82 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s902.82»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.4», "a", some 0⟩, rules := [{ kind := .effect, who := "NATF", what := "permitted under 44 USC 2116(c) to recover all reproduction costs", refs := [⟨UsLaw.Usc.T44.«s2116», "c", some 2⟩], quote := "44 U.S.C. 2116(c) allows the" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.4», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.4», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.4», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "reproduction equipment operators", what := "using automatic document feeders for duplication of paper materials", refs := [⟨UsLaw.Cfr.T36.«s1258.4», "a/1", some 1⟩], quote := "automatic document feeders cannot be used" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.4», "b", some 4⟩, rules := [{ kind := .effect, who := "NATF costs", what := "include at minimum salaries, travel, rent, printing, services, payments, supplies, depreciation, upgrades", quote := "The NATF costs, at a minimum" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.4», "b/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.4», "b/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.4», "b/3", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.4», "b/4", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.4», "b/5", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.4», "b/6", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.4», "b/7", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.4», "b/8", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.4», "b/9", some 13⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+      { loc := ⟨UsLaw.Cfr.T36.«s902.82», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s902.82», "a/1", some 1⟩, rules := [{ kind := .definition, who := "commercial use request", what := "request furthering commercial, trade, or profit interests", refs := [⟨UsLaw.Cfr.T36.«s902.82», "a", some 0⟩], quote := "commercial use request is a request" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s902.82», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Direct costs", what := "actual expenditures incurred in searching, duplicating, and reviewing", refs := [⟨UsLaw.Cfr.T36.«s902.82», "a", some 0⟩], quote := "Direct costs means those expenditures" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s902.82», "a/3", some 3⟩, rules := [{ kind := .definition, who := "Duplication", what := "process of making copy necessary to respond", refs := [⟨UsLaw.Cfr.T36.«s902.82», "a", some 0⟩], quote := "Duplication means the process of making" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s902.82», "a/4", some 4⟩, rules := [{ kind := .definition, who := "Educational institution", what := "school or higher education institution operating research program", refs := [⟨UsLaw.Cfr.T36.«s902.82», "a", some 0⟩], quote := "Educational institution means a preschool" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s902.82», "a/5", some 5⟩, rules := [{ kind := .definition, who := "Non-commercial scientific institution", what := "non-commercial institution operated solely for scientific research", refs := [⟨UsLaw.Cfr.T36.«s902.82», "a", some 0⟩, ⟨UsLaw.Cfr.T36.«s902.82», "a/1", some 1⟩], quote := "Non-commercial scientific institution means an institution" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s902.82», "a/6", some 6⟩, rules := [{ kind := .definition, who := "Representative of the new media", what := "person actively gathering news for publishing entity", refs := [⟨UsLaw.Cfr.T36.«s902.82», "a", some 0⟩], quote := "Representative of the new media means" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s902.82», "a/7", some 7⟩, rules := [{ kind := .definition, who := "Review", what := "examining commercial use records to determine withholding", refs := [⟨UsLaw.Cfr.T36.«s902.82», "a", some 0⟩, ⟨UsLaw.Cfr.T36.«s902.82», "a/1", some 1⟩], quote := "Review means the process of examining" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s902.82», "a/8", some 8⟩, rules := [{ kind := .definition, who := "Search", what := "time spent looking for responsive material", refs := [⟨UsLaw.Cfr.T36.«s902.82», "a", some 0⟩, ⟨UsLaw.Cfr.T36.«s902.82», "a/7", some 7⟩], quote := "Search includes all time spent looking" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s902.82», "b", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s902.82», "b/1", some 10⟩, rules := [{ kind := .effect, who := "Corporation", what := "charge fee for duplication of records", amt := "$0.25 per page", quote := "duplication of records: $0.25 per page." },
+        { kind := .duty, who := "Corporation", what := "notify requester when charges exceed $25.00", exc := ["requester indicated willingness in advance"], amt := "$25.00", quote := "it will notify the requester of the estimated" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s902.82», "b/2/i", some 12⟩, rules := [{ kind := .effect, who := "Corporation", what := "clerical search fee", amt := "$7.00 per hour", quote := "Searches for records by clerical personnel: $7.00" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s902.82», "b/2/ii", some 13⟩, rules := [{ kind := .effect, who := "Corporation", what := "professional search and review fee", amt := "$11.50 per hour", quote := "Search for and review of records by professional and supervisory personnel: $11.50" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s902.82», "b/2/iii", some 14⟩, rules := [{ kind := .duty, who := "Corporation", what := "provide first 100 pages and 2 hours free", exc := ["request seeks records for commercial use"], amt := "100 pages, 2 hours", quote := "Corporation will provide the first 100 pages" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s902.82», "b/3", some 15⟩, rules := [{ kind := .effect, who := "Corporation", what := "architectural drawing and map duplication fee", amt := "$10.00 per copy", quote := "drawings, maps, and similar materials: (per copy) $10.00." }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s902.82», "b/4", some 16⟩, rules := [{ kind := .effect, who := "Corporation", what := "slide reproduction fee", amt := "$1.00 per copy", quote := "Reproduction of 35 mm slides: (per copy) $1.00." }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s902.82», "b/5", some 17⟩, rules := [{ kind := .effect, who := "Corporation", what := "black and white photo reproduction fee", amt := "$10.00 per copy", quote := "enlarged, black and white photographs: (per copy) $10.00." }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s902.82», "b/6", some 18⟩, rules := [{ kind := .effect, who := "Corporation", what := "color photograph reproduction fee", amt := "$17.00 per copy", quote := "enlarged color photographs: (per copy) $17.00." }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s902.82», "b/7", some 19⟩, rules := [{ kind := .effect, who := "Corporation", what := "certification and validation fee", amt := "$1.75 per certification", quote := "Certification and validation fee: $1.75" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s902.82», "b/8", some 20⟩, rules := [{ kind := .duty, who := "Corporation", what := "assess full direct costs for commercial use", refs := [⟨UsLaw.Cfr.T36.«s902.82», "b", some 9⟩], quote := "will assess charges to recover the full" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s902.82», "b/8/ii", some 22⟩, rules := [{ kind := .duty, who := "Corporation", what := "charge educational requesters reproduction cost excluding 100 pages", amt := "first 100 pages excluded", quote := "Corporation shall provide copies of records to requesters in this category" },
+        { kind := .duty, who := "Corporation", what := "charge news media requesters reproduction cost excluding 100 pages", amt := "first 100 pages excluded", refs := [⟨UsLaw.Cfr.T36.«s902.82», "a/6", some 6⟩], quote := "Corporation shall provide documents to requesters in this category" },
+        { kind := .duty, who := "Corporation", what := "charge other requesters direct search and reproduction costs", amt := "first 100 pages and 2 hours free", quote := "charge requesters who do not fit" },
+        { kind := .power, who := "Corporation", what := "assess interest on unpaid fees", when := "beginning 31st day after billing date", refs := [⟨UsLaw.Usc.T31.«s3717», "", none⟩], quote := "interest on such fees may be assessed" },
+        { kind := .duty, who := "Corporation", what := "charge search costs for unsuccessful searches", exc := ["paragraph (b)(8)(iv) applies"], refs := [⟨UsLaw.Cfr.T36.«s902.82», "b/8/ii", some 22⟩], quote := "searching for a requested record shall be charged even" },
+        { kind := .prohibition, who := "requester", what := "file multiple requests solely to avoid fees", quote := "requester must not file multiple requests" },
+        { kind := .power, who := "Corporation", what := "aggregate multiple requests", cond := ["requester attempts to evade fees"], quote := "Corporation may aggregate any such requests" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s902.82», "b/12/i", some 29⟩, rules := [{ kind := .power, who := "Corporation", what := "require advance payment", cond := ["estimated charges likely exceed $250"], amt := "$250", quote := "charges that a requester may be required to pay are likely to exceed $250" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s902.82», "b/12/ii", some 30⟩, rules := [{ kind := .power, who := "Corporation", what := "require advance payment and full payment of overdue fees", cond := ["requester previously failed to pay timely"], when := "within 30 days of billing", quote := "requester may be required to pay" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s902.82», "b/12/iii", some 31⟩, rules := [{ kind := .effect, who := "Corporation", what := "time limits toll until advance payment received", refs := [⟨UsLaw.Cfr.T36.«s902.60», "", none⟩, ⟨UsLaw.Cfr.T36.«s902.61», "", none⟩, ⟨UsLaw.Cfr.T36.«s902.62», "", none⟩, ⟨UsLaw.Cfr.T36.«s902.82», "b/12/i", some 29⟩, ⟨UsLaw.Cfr.T36.«s902.82», "b/12/ii", some 30⟩], quote := "time limits set forth in §§ 902.60, 902.61, and 902.62 of this part will begin to run only after" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s902.82», "b/12/iv", some 32⟩, rules := [{ kind := .power, who := "Corporation", what := "utilize debt collection remedies", cond := ["nonpayment of billed charges"], quote := "Debt Collection Act of 1982 (Pub. L. 97-365)" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 22, some 29, some 30, some 31, some 32] }
 
-noncomputable def c_s1258_6 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1258.6»,
+noncomputable def c_s902_83 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s902.83»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.6», "", none⟩, rules := [{ kind := .procedure, who := "NARA", what := "calculate fees for individual products using specified factors", refs := [⟨UsLaw.Cfr.T36.«s1258.6», "a", some 0⟩, ⟨UsLaw.Cfr.T36.«s1258.6», "b", some 1⟩, ⟨UsLaw.Cfr.T36.«s1258.6», "c", some 2⟩, ⟨UsLaw.Cfr.T36.«s1258.6», "d", some 3⟩, ⟨UsLaw.Cfr.T36.«s1258.6», "e", some 4⟩, ⟨UsLaw.Cfr.T36.«s1258.6», "f", some 5⟩, ⟨UsLaw.Cfr.T36.«s1258.6», "g", some 6⟩, ⟨UsLaw.Cfr.T36.«s1258.6», "h", some 7⟩], quote := "NARA calculates the fees for individual" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.6», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.6», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.6», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.6», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.6», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.6», "f", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.6», "g", some 6⟩, rules := [{ kind := .effect, who := "product fee", what := "{[(Percent of Revenue * NATF Overhead Costs) + Reimbursement + Additional Costs]/Projected Sales Volume}", quote := "The product fee is calculated by" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.6», "h", some 7⟩, rules := [{ kind := .duty, who := "NATF", what := "review calculated suggested new fees to establish final fees", quote := "NATF reviews them to establish the" },
-        { kind := .power, who := "NATF", what := "adjust fees across product lines for total cost recovery", quote := "Fees may be adjusted across product" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+      { loc := ⟨UsLaw.Cfr.T36.«s902.83», "", none⟩, rules := [{ kind := .duty, who := "Corporation", what := "waive or reduce fees", cond := ["disclosure is in public interest or collection costs exceed fee"], refs := [⟨UsLaw.Cfr.T36.«s902.83», "a", some 0⟩, ⟨UsLaw.Cfr.T36.«s902.83», "b", some 1⟩], quote := "Fees otherwise chargeable in connection with a request for disclosure of a record shall be waived or reduced" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s902.83», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s902.83», "b", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
 
-noncomputable def c_s1258_8 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1258.8»,
+noncomputable def c_s903_1 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s903.1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.8», "a", some 0⟩, rules := [{ kind := .duty, who := "NATF", what := "conduct periodic reviews of fees to ensure cost recovery", quote := "The NATF conducts periodic reviews of" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.8», "b", some 1⟩, rules := [{ kind := .power, who := "NATF", what := "adjust existing reproduction fees annually based on specified factors", refs := [⟨UsLaw.Cfr.T36.«s1258.8», "b/1", some 2⟩, ⟨UsLaw.Cfr.T36.«s1258.8», "b/2", some 3⟩, ⟨UsLaw.Cfr.T36.«s1258.8», "b/3", some 4⟩, ⟨UsLaw.Cfr.T36.«s1258.8», "b/4", some 5⟩, ⟨UsLaw.Cfr.T36.«s1258.8», "b/5", some 6⟩, ⟨UsLaw.Cfr.T36.«s1258.8», "b/6", some 7⟩, ⟨UsLaw.Cfr.T36.«s1258.6», "", none⟩], quote := "Existing records reproduction fees may be" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.8», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.8», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.8», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.8», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.8», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.8», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1258.8», "d", some 8⟩, rules := [{ kind := .duty, who := "NARA", what := "place notice on website annually announcing adjusted fees", quote := "NARA will place a notice on" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+      { loc := ⟨UsLaw.Cfr.T36.«s903.1», "", none⟩, rules := [{ kind := .purpose, who := "Corporation", what := "implement Privacy Act of 1974", refs := [⟨UsLaw.Usc.T5.«s552a», "", none⟩, ⟨UsLaw.Cfr.T36.«s903.1», "a", some 0⟩, ⟨UsLaw.Cfr.T36.«s903.1», "b", some 1⟩, ⟨UsLaw.Cfr.T36.«s903.1», "c", some 2⟩, ⟨UsLaw.Cfr.T36.«s903.1», "d", some 3⟩], quote := "purpose of this part is to enable" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s903.1», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s903.1», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s903.1», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s903.1», "d", some 3⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s1260_1 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1260.1»,
+noncomputable def c_s903_10 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s903.10»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1260.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "NARA", what := "define responsibilities for declassification of classified information", quote := "defines the responsibilities of NARA" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1260.1», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1260.1», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1260.1», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1260.1», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1260.1», "b", some 5⟩, rules := [{ kind := .other, who := "researcher", what := "find regulations on requesting access in 36 CFR 1256", quote := "Regulations for researchers who wish" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1260.1», "c", some 6⟩, rules := [{ kind := .other, who := "user", what := "reference table provides sections of Order and Implementing Directive", quote := "provides references between the sections" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+      { loc := ⟨UsLaw.Cfr.T36.«s903.10», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Corporation", what := "disclose record contained in system of records", exc := ["written consent or exceptions apply"], refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩, ⟨UsLaw.Usc.T5.«s552a», "b/3", some 35⟩, ⟨UsLaw.Usc.T5.«s552a», "b/11", some 43⟩, ⟨UsLaw.Cfr.T36.«s903.10», "a/1", some 1⟩, ⟨UsLaw.Cfr.T36.«s903.10», "a/2", some 2⟩, ⟨UsLaw.Cfr.T36.«s903.10», "a/3", some 3⟩, ⟨UsLaw.Cfr.T36.«s903.10», "a/4", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s903.10», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s903.10», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s903.10», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s903.10», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s903.10», "b", some 5⟩, rules := [{ kind := .duty, who := "Privacy Protection Officer", what := "keep disclosure accounting and make it available to individual", exc := ["disclosures made pursuant to 5 U.S.C. 552a(b)(7)"], refs := [⟨UsLaw.Usc.T5.«s552a», "c", some 46⟩, ⟨UsLaw.Usc.T5.«s552a», "b/7", some 39⟩, ⟨UsLaw.Cfr.T36.«s903.10», "a/4", some 4⟩, ⟨UsLaw.Cfr.T36.«s903.3», "a", some 0⟩, ⟨UsLaw.Cfr.T36.«s903.3», "b", some 1⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s1260_2 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1260.2»,
+noncomputable def c_s903_11 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s903.11»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1260.2», "", none⟩, rules := [{ kind := .definition, who := "Classified national security information", what := "information determined under EO 13526 to require protection", quote := "means information that has been determined" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1260.2», "1", some 0⟩, rules := [{ kind := .definition, who := "Equity", what := "information originally classified or controlled by agency", quote := "Originally classified by or under the control" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1260.2», "2", some 1⟩, rules := [{ kind := .definition, who := "Equity", what := "information in possession upon transfer of function", quote := "In the possession of the receiving agency" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1260.2», "3", some 2⟩, rules := [{ kind := .definition, who := "Equity", what := "information possessed by successor to defunct agency", quote := "In the possession of a successor agency" }] }],
-    worded := [none, some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T36.«s903.11», "a", some 0⟩, rules := [{ kind := .effect, who := "Corporation", what := "record disclosure to Department of Justice constitutes routine use", cond := ["relevant to litigation involving Corporation, employees, or United States"], refs := [⟨UsLaw.Cfr.T36.«s903.11», "a/1", some 1⟩, ⟨UsLaw.Cfr.T36.«s903.11», "a/2", some 2⟩, ⟨UsLaw.Cfr.T36.«s903.11», "a/3", some 3⟩, ⟨UsLaw.Cfr.T36.«s903.11», "a/4", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s903.11», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s903.11», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s903.11», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s903.11», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s903.11», "b", some 5⟩, rules := [{ kind := .effect, who := "Corporation", what := "record disclosure in court or adjudicative proceeding constitutes routine use", cond := ["relevant to litigation involving Corporation, employees, or United States"], refs := [⟨UsLaw.Cfr.T36.«s903.11», "b/1", some 6⟩, ⟨UsLaw.Cfr.T36.«s903.11», "b/2", some 7⟩, ⟨UsLaw.Cfr.T36.«s903.11», "b/3", some 8⟩, ⟨UsLaw.Cfr.T36.«s903.11», "b/4", some 9⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s903.11», "b/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s903.11», "b/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s903.11», "b/3", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s903.11», "b/4", some 9⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
 
-noncomputable def c_s1260_20 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1260.20»,
+noncomputable def c_s903_12 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s903.12»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1260.20», "a", some 0⟩, rules := [{ kind := .duty, who := "originating agency", what := "declassify its information and identify equity holders", quote := "originating agency is responsible for declassification" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1260.20», "b", some 1⟩, rules := [{ kind := .permission, who := "agency", what := "delegate declassification authority to NARA", quote := "An agency may delegate declassification authority" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1260.20», "c", some 2⟩, rules := [{ kind := .duty, who := "agency", what := "review records to identify other agencies' equities", exc := ["agency delegates declassification authority to NARA"], when := "before eligibility for automatic declassification", quote := "agency is responsible for reviewing the records" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1260.20», "d", some 3⟩, rules := [{ kind := .duty, who := "NARA", what := "declassify records of defunct agencies without successor", quote := "NARA is responsible for the declassification" }] }],
+      { loc := ⟨UsLaw.Cfr.T36.«s903.12», "a", some 0⟩, rules := [{ kind := .right, who := "individual", what := "receive search, review, and necessary access copies without charge", refs := [⟨UsLaw.Cfr.T36.«s903.12», "a/1", some 1⟩, ⟨UsLaw.Cfr.T36.«s903.12», "a/2", some 2⟩, ⟨UsLaw.Cfr.T36.«s903.12», "a/3", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s903.12», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s903.12», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s903.12», "a/3", some 3⟩, rules := [{ kind := .permission, who := "Privacy Protection Officer", what := "provide additional copies without charge in Government's interest", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s903.12», "b", some 4⟩, rules := [{ kind := .duty, who := "Corporation", what := "charge 10¢ per page for duplication and require 50% deposit if over $25", exc := ["fee exempt under paragraph (a) or waived"], amt := "$0.10 per page, 50% deposit", refs := [⟨UsLaw.Cfr.T36.«s903.12», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s903.12», "c", some 5⟩, rules := [{ kind := .duty, who := "requester", what := "pay fees in full prior to delivery by cash, check, draft, or money order", quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s903_13 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s903.13»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s903.13», "", none⟩, rules := [{ kind := .penalty, who := "person", what := "misdemeanor with maximum fine of $5,000 for obtaining record under false pretenses", amt := "$5000 maximum fine", refs := [⟨UsLaw.Usc.T5.«s552a», "i", some 112⟩], quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s903_2 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s903.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s903.2», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s903.2», "a", some 0⟩, rules := [{ kind := .definition, who := "Agency", what := "agency as defined in 5 U.S.C. 552(e)", refs := [⟨UsLaw.Usc.T5.«s552», "e", some 140⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s903.2», "b", some 1⟩, rules := [{ kind := .definition, who := "Corporation", what := "Pennsylvania Avenue Development Corporation", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s903.2», "c", some 2⟩, rules := [{ kind := .definition, who := "Workday", what := "day excluding a Saturday, Sunday or legal holiday", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s903.2», "d", some 3⟩, rules := [{ kind := .definition, who := "Individual", what := "citizen of United States or permanent resident alien", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s903.2», "e", some 4⟩, rules := [{ kind := .definition, who := "Maintain", what := "maintain, collect, use, or disseminate", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s903.2», "f", some 5⟩, rules := [{ kind := .definition, who := "Record", what := "grouping of information about an individual maintained by agency", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s903.2», "g", some 6⟩, rules := [{ kind := .definition, who := "system of records", what := "records under agency control retrieved by individual identifier", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s903.2», "h", some 7⟩, rules := [{ kind := .definition, who := "statistical record", what := "record maintained for statistical research or reporting purposes only", exc := ["permitted by 13 U.S.C. 8"], refs := [⟨UsLaw.Usc.T13.«s8», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s903.2», "h/i", some 8⟩, rules := [{ kind := .definition, who := "routine use", what := "record disclosure compatible with purpose of collection", quote := "" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s903_3 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s903.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s903.3», "a", some 0⟩, rules := [{ kind := .right, who := "individual", what := "be informed of Corporation records systems pertaining to individual", cond := ["request reasonably identifies appropriate systems of records"], refs := [⟨UsLaw.Usc.T5.«s552a», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s903.3», "b", some 1⟩, rules := [{ kind := .procedure, who := "individual", what := "make records notification request under specified procedures and identification requirements", refs := [⟨UsLaw.Cfr.T36.«s903.3», "a", some 0⟩], quote := "" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s903_4 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s903.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s903.4», "a", some 0⟩, rules := [{ kind := .right, who := "individual", what := "access, review, and copy own record in Corporation system", exc := ["otherwise provided by law or regulation"], refs := [⟨UsLaw.Cfr.T36.«s903.3», "a", some 0⟩, ⟨UsLaw.Cfr.T36.«s903.3», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s903.4», "b", some 1⟩, rules := [{ kind := .procedure, who := "individual", what := "direct access request with specified identifying information to Privacy Officer", refs := [⟨UsLaw.Cfr.T36.«s903.4», "a", some 0⟩, ⟨UsLaw.Cfr.T36.«s903.3», "a", some 0⟩, ⟨UsLaw.Cfr.T36.«s903.3», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s903.4», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s903.4», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s903.4», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s903.4», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s903.4», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s903.4», "c", some 7⟩, rules := [{ kind := .duty, who := "Corporation", what := "return insufficient requests promptly or inform in-person requesters of deficiencies", quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s903_5 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s903.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s903.5», "a", some 0⟩, rules := [{ kind := .duty, who := "Privacy Protection Officer", what := "determine record access availability and notify requester", when := "within 10 days of request receipt", refs := [⟨UsLaw.Cfr.T36.«s903.4», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s903.5», "b", some 1⟩, rules := [{ kind := .procedure, who := "Corporation", what := "provide access details and grant access within 30 days", when := "within 30 days of request receipt", refs := [⟨UsLaw.Cfr.T36.«s903.11», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s903.5», "c", some 2⟩, rules := [{ kind := .duty, who := "Corporation", what := "state denial reasons and appeal rights in denial notices", refs := [⟨UsLaw.Cfr.T36.«s903.6», "", none⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s903_6 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s903.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s903.6», "a", some 0⟩, rules := [{ kind := .right, who := "individual", what := "appeal initial denial of record access in writing", refs := [⟨UsLaw.Cfr.T36.«s903.5», "c", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s903.6», "b", some 1⟩, rules := [{ kind := .duty, who := "Executive Director", what := "complete appeal review and either grant or deny appeal", when := "not later than 30 days after receipt", refs := [⟨UsLaw.Usc.T5.«s552a», "g", some 95⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s903.6», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s903.6», "b/2", some 3⟩, rules := [] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s1260_4 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1260.4»,
+noncomputable def c_s903_7 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s903.7»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1260.4», "", none⟩, rules := [{ kind := .other, who := "NARA holdings", what := "covers records legally transferred to NARA", refs := [⟨UsLaw.Usc.T44.«s2107», "", none⟩, ⟨UsLaw.Usc.T44.«s2111», "", none⟩], quote := "NARA holdings covered by this part" }] }],
+      { loc := ⟨UsLaw.Cfr.T36.«s903.7», "a", some 0⟩, rules := [{ kind := .right, who := "individual", what := "request written amendment of inaccurate, irrelevant, untimely, or incomplete record", refs := [⟨UsLaw.Cfr.T36.«s903.3», "a", some 0⟩, ⟨UsLaw.Cfr.T36.«s903.3», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s903.7», "b", some 1⟩, rules := [{ kind := .duty, who := "Privacy Protection Officer", what := "acknowledge amendment request in writing", exc := ["request reviewed and resolved within 10 days"], when := "not later than 10 days after receipt", refs := [⟨UsLaw.Cfr.T36.«s903.7», "a", some 0⟩], quote := "" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s903_8 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s903.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s903.8», "a", some 0⟩, rules := [{ kind := .duty, who := "Privacy Protection Officer", what := "promptly review record and either amend or inform of refusal", refs := [⟨UsLaw.Usc.T5.«s552a», "e/5", some 81⟩, ⟨UsLaw.Usc.T5.«s552a», "e/1", some 64⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s903.8», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s903.8», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s903.8», "b", some 3⟩, rules := [{ kind := .duty, who := "Corporation", what := "act on amendment request within 30 days or advise delay", when := "within 30 days of receipt", refs := [⟨UsLaw.Cfr.T36.«s903.8», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s903.8», "c", some 4⟩, rules := [{ kind := .duty, who := "Corporation", what := "advise individual, amend record, and notify prior recipients", cond := ["Corporation agrees with amendment request"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s903.8», "d", some 5⟩, rules := [{ kind := .duty, who := "Corporation", what := "notify individual of adverse determination, reasons, and appeal procedures", cond := ["Corporation disagrees with amendment request"], refs := [⟨UsLaw.Cfr.T36.«s903.8», "d/1", some 6⟩, ⟨UsLaw.Cfr.T36.«s903.8», "d/2", some 7⟩, ⟨UsLaw.Cfr.T36.«s903.8», "d/3", some 8⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s903.8», "d/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s903.8», "d/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s903.8», "d/3", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s903.8», "e", some 9⟩, rules := [{ kind := .duty, who := "Corporation", what := "promptly amend record and notify prior recipients", cond := ["apprised by another agency of corrections or amendments"], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s903_9 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s903.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s903.9», "a", some 0⟩, rules := [{ kind := .right, who := "individual", what := "appeal adverse amendment determination to Executive Director", when := "within 60 working days after receipt of notice", refs := [⟨UsLaw.Cfr.T36.«s903.8», "d", some 5⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s903.9», "b", some 1⟩, rules := [{ kind := .duty, who := "Executive Director", what := "complete review and either grant or deny appeal", when := "not later than 30 days after receipt", refs := [⟨UsLaw.Cfr.T36.«s903.9», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s903.9», "c", some 2⟩, rules := [{ kind := .power, who := "reviewing official", what := "request additional information and extend period for action for good cause", refs := [⟨UsLaw.Cfr.T36.«s903.9», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s903.9», "d", some 3⟩, rules := [{ kind := .duty, who := "reviewing official", what := "provide written notice of denial reasons, judicial review, and statement rights", cond := ["reviewing official denies appeal"], refs := [⟨UsLaw.Usc.T5.«s552a», "g", some 95⟩, ⟨UsLaw.Cfr.T36.«s903.9», "d/1", some 4⟩, ⟨UsLaw.Cfr.T36.«s903.9», "d/2", some 5⟩, ⟨UsLaw.Cfr.T36.«s903.9», "d/3", some 6⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s903.9», "d/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s903.9», "d/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s903.9», "d/3", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s903.9», "e", some 7⟩, rules := [{ kind := .right, who := "individual", what := "file statement of disagreement not exceeding one page", when := "not later than 60 working days from denial", refs := [⟨UsLaw.Cfr.T36.«s903.9», "d/3", some 6⟩], quote := "" },
+        { kind := .duty, who := "Corporation", what := "annotate disputed record and provide disagreement statements in subsequent disclosures", cond := ["proper and timely statement of disagreement received"], refs := [⟨UsLaw.Cfr.T36.«s903.9», "e", some 7⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s904_1 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s904.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s904.1», "", none⟩, rules := [{ kind := .procedure, who := "Pennsylvania Avenue Development Corporation", what := "comply with relocation and property acquisition procedures in 49 CFR part 24", refs := [⟨UsLaw.Usc.T42.«s4601», "", none⟩], quote := "" }] }],
     worded := [none] }
 
-noncomputable def all : List Coverage := [c_s1256_100, c_s1256_102, c_s1256_2, c_s1256_20, c_s1256_22, c_s1256_24, c_s1256_26, c_s1256_28, c_s1256_30, c_s1256_32, c_s1256_34, c_s1256_36, c_s1256_40, c_s1256_42, c_s1256_44, c_s1256_46, c_s1256_48, c_s1256_50, c_s1256_52, c_s1256_54, c_s1256_56, c_s1256_58, c_s1256_6, c_s1256_60, c_s1256_62, c_s1256_70, c_s1256_72, c_s1256_74, c_s1256_76, c_s1256_78, c_s1256_8, c_s1256_80, c_s1256_90, c_s1256_92, c_s1256_94, c_s1256_96, c_s1256_98, c_s1258_10, c_s1258_12, c_s1258_16, c_s1258_18, c_s1258_2, c_s1258_4, c_s1258_6, c_s1258_8, c_s1260_1, c_s1260_2, c_s1260_20, c_s1260_4]
+noncomputable def c_s905_735_101 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s905.735-101»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-101», "", none⟩, rules := [{ kind := .duty, who := "Corporation employees and special Government employees", what := "observe standards of integrity and avoid conflicts of interest", quote := "" },
+        { kind := .prohibition, who := "Corporation employees and special Government employees", what := "engage in criminal, infamous, dishonest, immoral, or disgraceful conduct", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s905_735_102 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s905.735-102»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-102», "", none⟩, rules := [{ kind := .effect, who := "Corporation", what := "adopts specified Civil Service Commission conduct regulations in 5 CFR part 735", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s905_735_103 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s905.735-103»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-103», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-103», "a", some 0⟩, rules := [{ kind := .definition, who := "Board Member", what := "any member of the Board of Directors of PADC", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-103», "b", some 1⟩, rules := [{ kind := .definition, who := "Chairman", what := "Chairman of Board and President of Corporation", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-103», "c", some 2⟩, rules := [{ kind := .definition, who := "Conflict", what := "subordination of public responsibilities to private interests", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-103», "d", some 3⟩, rules := [{ kind := .definition, who := "Consultant", what := "individual serving as advisor to Corporation officer/division", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-103», "e", some 4⟩, rules := [{ kind := .definition, who := "Corporation", what := "Pennsylvania Avenue Development Corporation", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-103», "f", some 5⟩, rules := [{ kind := .definition, who := "Employee", what := "officer or employee of Corporation excluding special employees", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-103», "g", some 6⟩, rules := [{ kind := .definition, who := "Executive order", what := "Executive Order 11222 of May 8, 1965", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-103», "h", some 7⟩, rules := [{ kind := .definition, who := "Expert", what := "person with superior qualifications in professional/technical field", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-103», "i", some 8⟩, rules := [{ kind := .definition, who := "Head of the agency", what := "Chairman", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-103», "j", some 9⟩, rules := [{ kind := .definition, who := "Person", what := "individual or entity", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-103», "k", some 10⟩, rules := [{ kind := .definition, who := "Special Government Employee", what := "temporary Corporation officer or employee under 18 U.S.C. 202(a)", refs := [⟨UsLaw.Usc.T18.«s202», "a", some 0⟩], quote := "" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s905_735_104 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s905.735-104»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-104», "", none⟩, rules := [{ kind := .effect, who := "this part", what := "applies to each employee and special Government employee", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s905_735_105 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s905.735-105»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-105», "", none⟩, rules := [{ kind := .effect, who := "General Counsel", what := "designated Ethics Counselor and liaison with Civil Service Commission", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s905_735_106 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s905.735-106»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-106», "a", some 0⟩, rules := [{ kind := .duty, who := "Corporation", what := "furnish regulations to employees annually and upon publication", quote := "" },
+        { kind := .duty, who := "Administrative Officer", what := "insure newly hired employees receive copy of regulations", when := "prior to or entering duty", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-106», "b", some 1⟩, rules := [{ kind := .duty, who := "Corporation", what := "advise employees of counseling availability regarding this part", quote := "" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s905_735_107 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s905.735-107»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-107», "", none⟩, rules := [{ kind := .duty, who := "Ethics Counselor", what := "review statements of employment and financial interests", exc := ["own statement", "filing with Civil Service Commission"], refs := [⟨UsLaw.Cfr.T36.«s905.735-402», "", none⟩], quote := "" },
+        { kind := .duty, who := "Ethics Counselor", what := "disclose conflict to individual and attempt resolution", cond := ["review discloses a conflict"], quote := "" },
+        { kind := .duty, who := "Ethics Counselor", what := "report unresolved conflict to Chairman with recommendation", cond := ["conflict cannot be resolved"], quote := "" },
+        { kind := .duty, who := "Chairman", what := "review report, solicit explanation, and seek resolution", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s905_735_108 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s905.735-108»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-108», "a", some 0⟩, rules := [{ kind := .power, who := "Chairman", what := "institute appropriate remedial action to resolve conflict", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-108», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-108», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-108», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-108», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-108», "b", some 5⟩, rules := [{ kind := .power, who := "Chairman", what := "impose disciplinary action from warning to termination", cond := ["situation warrants disciplinary action"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-108», "c", some 6⟩, rules := [{ kind := .procedure, who := "Corporation", what := "effect remedial action per applicable laws and regulations", quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s905_735_201 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s905.735-201»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-201», "a", some 0⟩, rules := [{ kind := .duty, who := "all employees", what := "conduct themselves on the job efficiently and courteously", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-201», "b", some 1⟩, rules := [{ kind := .duty, who := "all employees", what := "conduct themselves off the job without reflecting adversely", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-201», "c", some 2⟩, rules := [{ kind := .duty, who := "all employees", what := "avoid actions creating appearance of impropriety", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-201», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-201», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-201», "c/3", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-201», "c/4", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-201», "c/5", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-201», "c/6", some 8⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s905_735_202 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s905.735-202»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-202», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-202», "a", some 0⟩, rules := [{ kind := .permission, who := "employees", what := "accept gifts arising from obvious personal relationships", refs := [⟨UsLaw.Cfr.T5.«s735.202», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-202», "b", some 1⟩, rules := [{ kind := .permission, who := "employees", what := "accept infrequent food and refreshments of nominal value", refs := [⟨UsLaw.Cfr.T5.«s735.202», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-202», "c", some 2⟩, rules := [{ kind := .permission, who := "employees", what := "accept customary loans from financial institutions", refs := [⟨UsLaw.Cfr.T5.«s735.202», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-202», "d", some 3⟩, rules := [{ kind := .permission, who := "employees", what := "accept unsolicited promotional materials of nominal value", refs := [⟨UsLaw.Cfr.T5.«s735.202», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-202», "e", some 4⟩, rules := [{ kind := .permission, who := "employees", what := "participate without payment in approved privately funded ceremonies", cond := ["approved by Chairman or Executive Director"], refs := [⟨UsLaw.Cfr.T5.«s735.202», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-202», "f", some 5⟩, rules := [{ kind := .permission, who := "employees", what := "participate in widely attended association gatherings", cond := ["host is an association or group"], refs := [⟨UsLaw.Cfr.T5.«s735.202», "b", some 1⟩], quote := "" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s905_735_203 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s905.735-203»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-203», "", none⟩, rules := [{ kind := .permission, who := "employee", what := "engage in compatible outside employment or activity", refs := [⟨UsLaw.Cfr.T5.«s735.203», "", none⟩], quote := "" },
+        { kind := .duty, who := "employee", what := "report proposed outside employment in writing to supervisor", when := "prior to undertaking employment", refs := [⟨UsLaw.Cfr.T5.«s735.203», "", none⟩], quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s905_735_204 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s905.735-204»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-204», "a", some 0⟩, rules := [{ kind := .duty, who := "employee", what := "familiarize self with Privacy Act requirements and regulations", cond := ["involved in development/maintenance/use of personal records"], refs := [⟨UsLaw.Usc.T5.«s552a», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-204», "b", some 1⟩, rules := [{ kind := .duty, who := "employee", what := "cooperate fully in discharging Freedom of Information Act", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s905_735_205 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s905.735-205»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-205», "", none⟩, rules := [{ kind := .permission, who := "employees and immediate families", what := "purchase Government-owned personal property sold by other agencies", exc := ["offered for sale by the Corporation"], quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s905_735_301 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s905.735-301»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-301», "a", some 0⟩, rules := [{ kind := .duty, who := "special Government employees", what := "adhere to specified standards of conduct", exc := ["5 CFR 735.203(b)"], refs := [⟨UsLaw.Cfr.T36.«s905.735-201», "", none⟩, ⟨UsLaw.Cfr.T36.«s905.735-204», "", none⟩, ⟨UsLaw.Cfr.T36.«s905.735-205», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-301», "b", some 1⟩, rules := [{ kind := .permission, who := "special Government employees", what := "teach, lecture, or write consistent with 5 CFR 735.203(c)", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-301», "c", some 2⟩, rules := [{ kind := .effect, who := "special Government employees", what := "gifts and entertainment rules of § 905.735-202 apply", refs := [⟨UsLaw.Cfr.T36.«s905.735-202», "", none⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s905_735_401 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s905.735-401»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-401», "", none⟩, rules := [{ kind := .duty, who := "Board Members", what := "perform responsibilities consistent with regulations and fiduciary duty", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s905_735_402 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s905.735-402»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-402», "", none⟩, rules := [{ kind := .duty, who := "Board Member", what := "advise Ethics Counselor of potential conflicts of interest", quote := "" },
+        { kind := .power, who := "Chairman", what := "determine that Board Member need not be disqualified", refs := [⟨UsLaw.Usc.T18.«s208», "b", some 1⟩, ⟨UsLaw.Cfr.T36.«s905.735-402», "a", some 0⟩, ⟨UsLaw.Cfr.T36.«s905.735-402», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-402», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-402», "b", some 1⟩, rules := [{ kind := .duty, who := "Chairman", what := "submit own conflict exemption requests to Civil Service Commission", quote := "" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s905_735_501 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s905.735-501»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-501», "", none⟩, rules := [{ kind := .duty, who := "employees and special Government employees", what := "include required information in employment and financial statements", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s905_735_502 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s905.735-502»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-502», "a", some 0⟩, rules := [{ kind := .duty, who := "employees in specified positions", what := "prepare and submit statements of employment and financial interests", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-502», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-502», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-502», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-502», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-502», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-502», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-502», "a/7", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-502», "a/8", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-502», "a/9", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-502», "a/10", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-502», "b", some 11⟩, rules := [{ kind := .duty, who := "employee", what := "submit statement to Ethics Counselor", exc := ["General Counsel"], refs := [⟨UsLaw.Cfr.T36.«s905.735-502», "a", some 0⟩], quote := "" },
+        { kind := .duty, who := "General Counsel", what := "submit financial statement directly to Chairman for review", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s905.735-502», "c", some 12⟩, rules := [{ kind := .right, who := "employee", what := "obtain review of required filing determination upon written request", quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def all : List Coverage := [c_s902_55, c_s902_56, c_s902_57, c_s902_58, c_s902_59, c_s902_60, c_s902_61, c_s902_62, c_s902_70, c_s902_71, c_s902_72, c_s902_73, c_s902_74, c_s902_80, c_s902_81, c_s902_82, c_s902_83, c_s903_1, c_s903_10, c_s903_11, c_s903_12, c_s903_13, c_s903_2, c_s903_3, c_s903_4, c_s903_5, c_s903_6, c_s903_7, c_s903_8, c_s903_9, c_s904_1, c_s905_735_101, c_s905_735_102, c_s905_735_103, c_s905_735_104, c_s905_735_105, c_s905_735_106, c_s905_735_107, c_s905_735_108, c_s905_735_201, c_s905_735_202, c_s905_735_203, c_s905_735_204, c_s905_735_205, c_s905_735_301, c_s905_735_401, c_s905_735_402, c_s905_735_501, c_s905_735_502]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s1256_100, c_s1256_102, c_s1256_2, c_s1256_20, c_s1256_22, c_s1256_24, c_s1256_26, c_s1256_28, c_s1256_30, c_s1256_32, c_s1256_34, c_s1256_36, c_s1256_40, c_s1256_42, c_s1256_44, c_s1256_46, c_s1256_48, c_s1256_50, c_s1256_52, c_s1256_54, c_s1256_56, c_s1256_58, c_s1256_6, c_s1256_60, c_s1256_62, c_s1256_70, c_s1256_72, c_s1256_74, c_s1256_76, c_s1256_78, c_s1256_8, c_s1256_80, c_s1256_90, c_s1256_92, c_s1256_94, c_s1256_96, c_s1256_98, c_s1258_10, c_s1258_12, c_s1258_16, c_s1258_18, c_s1258_2, c_s1258_4, c_s1258_6, c_s1258_8, c_s1260_1, c_s1260_2, c_s1260_20, c_s1260_4].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s902_55, c_s902_56, c_s902_57, c_s902_58, c_s902_59, c_s902_60, c_s902_61, c_s902_62, c_s902_70, c_s902_71, c_s902_72, c_s902_73, c_s902_74, c_s902_80, c_s902_81, c_s902_82, c_s902_83, c_s903_1, c_s903_10, c_s903_11, c_s903_12, c_s903_13, c_s903_2, c_s903_3, c_s903_4, c_s903_5, c_s903_6, c_s903_7, c_s903_8, c_s903_9, c_s904_1, c_s905_735_101, c_s905_735_102, c_s905_735_103, c_s905_735_104, c_s905_735_105, c_s905_735_106, c_s905_735_107, c_s905_735_108, c_s905_735_201, c_s905_735_202, c_s905_735_203, c_s905_735_204, c_s905_735_205, c_s905_735_301, c_s905_735_401, c_s905_735_402, c_s905_735_501, c_s905_735_502].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T36.N25

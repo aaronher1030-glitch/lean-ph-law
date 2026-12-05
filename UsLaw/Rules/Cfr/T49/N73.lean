@@ -1,1915 +1,1349 @@
 import UsLaw.Kernel.Norm
+import UsLaw.Cfr.T14.S0
+import UsLaw.Cfr.T29.S5
 import UsLaw.Cfr.T49.S10
+import UsLaw.Cfr.T49.S5
 import UsLaw.Cfr.T49.S8
 import UsLaw.Cfr.T49.S9
+import UsLaw.Usc.T43.S0
+import UsLaw.Usc.T49.S4
 
 namespace UsLaw.Rules.Cfr.T49.N73
 open UsLaw
 
-noncomputable def c_s192_455 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.455»,
+noncomputable def c_s193_2051 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2051»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.455», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "protect buried or submerged pipeline against external corrosion", exc := ["b", "c", "f", "g"], when := "installed after July 31, 1971", refs := [⟨UsLaw.Cfr.T49.«s192.455», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s192.455», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s192.455», "b", some 3⟩, ⟨UsLaw.Cfr.T49.«s192.455», "c", some 4⟩, ⟨UsLaw.Cfr.T49.«s192.455», "f", some 9⟩, ⟨UsLaw.Cfr.T49.«s192.455», "g", some 12⟩], quote := "each buried or submerged pipeline installed" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.455», "a/1", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "apply external protective coating", refs := [⟨UsLaw.Cfr.T49.«s192.461», "", none⟩], quote := "It must have an external protective" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.455», "a/2", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "install and operate cathodic protection within 1 year", when := "within 1 year after construction", quote := "installed and placed in operation within 1" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.455», "b", some 3⟩, rules := [{ kind := .exemption, who := "operator", what := "protect pipeline against external corrosion", cond := ["noncorrosive environment demonstrated"], refs := [⟨UsLaw.Cfr.T49.«s192.455», "a", some 0⟩], quote := "An operator need not comply with paragraph" },
-        { kind := .duty, who := "operator", what := "conduct potential tests and profile evaluation", when := "within 6 months after unassisted installation", refs := [⟨UsLaw.Cfr.T49.«s192.455», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s192.455», "b", some 3⟩], quote := "the operator shall conduct tests, including" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.455», "c", some 4⟩, rules := [{ kind := .exemption, who := "operator", what := "protect pipeline against external corrosion", cond := ["c/1", "c/2"], refs := [⟨UsLaw.Cfr.T49.«s192.455», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s192.455», "c/1", some 5⟩, ⟨UsLaw.Cfr.T49.«s192.455», "c/2", some 6⟩], quote := "An operator need not comply with paragraph" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.455», "c/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.455», "c/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.455», "d", some 7⟩, rules := [{ kind := .duty, who := "operator", what := "cathodically protect externally coated pipeline", refs := [⟨UsLaw.Cfr.T49.«s192.455», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s192.455», "b", some 3⟩, ⟨UsLaw.Cfr.T49.«s192.455», "c", some 4⟩], quote := "if a pipeline is externally coated, it" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.455», "e", some 8⟩, rules := [{ kind := .prohibition, who := "operator", what := "install aluminum exposed to natural pH exceeding 8", exc := ["suitability indicated by tests or experience"], amt := "pH 8", quote := "Aluminum may not be installed in a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.455», "f", some 9⟩, rules := [{ kind := .exemption, who := "operator", what := "apply section to isolated metal alloy fittings", cond := ["f/1", "f/2"], refs := [⟨UsLaw.Cfr.T49.«s192.455», "f/1", some 10⟩, ⟨UsLaw.Cfr.T49.«s192.455», "f/2", some 11⟩], quote := "This section does not apply to electrically" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.455», "f/1", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.455», "f/2", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.455», "g", some 12⟩, rules := [{ kind := .duty, who := "operator", what := "cathodically protect and maintain isolated metal alloy fittings", cond := ["not meeting paragraph f"], when := "installed after January 22, 2019", refs := [⟨UsLaw.Cfr.T49.«s192.455», "f", some 9⟩], quote := "that do not meet the requirements of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s192_457 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.457»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.457», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "cathodically protect coated transmission lines installed before August 1971", exc := ["buried station piping"], scope := "along entire effectively coated area", quote := "each buried or submerged transmission line installed" },
-        { kind := .duty, who := "operator", what := "make tests determining cathodic protection current requirements", quote := "The operator shall make tests to determine" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.457», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "cathodically protect pipelines in active corrosion areas", exc := ["cast iron or ductile iron"], when := "installed before August 1, 1971", refs := [⟨UsLaw.Cfr.T49.«s192.457», "b/1", some 2⟩, ⟨UsLaw.Cfr.T49.«s192.457», "b/2", some 3⟩, ⟨UsLaw.Cfr.T49.«s192.457», "b/3", some 4⟩], quote := "each of the following buried or submerged" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.457», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.457», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.457», "b/3", some 4⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s192_459 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.459»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.459», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "examine exposed buried pipeline for external corrosion", when := "buried pipeline is exposed", refs := [⟨UsLaw.Cfr.T49.«s192.483», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.489», "", none⟩], quote := "the exposed portion must be examined for" },
-        { kind := .duty, who := "operator", what := "investigate beyond exposed portion if remedial action required", refs := [⟨UsLaw.Cfr.T49.«s192.483», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.489», "", none⟩], quote := "the operator shall investigate circumferentially and longitudinally" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2051», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "provide siting requirements under part and NFPA 59A", when := "after March 31, 2000", refs := [⟨UsLaw.Cfr.T49.«s193.2013», "", none⟩], quote := "must be provided with siting requirements" },
+        { kind := .effect, who := "part 193", what := "prevails over NFPA-59A-2001 in conflict", quote := "this part prevails." }] }],
     worded := [none] }
 
-noncomputable def c_s192_461 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.461»,
+noncomputable def c_s193_2057 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2057»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.461», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "apply external coating meeting listed properties", refs := [⟨UsLaw.Cfr.T49.«s192.461», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s192.461», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s192.461», "a/3", some 3⟩, ⟨UsLaw.Cfr.T49.«s192.461», "a/4", some 4⟩, ⟨UsLaw.Cfr.T49.«s192.461», "a/5", some 5⟩], quote := "Each external protective coating, whether conductive" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.461», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.461», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.461», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.461», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.461», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.461», "b", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "ensure insulating coating has low absorption high resistance", quote := "Each external protective coating which is an" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.461», "c", some 7⟩, rules := [{ kind := .duty, who := "operator", what := "inspect coating and repair detrimental damage", when := "prior to lowering and backfilling", quote := "Each external protective coating must be inspected" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.461», "d", some 8⟩, rules := [{ kind := .duty, who := "operator", what := "protect coating from ditch conditions and blocks", quote := "Each external protective coating must be protected" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.461», "e", some 9⟩, rules := [{ kind := .duty, who := "operator", what := "minimize coating damage during trenchless or boring installation", quote := "precautions must be taken to minimize damage" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.461», "f", some 10⟩, rules := [{ kind := .duty, who := "operator", what := "assess transmission pipeline coating damage", when := "no later than 6 months post-backfill", amt := "1000 feet", quote := "the operator must perform an assessment to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.461», "g", some 11⟩, rules := [{ kind := .duty, who := "operator", what := "notify PHMSA before using alternative assessment technology", when := "at least 90 days in advance", refs := [⟨UsLaw.Cfr.T49.«s192.18», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.461», "f", some 10⟩], quote := "An operator must notify PHMSA in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.461», "h", some 12⟩, rules := [{ kind := .duty, who := "operator", what := "develop plan and repair severe coating damage", when := "within 6 months of assessment", amt := "60 percent; 70 dBµV", refs := [⟨UsLaw.Cfr.T49.«s192.7», "", none⟩], quote := "An operator of an onshore steel transmission" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.461», "h/i", some 13⟩, rules := [{ kind := .duty, who := "operator", what := "retain coating assessment and remediation records for pipeline life", refs := [⟨UsLaw.Cfr.T49.«s192.461», "f", some 10⟩, ⟨UsLaw.Cfr.T49.«s192.461», "g", some 11⟩, ⟨UsLaw.Cfr.T49.«s192.461», "h", some 12⟩], quote := "retain for the life of the pipeline" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s192_463 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.463»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.463», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "provide cathodic protection meeting Appendix D criteria", quote := "must provide a level of cathodic protection" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.463», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.463», "b/1", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "isolate amphoteric metals and cathodically protect", cond := ["pipeline contains metal of different potential"], quote := "The amphoteric metals must be electrically" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.463», "b/2", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "cathodically protect entire pipeline per Appendix D", cond := ["pipeline contains metal of different potential"], quote := "The entire buried or submerged pipeline must" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.463», "c", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "control cathodic protection to avoid pipe or coating damage", quote := "The amount of cathodic protection must be" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s192_465 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.465»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.465», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "test each cathodically protected pipeline", refs := [⟨UsLaw.Cfr.T49.«s192.463», "", none⟩], quote := "Each pipeline that is under cathodic" },
-        { kind := .permission, who := "operator", what := "survey protected pipelines on sampling basis", cond := ["tests at those intervals are impractical", "short sections not exceeding 100 feet"], quote := "these pipelines may be surveyed on" },
-        { kind := .duty, who := "operator", what := "survey at least 10 percent of structures", when := "each calendar year", amt := "10 percent", quote := "At least 10 percent of these" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.465», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.465», "b/1", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "inspect rectifier or impressed current power source", when := "six times each calendar year", amt := "6 times", quote := "Each cathodic protection rectifier or impressed" },
-        { kind := .permission, who := "operator", what := "inspect through remote measurement or onsite inspection", quote := "This may be done either through" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.465», "b/2", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "physically inspect each remotely inspected rectifier", when := "at least once each calendar year", refs := [⟨UsLaw.Cfr.T49.«s192.465», "b/1", some 2⟩], quote := "each remotely inspected rectifier must be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.465», "c", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "electrically check switch, diode, or interference bond", when := "six times each calendar year", amt := "6 times", quote := "Each reverse current switch, each diode," },
-        { kind := .duty, who := "operator", what := "check each other interference bond", when := "at least once each calendar year", quote := "Each other interference bond must be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.465», "d", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "promptly correct deficiencies indicated by inspection and testing", refs := [⟨UsLaw.Cfr.T49.«s192.465», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s192.465», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s192.465», "c", some 4⟩], quote := "Each operator must promptly correct any" },
-        { kind := .duty, who := "operator", what := "develop remedial action plan and apply for permits", when := "within 6 months of completing inspection", scope := "onshore gas transmission pipelines", quote := "each operator must develop a remedial" },
-        { kind := .duty, who := "operator", what := "complete remedial action promptly", scope := "onshore gas transmission pipelines", refs := [⟨UsLaw.Cfr.T49.«s192.465», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s192.465», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s192.465», "c", some 4⟩], quote := "Remedial action must be completed promptly," }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.465», "e", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "reevaluate unprotected pipelines and cathodically protect them", when := "not less than every 3 years", refs := [⟨UsLaw.Cfr.T49.«s192.455», "b", some 3⟩, ⟨UsLaw.Cfr.T49.«s192.455», "c", some 4⟩, ⟨UsLaw.Cfr.T49.«s192.457», "b", some 1⟩], quote := "each operator must, not less than" },
-        { kind := .duty, who := "operator", what := "determine areas of active corrosion by electrical survey", quote := "The operator must determine the areas" },
-        { kind := .permission, who := "operator", what := "determine active corrosion areas by other means", cond := ["electrical survey is impractical"], scope := "distribution lines or transmission lines", quote := "areas of active corrosion may be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.465», "f", some 7⟩, rules := [{ kind := .duty, who := "operator", what := "determine extent of inadequate cathodic protection area", scope := "onshore gas transmission pipelines", quote := "An operator must determine the extent" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.465», "f/1", some 8⟩, rules := [{ kind := .duty, who := "gas transmission pipeline operators", what := "investigate and mitigate non-systemic or location-specific causes", quote := "Gas transmission pipeline operators must investigate" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.465», "f/2", some 9⟩, rules := [{ kind := .duty, who := "operator", what := "conduct close interval surveys in both directions", exc := ["impractical based upon geographical, technical, safety"], quote := "To address systemic causes, an operator" },
-        { kind := .duty, who := "operator", what := "complete close interval surveys with protective current interrupted", exc := ["impractical to do so"], quote := "An operator must complete close interval" },
-        { kind := .duty, who := "operator", what := "remediate insufficient cathodic protection areas", refs := [⟨UsLaw.Cfr.T49.«s192.465», "d", some 5⟩], quote := "An operator must remediate areas with" },
-        { kind := .duty, who := "operator", what := "confirm restoration of adequate cathodic protection", quote := "An operator must confirm the restoration" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s192_467 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.467»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.467», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "electrically isolate pipeline from underground metallic structures", exc := ["interconnected and cathodically protected together"], quote := "Each buried or submerged pipeline must" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.467», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "install one or more insulating devices", cond := ["isolation is necessary for corrosion control"], quote := "One or more insulating devices must" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.467», "c", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "electrically isolate pipeline from metallic casings", exc := ["unprotected copper inserted in ferrous pipe"], quote := "each pipeline must be electrically isolated" },
-        { kind := .duty, who := "operator", what := "take other measures minimizing corrosion inside casing", cond := ["isolation is impractical"], quote := "other measures must be taken to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.467», "d", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "make inspection and electrical tests for isolation", quote := "Inspection and electrical tests must be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.467», "e", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "install insulating device in combustible atmosphere area", exc := ["precautions are taken to prevent arcing"], quote := "An insulating device may not be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.467», "f", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "protect pipeline against fault currents or lightning", cond := ["in close proximity to electrical hazards"], quote := "it must be provided with protection" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s192_469 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.469»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.469», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "provide sufficient test stations or contact points", quote := "Each pipeline under cathodic protection required" }] }],
-    worded := [none] }
-
-noncomputable def c_s192_471 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.471»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.471», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "connect test lead wire securely and conductively", quote := "Each test lead wire must be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.471», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "attach test lead wire minimizing stress concentration", quote := "Each test lead wire must be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.471», "c", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "coat bared test lead wire and connection", quote := "Each bared test lead wire and" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s192_473 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.473»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.473», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "have continuing program minimizing stray currents effects", quote := "Each operator whose pipeline system is" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.473», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "design and install cathodic protection minimizing adverse effects", quote := "Each impressed current type cathodic protection" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.473», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.473», "c/1", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "conduct interference surveys for pipeline system", scope := "onshore gas transmission pipelines", refs := [⟨UsLaw.Cfr.T49.«s192.473», "a", some 0⟩], quote := "Interference surveys for a pipeline system" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.473», "c/2", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "analyze survey results to determine cause and impact", scope := "onshore gas transmission pipelines", refs := [⟨UsLaw.Cfr.T49.«s192.473», "a", some 0⟩], quote := "Analysis of the results of the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.473», "c/3", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "develop remedial action plan to correct interference", amt := "100 amps per meter squared", scope := "onshore gas transmission pipelines", refs := [⟨UsLaw.Cfr.T49.«s192.473», "a", some 0⟩], quote := "Development of a remedial action plan" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.473», "c/4", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "apply for permits within 6 months of survey", when := "within 6 months of completing survey", scope := "onshore gas transmission pipelines", refs := [⟨UsLaw.Cfr.T49.«s192.473», "a", some 0⟩], quote := "Application for any necessary permits within" },
-        { kind := .duty, who := "operator", what := "complete remedial actions promptly", when := "within 15 months or 6 months", scope := "onshore gas transmission pipelines", refs := [⟨UsLaw.Cfr.T49.«s192.473», "a", some 0⟩], quote := "An operator must complete remedial actions" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s192_475 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.475»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.475», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "transport corrosive gas by pipeline", exc := ["corrosive effect investigated and steps taken"], quote := "Corrosive gas may not be transported" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.475», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "inspect internal surface whenever pipe is removed", quote := "Whenever any pipe is removed from" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.475», "b/1", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "investigate adjacent pipe to determine internal corrosion", cond := ["internal corrosion is found"], quote := "The adjacent pipe must be investigated" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.475», "b/2", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "replace pipe to extent required", cond := ["internal corrosion is found"], refs := [⟨UsLaw.Cfr.T49.«s192.485», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.487», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.489», "", none⟩], quote := "Replacement must be made to the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.475», "b/3", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "take steps to minimize internal corrosion", cond := ["internal corrosion is found"], quote := "Steps must be taken to minimize" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.475», "c", some 5⟩, rules := [{ kind := .prohibition, who := "person", what := "store gas exceeding 0.25 grain hydrogen sulfide", amt := "0.25 grain per 100 cubic feet", scope := "pipe-type or bottle-type holders", quote := "Gas containing more than 0.25" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s192_476 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.476»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.476», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "incorporate features to reduce internal corrosion risk", exc := ["offshore pipeline or replaced before May 2007"], refs := [⟨UsLaw.Cfr.T49.«s192.476», "b", some 4⟩], quote := "each new transmission line and each" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.476», "a/1", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "configure line to reduce liquid collection risk", exc := ["impracticable or unnecessary"], refs := [⟨UsLaw.Cfr.T49.«s192.476», "b", some 4⟩], quote := "Be configured to reduce the risk" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.476», "a/2", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "provide effective liquid removal features", exc := ["impracticable or unnecessary"], refs := [⟨UsLaw.Cfr.T49.«s192.476», "b", some 4⟩], quote := "Have effective liquid removal features whenever" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.476», "a/3", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "allow use of internal corrosion monitoring devices", exc := ["impracticable or unnecessary"], refs := [⟨UsLaw.Cfr.T49.«s192.476», "b", some 4⟩], quote := "Allow use of devices for monitoring" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.476», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.476», "b/1", some 5⟩, rules := [{ kind := .exemption, who := "offshore pipeline", what := "exempt from design and construction requirements", refs := [⟨UsLaw.Cfr.T49.«s192.476», "a", some 0⟩], quote := "Offshore pipeline; and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.476», "b/2", some 6⟩, rules := [{ kind := .exemption, who := "pipeline installed before May 23, 2007", what := "exempt from design and construction requirements", refs := [⟨UsLaw.Cfr.T49.«s192.476», "a", some 0⟩], quote := "Pipeline installed or line pipe, valve," }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.476», "c", some 7⟩, rules := [{ kind := .duty, who := "operator", what := "evaluate impact on internal corrosion and provide mitigations", when := "operator changes transmission line configuration", scope := "downstream onshore transmission line", quote := "the operator must evaluate the impact" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.476», "d", some 8⟩, rules := [{ kind := .duty, who := "operator", what := "maintain records demonstrating compliance with section", quote := "An operator must maintain records demonstrating" },
-        { kind := .permission, who := "operator", what := "fulfill requirement through written procedures and drawings", cond := ["records show incorporating features is impracticable"], refs := [⟨UsLaw.Cfr.T49.«s192.476», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s192.476», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s192.476», "a/3", some 3⟩], quote := "an operator may fulfill this requirement" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s192_477 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.477»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.477», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "use coupons or suitable means to monitor corrosion", cond := ["corrosive gas is being transported"], quote := "coupons or other suitable means must" },
-        { kind := .duty, who := "operator", what := "check each coupon or monitoring means", when := "two times each calendar year", amt := "2 times", quote := "Each coupon or other means of" }] }],
-    worded := [none] }
-
-noncomputable def c_s192_479 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.479»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.479», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "clean and coat atmospheric exposed pipeline", exc := ["pipeline meets paragraph (c)"], refs := [⟨UsLaw.Cfr.T49.«s192.479», "c", some 2⟩], quote := "Each operator must clean and coat" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.479», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "use coating suitable for preventing atmospheric corrosion", quote := "Coating material must be suitable for" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.479», "c", some 2⟩, rules := [{ kind := .exemption, who := "operator", what := "need not protect pipeline from atmospheric corrosion", cond := ["operator demonstrates corrosion is oxide or safe"], exc := ["splash zones or soil-to-air interfaces"], refs := [⟨UsLaw.Cfr.T49.«s192.479», "a", some 0⟩], quote := "the operator need not protect from" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.479», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.479», "c/2", some 4⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s192_481 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.481»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.481», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "inspect onshore pipeline other than service line", when := "at least once every 3 calendar years", scope := "onshore other than service line", quote := "At least once every 3 calendar" },
-        { kind := .duty, who := "operator", what := "inspect onshore service line", when := "at least once every 5 calendar years", scope := "onshore service line", refs := [⟨UsLaw.Cfr.T49.«s192.481», "d", some 3⟩], quote := "At least once every 5 calendar" },
-        { kind := .duty, who := "operator", what := "inspect offshore pipeline exposed to atmosphere", when := "at least once each calendar year", scope := "offshore", quote := "Offshore At least once each calendar" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.481», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "give particular attention to specified hazardous interfaces", quote := "During inspections the operator must give" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.481», "c", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "provide protection against atmospheric corrosion", cond := ["atmospheric corrosion is found"], refs := [⟨UsLaw.Cfr.T49.«s192.479», "", none⟩], quote := "the operator must provide protection against" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.481», "d", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "inspect service line within 3 calendar years", cond := ["atmospheric corrosion found on service line"], when := "within 3 calendar years", quote := "the next inspection of that pipeline" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s192_483 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.483»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.483», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "prepare surface and externally coat replacement pipe", refs := [⟨UsLaw.Cfr.T49.«s192.461», "", none⟩], quote := "Each segment of metallic pipe that" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.483», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "cathodically protect metallic pipe replacing corroded pipe", quote := "Each segment of metallic pipe that" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.483», "c", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "cathodically protect repaired buried or submerged pipe", exc := ["cast iron or ductile iron pipe"], quote := "each segment of buried or submerged" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s192_485 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.485»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.485», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "replace pipe segment or reduce operating pressure", cond := ["general corrosion and wall below MAOP"], quote := "Each segment of transmission line with" },
-        { kind := .permission, who := "operator", what := "repair corroded pipe by qualified method", quote := "However, corroded pipe may be repaired" },
-        { kind := .definition, who := "general corrosion", what := "includes closely grouped corrosion pitting affecting strength", quote := "Corrosion pitting so closely grouped as" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.485», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "replace, repair, or reduce operating pressure", cond := ["localized corrosion pitting might cause leakage"], quote := "Each segment of transmission line pipe" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.485», "c", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "determine and document pipe strength under section", refs := [⟨UsLaw.Cfr.T49.«s192.485», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s192.485», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s192.712», "", none⟩], quote := "the strength of pipe based on" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s192_487 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.487»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.487», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "replace generally corroded distribution line pipe", cond := ["wall below MAOP or under 30 percent"], exc := ["cast iron or ductile iron pipe"], amt := "30 percent", quote := "each segment of generally corroded distribution" },
-        { kind := .permission, who := "operator", what := "repair corroded pipe by qualified method", quote := "However, corroded pipe may be repaired" },
-        { kind := .definition, who := "general corrosion", what := "includes closely grouped corrosion pitting affecting strength", quote := "Corrosion pitting so closely grouped as" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.487», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "replace or repair localized corrosion pitting pipe", cond := ["pitting may result in leakage"], exc := ["cast iron or ductile iron pipe"], quote := "each segment of distribution line pipe" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s192_489 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.489»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.489», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "replace cast or ductile iron graphitized pipe", cond := ["general graphitization might cause fracture or leak"], quote := "Each segment of cast iron or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.489», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "replace, repair, or seal localized graphitized pipe", cond := ["localized graphitization might cause leakage"], quote := "Each segment of cast iron or" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s192_490 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.490»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.490», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "carry out direct assessment according to standard", refs := [⟨UsLaw.Cfr.T49.«s192.903», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.925», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.927», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.929», "", none⟩], quote := "Each operator that uses direct assessment" },
-        { kind := .exemption, who := "operator", what := "direct assessment standards do not apply separately", quote := "These standards do not apply to" }] }],
-    worded := [none] }
-
-noncomputable def c_s192_491 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.491»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.491», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "maintain records or maps of cathodic protection", quote := "Each operator shall maintain records or" },
-        { kind := .exemption, who := "operator", what := "maps need not show specific anode distances", cond := ["stated number and manner are shown"], quote := "Records or maps showing a stated" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.491», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "retain cathodic protection records while in service", refs := [⟨UsLaw.Cfr.T49.«s192.491», "a", some 0⟩], quote := "Each record or map required by" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.491», "c", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "maintain records of tests, surveys, and inspections", when := "retain for at least 5 years", amt := "5 years", quote := "Each operator shall maintain a record" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.491», "c/1", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "retain specified records for service life", refs := [⟨UsLaw.Cfr.T49.«s192.465», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s192.465», "e", some 6⟩, ⟨UsLaw.Cfr.T49.«s192.475», "b", some 1⟩], quote := "Operators must retain records related to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.491», "c/2", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "retain records of two most recent inspections", amt := "2 inspections", quote := "Operators must retain records of the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s192_493 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.493»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.493», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "comply with API STD 1163 and standards", refs := [⟨UsLaw.Cfr.T49.«s192.7», "", none⟩], quote := "an operator must comply with API" },
-        { kind := .permission, who := "operator", what := "conduct assessments using tethered or remote tools", quote := "Assessments may be conducted using tethered" }] }],
-    worded := [none] }
-
-noncomputable def c_s192_501 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.501»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.501», "", none⟩, rules := [{ kind := .purpose, who := "Pipeline Safety Regulations", what := "prescribes minimum leak-test and strength-test requirements", quote := "This subpart prescribes minimum leak-test and" }] }],
-    worded := [none] }
-
-noncomputable def c_s192_503 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.503»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.503», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "operate new, relocated, or replaced pipeline segment", exc := ["tested and hazardous leaks eliminated"], refs := [⟨UsLaw.Cfr.T49.«s192.503», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s192.503», "a/2", some 2⟩], quote := "No person may operate a new" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.503», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.503», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.503», "b", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "use test medium meeting specified criteria", exc := ["natural gas"], refs := [⟨UsLaw.Cfr.T49.«s192.503», "b/1", some 4⟩, ⟨UsLaw.Cfr.T49.«s192.503», "b/2", some 5⟩, ⟨UsLaw.Cfr.T49.«s192.503», "b/3", some 6⟩], quote := "The test medium must be liquid," }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.503», "b/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.503», "b/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.503», "b/3", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.503», "c", some 7⟩, rules := [{ kind := .duty, who := "operator", what := "comply with maximum hoop stress limitations", exc := ["provided in § 192.505(a)"], refs := [⟨UsLaw.Cfr.T49.«s192.505», "a", some 0⟩], quote := "the following maximum hoop stress limitations" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.503», "d", some 8⟩, rules := [{ kind := .exemption, who := "tie-in joint", what := "excepted from specific subpart test requirements", quote := "Each joint used to tie in" },
-        { kind := .duty, who := "operator", what := "leak test non-welded tie-in joint", quote := "each non-welded joint must be leak" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.503», "e", some 9⟩, rules := [{ kind := .exemption, who := "component other than pipe", what := "strength test after installation not required", cond := ["manufacturer certifies pressure or quality standard"], refs := [⟨UsLaw.Cfr.T49.«s192.503», "e/1", some 10⟩, ⟨UsLaw.Cfr.T49.«s192.503», "e/2", some 11⟩, ⟨UsLaw.Cfr.T49.«s192.503», "e/3", some 12⟩], quote := "a strength test after installation is" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.503», "e/1", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.503», "e/2", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.503», "e/3", some 12⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s192_505 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.505»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.505», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "strength test steel pipeline to substantiate MAOP", exc := ["service lines"], amt := "30 percent SMYS", quote := "each segment of a steel pipeline" },
-        { kind := .duty, who := "operator", what := "conduct hydrostatic test near occupied building", cond := ["building within 300 feet in Class 1/2"], amt := "125 percent", quote := "a hydrostatic test must be conducted" },
-        { kind := .permission, who := "operator", what := "use air or inert gas test medium", cond := ["buildings are evacuated"], quote := "air or inert gas may be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.505», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "test station to Class 3 location requirements", scope := "Class 1 or Class 2 location", quote := "each compressor station regulator station, and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.505», "c", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "maintain strength test pressure for 8 hours", exc := ["provided in paragraph (d)"], amt := "8 hours", refs := [⟨UsLaw.Cfr.T49.«s192.505», "d", some 3⟩], quote := "the strength test must be conducted" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.505», "d", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "maintain preinstallation test pressure for 4 hours", cond := ["post installation test is impractical"], amt := "4 hours", quote := "a preinstallation strength test must be" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s192_506 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.506»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.506», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "conduct spike test under this section", cond := ["segment hoop stress 30 percent or more SMYS", "segment is spike tested under this part"], refs := [⟨UsLaw.Cfr.T49.«s192.506», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s192.506», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s192.506», "a/3", some 3⟩, ⟨UsLaw.Cfr.T49.«s192.506», "a/4", some 4⟩], quote := "the spike hydrostatic pressure test must" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.506», "a/1", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "use water as the test medium", quote := "test must use water as the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.506», "a/2", some 2⟩, rules := [{ kind := .effect, who := "baseline test pressure", what := "be as specified in referenced sections", refs := [⟨UsLaw.Cfr.T49.«s192.619», "a/2", some 4⟩, ⟨UsLaw.Cfr.T49.«s192.620», "a/2", some 4⟩], quote := "baseline test pressure must be as specified" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.506», "a/3", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "maintain baseline pressure at least 8 hours", refs := [⟨UsLaw.Cfr.T49.«s192.505», "", none⟩], quote := "maintaining a pressure at or above the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.506», "a/4", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "spike pressure to lesser of 1.5 MAOP or 100% SMYS", when := "within first 2 hours of 8-hour test", quote := "hydrostatic pressure must be raised (spiked)" },
-        { kind := .duty, who := "operator", what := "hold spike test pressure at least 15 minutes", when := "after spike test pressure stabilizes", quote := "must be held for at least 15" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.506», "b", some 5⟩, rules := [{ kind := .permission, who := "operator", what := "use other technology or process supported by engineering analysis", refs := [⟨UsLaw.Cfr.T49.«s192.506», "b/1", some 6⟩, ⟨UsLaw.Cfr.T49.«s192.506», "b/2", some 7⟩, ⟨UsLaw.Cfr.T49.«s192.506», "b/3", some 8⟩, ⟨UsLaw.Cfr.T49.«s192.506», "b/4", some 9⟩, ⟨UsLaw.Cfr.T49.«s192.506», "b/5", some 10⟩, ⟨UsLaw.Cfr.T49.«s192.506», "b/6", some 11⟩, ⟨UsLaw.Cfr.T49.«s192.506», "b/7", some 12⟩, ⟨UsLaw.Cfr.T49.«s192.506», "b/8", some 13⟩], quote := "Operators may use other technology or another" },
-        { kind := .duty, who := "operator", what := "notify PHMSA 90 days in advance of assessment", when := "90 days in advance of assessment", refs := [⟨UsLaw.Cfr.T49.«s192.18», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.506», "b/1", some 6⟩, ⟨UsLaw.Cfr.T49.«s192.506», "b/2", some 7⟩, ⟨UsLaw.Cfr.T49.«s192.506», "b/3", some 8⟩, ⟨UsLaw.Cfr.T49.«s192.506», "b/4", some 9⟩, ⟨UsLaw.Cfr.T49.«s192.506», "b/5", some 10⟩, ⟨UsLaw.Cfr.T49.«s192.506», "b/6", some 11⟩, ⟨UsLaw.Cfr.T49.«s192.506», "b/7", some 12⟩, ⟨UsLaw.Cfr.T49.«s192.506», "b/8", some 13⟩], quote := "Operators must notify PHMSA 90 days" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.506», "b/1", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "include technology descriptions in notification", refs := [⟨UsLaw.Cfr.T49.«s192.506», "b", some 5⟩], quote := "Descriptions of the technology or technologies to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.506», "b/2", some 7⟩, rules := [{ kind := .duty, who := "operator", what := "include test, examination, assessment, and remediation procedures", refs := [⟨UsLaw.Cfr.T49.«s192.506», "b", some 5⟩], quote := "Procedures and processes to conduct tests" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.506», "b/3", some 8⟩, rules := [{ kind := .duty, who := "operator", what := "include data requirements in notification", refs := [⟨UsLaw.Cfr.T49.«s192.506», "b", some 5⟩], quote := "Data requirements, including original design" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.506», "b/4", some 9⟩, rules := [{ kind := .duty, who := "operator", what := "include assessment techniques and acceptance criteria", refs := [⟨UsLaw.Cfr.T49.«s192.506», "b", some 5⟩], quote := "Assessment techniques and acceptance criteria" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.506», "b/5", some 10⟩, rules := [{ kind := .duty, who := "operator", what := "include remediation methods for assessment findings", refs := [⟨UsLaw.Cfr.T49.«s192.506», "b", some 5⟩], quote := "Remediation methods for assessment findings" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.506», "b/6", some 11⟩, rules := [{ kind := .duty, who := "operator", what := "include spike test monitoring and acceptance procedures", cond := ["spike hydrostatic pressure test is used"], refs := [⟨UsLaw.Cfr.T49.«s192.506», "b", some 5⟩], quote := "Spike hydrostatic pressure test monitoring and acceptance" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.506», "b/7", some 12⟩, rules := [{ kind := .duty, who := "operator", what := "include crack growth and segment life analysis procedures", refs := [⟨UsLaw.Cfr.T49.«s192.506», "b", some 5⟩], quote := "Procedures for remaining crack growth analysis" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.506», "b/8", some 13⟩, rules := [{ kind := .duty, who := "operator", what := "include evidence of review by qualified SME", refs := [⟨UsLaw.Cfr.T49.«s192.506», "b", some 5⟩], quote := "Evidence of a review of all procedures" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s192_507 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.507»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.507», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "test pipeline segment in accordance with this section", exc := ["service lines", "plastic pipelines"], refs := [⟨UsLaw.Cfr.T49.«s192.507», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s192.507», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s192.507», "c", some 4⟩, ⟨UsLaw.Cfr.T49.«s192.507», "d", some 5⟩], quote := "must be tested in accordance with the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.507», "a", some 0⟩, rules := [{ kind := .duty, who := "pipeline operator", what := "use procedure ensuring discovery of all hazardous leaks", quote := "operator must use a test procedure that" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.507», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.507», "b/1", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "make leak test between 100 psig and 20% SMYS", cond := ["segment stressed to 20% SMYS or more", "medium is gas or air"], exc := ["b/2"], quote := "leak test must be made at a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.507», "b/2", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "walk line checking leaks at approximately 20% SMYS", cond := ["segment stressed to 20% SMYS or more", "medium is gas or air"], exc := ["b/1"], quote := "line must be walked to check for" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.507», "c", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "maintain pressure at or above test pressure 1 hour", quote := "pressure must be maintained at or above" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.507», "d", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "conduct preinstallation test under this section", cond := ["post installation test is impractical"], scope := "fabricated units and short sections of pipe", quote := "preinstallation pressure test must be conducted in" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s192_509 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.509»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.509», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "leak test pipeline segment under this section", exc := ["service lines", "plastic pipelines"], refs := [⟨UsLaw.Cfr.T49.«s192.509», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s192.509», "b", some 1⟩], quote := "must be leak tested in accordance with" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.509», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "use procedure ensuring discovery of all hazardous leaks", quote := "test procedure used must ensure discovery of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.509», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "test main operated under 1 psig to at least 10 psig", cond := ["operated at less than 1 psig"], quote := "Each main that is to be operated" },
-        { kind := .duty, who := "operator", what := "test main operated at or above 1 psig to at least 90 psig", cond := ["operated at or above 1 psig"], quote := "each main to be operated at or" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s192_51 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.51»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.51», "", none⟩, rules := [{ kind := .purpose, who := "subpart", what := "prescribes minimum requirements for selection and qualification of pipe and components", scope := "/us/cfr/t49/pt192/spB", quote := "This subpart prescribes minimum requirements for" }] }],
-    worded := [none] }
-
-noncomputable def c_s192_511 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.511»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.511», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "leak test service line segment before service", exc := ["plastic service lines"], when := "before being placed in service", refs := [⟨UsLaw.Cfr.T49.«s192.511», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s192.511», "c", some 2⟩], quote := "must be leak tested in accordance with" },
-        { kind := .duty, who := "operator", what := "include connection in test or test at operating pressure", exc := ["plastic service lines"], when := "when placed in service", quote := "service line connection to the main must" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.511», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "test service line segment to at least 50 psig", cond := ["intended pressure 1 to 40 psig"], exc := ["plastic service lines"], quote := "must be given a leak test at" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.511», "c", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "test service line segment to at least 90 psig", cond := ["intended pressure more than 40 psig"], exc := ["plastic service lines", "steel stressed to 20% SMYS or more"], refs := [⟨UsLaw.Cfr.T49.«s192.507», "", none⟩], quote := "must be tested to at least 90" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s192_513 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.513»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.513», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "test plastic pipeline segment under this section", refs := [⟨UsLaw.Cfr.T49.«s192.513», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s192.513», "c", some 2⟩, ⟨UsLaw.Cfr.T49.«s192.513», "d", some 3⟩], quote := "Each segment of a plastic pipeline must" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.513», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "use test procedure insuring discovery of all hazardous leaks", quote := "test procedure must insure discovery of all" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.513», "c", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "set test pressure at least greater of 150% MAOP or 50 psig", amt := ">= 150% MAOP, >= 50 psig", quote := "test pressure must be at least 150%" },
-        { kind := .prohibition, who := "operator", what := "exceed 2.5 times pressure determined under § 192.121", amt := "<= 2.5 times § 192.121 pressure", refs := [⟨UsLaw.Cfr.T49.«s192.121», "", none⟩], quote := "maximum test pressure may not be more" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.513», "d", some 3⟩, rules := [{ kind := .prohibition, who := "operator", what := "allow thermoplastic temperature to exceed 100°F or HDB rating temperature", amt := "<= max(100 °F, long-term HDB temp)", quote := "temperature of thermoplastic material may not be" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s192_515 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.515»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.515», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "insure reasonable precautions taken to protect employees and public", quote := "operator shall insure that every reasonable precaution" },
-        { kind := .duty, who := "operator", what := "keep non-testing personnel outside testing area", cond := ["hoop stress will exceed 50 percent SMYS"], when := "until pressure reduced to or below MAOP", quote := "take all practicable steps to keep persons" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.515», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "dispose of test medium minimizing environmental damage", quote := "operator shall insure that the test medium" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s192_517 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.517»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.517», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "make and retain test record for useful life", refs := [⟨UsLaw.Cfr.T49.«s192.505», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.506», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.507», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.517», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s192.517», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s192.517», "a/3", some 3⟩, ⟨UsLaw.Cfr.T49.«s192.517», "a/4", some 4⟩, ⟨UsLaw.Cfr.T49.«s192.517», "a/5", some 5⟩, ⟨UsLaw.Cfr.T49.«s192.517», "a/6", some 6⟩, ⟨UsLaw.Cfr.T49.«s192.517», "a/7", some 7⟩], quote := "An operator must make, and retain for" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.517», "a/1", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "include operator name, responsible employee, and test company", refs := [⟨UsLaw.Cfr.T49.«s192.517», "a", some 0⟩], quote := "operator's name, the name of the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.517», "a/2", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "include test medium used in record", refs := [⟨UsLaw.Cfr.T49.«s192.517», "a", some 0⟩], quote := "Test medium used." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.517», "a/3", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "include test pressure in record", refs := [⟨UsLaw.Cfr.T49.«s192.517», "a", some 0⟩], quote := "Test pressure." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.517», "a/4", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "include test duration in record", refs := [⟨UsLaw.Cfr.T49.«s192.517», "a", some 0⟩], quote := "Test duration." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.517», "a/5", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "include pressure recording charts or readings in record", refs := [⟨UsLaw.Cfr.T49.«s192.517», "a", some 0⟩], quote := "Pressure recording charts, or other record" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.517», "a/6", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "include elevation variations in record", cond := ["elevation variations significant for test"], refs := [⟨UsLaw.Cfr.T49.«s192.517», "a", some 0⟩], quote := "Elevation variations, whenever significant for the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.517», "a/7", some 7⟩, rules := [{ kind := .duty, who := "operator", what := "include leaks and failures noted and disposition", refs := [⟨UsLaw.Cfr.T49.«s192.517», "a", some 0⟩], quote := "Leaks and failures noted and their disposition." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.517», "b", some 8⟩, rules := [{ kind := .duty, who := "operator", what := "maintain test records for at least 5 years", refs := [⟨UsLaw.Cfr.T49.«s192.509», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.511», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.513», "", none⟩], quote := "Each operator must maintain a record of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s192_53 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.53»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.53», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.53», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "ensure materials maintain structural integrity under anticipated temperature and conditions", quote := "Able to maintain the structural integrity" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.53», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "ensure materials are chemically compatible with gas and contact materials", quote := "Chemically compatible with any gas that" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.53», "c", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "ensure materials are qualified in accordance with subpart B", scope := "/us/cfr/t49/pt192/spB", quote := "Qualified in accordance with the applicable" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2057», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "provide thermal exclusion zone under NFPA-59A-2001", refs := [⟨UsLaw.Cfr.T49.«s193.2013», "", none⟩], quote := "Each LNG container and LNG transfer" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2057», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "calculate thermal radiation distances using GTI-04/0032 LNGFIRE3", refs := [⟨UsLaw.Cfr.T49.«s193.2013», "", none⟩], quote := "distances must be calculated using Gas" },
+        { kind := .permission, who := "operator", what := "use approved alternate thermal radiation models", refs := [⟨UsLaw.Cfr.T49.«s193.2057», "a", some 0⟩], quote := "alternate models which take into account" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2057», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "use wind speed producing maximum exclusion distances", exc := ["wind speed occurs under 5 percent"], amt := "5 percent", quote := "wind speed producing the maximum exclusion" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2057», "c", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "use ambient temperature and humidity producing maximum distances", exc := ["values occur under 5 percent"], amt := "5 percent", quote := "ambient temperature and relative humidity that" }] }],
     worded := [none, some 0, some 1, some 2] }
 
-noncomputable def c_s192_55 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.55»,
+noncomputable def c_s193_2059 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2059»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.55», "a", some 0⟩, rules := [{ kind := .effect, who := "new steel pipe", what := "qualified for use under this part", cond := ["meets listed specification, appendix B, or paragraph c or d"], refs := [⟨UsLaw.Cfr.T49.«s192.55», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s192.55», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T49.«s192.55», "a/2/ii", some 4⟩, ⟨UsLaw.Cfr.T49.«s192.55», "a/3", some 5⟩, ⟨UsLaw.Cfr.T49.«s192.55», "c", some 13⟩, ⟨UsLaw.Cfr.T49.«s192.55», "d", some 14⟩], quote := "New steel pipe is qualified for" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.55», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.55», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.55», "a/2/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.55», "a/2/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.55», "a/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.55», "b", some 6⟩, rules := [{ kind := .effect, who := "used steel pipe", what := "qualified for use under this part", cond := ["meets specified listed specification, appendix B, or paragraph c"], refs := [⟨UsLaw.Cfr.T49.«s192.55», "b/1", some 7⟩, ⟨UsLaw.Cfr.T49.«s192.55», "b/2/i", some 9⟩, ⟨UsLaw.Cfr.T49.«s192.55», "b/2/ii", some 10⟩, ⟨UsLaw.Cfr.T49.«s192.55», "b/3", some 11⟩, ⟨UsLaw.Cfr.T49.«s192.55», "b/4", some 12⟩, ⟨UsLaw.Cfr.T49.«s192.55», "c", some 13⟩], quote := "Used steel pipe is qualified for" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.55», "b/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.55», "b/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.55», "b/2/i", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.55», "b/2/ii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.55», "b/3", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.55», "b/4", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.55», "c", some 13⟩, rules := [{ kind := .permission, who := "operator", what := "use steel pipe at hoop stress under 6,000 psi without close coiling", cond := ["visual examination shows good condition", "passes weldability if unlisted"], quote := "New or used steel pipe may" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.55», "d", some 14⟩, rules := [{ kind := .permission, who := "operator", what := "use unpreviously used steel pipe manufactured before November 12, 1970 as replacement", cond := ["manufactured to same specification as segment"], quote := "Steel pipe that has not been" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.55», "e", some 15⟩, rules := [{ kind := .duty, who := "operator", what := "ensure cold expanded new steel pipe complies with API Spec 5L", refs := [⟨UsLaw.Cfr.T49.«s192.7», "", none⟩], quote := "New steel pipe that has been" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s192_551 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.551»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.551», "", none⟩, rules := [{ kind := .purpose, who := "subpart", what := "prescribe minimum requirements for uprating pipelines", quote := "This subpart prescribes minimum requirements for" }] }],
-    worded := [none] }
-
-noncomputable def c_s192_553 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.553»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.553», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "increase pressure gradually at controlled rate", cond := ["subpart requires pressure increase in increments"], refs := [⟨UsLaw.Cfr.T49.«s192.553», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s192.553», "a/2", some 2⟩], quote := "pressure must be increased gradually, at a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.553», "a/1", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "hold pressure constant and check for leaks", when := "at end of each incremental increase", refs := [⟨UsLaw.Cfr.T49.«s192.553», "a", some 0⟩], quote := "pressure must be held constant while the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.553», "a/2", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "repair each detected leak before further pressure increase", exc := ["leak not potentially hazardous and monitored safely"], refs := [⟨UsLaw.Cfr.T49.«s192.553», "a", some 0⟩], quote := "Each leak detected must be repaired before" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.553», "b", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "retain investigation, work, and test records for segment life", quote := "retain for the life of the segment" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.553», "c", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "establish written procedure ensuring compliance with subpart", quote := "establish a written procedure that will ensure" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.553», "d", some 5⟩, rules := [{ kind := .prohibition, who := "operator", what := "establish MAOP exceeding allowable under §§ 192.619 and 192.621", exc := ["/us/cfr/t49/s192.555/c"], refs := [⟨UsLaw.Cfr.T49.«s192.619», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.621», "", none⟩], quote := "new maximum allowable operating pressure established" },
-        { kind := .permission, who := "operator", what := "increase MAOP as provided in § 192.619(a)(1)", cond := ["variable for § 192.105 design formula is unknown"], scope := "steel pipeline", refs := [⟨UsLaw.Cfr.T49.«s192.105», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.619», "a/1", some 1⟩], quote := "MAOP may be increased as provided in" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s192_555 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.555»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.555», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "operate segment above MAOP producing >= 30% SMYS", exc := ["requirements of this section have been met"], quote := "no person may subject any segment of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.555», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.555», "b/1", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "review history and testing to determine safety", when := "before increasing operating pressure above MAOP", refs := [⟨UsLaw.Cfr.T49.«s192.555», "b", some 1⟩], quote := "Review the design, operating, and maintenance" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.555», "b/2", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "make repairs, replacements, or alterations necessary for safety", when := "before increasing operating pressure above MAOP", refs := [⟨UsLaw.Cfr.T49.«s192.555», "b", some 1⟩], quote := "Make any repairs, replacements, or alterations" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.555», "c", some 4⟩, rules := [{ kind := .permission, who := "operator", what := "increase MAOP of pre-1970 segment to § 192.619 maximum", when := "after complying with paragraph (b)", refs := [⟨UsLaw.Cfr.T49.«s192.555», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s192.619», "", none⟩], quote := "operator may increase the maximum allowable operating" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.555», "d", some 5⟩, rules := [{ kind := .permission, who := "operator", what := "increase established MAOP if at least one requirement met", exc := ["operator qualifies under paragraph (c)"], when := "after complying with paragraph (b)", refs := [⟨UsLaw.Cfr.T49.«s192.555», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s192.555», "c", some 4⟩, ⟨UsLaw.Cfr.T49.«s192.555», "d/1", some 6⟩, ⟨UsLaw.Cfr.T49.«s192.555», "d/2", some 7⟩], quote := "increase the previously established maximum allowable" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.555», "d/1", some 6⟩, rules := [{ kind := .effect, who := "segment", what := "qualifies for MAOP increase upon successful test", refs := [⟨UsLaw.Cfr.T49.«s192.555», "d", some 5⟩], quote := "segment of pipeline is successfully tested in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.555», "d/2", some 7⟩, rules := [{ kind := .permission, who := "operator", what := "establish increased MAOP for Class 1 line", cond := ["line not previously tested", "impractical to test", "MAOP <= 80% new line", "consistent with condition"], scope := "Class 1 location", refs := [⟨UsLaw.Cfr.T49.«s192.555», "d", some 5⟩, ⟨UsLaw.Cfr.T49.«s192.555», "d/2/i", some 8⟩, ⟨UsLaw.Cfr.T49.«s192.555», "d/2/ii", some 9⟩, ⟨UsLaw.Cfr.T49.«s192.555», "d/2/iii", some 10⟩], quote := "increased maximum allowable operating pressure may be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.555», "d/2/i", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.555», "d/2/ii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.555», "d/2/iii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.555», "e", some 11⟩, rules := [{ kind := .duty, who := "operator", what := "make pressure increases in prescribed increments", cond := ["uprated in accordance with paragraph (c) or (d)(2)"], refs := [⟨UsLaw.Cfr.T49.«s192.555», "c", some 4⟩, ⟨UsLaw.Cfr.T49.«s192.555», "d/2", some 7⟩, ⟨UsLaw.Cfr.T49.«s192.555», "e/1", some 12⟩, ⟨UsLaw.Cfr.T49.«s192.555», "e/2", some 13⟩], quote := "increase in pressure must be made in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.555», "e/1", some 12⟩, rules := [{ kind := .effect, who := "increment", what := "be 10 percent of pressure before uprating", refs := [⟨UsLaw.Cfr.T49.«s192.555», "e", some 11⟩], quote := "10 percent of the pressure before" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.555», "e/2", some 13⟩, rules := [{ kind := .effect, who := "increment", what := "be 25 percent of total pressure increase", refs := [⟨UsLaw.Cfr.T49.«s192.555», "e", some 11⟩], quote := "25 percent of the total pressure" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s192_557 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.557»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.557», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.557», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "operate steel pipeline above MAOP producing < 30% SMYS", exc := ["requirements of this section have been met"], quote := "segment of steel pipeline to an operating" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.557», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "operate plastic, cast iron, ductile iron above MAOP", exc := ["requirements of this section have been met"], quote := "plastic, cast iron, or ductile iron" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.557», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.557», "b/1", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "review design, operating, and maintenance history", when := "before increasing operating pressure above MAOP", refs := [⟨UsLaw.Cfr.T49.«s192.557», "b", some 3⟩], quote := "Review the design, operating, and maintenance" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.557», "b/2", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "survey and repair leaks if over 1 year since survey", exc := ["leak not potentially hazardous and monitored safely"], when := "before increasing operating pressure above MAOP", refs := [⟨UsLaw.Cfr.T49.«s192.557», "b", some 3⟩], quote := "Make a leakage survey (if it has" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.557», "b/3", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "make repairs, replacements, or alterations necessary for safety", when := "before increasing operating pressure above MAOP", refs := [⟨UsLaw.Cfr.T49.«s192.557», "b", some 3⟩], quote := "Make any repairs, replacements, or alterations" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.557», "b/4", some 7⟩, rules := [{ kind := .duty, who := "operator", what := "reinforce or anchor joints exposed in excavation", when := "before increasing operating pressure above MAOP", refs := [⟨UsLaw.Cfr.T49.«s192.557», "b", some 3⟩], quote := "Reinforce or anchor offsets, bends and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.557», "b/5", some 8⟩, rules := [{ kind := .duty, who := "operator", what := "isolate segment from adjacent lower pressure segment", when := "before increasing operating pressure above MAOP", refs := [⟨UsLaw.Cfr.T49.«s192.557», "b", some 3⟩], quote := "Isolate the segment of pipeline in which" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.557», "b/6", some 9⟩, rules := [{ kind := .duty, who := "operator", what := "install and test service regulator on each service line", cond := ["mains or service lines higher than delivery"], when := "before increasing operating pressure above MAOP", refs := [⟨UsLaw.Cfr.T49.«s192.557», "b", some 3⟩], quote := "install a service regulator on each service" },
-        { kind := .permission, who := "operator", what := "increase pressure as necessary to test each regulator", when := "after regulator installed on each pipeline", refs := [⟨UsLaw.Cfr.T49.«s192.557», "b", some 3⟩], quote := "Pressure may be increased as necessary to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.557», "c", some 10⟩, rules := [{ kind := .duty, who := "operator", what := "make MAOP increase in prescribed increments", when := "after complying with paragraph (b)", refs := [⟨UsLaw.Cfr.T49.«s192.557», "b", some 3⟩], quote := "increase in maximum allowable operating pressure must" },
-        { kind := .duty, who := "operator", what := "make at least two approximately equal incremental increases", cond := ["requirements of paragraph (b)(6) apply"], refs := [⟨UsLaw.Cfr.T49.«s192.557», "b/6", some 9⟩], quote := "must be at least two approximately equal" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.557», "d", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.557», "d/1", some 12⟩, rules := [{ kind := .duty, who := "operator", what := "assume pipe support conditions for stress estimation", cond := ["cast or ductile iron records incomplete", "original laying conditions unknown"], refs := [⟨UsLaw.Cfr.T49.«s192.557», "d", some 11⟩], quote := "operator shall assume that cast iron pipe" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.557», "d/2", some 13⟩, rules := [{ kind := .duty, who := "operator", what := "measure cover in at least 3 places and use greatest", cond := ["cast or ductile iron records incomplete"], exc := ["actual maximum cover depth is known"], refs := [⟨UsLaw.Cfr.T49.«s192.557», "d", some 11⟩], quote := "operator shall measure the actual cover in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.557», "d/3", some 14⟩, rules := [{ kind := .duty, who := "operator", what := "determine wall thickness from at least 3 coupons with allowance", cond := ["cast or ductile iron records incomplete"], exc := ["actual nominal wall thickness is known"], refs := [⟨UsLaw.Cfr.T49.«s192.557», "d", some 11⟩], quote := "operator shall determine the wall thickness by" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.557», "d/4", some 15⟩, rules := [{ kind := .duty, who := "operator", what := "assume pit cast bursting and rupture strengths", cond := ["cast iron pipe records incomplete"], exc := ["pipe manufacturing process is known"], refs := [⟨UsLaw.Cfr.T49.«s192.557», "d", some 11⟩], quote := "operator shall assume that the pipe is" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s192_59 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.59»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.59», "a", some 0⟩, rules := [{ kind := .effect, who := "new plastic pipe", what := "qualified for use under this part", cond := ["manufactured per listed spec, chemical-resistant, and free of visible defects"], refs := [⟨UsLaw.Cfr.T49.«s192.59», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s192.59», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s192.59», "a/3", some 3⟩], quote := "New plastic pipe is qualified for" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.59», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.59», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.59», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.59», "b", some 4⟩, rules := [{ kind := .effect, who := "used plastic pipe", what := "qualified for use under this part", cond := ["meets listed spec, chemical-resistant, gas-only, within tolerances, and defect-free"], refs := [⟨UsLaw.Cfr.T49.«s192.59», "b/1", some 5⟩, ⟨UsLaw.Cfr.T49.«s192.59», "b/2", some 6⟩, ⟨UsLaw.Cfr.T49.«s192.59», "b/3", some 7⟩, ⟨UsLaw.Cfr.T49.«s192.59», "b/4", some 8⟩, ⟨UsLaw.Cfr.T49.«s192.59», "b/5", some 9⟩], quote := "Used plastic pipe is qualified for" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.59», "b/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.59», "b/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.59», "b/3", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.59», "b/4", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.59», "b/5", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.59», "c", some 10⟩, rules := [{ kind := .permission, who := "operator", what := "use plastic pipe of intermediate diameter", cond := ["impractical to use listed diameter", "meets strength, design, and compounds criteria"], refs := [⟨UsLaw.Cfr.T49.«s192.59», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s192.59», "b/1", some 5⟩, ⟨UsLaw.Cfr.T49.«s192.59», "c/1", some 11⟩, ⟨UsLaw.Cfr.T49.«s192.59», "c/2", some 12⟩], quote := "pipe of a diameter between the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.59», "c/1", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.59», "c/2", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.59», "d", some 13⟩, rules := [{ kind := .prohibition, who := "any person", what := "not allow rework or regrind material in plastic pipe after March 6, 2015", when := "produced after March 6, 2015", quote := "Rework and/or regrind material is not" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s192_601 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.601»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.601», "", none⟩, rules := [{ kind := .purpose, who := "subpart", what := "prescribe minimum requirements for operating pipeline facilities", quote := "This subpart prescribes minimum requirements for" }] }],
-    worded := [none] }
-
-noncomputable def c_s192_603 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.603»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.603», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "operate pipeline segment not in accordance with subpart", quote := "No person may operate a segment of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.603», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "keep records necessary to administer § 192.605 procedures", refs := [⟨UsLaw.Cfr.T49.«s192.605», "", none⟩], quote := "Each operator shall keep records necessary to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.603», "c", some 2⟩, rules := [{ kind := .power, who := "Associate Administrator or State Agency", what := "require operator to amend plans and procedures", when := "after notice and opportunity for hearing", refs := [⟨UsLaw.Cfr.T49.«s190.206», "", none⟩], quote := "require the operator to amend its plans" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s192_605 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.605»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.605», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "prepare and follow manual of written O&M and emergency procedures", quote := "prepare and follow for each pipeline, a" },
-        { kind := .duty, who := "operator", what := "include procedures for abnormal operations in manual", scope := "transmission lines", quote := "manual must also include procedures for handling" },
-        { kind := .duty, who := "operator", what := "review and update manual within 15 months and annually", quote := "reviewed and updated by the operator at" },
-        { kind := .duty, who := "operator", what := "prepare manual before pipeline system operations commence", when := "before operations of a pipeline system commence", quote := "manual must be prepared before operations of" },
-        { kind := .duty, who := "operator", what := "keep appropriate parts of manual at O&M work locations", quote := "Appropriate parts of the manual must be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.605», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.605», "b/1", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "include O&M and repair procedures under subparts L and M", refs := [⟨UsLaw.Cfr.T49.«s192.605», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s192.605», "b", some 1⟩], quote := "Operating, maintaining, and repairing the pipeline" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.605», "b/2", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "include corrosion control procedures under subpart I", refs := [⟨UsLaw.Cfr.T49.«s192.605», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s192.605», "b", some 1⟩], quote := "Controlling corrosion in accordance with the operations" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.605», "b/3", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "include procedures making records, maps, and history available", refs := [⟨UsLaw.Cfr.T49.«s192.605», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s192.605», "b", some 1⟩], quote := "Making construction records, maps, and operating" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.605», "b/4", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "include procedures gathering incident reporting data under Part 191", refs := [⟨UsLaw.Cfr.T49.«s192.605», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s192.605», "b", some 1⟩], quote := "Gathering of data needed for reporting incidents" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.605», "b/5", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "include procedures for starting up and shutting down pipeline", refs := [⟨UsLaw.Cfr.T49.«s192.605», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s192.605», "b", some 1⟩], quote := "Starting up and shutting down any part" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.605», "b/6", some 7⟩, rules := [{ kind := .duty, who := "operator", what := "include procedures for maintaining compressor stations", refs := [⟨UsLaw.Cfr.T49.«s192.605», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s192.605», "b", some 1⟩], quote := "Maintaining compressor stations, including provisions for" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.605», "b/7", some 8⟩, rules := [{ kind := .duty, who := "operator", what := "include procedures for compressor unit operation", refs := [⟨UsLaw.Cfr.T49.«s192.605», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s192.605», "b", some 1⟩], quote := "Starting, operating and shutting down gas" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.605», "b/8", some 9⟩, rules := [{ kind := .duty, who := "operator", what := "include procedures reviewing work and modifying deficient procedures", refs := [⟨UsLaw.Cfr.T49.«s192.605», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s192.605», "b", some 1⟩], quote := "Periodically reviewing the work done by operator" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.605», "b/9", some 10⟩, rules := [{ kind := .duty, who := "operator", what := "include trench safety precautions and rescue equipment procedures", refs := [⟨UsLaw.Cfr.T49.«s192.605», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s192.605», "b", some 1⟩], quote := "Taking adequate precautions in excavated trenches to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.605», "b/10", some 11⟩, rules := [{ kind := .duty, who := "operator", what := "include systematic inspection procedures for pipe/bottle holders", refs := [⟨UsLaw.Cfr.T49.«s192.605», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s192.605», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s192.605», "b/10/i", some 12⟩, ⟨UsLaw.Cfr.T49.«s192.605», "b/10/ii", some 13⟩, ⟨UsLaw.Cfr.T49.«s192.605», "b/10/iii", some 14⟩], quote := "Systematic and routine testing and inspection of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.605», "b/10/i", some 12⟩, rules := [{ kind := .duty, who := "operator", what := "provide for detecting external corrosion before strength impaired", refs := [⟨UsLaw.Cfr.T49.«s192.605», "b/10", some 11⟩], quote := "Provision for detecting external corrosion before the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.605», "b/10/ii", some 13⟩, rules := [{ kind := .duty, who := "operator", what := "provide for periodic gas sampling and dew point testing", refs := [⟨UsLaw.Cfr.T49.«s192.605», "b/10", some 11⟩], quote := "Periodic sampling and testing of gas in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.605», "b/10/iii", some 14⟩, rules := [{ kind := .duty, who := "operator", what := "provide for periodic inspection of pressure limiting equipment", refs := [⟨UsLaw.Cfr.T49.«s192.605», "b/10", some 11⟩], quote := "Periodic inspection and testing of pressure limiting" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.605», "b/11", some 15⟩, rules := [{ kind := .duty, who := "operator", what := "include procedures responding promptly to gas odor reports", exc := ["emergency procedures under § 192.615(a)(3) specifically apply"], refs := [⟨UsLaw.Cfr.T49.«s192.605», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s192.605», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s192.615», "a/3", some 3⟩], quote := "Responding promptly to a report of a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.605», "b/12", some 16⟩, rules := [{ kind := .duty, who := "operator", what := "include procedures implementing control room management", refs := [⟨UsLaw.Cfr.T49.«s192.605», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s192.605», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s192.631», "", none⟩], quote := "Implementing the applicable control room management procedures" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.605», "c", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.605», "c/1", some 18⟩, rules := [{ kind := .duty, who := "operator", what := "include procedures responding to, investigating, and correcting abnormal operations", scope := "transmission lines", refs := [⟨UsLaw.Cfr.T49.«s192.605», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s192.605», "c", some 17⟩, ⟨UsLaw.Cfr.T49.«s192.605», "c/1/i", some 19⟩, ⟨UsLaw.Cfr.T49.«s192.605», "c/1/ii", some 20⟩, ⟨UsLaw.Cfr.T49.«s192.605», "c/1/iii", some 21⟩, ⟨UsLaw.Cfr.T49.«s192.605», "c/1/iv", some 22⟩, ⟨UsLaw.Cfr.T49.«s192.605», "c/1/v", some 23⟩], quote := "Responding to, investigating, and correcting the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.605», "c/1/i", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.605», "c/1/ii", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.605», "c/1/iii", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.605», "c/1/iv", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.605», "c/1/v", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.605», "c/2", some 24⟩, rules := [{ kind := .duty, who := "operator", what := "include procedures checking variations after abnormal operation ends", scope := "transmission lines", refs := [⟨UsLaw.Cfr.T49.«s192.605», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s192.605», "c", some 17⟩], quote := "Checking variations from normal operation after abnormal" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.605», "c/3", some 25⟩, rules := [{ kind := .duty, who := "operator", what := "include procedures notifying personnel when abnormal operation received", scope := "transmission lines", refs := [⟨UsLaw.Cfr.T49.«s192.605», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s192.605», "c", some 17⟩], quote := "Notifying responsible operator personnel when notice of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.605», "c/4", some 26⟩, rules := [{ kind := .duty, who := "operator", what := "include procedures reviewing abnormal operation responses periodically", scope := "transmission lines", refs := [⟨UsLaw.Cfr.T49.«s192.605», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s192.605», "c", some 17⟩], quote := "Periodically reviewing the response of operator personnel" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.605», "c/5", some 27⟩, rules := [{ kind := .exemption, who := "natural gas distribution operators operating transmission lines", what := "exempt from paragraph (c) abnormal operation requirements", refs := [⟨UsLaw.Cfr.T49.«s192.605», "c", some 17⟩], quote := "requirements of this paragraph (c) do not" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.605», "d", some 28⟩, rules := [{ kind := .duty, who := "operator", what := "include instructions to recognize safety-related conditions", refs := [⟨UsLaw.Cfr.T49.«s192.605», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s191.23», "", none⟩], quote := "manual required by paragraph (a) of this" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.605», "e", some 29⟩, rules := [{ kind := .duty, who := "operator", what := "include procedures required by §§ 192.613(a), 192.615, 192.617 in manual", refs := [⟨UsLaw.Cfr.T49.«s192.605», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s192.613», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s192.615», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.617», "", none⟩], quote := "procedures required by §§ 192.613(a), 192.615, and" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29] }
-
-noncomputable def c_s192_607 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.607»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.607», "a", some 0⟩, rules := [{ kind := .duty, who := "onshore steel transmission pipeline operators", what := "document and verify material properties and attributes", refs := [⟨UsLaw.Cfr.T49.«s192.607», "", none⟩], quote := "must document and verify material properties" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.607», "b", some 1⟩, rules := [{ kind := .duty, who := "operators", what := "maintain traceable verifiable complete records for life of pipeline", refs := [⟨UsLaw.Cfr.T49.«s192.624», "c/3", some 28⟩, ⟨UsLaw.Cfr.T49.«s192.712», "", none⟩], quote := "must be maintained for the life" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.607», "c", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "develop and implement procedures for testing material properties", exc := ["traceable verifiable complete records exist"], refs := [⟨UsLaw.Cfr.T49.«s192.607», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s192.607», "c/1", some 3⟩, ⟨UsLaw.Cfr.T49.«s192.607», "c/2", some 4⟩, ⟨UsLaw.Cfr.T49.«s192.607», "c/3", some 5⟩, ⟨UsLaw.Cfr.T49.«s192.607», "c/4", some 6⟩, ⟨UsLaw.Cfr.T49.«s192.607», "c/5", some 7⟩], quote := "operator must develop and implement procedures" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.607», "c/1", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "determine yield and tensile strengths at required test locations", amt := ">= 5 places, >= 2 quadrants, >= 10 readings", quote := "must be determined at a minimum" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.607», "c/2", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "conduct yield and tensile tests on removed cylinder per API 5L", refs := [⟨UsLaw.Cfr.T49.«s192.607», "c", some 2⟩], quote := "must be conducted on each test" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.607», "c/3", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "ensure tests, examinations, and assessments verify necessary properties", quote := "must be appropriate for verifying" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.607», "c/4", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "include accepted industry methods for verifying toughness", cond := ["toughness properties are not documented"], quote := "procedures must include accepted industry methods" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.607», "c/5", some 7⟩, rules := [{ kind := .duty, who := "operator", what := "comply with paragraph (f) for non-line pipe components", refs := [⟨UsLaw.Cfr.T49.«s192.607», "f", some 20⟩], quote := "must comply with paragraph (f)" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.607», "d", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.607», "d/1", some 9⟩, rules := [{ kind := .duty, who := "operator", what := "use nondestructive methods validated by subject matter expert", quote := "Use methods, tools, procedures, and techniques" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.607», "d/2", some 10⟩, rules := [{ kind := .duty, who := "operator", what := "conservatively account for measurement inaccuracy and uncertainty", quote := "Conservatively account for measurement inaccuracy" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.607», "d/3", some 11⟩, rules := [{ kind := .duty, who := "operator", what := "use properly calibrated test equipment prior to usage", quote := "Use test equipment that has been" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.607», "e", some 12⟩, rules := [{ kind := .permission, who := "operator", what := "use sampling program to verify properties of multiple pipe segments", refs := [⟨UsLaw.Cfr.T49.«s192.607», "e/1", some 13⟩, ⟨UsLaw.Cfr.T49.«s192.607», "e/2", some 14⟩, ⟨UsLaw.Cfr.T49.«s192.607», "e/3", some 17⟩, ⟨UsLaw.Cfr.T49.«s192.607», "e/4", some 18⟩, ⟨UsLaw.Cfr.T49.«s192.607», "e/5", some 19⟩], quote := "an operator may use a sampling" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.607», "e/1", some 13⟩, rules := [{ kind := .duty, who := "operator", what := "define separate pipe populations by specified material properties combinations", amt := "<= 2 years date difference", quote := "The operator must define separate populations" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.607», "e/2", some 14⟩, rules := [{ kind := .duty, who := "operator", what := "determine material properties at all eligible exposed pipe excavations", exc := ["pipeline segments exposed pursuant to § 192.614"], refs := [⟨UsLaw.Cfr.T49.«s192.607», "e/1", some 13⟩, ⟨UsLaw.Cfr.T49.«s192.607», "e/2/i", some 15⟩, ⟨UsLaw.Cfr.T49.«s192.607», "e/2/ii", some 16⟩, ⟨UsLaw.Cfr.T49.«s192.614», "", none⟩], quote := "operator must determine material properties at" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.607», "e/2/i", some 15⟩, rules := [{ kind := .effect, who := "operator", what := "excavation limit criterion of one excavation per mile rounded up", quote := "One excavation per mile rounded up" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.607», "e/2/ii", some 16⟩, rules := [{ kind := .effect, who := "operator", what := "excavation limit criterion of 150 excavations", cond := ["population is more than 150 miles"], amt := "150 excavations, > 150 miles", quote := "150 excavations if the population" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.607», "e/3", some 17⟩, rules := [{ kind := .permission, who := "operator", what := "count prior single excavation tests as one sample", refs := [⟨UsLaw.Cfr.T49.«s192.607», "c", some 2⟩, ⟨UsLaw.Cfr.T49.«s192.607», "e", some 12⟩], quote := "may be counted as one sample" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.607», "e/4", some 18⟩, rules := [{ kind := .duty, who := "operator", what := "establish expanded sampling program and notify PHMSA in advance", cond := ["test results inconsistent with expectations or assumptions"], amt := ">= 95% confidence level", refs := [⟨UsLaw.Cfr.T49.«s192.18», "", none⟩], quote := "operator must establish an expanded sampling" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.607», "e/5", some 19⟩, rules := [{ kind := .permission, who := "operator", what := "use alternative statistical sampling approach after advance PHMSA notification", amt := ">= 95% confidence level", refs := [⟨UsLaw.Cfr.T49.«s192.607», "e/2", some 14⟩, ⟨UsLaw.Cfr.T49.«s192.18», "", none⟩], quote := "operator may use an alternative statistical" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.607», "f", some 20⟩, rules := [{ kind := .duty, who := "operator", what := "develop and implement procedures establishing ANSI or pressure ratings", refs := [⟨UsLaw.Cfr.T49.«s192.607», "c", some 2⟩, ⟨UsLaw.Cfr.T49.«s192.7», "", none⟩], quote := "operator must develop and implement procedures" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.607», "f/1", some 21⟩, rules := [{ kind := .exemption, who := "operators", what := "testing chemical and mechanical properties of specified station components", quote := "Operators are not required to test" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.607», "f/2", some 22⟩, rules := [{ kind := .duty, who := "operator", what := "verify material properties for specified non-line pipe components", refs := [⟨UsLaw.Cfr.T49.«s192.607», "f/2/i", some 23⟩, ⟨UsLaw.Cfr.T49.«s192.607», "f/2/ii", some 24⟩, ⟨UsLaw.Cfr.T49.«s192.607», "f/2/iii", some 25⟩], quote := "Verification of material properties is required" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.607», "f/2/i", some 23⟩, rules := [{ kind := .effect, who := "component", what := "subject to verification if larger than 2 inches outside diameter", amt := "> 2 inches nominal outside diameter", quote := "Larger than 2 inches in nominal" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.607», "f/2/ii", some 24⟩, rules := [{ kind := .effect, who := "component", what := "subject to verification if material grade is 42000 psi or greater", amt := ">= 42000 psi", quote := "Material grades of 42,000 psi" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.607», "f/2/iii", some 25⟩, rules := [{ kind := .effect, who := "component", what := "subject to verification if directly installed and unisolable from pressure", quote := "directly installed on the pipeline and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.607», "f/3", some 26⟩, rules := [{ kind := .duty, who := "operator", what := "base non-line component procedures on specifications and document determination", quote := "Procedures for establishing material properties of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.607», "g", some 27⟩, rules := [{ kind := .prohibition, who := "operator", what := "use determined properties to raise material grade or specification", exc := ["original grade unknown and MAOP based on assumed yield strength"], amt := "24000 psi yield strength", refs := [⟨UsLaw.Cfr.T49.«s192.107», "b/2", some 5⟩], quote := "cannot be used to raise the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
-
-noncomputable def c_s192_609 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.609»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.609», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "immediately study specified factors upon indicated class location change", refs := [⟨UsLaw.Cfr.T49.«s192.609», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s192.609», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s192.609», "c", some 2⟩, ⟨UsLaw.Cfr.T49.«s192.609», "d", some 3⟩, ⟨UsLaw.Cfr.T49.«s192.609», "e", some 4⟩, ⟨UsLaw.Cfr.T49.«s192.609», "f", some 5⟩], quote := "operator shall immediately make a study" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.609», "a", some 0⟩, rules := [{ kind := .effect, who := "study factor", what := "present class location for the segment involved", quote := "The present class location for the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.609», "b", some 1⟩, rules := [{ kind := .effect, who := "study factor", what := "original design, construction, testing procedures compared to present requirements", quote := "The design, construction, and testing procedures" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.609», "c", some 2⟩, rules := [{ kind := .effect, who := "study factor", what := "physical condition of the segment from available records", quote := "The physical condition of the segment" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.609», "d", some 3⟩, rules := [{ kind := .effect, who := "study factor", what := "operating and maintenance history of the segment", quote := "The operating and maintenance history of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.609», "e", some 4⟩, rules := [{ kind := .effect, who := "study factor", what := "maximum actual operating pressure and corresponding operating hoop stress", quote := "The maximum actual operating pressure and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.609», "f", some 5⟩, rules := [{ kind := .effect, who := "study factor", what := "actual area affected by density increase and physical barriers", quote := "The actual area affected by the" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s192_610 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.610»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.610», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "apply valve spacing rules and install valves including RMVs", cond := ["post-10/5/2022 class change causes >= 2 miles replacement within 5 miles"], when := "within 24 months of class change", amt := ">= 2 miles replacement, 5 miles, 24 months", refs := [⟨UsLaw.Cfr.T49.«s192.179», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.611», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.611», "d", some 47⟩, ⟨UsLaw.Cfr.T49.«s192.619», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.620», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.634», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.636», "", none⟩], quote := "operator must install valves, including rupture-mitigation" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.610», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.610», "b/1", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "comply with valve spacing requirements of § 192.179(a)", cond := ["class change causes < 2 miles replacement within 5 miles"], exc := ["c"], when := "within 24 months of class change", refs := [⟨UsLaw.Cfr.T49.«s192.179», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s192.611», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.611», "d", some 47⟩, ⟨UsLaw.Cfr.T49.«s192.619», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.620», "", none⟩], quote := "Comply with the valve spacing requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.610», "b/2", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "install or use RMVs or equivalent technology <= 20 miles apart", cond := ["class change causes < 2 miles replacement within 5 miles"], exc := ["c"], when := "within 24 months of class change", amt := "<= 20 miles", refs := [⟨UsLaw.Cfr.T49.«s192.611», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.611», "d", some 47⟩, ⟨UsLaw.Cfr.T49.«s192.619», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.620», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.636», "", none⟩], quote := "Install or use existing RMVs or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.610», "c", some 4⟩, rules := [{ kind := .exemption, who := "pipeline replacements", what := "paragraph (b) does not apply to replacements < 1,000 feet per mile", amt := "< 1000 feet, within 1 contiguous mile, 24-month period", refs := [⟨UsLaw.Cfr.T49.«s192.610», "b", some 1⟩], quote := "provisions of paragraph (b) of this" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s192_611 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.611»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.611», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "confirm or revise segment MAOP according to specified criteria", cond := ["MAOP hoop stress incommensurate with class and condition satisfactory"], refs := [⟨UsLaw.Cfr.T49.«s192.611», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s192.611», "a/2", some 4⟩, ⟨UsLaw.Cfr.T49.«s192.611», "a/3", some 5⟩, ⟨UsLaw.Cfr.T49.«s192.611», "a/4", some 9⟩], quote := "maximum allowable operating pressure of that" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.611», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.611», "a/1/i", some 2⟩, rules := [{ kind := .effect, who := "MAOP", what := "MAOP and maximum hoop stress based on previous 8-hour test", amt := "0.8 / 0.667 / 0.555 test pressure, 72% / 60% / 50% SMYS", refs := [⟨UsLaw.Cfr.T49.«s192.611», "a", some 0⟩], quote := "maximum allowable operating pressure is 0.8" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.611», "a/1/ii", some 3⟩, rules := [{ kind := .effect, who := "alternative MAOP", what := "alternative MAOP and maximum hoop stress based on previous test", amt := "0.8 / 0.667 test pressure, 80% / 67% SMYS", refs := [⟨UsLaw.Cfr.T49.«s192.611», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s192.620», "", none⟩], quote := "alternative maximum allowable operating pressure is" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.611», "a/2", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "reduce MAOP so hoop stress meets new segment limits", refs := [⟨UsLaw.Cfr.T49.«s192.611», "a", some 0⟩], quote := "maximum allowable operating pressure of the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.611», "a/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.611», "a/3/i", some 6⟩, rules := [{ kind := .effect, who := "MAOP", what := "MAOP after requalification test under subpart J", amt := "0.8 / 0.667 / 0.555 test pressure", refs := [⟨UsLaw.Cfr.T49.«s192.611», "a/3", some 5⟩], quote := "maximum allowable operating pressure after the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.611», "a/3/ii", some 7⟩, rules := [{ kind := .prohibition, who := "operator", what := "exceed specified SMYS hoop stress percentages following requalification test", amt := "<= 72% / 60% / 50% SMYS", refs := [⟨UsLaw.Cfr.T49.«s192.611», "a/3", some 5⟩], quote := "corresponding hoop stress may not exceed" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.611», "a/3/iii", some 8⟩, rules := [{ kind := .effect, who := "alternative MAOP", what := "alternative MAOP and hoop stress limits following requalification test", amt := "0.8 / 0.667 test pressure, 80% / 67% SMYS", refs := [⟨UsLaw.Cfr.T49.«s192.611», "a/3", some 5⟩, ⟨UsLaw.Cfr.T49.«s192.620», "", none⟩], quote := "alternative maximum allowable operating pressure after" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.611», "a/4", some 9⟩, rules := [{ kind := .permission, who := "operator", what := "confirm MAOP of eligible Class 3 segment per subpart O", refs := [⟨UsLaw.Cfr.T49.«s192.611», "a/4/i", some 10⟩, ⟨UsLaw.Cfr.T49.«s192.611», "a/4/ii", some 24⟩], quote := "maximum allowable operating pressure of an" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.611», "a/4/i", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.611», "a/4/i/A", some 11⟩, rules := [{ kind := .duty, who := "operator", what := "conduct baseline assessment and remediate immediate and one-year conditions", when := "by 2028-03-16 or within 24 months of class change", refs := [⟨UsLaw.Cfr.T49.«s192.611», "", none⟩], quote := "Conduct a baseline assessment of the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.611», "a/4/i/B", some 12⟩, rules := [{ kind := .duty, who := "operator", what := "pressure test eligible Class 3 segment to >= 1.25 times MAOP", when := "by 2028-03-16 or within 24 months of class change", amt := ">= 1.25 times MAOP", quote := "Test the eligible Class 3 segment" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.611», "a/4/i/C", some 13⟩, rules := [{ kind := .duty, who := "operator", what := "confirm traceable complete records or obtain records per § 192.607", when := "by 2028-03-16 or within 24 months of class change", refs := [⟨UsLaw.Cfr.T49.«s192.607», "", none⟩], quote := "Confirm that the eligible Class 3" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.611», "a/4/i/D", some 14⟩, rules := [{ kind := .duty, who := "operator", what := "install or use RMVs on both sides and crossover valves", when := "by 2028-03-16 or within 24 months of class change", refs := [⟨UsLaw.Cfr.T49.«s192.179», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.634», "b/3", some 7⟩, ⟨UsLaw.Cfr.T49.«s192.634», "b/4", some 8⟩], quote := "Install, or use existing, valves such" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.611», "a/4/i/E", some 15⟩, rules := [{ kind := .duty, who := "operator", what := "install cathodic protection test stations spaced at most 1/2 mile", when := "by 2028-03-16 or within 24 months of class change", amt := "<= 1/2 mile", refs := [⟨UsLaw.Cfr.T49.«s192.469», "", none⟩], quote := "Install, if not already present, at" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.611», "a/4/i/F", some 16⟩, rules := [{ kind := .duty, who := "operator", what := "perform depth of cover survey and remediate nonconforming locations", when := "by 2028-03-16 or within 24 months of class change", refs := [⟨UsLaw.Cfr.T49.«s192.327», "", none⟩], quote := "Perform a depth of cover survey" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.611», "a/4/i/G", some 17⟩, rules := [{ kind := .duty, who := "operator", what := "perform coating survey and remediate per § 192.461(f)-(h) upon conditions", when := "by 2028-03-16 or within 24 months of class change", refs := [⟨UsLaw.Cfr.T49.«s192.611», "a/4/i/G/1", some 18⟩, ⟨UsLaw.Cfr.T49.«s192.611», "a/4/i/G/2", some 19⟩, ⟨UsLaw.Cfr.T49.«s192.611», "a/4/i/G/3", some 20⟩, ⟨UsLaw.Cfr.T49.«s192.611», "a/4/i/G/4", some 21⟩, ⟨UsLaw.Cfr.T49.«s192.611», "a/4/i/G/5", some 22⟩, ⟨UsLaw.Cfr.T49.«s192.461», "f", some 10⟩, ⟨UsLaw.Cfr.T49.«s192.461», "g", some 11⟩, ⟨UsLaw.Cfr.T49.«s192.461», "h", some 12⟩], quote := "Perform a coating survey of the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.611», "a/4/i/G/1", some 18⟩, rules := [{ kind := .effect, who := "condition", what := "ineffective external coating as defined in § 192.457", refs := [⟨UsLaw.Cfr.T49.«s192.457», "", none⟩], quote := "Ineffective external coating, as defined in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.611», "a/4/i/G/2", some 19⟩, rules := [{ kind := .effect, who := "condition", what := "cathodic protection measured using 100 mV negative polarization shift", amt := "100 mV", quote := "Adequacy of cathodic protection is measured" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.611», "a/4/i/G/3", some 20⟩, rules := [{ kind := .effect, who := "condition", what := "linear anodes required to maintain cathodic protection", refs := [⟨UsLaw.Cfr.T49.«s192.463», "", none⟩], quote := "Linear anodes are required to maintain" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.611», "a/4/i/G/4", some 21⟩, rules := [{ kind := .effect, who := "condition", what := "tape wraps or shrink sleeves present", quote := "Tape wraps or shrink sleeves; or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.611», "a/4/i/G/5", some 22⟩, rules := [{ kind := .effect, who := "condition", what := "history of shielding pipe from cathodic protection", quote := "A history of shielding pipe from" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.611», "a/4/i/H", some 23⟩, rules := [{ kind := .duty, who := "operator", what := "notify PHMSA MAOP is being confirmed under paragraph (a)(4)", when := "by 2028-03-16 or within 24 months of class change", refs := [⟨UsLaw.Cfr.T49.«s192.611», "a/4", some 9⟩, ⟨UsLaw.Cfr.T49.«s192.18», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s192.18», "b", some 3⟩], quote := "Notify PHMSA in accordance with § 192.18(a)" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.611», "a/4/ii", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.611», "a/4/ii/A", some 25⟩, rules := [{ kind := .prohibition, who := "operator", what := "transport gas containing prohibited concentrations of CO2, water, or H2S", exc := ["abnormal operations"], amt := "<= 3% CO2, <= 7 lbs water/MMcf, <= 1 grain H2S/100 cf", refs := [⟨UsLaw.Cfr.T49.«s192.611», "a/4/ii/A/1", some 26⟩, ⟨UsLaw.Cfr.T49.«s192.611», "a/4/ii/A/2", some 27⟩, ⟨UsLaw.Cfr.T49.«s192.611», "a/4/ii/A/3", some 28⟩], quote := "gas transported in the eligible Class" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.611», "a/4/ii/A/1", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.611», "a/4/ii/A/2", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.611», "a/4/ii/A/3", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.611», "a/4/ii/B", some 29⟩, rules := [{ kind := .duty, who := "operator", what := "perform close interval surveys, evaluate, and remediate within 1 year", when := "<= 5 ft intervals, >= once per 7 calendar years, <= 90 months", amt := "<= 5 feet, <= 90 months, within 1 year", refs := [⟨UsLaw.Cfr.T49.«s192.463», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.465», "", none⟩], quote := "Perform close interval surveys of the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.611», "a/4/ii/C", some 30⟩, rules := [{ kind := .duty, who := "operator", what := "perform right-of-way patrols at least monthly", when := ">= once per month, intervals <= 45 days", amt := "<= 45 days", refs := [⟨UsLaw.Cfr.T49.«s192.705», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s192.705», "c", some 2⟩], quote := "Perform right-of-way patrols of the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.611», "a/4/ii/D", some 31⟩, rules := [{ kind := .duty, who := "operator", what := "perform leakage surveys at least four times each calendar year", when := ">= 4 times per calendar year, intervals <= 4.5 months", amt := "<= 4.5 months", refs := [⟨UsLaw.Cfr.T49.«s192.706», "", none⟩], quote := "Perform leakage surveys of the eligible" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.611», "a/4/ii/E", some 32⟩, rules := [{ kind := .duty, who := "operator", what := "maintain line markers and replace missing markers within 30 days", when := "replace within 30 days of discovery", amt := "within 30 days", refs := [⟨UsLaw.Cfr.T49.«s192.707», "", none⟩], quote := "Install, if not already present, line" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.611», "a/4/ii/F", some 33⟩, rules := [{ kind := .duty, who := "operator", what := "clear shorted casings or minimize corrosion within 1 year", when := "within 1 year of identifying short", amt := "within 1 year", quote := "Clear shorted casings in the eligible" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.611», "a/4/ii/G", some 34⟩, rules := [{ kind := .duty, who := "operator", what := "conduct class location study at least annually", when := ">= once per calendar year, intervals <= 15 months", amt := "<= 15 months", refs := [⟨UsLaw.Cfr.T49.«s192.609», "", none⟩], quote := "Conduct a class location study of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.611», "a/4/ii/H", some 35⟩, rules := [{ kind := .duty, who := "operator", what := "examine exposed pipe and welds for cracking, analyze, and remediate", refs := [⟨UsLaw.Cfr.T49.«s192.611», "a/4", some 9⟩, ⟨UsLaw.Cfr.T49.«s192.712», "", none⟩], quote := "examine the pipe and weld surfaces" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.611», "a/4/ii/I", some 36⟩, rules := [{ kind := .duty, who := "operator", what := "reassess and remediate eligible Class 3 inspection area", refs := [⟨UsLaw.Cfr.T49.«s192.611», "a/4", some 9⟩], quote := "eligible Class 3 inspection area must" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.611», "a/4/iii", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.611», "a/4/iii/A", some 38⟩, rules := [{ kind := .duty, who := "operator", what := "validate in-line inspection results per API Std 1163 to level 2", amt := "80% confidence level or 100% anomalies", refs := [⟨UsLaw.Cfr.T49.«s192.7», "", none⟩], quote := "Validate the results of any in-line" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.611», "a/4/iii/B", some 39⟩, rules := [{ kind := .prohibition, who := "operator", what := "use direct assessment as integrity assessment method for inspection area", quote := "Not use direct assessment as an" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.611», "a/4/iii/C", some 40⟩, rules := [{ kind := .duty, who := "operator", what := "use 1.39 MAOP factor to determine predicted failure pressure", amt := "1.39 times MAOP", quote := "Use a factor 1.39 times" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.611», "a/4/iv", some 41⟩, rules := [{ kind := .duty, who := "operator", what := "confirm or revise MAOP per (a)(1)-(3) after leak or rupture", when := "within 24 months of leak or rupture", amt := "within 24 months", refs := [⟨UsLaw.Cfr.T49.«s192.611», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s192.611», "a/2", some 4⟩, ⟨UsLaw.Cfr.T49.«s192.611», "a/3", some 5⟩], quote := "operator must confirm or revise the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.611», "a/4/v", some 42⟩, rules := [{ kind := .duty, who := "operator", what := "keep record of compliance actions for pipeline life", quote := "operator must keep for the life" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.611», "a/4/vi", some 43⟩, rules := [{ kind := .prohibition, who := "operator", what := "confirm MAOP producing hoop stress exceeding 72% or 60% of SMYS", amt := "<= 72% SMYS (Class 1 design), <= 60% SMYS (Class 2 design)", quote := "may not produce a corresponding hoop" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.611», "a/4/vii", some 44⟩, rules := [{ kind := .prohibition, who := "operator", what := "confirm MAOP under paragraph (a)(4) for gathering or distribution lines", refs := [⟨UsLaw.Cfr.T49.«s192.611», "a/4", some 9⟩], quote := "Confirmation of maximum allowable operating pressure" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.611», "b", some 45⟩, rules := [{ kind := .prohibition, who := "operator", what := "exceed MAOP established before confirmation or revision", quote := "may not exceed the maximum allowable" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.611», "c", some 46⟩, rules := [{ kind := .effect, who := "pipeline segment", what := "MAOP confirmation or revision does not preclude uprating rules application", refs := [⟨UsLaw.Cfr.T49.«s192.553», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.555», "", none⟩], quote := "does not preclude the application of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.611», "d", some 47⟩, rules := [{ kind := .duty, who := "operator", what := "complete MAOP confirmation or revision within 24 months of class change", when := "within 24 months of class location change", amt := "24 months", refs := [⟨UsLaw.Cfr.T49.«s192.611», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s192.611», "a/2", some 4⟩, ⟨UsLaw.Cfr.T49.«s192.611», "a/3", some 5⟩, ⟨UsLaw.Cfr.T49.«s192.611», "a/4", some 9⟩, ⟨UsLaw.Cfr.T49.«s192.611», "d/1", some 48⟩, ⟨UsLaw.Cfr.T49.«s192.611», "d/2", some 49⟩, ⟨UsLaw.Cfr.T49.«s192.611», "d/3", some 50⟩, ⟨UsLaw.Cfr.T49.«s192.609», "", none⟩], quote := "Confirmation or revision of maximum allowable" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.611», "d/1", some 48⟩, rules := [{ kind := .duty, who := "operator", what := "comply with § 192.555(b)(1), (2), and (e) before restoring MAOP", refs := [⟨UsLaw.Cfr.T49.«s192.555», "b/1", some 2⟩, ⟨UsLaw.Cfr.T49.«s192.555», "b/2", some 3⟩, ⟨UsLaw.Cfr.T49.«s192.555», "e", some 11⟩], quote := "Comply with the requirements of § 192.555(b)(1)" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.611», "d/2", some 49⟩, rules := [{ kind := .duty, who := "operator", what := "comply with subpart O for MAOP increases before restoring MAOP", quote := "Comply with the requirements in subpart" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.611», "d/3", some 50⟩, rules := [{ kind := .duty, who := "operator", what := "complete all requirements of paragraph (a)(4)(i) before restoring MAOP", refs := [⟨UsLaw.Cfr.T49.«s192.611», "a/4/i", some 10⟩], quote := "Complete all requirements of paragraph (a)(4)(i)" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50] }
-
-noncomputable def c_s192_612 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.612»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.612», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "follow procedure identifying shallow pipelines at risk", scope := "Gulf of America and inlets", quote := "Each operator shall prepare and follow" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.612», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "conduct periodic underwater inspections based on risk", scope := "Gulf of America and inlets", quote := "Each operator shall conduct appropriate periodic" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.612», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.612», "c/1", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "notify NRC within 24 hours of discovery", when := "within 24 hours after discovery", quote := "notify the National Response Center" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.612», "c/2", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "mark pipeline location per 33 CFR 64", when := "within 7 days after discovery", quote := "mark the location of the pipeline" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.612», "c/3", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "bury pipeline 36 inches below bottom", when := "within 6 months after discovery", quote := "bury the pipeline so that" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.612», "c/3/i", some 6⟩, rules := [{ kind := .permission, who := "operator", what := "employ engineered alternatives meeting burial protection", quote := "may employ engineered alternatives to burial" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.612», "c/3/ii", some 7⟩, rules := [{ kind := .duty, who := "operator", what := "notify OPS and justify delay if permit delayed", quote := "must notify OPS; specify whether the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s192_613 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.613»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.613», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "have procedure for continuing surveillance of facilities", quote := "Each operator shall have a procedure" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.613», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "recondition, phase out, or reduce pressure", cond := ["segment in unsatisfactory condition without immediate hazard"], refs := [⟨UsLaw.Cfr.T49.«s192.619», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s192.619», "b", some 9⟩], quote := "the operator shall initiate a program" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.613», "c", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "inspect potentially affected onshore transmission facilities", when := "following extreme weather event or natural disaster", quote := "an operator must inspect all potentially" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.613», "c/1", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "assess event and pipeline characteristics determining method", refs := [⟨UsLaw.Cfr.T49.«s192.613», "c/1", some 3⟩], quote := "An operator must assess the nature" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.613», "c/2", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "commence inspection or notify PHMSA Region Director", when := "within 72 hours of safe access", refs := [⟨UsLaw.Cfr.T49.«s192.613», "c", some 2⟩, ⟨UsLaw.Cfr.T49.«s192.613», "c/1", some 3⟩], quote := "An operator must commence the inspection" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.613», "c/3", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "take prompt remedial action ensuring safe operation", refs := [⟨UsLaw.Cfr.T49.«s192.613», "c", some 2⟩], quote := "An operator must take prompt and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.613», "c/3/i", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.613», "c/3/ii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.613», "c/3/iii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.613», "c/3/iv", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.613», "c/3/v", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.613», "c/3/vi", some 11⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s192_614 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.614»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.614», "a", some 0⟩, rules := [{ kind := .duty, who := "operator of a buried pipeline", what := "carry out written damage prevention program", exc := ["offshore", "physically controlled access"], refs := [⟨UsLaw.Cfr.T49.«s192.614», "d", some 18⟩, ⟨UsLaw.Cfr.T49.«s192.614», "e", some 22⟩], quote := "each operator of a buried pipeline" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.614», "b", some 1⟩, rules := [{ kind := .permission, who := "operator", what := "comply with requirements through public service program", refs := [⟨UsLaw.Cfr.T49.«s192.614», "c", some 7⟩], quote := "An operator may comply with any" },
-        { kind := .duty, who := "operator", what := "participate in qualified one-call system", refs := [⟨UsLaw.Cfr.T49.«s192.614», "c/3", some 12⟩, ⟨UsLaw.Cfr.T49.«s192.614», "b/1", some 2⟩, ⟨UsLaw.Cfr.T49.«s192.614», "b/2", some 3⟩], quote := "must perform the duties of paragraph" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.614», "b/1", some 2⟩, rules := [{ kind := .definition, who := "qualified one-call system", what := "state-adopted damage prevention program under 198.37", refs := [⟨UsLaw.Cfr.T49.«s198.37», "", none⟩], quote := "The state has adopted a one-call" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.614», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.614», "b/2/i", some 4⟩, rules := [{ kind := .definition, who := "qualified one-call system", what := "system operated under 198.39, operator participation, proportionate fee", refs := [⟨UsLaw.Cfr.T49.«s198.39», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.614», "b/2/ii", some 5⟩, ⟨UsLaw.Cfr.T49.«s192.614», "b/2/iii", some 6⟩], quote := "Is operated in accordance with § 198.39" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.614», "b/2/ii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.614», "b/2/iii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.614», "c", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.614», "c/1", some 8⟩, rules := [{ kind := .duty, who := "operator", what := "identify persons normally engaging in excavation", refs := [⟨UsLaw.Cfr.T49.«s192.614», "a", some 0⟩], quote := "Include the identity, on a current" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.614», "c/2", some 9⟩, rules := [{ kind := .duty, who := "operator", what := "notify public and excavators of program", refs := [⟨UsLaw.Cfr.T49.«s192.614», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s192.614», "c/1", some 8⟩, ⟨UsLaw.Cfr.T49.«s192.614», "c/2/i", some 10⟩, ⟨UsLaw.Cfr.T49.«s192.614», "c/2/ii", some 11⟩], quote := "Provides for notification of the public" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.614», "c/2/i", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.614», "c/2/ii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.614», "c/3", some 12⟩, rules := [{ kind := .duty, who := "operator", what := "provide means of receiving excavation notifications", refs := [⟨UsLaw.Cfr.T49.«s192.614», "a", some 0⟩], quote := "Provide a means of receiving and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.614», "c/4", some 13⟩, rules := [{ kind := .duty, who := "operator", what := "provide actual notification of temporary marking types", refs := [⟨UsLaw.Cfr.T49.«s192.614», "a", some 0⟩], quote := "provide for actual notification of persons" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.614», "c/5", some 14⟩, rules := [{ kind := .duty, who := "operator", what := "provide temporary marking of buried pipelines", refs := [⟨UsLaw.Cfr.T49.«s192.614», "a", some 0⟩], quote := "Provide for temporary marking of buried" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.614», "c/6", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.614», "c/6/i", some 16⟩, rules := [{ kind := .duty, who := "operator", what := "inspect pipelines during and after excavation activities", refs := [⟨UsLaw.Cfr.T49.«s192.614», "a", some 0⟩], quote := "The inspection must be done as" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.614», "c/6/ii", some 17⟩, rules := [{ kind := .duty, who := "operator", what := "include leakage surveys during blasting inspection", refs := [⟨UsLaw.Cfr.T49.«s192.614», "a", some 0⟩], quote := "In the case of blasting, any" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.614», "d", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.614», "d/1", some 19⟩, rules := [{ kind := .exemption, who := "operator", what := "program not required for offshore pipelines", refs := [⟨UsLaw.Cfr.T49.«s192.614», "", none⟩], quote := "Pipelines located offshore." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.614», "d/2", some 20⟩, rules := [{ kind := .exemption, who := "operator", what := "onshore Class 1 or 2 pipelines exempt", when := "until September 20, 1995", refs := [⟨UsLaw.Cfr.T49.«s192.614», "", none⟩], quote := "in Class 1 or 2 locations" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.614», "d/3", some 21⟩, rules := [{ kind := .exemption, who := "operator", what := "pipelines with physically controlled access exempt", refs := [⟨UsLaw.Cfr.T49.«s192.614», "", none⟩], quote := "Pipelines to which access is physically" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.614», "e", some 22⟩, rules := [{ kind := .exemption, who := "non-municipality non-transportation gas pipeline operators", what := "need not write program or notify excavators", refs := [⟨UsLaw.Cfr.T49.«s192.614», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s192.614», "c/1", some 8⟩, ⟨UsLaw.Cfr.T49.«s192.614», "c/2", some 9⟩, ⟨UsLaw.Cfr.T49.«s192.614», "e/1", some 23⟩, ⟨UsLaw.Cfr.T49.«s192.614», "e/2", some 24⟩], quote := "need not comply with the following" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.614», "e/1", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.614», "e/2", some 24⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
-
-noncomputable def c_s192_615 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.615»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.615», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "establish written emergency procedures", quote := "Each operator shall establish written procedures" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.615», "a/1", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "provide for receiving and classifying emergency notices", refs := [⟨UsLaw.Cfr.T49.«s192.615», "a", some 0⟩], quote := "Receiving, identifying, and classifying notices" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.615», "a/2", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "maintain communications with PSAP and officials", refs := [⟨UsLaw.Cfr.T49.«s192.615», "a", some 0⟩], quote := "Establishing and maintaining adequate means of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.615», "a/3", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "provide prompt response to emergency notices", refs := [⟨UsLaw.Cfr.T49.«s192.615», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s192.615», "a/3/i", some 4⟩, ⟨UsLaw.Cfr.T49.«s192.615», "a/3/ii", some 5⟩, ⟨UsLaw.Cfr.T49.«s192.615», "a/3/iii", some 6⟩, ⟨UsLaw.Cfr.T49.«s192.615», "a/3/iv", some 7⟩], quote := "Prompt and effective response to a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.615», "a/3/i", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.615», "a/3/ii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.615», "a/3/iii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.615», "a/3/iv", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.615», "a/4", some 8⟩, rules := [{ kind := .duty, who := "operator", what := "provide personnel, equipment, tools, and materials", refs := [⟨UsLaw.Cfr.T49.«s192.615», "a", some 0⟩], quote := "The availability of personnel, equipment, tools," }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.615», "a/5", some 9⟩, rules := [{ kind := .duty, who := "operator", what := "direct actions toward protecting people then property", refs := [⟨UsLaw.Cfr.T49.«s192.615», "a", some 0⟩], quote := "Actions directed toward protecting people first" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.615», "a/6", some 10⟩, rules := [{ kind := .duty, who := "operator", what := "take actions to minimize released gas hazards", refs := [⟨UsLaw.Cfr.T49.«s192.615», "a", some 0⟩], quote := "Taking necessary actions, including but not" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.615», "a/7", some 11⟩, rules := [{ kind := .duty, who := "operator", what := "make safe actual or potential hazards", refs := [⟨UsLaw.Cfr.T49.«s192.615», "a", some 0⟩], quote := "Making safe any actual or potential hazard" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.615», "a/8", some 12⟩, rules := [{ kind := .duty, who := "operator", what := "notify PSAP and officials of pipeline emergencies", refs := [⟨UsLaw.Cfr.T49.«s192.615», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s192.3», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.179», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.634», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.636», "", none⟩], quote := "Notifying the appropriate public safety answering" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.615», "a/9", some 13⟩, rules := [{ kind := .duty, who := "operator", what := "safely restore any service outage", refs := [⟨UsLaw.Cfr.T49.«s192.615», "a", some 0⟩], quote := "Safely restoring any service outage." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.615», "a/10", some 14⟩, rules := [{ kind := .duty, who := "operator", what := "begin post-incident investigation action under 192.617", refs := [⟨UsLaw.Cfr.T49.«s192.615», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s192.617», "", none⟩], quote := "Beginning action under § 192.617, if" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.615», "a/11", some 15⟩, rules := [{ kind := .duty, who := "operator", what := "define controller emergency actions", refs := [⟨UsLaw.Cfr.T49.«s192.615», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s192.631», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.634», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.636», "", none⟩], quote := "Actions required to be taken by" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.615», "a/12", some 16⟩, rules := [{ kind := .duty, who := "operator", what := "develop written rupture identification procedures", refs := [⟨UsLaw.Cfr.T49.«s192.615», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s192.3», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.179», "e", some 10⟩, ⟨UsLaw.Cfr.T49.«s192.179», "f", some 11⟩, ⟨UsLaw.Cfr.T49.«s192.634», "", none⟩], quote := "Each operator must develop written rupture" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.615», "b", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.615», "b/1", some 18⟩, rules := [{ kind := .duty, who := "operator", what := "furnish supervisors relevant emergency procedures portion", refs := [⟨UsLaw.Cfr.T49.«s192.615», "a", some 0⟩], quote := "Furnish its supervisors who are responsible" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.615», "b/2", some 19⟩, rules := [{ kind := .duty, who := "operator", what := "train personnel on emergency procedures and verify", quote := "Train the appropriate operating personnel to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.615», "b/3", some 20⟩, rules := [{ kind := .duty, who := "operator", what := "review employee activities after each emergency", quote := "Review employee activities to determine whether" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.615», "c", some 21⟩, rules := [{ kind := .duty, who := "operator", what := "establish liaison with PSAP and public officials", refs := [⟨UsLaw.Cfr.T49.«s192.615», "c/1", some 22⟩, ⟨UsLaw.Cfr.T49.«s192.615», "c/2", some 23⟩, ⟨UsLaw.Cfr.T49.«s192.615», "c/3", some 24⟩, ⟨UsLaw.Cfr.T49.«s192.615», "c/4", some 25⟩], quote := "Each operator must establish and maintain" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.615», "c/1", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.615», "c/2", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.615», "c/3", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.615», "c/4", some 25⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
-
-noncomputable def c_s192_616 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.616»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.616», "a", some 0⟩, rules := [{ kind := .duty, who := "pipeline operator", what := "implement public education program following API RP 1162", exc := ["master meter or petroleum gas system"], refs := [⟨UsLaw.Cfr.T49.«s192.616», "j", some 14⟩, ⟨UsLaw.Cfr.T49.«s192.7», "", none⟩], quote := "Each pipeline operator must develop and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.616», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "follow API RP 1162 recommendations assessing facilities", quote := "The operator's program must follow the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.616», "c", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "follow API RP 1162 recommendations and requirements", exc := ["operator provides justification in procedural manual"], quote := "The operator must follow the general" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.616», "d", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "include provisions educating public and excavators", refs := [⟨UsLaw.Cfr.T49.«s192.616», "d/1", some 4⟩, ⟨UsLaw.Cfr.T49.«s192.616», "d/2", some 5⟩, ⟨UsLaw.Cfr.T49.«s192.616», "d/3", some 6⟩, ⟨UsLaw.Cfr.T49.«s192.616», "d/4", some 7⟩, ⟨UsLaw.Cfr.T49.«s192.616», "d/5", some 8⟩], quote := "The operator's program must specifically include" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.616», "d/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.616», "d/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.616», "d/3", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.616», "d/4", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.616», "d/5", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.616», "e", some 9⟩, rules := [{ kind := .duty, who := "operator", what := "advise municipalities, schools, businesses, residents of locations", quote := "The program must include activities to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.616», "f", some 10⟩, rules := [{ kind := .duty, who := "operator", what := "ensure program covers all gas transportation areas", quote := "The program and the media used" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.616», "g", some 11⟩, rules := [{ kind := .duty, who := "operator", what := "conduct program in English and common non-English", quote := "The program must be conducted in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.616», "h", some 12⟩, rules := [{ kind := .duty, who := "operator", what := "submit completed programs upon request", quote := "Upon request, operators must submit their" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.616», "i", some 13⟩, rules := [{ kind := .duty, who := "operator", what := "make program documentation available for regulatory review", quote := "The operator's program documentation and evaluation" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.616», "j", some 14⟩, rules := [{ kind := .duty, who := "operator of master meter or petroleum gas system", what := "provide semi-annual public awareness messages", exc := ["operator transports gas as primary activity"], refs := [⟨UsLaw.Cfr.T49.«s192.616», "j/1", some 15⟩, ⟨UsLaw.Cfr.T49.«s192.616», "j/2", some 16⟩, ⟨UsLaw.Cfr.T49.«s192.616», "j/3", some 17⟩, ⟨UsLaw.Cfr.T49.«s192.616», "j/4", some 18⟩, ⟨UsLaw.Cfr.T49.«s192.616», "j/5", some 19⟩], quote := "Instead the operator must develop and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.616», "j/1", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.616», "j/2", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.616», "j/3", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.616», "j/4", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.616», "j/5", some 19⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s192_617 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.617»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.617», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "establish and follow failure investigation procedures", refs := [⟨UsLaw.Cfr.T49.«s191.3», "", none⟩], quote := "Each operator must establish and follow" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.617», "b", some 1⟩, rules := [{ kind := .duty, who := "operator of transmission or distribution pipeline", what := "incorporate lessons learned into written procedures", quote := "Each operator of a transmission or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.617», "c", some 2⟩, rules := [{ kind := .duty, who := "operator of onshore gas transmission pipeline", what := "conduct post-incident analysis of factors and implement measures", cond := ["incident involves RMV or alternative closure"], exc := ["gas distribution or gas gathering pipelines"], refs := [⟨UsLaw.Cfr.T49.«s192.3», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.617», "c/1", some 3⟩, ⟨UsLaw.Cfr.T49.«s192.617», "c/2", some 4⟩, ⟨UsLaw.Cfr.T49.«s192.617», "c/3", some 5⟩, ⟨UsLaw.Cfr.T49.«s192.617», "c/4", some 6⟩, ⟨UsLaw.Cfr.T49.«s192.617», "c/5", some 7⟩], quote := "conduct a post-incident analysis of all" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.617», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.617», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.617», "c/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.617», "c/4", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.617», "c/5", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.617», "d", some 8⟩, rules := [{ kind := .duty, who := "operator of onshore gas transmission pipeline", what := "complete post-failure summary and keep lifetime records", cond := ["incident involves rupture identification or RMV closure"], exc := ["gas distribution or gas gathering pipelines"], refs := [⟨UsLaw.Cfr.T49.«s192.3», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.617», "c", some 2⟩], quote := "must complete a summary of the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s192_619 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.619»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.619», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "not operate steel or plastic pipeline exceeding MAOP", refs := [⟨UsLaw.Cfr.T49.«s192.619», "c", some 10⟩, ⟨UsLaw.Cfr.T49.«s192.619», "d", some 19⟩, ⟨UsLaw.Cfr.T49.«s192.619», "e", some 20⟩, ⟨UsLaw.Cfr.T49.«s192.619», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s192.619», "a/2", some 4⟩, ⟨UsLaw.Cfr.T49.«s192.619», "a/3", some 7⟩, ⟨UsLaw.Cfr.T49.«s192.619», "a/4", some 8⟩], quote := "No person may operate a segment" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.619», "a/1", some 1⟩, rules := [{ kind := .effect, who := "design pressure", what := "lowest of applicable design formulas or default pressures", refs := [⟨UsLaw.Cfr.T49.«s192.619», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T49.«s192.619», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T49.«s192.14», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.105», "", none⟩], quote := "The design pressure of the weakest element" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.619», "a/1/i", some 2⟩, rules := [{ kind := .effect, who := "design pressure", what := "80% test yield pressure reduced by paragraph (a)(2)(ii) factor", refs := [⟨UsLaw.Cfr.T49.«s192.619», "a/2/ii", some 6⟩, ⟨UsLaw.Cfr.T49.«s192.7», "", none⟩], quote := "Eighty percent of the first test" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.619», "a/1/ii", some 3⟩, rules := [{ kind := .effect, who := "design pressure", what := "200 psi", cond := ["pipe is 12 3/4 inches or less OD", "pipe not tested to yield"], amt := "200 psi", quote := "200 p.s.i. (1379 kPa)" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.619», "a/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.619», "a/2/i", some 5⟩, rules := [{ kind := .effect, who := "post-construction test pressure quotient", what := "test pressure divided by 1.5", amt := "1.5", scope := "plastic pipe in all locations", quote := "test pressure is divided by a factor" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.619», "a/2/ii", some 6⟩, rules := [{ kind := .effect, who := "post-construction test pressure quotient", what := "test pressure divided by Table 1 factor", scope := "steel pipe at 100 psi gage or more", refs := [⟨UsLaw.Cfr.T49.«s192.14», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.153», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s192.153», "b", some 1⟩], quote := "test pressure is divided by a factor" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.619», "a/3", some 7⟩, rules := [{ kind := .effect, who := "pressure limit", what := "highest actual operating pressure during 5 preceding years", exc := ["tested under paragraph (a)(2)", "uprated under subpart K"], refs := [⟨UsLaw.Cfr.T49.«s192.619», "a/2", some 4⟩], quote := "The highest actual operating pressure to which" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.619», "a/4", some 8⟩, rules := [{ kind := .effect, who := "safe pressure limit", what := "maximum safe pressure determined after considering records and history", refs := [⟨UsLaw.Cfr.T49.«s192.607», "", none⟩], quote := "The pressure determined by the operator" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.619», "b", some 9⟩, rules := [{ kind := .prohibition, who := "person", what := "not operate segment unless over-pressure protective devices installed", cond := ["paragraph (a)(4) applies to segment"], refs := [⟨UsLaw.Cfr.T49.«s192.619», "a/4", some 8⟩, ⟨UsLaw.Cfr.T49.«s192.195», "", none⟩], quote := "No person may operate a segment" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.619», "c", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.619», "c/1", some 11⟩, rules := [{ kind := .permission, who := "operator", what := "operate segment at highest actual operating pressure during 5 years", refs := [⟨UsLaw.Cfr.T49.«s192.619», "a/3", some 7⟩, ⟨UsLaw.Cfr.T49.«s192.611», "", none⟩], quote := "An operator may operate a segment" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.619», "c/2", some 12⟩, rules := [{ kind := .permission, who := "operator", what := "establish MAOP using approved criteria upon notifying PHMSA", cond := ["Type C pipeline existing on/before May 16 2022", "actual operating pressure cannot be determined"], refs := [⟨UsLaw.Cfr.T49.«s192.9», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.18», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.619», "c/2/i", some 13⟩, ⟨UsLaw.Cfr.T49.«s192.619», "c/2/ii", some 14⟩, ⟨UsLaw.Cfr.T49.«s192.619», "c/2/iii", some 15⟩, ⟨UsLaw.Cfr.T49.«s192.619», "c/2/iv", some 16⟩, ⟨UsLaw.Cfr.T49.«s192.619», "c/2/v", some 17⟩, ⟨UsLaw.Cfr.T49.«s192.619», "c/2/vi", some 18⟩], quote := "the operator may establish MAOP using other" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.619», "c/2/i", some 13⟩, rules := [{ kind := .procedure, who := "operator", what := "include proposed MAOP in notification", refs := [⟨UsLaw.Cfr.T49.«s192.619», "c/2", some 12⟩], quote := "The proposed MAOP of the pipeline" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.619», "c/2/ii", some 14⟩, rules := [{ kind := .procedure, who := "operator", what := "include pipeline segment description in notification", refs := [⟨UsLaw.Cfr.T49.«s192.619», "c/2", some 12⟩], quote := "Description of pipeline segment for which" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.619», "c/2/iii", some 15⟩, rules := [{ kind := .procedure, who := "operator", what := "include pipeline operating data in notification", refs := [⟨UsLaw.Cfr.T49.«s192.619», "c/2", some 12⟩], quote := "Pipeline operating data, including operating history" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.619», "c/2/iv", some 16⟩, rules := [{ kind := .procedure, who := "operator", what := "include description of MAOP methods in notification", refs := [⟨UsLaw.Cfr.T49.«s192.619», "c/2", some 12⟩], quote := "Description of methods being used to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.619», "c/2/v", some 17⟩, rules := [{ kind := .procedure, who := "operator", what := "include technical justification in notification", refs := [⟨UsLaw.Cfr.T49.«s192.619», "c/2", some 12⟩], quote := "Technical justification for use of the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.619», "c/2/vi", some 18⟩, rules := [{ kind := .procedure, who := "operator", what := "include evidence of SME review in notification", refs := [⟨UsLaw.Cfr.T49.«s192.619», "c/2", some 12⟩], quote := "Evidence of review and acceptance of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.619», "d", some 19⟩, rules := [{ kind := .permission, who := "operator of steel pipeline", what := "operate segment at MAOP determined under § 192.620(a)", cond := ["conditions in § 192.620(b) met"], refs := [⟨UsLaw.Cfr.T49.«s192.620», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s192.620», "b", some 7⟩], quote := "may elect to operate the segment" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.619», "e", some 20⟩, rules := [{ kind := .duty, who := "operators of onshore steel transmission pipelines", what := "establish and document MAOP under § 192.624", cond := ["criteria in § 192.624(a) met"], refs := [⟨UsLaw.Cfr.T49.«s192.624», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.624», "a", some 0⟩], quote := "must establish and document the maximum" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.619», "f", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.619», "f/1", some 22⟩, rules := [{ kind := .duty, who := "operators of pipelines in operation as of July 1 2020", what := "retain existing MAOP records for life of pipeline", when := "life of pipeline", refs := [⟨UsLaw.Cfr.T49.«s192.619», "f", some 21⟩], quote := "must retain any existing records establishing" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.619», "f/2", some 23⟩, rules := [{ kind := .duty, who := "operators of pipelines in operation as of July 1 2020", what := "retain MAOP reconfirmation records for life of pipeline", cond := ["lacking MAOP records", "required to reconfirm under § 192.624"], when := "life of pipeline", refs := [⟨UsLaw.Cfr.T49.«s192.619», "f", some 21⟩, ⟨UsLaw.Cfr.T49.«s192.624», "", none⟩], quote := "must retain the records reconfirming MAOP" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.619», "f/3", some 24⟩, rules := [{ kind := .duty, who := "operators of pipelines placed in operation after July 1 2020", what := "make and retain MAOP records for life of pipeline", when := "life of pipeline", refs := [⟨UsLaw.Cfr.T49.«s192.619», "f", some 21⟩], quote := "must make and retain records establishing" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
-
-noncomputable def c_s192_620 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.620»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.620», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.620», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "operator", what := "use design factor under § 192.111 or table", refs := [⟨UsLaw.Cfr.T49.«s192.105», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.111», "", none⟩], quote := "use a design factor determined in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.620», "a/1/i", some 2⟩, rules := [{ kind := .procedure, who := "operator", what := "use alternate design factors for pre-2008 facilities", when := "installed prior to December 22, 2008", refs := [⟨UsLaw.Cfr.T49.«s192.111», "", none⟩], quote := "use the following design factors as alternatives" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.620», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.620», "a/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.620», "a/2/i", some 5⟩, rules := [{ kind := .effect, who := "alternative MAOP", what := "is design pressure of weakest element", quote := "The design pressure of the weakest element" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.620», "a/2/ii", some 6⟩, rules := [{ kind := .effect, who := "alternative MAOP", what := "is test pressure divided by factor in table", quote := "pressure obtained by dividing the pressure" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.620», "b", some 7⟩, rules := [{ kind := .permission, who := "operator", what := "use alternative maximum allowable operating pressure", cond := ["conditions in paragraph (b) are met"], refs := [⟨UsLaw.Cfr.T49.«s192.620», "a", some 0⟩], quote := "An operator may use an alternative" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.620», "b/1", some 8⟩, rules := [{ kind := .effect, who := "pipeline segment", what := "must be in Class 1, 2, or 3", quote := "segment is in a Class 1, 2" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.620», "b/2", some 9⟩, rules := [{ kind := .effect, who := "pipeline segment", what := "must meet additional design requirements in § 192.112", refs := [⟨UsLaw.Cfr.T49.«s192.112», "", none⟩], quote := "constructed of steel pipe meeting the additional" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.620», "b/3", some 10⟩, rules := [{ kind := .duty, who := "supervisory control and data acquisition system", what := "provide remote monitoring and control of pipeline segment", quote := "supervisory control and data acquisition system provides" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.620», "b/4", some 11⟩, rules := [{ kind := .effect, who := "pipeline segment", what := "must meet additional construction requirements in § 192.328", refs := [⟨UsLaw.Cfr.T49.«s192.328», "", none⟩], quote := "meets the additional construction requirements described" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.620», "b/5", some 12⟩, rules := [{ kind := .effect, who := "pipeline segment", what := "must not contain mechanical couplings replacing girth welds", quote := "segment does not contain any mechanical couplings" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.620», "b/6", some 13⟩, rules := [{ kind := .duty, who := "operator", what := "report root cause analysis and notify State authority", cond := ["previously operated segment had no systemic fault"], when := "at least 60 days prior", quote := "results of this root cause analysis must" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.620», "b/7", some 14⟩, rules := [{ kind := .effect, who := "girth welds", what := "must have been 95 percent non-destructively examined", when := "constructed prior to December 22, 2008", refs := [⟨UsLaw.Cfr.T49.«s192.243», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s192.243», "c", some 4⟩], quote := "must have been non-destructively examined in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.620», "c", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.620», "c/1", some 16⟩, rules := [{ kind := .duty, who := "operator", what := "notify PHMSA regional office and state authority", when := "180 or 60 days before", quote := "notify the PHMSA pipeline safety regional office" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.620», "c/2", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.620», "c/2/i", some 18⟩, rules := [{ kind := .duty, who := "senior executive officer", what := "certify pipeline meets conditions in paragraph (b)", refs := [⟨UsLaw.Cfr.T49.«s192.620», "b", some 7⟩], quote := "pipeline segment meets the conditions described in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.620», "c/2/ii", some 19⟩, rules := [{ kind := .duty, who := "senior executive officer", what := "certify operating and maintenance procedures include paragraph (d)", refs := [⟨UsLaw.Cfr.T49.«s192.620», "d", some 29⟩], quote := "procedures include the additional operating and maintenance" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.620», "c/2/iii", some 20⟩, rules := [{ kind := .duty, who := "senior executive officer", what := "certify damage prevention program review and upgrade completed", quote := "review and any needed program upgrade of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.620», "c/3", some 21⟩, rules := [{ kind := .duty, who := "operator", what := "send certification copy to PHMSA and State authority", when := "30 days prior to operating", refs := [⟨UsLaw.Cfr.T49.«s192.620», "c/2", some 17⟩], quote := "Send a copy of the certification required" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.620», "c/4", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.620», "c/4/i", some 23⟩, rules := [{ kind := .duty, who := "operator", what := "perform strength test under § 192.505", refs := [⟨UsLaw.Cfr.T49.«s192.505», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.620», "a", some 0⟩], quote := "Perform a strength test as described in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.620», "c/4/ii", some 24⟩, rules := [{ kind := .duty, who := "operator", what := "certify prior strength test or conduct new strength test", when := "in existence prior to December 22, 2008", refs := [⟨UsLaw.Cfr.T49.«s192.505», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.620», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s192.620», "c/2", some 17⟩, ⟨UsLaw.Cfr.T49.«s192.620», "c/4/i", some 23⟩], quote := "certify, under paragraph (c)(2) of this" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.620», "c/5", some 25⟩, rules := [{ kind := .duty, who := "operator", what := "comply with additional operation and maintenance requirements", refs := [⟨UsLaw.Cfr.T49.«s192.620», "d", some 29⟩], quote := "Comply with the additional operation and maintenance" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.620», "c/6", some 26⟩, rules := [{ kind := .duty, who := "operator", what := "treat construction task as covered task under subpart N", when := "occurs after December 22, 2008", refs := [⟨UsLaw.Cfr.T49.«s192.801», "b", some 1⟩], quote := "treat that task as a “covered task”" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.620», "c/7", some 27⟩, rules := [{ kind := .duty, who := "operator", what := "maintain compliance records for useful life of pipeline", refs := [⟨UsLaw.Cfr.T49.«s192.620», "b", some 7⟩, ⟨UsLaw.Cfr.T49.«s192.620», "c/6", some 26⟩, ⟨UsLaw.Cfr.T49.«s192.620», "d", some 29⟩], quote := "Maintain, for the useful life of the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.620», "c/8", some 28⟩, rules := [{ kind := .prohibition, who := "pipeline", what := "operate at alternative MAOP", cond := ["in Class 4"], scope := "Class 4", refs := [⟨UsLaw.Cfr.T49.«s192.611», "a", some 0⟩], quote := "Pipelines in Class 4 may not operate" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.620», "d", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.620», "e", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.620», "e/1", some 31⟩, rules := [{ kind := .duty, who := "operator", what := "provide overpressure protection limiting mainline pressure to 104%", amt := "<= 104% MAOP", refs := [⟨UsLaw.Cfr.T49.«s192.201», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.620», "a", some 0⟩], quote := "limits mainline pressure to a maximum of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.620», "e/2", some 32⟩, rules := [{ kind := .duty, who := "operator", what := "develop and follow procedure for accurate SCADA setpoints", refs := [⟨UsLaw.Cfr.T49.«s192.201», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.620», "a", some 0⟩], quote := "Develop and follow a procedure for establishing" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32] }
-
-noncomputable def c_s192_621 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.621»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.621», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.621», "a/1", some 1⟩, rules := [{ kind := .effect, who := "maximum allowable operating pressure", what := "is design pressure of weakest element", quote := "The design pressure of the weakest element" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.621», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "operate segment exceeding 60 psig", exc := ["service lines equipped with compliant regulators"], amt := "60 p.s.i. gage", refs := [⟨UsLaw.Cfr.T49.«s192.197», "c", some 8⟩], quote := "No person may operate a segment of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.621», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "operate segment of cast iron pipe exceeding 25 psig", amt := "25 p.s.i. gage", scope := "cast iron pipe with unreinforced bell/spigot", quote := "25 p.s.i. (172 kPa) gage in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.621», "a/4", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "operate segment exceeding joint parting pressure limit", quote := "pressure limits to which a joint could" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.621», "a/5", some 5⟩, rules := [{ kind := .prohibition, who := "person", what := "operate segment exceeding operator-determined maximum safe pressure", quote := "pressure determined by the operator to be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.621», "b", some 6⟩, rules := [{ kind := .prohibition, who := "person", what := "operate pipeline segment without installed overpressure protective devices", refs := [⟨UsLaw.Cfr.T49.«s192.621», "a/5", some 5⟩, ⟨UsLaw.Cfr.T49.«s192.195», "", none⟩], quote := "No person may operate a segment of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s192_623 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.623»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.623», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "operate low-pressure distribution system at unsafe high pressure", quote := "No person may operate a low-pressure" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.623», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "operate low pressure distribution system below minimum safe pressure", quote := "No person may operate a low pressure" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s192_624 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.624»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.624», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "reconfirm MAOP of all pipeline segments", cond := ["a/1", "or a/2"], scope := "onshore steel transmission pipeline segments", refs := [⟨UsLaw.Cfr.T49.«s192.624», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s192.624», "a/2", some 4⟩], quote := "must reconfirm the maximum allowable" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.624», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.624», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.624», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.624», "a/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.624», "a/2/i", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.624», "a/2/ii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.624», "a/2/iii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.624», "b", some 8⟩, rules := [{ kind := .duty, who := "operator", what := "develop and document procedures for completing required actions", when := "by July 1, 2021", refs := [⟨UsLaw.Cfr.T49.«s192.624», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s192.506», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.607», "", none⟩], quote := "must develop and document procedures for" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.624», "b/1", some 9⟩, rules := [{ kind := .duty, who := "operator", what := "complete all required actions on at least 50% mileage", when := "by July 3, 2028", quote := "must complete all actions required by" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.624», "b/2", some 10⟩, rules := [{ kind := .duty, who := "operator", what := "complete all required actions on 100% pipeline mileage", when := "by July 2, 2035 or 4 years after condition, whichever later", refs := [⟨UsLaw.Cfr.T49.«s192.624», "a", some 0⟩], quote := "must complete all actions required by" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.624», "b/3", some 11⟩, rules := [{ kind := .permission, who := "operator", what := "petition for extension of deadlines up to 1 year", cond := ["operational and environmental constraints limit operator"], refs := [⟨UsLaw.Cfr.T49.«s192.18», "", none⟩], quote := "may petition for an extension of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.624», "c", some 12⟩, rules := [{ kind := .duty, who := "operator", what := "reconfirm MAOP using one of specified methods", cond := ["pipeline segment meets condition in paragraph (a)"], refs := [⟨UsLaw.Cfr.T49.«s192.624», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s192.624», "c/1", some 13⟩, ⟨UsLaw.Cfr.T49.«s192.624», "c/2", some 17⟩, ⟨UsLaw.Cfr.T49.«s192.624», "c/3", some 28⟩, ⟨UsLaw.Cfr.T49.«s192.624», "c/4", some 29⟩, ⟨UsLaw.Cfr.T49.«s192.624», "c/5", some 30⟩, ⟨UsLaw.Cfr.T49.«s192.624», "c/6", some 34⟩], quote := "must reconfirm its MAOP using one" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.624», "c/1", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.624», "c/1/i", some 14⟩, rules := [{ kind := .duty, who := "operator", what := "perform pressure test and set MAOP per formula", refs := [⟨UsLaw.Cfr.T49.«s192.619», "a/2/ii", some 6⟩], quote := "Perform a pressure test in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.624», "c/1/ii", some 15⟩, rules := [{ kind := .duty, who := "operator", what := "determine if specified material properties records are documented", quote := "Determine if the following material properties" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.624», "c/1/iii", some 16⟩, rules := [{ kind := .duty, who := "operator", what := "obtain missing records and test cutout or failed pipe", refs := [⟨UsLaw.Cfr.T49.«s192.624», "c/1/ii", some 15⟩, ⟨UsLaw.Cfr.T49.«s192.607», "", none⟩], quote := "the operator must obtain the missing" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.624», "c/2", some 17⟩, rules := [{ kind := .duty, who := "operator", what := "reduce pressure and limit MAOP per formula", refs := [⟨UsLaw.Cfr.T49.«s192.619», "a/2/ii", some 6⟩], quote := "Reduce pressure, as necessary, and limit" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.624», "c/2/i", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.624», "c/2/i/A", some 19⟩, rules := [{ kind := .duty, who := "operator", what := "reduce MAOP by specified factors after class change", cond := ["class changed 1 to 2, 2 to 3, or 3 to 4 without complete records"], refs := [⟨UsLaw.Cfr.T49.«s192.611», "", none⟩], quote := "reduce the pipeline MAOP to no" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.624», "c/2/i/B", some 20⟩, rules := [{ kind := .duty, who := "operator", what := "reduce MAOP divided by 2.00 after class change", cond := ["class changed from Class 1 to Class 3 without complete records"], refs := [⟨UsLaw.Cfr.T49.«s192.611», "", none⟩], quote := "reduce the pipeline MAOP to no" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.624», "c/2/ii", some 21⟩, rules := [{ kind := .permission, who := "operator", what := "uprate pipeline segment in accordance with subpart K", quote := "Future uprating of the pipeline segment" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.624», "c/2/iii", some 22⟩, rules := [{ kind := .duty, who := "operator", what := "notify PHMSA within 7 calendar days with details", cond := ["using less conservative reduction factor or longer look-back"], when := "no later than 7 calendar days after establishing reduced MAOP", refs := [⟨UsLaw.Cfr.T49.«s192.18», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.624», "c/2/iii/A", some 23⟩, ⟨UsLaw.Cfr.T49.«s192.624», "c/2/iii/B", some 24⟩, ⟨UsLaw.Cfr.T49.«s192.624», "c/2/iii/C", some 25⟩, ⟨UsLaw.Cfr.T49.«s192.624», "c/2/iii/D", some 26⟩, ⟨UsLaw.Cfr.T49.«s192.624», "c/2/iii/E", some 27⟩], quote := "the operator must notify PHMSA in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.624», "c/2/iii/A", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.624», "c/2/iii/B", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.624», "c/2/iii/C", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.624», "c/2/iii/D", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.624», "c/2/iii/E", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.624», "c/3", some 28⟩, rules := [{ kind := .permission, who := "operator", what := "conduct ECA in accordance with § 192.632", refs := [⟨UsLaw.Cfr.T49.«s192.632», "", none⟩], quote := "Conduct an ECA in accordance with" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.624», "c/4", some 29⟩, rules := [{ kind := .permission, who := "operator", what := "replace pipeline segment in accordance with this part", quote := "Replace the pipeline segment in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.624», "c/5", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.624», "c/5/i", some 31⟩, rules := [{ kind := .duty, who := "operator", what := "reduce MAOP divided by 1.1 per formula", scope := "PIR less than or equal to 150 feet", quote := "Reduce the MAOP to no greater" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.624», "c/5/ii", some 32⟩, rules := [{ kind := .duty, who := "operator", what := "conduct patrols and instrumented leakage surveys per table", scope := "PIR less than or equal to 150 feet", refs := [⟨UsLaw.Cfr.T49.«s192.705», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s192.705», "c", some 2⟩, ⟨UsLaw.Cfr.T49.«s192.706», "", none⟩], quote := "Conduct patrols in accordance with § 192.705" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.624», "c/5/iii", some 33⟩, rules := [{ kind := .permission, who := "operator", what := "uprate pipeline segment in accordance with subpart K", scope := "PIR less than or equal to 150 feet", quote := "future uprating of the pipeline segment" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.624», "c/6", some 34⟩, rules := [{ kind := .permission, who := "operator", what := "use alternative technical evaluation process to establish MAOP", quote := "Operators may use an alternative technical" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.624», "c/6/i", some 35⟩, rules := [{ kind := .duty, who := "operator", what := "notify PHMSA in advance with technical details", cond := ["operator elects to use alternative technology"], refs := [⟨UsLaw.Cfr.T49.«s192.18», "", none⟩], quote := "operator must notify PHMSA in advance" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.624», "c/6/ii", some 36⟩, rules := [{ kind := .duty, who := "operator", what := "include procedures and processes in advance notification", cond := ["operator elects to use alternative technology"], refs := [⟨UsLaw.Cfr.T49.«s192.18», "", none⟩], quote := "Procedures and processes to conduct tests" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.624», "c/6/iii", some 37⟩, rules := [{ kind := .duty, who := "operator", what := "include pipeline segment data in advance notification", cond := ["operator elects to use alternative technology"], refs := [⟨UsLaw.Cfr.T49.«s192.18», "", none⟩], quote := "Pipeline segment data, including original design" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.624», "c/6/iv", some 38⟩, rules := [{ kind := .duty, who := "operator", what := "include assessment techniques and acceptance criteria in notification", cond := ["operator elects to use alternative technology"], refs := [⟨UsLaw.Cfr.T49.«s192.18», "", none⟩], quote := "Assessment techniques and acceptance criteria, including" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.624», "c/6/v", some 39⟩, rules := [{ kind := .duty, who := "operator", what := "estimate remaining life in accordance with § 192.712", cond := ["pipeline segment contains cracking or cracking susceptibility"], refs := [⟨UsLaw.Cfr.T49.«s192.712», "", none⟩], quote := "the operator must estimate the remaining" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.624», "c/6/vi", some 40⟩, rules := [{ kind := .duty, who := "operator", what := "include operational monitoring procedures in notification", cond := ["operator elects to use alternative technology"], refs := [⟨UsLaw.Cfr.T49.«s192.18», "", none⟩], quote := "Operational monitoring procedures;" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.624», "c/6/vii", some 41⟩, rules := [{ kind := .duty, who := "operator", what := "include methodology and criteria in notification", cond := ["operator elects to use alternative technology"], refs := [⟨UsLaw.Cfr.T49.«s192.18», "", none⟩], quote := "Methodology and criteria used to justify" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.624», "c/6/viii", some 42⟩, rules := [{ kind := .duty, who := "operator", what := "include documentation of process and procedures in notification", cond := ["operator elects to use alternative technology"], refs := [⟨UsLaw.Cfr.T49.«s192.18», "", none⟩], quote := "Documentation of the operator's process and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.624», "d", some 43⟩, rules := [{ kind := .duty, who := "operator", what := "retain records for life of pipeline", quote := "An operator must retain records of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43] }
-
-noncomputable def c_s192_625 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.625»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.625», "a", some 0⟩, rules := [{ kind := .duty, who := "combustible gas", what := "contain natural odorant or be odorized detectable at 1/5 LEL", scope := "distribution line", quote := "must contain a natural odorant or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.625», "b", some 1⟩, rules := [{ kind := .duty, who := "combustible gas", what := "comply with paragraph (a) odorization requirements", exc := ["b/1", "b/2", "b/3", "b/4"], when := "after December 31, 1976", scope := "transmission line in Class 3 or Class 4 location", refs := [⟨UsLaw.Cfr.T49.«s192.625», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s192.625», "b/1", some 2⟩, ⟨UsLaw.Cfr.T49.«s192.625», "b/2", some 3⟩, ⟨UsLaw.Cfr.T49.«s192.625», "b/3", some 11⟩, ⟨UsLaw.Cfr.T49.«s192.625», "b/4", some 12⟩], quote := "must comply with the requirements of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.625», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.625», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.625», "b/2/i", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.625», "b/2/ii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.625», "b/2/iii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.625», "b/2/iv", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.625», "b/2/iv/A", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.625», "b/2/iv/B", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.625», "b/2/iv/C", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.625», "b/3", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.625», "b/4", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.625», "c", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.625», "c/1", some 14⟩, rules := [{ kind := .prohibition, who := "odorant", what := "not be deleterious to persons, materials, or pipe", quote := "The odorant may not be deleterious" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.625», "c/2", some 15⟩, rules := [{ kind := .prohibition, who := "combustion products", what := "not be toxic when breathed nor corrosive or harmful", quote := "may not be toxic when breathed" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.625», "d", some 16⟩, rules := [{ kind := .prohibition, who := "odorant", what := "not be soluble in water over 2.5 parts per 100", amt := "2.5 parts to 100 parts by weight", quote := "may not be soluble in water" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.625», "e", some 17⟩, rules := [{ kind := .duty, who := "odorization equipment", what := "introduce odorant without wide variations in level", quote := "Equipment for odorization must introduce the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.625», "f", some 18⟩, rules := [{ kind := .duty, who := "operator", what := "conduct periodic sampling of combustible gases using instrument", quote := "each operator must conduct periodic sampling" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.625», "f/1", some 19⟩, rules := [{ kind := .permission, who := "master meter system operator", what := "comply by receiving written gas source odorant verification", quote := "Receiving written verification from their gas" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.625», "f/2", some 20⟩, rules := [{ kind := .permission, who := "master meter system operator", what := "comply by conducting periodic sniff tests at extremities", quote := "Conducting periodic “sniff” tests at" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
-
-noncomputable def c_s192_627 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.627»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.627», "", none⟩, rules := [{ kind := .duty, who := "person making tap", what := "be performed by crew qualified for hot taps", scope := "tap made on pipeline under pressure", quote := "must be performed by a crew" }] }],
-    worded := [none] }
-
-noncomputable def c_s192_629 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.629»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.629», "a", some 0⟩, rules := [{ kind := .duty, who := "person purging pipeline", what := "release gas continuously or slug inert gas first", scope := "pipeline being purged of air by gas", quote := "the gas must be released into" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.629», "b", some 1⟩, rules := [{ kind := .duty, who := "person purging pipeline", what := "release air continuously or slug inert gas first", scope := "pipeline being purged of gas by air", quote := "the air must be released into" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s192_63 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.63»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.63», "a", some 0⟩, rules := [{ kind := .duty, who := "manufacturer or operator", what := "mark valve, fitting, pipe, or component as prescribed in specification", exc := ["paragraph (d) or (e) applies"], refs := [⟨UsLaw.Cfr.T49.«s192.63», "d", some 3⟩, ⟨UsLaw.Cfr.T49.«s192.63», "e", some 6⟩], quote := "each valve, fitting, length of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.63», "b", some 1⟩, rules := [{ kind := .prohibition, who := "any person", what := "not field die stamp surfaces subject to internal pressure stress", quote := "Surfaces of pipe and components that" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.63», "c", some 2⟩, rules := [{ kind := .duty, who := "person marking by die stamping", what := "use die with blunt or rounded edges", quote := "the die must have blunt or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.63», "d", some 3⟩, rules := [{ kind := .exemption, who := "items manufactured before November 12, 1970", what := "exempt from marking requirements of paragraph (a)", cond := ["identifiable as to type, manufacturer, model", "criteria readily available"], refs := [⟨UsLaw.Cfr.T49.«s192.63», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s192.63», "d/1", some 4⟩, ⟨UsLaw.Cfr.T49.«s192.63», "d/2", some 5⟩], quote := "Paragraph (a) of this section does" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.63», "d/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.63», "d/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.63», "e", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.63», "e/1", some 7⟩, rules := [{ kind := .duty, who := "manufacturer or operator", what := "repeat markings on plastic pipe at intervals not exceeding two feet", refs := [⟨UsLaw.Cfr.T49.«s192.63», "e/2", some 8⟩], quote := "must be repeated at intervals not" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.63», "e/2", some 8⟩, rules := [{ kind := .duty, who := "manufacturer or operator", what := "mark plastic pipe and components manufactured after December 31, 2019 per specification", when := "manufactured after December 31, 2019", quote := "Plastic pipe and components manufactured after" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.63», "e/3", some 9⟩, rules := [{ kind := .duty, who := "operator", what := "ensure physical markings on plastic pipelines remain legible until installation", refs := [⟨UsLaw.Cfr.T49.«s192.63», "e/2", some 8⟩], quote := "must be legible until the time" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s192_631 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.631»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.631», "a/1", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "follow written control room management procedures implementing this section", exc := ["activities limited to a/1/i or a/1/ii"], refs := [⟨UsLaw.Cfr.T49.«s192.631», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T49.«s192.631», "a/1/ii", some 3⟩], quote := "Each operator must have and follow written" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.631», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.631», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "follow written procedures implementing only paragraphs (d), (i), (j)", cond := ["activities limited to distribution <250k or transmission without compressor"], refs := [⟨UsLaw.Cfr.T49.«s192.631», "d", some 17⟩, ⟨UsLaw.Cfr.T49.«s192.631», "i", some 49⟩, ⟨UsLaw.Cfr.T49.«s192.631», "j", some 50⟩, ⟨UsLaw.Cfr.T49.«s192.631», "a/1/i", some 2⟩], quote := "the operator must have and follow written" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.631», "a/2", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "integrate control room procedures with operating and emergency procedures", refs := [⟨UsLaw.Cfr.T49.«s192.605», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.615», "", none⟩], quote := "The procedures required by this section must" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.631», "b", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "define roles and responsibilities of controller during operating conditions", refs := [⟨UsLaw.Cfr.T49.«s192.631», "b/1", some 6⟩, ⟨UsLaw.Cfr.T49.«s192.631», "b/2", some 7⟩, ⟨UsLaw.Cfr.T49.«s192.631», "b/3", some 8⟩, ⟨UsLaw.Cfr.T49.«s192.631», "b/4", some 9⟩, ⟨UsLaw.Cfr.T49.«s192.631», "b/5", some 10⟩], quote := "Each operator must define the roles and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.631», "b/1", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "define controller authority and responsibility during normal operations", quote := "A controller's authority and responsibility to make" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.631», "b/2", some 7⟩, rules := [{ kind := .duty, who := "operator", what := "define controller role when abnormal operating condition detected", quote := "A controller's role when an abnormal operating" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.631», "b/3", some 8⟩, rules := [{ kind := .duty, who := "operator", what := "define controller role during an emergency", quote := "A controller's role during an emergency, even" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.631», "b/4", some 9⟩, rules := [{ kind := .duty, who := "operator", what := "define method of recording shift-changes and hand-overs", quote := "A method of recording controller shift-changes and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.631», "b/5", some 10⟩, rules := [{ kind := .duty, who := "operator", what := "define roles, responsibilities, and qualifications of supervisors", quote := "The roles, responsibilities and qualifications of others" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.631», "c", some 11⟩, rules := [{ kind := .duty, who := "operator", what := "provide controllers information, tools, processes, and procedures", refs := [⟨UsLaw.Cfr.T49.«s192.631», "c/1", some 12⟩, ⟨UsLaw.Cfr.T49.«s192.631», "c/2", some 13⟩, ⟨UsLaw.Cfr.T49.«s192.631», "c/3", some 14⟩, ⟨UsLaw.Cfr.T49.«s192.631», "c/4", some 15⟩, ⟨UsLaw.Cfr.T49.«s192.631», "c/5", some 16⟩], quote := "Each operator must provide its controllers with" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.631», "c/1", some 12⟩, rules := [{ kind := .duty, who := "operator", what := "implement API RP 1165 sections when SCADA added, expanded, or replaced", exc := ["operator demonstrates provisions are not practical"], refs := [⟨UsLaw.Cfr.T49.«s192.7», "", none⟩], quote := "Implement sections 1, 4, 8, 9," }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.631», "c/2", some 13⟩, rules := [{ kind := .duty, who := "operator", what := "conduct point-to-point verification between SCADA displays and field equipment", when := "equipment added, moved, or safety changes made", quote := "Conduct a point-to-point verification between SCADA" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.631», "c/3", some 14⟩, rules := [{ kind := .duty, who := "operator", what := "test and verify internal communication plan for manual operation", when := "annually, interval not to exceed 15 months", amt := "15 months", quote := "Test and verify an internal communication plan" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.631», "c/4", some 15⟩, rules := [{ kind := .duty, who := "operator", what := "test backup SCADA systems", when := "annually, interval not to exceed 15 months", amt := "15 months", quote := "Test any backup SCADA systems at least" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.631», "c/5", some 16⟩, rules := [{ kind := .duty, who := "operator", what := "establish and implement controller handover procedures", quote := "Establish and implement procedures for when a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.631», "d", some 17⟩, rules := [{ kind := .duty, who := "operator", what := "implement fatigue mitigation methods", refs := [⟨UsLaw.Cfr.T49.«s192.631», "d/1", some 18⟩, ⟨UsLaw.Cfr.T49.«s192.631», "d/2", some 19⟩, ⟨UsLaw.Cfr.T49.«s192.631», "d/3", some 20⟩, ⟨UsLaw.Cfr.T49.«s192.631», "d/4", some 21⟩], quote := "Each operator must implement the following methods" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.631», "d/1", some 18⟩, rules := [{ kind := .duty, who := "operator", what := "establish shift lengths and rotations providing eight hours sleep", amt := "8 hours", quote := "Establish shift lengths and schedule rotations that" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.631», "d/2", some 19⟩, rules := [{ kind := .duty, who := "operator", what := "educate controllers and supervisors in fatigue mitigation strategies", quote := "Educate controllers and supervisors in fatigue mitigation" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.631», "d/3", some 20⟩, rules := [{ kind := .duty, who := "operator", what := "train controllers and supervisors to recognize fatigue effects", quote := "Train controllers and supervisors to recognize the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.631», "d/4", some 21⟩, rules := [{ kind := .duty, who := "operator", what := "establish maximum limit on controller hours-of-service", quote := "Establish a maximum limit on controller hours-of-service," }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.631», "e", some 22⟩, rules := [{ kind := .duty, who := "operator", what := "have written alarm management plan for SCADA response", refs := [⟨UsLaw.Cfr.T49.«s192.631», "e/1", some 23⟩, ⟨UsLaw.Cfr.T49.«s192.631», "e/2", some 24⟩, ⟨UsLaw.Cfr.T49.«s192.631», "e/3", some 25⟩, ⟨UsLaw.Cfr.T49.«s192.631», "e/4", some 26⟩, ⟨UsLaw.Cfr.T49.«s192.631», "e/5", some 27⟩, ⟨UsLaw.Cfr.T49.«s192.631», "e/6", some 28⟩], quote := "Each operator using a SCADA system must" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.631», "e/1", some 23⟩, rules := [{ kind := .duty, who := "operator", what := "review SCADA safety-related alarm operations", quote := "Review SCADA safety-related alarm operations using a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.631», "e/2", some 24⟩, rules := [{ kind := .duty, who := "operator", what := "identify safety-affecting points off scan, inhibited, false, or forced", when := "at least once each calendar month", amt := "1 month", quote := "Identify at least once each calendar month" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.631», "e/3", some 25⟩, rules := [{ kind := .duty, who := "operator", what := "verify correct safety-related alarm set-point values and descriptions", when := "annually, interval not to exceed 15 months", amt := "15 months", quote := "Verify the correct safety-related alarm set-point" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.631», "e/4", some 26⟩, rules := [{ kind := .duty, who := "operator", what := "review alarm management plan to determine effectiveness", when := "annually, interval not exceeding 15 months", amt := "15 months", quote := "Review the alarm management plan required by" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.631», "e/5", some 27⟩, rules := [{ kind := .duty, who := "operator", what := "monitor content and volume of activity directed to controllers", when := "annually, interval not to exceed 15 months", amt := "15 months", quote := "Monitor the content and volume of general" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.631», "e/6", some 28⟩, rules := [{ kind := .duty, who := "operator", what := "address deficiencies identified through paragraphs (e)(1) through (e)(5)", refs := [⟨UsLaw.Cfr.T49.«s192.631», "e/1", some 23⟩, ⟨UsLaw.Cfr.T49.«s192.631», "e/2", some 24⟩, ⟨UsLaw.Cfr.T49.«s192.631», "e/3", some 25⟩, ⟨UsLaw.Cfr.T49.«s192.631», "e/4", some 26⟩, ⟨UsLaw.Cfr.T49.«s192.631», "e/5", some 27⟩], quote := "Address deficiencies identified through the implementation of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.631», "f", some 29⟩, rules := [{ kind := .duty, who := "operator", what := "coordinate changes affecting control room operations with personnel", refs := [⟨UsLaw.Cfr.T49.«s192.631», "f/1", some 30⟩, ⟨UsLaw.Cfr.T49.«s192.631», "f/2", some 31⟩, ⟨UsLaw.Cfr.T49.«s192.631», "f/3", some 32⟩], quote := "Each operator must assure that changes that" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.631», "f/1", some 30⟩, rules := [{ kind := .duty, who := "operator", what := "establish communications when planning physical pipeline changes", quote := "Establish communications between control room representatives, operator's" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.631», "f/2", some 31⟩, rules := [{ kind := .duty, who := "operator", what := "require field personnel to contact control room on emergencies", quote := "Require its field personnel to contact the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.631», "f/3", some 32⟩, rules := [{ kind := .duty, who := "operator", what := "seek control room participation in planning significant hydraulic changes", quote := "Seek control room or control room management" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.631», "g", some 33⟩, rules := [{ kind := .duty, who := "operator", what := "incorporate operating experience lessons into control room management procedures", refs := [⟨UsLaw.Cfr.T49.«s192.631», "g/1", some 34⟩, ⟨UsLaw.Cfr.T49.«s192.631», "g/2", some 41⟩], quote := "Each operator must assure that lessons learned" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.631», "g/1", some 34⟩, rules := [{ kind := .duty, who := "operator", what := "review reportable incidents and correct identified deficiencies", refs := [⟨UsLaw.Cfr.T49.«s192.631», "g/1/i", some 35⟩, ⟨UsLaw.Cfr.T49.«s192.631», "g/1/ii", some 36⟩, ⟨UsLaw.Cfr.T49.«s192.631», "g/1/iii", some 37⟩, ⟨UsLaw.Cfr.T49.«s192.631», "g/1/iv", some 38⟩, ⟨UsLaw.Cfr.T49.«s192.631», "g/1/v", some 39⟩, ⟨UsLaw.Cfr.T49.«s192.631», "g/1/vi", some 40⟩], quote := "Review incidents that must be reported pursuant" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.631», "g/1/i", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.631», "g/1/ii", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.631», "g/1/iii", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.631», "g/1/iv", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.631», "g/1/v", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.631», "g/1/vi", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.631», "g/2", some 41⟩, rules := [{ kind := .duty, who := "operator", what := "include operating experience lessons learned in training program", quote := "Include lessons learned from the operator's experience" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.631», "h", some 42⟩, rules := [{ kind := .duty, who := "operator", what := "establish controller training program and review content", when := "annually, interval not to exceed 15 months", amt := "15 months", refs := [⟨UsLaw.Cfr.T49.«s192.631», "h/1", some 43⟩, ⟨UsLaw.Cfr.T49.«s192.631», "h/2", some 44⟩, ⟨UsLaw.Cfr.T49.«s192.631», "h/3", some 45⟩, ⟨UsLaw.Cfr.T49.«s192.631», "h/4", some 46⟩, ⟨UsLaw.Cfr.T49.«s192.631», "h/5", some 47⟩, ⟨UsLaw.Cfr.T49.«s192.631», "h/6", some 48⟩], quote := "Each operator must establish a controller training" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.631», "h/1", some 43⟩, rules := [{ kind := .duty, who := "operator", what := "provide training on responding to simultaneous or sequential abnormal conditions", quote := "Responding to abnormal operating conditions likely to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.631», "h/2", some 44⟩, rules := [{ kind := .duty, who := "operator", what := "use simulator or tabletop method for abnormal conditions training", quote := "Use of a computerized simulator or non-computerized" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.631», "h/3", some 45⟩, rules := [{ kind := .duty, who := "operator", what := "train controllers on emergency response communication responsibilities", quote := "Training controllers on their responsibilities for communication" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.631», "h/4", some 46⟩, rules := [{ kind := .duty, who := "operator", what := "provide training imparting working knowledge of pipeline system", quote := "Training that will provide a controller a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.631», "h/5", some 47⟩, rules := [{ kind := .duty, who := "operator", what := "provide opportunity to review procedures for infrequently used setups", quote := "For pipeline operating setups that are periodically," }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.631», "h/6", some 48⟩, rules := [{ kind := .duty, who := "operator", what := "conduct team training and exercises for control room personnel", quote := "Control room team training and exercises that" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.631», "i", some 49⟩, rules := [{ kind := .duty, who := "operator", what := "submit procedures to PHMSA or State agency upon request", quote := "Upon request, operators must submit their procedures" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.631», "j", some 50⟩, rules := [{ kind := .duty, who := "operator", what := "maintain compliance records and deviation documentation for review", refs := [⟨UsLaw.Cfr.T49.«s192.631», "j/1", some 51⟩, ⟨UsLaw.Cfr.T49.«s192.631», "j/2", some 52⟩], quote := "An operator must maintain for review during" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.631», "j/1", some 51⟩, rules := [{ kind := .duty, who := "operator", what := "maintain compliance records for review during inspection", quote := "Records that demonstrate compliance with the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.631», "j/2", some 52⟩, rules := [{ kind := .duty, who := "operator", what := "maintain documentation demonstrating necessary deviations during inspection", quote := "Documentation to demonstrate that any deviation" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52] }
-
-noncomputable def c_s192_632 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.632»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.632», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "comply with this section when conducting MAOP reconfirmation using ECA", cond := ["conducting MAOP reconfirmation under § 192.624(c)(3) Method 3"], refs := [⟨UsLaw.Cfr.T49.«s192.624», "c/3", some 28⟩], quote := "When an operator conducts an MAOP reconfirmation" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.632», "a/1", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "integrate material properties, test results, surveys, and assessments into ECA", refs := [⟨UsLaw.Cfr.T49.«s192.607», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.617», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.710», "", none⟩], quote := "The ECA must integrate, analyze, and account" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.632», "a/2", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "analyze and determine predicted failure pressure using implementing procedures", refs := [⟨UsLaw.Cfr.T49.«s192.632», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T49.«s192.632», "a/2/ii", some 4⟩, ⟨UsLaw.Cfr.T49.«s192.632», "a/2/iii", some 5⟩, ⟨UsLaw.Cfr.T49.«s192.632», "a/2/iv", some 6⟩], quote := "The ECA must analyze and determine the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.632», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "analyze cracks or crack-like defects under § 192.712", refs := [⟨UsLaw.Cfr.T49.«s192.712», "", none⟩], quote := "The ECA must analyze any cracks or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.632», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "analyze metal loss defects using ASME/ANSI B31G or R-STRENG", refs := [⟨UsLaw.Cfr.T49.«s192.7», "", none⟩], quote := "The ECA must analyze any metal loss" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.632», "a/2/iii", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "document and use appropriate failure criteria for gouges and scrapes", quote := "When determining the predicted failure pressure for" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.632», "a/2/iv", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "assume 30,000 psi or determine properties under § 192.607", cond := ["SMYS or actual yield and tensile undocumented"], amt := "30000 psi", refs := [⟨UsLaw.Cfr.T49.«s192.607», "", none⟩], quote := "If SMYS or actual material yield and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.632», "a/3", some 7⟩, rules := [{ kind := .duty, who := "operator", what := "analyze defect interactions and document all evaluations and assumptions", quote := "The ECA must analyze the interaction of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.632», "a/4", some 8⟩, rules := [{ kind := .effect, who := "MAOP", what := "lowest predicted failure pressure divided by greater of 1.25 or § 192.619(a)(2)(ii)", amt := "1.25", refs := [⟨UsLaw.Cfr.T49.«s192.619», "a/2/ii", some 6⟩], quote := "The MAOP must be established at the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.632», "b", some 9⟩, rules := [{ kind := .duty, who := "operator", what := "utilize previous pressure tests or assessment program for remaining defects", refs := [⟨UsLaw.Cfr.T49.«s192.632», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s192.632», "b/1", some 10⟩, ⟨UsLaw.Cfr.T49.«s192.632», "b/2", some 11⟩, ⟨UsLaw.Cfr.T49.«s192.632», "b/3", some 12⟩], quote := "An operator must utilize previous pressure tests" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.632», "b/1", some 10⟩, rules := [{ kind := .permission, who := "operator", what := "use previous subpart J pressure test to determine remaining defects", refs := [⟨UsLaw.Cfr.T49.«s192.712», "", none⟩], quote := "An operator may use a previous pressure" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.632», "b/2", some 11⟩, rules := [{ kind := .permission, who := "operator", what := "use inline inspection program under paragraph (c)", refs := [⟨UsLaw.Cfr.T49.«s192.632», "c", some 15⟩], quote := "Operators may use an inline inspection program" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.632», "b/3", some 12⟩, rules := [{ kind := .permission, who := "operator", what := "use validated other technology upon notifying PHMSA in advance", refs := [⟨UsLaw.Cfr.T49.«s192.18», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.632», "b/3/i", some 13⟩, ⟨UsLaw.Cfr.T49.«s192.632», "b/3/ii", some 14⟩], quote := "Operators may use “other technology” if it" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.632», "b/3/i", some 13⟩, rules := [{ kind := .duty, who := "operator", what := "include descriptions of technology and defect size characterization in notification", quote := "Descriptions of the technology or technologies to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.632», "b/3/ii", some 14⟩, rules := [{ kind := .duty, who := "operator", what := "include procedures to conduct tests, analyze, and remediate in notification", quote := "Procedures and processes to conduct tests, examinations," }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.632», "c", some 15⟩, rules := [{ kind := .duty, who := "operator", what := "perform ILI program using tools capable of detecting specified defects", refs := [⟨UsLaw.Cfr.T49.«s192.632», "c/1", some 16⟩, ⟨UsLaw.Cfr.T49.«s192.632», "c/2", some 17⟩, ⟨UsLaw.Cfr.T49.«s192.632», "c/3", some 18⟩, ⟨UsLaw.Cfr.T49.«s192.632», "c/4", some 19⟩, ⟨UsLaw.Cfr.T49.«s192.632», "c/5", some 20⟩, ⟨UsLaw.Cfr.T49.«s192.632», "c/6", some 21⟩], quote := "An inline inspection (ILI) program to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.632», "c/1", some 16⟩, rules := [{ kind := .duty, who := "operator", what := "include tool detecting hard spots", cond := ["segment might be susceptible to hard spots"], quote := "the ILI program must include a tool" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.632», "c/2", some 17⟩, rules := [{ kind := .duty, who := "operator", what := "include tool detecting girth weld defects", cond := ["reportable incident attributed to girth weld failure"], exc := ["ECA includes evaluation for lateral stresses"], refs := [⟨UsLaw.Cfr.T49.«s191.3», "", none⟩], quote := "the ILI program must include a tool" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.632», "c/3", some 18⟩, rules := [{ kind := .duty, who := "operator", what := "perform inline inspection in accordance with § 192.493", refs := [⟨UsLaw.Cfr.T49.«s192.493», "", none⟩], quote := "Inline inspection must be performed in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.632», "c/4", some 19⟩, rules := [{ kind := .duty, who := "operator", what := "validate ILI tool performance using unity plots or equivalent", quote := "An operator must use unity plots or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.632», "c/5", some 20⟩, rules := [{ kind := .duty, who := "operator", what := "evaluate assessment results under specified rules conservatively accounting for tolerances", refs := [⟨UsLaw.Cfr.T49.«s192.710», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.713», "", none⟩], quote := "Interpretation and evaluation of assessment results must" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.632», "c/6", some 21⟩, rules := [{ kind := .duty, who := "operator", what := "remediate ILI detected anomalies under §§ 192.713 and 192.933", refs := [⟨UsLaw.Cfr.T49.«s192.713», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.933», "", none⟩], quote := "Anomalies detected by ILI assessments must be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.632», "d", some 22⟩, rules := [{ kind := .duty, who := "operator", what := "estimate pipeline remaining life in accordance with § 192.712", cond := ["segment contains or is susceptible to cracking"], refs := [⟨UsLaw.Cfr.T49.«s192.712», "", none⟩], quote := "the operator must estimate the remaining life" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.632», "e", some 23⟩, rules := [{ kind := .duty, who := "operator", what := "retain records taken under this section for life of pipeline", quote := "An operator must retain records of investigations," }] }],
-    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
-
-noncomputable def c_s192_634 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.634»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.634», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "install or use RMVs or alternative technology", cond := ["segment 6 inches or greater", "in HCA or Class 3 or 4", "installed after April 10, 2023"], exc := ["in Class 1 or 2 with PIR <= 150 feet"], refs := [⟨UsLaw.Cfr.T49.«s192.179», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.636», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.903», "", none⟩], quote := "" },
-        { kind := .duty, who := "operator", what := "ensure RMVs or alternatives are operational", when := "within 14 days of service", quote := "" },
-        { kind := .permission, who := "operator", what := "request extension of 14-day operation requirement", refs := [⟨UsLaw.Cfr.T49.«s192.18», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.634», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.634», "b/1", some 2⟩, rules := [{ kind := .definition, who := "shut-off segment", what := "segment between upstream and downstream closest valves", quote := "" },
-        { kind := .duty, who := "operator", what := "extend shut-off segment to crossover or lateral valves", cond := ["crossover or lateral connects to shut-off segment"], quote := "" },
-        { kind := .permission, who := "operator", what := "select valve not closest as RMV or alternative", refs := [⟨UsLaw.Cfr.T49.«s192.3», "", none⟩], quote := "" },
-        { kind := .permission, who := "operator", what := "use manual compressor valve at manned station", refs := [⟨UsLaw.Cfr.T49.«s192.3», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.18», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.634», "b/2", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "have RMVs or alternative on upstream and downstream", refs := [⟨UsLaw.Cfr.T49.«s192.634», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.634», "b/2/i", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "limit distance between RMVs to 8 miles", amt := "8 miles", scope := "Class 4 location", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.634», "b/2/ii", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "limit distance between RMVs to 15 miles", amt := "15 miles", scope := "Class 3 location", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.634», "b/2/iii", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "limit distance between RMVs to 20 miles", amt := "20 miles", scope := "all other locations", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.634», "b/3", some 7⟩, rules := [{ kind := .permission, who := "operator", what := "place RMVs at locations other than mainline points", cond := ["laterals contribute less than 5 percent volume"], quote := "" },
-        { kind := .permission, who := "operator", what := "use check valve as alternative equivalent technology", cond := ["laterals 12 inches diameter or less"], refs := [⟨UsLaw.Cfr.T49.«s192.636», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.745», "", none⟩], quote := "" },
-        { kind := .duty, who := "operator", what := "notify PHMSA and implement maintenance procedures", cond := ["using check valve as alternative equivalent technology"], refs := [⟨UsLaw.Cfr.T49.«s192.18», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.179», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.745», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.634», "b/4", some 8⟩, rules := [{ kind := .permission, who := "operator", what := "use locked manual valve for crossover connection", refs := [⟨UsLaw.Cfr.T49.«s192.18», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.179», "", none⟩], quote := "" },
-        { kind := .duty, who := "operator", what := "implement operating procedures and document valve lock", cond := ["using manual valve for crossover"], quote := "" },
-        { kind := .duty, who := "operator", what := "notify PHMSA", cond := ["using manual valve for crossover"], refs := [⟨UsLaw.Cfr.T49.«s192.18», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.179», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s192_635 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.635»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.635», "a", some 0⟩, rules := [{ kind := .definition, who := "notification of potential rupture", what := "operator notice or observation of unintentional large release indicia", scope := "this part", refs := [⟨UsLaw.Cfr.T49.«s192.635», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s192.635», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s192.635», "a/3", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.635», "a/1", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "establish 10 percent pressure loss threshold in procedures", exc := ["operational need documented for greater threshold"], when := "within 15 minutes or less", amt := "10 percent", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.635», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.635», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.635», "b", some 4⟩, rules := [{ kind := .effect, who := "notification of potential rupture", what := "occurs when operator first receives notice or observes event", refs := [⟨UsLaw.Cfr.T49.«s192.635», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.635», "c", some 5⟩, rules := [{ kind := .exemption, who := "gas gathering line", what := "exempt from section", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s192_636 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.636»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.636», "a", some 0⟩, rules := [{ kind := .effect, who := "this section", what := "applies to RMVs or alternatives installed under regulations", refs := [⟨UsLaw.Cfr.T49.«s192.3», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.179», "e", some 10⟩, ⟨UsLaw.Cfr.T49.«s192.179», "f", some 11⟩, ⟨UsLaw.Cfr.T49.«s192.179», "g", some 12⟩, ⟨UsLaw.Cfr.T49.«s192.634», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.636», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "fully close RMVs or alternatives to mitigate rupture", when := "within 30 minutes of rupture identification", refs := [⟨UsLaw.Cfr.T49.«s192.615», "a/12", some 16⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.636», "c", some 2⟩, rules := [{ kind := .permission, who := "operator", what := "leave RMV or alternative open past 30 minutes", cond := ["closing detrimental to safety and coordinated with responders"], refs := [⟨UsLaw.Cfr.T49.«s192.636», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s192.18», "", none⟩], quote := "" },
-        { kind := .duty, who := "operator", what := "have written procedures and submit notification to PHMSA", cond := ["leaving RMV or alternative open past 30"], refs := [⟨UsLaw.Cfr.T49.«s192.18», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.636», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.636», "d/1", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "ensure RMV or alternative operates under all conditions", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.636», "d/2", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "monitor RMV status and upstream and downstream pressure", exc := ["ASV with segment pressure or flow monitoring"], quote := "" },
-        { kind := .duty, who := "operator", what := "have capability to monitor pressures or flow rates", cond := ["using manual valves or other alternatives"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.636», "d/3", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "provide back-up power source or on-site personnel", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.636», "e", some 7⟩, rules := [{ kind := .duty, who := "operator", what := "monitor RMV position and status through electronic communication", exc := ["ASV with segment pressure or flow monitoring"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.636», "f", some 8⟩, rules := [{ kind := .duty, who := "operator", what := "conduct flow modeling for shut-off segment and laterals", when := "prior to using ASV as RMV", refs := [⟨UsLaw.Cfr.T49.«s192.3», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.745», "", none⟩], quote := "" },
-        { kind := .duty, who := "operator", what := "conduct new flow model and reset set pressures", cond := ["operating conditions change affecting closure time"], refs := [⟨UsLaw.Cfr.T49.«s192.3», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.745», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.636», "g", some 9⟩, rules := [{ kind := .permission, who := "operator", what := "request exemption from 30-minute valve closure requirement", cond := ["Class 1 non-HCA segment using manual valves"], refs := [⟨UsLaw.Cfr.T49.«s192.636», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s192.18», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.179», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.636», "h", some 10⟩, rules := [{ kind := .duty, who := "operator", what := "implement procedures locating nearby personnel for shutoff", cond := ["using manual valve as alternative"], refs := [⟨UsLaw.Cfr.T49.«s192.636», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s192.636», "c", some 2⟩, ⟨UsLaw.Cfr.T49.«s192.18», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.179», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.634», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s192_65 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.65»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.65», "a", some 0⟩, rules := [{ kind := .prohibition, who := "operator", what := "not install pipe OD/t >= 70 transported by railroad", cond := ["hoop stress >= 20% SMYS"], exc := ["transported per API RP 5L1"], refs := [⟨UsLaw.Cfr.T49.«s192.7», "", none⟩], quote := "an operator may not install pipe" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.65», "b", some 1⟩, rules := [{ kind := .prohibition, who := "operator", what := "not use pipe OD/t >= 70 transported by ship or barge", cond := ["hoop stress >= 20% SMYS"], exc := ["transported per API RP 5LW"], refs := [⟨UsLaw.Cfr.T49.«s192.7», "", none⟩], quote := "an operator may not use pipe" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.65», "c", some 2⟩, rules := [{ kind := .prohibition, who := "operator", what := "not use pipe OD/t >= 70 transported by truck", cond := ["hoop stress >= 20% SMYS"], exc := ["transported per API RP 5LT"], refs := [⟨UsLaw.Cfr.T49.«s192.7», "", none⟩], quote := "an operator may not use pipe" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s192_67 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.67»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.67», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "collect or make and retain physical characteristic records for pipeline life", cond := ["steel transmission pipeline installed after July 1, 2020"], refs := [⟨UsLaw.Cfr.T49.«s192.53», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.55», "", none⟩], quote := "an operator must collect or make," }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.67», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "retain manufacturing specification records for pipeline life", cond := ["steel transmission pipeline installed on or before July 1, 2020"], refs := [⟨UsLaw.Cfr.T49.«s192.53», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.55», "", none⟩], quote := "operators must retain such records for" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.67», "c", some 2⟩, rules := [{ kind := .effect, who := "operator lacking MAOP records", what := "subject to requirements of § 192.624", cond := ["steel transmission segment installed on or before July 1, 2020"], refs := [⟨UsLaw.Cfr.T49.«s192.624», "", none⟩], quote := "the operator may be subject to" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s192_69 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.69»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.69», "", none⟩, rules := [{ kind := .duty, who := "each operator", what := "have and follow written procedures for plastic pipe storage and handling", quote := "Each operator must have and follow" }] }],
-    worded := [none] }
-
-noncomputable def c_s192_701 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.701»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.701», "", none⟩, rules := [{ kind := .purpose, who := "subpart", what := "prescribes minimum requirements for pipeline facility maintenance", scope := "this subpart", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s192_703 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.703»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.703», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "operate pipeline segment unless maintained per subpart", scope := "this subpart", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.703», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "replace, repair, or remove unsafe pipeline segment", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.703», "c", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "promptly repair hazardous leaks", quote := "" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s192_705 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.705»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.705», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "have patrol program observing surface conditions", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.705», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "patrol Class 1 and 2 crossings twice yearly", when := "interval not exceeding 7 1/2 months", scope := "Class 1, 2 at crossings", quote := "" },
-        { kind := .duty, who := "operator", what := "patrol Class 1 and 2 other places yearly", when := "interval not exceeding 15 months", scope := "Class 1, 2 at other places", quote := "" },
-        { kind := .duty, who := "operator", what := "patrol Class 3 crossings four times yearly", when := "interval not exceeding 4 1/2 months", scope := "Class 3 at crossings", quote := "" },
-        { kind := .duty, who := "operator", what := "patrol Class 3 other places twice yearly", when := "interval not exceeding 7 1/2 months", scope := "Class 3 at other places", quote := "" },
-        { kind := .duty, who := "operator", what := "patrol Class 4 locations four times yearly", when := "interval not exceeding 4 1/2 months", scope := "Class 4", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.705», "c", some 2⟩, rules := [{ kind := .permission, who := "operator", what := "patrol by walking, driving, flying, or other means", quote := "" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s192_706 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.706»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.706», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "conduct leakage surveys at least once yearly", when := "intervals not exceeding 15 months", refs := [⟨UsLaw.Cfr.T49.«s192.625», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.706», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "conduct unodorized leakage surveys twice yearly", when := "intervals not exceeding 7 1/2 months", scope := "Class 3 unodorized gas", refs := [⟨UsLaw.Cfr.T49.«s192.625», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.706», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "conduct unodorized leakage surveys four times yearly", when := "intervals not exceeding 4 1/2 months", scope := "Class 4 unodorized gas", refs := [⟨UsLaw.Cfr.T49.«s192.625», "", none⟩], quote := "" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s192_707 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.707»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.707», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.707», "a/1", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "place and maintain line marker over buried line", exc := ["b/1", "b/2", "b/3", "b/4"], scope := "at public road and railroad crossing", refs := [⟨UsLaw.Cfr.T49.«s192.707», "b", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.707», "a/2", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "place marker wherever necessary to prevent damage", exc := ["b/1", "b/2", "b/3", "b/4"], refs := [⟨UsLaw.Cfr.T49.«s192.707», "b", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.707», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.707», "b/1", some 4⟩, rules := [{ kind := .exemption, who := "offshore or underwater pipelines", what := "line markers not required", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.707», "b/2", some 5⟩, rules := [{ kind := .exemption, who := "Class 3 or 4 mains", what := "line markers not required", cond := ["damage prevention program in effect"], refs := [⟨UsLaw.Cfr.T49.«s192.614», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.707», "b/3", some 6⟩, rules := [{ kind := .exemption, who := "Class 3 or 4 transmission lines", what := "line markers not required", when := "until March 20, 1996", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.707», "b/4", some 7⟩, rules := [{ kind := .exemption, who := "Class 3 or 4 transmission lines", what := "line markers not required", cond := ["placement of marker is impractical"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.707», "c", some 8⟩, rules := [{ kind := .duty, who := "operator", what := "place line markers along aboveground public pipeline sections", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.707», "d", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.707», "d/1", some 10⟩, rules := [{ kind := .duty, who := "operator", what := "write warning and gas description in contrasting letters", amt := "1 inch high, 1/4 inch stroke", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.707», "d/2", some 11⟩, rules := [{ kind := .duty, who := "operator", what := "write operator name and 24-hour phone number", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s192_709 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.709»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.709», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.709», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "retain pipe repair records for life of pipe", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.709», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "retain non-pipe repair records at least 5 years", exc := ["repair generated by subpart L or M inspection"], amt := "5 years", refs := [⟨UsLaw.Cfr.T49.«s192.709», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.709», "c", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "retain patrol, survey, inspection, and test records", amt := "at least 5 years", quote := "" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s192_710 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.710»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.710», "a", some 0⟩, rules := [{ kind := .effect, who := "onshore steel transmission pipeline segment", what := "section applies", cond := ["MAOP >= 30% SMYS", "located in a/1 or a/2"], exc := ["located in HCA"], refs := [⟨UsLaw.Cfr.T49.«s192.710», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s192.710», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s192.710», "a/3", some 3⟩, ⟨UsLaw.Cfr.T49.«s192.3», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.903», "", none⟩], quote := "This section applies to onshore steel" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.710», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.710», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.710», "a/3", some 3⟩, rules := [{ kind := .exemption, who := "pipeline segment", what := "section does not apply", cond := ["located in high consequence area"], refs := [⟨UsLaw.Cfr.T49.«s192.903», "", none⟩], quote := "does not apply to a pipeline" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.710», "b", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "perform initial assessments based on risk schedule", when := "no later than July 3 2034 or 10 yrs", refs := [⟨UsLaw.Cfr.T49.«s192.710», "a", some 0⟩], quote := "operator must perform initial assessments" },
-        { kind := .duty, who := "operator", what := "perform periodic reassessments at least every 10 years", amt := "<= 126 months", refs := [⟨UsLaw.Cfr.T49.«s192.710», "b", some 4⟩], quote := "perform periodic reassessments at least once" },
-        { kind := .permission, who := "operator", what := "use prior assessment before July 1 2020 as initial", cond := ["met subpart O in-line inspection"], quote := "may use a prior assessment conducted" },
-        { kind := .duty, who := "operator", what := "reassess pipeline segment from date of prior assessment", cond := ["uses prior assessment as initial assessment"], refs := [⟨UsLaw.Cfr.T49.«s192.710», "b", some 4⟩], quote := "must reassess the pipeline segment according" },
-        { kind := .permission, who := "operator", what := "use MAOP integrity assessment as initial or reassessment", refs := [⟨UsLaw.Cfr.T49.«s192.624», "c", some 12⟩], quote := "may be used as an initial" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.710», "c", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "use assessment method capable of identifying anomalies", refs := [⟨UsLaw.Cfr.T49.«s192.710», "c/1", some 6⟩, ⟨UsLaw.Cfr.T49.«s192.710», "c/2", some 7⟩, ⟨UsLaw.Cfr.T49.«s192.710», "c/3", some 8⟩, ⟨UsLaw.Cfr.T49.«s192.710», "c/4", some 9⟩, ⟨UsLaw.Cfr.T49.«s192.710», "c/5", some 10⟩, ⟨UsLaw.Cfr.T49.«s192.710», "c/6", some 11⟩, ⟨UsLaw.Cfr.T49.«s192.710», "c/7", some 12⟩], quote := "must be capable of identifying anomalies" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.710», "c/1", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "comply with § 192.493 when using in-line inspection", refs := [⟨UsLaw.Cfr.T49.«s192.493», "", none⟩], quote := "operator must comply with § 192.493" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.710», "c/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.710», "c/3", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.710», "c/4", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.710», "c/5", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.710», "c/6", some 11⟩, rules := [{ kind := .prohibition, who := "operator", what := "use direct assessment for threats other than suitable", refs := [⟨UsLaw.Cfr.T49.«s192.710», "c/6", some 11⟩], quote := "for threats other than the threat" },
-        { kind := .duty, who := "operator", what := "conduct direct assessment in accordance with specified sections", refs := [⟨UsLaw.Cfr.T49.«s192.923», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.925», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.927», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.929», "", none⟩], quote := "conduct the direct assessment in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.710», "c/7", some 12⟩, rules := [{ kind := .duty, who := "operator", what := "notify PHMSA in advance of using other technology", refs := [⟨UsLaw.Cfr.T49.«s192.18», "", none⟩], quote := "notify PHMSA in advance of using" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.710», "d", some 13⟩, rules := [{ kind := .duty, who := "operator", what := "analyze assessment data using qualified personnel", refs := [⟨UsLaw.Cfr.T49.«s192.710», "c", some 5⟩], quote := "analyze and account for the data" },
-        { kind := .duty, who := "operator", what := "account for uncertainties when analyzing inline inspection data", refs := [⟨UsLaw.Cfr.T49.«s192.710», "c/1", some 6⟩], quote := "account for uncertainties in reported results" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.710», "e", some 14⟩, rules := [{ kind := .definition, who := "Discovery of a condition", what := "operator has adequate information of integrity threat", quote := "Discovery of a condition occurs when" },
-        { kind := .duty, who := "operator", what := "obtain sufficient information about condition promptly", exc := ["180 days is impracticable"], when := "<= 180 days after integrity assessment", quote := "obtain sufficient information about a condition" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.710», "f", some 15⟩, rules := [{ kind := .duty, who := "operator", what := "comply with repair and remediation requirements upon discovery", refs := [⟨UsLaw.Cfr.T49.«s192.485», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.711», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.712», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.713», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.714», "", none⟩], quote := "comply with the requirements in §§ 192.485" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.710», "g", some 16⟩, rules := [{ kind := .duty, who := "operator", what := "analyze all available relevant information about pipeline", refs := [⟨UsLaw.Cfr.T49.«s192.710», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s192.710», "b", some 4⟩, ⟨UsLaw.Cfr.T49.«s192.710», "c", some 5⟩, ⟨UsLaw.Cfr.T49.«s192.710», "d", some 13⟩, ⟨UsLaw.Cfr.T49.«s192.710», "e", some 14⟩, ⟨UsLaw.Cfr.T49.«s192.710», "f", some 15⟩], quote := "analyze and account for all available" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s192_711 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.711»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.711», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "take immediate temporary measures to protect public", cond := ["a/1", "a/2"], refs := [⟨UsLaw.Cfr.T49.«s192.711», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s192.711», "a/2", some 2⟩], quote := "take immediate temporary measures to protect" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.711», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.711», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.711», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.711», "b/1/i", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "make permanent repairs as soon as feasible", scope := "gathering lines and offshore transmission lines", refs := [⟨UsLaw.Cfr.T49.«s192.9», "", none⟩], quote := "make permanent repairs as soon as" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.711», "b/1/ii", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "correct non-IM condition as prescribed in § 192.714", exc := ["gathering lines under § 192.9", "offshore lines"], when := "after May 24, 2023", refs := [⟨UsLaw.Cfr.T49.«s192.9», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.714», "", none⟩], quote := "correct the condition as prescribed in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.711», "b/2", some 7⟩, rules := [{ kind := .duty, who := "operator", what := "remediate IM condition as prescribed by § 192.933(d)", refs := [⟨UsLaw.Cfr.T49.«s192.933», "d", some 10⟩], quote := "remediate the condition as prescribed by" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.711», "c", some 8⟩, rules := [{ kind := .prohibition, who := "operator", what := "use welded patch as means of repair", exc := ["provided in § 192.717(b)(3)"], refs := [⟨UsLaw.Cfr.T49.«s192.717», "b/3", some 4⟩], quote := "no operator may use a welded" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s192_712 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.712»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.712», "a", some 0⟩, rules := [{ kind := .duty, who := "operator of onshore steel transmission pipeline", what := "analyze anomalies to determine failure pressure and life", quote := "operators of onshore steel transmission pipelines" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.712», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "use suitable remaining strength calculation method", refs := [⟨UsLaw.Cfr.T49.«s192.7», "", none⟩], quote := "use a suitable remaining strength calculation" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.712», "b/1", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "notify PHMSA in advance to use less-conservative method", refs := [⟨UsLaw.Cfr.T49.«s192.712», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s192.18», "c", some 4⟩], quote := "notify PHMSA in advance in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.712», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "operator", what := "include comparisons, burst tests, and reviews in notification", refs := [⟨UsLaw.Cfr.T49.«s192.712», "b/1", some 2⟩], quote := "notification provided for by paragraph (b)(1)" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.712», "c", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "develop procedure and perform engineering critical assessment", refs := [⟨UsLaw.Cfr.T49.«s192.712», "c/1", some 5⟩, ⟨UsLaw.Cfr.T49.«s192.712», "c/2", some 6⟩, ⟨UsLaw.Cfr.T49.«s192.712», "c/3", some 7⟩, ⟨UsLaw.Cfr.T49.«s192.712», "c/4", some 8⟩, ⟨UsLaw.Cfr.T49.«s192.712», "c/5", some 9⟩, ⟨UsLaw.Cfr.T49.«s192.712», "c/6", some 10⟩, ⟨UsLaw.Cfr.T49.«s192.712», "c/7", some 11⟩, ⟨UsLaw.Cfr.T49.«s192.712», "c/8", some 12⟩, ⟨UsLaw.Cfr.T49.«s192.712», "c/9", some 13⟩, ⟨UsLaw.Cfr.T49.«s192.712», "c/10", some 14⟩, ⟨UsLaw.Cfr.T49.«s192.712», "c/11", some 15⟩], quote := "develop a procedure and perform an" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.712», "c/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.712», "c/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.712», "c/3", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.712», "c/4", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.712», "c/5", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.712», "c/6", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.712», "c/7", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.712», "c/8", some 12⟩, rules := [{ kind := .duty, who := "operator", what := "remediate qualifying dents per applicable section", refs := [⟨UsLaw.Cfr.T49.«s192.713», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.714», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.933», "", none⟩], quote := "must be remediated in accordance with" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.712», "c/9", some 13⟩, rules := [{ kind := .duty, who := "operator", what := "estimate fatigue life assuming safety factor >= 5", amt := "reassessment safety factor >= 5", quote := "estimate the fatigue life of the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.712», "c/10", some 14⟩, rules := [{ kind := .duty, who := "operator", what := "assess crack growth rate or remediate dent with cracks", refs := [⟨UsLaw.Cfr.T49.«s192.713», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.714», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.933», "", none⟩], quote := "crack growth rate assessment is required" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.712», "c/11", some 15⟩, rules := [{ kind := .duty, who := "operator", what := "submit advance notification to PHMSA with procedures", refs := [⟨UsLaw.Cfr.T49.«s192.712», "c", some 4⟩, ⟨UsLaw.Cfr.T49.«s192.18», "", none⟩], quote := "submit advance notification to PHMSA" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.712», "d", some 16⟩, rules := [{ kind := .duty, who := "operator", what := "determine failure pressure and crack growth via model", quote := "determine predicted failure pressure, failure stress" },
-        { kind := .duty, who := "operator", what := "perform fatigue analysis if segment susceptible to fatigue", quote := "fatigue analysis must be performed using" },
-        { kind := .duty, who := "operator", what := "calculate remaining life until failure at MAOP", quote := "calculate the remaining life of the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.712», "d/i", some 17⟩, rules := [{ kind := .duty, who := "operator", what := "use toughness value from (e)(2) if undocumented", refs := [⟨UsLaw.Cfr.T49.«s192.712», "ii/2", some 23⟩], quote := "same Charpy v-notch toughness value" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.712», "d/ii", some 18⟩, rules := [{ kind := .procedure, who := "operator", what := "determine flaw size using appropriate fracture mechanics model", quote := "Initial and final flaw size must" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.712», "d/iii", some 19⟩, rules := [{ kind := .duty, who := "operator", what := "re-evaluate remaining life before 50% calculated life expires", amt := "< 50%", quote := "re-evaluate the remaining life of" },
-        { kind := .duty, who := "operator", what := "calculate largest crack defect size if analyzing survivals", refs := [⟨UsLaw.Cfr.T49.«s192.712», "d", some 16⟩], quote := "calculate the largest potential crack defect" },
-        { kind := .duty, who := "operator", what := "use specified Charpy toughness if toughness undocumented", refs := [⟨UsLaw.Cfr.T49.«s192.712», "i", some 20⟩, ⟨UsLaw.Cfr.T49.«s192.712», "ii", some 21⟩], quote := "operator must use one of the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.712», "i", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.712», "ii", some 21⟩, rules := [{ kind := .duty, who := "operator", what := "notify PHMSA if using assumed Charpy toughness", refs := [⟨UsLaw.Cfr.T49.«s192.18», "", none⟩], quote := "Operators using an assumed Charpy v-notch" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.712», "ii/1", some 22⟩, rules := [{ kind := .duty, who := "operator", what := "explicitly analyze and account for uncertainties in results", exc := ["dimensions verified using in situ direct measurements"], quote := "explicitly analyze and account for uncertainties" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.712», "ii/2", some 23⟩, rules := [{ kind := .duty, who := "operator", what := "obtain undocumented pipe and material data through § 192.607", refs := [⟨UsLaw.Cfr.T49.«s192.607», "", none⟩], quote := "obtain the undocumented data through § 192.607" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.712», "ii/2/i", some 24⟩, rules := [{ kind := .duty, who := "operator", what := "use specified conservative assumptions for material toughness", refs := [⟨UsLaw.Cfr.T49.«s192.712», "ii/2/i/A", some 25⟩, ⟨UsLaw.Cfr.T49.«s192.712», "ii/2/i/B", some 26⟩, ⟨UsLaw.Cfr.T49.«s192.712», "ii/2/i/C", some 27⟩, ⟨UsLaw.Cfr.T49.«s192.712», "ii/2/i/D", some 28⟩, ⟨UsLaw.Cfr.T49.«s192.712», "ii/2/i/E", some 29⟩], quote := "use one of the following for" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.712», "ii/2/i/A", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.712», "ii/2/i/B", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.712», "ii/2/i/C", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.712», "ii/2/i/D", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.712», "ii/2/i/E", some 29⟩, rules := [{ kind := .duty, who := "operator", what := "notify PHMSA in advance for assumed Charpy toughness", refs := [⟨UsLaw.Cfr.T49.«s192.18», "", none⟩], quote := "notify PHMSA in advance in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.712», "ii/2/ii", some 30⟩, rules := [{ kind := .duty, who := "operator", what := "assume specified Grade A or SMYS material strength", refs := [⟨UsLaw.Cfr.T49.«s192.712», "ii/2/ii/A", some 31⟩, ⟨UsLaw.Cfr.T49.«s192.712», "ii/2/ii/B", some 32⟩], quote := "assume one of the following for" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.712», "ii/2/ii/A", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.712», "ii/2/ii/B", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.712», "ii/2/iii", some 33⟩, rules := [{ kind := .duty, who := "operator", what := "use current MAOP values for undocumented dimensions", refs := [⟨UsLaw.Cfr.T49.«s192.607», "", none⟩], quote := "use values upon which the current" },
-        { kind := .duty, who := "operator", what := "have analyses reviewed and confirmed by SME", quote := "reviewed and confirmed by a subject" },
-        { kind := .duty, who := "operator", what := "keep records of investigations and analyses for pipeline life", refs := [⟨UsLaw.Cfr.T49.«s192.712», "ii/3", some 34⟩, ⟨UsLaw.Cfr.T49.«s192.712», "ii/4", some 35⟩, ⟨UsLaw.Cfr.T49.«s192.712», "ii/5", some 36⟩, ⟨UsLaw.Cfr.T49.«s192.712», "ii/6", some 37⟩, ⟨UsLaw.Cfr.T49.«s192.712», "ii/7", some 38⟩, ⟨UsLaw.Cfr.T49.«s192.712», "ii/8", some 39⟩, ⟨UsLaw.Cfr.T49.«s192.712», "ii/9", some 40⟩, ⟨UsLaw.Cfr.T49.«s192.712», "ii/10", some 41⟩, ⟨UsLaw.Cfr.T49.«s192.712», "ii/11", some 42⟩, ⟨UsLaw.Cfr.T49.«s192.712», "ii/12", some 43⟩, ⟨UsLaw.Cfr.T49.«s192.712», "ii/13", some 44⟩, ⟨UsLaw.Cfr.T49.«s192.712», "ii/14", some 45⟩, ⟨UsLaw.Cfr.T49.«s192.712», "ii/15", some 46⟩, ⟨UsLaw.Cfr.T49.«s192.712», "ii/16", some 47⟩, ⟨UsLaw.Cfr.T49.«s192.712», "ii/17", some 48⟩, ⟨UsLaw.Cfr.T49.«s192.712», "ii/18", some 49⟩, ⟨UsLaw.Cfr.T49.«s192.712», "ii/19", some 50⟩], quote := "keep for the life of the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.712», "ii/3", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.712», "ii/4", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.712», "ii/5", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.712», "ii/6", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.712», "ii/7", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.712», "ii/8", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.712», "ii/9", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.712», "ii/10", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.712», "ii/11", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.712», "ii/12", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.712», "ii/13", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.712», "ii/14", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.712», "ii/15", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.712», "ii/16", some 47⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.712», "ii/17", some 48⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.712», "ii/18", some 49⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.712», "ii/19", some 50⟩, rules := [{ kind := .duty, who := "operator", what := "reassess anomaly in HCA within maximum 7 years", cond := ["anomaly is in an HCA"], amt := "<= 7 years", refs := [⟨UsLaw.Cfr.T49.«s192.712», "c", some 4⟩, ⟨UsLaw.Cfr.T49.«s192.712», "d", some 16⟩, ⟨UsLaw.Cfr.T49.«s192.939», "a", some 0⟩], quote := "reassess the anomaly within a maximum" },
-        { kind := .duty, who := "operator", what := "reassess anomaly outside HCA within maximum 10 years", cond := ["anomaly is outside of an HCA"], amt := "<= 10 years", refs := [⟨UsLaw.Cfr.T49.«s192.712», "c", some 4⟩, ⟨UsLaw.Cfr.T49.«s192.712», "d", some 16⟩, ⟨UsLaw.Cfr.T49.«s192.710», "b", some 4⟩], quote := "within a maximum of 10 years" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50] }
-
-noncomputable def c_s192_713 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.713»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.713», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "remove or repair pipe imperfection impairing serviceability", cond := ["operating at or above 40 percent SMYS"], refs := [⟨UsLaw.Cfr.T49.«s192.713», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s192.713», "a/2", some 2⟩], quote := "Each imperfection or damage that impairs" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.713», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.713», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.713», "b", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "maintain operating pressure at safe level during repair", quote := "Operating pressure must be at a" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s192_714 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.714»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.714», "a", some 0⟩, rules := [{ kind := .effect, who := "onshore transmission pipelines", what := "section applies to onshore transmission pipelines outside subpart O", exc := ["operating under alternative MAOP", "subject to subpart O"], refs := [⟨UsLaw.Cfr.T49.«s192.112», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.328», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.620», "", none⟩], quote := "" },
-        { kind := .duty, who := "pipeline operator", what := "comply with applicable actions specified by subpart O integrity management", scope := "high consequence areas", refs := [⟨UsLaw.Cfr.T49.«s192.903», "", none⟩], quote := "" },
-        { kind := .duty, who := "pipeline operator", what := "comply with § 192.620(d)(11)", cond := ["operating under an alternative MAOP"], refs := [⟨UsLaw.Cfr.T49.«s192.112», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.328», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.620», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.714», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "ensure repairs are made safely to prevent damage", quote := "" },
-        { kind := .duty, who := "operator", what := "keep operating pressure below predicted failure pressure during repair operations", refs := [⟨UsLaw.Cfr.T49.«s192.712», "", none⟩], quote := "" },
-        { kind := .duty, who := "operator", what := "use pipe and material properties documented in traceable records", quote := "" },
-        { kind := .duty, who := "operator", what := "obtain undocumented data through § 192.607", cond := ["documented data required for analysis is not available"], refs := [⟨UsLaw.Cfr.T49.«s192.607», "", none⟩], quote := "" },
-        { kind := .duty, who := "operator", what := "use conservative assumptions in § 192.712(e)(2) or § 192.712(d)(3)", when := "until documented material properties are available", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.714», "c", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "remediate conditions according to schedule prioritizing conditions", quote := "" },
-        { kind := .duty, who := "operator", what := "calculate predicted failure pressure and follow ASME B31.8S Figure 7.2.1-1", exc := ["paragraph (d) provides a special requirement"], refs := [⟨UsLaw.Cfr.T49.«s192.7», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.714», "d", some 5⟩], quote := "" },
-        { kind := .duty, who := "operator", what := "document reasons and how changed schedule will not jeopardize safety", cond := ["operator cannot meet schedule for any condition"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.714», "c/1", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "remove condition by cutting out and replacing cylindrical piece", refs := [⟨UsLaw.Cfr.T49.«s192.105», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.714», "d", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.714», "c/2", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "repair condition by method permanently restoring pipeline MAOP", refs := [⟨UsLaw.Cfr.T49.«s192.714», "d", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.714», "d", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.714», "d/1", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "follow ASME B31.8S section 7 for immediate repair schedule", refs := [⟨UsLaw.Cfr.T49.«s192.7», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.714», "d/1/i", some 7⟩, rules := [{ kind := .duty, who := "operator", what := "repair metal loss anomaly with predicted failure pressure <= 1.1 MAOP immediately", when := "immediately upon discovery", refs := [⟨UsLaw.Cfr.T49.«s192.712», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.714», "d/1/ii", some 8⟩, rules := [{ kind := .duty, who := "operator", what := "repair upper two-thirds dent with metal loss cracking or stress riser immediately", exc := ["analysis per § 192.712(c) demonstrates critical strain not exceeded"], when := "immediately upon discovery", refs := [⟨UsLaw.Cfr.T49.«s192.712», "c", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.714», "d/1/iii", some 9⟩, rules := [{ kind := .duty, who := "operator", what := "repair metal loss greater than 80 percent of nominal wall immediately", when := "immediately upon discovery", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.714», "d/1/iv", some 10⟩, rules := [{ kind := .duty, who := "operator", what := "repair preferential seam metal loss with failure pressure < 1.25 MAOP immediately", when := "immediately upon discovery", refs := [⟨UsLaw.Cfr.T49.«s192.712», "d", some 16⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.714», "d/1/v", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.714», "d/1/v/A", some 12⟩, rules := [{ kind := .duty, who := "operator", what := "repair crack where depth plus metal loss > 50 percent wall thickness immediately", when := "immediately upon discovery", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.714», "d/1/v/B", some 13⟩, rules := [{ kind := .duty, who := "operator", what := "repair crack where depth plus metal loss > maximum measurable depth immediately", when := "immediately upon discovery", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.714», "d/1/vi", some 14⟩, rules := [{ kind := .duty, who := "operator", what := "repair anomaly judged by designated person as requiring immediate action immediately", when := "immediately upon discovery", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.714», "d/2", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.714», "d/2/i", some 16⟩, rules := [{ kind := .duty, who := "operator", what := "repair upper two-thirds smooth dent depth > 6 percent diameter within 2 years", exc := ["engineering analysis per § 192.712(c) demonstrates critical strain not exceeded"], when := "within 2 years of discovery", refs := [⟨UsLaw.Cfr.T49.«s192.712», "c", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.714», "d/2/ii", some 17⟩, rules := [{ kind := .duty, who := "operator", what := "repair dent depth > 2 percent diameter affecting weld curvature within 2 years", exc := ["engineering analysis per § 192.712(c) demonstrates critical strain not exceeded"], when := "within 2 years of discovery", refs := [⟨UsLaw.Cfr.T49.«s192.712», "c", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.714», "d/2/iii", some 18⟩, rules := [{ kind := .duty, who := "operator", what := "repair lower one-third dent with metal loss cracking or stress riser within 2 years", exc := ["engineering analysis per § 192.712(c) demonstrates critical strain not exceeded"], when := "within 2 years of discovery", refs := [⟨UsLaw.Cfr.T49.«s192.712», "c", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.714», "d/2/iv", some 19⟩, rules := [{ kind := .duty, who := "operator", what := "repair metal loss anomaly meeting failure pressure thresholds within 2 years", when := "within 2 years of discovery", refs := [⟨UsLaw.Cfr.T49.«s192.712», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s192.7», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.714», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.714», "d/2/v", some 20⟩, rules := [{ kind := .duty, who := "operator", what := "repair crossing or widespread or girth weld metal loss within 2 years", when := "within 2 years of discovery", refs := [⟨UsLaw.Cfr.T49.«s192.712», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s192.611», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.714», "d/2/vi", some 21⟩, rules := [{ kind := .duty, who := "operator", what := "repair preferential seam metal loss meeting failure pressure thresholds within 2 years", when := "within 2 years of discovery", refs := [⟨UsLaw.Cfr.T49.«s192.712», "d", some 16⟩, ⟨UsLaw.Cfr.T49.«s192.611», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.714», "d/2/vii", some 22⟩, rules := [{ kind := .duty, who := "operator", what := "repair crack or crack-like anomaly meeting failure pressure thresholds within 2 years", when := "within 2 years of discovery", refs := [⟨UsLaw.Cfr.T49.«s192.712», "d", some 16⟩, ⟨UsLaw.Cfr.T49.«s192.611», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.714», "d/3", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.714», "d/3/i", some 24⟩, rules := [{ kind := .duty, who := "operator", what := "record and monitor lower one-third dent with depth > 6 percent diameter", refs := [⟨UsLaw.Cfr.T49.«s192.712», "c", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.714», "d/3/ii", some 25⟩, rules := [{ kind := .duty, who := "operator", what := "record and monitor upper two-thirds dent with depth > 6 percent diameter", refs := [⟨UsLaw.Cfr.T49.«s192.712», "c", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.714», "d/3/iii", some 26⟩, rules := [{ kind := .duty, who := "operator", what := "record and monitor dent depth > 2 percent diameter affecting weld curvature", refs := [⟨UsLaw.Cfr.T49.«s192.712», "c", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.714», "d/3/iv", some 27⟩, rules := [{ kind := .duty, who := "operator", what := "record and monitor dent with metal loss, cracking, or stress riser", refs := [⟨UsLaw.Cfr.T49.«s192.712», "c", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.714», "d/3/v", some 28⟩, rules := [{ kind := .duty, who := "operator", what := "record and monitor preferential longitudinal seam metal loss meeting pressure criteria", refs := [⟨UsLaw.Cfr.T49.«s192.712», "d", some 16⟩, ⟨UsLaw.Cfr.T49.«s192.611», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.714», "d/3/vi", some 29⟩, rules := [{ kind := .duty, who := "operator", what := "record and monitor crack anomaly meeting predicted failure pressure criteria", refs := [⟨UsLaw.Cfr.T49.«s192.712», "d", some 16⟩, ⟨UsLaw.Cfr.T49.«s192.611», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.714», "e/1", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.714», "e/1/i", some 32⟩, rules := [{ kind := .duty, who := "operator", what := "reduce operating pressure to not exceeding 80 percent of discovery pressure", when := "immediately upon discovery until remediation", refs := [⟨UsLaw.Cfr.T49.«s192.714», "d/1", some 6⟩, ⟨UsLaw.Cfr.T49.«s192.714», "d/2", some 15⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.714», "e/1/ii", some 33⟩, rules := [{ kind := .duty, who := "operator", what := "reduce operating pressure to not exceeding failure pressure times design factor", when := "immediately upon discovery until remediation", refs := [⟨UsLaw.Cfr.T49.«s192.714», "d/1", some 6⟩, ⟨UsLaw.Cfr.T49.«s192.714», "d/2", some 15⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.714», "e/1/iii", some 34⟩, rules := [{ kind := .duty, who := "operator", what := "reduce operating pressure to not exceeding failure pressure divided by 1.1", when := "immediately upon discovery until remediation", refs := [⟨UsLaw.Cfr.T49.«s192.714», "d/1", some 6⟩, ⟨UsLaw.Cfr.T49.«s192.714», "d/2", some 15⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.714», "e/2", some 35⟩, rules := [{ kind := .duty, who := "operator", what := "notify PHMSA under § 192.18 if unable to meet schedule or provide safety", refs := [⟨UsLaw.Cfr.T49.«s192.18», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.714», "c", some 2⟩, ⟨UsLaw.Cfr.T49.«s192.714», "d", some 5⟩], quote := "" },
-        { kind := .effect, who := "operator", what := "notification to PHMSA does not alleviate evaluation, remediation, or reduction requirements", refs := [⟨UsLaw.Cfr.T49.«s192.18», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.714», "e/3", some 36⟩, rules := [{ kind := .duty, who := "operator", what := "notify PHMSA under § 192.18 explaining remediation delay and technical justification", when := "pressure reduction exceeds 365 days", refs := [⟨UsLaw.Cfr.T49.«s192.18», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.714», "e/1", some 31⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.714», "e/4", some 37⟩, rules := [{ kind := .duty, who := "operator", what := "document and keep reduced pressure calculations and implementation records for 5 years", when := "5 years after repair", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.714», "f", some 38⟩, rules := [{ kind := .duty, who := "operator", what := "take remedial action to correct condition adversely affecting safe operation", exc := ["another timeframe is specified in paragraph (d)"], refs := [⟨UsLaw.Cfr.T49.«s192.714», "d", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.714», "g", some 39⟩, rules := [{ kind := .duty, who := "operator", what := "perform validated direct examination of cracks using qualified tools and procedures", when := "pipeline requires repair", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.714», "h", some 40⟩, rules := [{ kind := .duty, who := "operator", what := "perform determinations of predicted failure pressures and critical strains under § 192.712", refs := [⟨UsLaw.Cfr.T49.«s192.712», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40] }
-
-noncomputable def c_s192_715 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.715»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.715», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.715», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "repair unacceptable weld in accordance with § 192.245", cond := ["feasible to take segment out of service"], refs := [⟨UsLaw.Cfr.T49.«s192.241», "c", some 6⟩, ⟨UsLaw.Cfr.T49.«s192.245», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.715», "b", some 1⟩, rules := [{ kind := .permission, who := "operator", what := "repair weld in accordance with § 192.245 while segment is in service", cond := ["weld is not leaking", "stress <= 20% SMYS", "grinding leaves >= 1/8-inch thickness"], refs := [⟨UsLaw.Cfr.T49.«s192.245», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.715», "b/1", some 2⟩, ⟨UsLaw.Cfr.T49.«s192.715», "b/2", some 3⟩, ⟨UsLaw.Cfr.T49.«s192.715», "b/3", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.715», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.715», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.715», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.715», "c", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "repair defective weld by installing full encirclement welded split sleeve", cond := ["weld cannot be repaired under paragraph (a) or (b)"], refs := [⟨UsLaw.Cfr.T49.«s192.715», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s192.715», "b", some 1⟩], quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s192_717 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.717»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.717», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.717», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "repair leak by cutting out and replacing cylindrical piece of pipe", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.717», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.717», "b/1", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "repair leak by installing full encirclement welded split sleeve", exc := ["line joined by mechanical couplings and operates < 40% SMYS"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.717», "b/2", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "repair leak by installing properly designed bolt-on-leak clamp", cond := ["leak is due to a corrosion pit"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.717», "b/3", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "repair leak by fillet welding steel plate patch over pitted area", cond := ["leak is from corrosion pit on pipe <= 40,000 psi SMYS"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.717», "b/4", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "repair leak by mechanically applying full encirclement split sleeve", cond := ["leak is on submerged offshore or inland navigable waters pipeline"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.717», "b/5", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "repair leak by applying method permanently restoring serviceability", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2059», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "provide dispersion exclusion zone under NFPA-59A-2001", refs := [⟨UsLaw.Cfr.T49.«s193.2013», "", none⟩], quote := "Each LNG container and LNG transfer" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2059», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "determine dispersion distances using GTI-04/0049 DEGADIS 2.1", refs := [⟨UsLaw.Cfr.T49.«s193.2013», "", none⟩], quote := "distances must be determined in accordance" },
+        { kind := .permission, who := "operator", what := "use GRI-96/0396.5 FEM3A model for cloud dilution", refs := [⟨UsLaw.Cfr.T49.«s193.2013», "", none⟩], quote := "distances may be calculated in accordance" },
+        { kind := .permission, who := "operator", what := "use approved alternate dispersion models", refs := [⟨UsLaw.Cfr.T49.«s193.2059», "a", some 0⟩], quote := "The use of alternate models which" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2059», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2059», "b/1", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "use 2.5 percent average gas concentration in air", amt := "2.5 percent", quote := "Average gas concentration in air =" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2059», "b/2", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "use 90 percent downwind conditions or specified parameters", amt := "90 percent", quote := "Dispersion conditions are a combination of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2059», "b/3", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "set contour receptor elevation H to 0.5 meters", amt := "0.5 meters", quote := "elevation for contour (receptor) output H" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2059», "b/4", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "use 0.03 meters surface roughness factor", amt := "0.03 meters", quote := "surface roughness factor of 0.03" },
+        { kind := .permission, who := "operator", what := "use higher roughness factor if terrain conditions met", refs := [⟨UsLaw.Cfr.T49.«s193.2059», "b/4", some 5⟩], quote := "Higher values for the roughness factor" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2059», "c", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "determine design spill under section 2.2.3.5 of NFPA-59A-2001", refs := [⟨UsLaw.Cfr.T49.«s193.2013», "", none⟩], quote := "The design spill shall be determined" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s192_719 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.719»,
+noncomputable def c_s193_2067 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2067»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.719», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "test replacement pipe to pressure required for new line", quote := "" },
-        { kind := .permission, who := "operator", what := "test replacement pipe before it is installed", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.719», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "examine repair made by welding in accordance with § 192.241", refs := [⟨UsLaw.Cfr.T49.«s192.713», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.715», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.717», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.241», "", none⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2067», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2067», "a/1", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "design LNG facilities to withstand wind forces directly", quote := "The direct effect of wind forces;" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2067», "a/2", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "design LNG facilities to withstand structure pressure differentials", quote := "The pressure differential between the interior" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2067», "a/3", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "design impounding systems to withstand wind borne missile impacts", quote := "impact forces and potential penetrations by" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2067», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2067», "b/1", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "base wind forces on ASCE/SEI 7 data", cond := ["container capacity not over 70,000 gallons"], amt := "70000 gallons", refs := [⟨UsLaw.Cfr.T49.«s193.2013», "", none⟩], quote := "applicable wind load data in ASCE/SEI" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2067», "b/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2067», "b/2/i", some 7⟩, rules := [{ kind := .duty, who := "operator", what := "assume sustained wind velocity of at least 150 mph", exc := ["Administrator approves lower velocity with supportive data"], amt := "150 mph", quote := "sustained wind velocity of not less" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2067», "b/2/ii", some 8⟩, rules := [{ kind := .duty, who := "operator", what := "use critical velocity and duration exceeding 50-year 0.5%", amt := "0.5 percent, 50 years", quote := "probability of exceedance in a 50-year" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s193_2101 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2101»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2101», "a", some 0⟩, rules := [{ kind := .duty, who := "LNG facility", what := "comply with this part and NFPA-59A-2001", when := "designed after March 31, 2000", refs := [⟨UsLaw.Cfr.T49.«s193.2013», "", none⟩], quote := "Each LNG facility designed after March" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2101», "b", some 1⟩, rules := [{ kind := .duty, who := "stationary LNG storage tank", what := "comply with NFPA-59A-2006 for seismic design", refs := [⟨UsLaw.Cfr.T49.«s193.2013», "", none⟩], quote := "Each stationary LNG storage tank must" },
+        { kind := .duty, who := "other LNG storage tanks", what := "comply with API Std-620 for seismic design", refs := [⟨UsLaw.Cfr.T49.«s193.2013», "", none⟩], quote := "All other LNG storage tanks must" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s192_720 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.720»,
+noncomputable def c_s193_2119 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2119»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.720», "", none⟩, rules := [{ kind := .prohibition, who := "operator", what := "use mechanical leak repair clamps installed after January 22, 2019 permanently", when := "installed after January 22, 2019", scope := "plastic pipe", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2119», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "keep record of materials to verify meeting requirements", refs := [⟨UsLaw.Cfr.T49.«s193.2119», "", none⟩], quote := "Each operator shall keep a record" },
+        { kind := .duty, who := "operator", what := "maintain material records for life of item", refs := [⟨UsLaw.Cfr.T49.«s193.2119», "", none⟩], quote := "These records must be maintained for" }] }],
     worded := [none] }
 
-noncomputable def c_s192_721 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.721»,
+noncomputable def c_s193_2155 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2155»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.721», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "determine frequency of patrolling mains based on conditions and hazards", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.721», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.721», "b/1", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "patrol mains at intervals <= 4 1/2 months and >= 4 times yearly", scope := "business districts", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.721», "b/2", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "patrol mains at intervals <= 7 1/2 months and >= twice yearly", scope := "outside business districts", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2155», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2155», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2155», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "impoundment system structural members", what := "be designed and constructed to prevent impairment from full hydrostatic head", refs := [⟨UsLaw.Cfr.T49.«s193.2155», "a", some 0⟩], quote := "Full hydrostatic head of impounded LNG" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2155», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "impoundment system structural members", what := "be designed and constructed to prevent impairment from hydrodynamic action", refs := [⟨UsLaw.Cfr.T49.«s193.2155», "a", some 0⟩], quote := "Hydrodynamic action, including the effect" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2155», "a/1/iii", some 4⟩, rules := [{ kind := .duty, who := "impoundment system structural members", what := "be designed and constructed to prevent impairment from LNG jet impingement", refs := [⟨UsLaw.Cfr.T49.«s193.2155», "a", some 0⟩], quote := "The impingement of the trajectory" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2155», "a/1/iv", some 5⟩, rules := [{ kind := .duty, who := "impoundment system structural members", what := "be designed and constructed to prevent impairment from anticipated hydraulic forces", refs := [⟨UsLaw.Cfr.T49.«s193.2155», "a", some 0⟩], quote := "Anticipated hydraulic forces from a credible" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2155», "a/2", some 6⟩, rules := [{ kind := .duty, who := "impoundment system structural members", what := "be designed and constructed to prevent impairment from erosive action", refs := [⟨UsLaw.Cfr.T49.«s193.2155», "a", some 0⟩], quote := "The erosive action from a spill" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2155», "a/3", some 7⟩, rules := [{ kind := .duty, who := "impoundment system structural members", what := "be designed and constructed to prevent impairment from temperature degradation effects", refs := [⟨UsLaw.Cfr.T49.«s193.2155», "a", some 0⟩], quote := "The effect of the temperature, any" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2155», "a/4", some 8⟩, rules := [{ kind := .duty, who := "impoundment system structural members", what := "be designed and constructed to prevent impairment from fire exposure", refs := [⟨UsLaw.Cfr.T49.«s193.2155», "a", some 0⟩], quote := "Exposure to fire from impounded LNG" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2155», "a/5", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2155», "a/5/i", some 10⟩, rules := [{ kind := .duty, who := "impoundment system structural members", what := "be designed and constructed to prevent impairment from component collapse", cond := ["applicable"], refs := [⟨UsLaw.Cfr.T49.«s193.2155», "a", some 0⟩], quote := "Collapse of the component or item" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2155», "a/5/ii", some 11⟩, rules := [{ kind := .duty, who := "impoundment system structural members", what := "be designed and constructed to prevent impairment from vehicle collision or explosion", cond := ["facility adjoins highway or railroad right-of-way"], refs := [⟨UsLaw.Cfr.T49.«s193.2155», "a", some 0⟩], quote := "collision by or explosion of a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2155», "b", some 12⟩, rules := [{ kind := .prohibition, who := "person", what := "locate LNG storage tank within specified distance from airport runway", refs := [⟨UsLaw.Cfr.T14.«s1.1», "", none⟩], quote := "An LNG storage tank must not" },
+        { kind := .duty, who := "LNG structures", what := "comply with FAA requirements in 14 CFR 1.1", scope := "vicinity of an airport", refs := [⟨UsLaw.Cfr.T14.«s1.1», "", none⟩], quote := "The height of LNG structures in" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
-noncomputable def c_s192_723 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.723»,
+noncomputable def c_s193_2161 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2161»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.723», "a", some 0⟩, rules := [{ kind := .duty, who := "operator of distribution system", what := "conduct periodic leakage surveys in accordance with this section", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.723», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.723», "b/1", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "conduct leakage survey with leak detector equipment at intervals <= 15 months", when := "at least once each calendar year", scope := "business districts", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.723», "b/2", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "conduct leakage survey with leak detector equipment at least every 5 years", when := "intervals not exceeding 63 months", scope := "outside business districts", quote := "" },
-        { kind := .duty, who := "operator", what := "conduct leakage survey at least once every 3 calendar years", cond := ["cathodically unprotected lines where electrical surveys are impractical"], when := "intervals not exceeding 39 months", scope := "outside business districts", refs := [⟨UsLaw.Cfr.T49.«s192.465», "e", some 6⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s192_725 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.725»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.725», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "test disconnected service line as new service line before reinstatement", exc := ["provided in paragraph (b)"], refs := [⟨UsLaw.Cfr.T49.«s192.725», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.725», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "test temporarily disconnected service line from disconnection to valve before reconnecting", quote := "" },
-        { kind := .exemption, who := "service line part", what := "part used to maintain continuous service need not be tested", cond := ["provisions are made to maintain continuous service"], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s192_727 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.727»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.727», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "conduct abandonment or deactivation of pipelines per this section", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.727», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "disconnect, purge, fill offshore lines, and seal abandoned pipeline ends", exc := ["volume of gas is so small no potential hazard"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.727», "c", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "disconnect, purge, fill offshore lines, and seal unmaintained inactive pipelines", exc := ["volume of gas is so small no potential hazard"], scope := "except for service lines", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.727», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.727», "d/1", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "provide closed customer valve with locking device or preventive means", when := "service to customer discontinued", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.727», "d/2", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "install mechanical device or fitting preventing gas flow", when := "service to customer discontinued", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.727», "d/3", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "physically disconnect customer piping from gas supply and seal open ends", when := "service to customer discontinued", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.727», "e", some 7⟩, rules := [{ kind := .duty, who := "operator", what := "ensure combustible mixture is not present after purging with air", cond := ["air is used for purging"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.727», "f", some 8⟩, rules := [{ kind := .duty, who := "operator", what := "fill each abandoned vault with suitable compacted material", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.727», "g", some 9⟩, rules := [{ kind := .duty, who := "last operator of facility", what := "file report upon abandonment of offshore or navigable waterway crossing facility", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.727», "g/1", some 10⟩, rules := [{ kind := .permission, who := "operator", what := "submit report to NPMS or by mail or email", refs := [⟨UsLaw.Cfr.T49.«s192.727», "g", some 9⟩], quote := "" },
-        { kind := .duty, who := "operator", what := "include location, size, date, method, and certification of legal abandonment", refs := [⟨UsLaw.Cfr.T49.«s192.727», "g", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.727», "g/2", some 11⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s192_731 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.731»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.731», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "inspect, test, and operate pressure relieving device periodically", exc := ["rupture discs"], refs := [⟨UsLaw.Cfr.T49.«s192.739», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.743», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.731», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "promptly repair or replace defective or inadequate equipment found", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.731», "c", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "inspect and test remote control shutdown device at intervals <= 15 months", when := "at least once each calendar year", quote := "" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s192_735 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.735»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.735», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "store excess flammable or combustible materials safe distance from building", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.735», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "protect aboveground oil or gasoline storage tanks in accordance with NFPA-30", refs := [⟨UsLaw.Cfr.T49.«s192.7», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s192_736 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.736»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.736», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "equip compressor building with gas detection system", exc := ["upright side area 50% permanently open", "unattended field compressor station <=1000 hp"], when := "not later than September 16, 1996", quote := "each compressor building in a compressor station" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.736», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.736», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.736», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.736», "b/1", some 4⟩, rules := [{ kind := .duty, who := "gas detection and alarm system", what := "continuously monitor building for gas concentration", exc := ["shutdown necessary for maintenance under paragraph (c)"], refs := [⟨UsLaw.Cfr.T49.«s192.736», "c", some 6⟩], quote := "Continuously monitor the compressor building" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.736», "b/2", some 5⟩, rules := [{ kind := .duty, who := "gas detection and alarm system", what := "warn persons entering and inside of danger", cond := ["concentration of gas is detected"], exc := ["shutdown necessary for maintenance under paragraph (c)"], refs := [⟨UsLaw.Cfr.T49.«s192.736», "c", some 6⟩], quote := "warn persons about to enter" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.736», "c", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "maintain gas detection system including performance tests", quote := "Each gas detection and alarm system" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s192_739 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.739»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.739», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.739», "a/1", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "inspect and test station and equipment for mechanical condition", when := "intervals <= 15 months, >= once calendar year", quote := "In good mechanical condition;" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.739», "a/2", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "inspect and test station and equipment for adequate capacity", when := "intervals <= 15 months, >= once calendar year", quote := "Adequate from the standpoint of capacity" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.739», "a/3", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "inspect and test station and equipment for set pressure", exc := ["paragraph (b) applies"], when := "intervals <= 15 months, >= once calendar year", refs := [⟨UsLaw.Cfr.T49.«s192.739», "b", some 5⟩, ⟨UsLaw.Cfr.T49.«s192.201», "a", some 0⟩], quote := "set to control or relieve at the correct" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.739», "a/4", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "inspect and test station and equipment for installation and protection", when := "intervals <= 15 months, >= once calendar year", quote := "Properly installed and protected from dirt, liquids" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.739», "b", some 5⟩, rules := [{ kind := .effect, who := "control or relief pressure limit", what := "hoop stress >72% SMYS: MAOP+4%; unknown: unsafe operation prevented", cond := ["steel pipeline MAOP under § 192.619(c)", "MAOP >= 60 psi gage"], refs := [⟨UsLaw.Cfr.T49.«s192.619», "c", some 10⟩], quote := "the control or relief pressure limit is" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s192_740 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.740»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.740», "a", some 0⟩, rules := [{ kind := .effect, who := "this section", what := "apply to service line connected to transmission or regulated gathering", exc := ["paragraph (c) applies", "operated as part of distribution system"], refs := [⟨UsLaw.Cfr.T49.«s192.740», "c", some 6⟩, ⟨UsLaw.Cfr.T49.«s192.8», "", none⟩], quote := "This section applies, except as provided" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.740», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.740», "b/1", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "inspect and test device for good mechanical condition", when := ">= once every 3 calendar years, <= 39 months", quote := "In good mechanical condition;" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.740», "b/2", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "inspect and test device for capacity and reliability", when := ">= once every 3 calendar years, <= 39 months", quote := "Adequate from the standpoint of capacity" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.740», "b/3", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "inspect and test device for correct pressure limits", when := ">= once every 3 calendar years, <= 39 months", refs := [⟨UsLaw.Cfr.T49.«s192.197», "", none⟩], quote := "Set to control or relieve at the correct" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.740», "b/4", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "inspect and test device for proper installation and protection", when := ">= once every 3 calendar years, <= 39 months", quote := "Properly installed and protected from dirt, liquids" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.740», "c", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.740», "c/1", some 7⟩, rules := [{ kind := .exemption, who := "equipment installed on irrigation pump service line", what := "exempt from section", refs := [⟨UsLaw.Cfr.T49.«s192.740», "a", some 0⟩], quote := "A service line that only serves engines" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.740», "c/2", some 8⟩, rules := [{ kind := .exemption, who := "equipment installed on DIMP service line", what := "exempt from section", refs := [⟨UsLaw.Cfr.T49.«s192.740», "a", some 0⟩], quote := "A service line included in a distribution integrity" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.740», "c/3", some 9⟩, rules := [{ kind := .exemption, who := "equipment on non-regulated gathering or production service line", what := "exempt from section", refs := [⟨UsLaw.Cfr.T49.«s192.740», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s192.8», "", none⟩], quote := "A service line directly connected to either" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s192_741 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.741»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.741», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "equip distribution system with telemetering or recording gauges", cond := ["supplied by more than one district regulating station"], quote := "Each distribution system supplied by more than" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.741», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "determine necessity of installing telemetering or recording gauges", cond := ["distribution system supplied by single district station"], quote := "the operator shall determine the necessity" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.741», "c", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "inspect regulator and auxiliary equipment and correct conditions", cond := ["indications of abnormally high or low pressure"], quote := "the regulator and the auxiliary equipment must" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s192_743 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.743»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.743», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "ensure relief devices have sufficient capacity and determine annually", exc := ["§ 192.739(b) provides otherwise"], when := "intervals <= 15 months, >= once calendar year", refs := [⟨UsLaw.Cfr.T49.«s192.739», "b", some 5⟩, ⟨UsLaw.Cfr.T49.«s192.201», "a", some 0⟩], quote := "Pressure relief devices at pressure limiting stations" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.743», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "compare calculated capacity with rated or determined relieving capacity", cond := ["review and calculations used", "subsequent calculations omitted if parameters unchanged"], quote := "If review and calculations are used" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.743», "c", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "install new or additional device to provide required capacity", cond := ["relief device is of insufficient capacity"], refs := [⟨UsLaw.Cfr.T49.«s192.743», "a", some 0⟩], quote := "If a relief device is of insufficient" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s192_745 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.745»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.745», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "inspect and partially operate emergency transmission line valve", when := "intervals <= 15 months, >= once calendar year", quote := "Each transmission line valve that might be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.745», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "take prompt remedial action to correct inoperable valve", exc := ["operator designates an alternative valve"], quote := "Each operator must take prompt remedial action" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.745», "c", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "conduct point-to-point verification between SCADA and equipment", cond := ["RCV installed under § 192.179 or § 192.634"], refs := [⟨UsLaw.Cfr.T49.«s192.179», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.634», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.631», "c", some 11⟩, ⟨UsLaw.Cfr.T49.«s192.631», "e", some 22⟩], quote := "conduct a point-to-point verification between SCADA" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.745», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.745», "d/1", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "achieve valve closure <=30 minutes through drill and validation", cond := ["alternative equivalent technology installed"], refs := [⟨UsLaw.Cfr.T49.«s192.636», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s192.745», "d/2", some 5⟩], quote := "Operators must achieve a valve closure time" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.745», "d/2", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "randomly select valve for annual response time validation drill", when := "intervals <= 15 months, >= once calendar year", refs := [⟨UsLaw.Cfr.T49.«s192.636», "", none⟩], quote := "operators must randomly select a valve" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.745», "d/3", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "revise response efforts and place alternative measures", cond := ["30-minute maximum response time not achieved"], when := "<= 12 months (efforts); <= 7 days (measures)", refs := [⟨UsLaw.Cfr.T49.«s192.636», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.745», "e", some 12⟩], quote := "the operator must revise response efforts" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.745», "d/4", some 7⟩, rules := [{ kind := .duty, who := "operator", what := "include lessons learned from response-time drills", refs := [⟨UsLaw.Cfr.T49.«s192.745», "d/4/i", some 8⟩, ⟨UsLaw.Cfr.T49.«s192.745», "d/4/ii", some 9⟩, ⟨UsLaw.Cfr.T49.«s192.745», "d/4/iii", some 10⟩], quote := "the operator must include lessons learned in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.745», "d/4/i", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.745», "d/4/ii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.745», "d/4/iii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.745», "d/5", some 11⟩, rules := [{ kind := .exemption, who := "manual valves exempted under § 192.636(g)", what := "exempt from paragraph (d) requirements", refs := [⟨UsLaw.Cfr.T49.«s192.636», "g", some 9⟩, ⟨UsLaw.Cfr.T49.«s192.636», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s192.745», "d", some 3⟩], quote := "do not apply to manual valves" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.745», "e", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.745», "e/1", some 13⟩, rules := [{ kind := .duty, who := "operator", what := "repair or replace inoperable valve within 12 months", when := "<= 12 months after finding", refs := [⟨UsLaw.Cfr.T49.«s192.18», "", none⟩], quote := "Repair or replace the valve as soon" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.745», "e/2", some 14⟩, rules := [{ kind := .duty, who := "operator", what := "designate alternative RMV valve and document interim plan", when := "within 7 calendar days of finding", quote := "Designate an alternative valve acting as an" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.745», "f", some 15⟩, rules := [{ kind := .duty, who := "operator", what := "document, confirm, prove, and reset ASV shut-in pressures", cond := ["operator uses ASV as RMV"], when := "intervals <= 15 months, calendar year basis", refs := [⟨UsLaw.Cfr.T49.«s192.3», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.179», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.634», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.636», "", none⟩], quote := "must document and confirm the ASV shut-in" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s192_747 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.747»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.747», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "check and service necessary distribution system valve", when := "intervals <= 15 months, >= once calendar year", quote := "Each valve, the use of which may" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.747», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "take prompt remedial action to correct inoperable valve", exc := ["operator designates an alternative valve"], quote := "Each operator must take prompt remedial action" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s192_749 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.749»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.749», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "inspect vault housing regulating or limiting equipment >=200 cu ft", when := "intervals <= 15 months, >= once calendar year", quote := "Each vault housing pressure regulating and pressure" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.749», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "inspect equipment for leaks and repair any leaks found", cond := ["gas is found in the vault"], quote := "the equipment in the vault must be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.749», "c", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "inspect ventilating equipment to determine proper function", quote := "The ventilating equipment must also be inspected" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.749», "d", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "inspect each vault cover to assure no public safety hazard", quote := "Each vault cover must be inspected to" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s192_750 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.750»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.750», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "equip launcher or receiver with pressure relieving and safety device", when := "used after July 1, 2021", quote := "Any launcher or receiver used after July" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2161», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "use component outer wall as dike", exc := ["outer wall is constructed of concrete"], quote := "An outer wall of a component" }] }],
     worded := [none] }
 
-noncomputable def c_s192_751 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.751»,
+noncomputable def c_s193_2167 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2167»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.751», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "minimize danger of accidental ignition in hazardous gas areas", refs := [⟨UsLaw.Cfr.T49.«s192.751», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s192.751», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s192.751», "c", some 2⟩], quote := "Each operator shall take steps to minimize" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.751», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "remove ignition sources and provide fire extinguisher", cond := ["hazardous amount of gas vented into open air"], quote := "each potential source of ignition must be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.751», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "perform gas or electric welding or cutting", cond := ["pipe contains combustible mixture in work area"], quote := "Gas or electric welding or cutting may" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.751», "c", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "post warning signs where appropriate", quote := "Post warning signs, where appropriate." }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s192_753 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.753»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.753», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "seal cast iron caulked bell and spigot joint", cond := ["subject to pressure > 25 psi gage"], refs := [⟨UsLaw.Cfr.T49.«s192.753», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s192.753», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s192.53», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s192.53», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s192.143», "", none⟩], quote := "Each cast iron caulked bell and spigot" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.753», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.753», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.753», "a/2/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.753», "a/2/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.753», "a/2/iii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.753», "b", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "seal joint by means other than caulking", cond := ["pressure <= 25 psi gage", "exposed for any reason"], quote := "Each cast iron caulked bell and spigot" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s192_755 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.755»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.755», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.755», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "protect disturbed buried cast-iron pipeline segment from disturbance damage", cond := ["support for buried cast-iron pipeline segment disturbed"], refs := [⟨UsLaw.Cfr.T49.«s192.755», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s192.755», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s192.755», "a/3", some 3⟩, ⟨UsLaw.Cfr.T49.«s192.755», "a/4", some 4⟩, ⟨UsLaw.Cfr.T49.«s192.755», "a/5", some 5⟩], quote := "That segment of the pipeline must be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.755», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.755», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.755», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.755», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.755», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.755», "b", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "take steps to provide permanent protection from external loads", cond := ["support for buried cast-iron pipeline segment disturbed"], when := "as soon as feasible", refs := [⟨UsLaw.Cfr.T49.«s192.317», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s192.319», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.361», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s192.361», "c", some 2⟩, ⟨UsLaw.Cfr.T49.«s192.361», "d", some 3⟩], quote := "As soon as feasible, appropriate steps must" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s192_756 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.756»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.756», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "maintain plastic pipe heat fusion equipment per manufacturer or procedures", quote := "Each operator must maintain equipment used in" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2167», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "use covered impounding system", exc := ["concrete wall tank where concrete wall is outer dike"], quote := "A covered impounding system is prohibited" }] }],
     worded := [none] }
 
-noncomputable def c_s192_801 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.801»,
+noncomputable def c_s193_2173 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2173»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.801», "a", some 0⟩, rules := [{ kind := .purpose, who := "subpart", what := "prescribe minimum requirements for operator qualification", quote := "This subpart prescribes the minimum requirements for" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.801», "b", some 1⟩, rules := [{ kind := .definition, who := "covered task", what := "activity on pipeline facility affecting operation or integrity", refs := [⟨UsLaw.Cfr.T49.«s192.801», "b/1", some 2⟩, ⟨UsLaw.Cfr.T49.«s192.801», "b/2", some 3⟩, ⟨UsLaw.Cfr.T49.«s192.801», "b/3", some 4⟩, ⟨UsLaw.Cfr.T49.«s192.801», "b/4", some 5⟩], quote := "a covered task is an activity, identified" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.801», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.801», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.801», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.801», "b/4", some 5⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s192_803 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.803»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.803», "", none⟩, rules := [{ kind := .definition, who := "abnormal operating condition", what := "condition indicating component malfunction or normal operation deviation", refs := [⟨UsLaw.Cfr.T49.«s192.803», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s192.803», "b", some 1⟩], quote := "Abnormal operating condition means a condition identified" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.803», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.803», "b", some 1⟩, rules := [{ kind := .definition, who := "evaluation", what := "process to determine ability to perform covered task", refs := [⟨UsLaw.Cfr.T49.«s192.803», "c", some 2⟩, ⟨UsLaw.Cfr.T49.«s192.803», "d", some 3⟩, ⟨UsLaw.Cfr.T49.«s192.803», "e", some 7⟩], quote := "Evaluation means a process, established and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.803», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.803», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.803», "d/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.803», "d/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.803», "d/3", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.803», "e", some 7⟩, rules := [{ kind := .definition, who := "qualified", what := "individual evaluated who can perform tasks and react to conditions", quote := "Qualified means that an individual has been" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s192_805 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.805»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.805», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.805», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "identify covered tasks in qualification program", quote := "Identify covered tasks;" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.805», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "ensure through evaluation individuals performing tasks are qualified", quote := "Ensure through evaluation that individuals performing" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.805», "c", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "allow unqualified individual to perform task if directed and observed", quote := "Allow individuals that are not qualified pursuant" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.805», "d", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "evaluate individual if task performance contributed to Part 191 incident", quote := "Evaluate an individual if the operator has" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.805», "e", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "evaluate individual believed to be no longer qualified", quote := "Evaluate an individual if the operator has reason to believe that the individual is no longer" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.805», "f", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "communicate changes affecting covered tasks to individuals", quote := "Communicate changes that affect covered tasks" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.805», "g", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "identify covered tasks and evaluation intervals needed", quote := "Identify those covered tasks and the intervals" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.805», "h", some 7⟩, rules := [{ kind := .duty, who := "operator", what := "provide training to ensure knowledge and skills", when := "after December 16, 2004", quote := "provide training, as appropriate, to ensure" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.805», "h/i", some 8⟩, rules := [{ kind := .duty, who := "operator", what := "notify Administrator or state agency if program significantly modified", when := "after December 16, 2004", refs := [⟨UsLaw.Cfr.T49.«s192.18», "", none⟩], quote := "notify the Administrator or a state agency" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s192_807 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.807»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.807», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "maintain records demonstrating compliance with this subpart", refs := [⟨UsLaw.Cfr.T49.«s192.807», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s192.807», "b", some 5⟩], quote := "Each operator shall maintain records that demonstrate" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.807», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "include individuals, tasks, dates, and methods in qualification records", refs := [⟨UsLaw.Cfr.T49.«s192.807», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s192.807», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s192.807», "a/3", some 3⟩, ⟨UsLaw.Cfr.T49.«s192.807», "a/4", some 4⟩], quote := "Qualification records shall include:" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.807», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.807», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.807», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.807», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.807», "b", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "maintain supporting records while performing and retain prior for 5 years", amt := "5 years", quote := "Records supporting an individual's current qualification" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s192_809 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.809»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.809», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "have written qualification program and make available for review", when := "by April 27, 2001", quote := "Operators must have a written qualification program" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.809», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "complete qualification of individuals performing covered tasks", when := "by October 28, 2002", quote := "Operators must complete the qualification of individuals" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.809», "c", some 2⟩, rules := [{ kind := .permission, who := "operator", what := "use work performance history review as sole evaluation method", cond := ["individuals performing task prior to October 26, 1999"], quote := "Work performance history review may be used" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.809», "d", some 3⟩, rules := [{ kind := .prohibition, who := "operator", what := "use work performance history as sole evaluation method", when := "after October 28, 2002", quote := "After October 28, 2002, work" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.809», "e", some 4⟩, rules := [{ kind := .prohibition, who := "operator", what := "use observation of on-the-job performance as sole evaluation method", when := "after December 16, 2004", quote := "After December 16, 2004, observation" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2173», "a", some 0⟩, rules := [{ kind := .duty, who := "impoundment areas", what := "be constructed such that all areas drain completely", quote := "Impoundment areas must be constructed such" },
+        { kind := .duty, who := "operator", what := "provide drainage pumps and piping to remove water", quote := "Drainage pumps and piping must be" },
+        { kind := .permission, who := "operator", what := "use alternative draining means", cond := ["approved by Administrator"], quote := "Alternative means of draining may be" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2173», "b", some 1⟩, rules := [{ kind := .duty, who := "water removal system", what := "have capacity to remove 25% of maximum predictable collection rate", quote := "The water removal system must have" },
+        { kind := .duty, who := "operator", what := "use Rainfall Frequency Atlas for rainfall amounts", refs := [⟨UsLaw.Cfr.T49.«s193.2173», "b", some 1⟩], quote := "For rainfall amounts, operators must use" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2173», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2173», "c/1", some 3⟩, rules := [{ kind := .duty, who := "sump pumps", what := "be operated to keep impounding space dry as practical", quote := "Be operated as necessary to keep" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2173», "c/2", some 4⟩, rules := [{ kind := .duty, who := "sump pumps", what := "have redundant automatic shutdown controls preventing operation with LNG", cond := ["designed for automatic operation"], quote := "have redundant automatic shutdown controls to" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s192_901 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.901»,
+noncomputable def c_s193_2181 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2181»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.901», "", none⟩, rules := [{ kind := .purpose, who := "this subpart", what := "prescribe minimum requirements for gas transmission integrity management program", cond := ["plastic transmission pipelines, only specified sections apply"], refs := [⟨UsLaw.Cfr.T49.«s192.917», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.921», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.935», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.937», "", none⟩], quote := "This subpart prescribes minimum requirements for" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2181», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2181», "a", some 0⟩, rules := [{ kind := .duty, who := "impounding system", what := "have volumetric capacity of 110% of tank maximum liquid capacity", cond := ["serving a single tank"], exc := ["c applies"], quote := "110 percent of the LNG tank's" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2181», "b", some 1⟩, rules := [{ kind := .duty, who := "impounding system", what := "have volumetric capacity of greater of 100% all or 110% largest", cond := ["serving more than one tank"], exc := ["c applies"], quote := "100 percent of all tanks or" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2181», "c", some 2⟩, rules := [{ kind := .permission, who := "operator", what := "reduce impoundment capacity to 100% in lieu of 110%", cond := ["dike accounts for catastrophic failure surge"], refs := [⟨UsLaw.Cfr.T49.«s193.2181», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s193.2181», "b", some 1⟩], quote := "then the impoundment capacity may be" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s193_2187 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2187»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2187», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "use flammable nonmetallic membrane liner as inner container", quote := "A flammable nonmetallic membrane liner may" }] }],
     worded := [none] }
 
-noncomputable def c_s192_903 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.903»,
+noncomputable def c_s193_2301 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2301»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.903», "", none⟩, rules := [{ kind := .definition, who := "assessment", what := "testing techniques to ascertain condition of covered segment", quote := "Assessment is the use of testing techniques" },
-        { kind := .definition, who := "confirmatory direct assessment", what := "direct assessment method identifying internal and external corrosion", quote := "Confirmatory direct assessment is an integrity" },
-        { kind := .definition, who := "covered segment", what := "segment of gas transmission pipeline in high consequence area", refs := [⟨UsLaw.Cfr.T49.«s192.3», "", none⟩], quote := "Covered segment or covered pipeline segment means" },
-        { kind := .definition, who := "direct assessment", what := "integrity assessment evaluating threats to covered pipeline segment", quote := "Direct assessment is an integrity assessment method" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.903», "1", some 0⟩, rules := [{ kind := .definition, who := "high consequence area", what := "area defined under paragraph (1) criteria", refs := [⟨UsLaw.Cfr.T49.«s192.903», "1/i", some 1⟩, ⟨UsLaw.Cfr.T49.«s192.903», "1/ii", some 2⟩, ⟨UsLaw.Cfr.T49.«s192.903», "1/iii", some 3⟩, ⟨UsLaw.Cfr.T49.«s192.903», "1/iv", some 4⟩, ⟨UsLaw.Cfr.T49.«s192.903», "1/v", some 5⟩, ⟨UsLaw.Cfr.T49.«s192.5», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.611», "a/4", some 9⟩], quote := "High consequence area means an area established" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.903», "1/i", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.903», "1/ii", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.903», "1/iii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.903», "1/iv", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.903», "1/v", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.903», "2", some 6⟩, rules := [{ kind := .definition, who := "high consequence area", what := "area within potential impact circle containing specified elements", refs := [⟨UsLaw.Cfr.T49.«s192.903», "2/i", some 7⟩, ⟨UsLaw.Cfr.T49.«s192.903», "2/ii", some 8⟩, ⟨UsLaw.Cfr.T49.«s192.903», "2/iii", some 9⟩, ⟨UsLaw.Cfr.T49.«s192.903», "4", some 11⟩, ⟨UsLaw.Cfr.T49.«s192.611», "a/4", some 9⟩], quote := "The area within a potential impact circle" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.903», "2/i", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.903», "2/ii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.903», "2/iii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.903», "3", some 10⟩, rules := [{ kind := .effect, who := "high consequence area", what := "length extends axially between outermost edges of impact circles", quote := "length of the high consequence area extends" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.903», "4", some 11⟩, rules := [{ kind := .permission, who := "operator", what := "identify high consequence area based on prorated building count", cond := ["radius of potential impact circle > 660 feet"], when := "until December 17, 2006", refs := [⟨UsLaw.Cfr.T49.«s192.903», "1/iii", some 3⟩, ⟨UsLaw.Cfr.T49.«s192.903», "2/i", some 7⟩], quote := "operator may identify a high consequence area" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.903», "4/a", some 12⟩, rules := [{ kind := .definition, who := "identified site", what := "outside area or structure occupied by 20+ persons >=50 days", amt := "20 persons, 50 days", quote := "An outside area or open structure that" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.903», "4/b", some 13⟩, rules := [{ kind := .definition, who := "identified site", what := "building occupied by 20+ persons 5 days/week for 10 weeks", amt := "20 persons, 5 days, 10 weeks", quote := "A building that is occupied by twenty" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.903», "4/c", some 14⟩, rules := [{ kind := .definition, who := "identified site", what := "facility occupied by confined, impaired mobility, or difficult evacuation persons", quote := "A facility occupied by persons who are" },
-        { kind := .definition, who := "potential impact circle", what := "circle of radius equal to potential impact radius", quote := "Potential impact circle is a circle of" },
-        { kind := .definition, who := "potential impact radius", what := "radius r = 0.69 * (square root of (p * d^2))", quote := "Potential impact radius (PIR) means the" },
-        { kind := .definition, who := "remediation", what := "repair or mitigation activity to limit probability or consequences", quote := "Remediation is a repair or mitigation activity" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2301», "", none⟩, rules := [{ kind := .duty, who := "LNG facility", what := "comply with this part and NFPA-59A-2001", when := "constructed after March 31, 2000", refs := [⟨UsLaw.Cfr.T49.«s193.2013», "", none⟩], quote := "Each LNG facility constructed after March" }] }],
+    worded := [none] }
 
-noncomputable def c_s192_905 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.905»,
+noncomputable def c_s193_2303 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2303»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.905», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "identify high consequence areas using specified method", refs := [⟨UsLaw.Cfr.T49.«s192.903», "", none⟩], quote := "an operator must identify the high consequence areas" },
-        { kind := .permission, who := "operator", what := "apply one method to entire pipeline system or individual portions", refs := [⟨UsLaw.Cfr.T49.«s192.903», "", none⟩], quote := "operator may apply one method to its entire" },
-        { kind := .duty, who := "operator", what := "describe in integrity management program method applied to each portion", refs := [⟨UsLaw.Cfr.T49.«s192.903», "", none⟩], quote := "operator must describe in its integrity management program" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.905», "b/1", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "identify identified site from operation info and public official information", quote := "operator must identify an identified site" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.905», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.905», "b/2/i", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "use visible marking to identify sites", cond := ["safety official lacks information"], refs := [⟨UsLaw.Cfr.T49.«s192.905», "b/2", some 3⟩], quote := "operator must use one of the following sources" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.905», "b/2/ii", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "use government licensing or registration to identify sites", cond := ["safety official lacks information"], refs := [⟨UsLaw.Cfr.T49.«s192.905», "b/2", some 3⟩], quote := "site is licensed or registered by a Federal" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.905», "b/2/iii", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "use government list or map to identify sites", cond := ["safety official lacks information"], refs := [⟨UsLaw.Cfr.T49.«s192.905», "b/2", some 3⟩], quote := "site is on a list" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.905», "c", some 7⟩, rules := [{ kind := .duty, who := "operator", what := "complete evaluation of pipeline segment area using method 1 or 2", when := "operator has info that area could satisfy definitions", refs := [⟨UsLaw.Cfr.T49.«s192.903», "", none⟩], quote := "operator must complete the evaluation using method" },
-        { kind := .duty, who := "operator", what := "incorporate segment into baseline assessment plan as high consequence area", cond := ["segment determined to meet high consequence area definition"], when := "within one year from identification date", refs := [⟨UsLaw.Cfr.T49.«s192.903», "", none⟩], quote := "must be incorporated into the operator's baseline" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7] }
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2303», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "place in service component until passing applicable inspections and tests", refs := [⟨UsLaw.Cfr.T49.«s193.2013», "", none⟩], quote := "No person may place in service" }] }],
+    worded := [none] }
 
-noncomputable def c_s192_907 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.907»,
+noncomputable def c_s193_2304 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2304»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.907», "a", some 0⟩, rules := [{ kind := .duty, who := "operator of covered pipeline segment", what := "develop and follow written integrity management program", when := "no later than December 17, 2004", refs := [⟨UsLaw.Cfr.T49.«s192.911», "", none⟩], quote := "develop and follow a written integrity management program" },
-        { kind := .duty, who := "operator", what := "make continual improvements to the program", quote := "operator must make continual improvements to the program" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.907», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "follow requirements of subpart and ASME B31.8S where specified", refs := [⟨UsLaw.Cfr.T49.«s192.7», "", none⟩], quote := "operator must follow the requirements of this subpart" },
-        { kind := .permission, who := "operator", what := "follow equivalent standard or practice", cond := ["operator demonstrates equivalent level of safety"], refs := [⟨UsLaw.Cfr.T49.«s192.7», "", none⟩], quote := "operator may follow an equivalent standard or practice" },
-        { kind := .effect, who := "subpart", what := "control over ASME B31.8S in event of conflict", refs := [⟨UsLaw.Cfr.T49.«s192.7», "", none⟩], quote := "requirements in this subpart control" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2304», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "construct, repair, replace, or alter components before qualified corrosion review", refs := [⟨UsLaw.Cfr.T49.«s193.2304», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s193.2707», "c", some 5⟩], quote := "components may not be constructed, repaired," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2304», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2304», "b/1", some 2⟩, rules := [{ kind := .duty, who := "qualified person", what := "review repair, replacement, or significant alteration", cond := ["involves change in original materials specified"], refs := [⟨UsLaw.Cfr.T49.«s193.2304», "a", some 0⟩], quote := "Involves a change in the original" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2304», "b/2", some 3⟩, rules := [{ kind := .duty, who := "qualified person", what := "review repair, replacement, or significant alteration", cond := ["due to failure caused by corrosion"], refs := [⟨UsLaw.Cfr.T49.«s193.2304», "a", some 0⟩], quote := "Is due to a failure caused" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2304», "b/3", some 4⟩, rules := [{ kind := .duty, who := "qualified person", what := "review repair, replacement, or significant alteration", cond := ["inspection reveals significant deterioration due to corrosion"], refs := [⟨UsLaw.Cfr.T49.«s193.2304», "a", some 0⟩], quote := "Is occasioned by inspection revealing a" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s192_909 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.909»,
+noncomputable def c_s193_2321 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2321»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.909», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "document program change and reasons before implementing change", quote := "operator must document any change to its program" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.909», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "notify OPS of substantial program or schedule change", when := "within 30 days after adopting change", refs := [⟨UsLaw.Cfr.T49.«s192.18», "", none⟩], quote := "operator must notify OPS, in accordance with" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2321», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "nondestructively examine butt welds under ASME BPVC", refs := [⟨UsLaw.Cfr.T49.«s193.2013», "", none⟩], quote := "The butt welds in metal shells" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2321», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2321», "b/1", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "conduct ultrasonic weld examinations under NFPA Std-59A-2006", cond := ["tank internal design pressure at 15 psig or less"], refs := [⟨UsLaw.Cfr.T49.«s193.2013», "", none⟩], quote := "Section 7.3.1.2 of NFPA Std-59A-2006" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2321», "b/2", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "conduct ultrasonic weld examinations under API Std 620", cond := ["tank internal design pressure at 15 psig or less"], refs := [⟨UsLaw.Cfr.T49.«s193.2013», "", none⟩], quote := "Appendices C and Q of API" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2321», "c", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "retain ultrasonic examination records for life of facility", quote := "Ultrasonic examination records must be retained" },
+        { kind := .duty, who := "operator", what := "retain electronic records in unalterable manner", cond := ["electronic records are kept"], quote := "they must be retained in a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2321», "d", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "calibrate ultrasonic equipment at frequency no longer than eight hours", quote := "The ultrasonic equipment used in the" },
+        { kind := .duty, who := "operator", what := "reexamine suspect weld inspections if ultrasonic equipment is out of calibration", cond := ["ultrasonic equipment out of calibration"], quote := "all previous weld inspections that are" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s192_911 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.911»,
+noncomputable def c_s193_2401 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2401»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.911», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "make continual improvements to integrity management program", quote := "operator must make continual improvements to its program" },
-        { kind := .duty, who := "initial program framework and subsequent program", what := "contain elements specified in paragraphs a through p", refs := [⟨UsLaw.Cfr.T49.«s192.911», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s192.911», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s192.911», "c", some 2⟩, ⟨UsLaw.Cfr.T49.«s192.911», "d", some 3⟩, ⟨UsLaw.Cfr.T49.«s192.911», "e", some 4⟩, ⟨UsLaw.Cfr.T49.«s192.911», "f", some 5⟩, ⟨UsLaw.Cfr.T49.«s192.911», "g", some 6⟩, ⟨UsLaw.Cfr.T49.«s192.911», "h", some 7⟩, ⟨UsLaw.Cfr.T49.«s192.911», "i", some 8⟩, ⟨UsLaw.Cfr.T49.«s192.911», "j", some 9⟩, ⟨UsLaw.Cfr.T49.«s192.911», "k", some 10⟩, ⟨UsLaw.Cfr.T49.«s192.911», "l", some 11⟩, ⟨UsLaw.Cfr.T49.«s192.911», "m", some 12⟩, ⟨UsLaw.Cfr.T49.«s192.911», "n", some 15⟩, ⟨UsLaw.Cfr.T49.«s192.911», "o", some 18⟩, ⟨UsLaw.Cfr.T49.«s192.911», "p", some 19⟩], quote := "initial program framework and subsequent program must" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.911», "a", some 0⟩, rules := [{ kind := .effect, who := "initial program framework and subsequent program", what := "include identification of all high consequence areas", refs := [⟨UsLaw.Cfr.T49.«s192.905», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.911», "", none⟩], quote := "identification of all high consequence areas" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.911», "b", some 1⟩, rules := [{ kind := .effect, who := "initial program framework and subsequent program", what := "include baseline assessment plan", refs := [⟨UsLaw.Cfr.T49.«s192.919», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.921», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.911», "", none⟩], quote := "baseline assessment plan meeting the requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.911», "c", some 2⟩, rules := [{ kind := .effect, who := "initial program framework and subsequent program", what := "include threat identification for each covered segment", refs := [⟨UsLaw.Cfr.T49.«s192.917», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.935», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.911», "", none⟩], quote := "identification of threats to each covered pipeline" },
-        { kind := .duty, who := "operator", what := "use threat identification to prioritize segments and evaluate preventive measures", refs := [⟨UsLaw.Cfr.T49.«s192.917», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.935», "", none⟩], quote := "operator must use the threat identification and risk" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.911», "d", some 3⟩, rules := [{ kind := .effect, who := "initial program framework and subsequent program", what := "include direct assessment plan if applicable", refs := [⟨UsLaw.Cfr.T49.«s192.923», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.925», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.927», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.929», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.911», "", none⟩], quote := "direct assessment plan, if applicable" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.911», "e", some 4⟩, rules := [{ kind := .effect, who := "initial program framework and subsequent program", what := "include remediation provisions for assessment conditions", refs := [⟨UsLaw.Cfr.T49.«s192.933», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.911», "", none⟩], quote := "Provisions meeting the requirements of § 192.933" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.911», "f", some 5⟩, rules := [{ kind := .effect, who := "initial program framework and subsequent program", what := "include continual evaluation and assessment process", refs := [⟨UsLaw.Cfr.T49.«s192.937», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.911», "", none⟩], quote := "process for continual evaluation and assessment" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.911», "g", some 6⟩, rules := [{ kind := .effect, who := "initial program framework and subsequent program", what := "include confirmatory direct assessment plan if applicable", refs := [⟨UsLaw.Cfr.T49.«s192.931», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.911», "", none⟩], quote := "plan for confirmatory direct assessment meeting" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.911», "h", some 7⟩, rules := [{ kind := .effect, who := "initial program framework and subsequent program", what := "include provisions for preventive and mitigative measures", refs := [⟨UsLaw.Cfr.T49.«s192.935», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.911», "", none⟩], quote := "adding preventive and mitigative measures to protect" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.911», "i", some 8⟩, rules := [{ kind := .effect, who := "initial program framework and subsequent program", what := "include performance plan with performance measures", refs := [⟨UsLaw.Cfr.T49.«s192.945», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.911», "", none⟩], quote := "performance plan as outlined in ASME B31.8S" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.911», "j", some 9⟩, rules := [{ kind := .effect, who := "initial program framework and subsequent program", what := "include record keeping provisions", refs := [⟨UsLaw.Cfr.T49.«s192.947», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.911», "", none⟩], quote := "Record keeping provisions meeting the requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.911», "k", some 10⟩, rules := [{ kind := .effect, who := "initial program framework and subsequent program", what := "include management of change process", refs := [⟨UsLaw.Cfr.T49.«s192.13», "d", some 6⟩, ⟨UsLaw.Cfr.T49.«s192.911», "", none⟩], quote := "management of change process as required" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.911», "l", some 11⟩, rules := [{ kind := .effect, who := "initial program framework and subsequent program", what := "include quality assurance process outlined in ASME B31.8S", refs := [⟨UsLaw.Cfr.T49.«s192.911», "", none⟩], quote := "quality assurance process as outlined in ASME" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.911», "m", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.911», "m/1", some 13⟩, rules := [{ kind := .effect, who := "initial program framework and subsequent program", what := "include communication plan addressing OPS safety concerns", refs := [⟨UsLaw.Cfr.T49.«s192.7», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.911», "m", some 12⟩, ⟨UsLaw.Cfr.T49.«s192.911», "", none⟩], quote := "addressing safety concerns raised by—" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.911», "m/2", some 14⟩, rules := [{ kind := .effect, who := "initial program framework and subsequent program", what := "include communication plan addressing state or local authority safety concerns", cond := ["covered segment in interstate agent agreement state"], refs := [⟨UsLaw.Cfr.T49.«s192.7», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.911», "m", some 12⟩, ⟨UsLaw.Cfr.T49.«s192.911», "", none⟩], quote := "State or local pipeline safety authority when" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.911», "n", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.911», "n/1", some 16⟩, rules := [{ kind := .effect, who := "initial program framework and subsequent program", what := "include procedures for providing program or risk analysis copy to OPS", refs := [⟨UsLaw.Cfr.T49.«s192.911», "n", some 15⟩, ⟨UsLaw.Cfr.T49.«s192.911», "", none⟩], quote := "providing (when requested), by electronic or other" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.911», "n/2", some 17⟩, rules := [{ kind := .effect, who := "initial program framework and subsequent program", what := "include procedures for providing program copy to state or local authority", cond := ["covered segment in interstate agent agreement state"], refs := [⟨UsLaw.Cfr.T49.«s192.911», "n", some 15⟩, ⟨UsLaw.Cfr.T49.«s192.911», "", none⟩], quote := "State or local pipeline safety authority when" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.911», "o", some 18⟩, rules := [{ kind := .effect, who := "initial program framework and subsequent program", what := "include procedures ensuring integrity assessment minimizes environmental and safety risks", refs := [⟨UsLaw.Cfr.T49.«s192.911», "", none⟩], quote := "Procedures for ensuring that each integrity assessment" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.911», "p", some 19⟩, rules := [{ kind := .effect, who := "initial program framework and subsequent program", what := "include process for identification and assessment of newly-identified HCAs", refs := [⟨UsLaw.Cfr.T49.«s192.905», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.921», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.911», "", none⟩], quote := "process for identification and assessment of newly-identified" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2401», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "design, fabricate, and install specified equipment per part and NFPA-59A-2001", when := "after March 31, 2000", refs := [⟨UsLaw.Cfr.T49.«s193.2013», "", none⟩], quote := "After March 31, 2000, each" }] }],
+    worded := [none] }
 
-noncomputable def c_s192_913 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.913»,
+noncomputable def c_s193_2441 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2441»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.913», "a", some 0⟩, rules := [{ kind := .permission, who := "operator using qualifying performance-based approach", what := "deviate from certain subpart requirements", refs := [⟨UsLaw.Cfr.T49.«s192.913», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s192.913», "c", some 14⟩], quote := "may deviate from certain requirements in this" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.913», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.913», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.913», "b/1/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.913», "b/1/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.913», "b/1/iii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.913», "b/1/iv", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.913», "b/1/v", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.913», "b/1/vi", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.913», "b/1/vii", some 9⟩, rules := [{ kind := .duty, who := "operator", what := "submit performance measures semi-annually to OPS", refs := [⟨UsLaw.Cfr.T49.«s192.951», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.945», "", none⟩], quote := "operator must submit these measures, by electronic" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.913», "b/1/viii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.913», "b/2", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.913», "b/2/i", some 12⟩, rules := [{ kind := .duty, who := "operator under performance-based approach", what := "have completed at least two integrity assessments per covered segment", refs := [⟨UsLaw.Cfr.T49.«s192.913», "b", some 1⟩], quote := "Have completed at least two integrity assessments" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.913», "b/2/ii", some 13⟩, rules := [{ kind := .duty, who := "operator under performance-based approach", what := "remediate recent anomalies and incorporate results into data integration", refs := [⟨UsLaw.Cfr.T49.«s192.933», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.913», "b", some 1⟩], quote := "Remediate all anomalies identified in the more" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.913», "c", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.913», "c/1", some 15⟩, rules := [{ kind := .permission, who := "qualifying operator", what := "deviate from reassessment time frame", exc := ["interval exceeds seven years"], refs := [⟨UsLaw.Cfr.T49.«s192.939», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.913», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s192.913», "c", some 14⟩], quote := "operator may deviate from the prescriptive requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.913», "c/2", some 16⟩, rules := [{ kind := .permission, who := "qualifying operator", what := "deviate from remediation time frame", cond := ["operator demonstrates time frame will not jeopardize safety"], refs := [⟨UsLaw.Cfr.T49.«s192.933», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.913», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s192.913», "c", some 14⟩], quote := "operator may deviate from the prescriptive requirements" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s192_915 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.915»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.915», "a", some 0⟩, rules := [{ kind := .duty, who := "integrity management program", what := "require supervisor knowledge of program elements responsible for", quote := "program must provide that each supervisor whose" },
-        { kind := .duty, who := "integrity management program", what := "require supervisor training or experience in responsible area", quote := "program must provide that any person who" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.915», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.915», "b/1", some 2⟩, rules := [{ kind := .duty, who := "integrity management program", what := "provide qualification criteria for person conducting integrity assessment", refs := [⟨UsLaw.Cfr.T49.«s192.915», "b", some 1⟩], quote := "program must provide criteria for the qualification" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.915», "b/2", some 3⟩, rules := [{ kind := .duty, who := "integrity management program", what := "provide qualification criteria for person reviewing assessment results", refs := [⟨UsLaw.Cfr.T49.«s192.915», "b", some 1⟩], quote := "program must provide criteria for the qualification" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.915», "b/3", some 4⟩, rules := [{ kind := .duty, who := "integrity management program", what := "provide qualification criteria for person deciding assessment actions", refs := [⟨UsLaw.Cfr.T49.«s192.915», "b", some 1⟩], quote := "program must provide criteria for the qualification" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.915», "c", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.915», "c/1", some 6⟩, rules := [{ kind := .duty, who := "integrity management program", what := "provide qualification criteria for person implementing preventive and mitigative measures", refs := [⟨UsLaw.Cfr.T49.«s192.915», "c", some 5⟩], quote := "program must provide criteria for the qualification" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.915», "c/2", some 7⟩, rules := [{ kind := .duty, who := "integrity management program", what := "provide qualification criteria for person directly supervising excavation work", refs := [⟨UsLaw.Cfr.T49.«s192.915», "c", some 5⟩], quote := "program must provide criteria for the qualification" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s192_917 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.917»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "identify and evaluate all potential threats to covered segment", refs := [⟨UsLaw.Cfr.T49.«s192.7», "", none⟩], quote := "An operator must identify and evaluate" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "b", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "gather and integrate existing data on pipeline relevant to covered segment", refs := [⟨UsLaw.Cfr.T49.«s192.18», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.917», "b/1", some 6⟩], quote := "an operator must gather and integrate" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "b/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "b/1/i", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "b/1/ii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "b/1/iii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "b/1/iv", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "b/1/v", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "b/1/vi", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "b/1/vii", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "b/1/viii", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "b/1/ix", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "b/1/x", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "b/1/xi", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "b/1/xii", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "b/1/xiii", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "b/1/xiii/A", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "b/1/xiii/B", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "b/1/xiv", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "b/1/xv", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "b/1/xvi", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "b/1/xvii", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "b/1/xix", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "b/1/xx", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "b/1/xxi", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "b/1/xxii", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "b/1/xxiv", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "b/1/xxiv/A", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "b/1/xxiv/B", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "b/1/xxiv/C", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "b/1/xxiv/D", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "b/1/xxiv/E", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "b/1/xxiv/F", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "b/1/xxiv/G", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "b/1/xxiv/H", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "b/1/xxiv/I", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "b/1/xxiv/J", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "b/1/xxiv/K", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "b/1/xxv", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "b/1/xxvi", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "b/1/xxix", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "b/1/xxx", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "b/1/xxxi", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "b/1/xxxv", some 47⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "b/2", some 48⟩, rules := [{ kind := .duty, who := "operator", what := "use validated information and data as inputs to maximum extent practicable", quote := "Use validated information and data as" },
-        { kind := .duty, who := "operator", what := "employ adequate control measures to ensure consistency of SME information", cond := ["input is obtained from subject matter experts"], quote := "an operator must employ adequate control" },
-        { kind := .duty, who := "operator", what := "document names and qualifications of individuals approving SME inputs", quote := "An operator must document the names" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "b/3", some 49⟩, rules := [{ kind := .duty, who := "operator", what := "identify and analyze spatial relationships among anomalous information", quote := "Identify and analyze spatial relationships among" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "b/4", some 50⟩, rules := [{ kind := .duty, who := "operator", what := "analyze data for interrelationships among pipeline integrity threats", quote := "Analyze the data for interrelationships among" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "c", some 51⟩, rules := [{ kind := .duty, who := "operator", what := "conduct risk assessment following ASME B31.8S section 5", refs := [⟨UsLaw.Cfr.T49.«s192.935», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.937», "", none⟩], quote := "An operator must conduct a risk" },
-        { kind := .duty, who := "operator", what := "ensure validity of methods used to conduct risk assessment", quote := "An operator must ensure the validity" },
-        { kind := .duty, who := "operator", what := "use risk assessment to determine additional preventive and mitigative measures", refs := [⟨UsLaw.Cfr.T49.«s192.935», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.937», "", none⟩], quote := "An operator must use the risk" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "c/1", some 52⟩, rules := [{ kind := .duty, who := "operator", what := "analyze how potential failure could affect high consequence areas", quote := "Analyze how a potential failure could" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "c/2", some 53⟩, rules := [{ kind := .duty, who := "operator", what := "analyze failure likelihood due to threats and threat combinations", quote := "Analyze the likelihood of failure due" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "c/3", some 54⟩, rules := [{ kind := .duty, who := "operator", what := "account for and compensate for uncertainties in model and data", quote := "Account for, and compensate for, uncertainties" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "c/4", some 55⟩, rules := [{ kind := .duty, who := "operator", what := "evaluate potential risk reduction associated with candidate activities", quote := "Evaluate the potential risk reduction associated" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "c/5", some 56⟩, rules := [{ kind := .permission, who := "operator", what := "request risk assessment requirement extension up to 1 year", amt := "up to 1 year", refs := [⟨UsLaw.Cfr.T49.«s192.18», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.917», "b", some 5⟩], quote := "an operator may request an extension" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "d", some 57⟩, rules := [{ kind := .duty, who := "operator of plastic transmission pipeline", what := "assess threats using ASME B31.8S sections 4 and 5", quote := "An operator of a plastic transmission" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "e", some 58⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "e/1", some 59⟩, rules := [{ kind := .duty, who := "operator", what := "utilize data integration to determine susceptibility to third party damage", refs := [⟨UsLaw.Cfr.T49.«s192.917», "b", some 5⟩], quote := "An operator must utilize the data" },
-        { kind := .duty, who := "operator", what := "implement additional preventive measures and monitor their effectiveness", cond := ["operator identifies threat of third party damage"], refs := [⟨UsLaw.Cfr.T49.«s192.935», "", none⟩], quote := "the operator must implement comprehensive additional" },
-        { kind := .duty, who := "operator", what := "integrate assessment data with encroachment or crossing data", cond := ["using internal inspection tool or direct assessment"], refs := [⟨UsLaw.Cfr.T49.«s192.921», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.937», "", none⟩], quote := "the operator must integrate data from" },
-        { kind := .duty, who := "operator", what := "maintain procedures addressing actions to respond to data integration findings", quote := "An operator must also have procedures" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "e/2", some 60⟩, rules := [{ kind := .duty, who := "operator", what := "analyze whether cyclic fatigue or loading could lead to defect failure", refs := [⟨UsLaw.Cfr.T49.«s192.712», "", none⟩], quote := "An operator must analyze and account" },
-        { kind := .duty, who := "operator", what := "prioritize integrity baseline assessment or reassessment using fatigue analysis results", quote := "An operator must use the results" },
-        { kind := .duty, who := "operator", what := "determine periodically if cyclic fatigue analysis remains valid", when := "at least every 7 calendar years", amt := "max 90 months", quote := "An operator must monitor operating pressure" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "e/3", some 61⟩, rules := [{ kind := .duty, who := "operator", what := "analyze covered segment to determine failure risk from manufacturing defects", quote := "An operator must analyze the covered" },
-        { kind := .permission, who := "operator", what := "consider manufacturing and construction related defects to be stable defects", exc := ["experienced reportable incident since most recent subpart J test"], quote := "An operator may consider manufacturing and" },
-        { kind := .duty, who := "operator", what := "prioritize covered segment as high-risk for baseline assessment or reassessment", cond := ["incident occurred or MAOP increases or cyclic fatigue stresses increase"], refs := [⟨UsLaw.Cfr.T49.«s192.917», "e/3/i", some 62⟩, ⟨UsLaw.Cfr.T49.«s192.917», "e/3/ii", some 63⟩, ⟨UsLaw.Cfr.T49.«s192.917», "e/3/iii", some 64⟩], quote := "an operator must prioritize the covered" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "e/3/i", some 62⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "e/3/ii", some 63⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "e/3/iii", some 64⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "e/4", some 65⟩, rules := [{ kind := .duty, who := "operator", what := "select assessment technology capable of assessing seam integrity and anomalies", cond := ["segment has specified pipe and experienced seam failure or pressure increase"], refs := [⟨UsLaw.Cfr.T49.«s192.113», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.605», "c", some 17⟩], quote := "an operator must select an assessment" },
-        { kind := .duty, who := "operator", what := "prioritize covered segment as high-risk segment for baseline or reassessment", cond := ["segment has specified pipe and experienced seam failure or pressure increase"], quote := "The operator must prioritize the covered" },
-        { kind := .duty, who := "operator", what := "evaluate pipe with seam cracks using fracture mechanics modeling", refs := [⟨UsLaw.Cfr.T49.«s192.712», "", none⟩], quote := "Pipe with seam cracks must be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "e/5", some 66⟩, rules := [{ kind := .duty, who := "operator", what := "evaluate and remediate all segments with similar characteristics", cond := ["corrosion identified that could adversely affect line integrity"], refs := [⟨UsLaw.Cfr.T49.«s192.933», "", none⟩], quote := "the operator must evaluate and remediate," },
-        { kind := .duty, who := "operator", what := "establish schedule for evaluating and remediating similar segments", quote := "An operator must establish a schedule" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.917», "e/6", some 67⟩, rules := [{ kind := .duty, who := "operator", what := "evaluate and remediate all segments with similar defect characteristics", cond := ["crack or crack-like defect identified adversely affecting integrity"], quote := "the operator must evaluate, and remediate," },
-        { kind := .duty, who := "operator", what := "establish schedule for evaluating and remediating similar pipeline segments", quote := "An operator must establish a schedule" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67] }
-
-noncomputable def c_s192_919 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.919»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.919», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.919», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "include threat identification and supporting information in baseline assessment plan", refs := [⟨UsLaw.Cfr.T49.«s192.917», "", none⟩], quote := "Identification of the potential threats to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.919», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "include assessment methods and explanations in baseline assessment plan", refs := [⟨UsLaw.Cfr.T49.«s192.917», "", none⟩], quote := "The methods selected to assess the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.919», "c", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "include schedule for completing integrity assessment in baseline plan", quote := "A schedule for completing the integrity" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.919», "d", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "include direct assessment plan in baseline assessment plan", cond := ["direct assessment plan is applicable"], refs := [⟨UsLaw.Cfr.T49.«s192.923», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.925», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.927», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.929», "", none⟩], quote := "If applicable, a direct assessment plan" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.919», "e", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "include procedure ensuring baseline assessment minimizes environmental and safety risks", quote := "A procedure to ensure that the" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2441», "", none⟩, rules := [{ kind := .duty, who := "LNG plant", what := "have control center monitoring operations and warning devices", quote := "Each LNG plant must have a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2441», "a", some 0⟩, rules := [{ kind := .duty, who := "control center", what := "be located apart or protected from other LNG facilities", quote := "It must be located apart or" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2441», "b", some 1⟩, rules := [{ kind := .duty, who := "remotely actuated and automatic shutdown control systems", what := "be operable from the control center", quote := "Each remotely actuated control system and" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2441», "c", some 2⟩, rules := [{ kind := .duty, who := "control center", what := "have personnel in continuous attendance while components operate", exc := ["controlled from another continuously attended control center"], quote := "Each control center must have personnel" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2441», "d", some 3⟩, rules := [{ kind := .duty, who := "each control center", what := "have more than one means of communication with each other center", cond := ["more than one control center at plant"], quote := "each control center must have more" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2441», "e", some 4⟩, rules := [{ kind := .duty, who := "control center", what := "have means of communicating hazardous condition warnings", quote := "Each control center must have a" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s192_921 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s192.921»,
+noncomputable def c_s193_2445 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2445»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s192.921», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "assess line pipe integrity in each covered segment using specified methods", refs := [⟨UsLaw.Cfr.T49.«s192.917», "", none⟩], quote := "An operator must assess the integrity" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.921», "a/1", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "comply with assessment requirements and account for uncertainties", refs := [⟨UsLaw.Cfr.T49.«s192.493», "", none⟩], quote := "When performing an assessment using an in-line" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.921», "a/2", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "use specified test pressures to justify extended reassessment interval", refs := [⟨UsLaw.Cfr.T49.«s192.7», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.939», "", none⟩], quote := "An operator must use the test pressures" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.921», "a/3", some 3⟩, rules := [{ kind := .permission, who := "operator", what := "use spike hydrostatic pressure test under specified standards", refs := [⟨UsLaw.Cfr.T49.«s192.506», "", none⟩], quote := "The use of spike hydrostatic pressure testing" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.921», "a/4", some 4⟩, rules := [{ kind := .permission, who := "operator", what := "use excavation and in situ direct examination", quote := "Excavation and in situ direct examination" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.921», "a/5", some 5⟩, rules := [{ kind := .permission, who := "operator", what := "use guided wave ultrasonic testing under Appendix F", quote := "Guided wave ultrasonic testing (GWUT) as described" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.921», "a/6", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "conduct direct assessment under specified sections", exc := ["threat not suitable"], refs := [⟨UsLaw.Cfr.T49.«s192.923», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.925», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.927», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.929», "", none⟩], quote := "An operator must conduct the direct assessment" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.921», "a/7", some 7⟩, rules := [{ kind := .duty, who := "operator", what := "notify PHMSA in advance of using other technology", refs := [⟨UsLaw.Cfr.T49.«s192.18», "", none⟩], quote := "An operator must notify PHMSA in advance" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.921», "b", some 8⟩, rules := [{ kind := .duty, who := "operator", what := "prioritize covered segments based on risk analysis", refs := [⟨UsLaw.Cfr.T49.«s192.917», "", none⟩], quote := "An operator must prioritize the covered pipeline" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.921», "c", some 9⟩, rules := [{ kind := .duty, who := "operator", what := "take actions required to address identified particular threats", refs := [⟨UsLaw.Cfr.T49.«s192.917», "e", some 58⟩], quote := "an operator must take the actions required" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.921», "d", some 10⟩, rules := [{ kind := .duty, who := "operator", what := "prioritize covered segments in accordance with specified provisions", refs := [⟨UsLaw.Cfr.T49.«s192.917», "c", some 51⟩, ⟨UsLaw.Cfr.T49.«s192.921», "b", some 8⟩], quote := "An operator must prioritize all the covered" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.921», "e", some 11⟩, rules := [{ kind := .permission, who := "operator", what := "use prior integrity assessment as baseline assessment", cond := ["meets baseline requirements", "remedial actions carried out"], when := "conducted before December 17, 2002", refs := [⟨UsLaw.Cfr.T49.«s192.933», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.937», "", none⟩, ⟨UsLaw.Cfr.T49.«s192.939», "", none⟩], quote := "An operator may use a prior integrity" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.921», "f", some 12⟩, rules := [{ kind := .duty, who := "operator", what := "complete baseline assessment of new HCA within 10 years", when := "within ten years from identification", refs := [⟨UsLaw.Cfr.T49.«s192.905», "", none⟩], quote := "an operator must complete the baseline assessment" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.921», "g", some 13⟩, rules := [{ kind := .duty, who := "operator", what := "complete baseline assessment of newly installed pipe within 10 years", when := "within ten years from installation", refs := [⟨UsLaw.Cfr.T49.«s192.921», "a/2", some 2⟩], quote := "An operator must complete the baseline assessment" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.921», "h", some 14⟩, rules := [{ kind := .duty, who := "operator", what := "conduct baseline assessment and justify alternative method", cond := ["threat analysis indicates susceptibility to non-third-party failure"], refs := [⟨UsLaw.Cfr.T49.«s192.917», "d", some 57⟩, ⟨UsLaw.Cfr.T49.«s192.917», "", none⟩], quote := "an operator must conduct a baseline assessment" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.921», "h/i", some 15⟩, rules := [{ kind := .permission, who := "operator", what := "use integrity assessment under § 192.624(c) as baseline assessment", refs := [⟨UsLaw.Cfr.T49.«s192.624», "c", some 12⟩], quote := "may be used as a baseline assessment" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2445», "a", some 0⟩, rules := [{ kind := .duty, who := "specified electrical and emergency systems", what := "have at least two independent power sources", quote := "Electrical control systems, means of communication," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2445», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2445», "b/1", some 2⟩, rules := [{ kind := .duty, who := "auxiliary generators", what := "be located apart or protected from components", cond := ["used as second source of electrical power"], quote := "They must be located apart or" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2445», "b/2", some 3⟩, rules := [{ kind := .duty, who := "fuel supply", what := "be protected from hazards", cond := ["auxiliary generators used as second electrical power source"], quote := "Fuel supply must be protected from" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def all : List Coverage := [c_s192_455, c_s192_457, c_s192_459, c_s192_461, c_s192_463, c_s192_465, c_s192_467, c_s192_469, c_s192_471, c_s192_473, c_s192_475, c_s192_476, c_s192_477, c_s192_479, c_s192_481, c_s192_483, c_s192_485, c_s192_487, c_s192_489, c_s192_490, c_s192_491, c_s192_493, c_s192_501, c_s192_503, c_s192_505, c_s192_506, c_s192_507, c_s192_509, c_s192_51, c_s192_511, c_s192_513, c_s192_515, c_s192_517, c_s192_53, c_s192_55, c_s192_551, c_s192_553, c_s192_555, c_s192_557, c_s192_59, c_s192_601, c_s192_603, c_s192_605, c_s192_607, c_s192_609, c_s192_610, c_s192_611, c_s192_612, c_s192_613, c_s192_614, c_s192_615, c_s192_616, c_s192_617, c_s192_619, c_s192_620, c_s192_621, c_s192_623, c_s192_624, c_s192_625, c_s192_627, c_s192_629, c_s192_63, c_s192_631, c_s192_632, c_s192_634, c_s192_635, c_s192_636, c_s192_65, c_s192_67, c_s192_69, c_s192_701, c_s192_703, c_s192_705, c_s192_706, c_s192_707, c_s192_709, c_s192_710, c_s192_711, c_s192_712, c_s192_713, c_s192_714, c_s192_715, c_s192_717, c_s192_719, c_s192_720, c_s192_721, c_s192_723, c_s192_725, c_s192_727, c_s192_731, c_s192_735, c_s192_736, c_s192_739, c_s192_740, c_s192_741, c_s192_743, c_s192_745, c_s192_747, c_s192_749, c_s192_750, c_s192_751, c_s192_753, c_s192_755, c_s192_756, c_s192_801, c_s192_803, c_s192_805, c_s192_807, c_s192_809, c_s192_901, c_s192_903, c_s192_905, c_s192_907, c_s192_909, c_s192_911, c_s192_913, c_s192_915, c_s192_917, c_s192_919, c_s192_921]
+noncomputable def c_s193_2501 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2501»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2501», "", none⟩, rules := [{ kind := .purpose, who := "Subpart", what := "prescribes requirements for operation of LNG facilities", quote := "This subpart prescribes requirements for the" }] }],
+    worded := [none] }
+
+noncomputable def c_s193_2503 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2503»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2503», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "follow written procedures for normal and abnormal operations", refs := [⟨UsLaw.Cfr.T49.«s193.2503», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s193.2503», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s193.2503», "c", some 2⟩, ⟨UsLaw.Cfr.T49.«s193.2503», "d", some 3⟩, ⟨UsLaw.Cfr.T49.«s193.2503», "e", some 4⟩, ⟨UsLaw.Cfr.T49.«s193.2503», "f", some 5⟩, ⟨UsLaw.Cfr.T49.«s193.2503», "g", some 11⟩], quote := "Each operator shall follow one or" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2503», "a", some 0⟩, rules := [{ kind := .duty, who := "written operating procedures", what := "include provisions for monitoring components or buildings under § 193.2507", refs := [⟨UsLaw.Cfr.T49.«s193.2507», "", none⟩], quote := "Monitoring components or buildings according to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2503», "b", some 1⟩, rules := [{ kind := .duty, who := "written operating procedures", what := "include startup, shutdown, and initial startup performance testing provisions", quote := "Startup and shutdown, including for initial" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2503», "c", some 2⟩, rules := [{ kind := .duty, who := "written operating procedures", what := "include provisions for recognizing abnormal operating conditions", quote := "Recognizing abnormal operating conditions." }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2503», "d", some 3⟩, rules := [{ kind := .duty, who := "written operating procedures", what := "include provisions for purging and inerting components under § 193.2517", refs := [⟨UsLaw.Cfr.T49.«s193.2517», "", none⟩], quote := "Purging and inerting components according to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2503», "e", some 4⟩, rules := [{ kind := .duty, who := "written operating procedures", what := "include provisions for maintaining vaporization rate, temperature, and pressure", cond := ["vaporization occurs"], quote := "In the case of vaporization, maintaining" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2503», "f", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2503», "f/1", some 6⟩, rules := [{ kind := .duty, who := "written operating procedures", what := "include provisions for maintaining parameters within design limits for boilers", cond := ["liquefaction occurs"], quote := "Boilers;" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2503», "f/2", some 7⟩, rules := [{ kind := .duty, who := "written operating procedures", what := "include provisions for maintaining parameters within design limits for prime movers", cond := ["liquefaction occurs"], quote := "Turbines and other prime movers;" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2503», "f/3", some 8⟩, rules := [{ kind := .duty, who := "written operating procedures", what := "include provisions for maintaining parameters within design limits for pumps and compressors", cond := ["liquefaction occurs"], quote := "Pumps, compressors, and expanders;" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2503», "f/4", some 9⟩, rules := [{ kind := .duty, who := "written operating procedures", what := "include provisions for maintaining parameters within design limits for purification equipment", cond := ["liquefaction occurs"], quote := "Purification and regeneration equipment; and" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2503», "f/5", some 10⟩, rules := [{ kind := .duty, who := "written operating procedures", what := "include provisions for maintaining parameters within design limits for cold boxes", cond := ["liquefaction occurs"], quote := "Equipment within cold boxes." }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2503», "g", some 11⟩, rules := [{ kind := .duty, who := "written operating procedures", what := "include provisions for cooldown under § 193.2505", refs := [⟨UsLaw.Cfr.T49.«s193.2505», "", none⟩], quote := "Cooldown of components according to the" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s193_2505 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2505»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2505», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "limit component cooldown rate and distribution pattern to thermal stress limits", quote := "The cooldown of each system of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2505», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "check cryogenic piping systems for leaks after cooldown stabilization", when := "after cooldown stabilization is reached", quote := "After cooldown stabilization is reached, cryogenic" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s193_2507 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2507»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2507», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "monitor operating components and buildings for hazards by alarm or tests", refs := [⟨UsLaw.Cfr.T49.«s193.2507», "", none⟩], quote := "Each component in operation or building" }] }],
+    worded := [none] }
+
+noncomputable def c_s193_2509 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2509»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2509», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "determine types and places of non-fire emergencies reasonably expected", quote := "Each operator shall determine the types" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2509», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2509», "b/1", some 2⟩, rules := [{ kind := .duty, who := "written emergency procedures", what := "provide for responding to controllable emergencies and equipment use", refs := [⟨UsLaw.Cfr.T49.«s193.2509», "a", some 0⟩], quote := "Responding to controllable emergencies, including" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2509», "b/2", some 3⟩, rules := [{ kind := .duty, who := "written emergency procedures", what := "provide for recognizing uncontrollable emergencies and taking minimizing actions", refs := [⟨UsLaw.Cfr.T49.«s193.2509», "a", some 0⟩], quote := "Recognizing an uncontrollable emergency and taking" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2509», "b/3", some 4⟩, rules := [{ kind := .duty, who := "written emergency procedures", what := "provide for coordinating with local officials on emergency evacuation plan", refs := [⟨UsLaw.Cfr.T49.«s193.2509», "a", some 0⟩], quote := "Coordinating with appropriate local officials in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2509», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2509», "b/4/i", some 6⟩, rules := [{ kind := .duty, who := "written emergency procedures", what := "provide for advising local officials of plant fire control equipment", refs := [⟨UsLaw.Cfr.T49.«s193.2509», "a", some 0⟩], quote := "The LNG plant fire control equipment," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2509», "b/4/ii", some 7⟩, rules := [{ kind := .duty, who := "written emergency procedures", what := "provide for advising local officials of potential plant hazards", refs := [⟨UsLaw.Cfr.T49.«s193.2509», "a", some 0⟩], quote := "Potential hazards at the plant, including" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2509», "b/4/iii", some 8⟩, rules := [{ kind := .duty, who := "written emergency procedures", what := "provide for advising local officials of communication and emergency capabilities", refs := [⟨UsLaw.Cfr.T49.«s193.2509», "a", some 0⟩], quote := "Communication and emergency control capabilities" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2509», "b/4/iv", some 9⟩, rules := [{ kind := .duty, who := "written emergency procedures", what := "provide for advising local officials of emergency status", refs := [⟨UsLaw.Cfr.T49.«s193.2509», "a", some 0⟩], quote := "The status of each emergency." }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s193_2511 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2511»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2511», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "provide special protective clothing and equipment for emergency response", quote := "Each operator shall provide any special" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2511», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "provide protection or escape means for personnel at fixed locations", quote := "All personnel who are normally on" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2511», "c", some 2⟩, rules := [{ kind := .duty, who := "LNG plant", what := "be equipped with marked, readily available first-aid material", quote := "Each LNG plant must be equipped" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s193_2513 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2513»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2513», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "conduct hazardous fluid transfers per written procedures manuals", quote := "Each transfer of LNG or other" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2513», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2513», "b/1", some 2⟩, rules := [{ kind := .duty, who := "transfer procedures", what := "require verifying transfer system readiness and adequate purging before transfer", refs := [⟨UsLaw.Cfr.T49.«s193.2013», "", none⟩], quote := "Before transfer, verify that the transfer" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2513», "b/2", some 3⟩, rules := [{ kind := .duty, who := "transfer procedures", what := "require verifying receiving container compatibility and sufficient capacity before transfer", quote := "Before transfer, verify that each receiving" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2513», "b/3", some 4⟩, rules := [{ kind := .duty, who := "transfer procedures", what := "require verifying maximum filling volume before transfer", quote := "Before transfer, verify the maximum filling" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2513», "b/4", some 5⟩, rules := [{ kind := .duty, who := "transfer procedures", what := "require determining temperature/specific gravity differences and preventing rollover", cond := ["making bulk LNG transfer into partially filled container"], quote := "When making bulk transfer of LNG" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2513», "b/5", some 6⟩, rules := [{ kind := .duty, who := "transfer procedures", what := "require monitoring operations to prevent overpressure or overfilling", quote := "Verify that the transfer operations are" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2513», "b/6", some 7⟩, rules := [{ kind := .duty, who := "transfer procedures", what := "require manually terminating flow before overfilling or overpressure", quote := "Manually terminate the flow before overfilling" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2513», "b/7", some 8⟩, rules := [{ kind := .duty, who := "transfer procedures", what := "require deactivating cargo transfer systems safely", quote := "Deactivate cargo transfer systems in a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2513», "c", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2513», "c/1", some 10⟩, rules := [{ kind := .duty, who := "cargo transfer procedures", what := "require constant personnel attendance during cargo transfer operations", scope := "cargo transfer area", refs := [⟨UsLaw.Cfr.T49.«s193.2513», "b", some 1⟩], quote := "Be in constant attendance during all" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2513», "c/2", some 11⟩, rules := [{ kind := .duty, who := "cargo transfer procedures", what := "prohibit backing tank trucks without spotter giving instructions", scope := "cargo transfer area", refs := [⟨UsLaw.Cfr.T49.«s193.2513», "b", some 1⟩], quote := "Prohibit the backing of tank trucks" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2513», "c/3", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2513», "c/3/i", some 13⟩, rules := [{ kind := .duty, who := "cargo transfer procedures", what := "require verifying tank car or truck compliance before transfer", scope := "cargo transfer area", refs := [⟨UsLaw.Cfr.T49.«s193.2513», "b", some 1⟩], quote := "Each tank car or tank truck" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2513», "c/3/ii", some 14⟩, rules := [{ kind := .duty, who := "cargo transfer procedures", what := "require visually inspecting transfer hoses for damage before transfer", scope := "cargo transfer area", refs := [⟨UsLaw.Cfr.T49.«s193.2513», "b", some 1⟩], quote := "All transfer hoses have been visually" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2513», "c/3/iii", some 15⟩, rules := [{ kind := .duty, who := "cargo transfer procedures", what := "require immobilizing tank truck with chocks and grounding before transfer", scope := "cargo transfer area", refs := [⟨UsLaw.Cfr.T49.«s193.2513», "b", some 1⟩], quote := "Each tank truck is properly immobilized" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2513», "c/3/iv", some 16⟩, rules := [{ kind := .duty, who := "cargo transfer procedures", what := "require shutting off tank truck engine before transfer", exc := ["engine required for transfer operations"], scope := "cargo transfer area", refs := [⟨UsLaw.Cfr.T49.«s193.2513», "b", some 1⟩], quote := "Each tank truck engine is shut" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2513», "c/4", some 17⟩, rules := [{ kind := .duty, who := "cargo transfer procedures", what := "prohibit restarting engine until lines disconnected and vapors dissipated", scope := "cargo transfer area", refs := [⟨UsLaw.Cfr.T49.«s193.2513», "b", some 1⟩], quote := "Prevent a tank truck engine that" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2513», "c/5", some 18⟩, rules := [{ kind := .duty, who := "cargo transfer procedures", what := "prevent loading non-exclusive or non-positive-pressure tank until tested and purged", scope := "cargo transfer area", refs := [⟨UsLaw.Cfr.T49.«s193.2513», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s193.2013», "", none⟩], quote := "Prevent loading LNG into a tank" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2513», "c/6", some 19⟩, rules := [{ kind := .duty, who := "cargo transfer procedures", what := "require verifying lines disconnected and equipment cleared before moving", scope := "cargo transfer area", refs := [⟨UsLaw.Cfr.T49.«s193.2513», "b", some 1⟩], quote := "Verify that all transfer lines have" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2513», "c/7", some 20⟩, rules := [{ kind := .duty, who := "cargo transfer procedures", what := "require verifying pipeline transfers will not exceed system limits", scope := "cargo transfer area", refs := [⟨UsLaw.Cfr.T49.«s193.2513», "b", some 1⟩], quote := "Verify that transfers into a pipeline" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
+
+noncomputable def c_s193_2515 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2515»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2515», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "investigate cause of explosion, fire, spill, or leak causing death, injury, or damage", refs := [⟨UsLaw.Cfr.T49.«s193.2515», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s193.2515», "a/2", some 2⟩], quote := "Each operator shall investigate the cause" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2515», "a/1", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "investigate failure causing death or hospitalization", quote := "Death or injury requiring hospitalization; or" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2515», "a/2", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "investigate failure causing property damage exceeding $10,000", amt := "$10,000", quote := "Property damage exceeding $10,000." }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2515», "b", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "take appropriate action to minimize incident recurrence based on investigation", refs := [⟨UsLaw.Cfr.T49.«s193.2515», "a", some 0⟩], quote := "As a result of the investigation," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2515», "c", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "provide information and assistance to investigating agency", cond := ["Administrator or state agency investigates incident"], refs := [⟨UsLaw.Usc.T49.«s60101», "", none⟩], quote := "the operator involved shall make available" },
+        { kind := .prohibition, who := "operator", what := "move or alter incident components", exc := ["necessary for safety or service, or permitted by agency"], when := "until investigation is complete", refs := [⟨UsLaw.Usc.T49.«s60101», "", none⟩], quote := "no component involved in the incident" },
+        { kind := .duty, who := "operator", what := "keep moved components intact on plant site", cond := ["components moved for operational or safety reasons"], when := "until investigation is complete", refs := [⟨UsLaw.Usc.T49.«s60101», "", none⟩], quote := "they must not be removed from" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s193_2517 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2517»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2517», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "purge components accumulating combustible mixtures under Purging Principles and Practices", cond := ["necessary for safety"], when := "after out-of-service and before returning", refs := [⟨UsLaw.Cfr.T49.«s193.2013», "", none⟩], quote := "components that could accumulate significant amounts" }] }],
+    worded := [none] }
+
+noncomputable def c_s193_2519 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2519»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2519», "a", some 0⟩, rules := [{ kind := .duty, who := "LNG plant", what := "have primary verbal communication system between operating personnel", quote := "Each LNG plant must have a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2519», "b", some 1⟩, rules := [{ kind := .duty, who := "LNG plant", what := "have independent emergency verbal communication system", cond := ["storage capacity exceeds 70,000 gallons"], amt := "> 70000 gal", refs := [⟨UsLaw.Cfr.T49.«s193.2909», "", none⟩], quote := "Each LNG plant in excess of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2519», "c", some 2⟩, rules := [{ kind := .duty, who := "communication system", what := "have auxiliary source of power", exc := ["sound-powered equipment"], quote := "Each communication system required by this" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s193_2521 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2521»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2521», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "keep inspection, test, and investigation records for at least five years", amt := ">= 5 years", refs := [⟨UsLaw.Cfr.T49.«s193.2013», "", none⟩], quote := "Each operator shall maintain a record" }] }],
+    worded := [none] }
+
+noncomputable def c_s193_2601 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2601»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2601», "", none⟩, rules := [{ kind := .purpose, who := "Subpart", what := "prescribes requirements for maintaining components at LNG plants", quote := "This subpart prescribes requirements for maintaining" }] }],
+    worded := [none] }
+
+noncomputable def c_s193_2603 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2603»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2603», "a", some 0⟩, rules := [{ kind := .duty, who := "component in service", what := "be maintained compatible with purpose by repair, replacement, or other means", quote := "Each component in service, including its" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2603», "b", some 1⟩, rules := [{ kind := .prohibition, who := "operator", what := "place, return, or continue in service component not maintained per subpart", quote := "An operator may not place, return," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2603», "c", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "identify component taken out of service in records", refs := [⟨UsLaw.Cfr.T49.«s193.2639», "", none⟩], quote := "Each component taken out of service" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2603», "d", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "take served component out of service", cond := ["safety device taken out of service for maintenance"], exc := ["alternate safety function provided"], quote := "If a safety device is taken" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2603», "e", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "attach \"do not operate\" tag to controls of out-of-service component", cond := ["inadvertent operation could cause hazardous condition"], quote := "that component must have a tag" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s193_2605 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2605»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2605», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "determine and perform periodic inspections or tests", quote := "Each operator shall determine and perform," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2605», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2605», "b/1", some 2⟩, rules := [{ kind := .duty, who := "maintenance written procedures", what := "include details and frequency of inspections and tests", refs := [⟨UsLaw.Cfr.T49.«s193.2605», "a", some 0⟩], quote := "The details of the inspections or" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2605», "b/2", some 3⟩, rules := [{ kind := .duty, who := "maintenance written procedures", what := "describe other actions necessary to maintain LNG plant", quote := "A description of other actions necessary" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2605», "c", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "include instructions in maintenance manual for recognizing reportable safety conditions", refs := [⟨UsLaw.Cfr.T49.«s193.2605», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s191.23», "", none⟩], quote := "Each operator shall include in the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s193_2607 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2607»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2607», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "avoid or control foreign material, contaminants, or ice", quote := "The presence of foreign material, contaminants," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2607», "b", some 1⟩, rules := [{ kind := .duty, who := "LNG plant grounds", what := "be free from rubbish, debris, and fire hazard materials", quote := "LNG plant grounds must be free" },
+        { kind := .duty, who := "operator", what := "maintain grass areas in manner not presenting fire hazard", quote := "Grass areas on the LNG plant" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s193_2609 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2609»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2609», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "inspect component support system or foundation for detrimental change", quote := "Each support system or foundation of" }] }],
+    worded := [none] }
+
+noncomputable def c_s193_2611 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2611»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2611», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "schedule fire control equipment maintenance minimizing out-of-service equipment", quote := "Maintenance activities on fire control equipment" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2611», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "maintain fire control equipment access routes for all weather conditions", quote := "Access routes for movement of fire" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s193_2613 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2613»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2613», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "test auxiliary power source monthly for operation and annually for capacity", quote := "Each auxiliary power source must be" }] }],
+    worded := [none] }
+
+noncomputable def c_s193_2615 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2615»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2615», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "purge isolated component handling flammable fluids before maintenance begins", exc := ["procedures provide activity safely performed without purging"], refs := [⟨UsLaw.Cfr.T49.«s193.2013», "", none⟩, ⟨UsLaw.Cfr.T49.«s193.2605», "", none⟩], quote := "Before personnel begin maintenance activities on" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2615», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "use technique in addition to isolation valves to ensure area free of flammables", cond := ["component or maintenance activity provides ignition source"], quote := "a technique in addition to isolation" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s193_2617 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2617»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2617», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2617», "a/1", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "perform and test repairs complying with subpart D", quote := "As far as practicable, complies with" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2617», "a/2", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "perform and test repairs assuring safety", quote := "Assures the integrity and operational safety" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2617», "b", some 3⟩, rules := [{ kind := .duty, who := "each operator", what := "include precautions for repairs during operation", refs := [⟨UsLaw.Cfr.T49.«s193.2605», "", none⟩], quote := "include in the maintenance procedures under" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s193_2619 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2619»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2619», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "adjust each control system within design limits", quote := "properly adjusted to operate within design" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2619», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "inspect and test out-of-service control system", cond := ["control system out of service 30 days"], when := "before returning it to service", quote := "inspected and tested for operational capability" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2619», "c", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "inspect and test standby control systems annually", exc := ["used seasonally", "intended for fire protection"], when := "once each calendar year", amt := "15 months max interval", quote := "inspected and tested once each calendar" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2619», "c/1", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "inspect and test seasonal control systems", when := "before use each season", quote := "inspected and tested before use each" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2619», "c/2", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "inspect and test fire protection control systems", amt := "6 months max interval", quote := "inspected and tested at regular intervals" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2619», "d", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "inspect and test operational control systems annually", when := "once each calendar year", amt := "15 months max interval", quote := "inspected and tested once each calendar" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2619», "e", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "inspect and test relief valves for reseating", quote := "inspected and tested for verification of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s193_2621 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2621»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2621», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2621», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "test transfer hoses annually", when := "once each calendar year", amt := "15 months max interval", quote := "Tested once each calendar year, but" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2621», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "visually inspect transfer hoses for damage", when := "before each use", quote := "Visually inspected for damage or defects" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s193_2623 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2623»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2623», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2623», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "inspect or test tank movement condition", quote := "Foundation and tank movement during normal" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2623», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "inspect or test inner tank leakage condition", quote := "Inner tank leakage." }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2623», "c", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "inspect or test effectiveness of insulation", quote := "Effectiveness of insulation." }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2623», "d", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "inspect or test frost heave condition", quote := "Frost heave." }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s193_2625 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2625»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2625», "a", some 0⟩, rules := [{ kind := .duty, who := "each operator", what := "determine metallic components vulnerable to corrosion", quote := "determine which metallic components could, unless" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2625», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2625», "b/1", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "protect components from corrosion", refs := [⟨UsLaw.Cfr.T49.«s193.2627», "", none⟩, ⟨UsLaw.Cfr.T49.«s193.2635», "", none⟩], quote := "Protected from corrosion in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2625», "b/2", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "inspect and replace components under scheduled maintenance", refs := [⟨UsLaw.Cfr.T49.«s193.2605», "", none⟩], quote := "Inspected and replaced under a program" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s193_2627 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2627»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2627», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2627», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "protect exposed component using corrosion-resistant material", quote := "Material that has been designed and" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2627», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "protect exposed component using coating or jacketing", quote := "Suitable coating or jacketing." }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s193_2629 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2629»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2629», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2629», "a/1", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "protect buried component with corrosion-resistant material", quote := "Material that has been designed and" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2629», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2629», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "protect buried component with external protective coating", refs := [⟨UsLaw.Cfr.T49.«s192.461», "", none⟩], quote := "An external protective coating designed and" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2629», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "protect buried component with cathodic protection system", when := "within 1 year after construction", refs := [⟨UsLaw.Cfr.T49.«s192.463», "", none⟩], quote := "cathodic protection system designed to protect" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2629», "b", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "protect electrically interconnected components as a unit", cond := ["cathodic protection is applied"], quote := "components that are electrically interconnected must" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s193_2631 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2631»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2631», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2631», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "protect internal component using corrosion-resistant material", quote := "Material that has been designed and" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2631», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "protect internal component using coating or inhibitor", quote := "Suitable coating, inhibitor, or other" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s193_2633 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2633»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2633», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "protect component subject to electrical current interference", quote := "protected by a continuing program to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2633», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "design and install cathodic protection minimizing interference", quote := "designed and installed so as to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2633», "c", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "install and maintain impressed current power source", quote := "installed and maintained to prevent adverse" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s193_2635 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2635»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2635», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2635», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "test buried or submerged cathodic protection annually", when := "at least once each calendar year", amt := "15 months max interval", refs := [⟨UsLaw.Cfr.T49.«s192.463», "", none⟩], quote := "tested at least once each calendar" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2635», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "inspect cathodic protection rectifier 6 times yearly", when := "at least 6 times each year", amt := "2.5 months max interval", quote := "inspected at least 6 times each" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2635», "c", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "check critical reverse current switches and bonds", when := "at least 6 times each year", amt := "2.5 months max interval", quote := "electrically checked for proper performance at" },
+        { kind := .duty, who := "operator", what := "check other interference bonds annually", when := "at least once each calendar year", amt := "15 months max interval", quote := "other interference bond must be checked" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2635», "d", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "inspect atmospheric corrosion protected component triennially", amt := "3 years max interval", quote := "inspected at intervals not exceeding 3" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2635», "e", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "locate internal corrosion monitoring devices", exc := ["corrosion resistant materials demonstrated unaffected"], quote := "monitoring devices designed to detect internal" },
+        { kind := .duty, who := "operator", what := "check internal corrosion monitoring devices twice yearly", when := "at least two times each year", amt := "7.5 months max interval", quote := "monitoring devices must be checked at" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s193_2637 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2637»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2637», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "take prompt corrective or remedial corrosion action", when := "upon learning corrosion is not controlled", quote := "Prompt corrective or remedial action must" }] }],
+    worded := [none] }
+
+noncomputable def c_s193_2639 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2639»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2639», "a", some 0⟩, rules := [{ kind := .duty, who := "each operator", what := "keep record of maintenance activity at plant", amt := "5 years minimum", refs := [⟨UsLaw.Cfr.T49.«s193.2013», "", none⟩], quote := "keep a record at each LNG" },
+        { kind := .duty, who := "operator", what := "maintain NFPA-59A-2001 inspection and testing records", cond := ["facility designed constructed after March 31 2000"], amt := "5 years minimum", refs := [⟨UsLaw.Cfr.T49.«s193.2013», "", none⟩], quote := "maintain related periodic inspection and testing" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2639», "b", some 1⟩, rules := [{ kind := .duty, who := "each operator", what := "maintain records or maps of cathodic protection", quote := "maintain records or maps to show" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2639», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2639», "c/1", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "retain paragraph (b) records during facility life", when := "as long as facility remains service", refs := [⟨UsLaw.Cfr.T49.«s193.2639», "b", some 1⟩], quote := "Each record or map required by" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2639», "c/2", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "retain required test survey or inspection records", when := "as long as facility remains service", quote := "Records of each test, survey, or" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s193_2701 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2701»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2701», "", none⟩, rules := [{ kind := .purpose, who := "PHMSA", what := "prescribes requirements for personnel qualifications and training", quote := "prescribes requirements for personnel qualifications and" }] }],
+    worded := [none] }
+
+noncomputable def c_s193_2703 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2703»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2703», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2703», "a", some 0⟩, rules := [{ kind := .duty, who := "each operator", what := "use competent persons for component design", quote := "persons who have demonstrated competence by" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2703», "b", some 1⟩, rules := [{ kind := .duty, who := "each operator", what := "use competent persons for component fabrication", quote := "persons who have demonstrated competence by" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s193_2705 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2705»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2705», "a", some 0⟩, rules := [{ kind := .duty, who := "personnel", what := "demonstrate capability for construction installation or testing", quote := "demonstrated their capability to perform satisfactorily" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2705», "b", some 1⟩, rules := [{ kind := .duty, who := "each operator", what := "periodically determine whether inspectors perform duties satisfactorily", quote := "periodically determine whether inspectors performing construction," }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s193_2707 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2707»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2707», "a", some 0⟩, rules := [{ kind := .duty, who := "each operator", what := "utilize qualified personnel for operation or maintenance", refs := [⟨UsLaw.Cfr.T49.«s193.2713», "", none⟩, ⟨UsLaw.Cfr.T49.«s193.2717», "", none⟩], quote := "utilize for operation or maintenance of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2707», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2707», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2707», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2707», "b", some 4⟩, rules := [{ kind := .permission, who := "unqualified person", what := "operate or maintain component accompanied and directed", quote := "operate or maintain a component when" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2707», "c", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "execute corrosion control procedures under qualified person", refs := [⟨UsLaw.Cfr.T49.«s193.2605», "b", some 1⟩], quote := "carried out by, or under the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s193_2709 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2709»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2709», "", none⟩, rules := [{ kind := .duty, who := "personnel", what := "complete training required for security duties", refs := [⟨UsLaw.Cfr.T49.«s193.2715», "", none⟩], quote := "qualified to perform their assigned duties" }] }],
+    worded := [none] }
+
+noncomputable def c_s193_2711 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2711»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2711», "", none⟩, rules := [{ kind := .duty, who := "each operator", what := "follow written health plan for assigned personnel", quote := "follow a written plan to verify" }] }],
+    worded := [none] }
+
+noncomputable def c_s193_2713 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2713»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2713», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2713», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2713», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "each operator", what := "train maintenance operating supervisors on LNG hazards", quote := "characteristics and hazards of LNG and" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2713», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "each operator", what := "train maintenance operating supervisors on activity hazards", quote := "potential hazards involved in operating and" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2713», "a/1/iii", some 4⟩, rules := [{ kind := .duty, who := "each operator", what := "train maintenance operating supervisors on procedures", refs := [⟨UsLaw.Cfr.T49.«s193.2503», "", none⟩, ⟨UsLaw.Cfr.T49.«s193.2605», "", none⟩], quote := "carry out aspects of the operating" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2713», "a/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2713», "a/2/i", some 6⟩, rules := [{ kind := .duty, who := "each operator", what := "train all personnel on emergency procedures", refs := [⟨UsLaw.Cfr.T49.«s193.2509», "", none⟩], quote := "emergency procedures under § 193.2509 that" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2713», "a/2/ii", some 7⟩, rules := [{ kind := .duty, who := "each operator", what := "train all personnel to give first-aid", quote := "To give first-aid; and" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2713», "a/3", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2713», "a/3/i", some 9⟩, rules := [{ kind := .duty, who := "each operator", what := "instruct operating and supervisory personnel on operations", quote := "understand detailed instructions on the facility" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2713», "a/3/ii", some 10⟩, rules := [{ kind := .duty, who := "each operator", what := "instruct operating and supervisory personnel on transfer", refs := [⟨UsLaw.Cfr.T49.«s193.2513», "", none⟩], quote := "understand the LNG transfer procedures provided" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2713», "b", some 11⟩, rules := [{ kind := .duty, who := "operator", what := "conduct continuing instruction every two years", amt := "2 years max interval", quote := "conducted at intervals of not more" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s193_2715 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2715»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2715», "a", some 0⟩, rules := [{ kind := .duty, who := "security personnel", what := "receive initial training under written plan", refs := [⟨UsLaw.Cfr.T49.«s193.2903», "", none⟩], quote := "trained in accordance with a written" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2715», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2715», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2715», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2715», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2715», "b", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "conduct continuing security instruction every two years", amt := "2 years max interval", quote := "conducted at intervals of not more" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s193_2717 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2717»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2717», "a", some 0⟩, rules := [{ kind := .duty, who := "operations and maintenance personnel", what := "undergo initial fire protection training including drills", refs := [⟨UsLaw.Cfr.T49.«s193.2509», "", none⟩, ⟨UsLaw.Cfr.T49.«s193.2801», "", none⟩], quote := "trained according to a written plan" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2717», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2717», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2717», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2717», "b", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "conduct continuing fire protection instruction every two years", amt := "2 years max interval", refs := [⟨UsLaw.Cfr.T49.«s193.2717», "a", some 0⟩], quote := "conducted at intervals of not more" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2717», "c", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "conduct fire drills providing hands-on experience", refs := [⟨UsLaw.Cfr.T49.«s193.2509», "", none⟩], quote := "Plant fire drills must provide personnel" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s193_2719 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2719»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2719», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2719», "a/1", some 1⟩, rules := [{ kind := .duty, who := "each operator", what := "maintain records showing implementation of training programs", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2719», "a/2", some 2⟩, rules := [{ kind := .duty, who := "each operator", what := "maintain records of personnel completion of training", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2719», "b", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "maintain training records for one year post-assignment", amt := "1 year", quote := "maintained for one year after personnel" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s193_2801 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2801»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2801», "", none⟩, rules := [{ kind := .duty, who := "each operator", what := "provide fire protection per NFPA-59A-2001", refs := [⟨UsLaw.Cfr.T49.«s193.2013», "", none⟩], quote := "provide and maintain fire protection at" }] }],
+    worded := [none] }
+
+noncomputable def c_s193_2901 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2901»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2901», "", none⟩, rules := [{ kind := .purpose, who := "PHMSA", what := "prescribes requirements for security at LNG plants", exc := ["existing LNG plants containing no LNG"], quote := "prescribes requirements for security at LNG" }] }],
+    worded := [none] }
+
+noncomputable def c_s193_2903 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2903»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2903», "", none⟩, rules := [{ kind := .duty, who := "each operator", what := "prepare and follow written security manuals", refs := [⟨UsLaw.Cfr.T49.«s193.2017», "", none⟩, ⟨UsLaw.Cfr.T49.«s193.2913», "", none⟩], quote := "prepare and follow one or more" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2903», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2903», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2903», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2903», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2903», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2903», "f", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2903», "g", some 6⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s193_2905 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2905»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2905», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "surround specified facilities with protective enclosure", quote := "facilities must be surrounded by a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2905», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2905», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2905», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2905», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2905», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2905», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2905», "a/7", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2905», "a/8", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2905», "a/9", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2905», "a/10", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2905», "b", some 11⟩, rules := [{ kind := .duty, who := "operator", what := "grade ground elevations outside protective enclosure properly", quote := "Ground elevations outside a protective enclosure" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2905», "c", some 12⟩, rules := [{ kind := .prohibition, who := "operator", what := "locate protective enclosures near features aiding breaches", quote := "Protective enclosures may not be located" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2905», "d", some 13⟩, rules := [{ kind := .duty, who := "operator", what := "provide at least two accesses per enclosure", amt := "2 accesses minimum", quote := "At least two accesses must be" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2905», "e", some 14⟩, rules := [{ kind := .duty, who := "operator", what := "keep access locked unless continuously guarded", quote := "Each access must be locked unless" },
+        { kind := .permission, who := "designated persons", what := "unlock enclosure access during normal operations", quote := "access may be unlocked only by" },
+        { kind := .duty, who := "operator", what := "provide means for all personnel to open access", when := "during an emergency", quote := "means must be readily available to" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s193_2907 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2907»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2907», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "construct protective enclosure with sufficient strength", quote := "have sufficient strength and configuration to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2907», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "secure openings in protective enclosures", quote := "Openings in or under protective enclosures" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s193_2909 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2909»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2909», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2909», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "provide supervisory security communications with law enforcement", quote := "Prompt communications between personnel having supervisory" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2909», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "provide security communications to control rooms and stations", quote := "Direct communications between all on-duty personnel" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s193_2911 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2911»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2911», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "illuminate facility areas and protective enclosure", exc := ["security warning systems provided under § 193.2913"], when := "between sunset and sunrise", amt := "2.2 lux minimum", refs := [⟨UsLaw.Cfr.T49.«s193.2905», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s193.2913», "", none⟩], quote := "illuminated with a minimum in service" }] }],
+    worded := [none] }
+
+noncomputable def c_s193_2913 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2913»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2913», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "monitor protective enclosure and area around facilities", refs := [⟨UsLaw.Cfr.T49.«s193.2903», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s193.2905», "a", some 0⟩], quote := "Each protective enclosure and the area" },
+        { kind := .exemption, who := "operator", what := "monitor only protective enclosure", cond := ["plant storage capacity under 40000 m3"], amt := "40000 m3", quote := "only the protective enclosure must be" }] }],
+    worded := [none] }
+
+noncomputable def c_s193_2915 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2915»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2915», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "provide alternative power source for security lighting", refs := [⟨UsLaw.Cfr.T49.«s193.2445», "", none⟩, ⟨UsLaw.Cfr.T49.«s193.2911», "", none⟩, ⟨UsLaw.Cfr.T49.«s193.2913», "", none⟩], quote := "alternative source of power that meets" }] }],
+    worded := [none] }
+
+noncomputable def c_s193_2917 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s193.2917»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2917», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "place warning signs conspicuously along protective enclosure", amt := "30 m", quote := "Warning signs must be conspicuously placed" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s193.2917», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "mark warning signs with NO TRESPASSING", quote := "Signs must be marked with at" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s194_1 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s194.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s194.1», "", none⟩, rules := [{ kind := .purpose, who := "PHMSA", what := "prescribe oil spill response plan requirements", quote := "contains requirements for oil spill response" }] }],
+    worded := [none] }
+
+noncomputable def c_s194_101 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s194.101»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s194.101», "a", some 0⟩, rules := [{ kind := .duty, who := "operator of an onshore pipeline facility", what := "prepare and submit response plan to PHMSA", exc := ["excepted under paragraph (b)", "OPS grants FOSC request"], refs := [⟨UsLaw.Cfr.T49.«s194.101», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s194.119», "", none⟩], quote := "shall prepare and submit a response" },
+        { kind := .effect, who := "pipeline not meeting § 194.103(c) and not excepted", what := "deemed expected to cause substantial harm", refs := [⟨UsLaw.Cfr.T49.«s194.101», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s194.103», "c", some 2⟩], quote := "can be expected to cause substantial harm" },
+        { kind := .duty, who := "operator of substantial harm pipeline facility", what := "prepare and submit response plan to PHMSA for review", refs := [⟨UsLaw.Cfr.T49.«s194.119», "", none⟩], quote := "must prepare and submit plans to PHMSA" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.101», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.101», "b/1", some 2⟩, rules := [{ kind := .exemption, who := "operator", what := "submitting response plan for pipeline", cond := ["diameter ≤ 6 5/8 in", "length ≤ 10 miles", "releases and proximity conditions met"], refs := [⟨UsLaw.Cfr.T49.«s194.101», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T49.«s194.101», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T49.«s194.101», "b/1/iii", some 5⟩, ⟨UsLaw.Cfr.T49.«s194.101», "b/1/iv", some 6⟩], quote := "need not submit a response plan" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.101», "b/1/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.101», "b/1/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.101», "b/1/iii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.101», "b/1/iv", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.101», "b/2/i", some 8⟩, rules := [{ kind := .exemption, who := "operator", what := "submitting response plan for line section", cond := ["operator determines worst case discharge unlikely to affect waters in 12 hours"], amt := "diameter > 6 5/8 in, length > 10 miles", quote := "need not submit a response plan" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.101», "b/2/ii", some 9⟩, rules := [{ kind := .exemption, who := "operator", what := "submitting response plan for line section", cond := ["operator determines worst case discharge unlikely to affect waters in 4 hours"], amt := "diameter ≤ 6 5/8 in, length ≤ 10 miles", quote := "need not submit a response plan" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9] }
+
+noncomputable def c_s194_103 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s194.103»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s194.103», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "submit statement identifying line sections expected to cause significant and substantial harm", refs := [⟨UsLaw.Cfr.T49.«s194.107», "", none⟩, ⟨UsLaw.Cfr.T49.«s194.113», "", none⟩], quote := "Each operator shall submit a statement" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.103», "b", some 1⟩, rules := [{ kind := .effect, who := "entire response zone", what := "treated as expected to cause significant and substantial harm", cond := ["operator expects any line section therein to cause such harm"], quote := "the entire response zone must, for" },
+        { kind := .exemption, who := "operator", what := "submitting separate response plans for each line section", quote := "will not have to submit separate plans" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.103», "c", some 2⟩, rules := [{ kind := .effect, who := "line section", what := "expected to cause significant and substantial harm", cond := ["diameter > 6 5/8 in", "length > 10 miles", "satisfies any condition (1)-(5)"], refs := [⟨UsLaw.Cfr.T49.«s194.103», "c/1", some 3⟩, ⟨UsLaw.Cfr.T49.«s194.103», "c/2", some 4⟩, ⟨UsLaw.Cfr.T49.«s194.103», "c/3", some 5⟩, ⟨UsLaw.Cfr.T49.«s194.103», "c/4", some 6⟩, ⟨UsLaw.Cfr.T49.«s194.103», "c/5", some 7⟩], quote := "can be expected to cause significant" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.103», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.103», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.103», "c/3", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.103», "c/4", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.103», "c/5", some 7⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s194_105 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s194.105»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s194.105», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "determine worst case discharge for each response zone and provide methodology", quote := "Each operator shall determine the worst case" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.105», "b", some 1⟩, rules := [{ kind := .effect, who := "worst case discharge", what := "largest volume in barrels determined under paragraphs (b)(1), (b)(2), or (b)(3)", refs := [⟨UsLaw.Cfr.T49.«s194.105», "b/1", some 2⟩, ⟨UsLaw.Cfr.T49.«s194.105», "b/2", some 3⟩, ⟨UsLaw.Cfr.T49.«s194.105», "b/3", some 4⟩], quote := "worst case discharge is the largest volume" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.105», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.105», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.105», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.105», "b/4", some 5⟩, rules := [{ kind := .permission, who := "operator", what := "claim prevention credits for breakout tank secondary containment per table", amt := "max credit 75 percent", quote := "Operators may claim prevention credits for" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s194_107 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s194.107»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s194.107», "a", some 0⟩, rules := [{ kind := .duty, who := "response plan", what := "include procedures and resources for responding to worst case discharges", refs := [⟨UsLaw.Cfr.T49.«s195.402», "d", some 26⟩], quote := "Each response plan must include procedures" },
+        { kind := .permission, who := "operator", what := "incorporate procedures by reference from manual prepared under 49 CFR 195.402", refs := [⟨UsLaw.Cfr.T49.«s195.402», "", none⟩], quote := "operator can incorporate by reference into" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.107», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "certify in response plan consistency with NCP and applicable ACPs", refs := [⟨UsLaw.Cfr.T49.«s194.107», "b/1", some 2⟩, ⟨UsLaw.Cfr.T49.«s194.107», "b/2", some 6⟩], quote := "operator must certify in the response" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.107», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.107», "b/1/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.107», "b/1/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.107», "b/1/iii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.107», "b/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.107», "b/2/i", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.107», "b/2/ii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.107», "b/2/iii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.107», "b/2/iv", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.107», "c", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.107», "c/1", some 12⟩, rules := [{ kind := .duty, who := "response plan", what := "include a core plan containing items (i) through (x)", refs := [⟨UsLaw.Cfr.T49.«s194.107», "c/1/i", some 13⟩, ⟨UsLaw.Cfr.T49.«s194.107», "c/1/ii", some 14⟩, ⟨UsLaw.Cfr.T49.«s194.107», "c/1/iii", some 15⟩, ⟨UsLaw.Cfr.T49.«s194.107», "c/1/iv", some 16⟩, ⟨UsLaw.Cfr.T49.«s194.107», "c/1/v", some 17⟩, ⟨UsLaw.Cfr.T49.«s194.107», "c/1/vi", some 18⟩, ⟨UsLaw.Cfr.T49.«s194.107», "c/1/vii", some 19⟩, ⟨UsLaw.Cfr.T49.«s194.107», "c/1/viii", some 20⟩, ⟨UsLaw.Cfr.T49.«s194.107», "c/1/ix", some 21⟩, ⟨UsLaw.Cfr.T49.«s194.107», "c/1/x", some 22⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.107», "c/1/i", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.107», "c/1/ii", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.107», "c/1/iii", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.107», "c/1/iv", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.107», "c/1/v", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.107», "c/1/vi", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.107», "c/1/vii", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.107», "c/1/viii", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.107», "c/1/ix", some 21⟩, rules := [{ kind := .power, who := "OPS", what := "determine if operator drill program is equivalent to PREP guidelines", quote := "OPS will determine if the program" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.107», "c/1/x", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.107», "c/2", some 23⟩, rules := [{ kind := .duty, who := "response plan", what := "include appendix for each response zone with zone calculations and information", refs := [⟨UsLaw.Cfr.T49.«s194.107», "c/1/i", some 13⟩, ⟨UsLaw.Cfr.T49.«s194.107», "c/1/ii", some 14⟩, ⟨UsLaw.Cfr.T49.«s194.107», "c/1/iii", some 15⟩, ⟨UsLaw.Cfr.T49.«s194.107», "c/1/iv", some 16⟩, ⟨UsLaw.Cfr.T49.«s194.107», "c/1/v", some 17⟩, ⟨UsLaw.Cfr.T49.«s194.107», "c/1/vi", some 18⟩, ⟨UsLaw.Cfr.T49.«s194.107», "c/1/vii", some 19⟩, ⟨UsLaw.Cfr.T49.«s194.107», "c/1/viii", some 20⟩, ⟨UsLaw.Cfr.T49.«s194.107», "c/1/ix", some 21⟩], quote := "appendix for each response zone that includes" },
+        { kind := .exemption, who := "operator submitting plan for single response zone", what := "having separate core plan and response zone appendix", quote := "does not need to have a core" },
+        { kind := .duty, who := "operator of a single response zone onshore pipeline", what := "include single summary containing required information in § 194.113", refs := [⟨UsLaw.Cfr.T49.«s194.113», "", none⟩], quote := "shall have a single summary in the plan" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.107», "c/3", some 24⟩, rules := [{ kind := .duty, who := "response plan", what := "include description of response management system meeting specified criteria", quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
+
+noncomputable def c_s194_109 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s194.109»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s194.109», "a", some 0⟩, rules := [{ kind := .permission, who := "operator", what := "submit response plan complying with state law instead of federal plan", cond := ["state law requires equivalent or greater spill protection"], refs := [⟨UsLaw.Cfr.T49.«s194.103», "", none⟩], quote := "operator may submit a response plan" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.109», "b", some 1⟩, rules := [{ kind := .duty, who := "state-compliant response plan", what := "include summary, list qualified individuals, and ensure response resources", refs := [⟨UsLaw.Cfr.T49.«s194.109», "b/1", some 2⟩, ⟨UsLaw.Cfr.T49.«s194.109», "b/2", some 3⟩, ⟨UsLaw.Cfr.T49.«s194.109», "b/3", some 4⟩], quote := "A plan submitted under this section must" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.109», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.109», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.109», "b/3", some 4⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s194_111 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s194.111»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s194.111», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "maintain relevant portions of response plan at headquarters or electronic storage", refs := [⟨UsLaw.Cfr.T49.«s194.111», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s194.111», "a/2", some 2⟩], quote := "Each operator shall maintain relevant portions" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.111», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.111», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.111», "b", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "provide copy of response plan to each qualified individual", quote := "Each operator shall provide a copy" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s194_113 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s194.113»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s194.113», "a", some 0⟩, rules := [{ kind := .duty, who := "information summary for core plan", what := "include operator name, address, and listing and description of response zones", refs := [⟨UsLaw.Cfr.T49.«s194.113», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s194.113», "a/2", some 2⟩], quote := "information summary for the core plan," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.113», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.113», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.113», "b", some 3⟩, rules := [{ kind := .duty, who := "information summary for response zone appendix", what := "include core summary, QI contacts, zone description, line sections, and discharge", refs := [⟨UsLaw.Cfr.T49.«s194.113», "b/1", some 4⟩, ⟨UsLaw.Cfr.T49.«s194.113», "b/2", some 5⟩, ⟨UsLaw.Cfr.T49.«s194.113», "b/3", some 6⟩, ⟨UsLaw.Cfr.T49.«s194.113», "b/4", some 7⟩, ⟨UsLaw.Cfr.T49.«s194.113», "b/5", some 8⟩, ⟨UsLaw.Cfr.T49.«s194.113», "b/6", some 9⟩], quote := "information summary for the response zone appendix," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.113», "b/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.113», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.113», "b/3", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.113», "b/4", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.113», "b/5", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.113», "b/6", some 9⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s194_115 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s194.115»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s194.115», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "identify and ensure resources to remove or mitigate worst case discharge", quote := "Each operator shall identify and ensure," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.115», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "identify response resources available within specified tier response times", quote := "operator shall identify in the response plan" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s194_117 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s194.117»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s194.117», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "conduct training ensuring personnel know responsibilities, contacts, hazards, and response steps", refs := [⟨UsLaw.Cfr.T49.«s194.117», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s194.117», "a/2", some 5⟩, ⟨UsLaw.Cfr.T49.«s194.117», "a/3", some 9⟩], quote := "Each operator shall conduct training to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.117», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.117», "a/1/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.117», "a/1/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.117», "a/1/iii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.117», "a/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.117», "a/2/i", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.117», "a/2/ii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.117», "a/2/iii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.117», "a/3", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.117», "a/3/i", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.117», "a/3/ii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.117», "a/3/iii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.117», "a/3/iv", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.117», "b", some 14⟩, rules := [{ kind := .duty, who := "operator", what := "maintain training record for each trained individual during assigned duties", refs := [⟨UsLaw.Cfr.T49.«s194.117», "b/1", some 15⟩, ⟨UsLaw.Cfr.T49.«s194.117», "b/2", some 16⟩], quote := "Each operator shall maintain a training record" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.117», "b/1", some 15⟩, rules := [{ kind := .duty, who := "operator", what := "maintain training records for operator personnel at operator's headquarters", quote := "Records for operator personnel must be maintained" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.117», "b/2", some 16⟩, rules := [{ kind := .duty, who := "operator", what := "maintain response personnel records other than operator personnel as determined", quote := "Records for personnel engaged in response," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.117», "c", some 17⟩, rules := [{ kind := .effect, who := "/us/cfr/t49/s194.117", what := "does not relieve operator responsibility for OSHA emergency response training standards", refs := [⟨UsLaw.Cfr.T29.«s1910.120», "", none⟩], quote := "Nothing in this section relieves an operator" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s194_119 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s194.119»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s194.119», "a", some 0⟩, rules := [{ kind := .duty, who := "each operator", what := "submit two copies of response plan", quote := "Each operator shall submit two copies" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.119», "b", some 1⟩, rules := [{ kind := .duty, who := "PHMSA", what := "notify operator of alleged deficiencies and provide opportunity", cond := ["plan does not meet part requirements"], quote := "PHMSA will notify the operator" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.119», "c", some 2⟩, rules := [{ kind := .right, who := "operator", what := "petition PHMSA for reconsideration", cond := ["operator disagrees with PHMSA determination"], when := "within 30 days of notice receipt", quote := "may petition PHMSA for reconsideration within" },
+        { kind := .duty, who := "PHMSA", what := "notify operator of its final decision", when := "after considering relevant material", quote := "PHMSA will notify the operator" },
+        { kind := .duty, who := "operator", what := "comply with final decision", exc := ["PHMSA allows additional time"], when := "within 30 days of issuance", quote := "operator must comply with the final" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.119», "d", some 3⟩, rules := [{ kind := .duty, who := "OPS", what := "approve response plan", cond := ["OPS determines plan meets all requirements"], refs := [⟨UsLaw.Cfr.T49.«s194.103», "c", some 2⟩], quote := "OPS will approve the response plan" },
+        { kind := .permission, who := "OPS", what := "consult with EPA or USCG", cond := ["FOSC has operator ability concerns"], quote := "OPS may consult with the U.S." }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.119», "e", some 4⟩, rules := [{ kind := .permission, who := "operator", what := "submit certification to OPS", cond := ["OPS has not approved response plan"], refs := [⟨UsLaw.Cfr.T49.«s194.103», "c", some 2⟩], quote := "operator may submit a certification to" },
+        { kind := .duty, who := "qualified individual or corporate officer", what := "sign certification", quote := "certificate must be signed by the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.119», "f", some 5⟩, rules := [{ kind := .permission, who := "OPS", what := "require operator to give copy to FOSC", cond := ["OPS receives request from FOSC"], quote := "OPS may require an operator to" },
+        { kind := .permission, who := "OPS", what := "consider FOSC comments", quote := "OPS may consider FOSC comments on" },
+        { kind := .power, who := "OPS", what := "serve as approving authority for response plan", quote := "OPS remains the approving authority for" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s194_121 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s194.121»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s194.121», "a", some 0⟩, rules := [{ kind := .duty, who := "each operator", what := "update response plan to address conditions or info", quote := "Each operator shall update its response" },
+        { kind := .duty, who := "each operator", what := "review response plan in full", when := "at least every 5 years", quote := "review its response plan in full" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.121», "a/1", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "resubmit response plan to OPS", when := "every 5 years from last submission", quote := "resubmit its response plan to OPS" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.121», "a/2", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "resubmit response plan", when := "every 5 years from last approval", quote := "resubmit every 5 years from the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.121», "b", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "immediately modify response plan to address change", cond := ["condition or info substantially affects implementation"], quote := "operator must immediately modify its response" },
+        { kind := .duty, who := "operator", what := "submit change to PHMSA", cond := ["condition or info substantially affects implementation"], when := "within 30 days of making change", quote := "submit the change to PHMSA." }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.121», "b/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.121», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.121», "b/3", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.121», "b/4", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.121», "b/5", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.121», "b/6", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.121», "b/7", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.121», "b/8", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.121», "c", some 12⟩, rules := [{ kind := .duty, who := "PHMSA", what := "notify operator of alleged deficiencies and provide opportunity", cond := ["change does not meet part requirements"], quote := "PHMSA will notify the operator" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.121», "d", some 13⟩, rules := [{ kind := .right, who := "operator", what := "petition PHMSA for reconsideration", cond := ["operator disagrees with determination of deficiency"], when := "within 30 days of notice receipt", quote := "may petition PHMSA for reconsideration, within" },
+        { kind := .duty, who := "PHMSA", what := "notify operator of its final decision", when := "after considering relevant material", quote := "PHMSA will notify the operator of" },
+        { kind := .duty, who := "operator", what := "comply with final decision", exc := ["PHMSA allows additional time"], when := "within 30 days of issuance", quote := "operator must comply with the final" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s194_3 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s194.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s194.3», "", none⟩, rules := [{ kind := .effect, who := "operator of onshore oil pipeline", what := "subject to part 194 oil spill rules", cond := ["could reasonably cause substantial harm"], quote := "applies to an operator of an" }] }],
+    worded := [none] }
+
+noncomputable def c_s194_5 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s194.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s194.5», "", none⟩, rules := [{ kind := .definition, who := "Adverse weather", what := "weather conditions considered by operator identifying response systems and equipment", quote := "Adverse weather means the weather conditions" },
+        { kind := .definition, who := "Barrel", what := "42 United States gallons at 60 °Fahrenheit", quote := "Barrel means 42 United States gallons" },
+        { kind := .definition, who := "Breakout tank", what := "tank used to relieve surges or receive and store oil", refs := [⟨UsLaw.Cfr.T49.«s194.5», "1", some 0⟩, ⟨UsLaw.Cfr.T49.«s194.5», "2", some 1⟩], quote := "Breakout tank means a tank used" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.5», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.5», "2", some 1⟩, rules := [{ kind := .definition, who := "Contract or other approved means", what := "written contract, ownership certification, or active membership in spill response organization", refs := [⟨UsLaw.Cfr.T49.«s194.5», "3", some 2⟩], quote := "Contract or other approved means is:" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.5», "3", some 2⟩, rules := [{ kind := .definition, who := "Environmentally sensitive area", what := "area of environmental importance in or adjacent to navigable waters", quote := "Environmentally sensitive area means an area" },
+        { kind := .definition, who := "High volume area", what := "area where 20-inch or larger oil pipeline crosses major navigable waters", quote := "High volume area means an area which" },
+        { kind := .definition, who := "Line section", what := "continuous run of pipe contained between pump stations, terminals, or valves", quote := "Line section means a continuous run of" },
+        { kind := .definition, who := "Major river", what := "river requiring more rapid response because of velocity and vessel traffic", quote := "Major river means a river that, because" },
+        { kind := .definition, who := "Maximum extent practicable", what := "limits of technology and practical limits in planning response resources", quote := "Maximum extent practicable means the limits" },
+        { kind := .definition, who := "Navigable waters", what := "waters of the United States including territorial sea, recreation, and commerce", quote := "Navigable waters means the waters of the" },
+        { kind := .definition, who := "Oil", what := "oil of any kind or form including petroleum, sludge, and refuse", quote := "Oil means oil of any kind or" },
+        { kind := .definition, who := "Oil spill removal organization", what := "entity that provides response resources", quote := "Oil spill removal organization means an entity" },
+        { kind := .definition, who := "On-Scene Coordinator (OSC)", what := "federal official designated by EPA or USCG to coordinate federal response", quote := "On-Scene Coordinator (OSC) means the federal" },
+        { kind := .definition, who := "Onshore oil pipeline facilities", what := "pipe, rights-of-way, and equipment on land other than submerged land", quote := "Onshore oil pipeline facilities means new and" },
+        { kind := .definition, who := "Operator", what := "person who owns or operates onshore oil pipeline facilities", quote := "Operator means a person who owns or" },
+        { kind := .definition, who := "Pipeline", what := "all parts of onshore pipeline facility through which oil moves", quote := "Pipeline means all parts of an onshore" },
+        { kind := .definition, who := "Qualified individual", what := "English-speaking representative in US with full authority for response actions", quote := "Qualified individual means an English-speaking representative" },
+        { kind := .definition, who := "Response activities", what := "containment, removal, storage, disposal, or harm mitigation of spilled oil", quote := "Response activities means the containment and removal" },
+        { kind := .definition, who := "Response plan", what := "operator's core plan and response zone appendices for responding to discharges", quote := "Response plan means the operator's core" },
+        { kind := .definition, who := "Response resources", what := "personnel, equipment, supplies, and other resources necessary for response activities", quote := "Response resources means the personnel, equipment," },
+        { kind := .definition, who := "Response zone", what := "geographic area containing line sections for which operator plans response capabilities", quote := "Response zone means a geographic area either" },
+        { kind := .definition, who := "Specified minimum yield strength", what := "minimum yield strength prescribed by purchasing specification from manufacturer", quote := "Specified minimum yield strength means the minimum" },
+        { kind := .definition, who := "Stress level", what := "level of tangential or hoop stress as percentage of yield strength", quote := "Stress level means the level of tangential" },
+        { kind := .definition, who := "Worst case discharge", what := "largest foreseeable discharge in adverse weather conditions calculated under § 194.105", refs := [⟨UsLaw.Cfr.T49.«s194.105», "", none⟩], quote := "Worst case discharge means the largest" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s194_7 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s194.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s194.7», "a", some 0⟩, rules := [{ kind := .prohibition, who := "operator of a pipeline", what := "handle, store, or transport oil in pipeline", exc := ["operator submitted compliant response plan"], refs := [⟨UsLaw.Cfr.T49.«s194.101», "", none⟩], quote := "may not handle, store, or transport" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.7», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "operate onshore pipeline facilities in accordance with applicable response plan", quote := "operator must operate its onshore pipeline" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s194.7», "c", some 2⟩, rules := [{ kind := .permission, who := "operator of a pipeline line section", what := "continue operating pipeline for two years pending plan approval", cond := ["operator submitted § 194.119(e) certification"], when := "two years after submission date", refs := [⟨UsLaw.Cfr.T49.«s194.103», "c", some 2⟩, ⟨UsLaw.Cfr.T49.«s194.119», "e", some 4⟩], quote := "may continue to operate the pipeline" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s195_0 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s195.0»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s195.0», "", none⟩, rules := [{ kind := .purpose, who := "PHMSA", what := "prescribe safety standards and reporting requirements", quote := "This part prescribes safety standards and" }] }],
+    worded := [none] }
+
+noncomputable def c_s195_1 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s195.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s195.1», "a", some 0⟩, rules := [{ kind := .other, who := "PHMSA", what := "applies to facilities and hazardous liquids or CO2 transportation", exc := ["pipelines listed in paragraph (b)"], refs := [⟨UsLaw.Cfr.T49.«s195.1», "b", some 9⟩], quote := "this Part applies to pipeline facilities" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.1», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.1», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.1», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.1», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.1», "a/4/i", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.1», "a/4/ii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.1», "a/4/iii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.1», "a/5", some 8⟩, rules := [{ kind := .other, who := "PHMSA", what := "subpart B applies to other gathering lines", refs := [⟨UsLaw.Cfr.T49.«s195.1», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s195.1», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s195.1», "a/3", some 3⟩, ⟨UsLaw.Cfr.T49.«s195.1», "a/4", some 4⟩], quote := "For purposes of the reporting requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.1», "b", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.1», "b/1", some 10⟩, rules := [{ kind := .exemption, who := "hazardous liquid in gaseous state", what := "exempt from part 195", quote := "hazardous liquid transported in a gaseous" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.1», "b/2", some 11⟩, rules := [{ kind := .exemption, who := "gravity transportation of hazardous liquid", what := "exempt from part 195 except subpart B", refs := [⟨UsLaw.Cfr.T49.«s195.13», "", none⟩], quote := "Except for the reporting requirements of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.1», "b/3", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.1», "b/3/i", some 13⟩, rules := [{ kind := .exemption, who := "low-stress pipeline under USCG safety regulations", what := "exempt from part 195", quote := "pipeline subject to safety regulations of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.1», "b/3/ii", some 14⟩, rules := [{ kind := .exemption, who := "short terminal-serving low-stress pipeline", what := "exempt from part 195", cond := ["less than one mile and non-crossing"], amt := "1 mile", quote := "pipeline that serves refining, manufacturing, or" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.1», "b/4", some 15⟩, rules := [{ kind := .exemption, who := "non-regulated rural petroleum gathering line", what := "exempt from part 195 except subpart B", exc := ["gathering lines in Gulf inlets"], refs := [⟨UsLaw.Cfr.T49.«s195.11», "", none⟩, ⟨UsLaw.Cfr.T49.«s195.15», "", none⟩, ⟨UsLaw.Cfr.T49.«s195.413», "", none⟩], quote := "transportation of petroleum through an onshore" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.1», "b/5", some 16⟩, rules := [{ kind := .exemption, who := "offshore state-waters pipeline upstream of farthest downstream facility", what := "exempt from part 195", quote := "offshore pipeline in state waters where" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.1», "b/6", some 17⟩, rules := [{ kind := .exemption, who := "OCS pipeline upstream of operating responsibility transfer", what := "exempt from part 195", quote := "pipeline on the OCS where the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.1», "b/7", some 18⟩, rules := [{ kind := .exemption, who := "producer-operated OCS pipeline upstream of last valve", what := "exempt from part 195", quote := "upstream (generally seaward) of the last" },
+        { kind := .right, who := "producing operator of excepted OCS segment", what := "petition Administrator for approval to operate under PHMSA", refs := [⟨UsLaw.Cfr.T49.«s190.9», "", none⟩], quote := "may petition the Administrator, under § 190.9" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.1», "b/8", some 19⟩, rules := [{ kind := .exemption, who := "onshore production, refining, manufacturing or storage facilities", what := "exempt from part 195", quote := "onshore production (including flow lines), refining," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.1», "b/9", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.1», "b/9/i", some 21⟩, rules := [{ kind := .exemption, who := "non-pipeline transportation of hazardous liquid or CO2", what := "exempt from part 195", quote := "vessel, aircraft, tank truck, tank car," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.1», "b/9/ii", some 22⟩, rules := [{ kind := .exemption, who := "materials transportation terminal transfer facilities", what := "exempt from part 195", exc := ["device and piping controlling pipeline pressure"], refs := [⟨UsLaw.Cfr.T49.«s195.406», "b", some 8⟩], quote := "grounds of a materials transportation terminal" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.1», "b/10", some 23⟩, rules := [{ kind := .exemption, who := "CO2 downstream from compressor inlet, entry, or branch", what := "exempt from part 195", refs := [⟨UsLaw.Cfr.T49.«s195.1», "b/10/i", some 24⟩, ⟨UsLaw.Cfr.T49.«s195.1», "b/10/ii", some 25⟩], quote := "downstream from the applicable following point:" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.1», "b/10/i", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.1», "b/10/ii", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.1», "c", some 26⟩, rules := [{ kind := .duty, who := "breakout tank operator", what := "comply with breakout tank and pipeline requirements", quote := "Breakout tanks that are subject to" },
+        { kind := .effect, who := "breakout tank requirements", what := "prevail over pipeline system or facility requirements", cond := ["conflict exists"], quote := "requirement that applies specifically to breakout" },
+        { kind := .exemption, who := "anhydrous ammonia breakout tanks", what := "exempt from specified breakout tank provisions", refs := [⟨UsLaw.Cfr.T49.«s195.132», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s195.205», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s195.264», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s195.264», "e", some 8⟩, ⟨UsLaw.Cfr.T49.«s195.307», "", none⟩, ⟨UsLaw.Cfr.T49.«s195.428», "c", some 2⟩, ⟨UsLaw.Cfr.T49.«s195.428», "d", some 3⟩, ⟨UsLaw.Cfr.T49.«s195.432», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s195.432», "c", some 7⟩], quote := "Anhydrous ammonia breakout tanks need not" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26] }
+
+noncomputable def c_s195_10 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s195.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s195.10», "", none⟩, rules := [{ kind := .permission, who := "operator", what := "arrange with another person for required performance", quote := "make arrangements with another person for" },
+        { kind := .effect, who := "operator", what := "remains responsible for compliance with part 195", quote := "not thereby relieved from the responsibility" }] }],
+    worded := [none] }
+
+noncomputable def c_s195_100 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s195.100»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s195.100», "", none⟩, rules := [{ kind := .purpose, who := "Department of Transportation", what := "subpart prescribes design requirements for steel pipe pipeline systems", exc := ["movement of pipe covered by 195.424"], refs := [⟨UsLaw.Cfr.T49.«s195.424», "", none⟩], quote := "subpart prescribes minimum design requirements for" }] }],
+    worded := [none] }
+
+noncomputable def c_s195_101 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s195.101»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s195.101», "", none⟩, rules := [{ kind := .effect, who := "metallic component other than pipe", what := "qualified for use if inspected defect-free and standards meet criteria", refs := [⟨UsLaw.Cfr.T49.«s195.101», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s195.101», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s195.3», "", none⟩], quote := "metallic component other than pipe manufactured in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.101», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.101», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.101», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.101», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.101», "b/3", some 4⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s195_102 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s195.102»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s195.102», "a", some 0⟩, rules := [{ kind := .duty, who := "pipeline designer", what := "choose component materials suitable for operational temperature environment", quote := "Material for components of the system must" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.102», "b", some 1⟩, rules := [{ kind := .duty, who := "pipeline designer", what := "make low-temperature CO2 pipeline components from suitable materials", scope := "carbon dioxide pipelines", quote := "Components of carbon dioxide pipelines that are" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s195_104 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s195.104»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s195.104», "", none⟩, rules := [{ kind := .duty, who := "pipeline designer", what := "design system so connected lower pressure component is not overstressed", quote := "system must be designed so that any" }] }],
+    worded := [none] }
+
+noncomputable def c_s195_106 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s195.106»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s195.106», "a", some 0⟩, rules := [{ kind := .procedure, who := "pipeline designer", what := "calculate internal design pressure by P = (2St/D) * E * F", refs := [⟨UsLaw.Cfr.T49.«s195.106», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s195.106», "c", some 8⟩, ⟨UsLaw.Cfr.T49.«s195.106», "e/1", some 11⟩, ⟨UsLaw.Cfr.T49.«s195.106», "e/2", some 12⟩], quote := "Internal design pressure for the pipe in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.106», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.106», "b/1/i", some 3⟩, rules := [{ kind := .procedure, who := "pipeline designer", what := "determine unknown yield strength by API Spec 5L tensile tests", refs := [⟨UsLaw.Cfr.T49.«s195.3», "", none⟩], quote := "yield strength determined by performing all of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.106», "b/1/ii", some 4⟩, rules := [{ kind := .effect, who := "yield strength", what := "taken as 24,000 psi if yield-tensile ratio exceeds 0.85", amt := "24,000 p.s.i.", quote := "If the average yield-tensile ratio exceeds" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.106», "b/1/ii/A", some 5⟩, rules := [{ kind := .effect, who := "yield strength", what := "taken as 80 percent of average tensile yield strength", cond := ["average yield-tensile ratio is 0.85 or less", "lower than lowest tensile yield strength"], quote := "Eighty percent of the average yield strength" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.106», "b/1/ii/B", some 6⟩, rules := [{ kind := .effect, who := "yield strength", what := "taken as lowest tensile yield strength", cond := ["average yield-tensile ratio is 0.85 or less", "lower than 80 percent average yield strength"], quote := "lowest yield strength determined by the tensile" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.106», "b/2", some 7⟩, rules := [{ kind := .effect, who := "yield strength", what := "taken as 24,000 psi if pipe is not tensile tested", amt := "24,000 p.s.i.", quote := "yield strength shall be taken as 24,000" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.106», "c", some 8⟩, rules := [{ kind := .procedure, who := "pipeline designer", what := "measure unknown nominal wall thickness in accordance with specified method", quote := "nominal wall thickness to be used in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.106», "d", some 9⟩, rules := [{ kind := .duty, who := "pipeline designer", what := "ensure wall thickness meets minimum percentage and compensates concurrent loads", amt := "87.5 percent", refs := [⟨UsLaw.Cfr.T49.«s195.106», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s195.108», "", none⟩, ⟨UsLaw.Cfr.T49.«s195.110», "", none⟩], quote := "minimum wall thickness of the pipe may" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.106», "e/1", some 11⟩, rules := [{ kind := .procedure, who := "pipeline designer", what := "determine seam joint factor in accordance with incorporated standards", refs := [⟨UsLaw.Cfr.T49.«s195.3», "", none⟩], quote := "seam joint factor used in paragraph (a)" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.106», "e/2", some 12⟩, rules := [{ kind := .power, who := "Administrator", what := "approve seam joint factor for pipe not covered by paragraph (e)(1)", refs := [⟨UsLaw.Cfr.T49.«s195.106», "e/1", some 11⟩], quote := "seam joint factor for pipe that is" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12] }
+
+noncomputable def c_s195_108 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s195.108»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s195.108», "", none⟩, rules := [{ kind := .duty, who := "pipeline designer", what := "provide for external pressure in pipeline design", quote := "Any external pressure that will be exerted" }] }],
+    worded := [none] }
+
+noncomputable def c_s195_11 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s195.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s195.11», "", none⟩, rules := [{ kind := .duty, who := "operator of regulated rural gathering line", what := "comply with safety requirements in paragraph (b)", refs := [⟨UsLaw.Cfr.T49.«s195.11», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s195.11», "b", some 6⟩], quote := "must comply with the safety requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.11», "a", some 0⟩, rules := [{ kind := .definition, who := "regulated rural gathering line", what := "onshore rural gathering line meeting paragraph (a) criteria", refs := [⟨UsLaw.Cfr.T49.«s195.11», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s195.11», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s195.11», "a/3", some 3⟩], quote := "regulated rural gathering line means an" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.11», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.11», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.11», "a/3", some 3⟩, rules := [{ kind := .definition, who := "regulated rural gathering line", what := "onshore gathering line operating at specified stress or pressure", refs := [⟨UsLaw.Cfr.T49.«s195.11», "a/3/i", some 4⟩, ⟨UsLaw.Cfr.T49.«s195.11», "a/3/ii", some 5⟩, ⟨UsLaw.Cfr.T49.«s195.406», "", none⟩], quote := "Operates at a maximum pressure established" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.11», "a/3/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.11», "a/3/ii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.11», "b", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "prepare, follow, and maintain written procedures", refs := [⟨UsLaw.Cfr.T49.«s195.11», "b/1", some 7⟩, ⟨UsLaw.Cfr.T49.«s195.11», "b/2", some 8⟩, ⟨UsLaw.Cfr.T49.«s195.11», "b/3", some 11⟩, ⟨UsLaw.Cfr.T49.«s195.11», "b/4", some 12⟩, ⟨UsLaw.Cfr.T49.«s195.11», "b/5", some 13⟩, ⟨UsLaw.Cfr.T49.«s195.11», "b/6", some 14⟩, ⟨UsLaw.Cfr.T49.«s195.11», "b/7", some 15⟩, ⟨UsLaw.Cfr.T49.«s195.11», "b/8", some 16⟩, ⟨UsLaw.Cfr.T49.«s195.11», "b/9", some 17⟩, ⟨UsLaw.Cfr.T49.«s195.11», "b/10", some 18⟩, ⟨UsLaw.Cfr.T49.«s195.11», "b/11", some 19⟩], quote := "prepare, follow, and maintain written procedures" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.11», "b/1", some 7⟩, rules := [{ kind := .duty, who := "operator", what := "identify pipeline segments meeting paragraph (a) criteria", when := "before April 3, 2009", refs := [⟨UsLaw.Cfr.T49.«s195.11», "a", some 0⟩], quote := "Identify all segments of pipeline meeting" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.11», "b/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.11», "b/2/i", some 9⟩, rules := [{ kind := .duty, who := "operator", what := "design, install, construct, inspect, and test steel pipeline", exc := ["pipeline is converted under § 195.5"], when := "after July 3, 2009", refs := [⟨UsLaw.Cfr.T49.«s195.5», "", none⟩], quote := "Design, install, construct, initially inspect" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.11», "b/2/ii", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.11», "b/3", some 11⟩, rules := [{ kind := .duty, who := "operator", what := "notify Administrator according to § 195.8", when := "after July 3, 2009", refs := [⟨UsLaw.Cfr.T49.«s195.8», "", none⟩], quote := "notify the Administrator according to § 195.8" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.11», "b/4", some 12⟩, rules := [{ kind := .duty, who := "operator", what := "comply with subpart B reporting requirements", when := "beginning no later than January 3, 2009", quote := "comply with the reporting requirements in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.11», "b/5", some 13⟩, rules := [{ kind := .duty, who := "operator", what := "establish maximum operating pressure under § 195.406", when := "before transportation or before July 3, 2009", refs := [⟨UsLaw.Cfr.T49.«s195.406», "", none⟩], quote := "Establish the maximum operating pressure of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.11», "b/6", some 14⟩, rules := [{ kind := .duty, who := "operator", what := "install and maintain line markers under § 195.410", when := "before transportation or before July 3, 2009", refs := [⟨UsLaw.Cfr.T49.«s195.410», "", none⟩], quote := "Install line markers according to § 195.410" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.11», "b/7", some 15⟩, rules := [{ kind := .duty, who := "operator", what := "establish and maintain continuing public education program", when := "before transportation or before January 3, 2010", refs := [⟨UsLaw.Cfr.T49.«s195.440», "", none⟩], quote := "Establish a continuing public education program" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.11», "b/8", some 16⟩, rules := [{ kind := .duty, who := "operator", what := "establish and maintain damage prevention program", when := "before transportation or before July 3, 2009", refs := [⟨UsLaw.Cfr.T49.«s195.442», "", none⟩], quote := "Establish a damage prevention program in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.11», "b/9", some 17⟩, rules := [{ kind := .duty, who := "operator", what := "comply with subpart H for steel pipelines", exc := ["existing on July 3, 2008 before July 3, 2011"], quote := "comply with subpart H of this" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.11», "b/10", some 18⟩, rules := [{ kind := .duty, who := "operator", what := "establish and follow program identifying internal corrosion conditions", when := "before transportation or before July 3, 2009", quote := "establish and follow a comprehensive and" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.11», "b/11", some 19⟩, rules := [{ kind := .duty, who := "operator", what := "maintain written description of operator qualification processes", when := "before transportation or before July 3, 2009", refs := [⟨UsLaw.Cfr.T49.«s195.505», "", none⟩], quote := "have a written description of the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.11», "c", some 20⟩, rules := [{ kind := .duty, who := "operator", what := "implement safety requirements for newly regulated segment", when := "within 6 months of identification", refs := [⟨UsLaw.Cfr.T49.«s195.11», "b/2", some 8⟩, ⟨UsLaw.Cfr.T49.«s195.11», "b/3", some 11⟩, ⟨UsLaw.Cfr.T49.«s195.11», "b/4", some 12⟩, ⟨UsLaw.Cfr.T49.«s195.11», "b/5", some 13⟩, ⟨UsLaw.Cfr.T49.«s195.11», "b/6", some 14⟩, ⟨UsLaw.Cfr.T49.«s195.11», "b/7", some 15⟩, ⟨UsLaw.Cfr.T49.«s195.11», "b/8", some 16⟩, ⟨UsLaw.Cfr.T49.«s195.11», "b/9", some 17⟩, ⟨UsLaw.Cfr.T49.«s195.11», "b/10", some 18⟩, ⟨UsLaw.Cfr.T49.«s195.11», "b/11", some 19⟩], quote := "implement the requirements in paragraphs (b)(2)" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.11», "d", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.11», "d/1", some 22⟩, rules := [{ kind := .duty, who := "operator", what := "maintain segment identification and internal corrosion records", when := "for the life of the pipe", refs := [⟨UsLaw.Cfr.T49.«s195.11», "b/1", some 7⟩, ⟨UsLaw.Cfr.T49.«s195.11», "b/10", some 18⟩], quote := "maintain the segment identification records required" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.11», "d/2", some 23⟩, rules := [{ kind := .duty, who := "operator", what := "maintain compliance records under referenced section schedules", refs := [⟨UsLaw.Cfr.T49.«s195.11», "b/2", some 8⟩, ⟨UsLaw.Cfr.T49.«s195.11», "b/3", some 11⟩, ⟨UsLaw.Cfr.T49.«s195.11», "b/4", some 12⟩, ⟨UsLaw.Cfr.T49.«s195.11», "b/5", some 13⟩, ⟨UsLaw.Cfr.T49.«s195.11», "b/6", some 14⟩, ⟨UsLaw.Cfr.T49.«s195.11», "b/7", some 15⟩, ⟨UsLaw.Cfr.T49.«s195.11», "b/8", some 16⟩, ⟨UsLaw.Cfr.T49.«s195.11», "b/9", some 17⟩, ⟨UsLaw.Cfr.T49.«s195.11», "b/11", some 19⟩], quote := "maintain the records necessary to demonstrate" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
+
+noncomputable def c_s195_110 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s195.110»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s195.110», "a", some 0⟩, rules := [{ kind := .duty, who := "pipeline designer", what := "design pipeline system to provide for anticipated external loads", refs := [⟨UsLaw.Cfr.T49.«s195.3», "", none⟩], quote := "Anticipated external loads (e.g., earthquakes, vibration" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.110», "b", some 1⟩, rules := [{ kind := .duty, who := "pipeline designer", what := "support components to prevent excess localized stresses and compensate attachments", quote := "pipe and other components must be supported" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s195_111 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s195.111»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s195.111», "", none⟩, rules := [{ kind := .duty, who := "pipeline designer", what := "design CO2 pipeline system to mitigate fracture propagation", scope := "carbon dioxide pipeline system", quote := "carbon dioxide pipeline system must be designed" }] }],
+    worded := [none] }
+
+noncomputable def c_s195_112 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s195.112»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s195.112», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.112», "a", some 0⟩, rules := [{ kind := .duty, who := "pipeline operator", what := "install new pipe of steel capable of withstanding loads", quote := "pipe must be made of steel of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.112», "b", some 1⟩, rules := [{ kind := .duty, who := "pipeline operator", what := "install new pipe made under written pipe specification", quote := "pipe must be made in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.112», "c", some 2⟩, rules := [{ kind := .duty, who := "pipeline operator", what := "mark new pipe lengths of 4.5 inches or more diameter", amt := "4.5 in nominal OD", quote := "Each length of pipe with a nominal" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s195_114 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s195.114»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s195.114», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.114», "a", some 0⟩, rules := [{ kind := .duty, who := "pipeline operator", what := "use used pipe of known specification with determined seam factor", refs := [⟨UsLaw.Cfr.T49.«s195.106», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s195.106», "c", some 8⟩, ⟨UsLaw.Cfr.T49.«s195.106», "e", some 10⟩, ⟨UsLaw.Cfr.T49.«s195.112», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s195.112», "b", some 1⟩], quote := "pipe must be of a known specification" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.114», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.114», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "pipeline operator", what := "install used pipe containing buckles", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.114», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "pipeline operator", what := "install used pipe with defects exceeding specification limits", quote := "Cracks, grooves, gouges, dents, or" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.114», "b/3", some 4⟩, rules := [{ kind := .prohibition, who := "pipeline operator", what := "install used pipe with excessive corrosion without pressure reduction", quote := "Corroded areas where the remaining wall" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s195_116 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s195.116»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s195.116», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.116», "a", some 0⟩, rules := [{ kind := .duty, who := "pipeline designer", what := "ensure installed valve is sound engineering design", quote := "valve must be of a sound engineering" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.116», "b", some 1⟩, rules := [{ kind := .duty, who := "pipeline designer", what := "ensure valve pressurized materials are compatible with attached pipe", quote := "Materials subject to the internal pressure of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.116», "c", some 2⟩, rules := [{ kind := .duty, who := "pipeline designer", what := "ensure valve wetted parts are compatible with transported fluid", quote := "Each part of the valve that will" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.116», "d", some 3⟩, rules := [{ kind := .duty, who := "pipeline designer", what := "ensure valve passes hydrostatic shell and seat tests per API 6D", refs := [⟨UsLaw.Cfr.T49.«s195.3», "", none⟩], quote := "Each valve must be both hydrostatically" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.116», "e", some 4⟩, rules := [{ kind := .duty, who := "pipeline designer", what := "equip non-check valve with clear position indicator", exc := ["check valve"], quote := "Each valve other than a check valve" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.116», "f", some 5⟩, rules := [{ kind := .duty, who := "pipeline designer", what := "mark valve body or nameplate with specified identifying data", refs := [⟨UsLaw.Cfr.T49.«s195.116», "f/1", some 6⟩, ⟨UsLaw.Cfr.T49.«s195.116», "f/2", some 7⟩, ⟨UsLaw.Cfr.T49.«s195.116», "f/3", some 8⟩, ⟨UsLaw.Cfr.T49.«s195.116», "f/4", some 9⟩], quote := "Each valve must be marked on the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.116», "f/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.116», "f/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.116», "f/3", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.116», "f/4", some 9⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s195_118 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s195.118»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s195.118», "a", some 0⟩, rules := [{ kind := .duty, who := "pipeline designer", what := "ensure butt-welding fittings meet ASME/ANSI B16.9 or MSS SP-75", refs := [⟨UsLaw.Cfr.T49.«s195.3», "", none⟩], quote := "Butt-welding type fittings must meet the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.118», "b", some 1⟩, rules := [{ kind := .prohibition, who := "pipeline designer", what := "install fitting with buckles, dents, cracks, or strength-reducing defects", quote := "There may not be any buckles, dents" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.118», "c", some 2⟩, rules := [{ kind := .duty, who := "pipeline designer", what := "ensure fitting is suitable and at least as strong as pipeline", quote := "fitting must be suitable for the intended" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s195_12 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s195.12»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s195.12», "a", some 0⟩, rules := [{ kind := .exemption, who := "rural low-stress pipeline", what := "section does not apply", cond := ["crosses waterway currently used for commercial navigation"], refs := [⟨UsLaw.Cfr.T49.«s195.1», "a/2", some 2⟩], quote := "This Section does not apply to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.12», "b", some 1⟩, rules := [{ kind := .duty, who := "operator of a rural low-stress pipeline", what := "meet applicable requirements and compliance deadlines for category", refs := [⟨UsLaw.Cfr.T49.«s195.12», "c", some 18⟩], quote := "must meet the applicable requirements and" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.12», "b/1", some 2⟩, rules := [{ kind := .definition, who := "Category 1 rural low-stress pipeline", what := "pipeline meeting specified diameter, USA proximity, and pressure criteria", refs := [⟨UsLaw.Cfr.T49.«s195.12», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T49.«s195.12», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T49.«s195.12», "b/1/iii", some 5⟩], quote := "A Category 1 rural low-stress pipeline" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.12», "b/1/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.12», "b/1/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.12», "b/1/iii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.12», "b/1/iii/A", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.12», "b/1/iii/B", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.12», "b/2", some 8⟩, rules := [{ kind := .definition, who := "Category 2 rural pipeline", what := "pipeline meeting specified diameter, USA proximity, and pressure criteria", refs := [⟨UsLaw.Cfr.T49.«s195.12», "b/2/i", some 9⟩, ⟨UsLaw.Cfr.T49.«s195.12», "b/2/ii", some 10⟩, ⟨UsLaw.Cfr.T49.«s195.12», "b/2/iii", some 11⟩], quote := "A Category 2 rural pipeline" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.12», "b/2/i", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.12», "b/2/ii", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.12», "b/2/iii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.12», "b/2/iii/A", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.12», "b/2/iii/B", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.12», "b/3", some 14⟩, rules := [{ kind := .definition, who := "Category 3 rural low-stress pipeline", what := "pipeline meeting specified USA distance and pressure criteria", refs := [⟨UsLaw.Cfr.T49.«s195.12», "b/3/i", some 15⟩, ⟨UsLaw.Cfr.T49.«s195.12», "b/3/ii", some 16⟩, ⟨UsLaw.Cfr.T49.«s195.12», "b/3/iii", some 17⟩], quote := "A Category 3 rural low-stress pipeline" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.12», "b/3/i", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.12», "b/3/ii", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.12», "b/3/iii", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.12», "c", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.12», "c/1", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.12», "c/1/i", some 20⟩, rules := [{ kind := .duty, who := "operator of a Category 1 pipeline", what := "identify all segments meeting paragraph (b)(1) criteria", when := "before April 3, 2009", refs := [⟨UsLaw.Cfr.T49.«s195.12», "b/1", some 2⟩], quote := "Identify all segments of pipeline meeting" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.12», "c/1/ii", some 21⟩, rules := [{ kind := .duty, who := "operator of a Category 1 pipeline", what := "comply with reporting requirements of Subpart B", when := "beginning no later than January 3, 2009", quote := "comply with the reporting requirements of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.12», "c/1/iii", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.12», "c/1/iii/A", some 23⟩, rules := [{ kind := .duty, who := "operator of a Category 1 pipeline", what := "establish and carry out written integrity program complying with § 195.452", when := "before July 3, 2009", refs := [⟨UsLaw.Cfr.T49.«s195.452», "", none⟩], quote := "Establish a written program that complies" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.12», "c/1/iii/B", some 24⟩, rules := [{ kind := .permission, who := "operator of a Category 1 pipeline", what := "conduct determination per § 195.452(a) in lieu of buffer", refs := [⟨UsLaw.Cfr.T49.«s195.452», "a", some 0⟩], quote := "may conduct a determination per § 195.452(a)" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.12», "c/1/iii/C", some 25⟩, rules := [{ kind := .duty, who := "operator of a Category 1 pipeline", what := "complete baseline assessment in accordance with § 195.452(c)", when := "50% before January 3, 2012; all before July 3, 2015", refs := [⟨UsLaw.Cfr.T49.«s195.452», "c", some 16⟩], quote := "Complete the baseline assessment of all" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.12», "c/1/iv", some 26⟩, rules := [{ kind := .duty, who := "operator of a Category 1 pipeline", what := "comply with other safety requirements and Subpart H", when := "others before July 3, 2009; Subpart H before July 3, 2011", quote := "Comply with all other safety requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.12», "c/2", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.12», "c/2/i", some 28⟩, rules := [{ kind := .duty, who := "operator of a Category 2 pipeline", what := "identify all segments meeting paragraph (b)(2) criteria", when := "before July 1, 2012", refs := [⟨UsLaw.Cfr.T49.«s195.12», "b/2", some 8⟩], quote := "Identify all segments of pipeline meeting" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.12», "c/2/ii", some 29⟩, rules := [{ kind := .duty, who := "operator of a Category 2 pipeline", what := "comply with reporting requirements of Subpart B", when := "beginning no later than January 3, 2009", quote := "comply with the reporting requirements of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.12», "c/2/iii", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.12», "c/2/iii/A", some 31⟩, rules := [{ kind := .duty, who := "operator of a Category 2 pipeline", what := "establish and carry out written IM program complying with § 195.452", when := "before October 1, 2012", refs := [⟨UsLaw.Cfr.T49.«s195.452», "", none⟩], quote := "Establish a written IM program that" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.12», "c/2/iii/B", some 32⟩, rules := [{ kind := .permission, who := "operator of a Category 2 pipeline", what := "conduct determination per § 195.452(a) in lieu of buffer", refs := [⟨UsLaw.Cfr.T49.«s195.452», "a", some 0⟩], quote := "may conduct a determination per § 195.452(a)" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.12», "c/2/iii/C", some 33⟩, rules := [{ kind := .duty, who := "operator of a Category 2 pipeline", what := "complete baseline assessment in accordance with § 195.452(c)", when := "50% before April 1, 2014; all before October 1, 2016", refs := [⟨UsLaw.Cfr.T49.«s195.452», "c", some 16⟩], quote := "Complete the baseline assessment of all" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.12», "c/2/iv", some 34⟩, rules := [{ kind := .duty, who := "operator of a Category 2 pipeline", what := "comply with other safety requirements and Subpart H", when := "others before October 1, 2012; Subpart H before October 1, 2014", quote := "Comply with all other safety requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.12», "c/3", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.12», "c/3/i", some 36⟩, rules := [{ kind := .duty, who := "operator of a Category 3 pipeline", what := "identify all segments meeting paragraph (b)(3) criteria", when := "before July 1, 2012", refs := [⟨UsLaw.Cfr.T49.«s195.12», "b/3", some 14⟩], quote := "Identify all segments of pipeline meeting" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.12», "c/3/ii", some 37⟩, rules := [{ kind := .duty, who := "operator of a Category 3 pipeline", what := "comply with reporting requirements of Subpart B", when := "beginning no later than January 3, 2009", quote := "comply with the reporting requirements of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.12», "c/3/iii", some 39⟩, rules := [{ kind := .duty, who := "operator of a Category 3 pipeline", what := "comply with all safety requirements and Subpart H", exc := ["§ 195.452", "Subpart B"], when := "others before October 1, 2012; Subpart H before October 1, 2014", refs := [⟨UsLaw.Cfr.T49.«s195.452», "", none⟩], quote := "Comply with all safety requirements of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.12», "d/1", some 41⟩, rules := [{ kind := .permission, who := "operator", what := "notify PHMSA in accordance with § 195.452(m) of qualifying economic burden", cond := ["criteria in d/1/i through d/1/iv met"], refs := [⟨UsLaw.Cfr.T49.«s195.452», "m", some 138⟩, ⟨UsLaw.Cfr.T49.«s195.12», "d/1/i", some 42⟩, ⟨UsLaw.Cfr.T49.«s195.12», "d/1/ii", some 43⟩, ⟨UsLaw.Cfr.T49.«s195.12», "d/1/iii", some 44⟩, ⟨UsLaw.Cfr.T49.«s195.12», "d/1/iv", some 45⟩], quote := "may notify PHMSA in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.12», "d/1/i", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.12», "d/1/ii", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.12», "d/1/iii", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.12», "d/1/iv", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.12», "d/2", some 46⟩, rules := [{ kind := .procedure, who := "notification submitted under paragraph (d)", what := "include operating, maintenance, leak history, cost estimates, and production data", refs := [⟨UsLaw.Cfr.T49.«s195.12», "d/1", some 41⟩], quote := "A notification submitted under this provision" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.12», "d/3", some 47⟩, rules := [{ kind := .duty, who := "PHMSA", what := "stay compliance with §§ 195.452(d) and 195.452(j)(3) pending analysis", when := "upon notification under paragraph (d)(1)", refs := [⟨UsLaw.Cfr.T49.«s195.452», "d", some 26⟩, ⟨UsLaw.Cfr.T49.«s195.452», "j/3", some 123⟩, ⟨UsLaw.Cfr.T49.«s195.12», "d/1", some 41⟩], quote := "PHMSA will stay compliance with §§" },
+        { kind := .power, who := "PHMSA", what := "grant operator special permit for continued operation subject to alternative requirements", refs := [⟨UsLaw.Cfr.T49.«s195.12», "d/1", some 41⟩], quote := "PHMSA may grant the operator a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.12», "e/1", some 49⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.12», "e/1/i", some 50⟩, rules := [{ kind := .duty, who := "operator", what := "comply with IM program requirement within 12 months of area identification", cond := ["new USA identified after specified date causes segment to meet criteria"], refs := [⟨UsLaw.Cfr.T49.«s195.12», "c/1/iii/A", some 23⟩, ⟨UsLaw.Cfr.T49.«s195.12», "c/2/iii/A", some 31⟩], quote := "Comply with the IM program requirement" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.12», "e/1/ii", some 51⟩, rules := [{ kind := .duty, who := "operator", what := "complete baseline assessment according to schedule in § 195.452(d)", cond := ["new USA identified after specified date causes segment to meet criteria"], refs := [⟨UsLaw.Cfr.T49.«s195.12», "c/1/iii/C", some 25⟩, ⟨UsLaw.Cfr.T49.«s195.12», "c/2/iii/C", some 33⟩, ⟨UsLaw.Cfr.T49.«s195.452», "d", some 26⟩], quote := "Complete the baseline assessment required by" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.12», "e/2", some 52⟩, rules := [{ kind := .duty, who := "operator", what := "continue to comply with paragraph (c)(1)(iii) or (c)(2)(iii)", exc := ["operator determines release could not affect USA"], refs := [⟨UsLaw.Cfr.T49.«s195.12», "c/1/iii", some 22⟩, ⟨UsLaw.Cfr.T49.«s195.12», "c/2/iii", some 30⟩], quote := "must continue to comply with paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.12», "f", some 53⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.12», "f/1", some 54⟩, rules := [{ kind := .duty, who := "operator", what := "maintain segment identification records for life of pipe", refs := [⟨UsLaw.Cfr.T49.«s195.12», "c/1/i", some 20⟩, ⟨UsLaw.Cfr.T49.«s195.12», "c/2/i", some 28⟩, ⟨UsLaw.Cfr.T49.«s195.12», "c/3/i", some 36⟩], quote := "maintain the segment identification records required" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.12», "f/2", some 55⟩, rules := [{ kind := .duty, who := "operator", what := "maintain compliance records according to referenced section or subpart retention requirements", exc := ["segment identification records"], refs := [⟨UsLaw.Cfr.T49.«s195.12», "c", some 18⟩], quote := "maintain the records necessary to demonstrate" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 39, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 49, some 50, some 51, some 52, some 53, some 54, some 55] }
+
+noncomputable def c_s195_120 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s195.120»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s195.120», "a", some 0⟩, rules := [{ kind := .duty, who := "pipeline operator", what := "design new/replaced pipeline to accommodate instrumented internal inspection devices", exc := ["b/1", "b/2", "b/3", "b/4", "b/5", "b/6"], refs := [⟨UsLaw.Cfr.T49.«s195.120», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s195.120», "c", some 8⟩, ⟨UsLaw.Cfr.T49.«s195.120», "d", some 9⟩, ⟨UsLaw.Cfr.T49.«s195.3», "", none⟩], quote := "each new pipeline and each main line" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.120», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.120», "b/1", some 2⟩, rules := [{ kind := .exemption, who := "manifolds", what := "exempt from internal inspection device accommodation requirements", refs := [⟨UsLaw.Cfr.T49.«s195.120», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.120», "b/2", some 3⟩, rules := [{ kind := .exemption, who := "station piping", what := "exempt from internal inspection device accommodation requirements", refs := [⟨UsLaw.Cfr.T49.«s195.120», "a", some 0⟩], quote := "Station piping such as at pump stations" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.120», "b/3", some 4⟩, rules := [{ kind := .exemption, who := "storage piping", what := "exempt from internal inspection device accommodation requirements", refs := [⟨UsLaw.Cfr.T49.«s195.120», "a", some 0⟩], quote := "Piping associated with tank farms and other" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.120», "b/4", some 5⟩, rules := [{ kind := .exemption, who := "cross-overs", what := "exempt from internal inspection device accommodation requirements", refs := [⟨UsLaw.Cfr.T49.«s195.120», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.120», "b/5", some 6⟩, rules := [{ kind := .exemption, who := "pipe lacking available tool", what := "exempt from internal inspection device accommodation requirements", refs := [⟨UsLaw.Cfr.T49.«s195.120», "a", some 0⟩], quote := "Pipe for which an instrumented internal" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.120», "b/6", some 7⟩, rules := [{ kind := .exemption, who := "small offshore pipeline", what := "exempt from internal inspection device accommodation requirements", exc := ["10 inches or greater nominal diameter"], refs := [⟨UsLaw.Cfr.T49.«s195.120», "a", some 0⟩], quote := "Offshore pipelines, other than lines 10" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.120», "c", some 8⟩, rules := [{ kind := .permission, who := "operator", what := "petition under 190.9 for impracticability finding", refs := [⟨UsLaw.Cfr.T49.«s195.120», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s190.9», "", none⟩], quote := "operator may file a petition under § 190.9" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.120», "d", some 9⟩, rules := [{ kind := .procedure, who := "operator", what := "petition within 30 days of emergency and modify segment if denied", exc := ["modified within 1 year after petition denial"], refs := [⟨UsLaw.Cfr.T49.«s195.120», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s190.9», "", none⟩], quote := "operator need not comply with paragraph (a)" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s195_122 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s195.122»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s195.122», "", none⟩, rules := [{ kind := .duty, who := "pipeline designer", what := "design pipeline system so branch connections do not reduce strength", quote := "Each pipeline system must be designed so" }] }],
+    worded := [none] }
+
+noncomputable def c_s195_124 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s195.124»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s195.124», "", none⟩, rules := [{ kind := .duty, who := "pipeline designer", what := "install closures complying with ASME BPVC Section VIII Division 1", refs := [⟨UsLaw.Cfr.T49.«s195.3», "", none⟩], quote := "Each closure to be installed in a" }] }],
+    worded := [none] }
+
+noncomputable def c_s195_126 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s195.126»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s195.126», "", none⟩, rules := [{ kind := .duty, who := "pipeline designer", what := "ensure flange connection components are compatible and suitable for service", quote := "Each component of a flange connection must" }] }],
+    worded := [none] }
+
+noncomputable def c_s195_128 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s195.128»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s195.128», "", none⟩, rules := [{ kind := .duty, who := "pipeline designer", what := "ensure pressurized station pipe meets subpart design requirements", quote := "Any pipe to be installed in a" }] }],
+    worded := [none] }
+
+noncomputable def c_s195_13 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s195.13»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s195.13», "a", some 0⟩, rules := [{ kind := .duty, who := "pipelines transporting hazardous liquids by gravity", what := "comply with reporting requirements of subpart B", quote := "must comply with the reporting requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.13», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.13», "c/1", some 5⟩, rules := [{ kind := .exemption, who := "transportation of hazardous liquid in gravity line", what := "section does not apply", cond := ["meets low-stress pipeline definition", "travels <=1 mile from facility boundary", "no commercial navigation waterway crossing"], quote := "This section does not apply to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.13», "c/2", some 6⟩, rules := [{ kind := .exemption, who := "transportation of hazardous liquid in gravity line", what := "§§ 195.52, 195.61, and 195.65 do not apply", refs := [⟨UsLaw.Cfr.T49.«s195.52», "", none⟩, ⟨UsLaw.Cfr.T49.«s195.61», "", none⟩, ⟨UsLaw.Cfr.T49.«s195.65», "", none⟩], quote := "The reporting requirements in §§ 195.52," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.13», "c/3", some 7⟩, rules := [{ kind := .exemption, who := "transportation of hazardous liquid in gravity line", what := "drug and alcohol testing requirements in part 199 do not apply", quote := "drug and alcohol testing requirements in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.13», "b/1", some 2⟩, rules := [{ kind := .duty, who := "pipelines transporting hazardous liquids by gravity", what := "comply with annual reporting requirements in subpart B", when := "by March 31, 2021", quote := "Comply with the annual reporting requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.13», "b/2", some 3⟩, rules := [{ kind := .duty, who := "pipelines transporting hazardous liquids by gravity", what := "comply with accident and safety-related condition reporting in subpart B", when := "by January 1, 2021", quote := "Comply with the accident and safety-related" }] }],
+    worded := [some 0, some 1, some 5, some 6, some 7] }
+
+noncomputable def c_s195_130 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s195.130»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s195.130», "", none⟩, rules := [{ kind := .duty, who := "pipeline designer", what := "ensure fabricated assemblies meet subpart design requirements", quote := "Each fabricated assembly to be installed in" }] }],
+    worded := [none] }
+
+noncomputable def c_s195_132 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s195.132»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s195.132», "a", some 0⟩, rules := [{ kind := .duty, who := "pipeline designer", what := "design aboveground breakout tank for internal pressure and external loads", refs := [⟨UsLaw.Cfr.T49.«s195.132», "b", some 1⟩], quote := "Each aboveground breakout tank must be" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.132», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.132», "b/1", some 2⟩, rules := [{ kind := .duty, who := "pipeline designer", what := "design shop-fabricated vertical tanks to API Spec 12F", cond := ["first placed in service after October 2, 2000"], amt := "90 to 750 barrels", refs := [⟨UsLaw.Cfr.T49.«s195.3», "", none⟩], quote := "designed and constructed in accordance with API Spec 12F" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.132», "b/2", some 3⟩, rules := [{ kind := .duty, who := "pipeline designer", what := "design welded low-pressure carbon steel tanks to API Std 620", cond := ["first placed in service after October 2, 2000"], amt := "<= 15 psig", refs := [⟨UsLaw.Cfr.T49.«s195.3», "", none⟩], quote := "designed and constructed in accordance with API Std 620" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.132», "b/3", some 4⟩, rules := [{ kind := .duty, who := "pipeline designer", what := "design vertical cylindrical atmospheric tanks to API Std 650", cond := ["first placed in service after October 2, 2000"], amt := "<= 2.5 psig", refs := [⟨UsLaw.Cfr.T49.«s195.3», "", none⟩], quote := "designed and constructed in accordance with API Std 650" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.132», "b/4", some 5⟩, rules := [{ kind := .duty, who := "pipeline designer", what := "design high pressure LPG tanks to API Std 2510", cond := ["first placed in service after October 2, 2000"], amt := ">= 2,000 gallons; > 15 psig", refs := [⟨UsLaw.Cfr.T49.«s195.3», "", none⟩], quote := "designed and constructed in accordance with API Std 2510" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s195_134 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s195.134»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s195.134», "a", some 0⟩, rules := [{ kind := .purpose, who := "Department of Transportation", what := "section applies to single-phase hazardous liquid pipelines", quote := "This section applies to each hazardous liquid" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.134», "b/1", some 2⟩, rules := [{ kind := .duty, who := "pipeline operator", what := "have leak detection system complying with 195.444", cond := ["pipeline constructed prior to October 1, 2019"], exc := ["d"], when := "by October 1, 2024", refs := [⟨UsLaw.Cfr.T49.«s195.134», "d", some 5⟩, ⟨UsLaw.Cfr.T49.«s195.444», "", none⟩], quote := "Each pipeline must have a system for detecting leaks that complies with the requirements in § 195.444 by October 1, 2024" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.134», "b/2", some 3⟩, rules := [{ kind := .duty, who := "pipeline operator", what := "have leak detection system complying with 195.444", cond := ["pipeline constructed on or after October 1, 2019"], exc := ["d"], when := "by October 1, 2020", refs := [⟨UsLaw.Cfr.T49.«s195.134», "d", some 5⟩, ⟨UsLaw.Cfr.T49.«s195.444», "", none⟩], quote := "Each pipeline must have a system for detecting leaks that complies with the requirements in § 195.444 by October 1, 2020" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.134», "c", some 4⟩, rules := [{ kind := .duty, who := "pipeline operator", what := "design new or replaced CPM system in accordance with API RP 1130", refs := [⟨UsLaw.Cfr.T49.«s195.3», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.134», "d", some 5⟩, rules := [{ kind := .exemption, who := "offshore gathering or regulated rural gathering lines", what := "exempt from paragraph (b) leak detection requirements", refs := [⟨UsLaw.Cfr.T49.«s195.134», "b/1", some 2⟩, ⟨UsLaw.Cfr.T49.«s195.134», "b/2", some 3⟩], quote := "requirements of paragraph (b) of this" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s195_15 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s195.15»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s195.15», "a", some 0⟩, rules := [{ kind := .duty, who := "specified gathering lines", what := "comply with reporting requirements of subpart B", refs := [⟨UsLaw.Cfr.T49.«s195.11», "", none⟩, ⟨UsLaw.Cfr.T49.«s195.1», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s195.1», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s195.1», "a/3", some 3⟩, ⟨UsLaw.Cfr.T49.«s195.1», "a/4", some 4⟩], quote := "must comply with the reporting requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.15», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.15», "c/1", some 5⟩, rules := [{ kind := .exemption, who := "gathering lines excepted under § 195.1(b)(3), (7), (8), (9), or (10)", what := "section does not apply", refs := [⟨UsLaw.Cfr.T49.«s195.1», "b/3", some 12⟩, ⟨UsLaw.Cfr.T49.«s195.1», "b/7", some 18⟩, ⟨UsLaw.Cfr.T49.«s195.1», "b/8", some 19⟩, ⟨UsLaw.Cfr.T49.«s195.1», "b/9", some 20⟩, ⟨UsLaw.Cfr.T49.«s195.1», "b/10", some 23⟩], quote := "This section does not apply to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.15», "c/2", some 6⟩, rules := [{ kind := .exemption, who := "transportation of hazardous liquid in gathering line specified in (a)", what := "§§ 195.52, 195.61, and 195.65 do not apply", refs := [⟨UsLaw.Cfr.T49.«s195.15», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s195.52», "", none⟩, ⟨UsLaw.Cfr.T49.«s195.61», "", none⟩, ⟨UsLaw.Cfr.T49.«s195.65», "", none⟩], quote := "The reporting requirements in §§ 195.52," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.15», "c/3", some 7⟩, rules := [{ kind := .exemption, who := "transportation of hazardous liquid in gathering line specified in (a)", what := "drug and alcohol testing requirements in part 199 do not apply", refs := [⟨UsLaw.Cfr.T49.«s195.15», "a", some 0⟩], quote := "drug and alcohol testing requirements in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.15», "b/1", some 2⟩, rules := [{ kind := .duty, who := "operators of specified gathering lines", what := "comply with annual reporting requirements in subpart B", when := "by March 31, 2021", refs := [⟨UsLaw.Cfr.T49.«s195.15», "a", some 0⟩], quote := "Operators must comply with the annual" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.15», "b/2", some 3⟩, rules := [{ kind := .duty, who := "operators of specified gathering lines", what := "comply with accident and safety-related condition reporting in subpart B", when := "by January 1, 2021", refs := [⟨UsLaw.Cfr.T49.«s195.15», "a", some 0⟩], quote := "Operators must comply with the accident" }] }],
+    worded := [some 0, some 1, some 5, some 6, some 7] }
+
+noncomputable def c_s195_18 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s195.18»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s195.18», "a", some 0⟩, rules := [{ kind := .procedure, who := "operator", what := "provide required notification by electronic mail or postal mail", refs := [⟨UsLaw.Cfr.T49.«s195.18», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s195.18», "a/2", some 2⟩], quote := "An operator must provide any notification" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.18», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "operator", what := "send notification by email to InformationResourcesManager@dot.gov", quote := "Sending the notification by electronic mail" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.18», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "operator", what := "send notification by mail to specified address", quote := "Sending the notification by mail to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.18», "b", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "notify appropriate State or local pipeline safety authority", cond := ["segment in State with interstate agent agreement or regulated intrastate"], quote := "An operator must also notify the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.18», "c", some 4⟩, rules := [{ kind := .procedure, who := "operator", what := "submit notification to PHMSA at least 90 days in advance of use", cond := ["requesting different method, approach, timeline, or technique"], when := "at least 90 days in advance", refs := [⟨UsLaw.Cfr.T49.«s195.258», "", none⟩, ⟨UsLaw.Cfr.T49.«s195.260», "", none⟩, ⟨UsLaw.Cfr.T49.«s195.418», "", none⟩, ⟨UsLaw.Cfr.T49.«s195.419», "", none⟩, ⟨UsLaw.Cfr.T49.«s195.420», "", none⟩, ⟨UsLaw.Cfr.T49.«s195.452», "", none⟩], quote := "that notification must be submitted to" },
+        { kind := .permission, who := "operator", what := "proceed to use requested other method, approach, compliance timeline, or technique", exc := ["Associate Administrator sends letter objecting or requiring additional time"], when := "91 days after submittal", quote := "An operator may proceed to use" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s195_2 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s195.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s195.2», "", none⟩, rules := [{ kind := .definition, who := "Abandoned", what := "permanently removed from service", scope := "/us/cfr/t49/pt195", quote := "Abandoned means permanently removed from service." },
+        { kind := .definition, who := "Administrator", what := "Administrator of PHMSA or delegate", scope := "/us/cfr/t49/pt195", quote := "Administrator means the Administrator, Pipeline and" },
+        { kind := .definition, who := "Alarm", what := "audible or visible means of indicating safety-related parameter deviations", scope := "/us/cfr/t49/pt195", quote := "Alarm means an audible or visible" },
+        { kind := .definition, who := "Barrel", what := "unit of measurement equal to 42 U.S. standard gallons", amt := "42 gallons", scope := "/us/cfr/t49/pt195", quote := "Barrel means a unit of measurement" },
+        { kind := .definition, who := "Breakout tank", what := "tank used to relieve surges or store transported liquid", scope := "/us/cfr/t49/pt195", quote := "Breakout tank means a tank used" },
+        { kind := .definition, who := "Carbon dioxide", what := "fluid of over 90 percent CO2 compressed supercritical", amt := "> 90 percent", scope := "/us/cfr/t49/pt195", quote := "Carbon dioxide means a fluid consisting" },
+        { kind := .definition, who := "Component", what := "any part of pipeline subjected to pump pressure", scope := "/us/cfr/t49/pt195", quote := "Component means any part of a" },
+        { kind := .definition, who := "Computation Pipeline Monitoring (CPM)", what := "software-based monitoring tool alerting dispatcher of possible operating anomaly", scope := "/us/cfr/t49/pt195", quote := "Computation Pipeline Monitoring (CPM) means a" },
+        { kind := .definition, who := "Confirmed Discovery", what := "reasonable determination that reportable event occurred based on available info", scope := "/us/cfr/t49/pt195", quote := "Confirmed Discovery means when it can" },
+        { kind := .definition, who := "Control room", what := "operations center staffed for remotely monitoring and controlling pipeline", scope := "/us/cfr/t49/pt195", quote := "Control room means an operations center" },
+        { kind := .definition, who := "Controller", what := "qualified individual remotely monitoring and controlling pipeline via SCADA", scope := "/us/cfr/t49/pt195", quote := "Controller means a qualified individual who" },
+        { kind := .definition, who := "Corrosive product", what := "corrosive material as defined by 49 CFR 173.136", scope := "/us/cfr/t49/pt195", refs := [⟨UsLaw.Cfr.T49.«s173.136», "", none⟩], quote := "Corrosive product means “corrosive material”" },
+        { kind := .definition, who := "Entirely replaced onshore hazardous liquid or carbon dioxide pipeline segments", what := "replacement of 2 or more miles within 5 contiguous miles", exc := ["gathering line"], amt := ">= 2 miles, 5 miles, 24 months", scope := "/us/cfr/t49/s195.258, /us/cfr/t49/s195.260, /us/cfr/t49/s195.418", refs := [⟨UsLaw.Cfr.T49.«s195.258», "", none⟩, ⟨UsLaw.Cfr.T49.«s195.260», "", none⟩, ⟨UsLaw.Cfr.T49.«s195.418», "", none⟩], quote := "Entirely replaced onshore hazardous liquid or" },
+        { kind := .definition, who := "Exposed underwater pipeline", what := "underwater pipe protruding above natural bottom in shallow waters", amt := "< 15 feet", scope := "/us/cfr/t49/pt195", quote := "Exposed underwater pipeline means an underwater" },
+        { kind := .definition, who := "Flammable product", what := "flammable liquid as defined by 49 CFR 173.120", scope := "/us/cfr/t49/pt195", refs := [⟨UsLaw.Cfr.T49.«s173.120», "", none⟩], quote := "Flammable product means “flammable liquid”" },
+        { kind := .definition, who := "Gathering line", what := "pipeline <= 219.1 mm transporting petroleum from production facility", amt := "<= 219.1 mm", scope := "/us/cfr/t49/pt195", quote := "Gathering line means a pipeline 219.1" },
+        { kind := .definition, who := "Gulf of America and its inlets", what := "waters from mean high water mark seaward to 15 feet depth", amt := "15 feet", scope := "/us/cfr/t49/pt195", quote := "Gulf of America and its inlets" },
+        { kind := .definition, who := "Hazard to navigation", what := "pipeline top less than 12 inches below underwater natural bottom", amt := "< 12 inches, < 15 feet", scope := "/us/cfr/t49/pt195", quote := "Hazard to navigation means, for the" },
+        { kind := .definition, who := "Hazardous liquid", what := "petroleum, petroleum products, anhydrous ammonia, and harmful non-petroleum fuel", scope := "/us/cfr/t49/pt195", quote := "Hazardous liquid means petroleum, petroleum products," },
+        { kind := .definition, who := "Highly volatile liquid or HVL", what := "hazardous liquid forming vapor cloud with specified vapor pressure", amt := "> 276 kPa, 37.8 °C", scope := "/us/cfr/t49/pt195", quote := "Highly volatile liquid or HVL means" },
+        { kind := .definition, who := "In-Line Inspection (ILI)", what := "inspection of pipeline interior using in-line inspection tool", scope := "/us/cfr/t49/pt195", quote := "In-Line Inspection (ILI) means the inspection" },
+        { kind := .definition, who := "In-Line Inspection Tool or Instrumented Internal Inspection Device", what := "device using non-destructive testing technique to inspect pipeline inside", scope := "/us/cfr/t49/pt195", quote := "In-Line Inspection Tool or Instrumented Internal" },
+        { kind := .definition, who := "In-plant piping system", what := "plant piping transferring liquid or CO2 excluding pressure control piping", scope := "/us/cfr/t49/pt195", refs := [⟨UsLaw.Cfr.T49.«s195.406», "b", some 8⟩], quote := "In-plant piping system means piping that" },
+        { kind := .definition, who := "Interstate pipeline", what := "pipeline used in transportation in interstate or foreign commerce", scope := "/us/cfr/t49/pt195", quote := "Interstate pipeline means a pipeline or" },
+        { kind := .definition, who := "Intrastate pipeline", what := "pipeline subject to this part that is not interstate pipeline", scope := "/us/cfr/t49/pt195", quote := "Intrastate pipeline means a pipeline or" },
+        { kind := .definition, who := "Line section", what := "continuous run of pipe between designated stations, tanks, or valves", scope := "/us/cfr/t49/pt195", quote := "Line section means a continuous run" },
+        { kind := .definition, who := "Low-stress pipeline", what := "hazardous liquid pipeline operated at 20 percent or less SMYS", amt := "<= 20 percent", scope := "/us/cfr/t49/pt195", quote := "Low-stress pipeline means a hazardous liquid" },
+        { kind := .definition, who := "Maximum operating pressure (MOP)", what := "maximum pressure at which pipeline may normally be operated", scope := "/us/cfr/t49/pt195", quote := "Maximum operating pressure (MOP) means the" },
+        { kind := .definition, who := "Nominal wall thickness", what := "wall thickness listed in pipe specifications", scope := "/us/cfr/t49/pt195", quote := "Nominal wall thickness means the wall" },
+        { kind := .definition, who := "Notification of potential rupture", what := "notification or observation of rupture indicia under 49 CFR 195.417", exc := ["gathering line"], scope := "/us/cfr/t49/pt195", refs := [⟨UsLaw.Cfr.T49.«s195.417», "", none⟩], quote := "Notification of potential rupture means the" },
+        { kind := .definition, who := "Offshore", what := "beyond ordinary low water mark directly contacting open seas", scope := "/us/cfr/t49/pt195", quote := "Offshore means beyond the line of" },
+        { kind := .definition, who := "Operator", what := "person who owns or operates pipeline facilities", scope := "/us/cfr/t49/pt195", quote := "Operator means a person who owns" },
+        { kind := .definition, who := "Outer Continental Shelf", what := "submerged lands seaward of navigable waters under US jurisdiction", scope := "/us/cfr/t49/pt195", refs := [⟨UsLaw.Usc.T43.«s1301», "", none⟩], quote := "Outer Continental Shelf means all submerged" },
+        { kind := .definition, who := "Person", what := "any individual or entity, including trustee, receiver, assignee, or representative", scope := "/us/cfr/t49/pt195", quote := "Person means any individual, firm, joint" },
+        { kind := .definition, who := "Petroleum", what := "crude oil, condensate, natural gasoline, natural gas liquids, and LPG", scope := "/us/cfr/t49/pt195", quote := "Petroleum means crude oil, condensate, natural" },
+        { kind := .definition, who := "Petroleum product", what := "flammable, toxic, or corrosive products obtained from distilling crude oil", scope := "/us/cfr/t49/pt195", quote := "Petroleum product means flammable, toxic, or" },
+        { kind := .definition, who := "Pipe or line pipe", what := "tube through which hazardous liquid or carbon dioxide flows", scope := "/us/cfr/t49/pt195", quote := "Pipe or line pipe means a" },
+        { kind := .definition, who := "Pipeline or pipeline system", what := "all parts of facility through which liquid or CO2 moves", scope := "/us/cfr/t49/pt195", quote := "Pipeline or pipeline system means all" },
+        { kind := .definition, who := "Pipeline facility", what := "new and existing pipe, rights-of-way, equipment, or building for transportation", scope := "/us/cfr/t49/pt195", quote := "Pipeline facility means new and existing" },
+        { kind := .definition, who := "Production facility", what := "piping or equipment used in extracting, recovering, stabilizing petroleum or CO2", scope := "/us/cfr/t49/pt195", quote := "Production facility means piping or equipment" },
+        { kind := .definition, who := "Rupture-mitigation valve (RMV)", what := "ASV or RCV used to minimize release volume and mitigate", exc := ["gathering line"], scope := "/us/cfr/t49/pt195", quote := "Rupture-mitigation valve (RMV) means an" },
+        { kind := .definition, who := "Rural area", what := "area outside limits of incorporated or unincorporated city, town, or development", scope := "/us/cfr/t49/pt195", quote := "Rural area means outside the limits" },
+        { kind := .definition, who := "Significant Stress Corrosion Cracking", what := "SCC cluster meeting specified crack depth and total interacting length", amt := "> 10%, >= 75%, 50%, 110% SMYS", scope := "/us/cfr/t49/pt195", quote := "Significant Stress Corrosion Cracking means a" },
+        { kind := .definition, who := "Specified minimum yield strength", what := "minimum yield strength prescribed by purchasing specification", scope := "/us/cfr/t49/pt195", quote := "Specified minimum yield strength means the" },
+        { kind := .definition, who := "Stress level", what := "level of tangential or hoop stress as percentage of SMYS", scope := "/us/cfr/t49/pt195", quote := "Stress level means the level of" },
+        { kind := .definition, who := "Supervisory Control and Data Acquisition (SCADA) system", what := "computer-based system collecting pipeline data and capable of sending commands", scope := "/us/cfr/t49/pt195", quote := "Supervisory Control and Data Acquisition (SCADA)" },
+        { kind := .definition, who := "Surge pressure", what := "pressure produced by change in velocity of moving stream", scope := "/us/cfr/t49/pt195", quote := "Surge pressure means pressure produced by" },
+        { kind := .definition, who := "Toxic product", what := "poisonous material as defined by 49 CFR 173.132", scope := "/us/cfr/t49/pt195", refs := [⟨UsLaw.Cfr.T49.«s173.132», "", none⟩], quote := "Toxic product means “poisonous material”" },
+        { kind := .definition, who := "Unusually Sensitive Area (USA)", what := "drinking water or ecological resource area identified under 49 CFR 195.6", scope := "/us/cfr/t49/pt195", refs := [⟨UsLaw.Cfr.T49.«s195.6», "", none⟩], quote := "Unusually Sensitive Area (USA) means a" },
+        { kind := .definition, who := "Welder", what := "person who performs manual or semi-automatic welding", scope := "/us/cfr/t49/pt195", quote := "Welder means a person who performs" },
+        { kind := .definition, who := "Welding operator", what := "person who operates machine or automatic welding equipment", scope := "/us/cfr/t49/pt195", quote := "Welding operator means a person who" }] }],
+    worded := [none] }
+
+noncomputable def c_s195_200 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s195.200»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s195.200», "", none⟩, rules := [{ kind := .purpose, who := "Department of Transportation", what := "subpart prescribes steel pipe pipeline construction requirements", exc := ["movement of pipe covered by 195.424"], refs := [⟨UsLaw.Cfr.T49.«s195.424», "", none⟩], quote := "This subpart prescribes minimum requirements for" }] }],
+    worded := [none] }
+
+noncomputable def c_s195_202 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s195.202»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s195.202», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "construct pipeline system per comprehensive written specifications or standards", quote := "Each pipeline system must be constructed" }] }],
+    worded := [none] }
+
+noncomputable def c_s195_204 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s195.204»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s195.204», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "provide inspection of pipe or pipeline installation per subpart", quote := "Inspection must be provided to ensure" },
+        { kind := .duty, who := "operator personnel", what := "be trained and qualified in phase inspected", quote := "Any operator personnel used to perform" },
+        { kind := .prohibition, who := "operator", what := "use personnel who performed construction task to inspect it", quote := "An operator must not use operator" },
+        { kind := .permission, who := "operator", what := "inspect construction tasks with personnel in other construction tasks", quote := "Nothing in this section prohibits the" }] }],
+    worded := [none] }
+
+noncomputable def c_s195_205 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s195.205»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s195.205», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "ensure returned aboveground breakout tanks withstand internal and external loads", quote := "Aboveground breakout tanks that have been" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.205», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.205», "b/1", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "repair, alter, and reconstruct atmospheric carbon/low-alloy tanks per API Std 653", when := "after October 2, 2000", refs := [⟨UsLaw.Cfr.T49.«s195.3», "", none⟩, ⟨UsLaw.Cfr.T49.«s195.205», "a", some 0⟩], quote := "repair, alteration; and reconstruction must be" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.205», "b/2", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "repair, alter, and reconstruct Spec 12F/Std 620 tanks per respective standards", when := "after October 2, 2000", refs := [⟨UsLaw.Cfr.T49.«s195.3», "", none⟩, ⟨UsLaw.Cfr.T49.«s195.205», "a", some 0⟩], quote := "repair, alteration, and reconstruction must be" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.205», "b/3", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "repair, alter, and reconstruct high-pressure API Std 2510 tanks per API Std 510", when := "after October 2, 2000", refs := [⟨UsLaw.Cfr.T49.«s195.3», "", none⟩, ⟨UsLaw.Cfr.T49.«s195.205», "a", some 0⟩], quote := "repairs, alterations, and reconstruction must be" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s195_206 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s195.206»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s195.206», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "install pipe or component unless visually inspected at site", exc := ["visually inspected at the site of installation"], quote := "No pipe or other component may" }] }],
+    worded := [none] }
+
+noncomputable def c_s195_207 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s195.207»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s195.207», "a", some 0⟩, rules := [{ kind := .prohibition, who := "operator", what := "use railroad-transported high-stress pipe unless transported per API RP 5L1", cond := ["operated at hoop stress >= 20% SMYS", "pipe OD/t ratio >= 70"], exc := ["transportation is performed in accordance with API RP 5L1"], refs := [⟨UsLaw.Cfr.T49.«s195.3», "", none⟩], quote := "an operator may not use pipe" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.207», "b", some 1⟩, rules := [{ kind := .prohibition, who := "operator", what := "use ship/barge-transported high-stress pipe unless transported per API RP 5LW", cond := ["operated at hoop stress >= 20% SMYS", "pipe OD/t ratio >= 70"], exc := ["transportation is performed in accordance with API RP 5LW"], refs := [⟨UsLaw.Cfr.T49.«s195.3», "", none⟩], quote := "an operator may not use pipe" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s195.207», "c", some 2⟩, rules := [{ kind := .prohibition, who := "operator", what := "use truck-transported high-stress pipe unless transported per API RP 5LT", cond := ["operated at hoop stress >= 20% SMYS", "pipe OD/t ratio >= 70"], exc := ["transportation is performed in accordance with API RP 5LT"], refs := [⟨UsLaw.Cfr.T49.«s195.3», "", none⟩], quote := "an operator may not use pipe" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def all : List Coverage := [c_s193_2051, c_s193_2057, c_s193_2059, c_s193_2067, c_s193_2101, c_s193_2119, c_s193_2155, c_s193_2161, c_s193_2167, c_s193_2173, c_s193_2181, c_s193_2187, c_s193_2301, c_s193_2303, c_s193_2304, c_s193_2321, c_s193_2401, c_s193_2441, c_s193_2445, c_s193_2501, c_s193_2503, c_s193_2505, c_s193_2507, c_s193_2509, c_s193_2511, c_s193_2513, c_s193_2515, c_s193_2517, c_s193_2519, c_s193_2521, c_s193_2601, c_s193_2603, c_s193_2605, c_s193_2607, c_s193_2609, c_s193_2611, c_s193_2613, c_s193_2615, c_s193_2617, c_s193_2619, c_s193_2621, c_s193_2623, c_s193_2625, c_s193_2627, c_s193_2629, c_s193_2631, c_s193_2633, c_s193_2635, c_s193_2637, c_s193_2639, c_s193_2701, c_s193_2703, c_s193_2705, c_s193_2707, c_s193_2709, c_s193_2711, c_s193_2713, c_s193_2715, c_s193_2717, c_s193_2719, c_s193_2801, c_s193_2901, c_s193_2903, c_s193_2905, c_s193_2907, c_s193_2909, c_s193_2911, c_s193_2913, c_s193_2915, c_s193_2917, c_s194_1, c_s194_101, c_s194_103, c_s194_105, c_s194_107, c_s194_109, c_s194_111, c_s194_113, c_s194_115, c_s194_117, c_s194_119, c_s194_121, c_s194_3, c_s194_5, c_s194_7, c_s195_0, c_s195_1, c_s195_10, c_s195_100, c_s195_101, c_s195_102, c_s195_104, c_s195_106, c_s195_108, c_s195_11, c_s195_110, c_s195_111, c_s195_112, c_s195_114, c_s195_116, c_s195_118, c_s195_12, c_s195_120, c_s195_122, c_s195_124, c_s195_126, c_s195_128, c_s195_13, c_s195_130, c_s195_132, c_s195_134, c_s195_15, c_s195_18, c_s195_2, c_s195_200, c_s195_202, c_s195_204, c_s195_205, c_s195_206, c_s195_207]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s192_455, c_s192_457, c_s192_459, c_s192_461, c_s192_463, c_s192_465, c_s192_467, c_s192_469, c_s192_471, c_s192_473, c_s192_475, c_s192_476, c_s192_477, c_s192_479, c_s192_481, c_s192_483, c_s192_485, c_s192_487, c_s192_489, c_s192_490, c_s192_491, c_s192_493, c_s192_501, c_s192_503, c_s192_505, c_s192_506, c_s192_507, c_s192_509, c_s192_51, c_s192_511, c_s192_513, c_s192_515, c_s192_517, c_s192_53, c_s192_55, c_s192_551, c_s192_553, c_s192_555, c_s192_557, c_s192_59, c_s192_601, c_s192_603, c_s192_605, c_s192_607].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s192_609, c_s192_610, c_s192_611, c_s192_612, c_s192_613, c_s192_614, c_s192_615, c_s192_616, c_s192_617, c_s192_619, c_s192_620, c_s192_621, c_s192_623, c_s192_624, c_s192_625, c_s192_627, c_s192_629, c_s192_63].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s192_631, c_s192_632, c_s192_634, c_s192_635, c_s192_636, c_s192_65, c_s192_67, c_s192_69, c_s192_701, c_s192_703, c_s192_705, c_s192_706, c_s192_707, c_s192_709, c_s192_710, c_s192_711, c_s192_712, c_s192_713, c_s192_714, c_s192_715, c_s192_717, c_s192_719, c_s192_720, c_s192_721, c_s192_723, c_s192_725, c_s192_727, c_s192_731, c_s192_735].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s192_736, c_s192_739, c_s192_740, c_s192_741, c_s192_743, c_s192_745, c_s192_747, c_s192_749, c_s192_750, c_s192_751, c_s192_753, c_s192_755, c_s192_756, c_s192_801, c_s192_803, c_s192_805, c_s192_807, c_s192_809, c_s192_901, c_s192_903, c_s192_905, c_s192_907, c_s192_909, c_s192_911, c_s192_913, c_s192_915, c_s192_917, c_s192_919, c_s192_921].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s193_2051, c_s193_2057, c_s193_2059, c_s193_2067, c_s193_2101, c_s193_2119, c_s193_2155, c_s193_2161, c_s193_2167, c_s193_2173, c_s193_2181, c_s193_2187, c_s193_2301, c_s193_2303, c_s193_2304, c_s193_2321, c_s193_2401, c_s193_2441, c_s193_2445, c_s193_2501, c_s193_2503, c_s193_2505, c_s193_2507, c_s193_2509, c_s193_2511, c_s193_2513, c_s193_2515, c_s193_2517, c_s193_2519, c_s193_2521, c_s193_2601, c_s193_2603, c_s193_2605, c_s193_2607, c_s193_2609, c_s193_2611, c_s193_2613, c_s193_2615, c_s193_2617, c_s193_2619, c_s193_2621, c_s193_2623, c_s193_2625, c_s193_2627, c_s193_2629, c_s193_2631, c_s193_2633, c_s193_2635, c_s193_2637, c_s193_2639, c_s193_2701, c_s193_2703, c_s193_2705, c_s193_2707, c_s193_2709, c_s193_2711, c_s193_2713, c_s193_2715, c_s193_2717, c_s193_2719, c_s193_2801, c_s193_2901, c_s193_2903, c_s193_2905, c_s193_2907, c_s193_2909, c_s193_2911, c_s193_2913, c_s193_2915, c_s193_2917, c_s194_1, c_s194_101, c_s194_103, c_s194_105].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s194_107, c_s194_109, c_s194_111, c_s194_113, c_s194_115, c_s194_117, c_s194_119, c_s194_121, c_s194_3, c_s194_5, c_s194_7, c_s195_0, c_s195_1, c_s195_10, c_s195_100, c_s195_101, c_s195_102, c_s195_104, c_s195_106, c_s195_108, c_s195_11, c_s195_110, c_s195_111, c_s195_112, c_s195_114, c_s195_116, c_s195_118, c_s195_12, c_s195_120, c_s195_122, c_s195_124, c_s195_126, c_s195_128, c_s195_13, c_s195_130, c_s195_132, c_s195_134, c_s195_15, c_s195_18, c_s195_2, c_s195_200, c_s195_202, c_s195_204, c_s195_205].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s195_206, c_s195_207].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T49.N73

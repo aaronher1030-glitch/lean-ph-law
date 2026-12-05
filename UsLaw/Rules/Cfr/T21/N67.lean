@@ -1,1603 +1,1367 @@
 import UsLaw.Kernel.Norm
 import UsLaw.Cfr.T21.S1
-import UsLaw.Cfr.T21.S10
-import UsLaw.Cfr.T21.S11
-import UsLaw.Cfr.T21.S14
-import UsLaw.Cfr.T21.S15
-import UsLaw.Cfr.T21.S26
+import UsLaw.Cfr.T21.S5
+import UsLaw.Cfr.T21.S6
+import UsLaw.Cfr.T21.S7
 import UsLaw.Cfr.T21.S8
 import UsLaw.Cfr.T21.S9
-import UsLaw.Usc.T21.S0
-import UsLaw.Usc.T26.S1
-import UsLaw.Usc.T42.S5
-import UsLaw.Usc.T7.S9
+import UsLaw.Cfr.T27.S0
+import UsLaw.Cfr.T27.S6
+import UsLaw.Usc.T5.S1
 
 namespace UsLaw.Rules.Cfr.T21.N67
 open UsLaw
 
-noncomputable def c_s203_12 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s203.12»,
+noncomputable def c_s184_1426 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1426»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s203.12», "", none⟩, rules := [{ kind := .right, who := "aggrieved party", what := "appeal adverse district office decision on CDER-regulated drugs to CDER", scope := "/us/cfr/t21/s203.11", quote := "An appeal from an adverse decision by the district office involving insulin-containing" },
-        { kind := .right, who := "aggrieved party", what := "appeal adverse district office decision on CBER-regulated products to CBER", scope := "/us/cfr/t21/s203.11", quote := "An appeal from an adverse decision by the district office involving human prescription biological products" }] }],
-    worded := [none] }
-
-noncomputable def c_s203_2 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s203.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s203.2», "", none⟩, rules := [{ kind := .purpose, who := "FDA", what := "implement PDMA and PDA and protect public against drug diversion", quote := "The purpose of this part is" }] }],
-    worded := [none] }
-
-noncomputable def c_s203_20 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s203.20»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s203.20», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.20», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "sell, purchase, trade, or offer drug purchased by hospital or health care entity", exc := ["exclusion in § 203.22 or return in § 203.23 applies"], refs := [⟨UsLaw.Cfr.T21.«s203.22», "", none⟩, ⟨UsLaw.Cfr.T21.«s203.23», "", none⟩], quote := "no person may sell, purchase, or" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.20», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "sell, purchase, trade, or offer drug donated or discounted to charitable organization", exc := ["exclusion in § 203.22 or return in § 203.23 applies"], refs := [⟨UsLaw.Cfr.T21.«s203.22», "", none⟩, ⟨UsLaw.Cfr.T21.«s203.23», "", none⟩], quote := "Donated or supplied at a reduced" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s203_22 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s203.22»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s203.22», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.22», "a", some 0⟩, rules := [{ kind := .exemption, who := "hospital or health care entity", what := "purchase of drug for own use via group purchasing organization", refs := [⟨UsLaw.Cfr.T21.«s203.20», "", none⟩], quote := "The purchase or other acquisition of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.22», "b", some 1⟩, rules := [{ kind := .exemption, who := "charitable organization", what := "transfer of drug to nonprofit affiliate", refs := [⟨UsLaw.Cfr.T21.«s203.20», "", none⟩], quote := "The sale, purchase, or trade of a drug or an offer to sell, purchase, or trade a drug by a charitable organization to a nonprofit affiliate" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.22», "c", some 2⟩, rules := [{ kind := .exemption, who := "hospital or health care entity", what := "transfer of drug among entities under common control", refs := [⟨UsLaw.Cfr.T21.«s203.20», "", none⟩], quote := "The sale, purchase, or trade of a drug or an offer to sell, purchase, or trade a drug among hospitals or other health care entities" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.22», "d", some 3⟩, rules := [{ kind := .exemption, who := "person", what := "transfer of drug for emergency medical reasons", refs := [⟨UsLaw.Cfr.T21.«s203.20», "", none⟩], quote := "The sale, purchase, or trade of a drug or an offer to sell, purchase, or trade a drug for emergency medical reasons." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.22», "e", some 4⟩, rules := [{ kind := .exemption, who := "person", what := "transfer or dispensing of drug under valid prescription", refs := [⟨UsLaw.Cfr.T21.«s203.20», "", none⟩], quote := "The sale, purchase, or trade of a drug, an offer to sell, purchase, or trade a drug, or the dispensing of a drug under a valid prescription." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.22», "f", some 5⟩, rules := [{ kind := .exemption, who := "governmental hospital or health care entity", what := "transfer of drug to another governmental hospital or health care entity", refs := [⟨UsLaw.Cfr.T21.«s203.20», "", none⟩], quote := "The sale, purchase, or trade of a drug or the offer to sell, purchase, or trade a drug by hospitals" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.22», "g", some 6⟩, rules := [{ kind := .exemption, who := "person", what := "transfer of blood or blood components intended for transfusion", refs := [⟨UsLaw.Cfr.T21.«s203.20», "", none⟩], quote := "The sale, purchase, or trade of, or the offer to sell, purchase, or trade blood or blood components" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.22», "h", some 7⟩, rules := [{ kind := .exemption, who := "registered blood establishment", what := "transfer bleeding disorder drug, blood collection container, or blood derivative", refs := [⟨UsLaw.Cfr.T21.«s203.20», "", none⟩, ⟨UsLaw.Cfr.T21.«s203.22», "h/1", some 8⟩, ⟨UsLaw.Cfr.T21.«s203.22», "h/2", some 9⟩, ⟨UsLaw.Cfr.T21.«s203.22», "h/3", some 10⟩], quote := "The sale, purchase, or trade of, or the offer to sell, purchase, or trade, by a registered blood establishment" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.22», "h/1", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.22», "h/2", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.22», "h/3", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.22», "h/3/i", some 11⟩, rules := [{ kind := .duty, who := "comprehensive hemophilia center", what := "comply with wholesale distributor or retail pharmacy requirements", refs := [⟨UsLaw.Cfr.T21.«s203.20», "", none⟩, ⟨UsLaw.Usc.T42.«s701», "a/2", some 6⟩], quote := "Comprehensive hemophilia diagnostic treatment centers relying" },
-        { kind := .exemption, who := "comprehensive hemophilia center", what := "transfer bleeding disorder drug or blood derivative", refs := [⟨UsLaw.Cfr.T21.«s203.20», "", none⟩, ⟨UsLaw.Usc.T42.«s701», "a/2", some 6⟩], quote := "The sale, purchase, or trade of, or the offer to sell, purchase, or trade, by a comprehensive hemophilia diagnostic treatment center" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s203_23 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s203.23»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s203.23», "", none⟩, rules := [{ kind := .exemption, who := "hospital, health care entity, or charitable institution", what := "return prescription drug to manufacturer or distributor", cond := ["documented by credit memo", "proper storage maintained"], refs := [⟨UsLaw.Cfr.T21.«s203.20», "", none⟩, ⟨UsLaw.Cfr.T21.«s203.23», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s203.23», "b", some 6⟩, ⟨UsLaw.Cfr.T21.«s203.23», "c", some 7⟩], quote := "The return of a prescription drug" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.23», "a", some 0⟩, rules := [{ kind := .duty, who := "hospital, health care entity, or charitable institution", what := "document drug return with credit memo containing required details", refs := [⟨UsLaw.Cfr.T21.«s203.23», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s203.23», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s203.23», "a/3", some 3⟩, ⟨UsLaw.Cfr.T21.«s203.23», "a/4", some 4⟩, ⟨UsLaw.Cfr.T21.«s203.23», "a/5", some 5⟩], quote := "documents the return by filling out" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.23», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.23», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.23», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.23», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.23», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.23», "b", some 6⟩, rules := [{ kind := .duty, who := "hospital, health care entity, or charitable institution", what := "forward copy of credit memo to manufacturer and retain copy", quote := "forwards a copy of each credit" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.23», "c", some 7⟩, rules := [{ kind := .duty, who := "returning entity", what := "keep returned drugs under proper storage conditions and provide written documentation", quote := "Any drugs returned to a manufacturer" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s203_3 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s203.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s203.3», "a", some 0⟩, rules := [{ kind := .definition, who := "The act", what := "means the Federal Food, Drug, and Cosmetic Act", refs := [⟨UsLaw.Usc.T21.«s301», "", none⟩], quote := "The act means the Federal Food," }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.3», "b", some 1⟩, rules := [{ kind := .definition, who := "Authorized distributor of record", what := "means distributor with ongoing relationship to distribute manufacturer's products", quote := "Authorized distributor of record means a" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.3», "c", some 2⟩, rules := [{ kind := .definition, who := "Blood", what := "means whole blood from single donor for transfusion or manufacturing", quote := "Blood means whole blood collected from" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.3», "d", some 3⟩, rules := [{ kind := .definition, who := "Blood component", what := "means part of single-donor blood separated by physical or mechanical means", quote := "Blood component means that part of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.3», "e", some 4⟩, rules := [{ kind := .definition, who := "Bulk drug substance", what := "means drug substance becoming active ingredient or finished dosage form", quote := "Bulk drug substance means any substance" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.3», "f", some 5⟩, rules := [{ kind := .definition, who := "Charitable institution or charitable organization", what := "means nonprofit hospital, healthcare entity, or organization exempt under section 501(c)(3)", refs := [⟨UsLaw.Usc.T26.«s501», "c/3", some 9⟩], quote := "Charitable institution or charitable organization means" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.3», "g", some 6⟩, rules := [{ kind := .definition, who := "Common control", what := "means power to direct management and policies of person or organization", quote := "Common control means the power to" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.3», "h", some 7⟩, rules := [{ kind := .definition, who := "Distribute", what := "means to sell, offer to sell, deliver, or offer to deliver", exc := ["delivered by common carrier", "drug sample provided to patient"], refs := [⟨UsLaw.Cfr.T21.«s203.3», "h/1", some 8⟩, ⟨UsLaw.Cfr.T21.«s203.3», "h/2", some 9⟩], quote := "Distribute means to sell, offer to" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.3», "h/1", some 8⟩, rules := [{ kind := .exemption, who := "common carrier", what := "delivering or offering to deliver drug in usual course is not distribution", quote := "Delivering or offering to deliver a" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.3», "h/2", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.3», "h/2/i", some 10⟩, rules := [{ kind := .exemption, who := "licensed practitioner", what := "providing drug sample to patient is not distribution", quote := "Providing of a drug sample to" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.3», "h/2/ii", some 11⟩, rules := [{ kind := .exemption, who := "health care professional", what := "providing drug sample to patient under practitioner supervision is not distribution", quote := "A health care professional acting at" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.3», "h/2/iii", some 12⟩, rules := [{ kind := .exemption, who := "hospital pharmacy", what := "providing drug sample to patient under practitioner direction is not distribution", quote := "The pharmacy of a hospital or" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.3», "i", some 13⟩, rules := [{ kind := .definition, who := "Drug sample", what := "means prescription drug unit not intended for sale, promoting drug sales", quote := "Drug sample means a unit of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.3», "j", some 14⟩, rules := [{ kind := .definition, who := "Drug coupon means", what := "form redeemable at no cost or reduced cost for prescription drug", refs := [⟨UsLaw.Usc.T21.«s353», "b", some 1⟩], quote := "Drug coupon means a form that" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.3», "k", some 15⟩, rules := [{ kind := .definition, who := "Electronic record", what := "means information representation in digital form created or maintained by computer system", quote := "Electronic record means any combination of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.3», "l", some 16⟩, rules := [{ kind := .definition, who := "Electronic signature", what := "means computer data compilation of symbols executed as legally binding signature equivalent", quote := "Electronic signature means any computer data" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.3», "m", some 17⟩, rules := [{ kind := .definition, who := "Emergency medical reasons", what := "includes temporary shortage transfers, emergency service sales, minimal nursing home supplies", quote := "Emergency medical reasons include, but are" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.3», "n", some 18⟩, rules := [{ kind := .definition, who := "FDA", what := "means U.S. Food and Drug Administration", quote := "FDA means the U.S. Food" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.3», "o", some 19⟩, rules := [{ kind := .definition, who := "Group purchasing organization", what := "means entity purchasing prescription drugs exclusively for member hospitals and entities", quote := "Group purchasing organization means any entity" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.3», "p", some 20⟩, rules := [{ kind := .definition, who := "Handwritten signature", what := "means scripted name or legal mark executed to authenticate writing permanently", quote := "Handwritten signature means the scripted name" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.3», "q", some 21⟩, rules := [{ kind := .definition, who := "Health care entity", what := "means person providing medical, surgical, dental treatment or rehabilitative care", exc := ["retail pharmacy", "wholesale distributor"], refs := [⟨UsLaw.Cfr.T21.«s203.22», "h", some 7⟩], quote := "Health care entity means any person" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.3», "r", some 22⟩, rules := [{ kind := .definition, who := "Licensed practitioner", what := "means person licensed or authorized by State law to prescribe drugs", quote := "Licensed practitioner means any person licensed" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.3», "s", some 23⟩, rules := [{ kind := .definition, who := "Manufacturer", what := "means person who is manufacturer under 21 CFR 201.1", refs := [⟨UsLaw.Cfr.T21.«s201.1», "", none⟩], quote := "Manufacturer means any person who is" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.3», "t", some 24⟩, rules := [{ kind := .definition, who := "Nonprofit affiliate", what := "means not-for-profit organization associated with or subsidiary of charitable organization", refs := [⟨UsLaw.Usc.T26.«s501», "c/3", some 9⟩], quote := "Nonprofit affiliate means any not-for-profit organization" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.3», "u", some 25⟩, rules := [{ kind := .definition, who := "Ongoing relationship", what := "means association under written agreement authorizing distribution of manufacturer's products", quote := "Ongoing relationship means an association that" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.3», "v", some 26⟩, rules := [{ kind := .definition, who := "PDA", what := "means the Prescription Drug Amendments of 1992", quote := "PDA means the Prescription Drug Amendments" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.3», "w", some 27⟩, rules := [{ kind := .definition, who := "PDMA", what := "means the Prescription Drug Marketing Act of 1987", quote := "PDMA means the Prescription Drug Marketing" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.3», "x", some 28⟩, rules := [{ kind := .definition, who := "Person", what := "includes individual, partnership, corporation, or association", quote := "Person includes any individual, partnership, corporation," }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.3», "y", some 29⟩, rules := [{ kind := .definition, who := "Prescription drug", what := "means drug required by Federal law to be dispensed by prescription", exc := ["blood or blood components for transfusion", "medical devices"], refs := [⟨UsLaw.Usc.T21.«s353», "b", some 1⟩], quote := "Prescription drug means any drug (including" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.3», "z", some 30⟩, rules := [{ kind := .definition, who := "Representative", what := "means employee or agent of manufacturer or distributor promoting drug sales", quote := "Representative means an employee or agent" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.3», "aa", some 31⟩, rules := [{ kind := .definition, who := "Sample unit", what := "means single package of prescription drug sample for patient use unbroken", quote := "Sample unit means a packet, card," }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.3», "bb", some 32⟩, rules := [{ kind := .definition, who := "Unauthorized distributor", what := "means distributor without ongoing relationship with manufacturer to distribute products", quote := "Unauthorized distributor means a distributor who" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.3», "cc", some 33⟩, rules := [{ kind := .definition, who := "Wholesale distribution", what := "means distribution of prescription drugs to persons other than consumers", refs := [⟨UsLaw.Cfr.T21.«s203.3», "cc/1", some 34⟩, ⟨UsLaw.Cfr.T21.«s203.3», "cc/2", some 35⟩, ⟨UsLaw.Cfr.T21.«s203.3», "cc/3", some 36⟩, ⟨UsLaw.Cfr.T21.«s203.3», "cc/4", some 37⟩, ⟨UsLaw.Cfr.T21.«s203.3», "cc/5", some 38⟩, ⟨UsLaw.Cfr.T21.«s203.3», "cc/6", some 39⟩, ⟨UsLaw.Cfr.T21.«s203.3», "cc/7", some 40⟩, ⟨UsLaw.Cfr.T21.«s203.3», "cc/8", some 41⟩, ⟨UsLaw.Cfr.T21.«s203.3», "cc/9", some 42⟩, ⟨UsLaw.Cfr.T21.«s203.3», "cc/10", some 43⟩], quote := "Wholesale distribution means distribution of prescription" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.3», "cc/1", some 34⟩, rules := [{ kind := .exemption, who := "person", what := "intracompany sales are not wholesale distribution", quote := "Intracompany sales;" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.3», "cc/2", some 35⟩, rules := [{ kind := .exemption, who := "health care entity", what := "purchasing drug for own use via group purchasing organization is not wholesale", quote := "The purchase or other acquisition by" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.3», "cc/3", some 36⟩, rules := [{ kind := .exemption, who := "charitable organization", what := "transfer of drug to nonprofit affiliate is not wholesale distribution", quote := "The sale, purchase, or trade of a drug or an offer to sell, purchase, or trade a drug by a charitable organization" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.3», "cc/4", some 37⟩, rules := [{ kind := .exemption, who := "health care entities", what := "transfer of drug among entities under common control is not wholesale", quote := "The sale, purchase, or trade of a drug or an offer to sell, purchase, or trade a drug among hospitals" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.3», "cc/5", some 38⟩, rules := [{ kind := .exemption, who := "person", what := "transfer of drug for emergency medical reasons is not wholesale distribution", quote := "The sale, purchase, or trade of a drug or an offer to sell, purchase, or trade a drug for emergency medical reasons" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.3», "cc/6", some 39⟩, rules := [{ kind := .exemption, who := "person", what := "transfer or dispensing under valid prescription is not wholesale distribution", refs := [⟨UsLaw.Usc.T21.«s353», "b", some 1⟩], quote := "The sale, purchase, or trade of a drug, an offer to sell, purchase, or trade a drug, or the dispensing of a drug under a prescription" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.3», "cc/7", some 40⟩, rules := [{ kind := .exemption, who := "representative", what := "distribution of drug samples by representatives is not wholesale distribution", quote := "The distribution of drug samples by" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.3», "cc/8", some 41⟩, rules := [{ kind := .exemption, who := "person", what := "transfer of blood or blood components for transfusion is not wholesale", quote := "The sale, purchase, or trade of blood or blood components" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.3», "cc/9", some 42⟩, rules := [{ kind := .exemption, who := "health care entity", what := "drug returns under § 203.23 are not wholesale distribution", refs := [⟨UsLaw.Cfr.T21.«s203.23», "", none⟩], quote := "Drug returns, when conducted by a" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.3», "cc/10", some 43⟩, rules := [{ kind := .exemption, who := "retail pharmacy", what := "sale of minimal drug quantities to practitioners is not wholesale distribution", quote := "The sale of minimal quantities of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.3», "dd", some 44⟩, rules := [{ kind := .definition, who := "Wholesale distributor", what := "means person engaged in wholesale distribution of prescription drugs", quote := "Wholesale distributor means any person engaged" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44] }
-
-noncomputable def c_s203_30 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s203.30»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s203.30», "a", some 0⟩, rules := [{ kind := .permission, who := "manufacturer or authorized distributor of record", what := "distribute drug sample by mail or common carrier to practitioner or pharmacy", cond := ["written request submitted", "practitioner license verified", "receipt returned"], refs := [⟨UsLaw.Cfr.T21.«s203.30», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s203.30», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s203.30», "a/3", some 3⟩, ⟨UsLaw.Cfr.T21.«s203.30», "a/4", some 4⟩], quote := "A manufacturer or authorized distributor of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.30», "a/1", some 1⟩, rules := [{ kind := .duty, who := "licensed practitioner", what := "submit written request before sample delivery", refs := [⟨UsLaw.Cfr.T21.«s203.30», "b/1", some 6⟩, ⟨UsLaw.Cfr.T21.«s203.30», "b/2", some 13⟩], quote := "executes and submits a written request" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.30», "a/2", some 2⟩, rules := [{ kind := .duty, who := "manufacturer or authorized distributor of record", what := "verify requesting practitioner is licensed to prescribe drug", quote := "verifies with the appropriate State authority" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.30», "a/3", some 3⟩, rules := [{ kind := .duty, who := "recipient", what := "execute written receipt upon delivery of drug sample", refs := [⟨UsLaw.Cfr.T21.«s203.30», "c", some 14⟩], quote := "recipient executes a written receipt, as" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.30», "a/4", some 4⟩, rules := [{ kind := .duty, who := "recipient", what := "return receipt to manufacturer or distributor", quote := "receipt is returned to the manufacturer" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.30», "b/1", some 6⟩, rules := [{ kind := .duty, who := "licensed practitioner", what := "include practitioner details, drug, strength, quantity, distributor, date in request", refs := [⟨UsLaw.Cfr.T21.«s203.30», "b/1/i", some 7⟩, ⟨UsLaw.Cfr.T21.«s203.30», "b/1/ii", some 8⟩, ⟨UsLaw.Cfr.T21.«s203.30», "b/1/iii", some 9⟩, ⟨UsLaw.Cfr.T21.«s203.30», "b/1/iv", some 10⟩, ⟨UsLaw.Cfr.T21.«s203.30», "b/1/v", some 11⟩, ⟨UsLaw.Cfr.T21.«s203.30», "b/1/vi", some 12⟩], quote := "written request for a drug sample" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.30», "b/1/i", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.30», "b/1/ii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.30», "b/1/iii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.30», "b/1/iv", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.30», "b/1/v", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.30», "b/1/vi", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.30», "b/2", some 13⟩, rules := [{ kind := .duty, who := "licensed practitioner", what := "include hospital or entity pharmacy name and address in sample request", refs := [⟨UsLaw.Cfr.T21.«s203.30», "b/1", some 6⟩], quote := "addition to all of the information" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.30», "c", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.30», "c/1", some 15⟩, rules := [{ kind := .duty, who := "practitioner or designee", what := "acknowledge sample delivery on form with drug details, quantity, and date", quote := "receipt is required to contain the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.30», "c/2", some 16⟩, rules := [{ kind := .duty, who := "sample recipient", what := "acknowledge hospital delivery on form with practitioner, pharmacy, and drug details", quote := "receipt is required to contain the name and address of the requesting" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s203_31 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s203.31»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s203.31», "a", some 0⟩, rules := [{ kind := .permission, who := "manufacturer or authorized distributor of record", what := "distribute drug sample by representative or detailer", cond := ["a/1", "a/2", "a/3", "a/4", "a/5"], refs := [⟨UsLaw.Cfr.T21.«s203.31», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s203.31», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s203.31», "a/3", some 3⟩, ⟨UsLaw.Cfr.T21.«s203.31», "a/4", some 4⟩, ⟨UsLaw.Cfr.T21.«s203.31», "a/5", some 5⟩], quote := "A manufacturer or authorized distributor of record may distribute" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.31», "a/1", some 1⟩, rules := [{ kind := .duty, who := "manufacturer or authorized distributor of record", what := "receive written request signed by licensed practitioner", when := "before delivery of sample", quote := "receives from the licensed practitioner a written request signed" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.31», "a/2", some 2⟩, rules := [{ kind := .duty, who := "manufacturer or authorized distributor of record", what := "verify requesting practitioner is licensed to prescribe product", quote := "verifies with the appropriate State authority that the practitioner" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.31», "a/3", some 3⟩, rules := [{ kind := .duty, who := "recipient", what := "sign receipt upon delivery of drug sample", refs := [⟨UsLaw.Cfr.T21.«s203.31», "c", some 15⟩], quote := "A receipt is signed by the recipient" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.31», "a/4", some 4⟩, rules := [{ kind := .duty, who := "manufacturer or authorized distributor of record", what := "have receipt returned to manufacturer or distributor", quote := "The receipt is returned to the manufacturer or distributor" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.31», "a/5", some 5⟩, rules := [{ kind := .duty, who := "manufacturer or authorized distributor of record", what := "meet requirements of paragraphs d through e", refs := [⟨UsLaw.Cfr.T21.«s203.31», "d", some 18⟩, ⟨UsLaw.Cfr.T21.«s203.31», "e", some 28⟩], quote := "The requirements of paragraphs (d) through (e) of this section" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.31», "b/1", some 7⟩, rules := [{ kind := .duty, who := "licensed practitioner", what := "submit written request containing specified delivery information", refs := [⟨UsLaw.Cfr.T21.«s203.31», "b/1/i", some 8⟩, ⟨UsLaw.Cfr.T21.«s203.31», "b/1/ii", some 9⟩, ⟨UsLaw.Cfr.T21.«s203.31», "b/1/iii", some 10⟩, ⟨UsLaw.Cfr.T21.«s203.31», "b/1/iv", some 11⟩, ⟨UsLaw.Cfr.T21.«s203.31», "b/1/v", some 12⟩, ⟨UsLaw.Cfr.T21.«s203.31», "b/1/vi", some 13⟩], quote := "A written request for delivery of a drug sample" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.31», "b/1/i", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.31», "b/1/ii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.31», "b/1/iii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.31», "b/1/iv", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.31», "b/1/v", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.31», "b/1/vi", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.31», "b/2", some 14⟩, rules := [{ kind := .duty, who := "licensed practitioner", what := "include hospital or entity pharmacy name and address in request", refs := [⟨UsLaw.Cfr.T21.«s203.31», "b/1", some 7⟩], quote := "A written request for delivery of a drug sample by a representative to the pharmacy" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.31», "c", some 15⟩, rules := [{ kind := .duty, who := "recipient", what := "complete receipt on form designated by manufacturer or distributor", refs := [⟨UsLaw.Cfr.T21.«s203.31», "c/1", some 16⟩, ⟨UsLaw.Cfr.T21.«s203.31», "c/2", some 17⟩], quote := "The receipt is to be on a form designated" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.31», "c/1", some 16⟩, rules := [{ kind := .duty, who := "licensed practitioner or practitioner designee", what := "sign receipt containing sample and delivery details", cond := ["sample received at practitioner address"], quote := "If the drug sample is received at the address" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.31», "c/2", some 17⟩, rules := [{ kind := .duty, who := "recipient pharmacy representative", what := "sign receipt containing practitioner, pharmacy, and sample details", cond := ["sample received by hospital or entity pharmacy"], quote := "If the drug sample is received by the pharmacy" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.31», "d", some 18⟩, rules := [{ kind := .duty, who := "drug manufacturer or authorized distributor of record", what := "conduct annual physical inventory and reconcile with prior inventory", when := "at least annually", refs := [⟨UsLaw.Cfr.T21.«s203.31», "d/1", some 19⟩, ⟨UsLaw.Cfr.T21.«s203.31», "d/2", some 20⟩], quote := "Each drug manufacturer or authorized distributor of record that distributes" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.31», "d/1", some 19⟩, rules := [{ kind := .duty, who := "drug manufacturer or authorized distributor of record", what := "record representative sample stock name, dosage, units", refs := [⟨UsLaw.Cfr.T21.«s203.31», "d", some 18⟩], quote := "The inventory record is required to identify all drug samples" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.31», "d/2", some 20⟩, rules := [{ kind := .duty, who := "drug manufacturer or authorized distributor of record", what := "include specified prior inventory and activity in reconciliation report", refs := [⟨UsLaw.Cfr.T21.«s203.31», "d/2/i", some 21⟩, ⟨UsLaw.Cfr.T21.«s203.31», "d/2/ii", some 22⟩, ⟨UsLaw.Cfr.T21.«s203.31», "d/2/iii", some 23⟩, ⟨UsLaw.Cfr.T21.«s203.31», "d/2/iv", some 24⟩, ⟨UsLaw.Cfr.T21.«s203.31», "d/2/v", some 25⟩], quote := "The reconciliation report is required to include" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.31», "d/2/i", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.31», "d/2/ii", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.31», "d/2/iii", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.31», "d/2/iv", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.31», "d/2/v", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.31», "d/3", some 26⟩, rules := [{ kind := .duty, who := "drug manufacturer or authorized distributor of record", what := "take internal control measures against error and fraud", quote := "Each drug manufacturer or authorized distributor of record shall take" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.31», "d/4", some 27⟩, rules := [{ kind := .duty, who := "drug manufacturer or authorized distributor of record", what := "evaluate apparent discrepancies and fully investigate unjustified losses", quote := "A manufacturer or authorized distributor of record shall carefully evaluate" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.31», "e", some 28⟩, rules := [{ kind := .duty, who := "drug manufacturer or authorized distributor of record", what := "maintain list of sample distributing representatives and storage sites", quote := "Each drug manufacturer or authorized distributor of record who distributes drug samples by means of representatives shall maintain" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28] }
-
-noncomputable def c_s203_32 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s203.32»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s203.32», "a", some 0⟩, rules := [{ kind := .duty, who := "manufacturers, distributors of record, and representatives", what := "store and handle drug samples maintaining stability and integrity", quote := "Manufacturers, authorized distributors of record, and their representatives shall store" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.32», "b", some 1⟩, rules := [{ kind := .effect, who := "manufacturers, distributors of record, and representatives", what := "comply generally by following compendial and labeling requirements", refs := [⟨UsLaw.Cfr.T21.«s203.32», "a", some 0⟩], quote := "Manufacturers, authorized distributors of record, and their representatives can generally comply" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s203_33 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s203.33»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s203.33», "", none⟩, rules := [{ kind := .permission, who := "person", what := "deliver sample request or receipt form by specified transmission methods", cond := ["method meets security requirements"], refs := [⟨UsLaw.Cfr.T21.«s203.60», "c", some 7⟩], quote := "A sample request or receipt form may be delivered" }] }],
-    worded := [none] }
-
-noncomputable def c_s203_34 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s203.34»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s203.34», "", none⟩, rules := [{ kind := .duty, who := "manufacturer or authorized distributor of record", what := "establish, maintain, and adhere to written policies and procedures", refs := [⟨UsLaw.Cfr.T21.«s203.34», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s203.34», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s203.34», "c", some 6⟩, ⟨UsLaw.Cfr.T21.«s203.34», "d", some 7⟩], quote := "Each manufacturer or authorized distributor of record that distributes drug samples shall establish" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.34», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.34», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.34», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.34», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.34», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.34», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.34», "c", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.34», "d", some 7⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s203_35 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s203.35»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s203.35», "", none⟩, rules := [{ kind := .prohibition, who := "manufacturers or authorized distributors of record", what := "distribute drug samples on open-ended or standing requests", quote := "Manufacturers or authorized distributors of record shall not distribute drug samples" }] }],
-    worded := [none] }
-
-noncomputable def c_s203_36 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s203.36»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s203.36», "a", some 0⟩, rules := [{ kind := .duty, who := "manufacturer or authorized distributor of record", what := "create and maintain all required requests, receipts, forms, reports, records", quote := "remains responsible for creating and maintaining all requests, receipts, forms" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.36», "b", some 1⟩, rules := [{ kind := .duty, who := "manufacturer or authorized distributor of record", what := "produce requested documents within 2 business days of request", when := "within 2 business days of request", quote := "shall produce requested forms, reports, records, or other required documents within 2 business days" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s203_37 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s203.37»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s203.37», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.37», "a/1", some 1⟩, rules := [{ kind := .duty, who := "manufacturer or authorized distributor of record", what := "notify FDA within 5 working days of suspected falsification", when := "within 5 working days", quote := "Notify FDA, by telephone or in writing, within 5 working days" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.37», "a/2", some 2⟩, rules := [{ kind := .duty, who := "manufacturer or authorized distributor of record", what := "immediately initiate investigation into suspected falsification", quote := "Immediately initiate an investigation" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.37», "a/3", some 3⟩, rules := [{ kind := .duty, who := "manufacturer or authorized distributor of record", what := "provide FDA complete written investigation report within 30 days", when := "not later than 30 days after initial notification", refs := [⟨UsLaw.Cfr.T21.«s203.37», "a/1", some 1⟩], quote := "Provide FDA with a complete written report" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.37», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.37», "b/1", some 5⟩, rules := [{ kind := .duty, who := "manufacturer, distributor of record, or charitable institution", what := "notify FDA within 5 working days of significant loss", when := "within 5 working days of becoming aware", quote := "Notify FDA, by telephone or in writing, within 5 working days" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.37», "b/2", some 6⟩, rules := [{ kind := .duty, who := "manufacturer, distributor of record, or charitable institution", what := "immediately initiate investigation into significant loss or theft", quote := "Immediately initiate an investigation into the significant loss" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.37», "b/3", some 7⟩, rules := [{ kind := .duty, who := "manufacturer, distributor of record, or charitable institution", what := "provide FDA complete written investigation report within 30 days", when := "not later than 30 days after initial notification", refs := [⟨UsLaw.Cfr.T21.«s203.37», "b/1", some 5⟩], quote := "Provide FDA with a complete written report" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.37», "c/1", some 9⟩, rules := [{ kind := .duty, who := "manufacturer or authorized distributor of record", what := "notify FDA within 30 days of representative conviction", when := "within 30 days of becoming aware", quote := "shall notify FDA, by telephone or in writing, within 30 days" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.37», "c/2", some 10⟩, rules := [{ kind := .duty, who := "manufacturer or authorized distributor of record", what := "provide FDA complete written conviction report within 30 days", when := "not later than 30 days after initial notification", refs := [⟨UsLaw.Cfr.T21.«s203.37», "c/1", some 9⟩], quote := "provide FDA with a complete written report not later than 30 days" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.37», "d", some 11⟩, rules := [{ kind := .duty, who := "manufacturer or authorized distributor of record", what := "inform FDA in writing of designated individual within 30 days", when := "within 30 days of selecting individual", quote := "inform FDA in writing within 30 days of selecting" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.37», "e", some 12⟩, rules := [{ kind := .procedure, who := "manufacturer, distributor of record, or charitable institution", what := "submit notifications and reports to designated CDER or CBER addresses", quote := "Notifications and reports concerning human prescription drugs" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s203_38 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s203.38»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s203.38», "a", some 0⟩, rules := [{ kind := .duty, who := "manufacturer or authorized distributor of record", what := "include tracking lot or control number on sample label", quote := "include on the label of the sample unit" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.38», "b", some 1⟩, rules := [{ kind := .duty, who := "manufacturer or authorized distributor of record", what := "maintain distribution records containing lot or control numbers", quote := "maintain for all samples distributed records of drug sample distribution" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.38», "c", some 2⟩, rules := [{ kind := .duty, who := "manufacturer or authorized distributor of record", what := "label sample unit clearly denoting drug sample status", refs := [⟨UsLaw.Cfr.T21.«s203.38», "c/1", some 3⟩, ⟨UsLaw.Cfr.T21.«s203.38», "c/2", some 4⟩, ⟨UsLaw.Cfr.T21.«s203.38», "c/3", some 5⟩], quote := "Each sample unit shall bear a label that clearly denotes" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.38», "c/1", some 3⟩, rules := [{ kind := .effect, who := "drug", what := "deemed drug sample if labeled as drug sample", quote := "deemed to be a drug sample within the meaning of the act" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.38», "c/2", some 4⟩, rules := [{ kind := .effect, who := "dosage unit", what := "deemed drug sample if dosage unit bears sample imprint", quote := "deemed to be a drug sample within the meaning of the act" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.38», "c/3", some 5⟩, rules := [{ kind := .effect, who := "article", what := "is drug sample despite failure to bear required label", refs := [⟨UsLaw.Cfr.T21.«s203.3», "i", some 13⟩, ⟨UsLaw.Cfr.T21.«s203.38», "c/1", some 3⟩, ⟨UsLaw.Cfr.T21.«s203.38», "c/2", some 4⟩], quote := "is a drug sample" }] }],
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1426», "a", some 0⟩, rules := [{ kind := .definition, who := "Magnesium chloride", what := "deliquescent crystalline material occurring as bischofite", quote := "Magnesium chloride (MgC12·6H2O, CAS Reg. No." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1426», "b", some 1⟩, rules := [{ kind := .duty, who := "magnesium chloride", what := "meet Food Chemicals Codex specifications", quote := "The ingredient meets the specifications of the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1426», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1426», "c/1", some 3⟩, rules := [{ kind := .permission, who := "anyone", what := "use magnesium chloride under specified functional categories", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/12", some 75⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/20", some 83⟩], quote := "The ingredient is used as a flavoring" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1426», "c/2", some 4⟩, rules := [{ kind := .permission, who := "anyone", what := "use magnesium chloride in foods or infant formula", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "The ingredient is used in foods at" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1426», "d", some 5⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "deemed non-existent or waived", quote := "Prior sanctions for this ingredient different from" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s203_39 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s203.39»,
+noncomputable def c_s184_1428 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1428»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s203.39», "", none⟩, rules := [{ kind := .permission, who := "charitable institution", what := "receive donated drug sample or donate drug sample to charity", cond := ["a", "b", "c", "d", "e", "f", "g", "h", "h/i"], refs := [⟨UsLaw.Cfr.T21.«s203.39», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s203.39», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s203.39», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s203.39», "d", some 8⟩, ⟨UsLaw.Cfr.T21.«s203.39», "e", some 9⟩, ⟨UsLaw.Cfr.T21.«s203.39», "f", some 13⟩, ⟨UsLaw.Cfr.T21.«s203.39», "g", some 14⟩, ⟨UsLaw.Cfr.T21.«s203.39», "h", some 15⟩, ⟨UsLaw.Cfr.T21.«s203.39», "h/i", some 16⟩], quote := "A charitable institution may receive a drug sample donated" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.39», "a", some 0⟩, rules := [{ kind := .duty, who := "recipient charitable institution", what := "receive donated sample in original unopened packaging with intact labeling", quote := "received by a charitable institution in its original, unopened packaging" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.39», "b", some 1⟩, rules := [{ kind := .duty, who := "donor and recipient charitable institutions", what := "transport donated sample by authorized delivery method in sealed carton", quote := "Delivery of a donated drug sample to a recipient charitable institution shall be completed" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.39», "c", some 2⟩, rules := [{ kind := .prohibition, who := "charitable institution", what := "dispense or distribute donated sample before practitioner or pharmacist examination", refs := [⟨UsLaw.Cfr.T21.«s203.39», "c/1", some 3⟩, ⟨UsLaw.Cfr.T21.«s203.39», "c/2", some 4⟩, ⟨UsLaw.Cfr.T21.«s203.39», "c/3", some 5⟩, ⟨UsLaw.Cfr.T21.«s203.39», "c/4", some 6⟩, ⟨UsLaw.Cfr.T21.«s203.39», "c/5", some 7⟩], quote := "A donated drug sample shall not be dispensed to a patient" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.39», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.39», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.39», "c/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.39», "c/4", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.39», "c/5", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.39», "d", some 8⟩, rules := [{ kind := .duty, who := "recipient charitable institution", what := "destroy or return unsuitable drug samples and maintain disposition records", quote := "dispose of any drug sample found to be unsuitable by destroying it" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.39», "e", some 9⟩, rules := [{ kind := .duty, who := "recipient charitable institution", what := "prepare and retain donation record for at least 3 years", amt := "3 years", refs := [⟨UsLaw.Cfr.T21.«s203.39», "e/1", some 10⟩, ⟨UsLaw.Cfr.T21.«s203.39», "e/2", some 11⟩, ⟨UsLaw.Cfr.T21.«s203.39», "e/3", some 12⟩], quote := "prepare at the time of collection or delivery of a drug sample a complete and accurate donation record" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.39», "e/1", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.39», "e/2", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.39», "e/3", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.39», "f", some 13⟩, rules := [{ kind := .duty, who := "recipient charitable institution", what := "maintain complete records of sample transactions for accountability", quote := "maintain complete and accurate records of donation, receipt" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.39», "g", some 14⟩, rules := [{ kind := .duty, who := "recipient charitable institution", what := "conduct annual sample inventory, prepare reconciliation report, and investigate discrepancies", when := "at least annually", quote := "Each recipient charitable institution shall conduct, at least annually" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.39», "h", some 15⟩, rules := [{ kind := .duty, who := "recipient charitable institution", what := "store drug samples under conditions maintaining stability and preventing contamination", quote := "store drug samples under conditions that will maintain the sample's stability" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.39», "h/i", some 16⟩, rules := [{ kind := .duty, who := "charitable institution", what := "notify FDA within 5 working days of significant loss", when := "within 5 working days of becoming aware", quote := "notify FDA within 5 working days of becoming aware" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1428», "a", some 0⟩, rules := [{ kind := .definition, who := "Magnesium hydroxide", what := "brucite precipitate or hydrated magnesium oxide", quote := "Magnesium hydroxide (Mg(OH)2, CAS Reg." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1428», "b", some 1⟩, rules := [{ kind := .duty, who := "magnesium hydroxide", what := "meet Food Chemicals Codex specifications", quote := "The ingredient meets the specifications of the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1428», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1428», "c/1", some 3⟩, rules := [{ kind := .permission, who := "anyone", what := "use magnesium hydroxide under specified functional categories", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/20", some 83⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/23", some 86⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/24", some 87⟩], quote := "The ingredient is used as a nutrient" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1428», "c/2", some 4⟩, rules := [{ kind := .permission, who := "anyone", what := "use magnesium hydroxide in foods under GMP", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "The ingredient is used in foods at" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1428», "d", some 5⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "deemed non-existent or waived", quote := "Prior sanctions for this ingredient different from" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s203_50 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s203.50»,
+noncomputable def c_s184_1431 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1431»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s203.50», "a", some 0⟩, rules := [{ kind := .duty, who := "unauthorized wholesale distributor", what := "provide identifying statement of prior transactions to purchaser", when := "before completion of wholesale distribution", refs := [⟨UsLaw.Cfr.T21.«s203.50», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s203.50», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s203.50», "a/3", some 3⟩, ⟨UsLaw.Cfr.T21.«s203.50», "a/4", some 4⟩, ⟨UsLaw.Cfr.T21.«s203.50», "a/5", some 5⟩, ⟨UsLaw.Cfr.T21.«s203.50», "a/6", some 6⟩, ⟨UsLaw.Cfr.T21.«s203.50», "a/7", some 7⟩], quote := "the seller shall provide to the purchaser a statement identifying" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.50», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.50», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.50», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.50», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.50», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.50», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.50», "a/7", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.50», "b", some 8⟩, rules := [{ kind := .duty, who := "wholesale distributors involved in drug distribution", what := "retain drug origin statement for 3 years", amt := "3 years", refs := [⟨UsLaw.Cfr.T21.«s203.60», "", none⟩], quote := "must be retained by all wholesale distributors involved in the distribution of the drug product" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.50», "c", some 9⟩, rules := [{ kind := .exemption, who := "manufacturer", what := "identifying statement identifying previous component drug sales", cond := ["manufacturer subjects drug to additional manufacturing processes"], quote := "is not required to provide to a purchaser a statement" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.50», "d", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "maintain current list of authorized distributors of record at corporate offices", refs := [⟨UsLaw.Cfr.T21.«s203.50», "d/1", some 11⟩, ⟨UsLaw.Cfr.T21.«s203.50», "d/2", some 12⟩, ⟨UsLaw.Cfr.T21.«s203.50», "d/3", some 13⟩], quote := "Each manufacturer shall maintain at the corporate offices a current written list" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.50», "d/1", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "specify whether authorized distributor distributes full line or specified products", refs := [⟨UsLaw.Cfr.T21.«s203.50», "d", some 10⟩], quote := "Each manufacturer's list of authorized distributors of record shall specify" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.50», "d/2", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "update list of authorized distributors of record on continuing basis", refs := [⟨UsLaw.Cfr.T21.«s203.50», "d", some 10⟩], quote := "Each manufacturer shall update its list of authorized distributors of record" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.50», "d/3", some 13⟩, rules := [{ kind := .duty, who := "manufacturer", what := "make authorized distributor list available to public for inspection or copying", refs := [⟨UsLaw.Cfr.T21.«s203.50», "d", some 10⟩], quote := "Each manufacturer shall make its list of authorized distributors of record available" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1431», "a", some 0⟩, rules := [{ kind := .definition, who := "Magnesium oxide", what := "naturally occurring periclase or produced by heating magnesium hydroxide/carbonate", quote := "Magnesium oxide (MgO, CAS Reg." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1431», "b", some 1⟩, rules := [{ kind := .duty, who := "Magnesium oxide", what := "meet specifications of the Food Chemicals Codex, 3d Ed. (1981)", refs := [⟨UsLaw.Cfr.T21.«s184.1431», "a", some 0⟩], quote := "meets the specifications of the Food Chemicals" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1431», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1431», "c/1", some 3⟩, rules := [{ kind := .permission, who := "person", what := "use magnesium oxide as specified agents", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/1", some 64⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/10", some 73⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/18", some 81⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/20", some 83⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/23", some 86⟩, ⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used as an anticaking and free-flow agent" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1431», "c/2", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "use magnesium oxide in foods exceeding current good manufacturing practice", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "levels not be exceed current good" },
+        { kind := .permission, who := "person", what := "use magnesium oxide in infant formula", quote := "used in infant formula in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1431», "d", some 5⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "deemed nonexistent or waived for different uses", quote := "Prior sanctions for this ingredient different" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s203_60 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s203.60»,
+noncomputable def c_s184_1434 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1434»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s203.60», "a/1", some 1⟩, rules := [{ kind := .permission, who := "any person", what := "use electronic records and signatures for PDMA/PDA requirements", cond := ["requirements of part 11 are met"], quote := "electronic records, electronic signatures, and handwritten signatures" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.60», "a/2", some 2⟩, rules := [{ kind := .permission, who := "any person", what := "use combinations of paper and electronic components", cond := ["requirements of part 11 are met", "secure link between components exists"], refs := [⟨UsLaw.Cfr.T21.«s203.60», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T21.«s203.60», "a/2/ii", some 4⟩], quote := "Combinations of paper records and electronic" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.60», "a/2/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.60», "a/2/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.60», "a/3", some 5⟩, rules := [{ kind := .definition, who := "record and signature requirements of PDMA, PDA, or this part", what := "includes drug sample forms, reports, records, and signatures", scope := "/us/cfr/t21/s203.60/a", quote := "phrase “record and signature requirements of PDMA," }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.60», "b", some 6⟩, rules := [{ kind := .permission, who := "any person", what := "maintain paper-created documents on paper or photographic imaging", cond := ["security and authentication requirements are followed"], refs := [⟨UsLaw.Cfr.T21.«s203.60», "c", some 7⟩], quote := "may be maintained on paper or" },
-        { kind := .effect, who := "scanned paper document", what := "becomes electronic record subject to part 11 requirements", quote := "resulting record is an electronic record" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.60», "c", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.60», "c/1", some 8⟩, rules := [{ kind := .duty, who := "any person", what := "maintain or transmit photographic or electronic documents tampering-resistant", refs := [⟨UsLaw.Cfr.T21.«s203.60», "c", some 7⟩], quote := "Resistant to tampering, revision, modification, fraud," }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.60», "c/2", some 9⟩, rules := [{ kind := .duty, who := "any person", what := "preserve photographic or electronically transmitted documents accessibly", refs := [⟨UsLaw.Cfr.T21.«s203.60», "c", some 7⟩], quote := "Preserved in accessible and retrievable fashion" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.60», "c/3", some 10⟩, rules := [{ kind := .duty, who := "any person", what := "maintain photographic or electronic documents available for copying", refs := [⟨UsLaw.Cfr.T21.«s203.60», "c", some 7⟩], quote := "Available to permit copying for purposes" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.60», "d", some 11⟩, rules := [{ kind := .duty, who := "any person", what := "retain required reports, lists, or records for 3 years", amt := "3 years", quote := "shall retain them for at least" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.60», "e", some 12⟩, rules := [{ kind := .duty, who := "any person", what := "make records available for copying to officials within 2 business days", when := "within 2 business days of request", quote := "shall make them available, upon request," }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1434», "a", some 0⟩, rules := [{ kind := .definition, who := "Magnesium phosphate", what := "dibasic and tribasic magnesium phosphate forms", quote := "Magnesium phosphate includes both magnesium phosphate" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1434», "b", some 1⟩, rules := [{ kind := .duty, who := "Magnesium phosphate, dibasic", what := "meet specifications of Food Chemicals Codex, 3d Ed. (1981)", refs := [⟨UsLaw.Cfr.T21.«s184.1434», "a", some 0⟩], quote := "meets the specifications of the Food Chemicals Codex, 3d Ed. (1981), p. 179" },
+        { kind := .duty, who := "Magnesium phosphate, tribasic", what := "meet specifications of Food Chemicals Codex, 3d Ed. (1981)", refs := [⟨UsLaw.Cfr.T21.«s184.1434», "a", some 0⟩], quote := "meets the specifications of the Food Chemicals Codex, 3d Ed. (1981), p. 180" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1434», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1434», "c/1", some 3⟩, rules := [{ kind := .permission, who := "person", what := "use magnesium phosphate as nutrient supplement and pH control agent", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/20", some 83⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/23", some 86⟩, ⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used as a nutrient supplement as defined" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1434», "c/2", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "use magnesium phosphate in foods exceeding current good manufacturing practice", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "levels not to exceed current good" },
+        { kind := .permission, who := "person", what := "use magnesium phosphate in infant formula", quote := "used in infant formula in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1434», "d", some 5⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "deemed nonexistent or waived for different uses", quote := "Prior sanctions for this ingredient different" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s203_70 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s203.70»,
+noncomputable def c_s184_1440 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1440»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s203.70», "a", some 0⟩, rules := [{ kind := .right, who := "person providing information", what := "receive up to half of criminal fine, maximum $125,000", cond := ["information leads to conviction for sample sale/purchase/trade"], amt := "$125,000", quote := "is entitled to one-half the criminal" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.70», "b", some 1⟩, rules := [{ kind := .permission, who := "person providing information", what := "apply for reward by written application to specified offices", refs := [⟨UsLaw.Cfr.T21.«s203.70», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s203.70», "b/2", some 3⟩], quote := "may apply for a reward by" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.70», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s203.70», "b/2", some 3⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1440», "a", some 0⟩, rules := [{ kind := .definition, who := "Magnesium stearate", what := "magnesium salt of stearic acid conforming to specified requirements", refs := [⟨UsLaw.Cfr.T21.«s172.860», "b/2", some 3⟩], quote := "Magnesium stearate (Mg(C17H34COO)2, CAS Reg." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1440», "b", some 1⟩, rules := [{ kind := .duty, who := "Magnesium stearate", what := "meet specifications of the Food Chemicals Codex, 3d Ed. (1981)", refs := [⟨UsLaw.Cfr.T21.«s184.1440», "a", some 0⟩], quote := "meets the specifications of the Food Chemicals" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1440», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1440», "c/1", some 3⟩, rules := [{ kind := .permission, who := "person", what := "use magnesium stearate as lubricant, nutrient supplement, or processing aid", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/18", some 81⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/20", some 83⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/24", some 87⟩, ⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used as a lubricant and release agent" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1440», "c/2", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "use magnesium stearate in foods exceeding current good manufacturing practice", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "levels not to exceed current good" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1440», "d", some 5⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "deemed nonexistent or waived for different uses", quote := "Prior sanctions for this ingredient different" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s205_1 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s205.1»,
+noncomputable def c_s184_1443 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1443»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s205.1», "", none⟩, rules := [{ kind := .effect, who := "part 205", what := "applies to wholesale distribution of human prescription drugs", scope := "interstate commerce", quote := "This part applies to any person," }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1443», "a", some 0⟩, rules := [{ kind := .definition, who := "Magnesium sulfate", what := "epsomite or prepared by neutralization of magnesium compounds with sulfuric acid", quote := "Magnesium sulfate (MgSO4·7H2O, CAS Reg." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1443», "b", some 1⟩, rules := [{ kind := .duty, who := "Magnesium sulfate", what := "meet specifications of the Food Chemicals Codex, 3d Ed. (1981)", refs := [⟨UsLaw.Cfr.T21.«s184.1443», "a", some 0⟩], quote := "meets the specifications of the Food Chemicals" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1443», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1443», "c/1", some 3⟩, rules := [{ kind := .permission, who := "person", what := "use magnesium sulfate as flavor enhancer, nutrient supplement, or processing aid", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/11", some 74⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/20", some 83⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/24", some 87⟩, ⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used as a flavor enhancer as defined" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1443», "c/2", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "use magnesium sulfate in foods exceeding current good manufacturing practice", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "levels not to exceed current good" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1443», "d", some 5⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "deemed nonexistent or waived for different uses", quote := "Prior sanctions for this ingredient different" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s205_2 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s205.2»,
+noncomputable def c_s184_1443a : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1443a»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s205.2», "", none⟩, rules := [{ kind := .purpose, who := "part 205", what := "implement PDMA by providing minimum standards for State licensing", quote := "The purpose of this part is" }] }],
-    worded := [none] }
-
-noncomputable def c_s205_3 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s205.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s205.3», "a", some 0⟩, rules := [{ kind := .definition, who := "Blood", what := "whole blood collected from single donor processed for transfusion/manufacturing", quote := "Blood means whole blood collected from" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.3», "b", some 1⟩, rules := [{ kind := .definition, who := "Blood component", what := "part of blood separated by physical or mechanical means", quote := "Blood component means that part of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.3», "c", some 2⟩, rules := [{ kind := .definition, who := "Drug sample", what := "unit of prescription drug not intended to be sold", quote := "Drug sample means a unit of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.3», "d", some 3⟩, rules := [{ kind := .definition, who := "Manufacturer", what := "anyone engaged in manufacturing, preparing, processing, packaging prescription drugs", quote := "Manufacturer means anyone who is engaged" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.3», "e", some 4⟩, rules := [{ kind := .definition, who := "Prescription drug", what := "human drug required by Federal law to be prescription-only", quote := "Prescription drug means any human drug" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.3», "f", some 5⟩, rules := [{ kind := .definition, who := "Wholesale distribution", what := "distribution of prescription drugs to non-consumers/patients excluding specified transactions", refs := [⟨UsLaw.Cfr.T21.«s205.3», "f/1", some 6⟩, ⟨UsLaw.Cfr.T21.«s205.3», "f/2", some 7⟩, ⟨UsLaw.Cfr.T21.«s205.3», "f/3", some 8⟩, ⟨UsLaw.Cfr.T21.«s205.3», "f/4", some 9⟩, ⟨UsLaw.Cfr.T21.«s205.3», "f/5", some 10⟩, ⟨UsLaw.Cfr.T21.«s205.3», "f/6", some 11⟩, ⟨UsLaw.Cfr.T21.«s205.3», "f/7", some 12⟩, ⟨UsLaw.Cfr.T21.«s205.3», "f/8", some 13⟩, ⟨UsLaw.Cfr.T21.«s205.3», "f/9", some 14⟩, ⟨UsLaw.Cfr.T21.«s205.3», "f/10", some 15⟩], quote := "Wholesale distribution and wholesale distribution means" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.3», "f/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.3», "f/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.3», "f/3", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.3», "f/4", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.3», "f/5", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.3», "f/6", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.3», "f/7", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.3», "f/8", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.3», "f/9", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.3», "f/10", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.3», "g", some 16⟩, rules := [{ kind := .definition, who := "Wholesale distributor", what := "anyone engaged in wholesale distribution of prescription drugs", quote := "Wholesale distributor means any one engaged" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.3», "h", some 17⟩, rules := [{ kind := .definition, who := "Health care entity", what := "person providing treatment or care, excluding retail pharmacy/wholesale distributor", exc := ["§ 203.22(h) or (i) applies"], refs := [⟨UsLaw.Cfr.T21.«s203.22», "h", some 7⟩], quote := "Health care entity means any person" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s205_4 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s205.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s205.4», "", none⟩, rules := [{ kind := .prohibition, who := "wholesale distributor", what := "wholesale distribute prescription drugs in interstate commerce without State license", quote := "must be licensed by the State" }] }],
-    worded := [none] }
-
-noncomputable def c_s205_5 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s205.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s205.5», "a", some 0⟩, rules := [{ kind := .duty, who := "State licensing authority", what := "require specified minimum information from wholesale drug distributor", refs := [⟨UsLaw.Cfr.T21.«s205.5», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s205.5», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s205.5», "a/3", some 3⟩, ⟨UsLaw.Cfr.T21.«s205.5», "a/4", some 4⟩, ⟨UsLaw.Cfr.T21.«s205.5», "a/5", some 5⟩], quote := "The State licensing authority shall require" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.5», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.5», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.5», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.5», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.5», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.5», "a/5/i", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.5», "a/5/ii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.5», "a/5/iii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.5», "a/5/iv", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.5», "b", some 10⟩, rules := [{ kind := .power, who := "State licensing authority", what := "provide single license for multiple facilities or related entities", quote := "State licensing authority may provide for" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.5», "c", some 11⟩, rules := [{ kind := .duty, who := "wholesale drug distributor", what := "submit changes in information as required by State authority", refs := [⟨UsLaw.Cfr.T21.«s205.5», "a", some 0⟩], quote := "Changes in any information in paragraph" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s205_50 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s205.50»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s205.50», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.50», "a", some 0⟩, rules := [{ kind := .duty, who := "State licensing law", what := "require facilities meet specified size, storage, quarantine, and sanitation standards", refs := [⟨UsLaw.Cfr.T21.«s205.50», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s205.50», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s205.50», "a/3", some 3⟩, ⟨UsLaw.Cfr.T21.«s205.50», "a/4", some 4⟩, ⟨UsLaw.Cfr.T21.«s205.50», "a/5", some 5⟩], quote := "All facilities at which prescription drugs" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.50», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.50», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.50», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.50», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.50», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.50», "b/1", some 7⟩, rules := [{ kind := .duty, who := "State licensing law", what := "require facilities be secure from unauthorized entry with access controls", refs := [⟨UsLaw.Cfr.T21.«s205.50», "b/1/i", some 8⟩, ⟨UsLaw.Cfr.T21.«s205.50», "b/1/ii", some 9⟩, ⟨UsLaw.Cfr.T21.«s205.50», "b/1/iii", some 10⟩], quote := "All facilities used for wholesale drug" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.50», "b/1/i", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.50», "b/1/ii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.50», "b/1/iii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.50», "b/2", some 11⟩, rules := [{ kind := .duty, who := "State licensing law", what := "require facilities be equipped with alarm system after hours", quote := "All facilities shall be equipped with" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.50», "b/3", some 12⟩, rules := [{ kind := .duty, who := "State licensing law", what := "require facilities have security system protecting against theft and diversion", quote := "equipped with a security system that" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.50», "c", some 13⟩, rules := [{ kind := .duty, who := "State licensing law", what := "require prescription drugs stored at appropriate temperatures and conditions", refs := [⟨UsLaw.Cfr.T21.«s205.50», "c/1", some 14⟩, ⟨UsLaw.Cfr.T21.«s205.50», "c/2", some 15⟩, ⟨UsLaw.Cfr.T21.«s205.50», "c/3", some 16⟩], quote := "All prescription drugs shall be stored" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.50», "c/1", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.50», "c/2", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.50», "c/3", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.50», "d/1", some 18⟩, rules := [{ kind := .duty, who := "State licensing law", what := "require visual examination of outside shipping containers upon receipt", quote := "each outside shipping container shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.50», "d/2", some 19⟩, rules := [{ kind := .duty, who := "State licensing law", what := "require careful inspection of outgoing shipments", quote := "Each outgoing shipment shall be carefully" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.50», "d/3", some 20⟩, rules := [{ kind := .duty, who := "State licensing law", what := "require paragraph (f) recordkeeping for incoming and outgoing drugs", refs := [⟨UsLaw.Cfr.T21.«s205.50», "f/1", some 27⟩, ⟨UsLaw.Cfr.T21.«s205.50», "f/2", some 31⟩, ⟨UsLaw.Cfr.T21.«s205.50», "f/3", some 32⟩], quote := "recordkeeping requirements in paragraph (f) of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.50», "e/1", some 22⟩, rules := [{ kind := .duty, who := "State licensing law", what := "require quarantine of outdated, damaged, or adulterated prescription drugs", quote := "shall be quarantined and physically separated" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.50», "e/2", some 23⟩, rules := [{ kind := .duty, who := "State licensing law", what := "require quarantine of opened or used container prescription drugs", quote := "containers have been opened or used" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.50», "e/3", some 24⟩, rules := [{ kind := .duty, who := "State licensing law", what := "require destruction or return of doubtful returned prescription drugs", exc := ["examination, testing, or investigation proves compliance"], quote := "drug shall be destroyed, or returned" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.50», "e/4", some 25⟩, rules := [{ kind := .duty, who := "State licensing law", what := "require paragraph (f) recordkeeping for outdated, damaged, or adulterated drugs", refs := [⟨UsLaw.Cfr.T21.«s205.50», "f/1", some 27⟩, ⟨UsLaw.Cfr.T21.«s205.50», "f/2", some 31⟩, ⟨UsLaw.Cfr.T21.«s205.50», "f/3", some 32⟩], quote := "recordkeeping requirements in paragraph (f) of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.50», "f/1", some 27⟩, rules := [{ kind := .duty, who := "wholesale drug distributor", what := "establish and maintain inventories and records of drug transactions", refs := [⟨UsLaw.Cfr.T21.«s205.50», "f/1/i", some 28⟩, ⟨UsLaw.Cfr.T21.«s205.50», "f/1/ii", some 29⟩, ⟨UsLaw.Cfr.T21.«s205.50», "f/1/iii", some 30⟩], quote := "shall establish and maintain inventories and" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.50», "f/1/i", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.50», "f/1/ii", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.50», "f/1/iii", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.50», "f/2", some 31⟩, rules := [{ kind := .duty, who := "wholesale drug distributor", what := "make records available for inspection and copying for 3 years", amt := "3 years", quote := "shall be made available for inspection" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.50», "f/3", some 32⟩, rules := [{ kind := .duty, who := "wholesale drug distributor", what := "make on-site/electronic records readily available and off-site records within 2 days", when := "within 2 working days of request", quote := "shall be made available for inspection" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.50», "g", some 33⟩, rules := [{ kind := .duty, who := "wholesale drug distributor", what := "establish, maintain, and adhere to written policies and procedures", refs := [⟨UsLaw.Cfr.T21.«s205.50», "g/1", some 34⟩, ⟨UsLaw.Cfr.T21.«s205.50», "g/2", some 35⟩, ⟨UsLaw.Cfr.T21.«s205.50», "g/3", some 39⟩, ⟨UsLaw.Cfr.T21.«s205.50», "g/4", some 40⟩], quote := "shall establish, maintain, and adhere" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.50», "g/1", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.50», "g/2", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.50», "g/2/i", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.50», "g/2/ii", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.50», "g/2/iii", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.50», "g/3", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.50», "g/4", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.50», "h", some 41⟩, rules := [{ kind := .duty, who := "wholesale drug distributor", what := "establish and maintain lists of responsible persons, duties, qualifications", quote := "shall establish and maintain lists of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.50», "h/i", some 42⟩, rules := [{ kind := .duty, who := "wholesale drug distributor", what := "operate in compliance with applicable Federal, State, and local laws", refs := [⟨UsLaw.Cfr.T21.«s205.50», "h/i/1", some 43⟩, ⟨UsLaw.Cfr.T21.«s205.50», "h/i/2", some 44⟩], quote := "shall operate in compliance with applicable" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.50», "h/i/1", some 43⟩, rules := [{ kind := .duty, who := "wholesale drug distributor", what := "permit authorized officials to enter, inspect premises, and audit records", quote := "shall permit the State licensing authority" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.50», "h/i/2", some 44⟩, rules := [{ kind := .duty, who := "wholesale drug distributor dealing in controlled substances", what := "register with State and DEA and comply with regulations", quote := "shall register with the appropriate State" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.50», "j", some 45⟩, rules := [{ kind := .effect, who := "wholesale drug distributor", what := "subject to laws and regulations on prescription drug salvaging/reprocessing", quote := "shall be subject to the provisions" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 18, some 19, some 20, some 22, some 23, some 24, some 25, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45] }
-
-noncomputable def c_s205_6 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s205.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s205.6», "a", some 0⟩, rules := [{ kind := .duty, who := "State licensing authority", what := "consider specified minimum factors in reviewing applicant qualifications", refs := [⟨UsLaw.Cfr.T21.«s205.6», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s205.6», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s205.6», "a/3", some 3⟩, ⟨UsLaw.Cfr.T21.«s205.6», "a/4", some 4⟩, ⟨UsLaw.Cfr.T21.«s205.6», "a/5", some 5⟩, ⟨UsLaw.Cfr.T21.«s205.6», "a/6", some 6⟩, ⟨UsLaw.Cfr.T21.«s205.6», "a/7", some 7⟩, ⟨UsLaw.Cfr.T21.«s205.6», "a/8", some 8⟩], quote := "The State licensing authority shall consider," }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.6», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.6», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.6», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.6», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.6», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.6», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.6», "a/7", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.6», "a/8", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.6», "b", some 9⟩, rules := [{ kind := .power, who := "State licensing authority", what := "deny license if granting would not be in public interest", quote := "shall have the right to deny" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s205_7 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s205.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s205.7», "", none⟩, rules := [{ kind := .duty, who := "State licensing authority", what := "require wholesale distribution personnel have appropriate education or experience", quote := "The State licensing authority shall require" }] }],
-    worded := [none] }
-
-noncomputable def c_s205_8 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s205.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s205.8», "a", some 0⟩, rules := [{ kind := .duty, who := "State licensing laws", what := "provide for license suspension or revocation upon drug law convictions", quote := "State licensing laws shall provide for" },
-        { kind := .permission, who := "State licensing laws", what := "provide for fines, imprisonment, or civil penalties", quote := "may provide for fines, imprisonment, or" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s205.8», "b", some 1⟩, rules := [{ kind := .duty, who := "State licensing laws", what := "provide for license suspension or revocation for violations", quote := "State licensing laws shall provide for suspension" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s206_1 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s206.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s206.1», "", none⟩, rules := [{ kind := .effect, who := "part 206", what := "applies to all solid oral dosage form human drug products", exc := ["exempted under § 206.7"], refs := [⟨UsLaw.Cfr.T21.«s206.7», "", none⟩], quote := "This part applies to all solid" }] }],
-    worded := [none] }
-
-noncomputable def c_s206_10 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s206.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s206.10», "a", some 0⟩, rules := [{ kind := .prohibition, who := "any person", what := "introduce solid oral drug lacking unique code imprint", exc := ["exempted under section 206.7"], refs := [⟨UsLaw.Cfr.T21.«s206.7», "", none⟩], quote := "no drug product in solid oral dosage" },
-        { kind := .duty, who := "homeopathic drug products", what := "bear imprint identifying manufacturer and homeopathic nature", refs := [⟨UsLaw.Cfr.T21.«s206.10», "a", some 0⟩], quote := "Homeopathic drug products are required only" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s206.10», "b", some 1⟩, rules := [{ kind := .exemption, who := "holder of approved application", what := "need not comply during supplement review pendency", when := "during pendency of agency's review", refs := [⟨UsLaw.Cfr.T21.«s314.70», "b", some 9⟩], quote := "not required to bring its product into" },
-        { kind := .effect, who := "drug product", what := "subject to requirements of rule upon completed review", when := "once the review is complete", refs := [⟨UsLaw.Cfr.T21.«s206.10», "a", some 0⟩], quote := "Once the review is complete, the drug" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s206.10», "c", some 2⟩, rules := [{ kind := .effect, who := "noncompliant solid oral dosage form drug", what := "deemed adulterated, misbranded, or unapproved new drug", exc := ["exempt from requirement"], refs := [⟨UsLaw.Cfr.T21.«s206.10», "a", some 0⟩], quote := "may be considered adulterated and misbranded" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s206.10», "d", some 3⟩, rules := [{ kind := .definition, who := "code imprint", what := "mark, symbol, or alphanumeric identification code", quote := "code imprint means any single letter" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s206_3 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s206.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s206.3», "", none⟩, rules := [{ kind := .definition, who := "The act", what := "Federal Food, Drug, and Cosmetic Act", quote := "The act means the Federal Food" },
-        { kind := .definition, who := "Debossed", what := "imprinted with mark below dosage form surface", quote := "Debossed means imprinted with a mark" },
-        { kind := .definition, who := "Drug product", what := "finished dosage form containing drug substance", quote := "Drug product means a finished dosage form" },
-        { kind := .definition, who := "Embossed", what := "imprinted with mark raised above surface", quote := "Embossed means imprinted with a mark raised" },
-        { kind := .definition, who := "Engraved", what := "imprinted with cut code after completion", quote := "Engraved means imprinted with a code that" },
-        { kind := .definition, who := "Imprinted", what := "marked with code by embossing, debossing, engraving, ink", quote := "Imprinted means marked with an identification" },
-        { kind := .definition, who := "Manufacturer", what := "manufacturer as described in specified sections", refs := [⟨UsLaw.Cfr.T21.«s201.1», "", none⟩, ⟨UsLaw.Cfr.T21.«s600.3», "t", some 28⟩], quote := "Manufacturer means the manufacturer as described" },
-        { kind := .definition, who := "Solid oral dosage form", what := "capsules, tablets, or similar oral products", quote := "Solid oral dosage form means capsules" }] }],
-    worded := [none] }
-
-noncomputable def c_s206_7 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s206.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s206.7», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s206.7», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "drug products for clinical investigations", what := "exempt from part 206", exc := ["distributed under treatment IND or nonconcurrent study"], refs := [⟨UsLaw.Cfr.T21.«s206.7», "a", some 0⟩], quote := "Drug products intended for use in a" },
-        { kind := .exemption, who := "clinical investigation placebos", what := "exempt from part 206", cond := ["designed to copy investigation active drug products"], refs := [⟨UsLaw.Cfr.T21.«s206.7», "a", some 0⟩], quote := "Placebos intended for use in a clinical" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s206.7», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "bioequivalence study drugs", what := "exempt from part 206", exc := ["reference listed drugs"], refs := [⟨UsLaw.Cfr.T21.«s206.7», "a", some 0⟩], quote := "Drugs, other than reference listed drugs" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s206.7», "a/3", some 3⟩, rules := [{ kind := .exemption, who := "extemporaneously compounded drugs", what := "exempt from part 206", refs := [⟨UsLaw.Cfr.T21.«s206.7», "a", some 0⟩], quote := "Drugs that are extemporaneously compounded by" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s206.7», "a/4", some 4⟩, rules := [{ kind := .exemption, who := "radiopharmaceutical drug products", what := "exempt from part 206", refs := [⟨UsLaw.Cfr.T21.«s206.7», "a", some 0⟩], quote := "Radiopharmaceutical drug products." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s206.7», "b", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s206.7», "b/1", some 6⟩, rules := [{ kind := .power, who := "FDA", what := "provide exemption from imprinting requirements", cond := ["imprinting technologically infeasible or impossible"], refs := [⟨UsLaw.Cfr.T21.«s206.10», "", none⟩], quote := "FDA may provide an exemption from" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s206.7», "b/1/i", some 7⟩, rules := [{ kind := .procedure, who := "applicant with approved application", what := "submit written exemption request to CDER or CBER", refs := [⟨UsLaw.Cfr.T21.«s206.7», "b/1", some 6⟩], quote := "Exemption requests for products with approved" },
-        { kind := .duty, who := "holder of approved application", what := "imprint drug product", when := "within 1 year after agency denial", refs := [⟨UsLaw.Cfr.T21.«s206.7», "b/1", some 6⟩], quote := "will have 1 year after the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s206.7», "b/1/ii", some 8⟩, rules := [{ kind := .procedure, who := "applicant without approved application", what := "submit written exemption request to CDER or CBER", refs := [⟨UsLaw.Cfr.T21.«s206.7», "b/1", some 6⟩], quote := "Exemption requests for products that have" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s206.7», "b/2", some 9⟩, rules := [{ kind := .exemption, who := "product not subject to premarket approval", what := "exempt from requirement of section 206.10", cond := ["prepared to demonstrate imprinting infeasible or impossible"], refs := [⟨UsLaw.Cfr.T21.«s206.10», "", none⟩], quote := "Any product not subject to premarket" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s206.7», "c", some 10⟩, rules := [{ kind := .permission, who := "sponsors", what := "submit requests for exemptions", cond := ["drugs administered solely in controlled settings"], refs := [⟨UsLaw.Cfr.T21.«s206.10», "", none⟩], quote := "sponsors may submit requests for exemptions" },
-        { kind := .procedure, who := "sponsors", what := "submit exemption requests in writing to review division", refs := [⟨UsLaw.Cfr.T21.«s206.7», "c", some 10⟩], quote := "Exemption requests should be submitted in" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s207_1 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s207.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s207.1», "", none⟩, rules := [{ kind := .effect, who := "terms in this part", what := "defined by sections 201 and 510 FD&C Act", exc := ["otherwise defined in this section"], quote := "definitions and interpretations of terms in sections" },
-        { kind := .definition, who := "Active pharmaceutical ingredient", what := "substance intended for pharmacological activity in finished product", quote := "Active pharmaceutical ingredient means any substance" },
-        { kind := .definition, who := "Bulk drug substance", what := "active pharmaceutical ingredient", refs := [⟨UsLaw.Cfr.T21.«s207.1», "", none⟩], quote := "Bulk drug substance, as referenced in" },
-        { kind := .definition, who := "Commercial distribution", what := "distribution of human or animal drug", exc := ["investigational use or internal interplant transfer"], quote := "Commercial distribution means any distribution of" },
-        { kind := .definition, who := "Content of labeling", what := "labeling content specified for human prescription drugs", scope := "prescription drugs subject to 505 or 351", refs := [⟨UsLaw.Cfr.T21.«s207.1», "1", some 0⟩], quote := "Content of labeling means:" },
-        { kind := .definition, who := "Domestic", what := "entity within State, Territory, DC, or Puerto Rico", quote := "" },
-        { kind := .definition, who := "Drug", what := "meaning given in section 201(g)(1) FD&C Act", quote := "" },
-        { kind := .definition, who := "Establishment", what := "place of business under one management at location", quote := "" },
-        { kind := .definition, who := "Establishment registration number", what := "number assigned to establishment by FDA after registration", quote := "" },
-        { kind := .definition, who := "Finished drug product", what := "finished dosage form containing active pharmaceutical ingredient", quote := "" },
-        { kind := .definition, who := "Foreign", what := "manufacturer or establishment in foreign country", quote := "" },
-        { kind := .definition, who := "Importer", what := "US owner, consignee, or recipient at entry", quote := "" },
-        { kind := .definition, who := "Manufacture", what := "step in manufacturing, preparation, compounding, or processing", quote := "" },
-        { kind := .definition, who := "Manufacturer", what := "person owning or operating establishment that manufactures drug", quote := "" },
-        { kind := .definition, who := "Material change", what := "change in listing information under specified sections", refs := [⟨UsLaw.Cfr.T21.«s207.49», "", none⟩, ⟨UsLaw.Cfr.T21.«s207.53», "", none⟩, ⟨UsLaw.Cfr.T21.«s207.54», "", none⟩, ⟨UsLaw.Cfr.T21.«s207.55», "", none⟩, ⟨UsLaw.Cfr.T21.«s207.57», "", none⟩], quote := "" },
-        { kind := .definition, who := "Outsourcing facility", what := "compounder electing to register under section 503B", quote := "" },
-        { kind := .definition, who := "Person who imports or offers for import", what := "foreign owner or exporter consigning and shipping drug", quote := "" },
-        { kind := .definition, who := "Private label distribution", what := "commercial distribution under label of non-manufacturer", quote := "" },
-        { kind := .definition, who := "Private label distributor", what := "person under whose label drug is commercially distributed", quote := "" },
-        { kind := .definition, who := "Registrant", what := "person owning or operating nonexempt drug establishment", quote := "" },
-        { kind := .definition, who := "Relabel", what := "change existing label or labeling without repacking", quote := "" },
-        { kind := .definition, who := "Relabeler", what := "person owning or operating establishment that relabels", quote := "" },
-        { kind := .definition, who := "Repack or repackage", what := "taking drug from container into different container", quote := "" },
-        { kind := .definition, who := "Repacker", what := "person owning or operating establishment that repacks", quote := "" },
-        { kind := .definition, who := "Representative sampling of advertisements", what := "typical advertising material showing promotional claims", refs := [⟨UsLaw.Cfr.T21.«s202.1», "l/1", some 90⟩], quote := "" },
-        { kind := .definition, who := "Representative sampling of any other labeling", what := "typical labeling material showing balanced promotional claims", refs := [⟨UsLaw.Cfr.T21.«s202.1», "l/2", some 91⟩], quote := "" },
-        { kind := .definition, who := "Salvage", what := "segregating finished drug products to return to market", quote := "" },
-        { kind := .definition, who := "Salvager", what := "person owning or operating establishment engaging in salvaging", quote := "" },
-        { kind := .definition, who := "Unfinished drug", what := "active pharmaceutical ingredient alone or with other ingredients", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.1», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.1», "2", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.1», "3", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.1», "4", some 3⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s207_13 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s207.13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s207.13», "", none⟩, rules := [{ kind := .exemption, who := "specified persons", what := "exempt from registration and drug listing", exc := ["§ 207.13(l) applies"], quote := "following classes of persons are exempt" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.13», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "qualifying pharmacies", what := "exempt from registration and drug listing", scope := "located in any State", refs := [⟨UsLaw.Cfr.T21.«s207.13», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T21.«s207.13», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T21.«s207.13», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T21.«s207.13», "a/2", some 5⟩, ⟨UsLaw.Cfr.T21.«s207.13», "l", some 23⟩], quote := "Pharmacies that" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.13», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.13», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.13», "a/1/iii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.13», "a/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.13», "b/1", some 7⟩, rules := [{ kind := .exemption, who := "qualifying health care entities", what := "exempt from registration and drug listing", scope := "located in any State", refs := [⟨UsLaw.Cfr.T21.«s207.13», "b/1/i", some 8⟩, ⟨UsLaw.Cfr.T21.«s207.13», "b/1/ii", some 9⟩, ⟨UsLaw.Cfr.T21.«s207.13», "b/1/iii", some 10⟩, ⟨UsLaw.Cfr.T21.«s207.13», "b/2", some 11⟩, ⟨UsLaw.Cfr.T21.«s207.13», "l", some 23⟩], quote := "Hospitals, clinics, other health care entities" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.13», "b/1/i", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.13», "b/1/ii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.13», "b/1/iii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.13», "b/2", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.13», "c", some 12⟩, rules := [{ kind := .exemption, who := "biological cell recovering persons", what := "exempt from registration and listing under this part", exc := ["FDA determines registration and listing necessary", "§ 207.13(l) applies"], refs := [⟨UsLaw.Cfr.T21.«s207.13», "l", some 23⟩], quote := "exempt from registration and listing under" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.13», "d", some 13⟩, rules := [{ kind := .exemption, who := "licensed practitioners", what := "exempt from registration and listing", cond := ["drugs solely for professional practice", "not disqualified under § 207.13(l)"], refs := [⟨UsLaw.Cfr.T21.«s207.13», "l", some 23⟩], quote := "solely for use in their professional" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.13», "e", some 14⟩, rules := [{ kind := .exemption, who := "research handlers", what := "exempt from registration and listing", cond := ["drugs solely for research not sale", "not disqualified under § 207.13(l)"], refs := [⟨UsLaw.Cfr.T21.«s207.13», "l", some 23⟩], quote := "solely for use in research, teaching" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.13», "f", some 15⟩, rules := [{ kind := .exemption, who := "inactive ingredient handlers", what := "exempt from registration and listing", exc := ["§ 207.13(l) applies"], refs := [⟨UsLaw.Cfr.T21.«s207.13», "l", some 23⟩], quote := "Manufacturers, repackers, and relabelers of harmless" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.13», "g", some 16⟩, rules := [{ kind := .exemption, who := "medicated feed handlers", what := "exempt from registration and drug listing", exc := ["mill license required", "otherwise required", "§ 207.13(l) applies"], refs := [⟨UsLaw.Cfr.T21.«s207.13», "l", some 23⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.13», "h", some 17⟩, rules := [{ kind := .exemption, who := "licensed animal biologic handlers", what := "exempt from registration for that product", exc := ["§ 207.13(l) applies"], refs := [⟨UsLaw.Cfr.T21.«s207.13», "l", some 23⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.13», "i", some 18⟩, rules := [{ kind := .exemption, who := "carriers", what := "exempt from registration and listing", cond := ["handling drugs in usual business course", "not disqualified under § 207.13(l)"], refs := [⟨UsLaw.Cfr.T21.«s207.13», "l", some 23⟩], quote := "Carriers, in their receipt, carriage, holding" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.13», "j", some 19⟩, rules := [{ kind := .duty, who := "foreign establishments", what := "comply with establishment registration and listing requirements", exc := ["exempt under section", "drugs re-exported from FTZ", "imported under 801(d)(3)"], refs := [⟨UsLaw.Cfr.T21.«s207.13», "j/1", some 20⟩, ⟨UsLaw.Cfr.T21.«s207.13», "j/2", some 21⟩], quote := "must comply with the establishment registration" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.13», "j/1", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.13», "j/2", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.13», "k", some 22⟩, rules := [{ kind := .exemption, who := "registered outsourcing facilities", what := "exempt from registration and listing", cond := ["compound drugs conforming to section 503B", "not disqualified under § 207.13(l)"], refs := [⟨UsLaw.Cfr.T21.«s207.13», "l", some 23⟩], quote := "Entities that are registered with FDA" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.13», "l", some 23⟩, rules := [{ kind := .effect, who := "paragraph (a)-(k) exemptions", what := "inapplicable to listed disqualifying activities", refs := [⟨UsLaw.Cfr.T21.«s207.13», "l/1", some 24⟩, ⟨UsLaw.Cfr.T21.«s207.13», "l/2", some 25⟩, ⟨UsLaw.Cfr.T21.«s207.13», "l/3", some 26⟩], quote := "exemptions provided in paragraphs (a) through" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.13», "l/1", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.13», "l/2", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.13», "l/3", some 26⟩, rules := [] }],
-    worded := [none, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26] }
-
-noncomputable def c_s207_17 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s207.17»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s207.17», "a", some 0⟩, rules := [{ kind := .duty, who := "manufacturers, repackers, relabelers, salvagers", what := "register each domestic establishment and qualifying foreign establishment", exc := ["exempt under 510(g) or this part"], quote := "all manufacturers, repackers, relabelers, and" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.17», "b", some 1⟩, rules := [{ kind := .exemption, who := "private label distributors", what := "not required to register under this part", cond := ["not manufacturing, repacking, relabeling, salvaging drugs"], quote := "not required to register under this" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s207_21 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s207.21»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s207.21», "a", some 0⟩, rules := [{ kind := .duty, who := "registrants", what := "register each domestic establishment", when := "within 5 days of starting operations", amt := "5 days", quote := "must register each domestic establishment no" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.21», "b", some 1⟩, rules := [{ kind := .duty, who := "registrants", what := "register each foreign establishment", when := "before drug is imported or offered", quote := "must register each foreign establishment before" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s207_25 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s207.25»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s207.25», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.25», "a", some 0⟩, rules := [{ kind := .duty, who := "registrants", what := "provide owner, operator, partner, or officer information", refs := [⟨UsLaw.Cfr.T21.«s207.25», "", none⟩], quote := "Name of the owner or operator" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.25», "b", some 1⟩, rules := [{ kind := .duty, who := "registrants", what := "provide name, physical address, and telephone numbers", refs := [⟨UsLaw.Cfr.T21.«s207.25», "", none⟩], quote := "Each establishment's name, physical address" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.25», "c", some 2⟩, rules := [{ kind := .duty, who := "registrants", what := "provide all establishment names used in business", refs := [⟨UsLaw.Cfr.T21.«s207.25», "", none⟩], quote := "All name(s) of the establishment" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.25», "d", some 3⟩, rules := [{ kind := .duty, who := "registrants", what := "provide establishment registration number if previously assigned", refs := [⟨UsLaw.Cfr.T21.«s207.25», "", none⟩], quote := "Registration number of each establishment" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.25», "e", some 4⟩, rules := [{ kind := .duty, who := "registrants", what := "provide Unique Facility Identifier under section 510", refs := [⟨UsLaw.Cfr.T21.«s207.25», "", none⟩], quote := "A Unique Facility Identifier in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.25», "f", some 5⟩, rules := [{ kind := .duty, who := "registrants", what := "provide all types of operations performed", refs := [⟨UsLaw.Cfr.T21.«s207.25», "", none⟩], quote := "All types of operations performed at" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.25», "g", some 6⟩, rules := [{ kind := .duty, who := "registrants", what := "provide official contact contact information", refs := [⟨UsLaw.Cfr.T21.«s207.25», "", none⟩, ⟨UsLaw.Cfr.T21.«s207.69», "a", some 0⟩], quote := "Name, mailing address, telephone number, and" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.25», "h", some 7⟩, rules := [{ kind := .duty, who := "foreign establishment registrants", what := "provide contact details for agent and importers", refs := [⟨UsLaw.Cfr.T21.«s207.25», "", none⟩, ⟨UsLaw.Cfr.T21.«s207.25», "h/1", some 8⟩, ⟨UsLaw.Cfr.T21.«s207.25», "h/2", some 9⟩, ⟨UsLaw.Cfr.T21.«s207.25», "h/3", some 10⟩], quote := "foreign establishments subject to registration" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.25», "h/1", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.25», "h/2", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.25», "h/3", some 10⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s207_29 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s207.29»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s207.29», "a", some 0⟩, rules := [{ kind := .duty, who := "registrants", what := "update registration information within 30 days of changes", when := "within 30 days after event", amt := "30 days", refs := [⟨UsLaw.Cfr.T21.«s207.29», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s207.29», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s207.29», "a/3", some 3⟩], quote := "must update their registration information no" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.29», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.29», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.29», "a/3", some 3⟩, rules := [{ kind := .permission, who := "official contact or US agent", what := "notify FDA about designated contact or agent changes", quote := "may notify FDA about a change" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.29», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.29», "b/1", some 5⟩, rules := [{ kind := .duty, who := "registrants", what := "review and update registration information annually", when := "October 1 to December 31", quote := "must occur during the period beginning" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.29», "b/2", some 6⟩, rules := [{ kind := .duty, who := "registrants", what := "include all changes occurring since last review", refs := [⟨UsLaw.Cfr.T21.«s207.29», "b", some 4⟩], quote := "updates must reflect all changes that" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.29», "b/3", some 7⟩, rules := [{ kind := .duty, who := "registrants", what := "certify no changes if none occurred", refs := [⟨UsLaw.Cfr.T21.«s207.29», "b", some 4⟩], quote := "registrants must certify that no changes" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s207_3 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s207.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s207.3», "", none⟩, rules := [{ kind := .definition, who := "Bulk drug substance", what := "active pharmaceutical ingredient as defined in section 207.1", refs := [⟨UsLaw.Cfr.T21.«s207.1», "", none⟩], quote := "Bulk drug substance, as referenced in" }] }],
-    worded := [none] }
-
-noncomputable def c_s207_33 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s207.33»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s207.33», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.33», "a", some 0⟩, rules := [{ kind := .duty, who := "finished or unfinished drug", what := "have unique NDC identifying labeler, product, package", quote := "must have a unique NDC to" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.33», "b", some 1⟩, rules := [{ kind := .duty, who := "NDC", what := "consist of 10 or 11 digits", exc := ["approved alternative format under (b)(4)"], amt := "10 or 11 digits", refs := [⟨UsLaw.Cfr.T21.«s207.33», "b/i", some 2⟩, ⟨UsLaw.Cfr.T21.«s207.33», "b/ii", some 3⟩, ⟨UsLaw.Cfr.T21.«s207.33», "b/iii", some 4⟩], quote := "must consist of 10 or 11" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.33», "b/i", some 2⟩, rules := [{ kind := .power, who := "FDA", what := "assign labeler code", amt := "4, 5, or 6 digits", quote := "labeler code is assigned by FDA" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.33», "b/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.33», "b/iii", some 4⟩, rules := [{ kind := .duty, who := "registrant or private label distributor", what := "use only one Product-Package Code configuration", refs := [⟨UsLaw.Cfr.T21.«s207.33», "i", some 5⟩, ⟨UsLaw.Cfr.T21.«s207.33», "ii", some 8⟩], quote := "" },
-        { kind := .permission, who := "Center Director", what := "approve alternatively formatted NDC for specified HCT/Ps", quote := "" },
-        { kind := .duty, who := "drug handler", what := "apply for NDC labeler code providing required information", refs := [⟨UsLaw.Cfr.T21.«s207.33», "ii/i", some 9⟩, ⟨UsLaw.Cfr.T21.«s207.33», "ii/ii", some 10⟩, ⟨UsLaw.Cfr.T21.«s207.33», "ii/iii", some 11⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.33», "i", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.33», "i/A", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.33», "i/B", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.33», "ii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.33», "ii/i", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.33», "ii/ii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.33», "ii/iii", some 11⟩, rules := [{ kind := .duty, who := "labeler code assignee", what := "update submitted information within 30 days of change", when := "within 30 days of change", amt := "30 days", quote := "must update the information submitted under" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.33», "ii/d", some 12⟩, rules := [{ kind := .duty, who := "manufacturer, repacker, or relabeler", what := "propose NDC including own and distributor labeler codes", quote := "must propose for assignment by FDA" },
-        { kind := .duty, who := "FDA", what := "assign proposed conforming NDC upon receiving listing information", quote := "FDA will assign the NDC to" },
-        { kind := .permission, who := "drug handler", what := "voluntarily reserve proposed NDC before drug is listed", quote := "voluntarily reserve a proposed NDC for" },
-        { kind := .duty, who := "FDA", what := "reserve proposed properly formatted NDC for two years", amt := "2 years", quote := "FDA will reserve the proposed NDC" },
-        { kind := .effect, who := "proposed NDC reservation", what := "lapses after two years if drug unlisted", amt := "2 years", quote := "reservation of the proposed NDC will" },
-        { kind := .power, who := "FDA", what := "cancel proposed NDC reservation upon request", quote := "FDA may also cancel the reservation" },
-        { kind := .duty, who := "applicant", what := "submit NDC application and reservation information electronically", exc := ["FDA grants waiver under § 207.65"], refs := [⟨UsLaw.Cfr.T21.«s207.65», "", none⟩], quote := "must be submitted electronically unless FDA" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s207_35 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s207.35»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s207.35», "a", some 0⟩, rules := [{ kind := .duty, who := "registrant", what := "propose new NDC when specified information changes", refs := [⟨UsLaw.Cfr.T21.«s207.35», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s207.35», "c", some 8⟩, ⟨UsLaw.Cfr.T21.«s207.57», "", none⟩], quote := "registrant must propose a new and" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.35», "b", some 1⟩, rules := [{ kind := .duty, who := "registrant", what := "include new product code in proposed new NDC", cond := ["listed drug information changes"], refs := [⟨UsLaw.Cfr.T21.«s207.35», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s207.35», "b/2", some 3⟩, ⟨UsLaw.Cfr.T21.«s207.35», "b/3", some 4⟩, ⟨UsLaw.Cfr.T21.«s207.35», "b/4", some 5⟩, ⟨UsLaw.Cfr.T21.«s207.35», "b/5", some 6⟩, ⟨UsLaw.Cfr.T21.«s207.35», "b/6", some 7⟩], quote := "proposed new NDC must include a" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.35», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.35», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.35», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.35», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.35», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.35», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.35», "c", some 8⟩, rules := [{ kind := .duty, who := "registrant", what := "include new package code retaining product code", cond := ["change only to package size or type"], exc := ["all package codes already combined"], quote := "proposed new NDC must include only" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s207_37 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s207.37»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s207.37», "a", some 0⟩, rules := [{ kind := .effect, who := "product", what := "deemed misbranded if NDC used improperly", refs := [⟨UsLaw.Cfr.T21.«s207.37», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s207.37», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s207.37», "a/3", some 3⟩], quote := "may be deemed to be misbranded" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.37», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.37», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.37», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.37», "b", some 4⟩, rules := [{ kind := .duty, who := "registrant", what := "use original NDC when resuming marketing without changes", refs := [⟨UsLaw.Cfr.T21.«s207.33», "", none⟩, ⟨UsLaw.Cfr.T21.«s207.35», "", none⟩], quote := "drug must have the same NDC" }] }],
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1443a», "a", some 0⟩, rules := [{ kind := .definition, who := "Malt", what := "enzyme preparation obtained from steeped and germinated barley", quote := "Malt is an enzyme preparation obtained from" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1443a», "b", some 1⟩, rules := [{ kind := .duty, who := "Malt", what := "meet specifications for enzyme preparations in Food Chemicals Codex, 3d ed.", refs := [⟨UsLaw.Cfr.T21.«s184.1443a», "a", some 0⟩, ⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "meets the general requirements and additional" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1443a», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1443a», "c/1", some 3⟩, rules := [{ kind := .permission, who := "person", what := "use malt as enzyme to hydrolyze starch or starch-derived polysaccharides", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/9", some 72⟩, ⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used as an enzyme as defined in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1443a», "c/2", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "use malt in food exceeding current good manufacturing practice", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "levels not to exceed current good" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s207_41 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s207.41»,
+noncomputable def c_s184_1444 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1444»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s207.41», "a", some 0⟩, rules := [{ kind := .duty, who := "registrant", what := "list each drug manufactured, repacked, relabeled, salvaged", refs := [⟨UsLaw.Cfr.T21.«s207.41», "c/1", some 3⟩, ⟨UsLaw.Cfr.T21.«s207.41», "c/2", some 4⟩], quote := "Each registrant must list each drug" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.41», "b", some 1⟩, rules := [{ kind := .duty, who := "registrants", what := "provide drug listing information in accordance with regulations", refs := [⟨UsLaw.Cfr.T21.«s207.49», "", none⟩, ⟨UsLaw.Cfr.T21.«s207.53», "", none⟩, ⟨UsLaw.Cfr.T21.«s207.54», "", none⟩], quote := "Registrants must provide listing information for" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.41», "c/1", some 3⟩, rules := [{ kind := .duty, who := "registrant", what := "list private label drug using distributor labeler code", quote := "each registrant must list each drug" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.41», "c/2", some 4⟩, rules := [{ kind := .duty, who := "registrant", what := "list human drug using registrant labeler code", scope := "human drugs", quote := "each registrant must list each human" }] }],
-    worded := [some 0, some 1, some 3, some 4] }
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1444», "a", some 0⟩, rules := [{ kind := .definition, who := "Maltodextrin", what := "nonsweet nutritive saccharide polymer D.E. less than 20", quote := "Maltodextrin ((C6H10O5)n, CAS Reg." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1444», "b/1", some 2⟩, rules := [{ kind := .duty, who := "maltodextrin derived from corn starch", what := "be of a purity suitable for its intended use", refs := [⟨UsLaw.Cfr.T21.«s184.1444», "a", some 0⟩], quote := "must be of a purity suitable for" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1444», "b/2", some 3⟩, rules := [{ kind := .duty, who := "maltodextrin derived from potato starch", what := "meet specifications of Food Chemicals Codex, 3d ed., 3d supp.", refs := [⟨UsLaw.Cfr.T21.«s184.1444», "a", some 0⟩, ⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "meets the specifications of the Food Chemicals Codex, 3d ed., 3d supp." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1444», "b/3", some 4⟩, rules := [{ kind := .duty, who := "maltodextrin derived from rice starch", what := "meet specifications of Food Chemicals Codex, 4th ed.", refs := [⟨UsLaw.Cfr.T21.«s184.1444», "a", some 0⟩, ⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "meets the specifications of the Food Chemicals Codex, 4th ed." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1444», "c", some 5⟩, rules := [{ kind := .permission, who := "person", what := "use maltodextrin in food with no limitation beyond current GMP", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used in food with no limitation other" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1444», "d", some 6⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "deemed nonexistent or waived for different uses", quote := "Prior sanctions for this ingredient different" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s207_45 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s207.45»,
+noncomputable def c_s184_1445 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1445»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s207.45», "", none⟩, rules := [{ kind := .duty, who := "registrant", what := "submit drug listing information within 3 days", when := "within 3 days of registration", amt := "3 days", quote := "must be submitted no later than" }] }],
-    worded := [none] }
-
-noncomputable def c_s207_49 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s207.49»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s207.49», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.49», "a/1", some 1⟩, rules := [{ kind := .duty, who := "registrant", what := "provide appropriate NDCs including package code variations and labeler code", refs := [⟨UsLaw.Cfr.T21.«s207.33», "", none⟩], quote := "must provide the following listing information" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.49», "a/2", some 2⟩, rules := [{ kind := .duty, who := "registrant", what := "provide package type and volume corresponding to NDC package segment", quote := "Package type and volume information corresponding" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.49», "a/3", some 3⟩, rules := [{ kind := .duty, who := "registrant", what := "provide listed drug established name and proprietary name", quote := "listed drug's established name and proprietary" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.49», "a/4", some 4⟩, rules := [{ kind := .duty, who := "registrant", what := "provide name and quantity of each active pharmaceutical ingredient", quote := "name and quantity of each active" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.49», "a/5", some 5⟩, rules := [{ kind := .duty, who := "registrant", what := "provide name of each inactive ingredient and confidentiality assertions", quote := "name of each inactive ingredient in" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.49», "a/6", some 6⟩, rules := [{ kind := .duty, who := "registrant", what := "provide dosage form", quote := "The dosage form" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.49», "a/7", some 7⟩, rules := [{ kind := .duty, who := "registrant", what := "provide approved US application number if any", quote := "approved U.S. application number, if" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.49», "a/8", some 8⟩, rules := [{ kind := .duty, who := "registrant", what := "provide drug type", quote := "The drug type (e.g., as" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.49», "a/9", some 9⟩, rules := [{ kind := .duty, who := "registrant", what := "provide Drug Master File or Veterinary Master File number", cond := ["drug is an unfinished drug"], quote := "number assigned to the Drug Master" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.49», "a/10", some 10⟩, rules := [{ kind := .duty, who := "registrant", what := "provide drug size, shape, color, scoring, and code imprint", cond := ["drug subject to imprinting requirements of part 206"], refs := [⟨UsLaw.Cfr.T21.«s206.7», "b", some 5⟩], quote := "drug's size, shape, color, scoring" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.49», "a/11", some 11⟩, rules := [{ kind := .duty, who := "registrant", what := "provide route or routes of administration of the drug", quote := "route or routes of administration of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.49», "a/12", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.49», "a/12/i", some 13⟩, rules := [{ kind := .duty, who := "registrant", what := "provide name, UFI, and operation type for manufacturing establishment", quote := "name and Unique Facility Identifier of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.49», "a/12/ii", some 14⟩, rules := [{ kind := .duty, who := "registrant", what := "provide name, UFI, and operation type for every other manufacturing establishment", quote := "name and Unique Facility Identifier of every" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.49», "a/13", some 15⟩, rules := [{ kind := .duty, who := "registrant", what := "provide schedule of drug under Controlled Substances Act section 202", quote := "schedule of the drug under section" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.49», "a/14", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.49», "a/14/i", some 17⟩, rules := [{ kind := .duty, who := "registrant", what := "provide representative sampling of advertisements", cond := ["human prescription drug not subject to FDCA 505 or PHSA 351"], quote := "representative sampling of advertisements for a" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.49», "a/14/ii", some 18⟩, rules := [{ kind := .duty, who := "registrant", what := "submit copy of all advertisements within 30 days of request", cond := ["FDA requests for good cause"], refs := [⟨UsLaw.Cfr.T21.«s202.1», "l/1", some 90⟩], quote := "copy of all advertisements for a" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.49», "a/15", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.49», "a/15/i", some 20⟩, rules := [{ kind := .duty, who := "registrant", what := "provide all current labeling and content of labeling", cond := ["human prescription drug"], exc := ["manufactured exclusively for private label distribution"], refs := [⟨UsLaw.Cfr.T21.«s207.1», "", none⟩], quote := "All current labeling except that only" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.49», "a/15/ii/A", some 22⟩, rules := [{ kind := .duty, who := "registrant", what := "provide all current labeling and content of labeling", cond := ["human nonprescription drug subject to FDCA 505 or PHSA 351"], exc := ["manufactured exclusively for private label distribution"], refs := [⟨UsLaw.Cfr.T21.«s207.1», "", none⟩], quote := "all current labeling, except that only" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.49», "a/15/ii/B", some 23⟩, rules := [{ kind := .duty, who := "registrant", what := "provide current label, package insert, sampling of other labeling, and content", cond := ["human nonprescription drug not subject to FDCA 505 or PHSA 351"], exc := ["manufactured exclusively for private label distribution"], refs := [⟨UsLaw.Cfr.T21.«s207.1», "", none⟩], quote := "current label (except that only one" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.49», "a/15/iii/A", some 25⟩, rules := [{ kind := .duty, who := "registrant", what := "provide copy of all current labeling and content of labeling", cond := ["animal drug subject to FDCA section 512"], exc := ["manufactured exclusively for private label distribution"], refs := [⟨UsLaw.Cfr.T21.«s207.1», "", none⟩], quote := "copy of all current labeling (except" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.49», "a/15/iii/B", some 26⟩, rules := [{ kind := .duty, who := "registrant", what := "provide current label, package insert, content, and sampling of labeling", cond := ["animal drug not subject to FDCA section 512"], exc := ["manufactured exclusively for private label distribution"], refs := [⟨UsLaw.Cfr.T21.«s207.1», "", none⟩], quote := "copy of the current label (except" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.49», "a/15/iv", some 27⟩, rules := [{ kind := .duty, who := "registrant", what := "provide label if any", cond := ["other listed drug including unfinished drug"], exc := ["manufactured exclusively for private label distribution"], quote := "label (if any), except that only" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.49», "a/16", some 28⟩, rules := [{ kind := .duty, who := "registrant", what := "include specified information in private label listing submissions", refs := [⟨UsLaw.Cfr.T21.«s207.41», "c/2", some 4⟩, ⟨UsLaw.Cfr.T21.«s207.49», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s207.49», "a/14", some 16⟩], quote := "must include all information specified in" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.49», "a/16/i", some 29⟩, rules := [{ kind := .duty, who := "registrant", what := "provide appropriate NDCs including private label distributor code and package variations", refs := [⟨UsLaw.Cfr.T21.«s207.33», "", none⟩], quote := "appropriate NDC(s) (as described in" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.49», "a/16/ii", some 30⟩, rules := [{ kind := .duty, who := "registrant", what := "provide name, mailing address, telephone number, and email of distributor", quote := "name, mailing address, telephone number, and" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.49», "a/16/iii", some 31⟩, rules := [{ kind := .duty, who := "registrant", what := "provide labeling accompanying private label distributor product", refs := [⟨UsLaw.Cfr.T21.«s207.49», "a/15", some 19⟩, ⟨UsLaw.Cfr.T21.«s207.49», "a/16/i", some 29⟩], quote := "labeling as described in paragraph (a)(15)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.49», "b", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.49», "b/1", some 33⟩, rules := [{ kind := .permission, who := "registrant", what := "provide drug over-the-counter monograph reference", quote := "requested, but not required, to provide" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.49», "b/2", some 34⟩, rules := [{ kind := .permission, who := "registrant", what := "provide date drug was or will be commercially distributed", quote := "date on which the drug was" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 22, some 23, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34] }
-
-noncomputable def c_s207_5 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s207.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s207.5», "", none⟩, rules := [{ kind := .purpose, who := "FDA", what := "identify establishments, maintain drug inventory, enforce FD&C Act", quote := "Establishment registration information helps FDA identify" }] }],
-    worded := [none] }
-
-noncomputable def c_s207_53 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s207.53»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s207.53», "", none⟩, rules := [{ kind := .duty, who := "registrant", what := "provide listing information for each drug repacked or relabeled", quote := "Each registrant must provide the following" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.53», "a", some 0⟩, rules := [{ kind := .duty, who := "registrant", what := "provide appropriate NDCs including labeler code and package code variations", refs := [⟨UsLaw.Cfr.T21.«s207.33», "", none⟩], quote := "appropriate NDC(s), as described in § 207.33" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.53», "b", some 1⟩, rules := [{ kind := .duty, who := "registrant", what := "provide source NDC associated with repacked or relabeled drug NDC", exc := ["medical gases"], refs := [⟨UsLaw.Cfr.T21.«s207.53», "a", some 0⟩], quote := "NDC assigned to each finished drug" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.53», "c", some 2⟩, rules := [{ kind := .duty, who := "registrant", what := "provide establishment name, UFI, and repacking or relabeling operation type", refs := [⟨UsLaw.Cfr.T21.«s207.53», "a", some 0⟩], quote := "name and Unique Facility Identifier of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.53», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.53», "d/1", some 4⟩, rules := [{ kind := .duty, who := "registrant", what := "provide all current labeling and content of labeling", cond := ["human prescription drug"], exc := ["repacked or relabeled exclusively for private label distribution"], refs := [⟨UsLaw.Cfr.T21.«s207.1», "", none⟩, ⟨UsLaw.Cfr.T21.«s207.53», "a", some 0⟩], quote := "All current labeling for the repacked" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.53», "d/2/i", some 6⟩, rules := [{ kind := .duty, who := "registrant", what := "provide all current labeling and content of labeling", cond := ["human nonprescription drug subject to FDCA 505 or PHSA 351"], exc := ["repacked or relabeled exclusively for private label distribution"], refs := [⟨UsLaw.Cfr.T21.«s207.1», "", none⟩, ⟨UsLaw.Cfr.T21.«s207.53», "a", some 0⟩], quote := "all current labeling, except that only" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.53», "d/2/ii", some 7⟩, rules := [{ kind := .duty, who := "registrant", what := "provide current label, package insert, sampling of other labeling, and content", cond := ["human nonprescription drug not subject to FDCA 505 or PHSA 351"], exc := ["repacked or relabeled exclusively for private label distribution"], refs := [⟨UsLaw.Cfr.T21.«s207.1», "", none⟩, ⟨UsLaw.Cfr.T21.«s207.53», "a", some 0⟩], quote := "current label (except that only one" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.53», "d/3/i", some 9⟩, rules := [{ kind := .duty, who := "registrant", what := "provide copy of all current labeling and content of labeling", cond := ["animal drug subject to FDCA section 512"], exc := ["repacked or relabeled exclusively for private label distribution"], refs := [⟨UsLaw.Cfr.T21.«s207.1», "", none⟩, ⟨UsLaw.Cfr.T21.«s207.53», "a", some 0⟩], quote := "copy of all current labeling (except" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.53», "d/3/ii", some 10⟩, rules := [{ kind := .duty, who := "registrant", what := "provide current label, package insert, content, and sampling of labeling", cond := ["animal drug not subject to FDCA section 512"], exc := ["repacked or relabeled exclusively for private label distribution"], refs := [⟨UsLaw.Cfr.T21.«s207.1», "", none⟩, ⟨UsLaw.Cfr.T21.«s207.53», "a", some 0⟩], quote := "copy of the current label (except" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.53», "d/4", some 11⟩, rules := [{ kind := .duty, who := "registrant", what := "provide label if any", cond := ["other listed drug including unfinished drug"], exc := ["repacked or relabeled exclusively for private label distribution"], refs := [⟨UsLaw.Cfr.T21.«s207.53», "a", some 0⟩], quote := "label (if any), except that only" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.53», "e/1", some 13⟩, rules := [{ kind := .duty, who := "registrant", what := "provide representative sampling of advertisements", cond := ["human prescription drug not subject to FDCA 505 or PHSA 351"], quote := "representative sampling of advertisements for a" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.53», "e/2", some 14⟩, rules := [{ kind := .duty, who := "registrant", what := "submit copy of all advertisements within 30 days of request", cond := ["FDA requests for good cause"], refs := [⟨UsLaw.Cfr.T21.«s202.1», "l/1", some 90⟩, ⟨UsLaw.Cfr.T21.«s207.53», "e/1", some 13⟩], quote := "copy of all advertisements for a" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.53», "f", some 15⟩, rules := [{ kind := .duty, who := "registrant", what := "include specified information for private label distributor products", refs := [⟨UsLaw.Cfr.T21.«s207.41», "c/2", some 4⟩, ⟨UsLaw.Cfr.T21.«s207.53», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s207.53», "e", some 12⟩], quote := "must include information specified in § 207.53(b)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.53», "f/1", some 16⟩, rules := [{ kind := .duty, who := "registrant", what := "provide appropriate NDCs including private label distributor code and package variations", refs := [⟨UsLaw.Cfr.T21.«s207.33», "", none⟩], quote := "appropriate NDC(s) (as described in" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.53», "f/2", some 17⟩, rules := [{ kind := .duty, who := "registrant", what := "provide name, mailing address, telephone number, and email of distributor", quote := "name, mailing address, telephone number, and" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.53», "f/3", some 18⟩, rules := [{ kind := .duty, who := "registrant", what := "provide labeling accompanying private label distributor product", refs := [⟨UsLaw.Cfr.T21.«s207.53», "d/1", some 4⟩, ⟨UsLaw.Cfr.T21.«s207.53», "d/4", some 11⟩, ⟨UsLaw.Cfr.T21.«s207.53», "f/1", some 16⟩], quote := "labeling as described in paragraphs (d)(1)" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s207_54 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s207.54»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s207.54», "", none⟩, rules := [{ kind := .procedure, who := "registrant", what := "list salvaging drug under 207.53 if also relabeling or repacking", refs := [⟨UsLaw.Cfr.T21.«s207.53», "", none⟩], quote := "must list the drug it relabels" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.54», "a", some 0⟩, rules := [{ kind := .duty, who := "registrant performing only salvaging", what := "provide NDC assigned immediately before receipt for salvaging", quote := "NDC assigned to the drug immediately" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.54», "b", some 1⟩, rules := [{ kind := .duty, who := "registrant performing only salvaging", what := "provide lot number and expiration date of salvaged drug product", quote := "lot number and expiration date of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.54», "c", some 2⟩, rules := [{ kind := .duty, who := "registrant performing only salvaging", what := "provide name and UFI for each establishment where drug is salvaged", quote := "name and Unique Facility Identifier for" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s207_55 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s207.55»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s207.55», "", none⟩, rules := [{ kind := .duty, who := "registrant", what := "state basis for belief drug is not subject to specified provisions", when := "upon FDA request", quote := "registrant must briefly state the basis" }] }],
-    worded := [none] }
-
-noncomputable def c_s207_57 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s207.57»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s207.57», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.57», "a", some 0⟩, rules := [{ kind := .duty, who := "registrant", what := "provide listing information at annual registration for previously unlisted drugs", quote := "must provide listing information at the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.57», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.57», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "registrant", what := "provide listing information each June and December for unlisted drugs", when := "each June and December", refs := [⟨UsLaw.Cfr.T21.«s207.49», "", none⟩, ⟨UsLaw.Cfr.T21.«s207.53», "", none⟩, ⟨UsLaw.Cfr.T21.«s207.54», "", none⟩], quote := "Provide listing information, in accordance with" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.57», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "registrant", what := "submit discontinuation date and expiration date of last lot", when := "each June and December", quote := "Submit the date that they discontinued" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.57», "b/1/iii", some 5⟩, rules := [{ kind := .duty, who := "registrant", what := "submit resumption date and required listing information for discontinued drug", when := "each June and December", quote := "Submit the date that they resumed" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.57», "b/1/iv", some 6⟩, rules := [{ kind := .duty, who := "registrant", what := "submit material changes in previously submitted listing information", when := "each June and December", refs := [⟨UsLaw.Cfr.T21.«s207.49», "", none⟩, ⟨UsLaw.Cfr.T21.«s207.53», "", none⟩, ⟨UsLaw.Cfr.T21.«s207.54», "", none⟩], quote := "Submit any material changes in any" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.57», "b/2", some 7⟩, rules := [{ kind := .duty, who := "registrant", what := "certify no changes occurred since last review and update", cond := ["no reportable changes occurred"], exc := ["drug discontinued and 207.57(b)(1)(ii) info received"], when := "each June and December", refs := [⟨UsLaw.Cfr.T21.«s207.57», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T21.«s207.57», "b/1/iv", some 6⟩, ⟨UsLaw.Cfr.T21.«s207.29», "b", some 4⟩], quote := "certify that no changes subject to" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.57», "c", some 8⟩, rules := [{ kind := .purpose, who := "registrant", what := "encourage prior listing submission and prompt updating of listing changes", quote := "encouraged to submit listing information for" }] }],
-    worded := [none, some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s207_61 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s207.61»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s207.61», "a/1", some 1⟩, rules := [{ kind := .duty, who := "submitter", what := "transmit information to FDA electronically using electronic drug registration system", exc := ["waiver granted under 207.65"], refs := [⟨UsLaw.Cfr.T21.«s207.65», "", none⟩], quote := "all information submitted under this part" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.61», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.61», "a/2/i", some 3⟩, rules := [{ kind := .exemption, who := "advertisements and labeling", what := "part 11 requirements in 11.10(a), (c)-(h), (k) and 11.30 do not apply", refs := [⟨UsLaw.Cfr.T21.«s11.10», "", none⟩, ⟨UsLaw.Cfr.T21.«s11.30», "", none⟩], quote := "exempt from the requirements in § 11.10(a)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.61», "a/2/ii", some 4⟩, rules := [{ kind := .exemption, who := "other submitted information", what := "part 11 requirements in 11.10(b), (c), (e) and 11.30 do not apply", refs := [⟨UsLaw.Cfr.T21.«s11.10», "", none⟩, ⟨UsLaw.Cfr.T21.«s11.30», "", none⟩], quote := "exempt from the requirements in § 11.10(b)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.61», "b", some 5⟩, rules := [{ kind := .duty, who := "submitter", what := "provide registration and listing information and content of labeling in English", refs := [⟨UsLaw.Cfr.T21.«s201.15», "c", some 11⟩], quote := "must be provided in the English" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s207_65 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s207.65»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s207.65», "a", some 0⟩, rules := [{ kind := .duty, who := "submitter", what := "transmit information electronically unless waiver granted prior to submission due date", refs := [⟨UsLaw.Cfr.T21.«s207.61», "a", some 0⟩], quote := "transmitted to FDA electronically in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.65», "b", some 1⟩, rules := [{ kind := .procedure, who := "submitter", what := "submit waiver request in writing with reasons and contact info to SPL Coordinator", quote := "must be submitted in writing and" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.65», "c", some 2⟩, rules := [{ kind := .power, who := "FDA", what := "limit waiver duration, specify terms, and provide submission instructions", cond := ["waiver request is granted"], quote := "may limit its duration and will" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s207_69 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s207.69»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s207.69», "a", some 0⟩, rules := [{ kind := .duty, who := "registrant", what := "designate an official contact for each establishment", quote := "must designate an official contact for" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.69», "a/1", some 1⟩, rules := [{ kind := .duty, who := "official contact", what := "ensure accuracy of registration and listing information", quote := "Ensuring the accuracy of registration and" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.69», "a/2", some 2⟩, rules := [{ kind := .duty, who := "official contact", what := "review, disseminate, route, and respond to communications from FDA", quote := "Reviewing, disseminating, routing, and responding" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.69», "b", some 3⟩, rules := [{ kind := .duty, who := "foreign establishment registrant", what := "designate a single physically present United States agent residing or maintaining business", quote := "must designate a single United States" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.69», "b/1", some 4⟩, rules := [{ kind := .duty, who := "United States agent", what := "review, disseminate, route, and respond to communications from FDA", quote := "Reviewing, disseminating, routing, and responding" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.69», "b/2", some 5⟩, rules := [{ kind := .duty, who := "United States agent", what := "respond to questions concerning drugs imported or offered for import", quote := "Responding to questions concerning those drugs" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.69», "b/3", some 6⟩, rules := [{ kind := .duty, who := "United States agent", what := "assist FDA in scheduling inspections", quote := "Assisting FDA in scheduling inspections" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.69», "b/4", some 7⟩, rules := [{ kind := .effect, who := "FDA", what := "providing documents to US agent is equivalent to providing to foreign registrant", quote := "equivalent to providing the same information" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s207_77 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s207.77»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s207.77», "a", some 0⟩, rules := [{ kind := .effect, who := "registration or listing", what := "does not denote approval or lawful marketability", quote := "does not denote approval of the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.77», "b", some 1⟩, rules := [{ kind := .effect, who := "FDA acceptance or NDC assignment", what := "does not denote approval or lawful marketability; misleading representation constitutes misbranding", refs := [⟨UsLaw.Cfr.T21.«s207.37», "", none⟩], quote := "does not denote approval of the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.77», "c", some 2⟩, rules := [{ kind := .effect, who := "registration or listing", what := "does not constitute drug determination under FDCA 201(g)(1)", quote := "Neither registration nor listing constitutes a" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s207_81 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s207.81»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s207.81», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.81», "a/1", some 1⟩, rules := [{ kind := .effect, who := "establishment registration information", what := "available for public disclosure upon request or at FDA discretion", exc := ["exempt under 207.81(b) or (c)"], refs := [⟨UsLaw.Cfr.T21.«s207.81», "b", some 3⟩, ⟨UsLaw.Cfr.T21.«s207.81», "c", some 7⟩], quote := "All establishment registration information, and" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.81», "a/2", some 2⟩, rules := [{ kind := .effect, who := "drug listing information", what := "available for public disclosure after drug is marketed", exc := ["exempt under 207.81(b) or (c)"], when := "after drug is marketed", refs := [⟨UsLaw.Cfr.T21.«s207.33», "", none⟩, ⟨UsLaw.Cfr.T21.«s207.49», "", none⟩, ⟨UsLaw.Cfr.T21.«s207.53», "", none⟩, ⟨UsLaw.Cfr.T21.«s207.54», "", none⟩, ⟨UsLaw.Cfr.T21.«s207.57», "", none⟩, ⟨UsLaw.Cfr.T21.«s207.81», "b", some 3⟩, ⟨UsLaw.Cfr.T21.«s207.81», "c", some 7⟩], quote := "After a drug is marketed, information" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.81», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.81», "b/1", some 4⟩, rules := [{ kind := .prohibition, who := "FDA", what := "publicly disclose information submitted under 207.55", exc := ["publicly available or confidentiality inconsistent with public health"], refs := [⟨UsLaw.Cfr.T21.«s207.55», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.81», "b/2", some 5⟩, rules := [{ kind := .prohibition, who := "FDA", what := "publicly disclose inactive ingredient names with valid confidentiality assertion", exc := ["publicly available or confidentiality inconsistent with public health"], refs := [⟨UsLaw.Cfr.T21.«s207.49», "a/5", some 5⟩, ⟨UsLaw.Cfr.T21.«s20.61», "", none⟩], quote := "names of any inactive ingredients submitted" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.81», "b/3", some 6⟩, rules := [{ kind := .prohibition, who := "FDA", what := "publicly disclose drug listing information obtained under specified provisions", exc := ["publicly available or confidentiality inconsistent with public health"], refs := [⟨UsLaw.Cfr.T21.«s207.49», "a/9", some 9⟩, ⟨UsLaw.Cfr.T21.«s207.49», "a/12", some 12⟩, ⟨UsLaw.Cfr.T21.«s207.53», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s207.53», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s207.54», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s207.54», "c", some 2⟩], quote := "Drug listing information obtained under §" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.81», "c", some 7⟩, rules := [{ kind := .power, who := "FDA", what := "exempt specific information from public disclosure on case-by-case basis", refs := [⟨UsLaw.Cfr.T21.«s207.81», "a", some 0⟩], quote := "may determine, in limited circumstances and" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s207_9 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s207.9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s207.9», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.9», "a/1", some 1⟩, rules := [{ kind := .effect, who := "domestic manufacturers, repackers, relabelers, salvagers", what := "subject to part 207", exc := ["exempt under section 510(g) or 207.13"], refs := [⟨UsLaw.Cfr.T21.«s207.13», "", none⟩], quote := "Domestic manufacturers, domestic repackers, domestic relabelers" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.9», "a/2", some 2⟩, rules := [{ kind := .effect, who := "foreign manufacturers, repackers, relabelers, salvagers", what := "subject to part 207", exc := ["exempt under section 510(g) or 207.13"], refs := [⟨UsLaw.Cfr.T21.«s207.13», "", none⟩], quote := "Foreign manufacturers, foreign repackers, foreign relabelers" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.9», "a/3", some 3⟩, rules := [{ kind := .effect, who := "private label distributors", what := "subject to part 207", quote := "Private label distributors, because they must" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.9», "a/4", some 4⟩, rules := [{ kind := .effect, who := "BLA human drug establishments", what := "subject to part 207", exc := ["required to register under part 607"], refs := [⟨UsLaw.Cfr.T21.«s207.9», "a", some 0⟩], quote := "Establishments engaged in the manufacture, repacking" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.9», "a/5", some 5⟩, rules := [{ kind := .duty, who := "qualifying HCT/P establishments", what := "register and list HCT/Ps under part 207", refs := [⟨UsLaw.Cfr.T21.«s1271.20», "", none⟩], quote := "These establishments must register and list" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.9», "b", some 6⟩, rules := [{ kind := .exemption, who := "blood collection or processing establishments", what := "exempt from part 207", exc := ["establishment also manufactures other drugs"], refs := [⟨UsLaw.Cfr.T21.«s207.9», "b", some 6⟩], quote := "This part does not apply to" },
-        { kind := .duty, who := "blood establishments and test facilities", what := "register and list under part 607", quote := "must register and list under part" },
-        { kind := .duty, who := "manufacturers of licensed devices and biologicals", what := "register and list under part 607", quote := "Manufacturers of licensed devices and manufacturers" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s207.9», "c", some 7⟩, rules := [{ kind := .exemption, who := "medical device establishments", what := "exempt from part 207", quote := "This part does not apply to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s208_1 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s208.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s208.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "FDA", what := "sets patient labeling requirements for human prescription drugs posing significant public health concerns", quote := "sets forth requirements for patient labeling" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s208.1», "b", some 1⟩, rules := [{ kind := .purpose, who := "patient labeling", what := "provide information determined in writing as necessary for safe and effective use", quote := "purpose of patient labeling for human" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s208.1», "c", some 2⟩, rules := [{ kind := .duty, who := "FDA", what := "require patient labeling if one or more specified circumstances exist", refs := [⟨UsLaw.Cfr.T21.«s208.1», "c/1", some 3⟩, ⟨UsLaw.Cfr.T21.«s208.1», "c/2", some 4⟩, ⟨UsLaw.Cfr.T21.«s208.1», "c/3", some 5⟩], quote := "Patient labeling will be required if" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s208.1», "c/1", some 3⟩, rules := [{ kind := .effect, who := "circumstance", what := "patient labeling could help prevent serious adverse effects", quote := "labeling could help prevent serious adverse" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s208.1», "c/2", some 4⟩, rules := [{ kind := .effect, who := "circumstance", what := "drug has serious risks relative to benefits affecting use decision", quote := "drug product is one that has" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s208.1», "c/3", some 5⟩, rules := [{ kind := .effect, who := "circumstance", what := "drug is important to health and adherence is crucial to effectiveness", quote := "drug product is important to health" }] }],
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1445», "a", some 0⟩, rules := [{ kind := .definition, who := "Malt", what := "product of germinated barley", quote := "Malt is the product of barley (Hordeum" },
+        { kind := .definition, who := "Malt syrup and malt extract", what := "interchangeable terms for viscous concentrate of water extract of germinated barley", quote := "Malt syrup and malt extract are interchangeable" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1445», "b", some 1⟩, rules := [{ kind := .duty, who := "malt syrup (malt extract)", what := "be of a purity suitable for its intended use", refs := [⟨UsLaw.Cfr.T21.«s184.1445», "a", some 0⟩], quote := "must be of a purity suitable for" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1445», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1445», "c/1", some 3⟩, rules := [{ kind := .permission, who := "person", what := "use malt syrup as flavoring agent and adjuvant", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/12", some 75⟩, ⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used as a flavoring agent and adjuvant" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1445», "c/2", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "use malt syrup in food exceeding current good manufacturing practice", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "levels not to exceed current good" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1445», "d", some 5⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "deemed nonexistent or waived for different uses", quote := "Prior sanctions for this ingredient different" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s208_20 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s208.20»,
+noncomputable def c_s184_1446 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1446»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s208.20», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s208.20», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Medication Guide", what := "be written in nontechnical English and not promotional", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s208.20», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Medication Guide", what := "be scientifically accurate and not conflict with approved labeling", refs := [⟨UsLaw.Cfr.T21.«s201.57», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s208.20», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Medication Guide", what := "be specific and comprehensive", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s208.20», "a/4", some 4⟩, rules := [{ kind := .duty, who := "Medication Guide", what := "use type size no smaller than 10 points", exc := ["manufacturer name, address, or revision date"], amt := "10 points", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s208.20», "a/5", some 5⟩, rules := [{ kind := .duty, who := "Medication Guide", what := "be legible, clearly presented, and use highlighting where appropriate", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s208.20», "a/6", some 6⟩, rules := [{ kind := .duty, who := "Medication Guide", what := "include \"Medication Guide\" at top and verbatim FDA statement", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s208.20», "a/7", some 7⟩, rules := [{ kind := .duty, who := "Medication Guide", what := "show brand and established/proper name below Medication Guide", amt := "0.5 height of brand name", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s208.20», "b", some 8⟩, rules := [{ kind := .duty, who := "Medication Guide", what := "contain relevant headings in specified order with specified information", refs := [⟨UsLaw.Cfr.T21.«s208.20», "b/1", some 9⟩, ⟨UsLaw.Cfr.T21.«s208.20», "b/2", some 10⟩, ⟨UsLaw.Cfr.T21.«s208.20», "b/3", some 11⟩, ⟨UsLaw.Cfr.T21.«s208.20», "b/4", some 12⟩, ⟨UsLaw.Cfr.T21.«s208.20», "b/5", some 13⟩, ⟨UsLaw.Cfr.T21.«s208.20», "b/6", some 18⟩, ⟨UsLaw.Cfr.T21.«s208.20», "b/7", some 25⟩, ⟨UsLaw.Cfr.T21.«s208.20», "b/8", some 29⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s208.20», "b/1", some 9⟩, rules := [{ kind := .duty, who := "Medication Guide", what := "include brand/established name and phonetic spelling under heading", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s208.20», "b/2", some 10⟩, rules := [{ kind := .duty, who := "Medication Guide", what := "include heading and statement describing serious public health concern", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s208.20», "b/3", some 11⟩, rules := [{ kind := .duty, who := "Medication Guide", what := "include heading and indications identified in professional labeling", refs := [⟨UsLaw.Cfr.T21.«s201.57», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s208.20», "b/4", some 12⟩, rules := [{ kind := .duty, who := "Medication Guide", what := "include heading, contraindications information, and directions for patient action", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s208.20», "b/5", some 13⟩, rules := [{ kind := .duty, who := "Medication Guide", what := "include heading and information on proper drug use", refs := [⟨UsLaw.Cfr.T21.«s208.20», "b/5/i", some 14⟩, ⟨UsLaw.Cfr.T21.«s208.20», "b/5/ii", some 15⟩, ⟨UsLaw.Cfr.T21.«s208.20», "b/5/iii", some 16⟩, ⟨UsLaw.Cfr.T21.«s208.20», "b/5/iv", some 17⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s208.20», "b/5/i", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s208.20», "b/5/ii", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s208.20», "b/5/iii", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s208.20», "b/5/iv", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s208.20», "b/6", some 18⟩, rules := [{ kind := .duty, who := "Medication Guide", what := "include heading and specific precautions for proper use", refs := [⟨UsLaw.Cfr.T21.«s208.20», "b/6/i", some 19⟩, ⟨UsLaw.Cfr.T21.«s208.20», "b/6/ii", some 20⟩, ⟨UsLaw.Cfr.T21.«s208.20», "b/6/iii", some 21⟩, ⟨UsLaw.Cfr.T21.«s208.20», "b/6/iv", some 22⟩, ⟨UsLaw.Cfr.T21.«s208.20», "b/6/v", some 23⟩, ⟨UsLaw.Cfr.T21.«s208.20», "b/6/vi", some 24⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s208.20», "b/6/i", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s208.20», "b/6/ii", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s208.20», "b/6/iii", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s208.20», "b/6/iv", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s208.20», "b/6/v", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s208.20», "b/6/vi", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s208.20», "b/7", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s208.20», "b/7/i", some 26⟩, rules := [{ kind := .duty, who := "Medication Guide", what := "state adverse reactions reasonably likely to be caused", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s208.20», "b/7/ii", some 27⟩, rules := [{ kind := .duty, who := "Medication Guide", what := "state risk of developing dependence", cond := ["risk of developing dependence exists"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s208.20», "b/7/iii", some 28⟩, rules := [{ kind := .duty, who := "Medication Guide", what := "include verbatim side effects reporting statement", cond := ["drug approved under section 505"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s208.20», "b/8", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s208.20», "b/8/i", some 30⟩, rules := [{ kind := .duty, who := "Medication Guide", what := "include verbatim off-label statement, health professional reference, labeling reference", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s208.20», "b/8/ii", some 31⟩, rules := [{ kind := .duty, who := "Medication Guide", what := "state drug should not be used otherwise or shared", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s208.20», "b/8/iii", some 32⟩, rules := [{ kind := .duty, who := "Medication Guide", what := "include name and place of business of manufacturer/packer/distributor", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s208.20», "b/8/iv", some 33⟩, rules := [{ kind := .duty, who := "Medication Guide", what := "include date of most recent revision after last section", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s208.20», "b/9", some 34⟩, rules := [{ kind := .permission, who := "Medication Guide", what := "intersperse additional headings and subheadings throughout guide", cond := ["appropriate"], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34] }
-
-noncomputable def c_s208_24 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s208.24»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s208.24», "a", some 0⟩, rules := [{ kind := .duty, who := "manufacturer", what := "obtain FDA approval before Medication Guide is distributed", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s208.24», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s208.24», "b/1", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide Medication Guides in sufficient numbers to supply patients", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s208.24», "b/2", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide means to produce Medication Guides in sufficient numbers", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s208.24», "c", some 4⟩, rules := [{ kind := .duty, who := "distributor or packer", what := "provide Medication Guides or production means to authorized dispensers", cond := ["received guides or means under paragraph (b)"], refs := [⟨UsLaw.Cfr.T21.«s208.24», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s208.24», "d", some 5⟩, rules := [{ kind := .duty, who := "labeler", what := "instruct dispenser to provide Medication Guide to each patient", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s208.24», "e", some 6⟩, rules := [{ kind := .duty, who := "authorized dispenser", what := "provide Medication Guide directly to each patient when dispensed", exc := ["exemption applies under § 208.26"], refs := [⟨UsLaw.Cfr.T21.«s208.26», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s208.24», "f", some 7⟩, rules := [{ kind := .exemption, who := "authorized dispenser or wholesaler", what := "exempt from FD&C Act section 510 registration and listing", cond := ["acting solely under this part"], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s208_26 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s208.26»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s208.26», "a", some 0⟩, rules := [{ kind := .power, who := "FDA", what := "exempt or defer Medication Guide requirement", exc := ["requirement is in § 208.20(a)(2) or (a)(6)"], refs := [⟨UsLaw.Cfr.T21.«s208.20», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s208.20», "a/6", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s208.26», "b", some 1⟩, rules := [{ kind := .power, who := "licensed practitioner", what := "direct that Medication Guide not be provided to patient", cond := ["practitioner determines guide contrary to patient's best interest"], quote := "" },
-        { kind := .duty, who := "authorized dispenser", what := "provide Medication Guide to patient requesting information when dispensed", cond := ["patient requests information"], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s208_3 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s208.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s208.3», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s208.3», "a", some 0⟩, rules := [{ kind := .definition, who := "Authorized dispenser", what := "licensed individual permitted to provide drug products on prescription", scope := "/us/cfr/t21/pt208", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s208.3», "b", some 1⟩, rules := [{ kind := .definition, who := "Dispense to patients", what := "delivering prescription drug product to patient or agent", scope := "/us/cfr/t21/pt208", refs := [⟨UsLaw.Cfr.T21.«s208.3», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s208.3», "b/2", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s208.3», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s208.3», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s208.3», "c", some 4⟩, rules := [{ kind := .definition, who := "Distribute", what := "delivering, other than by dispensing, drug product", scope := "/us/cfr/t21/pt208", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s208.3», "d", some 5⟩, rules := [{ kind := .definition, who := "Distributor", what := "person who distributes a drug product", scope := "/us/cfr/t21/pt208", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s208.3», "e", some 6⟩, rules := [{ kind := .definition, who := "Drug product", what := "finished active dosage form and includes biological product", scope := "/us/cfr/t21/pt208", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s208.3», "f", some 7⟩, rules := [{ kind := .definition, who := "Licensed practitioner", what := "individual permitted by jurisdiction to prescribe drug products", scope := "/us/cfr/t21/pt208", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s208.3», "g", some 8⟩, rules := [{ kind := .definition, who := "Manufacturer", what := "manufacturer under § 201.1 or applicant under § 314.3(b)", scope := "/us/cfr/t21/pt208", refs := [⟨UsLaw.Cfr.T21.«s201.1», "", none⟩, ⟨UsLaw.Cfr.T21.«s314.3», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s600.3», "t", some 28⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s208.3», "h", some 9⟩, rules := [{ kind := .definition, who := "Medication Guide", what := "FDA-approved patient labeling conforming to this part", scope := "/us/cfr/t21/pt208", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s208.3», "i", some 10⟩, rules := [{ kind := .definition, who := "Packer", what := "person who packages a drug product", scope := "/us/cfr/t21/pt208", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s208.3», "j", some 11⟩, rules := [{ kind := .definition, who := "Patient", what := "individual intended to use or having used drug product", scope := "/us/cfr/t21/pt208", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s208.3», "k", some 12⟩, rules := [{ kind := .definition, who := "Serious risk or serious adverse effect", what := "adverse drug experience or risk thereof under specified sections", scope := "/us/cfr/t21/pt208", refs := [⟨UsLaw.Cfr.T21.«s310.305», "", none⟩, ⟨UsLaw.Cfr.T21.«s312.32», "", none⟩, ⟨UsLaw.Cfr.T21.«s314.80», "", none⟩, ⟨UsLaw.Cfr.T21.«s600.80», "", none⟩], quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s209_1 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s209.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s209.1», "a", some 0⟩, rules := [{ kind := .effect, who := "/us/cfr/t21/pt209", what := "applies to section 505 drugs dispensed to consumers", exc := ["inpatient hospital dispensing or supervised home care"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s209.1», "b", some 1⟩, rules := [{ kind := .purpose, who := "FDA", what := "enable consumers to report prescription drug side effects", quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s209_10 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s209.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s209.10», "a", some 0⟩, rules := [{ kind := .duty, who := "authorized dispenser or pharmacy", what := "provide exact verbatim side effects statement with section 505 drug", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s209.10», "b", some 1⟩, rules := [{ kind := .duty, who := "authorized dispenser or pharmacy", what := "format side effects statement in single easy-to-read type style", quote := "" },
-        { kind := .duty, who := "authorized dispenser or pharmacy", what := "use type size no smaller than 6 points", cond := ["distributed under § 209.11(b)(1) or (b)(2)"], amt := "6 points", refs := [⟨UsLaw.Cfr.T21.«s209.11», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s209.11», "b/2", some 3⟩], quote := "" },
-        { kind := .duty, who := "authorized dispenser or pharmacy", what := "use type size no smaller than 10 points", cond := ["distributed under § 209.11(b)(3), (b)(4), or (b)(5)"], amt := "10 points", refs := [⟨UsLaw.Cfr.T21.«s209.11», "b/3", some 4⟩, ⟨UsLaw.Cfr.T21.«s209.11», "b/4", some 5⟩, ⟨UsLaw.Cfr.T21.«s209.11», "b/5", some 6⟩], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s209_11 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s209.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s209.11», "a", some 0⟩, rules := [{ kind := .duty, who := "authorized dispenser or pharmacy", what := "distribute side effects statement with new and refill prescriptions", cond := ["drug approved under section 505"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s209.11», "b", some 1⟩, rules := [{ kind := .duty, who := "authorized dispenser or pharmacy", what := "choose at least one specified option to distribute statement", refs := [⟨UsLaw.Cfr.T21.«s209.11», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s209.11», "b/2", some 3⟩, ⟨UsLaw.Cfr.T21.«s209.11», "b/3", some 4⟩, ⟨UsLaw.Cfr.T21.«s209.11», "b/4", some 5⟩, ⟨UsLaw.Cfr.T21.«s209.11», "b/5", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s209.11», "b/1", some 2⟩, rules := [{ kind := .permission, who := "authorized dispenser or pharmacy", what := "distribute statement on sticker attached to package or container", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s209.11», "b/2", some 3⟩, rules := [{ kind := .permission, who := "authorized dispenser or pharmacy", what := "distribute statement on preprinted pharmacy prescription vial cap", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s209.11», "b/3", some 4⟩, rules := [{ kind := .permission, who := "authorized dispenser or pharmacy", what := "distribute statement on separate sheet of paper", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s209.11», "b/4", some 5⟩, rules := [{ kind := .permission, who := "authorized dispenser or pharmacy", what := "distribute statement in consumer medication information", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s209.11», "b/5", some 6⟩, rules := [{ kind := .permission, who := "authorized dispenser or pharmacy", what := "distribute approved Medication Guide containing side effects statement", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s209_2 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s209.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s209.2», "", none⟩, rules := [{ kind := .definition, who := "Act", what := "Federal Food, Drug, and Cosmetic Act", scope := "/us/cfr/t21/pt209", refs := [⟨UsLaw.Usc.T21.«s301», "", none⟩], quote := "" },
-        { kind := .definition, who := "Authorized dispenser", what := "licensed individual permitted to provide drug products on prescription", scope := "/us/cfr/t21/pt209", quote := "" },
-        { kind := .definition, who := "Consumer medication information", what := "written information voluntarily provided by dispensing pharmacists", scope := "/us/cfr/t21/pt209", quote := "" },
-        { kind := .definition, who := "Medication Guide", what := "FDA-approved patient labeling conforming to part 208", scope := "/us/cfr/t21/pt209", quote := "" },
-        { kind := .definition, who := "Pharmacy", what := "regular and lawful prescription drug dispensing entity", scope := "/us/cfr/t21/pt209", quote := "" },
-        { kind := .definition, who := "Side effects statement", what := "verbatim call-doctor-or-report-to-FDA statement", scope := "/us/cfr/t21/pt209", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s210_1 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s210.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s210.1», "a", some 0⟩, rules := [{ kind := .effect, who := "regulations", what := "set minimum cGMP for manufacturing, processing, packing, or holding", scope := "/us/cfr/t21/pt210, /us/cfr/t21/pt211, /us/cfr/t21/pt213, /us/cfr/t21/pt225, /us/cfr/t21/pt226", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s210.1», "b", some 1⟩, rules := [{ kind := .effect, who := "noncompliant drug", what := "deemed adulterated under section 501(a)(2)(B) of the act", cond := ["noncompliant with part 210, 211, 213, 225, or 226"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s210.1», "c", some 2⟩, rules := [{ kind := .duty, who := "owners and operators of HCT/P drug establishments", what := "comply with donor-eligibility and CGTP procedures in part 1271", scope := "/us/cfr/t21/pt1271/sbC, /us/cfr/t21/pt1271/sbD", refs := [⟨UsLaw.Cfr.T21.«s1271.3», "d", some 5⟩], quote := "" },
-        { kind := .effect, who := "noncompliant HCT/P drug", what := "deemed adulterated under section 501(a)(2)(B) of the act", cond := ["failure to comply with specified regulations"], quote := "" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s210_2 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s210.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s210.2», "a", some 0⟩, rules := [{ kind := .effect, who := "cGMP regulations", what := "supplement each other; specific regulation supersedes general regulation on conflict", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s210.2», "b", some 1⟩, rules := [{ kind := .duty, who := "person", what := "comply only with regulations applicable to operations engaged in", cond := ["engaging in only some operations"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s210.2», "c", some 2⟩, rules := [{ kind := .effect, who := "phase 1 investigational drug", what := "subject to 21 U.S.C. 351(a)(2)(B)", refs := [⟨UsLaw.Cfr.T21.«s312.21», "a", some 0⟩], quote := "" },
-        { kind := .exemption, who := "phase 1 investigational drug", what := "exempt from part 211 compliance", exc := ["marketed or made available for phase 2 or 3"], refs := [⟨UsLaw.Cfr.T21.«s312.21», "b", some 3⟩, ⟨UsLaw.Cfr.T21.«s312.21», "c", some 4⟩], quote := "" },
-        { kind := .duty, who := "sponsor", what := "comply with part 211 for phase 1 drug", cond := ["marketed or available for phase 2 or 3"], quote := "" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s210_3 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s210.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s210.3», "a", some 0⟩, rules := [{ kind := .effect, who := "everyone", what := "definitions in section 201 apply to these parts", scope := "/us/cfr/t21/pt210 /us/cfr/t21/pt211 /us/cfr/t21/pt225 /us/cfr/t21/pt226", quote := "definitions and interpretations contained in section 201" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s210.3», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s210.3», "b/1", some 2⟩, rules := [{ kind := .definition, who := "Act", what := "Federal Food, Drug, and Cosmetic Act, as amended", quote := "Federal Food, Drug, and Cosmetic Act" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s210.3», "b/2", some 3⟩, rules := [{ kind := .definition, who := "Batch", what := "specific quantity of material intended to have uniform character and quality", quote := "specific quantity of a drug or other" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s210.3», "b/3", some 4⟩, rules := [{ kind := .definition, who := "Component", what := "ingredient intended for use in drug product manufacture", quote := "ingredient intended for use in the manufacture" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s210.3», "b/4", some 5⟩, rules := [{ kind := .definition, who := "Drug product", what := "finished dosage form containing active ingredient or placebo", quote := "finished dosage form, for example, tablet" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s210.3», "b/5", some 6⟩, rules := [{ kind := .definition, who := "Fiber", what := "particulate contaminant with length at least three times its width", quote := "particulate contaminant with a length at least" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s210.3», "b/6", some 7⟩, rules := [{ kind := .definition, who := "Nonfiber releasing filter", what := "filter that will not release fibers after appropriate pretreatment", quote := "filter, which after appropriate pretreatment" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s210.3», "b/7", some 8⟩, rules := [{ kind := .definition, who := "Active ingredient", what := "component intended to furnish pharmacological activity or direct effect", quote := "component that is intended to furnish pharmacological" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s210.3», "b/8", some 9⟩, rules := [{ kind := .definition, who := "Inactive ingredient", what := "component other than an active ingredient", refs := [⟨UsLaw.Cfr.T21.«s210.3», "b/7", some 8⟩], quote := "component other than an active ingredient" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s210.3», "b/9", some 10⟩, rules := [{ kind := .definition, who := "In-process material", what := "material fabricated, compounded, blended, or derived for drug preparation", quote := "material fabricated, compounded, blended, or derived" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s210.3», "b/10", some 11⟩, rules := [{ kind := .definition, who := "Lot", what := "batch or specific portion with uniform character, or continuous process quantity", quote := "batch, or a specific identified portion" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s210.3», "b/11", some 12⟩, rules := [{ kind := .definition, who := "Lot number, control number, or batch number", what := "distinctive combination determining complete manufacturing and distribution history", quote := "distinctive combination of letters, numbers, or symbols" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s210.3», "b/12", some 13⟩, rules := [{ kind := .definition, who := "Manufacture, processing, packing, or holding of a drug product", what := "includes packaging, labeling, testing, and quality control operations", quote := "includes packaging and labeling operations, testing" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s210.3», "b/13", some 14⟩, rules := [{ kind := .definition, who := "medicated feed", what := "Type B or Type C medicated feed as defined in § 558.3", scope := "/us/cfr/t21/pt225", refs := [⟨UsLaw.Cfr.T21.«s558.3», "", none⟩], quote := "Type B or Type C medicated feed" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s210.3», "b/14", some 15⟩, rules := [{ kind := .definition, who := "medicated premix", what := "Type A medicated article as defined in § 558.3", scope := "/us/cfr/t21/pt226", refs := [⟨UsLaw.Cfr.T21.«s558.3», "", none⟩], quote := "Type A medicated article as defined" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s210.3», "b/15", some 16⟩, rules := [{ kind := .definition, who := "Quality control unit", what := "person or organizational element designated for quality control duties", quote := "person or organizational element designated by the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s210.3», "b/16", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s210.3», "b/16/i", some 18⟩, rules := [{ kind := .definition, who := "Strength", what := "concentration of the drug substance", quote := "concentration of the drug substance" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s210.3», "b/16/ii", some 19⟩, rules := [{ kind := .definition, who := "Strength", what := "potency, meaning the therapeutic activity of the drug product", quote := "potency, that is, the therapeutic activity" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s210.3», "b/17", some 20⟩, rules := [{ kind := .definition, who := "Theoretical yield", what := "quantity produced in absence of loss or error based on components", quote := "quantity that would be produced at any" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s210.3», "b/18", some 21⟩, rules := [{ kind := .definition, who := "Actual yield", what := "quantity that is actually produced at any appropriate phase", quote := "quantity that is actually produced at any" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s210.3», "b/19", some 22⟩, rules := [{ kind := .definition, who := "Percentage of theoretical yield", what := "ratio of actual yield to theoretical yield stated as a percentage", refs := [⟨UsLaw.Cfr.T21.«s210.3», "b/17", some 20⟩, ⟨UsLaw.Cfr.T21.«s210.3», "b/18", some 21⟩], quote := "ratio of the actual yield" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s210.3», "b/20", some 23⟩, rules := [{ kind := .definition, who := "Acceptance criteria", what := "product specifications and criteria necessary for accepting or rejecting lots", quote := "product specifications and acceptance/rejection criteria" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s210.3», "b/21", some 24⟩, rules := [{ kind := .definition, who := "Representative sample", what := "sample of units drawn on rational criteria portraying the material", quote := "sample that consists of a number of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s210.3», "b/22", some 25⟩, rules := [{ kind := .definition, who := "Gang-printed labeling", what := "labeling derived from sheet printed with more than one item", quote := "labeling derived from a sheet of material" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
-
-noncomputable def c_s211_1 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s211.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s211.1», "a", some 0⟩, rules := [{ kind := .effect, who := "minimum CGMP regulations", what := "govern drug product preparation for administration to humans or animals", refs := [⟨UsLaw.Cfr.T21.«s213.3», "b/12", some 13⟩], quote := "regulations in this part contain the minimum" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.1», "b", some 1⟩, rules := [{ kind := .effect, who := "specific CGMP regulations", what := "supplement Part 211 and supersede in case of conflict", scope := "/us/cfr/t21/pt211", quote := "supplement and do not supersede the regulations" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.1», "c", some 2⟩, rules := [{ kind := .exemption, who := "drug manufacturers", what := "Part 211 not enforced for certain food-based OTC drug products", cond := ["products and ingredients ordinarily marketed and consumed as food"], quote := "requirements in this part shall not be" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s211_100 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s211.100»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s211.100», "a", some 0⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "establish written procedures for production and process control", quote := "There shall be written procedures for" },
-        { kind := .duty, who := "quality control unit", what := "review and approve written production and process control procedures", quote := "reviewed and approved by the quality" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.100», "b", some 1⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "follow and document written production and process control procedures", quote := "Written production and process control procedures" },
-        { kind := .duty, who := "drug manufacturer", what := "record and justify any deviation from written procedures", quote := "deviation from the written procedures shall" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s211_101 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s211.101»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s211.101», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.101», "a", some 0⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "formulate batch intending not less than 100 percent active ingredient", amt := ">= 100%", quote := "The batch shall be formulated with" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.101», "b", some 1⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "weigh, measure, or subdivide components as appropriate", quote := "Components for drug product manufacturing shall" },
-        { kind := .duty, who := "drug manufacturer", what := "identify new component container with specified information upon transfer", quote := "the new container shall be identified" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.101», "b/1", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "identify new container with component name or item code", cond := ["component removed to another container"], quote := "Component name or item code;" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.101», "b/2", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "identify new container with receiving or control number", cond := ["component removed to another container"], quote := "Receiving or control number;" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.101», "b/3", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "identify new container with weight or measure", cond := ["component removed to another container"], quote := "Weight or measure in new container;" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.101», "b/4", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "identify new container with batch information", cond := ["component removed to another container"], quote := "Batch for which component was dispensed," }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.101», "c", some 6⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "adequately supervise weighing, measuring, or subdividing operations", quote := "operations for components shall be adequately" },
-        { kind := .duty, who := "second person", what := "examine each dispensed component container for release, weight, identity", exc := ["operations performed by automated equipment"], refs := [⟨UsLaw.Cfr.T21.«s211.68», "", none⟩], quote := "shall be examined by a second" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.101», "c/1", some 7⟩, rules := [{ kind := .duty, who := "second person", what := "examine container to assure component was released", quote := "The component was released by the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.101», "c/2", some 8⟩, rules := [{ kind := .duty, who := "second person", what := "examine container to assure correct weight or measure", quote := "The weight or measure is correct" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.101», "c/3", some 9⟩, rules := [{ kind := .duty, who := "one person", what := "assure release, weight, and identity when using automated equipment", refs := [⟨UsLaw.Cfr.T21.«s211.68», "", none⟩], quote := "only one person is needed to" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.101», "d", some 10⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "add component by one person and verify by second person", exc := ["components added by automated equipment"], refs := [⟨UsLaw.Cfr.T21.«s211.68», "", none⟩], quote := "Each component shall either be added" },
-        { kind := .duty, who := "drug manufacturer", what := "verify component addition by one person using automated equipment", refs := [⟨UsLaw.Cfr.T21.«s211.68», "", none⟩], quote := "only verified by one person." }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s211_103 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s211.103»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s211.103», "", none⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "determine actual yields and percentages of theoretical yield", when := "at conclusion of each phase", quote := "Actual yields and percentages of theoretical" },
-        { kind := .duty, who := "drug manufacturer", what := "calculate yield by one person and verify by second person", exc := ["yield calculated by automated equipment"], refs := [⟨UsLaw.Cfr.T21.«s211.68», "", none⟩], quote := "independently verified by a second person," },
-        { kind := .duty, who := "one person", what := "independently verify yield calculation performed by automated equipment", refs := [⟨UsLaw.Cfr.T21.«s211.68», "", none⟩], quote := "independently verified by one person." }] }],
-    worded := [none] }
-
-noncomputable def c_s211_105 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s211.105»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s211.105», "a", some 0⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "identify compounding containers, storage containers, lines, and equipment", quote := "shall be properly identified at all" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.105», "b", some 1⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "record distinctive equipment identification number or code in production record", quote := "Major equipment shall be identified by" },
-        { kind := .permission, who := "drug manufacturer", what := "use equipment name in lieu of identification number or code", cond := ["only one of type exists in facility"], quote := "name of the equipment may be" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s211_110 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s211.110»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s211.110», "a", some 0⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "establish and follow written procedures describing in-process controls", quote := "written procedures shall be established and" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.110», "a/1", some 1⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "include tablet or capsule weight variation monitoring in in-process control procedures", cond := ["appropriate"], quote := "Tablet or capsule weight variation" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.110», "a/2", some 2⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "include disintegration time monitoring in in-process control procedures", cond := ["appropriate"], quote := "Disintegration time" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.110», "a/3", some 3⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "include mixing adequacy monitoring in in-process control procedures", cond := ["appropriate"], quote := "Adequacy of mixing to assure uniformity" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.110», "a/4", some 4⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "include dissolution time and rate monitoring in in-process control procedures", cond := ["appropriate"], quote := "Dissolution time and rate" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.110», "a/5", some 5⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "include clarity, completeness, or pH monitoring in in-process control procedures", cond := ["appropriate"], quote := "Clarity, completeness, or pH of solutions" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.110», "a/6", some 6⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "include bioburden testing in in-process control procedures", cond := ["appropriate"], quote := "Bioburden testing" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.110», "b", some 7⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "derive valid in-process specifications consistent with final specifications", quote := "Valid in-process specifications for such characteristics" },
-        { kind := .duty, who := "drug manufacturer", what := "assure drug product and in-process material conform to specifications", quote := "Examination and testing of samples shall" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.110», "c", some 8⟩, rules := [{ kind := .duty, who := "quality control unit", what := "test in-process materials and approve or reject during production", quote := "In-process materials shall be tested for" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.110», "d", some 9⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "identify and control rejected in-process materials under quarantine system", quote := "Rejected in-process materials shall be identified" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s211_111 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s211.111»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s211.111», "", none⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "establish time limits for completion of production phases", quote := "time limits for the completion of" },
-        { kind := .permission, who := "drug manufacturer", what := "deviate from established time limits if quality is not compromised", quote := "Deviation from established time limits may" },
-        { kind := .duty, who := "drug manufacturer", what := "justify and document deviation from established time limits", quote := "Such deviation shall be justified and" }] }],
-    worded := [none] }
-
-noncomputable def c_s211_113 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s211.113»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s211.113», "a", some 0⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "establish and follow written procedures preventing objectionable microorganisms", scope := "drug products not required sterile", quote := "Appropriate written procedures, designed to prevent" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.113», "b", some 1⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "establish and follow procedures preventing microbiological contamination including validation", scope := "drug products purporting sterile", quote := "Appropriate written procedures, designed to prevent microbiological contamination" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s211_115 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s211.115»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s211.115», "a", some 0⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "establish and follow written procedures prescribing reprocessing system", quote := "Written procedures shall be established and" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.115», "b", some 1⟩, rules := [{ kind := .prohibition, who := "drug manufacturer", what := "perform reprocessing without quality control unit review and approval", quote := "Reprocessing shall not be performed without" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s211_122 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s211.122»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s211.122», "a", some 0⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "establish and follow written procedures for labeling and packaging materials", quote := "written procedures describing in sufficient detail" },
-        { kind := .duty, who := "drug manufacturer", what := "representatively sample and examine or test labeling and packaging materials", when := "upon receipt and before use", quote := "Labeling and packaging materials shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.122», "b", some 1⟩, rules := [{ kind := .permission, who := "quality control unit", what := "approve and release labeling or packaging materials meeting specifications", quote := "meeting appropriate written specifications may be" },
-        { kind := .duty, who := "quality control unit", what := "reject labeling or packaging materials failing to meet specifications", quote := "Any labeling or packaging materials that" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.122», "c", some 2⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "maintain shipment records indicating examination, testing, and acceptance or rejection", quote := "Records shall be maintained for each" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.122», "d", some 3⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "store labels and labeling materials separately with suitable identification", quote := "shall be stored separately with suitable" },
-        { kind := .duty, who := "drug manufacturer", what := "limit access to labeling storage area to authorized personnel", quote := "Access to the storage area shall" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.122», "e", some 4⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "destroy obsolete and outdated labels, labeling, and packaging materials", quote := "packaging materials shall be destroyed." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.122», "f", some 5⟩, rules := [{ kind := .prohibition, who := "drug manufacturer", what := "use gang-printed labeling for different drug products, strengths, contents", exc := ["labeling differentiated by size, shape, color"], quote := "Use of gang-printed labeling for different" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.122», "g", some 6⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "include one specified special control procedure for cut labeling", quote := "packaging and labeling operations shall include" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.122», "g/1", some 7⟩, rules := [{ kind := .procedure, who := "drug manufacturer", what := "dedicate labeling and packaging lines to each product and strength", quote := "Dedication of labeling and packaging lines" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.122», "g/2", some 8⟩, rules := [{ kind := .procedure, who := "drug manufacturer", what := "conduct 100-percent examination using electronic or electromechanical equipment", quote := "conduct a 100-percent examination for" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.122», "g/3", some 9⟩, rules := [{ kind := .procedure, who := "drug manufacturer", what := "visually inspect 100-percent hand-applied labeling with independent two-person verification", quote := "visual inspection to conduct a 100-percent" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.122», "g/4", some 10⟩, rules := [{ kind := .procedure, who := "drug manufacturer", what := "use automated technique physically preventing incorrect labeling processing", quote := "Use of any automated technique, including" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.122», "h", some 11⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "monitor manufacturing line printing devices to assure imprinting conformity", quote := "Printing devices on, or associated with," }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s211_125 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s211.125»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s211.125», "a", some 0⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "exercise strict control over labeling issued for operations", quote := "Strict control shall be exercised over" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.125», "b", some 1⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "carefully examine issued labeling materials for identity and conformity", quote := "Labeling materials issued for a batch" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.125», "c", some 2⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "reconcile quantities of labeling issued, used, and returned", refs := [⟨UsLaw.Cfr.T21.«s211.192», "", none⟩], quote := "Procedures shall be used to reconcile" },
-        { kind := .exemption, who := "drug manufacturer", what := "labeling reconciliation waived for cut or roll labeling", cond := ["100-percent examination performed under § 211.122(g)(2)"], refs := [⟨UsLaw.Cfr.T21.«s211.122», "g/2", some 8⟩], quote := "Labeling reconciliation is waived for cut" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.125», "d", some 3⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "destroy all excess labeling bearing lot or control numbers", quote := "excess labeling bearing lot or control" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.125», "e", some 4⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "maintain and store returned labeling preventing mixups with identification", quote := "Returned labeling shall be maintained and" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.125», "f", some 5⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "write and follow procedures for labeling issuance", quote := "Procedures shall be written describing in" }] }],
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1446», "a", some 0⟩, rules := [{ kind := .definition, who := "Manganese chloride", what := "pink, translucent, crystalline manganese dichloride", quote := "Manganese chloride (MnCl2, CAS Reg." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1446», "b", some 1⟩, rules := [{ kind := .duty, who := "Manganese chloride", what := "meet specifications of Food Chemicals Codex, 3d Ed. (1981)", refs := [⟨UsLaw.Cfr.T21.«s184.1446», "a", some 0⟩], quote := "meets the specifications of the Food Chemicals" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1446», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1446», "c/1", some 3⟩, rules := [{ kind := .permission, who := "person", what := "use manganese chloride as nutrient supplement", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/20", some 83⟩, ⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used as a nutrient supplement as defined" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1446», "c/2", some 4⟩, rules := [{ kind := .permission, who := "person", what := "use manganese chloride in infant formulas", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used in infant formulas in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1446», "d", some 5⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "deemed nonexistent or waived for different uses", quote := "Prior sanctions for this ingredient different" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s211_130 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s211.130»,
+noncomputable def c_s184_1449 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1449»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s211.130», "", none⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "write and follow procedures assuring correct labels and packaging", quote := "There shall be written procedures designed" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.130», "a", some 0⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "prevent mixups and cross-contamination by physical or spatial separation", quote := "Prevention of mixups and cross-contamination by" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.130», "b", some 1⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "identify and handle unlabeled filled containers to preclude mislabeling", quote := "Identification and handling of filled drug" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.130», "c", some 2⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "identify drug product with lot or control number", quote := "Identification of the drug product with" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.130», "d", some 3⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "examine materials before packaging and document in batch record", quote := "Examination of packaging and labeling materials" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.130», "e", some 4⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "inspect facilities immediately before use and document in batch record", quote := "Inspection of the packaging and labeling" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s211_132 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s211.132»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s211.132», "a", some 0⟩, rules := [{ kind := .power, who := "Food and Drug Administration", what := "establish uniform national tamper-evident packaging requirements for OTC drugs", quote := "authority under the Federal Food, Drug," },
-        { kind := .effect, who := "OTC drug product", what := "deem product adulterated or misbranded if lacking required packaging", exc := ["dermatological, dentifrice, insulin, lozenge product"], quote := "is adulterated under section 501 of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.132», "b/1", some 2⟩, rules := [{ kind := .duty, who := "manufacturer or packer", what := "package retail OTC drug product in tamper-evident package", cond := ["product accessible to public while held for sale"], exc := ["dermatological, dentifrice, insulin, lozenge product"], quote := "shall package the product in a" },
-        { kind := .definition, who := "distinctive by design", what := "packaging cannot be duplicated with commonly available materials or processes", quote := "distinctive by design” means the packaging" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.132», "b/2", some 3⟩, rules := [{ kind := .duty, who := "manufacturer or packer", what := "seal covered two-piece hard gelatin capsule with tamper-evident technology", quote := "must be sealed using an acceptable" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.132», "c/1", some 5⟩, rules := [{ kind := .duty, who := "manufacturer or packer", what := "bear statement identifying tamper-evident features on retail package", exc := ["ammonia inhalant in crushable glass ampules", "aerosol products using gas expulsion"], quote := "is required to bear a statement" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.132», "c/1/i", some 6⟩, rules := [{ kind := .duty, who := "retail package statement", what := "identify all tamper-evident features and capsule sealing technologies used", refs := [⟨UsLaw.Cfr.T21.«s211.132», "c/1", some 5⟩], quote := "Identifies all tamper-evident feature(s) and any" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.132», "c/1/ii", some 7⟩, rules := [{ kind := .duty, who := "retail package statement", what := "be prominently placed on the package", refs := [⟨UsLaw.Cfr.T21.«s211.132», "c/1", some 5⟩], quote := "Is prominently placed on the package" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.132», "c/1/iii", some 8⟩, rules := [{ kind := .duty, who := "retail package statement", what := "be placed to be unaffected if tamper-evident feature breached or missing", refs := [⟨UsLaw.Cfr.T21.«s211.132», "c/1", some 5⟩], quote := "unaffected if the tamper-evident feature of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.132», "c/2", some 9⟩, rules := [{ kind := .duty, who := "manufacturer or packer", what := "refer to identifying characteristic in labeling statement", cond := ["tamper-evident feature uses identifying characteristic"], quote := "characteristic is required to be referred" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.132», "d", some 10⟩, rules := [{ kind := .permission, who := "manufacturer or packer", what := "request exemption from packaging and labeling requirements via petition", refs := [⟨UsLaw.Cfr.T21.«s10.30», "", none⟩], quote := "may request an exemption from the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.132», "d/1", some 11⟩, rules := [{ kind := .duty, who := "petitioner", what := "contain drug product or drug class name and product list", refs := [⟨UsLaw.Cfr.T21.«s211.132», "d", some 10⟩], quote := "The name of the drug product" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.132», "d/2", some 12⟩, rules := [{ kind := .duty, who := "petitioner", what := "contain reasons compliance is unnecessary or cannot be achieved", refs := [⟨UsLaw.Cfr.T21.«s211.132», "d", some 10⟩], quote := "compliance with the tamper-evident packaging or" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.132», "d/3", some 13⟩, rules := [{ kind := .duty, who := "petitioner", what := "contain description of alternative steps to reduce malicious adulteration likelihood", refs := [⟨UsLaw.Cfr.T21.«s211.132», "d", some 10⟩], quote := "description of alternative steps that are available" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.132», "d/4", some 14⟩, rules := [{ kind := .duty, who := "petitioner", what := "contain other information justifying an exemption", refs := [⟨UsLaw.Cfr.T21.«s211.132», "d", some 10⟩], quote := "Other information justifying an exemption" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.132», "e", some 15⟩, rules := [{ kind := .duty, who := "NDA holder", what := "notify agency under § 314.70 of packaging and labeling changes", refs := [⟨UsLaw.Cfr.T21.«s314.70», "", none⟩], quote := "required under § 314.70 of" },
-        { kind := .permission, who := "NDA holder", what := "implement packaging and labeling changes before approval under § 314.70(c)", refs := [⟨UsLaw.Cfr.T21.«s314.70», "c", some 37⟩], quote := "may be made before FDA approval," },
-        { kind := .duty, who := "NDA holder", what := "obtain prior approval under § 314.70(b) for capsule-sealing changes", refs := [⟨UsLaw.Cfr.T21.«s314.70», "b", some 9⟩], quote := "sealed require prior FDA approval under" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.132», "f", some 16⟩, rules := [{ kind := .effect, who := "section", what := "preserve special packaging requirements under Poison Prevention Packaging Act", refs := [⟨UsLaw.Cfr.T21.«s310.3», "l", some 16⟩], quote := "does not affect any requirements for" }] }],
-    worded := [some 0, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s211_134 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s211.134»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s211.134», "a", some 0⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "examine packaged and labeled products during finishing operations", quote := "shall be examined during finishing operations" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.134», "b", some 1⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "collect representative sample of units and visually examine for labeling", when := "completion of finishing operations", quote := "representative sample of units shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.134», "c", some 2⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "record examination results in batch production or control records", quote := "Results of these examinations shall be" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s211_137 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s211.137»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s211.137», "a", some 0⟩, rules := [{ kind := .duty, who := "drug product", what := "bear expiration date determined by appropriate stability testing", refs := [⟨UsLaw.Cfr.T21.«s211.166», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.137», "b", some 1⟩, rules := [{ kind := .duty, who := "expiration dates", what := "relate to storage conditions stated on labeling", refs := [⟨UsLaw.Cfr.T21.«s211.166», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.137», "c", some 2⟩, rules := [{ kind := .duty, who := "drug product labeling", what := "bear expiration information for reconstituted and unreconstituted products", cond := ["drug product is to be reconstituted"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.137», "d", some 3⟩, rules := [{ kind := .duty, who := "expiration dates", what := "appear on labeling in accordance with requirements", refs := [⟨UsLaw.Cfr.T21.«s201.17», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.137», "e", some 4⟩, rules := [{ kind := .exemption, who := "homeopathic drug products", what := "exempt from requirements of this section", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.137», "f", some 5⟩, rules := [{ kind := .exemption, who := "allergenic extracts labeled \"No U.S. Standard of Potency\"", what := "exempt from requirements of this section", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.137», "g", some 6⟩, rules := [{ kind := .exemption, who := "new drug products for investigational use", what := "exempt from requirements of this section", cond := ["they meet standards demonstrated by stability studies"], quote := "" },
-        { kind := .duty, who := "investigational drug product labeling", what := "bear expiration information for reconstituted product", cond := ["to be reconstituted at dispensing"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.137», "h", some 7⟩, rules := [{ kind := .duty, who := "FDA", what := "not enforce section requirements for certain human OTC products", cond := ["no dosage limits and stable 3 years"], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s211_142 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s211.142»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s211.142», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.142», "a", some 0⟩, rules := [{ kind := .duty, who := "drug product warehousing procedures", what := "include quarantine before release by quality control unit", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.142», "b", some 1⟩, rules := [{ kind := .duty, who := "drug product warehousing procedures", what := "include storage under appropriate conditions", quote := "" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s211_150 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s211.150»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s211.150», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.150», "a", some 0⟩, rules := [{ kind := .duty, who := "drug distribution procedures", what := "include procedure whereby oldest approved stock is distributed first", exc := ["temporary and appropriate deviation"], quote := "" },
-        { kind := .permission, who := "drug distributor", what := "deviate temporarily and appropriately from first-distribution rule", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.150», "b", some 1⟩, rules := [{ kind := .duty, who := "drug distribution procedures", what := "include system to determine distribution of each lot", quote := "" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s211_160 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s211.160»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s211.160», "a", some 0⟩, rules := [{ kind := .duty, who := "appropriate organizational unit", what := "draft establishment and changes of laboratory control mechanisms", quote := "" },
-        { kind := .duty, who := "quality control unit", what := "review and approve establishment and changes of laboratory mechanisms", quote := "" },
-        { kind := .duty, who := "regulated party", what := "follow subpart requirements and document at performance", quote := "" },
-        { kind := .duty, who := "regulated party", what := "record and justify any deviation from laboratory control mechanisms", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.160», "b", some 1⟩, rules := [{ kind := .duty, who := "laboratory controls", what := "include establishing scientifically sound specifications, standards, sampling, tests", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.160», "b/1", some 2⟩, rules := [{ kind := .duty, who := "laboratory controls", what := "include determining conformity to specifications for shipments of components", quote := "" },
-        { kind := .duty, who := "sampling and testing procedures", what := "require appropriate retesting of deteriorating components, containers, or closures", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.160», "b/2", some 3⟩, rules := [{ kind := .duty, who := "laboratory controls", what := "include determining conformance to specifications for in-process materials", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.160», "b/3", some 4⟩, rules := [{ kind := .duty, who := "laboratory controls", what := "include determining conformance to descriptions and specifications for products", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.160», "b/4", some 5⟩, rules := [{ kind := .duty, who := "regulated party", what := "calibrate instruments at suitable intervals per established written program", quote := "" },
-        { kind := .prohibition, who := "regulated party", what := "use instruments, apparatus, gauges, or recording devices not meeting specifications", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1449», "a", some 0⟩, rules := [{ kind := .definition, who := "Manganese citrate", what := "pale orange or pinkish white powder obtained from manganese carbonate", quote := "Manganese citrate (Mn3(C6H5O7)2, CAS Reg." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1449», "b", some 1⟩, rules := [{ kind := .duty, who := "Manganese citrate", what := "be of a purity suitable for its intended use", refs := [⟨UsLaw.Cfr.T21.«s184.1449», "a", some 0⟩], quote := "must be of a purity suitable for" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1449», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1449», "c/1", some 3⟩, rules := [{ kind := .permission, who := "person", what := "use manganese citrate as nutrient supplement", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/20", some 83⟩, ⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used as a nutrient supplement as defined" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1449», "c/2", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "use manganese citrate in specified foods exceeding current good manufacturing practice", refs := [⟨UsLaw.Cfr.T21.«s170.3», "n/1", some 20⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/3", some 22⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/10", some 29⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/13", some 32⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/29", some 48⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/31", some 50⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/34", some 53⟩, ⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used in the following foods at levels" },
+        { kind := .permission, who := "person", what := "use manganese citrate in infant formulas", quote := "used in infant formulas in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1449», "d", some 5⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "deemed nonexistent or waived for different uses", quote := "Prior sanctions for this ingredient different" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s211_165 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s211.165»,
+noncomputable def c_s184_1452 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1452»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s211.165», "a", some 0⟩, rules := [{ kind := .duty, who := "regulated party", what := "determine satisfactory conformance to final specifications prior to release", quote := "" },
-        { kind := .permission, who := "regulated party", what := "release shortlived radiopharmaceuticals prior to completing sterility or pyrogen testing", cond := ["completed as soon as possible"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.165», "b", some 1⟩, rules := [{ kind := .duty, who := "regulated party", what := "conduct appropriate laboratory testing for objectionable microorganisms as necessary", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.165», "c", some 2⟩, rules := [{ kind := .duty, who := "regulated party", what := "describe sampling and testing plans in written procedures and follow", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.165», "d", some 3⟩, rules := [{ kind := .duty, who := "acceptance criteria", what := "be adequate to assure batches meet specifications and statistical criteria", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.165», "e", some 4⟩, rules := [{ kind := .duty, who := "firm", what := "establish and document accuracy, sensitivity, specificity, and reproducibility of tests", refs := [⟨UsLaw.Cfr.T21.«s211.194», "a/2", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.165», "f", some 5⟩, rules := [{ kind := .duty, who := "regulated party", what := "reject drug products failing to meet established standards or specifications", quote := "" },
-        { kind := .permission, who := "regulated party", what := "perform reprocessing on drug products", quote := "" },
-        { kind := .duty, who := "reprocessed material", what := "meet appropriate standards, specifications, and relevant criteria prior to use", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1452», "a", some 0⟩, rules := [{ kind := .definition, who := "Manganese gluconate", what := "slightly pink colored powder obtained by reacting manganese carbonate with gluconic acid", quote := "Manganese gluconate (C12H22MnO14·2H2O, CAS Reg." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1452», "b", some 1⟩, rules := [{ kind := .duty, who := "Manganese gluconate", what := "meet specifications of Food Chemicals Codex, 3d Ed. (1981)", refs := [⟨UsLaw.Cfr.T21.«s184.1452», "a", some 0⟩], quote := "meets the specifications of the Food Chemicals" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1452», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1452», "c/1", some 3⟩, rules := [{ kind := .permission, who := "person", what := "use manganese gluconate as nutrient supplement", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/20", some 83⟩, ⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used as a nutrient supplement as defined" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1452», "c/2", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "use manganese gluconate in specified foods exceeding current good manufacturing practice", refs := [⟨UsLaw.Cfr.T21.«s170.3», "n/1", some 20⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/3", some 22⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/10", some 29⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/13", some 32⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/29", some 48⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/31", some 50⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/34", some 53⟩, ⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used in the following foods at levels" },
+        { kind := .permission, who := "person", what := "use manganese gluconate in infant formulas", quote := "used in infant formulas in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1452», "d", some 5⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "deemed nonexistent or waived for different uses", quote := "Prior sanctions for this ingredient different" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s211_166 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s211.166»,
+noncomputable def c_s184_1461 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1461»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s211.166», "a", some 0⟩, rules := [{ kind := .duty, who := "regulated party", what := "establish and follow written testing program assessing drug product stability", quote := "" },
-        { kind := .duty, who := "regulated party", what := "use stability testing results in determining storage conditions and expiration dates", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.166», "a/1", some 1⟩, rules := [{ kind := .duty, who := "written stability testing program", what := "include sample size and test intervals based on statistical criteria", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.166», "a/2", some 2⟩, rules := [{ kind := .duty, who := "written stability testing program", what := "include storage conditions for samples retained for testing", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.166», "a/3", some 3⟩, rules := [{ kind := .duty, who := "written stability testing program", what := "include reliable, meaningful, and specific test methods", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.166», "a/4", some 4⟩, rules := [{ kind := .duty, who := "written stability testing program", what := "include testing drug product in its marketed container-closure system", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.166», "a/5", some 5⟩, rules := [{ kind := .duty, who := "written stability testing program", what := "include testing drug products for reconstitution before and after reconstitution", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.166», "b", some 6⟩, rules := [{ kind := .duty, who := "regulated party", what := "test adequate batch number for expiration date and maintain record", quote := "" },
-        { kind := .permission, who := "regulated party", what := "use accelerated studies to support tentative expiration dates", cond := ["full shelf life studies are being conducted"], quote := "" },
-        { kind := .duty, who := "regulated party", what := "conduct stability studies until tentative date verified or date determined", cond := ["accelerated data project date beyond actual studies"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.166», "c", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.166», "c/1", some 8⟩, rules := [{ kind := .duty, who := "homeopathic drug products", what := "have written assessment of stability based on ingredient compatibility and experience", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.166», "c/2", some 9⟩, rules := [{ kind := .duty, who := "homeopathic drug products", what := "base stability evaluation on marketed container-closure system", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.166», "d", some 10⟩, rules := [{ kind := .exemption, who := "allergenic extracts labeled \"No U.S. Standard of Potency\"", what := "exempt from requirements of this section", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1461», "a", some 0⟩, rules := [{ kind := .definition, who := "Manganese sulfate", what := "pale pink, granular, odorless powder obtained by reacting manganese compounds with sulfuric acid", quote := "Manganese sulfate (MnSO4·H2O, CAS Reg." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1461», "b", some 1⟩, rules := [{ kind := .duty, who := "Manganese sulfate", what := "meet specifications of Food Chemicals Codex, 3d Ed. (1981)", refs := [⟨UsLaw.Cfr.T21.«s184.1461», "a", some 0⟩], quote := "meets the specifications of the Food Chemicals" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1461», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1461», "c/1", some 3⟩, rules := [{ kind := .permission, who := "person", what := "use manganese sulfate as nutrient supplement", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/20", some 83⟩, ⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used as a nutrient supplement as defined" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1461», "c/2", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "use manganese sulfate in specified foods exceeding current good manufacturing practice", refs := [⟨UsLaw.Cfr.T21.«s170.3», "n/1", some 20⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/3", some 22⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/10", some 29⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/13", some 32⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/29", some 48⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/31", some 50⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/34", some 53⟩, ⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used in the following foods at levels" },
+        { kind := .permission, who := "person", what := "use manganese sulfate in infant formulas", quote := "used in infant formulas in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1461», "d", some 5⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "deemed nonexistent or waived for different uses", quote := "Prior sanctions for this ingredient different" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s211_167 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s211.167»,
+noncomputable def c_s184_1472 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1472»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s211.167», "a", some 0⟩, rules := [{ kind := .duty, who := "regulated party", what := "perform laboratory testing on sterile or pyrogen-free drug product batches", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.167», "b", some 1⟩, rules := [{ kind := .duty, who := "regulated party", what := "perform testing for foreign particles and abrasives on ophthalmic ointments", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.167», "c", some 2⟩, rules := [{ kind := .duty, who := "regulated party", what := "test each controlled-release batch for rate of active ingredient release", quote := "" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1472», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Menhaden oil", what := "oil prepared from Brevoortia by cooking, pressing, and refining", quote := "Menhaden oil is prepared from" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1472», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1472», "a/2/i", some 3⟩, rules := [{ kind := .effect, who := "Menhaden oil", what := "color and state is yellow liquid to white solid", quote := "Yellow liquid to white solid." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1472», "a/2/ii", some 4⟩, rules := [{ kind := .effect, who := "Menhaden oil", what := "odor is odorless to slightly fishy", quote := "Odorless to slightly fishy." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1472», "a/2/iii", some 5⟩, rules := [{ kind := .effect, who := "Menhaden oil", what := "saponification value between 180 and 200", amt := "180 to 200", quote := "Between 180 and 200 as determined" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1472», "a/2/iv", some 6⟩, rules := [{ kind := .effect, who := "Menhaden oil", what := "iodine number not less than 120", amt := ">= 120", quote := "Not less than 120 as determined" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1472», "a/2/v", some 7⟩, rules := [{ kind := .effect, who := "Menhaden oil", what := "unsaponifiable matter not more than 1.5 percent", amt := "<= 1.5%", quote := "Not more than 1.5 percent as" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1472», "a/2/vi", some 8⟩, rules := [{ kind := .effect, who := "Menhaden oil", what := "free fatty acids not more than 0.1 percent", amt := "<= 0.1%", quote := "Not more than 0.1 percent as" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1472», "a/2/vii", some 9⟩, rules := [{ kind := .effect, who := "Menhaden oil", what := "peroxide value <= 5 meq/kg of oil", amt := "<= 5 meq/kg", quote := "Not more than 5 milliequivalents per" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1472», "a/2/viii", some 10⟩, rules := [{ kind := .effect, who := "Menhaden oil", what := "lead not more than 0.1 ppm", amt := "<= 0.1 ppm", quote := "Not more than 0.1 part per" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1472», "a/2/ix", some 11⟩, rules := [{ kind := .effect, who := "Menhaden oil", what := "mercury not more than 0.5 ppm", amt := "<= 0.5 ppm", quote := "Not more than 0.5 part per" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1472», "a/3", some 12⟩, rules := [{ kind := .permission, who := "person", what := "use menhaden oil in specified food categories within specific maximum levels", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/2", some 3⟩], quote := "ingredient may be used in food only" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1472», "a/4", some 13⟩, rules := [{ kind := .prohibition, who := "person", what := "not use menhaden oil with another EPA/DHA-rich added oil", quote := "menhaden oil shall not be used" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1472», "b/1", some 15⟩, rules := [{ kind := .definition, who := "Hydrogenated menhaden oil", what := "oil prepared by hydrogenating crude menhaden oil over nickel catalyst", quote := "Hydrogenated menhaden oil is prepared by" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1472», "b/2", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1472», "b/2/i", some 17⟩, rules := [{ kind := .effect, who := "Hydrogenated menhaden oil", what := "color is opaque white solid", quote := "Opaque white solid." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1472», "b/2/ii", some 18⟩, rules := [{ kind := .effect, who := "Hydrogenated menhaden oil", what := "odor is odorless", quote := "Odorless." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1472», "b/2/iii", some 19⟩, rules := [{ kind := .effect, who := "Hydrogenated menhaden oil", what := "saponification value between 180 and 200", amt := "180 to 200", quote := "Between 180 and 200." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1472», "b/2/iv", some 20⟩, rules := [{ kind := .effect, who := "Hydrogenated menhaden oil", what := "iodine number not more than 4", amt := "<= 4", quote := "Not more than 4." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1472», "b/2/v", some 21⟩, rules := [{ kind := .effect, who := "Hydrogenated menhaden oil", what := "unsaponifiable matter not more than 1.5 percent", amt := "<= 1.5%", quote := "Not more than 1.5 percent." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1472», "b/2/vi", some 22⟩, rules := [{ kind := .effect, who := "Hydrogenated menhaden oil", what := "free fatty acids not more than 0.1 percent", amt := "<= 0.1%", quote := "Not more than 0.1 percent." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1472», "b/2/vii", some 23⟩, rules := [{ kind := .effect, who := "Hydrogenated menhaden oil", what := "peroxide value <= 5 meq/kg of oil", amt := "<= 5 meq/kg", quote := "Not more than 5 milliequivalents per" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1472», "b/2/viii", some 24⟩, rules := [{ kind := .effect, who := "Hydrogenated menhaden oil", what := "nickel not more than 0.5 ppm", amt := "<= 0.5 ppm", quote := "Not more than 0.5 part per" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1472», "b/2/ix", some 25⟩, rules := [{ kind := .effect, who := "Hydrogenated menhaden oil", what := "mercury not more than 0.5 ppm", amt := "<= 0.5 ppm", quote := "Not more than 0.5 part per" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1472», "b/2/x", some 26⟩, rules := [{ kind := .effect, who := "Hydrogenated menhaden oil", what := "arsenic not more than 0.1 ppm", amt := "<= 0.1 ppm", quote := "Not more than 0.1 part per" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1472», "b/2/xi", some 27⟩, rules := [{ kind := .effect, who := "Hydrogenated menhaden oil", what := "lead not more than 0.1 ppm", amt := "<= 0.1 ppm", quote := "Not more than 0.1 part per" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1472», "b/3", some 28⟩, rules := [{ kind := .effect, who := "Hydrogenated menhaden oil", what := "is used as edible fat or oil at CGMP levels", refs := [⟨UsLaw.Cfr.T21.«s170.3», "n/12", some 31⟩], quote := "is used as edible fat or oil" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1472», "b/4", some 29⟩, rules := [{ kind := .duty, who := "person", what := "include \"hydrogenated\" on label of product containing hydrogenated menhaden oil", refs := [⟨UsLaw.Cfr.T21.«s101.4», "b/14", some 19⟩], quote := "label of a product containing hydrogenated" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29] }
 
-noncomputable def c_s211_170 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s211.170»,
+noncomputable def c_s184_1490 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1490»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s211.170», "a", some 0⟩, rules := [{ kind := .duty, who := "regulated party", what := "retain appropriately identified reserve sample representing each active ingredient lot", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.170», "a/1", some 1⟩, rules := [{ kind := .duty, who := "regulated party", what := "retain active ingredient reserve sample for 1 year post expiration", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.170», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.170», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "regulated party", what := "retain radioactive active ingredient reserve sample for 3 months post expiration", cond := ["expiration dating period is 30 days or less"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.170», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "regulated party", what := "retain radioactive active ingredient reserve sample for 6 months post expiration", cond := ["expiration dating period exceeds 30 days"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.170», "a/3", some 5⟩, rules := [{ kind := .duty, who := "regulated party", what := "retain exempt OTC active ingredient reserve sample 3 years post distribution", refs := [⟨UsLaw.Cfr.T21.«s211.137», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.170», "b", some 6⟩, rules := [{ kind := .duty, who := "regulated party", what := "retain and store reserve sample for each lot of drug product", quote := "" },
-        { kind := .duty, who := "regulated party", what := "visually examine representative reserve samples annually for deterioration", exc := ["visual examination affects sample integrity"], quote := "" },
-        { kind := .duty, who := "regulated party", what := "investigate reserve sample deterioration and record results with stability data", refs := [⟨UsLaw.Cfr.T21.«s211.192», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.170», "b/1", some 7⟩, rules := [{ kind := .duty, who := "regulated party", what := "retain drug product reserve sample for 1 year post expiration", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.170», "b/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.170», "b/2/i", some 9⟩, rules := [{ kind := .duty, who := "regulated party", what := "retain radioactive drug product reserve sample 3 months post expiration", cond := ["expiration dating period is 30 days or less"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.170», "b/2/ii", some 10⟩, rules := [{ kind := .duty, who := "regulated party", what := "retain radioactive drug product reserve sample 6 months post expiration", cond := ["expiration dating period exceeds 30 days"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.170», "b/3", some 11⟩, rules := [{ kind := .duty, who := "regulated party", what := "retain exempt OTC drug product reserve sample 3 years post distribution", refs := [⟨UsLaw.Cfr.T21.«s211.137», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1490», "a", some 0⟩, rules := [{ kind := .definition, who := "Methylparaben", what := "chemical methyl p-hydroxybenzoate produced by methanol esterification", quote := "Methylparaben is the chemical methyl p-hydroxybenzoate." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1490», "b", some 1⟩, rules := [{ kind := .effect, who := "Methylparaben", what := "meets Food Chemicals Codex 3d Ed. specifications", quote := "meets the specifications of the “Food" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1490», "c", some 2⟩, rules := [{ kind := .effect, who := "Methylparaben", what := "is used as an antimicrobial agent", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/2", some 65⟩], quote := "used as an antimicrobial agent as" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1490», "d", some 3⟩, rules := [{ kind := .effect, who := "Methylparaben", what := "is used in food at levels <= 0.1 percent under CGMP", amt := "<= 0.1%", quote := "maximum level of 0.1 percent in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1490», "e", some 4⟩, rules := [{ kind := .effect, who := "Methylparaben", what := "prior sanctions different from established uses do not exist or are waived", quote := "Prior sanctions for this ingredient different" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s211_173 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s211.173»,
+noncomputable def c_s184_1498 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1498»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s211.173», "", none⟩, rules := [{ kind := .duty, who := "regulated party", what := "maintain and control testing animals and maintain adequate history records", quote := "" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1498», "a", some 0⟩, rules := [{ kind := .definition, who := "Microparticulated protein product", what := "product prepared by high-shear heat processing egg whites or milk protein", quote := "Microparticulated protein product is prepared from" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1498», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1498», "b/1", some 2⟩, rules := [{ kind := .effect, who := "Microparticulated protein product", what := "is used in food as a thickener or texturizer", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/28", some 91⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/32", some 95⟩], quote := "used in food as a thickener" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1498», "b/2", some 3⟩, rules := [{ kind := .effect, who := "Microparticulated protein product", what := "is used in frozen dessert-type products without replacing required milk fat", quote := "used in frozen dessert-type products except" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1498», "b/3", some 4⟩, rules := [{ kind := .duty, who := "person", what := "include protein source followed by ingredients in descending order on label", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/2", some 3⟩], quote := "name of the ingredient used in" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s211_176 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s211.176»,
+noncomputable def c_s184_1505 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1505»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s211.176», "", none⟩, rules := [{ kind := .duty, who := "regulated party", what := "test non-penicillin drug product for penicillin if cross-contamination possible", quote := "" },
-        { kind := .prohibition, who := "regulated party", what := "market non-penicillin drug product with detectable levels of penicillin", quote := "" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1505», "a", some 0⟩, rules := [{ kind := .definition, who := "Mono- and diglycerides", what := "mixture of glyceryl mono-, diesters, and minor triesters containing >=90% glycerides", amt := ">= 90%", quote := "Mono- and diglycerides consist of a" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1505», "b", some 1⟩, rules := [{ kind := .effect, who := "Mono- and diglycerides", what := "meets Food Chemicals Codex 3d Ed. specifications", quote := "meets the specifications of the Food" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1505», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1505», "c/1", some 3⟩, rules := [{ kind := .effect, who := "Mono- and diglycerides", what := "is used in food under specified functional categories", quote := "used in food as a dough" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1505», "c/2", some 4⟩, rules := [{ kind := .effect, who := "Mono- and diglycerides", what := "is used in food at levels not exceeding CGMP", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used in food at levels not" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1505», "d", some 5⟩, rules := [{ kind := .effect, who := "Mono- and diglycerides", what := "prior sanctions different from established uses do not exist or are waived", quote := "Prior sanctions for this ingredient different" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s211_180 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s211.180»,
+noncomputable def c_s184_1521 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1521»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s211.180», "a", some 0⟩, rules := [{ kind := .duty, who := "regulated party", what := "retain batch production, control, or distribution records for specified period", refs := [⟨UsLaw.Cfr.T21.«s211.137», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.180», "b", some 1⟩, rules := [{ kind := .duty, who := "regulated party", what := "maintain records for components, containers, closures, and labeling for specified period", refs := [⟨UsLaw.Cfr.T21.«s211.137», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.180», "c", some 2⟩, rules := [{ kind := .duty, who := "regulated party", what := "make records available for authorized inspection and photocopying during retention period", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.180», "d", some 3⟩, rules := [{ kind := .permission, who := "regulated party", what := "retain required records as original records or true copies", quote := "" },
-        { kind := .duty, who := "regulated party", what := "make reader and photocopying equipment readily available when reduction techniques used", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.180», "e", some 4⟩, rules := [{ kind := .duty, who := "regulated party", what := "maintain written records to evaluate quality standards at least annually", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.180», "e/1", some 5⟩, rules := [{ kind := .duty, who := "annual evaluation written procedures", what := "include review of representative batch records", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.180», "e/2", some 6⟩, rules := [{ kind := .duty, who := "annual evaluation written procedures", what := "include review of complaints, recalls, returns, and investigations", refs := [⟨UsLaw.Cfr.T21.«s211.192», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.180», "f", some 7⟩, rules := [{ kind := .duty, who := "firm", what := "establish procedures notifying responsible officials in writing of investigations or actions", refs := [⟨UsLaw.Cfr.T21.«s211.198», "", none⟩, ⟨UsLaw.Cfr.T21.«s211.204», "", none⟩, ⟨UsLaw.Cfr.T21.«s211.208», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1521», "a", some 0⟩, rules := [{ kind := .definition, who := "Monosodium phosphate derivatives of mono- and diglycerides", what := "glyceride derivatives formed by reacting mono- and diglycerides with phosphorus pentoxide and neutralizing", quote := "Monosodium phosphate derivatives of mono- and" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1521», "b", some 1⟩, rules := [{ kind := .effect, who := "Monosodium phosphate derivatives of mono- and diglycerides", what := "must be of a purity suitable for intended use", quote := "purity suitable for its intended use." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1521», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1521», "c/1", some 3⟩, rules := [{ kind := .effect, who := "Monosodium phosphate derivatives of mono- and diglycerides", what := "is used as emulsifier, lubricant, release agent, and surface-active agent", quote := "used in food as an emulsifier" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1521», "c/2", some 4⟩, rules := [{ kind := .effect, who := "Monosodium phosphate derivatives of mono- and diglycerides", what := "is used in dairy product analogs and soft candy under CGMP", refs := [⟨UsLaw.Cfr.T21.«s170.3», "n/10", some 29⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/38", some 57⟩], quote := "used in the following foods at" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1521», "d", some 5⟩, rules := [{ kind := .effect, who := "Monosodium phosphate derivatives of mono- and diglycerides", what := "prior sanctions different from established uses do not exist or are waived", quote := "Prior sanctions for this ingredient different" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s211_182 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s211.182»,
+noncomputable def c_s184_1530 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1530»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s211.182», "", none⟩, rules := [{ kind := .duty, who := "regulated party", what := "include written record of major equipment cleaning and use in logs", quote := "" },
-        { kind := .permission, who := "regulated party", what := "omit individual equipment logs if equipment is dedicated to one product", cond := ["batches follow in numerical order"], quote := "" },
-        { kind := .duty, who := "regulated party", what := "make cleaning, maintenance, and use records part of batch record", cond := ["dedicated equipment is employed"], quote := "" },
-        { kind := .duty, who := "persons cleaning, checking, or verifying", what := "date and sign or initial equipment log in chronological order", refs := [⟨UsLaw.Cfr.T21.«s211.68», "", none⟩], quote := "" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1530», "a", some 0⟩, rules := [{ kind := .definition, who := "Niacin", what := "chemical 3-pyridinecarboxylic acid", quote := "Niacin (C6H5NO2, CAS Reg. No." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1530», "b", some 1⟩, rules := [{ kind := .effect, who := "Niacin", what := "meets Food Chemicals Codex 4th ed. specifications", quote := "meets the specifications of the “Food" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1530», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1530», "c/1", some 3⟩, rules := [{ kind := .effect, who := "Niacin", what := "is used as a nutrient supplement", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/20", some 83⟩], quote := "used as a nutrient supplement as" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1530», "c/2", some 4⟩, rules := [{ kind := .permission, who := "person", what := "use niacin in foods under CGMP and in infant formula", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used in foods at levels not" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1530», "d", some 5⟩, rules := [{ kind := .effect, who := "Niacin", what := "prior sanctions different from established uses do not exist or are waived", quote := "Prior sanctions for this ingredient different" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s211_184 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s211.184»,
+noncomputable def c_s184_1535 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1535»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s211.184», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.184», "a", some 0⟩, rules := [{ kind := .duty, who := "component, container, closure, and labeling records", what := "include shipment identity, quantity, supplier, receiving code, and receipt date", refs := [⟨UsLaw.Cfr.T21.«s211.80», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.184», "b", some 1⟩, rules := [{ kind := .duty, who := "component, container, closure, and labeling records", what := "include results and conclusions of tests and examinations performed", refs := [⟨UsLaw.Cfr.T21.«s211.82», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s211.84», "d", some 9⟩, ⟨UsLaw.Cfr.T21.«s211.122», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.184», "c", some 2⟩, rules := [{ kind := .duty, who := "component, container, closure, and labeling records", what := "include individual inventory record and reconciliation of component use", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.184», "d", some 3⟩, rules := [{ kind := .duty, who := "component, container, closure, and labeling records", what := "include documentation of label examination and review", refs := [⟨UsLaw.Cfr.T21.«s211.122», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s211.130», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.184», "e", some 4⟩, rules := [{ kind := .duty, who := "component, container, closure, and labeling records", what := "include disposition of rejected components, containers, closures, and labeling", quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1535», "a", some 0⟩, rules := [{ kind := .definition, who := "Niacinamide", what := "chemical 3-pyridinecarboxylic acid amide", quote := "Niacinamide (C6H6N2O, CAS Reg. No." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1535», "b", some 1⟩, rules := [{ kind := .effect, who := "Niacinamide", what := "meets Food Chemicals Codex 3d Ed. specifications", quote := "meets the specifications of the Food" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1535», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1535», "c/1", some 3⟩, rules := [{ kind := .effect, who := "Niacinamide", what := "is used as a nutrient supplement", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/20", some 83⟩], quote := "used as a nutrient supplement as" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1535», "c/2", some 4⟩, rules := [{ kind := .permission, who := "person", what := "use niacinamide in foods under CGMP and in infant formula", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used in foods at levels not" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1535», "d", some 5⟩, rules := [{ kind := .effect, who := "Niacinamide", what := "prior sanctions different from established uses do not exist or are waived", quote := "Prior sanctions for this ingredient different" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s211_186 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s211.186»,
+noncomputable def c_s184_1537 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1537»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s211.186», "a", some 0⟩, rules := [{ kind := .duty, who := "regulated party", what := "prepare, date, sign, and check master production and control records", quote := "" },
-        { kind := .duty, who := "regulated party", what := "describe preparation of master records in written procedure and follow", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.186», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.186», "b/1", some 2⟩, rules := [{ kind := .duty, who := "master production and control records", what := "include name, strength, and description of dosage form", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.186», "b/2", some 3⟩, rules := [{ kind := .duty, who := "master production and control records", what := "include active ingredient weight or measure and dosage unit total", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.186», "b/3", some 4⟩, rules := [{ kind := .duty, who := "master production and control records", what := "include complete list of components designated by names or codes", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.186», "b/4", some 5⟩, rules := [{ kind := .duty, who := "master production and control records", what := "include accurate statement of weight or measure using uniform system", quote := "" },
-        { kind := .permission, who := "regulated party", what := "vary component amounts necessary for dosage form preparation if justified", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.186», "b/5", some 6⟩, rules := [{ kind := .duty, who := "master production and control records", what := "include statement concerning calculated excess of component", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.186», "b/6", some 7⟩, rules := [{ kind := .duty, who := "master production and control records", what := "include statement of theoretical weight or measure at processing phases", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.186», "b/7", some 8⟩, rules := [{ kind := .duty, who := "master production and control records", what := "include statement of theoretical yield and investigation threshold percentages", refs := [⟨UsLaw.Cfr.T21.«s211.192», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.186», "b/8", some 9⟩, rules := [{ kind := .duty, who := "master production and control records", what := "include description of packaging materials and signed specimen of labeling", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.186», "b/9", some 10⟩, rules := [{ kind := .duty, who := "master production and control records", what := "include complete manufacturing and control instructions, procedures, specifications, and precautions", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1537», "a", some 0⟩, rules := [{ kind := .definition, who := "Elemental nickel", what := "nickel metal obtained by reducing roasted nickel sulfide ore", quote := "Elemental nickel (CAS Reg. No. 7440-02-0)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1537», "b", some 1⟩, rules := [{ kind := .effect, who := "Elemental nickel", what := "must be of a purity suitable for intended use", quote := "purity suitable for its intended use." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1537», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1537», "c/1", some 3⟩, rules := [{ kind := .effect, who := "Elemental nickel", what := "is used as a catalyst", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/24", some 87⟩], quote := "used as a catalyst as defined" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1537», "c/2", some 4⟩, rules := [{ kind := .duty, who := "person", what := "remove nickel from fats and oils following hydrogenation under CGMP", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/12", some 31⟩], quote := "includes the removal of nickel from" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1537», "d", some 5⟩, rules := [{ kind := .effect, who := "Elemental nickel", what := "prior sanctions different from established uses do not exist or are waived", quote := "Prior sanctions for this ingredient different" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s211_188 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s211.188»,
+noncomputable def c_s184_1538 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1538»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s211.188», "", none⟩, rules := [{ kind := .duty, who := "regulated party", what := "prepare batch production and control records for each batch produced", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.188», "a", some 0⟩, rules := [{ kind := .duty, who := "batch production and control records", what := "include accurate reproduction of checked, dated, and signed master record", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.188», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.188», "b/1", some 2⟩, rules := [{ kind := .duty, who := "batch production and control records", what := "include dates of manufacture, processing, packing, or holding steps", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.188», "b/2", some 3⟩, rules := [{ kind := .duty, who := "batch production and control records", what := "include identity of individual major equipment and lines used", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.188», "b/3", some 4⟩, rules := [{ kind := .duty, who := "batch production and control records", what := "include specific identification of each batch of component or material", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.188», "b/4", some 5⟩, rules := [{ kind := .duty, who := "batch production and control records", what := "include weights and measures of components used in processing", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.188», "b/5", some 6⟩, rules := [{ kind := .duty, who := "batch production and control records", what := "include in-process and laboratory control results", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.188», "b/6", some 7⟩, rules := [{ kind := .duty, who := "batch production and control records", what := "include inspection of packaging and labeling area before and after", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.188», "b/7", some 8⟩, rules := [{ kind := .duty, who := "batch production and control records", what := "include statement of actual yield and theoretical yield percentage", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.188», "b/8", some 9⟩, rules := [{ kind := .duty, who := "batch production and control records", what := "include complete labeling control records and specimens or copies", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.188», "b/9", some 10⟩, rules := [{ kind := .duty, who := "batch production and control records", what := "include description of drug product containers and closures", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.188», "b/10", some 11⟩, rules := [{ kind := .duty, who := "batch production and control records", what := "include any sampling performed", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.188», "b/11", some 12⟩, rules := [{ kind := .duty, who := "batch production and control records", what := "include identification of persons performing, supervising, checking, or verifying steps", refs := [⟨UsLaw.Cfr.T21.«s211.68», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.188», "b/12", some 13⟩, rules := [{ kind := .duty, who := "batch production and control records", what := "include any investigation made under § 211.192", refs := [⟨UsLaw.Cfr.T21.«s211.192», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.188», "b/13", some 14⟩, rules := [{ kind := .duty, who := "batch production and control records", what := "include results of examinations made in accordance with § 211.134", refs := [⟨UsLaw.Cfr.T21.«s211.134», "", none⟩], quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s211_192 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s211.192»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s211.192», "", none⟩, rules := [{ kind := .duty, who := "quality control unit", what := "review and approve all production and control records before batch release", quote := "" },
-        { kind := .duty, who := "regulated party", what := "thoroughly investigate any unexplained discrepancy or batch failure to meet specifications", quote := "" },
-        { kind := .duty, who := "regulated party", what := "extend investigation to other associated batches and drug products", quote := "" },
-        { kind := .duty, who := "regulated party", what := "make written record of investigation including conclusions and followup", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s211_194 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s211.194»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s211.194», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.194», "a/1", some 1⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "record sample description, source, quantity, lot code, and dates", quote := "A description of the sample received" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.194», "a/2", some 2⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "record testing methods, accuracy location, and verify suitability", quote := "A statement of each method used" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.194», "a/3", some 3⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "record sample weight or measure used for test where appropriate", quote := "A statement of the weight or" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.194», "a/4", some 4⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "record all test data, graphs, charts, and identified spectra", quote := "A complete record of all data" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.194», "a/5", some 5⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "record all calculations, units of measure, and conversion factors", quote := "A record of all calculations performed" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.194», "a/6", some 6⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "record test results compared with established standards", quote := "A statement of the results of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.194», "a/7", some 7⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "record tester initials or signature and performance dates", quote := "The initials or signature of the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.194», "a/8", some 8⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "record reviewer initials or signature verifying accuracy and completeness", quote := "The initials or signature of a" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.194», "b", some 9⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "maintain complete records of established method modifications and validation data", quote := "Complete records shall be maintained of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.194», "c", some 10⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "maintain complete records of testing and standardizing reference standards", refs := [⟨UsLaw.Cfr.T21.«s211.194», "c", some 10⟩], quote := "Complete records shall be maintained of any testing" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.194», "d", some 11⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "maintain complete records of periodic equipment calibration", refs := [⟨UsLaw.Cfr.T21.«s211.160», "b/4", some 5⟩], quote := "Complete records shall be maintained of the periodic" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.194», "e", some 12⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "maintain complete records of all stability testing performed", refs := [⟨UsLaw.Cfr.T21.«s211.166», "", none⟩], quote := "Complete records shall be maintained of all stability" }] }],
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1538», "a", some 0⟩, rules := [{ kind := .definition, who := "Nisin preparation", what := "substance derived from Streptococcus lactis fermentations containing nisin", quote := "Nisin preparation is derived from pure" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1538», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1538», "b/1", some 2⟩, rules := [{ kind := .effect, who := "Nisin preparation", what := "nisin content not less than 900 IU per milligram", amt := ">= 900 IU/mg", quote := "not less than 900 international" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1538», "b/2", some 3⟩, rules := [{ kind := .effect, who := "Nisin preparation", what := "arsenic not more than 1 ppm", amt := "<= 1 ppm", quote := "Arsenic, not more than 1 part" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1538», "b/3", some 4⟩, rules := [{ kind := .effect, who := "Nisin preparation", what := "lead not more than 2 ppm", amt := "<= 2 ppm", quote := "Lead, not more than 2 parts" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1538», "b/4", some 5⟩, rules := [{ kind := .effect, who := "Nisin preparation", what := "zinc not more than 25 ppm", amt := "<= 25 ppm", quote := "Zinc, not more than 25 parts" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1538», "b/5", some 6⟩, rules := [{ kind := .effect, who := "Nisin preparation", what := "copper plus zinc not more than 50 ppm", amt := "<= 50 ppm", quote := "zinc plus copper not more than" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1538», "b/6", some 7⟩, rules := [{ kind := .effect, who := "Nisin preparation", what := "total plate count not more than 10 per gram", amt := "<= 10/g", quote := "Total plate count, not more than" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1538», "b/7", some 8⟩, rules := [{ kind := .effect, who := "Nisin preparation", what := "Escherichia coli absent in 10 grams", quote := "Escherichia coli, absent in 10 grams." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1538», "b/8", some 9⟩, rules := [{ kind := .effect, who := "Nisin preparation", what := "Salmonella absent in 10 grams", quote := "Salmonella, absent in 10 grams." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1538», "b/9", some 10⟩, rules := [{ kind := .effect, who := "Nisin preparation", what := "coagulase positive staphylococci absent in 10 grams", quote := "Coagulase positive staphylococci, absent in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1538», "c", some 11⟩, rules := [{ kind := .effect, who := "Nisin preparation", what := "is used as antimicrobial agent to inhibit C. botulinum in cheese spreads", refs := [⟨UsLaw.Cfr.T21.«s133.175», "", none⟩, ⟨UsLaw.Cfr.T21.«s133.176», "", none⟩, ⟨UsLaw.Cfr.T21.«s133.179», "", none⟩, ⟨UsLaw.Cfr.T21.«s133.180», "", none⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/2", some 65⟩], quote := "used as an antimicrobial agent as" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1538», "d", some 12⟩, rules := [{ kind := .effect, who := "Nisin preparation", what := "is used delivering maximum 250 ppm nisin in finished product under CGMP", amt := "<= 250 ppm", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "delivers a maximum of 250 parts" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
-noncomputable def c_s211_196 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s211.196»,
+noncomputable def c_s184_1540 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1540»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s211.196», "", none⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "record product name, strength, dosage, consignee, shipment details, lot", quote := "Distribution records shall contain the name" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1540», "a", some 0⟩, rules := [{ kind := .definition, who := "Nitrogen", what := "colorless, odorless, flavorless gas produced by liquid air fractionation", quote := "Nitrogen (empirical formula N2, CAS Reg." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1540», "b", some 1⟩, rules := [{ kind := .effect, who := "Nitrogen", what := "must be of a purity suitable for intended use", quote := "purity suitable for its intended use." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1540», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1540», "c/1", some 3⟩, rules := [{ kind := .effect, who := "Nitrogen", what := "is used as propellant, aerating agent, and gas", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/25", some 88⟩], quote := "used as a propellant, aerating agent," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1540», "c/2", some 4⟩, rules := [{ kind := .effect, who := "Nitrogen", what := "is used in food at levels not exceeding CGMP", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used in food at levels not" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1540», "d", some 5⟩, rules := [{ kind := .effect, who := "Nitrogen", what := "prior sanctions different from established uses do not exist or are waived", quote := "Prior sanctions for this ingredient different" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s211_198 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s211.198»,
+noncomputable def c_s184_1545 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1545»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s211.198», "a", some 0⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "establish and follow procedures for handling and reviewing complaints", refs := [⟨UsLaw.Cfr.T21.«s211.192», "", none⟩, ⟨UsLaw.Cfr.T21.«s310.305», "", none⟩, ⟨UsLaw.Cfr.T21.«s514.80», "", none⟩], quote := "Written procedures describing the handling of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.198», "b", some 1⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "maintain complaint file at manufacturing establishment or accessible facility", refs := [⟨UsLaw.Cfr.T21.«s211.137», "", none⟩], quote := "A written record of each complaint" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.198», "b/1", some 2⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "include drug name, strength, lot, complainant, complaint, and reply", quote := "The written record shall include the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.198», "b/2", some 3⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "include investigation findings and followup in complaint record", cond := ["investigation under § 211.192 is conducted"], refs := [⟨UsLaw.Cfr.T21.«s211.192», "", none⟩, ⟨UsLaw.Cfr.T21.«s211.180», "c", some 2⟩], quote := "Where an investigation under § 211.192" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.198», "b/3", some 4⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "record reason for no investigation and name of responsible person", cond := ["investigation under § 211.192 not conducted"], refs := [⟨UsLaw.Cfr.T21.«s211.192», "", none⟩], quote := "Where an investigation under § 211.192" }] }],
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1545», "a", some 0⟩, rules := [{ kind := .definition, who := "Nitrous oxide", what := "colorless gas of empirical formula N2O, CAS Reg. No. 10024-97-2", quote := "Nitrous oxide (empirical formula N2O," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1545», "b", some 1⟩, rules := [{ kind := .duty, who := "user", what := "ensure nitrous oxide purity is suitable for its intended use", quote := "ingredient must be of a purity suitable" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1545», "c", some 2⟩, rules := [{ kind := .effect, who := "nitrous oxide", what := "affirmed as GRAS for direct human food use with GMP limitations", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1545», "c/1", some 3⟩, rules := [{ kind := .permission, who := "user", what := "use nitrous oxide as propellant, aerating agent, and gas", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/25", some 88⟩], quote := "used as a propellant, aerating agent," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1545», "c/2", some 4⟩, rules := [{ kind := .permission, who := "user", what := "use nitrous oxide in dairy product analogs at GMP levels", refs := [⟨UsLaw.Cfr.T21.«s170.3», "n/10", some 29⟩], quote := "used in dairy product analogs as defined" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1545», "d", some 5⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "different from established uses do not exist or have been waived", quote := "Prior sanctions for this ingredient different" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s184_1553 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1553»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1553», "a", some 0⟩, rules := [{ kind := .definition, who := "Peptones", what := "variable mixture of polypeptides, oligopeptides, and amino acids from partial protein hydrolysis", quote := "Peptones are a variable mixture of polypeptides," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1553», "b", some 1⟩, rules := [{ kind := .duty, who := "user", what := "ensure peptones purity is suitable for their intended use", quote := "ingredients must be of a purity suitable" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1553», "c", some 2⟩, rules := [{ kind := .effect, who := "peptones", what := "affirmed as GRAS for direct human food use with GMP limitations", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1553», "c/1", some 3⟩, rules := [{ kind := .permission, who := "user", what := "use peptones as nutrient supplements, processing aids, and surface-active agents", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/20", some 83⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/24", some 87⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/29", some 92⟩], quote := "used as nutrient supplements as defined" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1553», "c/2", some 4⟩, rules := [{ kind := .permission, who := "user", what := "use peptones in food at levels not exceeding GMP", quote := "used in food at levels not to exceed" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1553», "d", some 5⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "different from established uses do not exist or have been waived", quote := "Prior sanctions for these ingredients different" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s184_1555 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1555»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1555», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Fully hydrogenated rapeseed oil", what := "mixture of triglycerides of saturated fatty acids from fully hydrogenated natural rapeseed oil", quote := "Fully hydrogenated rapeseed oil is a mixture" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1555», "a/2", some 2⟩, rules := [{ kind := .duty, who := "user", what := "ensure fully hydrogenated rapeseed oil meets enumerated chemical specifications", quote := "ingredient meets the following specifications: Acid value" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1555», "a/3", some 3⟩, rules := [{ kind := .permission, who := "user", what := "use fully hydrogenated rapeseed oil as stabilizer/thickener in peanut butter", amt := "<= 2 percent", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/28", some 91⟩], quote := "used as a stabilizer and thickener" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1555», "b/1", some 5⟩, rules := [{ kind := .definition, who := "Superglycerinated fully hydrogenated rapeseed oil", what := "mixture of mono- and diglycerides with triglycerides as minor component", quote := "Superglycerinated fully hydrogenated rapeseed oil is" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1555», "b/2", some 6⟩, rules := [{ kind := .duty, who := "user", what := "ensure superglycerinated oil meets Food Chemicals Codex and iodine specifications", quote := "meets the specifications of the “Food Chemicals" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1555», "b/3", some 7⟩, rules := [{ kind := .permission, who := "user", what := "use superglycerinated oil as emulsifier in shortenings for cake mixes", amt := "<= 4 percent shortening, <= 0.5 percent cake mix", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/8", some 71⟩], quote := "used as an emulsifier as defined" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1555», "c/1", some 9⟩, rules := [{ kind := .definition, who := "Low erucic acid rapeseed oil", what := "refined edible oil from certain Brassica varieties with <= 2% erucic acid", quote := "Low erucic acid rapeseed oil, also" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1555», "c/2", some 10⟩, rules := [{ kind := .duty, who := "user", what := "ensure low erucic acid rapeseed oil has suitable purity and <= 2% erucic acid", quote := "must be of a purity suitable for" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1555», "c/3", some 11⟩, rules := [{ kind := .permission, who := "user", what := "use low erucic acid rapeseed oil as edible fat/oil at GMP levels", exc := ["in infant formula"], quote := "used as an edible fat and oil" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1555», "c/4", some 12⟩, rules := [{ kind := .permission, who := "user", what := "use low erucic acid rapeseed oil and partially hydrogenated form at GMP", exc := ["in infant formula"], quote := "used as edible fats and oils in" }] }],
+    worded := [some 1, some 2, some 3, some 5, some 6, some 7, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s184_1560 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1560»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1560», "a", some 0⟩, rules := [{ kind := .definition, who := "Ox bile extract", what := "purified portion of ox bile from evaporating alcohol extract of concentrated bile", quote := "Ox bile extract (CAS Reg. No. 8008-63-7)," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1560», "b", some 1⟩, rules := [{ kind := .duty, who := "user", what := "ensure food-grade ox bile extract meets U.S. Pharmacopeia XIV specifications", quote := "shall meet the specifications of the U.S." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1560», "c", some 2⟩, rules := [{ kind := .permission, who := "user", what := "use ox bile extract as a surfactant", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/29", some 92⟩], quote := "used as a surfactant as defined in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1560», "d", some 3⟩, rules := [{ kind := .permission, who := "user", what := "use ox bile extract in food at levels not exceeding GMP", amt := "<= 0.002 percent for cheese", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/5", some 24⟩], quote := "used in food in accordance with § 184.1(b)(1)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1560», "e", some 4⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "different from established uses do not exist or have been waived", quote := "Prior sanctions for this ingredient different" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s211_204 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s211.204»,
+noncomputable def c_s184_1563 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1563»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s211.204», "", none⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "identify, hold, investigate, and record returned drug products", refs := [⟨UsLaw.Cfr.T21.«s211.192», "", none⟩], quote := "Returned drug products shall be identified" }] }],
-    worded := [none] }
-
-noncomputable def c_s211_208 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s211.208»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s211.208», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "salvage and return improperly stored drug products to marketplace", quote := "shall not be salvaged and returned" }] }],
-    worded := [none] }
-
-noncomputable def c_s211_22 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s211.22»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s211.22», "a", some 0⟩, rules := [{ kind := .duty, who := "quality control unit", what := "approve or reject components, containers, materials, labeling, and drug products", quote := "responsibility and authority to approve or reject" },
-        { kind := .duty, who := "quality control unit", what := "review production records to assure no errors occurred or investigate errors", quote := "authority to review production records to assure" },
-        { kind := .duty, who := "quality control unit", what := "approve or reject drug products manufactured under contract", quote := "responsible for approving or rejecting drug products" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.22», "b", some 1⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "provide adequate laboratory facilities to the quality control unit", quote := "Adequate laboratory facilities for the testing and" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.22», "c", some 2⟩, rules := [{ kind := .duty, who := "quality control unit", what := "approve or reject procedures or specifications impacting drug identity or purity", quote := "approving or rejecting all procedures or specifications" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.22», "d", some 3⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "maintain written responsibilities and procedures for quality control unit", quote := "procedures applicable to the quality control unit" },
-        { kind := .duty, who := "quality control unit", what := "follow written responsibilities and procedures", quote := "such written procedures shall be followed" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s211_25 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s211.25»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s211.25», "a", some 0⟩, rules := [{ kind := .duty, who := "drug manufacturing personnel", what := "have education, training, and experience to perform assigned functions", quote := "each person engaged in the manufacture" },
-        { kind := .duty, who := "drug manufacturer", what := "conduct CGMP training by qualified individuals on a continuing basis", quote := "Training in current good manufacturing practice shall" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.25», "b", some 1⟩, rules := [{ kind := .duty, who := "supervisory personnel", what := "have education, training, and experience to assure drug safety and quality", quote := "Each person responsible for supervising the manufacture" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.25», "c", some 2⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "employ adequate number of qualified personnel to perform and supervise", quote := "adequate number of qualified personnel to perform" }] }],
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1563», "a", some 0⟩, rules := [{ kind := .definition, who := "Ozone", what := "unstable blue gas with pungent odor, formula O3, CAS Reg. 10028-15-6", quote := "Ozone (O3, CAS Reg. No. 10028-15-6)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1563», "b", some 1⟩, rules := [{ kind := .duty, who := "user", what := "ensure ozone is of purity suitable for intended use under § 170.30(h)(1)", refs := [⟨UsLaw.Cfr.T21.«s170.30», "h/1", some 10⟩], quote := "must be of a purity suitable for" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1563», "c", some 2⟩, rules := [{ kind := .permission, who := "user", what := "treat qualifying bottled water with ozone as antimicrobial agent under GMP limits", amt := "<= 0.4 mg ozone per liter residual", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/2", some 3⟩, ⟨UsLaw.Cfr.T21.«s165.110», "b/2", some 21⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/2", some 65⟩], quote := "used to treat food only within the" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s211_28 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s211.28»,
+noncomputable def c_s184_1583 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1583»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s211.28», "a", some 0⟩, rules := [{ kind := .duty, who := "drug manufacturing personnel", what := "wear clean clothing appropriate for duties and protective apparel as necessary", quote := "wear clean clothing appropriate for the duties" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.28», "b", some 1⟩, rules := [{ kind := .duty, who := "drug manufacturing personnel", what := "practice good sanitation and health habits", quote := "Personnel shall practice good sanitation and health" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.28», "c", some 2⟩, rules := [{ kind := .prohibition, who := "unauthorized personnel", what := "enter areas of buildings designated as limited-access areas", exc := ["authorized by supervisory personnel"], quote := "Only personnel authorized by supervisory personnel shall" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.28», "d", some 3⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "exclude ill personnel from direct contact with drug components or products", cond := ["shown to have apparent illness or open lesions"], exc := ["condition corrected or determined safe by medical personnel"], quote := "shall be excluded from direct contact with" },
-        { kind := .duty, who := "drug manufacturing personnel", what := "report to supervisory personnel adverse health conditions", quote := "All personnel shall be instructed to report" }] }],
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1583», "a", some 0⟩, rules := [{ kind := .definition, who := "Pancreatin", what := "enzyme preparation from porcine or bovine pancreatic tissue with peptide hydrolase activity", quote := "Pancreatin (CAS Reg. No. 8049-47-6) is" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1583», "b", some 1⟩, rules := [{ kind := .duty, who := "user", what := "ensure pancreatin meets Food Chemicals Codex 3d ed. requirements", quote := "meets the general requirements and additional requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1583», "c", some 2⟩, rules := [{ kind := .effect, who := "pancreatin", what := "affirmed as GRAS for direct food use with GMP limitations", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1583», "c/1", some 3⟩, rules := [{ kind := .permission, who := "user", what := "use pancreatin as enzyme to hydrolyze proteins or polypeptides", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/9", some 72⟩], quote := "used as an enzyme as defined in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1583», "c/2", some 4⟩, rules := [{ kind := .permission, who := "user", what := "use pancreatin in food at levels not exceeding GMP", quote := "used in food at levels not to exceed" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s184_1585 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1585»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1585», "a", some 0⟩, rules := [{ kind := .definition, who := "Papain", what := "proteolytic enzyme preparation derived from Carica papaya L. crude latex", quote := "Papain (CAS Reg. No. 9001-73-4) is" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1585», "b", some 1⟩, rules := [{ kind := .duty, who := "user", what := "ensure papain meets Food Chemicals Codex 3d Ed. specifications", quote := "meets the specifications of the Food Chemicals" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1585», "c", some 2⟩, rules := [{ kind := .effect, who := "papain", what := "affirmed as GRAS for direct human food use with GMP limitations", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1585», "c/1", some 3⟩, rules := [{ kind := .permission, who := "user", what := "use papain as enzyme, processing aid, and texturizer", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/9", some 72⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/24", some 87⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/32", some 95⟩], quote := "used as an enzyme as defined in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1585», "c/2", some 4⟩, rules := [{ kind := .permission, who := "user", what := "use papain in food at levels not exceeding GMP", quote := "used in food at levels not to exceed" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1585», "d", some 5⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "different from established uses do not exist or have been waived", quote := "Prior sanctions for this ingredient different" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s184_1588 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1588»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1588», "a", some 0⟩, rules := [{ kind := .definition, who := "The pectins", what := "complex, high molecular weight polysaccharides from plants chiefly composed of partially methylated polygalacturonic acid", quote := "The pectins (CAS Reg. No. 9000-69-5)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1588», "b", some 1⟩, rules := [{ kind := .duty, who := "user", what := "ensure pectins meet Food Chemical Codex 3d Ed. specifications", quote := "meet the specifications of the Food Chemical" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1588», "c", some 2⟩, rules := [{ kind := .effect, who := "pectins", what := "affirmed as GRAS for direct human food use with GMP limitations", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1588», "c/1", some 3⟩, rules := [{ kind := .permission, who := "user", what := "use pectins as emulsifiers, stabilizers, and thickeners", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/8", some 71⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/28", some 91⟩], quote := "used as emulsifiers as defined in § 170.3(o)(8)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1588», "c/2", some 4⟩, rules := [{ kind := .permission, who := "user", what := "use pectins in food at levels not exceeding GMP", quote := "used in food at levels not to exceed" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1588», "d", some 5⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "different from established uses do not exist or have been waived", quote := "Prior sanctions for these ingredients different" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s184_1595 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1595»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1595», "a", some 0⟩, rules := [{ kind := .definition, who := "Pepsin", what := "enzyme preparation from glandular layer of hog stomach with peptide hydrolase activity", quote := "Pepsin (CAS Reg. No. 9001-75-6) is" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1595», "b", some 1⟩, rules := [{ kind := .duty, who := "user", what := "ensure pepsin meets Food Chemicals Codex 3d ed. enzyme requirements", quote := "meets the general requirements and additional requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1595», "c", some 2⟩, rules := [{ kind := .effect, who := "pepsin", what := "affirmed as GRAS for direct food use with GMP limitations", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1595», "c/1", some 3⟩, rules := [{ kind := .permission, who := "user", what := "use pepsin as enzyme to hydrolyze proteins or polypeptides", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/9", some 72⟩], quote := "used as an enzyme as defined in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1595», "c/2", some 4⟩, rules := [{ kind := .permission, who := "user", what := "use pepsin in food at levels not exceeding GMP", quote := "used in food at levels not to exceed" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s184_1610 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1610»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1610», "a", some 0⟩, rules := [{ kind := .definition, who := "Potassium alginate", what := "potassium salt of alginic acid from certain brown algae", quote := "Potassium alginate (CAS Reg. No. 9005-36-1)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1610», "b", some 1⟩, rules := [{ kind := .duty, who := "user", what := "ensure potassium alginate meets Food Chemicals Codex 3d Ed. specifications", quote := "meets the specifications of the Food Chemicals" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1610», "c", some 2⟩, rules := [{ kind := .permission, who := "user", what := "use potassium alginate as stabilizer/thickener in specified food categories within limitations", amt := "0.1% confections, 0.7% gelatins, 0.25% fruits, 0.01% other", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/2", some 3⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/9", some 28⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/22", some 41⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/35", some 54⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/28", some 91⟩], quote := "used in food only within the following" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1610», "d", some 3⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "for potassium alginate different from established uses do not exist or are waived", quote := "Prior sanctions for potassium alginate different" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s211_3 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s211.3»,
+noncomputable def c_s184_1613 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1613»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s211.3», "", none⟩, rules := [{ kind := .effect, who := "Part 210 definitions", what := "apply in this part", scope := "/us/cfr/t21/pt211", refs := [⟨UsLaw.Cfr.T21.«s210.3», "", none⟩], quote := "definitions set forth in § 210.3" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1613», "a", some 0⟩, rules := [{ kind := .definition, who := "Potassium bicarbonate", what := "chemical of formula KHCO3, CAS Reg. No. 298-14-6, made by specified processes", quote := "Potassium bicarbonate (KHCO3, CAS Reg. No." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1613», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1613», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1613», "b", some 3⟩, rules := [{ kind := .duty, who := "user", what := "ensure potassium bicarbonate meets Food Chemicals Codex 3d Ed. specifications", quote := "meets the specifications of the Food Chemicals" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1613», "c", some 4⟩, rules := [{ kind := .effect, who := "potassium bicarbonate", what := "affirmed as GRAS for direct human food use with GMP limitations", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1613», "c/1", some 5⟩, rules := [{ kind := .permission, who := "user", what := "use potassium bicarbonate as formulation aid, nutrient supplement, pH agent, processing aid", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/14", some 77⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/20", some 83⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/23", some 86⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/24", some 87⟩], quote := "used as a formulation aid as defined" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1613», "c/2", some 6⟩, rules := [{ kind := .permission, who := "user", what := "use potassium bicarbonate in food at levels not exceeding GMP", quote := "used in food at levels not to exceed" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1613», "d", some 7⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "different from established uses do not exist or have been waived", quote := "Prior sanctions for this ingredient different" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
 
-noncomputable def c_s211_34 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s211.34»,
+noncomputable def c_s184_1619 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1619»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s211.34», "", none⟩, rules := [{ kind := .duty, who := "consultants", what := "have sufficient education, training, and experience to advise on subject", quote := "Consultants advising on the manufacture, processing, packing" },
-        { kind := .duty, who := "drug manufacturer", what := "maintain records stating name, address, qualifications, and services of consultants", quote := "Records shall be maintained stating the name" }] }],
-    worded := [none] }
-
-noncomputable def c_s211_42 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s211.42»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s211.42», "a", some 0⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "ensure buildings are of suitable size, construction, and location", quote := "building or buildings used in the manufacture" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.42», "b", some 1⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "provide adequate space and flow to prevent mixups and contamination", quote := "adequate space for the orderly placement of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.42», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.42», "c/1", some 3⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "perform component receipt, identification, storage, and withholding in separate defined areas", refs := [⟨UsLaw.Cfr.T21.«s211.42», "c", some 2⟩], quote := "Receipt, identification, storage, and withholding from" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.42», "c/2", some 4⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "perform holding of rejected components and containers in separate defined areas", refs := [⟨UsLaw.Cfr.T21.«s211.42», "c", some 2⟩], quote := "Holding rejected components, drug product containers, closures" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.42», "c/3", some 5⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "store released components, containers, closures, and labeling in separate defined areas", refs := [⟨UsLaw.Cfr.T21.«s211.42», "c", some 2⟩], quote := "Storage of released components, drug product containers" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.42», "c/4", some 6⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "store in-process materials in separate defined areas", refs := [⟨UsLaw.Cfr.T21.«s211.42», "c", some 2⟩], quote := "Storage of in-process materials" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.42», "c/5", some 7⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "perform manufacturing and processing operations in separate defined areas", refs := [⟨UsLaw.Cfr.T21.«s211.42», "c", some 2⟩], quote := "Manufacturing and processing operations" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.42», "c/6", some 8⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "perform packaging and labeling operations in separate defined areas", refs := [⟨UsLaw.Cfr.T21.«s211.42», "c", some 2⟩], quote := "Packaging and labeling operations" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.42», "c/7", some 9⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "perform quarantine storage before release in separate defined areas", refs := [⟨UsLaw.Cfr.T21.«s211.42», "c", some 2⟩], quote := "Quarantine storage before release of drug products" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.42», "c/8", some 10⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "store drug products after release in separate defined areas", refs := [⟨UsLaw.Cfr.T21.«s211.42», "c", some 2⟩], quote := "Storage of drug products after release" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.42», "c/9", some 11⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "perform control and laboratory operations in separate defined areas", refs := [⟨UsLaw.Cfr.T21.«s211.42», "c", some 2⟩], quote := "Control and laboratory operations" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.42», "c/10", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.42», "c/10/i", some 13⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "maintain aseptic floors, walls, and ceilings of smooth, cleanable surfaces", refs := [⟨UsLaw.Cfr.T21.«s211.42», "c/10", some 12⟩], quote := "smooth, hard surfaces that are easily cleanable" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.42», "c/10/ii", some 14⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "provide temperature and humidity controls for aseptic processing", refs := [⟨UsLaw.Cfr.T21.«s211.42», "c/10", some 12⟩], quote := "Temperature and humidity controls" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.42», "c/10/iii", some 15⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "filter air supply through HEPA filters under positive pressure", refs := [⟨UsLaw.Cfr.T21.«s211.42», "c/10", some 12⟩], quote := "air supply filtered through high-efficiency particulate" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.42», "c/10/iv", some 16⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "provide system for monitoring environmental conditions in aseptic processing", refs := [⟨UsLaw.Cfr.T21.«s211.42», "c/10", some 12⟩], quote := "system for monitoring environmental conditions" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.42», "c/10/v", some 17⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "provide system for cleaning and disinfecting aseptic processing rooms", refs := [⟨UsLaw.Cfr.T21.«s211.42», "c/10", some 12⟩], quote := "system for cleaning and disinfecting the room" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.42», "c/10/vi", some 18⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "provide system for maintaining equipment controlling aseptic conditions", refs := [⟨UsLaw.Cfr.T21.«s211.42», "c/10", some 12⟩], quote := "system for maintaining any equipment used to" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.42», "d", some 19⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "perform penicillin manufacturing operations in facilities separate from human drugs", quote := "separate from those used for other drug" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s211_44 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s211.44»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s211.44», "", none⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "provide adequate lighting in all areas", quote := "Adequate lighting shall be provided in all" }] }],
-    worded := [none] }
-
-noncomputable def c_s211_46 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s211.46»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s211.46», "a", some 0⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "provide adequate ventilation", quote := "Adequate ventilation shall be provided." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.46», "b", some 1⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "provide equipment for control over air pressure, micro-organisms, dust, and temperature", when := "appropriate for manufacturing, processing, packing, or holding", quote := "Equipment for adequate control over air pressure" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.46», "c", some 2⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "use air filtration systems and dust controls in production areas", quote := "Air filtration systems, including prefilters and particulate" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.46», "d", some 3⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "keep penicillin air-handling systems completely separate from other human drugs", quote := "completely separate from those for other drug" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s211_48 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s211.48»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s211.48», "a", some 0⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "supply potable water under continuous positive pressure meeting EPA standards", quote := "Potable water shall be supplied under continuous" },
-        { kind := .prohibition, who := "drug manufacturer", what := "permit water not meeting EPA standards in potable water system", quote := "Water not meeting such standards shall not" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.48», "b", some 1⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "provide adequately sized drains with air break or back-siphonage prevention", cond := ["connected directly to a sewer"], quote := "Drains shall be of adequate size and" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s211_50 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s211.50»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s211.50», "", none⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "dispose of sewage, trash, and refuse safely and sanitarily", quote := "Sewage, trash, and other refuse in and" }] }],
-    worded := [none] }
-
-noncomputable def c_s211_52 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s211.52»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s211.52», "", none⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "provide adequate washing and clean toilet facilities easily accessible to work", quote := "Adequate washing facilities shall be provided, including" }] }],
-    worded := [none] }
-
-noncomputable def c_s211_56 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s211.56»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s211.56», "a", some 0⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "maintain buildings in clean and sanitary condition free of vermin", quote := "Any building used in the manufacture, processing" },
-        { kind := .duty, who := "drug manufacturer", what := "hold and dispose of trash and organic waste timely and sanitarily", quote := "Trash and organic waste matter shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.56», "b", some 1⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "establish and follow written procedures assigning responsibility for sanitation", quote := "written procedures assigning responsibility for sanitation and" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.56», "c", some 2⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "establish and follow written procedures for use of pest-control agents", quote := "written procedures for use of suitable rodenticides" },
-        { kind := .prohibition, who := "drug manufacturer", what := "use rodenticides, insecticides, or fungicides not registered under FIFRA", refs := [⟨UsLaw.Usc.T7.«s135», "", none⟩], quote := "Rodenticides, insecticides, and fungicides shall not be" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.56», "d", some 3⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "apply sanitation procedures to contractors, temporary employees, and full-time employees", quote := "Sanitation procedures shall apply to work performed" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s211_58 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s211.58»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s211.58», "", none⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "maintain buildings in a good state of repair", quote := "Any building used in the manufacture, processing" }] }],
-    worded := [none] }
-
-noncomputable def c_s211_63 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s211.63»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s211.63», "", none⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "ensure equipment is appropriately designed, sized, and located", quote := "Equipment used in the manufacture, processing, packing" }] }],
-    worded := [none] }
-
-noncomputable def c_s211_65 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s211.65»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s211.65», "a", some 0⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "construct equipment so contact surfaces are not reactive, additive, or absorptive", quote := "Equipment shall be constructed so that surfaces" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.65», "b", some 1⟩, rules := [{ kind := .prohibition, who := "drug manufacturer", what := "allow operational substances to contact drug components, containers, or products", quote := "substances required for operation, such as lubricants" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s211_67 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s211.67»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s211.67», "a", some 0⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "clean, maintain, and sanitize or sterilize equipment at appropriate intervals", quote := "Equipment and utensils shall be cleaned, maintained" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.67», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.67», "b/1", some 2⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "assign responsibility for cleaning and maintaining equipment in written procedures", refs := [⟨UsLaw.Cfr.T21.«s211.67», "b", some 1⟩], quote := "Assignment of responsibility for cleaning and maintaining" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.67», "b/2", some 3⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "include maintenance, cleaning, and sanitizing schedules in written procedures", refs := [⟨UsLaw.Cfr.T21.«s211.67», "b", some 1⟩], quote := "Maintenance and cleaning schedules, including, where" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.67», "b/3", some 4⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "describe methods, equipment, materials, and disassembly in written cleaning procedures", refs := [⟨UsLaw.Cfr.T21.«s211.67», "b", some 1⟩], quote := "description in sufficient detail of the methods" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.67», "b/4", some 5⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "remove or obliterate previous batch identification in written procedures", refs := [⟨UsLaw.Cfr.T21.«s211.67», "b", some 1⟩], quote := "Removal or obliteration of previous batch identification" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.67», "b/5", some 6⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "protect clean equipment from contamination prior to use in procedures", refs := [⟨UsLaw.Cfr.T21.«s211.67», "b", some 1⟩], quote := "Protection of clean equipment from contamination prior" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.67», "b/6", some 7⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "inspect equipment for cleanliness immediately before use in written procedures", refs := [⟨UsLaw.Cfr.T21.«s211.67», "b", some 1⟩], quote := "Inspection of equipment for cleanliness immediately before" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.67», "c", some 8⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "keep records of equipment maintenance, cleaning, sanitizing, and inspection", refs := [⟨UsLaw.Cfr.T21.«s211.180», "", none⟩, ⟨UsLaw.Cfr.T21.«s211.182», "", none⟩], quote := "Records shall be kept of maintenance, cleaning" }] }],
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1619», "a", some 0⟩, rules := [{ kind := .definition, who := "Potassium carbonate", what := "chemical of formula K2CO3, CAS Reg. No. 584-08-7, produced by specified methods", quote := "Potassium carbonate (K2CO3, CAS Reg. No." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1619», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1619», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1619», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1619», "b", some 4⟩, rules := [{ kind := .duty, who := "user", what := "ensure potassium carbonate meets Food Chemicals Codex 3d Ed. specifications", quote := "meets the specifications of the Food Chemicals" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1619», "c", some 5⟩, rules := [{ kind := .effect, who := "potassium carbonate", what := "affirmed as GRAS for direct human food use with GMP limitations", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "affirmation of this ingredient as generally recognized" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1619», "c/1", some 6⟩, rules := [{ kind := .permission, who := "user", what := "use potassium carbonate as flavoring agent, nutrient supplement, pH control, processing aid", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/12", some 75⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/20", some 83⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/23", some 86⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/24", some 87⟩], quote := "used in food as a flavoring agent" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1619», "c/2", some 7⟩, rules := [{ kind := .permission, who := "user", what := "use potassium carbonate in food at levels not exceeding GMP", quote := "used in food at levels not to exceed" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1619», "d", some 8⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "different from established uses do not exist or have been waived", quote := "Prior sanctions for this ingredient different" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
-noncomputable def c_s211_68 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s211.68»,
+noncomputable def c_s184_1622 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1622»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s211.68», "a", some 0⟩, rules := [{ kind := .permission, who := "drug manufacturer", what := "use automatic, mechanical, electronic equipment, or computers for drug operations", quote := "Automatic, mechanical, or electronic equipment or other" },
-        { kind := .duty, who := "drug manufacturer", what := "routinely calibrate, inspect, and check equipment and maintain written records", cond := ["such equipment is used"], quote := "routinely calibrated, inspected, or checked according to" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.68», "b", some 1⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "exercise controls over computer systems to assure only authorized changes", quote := "Appropriate controls shall be exercised over computer" },
-        { kind := .duty, who := "drug manufacturer", what := "check input to and output from computer systems for accuracy", quote := "Input to and output from the computer" },
-        { kind := .duty, who := "drug manufacturer", what := "maintain secure backup file of computer data or program records", exc := ["data eliminated by automated processes with validated records"], quote := "backup file of data entered into the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s211.68», "c", some 2⟩, rules := [{ kind := .permission, who := "drug manufacturer", what := "satisfy two-person checking requirements using automated equipment with one checker", cond := ["equipment used under section and checker verifies performance"], refs := [⟨UsLaw.Cfr.T21.«s211.101», "c", some 6⟩, ⟨UsLaw.Cfr.T21.«s211.101», "d", some 10⟩, ⟨UsLaw.Cfr.T21.«s211.103», "", none⟩, ⟨UsLaw.Cfr.T21.«s211.182», "", none⟩, ⟨UsLaw.Cfr.T21.«s211.188», "b/11", some 12⟩], quote := "can satisfy the requirements included in those" }] }],
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1622», "a", some 0⟩, rules := [{ kind := .definition, who := "Potassium chloride", what := "solid of formula KCl, CAS Reg. No. 7447-40-7, prepared from source minerals", quote := "Potassium chloride (KCl, CAS Reg. No." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1622», "b", some 1⟩, rules := [{ kind := .duty, who := "user", what := "ensure potassium chloride meets Food Chemicals Codex 3d Ed. specifications", quote := "meets the specifications of the Food Chemicals" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1622», "c", some 2⟩, rules := [{ kind := .effect, who := "potassium chloride", what := "affirmed as GRAS for direct human food use with GMP limitations", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1622», "c/1", some 3⟩, rules := [{ kind := .permission, who := "user", what := "use potassium chloride as flavor enhancer, nutrient, pH control, or stabilizer", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/11", some 74⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/12", some 75⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/20", some 83⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/23", some 86⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/28", some 91⟩], quote := "used as a flavor enhancer as defined" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1622», "c/2", some 4⟩, rules := [{ kind := .permission, who := "user", what := "use potassium chloride in food at GMP levels, including infant formula", quote := "used in food at levels not to" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1622», "d", some 5⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "different from established uses do not exist or have been waived", quote := "Prior sanctions for this ingredient different" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s184_1625 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1625»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1625», "a", some 0⟩, rules := [{ kind := .definition, who := "Potassium citrate", what := "potassium salt of citric acid, formula C6H5K3O7·H2O, CAS Reg. No. 006100-0905-096", quote := "Potassium citrate (C6H5K3O7·H2O, CAS Reg. No." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1625», "b", some 1⟩, rules := [{ kind := .duty, who := "user", what := "ensure potassium citrate meets Food Chemicals Codex 3d ed. specifications", quote := "meets the specifications of the Food Chemicals" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1625», "c", some 2⟩, rules := [{ kind := .permission, who := "user", what := "use potassium citrate in food with no limitation other than GMP", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used in food with no limitation other" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1625», "d", some 3⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "different from established uses do not exist or have been waived", quote := "Prior sanctions for this ingredient different" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s184_1631 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1631»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1631», "a", some 0⟩, rules := [{ kind := .definition, who := "Potassium hydroxide", what := "chemical described by empirical formula KOH and CAS Reg. No. 1310-58-3", quote := "Potassium hydroxide (KOH, CAS Reg." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1631», "b", some 1⟩, rules := [{ kind := .duty, who := "potassium hydroxide", what := "meet specifications of Food Chemicals Codex, 3d Ed. (1981)", quote := "meets the specifications of the Food" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1631», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1631», "c/1", some 3⟩, rules := [{ kind := .effect, who := "potassium hydroxide", what := "affirmed GRAS for specified functional uses", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/14", some 77⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/23", some 86⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/24", some 87⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/28", some 91⟩], quote := "used as a formulation aid" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1631», "c/2", some 4⟩, rules := [{ kind := .duty, who := "user of potassium hydroxide", what := "use in food at levels not exceeding current good manufacturing practice", quote := "used in food at levels not" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1631», "d", some 5⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "nonexistent or waived if different from section uses", quote := "Prior sanctions for this ingredient different" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s184_1634 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1634»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1634», "a", some 0⟩, rules := [{ kind := .definition, who := "Potassium iodide", what := "potassium salt of hydriodic acid with CAS Reg. No. 7681-11-0", quote := "Potassium iodide (KI, CAS Reg." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1634», "b", some 1⟩, rules := [{ kind := .duty, who := "potassium iodide", what := "meet specifications of Food Chemicals Codex, 3d Ed. (1981)", quote := "meets the specifications of the “Food" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1634», "c", some 2⟩, rules := [{ kind := .effect, who := "potassium iodide", what := "affirmed GRAS as nutrient supplement", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/20", some 83⟩], quote := "used as a nutrient supplement as" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1634», "d", some 3⟩, rules := [{ kind := .duty, who := "user of potassium iodide", what := "use in table salt as dietary iodine source up to 0.01 percent", amt := "0.01 percent", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/2", some 3⟩], quote := "used in table salt in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1634», "e", some 4⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "nonexistent or waived if different from section uses", quote := "Prior sanctions for this ingredient different" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s184_1635 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1635»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1635», "a", some 0⟩, rules := [{ kind := .definition, who := "Potassium iodate", what := "chemical with formula KIO3 and CAS Reg. No. 7758-05-6", quote := "Potassium iodate (KIO3, CAS Reg." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1635», "b", some 1⟩, rules := [{ kind := .duty, who := "potassium iodate", what := "meet specifications of Food Chemicals Codex, 3d Ed. (1981)", quote := "meets the specifications of the “Food" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1635», "c", some 2⟩, rules := [{ kind := .effect, who := "potassium iodate", what := "affirmed GRAS as dough strengthener", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/6", some 69⟩], quote := "used as a dough strengthener as" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1635», "d", some 3⟩, rules := [{ kind := .duty, who := "user of potassium iodate", what := "use in bread manufacturing at level not exceeding 0.0075 percent of flour", amt := "0.0075 percent", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/2", some 3⟩], quote := "used in the manufacture of bread" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1635», "e", some 4⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "nonexistent or waived if different from section uses", quote := "Prior sanctions for this ingredient different" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s184_1639 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1639»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1639», "a", some 0⟩, rules := [{ kind := .definition, who := "Potassium lactate", what := "potassium salt of lactic acid with CAS Reg. No. 996-31-6", quote := "Potassium lactate (C3H5O3K, CAS Reg." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1639», "b", some 1⟩, rules := [{ kind := .duty, who := "potassium lactate", what := "be of purity suitable for intended use", quote := "must be of a purity suitable" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1639», "c", some 2⟩, rules := [{ kind := .prohibition, who := "user of potassium lactate", what := "use potassium lactate in infant foods and infant formulas", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "does not authorize its use in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1639», "c/1", some 3⟩, rules := [{ kind := .effect, who := "potassium lactate", what := "affirmed GRAS for specified functional uses", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/11", some 74⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/12", some 75⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/16", some 79⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/23", some 86⟩], quote := "used as a flavor enhancer as" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1639», "c/2", some 4⟩, rules := [{ kind := .duty, who := "user of potassium lactate", what := "use in food at levels not exceeding current good manufacturing practice", quote := "used in food at levels not" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1639», "d", some 5⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "nonexistent or waived if different from section uses", quote := "Prior sanctions for this ingredient different" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s184_1643 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1643»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1643», "a", some 0⟩, rules := [{ kind := .definition, who := "Potassium sulfate", what := "substance with formula K2SO4 and CAS Reg. No. 7778-80-5", quote := "Potassium sulfate (K2SO4, CAS Reg." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1643», "b", some 1⟩, rules := [{ kind := .duty, who := "potassium sulfate", what := "meet specifications of Food Chemicals Codex, 3d Ed. (1981)", quote := "meets the specifications of the “Food" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1643», "c", some 2⟩, rules := [{ kind := .effect, who := "potassium sulfate", what := "affirmed GRAS as flavoring agent and adjuvant", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/12", some 75⟩], quote := "used as a flavoring agent and" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1643», "d", some 3⟩, rules := [{ kind := .duty, who := "user of potassium sulfate", what := "use in food within GMP up to 0.015 percent in nonalcoholic beverages", amt := "0.015 percent", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/3", some 22⟩], quote := "used in food at levels not" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1643», "e", some 4⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "nonexistent or waived if different from section uses", quote := "Prior sanctions for this ingredient different" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s184_1655 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1655»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1655», "a", some 0⟩, rules := [{ kind := .definition, who := "Propane", what := "gas with formula C3H8 and CAS Reg. No. 74-98-6", quote := "Propane (empirical formula C3H8, CAS" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1655», "b", some 1⟩, rules := [{ kind := .duty, who := "propane", what := "be of purity suitable for intended use", quote := "must be of a purity suitable" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1655», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1655», "c/1", some 3⟩, rules := [{ kind := .effect, who := "propane", what := "affirmed GRAS as propellant, aerating agent, and gas", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/25", some 88⟩], quote := "used as a propellant, aerating agent," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1655», "c/2", some 4⟩, rules := [{ kind := .duty, who := "user of propane", what := "use in food at levels not exceeding current good manufacturing practice", quote := "used in food at levels not" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1655», "d", some 5⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "nonexistent or waived if different from section uses", quote := "Prior sanctions for this ingredient different" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s184_1660 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1660»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1660», "a", some 0⟩, rules := [{ kind := .definition, who := "Propyl gallate", what := "n-propylester of 3,4,5-trihydroxybenzoic acid", quote := "Propyl gallate is the n-propylester" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1660», "b", some 1⟩, rules := [{ kind := .duty, who := "propyl gallate", what := "meet specifications of Food Chemicals Codex, 3d Ed. (1981)", quote := "meets the specifications of the “Food" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1660», "c", some 2⟩, rules := [{ kind := .effect, who := "propyl gallate", what := "affirmed GRAS as antioxidant", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/3", some 66⟩], quote := "used as an antioxidant as defined" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1660», "d", some 3⟩, rules := [{ kind := .duty, who := "user of propyl gallate", what := "use within GMP resulting in maximum 0.02 percent total antioxidant content", amt := "0.02 percent", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used in food at levels not" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1660», "e", some 4⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "nonexistent or waived if different from established uses", quote := "Prior sanctions for this ingredient different" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s184_1666 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1666»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1666», "a", some 0⟩, rules := [{ kind := .definition, who := "Propylene glycol", what := "1,2-propanediol with formula C3H8O2 and CAS Reg. No. 57-55-6", quote := "Propylene glycol (C3H8O2, CAS Reg." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1666», "b", some 1⟩, rules := [{ kind := .duty, who := "propylene glycol", what := "meet specifications of Food Chemicals Codex, 3d Ed. (1981)", quote := "meets the specifications of the Food" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1666», "c", some 2⟩, rules := [{ kind := .effect, who := "propylene glycol", what := "affirmed GRAS for specified technical functions", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/1", some 64⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/3", some 66⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/6", some 69⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/8", some 71⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/12", some 75⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/14", some 77⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/16", some 79⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/24", some 87⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/27", some 90⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/28", some 91⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/29", some 92⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/32", some 95⟩], quote := "used as an anticaking agent as" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1666», "d", some 3⟩, rules := [{ kind := .duty, who := "user of propylene glycol", what := "use in foods within GMP not exceeding specified maximum percentage levels", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/2", some 21⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/9", some 28⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/20", some 39⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/26", some 45⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/32", some 51⟩], quote := "used in foods at levels not" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1666», "e", some 4⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "nonexistent or waived if different from section uses", quote := "Prior sanctions for this ingredient different" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s184_1670 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1670»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1670», "a", some 0⟩, rules := [{ kind := .definition, who := "Propylparaben", what := "chemical propyl p-hydroxybenzoate produced by esterification of p-hydroxybenzoic acid", quote := "Propylparaben is the chemical propyl" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1670», "b", some 1⟩, rules := [{ kind := .duty, who := "propylparaben", what := "meet specifications of Food Chemicals Codex, 3d Ed. (1981)", quote := "meets the specifications of the “Food" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1670», "c", some 2⟩, rules := [{ kind := .effect, who := "propylparaben", what := "affirmed GRAS as antimicrobial agent", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/2", some 65⟩], quote := "used as an antimicrobial agent as" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1670», "d", some 3⟩, rules := [{ kind := .duty, who := "user of propylparaben", what := "use in food at levels within GMP not exceeding 0.1 percent", amt := "0.1 percent", quote := "used in food at levels not" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1670», "e", some 4⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "nonexistent or waived if different from regulation uses", quote := "Prior sanctions for this ingredient different" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s184_1676 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1676»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1676», "a", some 0⟩, rules := [{ kind := .definition, who := "Pyridoxine hydrochloride", what := "3-hydroxy-4,5-dihydroxymethy-2-methylpyridine hydrochloride with CAS Reg. No. 58-56-0", quote := "Pyridoxine hydrochloride (C8H11NO3·HCl, CAS Reg." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1676», "b", some 1⟩, rules := [{ kind := .duty, who := "pyridoxine hydrochloride", what := "meet specifications of Food Chemicals Codex, 3d Ed. (1981)", quote := "meets the specifications of the Food" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1676», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1676», "c/1", some 3⟩, rules := [{ kind := .effect, who := "pyridoxine hydrochloride", what := "affirmed GRAS as nutrient supplement", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/20", some 83⟩], quote := "used as a nutrient supplement as" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1676», "c/2", some 4⟩, rules := [{ kind := .duty, who := "user of pyridoxine hydrochloride", what := "use in specified foods at levels not exceeding current GMP", refs := [⟨UsLaw.Cfr.T21.«s170.3», "n/1", some 20⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/3", some 22⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/4", some 23⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/10", some 29⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/29", some 48⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/31", some 50⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/33", some 52⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/37", some 56⟩], quote := "used in the following foods at" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1676», "d", some 5⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "nonexistent or waived if different from section uses", quote := "Prior sanctions for this ingredient different" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s184_1685 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1685»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1685», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Rennet", what := "commercial extracts containing rennin prepared from fourth stomachs of specified animals", quote := "Rennet and bovine rennet are" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1685», "a/2", some 2⟩, rules := [{ kind := .duty, who := "processor of chymosin preparation", what := "process with GRAS materials or FDA-approved food additives", quote := "must be processed with materials that" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1685», "a/3", some 3⟩, rules := [{ kind := .duty, who := "processor of chymosin preparation", what := "process and formulate using GRAS materials or FDA-approved food additives", quote := "All materials used in the processing" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1685», "a/4", some 4⟩, rules := [{ kind := .duty, who := "processor of chymosin preparation", what := "process and formulate using GRAS materials or FDA-approved food additives", quote := "All materials used in the processing and formulating of chymosin preparation" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1685», "b", some 5⟩, rules := [{ kind := .duty, who := "rennet and chymosin preparation", what := "meet requirements of Food Chemicals Codex, 3d Ed. (1981)", quote := "meet the general and additional requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1685», "c", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1685», "c/1", some 7⟩, rules := [{ kind := .effect, who := "rennet and chymosin preparation", what := "affirmed GRAS as enzyme, processing aid, and stabilizer/thickener", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/9", some 72⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/24", some 87⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/28", some 91⟩], quote := "used as an enzyme as defined" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1685», "c/2", some 8⟩, rules := [{ kind := .duty, who := "user of rennet and chymosin preparation", what := "use in specified foods at levels not exceeding current GMP", refs := [⟨UsLaw.Cfr.T21.«s170.3», "n/5", some 24⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/20", some 39⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/22", some 41⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/31", some 50⟩], quote := "used in the following foods at" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1685», "d", some 9⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "nonexistent or waived if different from section uses", quote := "Prior sanctions for this ingredient different" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s184_1695 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1695»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1695», "a", some 0⟩, rules := [{ kind := .definition, who := "Riboflavin", what := "substance with formula C17H20N4O6 and CAS Reg. No. 83-88-5", quote := "Riboflavin (C17H20N4O6, CAS Reg. No." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1695», "b", some 1⟩, rules := [{ kind := .duty, who := "riboflavin", what := "meet specifications of Food Chemicals Codex, 3d Ed. (1981)", quote := "meets the specifications of the Food" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1695», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1695», "c/1", some 3⟩, rules := [{ kind := .effect, who := "riboflavin", what := "affirmed GRAS as nutrient supplement", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/20", some 83⟩], quote := "used as a nutrient supplement as" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1695», "c/2", some 4⟩, rules := [{ kind := .duty, who := "user of riboflavin", what := "use in foods at levels not exceeding current GMP", quote := "used in foods at levels not" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1695», "d", some 5⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "nonexistent or waived if different from section uses", quote := "Prior sanctions for this ingredient different" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s184_1697 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1697»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1697», "a", some 0⟩, rules := [{ kind := .definition, who := "Riboflavin-5′-phosphate (sodium)", what := "dihydrate with formula C17H20N4O9PNa·2H2O and CAS Reg. No 130-40-5", quote := "Riboflavin-5′-phosphate (sodium) (C17H20N4O9PNa·2H2O, CAS" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1697», "b", some 1⟩, rules := [{ kind := .duty, who := "riboflavin-5′-phosphate (sodium)", what := "meet specifications of Food Chemicals Codex, 3d Ed. (1981)", quote := "meets the specifications of the Food" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1697», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1697», "c/1", some 3⟩, rules := [{ kind := .effect, who := "riboflavin-5′-phosphate (sodium)", what := "affirmed GRAS as nutrient supplement", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/20", some 83⟩], quote := "used as a nutrient supplement as" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1697», "c/2", some 4⟩, rules := [{ kind := .duty, who := "user of riboflavin-5′-phosphate (sodium)", what := "use in milk products at levels not exceeding current GMP", refs := [⟨UsLaw.Cfr.T21.«s170.3», "n/31", some 50⟩], quote := "used in milk products, as defined" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1697», "d", some 5⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "nonexistent or waived if different from section uses", quote := "Prior sanctions for this ingredient different" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s184_1698 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1698»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1698», "a", some 0⟩, rules := [{ kind := .definition, who := "Rue", what := "perennial herb of several specified species of Ruta", quote := "Rue is the perennial herb of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1698», "b", some 1⟩, rules := [{ kind := .duty, who := "user of rue", what := "use in all food categories at concentrations not exceeding 2 ppm", amt := "2 ppm", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/2", some 3⟩], quote := "used in all categories of food" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1698», "c", some 2⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "nonexistent or waived if different from section uses", quote := "Prior sanctions for this ingredient different" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def all : List Coverage := [c_s203_12, c_s203_2, c_s203_20, c_s203_22, c_s203_23, c_s203_3, c_s203_30, c_s203_31, c_s203_32, c_s203_33, c_s203_34, c_s203_35, c_s203_36, c_s203_37, c_s203_38, c_s203_39, c_s203_50, c_s203_60, c_s203_70, c_s205_1, c_s205_2, c_s205_3, c_s205_4, c_s205_5, c_s205_50, c_s205_6, c_s205_7, c_s205_8, c_s206_1, c_s206_10, c_s206_3, c_s206_7, c_s207_1, c_s207_13, c_s207_17, c_s207_21, c_s207_25, c_s207_29, c_s207_3, c_s207_33, c_s207_35, c_s207_37, c_s207_41, c_s207_45, c_s207_49, c_s207_5, c_s207_53, c_s207_54, c_s207_55, c_s207_57, c_s207_61, c_s207_65, c_s207_69, c_s207_77, c_s207_81, c_s207_9, c_s208_1, c_s208_20, c_s208_24, c_s208_26, c_s208_3, c_s209_1, c_s209_10, c_s209_11, c_s209_2, c_s210_1, c_s210_2, c_s210_3, c_s211_1, c_s211_100, c_s211_101, c_s211_103, c_s211_105, c_s211_110, c_s211_111, c_s211_113, c_s211_115, c_s211_122, c_s211_125, c_s211_130, c_s211_132, c_s211_134, c_s211_137, c_s211_142, c_s211_150, c_s211_160, c_s211_165, c_s211_166, c_s211_167, c_s211_170, c_s211_173, c_s211_176, c_s211_180, c_s211_182, c_s211_184, c_s211_186, c_s211_188, c_s211_192, c_s211_194, c_s211_196, c_s211_198, c_s211_204, c_s211_208, c_s211_22, c_s211_25, c_s211_28, c_s211_3, c_s211_34, c_s211_42, c_s211_44, c_s211_46, c_s211_48, c_s211_50, c_s211_52, c_s211_56, c_s211_58, c_s211_63, c_s211_65, c_s211_67, c_s211_68]
+noncomputable def c_s184_1699 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1699»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1699», "a", some 0⟩, rules := [{ kind := .definition, who := "Oil of rue", what := "natural substance from steam distillation of fresh blossoming rue plants", quote := "Oil of rue is the natural substance" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1699», "b", some 1⟩, rules := [{ kind := .duty, who := "Oil of rue", what := "meet specifications of Food Chemicals Codex 4th ed", quote := "meets the specifications of the “Food Chemicals" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1699», "c", some 2⟩, rules := [{ kind := .permission, who := "anyone", what := "use oil of rue in food under specified conditions", refs := [⟨UsLaw.Cfr.T21.«s170.3», "n/1", some 20⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/20", some 39⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/38", some 57⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/12", some 75⟩], quote := "ingredient is used in food under the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1699», "d", some 3⟩, rules := [{ kind := .other, who := "prior sanctions", what := "do not exist or have been waived", quote := "Prior sanctions for this ingredient different from" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s184_1702 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1702»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1702», "a", some 0⟩, rules := [{ kind := .definition, who := "Sheanut oil", what := "substance produced from Shea tree sheanuts principally composed of specified triglycerides", quote := "Sheanut oil is produced from sheanuts" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1702», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1702», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Sheanut oil", what := "have saponification value of 185 to 195", when := "tested using appropriate validated methodology", quote := "Saponification value of 185 to 195" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1702», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Sheanut oil", what := "have iodine value of 28 to 43", when := "tested using appropriate validated methodology", quote := "Iodine value of 28 to 43" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1702», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Sheanut oil", what := "have unsaponifiable matter not exceeding 1.5 percent", when := "tested using appropriate validated methodology", amt := "1.5%", quote := "Unsaponifiable matter not to exceed 1.5" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1702», "b/4", some 5⟩, rules := [{ kind := .duty, who := "Sheanut oil", what := "have free fatty acids not over 0.1 percent as oleic acid", when := "tested using appropriate validated methodology", amt := "0.1%", quote := "Free fatty acids not more than 0.1" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1702», "b/5", some 6⟩, rules := [{ kind := .duty, who := "Sheanut oil", what := "have peroxide value not over 10 meq/eq", when := "tested using appropriate validated methodology", amt := "10 meq/eq", quote := "Peroxide value not more than 10" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1702», "b/6", some 7⟩, rules := [{ kind := .duty, who := "Sheanut oil", what := "have lead not more than 0.1 ppm", when := "tested using appropriate validated methodology", amt := "0.1 ppm", quote := "Lead not more than 0.1 part" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1702», "b/7", some 8⟩, rules := [{ kind := .duty, who := "Sheanut oil", what := "have copper not more than 0.1 ppm", when := "tested using appropriate validated methodology", amt := "0.1 ppm", quote := "Copper not more than 0.1 ppm" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1702», "c", some 9⟩, rules := [{ kind := .permission, who := "anyone", what := "use sheanut oil in specified foods not exceeding cGMP", exc := ["standardized food standard of identity forbids use"], refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/3", some 4⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/9", some 28⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/38", some 57⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/43", some 62⟩], quote := "ingredient is used in the following food" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s184_1721 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1721»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1721», "a", some 0⟩, rules := [{ kind := .definition, who := "Sodium acetate", what := "sodium salt of acetic acid occurring naturally or produced synthetically", quote := "Sodium acetate (C2H3O2Na, CAS Reg. No." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1721», "b", some 1⟩, rules := [{ kind := .duty, who := "Sodium acetate", what := "meet specifications of Food Chemicals Codex 3d Ed", quote := "meets the specifications of the Food Chemicals" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1721», "c", some 2⟩, rules := [{ kind := .permission, who := "anyone", what := "use sodium acetate as flavoring agent or pH control agent", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/12", some 75⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/23", some 86⟩], quote := "used as a flavoring agent and adjuvant" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1721», "d", some 3⟩, rules := [{ kind := .permission, who := "anyone", what := "use sodium acetate in food not exceeding cGMP max levels", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/4", some 23⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/12", some 31⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/23", some 42⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/37", some 56⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/25", some 44⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/28", some 47⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/29", some 48⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/38", some 57⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/40", some 59⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/43", some 62⟩], quote := "used in food at levels not to" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1721», "e", some 4⟩, rules := [{ kind := .other, who := "prior sanctions", what := "do not exist or have been waived", quote := "Prior sanctions for this ingredient different from" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s184_1724 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1724»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1724», "a", some 0⟩, rules := [{ kind := .definition, who := "Sodium alginate", what := "sodium salt of alginic acid prepared by neutralization", quote := "Sodium alginate (CAS Reg. No. 9005-38-3)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1724», "b", some 1⟩, rules := [{ kind := .duty, who := "Sodium alginate", what := "meet specifications of Food Chemicals Codex 3d Ed", quote := "meets the specifications of the Food Chemicals" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1724», "c", some 2⟩, rules := [{ kind := .permission, who := "anyone", what := "use sodium alginate in food within specific limitations", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/2", some 3⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/8", some 27⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/9", some 28⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/22", some 41⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/25", some 44⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/35", some 54⟩], quote := "used in food only within the following" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1724», "d", some 3⟩, rules := [{ kind := .other, who := "prior sanctions", what := "do not exist or have been waived", quote := "Prior sanctions for sodium alginate different from" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s184_1733 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1733»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1733», "a", some 0⟩, rules := [{ kind := .definition, who := "Sodium benzoate", what := "chemical benzoate of soda produced by neutralization of benzoic acid", quote := "Sodium benzoate is the chemical benzoate of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1733», "b", some 1⟩, rules := [{ kind := .duty, who := "Sodium benzoate", what := "meet specifications of Food Chemicals Codex 3d Ed", quote := "meets the specifications of the “Food Chemicals" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1733», "c", some 2⟩, rules := [{ kind := .permission, who := "anyone", what := "use sodium benzoate as antimicrobial agent and flavoring agent", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/2", some 65⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/12", some 75⟩], quote := "used as an antimicrobial agent as defined" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1733», "d", some 3⟩, rules := [{ kind := .permission, who := "anyone", what := "use sodium benzoate in food not exceeding good manufacturing practice", amt := "0.1%", quote := "used in food at levels not to" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1733», "e", some 4⟩, rules := [{ kind := .other, who := "prior sanctions", what := "do not exist or have been waived", quote := "Prior sanctions for this ingredient different from" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s184_1736 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1736»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1736», "a", some 0⟩, rules := [{ kind := .definition, who := "Sodium bicarbonate", what := "substance prepared by treating sodium carbonate solution with carbon dioxide", quote := "Sodium bicarbonate (NaHCO3, CAS Reg. No." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1736», "b", some 1⟩, rules := [{ kind := .duty, who := "Sodium bicarbonate", what := "meet specifications of Food Chemicals Codex 3d Ed", quote := "meets the specifications of the Food Chemicals" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1736», "c", some 2⟩, rules := [{ kind := .permission, who := "anyone", what := "use sodium bicarbonate in food under current good manufacturing practice", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used in food with no limitation other" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1736», "d", some 3⟩, rules := [{ kind := .other, who := "prior sanctions", what := "do not exist or have been waived", quote := "Prior sanctions for this ingredient different from" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s184_1742 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1742»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1742», "a", some 0⟩, rules := [{ kind := .definition, who := "Sodium carbonate", what := "substance produced from calcined trona ore or synthesized from limestone", quote := "Sodium carbonate (Na2CO3, CAS Reg. No." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1742», "b", some 1⟩, rules := [{ kind := .duty, who := "Sodium carbonate", what := "meet specifications of Food Chemicals Codex 3d Ed", quote := "meets the specifications of the Food Chemicals" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1742», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1742», "c/1", some 3⟩, rules := [{ kind := .permission, who := "anyone", what := "use sodium carbonate in food for specified technical functions", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/3", some 66⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/5", some 68⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/12", some 75⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/23", some 86⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/24", some 87⟩], quote := "used in food as an antioxidant as" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1742», "c/2", some 4⟩, rules := [{ kind := .permission, who := "anyone", what := "use sodium carbonate in food not exceeding current good manufacturing practice", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used in food at levels not to" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1742», "d", some 5⟩, rules := [{ kind := .other, who := "prior sanctions", what := "do not exist or have been waived", quote := "Prior sanctions for this ingredient different from" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s184_1751 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1751»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1751», "a", some 0⟩, rules := [{ kind := .definition, who := "Sodium citrate", what := "sodium salt of citric acid prepared by neutralizing citric acid", quote := "Sodium citrate (C6H5Na3O7·2H2O, CAS Reg. No." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1751», "b", some 1⟩, rules := [{ kind := .duty, who := "Sodium citrate", what := "meet specifications of Food Chemicals Codex 3d ed", quote := "meets the specifications of the Food Chemicals" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1751», "c", some 2⟩, rules := [{ kind := .permission, who := "anyone", what := "use sodium citrate in food under current good manufacturing practice", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used in food with no limitation other" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1751», "d", some 3⟩, rules := [{ kind := .other, who := "prior sanctions", what := "do not exist or have been waived", quote := "Prior sanctions for this ingredient different from" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s184_1754 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1754»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1754», "a", some 0⟩, rules := [{ kind := .definition, who := "Sodium diacetate", what := "molecular compound of acetic acid, sodium acetate, and water of hydration", quote := "Sodium diacetate (C4H7O4Na·xH2O, CAS Reg. No." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1754», "b", some 1⟩, rules := [{ kind := .duty, who := "Sodium diacetate", what := "meet specifications of Food Chemicals Codex 3d Ed", quote := "meets the specifications of the Food Chemicals" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1754», "c", some 2⟩, rules := [{ kind := .permission, who := "anyone", what := "use sodium diacetate as antimicrobial, flavoring, or pH control agent", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/2", some 65⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/12", some 75⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/23", some 86⟩], quote := "used as an antimicrobial agent as defined" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1754», "d", some 3⟩, rules := [{ kind := .permission, who := "anyone", what := "use sodium diacetate in food not exceeding cGMP max levels", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/1", some 20⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/12", some 31⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/29", some 48⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/38", some 57⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/24", some 43⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/37", some 56⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/40", some 59⟩], quote := "used in food at levels not to" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1754», "e", some 4⟩, rules := [{ kind := .other, who := "prior sanctions", what := "do not exist or have been waived", quote := "Prior sanctions for this ingredient different from" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s184_1763 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1763»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1763», "a", some 0⟩, rules := [{ kind := .definition, who := "Sodium hydroxide", what := "chemical with empirical formula NaOH prepared commercially by electrolysis or reaction", quote := "Sodium hydroxide (NaOH, CAS Reg. No." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1763», "b", some 1⟩, rules := [{ kind := .duty, who := "Sodium hydroxide", what := "meet specifications of Food Chemicals Codex 3d Ed", quote := "meets the specifications of the Food Chemicals" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1763», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1763», "c/1", some 3⟩, rules := [{ kind := .permission, who := "anyone", what := "use sodium hydroxide as pH control agent or processing aid", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/23", some 86⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/24", some 87⟩], quote := "used as a pH control agent as" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1763», "c/2", some 4⟩, rules := [{ kind := .permission, who := "anyone", what := "use sodium hydroxide in foods not exceeding current good manufacturing practice", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used in foods at levels not to" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1763», "d", some 5⟩, rules := [{ kind := .other, who := "prior sanctions", what := "do not exist or have been waived", quote := "Prior sanctions for this ingredient different from" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s184_1764 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1764»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1764», "a", some 0⟩, rules := [{ kind := .definition, who := "Sodium hypophosphite", what := "granular powder or plates prepared by neutralization or alkaline hydrolysis", quote := "Sodium hypophosphite (NaH2PO2, CAS Reg. No." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1764», "b", some 1⟩, rules := [{ kind := .duty, who := "Sodium hypophosphite", what := "be of a purity suitable for its intended use", quote := "must be of a purity suitable for" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1764», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1764», "c/1", some 3⟩, rules := [{ kind := .permission, who := "anyone", what := "use sodium hypophosphite as emulsifier or stabilizer", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/8", some 71⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/28", some 91⟩], quote := "used as an emulsifier or stabilizer, as" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1764», "c/2", some 4⟩, rules := [{ kind := .permission, who := "anyone", what := "use sodium hypophosphite in cod-liver oil emulsions not exceeding cGMP", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used in cod-liver oil emulsions at levels" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1764», "d", some 5⟩, rules := [{ kind := .other, who := "prior sanctions", what := "do not exist or have been waived", quote := "Prior sanctions for this ingredient different from" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s184_1768 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1768»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1768», "a", some 0⟩, rules := [{ kind := .definition, who := "Sodium lactate", what := "sodium salt of lactic acid prepared by neutralizing lactic acid", quote := "Sodium lactate (C3H5O3Na, CAS Reg. No." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1768», "b", some 1⟩, rules := [{ kind := .duty, who := "Sodium lactate", what := "be of a purity suitable for its intended use", quote := "must be of a purity suitable for" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1768», "c", some 2⟩, rules := [{ kind := .prohibition, who := "anyone", what := "use sodium lactate in infant foods and infant formulas", quote := "does not authorize its use in infant" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1768», "c/1", some 3⟩, rules := [{ kind := .permission, who := "anyone", what := "use sodium lactate for specified functional uses", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/8", some 71⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/11", some 74⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/12", some 75⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/16", some 79⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/23", some 86⟩], quote := "used as an emulsifier as defined in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1768», "c/2", some 4⟩, rules := [{ kind := .permission, who := "anyone", what := "use sodium lactate in food not exceeding current good manufacturing practice", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used in food at levels not to" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1768», "d", some 5⟩, rules := [{ kind := .other, who := "prior sanctions", what := "do not exist or have been waived", quote := "Prior sanctions for this ingredient different from" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s184_1769a : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1769a»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1769a», "a", some 0⟩, rules := [{ kind := .definition, who := "Sodium metasilicate", what := "strongly alkaline powder synthesized by melting sand with sodium carbonate", quote := "Sodium metasilicate (CAS Reg. No. 6834-92-0)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1769a», "b", some 1⟩, rules := [{ kind := .duty, who := "Sodium metasilicate", what := "be of a purity suitable for its intended use", quote := "must be of a purity suitable for" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1769a», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1769a», "c/1", some 3⟩, rules := [{ kind := .permission, who := "anyone", what := "use sodium metasilicate as a processing aid", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/24", some 87⟩], quote := "used as a processing aid as defined" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1769a», "c/2", some 4⟩, rules := [{ kind := .permission, who := "anyone", what := "use sodium metasilicate to treat specified foods not exceeding cGMP", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s173.315», "", none⟩, ⟨UsLaw.Cfr.T21.«s165.110», "", none⟩], quote := "used to treat the following foods at" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1769a», "d", some 5⟩, rules := [{ kind := .other, who := "prior sanctions", what := "do not exist or have been waived", quote := "Prior sanctions for this ingredient different from" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s184_1784 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1784»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1784», "a", some 0⟩, rules := [{ kind := .definition, who := "Sodium propionate", what := "sodium salt of propionic acid prepared by neutralizing with sodium hydroxide", quote := "Sodium propionate (C3H5NaO2, CAS Reg. No." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1784», "b", some 1⟩, rules := [{ kind := .duty, who := "Sodium propionate", what := "meet specifications of Food Chemicals Codex 3d Ed", quote := "meets the specifications of the Food Chemicals" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1784», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1784», "c/1", some 3⟩, rules := [{ kind := .permission, who := "anyone", what := "use sodium propionate as antimicrobial agent and flavoring agent", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/2", some 65⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/12", some 75⟩], quote := "used as an antimicrobial agent as defined" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1784», "c/2", some 4⟩, rules := [{ kind := .permission, who := "anyone", what := "use sodium propionate in specified foods not exceeding cGMP", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/1", some 20⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/3", some 22⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/5", some 24⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/9", some 28⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/22", some 41⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/28", some 47⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/29", some 48⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/38", some 57⟩], quote := "used in the following foods at levels" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1784», "d", some 5⟩, rules := [{ kind := .other, who := "prior sanctions", what := "do not exist or have been waived", quote := "Prior sanctions for this ingredient different from" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s184_1792 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1792»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1792», "a", some 0⟩, rules := [{ kind := .definition, who := "Sodium sesquicarbonate", what := "substance prepared by partial carbonation of soda ash or double refining", quote := "Sodium sesquicarbonate (Na2CO3·NaHCO3·2H2O, CAS Reg. No." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1792», "b", some 1⟩, rules := [{ kind := .duty, who := "Sodium sesquicarbonate", what := "meet specifications of Food Chemicals Codex 3d Ed", quote := "meets the specifications of the Food Chemicals" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1792», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1792», "c/1", some 3⟩, rules := [{ kind := .permission, who := "anyone", what := "use sodium sesquicarbonate as pH control agent", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/23", some 86⟩], quote := "used as a pH control agent as" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1792», "c/2", some 4⟩, rules := [{ kind := .permission, who := "anyone", what := "use sodium sesquicarbonate in cream not exceeding cGMP", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used in cream at levels not to" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1792», "d", some 5⟩, rules := [{ kind := .other, who := "prior sanctions", what := "do not exist or have been waived", quote := "Prior sanctions for this ingredient different from" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s184_1801 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1801»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1801», "a", some 0⟩, rules := [{ kind := .definition, who := "Sodium tartrate", what := "disodium salt of l-(+)-tartaric acid", refs := [⟨UsLaw.Cfr.T21.«s184.1801», "a", some 0⟩], quote := "is the disodium salt of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1801», "b", some 1⟩, rules := [{ kind := .duty, who := "sodium tartrate", what := "meet specifications of the Food Chemicals Codex", refs := [⟨UsLaw.Cfr.T21.«s184.1801», "b", some 1⟩], quote := "meets the specifications of the Food" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1801», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1801», "c/1", some 3⟩, rules := [{ kind := .effect, who := "sodium tartrate", what := "used as emulsifier and pH control agent", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/8", some 71⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/23", some 86⟩], quote := "used as an emulsifier as defined" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1801», "c/2", some 4⟩, rules := [{ kind := .effect, who := "sodium tartrate", what := "used in cheeses, fats and oils, jams and jellies", refs := [⟨UsLaw.Cfr.T21.«s170.3», "n/5", some 24⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/12", some 31⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/28", some 47⟩], quote := "used in the following foods at" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1801», "d", some 5⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "do not exist or have been waived", refs := [⟨UsLaw.Cfr.T21.«s184.1801», "d", some 5⟩], quote := "do not exist or have been" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s184_1804 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1804»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1804», "a", some 0⟩, rules := [{ kind := .definition, who := "Sodium potassium tartrate", what := "sodium potassium salt of l-(+)-tartaric acid", refs := [⟨UsLaw.Cfr.T21.«s184.1804», "a", some 0⟩], quote := "is the sodium potassium salt of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1804», "b", some 1⟩, rules := [{ kind := .duty, who := "sodium potassium tartrate", what := "meet specifications of the Food Chemicals Codex", refs := [⟨UsLaw.Cfr.T21.«s184.1804», "b", some 1⟩], quote := "meets the specifications of the Food" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1804», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1804», "c/1", some 3⟩, rules := [{ kind := .effect, who := "sodium potassium tartrate", what := "used as emulsifier and pH control agent", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/8", some 71⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/23", some 86⟩], quote := "used as an emulsifier as defined" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1804», "c/2", some 4⟩, rules := [{ kind := .effect, who := "sodium potassium tartrate", what := "used in cheeses and jams and jellies", refs := [⟨UsLaw.Cfr.T21.«s170.3», "n/5", some 24⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/28", some 47⟩], quote := "used in the following foods at" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1804», "d", some 5⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "do not exist or have been waived", refs := [⟨UsLaw.Cfr.T21.«s184.1804», "d", some 5⟩], quote := "do not exist or have been" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s184_1807 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1807»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1807», "a", some 0⟩, rules := [{ kind := .definition, who := "Sodium thiosulfate", what := "sodium hyposulfite (Na2S2O3·5H2O)", refs := [⟨UsLaw.Cfr.T21.«s184.1807», "a", some 0⟩], quote := "is also known as sodium hyposulfite" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1807», "b", some 1⟩, rules := [{ kind := .duty, who := "sodium thiosulfate", what := "meet specifications of Food Chemicals Codex", refs := [⟨UsLaw.Cfr.T21.«s184.1807», "b", some 1⟩], quote := "meets the specifications of the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1807», "c", some 2⟩, rules := [{ kind := .effect, who := "sodium thiosulfate", what := "used as formulation aid and reducing agent", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/14", some 77⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/22", some 85⟩], quote := "used as a formulation aid as" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1807», "d", some 3⟩, rules := [{ kind := .permission, who := "sodium thiosulfate", what := "use in alcoholic beverages and table salt", amt := "0.00005 percent; 0.1 percent", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/2", some 21⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/26", some 45⟩], quote := "used in alcoholic beverages and table" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1807», "e", some 4⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "do not exist or have been waived", refs := [⟨UsLaw.Cfr.T21.«s184.1807», "e", some 4⟩], quote := "do not exist or have been" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s184_1835 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1835»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1835», "a", some 0⟩, rules := [{ kind := .definition, who := "Sorbitol", what := "chemical 1,2,3,4,5,6-hexanehexol (C6H14O6), a hexahydric alcohol", refs := [⟨UsLaw.Cfr.T21.«s184.1835», "a", some 0⟩], quote := "is the chemical 1,2,3,4,5,6-hexanehexol" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1835», "b", some 1⟩, rules := [{ kind := .duty, who := "sorbitol", what := "meet specifications of Food Chemicals Codex", refs := [⟨UsLaw.Cfr.T21.«s184.1835», "b", some 1⟩], quote := "meets the specifications of the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1835», "c", some 2⟩, rules := [{ kind := .effect, who := "sorbitol", what := "used for specified functional food categories", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/1", some 64⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/5", some 68⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/7", some 70⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/8", some 71⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/10", some 73⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/12", some 75⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/14", some 77⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/16", some 79⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/18", some 81⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/21", some 84⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/26", some 89⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/28", some 91⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/30", some 93⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/32", some 95⟩], quote := "used as an anticaking agent and" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1835», "d", some 3⟩, rules := [{ kind := .permission, who := "sorbitol", what := "use in food up to maximum levels", amt := "99%; 75%; 98%; 30%; 30%; 17%; 12%", refs := [⟨UsLaw.Cfr.T21.«s170.3», "n/25", some 44⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/6", some 25⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/38", some 57⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/28", some 47⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/1", some 20⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/20", some 39⟩], quote := "used in food at levels not" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1835», "e", some 4⟩, rules := [{ kind := .duty, who := "food label and labeling", what := "bear excess consumption laxative effect statement", cond := ["foreseeable daily ingestion 50 grams"], refs := [⟨UsLaw.Cfr.T21.«s184.1835», "e", some 4⟩], quote := "shall bear the statement: “Excess consumption" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1835», "f", some 5⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "do not exist or have been waived", refs := [⟨UsLaw.Cfr.T21.«s184.1835», "f", some 5⟩], quote := "do not exist or have been" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s184_1845 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1845»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1845», "a", some 0⟩, rules := [{ kind := .definition, who := "Stannous chloride", what := "anhydrous or dihydrated chloride salt of tin", refs := [⟨UsLaw.Cfr.T21.«s184.1845», "a", some 0⟩], quote := "is anhydrous or contains two molecules" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1845», "b", some 1⟩, rules := [{ kind := .duty, who := "stannous chloride", what := "meet specifications of the Food Chemicals Codex", refs := [⟨UsLaw.Cfr.T21.«s184.1845», "b", some 1⟩], quote := "meet the specifications of the Food" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1845», "c", some 2⟩, rules := [{ kind := .effect, who := "stannous chloride", what := "used as antioxidant under 170.3(o)(3)", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/3", some 66⟩], quote := "used as an antioxidant as defined" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1845», "d", some 3⟩, rules := [{ kind := .permission, who := "stannous chloride", what := "use in food under good manufacturing practice", amt := "<= 0.0015 percent", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used in food at levels not" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1845», "e", some 4⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "do not exist or have been waived", refs := [⟨UsLaw.Cfr.T21.«s184.1845», "e", some 4⟩], quote := "do not exist or have been" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s184_1848 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1848»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1848», "a", some 0⟩, rules := [{ kind := .definition, who := "Starter distillate", what := "steam distillate of specified bacterial culture on skim milk", refs := [⟨UsLaw.Cfr.T21.«s184.1848», "a", some 0⟩], quote := "is a steam distillate of the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1848», "b", some 1⟩, rules := [{ kind := .duty, who := "starter distillate", what := "be of a purity suitable for intended use", refs := [⟨UsLaw.Cfr.T21.«s184.1848», "b", some 1⟩], quote := "must be of a purity suitable" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1848», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1848», "c/1", some 3⟩, rules := [{ kind := .effect, who := "starter distillate", what := "used as flavoring agent and adjuvant", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/12", some 75⟩], quote := "used as a flavoring agent and" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1848», "c/2", some 4⟩, rules := [{ kind := .permission, who := "starter distillate", what := "use in food under good manufacturing practice", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used in food at levels not" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1848», "d", some 5⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "do not exist or have been waived", refs := [⟨UsLaw.Cfr.T21.«s184.1848», "d", some 5⟩], quote := "do not exist or have been" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s184_1851 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1851»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1851», "a", some 0⟩, rules := [{ kind := .definition, who := "Stearyl citrate", what := "mixture of mono-, di-, tristearyl esters of citric acid", refs := [⟨UsLaw.Cfr.T21.«s184.1851», "a", some 0⟩], quote := "is a mixture of the mono-," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1851», "b", some 1⟩, rules := [{ kind := .duty, who := "stearyl citrate", what := "be of a purity suitable for intended use", refs := [⟨UsLaw.Cfr.T21.«s184.1851», "b", some 1⟩], quote := "must be of a purity suitable" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1851», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1851», "c/1", some 3⟩, rules := [{ kind := .effect, who := "stearyl citrate", what := "used as antioxidant, emulsifier, sequestrant, surface-active agent", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/3", some 66⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/8", some 71⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/26", some 89⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/29", some 92⟩], quote := "used as an antioxidant as defined" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1851», "c/2", some 4⟩, rules := [{ kind := .permission, who := "stearyl citrate", what := "use in margarine, nonalcoholic beverages, fats and oils", refs := [⟨UsLaw.Cfr.T21.«s166.110», "", none⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/3", some 22⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/12", some 31⟩], quote := "used in margarine in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1851», "d", some 5⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "do not exist or have been waived", quote := "do not exist or have been" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s184_1854 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1854»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1854», "a", some 0⟩, rules := [{ kind := .definition, who := "Sucrose", what := "chemical β-D-fructofuranosyl-α-D-glucopyranoside", refs := [⟨UsLaw.Cfr.T21.«s184.1854», "a", some 0⟩], quote := "is the chemical β-D-fructofuranosyl-α-D-glucopyranoside" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1854», "b", some 1⟩, rules := [{ kind := .duty, who := "sucrose", what := "be of a purity suitable for intended use", refs := [⟨UsLaw.Cfr.T21.«s184.1854», "b", some 1⟩], quote := "must be of a purity suitable" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1854», "c", some 2⟩, rules := [{ kind := .permission, who := "sucrose", what := "use in food under good manufacturing practice", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used in food with no limitation" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1854», "d", some 3⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "do not exist or have been waived", refs := [⟨UsLaw.Cfr.T21.«s184.1854», "d", some 3⟩], quote := "do not exist or have been" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s184_1857 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1857»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1857», "a", some 0⟩, rules := [{ kind := .definition, who := "Corn sugar", what := "chemical α-D-glucopyranose (C6H12O6)", refs := [⟨UsLaw.Cfr.T21.«s184.1857», "a", some 0⟩], quote := "is the chemical α-D-glucopyranose" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1857», "b", some 1⟩, rules := [{ kind := .duty, who := "corn sugar", what := "meet specifications of the Food Chemicals Codex", refs := [⟨UsLaw.Cfr.T21.«s184.1857», "b", some 1⟩], quote := "meets the specifications of the Food" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1857», "c", some 2⟩, rules := [{ kind := .permission, who := "corn sugar", what := "use in food under good manufacturing practice", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used in food with no limitation" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1857», "d", some 3⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "do not exist or have been waived", refs := [⟨UsLaw.Cfr.T21.«s184.1857», "d", some 3⟩], quote := "do not exist or have been" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s184_1859 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1859»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1859», "a", some 0⟩, rules := [{ kind := .definition, who := "Invert sugar", what := "aqueous solution of inverted or partly inverted sucrose", refs := [⟨UsLaw.Cfr.T21.«s184.1859», "a", some 0⟩], quote := "is an aqueous solution of inverted" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1859», "b", some 1⟩, rules := [{ kind := .duty, who := "invert sugar", what := "be of a purity suitable for intended use", refs := [⟨UsLaw.Cfr.T21.«s184.1859», "b", some 1⟩], quote := "must be of a purity suitable" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1859», "c", some 2⟩, rules := [{ kind := .permission, who := "invert sugar", what := "use in food under good manufacturing practice", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used in food with no limitation" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1859», "d", some 3⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "do not exist or have been waived", refs := [⟨UsLaw.Cfr.T21.«s184.1859», "d", some 3⟩], quote := "do not exist or have been" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s184_1865 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1865»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1865», "a", some 0⟩, rules := [{ kind := .definition, who := "Corn syrup", what := "product of partial hydrolysis of corn starch", refs := [⟨UsLaw.Cfr.T21.«s184.1865», "a", some 0⟩], quote := "is obtained by partial hydrolysis of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1865», "b", some 1⟩, rules := [{ kind := .duty, who := "corn syrup", what := "meet specifications in § 168.120(b) or § 168.121(a)", refs := [⟨UsLaw.Cfr.T21.«s168.120», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s168.121», "a", some 0⟩], quote := "meets the specifications as defined and" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1865», "c", some 2⟩, rules := [{ kind := .permission, who := "corn syrup", what := "use in food under good manufacturing practice", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used in food with no limitation" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1865», "d", some 3⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "do not exist or have been waived", refs := [⟨UsLaw.Cfr.T21.«s184.1865», "d", some 3⟩], quote := "do not exist or have been" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s184_1866 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1866»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1866», "a", some 0⟩, rules := [{ kind := .definition, who := "High fructose corn syrup", what := "sweet nutritive saccharide mixture of 42 or 55% fructose", refs := [⟨UsLaw.Cfr.T21.«s184.1372», "", none⟩], quote := "a sweet, nutritive saccharide mixture containing" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1866», "b", some 1⟩, rules := [{ kind := .duty, who := "high fructose corn syrup", what := "conform to Food Chemicals Codex monograph", refs := [⟨UsLaw.Cfr.T21.«s184.1866», "b", some 1⟩], quote := "shall conform to the identity and" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1866», "c", some 2⟩, rules := [{ kind := .permission, who := "high fructose corn syrup", what := "use in food under good manufacturing practice", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used in food with no limitation" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s184_1875 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1875»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1875», "a", some 0⟩, rules := [{ kind := .definition, who := "Thiamine hydrochloride", what := "chloride-hydrochloride salt of thiamine", refs := [⟨UsLaw.Cfr.T21.«s184.1875», "a", some 0⟩], quote := "is the chloride-hydrochloride salt of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1875», "b", some 1⟩, rules := [{ kind := .duty, who := "thiamine hydrochloride", what := "meet specifications of Food Chemicals Codex", refs := [⟨UsLaw.Cfr.T21.«s184.1875», "b", some 1⟩], quote := "meets the specifications of the Food" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1875», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1875», "c/1", some 3⟩, rules := [{ kind := .effect, who := "thiamine hydrochloride", what := "used as flavoring agent, adjuvant, or nutrient supplement", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/12", some 75⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/20", some 83⟩], quote := "used as a flavoring agent and" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1875», "c/2", some 4⟩, rules := [{ kind := .permission, who := "thiamine hydrochloride", what := "use in food including infant formula", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used in food at levels not" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1875», "d", some 5⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "do not exist or have been waived", refs := [⟨UsLaw.Cfr.T21.«s184.1875», "d", some 5⟩], quote := "do not exist or have been" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s184_1878 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1878»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1878», "a", some 0⟩, rules := [{ kind := .definition, who := "Thiamine mononitrate", what := "mononitrate salt of thiamine", refs := [⟨UsLaw.Cfr.T21.«s184.1878», "a", some 0⟩], quote := "is the mononitrate salt of thiamine" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1878», "b", some 1⟩, rules := [{ kind := .duty, who := "thiamine mononitrate", what := "meet specifications of Food Chemicals Codex", refs := [⟨UsLaw.Cfr.T21.«s184.1878», "b", some 1⟩], quote := "meets the specifications of the Food" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1878», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1878», "c/1", some 3⟩, rules := [{ kind := .effect, who := "thiamine mononitrate", what := "used as nutrient supplement under 170.3(o)(20)", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/20", some 83⟩], quote := "used as a nutrient supplement as" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1878», "c/2", some 4⟩, rules := [{ kind := .permission, who := "thiamine mononitrate", what := "use in food including infant formula", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used in food at levels not" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1878», "d", some 5⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "do not exist or have been waived", refs := [⟨UsLaw.Cfr.T21.«s184.1878», "d", some 5⟩], quote := "do not exist or have been" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s184_1890 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1890»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1890», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1890», "a/1", some 1⟩, rules := [{ kind := .definition, who := "d-α-Tocopherol", what := "[2R,4′R,8′R]-2,5,7,8-tetramethyl-2-(4′,8′,12′-trimethyl-tridecyl)-6-chromanol concentrate", refs := [⟨UsLaw.Cfr.T21.«s184.1890», "a/1", some 1⟩], quote := "is the chemical [2R,4′R,8′R]-2,5,7,8-tetramethyl-2-(4′,8′,12′-trimethyl-tridecyl)-6-chromanol" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1890», "a/2", some 2⟩, rules := [{ kind := .definition, who := "dl-α-Tocopherol", what := "stereoisomer mixture of 2,5,7,8-tetramethyl-2-(4′,8′,12′-trimethyl-tridecyl)-6-chromanol", refs := [⟨UsLaw.Cfr.T21.«s184.1890», "a/2", some 2⟩], quote := "is a mixture of stereoisomers of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1890», "b", some 3⟩, rules := [{ kind := .duty, who := "α-tocopherols", what := "meet specifications of Food Chemicals Codex", refs := [⟨UsLaw.Cfr.T21.«s184.1890», "b", some 3⟩], quote := "meet the specifications of the Food" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1890», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1890», "c/1", some 5⟩, rules := [{ kind := .effect, who := "α-tocopherols", what := "used as inhibitors of nitrosamine formation", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/3", some 4⟩], quote := "used as inhibitors of nitrosamine formation" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1890», "c/2", some 6⟩, rules := [{ kind := .permission, who := "α-tocopherols", what := "use in pump-cured bacon under GMP", scope := "pump-cured bacon", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/3", some 4⟩], quote := "used in pump-cured bacon at levels" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s184_1901 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1901»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1901», "a", some 0⟩, rules := [{ kind := .definition, who := "Triacetin", what := "triester of glycerin and acetic acid", quote := "is the triester of glycerin and acetic" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1901», "b", some 1⟩, rules := [{ kind := .duty, who := "Triacetin", what := "meet Food Chemicals Codex specifications", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "meets the specifications of the Food Chemicals" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1901», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1901», "c/1", some 3⟩, rules := [{ kind := .permission, who := "Triacetin", what := "be used as specified functional ingredients", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/12", some 75⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/14", some 77⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/16", some 79⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/27", some 90⟩], quote := "used in food as a flavoring agent" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1901», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Triacetin user", what := "not exceed current good manufacturing practice", refs := [⟨UsLaw.Cfr.T21.«s170.3», "n/1", some 20⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/2", some 21⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/3", some 22⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/6", some 25⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/9", some 28⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/20", some 39⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/22", some 41⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/25", some 44⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/38", some 57⟩], quote := "levels not to exceed current good manufacturing" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1901», "d", some 5⟩, rules := [{ kind := .effect, who := "Prior sanctions", what := "do not exist or have been waived", quote := "do not exist or have been waived." }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s184_1903 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1903»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1903», "a", some 0⟩, rules := [{ kind := .definition, who := "Tributyrin", what := "triester of glycerin and butyric acid", quote := "is the triester of glycerin and butyric" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1903», "b", some 1⟩, rules := [{ kind := .duty, who := "Tributyrin", what := "meet Food Chemicals Codex specification", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "meets the specification of the Food Chemicals" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1903», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1903», "c/1", some 3⟩, rules := [{ kind := .permission, who := "Tributyrin", what := "be used as flavoring agent and adjuvant", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/12", some 75⟩], quote := "used in food as a flavoring agent" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1903», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Tributyrin user", what := "not exceed current good manufacturing practice", refs := [⟨UsLaw.Cfr.T21.«s170.3», "n/1", some 20⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/2", some 21⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/3", some 22⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/12", some 31⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/20", some 39⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/22", some 41⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/38", some 57⟩], quote := "levels not to exceed current good manufacturing" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1903», "d", some 5⟩, rules := [{ kind := .effect, who := "Prior sanctions", what := "do not exist or have been waived", quote := "do not exist or have been waived." }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s184_1911 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1911»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1911», "a", some 0⟩, rules := [{ kind := .definition, who := "Triethyl citrate", what := "triethyl ester of citric acid", quote := "is the triethyl ester of citric acid." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1911», "b", some 1⟩, rules := [{ kind := .duty, who := "Triethyl citrate", what := "meet Food Chemicals Codex specifications", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "meets the specifications of the Food Chemicals" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1911», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1911», "c/1", some 3⟩, rules := [{ kind := .permission, who := "Triethyl citrate", what := "be used as specified functional ingredients", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/12", some 75⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/27", some 90⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/29", some 92⟩], quote := "used as a flavoring agent as defined" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1911», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Triethyl citrate user", what := "not exceed current good manufacturing practice", quote := "levels not to exceed current good manufacturing" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1911», "d", some 5⟩, rules := [{ kind := .effect, who := "Prior sanctions", what := "do not exist or have been waived", quote := "do not exist or have been waived." }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s184_1914 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1914»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1914», "a", some 0⟩, rules := [{ kind := .definition, who := "Trypsin", what := "enzyme preparation from porcine or bovine pancreas", quote := "is an enzyme preparation obtained from purified" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1914», "b", some 1⟩, rules := [{ kind := .duty, who := "Trypsin", what := "meet Food Chemicals Codex enzyme requirements", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "meets the general requirements and additional" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1914», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1914», "c/1", some 3⟩, rules := [{ kind := .permission, who := "Trypsin", what := "be used as enzyme hydrolyzing proteins", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/9", some 72⟩], quote := "used as an enzyme as defined in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1914», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Trypsin user", what := "not exceed current good manufacturing practice", quote := "levels not to exceed current good manufacturing" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s184_1923 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1923»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1923», "a", some 0⟩, rules := [{ kind := .definition, who := "Urea", what := "diamide of carbonic acid", quote := "is the diamide of carbonic acid and" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1923», "b", some 1⟩, rules := [{ kind := .duty, who := "Urea", what := "be of purity suitable for intended use", quote := "purity suitable for its intended use." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1923», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1923», "c/1", some 3⟩, rules := [{ kind := .permission, who := "Urea", what := "be used as formulation and fermentation aid", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/14", some 77⟩], quote := "used as a formulation aid as defined" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1923», "c/2", some 4⟩, rules := [{ kind := .permission, who := "Urea", what := "be used in specified foods", refs := [⟨UsLaw.Cfr.T21.«s170.3», "n/2", some 21⟩], quote := "used in yeast-raised bakery products; in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1923», "d", some 5⟩, rules := [{ kind := .effect, who := "Prior sanctions", what := "do not exist or have been waived", quote := "do not exist or have been waived." }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s184_1924 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1924»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1924», "a", some 0⟩, rules := [{ kind := .definition, who := "enzyme preparation", what := "enzyme preparation from Lactobacillus fermentum containing urease", quote := "enzyme preparation is derived from the nonpathogenic," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1924», "b", some 1⟩, rules := [{ kind := .duty, who := "enzyme preparation", what := "meet Food Chemicals Codex enzyme requirements", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "meets the general and additional requirements for" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1924», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1924», "c/1", some 3⟩, rules := [{ kind := .permission, who := "enzyme preparation", what := "be used as enzyme in wine", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/9", some 72⟩, ⟨UsLaw.Cfr.T27.«s1.10», "", none⟩, ⟨UsLaw.Cfr.T27.«s4.10», "", none⟩], quote := "used in wine, as defined in 27" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1924», "c/2", some 4⟩, rules := [{ kind := .duty, who := "enzyme preparation user", what := "not exceed current good manufacturing practice", quote := "levels not to exceed current good manufacturing" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s184_1930 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1930»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1930», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Vitamin A", what := "alcohol 9,13-dimethyl-7-(1,1,5-trimethyl-6-cyclohexen-5-yl)-7,9,11,13-nonatetraen-15-ol", quote := "is the alcohol 9,13-dimethyl-7-(1,1,5-trimethyl-6-cyclohexen-5-yl)-7,9,11,13-nonatetraen-15-ol." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1930», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Vitamin A acetate", what := "acetate ester of retinol", quote := "is the acetate ester of retinol." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1930», "a/3", some 3⟩, rules := [{ kind := .definition, who := "Vitamin A palmitate", what := "palmitate ester of retinol", quote := "is the palmitate ester of retinol." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1930», "b", some 4⟩, rules := [{ kind := .duty, who := "Vitamin A ingredient", what := "meet Food Chemicals Codex specifications", quote := "meets the specifications for vitamin A in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1930», "c", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1930», "c/1", some 6⟩, rules := [{ kind := .permission, who := "Vitamin A ingredient", what := "be used as nutrient supplement", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/20", some 83⟩], quote := "used in food as a nutrient supplement" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1930», "c/2", some 7⟩, rules := [{ kind := .duty, who := "Vitamin A user", what := "not exceed current good manufacturing practice", quote := "levels not to exceed current good manufacturing" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1930», "d", some 8⟩, rules := [{ kind := .effect, who := "Prior sanctions", what := "do not exist or have been waived", quote := "do not exist or have been waived." }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s184_1945 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1945»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1945», "a", some 0⟩, rules := [{ kind := .definition, who := "Vitamin B12", what := "substance produced commercially from Streptomyces griseus", quote := "produced commercially from cultures of Streptomyces griseus." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1945», "b", some 1⟩, rules := [{ kind := .duty, who := "Vitamin B12", what := "meet Food Chemicals Codex specifications", quote := "meets the specifications of the Food Chemicals" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1945», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1945», "c/1", some 3⟩, rules := [{ kind := .permission, who := "Vitamin B12", what := "be used as nutrient supplement", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/20", some 83⟩], quote := "used as a nutrient supplement as defined" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1945», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Vitamin B12 user", what := "not exceed current good manufacturing practice", quote := "levels not to exceed current good manufacturing" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1945», "d", some 5⟩, rules := [{ kind := .effect, who := "Prior sanctions", what := "do not exist or have been waived", quote := "do not exist or have been waived." }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s184_1950 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1950»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1950», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1950», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Crystalline vitamin D2", what := "chemical 9,10-seco(5Z,7E,22E)-5,7,10(19),22-ergostatetraen-3-ol", quote := "is the chemical 9,10-seco(5Z,7E,22E)-5,7,10(19),22-ergostatetraen-3-ol." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1950», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Crystalline vitamin D3", what := "chemical 9,10-seco(5Z,7E,)-5,7,10(19)-cholestatrien-3-ol", quote := "is the chemical 9,10-seco(5Z,7E,)-5,7,10(19)-cholestatrien-3-ol." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1950», "a/3", some 3⟩, rules := [{ kind := .definition, who := "Vitamin D2 resin and vitamin D3 resin", what := "concentrated forms of irradiated ergosterol and 7-dehydrocholesterol", refs := [⟨UsLaw.Cfr.T21.«s184.1950», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s184.1950», "a/2", some 2⟩], quote := "are the concentrated forms of irradiated ergosterol" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1950», "b", some 4⟩, rules := [{ kind := .duty, who := "Vitamin D2 and D3 crystals", what := "meet Food Chemicals Codex specifications", quote := "as crystals meet the specifications of the" },
+        { kind := .duty, who := "Vitamin D2 resin and vitamin D3 resin", what := "be of purity suitable for intended use", quote := "must be of a purity suitable for" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1950», "c/1", some 6⟩, rules := [{ kind := .duty, who := "Vitamin D user", what := "not exceed maximum levels in food", amt := "350 IU/100 g breakfast cereals; 90 IU/100 g grain products/pastas; 42 IU/100 g milk; 89 IU/100 g milk products", refs := [⟨UsLaw.Cfr.T21.«s170.3», "n/4", some 23⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/23", some 42⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/30", some 49⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/31", some 50⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/20", some 83⟩, ⟨UsLaw.Cfr.T21.«s184.1», "b/2", some 3⟩], quote := "within the following specific limitations:" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1950», "c/2", some 7⟩, rules := [{ kind := .permission, who := "Vitamin D", what := "be used in infant formula", quote := "used in infant formula in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1950», "c/3", some 8⟩, rules := [{ kind := .permission, who := "Vitamin D", what := "be used in margarine", refs := [⟨UsLaw.Cfr.T21.«s166.110», "", none⟩], quote := "used in margarine in accordance with §" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1950», "d", some 9⟩, rules := [{ kind := .effect, who := "Prior sanctions", what := "do not exist or have been waived", quote := "do not exist or have been waived." }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s184_1973 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1973»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1973», "a", some 0⟩, rules := [{ kind := .definition, who := "Beeswax", what := "secretory product of honey bees used in honeycombs", quote := "secretory product of honey bees used as" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1973», "b", some 1⟩, rules := [{ kind := .duty, who := "Beeswax", what := "meet Food Chemicals Codex specifications", quote := "meets the specifications of the “Food Chemicals" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1973», "c", some 2⟩, rules := [{ kind := .permission, who := "Beeswax", what := "be used as specified functional ingredients", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/12", some 75⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/18", some 81⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/30", some 93⟩], quote := "used as a flavoring agent and adjuvant" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1973», "d", some 3⟩, rules := [{ kind := .duty, who := "Beeswax user", what := "not exceed maximum level as served", amt := "0.065% chewing gum; 0.005% confections/frostings; 0.04% hard candy; 0.1% soft candy; 0.002% all other foods", refs := [⟨UsLaw.Cfr.T21.«s170.3», "n/6", some 25⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/9", some 28⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/25", some 44⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/38", some 57⟩, ⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "results in a maximum level, as served," }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s184_1976 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1976»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1976», "a", some 0⟩, rules := [{ kind := .definition, who := "Candelilla wax", what := "wax obtained from candelilla plant", quote := "is obtained from the candelilla plant." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1976», "b", some 1⟩, rules := [{ kind := .duty, who := "Candelilla wax", what := "meet Food Chemicals Codex specifications", quote := "meets the specifications of the Food Chemicals" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1976», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1976», "c/1", some 3⟩, rules := [{ kind := .permission, who := "Candelilla wax", what := "be used as lubricant or surface-finishing agent", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/18", some 81⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/30", some 93⟩], quote := "used as a lubricant as defined in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1976», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Candelilla wax user", what := "not exceed current good manufacturing practice", refs := [⟨UsLaw.Cfr.T21.«s170.3», "n/6", some 25⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/25", some 44⟩], quote := "levels not to exceed current good manufacturing" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1976», "d", some 5⟩, rules := [{ kind := .effect, who := "Prior sanctions", what := "do not exist or have been waived", quote := "do not exist or have been waived." }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s184_1978 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1978»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1978», "a", some 0⟩, rules := [{ kind := .definition, who := "Carnauba wax", what := "wax obtained from Brazilian wax palm", quote := "obtained from the leaves and buds of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1978», "b", some 1⟩, rules := [{ kind := .duty, who := "Carnauba wax", what := "meet Food Chemicals Codex specifications", quote := "meets the specifications of the Food Chemicals" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1978», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1978», "c/1", some 3⟩, rules := [{ kind := .permission, who := "Carnauba wax", what := "be used as specified functional ingredients", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/1", some 64⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/14", some 77⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/18", some 81⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/30", some 93⟩], quote := "used as an anticaking agent as defined" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1978», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Carnauba wax user", what := "not exceed current good manufacturing practice", refs := [⟨UsLaw.Cfr.T21.«s170.3», "n/1", some 20⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/6", some 25⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/9", some 28⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/16", some 35⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/24", some 43⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/35", some 54⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/38", some 57⟩], quote := "levels not to exceed current good manufacturing" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1978», "d", some 5⟩, rules := [{ kind := .effect, who := "Prior sanctions", what := "do not exist or have been waived", quote := "do not exist or have been waived." }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s184_1979 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1979»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Whey", what := "liquid substance obtained by separating coagulum from milk, cream, or skim milk", quote := "Whey is the liquid substance obtained" },
+        { kind := .definition, who := "acid whey", what := "whey from significant lactose conversion to lactic acid or direct acidification", quote := "is known as acid whey." },
+        { kind := .definition, who := "sweet whey", what := "whey from insignificant conversion of lactose to lactic acid", quote := "is known as sweet whey." },
+        { kind := .effect, who := "sweet whey", what := "titratable acidity maximum 0.16 percent and alkalinity of ash maximum 225 ml", quote := "Sweet whey has a maximum titratable" },
+        { kind := .permission, who := "manufacturer", what := "may adjust acidity of whey by adding safe and suitable pH-adjusting ingredients", quote := "The acidity of whey, sweet or" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Concentrated whey", what := "liquid substance obtained by partial removal of water from whey", quote := "Concentrated whey is the liquid substance" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979», "a/3", some 3⟩, rules := [{ kind := .definition, who := "Dry or dried whey", what := "dry substance obtained by removal of water from whey", quote := "Dry or dried whey is the dry" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979», "b/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979», "b/1/i", some 6⟩, rules := [{ kind := .effect, who := "whey, concentrated whey, and dry whey", what := "protein content must be 10 to 15 percent on dry basis", refs := [⟨UsLaw.Cfr.T21.«s184.1979», "b/1", some 5⟩], quote := "Protein content, 10 to 15 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979», "b/1/ii", some 7⟩, rules := [{ kind := .effect, who := "whey, concentrated whey, and dry whey", what := "fat content must be 0.2 to 2.0 percent on dry basis", refs := [⟨UsLaw.Cfr.T21.«s184.1979», "b/1", some 5⟩], quote := "Fat content, 0.2 to 2.0 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979», "b/1/iii", some 8⟩, rules := [{ kind := .effect, who := "whey, concentrated whey, and dry whey", what := "ash content must be 7 to 14 percent on dry basis", refs := [⟨UsLaw.Cfr.T21.«s184.1979», "b/1", some 5⟩], quote := "Ash content, 7 to 14 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979», "b/1/iv", some 9⟩, rules := [{ kind := .effect, who := "whey, concentrated whey, and dry whey", what := "lactose content must be 61 to 75 percent on dry basis", refs := [⟨UsLaw.Cfr.T21.«s184.1979», "b/1", some 5⟩], quote := "Lactose content, 61 to 75 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979», "b/1/v", some 10⟩, rules := [{ kind := .effect, who := "whey, concentrated whey, and dry whey", what := "moisture content must be 1 to 8 percent on dry basis", refs := [⟨UsLaw.Cfr.T21.«s184.1979», "b/1", some 5⟩], quote := "Moisture content, 1 to 8 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979», "b/1/vi", some 11⟩, rules := [{ kind := .effect, who := "whey, concentrated whey, and dry whey", what := "solids content is variable on dry basis", refs := [⟨UsLaw.Cfr.T21.«s184.1979», "b/1", some 5⟩], quote := "Solids content, variable—as determined" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979», "b/1/vii", some 12⟩, rules := [{ kind := .effect, who := "whey, concentrated whey, and dry whey", what := "titratable acidity is variable on dry basis", refs := [⟨UsLaw.Cfr.T21.«s184.1979», "b/1", some 5⟩], quote := "Titratable Acidity, variable—as determined" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979», "b/2", some 13⟩, rules := [{ kind := .effect, who := "whey, concentrated whey, and dry whey", what := "heavy metals as lead not more than 10 ppm", quote := "Heavy metals (as lead). Not more" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979», "b/3", some 14⟩, rules := [{ kind := .duty, who := "manufacturer", what := "must derive whey from pasteurized milk or pasteurize before food use", quote := "The whey must be derived from" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979», "c", some 15⟩, rules := [{ kind := .permission, who := "anyone", what := "may use whey, concentrated whey, and dried whey under good manufacturing practice", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "Whey, concentrated whey, and dry (dried)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979», "d", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979», "d/1", some 17⟩, rules := [{ kind := .duty, who := "seller", what := "must label whey form sold to food manufacturers as specified", refs := [⟨UsLaw.Cfr.T21.«s184.1979», "d", some 16⟩], quote := "For whey: “(Sweet or acid) whey”" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979», "d/2", some 18⟩, rules := [{ kind := .duty, who := "seller", what := "must label concentrated whey form sold to food manufacturers as specified", refs := [⟨UsLaw.Cfr.T21.«s184.1979», "d", some 16⟩], quote := "For concentrated whey: “Concentrated (sweet or" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979», "d/3", some 19⟩, rules := [{ kind := .duty, who := "seller", what := "must label dry whey form sold to food manufacturers as specified", refs := [⟨UsLaw.Cfr.T21.«s184.1979», "d", some 16⟩], quote := "For dry (dried) whey: “Dry (dried)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979», "e", some 20⟩, rules := [{ kind := .duty, who := "manufacturer", what := "must list whey, concentrated whey, or dry whey as whey in finished food", quote := "finished food product shall be listed" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
+
+noncomputable def c_s184_1979a : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1979a»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979a», "a", some 0⟩, rules := [{ kind := .definition, who := "Reduced lactose whey", what := "substance obtained by removal of lactose from whey", quote := "Reduced lactose whey is the substance" },
+        { kind := .effect, who := "reduced lactose whey", what := "lactose content of finished dry product shall not exceed 60 percent", quote := "lactose content of the finished dry" },
+        { kind := .permission, who := "manufacturer", what := "may adjust acidity of reduced lactose whey by adding safe pH-adjusting ingredients", quote := "acidity of reduced lactose whey may" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979a», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979a», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979a», "b/1/i", some 3⟩, rules := [{ kind := .effect, who := "reduced lactose whey", what := "protein content must be 16 to 24 percent on dry basis", refs := [⟨UsLaw.Cfr.T21.«s184.1979a», "b/1", some 2⟩], quote := "Protein content, 16 to 24 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979a», "b/1/ii", some 4⟩, rules := [{ kind := .effect, who := "reduced lactose whey", what := "fat content must be 1 to 4 percent on dry basis", refs := [⟨UsLaw.Cfr.T21.«s184.1979a», "b/1", some 2⟩], quote := "Fat content, 1 to 4 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979a», "b/1/iii", some 5⟩, rules := [{ kind := .effect, who := "reduced lactose whey", what := "ash content must be 11 to 27 percent on dry basis", refs := [⟨UsLaw.Cfr.T21.«s184.1979a», "b/1", some 2⟩], quote := "Ash content, 11 to 27 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979a», "b/1/iv", some 6⟩, rules := [{ kind := .effect, who := "reduced lactose whey", what := "lactose content must not exceed 60 percent on dry basis", refs := [⟨UsLaw.Cfr.T21.«s184.1979a», "b/1", some 2⟩], quote := "Lactose content, not more than 60" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979a», "b/1/v", some 7⟩, rules := [{ kind := .effect, who := "reduced lactose whey", what := "moisture content must be 1 to 6 percent on dry basis", refs := [⟨UsLaw.Cfr.T21.«s184.1979a», "b/1", some 2⟩], quote := "Moisture content, 1 to 6 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979a», "b/1/vi", some 8⟩, rules := [{ kind := .effect, who := "reduced lactose whey", what := "solids content is variable on dry basis", refs := [⟨UsLaw.Cfr.T21.«s184.1979a», "b/1", some 2⟩], quote := "Solids content, variable—as determined" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979a», "b/1/vii", some 9⟩, rules := [{ kind := .effect, who := "reduced lactose whey", what := "titratable acidity is variable on dry basis", refs := [⟨UsLaw.Cfr.T21.«s184.1979a», "b/1", some 2⟩], quote := "Titratable Acidity, variable—as determined" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979a», "b/2", some 10⟩, rules := [{ kind := .effect, who := "reduced lactose whey", what := "heavy metals as lead not more than 10 ppm", quote := "Heavy metals (as lead). Not more" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979a», "b/3", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "must derive from pasteurized milk or pasteurize before food use", quote := "reduced lactose whey shall be derived" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979a», "c", some 12⟩, rules := [{ kind := .permission, who := "anyone", what := "may use reduced lactose whey in food under good manufacturing practice", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "Reduced lactose whey may be used" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979a», "d", some 13⟩, rules := [{ kind := .duty, who := "seller", what := "must declare percent of lactose on label sold to food manufacturers", quote := "percent of lactose present on a" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979a», "e", some 14⟩, rules := [{ kind := .duty, who := "manufacturer", what := "must list reduced lactose whey as reduced lactose whey in finished food", quote := "finished food product shall be listed" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s184_1979b : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1979b»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979b», "a", some 0⟩, rules := [{ kind := .definition, who := "Reduced minerals whey", what := "substance obtained by removal of a portion of minerals from whey", quote := "Reduced minerals whey is the substance" },
+        { kind := .effect, who := "reduced minerals whey", what := "dry product shall not contain more than 7 percent ash", quote := "dry product shall not contain more" },
+        { kind := .permission, who := "manufacturer", what := "may adjust acidity of reduced minerals whey by adding safe pH-adjusting ingredients", quote := "acidity of reduced minerals whey may" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979b», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979b», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979b», "b/1/i", some 3⟩, rules := [{ kind := .effect, who := "reduced minerals whey", what := "protein content must be 10 to 24 percent on dry basis", refs := [⟨UsLaw.Cfr.T21.«s184.1979b», "b/1", some 2⟩], quote := "Protein content, 10 to 24 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979b», "b/1/ii", some 4⟩, rules := [{ kind := .effect, who := "reduced minerals whey", what := "fat content must be 1 to 4 percent on dry basis", refs := [⟨UsLaw.Cfr.T21.«s184.1979b», "b/1", some 2⟩], quote := "Fat content, 1 to 4 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979b», "b/1/iii", some 5⟩, rules := [{ kind := .effect, who := "reduced minerals whey", what := "ash content must be maximum 7 percent on dry basis", refs := [⟨UsLaw.Cfr.T21.«s184.1979b», "b/1", some 2⟩], quote := "Ash content, maximum 7 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979b», "b/1/iv", some 6⟩, rules := [{ kind := .effect, who := "reduced minerals whey", what := "lactose content must be maximum 85 percent on dry basis", refs := [⟨UsLaw.Cfr.T21.«s184.1979b», "b/1", some 2⟩], quote := "Lactose content, maximum 85 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979b», "b/1/v", some 7⟩, rules := [{ kind := .effect, who := "reduced minerals whey", what := "moisture content must be 1 to 6 percent on dry basis", refs := [⟨UsLaw.Cfr.T21.«s184.1979b», "b/1", some 2⟩], quote := "Moisture content, 1 to 6 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979b», "b/1/vi", some 8⟩, rules := [{ kind := .effect, who := "reduced minerals whey", what := "solids content is variable on dry basis", refs := [⟨UsLaw.Cfr.T21.«s184.1979b», "b/1", some 2⟩], quote := "Solids content, variable—as determined" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979b», "b/1/vii", some 9⟩, rules := [{ kind := .effect, who := "reduced minerals whey", what := "titratable acidity is variable on dry basis", refs := [⟨UsLaw.Cfr.T21.«s184.1979b», "b/1", some 2⟩], quote := "Titratable Acidity, variable—as determined" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979b», "b/2", some 10⟩, rules := [{ kind := .effect, who := "reduced minerals whey", what := "heavy metals as lead not more than 10 ppm", quote := "Heavy metals (as lead). Not more" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979b», "b/3", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "must derive from pasteurized milk or pasteurize before food use", quote := "reduced minerals whey shall be derived" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979b», "c", some 12⟩, rules := [{ kind := .permission, who := "anyone", what := "may use reduced minerals whey in food under good manufacturing practice", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "The reduced minerals whey may be" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979b», "d", some 13⟩, rules := [{ kind := .duty, who := "seller", what := "must declare percent of minerals on label sold to food manufacturers", quote := "percent of minerals present on a" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979b», "e", some 14⟩, rules := [{ kind := .duty, who := "manufacturer", what := "must list reduced minerals whey as reduced minerals whey in finished food", quote := "finished food product shall be listed" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s184_1979c : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1979c»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979c», "a", some 0⟩, rules := [{ kind := .definition, who := "Whey protein concentrate", what := "substance obtained by removal of nonprotein constituents leaving not less than 25% protein", quote := "Whey protein concentrate is the substance" },
+        { kind := .permission, who := "manufacturer", what := "may adjust acidity of whey protein concentrate by adding safe pH-adjusting ingredients", quote := "acidity of whey protein concentrate may" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979c», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979c», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979c», "b/1/i", some 3⟩, rules := [{ kind := .effect, who := "whey protein concentrate", what := "protein content must be minimum 25 percent on dry basis", refs := [⟨UsLaw.Cfr.T21.«s184.1979c», "b/1", some 2⟩], quote := "Protein content, minimum 25 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979c», "b/1/ii", some 4⟩, rules := [{ kind := .effect, who := "whey protein concentrate", what := "fat content must be 1 to 10 percent on dry basis", refs := [⟨UsLaw.Cfr.T21.«s184.1979c», "b/1", some 2⟩], quote := "Fat content, 1 to 10 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979c», "b/1/iii", some 5⟩, rules := [{ kind := .effect, who := "whey protein concentrate", what := "ash content must be 2 to 15 percent on dry basis", refs := [⟨UsLaw.Cfr.T21.«s184.1979c», "b/1", some 2⟩], quote := "Ash content, 2 to 15 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979c», "b/1/iv", some 6⟩, rules := [{ kind := .effect, who := "whey protein concentrate", what := "lactose content must be maximum 60 percent on dry basis", refs := [⟨UsLaw.Cfr.T21.«s184.1979c», "b/1", some 2⟩], quote := "Lactose content, maximum 60 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979c», "b/1/v", some 7⟩, rules := [{ kind := .effect, who := "whey protein concentrate", what := "moisture content must be 1 to 6 percent on dry basis", refs := [⟨UsLaw.Cfr.T21.«s184.1979c», "b/1", some 2⟩], quote := "Moisture content, 1 to 6 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979c», "b/1/vi", some 8⟩, rules := [{ kind := .effect, who := "whey protein concentrate", what := "solids content is variable on dry basis", refs := [⟨UsLaw.Cfr.T21.«s184.1979c», "b/1", some 2⟩], quote := "Solids content, variable—as determined" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979c», "b/1/vii", some 9⟩, rules := [{ kind := .effect, who := "whey protein concentrate", what := "titratable acidity is variable on dry basis", refs := [⟨UsLaw.Cfr.T21.«s184.1979c», "b/1", some 2⟩], quote := "Titratable Acidity, variable—as determined" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979c», "b/2", some 10⟩, rules := [{ kind := .effect, who := "whey protein concentrate", what := "heavy metals as lead not more than 10 ppm", quote := "Heavy metals (as lead). Not more" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979c», "b/3", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "must derive from pasteurized milk or pasteurize before food use", quote := "whey protein concentrate shall be derived" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979c», "c", some 12⟩, rules := [{ kind := .permission, who := "anyone", what := "may use whey protein concentrate in food under good manufacturing practice", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "whey protein concentrate may be used" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979c», "d", some 13⟩, rules := [{ kind := .duty, who := "seller", what := "must declare percent of protein on label sold to food manufacturers", quote := "percent of protein present on a" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1979c», "e", some 14⟩, rules := [{ kind := .duty, who := "manufacturer", what := "must list whey protein concentrate as whey protein concentrate in finished food", quote := "finished food product shall be listed" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s184_1983 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1983»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1983», "a", some 0⟩, rules := [{ kind := .definition, who := "Bakers yeast extract", what := "food ingredient from concentration of solubles of ruptured Saccharomyces cerevisiae cells", quote := "Bakers yeast extract is the food" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1983», "b", some 1⟩, rules := [{ kind := .effect, who := "bakers yeast extract", what := "dry weight basis impurities limits for As, Cd, Pb, Hg, Se, Zn", quote := "ingredient meets the following specifications on" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1983», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1983», "c/1", some 3⟩, rules := [{ kind := .effect, who := "bakers yeast extract", what := "aerobic plate count less than 10,000 organisms/gram", refs := [⟨UsLaw.Cfr.T21.«s184.1983», "c", some 2⟩], quote := "Less than 10,000 organisms/gram by" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1983», "c/2", some 4⟩, rules := [{ kind := .effect, who := "bakers yeast extract", what := "less than 10 yeasts and molds/gram", refs := [⟨UsLaw.Cfr.T21.«s184.1983», "c", some 2⟩], quote := "Less than 10 yeasts and molds/gram." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1983», "c/3", some 5⟩, rules := [{ kind := .effect, who := "bakers yeast extract", what := "negative for specified pathogens and harmful microbial toxins", refs := [⟨UsLaw.Cfr.T21.«s184.1983», "c", some 2⟩], quote := "Negative for Salmonella, E. coli, coagulase" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1983», "d", some 6⟩, rules := [{ kind := .duty, who := "user", what := "must use only as flavoring agent and adjuvant not exceeding 5 percent", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/12", some 75⟩], quote := "ingredient is used as a flavoring" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1983», "e", some 7⟩, rules := [{ kind := .other, who := "FDA", what := "regulation affirms specific named use prior to general evaluation", quote := "This regulation is issued prior to" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s184_1984 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1984»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1984», "a", some 0⟩, rules := [{ kind := .definition, who := "Zein", what := "component of corn gluten extracted with alkaline aqueous isopropyl alcohol", quote := "Zein (CAS Reg. No. 9010-66-6)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1984», "b", some 1⟩, rules := [{ kind := .effect, who := "zein", what := "ingredient must be of purity suitable for intended use", quote := "ingredient must be of a purity" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1984», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1984», "c/1", some 3⟩, rules := [{ kind := .duty, who := "user", what := "must use only as surface-finishing agent", refs := [⟨UsLaw.Cfr.T21.«s184.1984», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/30", some 93⟩], quote := "used as a surface-finishing agent" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1984», "c/2", some 4⟩, rules := [{ kind := .duty, who := "user", what := "must use at levels not exceeding current good manufacturing practice", refs := [⟨UsLaw.Cfr.T21.«s184.1984», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used in food at levels not" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1984», "d", some 5⟩, rules := [{ kind := .effect, who := "zein", what := "prior sanctions different from established uses do not exist or are waived", quote := "Prior sanctions for this ingredient different" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s184_1985 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s184.1985»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1985», "a", some 0⟩, rules := [{ kind := .definition, who := "aminopeptidase enzyme preparation", what := "derived from Lactococcus lactis containing aminopeptidase and other peptidases", quote := "Aminopeptidase enzyme preparation is derived from" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1985», "b", some 1⟩, rules := [{ kind := .duty, who := "aminopeptidase enzyme preparation", what := "meet enzyme preparation specifications in Food Chemicals Codex", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "meets the specifications for enzyme preparations" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1985», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1985», "c/1", some 3⟩, rules := [{ kind := .permission, who := "person", what := "use ingredient as enzyme for flavor in cheddar cheese or protein hydrolysates", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/9", some 72⟩, ⟨UsLaw.Cfr.T21.«s133.113», "", none⟩], quote := "used as an enzyme, as defined" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s184.1985», "c/2", some 4⟩, rules := [{ kind := .duty, who := "person", what := "use ingredient at levels not exceeding current good manufacturing practice", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used at levels not to exceed" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s186_1 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s186.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1», "a", some 0⟩, rules := [{ kind := .effect, who := "indirect human food ingredients listed in part 186", what := "affirmed as GRAS if complying with purity specifications or suitable purity", refs := [⟨UsLaw.Cfr.T21.«s170.30», "h/1", some 10⟩, ⟨UsLaw.Cfr.T21.«s179.45», "", none⟩, ⟨UsLaw.Cfr.T21.«s184.1», "a", some 0⟩], quote := "affirmed to be generally recognized as safe" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "add any listed ingredient directly to food", quote := "do not authorize direct addition of" },
+        { kind := .duty, who := "person using part 186 GRAS ingredient", what := "use ingredient in accordance with current good manufacturing practice", quote := "shall be used in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1», "b/1", some 2⟩, rules := [{ kind := .effect, who := "ingredient affirmed as GRAS with no limitations", what := "regarded as GRAS if conditions meet paragraphs (b), (c), and (d)", refs := [⟨UsLaw.Cfr.T21.«s186.1», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s186.1», "c", some 5⟩, ⟨UsLaw.Cfr.T21.«s186.1», "d", some 6⟩], quote := "regarded as GRAS if its conditions" },
+        { kind := .power, who := "FDA", what := "describe current good manufacturing practice conditions of use in affirming regulation", quote := "agency will describe one or more" },
+        { kind := .prohibition, who := "manufacturer", what := "rely on regulation for significantly different use without independent GRAS or regulation", quote := "manufacturer may not rely on the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1», "b/2", some 3⟩, rules := [{ kind := .duty, who := "person using ingredient with specific limitations", what := "use ingredient in food-contact surfaces only within established limitations", quote := "used in food-contact surfaces only within" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1», "b/3", some 4⟩, rules := [{ kind := .effect, who := "other uses of specific-use GRAS ingredient", what := "may also be GRAS prior to general evaluation", quote := "other uses may also be GRAS" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1», "c", some 5⟩, rules := [{ kind := .prohibition, who := "person", what := "use listed ingredient to add to food through food-contact surface extraction", quote := "does not authorize the use of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1», "d", some 6⟩, rules := [{ kind := .prohibition, who := "person", what := "use listed ingredient in manner causing deception or Act violation", quote := "does not authorize the use of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1», "e", some 7⟩, rules := [{ kind := .duty, who := "Commissioner of Food and Drugs", what := "propose separate regulation covering prior sanction if aware", quote := "will concurrently propose a separate regulation" },
+        { kind := .duty, who := "Commissioner of Food and Drugs", what := "state unawareness of prior sanction and require proof submission", cond := ["unaware of applicable prior sanction"], quote := "will so state and will require" },
+        { kind := .effect, who := "failure to submit proof of prior sanction", what := "constitutes waiver of right to assert sanction at later time", quote := "failure of any person to come" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s186_1093 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s186.1093»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1093», "a", some 0⟩, rules := [{ kind := .definition, who := "sulfamic acid", what := "white crystalline solid manufactured from urea, sulfur trioxide, and sulfuric acid", quote := "Sulfamic acid (H3NO3S, CAS Reg. No." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1093», "b", some 1⟩, rules := [{ kind := .permission, who := "person", what := "use ingredient in manufacture of food-contact paper and paperboard under CGMP", refs := [⟨UsLaw.Cfr.T21.«s186.1», "b/1", some 2⟩], quote := "used as an indirect food ingredient" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1093», "c", some 2⟩, rules := [{ kind := .effect, who := "prior sanctions for sulfamic acid", what := "do not exist or have been waived", quote := "do not exist or have been" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s186_1256 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s186.1256»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1256», "a", some 0⟩, rules := [{ kind := .definition, who := "clay (kaolin)", what := "hydrated aluminum silicate fine powder consisting of kaolinite, dickite, and nacrite", quote := "consists of hydrated aluminum silicate" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1256», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1256», "b/1", some 2⟩, rules := [{ kind := .permission, who := "person", what := "use ingredient in manufacture of food-contact paper and paperboard", refs := [⟨UsLaw.Cfr.T21.«s186.1», "b/1", some 2⟩], quote := "used in the manufacture of paper" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1256», "b/2", some 3⟩, rules := [{ kind := .duty, who := "person", what := "use ingredient at levels not exceeding current good manufacturing practice", refs := [⟨UsLaw.Cfr.T21.«s186.1», "b/1", some 2⟩], quote := "used at levels not to exceed" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1256», "c", some 4⟩, rules := [{ kind := .effect, who := "prior sanctions for clay (kaolin)", what := "do not exist or have been waived", quote := "do not exist or have been" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s186_1275 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s186.1275»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1275», "a", some 0⟩, rules := [{ kind := .definition, who := "dextrans", what := "high molecular weight polysaccharides produced by bacterial fermentation of sucrose", quote := "Dextrans (CAS Reg. No. 9004-54-0)" },
+        { kind := .duty, who := "manufacturer of dextrans", what := "produce product free of viable microorganisms", quote := "produce a product that is free" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1275», "b", some 1⟩, rules := [{ kind := .permission, who := "person", what := "use dextrans as constituent of food-contact surfaces", quote := "used or intended for use as" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1275», "c", some 2⟩, rules := [{ kind := .duty, who := "person", what := "use ingredient at levels not exceeding good manufacturing practice", quote := "used at levels not to exceed" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1275», "d", some 3⟩, rules := [{ kind := .effect, who := "prior sanctions for dextrans", what := "do not exist or have been waived", quote := "do not exist or have been" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s186_1300 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s186.1300»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1300», "a", some 0⟩, rules := [{ kind := .definition, who := "ferric oxide", what := "hematite or synthetically prepared brown iron hydroxide oxide product", quote := "Ferric oxide (iron (III) oxide, Fe2O3," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1300», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1300», "b/1", some 2⟩, rules := [{ kind := .permission, who := "person", what := "use ingredient as constituent of food packaging paper and paperboard", refs := [⟨UsLaw.Cfr.T21.«s186.1», "b/1", some 2⟩], quote := "used as a constituent of paper" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1300», "b/2", some 3⟩, rules := [{ kind := .duty, who := "person", what := "use ingredient at levels not exceeding current good manufacturing practice", refs := [⟨UsLaw.Cfr.T21.«s186.1», "b/1", some 2⟩], quote := "used at levels not to exceed" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1300», "c", some 4⟩, rules := [{ kind := .effect, who := "prior sanctions for ferric oxide", what := "do not exist or have been waived", quote := "do not exist or have been" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s186_1316 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s186.1316»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1316», "a", some 0⟩, rules := [{ kind := .definition, who := "formic acid", what := "methanoic acid prepared by reaction of sodium formate with sulfuric acid", quote := "Formic acid (CH2O2, CAS Reg. No." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1316», "b", some 1⟩, rules := [{ kind := .permission, who := "person", what := "use formic acid as constituent of food packaging paper and paperboard", quote := "used as a constituent of paper" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1316», "c", some 2⟩, rules := [{ kind := .duty, who := "person", what := "use ingredient at levels not exceeding good manufacturing practice", refs := [⟨UsLaw.Cfr.T21.«s186.1», "b/1", some 2⟩], quote := "used at levels not to exceed" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1316», "d", some 3⟩, rules := [{ kind := .effect, who := "prior sanctions for formic acid", what := "do not exist or have been waived", quote := "do not exist or have been" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s186_1374 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s186.1374»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1374», "a", some 0⟩, rules := [{ kind := .definition, who := "iron oxides", what := "undefined mixtures of iron (II) oxide and iron (III) oxide", quote := "Iron oxides (oxides of iron, CAS" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1374», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1374», "b/1", some 2⟩, rules := [{ kind := .permission, who := "person", what := "use ingredient as constituent of food packaging paper and paperboard", refs := [⟨UsLaw.Cfr.T21.«s186.1», "b/1", some 2⟩], quote := "used as a constituent of paper" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1374», "b/2", some 3⟩, rules := [{ kind := .duty, who := "person", what := "use ingredient at levels not exceeding current good manufacturing practice", refs := [⟨UsLaw.Cfr.T21.«s186.1», "b/1", some 2⟩], quote := "used at levels not to exceed" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1374», "c", some 4⟩, rules := [{ kind := .effect, who := "prior sanctions for iron oxides", what := "do not exist or have been waived", quote := "do not exist or have been" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s186_1555 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s186.1555»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1555», "a", some 0⟩, rules := [{ kind := .definition, who := "Japan wax", what := "pale yellow vegetable tallow containing glycerides and tripalmitin", quote := "Japan wax (CAS Reg. No. 8001-39-6)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1555», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1555», "b/1", some 2⟩, rules := [{ kind := .permission, who := "person", what := "use ingredient as constituent of dry food packaging cotton and cotton fabrics", refs := [⟨UsLaw.Cfr.T21.«s186.1555», "b/2", some 3⟩], quote := "used as a constituent of cotton" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1555», "b/2", some 3⟩, rules := [{ kind := .duty, who := "person", what := "use ingredient at levels not exceeding current good manufacturing practice", quote := "used at levels not to exceed" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1555», "c", some 4⟩, rules := [{ kind := .effect, who := "prior sanctions for Japan wax", what := "do not exist or have been waived", quote := "do not exist or have been" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s186_1557 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s186.1557»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1557», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1557», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1557», "b/1", some 2⟩, rules := [{ kind := .permission, who := "person", what := "use ingredient as constituent of dry food packaging cotton and cotton fabrics", refs := [⟨UsLaw.Cfr.T21.«s186.1», "b/1", some 2⟩], quote := "used as a constituent of cotton" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1557», "b/2", some 3⟩, rules := [{ kind := .duty, who := "person", what := "use ingredient at levels not exceeding current good manufacturing practice", refs := [⟨UsLaw.Cfr.T21.«s186.1», "b/1", some 2⟩], quote := "used at levels not to exceed" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1557», "c", some 4⟩, rules := [{ kind := .effect, who := "prior sanctions for tall oil", what := "do not exist or have been waived", quote := "do not exist or have been" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s186_1673 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s186.1673»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1673», "a", some 0⟩, rules := [{ kind := .definition, who := "pulp", what := "soft, spongy pith inside stem of wood, straw, sugarcane, or plants", quote := "Pulp is the soft, spongy pith" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1673», "b", some 1⟩, rules := [{ kind := .permission, who := "person", what := "use pulp as constituent of food packaging containers", quote := "used or intended for use as" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1673», "c", some 2⟩, rules := [{ kind := .duty, who := "person", what := "use ingredient in paper and paperboard within good manufacturing practice", quote := "used in paper and paperboard made" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1673», "d", some 3⟩, rules := [{ kind := .effect, who := "prior sanctions for pulp", what := "do not exist or have been waived", quote := "do not exist or have been" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s186_1750 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s186.1750»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1750», "a", some 0⟩, rules := [{ kind := .definition, who := "sodium chlorite", what := "slightly hygroscopic white crystals or flakes manufactured from chlorine dioxide", quote := "Sodium chlorite (NaCLO2, CAS Reg. No." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1750», "b", some 1⟩, rules := [{ kind := .permission, who := "person", what := "use ingredient as slimicide in paper and paperboard for food contact", amt := "125 to 250 ppm", quote := "used at levels from 125 to" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s186_1756 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s186.1756»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1756», "a", some 0⟩, rules := [{ kind := .definition, who := "sodium formate", what := "sodium salt of formic acid produced from carbon monoxide and sodium hydroxide", quote := "Sodium formate (CHNaO2, CAS Reg. No." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1756», "b", some 1⟩, rules := [{ kind := .permission, who := "person", what := "use ingredient as constituent of food packaging paper and paperboard", quote := "used as a constituent of paper" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1756», "c", some 2⟩, rules := [{ kind := .duty, who := "person", what := "use ingredient at levels not exceeding good manufacturing practice", refs := [⟨UsLaw.Cfr.T21.«s186.1», "b/1", some 2⟩], quote := "used at levels not to exceed" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1756», "d", some 3⟩, rules := [{ kind := .effect, who := "prior sanctions for sodium formate", what := "do not exist or have been waived", quote := "do not exist or have been" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s186_1770 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s186.1770»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1770», "a", some 0⟩, rules := [{ kind := .definition, who := "sodium oleate", what := "sodium salt of oleic acid made from sodium hydroxide and oleic acid", quote := "Sodium oleate (C18H33O2Na, CAS Reg." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1770», "b", some 1⟩, rules := [{ kind := .permission, who := "person", what := "use ingredient in food packaging paper and paperboard and incidental food lubricants", refs := [⟨UsLaw.Cfr.T21.«s186.1», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s178.3570», "", none⟩], quote := "used as a constituent of paper" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1770», "c", some 2⟩, rules := [{ kind := .effect, who := "prior sanctions for sodium oleate", what := "do not exist or have been waived", quote := "do not exist or have been" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s186_1771 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s186.1771»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1771», "a", some 0⟩, rules := [{ kind := .definition, who := "sodium palmitate", what := "sodium salt of palmitic acid from sodium hydroxide and palmitic acid", quote := "Sodium palmitate (C16H31O2Na, CAS Reg." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1771», "b", some 1⟩, rules := [{ kind := .permission, who := "person", what := "use ingredient in food packaging paper and paperboard under CGMP", refs := [⟨UsLaw.Cfr.T21.«s186.1», "b/1", some 2⟩], quote := "used as a constituent of paper" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1771», "c", some 2⟩, rules := [{ kind := .effect, who := "prior sanctions for sodium palmitate", what := "do not exist or have been waived", quote := "do not exist or have been" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s186_1797 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s186.1797»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1797», "a", some 0⟩, rules := [{ kind := .definition, who := "sodium sulfate", what := "Glauber's salt prepared by neutralization of sulfuric acid with sodium hydroxide", quote := "Sodium sulfate (Na2SO4, CAS Reg. No." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1797», "b", some 1⟩, rules := [{ kind := .permission, who := "person", what := "use ingredient in food packaging paper, paperboard, and cotton fabrics", quote := "used as a constituent of paper" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1797», "c", some 2⟩, rules := [{ kind := .duty, who := "person", what := "use ingredient at levels not exceeding good manufacturing practice", refs := [⟨UsLaw.Cfr.T21.«s186.1», "b/1", some 2⟩], quote := "used at levels not to exceed" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1797», "d", some 3⟩, rules := [{ kind := .effect, who := "prior sanctions for sodium sulfate", what := "do not exist or have been waived", quote := "do not exist or have been" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s186_1839 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s186.1839»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1839», "a", some 0⟩, rules := [{ kind := .definition, who := "sorbose", what := "orthorhombic, bisphenoidal crystalline ketohexose", quote := "Sorbose (L-sorbose, sorbinose) (C6H12O6," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1839», "b", some 1⟩, rules := [{ kind := .permission, who := "person", what := "use ingredient in cotton, paper, and paperboard contacting dry food", quote := "used or intended for indirect food" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1839», "c", some 2⟩, rules := [{ kind := .duty, who := "person", what := "ensure ingredient migration does not exceed good manufacturing practice", quote := "migrates to food at levels not" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s186.1839», "d", some 3⟩, rules := [{ kind := .effect, who := "prior sanctions for sorbose", what := "do not exist or have been waived", quote := "do not exist or have been" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s189_1 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s189.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s189.1», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "use listed ingredients in human food", quote := "prohibited from use in human food" },
+        { kind := .effect, who := "food containing prohibited ingredient", what := "deemed adulterated in violation of the Act", quote := "causes the food involved to be" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s189.1», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "use substance in human food unless meeting all applicable statutory requirements", quote := "No substance may be used in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s189.1», "c", some 2⟩, rules := [{ kind := .power, who := "Commissioner of Food and Drugs", what := "publish proposal to establish, amend, or repeal regulation under section 189.1", quote := "may publish a proposal to establish" },
+        { kind := .duty, who := "Commissioner of Food and Drugs", what := "publish petition for comment", cond := ["petition contains reasonable grounds"], quote := "will be published for comment if" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s189_110 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s189.110»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s189.110», "a", some 0⟩, rules := [{ kind := .definition, who := "calamus", what := "dried rhizome of Acorus calamus L.", quote := "Calamus is the dried rhizome" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s189.110», "b", some 1⟩, rules := [{ kind := .effect, who := "food containing calamus", what := "deemed adulterated in violation of the act", cond := ["contains added calamus, oil of calamus, or extract of calamus"], quote := "deemed to be adulterated in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s189.110», "c", some 2⟩, rules := [{ kind := .procedure, who := "analytical method", what := "detect oil of calamus via AOAC method incorporated by reference", quote := "analytical method used for detecting" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s189_113 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s189.113»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s189.113», "a", some 0⟩, rules := [{ kind := .definition, who := "cinnamyl anthranilate", what := "ester of cinnamyl alcohol and anthranilic acid, C16H15NO2", quote := "cinnamyl anthranilate (C16H15NO2, CAS Reg." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s189.113», "b", some 1⟩, rules := [{ kind := .effect, who := "food containing cinnamyl anthranilate", what := "deemed adulterated in violation of the act", cond := ["contains any added cinnamyl anthranilate"], quote := "deemed to be adulterated in" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s189_120 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s189.120»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s189.120», "a", some 0⟩, rules := [{ kind := .definition, who := "cobaltous salts", what := "chemicals CoC4H6O4, CoCl2, and CoSO4", quote := "Cobaltous salts are the chemicals" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s189.120», "b", some 1⟩, rules := [{ kind := .effect, who := "food containing cobaltous salts", what := "deemed adulterated in violation of the act", cond := ["contains any added cobaltous salts"], quote := "deemed to be adulterated in" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def all : List Coverage := [c_s184_1426, c_s184_1428, c_s184_1431, c_s184_1434, c_s184_1440, c_s184_1443, c_s184_1443a, c_s184_1444, c_s184_1445, c_s184_1446, c_s184_1449, c_s184_1452, c_s184_1461, c_s184_1472, c_s184_1490, c_s184_1498, c_s184_1505, c_s184_1521, c_s184_1530, c_s184_1535, c_s184_1537, c_s184_1538, c_s184_1540, c_s184_1545, c_s184_1553, c_s184_1555, c_s184_1560, c_s184_1563, c_s184_1583, c_s184_1585, c_s184_1588, c_s184_1595, c_s184_1610, c_s184_1613, c_s184_1619, c_s184_1622, c_s184_1625, c_s184_1631, c_s184_1634, c_s184_1635, c_s184_1639, c_s184_1643, c_s184_1655, c_s184_1660, c_s184_1666, c_s184_1670, c_s184_1676, c_s184_1685, c_s184_1695, c_s184_1697, c_s184_1698, c_s184_1699, c_s184_1702, c_s184_1721, c_s184_1724, c_s184_1733, c_s184_1736, c_s184_1742, c_s184_1751, c_s184_1754, c_s184_1763, c_s184_1764, c_s184_1768, c_s184_1769a, c_s184_1784, c_s184_1792, c_s184_1801, c_s184_1804, c_s184_1807, c_s184_1835, c_s184_1845, c_s184_1848, c_s184_1851, c_s184_1854, c_s184_1857, c_s184_1859, c_s184_1865, c_s184_1866, c_s184_1875, c_s184_1878, c_s184_1890, c_s184_1901, c_s184_1903, c_s184_1911, c_s184_1914, c_s184_1923, c_s184_1924, c_s184_1930, c_s184_1945, c_s184_1950, c_s184_1973, c_s184_1976, c_s184_1978, c_s184_1979, c_s184_1979a, c_s184_1979b, c_s184_1979c, c_s184_1983, c_s184_1984, c_s184_1985, c_s186_1, c_s186_1093, c_s186_1256, c_s186_1275, c_s186_1300, c_s186_1316, c_s186_1374, c_s186_1555, c_s186_1557, c_s186_1673, c_s186_1750, c_s186_1756, c_s186_1770, c_s186_1771, c_s186_1797, c_s186_1839, c_s189_1, c_s189_110, c_s189_113, c_s189_120]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s203_12, c_s203_2, c_s203_20, c_s203_22, c_s203_23, c_s203_3, c_s203_30, c_s203_31, c_s203_32, c_s203_33, c_s203_34, c_s203_35, c_s203_36, c_s203_37, c_s203_38, c_s203_39, c_s203_50, c_s203_60, c_s203_70, c_s205_1, c_s205_2, c_s205_3, c_s205_4, c_s205_5, c_s205_50, c_s205_6, c_s205_7, c_s205_8, c_s206_1, c_s206_10, c_s206_3, c_s206_7].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s207_1, c_s207_13, c_s207_17, c_s207_21, c_s207_25, c_s207_29, c_s207_3, c_s207_33, c_s207_35, c_s207_37, c_s207_41, c_s207_45, c_s207_49, c_s207_5, c_s207_53, c_s207_54, c_s207_55, c_s207_57, c_s207_61, c_s207_65, c_s207_69, c_s207_77, c_s207_81, c_s207_9, c_s208_1, c_s208_20, c_s208_24, c_s208_26, c_s208_3, c_s209_1, c_s209_10, c_s209_11, c_s209_2, c_s210_1, c_s210_2, c_s210_3, c_s211_1].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s211_100, c_s211_101, c_s211_103, c_s211_105, c_s211_110, c_s211_111, c_s211_113, c_s211_115, c_s211_122, c_s211_125, c_s211_130, c_s211_132, c_s211_134, c_s211_137, c_s211_142, c_s211_150, c_s211_160, c_s211_165, c_s211_166, c_s211_167, c_s211_170, c_s211_173, c_s211_176, c_s211_180, c_s211_182, c_s211_184, c_s211_186, c_s211_188, c_s211_192, c_s211_194, c_s211_196, c_s211_198, c_s211_204, c_s211_208, c_s211_22, c_s211_25, c_s211_28, c_s211_3, c_s211_34, c_s211_42, c_s211_44, c_s211_46, c_s211_48, c_s211_50, c_s211_52, c_s211_56, c_s211_58, c_s211_63, c_s211_65, c_s211_67, c_s211_68].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s184_1426, c_s184_1428, c_s184_1431, c_s184_1434, c_s184_1440, c_s184_1443, c_s184_1443a, c_s184_1444, c_s184_1445, c_s184_1446, c_s184_1449, c_s184_1452, c_s184_1461, c_s184_1472, c_s184_1490, c_s184_1498, c_s184_1505, c_s184_1521, c_s184_1530, c_s184_1535, c_s184_1537, c_s184_1538, c_s184_1540, c_s184_1545, c_s184_1553, c_s184_1555, c_s184_1560, c_s184_1563, c_s184_1583, c_s184_1585, c_s184_1588, c_s184_1595, c_s184_1610, c_s184_1613, c_s184_1619, c_s184_1622, c_s184_1625, c_s184_1631, c_s184_1634, c_s184_1635, c_s184_1639, c_s184_1643, c_s184_1655, c_s184_1660, c_s184_1666, c_s184_1670, c_s184_1676].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s184_1685, c_s184_1695, c_s184_1697, c_s184_1698, c_s184_1699, c_s184_1702, c_s184_1721, c_s184_1724, c_s184_1733, c_s184_1736, c_s184_1742, c_s184_1751, c_s184_1754, c_s184_1763, c_s184_1764, c_s184_1768, c_s184_1769a, c_s184_1784, c_s184_1792, c_s184_1801, c_s184_1804, c_s184_1807, c_s184_1835, c_s184_1845, c_s184_1848, c_s184_1851, c_s184_1854, c_s184_1857, c_s184_1859, c_s184_1865, c_s184_1866, c_s184_1875, c_s184_1878, c_s184_1890, c_s184_1901, c_s184_1903, c_s184_1911, c_s184_1914, c_s184_1923, c_s184_1924, c_s184_1930, c_s184_1945, c_s184_1950, c_s184_1973, c_s184_1976, c_s184_1978, c_s184_1979, c_s184_1979a, c_s184_1979b].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s184_1979c, c_s184_1983, c_s184_1984, c_s184_1985, c_s186_1, c_s186_1093, c_s186_1256, c_s186_1275, c_s186_1300, c_s186_1316, c_s186_1374, c_s186_1555, c_s186_1557, c_s186_1673, c_s186_1750, c_s186_1756, c_s186_1770, c_s186_1771, c_s186_1797, c_s186_1839, c_s189_1, c_s189_110, c_s189_113, c_s189_120].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T21.N67

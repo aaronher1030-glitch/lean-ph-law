@@ -1,10 +1,10 @@
 import UsLaw.Kernel.Norm
 import UsLaw.Usc.T10.S0
-import UsLaw.Usc.T10.S12
+import UsLaw.Usc.T10.S1
+import UsLaw.Usc.T10.S13
 import UsLaw.Usc.T10.S2
 import UsLaw.Usc.T10.S3
-import UsLaw.Usc.T10.S4
-import UsLaw.Usc.T22.S7
+import UsLaw.Usc.T22.S9
 import UsLaw.Usc.T31.S0
 import UsLaw.Usc.T32.S0
 import UsLaw.Usc.T37.S0
@@ -446,7 +446,7 @@ noncomputable def c_s462 : Coverage :=
   { sec := UsLaw.Usc.T37.«s462»,
     items := [
       { loc := ⟨UsLaw.Usc.T37.«s462», "a", some 0⟩, rules := [{ kind := .duty, who := "person paid travel allowances under subchapter I", what := "repay unauthorized or excess payment amounts to United States", exc := ["provided in subsection (b)"], refs := [⟨UsLaw.Usc.T37.«s462», "b", some 1⟩], quote := "shall repay to the United States" }] },
-      { loc := ⟨UsLaw.Usc.T37.«s462», "b", some 1⟩, rules := [{ kind := .duty, who := "administering Secretaries", what := "specify in regulations procedures for determining exceptions to repayment", refs := [⟨UsLaw.Usc.T37.«s462», "a", some 0⟩], quote := "regulations prescribed under [ref] shall specify" }] },
+      { loc := ⟨UsLaw.Usc.T37.«s462», "b", some 1⟩, rules := [{ kind := .duty, who := "administering Secretaries", what := "specify in regulations procedures for determining exceptions to repayment", refs := [⟨UsLaw.Usc.T37.«s462», "a", some 0⟩], quote := "regulations prescribed under section 464 of this title shall specify" }] },
       { loc := ⟨UsLaw.Usc.T37.«s462», "c", some 2⟩, rules := [{ kind := .effect, who := "obligation to repay United States", what := "debt owed United States not dischargeable within five years", quote := "obligation to repay the United States" }] }],
     worded := [some 0, some 1, some 2] }
 

@@ -1,15 +1,864 @@
 import UsLaw.Kernel.Norm
+import UsLaw.Cfr.T18.A0
 import UsLaw.Cfr.T18.S0
 import UsLaw.Cfr.T18.S1
 import UsLaw.Cfr.T18.S2
 import UsLaw.Cfr.T18.S3
 import UsLaw.Cfr.T18.S4
-import UsLaw.Usc.T16.S11
-import UsLaw.Usc.T16.S14
-import UsLaw.Usc.T42.S26
+import UsLaw.Cfr.T18.S5
+import UsLaw.Cfr.T7.S28
+import UsLaw.Usc.T15.S7
+import UsLaw.Usc.T16.S16
+import UsLaw.Usc.T16.S17
+import UsLaw.Usc.T16.S3
+import UsLaw.Usc.T42.S8
+import UsLaw.Usc.T43.S0
+import UsLaw.Usc.T5.S1
 
 namespace UsLaw.Rules.Cfr.T18.N6
 open UsLaw
+
+noncomputable def c_s281_211 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s281.211»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s281.211», "a", some 0⟩, rules := [{ kind := .duty, who := "direct sale customer and LDC", what := "submit written priority 1 request with data", when := "no later than July 31, 1979", refs := [⟨UsLaw.Cfr.T18.«s281.211», "a/1/ii/A", some 4⟩, ⟨UsLaw.Cfr.T18.«s281.206», "", none⟩], quote := "shall be made in writing no later" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s281.211», "a/1/ii/A", some 4⟩, rules := [{ kind := .procedure, who := "direct sale customer and LDC", what := "submit table indicating high-priority entitlements and end-use", refs := [⟨UsLaw.Cfr.T18.«s281.206», "", none⟩], quote := "table indicating high-priority entitlements (as defined" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s281.211», "a/1/ii/B", some 5⟩, rules := [{ kind := .procedure, who := "customer", what := "submit end-use data copy, pipeline requests, and table", when := "no later than August 31, 1979", refs := [⟨UsLaw.Cfr.T18.«s281.206», "", none⟩], quote := "copy of the end-use data used" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s281.211», "a/2/ii/C", some 11⟩, rules := [{ kind := .procedure, who := "customer", what := "submit customer tables and priority 2 requests", when := "no later than June 15 annually", quote := "table indicating the volumes and priority" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s281.211», "b/1/ii/D", some 19⟩, rules := [{ kind := .procedure, who := "customer", what := "submit alternative fuel data, LDC/pipeline filings, subsequent requests", when := "by June 30, July 15 annually", refs := [⟨UsLaw.Cfr.T18.«s281.304», "", none⟩], quote := "data and calculations necessary to determine alternative" }] }],
+    worded := [some 0, some 4, some 5, some 11, some 19] }
+
+noncomputable def c_s281_212 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s281.212»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s281.212», "a", some 0⟩, rules := [{ kind := .duty, who := "interstate pipeline", what := "prepare draft tariff sheets or sections and index of entitlements", quote := "Each interstate pipeline shall prepare draft tariff" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s281.212», "b", some 1⟩, rules := [{ kind := .duty, who := "interstate pipeline", what := "serve draft tariff sheets and index on customers", when := "no later than August 1 annually", quote := "served on all customers of the interstate" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s281.212», "c", some 2⟩, rules := [{ kind := .duty, who := "interstate pipeline", what := "serve documents, draft tariffs, and index on DVC", when := "no later than August 1 annually", refs := [⟨UsLaw.Cfr.T18.«s281.210», "", none⟩], quote := "served on the Data Verification Committee no" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s281_213 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s281.213»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s281.213», "a", some 0⟩, rules := [{ kind := .duty, who := "interstate pipeline", what := "establish a Data Verification Committee", when := "no later than August 1, 1979", quote := "establish a Data Verification Committee no later" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s281.213», "b", some 1⟩, rules := [{ kind := .duty, who := "Data Verification Committee", what := "review calculations and request info from pipeline", quote := "Data Verification Committee shall review all calculations" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s281.213», "c", some 2⟩, rules := [{ kind := .permission, who := "interested person", what := "file written protest with Data Verification Committee", when := "no later than August 15 annually", quote := "Any interested person may file a written" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s281.213», "d", some 3⟩, rules := [{ kind := .duty, who := "Data Verification Committee", what := "review draft tariff sheets and underlying data for uniformity", quote := "Data Verification Committee shall review the draft" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s281.213», "e", some 4⟩, rules := [{ kind := .duty, who := "Data Verification Committee", what := "prepare and submit report to interstate pipeline", when := "no later than September 1 annually", quote := "Data Verification Committee shall prepare a report" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s281_214 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s281.214»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s281.214», "a", some 0⟩, rules := [{ kind := .permission, who := "interested person", what := "file complaint concerning alleged subpart violation", refs := [⟨UsLaw.Cfr.T18.«s385.206», "", none⟩], quote := "Any interested person may file a complaint" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s281.214», "b", some 1⟩, rules := [{ kind := .power, who := "FERC", what := "remedy violation through appropriate action including payback", cond := ["Commission determines violation occurred"], quote := "Commission determines that a violation of this" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s281_215 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s281.215»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s281.215», "", none⟩, rules := [{ kind := .permission, who := "person aggrieved by specified action", what := "file request for relief from curtailment", refs := [⟨UsLaw.Cfr.T18.«s385.206», "", none⟩, ⟨UsLaw.Cfr.T18.«s281.210», "", none⟩, ⟨UsLaw.Cfr.T18.«s281.206», "", none⟩, ⟨UsLaw.Cfr.T18.«s281.207», "", none⟩], quote := "may file a request for relief" },
+        { kind := .duty, who := "person filing request for relief", what := "include information required in § 2.78(b) in request", refs := [⟨UsLaw.Cfr.T18.«s2.78», "b", some 14⟩], quote := "request shall contain the information required" }] }],
+    worded := [none] }
+
+noncomputable def c_s281_301 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s281.301»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s281.301», "", none⟩, rules := [{ kind := .purpose, who := "FERC", what := "determine economic practicability and availability of alternative fuels", scope := "/us/cfr/t18/p281/spC", quote := "The purpose of this subpart is" }] }],
+    worded := [none] }
+
+noncomputable def c_s281_302 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s281.302»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s281.302», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s281.302», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s281.302», "a/1", some 1⟩, rules := [{ kind := .effect, who := "subpart C of part 281", what := "apply to essential agricultural use establishment requesting priority 2", refs := [⟨UsLaw.Cfr.T18.«s281.207», "", none⟩], quote := "This subpart applies to" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s281.302», "a/2", some 2⟩, rules := [{ kind := .effect, who := "subpart C of part 281", what := "apply to establishment requesting priority 2 exceeding 300 Mcf daily", amt := "> 300 Mcf per day", quote := "This subpart applies to" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s281.302», "b", some 3⟩, rules := [{ kind := .effect, who := "subpart C of part 281", what := "apply to establishment with qualifying new boiler", exc := ["diesel engine or turbine designed for distillate fuels"], quote := "This subpart applies to" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s281.302», "b/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s281.302», "b/2", some 5⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s281_303 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s281.303»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s281.303», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s281.303», "a", some 0⟩, rules := [{ kind := .definition, who := "ability to use a particular alternative fuel", what := "having physical capability on August 29, 1979 or acquired and used after 1973", scope := "/us/cfr/t18/p281/spC", quote := "Ability to use a particular alternative fuel" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s281.303», "b", some 1⟩, rules := [{ kind := .definition, who := "alternative fuel", what := "coal or residual fuel oil", scope := "/us/cfr/t18/p281/spC", quote := "Alternative fuel means coal or residual" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s281.303», "c", some 2⟩, rules := [{ kind := .definition, who := "boiler", what := "fuel burning device generating steam, electricity, or hot water", scope := "/us/cfr/t18/p281/spC", quote := "Boiler means any fuel burning device" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s281.303», "d", some 3⟩, rules := [{ kind := .definition, who := "capacity", what := "natural gas volume used at nameplate capacity for 16-hour period", scope := "/us/cfr/t18/p281/spC", quote := "Capacity means the volumes of natural" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s281.303», "e", some 4⟩, rules := [{ kind := .definition, who := "coal", what := "lignite or any rank of bituminous coal or anthracite coal", scope := "/us/cfr/t18/p281/spC", quote := "Coal means lignite or any rank" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s281.303», "f", some 5⟩, rules := [{ kind := .definition, who := "direct supplier", what := "pipeline or local distribution company supplying establishment or distributor", scope := "/us/cfr/t18/p281/spC", quote := "Direct supplier means, with respect to" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s281.303», "g", some 6⟩, rules := [{ kind := .definition, who := "distillate fuel", what := "specified heating oils, diesel, and fuel oil per ASTM standards", scope := "/us/cfr/t18/p281/spC", quote := "Distillate fuel means Nos. 1 and" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s281.303», "h", some 7⟩, rules := [{ kind := .definition, who := "essential agricultural requirements", what := "certified volumes calculated under 7 CFR 2900.4 and § 281.208(b)", scope := "/us/cfr/t18/p281/spC", refs := [⟨UsLaw.Cfr.T7.«s2900.4», "", none⟩, ⟨UsLaw.Cfr.T18.«s281.208», "b", some 4⟩], quote := "Essential agricultural requirements means volumes of" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s281.303», "i", some 8⟩, rules := [{ kind := .definition, who := "essential agricultural use", what := "use of natural gas under § 281.203(a)(2) and 7 CFR 2900.3", scope := "/us/cfr/t18/p281/spC", refs := [⟨UsLaw.Cfr.T18.«s281.203», "a/2", some 2⟩, ⟨UsLaw.Cfr.T7.«s2900.3», "", none⟩], quote := "Essential agricultural use means any use" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s281.303», "j", some 9⟩, rules := [{ kind := .definition, who := "essential agricultural user", what := "essential agricultural user as defined in § 281.203(b)(3)", scope := "/us/cfr/t18/p281/spC", quote := "Essential agricultural user means an essential" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s281.303», "k", some 10⟩, rules := [{ kind := .definition, who := "essential agricultural use establishment", what := "establishment defined in 7 CFR 2900.2", scope := "/us/cfr/t18/p281/spC", refs := [⟨UsLaw.Cfr.T7.«s2900.2», "", none⟩], quote := "Essential agricultural use establishment is used" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s281.303», "l", some 11⟩, rules := [{ kind := .definition, who := "local distribution company", what := "local distribution company served directly by interstate pipeline", scope := "/us/cfr/t18/p281/spC", quote := "Local distribution company means a local" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s281.303», "m", some 12⟩, rules := [{ kind := .definition, who := "priority 2 entitlements", what := "certified requirements classified by interstate pipeline as priority 2", scope := "/us/cfr/t18/p281/spC", quote := "Priority 2 entitlements means the essential" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s281.303», "n", some 13⟩, rules := [{ kind := .definition, who := "residual fuel oil", what := "Nos. 5 and 6 oil, Bunker C, and Navy Special", scope := "/us/cfr/t18/p281/spC", quote := "Residual fuel oil means Nos. 5" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s281_304 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s281.304»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s281.304», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s281.304», "a/1", some 1⟩, rules := [{ kind := .effect, who := "alternative fuel volume of user", what := "sum of establishment volumes with requested entitlements over 300 Mcf", amt := "> 300 Mcf", refs := [⟨UsLaw.Cfr.T18.«s281.208», "b/1/i/B", some 8⟩, ⟨UsLaw.Cfr.T18.«s281.305», "", none⟩], quote := "Alternative fuel volume of an essential" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s281.304», "a/2", some 2⟩, rules := [{ kind := .effect, who := "alternative fuel volume for establishment", what := "requested requirements where establishment had ability to use alternative fuel", refs := [⟨UsLaw.Cfr.T18.«s281.208», "b/1/i/B", some 8⟩, ⟨UsLaw.Cfr.T18.«s281.305», "", none⟩], quote := "Alternative fuel volume for an agricultural" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s281.304», "b", some 3⟩, rules := [{ kind := .effect, who := "qualifying new boiler", what := "deemed to have alternative fuel volumes", cond := ["capacity exceeds 300 Mcf daily", "in service after August 29, 1979"], exc := ["diesel engine or turbine using only distillate fuels"], refs := [⟨UsLaw.Cfr.T18.«s281.208», "b/1/i/B", some 8⟩, ⟨UsLaw.Cfr.T18.«s281.305», "", none⟩], quote := "new boiler of an essential agricultural" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s281.304», "b/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s281.304», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s281.304», "b/3", some 6⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s281_305 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s281.305»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s281.305», "", none⟩, rules := [{ kind := .duty, who := "essential agricultural user requesting priority 2", what := "reduce calculated requirements to exclude alternative fuel volumes", refs := [⟨UsLaw.Cfr.T18.«s281.208», "", none⟩, ⟨UsLaw.Cfr.T18.«s281.304», "", none⟩], quote := "shall reduce its essential agricultural requirements" }] }],
+    worded := [none] }
+
+noncomputable def c_s284_1 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s284.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s284.1», "a", some 0⟩, rules := [{ kind := .definition, who := "transportation", what := "storage, exchange, backhaul, displacement, or other transportation methods", scope := "/us/cfr/t18/p284", quote := "Transportation includes storage, exchange, backhaul" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.1», "b", some 1⟩, rules := [{ kind := .definition, who := "appropriate state regulatory agency", what := "state agency regulating intrastate pipelines and local distribution companies", scope := "/us/cfr/t18/p284", quote := "Appropriate state regulatory agency means a" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.1», "c", some 2⟩, rules := [{ kind := .definition, who := "market center", what := "area where gas transactions occur at pipeline intersections", scope := "/us/cfr/t18/p284", quote := "Market center means an area where" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.1», "d", some 3⟩, rules := [{ kind := .definition, who := "major non-interstate pipeline", what := "non-interstate pipeline delivering over 50 million MMBtu annually", amt := "> 50,000,000 MMBtu", scope := "/us/cfr/t18/p284", quote := "Major non-interstate pipeline means a pipeline" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.1», "d/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.1», "d/2", some 5⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s284_10 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s284.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s284.10», "a", some 0⟩, rules := [{ kind := .duty, who := "person charging rate", what := "establish rate under filed schedule conforming to this section", when := "prior to commencement of service", quote := "must be established under a rate schedule" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.10», "b", some 1⟩, rules := [{ kind := .duty, who := "rate designer", what := "design maximum rates to achieve three specified objectives", scope := "peak and offpeak periods", quote := "Maximum rates for both peak and offpeak" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.10», "b/1", some 2⟩, rules := [{ kind := .purpose, who := "rates for peak service", what := "ration capacity", quote := "should ration capacity" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.10», "b/2", some 3⟩, rules := [{ kind := .purpose, who := "rates for off-peak firm or interruptible service", what := "maximize throughput", quote := "should maximize throughput" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.10», "b/3", some 4⟩, rules := [{ kind := .purpose, who := "pipeline's revenue requirement", what := "attained by providing projected units at maximum rates", quote := "revenue requirement allocated to firm and interruptible" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.10», "c", some 5⟩, rules := [{ kind := .duty, who := "filer", what := "file one-part volumetric rate recovering costs without guaranteeing revenue", exc := ["/us/cfr/t18/s284.7/e applies"], refs := [⟨UsLaw.Cfr.T18.«s284.7», "e", some 11⟩], quote := "must be a one-part rate that recovers" },
+        { kind := .duty, who := "filer", what := "separately identify transportation, storage, and gathering cost components", quote := "must separately identify cost components attributable" },
+        { kind := .duty, who := "filer", what := "design rate to recover costs on projected units basis", quote := "must be designed to recover costs" },
+        { kind := .duty, who := "filer", what := "change projected units only in section 4 rate filing", quote := "may be changed only in a subsequent" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.10», "c/3/i", some 9⟩, rules := [{ kind := .duty, who := "filer", what := "reasonably reflect cost variations due to peak or off-peak period", quote := "must reasonably reflect any material variation" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.10», "c/3/ii", some 10⟩, rules := [{ kind := .duty, who := "filer", what := "reasonably reflect cost variations due to transportation distance", quote := "The distance over which the transportation" },
+        { kind := .duty, who := "filer", what := "design maximum rate to recover solely properly allocated costs", quote := "must be designed to recover on a" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.10», "c/4/ii", some 13⟩, rules := [{ kind := .duty, who := "filer", what := "base minimum rate on properly allocated average variable costs", quote := "must be based on the average variable" },
+        { kind := .duty, who := "filer", what := "state a maximum rate and a minimum rate", quote := "must state a maximum rate and a" },
+        { kind := .permission, who := "pipeline", what := "charge individual customer rate between minimum and maximum rate", exc := ["non-blanket certificate affiliate transaction applies"], quote := "may charge an individual customer any rate" },
+        { kind := .prohibition, who := "pipeline without blanket certificate", what := "charge marketing affiliate less than highest non-affiliate rate", quote := "may not charge, in a transaction" },
+        { kind := .prohibition, who := "pipeline", what := "file rate designed to recover costs previously unrecovered", quote := "may not file a revised or new" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 9, some 10, some 13] }
+
+noncomputable def c_s284_101 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s284.101»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s284.101», "", none⟩, rules := [{ kind := .purpose, who := "subpart", what := "implements NGPA section 311(a)(1) for transportation by interstate pipelines", refs := [⟨UsLaw.Cfr.T18.«s284.101», "a", some 0⟩, ⟨UsLaw.Cfr.T18.«s284.101», "b", some 1⟩], quote := "implements section 311(a)(1) of the NGPA" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.101», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.101», "b", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s284_102 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s284.102»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s284.102», "a", some 0⟩, rules := [{ kind := .permission, who := "interstate pipeline", what := "transport natural gas for intrastate pipeline or LDC without approval", refs := [⟨UsLaw.Cfr.T18.«s284.102», "d", some 5⟩, ⟨UsLaw.Cfr.T18.«s284.102», "e", some 9⟩, ⟨UsLaw.Cfr.T18.«s284.102», "a/1", some 1⟩, ⟨UsLaw.Cfr.T18.«s284.102», "a/2", some 2⟩], quote := "authorized without prior Commission approval, to transport" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.102», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.102», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.102», "b", some 3⟩, rules := [{ kind := .prohibition, who := "interstate pipeline", what := "charge transportation rates exceeding just and reasonable subpart A rates", quote := "may not exceed the just and reasonable" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.102», "c", some 4⟩, rules := [{ kind := .duty, who := "interstate pipeline", what := "file reports in accordance with § 284.13", refs := [⟨UsLaw.Cfr.T18.«s284.13», "", none⟩], quote := "must file reports in accordance with § 284.13" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.102», "d", some 5⟩, rules := [{ kind := .effect, who := "transportation of natural gas", what := "not on behalf of pipeline/LDC or authorized", exc := ["condition in (d)(1), (d)(2), or (d)(3) met"], refs := [⟨UsLaw.Cfr.T18.«s284.102», "a", some 0⟩, ⟨UsLaw.Cfr.T18.«s284.102», "d/1", some 6⟩, ⟨UsLaw.Cfr.T18.«s284.102», "d/2", some 7⟩, ⟨UsLaw.Cfr.T18.«s284.102», "d/3", some 8⟩], quote := "is not on behalf of an intrastate" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.102», "d/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.102», "d/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.102», "d/3", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.102», "e", some 9⟩, rules := [{ kind := .duty, who := "interstate pipeline", what := "obtain shipper certifications verifying qualification before service commences", refs := [⟨UsLaw.Cfr.T18.«s284.102», "d", some 5⟩, ⟨UsLaw.Cfr.T18.«s284.102», "d/3", some 8⟩], quote := "must obtain from its shippers certifications including" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s284_11 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s284.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s284.11», "a", some 0⟩, rules := [{ kind := .effect, who := "covered activity", what := "subject to terms and conditions of § 157.206(b)", refs := [⟨UsLaw.Cfr.T18.«s157.206», "b", some 3⟩, ⟨UsLaw.Cfr.T18.«s284.3», "c", some 2⟩], quote := "is subject to the terms and conditions" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.11», "b", some 1⟩, rules := [{ kind := .duty, who := "company", what := "file notification with Commission of covered activity", exc := ["project cost does not exceed specified limit"], when := "at least 30 days prior to construction", refs := [⟨UsLaw.Cfr.T18.«s157.208», "d", some 15⟩], quote := "a company must file notification with the" },
+        { kind := .exemption, who := "company", what := "advance notification not required", cond := ["cost does not exceed limit in § 157.208(d) Table I"], refs := [⟨UsLaw.Cfr.T18.«s157.208», "d", some 15⟩], quote := "advance notification described in paragraph (b)(1)" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.11», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.11», "c/1", some 5⟩, rules := [{ kind := .duty, who := "notifying company", what := "include brief description of facilities to be constructed or abandoned", quote := "must include the following information" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.11», "c/2", some 6⟩, rules := [{ kind := .duty, who := "notifying company", what := "include evidence of complying with each provision of § 157.206(b)", refs := [⟨UsLaw.Cfr.T18.«s157.206», "b", some 3⟩], quote := "Evidence of having complied with each provision" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.11», "c/3", some 7⟩, rules := [{ kind := .duty, who := "notifying company", what := "include current USGS 7.5-minute series topographical maps", quote := "Current U.S. Geological Survey 7.5-minute series" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.11», "c/4", some 8⟩, rules := [{ kind := .duty, who := "notifying company", what := "include description of erosion control, revegetation, crossings procedures", quote := "description of the procedures to be used" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.11», "d", some 9⟩, rules := [{ kind := .duty, who := "company", what := "file annual report listing exempt activities with required info", when := "on or before May 1 of each year", refs := [⟨UsLaw.Cfr.T18.«s385.2011», "", none⟩], quote := "a company must file (on electronic media" }] }],
+    worded := [some 0, some 1, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s284_12 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s284.12»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s284.12», "a/1", some 1⟩, rules := [{ kind := .duty, who := "interstate pipeline", what := "comply with incorporated NAESB standards", quote := "must comply with the business practices and" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.12», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "interstate pipeline", what := "comply with incorporated NAESB WGQ Additional Standards", refs := [⟨UsLaw.Cfr.T18.«s284.12», "a/1", some 1⟩], quote := "WGQ Additional Standards, Version 4.0" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.12», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "interstate pipeline", what := "comply with incorporated NAESB WGQ Nominations Related Standards", refs := [⟨UsLaw.Cfr.T18.«s284.12», "a/1", some 1⟩], quote := "WGQ Nominations Related Standards, Version" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.12», "a/1/iii", some 4⟩, rules := [{ kind := .duty, who := "interstate pipeline", what := "comply with incorporated NAESB WGQ Flowing Gas Related Standards", refs := [⟨UsLaw.Cfr.T18.«s284.12», "a/1", some 1⟩], quote := "WGQ Flowing Gas Related Standards" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.12», "a/1/iv", some 5⟩, rules := [{ kind := .duty, who := "interstate pipeline", what := "comply with incorporated NAESB WGQ Invoicing Related Standards", refs := [⟨UsLaw.Cfr.T18.«s284.12», "a/1", some 1⟩], quote := "WGQ Invoicing Related Standards, Version" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.12», "a/1/v", some 6⟩, rules := [{ kind := .duty, who := "interstate pipeline", what := "comply with incorporated NAESB WGQ Quadrant EDM Related Standards", refs := [⟨UsLaw.Cfr.T18.«s284.12», "a/1", some 1⟩], quote := "WGQ Quadrant Electronic Delivery Mechanism" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.12», "a/1/vi", some 7⟩, rules := [{ kind := .duty, who := "interstate pipeline", what := "comply with incorporated NAESB WGQ Capacity Release Related Standards", refs := [⟨UsLaw.Cfr.T18.«s284.12», "a/1", some 1⟩], quote := "WGQ Capacity Release Related Standards" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.12», "a/1/vii", some 8⟩, rules := [{ kind := .duty, who := "interstate pipeline", what := "comply with incorporated NAESB WGQ Cybersecurity Related Standards", refs := [⟨UsLaw.Cfr.T18.«s284.12», "a/1", some 1⟩], quote := "WGQ Cybersecurity Related Standards, Version" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.12», "a/2", some 9⟩, rules := [{ kind := .effect, who := "listed NAESB material", what := "incorporated by reference with Director approval", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "incorporated by reference into this section" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.12», "b", some 10⟩, rules := [{ kind := .duty, who := "interstate pipeline", what := "comply with business practices and electronic communication requirements", quote := "must comply with the following requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.12», "b/1", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.12», "b/1/i", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.12», "b/1/i/A", some 13⟩, rules := [{ kind := .duty, who := "pipeline", what := "give scheduling priority to firm shipper intra-day nomination", quote := "must give scheduling priority to an intra-day" },
+        { kind := .duty, who := "pipeline", what := "provide interruptible shipper advance notice of reduction and penalty notice", when := "scheduled volumes are to be reduced", quote := "must be provided with advance notice of" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.12», "b/1/i/B", some 14⟩, rules := [{ kind := .effect, who := "prior-day intra-day nomination", what := "takes effect at start of gas day at 9 a.m. CCT", quote := "will take effect at the start of" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.12», "b/1/ii/A", some 16⟩, rules := [{ kind := .duty, who := "pipeline", what := "permit replacement shipper to submit nomination at earliest opportunity", quote := "must permit shippers acquiring released capacity to" },
+        { kind := .duty, who := "pipeline", what := "issue replacement shipper contract within one hour of notification", when := "pipeline requires contract", quote := "contract must be issued within one hour" },
+        { kind := .prohibition, who := "pipeline", what := "inhibit replacement shipper's ability to submit earliest nomination", quote := "requirement for contracting must not inhibit the" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.12», "b/1/ii/B", some 17⟩, rules := [{ kind := .duty, who := "pipeline", what := "permit releasing shippers to recall and renominate released capacity", quote := "must permit releasing shippers, as a condition" },
+        { kind := .duty, who := "pipeline", what := "provide replacement shipper advance notice of recall and penalty notice", quote := "must be provided with advance notice of" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.12», "b/1/iii", some 18⟩, rules := [{ kind := .duty, who := "pipeline", what := "file tariff changes allowing joint and several liability under single agreement", when := "within 60 days after shipper request", quote := "a pipeline must file to make appropriate" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.12», "b/2/i", some 20⟩, rules := [{ kind := .duty, who := "pipeline", what := "enter into operational balancing agreements at all interconnection points", quote := "must enter into Operational Balancing Agreements at" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.12», "b/2/ii", some 21⟩, rules := [{ kind := .duty, who := "pipeline", what := "establish provisions permitting shippers to offset and trade imbalances", quote := "must establish provisions permitting shippers and their" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.12», "b/2/iii", some 22⟩, rules := [{ kind := .duty, who := "pipeline with imbalance penalties", what := "provide parking, lending, or other imbalance management services", cond := ["operationally practicable"], quote := "must provide, to the extent operationally practicable" },
+        { kind := .duty, who := "pipeline with imbalance penalties", what := "provide shippers opportunity to obtain third-party imbalance management", quote := "must provide its shippers the opportunity to" },
+        { kind := .prohibition, who := "pipeline", what := "discriminate against shippers using other imbalance management providers", quote := "without undue discrimination or preference" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.12», "b/2/iv", some 23⟩, rules := [{ kind := .duty, who := "pipeline", what := "take reasonable actions to minimize OFO issuance and adverse impacts", quote := "must take all reasonable actions to minimize" },
+        { kind := .duty, who := "pipeline", what := "set forth clear standards for OFOs and provide timely information", quote := "must set forth in its tariff clear" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.12», "b/2/v", some 24⟩, rules := [{ kind := .power, who := "pipeline", what := "include transportation penalties in tariff to prevent service impairment", quote := "may include in its tariff transportation penalties" },
+        { kind := .prohibition, who := "pipeline", what := "retain net penalty revenues", quote := "Pipelines may not retain net penalty revenues" },
+        { kind := .duty, who := "pipeline", what := "credit net penalty revenues to shippers pursuant to tariff", quote := "must credit them to shippers in a" },
+        { kind := .duty, who := "pipeline with penalties", what := "provide timely information on imbalance and overrun status", quote := "must provide to shippers, on a timely" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.12», "b/3/i/A", some 27⟩, rules := [{ kind := .duty, who := "pipeline", what := "provide all electronic information and transactions on public Internet", quote := "must be provided on the public Internet" },
+        { kind := .duty, who := "pipeline", what := "provide requested private network connections with non-discriminatory access", quote := "must provide, upon request, private network" },
+        { kind := .permission, who := "pipeline", what := "charge reasonable fee recovering interconnection costs", quote := "may charge a reasonable fee to recover" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.12», "b/3/i/B", some 28⟩, rules := [{ kind := .duty, who := "pipeline", what := "implement requirement no later than June 1, 2000", quote := "must implement this requirement no later than" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.12», "b/3/ii", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.12», "b/3/ii/A", some 30⟩, rules := [{ kind := .duty, who := "pipeline", what := "ensure public documents accessible via browser without password", quote := "must be accessible to the public over" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.12», "b/3/ii/B", some 31⟩, rules := [{ kind := .duty, who := "pipeline", what := "ensure users can search online and copy portions of documents", quote := "Users must be able to search an" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.12», "b/3/ii/C", some 32⟩, rules := [{ kind := .purpose, who := "pipeline web site", what := "direct downloading of documents without first viewing", quote := "should be directly downloadable without the need" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.12», "b/3/iii", some 33⟩, rules := [{ kind := .duty, who := "pipeline", what := "make electronic cross-reference table available at cost", cond := ["pipeline uses numeric or other designation"], amt := "not to exceed shipping and handling", quote := "electronic cross-reference table between the numeric" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.12», "b/3/iv", some 34⟩, rules := [{ kind := .duty, who := "pipeline", what := "provide same content regardless of electronic format", quote := "must provide the same content for all" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.12», "b/3/v", some 35⟩, rules := [{ kind := .duty, who := "pipeline", what := "maintain electronic info and transactions for 3 years", quote := "must maintain, for a period of three" },
+        { kind := .duty, who := "pipeline", what := "make archived information available electronically for reasonable fee", quote := "must make this archived information available in" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.12», "b/3/vi", some 36⟩, rules := [{ kind := .duty, who := "pipeline", what := "post critical notices on web site and notify affected parties", quote := "must post notices of operational flow orders" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.12», "b/4/i", some 38⟩, rules := [{ kind := .power, who := "pipeline", what := "share non-public operational info with public utility or covered pipeline", refs := [⟨UsLaw.Cfr.T18.«s38.2», "a", some 0⟩], quote := "authorized to share non-public, operational information" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.12», "b/4/ii", some 39⟩, rules := [{ kind := .prohibition, who := "pipeline and personnel", what := "disclose public utility non-public operational info to third party or marketing", exc := ["permitted under paragraph (b)(4)(i)"], refs := [⟨UsLaw.Cfr.T18.«s38.2», "", none⟩, ⟨UsLaw.Cfr.T18.«s358.3», "d", some 13⟩], quote := "are prohibited from disclosing, or using anyone" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 16, some 17, some 18, some 20, some 21, some 22, some 23, some 24, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 38, some 39] }
+
+noncomputable def c_s284_121 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s284.121»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s284.121», "", none⟩, rules := [{ kind := .purpose, who := "subpart", what := "implements NGPA section 311(a)(2) for transportation by intrastate pipelines", refs := [⟨UsLaw.Cfr.T18.«s284.121», "a", some 0⟩, ⟨UsLaw.Cfr.T18.«s284.121», "b", some 1⟩], quote := "implements section 311(a)(2) of the NGPA" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.121», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.121», "b", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s284_122 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s284.122»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s284.122», "a", some 0⟩, rules := [{ kind := .permission, who := "intrastate pipeline", what := "transport gas for interstate pipeline or LDC without Commission approval", refs := [⟨UsLaw.Cfr.T18.«s284.122», "d", some 5⟩, ⟨UsLaw.Cfr.T18.«s284.122», "a/1", some 1⟩, ⟨UsLaw.Cfr.T18.«s284.122», "a/2", some 2⟩], quote := "may, without prior Commission approval, transport" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.122», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.122», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.122», "b", some 3⟩, rules := [{ kind := .prohibition, who := "intrastate pipeline", what := "charge rate exceeding fair and equitable rate under § 284.123", refs := [⟨UsLaw.Cfr.T18.«s284.123», "", none⟩], quote := "No rate charged for transportation authorized under" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.122», "c", some 4⟩, rules := [{ kind := .duty, who := "intrastate pipeline", what := "file reports as required by § 284.126", refs := [⟨UsLaw.Cfr.T18.«s284.126», "", none⟩], quote := "must file reports as required by § 284.126" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.122», "d", some 5⟩, rules := [{ kind := .effect, who := "transportation of natural gas", what := "not on behalf of interstate pipeline/LDC or authorized", exc := ["condition in (d)(1) or (d)(2) met"], refs := [⟨UsLaw.Cfr.T18.«s284.122», "a", some 0⟩, ⟨UsLaw.Cfr.T18.«s284.122», "d/1", some 6⟩, ⟨UsLaw.Cfr.T18.«s284.122», "d/2", some 7⟩], quote := "is not on behalf of an interstate" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.122», "d/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.122», "d/2", some 7⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s284_123 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s284.123»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s284.123», "a", some 0⟩, rules := [{ kind := .duty, who := "intrastate pipeline", what := "ensure rates and charges are fair and equitable", refs := [⟨UsLaw.Cfr.T18.«s284.122», "a", some 0⟩, ⟨UsLaw.Cfr.T18.«s284.123», "b", some 1⟩], quote := "shall be fair and equitable" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.123», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.123», "b/1/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.123», "b/1/i/A", some 4⟩, rules := [{ kind := .permission, who := "intrastate pipeline", what := "base rates on gathering, processing, transportation, delivery or storage cost methodology", refs := [⟨UsLaw.Cfr.T18.«s284.7», "", none⟩, ⟨UsLaw.Cfr.T18.«s284.9», "", none⟩], quote := "Base its rates upon the methodology used" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.123», "b/1/i/B", some 5⟩, rules := [{ kind := .permission, who := "intrastate pipeline", what := "base rates on distributor city-gate allowance methodology", refs := [⟨UsLaw.Cfr.T18.«s284.7», "", none⟩, ⟨UsLaw.Cfr.T18.«s284.9», "", none⟩], quote := "In determining the allowance permitted by" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.123», "b/1/ii", some 6⟩, rules := [{ kind := .permission, who := "intrastate pipeline", what := "use rates in effective comparable intrastate transportation rate schedule", refs := [⟨UsLaw.Cfr.T18.«s284.7», "", none⟩, ⟨UsLaw.Cfr.T18.«s284.9», "", none⟩], quote := "To use the rates contained in" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.123», "b/2/i", some 8⟩, rules := [{ kind := .duty, who := "intrastate pipeline", what := "apply for Commission approval of proposed rates and charges", cond := ["pipeline does not elect under paragraph (b)(1)"], refs := [⟨UsLaw.Cfr.T18.«s284.123», "b/1", some 2⟩, ⟨UsLaw.Cfr.T18.«s381.403», "", none⟩], quote := "it shall apply for Commission approval" },
+        { kind := .permission, who := "intrastate pipeline", what := "commence transportation and charge proposed rate subject to refund", when := "upon filing petition for approval", refs := [⟨UsLaw.Cfr.T18.«s284.123», "b/2/i", some 8⟩], quote := "may commence the transportation service and charge" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.123», "b/2/ii", some 9⟩, rules := [{ kind := .effect, who := "proposed rate", what := "deemed fair and equitable and not exceeding interstate rates", exc := ["Commission extends time or institutes proceeding"], when := "150 days after application received", refs := [⟨UsLaw.Cfr.T18.«s284.123», "b/2/i", some 8⟩], quote := "will be deemed to be fair and equitable" },
+        { kind := .power, who := "Commission", what := "approve or disapprove rate and order refund with interest", refs := [⟨UsLaw.Cfr.T18.«s284.123», "b/2/ii", some 9⟩], quote := "Commission either will approve the rate or disapprove" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.123», "b/2/iii", some 10⟩, rules := [{ kind := .effect, who := "Commission order", what := "supersedes rate determined under paragraph (b)(1)", refs := [⟨UsLaw.Cfr.T18.«s284.123», "b/1", some 2⟩, ⟨UsLaw.Cfr.T18.«s284.123», "b/2/i", some 8⟩], quote := "supersedes a rate determined in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.123», "c", some 11⟩, rules := [{ kind := .effect, who := "Commission", what := "presumes revenues taken into account by state regulatory agency", refs := [⟨UsLaw.Cfr.T18.«s284.122», "a", some 0⟩, ⟨UsLaw.Cfr.T18.«s284.123», "b/1", some 2⟩], quote := "presumes that all revenues received by" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.123», "d", some 12⟩, rules := [{ kind := .effect, who := "rate charged", what := "presumed fair, equitable, and not exceeding interstate rates", cond := ["rate computed pursuant to § 284.123(b)(1)"], refs := [⟨UsLaw.Cfr.T18.«s284.123», "b/1", some 2⟩, ⟨UsLaw.Cfr.T18.«s284.123», "d/1", some 13⟩, ⟨UsLaw.Cfr.T18.«s284.123», "d/2", some 14⟩], quote := "the rate charged is presumed to be" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.123», "d/1", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.123», "d/2", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.123», "e", some 15⟩, rules := [{ kind := .duty, who := "intrastate pipeline", what := "file statement of interstate rates, election, and operating conditions", when := "within 30 days of commencing new service", refs := [⟨UsLaw.Cfr.T18.«s284.123», "b", some 1⟩], quote := "must file with the Commission a statement" },
+        { kind := .duty, who := "intrastate pipeline", what := "amend and file statement", cond := ["pipeline changes operations, rates, or rate election"], when := "within 30 days of change", refs := [⟨UsLaw.Cfr.T18.«s284.123», "e", some 15⟩], quote := "must amend the statement and file" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.123», "f", some 16⟩, rules := [{ kind := .duty, who := "filer", what := "make all filings electronically and sign in compliance with requirements", refs := [⟨UsLaw.Cfr.T18.«s284.123», "f/2/i", some 19⟩, ⟨UsLaw.Cfr.T18.«s284.123», "f/2/ii", some 20⟩, ⟨UsLaw.Cfr.T18.«s284.123», "f/2/iii", some 24⟩], quote := "All filings made in proceedings initiated under this part" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.123», "f/2/i", some 19⟩, rules := [{ kind := .effect, who := "signature on filing", what := "constitutes certification of truth and authority to sign", refs := [⟨UsLaw.Cfr.T18.«s284.123», "f", some 16⟩], quote := "constitutes a certification that the contents" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.123», "f/2/ii", some 20⟩, rules := [{ kind := .duty, who := "filer", what := "ensure filing is signed by authorized person, officer/agent, or representative", refs := [⟨UsLaw.Cfr.T18.«s284.123», "f/2/ii/A", some 21⟩, ⟨UsLaw.Cfr.T18.«s284.123», "f/2/ii/B", some 22⟩, ⟨UsLaw.Cfr.T18.«s284.123», "f/2/ii/C", some 23⟩, ⟨UsLaw.Cfr.T18.«s385.2101», "", none⟩], quote := "A filing must be signed by one" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.123», "f/2/ii/A", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.123», "f/2/ii/B", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.123», "f/2/ii/C", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.123», "f/2/iii", some 24⟩, rules := [{ kind := .duty, who := "filer", what := "ensure signatures comply with sworn declaration and electronic signature requirements", refs := [⟨UsLaw.Cfr.T18.«s385.2005», "", none⟩], quote := "All signatures on the filing or any document" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.123», "g", some 26⟩, rules := [{ kind := .permission, who := "intrastate pipeline", what := "use notice procedures for approval of rates and statements", refs := [⟨UsLaw.Cfr.T18.«s284.123», "g/8", some 36⟩], quote := "may use the notice procedures in this paragraph" },
+        { kind := .duty, who := "intrastate pipeline", what := "clearly state election to use notice procedures in filing", cond := ["electing to use notice procedures"], refs := [⟨UsLaw.Cfr.T18.«s284.123», "g", some 26⟩], quote := "must clearly state its election to use" },
+        { kind := .power, who := "Director of the Office of Energy Market Regulation", what := "reject noncomplying request within 7 days of filing", when := "within 7 days of filing", refs := [⟨UsLaw.Cfr.T18.«s284.123», "e", some 15⟩, ⟨UsLaw.Cfr.T18.«s284.123», "f", some 16⟩], quote := "shall reject within 7 days of the date" },
+        { kind := .duty, who := "intrastate pipeline", what := "refile required filing within 14 days of rejection", cond := ["rejected filing was required by this section"], when := "within 14 days of rejection", refs := [⟨UsLaw.Cfr.T18.«s284.123», "g", some 26⟩], quote := "that filing must be refiled within 14 days" },
+        { kind := .duty, who := "Secretary of the Commission", what := "issue notice of filing for Federal Register publication", when := "within 10 days of filing", refs := [⟨UsLaw.Cfr.T18.«s284.123», "g", some 26⟩], quote := "shall issue a notice of the filing" },
+        { kind := .permission, who := "person or Commission staff", what := "file protest prior to deadline", when := "prior to deadline for protests", refs := [⟨UsLaw.Cfr.T18.«s284.123», "g", some 26⟩], quote := "Any person or the Commission's staff may" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.123», "g/4/ii", some 32⟩, rules := [{ kind := .duty, who := "protestor", what := "file protest in form required by Part 385", refs := [⟨UsLaw.Cfr.T18.«s284.123», "g", some 26⟩], quote := "Protests shall be filed with the Commission" },
+        { kind := .right, who := "intrastate pipeline and parties", what := "have 30 days from protest deadline to resolve and withdraw protest", when := "within 30 days from protest deadline", refs := [⟨UsLaw.Cfr.T18.«s284.123», "g/4/ii", some 32⟩, ⟨UsLaw.Cfr.T18.«s284.123», "g", some 26⟩], quote := "shall have 30 days from the deadline" },
+        { kind := .power, who := "Director of the Office of Energy Market Regulation", what := "convene informal settlement conferences during 30-day reconciliation period", when := "during 30-day reconciliation period", refs := [⟨UsLaw.Cfr.T18.«s284.123», "g/4/ii", some 32⟩], quote := "Informal settlement conferences may be convened" },
+        { kind := .effect, who := "filing", what := "not deemed approved if protest not withdrawn or dismissed within 30 days", when := "end of 30-day reconciliation period", refs := [⟨UsLaw.Cfr.T18.«s284.123», "g/4/ii", some 32⟩, ⟨UsLaw.Cfr.T18.«s284.123», "g", some 26⟩], quote := "filing shall not be deemed approved pursuant to this paragraph" },
+        { kind := .duty, who := "Commission", what := "establish procedures to resolve proceeding within 60 days from protest deadline", when := "within 60 days from protest deadline", refs := [⟨UsLaw.Cfr.T18.«s284.123», "g/4/ii", some 32⟩, ⟨UsLaw.Cfr.T18.«s284.123», "g", some 26⟩], quote := "Commission will establish procedures to resolve the proceeding" },
+        { kind := .permission, who := "protestor", what := "withdraw protest by submitting written notice and serving copy", refs := [⟨UsLaw.Cfr.T18.«s385.216», "", none⟩, ⟨UsLaw.Cfr.T18.«s284.123», "g/4/ii", some 32⟩], quote := "protestor may withdraw a protest by submitting" },
+        { kind := .permission, who := "intrastate pipeline", what := "file to amend or modify tariff record prior to approval", refs := [⟨UsLaw.Cfr.T18.«s284.123», "g/4/ii", some 32⟩, ⟨UsLaw.Cfr.T18.«s284.123», "g", some 26⟩], quote := "may file to amend or modify a tariff record" },
+        { kind := .effect, who := "amendment or modification filing", what := "tolls notice period and prompts new comment and protest deadlines", refs := [⟨UsLaw.Cfr.T18.«s284.123», "g/4/ii", some 32⟩, ⟨UsLaw.Cfr.T18.«s284.123», "g", some 26⟩], quote := "Such filing will toll the notice period" },
+        { kind := .effect, who := "filing", what := "approved effective on proposed date", cond := ["no timely protest filed or protest timely withdrawn", "not rejected"], refs := [⟨UsLaw.Cfr.T18.«s284.123», "g", some 26⟩, ⟨UsLaw.Cfr.T18.«s284.123», "g/4/ii", some 32⟩], quote := "the filing by the intrastate pipeline is approved" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.123», "g/9/i", some 40⟩, rules := [{ kind := .duty, who := "intrastate pipeline", what := "file application for rate approval within five years of initial application", when := "on or before 5 years following application date", refs := [⟨UsLaw.Cfr.T18.«s284.123», "g", some 26⟩, ⟨UsLaw.Cfr.T18.«s284.123», "g/4/ii", some 32⟩], quote := "must file an application for rate approval under this section" },
+        { kind := .duty, who := "Hinshaw pipeline", what := "file periodic cost/revenue data or application within five years", when := "on or before 5 years following application date", refs := [⟨UsLaw.Cfr.T18.«s284.224», "", none⟩, ⟨UsLaw.Cfr.T18.«s154.313», "", none⟩, ⟨UsLaw.Cfr.T18.«s284.123», "g", some 26⟩, ⟨UsLaw.Cfr.T18.«s284.123», "g/4/ii", some 32⟩], quote := "must on or before the date five years following" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.123», "g/9/ii", some 41⟩, rules := [{ kind := .permission, who := "intrastate pipeline", what := "file certification that unchanged state rates continue to comply", cond := ["rates approved under (b)(1) remain unchanged 5 years"], refs := [⟨UsLaw.Cfr.T18.«s284.123», "b/1", some 2⟩, ⟨UsLaw.Cfr.T18.«s284.123», "g/9/i", some 40⟩], quote := "may file a certification with the Commission pursuant" },
+        { kind := .effect, who := "certification of rates", what := "meets periodic rate review requirement unless Commission orders further proceedings", refs := [⟨UsLaw.Cfr.T18.«s284.123», "g/9/i", some 40⟩, ⟨UsLaw.Cfr.T18.«s284.123», "g/9/ii", some 41⟩], quote := "Such certification of rates will meet the periodic" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.123», "g/9/iii", some 42⟩, rules := [{ kind := .duty, who := "intrastate pipeline", what := "file new rate election within 30 days after changed state rate becomes effective", when := "within 30 days after changed rate", refs := [⟨UsLaw.Cfr.T18.«s284.123», "b", some 1⟩, ⟨UsLaw.Cfr.T18.«s284.123», "b/1", some 2⟩, ⟨UsLaw.Cfr.T18.«s284.123», "g", some 26⟩], quote := "intrastate pipeline must file a new rate election" },
+        { kind := .permission, who := "pipeline", what := "withdraw in entirety filing that has not been approved", refs := [⟨UsLaw.Cfr.T18.«s284.123», "g/9/iii", some 42⟩, ⟨UsLaw.Cfr.T18.«s284.123», "h/1", some 45⟩, ⟨UsLaw.Cfr.T18.«s284.123», "h/2", some 46⟩], quote := "may withdraw in its entirety a filing pursuant to this section" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.123», "h/1", some 45⟩, rules := [{ kind := .duty, who := "pipeline", what := "state in withdrawal motion that amounts collected will be refunded with interest", refs := [⟨UsLaw.Cfr.T18.«s284.123», "g/9/iii", some 42⟩, ⟨UsLaw.Cfr.T18.«s154.501», "", none⟩], quote := "withdrawal motion must state that any amounts" },
+        { kind := .duty, who := "pipeline", what := "make refunds within 60 days of withdrawal motion becoming effective", when := "within 60 days of effective date", refs := [⟨UsLaw.Cfr.T18.«s284.123», "h/1", some 45⟩], quote := "refunds must be made within 60 days" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.123», "h/2", some 46⟩, rules := [{ kind := .effect, who := "withdrawal motion", what := "becomes effective and filing deemed withdrawn after 15 days without disallowance", exc := ["answer in opposition filed"], when := "end of 15 days from filing date", refs := [⟨UsLaw.Cfr.T18.«s284.123», "g/9/iii", some 42⟩], quote := "withdrawal motion will become effective, and the filing" },
+        { kind := .effect, who := "withdrawal motion", what := "effective upon issuance of order accepting withdrawal if opposition filed", cond := ["answer in opposition filed within 15-day period"], refs := [⟨UsLaw.Cfr.T18.«s284.123», "h/2", some 46⟩], quote := "not effective until an order accepting the withdrawal" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 19, some 20, some 21, some 22, some 23, some 24, some 26, some 32, some 40, some 41, some 42, some 45, some 46] }
+
+noncomputable def c_s284_124 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s284.124»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s284.124», "", none⟩, rules := [{ kind := .duty, who := "parties to contract", what := "provide that transportation arrangement is subject to subpart provisions", quote := "Contracts for the transportation of natural gas" }] }],
+    worded := [none] }
+
+noncomputable def c_s284_126 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s284.126»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s284.126», "a", some 0⟩, rules := [{ kind := .duty, who := "intrastate pipeline", what := "file bypass statement within 30 days after commencing transportation", cond := ["customer in LDC service area and gas not delivered to LDC"], when := "within 30 days after commencement", refs := [⟨UsLaw.Cfr.T18.«s284.122», "", none⟩], quote := "must file with the Commission within thirty days" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.126», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.126», "b/1", some 2⟩, rules := [{ kind := .duty, who := "intrastate pipeline", what := "file quarterly Form No. 549D reporting transportation and storage transactions", refs := [⟨UsLaw.Cfr.T18.«s284.122», "", none⟩, ⟨UsLaw.Cfr.T18.«s284.126», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T18.«s284.126», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T18.«s284.126», "b/1/iii", some 5⟩, ⟨UsLaw.Cfr.T18.«s284.126», "b/1/iv", some 6⟩, ⟨UsLaw.Cfr.T18.«s284.126», "b/1/v", some 7⟩, ⟨UsLaw.Cfr.T18.«s284.126», "b/1/vi", some 8⟩, ⟨UsLaw.Cfr.T18.«s284.126», "b/1/vii", some 9⟩, ⟨UsLaw.Cfr.T18.«s284.126», "b/1/viii", some 10⟩], quote := "Each intrastate pipeline must use Form No. 549D" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.126», "b/1/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.126», "b/1/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.126», "b/1/iii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.126», "b/1/iv", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.126», "b/1/v", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.126», "b/1/vi", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.126», "b/1/vii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.126», "b/1/viii", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.126», "b/2", some 11⟩, rules := [{ kind := .duty, who := "intrastate pipeline", what := "file Form No. 549D reports by quarterly deadlines", quote := "quarterly Form No. 549D report for the period" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.126», "b/3", some 12⟩, rules := [{ kind := .duty, who := "intrastate pipeline", what := "file Form No. 549D in prescribed electronic formats and retain copy", refs := [⟨UsLaw.Cfr.T18.«s385.2011», "", none⟩], quote := "Each Form No. 549D report must be filed" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.126», "b/4", some 13⟩, rules := [{ kind := .exemption, who := "intrastate pipeline", what := "filing Form No. 549 after March 31, 2011 filing", cond := ["filing Form No. 549D"], refs := [⟨UsLaw.Cfr.T18.«s284.126», "b/1", some 2⟩], quote := "no longer required to file Form No. 549" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s284_13 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s284.13»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s284.13», "", none⟩, rules := [{ kind := .duty, who := "interstate pipeline", what := "comply with reporting requirements", cond := ["provides transportation service under subparts B or G"], quote := "must comply with the following reporting requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.13», "a", some 0⟩, rules := [{ kind := .duty, who := "interstate pipeline", what := "comply with Part 358, Part 250, and Part 260 requirements", cond := ["applicable"], quote := "must comply with the requirements in Part 358" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.13», "b", some 1⟩, rules := [{ kind := .duty, who := "interstate pipeline", what := "post service information online in downloadable format for 90 days", refs := [⟨UsLaw.Cfr.T18.«s284.12», "", none⟩], quote := "must post the following information on its Internet" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.13», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.13», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "interstate pipeline", what := "post shipper full legal name, ID, and capacity seller details", when := "no later than first nomination under transaction", refs := [⟨UsLaw.Cfr.T18.«s284.8», "", none⟩, ⟨UsLaw.Cfr.T18.«s284.13», "b", some 1⟩], quote := "full legal name of the shipper" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.13», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "interstate pipeline", what := "post contract numbers for receiving and releasing shippers", when := "no later than first nomination under transaction", refs := [⟨UsLaw.Cfr.T18.«s284.8», "", none⟩, ⟨UsLaw.Cfr.T18.«s284.13», "b", some 1⟩], quote := "contract number for the shipper receiving service" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.13», "b/1/iii", some 5⟩, rules := [{ kind := .duty, who := "interstate pipeline", what := "post rate charged under each contract", when := "no later than first nomination under transaction", refs := [⟨UsLaw.Cfr.T18.«s284.8», "", none⟩, ⟨UsLaw.Cfr.T18.«s284.13», "b", some 1⟩], quote := "rate charged under each contract" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.13», "b/1/iv", some 6⟩, rules := [{ kind := .duty, who := "interstate pipeline", what := "post applicable maximum rate", when := "no later than first nomination under transaction", refs := [⟨UsLaw.Cfr.T18.«s284.8», "", none⟩, ⟨UsLaw.Cfr.T18.«s284.13», "b", some 1⟩], quote := "maximum rate, and for capacity release transactions" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.13», "b/1/v", some 7⟩, rules := [{ kind := .duty, who := "interstate pipeline", what := "post duration of contract", when := "no later than first nomination under transaction", refs := [⟨UsLaw.Cfr.T18.«s284.8», "", none⟩, ⟨UsLaw.Cfr.T18.«s284.13», "b", some 1⟩], quote := "duration of the contract" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.13», "b/1/vi", some 8⟩, rules := [{ kind := .duty, who := "interstate pipeline", what := "post receipt and delivery points, zones, and location codes", when := "no later than first nomination under transaction", refs := [⟨UsLaw.Cfr.T18.«s284.8», "", none⟩, ⟨UsLaw.Cfr.T18.«s284.13», "f", some 41⟩, ⟨UsLaw.Cfr.T18.«s284.13», "b", some 1⟩], quote := "receipt and delivery points and the zones" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.13», "b/1/vii", some 9⟩, rules := [{ kind := .duty, who := "interstate pipeline", what := "post contract quantity or volumetric release quantity", when := "no later than first nomination under transaction", refs := [⟨UsLaw.Cfr.T18.«s284.8», "", none⟩, ⟨UsLaw.Cfr.T18.«s284.13», "b", some 1⟩], quote := "contract quantity or the volumetric quantity" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.13», "b/1/viii", some 10⟩, rules := [{ kind := .duty, who := "interstate pipeline", what := "post special terms, tariff deviations, and negotiated or discounted details", when := "no later than first nomination under transaction", refs := [⟨UsLaw.Cfr.T18.«s284.8», "", none⟩, ⟨UsLaw.Cfr.T18.«s284.13», "b", some 1⟩], quote := "Special terms and conditions applicable to a capacity" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.13», "b/1/ix", some 11⟩, rules := [{ kind := .duty, who := "interstate pipeline", what := "post whether affiliate relationship exists", when := "no later than first nomination under transaction", refs := [⟨UsLaw.Cfr.T18.«s284.8», "", none⟩, ⟨UsLaw.Cfr.T18.«s284.13», "b", some 1⟩], quote := "Whether there is an affiliate relationship" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.13», "b/1/x", some 12⟩, rules := [{ kind := .duty, who := "interstate pipeline", what := "post whether release is to asset manager and delivery obligation", when := "no later than first nomination under transaction", refs := [⟨UsLaw.Cfr.T18.«s284.8», "h/3", some 17⟩, ⟨UsLaw.Cfr.T18.«s284.13», "b", some 1⟩], quote := "Whether a capacity release is a release to" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.13», "b/1/xi", some 13⟩, rules := [{ kind := .duty, who := "interstate pipeline", what := "post whether release is to retail access program marketer", when := "no later than first nomination under transaction", refs := [⟨UsLaw.Cfr.T18.«s284.8», "h/4", some 21⟩, ⟨UsLaw.Cfr.T18.«s284.13», "b", some 1⟩], quote := "Whether a capacity release is a release to" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.13», "b/2", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.13», "b/2/i", some 15⟩, rules := [{ kind := .duty, who := "interstate pipeline", what := "post daily shipper full legal name and ID", when := "daily no later than first nomination", refs := [⟨UsLaw.Cfr.T18.«s284.13», "b", some 1⟩], quote := "full legal name, and identification number" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.13», "b/2/ii", some 16⟩, rules := [{ kind := .duty, who := "interstate pipeline", what := "post daily rate charged", when := "daily no later than first nomination", refs := [⟨UsLaw.Cfr.T18.«s284.13», "b", some 1⟩], quote := "rate charged" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.13», "b/2/iii", some 17⟩, rules := [{ kind := .duty, who := "interstate pipeline", what := "post daily maximum rate", when := "daily no later than first nomination", refs := [⟨UsLaw.Cfr.T18.«s284.13», "b", some 1⟩], quote := "maximum rate" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.13», "b/2/iv", some 18⟩, rules := [{ kind := .duty, who := "interstate pipeline", what := "post daily receipt and delivery points, zones, and location codes", when := "daily no later than first nomination", refs := [⟨UsLaw.Cfr.T18.«s284.13», "f", some 41⟩, ⟨UsLaw.Cfr.T18.«s284.13», "b", some 1⟩], quote := "receipt and delivery points between which the shipper" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.13», "b/2/v", some 19⟩, rules := [{ kind := .duty, who := "interstate pipeline", what := "post daily quantity of gas entitled to transport", when := "daily no later than first nomination", refs := [⟨UsLaw.Cfr.T18.«s284.13», "b", some 1⟩], quote := "quantity of gas the shipper is entitled to" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.13», "b/2/vi", some 20⟩, rules := [{ kind := .duty, who := "interstate pipeline", what := "post daily special details, discounted conditions, and tariff deviations", when := "daily no later than first nomination", refs := [⟨UsLaw.Cfr.T18.«s284.13», "b", some 1⟩], quote := "Special details pertaining to the agreement" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.13», "b/2/vii", some 21⟩, rules := [{ kind := .duty, who := "interstate pipeline", what := "post daily whether shipper is affiliated with pipeline", when := "daily no later than first nomination", refs := [⟨UsLaw.Cfr.T18.«s284.13», "b", some 1⟩], quote := "Whether the shipper is affiliated with the pipeline" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.13», "c/1", some 23⟩, rules := [{ kind := .duty, who := "interstate pipeline", what := "file index of customers with Commission quarterly and post online", when := "first business day of each calendar quarter", refs := [⟨UsLaw.Cfr.T18.«s284.12», "", none⟩], quote := "must file with the Commission an index of" },
+        { kind := .power, who := "Commission", what := "establish requirements and format for index of customers filing", quote := "Commission will establish the requirements and format" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.13», "c/2", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.13», "c/2/i", some 25⟩, rules := [{ kind := .duty, who := "interstate pipeline", what := "include in customer index shipper full legal name and ID", refs := [⟨UsLaw.Cfr.T18.«s284.13», "c/1", some 23⟩], quote := "full legal name, and identification number" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.13», "c/2/ii", some 26⟩, rules := [{ kind := .duty, who := "interstate pipeline", what := "include in customer index applicable rate schedule number", refs := [⟨UsLaw.Cfr.T18.«s284.13», "c/1", some 23⟩], quote := "applicable rate schedule number under which" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.13», "c/2/iii", some 27⟩, rules := [{ kind := .duty, who := "interstate pipeline", what := "include in customer index contract number", refs := [⟨UsLaw.Cfr.T18.«s284.13», "c/1", some 23⟩], quote := "contract number" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.13», "c/2/iv", some 28⟩, rules := [{ kind := .duty, who := "interstate pipeline", what := "include in customer index contract effective and expiration dates", refs := [⟨UsLaw.Cfr.T18.«s284.13», "c/1", some 23⟩], quote := "effective and expiration dates of the contract" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.13», "c/2/v", some 29⟩, rules := [{ kind := .duty, who := "interstate pipeline", what := "include in customer index maximum daily or storage contract quantity", refs := [⟨UsLaw.Cfr.T18.«s284.13», "c/1", some 23⟩], quote := "maximum daily contract quantity (specify unit" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.13», "c/2/vi", some 30⟩, rules := [{ kind := .duty, who := "interstate pipeline", what := "include in customer index points, zones, segments, and location codes", refs := [⟨UsLaw.Cfr.T18.«s284.13», "f", some 41⟩, ⟨UsLaw.Cfr.T18.«s284.13», "c/1", some 23⟩], quote := "receipt and delivery points and the zones" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.13», "c/2/vii", some 31⟩, rules := [{ kind := .duty, who := "interstate pipeline", what := "include in customer index indication whether contract includes negotiated rates", refs := [⟨UsLaw.Cfr.T18.«s284.13», "c/1", some 23⟩], quote := "indication as to whether the contract includes" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.13», "c/2/viii", some 32⟩, rules := [{ kind := .duty, who := "interstate pipeline", what := "include in customer index name of managing agent or asset manager", refs := [⟨UsLaw.Cfr.T18.«s284.13», "c/1", some 23⟩], quote := "name of any agent or asset manager" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.13», "c/2/ix", some 33⟩, rules := [{ kind := .duty, who := "interstate pipeline", what := "include in customer index affiliate relationship between pipeline and shipper/agent", refs := [⟨UsLaw.Cfr.T18.«s284.13», "c/1", some 23⟩], quote := "Any affiliate relationship between the pipeline and" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.13», "c/3", some 34⟩, rules := [{ kind := .exemption, who := "interstate pipeline", what := "customer index requirements do not apply to capacity releases", exc := ["release is permanent"], refs := [⟨UsLaw.Cfr.T18.«s284.8», "", none⟩, ⟨UsLaw.Cfr.T18.«s284.13», "c/1", some 23⟩], quote := "do not apply to contracts which relate solely" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.13», "c/4", some 35⟩, rules := [{ kind := .duty, who := "exempt pipeline", what := "comply with Part 157 index requirements under § 154.111", refs := [⟨UsLaw.Cfr.T18.«s154.111», "b", some 1⟩, ⟨UsLaw.Cfr.T18.«s154.111», "c", some 2⟩, ⟨UsLaw.Cfr.T18.«s284.13», "c/1", some 23⟩], quote := "must comply with the index of customer requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.13», "c/5", some 36⟩, rules := [{ kind := .procedure, who := "interstate pipeline", what := "obtain electronic index requirements through Commission website", refs := [⟨UsLaw.Cfr.T18.«s284.13», "c/1", some 23⟩], quote := "requirements for the electronic index are available" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.13», "d/1", some 38⟩, rules := [{ kind := .duty, who := "interstate pipeline", what := "provide online equal and timely access to capacity and flow data", refs := [⟨UsLaw.Cfr.T18.«s284.12», "", none⟩, ⟨UsLaw.Cfr.T18.«s284.7», "a/4", some 4⟩], quote := "must provide on its Internet web site and" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.13», "d/2", some 39⟩, rules := [{ kind := .duty, who := "interstate pipeline", what := "file annual peak day, storage capacity, and delivery capability report", when := "by March 1 each year", quote := "must make an annual filing by March 1" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.13», "e", some 40⟩, rules := [{ kind := .duty, who := "interstate pipeline", what := "file written notice of bypass statement with Commission", when := "within thirty days after commencing transportation", quote := "must file with the Commission, within thirty days" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.13», "f", some 41⟩, rules := [{ kind := .duty, who := "interstate pipeline", what := "maintain publicly available location names and codes posting online", refs := [⟨UsLaw.Cfr.T18.«s284.12», "", none⟩], quote := "must maintain a posting on its publicly available" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 38, some 39, some 40, some 41] }
+
+noncomputable def c_s284_14 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s284.14»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s284.14», "a", some 0⟩, rules := [{ kind := .duty, who := "major non-interstate pipeline", what := "post daily point information online in downloadable format", quote := "must post on a daily basis on a" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.14», "a/1", some 1⟩, rules := [{ kind := .duty, who := "major non-interstate pipeline", what := "post point data if meeting capacity or scheduled volume thresholds", refs := [⟨UsLaw.Cfr.T18.«s284.14», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T18.«s284.14», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T18.«s284.14», "a", some 0⟩], quote := "must post data for each receipt or delivery" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.14», "a/1/i", some 2⟩, rules := [{ kind := .effect, who := "major non-interstate pipeline", what := "threshold met if design capacity at least 15,000 MMBtu/day", amt := ">= 15000 MMBtu/day", refs := [⟨UsLaw.Cfr.T18.«s284.14», "a/1", some 1⟩], quote := "physically metered design capacity equal to or" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.14», "a/1/ii", some 3⟩, rules := [{ kind := .effect, who := "major non-interstate pipeline", what := "threshold met if scheduled volume at least 15,000 MMBtu within 3 years", cond := ["design capacity is unknown or nonexistent"], amt := ">= 15000 MMBtu", refs := [⟨UsLaw.Cfr.T18.«s284.14», "a/1", some 1⟩], quote := "maximum volume scheduled to such a point equal" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.14», "a/2", some 4⟩, rules := [{ kind := .exemption, who := "major non-interstate pipeline", what := "receipt point exempt if maximum scheduled volume under 5,000 MMBtu daily", exc := ["point operated as both receipt and delivery point"], amt := "< 5000 MMBtu", refs := [⟨UsLaw.Cfr.T18.«s284.14», "a/1", some 1⟩], quote := "receipt point is not subject to the posting" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.14», "a/3", some 5⟩, rules := [{ kind := .duty, who := "major non-interstate pipeline", what := "post point data within 45 days of point becoming eligible", when := "within 45 days of eligibility", refs := [⟨UsLaw.Cfr.T18.«s284.14», "a/1", some 1⟩], quote := "shall do so within 45 days of" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.14», "a/4", some 6⟩, rules := [{ kind := .duty, who := "major non-interstate pipeline", what := "post specified point information for at least one year", when := "by 10:00 p.m. central clock time prior day", refs := [⟨UsLaw.Cfr.T18.«s284.14», "a/1", some 1⟩], quote := "must provide the following information by 10:00" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.14», "a/5", some 7⟩, rules := [{ kind := .duty, who := "newly constructed major non-interstate pipeline", what := "comply with daily posting requirements upon in-service date", cond := ["commences service after effective date"], refs := [⟨UsLaw.Cfr.T18.«s284.14», "a", some 0⟩], quote := "must comply with the requirements of this section" },
+        { kind := .duty, who := "existing major non-interstate pipeline", what := "comply with section requirements by June 1 of becoming subject", exc := ["newly constructed"], when := "by June 1 of subject year", refs := [⟨UsLaw.Cfr.T18.«s284.14», "a", some 0⟩], quote := "has until June 1 of that year" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.14», "b", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.14», "b/1", some 9⟩, rules := [{ kind := .exemption, who := "major non-interstate pipeline", what := "upstream of processing, treatment, or dehydration plant exempt from posting", refs := [⟨UsLaw.Cfr.T18.«s284.14», "a", some 0⟩], quote := "upstream of a processing, treatment or dehydration" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.14», "b/2", some 10⟩, rules := [{ kind := .exemption, who := "major non-interstate pipeline", what := "delivering over 95% to end-users or on-system storage exempt", amt := "> 95%", refs := [⟨UsLaw.Cfr.T18.«s284.14», "a", some 0⟩], quote := "deliver more than ninety-five percent (95%)" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.14», "b/3", some 11⟩, rules := [{ kind := .exemption, who := "storage provider", what := "exempt from daily posting requirement", refs := [⟨UsLaw.Cfr.T18.«s284.14», "a", some 0⟩], quote := "Storage providers" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.14», "b/4", some 12⟩, rules := [{ kind := .exemption, who := "major non-interstate pipeline", what := "delivering entirely to pipeline owner or operator end-user exempt", refs := [⟨UsLaw.Cfr.T18.«s284.14», "a", some 0⟩], quote := "deliver the entirety of their transported natural gas" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s284_141 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s284.141»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s284.141», "", none⟩, rules := [{ kind := .purpose, who := "NGPA section 311(b)", what := "implement section 311(b) and apply to certain intrastate sales", refs := [⟨UsLaw.Cfr.T18.«s284.141», "a", some 0⟩, ⟨UsLaw.Cfr.T18.«s284.141», "b", some 1⟩], quote := "This subpart implements section 311(b) of the NGPA" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.141», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.141», "b", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s284_142 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s284.142»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s284.142», "", none⟩, rules := [{ kind := .permission, who := "intrastate pipeline", what := "sell natural gas without prior Commission approval", scope := "to interstate pipelines or LDCs served by them", quote := "may, without prior Commission approval, sell natural gas" },
+        { kind := .prohibition, who := "intrastate pipeline", what := "charge rates exceeding negotiated contract price plus fair transportation rate", refs := [⟨UsLaw.Cfr.T18.«s284.123», "", none⟩], quote := "rates charged by an intrastate pipeline pursuant to this subpart may not exceed" }] }],
+    worded := [none] }
+
+noncomputable def c_s284_15 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s284.15»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s284.15», "a", some 0⟩, rules := [{ kind := .prohibition, who := "multiple affiliates of same entity", what := "participate in pro rata capacity open season", exc := ["each affiliate has independent business reason for bidding"], quote := "may not participate in an open season for" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.15», "b", some 1⟩, rules := [{ kind := .definition, who := "affiliate", what := "person satisfying § 358.3(a)(1) and (3) affiliate definition", refs := [⟨UsLaw.Cfr.T18.«s358.3», "a/1", some 1⟩, ⟨UsLaw.Cfr.T18.«s358.3», "a/3", some 3⟩, ⟨UsLaw.Cfr.T18.«s284.15», "a", some 0⟩], quote := "satisfies the definition of affiliate in § 358.3(a)(1)" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s284_2 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s284.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s284.2», "a", some 0⟩, rules := [{ kind := .duty, who := "collecting entity", what := "refund rates or charges exceeding authorized amounts", scope := "/us/cfr/t18/p284", quote := "shall be refunded" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.2», "b", some 1⟩, rules := [{ kind := .duty, who := "entity making refund", what := "include interest determined under § 154.501(d)", refs := [⟨UsLaw.Cfr.T18.«s154.501», "d", some 5⟩], quote := "must include interest at an amount" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s284_221 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s284.221»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s284.221», "a", some 0⟩, rules := [{ kind := .permission, who := "interstate pipeline", what := "apply for a single blanket certificate", scope := "transportation on behalf of others", quote := "may apply under this section for" },
+        { kind := .effect, who := "certificate under this section", what := "granted pursuant to section 7 of Natural Gas Act", refs := [⟨UsLaw.Usc.T15.«s717f», "", none⟩], quote := "is granted pursuant to section 7" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.221», "b/1", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "file application for blanket certificate electronically", quote := "must be filed electronically" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.221», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "include the name of the interstate pipeline", quote := "The name of the interstate pipeline" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.221», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "include statement of compliance with paragraph (c)", refs := [⟨UsLaw.Cfr.T18.«s284.221», "c", some 6⟩], quote := "A statement by the interstate pipeline" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.221», "b/2", some 5⟩, rules := [{ kind := .duty, who := "Commission", what := "conduct hearing pursuant to section 7(c) and section 157.11", when := "upon receipt of an application", refs := [⟨UsLaw.Usc.T15.«s717f», "c", some 2⟩, ⟨UsLaw.Cfr.T18.«s157.11», "", none⟩], quote := "Commission will conduct a hearing pursuant" },
+        { kind := .power, who := "Commission", what := "issue blanket certificate authorizing transportation of natural gas", cond := ["required by public convenience and necessity"], quote := "will issue to the interstate pipeline" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.221», "c", some 6⟩, rules := [{ kind := .effect, who := "blanket certificate under this subpart", what := "subject to conditions of subpart A of this part", quote := "subject to the conditions of subpart" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.221», "d/1", some 8⟩, rules := [{ kind := .effect, who := "abandonment of transportation services", what := "authorized pursuant to section 7(b) of Natural Gas Act", exc := ["d/2 applies"], when := "upon contractual expiration or arrangement termination", refs := [⟨UsLaw.Usc.T15.«s717f», "b", some 1⟩], quote := "abandonment of transportation services is authorized" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.221», "d/2", some 9⟩, rules := [{ kind := .exemption, who := "transportation arrangement", what := "paragraph (d)(1) does not apply", cond := ["arrangement is firm transportation for 1 year or more", "firm shipper meets (i) or (ii)"], refs := [⟨UsLaw.Cfr.T18.«s284.221», "d/1", some 8⟩, ⟨UsLaw.Cfr.T18.«s284.221», "d/2/i", some 10⟩, ⟨UsLaw.Cfr.T18.«s284.221», "d/2/ii", some 11⟩], quote := "does not apply if the individual" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.221», "d/2/i", some 10⟩, rules := [{ kind := .other, who := "firm shipper", what := "exercise contractual right to continue firm service", quote := "Exercises any contractual right to continue" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.221», "d/2/ii", some 11⟩, rules := [{ kind := .right, who := "firm shipper", what := "match longest term and highest rate to continue service", cond := ["contract is 12 consecutive months or more at maximum rate"], refs := [⟨UsLaw.Cfr.T18.«s284.10», "", none⟩], quote := "Gives notice that it wants to" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.221», "e", some 12⟩, rules := [{ kind := .effect, who := "interstate pipeline", what := "not precluded from applying for individual certificate", quote := "does not preclude an interstate pipeline" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.221», "f/1", some 14⟩, rules := [{ kind := .permission, who := "local distribution company served by interstate pipeline", what := "apply for blanket certificate under section 284.224", refs := [⟨UsLaw.Cfr.T18.«s284.224», "", none⟩], quote := "may apply for a blanket certificate" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.221», "f/2", some 15⟩, rules := [{ kind := .permission, who := "interstate pipeline", what := "apply under subpart F of part 157 for blanket certificate", refs := [⟨UsLaw.Cfr.T18.«s284.223», "", none⟩], quote := "may apply under subpart F" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.221», "f/3", some 16⟩, rules := [{ kind := .effect, who := "section 157.208", what := "provides automatic authorization for eligible facilities", refs := [⟨UsLaw.Cfr.T18.«s157.208», "", none⟩, ⟨UsLaw.Cfr.T18.«s157.202», "", none⟩, ⟨UsLaw.Cfr.T18.«s157.208», "d", some 15⟩, ⟨UsLaw.Cfr.T18.«s284.11», "", none⟩], quote := "provides automatic authorization for the construction" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.221», "f/4", some 17⟩, rules := [{ kind := .effect, who := "authorization for delivery points", what := "subject to automatic authorization and prior notice procedures", refs := [⟨UsLaw.Cfr.T18.«s157.211», "a/1", some 1⟩, ⟨UsLaw.Cfr.T18.«s157.211», "a/2", some 4⟩, ⟨UsLaw.Cfr.T18.«s157.205», "", none⟩], quote := "Authorization for delivery points is subject" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.221», "g/1", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.221», "g/1/i", some 20⟩, rules := [{ kind := .permission, who := "interstate pipeline authorized under certificate", what := "reduce or discontinue receipts at a receipt point", when := "at shipper request and without prior notice", quote := "Reduce or discontinue receipts of natural" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.221», "g/1/ii", some 21⟩, rules := [{ kind := .permission, who := "interstate pipeline authorized under certificate", what := "commence or increase receipts at a receipt point", when := "at shipper request and without prior notice", quote := "Commence or increase receipts at a" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.221», "g/2", some 22⟩, rules := [{ kind := .prohibition, who := "interstate pipeline", what := "receive volumes exceeding authorized total transport volume", quote := "must not exceed the total volume" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.221», "g/3", some 23⟩, rules := [{ kind := .effect, who := "natural gas receipt points", what := "include eligible facilities authorized under subpart F of part 157", refs := [⟨UsLaw.Cfr.T18.«s157.208», "", none⟩], quote := "include eligible facilities under § 157.208" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.221», "h/1", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.221», "h/1/i", some 26⟩, rules := [{ kind := .permission, who := "interstate pipeline authorized under certificate", what := "reduce or discontinue deliveries to a delivery point", when := "at shipper request and without prior notice", quote := "Reduce or discontinue deliveries of natural" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.221», "h/1/ii", some 27⟩, rules := [{ kind := .permission, who := "interstate pipeline authorized under certificate", what := "commence or increase deliveries at a delivery point", when := "at shipper request and without prior notice", quote := "Commence or increase deliveries at a" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.221», "h/2", some 28⟩, rules := [{ kind := .prohibition, who := "interstate pipeline", what := "deliver volumes exceeding authorized total transport volume", quote := "must not exceed the total amount" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.221», "h/3", some 29⟩, rules := [{ kind := .effect, who := "natural gas delivery points", what := "include facilities authorized under section 157.211 and section 157.205", refs := [⟨UsLaw.Cfr.T18.«s157.211», "", none⟩, ⟨UsLaw.Cfr.T18.«s157.205», "", none⟩], quote := "include facilities authorized to be constructed" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 17, some 19, some 20, some 21, some 22, some 23, some 25, some 26, some 27, some 28, some 29] }
+
+noncomputable def c_s284_223 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s284.223»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s284.223», "", none⟩, rules := [{ kind := .power, who := "interstate pipeline issued section 284.221 certificate", what := "transport natural gas without prior notice or Commission approval", refs := [⟨UsLaw.Cfr.T18.«s284.221», "", none⟩], quote := "is authorized, without prior notice to" }] }],
+    worded := [none] }
+
+noncomputable def c_s284_224 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s284.224»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s284.224», "a", some 0⟩, rules := [{ kind := .effect, who := "this section", what := "applies to local distribution companies served by interstate pipelines", refs := [⟨UsLaw.Usc.T15.«s717», "c", some 2⟩], quote := "This section applies to local distribution" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.224», "b", some 1⟩, rules := [{ kind := .permission, who := "local distribution company or Hinshaw pipeline", what := "apply for a blanket certificate under this section", refs := [⟨UsLaw.Usc.T15.«s717f», "c", some 2⟩, ⟨UsLaw.Cfr.T18.«s157.11», "", none⟩], quote := "may apply for a blanket certificate" },
+        { kind := .duty, who := "Commission", what := "conduct hearing on blanket certificate application", when := "upon application", refs := [⟨UsLaw.Usc.T15.«s717f», "c", some 2⟩, ⟨UsLaw.Cfr.T18.«s157.11», "", none⟩], quote := "hearing will be conducted under section" },
+        { kind := .power, who := "Commission", what := "grant blanket certificate to local distribution company or Hinshaw pipeline", cond := ["required by public convenience and necessity"], refs := [⟨UsLaw.Cfr.T18.«s284.224», "e/2", some 27⟩], quote := "Commission will grant a blanket certificate" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.224», "c", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "pay fee or petition for waiver under part 381", refs := [⟨UsLaw.Cfr.T18.«s381.207», "", none⟩, ⟨UsLaw.Cfr.T18.«s381.106», "", none⟩], quote := "must be accompanied by the fee" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.224», "c/1", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "state legal name, organization, jurisdiction, and contact address", quote := "The exact legal name of applicant" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.224», "c/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.224», "c/2/i", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "state volumes received during most recent 12-month period", quote := "Were received during the most recent" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.224», "c/2/ii", some 9⟩, rules := [{ kind := .duty, who := "applicant", what := "state volumes exempt under section 1(c) of Natural Gas Act", refs := [⟨UsLaw.Usc.T15.«s717», "c", some 2⟩], quote := "Were exempt from the Natural Gas" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.224», "c/3", some 10⟩, rules := [{ kind := .duty, who := "applicant", what := "state total volume received from all sources in same period", quote := "The total volume of natural gas" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.224», "c/4", some 11⟩, rules := [{ kind := .duty, who := "applicant", what := "cite currently valid exemptions under section 1(c)", refs := [⟨UsLaw.Usc.T15.«s717», "c", some 2⟩], quote := "Citation to all currently valid declarations" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.224», "c/5", some 12⟩, rules := [{ kind := .duty, who := "applicant", what := "state applicant will comply with conditions in paragraph (e)", refs := [⟨UsLaw.Cfr.T18.«s284.224», "e/1", some 26⟩, ⟨UsLaw.Cfr.T18.«s284.224», "e/2", some 27⟩, ⟨UsLaw.Cfr.T18.«s284.224», "e/3", some 31⟩, ⟨UsLaw.Cfr.T18.«s284.224», "e/4", some 32⟩, ⟨UsLaw.Cfr.T18.«s284.224», "e/5", some 33⟩], quote := "A statement that the applicant will" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.224», "c/6", some 13⟩, rules := [{ kind := .duty, who := "applicant", what := "submit form of notice suitable for Federal Register publication", refs := [⟨UsLaw.Cfr.T18.«s157.9», "", none⟩], quote := "A form of notice suitable for" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.224», "c/7", some 14⟩, rules := [{ kind := .duty, who := "applicant", what := "state rate methodology, elections, and sample calculation", refs := [⟨UsLaw.Cfr.T18.«s284.123», "", none⟩, ⟨UsLaw.Cfr.T18.«s284.224», "e/2", some 27⟩], quote := "A statement of the methodology to" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.224», "c/7/i", some 15⟩, rules := [{ kind := .duty, who := "applicant", what := "state total operating revenues", cond := ["rate election is made under paragraph (e)(2)"], refs := [⟨UsLaw.Cfr.T18.«s284.224», "e/2", some 27⟩], quote := "Total operating revenues" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.224», "c/7/ii", some 16⟩, rules := [{ kind := .duty, who := "applicant", what := "state purchase gas costs", cond := ["rate election is made under paragraph (e)(2)"], refs := [⟨UsLaw.Cfr.T18.«s284.224», "e/2", some 27⟩], quote := "Purchase gas costs" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.224», "c/7/iii", some 17⟩, rules := [{ kind := .duty, who := "applicant", what := "state distribution costs", cond := ["rate election is made under paragraph (e)(2)"], refs := [⟨UsLaw.Cfr.T18.«s284.224», "e/2", some 27⟩], quote := "Distribution costs (which include that portion" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.224», "c/7/iv", some 18⟩, rules := [{ kind := .duty, who := "applicant", what := "state volume throughput categorized by service", cond := ["rate election is made under paragraph (e)(2)"], refs := [⟨UsLaw.Cfr.T18.«s284.224», "e/2", some 27⟩], quote := "The volume throughput of the system" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.224», "c/7/v", some 19⟩, rules := [{ kind := .duty, who := "applicant", what := "submit transportation cost study on unit revenue basis", cond := ["rate election is made under paragraph (e)(2)"], refs := [⟨UsLaw.Cfr.T18.«s284.224», "e/2", some 27⟩], quote := "A study which determines transportation costs" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.224», "d/1", some 21⟩, rules := [{ kind := .effect, who := "certificate under this section", what := "authorizes transactions under subparts C and D", quote := "authorize the certificate holder to engage" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.224», "d/2", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.224», "d/2/i", some 23⟩, rules := [{ kind := .effect, who := "certificate acceptance or authorized activity", what := "does not impair exclusion under section 1(c)", refs := [⟨UsLaw.Usc.T15.«s717», "c", some 2⟩], quote := "Not impair the continued validity of" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.224», "d/2/ii", some 24⟩, rules := [{ kind := .effect, who := "certificate acceptance or authorized activity", what := "does not subject holder to jurisdiction except to enforce certificate", refs := [⟨UsLaw.Usc.T15.«s717», "", none⟩], quote := "Not subject the certificate holder to" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.224», "e/1", some 26⟩, rules := [{ kind := .effect, who := "blanket certificate transaction", what := "subject to intrastate pipeline rules under subparts C and D", exc := ["paragraph (e)(2) provides otherwise"], refs := [⟨UsLaw.Cfr.T18.«s284.224», "e/2", some 27⟩], quote := "subject to the same rates and" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.224», "e/2", some 27⟩, rules := [{ kind := .permission, who := "certificate holder without existing city-gate rates", what := "elect rates under section 284.123(b)(1)", cond := ["conditions in (i), (ii), and (iii) met"], refs := [⟨UsLaw.Cfr.T18.«s284.123», "b/1", some 2⟩, ⟨UsLaw.Cfr.T18.«s284.224», "e/2/i", some 28⟩, ⟨UsLaw.Cfr.T18.«s284.224», "e/2/ii", some 29⟩, ⟨UsLaw.Cfr.T18.«s284.224», "e/2/iii", some 30⟩], quote := "may make the rate election specified" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.224», "e/2/i", some 28⟩, rules := [{ kind := .other, who := "certificate holder", what := "existing rates are approved by state regulatory agency", quote := "existing rates are approved by an" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.224», "e/2/ii", some 29⟩, rules := [{ kind := .other, who := "certificate holder", what := "rates computed using weighted average annual unit revenue", quote := "The rates and charges for any" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.224», "e/2/iii", some 30⟩, rules := [{ kind := .other, who := "Commission", what := "approved method for computing rates and charges", refs := [⟨UsLaw.Cfr.T18.«s284.224», "e/2/ii", some 29⟩], quote := "The Commission has approved the method" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.224», "e/3", some 31⟩, rules := [{ kind := .prohibition, who := "certificate holder", what := "sell or assign volumes exceeding non-interstate supply volumes", quote := "may not exceed the volumes obtained" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.224», "e/4", some 32⟩, rules := [{ kind := .duty, who := "filer", what := "reference docket number in filings reporting individual transactions", quote := "shall reference the docket number of" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.224», "e/5", some 33⟩, rules := [{ kind := .duty, who := "filer", what := "comply with requirements of section 284.123(f)", refs := [⟨UsLaw.Cfr.T18.«s284.123», "f", some 16⟩], quote := "Filings under this section must comply" },
+        { kind := .exemption, who := "blanket certificate transactions", what := "exempt from tariff filing requirements of part 154", quote := "Part 154 of this chapter shall" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.224», "f", some 34⟩, rules := [{ kind := .effect, who := "abandonment of services or sales", what := "authorized upon expiration of contractual term under certificate", refs := [⟨UsLaw.Usc.T15.«s717f», "b", some 1⟩], quote := "Abandonment of transportation services or sales" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.224», "g", some 35⟩, rules := [{ kind := .prohibition, who := "Hinshaw pipeline without blanket certificate", what := "sell or transport natural gas under subparts C and D", quote := "not authorized to sell or transport" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.224», "h", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.224», "h/1", some 37⟩, rules := [{ kind := .definition, who := "Hinshaw pipeline", what := "person transporting gas exempt under section 1(c)", refs := [⟨UsLaw.Usc.T15.«s717», "c", some 2⟩], quote := "A Hinshaw pipeline means any person" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.224», "h/2", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.224», "h/2/i", some 39⟩, rules := [{ kind := .definition, who := "interstate supplies", what := "natural gas obtained from system supplies of interstate pipeline", quote := "The system supplies of an interstate" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.224», "h/2/ii", some 40⟩, rules := [{ kind := .definition, who := "interstate supplies", what := "natural gas committed to interstate commerce on November 8, 1978", when := "on November 8, 1978", quote := "Natural gas reserves which were committed" }] }],
+    worded := [some 0, some 1, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 21, some 22, some 23, some 24, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40] }
+
+noncomputable def c_s284_227 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s284.227»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s284.227», "a", some 0⟩, rules := [{ kind := .effect, who := "intrastate pipeline receiving adjacent Federal or state gas", what := "blanket certificate shall issue", cond := ["gas from gatherer/pipeline, delivered in-state, used in-state"], refs := [⟨UsLaw.Cfr.T18.«s284.227», "a/1", some 1⟩, ⟨UsLaw.Cfr.T18.«s284.227», "a/2", some 2⟩, ⟨UsLaw.Cfr.T18.«s284.227», "a/3", some 3⟩], quote := "A blanket certificate shall issue under" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.227», "a/1", some 1⟩, rules := [{ kind := .other, who := "gas", what := "received from gatherer or other intrastate pipeline", quote := "received by the intrastate pipeline from" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.227», "a/2", some 2⟩, rules := [{ kind := .other, who := "intrastate pipeline", what := "delivers gas in state of operation", quote := "delivers the gas in the intrastate" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.227», "a/3", some 3⟩, rules := [{ kind := .other, who := "gas", what := "ultimately used by end user in same state", quote := "The gas ultimately used by an" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.227», "b", some 4⟩, rules := [{ kind := .effect, who := "blanket certificate", what := "effective February 1, 1992 or on commencement of service", refs := [⟨UsLaw.Cfr.T18.«s284.227», "a", some 0⟩, ⟨UsLaw.Cfr.T18.«s284.122», "", none⟩], quote := "blanket certificate shall issue and become" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.227», "c", some 5⟩, rules := [{ kind := .effect, who := "intrastate pipeline", what := "deemed to accept blanket certificate by continuing/commencing service", refs := [⟨UsLaw.Cfr.T18.«s284.227», "a", some 0⟩, ⟨UsLaw.Cfr.T18.«s284.122», "", none⟩], quote := "deemed to have accepted a blanket" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.227», "d", some 6⟩, rules := [{ kind := .effect, who := "blanket certificate authority", what := "subject to subpart C without interstate or LDC customer requirement", quote := "subject to its compliance with all" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.227», "e", some 7⟩, rules := [{ kind := .effect, who := "abandonment of transportation services", what := "authorized upon expiration of contractual term", refs := [⟨UsLaw.Usc.T15.«s717f», "b", some 1⟩], quote := "Abandonment of transportation services, pursuant to" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.227», "f", some 8⟩, rules := [{ kind := .effect, who := "certificate acceptance or activity", what := "does not subject holder to jurisdiction except to enforce certificate", refs := [⟨UsLaw.Usc.T15.«s717», "", none⟩], quote := "not subject the certificate holder to" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s284_261 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s284.261»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s284.261», "", none⟩, rules := [{ kind := .purpose, who := "subpart", what := "exempt emergency transactions from section 7 and certain regulations", refs := [⟨UsLaw.Usc.T15.«s717f», "", none⟩, ⟨UsLaw.Cfr.T18.«s284.10», "", none⟩, ⟨UsLaw.Cfr.T18.«s284.266», "", none⟩, ⟨UsLaw.Cfr.T18.«s284.7», "", none⟩, ⟨UsLaw.Cfr.T18.«s284.9», "", none⟩, ⟨UsLaw.Cfr.T18.«s284.11», "", none⟩, ⟨UsLaw.Cfr.T18.«s284.13», "", none⟩], quote := "This subpart exempts a person who" }] }],
+    worded := [none] }
+
+noncomputable def c_s284_262 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s284.262»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s284.262», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.262», "1", some 0⟩, rules := [{ kind := .definition, who := "Emergency", what := "shortage situation requiring curtailment or less than projected service", quote := "Any situation in which an actual" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.262», "2", some 1⟩, rules := [{ kind := .definition, who := "Emergency", what := "sudden unanticipated loss of natural gas supply or capacity", quote := "A sudden unanticipated loss of natural" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.262», "3", some 2⟩, rules := [{ kind := .definition, who := "Emergency", what := "anticipated supply or capacity loss from foreseeable facility outage", quote := "An anticipated loss of natural gas" },
+        { kind := .permission, who := "participants", what := "seek temporary certificate under section 157.17", refs := [⟨UsLaw.Cfr.T18.«s157.17», "", none⟩, ⟨UsLaw.Cfr.T18.«s2.55», "b", some 10⟩, ⟨UsLaw.Cfr.T18.«s157.208», "a", some 0⟩], quote := "Participants may seek a temporary certificate" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.262», "4", some 3⟩, rules := [{ kind := .definition, who := "Emergency", what := "situation reasonably requiring immediate action for life, health, property", quote := "A situation in which the participant" },
+        { kind := .definition, who := "Projected level of service", what := "delivered volumes plus weather-induced customer increases", quote := "Projected level of service means the" },
+        { kind := .definition, who := "Emergency natural gas", what := "gas sold, transported, or exchanged in emergency transaction", quote := "Emergency natural gas means natural gas" },
+        { kind := .definition, who := "Emergency natural gas transaction", what := "emergency-conducted sale, transport, or exchange within 60 days", quote := "Emergency natural gas transaction means the" },
+        { kind := .definition, who := "Emergency facilities", what := "facilities necessary to alleviate emergency under section 284.264(b)", refs := [⟨UsLaw.Cfr.T18.«s284.264», "b", some 9⟩], quote := "Emergency facilities means any facilities necessary" },
+        { kind := .permission, who := "participants", what := "seek permanent authority under section 157.17 or 157.208(b)", refs := [⟨UsLaw.Cfr.T18.«s157.17», "", none⟩, ⟨UsLaw.Cfr.T18.«s157.208», "b", some 1⟩], quote := "Participants can seek permanent authority to" },
+        { kind := .definition, who := "Participant", what := "first seller, pipeline, or LDC participating in transaction", quote := "Participant means any first seller, interstate" },
+        { kind := .definition, who := "Recipient", what := "purchaser of gas, or participant receiving non-sale gas", quote := "Recipient means: (1) In the" },
+        { kind := .definition, who := "Hinshaw pipeline", what := "pipeline exempt from Commission jurisdiction under section 1(c)", refs := [⟨UsLaw.Usc.T15.«s717», "c", some 2⟩], quote := "Hinshaw pipeline means a pipeline that" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s284_263 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s284.263»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s284.263», "", none⟩, rules := [{ kind := .exemption, who := "participant in emergency natural gas transaction", what := "exempt from section 7 and specified subpart A conditions", refs := [⟨UsLaw.Usc.T15.«s717f», "", none⟩, ⟨UsLaw.Cfr.T18.«s284.10», "", none⟩, ⟨UsLaw.Cfr.T18.«s284.266», "", none⟩, ⟨UsLaw.Cfr.T18.«s284.7», "", none⟩, ⟨UsLaw.Cfr.T18.«s284.9», "", none⟩, ⟨UsLaw.Cfr.T18.«s284.11», "", none⟩, ⟨UsLaw.Cfr.T18.«s284.13», "", none⟩], quote := "Any participant that engages in an" },
+        { kind := .effect, who := "emergency transaction participation", what := "does not subject participant to jurisdiction except as provided", refs := [⟨UsLaw.Usc.T15.«s717f», "", none⟩], quote := "not subject any participant to the" }] }],
+    worded := [none] }
+
+noncomputable def c_s284_264 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s284.264»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s284.264», "a/1", some 1⟩, rules := [{ kind := .duty, who := "participant", what := "make every reasonable attempt to minimize emergency transactions", quote := "must make every reasonable attempt to" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.264», "a/2", some 2⟩, rules := [{ kind := .duty, who := "responsible official of recipient", what := "provide information enabling good faith belief of emergency", when := "before deliveries commence", quote := "must provide any participants in the" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.264», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "participant", what := "engage in emergency transaction if adversely affecting existing service", quote := "No participant may engage in an" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.264», "a/4", some 4⟩, rules := [{ kind := .prohibition, who := "participant", what := "sell emergency gas while purchasing emergency gas under subpart", exc := ["gas sold to relieve emergency on separate system segment"], quote := "A participant may not sell emergency" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.264», "a/5", some 5⟩, rules := [{ kind := .prohibition, who := "interstate pipeline", what := "receive compensation for emergency brokerage or agency service", quote := "may not receive compensation for such" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.264», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.264», "a/6/i", some 7⟩, rules := [{ kind := .duty, who := "recipient directly benefiting", what := "provide line loss and fuel volumes for emergency transport", quote := "Provide line loss and the fuel" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.264», "a/6/ii", some 8⟩, rules := [{ kind := .duty, who := "recipient directly benefiting", what := "pay for facilities required for emergency transaction", quote := "Pay for the facilities required to" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.264», "b", some 9⟩, rules := [{ kind := .effect, who := "emergency natural gas transaction", what := "limited to 60 consecutive calendar days", amt := "60 days", quote := "limited to 60 consecutive calendar days" },
+        { kind := .permission, who := "participant", what := "continue transaction for additional 60 days", cond := ["recipient files petition and Commission does not prohibit"], amt := "60 days", refs := [⟨UsLaw.Cfr.T18.«s284.264», "b/1/i", some 11⟩, ⟨UsLaw.Cfr.T18.«s284.264», "b/1/ii", some 14⟩], quote := "transaction may be continued for an" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.264», "b/1/i", some 11⟩, rules := [{ kind := .duty, who := "recipient of emergency natural gas", what := "file extension petition 15 days before 60-day period ends", when := "fifteen days prior to period end", amt := "15 days", refs := [⟨UsLaw.Cfr.T18.«s284.264», "b/1/i/A", some 12⟩, ⟨UsLaw.Cfr.T18.«s284.264», "b/1/i/B", some 13⟩], quote := "recipient of emergency natural gas files" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.264», "b/1/i/A", some 12⟩, rules := [{ kind := .duty, who := "recipient", what := "fully describe the continued emergency in petition", quote := "Describes fully the continued emergency" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.264», "b/1/i/B", some 13⟩, rules := [{ kind := .duty, who := "recipient", what := "request waiver and extension for additional 60 days", amt := "60 days", quote := "Requests a waiver of the initial" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.264», "b/1/ii", some 14⟩, rules := [{ kind := .power, who := "Commission", what := "prohibit continuation of emergency transaction by order", when := "within the 15-day period", amt := "15 days", quote := "Commission does not, by order, prohibit" },
+        { kind := .duty, who := "participant", what := "redeliver exchange emergency gas within 180 consecutive days", when := "within 180 days following deliveries termination", amt := "180 days", quote := "redelivery of emergency natural gas received" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s284_265 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s284.265»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s284.265», "a", some 0⟩, rules := [{ kind := .duty, who := "interstate pipeline providing emergency gas", what := "directly assign emergency gas costs to recipient", exc := ["paragraph (b) applies"], refs := [⟨UsLaw.Cfr.T18.«s284.265», "b", some 1⟩], quote := "must directly assign the emergency gas" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.265», "b", some 1⟩, rules := [{ kind := .duty, who := "interstate pipeline", what := "roll emergency gas costs into general system supply costs", cond := ["pipeline cannot identify individual recipients"], quote := "must roll the emergency gas costs" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s284_266 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s284.266»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s284.266», "a", some 0⟩, rules := [{ kind := .duty, who := "interstate pipeline", what := "use volumetric rates based upon fully-allocated costs", cond := ["pipeline has conforming transportation rate schedule on file"], refs := [⟨UsLaw.Cfr.T18.«s284.10», "", none⟩], quote := "must use volumetric rates based upon" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.266», "a/2/i", some 3⟩, rules := [{ kind := .permission, who := "interstate pipeline", what := "base rates on methodology used in sales rate schedules", cond := ["pipeline lacks conforming transportation rate schedule on file"], refs := [⟨UsLaw.Cfr.T18.«s284.10», "", none⟩], quote := "Base its rates upon the methodology" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.266», "a/2/ii", some 4⟩, rules := [{ kind := .permission, who := "interstate pipeline", what := "use rates from transportation rate schedules covering comparable service", cond := ["pipeline lacks conforming transportation rate schedule on file"], refs := [⟨UsLaw.Cfr.T18.«s284.10», "", none⟩], quote := "Use the rates contained in one" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.266», "b", some 5⟩, rules := [{ kind := .prohibition, who := "interstate pipeline", what := "include in jurisdictional rate base costs of emergency facilities", exc := ["certificate of public convenience and necessity issued"], quote := "may not include in its jurisdictional" },
+        { kind := .permission, who := "interstate pipeline", what := "use uncertificated emergency facilities only for specified emergency transactions", refs := [⟨UsLaw.Cfr.T18.«s284.266», "b", some 5⟩], quote := "may only be used to conduct" }] }],
+    worded := [some 0, some 3, some 4, some 5] }
+
+noncomputable def c_s284_267 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s284.267»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s284.267», "", none⟩, rules := [{ kind := .duty, who := "intrastate pipeline", what := "determine emergency gas transportation rates under § 284.123", refs := [⟨UsLaw.Cfr.T18.«s284.123», "", none⟩], quote := "must be determined in accordance with" }] }],
+    worded := [none] }
+
+noncomputable def c_s284_268 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s284.268»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s284.268», "a", some 0⟩, rules := [{ kind := .duty, who := "local distribution company", what := "determine emergency natural gas transportation rates under § 284.123", cond := ["rate on file with state regulatory agency"], refs := [⟨UsLaw.Cfr.T18.«s284.123», "", none⟩], quote := "must determine its rates and charges" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.268», "b", some 1⟩, rules := [{ kind := .duty, who := "local distribution company", what := "determine emergency natural gas transportation rates under § 284.224(e)(2)(ii)", cond := ["no rate on file with state regulatory agency"], refs := [⟨UsLaw.Cfr.T18.«s284.224», "e/2/ii", some 29⟩], quote := "must determine its rates and charges" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s284_269 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s284.269»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s284.269», "", none⟩, rules := [{ kind := .duty, who := "intrastate pipeline or local distribution company", what := "determine emergency natural gas sales rates in accordance with § 284.142", refs := [⟨UsLaw.Cfr.T18.«s284.142», "", none⟩], quote := "must determine its rates for sales" }] }],
+    worded := [none] }
+
+noncomputable def c_s284_270 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s284.270»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s284.270», "a", some 0⟩, rules := [{ kind := .duty, who := "purchasing participant", what := "notify Commission of emergency sale stating required items in sequence", when := "within 48 hours after deliveries commence", refs := [⟨UsLaw.Cfr.T18.«s284.270», "a/1", some 1⟩, ⟨UsLaw.Cfr.T18.«s284.270», "a/2", some 2⟩, ⟨UsLaw.Cfr.T18.«s284.270», "a/3", some 3⟩, ⟨UsLaw.Cfr.T18.«s284.270», "a/4", some 4⟩, ⟨UsLaw.Cfr.T18.«s284.270», "a/5", some 5⟩, ⟨UsLaw.Cfr.T18.«s284.270», "a/6", some 6⟩, ⟨UsLaw.Cfr.T18.«s284.270», "a/7", some 7⟩], quote := "must notify the Commission by email" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.270», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.270», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.270», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.270», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.270», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.270», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.270», "a/7", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.270», "b", some 8⟩, rules := [{ kind := .duty, who := "recipient of emergency natural gas", what := "notify Commission of transportation stating required items in sequence", cond := ["transaction does not involve sale of emergency gas"], when := "within 48 hours after deliveries commence", refs := [⟨UsLaw.Cfr.T18.«s284.270», "b/1", some 9⟩, ⟨UsLaw.Cfr.T18.«s284.270», "b/2", some 10⟩, ⟨UsLaw.Cfr.T18.«s284.270», "b/3", some 11⟩, ⟨UsLaw.Cfr.T18.«s284.270», "b/4", some 12⟩, ⟨UsLaw.Cfr.T18.«s284.270», "b/5", some 13⟩, ⟨UsLaw.Cfr.T18.«s284.270», "b/6", some 14⟩], quote := "shall notify the Commission by email" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.270», "b/1", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.270», "b/2", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.270», "b/3", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.270», "b/4", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.270», "b/5", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.270», "b/6", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.270», "c", some 15⟩, rules := [{ kind := .duty, who := "initial recipient of exchange volumes", what := "notify Commission of exchange stating required items in sequence", when := "within 48 hours after exchange commences", refs := [⟨UsLaw.Cfr.T18.«s284.270», "c/1", some 16⟩, ⟨UsLaw.Cfr.T18.«s284.270», "c/2", some 17⟩, ⟨UsLaw.Cfr.T18.«s284.270», "c/3", some 18⟩, ⟨UsLaw.Cfr.T18.«s284.270», "c/4", some 19⟩, ⟨UsLaw.Cfr.T18.«s284.270», "c/5", some 20⟩, ⟨UsLaw.Cfr.T18.«s284.270», "c/6", some 21⟩, ⟨UsLaw.Cfr.T18.«s284.270», "c/7", some 22⟩, ⟨UsLaw.Cfr.T18.«s284.270», "c/8", some 23⟩], quote := "must notify the Commission by email" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.270», "c/1", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.270», "c/2", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.270», "c/3", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.270», "c/4", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.270», "c/5", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.270», "c/6", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.270», "c/7", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.270», "c/8", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.270», "d", some 24⟩, rules := [{ kind := .duty, who := "recipient of emergency natural gas", what := "file sworn statement and two copies including specified information", when := "within 30 days after transaction ends", refs := [⟨UsLaw.Cfr.T18.«s284.270», "d/1", some 25⟩, ⟨UsLaw.Cfr.T18.«s284.270», "d/2", some 26⟩, ⟨UsLaw.Cfr.T18.«s284.270», "d/3", some 27⟩, ⟨UsLaw.Cfr.T18.«s284.270», "d/4", some 28⟩, ⟨UsLaw.Cfr.T18.«s284.270», "d/5", some 29⟩, ⟨UsLaw.Cfr.T18.«s284.270», "d/6", some 30⟩, ⟨UsLaw.Cfr.T18.«s284.270», "d/7", some 31⟩, ⟨UsLaw.Cfr.T18.«s284.270», "d/8", some 32⟩, ⟨UsLaw.Cfr.T18.«s284.270», "d/9", some 33⟩], quote := "shall file with the Commission a" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.270», "d/1", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.270», "d/2", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.270», "d/3", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.270», "d/4", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.270», "d/5", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.270», "d/6", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.270», "d/7", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.270», "d/8", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.270», "d/9", some 33⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33] }
+
+noncomputable def c_s284_271 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s284.271»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s284.271», "", none⟩, rules := [{ kind := .power, who := "Commission", what := "waive requirements of this subpart for emergency natural gas transaction", quote := "may, by order, waive the requirements" }] }],
+    worded := [none] }
+
+noncomputable def c_s284_281 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s284.281»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s284.281», "", none⟩, rules := [{ kind := .effect, who := "subpart J", what := "applies to interstate pipelines offering transportation under subpart B or G", quote := "This subpart applies to any interstate" }] }],
+    worded := [none] }
+
+noncomputable def c_s284_282 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s284.282»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s284.282», "a", some 0⟩, rules := [{ kind := .definition, who := "Bundled sales service", what := "gas sales service not sold separately from transportation service", quote := "Bundled sales service is gas sales" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.282», "b", some 1⟩, rules := [{ kind := .definition, who := "Sales service", what := "includes firm or interruptible gas sales", quote := "Sales service includes firm or interruptible" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.282», "c", some 2⟩, rules := [{ kind := .definition, who := "Unbundled sales service", what := "gas sales service sold separately from transportation service", quote := "Unbundled sales service is gas sales" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.282», "d", some 3⟩, rules := [{ kind := .definition, who := "Small customer", what := "customer purchasing under one-part imputed load factor rate schedule", quote := "Small customer is a customer that" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s284_283 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s284.283»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s284.283», "", none⟩, rules := [{ kind := .definition, who := "unbundled sales service point", what := "point before entering mainline, production entry, or pipeline intersection", quote := "A sales service is unbundled when" }] }],
+    worded := [none] }
+
+noncomputable def c_s284_284 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s284.284»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s284.284», "a", some 0⟩, rules := [{ kind := .right, who := "interstate pipeline", what := "blanket certificate of public convenience and necessity for unbundled sales", cond := ["offers transportation under subpart B or G"], quote := "is granted a blanket certificate of" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.284», "b", some 1⟩, rules := [{ kind := .effect, who := "firm sales entitlements under bundled agreement", what := "convert to equivalent unbundled firm sales and firm transportation", when := "on effective date of blanket certificate", refs := [⟨UsLaw.Cfr.T18.«s284.284», "a", some 0⟩], quote := "firm sales entitlements under any firm" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.284», "c", some 2⟩, rules := [{ kind := .effect, who := "interruptible sales volumes under bundled agreement", what := "convert to equivalent unbundled sales and interruptible transportation", when := "on effective date of blanket certificate", refs := [⟨UsLaw.Cfr.T18.«s284.284», "a", some 0⟩], quote := "interruptible sales volumes under any interruptible" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.284», "d", some 3⟩, rules := [{ kind := .permission, who := "pipeline providing unbundled sales service", what := "serve as agent of sales customer to arrange delivery services", quote := "may serve as an agent of" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.284», "e", some 4⟩, rules := [{ kind := .duty, who := "pipeline providing bundled sales to small customer", what := "offer sales service to that customer at cost-based rate", when := "for one year from effective date", refs := [⟨UsLaw.Cfr.T18.«s284.284», "a", some 0⟩], quote := "is required to offer a sales" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s284_285 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s284.285»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s284.285», "", none⟩, rules := [{ kind := .right, who := "interstate pipeline", what := "abandonment of unbundled sales services upon expiration or termination", refs := [⟨UsLaw.Cfr.T18.«s284.284», "", none⟩], quote := "Abandonment of unbundled sales services is" }] }],
+    worded := [none] }
+
+noncomputable def c_s284_286 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s284.286»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s284.286», "a", some 0⟩, rules := [{ kind := .duty, who := "pipeline", what := "organize unbundled sales and transportation operating employees independently", quote := "must organize its unbundled sales and" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.286», "b", some 1⟩, rules := [{ kind := .duty, who := "pipeline", what := "conduct business conforming to equality of service without preference", refs := [⟨UsLaw.Cfr.T18.«s284.7», "b/2", some 7⟩], quote := "must conduct its business to conform" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.286», "c", some 2⟩, rules := [{ kind := .duty, who := "pipeline", what := "comply with part 358 treating sales employees as marketing affiliate", quote := "must comply with part 358 by" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.286», "d", some 3⟩, rules := [{ kind := .duty, who := "pipeline", what := "comply with § 250.16 treating sales employees as marketing affiliate", refs := [⟨UsLaw.Cfr.T18.«s250.16», "", none⟩], quote := "must comply with § 250.16 of" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.286», "e", some 4⟩, rules := [{ kind := .duty, who := "pipeline providing unbundled sales service", what := "maintain tariff provisions indicating compliance with standards of this section", refs := [⟨UsLaw.Cfr.T18.«s284.284», "", none⟩], quote := "must have tariff provisions on file" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s284_287 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s284.287»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s284.287», "a", some 0⟩, rules := [{ kind := .duty, who := "pipeline", what := "file revised tariff sheets incorporating subpart J before offering sales", quote := "must file revised tariff sheets incorporating" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.287», "b", some 1⟩, rules := [{ kind := .effect, who := "blanket certificate issued under § 284.284", what := "effective on approved effective date of implementing tariff sheets", refs := [⟨UsLaw.Cfr.T18.«s284.284», "", none⟩], quote := "will be effective on the effective" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s284_288 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s284.288»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s284.288», "a", some 0⟩, rules := [{ kind := .duty, who := "Seller", what := "report accurate transaction information to publishers without false statements", cond := ["Seller engages in reporting to publishers"], quote := "must provide accurate and factual information" },
+        { kind := .duty, who := "Seller", what := "notify Commission in Form 552 whether it reports transactions", refs := [⟨UsLaw.Cfr.T18.«s260.401», "", none⟩], quote := "must notify the Commission as part" },
+        { kind := .duty, who := "Seller", what := "adhere to other price reporting standards ordered by Commission", quote := "must adhere to any other standards" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.288», "b", some 1⟩, rules := [{ kind := .duty, who := "pipeline providing unbundled natural gas sales", what := "retain for five years all data supporting billed and reported prices", amt := "5 years", refs := [⟨UsLaw.Cfr.T18.«s284.284», "", none⟩], quote := "shall retain, for a period of" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s284_3 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s284.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s284.3», "a", some 0⟩, rules := [{ kind := .exemption, who := "transaction under NGPA section 311 or 312", what := "Natural Gas Act provisions and Commission jurisdiction", scope := "/us/cfr/t18/p284", quote := "jurisdiction of the Commission under such Act" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.3», "b", some 1⟩, rules := [{ kind := .definition, who := "natural gas company", what := "person by reason of transaction exempt under paragraph (a)", scope := "/us/cfr/t18/p284", refs := [⟨UsLaw.Cfr.T18.«s284.3», "a", some 0⟩], quote := "natural gas company” (as defined by" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.3», "c", some 2⟩, rules := [{ kind := .exemption, who := "facilities utilized solely for NGPA section 311(a) transportation", what := "Natural Gas Act", scope := "/us/cfr/t18/p284", quote := "Natural Gas Act shall not apply" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s284_301 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s284.301»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s284.301», "", none⟩, rules := [{ kind := .effect, who := "subpart K", what := "applies to jurisdictional interstate pipelines holding section 7 OCS certificate", quote := "This subpart implements section 5 of" }] }],
+    worded := [none] }
+
+noncomputable def c_s284_302 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s284.302»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s284.302», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.302», "a", some 0⟩, rules := [{ kind := .definition, who := "Outer Continental Shelf", what := "has same meaning as in section 2(a) of OCSLA", refs := [⟨UsLaw.Usc.T43.«s1331», "a", some 0⟩], quote := "Outer Continental Shelf (OCS) has the" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.302», "b", some 1⟩, rules := [{ kind := .definition, who := "OCS pipeline", what := "interstate natural gas pipeline holding section 7 certificate on OCS", refs := [⟨UsLaw.Cfr.T18.«s284.302», "b/1", some 2⟩, ⟨UsLaw.Cfr.T18.«s284.302», "b/2", some 3⟩], quote := "OCS pipeline means an interstate natural" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.302», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.302», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.302», "b/2/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.302», "b/2/ii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.302», "b/2/iii", some 6⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s284_303 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s284.303»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s284.303», "", none⟩, rules := [{ kind := .duty, who := "OCS pipeline", what := "provide open-access nondiscriminatory transportation under subpart G blanket certificate", refs := [⟨UsLaw.Cfr.T18.«s284.302», "b", some 1⟩], quote := "is required to provide open-access, nondiscriminatory" }] }],
+    worded := [none] }
+
+noncomputable def c_s284_4 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s284.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s284.4», "a", some 0⟩, rules := [{ kind := .duty, who := "filer", what := "report natural gas quantities in MMBtu's", scope := "/us/cfr/t18/p284", refs := [⟨UsLaw.Cfr.T18.«s284.4», "b", some 1⟩, ⟨UsLaw.Cfr.T18.«s284.4», "c", some 2⟩], quote := "All reports filed pursuant to this" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.4», "b", some 1⟩, rules := [{ kind := .effect, who := "Btu content", what := "combustion heat of cubic foot under standard conditions", refs := [⟨UsLaw.Cfr.T18.«s284.4», "c", some 2⟩], quote := "Btu content of one cubic foot" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.4», "c", some 2⟩, rules := [{ kind := .effect, who := "standard conditions", what := "gas saturated at 60°F under 30.00 inches mercury", refs := [⟨UsLaw.Cfr.T18.«s284.4», "b", some 1⟩], quote := "standard conditions for purposes of paragraph" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s284_401 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s284.401»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s284.401», "", none⟩, rules := [{ kind := .definition, who := "Affiliated marketer", what := "person marketing natural gas who is an interstate pipeline affiliate", quote := "Affiliated marketer. For purposes of this" }] }],
+    worded := [none] }
+
+noncomputable def c_s284_402 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s284.402»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s284.402», "a", some 0⟩, rules := [{ kind := .right, who := "non-interstate pipeline person", what := "blanket certificate for resales at negotiated rates under limited jurisdiction", quote := "Any person who is not an" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.402», "b", some 1⟩, rules := [{ kind := .effect, who := "blanket certificate authorization under paragraph (a)", what := "effective on January 7, 1993 except as provided in paragraph (c)", when := "January 7, 1993", refs := [⟨UsLaw.Cfr.T18.«s284.402», "a", some 0⟩, ⟨UsLaw.Cfr.T18.«s284.402», "c/1", some 3⟩, ⟨UsLaw.Cfr.T18.«s284.402», "c/2", some 4⟩], quote := "will become effective on January 7," }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.402», "c/1", some 3⟩, rules := [{ kind := .effect, who := "authorization under paragraph (a)", what := "effective for affiliated marketer when affiliated pipeline receives blanket certificate", refs := [⟨UsLaw.Cfr.T18.«s284.402», "a", some 0⟩, ⟨UsLaw.Cfr.T18.«s284.284», "", none⟩], quote := "will become effective for an affiliated" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.402», "c/2", some 4⟩, rules := [{ kind := .effect, who := "authorization under paragraph (a)", what := "effective for other affiliated pipelines only when each meets criterion", refs := [⟨UsLaw.Cfr.T18.«s284.402», "a", some 0⟩, ⟨UsLaw.Cfr.T18.«s284.402», "c/1", some 3⟩], quote := "will not be effective for transactions" },
+        { kind := .exemption, who := "authorization under paragraph (a)", what := "does not extend to affiliates of unfiled interstate gas transporters", refs := [⟨UsLaw.Cfr.T18.«s284.402», "a", some 0⟩], quote := "is not extended to affiliates of" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.402», "d", some 5⟩, rules := [{ kind := .right, who := "blanket certificate holder", what := "abandonment of sales service upon expiration or termination", refs := [⟨UsLaw.Cfr.T18.«s284.402», "a", some 0⟩], quote := "Abandonment of the sales service authorized" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5] }
+
+noncomputable def c_s284_403 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s284.403»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s284.403», "a", some 0⟩, rules := [{ kind := .duty, who := "Seller", what := "provide accurate information when reporting transactions to publishers", cond := ["Seller reports transactions to publishers"], quote := "must provide accurate and factual information" },
+        { kind := .duty, who := "Seller", what := "notify Commission in FERC Form No. 552 whether it reports", refs := [⟨UsLaw.Cfr.T18.«s260.401», "", none⟩], quote := "must notify the Commission as part" },
+        { kind := .duty, who := "Seller", what := "adhere to other price reporting requirements ordered by Commission", quote := "shall adhere to any other standards" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.403», "b", some 1⟩, rules := [{ kind := .duty, who := "blanket marketing certificate holder", what := "retain for five years data supporting billed and reported prices", amt := "5 years", quote := "shall retain, for a period of" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s284_5 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s284.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s284.5», "", none⟩, rules := [{ kind := .power, who := "FERC", what := "prospectively impose further terms and conditions by rule or order", scope := "/us/cfr/t18/p284", quote := "Commission may prospectively, by rule or" }] }],
+    worded := [none] }
+
+noncomputable def c_s284_501 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s284.501»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s284.501», "", none⟩, rules := [{ kind := .duty, who := "pipeline or storage service provider", what := "conform to subpart M requirements to offer market-based rates", quote := "must conform to the requirements in" }] }],
+    worded := [none] }
+
+noncomputable def c_s284_502 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s284.502»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s284.502», "a", some 0⟩, rules := [{ kind := .permission, who := "applicant", what := "file applications for market-based rates with certificate applications", quote := "Applications for market-based rates may be" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.502», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.502», "b/1", some 2⟩, rules := [{ kind := .duty, who := "applicant under subpart B or G", what := "file declaratory order request complying with part 154", quote := "must file a request for declaratory" },
+        { kind := .duty, who := "intervenor or protestor", what := "file interventions and protests within 30 days of application", exc := ["Commission notice provides otherwise"], amt := "30 days", quote := "must be filed within 30 days" },
+        { kind := .prohibition, who := "applicant under subpart B or G", what := "charge market-based rates before application is accepted by Commission", quote := "cannot charge market-based rates under this" },
+        { kind := .permission, who := "applicant under subpart B or G", what := "make filing to set market-based rates into effect", when := "once application accepted by Commission", quote := "applicant can make the appropriate filing" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.502», "b/2", some 3⟩, rules := [{ kind := .duty, who := "applicant under subpart C", what := "file in accordance with subpart C requirements", quote := "must file in accordance with the" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s284_503 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s284.503»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s284.503», "", none⟩, rules := [{ kind := .permission, who := "applicant", what := "apply for market-based rates by filing market-power determination request", quote := "An applicant may apply for market-based" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.503», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "demonstrate lack of market power and provide statements and citations", quote := "The applicant must set forth its" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.503», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.503», "b/1", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "include Statement A describing relevant geographic markets and method", quote := "This statement must describe the geographic" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.503», "b/2", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "include Statement B identifying and explaining appropriate product markets", quote := "This statement must identify the product" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.503», "b/3", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "include Statement C describing facilities and services in relevant markets", refs := [⟨UsLaw.Cfr.T18.«s284.503», "b/1", some 2⟩, ⟨UsLaw.Cfr.T18.«s284.503», "b/2", some 3⟩], quote := "This statement must describe the applicant's" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.503», "b/4", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "include Statement D describing available competitive alternatives and constraining competition", quote := "This statement must describe available alternatives" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.503», "b/5", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "include Statement E describing potential competition and entry barriers", quote := "This statement must describe potential competition" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.503», "b/6", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "include Statement F consisting of specified system and geographic maps", quote := "This statement must consist of maps" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.503», "b/7", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "include Statement G calculating market concentration and market share", quote := "This statement must set forth the calculation" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.503», "b/8", some 9⟩, rules := [{ kind := .duty, who := "applicant", what := "include Statement H describing other factors bearing on market power", quote := "This statement must describe any other" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.503», "b/9", some 10⟩, rules := [{ kind := .duty, who := "applicant", what := "include Statement I consisting of subscribed and sworn prepared testimony", quote := "This statement must include the proposed" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s284_504 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s284.504»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s284.504», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "separately account for market-based service costs and provide summary", when := "files to change cost-based rates", refs := [⟨UsLaw.Cfr.T18.«s284.503», "", none⟩, ⟨UsLaw.Cfr.T18.«s154.312», "", none⟩, ⟨UsLaw.Cfr.T18.«s154.313», "", none⟩], quote := "Applicants granted the authority to charge" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.504», "b", some 1⟩, rules := [{ kind := .duty, who := "storage service provider", what := "notify Commission of significant market power status changes", when := "within 10 days of acquiring knowledge", refs := [⟨UsLaw.Cfr.T18.«s284.503», "", none⟩, ⟨UsLaw.Cfr.T18.«s284.504», "b/1", some 2⟩, ⟨UsLaw.Cfr.T18.«s284.504», "b/2", some 3⟩, ⟨UsLaw.Cfr.T18.«s284.504», "b/3", some 4⟩, ⟨UsLaw.Cfr.T18.«s284.504», "b/4", some 5⟩], quote := "A storage service provider granted the" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.504», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.504», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.504», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.504», "b/4", some 5⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s284_505 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s284.505»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s284.505», "a", some 0⟩, rules := [{ kind := .permission, who := "storage service provider", what := "apply for market-based rates under section 4(f)", cond := ["facility put into service after August 8, 2005"], refs := [⟨UsLaw.Cfr.T18.«s284.505», "a/1", some 1⟩, ⟨UsLaw.Cfr.T18.«s284.505», "a/2", some 2⟩], quote := "Any storage service provider seeking market-based" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.505», "a/1", some 1⟩, rules := [{ kind := .duty, who := "storage service provider", what := "demonstrate market-based rates are in public interest and necessary", quote := "The storage service provider must demonstrate" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.505», "a/2", some 2⟩, rules := [{ kind := .duty, who := "storage service provider", what := "provide means of protecting customers from potential market power", quote := "The storage service provider must provide" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.505», "b", some 3⟩, rules := [{ kind := .effect, who := "Commission", what := "presume storage service provider has market power", refs := [⟨UsLaw.Cfr.T18.«s284.505», "", none⟩], quote := "will be presumed by the Commission" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s284_6 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s284.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s284.6», "a", some 0⟩, rules := [{ kind := .permission, who := "pipeline", what := "obtain rate interpretation pursuant to part 385 subpart L", quote := "pipeline may obtain an interpretation pursuant" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s284.6», "b", some 1⟩, rules := [{ kind := .procedure, who := "pipeline requesting interpretation", what := "address request to FERC Part 284 Interpretations, OGC", scope := "/us/cfr/t18/p284", quote := "Requests for interpretations should be addressed" }] }],
+    worded := [some 0, some 1] }
 
 noncomputable def c_s284_7 : Coverage :=
   { sec := UsLaw.Cfr.T18.«s284.7»,
@@ -293,66 +1142,66 @@ noncomputable def c_s292_203 : Coverage :=
 noncomputable def c_s292_204 : Coverage :=
   { sec := UsLaw.Cfr.T18.«s292.204»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s292.204», "a", some 0⟩, rules := [{ kind := .prohibition, who := "small power production facility and affiliated same-resource same-site facilities", what := "aggregate power production capacity may not exceed 80 megawatts", exc := ["facility meets section 3(17)(E) of Federal Power Act"], amt := "<= 80 MW", refs := [⟨UsLaw.Cfr.T18.«s292.204», "ii", some 1⟩], quote := "may not exceed 80 megawatts" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s292.204», "ii", some 1⟩, rules := [{ kind := .power, who := "Commission", what := "modify application of paragraph (a)(2) for good cause", quote := "may modify the application of paragraph" },
+      { loc := ⟨UsLaw.Cfr.T18.«s292.204», "a", some 0⟩, rules := [{ kind := .prohibition, who := "small power production facility and affiliated same-resource same-site facilities", what := "aggregate power production capacity may not exceed 80 megawatts", exc := ["facility meets section 3(17)(E) of Federal Power Act"], amt := "<= 80 MW", refs := [⟨UsLaw.Cfr.T18.«s292.204», "a/2/ii", some 8⟩], quote := "may not exceed 80 megawatts" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s292.204», "a/2/ii", some 8⟩, rules := [{ kind := .power, who := "Commission", what := "modify application of paragraph (a)(2) for good cause", quote := "may modify the application of paragraph" },
         { kind := .effect, who := "facilities meeting FPA section 3(17)(E)", what := "have no maximum size and excluded from size determinations", quote := "have no maximum size, and the" },
         { kind := .effect, who := "primary energy source", what := "must be biomass, waste, renewable, or geothermal, supplying >= 75 percent input", amt := ">= 75 percent", quote := "must be biomass, waste, renewable resources" },
         { kind := .effect, who := "primary energy source 50 percent or more biomass by energy content", what := "considered biomass", amt := ">= 50 percent", quote := "shall be considered biomass" },
         { kind := .prohibition, who := "facility", what := "use oil, natural gas, and coal exceeding 25 percent of total input", amt := "<= 25 percent", quote := "may not, in the aggregate, exceed" }] }],
-    worded := [some 0, some 1] }
+    worded := [some 0, some 8] }
 
 noncomputable def c_s292_205 : Coverage :=
   { sec := UsLaw.Cfr.T18.«s292.205»,
     items := [
       { loc := ⟨UsLaw.Cfr.T18.«s292.205», "a", some 0⟩, rules := [{ kind := .duty, who := "topping-cycle cogeneration facility", what := "maintain useful thermal output of no less than 5 percent of total output", amt := ">= 5 percent", quote := "must be no less than 5 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s292.205», "a/A", some 1⟩, rules := [{ kind := .duty, who := "topping-cycle cogeneration facility", what := "power output plus half thermal output must be >= 42.5 percent of gas/oil input", amt := ">= 42.5 percent", quote := "be no less than 42.5 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s292.205», "a/B", some 2⟩, rules := [{ kind := .duty, who := "topping-cycle cogeneration facility", what := "power output plus half thermal output must be >= 45 percent of gas/oil input", cond := ["useful thermal output is less than 15 percent of total output"], amt := ">= 45 percent", quote := "be no less than 45 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s292.205», "ii", some 3⟩, rules := [{ kind := .duty, who := "bottoming-cycle cogeneration facility using gas or oil for supplementary firing", what := "useful power output must be >= 45 percent of supplementary gas/oil input", when := "installation began on or after March 13, 1980", amt := ">= 45 percent", quote := "must be no less than 45 percent" },
-        { kind := .power, who := "Commission", what := "waive requirements of paragraphs (a) and (b) for significant energy savings", refs := [⟨UsLaw.Cfr.T18.«s292.205», "a", some 0⟩, ⟨UsLaw.Cfr.T18.«s292.205», "ii", some 3⟩], quote := "may waive any of the requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s292.205», "ii/1", some 4⟩, rules := [{ kind := .duty, who := "new cogeneration facility seeking PURPA section 210 sales", what := "show thermal energy output is used in productive and beneficial manner", refs := [⟨UsLaw.Cfr.T18.«s292.205», "ii", some 3⟩], quote := "thermal energy output of the cogeneration" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s292.205», "ii/2", some 5⟩, rules := [{ kind := .duty, who := "new cogeneration facility seeking PURPA section 210 sales", what := "show output used fundamentally for industrial, commercial, residential, or institutional purposes", refs := [⟨UsLaw.Cfr.T18.«s292.205», "ii", some 3⟩], quote := "is used fundamentally for industrial, commercial" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s292.205», "ii/3", some 6⟩, rules := [{ kind := .effect, who := "cogeneration facility output", what := "considered fundamentally used for qualifying purposes if at least 50 percent used so", amt := ">= 50 percent", refs := [⟨UsLaw.Cfr.T18.«s292.205», "ii/2", some 5⟩], quote := "will be considered used fundamentally for" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s292.205», "ii/4", some 7⟩, rules := [{ kind := .effect, who := "new cogeneration facility of 5 MW or smaller", what := "presumed to satisfy paragraphs (d)(1) and (d)(2)", amt := "<= 5 MW", refs := [⟨UsLaw.Cfr.T18.«s292.205», "ii/1", some 4⟩, ⟨UsLaw.Cfr.T18.«s292.205», "ii/2", some 5⟩], quote := "will be presumed to satisfy the" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s292.205», "ii/5", some 8⟩, rules := [{ kind := .effect, who := "new cogeneration facility supplanting existing thermal host source", what := "thermal output presumed to satisfy paragraph (d)(1)", refs := [⟨UsLaw.Cfr.T18.«s292.205», "ii/1", some 4⟩], quote := "will be presumed to satisfy the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+      { loc := ⟨UsLaw.Cfr.T18.«s292.205», "a/2/i/A", some 4⟩, rules := [{ kind := .duty, who := "topping-cycle cogeneration facility", what := "power output plus half thermal output must be >= 42.5 percent of gas/oil input", amt := ">= 42.5 percent", quote := "be no less than 42.5 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s292.205», "a/2/i/B", some 5⟩, rules := [{ kind := .duty, who := "topping-cycle cogeneration facility", what := "power output plus half thermal output must be >= 45 percent of gas/oil input", cond := ["useful thermal output is less than 15 percent of total output"], amt := ">= 45 percent", quote := "be no less than 45 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s292.205», "a/2/ii", some 6⟩, rules := [{ kind := .duty, who := "bottoming-cycle cogeneration facility using gas or oil for supplementary firing", what := "useful power output must be >= 45 percent of supplementary gas/oil input", when := "installation began on or after March 13, 1980", amt := ">= 45 percent", quote := "must be no less than 45 percent" },
+        { kind := .power, who := "Commission", what := "waive requirements of paragraphs (a) and (b) for significant energy savings", refs := [⟨UsLaw.Cfr.T18.«s292.205», "a", some 0⟩, ⟨UsLaw.Cfr.T18.«s292.205», "a/2/ii", some 6⟩], quote := "may waive any of the requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s292.205», "d/1", some 12⟩, rules := [{ kind := .duty, who := "new cogeneration facility seeking PURPA section 210 sales", what := "show thermal energy output is used in productive and beneficial manner", refs := [⟨UsLaw.Cfr.T18.«s292.205», "a/2/ii", some 6⟩], quote := "thermal energy output of the cogeneration" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s292.205», "d/2", some 13⟩, rules := [{ kind := .duty, who := "new cogeneration facility seeking PURPA section 210 sales", what := "show output used fundamentally for industrial, commercial, residential, or institutional purposes", refs := [⟨UsLaw.Cfr.T18.«s292.205», "a/2/ii", some 6⟩], quote := "is used fundamentally for industrial, commercial" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s292.205», "d/3", some 14⟩, rules := [{ kind := .effect, who := "cogeneration facility output", what := "considered fundamentally used for qualifying purposes if at least 50 percent used so", amt := ">= 50 percent", refs := [⟨UsLaw.Cfr.T18.«s292.205», "d/2", some 13⟩], quote := "will be considered used fundamentally for" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s292.205», "d/4", some 15⟩, rules := [{ kind := .effect, who := "new cogeneration facility of 5 MW or smaller", what := "presumed to satisfy paragraphs (d)(1) and (d)(2)", amt := "<= 5 MW", refs := [⟨UsLaw.Cfr.T18.«s292.205», "d/1", some 12⟩, ⟨UsLaw.Cfr.T18.«s292.205», "d/2", some 13⟩], quote := "will be presumed to satisfy the" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s292.205», "d/5", some 16⟩, rules := [{ kind := .effect, who := "new cogeneration facility supplanting existing thermal host source", what := "thermal output presumed to satisfy paragraph (d)(1)", refs := [⟨UsLaw.Cfr.T18.«s292.205», "d/1", some 12⟩], quote := "will be presumed to satisfy the" }] }],
+    worded := [some 0, some 4, some 5, some 6, some 12, some 13, some 14, some 15, some 16] }
 
 noncomputable def c_s292_207 : Coverage :=
   { sec := UsLaw.Cfr.T18.«s292.207»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s292.207», "a", some 0⟩, rules := [{ kind := .permission, who := "owner, operator, or representative", what := "self-certify qualifying facility status", refs := [⟨UsLaw.Cfr.T18.«s292.203», "", none⟩, ⟨UsLaw.Cfr.T18.«s131.80», "", none⟩], quote := "may be self-certified by the owner" },
+      { loc := ⟨UsLaw.Cfr.T18.«s292.207», "a", some 0⟩, rules := [{ kind := .permission, who := "owner, operator, or representative", what := "self-certify qualifying facility status", refs := [⟨UsLaw.Cfr.T18.«s292.203», "", none⟩, ⟨UsLaw.Cfr.T18.«s131.80», "", none⟩, ⟨UsLaw.Cfr.T18.«s292.207», "e", some 9⟩], quote := "may be self-certified by the owner" },
         { kind := .permission, who := "owner, operator, or representative", what := "provide information asserting separate site factors", refs := [⟨UsLaw.Cfr.T18.«s292.204», "", none⟩], quote := "may, when completing the FERC Form" },
         { kind := .effect, who := "self-certification or self-recertification", what := "effective upon filing", quote := "are effective upon filing." },
-        { kind := .effect, who := "self-certification or self-recertification", what := "effective with no further action required", cond := ["no protests timely filed"], refs := [⟨UsLaw.Cfr.T18.«s292.207», "ii", some 2⟩], quote := "no further action by the Commission" },
-        { kind := .effect, who := "self-certification or self-recertification", what := "remains effective until revocation order", cond := ["protests timely filed"], refs := [⟨UsLaw.Cfr.T18.«s292.207», "ii", some 2⟩], quote := "will remain effective until the Commission" },
-        { kind := .duty, who := "Commission", what := "act on protest", when := "within 90 days from filing", refs := [⟨UsLaw.Cfr.T18.«s292.207», "ii", some 2⟩], quote := "Commission will act on the protest" },
-        { kind := .effect, who := "time for Commission to act", what := "extended to 60 days from complete answer", cond := ["Commission requests more information"], refs := [⟨UsLaw.Cfr.T18.«s292.207», "ii", some 2⟩], quote := "will be extended to 60 days" },
-        { kind := .power, who := "Commission", what := "toll 90-day period for one 60-day period", refs := [⟨UsLaw.Cfr.T18.«s292.207», "ii", some 2⟩], quote := "Commission also may toll the 90-day" },
-        { kind := .power, who := "Secretary or Secretary's designee", what := "toll 90-day period", refs := [⟨UsLaw.Cfr.T18.«s292.207», "ii", some 2⟩], quote := "delegated to the Secretary or the" },
+        { kind := .effect, who := "self-certification or self-recertification", what := "effective with no further action required", cond := ["no protests timely filed"], refs := [⟨UsLaw.Cfr.T18.«s292.207», "b", some 4⟩], quote := "no further action by the Commission" },
+        { kind := .effect, who := "self-certification or self-recertification", what := "remains effective until revocation order", cond := ["protests timely filed"], refs := [⟨UsLaw.Cfr.T18.«s292.207», "b", some 4⟩], quote := "will remain effective until the Commission" },
+        { kind := .duty, who := "Commission", what := "act on protest", when := "within 90 days from filing", refs := [⟨UsLaw.Cfr.T18.«s292.207», "b", some 4⟩], quote := "Commission will act on the protest" },
+        { kind := .effect, who := "time for Commission to act", what := "extended to 60 days from complete answer", cond := ["Commission requests more information"], refs := [⟨UsLaw.Cfr.T18.«s292.207», "b", some 4⟩], quote := "will be extended to 60 days" },
+        { kind := .power, who := "Commission", what := "toll 90-day period for one 60-day period", refs := [⟨UsLaw.Cfr.T18.«s292.207», "b", some 4⟩], quote := "Commission also may toll the 90-day" },
+        { kind := .power, who := "Secretary or Secretary's designee", what := "toll 90-day period", refs := [⟨UsLaw.Cfr.T18.«s292.207», "b", some 4⟩], quote := "delegated to the Secretary or the" },
         { kind := .effect, who := "protest", what := "deemed denied and certification remains effective", cond := ["absent action before tolling period expires"], quote := "protest will be deemed denied" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s292.207», "b", some 1⟩, rules := [{ kind := .permission, who := "owner, operator, or representative", what := "file application for Commission certification", refs := [⟨UsLaw.Cfr.T18.«s292.207», "ii", some 2⟩, ⟨UsLaw.Cfr.T18.«s292.207», "a", some 0⟩], quote := "may file with the Commission an" },
-        { kind := .duty, who := "applicant", what := "accompany application with fee and comply with protest rules", refs := [⟨UsLaw.Cfr.T18.«s292.207», "ii", some 2⟩], quote := "application must be accompanied by the" },
+      { loc := ⟨UsLaw.Cfr.T18.«s292.207», "b", some 4⟩, rules := [{ kind := .permission, who := "owner, operator, or representative", what := "file application for Commission certification", refs := [⟨UsLaw.Cfr.T18.«s292.207», "b", some 4⟩, ⟨UsLaw.Cfr.T18.«s292.207», "a", some 0⟩], quote := "may file with the Commission an" },
+        { kind := .duty, who := "applicant", what := "accompany application with fee and comply with protest rules", refs := [⟨UsLaw.Cfr.T18.«s292.207», "b", some 4⟩], quote := "application must be accompanied by the" },
         { kind := .duty, who := "applicant", what := "include properly completed FERC Form No. 556", refs := [⟨UsLaw.Cfr.T18.«s131.80», "", none⟩], quote := "application must include a properly completed" },
         { kind := .permission, who := "owner, operator, or representative", what := "provide separate site factor information", refs := [⟨UsLaw.Cfr.T18.«s292.204», "", none⟩], quote := "may, when completing the FERC Form" },
         { kind := .duty, who := "Commission", what := "inform applicant, issue order, or toll", when := "within 90 days of latest filing", quote := "Commission will either: Inform the applicant" },
         { kind := .duty, who := "Commission", what := "identify specific requirements not met", when := "issuing order denying certification", quote := "Any order denying certification shall identify" },
-        { kind := .effect, who := "application", what := "deemed granted", cond := ["Commission does not act within 90 days"], quote := "application shall be deemed to have" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s292.207», "ii", some 2⟩, rules := [{ kind := .definition, who := "date an application is filed", what := "date Secretary received all information and fee", scope := "b", refs := [⟨UsLaw.Cfr.T18.«s292.207», "b", some 1⟩], quote := "date an application is filed is" },
-        { kind := .permission, who := "any person opposing substantive changes", what := "file protest with Commission", when := "on or after December 31, 2020", refs := [⟨UsLaw.Cfr.T18.«s385.102», "d", some 8⟩, ⟨UsLaw.Cfr.T18.«s292.207», "a", some 0⟩, ⟨UsLaw.Cfr.T18.«s292.207», "b", some 1⟩], quote := "may file a protest with the" },
+        { kind := .effect, who := "application", what := "deemed granted", cond := ["Commission does not act within 90 days"], quote := "application shall be deemed to have" },
+        { kind := .definition, who := "date an application is filed", what := "date Secretary received all information and fee", scope := "b", refs := [⟨UsLaw.Cfr.T18.«s292.207», "b", some 4⟩], quote := "date an application is filed is" },
+        { kind := .permission, who := "any person opposing substantive changes", what := "file protest with Commission", when := "on or after December 31, 2020", refs := [⟨UsLaw.Cfr.T18.«s385.102», "d", some 8⟩, ⟨UsLaw.Cfr.T18.«s292.207», "a", some 0⟩, ⟨UsLaw.Cfr.T18.«s292.207», "b", some 4⟩], quote := "may file a protest with the" },
         { kind := .duty, who := "protestor or intervenor", what := "file under rules within 30 days of filing", when := "within 30 days of filing", refs := [⟨UsLaw.Cfr.T18.«s385.211», "", none⟩, ⟨UsLaw.Cfr.T18.«s385.214», "", none⟩], quote := "Any protest to and any intervention" },
         { kind := .duty, who := "protestor", what := "concurrently serve copy of filing", refs := [⟨UsLaw.Cfr.T18.«s385.211», "", none⟩], quote := "protestor must concurrently serve a copy" },
         { kind := .duty, who := "protestor", what := "adequately support protest with documentation", quote := "protest must be adequately supported, and" },
-        { kind := .permission, who := "any person", what := "file protests under stated conditions", refs := [⟨UsLaw.Cfr.T18.«s292.207», "b", some 1⟩], quote := "Protests may be filed to any" },
-        { kind := .duty, who := "later protestor", what := "demonstrate changed circumstances questioning certification validity", refs := [⟨UsLaw.Cfr.T18.«s292.207», "a", some 0⟩, ⟨UsLaw.Cfr.T18.«s292.207», "b", some 1⟩], quote := "must demonstrate changed circumstances that call" },
+        { kind := .permission, who := "any person", what := "file protests under stated conditions", refs := [⟨UsLaw.Cfr.T18.«s292.207», "b", some 4⟩], quote := "Protests may be filed to any" },
+        { kind := .duty, who := "later protestor", what := "demonstrate changed circumstances questioning certification validity", refs := [⟨UsLaw.Cfr.T18.«s292.207», "a", some 0⟩, ⟨UsLaw.Cfr.T18.«s292.207», "b", some 4⟩], quote := "must demonstrate changed circumstances that call" },
         { kind := .duty, who := "respondent", what := "file response to protest", when := "on or before 30 days from filing", refs := [⟨UsLaw.Cfr.T18.«s385.213», "a/2", some 2⟩], quote := "Any response to a protest must" },
-        { kind := .duty, who := "applicant", what := "concurrently serve copy on utilities and State authorities", quote := "must concurrently serve a copy of" },
-        { kind := .duty, who := "Commission", what := "publish Federal Register notice for covered filings", quote := "Commission will publish a notice in" },
-        { kind := .exemption, who := "electric utility", what := "purchase power from facility of 500 kW+", when := "until 90 days after required notice", amt := "500 kW", refs := [⟨UsLaw.Cfr.T18.«s292.207», "ii", some 2⟩], quote := "not required to purchase electric energy" },
+        { kind := .duty, who := "applicant", what := "concurrently serve copy on utilities and State authorities", refs := [⟨UsLaw.Cfr.T18.«s292.205», "d", some 11⟩], quote := "must concurrently serve a copy of" },
+        { kind := .duty, who := "Commission", what := "publish Federal Register notice for covered filings", refs := [⟨UsLaw.Cfr.T18.«s292.205», "d", some 11⟩], quote := "Commission will publish a notice in" },
+        { kind := .exemption, who := "electric utility", what := "purchase power from facility of 500 kW+", when := "until 90 days after required notice", amt := "500 kW", refs := [⟨UsLaw.Cfr.T18.«s292.207», "b", some 4⟩], quote := "not required to purchase electric energy" },
         { kind := .effect, who := "certification notice or order", what := "no longer relied upon", cond := ["facility fails to conform with representations"], quote := "may no longer be relied upon." },
-        { kind := .permission, who := "cogenerator or small power producer", what := "file self-recertification or Commission recertification application", refs := [⟨UsLaw.Cfr.T18.«s292.207», "a", some 0⟩, ⟨UsLaw.Cfr.T18.«s292.207», "b", some 1⟩], quote := "may file either a notice of" },
-        { kind := .power, who := "Commission", what := "revoke qualifying status of facility certified under (b)", refs := [⟨UsLaw.Cfr.T18.«s292.207», "b", some 1⟩], quote := "Commission may, on its own motion" },
+        { kind := .permission, who := "cogenerator or small power producer", what := "file self-recertification or Commission recertification application", refs := [⟨UsLaw.Cfr.T18.«s292.207», "a", some 0⟩, ⟨UsLaw.Cfr.T18.«s292.207», "b", some 4⟩], quote := "may file either a notice of" },
+        { kind := .power, who := "Commission", what := "revoke qualifying status of facility certified under (b)", refs := [⟨UsLaw.Cfr.T18.«s292.207», "b", some 4⟩], quote := "Commission may, on its own motion" },
         { kind := .power, who := "Commission", what := "revoke qualifying status of self-certified facility", quote := "Commission may, on its own motion" },
-        { kind := .permission, who := "small power producer or cogenerator", what := "apply for determination regarding alteration or modification", refs := [⟨UsLaw.Cfr.T18.«s292.207», "b", some 1⟩], quote := "may apply to the Commission for" }] }],
-    worded := [some 0, some 1, some 2] }
+        { kind := .permission, who := "small power producer or cogenerator", what := "apply for determination regarding alteration or modification", refs := [⟨UsLaw.Cfr.T18.«s292.207», "b", some 4⟩], quote := "may apply to the Commission for" }] }],
+    worded := [some 0, some 4] }
 
 noncomputable def c_s292_208 : Coverage :=
   { sec := UsLaw.Cfr.T18.«s292.208»,
@@ -403,28 +1252,28 @@ noncomputable def c_s292_210 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T18.«s292.210», "a", some 0⟩, rules := [{ kind := .permission, who := "covered applicant", what := "file petition for exception", when := "filed between 1986-10-16 and 1988-04-16", refs := [⟨UsLaw.Cfr.T18.«s292.203», "c", some 7⟩, ⟨UsLaw.Cfr.T18.«s292.208», "b/3", some 9⟩, ⟨UsLaw.Cfr.T18.«s292.203», "c/2", some 11⟩, ⟨UsLaw.Cfr.T18.«s292.202», "r", some 39⟩], quote := "may file a petition for exception" },
         { kind := .duty, who := "petitioner", what := "show pre-1986 commitment of substantial monetary resources", refs := [⟨UsLaw.Cfr.T18.«s292.202», "r", some 39⟩], quote := "petition must show that prior to" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s292.210», "b", some 1⟩, rules := [{ kind := .effect, who := "commitment of substantial monetary resources", what := "presumed", cond := ["held permit and completed consultations pre-1986"], refs := [⟨UsLaw.Cfr.T18.«s4.38», "", none⟩, ⟨UsLaw.Cfr.T18.«s292.210», "d/7/ii", some 16⟩], quote := "commitment of substantial monetary resources will" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s292.210», "c", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "file petition or submit extension request", exc := ["c/ii"], when := "with application", refs := [⟨UsLaw.Cfr.T18.«s292.210», "c/i", some 3⟩, ⟨UsLaw.Cfr.T18.«s292.210», "c/ii", some 4⟩, ⟨UsLaw.Cfr.T18.«s4.32», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s292.210», "c/i", some 3⟩, rules := [{ kind := .procedure, who := "applicant", what := "file petition with application", scope := "c", refs := [⟨UsLaw.Cfr.T18.«s292.210», "c", some 2⟩], quote := "File the petition with the application" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s292.210», "c/ii", some 4⟩, rules := [{ kind := .procedure, who := "applicant", what := "submit request for extension of time", when := "not to exceed 90 days or 1988-04-16", scope := "c", refs := [⟨UsLaw.Cfr.T18.«s292.210», "c", some 2⟩], quote := "Submit with the application for license" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s292.210», "d", some 5⟩, rules := [{ kind := .duty, who := "petitioner", what := "include certificate, documentation, costs, schedule, and support", refs := [⟨UsLaw.Cfr.T18.«s385.2010», "h", some 31⟩, ⟨UsLaw.Cfr.T18.«s4.38», "", none⟩, ⟨UsLaw.Cfr.T18.«s292.210», "d/1", some 6⟩, ⟨UsLaw.Cfr.T18.«s292.210», "d/2", some 7⟩, ⟨UsLaw.Cfr.T18.«s292.210», "d/3", some 8⟩, ⟨UsLaw.Cfr.T18.«s292.210», "d/4", some 9⟩, ⟨UsLaw.Cfr.T18.«s292.210», "d/5", some 12⟩], quote := "petition filed under this section must" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s292.210», "d/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s292.210», "d/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s292.210», "d/3", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s292.210», "d/4", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s292.210», "d/4/i", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s292.210», "d/4/ii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s292.210», "d/5", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s292.210», "d/6", some 13⟩, rules := [{ kind := .duty, who := "applicant", what := "include value of self-performed services in cost schedules", refs := [⟨UsLaw.Cfr.T18.«s292.210», "d/3", some 8⟩, ⟨UsLaw.Cfr.T18.«s292.210», "d/4", some 9⟩], quote := "applicant must include in its total" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s292.210», "d/7/i", some 15⟩, rules := [{ kind := .permission, who := "qualifying applicant", what := "submit permit number instead of cost items", refs := [⟨UsLaw.Cfr.T18.«s4.38», "", none⟩, ⟨UsLaw.Cfr.T18.«s292.210», "d/3", some 8⟩, ⟨UsLaw.Cfr.T18.«s292.210», "d/4", some 9⟩, ⟨UsLaw.Cfr.T18.«s292.210», "d/5", some 12⟩], quote := "applicant may, instead of submitting the" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s292.210», "d/7/ii", some 16⟩, rules := [{ kind := .duty, who := "applicant", what := "supply cost information", cond := ["interested person objects to presumption"], refs := [⟨UsLaw.Cfr.T18.«s385.211», "", none⟩, ⟨UsLaw.Cfr.T18.«s292.210», "b", some 1⟩, ⟨UsLaw.Cfr.T18.«s292.210», "d/3", some 8⟩, ⟨UsLaw.Cfr.T18.«s292.210», "d/4", some 9⟩, ⟨UsLaw.Cfr.T18.«s292.210», "d/5", some 12⟩], quote := "applicant must supply the information listed" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s292.210», "d/8", some 17⟩, rules := [{ kind := .duty, who := "applicant", what := "include statement of deficiency correction costs", cond := ["application is deficient"], quote := "applicant must include with the information" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s292.210», "e/1", some 19⟩, rules := [{ kind := .duty, who := "Commission", what := "issue and publish notice of petition", quote := "Commission will issue a notice of" },
+      { loc := ⟨UsLaw.Cfr.T18.«s292.210», "b", some 1⟩, rules := [{ kind := .effect, who := "commitment of substantial monetary resources", what := "presumed", cond := ["held permit and completed consultations pre-1986"], refs := [⟨UsLaw.Cfr.T18.«s4.38», "", none⟩, ⟨UsLaw.Cfr.T18.«s292.210», "d/7/ii", some 18⟩], quote := "commitment of substantial monetary resources will" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s292.210», "c", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "file petition or submit extension request", exc := ["c/ii"], when := "with application", refs := [⟨UsLaw.Cfr.T18.«s292.210», "c/1/i", some 4⟩, ⟨UsLaw.Cfr.T18.«s292.210», "c/1/ii", some 5⟩, ⟨UsLaw.Cfr.T18.«s4.32», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s292.210», "c/1/i", some 4⟩, rules := [{ kind := .procedure, who := "applicant", what := "file petition with application", scope := "c", refs := [⟨UsLaw.Cfr.T18.«s292.210», "c", some 2⟩], quote := "File the petition with the application" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s292.210», "c/1/ii", some 5⟩, rules := [{ kind := .procedure, who := "applicant", what := "submit request for extension of time", when := "not to exceed 90 days or 1988-04-16", scope := "c", refs := [⟨UsLaw.Cfr.T18.«s292.210», "c", some 2⟩], quote := "Submit with the application for license" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s292.210», "d", some 7⟩, rules := [{ kind := .duty, who := "petitioner", what := "include certificate, documentation, costs, schedule, and support", refs := [⟨UsLaw.Cfr.T18.«s385.2010», "h", some 31⟩, ⟨UsLaw.Cfr.T18.«s4.38», "", none⟩, ⟨UsLaw.Cfr.T18.«s292.210», "d/1", some 8⟩, ⟨UsLaw.Cfr.T18.«s292.210», "d/2", some 9⟩, ⟨UsLaw.Cfr.T18.«s292.210», "d/3", some 10⟩, ⟨UsLaw.Cfr.T18.«s292.210», "d/4", some 11⟩, ⟨UsLaw.Cfr.T18.«s292.210», "d/5", some 14⟩], quote := "petition filed under this section must" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s292.210», "d/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s292.210», "d/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s292.210», "d/3", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s292.210», "d/4", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s292.210», "d/4/i", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s292.210», "d/4/ii", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s292.210», "d/5", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s292.210», "d/6", some 15⟩, rules := [{ kind := .duty, who := "applicant", what := "include value of self-performed services in cost schedules", refs := [⟨UsLaw.Cfr.T18.«s292.210», "d/3", some 10⟩, ⟨UsLaw.Cfr.T18.«s292.210», "d/4", some 11⟩], quote := "applicant must include in its total" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s292.210», "d/7/i", some 17⟩, rules := [{ kind := .permission, who := "qualifying applicant", what := "submit permit number instead of cost items", refs := [⟨UsLaw.Cfr.T18.«s4.38», "", none⟩, ⟨UsLaw.Cfr.T18.«s292.210», "d/3", some 10⟩, ⟨UsLaw.Cfr.T18.«s292.210», "d/4", some 11⟩, ⟨UsLaw.Cfr.T18.«s292.210», "d/5", some 14⟩], quote := "applicant may, instead of submitting the" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s292.210», "d/7/ii", some 18⟩, rules := [{ kind := .duty, who := "applicant", what := "supply cost information", cond := ["interested person objects to presumption"], refs := [⟨UsLaw.Cfr.T18.«s385.211», "", none⟩, ⟨UsLaw.Cfr.T18.«s292.210», "b", some 1⟩, ⟨UsLaw.Cfr.T18.«s292.210», "d/3", some 10⟩, ⟨UsLaw.Cfr.T18.«s292.210», "d/4", some 11⟩, ⟨UsLaw.Cfr.T18.«s292.210», "d/5", some 14⟩], quote := "applicant must supply the information listed" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s292.210», "d/8", some 19⟩, rules := [{ kind := .duty, who := "applicant", what := "include statement of deficiency correction costs", cond := ["application is deficient"], refs := [⟨UsLaw.Cfr.T18.«s4.32», "e", some 48⟩], quote := "applicant must include with the information" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s292.210», "e/1", some 21⟩, rules := [{ kind := .duty, who := "Commission", what := "issue and publish notice of petition", quote := "Commission will issue a notice of" },
         { kind := .effect, who := "petition", what := "available to inspect or download on FERC website", quote := "petition will be available to inspect" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s292.210», "e/2", some 20⟩, rules := [{ kind := .duty, who := "Commission", what := "provide public 45 days to comment", amt := "45 days", quote := "Commission will provide the public 45" },
+      { loc := ⟨UsLaw.Cfr.T18.«s292.210», "e/2", some 22⟩, rules := [{ kind := .duty, who := "Commission", what := "provide public 45 days to comment", amt := "45 days", quote := "Commission will provide the public 45" },
         { kind := .right, who := "applicant", what := "respond to comments within 15 days", when := "within 15 days after comment period", amt := "15 days", quote := "applicant for license or exemption has" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s292.210», "e/3", some 21⟩, rules := [{ kind := .power, who := "Director of the Office of Energy Projects", what := "determine whether applicant made required showing", quote := "Director of the Office of Energy" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17, some 19, some 20, some 21] }
+      { loc := ⟨UsLaw.Cfr.T18.«s292.210», "e/3", some 23⟩, rules := [{ kind := .power, who := "Director of the Office of Energy Projects", what := "determine whether applicant made required showing", quote := "Director of the Office of Energy" }] }],
+    worded := [some 0, some 1, some 2, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 17, some 18, some 19, some 21, some 22, some 23] }
 
 noncomputable def c_s292_211 : Coverage :=
   { sec := UsLaw.Cfr.T18.«s292.211»,
@@ -634,7 +1483,7 @@ noncomputable def c_s292_309 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T18.«s292.309», "d/1", some 19⟩, rules := [{ kind := .effect, who := "qualifying cogeneration facility", what := "rebuttably presumed not to have nondiscriminatory market access", amt := "at or below 20 MW", refs := [⟨UsLaw.Cfr.T18.«s292.309», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T18.«s292.309», "a/2/i", some 5⟩, ⟨UsLaw.Cfr.T18.«s292.309», "a/3", some 7⟩], quote := "there is a rebuttable presumption that a qualifying cogeneration" }] },
       { loc := ⟨UsLaw.Cfr.T18.«s292.309», "d/2", some 20⟩, rules := [{ kind := .effect, who := "qualifying small power production facility", what := "rebuttably presumed not to have nondiscriminatory market access", amt := "at or below 5 MW", refs := [⟨UsLaw.Cfr.T18.«s292.309», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T18.«s292.309», "a/2/i", some 5⟩, ⟨UsLaw.Cfr.T18.«s292.309», "a/3", some 7⟩], quote := "there is a rebuttable presumption that a qualifying small power" }] },
       { loc := ⟨UsLaw.Cfr.T18.«s292.309», "d/3", some 21⟩, rules := [{ kind := .effect, who := "any party", what := "rights or remedies under pre-Feb 17, 2021 contracts unaffected", when := "on or before February 16, 2021", amt := "5 MW to 20 MW", refs := [⟨UsLaw.Cfr.T18.«s292.309», "d/1", some 19⟩, ⟨UsLaw.Cfr.T18.«s292.309», "d/2", some 20⟩], quote := "Nothing in paragraphs (d)(1) through (3) affects" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s292.309», "d/4", some 22⟩, rules := [{ kind := .power, who := "Commission", what := "implement (d)(1)-(2) without being bound by § 292.204(a)(2) standards", refs := [⟨UsLaw.Cfr.T18.«s292.309», "d/1", some 19⟩, ⟨UsLaw.Cfr.T18.«s292.309», "d/2", some 20⟩], quote := "will not be bound by the standards set forth" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s292.309», "d/4", some 22⟩, rules := [{ kind := .power, who := "Commission", what := "implement (d)(1)-(2) without being bound by § 292.204(a)(2) standards", refs := [⟨UsLaw.Cfr.T18.«s292.309», "d/1", some 19⟩, ⟨UsLaw.Cfr.T18.«s292.309», "d/2", some 20⟩, ⟨UsLaw.Cfr.T18.«s292.204», "a/2", some 2⟩], quote := "will not be bound by the standards set forth" }] },
       { loc := ⟨UsLaw.Cfr.T18.«s292.309», "e", some 23⟩, rules := [{ kind := .effect, who := "Commission", what := "MISO, PJM, ISO-NE, NYISO qualify as (a)(1) markets with presumptions", refs := [⟨UsLaw.Cfr.T18.«s292.309», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T18.«s292.309», "a/1/ii", some 3⟩], quote := "qualify as markets described in paragraphs" }] },
       { loc := ⟨UsLaw.Cfr.T18.«s292.309», "e/1", some 24⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T18.«s292.309», "e/1/i", some 25⟩, rules := [{ kind := .permission, who := "qualifying facility", what := "seek to rebut presumption by operational characteristics preventing market participation", amt := "above 20 MW", refs := [⟨UsLaw.Cfr.T18.«s292.309», "e", some 23⟩], quote := "has certain operational characteristics that effectively prevent" }] },
@@ -659,9 +1508,9 @@ noncomputable def c_s292_309 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T18.«s292.309», "f/2/vi", some 44⟩, rules := [{ kind := .permission, who := "small power producer qualifying facility", what := "show lack of ERCOT access via transmission constraints or congestion", amt := "5 MW to 20 MW", refs := [⟨UsLaw.Cfr.T18.«s292.309», "f", some 34⟩], quote := "lacks access to markets due to transmission constraints" }] },
       { loc := ⟨UsLaw.Cfr.T18.«s292.309», "g", some 45⟩, rules := [{ kind := .effect, who := "CAISO and SPP", what := "satisfy criteria of § 292.309(a)(2)(i)", refs := [⟨UsLaw.Cfr.T18.«s292.309», "a/2/i", some 5⟩], quote := "satisfy the criteria of § 292.309(a)(2)(i)" }] },
       { loc := ⟨UsLaw.Cfr.T18.«s292.309», "h", some 46⟩, rules := [{ kind := .prohibition, who := "electric utility", what := "not enter new purchase or sale contract with non-qualifying facility", exc := ["facility meets § 292.205 criteria"], refs := [⟨UsLaw.Cfr.T18.«s292.205», "", none⟩], quote := "No electric utility shall be required" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s292.309», "h/i", some 47⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s292.309», "h/i/1", some 48⟩, rules := [{ kind := .definition, who := "existing qualifying cogeneration facility", what := "facility qualifying on or before August 8, 2005", when := "on or before August 8, 2005", refs := [⟨UsLaw.Cfr.T18.«s292.309», "h", some 46⟩], quote := "Was a qualifying cogeneration facility on or before" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s292.309», "h/i/2", some 49⟩, rules := [{ kind := .definition, who := "existing qualifying cogeneration facility", what := "facility filing self-certification or certification before February 2, 2006", when := "prior to February 2, 2006", refs := [⟨UsLaw.Cfr.T18.«s292.309», "h", some 46⟩, ⟨UsLaw.Cfr.T18.«s292.207», "", none⟩], quote := "Had filed with the Commission a notice" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s292.309», "i", some 47⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s292.309», "i/1", some 48⟩, rules := [{ kind := .definition, who := "existing qualifying cogeneration facility", what := "facility qualifying on or before August 8, 2005", when := "on or before August 8, 2005", refs := [⟨UsLaw.Cfr.T18.«s292.309», "h", some 46⟩], quote := "Was a qualifying cogeneration facility on or before" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s292.309», "i/2", some 49⟩, rules := [{ kind := .definition, who := "existing qualifying cogeneration facility", what := "facility filing self-certification or certification before February 2, 2006", when := "prior to February 2, 2006", refs := [⟨UsLaw.Cfr.T18.«s292.309», "h", some 46⟩, ⟨UsLaw.Cfr.T18.«s292.207», "", none⟩], quote := "Had filed with the Commission a notice" }] },
       { loc := ⟨UsLaw.Cfr.T18.«s292.309», "j", some 50⟩, rules := [{ kind := .definition, who := "new qualifying cogeneration facility", what := "facility satisfying criteria under § 292.205", refs := [⟨UsLaw.Cfr.T18.«s292.309», "h", some 46⟩, ⟨UsLaw.Cfr.T18.«s292.205», "", none⟩], quote := "is a facility that satisfies the criteria" }] }],
     worded := [some 0, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50] }
 
@@ -816,70 +1665,70 @@ noncomputable def c_s300_1 : Coverage :=
 noncomputable def c_s300_10 : Coverage :=
   { sec := UsLaw.Cfr.T18.«s300.10»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s300.10», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "include specified contents in rate confirmation application", refs := [⟨UsLaw.Cfr.T18.«s300.10», "a/i/A", some 2⟩, ⟨UsLaw.Cfr.T18.«s300.10», "a/i/B", some 3⟩, ⟨UsLaw.Cfr.T18.«s300.10», "a/i/C", some 4⟩, ⟨UsLaw.Cfr.T18.«s300.10», "a/i/D", some 5⟩, ⟨UsLaw.Cfr.T18.«s300.10», "a/i/E", some 6⟩, ⟨UsLaw.Cfr.T18.«s300.10», "a/i/F", some 7⟩, ⟨UsLaw.Cfr.T18.«s300.10», "a/i/G", some 8⟩, ⟨UsLaw.Cfr.T18.«s300.10», "a/i/H", some 9⟩, ⟨UsLaw.Cfr.T18.«s300.10», "a/i/I", some 10⟩], quote := "Any application under this subpart for" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s300.10», "a/i/A", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s300.10», "a/i/B", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s300.10», "a/i/C", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s300.10», "a/i/D", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s300.10», "a/i/E", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s300.10», "a/i/F", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s300.10», "a/i/G", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s300.10», "a/i/H", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s300.10», "a/i/I", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s300.10», "a/ii", some 11⟩, rules := [{ kind := .duty, who := "applicant", what := "provide form of notice on electronic media", quote := "form of notice shall be on" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s300.10», "a/iii", some 12⟩, rules := [{ kind := .effect, who := "/us/cfr/t18/s300.10/a/i/B", what := "ceases to have effect on December 5, 2026", exc := ["extended by Commission"], when := "December 5, 2026", refs := [⟨UsLaw.Cfr.T18.«s300.10», "a/i/B", some 3⟩, ⟨UsLaw.Cfr.T18.«s300.10», "a/ii", some 11⟩], quote := "shall cease to have effect on" },
-        { kind := .power, who := "Commission", what := "extend cessation deadline up to 5 years", amt := "<= 5 years", refs := [⟨UsLaw.Cfr.T18.«s300.10», "a/i/B", some 3⟩, ⟨UsLaw.Cfr.T18.«s300.10», "a/ii", some 11⟩], quote := "Commission determines that the cessation deadline" },
+      { loc := ⟨UsLaw.Cfr.T18.«s300.10», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "include specified contents in rate confirmation application", refs := [⟨UsLaw.Cfr.T18.«s300.10», "a/1/i/A", some 3⟩, ⟨UsLaw.Cfr.T18.«s300.10», "a/1/i/B", some 4⟩, ⟨UsLaw.Cfr.T18.«s300.10», "a/1/i/C", some 5⟩, ⟨UsLaw.Cfr.T18.«s300.10», "a/1/i/D", some 6⟩, ⟨UsLaw.Cfr.T18.«s300.10», "a/1/i/E", some 7⟩, ⟨UsLaw.Cfr.T18.«s300.10», "a/1/i/F", some 8⟩, ⟨UsLaw.Cfr.T18.«s300.10», "a/1/i/G", some 9⟩, ⟨UsLaw.Cfr.T18.«s300.10», "a/1/i/H", some 10⟩, ⟨UsLaw.Cfr.T18.«s300.10», "a/1/i/I", some 11⟩], quote := "Any application under this subpart for" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s300.10», "a/1/i/A", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s300.10», "a/1/i/B", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s300.10», "a/1/i/C", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s300.10», "a/1/i/D", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s300.10», "a/1/i/E", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s300.10», "a/1/i/F", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s300.10», "a/1/i/G", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s300.10», "a/1/i/H", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s300.10», "a/1/i/I", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s300.10», "a/1/ii", some 12⟩, rules := [{ kind := .duty, who := "applicant", what := "provide form of notice on electronic media", quote := "form of notice shall be on" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s300.10», "a/1/iii", some 13⟩, rules := [{ kind := .effect, who := "/us/cfr/t18/s300.10/a/1/i/B", what := "ceases to have effect on December 5, 2026", exc := ["extended by Commission"], when := "December 5, 2026", refs := [⟨UsLaw.Cfr.T18.«s300.10», "a/1/i/B", some 4⟩, ⟨UsLaw.Cfr.T18.«s300.10», "a/1/ii", some 12⟩], quote := "shall cease to have effect on" },
+        { kind := .power, who := "Commission", what := "extend cessation deadline up to 5 years", amt := "<= 5 years", refs := [⟨UsLaw.Cfr.T18.«s300.10», "a/1/i/B", some 4⟩, ⟨UsLaw.Cfr.T18.«s300.10», "a/1/ii", some 12⟩], quote := "Commission determines that the cessation deadline" },
         { kind := .duty, who := "Commission", what := "publish Federal Register document announcing cessation determination", quote := "Commission will publish a document in" },
-        { kind := .procedure, who := "applicant", what := "incorporate previously submitted information by reference", refs := [⟨UsLaw.Cfr.T18.«s300.10», "a/iii", some 12⟩], quote := "may be incorporated by reference only" },
+        { kind := .procedure, who := "applicant", what := "incorporate previously submitted information by reference", refs := [⟨UsLaw.Cfr.T18.«s300.10», "a/1/iii", some 13⟩], quote := "may be incorporated by reference only" },
         { kind := .duty, who := "applicant", what := "file interim rate schedules within 5 days", when := "<= 5 days after interim approval", quote := "must be filed not later than" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s300.10», "ii", some 13⟩, rules := [{ kind := .duty, who := "Bonneville Power Administration", what := "file rate schedules requesting interim approval 60 days advance", when := "<= 60 days in advance", quote := "must be filed not later than" },
+      { loc := ⟨UsLaw.Cfr.T18.«s300.10», "a/3/ii", some 17⟩, rules := [{ kind := .duty, who := "Bonneville Power Administration", what := "file rate schedules requesting interim approval 60 days advance", when := "<= 60 days in advance", quote := "must be filed not later than" },
         { kind := .duty, who := "applicant", what := "file rate schedules without interim approval 180 days advance", when := "<= 180 days in advance", quote := "must be filed not later than" },
         { kind := .duty, who := "applicant", what := "file all material electronically under § 35.7", refs := [⟨UsLaw.Cfr.T18.«s35.7», "", none⟩], quote := "All material must be filed electronically" },
-        { kind := .duty, who := "applicant", what := "include specified period, rate description, and differences", refs := [⟨UsLaw.Cfr.T18.«s300.10», "ii/1", some 14⟩, ⟨UsLaw.Cfr.T18.«s300.10», "ii/2", some 15⟩, ⟨UsLaw.Cfr.T18.«s300.10», "ii/3", some 16⟩], quote := "letter of request for rate approval" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s300.10», "ii/1", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s300.10», "ii/2", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s300.10», "ii/3", some 16⟩, rules := [{ kind := .duty, who := "applicant", what := "include specified rate notice information for Federal Register", refs := [⟨UsLaw.Cfr.T18.«s300.10», "ii/4", some 17⟩, ⟨UsLaw.Cfr.T18.«s300.10», "ii/5", some 18⟩, ⟨UsLaw.Cfr.T18.«s300.10», "ii/6", some 19⟩, ⟨UsLaw.Cfr.T18.«s300.10», "ii/7", some 20⟩], quote := "notice of filing, suitable for publication" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s300.10», "ii/4", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s300.10», "ii/5", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s300.10», "ii/6", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s300.10», "ii/7", some 20⟩, rules := [{ kind := .duty, who := "applicant", what := "describe service classes, rates, special provisions, effective period", refs := [⟨UsLaw.Cfr.T18.«s300.1», "b/7", some 8⟩], quote := "filed rate schedule, as defined in" },
+        { kind := .duty, who := "applicant", what := "include specified period, rate description, and differences", refs := [⟨UsLaw.Cfr.T18.«s300.10», "b/1", some 21⟩, ⟨UsLaw.Cfr.T18.«s300.10», "b/2", some 22⟩, ⟨UsLaw.Cfr.T18.«s300.10», "b/3", some 23⟩], quote := "letter of request for rate approval" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s300.10», "b/1", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s300.10», "b/2", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s300.10», "b/3", some 23⟩, rules := [{ kind := .duty, who := "applicant", what := "include specified rate notice information for Federal Register", refs := [⟨UsLaw.Cfr.T18.«s300.10», "c/4", some 28⟩, ⟨UsLaw.Cfr.T18.«s300.10», "c/5", some 29⟩, ⟨UsLaw.Cfr.T18.«s300.10», "c/6", some 30⟩, ⟨UsLaw.Cfr.T18.«s300.10», "c/7", some 31⟩], quote := "notice of filing, suitable for publication" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s300.10», "c/4", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s300.10», "c/5", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s300.10», "c/6", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s300.10», "c/7", some 31⟩, rules := [{ kind := .duty, who := "applicant", what := "describe service classes, rates, special provisions, effective period", refs := [⟨UsLaw.Cfr.T18.«s300.1», "b/7", some 8⟩], quote := "filed rate schedule, as defined in" },
         { kind := .duty, who := "applicant", what := "include statement of cost and revenue data", quote := "Each filing shall include a statement" },
         { kind := .duty, who := "Administrator", what := "file entire record on which final decision based", quote := "Administrator must file the entire record" },
-        { kind := .duty, who := "Administrator", what := "file Record of Decision or rate development explanation", refs := [⟨UsLaw.Cfr.T18.«s300.10», "ii/7/i", some 21⟩, ⟨UsLaw.Cfr.T18.«s300.10», "ii/7/ii", some 22⟩, ⟨UsLaw.Cfr.T18.«s300.10», "ii/7/iii", some 23⟩, ⟨UsLaw.Cfr.T18.«s300.10», "ii/7/iv", some 24⟩], quote := "Administrator must file a Record of" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s300.10», "ii/7/i", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s300.10», "ii/7/ii", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s300.10», "ii/7/iii", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s300.10», "ii/7/iv", some 24⟩, rules := [{ kind := .duty, who := "Administrator", what := "file statement certifying rate is lowest sound rate", quote := "Administrator must file a statement certifying" },
+        { kind := .duty, who := "Administrator", what := "file Record of Decision or rate development explanation", refs := [⟨UsLaw.Cfr.T18.«s300.10», "f/2/i", some 41⟩, ⟨UsLaw.Cfr.T18.«s300.10», "f/2/ii", some 42⟩, ⟨UsLaw.Cfr.T18.«s300.10», "f/2/iii", some 43⟩, ⟨UsLaw.Cfr.T18.«s300.10», "f/2/iv", some 44⟩], quote := "Administrator must file a Record of" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s300.10», "f/2/i", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s300.10», "f/2/ii", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s300.10», "f/2/iii", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s300.10», "f/2/iv", some 44⟩, rules := [{ kind := .duty, who := "Administrator", what := "file statement certifying rate is lowest sound rate", quote := "Administrator must file a statement certifying" },
         { kind := .duty, who := "Administrator", what := "file any other information relevant to ratemaking", quote := "Administrator must file with the Commission" },
         { kind := .duty, who := "Administrator", what := "file information requested by Office of Energy Market Regulation", quote := "Administrator must file any other information" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
+    worded := [some 0, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 17, some 21, some 22, some 23, some 28, some 29, some 30, some 31, some 41, some 42, some 43, some 44] }
 
 noncomputable def c_s300_11 : Coverage :=
   { sec := UsLaw.Cfr.T18.«s300.11»,
     items := [
       { loc := ⟨UsLaw.Cfr.T18.«s300.11», "a", some 0⟩, rules := [{ kind := .duty, who := "Administrator", what := "submit technical support data and data analysis with application", refs := [⟨UsLaw.Cfr.T18.«s300.10», "", none⟩, ⟨UsLaw.Cfr.T18.«s300.11», "b", some 1⟩, ⟨UsLaw.Cfr.T18.«s300.12», "", none⟩], quote := "Administrator must submit, in conjunction with" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s300.11», "b", some 1⟩, rules := [{ kind := .duty, who := "Administrator", what := "include historic and test period sales and revenues data", refs := [⟨UsLaw.Cfr.T18.«s300.11», "b/i", some 2⟩, ⟨UsLaw.Cfr.T18.«s300.11», "b/ii", some 3⟩, ⟨UsLaw.Cfr.T18.«s300.11», "b/iii", some 4⟩, ⟨UsLaw.Cfr.T18.«s300.1», "b/3", some 4⟩], quote := "Statement A must include" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s300.11», "b/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s300.11», "b/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s300.11», "b/iii", some 4⟩, rules := [{ kind := .duty, who := "Administrator", what := "include list of capacity and energy resources", refs := [⟨UsLaw.Cfr.T18.«s300.11», "b", some 1⟩], quote := "Statement B must contain a list" },
+      { loc := ⟨UsLaw.Cfr.T18.«s300.11», "b", some 1⟩, rules := [{ kind := .duty, who := "Administrator", what := "include historic and test period sales and revenues data", refs := [⟨UsLaw.Cfr.T18.«s300.11», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T18.«s300.11», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T18.«s300.11», "b/1/iii", some 5⟩, ⟨UsLaw.Cfr.T18.«s300.1», "b/3", some 4⟩], quote := "Statement A must include" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s300.11», "b/1/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s300.11», "b/1/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s300.11», "b/1/iii", some 5⟩, rules := [{ kind := .duty, who := "Administrator", what := "include list of capacity and energy resources", refs := [⟨UsLaw.Cfr.T18.«s300.11», "b", some 1⟩], quote := "Statement B must contain a list" },
         { kind := .duty, who := "Administrator", what := "account for all capitalized investments repaid from revenues", quote := "Statement C must account for all" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s300.11», "ii", some 5⟩, rules := [{ kind := .duty, who := "Administrator", what := "list initial investments, deferred expenses, and replacements", refs := [⟨UsLaw.Cfr.T18.«s300.11», "ii/A", some 6⟩, ⟨UsLaw.Cfr.T18.«s300.11», "ii/B", some 7⟩, ⟨UsLaw.Cfr.T18.«s300.11», "ii/C", some 8⟩], quote := "statement shall include a listing, by" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s300.11», "ii/A", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s300.11», "ii/B", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s300.11», "ii/C", some 8⟩, rules := [{ kind := .duty, who := "Administrator", what := "specify investment category, date, and completion year", quote := "statement shall specify: (A) Whether the" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s300.11», "ii/D", some 9⟩, rules := [{ kind := .duty, who := "Administrator", what := "state revenue bond financing, interest rate, and terms", quote := "Whether the investment was financed through" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s300.11», "ii/E", some 10⟩, rules := [{ kind := .duty, who := "Administrator", what := "state authority or procedure used for interest rate", quote := "authority or administrative procedure used for" },
+      { loc := ⟨UsLaw.Cfr.T18.«s300.11», "b/3/ii", some 9⟩, rules := [{ kind := .duty, who := "Administrator", what := "list initial investments, deferred expenses, and replacements", refs := [⟨UsLaw.Cfr.T18.«s300.11», "b/3/ii/A", some 10⟩, ⟨UsLaw.Cfr.T18.«s300.11», "b/3/ii/B", some 11⟩, ⟨UsLaw.Cfr.T18.«s300.11», "b/3/ii/C", some 12⟩], quote := "statement shall include a listing, by" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s300.11», "b/3/ii/A", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s300.11», "b/3/ii/B", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s300.11», "b/3/ii/C", some 12⟩, rules := [{ kind := .duty, who := "Administrator", what := "specify investment category, date, and completion year", quote := "statement shall specify: (A) Whether the" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s300.11», "b/3/iii/D", some 17⟩, rules := [{ kind := .duty, who := "Administrator", what := "state revenue bond financing, interest rate, and terms", quote := "Whether the investment was financed through" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s300.11», "b/3/iii/E", some 18⟩, rules := [{ kind := .duty, who := "Administrator", what := "state authority or procedure used for interest rate", quote := "authority or administrative procedure used for" },
         { kind := .duty, who := "Administrator", what := "state amount repaid to date on investments", quote := "amount repaid on each investment to" },
         { kind := .duty, who := "Administrator", what := "ensure unpaid investments equal PRS unamortized investment", quote := "sum of unpaid individual investments or" },
         { kind := .duty, who := "Administrator", what := "describe forecast methods and replacement cost price levels", quote := "statement must describe the methods used" },
         { kind := .duty, who := "Administrator", what := "describe balance and payments for capitalized investments by group", quote := "Statement D must describe, by interest" },
         { kind := .duty, who := "Administrator", what := "describe how interest expense determined with computation examples", quote := "statement must describe how the interest" },
-        { kind := .duty, who := "Administrator", what := "include tabulation of actual and projected annual expenses", refs := [⟨UsLaw.Cfr.T18.«s300.11», "ii/E/i", some 11⟩, ⟨UsLaw.Cfr.T18.«s300.11», "ii/E/ii", some 12⟩, ⟨UsLaw.Cfr.T18.«s300.11», "ii/E/iii", some 13⟩], quote := "Statement E must contain, for the" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s300.11», "ii/E/i", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s300.11», "ii/E/ii", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s300.11», "ii/E/iii", some 13⟩, rules := [{ kind := .duty, who := "Administrator", what := "include table showing total investment, O&M, and cost allocations", refs := [⟨UsLaw.Cfr.T18.«s300.11», "ii/E/iii", some 13⟩], quote := "Statement F must contain, for each" },
+        { kind := .duty, who := "Administrator", what := "include tabulation of actual and projected annual expenses", refs := [⟨UsLaw.Cfr.T18.«s300.11», "b/5/i", some 29⟩, ⟨UsLaw.Cfr.T18.«s300.11», "b/5/ii", some 30⟩, ⟨UsLaw.Cfr.T18.«s300.11», "b/5/iii", some 31⟩], quote := "Statement E must contain, for the" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s300.11», "b/5/i", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s300.11», "b/5/ii", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s300.11», "b/5/iii", some 31⟩, rules := [{ kind := .duty, who := "Administrator", what := "include table showing total investment, O&M, and cost allocations", refs := [⟨UsLaw.Cfr.T18.«s300.11», "b/5/iii", some 31⟩], quote := "Statement F must contain, for each" },
         { kind := .duty, who := "Administrator", what := "show power costs suballocated to irrigation functions", exc := ["previously submitted allocations are referenced"], quote := "statement must show the amount of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+    worded := [some 0, some 1, some 3, some 4, some 5, some 9, some 10, some 11, some 12, some 17, some 18, some 29, some 30, some 31] }
 
 noncomputable def c_s300_12 : Coverage :=
   { sec := UsLaw.Cfr.T18.«s300.12»,
@@ -926,13 +1775,13 @@ noncomputable def c_s300_20 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T18.«s300.20», "a", some 0⟩, rules := [{ kind := .duty, who := "Commission", what := "publish notice of filing requesting interim approval", quote := "The Commission will publish in the" }] },
       { loc := ⟨UsLaw.Cfr.T18.«s300.20», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s300.20», "b/i", some 2⟩, rules := [{ kind := .power, who := "Commission", what := "accept application and order interim rate schedule", refs := [⟨UsLaw.Cfr.T18.«s300.20», "b", some 1⟩], quote := "Accept the application and order the" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s300.20», "b/ii", some 3⟩, rules := [{ kind := .power, who := "Commission", what := "deny interim request and reject deficient application", refs := [⟨UsLaw.Cfr.T18.«s300.20», "b", some 1⟩], quote := "Deny the Administrator's interim rate request" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s300.20», "b/ii/A", some 4⟩, rules := [{ kind := .other, who := "Commission", what := "application is patently deficient with filing requirements", refs := [⟨UsLaw.Cfr.T18.«s300.20», "b/ii", some 3⟩], quote := "Is patently deficient with respect to" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s300.20», "b/ii/B", some 5⟩, rules := [{ kind := .other, who := "Commission", what := "application fails to comply with applicable Acts", refs := [⟨UsLaw.Cfr.T18.«s300.20», "b/ii", some 3⟩], quote := "Fails to comply with the applicable" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s300.20», "i", some 6⟩, rules := [{ kind := .power, who := "Commission", what := "order rate schedule into effect on interim basis", quote := "Order the rate schedule into effect" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s300.20», "ii", some 7⟩, rules := [{ kind := .power, who := "Commission", what := "deny interim request and review for final confirmation", quote := "Deny the Administrator's interim rate request" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+      { loc := ⟨UsLaw.Cfr.T18.«s300.20», "b/1/i", some 3⟩, rules := [{ kind := .power, who := "Commission", what := "accept application and order interim rate schedule", refs := [⟨UsLaw.Cfr.T18.«s300.20», "b", some 1⟩], quote := "Accept the application and order the" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s300.20», "b/1/ii", some 4⟩, rules := [{ kind := .power, who := "Commission", what := "deny interim request and reject deficient application", refs := [⟨UsLaw.Cfr.T18.«s300.20», "b", some 1⟩], quote := "Deny the Administrator's interim rate request" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s300.20», "b/1/ii/A", some 5⟩, rules := [{ kind := .other, who := "Commission", what := "application is patently deficient with filing requirements", refs := [⟨UsLaw.Cfr.T18.«s300.20», "b/1/ii", some 4⟩], quote := "Is patently deficient with respect to" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s300.20», "b/1/ii/B", some 6⟩, rules := [{ kind := .other, who := "Commission", what := "application fails to comply with applicable Acts", refs := [⟨UsLaw.Cfr.T18.«s300.20», "b/1/ii", some 4⟩], quote := "Fails to comply with the applicable" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s300.20», "b/2/i", some 8⟩, rules := [{ kind := .power, who := "Commission", what := "order rate schedule into effect on interim basis", quote := "Order the rate schedule into effect" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s300.20», "b/2/ii", some 9⟩, rules := [{ kind := .power, who := "Commission", what := "deny interim request and review for final confirmation", quote := "Deny the Administrator's interim rate request" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 8, some 9] }
 
 noncomputable def c_s300_21 : Coverage :=
   { sec := UsLaw.Cfr.T18.«s300.21»,
@@ -946,881 +1795,32 @@ noncomputable def c_s300_21 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T18.«s300.21», "b", some 7⟩, rules := [{ kind := .duty, who := "Commission", what := "publish separate order if hearing necessary", quote := "Commission will publish a separate order" },
         { kind := .procedure, who := "Commission", what := "hold hearing under Federal Power Act ratemaking procedures", quote := "Such hearing will be held in" }] },
       { loc := ⟨UsLaw.Cfr.T18.«s300.21», "c", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s300.21», "c/i", some 9⟩, rules := [{ kind := .duty, who := "Commission", what := "review section 7(a) rates for repayment sufficiency", refs := [⟨UsLaw.Cfr.T18.«s300.21», "c", some 8⟩], quote := "The rates must be sufficient to" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s300.21», "c/ii", some 10⟩, rules := [{ kind := .duty, who := "Commission", what := "review section 7(a) rates for total system costs", refs := [⟨UsLaw.Cfr.T18.«s300.21», "c", some 8⟩], quote := "The rates must be based upon" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s300.21», "c/iii", some 11⟩, rules := [{ kind := .duty, who := "Commission", what := "review transmission rates for equitable cost allocation", refs := [⟨UsLaw.Cfr.T18.«s300.21», "c", some 8⟩], quote := "With respect to transmission rates, the" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s300.21», "d", some 12⟩, rules := [{ kind := .duty, who := "Commission", what := "review other PMA rates per Secretary of Energy delegation", quote := "The Commission will review the rates" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s300.21», "e", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s300.21», "e/1", some 14⟩, rules := [{ kind := .power, who := "Commission", what := "confirm and approve rate schedules up to five years", refs := [⟨UsLaw.Cfr.T18.«s300.21», "e", some 13⟩], quote := "Confirm and approve the rate schedules" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s300.21», "e/2", some 15⟩, rules := [{ kind := .power, who := "Commission", what := "remand filing for further development of record", refs := [⟨UsLaw.Cfr.T18.«s300.21», "e", some 13⟩], quote := "Remand the filing for further development" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s300.21», "e/3", some 16⟩, rules := [{ kind := .power, who := "Commission", what := "order evidentiary hearing on unresolved factual questions", refs := [⟨UsLaw.Cfr.T18.«s300.21», "e", some 13⟩], quote := "Order an evidentiary hearing if there" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s300.21», "e/4", some 17⟩, rules := [{ kind := .power, who := "Commission", what := "disapprove filed rates", refs := [⟨UsLaw.Cfr.T18.«s300.21», "e", some 13⟩], quote := "(4) Disapprove the filed rates;" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s300.21», "e/5", some 18⟩, rules := [{ kind := .power, who := "Commission", what := "take other action considered appropriate", refs := [⟨UsLaw.Cfr.T18.«s300.21», "e", some 13⟩], quote := "Take such other action that the" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s300.21», "f", some 19⟩, rules := [{ kind := .right, who := "Administrator", what := "have 120-day or deemed period to prepare substitute", cond := ["Commission disapproves rates"], quote := "Administrator will be provided a 120-day" },
+      { loc := ⟨UsLaw.Cfr.T18.«s300.21», "c/1/i", some 10⟩, rules := [{ kind := .duty, who := "Commission", what := "review section 7(a) rates for repayment sufficiency", refs := [⟨UsLaw.Cfr.T18.«s300.21», "c", some 8⟩], quote := "The rates must be sufficient to" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s300.21», "c/1/ii", some 11⟩, rules := [{ kind := .duty, who := "Commission", what := "review section 7(a) rates for total system costs", refs := [⟨UsLaw.Cfr.T18.«s300.21», "c", some 8⟩], quote := "The rates must be based upon" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s300.21», "c/1/iii", some 12⟩, rules := [{ kind := .duty, who := "Commission", what := "review transmission rates for equitable cost allocation", refs := [⟨UsLaw.Cfr.T18.«s300.21», "c", some 8⟩], quote := "With respect to transmission rates, the" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s300.21», "d", some 14⟩, rules := [{ kind := .duty, who := "Commission", what := "review other PMA rates per Secretary of Energy delegation", quote := "The Commission will review the rates" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s300.21», "e", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s300.21», "e/1", some 16⟩, rules := [{ kind := .power, who := "Commission", what := "confirm and approve rate schedules up to five years", refs := [⟨UsLaw.Cfr.T18.«s300.21», "e", some 15⟩], quote := "Confirm and approve the rate schedules" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s300.21», "e/2", some 17⟩, rules := [{ kind := .power, who := "Commission", what := "remand filing for further development of record", refs := [⟨UsLaw.Cfr.T18.«s300.21», "e", some 15⟩], quote := "Remand the filing for further development" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s300.21», "e/3", some 18⟩, rules := [{ kind := .power, who := "Commission", what := "order evidentiary hearing on unresolved factual questions", refs := [⟨UsLaw.Cfr.T18.«s300.21», "e", some 15⟩], quote := "Order an evidentiary hearing if there" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s300.21», "e/4", some 19⟩, rules := [{ kind := .power, who := "Commission", what := "disapprove filed rates", refs := [⟨UsLaw.Cfr.T18.«s300.21», "e", some 15⟩], quote := "(4) Disapprove the filed rates;" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s300.21», "e/5", some 20⟩, rules := [{ kind := .power, who := "Commission", what := "take other action considered appropriate", refs := [⟨UsLaw.Cfr.T18.«s300.21», "e", some 15⟩], quote := "Take such other action that the" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s300.21», "f", some 21⟩, rules := [{ kind := .right, who := "Administrator", what := "have 120-day or deemed period to prepare substitute", cond := ["Commission disapproves rates"], quote := "Administrator will be provided a 120-day" },
         { kind := .effect, who := "filed rates", what := "continue in effect on interim basis until final action", cond := ["approved on an interim basis"], quote := "rates will continue in effect on" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s300.21», "g", some 20⟩, rules := [{ kind := .duty, who := "Administrator", what := "refund with interest excess interim rate collected", cond := ["interim rate exceeds confirmed final rate"], quote := "must refund with interest any portion" },
+      { loc := ⟨UsLaw.Cfr.T18.«s300.21», "g", some 22⟩, rules := [{ kind := .duty, who := "Administrator", what := "refund with interest excess interim rate collected", cond := ["interim rate exceeds confirmed final rate"], quote := "must refund with interest any portion" },
         { kind := .permission, who := "Administrator", what := "make refunds by net energy billing or other appropriate methods", quote := "may make refunds by means of" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s300.21», "g/i", some 21⟩, rules := [{ kind := .duty, who := "Administrator", what := "compute BPA interest using Treasury interest rates", exc := ["otherwise provided by Commission"], quote := "With respect to the rates of the Bonneville" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s300.21», "g/ii", some 22⟩, rules := [{ kind := .duty, who := "Administrator", what := "compute other PMA interest per DOE Order RA 6120.2", exc := ["otherwise provided by Commission"], quote := "With respect to the rates of other Power" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s300.21», "h", some 23⟩, rules := [{ kind := .duty, who := "Commission's Secretary", what := "publish notice of final approval action in Federal Register", refs := [⟨UsLaw.Cfr.T18.«s300.21», "e", some 13⟩], quote := "Commission's Secretary will publish in" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
-
-noncomputable def c_s301_1 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s301.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s301.1», "", none⟩, rules := [{ kind := .other, who := "regulations in this part", what := "apply to utility sales of electric power to Bonneville", refs := [⟨UsLaw.Usc.T16.«s839c», "c", some 17⟩], quote := "regulations in this part apply to" }] }],
-    worded := [none] }
-
-noncomputable def c_s301_2 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s301.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s301.2», "", none⟩, rules := [{ kind := .definition, who := "Account(s)", what := "Accounts prescribed in Uniform System of Accounts part 101", quote := "The Accounts prescribed in the Commission's" },
-        { kind := .definition, who := "Appendix 1", what := "electronic form reporting costs, loads, and data to Bonneville", quote := "Appendix 1 is the electronic form" },
-        { kind := .definition, who := "Average System Cost", what := "rate charged to Bonneville for purchase under section 5(c)", refs := [⟨UsLaw.Usc.T16.«s839c», "c", some 17⟩], quote := "rate charged by a Utility to" },
-        { kind := .definition, who := "Average System Cost delta", what := "change in Utility's ASC during Exchange Period", quote := "The change in a Utility's ASC" },
-        { kind := .definition, who := "Average System Cost forecast model", what := "model Bonneville uses to escalate costs and revenues", refs := [⟨UsLaw.Cfr.T18.«s301.2», "", none⟩], quote := "model Bonneville uses to escalate a" },
-        { kind := .definition, who := "Average System Cost review process", what := "administrative proceeding before Bonneville determining Utility's ASC", quote := "administrative proceeding conducted before Bonneville under" },
-        { kind := .definition, who := "Base Period", what := "calendar year of most recent Form 1 data", quote := "Base Period. The calendar year of" },
-        { kind := .definition, who := "Base Period ASC", what := "ASC determined in Review Period using Base Period data", quote := "Base Period ASC. The ASC determined" },
-        { kind := .definition, who := "Contract High Water Mark", what := "average MW amount defining access to Tier 1 Priced-Power", quote := "average MW amount used to define" },
-        { kind := .definition, who := "Commission", what := "Federal Energy Regulatory Commission", quote := "Commission. Federal Energy Regulatory Commission." },
-        { kind := .definition, who := "Consumer-owned Utility", what := "public body or cooperative eligible for preference power", refs := [⟨UsLaw.Usc.T16.«s839c», "b", some 1⟩], quote := "Consumer-owned Utility. A public body or" },
-        { kind := .definition, who := "Contract System Cost", what := "Utility's production and transmission resource costs in Appendix 1", refs := [⟨UsLaw.Usc.T16.«s839c», "c/7", some 24⟩], quote := "Contract System Cost. The Utility's costs" },
-        { kind := .definition, who := "Contract System Load", what := "total regional retail load from Form 1 or audit", quote := "Contract System Load. The total regional" },
-        { kind := .definition, who := "Direct Analysis", what := "analysis prepared by Utility assigning costs to functions", quote := "Direct Analysis. An analysis, including supporting" },
-        { kind := .definition, who := "Escalator", what := "factor adjusting Base Period ASC Account to Exchange Period", quote := "Escalator. A factor used to adjust" },
-        { kind := .definition, who := "Exchange Load", what := "electrical loads eligible for Residential Exchange Program", quote := "Exchange Load. All residential, apartment, seasonal" },
-        { kind := .definition, who := "Exchange Period(s)", what := "period during which approved ASC is effective for benefits", quote := "Exchange Period(s). The period during which" },
-        { kind := .definition, who := "Exchange Period ASC", what := "Base Period ASC escalated consistent with Exchange Period", quote := "Exchange Period ASC. The Base Period" },
-        { kind := .definition, who := "FERC Form 1", what := "annual filing submitted to FERC required by 18 CFR 141.1", refs := [⟨UsLaw.Cfr.T18.«s141.1», "", none⟩], quote := "FERC Form 1. The annual filing" },
-        { kind := .definition, who := "Functionalization", what := "process of assigning Utility's Account amounts to functions", quote := "Functionalization. The process of assigning a" },
-        { kind := .definition, who := "Global Insight", what := "company providing escalation factors or its successor", refs := [⟨UsLaw.Cfr.T18.«s301.4», "a/3", some 3⟩], quote := "Global Insight. The company that provides" },
-        { kind := .definition, who := "Jurisdiction", what := "service territory within which regulatory body approves retail rates", refs := [⟨UsLaw.Usc.T16.«s839a», "14", some 26⟩], quote := "Jurisdiction. The service territory of the" },
-        { kind := .definition, who := "Labor Ratios", what := "ratios assigning costs pro rata using wage data", quote := "Labor Ratios. The ratios that assign" },
-        { kind := .definition, who := "Net Requirements", what := "amount of Federal power Consumer-owned Utility may purchase", refs := [⟨UsLaw.Usc.T16.«s839c», "b", some 1⟩], quote := "Net Requirements. The amount of Federal" },
-        { kind := .definition, who := "New Large Single Load", what := "load defined in Northwest Power Act section 3(13)", refs := [⟨UsLaw.Usc.T16.«s839a», "13", some 23⟩], quote := "New Large Single Load. That load" },
-        { kind := .definition, who := "Priority Firm Power", what := "power Bonneville makes continuously available to preference customers", refs := [⟨UsLaw.Usc.T16.«s839c», "", none⟩], quote := "Priority Firm Power. Priority Firm Power" },
-        { kind := .definition, who := "Public Purpose Charge", what := "retail sales charge funding conservation or renewable resources", refs := [⟨UsLaw.Cfr.T18.«s301.2», "a", some 0⟩, ⟨UsLaw.Cfr.T18.«s301.2», "b", some 1⟩], quote := "Public Purpose Charge. Any charge based" },
-        { kind := .definition, who := "Rate Period", what := "period during which Bonneville's wholesale rates are effective", quote := "" },
-        { kind := .definition, who := "Rate Period High Water Mark", what := "amount defining customer's eligibility for Tier 1 Priced Power", quote := "" },
-        { kind := .definition, who := "Rate Period High Water Mark Process", what := "process determining each eligible Consumer-owned Utility RHWM", quote := "" },
-        { kind := .definition, who := "Regional Power Sales Customer", what := "entity contracting directly with Bonneville for power purchase", refs := [⟨UsLaw.Usc.T16.«s839a», "14", some 26⟩, ⟨UsLaw.Usc.T16.«s839c», "", none⟩], quote := "" },
-        { kind := .definition, who := "Residential Purchase and Sales Agreement", what := "contract implementing power purchase and sale under REP", refs := [⟨UsLaw.Usc.T16.«s839c», "c", some 17⟩], quote := "" },
-        { kind := .definition, who := "Review Period", what := "period during which Utility's Appendix 1 is reviewed", quote := "" },
-        { kind := .definition, who := "Regulatory Body", what := "entity authorized to establish retail electric rates in Jurisdiction", quote := "" },
-        { kind := .definition, who := "RHWM Exchange Load", what := "Exchange Load determined in agreement section 20", quote := "" },
-        { kind := .definition, who := "RHWM System Resources", what := "RHWM plus resource amounts used in calculating CHWM", quote := "" },
-        { kind := .definition, who := "Tier 1 Priced-Power", what := "Priority Firm Power defined in Tiered Rates Methodology", quote := "" },
-        { kind := .definition, who := "Tier 1 System Resources", what := "resources defined in Bonneville's Tiered Rates Methodology", quote := "" },
-        { kind := .definition, who := "Tiered Rates Methodology", what := "long-term methodology established by Bonneville for tiered rates", quote := "" },
-        { kind := .definition, who := "Utility", what := "Regional Power Sales Customer that executed Residential Agreement", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.2», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.2», "b", some 1⟩, rules := [] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s301_3 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s301.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s301.3», "a", some 0⟩, rules := [{ kind := .duty, who := "Utilities", what := "file Appendix 1s, models, and documents per procedures", quote := "Utilities must file Appendix 1s, ASC" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.3», "b", some 1⟩, rules := [{ kind := .effect, who := "Exchange Period", what := "equals term of Bonneville's Rate Period", quote := "Exchange Period will be equal to" },
-        { kind := .effect, who := "ASCs", what := "change during Exchange Period only for reasons in § 301.4", refs := [⟨UsLaw.Cfr.T18.«s301.4», "", none⟩], quote := "ASCs will change during the Exchange" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s301_4 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s301.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s301.4», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "Bonneville", what := "escalate Base Period ASC to calculate Exchange Period ASC", quote := "method Bonneville will use to escalate" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.4», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Bonneville", what := "escalate Base Period ASC to midpoint of relevant Rate Period", quote := "Bonneville will escalate the Bonneville-approved Base" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.4», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.4», "a/3/i", some 4⟩, rules := [{ kind := .definition, who := "A&G", what := "Administrative and General", quote := "A&G—Administrative and General" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.4», "a/3/ii", some 5⟩, rules := [{ kind := .definition, who := "CACNT", what := "Customer Account", quote := "CACNT—Customer Account" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.4», "a/3/iii", some 6⟩, rules := [{ kind := .definition, who := "CD", what := "Construction, Distribution Plant", quote := "CD—Construction, Distribution Plant" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.4», "a/3/iv", some 7⟩, rules := [{ kind := .definition, who := "CONSTANT", what := "Constant", quote := "CONSTANT—Constant" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.4», "a/3/v", some 8⟩, rules := [{ kind := .definition, who := "CSALES", what := "Customer Sales", quote := "CSALES—Customer Sales" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.4», "a/3/vi", some 9⟩, rules := [{ kind := .definition, who := "CSERVE", what := "Customer Service", quote := "CSERVE—Customer Service" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.4», "a/3/vii", some 10⟩, rules := [{ kind := .definition, who := "COAL", what := "Coal", quote := "COAL—Coal" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.4», "a/3/viii", some 11⟩, rules := [{ kind := .definition, who := "DMN", what := "Distribution Maintenance", quote := "DMN—Distribution Maintenance" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.4», "a/3/ix", some 12⟩, rules := [{ kind := .definition, who := "DOPS", what := "Distribution Operations", quote := "DOPS—Distribution Operations" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.4», "a/3/x", some 13⟩, rules := [{ kind := .definition, who := "HMN", what := "Hydro Maintenance", quote := "HMN—Hydro Maintenance" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.4», "a/3/xi", some 14⟩, rules := [{ kind := .definition, who := "HOPS", what := "Hydro Operations", quote := "HOPS—Hydro Operations" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.4», "a/3/xii", some 15⟩, rules := [{ kind := .definition, who := "INF", what := "Inflation", quote := "INF—Inflation" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.4», "a/3/xiii", some 16⟩, rules := [{ kind := .definition, who := "NATGAS", what := "Natural Gas", quote := "NATGAS—Natural Gas" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.4», "a/3/xiv", some 17⟩, rules := [{ kind := .definition, who := "NFUEL", what := "Nuclear Fuel", quote := "NFUEL—Nuclear Fuel" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.4», "a/3/xv", some 18⟩, rules := [{ kind := .definition, who := "NMN", what := "Nuclear Maintenance", quote := "NMN—Nuclear Maintenance" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.4», "a/3/xvi", some 19⟩, rules := [{ kind := .definition, who := "NOPS", what := "Nuclear Operations", quote := "NOPS—Nuclear Operations" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.4», "a/3/xvii", some 20⟩, rules := [{ kind := .definition, who := "OMN and OOPS", what := "Other Production Maintenance and Other Production Operations", quote := "OMN—Other Production Maintenance" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.4», "a/3/xix", some 21⟩, rules := [{ kind := .definition, who := "SNM", what := "Steam Maintenance", quote := "SNM—Steam Maintenance" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.4», "a/3/xx", some 22⟩, rules := [{ kind := .definition, who := "SOPS", what := "Steam Operations", quote := "SOPS—Steam Operations" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.4», "a/3/xxi", some 23⟩, rules := [{ kind := .definition, who := "TMN", what := "Transmission Maintenance", quote := "TMN—Transmission Maintenance" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.4», "a/3/xxii", some 24⟩, rules := [{ kind := .definition, who := "TOPS and WAGES", what := "Transmission Operations and Wages", quote := "TOPS—Transmission Operations" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.4», "a/4", some 25⟩, rules := [{ kind := .procedure, who := "Bonneville", what := "use Global Insight or natural gas forecast for escalation codes", refs := [⟨UsLaw.Cfr.T18.«s301.4», "a/3", some 3⟩, ⟨UsLaw.Cfr.T18.«s301.4», "a/3/iv", some 7⟩, ⟨UsLaw.Cfr.T18.«s301.4», "a/3/xiii", some 16⟩], quote := "Bonneville will use Global Insight as" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.4», "a/5", some 26⟩, rules := [{ kind := .procedure, who := "Bonneville", what := "base purchased power product costs on forecast product prices", quote := "Bonneville will base the costs of" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.4», "a/6", some 27⟩, rules := [{ kind := .duty, who := "Bonneville", what := "escalate Public Purpose Charge by Contract System Load growth rate", quote := "Bonneville will escalate the Public Purpose" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.4», "a/7", some 28⟩, rules := [{ kind := .duty, who := "Bonneville", what := "designate replacement source or use INF code if escalator unavailable", refs := [⟨UsLaw.Cfr.T18.«s301.4», "a/3/xii", some 15⟩], quote := "Bonneville will designate a replacement source" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.4», "b", some 29⟩, rules := [{ kind := .procedure, who := "Bonneville", what := "escalate term purchases with INF and calculate short-term values", refs := [⟨UsLaw.Cfr.T18.«s301.4», "a/3/xii", some 15⟩], quote := "Bonneville will use the INF escalation" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.4», "ii", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.4», "ii/A", some 31⟩, rules := [{ kind := .procedure, who := "Bonneville", what := "calculate average short-term purchased power and sales prices", quote := "Utility's average short-term purchased power price" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.4», "ii/B", some 32⟩, rules := [{ kind := .procedure, who := "Bonneville", what := "calculate midpoint between average short-term purchase and sales prices", refs := [⟨UsLaw.Cfr.T18.«s301.4», "ii/A", some 31⟩], quote := "midpoint between the Utility's average short-term" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.4», "ii/C", some 33⟩, rules := [{ kind := .procedure, who := "Bonneville", what := "calculate percentage spread around midpoint for each of three years", refs := [⟨UsLaw.Cfr.T18.«s301.4», "ii/A", some 31⟩], quote := "percentage spread around the Utility's midpoint" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.4», "ii/D", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.4», "ii/D/1", some 35⟩, rules := [{ kind := .procedure, who := "Bonneville", what := "weight Base Period spread by three", quote := "Three (3) times Base Period spread" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.4», "ii/D/2", some 36⟩, rules := [{ kind := .procedure, who := "Bonneville", what := "weight Base Period minus 1 spread by two", quote := "Two (2) times (Base Period minus" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.4», "ii/D/3", some 37⟩, rules := [{ kind := .procedure, who := "Bonneville", what := "weight Base Period minus 2 spread by one", quote := "One (1) time (Base Period minus" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.4», "ii/E", some 38⟩, rules := [{ kind := .procedure, who := "Bonneville", what := "escalate Base Period midpoint at electric market price forecast rate", refs := [⟨UsLaw.Cfr.T18.«s301.4», "ii/B", some 32⟩], quote := "Base Period midpoint calculated in paragraph" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.4», "ii/F", some 39⟩, rules := [{ kind := .procedure, who := "Bonneville", what := "adjust ASC for major resource additions, reductions, and wheeling", refs := [⟨UsLaw.Cfr.T18.«s301.4», "ii/D", some 34⟩, ⟨UsLaw.Cfr.T18.«s301.4», "ii/E", some 38⟩], quote := "weighted average spread calculated in paragraph" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.4», "ii/F/i", some 40⟩, rules := [{ kind := .definition, who := "major resource category", what := "production or generating resource investments", quote := "Production or generating resource investments" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.4», "ii/F/ii", some 41⟩, rules := [{ kind := .definition, who := "major resource category", what := "transmission investments", quote := "Transmission investments" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.4», "ii/F/iii", some 42⟩, rules := [{ kind := .definition, who := "major resource category", what := "long-term generating contracts", quote := "Long-term generating contracts" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.4», "ii/F/iv", some 43⟩, rules := [{ kind := .definition, who := "major resource category", what := "pollution control and environmental compliance investments", quote := "Pollution control and environmental compliance investments" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.4», "ii/F/v", some 44⟩, rules := [{ kind := .definition, who := "major resource category", what := "long-term transmission contracts", quote := "Long-term transmission contracts" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.4», "ii/F/vi", some 45⟩, rules := [{ kind := .definition, who := "major resource category", what := "hydroelectric relicensing costs and fees", quote := "Hydroelectric relicensing costs and fees" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.4», "ii/F/vii", some 46⟩, rules := [{ kind := .procedure, who := "Bonneville", what := "evaluate major resource thresholds, wheeling revenues, and plant escalations", quote := "Plant rehabilitation investments" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.4», "ii/F/d", some 47⟩, rules := [{ kind := .duty, who := "Utilities", what := "provide load forecast through four years after Exchange Period", quote := "All Utilities are required to provide" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.4», "ii/F/d/1", some 48⟩, rules := [{ kind := .effect, who := "Utility", what := "meet forecast load growth with market purchases unless adding resources", refs := [⟨UsLaw.Cfr.T18.«s301.4», "b", some 29⟩], quote := "Utility's forecast Load Growth will be" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.4», "ii/F/d/2", some 49⟩, rules := [{ kind := .effect, who := "Utility", what := "meet forecast load growth with major resource then market purchases", quote := "forecast Load Growth will be met" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.4», "ii/F/d/3", some 50⟩, rules := [{ kind := .procedure, who := "Utility", what := "apply excess major resource power to purchases or surplus sales", refs := [⟨UsLaw.Cfr.T18.«s301.4», "b", some 29⟩], quote := "excess power will be used to" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.4», "ii/F/d/4", some 51⟩, rules := [{ kind := .procedure, who := "Bonneville", what := "determine fully allocated cost of resources for CHWM utilities", quote := "Determine the fully allocated cost of" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.4», "ii/F/d/5", some 52⟩, rules := [{ kind := .effect, who := "RHWM Contract System Cost", what := "Contract System Cost minus fully allocated resource cost", refs := [⟨UsLaw.Cfr.T18.«s301.4», "ii/F/d/4", some 51⟩], quote := "RHWM Contract System Cost = Contract" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.4», "ii/F/d/6", some 53⟩, rules := [{ kind := .effect, who := "RHWM Average System Cost", what := "RHWM Contract System Cost divided by RHWM System Resource", refs := [⟨UsLaw.Cfr.T18.«s301.4», "ii/F/d/5", some 52⟩], quote := "RHWM Average System Cost = RHWM" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53] }
-
-noncomputable def c_s301_5 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s301.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s301.5», "a", some 0⟩, rules := [{ kind := .power, who := "Administrator", what := "initiate consultation on ASC methodology and file with Commission", quote := "may initiate a consultation process as" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.5», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Administrator", what := "initiate consultation process before one year of experience gained", when := "before one year of experience gained", quote := "Administrator will not initiate any consultation" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.5», "c", some 2⟩, rules := [{ kind := .power, who := "Administrator", what := "issue interpretations and modify Account functionalization codes", quote := "Administrator may, from time to time" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s301_6 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s301.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s301.6», "a", some 0⟩, rules := [{ kind := .duty, who := "Utility", what := "complete Appendix 1 template in accordance with instructions", quote := "Appendix 1 is an electronic template" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.6», "b", some 1⟩, rules := [{ kind := .duty, who := "Utility", what := "accompany Appendix 1 filing with CFO or official attestation", quote := "Appendix 1 filings must be accompanied" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.6», "c", some 2⟩, rules := [{ kind := .duty, who := "Investor-owned Utilities", what := "use prior year FERC Form 1 and identify inapplicable items", quote := "primary source of data for the" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.6», "d", some 3⟩, rules := [{ kind := .duty, who := "Consumer-owned Utilities", what := "include account reconciliation, independent cost-of-service review, and assurance statement", quote := "filings must include reconciliation between Utility" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.6», "e", some 4⟩, rules := [{ kind := .establishment, who := "Appendix 1 template", what := "electronic template with primary schedules available online", quote := "primary schedules are" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.6», "e/1", some 5⟩, rules := [{ kind := .definition, who := "Schedule 1", what := "Plant Investment/Rate Base", quote := "Schedule 1: Plant Investment/Rate Base" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.6», "e/2", some 6⟩, rules := [{ kind := .definition, who := "Schedule 1A", what := "Cash Working Capital", quote := "Schedule 1A: Cash Working Capital" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.6», "e/3", some 7⟩, rules := [{ kind := .definition, who := "Schedule 2", what := "Capital Structure and Rate of Return", quote := "Schedule 2: Capital Structure and Rate" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.6», "e/4", some 8⟩, rules := [{ kind := .definition, who := "Schedule 3", what := "Expenses", quote := "Schedule 3: Expenses" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.6», "e/5", some 9⟩, rules := [{ kind := .definition, who := "Schedule 3A", what := "Taxes", quote := "Schedule 3A: Taxes" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.6», "e/6", some 10⟩, rules := [{ kind := .definition, who := "Schedule 3B", what := "Other Included Items", quote := "Schedule 3B: Other Included Items" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.6», "e/7", some 11⟩, rules := [{ kind := .definition, who := "Schedule 4", what := "Average System Cost", quote := "Schedule 4: Average System Cost" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.6», "f", some 12⟩, rules := [{ kind := .duty, who := "Utility", what := "attach supporting work papers and documentation to Appendix 1", quote := "filing Utility must reference and attach" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.6», "g", some 13⟩, rules := [{ kind := .power, who := "Bonneville", what := "require Utility to account for affiliate transactions as owned", quote := "Bonneville may require a Utility to" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.6», "h", some 14⟩, rules := [{ kind := .duty, who := "Utility", what := "file one Appendix 1 if operating in multiple Jurisdictions", scope := "Pacific Northwest", quote := "operating in more than one Pacific" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.6», "h/i/1", some 16⟩, rules := [{ kind := .duty, who := "Utility", what := "allocate total system costs between Jurisdictions and include details", quote := "must allocate its total system costs" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.6», "h/i/2", some 17⟩, rules := [{ kind := .duty, who := "Utility", what := "exclude costs of additional resources meeting outside loads", quote := "allocation must exclude all costs of" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.6», "j", some 18⟩, rules := [{ kind := .duty, who := "Utility", what := "file attestation statement with Appendix 1 and supporting documentation", quote := "Utility must file an attestation statement" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 16, some 17, some 18] }
-
-noncomputable def c_s301_7 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s301.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s301.7», "a", some 0⟩, rules := [{ kind := .duty, who := "Utility", what := "functionalize each Account according to Table 1", quote := "must be according to the" },
-        { kind := .permission, who := "Utility", what := "perform direct analysis on Account", cond := ["Table 1 specifically states Utility may"], exc := ["conservation costs"], quote := "Direct analysis on an Account may" },
-        { kind := .right, who := "Utility", what := "functionalize all conservation-related costs to Production", quote := "functionalize all conservation-related costs to Production" },
-        { kind := .duty, who := "Utility", what := "conform direct analysis to directions in section", quote := "must be consistent with the" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.7», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.7», "b/1", some 2⟩, rules := [{ kind := .definition, who := "DIRECT", what := "Direct Analysis", quote := "DIRECT—Direct Analysis" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.7», "b/2", some 3⟩, rules := [{ kind := .definition, who := "PROD", what := "Production", quote := "PROD—Production" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.7», "b/3", some 4⟩, rules := [{ kind := .definition, who := "TRANS", what := "Transmission", quote := "TRANS—Transmission" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.7», "b/4", some 5⟩, rules := [{ kind := .definition, who := "DIST", what := "Distribution/Other", quote := "DIST—Distribution/Other" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.7», "b/5", some 6⟩, rules := [{ kind := .definition, who := "PTD", what := "Production, Transmission, Distribution/Other Ratio", quote := "PTD—Production, Transmission, Distribution/Other Ratio" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.7», "b/6", some 7⟩, rules := [{ kind := .definition, who := "TD", what := "Transmission, Distribution/Other Ratio", quote := "TD—Transmission, Distribution/Other Ratio" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.7», "b/7", some 8⟩, rules := [{ kind := .definition, who := "GP", what := "General Plant Ratio", quote := "GP—General Plant Ratio" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.7», "b/8", some 9⟩, rules := [{ kind := .definition, who := "GPM", what := "General Plant Maintenance Ratio", quote := "GPM—General Plant Maintenance Ratio" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.7», "b/9", some 10⟩, rules := [{ kind := .definition, who := "PTDG", what := "Production, Transmission, Distribution/Other, General Plant Ratio", quote := "PTDG—Production, Transmission, Distribution/Other, General Plant" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.7», "b/10", some 11⟩, rules := [{ kind := .definition, who := "LABOR", what := "Labor Ratio", quote := "LABOR—Labor Ratio" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.7», "c", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.7», "c/1", some 13⟩, rules := [{ kind := .permission, who := "Utility", what := "base functionalization of certain Accounts on Direct Analysis or default ratio", quote := "may be based on Direct" },
-        { kind := .prohibition, who := "Utility", what := "change functionalization method for Account", exc := ["prior written approval from Bonneville"], quote := "may not change the functionalization" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.7», "c/2", some 14⟩, rules := [{ kind := .duty, who := "Utility", what := "submit with Appendix 1 materials demonstrating functionalization assigns costs properly", quote := "must submit with its Appendix" },
-        { kind := .effect, who := "entire account", what := "functionalized to Distribution/Other, Production, or Transmission", when := "documentation not submitted", quote := "will result in the entire" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.7», "d/1", some 16⟩, rules := [{ kind := .effect, who := "direct analysis", what := "assigns items to Production, Transmission, and/or Distribution/Other", cond := ["allowed or required by Table 1"], exc := ["Accounts that include conservation-related costs"], quote := "assigns costs, revenues, debits and" },
-        { kind := .permission, who := "Utility", what := "conduct Direct Analysis on Account containing conservation-related costs", refs := [⟨UsLaw.Cfr.T18.«s301.7», "d/4", some 19⟩], quote := "may conduct a Direct Analysis" },
-        { kind := .effect, who := "Direct Analysis", what := "subject to Bonneville review and approval", quote := "subject to Bonneville review and" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.7», "d/2", some 17⟩, rules := [{ kind := .prohibition, who := "Utility", what := "use combination of Direct Analysis and prescribed method for same Account", quote := "will not allow a Utility" },
-        { kind := .permission, who := "Utility", what := "develop and use functionalization ratio or prescribed method", cond := ["Utility justifies ratio through Direct Analysis"], quote := "can develop and use a" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.7», "d/3", some 18⟩, rules := [{ kind := .duty, who := "Utility", what := "use Direct Analysis for conservation advertising and promotion costs", quote := "will use Direct Analysis" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s301.7», "d/4", some 19⟩, rules := [{ kind := .duty, who := "Utility", what := "identify and document conservation costs in Account functionalized to Distribution/Other", quote := "will identify and document the" },
-        { kind := .effect, who := "balance of costs", what := "functionalized to Distribution/Other", quote := "balance of the costs will" },
-        { kind := .effect, who := "conservation costs presence", what := "does not authorize Direct Analysis on entire Account", quote := "does not authorize the Utility" },
-        { kind := .permission, who := "Utility", what := "assign conservation costs in specified Account to Production", cond := ["analysis demonstrates cost assignment appropriate"], quote := "allows a Utility to assign" },
-        { kind := .duty, who := "Utility", what := "submit with ASC filing materials demonstrating Direct Analysis functionalization", quote := "must submit with its ASC" },
-        { kind := .effect, who := "entire Account", what := "functionalized to Distribution/Other for all schedules", exc := ["items in Schedule 3B"], when := "documentation not submitted", quote := "will result in the entire" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s340_1 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s340.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s340.1», "a", some 0⟩, rules := [{ kind := .effect, who := "proposed rate, charge, classification, or service", what := "becomes effective at expiration of suspension period", cond := ["section 15(7) proceeding not concluded", "pipeline complies with section"], quote := "shall go into in effect" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s340.1», "b", some 1⟩, rules := [{ kind := .duty, who := "pipeline company", what := "keep accurate detailed accounts of amounts received for each billing period", when := "suspended rates became effective", refs := [⟨UsLaw.Cfr.T18.«s340.1», "b/1", some 2⟩, ⟨UsLaw.Cfr.T18.«s340.1», "b/2", some 3⟩, ⟨UsLaw.Cfr.T18.«s340.1», "b/3", some 4⟩, ⟨UsLaw.Cfr.T18.«s340.1», "b/4", some 5⟩], quote := "shall keep accurate accounts in" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s340.1», "b/1", some 2⟩, rules := [{ kind := .duty, who := "pipeline company", what := "keep monthly billing determinants by billing period and shipper", quote := "monthly billing determinants of petroleum" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s340.1», "b/2", some 3⟩, rules := [{ kind := .duty, who := "pipeline company", what := "keep revenues under prior rates by billing period and shipper", cond := ["applicable"], quote := "revenues which would result from" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s340.1», "b/3", some 4⟩, rules := [{ kind := .duty, who := "pipeline company", what := "keep revenues under proposed increased rates by period and shipper", quote := "revenues resulting from such transportation" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s340.1», "b/4", some 5⟩, rules := [{ kind := .duty, who := "pipeline company", what := "keep revenue difference by billing period and shipper", cond := ["applicable"], refs := [⟨UsLaw.Cfr.T18.«s340.1», "b/2", some 3⟩, ⟨UsLaw.Cfr.T18.«s340.1», "b/3", some 4⟩], quote := "difference between the revenues computed" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s340.1», "c/1", some 7⟩, rules := [{ kind := .duty, who := "pipeline company", what := "refund unjustified charges with interest as required by Commission order", refs := [⟨UsLaw.Cfr.T18.«s340.1», "c/2", some 8⟩], quote := "shall refund at such time" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s340.1», "c/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s340.1», "c/2/i", some 9⟩, rules := [{ kind := .effect, who := "interest rate", what := "computed at average prime rate compounded quarterly", when := "amounts held on or after February 11, 1983", refs := [⟨UsLaw.Cfr.T18.«s340.1», "c/2/ii", some 10⟩], quote := "At an average prime rate" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s340.1», "c/2/ii", some 10⟩, rules := [{ kind := .effect, who := "interest", what := "compounded quarterly", refs := [⟨UsLaw.Cfr.T18.«s340.1», "c/2/i", some 9⟩], quote := "shall be compounded quarterly" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s340.1», "c/3", some 11⟩, rules := [{ kind := .duty, who := "pipeline company", what := "bear all costs of refunding", quote := "shall bear all costs of" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s340.1», "c/4", some 12⟩, rules := [{ kind := .duty, who := "pipeline company sharing unjustified rates", what := "refund shared portion and interest to publishing pipeline", when := "not less than 5 days before ordered refund date", refs := [⟨UsLaw.Cfr.T18.«s340.1», "c/1", some 7⟩, ⟨UsLaw.Cfr.T18.«s340.1», "c/2", some 8⟩, ⟨UsLaw.Cfr.T18.«s340.1», "c/4/i", some 13⟩, ⟨UsLaw.Cfr.T18.«s340.1», "c/4/ii", some 14⟩], quote := "is required to refund to" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s340.1», "c/4/i", some 13⟩, rules := [{ kind := .duty, who := "pipeline company sharing unjustified rates", what := "refund shared portion of unjustified rates or charges", quote := "portion of the unjustified rates" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s340.1», "c/4/ii", some 14⟩, rules := [{ kind := .duty, who := "pipeline company sharing unjustified rates", what := "refund appropriate interest for period amounts held", refs := [⟨UsLaw.Cfr.T18.«s340.1», "c/2", some 8⟩], quote := "appropriate interest as required in" },
-        { kind := .duty, who := "pipeline company that published tariff", what := "refund with interest to shipper on Commission ordered date", quote := "shall, on the date set" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s341_0 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s341.0»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s341.0», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Carrier", what := "oil pipeline subject to Commission jurisdiction under Interstate Commerce Act", quote := "Carrier means an oil pipeline" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.0», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Concurrence", what := "agreement of carrier to participate in joint rates or regulations", quote := "Concurrence means the agreement of" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.0», "a/3", some 3⟩, rules := [{ kind := .definition, who := "Local rate", what := "rate for service over lines or routes of one carrier", quote := "Local rate means a rate" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.0», "a/4", some 4⟩, rules := [{ kind := .definition, who := "Local tariffs", what := "tariffs which contain only local rates", quote := "Local tariffs means tariffs which" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.0», "a/5", some 5⟩, rules := [{ kind := .definition, who := "Joint rate", what := "rate applying over lines of two or more carriers by agreement", quote := "Joint rate means a rate" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.0», "a/6", some 6⟩, rules := [{ kind := .definition, who := "Joint tariffs", what := "tariffs which contain only joint rates", quote := "Joint tariffs means tariffs which" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.0», "a/7", some 7⟩, rules := [{ kind := .definition, who := "Posting or post", what := "making tariffs available on carrier's public website", quote := "Posting or post means making" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.0», "a/8", some 8⟩, rules := [{ kind := .definition, who := "Proportional rates", what := "rates applying only to traffic with prior or subsequent movement", quote := "Proportional rates means rates published" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.0», "a/9", some 9⟩, rules := [{ kind := .definition, who := "Rule", what := "regulation or condition affecting rate or service provided by carrier", quote := "Rule means any regulation or" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.0», "a/10", some 10⟩, rules := [{ kind := .definition, who := "Subscriber", what := "shipper or person regularly furnished copy of tariff publication", quote := "Subscriber means a shipper or" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.0», "a/11", some 11⟩, rules := [{ kind := .definition, who := "Tariff publication", what := "all parts of a filed tariff", quote := "Tariff publication means all parts" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.0», "a/12", some 12⟩, rules := [{ kind := .definition, who := "Through rates", what := "total rates from point of origin to destination", quote := "Through rates means the total" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.0», "a/13", some 13⟩, rules := [{ kind := .definition, who := "Section", what := "individual portion of tariff tracked and accorded appropriate legal status", quote := "Section means an individual portion" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.0», "b/1", some 15⟩, rules := [{ kind := .duty, who := "carrier", what := "publish, post, and file complete tariff publications", quote := "must publish, post, and file" },
-        { kind := .duty, who := "carrier", what := "publish tariffs in readable and understandable format", quote := "Tariffs must be published in" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.0», "b/2", some 16⟩, rules := [{ kind := .power, who := "Commission", what := "reject or require modification of noncompliant tariff publication or document", quote := "Commission may reject, or may" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.0», "b/3", some 17⟩, rules := [{ kind := .duty, who := "carrier", what := "conform tariffs filed on or after December 6, 1993 to part", quote := "must conform to the regulations" },
-        { kind := .exemption, who := "tariff on file as of December 6, 1993", what := "reissuance solely to conform to this part", quote := "will not have to be" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.0», "b/4", some 18⟩, rules := [{ kind := .duty, who := "carrier", what := "post and maintain complete set of tariff publications", quote := "must post and maintain a" },
-        { kind := .duty, who := "carrier", what := "identify in posted files any tariff publication under suspension/investigation", quote := "carrier must identify in its" },
-        { kind := .duty, who := "carrier", what := "afford inquirers reasonable opportunity to examine posted tariff files", quote := "afford inquirers reasonable opportunity to" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s341_1 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s341.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s341.1», "a", some 0⟩, rules := [{ kind := .duty, who := "filer", what := "make filings of tariff publications and related materials electronically", quote := "must be made electronically" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.1», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.1», "b/1", some 2⟩, rules := [{ kind := .effect, who := "signature on filing", what := "certifies contents true and signer possesses authority to sign", quote := "signature on a filing constitutes" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.1», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.1», "b/2/i", some 4⟩, rules := [{ kind := .permission, who := "person on behalf of whom filing is made", what := "sign filing", quote := "person on behalf of whom" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.1», "b/2/ii", some 5⟩, rules := [{ kind := .permission, who := "officer, agent, or employee of entity", what := "sign filing on behalf of entity", quote := "officer, agent, or employee of" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.1», "b/2/iii", some 6⟩, rules := [{ kind := .permission, who := "representative qualified under § 385.2101", what := "sign filing", cond := ["representative possesses authority to sign"], refs := [⟨UsLaw.Cfr.T18.«s385.2101», "", none⟩], quote := "representative qualified to practice before" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.1», "b/3", some 7⟩, rules := [{ kind := .duty, who := "signer", what := "comply with § 385.2005 requirements for signatures and declarations", refs := [⟨UsLaw.Cfr.T18.«s385.2005», "", none⟩], quote := "must comply, where applicable, with" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.1», "c", some 8⟩, rules := [{ kind := .effect, who := "format requirements for electronic filing", what := "listed in instructions available on Commission website", quote := "requirements and formats for electronic" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.1», "d", some 9⟩, rules := [{ kind := .effect, who := "filing", what := "considered to have statutory action dates", cond := ["filed and designated in accordance with requirements"], quote := "Only filings filed and designated" },
-        { kind := .effect, who := "improper filing", what := "will not become effective if Commission fails to act", quote := "will not become effective, pursuant" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s341_10 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s341.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s341.10», "a/1", some 1⟩, rules := [{ kind := .permission, who := "carrier", what := "apply existing rates to unlisted intermediate points", quote := "may provide in its tariff that existing" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.10», "a/2", some 2⟩, rules := [{ kind := .duty, who := "carrier", what := "file applicable tariff publication", cond := ["intermediate point used continuously over 30 days"], when := "within 30 days of service start", quote := "must file a tariff publication applicable" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.10», "b", some 3⟩, rules := [{ kind := .duty, who := "carrier", what := "apply rate from next more distant origin", quote := "must be the same as the" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.10», "b/i", some 4⟩, rules := [{ kind := .duty, who := "carrier", what := "apply rate resulting in lowest charge", cond := ["branching lines create multiple distant origins"], quote := "must apply the rate which results" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.10», "b/ii", some 5⟩, rules := [{ kind := .duty, who := "carrier", what := "apply rate resulting in higher charge", cond := ["intermediate point between two published origins"], quote := "must apply the rate which results" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.10», "b/iii", some 6⟩, rules := [{ kind := .duty, who := "carrier", what := "eliminate points except that giving lowest charge", cond := ["intermediate point between over two origins"], quote := "must eliminate all such points except" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.10», "b/iv", some 7⟩, rules := [{ kind := .prohibition, who := "carrier", what := "apply rule from intermediate origin point", cond := ["other tariff has applicable commodity rate"], refs := [⟨UsLaw.Cfr.T18.«s341.10», "b", some 3⟩], quote := "should not apply this rule from" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.10», "i", some 8⟩, rules := [{ kind := .duty, who := "carrier", what := "apply rate resulting in lowest charge", cond := ["branching lines create multiple distant destinations"], quote := "must apply the rate which results" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.10», "ii", some 9⟩, rules := [{ kind := .duty, who := "carrier", what := "apply intermediate destination and origin regulations", refs := [⟨UsLaw.Cfr.T18.«s341.10», "b", some 3⟩], quote := "both regulations should be used to" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s341_11 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s341.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s341.11», "a", some 0⟩, rules := [{ kind := .power, who := "Commission", what := "reject noncompliant tariff publications or submitted material", quote := "may reject tariff publications or any" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.11», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "reuse FERC Tariff number of rejected publication", quote := "may not be used again" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s341_12 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s341.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s341.12», "", none⟩, rules := [{ kind := .permission, who := "carrier", what := "submit tariff publications informally for Staff suggestions", when := "prior to filing with Commission", quote := "may informally submit tariff publications or" }] }],
-    worded := [none] }
-
-noncomputable def c_s341_13 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s341.13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s341.13», "a", some 0⟩, rules := [{ kind := .permission, who := "person", what := "withdraw proposed ineffective tariff publication", when := "at any time before effectiveness", quote := "may be withdrawn at any time" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.13», "b", some 1⟩, rules := [{ kind := .permission, who := "person", what := "withdraw investigated effective tariff publication", when := "at any time", quote := "may be withdrawn at any time" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.13», "b/1", some 2⟩, rules := [{ kind := .effect, who := "proceeding", what := "be terminated upon tariff publication withdrawal", when := "immediately upon submission of notice", refs := [⟨UsLaw.Cfr.T18.«s341.13», "b", some 1⟩], quote := "Any proceeding with respect to such" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.13», "b/2", some 3⟩, rules := [{ kind := .effect, who := "previous tariff rate", what := "be reinstated upon tariff publication withdrawal", when := "immediately upon submission of notice", refs := [⟨UsLaw.Cfr.T18.«s341.13», "b", some 1⟩], quote := "The previous tariff rate shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.13», "b/3", some 4⟩, rules := [{ kind := .duty, who := "carrier", what := "refund excess collected amounts with interest", when := "within 30 days of withdrawal", refs := [⟨UsLaw.Cfr.T18.«s340.1», "", none⟩], quote := "shall be refunded within 30 days" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.13», "c", some 5⟩, rules := [{ kind := .prohibition, who := "person", what := "reuse FERC Tariff number of withdrawn publication", quote := "may not be used again" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s341_14 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s341.14»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s341.14», "a", some 0⟩, rules := [{ kind := .duty, who := "carrier", what := "file waiver application concurrently with proposed tariff", refs := [⟨UsLaw.Cfr.T18.«s341.14», "", none⟩], quote := "must be filed by the carrier" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.14», "b", some 1⟩, rules := [{ kind := .effect, who := "tariff publication", what := "deemed conditionally accepted subject to refund", when := "until Commission completes 30-day review period", refs := [⟨UsLaw.Cfr.T18.«s340.1», "", none⟩], quote := "will be deemed conditionally accepted for" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.14», "c", some 2⟩, rules := [{ kind := .effect, who := "special permission", what := "deemed automatically granted", exc := ["Commission issues denial order"], when := "at end of 30-day period", quote := "deemed automatically granted at the end" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s341_15 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s341.15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s341.15», "a", some 0⟩, rules := [{ kind := .permission, who := "carrier", what := "file requests for section 4 relief", quote := "may file requests for relief from" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.15», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.15», "b/1", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "include names of carriers requesting relief", refs := [⟨UsLaw.Cfr.T18.«s341.15», "a", some 0⟩], quote := "must contain the following information" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.15», "b/2", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "include FERC tariff numbers and identify rates", refs := [⟨UsLaw.Cfr.T18.«s341.15», "a", some 0⟩], quote := "must contain the following information" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.15», "b/3", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "include complete statement justifying section 4 relief", refs := [⟨UsLaw.Cfr.T18.«s341.15», "a", some 0⟩], quote := "must contain the following information" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.15», "b/4", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "state that lower rates are reasonably compensatory", refs := [⟨UsLaw.Cfr.T18.«s341.15», "a", some 0⟩], quote := "must contain the following information" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.15», "b/5", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "include map showing pipelines and points", refs := [⟨UsLaw.Cfr.T18.«s341.15», "a", some 0⟩], quote := "must contain the following information" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.15», "c", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "file application concurrently with tariff publication filing", refs := [⟨UsLaw.Cfr.T18.«s341.15», "a", some 0⟩], quote := "must be filed concurrently with the" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.15», "d", some 8⟩, rules := [{ kind := .duty, who := "carrier", what := "state on title page rates contravene section 4", quote := "shall plainly state on the title" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.15», "e", some 9⟩, rules := [{ kind := .permission, who := "carrier", what := "round through rate to nearest 0.5 cent", amt := "$0.005", quote := "may round the resulting through rate" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s341_2 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s341.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s341.2», "a/1", some 1⟩, rules := [{ kind := .duty, who := "carrier", what := "serve tariff publications and justifications to each shipper and subscriber", refs := [⟨UsLaw.Cfr.T18.«s385.2010», "", none⟩], quote := "Carriers must serve tariff publications" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.2», "a/2", some 2⟩, rules := [{ kind := .duty, who := "customer or party entitled to service", what := "notify company of e-mail address for service", exc := ["customer seeks waiver of electronic service"], refs := [⟨UsLaw.Cfr.T18.«s341.2», "a/1", some 1⟩], quote := "must notify the company of" },
-        { kind := .permission, who := "customer or party entitled to service", what := "seek waiver of electronic service under Part 390", quote := "customer or party may seek" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.2», "b", some 3⟩, rules := [{ kind := .duty, who := "carrier", what := "file and post tariff publication 30 to 60 days before effective", exc := ["suspension, adoption, index", "different period authorized by Commission"], quote := "must be filed with the" },
-        { kind := .effect, who := "notice period", what := "begins first day after filing and ends day before effective date", quote := "notice period shall begin the" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.2», "c", some 4⟩, rules := [] }],
-    worded := [some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s341_3 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s341.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s341.3», "a", some 0⟩, rules := [{ kind := .permission, who := "filer", what := "file tariffs by dividing into sections or as entire document", quote := "Tariffs may be filed either" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.3», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.3», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.3», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "carrier", what := "place consecutive FERC tariff number and canceled tariff number on title page", quote := "FERC tariff number designation, in" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.3», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "carrier", what := "show corporate name of carrier on title page", quote := "corporate name of the carrier" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.3», "b/1/iii", some 5⟩, rules := [{ kind := .duty, who := "carrier", what := "show rate type and commodity on title page", quote := "type of rates, e.g., local" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.3», "b/1/iv", some 6⟩, rules := [{ kind := .duty, who := "carrier", what := "show governing tariffs on title page", quote := "Governing tariffs, e.g., separate" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.3», "b/1/v", some 7⟩, rules := [{ kind := .duty, who := "carrier", what := "show specific Commission order on title page", quote := "specific Commission order pursuant to" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.3», "b/1/vi", some 8⟩, rules := [{ kind := .duty, who := "carrier", what := "show issue date on lower left and effective date lower right", quote := "issue date, which must be" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.3», "b/1/vii", some 9⟩, rules := [{ kind := .duty, who := "carrier", what := "show expiration date on title page", cond := ["applicable"], quote := "expiration date, if applicable" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.3», "b/1/viii", some 10⟩, rules := [{ kind := .duty, who := "carrier", what := "show official name, address, compiler name and phone on title page", quote := "name of the issuing officer" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.3», "b/2", some 11⟩, rules := [{ kind := .duty, who := "carrier", what := "include table of contents in tariff", cond := ["tariff more than nine pages in length"], quote := "must contain a table of" },
-        { kind := .permission, who := "carrier", what := "include table of contents in tariff", cond := ["tariff less than 10 pages in length"], quote := "table of contents is optional" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.3», "b/3", some 12⟩, rules := [{ kind := .duty, who := "carrier", what := "include list of carriers participating in joint tariffs", quote := "list of carriers participating in" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.3», "b/4", some 13⟩, rules := [{ kind := .duty, who := "carrier", what := "include index of commodities in tariff publication", quote := "Index of Commodities" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.3», "b/5", some 14⟩, rules := [{ kind := .duty, who := "carrier", what := "include statements explaining proper application of rates and rules", quote := "These statements must explain the" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.3», "b/6/i", some 16⟩, rules := [{ kind := .duty, who := "carrier", what := "include all rules affecting rates or services in tariff publication", quote := "All rules affecting the rates" },
-        { kind := .duty, who := "carrier", what := "refer specifically to special rule in item or with rate", quote := "special rule affecting a particular" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.3», "b/6/ii", some 17⟩, rules := [{ kind := .duty, who := "carrier", what := "give each rule separate item number and distinctive title", quote := "Each rule must be given" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.3», "b/6/iii", some 18⟩, rules := [{ kind := .prohibition, who := "carrier", what := "include rules substituting for named rates in tariffs", exc := ["provided in § 341.10"], refs := [⟨UsLaw.Cfr.T18.«s341.10», "", none⟩], quote := "tariffs may not include any" },
-        { kind := .prohibition, who := "carrier", what := "provide traffic transported only by special agreement", quote := "Rules may not provide that" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.3», "b/6/iv", some 19⟩, rules := [{ kind := .permission, who := "carrier", what := "separately publish rules in general rules tariff", quote := "Rules may be separately published" },
-        { kind := .duty, who := "carrier", what := "refer specifically by FERC Tariff number to governing general rules tariff", when := "rate tariff does not contain rules", quote := "must make specific reference, by" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.3», "b/6/v", some 20⟩, rules := [{ kind := .duty, who := "joint carriers", what := "concur in separate governing rules tariff referred to by joint tariff", quote := "must be concurred in by" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.3», "b/7", some 21⟩, rules := [{ kind := .duty, who := "carrier", what := "state rates explicitly in cents or dollars and cents per unit", quote := "Rates must be stated explicitly" },
-        { kind := .duty, who := "carrier", what := "arrange origin and destination places simply and systematically", quote := "names or designations of the" },
-        { kind := .duty, who := "carrier", what := "clearly identify and explain related services performed with rates", quote := "related services performed by the" },
-        { kind := .prohibition, who := "carrier", what := "include duplicative or conflicting rates for same service", quote := "Duplicative or conflicting rates for" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.3», "b/8", some 22⟩, rules := [{ kind := .duty, who := "carrier", what := "state routing so actual routes may be ascertained", quote := "Routing over which the rates" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.3», "b/9", some 23⟩, rules := [{ kind := .duty, who := "carrier", what := "explain reference marks, abbreviations, and notes at end of publication", exc := ["Postal Service state abbreviations or common abbreviations"], quote := "must be explained at the" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.3», "b/10", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.3», "b/10/i", some 25⟩, rules := [{ kind := .duty, who := "carrier", what := "identify where changes made using specified designations, symbols, and formatting", quote := "All tariff publications must identify" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.3», "b/10/ii", some 26⟩, rules := [{ kind := .duty, who := "carrier", what := "show supplement number for reissued items and explain references at end", quote := "Reissued items must include in" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.3», "b/10/iii", some 27⟩, rules := [{ kind := .prohibition, who := "carrier", what := "use symbols and letter designations of (b)(10)(i) for other purpose", refs := [⟨UsLaw.Cfr.T18.«s341.3», "b/10/i", some 25⟩], quote := "must not be used for" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.3», "b/10/iv", some 28⟩, rules := [{ kind := .duty, who := "carrier", what := "indicate across-the-board change in distinctive type at top of page", when := "same change made in all or substantially all rates", quote := "that fact and the nature" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.3», "b/10/v", some 29⟩, rules := [{ kind := .duty, who := "carrier", what := "indicate cancellations and use prescribed symbols when omissions effect changes", refs := [⟨UsLaw.Cfr.T18.«s341.3», "b/10/i", some 25⟩], quote := "new tariff publication must indicate" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.3», "b/10/vi", some 30⟩, rules := [{ kind := .effect, who := "revisions to tariff provisions", what := "constitute tariff filing only if identified in filing", quote := "Only revisions to tariff provisions" },
-        { kind := .effect, who := "unmarked tariff revisions", what := "not considered part of filing nor accepted by Commission", quote := "are not considered part of" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.3», "b/11", some 31⟩, rules := [{ kind := .duty, who := "carrier", what := "consecutively number tariff publications", quote := "must be consecutively numbered" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31] }
-
-noncomputable def c_s341_4 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s341.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s341.4», "", none⟩, rules := [{ kind := .permission, who := "carrier", what := "file to amend or modify tariff during pendency of filing", quote := "carrier may file to amend" },
-        { kind := .effect, who := "amendment filing", what := "tolls notice period under § 341.2(b)", refs := [⟨UsLaw.Cfr.T18.«s341.2», "b", some 3⟩], quote := "Such filing will toll the" },
-        { kind := .effect, who := "amended filing", what := "becomes provisionally effective 31 days from original filing", quote := "filing becomes provisionally effective 31" },
-        { kind := .effect, who := "amended filing", what := "becomes fully effective 31 days from amendment date absent Commission action", quote := "fully effective 31 days from" }] }],
-    worded := [none] }
-
-noncomputable def c_s341_5 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s341.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s341.5», "", none⟩, rules := [{ kind := .duty, who := "carrier", what := "cancel tariffs when service or movement is terminated", quote := "Carriers must cancel tariffs when" },
-        { kind := .duty, who := "carrier", what := "state in tariff publication if service no longer in interstate commerce", quote := "tariff publication must so state" },
-        { kind := .duty, who := "carrier", what := "file cancellations within 30 days of service termination", quote := "Carrier must file such cancellations" }] }],
-    worded := [none] }
-
-noncomputable def c_s341_6 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s341.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s341.6», "", none⟩, rules := [{ kind := .duty, who := "succeeding company", what := "file and post adopted tariff in electronic format within 30 days", when := "tariff adopted due to acquisition, merger, or name change", refs := [⟨UsLaw.Cfr.T18.«s341.1», "", none⟩], quote := "succeeding company must file with" }] }],
-    worded := [none] }
-
-noncomputable def c_s341_7 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s341.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s341.7», "", none⟩, rules := [{ kind := .duty, who := "carrier", what := "show and maintain concurrences in tariff consistent with Part 341", quote := "Concurrences must be shown in" }] }],
-    worded := [none] }
-
-noncomputable def c_s341_8 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s341.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s341.8», "", none⟩, rules := [{ kind := .duty, who := "carrier", what := "publish in tariffs rules governing terminal services and all rate-affecting matters", quote := "Carriers must publish in their" }] }],
-    worded := [none] }
-
-noncomputable def c_s341_9 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s341.9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s341.9», "a", some 0⟩, rules := [{ kind := .duty, who := "carrier with more than two tariffs or concurrences", what := "post complete index of effective tariffs on public website", refs := [⟨UsLaw.Cfr.T18.«s341.9», "a/1", some 1⟩, ⟨UsLaw.Cfr.T18.«s341.9», "a/2", some 2⟩, ⟨UsLaw.Cfr.T18.«s341.9», "a/3", some 3⟩, ⟨UsLaw.Cfr.T18.«s341.9», "a/4", some 4⟩, ⟨UsLaw.Cfr.T18.«s341.9», "a/5", some 5⟩], quote := "Each carrier with more than" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.9», "a/1", some 1⟩, rules := [{ kind := .duty, who := "carrier", what := "show FERC Tariff number for each tariff in index", quote := "FERC Tariff number" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.9», "a/2", some 2⟩, rules := [{ kind := .duty, who := "carrier", what := "show full name of issuing carrier or agent in index", quote := "full name of the issuing" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.9», "a/3", some 3⟩, rules := [{ kind := .duty, who := "carrier", what := "show type of tariff and traffic description in index", quote := "type of tariff or description" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.9», "a/4", some 4⟩, rules := [{ kind := .duty, who := "carrier", what := "show whether tariff contains rates for non-pipeline transportation mode", quote := "Whether the tariff contains rates" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.9», "a/5", some 5⟩, rules := [{ kind := .duty, who := "carrier", what := "identify product shipped and origin and destination points in index", quote := "identify, for each tariff, the" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s341.9», "b", some 6⟩, rules := [{ kind := .duty, who := "carrier", what := "update index of tariffs within 90 days of change", quote := "must be updated within 90" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s342_0 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s342.0»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s342.0», "a", some 0⟩, rules := [{ kind := .effect, who := "rate change by oil pipeline", what := "governed by part 342", exc := ["paragraph (b) applies"], refs := [⟨UsLaw.Cfr.T18.«s342.0», "b", some 1⟩], quote := "shall be governed by this part" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s342.0», "b", some 1⟩, rules := [{ kind := .exemption, who := "Trans-Alaska Pipeline and delivering pipelines", what := "part 342 does not apply", quote := "This part shall not apply to" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s342_1 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s342.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s342.1», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s342.1», "a", some 0⟩, rules := [{ kind := .duty, who := "carrier", what := "establish initial rates pursuant to § 342.2", refs := [⟨UsLaw.Cfr.T18.«s342.2», "", none⟩], quote := "Must establish its initial rates subject" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s342.1», "b", some 1⟩, rules := [{ kind := .duty, who := "carrier", what := "change existing rates pursuant to § 342.3 or § 342.4", exc := ["directed otherwise by Commission"], refs := [⟨UsLaw.Cfr.T18.«s342.3», "", none⟩, ⟨UsLaw.Cfr.T18.«s342.4», "", none⟩], quote := "Must make any change in existing" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s342_2 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s342.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s342.2», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s342.2», "a", some 0⟩, rules := [{ kind := .duty, who := "carrier", what := "file cost, revenue, and throughput data", quote := "Filing cost, revenue, and throughput" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s342.2», "b", some 1⟩, rules := [{ kind := .duty, who := "carrier", what := "file sworn affidavit of agreement", refs := [⟨UsLaw.Cfr.T18.«s342.2», "a", some 0⟩], quote := "Filing a sworn affidavit that the" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s342_3 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s342.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s342.3», "a", some 0⟩, rules := [{ kind := .permission, who := "carrier", what := "change rate not exceeding ceiling level", refs := [⟨UsLaw.Cfr.T18.«s342.3», "b", some 1⟩, ⟨UsLaw.Cfr.T18.«s342.3», "d", some 3⟩], quote := "may be changed, at any time" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s342.3», "b", some 1⟩, rules := [{ kind := .duty, who := "carrier", what := "comply with Part 341 and provide transmittal details", refs := [⟨UsLaw.Cfr.T18.«s341.2», "c", some 4⟩], quote := "must comply with Part 341 of" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s342.3», "c", some 2⟩, rules := [{ kind := .definition, who := "index year", what := "period from July 1 to June 30", quote := "The index year is the period" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s342.3», "d/1", some 4⟩, rules := [{ kind := .duty, who := "carrier", what := "compute ceiling level by multiplying previous ceiling by index", refs := [⟨UsLaw.Cfr.T18.«s342.3», "d/2", some 5⟩], quote := "must compute the ceiling level for" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s342.3», "d/2", some 5⟩, rules := [{ kind := .effect, who := "index", what := "based on PPI-FG change over two calendar years", quote := "will be based on the change" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s342.3», "d/3", some 6⟩, rules := [{ kind := .duty, who := "carrier", what := "compute ceiling level and round to nearest hundredth cent", amt := "$0.0001", quote := "must compute the ceiling level each" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s342.3», "d/4", some 7⟩, rules := [{ kind := .duty, who := "carrier", what := "use December 31, 1994 rate for initial ceiling", when := "January 1, 1995 through June 30, 1995", refs := [⟨UsLaw.Cfr.T18.«s342.3», "d/1", some 4⟩], quote := "must use the rate in effect" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s342.3», "d/5", some 8⟩, rules := [{ kind := .effect, who := "initial or non-indexed rate", what := "constitutes applicable ceiling level for that index year", refs := [⟨UsLaw.Cfr.T18.«s342.3», "d/1", some 4⟩], quote := "will constitute the applicable ceiling level" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s342.3», "e", some 9⟩, rules := [{ kind := .duty, who := "carrier", what := "reduce rate below new ceiling level by July 1", when := "effective July 1 of index year", refs := [⟨UsLaw.Cfr.T18.«s342.3», "d", some 3⟩], quote := "that rate must be reduced to" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s342_4 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s342.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s342.4», "a", some 0⟩, rules := [{ kind := .permission, who := "carrier", what := "change rate based on cost of service", refs := [⟨UsLaw.Cfr.T18.«s342.3», "", none⟩], quote := "may change a rate pursuant to" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s342.4», "b", some 1⟩, rules := [{ kind := .permission, who := "carrier", what := "attempt to show lack of significant market power", refs := [⟨UsLaw.Cfr.T18.«s342.3», "", none⟩], quote := "may attempt to show that it" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s342.4», "c", some 2⟩, rules := [{ kind := .permission, who := "carrier", what := "change rate based on unanimous shipper settlement", refs := [⟨UsLaw.Cfr.T18.«s342.3», "", none⟩], quote := "may change a rate without regard" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s343_0 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s343.0»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s343.0», "a", some 0⟩, rules := [{ kind := .effect, who := "procedural matters in oil pipeline proceedings", what := "governed by part 385 Rules of Practice", exc := ["specified otherwise in part 343"], quote := "will govern procedural matters in oil" }] }],
-    worded := [some 0] }
-
-noncomputable def c_s343_1 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s343.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s343.1», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s343.1», "a", some 0⟩, rules := [{ kind := .definition, who := "Complaint", what := "filing challenging existing rate or practice under section 13(1)", quote := "Complaint means a filing challenging an" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s343.1», "b", some 1⟩, rules := [{ kind := .definition, who := "Protest", what := "filing challenging a tariff publication under section 15(7)", quote := "Protest means a filing, under section" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s343_2 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s343.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s343.2», "a", some 0⟩, rules := [{ kind := .effect, who := "oil pipeline proceedings", what := "governed by § 385.214 intervention rules", refs := [⟨UsLaw.Cfr.T18.«s385.214», "", none⟩], quote := "Section 385.214 of this chapter applies" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s343.2», "b", some 1⟩, rules := [{ kind := .right, who := "person with substantial economic interest", what := "file protest to tariff filing with verified statement", quote := "Only persons with a substantial economic" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s343.2», "c", some 2⟩, rules := [{ kind := .duty, who := "complainant or protestant", what := "allege specific grounds and comply with complaint rules", refs := [⟨UsLaw.Cfr.T18.«s342.3», "", none⟩, ⟨UsLaw.Cfr.T18.«s342.4», "c", some 2⟩, ⟨UsLaw.Cfr.T18.«s385.206», "", none⟩], quote := "must allege reasonable grounds for asserting" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s343_3 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s343.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s343.3», "a", some 0⟩, rules := [{ kind := .duty, who := "protestant", what := "file protest within 15 days of tariff filing", when := "not later than 15 days after", quote := "must be filed not later than" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s343.3», "b", some 1⟩, rules := [{ kind := .permission, who := "carrier", what := "file response to protest within 5 days", when := "no later than 5 days from", quote := "may file a response to a" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s343.3», "c", some 2⟩, rules := [{ kind := .duty, who := "Commission", what := "determine whether to suspend tariff and investigate", when := "before effective date or within 30 days", quote := "Commission will determine whether to suspend" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s343.3», "d", some 3⟩, rules := [{ kind := .effect, who := "investigation", what := "automatically terminated upon withdrawal of protests", quote := "automatically terminates the investigation" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s343_4 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s343.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s343.4», "a", some 0⟩, rules := [{ kind := .duty, who := "carrier", what := "file answer to complaint within 20 days", when := "within 20 days after filing", quote := "must file an answer to a" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s343.4», "b", some 1⟩, rules := [{ kind := .effect, who := "Commission action on complaint", what := "limited to issues raised in complaint", quote := "will be limited to the issues" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s343_5 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s343.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s343.5», "", none⟩, rules := [{ kind := .power, who := "Commission or decisional authority", what := "require parties to enter good faith negotiations", refs := [⟨UsLaw.Cfr.T18.«s385.603», "", none⟩], quote := "may require parties to enter into" }] }],
-    worded := [none] }
-
-noncomputable def c_s344_1 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s344.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s344.1», "", none⟩, rules := [{ kind := .effect, who := "part 344 provisions", what := "apply to pipeline quotations or tenders to Government", exc := ["disclosure would endanger national security"], quote := "will apply to quotations or tenders" }] }],
-    worded := [none] }
-
-noncomputable def c_s344_2 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s344.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s344.2», "a", some 0⟩, rules := [{ kind := .duty, who := "carrier", what := "submit quotation to Commission concurrently with agency submittal", quote := "must be submitted to the Commission" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s344.2», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s344.2», "c/1", some 3⟩, rules := [{ kind := .duty, who := "carrier", what := "file quotation with specified transmittal letter", quote := "must be filed with a letter" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s344.2», "c/2", some 4⟩, rules := [{ kind := .duty, who := "carrier", what := "file electronically consistent with regulations", refs := [⟨UsLaw.Cfr.T18.«s341.1», "", none⟩, ⟨UsLaw.Cfr.T18.«s341.2», "", none⟩], quote := "must be filed electronically consistent with" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s344.2», "d", some 5⟩, rules := [{ kind := .duty, who := "carrier", what := "number filed copies consecutively", quote := "must be numbered consecutively" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s344.2», "e", some 6⟩, rules := [{ kind := .duty, who := "carrier", what := "cancel prior document number under new document number", quote := "must, by a statement shown immediately" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s346_1 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s346.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s346.1», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s346.1», "a", some 0⟩, rules := [{ kind := .duty, who := "carrier", what := "file conforming letter of transmittal", refs := [⟨UsLaw.Cfr.T18.«s341.2», "c", some 4⟩, ⟨UsLaw.Cfr.T18.«s342.4», "a", some 0⟩], quote := "conforms to §§ 341.2(c) and 342.4(a)" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s346.1», "b", some 1⟩, rules := [{ kind := .duty, who := "carrier", what := "file proposed tariff", refs := [⟨UsLaw.Cfr.T18.«s341.1», "", none⟩, ⟨UsLaw.Cfr.T18.«s341.2», "", none⟩], quote := "The proposed tariff; and" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s346.1», "c", some 2⟩, rules := [{ kind := .duty, who := "carrier", what := "file statements and supporting workpapers", refs := [⟨UsLaw.Cfr.T18.«s346.2», "", none⟩], quote := "set forth in § 346.2" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s346_2 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s346.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s346.2», "", none⟩, rules := [{ kind := .duty, who := "filing carrier", what := "file specified statements, schedules, and workpapers based on appropriate test period", refs := [⟨UsLaw.Cfr.T18.«s342.2», "a", some 0⟩, ⟨UsLaw.Cfr.T18.«s342.4», "a", some 0⟩, ⟨UsLaw.Cfr.T18.«s342.0», "b", some 1⟩], quote := "must file the following statements" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s346.2», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s346.2», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "base period", what := "consist of 12 consecutive months of actual experience adjusted for nonrecurring items", quote := "must consist of 12 consecutive months" },
-        { kind := .permission, who := "filing carrier", what := "include appropriate normalizing adjustments in lieu of nonrecurring items", quote := "may include appropriate normalizing adjustments" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s346.2», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "test period", what := "consist of base period adjusted for known and measurable changes", quote := "must consist of a base period" },
-        { kind := .power, who := "Commission", what := "allow reasonable deviation from prescribed test period for good cause", quote := "Commission may allow reasonable deviation" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s346.2», "a/2", some 4⟩, rules := [{ kind := .permission, who := "carrier with less than 12 months' experience", what := "use test period of 12 consecutive months ending within one year", quote := "test period may consist of" },
-        { kind := .power, who := "Commission", what := "allow reasonable deviation from prescribed test period for good cause", quote := "Commission may allow reasonable deviation" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s346.2», "a/3", some 5⟩, rules := [{ kind := .effect, who := "test period", what := "be based on 12-month projection of costs and revenues", quote := "test period will be based" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s346.2», "b", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s346.2», "b/1", some 7⟩, rules := [{ kind := .duty, who := "cost-of-service summary schedule", what := "contain total carrier cost of service for test period", quote := "Total carrier cost of service" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s346.2», "b/2", some 8⟩, rules := [{ kind := .duty, who := "cost-of-service summary schedule", what := "contain throughput for test period in barrels and barrel-miles", quote := "Throughput for the test period" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s346.2», "b/3", some 9⟩, rules := [{ kind := .duty, who := "cost-of-service summary schedule", what := "include proposed rates, permitted rates, and projected revenues", cond := ["filing pursuant to § 342.4(a)"], refs := [⟨UsLaw.Cfr.T18.«s342.4», "a", some 0⟩, ⟨UsLaw.Cfr.T18.«s342.3», "", none⟩], quote := "schedule must include the proposed" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s346.2», "c", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s346.2», "c/1", some 11⟩, rules := [{ kind := .duty, who := "Statement A", what := "summarize total cost of service developed from Statements B through G", refs := [⟨UsLaw.Cfr.T18.«s346.2», "c/2", some 12⟩, ⟨UsLaw.Cfr.T18.«s346.2», "c/3", some 13⟩, ⟨UsLaw.Cfr.T18.«s346.2», "c/4", some 14⟩, ⟨UsLaw.Cfr.T18.«s346.2», "c/5", some 15⟩, ⟨UsLaw.Cfr.T18.«s346.2», "c/6", some 16⟩, ⟨UsLaw.Cfr.T18.«s346.2», "c/7", some 17⟩], quote := "Statement A—total cost of service" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s346.2», "c/2", some 12⟩, rules := [{ kind := .duty, who := "Statement B", what := "set forth operation, maintenance, administration and general, and depreciation expenses", quote := "Statement B—operation and maintenance expense" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s346.2», "c/3", some 13⟩, rules := [{ kind := .duty, who := "Statement C", what := "set forth rate base, claimed rate of return, and return application", refs := [⟨UsLaw.Cfr.T18.«s346.2», "c/5", some 15⟩], quote := "Statement C—overall return on rate" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s346.2», "c/4", some 14⟩, rules := [{ kind := .duty, who := "Statement D", what := "set forth income tax computation and specified derivation items", quote := "Statement D—income taxes" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s346.2», "c/5", some 15⟩, rules := [{ kind := .duty, who := "Statement E", what := "set forth return rate base with specified beginning balances and adjustments", quote := "Statement E—rate base" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s346.2», "c/6", some 16⟩, rules := [{ kind := .duty, who := "Statement F", what := "set forth computation of allowances for funds used during construction", quote := "Statement F—allowance for funds used" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s346.2», "c/7", some 17⟩, rules := [{ kind := .duty, who := "Statement G", what := "set forth gross revenues under effective and proposed rates", refs := [⟨UsLaw.Cfr.T18.«s342.3», "", none⟩], quote := "Statement G—revenues" }] }],
-    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s346_3 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s346.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s346.3», "a", some 0⟩, rules := [{ kind := .duty, who := "carrier with recorded asset retirement obligations", what := "provide schedule identifying cost components included in cost of service", refs := [⟨UsLaw.Cfr.T18.«s346.2», "", none⟩], quote := "must provide a schedule" },
-        { kind := .prohibition, who := "carrier with recorded asset retirement obligations", what := "reflect asset retirement obligations impacting rate base calculation in rates", quote := "may not be reflected in rates" },
-        { kind := .duty, who := "carrier with recorded asset retirement obligations", what := "remove rate-base-impacting asset retirement obligations via single adjustment", quote := "must be removed from the rate" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s346.3», "b", some 1⟩, rules := [{ kind := .duty, who := "carrier seeking recovery of nonrate base asset retirement costs", what := "provide detailed study supporting amounts proposed in rates", refs := [⟨UsLaw.Cfr.T18.«s346.2», "", none⟩], quote := "must provide, with its filing" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s346.3», "c", some 2⟩, rules := [{ kind := .duty, who := "carrier not seeking recovery of recorded asset retirement costs", what := "remove all asset retirement obligation cost components from cost of service", quote := "must remove all asset retirement obligations" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s347_1 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s347.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s347.1», "a", some 0⟩, rules := [{ kind := .procedure, who := "person requesting depreciation rates", what := "file request with Secretary of the Commission", quote := "must be made with the Secretary" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s347.1», "b", some 1⟩, rules := [{ kind := .procedure, who := "filer under Part 347", what := "make filings electronically", refs := [⟨UsLaw.Cfr.T18.«s341.1», "", none⟩, ⟨UsLaw.Cfr.T18.«s341.2», "", none⟩], quote := "must be made electronically pursuant" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s347.1», "c", some 2⟩, rules := [{ kind := .duty, who := "transmittal letter", what := "describe proposed change and certify transmittal sent to shippers and subscribers", refs := [⟨UsLaw.Cfr.T18.«s347.1», "e", some 6⟩], quote := "Letters of transmittal must give" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s347.1», "d/1", some 4⟩, rules := [{ kind := .duty, who := "carrier", what := "use first-instance proposed depreciation rates until accepted or modified", quote := "must be used until they are" },
-        { kind := .duty, who := "carrier", what := "continue using existing depreciation rates until proposed revisions approved or modified", quote := "must continue to be used until" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s347.1», "d/2", some 5⟩, rules := [{ kind := .duty, who := "carrier", what := "provide detailed information justifying proposed new or changed depreciation rates", quote := "must provide information in sufficient detail" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s347.1», "e", some 6⟩, rules := [{ kind := .duty, who := "filer", what := "provide specified justification information in format protecting individual shippers", refs := [⟨UsLaw.Cfr.T18.«s347.1», "e/1", some 7⟩, ⟨UsLaw.Cfr.T18.«s347.1», "e/2", some 8⟩, ⟨UsLaw.Cfr.T18.«s347.1», "e/3", some 9⟩, ⟨UsLaw.Cfr.T18.«s347.1», "e/4", some 10⟩, ⟨UsLaw.Cfr.T18.«s347.1», "e/5", some 11⟩], quote := "must be provided as justification" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s347.1», "e/1", some 7⟩, rules := [{ kind := .duty, who := "filer", what := "provide brief summary of general principles supporting proposed depreciation rates", quote := "A brief summary relating to" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s347.1», "e/2", some 8⟩, rules := [{ kind := .duty, who := "filer", what := "provide explanation of pipeline organization, ownership, and operation", quote := "An explanation of the organization" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s347.1», "e/3", some 9⟩, rules := [{ kind := .duty, who := "filer", what := "provide table of proposed depreciation rates by account", quote := "A table of the proposed" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s347.1», "e/4", some 10⟩, rules := [{ kind := .duty, who := "filer", what := "provide explanation of average remaining life on physical and economic bases", quote := "An explanation of the average" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s347.1», "e/5", some 11⟩, rules := [{ kind := .duty, who := "filer", what := "submit specified background data concurrently with depreciation rate request", exc := ["information is not applicable"], refs := [⟨UsLaw.Cfr.T18.«s347.1», "e/5/i", some 12⟩, ⟨UsLaw.Cfr.T18.«s347.1», "e/5/ii", some 13⟩, ⟨UsLaw.Cfr.T18.«s347.1», "e/5/iii", some 14⟩, ⟨UsLaw.Cfr.T18.«s347.1», "e/5/iv", some 15⟩, ⟨UsLaw.Cfr.T18.«s347.1», "e/5/v", some 16⟩, ⟨UsLaw.Cfr.T18.«s347.1», "e/5/vi", some 17⟩, ⟨UsLaw.Cfr.T18.«s347.1», "e/5/vii", some 18⟩, ⟨UsLaw.Cfr.T18.«s347.1», "e/5/viii", some 19⟩, ⟨UsLaw.Cfr.T18.«s347.1», "e/5/ix", some 20⟩, ⟨UsLaw.Cfr.T18.«s347.1», "e/5/x", some 21⟩, ⟨UsLaw.Cfr.T18.«s347.1», "e/5/xi", some 22⟩], quote := "background data must be submitted" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s347.1», "e/5/i", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s347.1», "e/5/ii", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s347.1», "e/5/iii", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s347.1», "e/5/iv", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s347.1», "e/5/v", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s347.1», "e/5/vi", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s347.1», "e/5/vii", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s347.1», "e/5/viii", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s347.1», "e/5/ix", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s347.1», "e/5/x", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s347.1», "e/5/xi", some 22⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
-
-noncomputable def c_s348_1 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s348.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s348.1», "a", some 0⟩, rules := [{ kind := .duty, who := "carrier seeking market power determination", what := "file and provide application including statement of position and required information", refs := [⟨UsLaw.Cfr.T18.«s342.4», "b", some 1⟩, ⟨UsLaw.Cfr.T18.«s348.1», "c", some 2⟩], quote := "must file and provide an application" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s348.1», "b", some 1⟩, rules := [{ kind := .duty, who := "carrier", what := "include executive summary and material facts statement citing supporting materials", refs := [⟨UsLaw.Cfr.T18.«s348.1», "a", some 0⟩], quote := "statement of position required by" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s348.1», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s348.1», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Statement A", what := "describe relevant geographic origin and destination markets and method selection", quote := "Statement A—geographic market" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s348.1», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Statement B", what := "identify product markets and explain appropriateness of product definition", quote := "Statement B—product market" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s348.1», "c/3", some 5⟩, rules := [{ kind := .duty, who := "Statement C", what := "describe carrier's own facilities and services in relevant markets", refs := [⟨UsLaw.Cfr.T18.«s348.1», "c/1", some 3⟩, ⟨UsLaw.Cfr.T18.«s348.1», "c/2", some 4⟩], quote := "Statement C—the carrier's facilities" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s348.1», "c/4", some 6⟩, rules := [{ kind := .duty, who := "Statement D", what := "describe available competitive transportation alternatives and other constraining competition", quote := "Statement D—competitive alternatives" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s348.1», "c/5", some 7⟩, rules := [{ kind := .duty, who := "Statement E", what := "describe potential competition and competitor data in relevant markets", quote := "Statement E—potential competition" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s348.1», "c/6", some 8⟩, rules := [{ kind := .duty, who := "Statement F", what := "include maps showing facilities, service points, flow direction, terminals, and alternatives", quote := "Statement F—maps" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s348.1», "c/7", some 9⟩, rules := [{ kind := .duty, who := "Statement G", what := "set forth market concentration calculations, market share, and other power measures", quote := "Statement G—market power measures" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s348.1», "c/8", some 10⟩, rules := [{ kind := .duty, who := "Statement H", what := "describe any other pertinent factors bearing on lack of market power", quote := "Statement H—other factors" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s348.1», "c/9", some 11⟩, rules := [{ kind := .duty, who := "Statement I", what := "include sworn proposed testimony supporting application", quote := "Statement I—prepared testimony" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s348_2 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s348.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s348.2», "a", some 0⟩, rules := [{ kind := .procedure, who := "filer under Part 348", what := "file electronically and request privileged treatment in accordance with regulations", refs := [⟨UsLaw.Cfr.T18.«s341.1», "", none⟩, ⟨UsLaw.Cfr.T18.«s341.2», "", none⟩, ⟨UsLaw.Cfr.T18.«s388.112», "", none⟩], quote := "must be made electronically pursuant" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s348.2», "b", some 1⟩, rules := [{ kind := .duty, who := "carrier", what := "provide transmittal letter and proposed protective agreement to shippers and subscribers", when := "on or before filing transmission date", quote := "must provide a copy of its" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s348.2», "c", some 2⟩, rules := [{ kind := .duty, who := "letter of transmittal", what := "describe filing, identify rates, specify waiver requests, and be certified", refs := [⟨UsLaw.Cfr.T18.«s341.1», "b", some 1⟩], quote := "letter of transmittal must describe" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s348.2», "d", some 3⟩, rules := [{ kind := .procedure, who := "interested person", what := "request complete application in writing with executed protective agreement", when := "within 20 days after filing", refs := [⟨UsLaw.Cfr.T18.«s385.212», "", none⟩], quote := "must make a written request to" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s348.2», "e", some 4⟩, rules := [{ kind := .duty, who := "carrier", what := "provide complete application copy to requesting person", when := "within 7 days after request receipt", quote := "must provide a copy of the" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s348.2», "f", some 5⟩, rules := [{ kind := .procedure, who := "carrier", what := "provide copies by first-class mail or agreed written transmission means", refs := [⟨UsLaw.Cfr.T18.«s348.2», "b", some 1⟩, ⟨UsLaw.Cfr.T18.«s348.2», "e", some 4⟩], quote := "must provide copies as required" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s348.2», "g", some 6⟩, rules := [{ kind := .procedure, who := "person intervening or protesting", what := "file intervention or protest pursuant to regulations", when := "within 60 days after filing", refs := [⟨UsLaw.Cfr.T18.«s343.2», "a", some 0⟩, ⟨UsLaw.Cfr.T18.«s343.2», "b", some 1⟩, ⟨UsLaw.Cfr.T18.«s343.3», "a", some 0⟩], quote := "Any intervention or protest to the" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s348.2», "h", some 7⟩, rules := [{ kind := .duty, who := "protesting person", what := "set forth detailed grounds opposing carrier application in protest", refs := [⟨UsLaw.Cfr.T18.«s348.1», "c", some 2⟩], quote := "must set forth in detail the" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s348.2», "h/i", some 8⟩, rules := [{ kind := .duty, who := "Commission", what := "issue order summarily ruling or establishing additional procedures and investigation scope", when := "after protest filing deadline expires", quote := "Commission will issue an order in" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s349_1 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s349.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s349.1», "", none⟩, rules := [{ kind := .duty, who := "Commission staff", what := "provide deficiency notice, audit report, or similar document to audited person", quote := "document shall be provided to the" },
-        { kind := .duty, who := "audited person", what := "timely indicate in written response any disputed findings or proposed remedies", when := "within 15 days or additional time", quote := "audited person shall have 15 days" },
-        { kind := .power, who := "Commission", what := "grant motion for additional time to respond to audit staff", cond := ["good cause shown"], quote := "motion shall be granted for good" },
-        { kind := .prohibition, who := "Commission", what := "address disputed findings or proposed remedies on merits in initial order", quote := "note, but not address on the" },
-        { kind := .duty, who := "Commission", what := "provide audited person 30 days to respond to initial order", amt := "30 days", quote := "Commission shall provide the audited person" }] }],
-    worded := [none] }
-
-noncomputable def c_s349_2 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s349.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s349.2», "", none⟩, rules := [{ kind := .permission, who := "audited person", what := "acquiesce in findings and remedies or challenge by requesting review", quote := "audited person may: Acquiesce" },
-        { kind := .power, who := "Commission", what := "issue order approving findings and remedies or take other action", cond := ["audited person acquiesces"], quote := "Commission may issue an order approving" }] }],
-    worded := [none] }
-
-noncomputable def c_s349_3 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s349.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s349.3», "", none⟩, rules := [{ kind := .duty, who := "Commission", what := "issue notice setting memorandum schedule", when := "audited person requests shortened procedure", refs := [⟨UsLaw.Cfr.T18.«s349.1», "", none⟩], quote := "Commission shall thereupon issue a notice" },
-        { kind := .procedure, who := "electing person and interested entities", what := "file initial memorandum addressing relevant facts and law", when := "within 45 days of notice", quote := "shall file, within 45 days" },
-        { kind := .procedure, who := "participant who filed initial memorandum", what := "file reply memorandum", when := "within 20 days of initial due date", quote := "Reply memoranda shall be filed within" },
-        { kind := .prohibition, who := "non-initial memorandum filer", what := "file reply memorandum under shortened procedure", quote := "Only participants who filed initial memoranda" },
-        { kind := .effect, who := "filing under shortened procedure", what := "be governed by subpart T of part 385", quote := "Subpart T of part 385 of" },
-        { kind := .permission, who := "audited person", what := "file motion requesting trial-type hearing if party raises new issues", when := "within 20 days after reply deadline", quote := "may file a motion with the" },
-        { kind := .permission, who := "party to shortened procedure and Commission staff", what := "file response to motion for trial-type hearing", quote := "Commission staff may file responses to" },
-        { kind := .power, who := "Commission", what := "determine some or all issues be litigated in trial-type hearing", quote := "Commission may determine that some or" }] }],
-    worded := [none] }
-
-noncomputable def c_s349_4 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s349.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s349.4», "", none⟩, rules := [{ kind := .duty, who := "memorandum filer", what := "submit memorandum complete in itself and formatted as brief", refs := [⟨UsLaw.Cfr.T18.«s385.706», "", none⟩], quote := "Each copy of such memorandum must" }] }],
-    worded := [none] }
-
-noncomputable def c_s349_5 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s349.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s349.5», "", none⟩, rules := [{ kind := .duty, who := "person having knowledge of memorandum facts", what := "swear to facts in affidavit affirmatively showing knowledge", quote := "facts stated in the memorandum must" }] }],
-    worded := [none] }
-
-noncomputable def c_s349_6 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s349.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s349.6», "", none⟩, rules := [{ kind := .power, who := "Commission", what := "determine matter on submitted facts and arguments", cond := ["no formal hearing is had"], quote := "matter in issue will be determined" }] }],
-    worded := [none] }
-
-noncomputable def c_s349_7 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s349.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s349.7», "", none⟩, rules := [{ kind := .duty, who := "Commission", what := "assign proceeding for hearing under subpart E", cond := ["person does not consent to shortened procedure"], exc := ["there are no material facts in dispute"], quote := "will assign the proceeding for hearing" },
-        { kind := .power, who := "Commission", what := "set proceeding for hearing in its discretion", quote := "set the proceeding for hearing" }] }],
-    worded := [none] }
-
-noncomputable def c_s351_1 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s351.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s351.1», "", none⟩, rules := [{ kind := .permission, who := "Carriers", what := "publish financial statements based on GAAP in certain reports", exc := ["in reports to this Commission"], quote := "may prepare and publish financial statements" }] }],
-    worded := [none] }
-
-noncomputable def c_s356_1 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s356.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s356.1», "", none⟩, rules := [{ kind := .purpose, who := "Commission", what := "promulgate regulations governing preservation of records by oil pipelines", quote := "prescribed and promulgated as the regulations" },
-        { kind := .effect, who := "regulations in this part", what := "enforceable when oil pipeline becomes subject to Commission jurisdiction", quote := "enforceable as of the date" }] }],
-    worded := [none] }
-
-noncomputable def c_s356_2 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s356.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s356.2», "a/1", some 1⟩, rules := [{ kind := .effect, who := "regulations in this part", what := "apply to records prepared by or for oil pipelines", quote := "apply to all books of account" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s356.2», "a/2", some 2⟩, rules := [{ kind := .effect, who := "regulations in this part", what := "do not excuse compliance with other lawful governmental requirements", quote := "must not be construed as excusing" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s356.2», "a/3", some 3⟩, rules := [{ kind := .duty, who := "oil pipeline companies", what := "retain records for longer period if regulations differ", quote := "retained for the longer of the" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s356.2», "a/4", some 4⟩, rules := [{ kind := .permission, who := "oil pipeline companies", what := "destroy duplicate copies of records at any time", exc := ["otherwise specified in § 356.3", "duplicates contain significant information not on originals"], refs := [⟨UsLaw.Cfr.T18.«s356.2», "a/4", some 4⟩], quote := "duplicate copies of records may be" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s356.2», "a/5", some 5⟩, rules := [{ kind := .permission, who := "oil pipeline companies", what := "destroy records not listed in schedule", exc := ["used in lieu of listed records"], quote := "destroyed at the option of the" },
-        { kind := .duty, who := "oil pipeline companies", what := "preserve unlisted substitute or new function records appropriately", cond := ["records used in lieu of listed ones"], quote := "must be preserved for the periods" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s356.2», "a/6", some 6⟩, rules := [{ kind := .power, who := "Commission", what := "authorize shorter retention periods or grant waivers", refs := [⟨UsLaw.Cfr.T18.«s356.2», "a/6", some 6⟩], quote := "authorize shorter retention periods for any" },
-        { kind := .duty, who := "oil pipeline companies", what := "demonstrate required grounds in request for waiver or shorter retention", quote := "must show that the longer retention" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s356.2», "b", some 7⟩, rules := [{ kind := .duty, who := "Each oil pipeline company", what := "designate persons to supervise preservation and destruction program", quote := "must designate one or more persons" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s356.2», "c", some 8⟩, rules := [{ kind := .duty, who := "Each oil pipeline company", what := "provide reasonable protection and suitable storage spaces for records", quote := "must provide reasonable protection for records" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s356.2», "d/1", some 10⟩, rules := [{ kind := .right, who := "Each oil pipeline company", what := "select its own storage media", quote := "flexibility to select its own storage" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s356.2», "d/2", some 11⟩, rules := [{ kind := .duty, who := "Each oil pipeline company", what := "ensure storage media life expectancy matches required retention period", exc := ["quality transfer occurs with no data loss"], refs := [⟨UsLaw.Cfr.T18.«s356.2», "d/2", some 11⟩], quote := "must have a life expectancy at" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s356.2», "d/3", some 12⟩, rules := [{ kind := .duty, who := "Each oil pipeline company", what := "implement and document internal control procedures for machine readable media", quote := "implement internal control procedures that assure" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s356.2», "e", some 13⟩, rules := [{ kind := .permission, who := "Oil pipeline companies", what := "use any appropriate method to destroy permitted records", quote := "may use any appropriate method to" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s356.2», "f", some 14⟩, rules := [{ kind := .duty, who := "oil pipeline companies", what := "file certified statement regarding premature destruction or loss", when := "within 90 days of discovery", quote := "must be filed with the Commission" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s356.2», "g", some 15⟩, rules := [{ kind := .definition, who := "“Destroy at option”", what := "authorization for destruction at management discretion subject to limitations", quote := "constitutes authorization for destruction of records" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s356.2», "h", some 16⟩, rules := [{ kind := .duty, who := "Oil pipeline companies", what := "assure availability of associated company service records under § 356.3", refs := [⟨UsLaw.Cfr.T18.«s356.2», "h", some 16⟩], quote := "assure the availability of records of" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s356.2», "i", some 17⟩, rules := [{ kind := .duty, who := "Oil pipeline companies", what := "arrange, file, and index records for Commission review", quote := "arrange, file, and index records so" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s356.2», "j", some 18⟩, rules := [{ kind := .duty, who := "oil pipeline company", what := "retain records supporting costs and adjustments in rate cases", cond := ["intending to reflect costs or retired plant"], refs := [⟨UsLaw.Cfr.T18.«s356.2», "j", some 18⟩], quote := "retain the appropriate records to support" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s356.2», "k", some 19⟩, rules := [{ kind := .duty, who := "oil pipeline company", what := "retain all relevant records during pending litigation or proceedings", cond := ["involved in litigation or governmental proceeding"], quote := "must retain all relevant records" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s356.2», "l", some 20⟩, rules := [{ kind := .permission, who := "liquidating companies", what := "destroy records after business discontinued and company completely liquidated", when := "dissolution is final and transactions completed", quote := "may be destroyed after business is" },
-        { kind := .duty, who := "successor company", what := "preserve records of merged company in accordance with regulations", cond := ["company is merged under Commission jurisdiction"], quote := "successor company must preserve records of" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s356.2», "m", some 21⟩, rules := [{ kind := .duty, who := "oil pipeline companies", what := "retain life or mortality study data for specified duration", amt := "25 years or 10 years after retirement", quote := "must be retained for 25 years" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
-
-noncomputable def c_s356_3 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s356.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s356.3», "", none⟩, rules := [{ kind := .duty, who := "oil pipeline companies", what := "preserve records according to the retention schedule", refs := [⟨UsLaw.Cfr.T18.«s356.2», "", none⟩], quote := "Schedule of Records and Periods of" }] }],
-    worded := [none] }
-
-noncomputable def c_s357_1 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s357.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s357.1», "", none⟩, rules := [{ kind := .duty, who := "All common carriers by pipeline", what := "file annual report covering preceding calendar year", when := "on or before March 31 annually", quote := "required hereinafter to file in the" }] }],
-    worded := [none] }
-
-noncomputable def c_s357_2 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s357.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s357.2», "a/1", some 1⟩, rules := [{ kind := .duty, who := "pipeline carrier", what := "file FERC Form No. 6", cond := ["jurisdictional operating revenues $500,000 or more past 3 years"], amt := "$500,000", quote := "must prepare and file with the" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s357.2», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Oil pipeline carriers", what := "file pages 1, 301, and 700 of Form No. 6", cond := ["revenues between $350,000 and $500,000 past 3 years"], amt := "$350,000 to $500,000", quote := "prepare and file pages 301" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s357.2», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Oil pipeline carriers", what := "file pages 1 and 700 of Form No. 6", cond := ["revenues $350,000 or less past 3 years"], amt := "$350,000", quote := "prepare and file page 700" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s357.2», "b/1", some 5⟩, rules := [{ kind := .duty, who := "pipeline carrier", what := "file annual report for year ending December 31, 2004", when := "on April 25, 2005", quote := "must be filed on April 25," }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s357.2», "b/2", some 6⟩, rules := [{ kind := .duty, who := "pipeline carrier", what := "file annual report for each year after 2004", when := "on April 18 of subsequent year", quote := "must be filed on April 18" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s357.2», "c/1", some 8⟩, rules := [{ kind := .procedure, who := "pipeline carrier", what := "file report properly completed and verified pursuant to § 385.2011", refs := [⟨UsLaw.Cfr.T18.«s385.2011», "", none⟩], quote := "must be filed as prescribed in" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s357.2», "c/2", some 9⟩, rules := [{ kind := .duty, who := "pipeline carrier", what := "retain copy of annual report in files", quote := "copy of the report must be" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s357.2», "c/3", some 10⟩, rules := [{ kind := .duty, who := "pipeline carrier", what := "file form in electronic format only", when := "beginning report year 2002", refs := [⟨UsLaw.Cfr.T18.«s385.2011», "", none⟩], quote := "filed in electronic format only pursuant" }] }],
-    worded := [some 1, some 2, some 3, some 5, some 6, some 8, some 9, some 10] }
-
-noncomputable def c_s357_3 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s357.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s357.3», "a", some 0⟩, rules := [{ kind := .duty, who := "oil pipeline company", what := "file FERC Form No. 73", cond := ["requesting rates under part 347 or directed"], quote := "Any oil pipeline company requesting new" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s357.3», "b", some 1⟩, rules := [{ kind := .procedure, who := "oil pipeline company", what := "submit service life data concurrently with filing or as directed", quote := "reported to the Commission by an" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s357.3», "c", some 2⟩, rules := [{ kind := .procedure, who := "oil pipeline company", what := "submit data in prescribed format per Form No. 73", quote := "format and data which must be" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s357_4 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s357.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s357.4», "a", some 0⟩, rules := [{ kind := .effect, who := "FERC Form No. 6-Q", what := "prescribed for reporting quarter ending March 31, 2004 onwards", quote := "designated as FERC Form No. 6-Q, is" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s357.4», "b", some 1⟩, rules := [{ kind := .duty, who := "Each oil pipeline company", what := "prepare and file FERC Form No. 6-Q", quote := "must prepare and file with the" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s357.4», "b/i", some 2⟩, rules := [{ kind := .duty, who := "Each oil pipeline company", what := "file quarterly report for Q1 2004", when := "on or before July 23, 2004", quote := "must be filed on or before July" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s357.4», "b/ii", some 3⟩, rules := [{ kind := .duty, who := "Each oil pipeline company", what := "file quarterly report for Q2 2004", when := "on or before September 22, 2004", quote := "must be filed on or before September" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s357.4», "b/iii", some 4⟩, rules := [{ kind := .duty, who := "Each oil pipeline company", what := "file quarterly report for Q3 2004", when := "on or before December 23, 2004", quote := "must be filed on or before December" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s357.4», "b/iv", some 5⟩, rules := [{ kind := .duty, who := "Each oil pipeline company", what := "file quarterly report for Q1 2005", when := "on or before June 13, 2005", quote := "must be filed on or before June" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s357.4», "b/v", some 6⟩, rules := [{ kind := .procedure, who := "Each oil pipeline company", what := "complete, verify, and file report electronically under § 385.2011", refs := [⟨UsLaw.Cfr.T18.«s385.2011», "", none⟩], quote := "filed as prescribed in § 385.2011" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s357.4», "b/vi", some 7⟩, rules := [{ kind := .duty, who := "Each oil pipeline company", what := "file quarterly report for Q2 2005", when := "on or before September 12, 2005", quote := "must be filed on or before September" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s357.4», "b/vii", some 8⟩, rules := [{ kind := .duty, who := "Each oil pipeline company", what := "file subsequent quarterly financial reports", when := "within 70 days from quarter end", quote := "filed within 70 days from the" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s357.4», "b/viii", some 9⟩, rules := [{ kind := .duty, who := "Each oil pipeline company", what := "file quarterly report for Q3 2005", when := "on or before December 13, 2005", quote := "must be filed on or before December" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s357_5 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s357.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s357.5», "", none⟩, rules := [{ kind := .duty, who := "Oil pipeline companies", what := "file cash management agreements and documentation of program entry", when := "within 10 days of effective date/entry", refs := [⟨UsLaw.Cfr.T18.«s357.2», "", none⟩], quote := "must file these agreements with the" },
-        { kind := .duty, who := "Oil pipeline companies", what := "file subsequent changes to cash management agreement", when := "within 10 days of change", quote := "must be filed with the Commission" }] }],
-    worded := [none] }
-
-noncomputable def c_s358_1 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s358.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s358.1», "a", some 0⟩, rules := [{ kind := .effect, who := "this part", what := "applies to interstate natural gas pipeline conducting affiliate transmission transactions", quote := "applies to any interstate natural gas" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s358.1», "b", some 1⟩, rules := [{ kind := .effect, who := "this part", what := "applies to public utility conducting affiliate transmission transactions", quote := "applies to any public utility that" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s358.1», "c", some 2⟩, rules := [{ kind := .exemption, who := "ISO or RTO public utility transmission provider", what := "this part does not apply", quote := "does not apply to a public" },
-        { kind := .right, who := "public utility transmission owner", what := "request a waiver from this part", cond := ["participates in ISO/RTO and lacks operational control/access"], refs := [⟨UsLaw.Cfr.T18.«s358.1», "c", some 2⟩], quote := "may request a waiver from this" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s358.1», "d", some 3⟩, rules := [{ kind := .right, who := "transmission provider", what := "request waiver from some or all requirements for good cause", quote := "may file a request for a" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s358_2 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s358.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s358.2», "a", some 0⟩, rules := [{ kind := .duty, who := "transmission provider", what := "treat all customers on not unduly discriminatory basis", quote := "must treat all transmission customers" },
-        { kind := .prohibition, who := "transmission provider", what := "give undue preference or prejudice to any person", quote := "must not make or grant" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s358.2», "b", some 1⟩, rules := [{ kind := .duty, who := "transmission function employees", what := "function independently from marketing function employees", exc := ["permitted in this part", "permitted by Commission order"], quote := "must function independently from its" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s358.2», "c", some 2⟩, rules := [{ kind := .prohibition, who := "transmission provider and its agents", what := "disclose non-public transmission information to marketing function employees", quote := "prohibited from disclosing, or using" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s358.2», "d", some 3⟩, rules := [{ kind := .duty, who := "transmission provider", what := "provide equal access to disclosed non-public information to all customers", exc := ["permitted in this part", "permitted by Commission order"], quote := "must provide equal access to" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s358_3 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s358.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s358.3», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s358.3», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Affiliate of a specified entity", what := "person controlling, controlled by, or under common control", refs := [⟨UsLaw.Cfr.T18.«s358.3», "a/3", some 3⟩], quote := "Another person that controls, is" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s358.3», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Affiliate", what := "meaning set forth in § 366.1", cond := ["specified entity is exempt wholesale generator"], refs := [⟨UsLaw.Cfr.T18.«s366.1», "", none⟩], quote := "affiliate shall have the meaning" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s358.3», "a/3", some 3⟩, rules := [{ kind := .definition, who := "Control", what := "authority to direct management policies of an entity", quote := "direct or indirect authority, whether" },
-        { kind := .effect, who := "voting interest of 10 percent or more", what := "creates rebuttable presumption of control", amt := "10%", quote := "creates a rebuttable presumption of" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s358.3», "b", some 4⟩, rules := [{ kind := .definition, who := "Internet Web site", what := "electronic location where pipeline or utility posts required information", quote := "Internet location where an interstate" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s358.3», "c", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s358.3», "c/1", some 6⟩, rules := [{ kind := .definition, who := "Marketing functions", what := "wholesale electric energy or capacity sales or offers", scope := "public utilities and affiliates", quote := "sale for resale in interstate" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s358.3», "c/2", some 7⟩, rules := [{ kind := .definition, who := "Marketing functions", what := "wholesale natural gas sales or offers excluding specified sales", scope := "interstate pipelines and affiliates", refs := [⟨UsLaw.Cfr.T18.«s358.3», "c/2/i", some 8⟩, ⟨UsLaw.Cfr.T18.«s358.3», "c/2/ii", some 9⟩, ⟨UsLaw.Cfr.T18.«s358.3», "c/2/iii", some 10⟩, ⟨UsLaw.Cfr.T18.«s358.3», "c/2/iv", some 11⟩, ⟨UsLaw.Cfr.T18.«s358.3», "c/2/v", some 12⟩], quote := "sale for resale in interstate" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s358.3», "c/2/i", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s358.3», "c/2/ii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s358.3», "c/2/iii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s358.3», "c/2/iv", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s358.3», "c/2/v", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s358.3», "d", some 13⟩, rules := [{ kind := .definition, who := "Marketing function employee", what := "employee or agent who actively engages in marketing functions", refs := [⟨UsLaw.Cfr.T18.«s358.3», "c", some 5⟩], quote := "actively and personally engages on" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s358.3», "e", some 14⟩, rules := [{ kind := .definition, who := "Open Access Same Time Information System or OASIS", what := "electronic location where utility posts part 37 and 358 information", quote := "Internet location where a public" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s358.3», "f", some 15⟩, rules := [{ kind := .definition, who := "Transmission", what := "electric transmission under part 35 and gas transportation under part 284", quote := "electric transmission, network or point-to-point" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s358.3», "g", some 16⟩, rules := [{ kind := .definition, who := "Transmission customer", what := "eligible customer, shipper, or agent receiving or requesting transmission service", quote := "any eligible customer, shipper or" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s358.3», "h", some 17⟩, rules := [{ kind := .definition, who := "Transmission functions", what := "planning, directing, organizing, or carrying out day-to-day transmission operations", quote := "planning, directing, organizing or carrying" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s358.3», "i", some 18⟩, rules := [{ kind := .definition, who := "Transmission function employee", what := "employee or agent who actively engages in transmission functions", refs := [⟨UsLaw.Cfr.T18.«s358.3», "h", some 17⟩], quote := "actively and personally engages on" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s358.3», "j", some 19⟩, rules := [{ kind := .definition, who := "Transmission function information", what := "information relating to transmission functions", refs := [⟨UsLaw.Cfr.T18.«s358.3», "h", some 17⟩], quote := "information relating to transmission functions" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s358.3», "k", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s358.3», "k/1", some 21⟩, rules := [{ kind := .definition, who := "Transmission provider", what := "public utility controlling facilities used for interstate electric transmission", quote := "Any public utility that owns," }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s358.3», "k/2", some 22⟩, rules := [{ kind := .definition, who := "Transmission provider", what := "interstate natural gas pipeline transporting gas under part 284", quote := "Any interstate natural gas pipeline" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s358.3», "k/3", some 23⟩, rules := [{ kind := .exemption, who := "natural gas storage provider authorized to charge market-based rates", what := "excluded from transmission provider definition", quote := "does not include a natural" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s358.3», "l", some 24⟩, rules := [{ kind := .definition, who := "Transmission service", what := "provision of any transmission defined in § 358.3(f)", refs := [⟨UsLaw.Cfr.T18.«s358.3», "f", some 15⟩], quote := "provision of any transmission as" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s358.3», "m", some 25⟩, rules := [{ kind := .definition, who := "Waiver", what := "determination authorized by tariff to waive tariff provisions for entity", quote := "determination by a transmission provider," }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
-
-noncomputable def c_s358_4 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s358.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s358.4», "a", some 0⟩, rules := [{ kind := .duty, who := "transmission provider", what := "strictly enforce tariff provisions relating to open access transmission", cond := ["tariff provisions do not permit discretion"], quote := "must strictly enforce all tariff" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s358.4», "b", some 1⟩, rules := [{ kind := .duty, who := "transmission provider", what := "apply tariff provisions in fair, impartial, and non-discriminatory manner", cond := ["tariff provisions permit discretion"], quote := "must apply all tariff provisions" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s358.4», "c", some 2⟩, rules := [{ kind := .prohibition, who := "transmission provider", what := "give undue preference in matters relating to transmission service", quote := "may not, through its tariffs" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s358.4», "d", some 3⟩, rules := [{ kind := .duty, who := "transmission provider", what := "process similar requests for transmission in same manner and time", quote := "must process all similar requests" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s358_5 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s358.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s358.5», "a", some 0⟩, rules := [{ kind := .duty, who := "transmission provider's transmission function employees", what := "function independently of marketing function employees", exc := ["permitted in this part", "permitted by Commission order"], quote := "must function independently of its" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s358.5», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s358.5», "b/1/i", some 3⟩, rules := [{ kind := .prohibition, who := "transmission provider", what := "permit marketing function employees to conduct transmission functions", refs := [⟨UsLaw.Cfr.T18.«s358.3», "h", some 17⟩], quote := "Conduct transmission functions" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s358.5», "b/1/ii", some 4⟩, rules := [{ kind := .prohibition, who := "transmission provider", what := "permit marketing function employees differential access to system control facilities", quote := "Have access to the system" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s358.5», "b/2", some 5⟩, rules := [{ kind := .prohibition, who := "transmission provider", what := "permit transmission function employees to conduct marketing functions", refs := [⟨UsLaw.Cfr.T18.«s358.3», "c", some 5⟩], quote := "prohibited from permitting its transmission" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s358_6 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s358.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s358.6», "a", some 0⟩, rules := [{ kind := .prohibition, who := "transmission provider", what := "use anyone as conduit to disclose non-public information to marketing employees", refs := [⟨UsLaw.Cfr.T18.«s358.3», "j", some 19⟩], quote := "prohibited from using anyone as" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s358.6», "b", some 1⟩, rules := [{ kind := .prohibition, who := "employees, contractors, consultants, or agents", what := "disclose non-public transmission function information to marketing function employees", refs := [⟨UsLaw.Cfr.T18.«s358.3», "j", some 19⟩], quote := "prohibited from disclosing non-public transmission" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def all : List Coverage := [c_s284_7, c_s284_8, c_s284_9, c_s286_101, c_s286_102, c_s286_103, c_s286_104, c_s286_105, c_s286_106, c_s286_107, c_s286_108, c_s286_109, c_s287_101, c_s290_101, c_s290_102, c_s290_103, c_s292_101, c_s292_201, c_s292_202, c_s292_203, c_s292_204, c_s292_205, c_s292_207, c_s292_208, c_s292_209, c_s292_210, c_s292_211, c_s292_301, c_s292_302, c_s292_303, c_s292_304, c_s292_305, c_s292_306, c_s292_307, c_s292_308, c_s292_309, c_s292_310, c_s292_311, c_s292_312, c_s292_313, c_s292_314, c_s292_401, c_s292_402, c_s292_601, c_s292_602, c_s294_101, c_s300_1, c_s300_10, c_s300_11, c_s300_12, c_s300_13, c_s300_14, c_s300_2, c_s300_20, c_s300_21, c_s301_1, c_s301_2, c_s301_3, c_s301_4, c_s301_5, c_s301_6, c_s301_7, c_s340_1, c_s341_0, c_s341_1, c_s341_10, c_s341_11, c_s341_12, c_s341_13, c_s341_14, c_s341_15, c_s341_2, c_s341_3, c_s341_4, c_s341_5, c_s341_6, c_s341_7, c_s341_8, c_s341_9, c_s342_0, c_s342_1, c_s342_2, c_s342_3, c_s342_4, c_s343_0, c_s343_1, c_s343_2, c_s343_3, c_s343_4, c_s343_5, c_s344_1, c_s344_2, c_s346_1, c_s346_2, c_s346_3, c_s347_1, c_s348_1, c_s348_2, c_s349_1, c_s349_2, c_s349_3, c_s349_4, c_s349_5, c_s349_6, c_s349_7, c_s351_1, c_s356_1, c_s356_2, c_s356_3, c_s357_1, c_s357_2, c_s357_3, c_s357_4, c_s357_5, c_s358_1, c_s358_2, c_s358_3, c_s358_4, c_s358_5, c_s358_6]
+      { loc := ⟨UsLaw.Cfr.T18.«s300.21», "g/2/i", some 25⟩, rules := [{ kind := .duty, who := "Administrator", what := "compute BPA interest using Treasury interest rates", exc := ["otherwise provided by Commission"], refs := [⟨UsLaw.Cfr.T18.«s300.21», "g/1", some 23⟩], quote := "With respect to the rates of the Bonneville" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s300.21», "g/2/ii", some 26⟩, rules := [{ kind := .duty, who := "Administrator", what := "compute other PMA interest per DOE Order RA 6120.2", exc := ["otherwise provided by Commission"], refs := [⟨UsLaw.Cfr.T18.«s300.21», "g/1", some 23⟩], quote := "With respect to the rates of other Power" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s300.21», "h", some 27⟩, rules := [{ kind := .duty, who := "Commission's Secretary", what := "publish notice of final approval action in Federal Register", refs := [⟨UsLaw.Cfr.T18.«s300.21», "e", some 15⟩], quote := "Commission's Secretary will publish in" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s300.21», "g/1", some 23⟩, rules := [{ kind := .duty, who := "Administrator", what := "refund with interest interim excess over final rate", cond := ["interim rate exceeds confirmed final rate"], quote := "must refund with interest any portion" },
+        { kind := .permission, who := "Administrator", what := "make refunds by net energy billing or other methods", quote := "Administrator may make refunds by means" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 25, some 26, some 27] }
+
+noncomputable def all : List Coverage := [c_s281_211, c_s281_212, c_s281_213, c_s281_214, c_s281_215, c_s281_301, c_s281_302, c_s281_303, c_s281_304, c_s281_305, c_s284_1, c_s284_10, c_s284_101, c_s284_102, c_s284_11, c_s284_12, c_s284_121, c_s284_122, c_s284_123, c_s284_124, c_s284_126, c_s284_13, c_s284_14, c_s284_141, c_s284_142, c_s284_15, c_s284_2, c_s284_221, c_s284_223, c_s284_224, c_s284_227, c_s284_261, c_s284_262, c_s284_263, c_s284_264, c_s284_265, c_s284_266, c_s284_267, c_s284_268, c_s284_269, c_s284_270, c_s284_271, c_s284_281, c_s284_282, c_s284_283, c_s284_284, c_s284_285, c_s284_286, c_s284_287, c_s284_288, c_s284_3, c_s284_301, c_s284_302, c_s284_303, c_s284_4, c_s284_401, c_s284_402, c_s284_403, c_s284_5, c_s284_501, c_s284_502, c_s284_503, c_s284_504, c_s284_505, c_s284_6, c_s284_7, c_s284_8, c_s284_9, c_s286_101, c_s286_102, c_s286_103, c_s286_104, c_s286_105, c_s286_106, c_s286_107, c_s286_108, c_s286_109, c_s287_101, c_s290_101, c_s290_102, c_s290_103, c_s292_101, c_s292_201, c_s292_202, c_s292_203, c_s292_204, c_s292_205, c_s292_207, c_s292_208, c_s292_209, c_s292_210, c_s292_211, c_s292_301, c_s292_302, c_s292_303, c_s292_304, c_s292_305, c_s292_306, c_s292_307, c_s292_308, c_s292_309, c_s292_310, c_s292_311, c_s292_312, c_s292_313, c_s292_314, c_s292_401, c_s292_402, c_s292_601, c_s292_602, c_s294_101, c_s300_1, c_s300_10, c_s300_11, c_s300_12, c_s300_13, c_s300_14, c_s300_2, c_s300_20, c_s300_21]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s284_7, c_s284_8, c_s284_9, c_s286_101, c_s286_102, c_s286_103, c_s286_104, c_s286_105, c_s286_106, c_s286_107, c_s286_108, c_s286_109, c_s287_101, c_s290_101, c_s290_102, c_s290_103, c_s292_101, c_s292_201, c_s292_202, c_s292_203, c_s292_204, c_s292_205, c_s292_207, c_s292_208, c_s292_209, c_s292_210, c_s292_211, c_s292_301, c_s292_302, c_s292_303, c_s292_304].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s292_305, c_s292_306, c_s292_307, c_s292_308, c_s292_309, c_s292_310, c_s292_311, c_s292_312, c_s292_313, c_s292_314, c_s292_401, c_s292_402, c_s292_601, c_s292_602, c_s294_101, c_s300_1, c_s300_10, c_s300_11, c_s300_12, c_s300_13, c_s300_14, c_s300_2, c_s300_20, c_s300_21, c_s301_1, c_s301_2, c_s301_3, c_s301_4].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s301_5, c_s301_6, c_s301_7, c_s340_1, c_s341_0, c_s341_1, c_s341_10, c_s341_11, c_s341_12, c_s341_13, c_s341_14, c_s341_15, c_s341_2, c_s341_3, c_s341_4, c_s341_5, c_s341_6, c_s341_7, c_s341_8, c_s341_9, c_s342_0, c_s342_1, c_s342_2, c_s342_3, c_s342_4, c_s343_0, c_s343_1, c_s343_2, c_s343_3, c_s343_4, c_s343_5, c_s344_1, c_s344_2, c_s346_1, c_s346_2, c_s346_3, c_s347_1, c_s348_1, c_s348_2, c_s349_1, c_s349_2, c_s349_3, c_s349_4, c_s349_5, c_s349_6, c_s349_7, c_s351_1, c_s356_1, c_s356_2, c_s356_3, c_s357_1, c_s357_2].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s357_3, c_s357_4, c_s357_5, c_s358_1, c_s358_2, c_s358_3, c_s358_4, c_s358_5, c_s358_6].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s281_211, c_s281_212, c_s281_213, c_s281_214, c_s281_215, c_s281_301, c_s281_302, c_s281_303, c_s281_304, c_s281_305, c_s284_1, c_s284_10, c_s284_101, c_s284_102, c_s284_11, c_s284_12, c_s284_121, c_s284_122, c_s284_123, c_s284_124, c_s284_126, c_s284_13, c_s284_14, c_s284_141, c_s284_142, c_s284_15, c_s284_2, c_s284_221, c_s284_223, c_s284_224, c_s284_227].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s284_261, c_s284_262, c_s284_263, c_s284_264, c_s284_265, c_s284_266, c_s284_267, c_s284_268, c_s284_269, c_s284_270, c_s284_271, c_s284_281, c_s284_282, c_s284_283, c_s284_284, c_s284_285, c_s284_286, c_s284_287, c_s284_288, c_s284_3, c_s284_301, c_s284_302, c_s284_303, c_s284_4, c_s284_401, c_s284_402, c_s284_403, c_s284_5, c_s284_501, c_s284_502, c_s284_503, c_s284_504, c_s284_505, c_s284_6, c_s284_7, c_s284_8, c_s284_9, c_s286_101, c_s286_102, c_s286_103, c_s286_104, c_s286_105, c_s286_106, c_s286_107, c_s286_108, c_s286_109, c_s287_101, c_s290_101, c_s290_102, c_s290_103, c_s292_101, c_s292_201, c_s292_202, c_s292_203, c_s292_204].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s292_205, c_s292_207, c_s292_208, c_s292_209, c_s292_210, c_s292_211, c_s292_301, c_s292_302, c_s292_303, c_s292_304, c_s292_305, c_s292_306, c_s292_307, c_s292_308, c_s292_309, c_s292_310, c_s292_311, c_s292_312, c_s292_313, c_s292_314, c_s292_401, c_s292_402, c_s292_601, c_s292_602, c_s294_101].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s300_1, c_s300_10, c_s300_11, c_s300_12, c_s300_13, c_s300_14, c_s300_2, c_s300_20, c_s300_21].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T18.N6

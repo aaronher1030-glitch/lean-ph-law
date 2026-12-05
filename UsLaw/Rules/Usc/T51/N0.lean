@@ -1,6 +1,6 @@
 import UsLaw.Kernel.Norm
+import UsLaw.Usc.T28.S0
 import UsLaw.Usc.T28.S1
-import UsLaw.Usc.T28.S2
 import UsLaw.Usc.T35.S0
 import UsLaw.Usc.T51.S0
 
@@ -327,7 +327,7 @@ noncomputable def c_s20141 : Coverage :=
   { sec := UsLaw.Usc.T51.«s20141»,
     items := [
       { loc := ⟨UsLaw.Usc.T51.«s20141», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T51.«s20141», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "knowingly use NASA words or letters as firm or business name deceptively", refs := [⟨UsLaw.Usc.T51.«s20141», "a", some 0⟩], quote := "No person (as defined by [ref])" }] },
+      { loc := ⟨UsLaw.Usc.T51.«s20141», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "knowingly use NASA words or letters as firm or business name deceptively", refs := [⟨UsLaw.Usc.T51.«s20141», "a", some 0⟩], quote := "No person (as defined by section 20135(a) of this title)" }] },
       { loc := ⟨UsLaw.Usc.T51.«s20141», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "knowingly use NASA words or letters in connection with product deceptively", refs := [⟨UsLaw.Usc.T51.«s20141», "a", some 0⟩], quote := "in connection with any product or" }] },
       { loc := ⟨UsLaw.Usc.T51.«s20141», "b", some 3⟩, rules := [{ kind := .power, who := "Attorney General", what := "initiate civil proceeding in district court to enjoin prohibited conduct", cond := ["person engaged in conduct violating subsection (a)"], refs := [⟨UsLaw.Usc.T51.«s20141», "a", some 0⟩], quote := "may initiate a civil proceeding in" }] }],
     worded := [some 0, some 1, some 2, some 3] }

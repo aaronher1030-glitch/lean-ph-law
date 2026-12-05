@@ -1,5 +1,6 @@
 import UsLaw.Kernel.Norm
 import UsLaw.Usc.T44.S0
+import UsLaw.Usc.T44.S1
 
 namespace UsLaw.Rules.Usc.T44.N0
 open UsLaw
@@ -878,7 +879,7 @@ noncomputable def c_s1915 : Coverage :=
   { sec := UsLaw.Usc.T44.«s1915»,
     items := [
       { loc := ⟨UsLaw.Usc.T44.«s1915», "", none⟩, rules := [{ kind := .power, who := "Director of the Government Publishing Office", what := "designate highest State appellate court library as depository upon request", quote := "is authorized to designate the library" },
-        { kind := .exemption, who := "highest State appellate court depository library", what := "exempt from provisions of designated reference", quote := "The provisions of [ref] shall not" }] }],
+        { kind := .exemption, who := "highest State appellate court depository library", what := "exempt from provisions of designated reference", quote := "The provisions of section 1911 of this title shall not" }] }],
     worded := [none] }
 
 noncomputable def c_s1916 : Coverage :=

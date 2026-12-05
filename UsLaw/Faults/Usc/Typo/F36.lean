@@ -1,5 +1,5 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Usc.T33.S2
+import UsLaw.Usc.T33.S6
 import UsLaw.Usc.T34.S0
 import UsLaw.Usc.T34.S1
 

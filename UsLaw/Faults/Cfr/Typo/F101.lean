@@ -1,32 +1,12 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Cfr.T48.S1
-import UsLaw.Cfr.T48.S21
-import UsLaw.Cfr.T48.S22
-import UsLaw.Cfr.T48.S23
-import UsLaw.Cfr.T48.S24
-import UsLaw.Cfr.T48.S25
-import UsLaw.Cfr.T48.S26
+import UsLaw.Cfr.T48.S32
+import UsLaw.Cfr.T48.S33
+import UsLaw.Cfr.T48.S34
+import UsLaw.Cfr.T48.S35
+import UsLaw.Cfr.T48.S36
 import UsLaw.Cfr.T48.S37
 import UsLaw.Cfr.T48.S38
-import UsLaw.Cfr.T49.S0
-import UsLaw.Cfr.T49.S1
-import UsLaw.Cfr.T49.S10
-import UsLaw.Cfr.T49.S11
-import UsLaw.Cfr.T49.S12
-import UsLaw.Cfr.T49.S13
-import UsLaw.Cfr.T49.S15
-import UsLaw.Cfr.T49.S16
-import UsLaw.Cfr.T49.S18
-import UsLaw.Cfr.T49.S19
-import UsLaw.Cfr.T49.S20
-import UsLaw.Cfr.T49.S24
-import UsLaw.Cfr.T49.S25
-import UsLaw.Cfr.T49.S28
-import UsLaw.Cfr.T49.S3
-import UsLaw.Cfr.T49.S30
-import UsLaw.Cfr.T49.S4
-import UsLaw.Cfr.T49.S6
-import UsLaw.Cfr.T49.S7
+import UsLaw.Cfr.T49.A0
 
 namespace UsLaw.Faults.Cfr.Typo.F101
 open UsLaw
@@ -134,7 +114,7 @@ noncomputable def f_231ef26f1536 : Fault := { id := "231ef26f1536", kind := .typ
 /-- /us/cfr/t48/s970.5227-2/g/2/i: 'reasons or the subcontractor's refusal' is an obvious typo for 'reasons for the subcontractor's refusal'. -/
 noncomputable def f_6ef08c2aaf86 : Fault := { id := "6ef08c2aaf86", kind := .typo, site := ⟨UsLaw.Cfr.T48.«s970.5227-2», "g/2/i", some 77⟩, words := "setting forth reasons or the subcontractor's refusal", evidence := .reading "setting forth reasons or the subcontractor's refusal" "'reasons or the subcontractor's refusal' is an obvious typo for 'reasons for the subcontractor's refusal'.", note := "'reasons or the subcontractor's refusal' is an obvious typo for 'reasons for the subcontractor's refusal'." }
 /-- /us/cfr/t48/s970.5227-2/j: Alternate II retains an unfilled placeholder '(DATE XXXX)' instead of an effective date. -/
-noncomputable def f_7abcd35b107d : Fault := { id := "7abcd35b107d", kind := .typo, site := ⟨UsLaw.Cfr.T48.«s970.5227-2», "j", some 89⟩, words := "Alternate II (DATE XXXX)", evidence := .reading "Alternate II (DATE XXXX)" "Alternate II retains an unfilled placeholder '(DATE XXXX)' instead of an effective date.", note := "Alternate II retains an unfilled placeholder '(DATE XXXX)' instead of an effective date." }
+noncomputable def f_7abcd35b107d : Fault := { id := "7abcd35b107d", kind := .typo, site := ⟨UsLaw.Cfr.T48.«s970.5227-2», "j", some 87⟩, words := "Alternate II (DATE XXXX)", evidence := .reading "Alternate II (DATE XXXX)" "Alternate II retains an unfilled placeholder '(DATE XXXX)' instead of an effective date.", note := "Alternate II retains an unfilled placeholder '(DATE XXXX)' instead of an effective date." }
 /-- /us/cfr/t48/s970.5227-3/f/2: The preposition 'with' is omitted after 'comply' in 'to comply the provisions of 35 U.S.C. 204'. -/
 noncomputable def f_d6f2b7d37db8 : Fault := { id := "d6f2b7d37db8", kind := .typo, site := ⟨UsLaw.Cfr.T48.«s970.5227-3», "f/2", some 31⟩, words := "to comply the provisions of 35 U.S.C.", evidence := .reading "to comply the provisions of 35 U.S.C." "The preposition 'with' is omitted after 'comply' in 'to comply the provisions of 35 U.S.C. 204'.", note := "The preposition 'with' is omitted after 'comply' in 'to comply the provisions of 35 U.S.C. 204'." }
 /-- /us/cfr/t48/s9901.305/a/2: 'contacts' is a typo for 'contracts'. -/
@@ -153,8 +133,8 @@ noncomputable def f_de9de2dadb4c : Fault := { id := "de9de2dadb4c", kind := .typ
 noncomputable def f_31a1d5ba7657 : Fault := { id := "31a1d5ba7657", kind := .typo, site := ⟨UsLaw.Cfr.T48.«s9904.406-40», "a", some 0⟩, words := "shall use this fiscal year as", evidence := .reading "shall use this fiscal year as" "\"this fiscal year\" is a clear typo for \"his fiscal year\".", note := "\"this fiscal year\" is a clear typo for \"his fiscal year\"." }
 /-- /us/cfr/t48/s9904.412-50/b/7/iii/A: The text contains a doubled apostrophe typo in "Moody's'". -/
 noncomputable def f_a522a508b4cd : Fault := { id := "a522a508b4cd", kind := .typo, site := ⟨UsLaw.Cfr.T48.«s9904.412-50», "b/7/iii/A", some 36⟩, words := "Moody's'", evidence := .reading "Moody's'" "The text contains a doubled apostrophe typo in \"Moody's'\".", note := "The text contains a doubled apostrophe typo in \"Moody's'\"." }
-/-- /us/cfr/t48/s9904.412-60/ii/c/1: Missing closing parenthesis after '7' in '9904.412-50(b)(7(i)'. -/
-noncomputable def f_f3a3628e03d8 : Fault := { id := "f3a3628e03d8", kind := .typo, site := ⟨UsLaw.Cfr.T48.«s9904.412-60», "ii/c/1", some 10⟩, words := "9904.412-50(b)(7(i) has been satisfied", evidence := .reading "9904.412-50(b)(7(i) has been satisfied" "Missing closing parenthesis after '7' in '9904.412-50(b)(7(i)'.", note := "Missing closing parenthesis after '7' in '9904.412-50(b)(7(i)'." }
+/-- /us/cfr/t48/s9904.412-60/c/1: Missing closing parenthesis after '7' in '9904.412-50(b)(7(i)'. -/
+noncomputable def f_f3a3628e03d8 : Fault := { id := "f3a3628e03d8", kind := .typo, site := ⟨UsLaw.Cfr.T48.«s9904.412-60», "c/1", some 15⟩, words := "9904.412-50(b)(7(i) has been satisfied", evidence := .reading "9904.412-50(b)(7(i) has been satisfied" "Missing closing parenthesis after '7' in '9904.412-50(b)(7(i)'.", note := "Missing closing parenthesis after '7' in '9904.412-50(b)(7(i)'." }
 /-- /us/cfr/t48/s9904.412-64.1/c/2: Extraneous word 'with' in 'applies the provisions of with 9904.412-50(b)(7)(i)' is a clear typo. -/
 noncomputable def f_f5fcf9b5dd33 : Fault := { id := "f5fcf9b5dd33", kind := .typo, site := ⟨UsLaw.Cfr.T48.«s9904.412-64.1», "c/2", some 11⟩, words := "applies the provisions of with 9904.412-50(b)(7)(i)", evidence := .reading "applies the provisions of with 9904.412-50(b)(7)(i)" "Extraneous word 'with' in 'applies the provisions of with 9904.412-50(b)(7)(i)' is a clear typo.", note := "Extraneous word 'with' in 'applies the provisions of with 9904.412-50(b)(7)(i)' is a clear typo." }
 /-- /us/cfr/t48/s9904.413-50/b/6/ii: Uses plural "paragraphs" to refer to a single paragraph, "(b)(6)(i)". -/
@@ -198,7 +178,7 @@ noncomputable def f_177ca53f837c : Fault := { id := "177ca53f837c", kind := .typ
 /-- /us/cfr/t49/p229/app-Appendix-E-to-Part-229: The phrase 'and any for other locomotive' transposes 'for' and 'any' (or adds an extraneous 'for'), a clear drafting error. -/
 noncomputable def f_002d9372f82f : Fault := { id := "002d9372f82f", kind := .typo, site := ⟨UsLaw.Cfr.T49.«p229/app-Appendix-E-to-Part-229», "", none⟩, words := "and any for other locomotive", evidence := .reading "and any for other locomotive" "The phrase 'and any for other locomotive' transposes 'for' and 'any' (or adds an extraneous 'for'), a clear drafting error.", note := "The phrase 'and any for other locomotive' transposes 'for' and 'any' (or adds an extraneous 'for'), a clear drafting error." }
 /-- /us/cfr/t49/p236/app-Appendix-B-to-Part-236/h: 'MTHHE' is a typographical error for 'MTTHE' used throughout the appendix. -/
-noncomputable def f_ff70d3f7cbe3 : Fault := { id := "ff70d3f7cbe3", kind := .typo, site := ⟨UsLaw.Cfr.T49.«p236/app-Appendix-B-to-Part-236», "h", some 14⟩, words := "all assumptions made for MTHHE derivation", evidence := .reading "all assumptions made for MTHHE derivation" "'MTHHE' is a typographical error for 'MTTHE' used throughout the appendix.", note := "'MTHHE' is a typographical error for 'MTTHE' used throughout the appendix." }
+noncomputable def f_ff70d3f7cbe3 : Fault := { id := "ff70d3f7cbe3", kind := .typo, site := ⟨UsLaw.Cfr.T49.«p236/app-Appendix-B-to-Part-236», "h", some 18⟩, words := "all assumptions made for MTHHE derivation", evidence := .reading "all assumptions made for MTHHE derivation" "'MTHHE' is a typographical error for 'MTTHE' used throughout the appendix.", note := "'MTHHE' is a typographical error for 'MTTHE' used throughout the appendix." }
 /-- /us/cfr/t49/p240/app-Appendix-F-to-Part-240/1: Section number '240,207' uses a comma instead of a period. -/
 noncomputable def f_9e0afe484de5 : Fault := { id := "9e0afe484de5", kind := .typo, site := ⟨UsLaw.Cfr.T49.«p240/app-Appendix-F-to-Part-240», "1", some 0⟩, words := "§§ 240.121 and 240,207", evidence := .reading "§§ 240.121 and 240,207" "Section number '240,207' uses a comma instead of a period.", note := "Section number '240,207' uses a comma instead of a period." }
 /-- /us/cfr/t49/p26/app-Appendix-C-to-Part-26/I: Appendix C refers to 'paragraph (E) of this section' instead of 'this appendix'. -/

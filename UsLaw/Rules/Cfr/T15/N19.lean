@@ -1,16 +1,300 @@
 import UsLaw.Kernel.Norm
 import UsLaw.Cfr.T15.S7
-import UsLaw.Cfr.T15.S8
-import UsLaw.Usc.T10.S3
-import UsLaw.Usc.T19.S0
-import UsLaw.Usc.T19.S1
-import UsLaw.Usc.T19.S2
+import UsLaw.Usc.T10.S0
 import UsLaw.Usc.T33.S2
-import UsLaw.Usc.T33.S4
-import UsLaw.Usc.T5.S0
+import UsLaw.Usc.T33.S3
+import UsLaw.Usc.T33.S6
+import UsLaw.Usc.T5.S1
 
 namespace UsLaw.Rules.Cfr.T15.N19
 open UsLaw
+
+noncomputable def c_s996_12 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s996.12»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s996.12», "a", some 0⟩, rules := [{ kind := .duty, who := "NOAA", what := "work through existing compliance testing bodies", quote := "NOAA shall work, to the extent" },
+        { kind := .duty, who := "sponsor", what := "propose appropriate compliance testing body", quote := "responsibility of the sponsor to propose" },
+        { kind := .power, who := "NOAA", what := "accept body or select alternate", quote := "NOAA may accept this body at" },
+        { kind := .duty, who := "NOAA", what := "secure cooperation of compliance testing body", quote := "NOAA will then undertake, jointly with" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.12», "b", some 1⟩, rules := [{ kind := .duty, who := "NOAA", what := "write compliance tests jointly with representatives", quote := "NOAA shall undertake, jointly with representatives" },
+        { kind := .permission, who := "compliance testing body", what := "determine participation in writing compliance tests", quote := "Participation in the writing of compliance" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.12», "c", some 2⟩, rules := [{ kind := .duty, who := "NOAA", what := "seek adoption of compliance tests", quote := "NOAA shall then undertake, jointly with" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.12», "d", some 3⟩, rules := [{ kind := .permission, who := "NOAA", what := "proceed without compliance testing body", quote := "NOAA may, at its option, proceed" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.12», "d/1", some 4⟩, rules := [{ kind := .procedure, who := "NOAA", what := "announce intention to organize working group", quote := "Announce, in the Federal Register or" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.12», "d/2", some 5⟩, rules := [{ kind := .procedure, who := "NOAA", what := "solicit participation and manage members", quote := "Solicit, via the Federal Register or" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.12», "d/3", some 6⟩, rules := [{ kind := .procedure, who := "NOAA", what := "initiate schedule host and chair working group", quote := "Initiate, schedule, host, and chair" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.12», "d/4", some 7⟩, rules := [{ kind := .procedure, who := "NOAA", what := "circulate drafts of working group", quote := "Circulate, via the Federal Register, or" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.12», "d/5", some 8⟩, rules := [{ kind := .procedure, who := "NOAA", what := "announce proposed final compliance tests", quote := "Announce, via the Federal Register or" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.12», "d/6", some 9⟩, rules := [{ kind := .procedure, who := "NOAA", what := "announce and make available final tests", quote := "Announce, via the Federal Register or" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.12», "d/7", some 10⟩, rules := [{ kind := .procedure, who := "NOAA", what := "provide necessary administrative support", quote := "Provide the necessary administrative support." }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.12», "e", some 11⟩, rules := [{ kind := .permission, who := "NOAA", what := "adopt existing compliance tests", quote := "NOAA may, at its option, adopt" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.12», "e/1", some 12⟩, rules := [{ kind := .procedure, who := "NOAA", what := "announce intention to adopt compliance tests", quote := "Announce, in the Federal Register or" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.12», "e/2", some 13⟩, rules := [{ kind := .procedure, who := "NOAA", what := "solicit and consider comments on tests", quote := "Solicit, via the Federal Register or" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.12», "f", some 14⟩, rules := [{ kind := .permission, who := "NOAA", what := "write compliance tests by itself", quote := "NOAA may, at its option, proceed" },
+        { kind := .procedure, who := "NOAA", what := "provide written tests for public comment", quote := "tests shall be made publicly available" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.12», "g", some 15⟩, rules := [{ kind := .duty, who := "NOAA", what := "consider tests and comments and decide", quote := "NOAA shall consider the resulting compliance" },
+        { kind := .duty, who := "NOAA", what := "publicly announce compliance tests decision", quote := "NOAA's decision shall be publicly announced" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.12», "h", some 16⟩, rules := [{ kind := .right, who := "any party", what := "request reconsideration of compliance tests decision", when := "within 30 days of announcement", refs := [⟨UsLaw.Cfr.T15.«s996.12», "g", some 15⟩], quote := "Any party may request NOAA to" },
+        { kind := .duty, who := "NOAA", what := "decide on reconsideration of compliance tests", when := "within 60 calendar days", quote := "NOAA shall have, if its other" },
+        { kind := .effect, who := "NOAA decision", what := "be final if unappealed or reconsidered", refs := [⟨UsLaw.Cfr.T15.«s996.12», "g", some 15⟩], quote := "NOAA's original decision if unappealed within" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s996_13 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s996.13»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s996.13», "a", some 0⟩, rules := [{ kind := .power, who := "NOAA", what := "decide whether to offer certification", quote := "NOAA may decide at any time" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.13», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.13», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.13», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.13», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.13», "b", some 5⟩, rules := [{ kind := .duty, who := "NOAA", what := "publicly announce certification offer decision", quote := "NOAA's decision as to whether certification" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.13», "c", some 6⟩, rules := [{ kind := .right, who := "any entity", what := "request reconsideration of certification decision", when := "within 30 days of announcement", refs := [⟨UsLaw.Cfr.T15.«s996.13», "b", some 5⟩], quote := "Any entity may request NOAA to" },
+        { kind := .duty, who := "NOAA", what := "decide on reconsideration of certification", when := "within 60 calendar days", quote := "NOAA shall have, if its other" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.13», "d", some 7⟩, rules := [{ kind := .effect, who := "NOAA decision", what := "be final if unappealed or reconsidered", refs := [⟨UsLaw.Cfr.T15.«s996.13», "b", some 5⟩, ⟨UsLaw.Cfr.T15.«s996.13», "c", some 6⟩], quote := "NOAA's original decision if unappealed within" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s996_2 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s996.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s996.2», "", none⟩, rules := [{ kind := .definition, who := "Agency", what := "the National Oceanic and Atmospheric Administration", quote := "Agency means the National Oceanic and" },
+        { kind := .definition, who := "Applicant", what := "non-Federal entity submitting hydrographic product for certification", refs := [⟨UsLaw.Cfr.T15.«s996.2», "", none⟩], quote := "Applicant means a non-Federal entity" },
+        { kind := .definition, who := "Certification", what := "determination that hydrographic product met established requirements", refs := [⟨UsLaw.Cfr.T15.«s996.2», "", none⟩], quote := "Certification means a determination made by" },
+        { kind := .definition, who := "Department", what := "the Department of Commerce", quote := "Department means the Department of Commerce." },
+        { kind := .definition, who := "Hydrographic data", what := "information acquired through surveying and observations used for services", quote := "Hydrographic data means information acquired through" },
+        { kind := .definition, who := "Hydrographic product", what := "publicly or commercially available non-Federal product displaying data", refs := [⟨UsLaw.Cfr.T15.«s996.2», "", none⟩], quote := "Hydrographic product means any publicly or" },
+        { kind := .definition, who := "Hydrographic product class", what := "group of hydrographic products with similar traits", refs := [⟨UsLaw.Cfr.T15.«s996.2», "", none⟩], quote := "Hydrographic product class means a group" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.2», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.2», "2", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.2», "3", some 2⟩, rules := [{ kind := .definition, who := "Hydrographic services", what := "management of marine data, nautical systems, related activities", refs := [⟨UsLaw.Cfr.T15.«s996.2», "1", some 0⟩, ⟨UsLaw.Cfr.T15.«s996.2», "2", some 1⟩], quote := "Hydrographic services means" },
+        { kind := .definition, who := "Quality Assurance Program", what := "procedures for proposal, standard development, and product certification", quote := "Quality Assurance Program means a set" },
+        { kind := .definition, who := "Quality Assurance Program implementation", what := "execution of Quality Assurance Program procedures for products", refs := [⟨UsLaw.Cfr.T15.«s996.2», "", none⟩], quote := "Quality Assurance Program implementation means the" },
+        { kind := .definition, who := "Sponsor", what := "non-Federal entity submitting product for standard development", refs := [⟨UsLaw.Cfr.T15.«s996.2», "", none⟩], quote := "Sponsor means a non-Federal entity" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s996_20 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s996.20»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s996.20», "a", some 0⟩, rules := [{ kind := .right, who := "any non-Federal entity", what := "submit hydrographic product for certification", quote := "any non-Federal entity may submit a" },
+        { kind := .definition, who := "applicant", what := "non-Federal entity submitting product for certification", quote := "non-Federal entity shall be known as" },
+        { kind := .procedure, who := "applicant", what := "submit certification application in writing", quote := "Submission shall be made in writing to" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.20», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.20», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.20», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.20», "a/4", some 4⟩, rules := [{ kind := .power, who := "NOAA", what := "accept or select alternate testing body", quote := "which NOAA may accept at its" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.20», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.20», "b", some 6⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s996_21 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s996.21»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s996.21», "a", some 0⟩, rules := [{ kind := .duty, who := "NOAA and applicant", what := "submit product to testing body", quote := "NOAA and the applicant shall submit" },
+        { kind := .duty, who := "testing body", what := "determine compliance and provide written documentation", quote := "That body shall determine compliance or" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.21», "b", some 1⟩, rules := [{ kind := .power, who := "NOAA", what := "perform have performed or waive tests", quote := "NOAA may choose, at its option" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.21», "c", some 2⟩, rules := [{ kind := .permission, who := "applicant", what := "change and retest failing items", quote := "Items failing the compliance tests may" },
+        { kind := .effect, who := "retested items", what := "be deemed compliant upon passing retest", quote := "passing the compliance test upon retest" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s996_22 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s996.22»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s996.22», "a", some 0⟩, rules := [{ kind := .effect, who := "passing hydrographic product", what := "automatically considered for certification by NOAA", quote := "shall automatically be considered for certification" },
+        { kind := .duty, who := "NOAA", what := "make certification determination within 60 days", when := "within 60 calendar days", quote := "NOAA shall make its certification determination" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.22», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.22», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.22», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.22», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.22», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.22», "b", some 6⟩, rules := [{ kind := .duty, who := "NOAA", what := "designate affirmative product as certified", quote := "affirmative shall be designated as “certified”" },
+        { kind := .duty, who := "NOAA", what := "provide written document and announce certification", quote := "NOAA shall provide a written document" },
+        { kind := .effect, who := "certification", what := "mean product complies with standard", quote := "Certification shall mean that the hydrographic" },
+        { kind := .effect, who := "certification", what := "convey no warranty liability or endorsement", quote := "Certification conveys no express or implied" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.22», "c", some 7⟩, rules := [{ kind := .effect, who := "certification", what := "last for term of 3 years", exc := ["otherwise specified by Administrator"], amt := "3 years", quote := "Certification shall be for a term" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.22», "d", some 8⟩, rules := [{ kind := .power, who := "NOAA", what := "renew certification for 2 years", amt := "2 years", quote := "certification may be renewed, at the" },
+        { kind := .procedure, who := "sponsor", what := "request certification renewal in writing", when := "at least 120 calendar days", quote := "Sponsors may request the renewal of" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.22», "d/1", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.22», "d/2", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.22», "d/3", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.22», "d/4", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.22», "e", some 13⟩, rules := [{ kind := .duty, who := "NOAA", what := "decide whether to renew certification", when := "within 60 calendar days", quote := "NOAA shall decide within 60 calendar" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.22», "f", some 14⟩, rules := [{ kind := .right, who := "sponsor", what := "request reconsideration of renewal decision", when := "postmarked within 30 days", refs := [⟨UsLaw.Cfr.T15.«s996.22», "e", some 13⟩], quote := "sponsor shall have an opportunity to" },
+        { kind := .duty, who := "NOAA", what := "decide on reconsideration of renewal", when := "within 30 calendar days", quote := "NOAA shall have, if its other" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.22», "g", some 15⟩, rules := [{ kind := .effect, who := "NOAA renewal decision", what := "be final if unappealed or reconsidered", refs := [⟨UsLaw.Cfr.T15.«s996.22», "e", some 13⟩, ⟨UsLaw.Cfr.T15.«s996.22», "f", some 14⟩], quote := "NOAA's decision, either the original decision" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s996_23 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s996.23»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s996.23», "a", some 0⟩, rules := [{ kind := .power, who := "NOAA", what := "audit certified hydrographic products", quote := "NOAA may audit hydrographic products it" },
+        { kind := .permission, who := "NOAA", what := "conduct audits without advance notification", quote := "NOAA may conduct audits without advance" },
+        { kind := .duty, who := "NOAA", what := "schedule visits to facilities", quote := "visits to companies' facilities will be" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.23», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.23», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.23», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.23», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.23», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.23», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.23», "b", some 7⟩, rules := [{ kind := .power, who := "NOAA", what := "decertify hydrographic product based on audit", quote := "NOAA may decertify a hydrographic product" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.23», "b/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.23», "b/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.23», "b/3", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.23», "b/4", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.23», "b/5", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.23», "c", some 13⟩, rules := [{ kind := .permission, who := "producing company", what := "decline to reveal information during audit", quote := "producing company may decline to reveal" },
+        { kind := .power, who := "NOAA", what := "decertify based on lack of information", quote := "NOAA reserves the right to decertify" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.23», "d", some 14⟩, rules := [{ kind := .duty, who := "NOAA", what := "notify producing entity in writing of decertification", quote := "" },
+        { kind := .right, who := "producing entity", what := "request reconsideration within 30 days", when := "within 30 days", quote := "entity shall have 30 days to" },
+        { kind := .permission, who := "producing entity", what := "correct cited deficiencies within 30 days", when := "within 30 days", quote := "entity may correct the deficiencies cited" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.23», "e", some 15⟩, rules := [{ kind := .duty, who := "NOAA", what := "issue decertification decision within 60 days", when := "within 60 calendar days", quote := "NOAA shall have 60 calendar days" },
+        { kind := .duty, who := "NOAA", what := "publish decertification decision and notify entity", quote := "decision and NOAA's reason for its" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.23», "f", some 16⟩, rules := [{ kind := .effect, who := "decertification", what := "be final if unappealed or uncorrected", when := "within 30 days", refs := [⟨UsLaw.Cfr.T15.«s996.23», "d", some 14⟩], quote := "decertification, if unappealed or uncorrected" },
+        { kind := .duty, who := "NOAA", what := "notify producing entity and announce decertification", quote := "NOAA shall notify the producing entity" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.23», "g", some 17⟩, rules := [{ kind := .duty, who := "manufacturers", what := "discontinue claims of certification upon decertification", when := "upon decertification", quote := "manufacturers shall discontinue all claims of" },
+        { kind := .duty, who := "manufacturers", what := "discontinue use of NOAA emblem upon decertification", when := "upon decertification", quote := "shall discontinue use of the NOAA" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s996_3 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s996.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s996.3», "", none⟩, rules := [{ kind := .power, who := "NOAA", what := "charge non-refundable sums for Quality Assurance Program activities", quote := "NOAA may charge for its Quality" },
+        { kind := .duty, who := "NOAA", what := "promptly notify sponsor of fee changes", quote := "NOAA will promptly notify the sponsor" },
+        { kind := .permission, who := "sponsor", what := "withdraw hydrographic products from consideration upon fee change", quote := "permit the sponsor to withdraw hydrographic" }] }],
+    worded := [none] }
+
+noncomputable def c_s996_30 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s996.30»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s996.30», "a", some 0⟩, rules := [{ kind := .duty, who := "user", what := "obtain separate written permission for emblem", quote := "emblem on certified hydrographic products requires" },
+        { kind := .duty, who := "user", what := "indicate what is and is not certified", cond := ["emblem used on products including others"], quote := "clear indication shall be made as" },
+        { kind := .effect, who := "other data or products", what := "not constitute NOAA endorsement or favoritism", quote := "inclusion of other data or products" },
+        { kind := .procedure, who := "requesting entity", what := "submit written request for emblem use", quote := "Requests for use of the NOAA" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.30», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.30», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.30», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.30», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.30», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.30», "b", some 6⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s996_31 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s996.31»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s996.31», "a", some 0⟩, rules := [{ kind := .power, who := "NOAA", what := "terminate program for product or class", when := "before certification is awarded", quote := "NOAA reserves the right to terminate" },
+        { kind := .duty, who := "NOAA", what := "notify sponsor and state termination reasons", cond := ["NOAA terminates program"], refs := [⟨UsLaw.Cfr.T15.«s996.31», "a", some 0⟩], quote := "NOAA shall give written notification to" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.31», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.31», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.31», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.31», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.31», "b", some 5⟩, rules := [{ kind := .right, who := "sponsor or interested party", what := "request reconsideration of termination action", when := "within 30 days", refs := [⟨UsLaw.Cfr.T15.«s996.31», "a", some 0⟩], quote := "interested parties shall have 30 days" },
+        { kind := .duty, who := "NOAA", what := "decide on reconsideration of termination", when := "within 60 calendar days", quote := "NOAA shall have, if its other" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.31», "c", some 6⟩, rules := [{ kind := .effect, who := "NOAA termination decision", what := "be final if unappealed or reconsidered", refs := [⟨UsLaw.Cfr.T15.«s996.31», "a", some 0⟩, ⟨UsLaw.Cfr.T15.«s996.31», "b", some 5⟩], quote := "NOAA's decision, either the original decision" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s996_32 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s996.32»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s996.32», "a", some 0⟩, rules := [{ kind := .right, who := "any entity", what := "appeal final program decision", quote := "Any entity may appeal a final" },
+        { kind := .procedure, who := "appealing entity", what := "submit appeal in writing", quote := "appeal shall be submitted in writing" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.32», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.32», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.32», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.32», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.32», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s996.32», "b", some 6⟩, rules := [{ kind := .duty, who := "Assistant Administrator", what := "arbitrate appeals using established procedures", quote := "Appeals shall be arbitrated by the" },
+        { kind := .effect, who := "arbitration determination", what := "be final for judicial review purposes", quote := "determination from this arbitration shall be" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s996_33 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s996.33»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s996.33», "", none⟩, rules := [{ kind := .effect, who := "entering or participating party", what := "accept program procedures and decision finality", quote := "all parties acknowledge and accept the" },
+        { kind := .effect, who := "submitted information", what := "be deemed in public domain without protection", quote := "information submitted to NOAA under this" }] }],
+    worded := [none] }
+
+noncomputable def c_s996_4 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s996.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s996.4», "", none⟩, rules := [{ kind := .exemption, who := "Government of the United States", what := "not liable for negligence of certified product producers", quote := "The Government of the United States" }] }],
+    worded := [none] }
+
+noncomputable def c_s997_1 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s997.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s997.1», "", none⟩, rules := [{ kind := .definition, who := "certification", what := "granting by NOAA of participating RCOS status", quote := "the term “certification” means the granting" },
+        { kind := .effect, who := "applicant", what := "not considered participating in System", exc := ["agrees to certification standards", "declared certified RCOS by Administrator"], quote := "An applicant will not be considered" },
+        { kind := .definition, who := "equipment", what := "functionally complete tangible asset costing over $5,000", amt := "$5,000", quote := "the term “equipment” is defined as" },
+        { kind := .effect, who := "sensors", what := "considered equipment subject to $5,000 minimum cost", amt := "$5,000", quote := "Both individual sensors and collections of" },
+        { kind := .definition, who := "non-Federal assets", what := "coastal and ocean observation technologies integrated into System", quote := "term “non-Federal assets” means all relevant" },
+        { kind := .definition, who := "owned and/or operated by the RCOS", what := "non-Federal assets owned, operated, or financially supported", quote := "term “owned and/or operated by the RCOS”" },
+        { kind := .definition, who := "regional coastal observing system", what := "certified or established body coordinating interests at regional level", quote := "term “regional coastal observing system” means" },
+        { kind := .definition, who := "Employee of a Regional Information Coordination Entity", what := "individual identified in regulations satisfying specified requirements", refs := [⟨UsLaw.Cfr.T15.«s997.23», "d/3", some 15⟩, ⟨UsLaw.Cfr.T15.«s997.23», "f/1", some 28⟩, ⟨UsLaw.Cfr.T15.«s997.26», "c", some 4⟩], quote := "term “Employee of a Regional Information" },
+        { kind := .definition, who := "System", what := "National Integrated Coastal and Ocean Observation System", refs := [⟨UsLaw.Usc.T33.«s3603», "", none⟩], quote := "term “System” means the National Integrated" },
+        { kind := .definition, who := "System Plan", what := "plan in Ocean.US Publication No. 9 as updated", quote := "term “System Plan” means the plan" }] }],
+    worded := [none] }
+
+noncomputable def c_s997_10 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s997.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s997.10», "", none⟩, rules := [{ kind := .permission, who := "non-Federal entity", what := "submit application for certification as an RCOS", quote := "Any non-Federal entity may submit an" }] }],
+    worded := [none] }
+
+noncomputable def c_s997_11 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s997.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s997.11», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "submit application package containing subpart C information and form", quote := "applicant for certification shall submit an" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s997.11», "b", some 1⟩, rules := [{ kind := .procedure, who := "applicant", what := "submit application package to specified NOAA address or online", quote := "Submission shall be made to NOAA" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s997_12 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s997.12»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s997.12», "a", some 0⟩, rules := [{ kind := .procedure, who := "NOAA", what := "review application package and decide certification within 90 days", when := "within 90 calendar days of receipt", quote := "NOAA shall have up to 90" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s997.12», "b", some 1⟩, rules := [{ kind := .power, who := "NOAA", what := "request additional information before 90 calendar days elapse", quote := "NOAA may request additional information" },
+        { kind := .procedure, who := "NOAA", what := "review application and decide certification within 30 additional days", cond := ["NOAA requested additional information"], when := "up to 30 additional calendar days", quote := "NOAA shall have up to 30" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s997.12», "c", some 2⟩, rules := [{ kind := .procedure, who := "NOAA", what := "base certification decision on IOOC criteria and regulations", quote := "NOAA's decision whether to certify the" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s997_13 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s997.13»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s997.13», "a", some 0⟩, rules := [{ kind := .duty, who := "NOAA", what := "deliver certification decision and reason by mail and electronically", quote := "NOAA's decision whether to certify the" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s997.13», "b", some 1⟩, rules := [{ kind := .duty, who := "NOAA", what := "designate certified applicant and memorialize status via MOA", cond := ["certification determination in affirmative"], quote := "Applicants receiving a certification determination in" },
+        { kind := .effect, who := "certification", what := "incorporates an RCOS into the System", quote := "Certification shall mean that an RCOS" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s997.13», "c", some 2⟩, rules := [{ kind := .duty, who := "certified RCOS", what := "notify NOAA of substantive change and request approval", quote := "certified RCOS shall provide NOAA with" },
+        { kind := .procedure, who := "NOAA", what := "review and decide on requested change within 30 days", when := "within 30 calendar days of receipt", quote := "NOAA shall have up to 30" },
+        { kind := .duty, who := "NOAA", what := "include decision and reason in written notification", quote := "NOAA's decision, along with the reason" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s997_14 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s997.14»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s997.14», "a", some 0⟩, rules := [{ kind := .effect, who := "certification", what := "lasts for term of 5 years", exc := ["otherwise specified by NOAA Administrator"], quote := "Certification of an RCOS shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s997.14», "b", some 1⟩, rules := [{ kind := .permission, who := "NOAA", what := "renew certification for a period of five years", quote := "Certification may be renewed, at the" },
+        { kind := .duty, who := "RCOS", what := "submit written renewal request and materials at least 120 days early", when := "at least 120 calendar days before expiration", quote := "RCOS seeking to renew its certification" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s997.14», "c", some 2⟩, rules := [{ kind := .procedure, who := "NOAA", what := "review renewal request and decide within 90 calendar days", when := "within 90 calendar days of receipt", quote := "NOAA shall have up to 90" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s997.14», "d", some 3⟩, rules := [{ kind := .power, who := "NOAA", what := "request additional information before 90 calendar days elapse", quote := "NOAA may request additional information" },
+        { kind := .procedure, who := "NOAA", what := "review renewal request and decide within 30 additional days", cond := ["NOAA requested additional information"], when := "up to 30 additional calendar days", quote := "NOAA shall have up to 30" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s997.14», "e", some 4⟩, rules := [{ kind := .procedure, who := "NOAA", what := "base renewal decision on IOOC criteria and regulations", quote := "NOAA's decision whether to renew the" },
+        { kind := .duty, who := "NOAA", what := "include renewal decision and reason in written notification", quote := "NOAA's decision, along with the reason" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s997_15 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s997.15»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s997.15», "a", some 0⟩, rules := [{ kind := .power, who := "NOAA", what := "audit certified RCOS to ensure compliance", quote := "NOAA may audit an RCOS that" },
+        { kind := .duty, who := "NOAA", what := "notify RCOS of audit intent and coordinate schedule and process", quote := "NOAA will notify the RCOS of" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s997.15», "b", some 1⟩, rules := [{ kind := .power, who := "NOAA", what := "decertify an RCOS", quote := "NOAA may decertify an RCOS" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s997.15», "b/1", some 2⟩, rules := [{ kind := .power, who := "NOAA", what := "decertify RCOS", cond := ["audit indicates RCOS fails certification requirements"], quote := "results of an audit indicate that" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s997.15», "b/2", some 3⟩, rules := [{ kind := .power, who := "NOAA", what := "decertify RCOS", cond := ["other relevant reasons become apparent"], quote := "Other relevant reasons for decertification" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s997.15», "c", some 4⟩, rules := [{ kind := .duty, who := "NOAA", what := "include intent to decertify, deficiencies, and corrective actions in notice", quote := "NOAA's intent to decertify an" },
+        { kind := .right, who := "RCOS", what := "request reconsideration or correct deficiencies within 45 calendar days", when := "within 45 calendar days of notice", quote := "an RCOS shall have up to" },
+        { kind := .duty, who := "RCOS", what := "notify NOAA in writing and provide evidence of corrective action", cond := ["RCOS elects to correct deficiencies"], when := "within 45 calendar days", quote := "notify NOAA in writing of the" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s997.15», "d", some 5⟩, rules := [{ kind := .procedure, who := "NOAA", what := "review reconsideration request or corrective action within 60 days", when := "up to 60 calendar days after receipt", quote := "NOAA shall have up to 60" },
+        { kind := .duty, who := "NOAA", what := "deliver decertification decision and reason by mail and electronically", quote := "NOAA's decision, along with the reason" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s997.15», "e", some 6⟩, rules := [{ kind := .effect, who := "decertified RCOS", what := "no longer incorporated into the System", when := "upon decertification", quote := "an RCOS shall no longer be" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s997.15», "f", some 7⟩, rules := [{ kind := .right, who := "RCOS", what := "terminate certification voluntarily by written notification to NOAA", when := "at any time", quote := "RCOS may act voluntarily to terminate" },
+        { kind := .effect, who := "RICE", what := "no longer incorporated into the System", when := "upon receipt of termination notification", quote := "RICE will no longer be incorporated" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
 
 noncomputable def c_s997_16 : Coverage :=
   { sec := UsLaw.Cfr.T15.«s997.16»,
@@ -466,259 +750,9 @@ noncomputable def c_s998_54 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T15.«s998.54», "b", some 1⟩, rules := [] }],
     worded := [none, some 0, some 1] }
 
-noncomputable def c_pNone_app_Appendix_A_to_Chapter_XX : Coverage :=
-  { sec := UsLaw.Cfr.T15.«pNone/app-Appendix-A-to-Chapter-XX»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«pNone/app-Appendix-A-to-Chapter-XX», "", none⟩, rules := [{ kind := .definition, who := "trade agreements program", what := "all activities related to negotiation or administration of international trade agreements", quote := "The “trade agreements program” includes" },
-        { kind := .duty, who := "Special Representative", what := "be responsible for other functions as the President may direct", quote := "shall be responsible for such other functions" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«pNone/app-Appendix-A-to-Chapter-XX», "b", some 0⟩, rules := [{ kind := .duty, who := "Special Representative", what := "act as chief representative for negotiations under trade agreements program", exc := ["otherwise expressly provided by statute, Executive order, or instructions"], quote := "shall be the chief representative of the United States" },
-        { kind := .duty, who := "Special Representative", what := "participate in other negotiations having direct and significant impact on trade", quote := "shall participate in other negotiations which may have" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«pNone/app-Appendix-A-to-Chapter-XX», "c", some 1⟩, rules := [{ kind := .duty, who := "Special Representative", what := "prepare for transmission to Congress the annual report on trade agreements program", refs := [⟨UsLaw.Usc.T19.«s2213», "a", some 0⟩], quote := "shall prepare, for the President's transmission to" },
-        { kind := .duty, who := "other agencies", what := "assist in preparation of annual trade agreements program report", when := "at the request of the Special Representative", quote := "other agencies shall assist in the preparation" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«pNone/app-Appendix-A-to-Chapter-XX», "d", some 2⟩, rules := [{ kind := .duty, who := "Special Representative", what := "ensure proper administration of the trade agreements program", exc := ["expressly otherwise provided or prohibited by statute, Executive order, or instructions"], quote := "shall be responsible for the proper administration" },
-        { kind := .power, who := "Special Representative", what := "assign duties incidental to trade agreements program administration to executive agency", quote := "may, as he deems necessary, assign to" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«pNone/app-Appendix-A-to-Chapter-XX», "e", some 3⟩, rules := [{ kind := .duty, who := "Special Representative", what := "consult with Trade Policy Committee and other federal agencies", quote := "shall consult with the Trade Policy Committee" },
-        { kind := .duty, who := "Special Representative", what := "consult with East-West Foreign Trade Board regarding Title IV functions", quote := "shall also consult with the East-West Foreign" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«pNone/app-Appendix-A-to-Chapter-XX», "f", some 4⟩, rules := [{ kind := .duty, who := "Special Representative", what := "prepare and submit proclamations relating wholly or primarily to trade agreements program", quote := "shall be responsible for the preparation and submission" },
-        { kind := .effect, who := "proclamation relating to trade agreements program", what := "subject to Executive Order 11030 without OMB Director submission", quote := "need not be submitted to the Director" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«pNone/app-Appendix-A-to-Chapter-XX», "g", some 5⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "advise Special Representative and Committee on foreign policy implications", quote := "shall advise the Special Representative, and the Committee" },
-        { kind := .duty, who := "Special Representative", what := "invite appropriate departments to participate in relevant trade negotiations", quote := "shall invite appropriate departments to participate" },
-        { kind := .duty, who := "Department of State", what := "participate in trade negotiations having direct and significant foreign policy impact", quote := "Department of State shall participate in trade negotiations" },
-        { kind := .establishment, who := "Trade Policy Committee", what := "established pursuant to Trade Expansion Act section 242", refs := [⟨UsLaw.Usc.T19.«s1872», "", none⟩], quote := "there is established the Trade Policy Committee" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«pNone/app-Appendix-A-to-Chapter-XX», "g/1", some 6⟩, rules := [{ kind := .effect, who := "Special Representative", what := "serves as Chairman of Trade Policy Committee", quote := "who shall be Chairman" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«pNone/app-Appendix-A-to-Chapter-XX», "g/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«pNone/app-Appendix-A-to-Chapter-XX», "g/3", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«pNone/app-Appendix-A-to-Chapter-XX», "g/4", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«pNone/app-Appendix-A-to-Chapter-XX», "g/5", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«pNone/app-Appendix-A-to-Chapter-XX», "g/6", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«pNone/app-Appendix-A-to-Chapter-XX», "g/7", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«pNone/app-Appendix-A-to-Chapter-XX», "g/8", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«pNone/app-Appendix-A-to-Chapter-XX», "g/9", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«pNone/app-Appendix-A-to-Chapter-XX», "g/10", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«pNone/app-Appendix-A-to-Chapter-XX», "g/11", some 16⟩, rules := [{ kind := .permission, who := "Committee member", what := "designate officer not below Assistant Secretary to serve when unable to attend", quote := "may designate an officer of his agency" },
-        { kind := .power, who := "Chairman", what := "invite representatives from other agencies to attend Committee meetings", quote := "may invite representatives from other agencies to attend" },
-        { kind := .effect, who := "Trade Policy Committee", what := "exercises functions conferred by section 242 and delegated by Order", refs := [⟨UsLaw.Usc.T19.«s1872», "", none⟩], quote := "shall have the functions conferred by the Trade" },
-        { kind := .duty, who := "Chairman", what := "submit recommendations and advice of Committee to the President", quote := "Recommendations and advice of the Committee shall be" },
-        { kind := .effect, who := "trade agreements program administration", what := "guided by Committee recommendations approved or modified by the President", refs := [⟨UsLaw.Usc.T19.«s1872», "b/1", some 14⟩], quote := "shall guide the administration of the trade" },
-        { kind := .duty, who := "Special Representative", what := "keep Committee informed on negotiations and consult on basic policy issues", quote := "shall keep the Committee informed with respect" },
-        { kind := .duty, who := "Trade Policy Committee", what := "request advice of Adjustment Assistance Coordinating Committee before making recommendations", refs := [⟨UsLaw.Usc.T19.«s1872», "b/2", some 15⟩, ⟨UsLaw.Usc.T19.«s2392», "", none⟩], quote := "shall, through the Special Representative, request the" },
-        { kind := .duty, who := "Trade Policy Committee", what := "advise the President regarding action under Tariff Act section 337(g)", refs := [⟨UsLaw.Usc.T19.«s1337», "g", some 36⟩], quote := "shall advise the President as to what action" },
-        { kind := .effect, who := "Trade Expansion Act Advisory Committee", what := "abolished and records transferred to Trade Policy Committee", quote := "is abolished and all of its records are" },
-        { kind := .power, who := "Special Representative", what := "exercise delegated presidential functions concerning congressional notice and consultation", refs := [⟨UsLaw.Usc.T19.«s2112», "", none⟩], quote := "are hereby delegated to the Special Representative" },
-        { kind := .duty, who := "Special Representative", what := "prepare proposed legislation and documents necessary for trade agreements implementation", quote := "shall prepare, for the President's transmission to" },
-        { kind := .duty, who := "primary interest agency", what := "prepare and transmit proposed legislation requiring changes in domestic law", cond := ["implementation requires change in domestic law"], quote := "department or agency having the primary interest" },
-        { kind := .power, who := "Special Representative", what := "exercise delegated presidential functions regarding International Trade Commission and government advice", refs := [⟨UsLaw.Usc.T19.«s2151», "c", some 4⟩, ⟨UsLaw.Usc.T19.«s2152», "", none⟩], quote := "are delegated to the Special Representative" },
-        { kind := .power, who := "Special Representative", what := "exercise delegated public hearing functions and designate interagency committee", refs := [⟨UsLaw.Usc.T19.«s2153», "", none⟩], quote := "" },
-        { kind := .power, who := "Special Representative", what := "exercise delegated advisory committee functions under Trade Act and FACA", exc := ["reporting annually to Congress"], refs := [⟨UsLaw.Usc.T19.«s2155», "", none⟩], quote := "except that of reporting annually to Congress" },
-        { kind := .duty, who := "Special Representative", what := "act through Secretaries of Commerce, Labor, and Agriculture for advisory committees", refs := [⟨UsLaw.Usc.T19.«s2155», "c", some 15⟩], quote := "shall act through the Secretaries of Commerce" },
-        { kind := .power, who := "Special Representative", what := "exercise delegated presidential functions determining ad valorem amounts and equivalents", refs := [⟨UsLaw.Usc.T19.«s2481», "3", some 2⟩, ⟨UsLaw.Usc.T19.«s2481», "4", some 3⟩], quote := "are hereby delegated to the Special Representative" },
-        { kind := .duty, who := "Special Representative", what := "seek Commission advice and consult Committee on ad valorem determinations", quote := "shall seek the advice of the Commission and" },
-        { kind := .prohibition, who := "person", what := "release or disclose unauthorized International Trade Commission advice or reports", exc := ["specifically authorized by the President or Special Representative"], refs := [⟨UsLaw.Usc.T19.«s2151», "", none⟩], quote := "shall not be released or disclosed in any" },
-        { kind := .power, who := "Special Representative", what := "request specified information from International Trade Commission", refs := [⟨UsLaw.Usc.T19.«s2252», "d", some 57⟩], quote := "authorized to request from the International Trade" },
-        { kind := .power, who := "Secretary of the Treasury", what := "issue regulations governing quantitative restrictions and orderly marketing agreements", refs := [⟨UsLaw.Usc.T19.«s2253», "g", some 75⟩, ⟨UsLaw.Usc.T19.«s1982», "b", some 1⟩], quote := "authorized to issue, under section 203(g)" },
-        { kind := .duty, who := "Secretary of Commerce", what := "exercise primary responsibility for monitoring imports under orderly marketing agreements", quote := "shall exercise primary responsibility for monitoring imports" },
-        { kind := .duty, who := "Special Representative", what := "provide opportunity for presentation of views on unfair foreign trade practices", refs := [⟨UsLaw.Usc.T19.«s2411», "d/1", some 54⟩], quote := "shall provide the opportunity for the presentation" },
-        { kind := .duty, who := "Special Representative", what := "provide for public hearings and issue procedural regulations under section 301(e)(2)", quote := "shall provide for appropriate public hearings under" },
-        { kind := .power, who := "Special Representative", what := "request International Trade Commission views on economic impact of section 301 action", refs := [⟨UsLaw.Usc.T19.«s2411», "a", some 0⟩], quote := "authorized to request, pursuant to section 301(e)(3)" },
-        { kind := .establishment, who := "East-West Foreign Trade Board", what := "established pursuant to section 411 of Trade Act", refs := [⟨UsLaw.Usc.T19.«s2441», "", none⟩], quote := "there is hereby established the East-West Foreign" },
-        { kind := .duty, who := "East-West Foreign Trade Board", what := "perform functions required by section 411 and directed by President", refs := [⟨UsLaw.Usc.T19.«s2441», "", none⟩], quote := "Board shall perform such functions as are" },
-        { kind := .power, who := "East-West Foreign Trade Board", what := "promulgate rules and regulations to carry out responsibilities", quote := "authorized to promulgate such rules and regulations" },
-        { kind := .duty, who := "Secretary of State", what := "advise President and prepare reports regarding freedom of emigration and MIAs", refs := [⟨UsLaw.Usc.T19.«s2432», "", none⟩, ⟨UsLaw.Usc.T19.«s2439», "", none⟩, ⟨UsLaw.Usc.T19.«s2433», "", none⟩], quote := "shall advise the President with respect to" },
-        { kind := .effect, who := "President's Committee on East-West Trade Policy", what := "abolished and records transferred to East-West Foreign Trade Board", quote := "is abolished and all of its records are" },
-        { kind := .duty, who := "Special Representative", what := "administer generalized system of preferences in consultation with Secretary of State", refs := [⟨UsLaw.Usc.T19.«s2461», "", none⟩], quote := "shall be responsible for the administration of" },
-        { kind := .duty, who := "Trade Policy Committee", what := "advise President on beneficiary developing countries and eligible articles", quote := "shall advise the President as to which" },
-        { kind := .effect, who := "Executive Order 11789 and Section 6(d) of Executive Order 11808", what := "revoked", quote := "are hereby revoked" },
-        { kind := .effect, who := "specified prior Executive orders", what := "revoked in whole or in part", quote := "are hereby revoked effective April 3, 1975" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s2012_3 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s2012.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s2012.3», "a", some 0⟩, rules := [{ kind := .prohibition, who := "importer", what := "enter beef as participating country product without valid export certificate declaration", exc := ["importer declares valid export certificate in effect"], quote := "Beef may only be entered as" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2012.3», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2012.3», "b/1", some 2⟩, rules := [{ kind := .duty, who := "export certificate", what := "be issued by or under supervision of participating country government", quote := "Be issued by or under the supervision" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2012.3», "b/2", some 3⟩, rules := [{ kind := .duty, who := "export certificate", what := "specify exporter, product description, quantity, and calendar year", quote := "Specify the name of the exporter" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2012.3», "b/3", some 4⟩, rules := [{ kind := .duty, who := "export certificate", what := "be distinct and uniquely identifiable", quote := "Be distinct and uniquely identifiable" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2012.3», "b/4", some 5⟩, rules := [{ kind := .duty, who := "export certificate", what := "be used in the calendar year for which effective", quote := "Be used in the calendar year" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s2014_1 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s2014.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s2014.1», "", none⟩, rules := [{ kind := .purpose, who := "part", what := "implement lamb meat tariff-rate quota and export certificates", quote := "purpose of this part is to provide" }] }],
-    worded := [none] }
-
-noncomputable def c_s2014_2 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s2014.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s2014.2», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2014.2», "a", some 0⟩, rules := [{ kind := .definition, who := "Lamb meat", what := "fresh, chilled, or frozen lamb meat under specified HTS subheadings", quote := "Lamb meat means fresh, chilled, or" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2014.2», "b", some 1⟩, rules := [{ kind := .definition, who := "In-quota lamb meat", what := "lamb meat entered under in-quota duty rate", quote := "In-quota lamb meat means lamb meat" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2014.2», "c", some 2⟩, rules := [{ kind := .definition, who := "Participating country", what := "country allocated lamb meat determined and notified eligible for certificates", quote := "Participating country means any country to" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2014.2», "d", some 3⟩, rules := [{ kind := .definition, who := "Enter or Entered", what := "enter or withdraw from warehouse for consumption", quote := "Enter or Entered means to enter" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2014.2», "e", some 4⟩, rules := [{ kind := .definition, who := "HTS", what := "Harmonized Tariff schedule of the United States", quote := "HTS means the Harmonized Tariff schedule" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2014.2», "f", some 5⟩, rules := [{ kind := .definition, who := "USTR", what := "United States Trade Representative or designee", quote := "USTR means the United States Trade Representative" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2014.2», "g", some 6⟩, rules := [{ kind := .definition, who := "Quota Year", what := "period from July 22, 1999 to July 21, 2000, and subsequent periods", quote := "Quota Year means the period between" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s2014_3 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s2014.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s2014.3», "a", some 0⟩, rules := [{ kind := .prohibition, who := "United States importer", what := "enter in-quota lamb meat without valid export certificate declaration", exc := ["importer declares valid export certificate in effect"], quote := "In-quota lamb meat may only be entered" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2014.3», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2014.3», "b/1", some 2⟩, rules := [{ kind := .duty, who := "export certificate", what := "be issued by or under supervision of participating country government", quote := "Be issued by or under the supervision" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2014.3», "b/2", some 3⟩, rules := [{ kind := .duty, who := "export certificate", what := "specify exporter, product description, quantity, and quota year", quote := "Specify the name of the exporter" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2014.3», "b/3", some 4⟩, rules := [{ kind := .duty, who := "export certificate", what := "be distinct and uniquely identifiable", quote := "Be distinct and uniquely identifiable" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2014.3», "b/4", some 5⟩, rules := [{ kind := .duty, who := "export certificate", what := "be used for quota year for which effective", quote := "Be used for the quota year" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s2015_1 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s2015.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s2015.1», "", none⟩, rules := [{ kind := .purpose, who := "part", what := "implement sugar-containing products tariff-rate quota and export certificates", quote := "purpose of this part is to provide" }] }],
-    worded := [none] }
-
-noncomputable def c_s2015_2 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s2015.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s2015.2», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2015.2», "a", some 0⟩, rules := [{ kind := .definition, who := "In-quota sugar-containing products", what := "articles under chapter 17 note 8 entered under in-quota rate", quote := "In-quota sugar-containing products means any" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2015.2», "b", some 1⟩, rules := [{ kind := .definition, who := "Allocated country", what := "country assigned allocation of quantity of sugar-containing products", quote := "Allocated country means a country to which" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2015.2», "c", some 2⟩, rules := [{ kind := .definition, who := "Enter or Entered", what := "enter, or withdraw from warehouse, for consumption", quote := "Enter or Entered means to enter, or" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2015.2», "d", some 3⟩, rules := [{ kind := .definition, who := "HTS", what := "Harmonized Tariff Schedule of the United States", quote := "HTS means the Harmonized Tariff Schedule" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2015.2», "e", some 4⟩, rules := [{ kind := .definition, who := "Participating Country", what := "allocated country determined and notified eligible for export certificates", quote := "Participating Country means any allocated country" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2015.2», "f", some 5⟩, rules := [{ kind := .definition, who := "USTR", what := "United States Trade Representative or designee", quote := "USTR means the United States Trade Representative" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s2015_3 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s2015.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s2015.3», "a", some 0⟩, rules := [{ kind := .duty, who := "United States importer", what := "declare valid export certificate to claim in-quota rate of duty", quote := "importer must make a declaration to" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2015.3», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2015.3», "b/1", some 2⟩, rules := [{ kind := .duty, who := "export certificate", what := "be issued by or under supervision of participating country government", quote := "Be issued by or under the supervision" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2015.3», "b/2", some 3⟩, rules := [{ kind := .duty, who := "export certificate", what := "specify party name, product description, quantity, shipment date, and year", quote := "Specify the name of the party" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2015.3», "b/3", some 4⟩, rules := [{ kind := .duty, who := "export certificate", what := "have distinct and uniquely identifiable number", quote := "Have a distinct and uniquely identifiable" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2015.3», "b/4", some 5⟩, rules := [{ kind := .duty, who := "export certificate", what := "be used in quota year for which effective", quote := "Be used in the quota year" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s2016_0 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s2016.0»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s2016.0», "a", some 0⟩, rules := [{ kind := .permission, who := "person", what := "submit petition requesting withdrawal, suspension, or limitation of ATPA benefits", quote := "Any person may submit a request" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2016.0», "b", some 1⟩, rules := [{ kind := .permission, who := "person", what := "submit petition requesting withdrawal, suspension, or limitation of ATPDEA benefits", quote := "Any person may submit a petition" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2016.0», "c", some 2⟩, rules := [{ kind := .duty, who := "person", what := "submit petitions and submissions per annual Federal Register schedule and requirements", quote := "All petitions and other submissions should" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2016.0», "d", some 3⟩, rules := [{ kind := .power, who := "TPSC", what := "initiate review of ATPA or ATPDEA beneficiary country or article status", quote := "TPSC may at any time, on" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2016.0», "e", some 4⟩, rules := [{ kind := .permission, who := "Andean Subcommittee", what := "consider petitions indicating exceptional circumstances outside annual schedule", cond := ["petition indicates exceptional circumstances warranting immediate review"], quote := "may be considerd outside of the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s2016_1 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s2016.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s2016.1», "a", some 0⟩, rules := [{ kind := .duty, who := "USTR", what := "publish list of annual review petitions in Federal Register", quote := "USTR shall publish in the Federal" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2016.1», "b", some 1⟩, rules := [{ kind := .duty, who := "Andean Subcommittee", what := "conduct preliminary review and submit results to TPSC", quote := "Andean Subcommittee shall conduct a preliminary" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2016.1», "c", some 2⟩, rules := [{ kind := .duty, who := "USTR", what := "recommend actions to President and publish preliminary review results and schedule", quote := "USTR, after receiving the advice of" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2016.1», "c/1", some 3⟩, rules := [{ kind := .duty, who := "USTR", what := "include deadline and guidelines for written comments in schedule", quote := "schedule shall include the deadline and" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2016.1», "c/2", some 4⟩, rules := [{ kind := .duty, who := "USTR", what := "include time, place, deadline, and guidelines for public hearing in schedule", quote := "schedule shall also include the time" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2016.1», "d", some 5⟩, rules := [{ kind := .duty, who := "Andean Subcommittee", what := "submit final review results to TPSC after considering public input", quote := "Andean Subcommittee shall submit the results" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2016.1», "e", some 6⟩, rules := [{ kind := .duty, who := "Andean Subcommittee", what := "review all relevant information when considering action recommendations", quote := "Andean Subcommittee, on behalf of the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s2016_2 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s2016.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s2016.2», "", none⟩, rules := [{ kind := .procedure, who := "Andean Subcommittee", what := "conduct pending petition reviews at least annually per schedule", exc := ["otherwise specified by Federal Register notice"], quote := "reviews of pending petitions shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2016.2», "a", some 0⟩, rules := [{ kind := .procedure, who := "petitioner", what := "submit petitions for review by September 15", quote := "September 15: Deadline for submission of" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2016.2», "b", some 1⟩, rules := [{ kind := .procedure, who := "USTR", what := "publish preliminary review results on or about December 1", quote := "On or about December 1: Announcement" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2016.2», "c", some 2⟩, rules := [{ kind := .procedure, who := "public", what := "submit written comments and attend public hearing in December or January", quote := "Decemeber/January: Written comments submitted and" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2016.2», "d", some 3⟩, rules := [{ kind := .procedure, who := "TPSC", what := "prepare recommendations, obtain Presidential decision, and implement in February or March", quote := "February/March: Preparation of recommendations to" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s2016_3 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s2016.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s2016.3», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2016.3», "a", some 0⟩, rules := [{ kind := .duty, who := "USTR", what := "publish description of outcome for decided petitions in Federal Register", quote := "USTR will publish a summary of" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2016.3», "b", some 1⟩, rules := [{ kind := .duty, who := "USTR", what := "publish list of pending petitions without decision in Federal Register", quote := "list of petitions on which no" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s2016_4 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s2016.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s2016.4», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2016.4», "a", some 0⟩, rules := [{ kind := .right, who := "person", what := "inspect written petitions, comments, and submissions in USTR Reading Room", exc := ["information is subject to § 2016.5"], refs := [⟨UsLaw.Cfr.T15.«s2016.5», "", none⟩], quote := "Any written petition, comments, or other" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2016.4», "b", some 1⟩, rules := [{ kind := .right, who := "person", what := "inspect stenographic record of public hearings in USTR Reading Room", exc := ["information is subject to § 2016.5"], refs := [⟨UsLaw.Cfr.T15.«s2016.5», "", none⟩], quote := "Any stenographic record of any public" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s2016_5 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s2016.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s2016.5», "a", some 0⟩, rules := [{ kind := .exemption, who := "confidential information", what := "exempt from public inspection if disclosure not required by law", cond := ["USTR determines disclosure not required by law"], quote := "Information submitted in confidence shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2016.5», "b", some 1⟩, rules := [{ kind := .duty, who := "person", what := "mark submission, provide summary, and explain protection for confidentiality request", quote := "person requesting an exemption from public" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2016.5», "c", some 2⟩, rules := [{ kind := .power, who := "USTR", what := "deny exemption request and return information if not entitled by law", cond := ["USTR determines information not entitled to exemption"], quote := "A request for exemption of any" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s2017_0 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s2017.0»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s2017.0», "", none⟩, rules := [{ kind := .definition, who := "AGOA", what := "African Growth and Opportunity Act, as amended", quote := "AGOA means the African Growth and" }] }],
-    worded := [none] }
-
-noncomputable def c_s2017_1 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s2017.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s2017.1», "a", some 0⟩, rules := [{ kind := .permission, who := "person", what := "submit petition to USTR regarding country compliance with AGOA eligibility", quote := "Any person may submit a petition" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2017.1», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2017.1», "b/1", some 2⟩, rules := [{ kind := .duty, who := "petition", what := "identify sub-Saharan African country subject to review", quote := "Identify the sub-Saharan African country that" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2017.1», "b/2", some 3⟩, rules := [{ kind := .duty, who := "petition", what := "indicate specific eligibility requirement or criterion warranting review", quote := "Indicate the specific eligibility requirement or" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2017.1», "b/3", some 4⟩, rules := [{ kind := .duty, who := "petition", what := "include available supporting arguments and information explaining why review warranted", quote := "Include all available supporting arguments and" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2017.1», "c", some 5⟩, rules := [{ kind := .duty, who := "petition", what := "contain statement indicating exceptional circumstances for out-of-cycle review", cond := ["petition requests an out-of-cycle review"], quote := "contain a statement indicating the existence" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2017.1», "d", some 6⟩, rules := [{ kind := .power, who := "TPSC", what := "request additional information regarding petition", quote := "TPSC may request additional information." }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s2017_2 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s2017.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s2017.2», "a", some 0⟩, rules := [{ kind := .duty, who := "USTR", what := "consider timely annual petitions in conjunction with annual review", quote := "USTR will consider a petition received" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2017.2», "b", some 1⟩, rules := [{ kind := .duty, who := "USTR", what := "consider other petitions during next annual AGOA review", exc := ["petition requests out-of-cycle review under paragraph (c)"], refs := [⟨UsLaw.Cfr.T15.«s2017.2», "c/1", some 3⟩], quote := "USTR will consider a petition received" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2017.2», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2017.2», "c/1/i", some 4⟩, rules := [{ kind := .duty, who := "AGOA Implementation Subcommittee", what := "review out-of-cycle petition and report to TPSC", when := "within 60 days of petition receipt", quote := "AGOA Implementation Subcommittee will review the" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2017.2», "c/1/ii", some 5⟩, rules := [{ kind := .power, who := "TPSC", what := "conduct further review as necessary on out-of-cycle petition", when := "within 60 days of petition receipt", quote := "TPSC will conduct further review as" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2017.2», "c/1/iii", some 6⟩, rules := [{ kind := .duty, who := "TPSC Chair", what := "report out-of-cycle review results to U.S. Trade Representative", when := "within 60 days of petition receipt", quote := "TPSC Chair will report the results" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2017.2», "c/1/iv", some 7⟩, rules := [{ kind := .power, who := "U.S. Trade Representative", what := "convene TPRG or TPC for further review of recommendations", when := "within 60 days of petition receipt", quote := "U.S. Trade Representative may convene" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2017.2», "c/2", some 8⟩, rules := [{ kind := .duty, who := "USTR", what := "announce schedule for review in Federal Register", cond := ["U.S. Trade Representative finds exceptional circumstances"], when := "within 30 days of determination", quote := "USTR will announce a schedule for" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2017.2», "c/3", some 9⟩, rules := [{ kind := .duty, who := "AGOA Implementation Subcommittee", what := "consider public input and relevant information and report to TPSC", quote := "AGOA Implementation Subcommittee will consider public" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s2017_3 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s2017.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s2017.3», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2017.3», "a", some 0⟩, rules := [{ kind := .duty, who := "USTR", what := "publish list of actions taken in response to petition", quote := "USTR will publish in the Federal" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2017.3», "b", some 1⟩, rules := [{ kind := .duty, who := "USTR", what := "publish list of petitions pending further review", quote := "list of petitions upon which no" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s2017_4 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s2017.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s2017.4», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2017.4», "a", some 0⟩, rules := [{ kind := .duty, who := "USTR", what := "make written requests, briefs, and submissions publicly available at regulations.gov", quote := "USTR will make publicly available at" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2017.4», "b", some 1⟩, rules := [{ kind := .duty, who := "USTR", what := "make stenographic records of public hearings publicly available at regulations.gov", quote := "Any stenographic record of any public" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2017.4», "c/1", some 3⟩, rules := [{ kind := .duty, who := "USTR", what := "grant business confidential status and withhold submission from public disclosure", cond := ["petitioner certifies and clearly designates confidential information"], quote := "USTR will grant business confidential status" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2017.4», "c/2", some 4⟩, rules := [{ kind := .duty, who := "petitioner", what := "mark submission and bracket specific confidential information", quote := "petitioner must mark the submission “BUSINESS" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2017.4», "c/3", some 5⟩, rules := [{ kind := .duty, who := "petitioner", what := "submit non-confidential version or summary and written explanation", cond := ["submission contains business confidential information"], quote := "petitioner also must submit a non-confidential" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2017.4», "c/4", some 6⟩, rules := [{ kind := .duty, who := "USTR", what := "make non-confidential version or summary publicly available at regulations.gov", quote := "non-confidential version or summary will be" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2017.4», "c/5", some 7⟩, rules := [{ kind := .power, who := "USTR", what := "deny exemption request and return information if not legally entitled", cond := ["determined information not entitled to exemption"], quote := "request for exemption of any particular" }] }],
-    worded := [none, some 0, some 1, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s2017_5 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s2017.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s2017.5», "", none⟩, rules := [{ kind := .effect, who := "part", what := "expire on September 30, 2025 unless extended by statute", exc := ["extended by statute"], when := "on September 30, 2025", quote := "this part will expire on that" }] }],
-    worded := [none] }
-
-noncomputable def all : List Coverage := [c_s997_16, c_s997_2, c_s997_20, c_s997_21, c_s997_22, c_s997_23, c_s997_24, c_s997_25, c_s997_26, c_s998_1, c_s998_10, c_s998_11, c_s998_12, c_s998_20, c_s998_21, c_s998_22, c_s998_23, c_s998_24, c_s998_25, c_s998_26, c_s998_27, c_s998_28, c_s998_29, c_s998_30, c_s998_40, c_s998_41, c_s998_42, c_s998_43, c_s998_44, c_s998_45, c_s998_50, c_s998_51, c_s998_52, c_s998_53, c_s998_54, c_pNone_app_Appendix_A_to_Chapter_XX, c_s2012_3, c_s2014_1, c_s2014_2, c_s2014_3, c_s2015_1, c_s2015_2, c_s2015_3, c_s2016_0, c_s2016_1, c_s2016_2, c_s2016_3, c_s2016_4, c_s2016_5, c_s2017_0, c_s2017_1, c_s2017_2, c_s2017_3, c_s2017_4, c_s2017_5]
+noncomputable def all : List Coverage := [c_s996_12, c_s996_13, c_s996_2, c_s996_20, c_s996_21, c_s996_22, c_s996_23, c_s996_3, c_s996_30, c_s996_31, c_s996_32, c_s996_33, c_s996_4, c_s997_1, c_s997_10, c_s997_11, c_s997_12, c_s997_13, c_s997_14, c_s997_15, c_s997_16, c_s997_2, c_s997_20, c_s997_21, c_s997_22, c_s997_23, c_s997_24, c_s997_25, c_s997_26, c_s998_1, c_s998_10, c_s998_11, c_s998_12, c_s998_20, c_s998_21, c_s998_22, c_s998_23, c_s998_24, c_s998_25, c_s998_26, c_s998_27, c_s998_28, c_s998_29, c_s998_30, c_s998_40, c_s998_41, c_s998_42, c_s998_43, c_s998_44, c_s998_45, c_s998_50, c_s998_51, c_s998_52, c_s998_53, c_s998_54]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s997_16, c_s997_2, c_s997_20, c_s997_21, c_s997_22, c_s997_23, c_s997_24, c_s997_25, c_s997_26, c_s998_1, c_s998_10, c_s998_11, c_s998_12, c_s998_20, c_s998_21, c_s998_22, c_s998_23, c_s998_24, c_s998_25, c_s998_26, c_s998_27, c_s998_28, c_s998_29, c_s998_30, c_s998_40, c_s998_41, c_s998_42, c_s998_43, c_s998_44, c_s998_45, c_s998_50, c_s998_51, c_s998_52, c_s998_53, c_s998_54, c_pNone_app_Appendix_A_to_Chapter_XX, c_s2012_3, c_s2014_1, c_s2014_2, c_s2014_3, c_s2015_1, c_s2015_2, c_s2015_3, c_s2016_0, c_s2016_1, c_s2016_2].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s2016_3, c_s2016_4, c_s2016_5, c_s2017_0, c_s2017_1, c_s2017_2, c_s2017_3, c_s2017_4, c_s2017_5].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s996_12, c_s996_13, c_s996_2, c_s996_20, c_s996_21, c_s996_22, c_s996_23, c_s996_3, c_s996_30, c_s996_31, c_s996_32, c_s996_33, c_s996_4, c_s997_1, c_s997_10, c_s997_11, c_s997_12, c_s997_13, c_s997_14, c_s997_15, c_s997_16, c_s997_2, c_s997_20, c_s997_21, c_s997_22, c_s997_23, c_s997_24, c_s997_25, c_s997_26, c_s998_1, c_s998_10, c_s998_11, c_s998_12, c_s998_20, c_s998_21, c_s998_22, c_s998_23, c_s998_24, c_s998_25, c_s998_26, c_s998_27, c_s998_28, c_s998_29, c_s998_30, c_s998_40, c_s998_41, c_s998_42, c_s998_43].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s998_44, c_s998_45, c_s998_50, c_s998_51, c_s998_52, c_s998_53, c_s998_54].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T15.N19

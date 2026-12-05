@@ -1,236 +1,284 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Cfr.T26.S1
-import UsLaw.Cfr.T26.S10
-import UsLaw.Cfr.T26.S11
-import UsLaw.Cfr.T26.S12
-import UsLaw.Cfr.T26.S13
+import UsLaw.Cfr.T10.S15
+import UsLaw.Cfr.T10.S16
+import UsLaw.Cfr.T12.S7
+import UsLaw.Cfr.T18.S6
+import UsLaw.Cfr.T19.S3
+import UsLaw.Cfr.T20.A0
+import UsLaw.Cfr.T20.S1
+import UsLaw.Cfr.T20.S13
+import UsLaw.Cfr.T20.S9
+import UsLaw.Cfr.T21.S5
+import UsLaw.Cfr.T24.S11
+import UsLaw.Cfr.T24.S13
+import UsLaw.Cfr.T26.S0
 import UsLaw.Cfr.T26.S19
-import UsLaw.Cfr.T26.S3
-import UsLaw.Cfr.T26.S5
-import UsLaw.Cfr.T26.S6
-import UsLaw.Cfr.T26.S7
-import UsLaw.Cfr.T26.S8
-import UsLaw.Cfr.T26.S9
-import UsLaw.Usc.T26.S0
-import UsLaw.Usc.T26.S2
+import UsLaw.Cfr.T28.A0
+import UsLaw.Cfr.T28.S0
+import UsLaw.Cfr.T29.S2
+import UsLaw.Cfr.T29.S3
+import UsLaw.Cfr.T29.S7
+import UsLaw.Cfr.T31.S3
+import UsLaw.Cfr.T32.S3
+import UsLaw.Cfr.T32.S7
+import UsLaw.Cfr.T34.S0
+import UsLaw.Cfr.T34.S3
+import UsLaw.Cfr.T36.S1
+import UsLaw.Cfr.T40.S17
+import UsLaw.Cfr.T40.S18
+import UsLaw.Cfr.T40.S19
+import UsLaw.Cfr.T40.S24
+import UsLaw.Cfr.T40.S7
+import UsLaw.Cfr.T40.S75
+import UsLaw.Cfr.T40.S76
+import UsLaw.Cfr.T42.S0
+import UsLaw.Cfr.T42.S1
+import UsLaw.Cfr.T42.S21
+import UsLaw.Cfr.T42.S22
+import UsLaw.Cfr.T44.S0
+import UsLaw.Cfr.T45.A0
+import UsLaw.Cfr.T45.S0
+import UsLaw.Cfr.T45.S3
+import UsLaw.Cfr.T45.S9
+import UsLaw.Cfr.T49.S19
+import UsLaw.Cfr.T5.A0
+import UsLaw.Cfr.T7.A0
+import UsLaw.Cfr.T7.S19
+import UsLaw.Cfr.T7.S23
+import UsLaw.Cfr.T7.S32
+import UsLaw.Cfr.T7.S34
+import UsLaw.Usc.T42.Index
+import UsLaw.Usc.T42.S12
+import UsLaw.Usc.T42.S13
+import UsLaw.Usc.T42.S14
+import UsLaw.Usc.T42.S15
+import UsLaw.Usc.T42.S16
+import UsLaw.Usc.T42.S17
+import UsLaw.Usc.T42.S18
+import UsLaw.Usc.T42.S19
+import UsLaw.Usc.T42.S20
+import UsLaw.Usc.T42.S21
+import UsLaw.Usc.T42.S4
+import UsLaw.Usc.T42.S6
+import UsLaw.Usc.T42.S9
 
 namespace UsLaw.Faults.Cfr.DanglingRef.F97
 open UsLaw
 
-/-- /us/cfr/t26/s1.855-1/f: 26 USC 855(d) was repealed; section 855 only has subsections (a) through (c). -/
-noncomputable def f_aab4c3deb63c : Fault := { id := "aab4c3deb63c", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.855-1», "f", some 8⟩, words := "Section 855(d)", evidence := .missing UsLaw.Usc.T26.«s855» "d", note := "26 USC 855(d) was repealed; section 855 only has subsections (a) through (c)." }
-/-- /us/cfr/t26/s1.856-2/c/2: Former 26 USC 856(c)(4) (30-percent gross income test) was repealed in 1997. -/
-noncomputable def f_0e7501556d1f : Fault := { id := "0e7501556d1f", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.856-2», "c/2", some 4⟩, words := "section 856(c)(4)(C)", evidence := .missing UsLaw.Usc.T26.«s856» "c/4/C", note := "Former 26 USC 856(c)(4) (30-percent gross income test) was repealed in 1997." }
-/-- /us/cfr/t26/s1.856-2/c/2: 26 USC 856(c)(6)(C) was redesignated as 856(c)(5)(C) in 1997. -/
-noncomputable def f_1bf8f91f95c1 : Fault := { id := "1bf8f91f95c1", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.856-2», "c/2", some 4⟩, words := "section 856(c)(6)(C)", evidence := .missing UsLaw.Usc.T26.«s856» "c/6/C", note := "26 USC 856(c)(6)(C) was redesignated as 856(c)(5)(C) in 1997." }
-/-- /us/cfr/t26/s1.857-11/a: 26 USC 857(a)(3)(A) was redesignated as 26 USC 857(a)(2)(A) in 1997. -/
-noncomputable def f_9185ff288141 : Fault := { id := "9185ff288141", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.857-11», "a", some 0⟩, words := "section 857(a)(3)(A)", evidence := .missing UsLaw.Usc.T26.«s857» "a/3/A", note := "26 USC 857(a)(3)(A) was redesignated as 26 USC 857(a)(2)(A) in 1997." }
-/-- /us/cfr/t26/s1.857-11/b: 26 USC 857(a)(3)(B) was redesignated as 26 USC 857(a)(2)(B) in 1997. -/
-noncomputable def f_50ea4b74551c : Fault := { id := "50ea4b74551c", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.857-11», "b", some 3⟩, words := "section 857(a)(3)(B)", evidence := .missing UsLaw.Usc.T26.«s857» "a/3/B", note := "26 USC 857(a)(3)(B) was redesignated as 26 USC 857(a)(2)(B) in 1997." }
-/-- /us/cfr/t26/s1.857-2/ii/B: 26 USC 857(b)(3)(A)(i) was repealed by the 2017 Tax Cuts and Jobs Act. -/
-noncomputable def f_0fd6e32d746c : Fault := { id := "0fd6e32d746c", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.857-2», "ii/B", some 6⟩, words := "section 857(b)(3)(A)(i)", evidence := .missing UsLaw.Usc.T26.«s857» "b/3/A/i", note := "26 USC 857(b)(3)(A)(i) was repealed by the 2017 Tax Cuts and Jobs Act." }
-/-- /us/cfr/t26/s301.9100-12T/c/1/iv: IRC section 859(c) was redesignated as section 860(e) in 1978. -/
-noncomputable def f_1698f11df62c : Fault := { id := "1698f11df62c", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s301.9100-12T», "c/1/iv", some 7⟩, words := "section 859(c) of the Code", evidence := .missing UsLaw.Usc.T26.«s859» "c", note := "IRC section 859(c) was redesignated as section 860(e) in 1978." }
-/-- /us/cfr/t26/s1.671-5/b/7/iii: Typo for section 860D(a); parentheses around D create nonexistent section 860(D)(a). -/
-noncomputable def f_65fa78c287b4 : Fault := { id := "65fa78c287b4", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.671-5», "b/7/iii", some 11⟩, words := "section 860(D)(a)", evidence := .missing UsLaw.Usc.T26.«s860» "D/a", note := "Typo for section 860D(a); parentheses around D create nonexistent section 860(D)(a)." }
-/-- /us/cfr/t26/s1.861-2/b/3/ii: 26 USC 861(a)(1)(D) was repealed; 861(a)(1) now has only (A) and (B). -/
-noncomputable def f_8040c34ca19f : Fault := { id := "8040c34ca19f", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.861-2», "b/3/ii", some 17⟩, words := "section 861(a)(1)(D)", evidence := .missing UsLaw.Usc.T26.«s861» "a/1/D", note := "26 USC 861(a)(1)(D) was repealed; 861(a)(1) now has only (A) and (B)." }
-/-- /us/cfr/t26/s1.861-2/b/6: 26 U.S.C. 861(a)(1)(G) was repealed; regulation still cites it as live law. -/
-noncomputable def f_6d994a8946f5 : Fault := { id := "6d994a8946f5", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.861-2», "b/6", some 22⟩, words := "section 861(a)(1)(G)", evidence := .missing UsLaw.Usc.T26.«s861» "a/1/G", note := "26 U.S.C. 861(a)(1)(G) was repealed; regulation still cites it as live law." }
-/-- /us/cfr/t26/s1.861-2/ii/2: 26 U.S.C. 861(a)(1)(G) was repealed; regulation still cites it as live law. -/
-noncomputable def f_507b3bc10332 : Fault := { id := "507b3bc10332", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.861-2», "ii/2", some 25⟩, words := "section 861(a)(1)(G)", evidence := .missing UsLaw.Usc.T26.«s861» "a/1/G", note := "26 U.S.C. 861(a)(1)(G) was repealed; regulation still cites it as live law." }
-/-- /us/cfr/t26/s20.2105-1/m/1: 26 U.S.C. 861(a)(1)(G) was repealed; regulation still cites it as live law. -/
-noncomputable def f_9c64f5469210 : Fault := { id := "9c64f5469210", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s20.2105-1», "m/1", some 20⟩, words := "section 861(a)(1)(G)", evidence := .missing UsLaw.Usc.T26.«s861» "a/1/G", note := "26 U.S.C. 861(a)(1)(G) was repealed; regulation still cites it as live law." }
-/-- /us/cfr/t26/s1.884-2T/ii/B/c/4: IRC 861(c)(1) (80/20 company rule) was repealed in 2010. -/
-noncomputable def f_0e15c1eed795 : Fault := { id := "0e15c1eed795", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.884-2T», "ii/B/c/4", some 15⟩, words := "section 861(c)(1)", evidence := .missing UsLaw.Usc.T26.«s861» "c/1", note := "IRC 861(c)(1) (80/20 company rule) was repealed in 2010." }
-/-- /us/cfr/t26/s1.884-4/a: IRC 861(c)(1) (80/20 company rule) was repealed in 2010. -/
-noncomputable def f_2d9d7634d316 : Fault := { id := "2d9d7634d316", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.884-4», "a", some 0⟩, words := "section 861(c)(1)", evidence := .missing UsLaw.Usc.T26.«s861» "c/1", note := "IRC 861(c)(1) (80/20 company rule) was repealed in 2010." }
-/-- /us/cfr/t26/s1.884-4/ii: IRC 861(c)(1) (80/20 company rule) was repealed in 2010. -/
-noncomputable def f_d70f2516e37a : Fault := { id := "d70f2516e37a", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.884-4», "ii", some 4⟩, words := "section 861(c)(1)", evidence := .missing UsLaw.Usc.T26.«s861» "c/1", note := "IRC 861(c)(1) (80/20 company rule) was repealed in 2010." }
-/-- /us/cfr/t26/s1.988-4/ii/iii: IRC 861(c)(1) (80/20 company rule) was repealed in 2010. -/
-noncomputable def f_51a11341df02 : Fault := { id := "51a11341df02", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.988-4», "ii/iii", some 5⟩, words := "section 861(c)(1)", evidence := .missing UsLaw.Usc.T26.«s861» "c/1", note := "IRC 861(c)(1) (80/20 company rule) was repealed in 2010." }
-/-- /us/cfr/t26/s20.2105-1/i: 26 U.S.C. 861(c)(3) was rewritten in 1986; insurance interest rules moved to 26 U.S.C. 871(i)(3). -/
-noncomputable def f_1f29ee74a1dc : Fault := { id := "1f29ee74a1dc", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s20.2105-1», "i", some 13⟩, words := "section 861(c)(3)", evidence := .missing UsLaw.Usc.T26.«s861» "c/3", note := "26 U.S.C. 861(c)(3) was rewritten in 1986; insurance interest rules moved to 26 U.S.C. 871(i)(3)." }
-/-- /us/cfr/t26/s1.861-15/ii/vii: 26 USC 861(e)(1) no longer exists after section 861(e) was rewritten. -/
-noncomputable def f_cf12dda5a099 : Fault := { id := "cf12dda5a099", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.861-15», "ii/vii", some 15⟩, words := "section 861(e)(1)", evidence := .missing UsLaw.Usc.T26.«s861» "e/1", note := "26 USC 861(e)(1) no longer exists after section 861(e) was rewritten." }
-/-- /us/cfr/t26/s1.904-4/ii: 26 U.S.C. 864(d)(5)(A) no longer has clause (i). -/
-noncomputable def f_fb365be19a88 : Fault := { id := "fb365be19a88", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.904-4», "ii", some 6⟩, words := "section 864(d)(5)(A)(i)", evidence := .missing UsLaw.Usc.T26.«s864» "d/5/A/i", note := "26 U.S.C. 864(d)(5)(A) no longer has clause (i)." }
-/-- /us/cfr/t26/s4.954-2/ii/v: 26 USC 864(d)(5)(A) no longer has clause (iii). -/
-noncomputable def f_0539a866e5c5 : Fault := { id := "0539a866e5c5", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s4.954-2», "ii/v", some 16⟩, words := "section 864(d)(5)(A)(iii)", evidence := .missing UsLaw.Usc.T26.«s864» "d/5/A/iii", note := "26 USC 864(d)(5)(A) no longer has clause (iii)." }
-/-- /us/cfr/t26/s1.873-1/ii: 26 USC 871(b)(3) no longer exists; section 871(b) has only paragraphs (1) and (2). -/
-noncomputable def f_f74006988a8f : Fault := { id := "f74006988a8f", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.873-1», "ii", some 2⟩, words := "section 871(b)(3)", evidence := .missing UsLaw.Usc.T26.«s871» "b/3", note := "26 USC 871(b)(3) no longer exists; section 871(b) has only paragraphs (1) and (2)." }
-/-- /us/cfr/t26/s1.861-5: 26 U.S.C. 871(e)(2) was repealed; live regulations still cite it. -/
-noncomputable def f_279ff6888952 : Fault := { id := "279ff6888952", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.861-5», "", none⟩, words := "section 871(e)(2)", evidence := .missing UsLaw.Usc.T26.«s871» "e/2", note := "26 U.S.C. 871(e)(2) was repealed; live regulations still cite it." }
-/-- /us/cfr/t26/s1.862-1/a/2: 26 U.S.C. 871(e)(2) was repealed; live regulations still cite it. -/
-noncomputable def f_408a761928a2 : Fault := { id := "408a761928a2", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.862-1», "a/2", some 8⟩, words := "section 871(e)(2)", evidence := .missing UsLaw.Usc.T26.«s871» "e/2", note := "26 U.S.C. 871(e)(2) was repealed; live regulations still cite it." }
-/-- /us/cfr/t26/s1.881-3/ii: 26 U.S.C. 881 has no subsection (i); bank deposit exemption is in 871(i) and 881(d). -/
-noncomputable def f_501720028a7b : Fault := { id := "501720028a7b", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.881-3», "ii", some 12⟩, words := "section 881(i) of the Code", evidence := .missing UsLaw.Usc.T26.«s881» "i", note := "26 U.S.C. 881 has no subsection (i); bank deposit exemption is in 871(i) and 881(d)." }
-/-- /us/cfr/t26/s1.881-3/ii/D/21/ii: 26 U.S.C. 881 has no subsection (i); bank deposit exemption is in 871(i) and 881(d). -/
-noncomputable def f_df50d0a72f8c : Fault := { id := "df50d0a72f8c", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.881-3», "ii/D/21/ii", some 87⟩, words := "section 881(i)", evidence := .missing UsLaw.Usc.T26.«s881» "i", note := "26 U.S.C. 881 has no subsection (i); bank deposit exemption is in 871(i) and 881(d)." }
-/-- /us/cfr/t26/s1.132-8/ii: Unqualified reference to 26 U.S.C. 89(h), repealed in 1989. -/
-noncomputable def f_f43ebddea7c5 : Fault := { id := "f43ebddea7c5", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.132-8», "ii", some 3⟩, words := "section 89(h)", evidence := .missing UsLaw.Usc.T26.«s89» "h", note := "Unqualified reference to 26 U.S.C. 89(h), repealed in 1989." }
-/-- /us/cfr/t26/s1.897-3/ii/D/iii: 26 U.S.C. 897(d)(1) no longer has subparagraph (A) after 1986 amendment. -/
-noncomputable def f_8c904a5ceae2 : Fault := { id := "8c904a5ceae2", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.897-3», "ii/D/iii", some 23⟩, words := "section 897(d)(1)(A)", evidence := .missing UsLaw.Usc.T26.«s897» "d/1/A", note := "26 U.S.C. 897(d)(1) no longer has subparagraph (A) after 1986 amendment." }
-/-- /us/cfr/t26/s1.897-3/ii/D/iii: 26 U.S.C. 897(d)(1)(B) was restructured; exceptions are now in 897(d)(2). -/
-noncomputable def f_29baeb3b4b57 : Fault := { id := "29baeb3b4b57", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.897-3», "ii/D/iii", some 23⟩, words := "section 897(d)(1)(B)", evidence := .missing UsLaw.Usc.T26.«s897» "d/1/B", note := "26 U.S.C. 897(d)(1)(B) was restructured; exceptions are now in 897(d)(2)." }
-/-- /us/cfr/t26/s1.1248-1/d/4: 26 U.S.C. 902 was repealed; CFR still cites section 902(a) as live law. -/
-noncomputable def f_cbd91554728b : Fault := { id := "cbd91554728b", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.1248-1», "d/4", some 16⟩, words := "section 902(a)", evidence := .missing UsLaw.Usc.T26.«s902» "a", note := "26 U.S.C. 902 was repealed; CFR still cites section 902(a) as live law." }
-/-- /us/cfr/t26/s1.367(b)-4/ii/iv/C: 26 U.S.C. 902 was repealed; CFR still cites section 902(a) as live law. -/
-noncomputable def f_b9a0371d1985 : Fault := { id := "b9a0371d1985", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.367(b)-4», "ii/iv/C", some 17⟩, words := "section 902(a)", evidence := .missing UsLaw.Usc.T26.«s902» "a", note := "26 U.S.C. 902 was repealed; CFR still cites section 902(a) as live law." }
-/-- /us/cfr/t26/s1.535-2/a/ii: 26 U.S.C. 902 was repealed; CFR still cites section 902(a) as live law. -/
-noncomputable def f_ed6a01cc35b7 : Fault := { id := "ed6a01cc35b7", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.535-2», "a/ii", some 2⟩, words := "section 902(a)", evidence := .missing UsLaw.Usc.T26.«s902» "a", note := "26 U.S.C. 902 was repealed; CFR still cites section 902(a) as live law." }
-/-- /us/cfr/t26/s1.545-2/ii/ii: 26 U.S.C. 902 was repealed; CFR still cites section 902(a) as live law. -/
-noncomputable def f_549f41fba614 : Fault := { id := "549f41fba614", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.545-2», "ii/ii", some 3⟩, words := "section 902(a)", evidence := .missing UsLaw.Usc.T26.«s902» "a", note := "26 U.S.C. 902 was repealed; CFR still cites section 902(a) as live law." }
-/-- /us/cfr/t26/s1.6038-2/ii/18/vi: 26 U.S.C. 902 was repealed; CFR still cites section 902(a) as live law. -/
-noncomputable def f_51705822e1e9 : Fault := { id := "51705822e1e9", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.6038-2», "ii/18/vi", some 63⟩, words := "section 902(a)", evidence := .missing UsLaw.Usc.T26.«s902» "a", note := "26 U.S.C. 902 was repealed; CFR still cites section 902(a) as live law." }
-/-- /us/cfr/t26/s1.902-1/ii: 26 U.S.C. 902 was repealed; CFR still cites section 902(a) as live law. -/
-noncomputable def f_b50a1a77b2f5 : Fault := { id := "b50a1a77b2f5", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.902-1», "ii", some 10⟩, words := "section 902(a)", evidence := .missing UsLaw.Usc.T26.«s902» "a", note := "26 U.S.C. 902 was repealed; CFR still cites section 902(a) as live law." }
-/-- /us/cfr/t26/s1.902-1/ii/B: 26 U.S.C. 902 was repealed; CFR still cites section 902(a) as live law. -/
-noncomputable def f_69c95df5cb01 : Fault := { id := "69c95df5cb01", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.902-1», "ii/B", some 12⟩, words := "section 902(a)", evidence := .missing UsLaw.Usc.T26.«s902» "a", note := "26 U.S.C. 902 was repealed; CFR still cites section 902(a) as live law." }
-/-- /us/cfr/t26/s1.902-1/ii/B/iv: 26 U.S.C. 902 was repealed; CFR still cites section 902(a) as live law. -/
-noncomputable def f_f5213b71f28d : Fault := { id := "f5213b71f28d", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.902-1», "ii/B/iv", some 16⟩, words := "section 902(a)", evidence := .missing UsLaw.Usc.T26.«s902» "a", note := "26 U.S.C. 902 was repealed; CFR still cites section 902(a) as live law." }
-/-- /us/cfr/t26/s1.902-3/ii: 26 U.S.C. 902 was repealed; CFR still cites section 902(a) as live law. -/
-noncomputable def f_f282c0a23816 : Fault := { id := "f282c0a23816", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.902-3», "ii", some 11⟩, words := "section 902(a)", evidence := .missing UsLaw.Usc.T26.«s902» "a", note := "26 U.S.C. 902 was repealed; CFR still cites section 902(a) as live law." }
-/-- /us/cfr/t26/s1.902-3/ii/d/4: 26 U.S.C. 902 was repealed; CFR still cites section 902(a) as live law. -/
-noncomputable def f_fe194690da69 : Fault := { id := "fe194690da69", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.902-3», "ii/d/4", some 18⟩, words := "section 902(a)", evidence := .missing UsLaw.Usc.T26.«s902» "a", note := "26 U.S.C. 902 was repealed; CFR still cites section 902(a) as live law." }
-/-- /us/cfr/t26/s1.904(f)-12/ii: 26 U.S.C. 902 was repealed; CFR still cites section 902(a) as live law. -/
-noncomputable def f_7a7b92b0e281 : Fault := { id := "7a7b92b0e281", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.904(f)-12», "ii", some 6⟩, words := "section 902(a)", evidence := .missing UsLaw.Usc.T26.«s902» "a", note := "26 U.S.C. 902 was repealed; CFR still cites section 902(a) as live law." }
-/-- /us/cfr/t26/s1.904-7/ii: 26 U.S.C. 902 was repealed; CFR still cites section 902(a) as live law. -/
-noncomputable def f_d58d2127f32a : Fault := { id := "d58d2127f32a", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.904-7», "ii", some 11⟩, words := "section 902(a)", evidence := .missing UsLaw.Usc.T26.«s902» "a", note := "26 U.S.C. 902 was repealed; CFR still cites section 902(a) as live law." }
-/-- /us/cfr/t26/s1.907(c)-2/c/ii: 26 U.S.C. 902 was repealed; CFR still cites section 902(a) as live law. -/
-noncomputable def f_7c1ef6fba242 : Fault := { id := "7c1ef6fba242", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.907(c)-2», "c/ii", some 4⟩, words := "section 902(a)", evidence := .missing UsLaw.Usc.T26.«s902» "a", note := "26 U.S.C. 902 was repealed; CFR still cites section 902(a) as live law." }
-/-- /us/cfr/t26/s1.907(c)-2/ii: 26 U.S.C. 902 was repealed; CFR still cites section 902(a) as live law. -/
-noncomputable def f_a9266a643219 : Fault := { id := "a9266a643219", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.907(c)-2», "ii", some 6⟩, words := "section 902(a)", evidence := .missing UsLaw.Usc.T26.«s902» "a", note := "26 U.S.C. 902 was repealed; CFR still cites section 902(a) as live law." }
-/-- /us/cfr/t26/s1.907(c)-3/e: 26 U.S.C. 902 was repealed; CFR still cites section 902(a) as live law. -/
-noncomputable def f_d9f6e55b45dc : Fault := { id := "d9f6e55b45dc", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.907(c)-3», "e", some 17⟩, words := "section 902(a)", evidence := .missing UsLaw.Usc.T26.«s902» "a", note := "26 U.S.C. 902 was repealed; CFR still cites section 902(a) as live law." }
-/-- /us/cfr/t26/s1.909-1/a/1: 26 U.S.C. 902 was repealed; CFR still cites section 902(a) as live law. -/
-noncomputable def f_e07aee0d918a : Fault := { id := "e07aee0d918a", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.909-1», "a/1", some 1⟩, words := "section 902(a)", evidence := .missing UsLaw.Usc.T26.«s902» "a", note := "26 U.S.C. 902 was repealed; CFR still cites section 902(a) as live law." }
-/-- /us/cfr/t26/s1.909-1/a/2: 26 U.S.C. 902 was repealed; CFR still cites section 902(a) as live law. -/
-noncomputable def f_d73996939f40 : Fault := { id := "d73996939f40", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.909-1», "a/2", some 2⟩, words := "section 902(a)", evidence := .missing UsLaw.Usc.T26.«s902» "a", note := "26 U.S.C. 902 was repealed; CFR still cites section 902(a) as live law." }
-/-- /us/cfr/t26/s1.909-6/a/ii: 26 U.S.C. 902 was repealed; CFR still cites section 902(a) as live law. -/
-noncomputable def f_2cfff56a26e2 : Fault := { id := "2cfff56a26e2", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.909-6», "a/ii", some 2⟩, words := "section 902(a)", evidence := .missing UsLaw.Usc.T26.«s902» "a", note := "26 U.S.C. 902 was repealed; CFR still cites section 902(a) as live law." }
-/-- /us/cfr/t26/s1.954-6/ii/d/C: 26 U.S.C. 902 was repealed; CFR still cites section 902(a) as live law. -/
-noncomputable def f_2dbc1317dc0a : Fault := { id := "2dbc1317dc0a", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.954-6», "ii/d/C", some 16⟩, words := "section 902(a)", evidence := .missing UsLaw.Usc.T26.«s902» "a", note := "26 U.S.C. 902 was repealed; CFR still cites section 902(a) as live law." }
-/-- /us/cfr/t26/s1.964-1/ii/vi/D: 26 U.S.C. 902 was repealed; CFR still cites section 902(a) as live law. -/
-noncomputable def f_d6a0adaa36d9 : Fault := { id := "d6a0adaa36d9", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.964-1», "ii/vi/D", some 24⟩, words := "section 902(a)", evidence := .missing UsLaw.Usc.T26.«s902» "a", note := "26 U.S.C. 902 was repealed; CFR still cites section 902(a) as live law." }
-/-- /us/cfr/t26/s1.985-2/ii/B: 26 U.S.C. 902 was repealed; CFR still cites section 902(a) as live law. -/
-noncomputable def f_24b9008c2797 : Fault := { id := "24b9008c2797", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.985-2», "ii/B", some 5⟩, words := "section 902(a)", evidence := .missing UsLaw.Usc.T26.«s902» "a", note := "26 U.S.C. 902 was repealed; CFR still cites section 902(a) as live law." }
-/-- /us/cfr/t26/s1.1248-1/d/2: Regulations cite repealed 26 U.S.C. 902(a)(1) as live law. -/
-noncomputable def f_0d2bc59ef075 : Fault := { id := "0d2bc59ef075", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.1248-1», "d/2", some 12⟩, words := "section 902(a)(1)", evidence := .missing UsLaw.Usc.T26.«s902» "a/1", note := "Regulations cite repealed 26 U.S.C. 902(a)(1) as live law." }
-/-- /us/cfr/t26/s1.861-3/ii: Regulations cite repealed 26 U.S.C. 902(a)(1) as live law. -/
-noncomputable def f_2884a3985c47 : Fault := { id := "2884a3985c47", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.861-3», "ii", some 2⟩, words := "section 902(a)(1)", evidence := .missing UsLaw.Usc.T26.«s902» "a/1", note := "Regulations cite repealed 26 U.S.C. 902(a)(1) as live law." }
-/-- /us/cfr/t26/s1.901-3/ii/d: Regulations cite repealed 26 U.S.C. 902(a)(1) as live law. -/
-noncomputable def f_413fcde14252 : Fault := { id := "413fcde14252", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.901-3», "ii/d", some 8⟩, words := "section 902(a)(1)", evidence := .missing UsLaw.Usc.T26.«s902» "a/1", note := "Regulations cite repealed 26 U.S.C. 902(a)(1) as live law." }
-/-- /us/cfr/t26/s1.901-3/ii/iii: Regulations cite repealed 26 U.S.C. 902(a)(1) as live law. -/
-noncomputable def f_3be8f847c6c4 : Fault := { id := "3be8f847c6c4", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.901-3», "ii/iii", some 6⟩, words := "section 902(a)(1)", evidence := .missing UsLaw.Usc.T26.«s902» "a/1", note := "Regulations cite repealed 26 U.S.C. 902(a)(1) as live law." }
-/-- /us/cfr/t26/s1.902-3/ii/d/4: Regulations cite repealed 26 U.S.C. 902(a)(1) as live law. -/
-noncomputable def f_a92035ec4668 : Fault := { id := "a92035ec4668", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.902-3», "ii/d/4", some 18⟩, words := "section 902(a)(1)", evidence := .missing UsLaw.Usc.T26.«s902» "a/1", note := "Regulations cite repealed 26 U.S.C. 902(a)(1) as live law." }
-/-- /us/cfr/t26/s1.902-4/d: Live CFR example referencing repealed 26 U.S.C. 902(a)(2). -/
-noncomputable def f_1010f08438df : Fault := { id := "1010f08438df", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.902-4», "d", some 6⟩, words := "section 902(a)(2)", evidence := .missing UsLaw.Usc.T26.«s902» "a/2", note := "Live CFR example referencing repealed 26 U.S.C. 902(a)(2)." }
-/-- /us/cfr/t26/s1.909-6/ii/ii: 26 U.S.C. 902 was repealed; CFR regulations still cite section 902(b) as live. -/
-noncomputable def f_d2d3884b0e7e : Fault := { id := "d2d3884b0e7e", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.909-6», "ii/ii", some 14⟩, words := "section 902(b)", evidence := .missing UsLaw.Usc.T26.«s902» "b", note := "26 U.S.C. 902 was repealed; CFR regulations still cite section 902(b) as live." }
-/-- /us/cfr/t26/s1.954-6/ii/d/B: 26 U.S.C. 902 was repealed; CFR regulations still cite section 902(b) as live. -/
-noncomputable def f_0f22cf6c4cfd : Fault := { id := "0f22cf6c4cfd", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.954-6», "ii/d/B", some 15⟩, words := "section 902(b)", evidence := .missing UsLaw.Usc.T26.«s902» "b", note := "26 U.S.C. 902 was repealed; CFR regulations still cite section 902(b) as live." }
-/-- /us/cfr/t26/s1.954-6/ii/d/C: 26 U.S.C. 902 was repealed; CFR regulations still cite section 902(b) as live. -/
-noncomputable def f_af8063927cad : Fault := { id := "af8063927cad", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.954-6», "ii/d/C", some 16⟩, words := "section 902(b)", evidence := .missing UsLaw.Usc.T26.«s902» "b", note := "26 U.S.C. 902 was repealed; CFR regulations still cite section 902(b) as live." }
-/-- /us/cfr/t26/s1.902-1/ii/B/iv: Live regulation cites 26 U.S.C. 902(b)(1), under section 902 repealed in 2017. -/
-noncomputable def f_5e4353290acd : Fault := { id := "5e4353290acd", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.902-1», "ii/B/iv", some 16⟩, words := "section 902(b)(1)", evidence := .missing UsLaw.Usc.T26.«s902» "b/1", note := "Live regulation cites 26 U.S.C. 902(b)(1), under section 902 repealed in 2017." }
-/-- /us/cfr/t26/s1.902-3/ii/d: Live regulation cites 26 U.S.C. 902(b)(1), under section 902 repealed in 2017. -/
-noncomputable def f_75ed0543697c : Fault := { id := "75ed0543697c", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.902-3», "ii/d", some 14⟩, words := "section 902(b)(1)", evidence := .missing UsLaw.Usc.T26.«s902» "b/1", note := "Live regulation cites 26 U.S.C. 902(b)(1), under section 902 repealed in 2017." }
-/-- /us/cfr/t26/s1.902-3/ii/d/4: Live regulation cites 26 U.S.C. 902(b)(1), under section 902 repealed in 2017. -/
-noncomputable def f_a55b6b3111cb : Fault := { id := "a55b6b3111cb", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.902-3», "ii/d/4", some 18⟩, words := "section 902(b)(1)", evidence := .missing UsLaw.Usc.T26.«s902» "b/1", note := "Live regulation cites 26 U.S.C. 902(b)(1), under section 902 repealed in 2017." }
-/-- /us/cfr/t26/s1.907(c)-3/e: Live regulation cites 26 U.S.C. 902(b)(1), under section 902 repealed in 2017. -/
-noncomputable def f_a75997030333 : Fault := { id := "a75997030333", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.907(c)-3», "e", some 17⟩, words := "section 902(b)(1)", evidence := .missing UsLaw.Usc.T26.«s902» "b/1", note := "Live regulation cites 26 U.S.C. 902(b)(1), under section 902 repealed in 2017." }
-/-- /us/cfr/t26/s1.902-1/ii/B: Live CFR references to 26 U.S.C. 902(b)(2), which was repealed in 2017. -/
-noncomputable def f_8bdd2dd4eb5e : Fault := { id := "8bdd2dd4eb5e", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.902-1», "ii/B", some 12⟩, words := "section 902(b)(2)", evidence := .missing UsLaw.Usc.T26.«s902» "b/2", note := "Live CFR references to 26 U.S.C. 902(b)(2), which was repealed in 2017." }
-/-- /us/cfr/t26/s1.902-1/ii/B/iv: Live CFR references to 26 U.S.C. 902(b)(2), which was repealed in 2017. -/
-noncomputable def f_3b63f917d829 : Fault := { id := "3b63f917d829", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.902-1», "ii/B/iv", some 16⟩, words := "section 902(b)(2)", evidence := .missing UsLaw.Usc.T26.«s902» "b/2", note := "Live CFR references to 26 U.S.C. 902(b)(2), which was repealed in 2017." }
-/-- /us/cfr/t26/s1.904-7/ii: Live CFR references to 26 U.S.C. 902(b)(2), which was repealed in 2017. -/
-noncomputable def f_d50a5261d363 : Fault := { id := "d50a5261d363", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.904-7», "ii", some 11⟩, words := "section 902(b)(2)", evidence := .missing UsLaw.Usc.T26.«s902» "b/2", note := "Live CFR references to 26 U.S.C. 902(b)(2), which was repealed in 2017." }
-/-- /us/cfr/t26/s1.964-1/ii/vi/D: Live CFR references to 26 U.S.C. 902(b)(2), which was repealed in 2017. -/
-noncomputable def f_4a1c18a5b256 : Fault := { id := "4a1c18a5b256", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.964-1», "ii/vi/D", some 24⟩, words := "section 902(b)(2)", evidence := .missing UsLaw.Usc.T26.«s902» "b/2", note := "Live CFR references to 26 U.S.C. 902(b)(2), which was repealed in 2017." }
-/-- /us/cfr/t26/s1.965-6/b: Live CFR references to 26 U.S.C. 902(b)(2), which was repealed in 2017. -/
-noncomputable def f_465eceaaf959 : Fault := { id := "465eceaaf959", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.965-6», "b", some 1⟩, words := "section 902(b)(2)", evidence := .missing UsLaw.Usc.T26.«s902» "b/2", note := "Live CFR references to 26 U.S.C. 902(b)(2), which was repealed in 2017." }
-/-- /us/cfr/t26/s1.1291-9/a: 26 U.S.C. 902 was repealed in 2017; 26 CFR 1.907(c)-2 still cites section 902(c)(1) as live. -/
-noncomputable def f_efdab9c237d7 : Fault := { id := "efdab9c237d7", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.1291-9», "a", some 0⟩, words := "section 902(c)(1)", evidence := .missing UsLaw.Usc.T26.«s902» "c/1", note := "26 U.S.C. 902 was repealed in 2017; 26 CFR 1.907(c)-2 still cites section 902(c)(1) as live." }
-/-- /us/cfr/t26/s1.1297-3/c: 26 U.S.C. 902 was repealed in 2017; 26 CFR 1.907(c)-2 still cites section 902(c)(1) as live. -/
-noncomputable def f_c1727eb42853 : Fault := { id := "c1727eb42853", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.1297-3», "c", some 2⟩, words := "section 902(c)(1)", evidence := .missing UsLaw.Usc.T26.«s902» "c/1", note := "26 U.S.C. 902 was repealed in 2017; 26 CFR 1.907(c)-2 still cites section 902(c)(1) as live." }
-/-- /us/cfr/t26/s1.1298-3/c: 26 U.S.C. 902 was repealed in 2017; 26 CFR 1.907(c)-2 still cites section 902(c)(1) as live. -/
-noncomputable def f_008a88cb31ac : Fault := { id := "008a88cb31ac", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.1298-3», "c", some 2⟩, words := "section 902(c)(1)", evidence := .missing UsLaw.Usc.T26.«s902» "c/1", note := "26 U.S.C. 902 was repealed in 2017; 26 CFR 1.907(c)-2 still cites section 902(c)(1) as live." }
-/-- /us/cfr/t26/s1.6038-2/ii/10/v: 26 U.S.C. 902 was repealed in 2017; 26 CFR 1.907(c)-2 still cites section 902(c)(1) as live. -/
-noncomputable def f_4f32cd6228a5 : Fault := { id := "4f32cd6228a5", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.6038-2», "ii/10/v", some 27⟩, words := "section 902(c)(1)", evidence := .missing UsLaw.Usc.T26.«s902» "c/1", note := "26 U.S.C. 902 was repealed in 2017; 26 CFR 1.907(c)-2 still cites section 902(c)(1) as live." }
-/-- /us/cfr/t26/s1.6038-2/ii/18/vi: 26 U.S.C. 902 was repealed in 2017; 26 CFR 1.907(c)-2 still cites section 902(c)(1) as live. -/
-noncomputable def f_2ce7d5fef4ea : Fault := { id := "2ce7d5fef4ea", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.6038-2», "ii/18/vi", some 63⟩, words := "section 902(c)(1)", evidence := .missing UsLaw.Usc.T26.«s902» "c/1", note := "26 U.S.C. 902 was repealed in 2017; 26 CFR 1.907(c)-2 still cites section 902(c)(1) as live." }
-/-- /us/cfr/t26/s1.907(c)-2/d: 26 U.S.C. 902 was repealed in 2017; 26 CFR 1.907(c)-2 still cites section 902(c)(1) as live. -/
-noncomputable def f_2906e5360618 : Fault := { id := "2906e5360618", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.907(c)-2», "d", some 5⟩, words := "section 902(c)(1)", evidence := .missing UsLaw.Usc.T26.«s902» "c/1", note := "26 U.S.C. 902 was repealed in 2017; 26 CFR 1.907(c)-2 still cites section 902(c)(1) as live." }
-/-- /us/cfr/t26/s1.965-4/ii: 26 U.S.C. 902 was repealed in 2017; 26 CFR 1.907(c)-2 still cites section 902(c)(1) as live. -/
-noncomputable def f_3dd0edbabcad : Fault := { id := "3dd0edbabcad", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.965-4», "ii", some 5⟩, words := "section 902(c)(1)", evidence := .missing UsLaw.Usc.T26.«s902» "c/1", note := "26 U.S.C. 902 was repealed in 2017; 26 CFR 1.907(c)-2 still cites section 902(c)(1) as live." }
-/-- /us/cfr/t26/s1.965-6/b: 26 U.S.C. 902 was repealed in 2017; 26 CFR 1.907(c)-2 still cites section 902(c)(1) as live. -/
-noncomputable def f_90919621dd06 : Fault := { id := "90919621dd06", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.965-6», "b", some 1⟩, words := "section 902(c)(1)", evidence := .missing UsLaw.Usc.T26.«s902» "c/1", note := "26 U.S.C. 902 was repealed in 2017; 26 CFR 1.907(c)-2 still cites section 902(c)(1) as live." }
-/-- /us/cfr/t26/s1.861-3/ii: Live regulation cites repealed IRC section 902(c)(1)(A). -/
-noncomputable def f_765c2bc9392f : Fault := { id := "765c2bc9392f", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.861-3», "ii", some 2⟩, words := "section 902(c)(1)(A)", evidence := .missing UsLaw.Usc.T26.«s902» "c/1/A", note := "Live regulation cites repealed IRC section 902(c)(1)(A)." }
-/-- /us/cfr/t26/s1.902-4/d: Obsolete regulation cites repealed 26 U.S.C. 902(c)(1)(B) as live law. -/
-noncomputable def f_3795a83208df : Fault := { id := "3795a83208df", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.902-4», "d", some 6⟩, words := "section 902(c)(1)(B)", evidence := .missing UsLaw.Usc.T26.«s902» "c/1/B", note := "Obsolete regulation cites repealed 26 U.S.C. 902(c)(1)(B) as live law." }
-/-- /us/cfr/t26/s1.6038-1/d: 26 USC 902 was repealed in 2017; 1.6038-1 reads as a live reference (though 1.960-3 is historical). -/
-noncomputable def f_f868a2f63fa5 : Fault := { id := "f868a2f63fa5", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.6038-1», "d", some 3⟩, words := "section 902(c)(2)", evidence := .missing UsLaw.Usc.T26.«s902» "c/2", note := "26 USC 902 was repealed in 2017; 1.6038-1 reads as a live reference (though 1.960-3 is historical)." }
-/-- /us/cfr/t26/s1.960-3/i: 26 USC 902 was repealed in 2017; 1.6038-1 reads as a live reference (though 1.960-3 is historical). -/
-noncomputable def f_ff716e8f4571 : Fault := { id := "ff716e8f4571", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.960-3», "i", some 31⟩, words := "section 902(c)(2)", evidence := .missing UsLaw.Usc.T26.«s902» "c/2", note := "26 USC 902 was repealed in 2017; 1.6038-1 reads as a live reference (though 1.960-3 is historical)." }
-/-- /us/cfr/t26/s1.1297-3/c: IRC section 902 was repealed; regulations still cite section 902(c)(3) as live law. -/
-noncomputable def f_f2860152d695 : Fault := { id := "f2860152d695", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.1297-3», "c", some 2⟩, words := "section 902(c)(3)", evidence := .missing UsLaw.Usc.T26.«s902» "c/3", note := "IRC section 902 was repealed; regulations still cite section 902(c)(3) as live law." }
-/-- /us/cfr/t26/s1.1298-3/c: IRC section 902 was repealed; regulations still cite section 902(c)(3) as live law. -/
-noncomputable def f_6b0b73512a6f : Fault := { id := "6b0b73512a6f", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.1298-3», "c", some 2⟩, words := "section 902(c)(3)", evidence := .missing UsLaw.Usc.T26.«s902» "c/3", note := "IRC section 902 was repealed; regulations still cite section 902(c)(3) as live law." }
-/-- /us/cfr/t26/s1.367(b)-7/ii/v: IRC section 902 was repealed; regulations still cite section 902(c)(3) as live law. -/
-noncomputable def f_6064ccd05265 : Fault := { id := "6064ccd05265", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.367(b)-7», "ii/v", some 12⟩, words := "section 902(c)(3)", evidence := .missing UsLaw.Usc.T26.«s902» "c/3", note := "IRC section 902 was repealed; regulations still cite section 902(c)(3) as live law." }
-/-- /us/cfr/t26/s1.985-7/ii/B: Live regulation cites repealed 26 U.S.C. 902(c)(3)(A). -/
-noncomputable def f_515403281383 : Fault := { id := "515403281383", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.985-7», "ii/B", some 4⟩, words := "section 902(c)(3)(A)", evidence := .missing UsLaw.Usc.T26.«s902» "c/3/A", note := "Live regulation cites repealed 26 U.S.C. 902(c)(3)(A)." }
-/-- /us/cfr/t26/s1.367(b)-2/ii/2/l: Live-reading regulations cite repealed 26 U.S.C. 902(c)(3)(B). -/
-noncomputable def f_5f23f34aa3fe : Fault := { id := "5f23f34aa3fe", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.367(b)-2», "ii/2/l", some 12⟩, words := "section 902(c)(3)(B)", evidence := .missing UsLaw.Usc.T26.«s902» "c/3/B", note := "Live-reading regulations cite repealed 26 U.S.C. 902(c)(3)(B)." }
-/-- /us/cfr/t26/s1.367(b)-7/ii/v: Live-reading regulations cite repealed 26 U.S.C. 902(c)(3)(B). -/
-noncomputable def f_b8d369f005f4 : Fault := { id := "b8d369f005f4", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.367(b)-7», "ii/v", some 12⟩, words := "section 902(c)(3)(B)", evidence := .missing UsLaw.Usc.T26.«s902» "c/3/B", note := "Live-reading regulations cite repealed 26 U.S.C. 902(c)(3)(B)." }
-/-- /us/cfr/t26/s1.902-1/ii: Live-reading regulations cite repealed 26 U.S.C. 902(c)(3)(B). -/
-noncomputable def f_9003faabc959 : Fault := { id := "9003faabc959", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.902-1», "ii", some 10⟩, words := "section 902(c)(3)(B)", evidence := .missing UsLaw.Usc.T26.«s902» "c/3/B", note := "Live-reading regulations cite repealed 26 U.S.C. 902(c)(3)(B)." }
-/-- /us/cfr/t26/s1.902-1/ii/A: Live-reading regulations cite repealed 26 U.S.C. 902(c)(3)(B). -/
-noncomputable def f_d6494ca3c5b5 : Fault := { id := "d6494ca3c5b5", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.902-1», "ii/A", some 11⟩, words := "section 902(c)(3)(B)", evidence := .missing UsLaw.Usc.T26.«s902» "c/3/B", note := "Live-reading regulations cite repealed 26 U.S.C. 902(c)(3)(B)." }
-/-- /us/cfr/t26/s1.902-1/ii/B: Live-reading regulations cite repealed 26 U.S.C. 902(c)(3)(B). -/
-noncomputable def f_3d5715463f85 : Fault := { id := "3d5715463f85", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.902-1», "ii/B", some 12⟩, words := "section 902(c)(3)(B)", evidence := .missing UsLaw.Usc.T26.«s902» "c/3/B", note := "Live-reading regulations cite repealed 26 U.S.C. 902(c)(3)(B)." }
-/-- /us/cfr/t26/s1.902-2/b: Live-reading regulations cite repealed 26 U.S.C. 902(c)(3)(B). -/
-noncomputable def f_711f59b0a861 : Fault := { id := "711f59b0a861", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.902-2», "b", some 1⟩, words := "section 902(c)(3)(B)", evidence := .missing UsLaw.Usc.T26.«s902» "c/3/B", note := "Live-reading regulations cite repealed 26 U.S.C. 902(c)(3)(B)." }
-/-- /us/cfr/t26/s1.902-3/ii/d/4: Live-reading regulations cite repealed 26 U.S.C. 902(c)(3)(B). -/
-noncomputable def f_9bedde1522ce : Fault := { id := "9bedde1522ce", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.902-3», "ii/d/4", some 18⟩, words := "section 902(c)(3)(B)", evidence := .missing UsLaw.Usc.T26.«s902» "c/3/B", note := "Live-reading regulations cite repealed 26 U.S.C. 902(c)(3)(B)." }
-/-- /us/cfr/t26/s1.6038-2/ii: 26 U.S.C. 902 was repealed by Pub. L. 115-97; regulation retains a live reference. -/
-noncomputable def f_bf5f257a9da6 : Fault := { id := "bf5f257a9da6", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.6038-2», "ii", some 10⟩, words := "section 902(c)(5)", evidence := .missing UsLaw.Usc.T26.«s902» "c/5", note := "26 U.S.C. 902 was repealed by Pub. L. 115-97; regulation retains a live reference." }
-/-- /us/cfr/t26/s1.1248-2/c/3: Live-reading regulations cite repealed 26 U.S.C. 902(d). -/
-noncomputable def f_60cdf124ee54 : Fault := { id := "60cdf124ee54", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.1248-2», "c/3", some 9⟩, words := "section 902(d)", evidence := .missing UsLaw.Usc.T26.«s902» "d", note := "Live-reading regulations cite repealed 26 U.S.C. 902(d)." }
-/-- /us/cfr/t26/s1.1248-3/ii/d: Live-reading regulations cite repealed 26 U.S.C. 902(d). -/
-noncomputable def f_75526ba7b4cf : Fault := { id := "75526ba7b4cf", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.1248-3», "ii/d", some 5⟩, words := "section 902(d)", evidence := .missing UsLaw.Usc.T26.«s902» "d", note := "Live-reading regulations cite repealed 26 U.S.C. 902(d)." }
-/-- /us/cfr/t26/s1.861-3/ii: Live-reading regulations cite repealed 26 U.S.C. 902(d). -/
-noncomputable def f_0d58c995ef4e : Fault := { id := "0d58c995ef4e", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.861-3», "ii", some 2⟩, words := "section 902(d)", evidence := .missing UsLaw.Usc.T26.«s902» "d", note := "Live-reading regulations cite repealed 26 U.S.C. 902(d)." }
-/-- /us/cfr/t26/s1.901-3/ii/d: Live-reading regulations cite repealed 26 U.S.C. 902(d). -/
-noncomputable def f_e7fe5a56f0fd : Fault := { id := "e7fe5a56f0fd", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.901-3», "ii/d", some 8⟩, words := "section 902(d)", evidence := .missing UsLaw.Usc.T26.«s902» "d", note := "Live-reading regulations cite repealed 26 U.S.C. 902(d)." }
-/-- /us/cfr/t26/s1.901-3/ii/iii: Live-reading regulations cite repealed 26 U.S.C. 902(d). -/
-noncomputable def f_ca68faae850a : Fault := { id := "ca68faae850a", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.901-3», "ii/iii", some 6⟩, words := "section 902(d)", evidence := .missing UsLaw.Usc.T26.«s902» "d", note := "Live-reading regulations cite repealed 26 U.S.C. 902(d)." }
-/-- /us/cfr/t26/s1.902-4/c/3: Live-reading regulations cite repealed 26 U.S.C. 902(d). -/
-noncomputable def f_341898fb6b78 : Fault := { id := "341898fb6b78", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.902-4», "c/3", some 5⟩, words := "section 902(d)", evidence := .missing UsLaw.Usc.T26.«s902» "d", note := "Live-reading regulations cite repealed 26 U.S.C. 902(d)." }
-/-- /us/cfr/t26/s1.902-4/d: Live-reading regulations cite repealed 26 U.S.C. 902(d). -/
-noncomputable def f_3e9f394bea92 : Fault := { id := "3e9f394bea92", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.902-4», "d", some 6⟩, words := "section 902(d)", evidence := .missing UsLaw.Usc.T26.«s902» "d", note := "Live-reading regulations cite repealed 26 U.S.C. 902(d)." }
-/-- /us/cfr/t26/s1.955-0/a: Live-reading regulations cite repealed 26 U.S.C. 902(d). -/
-noncomputable def f_27b2e9e894db : Fault := { id := "27b2e9e894db", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.955-0», "a", some 0⟩, words := "section 902(d)", evidence := .missing UsLaw.Usc.T26.«s902» "d", note := "Live-reading regulations cite repealed 26 U.S.C. 902(d)." }
-/-- /us/cfr/t26/s1.963-2/ii/iii/3: Live-reading regulations cite repealed 26 U.S.C. 902(d). -/
-noncomputable def f_dd0395a4ce7c : Fault := { id := "dd0395a4ce7c", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.963-2», "ii/iii/3", some 19⟩, words := "section 902(d)", evidence := .missing UsLaw.Usc.T26.«s902» "d", note := "Live-reading regulations cite repealed 26 U.S.C. 902(d)." }
+/-- /us/cfr/t28/s11.11/a: 42 U.S.C. 1383(b)(4) has no subparagraph (A). -/
+noncomputable def f_e3bb29117b90 : Fault := { id := "e3bb29117b90", kind := .danglingRef, site := ⟨UsLaw.Cfr.T28.«s11.11», "a", some 0⟩, words := "42 U.S.C. 404(f) and 1383(b)(4)(A)", evidence := .missing UsLaw.Usc.T42.«s1383» "b/4/A", note := "42 U.S.C. 1383(b)(4) has no subparagraph (A)." }
+/-- /us/cfr/t31/s285.5/b: 42 U.S.C. 1383(b)(4) has no subparagraph (A). -/
+noncomputable def f_29070253a8ae : Fault := { id := "29070253a8ae", kind := .danglingRef, site := ⟨UsLaw.Cfr.T31.«s285.5», "b", some 4⟩, words := "42 U.S.C. 404(f) and 1383(b)(4)(A)", evidence := .missing UsLaw.Usc.T42.«s1383» "b/4/A", note := "42 U.S.C. 1383(b)(4) has no subparagraph (A)." }
+/-- /us/cfr/t31/s285.6/b/2: 42 U.S.C. 1383(b)(4) has no subparagraph (A). -/
+noncomputable def f_454de6c75364 : Fault := { id := "454de6c75364", kind := .danglingRef, site := ⟨UsLaw.Cfr.T31.«s285.6», "b/2", some 5⟩, words := "42 U.S.C. 404(f) and 1383(b)(4)(A)", evidence := .missing UsLaw.Usc.T42.«s1383» "b/4/A", note := "42 U.S.C. 1383(b)(4) has no subparagraph (A)." }
+/-- /us/cfr/t36/s1201.4/a: 42 U.S.C. 1383(b)(4) has no subparagraph (A). -/
+noncomputable def f_c28e5d6c00da : Fault := { id := "c28e5d6c00da", kind := .danglingRef, site := ⟨UsLaw.Cfr.T36.«s1201.4», "a", some 0⟩, words := "42 U.S.C. 404(f) and 1383(b)(4)(A)", evidence := .missing UsLaw.Usc.T42.«s1383» "b/4/A", note := "42 U.S.C. 1383(b)(4) has no subparagraph (A)." }
+/-- /us/cfr/t45/s2506.4/a: 42 U.S.C. 1383(b)(4) has no subparagraph (A). -/
+noncomputable def f_45066ce67423 : Fault := { id := "45066ce67423", kind := .danglingRef, site := ⟨UsLaw.Cfr.T45.«s2506.4», "a", some 0⟩, words := "42 U.S.C. 404(f) and 1383(b)(4)(A)", evidence := .missing UsLaw.Usc.T42.«s1383» "b/4/A", note := "42 U.S.C. 1383(b)(4) has no subparagraph (A)." }
+/-- /us/cfr/t45/s102.3: 42 U.S.C. 1395 has no subsections; intended 42 U.S.C. 1395m. -/
+noncomputable def f_a19843b9d281 : Fault := { id := "a19843b9d281", kind := .danglingRef, site := ⟨UsLaw.Cfr.T45.«s102.3», "", none⟩, words := "42 U.S.C. 1395(m)(18)", evidence := .missing UsLaw.Usc.T42.«s1395» "m/18", note := "42 U.S.C. 1395 has no subsections; intended 42 U.S.C. 1395m." }
+/-- /us/cfr/t7/s247.14/a/2: 42 U.S.C. 1395 has no subsection (p); likely meant 1396d(p) or 1395p. -/
+noncomputable def f_f22f4b0304ec : Fault := { id := "f22f4b0304ec", kind := .danglingRef, site := ⟨UsLaw.Cfr.T7.«s247.14», "a/2", some 2⟩, words := "42 U.S.C. 1395(p) and 1396d(5)", evidence := .missing UsLaw.Usc.T42.«s1395» "p", note := "42 U.S.C. 1395 has no subsection (p); likely meant 1396d(p) or 1395p." }
+/-- /us/cfr/t45/p13/app-Appendix-A-to-Part-13: 42 U.S.C. 1395h(e) was repealed. -/
+noncomputable def f_3e1066e59bd7 : Fault := { id := "3e1066e59bd7", kind := .danglingRef, site := ⟨UsLaw.Cfr.T45.«p13/app-Appendix-A-to-Part-13», "", none⟩, words := "42 U.S.C. 1395h(e)(1)", evidence := .missing UsLaw.Usc.T42.«s1395h» "e/1", note := "42 U.S.C. 1395h(e) was repealed." }
+/-- /us/cfr/t5/p900/app-Appendix-A-to-Subpart-F-of-Part-900: Typo for 42 U.S.C. 1396a(a)(4)(A), which codifies Social Security Act section 1902. -/
+noncomputable def f_d137e4d87ff7 : Fault := { id := "d137e4d87ff7", kind := .danglingRef, site := ⟨UsLaw.Cfr.T5.«p900/app-Appendix-A-to-Subpart-F-of-Part-900», "", none⟩, words := "42 U.S.C. 1396(a)(4)(A)", evidence := .missing UsLaw.Usc.T42.«s1396» "a/4/A", note := "Typo for 42 U.S.C. 1396a(a)(4)(A), which codifies Social Security Act section 1902." }
+/-- /us/cfr/t34/s303.302/c/1/ii/C: Typo for 42 U.S.C. 1396d(a)(4)(B) or 1396a(a)(4)(B); section 1396(a) has no paragraph (4)(B). -/
+noncomputable def f_b69f3344e8d8 : Fault := { id := "b69f3344e8d8", kind := .danglingRef, site := ⟨UsLaw.Cfr.T34.«s303.302», "c/1/ii/C", some 19⟩, words := "42 U.S.C. 1396(a)(43) and 1396(a)(4)(B)", evidence := .missing UsLaw.Usc.T42.«s1396» "a/4/B", note := "Typo for 42 U.S.C. 1396d(a)(4)(B) or 1396a(a)(4)(B); section 1396(a) has no paragraph (4)(B)." }
+/-- /us/cfr/t34/s303.302/c/1/ii/C: Typo for 42 U.S.C. 1396a(a)(43); section 1396(a) has no paragraph (43). -/
+noncomputable def f_c6556a60dea2 : Fault := { id := "c6556a60dea2", kind := .danglingRef, site := ⟨UsLaw.Cfr.T34.«s303.302», "c/1/ii/C", some 19⟩, words := "42 U.S.C. 1396(a)(43) and 1396(a)(4)(B)", evidence := .missing UsLaw.Usc.T42.«s1396» "a/43", note := "Typo for 42 U.S.C. 1396a(a)(43); section 1396(a) has no paragraph (43)." }
+/-- /us/cfr/t7/s247.14/a/2: 42 U.S.C. 1396d has lettered subsections, not (5). -/
+noncomputable def f_2d94b5080eda : Fault := { id := "2d94b5080eda", kind := .danglingRef, site := ⟨UsLaw.Cfr.T7.«s247.14», "a/2", some 2⟩, words := "42 U.S.C. 1395(p) and 1396d(5)", evidence := .missing UsLaw.Usc.T42.«s1396d» "5", note := "42 U.S.C. 1396d has lettered subsections, not (5)." }
+/-- /us/cfr/t7/s3555.9: transposed digits; should be 42 U.S.C. 1490s(b) -/
+noncomputable def f_592be7176919 : Fault := { id := "592be7176919", kind := .danglingRef, site := ⟨UsLaw.Cfr.T7.«s3555.9», "", none⟩, words := "42 U.S.C. 1409s(b)", evidence := .notAmong "1409s" "/us/usc/t42, leading number 1409" UsLaw.Usc.T42.Idx.index 5 1, note := "transposed digits; should be 42 U.S.C. 1490s(b)" }
+/-- /us/cfr/t12/s201.108/b/14: 42 U.S.C. 1421a was omitted in the 1974 revision of the U.S. Housing Act of 1937. -/
+noncomputable def f_c8e283ccc0f3 : Fault := { id := "c8e283ccc0f3", kind := .danglingRef, site := ⟨UsLaw.Cfr.T12.«s201.108», "b/14", some 15⟩, words := "42 U.S.C. 1421a(c), 1452(c)", evidence := .notAmong "1421a" "/us/usc/t42, leading number 1421" UsLaw.Usc.T42.Idx.index 5 1, note := "42 U.S.C. 1421a was omitted in the 1974 revision of the U.S. Housing Act of 1937." }
+/-- /us/cfr/t24/s902.11/d/2: Typo for 42 U.S.C. 1437d(j)(4); misplaced parentheses around 'd'. -/
+noncomputable def f_a7f28be93d76 : Fault := { id := "a7f28be93d76", kind := .danglingRef, site := ⟨UsLaw.Cfr.T24.«s902.11», "d/2", some 9⟩, words := "42 U.S.C. 1437(d)(j)(4)", evidence := .missing UsLaw.Usc.T42.«s1437» "d/j/4", note := "Typo for 42 U.S.C. 1437d(j)(4); misplaced parentheses around 'd'." }
+/-- /us/cfr/t24/s902.62/b/1: Typo: 42 U.S.C. 1437(d)(j)(6) should be 42 U.S.C. 1437d(j)(6). -/
+noncomputable def f_485451ab749c : Fault := { id := "485451ab749c", kind := .danglingRef, site := ⟨UsLaw.Cfr.T24.«s902.62», "b/1", some 5⟩, words := "42 U.S.C. 1437(d)(j)(6)", evidence := .missing UsLaw.Usc.T42.«s1437» "d/j/6", note := "Typo: 42 U.S.C. 1437(d)(j)(6) should be 42 U.S.C. 1437d(j)(6)." }
+/-- /us/cfr/t24/s903.7/j/1/ii: Typo: 42 U.S.C. 14371 should be 42 U.S.C. 1437l (letter 'l', not numeral '1'). -/
+noncomputable def f_f15504ef1000 : Fault := { id := "f15504ef1000", kind := .danglingRef, site := ⟨UsLaw.Cfr.T24.«s903.7», "j/1/ii", some 55⟩, words := "42 U.S.C. 14371", evidence := .notAmong "14371" "/us/usc/t42, leading number 14371" UsLaw.Usc.T42.Idx.index 6 1, note := "Typo: 42 U.S.C. 14371 should be 42 U.S.C. 1437l (letter 'l', not numeral '1')." }
+/-- /us/cfr/t24/s905.606/a/8: 42 U.S.C. 1437c(e)(1) has no clause (ii). -/
+noncomputable def f_d5648440c2b3 : Fault := { id := "d5648440c2b3", kind := .danglingRef, site := ⟨UsLaw.Cfr.T24.«s905.606», "a/8", some 20⟩, words := "42 U.S.C. 1437c(e)(1)(ii)", evidence := .missing UsLaw.Usc.T42.«s1437c» "e/1/ii", note := "42 U.S.C. 1437c(e)(1) has no clause (ii)." }
+/-- /us/cfr/t24/s902.44/a: 42 U.S.C. 1437d(j)(1)(I) has clauses (i) and (ii), not (2). -/
+noncomputable def f_d70cf110588a : Fault := { id := "d70cf110588a", kind := .danglingRef, site := ⟨UsLaw.Cfr.T24.«s902.44», "a", some 0⟩, words := "42 U.S.C. 1437d(j)(1)(I)(2)", evidence := .missing UsLaw.Usc.T42.«s1437d» "j/1/I/2", note := "42 U.S.C. 1437d(j)(1)(I) has clauses (i) and (ii), not (2)." }
+/-- /us/cfr/t24/s905.604/j/2/iii: 42 U.S.C. 1437g has lettered subsections (a)–(o), not subsection (3). -/
+noncomputable def f_477c71840ce7 : Fault := { id := "477c71840ce7", kind := .danglingRef, site := ⟨UsLaw.Cfr.T24.«s905.604», "j/2/iii", some 32⟩, words := "42 U.S.C. 1437g(3)", evidence := .missing UsLaw.Usc.T42.«s1437g» "3", note := "42 U.S.C. 1437g has lettered subsections (a)–(o), not subsection (3)." }
+/-- /us/cfr/t24/s902.50/c/1: 42 U.S.C. 1437g has no subsection (9); section 9(j)(1) is 42 U.S.C. 1437g(j)(1). -/
+noncomputable def f_fc50a1d49502 : Fault := { id := "fc50a1d49502", kind := .danglingRef, site := ⟨UsLaw.Cfr.T24.«s902.50», "c/1", some 3⟩, words := "42 U.S.C. 1437g(9)(j)", evidence := .missing UsLaw.Usc.T42.«s1437g» "9/j", note := "42 U.S.C. 1437g has no subsection (9); section 9(j)(1) is 42 U.S.C. 1437g(j)(1)." }
+/-- /us/cfr/t7/s3565.457/g/3: 42 U.S.C. 1490 has no subsections; should be 42 U.S.C. 1490p-2(i)(3). -/
+noncomputable def f_439cf461120e : Fault := { id := "439cf461120e", kind := .danglingRef, site := ⟨UsLaw.Cfr.T7.«s3565.457», "g/3", some 18⟩, words := "42 U.S.C. 1490(i)(3)", evidence := .missing UsLaw.Usc.T42.«s1490» "i/3", note := "42 U.S.C. 1490 has no subsections; should be 42 U.S.C. 1490p-2(i)(3)." }
+/-- /us/cfr/t7/s1944.651/a: Typo for 42 U.S.C. 1490m (no parentheses around m). -/
+noncomputable def f_7058c15e77a0 : Fault := { id := "7058c15e77a0", kind := .danglingRef, site := ⟨UsLaw.Cfr.T7.«s1944.651», "a", some 0⟩, words := "42 U.S.C. 1490(m)", evidence := .missing UsLaw.Usc.T42.«s1490» "m", note := "Typo for 42 U.S.C. 1490m (no parentheses around m)." }
+/-- /us/cfr/t7/s1944.673/a: Typo for 42 U.S.C. 1490m (no parentheses around m). -/
+noncomputable def f_c25f676422a3 : Fault := { id := "c25f676422a3", kind := .danglingRef, site := ⟨UsLaw.Cfr.T7.«s1944.673», "a", some 0⟩, words := "42 U.S.C. 1490(m)", evidence := .missing UsLaw.Usc.T42.«s1490» "m", note := "Typo for 42 U.S.C. 1490m (no parentheses around m)." }
+/-- /us/cfr/t24/s891.500/a: Section 202 of the Housing Act of 1959 is 12 U.S.C. 1701q, not 42 U.S.C. 1701q. -/
+noncomputable def f_94d3812d5058 : Fault := { id := "94d3812d5058", kind := .danglingRef, site := ⟨UsLaw.Cfr.T24.«s891.500», "a", some 0⟩, words := "42 U.S.C. 1701q", evidence := .notAmong "1701q" "/us/usc/t42, leading number 1701" UsLaw.Usc.T42.Idx.index 9 1, note := "Section 202 of the Housing Act of 1959 is 12 U.S.C. 1701q, not 42 U.S.C. 1701q." }
+/-- /us/cfr/t24/s81.16/b/3/ii: Typo '42 U.S.C. 1737f' for Section 8 housing at 42 U.S.C. 1437f. -/
+noncomputable def f_57cb693e04fb : Fault := { id := "57cb693e04fb", kind := .danglingRef, site := ⟨UsLaw.Cfr.T24.«s81.16», "b/3/ii", some 6⟩, words := "42 U.S.C. 1737f", evidence := .notAmong "1737f" "/us/usc/t42, leading number 1737" UsLaw.Usc.T42.Idx.index 9 1, note := "Typo '42 U.S.C. 1737f' for Section 8 housing at 42 U.S.C. 1437f." }
+/-- /us/cfr/t20/p416/app-Appendix-to-Subpart-K-of-Part-416/c/2: 42 U.S.C. 1761(h) has no paragraph (3). -/
+noncomputable def f_891420532ac4 : Fault := { id := "891420532ac4", kind := .danglingRef, site := ⟨UsLaw.Cfr.T20.«p416/app-Appendix-to-Subpart-K-of-Part-416», "c/2", some 4⟩, words := "42 U.S.C. 1761(h)(3)", evidence := .missing UsLaw.Usc.T42.«s1761» "h/3", note := "42 U.S.C. 1761(h) has no paragraph (3)." }
+/-- /us/cfr/t20/s416.1236/a/5: 42 U.S.C. 1761(h) has no paragraph (3). -/
+noncomputable def f_0b86236f14c4 : Fault := { id := "0b86236f14c4", kind := .danglingRef, site := ⟨UsLaw.Cfr.T20.«s416.1236», "a/5", some 5⟩, words := "42 U.S.C. 1761(h)(3)", evidence := .missing UsLaw.Usc.T42.«s1761» "h/3", note := "42 U.S.C. 1761(h) has no paragraph (3)." }
+/-- /us/cfr/t40/s81.24: Clean Air Act § 302(f) was recodified from 42 U.S.C. 1857h(f) to 42 U.S.C. 7602(f). -/
+noncomputable def f_f0497412d21d : Fault := { id := "f0497412d21d", kind := .danglingRef, site := ⟨UsLaw.Cfr.T40.«s81.24», "", none⟩, words := "42 U.S.C. 1857H(f)", evidence := .notAmong "1857H" "/us/usc/t42, leading number 1857" UsLaw.Usc.T42.Idx.index 10 1, note := "Clean Air Act § 302(f) was recodified from 42 U.S.C. 1857h(f) to 42 U.S.C. 7602(f)." }
+/-- /us/cfr/t40/s40.110/a/1: 42 U.S.C. 1857b was transferred to 42 U.S.C. 7403. -/
+noncomputable def f_51a0ef3dd089 : Fault := { id := "51a0ef3dd089", kind := .danglingRef, site := ⟨UsLaw.Cfr.T40.«s40.110», "a/1", some 1⟩, words := "42 U.S.C. 1857b", evidence := .notAmong "1857b" "/us/usc/t42, leading number 1857" UsLaw.Usc.T42.Idx.index 10 1, note := "42 U.S.C. 1857b was transferred to 42 U.S.C. 7403." }
+/-- /us/cfr/t40/s81.66: Clean Air Act section 302(f) was recodified to 42 U.S.C. 7602(f). -/
+noncomputable def f_0d0294aa6f3b : Fault := { id := "0d0294aa6f3b", kind := .danglingRef, site := ⟨UsLaw.Cfr.T40.«s81.66», "", none⟩, words := "42 U.S.C. 1857m(f)", evidence := .notAmong "1857m" "/us/usc/t42, leading number 1857" UsLaw.Usc.T42.Idx.index 10 1, note := "Clean Air Act section 302(f) was recodified to 42 U.S.C. 7602(f)." }
+/-- /us/cfr/t42/s65a.2: Typo for 42 U.S.C. 285l (written as 185l). -/
+noncomputable def f_ef4409516aba : Fault := { id := "ef4409516aba", kind := .danglingRef, site := ⟨UsLaw.Cfr.T42.«s65a.2», "", none⟩, words := "42 U.S.C. 281(b) and 185l", evidence := .notAmong "185l" "/us/usc/t42, leading number 185" UsLaw.Usc.T42.Idx.index 10 1, note := "Typo for 42 U.S.C. 285l (written as 185l)." }
+/-- /us/cfr/t7/p1944/app-Exhibit-A-to-Subpart-N-of-Part-1944/i/C/7: 42 U.S.C. 1875C-9 does not exist in the US Code. -/
+noncomputable def f_59ff0453596d : Fault := { id := "59ff0453596d", kind := .danglingRef, site := ⟨UsLaw.Cfr.T7.«p1944/app-Exhibit-A-to-Subpart-N-of-Part-1944», "i/C/7", some 46⟩, words := "42 U.S.C. 1875C-9", evidence := .notAmong "1875C-9" "/us/usc/t42, leading number 1875" UsLaw.Usc.T42.Idx.index 11 1, note := "42 U.S.C. 1875C-9 does not exist in the US Code." }
+/-- /us/cfr/t40/s81.245: Typo for old 42 U.S.C. 1857h(f), now recodified at 42 U.S.C. 7602(f). -/
+noncomputable def f_590efd91fd82 : Fault := { id := "590efd91fd82", kind := .danglingRef, site := ⟨UsLaw.Cfr.T40.«s81.245», "", none⟩, words := "42 U.S.C. 1875h(f)", evidence := .notAmong "1875h" "/us/usc/t42, leading number 1875" UsLaw.Usc.T42.Idx.index 11 1, note := "Typo for old 42 U.S.C. 1857h(f), now recodified at 42 U.S.C. 7602(f)." }
+/-- /us/cfr/t40/s81.246: Typo for old 42 U.S.C. 1857h(f), now recodified at 42 U.S.C. 7602(f). -/
+noncomputable def f_deac5293126f : Fault := { id := "deac5293126f", kind := .danglingRef, site := ⟨UsLaw.Cfr.T40.«s81.246», "", none⟩, words := "42 U.S.C. 1875h(f)", evidence := .notAmong "1875h" "/us/usc/t42, leading number 1875" UsLaw.Usc.T42.Idx.index 11 1, note := "Typo for old 42 U.S.C. 1857h(f), now recodified at 42 U.S.C. 7602(f)." }
+/-- /us/cfr/t40/s81.72: Typo for old 42 U.S.C. 1857h(f), now recodified at 42 U.S.C. 7602(f). -/
+noncomputable def f_4d544c1d3a7b : Fault := { id := "4d544c1d3a7b", kind := .danglingRef, site := ⟨UsLaw.Cfr.T40.«s81.72», "", none⟩, words := "42 U.S.C. 1875h(f)", evidence := .notAmong "1875h" "/us/usc/t42, leading number 1875" UsLaw.Usc.T42.Idx.index 11 1, note := "Typo for old 42 U.S.C. 1857h(f), now recodified at 42 U.S.C. 7602(f)." }
+/-- /us/cfr/t42/s53.111/b/4: Typo for 42 U.S.C. 1396 (Title XIX of Social Security Act). -/
+noncomputable def f_50cbc7b112cd : Fault := { id := "50cbc7b112cd", kind := .danglingRef, site := ⟨UsLaw.Cfr.T42.«s53.111», "b/4", some 5⟩, words := "42 U.S.C. 1395 and 1936", evidence := .notAmong "1936" "/us/usc/t42, leading number 1936" UsLaw.Usc.T42.Idx.index 12 0, note := "Typo for 42 U.S.C. 1396 (Title XIX of Social Security Act)." }
+/-- /us/cfr/t18/s701.4/g: Section 204 of the Act is 42 U.S.C. 1962b-3, not 1962b. -/
+noncomputable def f_40b1cc67a487 : Fault := { id := "40b1cc67a487", kind := .danglingRef, site := ⟨UsLaw.Cfr.T18.«s701.4», "g", some 6⟩, words := "42 U.S.C. 1962b(3)", evidence := .missing UsLaw.Usc.T42.«s1962b» "3", note := "Section 204 of the Act is 42 U.S.C. 1962b-3, not 1962b." }
+/-- /us/cfr/t45/p80/app-Appendix-A-to-Part-80: Typo for 42 U.S.C. 298c-298c-6, which have also been repealed. -/
+noncomputable def f_822c05dc80e2 : Fault := { id := "822c05dc80e2", kind := .danglingRef, site := ⟨UsLaw.Cfr.T45.«p80/app-Appendix-A-to-Part-80», "", none⟩, words := "42 U.S.C. 198c-298c-6", evidence := .notAmong "198c-298c-6" "/us/usc/t42, leading number 198" UsLaw.Usc.T42.Idx.index 12 1, note := "Typo for 42 U.S.C. 298c-298c-6, which have also been repealed." }
+/-- /us/cfr/t49/s37.37/e: Extraneous hyphen in citation; should be 42 U.S.C. 2000a(e). -/
+noncomputable def f_1cfaac89e31e : Fault := { id := "1cfaac89e31e", kind := .danglingRef, site := ⟨UsLaw.Cfr.T49.«s37.37», "e", some 4⟩, words := "42 U.S.C. 2000-a(e)", evidence := .notAmong "2000-a" "/us/usc/t42, leading number 2000" UsLaw.Usc.T42.Idx.index 12 2, note := "Extraneous hyphen in citation; should be 42 U.S.C. 2000a(e)." }
+/-- /us/cfr/t34/s12.11/f: Typo for 42 U.S.C. 2000d et seq.; section 2000 does not exist. -/
+noncomputable def f_6a7a44900545 : Fault := { id := "6a7a44900545", kind := .danglingRef, site := ⟨UsLaw.Cfr.T34.«s12.11», "f", some 5⟩, words := "42 U.S.C. 2000(d)(1)", evidence := .notAmong "2000" "/us/usc/t42, leading number 2000" UsLaw.Usc.T42.Idx.index 12 2, note := "Typo for 42 U.S.C. 2000d et seq.; section 2000 does not exist." }
+/-- /us/cfr/t32/s199.6/b/3/i: 42 U.S.C. 2000d has no subsection (1); likely a typo for 42 U.S.C. 2000d-1. -/
+noncomputable def f_475fd72db172 : Fault := { id := "475fd72db172", kind := .danglingRef, site := ⟨UsLaw.Cfr.T32.«s199.6», "b/3/i", some 60⟩, words := "42 U.S.C. 2000d(1)", evidence := .missing UsLaw.Usc.T42.«s2000d» "1", note := "42 U.S.C. 2000d has no subsection (1); likely a typo for 42 U.S.C. 2000d-1." }
+/-- /us/cfr/t29/s16.104/a/4/i: Missing hyphen; should be 42 U.S.C. 2000d-2. -/
+noncomputable def f_14305b29e199 : Fault := { id := "14305b29e199", kind := .danglingRef, site := ⟨UsLaw.Cfr.T29.«s16.104», "a/4/i", some 11⟩, words := "42 U.S.C. 2000d2", evidence := .notAmong "2000d2" "/us/usc/t42, leading number 2000" UsLaw.Usc.T42.Idx.index 12 2, note := "Missing hyphen; should be 42 U.S.C. 2000d-2." }
+/-- /us/cfr/t29/s1620.27/a: Typo: Title VII is codified at 42 U.S.C. 2000e et seq., not 200e. -/
+noncomputable def f_c2793d4f6cfe : Fault := { id := "c2793d4f6cfe", kind := .danglingRef, site := ⟨UsLaw.Cfr.T29.«s1620.27», "a", some 0⟩, words := "42 U.S.C. 200e", evidence := .notAmong "200e" "/us/usc/t42, leading number 200" UsLaw.Usc.T42.Idx.index 12 1, note := "Typo: Title VII is codified at 42 U.S.C. 2000e et seq., not 200e." }
+/-- /us/cfr/t45/s102.3: 42 U.S.C. 2024 does not exist in Title 42. -/
+noncomputable def f_0e64cb5a52ba : Fault := { id := "0e64cb5a52ba", kind := .danglingRef, site := ⟨UsLaw.Cfr.T45.«s102.3», "", none⟩, words := "42 U.S.C. 2024", evidence := .notAmong "2024" "/us/usc/t42, leading number 2024" UsLaw.Usc.T42.Idx.index 13 1, note := "42 U.S.C. 2024 does not exist in Title 42." }
+/-- /us/cfr/t10/s81.10: 42 U.S.C. 2201g is missing parentheses and should be 42 U.S.C. 2201(g). -/
+noncomputable def f_0798cbecb041 : Fault := { id := "0798cbecb041", kind := .danglingRef, site := ⟨UsLaw.Cfr.T10.«s81.10», "", none⟩, words := "42 U.S.C. 2201g", evidence := .notAmong "2201g" "/us/usc/t42, leading number 2201" UsLaw.Usc.T42.Idx.index 13 1, note := "42 U.S.C. 2201g is missing parentheses and should be 42 U.S.C. 2201(g)." }
+/-- /us/cfr/t10/s862.4/b: Should be 42 U.S.C. 2278a, not 2278(a). -/
+noncomputable def f_f2d33790559e : Fault := { id := "f2d33790559e", kind := .danglingRef, site := ⟨UsLaw.Cfr.T10.«s862.4», "b", some 6⟩, words := "42 U.S.C. 2273 and 2278(a)", evidence := .missing UsLaw.Usc.T42.«s2278» "a", note := "Should be 42 U.S.C. 2278a, not 2278(a)." }
+/-- /us/cfr/t45/p80/app-Appendix-A-to-Part-80: 42 U.S.C. 242 has only subsections (a) and (b); (g)(c) does not exist. -/
+noncomputable def f_c5ee46d7523d : Fault := { id := "c5ee46d7523d", kind := .danglingRef, site := ⟨UsLaw.Cfr.T45.«p80/app-Appendix-A-to-Part-80», "", none⟩, words := "42 U.S.C. 242(g)(c)", evidence := .missing UsLaw.Usc.T42.«s242» "g/c", note := "42 U.S.C. 242 has only subsections (a) and (b); (g)(c) does not exist." }
+/-- /us/cfr/t20/s655.1102/16: Typo for 42 U.S.C. 254e (section 332 of the Public Health Service Act). -/
+noncomputable def f_581ee70dff10 : Fault := { id := "581ee70dff10", kind := .danglingRef, site := ⟨UsLaw.Cfr.T20.«s655.1102», "16", some 15⟩, words := "42 U.S.C. 245e", evidence := .notAmong "245e" "/us/usc/t42, leading number 245" UsLaw.Usc.T42.Idx.index 14 1, note := "Typo for 42 U.S.C. 254e (section 332 of the Public Health Service Act)." }
+/-- /us/cfr/t45/p80/app-Appendix-A-to-Part-80: 42 U.S.C. 246(d) was repealed; section 246 only has subsections (a)-(c). -/
+noncomputable def f_6149d767e892 : Fault := { id := "6149d767e892", kind := .danglingRef, site := ⟨UsLaw.Cfr.T45.«p80/app-Appendix-A-to-Part-80», "", none⟩, words := "42 U.S.C. 246(d)", evidence := .missing UsLaw.Usc.T42.«s246» "d", note := "42 U.S.C. 246(d) was repealed; section 246 only has subsections (a)-(c)." }
+/-- /us/cfr/t45/p80/app-Appendix-A-to-Part-80: 42 U.S.C. 246(e) was repealed; section 246 has only subsections (a)-(c). -/
+noncomputable def f_a9fa3216bc3f : Fault := { id := "a9fa3216bc3f", kind := .danglingRef, site := ⟨UsLaw.Cfr.T45.«p80/app-Appendix-A-to-Part-80», "", none⟩, words := "42 U.S.C. 246(e)", evidence := .missing UsLaw.Usc.T42.«s246» "e", note := "42 U.S.C. 246(e) was repealed; section 246 has only subsections (a)-(c)." }
+/-- /us/cfr/t42/s110.3/f: Uses letter (I) instead of numeral (1) in 42 U.S.C. 247d-6d(i)(1). -/
+noncomputable def f_69027cebe826 : Fault := { id := "69027cebe826", kind := .danglingRef, site := ⟨UsLaw.Cfr.T42.«s110.3», "f", some 11⟩, words := "42 U.S.C. 247d-6d(i)(I)", evidence := .missing UsLaw.Usc.T42.«s247d–6d» "i/I", note := "Uses letter (I) instead of numeral (1) in 42 U.S.C. 247d-6d(i)(1)." }
+/-- /us/cfr/t42/s110.92/b: Lowercase (c) instead of uppercase (C) in 42 U.S.C. 247d-6e(b)(5)(C). -/
+noncomputable def f_69b17134642d : Fault := { id := "69b17134642d", kind := .danglingRef, site := ⟨UsLaw.Cfr.T42.«s110.92», "b", some 1⟩, words := "42 U.S.C. 247d-6e(b)(5)(c)", evidence := .missing UsLaw.Usc.T42.«s247d–6e» "b/5/c", note := "Lowercase (c) instead of uppercase (C) in 42 U.S.C. 247d-6e(b)(5)(C)." }
+/-- /us/cfr/t26/s1.117-5/c/3/ii: Typo for 42 U.S.C. 254e (health professional shortage areas). -/
+noncomputable def f_0e322b13e02e : Fault := { id := "0e322b13e02e", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.117-5», "c/3/ii", some 12⟩, words := "42 U.S.C. 254(e)", evidence := .missing UsLaw.Usc.T42.«s254» "e", note := "Typo for 42 U.S.C. 254e (health professional shortage areas)." }
+/-- /us/cfr/t45/p80/app-Appendix-A-to-Part-80: 42 U.S.C. 263d was transferred to Title 21 (21 U.S.C. 360ii). -/
+noncomputable def f_736c0c7214dc : Fault := { id := "736c0c7214dc", kind := .danglingRef, site := ⟨UsLaw.Cfr.T45.«p80/app-Appendix-A-to-Part-80», "", none⟩, words := "42 U.S.C. 263d", evidence := .notAmong "263d" "/us/usc/t42, leading number 263" UsLaw.Usc.T42.Idx.index 15 1, note := "42 U.S.C. 263d was transferred to Title 21 (21 U.S.C. 360ii)." }
+/-- /us/cfr/t19/s12.91/a: 42 U.S.C. 263f was transferred to 21 U.S.C. 360kk in 1990. -/
+noncomputable def f_5d45ee3a90e6 : Fault := { id := "5d45ee3a90e6", kind := .danglingRef, site := ⟨UsLaw.Cfr.T19.«s12.91», "a", some 0⟩, words := "42 U.S.C. 263f", evidence := .notAmong "263f" "/us/usc/t42, leading number 263" UsLaw.Usc.T42.Idx.index 15 1, note := "42 U.S.C. 263f was transferred to 21 U.S.C. 360kk in 1990." }
+/-- /us/cfr/t19/s12.91/b: 42 U.S.C. 263f was transferred to 21 U.S.C. 360kk in 1990. -/
+noncomputable def f_23b46eb42f01 : Fault := { id := "23b46eb42f01", kind := .danglingRef, site := ⟨UsLaw.Cfr.T19.«s12.91», "b", some 3⟩, words := "42 U.S.C. 263f", evidence := .notAmong "263f" "/us/usc/t42, leading number 263" UsLaw.Usc.T42.Idx.index 15 1, note := "42 U.S.C. 263f was transferred to 21 U.S.C. 360kk in 1990." }
+/-- /us/cfr/t19/s12.91/b/2: 42 U.S.C. 263f was transferred to 21 U.S.C. 360kk in 1990. -/
+noncomputable def f_8169562c67b8 : Fault := { id := "8169562c67b8", kind := .danglingRef, site := ⟨UsLaw.Cfr.T19.«s12.91», "b/2", some 5⟩, words := "42 U.S.C. 263f", evidence := .notAmong "263f" "/us/usc/t42, leading number 263" UsLaw.Usc.T42.Idx.index 15 1, note := "42 U.S.C. 263f was transferred to 21 U.S.C. 360kk in 1990." }
+/-- /us/cfr/t19/s12.91/b/3/i: 42 U.S.C. 263f was transferred to 21 U.S.C. 360kk in 1990. -/
+noncomputable def f_1762a9cad9cb : Fault := { id := "1762a9cad9cb", kind := .danglingRef, site := ⟨UsLaw.Cfr.T19.«s12.91», "b/3/i", some 7⟩, words := "42 U.S.C. 263f", evidence := .notAmong "263f" "/us/usc/t42, leading number 263" UsLaw.Usc.T42.Idx.index 15 1, note := "42 U.S.C. 263f was transferred to 21 U.S.C. 360kk in 1990." }
+/-- /us/cfr/t19/s12.91/b/4: 42 U.S.C. 263f was transferred to 21 U.S.C. 360kk in 1990. -/
+noncomputable def f_8146af52eeaa : Fault := { id := "8146af52eeaa", kind := .danglingRef, site := ⟨UsLaw.Cfr.T19.«s12.91», "b/4", some 8⟩, words := "42 U.S.C. 263f", evidence := .notAmong "263f" "/us/usc/t42, leading number 263" UsLaw.Usc.T42.Idx.index 15 1, note := "42 U.S.C. 263f was transferred to 21 U.S.C. 360kk in 1990." }
+/-- /us/cfr/t19/s12.91/g: 42 U.S.C. 263f was transferred to 21 U.S.C. 360kk in 1990. -/
+noncomputable def f_f8eb43bc0b18 : Fault := { id := "f8eb43bc0b18", kind := .danglingRef, site := ⟨UsLaw.Cfr.T19.«s12.91», "g", some 13⟩, words := "42 U.S.C. 263f, 263h", evidence := .notAmong "263f" "/us/usc/t42, leading number 263" UsLaw.Usc.T42.Idx.index 15 1, note := "42 U.S.C. 263f was transferred to 21 U.S.C. 360kk in 1990." }
+/-- /us/cfr/t21/s14.100/d/3/ii: 42 U.S.C. 263f was transferred to 21 U.S.C. 360kk. -/
+noncomputable def f_4d705baba42e : Fault := { id := "4d705baba42e", kind := .danglingRef, site := ⟨UsLaw.Cfr.T21.«s14.100», "d/3/ii", some 84⟩, words := "42 U.S.C. 263f(f)(1)(A)", evidence := .notAmong "263f" "/us/usc/t42, leading number 263" UsLaw.Usc.T42.Idx.index 15 1, note := "42 U.S.C. 263f was transferred to 21 U.S.C. 360kk." }
+/-- /us/cfr/t19/s12.91/b/2: 42 U.S.C. 263h was transferred to 21 U.S.C. 360mm. -/
+noncomputable def f_853431c2aa45 : Fault := { id := "853431c2aa45", kind := .danglingRef, site := ⟨UsLaw.Cfr.T19.«s12.91», "b/2", some 5⟩, words := "42 U.S.C. 263h", evidence := .notAmong "263h" "/us/usc/t42, leading number 263" UsLaw.Usc.T42.Idx.index 15 1, note := "42 U.S.C. 263h was transferred to 21 U.S.C. 360mm." }
+/-- /us/cfr/t19/s12.91/g: 42 U.S.C. 263h was transferred to 21 U.S.C. 360mm. -/
+noncomputable def f_bba90fc37788 : Fault := { id := "bba90fc37788", kind := .danglingRef, site := ⟨UsLaw.Cfr.T19.«s12.91», "g", some 13⟩, words := "42 U.S.C. 263f, 263h", evidence := .notAmong "263h" "/us/usc/t42, leading number 263" UsLaw.Usc.T42.Idx.index 15 1, note := "42 U.S.C. 263h was transferred to 21 U.S.C. 360mm." }
+/-- /us/cfr/t19/s12.91/b/3/i: 42 U.S.C. 263j was transferred to 21 U.S.C. 360pp. -/
+noncomputable def f_55fd5e3983c2 : Fault := { id := "55fd5e3983c2", kind := .danglingRef, site := ⟨UsLaw.Cfr.T19.«s12.91», "b/3/i", some 7⟩, words := "42 U.S.C. 263j", evidence := .notAmong "263j" "/us/usc/t42, leading number 263" UsLaw.Usc.T42.Idx.index 15 1, note := "42 U.S.C. 263j was transferred to 21 U.S.C. 360pp." }
+/-- /us/cfr/t29/s1926.12/b/15: 42 U.S.C. 2685 was repealed/omitted. -/
+noncomputable def f_9ecb315812a5 : Fault := { id := "9ecb315812a5", kind := .danglingRef, site := ⟨UsLaw.Cfr.T29.«s1926.12», "b/15", some 34⟩, words := "42 U.S.C. 2685(a)(5)", evidence := .notAmong "2685" "/us/usc/t42, leading number 2685" UsLaw.Usc.T42.Idx.index 15 1, note := "42 U.S.C. 2685 was repealed/omitted." }
+/-- /us/cfr/t45/p80/app-Appendix-A-to-Part-80: 42 U.S.C. 2688 was repealed. -/
+noncomputable def f_b1d3ea958147 : Fault := { id := "b1d3ea958147", kind := .danglingRef, site := ⟨UsLaw.Cfr.T45.«p80/app-Appendix-A-to-Part-80», "", none⟩, words := "42 U.S.C. 2688", evidence := .notAmong "2688" "/us/usc/t42, leading number 2688" UsLaw.Usc.T42.Idx.index 15 1, note := "42 U.S.C. 2688 was repealed." }
+/-- /us/cfr/t45/p80/app-Appendix-A-to-Part-80: 42 U.S.C. 2688-2688d were repealed. -/
+noncomputable def f_9abea5638059 : Fault := { id := "9abea5638059", kind := .danglingRef, site := ⟨UsLaw.Cfr.T45.«p80/app-Appendix-A-to-Part-80», "", none⟩, words := "42 U.S.C. 2688-2688d", evidence := .notAmong "2688-2688d" "/us/usc/t42, leading number 2688" UsLaw.Usc.T42.Idx.index 15 1, note := "42 U.S.C. 2688-2688d were repealed." }
+/-- /us/cfr/t45/p80/app-Appendix-A-to-Part-80: 42 U.S.C. 2688h was repealed. -/
+noncomputable def f_7559d1bc4e63 : Fault := { id := "7559d1bc4e63", kind := .danglingRef, site := ⟨UsLaw.Cfr.T45.«p80/app-Appendix-A-to-Part-80», "", none⟩, words := "42 U.S.C. 2688h", evidence := .notAmong "2688h" "/us/usc/t42, leading number 2688" UsLaw.Usc.T42.Idx.index 15 1, note := "42 U.S.C. 2688h was repealed." }
+/-- /us/cfr/t45/p80/app-Appendix-A-to-Part-80: 42 U.S.C. 2688x was repealed. -/
+noncomputable def f_9786cc45e0b3 : Fault := { id := "9786cc45e0b3", kind := .danglingRef, site := ⟨UsLaw.Cfr.T45.«p80/app-Appendix-A-to-Part-80», "", none⟩, words := "42 U.S.C. 2688x", evidence := .notAmong "2688x" "/us/usc/t42, leading number 2688" UsLaw.Usc.T42.Idx.index 15 1, note := "42 U.S.C. 2688x was repealed." }
+/-- /us/cfr/t29/s1926.12/b/38: 42 U.S.C. 280b-3 was replaced and no longer has subsection (b)(3). -/
+noncomputable def f_61b2b829d1dd : Fault := { id := "61b2b829d1dd", kind := .danglingRef, site := ⟨UsLaw.Cfr.T29.«s1926.12», "b/38", some 70⟩, words := "42 U.S.C. 280b-3(b)(3)", evidence := .missing UsLaw.Usc.T42.«s280b–3» "b/3", note := "42 U.S.C. 280b-3 was replaced and no longer has subsection (b)(3)." }
+/-- /us/cfr/t42/s65.2: 42 U.S.C. 281(b)(1)(L) was reorganized into 42 U.S.C. 281(b)(12). -/
+noncomputable def f_ab5f5c6c6f8d : Fault := { id := "ab5f5c6c6f8d", kind := .danglingRef, site := ⟨UsLaw.Cfr.T42.«s65.2», "", none⟩, words := "42 U.S.C. 281(b)(1)(L) and 285(l)", evidence := .missing UsLaw.Usc.T42.«s281» "b/1/L", note := "42 U.S.C. 281(b)(1)(L) was reorganized into 42 U.S.C. 281(b)(12)." }
+/-- /us/cfr/t42/s11.44/f: 42 U.S.C. 282(j) has numbered paragraphs; likely transposed 282(j)(3)(C). -/
+noncomputable def f_05ba3c9371b2 : Fault := { id := "05ba3c9371b2", kind := .danglingRef, site := ⟨UsLaw.Cfr.T42.«s11.44», "f", some 43⟩, words := "42 U.S.C. 282(j)(C)(3)", evidence := .missing UsLaw.Usc.T42.«s282» "j/C/3", note := "42 U.S.C. 282(j) has numbered paragraphs; likely transposed 282(j)(3)(C)." }
+/-- /us/cfr/t42/s65.2: Typo for 42 U.S.C. 285l (written as 285(l)). -/
+noncomputable def f_473e898fbe8a : Fault := { id := "473e898fbe8a", kind := .danglingRef, site := ⟨UsLaw.Cfr.T42.«s65.2», "", none⟩, words := "42 U.S.C. 281(b)(1)(L) and 285(l)", evidence := .missing UsLaw.Usc.T42.«s285» "l", note := "Typo for 42 U.S.C. 285l (written as 285(l))." }
+/-- /us/cfr/t44/s206.221/e/5: Typo for 42 U.S.C. 291o (digit 0 instead of letter o). -/
+noncomputable def f_8ffcce50b7dd : Fault := { id := "8ffcce50b7dd", kind := .danglingRef, site := ⟨UsLaw.Cfr.T44.«s206.221», "e/5", some 12⟩, words := "42 U.S.C. 2910", evidence := .notAmong "2910" "/us/usc/t42, leading number 2910" UsLaw.Usc.T42.Idx.index 18 1, note := "Typo for 42 U.S.C. 291o (digit 0 instead of letter o)." }
+/-- /us/cfr/t42/s57.1501: 42 U.S.C. 293i was omitted in the revision of PHSA Title VII. -/
+noncomputable def f_0f6b1e2aaa12 : Fault := { id := "0f6b1e2aaa12", kind := .danglingRef, site := ⟨UsLaw.Cfr.T42.«s57.1501», "", none⟩, words := "42 U.S.C. 293i", evidence := .notAmong "293i" "/us/usc/t42, leading number 293" UsLaw.Usc.T42.Idx.index 18 1, note := "42 U.S.C. 293i was omitted in the revision of PHSA Title VII." }
+/-- /us/cfr/t29/s1926.12/b/14: 42 U.S.C. 295 was rewritten and no longer has subsection (a)(2)(D). -/
+noncomputable def f_f45de56c55f5 : Fault := { id := "f45de56c55f5", kind := .danglingRef, site := ⟨UsLaw.Cfr.T29.«s1926.12», "b/14", some 33⟩, words := "42 U.S.C. 295(a)(2)(D), 2662(5), 2675(a)(5)", evidence := .missing UsLaw.Usc.T42.«s295» "a/2/D", note := "42 U.S.C. 295 was rewritten and no longer has subsection (a)(2)(D)." }
+/-- /us/cfr/t29/s1926.12/b/43: 42 U.S.C. 295h was replaced and no longer has subsection (b)(2)(E). -/
+noncomputable def f_b1a1a7f2a2b6 : Fault := { id := "b1a1a7f2a2b6", kind := .danglingRef, site := ⟨UsLaw.Cfr.T29.«s1926.12», "b/43", some 75⟩, words := "42 U.S.C. 295h(b)(2)(E)", evidence := .missing UsLaw.Usc.T42.«s295h» "b/2/E", note := "42 U.S.C. 295h was replaced and no longer has subsection (b)(2)(E)." }
+/-- /us/cfr/t29/s1926.12/b/23: 42 U.S.C. 296a was replaced and no longer has subsection (b)(5). -/
+noncomputable def f_8aff18629a5d : Fault := { id := "8aff18629a5d", kind := .danglingRef, site := ⟨UsLaw.Cfr.T29.«s1926.12», "b/23", some 49⟩, words := "42 U.S.C. 296a(b)(5)", evidence := .missing UsLaw.Usc.T42.«s296a» "b/5", note := "42 U.S.C. 296a was replaced and no longer has subsection (b)(5)." }
+/-- /us/cfr/t45/p80/app-Appendix-A-to-Part-80: 42 U.S.C. 297 was repealed. -/
+noncomputable def f_9fa57426fa94 : Fault := { id := "9fa57426fa94", kind := .danglingRef, site := ⟨UsLaw.Cfr.T45.«p80/app-Appendix-A-to-Part-80», "", none⟩, words := "42 U.S.C. 297", evidence := .notAmong "297" "/us/usc/t42, leading number 297" UsLaw.Usc.T42.Idx.index 18 1, note := "42 U.S.C. 297 was repealed." }
+/-- /us/cfr/t45/p80/app-Appendix-A-to-Part-80: 42 U.S.C. 298c-7 was repealed. -/
+noncomputable def f_fafc0da7f6d5 : Fault := { id := "fafc0da7f6d5", kind := .danglingRef, site := ⟨UsLaw.Cfr.T45.«p80/app-Appendix-A-to-Part-80», "", none⟩, words := "42 U.S.C. 298c-7", evidence := .notAmong "298c-7" "/us/usc/t42, leading number 298" UsLaw.Usc.T42.Idx.index 18 1, note := "42 U.S.C. 298c-7 was repealed." }
+/-- /us/cfr/t29/s1926.12/b/34: 42 U.S.C. 299 was replaced and no longer has subsection (b)(4). -/
+noncomputable def f_3af6f40083a9 : Fault := { id := "3af6f40083a9", kind := .danglingRef, site := ⟨UsLaw.Cfr.T29.«s1926.12», "b/34", some 66⟩, words := "42 U.S.C. 299(b)(4)", evidence := .missing UsLaw.Usc.T42.«s299» "b/4", note := "42 U.S.C. 299 was replaced and no longer has subsection (b)(4)." }
+/-- /us/cfr/t24/s58.5/d/1: Typo for 42 U.S.C. 300f et seq. (Safe Drinking Water Act). -/
+noncomputable def f_769223027f7a : Fault := { id := "769223027f7a", kind := .danglingRef, site := ⟨UsLaw.Cfr.T24.«s58.5», "d/1", some 12⟩, words := "42 U.S.C. 201, 300(f)", evidence := .missing UsLaw.Usc.T42.«s300» "f", note := "Typo for 42 U.S.C. 300f et seq. (Safe Drinking Water Act)." }
+/-- /us/cfr/t28/p0/app-Appendix-to-Subpart-Y-of-Part-0/i: Typo for 42 U.S.C. 300f et seq. (Safe Drinking Water Act). -/
+noncomputable def f_06835d764486 : Fault := { id := "06835d764486", kind := .danglingRef, site := ⟨UsLaw.Cfr.T28.«p0/app-Appendix-to-Subpart-Y-of-Part-0», "i", some 39⟩, words := "42 U.S.C. 300(f)", evidence := .missing UsLaw.Usc.T42.«s300» "f", note := "Typo for 42 U.S.C. 300f et seq. (Safe Drinking Water Act)." }
+/-- /us/cfr/t40/s146.3: Typo for 42 U.S.C. 300f et seq. (Safe Drinking Water Act). -/
+noncomputable def f_59583ae53ec6 : Fault := { id := "59583ae53ec6", kind := .danglingRef, site := ⟨UsLaw.Cfr.T40.«s146.3», "", none⟩, words := "42 U.S.C. 300(f)", evidence := .missing UsLaw.Usc.T42.«s300» "f", note := "Typo for 42 U.S.C. 300f et seq. (Safe Drinking Water Act)." }
+/-- /us/cfr/t45/s1321.93/d/5: Uses lowercase (c) instead of uppercase (C) for 42 U.S.C. 3002(24)(C). -/
+noncomputable def f_82105b952d09 : Fault := { id := "82105b952d09", kind := .danglingRef, site := ⟨UsLaw.Cfr.T45.«s1321.93», "d/5", some 28⟩, words := "42 U.S.C. 3002(24)(c)", evidence := .missing UsLaw.Usc.T42.«s3002» "24/c", note := "Uses lowercase (c) instead of uppercase (C) for 42 U.S.C. 3002(24)(C)." }
+/-- /us/cfr/t40/s264.113/e: Cites RCRA section 3004(o) as 42 U.S.C. 3004(o) instead of 42 U.S.C. 6924(o). -/
+noncomputable def f_f518e6e69521 : Fault := { id := "f518e6e69521", kind := .danglingRef, site := ⟨UsLaw.Cfr.T40.«s264.113», "e", some 29⟩, words := "42 U.S.C. 3004(o)", evidence := .notAmong "3004" "/us/usc/t42, leading number 3004" UsLaw.Usc.T42.Idx.index 21 1, note := "Cites RCRA section 3004(o) as 42 U.S.C. 3004(o) instead of 42 U.S.C. 6924(o)." }
+/-- /us/cfr/t40/s264.113/e: Cites RCRA section 3004 as 42 U.S.C. 3004 instead of 42 U.S.C. 6924. -/
+noncomputable def f_6d3a963ee5f7 : Fault := { id := "6d3a963ee5f7", kind := .danglingRef, site := ⟨UsLaw.Cfr.T40.«s264.113», "e", some 29⟩, words := "42 U.S.C. 3004(o)(1) and 3005(j)(1)", evidence := .notAmong "3004" "/us/usc/t42, leading number 3004" UsLaw.Usc.T42.Idx.index 21 1, note := "Cites RCRA section 3004 as 42 U.S.C. 3004 instead of 42 U.S.C. 6924." }
+/-- /us/cfr/t40/s265.113/e: Cites RCRA section 3004 as 42 U.S.C. 3004 instead of 42 U.S.C. 6924. -/
+noncomputable def f_12287c841fba : Fault := { id := "12287c841fba", kind := .danglingRef, site := ⟨UsLaw.Cfr.T40.«s265.113», "e", some 29⟩, words := "42 U.S.C. 3004(o)(1) and 3005(j)(1)", evidence := .notAmong "3004" "/us/usc/t42, leading number 3004" UsLaw.Usc.T42.Idx.index 21 1, note := "Cites RCRA section 3004 as 42 U.S.C. 3004 instead of 42 U.S.C. 6924." }
+/-- /us/cfr/t40/s265.113/e: Cites RCRA section 3004(o)(2) as 42 U.S.C. 3004(o)(2) instead of 42 U.S.C. 6924(o)(2). -/
+noncomputable def f_1f0557bec8e2 : Fault := { id := "1f0557bec8e2", kind := .danglingRef, site := ⟨UsLaw.Cfr.T40.«s265.113», "e", some 29⟩, words := "42 U.S.C. 3004(o)(2)", evidence := .notAmong "3004" "/us/usc/t42, leading number 3004" UsLaw.Usc.T42.Idx.index 21 1, note := "Cites RCRA section 3004(o)(2) as 42 U.S.C. 3004(o)(2) instead of 42 U.S.C. 6924(o)(2)." }
+/-- /us/cfr/t40/s264.113/e: Cites RCRA section 3005 as 42 U.S.C. 3005 instead of 42 U.S.C. 6925. -/
+noncomputable def f_fc1ec3db5134 : Fault := { id := "fc1ec3db5134", kind := .danglingRef, site := ⟨UsLaw.Cfr.T40.«s264.113», "e", some 29⟩, words := "42 U.S.C. 3004(o)(1) and 3005(j)(1)", evidence := .notAmong "3005" "/us/usc/t42, leading number 3005" UsLaw.Usc.T42.Idx.index 21 1, note := "Cites RCRA section 3005 as 42 U.S.C. 3005 instead of 42 U.S.C. 6925." }
+/-- /us/cfr/t40/s265.113/e: Cites RCRA section 3005 as 42 U.S.C. 3005 instead of 42 U.S.C. 6925. -/
+noncomputable def f_30900d2ecc6c : Fault := { id := "30900d2ecc6c", kind := .danglingRef, site := ⟨UsLaw.Cfr.T40.«s265.113», "e", some 29⟩, words := "42 U.S.C. 3004(o)(1) and 3005(j)(1)", evidence := .notAmong "3005" "/us/usc/t42, leading number 3005" UsLaw.Usc.T42.Idx.index 21 1, note := "Cites RCRA section 3005 as 42 U.S.C. 3005 instead of 42 U.S.C. 6925." }
+/-- /us/cfr/t40/s257.1/c/9: Safe Drinking Water Act is 42 U.S.C. 300f et seq., not 3007. -/
+noncomputable def f_8826f50e8133 : Fault := { id := "8826f50e8133", kind := .danglingRef, site := ⟨UsLaw.Cfr.T40.«s257.1», "c/9", some 13⟩, words := "42 U.S.C. 3007", evidence := .notAmong "3007" "/us/usc/t42, leading number 3007" UsLaw.Usc.T42.Idx.index 21 1, note := "Safe Drinking Water Act is 42 U.S.C. 300f et seq., not 3007." }
+/-- /us/cfr/t42/s137.290/a/17: Uppercase F instead of lowercase f in 42 U.S.C. 300f. -/
+noncomputable def f_46c9ca8511f1 : Fault := { id := "46c9ca8511f1", kind := .danglingRef, site := ⟨UsLaw.Cfr.T42.«s137.290», "a/17", some 17⟩, words := "42 U.S.C. 300F", evidence := .notAmong "300F" "/us/usc/t42, leading number 300" UsLaw.Usc.T42.Idx.index 19 3, note := "Uppercase F instead of lowercase f in 42 U.S.C. 300f." }
+/-- /us/cfr/t32/s536.46/f: 42 U.S.C. 300aa-9 does not exist; the program begins at 42 U.S.C. 300aa-10. -/
+noncomputable def f_d7e2bbc74ac0 : Fault := { id := "d7e2bbc74ac0", kind := .danglingRef, site := ⟨UsLaw.Cfr.T32.«s536.46», "f", some 5⟩, words := "42 U.S.C. 300aa-9 through 300aa-19", evidence := .notAmong "300aa-9" "/us/usc/t42, leading number 300" UsLaw.Usc.T42.Idx.index 19 3, note := "42 U.S.C. 300aa-9 does not exist; the program begins at 42 U.S.C. 300aa-10." }
+/-- /us/cfr/t26/s54.9802-2/a/2: 42 U.S.C. 300gg-21(b) was amended by the ACA and no longer has (1)(B). -/
+noncomputable def f_bfdd914c05d6 : Fault := { id := "bfdd914c05d6", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s54.9802-2», "a/2", some 2⟩, words := "42 U.S.C. 300gg-2 and 300gg-21(b)(1)(B)", evidence := .missing UsLaw.Usc.T42.«s300gg–21» "b/1/B", note := "42 U.S.C. 300gg-21(b) was amended by the ACA and no longer has (1)(B)." }
+/-- /us/cfr/t20/s1002.5/l: 42 U.S.C. 300hh-11(e)(3) was redesignated as (d)(3). -/
+noncomputable def f_17ab65159665 : Fault := { id := "17ab65159665", kind := .danglingRef, site := ⟨UsLaw.Cfr.T20.«s1002.5», "l", some 19⟩, words := "42 U.S.C. 300hh-11(e)(3)", evidence := .missing UsLaw.Usc.T42.«s300hh–11» "e/3", note := "42 U.S.C. 300hh-11(e)(3) was redesignated as (d)(3)." }
+/-- /us/cfr/t20/s1002.86/a: 42 U.S.C. 300hh-11(e)(3)(B) was redesignated as (d)(3)(B). -/
+noncomputable def f_bc79514a88e8 : Fault := { id := "bc79514a88e8", kind := .danglingRef, site := ⟨UsLaw.Cfr.T20.«s1002.86», "a", some 0⟩, words := "42 U.S.C. 300hh-11(e)(3)(B)", evidence := .missing UsLaw.Usc.T42.«s300hh–11» "e/3/B", note := "42 U.S.C. 300hh-11(e)(3)(B) was redesignated as (d)(3)(B)." }
+/-- /us/cfr/t5/p900/app-Appendix-A-to-Subpart-F-of-Part-900: 42 U.S.C. 302(a)(5) has no subparagraph (A) in the current Code. -/
+noncomputable def f_f961816f5e56 : Fault := { id := "f961816f5e56", kind := .danglingRef, site := ⟨UsLaw.Cfr.T5.«p900/app-Appendix-A-to-Subpart-F-of-Part-900», "", none⟩, words := "42 U.S.C. 302(a)(5)(A)", evidence := .missing UsLaw.Usc.T42.«s302» "a/5/A", note := "42 U.S.C. 302(a)(5) has no subparagraph (A) in the current Code." }
+/-- /us/cfr/t45/s1321.9/c/2/ii: 42 U.S.C. 3030s-2 has no subsection (h)(2); section 373 of the Act is 42 U.S.C. 3030s-1. -/
+noncomputable def f_10af19d16d87 : Fault := { id := "10af19d16d87", kind := .danglingRef, site := ⟨UsLaw.Cfr.T45.«s1321.9», "c/2/ii", some 20⟩, words := "42 U.S.C. 3030s-2(h)(2)", evidence := .missing UsLaw.Usc.T42.«s3030s–2» "h/2", note := "42 U.S.C. 3030s-2 has no subsection (h)(2); section 373 of the Act is 42 U.S.C. 3030s-1." }
 
 /-- Every fault in this file sits on an existing provision, and its evidence checks. -/
-theorem ok0 : [f_aab4c3deb63c, f_0e7501556d1f, f_1bf8f91f95c1, f_9185ff288141, f_50ea4b74551c, f_0fd6e32d746c, f_1698f11df62c, f_65fa78c287b4, f_8040c34ca19f, f_6d994a8946f5].all Fault.ok = true := by decide +kernel
-theorem ok1 : [f_507b3bc10332, f_9c64f5469210, f_0e15c1eed795, f_2d9d7634d316, f_d70f2516e37a, f_51a11341df02, f_1f29ee74a1dc, f_cf12dda5a099, f_fb365be19a88, f_0539a866e5c5].all Fault.ok = true := by decide +kernel
-theorem ok2 : [f_f74006988a8f, f_279ff6888952, f_408a761928a2, f_501720028a7b, f_df50d0a72f8c, f_f43ebddea7c5, f_8c904a5ceae2, f_29baeb3b4b57, f_cbd91554728b, f_b9a0371d1985].all Fault.ok = true := by decide +kernel
-theorem ok3 : [f_ed6a01cc35b7, f_549f41fba614, f_51705822e1e9, f_b50a1a77b2f5, f_69c95df5cb01, f_f5213b71f28d, f_f282c0a23816, f_fe194690da69, f_7a7b92b0e281, f_d58d2127f32a].all Fault.ok = true := by decide +kernel
-theorem ok4 : [f_7c1ef6fba242, f_a9266a643219, f_d9f6e55b45dc, f_e07aee0d918a, f_d73996939f40, f_2cfff56a26e2, f_2dbc1317dc0a, f_d6a0adaa36d9, f_24b9008c2797, f_0d2bc59ef075].all Fault.ok = true := by decide +kernel
-theorem ok5 : [f_2884a3985c47, f_413fcde14252, f_3be8f847c6c4, f_a92035ec4668, f_1010f08438df, f_d2d3884b0e7e, f_0f22cf6c4cfd, f_af8063927cad, f_5e4353290acd, f_75ed0543697c].all Fault.ok = true := by decide +kernel
-theorem ok6 : [f_a55b6b3111cb, f_a75997030333, f_8bdd2dd4eb5e, f_3b63f917d829, f_d50a5261d363, f_4a1c18a5b256, f_465eceaaf959, f_efdab9c237d7, f_c1727eb42853, f_008a88cb31ac].all Fault.ok = true := by decide +kernel
-theorem ok7 : [f_4f32cd6228a5, f_2ce7d5fef4ea, f_2906e5360618, f_3dd0edbabcad, f_90919621dd06, f_765c2bc9392f, f_3795a83208df, f_f868a2f63fa5, f_ff716e8f4571, f_f2860152d695].all Fault.ok = true := by decide +kernel
-theorem ok8 : [f_6b0b73512a6f, f_6064ccd05265, f_515403281383, f_5f23f34aa3fe, f_b8d369f005f4, f_9003faabc959, f_d6494ca3c5b5, f_3d5715463f85, f_711f59b0a861, f_9bedde1522ce].all Fault.ok = true := by decide +kernel
-theorem ok9 : [f_bf5f257a9da6, f_60cdf124ee54, f_75526ba7b4cf, f_0d58c995ef4e, f_e7fe5a56f0fd, f_ca68faae850a, f_341898fb6b78, f_3e9f394bea92, f_27b2e9e894db, f_dd0395a4ce7c].all Fault.ok = true := by decide +kernel
-noncomputable def all : List Fault := [f_aab4c3deb63c, f_0e7501556d1f, f_1bf8f91f95c1, f_9185ff288141, f_50ea4b74551c, f_0fd6e32d746c, f_1698f11df62c, f_65fa78c287b4, f_8040c34ca19f, f_6d994a8946f5, f_507b3bc10332, f_9c64f5469210, f_0e15c1eed795, f_2d9d7634d316, f_d70f2516e37a, f_51a11341df02, f_1f29ee74a1dc, f_cf12dda5a099, f_fb365be19a88, f_0539a866e5c5, f_f74006988a8f, f_279ff6888952, f_408a761928a2, f_501720028a7b, f_df50d0a72f8c, f_f43ebddea7c5, f_8c904a5ceae2, f_29baeb3b4b57, f_cbd91554728b, f_b9a0371d1985, f_ed6a01cc35b7, f_549f41fba614, f_51705822e1e9, f_b50a1a77b2f5, f_69c95df5cb01, f_f5213b71f28d, f_f282c0a23816, f_fe194690da69, f_7a7b92b0e281, f_d58d2127f32a, f_7c1ef6fba242, f_a9266a643219, f_d9f6e55b45dc, f_e07aee0d918a, f_d73996939f40, f_2cfff56a26e2, f_2dbc1317dc0a, f_d6a0adaa36d9, f_24b9008c2797, f_0d2bc59ef075, f_2884a3985c47, f_413fcde14252, f_3be8f847c6c4, f_a92035ec4668, f_1010f08438df, f_d2d3884b0e7e, f_0f22cf6c4cfd, f_af8063927cad, f_5e4353290acd, f_75ed0543697c, f_a55b6b3111cb, f_a75997030333, f_8bdd2dd4eb5e, f_3b63f917d829, f_d50a5261d363, f_4a1c18a5b256, f_465eceaaf959, f_efdab9c237d7, f_c1727eb42853, f_008a88cb31ac, f_4f32cd6228a5, f_2ce7d5fef4ea, f_2906e5360618, f_3dd0edbabcad, f_90919621dd06, f_765c2bc9392f, f_3795a83208df, f_f868a2f63fa5, f_ff716e8f4571, f_f2860152d695, f_6b0b73512a6f, f_6064ccd05265, f_515403281383, f_5f23f34aa3fe, f_b8d369f005f4, f_9003faabc959, f_d6494ca3c5b5, f_3d5715463f85, f_711f59b0a861, f_9bedde1522ce, f_bf5f257a9da6, f_60cdf124ee54, f_75526ba7b4cf, f_0d58c995ef4e, f_e7fe5a56f0fd, f_ca68faae850a, f_341898fb6b78, f_3e9f394bea92, f_27b2e9e894db, f_dd0395a4ce7c]
+theorem ok0 : [f_e3bb29117b90, f_29070253a8ae, f_454de6c75364, f_c28e5d6c00da, f_45066ce67423, f_a19843b9d281, f_f22f4b0304ec, f_3e1066e59bd7, f_d137e4d87ff7, f_b69f3344e8d8].all Fault.ok = true := by decide +kernel
+theorem ok1 : [f_c6556a60dea2, f_2d94b5080eda, f_592be7176919, f_c8e283ccc0f3, f_a7f28be93d76, f_485451ab749c, f_f15504ef1000, f_d5648440c2b3, f_d70cf110588a, f_477c71840ce7].all Fault.ok = true := by decide +kernel
+theorem ok2 : [f_fc50a1d49502, f_439cf461120e, f_7058c15e77a0, f_c25f676422a3, f_94d3812d5058, f_57cb693e04fb, f_891420532ac4, f_0b86236f14c4, f_f0497412d21d, f_51a0ef3dd089].all Fault.ok = true := by decide +kernel
+theorem ok3 : [f_0d0294aa6f3b, f_ef4409516aba, f_59ff0453596d, f_590efd91fd82, f_deac5293126f, f_4d544c1d3a7b, f_50cbc7b112cd, f_40b1cc67a487, f_822c05dc80e2, f_1cfaac89e31e].all Fault.ok = true := by decide +kernel
+theorem ok4 : [f_6a7a44900545, f_475fd72db172, f_14305b29e199, f_c2793d4f6cfe, f_0e64cb5a52ba, f_0798cbecb041, f_f2d33790559e, f_c5ee46d7523d, f_581ee70dff10, f_6149d767e892].all Fault.ok = true := by decide +kernel
+theorem ok5 : [f_a9fa3216bc3f, f_69027cebe826, f_69b17134642d, f_0e322b13e02e, f_736c0c7214dc, f_5d45ee3a90e6, f_23b46eb42f01, f_8169562c67b8, f_1762a9cad9cb, f_8146af52eeaa].all Fault.ok = true := by decide +kernel
+theorem ok6 : [f_f8eb43bc0b18, f_4d705baba42e, f_853431c2aa45, f_bba90fc37788, f_55fd5e3983c2, f_9ecb315812a5, f_b1d3ea958147, f_9abea5638059, f_7559d1bc4e63, f_9786cc45e0b3].all Fault.ok = true := by decide +kernel
+theorem ok7 : [f_61b2b829d1dd, f_ab5f5c6c6f8d, f_05ba3c9371b2, f_473e898fbe8a, f_8ffcce50b7dd, f_0f6b1e2aaa12, f_f45de56c55f5, f_b1a1a7f2a2b6, f_8aff18629a5d, f_9fa57426fa94].all Fault.ok = true := by decide +kernel
+theorem ok8 : [f_fafc0da7f6d5, f_3af6f40083a9, f_769223027f7a, f_06835d764486, f_59583ae53ec6, f_82105b952d09, f_f518e6e69521, f_6d3a963ee5f7, f_12287c841fba, f_1f0557bec8e2].all Fault.ok = true := by decide +kernel
+theorem ok9 : [f_fc1ec3db5134, f_30900d2ecc6c, f_8826f50e8133, f_46c9ca8511f1, f_d7e2bbc74ac0, f_bfdd914c05d6, f_17ab65159665, f_bc79514a88e8, f_f961816f5e56, f_10af19d16d87].all Fault.ok = true := by decide +kernel
+noncomputable def all : List Fault := [f_e3bb29117b90, f_29070253a8ae, f_454de6c75364, f_c28e5d6c00da, f_45066ce67423, f_a19843b9d281, f_f22f4b0304ec, f_3e1066e59bd7, f_d137e4d87ff7, f_b69f3344e8d8, f_c6556a60dea2, f_2d94b5080eda, f_592be7176919, f_c8e283ccc0f3, f_a7f28be93d76, f_485451ab749c, f_f15504ef1000, f_d5648440c2b3, f_d70cf110588a, f_477c71840ce7, f_fc50a1d49502, f_439cf461120e, f_7058c15e77a0, f_c25f676422a3, f_94d3812d5058, f_57cb693e04fb, f_891420532ac4, f_0b86236f14c4, f_f0497412d21d, f_51a0ef3dd089, f_0d0294aa6f3b, f_ef4409516aba, f_59ff0453596d, f_590efd91fd82, f_deac5293126f, f_4d544c1d3a7b, f_50cbc7b112cd, f_40b1cc67a487, f_822c05dc80e2, f_1cfaac89e31e, f_6a7a44900545, f_475fd72db172, f_14305b29e199, f_c2793d4f6cfe, f_0e64cb5a52ba, f_0798cbecb041, f_f2d33790559e, f_c5ee46d7523d, f_581ee70dff10, f_6149d767e892, f_a9fa3216bc3f, f_69027cebe826, f_69b17134642d, f_0e322b13e02e, f_736c0c7214dc, f_5d45ee3a90e6, f_23b46eb42f01, f_8169562c67b8, f_1762a9cad9cb, f_8146af52eeaa, f_f8eb43bc0b18, f_4d705baba42e, f_853431c2aa45, f_bba90fc37788, f_55fd5e3983c2, f_9ecb315812a5, f_b1d3ea958147, f_9abea5638059, f_7559d1bc4e63, f_9786cc45e0b3, f_61b2b829d1dd, f_ab5f5c6c6f8d, f_05ba3c9371b2, f_473e898fbe8a, f_8ffcce50b7dd, f_0f6b1e2aaa12, f_f45de56c55f5, f_b1a1a7f2a2b6, f_8aff18629a5d, f_9fa57426fa94, f_fafc0da7f6d5, f_3af6f40083a9, f_769223027f7a, f_06835d764486, f_59583ae53ec6, f_82105b952d09, f_f518e6e69521, f_6d3a963ee5f7, f_12287c841fba, f_1f0557bec8e2, f_fc1ec3db5134, f_30900d2ecc6c, f_8826f50e8133, f_46c9ca8511f1, f_d7e2bbc74ac0, f_bfdd914c05d6, f_17ab65159665, f_bc79514a88e8, f_f961816f5e56, f_10af19d16d87]
 /-- These faults are proved from the official structure (their evidence is of a proving kind, and checks above), not merely recorded. -/
-theorem proved : [f_aab4c3deb63c, f_0e7501556d1f, f_1bf8f91f95c1, f_9185ff288141, f_50ea4b74551c, f_0fd6e32d746c, f_1698f11df62c, f_65fa78c287b4, f_8040c34ca19f, f_6d994a8946f5, f_507b3bc10332, f_9c64f5469210, f_0e15c1eed795, f_2d9d7634d316, f_d70f2516e37a, f_51a11341df02, f_1f29ee74a1dc, f_cf12dda5a099, f_fb365be19a88, f_0539a866e5c5, f_f74006988a8f, f_279ff6888952, f_408a761928a2, f_501720028a7b, f_df50d0a72f8c, f_f43ebddea7c5, f_8c904a5ceae2, f_29baeb3b4b57, f_cbd91554728b, f_b9a0371d1985, f_ed6a01cc35b7, f_549f41fba614, f_51705822e1e9, f_b50a1a77b2f5, f_69c95df5cb01, f_f5213b71f28d, f_f282c0a23816, f_fe194690da69, f_7a7b92b0e281, f_d58d2127f32a, f_7c1ef6fba242, f_a9266a643219, f_d9f6e55b45dc, f_e07aee0d918a, f_d73996939f40, f_2cfff56a26e2, f_2dbc1317dc0a, f_d6a0adaa36d9, f_24b9008c2797, f_0d2bc59ef075, f_2884a3985c47, f_413fcde14252, f_3be8f847c6c4, f_a92035ec4668, f_1010f08438df, f_d2d3884b0e7e, f_0f22cf6c4cfd, f_af8063927cad, f_5e4353290acd, f_75ed0543697c, f_a55b6b3111cb, f_a75997030333, f_8bdd2dd4eb5e, f_3b63f917d829, f_d50a5261d363, f_4a1c18a5b256, f_465eceaaf959, f_efdab9c237d7, f_c1727eb42853, f_008a88cb31ac, f_4f32cd6228a5, f_2ce7d5fef4ea, f_2906e5360618, f_3dd0edbabcad, f_90919621dd06, f_765c2bc9392f, f_3795a83208df, f_f868a2f63fa5, f_ff716e8f4571, f_f2860152d695, f_6b0b73512a6f, f_6064ccd05265, f_515403281383, f_5f23f34aa3fe, f_b8d369f005f4, f_9003faabc959, f_d6494ca3c5b5, f_3d5715463f85, f_711f59b0a861, f_9bedde1522ce, f_bf5f257a9da6, f_60cdf124ee54, f_75526ba7b4cf, f_0d58c995ef4e, f_e7fe5a56f0fd, f_ca68faae850a, f_341898fb6b78, f_3e9f394bea92, f_27b2e9e894db, f_dd0395a4ce7c].all (fun f => f.evidence.proves) = true := by decide +kernel
+theorem proved : [f_e3bb29117b90, f_29070253a8ae, f_454de6c75364, f_c28e5d6c00da, f_45066ce67423, f_a19843b9d281, f_f22f4b0304ec, f_3e1066e59bd7, f_d137e4d87ff7, f_b69f3344e8d8, f_c6556a60dea2, f_2d94b5080eda, f_592be7176919, f_c8e283ccc0f3, f_a7f28be93d76, f_485451ab749c, f_f15504ef1000, f_d5648440c2b3, f_d70cf110588a, f_477c71840ce7, f_fc50a1d49502, f_439cf461120e, f_7058c15e77a0, f_c25f676422a3, f_94d3812d5058, f_57cb693e04fb, f_891420532ac4, f_0b86236f14c4, f_f0497412d21d, f_51a0ef3dd089, f_0d0294aa6f3b, f_ef4409516aba, f_59ff0453596d, f_590efd91fd82, f_deac5293126f, f_4d544c1d3a7b, f_50cbc7b112cd, f_40b1cc67a487, f_822c05dc80e2, f_1cfaac89e31e, f_6a7a44900545, f_475fd72db172, f_14305b29e199, f_c2793d4f6cfe, f_0e64cb5a52ba, f_0798cbecb041, f_f2d33790559e, f_c5ee46d7523d, f_581ee70dff10, f_6149d767e892, f_a9fa3216bc3f, f_69027cebe826, f_69b17134642d, f_0e322b13e02e, f_736c0c7214dc, f_5d45ee3a90e6, f_23b46eb42f01, f_8169562c67b8, f_1762a9cad9cb, f_8146af52eeaa, f_f8eb43bc0b18, f_4d705baba42e, f_853431c2aa45, f_bba90fc37788, f_55fd5e3983c2, f_9ecb315812a5, f_b1d3ea958147, f_9abea5638059, f_7559d1bc4e63, f_9786cc45e0b3, f_61b2b829d1dd, f_ab5f5c6c6f8d, f_05ba3c9371b2, f_473e898fbe8a, f_8ffcce50b7dd, f_0f6b1e2aaa12, f_f45de56c55f5, f_b1a1a7f2a2b6, f_8aff18629a5d, f_9fa57426fa94, f_fafc0da7f6d5, f_3af6f40083a9, f_769223027f7a, f_06835d764486, f_59583ae53ec6, f_82105b952d09, f_f518e6e69521, f_6d3a963ee5f7, f_12287c841fba, f_1f0557bec8e2, f_fc1ec3db5134, f_30900d2ecc6c, f_8826f50e8133, f_46c9ca8511f1, f_d7e2bbc74ac0, f_bfdd914c05d6, f_17ab65159665, f_bc79514a88e8, f_f961816f5e56, f_10af19d16d87].all (fun f => f.evidence.proves) = true := by decide +kernel
 
 end UsLaw.Faults.Cfr.DanglingRef.F97

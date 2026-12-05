@@ -1,19 +1,38 @@
 import UsLaw.Kernel.Norm
+import UsLaw.Cfr.T29.A0
 import UsLaw.Cfr.T29.S0
+import UsLaw.Cfr.T29.S1
+import UsLaw.Cfr.T29.S10
+import UsLaw.Cfr.T29.S11
+import UsLaw.Cfr.T29.S14
+import UsLaw.Cfr.T29.S15
+import UsLaw.Cfr.T29.S16
+import UsLaw.Cfr.T29.S17
+import UsLaw.Cfr.T29.S18
+import UsLaw.Cfr.T29.S23
+import UsLaw.Cfr.T29.S3
+import UsLaw.Cfr.T29.S4
+import UsLaw.Cfr.T29.S5
 import UsLaw.Cfr.T29.S6
-import UsLaw.Usc.T18.S1
+import UsLaw.Cfr.T29.S7
+import UsLaw.Cfr.T29.S8
+import UsLaw.Cfr.T41.S10
+import UsLaw.Cfr.T46.S18
+import UsLaw.Usc.T18.S0
 import UsLaw.Usc.T23.S0
-import UsLaw.Usc.T25.S1
-import UsLaw.Usc.T26.S1
 import UsLaw.Usc.T29.S0
+import UsLaw.Usc.T29.S1
 import UsLaw.Usc.T31.S0
 import UsLaw.Usc.T31.S1
 import UsLaw.Usc.T40.S0
 import UsLaw.Usc.T41.S0
-import UsLaw.Usc.T42.S9
+import UsLaw.Usc.T42.S1
+import UsLaw.Usc.T42.S12
+import UsLaw.Usc.T42.S13
 import UsLaw.Usc.T44.S0
 import UsLaw.Usc.T5.S0
-import UsLaw.Usc.T5.S1
+import UsLaw.Usc.T5.S2
+import UsLaw.Usc.T7.S0
 
 namespace UsLaw.Rules.Cfr.T29.N0
 open UsLaw
@@ -44,9 +63,9 @@ noncomputable def c_p10_app_Appendix_A_to_29_CFR_Part_10 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T29.«p10/app-Appendix-A-to-29-CFR-Part-10», "g/4", some 21⟩, rules := [{ kind := .duty, who := "contractor", what := "permit Wage and Hour Division to conduct investigations", quote := "The contractor shall permit authorized representatives" }] },
       { loc := ⟨UsLaw.Cfr.T29.«p10/app-Appendix-A-to-29-CFR-Part-10», "g/5", some 22⟩, rules := [{ kind := .effect, who := "contractor", what := "preserve other statutory payroll and recordkeeping obligations", quote := "Nothing in this clause limits or" }] },
       { loc := ⟨UsLaw.Cfr.T29.«p10/app-Appendix-A-to-29-CFR-Part-10», "h", some 23⟩, rules := [{ kind := .duty, who := "contractor", what := "insert clause in subcontracts and ensure lower-tier compliance", refs := [⟨UsLaw.Cfr.T29.«s10.2», "", none⟩], quote := "shall insert this clause in all" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«p10/app-Appendix-A-to-29-CFR-Part-10», "h/i/1", some 25⟩, rules := [{ kind := .duty, who := "contractor", what := "certify eligibility to receive Government contracts", refs := [⟨UsLaw.Cfr.T29.«s5.12», "a/1", some 1⟩], quote := "contractor (and officials thereof) certifies that" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«p10/app-Appendix-A-to-29-CFR-Part-10», "h/i/2", some 26⟩, rules := [{ kind := .prohibition, who := "contractor", what := "subcontract to any person or firm ineligible for Federal contracts", quote := "No part of this contract shall" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«p10/app-Appendix-A-to-29-CFR-Part-10», "h/i/3", some 27⟩, rules := [{ kind := .penalty, who := "violator", what := "penalize false statements under 18 U.S.C. 1001", refs := [⟨UsLaw.Usc.T18.«s1001», "", none⟩], quote := "The penalty for making false statements" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p10/app-Appendix-A-to-29-CFR-Part-10», "i/1", some 25⟩, rules := [{ kind := .duty, who := "contractor", what := "certify eligibility to receive Government contracts", refs := [⟨UsLaw.Cfr.T29.«s5.12», "a/1", some 1⟩], quote := "contractor (and officials thereof) certifies that" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p10/app-Appendix-A-to-29-CFR-Part-10», "i/2", some 26⟩, rules := [{ kind := .prohibition, who := "contractor", what := "subcontract to any person or firm ineligible for Federal contracts", quote := "No part of this contract shall" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p10/app-Appendix-A-to-29-CFR-Part-10», "i/3", some 27⟩, rules := [{ kind := .penalty, who := "violator", what := "penalize false statements under 18 U.S.C. 1001", refs := [⟨UsLaw.Usc.T18.«s1001», "", none⟩], quote := "The penalty for making false statements" }] },
       { loc := ⟨UsLaw.Cfr.T29.«p10/app-Appendix-A-to-29-CFR-Part-10», "j", some 28⟩, rules := [{ kind := .permission, who := "contractor", what := "take partial tip credit against wage payment obligation", cond := ["employee receives tips equal to credit taken"], refs := [⟨UsLaw.Usc.T29.«s203», "t", some 62⟩, ⟨UsLaw.Cfr.T29.«p10/app-Appendix-A-to-29-CFR-Part-10», "j/1", some 29⟩, ⟨UsLaw.Cfr.T29.«p10/app-Appendix-A-to-29-CFR-Part-10», "j/2", some 30⟩, ⟨UsLaw.Cfr.T29.«p10/app-Appendix-A-to-29-CFR-Part-10», "j/3", some 31⟩, ⟨UsLaw.Cfr.T29.«p10/app-Appendix-A-to-29-CFR-Part-10», "j/4", some 32⟩], quote := "the contractor may take a partial" }] },
       { loc := ⟨UsLaw.Cfr.T29.«p10/app-Appendix-A-to-29-CFR-Part-10», "j/1", some 29⟩, rules := [{ kind := .duty, who := "employer", what := "inform tipped employee in advance of tip credit use", quote := "The employer must inform the tipped" }] },
       { loc := ⟨UsLaw.Cfr.T29.«p10/app-Appendix-A-to-29-CFR-Part-10», "j/2", some 30⟩, rules := [{ kind := .duty, who := "employer", what := "inform tipped employee of cash wage and tip credit amount", quote := "The employer must inform the tipped employee" }] },
@@ -56,6 +75,1232 @@ noncomputable def c_p10_app_Appendix_A_to_29_CFR_Part_10 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T29.«p10/app-Appendix-A-to-29-CFR-Part-10», "l", some 34⟩, rules := [{ kind := .procedure, who := "Department of Labor", what := "resolve labor standards disputes under 29 CFR part 10 procedures", quote := "Disputes related to the application of" }] },
       { loc := ⟨UsLaw.Cfr.T29.«p10/app-Appendix-A-to-29-CFR-Part-10», "m", some 35⟩, rules := [{ kind := .duty, who := "contractor", what := "notify workers of applicable minimum wage rate", quote := "The contractor must notify all workers" }] }],
     worded := [none, some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35] }
+
+noncomputable def c_p13_app_Appendix_A_to_Part_13 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p13/app-Appendix-A-to-Part-13»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p13/app-Appendix-A-to-Part-13», "", none⟩, rules := [{ kind := .duty, who := "contracting agency", what := "include clause in every covered contract and solicitation", exc := ["procurement contracts subject to FAR"], quote := "shall be included by the contracting agency" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p13/app-Appendix-A-to-Part-13», "a", some 0⟩, rules := [{ kind := .effect, who := "this contract", what := "subject to Executive Order 13706 and part 13", quote := "This contract is subject to Executive Order" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p13/app-Appendix-A-to-Part-13», "b/1", some 2⟩, rules := [{ kind := .duty, who := "contractor", what := "permit employees to earn paid sick leave", amt := "1 hour per 30 hours worked", refs := [⟨UsLaw.Cfr.T29.«s13.2», "", none⟩, ⟨UsLaw.Cfr.T29.«s13.5», "", none⟩, ⟨UsLaw.Cfr.T29.«s13.6», "", none⟩], quote := "permit each employee (as defined in 29" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p13/app-Appendix-A-to-Part-13», "b/2", some 3⟩, rules := [{ kind := .duty, who := "contractor", what := "provide paid sick leave free and clear when due", when := "within one pay period after end of regular pay period", refs := [⟨UsLaw.Cfr.T29.«s13.24», "", none⟩], quote := "provide paid sick leave to all employees" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p13/app-Appendix-A-to-Part-13», "b/3", some 4⟩, rules := [{ kind := .duty, who := "prime contractor and upper-tier subcontractor", what := "ensure lower-tier subcontractor compliance", quote := "shall be responsible for the compliance" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p13/app-Appendix-A-to-Part-13», "c", some 5⟩, rules := [{ kind := .duty, who := "contracting officer", what := "withhold accrued payments to pay employees for violations", quote := "withhold or cause to be withheld from" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p13/app-Appendix-A-to-Part-13», "d", some 6⟩, rules := [{ kind := .power, who := "contracting agency", what := "suspend payments terminate contract or pursue debarment", refs := [⟨UsLaw.Cfr.T29.«s13.52», "", none⟩], quote := "take action to cause suspension of any" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p13/app-Appendix-A-to-Part-13», "e", some 7⟩, rules := [{ kind := .prohibition, who := "contractor", what := "receive credit toward prevailing wage or fringe obligations", quote := "may not receive credit toward its prevailing" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p13/app-Appendix-A-to-Part-13», "f", some 8⟩, rules := [{ kind := .effect, who := "Executive Order 13706 or part 13", what := "does not supersede law or agreement providing greater leave", quote := "Nothing in Executive Order 13706 or" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p13/app-Appendix-A-to-Part-13», "g/1", some 10⟩, rules := [{ kind := .duty, who := "contractor", what := "make and maintain specified records for three years", when := "for no less than 3 years", quote := "must make and maintain, for no less" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p13/app-Appendix-A-to-Part-13», "g/1/i", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p13/app-Appendix-A-to-Part-13», "g/1/ii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p13/app-Appendix-A-to-Part-13», "g/1/iii", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p13/app-Appendix-A-to-Part-13», "g/1/iv", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p13/app-Appendix-A-to-Part-13», "g/1/v", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p13/app-Appendix-A-to-Part-13», "g/1/vi", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p13/app-Appendix-A-to-Part-13», "g/1/vii", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p13/app-Appendix-A-to-Part-13», "g/1/viii", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p13/app-Appendix-A-to-Part-13», "g/1/ix", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p13/app-Appendix-A-to-Part-13», "g/1/x", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p13/app-Appendix-A-to-Part-13», "g/1/xi", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p13/app-Appendix-A-to-Part-13», "g/1/xii", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p13/app-Appendix-A-to-Part-13», "g/1/xiii", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p13/app-Appendix-A-to-Part-13», "g/1/xiv", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p13/app-Appendix-A-to-Part-13», "g/1/xv", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p13/app-Appendix-A-to-Part-13», "g/2/i", some 27⟩, rules := [{ kind := .duty, who := "contractor", what := "keep records segregating covered and non-covered work", cond := ["wishes to distinguish covered and non-covered work"], quote := "must keep records or other proof reflecting" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p13/app-Appendix-A-to-Part-13», "g/2/ii", some 28⟩, rules := [{ kind := .duty, who := "contractor", what := "keep proof of verifiable information for estimates", cond := ["estimates covered hours worked"], refs := [⟨UsLaw.Cfr.T29.«s13.5», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T29.«s13.5», "a/1/iii", some 4⟩], quote := "must keep records or other proof of" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p13/app-Appendix-A-to-Part-13», "g/3", some 29⟩, rules := [{ kind := .exemption, who := "contractor", what := "excused from keeping daily and weekly hours records", cond := ["not obligated under FLSA SCA or DBA"], refs := [⟨UsLaw.Cfr.T29.«s13.5», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T29.«p13/app-Appendix-A-to-Part-13», "g/1/iv", some 14⟩], quote := "excused from the requirement in paragraph (1)(d)" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p13/app-Appendix-A-to-Part-13», "g/4/i", some 31⟩, rules := [{ kind := .duty, who := "contractor", what := "maintain medical and violence records confidentially in separate files", quote := "shall be maintained as confidential records in" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p13/app-Appendix-A-to-Part-13», "g/4/ii", some 32⟩, rules := [{ kind := .duty, who := "contractor", what := "maintain records in compliance with GINA Rehabilitation Act ADA", cond := ["GINA Rehabilitation Act or ADA apply"], refs := [⟨UsLaw.Cfr.T29.«s1635.9», "", none⟩, ⟨UsLaw.Cfr.T41.«s60-741.23», "d", some 8⟩, ⟨UsLaw.Cfr.T29.«s1630.14», "c/1", some 9⟩], quote := "must also be maintained in compliance with" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p13/app-Appendix-A-to-Part-13», "g/4/iii", some 33⟩, rules := [{ kind := .prohibition, who := "contractor", what := "disclose verification documentation without consent", exc := ["employee consents", "disclosure required by law"], refs := [⟨UsLaw.Cfr.T29.«s13.5», "c/1/iv", some 21⟩, ⟨UsLaw.Cfr.T29.«s13.5», "e/1/ii", some 43⟩], quote := "shall not disclose any documentation used to" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p13/app-Appendix-A-to-Part-13», "g/5", some 34⟩, rules := [{ kind := .duty, who := "contractor", what := "permit Wage and Hour Division to conduct employee interviews", quote := "permit authorized representatives of the Wage and" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p13/app-Appendix-A-to-Part-13», "g/6", some 35⟩, rules := [{ kind := .effect, who := "contract clause", what := "does not limit other recordkeeping obligations", quote := "Nothing in this contract clause limits or" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p13/app-Appendix-A-to-Part-13», "h", some 36⟩, rules := [{ kind := .duty, who := "contractor", what := "insert clause in covered subcontracts", refs := [⟨UsLaw.Cfr.T29.«s13.2», "", none⟩], quote := "shall insert this clause in all of" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p13/app-Appendix-A-to-Part-13», "i/1", some 38⟩, rules := [{ kind := .duty, who := "contractor", what := "certify non-ineligibility for Government contract awards", refs := [⟨UsLaw.Cfr.T29.«s5.12», "a/1", some 1⟩], quote := "certifies that neither it (nor he or" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p13/app-Appendix-A-to-Part-13», "i/2", some 39⟩, rules := [{ kind := .prohibition, who := "contractor", what := "subcontract to persons or firms on SAM ineligibility list", quote := "No part of this contract shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p13/app-Appendix-A-to-Part-13», "i/3", some 40⟩, rules := [{ kind := .penalty, who := "violator", what := "prescribed under 18 U.S.C. 1001 for false statements", refs := [⟨UsLaw.Usc.T18.«s1001», "", none⟩], quote := "penalty for making false statements is prescribed" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p13/app-Appendix-A-to-Part-13», "j/1", some 42⟩, rules := [{ kind := .prohibition, who := "contractor", what := "interfere with employee accrual or use of leave", quote := "may not in any manner interfere with" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p13/app-Appendix-A-to-Part-13», "j/2", some 43⟩, rules := [{ kind := .prohibition, who := "contractor", what := "discharge or discriminate against employee for protected activities", refs := [⟨UsLaw.Cfr.T29.«p13/app-Appendix-A-to-Part-13», "j/2/i", some 44⟩, ⟨UsLaw.Cfr.T29.«p13/app-Appendix-A-to-Part-13», "j/2/ii", some 45⟩, ⟨UsLaw.Cfr.T29.«p13/app-Appendix-A-to-Part-13», "j/2/iii", some 46⟩, ⟨UsLaw.Cfr.T29.«p13/app-Appendix-A-to-Part-13», "j/2/iv", some 47⟩], quote := "may not discharge or in any other" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p13/app-Appendix-A-to-Part-13», "j/2/i", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p13/app-Appendix-A-to-Part-13», "j/2/ii", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p13/app-Appendix-A-to-Part-13», "j/2/iii", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p13/app-Appendix-A-to-Part-13», "j/2/iv", some 47⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p13/app-Appendix-A-to-Part-13», "k", some 48⟩, rules := [{ kind := .prohibition, who := "employees and contractors", what := "waive or induce waiver of rights", quote := "Employees cannot waive, nor may contractors induce" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p13/app-Appendix-A-to-Part-13», "l", some 49⟩, rules := [{ kind := .duty, who := "contractor", what := "post notice of paid sick leave requirements", quote := "must notify all employees performing work on" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p13/app-Appendix-A-to-Part-13», "m", some 50⟩, rules := [{ kind := .procedure, who := "contractor and contracting agency and DOL", what := "resolve labor standards disputes under 29 CFR part 13", quote := "shall be resolved in accordance with the" }] }],
+    worded := [none, some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 27, some 28, some 29, some 31, some 32, some 33, some 34, some 35, some 36, some 38, some 39, some 40, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50] }
+
+noncomputable def c_p1440_app_Appendix_to_Part_1440 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1440/app-Appendix-to-Part-1440»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1440/app-Appendix-to-Part-1440», "", none⟩, rules := [{ kind := .effect, who := "arbitration rules", what := "apply as published unless modified by FMCS", exc := ["modified by FMCS"], quote := "rules shall apply as published in the Federal Register" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1440/app-Appendix-to-Part-1440», "1", some 0⟩, rules := [{ kind := .definition, who := "AAA", what := "American Arbitration Association", quote := "AAA means the American Arbitration Association." }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1440/app-Appendix-to-Part-1440», "2", some 1⟩, rules := [{ kind := .definition, who := "Act or FIFRA", what := "Federal Insecticide, Fungicide, and Rodenticide Act", refs := [⟨UsLaw.Usc.T7.«s136», "", none⟩], quote := "Act or FIFRA means the Federal Insecticide, Fungicide, and Rodenticide Act" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1440/app-Appendix-to-Part-1440», "3", some 2⟩, rules := [{ kind := .definition, who := "EPA", what := "United States Environmental Protection Agency", quote := "EPA means the United States Environmental Protection Agency." }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1440/app-Appendix-to-Part-1440», "4", some 3⟩, rules := [{ kind := .definition, who := "Arbitrator(s)", what := "person appointed to tribunal for settlement of dispute", quote := "Arbitrator(s) means the person or persons appointed" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1440/app-Appendix-to-Part-1440», "5", some 4⟩, rules := [{ kind := .definition, who := "Claimant", what := "person asserting claim for compensation or data development", quote := "Claimant means a person asserting a claim" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1440/app-Appendix-to-Part-1440», "6", some 5⟩, rules := [{ kind := .definition, who := "Compulsory arbitration", what := "arbitration invoked under section 3(c)(1)(D) or 3(c)(2)(B)(iii)", refs := [⟨UsLaw.Usc.T7.«s136a», "c/1/D", some 9⟩, ⟨UsLaw.Usc.T7.«s136a», "c/2/B/iii", some 28⟩], quote := "Compulsory arbitration means arbitration invoked under" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1440/app-Appendix-to-Part-1440», "7", some 6⟩, rules := [{ kind := .definition, who := "Voluntary arbitration", what := "arbitration voluntarily agreed under section 3(c)(1)(D) or 3(c)(2)(B)(iii)", refs := [⟨UsLaw.Usc.T7.«s136a», "c/1/D", some 9⟩, ⟨UsLaw.Usc.T7.«s136a», "c/2/B/iii", some 28⟩], quote := "Voluntary arbitration means arbitration voluntarily agreed to" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1440/app-Appendix-to-Part-1440», "8", some 7⟩, rules := [{ kind := .definition, who := "Director", what := "Director of Registration Division, Office of Pesticide Programs", quote := "Director means Director, Registration Division, Office of Pesticide Programs" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1440/app-Appendix-to-Part-1440», "9", some 8⟩, rules := [{ kind := .definition, who := "Administator", what := "AAA, Tribunal Administrators, or designated officers or committees", quote := "Administator means the AAA, its Tribunal Administrators" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1440/app-Appendix-to-Part-1440», "10", some 9⟩, rules := [{ kind := .definition, who := "Roster", what := "Commercial Arbitration Roster of AAA", quote := "Roster means the Commercial Arbitration Roster" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1440/app-Appendix-to-Part-1440», "11", some 10⟩, rules := [{ kind := .definition, who := "FMCS or Service", what := "Federal Mediation and Conciliation Service", quote := "FMCS or Service means the Federal Mediation and Conciliation Service." }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1440/app-Appendix-to-Part-1440», "12", some 11⟩, rules := [{ kind := .definition, who := "Party", what := "claimant or respondent", quote := "Party means claimant or respondent." }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1440/app-Appendix-to-Part-1440», "13", some 12⟩, rules := [{ kind := .definition, who := "Person", what := "individual, partnership, association, corporation, or organized group", quote := "Person means any individual, partnership, association" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1440/app-Appendix-to-Part-1440», "14", some 13⟩, rules := [{ kind := .definition, who := "Respondent", what := "person against whom a claim is made under Act", refs := [⟨UsLaw.Usc.T7.«s136a», "c/1/D", some 9⟩, ⟨UsLaw.Usc.T7.«s136a», "c/2/B/iii", some 28⟩], quote := "Respondent means the person against whom a claim" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1440/app-Appendix-to-Part-1440», "14/a", some 14⟩, rules := [{ kind := .duty, who := "Service", what := "appoint arbitrator upon request of qualified party", cond := ["party qualified under FIFRA requests arbitrator"], refs := [⟨UsLaw.Cfr.T29.«s1440.1», "a", some 0⟩], quote := "the Service will appoint an arbitrator in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1440/app-Appendix-to-Part-1440», "14/b", some 15⟩, rules := [{ kind := .permission, who := "parties to dispute", what := "commence arbitration by filing two copies of submission", quote := "Parties to any existing dispute may commence an arbitration" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1440/app-Appendix-to-Part-1440», "14/c", some 16⟩, rules := [{ kind := .permission, who := "arbitrator", what := "request Director to supplement file with additional information", cond := ["requested by a party", "respondent statement filed"], quote := "arbitrator may, upon request by a party, request the Director" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1440/app-Appendix-to-Part-1440», "14/d", some 17⟩, rules := [{ kind := .duty, who := "each party", what := "disclose witness names, summaries, and exhibits to other parties", when := "at least thirty days prior to hearing", quote := "each party shall make available to each other party the names" },
+        { kind := .permission, who := "arbitrator", what := "take official notice of matter judicially noticed in Federal courts", quote := "Official notice may be taken of any matter" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1440/app-Appendix-to-Part-1440», "14/d/i", some 18⟩, rules := [{ kind := .other, who := "arbitrator", what := "consider possibility of settlement of the case", quote := "(i) The possibility of settlement of the case;" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1440/app-Appendix-to-Part-1440», "14/d/ii", some 19⟩, rules := [{ kind := .other, who := "arbitrator", what := "consider simplification of issues and factual stipulations", quote := "(ii) The simplification of issues and stipulation of facts" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1440/app-Appendix-to-Part-1440», "14/d/iii", some 20⟩, rules := [{ kind := .other, who := "arbitrator", what := "consider necessity or desirability of amending documents", quote := "(iii) The necessity or desirability of amending" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1440/app-Appendix-to-Part-1440», "14/d/iv", some 21⟩, rules := [{ kind := .permission, who := "arbitrator", what := "consider obtaining admissions or stipulations of fact and documents", when := "at prehearing conference", quote := "obtaining admissions or stipulations of fact" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1440/app-Appendix-to-Part-1440», "14/d/v", some 22⟩, rules := [{ kind := .other, who := "arbitrator", what := "consider limitation of number of witnesses", quote := "(v) The limitation of the number of expert" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1440/app-Appendix-to-Part-1440», "14/d/vi", some 23⟩, rules := [{ kind := .other, who := "arbitrator", what := "consider setting time and place for hearing", quote := "(vi) The setting of a time and place" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1440/app-Appendix-to-Part-1440», "14/d/vii", some 24⟩, rules := [{ kind := .other, who := "arbitrator", what := "consider any other matters expediting proceeding disposition", quote := "(vii) Any other matters as may expedite" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1440/app-Appendix-to-Part-1440», "14/d/c", some 25⟩, rules := [{ kind := .duty, who := "offering party", what := "file original and two copies of each exhibit", exc := ["arbitrator finds it impracticable"], quote := "an original and two copies of each exhibit shall be filed" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
+
+noncomputable def c_p1604_app_Appendix_to_Part_1604 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1604/app-Appendix-to-Part-1604»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1604/app-Appendix-to-Part-1604», "", none⟩, rules := [{ kind := .duty, who := "employer", what := "treat women affected by pregnancy same as other employees", quote := "women affected by pregnancy and related" },
+        { kind := .prohibition, who := "employer", what := "discriminate against woman because she is pregnant or had abortion", quote := "protected against such practices as being" },
+        { kind := .right, who := "woman unable to work for pregnancy", what := "receive disability benefits or sick leave on same basis", quote := "entitled to disability benefits or sick" },
+        { kind := .duty, who := "employer", what := "cover pregnancy-related conditions same as other medical conditions", cond := ["health insurance is provided"], quote := "any health insurance provided must cover" },
+        { kind := .exemption, who := "employer", what := "provide health insurance for expenses arising from abortion", exc := ["life of mother endangered", "complications arise from abortion"], quote := "health insurance for expenses arising from" },
+        { kind := .duty, who := "employer", what := "treat employee temporarily unable to work same as others", quote := "required to treat an employee temporarily" },
+        { kind := .prohibition, who := "employer", what := "single out pregnancy-related conditions for special work-ability procedures", quote := "may not single out pregnancy-related conditions" },
+        { kind := .prohibition, who := "employer", what := "prohibit employee returning to work for predetermined length post-childbirth", quote := "rule which prohibits an employee from" },
+        { kind := .duty, who := "employer", what := "permit employee to work when able during pregnancy", quote := "permitted to work at all times" },
+        { kind := .duty, who := "employer", what := "hold open job of employee on pregnancy leave", exc := ["employee informed employer she does not intend returning"], quote := "her job must be held open" },
+        { kind := .duty, who := "employer", what := "apply same seniority policy for pregnancy-related absences", quote := "seniority policy must be the same" },
+        { kind := .prohibition, who := "employer", what := "credit leave time less favorably for pregnancy-related reasons", quote := "cannot treat employees on leave for" },
+        { kind := .prohibition, who := "employer", what := "refuse to hire woman able to perform major functions", quote := "cannot refuse to hire a women" },
+        { kind := .prohibition, who := "employer", what := "limit disability benefits for pregnancy-related conditions to married employees", quote := "limit disability benefits for pregnancy-related conditions" },
+        { kind := .duty, who := "employer", what := "provide benefits for pregnancy-related conditions", cond := ["employer provides benefits for other conditions"], quote := "must also be provided for pregnancy-related" },
+        { kind := .duty, who := "employer", what := "provide temporary disability benefits for duration of medical inability", exc := ["limitation is set for other temporary disabilities"], quote := "Benefits should be provided for as" },
+        { kind := .duty, who := "employer", what := "provide long-term disability benefits for pregnancy-related conditions", cond := ["benefits provided for other long-term disabilities"], quote := "Benefits for long-term or permanent disabilities" },
+        { kind := .duty, who := "employer", what := "provide same benefits to employees on pregnancy-related leave", cond := ["benefits provided to employees on other leave"], quote := "provide the same benefits for those" },
+        { kind := .prohibition, who := "employer", what := "require exhausting vacation benefits before pregnancy disability benefits", cond := ["exhaustion not required for other disabling causes"], quote := "cannot impose this requirement on an" },
+        { kind := .duty, who := "employer", what := "grant childcare leave on same basis as non-medical leave", quote := "leave for childcare purposes be granted" },
+        { kind := .duty, who := "employer", what := "cover spouse pregnancy medical expenses if female spouses covered", cond := ["insurance covers spouses of female employees"], quote := "must equally cover the medical expenses" },
+        { kind := .prohibition, who := "employer", what := "offer optional dependent coverage excluding pregnancy-related conditions", quote := "offer optional dependent coverage which excludes" },
+        { kind := .duty, who := "employer", what := "offer pregnancy-related coverage in all offered health plans", quote := "Each of the plans must cover" },
+        { kind := .duty, who := "employer", what := "reimburse pregnancy-related expenses in same manner as others", quote := "reimbursed in the same manner as" },
+        { kind := .duty, who := "employer", what := "apply deductibles to pregnancy-related costs on same basis", quote := "Neither an additional deductible, an increase" },
+        { kind := .permission, who := "employer", what := "deny benefits for pre-existing pregnancy", cond := ["pre-existing condition clause excludes other pre-existing conditions"], quote := "cannot be denied unless the pre-existing" },
+        { kind := .duty, who := "employer", what := "provide non-health fringe benefits for abortions", cond := ["fringe benefits provided for other medical conditions"], quote := "provided for other medical conditions, must" },
+        { kind := .duty, who := "employer", what := "cover additional health insurance costs due to abortion complications", quote := "required to pay those additional costs" },
+        { kind := .permission, who := "employer", what := "elect to provide insurance coverage for abortions", quote := "not precluded from providing benefits for" }] }],
+    worded := [none] }
+
+noncomputable def c_p1605_app_Appendix_A_to_1605_2_and_1605_3 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1605/app-Appendix-A-to-1605-2-and-1605-3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1605/app-Appendix-A-to-1605-2-and-1605-3», "", none⟩, rules := [{ kind := .purpose, who := "Commission", what := "revise guidelines to clarify religious accommodation obligation", refs := [⟨UsLaw.Usc.T42.«s2000e», "j", some 14⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1605/app-Appendix-A-to-1605-2-and-1605-3», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1605/app-Appendix-A-to-1605-2-and-1605-3», "2", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1605/app-Appendix-A-to-1605-2-and-1605-3», "3", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1605/app-Appendix-A-to-1605-2-and-1605-3», "4", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1605/app-Appendix-A-to-1605-2-and-1605-3», "5", some 4⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_p1630_app_Appendix_to_Part_1630 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1630/app-Appendix-to-Part-1630»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1630/app-Appendix-to-Part-1630», "", none⟩, rules := [{ kind := .purpose, who := "Congress and EEOC", what := "provide interpretive guidance on title I of ADA", quote := "Title I of the ADA prohibits" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1630/app-Appendix-to-Part-1630», "1", some 0⟩, rules := [{ kind := .purpose, who := "Congress", what := "reinstate broad scope of protection under ADA", quote := "reinstating a broad scope of protection" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1630/app-Appendix-to-Part-1630», "2", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "reject Sutton requirement concerning mitigating measures", quote := "reject the requirement enunciated in Sutton" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1630/app-Appendix-to-Part-1630», "3", some 2⟩, rules := [{ kind := .purpose, who := "Congress", what := "reinstate Arline reasoning regarding regarded-as prong", quote := "reinstate the reasoning of the Supreme Court" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1630/app-Appendix-to-Part-1630», "4", some 3⟩, rules := [{ kind := .purpose, who := "Congress", what := "reject Toyota demanding standard for qualifying as disabled", quote := "reject the standards enunciated by the Supreme" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1630/app-Appendix-to-Part-1630», "5", some 4⟩, rules := [{ kind := .purpose, who := "Congress", what := "convey Toyota standard created inappropriately high coverage level", quote := "standard created by the Supreme Court" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1630/app-Appendix-to-Part-1630», "6", some 5⟩, rules := [{ kind := .purpose, who := "Congress", what := "ensure primary focus is whether covered entities complied", quote := "primary object of attention in cases" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1630/app-Appendix-to-Part-1630», "7", some 6⟩, rules := [{ kind := .other, who := "EEOC", what := "resolve charges guided by this appendix", quote := "" },
+        { kind := .definition, who := "covered entities", what := "employer, employment agency, labor organization, or joint labor-management committee", refs := [⟨UsLaw.Usc.T42.«s12111», "2", some 1⟩], quote := "" },
+        { kind := .duty, who := "courts and agencies", what := "construe definition of disability in favor of broad coverage", refs := [⟨UsLaw.Usc.T42.«s12102», "4/A", some 11⟩], quote := "" },
+        { kind := .exemption, who := "individual with a disability", what := "not required to satisfy more than one disability definition prong", refs := [⟨UsLaw.Cfr.T29.«s1630.2», "g/2", some 15⟩], quote := "" },
+        { kind := .effect, who := "individual with a disability", what := "covers condition episodic or in remission if substantially limiting when active", refs := [⟨UsLaw.Cfr.T29.«s1630.2», "j/1/vii", some 33⟩], quote := "" },
+        { kind := .duty, who := "evaluator", what := "determine substantial limitation without regard to ameliorative effects of mitigating measures", exc := ["ordinary eyeglasses or contact lenses"], refs := [⟨UsLaw.Cfr.T29.«s1630.2», "j/1/vi", some 32⟩], quote := "" },
+        { kind := .duty, who := "covered entity", what := "provide reasonable accommodation to qualified individual with disability", exc := ["undue hardship"], refs := [⟨UsLaw.Cfr.T29.«s1630.2», "o", some 76⟩, ⟨UsLaw.Cfr.T29.«s1630.9», "", none⟩], quote := "" },
+        { kind := .exemption, who := "covered entity", what := "not required to provide reasonable accommodation to individual covered solely under regarded-as prong", refs := [⟨UsLaw.Usc.T42.«s12201», "h", some 10⟩, ⟨UsLaw.Cfr.T29.«s1630.2», "l", some 57⟩], quote := "" },
+        { kind := .permission, who := "employer", what := "require individual not pose a direct threat as a qualification standard", refs := [⟨UsLaw.Cfr.T29.«s1630.2», "r", some 95⟩], quote := "" },
+        { kind := .prohibition, who := "employer", what := "not inquire whether an individual has a disability at pre-offer stage", refs := [⟨UsLaw.Cfr.T29.«s1630.13», "a", some 0⟩], quote := "" },
+        { kind := .permission, who := "employer", what := "require post-offer medical examination before employee starts working", cond := ["all entering employees in same job category are examined"], refs := [⟨UsLaw.Cfr.T29.«s1630.14», "b", some 1⟩], quote := "" },
+        { kind := .prohibition, who := "covered entity", what := "not require employee participation in health programs with disability inquiries", refs := [⟨UsLaw.Cfr.T29.«s1630.14», "d/2", some 16⟩], quote := "" },
+        { kind := .duty, who := "employer", what := "maintain employee health program medical records confidentially", refs := [⟨UsLaw.Cfr.T29.«s1630.14», "d/4", some 25⟩], quote := "" },
+        { kind := .exemption, who := "benefit plan sponsor", what := "exempt under ADA safe harbor for bona fide risk assessment", exc := ["used as subterfuge"], refs := [⟨UsLaw.Usc.T42.«s12201», "c", some 2⟩, ⟨UsLaw.Cfr.T29.«s1630.16», "f", some 20⟩], quote := "" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_p1636_app_Appendix_A_to_Part_1636 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1636/app-Appendix-A-to-Part-1636»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1636/app-Appendix-A-to-Part-1636», "", none⟩, rules := [{ kind := .duty, who := "covered entity", what := "provide reasonable accommodations to qualified employee's known limitation", exc := ["undue hardship on operation of business"], refs := [⟨UsLaw.Usc.T42.«s2000gg–1», "1", some 0⟩], quote := "requires a covered entity to provide reasonable accommodations" },
+        { kind := .definition, who := "employee", what := "applicant or former employee where relevant", refs := [⟨UsLaw.Usc.T42.«s2000gg», "3", some 8⟩, ⟨UsLaw.Usc.T42.«s2000e», "", none⟩], quote := "term “employee” should be understood to include" },
+        { kind := .definition, who := "covered entities", what := "employers with 15 or more employees, unions, employment agencies, Federal Government", refs := [⟨UsLaw.Usc.T42.«s2000e», "", none⟩], quote := "" },
+        { kind := .definition, who := "known", what := "employee or employee representative communicated limitation to covered entity", refs := [⟨UsLaw.Cfr.T29.«s1636.3», "a/1", some 1⟩], quote := "employee, or the employee's representative, has communicated" },
+        { kind := .definition, who := "limitation", what := "physical or mental condition related to pregnancy, childbirth, or related medical conditions", refs := [⟨UsLaw.Cfr.T29.«s1636.3», "a/2", some 2⟩], quote := "physical or mental condition related to, affected by" },
+        { kind := .definition, who := "qualified employee", what := "employee who with or without reasonable accommodation can perform essential functions", refs := [⟨UsLaw.Usc.T42.«s2000gg», "6", some 16⟩, ⟨UsLaw.Cfr.T29.«s1636.3», "f", some 11⟩], quote := "" },
+        { kind := .effect, who := "employee", what := "qualified if inability temporary, performable near future, and reasonably accommodated", refs := [⟨UsLaw.Usc.T42.«s2000gg», "6/A", some 17⟩], quote := "considered qualified if: (1) any inability to" },
+        { kind := .definition, who := "temporary", what := "lasting for a limited time, not permanent", refs := [⟨UsLaw.Cfr.T29.«s1636.3», "f/2/i", some 14⟩], quote := "" },
+        { kind := .definition, who := "in the near future", what := "generally 40 weeks from start of temporary suspension for current pregnancy", refs := [⟨UsLaw.Cfr.T29.«s1636.3», "f/2/ii", some 15⟩], quote := "generally 40 weeks from the start of" },
+        { kind := .right, who := "qualified employee with known limitation", what := "return to same position after reasonable accommodation leave", exc := ["holding open position imposes undue hardship"], refs := [⟨UsLaw.Cfr.T29.«s1636.3», "j/2", some 55⟩], quote := "entitled to return to their same position" },
+        { kind := .right, who := "employee", what := "choose paid or unpaid leave to same extent allowed for other reasons", refs := [⟨UsLaw.Cfr.T29.«s1636.3», "i/3", some 43⟩], quote := "permitted to choose whether to use paid leave" },
+        { kind := .prohibition, who := "covered entity", what := "penalize qualified employee for utilizing PWFA accommodations or non-work periods", refs := [⟨UsLaw.Usc.T42.«s2000gg–1», "5", some 4⟩], quote := "cannot be penalized, or threatened with a penalty" },
+        { kind := .prohibition, who := "covered entity", what := "penalize qualified employee for not performing temporarily suspended essential functions", refs := [⟨UsLaw.Usc.T42.«s2000gg–1», "5", some 4⟩], quote := "must not penalize a qualified employee for" },
+        { kind := .duty, who := "covered entity", what := "offer other reasonable accommodations if one causes undue hardship", refs := [⟨UsLaw.Cfr.T29.«s1636.3», "j/1", some 54⟩], quote := "must offer other reasonable accommodations that it can" },
+        { kind := .duty, who := "covered entity", what := "provide reasonable accommodation up to point of undue hardship", refs := [⟨UsLaw.Cfr.T29.«s1636.3», "j/1", some 54⟩], quote := "provide the reasonable accommodation up to the point" },
+        { kind := .permission, who := "covered entity", what := "seek supporting documentation only when reasonable under circumstances", refs := [⟨UsLaw.Cfr.T29.«s1636.3», "l/1", some 75⟩], quote := "seek supporting documentation only if it is reasonable" },
+        { kind := .prohibition, who := "covered entity", what := "seek supporting documentation when limitation and needed adjustment are obvious", cond := ["employee provides self-confirmation"], refs := [⟨UsLaw.Cfr.T29.«s1636.3», "l/1/i", some 76⟩, ⟨UsLaw.Cfr.T29.«s1636.3», "l/4", some 88⟩], quote := "not reasonable under the circumstances for an employer" },
+        { kind := .prohibition, who := "covered entity", what := "seek supporting documentation when employer already has sufficient information", refs := [⟨UsLaw.Cfr.T29.«s1636.3», "l/1/ii", some 77⟩], quote := "employer already has sufficient information to determine" },
+        { kind := .prohibition, who := "covered entity", what := "seek supporting documentation for four predictable assessment modifications", cond := ["employee provides self-confirmation"], refs := [⟨UsLaw.Cfr.T29.«s1636.3», "l/1/iii", some 78⟩, ⟨UsLaw.Cfr.T29.«s1636.3», "l/4", some 88⟩], quote := "not reasonable under the circumstances for an employer to seek supporting documentation when an employee" },
+        { kind := .prohibition, who := "covered entity", what := "seek supporting documentation for lactation pumping breaks or nearby nursing", cond := ["employee provides self-confirmation"], refs := [⟨UsLaw.Cfr.T29.«s1636.3», "l/1/iv", some 79⟩, ⟨UsLaw.Cfr.T29.«s1636.3», "l/4", some 88⟩], quote := "not reasonable under the circumstances to seek supporting documentation when the reasonable accommodation is related to a time" },
+        { kind := .prohibition, who := "covered entity", what := "seek supporting documentation if not required under employer's standard policies", refs := [⟨UsLaw.Cfr.T29.«s1636.3», "l/1/v", some 80⟩], quote := "not reasonable for the employer to seek supporting" },
+        { kind := .prohibition, who := "covered entity", what := "require supporting documentation from treating provider or employee's chosen provider", refs := [⟨UsLaw.Cfr.T29.«s1636.3», "l/3", some 87⟩], quote := "may not require that the health care provider" },
+        { kind := .prohibition, who := "covered entity", what := "require examination by health care provider of covered entity's choosing", refs := [⟨UsLaw.Cfr.T29.«s1636.3», "l/3", some 87⟩], quote := "may not require that an employee be examined" },
+        { kind := .definition, who := "self-confirmation", what := "simple statement confirming limitation and needed work adjustment or change", refs := [⟨UsLaw.Cfr.T29.«s1636.3», "l/4", some 88⟩], quote := "simple statement in which the employee confirms" },
+        { kind := .duty, who := "covered entity", what := "provide effective accommodation that affords equal employment opportunity", refs := [⟨UsLaw.Usc.T42.«s2000gg–1», "", none⟩, ⟨UsLaw.Cfr.T29.«s1636.4», "a/4", some 15⟩], quote := "must provide an effective accommodation, i.e., one" },
+        { kind := .prohibition, who := "covered entity", what := "require qualified employee to accept accommodation not from interactive process", refs := [⟨UsLaw.Usc.T42.«s2000gg–1», "2", some 1⟩, ⟨UsLaw.Cfr.T29.«s1636.4», "b", some 16⟩], quote := "" },
+        { kind := .prohibition, who := "covered entity", what := "deny employment opportunities based on need to make reasonable accommodation", exc := ["accommodation imposes undue hardship"], refs := [⟨UsLaw.Usc.T42.«s2000gg–1», "3", some 2⟩, ⟨UsLaw.Cfr.T29.«s1636.4», "c", some 17⟩], quote := "denying employment opportunities to a qualified employee" },
+        { kind := .prohibition, who := "covered entity", what := "require qualified employee to take leave if other accommodation works", exc := ["accommodation imposes undue hardship"], refs := [⟨UsLaw.Usc.T42.«s2000gg–1», "4", some 3⟩, ⟨UsLaw.Cfr.T29.«s1636.4», "d", some 18⟩], quote := "may not require a qualified employee to" },
+        { kind := .prohibition, who := "covered entity", what := "take adverse action against qualified employee for requesting or using accommodation", refs := [⟨UsLaw.Usc.T42.«s2000gg–1», "5", some 4⟩, ⟨UsLaw.Cfr.T29.«s1636.4», "e", some 21⟩], quote := "prohibits adverse action in the terms, conditions" },
+        { kind := .prohibition, who := "covered entity", what := "retaliate against any employee engaging in protected activity", refs := [⟨UsLaw.Usc.T42.«s2000gg–2», "f/1", some 21⟩, ⟨UsLaw.Cfr.T29.«s1636.5», "f/1", some 18⟩], quote := "prohibits discrimination against employees who engage in" },
+        { kind := .prohibition, who := "covered entity", what := "coerce, intimidate, threaten, or harass individuals regarding PWFA rights", refs := [⟨UsLaw.Usc.T42.«s2000gg–2», "f/2", some 22⟩, ⟨UsLaw.Cfr.T29.«s1636.5», "f/2", some 22⟩], quote := "prohibits conduct that is reasonably likely to interfere" },
+        { kind := .duty, who := "covered entity", what := "maintain medical information on separate forms, in separate confidential files", refs := [⟨UsLaw.Cfr.T29.«s1630.14», "", none⟩], quote := "collected and maintained on separate forms and in" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1636/app-Appendix-A-to-Part-1636», "i", some 0⟩, rules := [{ kind := .permission, who := "covered entities", what := "inform supervisors and managers regarding necessary restrictions and accommodations", quote := "Supervisors and managers may be informed" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1636/app-Appendix-A-to-Part-1636», "ii", some 1⟩, rules := [{ kind := .permission, who := "covered entities", what := "inform first aid and safety personnel when appropriate", cond := ["disability might require emergency treatment"], quote := "First aid and safety personnel may" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1636/app-Appendix-A-to-Part-1636», "iii", some 2⟩, rules := [{ kind := .duty, who := "covered entities", what := "provide relevant information to government officials investigating compliance", when := "on request", quote := "shall be provided relevant information on" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_p18_app_Appendix_to_Subpart_B_of_Part_18 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p18/app-Appendix-to-Subpart-B-of-Part-18»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p18/app-Appendix-to-Subpart-B-of-Part-18», "", none⟩, rules := [{ kind := .purpose, who := "Department of Labor", what := "explain modifications to Federal Rules of Evidence for administrative adjudications", quote := "Rules of Evidence for the United States Department" }] }],
+    worded := [none] }
+
+noncomputable def c_p1904_app_Appendix_A_to_Subpart_E_of_Part_1904 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1904/app-Appendix-A-to-Subpart-E-of-Part-1904»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1904/app-Appendix-A-to-Subpart-E-of-Part-1904», "", none⟩, rules := [{ kind := .effect, who := "designated industries", what := "designated for annual electronic submission under 1904.41(a)(1)(i)", refs := [⟨UsLaw.Cfr.T29.«s1904.41», "a/1/i", some 2⟩], quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_p1904_app_Appendix_B_to_Subpart_E_of_Part_1904 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1904/app-Appendix-B-to-Subpart-E-of-Part-1904»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1904/app-Appendix-B-to-Subpart-E-of-Part-1904», "", none⟩, rules := [{ kind := .effect, who := "designated industries", what := "designated for annual electronic submission under 1904.41(a)(2)", refs := [⟨UsLaw.Cfr.T29.«s1904.41», "a/2", some 4⟩], quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_p1904_app_Non_Mandatory_Appendix_A_to_Subpart_B_of_Part_1904 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1904/app-Non-Mandatory-Appendix-A-to-Subpart-B-of-Part-1904»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1904/app-Non-Mandatory-Appendix-A-to-Subpart-B-of-Part-1904», "", none⟩, rules := [{ kind := .exemption, who := "employer", what := "not required to keep OSHA injury and illness records", exc := ["asked in writing by OSHA or BLS"], scope := "establishments in listed NAICS codes", quote := "not required to keep OSHA injury and" },
+        { kind := .duty, who := "employer", what := "report employee fatality, in-patient hospitalization, amputation, or eye loss", refs := [⟨UsLaw.Cfr.T29.«s1904.39», "", none⟩], quote := "must report to OSHA any employee's fatality" }] }],
+    worded := [none] }
+
+noncomputable def c_p1910_app_Appendix_A_to_Subpart_I_of_Part_1910 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1910/app-Appendix-A-to-Subpart-I-of-Part-1910»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-A-to-Subpart-I-of-Part-1910», "", none⟩, rules := [{ kind := .purpose, who := "subpart I users", what := "provide information helpful in understanding subpart I", quote := "provide information which may be" }] }],
+    worded := [none] }
+
+noncomputable def c_p1910_app_Appendix_A_to_Subpart_L_of_Part_1910 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1910/app-Appendix-A-to-Subpart-L-of-Part-1910»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-A-to-Subpart-L-of-Part-1910», "", none⟩, rules := [{ kind := .exemption, who := "employer", what := "organize fire brigade", quote := "" },
+        { kind := .effect, who := "fire brigade requirements", what := "apply to employer", cond := ["employer organizes a fire brigade"], refs := [⟨UsLaw.Cfr.T29.«s1910.156», "", none⟩], quote := "" },
+        { kind := .effect, who := "physical capability requirement", what := "apply only to interior structural fire fighters", refs := [⟨UsLaw.Cfr.T29.«s1910.156», "b/2", some 5⟩], quote := "" },
+        { kind := .duty, who := "employer", what := "provide hands-on training annually for members", quote := "" },
+        { kind := .duty, who := "employer", what := "provide training or education quarterly for interior firefighters", quote := "" },
+        { kind := .duty, who := "employer", what := "train instructors to higher level than members", quote := "" },
+        { kind := .duty, who := "employer", what := "conduct hands-on training at least annually", quote := "" },
+        { kind := .duty, who := "employer", what := "provide training or education at least quarterly", quote := "" },
+        { kind := .duty, who := "employer", what := "develop written procedures for special hazards", quote := "" },
+        { kind := .duty, who := "fire brigade members", what := "complete training in handling special hazards", quote := "" },
+        { kind := .duty, who := "employer", what := "inspect fire fighting equipment at least annually", exc := ["equipment is portable fire extinguisher or respirator"], quote := "" },
+        { kind := .duty, who := "employer", what := "inspect portable fire extinguishers and respirators monthly", quote := "" },
+        { kind := .effect, who := "protective clothing requirements", what := "apply only to interior structural fire fighting", refs := [⟨UsLaw.Cfr.T29.«s1910.156», "e", some 12⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-A-to-Subpart-L-of-Part-1910», "B", some 0⟩, rules := [{ kind := .permission, who := "fire brigade members", what := "wear coats with boots, or trousers with shoes", refs := [⟨UsLaw.Cfr.T29.«s1910.156», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-A-to-Subpart-L-of-Part-1910», "C", some 1⟩, rules := [{ kind := .permission, who := "fire brigade members", what := "wear fire-resistive coat with boots or trousers", refs := [⟨UsLaw.Cfr.T29.«s1910.156», "e/3", some 22⟩], quote := "" },
+        { kind := .duty, who := "manufacturer", what := "attach lining permanently to outer shell", quote := "" },
+        { kind := .permission, who := "manufacturer", what := "attach lining by stitching at neck with fasteners", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-A-to-Subpart-L-of-Part-1910», "D", some 2⟩, rules := [{ kind := .effect, who := "hand protection requirements", what := "satisfied by protective gloves or glove system", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-A-to-Subpart-L-of-Part-1910», "E", some 3⟩, rules := [{ kind := .effect, who := "NFPA No. 1972 head devices", what := "satisfy standard head protection requirements", quote := "" },
+        { kind := .duty, who := "employer", what := "provide head protective devices with ear flaps", quote := "" },
+        { kind := .effect, who := "face shields meeting 1910.133", what := "satisfy eye and face protection requirements", refs := [⟨UsLaw.Cfr.T29.«s1910.133», "", none⟩], quote := "" },
+        { kind := .effect, who := "approved apparatus facepieces, helmets, or hoods", what := "satisfy eye and face protection requirements", refs := [⟨UsLaw.Cfr.T29.«s1910.134», "", none⟩, ⟨UsLaw.Cfr.T29.«s1910.156», "f", some 40⟩], quote := "" },
+        { kind := .duty, who := "fire brigade members", what := "wear respirators in toxic or oxygen-deficient conditions", quote := "" },
+        { kind := .exemption, who := "self-contained breathing apparatus", what := "be equipped with buddy-breathing or quick-disconnect valve", quote := "" },
+        { kind := .definition, who := "protection factor", what := "ratio of outside contaminant concentration to inside concentration", quote := "" },
+        { kind := .effect, who := "quantitative fit test procedures", what := "require determined protection factor of at least 5,000", amt := "5000", quote := "" },
+        { kind := .duty, who := "employer", what := "make quantitative fit test procedures available for inspection", quote := "" },
+        { kind := .exemption, who := "employer", what := "comply with portable extinguisher requirements", cond := ["employer totally evacuates workplace", "fire extinguishers not provided"], refs := [⟨UsLaw.Cfr.T29.«s1910.157», "", none⟩], quote := "" },
+        { kind := .exemption, who := "employer", what := "comply with extinguisher distribution requirements", cond := ["employer partially evacuates and designates employees to fight"], refs := [⟨UsLaw.Cfr.T29.«s1910.157», "", none⟩], quote := "" },
+        { kind := .duty, who := "employer", what := "locate extinguishers in convenient locations", cond := ["partially evacuating workplace and designating employees"], quote := "" },
+        { kind := .permission, who := "employer", what := "substitute acceptable standpipe systems for portable extinguishers", refs := [⟨UsLaw.Cfr.T29.«s1910.157», "", none⟩], quote := "" },
+        { kind := .duty, who := "employer", what := "provide alternate equivalent protection during servicing", quote := "" },
+        { kind := .exemption, who := "standpipe and hose systems", what := "comply with 1910.158", cond := ["not used as substitute for extinguishers", "Class I large hose systems"], refs := [⟨UsLaw.Cfr.T29.«s1910.158», "", none⟩], quote := "" },
+        { kind := .duty, who := "employer", what := "attach hose to substitution outlets ready for service", cond := ["small hose provided in lieu of extinguishers"], quote := "" },
+        { kind := .exemption, who := "sprinkler systems", what := "comply with 1910.159", cond := ["not required by OSHA standard", "installed solely to protect property"], refs := [⟨UsLaw.Cfr.T29.«s1910.159», "", none⟩], quote := "" },
+        { kind := .duty, who := "employer", what := "provide equivalent protection when primary water supply shut down", quote := "" },
+        { kind := .prohibition, who := "employer", what := "use carbon tetrachloride or chlorobromomethane in occupied areas", quote := "" },
+        { kind := .permission, who := "employer", what := "use chlorobromomethane as explosion agent in unoccupied spaces", quote := "" },
+        { kind := .duty, who := "employer", what := "provide distinctive alarm signal indicating fixed system discharge", exc := ["discharge makes loud noise immediately apparent"], quote := "" },
+        { kind := .duty, who := "employer", what := "provide personal protective equipment to rescue trapped employees", quote := "" },
+        { kind := .duty, who := "employer", what := "provide drainage facilities for foam or water spray overflow", quote := "" },
+        { kind := .duty, who := "employer", what := "ensure each fire detection system component is approved", quote := "" },
+        { kind := .duty, who := "transmitter", what := "send distinct signal indicating identity, location, emergency nature", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-A-to-Subpart-L-of-Part-1910», "E/a", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-A-to-Subpart-L-of-Part-1910», "E/b", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-A-to-Subpart-L-of-Part-1910», "E/c", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-A-to-Subpart-L-of-Part-1910», "E/d", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-A-to-Subpart-L-of-Part-1910», "E/e", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-A-to-Subpart-L-of-Part-1910», "E/f", some 9⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_p1910_app_Appendix_A_to_Subpart_S_of_Part_1910 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1910/app-Appendix-A-to-Subpart-S-of-Part-1910»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-A-to-Subpart-S-of-Part-1910», "", none⟩, rules := [{ kind := .other, who := "employer", what := "appendix standards do not substitute for subpart S", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_p1910_app_Appendix_A_to_Subpart_T_of_Part_1910 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1910/app-Appendix-A-to-Subpart-T-of-Part-1910»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-A-to-Subpart-T-of-Part-1910», "", none⟩, rules := [{ kind := .other, who := "employer", what := "disorders may restrict occupational exposure to hyperbaric conditions", quote := "The following disorders may restrict" }] }],
+    worded := [none] }
+
+noncomputable def c_p1910_app_Appendix_B_to_Subpart_I_of_Part_1910 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1910/app-Appendix-B-to-Subpart-I-of-Part-1910»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-B-to-Subpart-I-of-Part-1910», "", none⟩, rules := [{ kind := .purpose, who := "Appendix B", what := "provide compliance assistance for hazard assessment and PPE selection", quote := "intended to provide compliance assistance" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-B-to-Subpart-I-of-Part-1910», "a", some 0⟩, rules := [{ kind := .purpose, who := "employer", what := "consider impact hazards during survey", quote := "(a) Impact" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-B-to-Subpart-I-of-Part-1910», "b", some 1⟩, rules := [{ kind := .purpose, who := "employer", what := "consider penetration hazards during survey", quote := "(b) Penetration" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-B-to-Subpart-I-of-Part-1910», "c", some 2⟩, rules := [{ kind := .purpose, who := "employer", what := "consider compression roll-over hazards during survey", quote := "(c) Compression (roll-over)" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-B-to-Subpart-I-of-Part-1910», "d", some 3⟩, rules := [{ kind := .purpose, who := "employer", what := "consider chemical hazards during survey", quote := "(d) Chemical" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-B-to-Subpart-I-of-Part-1910», "e", some 4⟩, rules := [{ kind := .purpose, who := "employer", what := "consider heat hazards during survey", quote := "(e) Heat" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-B-to-Subpart-I-of-Part-1910», "f", some 5⟩, rules := [{ kind := .purpose, who := "employer", what := "consider harmful dust hazards during survey", quote := "(f) Harmful dust" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-B-to-Subpart-I-of-Part-1910», "g", some 6⟩, rules := [{ kind := .other, who := "employer", what := "follow nonmandatory guidelines for PPE assessment and selection", refs := [⟨UsLaw.Cfr.T29.«s1910.132», "", none⟩, ⟨UsLaw.Cfr.T29.«s1910.133», "", none⟩], quote := "(g) Light (optical) radiation" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-B-to-Subpart-I-of-Part-1910», "g/A", some 7⟩, rules := [{ kind := .other, who := "employer", what := "consider cost effectiveness of changing cheaper gloves", quote := "more cost effective to regularly change" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-B-to-Subpart-I-of-Part-1910», "g/B", some 8⟩, rules := [{ kind := .other, who := "employer", what := "study employee work activities and chemical properties", quote := "work activities of the employee should" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-B-to-Subpart-I-of-Part-1910», "g/C", some 9⟩, rules := [{ kind := .other, who := "employer", what := "select glove based on shortest breakthrough time", exc := ["specific test data are available"], quote := "glove should be selected on the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-B-to-Subpart-I-of-Part-1910», "g/D", some 10⟩, rules := [{ kind := .duty, who := "employee", what := "be able to remove gloves preventing skin contamination", refs := [⟨UsLaw.Cfr.T29.«s1910.132», "", none⟩], quote := "must be able to remove the gloves" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_p1910_app_Appendix_B_to_Subpart_L_of_Part_1910 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1910/app-Appendix-B-to-Subpart-L-of-Part-1910»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-B-to-Subpart-L-of-Part-1910», "", none⟩, rules := [{ kind := .purpose, who := "employer", what := "listed national consensus standards provide acceptable compliance guidelines for subpart L", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_p1910_app_Appendix_B_to_Subpart_T_of_Part_1910 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1910/app-Appendix-B-to-Subpart-T-of-Part-1910»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-B-to-Subpart-T-of-Part-1910», "", none⟩, rules := [{ kind := .procedure, who := "employer", what := "guidelines determine scientific diving programs exempt from commercial rules", refs := [⟨UsLaw.Cfr.T29.«s1910.401», "a/2/iv", some 6⟩], quote := "guidelines that will be used in" }] }],
+    worded := [none] }
+
+noncomputable def c_p1910_app_Appendix_C_to_Subpart_I_of_Part_1910 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-I-of-Part-1910»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-I-of-Part-1910», "", none⟩, rules := [{ kind := .purpose, who := "employer and employee", what := "non-mandatory guidelines for personal fall protection systems", refs := [⟨UsLaw.Cfr.T29.«s1910.140», "", none⟩], quote := "intended to assist employers and employees" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-I-of-Part-1910», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-I-of-Part-1910», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-I-of-Part-1910», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-I-of-Part-1910», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-I-of-Part-1910», "e", some 4⟩, rules := [{ kind := .duty, who := "employer", what := "ensure employee trained in proper system use before use", refs := [⟨UsLaw.Cfr.T29.«s1910.30», "", none⟩, ⟨UsLaw.Cfr.T29.«s1910.132», "", none⟩], quote := "must ensure that he or she is trained" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-I-of-Part-1910», "f", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-I-of-Part-1910», "f/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-I-of-Part-1910», "f/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-I-of-Part-1910», "f/3", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-I-of-Part-1910», "f/4", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-I-of-Part-1910», "f/5", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-I-of-Part-1910», "f/6", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-I-of-Part-1910», "f/7", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-I-of-Part-1910», "f/8", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-I-of-Part-1910», "f/9", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-I-of-Part-1910», "g", some 15⟩, rules := [{ kind := .duty, who := "employer", what := "inspect personal fall protection systems before initial use each workshift", quote := "must be inspected before initial use" },
+        { kind := .duty, who := "employer", what := "remove damaged or deteriorated components from service immediately", quote := "must be removed from service immediately" },
+        { kind := .duty, who := "employer", what := "remove impacted system from service until competent person inspects", quote := "must be removed from service immediately and not" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-I-of-Part-1910», "h", some 16⟩, rules := [{ kind := .duty, who := "employer", what := "give special consideration to prompt rescue when using systems", quote := "special consideration must be given to rescuing" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-I-of-Part-1910», "i", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-I-of-Part-1910», "i/1", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-I-of-Part-1910», "i/2", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-I-of-Part-1910», "i/3", some 20⟩, rules := [{ kind := .duty, who := "employer", what := "inspect each knot via competent or qualified person", refs := [⟨UsLaw.Cfr.T29.«s1910.140», "", none⟩], quote := "requires that a competent or qualified person inspect" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-I-of-Part-1910», "j", some 21⟩, rules := [{ kind := .duty, who := "employer", what := "have systems using horizontal lifelines designed only by qualified persons", quote := "must be designed only by qualified persons" },
+        { kind := .duty, who := "employer", what := "ensure horizontal lifelines designed, installed, used under qualified supervision", quote := "requires that horizontal lifelines are designed, installed" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-I-of-Part-1910», "k", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-I-of-Part-1910», "l", some 23⟩, rules := [{ kind := .duty, who := "employer", what := "provide separate lifeline for each employee when lifeline vertical", quote := "each employee must have a separate lifeline" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-I-of-Part-1910», "m", some 24⟩, rules := [{ kind := .prohibition, who := "employer", what := "use specified connections with snaphooks or carabiners", exc := ["locking snaphook or carabiner designed for them"], quote := "following connections must be avoided unless" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-I-of-Part-1910», "m/1", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-I-of-Part-1910», "m/2", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-I-of-Part-1910», "m/3", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-I-of-Part-1910», "m/4", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-I-of-Part-1910», "m/5", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-I-of-Part-1910», "n", some 30⟩, rules := [{ kind := .duty, who := "employer", what := "rig personal fall arrest systems preventing free fall over 6 feet", amt := "6 feet", quote := "must never be greater than 6 feet" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-I-of-Part-1910», "o", some 31⟩, rules := [{ kind := .duty, who := "employer", what := "maintain sufficient distance between employee and obstructions below", quote := "sufficient distance to allow for all of these" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-I-of-Part-1910», "p", some 32⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32] }
+
+noncomputable def c_p1910_app_Appendix_C_to_Subpart_L_of_Part_1910 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-L-of-Part-1910»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-L-of-Part-1910», "", none⟩, rules := [{ kind := .purpose, who := "employer", what := "listed publications provide helpful reference information for subpart L requirements", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_p1910_app_Appendix_C_to_Subpart_T_of_Part_1910 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-T-of-Part-1910»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-T-of-Part-1910», "", none⟩, rules := [{ kind := .exemption, who := "employer of divers", what := "need not provide a decompression chamber", cond := ["complies with all conditions of appendix"], refs := [⟨UsLaw.Cfr.T29.«s1910.401», "a/3", some 9⟩, ⟨UsLaw.Cfr.T29.«s1910.423», "b/2", some 7⟩, ⟨UsLaw.Cfr.T29.«s1910.423», "c/3", some 14⟩, ⟨UsLaw.Cfr.T29.«s1910.426», "b/1", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-T-of-Part-1910», "a", some 0⟩, rules := [{ kind := .duty, who := "employer", what := "ensure each employee operates rebreather per manufacturer instructions", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-T-of-Part-1910», "b", some 1⟩, rules := [{ kind := .duty, who := "employer", what := "ensure each rebreather has counterlung and moisture separation system", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-T-of-Part-1910», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-T-of-Part-1910», "c/i", some 3⟩, rules := [{ kind := .duty, who := "employer", what := "ensure manufacturer approves moisture trap and loop location", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-T-of-Part-1910», "c/ii", some 4⟩, rules := [{ kind := .duty, who := "employer", what := "ensure each employee uses moisture trap per instructions", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-T-of-Part-1910», "d", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-T-of-Part-1910», "d/i", some 6⟩, rules := [{ kind := .duty, who := "employer", what := "ensure moisture sensor connects to detectable visual/auditory alarm", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-T-of-Part-1910», "d/ii", some 7⟩, rules := [{ kind := .duty, who := "employer", what := "ensure diver uses moisture sensor per manufacturer instructions", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-T-of-Part-1910», "e", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-T-of-Part-1910», "e/i", some 9⟩, rules := [{ kind := .duty, who := "employer", what := "ensure manufacturer approves location of CO2 sensor", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-T-of-Part-1910», "e/ii", some 10⟩, rules := [{ kind := .duty, who := "employer", what := "ensure CO2 sensor integrates with detectable visual/auditory alarm", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-T-of-Part-1910», "e/iii", some 11⟩, rules := [{ kind := .duty, who := "employer", what := "ensure CO2 alarm remains activated at/above 0.005 ATA", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-T-of-Part-1910», "f", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-T-of-Part-1910», "f/i", some 13⟩, rules := [{ kind := .duty, who := "employer", what := "ensure calibration equipment and procedures within 10% accuracy", when := "before each day's diving and when necessary", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-T-of-Part-1910», "f/ii", some 14⟩, rules := [{ kind := .duty, who := "employer", what := "ensure calibration equipment and procedures maintain accuracy per instructions", when := "before each day's diving and when necessary", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-T-of-Part-1910», "f/iii", some 15⟩, rules := [{ kind := .duty, who := "employer", what := "calibrate CO2 sensor accurate to within 10% accuracy", when := "before each day's diving and more often", refs := [⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-T-of-Part-1910», "f", some 12⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-T-of-Part-1910», "g", some 16⟩, rules := [{ kind := .duty, who := "employer", what := "replace CO2 sensor failing accuracy and verify replacement meets accuracy", refs := [⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-T-of-Part-1910», "f/iii", some 15⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-T-of-Part-1910», "h", some 17⟩, rules := [{ kind := .permission, who := "employer", what := "use manufacturer schedule for replacing CO2-sorbent material", cond := ["developed under Condition 11", "within tested temperature range"], refs := [⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-T-of-Part-1910», "l", some 31⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-T-of-Part-1910», "i", some 18⟩, rules := [{ kind := .duty, who := "employer", what := "ensure rebreather uses approved disposable scrubber cartridge", when := "using CO2-sorbent replacement schedules", refs := [⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-T-of-Part-1910», "i", some 18⟩, ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-T-of-Part-1910», "i/ii", some 20⟩], quote := "" },
+        { kind := .duty, who := "employer", what := "ensure scrubber cartridge is approved by rebreather manufacturer", when := "using CO2-sorbent replacement schedules", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-T-of-Part-1910», "i/i", some 19⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-T-of-Part-1910», "i/ii", some 20⟩, rules := [{ kind := .permission, who := "employer", what := "fill CO2 scrubber cartridges manually with sorbent material", cond := ["permitted, per instructions, per schedule, meets requirements"], refs := [⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-T-of-Part-1910», "h", some 17⟩, ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-T-of-Part-1910», "i", some 18⟩, ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-T-of-Part-1910», "j/i", some 23⟩, ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-T-of-Part-1910», "j/ii", some 24⟩, ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-T-of-Part-1910», "j/iii", some 25⟩, ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-T-of-Part-1910», "j/iv", some 26⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-T-of-Part-1910», "j/i", some 23⟩, rules := [{ kind := .duty, who := "employer", what := "ensure rebreather manufacturer permits manual filling", when := "manually filling scrubber cartridges", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-T-of-Part-1910», "j/ii", some 24⟩, rules := [{ kind := .duty, who := "employer", what := "fill scrubber cartridges according to manufacturer instructions", when := "manually filling scrubber cartridges", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-T-of-Part-1910», "j/iii", some 25⟩, rules := [{ kind := .duty, who := "employer", what := "replace sorbent using schedule developed under paragraph 1(h)", when := "manually filling scrubber cartridges", refs := [⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-T-of-Part-1910», "h", some 17⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-T-of-Part-1910», "j/iv", some 26⟩, rules := [{ kind := .duty, who := "employer", what := "demonstrate manual filling meets paragraph 1(i) requirements", when := "manually filling scrubber cartridges", refs := [⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-T-of-Part-1910», "i", some 18⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-T-of-Part-1910», "l", some 31⟩, rules := [{ kind := .duty, who := "employer", what := "ensure rebreathers have information module, power, and sensors", when := "before each day's diving and when necessary", refs := [⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-T-of-Part-1910», "l/c", some 34⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-T-of-Part-1910», "l/c", some 34⟩, rules := [{ kind := .duty, who := "employer", what := "calibrate O2 sensors before diving and maintain accuracy", when := "before each day's diving operations", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-C-to-Subpart-T-of-Part-1910», "v", some 35⟩, rules := [{ kind := .duty, who := "employer", what := "ensure closed-circuit rebreather has gas-controller, bypass, cylinders, limits", refs := [⟨UsLaw.Cfr.T29.«s1910.424», "c/4", some 10⟩, ⟨UsLaw.Cfr.T29.«s1910.430», "", none⟩], quote := "" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 23, some 24, some 25, some 26, some 31, some 34, some 35] }
+
+noncomputable def c_p1910_app_Appendix_D_to_Subpart_I_of_Part_1910 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1910/app-Appendix-D-to-Subpart-I-of-Part-1910»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-D-to-Subpart-I-of-Part-1910», "", none⟩, rules := [{ kind := .purpose, who := "tester", what := "use test methods to determine compliance with system performance criteria", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-D-to-Subpart-I-of-Part-1910», "a", some 0⟩, rules := [{ kind := .procedure, who := "tester", what := "apply test procedures for personal fall arrest systems", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-D-to-Subpart-I-of-Part-1910», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-D-to-Subpart-I-of-Part-1910», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "tester", what := "attach components to anchorage and body harness as used to protect employees", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-D-to-Subpart-I-of-Part-1910», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "tester", what := "use rigid fixed anchorage deflecting not over 0.04 inches under 2,250 pounds", amt := "0.04 inches, 2250 pounds", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-D-to-Subpart-I-of-Part-1910», "b/3", some 4⟩, rules := [{ kind := .procedure, who := "tester", what := "use load measuring instrumentation with frequency response of 120 Hz", amt := "120 Hz", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-D-to-Subpart-I-of-Part-1910», "b/4", some 5⟩, rules := [{ kind := .procedure, who := "tester", what := "use rigid metal cylindrical or torso-shaped test weight with 38-inch girth", amt := "38 inches", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-D-to-Subpart-I-of-Part-1910», "b/5", some 6⟩, rules := [{ kind := .procedure, who := "tester", what := "use supplied lanyard or lifeline or least elastic available", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-D-to-Subpart-I-of-Part-1910», "b/6", some 7⟩, rules := [{ kind := .procedure, who := "tester", what := "hoist test weight to required level and release quickly without appreciable motion", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-D-to-Subpart-I-of-Part-1910», "b/7", some 8⟩, rules := [{ kind := .procedure, who := "tester", what := "evaluate system performance taking into account designed environmental conditions", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-D-to-Subpart-I-of-Part-1910», "b/8", some 9⟩, rules := [{ kind := .permission, who := "tester", what := "allow tested system to be incapable of further operation following test", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-D-to-Subpart-I-of-Part-1910», "c", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-D-to-Subpart-I-of-Part-1910», "c/1", some 11⟩, rules := [{ kind := .procedure, who := "tester", what := "use 300-pound test weight during testing of all systems", amt := "300 pounds", refs := [⟨UsLaw.Cfr.T29.«p1910/app-Appendix-D-to-Subpart-I-of-Part-1910», "b/4", some 5⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-D-to-Subpart-I-of-Part-1910», "c/2", some 12⟩, rules := [{ kind := .procedure, who := "tester", what := "drop test weight once using new unused system for each test", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-D-to-Subpart-I-of-Part-1910», "c/3", some 13⟩, rules := [{ kind := .procedure, who := "tester", what := "measure 6-foot lanyard length from fixed anchorage to harness attachment", amt := "6 feet", scope := "lanyard systems", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-D-to-Subpart-I-of-Part-1910», "c/4", some 14⟩, rules := [{ kind := .procedure, who := "tester", what := "limit lifeline length above grab mechanism to anchorage to 2 feet", amt := "2 feet", scope := "rope-grab-type deceleration systems", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-D-to-Subpart-I-of-Part-1910», "c/5", some 15⟩, rules := [{ kind := .procedure, who := "tester", what := "rig test weight to free fall 7.5 feet without obstruction", amt := "7.5 feet", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-D-to-Subpart-I-of-Part-1910», "c/6", some 16⟩, rules := [{ kind := .procedure, who := "tester", what := "rig test weight to free fall 4 feet", amt := "4 feet", scope := "systems automatically limiting free fall to 2 feet", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-D-to-Subpart-I-of-Part-1910», "c/7", some 17⟩, rules := [{ kind := .effect, who := "weight detaching from harness", what := "constitutes failure for the strength test", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-D-to-Subpart-I-of-Part-1910», "d", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-D-to-Subpart-I-of-Part-1910», "d/1", some 19⟩, rules := [{ kind := .procedure, who := "tester", what := "drop respective test weight once using new unused system for each test", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-D-to-Subpart-I-of-Part-1910», "d/2", some 20⟩, rules := [{ kind := .procedure, who := "tester", what := "use 220-pound test weight for lanyard systems", amt := "220 pounds", refs := [⟨UsLaw.Cfr.T29.«p1910/app-Appendix-D-to-Subpart-I-of-Part-1910», "b/4", some 5⟩], quote := "" },
+        { kind := .procedure, who := "tester", what := "drop 220-pound weight free fall 6 feet or permitted distance", amt := "220 pounds, 6 feet", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-D-to-Subpart-I-of-Part-1910», "d/3/A", some 22⟩, rules := [{ kind := .procedure, who := "tester", what := "drop test weight for distance equal to connection distance", scope := "deceleration systems with connection link or lanyard", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-D-to-Subpart-I-of-Part-1910», "d/3/B", some 23⟩, rules := [{ kind := .procedure, who := "tester", what := "drop test weight for distance equal to that permitted in normal use", scope := "systems automatically limiting free fall to 2 feet", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-D-to-Subpart-I-of-Part-1910», "e/1", some 27⟩, rules := [{ kind := .procedure, who := "tester", what := "evaluate deceleration device under designed environmental conditions", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-D-to-Subpart-I-of-Part-1910», "e/2", some 28⟩, rules := [{ kind := .procedure, who := "tester", what := "move rope-grab deceleration device on lifeline 1,000 times not less than 1 foot", amt := "1000 times, 1 foot", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-D-to-Subpart-I-of-Part-1910», "e/3", some 29⟩, rules := [{ kind := .procedure, who := "tester", what := "lock self-activating deceleration devices 1,000 times and conduct positioning system tests", amt := "1000 times", quote := "" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 22, some 23, some 27, some 28, some 29] }
+
+noncomputable def c_p1910_app_Appendix_D_to_Subpart_L_of_Part_1910 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1910/app-Appendix-D-to-Subpart-L-of-Part-1910»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-D-to-Subpart-L-of-Part-1910», "", none⟩, rules := [{ kind := .permission, who := "employer", what := "specify in purchase orders that clothing meets referenced publication criteria", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_p1910_app_Appendix_E_to_Subpart_L_of_Part_1910 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1910/app-Appendix-E-to-Subpart-L-of-Part-1910»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-E-to-Subpart-L-of-Part-1910», "", none⟩, rules := [{ kind := .duty, who := "person testing protective clothing", what := "use test methods in appendix", refs := [⟨UsLaw.Cfr.T29.«s1910.156», "", none⟩], quote := "must be used to determine if" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-E-to-Subpart-L-of-Part-1910», "1", some 0⟩, rules := [{ kind := .procedure, who := "person testing foot protection", what := "follow puncture resistance apparatus and test procedures", quote := "puncture resistance test shall be performed" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-E-to-Subpart-L-of-Part-1910», "2", some 1⟩, rules := [{ kind := .procedure, who := "person testing cloth", what := "follow trapezoid tear strength test and reporting procedures", quote := "Test method for determining the strength" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-E-to-Subpart-L-of-Part-1910», "3", some 2⟩, rules := [{ kind := .procedure, who := "person testing cloth", what := "follow vertical flame resistance specimen, apparatus, and testing procedures", quote := "Test method for determining flame resistance" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-E-to-Subpart-L-of-Part-1910», "3/a", some 3⟩, rules := [{ kind := .permission, who := "person constructing burner", what := "combine fixed orifice barrel with variable orifice base", quote := "burner may be constructed by combining" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-E-to-Subpart-L-of-Part-1910», "3/b", some 4⟩, rules := [{ kind := .procedure, who := "person constructing burner", what := "dimension and space pilot light tube and flame", amt := "1/16-inch diameter, 1/8-inch spacing, 1/8-inch flame", quote := "pilot light tube shall have a" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-E-to-Subpart-L-of-Part-1910», "3/c", some 5⟩, rules := [{ kind := .procedure, who := "person constructing apparatus", what := "configure gas connections per Figure L-4 or use solenoid valve", quote := "necessary gas connections and the applicable" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-E-to-Subpart-L-of-Part-1910», "3/d", some 6⟩, rules := [{ kind := .procedure, who := "person constructing burner", what := "mount metal rod with two prongs on burner barrel", amt := "1/8-inch diameter, 1/2-inch spacing", quote := "there shall be a metal rod" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-E-to-Subpart-L-of-Part-1910», "3/e", some 7⟩, rules := [{ kind := .procedure, who := "person constructing apparatus", what := "fix burner, provide gas control valve, and provide synthetic gas", quote := "burner shall be fixed in a" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-E-to-Subpart-L-of-Part-1910», "3/v", some 8⟩, rules := [{ kind := .procedure, who := "person constructing apparatus", what := "provide hooks, weights, timer, scale, and evaluate after-flame and char", quote := "There shall be metal hooks and" },
+        { kind := .procedure, who := "person testing cloth", what := "condition specimens, expose to flame, measure after-flame and char, report", quote := "All specimens to be tested shall" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_p1910_app_Appendix_to_Subpart_E_of_Part_1910 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1910/app-Appendix-to-Subpart-E-of-Part-1910»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1910/app-Appendix-to-Subpart-E-of-Part-1910», "", none⟩, rules := [{ kind := .purpose, who := "employer", what := "guide compliance with subpart E requirements nonmandatorily", refs := [⟨UsLaw.Cfr.T29.«s1910.38», "c", some 2⟩], quote := "serves as a nonmandatory guideline to" }] }],
+    worded := [none] }
+
+noncomputable def c_p1915_app_Appendix_A_to_Subpart_B_of_Part_1915 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1915/app-Appendix-A-to-Subpart-B-of-Part-1915»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1915/app-Appendix-A-to-Subpart-B-of-Part-1915», "", none⟩, rules := [{ kind := .effect, who := "appendix", what := "provide non-mandatory compliance assistance guidelines creating no additional obligations", quote := "non-mandatory set of guidelines provided to" }] }],
+    worded := [none] }
+
+noncomputable def c_p1915_app_Appendix_A_to_Subpart_I_of_Part_1915 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1915/app-Appendix-A-to-Subpart-I-of-Part-1915»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1915/app-Appendix-A-to-Subpart-I-of-Part-1915», "", none⟩, rules := [{ kind := .purpose, who := "employer", what := "provide non-mandatory guidelines for hazard assessment, PPE selection, and training", quote := "intended to provide compliance assistance" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1915/app-Appendix-A-to-Subpart-I-of-Part-1915», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1915/app-Appendix-A-to-Subpart-I-of-Part-1915», "2", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1915/app-Appendix-A-to-Subpart-I-of-Part-1915», "3", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1915/app-Appendix-A-to-Subpart-I-of-Part-1915», "4", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1915/app-Appendix-A-to-Subpart-I-of-Part-1915», "5", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1915/app-Appendix-A-to-Subpart-I-of-Part-1915», "6", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1915/app-Appendix-A-to-Subpart-I-of-Part-1915», "7", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1915/app-Appendix-A-to-Subpart-I-of-Part-1915», "8", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1915/app-Appendix-A-to-Subpart-I-of-Part-1915», "9", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1915/app-Appendix-A-to-Subpart-I-of-Part-1915», "10", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1915/app-Appendix-A-to-Subpart-I-of-Part-1915», "11", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1915/app-Appendix-A-to-Subpart-I-of-Part-1915», "11/a", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1915/app-Appendix-A-to-Subpart-I-of-Part-1915», "11/b", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1915/app-Appendix-A-to-Subpart-I-of-Part-1915», "11/c", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1915/app-Appendix-A-to-Subpart-I-of-Part-1915», "11/d", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1915/app-Appendix-A-to-Subpart-I-of-Part-1915», "11/e", some 15⟩, rules := [{ kind := .duty, who := "employee needing Rx lenses", what := "wear protective devices fitted with Rx lenses or over Rx eyewear", cond := ["vision requires prescription lenses"], refs := [⟨UsLaw.Cfr.T29.«s1915.153», "a/4", some 4⟩], quote := "persons whose vision requires the use" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1915/app-Appendix-A-to-Subpart-I-of-Part-1915», "11/f", some 16⟩, rules := [{ kind := .duty, who := "contact lens wearer", what := "wear appropriate eye and face protection devices in hazardous environment", quote := "Wearers of contact lenses must also" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1915/app-Appendix-A-to-Subpart-I-of-Part-1915», "11/g", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1915/app-Appendix-A-to-Subpart-I-of-Part-1915», "11/h", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1915/app-Appendix-A-to-Subpart-I-of-Part-1915», "11/i", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1915/app-Appendix-A-to-Subpart-I-of-Part-1915», "11/j", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1915/app-Appendix-A-to-Subpart-I-of-Part-1915», "11/k", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1915/app-Appendix-A-to-Subpart-I-of-Part-1915», "11/l", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1915/app-Appendix-A-to-Subpart-I-of-Part-1915», "11/l/A", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1915/app-Appendix-A-to-Subpart-I-of-Part-1915», "11/l/B", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1915/app-Appendix-A-to-Subpart-I-of-Part-1915», "11/l/C", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1915/app-Appendix-A-to-Subpart-I-of-Part-1915», "11/l/D", some 26⟩, rules := [{ kind := .duty, who := "employee", what := "remove gloves in manner preventing skin contamination", quote := "Employees must be able to remove" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26] }
+
+noncomputable def c_p1915_app_Appendix_A_to_Subpart_P_of_Part_1915 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1915/app-Appendix-A-to-Subpart-P-of-Part-1915»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1915/app-Appendix-A-to-Subpart-P-of-Part-1915», "", none⟩, rules := [{ kind := .purpose, who := "employer", what := "outline model non-mandatory fire safety plan topics", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_p1915_app_Appendix_B_to_Subpart_B_of_Part_1915 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1915/app-Appendix-B-to-Subpart-B-of-Part-1915»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1915/app-Appendix-B-to-Subpart-B-of-Part-1915», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1915/app-Appendix-B-to-Subpart-B-of-Part-1915», "a", some 0⟩, rules := [{ kind := .effect, who := "Coast Guard regulations", what := "guide inspections and certificate issuance using NFPA No. 306", quote := "shall be used as a guide" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1915/app-Appendix-B-to-Subpart-B-of-Part-1915», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "make fire-producing alterations or repairs", exc := ["inspection determines operation undertaken with safety"], refs := [⟨UsLaw.Cfr.T29.«p1915/app-Appendix-B-to-Subpart-B-of-Part-1915», "b/1", some 2⟩, ⟨UsLaw.Cfr.T29.«p1915/app-Appendix-B-to-Subpart-B-of-Part-1915», "b/2", some 3⟩, ⟨UsLaw.Cfr.T29.«p1915/app-Appendix-B-to-Subpart-B-of-Part-1915», "b/3", some 4⟩], quote := "no alterations, repairs, or other" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1915/app-Appendix-B-to-Subpart-B-of-Part-1915», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1915/app-Appendix-B-to-Subpart-B-of-Part-1915», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1915/app-Appendix-B-to-Subpart-B-of-Part-1915», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1915/app-Appendix-B-to-Subpart-B-of-Part-1915», "c", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1915/app-Appendix-B-to-Subpart-B-of-Part-1915», "c/1", some 6⟩, rules := [{ kind := .procedure, who := "person", what := "make and evidence inspections and issue certificate for hot work", refs := [⟨UsLaw.Cfr.T46.«s35.01-1», "c/1", some 6⟩], quote := "inspection shall be made by a" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1915/app-Appendix-B-to-Subpart-B-of-Part-1915», "c/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1915/app-Appendix-B-to-Subpart-B-of-Part-1915», "c/3", some 8⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_p1915_app_Appendix_B_to_Subpart_I_of_Part_1915 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1915/app-Appendix-B-to-Subpart-I-of-Part-1915»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1915/app-Appendix-B-to-Subpart-I-of-Part-1915», "", none⟩, rules := [{ kind := .procedure, who := "tester", what := "attach systems to anchorage and body-belt or harness", quote := "Lifelines, lanyards, and deceleration devices" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1915/app-Appendix-B-to-Subpart-I-of-Part-1915», "2", some 0⟩, rules := [{ kind := .procedure, who := "anchorage", what := "be rigid and not deflect over .04 inches", amt := ".04 inches, 2250 pounds", quote := "The anchorage should be rigid" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1915/app-Appendix-B-to-Subpart-I-of-Part-1915», "3", some 1⟩, rules := [{ kind := .procedure, who := "load measuring instrumentation", what := "have frequency response of 100 Hz", amt := "100 Hz", quote := "frequency response of the load" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1915/app-Appendix-B-to-Subpart-I-of-Part-1915», "4", some 2⟩, rules := [{ kind := .procedure, who := "test weight", what := "be rigid metal cylindrical or torso-shaped object", amt := "38 inches plus or minus 4 inches", quote := "test weight used in the strength" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1915/app-Appendix-B-to-Subpart-I-of-Part-1915», "5", some 3⟩, rules := [{ kind := .procedure, who := "lanyard or lifeline", what := "be supplied lanyard/lifeline or least elastic available", quote := "lanyard or lifeline used to create" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1915/app-Appendix-B-to-Subpart-I-of-Part-1915», "6", some 4⟩, rules := [{ kind := .procedure, who := "test weight", what := "be hoisted to level and quickly released", quote := "test weight for each test should" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1915/app-Appendix-B-to-Subpart-I-of-Part-1915», "7", some 5⟩, rules := [{ kind := .procedure, who := "evaluator", what := "evaluate system's performance considering range of environmental conditions", quote := "system's performance should be evaluated" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1915/app-Appendix-B-to-Subpart-I-of-Part-1915», "8", some 6⟩, rules := [{ kind := .procedure, who := "system", what := "undergo strength and force tests as specified", quote := "Following the test, the system" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1915/app-Appendix-B-to-Subpart-I-of-Part-1915», "8/A", some 7⟩, rules := [{ kind := .procedure, who := "test weight", what := "free fall distance equal to connection distance", quote := "test weight should free fall" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1915/app-Appendix-B-to-Subpart-I-of-Part-1915», "8/B", some 8⟩, rules := [{ kind := .procedure, who := "test weight", what := "free fall distance equal to that in normal use", quote := "test weight should free fall" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_p1917_app_Appendix_I_to_Part_1917 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1917/app-Appendix-I-to-Part-1917»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1917/app-Appendix-I-to-Part-1917», "", none⟩, rules := [{ kind := .procedure, who := "employer", what := "test special cargo gear and container spreaders per proof load schedule", refs := [⟨UsLaw.Cfr.T29.«s1917.50», "c/5", some 13⟩], quote := "Special Cargo Handling Gear Purchased or" }] }],
+    worded := [none] }
+
+noncomputable def c_p1918_app_Appendix_I_to_Part_1918 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1918/app-Appendix-I-to-Part-1918»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1918/app-Appendix-I-to-Part-1918», "", none⟩, rules := [{ kind := .other, who := "non-mandatory guidance", what := "provide non-mandatory cargo gear register and certificates", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1918/app-Appendix-I-to-Part-1918», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1918/app-Appendix-I-to-Part-1918», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1918/app-Appendix-I-to-Part-1918», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1918/app-Appendix-I-to-Part-1918», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1918/app-Appendix-I-to-Part-1918», "e", some 4⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_p1918_app_Appendix_II_to_Part_1918 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1918/app-Appendix-II-to-Part-1918»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1918/app-Appendix-II-to-Part-1918», "", none⟩, rules := [{ kind := .effect, who := "auxiliary gear", what := "auxiliary gear must comply with tables for clips, slings, and shackles", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_p1918_app_Appendix_III_to_Part_1918 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1918/app-Appendix-III-to-Part-1918»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1918/app-Appendix-III-to-Part-1918», "", none⟩, rules := [{ kind := .other, who := "employer", what := "information on conventional cargo gear rigging and operation", refs := [⟨UsLaw.Cfr.T29.«s1918.52», "", none⟩, ⟨UsLaw.Cfr.T29.«s1918.53», "", none⟩, ⟨UsLaw.Cfr.T29.«s1918.54», "", none⟩], quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_p1918_app_Appendix_IV_to_Part_1918 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1918/app-Appendix-IV-to-Part-1918»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1918/app-Appendix-IV-to-Part-1918», "", none⟩, rules := [{ kind := .duty, who := "employer", what := "proof test special cargo gear and spreaders per table requirements", refs := [⟨UsLaw.Cfr.T29.«s1918.61», "f", some 7⟩, ⟨UsLaw.Cfr.T29.«s1918.61», "g", some 10⟩, ⟨UsLaw.Cfr.T29.«s1918.61», "h", some 11⟩], quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_p1918_app_Appendix_V_to_Part_1918 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1918/app-Appendix-V-to-Part-1918»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1918/app-Appendix-V-to-Part-1918», "", none⟩, rules := [{ kind := .other, who := "employer", what := "guidelines for basic elements of first aid training program", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_p1926_app_Appendix_A_to_Part_1926 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Part-1926»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Part-1926», "", none⟩, rules := [{ kind := .effect, who := "construction industry standards", what := "cross-reference designations for general industry standards incorporated into construction standards", quote := "New Designations for General Industry Standards Incorporated" }] }],
+    worded := [none] }
+
+noncomputable def c_p1926_app_Appendix_A_to_Subpart_M_of_Part_1926 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-M-of-Part-1926»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-M-of-Part-1926», "", none⟩, rules := [{ kind := .purpose, who := "| provide non-mandatory guidelines for complying with 1926.501(b)(10)", what := "", refs := [⟨UsLaw.Cfr.T29.«s1926.501», "b/10", some 24⟩], quote := "Non-Mandatory Guidelines for Complying With" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-M-of-Part-1926», "1", some 0⟩, rules := [{ kind := .purpose, who := "| guideline to assist employers complying with 1926.501(b)(10)", what := "", refs := [⟨UsLaw.Cfr.T29.«s1926.501», "b/10", some 24⟩], quote := "This appendix serves as a guideline" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-M-of-Part-1926», "2", some 1⟩, rules := [{ kind := .purpose, who := "| guide process of dividing roofs into subareas", what := "", refs := [⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-M-of-Part-1926», "1", some 0⟩], quote := "Many roofs are not simple rectangles" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-M-of-Part-1926», "3", some 2⟩, rules := [{ kind := .purpose, who := "| guide treatment of separate roofs and irregular architectural features", what := "", refs := [⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-M-of-Part-1926», "1", some 0⟩], quote := "Roofs which are comprised of several" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_p1926_app_Appendix_A_to_Subpart_P_of_Part_1926 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-P-of-Part-1926»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-P-of-Part-1926», "a", some 0⟩, rules := [{ kind := .purpose, who := "employer", what := "describes method of classifying soil and rock deposits", refs := [⟨UsLaw.Cfr.T29.«s1926.652», "b/2", some 9⟩, ⟨UsLaw.Cfr.T29.«s1926.652», "c", some 24⟩], quote := "describes a method of classifying soil" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-P-of-Part-1926», "b", some 3⟩, rules := [{ kind := .definition, who := "Cemented soil", what := "soil particles held together by chemical agent", quote := "Cemented soil means a soil" },
+        { kind := .definition, who := "Cohesive soil", what := "clay or soil with high clay content", quote := "Cohesive soil means clay" },
+        { kind := .definition, who := "Dry soil", what := "soil not exhibiting visible signs of moisture", quote := "Dry soil means soil that does not" },
+        { kind := .definition, who := "Fissured", what := "soil material tending to break along fracture planes", quote := "Fissured means a soil material" },
+        { kind := .definition, who := "Granular soil", what := "gravel, sand, or silt with little clay", quote := "Granular soil means gravel, sand, or silt" },
+        { kind := .definition, who := "Layered system", what := "two or more different soil/rock types layered", quote := "Layered system means two or more" },
+        { kind := .definition, who := "Moist soil", what := "condition where soil looks and feels damp", quote := "Moist soil means a condition in which" },
+        { kind := .definition, who := "Plastic", what := "property allowing deformation without cracking or volume change", quote := "Plastic means a property of a soil" },
+        { kind := .definition, who := "Saturated soil", what := "soil in which voids are filled with water", quote := "Saturated soil means a soil in which" },
+        { kind := .definition, who := "Soil classification system", what := "method categorizing deposits into rock and types A-C", quote := "Soil classification system means, for the purpose" },
+        { kind := .definition, who := "Stable rock", what := "natural solid mineral matter excavated vertically remaining intact", quote := "Stable rock means natural solid mineral matter" },
+        { kind := .definition, who := "Submerged soil", what := "soil underwater or free seeping", quote := "Submerged soil means soil which is underwater" },
+        { kind := .definition, who := "Type A", what := "cohesive soils with compressive strength 1.5 tsf+", exc := ["b/i", "b/ii", "b/iii", "b/iv", "b/v"], quote := "Type A means cohesive soils with" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-P-of-Part-1926», "b/i", some 4⟩, rules := [{ kind := .effect, who := "Type A", what := "soil is excluded from Type A if fissured", quote := "The soil is fissured" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-P-of-Part-1926», "b/ii", some 5⟩, rules := [{ kind := .effect, who := "Type A", what := "soil excluded if subject to vibration", quote := "The soil is subject to vibration" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-P-of-Part-1926», "b/iii", some 6⟩, rules := [{ kind := .effect, who := "Type A", what := "soil excluded if previously disturbed", quote := "The soil has been previously disturbed" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-P-of-Part-1926», "b/iv", some 7⟩, rules := [{ kind := .effect, who := "Type A", what := "soil excluded if sloped layered system dips 4H:1V+", quote := "The soil is part of a sloped" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-P-of-Part-1926», "b/v", some 8⟩, rules := [{ kind := .effect, who := "Type A", what := "soil excluded if subject to factors requiring downgrading", quote := "The material is subject to other factors" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-P-of-Part-1926», "i", some 9⟩, rules := [{ kind := .definition, who := "Type B", what := "cohesive soil with strength over 0.5 to 1.5 tsf", quote := "Cohesive soil with an unconfined compressive" },
+        { kind := .definition, who := "Type B", what := "designated granular, disturbed, fissured/vibrating, dry rock, layered soils", quote := "Granular cohesionless soils including" },
+        { kind := .definition, who := "Type C", what := "cohesive soil with strength 0.5 tsf or less", quote := "Type C means" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-P-of-Part-1926», "v/i", some 11⟩, rules := [{ kind := .definition, who := "Type C", what := "cohesive soil with compressive strength 0.5 tsf or less", quote := "Cohesive soil with an unconfined compressive strength" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-P-of-Part-1926», "v/ii", some 12⟩, rules := [{ kind := .definition, who := "Type C", what := "granular soils including gravel, sand, and loamy sand", quote := "Granular soils including gravel, sand" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-P-of-Part-1926», "v/iii", some 13⟩, rules := [{ kind := .definition, who := "Type C", what := "submerged soil or soil freely seeping water", quote := "Submerged soil or soil from which water" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-P-of-Part-1926», "v/iv", some 14⟩, rules := [{ kind := .definition, who := "Type C", what := "submerged rock that is not stable", quote := "Submerged rock that is not stable" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-P-of-Part-1926», "v/v", some 15⟩, rules := [{ kind := .definition, who := "Type C", what := "sloped layered system dipping 4H:1V or steeper", quote := "Material in a sloped, layered system where" },
+        { kind := .definition, who := "Unconfined compressive strength", what := "load per unit area soil fails in compression", quote := "Unconfined compressive strength means the load" },
+        { kind := .definition, who := "Wet soil", what := "soil containing significantly more moisture than moist soil", quote := "Wet soil means soil that contains significantly" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-P-of-Part-1926», "v/c", some 16⟩, rules := [{ kind := .duty, who := "competent person", what := "classify each deposit as Stable Rock or Types A-C", refs := [⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-P-of-Part-1926», "b", some 3⟩, ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-P-of-Part-1926», "v/d", some 22⟩], quote := "Each soil and rock deposit shall be classified" },
+        { kind := .duty, who := "competent person", what := "reclassify deposit if properties or conditions change", quote := "The deposit shall be reclassified as necessary" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-P-of-Part-1926», "v/d", some 22⟩, rules := [{ kind := .procedure, who := "competent person", what := "conduct visual and manual tests to classify soils", quote := "Acceptable visual and manual tests" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-P-of-Part-1926», "v/d/2/A", some 25⟩, rules := [{ kind := .procedure, who := "competent person", what := "observe drying sample for crack development indicating fissures", quote := "If the sample develops cracks as it dries" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-P-of-Part-1926», "v/d/2/B", some 26⟩, rules := [{ kind := .procedure, who := "competent person", what := "test uncracked dried sample by hand breaking", quote := "Samples that dry without cracking are to be" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-P-of-Part-1926», "v/d/2/C", some 27⟩, rules := [{ kind := .procedure, who := "competent person", what := "distinguish fissured cohesive from granular by pulverizing clumps", quote := "If a sample breaks easily by hand" }] }],
+    worded := [some 0, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 15, some 16, some 22, some 25, some 26, some 27] }
+
+noncomputable def c_p1926_app_Appendix_A_to_Subpart_Q_of_Part_1926 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-Q-of-Part-1926»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-Q-of-Part-1926», "", none⟩, rules := [] }],
+    worded := [none] }
+
+noncomputable def c_p1926_app_Appendix_A_to_Subpart_R_of_Part_1926 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-R-of-Part-1926»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-R-of-Part-1926», "a", some 0⟩, rules := [{ kind := .purpose, who := "appendix", what := "provide non-mandatory guidelines for site-specific erection plans", refs := [⟨UsLaw.Cfr.T29.«s1926.752», "e", some 8⟩, ⟨UsLaw.Cfr.T29.«s1926.753», "c/5", some 23⟩, ⟨UsLaw.Cfr.T29.«s1926.757», "a/4", some 13⟩, ⟨UsLaw.Cfr.T29.«s1926.757», "e/4", some 59⟩], quote := "serves as a guideline to assist employers" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-R-of-Part-1926», "b", some 1⟩, rules := [{ kind := .procedure, who := "erector and controlling contractor", what := "hold pre-construction conferences and site inspections", quote := "Pre-construction conference(s) and site inspection(s) are" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-R-of-Part-1926», "c", some 2⟩, rules := [{ kind := .other, who := "steel erector", what := "consider specified elements when developing site-specific erection plan", refs := [⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-R-of-Part-1926», "c/1", some 3⟩, ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-R-of-Part-1926», "c/2", some 7⟩, ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-R-of-Part-1926», "c/3", some 11⟩, ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-R-of-Part-1926», "c/4", some 19⟩, ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-R-of-Part-1926», "c/5", some 20⟩, ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-R-of-Part-1926», "c/6", some 21⟩, ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-R-of-Part-1926», "c/7", some 22⟩, ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-R-of-Part-1926», "c/8", some 23⟩, ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-R-of-Part-1926», "c/9", some 24⟩], quote := "steel erector considers the following elements" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-R-of-Part-1926», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-R-of-Part-1926», "c/1/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-R-of-Part-1926», "c/1/ii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-R-of-Part-1926», "c/1/iii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-R-of-Part-1926», "c/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-R-of-Part-1926», "c/2/i", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-R-of-Part-1926», "c/2/ii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-R-of-Part-1926», "c/2/iii", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-R-of-Part-1926», "c/3", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-R-of-Part-1926», "c/3/i", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-R-of-Part-1926», "c/3/ii", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-R-of-Part-1926», "c/3/iii", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-R-of-Part-1926», "c/3/iv", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-R-of-Part-1926», "c/3/v", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-R-of-Part-1926», "c/3/vi", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-R-of-Part-1926», "c/3/vii", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-R-of-Part-1926», "c/4", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-R-of-Part-1926», "c/5", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-R-of-Part-1926», "c/6", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-R-of-Part-1926», "c/7", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-R-of-Part-1926», "c/8", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-R-of-Part-1926», "c/9", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-R-of-Part-1926», "d", some 25⟩, rules := [{ kind := .other, who := "site-specific erection plan", what := "identify site and project and be signed by qualified person", refs := [⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-R-of-Part-1926», "d/1", some 26⟩, ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-R-of-Part-1926», "d/2", some 27⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-R-of-Part-1926», "d/1", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-R-of-Part-1926», "d/2", some 27⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
+
+noncomputable def c_p1926_app_Appendix_A_to_Subpart_S_of_Part_1926 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-S-of-Part-1926»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-S-of-Part-1926», "", none⟩, rules := [{ kind := .procedure, who := "employer", what := "decompress by two to four stages under decompression tables", quote := "Decompressions will be conducted by two or" }] }],
+    worded := [none] }
+
+noncomputable def c_p1926_app_Appendix_A_to_Subpart_X_of_Part_1926 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-X-of-Part-1926»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-X-of-Part-1926», "", none⟩, rules := [{ kind := .effect, who := "ladder conforming to listed ANSI standards", what := "considered to meet ladder loading and strength requirements", refs := [⟨UsLaw.Cfr.T29.«s1926.1053», "a/1", some 1⟩], quote := "will be considered to meet the requirements" }] }],
+    worded := [none] }
+
+noncomputable def c_p1926_app_Appendix_B_to_Subpart_CC_of_Part_1926 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1926/app-Appendix-B-to-Subpart-CC-of-Part-1926»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-B-to-Subpart-CC-of-Part-1926», "", none⟩, rules := [{ kind := .procedure, who := "A/D director", what := "implement procedures minimizing unintended dangerous movement and exposure duration", cond := ["site constraints require employees under boom during pin removal"], refs := [⟨UsLaw.Cfr.T29.«s1926.1404», "f/1", some 15⟩, ⟨UsLaw.Cfr.T29.«s1926.1404», "f/2", some 16⟩, ⟨UsLaw.Cfr.T29.«s1926.1404», "h/6", some 26⟩], quote := "A/D director must implement procedures that minimize" }] }],
+    worded := [none] }
+
+noncomputable def c_p1926_app_Appendix_B_to_Subpart_M_of_Part_1926 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1926/app-Appendix-B-to-Subpart-M-of-Part-1926»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-B-to-Subpart-M-of-Part-1926», "", none⟩, rules := [{ kind := .purpose, who := "| provide non-mandatory guidelines for guardrail systems under 1926.502(b)", what := "", refs := [⟨UsLaw.Cfr.T29.«s1926.502», "b", some 3⟩], quote := "Non-Mandatory Guidelines for Complying with" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-B-to-Subpart-M-of-Part-1926», "1", some 0⟩, rules := [{ kind := .purpose, who := "| provide advisory specifications for wood railings", what := "", quote := "For wood railings: Wood components shall" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-B-to-Subpart-M-of-Part-1926», "2", some 1⟩, rules := [{ kind := .purpose, who := "| provide advisory specifications for pipe railings", what := "", quote := "For pipe railings: posts, top rails" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-B-to-Subpart-M-of-Part-1926», "3", some 2⟩, rules := [{ kind := .purpose, who := "| provide advisory specifications for structural steel railings", what := "", quote := "For structural steel railings: posts, top" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_p1926_app_Appendix_B_to_Subpart_P_of_Part_1926 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1926/app-Appendix-B-to-Subpart-P-of-Part-1926»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-B-to-Subpart-P-of-Part-1926», "a", some 0⟩, rules := [{ kind := .purpose, who := "employer", what := "contains specifications for sloping and benching cave-in protection", refs := [⟨UsLaw.Cfr.T29.«s1926.652», "b/2", some 9⟩], quote := "This appendix contains specifications for sloping" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-B-to-Subpart-P-of-Part-1926», "b", some 1⟩, rules := [{ kind := .definition, who := "Actual slope", what := "slope to which excavation face is excavated", quote := "Actual slope means the slope" },
+        { kind := .definition, who := "Distress", what := "condition where cave-in is imminent or likely", quote := "Distress means that the soil is in" },
+        { kind := .definition, who := "Maximum allowable slope", what := "steepest acceptable incline of excavation face", quote := "Maximum allowable slope means the steepest incline" },
+        { kind := .definition, who := "Short term exposure", what := "excavation open 24 hours or less", amt := "<= 24 hours", quote := "Short term exposure means a period of" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-B-to-Subpart-P-of-Part-1926», "c", some 2⟩, rules := [{ kind := .duty, who := "employer", what := "classify soil/rock under Appendix A and determine max slope", refs := [⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-P-of-Part-1926», "", none⟩], quote := "Soil and rock deposits shall be classified" },
+        { kind := .prohibition, who := "employer", what := "actual slope must not be steeper than maximum allowable slope", quote := "The actual slope shall not be steeper" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-B-to-Subpart-P-of-Part-1926», "c/3/ii", some 7⟩, rules := [{ kind := .duty, who := "employer", what := "cut back slope at least 1/2H:1V when distress appears", cond := ["signs of distress"], amt := "1/2H:1V", quote := "the slope shall be cut back to" },
+        { kind := .duty, who := "competent person", what := "determine and achieve slope reduction when surcharge loads present", when := "surcharge loads present", refs := [⟨UsLaw.Cfr.T29.«s1926.651», "i", some 30⟩], quote := "a competent person shall determine the degree" },
+        { kind := .duty, who := "employer", what := "comply with Figure B-1 slope and bench configurations", refs := [⟨UsLaw.Cfr.T29.«s1926.652», "b", some 5⟩], quote := "Configurations of sloping and benching systems shall" }] }],
+    worded := [some 0, some 1, some 2, some 7] }
+
+noncomputable def c_p1926_app_Appendix_B_to_Subpart_V_of_Part_1926 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1926/app-Appendix-B-to-Subpart-V-of-Part-1926»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-B-to-Subpart-V-of-Part-1926», "", none⟩, rules := [{ kind := .duty, who := "employers", what := "use technical criteria and methodology in establishing minimum approach distances", refs := [⟨UsLaw.Cfr.T29.«s1926.960», "c/1/i", some 19⟩], quote := "Employers must use the technical criteria and methodology" },
+        { kind := .duty, who := "the employer", what := "use knowledgeable and competent persons to determine maximum transient overvoltage", exc := ["using maximum transient overvoltages in Table V-8"], scope := "voltages over 72.5 kilovolts", quote := "employer must use persons knowledgeable in the techniques" },
+        { kind := .definition, who := "Exposed", what := "Not isolated or guarded", refs := [⟨UsLaw.Cfr.T29.«s1926.968», "", none⟩], quote := "Exposed. . . . Not isolated or guarded." },
+        { kind := .definition, who := "Guarded", what := "covered, fenced, enclosed, or otherwise protected to minimize dangerous approach", refs := [⟨UsLaw.Cfr.T29.«s1926.968», "", none⟩], quote := "Guarded. Covered, fenced, enclosed, or otherwise protected" },
+        { kind := .definition, who := "Insulated", what := "separated from other conducting surfaces by dielectric offering high resistance", refs := [⟨UsLaw.Cfr.T29.«s1926.968», "", none⟩], quote := "Insulated. Separated from other conducting surfaces by" },
+        { kind := .definition, who := "Isolated", what := "not readily accessible to persons unless special access means used", refs := [⟨UsLaw.Cfr.T29.«s1926.968», "", none⟩], quote := "Isolated. Not readily accessible to persons unless special" },
+        { kind := .definition, who := "Statistical sparkover voltage", what := "transient overvoltage producing 97.72-percent probability of sparkover", quote := "Statistical sparkover voltage. A transient overvoltage level" },
+        { kind := .definition, who := "Statistical withstand voltage", what := "transient overvoltage producing 0.14-percent probability of sparkover", quote := "Statistical withstand voltage. A transient overvoltage level" },
+        { kind := .duty, who := "the employee", what := "avoid contact with exposed parts", scope := "installations energized at 50 to 300 volts", quote := "employee must avoid contact with the exposed parts" },
+        { kind := .duty, who := "employers", what := "ensure protective equipment provides insulation for voltages involved", scope := "installations energized at 50 to 300 volts", quote := "protective equipment used (such as rubber insulating" },
+        { kind := .duty, who := "the employer", what := "determine peak phase-to-ground transient overvoltage and select corresponding withstand gap", scope := "voltages between 5 and 72.5 kilovolts", quote := "employer must determine the peak phase-to-ground transient" },
+        { kind := .duty, who := "the employer", what := "use equations in Table 3 to calculate a", scope := "voltages of 72.6 to 800 kilovolts", quote := "employer must use the equations in Table 3" },
+        { kind := .duty, who := "employers", what := "add distance for inadvertent movement to electrical component", quote := "Employers must add the distance for inadvertent movement" },
+        { kind := .duty, who := "an employer", what := "increase minimum approach distance by about 3 percent per 300 meters", scope := "altitudes above 900 meters", quote := "employer must increase the minimum approach distance by" },
+        { kind := .duty, who := "the employer", what := "consider damaged units in an insulator to have no insulating value", quote := "employer must consider damaged units in an insulator" },
+        { kind := .duty, who := "the employer", what := "ensure conditions assumed in engineering analysis are present during energized work", cond := ["analysis determines overvoltage lower than Table V-8"], refs := [⟨UsLaw.Cfr.T29.«s1926.960», "c/1/ii", some 20⟩], quote := "employer must ensure that any conditions assumed in" },
+        { kind := .duty, who := "the employer", what := "ensure proper functioning of insertion resistors and overvoltage-limiting devices", cond := ["engineering analysis assumes their proper operation"], quote := "employer must ensure the proper functioning of insertion" },
+        { kind := .duty, who := "the employer", what := "account for coupling to adjacent lines in engineering analysis", quote := "employer's engineering analysis must account for coupling" },
+        { kind := .duty, who := "the employer", what := "determine T at worksite", exc := ["using default values for T from Table V-8"], quote := "employer must determine T at the worksite." },
+        { kind := .duty, who := "the employer", what := "protect employees from hazards resulting from any gap sparkover", cond := ["employer installs protective gaps at worksite"], quote := "employer must protect employees from hazards resulting from" },
+        { kind := .permission, who := "employers", what := "use minimum approach distances in Table 6", when := "until March 31, 2015", quote := "Employers may use the minimum approach distances in" },
+        { kind := .permission, who := "employers", what := "use minimum approach distances in Table 7 through Table 14", cond := ["employer follows notes to those tables"], quote := "Employers may use the minimum approach distances in Table 7" }] }],
+    worded := [none] }
+
+noncomputable def c_p1926_app_Appendix_C_to_Subpart_CC_of_Part_1926 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "", none⟩, rules := [{ kind := .purpose, who := "written examination developers", what := "technical knowledge examination criteria for crane operators", quote := "contains information for employers, accredited testing organizations" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "a/2/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "a/2/iii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "a/2/iv", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "a/3", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "a/3/i", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "a/3/ii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "a/3/iii", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "a/3/iv", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "a/3/v", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "a/3/vi", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "a/4", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "a/4/i", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "a/4/ii", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "a/4/iii", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "a/4/iv", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "a/4/v", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "a/5", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "a/6", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "a/7", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "a/7/i", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "a/7/ii", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "a/7/iii", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "a/7/iv", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "a/7/v", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "a/8", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "a/9", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "a/10", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "a/11", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "a/12", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "a/13", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "a/14", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "a/15", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "a/16", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "a/16/i", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "a/16/ii", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "a/16/iii", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "a/16/iv", some 40⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "a/17", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "a/18", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "b", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "b/1", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "b/1/i", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "b/1/ii", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "b/2", some 47⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "b/3", some 48⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "b/4", some 49⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "b/5", some 50⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "c", some 51⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "c/1", some 52⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "c/2", some 53⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "c/3", some 54⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "c/4", some 55⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "c/5", some 56⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "c/6", some 57⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "c/7", some 58⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "c/8", some 59⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "c/9", some 60⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "c/10", some 61⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "c/11", some 62⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "c/12", some 63⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "c/12/i", some 64⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "c/12/ii", some 65⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "c/12/iii", some 66⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "c/12/iv", some 67⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "c/12/v", some 68⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "c/12/vi", some 69⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "c/12/vii", some 70⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "c/12/viii", some 71⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "c/12/ix", some 72⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "c/13", some 73⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "c/13/i", some 74⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "c/13/ii", some 75⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "c/13/iii", some 76⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "c/13/iv", some 77⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "c/13/v", some 78⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "c/13/vi", some 79⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "c/13/vii", some 80⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "c/13/viii", some 81⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "c/13/ix", some 82⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "c/14", some 83⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "c/15", some 84⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "c/15/i", some 85⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "c/15/ii", some 86⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "c/15/iii", some 87⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "c/15/iv", some 88⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "c/15/v", some 89⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "c/15/vi", some 90⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "c/15/vii", some 91⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "c/16", some 92⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "d", some 93⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "d/1", some 94⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "d/2", some 95⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "d/3", some 96⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "d/3/i", some 97⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "d/3/ii", some 98⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "d/3/iii", some 99⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "d/3/iv", some 100⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "d/3/v", some 101⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "d/3/vi", some 102⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "d/3/vii", some 103⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-CC-of-Part-1926», "d/4", some 104⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82, some 83, some 84, some 85, some 86, some 87, some 88, some 89, some 90, some 91, some 92, some 93, some 94, some 95, some 96, some 97, some 98, some 99, some 100, some 101, some 102, some 103, some 104] }
+
+noncomputable def c_p1926_app_Appendix_C_to_Subpart_M_of_Part_1926 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-M-of-Part-1926»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-M-of-Part-1926», "", none⟩, rules := [{ kind := .purpose, who := "employer", what := "use non-mandatory guidelines for complying with fall arrest standards", refs := [⟨UsLaw.Cfr.T29.«s1926.502», "d", some 35⟩, ⟨UsLaw.Cfr.T29.«s1926.502», "d/16", some 58⟩, ⟨UsLaw.Cfr.T29.«s1926.502», "e/3", some 75⟩, ⟨UsLaw.Cfr.T29.«s1926.502», "e/4", some 76⟩], quote := "non-mandatory guideline to assist employers comply" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-M-of-Part-1926», "b/1", some 1⟩, rules := [{ kind := .procedure, who := "employer", what := "attach lifelines lanyards and deceleration devices as in use", quote := "should be attached to an anchorage" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-M-of-Part-1926», "b/2", some 2⟩, rules := [{ kind := .procedure, who := "employer", what := "use rigid anchorage deflecting no more than 0.04 inches", quote := "should not have a deflection greater" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-M-of-Part-1926», "b/3", some 3⟩, rules := [{ kind := .procedure, who := "employer", what := "use load measuring instrumentation with 500 Hz frequency response", quote := "frequency response of the load measuring" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-M-of-Part-1926», "b/4", some 4⟩, rules := [{ kind := .procedure, who := "employer", what := "use rigid cylindrical or torso-shaped test weight", quote := "test weight used in the strength" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-M-of-Part-1926», "b/5", some 5⟩, rules := [{ kind := .procedure, who := "employer", what := "use system lanyard or least elastic available lanyard", quote := "lanyard or lifeline used to create" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-M-of-Part-1926», "b/6", some 6⟩, rules := [{ kind := .procedure, who := "employer", what := "release hoisted test weight quickly without appreciable motion", quote := "hoisted to the required level and" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-M-of-Part-1926», "b/7", some 7⟩, rules := [{ kind := .procedure, who := "employer", what := "evaluate system performance across range of environmental conditions", quote := "system's performance should be evaluated" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-M-of-Part-1926», "b/8", some 8⟩, rules := [{ kind := .exemption, who := "personal fall arrest system", what := "be capable of further operation following test", when := "following the test", quote := "need not be capable of further" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-M-of-Part-1926», "c/1", some 10⟩, rules := [{ kind := .procedure, who := "employer", what := "use 300 pound test weight during system strength tests", refs := [⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-M-of-Part-1926», "b/4", some 4⟩], quote := "test weight of 300 pounds" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-M-of-Part-1926», "c/2", some 11⟩, rules := [{ kind := .procedure, who := "employer", what := "drop test weight once using new unused system", quote := "consists of dropping the test weight" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-M-of-Part-1926», "c/3", some 12⟩, rules := [{ kind := .procedure, who := "employer", what := "use 6 foot lanyard length for lanyard systems", quote := "lanyard length should be 6 feet" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-M-of-Part-1926», "c/4", some 13⟩, rules := [{ kind := .procedure, who := "employer", what := "keep lifeline length above centerline to anchorage within 2 feet", quote := "should not exceed 2 feet" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-M-of-Part-1926», "c/5", some 14⟩, rules := [{ kind := .procedure, who := "employer", what := "rig test weight to free fall 7.5 feet without obstruction", quote := "rigged to free fall a distance" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-M-of-Part-1926», "c/6", some 15⟩, rules := [{ kind := .procedure, who := "employer", what := "rig test weight to free fall 4 feet", quote := "rigged to free fall a distance of 4 feet" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-M-of-Part-1926», "c/7", some 16⟩, rules := [{ kind := .effect, who := "test weight", what := "fails strength test upon detaching from belt or harness", quote := "Any weight which detaches from the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-M-of-Part-1926», "d", some 17⟩, rules := [{ kind := .procedure, who := "employer", what := "drop 220 pound test weight once using new system", refs := [⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-M-of-Part-1926», "b/4", some 4⟩], quote := "consists of dropping the respective test" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-M-of-Part-1926», "d/2/ii", some 21⟩, rules := [{ kind := .procedure, who := "employer", what := "drop 220 pound test weight up to 6 feet free fall", refs := [⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-M-of-Part-1926», "b/4", some 4⟩], quote := "test weight should fall free from" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-M-of-Part-1926», "d/3/ii/A", some 26⟩, rules := [{ kind := .procedure, who := "employer", what := "drop test weight distance equal to connection distance", quote := "free fall a distance equal to" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-M-of-Part-1926», "d/3/ii/B", some 27⟩, rules := [{ kind := .procedure, who := "employer", what := "evaluate self-activating systems and retracting lifelines", refs := [⟨UsLaw.Cfr.T29.«s1926.502», "d/20", some 67⟩, ⟨UsLaw.Cfr.T29.«s1926.502», "d/21", some 68⟩], quote := "free fall a distance equal to that" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-M-of-Part-1926», "e/3", some 35⟩, rules := [{ kind := .procedure, who := "employer", what := "obtain measured force from sample force test", quote := "The force measured during the sample" },
+        { kind := .procedure, who := "employer", what := "obtain maximum elongation measured for lanyards", quote := "maximum elongation measured for lanyards" },
+        { kind := .procedure, who := "employer", what := "obtain deceleration distance measured for deceleration devices", quote := "deceleration distance measured for deceleration" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-M-of-Part-1926», "e/4", some 36⟩, rules := [{ kind := .procedure, who := "employer", what := "obtain caution statements on critical use limitations", quote := "Caution statements on critical use limitations" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-M-of-Part-1926», "e/5", some 37⟩, rules := [{ kind := .procedure, who := "employer", what := "obtain application limits from supplier", quote := "Application limits" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-M-of-Part-1926», "e/6", some 38⟩, rules := [{ kind := .procedure, who := "employer", what := "obtain proper hook-up anchoring and tie-off techniques", quote := "Proper hook-up, anchoring and tie-off" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-M-of-Part-1926», "e/7", some 39⟩, rules := [{ kind := .procedure, who := "employer", what := "obtain proper climbing techniques from supplier", quote := "Proper climbing techniques" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-M-of-Part-1926», "e/8", some 40⟩, rules := [{ kind := .procedure, who := "employer", what := "obtain methods of inspection use cleaning and storage", quote := "Methods of inspection, use, cleaning" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-M-of-Part-1926», "e/9", some 41⟩, rules := [{ kind := .duty, who := "employer", what := "provide supplier instructions to employees during training", refs := [⟨UsLaw.Cfr.T29.«s1926.502», "d/20", some 67⟩, ⟨UsLaw.Cfr.T29.«s1926.502», "d/21", some 68⟩], quote := "information should be provided to employees" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-M-of-Part-1926», "h/1/i", some 46⟩, rules := [{ kind := .procedure, who := "employer", what := "have qualified person or engineer design installed anchorages", quote := "design an anchor point to be" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-M-of-Part-1926», "h/1/ii", some 47⟩, rules := [{ kind := .prohibition, who := "employer", what := "connect nonlocking snaphooks directly to lifelines or dees", exc := ["properly designed locking snaphooks are used"], refs := [⟨UsLaw.Cfr.T29.«s1926.502», "d/6", some 41⟩], quote := "following connections must be avoided" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-M-of-Part-1926», "j/2/iii", some 61⟩, rules := [{ kind := .prohibition, who := "employer", what := "connect two snaphooks to each other", exc := ["properly designed locking snaphooks are used"], quote := "Two snaphooks connected to each other" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-M-of-Part-1926», "j/2/iv", some 62⟩, rules := [{ kind := .prohibition, who := "employer", what := "connect snaphook back on its integral lanyard", exc := ["properly designed locking snaphooks are used"], quote := "snaphook connected back on its integral" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-M-of-Part-1926», "j/2/v", some 63⟩, rules := [{ kind := .prohibition, who := "employer", what := "connect snaphook to webbing loop or webbing lanyard", exc := ["properly designed locking snaphooks are used"], quote := "snaphook connected to a webbing loop" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-M-of-Part-1926», "j/2/vi", some 64⟩, rules := [{ kind := .prohibition, who := "employer", what := "use improperly dimensioned connection points that depress snaphook keeper", exc := ["properly designed locking snaphooks are used"], quote := "allow the snaphook keeper to be" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-M-of-Part-1926», "l", some 66⟩, rules := [{ kind := .procedure, who := "employer", what := "add elongation and deceleration distances to free fall distance", quote := "must be added to the free" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-M-of-Part-1926», "m", some 67⟩, rules := [{ kind := .procedure, who := "employer", what := "follow manufacturer instructions and minimize swing and obstruction hazards", quote := "manufacturer's instructions should be followed" }] }],
+    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 21, some 26, some 27, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 46, some 47, some 61, some 62, some 63, some 64, some 66, some 67] }
+
+noncomputable def c_p1926_app_Appendix_C_to_Subpart_P_of_Part_1926 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-P-of-Part-1926»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-P-of-Part-1926», "a", some 0⟩, rules := [{ kind := .duty, who := "employer", what := "design timber shoring systems under 1926.652(c)(1) using this appendix", scope := "trenches not exceeding 20 feet deep", refs := [⟨UsLaw.Cfr.T29.«s1926.652», "c/1", some 25⟩], quote := "This appendix must be used when" },
+        { kind := .duty, who := "employer", what := "design other shoring and protective systems under 1926.652(b) and 1926.652(c)", refs := [⟨UsLaw.Cfr.T29.«s1926.652», "b", some 5⟩, ⟨UsLaw.Cfr.T29.«s1926.652», "c", some 24⟩], quote := "must be designed in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-P-of-Part-1926», "b", some 1⟩, rules := [{ kind := .duty, who := "user", what := "determine excavation soil type using appendix A before using appendix data", refs := [⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-P-of-Part-1926», "", none⟩], quote := "must first be determined using the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-P-of-Part-1926», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-P-of-Part-1926», "c/1", some 3⟩, rules := [{ kind := .exemption, who := "stable rock", what := "exempt stable rock from timber shoring requirements", quote := "Stable rock is exempt from shoring" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-P-of-Part-1926», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-P-of-Part-1926», "c/3", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-P-of-Part-1926», "c/4", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-P-of-Part-1926», "c/5", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-P-of-Part-1926», "d", some 8⟩, rules := [{ kind := .effect, who := "timber members", what := "determine member sizes from NBS report, existing codes, or empirical practice", scope := "Tables C-1.1 through C-1.3", quote := "are taken from the National Bureau" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-P-of-Part-1926», "d/1/ii", some 11⟩, rules := [{ kind := .effect, who := "timber members", what := "interpret required member dimensions as actual dimensions not nominal dimensions", scope := "Tables C-1.1 through C-1.3", quote := "refer to actual dimensions and not" },
+        { kind := .duty, who := "employer", what := "design shoring for situations not covered as specified in 1926.652(c)", refs := [⟨UsLaw.Cfr.T29.«s1926.652», "c", some 24⟩], quote := "must be designed as specified in" },
+        { kind := .duty, who := "employer", what := "design alternate timber shoring or other protective system under 1926.652", cond := ["any listed condition is present"], refs := [⟨UsLaw.Cfr.T29.«s1926.652», "", none⟩, ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-P-of-Part-1926», "d/2/ii/A", some 15⟩, ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-P-of-Part-1926», "d/2/ii/B", some 16⟩, ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-P-of-Part-1926», "d/2/ii/C", some 17⟩, ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-P-of-Part-1926», "d/2/ii/D", some 18⟩], quote := "Either an alternate timber shoring system" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-P-of-Part-1926», "d/2/ii/A", some 15⟩, rules := [{ kind := .effect, who := "condition", what := "deem members inadequate when adjacent structure or material load exceeds surcharge", amt := "> 2-foot soil surcharge", quote := "loads imposed by structures or by" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-P-of-Part-1926», "d/2/ii/B", some 16⟩, rules := [{ kind := .effect, who := "condition", what := "deem members inadequate when vertical loads on cross braces exceed 240 pounds", amt := "> 240-pound gravity load", quote := "vertical loads imposed on cross braces" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-P-of-Part-1926», "d/2/ii/C", some 17⟩, rules := [{ kind := .effect, who := "condition", what := "deem members inadequate when equipment surcharge loads exceed 20,000 pounds", amt := "> 20000 pounds", quote := "surcharge loads are present from equipment" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-P-of-Part-1926», "d/2/ii/D", some 18⟩, rules := [{ kind := .effect, who := "condition", what := "deem members inadequate when lower trench shored and upper sloped or benched", exc := ["slope < 3H:1V", "members selected from overall trench depth"], quote := "only the lower portion of a" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-P-of-Part-1926», "f/1", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-P-of-Part-1926», "f/2", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-P-of-Part-1926», "f/3", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-P-of-Part-1926», "f/4", some 24⟩, rules := [{ kind := .duty, who := "employer", what := "firmly embed uprights or use a mudsill", cond := ["lowest crossbrace to trench bottom distance > 2.5 feet"], amt := "> 2.5 feet", quote := "uprights shall be firmly embedded or" },
+        { kind := .prohibition, who := "employer", what := "exceed 36 inches from lowest crossbrace center to trench bottom", cond := ["uprights are embedded"], amt := "<= 36 inches", quote := "shall not exceed 36 inches" },
+        { kind := .prohibition, who := "employer", what := "exceed 42 inches from lowest crossbrace center to trench bottom", cond := ["mudsills are used"], amt := "<= 42 inches", quote := "shall not exceed 42 inches" },
+        { kind := .permission, who := "employer", what := "use trench jacks in lieu of or with timber crossbraces", quote := "Trench jacks may be used in" },
+        { kind := .duty, who := "employer", what := "place top crossbrace at most two feet below top of trench", when := "vertical spacing of crossbraces is four feet", amt := "<= 2 feet", quote := "place the top crossbrace no more" },
+        { kind := .duty, who := "employer", what := "place top crossbrace at most 2.5 feet below top of trench", when := "vertical spacing of crossbraces is five feet", amt := "<= 2.5 feet", quote := "place the top crossbrace no more" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 11, some 15, some 16, some 17, some 18, some 21, some 22, some 23, some 24] }
+
+noncomputable def c_p1926_app_Appendix_C_to_Subpart_V_of_Part_1926 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-V-of-Part-1926»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-C-to-Subpart-V-of-Part-1926», "", none⟩, rules := [] }],
+    worded := [none] }
+
+noncomputable def c_p1926_app_Appendix_D_to_Subpart_M_of_Part_1926 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1926/app-Appendix-D-to-Subpart-M-of-Part-1926»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-D-to-Subpart-M-of-Part-1926», "", none⟩, rules := [{ kind := .purpose, who := "employers", what := "assist in complying with positioning device requirements", refs := [⟨UsLaw.Cfr.T29.«s1926.502», "e", some 72⟩, ⟨UsLaw.Cfr.T29.«s1926.502», "d", some 35⟩], quote := "non-mandatory guideline to assist employers" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-D-to-Subpart-M-of-Part-1926», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "tester", what := "attach single strap or double strap positioning devices as specified", quote := "shall have one end attached" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-D-to-Subpart-M-of-Part-1926», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "fixed anchorage", what := "must be rigid with deflection not exceeding .04 inches under load", amt := "<= 0.04 inches, 2250 pounds", quote := "shall not have a deflection greater" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-D-to-Subpart-M-of-Part-1926», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "tester", what := "use specified 250 pound rigid test weight with 38-inch girth", amt := "250 pounds, 38 inches", quote := "test weight of 250 pounds" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-D-to-Subpart-M-of-Part-1926», "a/4", some 4⟩, rules := [{ kind := .procedure, who := "tester", what := "drop test weight once per new system without system failure", quote := "dropping the specified weight one time" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-D-to-Subpart-M-of-Part-1926», "a/5", some 5⟩, rules := [{ kind := .procedure, who := "tester", what := "hoist test weight 4 feet and drop for 4-foot vertical free fall", amt := "4 feet", quote := "hoisted exactly 4 feet" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-D-to-Subpart-M-of-Part-1926», "a/6", some 6⟩, rules := [{ kind := .effect, who := "test", what := "deemed failed when breakage or slippage permits weight to fall free", quote := "test is failed whenever any breakage" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-D-to-Subpart-M-of-Part-1926», "a/7", some 7⟩, rules := [{ kind := .duty, who := "employer", what := "withdraw defective positioning components immediately and tag, mark, or destroy", refs := [⟨UsLaw.Cfr.T29.«s1926.502», "e/5", some 77⟩], quote := "must be withdrawn from service immediately" }] }],
+    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_p1926_app_Appendix_D_to_Subpart_P_of_Part_1926 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1926/app-Appendix-D-to-Subpart-P-of-Part-1926»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-D-to-Subpart-P-of-Part-1926», "a", some 0⟩, rules := [{ kind := .duty, who := "employer", what := "use this appendix when hydraulic protective system design cannot meet 1926.652(c)(2)", scope := "trenches not exceeding 20 feet deep", refs := [⟨UsLaw.Cfr.T29.«s1926.652», "c/2", some 26⟩], quote := "This appendix must be used when" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-D-to-Subpart-P-of-Part-1926», "b", some 1⟩, rules := [{ kind := .duty, who := "user", what := "determine excavation soil type using appendix A before using appendix data", refs := [⟨UsLaw.Cfr.T29.«p1926/app-Appendix-A-to-Subpart-P-of-Part-1926», "", none⟩], quote := "must first be determined using the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-D-to-Subpart-P-of-Part-1926», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-D-to-Subpart-P-of-Part-1926», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-D-to-Subpart-P-of-Part-1926», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-D-to-Subpart-P-of-Part-1926», "c/3", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-D-to-Subpart-P-of-Part-1926», "c/4", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-D-to-Subpart-P-of-Part-1926», "c/5", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-D-to-Subpart-P-of-Part-1926», "c/6", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-D-to-Subpart-P-of-Part-1926», "d/1", some 10⟩, rules := [{ kind := .effect, who := "vertical shore rails and horizontal wales", what := "require meeting Section Modulus requirements in D-1 Tables and 6061-T6 aluminum", quote := "meet the Section Modulus requirements in" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-D-to-Subpart-P-of-Part-1926», "d/2", some 11⟩, rules := [{ kind := .effect, who := "2-inch hydraulic cylinders", what := "require minimum 2-inch inside diameter and 18,000 pounds axial compressive capacity", amt := ">= 2-inch ID, >= 18000 pounds", quote := "shall be a minimum 2-inch inside" },
+        { kind := .effect, who := "3-inch hydraulic cylinders", what := "require minimum 3-inch inside diameter and 30,000 pounds axial compressive capacity", amt := ">= 3-inch ID, >= 30000 pounds", quote := "shall be a minimum 3-inch inside" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-D-to-Subpart-P-of-Part-1926», "d/3/i", some 13⟩, rules := [{ kind := .duty, who := "employer", what := "design shoring for uncovered situations as specified in 1926.652(c)", refs := [⟨UsLaw.Cfr.T29.«s1926.652», "c", some 24⟩], quote := "must be otherwise designed as specified" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-D-to-Subpart-P-of-Part-1926», "d/3/ii", some 14⟩, rules := [{ kind := .duty, who := "employer", what := "design alternative hydraulic shoring or other protective system under 1926.652", cond := ["any listed condition is present"], refs := [⟨UsLaw.Cfr.T29.«s1926.652», "", none⟩, ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-D-to-Subpart-P-of-Part-1926», "d/3/ii/A", some 15⟩, ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-D-to-Subpart-P-of-Part-1926», "d/3/ii/B", some 16⟩, ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-D-to-Subpart-P-of-Part-1926», "d/3/ii/C", some 17⟩], quote := "an alternative aluminum hydraulic shoring system" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-D-to-Subpart-P-of-Part-1926», "d/3/ii/A", some 15⟩, rules := [{ kind := .effect, who := "condition", what := "deem members inadequate when vertical loads on cross braces exceed 100 pounds", amt := "> 100 pound gravity load", quote := "exceed a 100 Pound gravity" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-D-to-Subpart-P-of-Part-1926», "d/3/ii/B", some 16⟩, rules := [{ kind := .effect, who := "condition", what := "deem members inadequate when equipment surcharge loads exceed 20,000 pounds", amt := "> 20000 pounds", quote := "surcharge loads are present from equipment" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-D-to-Subpart-P-of-Part-1926», "d/3/ii/C", some 17⟩, rules := [{ kind := .effect, who := "condition", what := "deem members inadequate when lower trench shored and upper sloped or benched", exc := ["slope < 3H:1V", "members selected from overall trench depth"], quote := "only the lower portion or a" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-D-to-Subpart-P-of-Part-1926», "f/1", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-D-to-Subpart-P-of-Part-1926», "f/2", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-D-to-Subpart-P-of-Part-1926», "f/3", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-D-to-Subpart-P-of-Part-1926», "f/4", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-D-to-Subpart-P-of-Part-1926», "f/5", some 24⟩, rules := [{ kind := .duty, who := "employer", what := "equip 2-inch cylinders with structural steel tube or manufacturer oversleeves", quote := "shall have structural steel tube (3.5" },
+        { kind := .effect, who := "vertical shoring rails", what := "require minimum section modulus of 0.40 inch", amt := ">= 0.40 inch", quote := "shall have a minimum section modulus" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-D-to-Subpart-P-of-Part-1926», "g/6", some 31⟩, rules := [{ kind := .duty, who := "employer", what := "install at least three vertical shores spaced equally horizontally in group", when := "vertical shores are used", amt := ">= 3 shores", quote := "there must be a minimum of" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-D-to-Subpart-P-of-Part-1926», "g/7", some 32⟩, rules := [{ kind := .effect, who := "plywood", what := "require 1.125 inch softwood or 0.75 inch 14-ply arctic white birch", amt := "1.125 inch, 0.75 inch", quote := "Plywood shall be 1.125 in." }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-D-to-Subpart-P-of-Part-1926», "g/8", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-D-to-Subpart-P-of-Part-1926», "g/9", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-D-to-Subpart-P-of-Part-1926», "g/10", some 35⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 13, some 14, some 15, some 16, some 17, some 20, some 21, some 22, some 23, some 24, some 31, some 32, some 33, some 34, some 35] }
+
+noncomputable def c_p1926_app_Appendix_D_to_Subpart_R_of_Part_1926 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1926/app-Appendix-D-to-Subpart-R-of-Part-1926»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-D-to-Subpart-R-of-Part-1926», "1", some 0⟩, rules := [{ kind := .other, who := "CDZ", what := "define controlled decking zone by control line or access restriction", refs := [⟨UsLaw.Cfr.T29.«p1926/app-Appendix-D-to-Subpart-R-of-Part-1926», "1/i", some 1⟩, ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-D-to-Subpart-R-of-Part-1926», "1/ii", some 2⟩, ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-D-to-Subpart-R-of-Part-1926», "1/iii", some 3⟩], quote := "controlled decking zone (CDZ) is defined" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-D-to-Subpart-R-of-Part-1926», "1/i", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-D-to-Subpart-R-of-Part-1926», "1/ii", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-D-to-Subpart-R-of-Part-1926», "1/iii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-D-to-Subpart-R-of-Part-1926», "2", some 4⟩, rules := [{ kind := .other, who := "control lines", what := "consist of specified materials meeting height and strength guidelines", refs := [⟨UsLaw.Cfr.T29.«p1926/app-Appendix-D-to-Subpart-R-of-Part-1926», "2/i", some 5⟩, ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-D-to-Subpart-R-of-Part-1926», "2/ii", some 6⟩], quote := "Control lines consist of ropes, wires" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-D-to-Subpart-R-of-Part-1926», "2/i", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-D-to-Subpart-R-of-Part-1926», "2/ii", some 6⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_p1926_app_Appendix_D_to_Subpart_V_of_Part_1926 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1926/app-Appendix-D-to-Subpart-V-of-Part-1926»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-D-to-Subpart-V-of-Part-1926», "", none⟩, rules := [{ kind := .duty, who := "employer", what := "secure wood pole so it does not fail while employee climbs", cond := ["employer finds pole unsafe to climb or work from"], quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_p1926_app_Appendix_E_to_Subpart_M_of_Part_1926 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1926/app-Appendix-E-to-Subpart-M-of-Part-1926»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-E-to-Subpart-M-of-Part-1926», "", none⟩, rules := [{ kind := .duty, who := "employers", what := "develop and follow a fall protection plan", cond := ["infeasible or creates greater hazard to use conventional systems", "engaged in leading edge, precast concrete, or residential work"], refs := [⟨UsLaw.Cfr.T29.«s1926.502», "k", some 147⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-E-to-Subpart-M-of-Part-1926», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-E-to-Subpart-M-of-Part-1926», "2", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-E-to-Subpart-M-of-Part-1926», "3", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-E-to-Subpart-M-of-Part-1926», "4", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-E-to-Subpart-M-of-Part-1926», "5", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-E-to-Subpart-M-of-Part-1926», "6", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-E-to-Subpart-M-of-Part-1926», "6/a", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-E-to-Subpart-M-of-Part-1926», "6/b", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-E-to-Subpart-M-of-Part-1926», "6/c", some 8⟩, rules := [{ kind := .other, who := "erector", what := "evaluate feasibility of horizontal cable between columns", scope := "multi-story building", quote := "" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_p1926_app_Appendix_E_to_Subpart_R_of_Part_1926 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1926/app-Appendix-E-to-Subpart-R-of-Part-1926»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-E-to-Subpart-R-of-Part-1926», "", none⟩, rules := [{ kind := .effect, who := "training requirements", what := "deemed met if employees complete DOL-approved apprenticeship course", refs := [⟨UsLaw.Cfr.T29.«s1926.761», "", none⟩], quote := "training requirements of § 1926.761 will" }] }],
+    worded := [none] }
+
+noncomputable def c_p1926_app_Appendix_E_to_Subpart_V_of_Part_1926 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1926/app-Appendix-E-to-Subpart-V-of-Part-1926»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-E-to-Subpart-V-of-Part-1926», "", none⟩, rules := [{ kind := .duty, who := "employer", what := "conduct flame and arc assessment for each employee", refs := [⟨UsLaw.Cfr.T29.«s1926.960», "g/1", some 41⟩], quote := "employer must conduct an assessment for each employee" },
+        { kind := .duty, who := "employer", what := "select reasonable incident heat energy estimation method", refs := [⟨UsLaw.Cfr.T29.«s1926.960», "g/2", some 42⟩], quote := "employer must select a method of estimating incident heat" },
+        { kind := .duty, who := "employer", what := "consider equipment enclosure size and working distance", refs := [⟨UsLaw.Cfr.T29.«s1926.960», "g/2", some 42⟩], quote := "must consider equipment enclosure size and the working distance" },
+        { kind := .duty, who := "employer", what := "use arc gap estimate reasonably resembling actual exposures", refs := [⟨UsLaw.Cfr.T29.«s1926.960», "g/2", some 42⟩], quote := "employer must use an estimate that reasonably resembles" },
+        { kind := .permission, who := "employer", what := "make broad estimates covering multiple system areas", cond := ["uses reasonable assumptions", "estimates represent maximum exposure"], refs := [⟨UsLaw.Cfr.T29.«s1926.960», "g/2", some 42⟩], quote := "permits the employer to make broad estimates that cover" },
+        { kind := .prohibition, who := "employees", what := "wear meltable clothing", refs := [⟨UsLaw.Cfr.T29.«s1926.960», "g/3", some 43⟩], quote := "prohibits clothing that could melt onto an employee's skin" },
+        { kind := .prohibition, who := "employees", what := "wear flammable clothing posing an ignition hazard", refs := [⟨UsLaw.Cfr.T29.«s1926.960», "g/3", some 43⟩], quote := "employees may not wear flammable clothing in conjunction" },
+        { kind := .duty, who := "employer", what := "ensure inner layer is flame-resistant if breakopen possible", refs := [⟨UsLaw.Cfr.T29.«s1926.960», "g/3", some 43⟩], quote := "next (inner) layer must be flame-resistant if it could" },
+        { kind := .duty, who := "employer", what := "consider possible electric arc sources regarding clothing ignition", refs := [⟨UsLaw.Cfr.T29.«s1926.960», "g/4/iii", some 47⟩], quote := "employer must consider these possible sources of electric arcs" }] }],
+    worded := [none] }
+
+noncomputable def c_p1926_app_Appendix_F_to_Subpart_P_of_Part_1926 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1926/app-Appendix-F-to-Subpart-P-of-Part-1926»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-F-to-Subpart-P-of-Part-1926», "", none⟩, rules := [{ kind := .duty, who := "registered professional engineer", what := "design protective systems for excavations exceeding 20 feet in depth", when := "excavation depth > 20 feet", refs := [⟨UsLaw.Cfr.T29.«s1926.652», "b", some 5⟩, ⟨UsLaw.Cfr.T29.«s1926.652», "c", some 24⟩], quote := "must be designed by a registered" }] }],
+    worded := [none] }
+
+noncomputable def c_p1926_app_Appendix_F_to_Subpart_R_of_Part_1926 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1926/app-Appendix-F-to-Subpart-R-of-Part-1926»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-F-to-Subpart-R-of-Part-1926», "", none⟩, rules := [{ kind := .other, who := "employer", what := "follow non-mandatory guidelines for column splices and safety cables", scope := "multi-story structures", refs := [⟨UsLaw.Cfr.T29.«s1926.756», "e", some 8⟩], quote := "column splice must be placed sufficiently high" }] }],
+    worded := [none] }
+
+noncomputable def c_p1926_app_Appendix_F_to_Subpart_V_of_Part_1926 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1926/app-Appendix-F-to-Subpart-V-of-Part-1926»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-F-to-Subpart-V-of-Part-1926», "", none⟩, rules := [{ kind := .procedure, who := "employer", what := "inspect body belts, positioning straps, and climbers per guidelines", quote := "Inspect body belts to ensure that" }] }],
+    worded := [none] }
+
+noncomputable def c_p1926_app_Appendix_G_to_Subpart_R_of_Part_1926 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "b", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "b/1", some 1⟩, rules := [{ kind := .duty, who := "employer", what := "maintain top edge height of top rails at specified levels", amt := "42 +/- 3 inches", quote := "Top edge height of top rails" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "b/2", some 2⟩, rules := [{ kind := .duty, who := "employer", what := "install intermediate structural members when wall is under 21 inches", exc := ["wall or parapet wall at least 21 inches high"], quote := "Midrails, screens, mesh, intermediate vertical" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "b/2/i", some 3⟩, rules := [{ kind := .duty, who := "employer", what := "install midrails midway between top edge and walking/working level", cond := ["midrails are used"], quote := "Midrails, when used, shall be installed" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "b/2/ii", some 4⟩, rules := [{ kind := .duty, who := "employer", what := "extend screens and mesh from top rail to walking level", cond := ["screens and mesh are used"], quote := "Screens and mesh, when used, shall extend" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "b/2/iii", some 5⟩, rules := [{ kind := .duty, who := "employer", what := "space intermediate members not more than 19 inches apart", cond := ["used between posts"], amt := "<= 19 inches", quote := "shall be not more than 19 inches" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "b/2/iv", some 6⟩, rules := [{ kind := .duty, who := "employer", what := "install other structural members with no openings over 19 inches", amt := "<= 19 inches", quote := "no openings in the guardrail system" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "b/3", some 7⟩, rules := [{ kind := .duty, who := "employer", what := "ensure guardrail systems withstand at least 200 pounds force", amt := ">= 200 pounds", quote := "capable of withstanding, without failure, a force" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "b/4", some 8⟩, rules := [{ kind := .duty, who := "employer", what := "ensure top edge does not deflect below 39 inches", cond := ["200 pound test load applied downward"], amt := ">= 39 inches", refs := [⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "b/3", some 7⟩], quote := "top edge of the guardrail shall not deflect" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "b/5", some 9⟩, rules := [{ kind := .duty, who := "employer", what := "ensure intermediate members withstand at least 150 pounds force", amt := ">= 150 pounds", quote := "capable of withstanding, without failure, a force of at least 150" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "b/6", some 10⟩, rules := [{ kind := .duty, who := "employer", what := "surface guardrail systems to prevent puncture or laceration injury", quote := "Guardrail systems shall be so surfaced" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "b/7", some 11⟩, rules := [{ kind := .prohibition, who := "employer", what := "overhang terminal posts with ends of rails", exc := ["overhang does not constitute projection hazard"], quote := "shall not overhang the terminal posts" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "b/8", some 12⟩, rules := [{ kind := .prohibition, who := "employer", what := "use steel or plastic banding as rails", quote := "Steel banding and plastic banding shall not" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "b/9", some 13⟩, rules := [{ kind := .duty, who := "employer", what := "ensure rails meet minimum thickness and wire ropes flagged", amt := ">= 0.25 inch", quote := "Top rails and midrails shall be at least" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "b/10", some 14⟩, rules := [{ kind := .duty, who := "employer", what := "place barrier across access opening during hoisting downtime", when := "hoisting operations are not taking place", quote := "a chain, gate or removable guardrail" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "b/11", some 15⟩, rules := [{ kind := .duty, who := "employer", what := "erect guardrail systems on all unprotected edges of hole", when := "guardrail systems are used at holes", quote := "erected on all unprotected sides or edges" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "b/12", some 16⟩, rules := [{ kind := .duty, who := "employer", what := "limit removable sides to two and cover hole when idle", when := "used around holes for passage of materials", amt := "<= 2 sides", quote := "not more than two sides provided" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "b/13", some 17⟩, rules := [{ kind := .duty, who := "employer", what := "provide gate or offset guardrails at access holes", when := "used around holes used as access points", quote := "provided with a gate, or be so offset" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "b/14", some 18⟩, rules := [{ kind := .duty, who := "employer", what := "erect guardrail systems along unprotected sides of ramps", when := "used on ramps and runways", quote := "erected along each unprotected side or edge" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "b/15", some 19⟩, rules := [{ kind := .duty, who := "employer", what := "inspect rope rails as frequently as necessary", refs := [⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "b/3", some 7⟩], quote := "inspected as frequently as necessary to ensure" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "c", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "c/1", some 21⟩, rules := [{ kind := .duty, who := "employer", what := "install safety nets within 30 feet below working surface", amt := "<= 30 feet", quote := "in no case more than 30 feet" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "c/2", some 22⟩, rules := [{ kind := .duty, who := "employer", what := "extend safety nets outward from work surface per schedule", quote := "extend outward from the outermost projection" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "c/3", some 23⟩, rules := [{ kind := .duty, who := "employer", what := "install safety nets with sufficient clearance below", refs := [⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "c/4/i", some 25⟩], quote := "installed with sufficient clearance under them" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "c/4", some 24⟩, rules := [{ kind := .duty, who := "employer", what := "ensure safety nets absorb impact force of drop test", refs := [⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "c/4/i", some 25⟩], quote := "capable of absorbing an impact force equal" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "c/4/i", some 25⟩, rules := [{ kind := .duty, who := "employer", what := "drop-test safety nets at jobsite before use and intervals", exc := ["certified under paragraph (c)(4)(ii)"], refs := [⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "c/4/ii", some 26⟩], quote := "safety nets and safety net installations shall be drop-tested" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "c/4/ii", some 26⟩, rules := [{ kind := .duty, who := "employer", what := "certify net compliance when drop test is unreasonable", cond := ["employer demonstrates drop test is unreasonable"], refs := [⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "c/3", some 23⟩, ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "c/4/i", some 25⟩], quote := "shall certify that the net and net installation" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "c/5", some 27⟩, rules := [{ kind := .duty, who := "employer", what := "inspect safety nets weekly and remove defective nets", amt := ">= 1 per week", quote := "Defective nets shall not be used" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "c/6", some 28⟩, rules := [{ kind := .duty, who := "employer", what := "remove fallen materials from safety net before next shift", quote := "removed as soon as possible from the net" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "c/7", some 29⟩, rules := [{ kind := .duty, who := "employer", what := "limit safety net mesh opening size and secure crossings", amt := "<= 36 sq inches, <= 6 inches", quote := "maximum size of each safety net mesh opening" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "c/8", some 30⟩, rules := [{ kind := .duty, who := "employer", what := "provide border rope with 5,000 pounds breaking strength", amt := ">= 5000 pounds", quote := "minimum breaking strength of 5,000 pounds" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "c/9", some 31⟩, rules := [{ kind := .duty, who := "employer", what := "ensure panel connections meet component strength and spacing", amt := "<= 6 inches", quote := "spaced not more than 6 inches" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "d", some 32⟩, rules := [{ kind := .prohibition, who := "employer", what := "use body belts as part of personal fall arrest system", quote := "body belts are not acceptable as part" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "d/1", some 33⟩, rules := [{ kind := .duty, who := "employer", what := "use forged, pressed, or formed steel for connectors", quote := "Connectors shall be drop forged, pressed" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "d/2", some 34⟩, rules := [{ kind := .duty, who := "employer", what := "ensure connectors have corrosion-resistant finish and smooth surfaces", quote := "Connectors shall have a corrosion-resistant finish" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "d/3", some 35⟩, rules := [{ kind := .duty, who := "employer", what := "ensure dee-rings and snaphooks have 5,000 pounds tensile strength", amt := ">= 5000 pounds", quote := "minimum tensile strength of 5,000 pounds" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "d/4", some 36⟩, rules := [{ kind := .duty, who := "employer", what := "proof-test dee-rings and snaphooks to 3,600 pounds", amt := ">= 3600 pounds", quote := "proof-tested to a minimum tensile load of 3,600" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "d/5", some 37⟩, rules := [{ kind := .duty, who := "employer", what := "use only locking type snaphooks", quote := "only locking type snaphooks shall be used" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "d/6", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "d/6/i", some 39⟩, rules := [{ kind := .prohibition, who := "employer", what := "engage snaphook directly to webbing, rope, or wire rope", exc := ["snaphook is locking type designed for connection"], quote := "directly to webbing, rope or wire rope" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "d/6/ii", some 40⟩, rules := [{ kind := .prohibition, who := "employer", what := "engage snaphooks to each other", exc := ["snaphook is locking type designed for connection"], quote := "to each other" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "d/6/iii", some 41⟩, rules := [{ kind := .prohibition, who := "employer", what := "engage snaphook to dee-ring with attached connector", exc := ["snaphook is locking type designed for connection"], quote := "to a dee-ring to which another snaphook" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "d/6/iv", some 42⟩, rules := [{ kind := .prohibition, who := "employer", what := "engage snaphook to horizontal lifeline", exc := ["snaphook is locking type designed for connection"], quote := "to a horizontal lifeline" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "d/6/v", some 43⟩, rules := [{ kind := .prohibition, who := "employer", what := "engage snaphook to incompatibly shaped or dimensioned object", exc := ["snaphook is locking type designed for connection"], quote := "to any object which is incompatibly shaped" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "d/7", some 44⟩, rules := [{ kind := .duty, who := "employer", what := "ensure lifeline connecting devices lock in both directions", scope := "suspended scaffolds or similar work platforms", quote := "capable of locking in both directions" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "d/8", some 45⟩, rules := [{ kind := .duty, who := "qualified person", what := "supervise design, installation, and use of horizontal lifelines", amt := "safety factor >= 2", quote := "under the supervision of a qualified person" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "d/9", some 46⟩, rules := [{ kind := .duty, who := "employer", what := "ensure lanyards and vertical lifelines have 5,000 pounds strength", amt := ">= 5000 pounds", quote := "minimum breaking strength of 5,000 pounds" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "d/10/i", some 48⟩, rules := [{ kind := .duty, who := "employer", what := "attach each employee to a separate vertical lifeline", exc := ["elevator shaft construction under (d)(10)(ii)"], refs := [⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "d/10/ii", some 49⟩], quote := "each employee shall be attached to a separate" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "d/10/ii", some 49⟩, rules := [{ kind := .permission, who := "employer", what := "attach two employees to same lifeline in hoistway", cond := ["working atop false car with guardrails"], amt := ">= 10000 pounds", quote := "two employees may be attached to the same" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "d/11", some 50⟩, rules := [{ kind := .duty, who := "employer", what := "protect lifelines against being cut or abraded", quote := "Lifelines shall be protected against being cut" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "d/12", some 51⟩, rules := [{ kind := .duty, who := "employer", what := "ensure 2-foot self-retracting lifelines sustain 3,000 pounds", amt := ">= 3000 pounds", quote := "capable of sustaining a minimum tensile load of 3,000" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "d/13", some 52⟩, rules := [{ kind := .duty, who := "employer", what := "ensure ripstitch or non-limiting lifelines sustain 5,000 pounds", amt := ">= 5000 pounds", quote := "capable of sustaining a minimum tensile load of 5,000" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "d/14", some 53⟩, rules := [{ kind := .duty, who := "employer", what := "use synthetic fibers for lanyard, lifeline, and harness ropes", quote := "made from synthetic fibers" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "d/15", some 54⟩, rules := [{ kind := .duty, who := "employer", what := "provide independent anchorages supporting 5,000 pounds per employee", exc := ["designed and used under (d)(15)(i) and (ii)"], amt := ">= 5000 pounds", refs := [⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "d/15/i", some 55⟩, ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "d/15/ii", some 56⟩], quote := "supporting at least 5,000 pounds" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "d/15/i", some 55⟩, rules := [{ kind := .duty, who := "employer", what := "maintain safety factor of at least two in fall arrest system", amt := "safety factor >= 2", quote := "maintains a safety factor of at least" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "d/15/ii", some 56⟩, rules := [{ kind := .duty, who := "qualified person", what := "supervise design, installation, and use of anchorages", quote := "under the supervision of a qualified person" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "d/16", some 57⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "d/16/i", some 58⟩, rules := [{ kind := .duty, who := "employer", what := "limit arresting force to 900 pounds with body belt", amt := "<= 900 pounds", quote := "limit maximum arresting force on an employee to 900" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "d/16/ii", some 59⟩, rules := [{ kind := .duty, who := "employer", what := "limit arresting force to 1,800 pounds with body harness", amt := "<= 1800 pounds", quote := "limit maximum arresting force on an employee to 1,800" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "d/16/iii", some 60⟩, rules := [{ kind := .duty, who := "employer", what := "rig systems to prevent free fall over 6 feet or lower contact", amt := "<= 6 feet", quote := "free fall more than 6 feet" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "d/16/iv", some 61⟩, rules := [{ kind := .duty, who := "employer", what := "limit maximum deceleration distance to 3.5 feet", amt := "<= 3.5 feet", quote := "limit maximum deceleration distance an employee travels" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "d/16/v", some 62⟩, rules := [{ kind := .duty, who := "employer", what := "withstand twice potential impact energy of employee fall", quote := "sufficient strength to withstand twice the potential" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "d/17", some 63⟩, rules := [{ kind := .duty, who := "employer", what := "locate attachment points at specified back positions", quote := "attachment point of the body belt shall" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "d/18", some 64⟩, rules := [{ kind := .duty, who := "employer", what := "use belts, harnesses, and components only for employee protection", quote := "used only for employee protection" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "d/19", some 65⟩, rules := [{ kind := .duty, who := "employer", what := "remove impact-loaded fall arrest systems from service immediately", quote := "immediately removed from service and shall not" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "d/20", some 66⟩, rules := [{ kind := .duty, who := "employer", what := "provide prompt rescue of employees or assure self-rescue", quote := "provide for prompt rescue of employees" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "d/21", some 67⟩, rules := [{ kind := .duty, who := "employer", what := "inspect personal fall arrest systems prior to each use", quote := "inspected prior to each use for wear" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "d/22", some 68⟩, rules := [{ kind := .duty, who := "employer", what := "ensure body belts are at least 1 5/8 inches wide", amt := ">= 1.625 inches", quote := "at least one and five-eighths" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "d/23", some 69⟩, rules := [{ kind := .prohibition, who := "employer", what := "attach personal fall arrest systems to guardrails or hoists", quote := "shall not be attached to guardrail systems" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "d/24", some 70⟩, rules := [{ kind := .duty, who := "employer", what := "rig personal fall arrest system to limit movement to edge", scope := "hoist areas", quote := "allow the movement of the employee only" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "e", some 71⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "e/1", some 72⟩, rules := [{ kind := .duty, who := "employer", what := "rig positioning devices to limit free fall to 2 feet", amt := "<= 2 feet", quote := "cannot free fall more than 2 feet" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "e/2", some 73⟩, rules := [{ kind := .duty, who := "employer", what := "secure positioning devices to anchorage supporting required load", amt := ">= 3000 pounds", quote := "capable of supporting at least twice the potential" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "e/3", some 74⟩, rules := [{ kind := .duty, who := "employer", what := "use forged, pressed, or formed steel for connectors", quote := "Connectors shall be drop forged, pressed or" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "e/4", some 75⟩, rules := [{ kind := .duty, who := "employer", what := "ensure connectors have corrosion-resistant finish and smooth surfaces", quote := "Connectors shall have a corrosion-resistant finish" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "e/5", some 76⟩, rules := [{ kind := .duty, who := "employer", what := "ensure connecting assemblies have 5,000 pounds tensile strength", amt := ">= 5000 pounds", quote := "minimum tensile strength of 5,000 pounds" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "e/6", some 77⟩, rules := [{ kind := .duty, who := "employer", what := "proof-test dee-rings and snaphooks to 3,600 pounds", amt := ">= 3600 pounds", quote := "proof-tested to a minimum tensile load of 3,600" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "e/7", some 78⟩, rules := [{ kind := .duty, who := "employer", what := "use only locking type snaphooks", quote := "only locking type snaphooks shall be used" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "e/8", some 79⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "e/8/i", some 80⟩, rules := [{ kind := .prohibition, who := "employer", what := "engage snaphook directly to webbing, rope, or wire rope", exc := ["snaphook is locking type designed for connection"], quote := "directly to webbing, rope or wire rope" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "e/8/ii", some 81⟩, rules := [{ kind := .prohibition, who := "employer", what := "engage snaphooks to each other", exc := ["snaphook is locking type designed for connection"], quote := "to each other" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "e/8/iii", some 82⟩, rules := [{ kind := .prohibition, who := "employer", what := "engage snaphook to dee-ring with attached connector", exc := ["snaphook is locking type designed for connection"], quote := "to a dee-ring to which another snaphook" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "e/8/iv", some 83⟩, rules := [{ kind := .prohibition, who := "employer", what := "engage snaphook to horizontal lifeline", exc := ["snaphook is locking type designed for connection"], quote := "to a horizontal lifeline; or to depress" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "e/8/v", some 84⟩, rules := [{ kind := .prohibition, who := "employer", what := "engage snaphook to incompatibly shaped or dimensioned object", exc := ["snaphook is locking type designed for connection"], quote := "to any object which is incompatibly shaped" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "e/9", some 85⟩, rules := [{ kind := .duty, who := "employer", what := "inspect positioning device systems prior to each use", quote := "inspected prior to each use for wear" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-R-of-Part-1926», "e/10", some 86⟩, rules := [{ kind := .duty, who := "employer", what := "use belts, harnesses, and components only for employee protection", quote := "used only for employee protection" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82, some 83, some 84, some 85, some 86] }
+
+noncomputable def c_p1926_app_Appendix_G_to_Subpart_V_of_Part_1926 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-V-of-Part-1926»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-G-to-Subpart-V-of-Part-1926», "", none⟩, rules := [{ kind := .other, who := "employer", what := "reference consensus standards for assistance in complying with Subpart V", quote := "references contained in this appendix provide information" }] }],
+    worded := [none] }
+
+noncomputable def c_p1926_app_Appendix_H_to_Subpart_R_of_Part_1926 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1926/app-Appendix-H-to-Subpart-R-of-Part-1926»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Appendix-H-to-Subpart-R-of-Part-1926», "", none⟩, rules := [{ kind := .other, who := "employer", what := "follow non-mandatory guidelines for double connections", refs := [⟨UsLaw.Cfr.T29.«s1926.756», "c/1", some 5⟩], quote := "Clipped end connections are connection material" }] }],
+    worded := [none] }
+
+noncomputable def c_p1926_app_Non_mandatory_Appendix_A_to_Subpart_L_of_Part_1926 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1926/app-Non-mandatory-Appendix-A-to-Subpart-L-of-Part-1926»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Non-mandatory-Appendix-A-to-Subpart-L-of-Part-1926», "", none⟩, rules := [{ kind := .permission, who := "employer", what := "use guidelines and tables as starting point", quote := "An employer may use these guidelines" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Non-mandatory-Appendix-A-to-Subpart-L-of-Part-1926», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Non-mandatory-Appendix-A-to-Subpart-L-of-Part-1926», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Non-mandatory-Appendix-A-to-Subpart-L-of-Part-1926», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Non-mandatory-Appendix-A-to-Subpart-L-of-Part-1926», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Non-mandatory-Appendix-A-to-Subpart-L-of-Part-1926», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Non-mandatory-Appendix-A-to-Subpart-L-of-Part-1926», "f", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Non-mandatory-Appendix-A-to-Subpart-L-of-Part-1926», "g", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Non-mandatory-Appendix-A-to-Subpart-L-of-Part-1926», "h", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Non-mandatory-Appendix-A-to-Subpart-L-of-Part-1926», "i", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Non-mandatory-Appendix-A-to-Subpart-L-of-Part-1926», "j", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Non-mandatory-Appendix-A-to-Subpart-L-of-Part-1926», "k", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Non-mandatory-Appendix-A-to-Subpart-L-of-Part-1926», "l", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Non-mandatory-Appendix-A-to-Subpart-L-of-Part-1926», "m", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Non-mandatory-Appendix-A-to-Subpart-L-of-Part-1926», "n", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Non-mandatory-Appendix-A-to-Subpart-L-of-Part-1926», "o", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Non-mandatory-Appendix-A-to-Subpart-L-of-Part-1926», "p", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Non-mandatory-Appendix-A-to-Subpart-L-of-Part-1926», "q/1", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Non-mandatory-Appendix-A-to-Subpart-L-of-Part-1926», "q/2", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Non-mandatory-Appendix-A-to-Subpart-L-of-Part-1926», "r", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Non-mandatory-Appendix-A-to-Subpart-L-of-Part-1926», "s", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Non-mandatory-Appendix-A-to-Subpart-L-of-Part-1926», "t", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Non-mandatory-Appendix-A-to-Subpart-L-of-Part-1926», "u", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Non-mandatory-Appendix-A-to-Subpart-L-of-Part-1926», "v", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Non-mandatory-Appendix-A-to-Subpart-L-of-Part-1926», "w", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Non-mandatory-Appendix-A-to-Subpart-L-of-Part-1926», "x", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Non-mandatory-Appendix-A-to-Subpart-L-of-Part-1926», "y", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Non-mandatory-Appendix-A-to-Subpart-L-of-Part-1926», "z", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Non-mandatory-Appendix-A-to-Subpart-L-of-Part-1926», "z/i", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Non-mandatory-Appendix-A-to-Subpart-L-of-Part-1926», "z/ii", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Non-mandatory-Appendix-A-to-Subpart-L-of-Part-1926», "z/c", some 30⟩, rules := [{ kind := .permission, who := "employer", what := "use fabricated planks instead of solid sawn planks", quote := "Fabricated planks and platforms may be used" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Non-mandatory-Appendix-A-to-Subpart-L-of-Part-1926», "z/d", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Non-mandatory-Appendix-A-to-Subpart-L-of-Part-1926», "ii", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Non-mandatory-Appendix-A-to-Subpart-L-of-Part-1926», "ii/i", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Non-mandatory-Appendix-A-to-Subpart-L-of-Part-1926», "ii/ii", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Non-mandatory-Appendix-A-to-Subpart-L-of-Part-1926», "ii/l", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Non-mandatory-Appendix-A-to-Subpart-L-of-Part-1926», "ii/m", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Non-mandatory-Appendix-A-to-Subpart-L-of-Part-1926», "ii/m/1", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Non-mandatory-Appendix-A-to-Subpart-L-of-Part-1926», "ii/m/2", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Non-mandatory-Appendix-A-to-Subpart-L-of-Part-1926», "ii/m/3", some 39⟩, rules := [{ kind := .duty, who := "employer", what := "install taut wire or synthetic rope safety line", cond := ["space between platform and tank exceeds 12 inches"], refs := [⟨UsLaw.Cfr.T29.«s1926.451», "g/4", some 177⟩], quote := "A taut wire or synthetic rope" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Non-mandatory-Appendix-A-to-Subpart-L-of-Part-1926», "ii/m/4", some 40⟩, rules := [{ kind := .duty, who := "employer", what := "use specified Douglas Fir or Yellow Pine planks", quote := "Scaffold planks of rough full-dimensioned" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Non-mandatory-Appendix-A-to-Subpart-L-of-Part-1926», "ii/m/5", some 41⟩, rules := [{ kind := .duty, who := "employer", what := "construct guardrails of taut wire or rope", refs := [⟨UsLaw.Cfr.T29.«s1926.451», "g/4", some 177⟩], quote := "Guardrails shall be constructed of a" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41] }
+
+noncomputable def c_p1926_app_Non_mandatory_Appendix_C_to_Subpart_L_of_Part_1926 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1926/app-Non-mandatory-Appendix-C-to-Subpart-L-of-Part-1926»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Non-mandatory-Appendix-C-to-Subpart-L-of-Part-1926», "", none⟩, rules := [] }],
+    worded := [none] }
+
+noncomputable def c_p1926_app_Non_mandatory_Appendix_D_to_Subpart_L_of_Part_1926 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1926/app-Non-mandatory-Appendix-D-to-Subpart-L-of-Part-1926»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Non-mandatory-Appendix-D-to-Subpart-L-of-Part-1926», "", none⟩, rules := [] }],
+    worded := [none] }
+
+noncomputable def c_p1926_app_Non_mandatory_Appendix_E_to_Subpart_L_of_Part_1926 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1926/app-Non-mandatory-Appendix-E-to-Subpart-L-of-Part-1926»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1926/app-Non-mandatory-Appendix-E-to-Subpart-L-of-Part-1926», "", none⟩, rules := [{ kind := .purpose, who := "user", what := "provides drawings and visual guidance for complying with subpart L", quote := "provides drawings of particular types" },
+        { kind := .duty, who := "user", what := "electronically isolate hoists from scaffold", quote := "HOISTS MUST BE ELECTRONICALLY ISOLATED" }] }],
+    worded := [none] }
+
+noncomputable def c_p1928_app_Appendix_A_to_Subpart_C_of_Part_1928 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p1928/app-Appendix-A-to-Subpart-C-of-Part-1928»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p1928/app-Appendix-A-to-Subpart-C-of-Part-1928», "", none⟩, rules := [{ kind := .procedure, who := "employee", what := "follow operating instructions for wheel-type agricultural tractors", quote := "" }] }],
+    worded := [none] }
 
 noncomputable def c_p2_app_Appendix_A_to_Subpart_D_of_Part_2 : Coverage :=
   { sec := UsLaw.Cfr.T29.«p2/app-Appendix-A-to-Subpart-D-of-Part-2»,
@@ -85,6 +1330,293 @@ noncomputable def c_p2_app_Appendix_C_to_Subpart_D_of_Part_2 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T29.«p2/app-Appendix-C-to-Subpart-D-of-Part-2», "4", some 3⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T29.«p2/app-Appendix-C-to-Subpart-D-of-Part-2», "5", some 4⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_p2201_app_Appendix_A_to_Part_2201 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p2201/app-Appendix-A-to-Part-2201»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p2201/app-Appendix-A-to-Part-2201», "", none⟩, rules := [{ kind := .effect, who := "Commission", what := "assess fees in accordance with schedule", amt := "$10 threshold", quote := "Threshold Amount (Amount below which fees" },
+        { kind := .effect, who := "Commission", what := "charge clerical search and review hourly fee", amt := "$23 per hour", quote := "Clerical (GS-9 and below) 23" },
+        { kind := .effect, who := "Commission", what := "charge professional search and review hourly fee", amt := "$46 per hour", quote := "Professional (GS-10 through GS 14) 46" },
+        { kind := .effect, who := "Commission", what := "charge managerial search and review hourly fee", amt := "$76 per hour", quote := "Managerial (GS-15 and above) 76" },
+        { kind := .effect, who := "Commission", what := "charge duplication cost per page", amt := "$0.25 per page", quote := "Duplication cost per page 0.25" },
+        { kind := .effect, who := "Commission", what := "charge computer printout copying fee", amt := "$0.40 per printout", quote := "Computer printout copying fee 0.40" },
+        { kind := .effect, who := "Commission", what := "charge computerized record search fee", amt := "<= $300 per hour", quote := "Actual cost to the Commission, but shall not exceed" },
+        { kind := .effect, who := "Commission", what := "charge certification fee", amt := "$35 per affidavit or declaration", quote := "Certification Fee $35 per authenticating affidavit" }] }],
+    worded := [none] }
+
+noncomputable def c_p23_app_Appendix_A_to_Part_23 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p23/app-Appendix-A-to-Part-23»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p23/app-Appendix-A-to-Part-23», "", none⟩, rules := [{ kind := .duty, who := "contracting agency", what := "include clause in every covered contract and solicitation", exc := ["procurement contracts subject to the FAR"], refs := [⟨UsLaw.Cfr.T29.«p23/app-Appendix-A-to-Part-23», "a", some 0⟩], quote := "clause shall be included by the contracting agency" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p23/app-Appendix-A-to-Part-23», "a", some 0⟩, rules := [{ kind := .effect, who := "this contract", what := "subject to EO 14026 and Part 23", quote := "contract is subject to Executive Order 14026" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p23/app-Appendix-A-to-Part-23», "b/1", some 2⟩, rules := [{ kind := .duty, who := "contractor", what := "pay workers not less than applicable minimum wage", refs := [⟨UsLaw.Cfr.T29.«s23.20», "", none⟩], quote := "shall be paid not less than the applicable" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p23/app-Appendix-A-to-Part-23», "b/2", some 3⟩, rules := [{ kind := .duty, who := "contractor", what := "pay workers minimum wage", when := "between January 30, 2022 and December 31, 2022", amt := "$15.00 per hour", quote := "shall be $15.00 per hour" },
+        { kind := .effect, who := "minimum wage", what := "adjusted each time Secretary annual determination results higher wage", refs := [⟨UsLaw.Cfr.T29.«p23/app-Appendix-A-to-Part-23», "b/2", some 3⟩], quote := "minimum wage shall be adjusted each time" },
+        { kind := .effect, who := "adjustments to minimum wage", what := "effective for subject workers beginning January 1", when := "beginning January 1 of following year", quote := "will be effective for all workers subject" },
+        { kind := .duty, who := "contracting officer", what := "ensure contractor compensated only for inflation increases", cond := ["appropriate"], when := "beginning on January 1, 2023", quote := "shall ensure the contractor is compensated only" },
+        { kind := .duty, who := "Secretary of Labor", what := "publish annual determinations in Federal Register", when := "no later than 90 days before effective", quote := "Secretary of Labor will publish annual determinations" },
+        { kind := .duty, who := "Secretary of Labor", what := "publish applicable minimum wage on website", quote := "Secretary will also publish the applicable minimum" },
+        { kind := .effect, who := "published minimum wage", what := "incorporated by reference into contract", quote := "published minimum wage is incorporated by reference" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p23/app-Appendix-A-to-Part-23», "b/3", some 4⟩, rules := [{ kind := .duty, who := "contractor", what := "pay worker wages due unconditionally without deduction", exc := ["as otherwise provided by 29 CFR 23.230"], refs := [⟨UsLaw.Cfr.T29.«s23.230», "", none⟩], quote := "contractor shall pay unconditionally to each worker" },
+        { kind := .procedure, who := "contractor", what := "pay wages within one pay period following regular period", when := "no later than one pay period following", quote := "payments shall be made no later than" },
+        { kind := .prohibition, who := "contractor", what := "use pay period longer than semi-monthly", quote := "may not be of any duration longer" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p23/app-Appendix-A-to-Part-23», "b/4", some 5⟩, rules := [{ kind := .duty, who := "prime contractor and upper-tier subcontractor", what := "ensure compliance by subcontractor with minimum wage requirements", quote := "shall be responsible for the compliance by" },
+        { kind := .penalty, who := "contractor and responsible subcontractor", what := "liable for unpaid wages upon violation", cond := ["violation of minimum wage obligation"], quote := "responsible therefore shall be liable for the unpaid" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p23/app-Appendix-A-to-Part-23», "b/5", some 6⟩, rules := [{ kind := .duty, who := "contractor", what := "pay EO minimum wage rate", cond := ["certificate wage rate is less than EO wage"], refs := [⟨UsLaw.Usc.T29.«s214», "c", some 26⟩], quote := "contractor must pay the Executive Order minimum" },
+        { kind := .duty, who := "contractor", what := "pay worker greater commensurate wage", cond := ["certificate wage is greater than EO wage"], refs := [⟨UsLaw.Usc.T29.«s214», "c", some 26⟩], quote := "contractor must pay the worker the greater" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p23/app-Appendix-A-to-Part-23», "c", some 7⟩, rules := [{ kind := .power, who := "agency head", what := "withhold accrued payments or advances from prime contractor", quote := "agency head shall upon its own action" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p23/app-Appendix-A-to-Part-23», "d", some 8⟩, rules := [{ kind := .power, who := "contracting agency", what := "cause suspension of payment advance or guarantee of funds", cond := ["failure to pay wages or comply"], quote := "contracting agency may on its own action" },
+        { kind := .power, who := "Government", what := "terminate contract right to proceed for noncompliance", cond := ["failure to comply with clause"], quote := "may be grounds for termination of the" },
+        { kind := .power, who := "Government", what := "enter contracts for completion charging default contractor", cond := ["contract right terminated"], quote := "Government may enter into other contracts or" },
+        { kind := .effect, who := "breach of clause", what := "grounds for debarment as contractor and subcontractor", refs := [⟨UsLaw.Cfr.T29.«s23.520», "", none⟩], quote := "breach of the contract clause may be" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p23/app-Appendix-A-to-Part-23», "e", some 9⟩, rules := [{ kind := .prohibition, who := "contractor", what := "discharge minimum wage obligation by furnishing fringe benefits", quote := "contractor may not discharge any part of" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p23/app-Appendix-A-to-Part-23», "f", some 10⟩, rules := [{ kind := .effect, who := "this clause", what := "does not relieve contractor of other higher-wage obligations", quote := "Nothing herein shall relieve the contractor of" },
+        { kind := .prohibition, who := "contractor", what := "pay less than minimum wage based on lower prevailing wage", amt := "$15.00", quote := "nor shall a lower prevailing wage under" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p23/app-Appendix-A-to-Part-23», "g/1", some 12⟩, rules := [{ kind := .duty, who := "contractor", what := "make and maintain worker records for three years", refs := [⟨UsLaw.Cfr.T29.«p23/app-Appendix-A-to-Part-23», "g/1/i", some 13⟩, ⟨UsLaw.Cfr.T29.«p23/app-Appendix-A-to-Part-23», "g/1/ii", some 14⟩, ⟨UsLaw.Cfr.T29.«p23/app-Appendix-A-to-Part-23», "g/1/iii", some 15⟩, ⟨UsLaw.Cfr.T29.«p23/app-Appendix-A-to-Part-23», "g/1/iv", some 16⟩, ⟨UsLaw.Cfr.T29.«p23/app-Appendix-A-to-Part-23», "g/1/v", some 17⟩, ⟨UsLaw.Cfr.T29.«p23/app-Appendix-A-to-Part-23», "g/1/vi", some 18⟩], quote := "contractor shall make and maintain for three" },
+        { kind := .duty, who := "contractor", what := "make records available for inspection and transcription", quote := "shall make the records available for inspection" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p23/app-Appendix-A-to-Part-23», "g/1/i", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p23/app-Appendix-A-to-Part-23», "g/1/ii", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p23/app-Appendix-A-to-Part-23», "g/1/iii", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p23/app-Appendix-A-to-Part-23», "g/1/iv", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p23/app-Appendix-A-to-Part-23», "g/1/v", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p23/app-Appendix-A-to-Part-23», "g/1/vi", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p23/app-Appendix-A-to-Part-23», "g/2", some 19⟩, rules := [{ kind := .duty, who := "contractor", what := "make copy of contract available for inspection or transcription", quote := "contractor shall also make available a copy" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p23/app-Appendix-A-to-Part-23», "g/3", some 20⟩, rules := [{ kind := .effect, who := "failure to maintain or produce records", what := "violation of Part 23 and contract", quote := "Failure to make and maintain or to" },
+        { kind := .duty, who := "contracting officer", what := "cause suspension of payment or advance of funds", cond := ["failure to produce records"], quote := "contracting officer, upon direction of an authorized" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p23/app-Appendix-A-to-Part-23», "g/4", some 21⟩, rules := [{ kind := .duty, who := "contractor", what := "permit Wage and Hour Division to conduct investigations", quote := "contractor shall permit authorized representatives of the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p23/app-Appendix-A-to-Part-23», "g/5", some 22⟩, rules := [{ kind := .effect, who := "this clause", what := "does not modify payroll and recordkeeping obligations", quote := "Nothing in this clause limits or otherwise" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p23/app-Appendix-A-to-Part-23», "h", some 23⟩, rules := [{ kind := .duty, who := "contractor", what := "insert this clause in covered subcontracts", refs := [⟨UsLaw.Cfr.T29.«s23.20», "", none⟩], quote := "contractor (as defined in 29 CFR 23.20) shall insert" },
+        { kind := .exemption, who := "supply subcontracts", what := "clause insertion not required for materials or equipment subcontracts", quote := "clause is not required to be inserted" },
+        { kind := .duty, who := "prime contractor and upper-tier subcontractor", what := "ensure compliance by subcontractor with this contract clause", quote := "upper-tier subcontractor shall be responsible for" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p23/app-Appendix-A-to-Part-23», "i/1", some 25⟩, rules := [{ kind := .effect, who := "contractor", what := "certifies ineligibility sanctions do not apply", refs := [⟨UsLaw.Cfr.T29.«s5.12», "a/1", some 1⟩], quote := "contractor (and officials thereof) certifies that neither" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p23/app-Appendix-A-to-Part-23», "i/2", some 26⟩, rules := [{ kind := .prohibition, who := "contractor", what := "subcontract to person or firm on ineligible list", quote := "No part of this contract shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p23/app-Appendix-A-to-Part-23», "i/3", some 27⟩, rules := [{ kind := .penalty, who := "violator", what := "penalised under 18 U.S.C. 1001 for false statements", refs := [⟨UsLaw.Usc.T18.«s1001», "", none⟩], quote := "penalty for making false statements is prescribed" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p23/app-Appendix-A-to-Part-23», "j", some 28⟩, rules := [{ kind := .permission, who := "contractor", what := "take partial tip credit against wage payment obligation", quote := "contractor may take a partial credit against" },
+        { kind := .duty, who := "contractor", what := "increase cash wage paid for workweek", cond := ["employee does not receive sufficient tips"], quote := "contractor must increase the cash wage paid" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p23/app-Appendix-A-to-Part-23», "j/1", some 29⟩, rules := [{ kind := .duty, who := "employer", what := "inform tipped employee in advance of tip credit use", cond := ["utilizing tip credit"], quote := "employer must inform the tipped employee in" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p23/app-Appendix-A-to-Part-23», "j/2", some 30⟩, rules := [{ kind := .duty, who := "employer", what := "inform tipped employee of cash wage and tip credit", cond := ["utilizing tip credit"], quote := "employer must inform the tipped employee of" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p23/app-Appendix-A-to-Part-23», "j/3", some 31⟩, rules := [{ kind := .duty, who := "employer", what := "allow employees to retain all tips", cond := ["utilizing tip credit"], quote := "employees must be allowed to retain all" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p23/app-Appendix-A-to-Part-23», "j/4", some 32⟩, rules := [{ kind := .duty, who := "employer", what := "show by records tipped employee receives applicable wage", cond := ["utilizing tip credit"], quote := "employer must be able to show by" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p23/app-Appendix-A-to-Part-23», "k", some 33⟩, rules := [{ kind := .prohibition, who := "any person", what := "retaliate against worker for proceedings under Part 23", quote := "unlawful for any person to discharge or" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p23/app-Appendix-A-to-Part-23», "l", some 34⟩, rules := [{ kind := .effect, who := "labor disputes under EO 14026", what := "not subject to general disputes clause", quote := "Disputes related to the application of Executive" },
+        { kind := .procedure, who := "parties to dispute", what := "resolve disputes under Department of Labor procedures", quote := "Such disputes shall be resolved in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p23/app-Appendix-A-to-Part-23», "m", some 35⟩, rules := [{ kind := .duty, who := "contractor", what := "notify covered workers of applicable minimum wage rate", quote := "contractor must notify all workers performing work" },
+        { kind := .permission, who := "contractor", what := "post applicable wage determination under DB or SCA statutes", quote := "contractor may meet this requirement by posting" },
+        { kind := .duty, who := "contractor", what := "post DOL notice prominently at worksite", cond := ["workers governed by FLSA"], quote := "contractor must post a notice provided by" },
+        { kind := .permission, who := "contractor", what := "post notice electronically on customarily used website", cond := ["contractor customarily posts notices electronically"], quote := "may post the notice electronically provided such" }] }],
+    worded := [none, some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35] }
+
+noncomputable def c_p2550_app_Appendix_A_to_Part_2550 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p2550/app-Appendix-A-to-Part-2550»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p2550/app-Appendix-A-to-Part-2550», "", none⟩, rules := [{ kind := .other, who := "plan administrator", what := "use model notice for plan termination under section 404a-3", quote := "NOTICE OF PLAN TERMINATION" }] }],
+    worded := [none] }
+
+noncomputable def c_p2578_app_Appendix_A_to_Part_2578 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p2578/app-Appendix-A-to-Part-2578»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p2578/app-Appendix-A-to-Part-2578», "", none⟩, rules := [{ kind := .procedure, who := "qualified termination administrator", what := "notify plan sponsor of intent to terminate abandoned plan", refs := [⟨UsLaw.Cfr.T29.«s2578.1», "", none⟩], quote := "This letter is a notice" }] }],
+    worded := [none] }
+
+noncomputable def c_p2578_app_Appendix_D_to_Part_2578 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p2578/app-Appendix-D-to-Part-2578»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p2578/app-Appendix-D-to-Part-2578», "", none⟩, rules := [{ kind := .procedure, who := "qualified termination administrator", what := "notify plan participant or beneficiary of plan termination", refs := [⟨UsLaw.Cfr.T29.«s2550.404a-3», "d/1", some 11⟩, ⟨UsLaw.Cfr.T29.«s2578.1», "", none⟩], quote := "NOTICE OF PLAN TERMINATION" }] }],
+    worded := [none] }
+
+noncomputable def c_p32_app_Appendix_A_to_Part_32 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p32/app-Appendix-A-to-Part-32»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p32/app-Appendix-A-to-Part-32», "", none⟩, rules := [{ kind := .purpose, who := "recipient", what := "consult individual as to particular needs in developing accommodations", quote := "individual should be consulted as to" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p32/app-Appendix-A-to-Part-32», "a", some 0⟩, rules := [{ kind := .definition, who := "Job restructuring", what := "procedure including identifying tasks, new descriptions, and career ladder", quote := "Job restructuring means the procedure which includes" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p32/app-Appendix-A-to-Part-32», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "recipient", what := "identify separate tasks that comprise a job or jobs", quote := "Identifying the separate tasks that comprise" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p32/app-Appendix-A-to-Part-32», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "recipient", what := "develop new position descriptions retaining some original tasks", quote := "Developing new position descriptions which retain" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p32/app-Appendix-A-to-Part-32», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "recipient", what := "develop career ladder building upward to regular jobs", quote := "Developing a career ladder which builds" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p32/app-Appendix-A-to-Part-32», "b", some 4⟩, rules := [{ kind := .permission, who := "recipient", what := "modify job or program schedules or grant leave without pay", quote := "Modify job or program schedules, for example" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p32/app-Appendix-A-to-Part-32», "c", some 5⟩, rules := [{ kind := .permission, who := "recipient", what := "modify program and work procedures and training time", quote := "Modify program and work procedures and" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p32/app-Appendix-A-to-Part-32», "d", some 6⟩, rules := [{ kind := .permission, who := "recipient", what := "relocate offices, jobs, or activities to accessible facilities", quote := "Relocate particular offices or jobs or" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p32/app-Appendix-A-to-Part-32», "e", some 7⟩, rules := [{ kind := .permission, who := "recipient", what := "acquire or modify equipment or devices for handicapped participants", quote := "Acquire or modify equipment or devices" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p32/app-Appendix-A-to-Part-32», "f", some 8⟩, rules := [{ kind := .permission, who := "recipient", what := "provide readers, interpreters, and similar assistance as needed", quote := "Provide readers, interpreters, and similar assistance" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p32/app-Appendix-A-to-Part-32», "g", some 9⟩, rules := [{ kind := .permission, who := "recipient", what := "decrease reliance solely on one form of communication", quote := "Decrease reliance solely on one form" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p32/app-Appendix-A-to-Part-32», "h", some 10⟩, rules := [{ kind := .duty, who := "recipient", what := "provide human relations-sensitivity training to all recipient employees", quote := "Provide human relations-sensitivity training on issues" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p32/app-Appendix-A-to-Part-32», "h/i", some 11⟩, rules := [{ kind := .duty, who := "recipient", what := "explain program and job announcements to mentally handicapped persons", quote := "Recipients shall undertake to explain, as" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p32/app-Appendix-A-to-Part-32», "h/c", some 12⟩, rules := [{ kind := .duty, who := "recipient", what := "appropriately adjust examinations so results accurately reflect applicant's skills", exc := ["skills are factors test purports measuring"], quote := "Appropriately adjust or modify examinations so" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p32/app-Appendix-A-to-Part-32», "h/d", some 13⟩, rules := [{ kind := .permission, who := "recipient", what := "waive traditional tests and permit alternate demonstration techniques", cond := ["necessary"], quote := "If necessary waive traditional tests and" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_p35_app_Appendix_A_to_Part_35 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p35/app-Appendix-A-to-Part-35»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p35/app-Appendix-A-to-Part-35», "", none⟩, rules := [{ kind := .other, who := "Department of Labor", what := "catalogue statutory age distinctions affecting DOL financial assistance", quote := "Program Statute Section and age distinction" }] }],
+    worded := [none] }
+
+noncomputable def c_p4007_app_Appendix_to_Part_4007 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p4007/app-Appendix-to-Part-4007»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p4007/app-Appendix-to-Part-4007», "", none⟩, rules := [{ kind := .purpose, who := "PBGC", what := "set general policy guidelines for assessing, reviewing, waiving premium penalties", quote := "sets forth principles and guidelines that we" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p4007/app-Appendix-to-Part-4007», "a", some 0⟩, rules := [{ kind := .definition, who := "Premium penalty", what := "penalty under ERISA section 4007 and part 4007 for late payment", quote := "penalty under ERISA section 4007 and" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p4007/app-Appendix-to-Part-4007», "b", some 1⟩, rules := [{ kind := .definition, who := "Waiver", what := "reduction or elimination of assessed or being assessed premium penalty", quote := "reduction or elimination of a premium penalty" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p4007/app-Appendix-to-Part-4007», "c", some 2⟩, rules := [{ kind := .definition, who := "We", what := "PBGC", quote := "We means PBGC." }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p4007/app-Appendix-to-Part-4007», "d", some 3⟩, rules := [{ kind := .definition, who := "You", what := "plan administrator, contributing sponsor, other person, employee, agent, or advisor", refs := [⟨UsLaw.Cfr.T29.«p4007/app-Appendix-to-Part-4007», "d/1", some 4⟩, ⟨UsLaw.Cfr.T29.«p4007/app-Appendix-to-Part-4007», "d/2", some 8⟩], quote := "You means, according to the context" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p4007/app-Appendix-to-Part-4007», "d/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p4007/app-Appendix-to-Part-4007», "d/1/i", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p4007/app-Appendix-to-Part-4007», "d/1/ii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p4007/app-Appendix-to-Part-4007», "d/1/iii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p4007/app-Appendix-to-Part-4007», "d/2", some 8⟩, rules := [{ kind := .duty, who := "PBGC", what := "consider facts and circumstances in deciding whether to waive premium penalty", quote := "consider the facts and circumstances of each" },
+        { kind := .duty, who := "PBGC", what := "waive all or part of penalty if statute or regulation requires", refs := [⟨UsLaw.Usc.T29.«s1307», "b", some 1⟩, ⟨UsLaw.Cfr.T29.«s4007.8», "", none⟩], quote := "waive all or part of a premium" },
+        { kind := .duty, who := "PBGC", what := "waive premium penalty if reasonable cause shown for failure", quote := "waive a premium penalty if you show" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p4007/app-Appendix-to-Part-4007», "d/3", some 9⟩, rules := [{ kind := .power, who := "PBGC", what := "waive all or part of penalty resulting from certain legal errors", quote := "may waive all or part of a" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p4007/app-Appendix-to-Part-4007», "d/3/i", some 10⟩, rules := [{ kind := .duty, who := "PBGC", what := "waive penalty if reliance on non-frivolous erroneous legal interpretation promptly disclosed", quote := "waive a premium penalty that arises from" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p4007/app-Appendix-to-Part-4007», "d/3/ii", some 11⟩, rules := [{ kind := .power, who := "PBGC", what := "waive penalty for undisclosed erroneous legal interpretation if authority substantial and reliance reasonable", quote := "may nevertheless waive a premium penalty if" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p4007/app-Appendix-to-Part-4007», "d/3/iii", some 12⟩, rules := [{ kind := .power, who := "PBGC", what := "waive penalty if law changes shortly before due date", quote := "may waive all or part of a" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p4007/app-Appendix-to-Part-4007», "d/4", some 13⟩, rules := [{ kind := .power, who := "PBGC", what := "waive penalty attributable to pendency of PBGC review or procedures", refs := [⟨UsLaw.Cfr.T29.«p4007/app-Appendix-to-Part-4007», "d/4/i", some 14⟩, ⟨UsLaw.Cfr.T29.«p4007/app-Appendix-to-Part-4007», "d/4/ii", some 15⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p4007/app-Appendix-to-Part-4007», "d/4/i", some 14⟩, rules := [{ kind := .power, who := "PBGC", what := "waive penalty portion accruing during review of non-frivolous premium argument", quote := "we may waive the portion" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p4007/app-Appendix-to-Part-4007», "d/4/ii", some 15⟩, rules := [{ kind := .power, who := "PBGC", what := "waive premium penalty if agency procedure delay contributed to delinquency", quote := "We may waive all or a" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p4007/app-Appendix-to-Part-4007», "d/5", some 16⟩, rules := [{ kind := .power, who := "PBGC", what := "waive all or part of premium penalty in other appropriate circumstances", quote := "waive all or part of a premium" },
+        { kind := .effect, who := "outside individual or firm", what := "treated as part of organization for penalty waiver purposes", quote := "apply our waiver authority as if the" },
+        { kind := .definition, who := "reasonable cause", what := "failure arises from circumstances beyond control and unavoidable by ordinary prudence", quote := "failure arises from circumstances beyond your control" },
+        { kind := .effect, who := "overlooking legal requirements", what := "does not constitute reasonable cause", quote := "Overlooking legal requirements does not constitute" },
+        { kind := .effect, who := "outside party's control or failure of care", what := "generally not reasonable cause for failure to pay premium", quote := "generally no reasonable cause for a failure" },
+        { kind := .effect, who := "size of organization", what := "may affect what ordinary business care and prudence requires", quote := "size of the organization may affect" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p4007/app-Appendix-to-Part-4007», "e", some 17⟩, rules := [{ kind := .effect, who := "size of premium underpayment", what := "affects degree of care and prudence required", quote := "larger a premium, the more care" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p4007/app-Appendix-to-Part-4007», "f", some 18⟩, rules := [{ kind := .prohibition, who := "PBGC", what := "consider likelihood/cost of collection or litigation risks for reasonable cause", refs := [⟨UsLaw.Cfr.T29.«p4007/app-Appendix-to-Part-4007», "f/i", some 19⟩, ⟨UsLaw.Cfr.T29.«p4007/app-Appendix-to-Part-4007», "f/ii", some 20⟩], quote := "do not consider either" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p4007/app-Appendix-to-Part-4007», "f/i", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p4007/app-Appendix-to-Part-4007», "f/ii", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p4007/app-Appendix-to-Part-4007», "f/c", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p4007/app-Appendix-to-Part-4007», "f/d", some 22⟩, rules := [{ kind := .effect, who := "enumerated facts and situations", what := "considered by PBGC in determining reasonable cause and waiver amount", refs := [⟨UsLaw.Cfr.T29.«p4007/app-Appendix-to-Part-4007», "f/c", some 21⟩], quote := "" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
+
+noncomputable def c_p4022_app_Appendix_C_to_Part_4022 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p4022/app-Appendix-C-to-Part-4022»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p4022/app-Appendix-C-to-Part-4022», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«p4022/app-Appendix-C-to-Part-4022», "1", some 0⟩, rules := [{ kind := .procedure, who := "plan administrator", what := "determine applicable rate set using 12-year rate", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p4022/app-Appendix-C-to-Part-4022», "2", some 1⟩, rules := [{ kind := .effect, who := "immediate annuity rate", what := "apply to benefits in pay status", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p4022/app-Appendix-C-to-Part-4022», "3", some 2⟩, rules := [{ kind := .effect, who := "rate i1", what := "apply for y years, then immediate rate", cond := ["deferral period y is 0 < y <= 7"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p4022/app-Appendix-C-to-Part-4022», "4", some 3⟩, rules := [{ kind := .effect, who := "rate i2 and i1", what := "apply for y-7 and 7 years", cond := ["deferral period y is 7 < y <= 15"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p4022/app-Appendix-C-to-Part-4022», "5", some 4⟩, rules := [{ kind := .effect, who := "rate i3, i2, and i1", what := "apply for y-15, 8, and 7 years", cond := ["deferral period y > 15"], quote := "" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_p4044_app_Appendix_B_to_Part_4044 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p4044/app-Appendix-B-to-Part-4044»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p4044/app-Appendix-B-to-Part-4044», "", none⟩, rules := [{ kind := .effect, who := "PBGC", what := "table sets interest rates for benefit valuations", quote := "table sets forth, for each indicated" }] }],
+    worded := [none] }
+
+noncomputable def c_p4211_app_Appendix_to_Part_4211 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p4211/app-Appendix-to-Part-4211»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p4211/app-Appendix-to-Part-4211», "", none⟩, rules := [{ kind := .purpose, who := "PBGC", what := "illustrate simplified methods for disregarding certain contribution increases", scope := "/us/cfr/t29/p4211", refs := [⟨UsLaw.Cfr.T29.«s4211.14», "", none⟩], quote := "The examples in this appendix illustrate" }] }],
+    worded := [none] }
+
+noncomputable def c_p4233_app_Appendix_A_to_Part_4233 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p4233/app-Appendix-A-to-Part-4233»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p4233/app-Appendix-A-to-Part-4233», "", none⟩, rules := [{ kind := .procedure, who := "plan sponsor", what := "provide model notice of partition application", quote := "This notice is to inform you" }] }],
+    worded := [none] }
+
+noncomputable def c_p471_app_Appendix_A_to_Subpart_A_of_Part_471 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p471/app-Appendix-A-to-Subpart-A-of-Part-471»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p471/app-Appendix-A-to-Subpart-A-of-Part-471», "", none⟩, rules := [{ kind := .duty, who := "contractor", what := "post Secretary notice physically and electronically during contract term", refs := [⟨UsLaw.Cfr.T29.«s471.2», "", none⟩], quote := "contractor agrees to post a notice" },
+        { kind := .duty, who := "contractor", what := "comply with Secretary notice provisions and related rules, regulations, orders", refs := [⟨UsLaw.Cfr.T29.«s471.1», "", none⟩], quote := "contractor will comply with all provisions" },
+        { kind := .penalty, who := "contractor", what := "contract may be cancelled, terminated, suspended, or contractor debarred", cond := ["contractor fails to comply with clause paragraphs 1 or 2"], quote := "contract may be cancelled, terminated, or" },
+        { kind := .duty, who := "contractor", what := "include paragraphs 1 through 4 in every subcontract or purchase order", exc := ["exempted by Secretary of Labor"], quote := "include the provisions of paragraphs (1)" },
+        { kind := .duty, who := "contractor", what := "take enforcement action regarding subcontract or purchase order as directed", refs := [⟨UsLaw.Cfr.T29.«p471/app-Appendix-A-to-Subpart-A-of-Part-471», "", none⟩], quote := "contractor will take such action with" },
+        { kind := .permission, who := "contractor", what := "request United States enter litigation resulting from directed subcontractor action", cond := ["contractor involved in or threatened with subcontractor litigation"], refs := [⟨UsLaw.Cfr.T29.«p471/app-Appendix-A-to-Subpart-A-of-Part-471», "", none⟩], quote := "contractor may request the United States" }] }],
+    worded := [none] }
+
+noncomputable def c_p510_app_Appendix_A_to_Part_510 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p510/app-Appendix-A-to-Part-510»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p510/app-Appendix-A-to-Part-510», "", none⟩, rules := [{ kind := .procedure, who := "employers", what := "refer to appropriate three-digit classification", cond := ["four-digit classification is not listed"], quote := "refer to the appropriate three-digit classification" },
+        { kind := .procedure, who := "employers", what := "refer to appropriate two-digit classification", cond := ["appropriate three-digit classification not listed"], quote := "refer to the appropriate two-digit classification" },
+        { kind := .duty, who := "employers", what := "use four-digit designation found in appendix", cond := ["finding appropriate four-digit designation"], quote := "must use that designation and cannot" },
+        { kind := .duty, who := "employers", what := "pay the Tier 1 rates", cond := ["no classification listed for an industry"], quote := "employees in that group must pay" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p510/app-Appendix-A-to-Part-510», "a", some 0⟩, rules := [{ kind := .effect, who := "employees employed by the United States", what := "subject to treatment under Tier 1", refs := [⟨UsLaw.Cfr.T29.«p510/app-Appendix-A-to-Part-510», "", none⟩], quote := "subject to treatment under Tier 1" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p510/app-Appendix-A-to-Part-510», "b", some 1⟩, rules := [{ kind := .effect, who := "employees of a hotel, motel, or restaurant", what := "subject to treatment under Tier 1", refs := [⟨UsLaw.Cfr.T29.«p510/app-Appendix-A-to-Part-510», "", none⟩], quote := "subject to treatment under Tier 1" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p510/app-Appendix-A-to-Part-510», "c", some 2⟩, rules := [{ kind := .effect, who := "employees of food/beverage retail or service establishments", what := "subject to treatment under Tier 1", refs := [⟨UsLaw.Cfr.T29.«p510/app-Appendix-A-to-Part-510», "", none⟩], quote := "subject to treatment under Tier 1" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_p510_app_Appendix_B_to_Part_510 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p510/app-Appendix-B-to-Part-510»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p510/app-Appendix-B-to-Part-510», "", none⟩, rules := [{ kind := .procedure, who := "employer", what := "refer to appropriate three-digit classification", cond := ["four-digit classification is not found"], quote := "refer to the appropriate three-digit classification" },
+        { kind := .procedure, who := "employer", what := "refer to appropriate two-digit classification", cond := ["appropriate three-digit classification not listed"], quote := "refer to the appropriate two-digit classification" },
+        { kind := .duty, who := "employer", what := "use appropriate four-digit designation", cond := ["four-digit designation found in appendix"], quote := "must use that designation and cannot" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p510/app-Appendix-B-to-Part-510», "a", some 0⟩, rules := [{ kind := .effect, who := "employee employed by United States", what := "subject to treatment under Tier 1", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p510/app-Appendix-B-to-Part-510», "b", some 1⟩, rules := [{ kind := .effect, who := "employee employed by hotel, motel, or restaurant", what := "subject to treatment under Tier 1", quote := "An establishment that is a hotel" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p510/app-Appendix-B-to-Part-510», "c", some 2⟩, rules := [{ kind := .effect, who := "food or beverage prep or offering employee", what := "subject to treatment under Tier 1", quote := "Any other retail or service establishment" },
+        { kind := .duty, who := "employer", what := "pay Tier 1 rates", cond := ["no four-, three-, or two-digit classification listed"], quote := "employers in that group must pay" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_p510_app_Appendix_C_to_Part_510 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p510/app-Appendix-C-to-Part-510»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p510/app-Appendix-C-to-Part-510», "", none⟩, rules := [{ kind := .permission, who := "corporations listed under Tier 3", what := "pay rates specified under Tier 4 to employees in traditional activities", cond := ["listed under Tier 3", "employees engaged in traditional activities"], refs := [⟨UsLaw.Cfr.T29.«s510.25», "", none⟩], quote := "may pay rates specified under Tier 4" },
+        { kind := .effect, who := "all other employees", what := "subject to Tier 3", quote := "All other employees are subject to Tier 3." },
+        { kind := .effect, who := "public organizations without provided data", what := "subject to Tier 1 treatment", cond := ["no data were provided"], quote := "Organizations for which no data were provided" }] }],
+    worded := [none] }
+
+noncomputable def c_p510_app_Appendix_D_to_Part_510 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p510/app-Appendix-D-to-Part-510»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p510/app-Appendix-D-to-Part-510», "", none⟩, rules := [{ kind := .effect, who := "municipalities with earnings below $4.65 and at least $4.00", what := "subject to Tier 2", amt := "$4.00 to $4.65", quote := "Municipalities with average hourly earnings below $4.65" },
+        { kind := .effect, who := "municipalities with earnings under $4.00", what := "subject to Tier 3", amt := "< $4.00", quote := "Municipalities with average hourly earnings under $4.00" },
+        { kind := .permission, who := "municipalities listed under Tier 3", what := "pay rates specified under Tier 4 to employees in traditional activities", cond := ["listed under Tier 3", "employees engaged in traditional activities"], refs := [⟨UsLaw.Cfr.T29.«s510.25», "", none⟩], quote := "may pay the rates specified under Tier 4" },
+        { kind := .effect, who := "all other employees", what := "subject to Tier 3", quote := "All other employees are subject to Tier 3." },
+        { kind := .effect, who := "municipalities not submitting data", what := "subject to Tier 1", cond := ["did not submit data"], quote := "Municipalities which did not submit data" },
+        { kind := .right, who := "affected employees", what := "petition for review of municipality tiers", cond := ["filed prior to June 1, 1990"], when := "prior to June 1, 1990", quote := "subject to petitions for review by affected employees" },
+        { kind := .duty, who := "municipality", what := "pay back wages to April 1, 1990", cond := ["determined municipality should have been Tier 1 or 2"], when := "to April 1, 1990", quote := "back wages will have to be paid" }] }],
+    worded := [none] }
+
+noncomputable def c_p70_app_Appendix_A_to_Part_70 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p70/app-Appendix-A-to-Part-70»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p70/app-Appendix-A-to-Part-70», "", none⟩, rules := [{ kind := .duty, who := "DOL component", what := "make custody records available for inspection and copying", quote := "Each component is responsible for making records" }] }],
+    worded := [none] }
+
+noncomputable def c_p71_app_Appendix_A_to_Part_71 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p71/app-Appendix-A-to-Part-71»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p71/app-Appendix-A-to-Part-71», "a/1", some 1⟩, rules := [{ kind := .other, who := "Department of Labor", what := "list responsible officials for information and locating responsive records", quote := "This list is provided for information" },
+        { kind := .power, who := "Department of Labor", what := "change officials by appropriate designation", quote := "officials may be changed by appropriate designation" },
+        { kind := .effect, who := "responsible officials", what := "default mailing address is 200 Constitution Avenue, NW, Washington, DC", exc := ["otherwise specified"], quote := "mailing addresses of the officials shall be" },
+        { kind := .procedure, who := "requester", what := "include agency and sub-agency name when addressing communications", when := "addressing communications to office within agency", quote := "include the agency and sub-agency name" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p71/app-Appendix-A-to-Part-71», "a/2", some 2⟩, rules := [{ kind := .effect, who := "regional responsible officials", what := "default mailing address for officials by region is as listed", exc := ["otherwise specified"], quote := "mailing address for these officials by region" }] }],
+    worded := [some 1, some 2] }
+
+noncomputable def c_p801_app_Appendix_A_to_Part_801 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p801/app-Appendix-A-to-Part-801»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p801/app-Appendix-A-to-Part-801», "", none⟩, rules := [{ kind := .right, who := "examinee", what := "receive information before taking polygraph examination", refs := [⟨UsLaw.Cfr.T29.«s801.22», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.23», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.24», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.25», "", none⟩], quote := "require that you be given the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p801/app-Appendix-A-to-Part-801», "b", some 0⟩, rules := [{ kind := .procedure, who := "employer", what := "disclose whether another conversation or recording device will be used", quote := "Another device, such as those used" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p801/app-Appendix-A-to-Part-801», "c", some 1⟩, rules := [{ kind := .right, who := "examinee and employer", what := "record electronically entire examination with other's knowledge", quote := "right, with the other's knowledge, to" },
+        { kind := .right, who := "examinee", what := "terminate test at any time", quote := "right to terminate the test at" },
+        { kind := .right, who := "examinee", what := "review all questions to be asked during test", quote := "right, and will be given the" },
+        { kind := .prohibition, who := "examiner", what := "ask questions in degrading or needlessly intruding manner", quote := "may not be asked questions in" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p801/app-Appendix-A-to-Part-801», "d", some 2⟩, rules := [{ kind := .prohibition, who := "examiner", what := "ask questions concerning religious, racial, political, sexual, union beliefs", quote := "may not be asked any questions" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p801/app-Appendix-A-to-Part-801», "e", some 3⟩, rules := [{ kind := .prohibition, who := "examiner", what := "conduct test if physician evidence shows medical psychological condition", quote := "test may not be conducted if" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p801/app-Appendix-A-to-Part-801», "f", some 4⟩, rules := [{ kind := .right, who := "examinee", what := "consult legal counsel or representative before each test phase", quote := "right to consult with legal counsel" },
+        { kind := .prohibition, who := "employer", what := "require test as condition of employment", quote := "test is not and cannot be" },
+        { kind := .prohibition, who := "employer", what := "take adverse action solely on test or refusal", exc := ["supported by additional evidence"], quote := "employer may not discharge, dismiss, discipline" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p801/app-Appendix-A-to-Part-801», "f/1", some 5⟩, rules := [{ kind := .permission, who := "examiner or employer", what := "disclose test information to examinee or written designee", refs := [⟨UsLaw.Cfr.T29.«p801/app-Appendix-A-to-Part-801», "f", some 4⟩], quote := "To you or any other person" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p801/app-Appendix-A-to-Part-801», "f/2", some 6⟩, rules := [{ kind := .permission, who := "examiner", what := "disclose test information to employer that requested test", refs := [⟨UsLaw.Cfr.T29.«p801/app-Appendix-A-to-Part-801», "f", some 4⟩], quote := "To the employer that requested the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p801/app-Appendix-A-to-Part-801», "f/3", some 7⟩, rules := [{ kind := .permission, who := "examiner or employer", what := "disclose test information to court or agency obtaining order", refs := [⟨UsLaw.Cfr.T29.«p801/app-Appendix-A-to-Part-801», "f", some 4⟩], quote := "To a court, governmental agency" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p801/app-Appendix-A-to-Part-801», "f/4", some 8⟩, rules := [{ kind := .permission, who := "examiner or employer", what := "disclose test information to Labor official designated in writing", refs := [⟨UsLaw.Cfr.T29.«p801/app-Appendix-A-to-Part-801», "f", some 4⟩], quote := "To a U.S. Department of" },
+        { kind := .permission, who := "employer", what := "disclose admission of criminal conduct without court order", refs := [⟨UsLaw.Cfr.T29.«p801/app-Appendix-A-to-Part-801», "f", some 4⟩], quote := "disclosed by the employer to an" },
+        { kind := .right, who := "examinee", what := "file complaint with WHD or take action in court", cond := ["rights or protections under law violated"], quote := "right to file a complaint with" },
+        { kind := .prohibition, who := "person", what := "waive rights under Act by contract or otherwise", exc := ["written settlement to pending action signed"], quote := "rights under the Act may not" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_p93_app_Appendix_A_to_Part_93 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«p93/app-Appendix-A-to-Part-93»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«p93/app-Appendix-A-to-Part-93», "", none⟩, rules := [{ kind := .procedure, who := "applicant or recipient", what := "certify lobbying compliance regarding contracts, grants, loans, and agreements", quote := "Certification for Contracts, Grants, Loans, and" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p93/app-Appendix-A-to-Part-93», "1", some 0⟩, rules := [{ kind := .prohibition, who := "applicant or recipient", what := "appropriated funds must not be paid for lobbying covered transactions", quote := "No Federal appropriated funds have been paid" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p93/app-Appendix-A-to-Part-93», "2", some 1⟩, rules := [{ kind := .duty, who := "applicant or recipient", what := "submit Form SF-LLL if non-appropriated funds paid for lobbying", quote := "undersigned shall complete and submit Standard Form-LLL" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«p93/app-Appendix-A-to-Part-93», "3", some 2⟩, rules := [{ kind := .duty, who := "applicant or recipient", what := "require certification language in all lower-tier subaward documents", quote := "undersigned shall require that the language of" }] }],
+    worded := [none, some 0, some 1, some 2] }
 
 noncomputable def c_s0_735_1 : Coverage :=
   { sec := UsLaw.Cfr.T29.«s0.735-1»,
@@ -224,14 +1756,14 @@ noncomputable def c_s1_3 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T29.«s1.3», "b/1", some 2⟩, rules := [{ kind := .permission, who := "Administrator", what := "consider statements showing wage rates paid on projects", quote := "Statements showing wage rates paid on" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s1.3», "b/2", some 3⟩, rules := [{ kind := .permission, who := "Administrator", what := "consider signed collective bargaining agreements and request certification statements", quote := "Signed collective bargaining agreements, for which" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s1.3», "b/3", some 4⟩, rules := [{ kind := .permission, who := "Administrator", what := "consider wage rates determined for public construction by State/local officials", quote := "Wage rates determined for public construction" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s1.3», "b/4", some 5⟩, rules := [{ kind := .permission, who := "Administrator", what := "consider wage rate data submitted pursuant to § 5.5(a)(1)(iii)", quote := "Wage rate data submitted to the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s1.3», "b/4", some 5⟩, rules := [{ kind := .permission, who := "Administrator", what := "consider wage rate data submitted pursuant to § 5.5(a)(1)(iii)", refs := [⟨UsLaw.Cfr.T29.«s5.5», "a/1/iii", some 9⟩], quote := "Wage rate data submitted to the" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s1.3», "b/5", some 6⟩, rules := [{ kind := .duty, who := "Administrator", what := "consult State highway department and consider information for highway projects", refs := [⟨UsLaw.Usc.T23.«s113», "", none⟩], quote := "Administrator must consult the relevant State" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s1.3», "b/6", some 7⟩, rules := [{ kind := .permission, who := "Administrator", what := "consider any other pertinent information", quote := "Any other information pertinent to the" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s1.3», "c", some 8⟩, rules := [{ kind := .permission, who := "Administrator", what := "obtain or supplement information by hearings or any necessary sources", refs := [⟨UsLaw.Cfr.T29.«s1.2», "", none⟩, ⟨UsLaw.Cfr.T29.«s1.3», "b", some 1⟩], quote := "may initially obtain or supplement such" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s1.3», "d", some 9⟩, rules := [{ kind := .prohibition, who := "Administrator", what := "use Federal or federally assisted data for building/residential determinations", exc := ["insufficient wage data without such data"], quote := "will not use data from Federal" },
         { kind := .duty, who := "Administrator", what := "use Federal or federally assisted project data for heavy/highway determinations", quote := "Data from Federal or federally assisted" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s1.3», "e", some 10⟩, rules := [{ kind := .permission, who := "Administrator", what := "treat functionally equivalent variable wage rates as the same wage", quote := "may treat variable wage rates paid" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s1.3», "f", some 11⟩, rules := [{ kind := .permission, who := "Administrator", what := "list classification and wage rates on wage determination", cond := ["insufficient survey data", "f/1", "f/2", "f/3"], refs := [⟨UsLaw.Cfr.T29.«s1.3», "f/1", some 12⟩, ⟨UsLaw.Cfr.T29.«s1.3», "f/2", some 13⟩, ⟨UsLaw.Cfr.T29.«s1.3», "f/3", some 14⟩], quote := "may list the classification and wage" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s1.3», "f", some 11⟩, rules := [{ kind := .permission, who := "Administrator", what := "list classification and wage rates on wage determination", cond := ["insufficient survey data", "f/1", "f/2", "f/3"], refs := [⟨UsLaw.Cfr.T29.«s1.3», "f/1", some 12⟩, ⟨UsLaw.Cfr.T29.«s1.3», "f/2", some 13⟩, ⟨UsLaw.Cfr.T29.«s1.3», "f/3", some 14⟩, ⟨UsLaw.Cfr.T29.«s5.5», "a/1/iii", some 9⟩], quote := "may list the classification and wage" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s1.3», "f/1", some 12⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T29.«s1.3», "f/2", some 13⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T29.«s1.3», "f/3", some 14⟩, rules := [] },
@@ -277,50 +1809,50 @@ noncomputable def c_s1_6 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T29.«s1.6», "a", some 0⟩, rules := [{ kind := .effect, who := "wage determination", what := "applies for duration of contract or project", exc := ["specified in this section"], quote := "applies for the duration of" },
         { kind := .effect, who := "general wage determination", what := "remains valid until revised superseded or canceled", quote := "remains valid until revised, superseded," }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s1.6», "ii", some 1⟩, rules := [{ kind := .permission, who := "agency", what := "use general wage determination without notifying Administrator", refs := [⟨UsLaw.Cfr.T29.«s1.6», "ii", some 1⟩], quote := "may use it without notifying" },
-        { kind := .prohibition, who := "contracting officers", what := "not use inactive wage determination in contract action", exc := ["retroactive incorporation under 5.6 or (f)"], refs := [⟨UsLaw.Cfr.T29.«s1.6», "ii", some 1⟩, ⟨UsLaw.Cfr.T29.«s5.6», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T29.«s1.6», "ii/D/1", some 6⟩], quote := "may not use such an inactive" },
-        { kind := .duty, who := "agency", what := "provide prior notice of intent to Administrator", when := "incorporating inactive wage determination", refs := [⟨UsLaw.Cfr.T29.«s1.6», "ii", some 1⟩], quote := "must provide prior notice to the" },
-        { kind := .prohibition, who := "agency", what := "not incorporate inactive wage determination", cond := ["Administrator instructs otherwise"], refs := [⟨UsLaw.Cfr.T29.«s1.6», "ii", some 1⟩], quote := "may not incorporate it if" },
+      { loc := ⟨UsLaw.Cfr.T29.«s1.6», "a/2/ii", some 4⟩, rules := [{ kind := .permission, who := "agency", what := "use general wage determination without notifying Administrator", refs := [⟨UsLaw.Cfr.T29.«s1.6», "a/2/ii", some 4⟩], quote := "may use it without notifying" },
+        { kind := .prohibition, who := "contracting officers", what := "not use inactive wage determination in contract action", exc := ["retroactive incorporation under 5.6 or (f)"], refs := [⟨UsLaw.Cfr.T29.«s1.6», "a/2/ii", some 4⟩, ⟨UsLaw.Cfr.T29.«s5.6», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T29.«s1.6», "e/1", some 29⟩], quote := "may not use such an inactive" },
+        { kind := .duty, who := "agency", what := "provide prior notice of intent to Administrator", when := "incorporating inactive wage determination", refs := [⟨UsLaw.Cfr.T29.«s1.6», "a/2/ii", some 4⟩], quote := "must provide prior notice to the" },
+        { kind := .prohibition, who := "agency", what := "not incorporate inactive wage determination", cond := ["Administrator instructs otherwise"], refs := [⟨UsLaw.Cfr.T29.«s1.6», "a/2/ii", some 4⟩], quote := "may not incorporate it if" },
         { kind := .effect, who := "project wage determinations", what := "effective for 180 calendar days from date", amt := "180 calendar days", quote := "effective for 180 calendar days" },
         { kind := .effect, who := "project wage determination", what := "void", exc := ["incorporated or construction started within effectiveness"], quote := "period of its effectiveness it is void" },
         { kind := .duty, who := "agency", what := "request new project wage determination", when := "determination may expire before award", quote := "must request a new project wage" },
-        { kind := .permission, who := "agency head or designee", what := "request Administrator extend expiration date", when := "wage determination expires before award", refs := [⟨UsLaw.Cfr.T29.«s1.6», "ii", some 1⟩], quote := "may request the Administrator to extend" },
+        { kind := .permission, who := "agency head or designee", what := "request Administrator extend expiration date", when := "wage determination expires before award", refs := [⟨UsLaw.Cfr.T29.«s1.6», "a/2/ii", some 4⟩], quote := "may request the Administrator to extend" },
         { kind := .duty, who := "Administrator", what := "grant or deny request for extension", quote := "will either grant or deny the" },
         { kind := .duty, who := "Administrator", what := "issue new project wage determination", cond := ["request for extension is denied"], quote := "will proceed to issue a new" },
         { kind := .duty, who := "contracting agencies", what := "ensure appropriate wage determinations incorporated", quote := "are responsible for making the initial" },
         { kind := .duty, who := "contracting agencies", what := "incorporate applicable wage determination for each area", when := "construction in more than one area", quote := "must incorporate the applicable wage determination" },
         { kind := .duty, who := "contracting agencies", what := "incorporate wage determination for substantial construction types", when := "more than one type of construction", quote := "must incorporate the applicable wage determination" },
         { kind := .duty, who := "contractor or subcontractor", what := "ensure pay practices comply with Davis-Bacon standards", quote := "affirmative obligation to ensure that its" },
-        { kind := .duty, who := "contracting agency", what := "refer wage application questions to Administrator", refs := [⟨UsLaw.Cfr.T29.«s1.6», "ii", some 1⟩], quote := "must be referred to the Administrator" },
+        { kind := .duty, who := "contracting agency", what := "refer wage application questions to Administrator", refs := [⟨UsLaw.Cfr.T29.«s1.6», "a/2/ii", some 4⟩], quote := "must be referred to the Administrator" },
         { kind := .permission, who := "Administrator", what := "adjust rates based on ECI data", when := "no more than once every 3 years", amt := "3 years", quote := "may be adjusted based on ECI" },
         { kind := .definition, who := "issued", what := "date of publication or agency receipt of notice", quote := "means the date that a revised" },
-        { kind := .effect, who := "revised wage determination", what := "effective with respect to project", cond := ["issued before contract award"], exc := ["exceptions in paragraph (c)(2)(ii)"], refs := [⟨UsLaw.Cfr.T29.«s1.6», "ii/A", some 2⟩, ⟨UsLaw.Cfr.T29.«s1.6», "ii/B", some 3⟩, ⟨UsLaw.Cfr.T29.«s1.6», "ii/C", some 4⟩, ⟨UsLaw.Cfr.T29.«s1.6», "ii/D", some 5⟩], quote := "effective with respect to the project" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s1.6», "ii/A", some 2⟩, rules := [{ kind := .effect, who := "revised wage determination", what := "effective with respect to solicitation and contract", cond := ["issued 10 calendar days before bids"], amt := "10 calendar days", quote := "effective with respect to the solicitation" },
+        { kind := .effect, who := "revised wage determination", what := "effective with respect to project", cond := ["issued before contract award"], exc := ["exceptions in paragraph (c)(2)(ii)"], refs := [⟨UsLaw.Cfr.T29.«s1.6», "c/2/ii/A", some 19⟩, ⟨UsLaw.Cfr.T29.«s1.6», "c/2/ii/B", some 20⟩, ⟨UsLaw.Cfr.T29.«s1.6», "c/2/ii/C", some 21⟩, ⟨UsLaw.Cfr.T29.«s1.6», "c/2/ii/D", some 22⟩], quote := "effective with respect to the project" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s1.6», "c/2/ii/A", some 19⟩, rules := [{ kind := .effect, who := "revised wage determination", what := "effective with respect to solicitation and contract", cond := ["issued 10 calendar days before bids"], amt := "10 calendar days", quote := "effective with respect to the solicitation" },
         { kind := .effect, who := "revised wage determination", what := "effective with respect to solicitation and contract", cond := ["issued under 10 days before bids"], exc := ["reasonable time unavailable and report filed"], amt := "10 calendar days", quote := "effective with respect to the solicitation" },
-        { kind := .duty, who := "agency", what := "make copy of report available to Administrator", when := "requested by Administrator", refs := [⟨UsLaw.Cfr.T29.«s1.6», "ii/A", some 2⟩], quote := "must be made available to the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s1.6», "ii/B", some 3⟩, rules := [{ kind := .effect, who := "revised wage determination", what := "effective with respect to National Housing project", cond := ["issued prior to construction or endorsement"], quote := "effective with respect to the project" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s1.6», "ii/C", some 4⟩, rules := [{ kind := .effect, who := "revised wage determination", what := "effective with respect to Housing Act project", cond := ["issued prior to construction or agreement"], quote := "effective with respect to the project" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s1.6», "ii/D", some 5⟩, rules := [{ kind := .effect, who := "revised general wage determination", what := "effective with respect to contract", cond := ["award or construction delayed past 90 days"], exc := ["agency obtains extension from Administrator"], amt := "90 days", refs := [⟨UsLaw.Cfr.T29.«s1.6», "ii/D", some 5⟩], quote := "effective with respect to that contract" },
-        { kind := .duty, who := "contracting agency", what := "include most recent revision of wage determination", cond := ["contract changed or option exercised"], refs := [⟨UsLaw.Cfr.T29.«s1.6», "ii/D", some 5⟩], quote := "must include the most recent revision" },
-        { kind := .duty, who := "contracting agency", what := "incorporate most recent wage determinations annually", exc := ["agency received approval for alternative process"], when := "each anniversary date", refs := [⟨UsLaw.Cfr.T29.«s1.6», "ii/D", some 5⟩], quote := "must incorporate into the contract the" },
-        { kind := .duty, who := "ordering agency", what := "incorporate updated wage determinations into orders", refs := [⟨UsLaw.Cfr.T29.«s1.6», "ii/D", some 5⟩], quote := "must so incorporate the applicable updated" },
-        { kind := .duty, who := "contracting agency", what := "incorporate updated wage determinations under both paragraphs", cond := ["both paragraph A and B apply"], refs := [⟨UsLaw.Cfr.T29.«s1.6», "ii/D", some 5⟩], quote := "must be incorporated pursuant to the" },
-        { kind := .power, who := "Administrator", what := "correct clerical errors in wage determination", refs := [⟨UsLaw.Cfr.T29.«s1.6», "a", some 0⟩, ⟨UsLaw.Cfr.T29.«s1.6», "ii", some 1⟩], quote := "may correct any wage determination, without" },
-        { kind := .prohibition, who := "contracting agency", what := "not use wage determination for contract", cond := ["Administrator provides written notice"], refs := [⟨UsLaw.Cfr.T29.«s1.6», "ii/D/1", some 6⟩, ⟨UsLaw.Cfr.T29.«s1.6», "ii/D/2", some 7⟩], quote := "may not be used for a" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s1.6», "ii/D/1", some 6⟩, rules := [{ kind := .other, who := "wage determination", what := "wrong determination or schedule included in solicitation", refs := [⟨UsLaw.Cfr.T29.«s1.6», "ii/D", some 5⟩], quote := "wrong wage determination or the wrong" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s1.6», "ii/D/2", some 7⟩, rules := [{ kind := .other, who := "wage determination", what := "withdrawn by DOL resulting from ARB decision", refs := [⟨UsLaw.Cfr.T29.«s1.6», "ii/D", some 5⟩], quote := "withdrawn by the Department of Labor" },
-        { kind := .duty, who := "agency", what := "incorporate correct wage determination into contract", cond := ["contract entered without correct determination"], refs := [⟨UsLaw.Cfr.T29.«s1.6», "ii/D/2", some 7⟩, ⟨UsLaw.Cfr.T29.«s5.1», "", none⟩], quote := "must, upon the request of the" },
-        { kind := .power, who := "Administrator", what := "require agency to incorporate wage determination post-award", when := "omitted or clearly inapplicable", refs := [⟨UsLaw.Cfr.T29.«s1.6», "ii/D/2", some 7⟩], quote := "may require the agency to incorporate" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s1.6», "ii/D/3", some 8⟩, rules := [{ kind := .duty, who := "agency", what := "terminate and resolicit or incorporate correct determination", refs := [⟨UsLaw.Cfr.T29.«s1.6», "ii/D/2", some 7⟩], quote := "must either terminate and resolicit the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s1.6», "ii/D/3/i", some 9⟩, rules := [{ kind := .effect, who := "correct wage determination", what := "retroactive to contract award or construction start", exc := ["Administrator directs otherwise"], refs := [⟨UsLaw.Cfr.T29.«s1.6», "ii/D/3/i", some 9⟩], quote := "must be retroactive to the date" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s1.6», "ii/D/3/ii", some 10⟩, rules := [{ kind := .duty, who := "agency", what := "incorporate correct wage determination within 30 days", exc := ["agency obtained extension from Administrator"], when := "requested by Administrator", amt := "30 days", refs := [⟨UsLaw.Cfr.T29.«s1.6», "ii/D/3/ii", some 10⟩], quote := "must take place within 30 days" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s1.6», "ii/D/3/iii", some 11⟩, rules := [{ kind := .duty, who := "agency", what := "provide notice to Administrator of proposed action", when := "before requiring incorporation on own initiative", refs := [⟨UsLaw.Cfr.T29.«s1.6», "ii/D/3/iii", some 11⟩], quote := "must provide notice to the Administrator" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s1.6», "ii/D/3/iv", some 12⟩, rules := [{ kind := .right, who := "contractor", what := "compensation for wage increases from missing determination", refs := [⟨UsLaw.Cfr.T29.«s1.6», "ii/D/3/iv", some 12⟩], quote := "must be compensated for any increases" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s1.6», "ii/D/3/v", some 13⟩, rules := [{ kind := .duty, who := "agency", what := "withhold funds and refer dispute to Administrator", cond := ["assistance recipient refuses to incorporate determination"], refs := [⟨UsLaw.Cfr.T29.«s1.6», "ii/D/3/v", some 13⟩, ⟨UsLaw.Cfr.T29.«s5.1», "", none⟩, ⟨UsLaw.Cfr.T29.«s5.13», "", none⟩], quote := "must make no further payment, advance," }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s1.6», "ii/D/3/vi", some 14⟩, rules := [{ kind := .duty, who := "agency", what := "withhold funds or obligate funds before terminating", when := "before terminating contract pursuant to section", refs := [⟨UsLaw.Cfr.T29.«s1.6», "ii/D/3/vi", some 14⟩], quote := "must withhold or cross-withhold sufficient funds" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s1.6», "ii/D/4", some 15⟩, rules := [{ kind := .effect, who := "correct wage determination", what := "effective by operation of law retroactive", refs := [⟨UsLaw.Cfr.T29.«s1.6», "ii/D/4", some 15⟩], quote := "effective by operation of law, retroactive" },
-        { kind := .duty, who := "agency", what := "incorporate wage determination retroactively", cond := ["Federal assistance approved after contract award"], exc := ["Administrator directs incorporation on approval date"], refs := [⟨UsLaw.Cfr.T29.«s1.6», "ii/D/4", some 15⟩], quote := "must be incorporated based upon the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+        { kind := .duty, who := "agency", what := "make copy of report available to Administrator", when := "requested by Administrator", refs := [⟨UsLaw.Cfr.T29.«s1.6», "c/2/ii/A", some 19⟩], quote := "must be made available to the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s1.6», "c/2/ii/B", some 20⟩, rules := [{ kind := .effect, who := "revised wage determination", what := "effective with respect to National Housing project", cond := ["issued prior to construction or endorsement"], quote := "effective with respect to the project" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s1.6», "c/2/ii/C", some 21⟩, rules := [{ kind := .effect, who := "revised wage determination", what := "effective with respect to Housing Act project", cond := ["issued prior to construction or agreement"], quote := "effective with respect to the project" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s1.6», "c/2/ii/D", some 22⟩, rules := [{ kind := .effect, who := "revised general wage determination", what := "effective with respect to contract", cond := ["award or construction delayed past 90 days"], exc := ["agency obtains extension from Administrator"], amt := "90 days", refs := [⟨UsLaw.Cfr.T29.«s1.6», "c/2/ii/D", some 22⟩], quote := "effective with respect to that contract" },
+        { kind := .duty, who := "contracting agency", what := "include most recent revision of wage determination", cond := ["contract changed or option exercised"], refs := [⟨UsLaw.Cfr.T29.«s1.6», "c/2/ii/D", some 22⟩], quote := "must include the most recent revision" },
+        { kind := .duty, who := "contracting agency", what := "incorporate most recent wage determinations annually", exc := ["agency received approval for alternative process"], when := "each anniversary date", refs := [⟨UsLaw.Cfr.T29.«s1.6», "c/2/ii/D", some 22⟩], quote := "must incorporate into the contract the" },
+        { kind := .duty, who := "ordering agency", what := "incorporate updated wage determinations into orders", refs := [⟨UsLaw.Cfr.T29.«s1.6», "c/2/ii/D", some 22⟩], quote := "must so incorporate the applicable updated" },
+        { kind := .duty, who := "contracting agency", what := "incorporate updated wage determinations under both paragraphs", cond := ["both paragraph A and B apply"], refs := [⟨UsLaw.Cfr.T29.«s1.6», "c/2/ii/D", some 22⟩], quote := "must be incorporated pursuant to the" },
+        { kind := .power, who := "Administrator", what := "correct clerical errors in wage determination", refs := [⟨UsLaw.Cfr.T29.«s1.6», "a", some 0⟩, ⟨UsLaw.Cfr.T29.«s1.6», "a/2/ii", some 4⟩], quote := "may correct any wage determination, without" },
+        { kind := .prohibition, who := "contracting agency", what := "not use wage determination for contract", cond := ["Administrator provides written notice"], refs := [⟨UsLaw.Cfr.T29.«s1.6», "e/1", some 29⟩, ⟨UsLaw.Cfr.T29.«s1.6», "e/2", some 30⟩], quote := "may not be used for a" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s1.6», "e/1", some 29⟩, rules := [{ kind := .other, who := "wage determination", what := "wrong determination or schedule included in solicitation", refs := [⟨UsLaw.Cfr.T29.«s1.6», "c/2/ii/D", some 22⟩], quote := "wrong wage determination or the wrong" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s1.6», "e/2", some 30⟩, rules := [{ kind := .other, who := "wage determination", what := "withdrawn by DOL resulting from ARB decision", refs := [⟨UsLaw.Cfr.T29.«s1.6», "c/2/ii/D", some 22⟩], quote := "withdrawn by the Department of Labor" },
+        { kind := .duty, who := "agency", what := "incorporate correct wage determination into contract", cond := ["contract entered without correct determination"], refs := [⟨UsLaw.Cfr.T29.«s1.6», "e/2", some 30⟩, ⟨UsLaw.Cfr.T29.«s5.1», "", none⟩], quote := "must, upon the request of the" },
+        { kind := .power, who := "Administrator", what := "require agency to incorporate wage determination post-award", when := "omitted or clearly inapplicable", refs := [⟨UsLaw.Cfr.T29.«s1.6», "e/2", some 30⟩], quote := "may require the agency to incorporate" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s1.6», "f/3", some 34⟩, rules := [{ kind := .duty, who := "agency", what := "terminate and resolicit or incorporate correct determination", refs := [⟨UsLaw.Cfr.T29.«s1.6», "e/2", some 30⟩], quote := "must either terminate and resolicit the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s1.6», "f/3/i", some 35⟩, rules := [{ kind := .effect, who := "correct wage determination", what := "retroactive to contract award or construction start", exc := ["Administrator directs otherwise"], refs := [⟨UsLaw.Cfr.T29.«s1.6», "f/3/i", some 35⟩], quote := "must be retroactive to the date" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s1.6», "f/3/ii", some 36⟩, rules := [{ kind := .duty, who := "agency", what := "incorporate correct wage determination within 30 days", exc := ["agency obtained extension from Administrator"], when := "requested by Administrator", amt := "30 days", refs := [⟨UsLaw.Cfr.T29.«s1.6», "f/3/ii", some 36⟩], quote := "must take place within 30 days" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s1.6», "f/3/iii", some 37⟩, rules := [{ kind := .duty, who := "agency", what := "provide notice to Administrator of proposed action", when := "before requiring incorporation on own initiative", refs := [⟨UsLaw.Cfr.T29.«s1.6», "f/3/iii", some 37⟩], quote := "must provide notice to the Administrator" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s1.6», "f/3/iv", some 38⟩, rules := [{ kind := .right, who := "contractor", what := "compensation for wage increases from missing determination", refs := [⟨UsLaw.Cfr.T29.«s1.6», "f/3/iv", some 38⟩], quote := "must be compensated for any increases" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s1.6», "f/3/v", some 39⟩, rules := [{ kind := .duty, who := "agency", what := "withhold funds and refer dispute to Administrator", cond := ["assistance recipient refuses to incorporate determination"], refs := [⟨UsLaw.Cfr.T29.«s1.6», "f/3/v", some 39⟩, ⟨UsLaw.Cfr.T29.«s5.1», "", none⟩, ⟨UsLaw.Cfr.T29.«s5.13», "", none⟩], quote := "must make no further payment, advance," }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s1.6», "f/3/vi", some 40⟩, rules := [{ kind := .duty, who := "agency", what := "withhold funds or obligate funds before terminating", when := "before terminating contract pursuant to section", refs := [⟨UsLaw.Cfr.T29.«s1.6», "f/3/vi", some 40⟩], quote := "must withhold or cross-withhold sufficient funds" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s1.6», "f/4", some 41⟩, rules := [{ kind := .effect, who := "correct wage determination", what := "effective by operation of law retroactive", refs := [⟨UsLaw.Cfr.T29.«s1.6», "f/4", some 41⟩, ⟨UsLaw.Cfr.T29.«s5.5», "e", some 93⟩], quote := "effective by operation of law, retroactive" },
+        { kind := .duty, who := "agency", what := "incorporate wage determination retroactively", cond := ["Federal assistance approved after contract award"], exc := ["Administrator directs incorporation on approval date"], refs := [⟨UsLaw.Cfr.T29.«s1.6», "f/4", some 41⟩], quote := "must be incorporated based upon the" }] }],
+    worded := [some 0, some 4, some 19, some 20, some 21, some 22, some 29, some 30, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41] }
 
 noncomputable def c_s1_7 : Coverage :=
   { sec := UsLaw.Cfr.T29.«s1.7»,
@@ -369,14 +1901,15 @@ noncomputable def c_s10_11 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T29.«s10.11», "a", some 0⟩, rules := [{ kind := .duty, who := "contracting agency", what := "include EO minimum wage clause in covered contracts and solicitations", exc := ["procurement contracts subject to FAR"], refs := [⟨UsLaw.Cfr.T29.«s10.3», "", none⟩, ⟨UsLaw.Cfr.T29.«s10.5», "", none⟩], quote := "contracting agency shall include the Executive Order minimum wage" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s10.11», "b", some 1⟩, rules := [{ kind := .duty, who := "contracting agency", what := "incorporate contract clause retroactive to commencement", when := "on own initiative or within 15 days of notice", quote := "contracting agency, on its own initiative or within 15 calendar days" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s10.11», "c", some 2⟩, rules := [{ kind := .power, who := "contracting officer", what := "withhold accrued payments or advances from prime contractor for wages", refs := [⟨UsLaw.Cfr.T29.«s10.12», "c/2", some 4⟩], quote := "contracting officer shall upon his or her own action" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.11», "d", some 3⟩, rules := [{ kind := .duty, who := "contracting agency", what := "forward complaint information to Branch of Government Contracts Enforcement", when := "within 14 calendar days", refs := [⟨UsLaw.Cfr.T29.«s10.11», "ii", some 4⟩], quote := "contracting agency shall forward all information" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.11», "ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.11», "ii/A", some 5⟩, rules := [{ kind := .duty, who := "contracting agency", what := "forward any complaint of contractor noncompliance with EO 13658", refs := [⟨UsLaw.Cfr.T29.«s10.11», "d", some 3⟩], quote := "Complaint of contractor noncompliance with Executive" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.11», "ii/B", some 6⟩, rules := [{ kind := .duty, who := "contracting agency", what := "forward available statements by worker, contractor, or other person", refs := [⟨UsLaw.Cfr.T29.«s10.11», "d", some 3⟩], quote := "Available statements by the worker, contractor" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.11», "ii/C", some 7⟩, rules := [{ kind := .duty, who := "contracting agency", what := "forward evidence that EO minimum wage contract clause was included", refs := [⟨UsLaw.Cfr.T29.«s10.11», "d", some 3⟩], quote := "Evidence that the Executive Order minimum" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.11», "ii/D", some 8⟩, rules := [{ kind := .duty, who := "contracting agency", what := "forward information concerning known settlement negotiations between parties", refs := [⟨UsLaw.Cfr.T29.«s10.11», "d", some 3⟩], quote := "Information concerning known settlement negotiations between" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.11», "ii/E", some 9⟩, rules := [{ kind := .duty, who := "contracting agency", what := "forward relevant facts known or requested by Wage and Hour Division", refs := [⟨UsLaw.Cfr.T29.«s10.11», "d", some 3⟩], quote := "Any other relevant facts known to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+      { loc := ⟨UsLaw.Cfr.T29.«s10.11», "d", some 3⟩, rules := [{ kind := .duty, who := "contracting agency", what := "forward complaint information to Branch of Government Contracts Enforcement", when := "within 14 calendar days", refs := [⟨UsLaw.Cfr.T29.«s10.11», "d/1/ii", some 6⟩], quote := "contracting agency shall forward all information" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.11», "d/1/ii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.11», "d/1/ii/A", some 7⟩, rules := [{ kind := .duty, who := "contracting agency", what := "forward complaint of contractor noncompliance", refs := [⟨UsLaw.Cfr.T29.«s10.11», "d/1/i", some 5⟩], quote := "Complaint of contractor noncompliance with Executive Order" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.11», "d/1/ii/B", some 8⟩, rules := [{ kind := .duty, who := "contracting agency", what := "forward available statements regarding alleged violation", refs := [⟨UsLaw.Cfr.T29.«s10.11», "d/1/i", some 5⟩], quote := "Available statements by the worker, contractor" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.11», "d/1/ii/C", some 9⟩, rules := [{ kind := .duty, who := "contracting agency", what := "forward evidence that contract clause was included", refs := [⟨UsLaw.Cfr.T29.«s10.11», "d/1/i", some 5⟩], quote := "Evidence that the Executive Order minimum wage" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.11», "d/1/ii/D", some 10⟩, rules := [{ kind := .duty, who := "contracting agency", what := "forward information concerning known settlement negotiations", refs := [⟨UsLaw.Cfr.T29.«s10.11», "d/1/i", some 5⟩], quote := "Information concerning known settlement negotiations between" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.11», "d/1/ii/E", some 11⟩, rules := [{ kind := .duty, who := "contracting agency", what := "forward other relevant facts or requested information", refs := [⟨UsLaw.Cfr.T29.«s10.11», "d/1/i", some 5⟩], quote := "Any other relevant facts known to the contracting agency" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.11», "d/1/i", some 5⟩, rules := [{ kind := .duty, who := "contracting agency", what := "forward complaint information to Branch of Government Contracts Enforcement", when := "within 14 calendar days of receipt or contact", refs := [⟨UsLaw.Cfr.T29.«s10.11», "d/1/ii", some 6⟩], quote := "contracting agency shall forward all information listed" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 6, some 7, some 8, some 9, some 10, some 11] }
 
 noncomputable def c_s10_12 : Coverage :=
   { sec := UsLaw.Cfr.T29.«s10.12»,
@@ -385,12 +1918,12 @@ noncomputable def c_s10_12 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T29.«s10.12», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "determine applicable minimum wage using methodology in § 10.5(b)", when := "beginning January 1, 2016", refs := [⟨UsLaw.Cfr.T29.«s10.5», "b", some 3⟩], quote := "Secretary will determine the applicable minimum wage under" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s10.12», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Administrator", what := "notify public of applicable minimum wage rate annually", when := "at least 90 days before taking effect", quote := "Administrator will notify the public of the applicable" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s10.12», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.12», "ii", some 5⟩, rules := [{ kind := .duty, who := "Administrator", what := "publish and maintain applicable minimum wage rate on WDOL website", quote := "Administrator will publish and maintain on" },
-        { kind := .duty, who := "Administrator", what := "publish prominent general notice of EO minimum wage on wage determinations", quote := "Administrator will publish a prominent general" },
-        { kind := .duty, who := "Administrator", what := "update general notice on all wage determinations annually", when := "annually", quote := "Administrator will update this general notice" },
-        { kind := .permission, who := "Administrator", what := "publish applicable minimum wage rate in other media", when := "annually, at least 90 days before effective date", quote := "Administrator may publish the applicable minimum" },
-        { kind := .duty, who := "Administrator and/or contracting agency", what := "notify affected prime contractor of Administrator's withholding request", cond := ["Administrator requests contracting agency withhold funds pursuant to § 10.11(c)"], refs := [⟨UsLaw.Cfr.T29.«s10.11», "c", some 2⟩], quote := "Administrator and/or contracting agency shall notify" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5] }
+      { loc := ⟨UsLaw.Cfr.T29.«s10.12», "c/2/ii", some 6⟩, rules := [{ kind := .duty, who := "Administrator", what := "publish and maintain applicable minimum wage rate on WDOL or successor", quote := "Administrator will publish and maintain on Wage Determinations" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.12», "c/2/i", some 5⟩, rules := [{ kind := .duty, who := "Administrator", what := "publish notice of minimum wage rate in Federal Register", when := "at least 90 days before taking effect", quote := "Administrator will publish a notice in the Federal Register" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.12», "c/2/iii", some 7⟩, rules := [{ kind := .duty, who := "Administrator", what := "publish prominent general notice on Davis-Bacon and Service Contract wage determinations annually", quote := "Administrator will publish a prominent general notice on all" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.12», "c/2/iv", some 8⟩, rules := [{ kind := .permission, who := "Administrator", what := "publish minimum wage rate in any other appropriate media", when := "at least 90 days before taking effect", quote := "Administrator may publish the applicable minimum wage rate" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.12», "d", some 9⟩, rules := [{ kind := .duty, who := "Administrator", what := "notify affected prime contractor of withholding request to contracting agency", refs := [⟨UsLaw.Cfr.T29.«s10.11», "c", some 2⟩], quote := "Administrator and/or contracting agency shall notify the affected" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 6] }
 
 noncomputable def c_s10_2 : Coverage :=
   { sec := UsLaw.Cfr.T29.«s10.2»,
@@ -431,927 +1964,11 @@ noncomputable def c_s10_21 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T29.«s10.21», "b", some 1⟩, rules := [{ kind := .duty, who := "contractor", what := "include clause in subcontracts, require lower-tier inclusion, and ensure compliance", refs := [⟨UsLaw.Cfr.T29.«s10.11», "a", some 0⟩], quote := "contractor and any subcontractors shall include in any covered" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s10_22 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s10.22»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s10.22», "a", some 0⟩, rules := [{ kind := .duty, who := "contractor", what := "pay workers no less than applicable EO minimum wage", exc := ["worker is exempt under § 10.4"], refs := [⟨UsLaw.Cfr.T29.«s10.4», "", none⟩], quote := "contractor must pay each worker performing work" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.22», "b", some 1⟩, rules := [{ kind := .prohibition, who := "contractor", what := "discharge minimum wage obligation by furnishing fringe benefits or cash equivalent", quote := "contractor may not discharge any part of its minimum" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.22», "c", some 2⟩, rules := [{ kind := .permission, who := "contractor", what := "satisfy wage obligation to tipped employee via cash wage and tip credit", refs := [⟨UsLaw.Cfr.T29.«s10.28», "", none⟩], quote := "contractor may satisfy the wage payment obligation to a" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s10_23 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s10.23»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s10.23», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.23», "a", some 0⟩, rules := [{ kind := .permission, who := "contractor", what := "make deductions required by Federal, State, or local law", quote := "Deduction required by Federal, State, or local law" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.23», "b", some 1⟩, rules := [{ kind := .permission, who := "contractor", what := "make deductions for payments to third parties under court order", quote := "Deduction for payments made to third parties pursuant" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.23», "c", some 2⟩, rules := [{ kind := .permission, who := "contractor", what := "make deductions directed by voluntary assignment of worker", quote := "Deduction directed by a voluntary assignment of the worker" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.23», "d", some 3⟩, rules := [{ kind := .permission, who := "contractor", what := "make deductions for reasonable cost of board, lodging, or facilities", refs := [⟨UsLaw.Usc.T29.«s203», "m", some 37⟩], quote := "Deduction for the reasonable cost or fair value" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s10_24 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s10.24»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s10.24», "a", some 0⟩, rules := [{ kind := .effect, who := "overtime payment", what := "overtime pay is not less than 1.5 times regular rate", when := "for hours worked over 40 in workweek", quote := "overtime payment of not less than one and one-half" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.24», "b", some 1⟩, rules := [{ kind := .effect, who := "regular rate of pay", what := "includes cash wages and tip credit but excludes excess tips", refs := [⟨UsLaw.Cfr.T29.«s10.22», "a", some 0⟩, ⟨UsLaw.Cfr.T29.«s10.28», "a/1", some 1⟩, ⟨UsLaw.Cfr.T29.«s10.28», "a/2", some 5⟩], quote := "regular rate of pay includes both the cash wages" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s10_25 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s10.25»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s10.25», "", none⟩, rules := [{ kind := .duty, who := "contractor", what := "make wage payments within one pay period; pay period semi-monthly max", quote := "Wage payments to workers shall be made no later" }] }],
-    worded := [none] }
-
-noncomputable def c_s10_26 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s10.26»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s10.26», "a", some 0⟩, rules := [{ kind := .duty, who := "contractor", what := "make, maintain for three years, and make available specified records", refs := [⟨UsLaw.Cfr.T29.«s10.26», "a/1", some 1⟩, ⟨UsLaw.Cfr.T29.«s10.26», "a/2", some 2⟩, ⟨UsLaw.Cfr.T29.«s10.26», "a/3", some 3⟩, ⟨UsLaw.Cfr.T29.«s10.26», "a/4", some 4⟩, ⟨UsLaw.Cfr.T29.«s10.26», "a/5", some 5⟩, ⟨UsLaw.Cfr.T29.«s10.26», "a/6", some 6⟩], quote := "make and maintain, for three years, records containing" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.26», "a/1", some 1⟩, rules := [{ kind := .duty, who := "contractor", what := "record worker name, address, and social security number", refs := [⟨UsLaw.Cfr.T29.«s10.26», "a", some 0⟩], quote := "Name, address, and social security number of each" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.26», "a/2", some 2⟩, rules := [{ kind := .duty, who := "contractor", what := "record worker occupation or classification", refs := [⟨UsLaw.Cfr.T29.«s10.26», "a", some 0⟩], quote := "worker's occupation(s) or classification(s)" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.26», "a/3", some 3⟩, rules := [{ kind := .duty, who := "contractor", what := "record rate or rates of wages paid", refs := [⟨UsLaw.Cfr.T29.«s10.26», "a", some 0⟩], quote := "rate or rates of wages paid" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.26», "a/4", some 4⟩, rules := [{ kind := .duty, who := "contractor", what := "record number of daily and weekly hours worked", refs := [⟨UsLaw.Cfr.T29.«s10.26», "a", some 0⟩], quote := "number of daily and weekly hours worked by each" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.26», "a/5", some 5⟩, rules := [{ kind := .duty, who := "contractor", what := "record any deductions made", refs := [⟨UsLaw.Cfr.T29.«s10.26», "a", some 0⟩], quote := "Any deductions made" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.26», "a/6", some 6⟩, rules := [{ kind := .duty, who := "contractor", what := "record total wages paid", refs := [⟨UsLaw.Cfr.T29.«s10.26», "a", some 0⟩], quote := "total wages paid" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.26», "b", some 7⟩, rules := [{ kind := .duty, who := "contractor", what := "permit Wage and Hour Division to conduct worker interviews during work hours", quote := "contractor shall permit authorized representatives of the Wage" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.26», "c", some 8⟩, rules := [{ kind := .other, who := "contractor", what := "recordkeeping duties under other labor acts not limited or modified", quote := "Nothing in this part limits or otherwise modifies" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s10_27 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s10.27»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s10.27», "", none⟩, rules := [{ kind := .duty, who := "contractor", what := "pay wages free and clear; kickbacks directly or indirectly prohibited", exc := ["deduction permitted under § 10.23"], refs := [⟨UsLaw.Cfr.T29.«s10.23», "", none⟩], quote := "wages paid to workers performing on or in connection" }] }],
-    worded := [none] }
-
-noncomputable def c_s10_28 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s10.28»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s10.28», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.28», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.28», "a/1/i", some 2⟩, rules := [{ kind := .effect, who := "tipped employee cash wage", what := "$4.90 an hour", when := "beginning on January 1, 2015", quote := "$4.90 an hour beginning on January" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.28», "a/1/ii", some 3⟩, rules := [{ kind := .effect, who := "tipped employee cash wage", what := "prior cash wage plus lesser of $0.95 or 70% target", when := "succeeding 1-year periods until 70%", refs := [⟨UsLaw.Cfr.T29.«s10.28», "a/1/i", some 2⟩], quote := "the hourly cash wage applicable in the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.28», "a/1/iii", some 4⟩, rules := [{ kind := .effect, who := "tipped employee cash wage", what := "70% of Executive Order wage rounded to $0.05", when := "subsequent years", quote := "70 percent of the wage in effect" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.28», "a/2", some 5⟩, rules := [{ kind := .effect, who := "tip credit", what := "difference between cash wage and Executive Order wage", refs := [⟨UsLaw.Cfr.T29.«s10.28», "a/1", some 1⟩], quote := "equal to the difference between the hourly" },
-        { kind := .duty, who := "employer", what := "increase cash wage to make up tip shortfall", cond := ["tips received are less than tip credit"], refs := [⟨UsLaw.Cfr.T29.«s10.28», "a/1", some 1⟩], quote := "employer must increase the cash wage paid" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.28», "a/3", some 6⟩, rules := [{ kind := .permission, who := "employer", what := "pay higher cash wage and take lower tip credit", refs := [⟨UsLaw.Cfr.T29.«s10.28», "a/1", some 1⟩], quote := "employer may pay a higher cash wage" },
-        { kind := .prohibition, who := "employer", what := "pay lower cash wage and take greater tip credit", refs := [⟨UsLaw.Cfr.T29.«s10.28», "a/1", some 1⟩], quote := "may not pay a lower cash wage" },
-        { kind := .duty, who := "employer", what := "pay balance of claimed tip credit on regular payday", cond := ["worker received less than claimed tip credit"], quote := "employer is required to pay the balance" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.28», "a/4", some 7⟩, rules := [{ kind := .duty, who := "employer", what := "pay cash difference if another law requires higher wage", cond := ["another law requires higher wage"], refs := [⟨UsLaw.Usc.T41.«s6701», "", none⟩], quote := "employer shall pay additional cash wages equal" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.28», "b/1", some 9⟩, rules := [{ kind := .definition, who := "tipped employee", what := "covered worker customarily and regularly receiving over $30/month tips", refs := [⟨UsLaw.Cfr.T29.«s10.2», "", none⟩], quote := "“tipped employee” when he or she customarily" },
-        { kind := .duty, who := "employer", what := "pay full minimum wage without tip credit", cond := ["worker does not receive over $30/month tips"], quote := "must receive the full minimum wage in" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.28», "b/2", some 10⟩, rules := [{ kind := .effect, who := "dual jobs employee", what := "engaged in tipped occupation only when employed as server", cond := ["receives at least $30/month in tips"], quote := "engaged in a tipped occupation only when" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.28», "b/3", some 11⟩, rules := [{ kind := .permission, who := "employer", what := "take tip credit only for tipped occupation work", quote := "employer may only take a tip credit" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.28», "b/3/i", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.28», "b/3/i/A", some 13⟩, rules := [{ kind := .definition, who := "work that is part of the tipped occupation", what := "work that produces tips", quote := "Work that produces tips" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.28», "b/3/i/B", some 14⟩, rules := [{ kind := .definition, who := "work that is part of the tipped occupation", what := "work directly supporting tip-producing work not substantial", quote := "Work that directly supports the tip-producing" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.28», "b/3/ii/A", some 16⟩, rules := [{ kind := .definition, who := "tip-producing work", what := "work providing service to customers for which employee receives tips", quote := "any work performed by a tipped employee" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.28», "b/3/ii/B", some 17⟩, rules := [{ kind := .other, who := "Administrator", what := "illustrative examples of tip-producing work", quote := "The following examples illustrate tip-producing work" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.28», "b/3/iii/A", some 19⟩, rules := [{ kind := .definition, who := "directly supporting work", what := "work in preparation of or assisting tip-producing work", quote := "work performed by a tipped employee in" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.28», "b/3/iii/B", some 20⟩, rules := [{ kind := .other, who := "Administrator", what := "illustrative examples of directly supporting work", quote := "The following examples illustrate tasks that are" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.28», "b/3/iv", some 21⟩, rules := [{ kind := .permission, who := "employer", what := "take tip credit for directly supporting work", exc := ["performed for a substantial amount of time"], quote := "employer can take a tip credit for" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.28», "b/3/iv/A", some 22⟩, rules := [{ kind := .prohibition, who := "employer", what := "take tip credit exceeding 20 percent workweek tolerance", cond := ["directly supporting work exceeds 20 percent tolerance"], quote := "employer cannot take a tip credit for" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.28», "b/3/iv/B", some 23⟩, rules := [{ kind := .prohibition, who := "employer", what := "take tip credit for continuous supporting work over 30 minutes", cond := ["directly supporting work exceeds continuous 30 minutes"], refs := [⟨UsLaw.Cfr.T29.«s10.28», "b/3/iv/A", some 22⟩], quote := "employer cannot take a tip credit for" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.28», "b/3/v/A", some 25⟩, rules := [{ kind := .definition, who := "work that is not part of the tipped occupation", what := "work neither providing customer service for tips nor directly supporting", quote := "any work that does not provide service" },
-        { kind := .prohibition, who := "employer", what := "take tip credit for work not part of occupation", cond := ["employee performs work outside tipped occupation"], quote := "employer may not take a tip credit" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.28», "b/3/v/B", some 26⟩, rules := [{ kind := .other, who := "Administrator", what := "illustrative examples of non-tipped work", quote := "The following examples illustrate work that is" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.28», "c", some 27⟩, rules := [{ kind := .definition, who := "tip", what := "sum presented by customer as gift or gratuity", quote := "sum presented by a customer as a" },
-        { kind := .effect, who := "non-cash special gifts", what := "not counted as tips for determining wages paid", quote := "Special gifts in forms other than money" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.28», "d/1", some 29⟩, rules := [{ kind := .effect, who := "compulsory service charge", what := "not a tip for tipped employee determination", quote := "compulsory charge for service, such as 15" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.28», "d/2", some 30⟩, rules := [{ kind := .permission, who := "employer", what := "use distributed service charges to satisfy minimum wage", quote := "they may be used in their entirety" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.28», "e", some 31⟩, rules := [{ kind := .permission, who := "employer", what := "implement mandatory tip pools without maximum contribution percentage", quote := "There is no maximum contribution percentage on" },
-        { kind := .duty, who := "employer", what := "notify employees of required tip pool contribution", quote := "employer must notify its employees of any" },
-        { kind := .prohibition, who := "employer", what := "retain employees' tips for any other purpose", quote := "may not retain any of the employees'" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.28», "f", some 32⟩, rules := [{ kind := .duty, who := "employer", what := "inform tipped employees in advance of tip credit terms", exc := ["employer does not take tip credit"], refs := [⟨UsLaw.Cfr.T29.«s10.28», "a/1", some 1⟩], quote := "employer must inform the tipped employee of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 16, some 17, some 19, some 20, some 21, some 22, some 23, some 25, some 26, some 27, some 29, some 30, some 31, some 32] }
-
-noncomputable def c_s10_29 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s10.29»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s10.29», "a", some 0⟩, rules := [{ kind := .duty, who := "contractor", what := "notify workers of applicable minimum wage rate", quote := "contractor must notify all workers performing work" },
-        { kind := .permission, who := "contractor", what := "satisfy notice by posting wage determination at worksite", cond := ["covered by Service Contract Act or Davis-Bacon"], quote := "contractor may meet this requirement by posting" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.29», "b", some 1⟩, rules := [{ kind := .duty, who := "contractor", what := "post Department of Labor notice at worksite", cond := ["workers' wages are governed by FLSA"], quote := "contractor must post a notice provided by" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.29», "c", some 2⟩, rules := [{ kind := .permission, who := "contractor", what := "post required notice electronically", cond := ["contractor customarily posts notices electronically", "displayed prominently"], quote := "Contractors that customarily post notices to workers" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s10_3 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s10.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s10.3», "a", some 0⟩, rules := [{ kind := .effect, who := "part 10", what := "applies to new Federal contracts meeting specified conditions", exc := ["excluded by § 10.4"], refs := [⟨UsLaw.Cfr.T29.«s10.4», "", none⟩, ⟨UsLaw.Cfr.T29.«s10.3», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T29.«s10.3», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T29.«s10.3», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T29.«s10.3», "a/1/iv", some 5⟩, ⟨UsLaw.Cfr.T29.«s10.3», "a/2", some 6⟩], quote := "This part applies to any new contract" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.3», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.3», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.3», "a/1/iii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.3», "a/1/iv", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.3», "a/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.3», "b", some 7⟩, rules := [{ kind := .effect, who := "part 10", what := "applies to SCA or DBA prime contracts at statutory thresholds", refs := [⟨UsLaw.Usc.T40.«s3141», "", none⟩, ⟨UsLaw.Usc.T41.«s6701», "", none⟩], quote := "applies to prime contracts only at the" },
-        { kind := .effect, who := "part 10", what := "applies to FLSA prime contracts exceeding micro-purchase threshold", refs := [⟨UsLaw.Usc.T29.«s201», "", none⟩, ⟨UsLaw.Usc.T41.«s1902», "a", some 0⟩], quote := "prime contract exceeds the micro-purchase threshold," }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.3», "c", some 8⟩, rules := [{ kind := .effect, who := "part 10", what := "applies only to Federal contract performance within United States", quote := "only applies to contracts with the Federal" },
-        { kind := .effect, who := "Executive Order 13658 and part 10", what := "applies only to contract portion performed within United States", quote := "apply with respect to that part of" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.3», "d", some 9⟩, rules := [{ kind := .exemption, who := "manufacturing or furnishing contracts subject to Walsh-Healey Act", what := "exempt from part 10", refs := [⟨UsLaw.Usc.T41.«s6501», "", none⟩], quote := "This part does not apply to contracts" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s10_4 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s10.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s10.4», "a", some 0⟩, rules := [{ kind := .exemption, who := "grants under Federal Grant and Cooperative Agreement Act", what := "exempt from part 10", refs := [⟨UsLaw.Usc.T31.«s6301», "", none⟩], quote := "requirements of this part do not apply" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.4», "b", some 1⟩, rules := [{ kind := .exemption, who := "contracts, agreements, and grants to Indian Tribes under ISDEAA", what := "exempt from part 10", refs := [⟨UsLaw.Usc.T25.«s450», "", none⟩], quote := "part does not apply to contracts and" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.4», "c", some 2⟩, rules := [{ kind := .exemption, who := "construction procurement contracts not covered by Davis-Bacon Act", what := "exempt from part 10", refs := [⟨UsLaw.Usc.T40.«s3141», "", none⟩], quote := "contracts for construction that are not covered" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.4», "d", some 3⟩, rules := [{ kind := .exemption, who := "service contracts exempted from Service Contract Act", what := "exempt from part 10", exc := ["expressly covered by § 10.3(a)(1)(iii) or (iv)"], refs := [⟨UsLaw.Cfr.T29.«s10.3», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T29.«s10.3», "a/1/iv", some 5⟩, ⟨UsLaw.Usc.T41.«s6702», "b", some 4⟩], quote := "not subject to this part." }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.4», "e", some 4⟩, rules := [{ kind := .exemption, who := "employees exempt from FLSA minimum wage", what := "exempt from part 10", exc := ["covered by Davis-Bacon Act or Service Contract Act"], refs := [⟨UsLaw.Usc.T29.«s206», "a/1", some 1⟩, ⟨UsLaw.Usc.T29.«s213», "a", some 0⟩, ⟨UsLaw.Usc.T29.«s214», "a", some 0⟩, ⟨UsLaw.Usc.T29.«s214», "b", some 1⟩, ⟨UsLaw.Usc.T40.«s3141», "", none⟩, ⟨UsLaw.Usc.T41.«s6701», "", none⟩], quote := "does not apply to employees who are" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.4», "e/1", some 5⟩, rules := [{ kind := .exemption, who := "learners, apprentices, or messengers under 29 U.S.C. 214(a) certificates", what := "exempt from part 10", refs := [⟨UsLaw.Usc.T29.«s214», "a", some 0⟩], quote := "does not apply to learners, apprentices, or" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.4», "e/2", some 6⟩, rules := [{ kind := .exemption, who := "student workers under 29 U.S.C. 214(b) special certificates", what := "exempt from part 10", refs := [⟨UsLaw.Usc.T29.«s214», "b", some 1⟩], quote := "does not apply to student workers whose" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.4», "e/3", some 7⟩, rules := [{ kind := .exemption, who := "individuals employed in executive, administrative, or professional capacity", what := "exempt from part 10", quote := "does not apply to workers who are" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.4», "f", some 8⟩, rules := [{ kind := .exemption, who := "FLSA workers in connection with covered contracts under 20% hours", what := "exempt from part 10", quote := "does not apply to FLSA-covered workers" },
-        { kind := .effect, who := "workers performing directly on covered contracts", what := "not exempt under paragraph (f)", refs := [⟨UsLaw.Cfr.T29.«s10.4», "f", some 8⟩], quote := "exclusion is inapplicable to covered workers performing" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s10_41 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s10.41»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s10.41», "a", some 0⟩, rules := [{ kind := .permission, who := "any person", what := "file Executive Order or part complaint with Wage and Hour", quote := "may file a complaint with any office" },
-        { kind := .duty, who := "Wage and Hour Division", what := "accept complaint in any language", cond := ["complainant unable to file in English"], quote := "Wage and Hour Division will accept the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.41», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Department of Labor", what := "disclose identity of complainant or confidential source", exc := ["prior consent of individual", "to Federal officials"], refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩, ⟨UsLaw.Usc.T5.«s552a», "", none⟩], quote := "shall not be disclosed in any manner" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s10_42 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s10.42»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s10.42», "", none⟩, rules := [{ kind := .power, who := "Administrator", what := "resolve complaint through conciliation", when := "after receipt of a complaint", quote := "Administrator may seek to resolve the matter" }] }],
-    worded := [none] }
-
-noncomputable def c_s10_43 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s10.43»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s10.43», "", none⟩, rules := [{ kind := .power, who := "Administrator", what := "investigate possible violations and inspect records and interview workers", quote := "Administrator may investigate possible violations of the" },
-        { kind := .duty, who := "Federal agencies and contractors", what := "cooperate with authorized Department of Labor representatives in investigations", quote := "Federal agencies and contractors shall cooperate with" }] }],
-    worded := [none] }
-
-noncomputable def c_s10_44 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s10.44»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s10.44», "a", some 0⟩, rules := [{ kind := .duty, who := "Administrator", what := "notify contractor and contracting agency of unpaid wage violation", when := "contractor failed to pay Executive Order wage", quote := "Administrator will notify the contractor and the" },
-        { kind := .duty, who := "Administrator", what := "direct contractor to pay unpaid wages in findings letter", cond := ["contractor does not remedy violation"], refs := [⟨UsLaw.Cfr.T29.«s10.51», "", none⟩], quote := "Administrator shall direct the contractor to pay" },
-        { kind := .power, who := "Administrator", what := "direct contract payments withheld to pay unpaid wages", quote := "Administrator may additionally direct that payments due" },
-        { kind := .power, who := "Administrator", what := "direct contracting agency to transfer withheld funds to DOL", when := "final order of Secretary that wages due", quote := "Administrator may direct the relevant contracting agency" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.44», "b", some 1⟩, rules := [{ kind := .power, who := "Administrator", what := "provide appropriate relief to worker for retaliation", when := "contractor retaliated against worker", quote := "Administrator may provide for any relief to" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.44», "c", some 2⟩, rules := [{ kind := .duty, who := "Secretary of Labor", what := "debar contractor and responsible officers up to three years", when := "contractor disregarded obligations", quote := "shall be ineligible to be awarded any" },
-        { kind := .right, who := "contractor", what := "hearing before Administrative Law Judge before debarment", quote := "affording the contractor or responsible officers an" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.44», "d", some 3⟩, rules := [{ kind := .power, who := "Department of Labor", what := "sue contractor to recover underpayments exceeding withheld funds", when := "following final order of Secretary", refs := [⟨UsLaw.Cfr.T29.«s10.11», "c", some 2⟩], quote := "Department of Labor, following a final order" },
-        { kind := .duty, who := "Department of Labor", what := "pay recovered underpayment sums directly to underpaid workers", quote := "Department of Labor shall, to the" },
-        { kind := .duty, who := "Department of Labor", what := "transfer unclaimed recovered sums to Treasury as miscellaneous receipts", when := "not paid to worker within 3 years", quote := "shall be transferred into the Treasury of" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.44», "e", some 4⟩, rules := [{ kind := .duty, who := "contracting agency", what := "incorporate contract clause retroactively", cond := ["agency failed to include contract clause"], when := "on initiative or within 15 days notice", quote := "contracting agency, on its own initiative" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s10_5 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s10.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s10.5», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.5», "a/1", some 1⟩, rules := [{ kind := .effect, who := "minimum hourly wage rate", what := "wage is at least $10.10 per hour", when := "beginning January 1, 2015", amt := "$10.10 per hour", quote := "$10.10 per hour beginning January 1, 2015" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.5», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "determine applicable minimum wage rate on covered contracts annually", when := "at least 90 days before effective", refs := [⟨UsLaw.Cfr.T29.«s10.5», "b", some 3⟩], quote := "Secretary will determine the applicable minimum wage" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.5», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.5», "b/1", some 4⟩, rules := [{ kind := .effect, who := "minimum wage", what := "wage is at least $10.10 per hour", when := "beginning January 1, 2015", amt := "$10.10 per hour", refs := [⟨UsLaw.Usc.T29.«s214», "c", some 26⟩], quote := "$10.10 per hour beginning January 1, 2015" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.5», "b/2", some 5⟩, rules := [{ kind := .duty, who := "Secretary", what := "determine applicable minimum wage annually using CPI-W methodology", when := "beginning January 1, 2016", refs := [⟨UsLaw.Cfr.T29.«s10.5», "b/2/i", some 6⟩, ⟨UsLaw.Cfr.T29.«s10.5», "b/2/ii", some 7⟩, ⟨UsLaw.Cfr.T29.«s10.5», "b/2/iii", some 8⟩], quote := "An amount determined by the Secretary" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.5», "b/2/i", some 6⟩, rules := [{ kind := .effect, who := "minimum wage", what := "wage is not less than amount in effect on determination date", quote := "Not less than the amount in effect" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.5», "b/2/ii", some 7⟩, rules := [{ kind := .effect, who := "minimum wage", what := "increase by annual percentage increase in CPI-W", quote := "Increased from such amount by the annual percentage increase" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.5», "b/2/iii", some 8⟩, rules := [{ kind := .effect, who := "minimum wage", what := "round to nearest multiple of $0.05", amt := "$0.05", quote := "Rounded to the nearest multiple of $0.05" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.5», "c", some 9⟩, rules := [{ kind := .other, who := "covered contract", what := "does not excuse noncompliance with higher minimum wage laws; subject to EO 14026 if on or after January 30, 2022", quote := "Nothing in the Executive Order or this part" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s10_51 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s10.51»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s10.51», "a", some 0⟩, rules := [{ kind := .procedure, who := "Administrator or contractor", what := "may initiate compliance dispute resolution procedures", refs := [⟨UsLaw.Cfr.T29.«s10.51», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.51», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Administrator", what := "notify affected and prime contractors of findings by certified mail", cond := ["relevant facts are at issue"], refs := [⟨UsLaw.Cfr.T29.«s10.51», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.51», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "contractor", what := "request hearing by letter postmarked within 30 calendar days", when := "within 30 calendar days of letter", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.51», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Administrator", what := "refer case to Chief ALJ by Order of Reference", when := "upon receipt of timely hearing request", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.51», "c/1", some 6⟩, rules := [{ kind := .duty, who := "Administrator", what := "notify contractor and issue ruling on disputed legal issues", cond := ["no relevant facts at issue", "no cause for debarment"], refs := [⟨UsLaw.Cfr.T29.«s10.51», "a", some 0⟩, ⟨UsLaw.Cfr.T29.«s10.52», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.51», "c/2/i", some 8⟩, rules := [{ kind := .procedure, who := "contractor", what := "advise Administrator of disputed facts by letter postmarked within 30 days", when := "within 30 calendar days of letter", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.51», "c/2/ii", some 9⟩, rules := [{ kind := .duty, who := "Administrator", what := "examine response and refer to Chief ALJ or rule no factual dispute", when := "upon receipt of timely response", refs := [⟨UsLaw.Cfr.T29.«s10.51», "c/2/i", some 8⟩, ⟨UsLaw.Cfr.T29.«s10.51», "b/3", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.51», "c/3", some 10⟩, rules := [{ kind := .procedure, who := "contractor", what := "file petition for review with Administrative Review Board within 30 days", when := "within 30 calendar days of ruling", refs := [⟨UsLaw.Cfr.T29.«s10.51», "c/1", some 6⟩, ⟨UsLaw.Cfr.T29.«s10.51», "c/2/ii", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.51», "d", some 11⟩, rules := [{ kind := .effect, who := "Administrator findings letter", what := "becomes final order of Secretary", exc := ["timely response or petition for review filed"], quote := "" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 6, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s10_52 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s10.52»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s10.52», "a", some 0⟩, rules := [{ kind := .penalty, who := "contractor and affiliated entities", what := "ineligible for contracts or subcontracts for up to three years", cond := ["found to have disregarded obligations under EO 13658"], amt := "up to 3 years", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.52», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Administrator", what := "notify contractor by certified mail and afford hearing opportunity", cond := ["reasonable cause of violation disregarding obligations"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.52», "b/2", some 3⟩, rules := [{ kind := .effect, who := "Administrator findings", what := "become final order of Secretary", cond := ["no hearing requested within 30 calendar days"], when := "after 30 calendar days of letter", quote := "" }] }],
-    worded := [some 0, some 2, some 3] }
-
-noncomputable def c_s10_53 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s10.53»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s10.53», "a", some 0⟩, rules := [{ kind := .duty, who := "Administrator", what := "refer case to Chief ALJ by Order of Reference", when := "upon timely hearing request", refs := [⟨UsLaw.Cfr.T29.«s10.51», "", none⟩, ⟨UsLaw.Cfr.T29.«s10.52», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.53», "b", some 1⟩, rules := [{ kind := .power, who := "Administrative Law Judge", what := "permit amendment or supplementation of complaint or answer", when := "prior to closing of hearing record", refs := [⟨UsLaw.Cfr.T29.«s10.51», "", none⟩, ⟨UsLaw.Cfr.T29.«s10.52», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s10_54 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s10.54»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s10.54», "a", some 0⟩, rules := [{ kind := .permission, who := "parties", what := "enter into consent findings and order disposing of proceeding", when := "prior to evidence or ALJ decision", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.54», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.54», "b/1", some 2⟩, rules := [{ kind := .duty, who := "agreement", what := "provide order has same force and effect as full hearing", refs := [⟨UsLaw.Cfr.T29.«s10.54», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.54», "b/2", some 3⟩, rules := [{ kind := .duty, who := "agreement", what := "provide record consists solely of findings letter and agreement", refs := [⟨UsLaw.Cfr.T29.«s10.54», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.54», "b/3", some 4⟩, rules := [{ kind := .duty, who := "agreement", what := "provide waiver of further procedural steps before ALJ and ARB", refs := [⟨UsLaw.Cfr.T29.«s10.54», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.54», "b/4", some 5⟩, rules := [{ kind := .duty, who := "agreement", what := "provide waiver of right to challenge validity of findings and order", refs := [⟨UsLaw.Cfr.T29.«s10.54», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.54», "c", some 6⟩, rules := [{ kind := .duty, who := "Administrative Law Judge", what := "accept agreement within 30 days or conduct hearing on remaining matters", when := "within 30 calendar days after receipt", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s10_55 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s10.55»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s10.55», "a", some 0⟩, rules := [{ kind := .power, who := "Office of Administrative Law Judges", what := "hear and decide appeals concerning law and fact", refs := [⟨UsLaw.Cfr.T29.«s10.51», "", none⟩, ⟨UsLaw.Cfr.T29.«s10.52», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.55», "b", some 1⟩, rules := [{ kind := .procedure, who := "party", what := "file and serve proposed findings, conclusions, and order within 20 days", when := "within 20 calendar days of transcript", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.55», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Administrative Law Judge", what := "issue decision containing findings, conclusions, and order", refs := [⟨UsLaw.Cfr.T29.«s10.55», "b", some 1⟩, ⟨UsLaw.Cfr.T29.«s10.54», "c", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.55», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Administrative Law Judge", what := "issue order regarding placement on ineligible list", cond := ["respondent violated EO 13658 and debarment requested"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.55», "d", some 5⟩, rules := [{ kind := .prohibition, who := "Administrative Law Judge", what := "must not award attorney fees or expenses under EAJA", refs := [⟨UsLaw.Usc.T5.«s504», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.55», "e", some 6⟩, rules := [{ kind := .duty, who := "Administrative Law Judge", what := "mandate remedy for violation and determine appropriateness of debarment", cond := ["concluded a violation occurred"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.55», "f", some 7⟩, rules := [{ kind := .effect, who := "Administrative Law Judge decision", what := "becomes final order of Secretary", exc := ["timely petition for review filed with ARB"], quote := "" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s10_56 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s10.56»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s10.56», "a", some 0⟩, rules := [{ kind := .procedure, who := "aggrieved party", what := "file and serve petition for review within 30 calendar days", when := "within 30 calendar days after decision", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.56», "b", some 1⟩, rules := [{ kind := .effect, who := "Administrative Law Judge decision", what := "inoperative pending ARB decision unless petition concerns only debarment", cond := ["timely petition for review filed"], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s10_57 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s10.57»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s10.57», "a", some 0⟩, rules := [{ kind := .power, who := "Administrative Review Board", what := "hear and decide appeals from findings letters, rulings, and ALJ decisions", refs := [⟨UsLaw.Cfr.T29.«s10.51», "c/1", some 6⟩, ⟨UsLaw.Cfr.T29.«s10.51», "c/2", some 7⟩, ⟨UsLaw.Cfr.T29.«s10.58», "", none⟩, ⟨UsLaw.Cfr.T29.«s10.55», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.57», "ii", some 1⟩, rules := [{ kind := .prohibition, who := "Administrative Review Board", what := "must not award attorney fees or expenses under EAJA", refs := [⟨UsLaw.Usc.T5.«s504», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s10_58 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s10.58»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s10.58», "a", some 0⟩, rules := [{ kind := .duty, who := "Administrator", what := "issue appropriate ruling on application and interpretation questions", when := "questions referred to Administrator", refs := [⟨UsLaw.Cfr.T29.«s10.58», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s10.58», "b", some 1⟩, rules := [{ kind := .right, who := "interested party", what := "appeal final ruling to Administrative Review Board within 30 days", when := "within 30 calendar days of ruling", refs := [⟨UsLaw.Cfr.T29.«s10.58», "a", some 0⟩], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s10_6 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s10.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s10.6», "", none⟩, rules := [{ kind := .prohibition, who := "any person", what := "discharge or discriminate against worker for complaint or proceeding", quote := "unlawful for any person to discharge or in any other manner discriminate" }] }],
-    worded := [none] }
-
-noncomputable def c_s10_7 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s10.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s10.7», "", none⟩, rules := [{ kind := .prohibition, who := "contractors", what := "induce workers to waive rights under EO 13658 or part 10; workers cannot waive", quote := "Workers cannot waive, nor may contractors induce" }] }],
-    worded := [none] }
-
-noncomputable def c_s2_1 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s2.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s2.1», "", none⟩, rules := [{ kind := .prohibition, who := "former regional Department employee", what := "practice, appear, or act before Department regarding pending regional matters", exc := ["written consent of Secretary or representative obtained"], quote := "shall be permitted to practice, appear, or" }] }],
-    worded := [none] }
-
-noncomputable def c_s2_10 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s2.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s2.10», "", none⟩, rules := [{ kind := .purpose, who := "this subpart", what := "define scope of audiovisual coverage of departmental administrative hearings", quote := "defines the scope of audiovisual coverage of" }] }],
-    worded := [none] }
-
-noncomputable def c_s2_11 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s2.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s2.11», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.11», "a", some 0⟩, rules := [{ kind := .purpose, who := "Department", what := "encourage audiovisual coverage of notice-and-comment and on-the-record rulemaking hearings", quote := "encourage their audiovisual coverage" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.11», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Department", what := "permit audiovisual coverage in specified individual adjudicatory proceedings", cond := ["person in question objects to coverage"], quote := "Audiovisual coverage shall be excluded in adjudicatory" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.11», "c", some 2⟩, rules := [{ kind := .duty, who := "Department", what := "state reasons for restriction in record when coverage restricted", quote := "reasons for the restriction shall be stated" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s2_12 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s2.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s2.12», "", none⟩, rules := [{ kind := .purpose, who := "Department", what := "encourage audiovisual coverage of specified types of hearings", quote := "types of hearings where the Department encourages" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.12», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.12», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.12», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.12», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.12», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.12», "d", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.12», "e", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.12», "f", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.12», "g", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.12», "h", some 9⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s2_13 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s2.13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s2.13», "", none⟩, rules := [{ kind := .prohibition, who := "Department", what := "permit audiovisual coverage of specified hearings", cond := ["any party objects"], quote := "shall not permit audiovisual coverage of the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.13», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.13», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.13», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.13», "d", some 3⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s2_14 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s2.14»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s2.14», "", none⟩, rules := [{ kind := .duty, who := "Department", what := "balance public right to know against individual right to privacy", scope := "proceedings not covered by §§ 2.12 and 2.13", refs := [⟨UsLaw.Cfr.T29.«s2.12», "", none⟩, ⟨UsLaw.Cfr.T29.«s2.13», "", none⟩], quote := "should determine whether the public's right to" },
-        { kind := .duty, who := "Department", what := "state fully in record reasons for restricting or excluding coverage", when := "audiovisual coverage restricted or excluded", quote := "record shall state fully the reasons for" }] }],
-    worded := [none] }
-
-noncomputable def c_s2_15 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s2.15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s2.15», "", none⟩, rules := [{ kind := .right, who := "witness", what := "exclude audiovisual coverage of own testimony", when := "prior to or during testimony", quote := "right, prior to or during his testimony" }] }],
-    worded := [none] }
-
-noncomputable def c_s2_16 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s2.16»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s2.16», "", none⟩, rules := [{ kind := .power, who := "presiding officer", what := "take steps necessary to preserve dignity or prevent disruption", quote := "authorized to take any steps he deems" }] }],
-    worded := [none] }
-
-noncomputable def c_s2_2 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s2.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s2.2», "", none⟩, rules := [{ kind := .prohibition, who := "former Washington office Department employee", what := "practice, appear, or act before Department regarding pending office matters", exc := ["written consent of Secretary or representative obtained"], quote := "shall be permitted to practice, appear, or" }] }],
-    worded := [none] }
-
-noncomputable def c_s2_20 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s2.20»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s2.20», "a", some 0⟩, rules := [{ kind := .purpose, who := "this subpart", what := "set forth procedures for responding to demands for Department materials", quote := "sets forth the procedures to be followed" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.20», "b", some 1⟩, rules := [{ kind := .definition, who := "employee of the Department", what := "officers and employees appointed by or subject to Secretary's control", quote := "includes all officers and employees of the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.20», "c/1", some 3⟩, rules := [{ kind := .definition, who := "appropriate Deputy Solicitor of Labor", what := "specified Deputy Solicitor depending on employee location or status", quote := "means the Deputy Solicitor of Labor for" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.20», "c/2", some 4⟩, rules := [{ kind := .definition, who := "appropriate Office of the Solicitor", what := "Associate Solicitor's Office or Regional Solicitor's Office depending on circumstances", quote := "means that Office of the Associate Solicitor" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.20», "d", some 5⟩, rules := [{ kind := .effect, who := "this subpart", what := "creates no right or benefit enforceable at law against Department", quote := "not intended, and does not, and" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5] }
-
-noncomputable def c_s2_21 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s2.21»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s2.21», "", none⟩, rules := [{ kind := .duty, who := "employee or former employee", what := "immediately notify appropriate Office of Solicitor upon receiving demand", refs := [⟨UsLaw.Cfr.T29.«s2.20», "a", some 0⟩], quote := "shall immediately notify the appropriate Office of" },
-        { kind := .duty, who := "issuing party", what := "furnish written summary of information sought and relevance", quote := "shall be furnished by the party causing" },
-        { kind := .power, who := "Associate Solicitor, Regional Solicitor, or Associate Regional Solicitor", what := "waive requirement that written summary be furnished", quote := "may waive the requirement that a written" }] }],
-    worded := [none] }
-
-noncomputable def c_s2_22 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s2.22»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s2.22», "", none⟩, rules := [{ kind := .duty, who := "Associate Solicitor, Regional Solicitor, or Associate Regional Solicitor", what := "follow instructions of appropriate Deputy Solicitor of Labor", quote := "shall follow the instructions of the appropriate" },
-        { kind := .prohibition, who := "employee or former employee", what := "produce Department materials or disclose official information in response to demand", exc := ["approved by appropriate Deputy Solicitor of Labor"], quote := "No employee or former employee of the" }] }],
-    worded := [none] }
-
-noncomputable def c_s2_23 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s2.23»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s2.23», "", none⟩, rules := [{ kind := .duty, who := "Department attorney or designated government attorney", what := "appear with employee, furnish regulations, inform court, and request stay", cond := ["response required before instructions received"], quote := "shall appear with the employee or former" }] }],
-    worded := [none] }
-
-noncomputable def c_s2_24 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s2.24»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s2.24», "", none⟩, rules := [{ kind := .duty, who := "employee or former employee", what := "respectfully decline to comply with demand", cond := ["court declines stay or orders compliance irrespective of instructions"], refs := [⟨UsLaw.Cfr.T29.«s2.23», "", none⟩], quote := "shall respectfully decline to comply with the" }] }],
-    worded := [none] }
-
-noncomputable def c_s2_25 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s2.25»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s2.25», "", none⟩, rules := [{ kind := .effect, who := "this subpart", what := "applies to demands on OIG personnel with Inspector General substituted", refs := [⟨UsLaw.Cfr.T29.«s2.20», "", none⟩, ⟨UsLaw.Cfr.T29.«s2.21», "", none⟩, ⟨UsLaw.Cfr.T29.«s2.22», "", none⟩, ⟨UsLaw.Cfr.T29.«s2.23», "", none⟩, ⟨UsLaw.Cfr.T29.«s2.24», "", none⟩], quote := "applicable to demands served on employees or" },
-        { kind := .exemption, who := "subpoenas served upon OIG employees or former employees", what := "first sentence of § 2.22 does not apply", refs := [⟨UsLaw.Cfr.T29.«s2.22», "", none⟩], quote := "first sentence of § 2.22 shall" }] }],
-    worded := [none] }
-
-noncomputable def c_s2_3 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s2.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s2.3», "", none⟩, rules := [{ kind := .procedure, who := "applicant", what := "file application in form of affidavit directed to Secretary", quote := "file an application in the form of" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.3», "a", some 0⟩, rules := [{ kind := .procedure, who := "applicant", what := "state former connection with Department", quote := "State the former connection of the applicant" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.3», "b", some 1⟩, rules := [{ kind := .procedure, who := "applicant", what := "identify matter in which applicant desires to appear", quote := "Identify the matter in which the applicant" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.3», "c", some 2⟩, rules := [{ kind := .procedure, who := "applicant", what := "state gave no personal consideration to matter while employed", quote := "Contain a statement to the effect that" },
-        { kind := .effect, who := "application", what := "denied", cond := ["statements disproved or public interest so requires"], quote := "application will be denied if the statements" },
-        { kind := .power, who := "Secretary or authorized representative", what := "grant written consent to request subject to necessary conditions", cond := ["satisfied no personal consideration given and lawful and consistent with public interest"], quote := "may grant his consent, in writing" },
-        { kind := .power, who := "Under Secretary of Labor", what := "perform any function of Secretary under this section", quote := "may be performed by the Under Secretary" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s2_30 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s2.30»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s2.30», "", none⟩, rules := [{ kind := .purpose, who := "regulations in this subpart", what := "ensure equal access, clear permissible uses, and constitutional compliance", quote := "ensure that DOL-supported social service programs are" }] }],
-    worded := [none] }
-
-noncomputable def c_s2_31 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s2.31»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s2.31», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.31», "a", some 0⟩, rules := [{ kind := .definition, who := "Federal financial assistance", what := "assistance non-Federal entities receive or administer excluding tax benefits", quote := "means assistance that non-Federal entities receive" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.31», "a/1", some 1⟩, rules := [{ kind := .definition, who := "direct Federal financial assistance", what := "assistance where Government or intermediary selects provider and funds services", quote := "Government or a DOL social service intermediary" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.31», "a/2", some 2⟩, rules := [{ kind := .definition, who := "indirect Federal financial assistance", what := "assistance where beneficiary chooses provider paid via voucher or certificate", quote := "choice of the service provider is placed" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.31», "a/2/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.31», "a/2/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.31», "a/3", some 5⟩, rules := [{ kind := .effect, who := "recipient of sub-awards through intermediaries", what := "considered recipient of direct Federal financial assistance", quote := "considered recipients of direct Federal financial assistance" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.31», "b", some 6⟩, rules := [{ kind := .definition, who := "social service program", what := "government-supported program providing services directed at poverty, self-sufficiency, or need", quote := "means a program that is administered or" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.31», "b/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.31», "b/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.31», "b/3", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.31», "b/4", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.31», "b/5", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.31», "c", some 12⟩, rules := [{ kind := .definition, who := "DOL", what := "U.S. Department of Labor", quote := "means the U.S. Department of Labor" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.31», "d", some 13⟩, rules := [{ kind := .definition, who := "DOL-supported social service program", what := "social service program administered by or for DOL with DOL support", refs := [⟨UsLaw.Cfr.T29.«s2.31», "b", some 6⟩], quote := "social service program, as defined in" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.31», "e", some 14⟩, rules := [{ kind := .definition, who := "DOL social service provider", what := "non-Federal organization other than government seeking or receiving DOL support", refs := [⟨UsLaw.Cfr.T29.«s2.31», "g", some 16⟩], quote := "any non-Federal organization, other than a" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.31», "f", some 15⟩, rules := [{ kind := .definition, who := "DOL social service intermediary provider", what := "provider selecting subgrantees, subcontractors, or having governmental duties under part", quote := "any DOL social service provider, including a" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.31», "g", some 16⟩, rules := [{ kind := .definition, who := "DOL support", what := "Federal financial assistance and procurement funding supporting DOL program", refs := [⟨UsLaw.Cfr.T29.«s2.31», "d", some 13⟩], quote := "Federal financial assistance, as well as" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.31», "h", some 17⟩, rules := [{ kind := .definition, who := "religious exercise", what := "meaning given in 42 U.S.C. 2000cc-5(7)(A)", refs := [⟨UsLaw.Usc.T42.«s2000cc–5», "7/A", some 12⟩], quote := "has the meaning given to the term" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s2_32 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s2.32»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s2.32», "a/1", some 1⟩, rules := [{ kind := .right, who := "Faith-based organizations", what := "seek DOL support or participate in programs", quote := "eligible, on the same basis" },
-        { kind := .prohibition, who := "DOL, intermediaries, and administering governments", what := "not discriminate based on religious character or motives", quote := "must not discriminate for or against" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.32», "a/2", some 2⟩, rules := [{ kind := .duty, who := "DOL", what := "include language substantially similar to appendices A and B", refs := [⟨UsLaw.Cfr.T29.«p2/app-Appendix-A-to-Subpart-D-of-Part-2», "", none⟩, ⟨UsLaw.Cfr.T29.«p2/app-Appendix-B-to-Subpart-D-of-Part-2», "", none⟩], quote := "shall include language substantially similar" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.32», "b/1", some 4⟩, rules := [{ kind := .prohibition, who := "DOL, administering governments, and intermediaries", what := "not require assurances or notices not required of others", quote := "must not require faith-based organizations" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.32», "b/2", some 5⟩, rules := [{ kind := .prohibition, who := "DOL, administering governments, and intermediaries", what := "not disqualify organizations based on religious character or motives", quote := "shall disqualify faith-based or religious organizations" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.32», "c/1", some 7⟩, rules := [{ kind := .right, who := "DOL social service provider", what := "retain autonomy, religious character, and carry out mission", exc := ["using direct Federal financial assistance"], quote := "retains its autonomy; right of expression" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.32», "c/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.32», "c/2/i", some 9⟩, rules := [{ kind := .permission, who := "DOL social service provider", what := "use facilities without concealing or removing religious symbols", quote := "Use its facilities to provide" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.32», "c/2/ii", some 10⟩, rules := [{ kind := .permission, who := "DOL social service provider", what := "retain authority over internal governance and board selection", quote := "Retain its authority over its" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.32», "d/1", some 12⟩, rules := [{ kind := .effect, who := "Financial assistance restrictions", what := "apply equally to faith-based and non-faith-based organizations", quote := "apply equally to faith-based" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.32», "d/2", some 13⟩, rules := [{ kind := .duty, who := "DOL social service providers", what := "carry out activities in accordance with program requirements", quote := "must carry out DOL-supported activities" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.32», "e/1", some 15⟩, rules := [{ kind := .power, who := "DOL", what := "make accommodations for religious exercise on case-by-case basis", quote := "making an accommodation, including for" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.32», "e/2", some 16⟩, rules := [{ kind := .prohibition, who := "DOL", what := "not disqualify organization for indicating possible accommodation request", exc := ["accommodation necessary and determination to deny"], quote := "shall not disqualify an organization from" }] }],
-    worded := [some 1, some 2, some 4, some 5, some 7, some 8, some 9, some 10, some 12, some 13, some 15, some 16] }
-
-noncomputable def c_s2_33 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s2.33»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s2.33», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Organization participating in federally funded program", what := "not discriminate against beneficiaries based on religion", quote := "shall not, in providing services" },
-        { kind := .exemption, who := "Indirect aid recipient organization", what := "not modify program activities to accommodate indirect aid beneficiary", quote := "need not modify its program" },
-        { kind := .power, who := "DOL, intermediaries, and administering governments", what := "accommodate religion consistent with Establishment Clause", quote := "accommodating religion in a manner consistent" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.33», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "Organization receiving direct Federal financial assistance", what := "not engage in explicitly religious activities in funded program", quote := "may not engage in explicitly" },
-        { kind := .duty, who := "Direct aid recipient organization", what := "offer explicitly religious activities separately and voluntarily", cond := ["organization conducts such explicitly religious activities"], quote := "must be offered separately, in" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.33», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "Program officials", what := "not impermissibly restrict religious expression or freedom", quote := "must not impermissibly restrict the ability" },
-        { kind := .duty, who := "Residential facilities receiving DOL support", what := "permit residents to engage in voluntary religious activities", quote := "must permit residents to engage" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.33», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.33», "b/3/i", some 5⟩, rules := [{ kind := .permission, who := "DOL support recipient", what := "use direct support for explicitly religious activities", cond := ["support provided to chaplains in correctional facilities"], refs := [⟨UsLaw.Cfr.T29.«s2.33», "b/1", some 2⟩], quote := "direct DOL support may be used" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.33», "b/3/ii", some 6⟩, rules := [{ kind := .permission, who := "DOL support recipient", what := "use direct support for explicitly religious activities", cond := ["programs in correctional facilities assist chaplains"], refs := [⟨UsLaw.Cfr.T29.«s2.33», "b/1", some 2⟩], quote := "direct DOL support may be used" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.33», "b/3/iii", some 7⟩, rules := [{ kind := .permission, who := "DOL support recipient", what := "use direct support for explicitly religious activities", cond := ["environment significantly burdens religious exercise absent steps"], refs := [⟨UsLaw.Cfr.T29.«s2.33», "b/1", some 2⟩], quote := "direct DOL support may be used" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.33», "c", some 8⟩, rules := [{ kind := .duty, who := "DOL social service intermediary provider", what := "ensure subrecipient compliance with Executive Order 13279", cond := ["given authority to select service providers"], quote := "must ensure the recipient's compliance" },
-        { kind := .right, who := "Non-governmental DOL intermediary provider", what := "retain rights under statutory and regulatory provisions", quote := "retains all other rights of" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s2_34 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s2.34»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s2.34», "a", some 0⟩, rules := [{ kind := .duty, who := "Direct Federal financial assistance provider organizations", what := "give written notice described in paragraph (c)", refs := [⟨UsLaw.Cfr.T29.«s2.34», "c", some 2⟩], quote := "must give the written notice" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.34», "b", some 1⟩, rules := [{ kind := .duty, who := "Entity disbursing indirect Federal funds", what := "give written notice described in paragraph (c)", refs := [⟨UsLaw.Cfr.T29.«s2.34», "c", some 2⟩], quote := "must give the written notice" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.34», "c", some 2⟩, rules := [{ kind := .duty, who := "Entity giving notice", what := "include language set forth in appendix C", refs := [⟨UsLaw.Cfr.T29.«p2/app-Appendix-C-to-Subpart-D-of-Part-2», "", none⟩], quote := "required language for the written" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.34», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.34», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.34», "c/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.34», "c/4", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.34», "c/5", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.34», "d", some 8⟩, rules := [{ kind := .duty, who := "Entity giving notice", what := "provide written notice before enrollment or receiving services", exc := ["nature or exigent circumstances make advance impracticable"], when := "before enrollment or service", refs := [⟨UsLaw.Cfr.T29.«p2/app-Appendix-C-to-Subpart-D-of-Part-2», "", none⟩], quote := "must be given to prospective" },
-        { kind := .duty, who := "Entity giving notice", what := "advise beneficiaries of protections at earliest available opportunity", cond := ["impracticable to provide notice in advance"], when := "earliest available opportunity", quote := "must advise beneficiaries of their" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s2_36 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s2.36»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s2.36», "", none⟩, rules := [{ kind := .permission, who := "State or local government", what := "separate out or commingle voluntary supplemental funds", quote := "has the option to separate" },
-        { kind := .effect, who := "Subpart provisions", what := "apply to commingled funds as to Federal assistance", cond := ["funds are commingled"], quote := "apply to all of the" },
-        { kind := .effect, who := "Matching or grant agreement State funds", what := "deemed commingled funds", quote := "considered to be commingled funds" }] }],
-    worded := [none] }
-
-noncomputable def c_s2_37 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s2.37»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s2.37», "", none⟩, rules := [{ kind := .right, who := "Religious organization", what := "retain Title VII employment nondiscrimination exemption upon receiving DOL support", refs := [⟨UsLaw.Usc.T42.«s2000e–1», "", none⟩], quote := "is not forfeited when the" }] }],
-    worded := [none] }
-
-noncomputable def c_s2_38 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s2.38»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s2.38», "a", some 0⟩, rules := [{ kind := .duty, who := "DOL", what := "state nonprofit requirement and statutory authority in solicitations", cond := ["solicitation requires nonprofit or tax-exempt status"], quote := "must specifically so indicate in" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.38», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.38», "b/1", some 2⟩, rules := [{ kind := .permission, who := "Applicant", what := "show nonprofit status via IRS 501(c)(3) recognition", exc := ["otherwise provided by statute"], quote := "applicant must be permitted to" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.38», "b/2", some 3⟩, rules := [{ kind := .permission, who := "Applicant", what := "show nonprofit status via State certification", exc := ["otherwise provided by statute"], refs := [⟨UsLaw.Cfr.T29.«s2.38», "b/2/i", some 4⟩, ⟨UsLaw.Cfr.T29.«s2.38», "b/2/ii", some 5⟩], quote := "applicant must be permitted to" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.38», "b/2/i", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.38», "b/2/ii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.38», "b/3", some 6⟩, rules := [{ kind := .permission, who := "Applicant", what := "show nonprofit status via certificate of incorporation", exc := ["otherwise provided by statute"], quote := "applicant must be permitted to" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.38», "b/4", some 7⟩, rules := [{ kind := .permission, who := "Applicant", what := "show nonprofit status via parent documentation with affiliate statement", exc := ["otherwise provided by statute"], refs := [⟨UsLaw.Cfr.T29.«s2.38», "b/1", some 2⟩, ⟨UsLaw.Cfr.T29.«s2.38», "b/2", some 3⟩, ⟨UsLaw.Cfr.T29.«s2.38», "b/3", some 6⟩], quote := "applicant must be permitted to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s2_39 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s2.39»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s2.39», "", none⟩, rules := [{ kind := .prohibition, who := "Awarding officials", what := "award Federal assistance based on political or religious affiliation", quote := "must be free from political" }] }],
-    worded := [none] }
-
-noncomputable def c_s2_40 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s2.40»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s2.40», "", none⟩, rules := [{ kind := .prohibition, who := "DOL, State, local government, or recipient entity", what := "construe part to advantage or disadvantage specific religious sects", quote := "shall construe the provisions of" }] }],
-    worded := [none] }
-
-noncomputable def c_s2_41 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s2.41»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s2.41», "", none⟩, rules := [{ kind := .effect, who := "Other provisions of subpart", what := "remain effective if any provision held invalid", quote := "will not affect any other" }] }],
-    worded := [none] }
-
-noncomputable def c_s2_6 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s2.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s2.6», "a", some 0⟩, rules := [{ kind := .effect, who := "this section", what := "incorporate and supplement 4 CFR chapter II standards", quote := "incorporate herein and supplement as necessary" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2.6», "b", some 1⟩, rules := [{ kind := .power, who := "Assistant Secretary for Administration and Management", what := "perform duties and exercise authority of Secretary under claims collection laws", quote := "is authorized to perform all of the" },
-        { kind := .power, who := "designated head of Administration or Office", what := "perform duties and exercise authority of Secretary under claims collection laws", quote := "such heads of the Administrations and Offices" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s2_8 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s2.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s2.8», "", none⟩, rules := [{ kind := .power, who := "Secretary of Labor or designee", what := "issue final agency decisions under Department statutory authority", quote := "may be issued by the Secretary of" },
-        { kind := .power, who := "Administrative Review Board", what := "issue final agency decisions pursuant to Secretary's Order 01-2020", quote := "delegated authority to issue final agency decisions" }] }],
-    worded := [none] }
-
-noncomputable def c_s3_1 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s3.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s3.1», "", none⟩, rules := [{ kind := .purpose, who := "Department of Labor", what := "prescribe anti-kickback regulations and enforce wage and overtime standards", refs := [⟨UsLaw.Usc.T40.«s3145», "", none⟩], quote := "This part prescribes “anti-kickback” regulations" }] }],
-    worded := [none] }
-
-noncomputable def c_s3_10 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s3.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s3.10», "", none⟩, rules := [{ kind := .duty, who := "employer", what := "pay wages by cash, demand instruments, or permissible deductions", scope := "/us/cfr/t29/pt3", quote := "The payment of wages shall be" },
-        { kind := .prohibition, who := "employer", what := "use other methods of payment on Copeland Act work", scope := "/us/cfr/t29/pt3", quote := "No other methods of payment shall" }] }],
-    worded := [none] }
-
-noncomputable def c_s3_11 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s3.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s3.11», "", none⟩, rules := [{ kind := .duty, who := "contracting party", what := "expressly bind contractor or subcontractor to comply with applicable regulations", scope := "/us/cfr/t29/pt3", refs := [⟨UsLaw.Cfr.T29.«s5.5», "a", some 0⟩], quote := "must expressly bind the contractor or" },
-        { kind := .effect, who := "regulations in part 3", what := "effective by operation of law whether incorporated into contracts", quote := "effective by operation of law, whether" }] }],
-    worded := [none] }
-
-noncomputable def c_s3_2 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s3.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s3.2», "", none⟩, rules := [{ kind := .definition, who := "affiliated person", what := "contractor's close relative, partner, connected corporation, or officer", scope := "/us/cfr/t29/pt3", quote := "The term “affiliated person” includes" },
-        { kind := .definition, who := "agency", what := "entity entering contract or providing assistance for Davis-Bacon project", scope := "/us/cfr/t29/pt3", refs := [⟨UsLaw.Cfr.T29.«s5.2», "", none⟩], quote := "The term “agency” means any Federal" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s3.2», "1", some 0⟩, rules := [{ kind := .definition, who := "Federal agency", what := "US or DC agency entering contract or providing assistance", scope := "/us/cfr/t29/pt3", refs := [⟨UsLaw.Cfr.T29.«s3.2», "", none⟩], quote := "The term “Federal agency” means an" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s3.2», "2", some 1⟩, rules := [{ kind := .definition, who := "building or work", what := "construction activity of all types and structures and improvements", scope := "/us/cfr/t29/pt3", quote := "The term “building or work” generally" },
-        { kind := .definition, who := "building or work financed in whole or in part by loans or grants from the United States", what := "building or work paid directly or indirectly from federal loans/grants", scope := "/us/cfr/t29/pt3", refs := [⟨UsLaw.Cfr.T29.«s3.2», "2", some 1⟩, ⟨UsLaw.Cfr.T29.«s3.2», "1", some 0⟩], quote := "The term “building or work financed" },
-        { kind := .definition, who := "construction, prosecution, completion, or repair", what := "all types of work done on building at the site", scope := "/us/cfr/t29/pt3", refs := [⟨UsLaw.Cfr.T29.«s5.2», "", none⟩], quote := "The term “construction, prosecution, completion, or" },
-        { kind := .definition, who := "employed and receiving wages", what := "person paid for labor on covered public building or work", scope := "/us/cfr/t29/pt3", quote := "Every person paid by a contractor" },
-        { kind := .definition, who := "public building or public work", what := "building or work carried on by federal authority or funds", scope := "/us/cfr/t29/pt3", refs := [⟨UsLaw.Cfr.T29.«s3.2», "2", some 1⟩, ⟨UsLaw.Cfr.T29.«s3.2», "1", some 0⟩], quote := "The term “public building (or public" },
-        { kind := .definition, who := "United States or the District of Columbia", what := "US, DC, departments, independent establishments, agencies, instrumentalities, and owned corporations", scope := "/us/cfr/t29/pt3", quote := "The term “United States or the" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s3_3 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s3.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s3.3», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s3.3», "b", some 1⟩, rules := [{ kind := .duty, who := "contractor or subcontractor", what := "provide weekly payroll copy with statement of compliance", when := "each week", scope := "/us/cfr/t29/pt3, /us/cfr/t29/pt5", refs := [⟨UsLaw.Cfr.T29.«s3.3», "c", some 2⟩, ⟨UsLaw.Cfr.T29.«s3.3», "d", some 3⟩], quote := "each week must provide a copy" },
-        { kind := .procedure, who := "contractor or subcontractor", what := "execute statement of compliance on Form WH-347 with valid signature", refs := [⟨UsLaw.Cfr.T29.«s3.3», "b", some 1⟩], quote := "This statement must be executed by" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s3.3», "c", some 2⟩, rules := [{ kind := .exemption, who := "contract", what := "exempt from certified payroll requirements", cond := ["contract is $2,000 or less"], amt := "$2,000", refs := [⟨UsLaw.Cfr.T29.«s3.3», "b", some 1⟩], quote := "do not apply to any contract" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s3.3», "d", some 3⟩, rules := [{ kind := .power, who := "Secretary of Labor", what := "provide reasonable limitations, variations, tolerances, and exemptions from requirements", cond := ["written finding by Federal agency head"], refs := [⟨UsLaw.Cfr.T29.«s3.3», "b", some 1⟩], quote := "the Secretary of Labor may provide" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s3_4 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s3.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s3.4», "a", some 0⟩, rules := [{ kind := .duty, who := "contractor or subcontractor", what := "deliver certified payroll to agency representative or agency", when := "within 7 days after regular payment date", refs := [⟨UsLaw.Cfr.T29.«s3.3», "", none⟩], quote := "Each certified payroll required under § 3.3" },
-        { kind := .duty, who := "agency", what := "preserve certified payrolls for 3 years and produce for inspection", when := "for 3 years after work completed", quote := "such certified payrolls must be preserved" },
-        { kind := .duty, who := "agency", what := "transmit certified payrolls with report of any violation", quote := "The certified payrolls must also be" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s3.4», "b", some 1⟩, rules := [{ kind := .duty, who := "contractor or subcontractor", what := "preserve regular payroll records for 3 years after contract completion", when := "for 3 years after work completed", quote := "Each contractor or subcontractor must preserve" },
-        { kind := .duty, who := "contractor or subcontractor", what := "accurately and completely record required worker and wage information", quote := "The regular payroll records must set" },
-        { kind := .duty, who := "contractor or subcontractor", what := "make regular payroll records and certified payroll copies available for inspection", quote := "must make such regular payroll records" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s3_5 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s3.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s3.5», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s3.5», "a", some 0⟩, rules := [{ kind := .permission, who := "contractor or subcontractor", what := "make deductions required by Federal, State, or local law", scope := "/us/cfr/t29/pt3", quote := "Any deduction made in compliance with" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s3.5», "b", some 1⟩, rules := [{ kind := .permission, who := "contractor or subcontractor", what := "deduct sums previously paid as bona fide prepayment of wages", scope := "/us/cfr/t29/pt3", quote := "Any deduction of sums previously paid" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s3.5», "c", some 2⟩, rules := [{ kind := .permission, who := "contractor or subcontractor", what := "deduct amounts required by court process to be paid to another", exc := ["deduction favors contractor/subcontractor/affiliate", "collusion exists"], scope := "/us/cfr/t29/pt3", quote := "Any deduction of amounts required by" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s3.5», "d", some 3⟩, rules := [{ kind := .permission, who := "contractor or subcontractor", what := "deduct contributions to employee benefit funds meeting specified standards", cond := ["d/1", "d/2", "d/3", "d/4"], scope := "/us/cfr/t29/pt3", refs := [⟨UsLaw.Cfr.T29.«s3.5», "d/1", some 4⟩, ⟨UsLaw.Cfr.T29.«s3.5», "d/2", some 5⟩, ⟨UsLaw.Cfr.T29.«s3.5», "d/3", some 8⟩, ⟨UsLaw.Cfr.T29.«s3.5», "d/4", some 9⟩], quote := "Any deduction constituting a contribution on" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s3.5», "d/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s3.5», "d/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s3.5», "d/2/i", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s3.5», "d/2/ii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s3.5», "d/3", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s3.5», "d/4", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s3.5», "e", some 10⟩, rules := [{ kind := .permission, who := "contractor or subcontractor", what := "deduct loan repayments to or share purchases in credit unions", cond := ["requested by laborer or mechanic"], scope := "/us/cfr/t29/pt3", quote := "Any deduction requested by the laborer" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s3.5», "f", some 11⟩, rules := [{ kind := .permission, who := "contractor or subcontractor", what := "deduct contributions to governmental or quasi-governmental agencies", cond := ["voluntarily authorized by laborer or mechanic"], scope := "/us/cfr/t29/pt3", quote := "Any deduction voluntarily authorized by the laborer or mechanic for the making of contributions to governmental" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s3.5», "g", some 12⟩, rules := [{ kind := .permission, who := "contractor or subcontractor", what := "deduct contributions to section 501(c)(3) charitable organizations", cond := ["voluntarily authorized by laborer or mechanic"], scope := "/us/cfr/t29/pt3", refs := [⟨UsLaw.Usc.T26.«s501», "c/3", some 9⟩], quote := "Any deduction voluntarily authorized by the laborer or mechanic for the making of contributions to charitable" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s3.5», "h", some 13⟩, rules := [{ kind := .permission, who := "contractor or subcontractor", what := "deduct regular union initiation fees and membership dues", cond := ["provided in collective bargaining agreement", "not prohibited by law"], scope := "/us/cfr/t29/pt3", quote := "Any deductions to pay regular union" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s3.5», "i", some 14⟩, rules := [{ kind := .permission, who := "contractor or subcontractor", what := "deduct reasonable cost of board, lodging, or facilities", scope := "/us/cfr/t29/pt3", refs := [⟨UsLaw.Cfr.T29.«s516.25», "a", some 0⟩], quote := "Any deduction not more than for" },
-        { kind := .duty, who := "contractor or subcontractor", what := "keep additional records required under 29 CFR 516.25(a)", when := "board, lodging, or facility deduction made", refs := [⟨UsLaw.Cfr.T29.«s516.25», "a", some 0⟩], quote := "the additional records required under 29" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s3.5», "j", some 15⟩, rules := [{ kind := .permission, who := "contractor or subcontractor", what := "deduct cost of nominal safety equipment purchased by worker", cond := ["j/1 or j/2", "conditions in j met"], scope := "/us/cfr/t29/pt3", refs := [⟨UsLaw.Cfr.T29.«s3.5», "j/1", some 16⟩, ⟨UsLaw.Cfr.T29.«s3.5», "j/2", some 17⟩], quote := "Any deduction for the cost of" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s3.5», "j/1", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s3.5», "j/2", some 17⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s3_6 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s3.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s3.6», "", none⟩, rules := [{ kind := .permission, who := "contractor or subcontractor", what := "apply to Secretary of Labor for permission to make payroll deduction", refs := [⟨UsLaw.Cfr.T29.«s3.5», "", none⟩], quote := "Any contractor or subcontractor may apply" },
-        { kind := .power, who := "Secretary of Labor", what := "grant permission for requested payroll deduction", cond := ["a", "b", "c", "d"], refs := [⟨UsLaw.Cfr.T29.«s3.6», "a", some 0⟩, ⟨UsLaw.Cfr.T29.«s3.6», "b", some 1⟩, ⟨UsLaw.Cfr.T29.«s3.6», "c", some 2⟩, ⟨UsLaw.Cfr.T29.«s3.6», "d", some 3⟩], quote := "The Secretary may grant permission whenever" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s3.6», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s3.6», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s3.6», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s3.6», "d", some 3⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s3_7 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s3.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s3.7», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s3.7», "a", some 0⟩, rules := [{ kind := .procedure, who := "applicant", what := "submit written application addressed to Secretary of Labor as specified", refs := [⟨UsLaw.Cfr.T29.«s3.6», "", none⟩], quote := "The application must be in writing" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s3.7», "b", some 1⟩, rules := [{ kind := .permission, who := "applicant", what := "omit contract identification from deduction application", refs := [⟨UsLaw.Cfr.T29.«s3.6», "", none⟩], quote := "The application need not identify the" },
-        { kind := .effect, who := "deduction permission", what := "applies to all contracts of applicant for 1 year", when := "granted", refs := [⟨UsLaw.Cfr.T29.«s3.6», "", none⟩], quote := "Permission will be given for deductions" },
-        { kind := .right, who := "applicant", what := "obtain renewal of deduction permission upon compliant application", cond := ["conditions in b met"], refs := [⟨UsLaw.Cfr.T29.«s3.6», "", none⟩], quote := "A renewal of permission to make" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s3.7», "c", some 2⟩, rules := [{ kind := .procedure, who := "applicant", what := "state affirmatively compliance with standards accompanied by full factual statement", refs := [⟨UsLaw.Cfr.T29.«s3.6», "", none⟩], quote := "The application must state affirmatively that" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s3.7», "d", some 3⟩, rules := [{ kind := .procedure, who := "applicant", what := "include description, purpose, and affected classes in application", refs := [⟨UsLaw.Cfr.T29.«s3.6», "", none⟩], quote := "The application must include a description" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s3.7», "e", some 4⟩, rules := [{ kind := .procedure, who := "applicant", what := "state name, business, and affiliation of third party recipient", refs := [⟨UsLaw.Cfr.T29.«s3.6», "", none⟩], quote := "The application must state the name and" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s3_8 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s3.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s3.8», "", none⟩, rules := [{ kind := .duty, who := "Secretary of Labor", what := "decide deduction permissibility under § 3.6 and notify applicant in writing", refs := [⟨UsLaw.Cfr.T29.«s3.6», "", none⟩], quote := "The Secretary of Labor will decide" }] }],
-    worded := [none] }
-
-noncomputable def c_s3_9 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s3.9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s3.9», "", none⟩, rules := [{ kind := .prohibition, who := "contractor or subcontractor", what := "make deductions not provided by part 3 or approved under § 3.6", scope := "/us/cfr/t29/pt3", refs := [⟨UsLaw.Cfr.T29.«s3.6», "", none⟩], quote := "are prohibited" }] }],
-    worded := [none] }
-
-noncomputable def c_s4_1 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.1», "", none⟩, rules := [{ kind := .purpose, who := "Department of Labor", what := "administer McNamara-O'Hara Service Contract Act of 1965 as amended", scope := "/us/cfr/t29/pt4", quote := "This part contains the Department of" }] }],
-    worded := [none] }
-
-noncomputable def c_s4_10 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.10», "a", some 0⟩, rules := [{ kind := .effect, who := "contractors and subcontractors", what := "wage obligations inapplicable upon variance finding", cond := ["Secretary finds substantial variance after hearing"], refs := [⟨UsLaw.Cfr.T29.«s4.1b», "", none⟩, ⟨UsLaw.Cfr.T29.«s4.3», "", none⟩, ⟨UsLaw.Cfr.T29.«s4.6», "d/2", some 17⟩], quote := "such obligations shall not apply" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.10», "b/1/i", some 3⟩, rules := [{ kind := .permission, who := "contracting agency or interested person", what := "request hearing under section", quote := "A request for a hearing under" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.10», "b/1/i/A", some 4⟩, rules := [{ kind := .procedure, who := "applicant", what := "include wage determination number, agency, description", quote := "The number of any wage determination" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.10», "b/1/i/B", some 5⟩, rules := [{ kind := .procedure, who := "applicant", what := "include procurement status and estimated dates", quote := "A statement regarding the status of" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.10», "b/1/i/C", some 6⟩, rules := [{ kind := .procedure, who := "applicant", what := "include statement of case with data", quote := "A statement of the applicant's case" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.10», "b/1/i/D", some 7⟩, rules := [{ kind := .procedure, who := "applicant", what := "include names and addresses of interested parties", quote := "Names and addresses (to the extent" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.10», "b/1/ii", some 8⟩, rules := [{ kind := .power, who := "Administrator", what := "deny request or request supplementary information", cond := ["paragraph (b)(1)(i) information not submitted"], refs := [⟨UsLaw.Cfr.T29.«s4.10», "b/1/i", some 3⟩], quote := "Administrator may deny the request or" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.10», "b/2", some 9⟩, rules := [{ kind := .duty, who := "Administrator", what := "respond to requesting party within 30 days", when := "within 30 days after receipt", quote := "Administrator will respond to the party" },
-        { kind := .prohibition, who := "Administrator", what := "provide hearing under section", exc := ["determines possible substantial variance from information"], quote := "No hearing will be provided pursuant" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.10», "b/3", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.10», "b/3/i", some 11⟩, rules := [{ kind := .procedure, who := "applicant", what := "submit hearing request prior to deadline", exc := ["Administrator determines extraordinary circumstances exist"], when := "prior to ten days before award", scope := "advertised contracts", quote := "prior to ten days before the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.10», "b/3/ii", some 12⟩, rules := [{ kind := .procedure, who := "applicant", what := "submit hearing request prior to deadline", exc := ["Administrator determines extraordinary circumstances exist"], when := "prior to contract or option commencement", scope := "negotiated or option contracts", quote := "prior to the commencement date of" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.10», "c", some 13⟩, rules := [{ kind := .duty, who := "Administrator", what := "refer substantial variance issue to Chief ALJ", cond := ["determines may be substantial variance"], refs := [⟨UsLaw.Cfr.T29.«s4.11», "", none⟩], quote := "will by order refer the issue" },
-        { kind := .duty, who := "Administrative Law Judge", what := "conduct hearing solely on substantial variance", quote := "shall conduct such a fact finding" },
-        { kind := .duty, who := "Administrator", what := "include arm's-length negotiations issue in referral", cond := ["question whether agreement reached at arm's-length"], refs := [⟨UsLaw.Cfr.T29.«s4.11», "", none⟩], quote := "referral shall include both issues for" },
-        { kind := .prohibition, who := "Administrative Law Judge", what := "hear or decide other issues under Act", quote := "No authority is delegated under this" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.10», "d", some 14⟩, rules := [{ kind := .right, who := "Administrator", what := "participate in variance proceeding", quote := "shall have the opportunity to participate" }] }],
-    worded := [some 0, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s4_101 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.101»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.101», "a", some 0⟩, rules := [{ kind := .purpose, who := "subpart", what := "provides official rulings and interpretations under Service Contract Act", refs := [⟨UsLaw.Cfr.T29.«s4.102», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.101», "b", some 1⟩, rules := [{ kind := .effect, who := "Department of Labor rulings", what := "indicate binding legal construction absent contrary judicial or statutory directive", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.101», "c", some 2⟩, rules := [{ kind := .power, who := "Administrator", what := "issues official interpretations with advice of Solicitor of Labor", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.101», "d", some 3⟩, rules := [{ kind := .effect, who := "official interpretations", what := "may be relied upon by public", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.101», "e", some 4⟩, rules := [{ kind := .effect, who := "part 4 interpretations", what := "supersede prior inconsistent rulings and enforce policies", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.101», "f", some 5⟩, rules := [{ kind := .other, who := "subpart illustrations", what := "do not limit principles and omissions imply no inference", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.101», "g", some 6⟩, rules := [{ kind := .procedure, who := "inquiring party", what := "must direct inquiries and factual descriptions to specified offices", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s4_102 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.102»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.102», "", none⟩, rules := [{ kind := .power, who := "Secretary of Labor", what := "administers Act and may grant variations, tolerances, and exemptions", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s4_103 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.103»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.103», "", none⟩, rules := [{ kind := .purpose, who := "Service Contract Act", what := "establishes labor standards for federal service contracts", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s4_104 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.104»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.104», "", none⟩, rules := [{ kind := .duty, who := "United States or District of Columbia", what := "include stipulations set forth in § 4.6", cond := ["contract subject to Act", "contract in excess of $2,500"], amt := "> $2500", refs := [⟨UsLaw.Cfr.T29.«s4.6», "", none⟩], quote := "" },
-        { kind := .prohibition, who := "contractor or subcontractor under Federal contract", what := "pay employee performing contract work below FLSA minimum wage", refs := [⟨UsLaw.Usc.T29.«s206», "a/1", some 1⟩], quote := "" },
-        { kind := .exemption, who := "contract of $2,500 or less", what := "inclusion of stipulations described in section", amt := "<= $2500", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s4_105 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.105»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.105», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Labor", what := "give effect to collective bargaining agreements in wage determinations", refs := [⟨UsLaw.Cfr.T29.«s4.1b», "", none⟩], quote := "" },
-        { kind := .duty, who := "contracting agency", what := "include statement of rates paid upon direct employment", cond := ["service employees would receive wages under 5 USC 5341"], refs := [⟨UsLaw.Usc.T5.«s5341», "", none⟩], quote := "" },
-        { kind := .duty, who := "Secretary of Labor", what := "give due consideration to direct employment rates", quote := "" },
-        { kind := .power, who := "United States", what := "award service contracts for terms up to 5 years", quote := "" },
-        { kind := .duty, who := "Secretary of Labor", what := "submit violators for debarment list within 90 days", exc := ["Secretary recommends relief because of unusual circumstances"], when := "within 90 days after finding", refs := [⟨UsLaw.Cfr.T29.«s4.188», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.105», "b", some 1⟩, rules := [{ kind := .effect, who := "Canton Island", what := "covered by Act", when := "effective July 6, 1973", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.105», "c", some 2⟩, rules := [{ kind := .effect, who := "white collar workers", what := "protected by Act minimum wage", exc := ["employed in bona fide executive, administrative, or professional capacity"], refs := [⟨UsLaw.Usc.T5.«s5332», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.105», "d", some 3⟩, rules := [{ kind := .purpose, who := "Department of Labor", what := "implement statutory amendments in part 4, 6, and 8", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s4_107 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.107»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.107», "a", some 0⟩, rules := [{ kind := .definition, who := "contracts entered into by United States", what := "all contracts to which U.S. agency or instrumentality is party", exc := ["entered into on own behalf by other Governments"], quote := "" },
-        { kind := .exemption, who := "contracts entered into on own behalf by non-Federal Governments", what := "Act coverage", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.107», "b", some 1⟩, rules := [{ kind := .effect, who := "contract entered into by prime contractor under delegated authority", what := "deemed contract entered into by United States", cond := ["principal purpose is services under Act"], quote := "" },
-        { kind := .exemption, who := "service contract entered into by State or local public body", what := "deemed entered into by United States merely from Federal grant", quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s4_108 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.108»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.108», "", none⟩, rules := [{ kind := .effect, who := "contract entered into by District of Columbia", what := "considered contract entered into with Federal Government or United States", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s4_11 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.11», "a", some 0⟩, rules := [{ kind := .effect, who := "parties to collective bargaining agreement", what := "precluded from non-arm's-length arrangements", quote := "This provision precludes arrangements by parties" },
-        { kind := .power, who := "Secretary", what := "determine arm's-length negotiations via investigation or hearing", quote := "finding as to whether a collective" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.11», "b/1", some 2⟩, rules := [{ kind := .permission, who := "contracting agency or interested person", what := "request arm's-length determination", quote := "request for a determination under this" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.11», "b/1/i", some 3⟩, rules := [{ kind := .procedure, who := "applicant", what := "include detailed statement of applicant case", quote := "A statement of the applicant's case" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.11», "b/1/ii", some 4⟩, rules := [{ kind := .procedure, who := "applicant", what := "include procurement status and estimated dates", quote := "A statement regarding the status of" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.11», "b/1/iii", some 5⟩, rules := [{ kind := .procedure, who := "applicant", what := "include names and addresses of interested parties", quote := "Names and addresses (to the extent" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.11», "b/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.11», "b/2/i", some 7⟩, rules := [{ kind := .procedure, who := "applicant", what := "submit hearing request prior to deadline", exc := ["Administrator determines extraordinary circumstances exist"], when := "prior to ten days before award", scope := "advertised contracts", quote := "prior to ten days before the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.11», "b/2/ii", some 8⟩, rules := [{ kind := .procedure, who := "applicant", what := "submit hearing request prior to deadline", exc := ["Administrator determines extraordinary circumstances exist"], when := "prior to contract or option commencement", scope := "negotiated or option contracts", quote := "prior to the commencement date of" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.11», "c/1", some 10⟩, rules := [{ kind := .power, who := "Administrator", what := "make finding on arm's-length negotiations", quote := "Administrator, on his/her own motion" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.11», "c/2", some 11⟩, rules := [{ kind := .power, who := "Administrator", what := "refer issue to Chief ALJ", cond := ["possible non-arm's-length negotiations and insufficient evidence"], refs := [⟨UsLaw.Cfr.T29.«s4.11», "d", some 16⟩], quote := "Administrator may refer the issue to" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.11», "c/3/i", some 13⟩, rules := [{ kind := .duty, who := "Administrator", what := "notify interested parties of arm's-length findings", cond := ["finds negotiations arm's-length or not"], quote := "interested parties, including the parties to" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.11», "c/3/ii", some 14⟩, rules := [{ kind := .right, who := "interested parties", what := "request hearing on arm's-length negotiations", when := "within 20 days of ruling", quote := "shall have 20 days from the" },
-        { kind := .procedure, who := "applicant", what := "submit detailed statement of error with request", quote := "A detailed statement of the reasons" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.11», "c/3/iii", some 15⟩, rules := [{ kind := .effect, who := "Administrator's ruling", what := "becomes final", cond := ["no hearing requested within 20 days"], refs := [⟨UsLaw.Cfr.T29.«s4.11», "c/3/ii", some 14⟩], quote := "Administrator's ruling shall be final" },
-        { kind := .duty, who := "Administrator", what := "issue new wage determination", cond := ["no hearing requested and finding non-arm's-length"], refs := [⟨UsLaw.Cfr.T29.«s4.11», "c/3/ii", some 14⟩], quote := "new wage determination will be issued" },
-        { kind := .effect, who := "Administrator's decision", what := "becomes inoperative", cond := ["hearing requested"], quote := "decision of the Administrator shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.11», "d", some 16⟩, rules := [{ kind := .duty, who := "Administrator", what := "refer issue to Chief ALJ", cond := ["paragraph (c)(2) motion or disputed facts"], refs := [⟨UsLaw.Cfr.T29.«s4.11», "c/2", some 11⟩, ⟨UsLaw.Cfr.T29.«s4.11», "c/3/ii", some 14⟩, ⟨UsLaw.Cfr.T29.«s4.10», "", none⟩], quote := "shall by order refer the issue" },
-        { kind := .duty, who := "Administrative Law Judge", what := "conduct hearing solely on arm's-length negotiations", quote := "shall conduct such hearings as may" },
-        { kind := .duty, who := "Administrator", what := "include substantial variance issue in referral", cond := ["question whether rates substantially at variance"], refs := [⟨UsLaw.Cfr.T29.«s4.10», "", none⟩], quote := "referral shall include both issues for" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.11», "e", some 17⟩, rules := [{ kind := .duty, who := "Administrator", what := "refer issue and record to ARB", cond := ["hearing requested and no material facts disputed"], refs := [⟨UsLaw.Cfr.T29.«s4.11», "c/3/ii", some 14⟩], quote := "Administrator shall refer the issue and" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s4_110 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.110»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.110», "", none⟩, rules := [{ kind := .effect, who := "service contracts of Federal agencies", what := "covered by Act", cond := ["principal purpose is furnishing services in US with service employees"], exc := ["specifically provided otherwise"], refs := [⟨UsLaw.Cfr.T29.«s4.107», "", none⟩, ⟨UsLaw.Cfr.T29.«s4.108», "", none⟩, ⟨UsLaw.Cfr.T29.«s4.115», "", none⟩], quote := "" },
-        { kind := .exemption, who := "contract between Federal or DC agency and another such agency", what := "Act coverage", exc := ["preferential set-aside subcontracts awarded under SBA prime contracts"], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s4_111 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.111»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.111», "a", some 0⟩, rules := [{ kind := .effect, who := "contract with principal purpose other than services", what := "not covered by Act", cond := ["performed services are only incidental"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.111», "b", some 1⟩, rules := [{ kind := .effect, who := "service contract coverage", what := "determined with regard to legislative intent excluding construction and supplies", quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s4_112 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.112»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.112», "a", some 0⟩, rules := [{ kind := .definition, who := "in the United States", what := "States, DC, PR, VI, Outer Continental Shelf, territories named", quote := "" },
-        { kind := .exemption, who := "other territory under US jurisdiction or base in foreign country", what := "in the United States definition", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.112», "b", some 1⟩, rules := [{ kind := .exemption, who := "service contract performed entirely outside United States", what := "coverage and labor standards of Act", quote := "" },
-        { kind := .duty, who := "contracting agency", what := "include required stipulations in bids, negotiations, and contract", cond := ["service contract performed partly within and partly outside US"], refs := [⟨UsLaw.Cfr.T29.«s4.6», "", none⟩], quote := "" },
-        { kind := .exemption, who := "services furnished outside United States", what := "Act and contract clause requirements", cond := ["contract performed partly inside and partly outside US"], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s4_113 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.113»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.113», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "contract performed individually by contractor without service employees", what := "Act coverage and required clauses", cond := ["contracting officer knows service employees will not be used"], refs := [⟨UsLaw.Cfr.T29.«s4.6», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.113», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "contract for services performed exclusively by non-service employees", what := "coverage of the Act", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.113», "a/3", some 3⟩, rules := [{ kind := .exemption, who := "contract performed essentially by executive, administrative, or professional employees", what := "application of Act", cond := ["use of service employees is only a minor factor"], quote := "" },
-        { kind := .effect, who := "contract for services involving significant use of service employees", what := "subject to Act", cond := ["service employees used to significant or substantial extent"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.113», "a/4", some 4⟩, rules := [{ kind := .procedure, who := "contracting agency", what := "consult Department of Labor in close cases", cond := ["deciding whether contract involves significant use of service employees"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.113», "b", some 5⟩, rules := [{ kind := .definition, who := "service employee", what := "person performing covered US contract not exempted under section 7", exc := ["employed in bona fide executive, administrative, or professional capacity"], quote := "" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s4_114 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.114»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.114», "a", some 0⟩, rules := [{ kind := .definition, who := "contractor", what := "includes subcontractor", exc := ["otherwise noted", "term Government prime contractor is used"], quote := "deemed to include a subcontractor" },
-        { kind := .definition, who := "contractor", what := "refers to subcontractor or lower level subcontractor", scope := "contract clauses in subcontracts", quote := "deemed to refer to the subcontractor" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.114», "b", some 1⟩, rules := [{ kind := .effect, who := "prime contractor", what := "jointly and severally liable with subcontractor for underpayments", quote := "jointly and severally liable" },
-        { kind := .duty, who := "prime contractor", what := "include prescribed contract clauses and applicable wage determination", scope := "all subcontracts", refs := [⟨UsLaw.Cfr.T29.«s4.6», "", none⟩], quote := "required to include the prescribed contract" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s4_115 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.115»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.115», "a", some 0⟩, rules := [{ kind := .purpose, who := "Congress", what := "excludes certain contracts and work from Act coverage", quote := "specifically excludes from its coverage" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.115», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.115», "b/1", some 2⟩, rules := [{ kind := .exemption, who := "construction, alteration, or repair contract", what := "exempt from Act", quote := "Any contract of the United States" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.115», "b/2", some 3⟩, rules := [{ kind := .exemption, who := "Walsh-Healey work", what := "exempt from Act", quote := "Any work required to be done" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.115», "b/3", some 4⟩, rules := [{ kind := .exemption, who := "carriage contract with published tariff rates", what := "exempt from Act", quote := "Any contract for the carriage" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.115», "b/4", some 5⟩, rules := [{ kind := .exemption, who := "communications company services contract", what := "exempt from Act", quote := "Any contract for the furnishing" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.115», "b/5", some 6⟩, rules := [{ kind := .exemption, who := "public utility services contract", what := "exempt from Act", quote := "Any contract for public utility services" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.115», "b/6", some 7⟩, rules := [{ kind := .exemption, who := "direct service employment contract", what := "exempt from Act", quote := "Any employment contract providing for" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.115», "b/7", some 8⟩, rules := [{ kind := .exemption, who := "postal contract station operation contract", what := "exempt from Act", quote := "Any contract with the Post Office" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s4_116 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.116»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.116», "a", some 0⟩, rules := [{ kind := .purpose, who := "Congress", what := "exempts construction contracts determinable under Davis-Bacon Act", quote := "purpose of the provision is to" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.116», "b", some 1⟩, rules := [{ kind := .effect, who := "non-Davis-Bacon contracts", what := "subject to Act if principally for services", quote := "subject to the McNamara-O'Hara Act" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.116», "c/1", some 3⟩, rules := [{ kind := .effect, who := "hybrid contract portion", what := "construction portion exempt while service portion remains covered", cond := ["contract is principally for services"], refs := [⟨UsLaw.Cfr.T29.«s4.6», "", none⟩], quote := "applicable only to that portion of" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.116», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.116», "c/2/i", some 5⟩, rules := [{ kind := .effect, who := "construction contract work", what := "exempt under section 7(1)", cond := ["substantial construction work is required", "work is physically or functionally separate"], refs := [⟨UsLaw.Cfr.T29.«s4.116», "c/2/ii", some 6⟩], quote := "exemption provided by section 7(1)" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.116», "c/2/ii", some 6⟩, rules := [] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s4_117 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.117»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.117», "a", some 0⟩, rules := [{ kind := .purpose, who := "Congress", what := "exempts work required under Walsh-Healey Public Contracts Act", quote := "eliminate possible overlapping of the differing" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.117», "b", some 1⟩, rules := [{ kind := .effect, who := "remanufacturing", what := "deemed manufacturing when overhaul or modification criteria met", refs := [⟨UsLaw.Cfr.T29.«s4.117», "b/1", some 2⟩, ⟨UsLaw.Cfr.T29.«s4.117», "b/2", some 10⟩], quote := "Remanufacturing shall be deemed to" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.117», "b/1", some 2⟩, rules := [{ kind := .effect, who := "major overhaul", what := "deemed remanufacturing equivalent to manufacturing", cond := ["completely or substantially torn down", "parts reworked, rehabilitated, altered, or replaced", "reassembled into totally rebuilt item", "manufacturing processes utilized", "disassembled components commingled with inventory", "restored to original life expectancy", "performed in contractor facility"], refs := [⟨UsLaw.Cfr.T29.«s4.117», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T29.«s4.117», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T29.«s4.117», "b/1/iii", some 5⟩, ⟨UsLaw.Cfr.T29.«s4.117», "b/1/iv", some 6⟩, ⟨UsLaw.Cfr.T29.«s4.117», "b/1/v", some 7⟩, ⟨UsLaw.Cfr.T29.«s4.117», "b/1/vi", some 8⟩, ⟨UsLaw.Cfr.T29.«s4.117», "b/1/vii", some 9⟩], quote := "all of the following conditions exist" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.117», "b/1/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.117», "b/1/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.117», "b/1/iii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.117», "b/1/iv", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.117», "b/1/v", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.117», "b/1/vi", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.117», "b/1/vii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.117», "b/2", some 10⟩, rules := [{ kind := .effect, who := "major modification", what := "deemed remanufacturing equivalent to manufacturing", cond := ["completely or substantially torn down", "outmoded parts replaced", "rebuilt or reassembled", "results in substantially modified item", "performed in contractor facility"], refs := [⟨UsLaw.Cfr.T29.«s4.117», "b/2/i", some 11⟩, ⟨UsLaw.Cfr.T29.«s4.117», "b/2/ii", some 12⟩, ⟨UsLaw.Cfr.T29.«s4.117», "b/2/iii", some 13⟩, ⟨UsLaw.Cfr.T29.«s4.117», "b/2/iv", some 14⟩, ⟨UsLaw.Cfr.T29.«s4.117», "b/2/v", some 15⟩], quote := "all of the following conditions exist" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.117», "b/2/i", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.117», "b/2/ii", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.117», "b/2/iii", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.117», "b/2/iv", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.117», "b/2/v", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.117», "b/3", some 16⟩, rules := [{ kind := .effect, who := "routine repair and maintenance", what := "excluded from remanufacturing and subject to Service Contract Act", refs := [⟨UsLaw.Cfr.T29.«s4.117», "b/3/i", some 17⟩, ⟨UsLaw.Cfr.T29.«s4.117», "b/3/ii", some 18⟩, ⟨UsLaw.Cfr.T29.«s4.117», "b/3/iii", some 19⟩, ⟨UsLaw.Cfr.T29.«s4.117», "b/3/iv", some 20⟩, ⟨UsLaw.Cfr.T29.«s4.117», "b/3/v", some 21⟩], quote := "Remanufacturing does not include the repair" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.117», "b/3/i", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.117», "b/3/ii", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.117», "b/3/iii", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.117», "b/3/iv", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.117», "b/3/v", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.117», "b/4", some 22⟩, rules := [{ kind := .power, who := "Administrator", what := "decide application of Acts to similar contracts case-by-case", quote := "decided on a case-by-case basis" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
-
-noncomputable def c_s4_118 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.118»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.118», "", none⟩, rules := [{ kind := .exemption, who := "carriage by common carrier", what := "exempt if governed by published tariff rates in effect", exc := ["principal purpose is packing, crating, handling, or storage", "contract is for transportation of mail"], quote := "exempts from its provisions “any contract" }] }],
-    worded := [none] }
-
-noncomputable def c_s4_119 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.119»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.119», "", none⟩, rules := [{ kind := .exemption, who := "communications company services contract", what := "exempt if for services regulated under Communications Act", quote := "exempts from its provisions “any contract" }] }],
-    worded := [none] }
-
-noncomputable def c_s4_12 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.12», "a", some 0⟩, rules := [{ kind := .prohibition, who := "United States", what := "award contract to debarred or substantial-interest persons", when := "until 3 years elapse from list", quote := "no contract of the United States" },
-        { kind := .power, who := "Secretary", what := "determine substantial interest via investigation or hearing", quote := "finding as to whether persons or" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.12», "b", some 1⟩, rules := [{ kind := .other, who := "interested party", what := "cross-reference substantial interest rulings in § 4.188", refs := [⟨UsLaw.Cfr.T29.«s4.188», "", none⟩], quote := "See § 4.188 of this" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.12», "c/1", some 3⟩, rules := [{ kind := .permission, who := "interested party", what := "request substantial interest determination", quote := "request for a determination under this" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.12», "c/2", some 4⟩, rules := [{ kind := .procedure, who := "petitioner", what := "submit detailed statement of substantial interest", quote := "request shall include a statement setting" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.12», "d/1", some 6⟩, rules := [{ kind := .power, who := "Administrator", what := "make finding on substantial interest", quote := "Administrator, on his/her own motion" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.12», "d/2", some 7⟩, rules := [{ kind := .power, who := "Administrator", what := "refer issue to Chief ALJ", cond := ["possible substantial interest and insufficient evidence"], refs := [⟨UsLaw.Cfr.T29.«s4.12», "e", some 13⟩], quote := "Administrator may refer the issue to" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.12», "d/3", some 8⟩, rules := [{ kind := .duty, who := "Administrator", what := "notify requesting party and take no action", cond := ["no substantial interest or insufficient info"], quote := "requesting party, if any, will" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.12», "d/4/i", some 10⟩, rules := [{ kind := .duty, who := "Administrator", what := "notify affected person or firm of finding", cond := ["finds substantial interest exists"], quote := "person or firm affected will be" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.12», "d/4/ii", some 11⟩, rules := [{ kind := .right, who := "person or firm affected", what := "request hearing on substantial interest", when := "within 20 days of ruling", quote := "shall have 20 days from the" },
-        { kind := .procedure, who := "person or firm affected", what := "submit detailed statement of error with request", quote := "detailed statement of the reasons why" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.12», "d/4/iii", some 12⟩, rules := [{ kind := .effect, who := "Administrator's finding", what := "becomes final", cond := ["no hearing requested within 20 days"], refs := [⟨UsLaw.Cfr.T29.«s4.12», "d/4/ii", some 11⟩], quote := "Administrator's finding shall be final" },
-        { kind := .duty, who := "Administrator", what := "notify Comptroller General", cond := ["finding final under paragraph (d)(4)(iii)"], refs := [⟨UsLaw.Cfr.T29.«s4.12», "d/4/ii", some 11⟩], quote := "Administrator shall so notify the Comptroller" },
-        { kind := .effect, who := "Administrator's decision", what := "becomes inoperative", cond := ["hearing requested"], exc := ["ALJ or ARB orders substantial interest"], quote := "decision of the Administrator shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.12», "e", some 13⟩, rules := [{ kind := .duty, who := "Administrator", what := "refer issue to Chief ALJ", cond := ["own motion or relevant facts disputed"], quote := "shall by order refer the issue" },
-        { kind := .duty, who := "Administrative Law Judge", what := "conduct hearing solely on substantial interest", quote := "shall conduct such hearings as may" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.12», "f", some 14⟩, rules := [{ kind := .duty, who := "Administrator", what := "refer issue and record to ARB", cond := ["hearing requested and relevant facts undisputed"], quote := "Administrator will refer the issue and" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s4_120 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.120»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.120», "", none⟩, rules := [{ kind := .exemption, who := "public utility services contract", what := "exempt if rates are regulated under public utility law", quote := "exempts from its provisions “any contract" }] }],
-    worded := [none] }
-
-noncomputable def c_s4_121 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.121»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.121», "", none⟩, rules := [{ kind := .exemption, who := "direct employment contract", what := "exempt if individual provides direct services as agency employee", quote := "exempts from its provisions “any employment" }] }],
-    worded := [none] }
-
-noncomputable def c_s4_122 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.122»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.122», "", none⟩, rules := [{ kind := .exemption, who := "postal contract station contract", what := "exempt if principal purpose is operating postal contract stations", quote := "exempts from its provisions “any contract" }] }],
-    worded := [none] }
-
-noncomputable def all : List Coverage := [c_p10_app_Appendix_A_to_29_CFR_Part_10, c_p2_app_Appendix_A_to_Subpart_D_of_Part_2, c_p2_app_Appendix_B_to_Subpart_D_of_Part_2, c_p2_app_Appendix_C_to_Subpart_D_of_Part_2, c_s0_735_1, c_s0_737_1, c_s0_737_10, c_s0_737_11, c_s0_737_2, c_s0_737_3, c_s0_737_4, c_s0_737_5, c_s0_737_6, c_s0_737_7, c_s0_737_8, c_s0_737_9, c_s1_1, c_s1_10, c_s1_2, c_s1_3, c_s1_4, c_s1_5, c_s1_6, c_s1_7, c_s1_8, c_s1_9, c_s10_1, c_s10_11, c_s10_12, c_s10_2, c_s10_21, c_s10_22, c_s10_23, c_s10_24, c_s10_25, c_s10_26, c_s10_27, c_s10_28, c_s10_29, c_s10_3, c_s10_4, c_s10_41, c_s10_42, c_s10_43, c_s10_44, c_s10_5, c_s10_51, c_s10_52, c_s10_53, c_s10_54, c_s10_55, c_s10_56, c_s10_57, c_s10_58, c_s10_6, c_s10_7, c_s2_1, c_s2_10, c_s2_11, c_s2_12, c_s2_13, c_s2_14, c_s2_15, c_s2_16, c_s2_2, c_s2_20, c_s2_21, c_s2_22, c_s2_23, c_s2_24, c_s2_25, c_s2_3, c_s2_30, c_s2_31, c_s2_32, c_s2_33, c_s2_34, c_s2_36, c_s2_37, c_s2_38, c_s2_39, c_s2_40, c_s2_41, c_s2_6, c_s2_8, c_s3_1, c_s3_10, c_s3_11, c_s3_2, c_s3_3, c_s3_4, c_s3_5, c_s3_6, c_s3_7, c_s3_8, c_s3_9, c_s4_1, c_s4_10, c_s4_101, c_s4_102, c_s4_103, c_s4_104, c_s4_105, c_s4_107, c_s4_108, c_s4_11, c_s4_110, c_s4_111, c_s4_112, c_s4_113, c_s4_114, c_s4_115, c_s4_116, c_s4_117, c_s4_118, c_s4_119, c_s4_12, c_s4_120, c_s4_121, c_s4_122]
+noncomputable def all : List Coverage := [c_p10_app_Appendix_A_to_29_CFR_Part_10, c_p13_app_Appendix_A_to_Part_13, c_p1440_app_Appendix_to_Part_1440, c_p1604_app_Appendix_to_Part_1604, c_p1605_app_Appendix_A_to_1605_2_and_1605_3, c_p1630_app_Appendix_to_Part_1630, c_p1636_app_Appendix_A_to_Part_1636, c_p18_app_Appendix_to_Subpart_B_of_Part_18, c_p1904_app_Appendix_A_to_Subpart_E_of_Part_1904, c_p1904_app_Appendix_B_to_Subpart_E_of_Part_1904, c_p1904_app_Non_Mandatory_Appendix_A_to_Subpart_B_of_Part_1904, c_p1910_app_Appendix_A_to_Subpart_I_of_Part_1910, c_p1910_app_Appendix_A_to_Subpart_L_of_Part_1910, c_p1910_app_Appendix_A_to_Subpart_S_of_Part_1910, c_p1910_app_Appendix_A_to_Subpart_T_of_Part_1910, c_p1910_app_Appendix_B_to_Subpart_I_of_Part_1910, c_p1910_app_Appendix_B_to_Subpart_L_of_Part_1910, c_p1910_app_Appendix_B_to_Subpart_T_of_Part_1910, c_p1910_app_Appendix_C_to_Subpart_I_of_Part_1910, c_p1910_app_Appendix_C_to_Subpart_L_of_Part_1910, c_p1910_app_Appendix_C_to_Subpart_T_of_Part_1910, c_p1910_app_Appendix_D_to_Subpart_I_of_Part_1910, c_p1910_app_Appendix_D_to_Subpart_L_of_Part_1910, c_p1910_app_Appendix_E_to_Subpart_L_of_Part_1910, c_p1910_app_Appendix_to_Subpart_E_of_Part_1910, c_p1915_app_Appendix_A_to_Subpart_B_of_Part_1915, c_p1915_app_Appendix_A_to_Subpart_I_of_Part_1915, c_p1915_app_Appendix_A_to_Subpart_P_of_Part_1915, c_p1915_app_Appendix_B_to_Subpart_B_of_Part_1915, c_p1915_app_Appendix_B_to_Subpart_I_of_Part_1915, c_p1917_app_Appendix_I_to_Part_1917, c_p1918_app_Appendix_I_to_Part_1918, c_p1918_app_Appendix_II_to_Part_1918, c_p1918_app_Appendix_III_to_Part_1918, c_p1918_app_Appendix_IV_to_Part_1918, c_p1918_app_Appendix_V_to_Part_1918, c_p1926_app_Appendix_A_to_Part_1926, c_p1926_app_Appendix_A_to_Subpart_M_of_Part_1926, c_p1926_app_Appendix_A_to_Subpart_P_of_Part_1926, c_p1926_app_Appendix_A_to_Subpart_Q_of_Part_1926, c_p1926_app_Appendix_A_to_Subpart_R_of_Part_1926, c_p1926_app_Appendix_A_to_Subpart_S_of_Part_1926, c_p1926_app_Appendix_A_to_Subpart_X_of_Part_1926, c_p1926_app_Appendix_B_to_Subpart_CC_of_Part_1926, c_p1926_app_Appendix_B_to_Subpart_M_of_Part_1926, c_p1926_app_Appendix_B_to_Subpart_P_of_Part_1926, c_p1926_app_Appendix_B_to_Subpart_V_of_Part_1926, c_p1926_app_Appendix_C_to_Subpart_CC_of_Part_1926, c_p1926_app_Appendix_C_to_Subpart_M_of_Part_1926, c_p1926_app_Appendix_C_to_Subpart_P_of_Part_1926, c_p1926_app_Appendix_C_to_Subpart_V_of_Part_1926, c_p1926_app_Appendix_D_to_Subpart_M_of_Part_1926, c_p1926_app_Appendix_D_to_Subpart_P_of_Part_1926, c_p1926_app_Appendix_D_to_Subpart_R_of_Part_1926, c_p1926_app_Appendix_D_to_Subpart_V_of_Part_1926, c_p1926_app_Appendix_E_to_Subpart_M_of_Part_1926, c_p1926_app_Appendix_E_to_Subpart_R_of_Part_1926, c_p1926_app_Appendix_E_to_Subpart_V_of_Part_1926, c_p1926_app_Appendix_F_to_Subpart_P_of_Part_1926, c_p1926_app_Appendix_F_to_Subpart_R_of_Part_1926, c_p1926_app_Appendix_F_to_Subpart_V_of_Part_1926, c_p1926_app_Appendix_G_to_Subpart_R_of_Part_1926, c_p1926_app_Appendix_G_to_Subpart_V_of_Part_1926, c_p1926_app_Appendix_H_to_Subpart_R_of_Part_1926, c_p1926_app_Non_mandatory_Appendix_A_to_Subpart_L_of_Part_1926, c_p1926_app_Non_mandatory_Appendix_C_to_Subpart_L_of_Part_1926, c_p1926_app_Non_mandatory_Appendix_D_to_Subpart_L_of_Part_1926, c_p1926_app_Non_mandatory_Appendix_E_to_Subpart_L_of_Part_1926, c_p1928_app_Appendix_A_to_Subpart_C_of_Part_1928, c_p2_app_Appendix_A_to_Subpart_D_of_Part_2, c_p2_app_Appendix_B_to_Subpart_D_of_Part_2, c_p2_app_Appendix_C_to_Subpart_D_of_Part_2, c_p2201_app_Appendix_A_to_Part_2201, c_p23_app_Appendix_A_to_Part_23, c_p2550_app_Appendix_A_to_Part_2550, c_p2578_app_Appendix_A_to_Part_2578, c_p2578_app_Appendix_D_to_Part_2578, c_p32_app_Appendix_A_to_Part_32, c_p35_app_Appendix_A_to_Part_35, c_p4007_app_Appendix_to_Part_4007, c_p4022_app_Appendix_C_to_Part_4022, c_p4044_app_Appendix_B_to_Part_4044, c_p4211_app_Appendix_to_Part_4211, c_p4233_app_Appendix_A_to_Part_4233, c_p471_app_Appendix_A_to_Subpart_A_of_Part_471, c_p510_app_Appendix_A_to_Part_510, c_p510_app_Appendix_B_to_Part_510, c_p510_app_Appendix_C_to_Part_510, c_p510_app_Appendix_D_to_Part_510, c_p70_app_Appendix_A_to_Part_70, c_p71_app_Appendix_A_to_Part_71, c_p801_app_Appendix_A_to_Part_801, c_p93_app_Appendix_A_to_Part_93, c_s0_735_1, c_s0_737_1, c_s0_737_10, c_s0_737_11, c_s0_737_2, c_s0_737_3, c_s0_737_4, c_s0_737_5, c_s0_737_6, c_s0_737_7, c_s0_737_8, c_s0_737_9, c_s1_1, c_s1_10, c_s1_2, c_s1_3, c_s1_4, c_s1_5, c_s1_6, c_s1_7, c_s1_8, c_s1_9, c_s10_1, c_s10_11, c_s10_12, c_s10_2, c_s10_21]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_p10_app_Appendix_A_to_29_CFR_Part_10, c_p2_app_Appendix_A_to_Subpart_D_of_Part_2, c_p2_app_Appendix_B_to_Subpart_D_of_Part_2, c_p2_app_Appendix_C_to_Subpart_D_of_Part_2, c_s0_735_1, c_s0_737_1, c_s0_737_10, c_s0_737_11, c_s0_737_2, c_s0_737_3, c_s0_737_4, c_s0_737_5, c_s0_737_6, c_s0_737_7, c_s0_737_8, c_s0_737_9, c_s1_1, c_s1_10, c_s1_2, c_s1_3, c_s1_4, c_s1_5, c_s1_6, c_s1_7, c_s1_8, c_s1_9, c_s10_1, c_s10_11, c_s10_12, c_s10_2, c_s10_21, c_s10_22, c_s10_23, c_s10_24, c_s10_25, c_s10_26, c_s10_27, c_s10_28, c_s10_29, c_s10_3, c_s10_4, c_s10_41, c_s10_42, c_s10_43, c_s10_44, c_s10_5, c_s10_51, c_s10_52, c_s10_53, c_s10_54, c_s10_55, c_s10_56].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s10_57, c_s10_58, c_s10_6, c_s10_7, c_s2_1, c_s2_10, c_s2_11, c_s2_12, c_s2_13, c_s2_14, c_s2_15, c_s2_16, c_s2_2, c_s2_20, c_s2_21, c_s2_22, c_s2_23, c_s2_24, c_s2_25, c_s2_3, c_s2_30, c_s2_31, c_s2_32, c_s2_33, c_s2_34, c_s2_36, c_s2_37, c_s2_38, c_s2_39, c_s2_40, c_s2_41, c_s2_6, c_s2_8, c_s3_1, c_s3_10, c_s3_11, c_s3_2, c_s3_3, c_s3_4, c_s3_5, c_s3_6, c_s3_7, c_s3_8, c_s3_9, c_s4_1, c_s4_10, c_s4_101, c_s4_102, c_s4_103, c_s4_104, c_s4_105, c_s4_107, c_s4_108, c_s4_11, c_s4_110, c_s4_111, c_s4_112, c_s4_113, c_s4_114, c_s4_115, c_s4_116, c_s4_117, c_s4_118, c_s4_119, c_s4_12, c_s4_120, c_s4_121, c_s4_122].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_p10_app_Appendix_A_to_29_CFR_Part_10, c_p13_app_Appendix_A_to_Part_13, c_p1440_app_Appendix_to_Part_1440, c_p1604_app_Appendix_to_Part_1604, c_p1605_app_Appendix_A_to_1605_2_and_1605_3, c_p1630_app_Appendix_to_Part_1630, c_p1636_app_Appendix_A_to_Part_1636, c_p18_app_Appendix_to_Subpart_B_of_Part_18, c_p1904_app_Appendix_A_to_Subpart_E_of_Part_1904, c_p1904_app_Appendix_B_to_Subpart_E_of_Part_1904, c_p1904_app_Non_Mandatory_Appendix_A_to_Subpart_B_of_Part_1904, c_p1910_app_Appendix_A_to_Subpart_I_of_Part_1910, c_p1910_app_Appendix_A_to_Subpart_L_of_Part_1910, c_p1910_app_Appendix_A_to_Subpart_S_of_Part_1910, c_p1910_app_Appendix_A_to_Subpart_T_of_Part_1910, c_p1910_app_Appendix_B_to_Subpart_I_of_Part_1910, c_p1910_app_Appendix_B_to_Subpart_L_of_Part_1910, c_p1910_app_Appendix_B_to_Subpart_T_of_Part_1910, c_p1910_app_Appendix_C_to_Subpart_I_of_Part_1910, c_p1910_app_Appendix_C_to_Subpart_L_of_Part_1910, c_p1910_app_Appendix_C_to_Subpart_T_of_Part_1910, c_p1910_app_Appendix_D_to_Subpart_I_of_Part_1910, c_p1910_app_Appendix_D_to_Subpart_L_of_Part_1910, c_p1910_app_Appendix_E_to_Subpart_L_of_Part_1910, c_p1910_app_Appendix_to_Subpart_E_of_Part_1910, c_p1915_app_Appendix_A_to_Subpart_B_of_Part_1915, c_p1915_app_Appendix_A_to_Subpart_I_of_Part_1915, c_p1915_app_Appendix_A_to_Subpart_P_of_Part_1915, c_p1915_app_Appendix_B_to_Subpart_B_of_Part_1915].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_p1915_app_Appendix_B_to_Subpart_I_of_Part_1915, c_p1917_app_Appendix_I_to_Part_1917, c_p1918_app_Appendix_I_to_Part_1918, c_p1918_app_Appendix_II_to_Part_1918, c_p1918_app_Appendix_III_to_Part_1918, c_p1918_app_Appendix_IV_to_Part_1918, c_p1918_app_Appendix_V_to_Part_1918, c_p1926_app_Appendix_A_to_Part_1926, c_p1926_app_Appendix_A_to_Subpart_M_of_Part_1926, c_p1926_app_Appendix_A_to_Subpart_P_of_Part_1926, c_p1926_app_Appendix_A_to_Subpart_Q_of_Part_1926, c_p1926_app_Appendix_A_to_Subpart_R_of_Part_1926, c_p1926_app_Appendix_A_to_Subpart_S_of_Part_1926, c_p1926_app_Appendix_A_to_Subpart_X_of_Part_1926, c_p1926_app_Appendix_B_to_Subpart_CC_of_Part_1926, c_p1926_app_Appendix_B_to_Subpart_M_of_Part_1926, c_p1926_app_Appendix_B_to_Subpart_P_of_Part_1926, c_p1926_app_Appendix_B_to_Subpart_V_of_Part_1926, c_p1926_app_Appendix_C_to_Subpart_CC_of_Part_1926, c_p1926_app_Appendix_C_to_Subpart_M_of_Part_1926, c_p1926_app_Appendix_C_to_Subpart_P_of_Part_1926, c_p1926_app_Appendix_C_to_Subpart_V_of_Part_1926, c_p1926_app_Appendix_D_to_Subpart_M_of_Part_1926, c_p1926_app_Appendix_D_to_Subpart_P_of_Part_1926, c_p1926_app_Appendix_D_to_Subpart_R_of_Part_1926, c_p1926_app_Appendix_D_to_Subpart_V_of_Part_1926, c_p1926_app_Appendix_E_to_Subpart_M_of_Part_1926, c_p1926_app_Appendix_E_to_Subpart_R_of_Part_1926, c_p1926_app_Appendix_E_to_Subpart_V_of_Part_1926, c_p1926_app_Appendix_F_to_Subpart_P_of_Part_1926].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_p1926_app_Appendix_F_to_Subpart_R_of_Part_1926, c_p1926_app_Appendix_F_to_Subpart_V_of_Part_1926, c_p1926_app_Appendix_G_to_Subpart_R_of_Part_1926, c_p1926_app_Appendix_G_to_Subpart_V_of_Part_1926, c_p1926_app_Appendix_H_to_Subpart_R_of_Part_1926, c_p1926_app_Non_mandatory_Appendix_A_to_Subpart_L_of_Part_1926, c_p1926_app_Non_mandatory_Appendix_C_to_Subpart_L_of_Part_1926, c_p1926_app_Non_mandatory_Appendix_D_to_Subpart_L_of_Part_1926, c_p1926_app_Non_mandatory_Appendix_E_to_Subpart_L_of_Part_1926, c_p1928_app_Appendix_A_to_Subpart_C_of_Part_1928, c_p2_app_Appendix_A_to_Subpart_D_of_Part_2, c_p2_app_Appendix_B_to_Subpart_D_of_Part_2, c_p2_app_Appendix_C_to_Subpart_D_of_Part_2, c_p2201_app_Appendix_A_to_Part_2201, c_p23_app_Appendix_A_to_Part_23, c_p2550_app_Appendix_A_to_Part_2550, c_p2578_app_Appendix_A_to_Part_2578, c_p2578_app_Appendix_D_to_Part_2578, c_p32_app_Appendix_A_to_Part_32, c_p35_app_Appendix_A_to_Part_35, c_p4007_app_Appendix_to_Part_4007, c_p4022_app_Appendix_C_to_Part_4022, c_p4044_app_Appendix_B_to_Part_4044, c_p4211_app_Appendix_to_Part_4211, c_p4233_app_Appendix_A_to_Part_4233, c_p471_app_Appendix_A_to_Subpart_A_of_Part_471, c_p510_app_Appendix_A_to_Part_510, c_p510_app_Appendix_B_to_Part_510, c_p510_app_Appendix_C_to_Part_510, c_p510_app_Appendix_D_to_Part_510, c_p70_app_Appendix_A_to_Part_70, c_p71_app_Appendix_A_to_Part_71, c_p801_app_Appendix_A_to_Part_801, c_p93_app_Appendix_A_to_Part_93, c_s0_735_1, c_s0_737_1, c_s0_737_10, c_s0_737_11, c_s0_737_2, c_s0_737_3, c_s0_737_4, c_s0_737_5, c_s0_737_6, c_s0_737_7, c_s0_737_8, c_s0_737_9, c_s1_1].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s1_10, c_s1_2, c_s1_3, c_s1_4, c_s1_5, c_s1_6, c_s1_7, c_s1_8, c_s1_9, c_s10_1, c_s10_11, c_s10_12, c_s10_2, c_s10_21].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T29.N0

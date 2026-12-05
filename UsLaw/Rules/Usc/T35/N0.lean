@@ -1,6 +1,7 @@
 import UsLaw.Kernel.Norm
 import UsLaw.Usc.T21.S0
-import UsLaw.Usc.T26.S0
+import UsLaw.Usc.T21.S1
+import UsLaw.Usc.T26.S4
 import UsLaw.Usc.T35.S0
 import UsLaw.Usc.T5.S2
 

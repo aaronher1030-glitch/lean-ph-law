@@ -1,102 +1,126 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Cfr.T26.S0
-import UsLaw.Cfr.T26.S1
-import UsLaw.Cfr.T26.S11
-import UsLaw.Cfr.T26.S12
-import UsLaw.Cfr.T26.S4
-import UsLaw.Cfr.T26.S5
-import UsLaw.Cfr.T26.S6
-import UsLaw.Cfr.T26.S7
+import UsLaw.Cfr.T40.S40
+import UsLaw.Cfr.T40.S41
+import UsLaw.Cfr.T40.S42
+import UsLaw.Cfr.T40.S43
+import UsLaw.Cfr.T40.S46
+import UsLaw.Cfr.T40.S47
+import UsLaw.Cfr.T40.S51
+import UsLaw.Cfr.T40.S53
+import UsLaw.Cfr.T40.S55
+import UsLaw.Cfr.T40.S56
+import UsLaw.Cfr.T40.S57
+import UsLaw.Cfr.T40.S58
+import UsLaw.Cfr.T40.S63
+import UsLaw.Cfr.T40.S70
+import UsLaw.Cfr.T40.S72
+import UsLaw.Cfr.T40.S73
+import UsLaw.Cfr.T40.S74
+import UsLaw.Cfr.T40.S75
+import UsLaw.Cfr.T40.S76
+import UsLaw.Cfr.T40.S78
+import UsLaw.Cfr.T40.S79
+import UsLaw.Cfr.T40.S80
+import UsLaw.Cfr.T40.S81
+import UsLaw.Cfr.T42.S14
+import UsLaw.Cfr.T44.S2
+import UsLaw.Cfr.T44.S3
+import UsLaw.Cfr.T45.S15
+import UsLaw.Cfr.T45.S3
+import UsLaw.Cfr.T47.A0
+import UsLaw.Cfr.T47.S10
+import UsLaw.Cfr.T47.S3
+import UsLaw.Cfr.T47.S8
 
 namespace UsLaw.Faults.Cfr.UnbalancedParens.F6
 open UsLaw
 
-/-- /us/cfr/t26/s1.415(b)-1/ii/d/B: Subdivision has two unclosed opening parentheses (balance +2) later in the regulatory text. -/
-noncomputable def f_3c5b20638c26 : Fault := { id := "3c5b20638c26", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T26.«s1.415(b)-1», "ii/d/B", some 24⟩, words := "", evidence := .reading "(B) The amount determined under paragraph (d)(1)(ii) of this section. (ii) Calculation using plan fa" "open-close balance 2, lowest 0", note := "Subdivision has two unclosed opening parentheses (balance +2) later in the regulatory text." }
-/-- /us/cfr/t26/s1.415(g)-1/ii: Subdivision has an extra closing parenthesis (balance -1, low -1) later in the regulatory text. -/
-noncomputable def f_f03ca24be68f : Fault := { id := "f03ca24be68f", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T26.«s1.415(g)-1», "ii", some 2⟩, words := "", evidence := .reading "(ii) Ordering rules—(A) Disqualification of ongoing plans other than multiemployer plans. If there a" "open-close balance -1, lowest -1", note := "Subdivision has an extra closing parenthesis (balance -1, low -1) later in the regulatory text." }
-/-- /us/cfr/t26/s1.42-18/ii/D: Unmatched closing parenthesis in this paragraph (balance -1). -/
-noncomputable def f_eae7ac05ef4a : Fault := { id := "eae7ac05ef4a", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T26.«s1.42-18», "ii/D", some 27⟩, words := "", evidence := .reading "(D) If the CPI for any calendar year (within the meaning of section 1(f)(4)) during the extended use" "open-close balance -1, lowest -1", note := "Unmatched closing parenthesis in this paragraph (balance -1)." }
-/-- /us/cfr/t26/s1.430(f)-1/ii/2/B: Subdivision has two unclosed opening parentheses (balance +2) later in the regulatory text. -/
-noncomputable def f_b7223905af58 : Fault := { id := "b7223905af58", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T26.«s1.430(f)-1», "ii/2/B", some 6⟩, words := "", evidence := .reading "(B) Any reduction in the prefunding balance under paragraph (e) of this section for the plan year. (" "open-close balance 2, lowest 0", note := "Subdivision has two unclosed opening parentheses (balance +2) later in the regulatory text." }
-/-- /us/cfr/t26/s1.430(f)-1/ii/2/D: Subdivision has an unclosed opening parenthesis (balance +1) later in the regulatory text. -/
-noncomputable def f_56975eeb0a92 : Fault := { id := "56975eeb0a92", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T26.«s1.430(f)-1», "ii/2/D", some 8⟩, words := "", evidence := .reading "(D) Special rule for current year elections that are made before prior year elections. This paragrap" "open-close balance 1, lowest 0", note := "Subdivision has an unclosed opening parenthesis (balance +1) later in the regulatory text." }
-/-- /us/cfr/t26/s1.45X-1/ii: Unclosed opening parenthesis in this paragraph (balance 1). -/
-noncomputable def f_5d1c915cc62e : Fault := { id := "5d1c915cc62e", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T26.«s1.45X-1», "ii", some 28⟩, words := "", evidence := .reading "(ii) Example. Taxpayers X, Y and Z are unrelated C corporations that have calendar year taxable year" "open-close balance 1, lowest 0", note := "Unclosed opening parenthesis in this paragraph (balance 1)." }
-/-- /us/cfr/t26/s1.46-5/ii: Unclosed opening parenthesis in this paragraph (balance 1). -/
-noncomputable def f_8a044b98f5cb : Fault := { id := "8a044b98f5cb", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T26.«s1.46-5», "ii", some 5⟩, words := "", evidence := .reading "(ii) The determination of the time when physical work on construction commences is based on the fact" "open-close balance 1, lowest 0", note := "Unclosed opening parenthesis in this paragraph (balance 1)." }
-/-- /us/cfr/t26/s1.469-2/ii/C: Missing closing parenthesis after '§ 1.469-2T(f)' in '(determined without regard to ...'. -/
-noncomputable def f_77608f6b013c : Fault := { id := "77608f6b013c", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T26.«s1.469-2», "ii/C", some 13⟩, words := "", evidence := .reading "(C) if any oil or gas well or other item of property (the item) is included in two or more propertie" "open-close balance 1, lowest 0", note := "Missing closing parenthesis after '§ 1.469-2T(f)' in '(determined without regard to ...'." }
-/-- /us/cfr/t26/s1.47-1/ii/m: Parenthetical '(as defined in § 1.46-11(a)' is missing its closing parenthesis. -/
-noncomputable def f_1f72b486faad : Fault := { id := "1f72b486faad", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T26.«s1.47-1», "ii/m", some 9⟩, words := "", evidence := .reading "(m) Commuter highway vehicles—(1) Recomputed qualified investment. (i) If a qualifying commuter high" "open-close balance 1, lowest 0", note := "Parenthetical '(as defined in § 1.46-11(a)' is missing its closing parenthesis." }
-/-- /us/cfr/t26/s1.471-11/ii: Unclosed opening parenthesis in § 1.471-11(b)(2)(ii). -/
-noncomputable def f_57b159e060cf : Fault := { id := "57b159e060cf", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T26.«s1.471-11», "ii", some 2⟩, words := "", evidence := .reading "(ii) Under the full absorption method, a taxpayer must take into account all items of direct product" "open-close balance 1, lowest 0", note := "Unclosed opening parenthesis in § 1.471-11(b)(2)(ii)." }
-/-- /us/cfr/t26/s1.48(e)-1/ii/E/iv: Unmatched closing parenthesis in paragraph (balance -1). -/
-noncomputable def f_835f9259953d : Fault := { id := "835f9259953d", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T26.«s1.48(e)-1», "ii/E/iv", some 26⟩, words := "", evidence := .reading "(iv) Examples. The provisions of this paragraph (f)(2) may be illustrated by the following examples:" "open-close balance -1, lowest -1", note := "Unmatched closing parenthesis in paragraph (balance -1)." }
-/-- /us/cfr/t26/s1.48-11/ii/C/iii: Unmatched closing parenthesis in this paragraph (balance -1). -/
-noncomputable def f_010790917b3a : Fault := { id := "010790917b3a", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T26.«s1.48-11», "ii/C/iii", some 14⟩, words := "", evidence := .reading "(iii) Made in connection with the rehabilitation of a qualified rehabilitated building. (2) Chargeab" "open-close balance -1, lowest -1", note := "Unmatched closing parenthesis in this paragraph (balance -1)." }
-/-- /us/cfr/t26/s1.48-12/ii/D/d: Unmatched closing parenthesis in this paragraph (balance -1). -/
-noncomputable def f_d77f2b25ee58 : Fault := { id := "d77f2b25ee58", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T26.«s1.48-12», "ii/D/d", some 31⟩, words := "", evidence := .reading "(d) Rules applicable to rehabilitations of certified historic structures—(1) Definition of certified" "open-close balance -1, lowest -1", note := "Unmatched closing parenthesis in this paragraph (balance -1)." }
-/-- /us/cfr/t26/s1.48-14/ii: Unclosed opening parenthesis in this paragraph (balance 1). -/
-noncomputable def f_1c0954c404e3 : Fault := { id := "1c0954c404e3", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T26.«s1.48-14», "ii", some 5⟩, words := "", evidence := .reading "(ii) Aggregation of energy inputs. The measurement of energy use required for purposes of paragraph" "open-close balance 1, lowest 0", note := "Unclosed opening parenthesis in this paragraph (balance 1)." }
-/-- /us/cfr/t26/s1.482-7/ii/8/E/7/iii: Extra closing parenthesis in § 1.482-7 subdivision. -/
-noncomputable def f_c3bbab3ec2b5 : Fault := { id := "c3bbab3ec2b5", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T26.«s1.482-7», "ii/8/E/7/iii", some 69⟩, words := "", evidence := .reading "(iii) The amount of those PCT Payments in that first year was arm's length. (2) Results not reasonab" "open-close balance -1, lowest -1", note := "Extra closing parenthesis in § 1.482-7 subdivision." }
-/-- /us/cfr/t26/s1.48E-2/ii/d/E: Unclosed opening parenthesis in example paragraph (balance +1). -/
-noncomputable def f_2bb635fe9387 : Fault := { id := "2bb635fe9387", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T26.«s1.48E-2», "ii/d/E", some 20⟩, words := "", evidence := .reading "(E) Example 5. Qualified facility with integral property owned by a different taxpayer. X constructs" "open-close balance 1, lowest 0", note := "Unclosed opening parenthesis in example paragraph (balance +1)." }
-/-- /us/cfr/t26/s1.5000A-4/ii/D: Two unmatched closing parentheses in regulatory text (balance -2). -/
-noncomputable def f_d2363db556dc : Fault := { id := "d2363db556dc", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T26.«s1.5000A-4», "ii/D", some 12⟩, words := "", evidence := .reading "(D) 2.5 percent for taxable years beginning after 2015. (c) Monthly national average bronze plan pre" "open-close balance -2, lowest -2", note := "Two unmatched closing parentheses in regulatory text (balance -2)." }
-/-- /us/cfr/t26/s1.501(c)(3)-1/ii: Extra closing parenthesis in § 1.501(c)(3)-1(b)(1)(ii). -/
-noncomputable def f_215bf1a7c625 : Fault := { id := "215bf1a7c625", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T26.«s1.501(c)(3)-1», "ii", some 4⟩, words := "", evidence := .reading "(ii) In meeting the organizational test, the organization's purposes, as stated in its articles, may" "open-close balance -1, lowest -1", note := "Extra closing parenthesis in § 1.501(c)(3)-1(b)(1)(ii)." }
-/-- /us/cfr/t26/s1.50B-1/e: Missing closing parenthesis after 'and 7701(a)(9)'. -/
-noncomputable def f_dc0644e130b7 : Fault := { id := "dc0644e130b7", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T26.«s1.50B-1», "e", some 6⟩, words := "", evidence := .reading "(e) Geographical limitation—(1) In general. The term “WIN expenses” does not include salaries and wa" "open-close balance 1, lowest 0", note := "Missing closing parenthesis after 'and 7701(a)(9)'." }
-/-- /us/cfr/t26/s1.514(c)-1/ii/d: Unclosed opening parenthesis in § 1.514(c)-1(d). -/
-noncomputable def f_b79d9d17b3f8 : Fault := { id := "b79d9d17b3f8", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T26.«s1.514(c)-1», "ii/d", some 14⟩, words := "", evidence := .reading "(d) Indebtedness incurred in performing exempt purpose. Acquisition indebtedness does not include th" "open-close balance 1, lowest 0", note := "Unclosed opening parenthesis in § 1.514(c)-1(d)." }
-/-- /us/cfr/t26/s1.545-2/ii/iii: Unclosed opening parenthesis in § 1.545-2(b)(1)(iii). -/
-noncomputable def f_eef758c91f68 : Fault := { id := "eef758c91f68", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T26.«s1.545-2», "ii/iii", some 4⟩, words := "", evidence := .reading "(iii) See § 1.170-2 with respect to the charitable contributions to which the 10-percent limitation" "open-close balance 1, lowest 0", note := "Unclosed opening parenthesis in § 1.545-2(b)(1)(iii)." }
-/-- /us/cfr/t26/s1.58-6/a: Unclosed opening parenthesis in paragraph (balance +1). -/
-noncomputable def f_78d21861881c : Fault := { id := "78d21861881c", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T26.«s1.58-6», "a", some 0⟩, words := "", evidence := .reading "(a) In general. Section 58(f) provides rules with respect to the determination of the items of tax p" "open-close balance 1, lowest 0", note := "Unclosed opening parenthesis in paragraph (balance +1)." }
-/-- /us/cfr/t26/s1.585-1/a: Two unclosed opening parentheses in § 1.585-1(a). -/
-noncomputable def f_fdfa575ff0a2 : Fault := { id := "fdfa575ff0a2", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T26.«s1.585-1», "a", some 0⟩, words := "", evidence := .reading "(a) General rule. As an alternative to a deduction from gross income under section 166(a) for specif" "open-close balance 2, lowest 0", note := "Two unclosed opening parentheses in § 1.585-1(a)." }
-/-- /us/cfr/t26/s1.6038-3/b: Unmatched opening parenthesis in regulatory text (balance +1). -/
-noncomputable def f_f7b4c0efa772 : Fault := { id := "f7b4c0efa772", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T26.«s1.6038-3», "b", some 1⟩, words := "", evidence := .reading "(b) Ownership determinations and definitions—(1) Control. Control of a foreign partnership is owners" "open-close balance 1, lowest 0", note := "Unmatched opening parenthesis in regulatory text (balance +1)." }
-/-- /us/cfr/t26/s1.6038A-1/ii/5/m: Unmatched opening parenthesis in examples text (balance +1). -/
-noncomputable def f_3e056af37da4 : Fault := { id := "3e056af37da4", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T26.«s1.6038A-1», "ii/5/m", some 13⟩, words := "", evidence := .reading "(m) Examples. The following examples illustrate the rules of this section. Example 1.P, a U.S. partn" "open-close balance 1, lowest 0", note := "Unmatched opening parenthesis in examples text (balance +1)." }
-/-- /us/cfr/t26/s1.6038A-5/b: Two unmatched opening parentheses in regulatory text (balance +2). -/
-noncomputable def f_a7b9e9bcbfe2 : Fault := { id := "a7b9e9bcbfe2", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T26.«s1.6038A-5», "b", some 1⟩, words := "", evidence := .reading "(b) Authorization by related party—(1) In general. Upon request by the Service, a foreign related pa" "open-close balance 2, lowest 0", note := "Two unmatched opening parentheses in regulatory text (balance +2)." }
-/-- /us/cfr/t26/s1.6038B-1/ii/H: Unclosed opening parenthesis in § 1.6038B-1 text. -/
-noncomputable def f_d89760c65478 : Fault := { id := "d89760c65478", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T26.«s1.6038B-1», "ii/H", some 24⟩, words := "", evidence := .reading "(H) The section 367(a) percentage (as defined by § 1.367(a)-7(f)(9)). (iii) Agreement to amend U.S." "open-close balance 1, lowest 0", note := "Unclosed opening parenthesis in § 1.6038B-1 text." }
-/-- /us/cfr/t26/s1.6045-1/ii/K/12/iv/d: Unmatched closing parenthesis in § 1.6045-1(d). -/
-noncomputable def f_5359aa9685a6 : Fault := { id := "5359aa9685a6", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T26.«s1.6045-1», "ii/K/12/iv/d", some 111⟩, words := "", evidence := .reading "(d) Information required—(1) In general. A broker that is required to make a return of information u" "open-close balance -1, lowest -1", note := "Unmatched closing parenthesis in § 1.6045-1(d)." }
-/-- /us/cfr/t26/s1.617-4/a/1: Missing closing parenthesis after 'on any other disposition'. -/
-noncomputable def f_82cd42985165 : Fault := { id := "82cd42985165", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T26.«s1.617-4», "a/1", some 1⟩, words := "", evidence := .reading "(a) In general. (1) In general, section 617(d)(1) provides, that, upon a disposition of mining prope" "open-close balance 1, lowest 0", note := "Missing closing parenthesis after 'on any other disposition'." }
-/-- /us/cfr/t26/s1.62-1T/e/ii: Parentheses go negative (lowest -1), indicating mismatched parentheses. -/
-noncomputable def f_e1f29a8f6bc6 : Fault := { id := "e1f29a8f6bc6", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T26.«s1.62-1T», "e/ii", some 27⟩, words := "", evidence := .reading "(ii) The employee pays or incurs business expenses for meals or entertainment, the amount of the rei" "open-close balance 0, lowest -1", note := "Parentheses go negative (lowest -1), indicating mismatched parentheses." }
-/-- /us/cfr/t26/s1.62-2/ii/i: Unclosed opening parenthesis in paragraph (balance +1). -/
-noncomputable def f_4bcf22abcfae : Fault := { id := "4bcf22abcfae", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T26.«s1.62-2», "ii/i", some 6⟩, words := "", evidence := .reading "(i) Application. The requirements of paragraphs (d) (business connection), (e) (substantiation), and" "open-close balance 1, lowest 0", note := "Unclosed opening parenthesis in paragraph (balance +1)." }
-/-- /us/cfr/t26/s1.642(c)-6A/d/ii: Unclosed opening parenthesis in § 1.642(c)-6A(d)(2)(ii). -/
-noncomputable def f_a2e9501d3ebb : Fault := { id := "a2e9501d3ebb", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T26.«s1.642(c)-6A», "d/ii", some 5⟩, words := "", evidence := .reading "(ii) Discount at a rate of interest, compounded annually, equal to the highest yearly rate of return" "open-close balance 1, lowest 0", note := "Unclosed opening parenthesis in § 1.642(c)-6A(d)(2)(ii)." }
-/-- /us/cfr/t26/s1.643(a)-6/b: Unclosed opening parenthesis in § 1.643(a)-6(b). -/
-noncomputable def f_2abc364de0c1 : Fault := { id := "2abc364de0c1", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T26.«s1.643(a)-6», "b", some 9⟩, words := "", evidence := .reading "(b) Examples. The application of this section, showing the computation of distributable net income f" "open-close balance 1, lowest 0", note := "Unclosed opening parenthesis in § 1.643(a)-6(b)." }
-/-- /us/cfr/t26/s1.643(d)-2/a: Two extra closing parentheses in § 1.643(d)-2(a). -/
-noncomputable def f_8772bdce1856 : Fault := { id := "8772bdce1856", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T26.«s1.643(d)-2», "a", some 0⟩, words := "", evidence := .reading "(a) The provisions of section 643 may be illustrated by the following example: Example.(1) Under the" "open-close balance -2, lowest -2", note := "Two extra closing parentheses in § 1.643(d)-2(a)." }
-/-- /us/cfr/t26/s1.664-1/ii: Unclosed opening parenthesis in § 1.664-1(a)(1)(ii). -/
-noncomputable def f_a772e3a1ca92 : Fault := { id := "a772e3a1ca92", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T26.«s1.664-1», "ii", some 1⟩, words := "", evidence := .reading "(ii) Scope. This section provides definitions, general rules governing the creation and administrati" "open-close balance 1, lowest 0", note := "Unclosed opening parenthesis in § 1.664-1(a)(1)(ii)." }
-/-- /us/cfr/t26/s1.6654-2/c: Unclosed opening parenthesis in § 1.6654-2(c) examples. -/
-noncomputable def f_a42b04aeaa5e : Fault := { id := "a42b04aeaa5e", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T26.«s1.6654-2», "c", some 48⟩, words := "", evidence := .reading "(c) Examples. The following examples illustrate the application of the exceptions to the imposition" "open-close balance 1, lowest 0", note := "Unclosed opening parenthesis in § 1.6654-2(c) examples." }
-/-- /us/cfr/t26/s1.668(b)-2: Unclosed opening parenthesis in § 1.668(b)-2. -/
-noncomputable def f_4d033dea7a56 : Fault := { id := "4d033dea7a56", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T26.«s1.668(b)-2», "", none⟩, words := "", evidence := .reading "The provisions of subpart D (section 665 and following), part I, subchapter J, chapter 1 of the Code" "open-close balance 1, lowest 0", note := "Unclosed opening parenthesis in § 1.668(b)-2." }
-/-- /us/cfr/t26/s1.67-2T/ii/F/m: Unclosed opening parenthesis in paragraph (balance +1). -/
-noncomputable def f_e8e61ea78865 : Fault := { id := "e8e61ea78865", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T26.«s1.67-2T», "ii/F/m", some 44⟩, words := "", evidence := .reading "(m) Reliance by nominees and pass-through investors on notices—(1) General rule. Persons described i" "open-close balance 1, lowest 0", note := "Unclosed opening parenthesis in paragraph (balance +1)." }
-/-- /us/cfr/t26/s1.671-5/ii/H/vi/2/ix: Extra closing parenthesis in § 1.671-5 subdivision. -/
-noncomputable def f_8ffb3a7c9eb3 : Fault := { id := "8ffb3a7c9eb3", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T26.«s1.671-5», "ii/H/vi/2/ix", some 110⟩, words := "", evidence := .reading "(ix) Reporting bond premium information under the safe harbor. [Reserved] (3) Example of the use of" "open-close balance -1, lowest -1", note := "Extra closing parenthesis in § 1.671-5 subdivision." }
-/-- /us/cfr/t26/s1.704-1/b: Unmatched closing parenthesis in paragraph (b) (balance -1, low -2). -/
-noncomputable def f_ac1f5928060c : Fault := { id := "ac1f5928060c", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T26.«s1.704-1», "b", some 1⟩, words := "", evidence := .reading "(b) Determination of partner's distributive share—(0) Cross-references. Table 1 to Paragraph (b)(0)" "open-close balance -1, lowest -2", note := "Unmatched closing parenthesis in paragraph (b) (balance -1, low -2)." }
+/-- /us/cfr/t40/s52.2299/i/U/ii: Three unclosed opening parentheses in the Texas SIP paragraph. -/
+noncomputable def f_32ce1dddbe52 : Fault := { id := "32ce1dddbe52", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T40.«s52.2299», "i/U/ii", some 150⟩, words := "", evidence := .reading "(ii) Additional material. (a) The site-specific revision to the Texas State Implementation Plan for" "open-close balance 3, lowest 0", note := "Three unclosed opening parentheses in the Texas SIP paragraph." }
+/-- /us/cfr/t40/s52.2420/d: One unclosed opening parenthesis in the Virginia source-specific SIP table. -/
+noncomputable def f_08240c6b1585 : Fault := { id := "08240c6b1585", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T40.«s52.2420», "d", some 6⟩, words := "", evidence := .reading "(d) EPA-Approved State Source Specific Requirements EPA-Approved Source Specific Requirements Source" "open-close balance 1, lowest 0", note := "One unclosed opening parenthesis in the Virginia source-specific SIP table." }
+/-- /us/cfr/t40/s52.2577: Missing closing parenthesis after '(Wisconsin' in the table. -/
+noncomputable def f_41aad4a2efec : Fault := { id := "41aad4a2efec", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T40.«s52.2577», "", none⟩, words := "", evidence := .reading "The following table presents the latest dates by which the national standards are to be attained. Th" "open-close balance 1, lowest 0", note := "Missing closing parenthesis after '(Wisconsin' in the table." }
+/-- /us/cfr/t40/s52.470/e: One unclosed opening parenthesis in paragraph (e) DC SIP table. -/
+noncomputable def f_b71b79cfb3dd : Fault := { id := "b71b79cfb3dd", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T40.«s52.470», "e", some 7⟩, words := "", evidence := .reading "(e) EPA-approved non-regulatory and quasi-regulatory material. Name of non-regulatory SIP revision A" "open-close balance 1, lowest 0", note := "One unclosed opening parenthesis in paragraph (e) DC SIP table." }
+/-- /us/cfr/t40/s52.620/e: Unclosed opening parenthesis in the Hawaii nonregulatory SIP provisions table. -/
+noncomputable def f_4965b1a86550 : Fault := { id := "4965b1a86550", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T40.«s52.620», "e", some 7⟩, words := "", evidence := .reading "(e) EPA Approved Nonregulatory Provisions and Quasi-Regulatory Measures. EPA Approved Hawaii Nonregu" "open-close balance 1, lowest 0", note := "Unclosed opening parenthesis in the Hawaii nonregulatory SIP provisions table." }
+/-- /us/cfr/t40/s52.750/i/A: Three unmatched closing parentheses in paragraph text of 40 CFR 52.750. -/
+noncomputable def f_6a4d109360de : Fault := { id := "6a4d109360de", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T40.«s52.750», "i/A", some 119⟩, words := "", evidence := .reading "(i) Incorporation by reference. (A) Title 35: Environmental Protection, Subtitle B: Air Pollution Ch" "open-close balance -3, lowest -3", note := "Three unmatched closing parentheses in paragraph text of 40 CFR 52.750." }
+/-- /us/cfr/t40/s52.820/e: Unclosed opening parenthesis in the Iowa nonregulatory SIP provisions table. -/
+noncomputable def f_78e56691aec5 : Fault := { id := "78e56691aec5", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T40.«s52.820», "e", some 7⟩, words := "", evidence := .reading "(e) The EPA approved nonregulatory provisions and quasi-regulatory measures. EPA-Approved Iowa Nonre" "open-close balance 1, lowest 0", note := "Unclosed opening parenthesis in the Iowa nonregulatory SIP provisions table." }
+/-- /us/cfr/t40/s60.141a: Unclosed opening parenthesis in definitions section. -/
+noncomputable def f_9b58faf3612e : Fault := { id := "9b58faf3612e", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T40.«s60.141a», "", none⟩, words := "", evidence := .reading "All terms in this subpart not defined below are given the same meaning as in the Clean Air Act as am" "open-close balance 1, lowest 0", note := "Unclosed opening parenthesis in definitions section." }
+/-- /us/cfr/t40/s60.41c: Unclosed opening parenthesis in definitions section. -/
+noncomputable def f_86ef175f5778 : Fault := { id := "86ef175f5778", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T40.«s60.41c», "", none⟩, words := "", evidence := .reading "As used in this subpart, all terms not defined herein shall have the meaning given them in the Clean" "open-close balance 1, lowest 0", note := "Unclosed opening parenthesis in definitions section." }
+/-- /us/cfr/t40/s60.531/8/ii: Unclosed opening parenthesis in paragraph (ii). -/
+noncomputable def f_db006aa5c2e1 : Fault := { id := "db006aa5c2e1", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T40.«s60.531», "8/ii", some 9⟩, words := "", evidence := .reading "(ii) The fire viewing area is equal to or greater than 500 square inches. (3)(i) A model line that i" "open-close balance 1, lowest 0", note := "Unclosed opening parenthesis in paragraph (ii)." }
+/-- /us/cfr/t40/s62.14780a/7/ii: Stray closing parenthesis in paragraph (ii). -/
+noncomputable def f_d5ea3f6845ad : Fault := { id := "d5ea3f6845ad", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T40.«s62.14780a», "7/ii", some 8⟩, words := "", evidence := .reading "(ii) The delegation of authority to such representatives is approved in advance by the permitting au" "open-close balance -1, lowest -1", note := "Stray closing parenthesis in paragraph (ii)." }
+/-- /us/cfr/t40/s63.101/i/vi: Unclosed opening parenthesis in paragraph (vi). -/
+noncomputable def f_a8e2d7a87eac : Fault := { id := "a8e2d7a87eac", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T40.«s63.101», "i/vi", some 13⟩, words := "", evidence := .reading "(vi) Wastewater storage tanks. Wastewater storage tanks are covered under the wastewater provisions." "open-close balance 1, lowest 0", note := "Unclosed opening parenthesis in paragraph (vi)." }
+/-- /us/cfr/t40/s63.11647/a/2/ii: Opening parenthesis before 'with the CEMs' is never closed. -/
+noncomputable def f_8511072074ae : Fault := { id := "8511072074ae", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T40.«s63.11647», "a/2/ii", some 6⟩, words := "", evidence := .reading "(ii) If the daily average mercury concentration from the CEMs is higher than the operating limit, th" "open-close balance 1, lowest 0", note := "Opening parenthesis before 'with the CEMs' is never closed." }
+/-- /us/cfr/t40/s63.301: Definitions section has two unclosed opening parentheses (balance 2, low 0). -/
+noncomputable def f_4a46f0e07e9f : Fault := { id := "4a46f0e07e9f", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T40.«s63.301», "", none⟩, words := "", evidence := .reading "Terms used in this subpart are defined in the Act or in this section as follows: Administrator means" "open-close balance 2, lowest 0", note := "Definitions section has two unclosed opening parentheses (balance 2, low 0)." }
+/-- /us/cfr/t40/s63.441: Definitions section has an unclosed opening parenthesis (balance 1, low 0). -/
+noncomputable def f_9ba36bb2b0c9 : Fault := { id := "9ba36bb2b0c9", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T40.«s63.441», "", none⟩, words := "", evidence := .reading "All terms used in this subpart shall have the meaning given them in the CAA, in subpart A of this pa" "open-close balance 1, lowest 0", note := "Definitions section has an unclosed opening parenthesis (balance 1, low 0)." }
+/-- /us/cfr/t40/s63.4921/c: Extra closing parenthesis in '(https://cdx.epa.gov).)'. -/
+noncomputable def f_98c7b0d3c7a4 : Fault := { id := "98c7b0d3c7a4", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T40.«s63.4921», "c", some 5⟩, words := "", evidence := .reading "(c) Beginning on March 15, 2021, or once the reporting template has been available on the CEDRI webs" "open-close balance -1, lowest -1", note := "Extra closing parenthesis in '(https://cdx.epa.gov).)'." }
+/-- /us/cfr/t40/s712.30/e: Six unclosed opening parentheses in the chemical substance table. -/
+noncomputable def f_8f3d5b8f6ebe : Fault := { id := "8f3d5b8f6ebe", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T40.«s712.30», "e", some 15⟩, words := "", evidence := .reading "(e) Manufacturers and importers of the substances listed below by category must submit a Preliminary" "open-close balance 6, lowest 0", note := "Six unclosed opening parentheses in the chemical substance table." }
+/-- /us/cfr/t40/s716.120/a: Three unclosed opening parentheses in the chemical substance table. -/
+noncomputable def f_152740594ea5 : Fault := { id := "152740594ea5", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T40.«s716.120», "a", some 0⟩, words := "", evidence := .reading "(a) List of substances. The following chemical substances are subject to all the provisions of part" "open-close balance 3, lowest 0", note := "Three unclosed opening parentheses in the chemical substance table." }
+/-- /us/cfr/t40/s716.120/d: Two unclosed opening parentheses in the chemical substance table. -/
+noncomputable def f_80206e80f30c : Fault := { id := "80206e80f30c", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T40.«s716.120», "d", some 3⟩, words := "", evidence := .reading "(d) Listed members of categories. The following categories are listed in alphabetical order with the" "open-close balance 2, lowest 0", note := "Two unclosed opening parentheses in the chemical substance table." }
+/-- /us/cfr/t40/s721.4250/a/2/i: Opening parenthesis before "There must be no permeation" is never closed. -/
+noncomputable def f_af5b831b70b3 : Fault := { id := "af5b831b70b3", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T40.«s721.4250», "a/2/i", some 3⟩, words := "", evidence := .reading "(i) Protection in the workplace. Requirements as specified in § 721.63 (a)(1), (a)(2)(i) (There must" "open-close balance 1, lowest 0", note := "Opening parenthesis before \"There must be no permeation\" is never closed." }
+/-- /us/cfr/t40/s721.9582/b/1: Two unclosed parentheses in the chemical names listed in the tables of paragraph (b)(1). -/
+noncomputable def f_c73d4ca03c0c : Fault := { id := "c73d4ca03c0c", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T40.«s721.9582», "b/1", some 2⟩, words := "", evidence := .reading "(b) Chemical substances and significant new uses subject to reporting. (1) The chemical substances l" "open-close balance 2, lowest 0", note := "Two unclosed parentheses in the chemical names listed in the tables of paragraph (b)(1)." }
+/-- /us/cfr/t40/s745.63: Extra closing parenthesis in '42 U.S.C. 4851b(2)).'. -/
+noncomputable def f_3a2302713a0e : Fault := { id := "3a2302713a0e", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T40.«s745.63», "", none⟩, words := "", evidence := .reading "The following definitions apply to part 745. Arithmetic mean means the algebraic sum of data values" "open-close balance -1, lowest -1", note := "Extra closing parenthesis in '42 U.S.C. 4851b(2)).'." }
+/-- /us/cfr/t40/s799.5025: Unmatched closing parenthesis in section text. -/
+noncomputable def f_666ca23415d7 : Fault := { id := "666ca23415d7", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T40.«s799.5025», "", none⟩, words := "", evidence := .reading "This section sets forth a list of mixtures (with no Chemical Abstracts Service Registry Numbers) whi" "open-close balance -1, lowest -1", note := "Unmatched closing parenthesis in section text." }
+/-- /us/cfr/t40/s799.9135/c: Unmatched closing parenthesis in definitions paragraph. -/
+noncomputable def f_41a08ad0bb25 : Fault := { id := "41a08ad0bb25", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T40.«s799.9135», "c", some 2⟩, words := "", evidence := .reading "(c) Definitions. The following definitions apply to this section. Aerodynamic diameter (dae) refers" "open-close balance -1, lowest -1", note := "Unmatched closing parenthesis in definitions paragraph." }
+/-- /us/cfr/t40/s81.326: Missing closing parenthesis after 'beyond the city limits' in St. Louis entry. -/
+noncomputable def f_838d7f13cf3a : Fault := { id := "838d7f13cf3a", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T40.«s81.326», "", none⟩, words := "", evidence := .reading "Missouri—TSP Designated area Does not meet primary standards Does not meet secondary standards Canno" "open-close balance 1, lowest 0", note := "Missing closing parenthesis after 'beyond the city limits' in St. Louis entry." }
+/-- /us/cfr/t40/s81.350: Missing closing parenthesis after '(Primary and Secondary' in table heading. -/
+noncomputable def f_a97a94db16c5 : Fault := { id := "a97a94db16c5", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T40.«s81.350», "", none⟩, words := "", evidence := .reading "Wisconsin—1971 Sulfur Dioxide NAAQS(Primary and Secondary Designated area Does not meet primary stan" "open-close balance 1, lowest 0", note := "Missing closing parenthesis after '(Primary and Secondary' in table heading." }
+/-- /us/cfr/t40/s86.1868-12/a: Unmatched closing parenthesis in paragraph (a) table text. -/
+noncomputable def f_c48af9ef3fbc : Fault := { id := "c48af9ef3fbc", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T40.«s86.1868-12», "a", some 0⟩, words := "", evidence := .reading "(a) Air conditioning efficiency credits are available for the following technologies in the gram per" "open-close balance -1, lowest -1", note := "Unmatched closing parenthesis in paragraph (a) table text." }
+/-- /us/cfr/t40/s96.202/3/ii: Unclosed opening parenthesis in definitions text. -/
+noncomputable def f_75fa5cb5957d : Fault := { id := "75fa5cb5957d", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T40.«s96.202», "3/ii", some 4⟩, words := "", evidence := .reading "(ii) For a unit that is a CAIR SO2 unit under § 96.204 on the later of November 15, 1990 or the date" "open-close balance 1, lowest 0", note := "Unclosed opening parenthesis in definitions text." }
+/-- /us/cfr/t40/s97.302/6/iii: Unclosed opening parenthesis in subdivision text. -/
+noncomputable def f_e371d472e4c8 : Fault := { id := "e371d472e4c8", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T40.«s97.302», "6/iii", some 16⟩, words := "", evidence := .reading "(iii) Any purchaser of power from a CAIR NOX Ozone Season unit at the source or the CAIR NOX Ozone S" "open-close balance 1, lowest 0", note := "Unclosed opening parenthesis in subdivision text." }
+/-- /us/cfr/t40/s98.238: Unclosed opening parenthesis in the definitions of § 98.238. -/
+noncomputable def f_a4280834c78c : Fault := { id := "a4280834c78c", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T40.«s98.238», "", none⟩, words := "", evidence := .reading "Except as provided in this section, all terms used in this subpart have the same meaning given in th" "open-close balance 1, lowest 0", note := "Unclosed opening parenthesis in the definitions of § 98.238." }
+/-- /us/cfr/t42/s440.395/a: Unclosed opening parenthesis in paragraph (a). -/
+noncomputable def f_e56f626ee0fc : Fault := { id := "e56f626ee0fc", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T42.«s440.395», "a", some 0⟩, words := "", evidence := .reading "(a) Meaning of terms. For purposes of this section, except where the context clearly indicates other" "open-close balance 1, lowest 0", note := "Unclosed opening parenthesis in paragraph (a)." }
+/-- /us/cfr/t44/s401.1: Missing closing parenthesis for "(339.1 of the Comprehensive Export Schedule...". -/
+noncomputable def f_1a7905ae75bc : Fault := { id := "1a7905ae75bc", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T44.«s401.1», "", none⟩, words := "", evidence := .reading "No person shall transport in any ship documented under the laws of the United States or in any aircr" "open-close balance 1, lowest 0", note := "Missing closing parenthesis for \"(339.1 of the Comprehensive Export Schedule...\"." }
+/-- /us/cfr/t44/s9.4/4/iii: Unclosed parenthesis in the paragraph text (balance 1). -/
+noncomputable def f_78f0364bc2dd : Fault := { id := "78f0364bc2dd", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T44.«s9.4», "4/iii", some 6⟩, words := "", evidence := .reading "(iii) A defense posture capable of successfully resisting hostile or destructive action from within" "open-close balance 1, lowest 0", note := "Unclosed parenthesis in the paragraph text (balance 1)." }
+/-- /us/cfr/t45/s1370.2: Definitions prose contains one unclosed opening parenthesis. -/
+noncomputable def f_c575a0437cbf : Fault := { id := "c575a0437cbf", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T45.«s1370.2», "", none⟩, words := "", evidence := .reading "For the purposes of this part: Dating violence means violence committed by a person who is or has be" "open-close balance 1, lowest 0", note := "Definitions prose contains one unclosed opening parenthesis." }
+/-- /us/cfr/t45/s650.4/a: Unclosed parenthesis in the Patent Rights clause text (balance 1). -/
+noncomputable def f_1852e362e229 : Fault := { id := "1852e362e229", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T45.«s650.4», "a", some 0⟩, words := "", evidence := .reading "(a) The following Patent Rights clause will be used in every funding agreement awarded by the Founda" "open-close balance 1, lowest 0", note := "Unclosed parenthesis in the Patent Rights clause text (balance 1)." }
+/-- /us/cfr/t47/p216/app-Appendix-to-Part-216/10/v/x: Paragraph has one unclosed opening parenthesis (balance 1). -/
+noncomputable def f_7976fb312adc : Fault := { id := "7976fb312adc", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T47.«p216/app-Appendix-to-Part-216», "10/v/x", some 54⟩, words := "", evidence := .reading "(x) Transportation to accomplish the foregoing NSEP functions. (b) Priority Level Assignment. Servic" "open-close balance 1, lowest 0", note := "Paragraph has one unclosed opening parenthesis (balance 1)." }
+/-- /us/cfr/t47/s2.202/g: Unclosed opening parenthesis in bandwidth table. -/
+noncomputable def f_85aeba9cbf40 : Fault := { id := "85aeba9cbf40", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T47.«s2.202», "g", some 22⟩, words := "", evidence := .reading "(g) Table of necessary bandwidths: Description of emission Necessary bandwidth Designation of emissi" "open-close balance 1, lowest 0", note := "Unclosed opening parenthesis in bandwidth table." }
+/-- /us/cfr/t47/s2.302: Unclosed opening parenthesis in section text. -/
+noncomputable def f_12299b3c7f21 : Fault := { id := "12299b3c7f21", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T47.«s2.302», "", none⟩, words := "", evidence := .reading "The table which follows indicates the composition and blocks of international call signs available f" "open-close balance 1, lowest 0", note := "Unclosed opening parenthesis in section text." }
+/-- /us/cfr/t47/s61.133/a: Opening parenthesis before 'Cancels F.C.C. Concurrence No.' is never closed. -/
+noncomputable def f_203adc7fe8c5 : Fault := { id := "203adc7fe8c5", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T47.«s61.133», "a", some 0⟩, words := "", evidence := .reading "(a) Concurrences must be issued in the following format: Concurrence F.C.C. Concurrence No. ____ (Ca" "open-close balance 1, lowest 0", note := "Opening parenthesis before 'Cancels F.C.C. Concurrence No.' is never closed." }
+/-- /us/cfr/t47/s73.152/d/2/ii: Opening parenthesis in 'cos (180 DA/S' is never closed. -/
+noncomputable def f_336e5a197fb2 : Fault := { id := "336e5a197fb2", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T47.«s73.152», "d/2/ii", some 11⟩, words := "", evidence := .reading "(ii) Where the measured field exceeds the pattern in discrete directions, but objectionable interfer" "open-close balance 1, lowest 0", note := "Opening parenthesis in 'cos (180 DA/S' is never closed." }
 
 /-- Every fault in this file sits on an existing provision, and its evidence checks. -/
-theorem ok0 : [f_3c5b20638c26, f_f03ca24be68f, f_eae7ac05ef4a, f_b7223905af58, f_56975eeb0a92, f_5d1c915cc62e, f_8a044b98f5cb, f_77608f6b013c, f_1f72b486faad, f_57b159e060cf].all Fault.ok = true := by decide +kernel
-theorem ok1 : [f_835f9259953d, f_010790917b3a, f_d77f2b25ee58, f_1c0954c404e3, f_c3bbab3ec2b5, f_2bb635fe9387, f_d2363db556dc, f_215bf1a7c625, f_dc0644e130b7, f_b79d9d17b3f8].all Fault.ok = true := by decide +kernel
-theorem ok2 : [f_eef758c91f68, f_78d21861881c, f_fdfa575ff0a2, f_f7b4c0efa772, f_3e056af37da4, f_a7b9e9bcbfe2, f_d89760c65478, f_5359aa9685a6, f_82cd42985165, f_e1f29a8f6bc6].all Fault.ok = true := by decide +kernel
-theorem ok3 : [f_4bcf22abcfae, f_a2e9501d3ebb, f_2abc364de0c1, f_8772bdce1856, f_a772e3a1ca92, f_a42b04aeaa5e, f_4d033dea7a56, f_e8e61ea78865, f_8ffb3a7c9eb3, f_ac1f5928060c].all Fault.ok = true := by decide +kernel
-noncomputable def all : List Fault := [f_3c5b20638c26, f_f03ca24be68f, f_eae7ac05ef4a, f_b7223905af58, f_56975eeb0a92, f_5d1c915cc62e, f_8a044b98f5cb, f_77608f6b013c, f_1f72b486faad, f_57b159e060cf, f_835f9259953d, f_010790917b3a, f_d77f2b25ee58, f_1c0954c404e3, f_c3bbab3ec2b5, f_2bb635fe9387, f_d2363db556dc, f_215bf1a7c625, f_dc0644e130b7, f_b79d9d17b3f8, f_eef758c91f68, f_78d21861881c, f_fdfa575ff0a2, f_f7b4c0efa772, f_3e056af37da4, f_a7b9e9bcbfe2, f_d89760c65478, f_5359aa9685a6, f_82cd42985165, f_e1f29a8f6bc6, f_4bcf22abcfae, f_a2e9501d3ebb, f_2abc364de0c1, f_8772bdce1856, f_a772e3a1ca92, f_a42b04aeaa5e, f_4d033dea7a56, f_e8e61ea78865, f_8ffb3a7c9eb3, f_ac1f5928060c]
+theorem ok0 : [f_32ce1dddbe52, f_08240c6b1585, f_41aad4a2efec, f_b71b79cfb3dd, f_4965b1a86550, f_6a4d109360de, f_78e56691aec5, f_9b58faf3612e, f_86ef175f5778, f_db006aa5c2e1].all Fault.ok = true := by decide +kernel
+theorem ok1 : [f_d5ea3f6845ad, f_a8e2d7a87eac, f_8511072074ae, f_4a46f0e07e9f, f_9ba36bb2b0c9, f_98c7b0d3c7a4, f_8f3d5b8f6ebe, f_152740594ea5, f_80206e80f30c, f_af5b831b70b3].all Fault.ok = true := by decide +kernel
+theorem ok2 : [f_c73d4ca03c0c, f_3a2302713a0e, f_666ca23415d7, f_41a08ad0bb25, f_838d7f13cf3a, f_a97a94db16c5, f_c48af9ef3fbc, f_75fa5cb5957d, f_e371d472e4c8, f_a4280834c78c].all Fault.ok = true := by decide +kernel
+theorem ok3 : [f_e56f626ee0fc, f_1a7905ae75bc, f_78f0364bc2dd, f_c575a0437cbf, f_1852e362e229, f_7976fb312adc, f_85aeba9cbf40, f_12299b3c7f21, f_203adc7fe8c5, f_336e5a197fb2].all Fault.ok = true := by decide +kernel
+noncomputable def all : List Fault := [f_32ce1dddbe52, f_08240c6b1585, f_41aad4a2efec, f_b71b79cfb3dd, f_4965b1a86550, f_6a4d109360de, f_78e56691aec5, f_9b58faf3612e, f_86ef175f5778, f_db006aa5c2e1, f_d5ea3f6845ad, f_a8e2d7a87eac, f_8511072074ae, f_4a46f0e07e9f, f_9ba36bb2b0c9, f_98c7b0d3c7a4, f_8f3d5b8f6ebe, f_152740594ea5, f_80206e80f30c, f_af5b831b70b3, f_c73d4ca03c0c, f_3a2302713a0e, f_666ca23415d7, f_41a08ad0bb25, f_838d7f13cf3a, f_a97a94db16c5, f_c48af9ef3fbc, f_75fa5cb5957d, f_e371d472e4c8, f_a4280834c78c, f_e56f626ee0fc, f_1a7905ae75bc, f_78f0364bc2dd, f_c575a0437cbf, f_1852e362e229, f_7976fb312adc, f_85aeba9cbf40, f_12299b3c7f21, f_203adc7fe8c5, f_336e5a197fb2]
 
 end UsLaw.Faults.Cfr.UnbalancedParens.F6

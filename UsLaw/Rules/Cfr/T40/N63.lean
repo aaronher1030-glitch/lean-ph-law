@@ -1,2775 +1,1080 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Cfr.T40.S21
-import UsLaw.Cfr.T40.S22
-import UsLaw.Cfr.T40.S24
-import UsLaw.Cfr.T40.S31
-import UsLaw.Cfr.T40.S32
-import UsLaw.Cfr.T40.S33
-import UsLaw.Usc.T42.S18
+import UsLaw.Cfr.T40.A4
+import UsLaw.Cfr.T40.S25
+import UsLaw.Cfr.T40.S29
+import UsLaw.Cfr.T40.S4
+import UsLaw.Cfr.T40.S5
 
 namespace UsLaw.Rules.Cfr.T40.N63
 open UsLaw
 
-noncomputable def c_s63_11521 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11521»,
+noncomputable def c_s419_47 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s419.47»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11521», "a", some 0⟩, rules := [{ kind := .power, who := "EPA or delegated agency", what := "implement and enforce subpart", quote := "This subpart can be implemented and enforced" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11521», "b", some 1⟩, rules := [{ kind := .effect, who := "EPA Administrator", what := "retains authorities listed in paragraph (c) upon delegation", refs := [⟨UsLaw.Cfr.T40.«s63.11521», "c", some 2⟩], quote := "the authorities contained in paragraph (c) of" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11521», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11521», "c/1", some 3⟩, rules := [{ kind := .power, who := "EPA Administrator", what := "approve alternative non-opacity emissions standard", quote := "Approval of an alternative non-opacity emissions standard" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11521», "c/2", some 4⟩, rules := [{ kind := .power, who := "EPA Administrator", what := "approve alternative opacity emissions standard", quote := "Approval of an alternative opacity emissions standard" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11521», "c/3", some 5⟩, rules := [{ kind := .power, who := "EPA Administrator", what := "approve major change to test methods", refs := [⟨UsLaw.Cfr.T40.«s63.7», "e/2/ii", some 60⟩, ⟨UsLaw.Cfr.T40.«s63.7», "f", some 69⟩, ⟨UsLaw.Cfr.T40.«s63.90», "", none⟩], quote := "Approval of a major change to test" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11521», "c/4", some 6⟩, rules := [{ kind := .power, who := "EPA Administrator", what := "approve major change to monitoring", refs := [⟨UsLaw.Cfr.T40.«s63.90», "", none⟩], quote := "Approval of a major change to monitoring" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11521», "c/5", some 7⟩, rules := [{ kind := .power, who := "EPA Administrator", what := "approve major change to recordkeeping and reporting", refs := [⟨UsLaw.Cfr.T40.«s63.90», "", none⟩], quote := "Approval of a major change to recordkeeping" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s63_11522 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11522»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11522», "", none⟩, rules := [{ kind := .duty, who := "facility", what := "document and retain non-primarily engaged rationale", refs := [⟨UsLaw.Cfr.T40.«s63.10», "b/3", some 32⟩], quote := "Facilities must document and retain their rationale" },
-        { kind := .definition, who := "adequate emission capture methods", what := "hoods, enclosures, or intake devices drawing >85% dust", amt := ">85%", quote := "Adequate emission capture methods are hoods," },
-        { kind := .definition, who := "capture system", what := "components conveying captured gas stream to control or atmosphere", quote := "Capture system means the collection of components" },
-        { kind := .definition, who := "cartridge collector", what := "control device using perforated cartridges with pleated/fibrous media", quote := "Cartridge collector means a type of control" },
-        { kind := .definition, who := "confined abrasive blasting enclosure", what := "enclosure with roof, >=2 walls, curtains and ventilation", quote := "Confined abrasive blasting enclosure means an enclosure" },
-        { kind := .definition, who := "control device", what := "equipment reducing pollutant quantity emitted to air", quote := "Control device means equipment installed on a process" },
-        { kind := .definition, who := "dry abrasive blasting", what := "surface cleaning/conditioning by propelling abrasive material with air", quote := "Dry abrasive blasting means cleaning, polishing, conditioning," },
-        { kind := .definition, who := "dry grinding and dry polishing with machines", what := "machine grinding or polishing without lubricating oils or fluids", quote := "Dry grinding and dry polishing with machines" },
-        { kind := .definition, who := "fabric filter", what := "control device collecting PM through a filter or media", quote := "Fabric filter means a type of control" },
-        { kind := .definition, who := "facility maintenance", what := "routine repair/renovation operations for infrastructure and equipment function", quote := "Facility maintenance means operations performed as part" },
-        { kind := .definition, who := "filtration control device", what := "control device utilizing a filter to reduce MFHAP/PM", quote := "Filtration control device means a control device" },
-        { kind := .definition, who := "grinding", what := "workpiece process removing surface material, burrs, or sharp edges", quote := "Grinding means a process performed on a" },
-        { kind := .definition, who := "machining", what := "dry metal turning, milling, drilling, shaping, or cutting", quote := "Machining means dry metal turning, milling, drilling," },
-        { kind := .definition, who := "material containing MFHAP", what := "material containing MFHAP meeting specified metal concentration thresholds", quote := "Material containing MFHAP means a material containing" },
-        { kind := .definition, who := "metal fabrication and finishing HAP (MFHAP)", what := "compound of Cd, Cr, Pb, Mn, Ni or elemental non-Pb", quote := "Metal fabrication and finishing HAP (MFHAP) means" },
-        { kind := .definition, who := "metal fabrication and finishing source categories", what := "nine metal fabrication and finishing categories in Table 1", refs := [⟨UsLaw.Cfr.T40.«p63/app-Table-1-to-Subpart-XXXXXX-of-Part-63», "", none⟩], quote := "Metal fabrication and finishing source categories are" },
-        { kind := .definition, who := "metal fabrication or finishing operations", what := "dry abrasive blasting, machining, spray painting, or welding", refs := [⟨UsLaw.Cfr.T40.«p63/app-Table-1-to-Subpart-XXXXXX-of-Part-63», "", none⟩], quote := "Metal fabrication or finishing operations means dry" },
-        { kind := .definition, who := "military munitions", what := "ammunition products produced or used for national defense/security", quote := "Military munitions means all ammunition products and" },
-        { kind := .definition, who := "paint", what := "material applied to substrate for decorative, protective, functional purposes", quote := "Paint means a material applied to a" },
-        { kind := .definition, who := "polishing with machines", what := "machine operation removing fine excess metal from surface", quote := "Polishing with machines means an operation which" },
-        { kind := .definition, who := "primarily engaged", what := "Table 1 production representing >=50 percent facility production", amt := ">=50%", refs := [⟨UsLaw.Cfr.T40.«p63/app-Table-1-to-Subpart-XXXXXX-of-Part-63», "", none⟩], quote := "Primarily engaged means the manufacturing, fabricating, or" },
-        { kind := .definition, who := "quality control activities", what := "operations meeting all four specified defect detection criteria", refs := [⟨UsLaw.Cfr.T40.«s63.11522», "1", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.11522», "2", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11522», "3", some 2⟩, ⟨UsLaw.Cfr.T40.«s63.11522», "4", some 3⟩], quote := "Quality control activities means operations that meet" },
-        { kind := .definition, who := "responsible official", what := "responsible official as defined in 40 CFR 70.2", refs := [⟨UsLaw.Cfr.T40.«s70.2», "", none⟩], quote := "" },
-        { kind := .definition, who := "spray-applied painting", what := "paint application using hand-held device creating atomized mist", quote := "" },
-        { kind := .definition, who := "spray booth or spray room", what := "four-sided roofed enclosure preventing spray paint from leaving", quote := "" },
-        { kind := .definition, who := "tool or equipment repair", what := "equipment and devices used to repair process equipment", quote := "" },
-        { kind := .definition, who := "totally enclosed and unvented", what := "enclosed so that no air enters or leaves", quote := "" },
-        { kind := .definition, who := "totally enclosed and unvented dry abrasive blasting chamber", what := "abrasive blasting enclosure with no atmospheric vents", quote := "" },
-        { kind := .definition, who := "vented dry abrasive blasting", what := "blasting where blast material is moved outside by air", quote := "" },
-        { kind := .definition, who := "welding", what := "process joining two metal parts with molten metal", quote := "" },
-        { kind := .definition, who := "welding rod containing MFHAP", what := "welding rod meeting specified MFHAP metal concentration thresholds", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11522», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11522», "2", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11522», "3", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11522», "4", some 3⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s63_11523 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11523»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11523», "", none⟩, rules := [{ kind := .effect, who := "source subject to § 63.11514(a)", what := "subject to subpart A provisions specified in Table 2", refs := [⟨UsLaw.Cfr.T40.«s63.11514», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«p63/app-Table-2-to-Subpart-XXXXXX-of-Part-63», "", none⟩], quote := "The provisions in 40 CFR part 63," }] }],
-    worded := [none] }
-
-noncomputable def c_s63_11524 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11524»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11524», "a", some 0⟩, rules := [{ kind := .effect, who := "owner or operator", what := "subject to subpart XXXXXX", cond := ["facility is area source ferroalloys production facility"], quote := "You are subject to this subpart if" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11524», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11524», "b/1", some 2⟩, rules := [{ kind := .definition, who := "existing electrometallurgical operation affected source", what := "construction or reconstruction commenced on or before September 15, 2008", when := "on or before September 15, 2008", quote := "An electrometallurgical operation affected source is" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11524», "b/2", some 3⟩, rules := [{ kind := .definition, who := "new electrometallurgical operation affected source", what := "construction or reconstruction commenced after September 15, 2008", when := "after September 15, 2008", quote := "An electrometallurgical operation affected source is" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11524», "c", some 4⟩, rules := [{ kind := .exemption, who := "research or laboratory facility", what := "exempt from this subpart", quote := "This subpart does not apply to research" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11524», "d", some 5⟩, rules := [{ kind := .exemption, who := "owner or operator", what := "exempt from part 70 or part 71 permitting", exc := ["otherwise required by 40 CFR 70.3(a) or 71.3"], refs := [⟨UsLaw.Cfr.T40.«s70.3», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s71.3», "", none⟩], quote := "You are exempt from the obligation to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s63_11525 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11525»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11525», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or operator", what := "achieve compliance with applicable provisions", cond := ["own or operate existing affected source"], when := "by June 22, 2009", quote := "you must achieve compliance with the applicable" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11525», "b", some 1⟩, rules := [{ kind := .duty, who := "owner or operator", what := "achieve compliance with applicable provisions", cond := ["start up new affected source <= December 23, 2008"], when := "by December 23, 2008", quote := "you must achieve compliance with the applicable" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11525», "c", some 2⟩, rules := [{ kind := .duty, who := "owner or operator", what := "achieve compliance with applicable provisions", cond := ["start up new affected source > December 23, 2008"], when := "upon startup", quote := "you must achieve compliance with the applicable" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s63_11526 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11526»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11526», "a", some 0⟩, rules := [{ kind := .prohibition, who := "owner or operator", what := "discharge control device VE exceeding 5% in 60 minutes", amt := "5%", quote := "You must not discharge to the atmosphere" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11526», "b", some 1⟩, rules := [{ kind := .prohibition, who := "owner or operator", what := "discharge furnace building fugitive PM exceeding 20% opacity", exc := ["one 6-minute average per hour <=60%"], amt := "20%", quote := "You must not discharge to the atmosphere" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s63_11527 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11527»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11527», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or operator", what := "conduct visual monitoring of monovent or outlet stack", refs := [⟨UsLaw.Cfr.T40.«s63.11527», "a/i", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11527», "a/ii", some 2⟩], quote := "You must conduct visual monitoring of" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11527», "a/i", some 1⟩, rules := [{ kind := .procedure, who := "owner or operator", what := "perform visual determination of fugitive emissions once daily", quote := "once per day, on each day" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11527», "a/ii", some 2⟩, rules := [{ kind := .permission, who := "owner or operator", what := "decrease frequency of visual monitoring to once weekly", cond := ["no visible fugitive emissions for 90 days"], refs := [⟨UsLaw.Cfr.T40.«s63.11527», "a/i", some 1⟩], quote := "you may decrease the frequency of" },
-        { kind := .duty, who := "owner or operator", what := "resume daily visual monitoring of process operation", cond := ["visible fugitive emissions detected during inspections"], refs := [⟨UsLaw.Cfr.T40.«s63.11527», "a/i", some 1⟩], quote := "you must resume daily visual monitoring" },
-        { kind := .duty, who := "owner or operator", what := "conduct Method 22 test within 24 hours", cond := ["visual monitoring reveals any visible emissions"], refs := [⟨UsLaw.Cfr.T40.«s63.11528», "b/1", some 2⟩], quote := "conduct a Method 22 (appendix A-7" },
-        { kind := .permission, who := "owner or operator of existing source", what := "install operate maintain bag leak detection system", refs := [⟨UsLaw.Cfr.T40.«s63.11527», "a", some 0⟩], quote := "you may install, operate, and maintain" },
-        { kind := .duty, who := "owner or operator of new source", what := "install operate maintain bag leak detection system", refs := [⟨UsLaw.Cfr.T40.«s63.11527», "i", some 3⟩, ⟨UsLaw.Cfr.T40.«s63.11527», "ii", some 4⟩], quote := "you must install, operate, and maintain" },
-        { kind := .exemption, who := "new affected source", what := "exempt from monitoring requirements of paragraphs (a)(1) and (a)(2)", refs := [⟨UsLaw.Cfr.T40.«s63.11527», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.11527», "a/ii", some 2⟩], quote := "is not subject to the requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11527», "i", some 3⟩, rules := [{ kind := .effect, who := "bag leak detection system", what := "must detect PM concentrations of 10 mg/m3 or less", quote := "capable of detecting emissions of PM" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11527», "ii", some 4⟩, rules := [{ kind := .duty, who := "owner or operator", what := "continuously record bag leak detection system output", quote := "continuously record the output from the" },
-        { kind := .effect, who := "bag leak detection system", what := "must have audible visible or detectable alarm", quote := "equipped with an alarm that will" },
-        { kind := .duty, who := "owner or operator", what := "establish baseline output and alarm set points initially", quote := "establishing the baseline output by adjusting" },
-        { kind := .duty, who := "owner or operator", what := "establish maximum reasonable alarm delay time", cond := ["system equipped with alarm delay feature"], quote := "establish a maximum reasonable alarm delay" },
-        { kind := .prohibition, who := "owner or operator", what := "adjust sensitivity averaging period alarm set point or delay", exc := ["quarterly sensitivity adjustments for seasonal effects"], quote := "do not adjust the sensitivity or" },
-        { kind := .permission, who := "owner or operator", what := "adjust sensitivity once per quarter for seasonal effects", quote := "once per quarter, you may adjust" },
-        { kind := .duty, who := "owner or operator", what := "install sensor downstream of fabric filter and upstream of scrubber", cond := ["discharge is through a stack"], quote := "sensor must be installed downstream of" },
-        { kind := .permission, who := "owner or operator", what := "share instrumentation and alarm among multiple detectors", cond := ["multiple detectors required"], quote := "instrumentation and alarm may be shared" },
-        { kind := .duty, who := "owner or operator", what := "conduct visual monitoring within 1 hour of alarm", cond := ["bag leak detection system alarm sounds"], refs := [⟨UsLaw.Cfr.T40.«s63.11527», "a", some 0⟩], quote := "conduct visual monitoring of the monovent" },
-        { kind := .duty, who := "owner or operator", what := "conduct Method 22 test within 24 hours", cond := ["visual monitoring reveals any visible emissions"], refs := [⟨UsLaw.Cfr.T40.«s63.11528», "b/1", some 2⟩], quote := "conduct a Method 22 test following" },
-        { kind := .duty, who := "owner or operator", what := "prepare site-specific monitoring plan for each system", refs := [⟨UsLaw.Cfr.T40.«s63.11527», "ii/i", some 5⟩, ⟨UsLaw.Cfr.T40.«s63.11527», "ii/ii", some 6⟩, ⟨UsLaw.Cfr.T40.«s63.11527», "ii/iii", some 7⟩, ⟨UsLaw.Cfr.T40.«s63.11527», "ii/iv", some 8⟩, ⟨UsLaw.Cfr.T40.«s63.11527», "ii/v", some 9⟩], quote := "prepare a site-specific monitoring plan for" },
-        { kind := .duty, who := "owner or operator", what := "operate and maintain system according to plan at all times", quote := "operate and maintain each bag leak" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11527», "ii/i", some 5⟩, rules := [{ kind := .procedure, who := "monitoring plan", what := "address installation of bag leak detection system", quote := "Installation of the bag leak detection" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11527», "ii/ii", some 6⟩, rules := [{ kind := .procedure, who := "monitoring plan", what := "address initial and periodic adjustment of system", quote := "Initial and periodic adjustment of the" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11527», "ii/iii", some 7⟩, rules := [{ kind := .procedure, who := "monitoring plan", what := "address operation and quality assurance procedures", quote := "Operation of the bag leak detection" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11527», "ii/iv", some 8⟩, rules := [{ kind := .procedure, who := "monitoring plan", what := "address routine maintenance schedule and spare parts inventory", quote := "Maintenance of the bag leak detection" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11527», "ii/v", some 9⟩, rules := [{ kind := .procedure, who := "monitoring plan", what := "address recording and storage of system output", quote := "How the bag leak detection system" },
-        { kind := .duty, who := "owner or operator", what := "conduct visual monitoring of wet scrubber outlet stack", quote := "conduct visual monitoring of the wet" },
-        { kind := .procedure, who := "owner or operator", what := "perform visual determination of fugitive emissions once daily", quote := "visual determination of fugitive emissions once" },
-        { kind := .permission, who := "owner or operator", what := "decrease monitoring frequency to once per calendar week", cond := ["no visible fugitive emissions for 90 days"], quote := "decrease the frequency of visual monitoring" },
-        { kind := .duty, who := "owner or operator", what := "resume daily visual monitoring if visible emissions detected", quote := "resume daily visual monitoring of that" },
-        { kind := .duty, who := "owner or operator", what := "conduct Method 22 test within 24 hours of VE", refs := [⟨UsLaw.Cfr.T40.«s63.11528», "b/1", some 2⟩], quote := "conduct a Method 22 (appendix A-7" },
-        { kind := .permission, who := "owner or operator of existing source", what := "install operate and maintain CPMS", quote := "you may install, operate and maintain" },
-        { kind := .duty, who := "owner or operator of new sealed EAF", what := "install, operate, and maintain CPMS for each scrubber", quote := "must install, operate, and maintain a" },
-        { kind := .exemption, who := "new sealed EAF affected source", what := "exempt from visual monitoring requirements", quote := "Such source is not subject to" },
-        { kind := .duty, who := "owner or operator", what := "conduct visual monitoring of outlet stacks within 1 hour", cond := ["parameter below normal minimum levels"], quote := "conduct visual monitoring of the outlet" },
-        { kind := .effect, who := "normal operations", what := "determined using manufacturer's specifications for pressure and flow", quote := "Manufacturer's specifications for pressure drop and" },
-        { kind := .duty, who := "owner or operator", what := "conduct Method 22 test within 24 hours of VE", refs := [⟨UsLaw.Cfr.T40.«s63.11528», "b/1", some 2⟩], quote := "conduct a Method 22 (appendix A-7" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s63_11528 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11528»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11528», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or operator", what := "conduct initial Method 22 and Method 9 tests", when := "within 60 days after compliance date", refs := [⟨UsLaw.Cfr.T40.«s63.11528», "b/1", some 2⟩, ⟨UsLaw.Cfr.T40.«s63.11528», "c/1", some 5⟩], quote := "conduct an initial Method 22 (appendix" },
-        { kind := .duty, who := "owner or operator of new device", what := "conduct initial Method 22 test", when := "within 15 days of startup", refs := [⟨UsLaw.Cfr.T40.«s63.11528», "b/1", some 2⟩], quote := "within 15 days of startup of" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11528», "b/1", some 2⟩, rules := [{ kind := .duty, who := "owner or operator", what := "conduct Method 22 test for at least 60 minutes", refs := [⟨UsLaw.Cfr.T40.«s63.11526», "a", some 0⟩], quote := "conduct a Method 22 (appendix A-7" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11528», "b/2", some 3⟩, rules := [{ kind := .duty, who := "owner or operator", what := "conduct semiannual Method 22 test", refs := [⟨UsLaw.Cfr.T40.«s63.11528», "b/1", some 2⟩], quote := "conduct a semiannual Method 22 test" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11528», "c/1", some 5⟩, rules := [{ kind := .duty, who := "owner or operator", what := "conduct Method 9 opacity test for at least 60 minutes", quote := "conduct an opacity test for fugitive" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11528», "c/2", some 6⟩, rules := [{ kind := .duty, who := "owner or operator", what := "conduct subsequent Method 9 tests semiannually and on process change", quote := "Conduct subsequent Method 9 tests no" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11528», "c/3", some 7⟩, rules := [{ kind := .permission, who := "owner or operator", what := "monitor VE using Method 22 for semiannual compliance", cond := ["after initial Method 9 test"], quote := "you may monitor VE using Method" },
-        { kind := .effect, who := "Method 22 test", what := "successful if no VE for 90 percent of readings", quote := "successful if no VE are observed" },
-        { kind := .duty, who := "owner or operator", what := "conduct Method 9 test within 15 calendar days", cond := ["VE observed over 10 percent of time"], refs := [⟨UsLaw.Cfr.T40.«s63.11528», "c/1", some 5⟩], quote := "conduct another test as soon as" }] }],
-    worded := [some 0, some 2, some 3, some 5, some 6, some 7] }
-
-noncomputable def c_s63_11529 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11529»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11529», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or operator", what := "submit Initial Notification", when := "within 120 days after trigger date", refs := [⟨UsLaw.Cfr.T40.«s63.9», "b/2", some 12⟩], quote := "submit the Initial Notification required by" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11529», "b", some 1⟩, rules := [{ kind := .duty, who := "owner or operator", what := "submit Notification of Compliance Status", when := "within 30 days after initial compliance demonstration", refs := [⟨UsLaw.Cfr.T40.«s63.9», "h", some 35⟩, ⟨UsLaw.Cfr.T40.«s63.11529», "b/1", some 2⟩, ⟨UsLaw.Cfr.T40.«s63.11529», "b/2", some 3⟩, ⟨UsLaw.Cfr.T40.«s63.11529», "b/3", some 4⟩], quote := "submit a Notification of Compliance Status" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11529», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "owner or operator", what := "include Method 22 test results in notification", refs := [⟨UsLaw.Cfr.T40.«s63.11528», "a", some 0⟩], quote := "results of Method 22 (appendix A-7" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11529», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "owner or operator", what := "include bag leak detection system documentation in notification", cond := ["bag leak detection system installed"], quote := "documentation that the system satisfies the" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11529», "b/3", some 4⟩, rules := [{ kind := .procedure, who := "owner or operator", what := "include Method 9 test results in notification", refs := [⟨UsLaw.Cfr.T40.«s63.11528», "a", some 0⟩], quote := "results of the Method 9 (appendix" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11529», "c", some 5⟩, rules := [{ kind := .duty, who := "owner or operator", what := "submit annual certification of compliance", refs := [⟨UsLaw.Cfr.T40.«s63.11529», "c/1", some 6⟩, ⟨UsLaw.Cfr.T40.«s63.11529», "c/2", some 7⟩, ⟨UsLaw.Cfr.T40.«s63.11529», "c/3", some 8⟩, ⟨UsLaw.Cfr.T40.«s63.11529», "c/4", some 9⟩], quote := "submit an annual certification of compliance" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11529», "c/1", some 6⟩, rules := [{ kind := .procedure, who := "owner or operator", what := "report visual monitoring and out-of-range operating readings", quote := "results of any daily or weekly" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11529», "c/2", some 7⟩, rules := [{ kind := .procedure, who := "owner or operator", what := "report results of follow-up Method 22 tests", refs := [⟨UsLaw.Cfr.T40.«s63.11529», "c/1", some 6⟩], quote := "results of the follow up Method" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11529», "c/3", some 8⟩, rules := [{ kind := .procedure, who := "owner or operator", what := "report results of Method 22 or Method 9 tests", refs := [⟨UsLaw.Cfr.T40.«s63.11528», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11528», "c", some 4⟩], quote := "results of the Method 22 (appendix" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11529», "c/4", some 9⟩, rules := [{ kind := .duty, who := "owner or operator", what := "submit annual reports on monitor downtime", cond := ["operating bag leak detection system or CPMS"], refs := [⟨UsLaw.Cfr.T40.«s63.10», "e", some 55⟩], quote := "submit annual reports according to the" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11529», "d", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11529», "d/1", some 11⟩, rules := [{ kind := .duty, who := "owner or operator", what := "keep copies of submitted notifications and supporting documentation", refs := [⟨UsLaw.Cfr.T40.«s63.10», "b/2/xiv", some 31⟩], quote := "keep a copy of each notification" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11529», "d/2", some 12⟩, rules := [{ kind := .duty, who := "owner or operator", what := "keep monitoring data records and required event details", refs := [⟨UsLaw.Cfr.T40.«s63.11527», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.11529», "d/2/i", some 13⟩, ⟨UsLaw.Cfr.T40.«s63.11529», "d/2/ii", some 14⟩, ⟨UsLaw.Cfr.T40.«s63.11529», "d/2/iii", some 15⟩, ⟨UsLaw.Cfr.T40.«s63.11529», "d/2/iv", some 16⟩, ⟨UsLaw.Cfr.T40.«s63.11529», "d/2/v", some 17⟩], quote := "keep the records of all daily" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11529», "d/2/i", some 13⟩, rules := [{ kind := .procedure, who := "monitoring record", what := "include date, place, and time of monitoring event", quote := "date, place, and time of the" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11529», "d/2/ii", some 14⟩, rules := [{ kind := .procedure, who := "monitoring record", what := "include person conducting monitoring", quote := "Person conducting the monitoring;" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11529», "d/2/iii", some 15⟩, rules := [{ kind := .procedure, who := "monitoring record", what := "include technique or method used", quote := "Technique or method used;" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11529», "d/2/iv", some 16⟩, rules := [{ kind := .procedure, who := "monitoring record", what := "include operating conditions during activity", quote := "Operating conditions during the activity;" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11529», "d/2/v", some 17⟩, rules := [{ kind := .procedure, who := "monitoring record", what := "include results and duration of problem period", quote := "Results, including the date, time, and" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11529», "e", some 18⟩, rules := [{ kind := .duty, who := "owner or operator", what := "maintain records in form suitable for review", refs := [⟨UsLaw.Cfr.T40.«s63.10», "b/1", some 11⟩], quote := "in a form suitable and readily" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11529», "f", some 19⟩, rules := [{ kind := .duty, who := "owner or operator", what := "keep each record for 5 years", refs := [⟨UsLaw.Cfr.T40.«s63.10», "b/1", some 11⟩], quote := "keep each record for 5 years" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11529», "g", some 20⟩, rules := [{ kind := .duty, who := "owner or operator", what := "keep records onsite for at least 2 years", refs := [⟨UsLaw.Cfr.T40.«s63.10», "b/1", some 11⟩], quote := "keep each record onsite for at" },
-        { kind := .permission, who := "owner or operator", what := "keep records offsite for remaining 3 years", quote := "keep the records offsite for the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
-
-noncomputable def c_s63_11530 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11530»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11530», "", none⟩, rules := [{ kind := .duty, who := "facility", what := "meet applicable General Provisions requirements in Table 1", refs := [⟨UsLaw.Cfr.T40.«p63/app-Table-1-to-Subpart-YYYYYY-of-Part-63», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.1», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.16», "", none⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s63_11531 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11531»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11531», "a", some 0⟩, rules := [{ kind := .power, who := "EPA or delegated agency", what := "implement and enforce subpart", quote := "implemented and enforced by EPA or" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11531», "b", some 1⟩, rules := [{ kind := .effect, who := "EPA Administrator", what := "retains specified authorities upon delegation to agency", refs := [⟨UsLaw.Cfr.T40.«s63.11531», "c", some 2⟩], quote := "authorities contained in paragraph (c) of" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11531», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11531», "c/1", some 3⟩, rules := [{ kind := .power, who := "EPA Administrator", what := "approve alternative nonopacity emissions standard under § 63.6(g)", quote := "Approval of an alternative nonopacity emissions" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11531», "c/2", some 4⟩, rules := [{ kind := .power, who := "EPA Administrator", what := "approve alternative opacity emissions standard under § 63.6(h)(9)", quote := "Approval of an alternative opacity emissions" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11531», "c/3", some 5⟩, rules := [{ kind := .power, who := "EPA Administrator", what := "approve major change to test methods", refs := [⟨UsLaw.Cfr.T40.«s63.7», "e/2/ii", some 60⟩, ⟨UsLaw.Cfr.T40.«s63.7», "f", some 69⟩, ⟨UsLaw.Cfr.T40.«s63.90», "", none⟩], quote := "Approval of a major change to" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11531», "c/4", some 6⟩, rules := [{ kind := .power, who := "EPA Administrator", what := "approve major change to monitoring", refs := [⟨UsLaw.Cfr.T40.«s63.90», "", none⟩], quote := "Approval of a major change to" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11531», "c/5", some 7⟩, rules := [{ kind := .power, who := "EPA Administrator", what := "approve major change to recordkeeping and reporting", refs := [⟨UsLaw.Cfr.T40.«s63.90», "", none⟩], quote := "Approval of a major change to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s63_11532 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11532»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11532», "", none⟩, rules := [{ kind := .definition, who := "Bag leak detection system", what := "system continuously monitoring relative PM loadings to detect leaks", quote := "Bag leak detection system means a" },
-        { kind := .definition, who := "Capture system", what := "collection of components capturing and conveying gases and fumes", quote := "Capture system means the collection of" },
-        { kind := .definition, who := "Charging", what := "introducing materials to an EAF or reaction vessel", quote := "Charging means introducing materials to an" },
-        { kind := .definition, who := "Control device", what := "air pollution control equipment removing PM from effluent stream", quote := "Control device means the air pollution" },
-        { kind := .definition, who := "Electric arc furnace", what := "furnace converting electrical to heat energy by submerged electrodes", quote := "Electric arc furnace means any furnace" },
-        { kind := .definition, who := "Electrometallurgical operations", what := "electric and electrolytic processes purifying metals or reducing compounds", quote := "Electrometallurgical operations means the use" },
-        { kind := .definition, who := "Fugitive emissions", what := "pollutant released without capture, conveyance, and control exhaust", quote := "Fugitive emissions means any pollutant released" },
-        { kind := .definition, who := "Sealed EAF", what := "furnace equipped with cover with seals around electrodes and edges", quote := "Sealed EAF means a furnace equipped" },
-        { kind := .definition, who := "Tapping", what := "removal of product from EAF or reaction vessel", quote := "Tapping means the removal of product" }] }],
-    worded := [none] }
-
-noncomputable def c_s63_11544 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11544»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11544», "a", some 0⟩, rules := [{ kind := .effect, who := "aluminum, copper, or other nonferrous foundry", what := "subject to subpart", cond := ["area source of HAP", "criteria in (a)(1)–(4) met"], refs := [⟨UsLaw.Cfr.T40.«s63.11544», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11544», "a/2", some 2⟩, ⟨UsLaw.Cfr.T40.«s63.11544», "a/3", some 3⟩, ⟨UsLaw.Cfr.T40.«s63.11544», "a/4", some 4⟩, ⟨UsLaw.Cfr.T40.«s63.2», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.11556», "", none⟩], quote := "You are subject to this subpart" },
-        { kind := .duty, who := "owner or operator", what := "remain subject to subpart permanently once subject", quote := "must remain subject to this subpart" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11544», "a/1", some 1⟩, rules := [{ kind := .effect, who := "aluminum foundry", what := "meets applicability criterion if using aluminum foundry HAP", refs := [⟨UsLaw.Cfr.T40.«s63.11556», "", none⟩], quote := "uses material containing aluminum foundry HAP" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11544», "a/2", some 2⟩, rules := [{ kind := .effect, who := "copper foundry", what := "meets applicability criterion if using copper foundry HAP", refs := [⟨UsLaw.Cfr.T40.«s63.11556», "", none⟩], quote := "uses material containing copper foundry HAP" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11544», "a/3", some 3⟩, rules := [{ kind := .effect, who := "other nonferrous foundry", what := "meets applicability criterion if using other nonferrous foundry HAP", refs := [⟨UsLaw.Cfr.T40.«s63.11556», "", none⟩], quote := "uses material containing other nonferrous foundry" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11544», "a/4", some 4⟩, rules := [{ kind := .effect, who := "foundry", what := "meets applicability criterion if melt production or capacity at least 600 tpy", amt := "600 tpy", refs := [⟨UsLaw.Cfr.T40.«s63.11544», "a/4/i", some 5⟩, ⟨UsLaw.Cfr.T40.«s63.11544», "a/4/ii", some 6⟩, ⟨UsLaw.Cfr.T40.«s63.11544», "a/4/iii", some 7⟩, ⟨UsLaw.Cfr.T40.«s63.11544», "a/4/iv", some 8⟩], quote := "annual metal melt production (for existing" },
-        { kind := .duty, who := "owner or operator", what := "determine annual metal melt production or capacity", refs := [⟨UsLaw.Cfr.T40.«s63.11544», "a/4/i", some 5⟩, ⟨UsLaw.Cfr.T40.«s63.11544», "a/4/ii", some 6⟩, ⟨UsLaw.Cfr.T40.«s63.11544», "a/4/iii", some 7⟩, ⟨UsLaw.Cfr.T40.«s63.11544», "a/4/iv", some 8⟩], quote := "determine the annual metal melt production" },
-        { kind := .effect, who := "ferrous or non-foundry melt", what := "excluded from annual melt production or capacity determination", quote := "are not included in determining the" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11544», "a/4/i", some 5⟩, rules := [{ kind := .duty, who := "owner or operator", what := "determine applicability based on calendar year 2010 production", cond := ["operating melting operation as of February 9, 2009"], quote := "based on your facility's annual metal" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11544», "a/4/ii", some 6⟩, rules := [{ kind := .duty, who := "owner or operator", what := "determine applicability based on annual melt capacity at startup", cond := ["constructing or reconstructing after February 9, 2009"], quote := "based on your facility's annual metal" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11544», "a/4/iii", some 7⟩, rules := [{ kind := .duty, who := "owner or operator", what := "submit written notification of applicability within 30 days", cond := ["annual production increases to at least 600 tpy"], when := "within 30 days after calendar year", quote := "submit a written notification of applicability" },
-        { kind := .duty, who := "owner or operator", what := "comply with subpart within 2 years after notification", cond := ["annual production increases to at least 600 tpy"], when := "within 2 years after notification", quote := "comply within 2 years after the" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11544», "a/4/iv", some 8⟩, rules := [{ kind := .duty, who := "owner or operator", what := "submit written notification of applicability within 30 days", cond := ["annual capacity increases to at least 600 tpy"], when := "within 30 days after capacity increase year", quote := "submit a written notification of applicability" },
-        { kind := .duty, who := "owner or operator", what := "comply with subpart at time of capacity increase", cond := ["annual capacity increases to at least 600 tpy"], quote := "comply at the time of the" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11544», "b", some 9⟩, rules := [{ kind := .effect, who := "affected source", what := "collection of all melting operations at qualifying foundry", refs := [⟨UsLaw.Cfr.T40.«s63.2», "", none⟩], quote := "affected source is the collection of" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11544», "c", some 10⟩, rules := [{ kind := .definition, who := "existing source", what := "affected source commencing construction or reconstruction on or before February 9, 2009", quote := "existing source if you commenced construction" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11544», "d", some 11⟩, rules := [{ kind := .definition, who := "new source", what := "affected source commencing construction or reconstruction after February 9, 2009", quote := "new source if you commenced construction" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11544», "e", some 12⟩, rules := [{ kind := .exemption, who := "research or laboratory facilities", what := "subpart does not apply", quote := "does not apply to research or" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11544», "f", some 13⟩, rules := [{ kind := .exemption, who := "area source", what := "exempt from part 70 or 71 permit obligation", exc := ["required to obtain permit for another reason"], refs := [⟨UsLaw.Cfr.T40.«s70.3», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s71.3», "a", some 0⟩], quote := "exempt from the obligation to obtain" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s63_11545 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11545»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11545», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or operator of existing source", what := "achieve compliance no later than June 27, 2011", when := "by June 27, 2011", quote := "achieve compliance with the applicable provisions" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11545», "b", some 1⟩, rules := [{ kind := .duty, who := "owner or operator of new source", what := "achieve compliance no later than June 25, 2009", cond := ["startup on or before June 25, 2009"], when := "by June 25, 2009", quote := "achieve compliance with the provisions of" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11545», "c", some 2⟩, rules := [{ kind := .duty, who := "owner or operator of new source", what := "achieve compliance upon startup", cond := ["startup after June 25, 2009"], when := "upon startup", quote := "achieve compliance with the provisions of" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s63_11550 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11550»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11550», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11550», "a/1", some 1⟩, rules := [{ kind := .duty, who := "owner or operator", what := "cover or enclose melting furnace equipped with cover", scope := "aluminum, copper, or other nonferrous foundry", refs := [⟨UsLaw.Cfr.T40.«s63.11550», "a", some 0⟩], quote := "Cover or enclose each melting furnace" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11550», "a/2", some 2⟩, rules := [{ kind := .duty, who := "owner or operator", what := "purchase only depleted metal scrap", exc := ["purchased specifically for HAP metal content"], scope := "aluminum, copper, or other nonferrous foundry", refs := [⟨UsLaw.Cfr.T40.«s63.11550», "a", some 0⟩], quote := "Purchase only metal scrap that has" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11550», "a/3", some 3⟩, rules := [{ kind := .duty, who := "owner or operator", what := "prepare and operate under written management practices plan", scope := "aluminum, copper, or other nonferrous foundry", refs := [⟨UsLaw.Cfr.T40.«s63.11550», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.11550», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11550», "a/2", some 2⟩], quote := "Prepare and operate pursuant to a" },
-        { kind := .duty, who := "owner or operator", what := "inform appropriate employees of management practices", scope := "aluminum, copper, or other nonferrous foundry", refs := [⟨UsLaw.Cfr.T40.«s63.11550», "a", some 0⟩], quote := "You must inform your appropriate employees" },
-        { kind := .permission, who := "owner or operator", what := "use standard operating procedures as management practices plan", cond := ["SOPs include required management practices"], scope := "aluminum, copper, or other nonferrous foundry", refs := [⟨UsLaw.Cfr.T40.«s63.11550», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.11550», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11550», "a/2", some 2⟩], quote := "You may use your standard operating" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11550», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11550», "b/1", some 5⟩, rules := [{ kind := .duty, who := "owner or operator", what := "achieve 95.0 percent PM control efficiency or meet PM limit", amt := "95.0%, 0.034 g/dscm, 0.015 gr/dscf", scope := "existing affected sources at large foundry", refs := [⟨UsLaw.Cfr.T40.«s63.11550», "b", some 4⟩, ⟨UsLaw.Cfr.T40.«s63.11556», "", none⟩], quote := "you must achieve a particulate matter" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11550», "b/2", some 6⟩, rules := [{ kind := .duty, who := "owner or operator", what := "achieve 99.0 percent PM control efficiency or meet PM limit", amt := "99.0%, 0.023 g/dscm, 0.010 gr/dscf", scope := "new affected sources at large foundry", refs := [⟨UsLaw.Cfr.T40.«s63.11550», "b", some 4⟩], quote := "you must achieve a PM control" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11550», "c", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11550», "c/1", some 8⟩, rules := [{ kind := .duty, who := "owner or operator", what := "notify Administrator within 30 days after capacity or production increase", when := "within 30 days after increase", scope := "small foundry becoming large foundry", refs := [⟨UsLaw.Cfr.T40.«s63.11550», "c", some 7⟩], quote := "You must notify the Administrator within" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11550», "c/2", some 9⟩, rules := [{ kind := .duty, who := "owner or operator", what := "modify applicable permit limits to reflect production or capacity", exc := ["done prior to increase"], when := "within 30 days after increase", scope := "small foundry becoming large foundry", refs := [⟨UsLaw.Cfr.T40.«s63.11550», "c", some 7⟩], quote := "You must modify any applicable permit" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11550», "c/3", some 10⟩, rules := [{ kind := .duty, who := "owner or operator", what := "comply with PM control requirements", when := "within 2 years of permit or increase", scope := "small foundry becoming large foundry", refs := [⟨UsLaw.Cfr.T40.«s63.11550», "b", some 4⟩, ⟨UsLaw.Cfr.T40.«s63.11550», "c", some 7⟩], quote := "You must comply with the PM" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11550», "d", some 11⟩, rules := [{ kind := .effect, who := "standards in § 63.11550", what := "apply at all times", quote := "These standards apply at all times." }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s63_11551 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11551»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11551», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or operator", what := "conduct performance test and report results in NOCS", exc := ["specified in paragraph (b)"], when := "within 180 days of compliance date", scope := "large copper or nonferrous foundry", refs := [⟨UsLaw.Cfr.T40.«s63.11551», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11550», "b", some 4⟩, ⟨UsLaw.Cfr.T40.«s63.9», "h", some 35⟩], quote := "you must conduct a performance test" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11551», "b", some 1⟩, rules := [{ kind := .exemption, who := "owner or operator", what := "performance test requirement does not apply", cond := ["prior test within 5 years", "no process changes or compliance demonstrated"], scope := "existing source at large foundry", refs := [⟨UsLaw.Cfr.T40.«s63.11551», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.11551», "b/1", some 2⟩, ⟨UsLaw.Cfr.T40.«s63.11551», "b/2", some 3⟩, ⟨UsLaw.Cfr.T40.«s63.11551», "c", some 4⟩, ⟨UsLaw.Cfr.T40.«s63.11550», "b", some 4⟩], quote := "you are not required to conduct" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11551», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11551», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11551», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11551», "c/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11551», "c/1/i", some 6⟩, rules := [{ kind := .procedure, who := "owner or operator", what := "select sampling port locations and traverse points using Method 1/1A", refs := [⟨UsLaw.Cfr.T40.«s63.11551», "c", some 4⟩, ⟨UsLaw.Cfr.T40.«s63.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.11550», "b", some 4⟩], quote := "Method 1 or 1A (40 CFR" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11551», "c/1/ii", some 7⟩, rules := [{ kind := .procedure, who := "owner or operator", what := "determine stack gas volumetric flow rate using specified methods", refs := [⟨UsLaw.Cfr.T40.«s63.11551», "c", some 4⟩], quote := "Method 2, 2A, 2C, 2D," }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11551», "c/1/iii", some 8⟩, rules := [{ kind := .procedure, who := "owner or operator", what := "determine stack gas dry molecular weight using specified methods", refs := [⟨UsLaw.Cfr.T40.«s63.11551», "c", some 4⟩, ⟨UsLaw.Cfr.T40.«s63.14», "", none⟩], quote := "Method 3, 3A, or 3B" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11551», "c/1/iv", some 9⟩, rules := [{ kind := .procedure, who := "owner or operator", what := "determine stack gas moisture content using Method 4", refs := [⟨UsLaw.Cfr.T40.«s63.11551», "c", some 4⟩], quote := "Method 4 (40 CFR part 60," }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11551», "c/1/v", some 10⟩, rules := [{ kind := .procedure, who := "owner or operator", what := "determine PM concentration or mass rate using specified methods", refs := [⟨UsLaw.Cfr.T40.«s63.11551», "c", some 4⟩], quote := "Method 5 or 5D (40 CFR" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11551», "c/2", some 11⟩, rules := [{ kind := .procedure, who := "owner or operator", what := "conduct performance test comprising three valid test runs", refs := [⟨UsLaw.Cfr.T40.«s63.11551», "c", some 4⟩], quote := "Three valid test runs are needed" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11551», "c/3", some 12⟩, rules := [{ kind := .duty, who := "owner or operator", what := "perform three runs by representative sampling of multiple stacks", scope := "single control device exhausted through multiple stacks", refs := [⟨UsLaw.Cfr.T40.«s63.11551», "c", some 4⟩], quote := "you must ensure that three runs" },
-        { kind := .duty, who := "owner or operator", what := "provide data or explanation why chosen stacks are representative", scope := "single control device exhausted through multiple stacks", refs := [⟨UsLaw.Cfr.T40.«s63.11551», "c", some 4⟩], quote := "You must provide data or an" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s63_11552 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11552»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11552», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or operator", what := "record specified information documenting conformance with management plan", refs := [⟨UsLaw.Cfr.T40.«s63.11550», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.11553», "c/2", some 12⟩], quote := "You must record the information specified" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11552», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11552», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11552», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "owner or operator", what := "perform daily visual determination of emissions during melting operations", scope := "existing source at large foundry", refs := [⟨UsLaw.Cfr.T40.«s63.11552», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11552», "b/1", some 2⟩], quote := "You must perform a visual determination" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11552», "b/1/ii", some 4⟩, rules := [{ kind := .permission, who := "owner or operator", what := "decrease visual monitoring frequency to once per calendar week", cond := ["no VE detected for 30 consecutive operating days"], scope := "existing source at large foundry", refs := [⟨UsLaw.Cfr.T40.«s63.11552», "b/1/i", some 3⟩], quote := "you may decrease the frequency of" },
-        { kind := .duty, who := "owner or operator", what := "resume daily visual monitoring upon detecting VE", scope := "existing source at large foundry", refs := [⟨UsLaw.Cfr.T40.«s63.11552», "b/1/i", some 3⟩], quote := "you must resume daily visual monitoring" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11552», "b/2", some 5⟩, rules := [{ kind := .duty, who := "owner or operator", what := "initiate VE cause determination within 1 hour and alleviate within 3 hours", when := "within 1 hour / 3 hours", scope := "existing source at large foundry", refs := [⟨UsLaw.Cfr.T40.«s63.11552», "b", some 1⟩], quote := "you must initiate procedures to determine" },
-        { kind := .permission, who := "owner or operator", what := "take more than 3 hours to alleviate VE condition", cond := ["pre-identified in plan", "justified", "expeditious alleviation demonstrated"], scope := "existing source at large foundry", refs := [⟨UsLaw.Cfr.T40.«s63.11552», "b", some 1⟩], quote := "You may take more than 3" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11552», "b/3", some 6⟩, rules := [{ kind := .permission, who := "owner or operator", what := "install, operate, and maintain bag leak detection system as alternative", scope := "existing affected source at large foundry", refs := [⟨UsLaw.Cfr.T40.«s63.11552», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11552», "c", some 7⟩], quote := "you may install, operate, and maintain" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11552», "c", some 7⟩, rules := [{ kind := .duty, who := "owner or operator", what := "install, operate, and maintain bag leak detection system", scope := "new source at large foundry with fabric filter", refs := [⟨UsLaw.Cfr.T40.«s63.11552», "c/1", some 8⟩, ⟨UsLaw.Cfr.T40.«s63.11552», "c/2", some 17⟩, ⟨UsLaw.Cfr.T40.«s63.11552», "c/3", some 24⟩, ⟨UsLaw.Cfr.T40.«s63.11552», "c/4", some 30⟩, ⟨UsLaw.Cfr.T40.«s63.11550», "b/2", some 6⟩], quote := "you must install, operate, and maintain" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11552», "c/1", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11552», "c/1/i", some 9⟩, rules := [{ kind := .duty, who := "owner or operator", what := "ensure bag leak detection system is certified for PM detection", amt := "1 mg/m3, 0.00044 gr/acf", refs := [⟨UsLaw.Cfr.T40.«s63.11552», "c", some 7⟩], quote := "The bag leak detection system must" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11552», "c/1/ii", some 10⟩, rules := [{ kind := .duty, who := "owner or operator", what := "continuously record output from bag leak detection system sensor", refs := [⟨UsLaw.Cfr.T40.«s63.11552», "c", some 7⟩], quote := "You must continuously record the output" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11552», "c/1/iii", some 11⟩, rules := [{ kind := .duty, who := "owner or operator", what := "equip bag leak detection system with audible alarm", refs := [⟨UsLaw.Cfr.T40.«s63.11552», "c", some 7⟩, ⟨UsLaw.Cfr.T40.«s63.11552», "c/1/iv", some 12⟩], quote := "The bag leak detection system must" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11552», "c/1/iv", some 12⟩, rules := [{ kind := .duty, who := "owner or operator", what := "establish baseline output, alarm set points, and alarm delay time", refs := [⟨UsLaw.Cfr.T40.«s63.11552», "c", some 7⟩], quote := "In the initial adjustment of the" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11552», "c/1/v", some 13⟩, rules := [{ kind := .prohibition, who := "owner or operator", what := "must not adjust averaging period, alarm set point, or delay", exc := ["approved by Administrator or permitted seasonal adjustment"], refs := [⟨UsLaw.Cfr.T40.«s63.11552», "c", some 7⟩, ⟨UsLaw.Cfr.T40.«s63.11552», "c/1/vi", some 14⟩], quote := "you must not adjust the averaging" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11552», "c/1/vi", some 14⟩, rules := [{ kind := .permission, who := "owner or operator", what := "adjust sensitivity quarterly to account for seasonal effects", when := "once per quarter", refs := [⟨UsLaw.Cfr.T40.«s63.11552», "c", some 7⟩, ⟨UsLaw.Cfr.T40.«s63.11552», "c/2", some 17⟩], quote := "Once per quarter, you may adjust" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11552», "c/1/vii", some 15⟩, rules := [{ kind := .duty, who := "owner or operator", what := "install bag leak detection sensor downstream of fabric filter", refs := [⟨UsLaw.Cfr.T40.«s63.11552», "c", some 7⟩], quote := "You must install the bag leak" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11552», "c/1/viii", some 16⟩, rules := [{ kind := .permission, who := "owner or operator", what := "share system instrumentation and alarm among multiple detectors", refs := [⟨UsLaw.Cfr.T40.«s63.11552», "c", some 7⟩], quote := "the system's instrumentation and alarm may" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11552», "c/2", some 17⟩, rules := [{ kind := .duty, who := "owner or operator", what := "prepare site-specific monitoring plan and operate bag leak detection accordingly", refs := [⟨UsLaw.Cfr.T40.«s63.11552», "c", some 7⟩, ⟨UsLaw.Cfr.T40.«s63.11552», "c/2/i", some 18⟩, ⟨UsLaw.Cfr.T40.«s63.11552», "c/2/ii", some 19⟩, ⟨UsLaw.Cfr.T40.«s63.11552», "c/2/iii", some 20⟩, ⟨UsLaw.Cfr.T40.«s63.11552», "c/2/iv", some 21⟩, ⟨UsLaw.Cfr.T40.«s63.11552», "c/2/v", some 22⟩, ⟨UsLaw.Cfr.T40.«s63.11552», "c/2/vi", some 23⟩], quote := "You must prepare a site-specific" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11552», "c/2/i", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11552», "c/2/ii", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11552», "c/2/iii", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11552», "c/2/iv", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11552», "c/2/v", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11552», "c/2/vi", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11552», "c/3", some 24⟩, rules := [{ kind := .duty, who := "owner or operator", what := "initiate alarm cause determination within 1 hour and alleviate within 3 hours", exc := ["provided in paragraph (c)(4)"], when := "within 1 hour / 3 hours", refs := [⟨UsLaw.Cfr.T40.«s63.11552», "c", some 7⟩, ⟨UsLaw.Cfr.T40.«s63.11552», "c/4", some 30⟩], quote := "you must initiate procedures to determine" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11552», "c/3/i", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11552», "c/3/ii", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11552», "c/3/iii", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11552», "c/3/iv", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11552», "c/3/v", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11552», "c/4", some 30⟩, rules := [{ kind := .permission, who := "owner or operator", what := "take more than 3 hours to alleviate alarm condition", cond := ["pre-identified in plan", "justified", "expeditious alleviation demonstrated"], refs := [⟨UsLaw.Cfr.T40.«s63.11552», "c", some 7⟩], quote := "You may take more than 3" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11552», "d", some 31⟩, rules := [{ kind := .duty, who := "owner or operator", what := "submit request to use alternative monitoring procedure", cond := ["using control device other than fabric filter"], scope := "sources subject to § 63.11550(b)", refs := [⟨UsLaw.Cfr.T40.«s63.11550», "b", some 4⟩], quote := "you must submit a request to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31] }
-
-noncomputable def c_s63_11553 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11553»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11553», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or operator", what := "submit Initial Notification containing required information", when := "within 120 days of June 25, 2009 or becoming subject", refs := [⟨UsLaw.Cfr.T40.«s63.11553», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11553», "a/2", some 2⟩, ⟨UsLaw.Cfr.T40.«s63.11553», "a/3", some 3⟩, ⟨UsLaw.Cfr.T40.«s63.11553», "b", some 4⟩, ⟨UsLaw.Cfr.T40.«s63.9», "b/2", some 12⟩], quote := "You must submit the Initial Notification" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11553», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11553», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11553», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11553», "b", some 4⟩, rules := [{ kind := .duty, who := "owner or operator", what := "submit Notification of Compliance Status with required details and certifications", when := "within 120 days of compliance date or 60 days of test", refs := [⟨UsLaw.Cfr.T40.«s63.11553», "b/1", some 5⟩, ⟨UsLaw.Cfr.T40.«s63.11553», "b/2", some 6⟩, ⟨UsLaw.Cfr.T40.«s63.11553», "b/3", some 7⟩, ⟨UsLaw.Cfr.T40.«s63.11553», "b/4", some 8⟩, ⟨UsLaw.Cfr.T40.«s63.11553», "b/5", some 9⟩, ⟨UsLaw.Cfr.T40.«s63.9», "h", some 35⟩, ⟨UsLaw.Cfr.T40.«s63.11545», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.11550», "b", some 4⟩, ⟨UsLaw.Cfr.T40.«s63.11551», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.11556», "", none⟩], quote := "You must submit the Notification of" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11553», "b/1", some 5⟩, rules := [{ kind := .duty, who := "owner or operator", what := "include minimization and enclosure certification in NOCS", refs := [⟨UsLaw.Cfr.T40.«s63.11553», "b", some 4⟩, ⟨UsLaw.Cfr.T40.«s63.11550», "a/1", some 1⟩], quote := "This facility will operate in a" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11553», "b/2", some 6⟩, rules := [{ kind := .duty, who := "owner or operator", what := "include depleted scrap purchase certification in NOCS", refs := [⟨UsLaw.Cfr.T40.«s63.11553», "b", some 4⟩, ⟨UsLaw.Cfr.T40.«s63.11550», "a/2", some 2⟩], quote := "This facility agrees to purchase only" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11553», "b/3", some 7⟩, rules := [{ kind := .duty, who := "owner or operator", what := "include management practices plan certification in NOCS", refs := [⟨UsLaw.Cfr.T40.«s63.11553», "b", some 4⟩, ⟨UsLaw.Cfr.T40.«s63.11550», "a/3", some 3⟩], quote := "This facility has prepared and will" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11553», "b/4", some 8⟩, rules := [{ kind := .duty, who := "owner or operator", what := "include prior performance test certification in NOCS", cond := ["certifying compliance based on previous test"], scope := "existing affected source at large foundry", refs := [⟨UsLaw.Cfr.T40.«s63.11553», "b", some 4⟩, ⟨UsLaw.Cfr.T40.«s63.11550», "b", some 4⟩, ⟨UsLaw.Cfr.T40.«s63.11551», "b", some 1⟩], quote := "This facility complies with § 63.11550(b)" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11553», "b/5", some 9⟩, rules := [{ kind := .duty, who := "owner or operator", what := "include bag leak detection system certification in NOCS", cond := ["owner or operator installs bag leak detection systems"], refs := [⟨UsLaw.Cfr.T40.«s63.11553», "b", some 4⟩, ⟨UsLaw.Cfr.T40.«s63.11552», "b/3", some 6⟩, ⟨UsLaw.Cfr.T40.«s63.11552», "c", some 7⟩], quote := "This facility has installed a bag" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11553», "c", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11553», "c/1", some 11⟩, rules := [{ kind := .duty, who := "owner or operator", what := "keep copy of notifications and supporting documentation", refs := [⟨UsLaw.Cfr.T40.«s63.11553», "c", some 10⟩, ⟨UsLaw.Cfr.T40.«s63.10», "b/2/xiv", some 31⟩], quote := "you must keep a copy of" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11553», "c/2", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11553», "c/2/i", some 13⟩, rules := [{ kind := .duty, who := "owner or operator", what := "keep records identifying covered furnaces and documenting monthly inspection procedures", refs := [⟨UsLaw.Cfr.T40.«s63.11553», "c", some 10⟩, ⟨UsLaw.Cfr.T40.«s63.11553», "c/2", some 12⟩, ⟨UsLaw.Cfr.T40.«s63.11550», "", none⟩], quote := "records must identify each melting furnace" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11553», "c/2/ii", some 14⟩, rules := [{ kind := .duty, who := "owner or operator", what := "keep records documenting purchase of depleted scrap and alloy specs", refs := [⟨UsLaw.Cfr.T40.«s63.11553», "c", some 10⟩, ⟨UsLaw.Cfr.T40.«s63.11553», "c/2", some 12⟩], quote := "Records documenting that you purchased only" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11553», "c/3", some 15⟩, rules := [{ kind := .duty, who := "owner or operator", what := "keep records of tests, inspections, and monitoring data", refs := [⟨UsLaw.Cfr.T40.«s63.11553», "c", some 10⟩, ⟨UsLaw.Cfr.T40.«s63.11553», "c/3/i", some 16⟩, ⟨UsLaw.Cfr.T40.«s63.11553», "c/3/ii", some 17⟩, ⟨UsLaw.Cfr.T40.«s63.11553», "c/3/iii", some 18⟩, ⟨UsLaw.Cfr.T40.«s63.11553», "c/3/iv", some 19⟩, ⟨UsLaw.Cfr.T40.«s63.11553», "c/3/v", some 20⟩, ⟨UsLaw.Cfr.T40.«s63.11553», "c/3/vi", some 21⟩, ⟨UsLaw.Cfr.T40.«s63.11551», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.11552», "", none⟩], quote := "You must keep the records of" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11553», "c/3/i", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11553», "c/3/ii", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11553», "c/3/iii", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11553», "c/3/iv", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11553», "c/3/v", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11553», "c/3/vi", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11553», "c/4", some 22⟩, rules := [{ kind := .duty, who := "owner or operator", what := "maintain records documenting facility melts under 6,000 tpy nonferrous metal", amt := "6,000 tpy", scope := "small foundry not subject to § 63.11550(b)", refs := [⟨UsLaw.Cfr.T40.«s63.11553», "c", some 10⟩, ⟨UsLaw.Cfr.T40.«s63.11550», "b", some 4⟩], quote := "you must maintain records to document" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11553», "c/5", some 23⟩, rules := [{ kind := .duty, who := "owner or operator", what := "keep bag leak detection output, adjustment, and alarm records", cond := ["using bag leak detection system"], refs := [⟨UsLaw.Cfr.T40.«s63.11553», "c", some 10⟩, ⟨UsLaw.Cfr.T40.«s63.11553», "c/5/i", some 24⟩, ⟨UsLaw.Cfr.T40.«s63.11553», "c/5/ii", some 25⟩, ⟨UsLaw.Cfr.T40.«s63.11553», "c/5/iii", some 26⟩], quote := "you must keep the records specified" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11553», "c/5/i", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11553», "c/5/ii", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11553», "c/5/iii", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11553», "d", some 27⟩, rules := [{ kind := .duty, who := "owner or operator", what := "keep records readily available for 5 years with 2 years onsite", when := "5 years total, 2 years onsite", refs := [⟨UsLaw.Cfr.T40.«s63.10», "b/1", some 11⟩], quote := "you must keep each record for" },
-        { kind := .permission, who := "owner or operator", what := "keep records offsite for remaining 3 years", when := "remaining 3 years", quote := "You may keep the records offsite" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11553», "e", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11553», "e/1", some 29⟩, rules := [{ kind := .duty, who := "owner or operator", what := "submit semiannual compliance report", cond := ["deviation occurs during semiannual period"], when := "postmarked by July 31 or January 31", refs := [⟨UsLaw.Cfr.T40.«s63.11553», "e", some 28⟩, ⟨UsLaw.Cfr.T40.«s63.11553», "e/2", some 30⟩, ⟨UsLaw.Cfr.T40.«s63.11545», "", none⟩], quote := "you must submit a compliance report" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11553», "e/2", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11553», "e/2/i", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11553», "e/2/ii", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11553», "e/2/iii", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11553», "e/2/iv", some 34⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34] }
-
-noncomputable def c_s63_11555 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11555»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11555», "", none⟩, rules := [{ kind := .effect, who := "General Provisions in §§ 63.1 through 63.16", what := "apply as shown in Table 1 to subpart ZZZZZZ", refs := [⟨UsLaw.Cfr.T40.«s63.1», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.16», "", none⟩], quote := "Table 1 to this subpart shows" }] }],
-    worded := [none] }
-
-noncomputable def c_s63_11556 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11556»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11556», "", none⟩, rules := [{ kind := .definition, who := "Aluminum foundry", what := "facility melting aluminum and pouring into molds for complex castings", quote := "" },
-        { kind := .definition, who := "Aluminum foundry HAP", what := "compound of Be, Cd, Pb, Mn, Ni, or elemental form", quote := "" },
-        { kind := .definition, who := "Annual copper and other nonferrous foundry metal melt capacity", what := "lower of melt operation capacity or maximum permitted rate", scope := "new affected sources", quote := "" },
-        { kind := .definition, who := "Annual copper and other nonferrous foundry metal melt production", what := "quantity of copper and nonferrous metal melted calendar year", scope := "existing affected sources", quote := "" },
-        { kind := .definition, who := "Annual metal melt capacity", what := "lower of metal melting operation capacity or permitted rate", scope := "new affected sources", quote := "" },
-        { kind := .definition, who := "Annual metal melt production", what := "quantity of metal melted at foundry in calendar year", scope := "existing affected sources", quote := "" },
-        { kind := .definition, who := "Bag leak detection system", what := "system continuously monitoring relative PM loadings in exhaust", quote := "" },
-        { kind := .definition, who := "Copper foundry", what := "facility melting copper/alloys and pouring into complex molds", quote := "" },
-        { kind := .definition, who := "Copper foundry HAP", what := "compound of lead, manganese, nickel, or elemental form", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11556», "1", some 0⟩, rules := [{ kind := .definition, who := "Deviation", what := "failing any requirement or obligation established by subpart", refs := [⟨UsLaw.Cfr.T40.«s63.11556», "2", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11556», "3", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11556», "2", some 1⟩, rules := [{ kind := .definition, who := "Deviation", what := "failing any operating permit term implementing this subpart", refs := [⟨UsLaw.Cfr.T40.«s63.11556», "1", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.11556», "3", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11556», "3", some 2⟩, rules := [{ kind := .definition, who := "Deviation", what := "failing emission limitation during startup, shutdown, or malfunction", refs := [⟨UsLaw.Cfr.T40.«s63.11556», "1", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.11556», "2", some 1⟩], quote := "" },
-        { kind := .definition, who := "Die casting", what := "operations under NAICS 331521 and 331522 introducing metal under pressure", quote := "" },
-        { kind := .definition, who := "Large foundry", what := "copper/nonferrous foundry with melt production or capacity >= 6,000 tons", amt := "6000 tons", quote := "" },
-        { kind := .definition, who := "Material containing aluminum foundry HAP", what := "material containing aluminum foundry HAP at specified weight thresholds", amt := "0.1%, 1.0%", quote := "" },
-        { kind := .definition, who := "Material containing copper foundry HAP", what := "material containing copper foundry HAP at specified weight thresholds", amt := "0.1%, 1.0%", quote := "" },
-        { kind := .definition, who := "Material containing other nonferrous foundry HAP", what := "material containing other nonferrous foundry HAP at specified weight thresholds", amt := "0.1%", quote := "" },
-        { kind := .definition, who := "Melting operations", what := "collection of furnaces used to melt metal to make castings", quote := "" },
-        { kind := .definition, who := "Other nonferrous foundry", what := "facility melting nonferrous metals other than Al/Cu for complex castings", quote := "" },
-        { kind := .definition, who := "Other nonferrous foundry HAP", what := "compound of chromium, lead, and nickel, or elemental form", quote := "" },
-        { kind := .definition, who := "Small foundry", what := "copper/nonferrous foundry with melt production or capacity < 6,000 tons", amt := "6000 tons", quote := "" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s63_11557 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11557»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11557», "a", some 0⟩, rules := [{ kind := .power, who := "EPA or delegated authority", what := "implement and enforce subpart", quote := "" },
-        { kind := .power, who := "State, local, or Tribal agency", what := "implement and enforce subpart", cond := ["EPA Administrator has delegated authority"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11557», "b", some 1⟩, rules := [{ kind := .effect, who := "Administrator of the U.S. EPA", what := "retain authorities in paragraph (c) upon delegation", refs := [⟨UsLaw.Cfr.T40.«s63.11557», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11557», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11557», "c/1", some 3⟩, rules := [{ kind := .power, who := "Administrator of the U.S. EPA", what := "approve alternatives under 63.11544, 63.11545, and 63.11550", refs := [⟨UsLaw.Cfr.T40.«s63.11544», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.11545», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.11550», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11557», "c/2", some 4⟩, rules := [{ kind := .power, who := "Administrator of the U.S. EPA", what := "approve alternative nonopacity emissions standard under 63.6(g)", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11557», "c/3", some 5⟩, rules := [{ kind := .power, who := "Administrator of the U.S. EPA", what := "approve major change to test method under 63.7(e)(2)(ii) and (f)", refs := [⟨UsLaw.Cfr.T40.«s63.7», "e/2/ii", some 60⟩, ⟨UsLaw.Cfr.T40.«s63.7», "f", some 69⟩, ⟨UsLaw.Cfr.T40.«s63.90», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11557», "c/4", some 6⟩, rules := [{ kind := .power, who := "Administrator of the U.S. EPA", what := "approve major change to monitoring under 63.8(f)", refs := [⟨UsLaw.Cfr.T40.«s63.90», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11557», "c/5", some 7⟩, rules := [{ kind := .power, who := "Administrator of the U.S. EPA", what := "approve waiver or major change to recordkeeping or reporting", refs := [⟨UsLaw.Cfr.T40.«s63.90», "a", some 0⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s63_11559 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11559»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11559», "a", some 0⟩, rules := [{ kind := .effect, who := "owner or operator", what := "become subject to subpart", cond := ["owns/operates asphalt processing/roofing area source"], refs := [⟨UsLaw.Cfr.T40.«s63.2», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11559», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11559», "b/1", some 2⟩, rules := [{ kind := .effect, who := "asphalt processing affected source", what := "consist of collection of all blowing stills at operation", refs := [⟨UsLaw.Cfr.T40.«s63.11566», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11559», "b/2", some 3⟩, rules := [{ kind := .effect, who := "asphalt roofing manufacturing affected source", what := "consist of collection of all asphalt coating equipment", refs := [⟨UsLaw.Cfr.T40.«s63.11566», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11559», "c", some 4⟩, rules := [{ kind := .exemption, who := "hot mix asphalt plant and built-up roof fabrication", what := "exempt from subpart", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11559», "d", some 5⟩, rules := [{ kind := .effect, who := "affected source", what := "deemed new affected source", cond := ["commenced construction or reconstruction after July 9, 2009"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11559», "e", some 6⟩, rules := [{ kind := .effect, who := "affected source", what := "deemed reconstructed", cond := ["meets criteria defined in 63.2"], refs := [⟨UsLaw.Cfr.T40.«s63.2», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11559», "f", some 7⟩, rules := [{ kind := .effect, who := "affected source", what := "deemed existing source", exc := ["new or reconstructed"], refs := [⟨UsLaw.Cfr.T40.«s63.11559», "d", some 5⟩, ⟨UsLaw.Cfr.T40.«s63.11559», "e", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11559», "g", some 8⟩, rules := [{ kind := .exemption, who := "research or laboratory facilities", what := "exempt from subpart", refs := [⟨UsLaw.Usc.T42.«s7412», "c/7", some 31⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11559», "h", some 9⟩, rules := [{ kind := .exemption, who := "owner or operator", what := "exempt from title V permitting obligation", exc := ["otherwise required to obtain permit under 70.3(a) or 71.3(a)"], refs := [⟨UsLaw.Cfr.T40.«s70.3», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s71.3», "a", some 0⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s63_11560 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11560»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11560», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or operator of existing affected source", what := "comply with applicable provisions in subpart", when := "no later than December 2, 2010", refs := [⟨UsLaw.Cfr.T40.«s63.11562», "g", some 34⟩], quote := "" },
-        { kind := .duty, who := "owner or operator of existing affected source", what := "demonstrate initial compliance", when := "within 180 calendar days after December 2, 2010", refs := [⟨UsLaw.Cfr.T40.«s63.11562», "g", some 34⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11560», "b", some 1⟩, rules := [{ kind := .duty, who := "owner or operator of new affected source", what := "comply with provisions in subpart", when := "on or before December 2, 2009 or upon startup", refs := [⟨UsLaw.Cfr.T40.«s63.11562», "h", some 35⟩], quote := "" },
-        { kind := .duty, who := "owner or operator of new affected source", what := "demonstrate initial compliance with emission limits", when := "within 180 days after December 2, 2009 or startup", refs := [⟨UsLaw.Cfr.T40.«s63.11562», "h", some 35⟩], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s63_11561 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11561»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11561», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or operator of asphalt processing operations", what := "meet emission limits in Table 1", scope := "asphalt processing operations", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11561», "b", some 1⟩, rules := [{ kind := .duty, who := "owner or operator of asphalt roofing manufacturing lines", what := "meet applicable emission limits in Table 2", scope := "asphalt roofing manufacturing lines", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11561», "c", some 2⟩, rules := [{ kind := .effect, who := "standards in subpart", what := "apply at all times", quote := "" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s63_11562 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11562»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11562», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11562», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11562», "a/1/i", some 2⟩, rules := [{ kind := .procedure, who := "owner or operator", what := "conduct emission tests using methods in Table 3", refs := [⟨UsLaw.Cfr.T40.«s63.11562», "a/1/ii", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11562», "a/1/ii", some 3⟩, rules := [{ kind := .procedure, who := "owner or operator", what := "use results of previously-conducted emission test under paragraph (d)", refs := [⟨UsLaw.Cfr.T40.«s63.11562», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T40.«s63.11562», "d", some 27⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11562», "a/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11562», "a/2/i", some 5⟩, rules := [{ kind := .procedure, who := "owner or operator", what := "establish parameter value/range using compliance test data", refs := [⟨UsLaw.Cfr.T40.«s63.11562», "a/2/ii", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11562», "a/2/ii", some 6⟩, rules := [{ kind := .procedure, who := "owner or operator", what := "establish parameter value/range using previously-conducted test data", refs := [⟨UsLaw.Cfr.T40.«s63.11562», "a/2/i", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11562», "b", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11562», "b/1", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11562», "b/1/i", some 9⟩, rules := [{ kind := .procedure, who := "owner or operator", what := "conduct emission tests using methods in Table 3", refs := [⟨UsLaw.Cfr.T40.«s63.11562», "b/1/ii", some 10⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11562», "b/1/ii", some 10⟩, rules := [{ kind := .procedure, who := "owner or operator", what := "use results of previously-conducted emission test under paragraph (d)", refs := [⟨UsLaw.Cfr.T40.«s63.11562», "b/1/i", some 9⟩, ⟨UsLaw.Cfr.T40.«s63.11562», "d", some 27⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11562», "b/2", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11562», "b/2/i", some 12⟩, rules := [{ kind := .procedure, who := "owner or operator", what := "establish oxidizer parameter value using compliance test data", refs := [⟨UsLaw.Cfr.T40.«s63.11562», "b/2/ii", some 13⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11562», "b/2/ii", some 13⟩, rules := [{ kind := .procedure, who := "owner or operator", what := "establish oxidizer parameter value using previous test data", refs := [⟨UsLaw.Cfr.T40.«s63.11562», "b/2/i", some 12⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11562», "b/3", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11562», "b/3/i", some 15⟩, rules := [{ kind := .procedure, who := "owner or operator", what := "establish parameter value/range using compliance test data", refs := [⟨UsLaw.Cfr.T40.«s63.11562», "b/3/ii", some 16⟩, ⟨UsLaw.Cfr.T40.«s63.11562», "b/3/iii", some 17⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11562», "b/3/ii", some 16⟩, rules := [{ kind := .procedure, who := "owner or operator", what := "establish parameter value/range using previous test data", refs := [⟨UsLaw.Cfr.T40.«s63.11562», "b/3/i", some 15⟩, ⟨UsLaw.Cfr.T40.«s63.11562», "b/3/iii", some 17⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11562», "b/3/iii", some 17⟩, rules := [{ kind := .procedure, who := "owner or operator", what := "establish parameter value/range using manufacturer specifications", refs := [⟨UsLaw.Cfr.T40.«s63.11562», "b/3/i", some 15⟩, ⟨UsLaw.Cfr.T40.«s63.11562», "b/3/ii", some 16⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11562», "c", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11562», "c/1", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11562», "c/1/i", some 20⟩, rules := [{ kind := .procedure, who := "owner or operator", what := "conduct emission tests using methods in Table 3", refs := [⟨UsLaw.Cfr.T40.«s63.11562», "c/1/ii", some 21⟩, ⟨UsLaw.Cfr.T40.«s63.11562», "c/1/iii", some 22⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11562», "c/1/ii", some 21⟩, rules := [{ kind := .procedure, who := "owner or operator", what := "use results of previously-conducted test under paragraph (d)", refs := [⟨UsLaw.Cfr.T40.«s63.11562», "c/1/i", some 20⟩, ⟨UsLaw.Cfr.T40.«s63.11562», "c/1/iii", some 22⟩, ⟨UsLaw.Cfr.T40.«s63.11562», "d", some 27⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11562», "c/1/iii", some 22⟩, rules := [{ kind := .procedure, who := "owner or operator", what := "use process knowledge and calculations under paragraph (e)", refs := [⟨UsLaw.Cfr.T40.«s63.11562», "c/1/i", some 20⟩, ⟨UsLaw.Cfr.T40.«s63.11562», "c/1/ii", some 21⟩, ⟨UsLaw.Cfr.T40.«s63.11562», "e", some 32⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11562», "c/2", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11562», "c/2/i", some 24⟩, rules := [{ kind := .procedure, who := "owner or operator", what := "establish parameter value/range using compliance test data", refs := [⟨UsLaw.Cfr.T40.«s63.11562», "c/2/ii", some 25⟩, ⟨UsLaw.Cfr.T40.«s63.11562», "c/2/iii", some 26⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11562», "c/2/ii", some 25⟩, rules := [{ kind := .procedure, who := "owner or operator", what := "establish parameter value/range using previous test data", refs := [⟨UsLaw.Cfr.T40.«s63.11562», "c/2/i", some 24⟩, ⟨UsLaw.Cfr.T40.«s63.11562», "c/2/iii", some 26⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11562», "c/2/iii", some 26⟩, rules := [{ kind := .procedure, who := "owner or operator", what := "establish parameter value/range using process knowledge and calculations", refs := [⟨UsLaw.Cfr.T40.«s63.11562», "c/2/i", some 24⟩, ⟨UsLaw.Cfr.T40.«s63.11562», "c/2/ii", some 25⟩, ⟨UsLaw.Cfr.T40.«s63.11562», "f", some 33⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11562», "d", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11562», "d/1", some 28⟩, rules := [{ kind := .effect, who := "previously-conducted emission test", what := "must have been conducted within last 5 years", refs := [⟨UsLaw.Cfr.T40.«s63.11562», "d", some 27⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11562», "d/2", some 29⟩, rules := [{ kind := .effect, who := "process", what := "must have had no changes since emission test", refs := [⟨UsLaw.Cfr.T40.«s63.11562», "d", some 27⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11562», "d/3", some 30⟩, rules := [{ kind := .effect, who := "previous emission test", what := "operating conditions and test methods must conform to subpart", refs := [⟨UsLaw.Cfr.T40.«s63.11562», "d", some 27⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11562», "d/4", some 31⟩, rules := [{ kind := .effect, who := "operating parameter data", what := "must have been recorded during the emission test", refs := [⟨UsLaw.Cfr.T40.«s63.11562», "d", some 27⟩, ⟨UsLaw.Cfr.T40.«s63.11562», "a/2/ii", some 6⟩, ⟨UsLaw.Cfr.T40.«s63.11562», "b/2/ii", some 13⟩, ⟨UsLaw.Cfr.T40.«s63.11562», "c/2/ii", some 25⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11562», "e", some 32⟩, rules := [{ kind := .duty, who := "owner or operator", what := "prepare documentation of data and assumptions calculating emissions", cond := ["using process knowledge and calculations for initial compliance"], refs := [⟨UsLaw.Cfr.T40.«s63.11562», "c/1/iii", some 22⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11562», "f", some 33⟩, rules := [{ kind := .duty, who := "owner or operator", what := "prepare documentation showing process parameters correlate to emissions", cond := ["using process knowledge and calculations to establish parameters"], refs := [⟨UsLaw.Cfr.T40.«s63.11562», "c/2/iii", some 26⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11562», "g", some 34⟩, rules := [{ kind := .duty, who := "owner or operator of existing source", what := "demonstrate initial compliance", when := "within 180 days after December 2, 2010", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11562», "h", some 35⟩, rules := [{ kind := .duty, who := "owner or operator of new source", what := "demonstrate initial compliance", when := "within 180 days after December 2, 2009 or startup", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11562», "h/i", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11562», "h/i/1", some 37⟩, rules := [{ kind := .duty, who := "owner or operator", what := "conduct tests manufacturing product generating greatest PAH and PM", refs := [⟨UsLaw.Cfr.T40.«s63.11562», "h/i", some 36⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11562», "h/i/2", some 38⟩, rules := [{ kind := .duty, who := "owner or operator", what := "conduct minimum three test runs under 63.7(e)(3)", refs := [⟨UsLaw.Cfr.T40.«s63.7», "e/3", some 63⟩, ⟨UsLaw.Cfr.T40.«s63.11562», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T40.«s63.11562», "b/1/i", some 9⟩, ⟨UsLaw.Cfr.T40.«s63.11562», "c/1/i", some 20⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11562», "i", some 39⟩, rules := [{ kind := .effect, who := "test run", what := "sampling time >= 90 mins or blow duration, volume >= 2.25 dscm", amt := "90 min, 2.25 dscm", scope := "asphalt processing operations", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11562», "ii", some 40⟩, rules := [{ kind := .effect, who := "test run", what := "sampling time >= 120 minutes and volume >= 3.00 dscm", amt := "120 min, 3.00 dscm", scope := "asphalt coating operations", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11562», "ii/i", some 41⟩, rules := [{ kind := .effect, who := "asphalt charging rate", what := "calculate asphalt charging rate P = (Vd)/(K' Θ)", scope := "asphalt processing operations", refs := [⟨UsLaw.Cfr.T40.«s63.11562», "ii/ii", some 42⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11562», "ii/ii", some 42⟩, rules := [{ kind := .effect, who := "asphalt density", what := "calculate asphalt density d = K1 - K2Ti", scope := "asphalt processing operations", quote := "" },
-        { kind := .effect, who := "particulate matter emission rate", what := "calculate PM emission rate E = [(C)*(Q)/(P)*(K)]", scope := "Table 2 compliance", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42] }
-
-noncomputable def c_s63_11563 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11563»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11563», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or operator", what := "maintain established operating parameters", refs := [⟨UsLaw.Cfr.T40.«s63.11562», "a/2", some 4⟩, ⟨UsLaw.Cfr.T40.«s63.11562», "b/2", some 11⟩, ⟨UsLaw.Cfr.T40.«s63.11562», "b/3", some 14⟩, ⟨UsLaw.Cfr.T40.«s63.11562», "c/2", some 23⟩], quote := "maintain the operating parameters established under" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11563», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11563», "b/1", some 2⟩, rules := [{ kind := .duty, who := "owner or operator", what := "address CPMS probe or interface installation location in plan", cond := ["using control device to comply"], quote := "Installation of the CPMS probe or" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11563», "b/2", some 3⟩, rules := [{ kind := .duty, who := "owner or operator", what := "address performance and equipment specifications in plan", cond := ["using control device to comply"], quote := "Performance and equipment specifications for the" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11563», "b/3", some 4⟩, rules := [{ kind := .duty, who := "owner or operator", what := "address performance evaluation procedures and acceptance criteria in plan", cond := ["using control device to comply"], quote := "Performance evaluation procedures and acceptance criteria" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11563», "b/3/i", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11563», "b/3/i/A", some 6⟩, rules := [{ kind := .duty, who := "owner or operator", what := "address ongoing operation and maintenance procedures in plan", cond := ["using control device to comply"], refs := [⟨UsLaw.Cfr.T40.«s63.8», "c/1", some 17⟩], quote := "Ongoing operation and maintenance procedures in" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11563», "b/3/i/B", some 7⟩, rules := [{ kind := .duty, who := "owner or operator", what := "address ongoing data quality assurance procedures in plan", cond := ["using control device to comply"], quote := "Ongoing data quality assurance procedures in" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11563», "b/3/i/C", some 8⟩, rules := [{ kind := .duty, who := "owner or operator", what := "address ongoing recordkeeping and reporting procedures in plan", cond := ["using control device to comply"], refs := [⟨UsLaw.Cfr.T40.«s63.10», "c", some 33⟩], quote := "Ongoing recordkeeping and reporting procedures in" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11563», "c", some 9⟩, rules := [{ kind := .duty, who := "owner or operator", what := "install operate and maintain CPMS", cond := ["using control device to comply"], refs := [⟨UsLaw.Cfr.T40.«s63.11563», "c/1", some 10⟩, ⟨UsLaw.Cfr.T40.«s63.11563», "c/2", some 11⟩, ⟨UsLaw.Cfr.T40.«s63.11563», "c/3", some 15⟩], quote := "install, operate, and maintain a continuous" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11563», "c/1", some 10⟩, rules := [{ kind := .duty, who := "CPMS", what := "complete minimum one operation cycle per 15-minute period", quote := "complete a minimum of one cycle" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11563», "c/2", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11563», "c/2/i", some 12⟩, rules := [{ kind := .duty, who := "owner or operator", what := "have four successive cycles for valid hour data", quote := "Have a minimum of four successive" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11563», "c/2/ii", some 13⟩, rules := [{ kind := .duty, who := "owner or operator", what := "have valid data from three of four values", quote := "Have valid data from at least" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11563», "c/2/iii", some 14⟩, rules := [{ kind := .duty, who := "owner or operator", what := "determine 3-hour average of readings each operating day", exc := ["stated in paragraph (g) of this section"], refs := [⟨UsLaw.Cfr.T40.«s63.11563», "g", some 37⟩], quote := "Determine the 3-hour average of" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11563», "c/3", some 15⟩, rules := [{ kind := .duty, who := "owner or operator", what := "record results of CPMS inspection calibration and validation", quote := "record the results of each inspection," }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11563», "d", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11563», "d/1", some 17⟩, rules := [{ kind := .duty, who := "owner or operator", what := "locate temperature sensor in representative position", quote := "Locate the temperature sensor in a" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11563», "d/2", some 18⟩, rules := [{ kind := .duty, who := "owner or operator", what := "use sensor with specified minimum measurement sensitivity", cond := ["noncryogenic temperature range"], quote := "use a temperature sensor with a" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11563», "d/3", some 19⟩, rules := [{ kind := .duty, who := "owner or operator", what := "provide recorder sensitivity of at least 20 °F", cond := ["chart recorder is used"], amt := "20 °F", quote := "recorder sensitivity in the minor division" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11563», "d/4", some 20⟩, rules := [{ kind := .duty, who := "owner or operator", what := "perform temperature sensor accuracy check", when := "semiannually or following operating parameter deviation", refs := [⟨UsLaw.Cfr.T40.«s63.11563», "d/4/i", some 21⟩, ⟨UsLaw.Cfr.T40.«s63.11563», "d/4/ii", some 22⟩, ⟨UsLaw.Cfr.T40.«s63.11563», "d/4/iii", some 23⟩, ⟨UsLaw.Cfr.T40.«s63.11563», "d/4/iv", some 24⟩], quote := "Perform an accuracy check at least" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11563», "d/4/i", some 21⟩, rules := [{ kind := .procedure, who := "owner or operator", what := "perform accuracy check according to manufacturer documentation", quote := "According to the procedures in the" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11563», "d/4/ii", some 22⟩, rules := [{ kind := .procedure, who := "owner or operator", what := "perform accuracy check by comparing to redundant sensor", quote := "By comparing the sensor output to" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11563», "d/4/iii", some 23⟩, rules := [{ kind := .procedure, who := "owner or operator", what := "perform accuracy check by comparing to calibrated device", quote := "By comparing the sensor output to" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11563», "d/4/iv", some 24⟩, rules := [{ kind := .procedure, who := "owner or operator", what := "perform accuracy check by comparing to simulator", quote := "By comparing the sensor output to" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11563», "d/5", some 25⟩, rules := [{ kind := .duty, who := "owner or operator", what := "conduct accuracy checks or install new temperature sensor", when := "sensor exceeds maximum operating temperature range", quote := "Conduct accuracy checks any time the" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11563», "d/6", some 26⟩, rules := [{ kind := .duty, who := "owner or operator", what := "perform visual inspections of components", cond := ["redundant sensors are not used"], when := "quarterly or following operating parameter deviation", quote := "perform visual inspections of components if" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11563», "e", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11563», "e/1", some 28⟩, rules := [{ kind := .duty, who := "owner or operator", what := "locate pressure sensor to provide representative measurement", quote := "Locate the pressure sensor(s) in," }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11563», "e/2", some 29⟩, rules := [{ kind := .duty, who := "owner or operator", what := "use gauge or transducer meeting minimum sensitivity requirements", quote := "Use a gauge with a minimum" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11563», "e/3", some 30⟩, rules := [{ kind := .duty, who := "owner or operator", what := "check tap daily and perform accuracy check quarterly", when := "daily for tap; quarterly or after deviation", refs := [⟨UsLaw.Cfr.T40.«s63.11563», "e/3/i", some 31⟩, ⟨UsLaw.Cfr.T40.«s63.11563», "e/3/ii", some 32⟩], quote := "Check pressure tap for blockage daily." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11563», "e/3/i", some 31⟩, rules := [{ kind := .procedure, who := "owner or operator", what := "check accuracy according to manufacturer's procedures", quote := "According to the manufacturer's procedures; or" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11563», "e/3/ii", some 32⟩, rules := [{ kind := .procedure, who := "owner or operator", what := "check accuracy by comparing to redundant sensor", quote := "By comparing the sensor output to" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11563», "e/4", some 33⟩, rules := [{ kind := .duty, who := "owner or operator", what := "conduct calibration check or install new pressure sensor", when := "sensor exceeds maximum operating pressure range", quote := "Conduct calibration checks any time the" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11563», "e/5", some 34⟩, rules := [{ kind := .duty, who := "owner or operator", what := "perform leak check of components connections and wiring", when := "monthly or following operating parameter deviation", quote := "perform a leak check of all" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11563», "e/6", some 35⟩, rules := [{ kind := .duty, who := "owner or operator", what := "perform visible inspections on all components", cond := ["redundant sensors are not used"], when := "quarterly or following operating parameter deviation", quote := "perform visible inspections on all components" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11563», "f", some 36⟩, rules := [{ kind := .duty, who := "owner or operator", what := "install and operate CPMS measuring ESP voltage", refs := [⟨UsLaw.Cfr.T40.«s63.11563», "c/1", some 10⟩, ⟨UsLaw.Cfr.T40.«s63.11563», "c/2", some 11⟩, ⟨UsLaw.Cfr.T40.«s63.11563», "c/3", some 15⟩], quote := "install and operate a CPMS that" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11563», "g", some 37⟩, rules := [{ kind := .duty, who := "owner or operator", what := "develop and make available site-specific monitoring plan", cond := ["not using control device to comply"], quote := "develop and make available for inspection" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11563», "h", some 38⟩, rules := [{ kind := .duty, who := "owner or operator", what := "apply to Administrator for alternative monitoring plan approval", cond := ["using other parameters or means"], quote := "apply to the Administrator for approval" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11563», "i", some 39⟩, rules := [{ kind := .duty, who := "owner or operator", what := "operate and maintain affected source to minimize emissions", quote := "At all times the owner or" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11563», "j", some 40⟩, rules := [{ kind := .duty, who := "owner or operator", what := "conduct CPMS performance evaluation per monitoring plan", quote := "conduct a performance evaluation of each" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11563», "k", some 41⟩, rules := [{ kind := .duty, who := "owner or operator", what := "operate and maintain CPMS in continuous operation", quote := "operate and maintain the CPMS in" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41] }
-
-noncomputable def c_s63_11564 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11564»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11564», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11564», "a/1", some 1⟩, rules := [{ kind := .duty, who := "owner or operator", what := "submit notifications required under general provisions", refs := [⟨UsLaw.Cfr.T40.«s63.5», "b", some 3⟩, ⟨UsLaw.Cfr.T40.«s63.7», "b", some 11⟩, ⟨UsLaw.Cfr.T40.«s63.9», "b", some 7⟩, ⟨UsLaw.Cfr.T40.«s63.9», "c", some 27⟩, ⟨UsLaw.Cfr.T40.«s63.9», "d", some 28⟩, ⟨UsLaw.Cfr.T40.«s63.9», "e", some 29⟩, ⟨UsLaw.Cfr.T40.«s63.9», "g", some 31⟩, ⟨UsLaw.Cfr.T40.«s63.9», "h", some 35⟩], quote := "submit all of the notifications in" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11564», "a/2", some 2⟩, rules := [{ kind := .duty, who := "owner or operator", what := "submit Initial Notification for existing affected source", cond := ["existing affected source"], when := "within 120 days after trigger", refs := [⟨UsLaw.Cfr.T40.«s63.9», "b/2", some 12⟩], quote := "submit an Initial Notification not later" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11564», "a/3", some 3⟩, rules := [{ kind := .duty, who := "owner or operator", what := "submit Initial Notification for new affected source", cond := ["new affected source"], when := "within 120 days after subject", refs := [⟨UsLaw.Cfr.T40.«s63.9», "b/4", some 19⟩, ⟨UsLaw.Cfr.T40.«s63.9», "b/5", some 23⟩], quote := "submit an Initial Notification not later" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11564», "a/4", some 4⟩, rules := [{ kind := .duty, who := "owner or operator", what := "submit notification of intent for compliance test", when := "at least 60 calendar days before", refs := [⟨UsLaw.Cfr.T40.«s63.7», "b/1", some 12⟩], quote := "submit a notification of intent to" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11564», "a/5", some 5⟩, rules := [{ kind := .duty, who := "owner or operator", what := "submit Notification of Compliance Status with test results", when := "within 60 calendar days after test", refs := [⟨UsLaw.Cfr.T40.«s63.9», "h/2/ii", some 46⟩, ⟨UsLaw.Cfr.T40.«s63.10», "d/2", some 49⟩], quote := "submit a Notification of Compliance Status" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11564», "a/6", some 6⟩, rules := [{ kind := .duty, who := "owner or operator", what := "submit previously-conducted test data in lieu of test results", cond := ["using previous test data for documentation"], refs := [⟨UsLaw.Cfr.T40.«s63.11564», "a/5", some 5⟩], quote := "submit the test data in lieu" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11564», "b", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11564», "b/1", some 8⟩, rules := [{ kind := .duty, who := "owner or operator", what := "identify controlled units or process operating parameters", quote := "compliance report must identify the controlled" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11564», "b/2", some 9⟩, rules := [{ kind := .duty, who := "owner or operator", what := "include specified non-deviation information in compliance report", cond := ["no deviations from emission limitations"], refs := [⟨UsLaw.Cfr.T40.«s63.11564», "b/2/i", some 10⟩, ⟨UsLaw.Cfr.T40.«s63.11564», "b/2/ii", some 11⟩, ⟨UsLaw.Cfr.T40.«s63.11564», "b/2/iii", some 12⟩, ⟨UsLaw.Cfr.T40.«s63.11564», "b/2/iv", some 13⟩, ⟨UsLaw.Cfr.T40.«s63.11564», "b/2/v", some 14⟩], quote := "compliance report must contain the information" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11564», "b/2/i", some 10⟩, rules := [{ kind := .duty, who := "owner or operator", what := "include company name and address in report", quote := "Company name and address." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11564», "b/2/ii", some 11⟩, rules := [{ kind := .duty, who := "responsible official", what := "certify truth accuracy and completeness of compliance report", quote := "Statement by a responsible official with" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11564», "b/2/iii", some 12⟩, rules := [{ kind := .duty, who := "owner or operator", what := "include date and reporting period in report", quote := "Date of report and beginning and" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11564», "b/2/iv", some 13⟩, rules := [{ kind := .duty, who := "owner or operator", what := "include statement of no deviations during period", quote := "statement that there were no deviations" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11564», "b/2/v", some 14⟩, rules := [{ kind := .duty, who := "owner or operator", what := "include statement that CPMS was not out-of-control", cond := ["no periods CPMS out-of-control"], quote := "statement that there were no periods" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11564», "b/3", some 15⟩, rules := [{ kind := .duty, who := "owner or operator", what := "include deviation information in compliance report", refs := [⟨UsLaw.Cfr.T40.«s63.11564», "b/3/i", some 16⟩, ⟨UsLaw.Cfr.T40.«s63.11564», "b/3/ii", some 17⟩, ⟨UsLaw.Cfr.T40.«s63.11564», "b/3/iii", some 18⟩, ⟨UsLaw.Cfr.T40.«s63.11564», "b/3/iv", some 19⟩, ⟨UsLaw.Cfr.T40.«s63.11564», "b/3/v", some 20⟩, ⟨UsLaw.Cfr.T40.«s63.11564», "b/3/vi", some 21⟩, ⟨UsLaw.Cfr.T40.«s63.11564», "b/3/vii", some 22⟩, ⟨UsLaw.Cfr.T40.«s63.11564», "b/3/viii", some 23⟩, ⟨UsLaw.Cfr.T40.«s63.11564», "b/3/ix", some 24⟩, ⟨UsLaw.Cfr.T40.«s63.11564», "b/3/x", some 25⟩, ⟨UsLaw.Cfr.T40.«s63.11564», "b/3/xi", some 26⟩, ⟨UsLaw.Cfr.T40.«s63.11564», "b/3/xii", some 27⟩], quote := "include the information in paragraphs (b)(3)(i)" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11564», "b/3/i", some 16⟩, rules := [{ kind := .duty, who := "owner or operator", what := "include deviation start and stop dates and times", quote := "date and time that each deviation" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11564», "b/3/ii", some 17⟩, rules := [{ kind := .duty, who := "owner or operator", what := "include CPMS inoperative date and time", exc := ["zero and high-level checks"], quote := "date and time that each CPMS" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11564», "b/3/iii", some 18⟩, rules := [{ kind := .duty, who := "owner or operator", what := "include CPMS out-of-control date time duration and information", quote := "date, time and duration that each" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11564», "b/3/iv", some 19⟩, rules := [{ kind := .duty, who := "owner or operator", what := "include deviation dates times and SSM status", quote := "date and time that each deviation started and stopped, and" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11564», "b/3/v", some 20⟩, rules := [{ kind := .duty, who := "owner or operator", what := "include total deviation duration and operating percentage", quote := "summary of the total duration of" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11564», "b/3/vi", some 21⟩, rules := [{ kind := .duty, who := "owner or operator", what := "include breakdown of total deviation duration causes", quote := "breakdown of the total duration of" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11564», "b/3/vii", some 22⟩, rules := [{ kind := .duty, who := "owner or operator", what := "include summary of CPMS downtime duration and percentage", quote := "summary of the total duration of CPMS downtime" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11564», "b/3/viii", some 23⟩, rules := [{ kind := .duty, who := "owner or operator", what := "include identification of each monitored air pollutant", quote := "identification of each air pollutant that" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11564», "b/3/ix", some 24⟩, rules := [{ kind := .duty, who := "owner or operator", what := "include brief description of process units", quote := "brief description of the process units." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11564», "b/3/x", some 25⟩, rules := [{ kind := .duty, who := "owner or operator", what := "include brief description of CPMS", quote := "brief description of the CPMS." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11564», "b/3/xi", some 26⟩, rules := [{ kind := .duty, who := "owner or operator", what := "include date of latest CPMS certification or audit", quote := "date of the latest CPMS certification" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11564», "b/3/xii", some 27⟩, rules := [{ kind := .duty, who := "owner or operator", what := "include description of CPMS or control changes", quote := "description of any changes in CPMS" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11564», "b/4", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11564», "b/4/i", some 29⟩, rules := [{ kind := .duty, who := "owner or operator", what := "span first compliance report over first calendar half", refs := [⟨UsLaw.Cfr.T40.«s63.11560», "", none⟩], quote := "first compliance report must cover the" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11564», "b/4/ii", some 30⟩, rules := [{ kind := .duty, who := "owner or operator", what := "postmark or deliver first report by specified date", when := "no later than July 31/Jan 31", refs := [⟨UsLaw.Cfr.T40.«s63.11560», "", none⟩], quote := "first compliance report must be postmarked" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11564», "b/4/iii", some 31⟩, rules := [{ kind := .duty, who := "owner or operator", what := "cover semiannual reporting periods in subsequent reports", quote := "subsequent compliance report must cover the" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11564», "b/4/iv", some 32⟩, rules := [{ kind := .duty, who := "owner or operator", what := "postmark or deliver subsequent reports by July 31 or January 31", when := "no later than July 31/Jan 31", quote := "subsequent compliance report must be postmarked" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11564», "c", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11564», "c/1", some 34⟩, rules := [{ kind := .duty, who := "owner or operator", what := "maintain copies of submitted notifications and reports", refs := [⟨UsLaw.Cfr.T40.«s63.10», "b/2/xiv", some 31⟩], quote := "copy of each notification and report" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11564», "c/2", some 35⟩, rules := [{ kind := .duty, who := "owner or operator", what := "maintain copies of emission tests and performance evaluations", refs := [⟨UsLaw.Cfr.T40.«s63.10», "b/2/viii", some 25⟩], quote := "Copies of emission tests used to" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11564», "c/3", some 36⟩, rules := [{ kind := .duty, who := "owner or operator", what := "maintain documentation showing required conditions for previous tests", cond := ["using previously-conducted emission test"], refs := [⟨UsLaw.Cfr.T40.«s63.11562», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T40.«s63.11562», "b/1/ii", some 10⟩, ⟨UsLaw.Cfr.T40.«s63.11562», "c/1/ii", some 21⟩, ⟨UsLaw.Cfr.T40.«s63.11564», "c/3/i", some 37⟩, ⟨UsLaw.Cfr.T40.«s63.11564», "c/3/ii", some 38⟩, ⟨UsLaw.Cfr.T40.«s63.11564», "c/3/iii", some 39⟩, ⟨UsLaw.Cfr.T40.«s63.11564», "c/3/iv", some 40⟩], quote := "Documentation that shows that the following" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11564», "c/3/i", some 37⟩, rules := [{ kind := .other, who := "condition", what := "test was conducted within last 5 years", quote := "test was conducted within the last" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11564», "c/3/ii", some 38⟩, rules := [{ kind := .other, who := "condition", what := "no changes made to process since emission test", quote := "No changes have been made to" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11564», "c/3/iii", some 39⟩, rules := [{ kind := .other, who := "condition", what := "conditions and test methods conform to subpart requirements", quote := "operating conditions and test methods used" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11564», "c/3/iv", some 40⟩, rules := [{ kind := .other, who := "condition", what := "parameter establishing data were recorded during emission test", refs := [⟨UsLaw.Cfr.T40.«s63.11562», "a/2/ii", some 6⟩, ⟨UsLaw.Cfr.T40.«s63.11562», "b/2/ii", some 13⟩, ⟨UsLaw.Cfr.T40.«s63.11562», "c/2/ii", some 25⟩], quote := "data used to establish the value" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11564», "c/4", some 41⟩, rules := [{ kind := .duty, who := "owner or operator", what := "maintain documentation identifying operating parameters and data", refs := [⟨UsLaw.Cfr.T40.«s63.11562», "a/2", some 4⟩, ⟨UsLaw.Cfr.T40.«s63.11562», "b/2", some 11⟩, ⟨UsLaw.Cfr.T40.«s63.11562», "b/3", some 14⟩, ⟨UsLaw.Cfr.T40.«s63.11562», "c/2", some 23⟩], quote := "Documentation that identifies the operating parameters" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11564», "c/5", some 42⟩, rules := [{ kind := .duty, who := "owner or operator", what := "maintain copies of manufacturers written performance specifications", refs := [⟨UsLaw.Cfr.T40.«s63.11562», "b/3/iii", some 17⟩], quote := "Copies of the written manufacturers performance" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11564», "c/6", some 43⟩, rules := [{ kind := .duty, who := "owner or operator", what := "maintain documentation of process knowledge and calculations", refs := [⟨UsLaw.Cfr.T40.«s63.11562», "e", some 32⟩], quote := "Documentation of the process knowledge and" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11564», "c/7", some 44⟩, rules := [{ kind := .duty, who := "owner or operator", what := "maintain documentation of process knowledge establishing parameters", refs := [⟨UsLaw.Cfr.T40.«s63.11562», "f", some 33⟩], quote := "Documentation of the process knowledge and engineering calculations used to establish" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11564», "c/8", some 45⟩, rules := [{ kind := .duty, who := "owner or operator", what := "maintain copy of site-specific monitoring plan", refs := [⟨UsLaw.Cfr.T40.«s63.11563», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11563», "g", some 37⟩], quote := "copy of the site-specific monitoring" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11564», "c/9", some 46⟩, rules := [{ kind := .duty, who := "owner or operator", what := "maintain copy of approved alternative monitoring plan", cond := ["applicable"], refs := [⟨UsLaw.Cfr.T40.«s63.11563», "h", some 38⟩], quote := "copy of the approved alternative" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11564», "c/10", some 47⟩, rules := [{ kind := .duty, who := "owner or operator", what := "maintain records of operating parameter values", quote := "Records of the operating parameter values" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47] }
-
-noncomputable def c_s63_11565 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11565»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11565», "", none⟩, rules := [{ kind := .duty, who := "owner or operator", what := "comply with General Provisions according to Table 5", quote := "comply with the requirements of the" }] }],
-    worded := [none] }
-
-noncomputable def c_s63_11566 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11566»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11566», "", none⟩, rules := [{ kind := .definition, who := "Asphalt coating equipment", what := "saturators coating mixers and coaters applying asphalt", quote := "Asphalt coating equipment means the saturators," },
-        { kind := .definition, who := "Asphalt flux", what := "organic residual material from distillation of crude oil", quote := "Asphalt flux means the organic residual" },
-        { kind := .definition, who := "Asphalt processing operation", what := "operation preparing asphalt flux at processing facilities", quote := "Asphalt processing operation means any operation" },
-        { kind := .definition, who := "Asphalt roofing manufacturing operation", what := "collection of equipment used to manufacture roofing products", quote := "Asphalt roofing manufacturing operation means the" },
-        { kind := .definition, who := "Blowing still", what := "equipment in which air is blown through asphalt", quote := "Blowing still means the equipment in" },
-        { kind := .definition, who := "Built-up roofing operations", what := "operations in on-site assembly of roofing system components", quote := "Built-up roofing operations means operations" },
-        { kind := .definition, who := "Coater", what := "equipment used to apply amended asphalt to substrate", quote := "Coater means the equipment used to" },
-        { kind := .definition, who := "Coating mixer", what := "equipment mixing coating asphalt and mineral stabilizer", quote := "Coating mixer means the equipment used" },
-        { kind := .definition, who := "Hot-mix asphalt operation", what := "operations mixing asphalt cement and aggregates for paving", quote := "Hot-mix asphalt operation means operations" },
-        { kind := .definition, who := "Particulate matter (PM)", what := "material determined gravimetrically using EPA Method 5A", quote := "Particulate matter (PM) means, for" },
-        { kind := .definition, who := "Responsible official", what := "responsible official defined in 40 CFR 63.2", refs := [⟨UsLaw.Cfr.T40.«s63.2», "", none⟩], quote := "Responsible official is defined in § 63.2." },
-        { kind := .definition, who := "Saturator", what := "equipment used to impregnate substrate with asphalt", quote := "Saturator means the equipment used to" },
-        { kind := .definition, who := "Wet looper", what := "rollers following saturator providing absorption time", quote := "Wet looper means the series of" }] }],
-    worded := [none] }
-
-noncomputable def c_s63_11567 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11567»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11567», "a", some 0⟩, rules := [{ kind := .power, who := "EPA or delegated agency", what := "implement and enforce this subpart", quote := "subpart can be implemented and enforced" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11567», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11567», "b/1", some 2⟩, rules := [{ kind := .power, who := "Administrator", what := "approve alternatives to requirements", refs := [⟨UsLaw.Cfr.T40.«s63.11559», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.11560», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.11561», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.11562», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.11563», "", none⟩], quote := "Approval of alternatives to the requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11567», "b/2", some 3⟩, rules := [{ kind := .power, who := "Administrator", what := "approve major changes to test methods", refs := [⟨UsLaw.Cfr.T40.«s63.7», "e/2/ii", some 60⟩, ⟨UsLaw.Cfr.T40.«s63.7», "f", some 69⟩, ⟨UsLaw.Cfr.T40.«s63.90», "", none⟩], quote := "Approval of major changes to test" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11567», "b/3", some 4⟩, rules := [{ kind := .power, who := "Administrator", what := "approve major changes to monitoring", refs := [⟨UsLaw.Cfr.T40.«s63.90», "", none⟩], quote := "Approval of major changes to monitoring" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11567», "b/4", some 5⟩, rules := [{ kind := .power, who := "Administrator", what := "approve major changes to recordkeeping and reporting", refs := [⟨UsLaw.Cfr.T40.«s63.90», "", none⟩], quote := "Approval of major changes to recordkeeping" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s63_11579 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11579»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11579», "a", some 0⟩, rules := [{ kind := .effect, who := "person", what := "is subject to subpart AAAAAAA", cond := ["meeting conditions in paragraphs (a)(1) through (a)(3)"], refs := [⟨UsLaw.Cfr.T40.«s63.11579», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11579», "a/2", some 2⟩, ⟨UsLaw.Cfr.T40.«s63.11579», "a/3", some 3⟩], quote := "You are subject to this subpart" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11579», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11579», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11579», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11579», "b", some 4⟩, rules := [{ kind := .definition, who := "affected source", what := "all chemical preparations operations at qualifying facility", refs := [⟨UsLaw.Cfr.T40.«s63.11579», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.11588», "", none⟩], quote := "The affected source is all chemical preparations" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11579», "b/1", some 5⟩, rules := [{ kind := .definition, who := "existing affected source", what := "affected source whose construction commenced before August 5, 2009", refs := [⟨UsLaw.Cfr.T40.«s63.2», "", none⟩], quote := "affected source is existing if you commenced" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11579», "b/2", some 6⟩, rules := [{ kind := .definition, who := "new affected source", what := "affected source whose construction/reconstruction commenced on/after August 5, 2009", refs := [⟨UsLaw.Cfr.T40.«s63.2», "", none⟩], quote := "affected source is new if you commenced" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11579», "c", some 7⟩, rules := [{ kind := .duty, who := "owner or operator", what := "continue to meet subpart requirements", cond := ["operation becomes major source"], when := "on and after December 30, 2009", refs := [⟨UsLaw.Cfr.T40.«s63.2», "", none⟩], quote := "continue to meet the requirements of this" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11579», "d", some 8⟩, rules := [{ kind := .exemption, who := "research and development facilities", what := "exempt from subpart AAAAAAA", quote := "subpart does not apply to research and" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11579», "e", some 9⟩, rules := [{ kind := .exemption, who := "owner or operator", what := "exempt from part 70 or 71 permit", exc := ["otherwise required by law to obtain permit"], refs := [⟨UsLaw.Cfr.T40.«s70.3», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s71.3», "a", some 0⟩], quote := "exempt from the obligation to obtain a" },
-        { kind := .duty, who := "owner or operator", what := "continuously comply with subpart provisions", quote := "continuously comply with the provisions of this" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11579», "f", some 10⟩, rules := [{ kind := .exemption, who := "chemical preparations operations", what := "exempt from subpart AAAAAAA", cond := ["subject to subpart VVVVVV or CCCCCCC"], quote := "exempt from the requirements specified in this" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s63_11580 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11580»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11580», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or operator", what := "achieve compliance with applicable provisions", cond := ["owning or operating existing affected source"], when := "no later than December 30, 2010", quote := "achieve compliance with the applicable provisions in" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11580», "b", some 1⟩, rules := [{ kind := .duty, who := "owner or operator", what := "achieve compliance with subpart", cond := ["starting up new source on/before December 30, 2009"], when := "no later than December 30, 2009", quote := "achieve compliance with this subpart no later" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11580», "c", some 2⟩, rules := [{ kind := .duty, who := "owner or operator", what := "achieve compliance with subpart", cond := ["starting up new source after December 30, 2009"], when := "upon startup", quote := "achieve compliance with this subpart upon startup" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s63_11581 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11581»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11581», "", none⟩, rules := [{ kind := .duty, who := "owner or operator", what := "meet requirements in paragraph (a) or (b)", refs := [⟨UsLaw.Cfr.T40.«s63.11581», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.11581», "b", some 1⟩], quote := "You must meet one of the requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11581», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or operator", what := "meet emission standards and management practices", refs := [⟨UsLaw.Cfr.T40.«p63/app-Table-1-to-Subpart-AAAAAAA-of-Part-63», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.11584», "a", some 0⟩], quote := "meet one of the emission standards in" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11581», "b", some 1⟩, rules := [{ kind := .duty, who := "owner or operator", what := "demonstrate process vent PM <= 0.03 gr/dscf and meet practices", amt := "0.03 gr/dscf", refs := [⟨UsLaw.Cfr.T40.«s63.11584», "d", some 24⟩], quote := "demonstrate that the particulate matter concentration of" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s419.47», "", none⟩, rules := [{ kind := .duty, who := "new source introducing pollutants into POTW", what := "comply with 40 CFR part 403 and achieve PSNS limits", exc := ["/us/cfr/t40/s403.7 applies"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s419.47», "a", some 0⟩, rules := [{ kind := .duty, who := "new source introducing pollutants into POTW", what := "achieve specified standards on total refinery flow contribution", refs := [⟨UsLaw.Cfr.T40.«s419.46», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s419.46», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s419.47», "b", some 1⟩, rules := [{ kind := .duty, who := "new source introducing pollutants into POTW", what := "achieve total chromium standard on cooling tower discharge", amt := "1 mg/l standard", quote := "" }] }],
     worded := [none, some 0, some 1] }
 
-noncomputable def c_s63_11582 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11582»,
+noncomputable def c_s419_50 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s419.50»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11582», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or operator", what := "demonstrate initial compliance with Table 1 requirements", refs := [⟨UsLaw.Cfr.T40.«p63/app-Table-1-to-Subpart-AAAAAAA-of-Part-63», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.11582», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11582», "a/2", some 2⟩], quote := "demonstrate initial compliance with the emission reduction" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11582», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11582», "a/2", some 2⟩, rules := [{ kind := .duty, who := "owner or operator", what := "satisfy normal conditions, Table 3 methods, three runs", cond := ["using test results from past 5 years"], refs := [⟨UsLaw.Cfr.T40.«s63.11582», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T40.«s63.11582», "a/2/ii", some 4⟩, ⟨UsLaw.Cfr.T40.«s63.11582», "a/2/iii", some 5⟩], quote := "using the results of an emissions test" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11582», "a/2/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11582», "a/2/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11582», "a/2/iii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11582», "b", some 6⟩, rules := [{ kind := .duty, who := "owner or operator", what := "comply with paragraphs (b)(1)-(4) and include in NOCSR", cond := ["demonstrating compliance by emissions test"], refs := [⟨UsLaw.Cfr.T40.«s63.11582», "b/1", some 7⟩, ⟨UsLaw.Cfr.T40.«s63.11582», "b/2", some 8⟩, ⟨UsLaw.Cfr.T40.«s63.11582», "b/3", some 9⟩, ⟨UsLaw.Cfr.T40.«s63.11582», "b/4", some 10⟩, ⟨UsLaw.Cfr.T40.«s63.11585», "b/3", some 4⟩], quote := "follow the requirements specified in paragraphs (b)(1)" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11582», "b/1", some 7⟩, rules := [{ kind := .duty, who := "owner or operator", what := "conduct tests under normal operating conditions", quote := "conduct the tests under conditions that represent" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11582», "b/2", some 8⟩, rules := [{ kind := .duty, who := "owner or operator", what := "perform test using methods in Table 3", refs := [⟨UsLaw.Cfr.T40.«p63/app-Table-3-to-Subpart-AAAAAAA-of-Part-63», "", none⟩], quote := "perform the test using the methods specified" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11582», "b/3", some 9⟩, rules := [{ kind := .duty, who := "owner or operator", what := "conduct minimum three test runs for each test", refs := [⟨UsLaw.Cfr.T40.«s63.7», "e/3", some 63⟩], quote := "conduct a minimum of three separate test" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11582», "b/4", some 10⟩, rules := [{ kind := .duty, who := "owner or operator", what := "use specified formula to demonstrate PM removal efficiency", amt := "RE = [1 - (Ci - Co)/Ci] * 100", refs := [⟨UsLaw.Cfr.T40.«p63/app-Table-1-to-Subpart-AAAAAAA-of-Part-63», "", none⟩], quote := "use the following equation to demonstrate compliance" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11582», "c", some 11⟩, rules := [{ kind := .duty, who := "owner or operator", what := "include manufacturer performance guarantee information in NOCSR", cond := ["demonstrating compliance by manufacturer guarantee"], refs := [⟨UsLaw.Cfr.T40.«s63.11582», "c/1", some 12⟩, ⟨UsLaw.Cfr.T40.«s63.11582», "c/2", some 13⟩, ⟨UsLaw.Cfr.T40.«s63.11582», "c/3", some 14⟩, ⟨UsLaw.Cfr.T40.«s63.11585», "b/3", some 4⟩], quote := "include the following information in your NOCSR" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11582», "c/1", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11582», "c/2", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11582», "c/3", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11582», "d", some 15⟩, rules := [{ kind := .duty, who := "owner or operator", what := "include calculations and documentation in NOCSR", cond := ["demonstrating compliance by engineering calculations"], refs := [⟨UsLaw.Cfr.T40.«s63.11582», "d/1", some 16⟩, ⟨UsLaw.Cfr.T40.«s63.11582», "d/2", some 17⟩, ⟨UsLaw.Cfr.T40.«s63.11582», "d/3", some 18⟩, ⟨UsLaw.Cfr.T40.«s63.11582», "d/4", some 19⟩, ⟨UsLaw.Cfr.T40.«s63.11582», "d/5", some 20⟩, ⟨UsLaw.Cfr.T40.«s63.11585», "b/3", some 4⟩], quote := "calculations and supporting documentation must contain" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11582», "d/1", some 16⟩, rules := [{ kind := .duty, who := "owner or operator", what := "provide calculations and documentation of prior year raw materials", refs := [⟨UsLaw.Cfr.T40.«s63.11588», "", none⟩], quote := "Calculations and supporting documentation, such as delivery" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11582», "d/2", some 17⟩, rules := [{ kind := .duty, who := "owner or operator", what := "provide calculations and documentation of prior year products produced", refs := [⟨UsLaw.Cfr.T40.«s63.11588», "", none⟩], quote := "Calculations and supporting documentation, such as sales" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11582», "d/3", some 18⟩, rules := [{ kind := .duty, who := "owner or operator", what := "calculate uncontrolled atmospheric raw material losses Qi", refs := [⟨UsLaw.Cfr.T40.«s63.11582», "d/5", some 20⟩], quote := "Calculations and supporting documentation of raw material" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11582», "d/4", some 19⟩, rules := [{ kind := .duty, who := "owner or operator", what := "calculate captured target HAP PM Qo for prior year", refs := [⟨UsLaw.Cfr.T40.«s63.11582», "d/5", some 20⟩], quote := "Calculation and supporting documentation of quantities of" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11582», "d/5", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11582», "d/5/i", some 21⟩, rules := [{ kind := .procedure, who := "owner or operator", what := "calculate annual average PM removal efficiency RE", amt := "RE = [1 - (Qi - Qo)/Qi] * 100", refs := [⟨UsLaw.Cfr.T40.«s63.11582», "d/3", some 18⟩, ⟨UsLaw.Cfr.T40.«s63.11582», "d/4", some 19⟩, ⟨UsLaw.Cfr.T40.«p63/app-Table-1-to-Subpart-AAAAAAA-of-Part-63», "", none⟩], quote := "For emission reduction, use the results of" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11582», "d/5/ii", some 22⟩, rules := [{ kind := .procedure, who := "owner or operator", what := "calculate annual average PM concentration PC", amt := "PC = [Qi - Qo] * 7000 / (DCFM * MPY)", refs := [⟨UsLaw.Cfr.T40.«s63.11582», "d/3", some 18⟩, ⟨UsLaw.Cfr.T40.«s63.11582», "d/4", some 19⟩], quote := "For the 0.03 gr/dscf PM" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11582», "e", some 23⟩, rules := [{ kind := .duty, who := "owner or operator", what := "submit NOCSR information and maintain quarterly records", cond := ["certifying PM <= 0.03 gr/dscf"], amt := "0.03 gr/dscf", refs := [⟨UsLaw.Cfr.T40.«s63.11582», "e/1", some 24⟩, ⟨UsLaw.Cfr.T40.«s63.11582», "e/2", some 29⟩], quote := "certifying that the particulate matter concentration of" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11582», "e/1", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11582», "e/1/i", some 25⟩, rules := [{ kind := .duty, who := "responsible official", what := "provide signed certification statement in NOCSR", amt := "0.03 gr/dscf", refs := [⟨UsLaw.Cfr.T40.«s63.11585», "b/6", some 7⟩], quote := "A certification statement by the responsible official" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11582», "e/1/ii", some 26⟩, rules := [{ kind := .duty, who := "owner or operator", what := "include calculations for Qi and PC in NOCSR", refs := [⟨UsLaw.Cfr.T40.«s63.11582», "d/3", some 18⟩, ⟨UsLaw.Cfr.T40.«s63.11582», "d/5/ii", some 22⟩], quote := "Engineering calculations and supporting documentation containing:" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11582», "e/1/ii/A", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11582», "e/1/ii/B", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11582», "e/2", some 29⟩, rules := [{ kind := .duty, who := "owner or operator", what := "maintain quarterly raw material losses and PM concentration records", when := "for each subsequent calendar quarter", refs := [⟨UsLaw.Cfr.T40.«s63.11582», "d/3", some 18⟩, ⟨UsLaw.Cfr.T40.«s63.11582», "d/5/ii", some 22⟩], quote := "For each subsequent calendar quarter (i.e.," }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11582», "e/2/A", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11582», "e/2/B", some 31⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31] }
-
-noncomputable def c_s63_11583 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11583»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11583», "", none⟩, rules := [{ kind := .duty, who := "owner or operator", what := "use monitoring method under (a), (b), or (c)", refs := [⟨UsLaw.Cfr.T40.«s63.11583», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.11583», "b", some 3⟩, ⟨UsLaw.Cfr.T40.«s63.11583», "c", some 6⟩, ⟨UsLaw.Cfr.T40.«p63/app-Table-1-to-Subpart-AAAAAAA-of-Part-63», "", none⟩], quote := "use one of the monitoring methods described" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11583», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or operator", what := "install, operate, maintain bag leak detection system", cond := ["using bag leak detection system"], refs := [⟨UsLaw.Cfr.T40.«s63.11583», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11583», "a/2", some 2⟩], quote := "Operate a bag leak detection system with" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11583», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11583», "a/2", some 2⟩, rules := [{ kind := .duty, who := "owner or operator", what := "maintain and operate bag leak detection system properly", quote := "maintained and operated in a manner consistent" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11583», "b", some 3⟩, rules := [{ kind := .duty, who := "owner or operator", what := "install, operate, maintain control device parameter monitor", cond := ["using parameter monitor and alarm"], refs := [⟨UsLaw.Cfr.T40.«s63.11583», "b/1", some 4⟩, ⟨UsLaw.Cfr.T40.«s63.11583», "b/2", some 5⟩], quote := "Operate a control device parameter (such as" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11583», "b/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11583», "b/2", some 5⟩, rules := [{ kind := .duty, who := "owner or operator", what := "maintain and operate parameter monitor properly", quote := "maintained and operated in a manner consistent with good" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11583», "c", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11583», "c/1", some 7⟩, rules := [{ kind := .duty, who := "owner or operator", what := "establish and maintain site-specific parameter values", cond := ["using CPMS"], quote := "Establish and maintain site-specific control device" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11583», "c/2", some 8⟩, rules := [{ kind := .duty, who := "owner or operator", what := "operate CPMS during target HAP service", cond := ["using CPMS"], quote := "operate the continuous parameter monitoring system (CPMS)" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11583», "d", some 9⟩, rules := [{ kind := .duty, who := "owner or operator", what := "install, calibrate, operate, maintain CPMS", refs := [⟨UsLaw.Cfr.T40.«s63.11583», "d/1", some 10⟩, ⟨UsLaw.Cfr.T40.«s63.11583», "d/2", some 11⟩, ⟨UsLaw.Cfr.T40.«s63.11583», "d/3", some 12⟩, ⟨UsLaw.Cfr.T40.«s63.11583», "d/4", some 15⟩, ⟨UsLaw.Cfr.T40.«s63.11583», "d/5", some 18⟩], quote := "install, calibrate, operate, and maintain each" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11583», "d/1", some 10⟩, rules := [{ kind := .duty, who := "owner or operator", what := "maintain and operate CPMS properly", quote := "CPMS must be maintained and operated" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11583», "d/2", some 11⟩, rules := [{ kind := .duty, who := "owner or operator", what := "complete one CPMS cycle per 15-minute period", quote := "complete a minimum of one cycle of" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11583», "d/3", some 12⟩, rules := [{ kind := .duty, who := "owner or operator", what := "satisfy data requirements for 24-hour rolling average", refs := [⟨UsLaw.Cfr.T40.«s63.11583», "d/3/i", some 13⟩, ⟨UsLaw.Cfr.T40.«s63.11583», "d/3/ii", some 14⟩, ⟨UsLaw.Cfr.T40.«s63.11583», "c/2", some 8⟩], quote := "determine the 24-hour rolling average for" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11583», "d/3/i", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11583», "d/3/ii", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11583», "d/4", some 15⟩, rules := [{ kind := .duty, who := "owner or operator", what := "satisfy data requirements for averaging periods < 24 hours", refs := [⟨UsLaw.Cfr.T40.«s63.11583», "d/4/i", some 16⟩, ⟨UsLaw.Cfr.T40.«s63.11583», "d/4/ii", some 17⟩, ⟨UsLaw.Cfr.T40.«s63.11583», "c/2", some 8⟩], quote := "averaging periods of monitoring data from production" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11583», "d/4/i", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11583», "d/4/ii", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11583», "d/5", some 18⟩, rules := [{ kind := .duty, who := "owner or operator", what := "record CPMS calibration and validation results", quote := "record the results of each calibration and" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11583», "e", some 19⟩, rules := [{ kind := .duty, who := "owner or operator", what := "meet pressure device sensor, gauge, and check requirements", refs := [⟨UsLaw.Cfr.T40.«s63.11583», "b", some 3⟩, ⟨UsLaw.Cfr.T40.«s63.11583», "c", some 6⟩, ⟨UsLaw.Cfr.T40.«s63.11583», "e/1", some 20⟩, ⟨UsLaw.Cfr.T40.«s63.11583», "e/2", some 21⟩, ⟨UsLaw.Cfr.T40.«s63.11583», "e/3", some 22⟩, ⟨UsLaw.Cfr.T40.«s63.11583», "e/4", some 25⟩, ⟨UsLaw.Cfr.T40.«s63.11583», "e/5", some 26⟩, ⟨UsLaw.Cfr.T40.«s63.11583», "e/6", some 27⟩], quote := "For each pressure measurement device, you must" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11583», "e/1", some 20⟩, rules := [{ kind := .duty, who := "owner or operator", what := "locate pressure sensor for representative measurement", quote := "Locate the pressure sensor(s) in, or" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11583», "e/2", some 21⟩, rules := [{ kind := .duty, who := "owner or operator", what := "use specified minimum sensitivity gauge or transducer", amt := "0.12 kPa or 5%", quote := "Use a gauge with a minimum measurement" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11583», "e/3", some 22⟩, rules := [{ kind := .duty, who := "owner or operator", what := "check tap daily and perform quarterly accuracy checks", refs := [⟨UsLaw.Cfr.T40.«s63.11583», "e/3/i", some 23⟩, ⟨UsLaw.Cfr.T40.«s63.11583», "e/3/ii", some 24⟩], quote := "Check pressure tap for plugging daily." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11583», "e/3/i", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11583», "e/3/ii", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11583», "e/4", some 25⟩, rules := [{ kind := .duty, who := "owner or operator", what := "conduct calibration checks or replace exceeded sensor", quote := "Conduct calibration checks any time the sensor" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11583», "e/5", some 26⟩, rules := [{ kind := .duty, who := "owner or operator", what := "perform monthly leak, continuity, and mechanical checks", exc := ["redundant sensors are used"], when := "at least monthly or after deviation", quote := "perform a leak check of all components" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11583», "e/6", some 27⟩, rules := [{ kind := .duty, who := "owner or operator", what := "record plugging, accuracy, and calibration results", refs := [⟨UsLaw.Cfr.T40.«s63.11583», "e/3", some 22⟩, ⟨UsLaw.Cfr.T40.«s63.11583», "e/4", some 25⟩, ⟨UsLaw.Cfr.T40.«s63.11583», "e/5", some 26⟩, ⟨UsLaw.Cfr.T40.«s63.11585», "", none⟩], quote := "record the results of the plugging, accuracy" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11583», "f", some 28⟩, rules := [{ kind := .duty, who := "owner or operator", what := "develop and make available site-specific monitoring plan", refs := [⟨UsLaw.Cfr.T40.«s63.11583», "f/1", some 29⟩, ⟨UsLaw.Cfr.T40.«s63.11583», "f/2", some 30⟩, ⟨UsLaw.Cfr.T40.«s63.11583», "f/3", some 31⟩, ⟨UsLaw.Cfr.T40.«s63.11583», "f/4", some 32⟩, ⟨UsLaw.Cfr.T40.«s63.11583», "f/5", some 33⟩, ⟨UsLaw.Cfr.T40.«s63.11583», "f/6", some 34⟩, ⟨UsLaw.Cfr.T40.«s63.11583», "f/7", some 35⟩], quote := "develop and make available for inspection by" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11583», "f/1", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11583», "f/2", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11583», "f/3", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11583», "f/4", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11583», "f/5", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11583», "f/6", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11583», "f/7", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11583», "g", some 36⟩, rules := [{ kind := .duty, who := "owner or operator", what := "conduct monitoring system performance evaluation per plan", quote := "conduct a performance evaluation of each bag" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11583», "h", some 37⟩, rules := [{ kind := .duty, who := "owner or operator", what := "continuously operate monitoring system and collect data", quote := "operate and maintain each bag leak detection" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37] }
-
-noncomputable def c_s63_11584 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11584»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11584», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or operator", what := "conduct initial and ongoing inspection activities", refs := [⟨UsLaw.Cfr.T40.«s63.11584», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11584», "a/2", some 6⟩], quote := "you must demonstrate initial compliance" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11584», "a/1", some 1⟩, rules := [{ kind := .duty, who := "owner or operator", what := "inspect vent collection system and particulate control device", when := "no later than 180 days", refs := [⟨UsLaw.Cfr.T40.«s63.11584», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T40.«s63.11584», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T40.«s63.11584», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T40.«s63.11584», "a/1/iv", some 5⟩, ⟨UsLaw.Cfr.T40.«s63.11584», "b", some 16⟩], quote := "You must conduct an initial inspection" },
-        { kind := .duty, who := "owner or operator", what := "conduct initial inspection prior to startup", when := "prior to startup", quote := "must conduct an initial inspection prior to startup" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11584», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "owner or operator", what := "verify water flow and visually inspect ductwork and equipment", quote := "you must verify the presence of water flow" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11584», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "owner or operator", what := "visually inspect ductwork and dry particulate control unit", quote := "visually inspect the vent collection system ductwork" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11584», "a/1/iii", some 4⟩, rules := [{ kind := .exemption, who := "owner or operator", what := "internal inspection not required", cond := ["inspected within past 12 months", "maintenance resolved"], quote := "is not required if there is a record" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11584», "a/1/iv", some 5⟩, rules := [{ kind := .exemption, who := "owner or operator", what := "ductwork initial inspection not required", cond := ["unsafe or difficult to inspect"], quote := "that is unsafe or difficult to inspect is not required" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11584», "a/2", some 6⟩, rules := [{ kind := .duty, who := "owner or operator", what := "perform periodic inspections of vent and PM control device", refs := [⟨UsLaw.Cfr.T40.«s63.11584», "a/2/i", some 7⟩, ⟨UsLaw.Cfr.T40.«s63.11584», "a/2/ii", some 12⟩, ⟨UsLaw.Cfr.T40.«s63.11584», "b", some 16⟩], quote := "you must perform periodic inspections" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11584», "a/2/i", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11584», "a/2/i/A", some 8⟩, rules := [{ kind := .duty, who := "owner or operator", what := "conduct daily inspection verifying water flow", when := "daily", quote := "conduct a daily inspection to verify" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11584», "a/2/i/B", some 9⟩, rules := [{ kind := .duty, who := "owner or operator", what := "conduct monthly visual inspections for leaks", when := "monthly", quote := "conduct monthly visual inspections" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11584», "a/2/i/C", some 10⟩, rules := [{ kind := .duty, who := "owner or operator", what := "conduct internal inspections of wet control system", when := "every 12 months", quote := "every 12 months" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11584», "a/2/i/D", some 11⟩, rules := [{ kind := .duty, who := "owner or operator", what := "inspect unsafe or difficult ductwork only when safe", quote := "inspect ductwork that is unsafe or difficult" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11584», "a/2/ii", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11584», "a/2/ii/A", some 13⟩, rules := [{ kind := .duty, who := "owner or operator", what := "conduct monthly visual inspections for leaks", when := "monthly", quote := "conduct monthly visual inspections of the vent" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11584», "a/2/ii/B", some 14⟩, rules := [{ kind := .duty, who := "owner or operator", what := "conduct internal inspections of dry particulate control unit", when := "every 12 months", quote := "every 12 months" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11584», "a/2/ii/C", some 15⟩, rules := [{ kind := .duty, who := "owner or operator", what := "inspect unsafe or difficult ductwork only when safe", quote := "inspect ductwork that is unsafe or difficult" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11584», "b", some 16⟩, rules := [{ kind := .duty, who := "owner or operator", what := "record required inspection information", refs := [⟨UsLaw.Cfr.T40.«s63.11584», "b/1", some 17⟩, ⟨UsLaw.Cfr.T40.«s63.11584», "b/2", some 18⟩, ⟨UsLaw.Cfr.T40.«s63.11584», "b/3", some 19⟩, ⟨UsLaw.Cfr.T40.«s63.11584», "b/4", some 20⟩, ⟨UsLaw.Cfr.T40.«s63.11584», "b/5", some 21⟩, ⟨UsLaw.Cfr.T40.«s63.11584», "b/6", some 22⟩], quote := "You must record the information specified" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11584», "b/1", some 17⟩, rules := [{ kind := .other, who := "owner or operator", what := "record date, place, and time", refs := [⟨UsLaw.Cfr.T40.«s63.11584», "b", some 16⟩], quote := "The date, place, and time" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11584», "b/2", some 18⟩, rules := [{ kind := .other, who := "owner or operator", what := "record person conducting the activity", refs := [⟨UsLaw.Cfr.T40.«s63.11584», "b", some 16⟩], quote := "Person conducting the activity" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11584», "b/3", some 19⟩, rules := [{ kind := .other, who := "owner or operator", what := "record method of inspection", refs := [⟨UsLaw.Cfr.T40.«s63.11584», "b", some 16⟩], quote := "Method of inspection" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11584», "b/4", some 20⟩, rules := [{ kind := .other, who := "owner or operator", what := "record operating conditions during activity", refs := [⟨UsLaw.Cfr.T40.«s63.11584», "b", some 16⟩], quote := "Operating conditions during the activity" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11584», "b/5", some 21⟩, rules := [{ kind := .other, who := "owner or operator", what := "record results", refs := [⟨UsLaw.Cfr.T40.«s63.11584», "b", some 16⟩], quote := "Results; and" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11584», "b/6", some 22⟩, rules := [{ kind := .other, who := "owner or operator", what := "record description of correction actions taken", refs := [⟨UsLaw.Cfr.T40.«s63.11584», "b", some 16⟩], quote := "Description of any correction actions taken" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11584», "c", some 23⟩, rules := [{ kind := .duty, who := "owner or operator", what := "operate and maintain affected source minimizing emissions", quote := "operate and maintain any affected source" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11584», "d", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11584», "d/1", some 25⟩, rules := [{ kind := .duty, who := "owner or operator", what := "conduct initial visual inspection of ductwork for leaks", quote := "conduct an initial visual inspection of the vent" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11584», "d/2", some 26⟩, rules := [{ kind := .duty, who := "owner or operator", what := "conduct monthly visual inspections of ductwork for leaks", when := "monthly", quote := "conduct monthly visual inspections of the vent" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11584», "d/3", some 27⟩, rules := [{ kind := .duty, who := "owner or operator", what := "inspect unsafe or difficult ductwork only when safe", quote := "inspect ductwork that is unsafe or difficult" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11584», "d/4", some 28⟩, rules := [{ kind := .duty, who := "owner or operator", what := "record required information for each inspection", refs := [⟨UsLaw.Cfr.T40.«s63.11584», "d/4/i", some 29⟩, ⟨UsLaw.Cfr.T40.«s63.11584», "d/4/ii", some 30⟩, ⟨UsLaw.Cfr.T40.«s63.11584», "d/4/iii", some 31⟩, ⟨UsLaw.Cfr.T40.«s63.11584», "d/4/iv", some 32⟩], quote := "You must record the information specified" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11584», "d/4/i", some 29⟩, rules := [{ kind := .other, who := "owner or operator", what := "record date, place, and time", refs := [⟨UsLaw.Cfr.T40.«s63.11584», "d/4", some 28⟩], quote := "The date, place, and time" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11584», "d/4/ii", some 30⟩, rules := [{ kind := .other, who := "owner or operator", what := "record person conducting activity", refs := [⟨UsLaw.Cfr.T40.«s63.11584», "d/4", some 28⟩], quote := "Person conducting the activity" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11584», "d/4/iii", some 31⟩, rules := [{ kind := .other, who := "owner or operator", what := "record results", refs := [⟨UsLaw.Cfr.T40.«s63.11584», "d/4", some 28⟩], quote := "Results; and" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11584», "d/4/iv", some 32⟩, rules := [{ kind := .other, who := "owner or operator", what := "record description of correction actions taken", refs := [⟨UsLaw.Cfr.T40.«s63.11584», "d/4", some 28⟩], quote := "Description of any correction actions taken" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32] }
-
-noncomputable def c_s63_11585 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11585»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11585», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or operator", what := "meet General Provision notification, recordkeeping, and reporting requirements", quote := "You must meet the requirements of 40 CFR" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11585», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11585», "b/1", some 2⟩, rules := [{ kind := .duty, who := "owner or operator", what := "submit initial notification of applicability", refs := [⟨UsLaw.Cfr.T40.«s63.9», "b/2", some 12⟩], quote := "submit an initial notification of applicability" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11585», "b/2", some 3⟩, rules := [{ kind := .duty, who := "owner or operator", what := "submit notification of intent to conduct performance test", cond := ["electing to conduct performance test"], when := "at least 60 calendar days before", refs := [⟨UsLaw.Cfr.T40.«s63.7», "b/1", some 12⟩], quote := "submit a notification of intent" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11585», "b/3", some 4⟩, rules := [{ kind := .duty, who := "owner or operator", what := "submit notification of compliance status report", refs := [⟨UsLaw.Cfr.T40.«s63.9», "h/2/ii", some 46⟩], quote := "You must submit a NOCSR" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11585», "b/4", some 5⟩, rules := [{ kind := .duty, who := "owner or operator", what := "submit previously conducted test data in lieu of initial results", cond := ["using data from previously conducted performance test"], refs := [⟨UsLaw.Cfr.T40.«s63.11585», "b/3", some 4⟩], quote := "submit the test data in lieu" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11585», "b/5", some 6⟩, rules := [{ kind := .duty, who := "owner or operator", what := "provide results of initial management practices", refs := [⟨UsLaw.Cfr.T40.«s63.11584», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11584», "d/1", some 25⟩], quote := "provide the results of the initial management" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11585», "b/6", some 7⟩, rules := [{ kind := .duty, who := "owner or operator", what := "submit particulate matter concentration certification with NOCSR", refs := [⟨UsLaw.Cfr.T40.«s63.11585», "b/3", some 4⟩, ⟨UsLaw.Cfr.T40.«s63.11582», "e/1", some 24⟩], quote := "submit this certification in the NOCSR" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11585», "c", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11585», "c/1", some 9⟩, rules := [{ kind := .duty, who := "owner or operator", what := "submit compliance reports", quote := "You must submit compliance reports" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11585», "c/2", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11585», "c/2/i", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11585», "c/2/i/A", some 12⟩, rules := [{ kind := .procedure, who := "owner or operator", what := "first compliance report period with deviations", cond := ["deviations occur"], refs := [⟨UsLaw.Cfr.T40.«s63.11580», "", none⟩], quote := "The first compliance report must cover" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11585», "c/2/i/B", some 13⟩, rules := [{ kind := .duty, who := "owner or operator", what := "postmark or deliver first compliance report with deviations", cond := ["deviations occur"], when := "no later than July 31 or January 31", refs := [⟨UsLaw.Cfr.T40.«s63.11580», "", none⟩], quote := "postmarked or delivered no later than July 31" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11585», "c/2/i/C", some 14⟩, rules := [{ kind := .procedure, who := "owner or operator", what := "subsequent compliance report period with deviations", cond := ["deviations occur"], quote := "Each subsequent compliance report for a period" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11585», "c/2/i/D", some 15⟩, rules := [{ kind := .duty, who := "owner or operator", what := "postmark or deliver subsequent compliance report with deviations", cond := ["deviations occur"], when := "no later than July 31 or January 31", quote := "postmarked or delivered no later than July 31" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11585», "c/2/ii", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11585», "c/2/ii/A", some 17⟩, rules := [{ kind := .procedure, who := "owner or operator", what := "first compliance report period with no deviations", cond := ["no deviations occur"], refs := [⟨UsLaw.Cfr.T40.«s63.11580», "", none⟩], quote := "The first compliance report must cover the period" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11585», "c/2/ii/B", some 18⟩, rules := [{ kind := .duty, who := "owner or operator", what := "postmark or deliver first compliance report with no deviations", cond := ["no deviations occur"], when := "no later than January 31", refs := [⟨UsLaw.Cfr.T40.«s63.11580», "", none⟩], quote := "postmarked or delivered no later than January 31" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11585», "c/2/ii/C", some 19⟩, rules := [{ kind := .procedure, who := "owner or operator", what := "subsequent compliance report period with no deviations", cond := ["no deviations occur"], quote := "Each subsequent compliance report for a period" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11585», "c/2/ii/D", some 20⟩, rules := [{ kind := .duty, who := "owner or operator", what := "postmark or deliver subsequent compliance report with no deviations", cond := ["no deviations occur"], when := "no later than January 31", quote := "postmarked or delivered no later than January 31" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11585», "c/3", some 21⟩, rules := [{ kind := .duty, who := "owner or operator", what := "include required general information in compliance report", refs := [⟨UsLaw.Cfr.T40.«s63.11585», "c/3/i", some 22⟩, ⟨UsLaw.Cfr.T40.«s63.11585», "c/3/ii", some 23⟩, ⟨UsLaw.Cfr.T40.«s63.11585», "c/3/iii", some 24⟩, ⟨UsLaw.Cfr.T40.«s63.11585», "c/3/iv", some 25⟩, ⟨UsLaw.Cfr.T40.«s63.11585», "c/3/v", some 26⟩, ⟨UsLaw.Cfr.T40.«s63.11585», "c/3/vi", some 27⟩], quote := "compliance report must contain the following information" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11585», "c/3/i", some 22⟩, rules := [{ kind := .other, who := "owner or operator", what := "include company name and address", refs := [⟨UsLaw.Cfr.T40.«s63.11585», "c/3", some 21⟩], quote := "Company name and address" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11585», "c/3/ii", some 23⟩, rules := [{ kind := .other, who := "owner or operator", what := "include certification statement by responsible official", refs := [⟨UsLaw.Cfr.T40.«s63.11585», "c/3", some 21⟩], quote := "Statement by a responsible official" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11585», "c/3/iii", some 24⟩, rules := [{ kind := .other, who := "owner or operator", what := "include date and reporting period dates", refs := [⟨UsLaw.Cfr.T40.«s63.11585», "c/3", some 21⟩], quote := "Date of report and beginning and ending" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11585», "c/3/iv", some 25⟩, rules := [{ kind := .other, who := "owner or operator", what := "include statement of no deviations", cond := ["no deviations occurred"], refs := [⟨UsLaw.Cfr.T40.«s63.11585», "c/3", some 21⟩], quote := "statement that there were no deviations" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11585», "c/3/v", some 26⟩, rules := [{ kind := .other, who := "owner or operator", what := "include statement of no out-of-control CPMS periods", cond := ["CPMS used and no out-of-control periods"], refs := [⟨UsLaw.Cfr.T40.«s63.11585», "c/3", some 21⟩], quote := "statement that there were no periods" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11585», "c/3/vi", some 27⟩, rules := [{ kind := .other, who := "owner or operator", what := "include description of changes in monitoring, processes, or controls", refs := [⟨UsLaw.Cfr.T40.«s63.11585», "c/3", some 21⟩], quote := "description of any changes in monitoring systems" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11585», "c/4", some 28⟩, rules := [{ kind := .duty, who := "owner or operator", what := "report deviation information", refs := [⟨UsLaw.Cfr.T40.«s63.11585», "c/3/i", some 22⟩, ⟨UsLaw.Cfr.T40.«s63.11585», "c/3/ii", some 23⟩, ⟨UsLaw.Cfr.T40.«s63.11585», "c/3/iii", some 24⟩, ⟨UsLaw.Cfr.T40.«s63.11585», "c/4/i", some 29⟩, ⟨UsLaw.Cfr.T40.«s63.11585», "c/4/ii", some 30⟩, ⟨UsLaw.Cfr.T40.«s63.11585», "c/4/iii", some 31⟩, ⟨UsLaw.Cfr.T40.«s63.11585», "c/4/iv", some 32⟩, ⟨UsLaw.Cfr.T40.«s63.11585», "c/4/v", some 33⟩, ⟨UsLaw.Cfr.T40.«s63.11585», "c/4/vi", some 34⟩, ⟨UsLaw.Cfr.T40.«s63.11585», "c/4/vii", some 35⟩, ⟨UsLaw.Cfr.T40.«s63.11585», "c/4/viii", some 36⟩, ⟨UsLaw.Cfr.T40.«s63.11585», "c/4/ix", some 37⟩], quote := "you must include the information in paragraphs" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11585», "c/4/i", some 29⟩, rules := [{ kind := .other, who := "owner or operator", what := "report deviation start and stop dates and times", refs := [⟨UsLaw.Cfr.T40.«s63.11585», "c/4", some 28⟩], quote := "date and time that each deviation started" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11585», "c/4/ii", some 30⟩, rules := [{ kind := .other, who := "owner or operator", what := "report monitor inoperative dates and times", refs := [⟨UsLaw.Cfr.T40.«s63.11585», "c/4", some 28⟩], quote := "bag leak detector, parameter monitor, or CPMS" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11585», "c/4/iii", some 31⟩, rules := [{ kind := .other, who := "owner or operator", what := "report CPMS out-of-control date, time, and duration", cond := ["CPMS is used"], refs := [⟨UsLaw.Cfr.T40.«s63.11585», "c/4", some 28⟩], quote := "date, time and duration that each CPMS" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11585», "c/4/iv", some 32⟩, rules := [{ kind := .other, who := "owner or operator", what := "report summary of total deviation duration and operating percentage", refs := [⟨UsLaw.Cfr.T40.«s63.11585», "c/4", some 28⟩], quote := "total duration of the deviation during" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11585», "c/4/v", some 33⟩, rules := [{ kind := .other, who := "owner or operator", what := "report reasons for deviations", refs := [⟨UsLaw.Cfr.T40.«s63.11585», "c/4", some 28⟩], quote := "list of reasons for the deviations" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11585», "c/4/vi", some 34⟩, rules := [{ kind := .other, who := "owner or operator", what := "report summary of CPMS downtime duration and operating percentage", cond := ["CPMS is used"], refs := [⟨UsLaw.Cfr.T40.«s63.11585», "c/4", some 28⟩], quote := "total duration of CPMS downtime during" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11585», "c/4/vii", some 35⟩, rules := [{ kind := .other, who := "owner or operator", what := "report brief description of process units", refs := [⟨UsLaw.Cfr.T40.«s63.11585», "c/4", some 28⟩], quote := "brief description of the process units" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11585», "c/4/viii", some 36⟩, rules := [{ kind := .other, who := "owner or operator", what := "report brief description of monitor or CPMS", refs := [⟨UsLaw.Cfr.T40.«s63.11585», "c/4", some 28⟩], quote := "brief description of the bag leak detector" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11585», "c/4/ix", some 37⟩, rules := [{ kind := .other, who := "owner or operator", what := "report date of latest CPMS certification or audit", cond := ["CPMS is used"], refs := [⟨UsLaw.Cfr.T40.«s63.11585», "c/4", some 28⟩], quote := "date of the latest CPMS certification" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11585», "c/5", some 38⟩, rules := [{ kind := .permission, who := "owner or operator", what := "submit reports and notifications electronically", cond := ["acceptable to Administrator and owner or operator"], quote := "you may submit reports and notifications electronically" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11585», "d", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11585», "d/1", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11585», "d/1/i", some 41⟩, rules := [{ kind := .duty, who := "owner or operator", what := "keep copies of submitted notifications and reports", refs := [⟨UsLaw.Cfr.T40.«s63.10», "b/2/xiv", some 31⟩], quote := "copy of each notification and report" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11585», "d/1/ii", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11585», "d/1/ii/A", some 43⟩, rules := [{ kind := .duty, who := "owner or operator", what := "keep production records of target HAP processing", refs := [⟨UsLaw.Cfr.T40.«s63.11585», "d/1", some 40⟩], quote := "Production records showing the dates and times" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11585», "d/1/ii/B", some 44⟩, rules := [{ kind := .duty, who := "owner or operator", what := "keep material safety data sheets of processed materials", refs := [⟨UsLaw.Cfr.T40.«s63.11585», "d/1", some 40⟩], quote := "Material safety data sheets (MSDS) of target" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11585», "d/1/iii", some 45⟩, rules := [{ kind := .duty, who := "owner or operator", what := "keep performance test and evaluation records", refs := [⟨UsLaw.Cfr.T40.«s63.10», "b/2/viii", some 25⟩], quote := "Records of performance tests and performance evaluations" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11585», "d/1/iv", some 46⟩, rules := [{ kind := .duty, who := "owner or operator", what := "keep records of CPMS calibration checks and maintenance", cond := ["CPMS used"], refs := [⟨UsLaw.Cfr.T40.«s63.10», "b/2/x", some 27⟩, ⟨UsLaw.Cfr.T40.«s63.10», "b/2/xi", some 28⟩], quote := "calibration checks and adjustments and maintenance performed" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11585», "d/1/v", some 47⟩, rules := [{ kind := .duty, who := "owner or operator", what := "keep records of CPMS", refs := [⟨UsLaw.Cfr.T40.«s63.10», "c", some 33⟩, ⟨UsLaw.Cfr.T40.«s63.11583», "d/5", some 18⟩], quote := "Records of CPMS as required" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11585», "d/1/vi", some 48⟩, rules := [{ kind := .duty, who := "owner or operator", what := "keep records of inspections and pressure measurement device checks", refs := [⟨UsLaw.Cfr.T40.«s63.11584», "b", some 16⟩, ⟨UsLaw.Cfr.T40.«s63.11583», "e/6", some 27⟩], quote := "Records of all inspections as required" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11585», "d/1/vii", some 49⟩, rules := [{ kind := .duty, who := "owner or operator", what := "keep records of site-specific monitoring plan", refs := [⟨UsLaw.Cfr.T40.«s63.11583», "f", some 28⟩], quote := "Records of the site-specific monitoring plan" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11585», "d/1/viii", some 50⟩, rules := [{ kind := .duty, who := "owner or operator", what := "keep records of control device manufacturing specifications and recommendations", quote := "Records of particulate control device manufacturing specifications" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11585», "d/2", some 51⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11585», "d/2/i", some 52⟩, rules := [{ kind := .procedure, who := "owner or operator", what := "keep records in form suitable and readily available", refs := [⟨UsLaw.Cfr.T40.«s63.10», "b/1", some 11⟩], quote := "in a form suitable and readily available" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11585», "d/2/ii", some 53⟩, rules := [{ kind := .duty, who := "owner or operator", what := "retain each record for 5 years", when := "5 years following recorded action", refs := [⟨UsLaw.Cfr.T40.«s63.10», "b/1", some 11⟩], quote := "keep each record for 5 years" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11585», "d/2/iii", some 54⟩, rules := [{ kind := .duty, who := "owner or operator", what := "retain records onsite for 2 years and offsite for 3", when := "onsite for 2 years", refs := [⟨UsLaw.Cfr.T40.«s63.10», "b/1", some 11⟩], quote := "keep each record onsite for at least" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11585», "d/3", some 55⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11585», "d/3/i", some 56⟩, rules := [{ kind := .duty, who := "owner or operator", what := "maintain initial certification statement and documentation records", refs := [⟨UsLaw.Cfr.T40.«s63.11585», "b/6", some 7⟩], quote := "Records of the initial certification statement" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11585», "d/3/ii", some 57⟩, rules := [{ kind := .duty, who := "owner or operator", what := "maintain ductwork inspection records", refs := [⟨UsLaw.Cfr.T40.«s63.11584», "d/4", some 28⟩], quote := "Records of ductwork inspections specified" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11585», "d/3/iii", some 58⟩, rules := [{ kind := .duty, who := "owner or operator", what := "maintain quarterly losses and PM concentration calculations records", refs := [⟨UsLaw.Cfr.T40.«s63.11582», "e/2", some 29⟩], quote := "quarterly raw material losses to the atmosphere" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58] }
-
-noncomputable def c_s63_11586 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11586»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11586», "a", some 0⟩, rules := [{ kind := .power, who := "EPA or delegated authority", what := "implement and enforce subpart", quote := "can be implemented and enforced by" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11586», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11586», "b/1", some 2⟩, rules := [{ kind := .power, who := "Administrator", what := "retain authority to approve alternatives to specified subpart requirements", refs := [⟨UsLaw.Cfr.T40.«s63.11579», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.11580», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.11581», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.11582», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.11583», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.11584», "", none⟩], quote := "Approval of alternatives to the requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11586», "b/2", some 3⟩, rules := [{ kind := .power, who := "Administrator", what := "retain authority to approve major changes to test methods", refs := [⟨UsLaw.Cfr.T40.«s63.7», "e/2/ii", some 60⟩, ⟨UsLaw.Cfr.T40.«s63.7», "f", some 69⟩, ⟨UsLaw.Cfr.T40.«s63.90», "", none⟩], quote := "Approval of major changes to test methods" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11586», "b/3", some 4⟩, rules := [{ kind := .power, who := "Administrator", what := "retain authority to approve major changes to monitoring", refs := [⟨UsLaw.Cfr.T40.«s63.90», "", none⟩], quote := "Approval of major changes to monitoring" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11586», "b/4", some 5⟩, rules := [{ kind := .power, who := "Administrator", what := "retain authority to approve major changes to recordkeeping and reporting", refs := [⟨UsLaw.Cfr.T40.«s63.90», "", none⟩], quote := "Approval of major changes to recordkeeping" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s63_11587 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11587»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11587», "", none⟩, rules := [{ kind := .duty, who := "owner or operator", what := "comply with General Provisions", quote := "You must comply with the requirements" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s419.50», "", none⟩, rules := [{ kind := .effect, who := "subpart D provisions", what := "apply to discharges from facilities producing petroleum products via specified processes", quote := "" }] }],
     worded := [none] }
 
-noncomputable def c_s63_11588 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11588»,
+noncomputable def c_s419_51 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s419.51»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11588», "", none⟩, rules := [{ kind := .definition, who := "Chemical preparation", what := "target HAP-containing product or intermediate under NAICS 325998", quote := "Chemical preparation means a target HAP-containing" },
-        { kind := .definition, who := "Chemical preparations facility", what := "facility-wide collection of chemical preparation operations", quote := "Chemical preparations facility means any facility-wide" },
-        { kind := .definition, who := "Chemical preparations operation", what := "collection of equipment used to manufacture chemical preparations", quote := "Chemical preparations operation means the collection" },
-        { kind := .definition, who := "Deviation", what := "failure to meet requirement, term, condition, or emission limit", refs := [⟨UsLaw.Cfr.T40.«s63.11588», "1", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.11588», "2", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11588», "3", some 2⟩], quote := "Deviation means any instance in which" },
-        { kind := .definition, who := "In target HAP service", what := "equipment containing, contacting, or processing target HAP materials", quote := "" },
-        { kind := .definition, who := "Leak", what := "break in integrity causing visible emissions, liquids, or residue", quote := "" },
-        { kind := .definition, who := "Process vent stream", what := "gas stream from target HAP equipment at vent or inlet", quote := "" },
-        { kind := .definition, who := "Research and development equipment", what := "equipment primary purpose R&D under supervision, not commercial sale", quote := "" },
-        { kind := .definition, who := "Responsible official", what := "designated corporate officer, partner, owner, or public ranking official", refs := [⟨UsLaw.Cfr.T40.«s63.11588», "4", some 3⟩], quote := "" },
-        { kind := .definition, who := "Target HAP", what := "metal compounds for chromium, lead, manganese, and nickel", quote := "" },
-        { kind := .definition, who := "Target HAP-containing", what := "materials containing threshold levels of target HAP", quote := "" },
-        { kind := .definition, who := "Unsafe or difficult to inspect", what := "equipment elevated over two meters or inaccessible safely", quote := "" },
-        { kind := .definition, who := "Vent collection system", what := "hoods, enclosures, ductwork and fans removing particulate emissions", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11588», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11588», "2", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11588», "3", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11588», "4", some 3⟩, rules := [{ kind := .definition, who := "responsible official", what := "principal executive officer or ranking official", scope := "for a public agency", quote := "Either a principal executive officer or" },
-        { kind := .definition, who := "target HAP", what := "metal compounds for chromium, lead, manganese, and nickel", quote := "Target HAP means metal compounds for" },
-        { kind := .definition, who := "target HAP-containing", what := "raw materials, intermediates, or products containing target HAP", quote := "Target HAP-containing means raw materials" },
-        { kind := .effect, who := "material", what := "deemed target HAP-containing", cond := ["Cr(VI), Pb, Ni >= 0.1% or Mn, Cr(III) >= 1.0%"], quote := "is considered to be target HAP-containing" },
-        { kind := .procedure, who := "owner or operator", what := "determine target HAP content from manufacturer formulation data", quote := "Target HAP content is shown in" },
-        { kind := .definition, who := "unsafe or difficult to inspect", what := "cannot be inspected safely or without elevating >2 meters", quote := "Unsafe or difficult to inspect means" },
-        { kind := .definition, who := "vent collection system", what := "hoods, enclosures, ductwork and fans removing particulate emissions", quote := "Vent collection system means hoods, enclosures" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s63_11599 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11599»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11599», "a", some 0⟩, rules := [{ kind := .effect, who := "facility", what := "subject to subpart if paints and allied products manufacturing area source", refs := [⟨UsLaw.Cfr.T40.«s63.11607», "", none⟩], quote := "You are subject to this subpart" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11599», "b", some 1⟩, rules := [{ kind := .definition, who := "affected source", what := "all paints and allied products manufacturing processes using HAP materials", refs := [⟨UsLaw.Cfr.T40.«s63.11607», "", none⟩], quote := "The affected source consists of all" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11599», "b/1", some 2⟩, rules := [{ kind := .definition, who := "existing affected source", what := "affected source where construction or reconstruction commenced before June 1, 2009", quote := "An affected source is existing if" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11599», "b/2", some 3⟩, rules := [{ kind := .definition, who := "new affected source", what := "affected source where construction or reconstruction commenced on or after June 1, 2009", quote := "An affected source is new if" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11599», "b/3", some 4⟩, rules := [{ kind := .effect, who := "facility", what := "becomes affected source upon commencing processing, using, or generating HAP materials", refs := [⟨UsLaw.Cfr.T40.«s63.11607», "", none⟩], quote := "A facility becomes an affected source" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11599», "c", some 5⟩, rules := [{ kind := .exemption, who := "owner or operator", what := "exempt from part 70 or 71 operating permit requirement", exc := ["required to permit under 40 CFR 70.3(a) or 71.3(a)"], refs := [⟨UsLaw.Cfr.T40.«s70.3», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s71.3», "a", some 0⟩], quote := "You are exempt from the obligation" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11599», "d", some 6⟩, rules := [{ kind := .effect, who := "affected source", what := "no longer subject to subpart if HAP operations cease permanently", quote := "An affected source is no longer subject" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11599», "e", some 7⟩, rules := [{ kind := .exemption, who := "research and development facilities", what := "standards of this subpart do not apply", quote := "The standards of this subpart do not" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s63_11600 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11600»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11600», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or operator", what := "achieve compliance with subpart provisions", when := "by December 3, 2012", quote := "you must achieve compliance with the applicable" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11600», "b", some 1⟩, rules := [{ kind := .duty, who := "owner or operator", what := "achieve compliance with subpart provisions", when := "by December 3, 2009, or upon startup", quote := "you must achieve compliance with the applicable" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11600», "c", some 2⟩, rules := [{ kind := .duty, who := "owner or operator", what := "achieve compliance with subpart provisions", when := "by date HAP processing commences", refs := [⟨UsLaw.Cfr.T40.«s63.11599», "b/3", some 4⟩, ⟨UsLaw.Cfr.T40.«s63.11600», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.11600», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11607», "", none⟩], quote := "achieve compliance with the applicable provisions" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s63_11601 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11601»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11601», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11601», "a/1", some 1⟩, rules := [{ kind := .duty, who := "owner or operator", what := "add dry pigments and operate capture system to minimize fugitive emissions", scope := "each new and existing affected source", quote := "You must add the dry pigments" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11601», "a/2", some 2⟩, rules := [{ kind := .duty, who := "owner or operator", what := "capture particulate emissions and route to control device during pigment addition", exc := ["solids are in paste, slurry, or liquid form"], scope := "each new and existing affected source", refs := [⟨UsLaw.Cfr.T40.«s63.11601», "a/6", some 11⟩], quote := "You must capture particulate emissions and" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11601», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11601», "a/3/i", some 4⟩, rules := [{ kind := .duty, who := "owner or operator", what := "capture emissions and route to control device during dry pigment addition", scope := "each new and existing affected source", refs := [⟨UsLaw.Cfr.T40.«s63.11601», "a/6", some 11⟩], quote := "Capture particulate emissions and route them" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11601», "a/3/ii", some 5⟩, rules := [{ kind := .duty, who := "owner or operator", what := "add pigments and solids to grinding and milling only in liquid-like form", scope := "each new and existing affected source", quote := "Add pigments and other solids that contain" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11601», "a/4", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11601», "a/4/i", some 7⟩, rules := [{ kind := .duty, who := "owner or operator", what := "capture emissions and route to control device during grinding and milling", scope := "each new and existing affected source", refs := [⟨UsLaw.Cfr.T40.«s63.11601», "a/5", some 10⟩], quote := "Capture particulate emissions and route them" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11601», "a/4/ii", some 8⟩, rules := [{ kind := .duty, who := "owner or operator", what := "fully enclose grinding and milling equipment during grinding and milling", scope := "each new and existing affected source", quote := "Fully enclose the grinding and milling" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11601», "a/4/iii", some 9⟩, rules := [{ kind := .duty, who := "owner or operator", what := "ensure pigments and solids are in solution during grinding and milling", scope := "each new and existing affected source", quote := "Ensure that the pigments and solids" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11601», "a/5", some 10⟩, rules := [{ kind := .prohibition, who := "owner or operator", what := "exhaust visible emissions exceeding 10-percent opacity from particulate control device", exc := ["control devices do not vent to atmosphere"], scope := "each new and existing affected source", quote := "visible emissions from the particulate control" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11601», "a/6", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11601», "b", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11601», "b/1", some 13⟩, rules := [{ kind := .duty, who := "owner or operator", what := "equip covered process and storage vessels with conforming covers or lids", exc := ["process vessels are mixing vessels"], scope := "each new and existing affected source", refs := [⟨UsLaw.Cfr.T40.«s63.11601», "b/1/i", some 14⟩, ⟨UsLaw.Cfr.T40.«s63.11601», "b/1/ii", some 15⟩, ⟨UsLaw.Cfr.T40.«s63.11601», "b/1/iii", some 16⟩], quote := "Process and storage vessels that store" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11601», "b/1/i", some 14⟩, rules := [{ kind := .duty, who := "owner or operator", what := "ensure vessel covers do not warp or move during manufacturing", scope := "each new and existing affected source", quote := "covers or lids can be of" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11601», "b/1/ii", some 15⟩, rules := [{ kind := .duty, who := "owner or operator", what := "maintain cover contact along at least 90 percent of vessel rim", amt := ">= 90% contact", scope := "each new and existing affected source", quote := "covers or lids must maintain contact" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11601», "b/1/iii", some 16⟩, rules := [{ kind := .duty, who := "owner or operator", what := "maintain covers or lids in good condition", scope := "each new and existing affected source", quote := "covers or lids must be maintained" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11601», "b/2", some 17⟩, rules := [{ kind := .duty, who := "owner or operator", what := "equip mixing vessels with covers that completely cover vessel", exc := ["safe clearance of mixer shaft necessary"], scope := "each new and existing affected source", quote := "Mixing vessels that store or process" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11601», "b/3", some 18⟩, rules := [{ kind := .duty, who := "owner or operator", what := "keep vessels storing or processing benzene or methylene chloride covered", exc := ["sampling, adding/removing materials, or vessel is empty"], scope := "each new and existing affected source", refs := [⟨UsLaw.Cfr.T40.«s63.11601», "b/3/i", some 19⟩, ⟨UsLaw.Cfr.T40.«s63.11601», "b/3/ii", some 20⟩], quote := "All vessels that store or process" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11601», "b/3/i", some 19⟩, rules := [{ kind := .effect, who := "vessel", what := "empty if all removable materials have been removed by common practices", quote := "All materials containing benzene or methylene" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11601», "b/3/ii", some 20⟩, rules := [{ kind := .effect, who := "vessel", what := "empty if residue <= 2.5 cm depth or <= 3% capacity", amt := "<= 2.5 cm or <= 3%", quote := "No more than 2.5 centimeters" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11601», "b/4", some 21⟩, rules := [{ kind := .duty, who := "owner or operator", what := "minimize and clean up leaks and spills within 1 hour", when := "no longer than 1 hour", scope := "each new and existing affected source", quote := "Leaks and spills of materials containing" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11601», "b/5", some 22⟩, rules := [{ kind := .duty, who := "owner or operator", what := "keep rags or solvent materials in closed container", scope := "each new and existing affected source", quote := "Rags or other materials that use" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
-
-noncomputable def c_s63_11602 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11602»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11602», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11602», "a/1", some 1⟩, rules := [{ kind := .duty, who := "owner or operator", what := "conduct initial control device inspection and Method 203C test, and record", when := "<= 180 days after compliance date, or prior", refs := [⟨UsLaw.Cfr.T40.«s63.11602», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T40.«s63.11602», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T40.«s63.11602», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T40.«s63.11602», "a/1/iv", some 5⟩, ⟨UsLaw.Cfr.T40.«s63.11602», "b", some 18⟩], quote := "You must conduct an initial inspection" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11602», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "owner or operator", what := "verify water flow, inspect ductwork, equipment, and interior for wet systems", quote := "verify the presence of water flow" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11602», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "owner or operator", what := "inspect ductwork, control unit, and interior for dry systems", quote := "visually inspect the system ductwork and" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11602», "a/1/iii", some 4⟩, rules := [{ kind := .exemption, who := "owner or operator", what := "initial internal inspection not required if inspected within past 12 months", quote := "initial inspection of the internal components" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11602», "a/1/iv", some 5⟩, rules := [{ kind := .duty, who := "owner or operator", what := "conduct 3-run Method 203C test and take corrective action if failing", refs := [⟨UsLaw.Cfr.T40.«s63.11601», "a", some 0⟩], quote := "conduct a visible emission test consisting" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11602», "a/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11602», "a/2/i", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11602», "a/2/i/A", some 8⟩, rules := [{ kind := .duty, who := "owner or operator", what := "inspect wet particulate control system daily to verify water flow", quote := "conduct a daily inspection to verify" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11602», "a/2/i/B", some 9⟩, rules := [{ kind := .duty, who := "owner or operator", what := "inspect flexible ductwork weekly for leaks", quote := "conduct weekly visual inspections of any" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11602», "a/2/i/C", some 10⟩, rules := [{ kind := .duty, who := "owner or operator", what := "inspect rigid ductwork and wet system interior every 12 months", quote := "interior of the wet control system" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11602», "a/2/ii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11602», "a/2/ii/A", some 12⟩, rules := [{ kind := .duty, who := "owner or operator", what := "inspect flexible ductwork weekly for leaks", quote := "conduct weekly visual inspections of any flexible" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11602», "a/2/ii/B", some 13⟩, rules := [{ kind := .duty, who := "owner or operator", what := "inspect rigid ductwork and dry unit interior every 12 months", quote := "inspections of the rigid, stationary ductwork" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11602», "a/2/iii", some 14⟩, rules := [{ kind := .duty, who := "owner or operator", what := "conduct 5-minute Method 22 determination quarterly, and Method 203C if visible", refs := [⟨UsLaw.Cfr.T40.«s63.11602», "a/2/iii/A", some 15⟩, ⟨UsLaw.Cfr.T40.«s63.11602», "a/2/iii/B", some 16⟩, ⟨UsLaw.Cfr.T40.«s63.11602», "a/2/iii/C", some 17⟩, ⟨UsLaw.Cfr.T40.«s63.11601», "a/5", some 10⟩], quote := "conduct a 5-minute visual determination" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11602», "a/2/iii/A", some 15⟩, rules := [{ kind := .duty, who := "owner or operator", what := "take corrective action and retest Method 203C every 15 days until compliant", refs := [⟨UsLaw.Cfr.T40.«s63.11601», "a/5", some 10⟩], quote := "take corrective action and retest using" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11602», "a/2/iii/B", some 16⟩, rules := [{ kind := .duty, who := "owner or operator", what := "prepare deviation report for Method 203C opacity exceedances", refs := [⟨UsLaw.Cfr.T40.«s63.11603», "b/3", some 17⟩, ⟨UsLaw.Cfr.T40.«s63.11601», "a/5", some 10⟩], quote := "prepare a deviation report in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11602», "a/2/iii/C", some 17⟩, rules := [{ kind := .duty, who := "owner or operator", what := "resume visual determinations 3 months after previous visual determination", refs := [⟨UsLaw.Cfr.T40.«s63.11602», "a/2/iii", some 14⟩], quote := "resume the visible determinations of emissions" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11602», "b", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11602», "b/1", some 19⟩, rules := [{ kind := .duty, who := "owner or operator", what := "record date, place, and time of inspection and testing", refs := [⟨UsLaw.Cfr.T40.«s63.11602», "b", some 18⟩], quote := "The date, place, and time;" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11602», "b/2", some 20⟩, rules := [{ kind := .duty, who := "owner or operator", what := "record person conducting inspection or testing activity", refs := [⟨UsLaw.Cfr.T40.«s63.11602», "b", some 18⟩], quote := "Person conducting the activity;" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11602», "b/3", some 21⟩, rules := [{ kind := .duty, who := "owner or operator", what := "record technique or method used", refs := [⟨UsLaw.Cfr.T40.«s63.11602», "b", some 18⟩], quote := "Technique or method used;" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11602», "b/4", some 22⟩, rules := [{ kind := .duty, who := "owner or operator", what := "record operating conditions during activity", refs := [⟨UsLaw.Cfr.T40.«s63.11602», "b", some 18⟩], quote := "Operating conditions during the activity;" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11602», "b/5", some 23⟩, rules := [{ kind := .duty, who := "owner or operator", what := "record results of activity", refs := [⟨UsLaw.Cfr.T40.«s63.11602», "b", some 18⟩], quote := "Results; and" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11602», "b/6", some 24⟩, rules := [{ kind := .duty, who := "owner or operator", what := "record description of corrective actions taken", refs := [⟨UsLaw.Cfr.T40.«s63.11602», "b", some 18⟩], quote := "Description of correction actions taken." }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
-
-noncomputable def c_s63_11603 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11603»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11603», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or operator", what := "submit notifications in paragraphs (a)(1) and (2)", refs := [⟨UsLaw.Cfr.T40.«s63.11603», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11603», "a/2", some 5⟩], quote := "submit the notifications identified in paragraphs" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11603», "a/1", some 1⟩, rules := [{ kind := .duty, who := "owner or operator", what := "submit initial notification of applicability", cond := ["source is existing affected source"], when := "by June 1, 2010 or 120 days after subpart applies", refs := [⟨UsLaw.Cfr.T40.«s63.9», "b/2", some 12⟩, ⟨UsLaw.Cfr.T40.«s63.11603», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T40.«s63.11603», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T40.«s63.11603», "a/1/iii", some 4⟩], quote := "submit an initial notification of applicability" },
-        { kind := .duty, who := "owner or operator", what := "submit initial notification of applicability", cond := ["source is new affected source"], when := "by 180 days after startup, 120 days, or June 1, 2010", refs := [⟨UsLaw.Cfr.T40.«s63.9», "b/2", some 12⟩, ⟨UsLaw.Cfr.T40.«s63.11603», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T40.«s63.11603», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T40.«s63.11603», "a/1/iii", some 4⟩], quote := "submit an initial notification of applicability required" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11603», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11603», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11603», "a/1/iii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11603», "a/2", some 5⟩, rules := [{ kind := .duty, who := "owner or operator", what := "submit Notification of Compliance Status", cond := ["source is existing affected source"], when := "by June 3, 2013", refs := [⟨UsLaw.Cfr.T40.«s63.9», "h", some 35⟩, ⟨UsLaw.Cfr.T40.«s63.11603», "a/2/i", some 6⟩, ⟨UsLaw.Cfr.T40.«s63.11603», "a/2/ii", some 7⟩], quote := "submit a Notification of Compliance Status in accordance" },
-        { kind := .duty, who := "owner or operator", what := "submit Notification of Compliance Status", cond := ["source is new affected source"], when := "within 180 days after startup or June 1, 2010", refs := [⟨UsLaw.Cfr.T40.«s63.11603», "a/2/i", some 6⟩, ⟨UsLaw.Cfr.T40.«s63.11603», "a/2/ii", some 7⟩], quote := "submit a Notification of Compliance Status within 180 days" },
-        { kind := .duty, who := "owner or operator", what := "submit Notification of Compliance Status", cond := ["source becomes affected under § 63.11599(b)(3) after compliance date"], when := "within 180 days of commencing processing HAP", refs := [⟨UsLaw.Cfr.T40.«s63.11599», "b/3", some 4⟩, ⟨UsLaw.Cfr.T40.«s63.11600», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.11600», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11607», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.11603», "a/2/i", some 6⟩, ⟨UsLaw.Cfr.T40.«s63.11603», "a/2/ii", some 7⟩], quote := "submit a Notification of Compliance Status within 180 days of" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11603», "a/2/i", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11603», "a/2/ii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11603», "b", some 8⟩, rules := [{ kind := .duty, who := "owner or operator", what := "prepare annual compliance certification report", refs := [⟨UsLaw.Cfr.T40.«s63.11603», "b/1", some 9⟩, ⟨UsLaw.Cfr.T40.«s63.11603», "b/2", some 13⟩, ⟨UsLaw.Cfr.T40.«s63.11603», "b/3", some 17⟩], quote := "prepare an annual compliance certification report" },
-        { kind := .duty, who := "owner or operator", what := "submit annual compliance certification report with deviation report", cond := ["deviation occurred"], refs := [⟨UsLaw.Cfr.T40.«s63.11603», "b/3", some 17⟩], quote := "annual compliance certification report must be submitted" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11603», "b/1", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11603», "b/1/i", some 10⟩, rules := [{ kind := .procedure, who := "owner or operator", what := "cover first annual period from compliance date through December 31", scope := "first annual report", quote := "cover the first annual reporting period" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11603», "b/1/ii", some 11⟩, rules := [{ kind := .procedure, who := "owner or operator", what := "cover annual reporting period from January 1 through December 31", scope := "subsequent annual reports", quote := "cover the annual reporting period from January 1" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11603», "b/1/iii", some 12⟩, rules := [{ kind := .duty, who := "owner or operator", what := "prepare annual report and keep readily accessible", when := "no later than January 31", quote := "prepared no later than January 31 and kept" },
-        { kind := .duty, who := "owner or operator", what := "submit annual report with deviation report postmarked", cond := ["deviation occurred during the year"], when := "no later than February 15", quote := "postmarked no later than February 15" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11603», "b/2", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11603», "b/2/i", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11603», "b/2/ii", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11603», "b/2/iii", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11603», "b/3", some 17⟩, rules := [{ kind := .duty, who := "owner or operator", what := "include deviations, time periods, and corrective actions in report", cond := ["deviation occurred during reporting period"], refs := [⟨UsLaw.Cfr.T40.«s63.11603», "b/1/iii", some 12⟩], quote := "include a description of deviations" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11603», "c", some 18⟩, rules := [{ kind := .duty, who := "owner or operator", what := "maintain specified records for five years", when := "for five years after recorded action", refs := [⟨UsLaw.Cfr.T40.«s63.11603», "c/1", some 19⟩, ⟨UsLaw.Cfr.T40.«s63.11603», "c/2", some 20⟩, ⟨UsLaw.Cfr.T40.«s63.11603», "c/3", some 21⟩, ⟨UsLaw.Cfr.T40.«s63.11603», "c/4", some 22⟩, ⟨UsLaw.Cfr.T40.«s63.11603», "c/5", some 23⟩, ⟨UsLaw.Cfr.T40.«s63.11603», "c/6", some 24⟩], quote := "maintain the records specified I paragraphs" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11603», "c/1", some 19⟩, rules := [{ kind := .duty, who := "owner or operator", what := "keep copy of submitted notifications and supporting documentation", refs := [⟨UsLaw.Cfr.T40.«s63.10», "b/2/xiv", some 31⟩, ⟨UsLaw.Cfr.T40.«s63.11603», "a", some 0⟩], quote := "keep a copy of each notification" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11603», "c/2", some 20⟩, rules := [{ kind := .duty, who := "owner or operator", what := "keep copy of each prepared Annual Compliance Certification Report", refs := [⟨UsLaw.Cfr.T40.«s63.11603», "b", some 8⟩], quote := "keep a copy of each Annual Compliance" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11603», "c/3", some 21⟩, rules := [{ kind := .duty, who := "owner or operator", what := "keep records of all inspections and tests", refs := [⟨UsLaw.Cfr.T40.«s63.11602», "b", some 18⟩], quote := "keep records of all inspections and tests" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11603», "c/4", some 22⟩, rules := [{ kind := .procedure, who := "owner or operator", what := "keep records suitable and readily available for review", refs := [⟨UsLaw.Cfr.T40.«s63.10», "b/1", some 11⟩], quote := "suitable and readily available for expeditious review" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11603», "c/5", some 23⟩, rules := [{ kind := .procedure, who := "owner or operator", what := "keep each record for 5 years following action", amt := "5 years", refs := [⟨UsLaw.Cfr.T40.«s63.10», "b/1", some 11⟩], quote := "keep each record for 5 years following" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11603», "c/6", some 24⟩, rules := [{ kind := .duty, who := "owner or operator", what := "keep record onsite for at least 2 years", amt := "2 years onsite; 3 years offsite", refs := [⟨UsLaw.Cfr.T40.«s63.10», "b/1", some 11⟩], quote := "keep each record onsite for at least 2" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11603», "d", some 25⟩, rules := [{ kind := .duty, who := "owner or operator", what := "submit notification with required information", cond := ["no longer process, use, or generate HAP materials after December 3, 2009"], refs := [⟨UsLaw.Cfr.T40.«s63.11599», "d", some 6⟩, ⟨UsLaw.Cfr.T40.«s63.11603», "d/1", some 26⟩, ⟨UsLaw.Cfr.T40.«s63.11603», "d/2", some 27⟩], quote := "submit a Notification in accordance with § 63.11599(d)" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11603», "d/1", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11603», "d/2", some 27⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
-
-noncomputable def c_s63_11605 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11605»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11605», "", none⟩, rules := [{ kind := .effect, who := "owner or operator", what := "Table 1 General Provisions apply to subpart CCCCCCC sources", refs := [⟨UsLaw.Cfr.T40.«p63/app-Table-1-to-Subpart-CCCCCCC-of-Part-63», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.1», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.16», "", none⟩], quote := "Table 1 of this subpart shows which" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s419.51», "", none⟩, rules := [{ kind := .definition, who := "specialized definitions", what := "mean definitions set forth in 40 CFR part 401 and § 419.31", refs := [⟨UsLaw.Cfr.T40.«s419.31», "", none⟩], quote := "" }] }],
     worded := [none] }
 
-noncomputable def c_p63_app_Appendix_A_to_Part_63 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63»,
+noncomputable def c_s419_52 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s419.52»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "", none⟩, rules := [{ kind := .procedure, who := "person", what := "follow Method 301 and Method 303 validation and observation procedures", quote := "Method 301—Field Validation of Pollutant" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "a", some 0⟩, rules := [{ kind := .procedure, who := "provider", what := "provide detailed list of the provider's credentials", quote := "A detailed list of the provider's credentials." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "b", some 1⟩, rules := [{ kind := .procedure, who := "provider", what := "provide outline of classroom and field portions of class", quote := "An outline of the classroom and the field" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/1", some 3⟩, rules := [{ kind := .procedure, who := "provider", what := "provide classroom audio-visual presentations", quote := "The classroom audio-visual presentation(s)." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/2", some 4⟩, rules := [{ kind := .procedure, who := "provider", what := "provide classroom course manual with instructional text and questions", quote := "A classroom course manual with instructional text" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/3", some 5⟩, rules := [{ kind := .procedure, who := "provider", what := "provide copy of Method 303 demonstration video", exc := ["using video available at http://www3.epa.gov/ttn/emc/methods/method303trainingvideo.mp4"], quote := "A copy of the Method 303 demonstration video" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/4", some 6⟩, rules := [{ kind := .procedure, who := "provider", what := "provide multiple-choice certification tests", quote := "Multiple-choice certification tests, with questions sufficient" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/5", some 7⟩, rules := [{ kind := .procedure, who := "provider", what := "provide field certification checklist and inspection forms", quote := "A field certification checklist and inspection forms" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/6", some 8⟩, rules := [{ kind := .procedure, who := "provider", what := "provide criteria used to determine proficiency", quote := "The criteria used to determine proficiency." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/7", some 9⟩, rules := [{ kind := .procedure, who := "provider", what := "provide panel members utilized along with their qualifications", refs := [⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/8", some 10⟩], quote := "The panel members to be utilized" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/8", some 10⟩, rules := [{ kind := .duty, who := "trainee", what := "verify completion of at least 12 hours field observation", when := "prior to attending Method 303 certification course", quote := "trainee must verify completion of at least 12 hours" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/8/A", some 11⟩, rules := [{ kind := .other, who := "person", what := "observe general practice for general techniques of infrared quantitative analysis", refs := [⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/8", some 10⟩], quote := "Standard Practices for General Techniques of Infrared Quantitative Analysis" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/8/B", some 12⟩, rules := [{ kind := .other, who := "person", what := "observe Coblentz Society specifications for analytical infrared reference spectra", refs := [⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/8", some 10⟩], quote := "The Coblentz Society Specifications for Evaluation of Research" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/8/C", some 13⟩, rules := [{ kind := .other, who := "person", what := "observe standard practices for qualitative infrared analysis", refs := [⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/8", some 10⟩], quote := "Standard Practices for General Techniques for Qualitative Infrared Analysis" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/8/D", some 14⟩, rules := [{ kind := .other, who := "person", what := "follow EPA Traceability Protocol for gaseous calibration standards", refs := [⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/8", some 10⟩], quote := "EPA Traceability Protocol for Assay and Certification" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/9", some 15⟩, rules := [{ kind := .definition, who := "CMAXi", what := "estimated maximum concentration of the ith analyte", quote := "CMAXi = estimated maximum concentration" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/10", some 16⟩, rules := [{ kind := .definition, who := "CPOTj", what := "estimated concentration of the jth potential interferant", quote := "CPOTj = estimated concentration of the j th" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/11", some 17⟩, rules := [{ kind := .definition, who := "DLi", what := "lowest concentration where overall fractional uncertainty is below limit", quote := "DLi, required detection limit = for the i th" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/12", some 18⟩, rules := [{ kind := .definition, who := "FCm", what := "center wavenumber position of the mth analytical region", quote := "FCm = center wavenumber position" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/13", some 19⟩, rules := [{ kind := .definition, who := "FAUi", what := "calculated uncertainty in measured concentration from mathematical comparison errors", quote := "FAUi, fractional analytical uncertainty = calculated uncertainty" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/14", some 20⟩, rules := [{ kind := .definition, who := "FCUi", what := "calculated uncertainty in measured concentration from Beer's law modeling", quote := "FCUi, fractional calibration uncertainty = calculated uncertainty" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/15", some 21⟩, rules := [{ kind := .definition, who := "FFLm", what := "lower wavenumber position of CTS band for mth region", quote := "FFLm = lower wavenumber position" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/16", some 22⟩, rules := [{ kind := .definition, who := "FFUm", what := "upper wavenumber position of CTS band for mth region", quote := "FFUm = upper wavenumber position" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/17", some 23⟩, rules := [{ kind := .definition, who := "FLm", what := "lower wavenumber position of the mth analytical region", quote := "FLm = lower wavenumber position of the m th" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/18", some 24⟩, rules := [{ kind := .definition, who := "FMUi", what := "calculated uncertainty in measured concentration from absorption model errors", quote := "FMUi, fractional model uncertainty = calculated uncertainty" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/19", some 25⟩, rules := [{ kind := .definition, who := "FNL", what := "lower wavenumber position of CTS spectrum with narrow band", quote := "FNL = lower wavenumber position of the CTS spectrum" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/20", some 26⟩, rules := [{ kind := .definition, who := "FNU", what := "upper wavenumber position of CTS spectrum with narrow band", quote := "FNU = upper wavenumber position of the CTS spectrum" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/21", some 27⟩, rules := [{ kind := .definition, who := "FRUi", what := "calculated uncertainty in measured concentration from FTIR reproducibility errors", quote := "FRUi, fractional reproducibility uncertainty = calculated uncertainty" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/22", some 28⟩, rules := [{ kind := .definition, who := "FUm", what := "upper wavenumber position of the mth analytical region", quote := "FUm = upper wavenumber position of the m th" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/23", some 29⟩, rules := [{ kind := .definition, who := "IAIjm", what := "band area of jth potential interferant at expected concentration", quote := "IAIjm = band area of the j th" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/24", some 30⟩, rules := [{ kind := .definition, who := "IAVim", what := "average absorbance of ith analyte at expected interferant concentration", quote := "IAVim = average absorbance of the i th" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/25", some 31⟩, rules := [{ kind := .definition, who := "ISCi or k", what := "concentration from computerized program for single-compound reference spectrum", quote := "ISCi or k, indicated standard concentration = the concentration" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/26", some 32⟩, rules := [{ kind := .definition, who := "kPa", what := "kilo-Pascal", quote := "kPa = kilo-Pascal (see Pascal)." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/27", some 33⟩, rules := [{ kind := .definition, who := "LS′", what := "estimated sample absorption pathlength", quote := "LS′ = estimated sample absorption pathlength." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/28", some 34⟩, rules := [{ kind := .definition, who := "LR", what := "reference absorption pathlength", quote := "LR = reference absorption pathlength." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/29", some 35⟩, rules := [{ kind := .definition, who := "LS", what := "actual sample absorption pathlength", quote := "LS = actual sample absorption pathlength." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/30", some 36⟩, rules := [{ kind := .definition, who := "MAUi", what := "mean of MAUim over the appropriate analytical regions", quote := "MAUi = mean of the MAUim" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/31", some 37⟩, rules := [{ kind := .definition, who := "MAUim", what := "calculated minimum concentration for maintaining analytical uncertainty limit", quote := "MAUim, minimum analyte uncertainty = the calculated minimum concentration" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/32", some 38⟩, rules := [{ kind := .definition, who := "MIUj", what := "mean of MIUjm over the appropriate analytical regions", quote := "MIUj = mean of the MIUjm" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/33", some 39⟩, rules := [{ kind := .definition, who := "MIUjm", what := "calculated minimum concentration for maintaining analytical uncertainty limit CPOTj/20", quote := "MIUjm, minimum interferant uncertainty = the calculated minimum" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/34", some 40⟩, rules := [{ kind := .definition, who := "MIL", what := "minimum linewidth from the FTIR system, in wavenumbers", quote := "MIL, minimum instrumental linewidth = the minimum linewidth" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/35", some 41⟩, rules := [{ kind := .definition, who := "Ni", what := "number of analytes", quote := "Ni = number of analytes." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/36", some 42⟩, rules := [{ kind := .definition, who := "Nj", what := "number of potential interferants", quote := "Nj = number of potential interferants." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/37", some 43⟩, rules := [{ kind := .definition, who := "Nk", what := "number of known interferants", quote := "Nk = number of known interferants." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/38", some 44⟩, rules := [{ kind := .definition, who := "Nscan", what := "number of scans averaged to obtain an interferogram", quote := "Nscan = the number of scans averaged" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/39", some 45⟩, rules := [{ kind := .definition, who := "OFUi", what := "overall fractional uncertainty in analyte concentration determined in analysis", quote := "OFUi = the overall fractional uncertainty" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/40", some 46⟩, rules := [{ kind := .definition, who := "Pascal (Pa)", what := "metric unit of static pressure, one Newton per square meter", quote := "Pascal (Pa) = metric unit of static pressure" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/41", some 47⟩, rules := [{ kind := .definition, who := "Pmin", what := "minimum pressure of sampling system during sampling procedure", quote := "Pmin = minimum pressure of the sampling system" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/42", some 48⟩, rules := [{ kind := .definition, who := "PS′", what := "estimated sample pressure", quote := "PS′ = estimated sample pressure." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/43", some 49⟩, rules := [{ kind := .definition, who := "PR", what := "reference pressure", quote := "PR = reference pressure." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/44", some 50⟩, rules := [{ kind := .definition, who := "PS", what := "actual sample pressure", quote := "PS = actual sample pressure." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/45", some 51⟩, rules := [{ kind := .definition, who := "RMSSm", what := "measured noise level of FTIR system in mth region", quote := "RMSSm = measured noise level of the FTIR" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/46", some 52⟩, rules := [{ kind := .definition, who := "RMSD", what := "root mean square difference determined by specified equation", quote := "RMSD, root mean square difference = a measure of" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/47", some 53⟩, rules := [{ kind := .definition, who := "RSAi", what := "calculated final concentration of the ith analyte", quote := "RSAi = the (calculated) final concentration" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/48", some 54⟩, rules := [{ kind := .definition, who := "RSIk", what := "calculated final concentration of kth known interferant", quote := "RSIk = the (calculated) final concentration" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/49", some 55⟩, rules := [{ kind := .definition, who := "tscan", what := "time used to acquire a single scan, excluding flyback", quote := "tscan, scan time = time used to acquire" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/50", some 56⟩, rules := [{ kind := .definition, who := "tS", what := "period over which interferogram is averaged by addition and scaling", quote := "tS, signal integration period = the period of time" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/51", some 57⟩, rules := [{ kind := .definition, who := "tSR", what := "signal integration period used in recording reference spectra", quote := "tSR = signal integration period used" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/52", some 58⟩, rules := [{ kind := .definition, who := "tSS", what := "signal integration period used in recording sample spectra", quote := "tSS = signal integration period used in recording" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/53", some 59⟩, rules := [{ kind := .definition, who := "TR", what := "absolute temperature of gases used in recording reference spectra", quote := "TR = absolute temperature of gases used" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/54", some 60⟩, rules := [{ kind := .definition, who := "TS", what := "absolute temperature of sample gas as sample spectra are recorded", quote := "TS = absolute temperature of sample gas" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/55", some 61⟩, rules := [{ kind := .definition, who := "TP", what := "fraction of total infrared power transmitted by absorption cell/optics", quote := "TP, Throughput = manufacturer's estimate of the fraction" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/56", some 62⟩, rules := [{ kind := .definition, who := "VSS", what := "volume of infrared absorption cell including parts of attached tubing", quote := "VSS = volume of the infrared absorption cell" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "c/57", some 63⟩, rules := [{ kind := .definition, who := "Wik", what := "weight used to average over analytical regions k for analyte i", quote := "Wik = weight used to average over analytical" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "d", some 64⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "e", some 65⟩, rules := [{ kind := .duty, who := "user", what := "verify sampling device flow control ability acceptable prior to deployment and annually", when := "prior to deployment and every twelve months", quote := "you must verify that the sampling device's" },
-        { kind := .procedure, who := "user", what := "open canister and monitor canister pressure and flow hourly for 24-hours", quote := "monitor and record (manually or electronically) the" },
-        { kind := .effect, who := "flow control verification test", what := "flow control verification test is considered acceptable when criteria are met", cond := ["maintains constant flow for 24-hours", "at least 75% canister volume collected"], quote := "flow control verification test is considered acceptable" },
-        { kind := .duty, who := "user", what := "record average flow rate and maintain results in laboratory record", quote := "Record the average flow rate during this" },
-        { kind := .duty, who := "user", what := "establish or verify sampling apparatus flow rate in field", when := "prior to and after each field sampling", quote := "establish or verify the flow rate of" },
-        { kind := .procedure, who := "user", what := "assemble canister and sampling device connected to certified flow meter", quote := "Assemble an evacuated canister and the sampling" },
-        { kind := .procedure, who := "user", what := "open canister, allow stabilization, and record flowrate upstream three times", quote := "Open the evacuated canister, allow sufficient time" },
-        { kind := .effect, who := "flow control flow check", what := "flow control flow check is valid if within ±10% reference flow rate", cond := ["within ±10% of reference flow rate"], quote := "flow control flow check is considered valid" },
-        { kind := .duty, who := "user", what := "adjust or replace controller and repeat flow check", cond := ["flow rate outside desired range"], quote := "you must either adjust or replace the" },
-        { kind := .duty, who := "user", what := "demonstrate sampling device and sampling system leak-free immediately before sampling", when := "immediately before you begin sampling", quote := "You must demonstrate the sampling device and" },
-        { kind := .procedure, who := "user", what := "install sampling device on canister with MFCD and cap inlet", quote := "Install the sampling device on an evacuated" },
-        { kind := .procedure, who := "user", what := "open canister valve fully, re-close, and observe gauge for 2 minutes", quote := "Open the canister valve fully, and then" },
-        { kind := .effect, who := "sampling device", what := "sampling device does not qualify as leak-free if pressure increases", cond := ["observe an increase in pressure"], quote := "the sampling device does not qualify as" },
-        { kind := .duty, who := "user", what := "record data and time of leak check on Field Data Page", cond := ["no changes are observed"], quote := "record the data and time of the" },
-        { kind := .duty, who := "user", what := "demonstrate sampling device non-biasing under zero-air and known-standard conditions", quote := "You must demonstrate that sampling device is" },
-        { kind := .duty, who := "user", what := "use only canisters qualified under Section 8.3", refs := [⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "e", some 65⟩], quote := "you must use only canisters that have" },
-        { kind := .duty, who := "user", what := "conduct sampler bias test at least every twelve months and after triggers", when := "every twelve months; after cleaning, replacement, or contaminating samples", quote := "You must conduct the sampler bias test" },
-        { kind := .duty, who := "user", what := "analyze consistent volume of zero-air and reference standard gas", quote := "The volume of air analyzed for the" },
-        { kind := .duty, who := "user", what := "provide humidified HCF zero air, analyze sample, record concentration, maintain records", refs := [⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "e", some 65⟩], quote := "analyze the sample according to Section 11" },
-        { kind := .duty, who := "user", what := "ensure zero-air challenge target compounds meet stringency threshold", quote := "The results must show that the concentration" },
-        { kind := .duty, who := "user", what := "remove contamination attributable to sampling unit and repeat zero-air challenge", cond := ["sampling device does not meet performance criteria"], quote := "take action to remove the contamination attributable" },
-        { kind := .prohibition, who := "user", what := "not use sampling device that has not met standards in section", quote := "You must not use a sampling device" },
-        { kind := .duty, who := "user", what := "conduct sampling device standard check prior to use and every twelve months", when := "prior to initial use; at least every twelve months", quote := "You must conduct the sampling device standard" },
-        { kind := .duty, who := "user", what := "use only qualified canisters under Section 8.3", refs := [⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "e", some 65⟩], quote := "you must use only canisters that have been qualified" },
-        { kind := .duty, who := "user", what := "collect humidified challenge gas with target oHAPs at 100 to 500 pptv", quote := "Collect a humidified (>40% RH) known-standard challenge" },
-        { kind := .duty, who := "user", what := "choose selected challenge concentration considering expected measured concentration", quote := "you must choose the selected challenge concentration" },
-        { kind := .duty, who := "user", what := "analyze sample according to Section 11, record concentration, and maintain records", refs := [⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "e", some 65⟩], quote := "Analyze the sample according to Section 11" },
-        { kind := .effect, who := "sample results", what := "target oHAP in sample must be within ±15% reference sample concentration", quote := "each oHAP in the sample collected through" },
-        { kind := .duty, who := "user", what := "take steps to eliminate bias and repeat known-standard challenge", cond := ["compounds exceed ±15% criterion"], quote := "you must take steps to eliminate the" },
-        { kind := .duty, who := "user", what := "flush sampling device with humidified HCF zero-air or nitrogen prior to deployment", when := "prior field deployment", refs := [⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "e", some 65⟩], quote := "flush the sampling device or system with" },
-        { kind := .duty, who := "user", what := "verify analytical equipment meets performance criteria prior to initial use", when := "prior to initial use", quote := "you must verify that the analytical equipment" },
-        { kind := .duty, who := "user", what := "demonstrate analytical instrumentation is non-biasing under zero-air", when := "prior to initial use; part of annual calibration", quote := "you must demonstrate that the analytical instrumentation" },
-        { kind := .duty, who := "user", what := "ensure air volume analyzed is consistent with nominal injection volume", quote := "The volume of air analyzed must be" },
-        { kind := .procedure, who := "user", what := "analyze humidified HCF zero air from known clean source at installation", quote := "Use the analytical instrumentation to analyze humidified" },
-        { kind := .procedure, who := "user", what := "examine chromatograms for interferences and chromatographic artifacts", quote := "Examine chromatograms for interferences and other chromatographic" },
-        { kind := .effect, who := "analysis", what := "target compound concentration in zero-air sample must be <20 pptv or undetected", quote := "concentration of any detected target compounds in" },
-        { kind := .duty, who := "user", what := "take steps to remove contamination by following manufacturer's instructions", cond := ["exceedances of target compounds identified"], quote := "take steps (e.g., analyzing replicates of" },
-        { kind := .duty, who := "user", what := "repeat analytical zero-air verification to ensure problems mitigated", quote := "You must repeat the analytical zero-air verification" },
-        { kind := .duty, who := "user", what := "demonstrate analytical instrumentation is non-biasing under known standards", when := "prior to initial use; part of annual calibration", quote := "you must demonstrate that the analytical instrumentation (preconcentrator," },
-        { kind := .duty, who := "user", what := "ensure air volume analyzed is consistent with nominal injection volume", quote := "The volume of air analyzed must be consistent" },
-        { kind := .procedure, who := "user", what := "analyze humidified reference standard in duplicate containing target compounds at 100-500 pptv", quote := "Analyze a humidified (40 to 50%" },
-        { kind := .effect, who := "results", what := "target compounds collected through sampling device within ±15% of expected concentrations", quote := "target compounds in the sample collected through" },
-        { kind := .duty, who := "user", what := "consult instrument manufacturer to determine steps to eliminate bias", cond := ["problems identified from poor response"], quote := "consult the instrument manufacturer to determine the" },
-        { kind := .duty, who := "user", what := "demonstrate autosampling equipment is non-biasing under zero-air", when := "prior to initial use; part of annual calibration", quote := "you must demonstrate that the auto sampling" },
-        { kind := .duty, who := "user", what := "test all autosampler ports, transfer lines, and connections", cond := ["using autosampler to facilitate analysis"], when := "after calibrating analytical system; prior to qualification", refs := [⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "e", some 65⟩], quote := "you must test all ports, transfer lines," },
-        { kind := .procedure, who := "user", what := "connect humidified HCF zero air to each port and verify concentration", refs := [⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "e", some 65⟩], quote := "Connect humidified (40 to 50% RH)" },
-        { kind := .procedure, who := "user", what := "challenge each autosampler port with reference standard to verify lack of bias", when := "after the zero-air test", refs := [⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "e", some 65⟩], quote := "challenge each port of the autosampler with" },
-        { kind := .effect, who := "concentration", what := "each target compound concentration within ±15% of theoretical reference standard concentration", quote := "The concentration of each target compound must" },
-        { kind := .duty, who := "user", what := "ensure sampling canisters meet performance criteria in section", when := "prior to initial use", quote := "sampling canisters must meet the performance criteria" },
-        { kind := .duty, who := "user", what := "use specially prepared canisters at least 6-liters volume with on/off valve", quote := "You must use specially prepared canisters at" },
-        { kind := .duty, who := "user", what := "include permanent alpha-numeric serial number on each canister", quote := "Each canister must also include a permanent" },
-        { kind := .permission, who := "user", what := "use alternative canister volumes", cond := ["approved by the Administrator"], quote := "Alternative canister volumes may be used, subject" },
-        { kind := .prohibition, who := "user", what := "not use any canister with dents or compromised welds", quote := "You must not use any canister with" },
-        { kind := .duty, who := "user", what := "maintain record of results for all canisters used for method", quote := "You must maintain a record of the" },
-        { kind := .duty, who := "user", what := "qualify each canister as acceptably leak-tight before initial use and annually", when := "before initial use; at least annually", quote := "Qualify new canisters before initial use and" },
-        { kind := .permission, who := "user", what := "evacuate canister to ≤0.0067 kPa absolute or pressurize to >203 kPa absolute", quote := "you can either evacuate the canister to" },
-        { kind := .procedure, who := "user", what := "close canister valve and attach vacuum/pressure gauge after establishing target pressure", quote := "close the valve and attach a vacuum/pressure" },
-        { kind := .procedure, who := "user", what := "open valve and record initial pressure reading", quote := "Open the valve and record the initial" },
-        { kind := .procedure, who := "user", what := "close valve, remove vacuum/pressure gauge, and loosely cap canister", quote := "Close the valve, remove the vacuum/pressure" },
-        { kind := .procedure, who := "user", what := "reinstall vacuum/pressure gauge, open valve, and record canister pressure reading", when := "after minimum of two days storage", quote := "After a minimum of two days in" },
-        { kind := .procedure, who := "user", what := "determine pressure decay rate as absolute value of pressure difference", quote := "Determine the pressure decay rate as the" },
-        { kind := .duty, who := "user", what := "remove canister from service", cond := ["pressure decay rate exceeds 0.69 kPa/storage day"], quote := "You must remove the canister from service" },
-        { kind := .duty, who := "user", what := "qualify canisters as non-biasing under zero-air conditions", when := "before initial use; at least once every 18 months", quote := "Qualify new canisters before initial use and qualify all canisters used for sampling at least once every 18 months." },
-        { kind := .duty, who := "user", what := "pressurize clean evacuated canister with humidified HCF zero air to 152 kPa", quote := "Pressurize the clean evacuated canister with" },
-        { kind := .prohibition, who := "user", what := "not use ultrapure nitrogen to pressurize canister", quote := "Do not use ultrapure nitrogen to pressurize" },
-        { kind := .duty, who := "user", what := "allow canister to equilibrate for minimum 24 hours", quote := "Allow the canister to equilibrate for a" },
-        { kind := .duty, who := "user", what := "conduct initial cleanliness analysis as specified in Section 8.4", when := "after equilibration period", refs := [⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "e", some 65⟩], quote := "conduct an initial cleanliness analysis as specified" },
-        { kind := .duty, who := "user", what := "store canister for holding period equal to or exceeding typical holding time", quote := "Store the canister for a holding period" },
-        { kind := .duty, who := "user", what := "conduct subsequent cleanliness analysis as specified in Section 8.5", when := "after holding period", refs := [⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "e", some 65⟩], quote := "conduct a subsequent cleanliness analysis as specified" },
-        { kind := .effect, who := "cleanliness analysis", what := "cleanliness analysis results must meet cleanliness criteria in Section 8.5", refs := [⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "e", some 65⟩], quote := "results of both the initial and subsequent" },
-        { kind := .duty, who := "user", what := "reclean and retest canisters failing zero-air challenge", cond := ["canister fails zero-air challenge"], quote := "You must reclean and retest canisters that" },
-        { kind := .duty, who := "user", what := "qualify each canister as acceptably non-biasing under known-standard conditions", when := "before initial use; at least every 18 months", quote := "Qualify new canisters before initial use and qualify all canisters used for sampling at least every 18 months." },
-        { kind := .duty, who := "user", what := "fill clean evacuated canister with humidified standard gas at 100-500 pptv", quote := "Fill the clean evacuated canister with a" },
-        { kind := .duty, who := "user", what := "allow canister to equilibrate for minimum of 24 hours", quote := "Allow the canister to equilibrate for a minimum of 24 hours." },
-        { kind := .duty, who := "user", what := "conduct initial analysis according to Section 11", when := "after equilibration period", refs := [⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "e", some 65⟩], quote := "conduct an initial analysis according to Section" },
-        { kind := .duty, who := "user", what := "store canister for holding period equal to or exceeding typical holding time", quote := "Store the canister for a holding period equal" },
-        { kind := .duty, who := "user", what := "conduct subsequent analysis", when := "after holding period", quote := "After the holding period, conduct a subsequent" },
-        { kind := .effect, who := "target analytes", what := "measured concentrations must be within ±30% theoretical spiked concentration for each compound", quote := "measured concentrations of the target analytes are" },
-        { kind := .duty, who := "user", what := "reclean and retest canisters that fail known-standard verification", cond := ["canister fails known-standard verification"], quote := "reclean and retest canisters that fail the" },
-        { kind := .duty, who := "user", what := "clean canisters using repeated cycles of evacuation and pressurization", refs := [⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "e", some 65⟩], quote := "Clean canisters using repeated cycles of evacuation" },
-        { kind := .duty, who := "user", what := "verify cleanliness of purge gas upon initial setup", when := "upon initial setup", quote := "Verify, by direct analysis, the cleanliness of" },
-        { kind := .effect, who := "purge gas analysis", what := "target compound concentration must be ≤20 pptv or undetected at standard pressure", quote := "concentration of the individual target compounds is" },
-        { kind := .duty, who := "user", what := "humidify purge gas to >50% RH and measure humidity with hygrometer", quote := "Humidify the purge gas to >50%" },
-        { kind := .duty, who := "user", what := "ensure downstream pressure lower than humidifier upstream pressure", cond := ["using bubbler-type humidifier"], quote := "ensure that the downstream pressure is lower" },
-        { kind := .permission, who := "user", what := "repeat pre-evacuation process for canisters containing higher VOC concentrations", quote := "You may need to repeat the pre-evacuation" },
-        { kind := .duty, who := "user", what := "pre-evacuate canisters to approximately 7 kPa absolute with exhaust directed safely", quote := "Pre-evacuate canisters to be cleaned prior" },
-        { kind := .duty, who := "user", what := "refill canisters to ambient pressure with HCF zero air", quote := "Refill canisters to ambient pressure with HCF" },
-        { kind := .duty, who := "user", what := "attach canisters to cleaning system after pre-evacuation and refilling", quote := "Attach the canisters to the cleaning system" },
-        { kind := .duty, who := "user", what := "heat canisters in enclosed oven during cleaning", quote := "Heat canisters by placing them in an" },
-        { kind := .prohibition, who := "user", what := "not use heat bands or heating jackets on canisters", quote := "Do not use heat bands or heating" },
-        { kind := .duty, who := "user", what := "evacuate canisters to minimally 7 kPa absolute and maintain for 1 minute", quote := "Evacuate canisters to minimally 7 kPa absolute" },
-        { kind := .duty, who := "user", what := "pressurize canisters to 414 kPa absolute with humidified zero air for 1 minute", quote := "Pressurize canisters to 414kPa absolute (≤30" },
-        { kind := .duty, who := "user", what := "repeat canister evacuation and pressurization cycle at least 5 times", refs := [⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "e", some 65⟩], quote := "Repeat the cycle of canister evacuation and" },
-        { kind := .duty, who := "user", what := "pressurize canister with humidified HCF zero air and maintain for 24 hours", when := "after cleaning", quote := "pressurize each canister from the batch with" },
-        { kind := .duty, who := "user", what := "connect canister to analytical system and measure target compound concentrations", refs := [⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "e", some 65⟩], quote := "Connect each canister to the analytical system" },
-        { kind := .effect, who := "canister background", what := "target compound concentration must be ≤20 pptv or undetected at 152 kPa", quote := "canister background concentration for each target compound" },
-        { kind := .effect, who := "canisters", what := "canisters meeting blank criteria are suitable to be evacuated for use", cond := ["canisters meet blank criteria"], quote := "Canisters that meet the blank criteria are" },
-        { kind := .prohibition, who := "user", what := "not use canister failing criteria until re-cleaned and compliant", cond := ["canister fails criteria"], refs := [⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "e", some 65⟩], quote := "you must not use that canister until" },
-        { kind := .duty, who := "user", what := "evacuate canisters to ≤0.0067 kPa prior to field deployment", when := "prior to field deployment", quote := "evacuate canisters to ≤0.0067 kPa" },
-        { kind := .duty, who := "user", what := "follow manufacturer instructions for cleaning components when necessary", quote := "Follow the manufacturer's instructions for cleaning components" },
-        { kind := .duty, who := "user", what := "flush sampling units with humidified HCF zero air for 15 minutes", quote := "Flush the sampling units with humidified HCF" },
-        { kind := .duty, who := "user", what := "disassemble components, visually inspect, and sonicate in deionized water for 30 minutes", quote := "Disassemble sampling components and visually inspect for" },
-        { kind := .duty, who := "user", what := "rinse components with deionized water and dry in oven at ≥50 °C", quote := "rinse the components with clean deionized water" },
-        { kind := .duty, who := "user", what := "reinspect components, reassemble, and flush with zero air or nitrogen for 12 hours", quote := "Following drying, reinspect components for defects," },
-        { kind := .duty, who := "user", what := "clean canisters and verify cleanliness and vacuum criteria", refs := [⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "e", some 65⟩], quote := "Clean canisters and verify that the canisters" },
-        { kind := .duty, who := "user", what := "evacuate canisters stored under pressure prior to deployment", cond := ["canisters stored under pressure"], when := "prior to field deployment", quote := "you must evacuate the canisters prior to" },
-        { kind := .duty, who := "user", what := "verify canisters meet vacuum threshold if stored under vacuum", cond := ["canisters stored under vacuum"], quote := "you must verify that the canisters continue" },
-        { kind := .duty, who := "user", what := "clean and verify cleanliness/flowrates of sample devices and ensure clean filter placed", quote := "Clean and verify the cleanliness and flowrates" },
-        { kind := .duty, who := "user", what := "establish sample codes and develop field data page and COC forms", quote := "Establish sample codes (unique identifiers) and develop" },
-        { kind := .duty, who := "user", what := "ensure proper number of canisters and sampling devices for required samples", cond := ["shipping equipment into field"], quote := "make sure you have the proper number" },
-        { kind := .duty, who := "user", what := "develop unique sampling location ID meeting regulatory requirements away from biasing sources", quote := "Develop a unique sampling location ID. The" },
-        { kind := .duty, who := "user", what := "place canister in location protecting canister and inlet from tampering or theft", quote := "You must place the canister in a" },
-        { kind := .duty, who := "user", what := "protect canister and sampling inlets under shelter without restricting air flow", quote := "Protect the canister and sampling inlets by" },
-        { kind := .prohibition, who := "user", what := "not locate inlets under building overhangs", quote := "do not locate inlets under building overhangs" },
-        { kind := .prohibition, who := "user", what := "not place canister near vegetation or structures restricting air flow", quote := "Do not place the canister near vegetation" },
-        { kind := .duty, who := "user", what := "ensure rain cannot enter MFCD and inlet heights are 1.5 to 3m", amt := "1.5 to 3 m", quote := "Ensure that rain cannot be drawn directly" },
-        { kind := .duty, who := "user", what := "determine appropriate number and placement of sampling locations at fenceline", quote := "determine the appropriate number and placement of" },
-        { kind := .duty, who := "user", what := "initiate sampling at all sampling locations within 60 minutes of each other", quote := "All sampling locations must initiate sampling within" },
-        { kind := .duty, who := "user", what := "document all sampling activities on field data page", refs := [⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "e", some 65⟩], quote := "You must document all activities associated with" },
-        { kind := .permission, who := "user", what := "use field data page as COC or establish separate COC form", quote := "You may choose to use this field" },
-        { kind := .duty, who := "user", what := "accompany canisters with chain of custody during shipment and collection", quote := "The chain of custody will accompany the" },
-        { kind := .duty, who := "user", what := "verify canister blanked within 30 days, label canister, and record on page", quote := "Verify that each canister has been blanked" },
-        { kind := .prohibition, who := "user", what := "not use canister not blanked within 30 days of sampling", quote := "You must not use a use a" },
-        { kind := .duty, who := "user", what := "verify sample device working order and record device ID and flowrates", quote := "Verify the sample device is in working" },
-        { kind := .duty, who := "user", what := "attach sampling device, locate at sampling location, and record location details", quote := "Attach the sampling device to the canister" },
-        { kind := .duty, who := "user", what := "measure canister vacuum and verify canister has not leaked", quote := "Measure and record the canister vacuum using" },
-        { kind := .duty, who := "user", what := "replace canister", cond := ["initial pressure not within -1 in. Hg absolute zero"], quote := "You must replace the canister if the" },
-        { kind := .duty, who := "user", what := "conduct leak checks per Section 8.3.2 and record results on data page", refs := [⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "e", some 65⟩], quote := "Conduct leak checks as specified in Section" },
-        { kind := .duty, who := "user", what := "open valve, record start time, initial vacuum/pressure, and comments", quote := "Open the canister valve. Record the date" },
-        { kind := .duty, who := "user", what := "sample for period defined in applicable standard", quote := "Sample for the period as defined in" },
-        { kind := .duty, who := "user", what := "close valve at end of sampling period and record end time", quote := "At the end of the sampling period," },
-        { kind := .duty, who := "user", what := "remove sampling device and attach field pressure measurement gauge", quote := "Remove the sampling device and attach the" },
-        { kind := .duty, who := "user", what := "open canister valve, record final vacuum/pressure, and flag high final pressures", quote := "Open the canister valve and measure and" },
-        { kind := .duty, who := "user", what := "disconnect pressure measurement gauge and replace with cap", quote := "Disconnect the field canister pressure measurement gauge" },
-        { kind := .duty, who := "user", what := "verify sample device is in working order and record final flowrate", cond := ["applicable"], quote := "verify the sample device is still in" },
-        { kind := .duty, who := "user", what := "collect separate co-located field duplicate sample for at least one location", when := "each sampling day", quote := "you must include the collection of a" },
-        { kind := .duty, who := "user", what := "sample collocated duplicate using discrete MFCD concurrently with field sample", quote := "The collocated duplicate must be sampled using" },
-        { kind := .duty, who := "user", what := "collect canister field blanks prepared to 15 in. Hg ± 1 in. Hg", when := "each sample day", refs := [⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "e", some 65⟩], quote := "you must collect canister field blanks. A" },
-        { kind := .duty, who := "user", what := "transport field blank to field site and treat identically to field samples", quote := "transport to the field site(s) to" },
-        { kind := .duty, who := "user", what := "analyze field blanks interspersed among field samples", quote := "The field blanks are analyzed by interspersing" },
-        { kind := .duty, who := "user", what := "collect canister field spike filled to -15 in. Hg ± 1 in. Hg", when := "each sample day", quote := "you must collect a canister field spike." },
-        { kind := .duty, who := "user", what := "transport field spike to field site and treat identically to field samples", quote := "The field spike canister is transported to" },
-        { kind := .duty, who := "user", what := "analyze field spikes interspersed among field samples", quote := "The field spikes are analyzed by interspersing" },
-        { kind := .duty, who := "user", what := "ship canisters in protective hard-shell boxes or sturdy cardboard boxes", quote := "You must ship canisters in protective hard-shell" },
-        { kind := .prohibition, who := "user", what := "not use boxes that have lost integrity or rigidity", quote := "Do not use boxes that have lost" },
-        { kind := .duty, who := "user", what := "determine MDL under analytical conditions using procedures in section", refs := [⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "e", some 65⟩], quote := "Determine the MDL under the analytical conditions" },
-        { kind := .duty, who := "user", what := "prepare at least seven blank samples in canisters in three batches", refs := [⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "e", some 65⟩], quote := "Prepare at least seven blank samples according" },
-        { kind := .duty, who := "user", what := "analyze blank samples on three separate calendar dates per Section 11", refs := [⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "e", some 65⟩], quote := "analyzed on three separate calendar dates according" },
-        { kind := .duty, who := "user", what := "prepare at least seven spike samples in three batches on separate dates", refs := [⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "e", some 65⟩], quote := "Prepare at least seven spike samples according" },
-        { kind := .duty, who := "user", what := "analyze spike samples on three separate calendar dates per Section 11", refs := [⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "e", some 65⟩], quote := "analyzed on three separate calendar dates according to the procedures" },
-        { kind := .procedure, who := "user", what := "compute standard deviation for replicate blank concentrations and multiply by 3.14", quote := "Compute the standard deviation for the replicate blank samples concentrations" },
-        { kind := .procedure, who := "user", what := "compute standard deviation for replicate spike concentrations and multiply by 3.14", quote := "Compute the standard deviation for the replicate spike sample concentrations" },
-        { kind := .procedure, who := "user", what := "select greater of blank MDL or spike MDL as MDL", quote := "Select the greater of MDLb or MDLs" },
-        { kind := .effect, who := "MDL", what := "method must detect analytes at <20 pptv and ≥1/10th action-level", quote := "able to detect analytes such as ethylene" },
-        { kind := .duty, who := "user", what := "perform corrective action and repeat MDL determination", cond := ["MDL does not meet concentration requirement"], quote := "perform corrective action and repeat the MDL" },
-        { kind := .duty, who := "user", what := "repeat MDL determinations at least annually or upon significant system changes", when := "at least annually; significant changes made", quote := "MDL determinations must be repeated at least" },
-        { kind := .duty, who := "user", what := "prepare humidified SSCV standard in canister in lower third calibration curve", quote := "Prepare a humidified SSCV standard in a" },
-        { kind := .duty, who := "user", what := "prepare SSCV standard independently from calibration standards using secondary source standard", quote := "The SSCV standard must be prepared independently" },
-        { kind := .duty, who := "user", what := "analyze SSCV after initial calibration", when := "after initial calibration", quote := "Analyze the SSCV after the initial calibration" },
-        { kind := .effect, who := "SSCV recovery", what := "recovery of target oHAP in SSCV must be within ±30% theoretical concentration", quote := "Recovery of each target oHAP in the" },
-        { kind := .duty, who := "user", what := "prepare humidified CCV standard from same cylinder used for ICAL standards", quote := "Prepare a humidified CCV standard as a" },
-        { kind := .duty, who := "user", what := "analyze CCV for target oHAP prior to sampling, every 10 injections, and at end", when := "prior to analyzing samples; after every 10 injections; end of sequence", quote := "Analyze a CCV for each target oHAP" },
-        { kind := .effect, who := "CCV standards", what := "internal standard area responses must meet criteria and target concentrations within ±30%", refs := [⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "e", some 65⟩], quote := "The internal standard (IS) area responses" },
-        { kind := .duty, who := "user", what := "invalidate results after last successful CCV and investigate failures", cond := ["CCV not within specifications"], quote := "you must invalidate any results after the" },
-        { kind := .effect, who := "blank analysis", what := "blanks must demonstrate each target compound is <20 pptv or undetected", quote := "Analysis of all blanks must demonstrate each" },
-        { kind := .duty, who := "user", what := "match blank analysis volume to volume of sample to be analyzed", exc := ["otherwise stated"], quote := "volume used for analysis of blanks must" },
-        { kind := .duty, who := "user", what := "analyze IB at beginning of sequence and prior to ICAL and CCV", when := "beginning of sequence; prior to ICAL and CCV", quote := "Analyze an IB at the beginning of" },
-        { kind := .duty, who := "user", what := "analyze laboratory MB prior to and following ICAL and prior to CCV", when := "prior to and following ICAL; prior to CCV", quote := "Analyze a laboratory MB prior to and" },
-        { kind := .duty, who := "user", what := "use same diluent for MB as used for sample dilution", quote := "Your MB must be the same diluent" },
-        { kind := .duty, who := "user", what := "analyze canister field blank as part of same analytical sequence", quote := "Analyze the canister field blank as part" },
-        { kind := .duty, who := "user", what := "analyze CB when ICAL established and when preparing new CCV standard", when := "ICAL established; preparing new CCV standard", quote := "Analyze the CB when the ICAL is" },
-        { kind := .duty, who := "user", what := "analyze and report duplicate samples", quote := "Duplicate samples must be analyzed and reported" },
-        { kind := .duty, who := "user", what := "analyze field duplicate during same analytical sequence as field sample", quote := "Analyze the field duplicate during the same" },
-        { kind := .duty, who := "user", what := "flag associated results if RPD indicates poor method precision", cond := ["RPD indicates poor method precision"], quote := "Flag associated results to indicate if the" },
-        { kind := .duty, who := "user", what := "analyze at least one replicate analysis for each set of field samples", quote := "Analyze at least one replicate analysis for" },
-        { kind := .duty, who := "user", what := "flag associated results if replicate RPD indicates poor precision", cond := ["replicate RPD indicates poor precision"], quote := "Flag associated results to indicate if the RPD indicates" },
-        { kind := .duty, who := "user", what := "calculate volume of water to add to standard/blank canisters for 40-50% RH", refs := [⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "e", some 65⟩], quote := "Calculate the volume of water you must" },
-        { kind := .duty, who := "user", what := "add calculated volume of deionized water to achieve 40-50% RH", quote := "add the calculated volume of deionized water" },
-        { kind := .duty, who := "user", what := "install high-pressure PTFE-sealed septum on canister for direct water injection", cond := ["direct injection of water into canister"], quote := "install a high-pressure PTFE-sealed septum on the" },
-        { kind := .prohibition, who := "user", what := "not add water to canister using syringe via rubber septum", quote := "Do not add water to the canister" },
-        { kind := .effect, who := "gas dilution system", what := "gas dilution system must produce calibration gases within ±2% of predicted values", quote := "gas dilution system must produce calibration gases" },
-        { kind := .duty, who := "user", what := "calibrate and verify gas dilution system per Section 6.10.1", refs := [⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "e", some 65⟩], quote := "The gas dilution system must be calibrated" },
-        { kind := .duty, who := "user", what := "power dynamic dilution system and flow diluent and stock gases prior to use", when := "prior to use", quote := "power on the dynamic dilution system and" },
-        { kind := .duty, who := "user", what := "prepare humidified standards in canisters from low concentration to high concentration", quote := "You must prepare humidified (40 to 50%" },
-        { kind := .prohibition, who := "user", what := "canister final calibration standard pressure must not exceed preconcentrator maximum", quote := "The final pressure of the calibration standard" },
-        { kind := .duty, who := "user", what := "calculate final concentration of diluted standard using Equation 7", refs := [⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "e", some 65⟩], quote := "Calculate the final concentration of the diluted" },
-        { kind := .effect, who := "static gas dilution system", what := "static dilution system shall produce calibration gases within ±2% predicted values", quote := "" },
-        { kind := .duty, who := "user", what := "connect pressure transducer or gauge to evacuated canister to monitor pressure", refs := [⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "e", some 65⟩], quote := "Connect a pressure transducer or gauge to" },
-        { kind := .duty, who := "user", what := "add stock and diluent gases separately", quote := "Add stock and diluent gases separately through" },
-        { kind := .duty, who := "user", what := "measure canister pressure before and after bleeding gases into canister", quote := "Measure the canister pressure before and after" },
-        { kind := .duty, who := "user", what := "calculate final concentration of target compound using Equation 8", refs := [⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "e", some 65⟩], quote := "Calculate the final concentration of each target" },
-        { kind := .duty, who := "user", what := "store standards in canisters in contaminant-free locations for up to 7 days", amt := "up to 7 days", quote := "Standards prepared in canisters at ambient laboratory" },
-        { kind := .duty, who := "user", what := "condition preconcentrator traps when first installed per manufacturer recommendation", when := "when first installed", quote := "Condition preconcentrator traps when first installed" },
-        { kind := .duty, who := "user", what := "analyze IBs and MBs after conditioning preconcentrator traps", when := "after conditioning preconcentrator traps", quote := "analyze the IBs and MBs to" },
-        { kind := .duty, who := "user", what := "optimize GC conditions for compound separation and sensitivity", quote := "Optimize GC conditions for compound separation and" },
-        { kind := .duty, who := "user", what := "tune or optimize MS across selected ion mass range", when := "upon installation; after preventive maintenance or repair", quote := "Tune/optimize the MS (quadrupole, ion trap," },
-        { kind := .duty, who := "user", what := "conduct BFB tuning check for linear quadrupole or ion trap MS", when := "before ICAL; once every 24-hour period of analysis", quote := "you must conduct a BFB tuning check" },
-        { kind := .duty, who := "user", what := "introduce 1 to 2 ng BFB into preconcentrator and analyze standard", amt := "1 to 2 ng", quote := "Introduce 1 to 2 ng of BFB" },
-        { kind := .effect, who := "BFB tuning check", what := "GC-MS system must meet mass spectral ion abundance criteria in Table 2", refs := [⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "e", some 65⟩], quote := "BFB tuning check must show that" },
-        { kind := .duty, who := "user", what := "adjust tuning or take corrective actions", cond := ["GC-MS fails BFB tuning criteria"], quote := "adjust the tuning of the MS or" },
-        { kind := .prohibition, who := "user", what := "not use GC-MS system until BFB abundance criteria met", quote := "You must not use this system until" },
-        { kind := .duty, who := "user", what := "select and use at least a single IS compound for oHAP analysis", quote := "At a minimum, you must use a" },
-        { kind := .duty, who := "user", what := "evaluate purchased IS upon receipt for contaminants", when := "upon receipt", quote := "evaluate the IS upon receipt for the" },
-        { kind := .prohibition, who := "user", what := "not use IS gas standards failing MB acceptance criteria", quote := "Do not use IS gas standards that" },
-        { kind := .duty, who := "user", what := "add IS through dedicated non-sample port at same concentration for each injection", quote := "You must add the IS through a" },
-        { kind := .effect, who := "IS retention time", what := "each IS compound in sample injection must be within ±2 seconds calibration RT", quote := "Each IS compound in each sample injection" },
-        { kind := .effect, who := "IS response", what := "area response for IS compound must be within ±30% mean area response", refs := [⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "e", some 65⟩], quote := "area response for each IS compound in" },
-        { kind := .duty, who := "user", what := "choose quantitation ion for IS compound as most abundant ion", exc := ["spectral interference impacts quantitation"], quote := "Choose the quantitation ion for each IS" },
-        { kind := .duty, who := "user", what := "invalidate and reanalyze samples where IS area response differs >30% from mean", quote := "You must invalidate then reanalyze any samples" },
-        { kind := .duty, who := "user", what := "calibrate GC-MS initially, annually, or when criteria fail", when := "initially; annually; CCV exceeds criteria; out of control", quote := "Calibrate the GC-MS initially, annually, whenever" },
-        { kind := .duty, who := "user", what := "analyze HCF zero air blanks or check standards prior to calibration", when := "prior to calibration", quote := "analyze a sufficient number of humidified (40" },
-        { kind := .duty, who := "user", what := "prepare calibration curve by preparing standards bracketing expected concentrations", quote := "Prepare the calibration curve by preparing standards" },
-        { kind := .duty, who := "user", what := "include at least five levels in ICAL approximating expected concentrations", quote := "You must include at least five levels" },
-        { kind := .duty, who := "user", what := "calculate RRF of each target compound in each calibration level using Equation 10", refs := [⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "e", some 65⟩], quote := "calculate the RRF of each target compound" },
-        { kind := .duty, who := "user", what := "choose quantitation ion for target compound as most abundant ion", exc := ["spectral interference impacts quantitation"], quote := "Choose the quantitation ion for each target" },
-        { kind := .effect, who := "ICAL", what := "%RSD of RRFs must be ≤30% for ICAL to be acceptable", refs := [⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "e", some 65⟩], quote := "%RSD must be ≤30% for the" },
-        { kind := .effect, who := "calibration levels", what := "calculated concentration for target compounds must be within ±30% theoretical concentration", quote := "calculated concentration for each target compound(s) at" },
-        { kind := .duty, who := "user", what := "review sample collection information on field data page and COC upon receipt", when := "upon receipt at laboratory", quote := "review the sample collection information documented on" },
-        { kind := .duty, who := "user", what := "measure and record canister pressure using calibrated gauge or transducer", quote := "Measure and record the canister pressure using" },
-        { kind := .effect, who := "canister pressure", what := "measured canister absolute pressure must be within ±3.5 kPa of field measurement", quote := "measured canister absolute pressure must be within" },
-        { kind := .duty, who := "user", what := "flag results as invalid if canister absolute pressure difference exceeds ±3.5 kPa", cond := ["canister absolute pressure difference exceeds ±3.5 kPa"], quote := "flag the results as invalid" },
-        { kind := .duty, who := "user", what := "pressurize canister with diluent gas to pressure ≤ standard gas canisters", quote := "Pressurize the canister with diluent gas" },
-        { kind := .duty, who := "user", what := "measure canister pressure before and after dilution and calculate DFC using Equation 12", refs := [⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "e", some 65⟩], quote := "Measure the canister pressure using a calibrated" },
-        { kind := .duty, who := "user", what := "allow diluted canisters to equilibrate for minimum 12 hours before analysis", when := "before analysis", quote := "allow diluted canisters to equilibrate for a" },
-        { kind := .procedure, who := "user", what := "draw measured whole air sample aliquot by vacuum through preconcentrator", quote := "Draw a measured aliquot of the whole" },
-        { kind := .duty, who := "user", what := "analyze samples using same acquisition methods used for establishing calibration", quote := "You must analyze samples using the same" },
-        { kind := .duty, who := "user", what := "ensure field-collected and QC samples are at ambient laboratory temperature", quote := "Field-collected samples and QC samples must be" },
-        { kind := .duty, who := "user", what := "use approximately same sample aliquot volume for all samples", exc := ["dilution is required"], quote := "You must use approximately the same sample" },
-        { kind := .duty, who := "user", what := "verify each canister connection as leak-free through preconcentrator prior to sequence", when := "prior to beginning analytical sequence", quote := "verify each canister connection as leak-free through" },
-        { kind := .duty, who := "user", what := "maintain canister valves closed during preconcentrator connection leak check", when := "during the leak check", quote := "During the leak check, connect canisters to" },
-        { kind := .duty, who := "user", what := "evacuate autosampler port and monitor pressure change for 1 minute", quote := "Evacuate each port of the autosampler" },
-        { kind := .effect, who := "leak check", what := "pressure must not change by more than 0.5 psig/minute", quote := "pressure must not change by more than" },
-        { kind := .duty, who := "user", what := "implement corrective actions and retest failing sample line", cond := ["sample line fails leak check"], quote := "implement corrective actions (e.g., rechecking the" },
-        { kind := .prohibition, who := "user", what := "not perform analysis using canister connection failing leak check", quote := "Do not perform analysis using any canister" },
-        { kind := .procedure, who := "user", what := "evacuate ports, open canister valves, and document leak check results", when := "following successful leak check", quote := "Following the successful leak check, evacuate all" },
-        { kind := .duty, who := "user", what := "connect canister to preconcentration unit through port and verify leak-free", when := "prior to sample analysis sequence", quote := "connect each sample canister to the preconcentration" },
-        { kind := .duty, who := "user", what := "accurately measure sample aliquot volume using same device as calibration standards", quote := "Accurately measure the sample aliquot volume for" },
-        { kind := .duty, who := "user", what := "perform air/water check of MS prior to analyses", when := "prior to any analyses", quote := "Perform an air/water check of the MS" },
-        { kind := .duty, who := "user", what := "conduct system bakeout for preconcentrator and ramp GC column temperature", quote := "Conduct a thorough system bakeout per the" },
-        { kind := .duty, who := "user", what := "analyze preliminary IB or perform BFB instrument tuning check", quote := "Analyze a preliminary IB or perform the" },
-        { kind := .duty, who := "user", what := "analyze laboratory MB demonstrating target compounds <20 pptv or undetected", quote := "Analyze a laboratory MB to demonstrate that" },
-        { kind := .duty, who := "user", what := "analyze CCV to verify instrument calibration", quote := "Analyze a CCV to verify the instrument" },
-        { kind := .duty, who := "user", what := "analyze field samples, CCVs every 10 samples, and MBs, ending with CCV", refs := [⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "e", some 65⟩], quote := "Analyze field samples and additional CCV standards" },
-        { kind := .duty, who := "user", what := "dilute sample for reanalysis by reducing volume or adding diluent", cond := ["on-column concentration of compound exceeds calibration range"], quote := "you must dilute the sample for reanalysis" },
-        { kind := .procedure, who := "user", what := "examine chromatogram to ensure chromatographic peaks are resolved without shoulders/inflections", when := "after completing data acquisition", quote := "examine each chromatogram. Chromatographic peaks for the" },
-        { kind := .permission, who := "user", what := "manually integrate peak not properly integrated", cond := ["peak has not been integrated properly"], quote := "you may choose to manually integrate the" },
-        { kind := .duty, who := "user", what := "flag results and report how and why peak was manually integrated", cond := ["peak has been manually integrated"], quote := "you must flag the results and report" },
-        { kind := .effect, who := "compound identification", what := "compound cannot be positively identified unless four criteria are satisfied", quote := "If any of the four criteria are" },
-        { kind := .effect, who := "identification criteria", what := "RT must be within ±2 seconds of most recent calibration check", quote := "RT of the compound must be within" },
-        { kind := .effect, who := "identification criteria", what := "relative abundance ratio of qualifier to target ion within ±30% ICAL ratio", quote := "relative abundance ratio of qualifier ion response" },
-        { kind := .effect, who := "identification criteria", what := "S:N ratio of target and qualifier ions must be >3:1", quote := "S:N ratio of the target and" },
-        { kind := .effect, who := "identification criteria", what := "target and qualifier ion peaks must be co-maximized", quote := "target and qualifier ion peaks must be" },
-        { kind := .duty, who := "user", what := "quantitate samples using software and RRF of daily CCV for target compound", quote := "initiate the quantitation process using the software" },
-        { kind := .duty, who := "user", what := "calculate instrument dilution correction factor using Equation 14", cond := ["aliquot analyzed differs from typical analysis volume"], refs := [⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "e", some 65⟩], quote := "Calculate an instrument dilution correction factor (DFI)" },
-        { kind := .duty, who := "user", what := "determine final target compound concentration in air using Equation 15", refs := [⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "e", some 65⟩], quote := "Use Equation 15 in Section 12" },
-        { kind := .effect, who := "concentration in air", what := "CF = CD * DFI * DFC", quote := "CF = CD · DFI · DFC" },
-        { kind := .effect, who := "%RSD", what := "%RSD = SDRRF / RRF * 100", quote := "%RSD = SDRRF ÷ RRF ×" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65] }
-
-noncomputable def c_p63_app_Appendix_B_to_Part_63 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«p63/app-Appendix-B-to-Part-63»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-B-to-Part-63», "", none⟩, rules := [{ kind := .definition, who := "source for early reduction provisions", what := "defined equipment at chemical plants and designated facilities", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_p63_app_Appendix_C_to_Part_63 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«p63/app-Appendix-C-to-Part-63»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-C-to-Part-63», "", none⟩, rules := [{ kind := .purpose, who := "owner or operator", what := "define procedures to calculate site-specific Fbio", quote := "" },
-        { kind := .permission, who := "biological treatment unit", what := "comply without being covered and vented to air pollution control device", cond := ["acceptable level destroyed rather than emitted", "acceptable level destroyed rather than in effluent"], quote := "" },
-        { kind := .duty, who := "owner or operator", what := "determine Fbio on system as existing under the rule", quote := "" },
-        { kind := .definition, who := "biological treatment unit", what := "wastewater unit designed to promote bacteria growth to destroy organics", quote := "" },
-        { kind := .definition, who := "fbio", what := "fraction of individual applicable organic compounds biodegraded in biological unit", quote := "" },
-        { kind := .definition, who := "Fbio", what := "fraction of total applicable organic compounds biodegraded in biological unit", quote := "" },
-        { kind := .definition, who := "Fe", what := "fraction of applicable organic compounds emitted to the atmosphere", quote := "" },
-        { kind := .definition, who := "K1", what := "first order biodegradation rate constant, L/g MLVSS-hr", quote := "" },
-        { kind := .definition, who := "KL", what := "liquid-phase mass transfer coefficient, m/s", quote := "" },
-        { kind := .definition, who := "M", what := "compound specific mass flow weighted average of organic compounds, Mg/Yr", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-C-to-Part-63», "1", some 0⟩, rules := [{ kind := .duty, who := "owner or operator", what := "base fbio on collection and waste management units compliant", quote := "" },
-        { kind := .permission, who := "owner or operator", what := "choose any listed procedure", cond := ["collection system and waste units meet suppression requirements"], quote := "" },
-        { kind := .duty, who := "owner or operator", what := "choose only Method 304A, B, or batch test", cond := ["collection and waste management units not in compliance"], quote := "" },
-        { kind := .duty, who := "owner or operator", what := "represent anticipated full-scale influent changes in test influent feed", cond := ["Method 304A, B, or batch test used"], quote := "" },
-        { kind := .permission, who := "owner or operator", what := "use Procedure 1 or Procedure 4", cond := ["facility lacks site-specific removal efficiency data"], quote := "" },
-        { kind := .permission, who := "owner or operator", what := "assume first order biodegradation rate constant is zero", scope := "any regulated compound present", quote := "" },
-        { kind := .prohibition, who := "owner or operator", what := "use Method 304B", cond := ["measuring biodegradation of compounds tending to react/hydrolyze in scrubber"], quote := "" },
-        { kind := .prohibition, who := "owner or operator", what := "use Method 304A", cond := ["Henry's law value not available for Form V"], quote := "" },
-        { kind := .duty, who := "owner or operator", what := "make feed flow representative of wastewater treated after enclosing system", cond := ["using Method 304A or 304B"], quote := "" },
-        { kind := .duty, who := "owner or operator", what := "demonstrate unit achieves acceptable level of control across parameter ranges", cond := ["wide ranges of variation in operating parameters"], quote := "" },
-        { kind := .duty, who := "owner or operator", what := "use Henry's law values in Table I", scope := "Form V", quote := "" },
-        { kind := .prohibition, who := "owner or operator", what := "use procedure to demonstrate compound is biodegradable", cond := ["Form V line 11 greater than line 13"], quote := "" },
-        { kind := .duty, who := "owner or operator", what := "complete Forms II, III, and V for each organic compound", cond := ["Method 304A used"], quote := "" },
-        { kind := .duty, who := "owner or operator", what := "alter BASTE or TOXCHEM models to output KL on site-specific parameters", cond := ["BASTE or TOXCHEM used"], quote := "" },
-        { kind := .duty, who := "owner or operator", what := "substitute Table I Henry's law values in BASTE or TOXCHEM", cond := ["BASTE or TOXCHEM used"], quote := "" },
-        { kind := .prohibition, who := "owner or operator", what := "use default value for KL", quote := "" },
-        { kind := .duty, who := "owner or operator", what := "complete Forms I, II, and III for each organic compound", cond := ["Method 304B used"], quote := "" },
-        { kind := .prohibition, who := "owner or operator", what := "use Procedure 3", exc := ["thoroughly mixed treatment unit"], quote := "" },
-        { kind := .duty, who := "owner or operator", what := "ensure batch test SO/XO ratio initially less than 0.5", quote := "" },
-        { kind := .duty, who := "owner or operator", what := "maintain dissolved oxygen at or above 2 mg/liter", scope := "aerated or sealed reactor test", quote := "" },
-        { kind := .duty, who := "owner or operator", what := "take minimum of six samples over test period", scope := "batch test", quote := "" },
-        { kind := .duty, who := "owner or operator", what := "verify equilibrium assumption before conducting batch experiments with biomass", quote := "" },
-        { kind := .duty, who := "owner or operator", what := "prepare and maintain QA/QC plan at the source", quote := "" },
-        { kind := .duty, who := "owner or operator", what := "divide biological unit into zones with uniform characteristics", scope := "Procedure 5", quote := "" },
-        { kind := .prohibition, who := "owner or operator", what := "use correlation method of estimating zone concentrations", cond := ["monitoring of each zone required", "precision inferior to actual sampling error"], quote := "" },
-        { kind := .duty, who := "owner or operator", what := "complete Form XIII for each compound of concern treated", scope := "Procedure 5", quote := "" },
-        { kind := .effect, who := "total Fbio", what := "Fbio = sum(fbio * M) / sum(M)", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-C-to-Part-63», "2", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-C-to-Part-63», "3", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-C-to-Part-63», "4", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-C-to-Part-63», "5", some 4⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_p63_app_Appendix_D_to_Part_63 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«p63/app-Appendix-D-to-Part-63»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-D-to-Part-63», "", none⟩, rules := [{ kind := .procedure, who := "EPA", what := "apply exclusively to EPA methods developed by OW and ORCR", quote := "This procedure is to be applied exclusively" },
-        { kind := .duty, who := "person", what := "validate alternative methods under Sections 5.1 and 5.3 of Test Method 301", refs := [⟨UsLaw.Cfr.T40.«p63/app-Appendix-A-to-Part-63», "", none⟩], quote := "Alternative methods developed by any other group" },
-        { kind := .definition, who := "waste", what := "waste and wastewater", quote := "“waste” means waste and wastewater" },
-        { kind := .duty, who := "person", what := "apply procedure once for each waste matrix", quote := "This procedure shall be applied once" },
-        { kind := .definition, who := "waste matrix", what := "target compound mixture and medium formulation suspending target compounds", quote := "Waste matrix in the context of this" },
-        { kind := .duty, who := "owner or operator", what := "prepare a sampling plan", quote := "The owner or operator shall prepare" },
-        { kind := .duty, who := "person", what := "collect wastewater samples minimizing organic loss and maintaining sample integrity", quote := "Wastewater samples shall be collected using sampling" },
-        { kind := .duty, who := "person", what := "include in sample plan procedures determining regulated compound recovery efficiency", quote := "The sample plan shall include procedures" },
-        { kind := .duty, who := "person", what := "collect twice the number of samples required by applicable regulation", quote := "collect twice the number of samples required" },
-        { kind := .duty, who := "person", what := "designate and label half spiked and half unspiked", quote := "Designate and label half the sample vials" },
-        { kind := .duty, who := "person", what := "inject all target compounds into each spiked sample immediately before/after sampling", quote := "inject, either individually or as a solution" },
-        { kind := .effect, who := "mass of each spiked compound", what := "40 to 60 percent of mass expected in waste matrix", cond := ["concentration of target compounds in waste is known"], quote := "shall be 40 to 60 percent of the mass expected" },
-        { kind := .effect, who := "mass of each spiked compound", what := "40 to 60 percent of limit allowed in applicable regulation", cond := ["concentration of target compounds is not known"], quote := "shall be 40 to 60 percent of the limit allowed" },
-        { kind := .duty, who := "person", what := "analyze both spiked and unspiked samples with chosen method", quote := "Analyze both sets of samples" },
-        { kind := .duty, who := "person", what := "determine fraction of spiked compound recovered R for each sample pair", quote := "determine the fraction of spiked compound recovered" },
-        { kind := .effect, who := "chosen method", what := "acceptable for a compound", cond := ["0.70 <= R <= 1.30"], quote := "In order for the chosen method to be acceptable" },
-        { kind := .duty, who := "person", what := "evaluate another method for acceptance if average R fails criterion", exc := ["0.70 <= R <= 1.30"], quote := "another method shall be evaluated for acceptance" },
-        { kind := .duty, who := "person", what := "report average R value in test report and correct reported measurements", quote := "Report the average R value in the test" },
-        { kind := .permission, who := "person", what := "multiply reported result with appropriate published fm value for compound", cond := ["applicable regulation allows mass correction by published fm"], quote := "multiply the reported result calculated above" }] }],
-    worded := [none] }
-
-noncomputable def c_p63_app_Appendix_E_to_Part_63 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«p63/app-Appendix-E-to-Part-63»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-E-to-Part-63», "", none⟩, rules := [{ kind := .duty, who := "person", what := "follow procedure during unsafe sampling conditions under § 63.453(p)(3)", refs := [⟨UsLaw.Cfr.T40.«s63.453», "p/3", some 64⟩], quote := "Subpart S requires this procedure in § 63.453(p)(3)" },
-        { kind := .purpose, who := "EPA", what := "estimate HAP concentration within open biological treatment unit from inlet/outlet data", quote := "The purpose of this procedure is to estimate" },
-        { kind := .definition, who := "biological treatment unit", what := "wastewater treatment unit designed and operated to destroy organic materials", quote := "Biological treatment unit = wastewater treatment unit" },
-        { kind := .definition, who := "fbio", what := "fraction of organic compounds in wastewater biodegraded in biological treatment unit", quote := "fbio = The fraction of organic compounds" },
-        { kind := .definition, who := "Fe", what := "fraction of applicable organic compounds emitted from wastewater to atmosphere", quote := "Fe = The fraction of applicable organic" },
-        { kind := .definition, who := "K1", what := "first-order biodegradation rate constant, L/g MLVSS-hr", quote := "K1 = First-order biodegradation rate constant" },
-        { kind := .definition, who := "KL", what := "liquid-phase mass transfer coefficient, m/s", quote := "KL = Liquid-phase mass transfer coefficient" },
-        { kind := .definition, who := "Ks", what := "Monod biorate constant at half maximum rate, g/m3", quote := "Ks = Monod biorate constant at half" },
-        { kind := .permission, who := "person", what := "use procedure only under unsafe sampling conditions to estimate fbio", quote := "This procedure may be used only under" },
-        { kind := .duty, who := "person", what := "complete formal compliance demonstration procedures of fbio once unsafe conditions pass", when := "unsafe conditions have passed", quote := "formal compliance demonstration procedures of fbio based" },
-        { kind := .duty, who := "owner or operator", what := "make specified basic variables, inlet/outlet HAP, and biomass concentration available", scope := "unsafe sampling conditions", quote := "" },
-        { kind := .duty, who := "person", what := "select composite Ks so calculated fbio within 10 percent of Form 1", quote := "" },
-        { kind := .prohibition, who := "person", what := "use negative kinetic constant with Monod model", cond := ["negative value obtained for Ks"], quote := "" },
-        { kind := .prohibition, who := "person", what := "use test procedure for evaluating unit performance", cond := ["negative value of Ks is obtained"], quote := "" },
-        { kind := .effect, who := "estimated zone concentration", what := "must be within 25 percent of measured concentration", cond := ["measured concentration exceeds 8 mg/L"], quote := "" },
-        { kind := .effect, who := "estimated zone concentration", what := "must be within 2 mg/L of measured concentration", cond := ["measured concentration is 8 mg/L or less"], quote := "" },
-        { kind := .duty, who := "person", what := "achieve zone concentration criteria for 80 percent of performance test data sets", quote := "" },
-        { kind := .prohibition, who := "person", what := "use test procedure for evaluating unit performance", cond := ["negative values obtained for K1 and Ks"], quote := "" },
-        { kind := .duty, who := "person", what := "obtain site-specific KL for each zone during unsafe sampling conditions", quote := "" },
-        { kind := .prohibition, who := "person", what := "use default value for KL", quote := "" },
-        { kind := .duty, who := "person", what := "report computer model input parameters as attachment to Form 4", cond := ["WATER8 model or update is used"], quote := "" },
-        { kind := .permission, who := "person", what := "use BASTE version 3.0 or TOXCHEM version 1.10 to determine KL", quote := "" },
-        { kind := .duty, who := "owner or operator", what := "prepare and submit QA/QC plan with initial performance test report", quote := "" },
-        { kind := .duty, who := "person", what := "use Form 1 to determine fbio for each open biological treatment unit", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-E-to-Part-63», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-E-to-Part-63», "2", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-E-to-Part-63», "3", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-E-to-Part-63», "4", some 3⟩, rules := [{ kind := .duty, who := "person", what := "adjust Ks and repeat procedure if fbio difference exceeds 10 percent", cond := ["calculated fbio differs by more than 10 percent"], quote := "adjust Ks (decrease Ks if the fbio" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-E-to-Part-63», "4/i", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-E-to-Part-63», "4/ii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-E-to-Part-63», "4/iii", some 6⟩, rules := [{ kind := .effect, who := "model inputs and outputs", what := "become part of documentation of fbio determination", quote := "shall become part of the documentation of the fbio" },
-        { kind := .duty, who := "owner or operator", what := "use Form 4 procedure or adjust model KL to equivalent value", cond := ["models do not provide equivalent KL values"], quote := "owner or operator shall either use the appropriate" },
-        { kind := .duty, who := "person", what := "report computer model input parameters on Forms 5, 6, and 7", quote := "Report the input parameters that you used" },
-        { kind := .duty, who := "person", what := "add submerged air KL to Forms 5 and 6 KL", cond := ["unit has submerged air flow"], quote := "you must add the value of KL" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-E-to-Part-63», "5", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-E-to-Part-63», "6", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-E-to-Part-63», "7", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Appendix-E-to-Part-63», "8", some 10⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_p63_app_Table_1_to_Subpart_CCCCCCC_of_Part_63 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«p63/app-Table-1-to-Subpart-CCCCCCC-of-Part-63»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Table-1-to-Subpart-CCCCCCC-of-Part-63», "", none⟩, rules := [{ kind := .effect, who := "owner or operator", what := "Part 63 General Provisions apply as specified in Table 1", refs := [⟨UsLaw.Cfr.T40.«s63.11599», "", none⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_p63_app_Table_1_to_Subpart_DDDDDDD_of_Part_63 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«p63/app-Table-1-to-Subpart-DDDDDDD-of-Part-63»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Table-1-to-Subpart-DDDDDDD-of-Part-63», "", none⟩, rules := [{ kind := .duty, who := "regulated party", what := "meet each applicable requirement in Table 1", refs := [⟨UsLaw.Cfr.T40.«s63.11619», "", none⟩], quote := "you must meet each requirement" }] }],
-    worded := [none] }
-
-noncomputable def c_p63_app_Table_1_to_Subpart_EEEEEEE_of_Part_63 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«p63/app-Table-1-to-Subpart-EEEEEEE-of-Part-63»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Table-1-to-Subpart-EEEEEEE-of-Part-63», "", none⟩, rules := [{ kind := .effect, who := "source owner or operator", what := "comply with General Provisions according to Table 1", refs := [⟨UsLaw.Cfr.T40.«s63.11650», "", none⟩], quote := "you must comply with the applicable General" }] }],
-    worded := [none] }
-
-noncomputable def c_p63_app_Table_1_to_Subpart_HHHHHHH_of_Part_63 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«p63/app-Table-1-to-Subpart-HHHHHHH-of-Part-63»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Table-1-to-Subpart-HHHHHHH-of-Part-63», "", none⟩, rules := [{ kind := .duty, who := "affected source", what := "meet emission limits and standards for existing sources", scope := "existing sources", refs := [⟨UsLaw.Cfr.T40.«p63/app-Table-1-to-Subpart-HHHHHHH-of-Part-63», "", none⟩], quote := "You must meet this emissionlimit" }] }],
-    worded := [none] }
-
-noncomputable def c_p63_app_Table_10_to_Subpart_HHHHHHH_of_Part_63 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«p63/app-Table-10-to-Subpart-HHHHHHH-of-Part-63»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Table-10-to-Subpart-HHHHHHH-of-Part-63», "", none⟩, rules := [{ kind := .effect, who := "hazardous air pollutant", what := "subject to resin and process wastewater provisions using method", refs := [⟨UsLaw.Cfr.T40.«s63.14», "", none⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_p63_app_Table_2_to_Subpart_HHHHHHH_of_Part_63 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«p63/app-Table-2-to-Subpart-HHHHHHH-of-Part-63»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Table-2-to-Subpart-HHHHHHH-of-Part-63», "", none⟩, rules := [{ kind := .duty, who := "affected source", what := "meet emission limits and standards for new sources", exc := ["specified in § 63.11880(d)"], scope := "new sources", refs := [⟨UsLaw.Cfr.T40.«s63.11870», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.11880», "d", some 3⟩, ⟨UsLaw.Cfr.T40.«p63/app-Table-2-to-Subpart-HHHHHHH-of-Part-63», "", none⟩], quote := "You must meet this emissionlimit" }] }],
-    worded := [none] }
-
-noncomputable def c_p63_app_Table_3_to_Subpart_HHHHHHH_of_Part_63 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«p63/app-Table-3-to-Subpart-HHHHHHH-of-Part-63»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Table-3-to-Subpart-HHHHHHH-of-Part-63», "", none⟩, rules := [{ kind := .duty, who := "owner or operator", what := "use specified storage vessel type meeting standards", refs := [⟨UsLaw.Cfr.T40.«s63.11910», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.11910», "b", some 20⟩, ⟨UsLaw.Cfr.T40.«s63.11910», "c", some 21⟩], quote := "you must use the following type" }] }],
-    worded := [none] }
-
-noncomputable def c_p63_app_Table_4_to_Subpart_HHHHHHH_of_Part_63 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«p63/app-Table-4-to-Subpart-HHHHHHH-of-Part-63»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Table-4-to-Subpart-HHHHHHH-of-Part-63», "", none⟩, rules := [{ kind := .effect, who := "Part 63 general provisions", what := "apply to subpart HHHHHHH as specified in table", quote := "Applies to subpart HHHHHHH" }] }],
-    worded := [none] }
-
-noncomputable def c_p63_app_Table_5_to_Subpart_HHHHHHH_of_Part_63 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«p63/app-Table-5-to-Subpart-HHHHHHH-of-Part-63»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Table-5-to-Subpart-HHHHHHH-of-Part-63», "", none⟩, rules := [{ kind := .duty, who := "owner or operator", what := "monitor operating parameters, establish limits, and demonstrate continuous compliance", refs := [⟨UsLaw.Cfr.T40.«s63.11940», "b/3", some 4⟩], quote := "you must monitor these operating parameters" }] }],
-    worded := [none] }
-
-noncomputable def c_p63_app_Table_6_to_Subpart_HHHHHHH_of_Part_63 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«p63/app-Table-6-to-Subpart-HHHHHHH-of-Part-63»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Table-6-to-Subpart-HHHHHHH-of-Part-63», "", none⟩, rules := [{ kind := .effect, who := "dioxin/furan congener", what := "have toxic equivalency factor specified in table", quote := "Toxicequivalencyfactor" }] }],
-    worded := [none] }
-
-noncomputable def c_p63_app_Table_7_to_Subpart_HHHHHHH_of_Part_63 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«p63/app-Table-7-to-Subpart-HHHHHHH-of-Part-63»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Table-7-to-Subpart-HHHHHHH-of-Part-63», "", none⟩, rules := [{ kind := .duty, who := "owner or operator", what := "comply with CPMS accuracy and inspection/calibration frequency requirements", quote := "your accuracy requirements are" }] }],
-    worded := [none] }
-
-noncomputable def c_p63_app_Table_8_to_Subpart_HHHHHHH_of_Part_63 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«p63/app-Table-8-to-Subpart-HHHHHHH-of-Part-63»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Table-8-to-Subpart-HHHHHHH-of-Part-63», "", none⟩, rules := [{ kind := .duty, who := "owner or operator", what := "conduct process vent performance tests using specified methods", refs := [⟨UsLaw.Cfr.T40.«s63.14», "", none⟩], quote := "You must . . . Using . . ." }] }],
-    worded := [none] }
-
-noncomputable def c_p63_app_Table_9_to_Subpart_HHHHHHH_of_Part_63 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«p63/app-Table-9-to-Subpart-HHHHHHH-of-Part-63»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Table-9-to-Subpart-HHHHHHH-of-Part-63», "", none⟩, rules := [{ kind := .duty, who := "owner or operator", what := "collect samples according to schedule for resin and wastewater", quote := "Collect samples according to the following schedule" }] }],
-    worded := [none] }
-
-noncomputable def c_p65_app_Table_1_to_Subpart_A_of_Part_65 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«p65/app-Table-1-to-Subpart-A-of-Part-65»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«p65/app-Table-1-to-Subpart-A-of-Part-65», "", none⟩, rules := [{ kind := .effect, who := "referencing subpart provisions", what := "subject to specified general provisions of parts 60 61 63", quote := "40 CFR part 60, subpart A" }] }],
-    worded := [none] }
-
-noncomputable def c_p65_app_Table_1_to_Subpart_D_of_Part_65 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«p65/app-Table-1-to-Subpart-D-of-Part-65»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«p65/app-Table-1-to-Subpart-D-of-Part-65», "", none⟩, rules := [{ kind := .effect, who := "EPA", what := "establish concentration cutoffs for process vent group determinations", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_p65_app_Table_1_to_Subpart_F_of_Part_65 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«p65/app-Table-1-to-Subpart-F-of-Part-65»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«p65/app-Table-1-to-Subpart-F-of-Part-65», "", none⟩, rules := [{ kind := .effect, who := "owner or operator", what := "equipment monitoring frequency is based on operating time", refs := [⟨UsLaw.Cfr.T40.«s65.117», "c/3/iii", some 41⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_p65_app_Table_2_to_Subpart_A_of_Part_65 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«p65/app-Table-2-to-Subpart-A-of-Part-65»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«p65/app-Table-2-to-Subpart-A-of-Part-65», "", none⟩, rules := [{ kind := .duty, who := "person referenced", what := "comply with listed provisions of referencing subparts", quote := "You must comply with" }] }],
-    worded := [none] }
-
-noncomputable def c_p65_app_Table_2_to_Subpart_D_of_Part_65 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«p65/app-Table-2-to-Subpart-D-of-Part-65»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«p65/app-Table-2-to-Subpart-D-of-Part-65», "", none⟩, rules := [{ kind := .effect, who := "EPA", what := "establish TRE parameters and equations for NSPS subparts", refs := [⟨UsLaw.Cfr.T40.«s65.64», "h", some 35⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_p65_app_Table_3_to_Subpart_A_of_Part_65 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«p65/app-Table-3-to-Subpart-A-of-Part-65»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«p65/app-Table-3-to-Subpart-A-of-Part-65», "", none⟩, rules := [{ kind := .duty, who := "owner or operator", what := "choose one monitoring frequency with detection sensitivity level", cond := ["alternative work practice is used"], amt := "60, 85, 100 grams per hour", quote := "the owner or operator must choose" }] }],
-    worded := [none] }
-
-noncomputable def c_p65_app_Table_3_to_Subpart_D_of_Part_65 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«p65/app-Table-3-to-Subpart-D-of-Part-65»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«p65/app-Table-3-to-Subpart-D-of-Part-65», "", none⟩, rules := [{ kind := .effect, who := "EPA", what := "establish TRE parameters and equations for HON subparts", refs := [⟨UsLaw.Cfr.T40.«s65.64», "h", some 35⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s63_11606 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11606»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11606», "a", some 0⟩, rules := [{ kind := .power, who := "EPA or delegated agency", what := "implement and enforce subpart", quote := "subpart can be implemented and enforced by" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11606», "b", some 1⟩, rules := [{ kind := .power, who := "EPA Administrator", what := "retain specified authorities upon delegation to state, local, or tribal agency", refs := [⟨UsLaw.Cfr.T40.«s63.11606», "b/1", some 2⟩, ⟨UsLaw.Cfr.T40.«s63.11606», "b/2", some 3⟩, ⟨UsLaw.Cfr.T40.«s63.11606», "b/3", some 4⟩, ⟨UsLaw.Cfr.T40.«s63.11606», "b/4", some 5⟩], quote := "authorities contained in paragraphs (b)(1) through (4)" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11606», "b/1", some 2⟩, rules := [{ kind := .power, who := "EPA Administrator", what := "approve alternative nonopacity emissions standard under § 63.6(g)", quote := "Approval of an alternative nonopacity emissions standard" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11606», "b/2", some 3⟩, rules := [{ kind := .power, who := "EPA Administrator", what := "approve major change to test methods", refs := [⟨UsLaw.Cfr.T40.«s63.7», "e/2/ii", some 60⟩, ⟨UsLaw.Cfr.T40.«s63.7», "f", some 69⟩, ⟨UsLaw.Cfr.T40.«s63.90», "", none⟩], quote := "Approval of a major change to test" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11606», "b/3", some 4⟩, rules := [{ kind := .power, who := "EPA Administrator", what := "approve major change to monitoring", refs := [⟨UsLaw.Cfr.T40.«s63.90», "", none⟩], quote := "Approval of a major change to monitoring" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11606», "b/4", some 5⟩, rules := [{ kind := .power, who := "EPA Administrator", what := "approve major change to recordkeeping or reporting", refs := [⟨UsLaw.Cfr.T40.«s63.90», "", none⟩], quote := "Approval of a major change to recordkeeping/reporting" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s63_11607 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11607»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11607», "", none⟩, rules := [{ kind := .definition, who := "construction", what := "onsite fabrication, erection, or installation of an affected source", refs := [⟨UsLaw.Cfr.T40.«s63.2», "", none⟩], quote := "Construction means the onsite fabrication, erection" },
-        { kind := .definition, who := "deviation", what := "instance of failing to meet subpart requirement, condition, or limitation", refs := [⟨UsLaw.Cfr.T40.«s63.11607», "1", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.11607», "2", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11607», "3", some 2⟩], quote := "Deviation means any instance in which" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11607», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11607», "2", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11607», "3", some 2⟩, rules := [{ kind := .definition, who := "dry particulate control system", what := "control device using filtration, impaction, or electrical forces", quote := "Dry particulate control system means an air" },
-        { kind := .definition, who := "fabric filter", what := "system utilizing bag filter to reduce particulate and metal HAP", quote := "Fabric filter means an air collection and" },
-        { kind := .definition, who := "material containing HAP", what := "material containing specified benzene, methylene chloride, or metal HAP thresholds", quote := "Material containing HAP means a material containing" },
-        { kind := .definition, who := "paints and allied products", what := "materials from raw materials intended to be applied to a substrate", quote := "Paints and allied products means materials such" },
-        { kind := .definition, who := "paints and allied products manufacturing", what := "production of paints and allied products leaving dried solid film", exc := ["thinners or removers", "electroplated metal films", "raw materials manufacture", "readying by end users"], refs := [⟨UsLaw.Cfr.T40.«s63.11607», "4", some 3⟩], quote := "Paints and allied products manufacturing means the production" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11607», "4", some 3⟩, rules := [{ kind := .definition, who := "paints and allied products manufacturing process", what := "equipment collectively functioning to produce paint or allied product", quote := "Paints and allied products manufacturing process means" },
-        { kind := .definition, who := "particulate matter control device", what := "equipment designed or installed to reduce metal HAP emissions", quote := "Particulate matter control device means any equipment" },
-        { kind := .definition, who := "process vessel", what := "stationary or portable tank or vessel where processing steps occur", quote := "Process vessel means any stationary or portable tank" },
-        { kind := .definition, who := "responsible official", what := "corporate officer, partner, proprietor, public executive officer, or title V official", refs := [⟨UsLaw.Cfr.T40.«s63.11607», "4/i", some 4⟩, ⟨UsLaw.Cfr.T40.«s63.11607», "4/ii", some 5⟩, ⟨UsLaw.Cfr.T40.«s63.11607», "5", some 6⟩], quote := "Responsible official means one of the following" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11607», "4/i", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11607», "4/ii", some 5⟩, rules := [{ kind := .definition, who := "storage vessel", what := "vessel storing volatile liquids containing listed volatile HAP", exc := ["motor vehicle vessels", "pressure vessels over 204.9 kPa", "impurity-only liquids", "wastewater storage tanks", "process vessels"], refs := [⟨UsLaw.Cfr.T40.«s63.11607», "5", some 6⟩], quote := "Storage vessel means a tank, container or" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11607», "5", some 6⟩, rules := [{ kind := .definition, who := "wet particulate control device", what := "control device using liquid to contact and remove particulate matter", quote := "Wet particulate control device means an air" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s63_11619 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11619»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11619», "a", some 0⟩, rules := [{ kind := .effect, who := "owner or operator", what := "subject to subpart if operating prepared feeds facility using chromium/manganese", quote := "You are subject to this subpart if" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11619», "b", some 1⟩, rules := [{ kind := .effect, who := "affected source", what := "collection of equipment and activities necessary to produce animal feed", refs := [⟨UsLaw.Cfr.T40.«s63.11619», "b/1", some 2⟩, ⟨UsLaw.Cfr.T40.«s63.11619», "b/2", some 3⟩, ⟨UsLaw.Cfr.T40.«s63.11619», "b/3", some 4⟩], quote := "prepared feeds manufacturing affected source is the" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11619», "b/1", some 2⟩, rules := [{ kind := .definition, who := "existing prepared feeds manufacturing affected source", what := "facility where construction or reconstruction commenced on or before July 27, 2009", when := "on or before July 27, 2009", quote := "affected source is existing if you commenced" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11619», "b/2", some 3⟩, rules := [{ kind := .definition, who := "new prepared feeds manufacturing affected source", what := "facility where construction or reconstruction commenced after July 27, 2009", when := "after July 27, 2009", quote := "affected source is new if you commenced" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11619», "b/3", some 4⟩, rules := [{ kind := .effect, who := "equipment and activities", what := "becomes affected source when commencing use of chromium or manganese material", quote := "becomes an affected source when you commence" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11619», "c", some 5⟩, rules := [{ kind := .exemption, who := "affected source", what := "subpart ceases to apply when facility stops using chromium or manganese", quote := "no longer subject to this subpart if" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11619», "d", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11619», "d/1", some 7⟩, rules := [{ kind := .exemption, who := "prepared feeds manufacturing facility", what := "exempt if not adding chromium or manganese materials to any product", quote := "facilities that do not add any materials" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11619», "d/2", some 8⟩, rules := [{ kind := .exemption, who := "research or laboratory facility", what := "exempt if defined under CAA section 112(c)(7)", quote := "Research or laboratory facilities as defined in" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11619», "e", some 9⟩, rules := [{ kind := .exemption, who := "owner or operator", what := "exempt from part 70 or 71 permit obligations", exc := ["required by 40 CFR 70.3(a) or 71.3"], refs := [⟨UsLaw.Cfr.T40.«s70.3», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s71.3», "", none⟩], quote := "exempt from the obligation to obtain a" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s419.52», "a", some 0⟩, rules := [{ kind := .duty, who := "existing point source subject to this subpart", what := "achieve BPT effluent limitations in table", exc := ["/us/cfr/t40/s125.30 ... /us/cfr/t40/s125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩, ⟨UsLaw.Cfr.T40.«s419.13», "d", some 9⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s419.52», "b", some 1⟩, rules := [{ kind := .effect, who := "limits set forth in paragraph (a)", what := "multiply limits by size and process factors", refs := [⟨UsLaw.Cfr.T40.«s419.52», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s419.52», "b/1", some 2⟩, ⟨UsLaw.Cfr.T40.«s419.52», "b/2", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s419.52», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s419.52», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s419.52», "b/3", some 4⟩, rules := [{ kind := .other, who := "user", what := "see comprehensive example in § 419.42(b)(3)", refs := [⟨UsLaw.Cfr.T40.«s419.42», "b/3", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s419.52», "c", some 5⟩, rules := [{ kind := .effect, who := "point source subject to this subpart", what := "apply § 419.12(c) to ballast water discharges", refs := [⟨UsLaw.Cfr.T40.«s419.12», "c", some 5⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s419.52», "d", some 6⟩, rules := [{ kind := .effect, who := "once-through cooling water", what := "pollutants are excluded from discharge allowed by paragraph (b)", refs := [⟨UsLaw.Cfr.T40.«s419.52», "b", some 1⟩], quote := "" },
+        { kind := .permission, who := "point source subject to this subpart", what := "discharge once-through cooling water with TOC not exceeding 5 mg/l", amt := "<= 5 mg/l TOC", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s419.52», "e", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s419.52», "e/1", some 8⟩, rules := [{ kind := .permission, who := "point source subject to this subpart", what := "discharge uncontaminated/solely contaminated runoff meeting limits", cond := ["wastewater consists solely of contaminated runoff", "not commingled or treated with process wastewater"], amt := "<= 15 mg/l oil and grease, <= 110 mg/l TOC", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s419.52», "e/2", some 9⟩, rules := [{ kind := .prohibition, who := "point source subject to this subpart", what := "discharge pollutants in runoff exceeding flow times tabulated concentrations", cond := ["runoff commingled or treated with process wastewater", "or uncommingled runoff exceeds 15 mg/l oil/grease or 110 mg/l TOC"], quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
 
-noncomputable def c_s63_11620 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11620»,
+noncomputable def c_s419_53 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s419.53»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11620», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or operator", what := "achieve compliance with subpart provisions", cond := ["source is existing affected source"], when := "by no later than January 5, 2012", quote := "achieve compliance with the applicable provisions of this subpart by no later than January 5, 2012" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11620», "b", some 1⟩, rules := [{ kind := .duty, who := "owner or operator", what := "achieve compliance with subpart provisions", cond := ["source is new affected source"], when := "by January 5, 2010 or startup, whichever later", quote := "achieve compliance with the applicable provisions of this subpart by January 5, 2010" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11620», "c", some 2⟩, rules := [{ kind := .duty, who := "owner or operator", what := "achieve compliance with subpart provisions", cond := ["source becomes affected under § 63.11619 after compliance dates"], when := "by date commencing use of manganese or chromium", refs := [⟨UsLaw.Cfr.T40.«s63.11619», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.11620», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.11620», "b", some 1⟩], quote := "achieve compliance with the applicable provisions of this subpart by the date" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11620», "d", some 3⟩, rules := [{ kind := .duty, who := "owner or operator", what := "comply with § 63.11621(e) cyclone requirement", cond := ["daily feed production exceeds 50 tons/day for calendar year"], when := "by July 1 of year following one-year period", amt := "> 50 tons per day", refs := [⟨UsLaw.Cfr.T40.«s63.11621», "e", some 11⟩], quote := "comply with § 63.11621(e) and all associated" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T40.«s419.53», "a", some 0⟩, rules := [{ kind := .duty, who := "existing point source subject to this subpart", what := "achieve BAT effluent limitations in table", exc := ["/us/cfr/t40/s125.30 ... /us/cfr/t40/s125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩, ⟨UsLaw.Cfr.T40.«s419.13», "d", some 9⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s419.53», "b", some 1⟩, rules := [{ kind := .effect, who := "limits set forth in paragraph (a)", what := "multiply limits by size and process factors", refs := [⟨UsLaw.Cfr.T40.«s419.53», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s419.53», "b/1", some 2⟩, ⟨UsLaw.Cfr.T40.«s419.53», "b/2", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s419.53», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s419.53», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s419.53», "b/3", some 4⟩, rules := [{ kind := .other, who := "user", what := "see comprehensive example in § 419.42(b)(3)", refs := [⟨UsLaw.Cfr.T40.«s419.42», "b/3", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s419.53», "c/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s419.53», "c/1/i", some 7⟩, rules := [{ kind := .duty, who := "existing point source subject to this subpart", what := "achieve BAT effluent limitations per process feedstock rate formula", refs := [⟨UsLaw.Cfr.T40.«s122.45», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«p419/app-Appendix-A-to-Part-419», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s419.53», "c/2", some 8⟩, rules := [{ kind := .other, who := "user", what := "see comprehensive example in § 419.43(c)(2)", refs := [⟨UsLaw.Cfr.T40.«s419.43», "c/2", some 8⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s419.53», "d", some 9⟩, rules := [{ kind := .effect, who := "point source subject to this subpart", what := "apply § 419.13(d) to ballast water discharges", refs := [⟨UsLaw.Cfr.T40.«s419.13», "d", some 9⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s419.53», "e", some 10⟩, rules := [{ kind := .effect, who := "once-through cooling water", what := "pollutants are excluded from discharge allowed by paragraph (b)", refs := [⟨UsLaw.Cfr.T40.«s419.53», "b", some 1⟩], quote := "" },
+        { kind := .permission, who := "point source subject to this subpart", what := "discharge once-through cooling water with TOC not exceeding 5 mg/l", amt := "<= 5 mg/l TOC", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s419.53», "f", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s419.53», "f/1", some 12⟩, rules := [{ kind := .permission, who := "point source subject to this subpart", what := "discharge uncontaminated/solely contaminated runoff meeting TOC limit", cond := ["wastewater consists solely of contaminated runoff", "not commingled or treated with process wastewater"], amt := "<= 110 mg/l TOC", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s419.53», "f/2", some 13⟩, rules := [{ kind := .prohibition, who := "point source subject to this subpart", what := "discharge pollutants in runoff exceeding flow times tabulated concentrations", cond := ["runoff commingled or treated with process wastewater", "or uncommingled runoff exceeds 110 mg/l TOC"], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 
-noncomputable def c_s63_11621 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11621»,
+noncomputable def c_s419_54 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s419.54»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11621», "", none⟩, rules := [{ kind := .duty, who := "owner or operator", what := "comply with management practices and standards at all times", refs := [⟨UsLaw.Cfr.T40.«s63.11621», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.11621», "b", some 6⟩, ⟨UsLaw.Cfr.T40.«s63.11621», "c", some 7⟩, ⟨UsLaw.Cfr.T40.«s63.11621», "d", some 8⟩], quote := "comply with the management practices and standards" },
-        { kind := .duty, who := "owner or operator of new source", what := "comply with requirements in paragraph (e) at all times", cond := ["average daily feed production level exceeds 50 tons per day"], refs := [⟨UsLaw.Cfr.T40.«s63.11621», "e", some 11⟩], quote := "also comply with the requirements in paragraph (e)" },
-        { kind := .duty, who := "owner or operator of existing source", what := "comply with requirements in paragraph (f) at all times", cond := ["average daily feed production level exceeds 50 tons per day"], refs := [⟨UsLaw.Cfr.T40.«s63.11621», "f", some 21⟩], quote := "also comply with the requirements in paragraph (f)" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11621», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11621», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11621», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "owner or operator", what := "use industrial vacuum system or manual sweeping to reduce dust", scope := "materials containing Cr or Mn stored, used, or handled", quote := "use either an industrial vacuum system or manual sweeping" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11621», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "owner or operator", what := "remove dust from walls, ledges, equipment and sweep or vacuum", when := "at least once per month", scope := "materials containing Cr or Mn stored, used, or handled", quote := "remove dust from walls, ledges, and equipment" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11621», "a/1/iii", some 4⟩, rules := [{ kind := .duty, who := "owner or operator", what := "keep exterior doors in immediate affected areas shut as practicable", exc := ["during normal ingress and egress", "finished product stored in closed containers and no Cr/Mn present"], scope := "immediate affected areas", quote := "keep exterior doors in the immediate affected areas shut" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11621», "a/2", some 5⟩, rules := [{ kind := .duty, who := "owner or operator", what := "maintain and operate process equipment to minimize dust creation", scope := "materials containing Cr or Mn stored, used, or handled", quote := "maintain and operate all process equipment in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11621», "b", some 6⟩, rules := [{ kind := .duty, who := "owner or operator", what := "store raw materials containing chromium or manganese in closed containers", quote := "store any raw materials containing chromium or manganese" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11621», "c", some 7⟩, rules := [{ kind := .duty, who := "owner or operator", what := "cover mixer when mixing is occurring", exc := ["when materials are being added to the mixer"], quote := "mixer where materials containing chromium or manganese" },
-        { kind := .duty, who := "owner or operator", what := "add materials containing chromium or manganese in emission-minimizing manner", quote := "added to the mixer in a manner that minimizes" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11621», "d", some 8⟩, rules := [{ kind := .duty, who := "owner or operator", what := "lessen fugitive emissions by reducing bulk loadout spout distance", refs := [⟨UsLaw.Cfr.T40.«s63.11621», "d/1", some 9⟩, ⟨UsLaw.Cfr.T40.«s63.11621», "d/2", some 10⟩], quote := "lessen fugitive emissions by reducing the distance" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11621», "d/1", some 9⟩, rules := [{ kind := .duty, who := "owner or operator", what := "use device at bulk loadout spout minimizing distance to vehicle", quote := "Use a device of any kind at the bulk" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11621», "d/2", some 10⟩, rules := [{ kind := .duty, who := "owner or operator", what := "use any other means minimizing distance between spout and vehicle", quote := "Use any other means to minimize the distance" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11621», "e", some 11⟩, rules := [{ kind := .duty, who := "owner or operator of new facility", what := "capture emissions and route to 95-percent-efficient particulate cyclone", cond := ["average daily feed production level exceeds 50 tons per day"], refs := [⟨UsLaw.Cfr.T40.«s63.11621», "e/1", some 12⟩, ⟨UsLaw.Cfr.T40.«s63.11621», "e/2", some 16⟩, ⟨UsLaw.Cfr.T40.«s63.11621», "e/3", some 20⟩], quote := "capture emissions and route them to a cyclone designed" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11621», "e/1", some 12⟩, rules := [{ kind := .duty, who := "owner or operator of new facility", what := "demonstrate cyclone 95 percent efficiency using specified methods", refs := [⟨UsLaw.Cfr.T40.«s63.11621», "e/1/i", some 13⟩, ⟨UsLaw.Cfr.T40.«s63.11621», "e/1/ii", some 14⟩, ⟨UsLaw.Cfr.T40.«s63.11621», "e/1/iii", some 15⟩], quote := "demonstrate that the cyclone is designed to reduce emissions" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11621», "e/1/i", some 13⟩, rules := [{ kind := .duty, who := "owner or operator of new facility", what := "demonstrate cyclone efficiency using manufacturer specifications", quote := "Manufacturer specifications;" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11621», "e/1/ii", some 14⟩, rules := [{ kind := .duty, who := "owner or operator of new facility", what := "demonstrate cyclone efficiency by PE or responsible official certification", quote := "Certification by a professional engineer or responsible official;" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11621», "e/1/iii", some 15⟩, rules := [{ kind := .duty, who := "owner or operator of new facility", what := "demonstrate cyclone efficiency via performance test", refs := [⟨UsLaw.Cfr.T40.«s63.11623», "", none⟩], quote := "A performance test conducted in accordance with" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11621», "e/2", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11621», "e/2/i", some 17⟩, rules := [{ kind := .duty, who := "owner or operator of new facility", what := "establish cyclone operating range provided by manufacturer", cond := ["efficiency demonstrated using manufacturer specifications"], refs := [⟨UsLaw.Cfr.T40.«s63.11621», "e/1/i", some 13⟩], quote := "range that represents proper operation of the cyclone must be provided by the manufacturer" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11621», "e/2/ii", some 18⟩, rules := [{ kind := .duty, who := "owner or operator of new facility", what := "include calculations establishing cyclone operating range in certification", cond := ["efficiency demonstrated using PE or responsible official certification"], refs := [⟨UsLaw.Cfr.T40.«s63.11621», "e/1/ii", some 14⟩], quote := "certification must include calculations to establish" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11621», "e/2/iii", some 19⟩, rules := [{ kind := .duty, who := "owner or operator of new facility", what := "monitor parameter during test and establish proper operating range", cond := ["efficiency demonstrated using performance test"], refs := [⟨UsLaw.Cfr.T40.«s63.11621», "e/1/iii", some 15⟩], quote := "monitor the inlet flow rate, inlet velocity, pressure" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11621», "e/3", some 20⟩, rules := [{ kind := .duty, who := "owner or operator of new facility", what := "maintain and operate cyclone under manufacturer specifications or standard procedures", quote := "maintain and operate the cyclone in accordance with manufacturer's" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11621», "f", some 21⟩, rules := [{ kind := .duty, who := "owner or operator of existing facility", what := "capture emissions and route to cyclone maintained per control practices", cond := ["average daily feed production level exceeds 50 tons per day"], quote := "capture emissions and route them to a cyclone" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
+      { loc := ⟨UsLaw.Cfr.T40.«s419.54», "a", some 0⟩, rules := [{ kind := .duty, who := "existing point source subject to this subpart", what := "achieve BCT effluent limitations in table", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s419.54», "b", some 1⟩, rules := [{ kind := .effect, who := "limits set forth in paragraph (a)", what := "multiply limits by size and process factors", refs := [⟨UsLaw.Cfr.T40.«s419.54», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s419.54», "b/1", some 2⟩, ⟨UsLaw.Cfr.T40.«s419.54», "b/2", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s419.54», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s419.54», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s419.54», "b/3", some 4⟩, rules := [{ kind := .other, who := "user", what := "see comprehensive example in § 419.42(b)(3)", refs := [⟨UsLaw.Cfr.T40.«s419.42», "b/3", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s419.54», "c", some 5⟩, rules := [{ kind := .effect, who := "point source subject to this subpart", what := "apply § 419.14(c) to ballast water discharges", refs := [⟨UsLaw.Cfr.T40.«s419.14», "c", some 5⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s419.54», "d", some 6⟩, rules := [{ kind := .effect, who := "once-through cooling water", what := "pollutants are excluded from discharge allowed by paragraph (b)", refs := [⟨UsLaw.Cfr.T40.«s419.54», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s419.54», "e", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s419.54», "e/1", some 8⟩, rules := [{ kind := .permission, who := "point source subject to this subpart", what := "discharge uncontaminated/solely contaminated runoff meeting oil and grease limit", cond := ["wastewater consists solely of contaminated runoff", "not commingled or treated with process wastewater"], amt := "<= 15 mg/l oil and grease", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s419.54», "e/2", some 9⟩, rules := [{ kind := .prohibition, who := "point source subject to this subpart", what := "discharge pollutants in runoff exceeding flow times tabulated concentrations", cond := ["runoff commingled or treated with process wastewater", "or uncommingled runoff exceeds 15 mg/l oil and grease"], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
 
-noncomputable def c_s63_11622 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11622»,
+noncomputable def c_s419_55 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s419.55»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11622», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or operator", what := "inspect bulk loader device monthly and record results", when := "monthly", refs := [⟨UsLaw.Cfr.T40.«s63.11621», "d", some 8⟩, ⟨UsLaw.Cfr.T40.«s63.11624», "c/4", some 27⟩], quote := "perform monthly inspections of each device to ensure" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11622», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11622», "b/1", some 2⟩, rules := [{ kind := .duty, who := "owner or operator", what := "perform quarterly inspections of cyclone and record results", when := "quarterly", refs := [⟨UsLaw.Cfr.T40.«s63.11621», "e", some 11⟩, ⟨UsLaw.Cfr.T40.«s63.11621», "f", some 21⟩, ⟨UsLaw.Cfr.T40.«s63.11624», "c", some 20⟩], quote := "perform quarterly inspections of the cyclone for corrosion" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11622», "b/2", some 3⟩, rules := [{ kind := .duty, who := "owner or operator of new source", what := "monitor and record operating parameter at least once per day", when := "at least once per day when pelleting operates", refs := [⟨UsLaw.Cfr.T40.«s63.11624», "c/4", some 27⟩], quote := "monitor inlet flow rate, inlet velocity, pressure drop" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11622», "b/3", some 4⟩, rules := [{ kind := .duty, who := "owner or operator of existing source", what := "perform weekly visual inspection of operating cyclone", when := "weekly", quote := "perform a weekly visual inspection of the operating cyclone" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s63_11623 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11623»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11623», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or operator", what := "conduct test and calculate percent reduction per paragraphs (b)-(c)", cond := ["demonstrating cyclone efficiency via performance test"], refs := [⟨UsLaw.Cfr.T40.«s63.11621», "e", some 11⟩, ⟨UsLaw.Cfr.T40.«s63.11621», "e/1/iii", some 15⟩, ⟨UsLaw.Cfr.T40.«s63.11623», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11623», "c", some 2⟩], quote := "conduct a test in accordance with paragraph (b)" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11623», "b", some 1⟩, rules := [{ kind := .duty, who := "owner or operator", what := "use Method 5 with specified runs, sampling time, and volume", amt := "at least 3 runs inlet/outlet, 60 minutes, 0.85 dscm", quote := "use Method 5 in Appendix A to part 60" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11623», "c", some 2⟩, rules := [{ kind := .duty, who := "owner or operator", what := "calculate particulate matter reduction percent using Equation 1", quote := "calculate the percent particulate matter reduction using Equation 1" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s63_11624 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11624»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11624», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11624», "a/1", some 1⟩, rules := [{ kind := .duty, who := "owner of affected source", what := "submit Initial Notification containing paragraphs (a)(1)(i) through (iv) information", when := "no later than May 5, 2010, or 120 days after subject", refs := [⟨UsLaw.Cfr.T40.«s63.11624», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T40.«s63.11624», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T40.«s63.11624», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T40.«s63.11624», "a/1/iv", some 5⟩], quote := "submit an Initial Notification no later than May 5" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11624», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11624», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11624», "a/1/iii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11624», "a/1/iv", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11624», "a/2", some 6⟩, rules := [{ kind := .duty, who := "owner of existing affected source", what := "submit Notification of Compliance Status per § 63.9(h)", when := "on or before May 4, 2012", refs := [⟨UsLaw.Cfr.T40.«s63.9», "h", some 35⟩, ⟨UsLaw.Cfr.T40.«s63.11624», "a/2/i", some 7⟩, ⟨UsLaw.Cfr.T40.«s63.11624», "a/2/ii", some 8⟩, ⟨UsLaw.Cfr.T40.«s63.11624», "a/2/iv", some 10⟩], quote := "submit a Notification of Compliance Status in accordance with § 63.9(h) of the General Provisions on or before May 4, 2012" },
-        { kind := .duty, who := "owner or operator of new affected source", what := "submit Notification of Compliance Status", when := "within 120 days of startup or October 18, 2010", refs := [⟨UsLaw.Cfr.T40.«s63.11624», "a/2/i", some 7⟩, ⟨UsLaw.Cfr.T40.«s63.11624», "a/2/ii", some 8⟩, ⟨UsLaw.Cfr.T40.«s63.11624», "a/2/iii", some 9⟩], quote := "submit a Notification of Compliance Status within 120 days of initial startup" },
-        { kind := .duty, who := "owner or operator", what := "submit Notification of Compliance Status within 120 days of using Cr/Mn", when := "within 120 days of commence using Cr/Mn", refs := [⟨UsLaw.Cfr.T40.«s63.11619», "b/3", some 4⟩, ⟨UsLaw.Cfr.T40.«s63.11620», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.11620», "b", some 1⟩], quote := "submit a Notification of Compliance Status within 120 days of the date that you commence" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11624», "a/2/i", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11624», "a/2/ii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11624», "a/2/iii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11624», "a/2/iv", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11624», "a/2/v", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11624», "b", some 12⟩, rules := [{ kind := .duty, who := "owner or operator", what := "prepare annual compliance certification report for previous calendar year", when := "by March 1 of each year", refs := [⟨UsLaw.Cfr.T40.«s63.11624», "b/1", some 13⟩, ⟨UsLaw.Cfr.T40.«s63.11624», "b/2", some 14⟩, ⟨UsLaw.Cfr.T40.«s63.11624», "b/3", some 15⟩, ⟨UsLaw.Cfr.T40.«s63.11624», "b/4", some 16⟩, ⟨UsLaw.Cfr.T40.«s63.11624», "b/5", some 17⟩, ⟨UsLaw.Cfr.T40.«s63.11624», "b/6", some 18⟩, ⟨UsLaw.Cfr.T40.«s63.11624», "b/7", some 19⟩], quote := "prepare an annual compliance certification report for the previous" },
-        { kind := .duty, who := "owner or operator", what := "submit annual compliance certification report", cond := ["any instance described by paragraph (b)(3) or (b)(4) occurred"], refs := [⟨UsLaw.Cfr.T40.«s63.11624», "b/3", some 15⟩, ⟨UsLaw.Cfr.T40.«s63.11624», "b/4", some 16⟩], quote := "submit the report if you had any instance described" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11624», "b/1", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11624», "b/2", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11624», "b/3", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11624», "b/4", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11624», "b/5", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11624», "b/6", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11624», "b/7", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11624», "c", some 20⟩, rules := [{ kind := .duty, who := "owner or operator", what := "maintain specified records in accordance with paragraphs (c)(7) through (9)", refs := [⟨UsLaw.Cfr.T40.«s63.11624», "c/1", some 21⟩, ⟨UsLaw.Cfr.T40.«s63.11624», "c/2", some 22⟩, ⟨UsLaw.Cfr.T40.«s63.11624», "c/3", some 23⟩, ⟨UsLaw.Cfr.T40.«s63.11624», "c/4", some 27⟩, ⟨UsLaw.Cfr.T40.«s63.11624», "c/5", some 45⟩, ⟨UsLaw.Cfr.T40.«s63.11624», "c/6", some 51⟩, ⟨UsLaw.Cfr.T40.«s63.11624», "c/7", some 52⟩, ⟨UsLaw.Cfr.T40.«s63.11624», "c/8", some 53⟩, ⟨UsLaw.Cfr.T40.«s63.11624», "c/9", some 54⟩], quote := "maintain the records specified in paragraphs (c)(1) through (6)" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11624», "c/1", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11624», "c/2", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11624», "c/3", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11624», "c/3/i", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11624», "c/3/ii", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11624», "c/3/iii", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11624», "c/4", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11624», "c/4/i", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11624», "c/4/i/A", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11624», "c/4/i/B", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11624», "c/4/i/C", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11624», "c/4/ii", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11624», "c/4/ii/A", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11624», "c/4/ii/B", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11624», "c/4/ii/C", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11624», "c/4/iii", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11624», "c/4/iii/A", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11624», "c/4/iii/B", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11624», "c/4/iii/C", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11624», "c/4/iv", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11624», "c/4/iv/A", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11624», "c/4/iv/B", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11624», "c/4/iv/C", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11624», "c/4/v", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11624», "c/5", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11624», "c/5/i", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11624», "c/5/i/A", some 47⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11624», "c/5/i/B", some 48⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11624», "c/5/i/C", some 49⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11624», "c/5/ii", some 50⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11624», "c/6", some 51⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11624», "c/7", some 52⟩, rules := [{ kind := .duty, who := "owner or operator", what := "keep records in form suitable and readily available for expeditious review", refs := [⟨UsLaw.Cfr.T40.«s63.10», "b/1", some 11⟩], quote := "in a form suitable and readily available for expeditious review" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11624», "c/8", some 53⟩, rules := [{ kind := .duty, who := "owner or operator", what := "keep each record for 5 years following date of action", amt := "5 years", refs := [⟨UsLaw.Cfr.T40.«s63.10», "b/1", some 11⟩], quote := "keep each record for 5 years following the date" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11624», "c/9", some 54⟩, rules := [{ kind := .duty, who := "owner or operator", what := "keep each record onsite for at least 2 years", amt := "2 years", refs := [⟨UsLaw.Cfr.T40.«s63.10», "b/1", some 11⟩], quote := "keep each record onsite for at least 2 years" },
-        { kind := .permission, who := "owner or operator", what := "keep records offsite for remaining 3 years", amt := "3 years", quote := "may keep the records offsite for the remaining 3 years" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11624», "d", some 55⟩, rules := [{ kind := .duty, who := "owner or operator", what := "submit notification in accordance with § 63.11619(c)", cond := ["no longer use materials containing Mn or Cr after January 5, 2010"], refs := [⟨UsLaw.Cfr.T40.«s63.11619», "c", some 5⟩, ⟨UsLaw.Cfr.T40.«s63.11624», "d/1", some 56⟩, ⟨UsLaw.Cfr.T40.«s63.11624», "d/2", some 57⟩], quote := "submit a Notification in accordance with § 63.11619(c)" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11624», "d/1", some 56⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11624», "d/2", some 57⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57] }
-
-noncomputable def c_s63_11625 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11625»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11625», "", none⟩, rules := [{ kind := .effect, who := "General Provisions", what := "apply to facilities according to Table 1 of subpart", refs := [⟨UsLaw.Cfr.T40.«s63.1», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.16», "", none⟩], quote := "Table 1 of this subpart shows which parts" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s419.55», "", none⟩, rules := [{ kind := .duty, who := "existing source subject to this subpart", what := "comply with 40 CFR 403 and achieve PSES standards", exc := ["/us/cfr/t40/s403.7", "/us/cfr/t40/s403.13"], when := "introducing pollutants into a publicly owned treatment works", refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s403.13», "", none⟩, ⟨UsLaw.Cfr.T40.«s419.53», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s419.53», "b", some 1⟩], quote := "" }] }],
     worded := [none] }
 
-noncomputable def c_s63_11626 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11626»,
+noncomputable def c_s419_56 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s419.56»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11626», "a", some 0⟩, rules := [{ kind := .power, who := "EPA or delegated agency", what := "implement and enforce this subpart", quote := "subpart can be implemented and enforced by EPA" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11626», "b", some 1⟩, rules := [{ kind := .power, who := "EPA Administrator", what := "retain specified non-delegable authorities", refs := [⟨UsLaw.Cfr.T40.«s63.11626», "c", some 2⟩], quote := "authorities contained in paragraph (c) of this section are retained" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11626», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11626», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11626», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11626», "c/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11626», "c/4", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11626», "c/5", some 7⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s419.56», "a", some 0⟩, rules := [{ kind := .duty, who := "new source subject to this subpart", what := "achieve NSPS effluent limitations in table", refs := [⟨UsLaw.Cfr.T40.«s419.13», "d", some 9⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s419.56», "b", some 1⟩, rules := [{ kind := .effect, who := "limits set forth in paragraph (a)", what := "multiply limits by size and process factors", refs := [⟨UsLaw.Cfr.T40.«s419.56», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s419.56», "b/1", some 2⟩, ⟨UsLaw.Cfr.T40.«s419.56», "b/2", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s419.56», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s419.56», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s419.56», "b/3", some 4⟩, rules := [{ kind := .other, who := "user", what := "see comprehensive example in § 419.42(b)(3)", refs := [⟨UsLaw.Cfr.T40.«s419.42», "b/3", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s419.56», "c", some 5⟩, rules := [{ kind := .effect, who := "point source subject to this subpart", what := "apply § 419.16(c) to ballast water discharges", refs := [⟨UsLaw.Cfr.T40.«s419.16», "c", some 5⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s419.56», "d", some 6⟩, rules := [{ kind := .effect, who := "once-through cooling water", what := "pollutants are excluded from discharge allowed by paragraph (b)", refs := [⟨UsLaw.Cfr.T40.«s419.56», "b", some 1⟩], quote := "" },
+        { kind := .permission, who := "point source subject to this subpart", what := "discharge once-through cooling water with TOC not exceeding 5 mg/l", amt := "<= 5 mg/l TOC", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s419.56», "e", some 7⟩, rules := [] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
 
-noncomputable def c_s63_11627 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11627»,
+noncomputable def c_s419_57 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s419.57»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11627», "", none⟩, rules := [{ kind := .definition, who := "Animal feed", what := "specified feed items for animals, excluding dog and cat food", quote := "Animal feed includes: Dehydrated alfalfa meal" },
-        { kind := .definition, who := "Average daily feed production level", what := "average amount of animal feed products produced each day over an annual period", quote := "Average daily feed production level means" },
-        { kind := .definition, who := "Cyclone", what := "mechanically aided collector separating particulate matter using inertia", quote := "Cyclone means a mechanically aided collector" },
-        { kind := .definition, who := "Material containing chromium", what := "material containing at least 0.1 percent chromium by weight", amt := ">= 0.1%", quote := "Material containing chromium means a material" },
-        { kind := .definition, who := "Material containing manganese", what := "material containing at least 1.0 percent manganese by weight", amt := ">= 1.0%", quote := "Material containing manganese means a material" },
-        { kind := .definition, who := "Pelleting operations", what := "operations that make pelleted animal feed", quote := "Pelleting operations means all operations" },
-        { kind := .definition, who := "Prepared feeds manufacturing facility", what := "facility primarily engaged in manufacturing animal feed", quote := "Prepared feeds manufacturing facility means" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T40.«s419.57», "", none⟩, rules := [{ kind := .duty, who := "new source subject to this subpart", what := "comply with 40 CFR part 403 and achieve PSNS standards", exc := ["/us/cfr/t40/s403.7"], when := "introducing pollutants into a POTW", refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s419.57», "a", some 0⟩, rules := [{ kind := .effect, who := "total refinery flow contribution to POTW", what := "meet tabulated standards for oil and grease and ammonia", refs := [⟨UsLaw.Cfr.T40.«s419.56», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s419.56», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s419.57», "b", some 1⟩, rules := [{ kind := .effect, who := "cooling tower discharge flow to POTW", what := "calculate standard by multiplying standard, total flow, and cooling ratio", amt := "1 mg/l Total chromium", quote := "" }] }],
+    worded := [none, some 0, some 1] }
 
-noncomputable def c_s63_11640 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11640»,
+noncomputable def c_s420_01 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.01»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11640», "a", some 0⟩, rules := [{ kind := .effect, who := "owner or operator", what := "subject to subpart if operating area source gold mine facility", refs := [⟨UsLaw.Cfr.T40.«s63.11651», "", none⟩], quote := "You are subject to this subpart" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11640», "b", some 1⟩, rules := [{ kind := .effect, who := "affected source", what := "collection of specified processes at gold mine facility", refs := [⟨UsLaw.Cfr.T40.«s63.11651», "", none⟩], quote := "This subpart applies to each" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11640», "b/1", some 2⟩, rules := [{ kind := .definition, who := "existing affected source", what := "source commencing construction or reconstruction on or before April 28, 2010", when := "on or before April 28, 2010", quote := "An affected source is existing" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11640», "b/2", some 3⟩, rules := [{ kind := .definition, who := "new affected source", what := "source commencing construction or reconstruction after April 28, 2010", when := "after April 28, 2010", quote := "An affected source is new" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11640», "c", some 4⟩, rules := [{ kind := .exemption, who := "research and development facilities", what := "exempt from this subpart", refs := [⟨UsLaw.Usc.T42.«s7412», "c/7", some 31⟩], quote := "subpart does not apply to research" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11640», "d", some 5⟩, rules := [{ kind := .duty, who := "owner or operator", what := "have or obtain a part 70 or 71 permit", quote := "you must have or you must obtain" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+      { loc := ⟨UsLaw.Cfr.T40.«s420.01», "a", some 0⟩, rules := [{ kind := .other, who := "Iron and Steel Point Source Category", what := "provisions apply to discharges and pollutant introductions to POTWs", quote := "provisions of this part apply to" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.01», "b/1", some 2⟩, rules := [{ kind := .exemption, who := "specified central treatment facilities", what := "temporarily excluded from provisions of this part", cond := ["owner requests alternative effluent limitations", "owner provides information in (b)(2)"], when := "on or before July 26, 1982", refs := [⟨UsLaw.Cfr.T40.«s420.01», "b/2", some 3⟩], quote := "are temporarily excluded from the provisions" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.01», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.01», "b/2/i", some 4⟩, rules := [{ kind := .duty, who := "owner or operator", what := "submit schematic diagram of existing wastewater treatment facility", refs := [⟨UsLaw.Cfr.T40.«s420.01», "b/1", some 2⟩], quote := "schematic diagram of the existing wastewater" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.01», "b/2/ii", some 5⟩, rules := [{ kind := .duty, who := "owner or operator", what := "submit existing monitoring data for discharges to and from facility", refs := [⟨UsLaw.Cfr.T40.«s420.01», "b/1", some 2⟩], quote := "Existing monitoring data relating to discharges" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.01», "b/2/iii", some 6⟩, rules := [{ kind := .duty, who := "owner or operator", what := "submit scale map of plant area served by treatment facility", refs := [⟨UsLaw.Cfr.T40.«s420.01», "b/1", some 2⟩], quote := "scale map of the area of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.01», "b/2/iv", some 7⟩, rules := [{ kind := .duty, who := "owner or operator", what := "submit estimate of least costly investment and treatment description", refs := [⟨UsLaw.Cfr.T40.«s420.01», "b/1", some 2⟩], quote := "estimate of the least costly investment" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.01», "b/2/v", some 8⟩, rules := [{ kind := .duty, who := "owner or operator", what := "submit effluent limitations achievable with Agency's model cost estimate", refs := [⟨UsLaw.Cfr.T40.«s420.01», "b/1", some 2⟩, ⟨UsLaw.Cfr.T40.«s420.01», "b/2/iv", some 7⟩], quote := "effluent limitations or standards which could" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.01», "b/2/vi", some 9⟩, rules := [{ kind := .duty, who := "owner or operator", what := "submit production rates in tons per day for contributing processes", refs := [⟨UsLaw.Cfr.T40.«s420.01», "b/1", some 2⟩], quote := "Production rates in tons per day" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.01», "b/3", some 10⟩, rules := [{ kind := .duty, who := "owner or operator", what := "base alternative effluent limitations request on high compliance expenditure belief", refs := [⟨UsLaw.Cfr.T40.«s420.01», "b/1", some 2⟩], quote := "request described in subsection (b)(1) of" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
-noncomputable def c_s63_11641 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11641»,
+noncomputable def c_s420_02 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.02»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11641», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or operator", what := "comply with subpart no later than February 17, 2014", cond := ["owns or operates existing affected source"], when := "no later than February 17, 2014", quote := "you must comply with the applicable" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11641», "b", some 1⟩, rules := [{ kind := .duty, who := "owner or operator", what := "comply with subpart no later than February 17, 2011", cond := ["initial startup on or before February 17, 2011"], when := "no later than February 17, 2011", quote := "you must comply with the provisions" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11641», "c", some 2⟩, rules := [{ kind := .duty, who := "owner or operator", what := "comply with subpart upon startup of affected source", cond := ["initial startup after February 17, 2011"], when := "upon startup of your affected source", quote := "you must comply with the provisions" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s420.02», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.02», "a", some 0⟩, rules := [{ kind := .definition, who := "TSS", what := "value obtained by method specified in 40 CFR 136.3", refs := [⟨UsLaw.Cfr.T40.«s136.3», "", none⟩], quote := "value obtained by the method specified" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.02», "b", some 1⟩, rules := [{ kind := .definition, who := "oil and grease", what := "value obtained by method specified in 40 CFR 136.3", refs := [⟨UsLaw.Cfr.T40.«s136.3», "", none⟩], quote := "value obtained by the method specified" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.02», "c", some 2⟩, rules := [{ kind := .definition, who := "ammonia-N", what := "value obtained by distillation and Nesslerization method in 40 CFR 136.3", refs := [⟨UsLaw.Cfr.T40.«s136.3», "", none⟩], quote := "value obtained by manual distillation" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.02», "d", some 3⟩, rules := [{ kind := .definition, who := "cyanide", what := "total cyanide determined by method specified in 40 CFR 136.3", refs := [⟨UsLaw.Cfr.T40.«s136.3», "", none⟩], quote := "determined by the method specified in" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.02», "e", some 4⟩, rules := [{ kind := .definition, who := "phenols 4AAP", what := "value obtained by method specified in 40 CFR 136.3", refs := [⟨UsLaw.Cfr.T40.«s136.3», "", none⟩], quote := "value obtained by the method specified" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.02», "f", some 5⟩, rules := [{ kind := .definition, who := "TRC", what := "value obtained by iodometric titration method in 40 CFR 136.3", refs := [⟨UsLaw.Cfr.T40.«s136.3», "", none⟩], quote := "value obtained by the iodometric titration" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.02», "g", some 6⟩, rules := [{ kind := .definition, who := "chromium", what := "total chromium determined by method specified in 40 CFR 136.3", refs := [⟨UsLaw.Cfr.T40.«s136.3», "", none⟩], quote := "determined by the method specified in" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.02», "h", some 7⟩, rules := [{ kind := .definition, who := "hexavalent chromium", what := "value obtained by method specified in 40 CFR 136.3", refs := [⟨UsLaw.Cfr.T40.«s136.3», "", none⟩], quote := "value obtained by the method specified" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.02», "i", some 8⟩, rules := [{ kind := .definition, who := "copper", what := "total copper determined by method specified in 40 CFR 136.3", refs := [⟨UsLaw.Cfr.T40.«s136.3», "", none⟩], quote := "determined by the method specified in" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.02», "j", some 9⟩, rules := [{ kind := .definition, who := "lead", what := "total lead determined by method specified in 40 CFR 136.3", refs := [⟨UsLaw.Cfr.T40.«s136.3», "", none⟩], quote := "determined by the method specified in" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.02», "k", some 10⟩, rules := [{ kind := .definition, who := "nickel", what := "total nickel determined by method specified in 40 CFR 136.3", refs := [⟨UsLaw.Cfr.T40.«s136.3», "", none⟩], quote := "determined by the method specified in" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.02», "l", some 11⟩, rules := [{ kind := .definition, who := "zinc", what := "total zinc determined by method specified in 40 CFR 136.3", refs := [⟨UsLaw.Cfr.T40.«s136.3», "", none⟩], quote := "determined by the method specified in" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.02», "m", some 12⟩, rules := [{ kind := .definition, who := "benzene", what := "value obtained by standard method 602 in 44 FR 69464", quote := "value obtained by the standard method" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.02», "n", some 13⟩, rules := [{ kind := .definition, who := "benzo(a)pyrene", what := "value obtained by standard method 610 in 44 FR 69464", quote := "value obtained by the standard method" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.02», "o", some 14⟩, rules := [{ kind := .definition, who := "naphthalene", what := "value obtained by standard method 610 in 44 FR 69464", quote := "value obtained by the standard method" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.02», "p", some 15⟩, rules := [{ kind := .definition, who := "tetrachloroethylene", what := "value obtained by standard method 610 in 44 FR 69464", quote := "value obtained by the standard method" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.02», "q", some 16⟩, rules := [{ kind := .definition, who := "pH", what := "value obtained by standard method specified in 40 CFR 136.3", refs := [⟨UsLaw.Cfr.T40.«s136.3», "", none⟩], quote := "value obtained by the standard method" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.02», "r", some 17⟩, rules := [{ kind := .definition, who := "non-process wastewaters", what := "utility, remediation, dewatering, and non-production associated wastewaters", quote := "utility wastewaters (for example, water" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.02», "s", some 18⟩, rules := [{ kind := .definition, who := "nitrification", what := "oxidation of ammonium salts to nitrites and then nitrates via bacteria", refs := [⟨UsLaw.Cfr.T40.«s420.02», "s/1", some 19⟩, ⟨UsLaw.Cfr.T40.«s420.02», "s/2", some 20⟩], quote := "oxidation of ammonium salts to nitrites" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.02», "s/1", some 19⟩, rules := [{ kind := .other, who := "nitrification system", what := "single or two-stage activated sludge wastewater treatment system", refs := [⟨UsLaw.Cfr.T40.«s420.02», "s", some 18⟩], quote := "single or two-stage activated sludge" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.02», "s/2", some 20⟩, rules := [{ kind := .other, who := "nitrification system", what := "marsh/pond wetlands maintained to remove ammonia-N", refs := [⟨UsLaw.Cfr.T40.«s420.02», "s", some 18⟩], quote := "Wetlands specifically developed with a marsh/pond" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.02», "t", some 21⟩, rules := [{ kind := .definition, who := "storm water from the immediate process area", what := "outdoor process contact, containment, and wastewater treatment storm water", quote := "storm water that comes into contact" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.02», "u", some 22⟩, rules := [{ kind := .definition, who := "2,3,7,8-TCDF", what := "2,3,7,8-tetrachlorodibenzofuran", quote := "2,3,7,8-TCDF means 2,3,7,8-tetrachlorodibenzofuran" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
+
+noncomputable def c_s420_03 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.03»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.03», "a", some 0⟩, rules := [{ kind := .permission, who := "direct discharging point source", what := "qualify for alternative effluent limitations calculated by totaling mass limitations", exc := ["disqualified under paragraphs (c) through (f)"], refs := [⟨UsLaw.Cfr.T40.«s420.03», "d", some 3⟩, ⟨UsLaw.Cfr.T40.«s420.03», "e", some 4⟩, ⟨UsLaw.Cfr.T40.«s420.03», "f/1", some 6⟩, ⟨UsLaw.Cfr.T40.«s420.03», "f/2", some 7⟩, ⟨UsLaw.Cfr.T40.«s420.03», "f/3", some 8⟩], quote := "may qualify for alternative effluent limitations" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.03», "b", some 1⟩, rules := [{ kind := .procedure, who := "direct discharging point source", what := "use water bubble only for identical pollutants", refs := [⟨UsLaw.Cfr.T40.«s420.03», "a", some 0⟩], quote := "only for identical pollutants (e.g., lead" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.03», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.03», "d", some 3⟩, rules := [{ kind := .prohibition, who := "discharger", what := "qualify for alternative limits if causing or contributing to WQS exceedance", refs := [⟨UsLaw.Cfr.T40.«s420.03», "a", some 0⟩], quote := "cannot qualify for alternative effluent limitations" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.03», "e", some 4⟩, rules := [{ kind := .duty, who := "direct discharging point source", what := "have specific fixed effluent limitations for each outfall discharging process wastewater", quote := "must have specific, fixed effluent limitations" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.03», "f/1", some 6⟩, rules := [{ kind := .prohibition, who := "direct discharging point source", what := "establish alternative effluent limitations for cokemaking unless more stringent than subpart A", quote := "no alternate effluent limitations for cokemaking" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.03», "f/2", some 7⟩, rules := [{ kind := .prohibition, who := "direct discharging point source", what := "establish alternative effluent limitations for 2,3,7,8-TCDF in sintering process wastewater", quote := "no alternate effluent limitations for 2,3,7,8-TCDF" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.03», "f/3", some 8⟩, rules := [{ kind := .prohibition, who := "direct discharging point source", what := "establish alternative effluent limitations for O&G in sintering unless more stringent", quote := "no alternate effluent limitations for O&G" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8] }
+
+noncomputable def c_s420_04 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.04»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.04», "a", some 0⟩, rules := [{ kind := .duty, who := "Control Authority", what := "calculate pretreatment standards using reported average rate of production", refs := [⟨UsLaw.Cfr.T40.«s403.12», "b/3", some 4⟩], quote := "Pretreatment standards shall be calculated for" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.04», "b", some 1⟩, rules := [{ kind := .duty, who := "owner or operator", what := "base reported average production rate on reasonable measure of actual production", refs := [⟨UsLaw.Cfr.T40.«s403.12», "b/3", some 4⟩], quote := "shall be based not upon the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.04», "c", some 2⟩, rules := [{ kind := .duty, who := "owner or operator", what := "submit modified average rate of production to Control Authority upon circumstance change", refs := [⟨UsLaw.Cfr.T40.«s403.12», "b/3", some 4⟩], quote := "must submit to the Control Authority" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s63_11645 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11645»,
+noncomputable def c_s420_05 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.05»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11645», "a", some 0⟩, rules := [{ kind := .prohibition, who := "owner or operator", what := "emit over 127 pounds mercury per million tons ore processed", amt := "<= 127 lb/10^6 tons", scope := "existing ore pretreatment processes", quote := "you must emit no more than 127" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11645», "b", some 1⟩, rules := [{ kind := .prohibition, who := "owner or operator", what := "emit over 2.2 pounds mercury per ton concentrate processed", amt := "<= 2.2 lb/ton", scope := "existing carbon processes with mercury retorts", quote := "you must emit no more than 2.2" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11645», "c", some 2⟩, rules := [{ kind := .prohibition, who := "owner or operator", what := "emit over 0.17 pounds mercury per ton concentrate processed", amt := "<= 0.17 lb/ton", scope := "existing carbon processes without mercury retorts", quote := "you must emit no more than 0.17" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11645», "d", some 3⟩, rules := [{ kind := .prohibition, who := "owner or operator", what := "emit over 0.2 pounds mercury per ton concentrate processed", amt := "<= 0.2 lb/ton", scope := "existing non-carbon concentrate processes", quote := "you must emit no more than 0.2" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11645», "e", some 4⟩, rules := [{ kind := .prohibition, who := "owner or operator", what := "emit over 84 pounds mercury per million tons ore processed", amt := "<= 84 lb/10^6 tons", scope := "new ore pretreatment processes", quote := "you must emit no more than 84" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11645», "f", some 5⟩, rules := [{ kind := .prohibition, who := "owner or operator", what := "emit over 0.8 pounds mercury per ton concentrate processed", amt := "<= 0.8 lb/ton", scope := "new carbon processes with mercury retorts", quote := "you must emit no more than 0.8" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11645», "g", some 6⟩, rules := [{ kind := .prohibition, who := "owner or operator", what := "emit over 0.14 pounds mercury per ton concentrate processed", amt := "<= 0.14 lb/ton", scope := "new carbon processes without mercury retorts", quote := "you must emit no more than 0.14" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11645», "h", some 7⟩, rules := [{ kind := .prohibition, who := "owner or operator", what := "emit over 0.1 pounds mercury per ton concentrate processed", amt := "<= 0.1 lb/ton", scope := "new non-carbon concentrate processes", quote := "you must emit no more than 0.1" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11645», "h/i", some 8⟩, rules := [{ kind := .effect, who := "standards", what := "apply at all times", quote := "standards set forth in this section apply" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s63_11646 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11646»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11646», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or operator", what := "conduct mercury compliance emission test for all process units", exc := ["paragraph (b) applies"], when := "within 180 days of compliance date; annually thereafter", refs := [⟨UsLaw.Cfr.T40.«s63.11646», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11646», "a/2", some 9⟩, ⟨UsLaw.Cfr.T40.«s63.11646», "a/3", some 10⟩, ⟨UsLaw.Cfr.T40.«s63.11646», "a/4", some 11⟩, ⟨UsLaw.Cfr.T40.«s63.11646», "a/5", some 12⟩, ⟨UsLaw.Cfr.T40.«s63.11646», "a/6", some 13⟩, ⟨UsLaw.Cfr.T40.«s63.11646», "a/7", some 14⟩, ⟨UsLaw.Cfr.T40.«s63.11646», "a/8", some 15⟩, ⟨UsLaw.Cfr.T40.«s63.11646», "a/9", some 18⟩, ⟨UsLaw.Cfr.T40.«s63.11646», "a/10", some 19⟩, ⟨UsLaw.Cfr.T40.«s63.11646», "a/11", some 20⟩, ⟨UsLaw.Cfr.T40.«s63.11646», "a/12", some 21⟩, ⟨UsLaw.Cfr.T40.«s63.11646», "a/13", some 26⟩, ⟨UsLaw.Cfr.T40.«s63.11646», "b", some 31⟩], quote := "you must conduct a mercury compliance emission test" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11646», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11646», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "owner or operator", what := "select sampling port locations and traverse points using Method 1", quote := "Method 1 or 1A (40 CFR part" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11646», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "owner or operator", what := "determine stack gas volumetric flow rate using specified methods", quote := "determine the volumetric flow rate of the stack" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11646», "a/1/iii", some 4⟩, rules := [{ kind := .duty, who := "owner or operator", what := "determine stack gas dry molecular weight using specified methods", refs := [⟨UsLaw.Cfr.T40.«s63.14», "", none⟩], quote := "determine the dry molecular weight of the stack" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11646», "a/1/iv", some 5⟩, rules := [{ kind := .duty, who := "owner or operator", what := "determine stack gas moisture content using Method 4", quote := "Method 4 (40 CFR part 60, appendix" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11646», "a/1/v", some 6⟩, rules := [{ kind := .duty, who := "owner or operator", what := "determine mercury concentration using Method 29", exc := ["paragraph (a)(1)(vi) or (vii) applies"], refs := [⟨UsLaw.Cfr.T40.«s63.11646», "a/1/vi", some 7⟩, ⟨UsLaw.Cfr.T40.«s63.11646», "a/1/vii", some 8⟩], quote := "Method 29 (40 CFR part 60, appendix" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11646», "a/1/vi", some 7⟩, rules := [{ kind := .permission, who := "owner or operator", what := "use ASTM D6784 to determine mercury concentration", cond := ["approved by permitting authority"], refs := [⟨UsLaw.Cfr.T40.«s63.14», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.11646», "a/1/v", some 6⟩], quote := "ASTM D6784; “Standard Test Method for Elemental" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11646», "a/1/vii", some 8⟩, rules := [{ kind := .permission, who := "owner or operator", what := "use Method 30B to determine mercury concentration", cond := ["approved by permitting authority", "relatively low particulate-bound mercury"], refs := [⟨UsLaw.Cfr.T40.«s63.11646», "a/1/v", some 6⟩], quote := "Method 30B (40 CFR part 60, appendix" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11646», "a/2", some 9⟩, rules := [{ kind := .duty, who := "owner or operator", what := "conduct minimum three test runs per performance test", refs := [⟨UsLaw.Cfr.T40.«s63.11646», "a/1/v", some 6⟩, ⟨UsLaw.Cfr.T40.«s63.11646», "a/1/vi", some 7⟩, ⟨UsLaw.Cfr.T40.«s63.11646», "a/1/vii", some 8⟩], quote := "A minimum of three test runs must be" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11646», "a/3", some 10⟩, rules := [{ kind := .duty, who := "owner or operator", what := "conduct performance tests under representative operating conditions and report throughput", refs := [⟨UsLaw.Cfr.T40.«s63.11646», "a/6", some 13⟩, ⟨UsLaw.Cfr.T40.«s63.11646», "a/7", some 14⟩], quote := "Performance tests shall be conducted under such" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11646», "a/4", some 11⟩, rules := [{ kind := .effect, who := "owner or operator", what := "E = Cs * Qs * K", refs := [⟨UsLaw.Cfr.T40.«s63.11646», "a/3", some 10⟩], quote := "Calculate the mercury emission rate (lb/hr), based" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11646», "a/5", some 12⟩, rules := [{ kind := .duty, who := "owner or operator", what := "monitor and record monthly operating one-hour periods for each unit", quote := "Monitor and record the number of one-hour" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11646», "a/6", some 13⟩, rules := [{ kind := .duty, who := "owner or operator", what := "determine initial total mercury emissions for all full calendar months", refs := [⟨UsLaw.Cfr.T40.«s63.11646», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11646», "a/2", some 9⟩, ⟨UsLaw.Cfr.T40.«s63.11646», "a/3", some 10⟩, ⟨UsLaw.Cfr.T40.«s63.11646», "a/4", some 11⟩, ⟨UsLaw.Cfr.T40.«s63.11646», "a/7", some 14⟩], quote := "For the initial compliance determination for both" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11646», "a/7", some 14⟩, rules := [{ kind := .duty, who := "owner or operator", what := "determine total mercury mass emissions for preceding 12 full calendar months", refs := [⟨UsLaw.Cfr.T40.«s63.11646», "a/3", some 10⟩], quote := "For compliance determinations following the initial compliance" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11646», "a/8", some 15⟩, rules := [{ kind := .duty, who := "owner or operator", what := "install, calibrate, maintain and operate measurement device for ore throughput", refs := [⟨UsLaw.Cfr.T40.«s63.11646», "a/8/i", some 16⟩, ⟨UsLaw.Cfr.T40.«s63.11646», "a/8/ii", some 17⟩], quote := "You must install, calibrate, maintain and operate" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11646», "a/8/i", some 16⟩, rules := [{ kind := .duty, who := "owner or operator", what := "measure weight or density and volumetric flow rate of roaster slurry", quote := "Measure the weight or the density and volumetric" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11646», "a/8/ii", some 17⟩, rules := [{ kind := .duty, who := "owner or operator", what := "measure weight or density and volumetric flow rate of autoclave slurry", quote := "Measure the weight or the density and volumetric" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11646», "a/9", some 18⟩, rules := [{ kind := .duty, who := "owner or operator", what := "measure, calculate, and record concentrate batch and monthly weights", quote := "Measure the weight of concentrate (produced by electrowinning" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11646», "a/10", some 19⟩, rules := [{ kind := .duty, who := "owner or operator", what := "maintain systems within ±5 percent accuracy and maintain written procedures", quote := "You must maintain the systems for measuring density" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11646», "a/11", some 20⟩, rules := [{ kind := .duty, who := "owner or operator", what := "record ore and concentrate weights on daily and monthly basis", quote := "Record the weight in tons of ore for" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11646», "a/12", some 21⟩, rules := [{ kind := .duty, who := "owner or operator", what := "calculate initial mercury emissions per ton of process input", refs := [⟨UsLaw.Cfr.T40.«s63.11645», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.11646», "a/6", some 13⟩, ⟨UsLaw.Cfr.T40.«s63.11646», "a/12/i", some 22⟩, ⟨UsLaw.Cfr.T40.«s63.11646», "a/12/ii", some 23⟩, ⟨UsLaw.Cfr.T40.«s63.11646», "a/12/iii", some 24⟩, ⟨UsLaw.Cfr.T40.«s63.11646», "a/12/iv", some 25⟩, ⟨UsLaw.Cfr.T40.«s63.11646», "a/13", some 26⟩], quote := "Calculate the emissions from each new and existing" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11646», "a/12/i", some 22⟩, rules := [{ kind := .effect, who := "ore pretreatment processes", what := "emissions = mass emissions divided by gold mine ore processed", refs := [⟨UsLaw.Cfr.T40.«s63.11646», "a/6", some 13⟩], quote := "For ore pretreatment processes, divide the sum of" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11646», "a/12/ii", some 23⟩, rules := [{ kind := .effect, who := "carbon processes with mercury retorts", what := "emissions = mass emissions divided by concentrate processed", refs := [⟨UsLaw.Cfr.T40.«s63.11646», "a/6", some 13⟩], quote := "For carbon processes with mercury retorts, divide" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11646», "a/12/iii", some 24⟩, rules := [{ kind := .effect, who := "carbon processes without mercury retorts", what := "emissions = mass emissions divided by concentrate processed", refs := [⟨UsLaw.Cfr.T40.«s63.11646», "a/6", some 13⟩], quote := "For carbon processes without mercury retorts, divide" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11646», "a/12/iv", some 25⟩, rules := [{ kind := .effect, who := "non-carbon concentrate processes", what := "emissions = mass emissions divided by concentrate processed", refs := [⟨UsLaw.Cfr.T40.«s63.11646», "a/6", some 13⟩], quote := "For non-carbon concentrate processes, divide the sum" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11646», "a/13", some 26⟩, rules := [{ kind := .duty, who := "owner or operator", what := "calculate emissions per ton for preceding 12-month period", refs := [⟨UsLaw.Cfr.T40.«s63.11645», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.11646», "a/13/i", some 27⟩, ⟨UsLaw.Cfr.T40.«s63.11646», "a/13/ii", some 28⟩, ⟨UsLaw.Cfr.T40.«s63.11646», "a/13/iii", some 29⟩, ⟨UsLaw.Cfr.T40.«s63.11646», "a/13/iv", some 30⟩], quote := "After the initial compliance test, calculate the" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11646», "a/13/i", some 27⟩, rules := [{ kind := .effect, who := "ore pretreatment processes", what := "emissions = mass emissions divided by gold mine ore processed", quote := "For ore pretreatment processes, divide the sum of" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11646», "a/13/ii", some 28⟩, rules := [{ kind := .effect, who := "carbon processes with mercury retorts", what := "emissions = mass emissions divided by concentrate processed", quote := "For carbon processes with mercury retorts, divide" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11646», "a/13/iii", some 29⟩, rules := [{ kind := .effect, who := "carbon processes without mercury retorts", what := "emissions = mass emissions divided by concentrate processed", quote := "For carbon processes without mercury retorts, divide" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11646», "a/13/iv", some 30⟩, rules := [{ kind := .effect, who := "non-carbon concentrate processes", what := "emissions = mass emissions divided by concentrate processed", quote := "For non-carbon concentrate processes, divide the sum" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11646», "b", some 31⟩, rules := [{ kind := .duty, who := "owner or operator", what := "operate and maintain affected source consistent with safety and minimizing emissions", when := "at all times", quote := "At all times, you must operate and maintain" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31] }
-
-noncomputable def c_s63_11647 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11647»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11647», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or operator", what := "monitor roaster mercury emissions using specified procedures", exc := ["roaster qualifies under paragraph (a)(5)"], refs := [⟨UsLaw.Cfr.T40.«s63.11647», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11647», "a/2", some 4⟩, ⟨UsLaw.Cfr.T40.«s63.11647», "a/3", some 8⟩, ⟨UsLaw.Cfr.T40.«s63.11647», "a/4", some 11⟩, ⟨UsLaw.Cfr.T40.«s63.11647», "a/5", some 12⟩], quote := "you must monitor each roaster for" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11647», "a/1", some 1⟩, rules := [{ kind := .duty, who := "owner or operator", what := "sample and analyze roaster exhaust at least twice monthly", refs := [⟨UsLaw.Cfr.T40.«s63.11647», "a/4", some 11⟩], quote := "Perform sampling and analysis of the" },
-        { kind := .duty, who := "owner or operator", what := "take at least two measurements at least 11 days apart", quote := "A minimum of two measurements must" },
-        { kind := .duty, who := "owner or operator", what := "maintain mercury concentration below established operating limit", refs := [⟨UsLaw.Cfr.T40.«s63.11647», "a/4", some 11⟩], quote := "The mercury concentration must be maintained" },
-        { kind := .duty, who := "owner or operator", what := "obtain sampling results within 72 hours of sampling", when := "within 72 hours of sampling", quote := "results of the sampling must be obtained" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11647», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "owner or operator", what := "review stack test data to select appropriate sampling duration", quote := "review the available data from previous stack" },
-        { kind := .duty, who := "owner or operator", what := "resample within 7 days using shorter sampling duration", cond := ["breakthrough of sampling tubes occurs"], when := "within 7 days", quote := "you must re-sample within 7 days" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11647», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "owner or operator", what := "report exceedance as deviation to permit authority", cond := ["measurement exceeds operating limit"], quote := "exceedance must be reported to the permit" },
-        { kind := .duty, who := "owner or operator", what := "implement corrective actions within 48 hours of sampling results", cond := ["measurement exceeds operating limit"], when := "within 48 hours of sampling results", quote := "corrective actions must be implemented within 48" },
-        { kind := .duty, who := "owner or operator", what := "remeasure concentration and demonstrate compliance or exceedance", cond := ["measurement exceeds operating limit"], when := "within 96 hours of exceedance", refs := [⟨UsLaw.Cfr.T40.«s63.14», "", none⟩], quote := "measure the concentration again (with PS 12B" },
-        { kind := .duty, who := "owner or operator", what := "report exceedance as deviation within 24 hours", cond := ["concentration exceeds limit after 96 hours"], when := "within 24 hours", quote := "reported as a deviation within 24 hours" },
-        { kind := .duty, who := "owner or operator", what := "conduct full roaster compliance test within 40 days", cond := ["concentration exceeds limit after 96 hours"], when := "within 40 days", refs := [⟨UsLaw.Cfr.T40.«s63.11646», "a", some 0⟩], quote := "conduct a full compliance test pursuant to" },
-        { kind := .permission, who := "owner or operator", what := "use previous autoclave test results for emissions calculations", cond := ["facility has roasters and autoclaves"], quote := "can use the results of the previous" },
-        { kind := .permission, who := "owner or operator", what := "use compliance test to establish new operating limit", cond := ["source is determined to be in compliance"], refs := [⟨UsLaw.Cfr.T40.«s63.11647», "e", some 20⟩], quote := "compliance test may also be used to" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11647», "a/2", some 4⟩, rules := [{ kind := .duty, who := "owner or operator", what := "install, operate, calibrate, and maintain roaster CEMS", refs := [⟨UsLaw.Cfr.T40.«s63.8», "", none⟩], quote := "Install, operate, calibrate, and maintain a" },
-        { kind := .duty, who := "owner or operator", what := "perform CEMS data accuracy assessment and follow monitoring requirements", refs := [⟨UsLaw.Cfr.T40.«s63.8», "", none⟩], quote := "perform a data accuracy assessment of the" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11647», "a/2/i", some 5⟩, rules := [{ kind := .duty, who := "owner or operator", what := "continuously monitor daily average roaster mercury concentration", quote := "continuously monitor the daily average mercury" },
-        { kind := .duty, who := "owner or operator", what := "maintain daily average concentration below established operating limit", refs := [⟨UsLaw.Cfr.T40.«s63.11647», "a/4", some 11⟩], quote := "maintain the daily average concentration below" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11647», "a/2/ii", some 6⟩, rules := [{ kind := .duty, who := "owner or operator", what := "report exceedance as deviation and implement corrective actions", cond := ["daily average exceeds operating limit"], when := "within 48 hours of sampling results", quote := "reported to the permit authority as a" },
-        { kind := .duty, who := "owner or operator", what := "remeasure concentration and report status to permit authority", cond := ["daily average exceeds operating limit"], when := "within 96 hours of exceedance", quote := "measure the concentration again (with the CEMs" },
-        { kind := .duty, who := "owner or operator", what := "report deviation within 24 hours and conduct compliance test", cond := ["concentration exceeds limit after 96 hours"], when := "test within 40 days", refs := [⟨UsLaw.Cfr.T40.«s63.11646», "a", some 0⟩], quote := "reported as a deviation within 24 hours" },
-        { kind := .permission, who := "owner or operator", what := "use previous autoclave test results for emissions calculations", cond := ["facility has roasters and autoclaves"], quote := "can use the results of the previous" },
-        { kind := .permission, who := "owner or operator", what := "use compliance test results to establish new operating limit", cond := ["source is determined to be in compliance"], refs := [⟨UsLaw.Cfr.T40.«s63.11647», "e", some 20⟩], quote := "compliance test results may also be used" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11647», "a/2/iii", some 7⟩, rules := [{ kind := .duty, who := "owner or operator", what := "submit CEMS QA/QC monitoring plan for approval", when := "180 days prior to initial test", quote := "submit a monitoring plan that includes quality" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11647», "a/3", some 8⟩, rules := [{ kind := .duty, who := "owner or operator", what := "continuously measure roaster exhaust mercury concentration using PS 12B", quote := "Continuously measure the mercury concentration in the" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11647», "a/3/i", some 9⟩, rules := [{ kind := .duty, who := "owner or operator", what := "continuously measure mercury concentration and maintain below limit", refs := [⟨UsLaw.Cfr.T40.«s63.11647», "a/4", some 11⟩], quote := "continuously measure the mercury concentration in the" },
-        { kind := .duty, who := "owner or operator", what := "review stack test data to select appropriate sampling duration", quote := "review the available data from previous stack" },
-        { kind := .duty, who := "owner or operator", what := "resample within 7 days using shorter sampling duration", cond := ["breakthrough of sampling tubes occurs"], when := "within 7 days", quote := "you must re-sample within 7 days" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11647», "a/3/ii", some 10⟩, rules := [{ kind := .duty, who := "owner or operator", what := "report exceedance as deviation and implement corrective actions", cond := ["daily average exceeds operating limit"], when := "within 48 hours of sampling results", quote := "reported to the permit authority as a" },
-        { kind := .duty, who := "owner or operator", what := "remeasure concentration and demonstrate compliance or exceedance", cond := ["daily average exceeds operating limit"], when := "within 96 hours of exceedance", refs := [⟨UsLaw.Cfr.T40.«s63.14», "", none⟩], quote := "measure the concentration again with PS 12B" },
-        { kind := .duty, who := "owner or operator", what := "report deviation within 24 hours and conduct compliance test", cond := ["concentration exceeds limit after 96 hours"], when := "test within 40 days", refs := [⟨UsLaw.Cfr.T40.«s63.11646», "a", some 0⟩], quote := "reported as a deviation within 24 hours" },
-        { kind := .permission, who := "owner or operator", what := "use previous autoclave test results for emissions calculations", cond := ["facility has roasters and autoclaves"], quote := "can use the results of the previous" },
-        { kind := .permission, who := "owner or operator", what := "use compliance test results to establish new operating limit", cond := ["source is determined to be in compliance"], refs := [⟨UsLaw.Cfr.T40.«s63.11647», "e", some 20⟩], quote := "compliance test results may also be used" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11647», "a/4", some 11⟩, rules := [{ kind := .duty, who := "owner or operator", what := "establish mercury upper operating limit using Equation (2)", when := "concurrently with annual compliance tests", refs := [⟨UsLaw.Cfr.T40.«s63.11647», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11647», "a/2", some 4⟩, ⟨UsLaw.Cfr.T40.«s63.11647», "a/3", some 8⟩, ⟨UsLaw.Cfr.T40.«s63.11646», "a", some 0⟩], quote := "Use Equation (2) of this section to" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11647», "a/5", some 12⟩, rules := [{ kind := .exemption, who := "roasters with calomel-based controls", what := "monitoring under paragraphs (a)(1), (a)(2), or (a)(3)", cond := ["demonstrated emissions are under 10 lb/million tons"], refs := [⟨UsLaw.Cfr.T40.«s63.11647», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11647», "a/2", some 4⟩, ⟨UsLaw.Cfr.T40.«s63.11647», "a/3", some 8⟩, ⟨UsLaw.Cfr.T40.«s63.11647», "b", some 15⟩, ⟨UsLaw.Cfr.T40.«s63.11647», "c", some 16⟩], quote := "you are not required to perform the" },
-        { kind := .duty, who := "owner or operator", what := "conduct parametric monitoring under paragraphs (b) and (c)", cond := ["roaster emissions demonstrated under 10 lb/million tons"], refs := [⟨UsLaw.Cfr.T40.«s63.11647», "b", some 15⟩, ⟨UsLaw.Cfr.T40.«s63.11647», "c", some 16⟩], quote := "you must conduct the parametric monitoring as" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11647», "a/5/i", some 13⟩, rules := [{ kind := .duty, who := "owner or operator", what := "conduct three or more consecutive monthly stack tests", amt := "< 10 lb Hg/million tons ore", scope := "initial demonstration", refs := [⟨UsLaw.Cfr.T40.«s63.11646», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.11646», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11646», "a/4", some 11⟩], quote := "The initial demonstration must include three or" },
-        { kind := .permission, who := "owner or operator", what := "base demonstration on single stack test under § 63.11646(a)", scope := "subsequent demonstrations", refs := [⟨UsLaw.Cfr.T40.«s63.11646», "a", some 0⟩], quote := "Subsequent demonstrations may be based upon the" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11647», "a/5/ii", some 14⟩, rules := [{ kind := .procedure, who := "owner or operator", what := "divide mercury emission rate by ore throughput rate", quote := "Divide the mercury emission rate in pounds" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11647», "b", some 15⟩, rules := [{ kind := .duty, who := "owner or operator", what := "establish and monitor scrubber flow and inlet gas temperature limits", cond := ["calomel-based system under (a)(1) or (a)(5)"], refs := [⟨UsLaw.Cfr.T40.«s63.11647», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11647», "a/5", some 12⟩], quote := "establish operating parameter limits for scrubber liquor" },
-        { kind := .permission, who := "owner or operator", what := "establish parameter limits from test, manufacturer, or permitting authority", refs := [⟨UsLaw.Cfr.T40.«s63.11647», "b", some 15⟩], quote := "You may establish your operating parameter" },
-        { kind := .duty, who := "owner or operator", what := "monitor parameters during each run of initial compliance test", cond := ["limits established from initial compliance test"], quote := "monitor the scrubber liquor flow (or line" },
-        { kind := .effect, who := "minimum scrubber liquor flow limit", what := "lowest run value or 10 percent below average", cond := ["established from initial compliance test"], amt := ">= lowest value or 90% average", quote := "minimum operating limit for scrubber liquor flow" },
-        { kind := .effect, who := "maximum scrubber inlet temperature limit", what := "highest run value or 10 percent above average", cond := ["established from initial compliance test"], amt := "<= highest value or 110% average", quote := "maximum scrubber inlet temperature limit is the" },
-        { kind := .duty, who := "owner or operator", what := "monitor parameters hourly and maintain within established operating limits", quote := "monitor the scrubber liquor flow rate (or" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11647», "c", some 16⟩, rules := [{ kind := .duty, who := "owner or operator", what := "establish parameter ranges for mercuric/chloride ions or ORP/pH", cond := ["calomel-based system under (a)(1) or (a)(5)"], refs := [⟨UsLaw.Cfr.T40.«s63.11647», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11647», "a/5", some 12⟩, ⟨UsLaw.Cfr.T40.«s63.11647», "c/1", some 17⟩, ⟨UsLaw.Cfr.T40.«s63.11647», "c/2", some 18⟩], quote := "establish operating parameter ranges for mercuric ion" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11647», "c/1", some 17⟩, rules := [{ kind := .duty, who := "owner or operator", what := "establish mercuric ion and chloride ion concentration ranges", quote := "Establish the mercuric ion concentration and chloride" },
-        { kind := .duty, who := "owner or operator", what := "measure ion concentrations during each run of initial compliance test", quote := "Measure the mercuric ion concentration and chloride" },
-        { kind := .duty, who := "owner or operator", what := "sample at least daily and maintain ion concentrations in range", quote := "subsequently, you must sample at least once" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11647», "c/2", some 18⟩, rules := [{ kind := .duty, who := "owner or operator", what := "establish oxidation reduction potential and pH range", quote := "Establish the oxidation reduction potential and pH" },
-        { kind := .duty, who := "owner or operator", what := "install continuous monitoring equipment for ORP and pH", quote := "Install monitoring equipment to continuously monitor the" },
-        { kind := .duty, who := "owner or operator", what := "measure ORP and pH during each run of compliance test", quote := "Measure the oxidation reduction potential and pH" },
-        { kind := .duty, who := "owner or operator", what := "continuously monitor ORP and pH and maintain within range", quote := "monitor the oxidation reduction potential and pH" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11647», "d", some 19⟩, rules := [{ kind := .duty, who := "owner or operator", what := "take corrective action to restore parametric ranges", cond := ["parameter range exceeded"], refs := [⟨UsLaw.Cfr.T40.«s63.11647», "b", some 15⟩, ⟨UsLaw.Cfr.T40.«s63.11647», "c", some 16⟩], quote := "you must take corrective action and" },
-        { kind := .duty, who := "owner or operator", what := "measure mercury concentration to determine limit exceedance", cond := ["parameter value not returned within 48 hours"], when := "within 48 hours after initial 48 hours", refs := [⟨UsLaw.Cfr.T40.«s63.14», "", none⟩], quote := "a mercury concentration measurement" },
-        { kind := .effect, who := "corrective actions", what := "deemed successful", cond := ["mercury concentration meets operating limit"], refs := [⟨UsLaw.Cfr.T40.«s63.11647», "a/4", some 11⟩], quote := "the corrective actions are deemed successful" },
-        { kind := .permission, who := "owner or operator", what := "request permit authority establish new limit or range", cond := ["mercury concentration meets operating limit"], refs := [⟨UsLaw.Cfr.T40.«s63.11647», "a/4", some 11⟩], quote := "can request the permit authority to establish" },
-        { kind := .duty, who := "owner or operator", what := "report exceedance as deviation to permitting authority", cond := ["mercury concentration exceeds operating limit after 96 hours"], when := "within 24 hours", quote := "must be reported as a deviation within" },
-        { kind := .duty, who := "owner or operator", what := "conduct full compliance test for roaster operations", cond := ["mercury concentration exceeds operating limit after 96 hours"], when := "within 40 days", refs := [⟨UsLaw.Cfr.T40.«s63.11646», "a", some 0⟩], quote := "must conduct a full compliance test pursuant" },
-        { kind := .permission, who := "owner or operator", what := "use autoclave test results in affected source calculations", cond := ["facility has roasters and autoclaves"], quote := "can use the results of the previous" },
-        { kind := .permission, who := "owner or operator", what := "use compliance test to establish new operating limit", cond := ["source complies with MACT emission standard"], refs := [⟨UsLaw.Cfr.T40.«s63.11647», "e", some 20⟩], quote := "compliance test may also be used to" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11647», "e", some 20⟩, rules := [{ kind := .permission, who := "owner or operator", what := "request approval to change operating limits", refs := [⟨UsLaw.Cfr.T40.«s63.11647», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11647», "a/2", some 4⟩, ⟨UsLaw.Cfr.T40.«s63.11647», "a/3", some 8⟩, ⟨UsLaw.Cfr.T40.«s63.11647», "a/4", some 11⟩], quote := "You may submit a request to your" },
-        { kind := .duty, who := "owner or operator", what := "demonstrate proposed change detects mercury control level changes", quote := "you must demonstrate that the proposed change" },
-        { kind := .effect, who := "approved operating limit change", what := "applies until next annual compliance test limit establishment", quote := "An approved change to the operating limit" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11647», "f", some 21⟩, rules := [{ kind := .duty, who := "owner or operator", what := "monitor process unit using carbon adsorber per procedures", refs := [⟨UsLaw.Cfr.T40.«s63.11647», "f/1", some 22⟩, ⟨UsLaw.Cfr.T40.«s63.11647», "f/2", some 25⟩], quote := "You must monitor each process unit at" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11647», "f/1", some 22⟩, rules := [{ kind := .duty, who := "owner or operator", what := "continuously sample and analyze adsorber exhaust stream", when := "minimum Method 30B time up to one week", quote := "Continuously sample and analyze the exhaust stream" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11647», "f/1/i", some 23⟩, rules := [{ kind := .duty, who := "owner or operator", what := "establish upper operating limit using Equation (3) measurements", quote := "Establish an upper operating limit for the" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11647», "f/1/ii", some 24⟩, rules := [{ kind := .duty, who := "owner or operator", what := "sample and analyze adsorber exhaust stream at least monthly", quote := "Sample and analyze the exhaust stream from" },
-        { kind := .duty, who := "owner or operator", what := "begin weekly sampling and analysis", when := "mercury concentration reaches 75 percent limit", quote := "begin weekly sampling and analysis." },
-        { kind := .duty, who := "owner or operator", what := "replace carbon in carbon adsorber", when := "within 30 days of reaching 90 percent", quote := "replace the carbon in the carbon adsorber" },
-        { kind := .duty, who := "owner or operator", what := "change carbon within 30 days and report deviation", cond := ["mercury concentration exceeds operating limit"], when := "within 30 days", quote := "change the carbon in the carbon adsorber" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11647», "f/2", some 25⟩, rules := [{ kind := .duty, who := "owner or operator", what := "conduct initial sampling of carbon in carbon bed", when := "90 days after replacement of carbon", refs := [⟨UsLaw.Cfr.T40.«s63.14», "", none⟩], quote := "Conduct an initial sampling of the carbon" },
-        { kind := .duty, who := "owner or operator", what := "collect representative sample and record sampler insertion depth", refs := [⟨UsLaw.Cfr.T40.«s63.14», "", none⟩], quote := "A representative sample must be collected from" },
-        { kind := .procedure, who := "owner or operator", what := "establish design capacity by calculating average carbon loading", quote := "The design capacity is established by calculating" },
-        { kind := .duty, who := "owner or operator", what := "sample and analyze carbon bed for mercury quarterly", when := "quarterly after initial sampling", quote := "Sampling and analysis of the carbon bed" },
-        { kind := .duty, who := "owner or operator", what := "perform monthly sampling until reaching 90 percent capacity", when := "carbon loading reaches 50 percent capacity", quote := "monthly sampling must be performed until 90" },
-        { kind := .duty, who := "owner or operator", what := "remove and replace carbon with fresh carbon", when := "no later than 30 days after 90%", quote := "The carbon must be removed and replaced" },
-        { kind := .permission, who := "owner or operator", what := "collect representative sample from first and last column", cond := ["multiple carbon columns or beds present"], quote := "representative sample may be collected from the" },
-        { kind := .duty, who := "owner or operator", what := "change carbon within 30 days and report deviation", cond := ["carbon loading exceeds design capacity"], when := "within 30 days", quote := "change the carbon within 30 days" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11647», "g", some 26⟩, rules := [{ kind := .duty, who := "owner or operator", what := "monitor gas stream temperature at carbon adsorber inlet", quote := "You must monitor gas stream temperature at" },
-        { kind := .duty, who := "owner or operator", what := "establish maximum value for adsorber inlet temperature", refs := [⟨UsLaw.Cfr.T40.«s63.11646», "a", some 0⟩], quote := "Establish a maximum value for the inlet" },
-        { kind := .procedure, who := "owner or operator", what := "establish temperature limit from test highest or average plus 10°F", cond := ["establishing temperature limit during performance test"], quote := "establish the temperature operating limit based on" },
-        { kind := .duty, who := "owner or operator", what := "monitor inlet temperature once per shift", quote := "Monitor the inlet temperature once per shift." },
-        { kind := .duty, who := "owner or operator", what := "take corrective actions within parameter limit within 48 hours", cond := ["inlet temperature exceeds temperature operating limit"], when := "within 48 hours", quote := "you must take corrective actions to get" },
-        { kind := .duty, who := "owner or operator", what := "sample adsorber exhaust stream or conduct carbon sampling", cond := ["temperature exceedance persists"], when := "within 144 hours of exceedance", refs := [⟨UsLaw.Cfr.T40.«s63.11647», "f/1/i", some 23⟩, ⟨UsLaw.Cfr.T40.«s63.11647», "f/2", some 25⟩], quote := "you must sample and analyze the exhaust" },
-        { kind := .permission, who := "owner or operator", what := "set new temperature operating limit 10°F higher", cond := ["concentration below 90% limit or loading below 90%"], quote := "you may set a new temperature operating" },
-        { kind := .duty, who := "owner or operator", what := "change carbon within 30 days and report event", cond := ["concentration or loading above 90 percent"], when := "within 30 days", quote := "you must change the carbon in the" },
-        { kind := .duty, who := "owner or operator", what := "reestablish maximum temperature limit based on permit authority approval", cond := ["concentration or loading above 90 percent"], quote := "reestablish an appropriate maximum temperature limit" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11647», "h", some 27⟩, rules := [{ kind := .duty, who := "owner or operator", what := "monitor scrubber water flow rate and pressure drop", scope := "wet scrubbers without mercury control system", quote := "you must monitor the water flow rate" },
-        { kind := .duty, who := "owner or operator", what := "establish minimum operating limits for flow and pressure drop", scope := "wet scrubbers without mercury control system", refs := [⟨UsLaw.Cfr.T40.«s63.11646», "a", some 0⟩], quote := "Establish a minimum value as the operating" },
-        { kind := .procedure, who := "owner or operator", what := "establish limits on lowest value or 10 percent less", cond := ["establishing limits based on performance test"], quote := "new operating limit must be established based" },
-        { kind := .duty, who := "owner or operator", what := "establish pressure drop range per manufacturer specifications", scope := "wet scrubbers on an autoclave", quote := "For wet scrubbers on an autoclave, establish" },
-        { kind := .duty, who := "owner or operator", what := "monitor flow rate and pressure drop once per shift", scope := "wet scrubbers without mercury control system", quote := "You must monitor the water flow rate" },
-        { kind := .duty, who := "owner or operator", what := "take corrective action within 24 hours", cond := ["daily average less than operating limit"], when := "within 24 hours", scope := "wet scrubbers without mercury control system", quote := "take corrective action within 24 hours if" },
-        { kind := .duty, who := "owner or operator", what := "report deviation and perform compliance test within 40 days", cond := ["parameters not in range within 72 hours"], when := "within 40 days", scope := "wet scrubbers without mercury control system", quote := "report the deviation to the permitting authority" },
-        { kind := .permission, who := "owner or operator", what := "use previous compliance test results for other process units", scope := "wet scrubbers without mercury control system", quote := "can use the results of the previous" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11647», "h/i", some 28⟩, rules := [{ kind := .permission, who := "owner or operator", what := "conduct additional compliance tests and re-establish operating limits", refs := [⟨UsLaw.Cfr.T40.«s63.11646», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.11647», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.11647», "b", some 15⟩, ⟨UsLaw.Cfr.T40.«s63.11647», "c", some 16⟩, ⟨UsLaw.Cfr.T40.«s63.11647», "f", some 21⟩, ⟨UsLaw.Cfr.T40.«s63.11647», "g", some 26⟩, ⟨UsLaw.Cfr.T40.«s63.11647», "h", some 27⟩], quote := "You may conduct additional compliance tests" },
-        { kind := .duty, who := "owner or operator", what := "submit request to permitting authority to re-establish limits", quote := "You must submit a request to your" },
-        { kind := .duty, who := "owner or operator", what := "demonstrate proposed change detects mercury control level changes", quote := "you must demonstrate that the proposed change" },
-        { kind := .effect, who := "approved operating limit change", what := "applies until next annual compliance test limit establishment", quote := "An approved change to the operating limit" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28] }
-
-noncomputable def c_s63_11648 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11648»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11648», "a", some 0⟩, rules := [{ kind := .duty, who := "source owner or operator", what := "submit Initial Notification required by § 63.9(b)(2)", when := "within 120 days of publication or applicability", refs := [⟨UsLaw.Cfr.T40.«s63.9», "b/2", some 12⟩], quote := "You must submit the Initial Notification" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11648», "b", some 1⟩, rules := [{ kind := .duty, who := "source owner or operator", what := "submit initial Notification of Compliance Status", refs := [⟨UsLaw.Cfr.T40.«s63.9», "h", some 35⟩], quote := "You must submit an initial Notification" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11648», "c", some 2⟩, rules := [{ kind := .duty, who := "source owner or operator", what := "submit deviation report to permitting authority", cond := ["deviation occurs during semiannual reporting period"], refs := [⟨UsLaw.Cfr.T40.«s63.11648», "c/1", some 3⟩, ⟨UsLaw.Cfr.T40.«s63.11648», "c/2", some 4⟩], quote := "you must submit a deviation report" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11648», "c/1", some 3⟩, rules := [{ kind := .procedure, who := "source owner or operator", what := "postmark or deliver deviation report by deadline", refs := [⟨UsLaw.Cfr.T40.«s63.11641», "", none⟩], quote := "Your deviation report must be postmarked" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11648», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11648», "c/2/i", some 5⟩, rules := [{ kind := .duty, who := "source owner or operator", what := "include company name and address in report", refs := [⟨UsLaw.Cfr.T40.«s63.11648», "c/2", some 4⟩], quote := "Company name and address." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11648», "c/2/ii", some 6⟩, rules := [{ kind := .duty, who := "source owner or operator", what := "include certifying statement by responsible official", refs := [⟨UsLaw.Cfr.T40.«s63.11648», "c/2", some 4⟩], quote := "Statement by a responsible official" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11648», "c/2/iii", some 7⟩, rules := [{ kind := .duty, who := "source owner or operator", what := "include report date and reporting period dates", refs := [⟨UsLaw.Cfr.T40.«s63.11648», "c/2", some 4⟩], quote := "Date of the report and beginning" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11648», "c/2/iv", some 8⟩, rules := [{ kind := .duty, who := "source owner or operator", what := "include affected source identification and deviation details", refs := [⟨UsLaw.Cfr.T40.«s63.11648», "c/2", some 4⟩], quote := "Identification of the affected source, the pollutant" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11648», "d", some 9⟩, rules := [{ kind := .duty, who := "source owner or operator", what := "include malfunction details and actions in compliance report", cond := ["malfunction occurred during reporting period"], refs := [⟨UsLaw.Cfr.T40.«s63.11648», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11646», "b", some 31⟩], quote := "the compliance report required in § 63.11648(b)" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11648», "e", some 10⟩, rules := [{ kind := .duty, who := "source owner or operator", what := "keep records in consistent form and maintenance", refs := [⟨UsLaw.Cfr.T40.«s63.11648», "e/1", some 11⟩, ⟨UsLaw.Cfr.T40.«s63.11648», "e/2", some 12⟩, ⟨UsLaw.Cfr.T40.«s63.11648», "e/3", some 18⟩, ⟨UsLaw.Cfr.T40.«s63.10», "b/1", some 11⟩], quote := "You must keep the records specified" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11648», "e/1", some 11⟩, rules := [{ kind := .duty, who := "source owner or operator", what := "keep copy of notifications and supporting documentation", refs := [⟨UsLaw.Cfr.T40.«s63.10», "b/2/xiv", some 31⟩], quote := "you must keep a copy of each" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11648», "e/2", some 12⟩, rules := [{ kind := .duty, who := "source owner or operator", what := "keep records of tests, monitoring, and corrective actions", refs := [⟨UsLaw.Cfr.T40.«s63.11646», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.11647», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.11648», "e/2/i", some 13⟩, ⟨UsLaw.Cfr.T40.«s63.11648», "e/2/ii", some 14⟩, ⟨UsLaw.Cfr.T40.«s63.11648», "e/2/iv", some 15⟩, ⟨UsLaw.Cfr.T40.«s63.11648», "e/2/v", some 16⟩, ⟨UsLaw.Cfr.T40.«s63.11648», "e/2/vi", some 17⟩], quote := "You must keep the records of all" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11648», "e/2/i", some 13⟩, rules := [{ kind := .duty, who := "source owner or operator", what := "record date, place, time of monitoring event", refs := [⟨UsLaw.Cfr.T40.«s63.11648», "e/2", some 12⟩], quote := "The date, place, and time" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11648», "e/2/ii", some 14⟩, rules := [{ kind := .duty, who := "source owner or operator", what := "record technique or method used for monitoring", refs := [⟨UsLaw.Cfr.T40.«s63.11648», "e/2", some 12⟩], quote := "Technique or method used for monitoring" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11648», "e/2/iv", some 15⟩, rules := [{ kind := .duty, who := "source owner or operator", what := "record operating conditions during activity", refs := [⟨UsLaw.Cfr.T40.«s63.11648», "e/2", some 12⟩], quote := "Operating conditions during the activity" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11648», "e/2/v", some 16⟩, rules := [{ kind := .duty, who := "source owner or operator", what := "record monitoring results and duration of problem period", refs := [⟨UsLaw.Cfr.T40.«s63.11648», "e/2", some 12⟩], quote := "Results, including the date, time, and" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11648», "e/2/vi", some 17⟩, rules := [{ kind := .duty, who := "source owner or operator", what := "record maintenance or corrective action taken", refs := [⟨UsLaw.Cfr.T40.«s63.11648», "e/2", some 12⟩], quote := "Maintenance or corrective action taken" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11648», "e/3", some 18⟩, rules := [{ kind := .duty, who := "source owner or operator", what := "keep records of operating hours and processed quantities", refs := [⟨UsLaw.Cfr.T40.«s63.11646», "a/5", some 12⟩, ⟨UsLaw.Cfr.T40.«s63.11646», "a/10", some 19⟩], quote := "You must keep records of operating hours" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11648», "f", some 19⟩, rules := [{ kind := .duty, who := "source owner or operator", what := "keep records suitable and available for 5 years", refs := [⟨UsLaw.Cfr.T40.«s63.10», "b/1", some 11⟩], quote := "Your records must be in a form" },
-        { kind := .permission, who := "source owner or operator", what := "keep records offsite for remaining 3 years", when := "after 2 years onsite", quote := "You may keep the records offsite" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11648», "g", some 20⟩, rules := [{ kind := .duty, who := "owner or operator", what := "submit performance evaluation test data electronically to EPA", cond := ["ERT-compatible methods used"], when := "within 60 days after performance evaluation", quote := "the owner or operator of the affected" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
-
-noncomputable def c_s63_11650 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11650»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11650», "", none⟩, rules := [{ kind := .effect, who := "source owner or operator", what := "General Provisions applicability is governed by Table 1", refs := [⟨UsLaw.Cfr.T40.«p63/app-Table-1-to-Subpart-EEEEEEE-of-Part-63», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.1», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.16», "", none⟩], quote := "Table 1 to this subpart shows which" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s420.05», "", none⟩, rules := [{ kind := .duty, who := "sources subject to part 420", what := "achieve final compliance with categorical pretreatment standards", when := "by July 10, 1985", quote := "final compliance date for the categorical" }] }],
     worded := [none] }
 
-noncomputable def c_s63_11651 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11651»,
+noncomputable def c_s420_06 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.06»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11651», "", none⟩, rules := [{ kind := .definition, who := "Autoclave", what := "pressure oxidation vessel treating gold ores under high pressure", quote := "Autoclave means a pressure oxidation vessel" },
-        { kind := .definition, who := "Calomel-based mercury control system", what := "mercury emissions control system using scrubbers forming mercurous chloride", quote := "Calomel-based mercury control system means a mercury" },
-        { kind := .definition, who := "Carbon adsorber", what := "control device using activated carbon to remove pollutants", quote := "Carbon adsorber means a control device consisting" },
-        { kind := .definition, who := "Carbon kiln", what := "kiln or furnace regenerating carbon by heating", quote := "Carbon kiln means a kiln or furnace" },
-        { kind := .definition, who := "Carbon processes with mercury retorts", what := "affected source including retorts and activated carbon gold recovery", quote := "Carbon processes with mercury retorts means the affected" },
-        { kind := .definition, who := "Carbon processes without mercury retorts", what := "affected source without retorts using activated carbon gold recovery", quote := "Carbon processes without mercury retorts means the affected" },
-        { kind := .definition, who := "Concentrate", what := "sludge-like gold-loaded material produced by separation processes", quote := "Concentrate means the sludge-like material that is" },
-        { kind := .definition, who := "Deviation", what := "instance where source or operator fails requirements or limits", refs := [⟨UsLaw.Cfr.T40.«s63.11651», "1", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.11651», "2", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11651», "3", some 2⟩], quote := "Deviation means any instance where an affected" },
-        { kind := .definition, who := "Electrowinning", what := "process plating gold onto cathode using induced voltage", quote := "" },
-        { kind := .definition, who := "Electrowinning Cells", what := "tank in which electrowinning takes place", quote := "" },
-        { kind := .definition, who := "Gold mine ore processing and production facility", what := "industrial facility processing gold mine ore using specified processes", quote := "" },
-        { kind := .definition, who := "Melt furnace", what := "furnace used for smelting gold-bearing material", quote := "" },
-        { kind := .definition, who := "Mercury retort", what := "vessel operated under partial vacuum removing mercury and moisture", quote := "" },
-        { kind := .definition, who := "Merrill-Crowe process", what := "precipitation technique using zinc oxide removing gold from solution", quote := "" },
-        { kind := .definition, who := "Non-carbon concentrate processes", what := "affected source using non-carbon gold recovery processes", quote := "" },
-        { kind := .definition, who := "Ore dry grinding", what := "process grinding and heating gold ore prior to roaster", quote := "" },
-        { kind := .definition, who := "Ore preheating", what := "process preheating ground gold ore prior to roaster", quote := "" },
-        { kind := .definition, who := "Ore pretreatment processes", what := "affected source including roasting and autoclaves pre-treating ore", quote := "" },
-        { kind := .definition, who := "Pregnant solution tank (or preg tank)", what := "storage tank for pregnant gold-cyanide solution", quote := "" },
-        { kind := .definition, who := "Pregnant cyanide solution", what := "cyanide solution containing gold-cyanide complexes from ore leaching", quote := "" },
-        { kind := .definition, who := "Quenching", what := "process cooling hot calcined ore with water after roaster", quote := "" },
-        { kind := .definition, who := "Roasting operation", what := "process oxidizing milled ore across fluidized bed in furnace", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11651», "1", some 0⟩, rules := [{ kind := .effect, who := "deviation", what := "includes failure to meet subpart requirement or standard", refs := [⟨UsLaw.Cfr.T40.«s63.11651», "", none⟩], quote := "Fails to meet any requirement or obligation" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11651», "2", some 1⟩, rules := [{ kind := .effect, who := "deviation", what := "includes failure to meet permit terms implementing subpart", refs := [⟨UsLaw.Cfr.T40.«s63.11651», "", none⟩], quote := "Fails to meet any term or condition" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11651», "3", some 2⟩, rules := [{ kind := .effect, who := "deviation", what := "includes exceeding operating limit established under subpart", refs := [⟨UsLaw.Cfr.T40.«s63.11651», "", none⟩], quote := "Exceeds any operating limit established under" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s63_11652 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11652»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11652», "a", some 0⟩, rules := [{ kind := .power, who := "EPA or delegated agency", what := "implement and enforce this subpart", quote := "This subpart can be implemented and enforced" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11652», "b", some 1⟩, rules := [{ kind := .power, who := "EPA Administrator", what := "retains authorities specified in paragraph (c)", refs := [⟨UsLaw.Cfr.T40.«s63.11652», "c", some 2⟩], quote := "the authorities contained in paragraph (c) of" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11652», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11652», "c/1", some 3⟩, rules := [{ kind := .power, who := "EPA Administrator", what := "retains alternative approval authority for applicability, dates, and standards", refs := [⟨UsLaw.Cfr.T40.«s63.11640», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.11641», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.11645», "", none⟩], quote := "Approval of alternatives to the applicability requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11652», "c/2", some 4⟩, rules := [{ kind := .power, who := "EPA Administrator", what := "retains approval authority for alternative nonopacity emissions standards", quote := "Approval of an alternative nonopacity emissions standard" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11652», "c/3", some 5⟩, rules := [{ kind := .power, who := "EPA Administrator", what := "retains approval authority for major change to test method", refs := [⟨UsLaw.Cfr.T40.«s63.7», "e/2/ii", some 60⟩, ⟨UsLaw.Cfr.T40.«s63.7», "f", some 69⟩, ⟨UsLaw.Cfr.T40.«s63.90», "a", some 0⟩], quote := "Approval of a major change to a" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11652», "c/4", some 6⟩, rules := [{ kind := .power, who := "EPA Administrator", what := "retains approval authority for major change to monitoring", refs := [⟨UsLaw.Cfr.T40.«s63.90», "a", some 0⟩], quote := "Approval of a major change to monitoring" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11652», "c/5", some 7⟩, rules := [{ kind := .power, who := "EPA Administrator", what := "retains approval authority for recordkeeping or reporting waivers or changes", refs := [⟨UsLaw.Cfr.T40.«s63.90», "a", some 0⟩], quote := "Approval of a waiver of recordkeeping or" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s63_11860 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11860»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11860», "", none⟩, rules := [{ kind := .purpose, who := "EPA", what := "establishes hazardous air pollutant standards for polyvinyl chloride production", quote := "This subpart establishes national emission standards" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s420.06», "", none⟩, rules := [{ kind := .permission, who := "control authority", what := "grant removal allowances for phenols (4AAP) used as indicator pollutant", refs := [⟨UsLaw.Cfr.T40.«s403.7», "a/1", some 1⟩], quote := "Removal allowances pursuant to 40 CFR" }] }],
     worded := [none] }
 
-noncomputable def c_s63_11865 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11865»,
+noncomputable def c_s420_07 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.07»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11865», "", none⟩, rules := [{ kind := .effect, who := "owner or operator", what := "subject to subpart if operating major-source PVCPU", refs := [⟨UsLaw.Cfr.T40.«s63.12005», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.2», "", none⟩], quote := "You are subject to the requirements in" },
-        { kind := .exemption, who := "R&D and chemical manufacturing units producing raw materials", what := "exempt from requirements of this subpart", refs := [⟨UsLaw.Cfr.T40.«s63.101», "", none⟩], quote := "do not apply to research and development" }] }],
-    worded := [none] }
-
-noncomputable def c_s63_11870 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11870»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11870», "a", some 0⟩, rules := [{ kind := .effect, who := "subpart", what := "applies to each polyvinyl chloride and copolymers affected source", refs := [⟨UsLaw.Cfr.T40.«s63.11870», "b", some 1⟩], quote := "This subpart applies to each polyvinyl chloride" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11870», "b", some 1⟩, rules := [{ kind := .definition, who := "polyvinyl chloride and copolymers production affected source", what := "facility-wide collection of PVCPU and associated equipment", quote := "The polyvinyl chloride and copolymers production affected" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11870», "c", some 2⟩, rules := [{ kind := .definition, who := "existing affected source", what := "source commenced construction on or before May 20, 2011", quote := "An existing affected source is one for" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11870», "d", some 3⟩, rules := [{ kind := .definition, who := "new affected source", what := "source commenced construction after May 20, 2011", quote := "A new affected source is one for" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11870», "e", some 4⟩, rules := [{ kind := .effect, who := "reconstructed source", what := "treated as new source subject to new source standards", cond := ["reconstruction commenced after May 20, 2011"], refs := [⟨UsLaw.Cfr.T40.«s63.2», "", none⟩], quote := "becomes a reconstructed source and is subject" },
-        { kind := .duty, who := "reconstructed source owner or operator", what := "comply with requirements upon startup or April 17, 2012", when := "whichever is later", quote := "The reconstructed source must comply with the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s63_11871 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11871»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11871», "", none⟩, rules := [{ kind := .effect, who := "affected source", what := "comply with this subpart and no longer part 61", when := "after applicable compliance date", refs := [⟨UsLaw.Cfr.T40.«s63.11875», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.11875», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11875», "c", some 2⟩], quote := "is required to comply with the provisions" }] }],
-    worded := [none] }
-
-noncomputable def c_s63_11872 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11872»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11872», "", none⟩, rules := [{ kind := .effect, who := "affected source", what := "comply with this subpart and other applicable subparts", when := "after applicable compliance date", refs := [⟨UsLaw.Cfr.T40.«s63.11875», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.11875», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11875», "c", some 2⟩], quote := "is required to comply with this subpart" }] }],
-    worded := [none] }
-
-noncomputable def c_s63_11875 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11875»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11875», "a", some 0⟩, rules := [{ kind := .duty, who := "existing affected source owner or operator", what := "achieve compliance with applicable provisions in this subpart", when := "no later than April 17, 2015", quote := "you must achieve compliance with the applicable" },
-        { kind := .exemption, who := "existing affected source", what := "no longer subject to 40 CFR part 61 subpart F", when := "on or after April 17, 2015", quote := "any such existing affected source is no" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11875», "b", some 1⟩, rules := [{ kind := .duty, who := "new affected source owner or operator", what := "achieve compliance with provisions of this subpart", exc := ["specified in paragraph (e)"], when := "no later than April 17, 2012", refs := [⟨UsLaw.Cfr.T40.«s63.11875», "e", some 4⟩], quote := "you must achieve compliance with the provisions" },
-        { kind := .exemption, who := "new affected source started up on or before April 17, 2012", what := "not subject to 40 CFR part 61 subpart F", when := "on or after April 17, 2012", quote := "any such new affected source is not" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11875», "c", some 2⟩, rules := [{ kind := .duty, who := "new affected source owner or operator", what := "achieve compliance with provisions of this subpart", exc := ["specified in paragraph (e)"], when := "upon startup", refs := [⟨UsLaw.Cfr.T40.«s63.11875», "e", some 4⟩], quote := "you must achieve compliance with the provisions" },
-        { kind := .exemption, who := "new affected source started up after April 17, 2012", what := "not subject to 40 CFR part 61 subpart F", when := "upon startup", quote := "any such new affected source is not" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11875», "d", some 3⟩, rules := [{ kind := .duty, who := "owner or operator", what := "meet notification requirements according to specified dates", refs := [⟨UsLaw.Cfr.T40.«s63.9», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.11985», "", none⟩], quote := "You must meet the notification requirements in" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11875», "e", some 4⟩, rules := [{ kind := .effect, who := "new affected source", what := "subject to § 63.11880(d) beginning November 9, 2026 or startup", when := "November 9, 2026 or startup, whichever later", refs := [⟨UsLaw.Cfr.T40.«s63.11880», "d", some 3⟩], quote := "are subject to the provisions in § 63.11880(d)" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s63_11880 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11880»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11880», "a", some 0⟩, rules := [{ kind := .duty, who := "existing affected source owner or operator", what := "comply with emission limits and standards in Table 1", quote := "You must comply with each emission limit" },
-        { kind := .duty, who := "new affected source owner or operator", what := "comply with emission limits and standards in Table 2", quote := "you must comply with each emission limit" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11880», "b", some 1⟩, rules := [{ kind := .duty, who := "owner or operator", what := "establish and comply with operating limits for monitored parameters", refs := [⟨UsLaw.Cfr.T40.«s63.11925», "", none⟩], quote := "You must establish an operating limit for" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11880», "c", some 2⟩, rules := [{ kind := .duty, who := "affected source owner or operator", what := "comply with applicable emission limits and standards", refs := [⟨UsLaw.Cfr.T40.«s63.11910», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.11980», "", none⟩], quote := "You must comply with the emission limits" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11880», "d", some 3⟩, rules := [{ kind := .exemption, who := "new affected sources", what := "exempt from Table 2 item 4.b and associated requirements", when := "beginning no later than § 63.11875(e) dates", refs := [⟨UsLaw.Cfr.T40.«s63.11870», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.11875», "e", some 4⟩, ⟨UsLaw.Cfr.T40.«s63.11965», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.11970», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.11975», "b", some 1⟩], quote := "are no longer required to comply with" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s63_11885 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11885»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11885», "", none⟩, rules := [{ kind := .effect, who := "owner or operator", what := "General Provisions applicability is specified in Table 4", quote := "Table 4 to this subpart specifies which" }] }],
-    worded := [none] }
-
-noncomputable def c_s63_11890 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11890»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11890», "a", some 0⟩, rules := [{ kind := .effect, who := "affected source", what := "subpart limits apply at all times", quote := "apply at all times, including" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11890», "b", some 1⟩, rules := [{ kind := .duty, who := "owner or operator", what := "operate affected source with good practices", quote := "you must operate and maintain" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11890», "c", some 2⟩, rules := [{ kind := .duty, who := "owner or operator", what := "install, calibrate, maintain, operate monitoring components", refs := [⟨UsLaw.Cfr.T40.«s63.8», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.11935», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11935», "c", some 13⟩, ⟨UsLaw.Cfr.T40.«s63.11890», "c/1", some 3⟩, ⟨UsLaw.Cfr.T40.«s63.11890», "c/2", some 4⟩], quote := "You must install, calibrate, maintain" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11890», "c/1", some 3⟩, rules := [{ kind := .duty, who := "owner or operator", what := "operate continuous monitoring system at all times", exc := ["system malfunctions, repairs, QA/QC activities"], quote := "you must operate the continuous" },
-        { kind := .definition, who := "monitoring system malfunction", what := "sudden, infrequent, not reasonably preventable failure", quote := "A monitoring system malfunction is" },
-        { kind := .duty, who := "owner or operator", what := "repair monitoring system and return to operation", when := "expeditiously as practicable", quote := "You are required to complete" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11890», "c/2", some 4⟩, rules := [{ kind := .prohibition, who := "owner or operator", what := "use malfunction or QA data in reporting", quote := "You may not use data" },
-        { kind := .duty, who := "owner or operator", what := "use all other required data in assessing", quote := "You must use all the" },
-        { kind := .duty, who := "owner or operator", what := "report periods monitoring system failed to collect", quote := "You must report any periods" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11890», "d", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11890», "d/1", some 6⟩, rules := [{ kind := .definition, who := "deviation", what := "failure to meet any subpart requirement", refs := [⟨UsLaw.Cfr.T40.«s63.11890», "d", some 5⟩], quote := "Any instance in which an" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11890», "d/2", some 7⟩, rules := [{ kind := .definition, who := "deviation", what := "performance test indicates pollutant exceeding standard", refs := [⟨UsLaw.Cfr.T40.«s63.11890», "d", some 5⟩], quote := "When a performance test indicates" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11890», "d/3", some 8⟩, rules := [{ kind := .definition, who := "deviation", what := "3-hour CEMS block average exceeds limit", refs := [⟨UsLaw.Cfr.T40.«s63.11890», "d", some 5⟩, ⟨UsLaw.Cfr.T40.«s63.11925», "c/1", some 3⟩, ⟨UsLaw.Cfr.T40.«s63.11925», "c/2", some 4⟩, ⟨UsLaw.Cfr.T40.«s63.11925», "c/3", some 5⟩], quote := "When a 3-hour block average" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11890», "d/4", some 9⟩, rules := [{ kind := .definition, who := "deviation", what := "monitored operating parameter does not meet limit", refs := [⟨UsLaw.Cfr.T40.«s63.11890», "d", some 5⟩, ⟨UsLaw.Cfr.T40.«s63.11880», "b", some 1⟩], quote := "When the average value of" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11890», "d/5", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11890», "d/5/i", some 11⟩, rules := [{ kind := .definition, who := "deviation", what := "discharge to atmosphere from pressure relief device", refs := [⟨UsLaw.Cfr.T40.«s63.11890», "d", some 5⟩, ⟨UsLaw.Cfr.T40.«s63.11890», "d/5", some 10⟩, ⟨UsLaw.Cfr.T40.«s63.12005», "", none⟩], quote := "A pressure relief device, as" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11890», "d/5/ii", some 12⟩, rules := [{ kind := .definition, who := "deviation", what := "discharge to atmosphere from bypass", refs := [⟨UsLaw.Cfr.T40.«s63.11890», "d", some 5⟩, ⟨UsLaw.Cfr.T40.«s63.11890», "d/5", some 10⟩, ⟨UsLaw.Cfr.T40.«s63.12005», "", none⟩], quote := "A bypass, as defined in" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11890», "d/5/iii", some 13⟩, rules := [{ kind := .definition, who := "deviation", what := "discharge to atmosphere from vacuum closed vent", refs := [⟨UsLaw.Cfr.T40.«s63.11890», "d", some 5⟩, ⟨UsLaw.Cfr.T40.«s63.11890», "d/5", some 10⟩], quote := "A closed vent system in" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11890», "d/5/iv", some 14⟩, rules := [{ kind := .definition, who := "deviation", what := "discharge to atmosphere from pressure vessel closure", refs := [⟨UsLaw.Cfr.T40.«s63.11890», "d", some 5⟩, ⟨UsLaw.Cfr.T40.«s63.11890», "d/5", some 10⟩], quote := "A closure device on a" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11890», "d/6", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11890», "d/6/i", some 16⟩, rules := [{ kind := .definition, who := "deviation", what := "failure to meet subpart implementation term", refs := [⟨UsLaw.Cfr.T40.«s63.11890», "d", some 5⟩, ⟨UsLaw.Cfr.T40.«s63.11890», "d/6", some 15⟩], quote := "Any term or condition that" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11890», "d/6/ii", some 17⟩, rules := [{ kind := .definition, who := "deviation", what := "failure to meet operating permit term", refs := [⟨UsLaw.Cfr.T40.«s63.11890», "d", some 5⟩, ⟨UsLaw.Cfr.T40.«s63.11890», "d/6", some 15⟩], quote := "Any term or condition relating to" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11890», "d/7", some 18⟩, rules := [{ kind := .definition, who := "deviation", what := "failure to collect required data", exc := ["malfunctions, repairs, QA/QC activities"], refs := [⟨UsLaw.Cfr.T40.«s63.11890», "d", some 5⟩], quote := "Any failure to collect required" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s63_11895 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11895»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11895», "", none⟩, rules := [{ kind := .right, who := "owner or operator", what := "assert affirmative defense to civil penalty claim", exc := ["claims for injunctive relief"], refs := [⟨UsLaw.Cfr.T40.«s63.11880», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.2», "", none⟩], quote := "you may assert an affirmative" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11895», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or operator", what := "meet notification requirements and prove defense elements", refs := [⟨UsLaw.Cfr.T40.«s63.11895», "b", some 14⟩, ⟨UsLaw.Cfr.T40.«s63.11895», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11895», "a/2", some 6⟩, ⟨UsLaw.Cfr.T40.«s63.11895», "a/3", some 7⟩, ⟨UsLaw.Cfr.T40.«s63.11895», "a/4", some 8⟩, ⟨UsLaw.Cfr.T40.«s63.11895», "a/5", some 9⟩, ⟨UsLaw.Cfr.T40.«s63.11895», "a/6", some 10⟩, ⟨UsLaw.Cfr.T40.«s63.11895», "a/7", some 11⟩, ⟨UsLaw.Cfr.T40.«s63.11895», "a/8", some 12⟩, ⟨UsLaw.Cfr.T40.«s63.11895», "a/9", some 13⟩], quote := "you must timely meet the" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11895», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11895», "a/1/i", some 2⟩, rules := [{ kind := .other, who := "owner or operator", what := "prove violation caused by sudden unavoidable failure", refs := [⟨UsLaw.Cfr.T40.«s63.11895», "a", some 0⟩], quote := "Was caused by a sudden" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11895», "a/1/ii", some 3⟩, rules := [{ kind := .other, who := "owner or operator", what := "prove violation could not have been prevented", refs := [⟨UsLaw.Cfr.T40.«s63.11895», "a", some 0⟩], quote := "Could not have been prevented" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11895», "a/1/iii", some 4⟩, rules := [{ kind := .other, who := "owner or operator", what := "prove violation did not stem from avoidable event", refs := [⟨UsLaw.Cfr.T40.«s63.11895», "a", some 0⟩], quote := "Did not stem from any" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11895», "a/1/iv", some 5⟩, rules := [{ kind := .other, who := "owner or operator", what := "prove violation not recurring pattern of inadequacy", refs := [⟨UsLaw.Cfr.T40.«s63.11895», "a", some 0⟩], quote := "Were not part of a" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11895», "a/2", some 6⟩, rules := [{ kind := .other, who := "owner or operator", what := "prove repairs made expeditiously using available labor", refs := [⟨UsLaw.Cfr.T40.«s63.11895», "a", some 0⟩], quote := "Repairs were made as expeditiously" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11895», "a/3", some 7⟩, rules := [{ kind := .other, who := "owner or operator", what := "prove violation frequency amount duration minimized", refs := [⟨UsLaw.Cfr.T40.«s63.11895», "a", some 0⟩], quote := "The frequency, amount and duration" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11895», "a/4", some 8⟩, rules := [{ kind := .other, who := "owner or operator", what := "prove bypass unavoidable to prevent serious damage", cond := ["violation resulted from bypass"], refs := [⟨UsLaw.Cfr.T40.«s63.11895», "a", some 0⟩], quote := "If the violation resulted from" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11895», "a/5", some 9⟩, rules := [{ kind := .other, who := "owner or operator", what := "prove all possible steps minimized environmental impact", refs := [⟨UsLaw.Cfr.T40.«s63.11895», "a", some 0⟩], quote := "All possible steps were taken" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11895», "a/6", some 10⟩, rules := [{ kind := .other, who := "owner or operator", what := "prove monitoring and control systems kept operating", refs := [⟨UsLaw.Cfr.T40.«s63.11895», "a", some 0⟩], quote := "All emissions monitoring and control" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11895», "a/7", some 11⟩, rules := [{ kind := .other, who := "owner or operator", what := "prove actions documented by contemporaneous logs", refs := [⟨UsLaw.Cfr.T40.«s63.11895», "a", some 0⟩], quote := "All of the actions in" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11895», "a/8", some 12⟩, rules := [{ kind := .other, who := "owner or operator", what := "prove source operated to minimize emissions", refs := [⟨UsLaw.Cfr.T40.«s63.11895», "a", some 0⟩], quote := "the affected source was operated" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11895», "a/9", some 13⟩, rules := [{ kind := .other, who := "owner or operator", what := "prove written root cause analysis prepared", refs := [⟨UsLaw.Cfr.T40.«s63.11895», "a", some 0⟩], quote := "A written root cause analysis" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11895», "b", some 14⟩, rules := [{ kind := .duty, who := "owner or operator", what := "submit affirmative defense written report", refs := [⟨UsLaw.Cfr.T40.«s63.11985», "b", some 27⟩], quote := "shall submit a written report" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s63_11896 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11896»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11896», "", none⟩, rules := [{ kind := .duty, who := "owner or operator", what := "comply with requirements upon process change", refs := [⟨UsLaw.Cfr.T40.«s63.11896», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.11896», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11896», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s63.11896», "d", some 3⟩, ⟨UsLaw.Cfr.T40.«s63.11870», "d", some 3⟩, ⟨UsLaw.Cfr.T40.«s63.12005», "", none⟩], quote := "you must comply with the" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11896», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or operator", what := "demonstrate changed process unit complies as existing", when := "within 180 days of startup", refs := [⟨UsLaw.Cfr.T40.«s63.11880», "", none⟩], quote := "You must demonstrate that the" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11896», "b", some 1⟩, rules := [{ kind := .duty, who := "owner or operator", what := "demonstrate changed emission points comply as new", when := "within 180 days of startup", refs := [⟨UsLaw.Cfr.T40.«s63.11880», "", none⟩], quote := "You must demonstrate that all" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11896», "c", some 2⟩, rules := [{ kind := .duty, who := "owner or operator", what := "demonstrate continuous compliance following process change", refs := [⟨UsLaw.Cfr.T40.«s63.11910», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.11980», "", none⟩], quote := "you must demonstrate continuous compliance" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11896», "d", some 3⟩, rules := [{ kind := .duty, who := "owner or operator", what := "submit process change report", refs := [⟨UsLaw.Cfr.T40.«s63.11985», "b/4/iii", some 45⟩], quote := "you must submit the report" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s63_11900 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11900»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11900», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or operator", what := "establish operating limits and demonstrate initial compliance", when := "within 180 days of compliance date", refs := [⟨UsLaw.Cfr.T40.«s63.11880», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.11875», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.7», "a/2", some 2⟩], quote := "demonstrate initial compliance with the" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11900», "b", some 1⟩, rules := [{ kind := .duty, who := "owner or operator", what := "demonstrate initial compliance with work practice standards", when := "no later than compliance date", refs := [⟨UsLaw.Cfr.T40.«s63.11880», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.11875», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.7», "a/2", some 2⟩], quote := "demonstrate initial compliance with any" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11900», "c", some 2⟩, rules := [{ kind := .duty, who := "owner or operator", what := "establish operating limits and demonstrate initial compliance", when := "later of 180 days after compliance date or startup", refs := [⟨UsLaw.Cfr.T40.«s63.11880», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.11875», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.7», "a/2/ix", some 4⟩], quote := "establish any applicable operating limits" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11900», "d", some 3⟩, rules := [{ kind := .duty, who := "owner or operator", what := "demonstrate initial compliance with work practice standards", when := "no later than compliance date", refs := [⟨UsLaw.Cfr.T40.«s63.11880», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.11875», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.7», "a/2", some 2⟩], quote := "demonstrate initial compliance with any" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s63_11905 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11905»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11905», "", none⟩, rules := [{ kind := .duty, who := "owner or operator", what := "conduct subsequent testing and monitoring", refs := [⟨UsLaw.Cfr.T40.«s63.11900», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.11910», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.11980», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.11896», "", none⟩], quote := "you must conduct subsequent performance" }] }],
-    worded := [none] }
-
-noncomputable def c_s63_11910 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11910»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11910», "", none⟩, rules := [{ kind := .duty, who := "owner or operator", what := "comply with Table 3 for storage vessels", quote := "You must comply with the" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11910», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or operator", what := "comply with closed vent and control requirements", cond := ["electing fixed roof with closed vent"], refs := [⟨UsLaw.Cfr.T40.«s63.11925», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.11950», "", none⟩], quote := "the closed vent system and" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11910», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "owner or operator", what := "install fixed roof without visible cracks or gaps", refs := [⟨UsLaw.Cfr.T40.«s63.11910», "a", some 0⟩], quote := "fixed roof must be installed" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11910», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "owner or operator", what := "equip openings with closure devices without gaps", refs := [⟨UsLaw.Cfr.T40.«s63.11910», "a", some 0⟩], quote := "Each opening in the fixed" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11910», "a/2/i", some 5⟩, rules := [{ kind := .duty, who := "owner or operator", what := "secure closure devices in closed position", exc := ["specified in paragraph (a)(2)(ii)"], refs := [⟨UsLaw.Cfr.T40.«s63.11910», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.11910», "a/2/ii", some 6⟩], quote := "fixed roof must be installed" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11910», "a/2/ii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11910», "a/2/ii/A", some 7⟩, rules := [{ kind := .permission, who := "owner or operator", what := "open closure device or remove roof for access", refs := [⟨UsLaw.Cfr.T40.«s63.11910», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.11910», "a/2/i", some 5⟩], quote := "closure device may be opened" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11910», "a/2/ii/B", some 8⟩, rules := [{ kind := .permission, who := "owner or operator", what := "open conservation vent during normal operations", refs := [⟨UsLaw.Cfr.T40.«s63.11910», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.11910», "a/2/i", some 5⟩], quote := "conservation vent that vents to" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11910», "a/2/iii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11910», "a/2/iii/A", some 10⟩, rules := [{ kind := .prohibition, who := "owner or operator", what := "add material during control device routine maintenance", refs := [⟨UsLaw.Cfr.T40.«s63.11910», "a", some 0⟩], quote := "Do not add material to" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11910», "a/2/iii/B", some 11⟩, rules := [{ kind := .duty, who := "owner or operator", what := "limit control device routine maintenance", amt := "<= 360 hr/yr", refs := [⟨UsLaw.Cfr.T40.«s63.11910», "a", some 0⟩], quote := "Limit periods of planned routine" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11910», "a/3/i", some 13⟩, rules := [{ kind := .duty, who := "owner or operator", what := "visually inspect fixed roof and closure devices", exc := ["unsafe to inspect under (a)(3)(ii)"], when := "initially and once per calendar year", refs := [⟨UsLaw.Cfr.T40.«s63.11910», "a", some 0⟩], quote := "Visually inspect the fixed roof" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11910», "a/3/ii", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11910», "a/3/ii/A", some 15⟩, rules := [{ kind := .duty, who := "owner or operator", what := "maintain written documentation identifying unsafe roof parts", cond := ["determining parts unsafe to inspect"], refs := [⟨UsLaw.Cfr.T40.«s63.11910», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.11910», "a/3/i", some 13⟩], quote := "You prepare and maintain at" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11910», "a/3/ii/B", some 16⟩, rules := [{ kind := .duty, who := "owner or operator", what := "develop and implement plan to inspect unsafe parts", cond := ["determining parts unsafe to inspect"], amt := "<= 1 inspection per calendar year", refs := [⟨UsLaw.Cfr.T40.«s63.11910», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.11910», "a/3/i", some 13⟩], quote := "You develop and implement a" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11910», "a/4/i", some 18⟩, rules := [{ kind := .duty, who := "owner or operator", what := "repair defects", exc := ["delayed under paragraph (a)(4)(ii)"], when := "no later than 45 days", refs := [⟨UsLaw.Cfr.T40.«s63.11910», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.11910», "a/4/ii", some 19⟩], quote := "Complete repair of a defect" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11910», "a/4/ii", some 19⟩, rules := [{ kind := .permission, who := "owner or operator", what := "delay defect repair until alternative storage available", cond := ["emptying required and no alternative storage"], refs := [⟨UsLaw.Cfr.T40.«s63.11910», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.11910», "a/4/i", some 18⟩], quote := "Repair of a defect may" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11910», "b", some 20⟩, rules := [{ kind := .duty, who := "owner or operator", what := "comply with Subpart WW for floating roofs", cond := ["electing internal or external floating roof"], refs := [⟨UsLaw.Cfr.T40.«s63.1060», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.1067», "", none⟩], quote := "you must meet all requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11910», "c", some 21⟩, rules := [{ kind := .duty, who := "owner or operator", what := "meet specified requirements for each pressure vessel", refs := [⟨UsLaw.Cfr.T40.«s63.11910», "c/1", some 22⟩, ⟨UsLaw.Cfr.T40.«s63.11910», "c/2", some 23⟩, ⟨UsLaw.Cfr.T40.«s63.11910», "c/3", some 24⟩, ⟨UsLaw.Cfr.T40.«s63.11910», "c/4", some 25⟩], quote := "you must meet the requirements in paragraphs" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11910», "c/1", some 22⟩, rules := [{ kind := .duty, who := "owner or operator", what := "operate pressure vessel as closed system", when := "in HAP service", refs := [⟨UsLaw.Cfr.T40.«s63.11910», "c", some 21⟩, ⟨UsLaw.Cfr.T40.«s63.11925», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.11925», "b", some 1⟩], quote := "you must operate the pressure" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11910», "c/2", some 23⟩, rules := [{ kind := .duty, who := "owner or operator", what := "equip pressure vessel openings with closure devices", refs := [⟨UsLaw.Cfr.T40.«s63.11910», "c", some 21⟩], quote := "Each opening in the pressure" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11910», "c/3", some 24⟩, rules := [{ kind := .duty, who := "owner or operator", what := "monitor pressure vessel interfaces annually for leaks", when := "annually", refs := [⟨UsLaw.Cfr.T40.«s63.11910», "c", some 21⟩, ⟨UsLaw.Cfr.T40.«s63.11915», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.11990», "b/4", some 7⟩, ⟨UsLaw.Cfr.T40.«s63.11985», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11985», "b/1", some 28⟩, ⟨UsLaw.Cfr.T40.«s63.11985», "b/10", some 61⟩], quote := "All potential leak interfaces must" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11910», "c/4", some 25⟩, rules := [{ kind := .prohibition, who := "owner or operator", what := "discharge from pressure vessel closure devices", refs := [⟨UsLaw.Cfr.T40.«s63.11910», "c", some 21⟩], quote := "Pressure vessel closure devices must" },
-        { kind := .duty, who := "owner or operator", what := "submit report on pressure vessel discharge", refs := [⟨UsLaw.Cfr.T40.«s63.11910», "c", some 21⟩, ⟨UsLaw.Cfr.T40.«s63.11985», "b/10", some 61⟩, ⟨UsLaw.Cfr.T40.«s63.11895», "", none⟩], quote := "You must submit to the" }] }],
-    worded := [none, some 0, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
-
-noncomputable def c_s63_11915 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11915»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11915», "", none⟩, rules := [{ kind := .duty, who := "owner or operator", what := "comply with requirements for equipment in HAP service", refs := [⟨UsLaw.Cfr.T40.«s63.11915», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.11915», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11915», "c", some 4⟩, ⟨UsLaw.Cfr.T40.«s63.12005», "", none⟩], quote := "you must comply with the" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11915», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or operator", what := "comply with cited subpart UU provisions", refs := [⟨UsLaw.Cfr.T40.«s63.1020», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.1025», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.1027», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.1029», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.1032», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.1034», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.1039», "", none⟩], quote := "You must comply with §§ 63.1020" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11915», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11915», "b/1", some 2⟩, rules := [{ kind := .duty, who := "owner or operator", what := "minimize emissions from rotating pump seals", refs := [⟨UsLaw.Cfr.T40.«s63.11915», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11915», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.11925», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.11925», "b", some 1⟩], quote := "HAP emissions from seals on" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11915», "b/2", some 3⟩, rules := [{ kind := .duty, who := "owner or operator", what := "minimize emissions from reciprocating pumps compressors agitators", refs := [⟨UsLaw.Cfr.T40.«s63.11915», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11915», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.11925», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.11925», "b", some 1⟩], quote := "HAP emissions from seals on" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11915», "c", some 4⟩, rules := [{ kind := .duty, who := "owner or operator", what := "comply with recordkeeping and reporting for relief devices", refs := [⟨UsLaw.Cfr.T40.«s63.11915», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.11915», "c/1", some 5⟩, ⟨UsLaw.Cfr.T40.«s63.11915», "c/2", some 9⟩, ⟨UsLaw.Cfr.T40.«s63.12005», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.11990», "c", some 10⟩, ⟨UsLaw.Cfr.T40.«s63.11985», "a/2", some 2⟩, ⟨UsLaw.Cfr.T40.«s63.11985», "b/2", some 29⟩, ⟨UsLaw.Cfr.T40.«s63.11985», "c/7", some 84⟩], quote := "you must meet the requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11915», "c/1", some 5⟩, rules := [{ kind := .duty, who := "owner or operator", what := "install, maintain, and operate release indicators", refs := [⟨UsLaw.Cfr.T40.«s63.11915», "c", some 4⟩, ⟨UsLaw.Cfr.T40.«s63.11915», "c/1/i", some 6⟩, ⟨UsLaw.Cfr.T40.«s63.11915», "c/1/ii", some 7⟩, ⟨UsLaw.Cfr.T40.«s63.11925», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.11950», "", none⟩], quote := "you must install, maintain, and" },
-        { kind := .prohibition, who := "owner or operator", what := "release to atmosphere without meeting process vent limits", refs := [⟨UsLaw.Cfr.T40.«s63.11915», "c", some 4⟩], quote := "Any release to the atmosphere" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11915», "c/1/i", some 6⟩, rules := [{ kind := .duty, who := "owner or operator", what := "install release indicator to indicate emission release", refs := [⟨UsLaw.Cfr.T40.«s63.11915», "c", some 4⟩, ⟨UsLaw.Cfr.T40.«s63.11915», "c/1", some 5⟩], quote := "release indicator must be properly" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11915», "c/1/ii", some 7⟩, rules := [{ kind := .duty, who := "owner or operator", what := "equip indicator with operator alert system", refs := [⟨UsLaw.Cfr.T40.«s63.11915», "c", some 4⟩, ⟨UsLaw.Cfr.T40.«s63.11915», "c/1", some 5⟩], quote := "Each indicator must be equipped" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11915», "c/1/iii", some 8⟩, rules := [{ kind := .duty, who := "owner or operator", what := "notify operators and submit release report", when := "within 10 days of release", refs := [⟨UsLaw.Cfr.T40.«s63.11915», "c", some 4⟩, ⟨UsLaw.Cfr.T40.«s63.11915», "c/1", some 5⟩, ⟨UsLaw.Cfr.T40.«s63.11985», "c/7", some 84⟩, ⟨UsLaw.Cfr.T40.«s63.11895», "", none⟩], quote := "you must notify operators that" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11915», "c/2", some 9⟩, rules := [{ kind := .duty, who := "owner or operator", what := "notify operators and submit release report", when := "within 10 days of release", refs := [⟨UsLaw.Cfr.T40.«s63.11915», "c", some 4⟩, ⟨UsLaw.Cfr.T40.«s63.11925», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.11950», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.11985», "c/7", some 84⟩, ⟨UsLaw.Cfr.T40.«s63.11895», "b", some 14⟩], quote := "You must notify operators that" },
-        { kind := .prohibition, who := "owner or operator", what := "release to atmosphere without meeting process vent limits", refs := [⟨UsLaw.Cfr.T40.«s63.11915», "c", some 4⟩], quote := "Any release to the atmosphere without" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s63_11920 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11920»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11920», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or operator", what := "monitor to identify VOC leaks from each heat exchange system", exc := ["meets /us/cfr/t40/s63.11920/b"], refs := [⟨UsLaw.Cfr.T40.«s63.11920», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11920», "a/2", some 4⟩, ⟨UsLaw.Cfr.T40.«s63.11920», "a/3", some 7⟩, ⟨UsLaw.Cfr.T40.«s63.11920», "a/4", some 11⟩, ⟨UsLaw.Cfr.T40.«s63.11920», "b", some 14⟩], quote := "you must perform monitoring to identify leaks" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11920», "a/1", some 1⟩, rules := [{ kind := .duty, who := "owner or operator", what := "sample from closed-loop locations under (a)(1)(i) or (ii)", refs := [⟨UsLaw.Cfr.T40.«s63.11920», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T40.«s63.11920», "a/1/ii", some 3⟩], quote := "you must collect and analyze a sample" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11920», "a/1/i", some 2⟩, rules := [{ kind := .other, who := "owner or operator", what := "sample each cooling tower return line prior to air exposure", refs := [⟨UsLaw.Cfr.T40.«s63.11920», "a/1", some 1⟩], quote := "Each cooling tower return line prior" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11920», "a/1/ii", some 3⟩, rules := [{ kind := .other, who := "owner or operator", what := "sample selected heat exchanger exit line(s) covering each exchanger", refs := [⟨UsLaw.Cfr.T40.«s63.11920», "a/1", some 1⟩], quote := "Selected heat exchanger exit line(s)" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11920», "a/2", some 4⟩, rules := [{ kind := .duty, who := "owner or operator", what := "sample once-through system from location under (a)(2)(i)", refs := [⟨UsLaw.Cfr.T40.«s63.11920», "a/2/i", some 5⟩], quote := "you must collect and analyze a sample" },
-        { kind := .permission, who := "owner or operator", what := "sample additional once-through location under (a)(2)(ii)", refs := [⟨UsLaw.Cfr.T40.«s63.11920», "a/2/ii", some 6⟩], quote := "You may also elect to collect" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11920», "a/2/i", some 5⟩, rules := [{ kind := .other, who := "owner or operator", what := "sample selected heat exchanger exit lines covering exchangers in HAP service", refs := [⟨UsLaw.Cfr.T40.«s63.11920», "a/2", some 4⟩], quote := "Selected heat exchanger exit line(s)" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11920», "a/2/ii", some 6⟩, rules := [{ kind := .other, who := "owner or operator", what := "sample inlet water feed line prior to any heat exchanger", refs := [⟨UsLaw.Cfr.T40.«s63.11920», "a/2", some 4⟩], quote := "The inlet water feed line for" },
-        { kind := .permission, who := "owner or operator", what := "monitor one representative location for systems sharing water feed", refs := [⟨UsLaw.Cfr.T40.«s63.11920», "a/2", some 4⟩], quote := "you may monitor at one representative location" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11920», "a/3", some 7⟩, rules := [{ kind := .duty, who := "owner or operator", what := "determine VOC or vinyl chloride concentration using specified analytical method", refs := [⟨UsLaw.Cfr.T40.«s63.11920», "a/3/i", some 8⟩, ⟨UsLaw.Cfr.T40.«s63.11920», "a/3/ii", some 9⟩, ⟨UsLaw.Cfr.T40.«s63.11920», "a/3/iii", some 10⟩], quote := "You must determine the total strippable" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11920», "a/3/i", some 8⟩, rules := [{ kind := .procedure, who := "owner or operator", what := "determine VOC ppmv as methane via Modified El Paso Method", refs := [⟨UsLaw.Cfr.T40.«s63.14», "", none⟩], quote := "Determine the total strippable volatile organic compounds" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11920», "a/3/ii", some 9⟩, rules := [{ kind := .procedure, who := "owner or operator", what := "determine VOC ppbw in cooling water via Method 624", quote := "Determine the total strippable volatile organic compounds" },
-        { kind := .prohibition, who := "owner or operator", what := "use Method 624 if not applicable for all potential leaking compounds", cond := ["Method 624 not applicable"], quote := "you cannot use this monitoring method" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11920», "a/3/iii", some 10⟩, rules := [{ kind := .procedure, who := "owner or operator", what := "determine vinyl chloride ppbw in cooling water via Method 107", quote := "Determine the vinyl chloride concentration" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11920», "a/4", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11920», "a/4/i", some 12⟩, rules := [{ kind := .duty, who := "owner or operator", what := "monitor at least monthly", when := "repair of leaks not delayed", amt := ">= 1 monthly", quote := "monitor at least monthly" },
-        { kind := .permission, who := "owner or operator", what := "monitor more frequently than minimum frequency", quote := "You may elect to monitor more frequently" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11920», "a/4/ii", some 13⟩, rules := [{ kind := .duty, who := "owner or operator", what := "monitor inlet feed line at heat exchange exit line frequency", cond := ["elected to monitor inlet water feed line"], refs := [⟨UsLaw.Cfr.T40.«s63.11920», "a/2/i", some 5⟩, ⟨UsLaw.Cfr.T40.«s63.11920», "a/2/ii", some 6⟩], quote := "you must monitor the inlet water feed" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11920», "b", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11920», "b/1", some 15⟩, rules := [{ kind := .exemption, who := "heat exchange system", what := "monitoring requirements under (a) do not apply", cond := ["cooling pressure >= 35 kPa over process pressure"], refs := [⟨UsLaw.Cfr.T40.«s63.11920», "a", some 0⟩], quote := "is not subject to the monitoring requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11920», "b/2", some 16⟩, rules := [{ kind := .exemption, who := "heat exchange system", what := "monitoring requirements under (a) do not apply", cond := ["contains no heat exchangers in HAP service"], refs := [⟨UsLaw.Cfr.T40.«s63.11920», "a", some 0⟩], quote := "is not subject to the monitoring requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11920», "b/3", some 17⟩, rules := [{ kind := .exemption, who := "heat exchange system", what := "monitoring requirements under (a) do not apply", cond := ["maximum cooling water flow <= 10 gpm"], amt := "<= 10 gpm", refs := [⟨UsLaw.Cfr.T40.«s63.11920», "a", some 0⟩], quote := "is not subject to the monitoring requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11920», "c", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11920», "c/1", some 19⟩, rules := [{ kind := .effect, who := "leak action level", what := "3.9 ppmv VOC as methane in stripping gas", cond := ["monitored using (a)(3)(i)"], amt := "3.9 ppmv", refs := [⟨UsLaw.Cfr.T40.«s63.11920», "a/3/i", some 8⟩], quote := "leak action level is a total strippable" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11920», "c/2", some 20⟩, rules := [{ kind := .effect, who := "leak action level", what := "50 ppbw VOC in cooling water", cond := ["monitored using (a)(3)(ii)"], amt := "50 ppbw", refs := [⟨UsLaw.Cfr.T40.«s63.11920», "a/3/ii", some 9⟩], quote := "leak action level is a total strippable" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11920», "c/3", some 21⟩, rules := [{ kind := .effect, who := "leak action level", what := "50 ppbw vinyl chloride in cooling water", cond := ["monitored using (a)(3)(iii)"], amt := "50 ppbw", refs := [⟨UsLaw.Cfr.T40.«s63.11920», "a/3/iii", some 10⟩], quote := "leak action level is a vinyl chloride" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11920», "d", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11920», "d/1", some 23⟩, rules := [{ kind := .definition, who := "leak", what := "difference between exit and inlet sample values equals or exceeds action level", cond := ["once-through system monitoring inlet feed"], refs := [⟨UsLaw.Cfr.T40.«s63.11920», "a/2/i", some 5⟩, ⟨UsLaw.Cfr.T40.«s63.11920», "a/2/ii", some 6⟩], quote := "a leak is detected if the difference" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11920», "d/2", some 24⟩, rules := [{ kind := .definition, who := "leak", what := "measurement value under (a) equals or exceeds leak action level", refs := [⟨UsLaw.Cfr.T40.«s63.11920», "a", some 0⟩], quote := "a leak is detected if a measurement" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11920», "e", some 25⟩, rules := [{ kind := .duty, who := "owner or operator", what := "repair leak to below action level", exc := ["delayed under (f) or (g)"], when := "<= 45 days after leak identification", refs := [⟨UsLaw.Cfr.T40.«s63.11920», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.11920», "f", some 31⟩, ⟨UsLaw.Cfr.T40.«s63.11920», "g", some 32⟩], quote := "you must repair the leak to reduce" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11920», "e/1", some 26⟩, rules := [{ kind := .permission, who := "owner or operator", what := "weld leak or replace tube to repair", refs := [⟨UsLaw.Cfr.T40.«s63.11920», "e", some 25⟩], quote := "Physical modifications to the leaking heat exchanger" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11920», "e/2", some 27⟩, rules := [{ kind := .permission, who := "owner or operator", what := "block leaking tube within heat exchanger to repair", refs := [⟨UsLaw.Cfr.T40.«s63.11920», "e", some 25⟩], quote := "Blocking the leaking tube within the" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11920», "e/3", some 28⟩, rules := [{ kind := .permission, who := "owner or operator", what := "change pressure so water flows into process fluid", refs := [⟨UsLaw.Cfr.T40.«s63.11920», "e", some 25⟩], quote := "Changing the pressure so that water" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11920», "e/4", some 29⟩, rules := [{ kind := .permission, who := "owner or operator", what := "replace heat exchanger or bundle to repair", refs := [⟨UsLaw.Cfr.T40.«s63.11920», "e", some 25⟩], quote := "Replacing the heat exchanger or heat" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11920», "e/5", some 30⟩, rules := [{ kind := .permission, who := "owner or operator", what := "isolate, bypass, or remove leaking heat exchanger from service", refs := [⟨UsLaw.Cfr.T40.«s63.11920», "e", some 25⟩], quote := "Isolating, bypassing or otherwise removing the" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11920», "f", some 31⟩, rules := [{ kind := .permission, who := "owner or operator", what := "conduct additional monitoring to isolate heat exchangers in HAP service", refs := [⟨UsLaw.Cfr.T40.«s63.11920», "a", some 0⟩], quote := "you may conduct additional monitoring following" },
-        { kind := .exemption, who := "heat exchange system", what := "repair requirements under (e) do not apply", cond := ["no leaks detected during additional monitoring"], refs := [⟨UsLaw.Cfr.T40.«s63.11920», "e", some 25⟩], quote := "is excluded from repair requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11920», "g", some 32⟩, rules := [{ kind := .effect, who := "delay of repair action level", what := "39 ppmv VOC stripping gas or 500 ppbw cooling water", amt := "39 ppmv, 500 ppbw", quote := "delay of repair action level is defined" },
-        { kind := .permission, who := "owner or operator", what := "delay repair of leaking heat exchanger", cond := ["below action level", "condition under (g)(1) or (g)(2) met"], refs := [⟨UsLaw.Cfr.T40.«s63.11920», "g/1", some 33⟩, ⟨UsLaw.Cfr.T40.«s63.11920», "g/2", some 34⟩], quote := "you may delay the repair of a" },
-        { kind := .duty, who := "owner or operator", what := "repair leak under (e)", cond := ["repair action level exceeded"], refs := [⟨UsLaw.Cfr.T40.«s63.11920», "e", some 25⟩], quote := "If you exceed the repair action level" },
-        { kind := .duty, who := "owner or operator", what := "determine if delay of repair necessary", when := "<= 45 days after leak identification", quote := "You must determine if a delay of" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11920», "g/1", some 33⟩, rules := [{ kind := .permission, who := "owner or operator", what := "delay repair until next scheduled shutdown", cond := ["repair technically infeasible without shutdown", "concentration remains below level"], refs := [⟨UsLaw.Cfr.T40.«s63.11920», "g", some 32⟩], quote := "you may delay repair until the next" },
-        { kind := .duty, who := "owner or operator", what := "repair leak", cond := ["concentration >= delay of repair action level"], when := "within 30 days of monitoring event", refs := [⟨UsLaw.Cfr.T40.«s63.11920», "g", some 32⟩], quote := "you must repair the leak within 30" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11920», "g/2", some 34⟩, rules := [{ kind := .permission, who := "owner or operator", what := "delay repair", cond := ["parts, equipment, or personnel unavailable", "concentration below level"], amt := "<= 120 days", refs := [⟨UsLaw.Cfr.T40.«s63.11920», "g", some 32⟩], quote := "you may delay the repair for a" },
-        { kind := .duty, who := "owner or operator", what := "demonstrate that necessary equipment, parts, or personnel were unavailable", cond := ["delay under (g)(2) elected"], quote := "You must demonstrate that the necessary equipment" },
-        { kind := .duty, who := "owner or operator", what := "repair leak", cond := ["concentration >= delay of repair action level"], when := "within 30 days of monitoring event", refs := [⟨UsLaw.Cfr.T40.«s63.11920», "g", some 32⟩], quote := "you must repair the leak within 30" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11920», "h", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11920», "h/1", some 36⟩, rules := [{ kind := .duty, who := "owner or operator", what := "record reason(s) for delaying repair", cond := ["repair delayed under (g)"], refs := [⟨UsLaw.Cfr.T40.«s63.11920», "g", some 32⟩], quote := "The reason(s) for delaying repair." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11920», "h/2", some 37⟩, rules := [{ kind := .duty, who := "owner or operator", what := "record schedule for completing repair as soon as practical", cond := ["repair delayed under (g)"], refs := [⟨UsLaw.Cfr.T40.«s63.11920», "g", some 32⟩], quote := "A schedule for completing the repair" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11920», "h/3", some 38⟩, rules := [{ kind := .duty, who := "owner or operator", what := "record initial date, concentration, and subsequent monitoring results", cond := ["repair delayed under (g)"], refs := [⟨UsLaw.Cfr.T40.«s63.11920», "g", some 32⟩], quote := "The date and concentration of the leak" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11920», "h/4", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11920», "h/4/i", some 40⟩, rules := [{ kind := .procedure, who := "owner or operator", what := "determine VOC or vinyl chloride ppbw in cooling water", refs := [⟨UsLaw.Cfr.T40.«s63.14», "", none⟩], quote := "Determine the total strippable volatile organic" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11920», "h/4/ii", some 41⟩, rules := [{ kind := .procedure, who := "owner or operator", what := "calculate emissions for leaking heat exchange system via Equation 1", quote := "Calculate the emissions for the leaking heat" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41] }
-
-noncomputable def c_s63_11925 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11925»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11925», "", none⟩, rules := [{ kind := .duty, who := "process vent", what := "meet requirements of paragraphs (a) through (h)", refs := [⟨UsLaw.Cfr.T40.«s63.11925», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.11925», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11925», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s63.11925», "d", some 6⟩, ⟨UsLaw.Cfr.T40.«s63.11925», "e", some 14⟩, ⟨UsLaw.Cfr.T40.«s63.11925», "f", some 27⟩, ⟨UsLaw.Cfr.T40.«s63.11925», "g", some 31⟩, ⟨UsLaw.Cfr.T40.«s63.11925», "h", some 59⟩], quote := "Each process vent must meet the requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11925», "a", some 0⟩, rules := [{ kind := .duty, who := "process vent", what := "meet emission limits prior to exposure to atmosphere", quote := "Each process vent must meet the emission" },
-        { kind := .duty, who := "process vent", what := "comply with emission limits at all times", quote := "The emission limits in Table 1 or" },
-        { kind := .prohibition, who := "process vent", what := "not meet emission limits through dilution", quote := "must not be met through dilution" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11925», "b", some 1⟩, rules := [{ kind := .duty, who := "process vent", what := "route through closed vent system to control device", cond := ["in HAP service"], quote := "must be routed through a closed vent" },
-        { kind := .duty, who := "process vent", what := "route gas streams only for a process purpose", quote := "All gas streams routed to the closed" },
-        { kind := .duty, who := "control device", what := "meet requirements of §§ 63.11925 and 63.11940", refs := [⟨UsLaw.Cfr.T40.«s63.11925», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.11940», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.11925», "a", some 0⟩], quote := "Each control device used to comply with" },
-        { kind := .duty, who := "closed vent systems", what := "meet requirements in § 63.11930", refs := [⟨UsLaw.Cfr.T40.«s63.11930», "", none⟩], quote := "all closed vent systems must meet the" },
-        { kind := .prohibition, who := "you", what := "not use flare to comply with emission limits", quote := "You must not use a flare to" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11925», "c", some 2⟩, rules := [{ kind := .duty, who := "you", what := "install and operate CPMS for specified parameters", exc := ["c/1", "c/2", "c/3"], refs := [⟨UsLaw.Cfr.T40.«s63.11940», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.11940», "h", some 42⟩, ⟨UsLaw.Cfr.T40.«s63.11880», "b", some 1⟩], quote := "you must install and operate a continuous" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11925», "c/1", some 3⟩, rules := [{ kind := .permission, who := "new and existing sources", what := "install hydrogen chloride CEMS in lieu of CPMS", cond := ["performance specification promulgated"], refs := [⟨UsLaw.Cfr.T40.«s63.11880», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11940», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.11940», "h", some 42⟩, ⟨UsLaw.Cfr.T40.«s63.11925», "d", some 6⟩, ⟨UsLaw.Cfr.T40.«s63.11925», "e", some 14⟩], quote := "have the option to install a hydrogen" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11925», "c/2", some 4⟩, rules := [{ kind := .permission, who := "new and existing sources", what := "install dioxin/furan CEMS in lieu of CPMS", cond := ["performance specification promulgated"], refs := [⟨UsLaw.Cfr.T40.«s63.11880», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11940», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.11940», "h", some 42⟩, ⟨UsLaw.Cfr.T40.«s63.11925», "d", some 6⟩, ⟨UsLaw.Cfr.T40.«s63.11925», "e", some 14⟩], quote := "have the option to install a dioxin/furan" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11925», "c/3", some 5⟩, rules := [{ kind := .permission, who := "new and existing affected sources", what := "install total hydrocarbon CEMS in lieu of CPMS", refs := [⟨UsLaw.Cfr.T40.«s63.11880», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11940», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.11940», "h", some 42⟩, ⟨UsLaw.Cfr.T40.«s63.11925», "d", some 6⟩, ⟨UsLaw.Cfr.T40.«s63.11925», "e", some 14⟩], quote := "have the option to install a total" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11925», "d", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11925», "d/1", some 7⟩, rules := [{ kind := .duty, who := "you", what := "conduct initial inspection for closed vent system", refs := [⟨UsLaw.Cfr.T40.«s63.11930», "d", some 13⟩], quote := "You must conduct an initial inspection as" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11925», "d/2", some 8⟩, rules := [{ kind := .duty, who := "you", what := "prepare quality control program and plans", refs := [⟨UsLaw.Cfr.T40.«s63.11925», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s63.11935», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11935», "c", some 13⟩], quote := "you must prepare the quality control program" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11925», "d/3", some 9⟩, rules := [{ kind := .duty, who := "you", what := "install operate maintain systems and conduct initial evaluation", refs := [⟨UsLaw.Cfr.T40.«s63.11925», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s63.11935», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11935», "c", some 13⟩, ⟨UsLaw.Cfr.T40.«s63.11935», "b/3", some 4⟩, ⟨UsLaw.Cfr.T40.«s63.11935», "c/4", some 22⟩], quote := "you must install, operate, and maintain" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11925», "d/4", some 10⟩, rules := [{ kind := .duty, who := "you", what := "meet § 63.11890(c) and demonstrate initial compliance", refs := [⟨UsLaw.Cfr.T40.«s63.11890», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s63.11935», "b/2", some 3⟩, ⟨UsLaw.Cfr.T40.«s63.11935», "e", some 34⟩], quote := "you must meet the requirements specified in" },
-        { kind := .permission, who := "you", what := "use operating block data averaging period for CEMS", cond := ["CEMS used on batch operation"], quote := "you may use a data averaging period" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11925», "d/5", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11925», "d/5/i", some 12⟩, rules := [{ kind := .duty, who := "you", what := "conduct initial performance test under § 63.11945", refs := [⟨UsLaw.Cfr.T40.«s63.11945», "", none⟩], quote := "You must conduct an initial performance test" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11925», "d/5/ii", some 13⟩, rules := [{ kind := .duty, who := "you", what := "establish operating limit during initial performance test", refs := [⟨UsLaw.Cfr.T40.«s63.11925», "d/5/i", some 12⟩, ⟨UsLaw.Cfr.T40.«s63.11925», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s63.11935», "d", some 25⟩, ⟨UsLaw.Cfr.T40.«s63.11890», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s63.11935», "c/2", some 20⟩, ⟨UsLaw.Cfr.T40.«s63.11935», "e", some 34⟩], quote := "you must establish an operating limit as" },
-        { kind := .permission, who := "you", what := "use operating block averaging period for batch CPMS", cond := ["CPMS used on batch operation"], quote := "you may use a data averaging period" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11925», "e", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11925», "e/1", some 15⟩, rules := [{ kind := .duty, who := "you", what := "meet requirements in § 63.11930 for closed vents", refs := [⟨UsLaw.Cfr.T40.«s63.11930», "", none⟩], quote := "You must meet the requirements in §" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11925», "e/2", some 16⟩, rules := [{ kind := .duty, who := "you", what := "operate and maintain each required CEMS and CPMS", refs := [⟨UsLaw.Cfr.T40.«s63.11925», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s63.11935», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11935», "c", some 13⟩], quote := "You must operate and maintain each CEMS" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11925», "e/3", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11925», "e/3/i", some 18⟩, rules := [{ kind := .duty, who := "you", what := "conduct periodic site-specific CEMS performance evaluation test", refs := [⟨UsLaw.Cfr.T40.«s63.11935», "b/1", some 2⟩], quote := "You must conduct a periodic site-specific" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11925», "e/3/ii", some 19⟩, rules := [{ kind := .duty, who := "you", what := "demonstrate continuous compliance based on 3-hour block averages", refs := [⟨UsLaw.Cfr.T40.«s63.11935», "b/2", some 3⟩, ⟨UsLaw.Cfr.T40.«s63.11935», "e", some 34⟩, ⟨UsLaw.Cfr.T40.«s63.11890», "c", some 2⟩], quote := "You must demonstrate continuous compliance with" },
-        { kind := .permission, who := "you", what := "use operating block averaging period for batch CEMS", cond := ["CEMS used on batch operation"], quote := "you may use a data averaging period" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11925», "e/4", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11925», "e/4/i", some 21⟩, rules := [{ kind := .duty, who := "you", what := "conduct performance test once every 5 years", refs := [⟨UsLaw.Cfr.T40.«s63.11945», "", none⟩], quote := "You must conduct a performance test once" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11925», "e/4/ii", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11925», "e/4/ii/A", some 23⟩, rules := [{ kind := .duty, who := "you", what := "conduct periodic site-specific CPMS performance evaluation tests", refs := [⟨UsLaw.Cfr.T40.«s63.11935», "c", some 13⟩], quote := "You must conduct periodic site-specific CPMS" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11925», "e/4/ii/B", some 24⟩, rules := [{ kind := .duty, who := "you", what := "continuously collect CPMS data and determine average parameter", refs := [⟨UsLaw.Cfr.T40.«s63.11890», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s63.11935», "c/2", some 20⟩, ⟨UsLaw.Cfr.T40.«s63.11935», "e", some 34⟩], quote := "you must continuously collect CPMS data consistent" },
-        { kind := .permission, who := "you", what := "use operating block averaging period for batch CPMS", cond := ["CPMS used on batch operation"], quote := "you may use a data averaging period" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11925», "e/4/ii/C", some 25⟩, rules := [{ kind := .duty, who := "you", what := "demonstrate continuous compliance with established operating limits", refs := [⟨UsLaw.Cfr.T40.«s63.11925», "d/5/ii", some 13⟩, ⟨UsLaw.Cfr.T40.«s63.11925», "e/4/ii/B", some 24⟩], quote := "You must demonstrate continuous compliance with" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11925», "e/5", some 26⟩, rules := [{ kind := .duty, who := "closed vent system and control device", what := "operate when emissions are vented or collected", quote := "must be operated at all times when" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11925», "f", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11925», "f/1", some 28⟩, rules := [{ kind := .procedure, who := "you", what := "measure concentration of dioxin/furan congeners using Method 23", quote := "Measure the concentration of each dioxin/furan" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11925», "f/2", some 29⟩, rules := [{ kind := .procedure, who := "you", what := "multiply congener concentration by toxic equivalency factor", refs := [⟨UsLaw.Cfr.T40.«s63.11925», "f/1", some 28⟩], quote := "multiply the congener concentration by its" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11925», "f/3", some 30⟩, rules := [{ kind := .effect, who := "total concentration of dioxins/furans", what := "sum of products calculated in paragraph (f)(2)", refs := [⟨UsLaw.Cfr.T40.«s63.11925», "f/2", some 29⟩], quote := "Sum the products calculated in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11925», "g", some 31⟩, rules := [{ kind := .duty, who := "you", what := "develop emissions profile for each contributing process vent", refs := [⟨UsLaw.Cfr.T40.«s63.11925», "g/1", some 32⟩, ⟨UsLaw.Cfr.T40.«s63.11925», "g/2", some 35⟩, ⟨UsLaw.Cfr.T40.«s63.11925», "g/3", some 58⟩], quote := "You must characterize each process vent" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11925», "g/1", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11925», "g/1/i", some 33⟩, rules := [{ kind := .duty, who := "emissions profile", what := "describe characteristics of batch process vent under worst-case", quote := "Describe the characteristics of the batch" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11925», "g/1/ii", some 34⟩, rules := [{ kind := .duty, who := "emissions profile", what := "determine emissions per episode and batch emissions under § 63.11950", refs := [⟨UsLaw.Cfr.T40.«s63.11950», "", none⟩], quote := "Determine emissions per episode and batch" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11925», "g/2", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11925», "g/2/i/A", some 37⟩, rules := [{ kind := .procedure, who := "you", what := "select sampling site using Method 1 or 1A", quote := "Method 1 or 1A of 40" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11925», "g/2/i/B", some 38⟩, rules := [{ kind := .exemption, who := "vents smaller than 0.10 meter diameter", what := "traverse site selection method not needed", quote := "No traverse site selection method is needed" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11925», "g/2/ii", some 39⟩, rules := [{ kind := .procedure, who := "you", what := "determine gas volumetric flow rate using Method 2 series", quote := "The gas volumetric flow rate shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11925», "g/2/iii", some 40⟩, rules := [{ kind := .procedure, who := "you", what := "measure concentration using Method 18, 25A, or 301", quote := "Method 18 of 40 CFR part" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11925», "g/2/iii/1", some 41⟩, rules := [{ kind := .procedure, who := "you", what := "conduct sampling for minimum 1 hour per run", quote := "The minimum sampling time for each run" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11925», "g/2/iii/2", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11925», "g/2/iii/2/i", some 43⟩, rules := [{ kind := .effect, who := "CTOC", what := "sum of individual component concentrations computed using Equation 1", quote := "The TOC concentration (CTOC) is the" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11925», "g/2/iii/2/ii", some 44⟩, rules := [{ kind := .effect, who := "CHAP", what := "sum of organic HAP species computed using Equation 1", quote := "The total organic HAP concentration (CHAP)" },
-        { kind := .duty, who := "you", what := "use Method 25A only if single organic HAP >50%", quote := "shall be used only if a single" },
-        { kind := .procedure, who := "you", what := "determine vent stream composition by knowledge or validated test", quote := "The vent stream composition may be determined" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11925», "g/2/iii/3", some 45⟩, rules := [{ kind := .duty, who := "you", what := "use predominant single organic HAP as calibration gas", quote := "The organic HAP used as the calibration" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11925», "g/2/iii/4", some 46⟩, rules := [{ kind := .duty, who := "you", what := "set span value for Method 25A to 50 ppmv", amt := "50 ppmv", quote := "The span value for Method 25A" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11925», "g/2/iii/5", some 47⟩, rules := [{ kind := .effect, who := "Method 25A", what := "acceptable if high-level response >= 20x zero standard deviation", amt := "20 times", quote := "Use of Method 25A of 40" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11925», "g/2/iv", some 48⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11925», "g/2/iv/A", some 49⟩, rules := [{ kind := .permission, who := "you", what := "use representative previous test results in engineering assessment", quote := "Previous test results provided the tests are" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11925», "g/2/iv/B", some 50⟩, rules := [{ kind := .permission, who := "you", what := "use representative bench-scale or pilot-scale test data", quote := "Bench-scale or pilot-scale test data representative" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11925», "g/2/iv/C", some 51⟩, rules := [{ kind := .permission, who := "you", what := "use applicable permit limits in engineering assessment", quote := "Maximum flow rate, TOC emission rate," }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11925», "g/2/iv/D", some 52⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11925», "g/2/iv/D/1", some 53⟩, rules := [{ kind := .permission, who := "you", what := "use material balances to estimate organic HAP concentrations", quote := "Use of material balances based on process" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11925», "g/2/iv/D/2", some 54⟩, rules := [{ kind := .permission, who := "you", what := "estimate maximum flow rate based on equipment design", quote := "Estimation of maximum flow rate based on" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11925», "g/2/iv/D/3", some 55⟩, rules := [{ kind := .permission, who := "you", what := "estimate TOC or organic HAP based on saturation", quote := "Estimation of TOC or organic HAP" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11925», "g/2/iv/D/4", some 56⟩, rules := [{ kind := .permission, who := "you", what := "estimate maximum expected net heating value", quote := "Estimation of maximum expected net heating" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11925», "g/2/iv/E", some 57⟩, rules := [{ kind := .duty, who := "you", what := "document all engineering assessment data assumptions and procedures", quote := "All data, assumptions, and procedures used" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11925», "g/3", some 58⟩, rules := [{ kind := .duty, who := "you", what := "determine miscellaneous process vent profile via engineering assessment", refs := [⟨UsLaw.Cfr.T40.«s63.11925», "g/2/iv", some 48⟩], quote := "For miscellaneous process vents the emissions" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11925», "h", some 59⟩, rules := [{ kind := .duty, who := "you", what := "meet requirements of § 63.11896 upon process change", exc := ["temporary shutdowns for maintenance"], refs := [⟨UsLaw.Cfr.T40.«s63.11896», "", none⟩], quote := "then you must meet the requirements" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59] }
-
-noncomputable def c_s63_11930 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11930»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "a", some 0⟩, rules := [{ kind := .duty, who := "regulated entity", what := "use closed vent system meeting section requirements", exc := ["system operated and maintained in vacuum service"], refs := [⟨UsLaw.Cfr.T40.«s63.11930», "h", some 67⟩, ⟨UsLaw.Cfr.T40.«s63.12005», "", none⟩], quote := "you must use a closed vent system" },
-        { kind := .exemption, who := "regulated entity", what := "exempt from paragraphs (a) through (g)", cond := ["system operated and maintained in vacuum service"], refs := [⟨UsLaw.Cfr.T40.«s63.11930», "h", some 67⟩, ⟨UsLaw.Cfr.T40.«s63.12005», "", none⟩], quote := "not required to meet the requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "b", some 1⟩, rules := [{ kind := .duty, who := "regulated entity", what := "design and operate closed vent system to collect HAP", quote := "must be designed and operated to collect" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "c", some 2⟩, rules := [{ kind := .prohibition, who := "regulated entity", what := "not discharge to atmosphere through bypass", refs := [⟨UsLaw.Cfr.T40.«s63.12005», "", none⟩], quote := "must not discharge to the atmosphere" },
-        { kind := .effect, who := "discharge through bypass", what := "constitutes violation of this rule", quote := "Any such release constitutes a violation" },
-        { kind := .effect, who := "bypass to atmosphere during performance test", what := "invalidates the performance test", quote := "invalidates the performance test" },
-        { kind := .duty, who := "regulated entity", what := "comply with paragraph (c)(1) or (c)(2)", cond := ["closed vent system contains bypass"], refs := [⟨UsLaw.Cfr.T40.«s63.11930», "c/1", some 3⟩, ⟨UsLaw.Cfr.T40.«s63.11930», "c/2", some 8⟩], quote := "comply with the provisions of either" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "c/1", some 3⟩, rules := [{ kind := .duty, who := "regulated entity", what := "install, maintain, and operate a flow indicator", refs := [⟨UsLaw.Cfr.T40.«s63.11930», "c/1/i", some 4⟩, ⟨UsLaw.Cfr.T40.«s63.11930», "c/1/ii", some 5⟩, ⟨UsLaw.Cfr.T40.«s63.11930», "c/1/iii", some 6⟩, ⟨UsLaw.Cfr.T40.«s63.11930», "c/1/iv", some 7⟩], quote := "Install, maintain, and operate a flow indicator" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "c/1/i", some 4⟩, rules := [{ kind := .duty, who := "regulated entity", what := "install flow indicator properly at entrance to bypass", quote := "properly installed at the entrance" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "c/1/ii", some 5⟩, rules := [{ kind := .duty, who := "regulated entity", what := "equip flow indicator with automatic immediate alarm system", quote := "equipped with an alarm system that will" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "c/1/iii", some 6⟩, rules := [{ kind := .duty, who := "regulated entity", what := "initiate procedures to identify alarm cause and stop discharge", when := "alarm is triggered", quote := "immediately initiate procedures to identify" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "c/1/iv", some 7⟩, rules := [{ kind := .duty, who := "regulated entity", what := "submit compliance report information specified in § 63.11985(b)(9) and (10)", when := "flow indicator alarm is triggered", refs := [⟨UsLaw.Cfr.T40.«s63.11985», "b/9", some 56⟩, ⟨UsLaw.Cfr.T40.«s63.11985», "b/10", some 61⟩], quote := "submit to the Administrator as part" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "c/2", some 8⟩, rules := [{ kind := .duty, who := "regulated entity", what := "secure bypass valve in non-diverting position", quote := "Secure the bypass valve in the non-diverting" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "c/2/i", some 9⟩, rules := [{ kind := .duty, who := "regulated entity", what := "visually inspect seal or closure mechanism monthly", when := "at least once every month", refs := [⟨UsLaw.Cfr.T40.«s63.11930», "g/1/ii", some 48⟩], quote := "visually inspect the seal or closure mechanism" },
-        { kind := .effect, who := "broken seal or diverted valve", what := "constitutes violation from emission limits in Table 1 or 2", quote := "constitutes a violation from the emission" },
-        { kind := .duty, who := "regulated entity", what := "maintain records specified in paragraph (g)(1)(ii)", refs := [⟨UsLaw.Cfr.T40.«s63.11930», "g/1/ii", some 48⟩], quote := "maintain the records specified in paragraph" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "c/2/ii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "c/2/ii/A", some 11⟩, rules := [{ kind := .duty, who := "regulated entity", what := "submit compliance report information specified in § 63.11985(b)(9) and (10)", when := "bypass valve changed to diverting position", refs := [⟨UsLaw.Cfr.T40.«s63.11985», "b/9", some 56⟩, ⟨UsLaw.Cfr.T40.«s63.11985», "b/10", some 61⟩], quote := "submit to the Administrator as part" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "c/2/ii/B", some 12⟩, rules := [{ kind := .duty, who := "regulated entity", what := "install, maintain, operate bypass flow indicator and meet alarm requirements", refs := [⟨UsLaw.Cfr.T40.«s63.11930», "c/1/i", some 4⟩, ⟨UsLaw.Cfr.T40.«s63.11930», "c/1/ii", some 5⟩, ⟨UsLaw.Cfr.T40.«s63.11930», "c/1/iii", some 6⟩, ⟨UsLaw.Cfr.T40.«s63.11930», "c/1/iv", some 7⟩], quote := "install, maintain, and operate a bypass flow" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "d", some 13⟩, rules := [{ kind := .duty, who := "regulated entity", what := "inspect closed vent system under paragraph (d)(1) or (d)(2)", exc := ["designated unsafe to inspect under paragraph (d)(3)"], refs := [⟨UsLaw.Cfr.T40.«s63.11930», "d/1", some 14⟩, ⟨UsLaw.Cfr.T40.«s63.11930», "d/2", some 17⟩, ⟨UsLaw.Cfr.T40.«s63.11930», "d/3", some 18⟩], quote := "inspect each closed vent system as specified" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "d/1", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "d/1/i", some 15⟩, rules := [{ kind := .duty, who := "regulated entity", what := "conduct initial inspection according to paragraph (e) procedures", cond := ["system constructed of hard-piping"], refs := [⟨UsLaw.Cfr.T40.«s63.11930», "e", some 19⟩], quote := "Conduct an initial inspection according to" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "d/1/ii", some 16⟩, rules := [{ kind := .duty, who := "regulated entity", what := "conduct annual inspections for visible, audible, or olfactory leaks", cond := ["system constructed of hard-piping"], when := "annually", quote := "Conduct annual inspections for visible, audible" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "d/2", some 17⟩, rules := [{ kind := .duty, who := "regulated entity", what := "conduct initial and annual inspections according to paragraph (e)", cond := ["system constructed of ductwork"], refs := [⟨UsLaw.Cfr.T40.«s63.11930», "e", some 19⟩], quote := "conduct initial and annual inspections according" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "d/3", some 18⟩, rules := [{ kind := .power, who := "regulated entity", what := "designate parts of closed vent system as unsafe to inspect", cond := ["personnel exposed to immediate danger from inspection"], quote := "designate any parts of the closed vent" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "e", some 19⟩, rules := [{ kind := .duty, who := "regulated entity", what := "comply with paragraphs (e)(1) through (e)(3)", exc := ["equipment designated unsafe under paragraph (e)(4)"], refs := [⟨UsLaw.Cfr.T40.«s63.11930», "e/1", some 20⟩, ⟨UsLaw.Cfr.T40.«s63.11930», "e/2", some 21⟩, ⟨UsLaw.Cfr.T40.«s63.11930», "e/3", some 35⟩, ⟨UsLaw.Cfr.T40.«s63.11930», "e/4", some 36⟩], quote := "comply with all provisions of paragraphs" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "e/1", some 20⟩, rules := [{ kind := .duty, who := "regulated entity", what := "perform inspections during periods when HAP is collected or vented", quote := "Inspections must be performed during periods" },
-        { kind := .definition, who := "leak", what := "instrument reading >500 ppmv above background or visual inspection", amt := "500 ppmv", quote := "A leak is indicated by an instrument" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "e/2", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "e/2/i", some 22⟩, rules := [{ kind := .duty, who := "regulated entity", what := "conduct inspections in accordance with Method 21", quote := "conducted in accordance with Method 21" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "e/2/ii", some 23⟩, rules := [{ kind := .duty, who := "regulated entity", what := "ensure detection instrument meets Method 21 response factor criteria", exc := ["no such instrument available at plant site"], refs := [⟨UsLaw.Cfr.T40.«s63.11930», "e/2/iii", some 24⟩], quote := "detection instrument must meet the performance" },
-        { kind := .permission, who := "regulated entity", what := "determine response factor at any monitored concentration", quote := "determine the response factor at any concentration" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "e/2/iii", some 24⟩, rules := [{ kind := .permission, who := "regulated entity", what := "adjust instrument readings by representative response factor", cond := ["no instrument available meeting paragraph (e)(2)(ii) criteria"], refs := [⟨UsLaw.Cfr.T40.«s63.11930», "e/2/ii", some 23⟩], quote := "instrument readings may be adjusted by" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "e/2/iv", some 25⟩, rules := [{ kind := .duty, who := "regulated entity", what := "calibrate detection instrument before use each monitoring day", when := "on each day of its use", quote := "calibrated before use on each day" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "e/2/v", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "e/2/v/A", some 27⟩, rules := [{ kind := .definition, who := "zero air", what := "less than 10 ppmv hydrocarbon in air", amt := "10 ppmv", quote := "Zero air (less than 10 parts" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "e/2/v/B", some 28⟩, rules := [{ kind := .duty, who := "regulated entity", what := "use methane in air mixture <10,000 ppmv as calibration gas", exc := ["instrument unresponsive to methane or fails performance criteria"], amt := "10000 ppmv", refs := [⟨UsLaw.Cfr.T40.«s63.11930», "e/2/ii", some 23⟩], quote := "Mixtures of methane in air at a" },
-        { kind := .permission, who := "regulated entity", what := "use mixture of measured compounds in air as calibration gas", cond := ["instrument unresponsive to methane or fails performance criteria"], refs := [⟨UsLaw.Cfr.T40.«s63.11930», "e/2/ii", some 23⟩], quote := "calibration gas other than methane in air" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "e/2/v/C", some 29⟩, rules := [{ kind := .duty, who := "regulated entity", what := "calibrate lower scale with gas <=2,500 ppmv", cond := ["instrument design allows multiple calibration scales"], amt := "2500 ppmv", quote := "lower scale must be calibrated with" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "e/2/v/D", some 30⟩, rules := [{ kind := .duty, who := "regulated entity", what := "perform calibration drift assessment at end of monitoring day", when := "end of each monitoring day", refs := [⟨UsLaw.Cfr.T40.«s63.11930», "g/4", some 57⟩, ⟨UsLaw.Cfr.T40.«s63.11930», "e/2/v/D/1", some 31⟩], quote := "Perform a calibration drift assessment, at a" },
-        { kind := .duty, who := "regulated entity", what := "re-monitor equipment within specified range", cond := ["calibration drift assessment shows negative drift >10 percent"], amt := "10 percent", refs := [⟨UsLaw.Cfr.T40.«s63.11930», "e/2/v/D/1", some 31⟩], quote := "then all equipment monitored since the last" },
-        { kind := .permission, who := "regulated entity", what := "re-monitor equipment within specified range", cond := ["calibration drift assessment shows positive drift >10 percent"], amt := "10 percent", refs := [⟨UsLaw.Cfr.T40.«s63.11930», "e/2/v/D/2", some 32⟩], quote := "may be re-monitored" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "e/2/v/D/1", some 31⟩, rules := [{ kind := .effect, who := "negative drift multiplier", what := "100 minus percent of negative drift, divided by 100", quote := "100 minus the percent of negative" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "e/2/v/D/2", some 32⟩, rules := [{ kind := .effect, who := "positive drift multiplier", what := "100 plus percent of positive drift, divided by 100", quote := "100 plus the percent of positive" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "e/2/vi", some 33⟩, rules := [{ kind := .permission, who := "regulated entity", what := "elect to adjust or not adjust instrument readings for background", quote := "elect to adjust or not adjust instrument" },
-        { kind := .duty, who := "regulated entity", what := "compare instrument readings directly to 500 ppmv", cond := ["electing not to adjust for background"], amt := "500 ppmv", quote := "compared directly to 500 parts per" },
-        { kind := .duty, who := "regulated entity", what := "measure background and subtract it from maximum indicated concentration", cond := ["electing to adjust for background"], quote := "measure background concentration using the procedures" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "e/2/vii", some 34⟩, rules := [{ kind := .duty, who := "regulated entity", what := "compare net concentration to 500 ppmv to determine leak", cond := ["electing to adjust for background"], amt := "500 ppmv", quote := "difference between the maximum concentration indicated" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "e/3", some 35⟩, rules := [{ kind := .duty, who := "regulated entity", what := "traverse instrument probe around all potential leak interfaces", quote := "probe must be traversed around all" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "e/4", some 36⟩, rules := [{ kind := .duty, who := "regulated entity", what := "maintain and follow written inspection plan for unsafe equipment", refs := [⟨UsLaw.Cfr.T40.«s63.11930», "d/3", some 18⟩], quote := "maintain and follow a written plan" },
-        { kind := .duty, who := "regulated entity", what := "repair unsafe-to-inspect equipment per paragraph (f) if leak detected", refs := [⟨UsLaw.Cfr.T40.«s63.11930», "f", some 37⟩], quote := "repair unsafe-to-inspect equipment according to" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "f", some 37⟩, rules := [{ kind := .effect, who := "paragraph (f) provisions", what := "apply to closed vent systems collecting HAP", quote := "The provisions of this paragraph (f) apply" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "f/1", some 38⟩, rules := [{ kind := .duty, who := "regulated entity", what := "follow procedure in paragraph (f)(1)(i) or (f)(1)(ii)", when := "indications of leaks found during visual inspection", refs := [⟨UsLaw.Cfr.T40.«s63.11930», "d/1/ii", some 16⟩, ⟨UsLaw.Cfr.T40.«s63.11930», "f/1/i", some 39⟩, ⟨UsLaw.Cfr.T40.«s63.11930», "f/1/ii", some 40⟩], quote := "follow the procedure specified in either" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "f/1/i", some 39⟩, rules := [{ kind := .duty, who := "regulated entity", what := "eliminate the leak", quote := "You must eliminate the leak" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "f/1/ii", some 40⟩, rules := [{ kind := .duty, who := "regulated entity", what := "monitor equipment per paragraph (e) and comply with repair schedule", refs := [⟨UsLaw.Cfr.T40.«s63.11930», "e", some 19⟩, ⟨UsLaw.Cfr.T40.«s63.11930», "f/2", some 41⟩], quote := "monitor the equipment according to the" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "f/2", some 41⟩, rules := [{ kind := .duty, who := "regulated entity", what := "repair leaks as soon as practical", exc := ["delay of repair allowed under paragraph (f)(3)"], refs := [⟨UsLaw.Cfr.T40.«s63.11930», "f/3", some 44⟩], quote := "Leaks must be repaired as soon" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "f/2/i", some 42⟩, rules := [{ kind := .duty, who := "regulated entity", what := "make first attempt at repair within 5 days of detection", when := "no later than 5 days", quote := "first attempt at repair must be made" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "f/2/ii", some 43⟩, rules := [{ kind := .duty, who := "regulated entity", what := "complete repairs within 15 days or next vapor introduction", exc := ["delay of repair allowed under paragraph (f)(3)"], when := "no later than 15 days", refs := [⟨UsLaw.Cfr.T40.«s63.11930», "f/3", some 44⟩], quote := "repairs must be completed no later" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "f/3", some 44⟩, rules := [{ kind := .permission, who := "regulated entity", what := "delay repair of closed vent system", cond := ["repair technically infeasible or unsafe without shutdown, or emissions higher"], when := "within 15 days", quote := "Delay of repair of a closed vent" },
-        { kind := .duty, who := "regulated entity", what := "complete repair by end of next closed vent system shutdown", cond := ["repair is delayed"], when := "not later than the end", quote := "completed as soon as practical, but" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "g", some 45⟩, rules := [{ kind := .duty, who := "regulated entity", what := "record information specified in paragraphs (g)(1) through (g)(5)", refs := [⟨UsLaw.Cfr.T40.«s63.11930», "g/1", some 46⟩, ⟨UsLaw.Cfr.T40.«s63.11930», "g/2", some 49⟩, ⟨UsLaw.Cfr.T40.«s63.11930», "g/3", some 50⟩, ⟨UsLaw.Cfr.T40.«s63.11930», "g/4", some 57⟩, ⟨UsLaw.Cfr.T40.«s63.11930», "g/5", some 64⟩], quote := "record the information specified in paragraphs" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "g/1", some 46⟩, rules := [{ kind := .duty, who := "regulated entity", what := "keep bypass records specified in paragraph (g)(1)(i) or (g)(1)(ii)", refs := [⟨UsLaw.Cfr.T40.«s63.11930», "g/1/i", some 47⟩, ⟨UsLaw.Cfr.T40.«s63.11930», "g/1/ii", some 48⟩], quote := "keep a record of the information" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "g/1/i", some 47⟩, rules := [{ kind := .duty, who := "regulated entity", what := "maintain records of alarms, flow duration, and diversion periods", quote := "maintain records of any alarms triggered" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "g/1/ii", some 48⟩, rules := [{ kind := .duty, who := "regulated entity", what := "record monthly visual inspections, broken seals, valve changes, and keys", cond := ["seal mechanism used under paragraph (c)(2)"], refs := [⟨UsLaw.Cfr.T40.«s63.11930», "c/2", some 8⟩], quote := "record that the monthly visual inspection" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "g/2", some 49⟩, rules := [{ kind := .duty, who := "regulated entity", what := "record inspection performance, date, and statement that no leaks detected", cond := ["no leaks detected during inspection"], refs := [⟨UsLaw.Cfr.T40.«s63.11930», "d/1", some 14⟩, ⟨UsLaw.Cfr.T40.«s63.11930», "d/2", some 17⟩], quote := "record that the inspection was performed" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "g/3", some 50⟩, rules := [{ kind := .duty, who := "regulated entity", what := "record and keep leak information for 5 years", when := "for 5 years", refs := [⟨UsLaw.Cfr.T40.«s63.11930», "g/3/i", some 51⟩, ⟨UsLaw.Cfr.T40.«s63.11930», "g/3/ii", some 52⟩, ⟨UsLaw.Cfr.T40.«s63.11930», "g/3/iii", some 53⟩, ⟨UsLaw.Cfr.T40.«s63.11930», "g/3/iv", some 54⟩, ⟨UsLaw.Cfr.T40.«s63.11930», "g/3/v", some 55⟩, ⟨UsLaw.Cfr.T40.«s63.11930», "g/3/vi", some 56⟩], quote := "recorded and kept for 5 years" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "g/3/i", some 51⟩, rules := [{ kind := .duty, who := "regulated entity", what := "record instrument and equipment identification and operator identity", quote := "instrument and the equipment identification number" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "g/3/ii", some 52⟩, rules := [{ kind := .duty, who := "regulated entity", what := "record date leak detected and date of first repair attempt", quote := "date the leak was detected and" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "g/3/iii", some 53⟩, rules := [{ kind := .duty, who := "regulated entity", what := "record date of successful leak repair", quote := "date of successful repair of the" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "g/3/iv", some 54⟩, rules := [{ kind := .duty, who := "regulated entity", what := "record maximum instrument reading measured after leak successfully repaired", refs := [⟨UsLaw.Cfr.T40.«s63.11930», "e", some 19⟩], quote := "maximum instrument reading measured by the" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "g/3/v", some 55⟩, rules := [{ kind := .duty, who := "regulated entity", what := "record delay of repair and reason if repair takes >15 days", when := "not repaired within 15 days", quote := "Repair delayed and the reason for" },
-        { kind := .permission, who := "regulated entity", what := "document delay reasons by citing written procedure sections", quote := "reasons for delay of repair may" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "g/3/vi", some 56⟩, rules := [{ kind := .duty, who := "regulated entity", what := "keep copies of compliance reports", exc := ["records maintained on computerized summary database"], refs := [⟨UsLaw.Cfr.T40.«s63.11985», "b/9", some 56⟩], quote := "Copies of the compliance reports as" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "g/4", some 57⟩, rules := [{ kind := .duty, who := "regulated entity", what := "maintain instrument calibration records specified in paragraphs (g)(4)(i) through (vi)", refs := [⟨UsLaw.Cfr.T40.«s63.11930», "e", some 19⟩, ⟨UsLaw.Cfr.T40.«s63.11930», "g/4/i", some 58⟩, ⟨UsLaw.Cfr.T40.«s63.11930», "g/4/ii", some 59⟩, ⟨UsLaw.Cfr.T40.«s63.11930», "g/4/iii", some 60⟩, ⟨UsLaw.Cfr.T40.«s63.11930», "g/4/iv", some 61⟩, ⟨UsLaw.Cfr.T40.«s63.11930», "g/4/v", some 62⟩, ⟨UsLaw.Cfr.T40.«s63.11930», "g/4/vi", some 63⟩], quote := "maintain records of the information specified" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "g/4/i", some 58⟩, rules := [{ kind := .duty, who := "regulated entity", what := "record date of calibration and operator initials", quote := "Date of calibration and initials of" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "g/4/ii", some 59⟩, rules := [{ kind := .duty, who := "regulated entity", what := "record calibration gas cylinder id, certification date, and concentration", quote := "Calibration gas cylinder identification, certification date" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "g/4/iii", some 60⟩, rules := [{ kind := .duty, who := "regulated entity", what := "record instrument scale(s) used", quote := "Instrument scale(s) used" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "g/4/iv", some 61⟩, rules := [{ kind := .duty, who := "regulated entity", what := "record description of corrective action if readout not adjustable", quote := "description of any corrective action taken" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "g/4/v", some 62⟩, rules := [{ kind := .duty, who := "regulated entity", what := "record results of each calibration drift assessment", refs := [⟨UsLaw.Cfr.T40.«s63.11930», "e/2/v/D", some 30⟩], quote := "Results of each calibration drift assessment" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "g/4/vi", some 63⟩, rules := [{ kind := .duty, who := "regulated entity", what := "record description of calibration gas manufacturing procedure", cond := ["making own calibration gas"], quote := "description of the procedure used" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "g/5", some 64⟩, rules := [{ kind := .duty, who := "regulated entity", what := "keep unsafe-to-inspect records specified in paragraph (g)(5)(i) and (ii)", cond := ["equipment designated unsafe under paragraph (d)(3)"], refs := [⟨UsLaw.Cfr.T40.«s63.11930», "d/3", some 18⟩, ⟨UsLaw.Cfr.T40.«s63.11930», "g/5/i", some 65⟩, ⟨UsLaw.Cfr.T40.«s63.11930», "g/5/ii", some 66⟩], quote := "keep the records specified in paragraph" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "g/5/i", some 65⟩, rules := [{ kind := .duty, who := "regulated entity", what := "maintain identity of unsafe-to-inspect equipment", refs := [⟨UsLaw.Cfr.T40.«s63.11930», "d/3", some 18⟩], quote := "maintain the identity of unsafe-to-inspect equipment" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "g/5/ii", some 66⟩, rules := [{ kind := .duty, who := "regulated entity", what := "keep written inspection plan and record all plan activities", refs := [⟨UsLaw.Cfr.T40.«s63.11930», "e/4", some 36⟩], quote := "keep a written plan for inspecting" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "h", some 67⟩, rules := [{ kind := .duty, who := "regulated entity", what := "comply with paragraphs (h)(1) through (h)(3)", cond := ["operating closed vent system in vacuum service"], refs := [⟨UsLaw.Cfr.T40.«s63.12005», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.11930», "h/1", some 68⟩, ⟨UsLaw.Cfr.T40.«s63.11930», "h/2", some 69⟩, ⟨UsLaw.Cfr.T40.«s63.11930», "h/3", some 70⟩], quote := "comply with the requirements in paragraphs" },
-        { kind := .exemption, who := "regulated entity", what := "exempt from all other provisions of this section", cond := ["operating closed vent system in vacuum service"], quote := "not required to comply with any" },
-        { kind := .effect, who := "operating closed vent system not in vacuum service", what := "constitutes violation of rule", exc := ["system meets paragraphs (a) through (g) requirements"], refs := [⟨UsLaw.Cfr.T40.«s63.11930», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.11930», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11930», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s63.11930», "d", some 13⟩, ⟨UsLaw.Cfr.T40.«s63.11930», "e", some 19⟩, ⟨UsLaw.Cfr.T40.«s63.11930», "f", some 37⟩, ⟨UsLaw.Cfr.T40.«s63.11930», "g", some 45⟩], quote := "constitutes a violation of this rule" },
-        { kind := .effect, who := "operating out of vacuum service during performance test", what := "invalidates the performance test", quote := "invalidates the performance test" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "h/1", some 68⟩, rules := [{ kind := .duty, who := "regulated entity", what := "install, maintain, and operate pressure gauge and alarm system", refs := [⟨UsLaw.Cfr.T40.«s63.12005», "", none⟩], quote := "install, maintain, and operate a pressure" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "h/2", some 69⟩, rules := [{ kind := .duty, who := "regulated entity", what := "initiate procedures to identify cause and restore vacuum or comply", when := "alarm is triggered", refs := [⟨UsLaw.Cfr.T40.«s63.12005», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.11930», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.11930», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11930», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s63.11930», "d", some 13⟩, ⟨UsLaw.Cfr.T40.«s63.11930», "e", some 19⟩, ⟨UsLaw.Cfr.T40.«s63.11930», "f", some 37⟩, ⟨UsLaw.Cfr.T40.«s63.11930», "g", some 45⟩], quote := "immediately initiate procedures to identify the" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11930», "h/3", some 70⟩, rules := [{ kind := .duty, who := "regulated entity", what := "submit compliance report information specified in § 63.11985(b)(10)", when := "system designed for vacuum is not in vacuum", refs := [⟨UsLaw.Cfr.T40.«s63.11985», "b/10", some 61⟩], quote := "submit to the Administrator as part" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70] }
-
-noncomputable def c_s63_11935 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11935»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11935», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or operator", what := "meet CEMS requirements in paragraph (b)", refs := [⟨UsLaw.Cfr.T40.«s63.11925», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s63.11935», "b", some 1⟩], quote := "You must meet the requirements in" },
-        { kind := .duty, who := "owner or operator", what := "meet CPMS requirements and establish operating limits", exc := ["flow indicators specified in § 63.11940(a)"], refs := [⟨UsLaw.Cfr.T40.«s63.11925», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11940», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.11935», "c", some 13⟩, ⟨UsLaw.Cfr.T40.«s63.11935», "d", some 25⟩], quote := "You must meet the CPMS requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11935», "b", some 1⟩, rules := [{ kind := .duty, who := "owner or operator", what := "install, operate, maintain CEMS and continuously monitor emissions", refs := [⟨UsLaw.Cfr.T40.«s63.11935», "b/1", some 2⟩, ⟨UsLaw.Cfr.T40.«s63.11935», "b/2", some 3⟩, ⟨UsLaw.Cfr.T40.«s63.11935», "b/3", some 4⟩, ⟨UsLaw.Cfr.T40.«s63.11935», "b/4", some 5⟩, ⟨UsLaw.Cfr.T40.«s63.11935», "b/5", some 6⟩, ⟨UsLaw.Cfr.T40.«s63.11935», "b/6", some 7⟩, ⟨UsLaw.Cfr.T40.«s63.11935», "b/7", some 10⟩], quote := "You must install, operate, and maintain" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11935», "b/1", some 2⟩, rules := [{ kind := .duty, who := "owner or operator", what := "prepare quality control program and performance evaluation test plan", quote := "You must prepare your quality control" },
-        { kind := .duty, who := "owner or operator", what := "submit performance evaluation test plan to Administrator for approval", quote := "You must submit your performance evaluation" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11935», "b/2", some 3⟩, rules := [{ kind := .effect, who := "continuous record", what := "monitoring equipment must record data at least every 15 minutes", quote := "The monitoring equipment must be capable" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11935», "b/3", some 4⟩, rules := [{ kind := .duty, who := "owner or operator", what := "conduct initial and periodic performance evaluations and required tests", quote := "You must conduct initial and periodic" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11935», "b/4", some 5⟩, rules := [{ kind := .duty, who := "owner or operator", what := "correct measured concentrations per § 63.11945(d)(3)", cond := ["supplemental gases are added to control device"], refs := [⟨UsLaw.Cfr.T40.«s63.11945», "d/3", some 20⟩], quote := "you must correct the measured concentrations" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11935», "b/5", some 6⟩, rules := [{ kind := .duty, who := "owner or operator", what := "operate and maintain CEMS continuously", quote := "You must operate and maintain the" },
-        { kind := .duty, who := "CEMS", what := "record data at least once every 15 minutes", quote := "CEMS must record data at least" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11935», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11935», "b/6/i", some 8⟩, rules := [{ kind := .duty, who := "hydrogen chloride or dioxin/furan CEMS", what := "meet promulgated performance specification requirements", quote := "A hydrogen chloride or dioxin/furan CEMS" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11935», "b/6/ii", some 9⟩, rules := [{ kind := .duty, who := "total hydrocarbon CEMS", what := "meet requirements of 40 CFR 60 App B PS 8A", quote := "A total hydrocarbon CEMS must meet" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11935», "b/7", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11935», "b/7/i", some 11⟩, rules := [{ kind := .duty, who := "owner or operator", what := "notify Administrator 1 month before starting CEMS use", quote := "You must notify the Administrator 1" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11935», "b/7/ii", some 12⟩, rules := [{ kind := .duty, who := "owner or operator", what := "notify Administrator 1 month before stopping CEMS use", quote := "You must notify the Administrator 1 month before stopping" },
-        { kind := .duty, who := "owner or operator", what := "conduct performance test within 60 days of ceasing operation", when := "stopping continuous emissions monitoring system use", quote := "you must also conduct a performance" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11935», "c", some 13⟩, rules := [{ kind := .duty, who := "owner or operator", what := "install, maintain, operate CPMS and continuously monitor operating parameters", refs := [⟨UsLaw.Cfr.T40.«s63.11935», "c/1", some 14⟩, ⟨UsLaw.Cfr.T40.«s63.11935», "c/2", some 20⟩, ⟨UsLaw.Cfr.T40.«s63.11935», "c/3", some 21⟩, ⟨UsLaw.Cfr.T40.«s63.11935», "c/4", some 22⟩, ⟨UsLaw.Cfr.T40.«s63.11935», "c/5", some 23⟩, ⟨UsLaw.Cfr.T40.«s63.11935», "c/6", some 24⟩], quote := "You must install, maintain, and" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11935», "c/1", some 14⟩, rules := [{ kind := .duty, who := "owner or operator", what := "prepare site-specific monitoring plan", refs := [⟨UsLaw.Cfr.T40.«s63.11935», "c/1/i", some 15⟩, ⟨UsLaw.Cfr.T40.«s63.11935», "c/1/ii", some 16⟩, ⟨UsLaw.Cfr.T40.«s63.11935», "c/1/iii", some 17⟩, ⟨UsLaw.Cfr.T40.«s63.11935», "c/1/iv", some 18⟩, ⟨UsLaw.Cfr.T40.«s63.11935», "c/1/v", some 19⟩], quote := "you must prepare a site-specific monitoring" },
-        { kind := .exemption, who := "owner or operator", what := "submitting site-specific monitoring plan for approval", exc := ["requested by the Administrator"], quote := "You are not required to submit" },
-        { kind := .permission, who := "owner or operator", what := "request approval of QA/QC procedure alternatives", refs := [⟨UsLaw.Cfr.T40.«s63.11935», "c/1/i", some 15⟩, ⟨UsLaw.Cfr.T40.«s63.11935», "c/1/ii", some 16⟩, ⟨UsLaw.Cfr.T40.«s63.11935», "c/1/iii", some 17⟩, ⟨UsLaw.Cfr.T40.«s63.11935», "c/1/iv", some 18⟩, ⟨UsLaw.Cfr.T40.«s63.11935», "c/1/v", some 19⟩], quote := "You may request approval of monitoring" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11935», "c/1/i", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11935», "c/1/ii", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11935», "c/1/iii", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11935», "c/1/iv", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11935», "c/1/v", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11935», "c/2", some 20⟩, rules := [{ kind := .effect, who := "continuous record", what := "CPMS equipment must record data at least every 15 minutes", quote := "The monitoring equipment must be capable of providing" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11935», "c/3", some 21⟩, rules := [{ kind := .duty, who := "owner or operator", what := "install, operate, maintain CPMS according to site-specific plan", quote := "You must install, operate, and maintain each CPMS" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11935», "c/4", some 22⟩, rules := [{ kind := .duty, who := "owner or operator", what := "conduct initial and periodic performance evaluation tests per plan", quote := "You must conduct an initial and" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11935», "c/5", some 23⟩, rules := [{ kind := .duty, who := "CPMS", what := "meet parameter requirements in § 63.11940 and Table 7", refs := [⟨UsLaw.Cfr.T40.«s63.11940», "", none⟩], quote := "All CPMS must meet the specific" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11935», "c/6", some 24⟩, rules := [{ kind := .duty, who := "monitoring equipment", what := "measure parameters over range extending 20 percent beyond normal values", quote := "Monitoring equipment for temperature, pressure, volumetric" },
-        { kind := .duty, who := "data recording system", what := "have resolution equal to or better than half required accuracy", quote := "The data recording system associated with" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11935», "d", some 25⟩, rules := [{ kind := .duty, who := "owner or operator", what := "establish operating limit for monitored parameter", refs := [⟨UsLaw.Cfr.T40.«s63.11925», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s63.11935», "d/1", some 26⟩, ⟨UsLaw.Cfr.T40.«s63.11935», "d/2", some 27⟩, ⟨UsLaw.Cfr.T40.«s63.11935», "d/3", some 32⟩, ⟨UsLaw.Cfr.T40.«s63.11935», "d/4", some 33⟩], quote := "you must establish an operating limit" },
-        { kind := .duty, who := "owner or operator", what := "determine best format for operating limit", cond := ["subpart does not specify format to use"], quote := "you must determine which format is" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11935», "d/1", some 26⟩, rules := [{ kind := .effect, who := "operating limit", what := "based on values during performance test and supplemental engineering data", refs := [⟨UsLaw.Cfr.T40.«s63.11925», "d/4", some 10⟩, ⟨UsLaw.Cfr.T40.«s63.11925», "e/4", some 20⟩, ⟨UsLaw.Cfr.T40.«s63.11940», "", none⟩], quote := "the operating limit established for each" },
-        { kind := .exemption, who := "owner or operator", what := "conducting performance tests over entire range of allowed values", quote := "You are not required to conduct" },
-        { kind := .effect, who := "established operating limit", what := "represent conditions meeting Table 1 or 2 emission limits", quote := "The established operating limit must represent" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11935», "d/2", some 27⟩, rules := [{ kind := .duty, who := "owner or operator", what := "include required limit information in compliance notification or permit application", refs := [⟨UsLaw.Cfr.T40.«s63.11935», "d/2/i", some 28⟩, ⟨UsLaw.Cfr.T40.«s63.11935», "d/2/ii", some 29⟩, ⟨UsLaw.Cfr.T40.«s63.11935», "d/2/iii", some 30⟩, ⟨UsLaw.Cfr.T40.«s63.11935», "d/2/iv", some 31⟩], quote := "You must include as part of" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11935», "d/2/i", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11935», "d/2/ii", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11935», "d/2/iii", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11935», "d/2/iv", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11935», "d/3", some 32⟩, rules := [{ kind := .permission, who := "owner or operator", what := "establish operating limits for individual batch emission episodes", quote := "you may establish operating limits for" },
-        { kind := .duty, who := "owner or operator", what := "provide rationale, data, and calculations in batch precompliance report", cond := ["establishing batch episode operating limits"], refs := [⟨UsLaw.Cfr.T40.«s63.11985», "c/2", some 71⟩], quote := "You must provide rationale in a" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11935», "d/4", some 33⟩, rules := [{ kind := .duty, who := "owner or operator", what := "maintain daily records of limit changes per § 63.11990(e)(4)(i)", cond := ["electing to establish separate batch limits"], refs := [⟨UsLaw.Cfr.T40.«s63.11990», "e/4/i", some 33⟩, ⟨UsLaw.Cfr.T40.«s63.11935», "d/3", some 32⟩], quote := "you must maintain daily records indicating" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11935», "e", some 34⟩, rules := [{ kind := .duty, who := "owner or operator", what := "reduce CEMS and CPMS data to 1-hour averages", refs := [⟨UsLaw.Cfr.T40.«s63.11925», "e/3/ii", some 19⟩, ⟨UsLaw.Cfr.T40.«s63.11925», "e/4/ii/B", some 24⟩, ⟨UsLaw.Cfr.T40.«s63.11960», "c/2", some 12⟩], quote := "You must reduce CEMS and CPMS" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34] }
-
-noncomputable def c_s63_11940 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11940»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11940», "", none⟩, rules := [{ kind := .duty, who := "owner or operator", what := "install and operate applicable CPMS per paragraphs (a) through (g)", refs := [⟨UsLaw.Cfr.T40.«s63.11925», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s63.11940», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.11940», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11940», "c", some 7⟩, ⟨UsLaw.Cfr.T40.«s63.11940», "d", some 22⟩, ⟨UsLaw.Cfr.T40.«s63.11940», "e", some 30⟩, ⟨UsLaw.Cfr.T40.«s63.11940», "f", some 38⟩, ⟨UsLaw.Cfr.T40.«s63.11940», "g", some 39⟩], quote := "you must install and operate the" },
-        { kind := .duty, who := "owner or operator", what := "monitor, record, and calculate CPMS data averages per Table 7", quote := "You must monitor, record, and" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11940», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or operator", what := "install, calibrate, and operate flow indicator", cond := ["flow to control device could be intermittent"], quote := "you must install, calibrate, and operate" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11940», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11940», "b/1", some 2⟩, rules := [{ kind := .duty, who := "owner or operator", what := "install temperature monitor in firebox or ductwork upstream heat exchange", cond := ["non-catalytic thermal oxidizer used"], refs := [⟨UsLaw.Cfr.T40.«s63.11925», "c", some 2⟩], quote := "you must install a temperature monitoring" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11940», "b/2", some 3⟩, rules := [{ kind := .duty, who := "owner or operator", what := "install temperature monitors before and after catalyst bed and monitor differential", cond := ["catalytic thermal oxidizer used"], exc := ["complying with paragraph (b)(3)"], refs := [⟨UsLaw.Cfr.T40.«s63.11940», "b/3", some 4⟩], quote := "you must install temperature monitoring devices" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11940», "b/3", some 4⟩, rules := [{ kind := .permission, who := "owner or operator", what := "monitor inlet temperature and conduct catalyst checks", cond := ["temperature differential under normal conditions is under 10 C"], refs := [⟨UsLaw.Cfr.T40.«s63.11940», "b/3/i", some 5⟩, ⟨UsLaw.Cfr.T40.«s63.11940», "b/3/ii", some 6⟩], quote := "you may elect to monitor the" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11940», "b/3/i", some 5⟩, rules := [{ kind := .duty, who := "owner or operator", what := "conduct annual sampling and analysis of catalyst activity", quote := "You must conduct annual sampling and" },
-        { kind := .duty, who := "owner or operator", what := "replace catalyst bed or take corrective action", cond := ["problems found during catalyst activity test"], when := "within 15 days or next collection, whichever sooner", quote := "you must replace the catalyst bed" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11940», "b/3/ii", some 6⟩, rules := [{ kind := .duty, who := "owner or operator", what := "conduct annual internal inspections of catalyst bed", quote := "You must conduct annual internal inspections" },
-        { kind := .duty, who := "owner or operator", what := "replace catalyst bed or take corrective action", cond := ["problems found during annual internal inspection"], when := "within 15 days or next collection, whichever later", quote := "you must replace the catalyst bed or take other corrective action consistent with the manufacturer's recommendations within 15 days or by the next time any process vent stream is collected by the control device, whichever is later." },
-        { kind := .duty, who := "owner or operator", what := "conduct new performance test per § 63.11945", cond := ["catalyst replaced and not of like or better kind"], refs := [⟨UsLaw.Cfr.T40.«s63.11945», "", none⟩], quote := "then you must conduct a new" },
-        { kind := .exemption, who := "owner or operator", what := "performance test to determine destruction efficiency", cond := ["replacement catalyst is of like or better kind"], quote := "a new performance test to determine" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11940», "c", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11940», "c/1", some 8⟩, rules := [{ kind := .duty, who := "owner or operator", what := "install and operate flow meter per paragraph (c)(1)(i) or (ii)", cond := ["using absorber or acid gas scrubber"], refs := [⟨UsLaw.Cfr.T40.«s63.11925», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s63.11940», "c/1/i", some 9⟩, ⟨UsLaw.Cfr.T40.«s63.11940», "c/1/ii", some 10⟩], quote := "Install and operate the monitoring equipment" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11940», "c/1/i", some 9⟩, rules := [{ kind := .effect, who := "monitoring option", what := "flow meter monitoring absorber or scrubber influent liquid flow", quote := "A flow meter to monitor the" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11940», "c/1/ii", some 10⟩, rules := [{ kind := .effect, who := "monitoring option", what := "flow meter monitoring influent liquid flow and gas stream flow", refs := [⟨UsLaw.Cfr.T40.«s63.11940», "c/1/ii/A", some 11⟩, ⟨UsLaw.Cfr.T40.«s63.11940», "c/1/ii/B", some 12⟩, ⟨UsLaw.Cfr.T40.«s63.11940», "c/1/ii/C", some 13⟩], quote := "A flow meter to monitor the absorber or acid gas scrubber influent liquid flow and the gas stream flow" },
-        { kind := .duty, who := "owner or operator", what := "monitor liquid-to-gas ratio with consistent units", cond := ["paragraph (c)(1)(ii) option selected"], quote := "You must monitor the liquid-to-gas ratio" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11940», "c/1/ii/A", some 11⟩, rules := [{ kind := .permission, who := "owner or operator", what := "determine gas stream flow using blower design capacity", quote := "Determine gas stream flow using the" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11940», "c/1/ii/B", some 12⟩, rules := [{ kind := .permission, who := "owner or operator", what := "measure gas stream flow at absorber or scrubber inlet", quote := "Measure the gas stream flow at" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11940», "c/1/ii/C", some 13⟩, rules := [{ kind := .permission, who := "owner or operator", what := "use previous test results for liquid-to-gas ratio", cond := ["test conditions are representative of current operation"], quote := "you may use the results of" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11940», "c/2", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11940», "c/2/i", some 15⟩, rules := [{ kind := .permission, who := "owner or operator", what := "install and operate pressure gauges at scrubber inlet and outlet", quote := "Install and operate pressure gauges at" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11940», "c/2/ii", some 16⟩, rules := [{ kind := .permission, who := "owner or operator", what := "install and operate exit gas temperature monitoring device", cond := ["inlet gas and liquid stream temperature difference exceeds 38 C"], quote := "you may install and operate a" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11940», "c/2/iii", some 17⟩, rules := [{ kind := .permission, who := "owner or operator", what := "install and operate specific gravity monitoring device", cond := ["scrubbing fluid specific gravity difference is at least 0.02"], quote := "you may install and operate a specific gravity" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11940», "c/3", some 18⟩, rules := [{ kind := .duty, who := "owner or operator", what := "install and operate pH, caustic strength, or conductivity monitor", cond := ["scrubbing liquid is a reactant"], refs := [⟨UsLaw.Cfr.T40.«s63.11940», "c/3/i", some 19⟩, ⟨UsLaw.Cfr.T40.«s63.11940», "c/3/ii", some 20⟩, ⟨UsLaw.Cfr.T40.«s63.11940», "c/3/iii", some 21⟩], quote := "you must install and operate one" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11940», "c/3/i", some 19⟩, rules := [{ kind := .effect, who := "monitoring option", what := "pH monitoring device monitoring scrubber liquid effluent pH", quote := "A pH monitoring device to monitor" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11940», "c/3/ii", some 20⟩, rules := [{ kind := .effect, who := "monitoring option", what := "caustic strength monitoring device monitoring scrubber liquid effluent", quote := "A caustic strength monitoring device to" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11940», "c/3/iii", some 21⟩, rules := [{ kind := .effect, who := "monitoring option", what := "conductivity monitoring device monitoring scrubber liquid effluent conductivity", quote := "A conductivity monitoring device to monitor" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11940», "d", some 22⟩, rules := [{ kind := .duty, who := "owner or operator", what := "install monitoring equipment and comply with paragraphs (d)(6) and (7)", cond := ["using regenerative adsorber"], refs := [⟨UsLaw.Cfr.T40.«s63.11925», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s63.11940», "d/1", some 23⟩, ⟨UsLaw.Cfr.T40.«s63.11940», "d/2", some 24⟩, ⟨UsLaw.Cfr.T40.«s63.11940», "d/3", some 25⟩, ⟨UsLaw.Cfr.T40.«s63.11940», "d/4", some 26⟩, ⟨UsLaw.Cfr.T40.«s63.11940», "d/5", some 27⟩, ⟨UsLaw.Cfr.T40.«s63.11940», "d/6", some 28⟩, ⟨UsLaw.Cfr.T40.«s63.11940», "d/7", some 29⟩], quote := "you must install and operate the" },
-        { kind := .effect, who := "adsorption system water", what := "subject to § 63.11965 if defined as wastewater", refs := [⟨UsLaw.Cfr.T40.«s63.11965», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.12005», "", none⟩], quote := "then it is subject to the" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11940», "d/1", some 23⟩, rules := [{ kind := .effect, who := "monitoring equipment", what := "regeneration stream flow device recording mass for non-vacuum systems", amt := "±10 percent accuracy", quote := "an integrating regeneration stream flow monitoring" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11940», "d/2", some 24⟩, rules := [{ kind := .effect, who := "monitoring equipment", what := "adsorber bed temperature monitor recording temperature after regeneration", cond := ["non-vacuum regeneration system"], quote := "an adsorber bed temperature monitoring device," }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11940», "d/3", some 25⟩, rules := [{ kind := .effect, who := "monitoring equipment", what := "adsorber bed temperature monitor recording bed temperature during regeneration", cond := ["non-vacuum and non-steam regeneration system"], quote := "an adsorber bed temperature monitoring device capable" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11940», "d/4", some 26⟩, rules := [{ kind := .effect, who := "monitoring equipment", what := "pressure transmitter recording vacuum level every minute", cond := ["vacuum regeneration system"], quote := "a pressure transmitter installed in the" },
-        { kind := .duty, who := "owner or operator", what := "establish minimum vacuum target and duration during regeneration", cond := ["vacuum regeneration system"], quote := "You must establish a minimum target" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11940», "d/5", some 27⟩, rules := [{ kind := .effect, who := "monitoring equipment", what := "device capable of monitoring regeneration frequency and duration", quote := "A device capable of monitoring the" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11940», "d/6", some 28⟩, rules := [{ kind := .duty, who := "owner or operator", what := "verify adsorber sequencing and cycle time daily", quote := "You must perform a verification of" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11940», "d/7", some 29⟩, rules := [{ kind := .duty, who := "owner or operator", what := "conduct weekly carbon bed outlet VOC measurements during cycle end", amt := "5 minutes", quote := "You must conduct weekly measurements of" },
-        { kind := .duty, who := "owner or operator", what := "perform measurement over last 5 minutes of each cycle", cond := ["regeneration cycles longer than 1 week"], quote := "you must perform the measurement over" },
-        { kind := .permission, who := "owner or operator", what := "measure HAP concentration via Method 18 chromatography", quote := "Alternatively, outlet concentration of HAP(s)" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11940», "e", some 30⟩, rules := [{ kind := .duty, who := "owner or operator", what := "install dual adsorber units in series and conduct monitoring", cond := ["using non-regenerative adsorber"], refs := [⟨UsLaw.Cfr.T40.«s63.11925», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s63.11940», "e/1", some 31⟩, ⟨UsLaw.Cfr.T40.«s63.11940», "e/2", some 32⟩, ⟨UsLaw.Cfr.T40.«s63.11940», "e/3", some 36⟩, ⟨UsLaw.Cfr.T40.«s63.11940», "e/4", some 37⟩], quote := "you must install a system of" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11940», "e/1", some 31⟩, rules := [{ kind := .duty, who := "owner or operator", what := "establish average adsorber bed life by daily outlet monitoring", amt := "3 adsorber bed change-outs", quote := "Establish the average adsorber bed life" },
-        { kind := .definition, who := "breakthrough of the bed", what := "time when detected HAP reaches highest allowed discharge concentration", quote := "Breakthrough of the bed is defined" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11940», "e/2", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11940», "e/2/i", some 33⟩, rules := [{ kind := .duty, who := "owner or operator", what := "conduct daily monitoring of adsorber bed outlet concentration", exc := ["paragraphs (e)(2)(ii) or (iii) apply"], refs := [⟨UsLaw.Cfr.T40.«s63.11940», "e/1", some 31⟩, ⟨UsLaw.Cfr.T40.«s63.11940», "e/2/ii", some 34⟩, ⟨UsLaw.Cfr.T40.«s63.11940», "e/2/iii", some 35⟩], quote := "conduct daily monitoring of the adsorber" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11940», "e/2/ii", some 34⟩, rules := [{ kind := .permission, who := "owner or operator", what := "conduct monthly monitoring", cond := ["adsorbent has over 2 months life remaining"], refs := [⟨UsLaw.Cfr.T40.«s63.11940», "e/1", some 31⟩], quote := "You may conduct monthly monitoring if" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11940», "e/2/iii", some 35⟩, rules := [{ kind := .permission, who := "owner or operator", what := "conduct weekly monitoring", cond := ["adsorbent has over 2 weeks life remaining"], refs := [⟨UsLaw.Cfr.T40.«s63.11940», "e/1", some 31⟩], quote := "You may conduct weekly monitoring if" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11940», "e/3", some 36⟩, rules := [{ kind := .duty, who := "owner or operator", what := "replace first adsorber immediately upon breakthrough", refs := [⟨UsLaw.Cfr.T40.«s63.11940», "e/4", some 37⟩], quote := "The first adsorber in series must" },
-        { kind := .effect, who := "canister rotation", what := "original second adsorber becomes first and fresh adsorber becomes second", quote := "The original second adsorber (or a" },
-        { kind := .definition, who := "immediately", what := "within 8 hours for ≤55 gallons, 24 hours if larger", amt := "8 hours; 55 gallons; 24 hours", quote := "“immediately” means within 8 hours of" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11940», "e/4", some 37⟩, rules := [{ kind := .permission, who := "owner or operator", what := "monitor second canister outlet daily in lieu of immediate replacement", quote := "you may elect to monitor the" },
-        { kind := .duty, who := "owner or operator", what := "replace both canisters within 8 hours", cond := ["monitored constituent detected at 90 percent allowed level"], amt := "8 hours", quote := "both canisters must be replaced within" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11940», "f", some 38⟩, rules := [{ kind := .duty, who := "owner or operator", what := "install and operate condenser exit gas temperature monitoring device", cond := ["using condenser to meet emission limit"], refs := [⟨UsLaw.Cfr.T40.«s63.11925», "c", some 2⟩], quote := "you must install and operate a" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11940», "g", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11940», "g/1", some 40⟩, rules := [{ kind := .duty, who := "owner or operator", what := "submit description of planned monitoring, recordkeeping, and reporting", cond := ["using other control devices"], refs := [⟨UsLaw.Cfr.T40.«s63.11925», "c", some 2⟩], quote := "Submit a description of the planned" },
-        { kind := .power, who := "Administrator", what := "approve, deny, or modify proposed monitoring, reporting, and recordkeeping", quote := "The Administrator will approve, deny or" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11940», "g/2", some 41⟩, rules := [{ kind := .duty, who := "owner or operator", what := "establish approved operating limits submitting required information in report", refs := [⟨UsLaw.Cfr.T40.«s63.11935», "d", some 25⟩, ⟨UsLaw.Cfr.T40.«s63.11985», "a", some 0⟩], quote := "You must establish operating limits for" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11940», "h/1", some 43⟩, rules := [{ kind := .permission, who := "owner or operator", what := "request approval to use alternatives to continuous operating monitoring", refs := [⟨UsLaw.Cfr.T40.«s63.8», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.11985», "c/4", some 76⟩], quote := "You may request approval to use" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11940», "h/2", some 44⟩, rules := [{ kind := .permission, who := "owner or operator", what := "request approval to monitor different parameters or unique parameters", refs := [⟨UsLaw.Cfr.T40.«s63.8», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.11935», "d", some 25⟩, ⟨UsLaw.Cfr.T40.«s63.11985», "c/5", some 79⟩, ⟨UsLaw.Cfr.T40.«s63.8», "", none⟩], quote := "You may request approval to monitor" },
-        { kind := .duty, who := "owner or operator", what := "remain subject to subpart requirements | until: permission to use alternative parameter granted", quote := "Until permission to use an alternative" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 43, some 44] }
-
-noncomputable def c_s63_11945 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11945»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11945», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or operator", what := "conduct initial and periodic performance tests", refs := [⟨UsLaw.Cfr.T40.«s63.11925», "d", some 6⟩, ⟨UsLaw.Cfr.T40.«s63.11925», "e", some 14⟩, ⟨UsLaw.Cfr.T40.«s63.11896», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.11945», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11945», "c", some 5⟩, ⟨UsLaw.Cfr.T40.«s63.11945», "d", some 17⟩], quote := "you must conduct the initial and" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11945», "b", some 1⟩, rules := [{ kind := .duty, who := "owner or operator", what := "conduct performance tests under specified conditions", refs := [⟨UsLaw.Cfr.T40.«s63.11945», "b/1", some 2⟩, ⟨UsLaw.Cfr.T40.«s63.11945», "b/2", some 3⟩, ⟨UsLaw.Cfr.T40.«s63.11945», "b/3", some 4⟩], quote := "You must conduct performance tests under" },
-        { kind := .duty, who := "owner or operator", what := "make test condition records available upon request", quote := "shall make available to the Administrator" },
-        { kind := .duty, who := "owner or operator", what := "submit site-specific test plan to Administrator", refs := [⟨UsLaw.Cfr.T40.«s63.7», "c", some 14⟩, ⟨UsLaw.Cfr.T40.«s63.11925», "g", some 31⟩], quote := "plan must be submitted to the" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11945», "b/1", some 2⟩, rules := [{ kind := .duty, who := "owner or operator", what := "test continuous vents at maximum representative conditions", quote := "conduct all performance tests at maximum" },
-        { kind := .duty, who := "owner or operator", what := "test continuous vents within established operating limits", refs := [⟨UsLaw.Cfr.T40.«s63.11925», "d", some 6⟩, ⟨UsLaw.Cfr.T40.«s63.11925», "e", some 14⟩], quote := "conduct subsequent performance tests within the" },
-        { kind := .duty, who := "owner or operator", what := "test continuous vents at limits yielding highest emissions", cond := ["operating limit is a range"], quote := "within the range of maximum or" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11945», "b/2", some 3⟩, rules := [{ kind := .duty, who := "owner or operator", what := "test batch operations at specified worst-case conditions", refs := [⟨UsLaw.Cfr.T40.«s63.11945», "c", some 5⟩], quote := "Testing must be conducted at absolute" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11945», "b/3", some 4⟩, rules := [{ kind := .duty, who := "owner or operator", what := "test combined operations under worst-case and representative conditions", refs := [⟨UsLaw.Cfr.T40.«s63.11945», "c/1", some 6⟩, ⟨UsLaw.Cfr.T40.«s63.11945», "c/2", some 12⟩], quote := "conduct performance tests when the batch" },
-        { kind := .duty, who := "owner or operator", what := "operate control device as close as possible to limits", exc := ["Administrator specifies or approves alternate conditions"], refs := [⟨UsLaw.Cfr.T40.«s63.11925», "d", some 6⟩, ⟨UsLaw.Cfr.T40.«s63.11925», "e", some 14⟩], quote := "operate the control device as close" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11945», "c", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11945», "c/1", some 6⟩, rules := [{ kind := .definition, who := "absolute worst-case conditions", what := "criteria in (c)(1)(i) or (c)(1)(ii)", refs := [⟨UsLaw.Cfr.T40.«s63.11945», "c/1/i", some 7⟩, ⟨UsLaw.Cfr.T40.«s63.11945», "c/1/ii", some 8⟩], quote := "absolute worst-case conditions are defined" },
-        { kind := .duty, who := "owner or operator", what := "consider relevant factors when defining absolute worst-case", quote := "You must consider all relevant factors" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11945», "c/1/i", some 7⟩, rules := [{ kind := .definition, who := "absolute worst-case conditions criteria", what := "1-hour period of highest HAP loading rate", refs := [⟨UsLaw.Cfr.T40.«s63.11925», "g", some 31⟩], quote := "A 1-hour period of time" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11945», "c/1/ii", some 8⟩, rules := [{ kind := .definition, who := "absolute worst-case conditions criteria", what := "period when HAP loading or composition is challenging", refs := [⟨UsLaw.Cfr.T40.«s63.11945», "c/1/ii/A", some 9⟩, ⟨UsLaw.Cfr.T40.«s63.11945», "c/1/ii/B", some 10⟩, ⟨UsLaw.Cfr.T40.«s63.11945», "c/1/ii/C", some 11⟩], quote := "period of time when the HAP" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11945», "c/1/ii/A", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11945», "c/1/ii/B", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11945», "c/1/ii/C", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11945», "c/2", some 12⟩, rules := [{ kind := .definition, who := "hypothetical worst-case conditions", what := "simulated conditions containing highest hourly HAP load", refs := [⟨UsLaw.Cfr.T40.«s63.11945», "c/3/ii", some 15⟩, ⟨UsLaw.Cfr.T40.«s63.11945», "c/3/iii", some 16⟩], quote := "hypothetical worst-case conditions are simulated" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11945», "c/3", some 13⟩, rules := [{ kind := .duty, who := "owner or operator", what := "develop emission profile under worst-case conditions", refs := [⟨UsLaw.Cfr.T40.«s63.11945», "c/3/i", some 14⟩, ⟨UsLaw.Cfr.T40.«s63.11945», "c/3/ii", some 15⟩, ⟨UsLaw.Cfr.T40.«s63.11945», "c/3/iii", some 16⟩], quote := "you must develop an emission profile" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11945», "c/3/i", some 14⟩, rules := [{ kind := .procedure, who := "owner or operator", what := "calculate batch emission profile by process", refs := [⟨UsLaw.Cfr.T40.«s63.11950», "", none⟩], quote := "emission profile must consider all batch" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11945», "c/3/ii", some 15⟩, rules := [{ kind := .procedure, who := "owner or operator", what := "establish emission profile by equipment", quote := "emission profile must consist of emissions" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11945», "c/3/iii", some 16⟩, rules := [{ kind := .procedure, who := "owner or operator", what := "establish emission profile by system limitations", quote := "emission profile must consider the capture" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11945», "d", some 17⟩, rules := [{ kind := .duty, who := "owner or operator", what := "correct combustion device concentrations for supplemental air", cond := ["combustion device used with supplemental air"], refs := [⟨UsLaw.Cfr.T40.«s63.11945», "d/1", some 18⟩, ⟨UsLaw.Cfr.T40.«s63.11945», "d/2", some 19⟩], quote := "concentration of total hydrocarbons, total organic" },
-        { kind := .duty, who := "owner or operator", what := "correct non-combustion device concentrations for supplemental gases", cond := ["non-combustion device used for outlet concentration limit"], refs := [⟨UsLaw.Cfr.T40.«s63.11945», "d/3", some 20⟩], quote := "you must correct the actual concentration" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11945», "d/1", some 18⟩, rules := [{ kind := .procedure, who := "owner or operator", what := "calculate oxygen-corrected concentration using Equation 1", quote := "using Equation 1 of this section" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11945», "d/2", some 19⟩, rules := [{ kind := .procedure, who := "owner or operator", what := "determine oxygen concentration using specified test methods", refs := [⟨UsLaw.Cfr.T40.«s63.14», "", none⟩], quote := "you must use the emission rate" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11945», "d/3", some 20⟩, rules := [{ kind := .procedure, who := "owner or operator", what := "correct measured concentration using Equation 2", quote := "Correct the measured concentration for supplemental" },
-        { kind := .permission, who := "owner or operator", what := "use process knowledge to determine supplemental gas fraction", quote := "Process knowledge and representative operating data" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
-
-noncomputable def c_s63_11950 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11950»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11950», "", none⟩, rules := [{ kind := .duty, who := "owner or operator", what := "calculate batch vent emissions using specified procedures", exc := ["specified in paragraph (i)"], refs := [⟨UsLaw.Cfr.T40.«s63.11925», "g", some 31⟩, ⟨UsLaw.Cfr.T40.«s63.11950», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.11950», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11950», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s63.11950», "d", some 7⟩, ⟨UsLaw.Cfr.T40.«s63.11950», "e", some 8⟩, ⟨UsLaw.Cfr.T40.«s63.11950», "h", some 9⟩, ⟨UsLaw.Cfr.T40.«s63.11950», "h/i", some 10⟩], quote := "you must calculate emissions from episodes" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11950», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or operator", what := "calculate vapor displacement emissions using Equation 1", quote := "calculate emissions from vapor displacement due" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11950», "b", some 1⟩, rules := [{ kind := .duty, who := "owner or operator", what := "calculate gas sweep emissions using Equations 2 through 5", quote := "calculate emissions from purging a partially" },
-        { kind := .permission, who := "owner or operator", what := "set vessel vapor space pressure to 760 mmHg", amt := "760 mmHg", quote := "pressure of the vessel vapor space" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11950», "c", some 2⟩, rules := [{ kind := .duty, who := "owner or operator", what := "calculate heating emissions using paragraph (c)(1) or (c)(2)", refs := [⟨UsLaw.Cfr.T40.«s63.11950», "c/1", some 3⟩, ⟨UsLaw.Cfr.T40.«s63.11950», "c/2", some 4⟩], quote := "calculate emissions caused by the heating" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11950», "c/1", some 3⟩, rules := [{ kind := .duty, who := "owner or operator", what := "calculate non-boiling heating emissions using Equations 6 through 8", cond := ["vessel heated below HAP boiling point"], quote := "heated is lower than the boiling" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11950», "c/2", some 4⟩, rules := [{ kind := .duty, who := "owner or operator", what := "calculate boiling emissions using paragraphs (c)(2)(i) and (ii)", cond := ["vessel contents heated to boiling point or higher"], refs := [⟨UsLaw.Cfr.T40.«s63.11950», "c/2/i", some 5⟩, ⟨UsLaw.Cfr.T40.«s63.11950», "c/2/ii", some 6⟩], quote := "heated is at the boiling point" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11950», "c/2/i", some 5⟩, rules := [{ kind := .procedure, who := "owner or operator", what := "calculate boiling emissions using Equations 9 through 11", quote := "calculate the emissions from heating to" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11950», "c/2/ii", some 6⟩, rules := [{ kind := .duty, who := "owner or operator", what := "operate vessel with properly operated process condenser", when := "while boiling", quote := "While boiling, the vessel must be" },
-        { kind := .duty, who := "owner or operator", what := "conduct initial process condenser demonstration", when := "during boiling operation", refs := [⟨UsLaw.Cfr.T40.«s63.11985», "a", some 0⟩], quote := "demonstration that a process condenser is" },
-        { kind := .exemption, who := "owner or operator", what := "process condenser initial demonstration", cond := ["followed by condenser control device or monitored by CEMS"], quote := "demonstration is not required if the" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11950», "d", some 7⟩, rules := [{ kind := .duty, who := "owner or operator", what := "calculate depressurization emissions using Equation 12", quote := "calculate emissions from depressurization using Equation" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11950», "e", some 8⟩, rules := [{ kind := .duty, who := "owner or operator", what := "calculate vacuum system emissions using Equation 13", cond := ["air leakage rate known or approximated"], quote := "calculate emissions from vacuum systems using" },
-        { kind := .definition, who := "vacuum system", what := "vacuum system includes receiving vessel", quote := "receiving vessel is part of the" },
-        { kind := .duty, who := "owner or operator", what := "calculate gas evolution emissions using modified Equation 13", quote := "calculate emissions from gas evolution using" },
-        { kind := .duty, who := "owner or operator", what := "calculate air drying emissions using Equation 14", quote := "calculate emissions from air drying using" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11950», "h", some 9⟩, rules := [{ kind := .duty, who := "owner or operator", what := "calculate empty vessel purge emissions using Equation 15", quote := "calculate emissions from empty vessel purging" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11950», "h/i", some 10⟩, rules := [{ kind := .duty, who := "owner or operator", what := "conduct engineering assessment for other emission episodes", refs := [⟨UsLaw.Cfr.T40.«s63.11950», "h/i/1", some 11⟩, ⟨UsLaw.Cfr.T40.«s63.11950», "h/i/2", some 12⟩, ⟨UsLaw.Cfr.T40.«s63.11950», "h/i/3", some 13⟩, ⟨UsLaw.Cfr.T40.«s63.11950», "h/i/4", some 14⟩], quote := "You must conduct an engineering assessment" },
-        { kind := .permission, who := "owner or operator", what := "use engineering assessment to show estimation equations inappropriate", quote := "assessment may also be used to" },
-        { kind := .duty, who := "owner or operator", what := "document and report engineering assessment data and assumptions", quote := "All data, assumptions and procedures used" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11950», "h/i/1", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11950», "h/i/2", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11950», "h/i/3", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11950», "h/i/4", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11950», "i", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11950», "ii", some 16⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s63_11955 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11955»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11955», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or operator", what := "reduce vinyl chloride before opening process component", when := "before opening process component", amt := "<= 2.0%, >= 25 gal", quote := "quantity of vinyl chloride must be" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11955», "b", some 1⟩, rules := [{ kind := .duty, who := "owner or operator", what := "limit vinyl chloride before opening polymerization reactor", when := "before opening polymerization reactor", amt := "<= 0.04 lb/ton", quote := "quantity of vinyl chloride is not" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11955», "c", some 2⟩, rules := [{ kind := .duty, who := "owner or operator", what := "vent removed HAP to compliant control system", refs := [⟨UsLaw.Cfr.T40.«s63.11955», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.11955», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11925», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.11950», "", none⟩], quote := "Any gas or vapor HAP removed" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11955», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11955», "d/1", some 4⟩, rules := [{ kind := .duty, who := "owner or operator", what := "vent gasholder in vinyl chloride service to control system", refs := [⟨UsLaw.Cfr.T40.«s63.11925», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.11950», "", none⟩], quote := "Each gasholder must be vented to" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11955», "d/2", some 5⟩, rules := [{ kind := .duty, who := "owner or operator", what := "operate gasholder with emission reduction equipment on water seal", refs := [⟨UsLaw.Cfr.T40.«s63.11955», "d/2/i", some 6⟩, ⟨UsLaw.Cfr.T40.«s63.11955», "d/2/ii", some 7⟩, ⟨UsLaw.Cfr.T40.«s63.11955», "d/2/iii", some 8⟩, ⟨UsLaw.Cfr.T40.«s63.11955», "d/2/iv", some 9⟩], quote := "operate with one or more of" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11955», "d/2/i", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11955», "d/2/ii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11955», "d/2/iii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11955», "d/2/iv", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11955», "d/3", some 10⟩, rules := [{ kind := .duty, who := "owner or operator", what := "establish procedures ensuring seal requirements are met", exc := ["during periods of maintenance or repair"], refs := [⟨UsLaw.Cfr.T40.«s63.11955», "d/2", some 5⟩], quote := "Each gasholder must have established" },
-        { kind := .duty, who := "owner or operator", what := "implement and make operating procedures available upon request", quote := "standard operating procedures must be developed" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s63_11956 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11956»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11956», "", none⟩, rules := [{ kind := .duty, who := "affected source owner or operator", what := "operate a reliable and accurate vinyl chloride monitoring system", quote := "You must operate a reliable and accurate" },
-        { kind := .definition, who := "vinyl chloride monitoring system", what := "device obtaining air samples continuously and analyzing with specified methods", quote := "A vinyl chloride monitoring system means" },
-        { kind := .duty, who := "affected source owner or operator", what := "operate vinyl chloride monitoring system according to developed program", quote := "You must operate the vinyl chloride" },
-        { kind := .duty, who := "affected source owner or operator", what := "submit program description to Administrator within 45 days", exc := ["waiver granted", "program approved without requested review"], when := "within 45 days of compliance date", quote := "You must submit a description of" },
-        { kind := .power, who := "Administrator", what := "grant approval of vinyl chloride monitoring program", cond := ["findings in paragraphs (a) through (d) met"], refs := [⟨UsLaw.Cfr.T40.«s63.11956», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.11956», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11956», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s63.11956», "d", some 3⟩], quote := "Approval of a program will be" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11956», "a", some 0⟩, rules := [{ kind := .effect, who := "monitoring program", what := "location and points and frequency are acceptable compared to equipment", refs := [⟨UsLaw.Cfr.T40.«s63.11956», "", none⟩], quote := "The location and number of points" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11956», "b", some 1⟩, rules := [{ kind := .effect, who := "monitoring program", what := "definition of leak acceptable compared with background concentrations", refs := [⟨UsLaw.Cfr.T40.«s63.11956», "", none⟩], quote := "It contains a definition of leak" },
-        { kind := .duty, who := "affected source owner or operator", what := "include background vinyl chloride measurements with program description", refs := [⟨UsLaw.Cfr.T40.«s63.11956», "", none⟩], quote := "Measurements of background concentrations of vinyl" },
-        { kind := .effect, who := "definition of leak", what := "may vary among plant areas and change over time", quote := "The definition of leak for a" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11956», "c", some 2⟩, rules := [{ kind := .effect, who := "monitoring program", what := "contains an acceptable plan of action when leak detected", refs := [⟨UsLaw.Cfr.T40.«s63.11956», "", none⟩], quote := "It contains an acceptable plan of" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11956», "d", some 3⟩, rules := [{ kind := .effect, who := "monitoring program", what := "provides acceptable calibration and maintenance schedule for system and detector", refs := [⟨UsLaw.Cfr.T40.«s63.11956», "", none⟩], quote := "It provides for an acceptable calibration" },
-        { kind := .duty, who := "affected source owner or operator", what := "conduct daily span check at leak definition concentration", when := "daily", refs := [⟨UsLaw.Cfr.T40.«s63.11956», "b", some 1⟩], quote := "For the vinyl chloride monitoring system," }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11956», "d/1", some 4⟩, rules := [{ kind := .permission, who := "affected source owner or operator", what := "calibrate using calibration gas mixture prepared from Method 106 gases", refs := [⟨UsLaw.Cfr.T40.«s63.11956», "d", some 3⟩], quote := "A calibration gas mixture prepared from" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11956», "d/2", some 5⟩, rules := [{ kind := .permission, who := "affected source owner or operator", what := "calibrate using manufacturer-certified calibration gas cylinder standard", refs := [⟨UsLaw.Cfr.T40.«s63.11956», "d", some 3⟩], quote := "A calibration gas cylinder standard containing" },
-        { kind := .duty, who := "gas cylinder manufacturer", what := "certify gas composition and recommend maximum shelf life for cylinder", quote := "The gas composition of the calibration" },
-        { kind := .duty, who := "gas cylinder manufacturer", what := "affix date, certified concentration, and shelf life before shipment", when := "before shipment from manufacturer to buyer", quote := "The date of gas cylinder preparation," },
-        { kind := .permission, who := "affected source owner or operator", what := "use gas mixtures directly to prepare chromatograph calibration curve", cond := ["gas chromatograph used as monitoring system"], quote := "If a gas chromatograph is used" },
-        { kind := .duty, who := "affected source owner or operator", what := "follow Method 106 sections 7.2.3.1 and 7.2.3.2 requirements", quote := "The requirements in Sections 7.2.3.1 and" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s63_11960 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11960»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11960», "a", some 0⟩, rules := [{ kind := .duty, who := "PVCPU owner or operator", what := "meet vinyl chloride and non-vinyl chloride organic HAP emission limits", quote := "You must meet the applicable vinyl" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11960», "b", some 1⟩, rules := [{ kind := .duty, who := "PVCPU owner or operator", what := "develop and update facility-specific list of expected HAP per grade", quote := "You must develop a facility-specific list" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11960», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11960», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "PVCPU owner or operator", what := "analyze each resin sample for all Table 10 HAP", refs := [⟨UsLaw.Cfr.T40.«s63.11960», "e", some 21⟩], quote := "You must analyze each resin sample" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11960», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "PVCPU owner or operator", what := "analyze each resin sample for expected non-Table 10 HAP", refs := [⟨UsLaw.Cfr.T40.«s63.11960», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11960», "e", some 21⟩], quote := "You must also analyze each resin" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11960», "b/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11960», "c", some 6⟩, rules := [{ kind := .duty, who := "PVCPU owner or operator", what := "demonstrate initial compliance for each stripper or group of strippers", quote := "You must demonstrate initial compliance for" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11960», "c/1", some 7⟩, rules := [{ kind := .duty, who := "PVCPU owner or operator", what := "conduct initial performance test measuring outlet concentration of strippers", refs := [⟨UsLaw.Cfr.T40.«s63.11960», "c/1/i", some 8⟩, ⟨UsLaw.Cfr.T40.«s63.11960», "c/1/ii", some 9⟩, ⟨UsLaw.Cfr.T40.«s63.11960», "c/1/iii", some 10⟩, ⟨UsLaw.Cfr.T40.«s63.11960», "c/1/iv", some 11⟩], quote := "You must conduct an initial performance" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11960», "c/1/i", some 8⟩, rules := [{ kind := .duty, who := "PVCPU owner or operator", what := "use test methods and procedures specified in paragraph (e)", refs := [⟨UsLaw.Cfr.T40.«s63.11960», "e", some 21⟩], quote := "Use the test method(s) and procedures" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11960», "c/1/ii", some 9⟩, rules := [{ kind := .duty, who := "PVCPU owner or operator", what := "collect samples when PVCPU produces highest-mass resin grade", quote := "Collect samples when the PVCPU is" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11960», "c/1/iii", some 10⟩, rules := [{ kind := .duty, who := "PVCPU owner or operator", what := "collect grab sample every 8 hours or per PVC grade", when := "during 24-hour sampling period", scope := "continuous processes", quote := "For continuous processes, during a 24-hour" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11960», "c/1/iv", some 11⟩, rules := [{ kind := .duty, who := "PVCPU owner or operator", what := "collect 1 grab sample per batch immediately after stripping", when := "during 24-hour sampling period", scope := "batch processes", quote := "For batch processes, during a 24-hour" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11960», "c/2", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11960», "c/2/i", some 13⟩, rules := [{ kind := .duty, who := "PVCPU owner or operator", what := "calculate 24-hour arithmetic average concentrations for each stripper and grade", refs := [⟨UsLaw.Cfr.T40.«s63.11960», "c/1/iii", some 10⟩, ⟨UsLaw.Cfr.T40.«s63.11960», "c/1/iv", some 11⟩, ⟨UsLaw.Cfr.T40.«s63.11960», "f", some 29⟩], quote := "Calculate the 24-hour arithmetic average" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11960», "c/2/ii", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11960», "c/2/ii/A", some 15⟩, rules := [{ kind := .duty, who := "PVCPU owner or operator", what := "calculate 24-hour grade weighted average concentrations using Equation 1", cond := ["more than one resin grade produced"], refs := [⟨UsLaw.Cfr.T40.«s63.11960», "c/2/i", some 13⟩], quote := "If more than one resin grade" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11960», "c/2/ii/B", some 16⟩, rules := [{ kind := .duty, who := "PVCPU owner or operator", what := "use 24-hour average concentration for the one resin grade", cond := ["only one resin grade produced"], refs := [⟨UsLaw.Cfr.T40.«s63.11960», "c/2/i", some 13⟩], quote := "If only one resin grade was" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11960», "d", some 17⟩, rules := [{ kind := .duty, who := "PVCPU owner or operator", what := "demonstrate continuous compliance for each stripper or group of strippers", quote := "You must demonstrate continuous compliance for" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11960», "d/1", some 18⟩, rules := [{ kind := .duty, who := "PVCPU owner or operator", what := "measure vinyl chloride concentration in stripped resin daily", when := "daily", refs := [⟨UsLaw.Cfr.T40.«s63.11960», "c/1/iii", some 10⟩, ⟨UsLaw.Cfr.T40.«s63.11960», "c/1/iv", some 11⟩, ⟨UsLaw.Cfr.T40.«s63.11960», "e", some 21⟩], quote := "On a daily basis, you must" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11960», "d/2", some 19⟩, rules := [{ kind := .duty, who := "PVCPU owner or operator", what := "measure total non-vinyl chloride organic HAP concentration monthly", when := "monthly", refs := [⟨UsLaw.Cfr.T40.«s63.11960», "c/1/iii", some 10⟩, ⟨UsLaw.Cfr.T40.«s63.11960», "c/1/iv", some 11⟩, ⟨UsLaw.Cfr.T40.«s63.11960», "e", some 21⟩], quote := "On a monthly basis, you must" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11960», "d/3", some 20⟩, rules := [{ kind := .duty, who := "PVCPU owner or operator", what := "demonstrate continuous compliance with stripped resin emission limits", refs := [⟨UsLaw.Cfr.T40.«s63.11960», "c/2/i", some 13⟩, ⟨UsLaw.Cfr.T40.«s63.11960», "c/2/ii", some 14⟩], quote := "You must demonstrate continuous compliance with" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11960», "e", some 21⟩, rules := [{ kind := .duty, who := "PVCPU owner or operator", what := "determine vinyl chloride and organic HAP concentration using specified methods", refs := [⟨UsLaw.Cfr.T40.«s63.11960», "e/1", some 22⟩, ⟨UsLaw.Cfr.T40.«s63.11960», "e/2", some 27⟩, ⟨UsLaw.Cfr.T40.«s63.11960», "e/3", some 28⟩], quote := "You must determine the concentration of" },
-        { kind := .duty, who := "owner or operator", what := "make performance test condition records available to Administrator upon request", quote := "Upon request, the owner or operator" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11960», "e/1", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11960», "e/1/i", some 23⟩, rules := [{ kind := .duty, who := "PVCPU owner or operator", what := "use SW-846-8260B for Table 10 volatile organic compounds", refs := [⟨UsLaw.Cfr.T40.«s63.14», "", none⟩], quote := "SW-846-8260B (incorporated by reference, see" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11960», "e/1/ii", some 24⟩, rules := [{ kind := .duty, who := "PVCPU owner or operator", what := "use SW-846-8270D for Table 10 semivolatile organic compounds", refs := [⟨UsLaw.Cfr.T40.«s63.14», "", none⟩], quote := "SW-846-8270D (incorporated by reference, see" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11960», "e/1/iii", some 25⟩, rules := [{ kind := .duty, who := "PVCPU owner or operator", what := "use SW-846-8315A for Table 10 aldehyde compounds", refs := [⟨UsLaw.Cfr.T40.«s63.14», "", none⟩], quote := "SW-846-8315A (incorporated by reference, see" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11960», "e/1/iv", some 26⟩, rules := [{ kind := .duty, who := "PVCPU owner or operator", what := "use SW-846-8015C for Table 10 alcohol compounds", refs := [⟨UsLaw.Cfr.T40.«s63.14», "", none⟩], quote := "SW-846-8015C (incorporated by reference, see" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11960», "e/2", some 27⟩, rules := [{ kind := .duty, who := "PVCPU owner or operator", what := "use Method 107 to measure vinyl chloride", quote := "For measuring vinyl chloride, you must" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11960», "e/3", some 28⟩, rules := [{ kind := .duty, who := "PVCPU owner or operator", what := "minimize HAP loss and maintain sample integrity during sampling", refs := [⟨UsLaw.Cfr.T40.«s63.11960», "e/1", some 22⟩, ⟨UsLaw.Cfr.T40.«s63.11960», "e/2", some 27⟩], quote := "When using the methods specified in" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11960», "f", some 29⟩, rules := [{ kind := .effect, who := "CTNVCH", what := "CTNVCH = sum of measured Ci excluding vinyl chloride", refs := [⟨UsLaw.Cfr.T40.«s63.11960», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T40.«s63.11960», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T40.«s63.11960», "e", some 21⟩], quote := "For each stripped resin sample analyzed" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29] }
-
-noncomputable def c_s63_11965 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11965»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11965», "a", some 0⟩, rules := [{ kind := .duty, who := "affected source owner or operator", what := "reduce vinyl chloride and organic HAP concentrations to table limits", exc := ["specified in § 63.11880(d)"], refs := [⟨UsLaw.Cfr.T40.«s63.11880», "d", some 3⟩], quote := "Except as specified in § 63.11880(d), the" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11965», "b", some 1⟩, rules := [{ kind := .duty, who := "affected source owner or operator", what := "determine process wastewater streams requiring treatment and meet requirements", exc := ["specified in § 63.11880(d)"], refs := [⟨UsLaw.Cfr.T40.«s63.11880», "d", some 3⟩, ⟨UsLaw.Cfr.T40.«s63.11965», "b/1", some 2⟩, ⟨UsLaw.Cfr.T40.«s63.11965», "b/2", some 5⟩, ⟨UsLaw.Cfr.T40.«s63.11965», "c", some 6⟩, ⟨UsLaw.Cfr.T40.«s63.11965», "d", some 7⟩], quote := "Except as specified in § 63.11880(d), you" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11965», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11965», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "affected source owner or operator", what := "collect treated wastewater samples at outlet before mixing, exposure, or discharge", quote := "For treated process wastewater streams, you" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11965», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "affected source owner or operator", what := "collect untreated wastewater samples leaving equipment before mixing, exposure, or discharge", quote := "For untreated process wastewater streams, you" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11965», "b/2", some 5⟩, rules := [{ kind := .duty, who := "affected source owner or operator", what := "measure concentrations using methods and procedures in § 63.11980", refs := [⟨UsLaw.Cfr.T40.«s63.11980», "", none⟩], quote := "You must measure the concentration of" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11965», "c", some 6⟩, rules := [{ kind := .duty, who := "affected source owner or operator", what := "treat wastewater stream with concentrations at or above emission limits", exc := ["specified in § 63.11880(d)"], refs := [⟨UsLaw.Cfr.T40.«s63.11880», "d", some 3⟩, ⟨UsLaw.Cfr.T40.«s63.11965», "b", some 1⟩], quote := "Except as specified in § 63.11880(d), you" },
-        { kind := .duty, who := "affected source owner or operator", what := "route wastewater via hard-piping and vent to closed vent system", refs := [⟨UsLaw.Cfr.T40.«s63.11925», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.11950», "", none⟩], quote := "You must route wastewater streams through" },
-        { kind := .duty, who := "affected source owner or operator", what := "meet initial and continuous compliance requirements in cited sections", refs := [⟨UsLaw.Cfr.T40.«s63.11970», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.11975», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.11975», "b", some 1⟩], quote := "You must also meet the initial" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11965», "d", some 7⟩, rules := [{ kind := .duty, who := "affected source owner or operator", what := "meet compliance requirements in §§ 63.11970(b) and 63.11975(c)", cond := ["concentrations below table emission limits"], exc := ["specified in § 63.11880(d)"], refs := [⟨UsLaw.Cfr.T40.«s63.11880», "d", some 3⟩, ⟨UsLaw.Cfr.T40.«s63.11970», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11975», "c", some 4⟩, ⟨UsLaw.Cfr.T40.«s63.11965», "b", some 1⟩], quote := "Except as specified in § 63.11880(d), for" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11965», "e", some 8⟩, rules := [{ kind := .duty, who := "affected source owner or operator", what := "comply with maintenance wastewater requirements in § 63.105", refs := [⟨UsLaw.Cfr.T40.«s63.105», "", none⟩], quote := "You must comply with the requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11965», "f", some 9⟩, rules := [{ kind := .duty, who := "PVCPU owner or operator", what := "develop and update facility-specific list of expected HAP per stream", cond := ["subject to table emission limits"], refs := [⟨UsLaw.Cfr.T40.«s63.11965», "f/1", some 10⟩], quote := "If you are subject to the" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11965», "f/1", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11965», "f/1/i", some 11⟩, rules := [{ kind := .duty, who := "PVCPU owner or operator", what := "analyze wastewater sample for Table 10 HAP using specified methods", refs := [⟨UsLaw.Cfr.T40.«s63.11980», "a/2", some 2⟩, ⟨UsLaw.Cfr.T40.«s63.11980», "a/3", some 7⟩], quote := "You must analyze each process wastewater" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11965», "f/1/ii", some 12⟩, rules := [{ kind := .duty, who := "PVCPU owner or operator", what := "analyze wastewater sample for expected non-Table 10 HAP using specified methods", refs := [⟨UsLaw.Cfr.T40.«s63.11980», "a/2", some 2⟩, ⟨UsLaw.Cfr.T40.«s63.11965», "f", some 9⟩], quote := "You must also analyze each process" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11965», "f/2", some 13⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s63_11970 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11970»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11970», "a", some 0⟩, rules := [{ kind := .duty, who := "affected facility owner or operator", what := "conduct initial performance test at wastewater treatment outlet before exposure or discharge", exc := ["specified in § 63.11880(d)"], refs := [⟨UsLaw.Cfr.T40.«s63.11880», "d", some 3⟩, ⟨UsLaw.Cfr.T40.«s63.11965», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11965», "c", some 6⟩, ⟨UsLaw.Cfr.T40.«s63.11980», "a", some 0⟩], quote := "Except as specified in § 63.11880(d), for" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11970», "b", some 1⟩, rules := [{ kind := .duty, who := "affected facility owner or operator", what := "demonstrate initial compliance using collection and measurement procedures in § 63.11965(b)", cond := ["stream concentrations less than emission limits"], exc := ["specified in § 63.11880(d)"], refs := [⟨UsLaw.Cfr.T40.«s63.11880», "d", some 3⟩, ⟨UsLaw.Cfr.T40.«s63.11965», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T40.«s63.11965», "b/2", some 5⟩], quote := "Except as specified in § 63.11880(d), for" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s420.07», "a", some 0⟩, rules := [{ kind := .duty, who := "regulated source", what := "maintain pH level in process wastewaters within range 6.0 to 9.0", amt := "6.0 to 9.0 pH", quote := "shall be within the range of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.07», "b", some 1⟩, rules := [{ kind := .duty, who := "regulated source", what := "monitor pH level at point of discharge or wastewater treatment exit", quote := "pH level shall be monitored at" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s63_11975 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11975»,
+noncomputable def c_s420_08 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.08»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11975», "a", some 0⟩, rules := [{ kind := .duty, who := "affected source owner or operator", what := "demonstrate continuous compliance for treated streams as in paragraph (b)", refs := [⟨UsLaw.Cfr.T40.«s63.11965», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11965», "c", some 6⟩, ⟨UsLaw.Cfr.T40.«s63.11975», "b", some 1⟩], quote := "For each process wastewater stream that" },
-        { kind := .duty, who := "affected source owner or operator", what := "demonstrate continuous compliance for untreated streams as in paragraph (c)", refs := [⟨UsLaw.Cfr.T40.«s63.11970», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11975», "c", some 4⟩], quote := "For each process wastewater stream for" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11975», "b", some 1⟩, rules := [{ kind := .duty, who := "affected source owner or operator", what := "demonstrate continuous compliance with emission limits following paragraphs (b)(1) and (b)(2)", exc := ["specified in § 63.11880(d)"], refs := [⟨UsLaw.Cfr.T40.«s63.11880», "d", some 3⟩, ⟨UsLaw.Cfr.T40.«s63.11965», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11965», "c", some 6⟩, ⟨UsLaw.Cfr.T40.«s63.11975», "b/1", some 2⟩, ⟨UsLaw.Cfr.T40.«s63.11975», "b/2", some 3⟩], quote := "Except as specified in § 63.11880(d), for" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11975», "b/1", some 2⟩, rules := [{ kind := .duty, who := "affected source owner or operator", what := "make monthly measurements of vinyl chloride and organic HAP concentrations", when := "monthly", refs := [⟨UsLaw.Cfr.T40.«s63.11965», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T40.«s63.11965», "b/2", some 5⟩, ⟨UsLaw.Cfr.T40.«s63.11970», "a", some 0⟩], quote := "Following your demonstration of initial compliance" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11975», "b/2", some 3⟩, rules := [{ kind := .duty, who := "affected source owner or operator", what := "demonstrate continuous compliance monthly using monthly concentration measurement", when := "monthly", refs := [⟨UsLaw.Cfr.T40.«s63.11975», "b/1", some 2⟩], quote := "You must demonstrate continuous compliance with" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11975», "c", some 4⟩, rules := [{ kind := .duty, who := "affected source owner or operator", what := "demonstrate continuous compliance as specified in paragraphs (c)(1) and (c)(2)", exc := ["specified in § 63.11880(d)"], refs := [⟨UsLaw.Cfr.T40.«s63.11880», "d", some 3⟩, ⟨UsLaw.Cfr.T40.«s63.11970», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11975», "c/1", some 5⟩, ⟨UsLaw.Cfr.T40.«s63.11975», "c/2", some 6⟩], quote := "Except as specified in § 63.11880(d), for" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11975», "c/1", some 5⟩, rules := [{ kind := .duty, who := "affected source owner or operator", what := "conduct annual performance tests measuring vinyl chloride and organic HAP", when := "annually", refs := [⟨UsLaw.Cfr.T40.«s63.11965», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T40.«s63.11965», "b/2", some 5⟩], quote := "Conduct annual performance tests, measuring the" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11975», "c/2", some 6⟩, rules := [{ kind := .duty, who := "affected source owner or operator", what := "meet requirements of § 63.11965(c)", cond := ["annual performance test concentration exceeds or equals emission limits"], refs := [⟨UsLaw.Cfr.T40.«s63.11965», "c", some 6⟩, ⟨UsLaw.Cfr.T40.«s63.11975», "c/1", some 5⟩], quote := "If any annual performance test conducted" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s420.08», "", none⟩, rules := [{ kind := .power, who := "permit and pretreatment control authorities", what := "provide increased loadings for non-process wastewater and immediate area storm water", cond := ["non-process wastewaters result in increased flow"], refs := [⟨UsLaw.Cfr.T40.«s420.02», "", none⟩], quote := "may provide for increased loadings for" }] }],
+    worded := [none] }
+
+noncomputable def c_s420_10 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.10», "", none⟩, rules := [{ kind := .other, who := "subpart A", what := "applies to discharges and POTW introductions from cokemaking operations", quote := "provisions of this subpart are applicable" }] }],
+    worded := [none] }
+
+noncomputable def c_s420_100 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.100»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.100», "a", some 0⟩, rules := [{ kind := .effect, who := "subpart J", what := "applies to specified discharges and introductions to POTWs", scope := "cold rolling and cold working operations", quote := "The provisions of this subpart are applicable" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.100», "b", some 1⟩, rules := [{ kind := .effect, who := "standards for cold worked pipe and tube operations", what := "apply only to blowdown discharged at steel plant sites", scope := "cold worked pipe and tube operations", quote := "shall be applicable only where cold worked pipe" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s420_101 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.101»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.101», "a", some 0⟩, rules := [{ kind := .definition, who := "recirculation", what := "cold rolling operations with solution recirculation at all stands", quote := "recirculation means those cold rolling operations" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.101», "b", some 1⟩, rules := [{ kind := .definition, who := "combination", what := "cold rolling with recirculation at some stands and once-through at remainder", quote := "combination means those cold rolling operations" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.101», "c", some 2⟩, rules := [{ kind := .definition, who := "direct application", what := "cold rolling operations with once-through use at all stands", quote := "direct application means those cold rolling" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.101», "d", some 3⟩, rules := [{ kind := .definition, who := "single stand", what := "recirculation or direct application mills with one roll stand", quote := "single stand means those recirculation" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.101», "e", some 4⟩, rules := [{ kind := .definition, who := "multiple stands", what := "recirculation or direct application mills with more than one roll stand", quote := "multiple stands means those recirculation" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.101», "f", some 5⟩, rules := [{ kind := .definition, who := "cold worked pipe and tube", what := "cold forming operations processing unheated pipe and tube using water or oil", quote := "cold worked pipe and tube means" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s420_102 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.102»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.102», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.102», "a", some 0⟩, rules := [{ kind := .duty, who := "existing point source", what := "meet cold rolling mills BPT effluent limitations", exc := ["provided in 40 CFR 125.30-125.32"], scope := "subpart J", refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "any existing point source subject to this subpart" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.102», "b", some 6⟩, rules := [{ kind := .duty, who := "existing point source", what := "meet cold worked pipe and tube BPT effluent limitations", exc := ["provided in 40 CFR 125.30-125.32"], scope := "subpart J", refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "any existing point source subject to this subpart" }] }],
+    worded := [none, some 0, some 6] }
+
+noncomputable def c_s420_103 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.103»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.103», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.103», "a", some 0⟩, rules := [{ kind := .duty, who := "existing point source", what := "meet cold rolling mills BAT effluent limitations", exc := ["provided in 40 CFR 125.30-125.32"], scope := "subpart J", refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "any existing point source subject to this subpart" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.103», "b", some 6⟩, rules := [{ kind := .duty, who := "existing point source", what := "meet cold worked pipe and tube BAT effluent limitations", exc := ["provided in 40 CFR 125.30-125.32"], scope := "subpart J", refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "any existing point source subject to this subpart" }] }],
+    worded := [none, some 0, some 6] }
+
+noncomputable def c_s420_104 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.104»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.104», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.104», "a", some 0⟩, rules := [{ kind := .prohibition, who := "new source", what := "discharge pollutants exceeding cold rolling mills standards", scope := "subpart J", quote := "shall not exceed the standards set forth" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.104», "b", some 6⟩, rules := [{ kind := .prohibition, who := "new source", what := "discharge pollutants exceeding cold worked pipe and tube mills standards", scope := "subpart J", quote := "shall not exceed the standards set forth" }] }],
+    worded := [none, some 0, some 6] }
+
+noncomputable def c_s420_105 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.105»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.105», "", none⟩, rules := [{ kind := .duty, who := "existing source subject to this subpart", what := "comply with 40 CFR part 403 and achieve pretreatment standards", exc := ["provided in 40 CFR 403.7 and 403.13"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s403.13», "", none⟩], quote := "any existing source subject to this subpart" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.105», "a", some 0⟩, rules := [{ kind := .effect, who := "existing source cold rolling operations", what := "standards for cold rolling pollutants as specified in table", quote := "Cold rolling—(1) Recirculation—single stand." }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.105», "b", some 6⟩, rules := [{ kind := .effect, who := "existing source cold worked pipe and tube mills", what := "standards for cold worked pipe and tube pollutants as specified", quote := "Cold worked pipe and tube mills—(1) Using water." }] }],
+    worded := [none, some 0, some 6] }
+
+noncomputable def c_s420_106 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.106»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.106», "", none⟩, rules := [{ kind := .duty, who := "new source subject to this subpart", what := "comply with 40 CFR part 403 and achieve pretreatment standards", exc := ["provided in 40 CFR 403.7"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩], quote := "any new source subject to this subpart" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.106», "a", some 0⟩, rules := [{ kind := .effect, who := "new source cold rolling operations", what := "standards for cold rolling pollutants as specified in table", quote := "Cold rolling—(1) Recirculation—single stand." }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.106», "b", some 6⟩, rules := [{ kind := .effect, who := "new source cold worked pipe and tube mills", what := "standards for cold worked pipe and tube pollutants as specified", quote := "Cold worked pipe and tube mills—(1) Using water." }] }],
+    worded := [none, some 0, some 6] }
+
+noncomputable def c_s420_107 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.107»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.107», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to this subpart", what := "achieve BCT effluent limitations", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "any existing point source subject to this subpart" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.107», "a", some 0⟩, rules := [{ kind := .effect, who := "existing cold rolling mills", what := "BCT limitations for cold rolling mills as specified in table", quote := "Cold rolling mills—(1) Recirculation—single stand." }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.107», "b", some 6⟩, rules := [{ kind := .effect, who := "existing cold worked pipe and tube", what := "BCT limitations for cold worked pipe and tube as specified", quote := "Cold worked pipe and tube—(1) Using water." }] }],
+    worded := [none, some 0, some 6] }
+
+noncomputable def c_s420_11 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.11», "a", some 0⟩, rules := [{ kind := .definition, who := "product", what := "production of coke plus coke breeze", scope := "cokemaking subcategory", quote := "product means the production of coke" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.11», "b", some 1⟩, rules := [{ kind := .definition, who := "by-product cokemaking", what := "coal heating to produce metallurgical coke and recover gas/liquid by-products", quote := "by-product cokemaking means operations in which" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.11», "c", some 2⟩, rules := [{ kind := .definition, who := "cokemaking—non-recovery", what := "cokemaking operations for metallurgical coke production without recovery of by-products", quote := "cokemaking—non-recovery means cokemaking operations for" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.11», "d", some 3⟩, rules := [{ kind := .definition, who := "coke", what := "processed coal serving as basic fuel for iron ore smelting", refs := [⟨UsLaw.Cfr.T40.«s420.11», "d/1", some 4⟩, ⟨UsLaw.Cfr.T40.«s420.11», "d/2", some 5⟩], quote := "coke means a processed form of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.11», "d/1", some 4⟩, rules := [{ kind := .definition, who := "foundry coke", what := "coke produced for foundry operations", quote := "foundry coke means coke produced for" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.11», "d/2", some 5⟩, rules := [{ kind := .definition, who := "furnace coke", what := "coke produced for blast furnace operations", quote := "furnace coke means coke produced for" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.11», "e", some 6⟩, rules := [{ kind := .definition, who := "merchant coke plant", what := "by-product cokemaking operations providing over fifty percent coke to non-blast-furnace operations", quote := "merchant coke plant means by-product cokemaking" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.11», "f", some 7⟩, rules := [{ kind := .definition, who := "iron and steel coke plant", what := "by-product cokemaking operations other than those at merchant coke plants", refs := [⟨UsLaw.Cfr.T40.«s420.11», "e", some 6⟩], quote := "iron and steel coke plant means" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.11», "g", some 8⟩, rules := [{ kind := .definition, who := "coke oven gas wet desulfurization system", what := "systems removing sulfur from coke oven gas and generating process wastewater", quote := "coke oven gas wet desulfurization system" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.11», "h", some 9⟩, rules := [{ kind := .definition, who := "coke breeze", what := "fine coke particles", quote := "coke breeze means fine coke particles" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.11», "i", some 10⟩, rules := [{ kind := .definition, who := "indirect ammonia recovery system", what := "systems recovering ammonium hydroxide as by-product from gases and liquors", quote := "indirect ammonia recovery system means those" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.11», "j", some 11⟩, rules := [{ kind := .definition, who := "iron and steel", what := "by-product cokemaking operations other than merchant cokemaking operations", refs := [⟨UsLaw.Cfr.T40.«s420.11», "k", some 12⟩], quote := "iron and steel means those by-product" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.11», "k", some 12⟩, rules := [{ kind := .definition, who := "merchant", what := "by-product cokemaking operations providing over fifty percent coke to non-blast-furnace operations", quote := "merchant means those by-product cokemaking" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.11», "l", some 13⟩, rules := [{ kind := .definition, who := "O&G (as HEM)", what := "total recoverable oil and grease measured as n-hexane extractable material", quote := "O&G (as HEM) means total" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.11», "m", some 14⟩, rules := [{ kind := .definition, who := "wet desulfurization system", what := "systems removing sulfur compounds from coke oven gases and producing wastewater", quote := "wet desulfurization system means those systems" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s420_110 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.110»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.110», "", none⟩, rules := [{ kind := .effect, who := "provisions of this subpart", what := "apply to discharges and POTW introductions from alkaline cleaning operations", quote := "The provisions of this subpart are applicable" }] }],
+    worded := [none] }
+
+noncomputable def c_s420_111 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.111»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.111», "a", some 0⟩, rules := [{ kind := .definition, who := "batch", what := "alkaline cleaning operations processing steel products in discrete batches or bundles", quote := "batch means those alkaline cleaning operations" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.111», "b", some 1⟩, rules := [{ kind := .definition, who := "continuous", what := "alkaline cleaning operations processing steel products other than discrete batches", quote := "continuous means those alkaline cleaning operations" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s420_112 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.112»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.112», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to this subpart", what := "achieve BPT effluent limitations", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "any existing point source subject to this subpart" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.112», "a", some 0⟩, rules := [{ kind := .effect, who := "existing batch alkaline cleaning operations", what := "BPT effluent limitations as specified in table", quote := "Batch. Subpart K Pollutant or pollutant property" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.112», "b", some 1⟩, rules := [{ kind := .effect, who := "existing continuous alkaline cleaning operations", what := "BPT effluent limitations as specified in table", quote := "Continuous. Subpart K Pollutant or pollutant property" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s420_113 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.113»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.113», "", none⟩, rules := [{ kind := .purpose, who := "the Agency", what := "not promulgating more stringent BAT limitations for alkaline cleaning wastewaters", quote := "the Agency is not promulgating more stringent" }] }],
+    worded := [none] }
+
+noncomputable def c_s420_114 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.114»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.114», "", none⟩, rules := [{ kind := .prohibition, who := "any new source subject to this subpart", what := "discharge wastewater pollutants exceeding standards", quote := "The discharge of wastewater pollutants from any new" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.114», "a", some 0⟩, rules := [{ kind := .effect, who := "new source alkaline cleaning operations", what := "NSPS standards as specified in table", quote := "Batch and continuous. Subpart K Pollutant" }] }],
+    worded := [none, some 0] }
+
+noncomputable def c_s420_115 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.115»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.115», "", none⟩, rules := [{ kind := .duty, who := "existing source subject to this subpart", what := "comply with 40 CFR part 403", quote := "any existing source subject to this subpart" }] }],
+    worded := [none] }
+
+noncomputable def c_s420_116 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.116»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.116», "", none⟩, rules := [{ kind := .duty, who := "new source subject to this subpart", what := "comply with 40 CFR part 403", quote := "any new source subject to this subpart" }] }],
+    worded := [none] }
+
+noncomputable def c_s420_117 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.117»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.117», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to this subpart", what := "achieve BCT effluent limitations", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "any existing point source subject to this subpart" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.117», "a", some 0⟩, rules := [{ kind := .effect, who := "existing batch alkaline cleaning operations", what := "BCT effluent limitations as specified in table", quote := "Batch. Subpart K Pollutant or pollutant property" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.117», "b", some 1⟩, rules := [{ kind := .effect, who := "existing continuous alkaline cleaning operations", what := "BCT effluent limitations as specified in table", quote := "Continuous. Subpart K Pollutant or pollutant property" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s420_12 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.12»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.12», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.12», "a", some 0⟩, rules := [{ kind := .duty, who := "existing point source", what := "achieve specified BPT daily and 30-day effluent limitations", exc := ["provided in 40 CFR 125.30 through 125.32"], scope := "by-product cokemaking—iron and steel", refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "must achieve the following effluent limitations" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.12», "a/1", some 1⟩, rules := [{ kind := .effect, who := "existing point source", what := "increased loadings allowed up to 11 percent for wet desulfurization", cond := ["systems generate increased effluent volume"], amt := "11 percent", refs := [⟨UsLaw.Cfr.T40.«s420.12», "a", some 0⟩], quote := "Increased loadings, not to exceed 11" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.12», "a/2", some 2⟩, rules := [{ kind := .effect, who := "existing point source", what := "increased loadings allowed up to 27 percent for indirect ammonia recovery", cond := ["systems generate increased effluent volume"], amt := "27 percent", refs := [⟨UsLaw.Cfr.T40.«s420.12», "a", some 0⟩], quote := "Increased loadings, not to exceed 27" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.12», "b", some 3⟩, rules := [{ kind := .duty, who := "existing point source", what := "achieve specified BPT daily and 30-day effluent limitations", exc := ["provided in 40 CFR 125.30 through 125.32"], scope := "by-product cokemaking—merchant", refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "must achieve the following effluent limitations" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.12», "b/1", some 4⟩, rules := [{ kind := .effect, who := "existing point source", what := "increased loadings allowed up to 10 percent for wet desulfurization", cond := ["systems generate increased effluent volume"], amt := "10 percent", refs := [⟨UsLaw.Cfr.T40.«s420.12», "b", some 3⟩], quote := "Increased loadings, not to exceed 10" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.12», "b/2", some 5⟩, rules := [{ kind := .effect, who := "existing point source", what := "increased loadings allowed up to 25 percent for indirect ammonia recovery", cond := ["systems generate increased effluent volume"], amt := "25 percent", refs := [⟨UsLaw.Cfr.T40.«s420.12», "b", some 3⟩], quote := "Increased loadings, not to exceed 25" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.12», "c", some 6⟩, rules := [{ kind := .prohibition, who := "existing point source", what := "discharge process wastewater pollutants to waters of the U.S.", exc := ["provided in 40 CFR 125.30 through 125.32"], scope := "cokemaking—non-recovery", refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "no discharge of process wastewater pollutants" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s420_120 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.120»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.120», "a", some 0⟩, rules := [{ kind := .effect, who := "provisions of this subpart", what := "apply to discharges and POTW introductions from hot coating operations", quote := "The provisions of this subpart are applicable" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.120», "b", some 1⟩, rules := [{ kind := .exemption, who := "hot coating operations achieving more stringent zinc discharge levels", what := "BPT and BAT limitations for zinc not applicable", refs := [⟨UsLaw.Cfr.T40.«s420.122», "", none⟩, ⟨UsLaw.Cfr.T40.«s420.123», "", none⟩, ⟨UsLaw.Cfr.T40.«s420.03», "", none⟩], quote := "The BPT and BAT limitations for zinc" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s420_121 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.121»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.121», "a", some 0⟩, rules := [{ kind := .definition, who := "galvanizing", what := "coating steel products with zinc by hot dip process and related operations", quote := "galvanizing means coating steel products with zinc" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.121», "b", some 1⟩, rules := [{ kind := .definition, who := "terne coating", what := "coating steel products with terne metal by hot dip process and related", quote := "terne coating means coating steel products" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.121», "c", some 2⟩, rules := [{ kind := .definition, who := "other coatings", what := "coating steel products with metals other than zinc or terne metal", quote := "other coatings means coating steel products" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.121», "d", some 3⟩, rules := [{ kind := .definition, who := "fume scrubber", what := "wet air pollution control devices removing fumes from hot coating operations", quote := "fume scrubber means wet air pollution control" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.121», "e", some 4⟩, rules := [{ kind := .definition, who := "strip, sheet, and miscellaneous products", what := "steel products other than wire products and fasteners", quote := "strip, sheet, and miscellaneous products means" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.121», "f", some 5⟩, rules := [{ kind := .definition, who := "wire products and fasteners", what := "steel wire, products manufactured from steel wire, and steel fasteners", quote := "wire products and fasteners means steel wire" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s420_122 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.122»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.122», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to this subpart", what := "achieve BPT effluent limitations", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "any existing point source subject to this subpart" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.122», "a", some 0⟩, rules := [{ kind := .effect, who := "existing strip, sheet, and miscellaneous products coating", what := "BPT effluent limitations as specified in table", quote := "Galvanizing, terne coating, and other coatings" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.122», "b", some 3⟩, rules := [{ kind := .effect, who := "existing wire products and fasteners coating", what := "BPT effluent limitations as specified in table", quote := "Galvanizing and other coatings—(1) Wire products" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.122», "c", some 6⟩, rules := [{ kind := .effect, who := "each fume scrubber associated with coating operations", what := "BPT effluent limitations as specified in table", quote := "Fume scrubbers. Subpart L Pollutant or" }] }],
+    worded := [none, some 0, some 3, some 6] }
+
+noncomputable def c_s420_123 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.123»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.123», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to this subpart", what := "achieve BAT effluent limitations", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "any existing point source subject to this subpart" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.123», "a", some 0⟩, rules := [{ kind := .effect, who := "existing strip, sheet, and miscellaneous products scrubbers", what := "BAT effluent limitations as specified in table", quote := "Galvanizing, terne coating and other coatings" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.123», "b", some 3⟩, rules := [{ kind := .effect, who := "existing wire products and fasteners coating", what := "BAT effluent limitations as specified in table", quote := "Galvanizing and other coatings—(1) Wire products" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.123», "c", some 6⟩, rules := [{ kind := .effect, who := "each fume scrubber associated with coating operations", what := "BAT effluent limitations as specified in table", quote := "Fume scrubbers. Subpart L Pollutant or" }] }],
+    worded := [none, some 0, some 3, some 6] }
+
+noncomputable def c_s420_124 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.124»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.124», "", none⟩, rules := [{ kind := .prohibition, who := "any new source subject to this subpart", what := "discharge wastewater pollutants exceeding standards", quote := "The discharge of wastewater pollutants from any new" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.124», "a", some 0⟩, rules := [{ kind := .effect, who := "new source strip, sheet, and miscellaneous products coating", what := "NSPS standards as specified in table", quote := "Galvanizing, terne coating and other coatings" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.124», "b", some 3⟩, rules := [{ kind := .effect, who := "new source wire products and fasteners coating", what := "NSPS standards as specified in table", quote := "Galvanizing and other coatings—(1) Wire products" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.124», "c", some 6⟩, rules := [{ kind := .effect, who := "each fume scrubber associated with coating operations", what := "NSPS standards as specified in table", quote := "Fume scrubbers. Subpart L New source" }] }],
+    worded := [none, some 0, some 3, some 6] }
+
+noncomputable def c_s420_125 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.125»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.125», "", none⟩, rules := [{ kind := .duty, who := "existing source subject to this subpart", what := "achieve pretreatment standards for existing sources", exc := ["provided in 40 CFR 403.7", "provided in 40 CFR 403.13"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s403.13», "", none⟩], quote := "any existing source subject to this subpart" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.125», "a", some 0⟩, rules := [{ kind := .duty, who := "existing source subject to this subpart", what := "comply with PSES for strip, sheet, and miscellaneous products", scope := "/us/cfr/t40/s420.125/a", quote := "Galvanizing, terne coating and other coatings" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.125», "b", some 3⟩, rules := [{ kind := .duty, who := "existing source subject to this subpart", what := "comply with PSES for wire products and fasteners", scope := "/us/cfr/t40/s420.125/b", quote := "Galvanizing and other coatings" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.125», "c", some 6⟩, rules := [{ kind := .duty, who := "existing source subject to this subpart", what := "comply with PSES for fume scrubbers", scope := "/us/cfr/t40/s420.125/c", quote := "Fume scrubbers. Subpart L Pollutant or" }] }],
+    worded := [none, some 0, some 3, some 6] }
+
+noncomputable def c_s420_126 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.126»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.126», "", none⟩, rules := [{ kind := .duty, who := "new source subject to this subpart", what := "achieve pretreatment standards for new sources", exc := ["provided in 40 CFR 403.7"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩], quote := "any new source subject to this subpart" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.126», "a", some 0⟩, rules := [{ kind := .duty, who := "new source subject to this subpart", what := "comply with PSNS for strip, sheet, and miscellaneous products", scope := "/us/cfr/t40/s420.126/a", quote := "Galvanizing, terne coatings and other coatings" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.126», "b", some 3⟩, rules := [{ kind := .duty, who := "new source subject to this subpart", what := "comply with PSNS for wire products and fasteners", scope := "/us/cfr/t40/s420.126/b", quote := "Galvanizing and other coatings" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.126», "c", some 6⟩, rules := [{ kind := .duty, who := "new source subject to this subpart", what := "comply with PSNS for fume scrubbers", scope := "/us/cfr/t40/s420.126/c", quote := "Fume scrubbers. Subpart L Pollutant or" }] }],
+    worded := [none, some 0, some 3, some 6] }
+
+noncomputable def c_s420_127 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.127»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.127», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to this subpart", what := "achieve effluent limitations representing BCT", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "any existing point source subject to this" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.127», "a", some 0⟩, rules := [{ kind := .duty, who := "existing point source subject to this subpart", what := "comply with BCT for strip, sheet, and miscellaneous products", scope := "/us/cfr/t40/s420.127/a", quote := "Galvanizing, terne coating, and other coatings" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.127», "b", some 3⟩, rules := [{ kind := .duty, who := "existing point source subject to this subpart", what := "comply with BCT for wire products and fasteners", scope := "/us/cfr/t40/s420.127/b", quote := "Galvanizing and other coatings" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.127», "c", some 6⟩, rules := [{ kind := .duty, who := "existing point source subject to this subpart", what := "comply with BCT for fume scrubbers", scope := "/us/cfr/t40/s420.127/c", quote := "Fume scrubbers. Subpart LBAT Effluent Limitations" }] }],
+    worded := [none, some 0, some 3, some 6] }
+
+noncomputable def c_s420_13 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.13»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.13», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.13», "a", some 0⟩, rules := [{ kind := .duty, who := "existing point source", what := "achieve specified BAT daily and monthly average effluent limitations", exc := ["provided in 40 CFR 125.30 through 125.32"], scope := "by-product cokemaking", refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "must achieve the following effluent limitations" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.13», "a/1", some 1⟩, rules := [{ kind := .effect, who := "existing point source", what := "increased loadings provided up to 13.3 percent for wet desulfurization", cond := ["systems generate process wastewaters"], amt := "13.3 percent", refs := [⟨UsLaw.Cfr.T40.«s420.13», "a", some 0⟩], quote := "Increased loadings, not to exceed 13.3" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.13», "a/2", some 2⟩, rules := [{ kind := .effect, who := "existing point source", what := "increased loadings provided for other wet APC, tar, and remediation", cond := ["systems generate wastewater co-treated with cokemaking wastewater"], refs := [⟨UsLaw.Cfr.T40.«s420.13», "a", some 0⟩], quote := "Increased loadings shall be provided for" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.13», "a/3", some 3⟩, rules := [{ kind := .effect, who := "existing point source", what := "increased loadings provided up to 44.2 percent for biological optimization", amt := "44.2 percent", refs := [⟨UsLaw.Cfr.T40.«s420.13», "a", some 0⟩], quote := "Increased loadings, not to exceed 44.2" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.13», "b", some 4⟩, rules := [{ kind := .prohibition, who := "existing point source", what := "discharge process wastewater pollutants to waters of the U.S.", scope := "cokemaking—non-recovery", quote := "no discharge of process wastewater pollutants" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s420_130 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.130»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.130», "", none⟩, rules := [{ kind := .effect, who := "this subpart", what := "applies to direct-reduced iron, briquetting, and forging operations", quote := "The provisions of this subpart are applicable" }] }],
+    worded := [none] }
+
+noncomputable def c_s420_131 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.131»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.131», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.131», "a", some 0⟩, rules := [{ kind := .definition, who := "briquetting operations", what := "hot or cold process agglomerating iron-bearing materials into lumps", quote := "The term briquetting operations means" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.131», "b", some 1⟩, rules := [{ kind := .definition, who := "direct-reduced iron (DRI)", what := "iron produced by reduction of iron ore using gaseous/solid reactants", quote := "The term direct-reduced iron (DRI) means" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.131», "c", some 2⟩, rules := [{ kind := .definition, who := "forging", what := "hot-working of heated steel shapes by hammering or hydraulic presses", quote := "The term forging means the hot-working of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.131», "d", some 3⟩, rules := [{ kind := .definition, who := "product", what := "amount in tons of briquettes manufactured by agglomeration processes", scope := "briquetting operations", quote := "For briquetting operations, the term product means" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.131», "e", some 4⟩, rules := [{ kind := .definition, who := "product", what := "amount of direct reduced iron and sold fines produced commercially", scope := "direct reduced iron (DRI)", quote := "For direct reduced iron (DRI), the term" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.131», "f", some 5⟩, rules := [{ kind := .definition, who := "product", what := "tons of finished steel forgings produced by hot working", scope := "forging", quote := "For forging, the term product means the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.131», "g", some 6⟩, rules := [{ kind := .definition, who := "O&G (as HEM)", what := "total recoverable oil & grease measured as n-hexane extractable materials", quote := "The term O&G (as HEM) means" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s420_132 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.132»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.132», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to this subpart", what := "achieve effluent limitations representing BPT for each applicable segment", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "any existing point source subject to this" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.132», "a", some 0⟩, rules := [{ kind := .duty, who := "existing point source subject to this subpart", what := "comply with direct-reduced iron BPT limitations", scope := "/us/cfr/t40/s420.132/a", quote := "Direct-reduced iron. Subpart M—Effluent Limitations (BPT)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.132», "b", some 1⟩, rules := [{ kind := .duty, who := "existing point source subject to this subpart", what := "comply with forging operations BPT limitations", scope := "/us/cfr/t40/s420.132/b", quote := "Forging operations. Subpart M—Effluent Limitations (BPT)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.132», "c", some 2⟩, rules := [{ kind := .prohibition, who := "existing point source subject to this subpart", what := "discharge process wastewater pollutants to waters of the U.S.", scope := "briquetting", quote := "There shall be no discharge of process" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s420_133 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.133»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.133», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to this subpart", what := "achieve effluent limitations representing BAT", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "any existing point source subject to this" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.133», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.133», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.133», "c", some 2⟩, rules := [{ kind := .prohibition, who := "existing point source subject to this subpart", what := "discharge process wastewater pollutants", scope := "briquetting", quote := "There shall be no discharge of process" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s420_134 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.134»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.134», "", none⟩, rules := [{ kind := .duty, who := "new source subject to this subpart", what := "achieve new source performance standards as applicable", quote := "New sources subject to this subpart must" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.134», "a", some 0⟩, rules := [{ kind := .duty, who := "new source subject to this subpart", what := "comply with direct-reduced iron NSPS limitations", scope := "/us/cfr/t40/s420.134/a", quote := "Direct-reduced iron. Subpart M—New Source" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.134», "b", some 1⟩, rules := [{ kind := .duty, who := "new source subject to this subpart", what := "comply with forging operations NSPS limitations", scope := "/us/cfr/t40/s420.134/b", quote := "Forging operations. Subpart M—New Source" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.134», "c", some 2⟩, rules := [{ kind := .prohibition, who := "new source subject to this subpart", what := "discharge process wastewater pollutants to waters of the U.S.", scope := "briquetting", quote := "There shall be no discharge of process" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s420_135 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.135»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.135», "", none⟩, rules := [{ kind := .duty, who := "existing source subject to this subpart", what := "comply with 40 CFR part 403 and achieve PSES", exc := ["provided in 40 CFR 403.7", "provided in 40 CFR 403.13"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s403.13», "", none⟩], quote := "any existing source subject to this subpart" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.135», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.135», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.135», "c", some 2⟩, rules := [{ kind := .prohibition, who := "existing source subject to this subpart", what := "discharge process wastewater pollutants to POTWs", scope := "briquetting", quote := "There shall be no discharge of process" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s420_136 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.136»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.136», "", none⟩, rules := [{ kind := .duty, who := "new source subject to this subpart", what := "comply with 40 CFR part 403 and achieve PSNS", exc := ["provided in 40 CFR 403.7"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩], quote := "any new source subject to this subpart" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.136», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.136», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.136», "c", some 2⟩, rules := [{ kind := .prohibition, who := "new source subject to this subpart", what := "discharge process wastewater pollutants to POTWs", scope := "briquetting", quote := "There shall be no discharge of process" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s420_137 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.137»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.137», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to this subpart", what := "achieve BCT limitations specified for conventional pollutants in § 420.132", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩, ⟨UsLaw.Cfr.T40.«s420.132», "", none⟩, ⟨UsLaw.Cfr.T40.«s401.16», "", none⟩], quote := "any existing point source subject to this" }] }],
+    worded := [none] }
+
+noncomputable def c_s420_14 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.14»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.14», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.14», "a/1", some 1⟩, rules := [{ kind := .duty, who := "new source discharging between 1992 and 2002", what := "achieve prior NSPS until 40 CFR 122.29(d)(1) expiration, then 420.13(a) limits", refs := [⟨UsLaw.Cfr.T40.«s122.29», "d/1", some 27⟩, ⟨UsLaw.Cfr.T40.«s420.13», "a", some 0⟩], quote := "must continue to achieve the standards" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.14», "a/2", some 2⟩, rules := [{ kind := .duty, who := "new source commencing construction after November 18, 2002", what := "achieve specified NSPS daily and monthly average standards", when := "commenced construction after November 18, 2002", scope := "by-product cokemaking", quote := "standards apply with respect to each" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.14», "a/2/A", some 3⟩, rules := [{ kind := .effect, who := "new source", what := "increased loadings provided up to 13.3 percent for wet desulfurization", cond := ["systems generate process wastewaters"], amt := "13.3 percent", refs := [⟨UsLaw.Cfr.T40.«s420.14», "a/2", some 2⟩], quote := "Increased loadings, not to exceed 13.3" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.14», "a/2/B", some 4⟩, rules := [{ kind := .effect, who := "new source", what := "increased loadings provided for other wet APC, tar, and remediation", cond := ["systems generate wastewater co-treated with cokemaking wastewater"], refs := [⟨UsLaw.Cfr.T40.«s420.14», "a/2", some 2⟩], quote := "Increased loadings shall be provided for" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.14», "a/2/C", some 5⟩, rules := [{ kind := .effect, who := "new source", what := "increased loadings provided up to 44.2 percent for biological optimization", amt := "44.2 percent", refs := [⟨UsLaw.Cfr.T40.«s420.14», "a/2", some 2⟩], quote := "Increased loadings, not to exceed 44.2" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.14», "b", some 6⟩, rules := [{ kind := .prohibition, who := "new source", what := "discharge process wastewater pollutants to waters of the U.S.", scope := "cokemaking—non-recovery", quote := "no discharge of process wastewater pollutants" }] }],
+    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s420_15 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.15»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.15», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.15», "a", some 0⟩, rules := [{ kind := .duty, who := "existing source introducing pollutants into POTW", what := "achieve specified PSES daily and monthly average standards", exc := ["provided in 40 CFR 403.7 and 403.13"], scope := "by-product cokemaking", refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s403.13», "", none⟩], quote := "must achieve the following pretreatment standards" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.15», "a/1", some 1⟩, rules := [{ kind := .effect, who := "existing source", what := "increased loadings provided up to 13.3 percent for wet desulfurization", cond := ["systems generate process wastewaters"], amt := "13.3 percent", refs := [⟨UsLaw.Cfr.T40.«s420.15», "a", some 0⟩], quote := "Increased loadings, not to exceed 13.3" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.15», "a/2", some 2⟩, rules := [{ kind := .effect, who := "existing source", what := "increased loadings provided for other wet APC, tar, and remediation", cond := ["systems generate wastewater co-treated with cokemaking wastewater"], refs := [⟨UsLaw.Cfr.T40.«s420.15», "a", some 0⟩], quote := "Increased loadings shall be provided for" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.15», "a/3", some 3⟩, rules := [{ kind := .effect, who := "existing source", what := "increased loadings provided up to 44.2 percent for biological optimization", amt := "44.2 percent", refs := [⟨UsLaw.Cfr.T40.«s420.15», "a", some 0⟩], quote := "Increased loadings, not to exceed 44.2" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.15», "b", some 4⟩, rules := [{ kind := .prohibition, who := "existing source", what := "discharge process wastewater pollutants to POTWs", scope := "cokemaking—non-recovery", quote := "no discharge of process wastewater pollutants" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s420_16 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.16»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.16», "", none⟩, rules := [{ kind := .duty, who := "new source subject to subpart A", what := "comply with 40 CFR 403 and achieve PSNS", exc := ["/us/cfr/t40/s403.7"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩], quote := "must comply with 40 CFR part 403" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.16», "a/1", some 1⟩, rules := [{ kind := .duty, who := "new source discharging Nov 18 1992-Nov 18 2002", what := "achieve July 1 2001 standards then 420.15(a) standards", refs := [⟨UsLaw.Cfr.T40.«s420.15», "a", some 0⟩], quote := "must continue to achieve the standards specified" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.16», "a/2", some 2⟩, rules := [{ kind := .duty, who := "new source commencing construction after Nov 18 2002", what := "achieve specified cokemaking PSNS", exc := ["/us/cfr/t40/s403.7"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s420.02», "s", some 18⟩], quote := "following standards apply with respect to each" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.16», "a/2/A", some 3⟩, rules := [{ kind := .right, who := "by-product cokemaking new source", what := "increased loadings up to 13.3 percent for desulfurization", amt := "<= 13.3%", quote := "Increased loadings, not to exceed 13.3 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.16», "a/2/B", some 4⟩, rules := [{ kind := .right, who := "by-product cokemaking new source", what := "increased loadings for other wet air pollution systems", quote := "Increased loadings shall be provided for process" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.16», "a/2/C", some 5⟩, rules := [{ kind := .right, who := "by-product cokemaking new source", what := "increased loadings up to 44.2 percent for biological systems", amt := "<= 44.2%", quote := "Increased loadings, not to exceed 44.2 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.16», "b", some 6⟩, rules := [{ kind := .prohibition, who := "new source commencing construction after Nov 18 2002", what := "discharge process wastewater pollutants to POTWs", exc := ["/us/cfr/t40/s403.7"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩], quote := "There shall be no discharge of process" }] }],
+    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s420_17 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.17»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.17», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to subpart A", what := "achieve specified BCT effluent limitations", exc := ["/us/cfr/t40/s125.30, /us/cfr/t40/s125.31, /us/cfr/t40/s125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "must achieve the following effluent limitations representing" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.17», "a", some 0⟩, rules := [{ kind := .duty, who := "iron and steel by-product cokemaking source", what := "achieve specified BCT effluent limitations for TSS, O&G, pH", quote := "By-product cokemaking—iron and steel." }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.17», "a/1", some 1⟩, rules := [{ kind := .permission, who := "iron and steel by-product coke plant", what := "increase loadings up to 11 percent for wet desulfurization", amt := "<= 11%", quote := "Increased loadings, not to exceed 11 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.17», "a/2", some 2⟩, rules := [{ kind := .permission, who := "iron and steel by-product coke plant", what := "increase loadings up to 27 percent for indirect ammonia", amt := "<= 27%", quote := "Increased loadings, not to exceed 27 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.17», "b", some 3⟩, rules := [{ kind := .duty, who := "merchant by-product cokemaking source", what := "achieve specified BCT effluent limitations for TSS, O&G, pH", quote := "By-product cokemaking—merchant." }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.17», "b/1", some 4⟩, rules := [{ kind := .permission, who := "merchant by-product coke plant", what := "increase loadings up to 10 percent for wet desulfurization", amt := "<= 10%", quote := "Increased loadings, not to exceed 10 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.17», "b/2", some 5⟩, rules := [{ kind := .permission, who := "merchant by-product coke plant", what := "increase loadings up to 25 percent for indirect ammonia", amt := "<= 25%", quote := "Increased loadings, not to exceed 25 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.17», "c", some 6⟩, rules := [{ kind := .prohibition, who := "existing point source subject to segment", what := "discharge process wastewater pollutants to waters of US", exc := ["/us/cfr/t40/s125.30, /us/cfr/t40/s125.31, /us/cfr/t40/s125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "There shall be no discharge of process" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s420_18 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.18»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.18», "", none⟩, rules := [{ kind := .duty, who := "existing source subject to subpart A", what := "comply with 420.15 PSES not later than October 17 2005", when := "<= 2005-10-17", refs := [⟨UsLaw.Cfr.T40.«s420.15», "", none⟩], quote := "Compliance with the pretreatment standards for existing" }] }],
+    worded := [none] }
+
+noncomputable def c_s420_20 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.20»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.20», "", none⟩, rules := [{ kind := .purpose, who := "EPA", what := "provisions apply to sintering operations discharges and indirect discharges", quote := "The provisions of this subpart are applicable" }] }],
+    worded := [none] }
+
+noncomputable def c_s420_21 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.21»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.21», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.21», "a", some 0⟩, rules := [{ kind := .definition, who := "product", what := "sinter agglomerated from iron-bearing materials", scope := "sintering subcategory", quote := "product means sinter agglomerated from iron-bearing" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.21», "b", some 1⟩, rules := [{ kind := .definition, who := "dry air pollution control system", what := "emission control system utilizing filters to remove fines", quote := "dry air pollution control system means an emission" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.21», "c", some 2⟩, rules := [{ kind := .definition, who := "minimum level (ML)", what := "level giving recognizable signals and acceptable calibration point", quote := "minimum level (ML) means the level" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.21», "d", some 3⟩, rules := [{ kind := .definition, who := "pg/L", what := "picograms per liter", quote := "pg/L means picograms per liter" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.21», "e", some 4⟩, rules := [{ kind := .definition, who := "sintering", what := "process agglomerating iron-bearing materials into small pellets", quote := "sintering means a process for agglomerating iron-bearing" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.21», "f", some 5⟩, rules := [{ kind := .definition, who := "wet air pollution control system", what := "emission control system that utilizes water to clean gases", quote := "wet air pollution control system means an emission" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s420_22 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.22»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.22», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to subpart B", what := "achieve specified BPT effluent limitations", exc := ["/us/cfr/t40/s125.30, /us/cfr/t40/s125.31, /us/cfr/t40/s125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "must achieve the following effluent limitations representing" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.22», "a", some 0⟩, rules := [{ kind := .duty, who := "wet air sintering point source", what := "achieve specified BPT limitations for TSS, O&G, pH", quote := "following table presents BPT limitations for sintering" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.22», "b", some 1⟩, rules := [{ kind := .prohibition, who := "dry air sintering point source", what := "discharge process wastewater pollutants to waters of the US", quote := "There shall be no discharge of process" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s420_23 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.23»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.23», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to subpart B", what := "achieve specified BAT effluent limitations", exc := ["/us/cfr/t40/s125.30, /us/cfr/t40/s125.31, /us/cfr/t40/s125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "must achieve the following effluent limitations representing" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.23», "a", some 0⟩, rules := [{ kind := .duty, who := "wet air sintering point source", what := "achieve specified BAT effluent limitations", quote := "following table presents BAT limitations for sintering" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.23», "b", some 1⟩, rules := [{ kind := .prohibition, who := "dry air sintering point source", what := "discharge process wastewater pollutants to waters of the US", quote := "There shall be no discharge of process" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s420_24 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.24»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.24», "", none⟩, rules := [{ kind := .duty, who := "new source subject to subpart B", what := "achieve applicable new source performance standards", quote := "New sources subject to this subpart must" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.24», "a", some 0⟩, rules := [{ kind := .duty, who := "new source discharging Nov 18 1992-Nov 18 2002", what := "achieve 2001 NSPS and eventually 420.23 2,3,7,8-TCDF limits", refs := [⟨UsLaw.Cfr.T40.«s122.29», "d/1", some 27⟩, ⟨UsLaw.Cfr.T40.«s420.23», "", none⟩], quote := "must continue to achieve the applicable standards" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.24», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.24», "b/1", some 2⟩, rules := [{ kind := .duty, who := "wet air sintering source constructed after Nov 18 2002", what := "achieve specified NSPS effluent limitations", quote := "following table presents NSPS for sintering operations" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.24», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "dry air sintering source constructed after Nov 18 2002", what := "discharge process wastewater pollutants to waters of the US", quote := "There shall be no discharge of process" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s420_25 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.25»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.25», "", none⟩, rules := [{ kind := .duty, who := "existing source subject to subpart B", what := "comply with 40 CFR 403 and achieve PSES", exc := ["/us/cfr/t40/s403.7, /us/cfr/t40/s403.13"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s403.13», "", none⟩], quote := "must comply with 40 CFR part 403" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.25», "a", some 0⟩, rules := [{ kind := .duty, who := "wet air sintering indirect discharger", what := "achieve specified PSES pretreatment standards", refs := [⟨UsLaw.Cfr.T40.«s420.02», "s", some 18⟩], quote := "following table presents PSES for sintering operations" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.25», "b", some 1⟩, rules := [{ kind := .prohibition, who := "dry air sintering indirect discharger", what := "discharge process wastewater pollutants to POTWs", quote := "There shall be no discharge of process" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s420_26 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.26»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.26», "", none⟩, rules := [{ kind := .duty, who := "new source subject to subpart B", what := "comply with 40 CFR 403 and achieve PSNS", exc := ["/us/cfr/t40/s403.7"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩], quote := "must comply with 40 CFR part 403" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.26», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.26», "a/1", some 1⟩, rules := [{ kind := .duty, who := "wet air source discharging Nov 18 1992-Nov 18 2002", what := "achieve 2001 standards then 420.25 standard for 2,3,7,8-TCDF", refs := [⟨UsLaw.Cfr.T40.«s420.25», "", none⟩], quote := "must continue to achieve the standards specified" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.26», "a/2", some 2⟩, rules := [{ kind := .duty, who := "wet air source commencing construction after Nov 18 2002", what := "achieve specified PSNS pretreatment standards", exc := ["/us/cfr/t40/s403.7"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s420.02», "s", some 18⟩], quote := "following table presents PSNS for sintering operations" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.26», "b", some 3⟩, rules := [{ kind := .prohibition, who := "dry air sintering new source", what := "discharge process wastewater pollutants to POTWs", quote := "There shall be no discharge of process" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s420_28 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.28»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.28», "", none⟩, rules := [{ kind := .duty, who := "existing source subject to subpart B", what := "comply with 420.25(a) 2,3,7,8-TCDF PSES by October 17 2005", when := "<= 2005-10-17", refs := [⟨UsLaw.Cfr.T40.«s420.25», "a", some 0⟩], quote := "Compliance with the pretreatment standards for 2,3,7,8-TCDF" }] }],
+    worded := [none] }
+
+noncomputable def c_s420_29 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.29»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.29», "a", some 0⟩, rules := [{ kind := .duty, who := "sintering direct discharger", what := "monitor 2,3,7,8-TCDF compliance prior to mixing specified wastewaters", refs := [⟨UsLaw.Cfr.T40.«s122.44», "i/1/i", some 49⟩, ⟨UsLaw.Cfr.T40.«s122.45», "h", some 39⟩], quote := "must demonstrate compliance with the effluent limitations" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.29», "b", some 1⟩, rules := [{ kind := .duty, who := "sintering indirect discharger", what := "monitor 2,3,7,8-TCDF compliance prior to mixing specified wastewaters", quote := "must demonstrate compliance with the pretreatment standards" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s420_30 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.30»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.30», "", none⟩, rules := [{ kind := .purpose, who := "EPA", what := "provisions apply to ironmaking operations blast furnace discharges", quote := "The provisions of this subpart are applicable" }] }],
+    worded := [none] }
+
+noncomputable def c_s420_31 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.31»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.31», "a", some 0⟩, rules := [{ kind := .definition, who := "product", what := "amount of molten iron produced", scope := "ironmaking blast furnaces", quote := "product means the amount of molten iron" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.31», "b", some 1⟩, rules := [{ kind := .definition, who := "molten iron", what := "iron produced in blast furnace as measured there", quote := "molten iron means iron produced in a" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.31», "c", some 2⟩, rules := [{ kind := .definition, who := "iron blast furnace", what := "all blast furnaces except ferromanganese blast furnaces", quote := "iron blast furnace means all blast furnaces" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.31», "d", some 3⟩, rules := [{ kind := .definition, who := "existing indirect dischargers", what := "two iron blast furnace operations discharging to POTWs", when := "< 1982-05-27", quote := "existing indirect dischargers means only those two" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s420_32 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.32»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.32», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to subpart C", what := "achieve specified BPT effluent limitations", exc := ["/us/cfr/t40/s125.30, /us/cfr/t40/s125.31, /us/cfr/t40/s125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "must achieve the following effluent limitations representing" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.32», "a", some 0⟩, rules := [{ kind := .duty, who := "iron blast furnace point source", what := "achieve specified BPT effluent limitations", quote := "Iron blast furnace. Subpart C Pollutant" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.32», "b", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s420_33 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.33»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.33», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to subpart C", what := "achieve specified BAT effluent limitations", exc := ["/us/cfr/t40/s125.30, /us/cfr/t40/s125.31, /us/cfr/t40/s125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "must achieve the following effluent limitations representing" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.33», "a", some 0⟩, rules := [{ kind := .duty, who := "iron blast furnace point source", what := "achieve specified BAT effluent limitations", quote := "Iron blast furnace. Subpart C Pollutant" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.33», "b", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s420_34 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.34»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.34», "", none⟩, rules := [{ kind := .prohibition, who := "new source subject to subpart C", what := "exceed specified wastewater pollutant discharge standards", quote := "discharge of wastewater pollutants from any new" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.34», "a", some 0⟩, rules := [{ kind := .duty, who := "iron blast furnace new source", what := "achieve specified new source performance standards", quote := "Iron blast furnace. Subpart C Pollutant" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.34», "b", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s420_35 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.35»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.35», "", none⟩, rules := [{ kind := .duty, who := "existing source subject to subpart C", what := "comply with 40 CFR 403 and achieve PSES", exc := ["/us/cfr/t40/s403.7, /us/cfr/t40/s403.13"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s403.13», "", none⟩], quote := "must comply with 40 CFR part 403" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.35», "a", some 0⟩, rules := [{ kind := .duty, who := "iron blast furnace existing indirect source", what := "achieve specified PSES pretreatment standards", refs := [⟨UsLaw.Cfr.T40.«s420.02», "s", some 18⟩], quote := "Iron blast furnace. Subpart C Pollutant" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.35», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.35», "c", some 2⟩, rules := [{ kind := .duty, who := "existing indirect dischargers", what := "achieve specified iron blast furnace pretreatment standards", quote := "Existing indirect dischargers. Subpart C Pollutant" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s420_36 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.36»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.36», "", none⟩, rules := [{ kind := .duty, who := "new source subject to subpart C", what := "comply with 40 CFR 403 and achieve PSNS", exc := ["/us/cfr/t40/s403.7"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩], quote := "must comply with 40 CFR part 403" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.36», "a", some 0⟩, rules := [{ kind := .duty, who := "iron blast furnace new indirect source", what := "achieve specified PSNS pretreatment standards", refs := [⟨UsLaw.Cfr.T40.«s420.02», "s", some 18⟩], quote := "Iron blast furnace. Subpart C Pollutant" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.36», "b", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s420_40 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.40»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.40», "", none⟩, rules := [{ kind := .purpose, who := "EPA", what := "provisions apply to steelmaking operations in BOF and EAF", quote := "The provisions of this subpart are applicable" }] }],
+    worded := [none] }
+
+noncomputable def c_s420_41 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.41»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.41», "a", some 0⟩, rules := [{ kind := .definition, who := "basic oxygen furnace steelmaking", what := "steel production from molten iron, scrap, fluxes with oxygen", quote := "basic oxygen furnace steelmaking means the production" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.41», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.41», "c", some 2⟩, rules := [{ kind := .definition, who := "electric arc furnace steelmaking", what := "steel production principally from scrap, fluxes using electric current", quote := "electric arc furnace steelmaking means the production" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.41», "d", some 3⟩, rules := [{ kind := .definition, who := "wet", what := "steelmaking air cleaning systems primarily using water for cleaning", quote := "wet means those steelmaking air cleaning systems" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.41», "e", some 4⟩, rules := [{ kind := .definition, who := "semi-wet", what := "systems using water solely to condition gas temperature/humidity", quote := "semi-wet means those steelmaking air cleaning" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.41», "f", some 5⟩, rules := [{ kind := .definition, who := "open combustion", what := "BOF wet air cleaning systems designed for carbon monoxide combustion", quote := "open combustion means those basic oxygen furnace" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.41», "g", some 6⟩, rules := [{ kind := .definition, who := "suppressed combustion", what := "BOF wet air cleaning systems restricting excess air", quote := "suppressed combustion means those basic oxygen furnace" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s63_11980 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.11980»,
+noncomputable def c_s420_42 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.42»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11980», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or operator", what := "determine concentration of vinyl chloride and organic HAP using specified methods", refs := [⟨UsLaw.Cfr.T40.«s63.11980», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.11980», "a/2", some 2⟩, ⟨UsLaw.Cfr.T40.«s63.11980», "a/3", some 7⟩, ⟨UsLaw.Cfr.T40.«s63.11980», "a/4", some 8⟩], quote := "You must determine the concentration of" },
-        { kind := .duty, who := "owner or operator", what := "make performance test condition records available to Administrator upon request", quote := "Upon request, the owner or operator" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11980», "a/1", some 1⟩, rules := [{ kind := .duty, who := "owner or operator", what := "conduct performance tests during worst-case operating conditions", quote := "You must conduct performance tests during" },
-        { kind := .duty, who := "owner or operator", what := "supplement testing with additional testing, modeling or engineering assessments", cond := ["treatment process operates at several operating conditions"], quote := "If the wastewater treatment process will" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11980», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11980», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "owner or operator", what := "use SW-846-8260B for Table 10 volatile organic compounds", refs := [⟨UsLaw.Cfr.T40.«s63.14», "", none⟩], quote := "SW-846-8260B (incorporated by reference, see" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11980», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "owner or operator", what := "use SW-846-8270D for semivolatile organic compounds", refs := [⟨UsLaw.Cfr.T40.«s63.14», "", none⟩], quote := "SW-846-8270D (incorporated by reference, see" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11980», "a/2/iii", some 5⟩, rules := [{ kind := .duty, who := "owner or operator", what := "use SW-846-8315A for aldehyde compounds", refs := [⟨UsLaw.Cfr.T40.«s63.14», "", none⟩], quote := "SW-846-8315A (incorporated by reference, see" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11980», "a/2/iv", some 6⟩, rules := [{ kind := .duty, who := "owner or operator", what := "use SW-846-8015C for alcohol compounds", refs := [⟨UsLaw.Cfr.T40.«s63.14», "", none⟩], quote := "SW-846-8015C (incorporated by reference, see" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11980», "a/3", some 7⟩, rules := [{ kind := .duty, who := "owner or operator", what := "use Method 107 to measure vinyl chloride", quote := "For measuring vinyl chloride, you must" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11980», "a/4", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11980», "a/4/i", some 9⟩, rules := [{ kind := .permission, who := "owner or operator", what := "collect grab or composite samples", quote := "Sample collection may consist of grab" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11980», "a/4/ii", some 10⟩, rules := [{ kind := .duty, who := "owner or operator", what := "take samples before wastewater stream is exposed to atmosphere", quote := "Samples must be taken before the" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11980», "a/4/iii", some 11⟩, rules := [{ kind := .duty, who := "owner or operator", what := "ensure sample collection, preservation, transport, and analysis minimizes loss", quote := "You must ensure that sample collection," }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.11980», "b", some 12⟩, rules := [{ kind := .effect, who := "CTNVCH", what := "CTNVCH = sum of measured Ci excluding vinyl chloride", cond := ["subject to table emission limits"], refs := [⟨UsLaw.Cfr.T40.«s63.11965», "f/1", some 10⟩, ⟨UsLaw.Cfr.T40.«s63.11980», "a", some 0⟩], quote := "calculate the sum of the measured" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+      { loc := ⟨UsLaw.Cfr.T40.«s420.42», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to subpart D", what := "achieve specified BPT effluent limitations", exc := ["/us/cfr/t40/s125.30, /us/cfr/t40/s125.31, /us/cfr/t40/s125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "must achieve the following effluent limitations representing" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.42», "a", some 0⟩, rules := [{ kind := .prohibition, who := "semi-wet electric arc furnace point source", what := "discharge process wastewater pollutants to navigable waters", quote := "No discharge of process wastewater pollutants to" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.42», "b", some 1⟩, rules := [{ kind := .duty, who := "wet-suppressed combustion BOF point source", what := "achieve specified BPT effluent limitations for TSS and pH", quote := "Basic oxygen furnace steelmaking—wet-suppressed combustion." }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.42», "c", some 2⟩, rules := [{ kind := .duty, who := "wet BOF open combustion or EAF source", what := "achieve specified BPT effluent limitations for TSS and pH", quote := "Basic oxygen furnace steelmaking—wet open combustion;" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.42», "d/1", some 4⟩, rules := [{ kind := .prohibition, who := "semi-wet basic oxygen furnace point source", what := "discharge process wastewater pollutants to navigable waters", quote := "No discharge of process wastewater pollutants to" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.42», "d/2", some 5⟩, rules := [{ kind := .power, who := "permitting authority", what := "establish alternative limitations on best professional judgment basis", cond := ["safety considerations prevent attainment"], refs := [⟨UsLaw.Cfr.T40.«s420.42», "d/1", some 4⟩], quote := "permitting authority may establish alternative limitations" }] }],
+    worded := [none, some 0, some 1, some 2, some 4, some 5] }
 
-noncomputable def all : List Coverage := [c_s63_11521, c_s63_11522, c_s63_11523, c_s63_11524, c_s63_11525, c_s63_11526, c_s63_11527, c_s63_11528, c_s63_11529, c_s63_11530, c_s63_11531, c_s63_11532, c_s63_11544, c_s63_11545, c_s63_11550, c_s63_11551, c_s63_11552, c_s63_11553, c_s63_11555, c_s63_11556, c_s63_11557, c_s63_11559, c_s63_11560, c_s63_11561, c_s63_11562, c_s63_11563, c_s63_11564, c_s63_11565, c_s63_11566, c_s63_11567, c_s63_11579, c_s63_11580, c_s63_11581, c_s63_11582, c_s63_11583, c_s63_11584, c_s63_11585, c_s63_11586, c_s63_11587, c_s63_11588, c_s63_11599, c_s63_11600, c_s63_11601, c_s63_11602, c_s63_11603, c_s63_11605, c_p63_app_Appendix_A_to_Part_63, c_p63_app_Appendix_B_to_Part_63, c_p63_app_Appendix_C_to_Part_63, c_p63_app_Appendix_D_to_Part_63, c_p63_app_Appendix_E_to_Part_63, c_p63_app_Table_1_to_Subpart_CCCCCCC_of_Part_63, c_p63_app_Table_1_to_Subpart_DDDDDDD_of_Part_63, c_p63_app_Table_1_to_Subpart_EEEEEEE_of_Part_63, c_p63_app_Table_1_to_Subpart_HHHHHHH_of_Part_63, c_p63_app_Table_10_to_Subpart_HHHHHHH_of_Part_63, c_p63_app_Table_2_to_Subpart_HHHHHHH_of_Part_63, c_p63_app_Table_3_to_Subpart_HHHHHHH_of_Part_63, c_p63_app_Table_4_to_Subpart_HHHHHHH_of_Part_63, c_p63_app_Table_5_to_Subpart_HHHHHHH_of_Part_63, c_p63_app_Table_6_to_Subpart_HHHHHHH_of_Part_63, c_p63_app_Table_7_to_Subpart_HHHHHHH_of_Part_63, c_p63_app_Table_8_to_Subpart_HHHHHHH_of_Part_63, c_p63_app_Table_9_to_Subpart_HHHHHHH_of_Part_63, c_p65_app_Table_1_to_Subpart_A_of_Part_65, c_p65_app_Table_1_to_Subpart_D_of_Part_65, c_p65_app_Table_1_to_Subpart_F_of_Part_65, c_p65_app_Table_2_to_Subpart_A_of_Part_65, c_p65_app_Table_2_to_Subpart_D_of_Part_65, c_p65_app_Table_3_to_Subpart_A_of_Part_65, c_p65_app_Table_3_to_Subpart_D_of_Part_65, c_s63_11606, c_s63_11607, c_s63_11619, c_s63_11620, c_s63_11621, c_s63_11622, c_s63_11623, c_s63_11624, c_s63_11625, c_s63_11626, c_s63_11627, c_s63_11640, c_s63_11641, c_s63_11645, c_s63_11646, c_s63_11647, c_s63_11648, c_s63_11650, c_s63_11651, c_s63_11652, c_s63_11860, c_s63_11865, c_s63_11870, c_s63_11871, c_s63_11872, c_s63_11875, c_s63_11880, c_s63_11885, c_s63_11890, c_s63_11895, c_s63_11896, c_s63_11900, c_s63_11905, c_s63_11910, c_s63_11915, c_s63_11920, c_s63_11925, c_s63_11930, c_s63_11935, c_s63_11940, c_s63_11945, c_s63_11950, c_s63_11955, c_s63_11956, c_s63_11960, c_s63_11965, c_s63_11970, c_s63_11975, c_s63_11980]
+noncomputable def c_s420_43 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.43»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.43», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to subpart D", what := "achieve specified BAT effluent limitations", exc := ["/us/cfr/t40/s125.30, /us/cfr/t40/s125.31, /us/cfr/t40/s125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "must achieve the following effluent limitations representing" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.43», "a", some 0⟩, rules := [{ kind := .prohibition, who := "semi-wet electric arc furnace point source", what := "discharge process wastewater pollutants to navigable waters", quote := "No discharge of process wastewater pollutants to" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.43», "b", some 1⟩, rules := [{ kind := .duty, who := "wet-suppressed combustion BOF point source", what := "achieve specified BAT limitations for lead and zinc", quote := "Basic oxygen furnace steelmaking—wet-suppressed combustion." }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.43», "c", some 2⟩, rules := [{ kind := .duty, who := "wet BOF open combustion or EAF source", what := "achieve specified BAT limitations for lead and zinc", quote := "Basic oxygen furnace steelmaking—wet open combustion;" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.43», "d/1", some 4⟩, rules := [{ kind := .prohibition, who := "semi-wet basic oxygen furnace point source", what := "discharge process wastewater pollutants to navigable waters", quote := "No discharge of process wastewater pollutants to" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.43», "d/2", some 5⟩, rules := [{ kind := .power, who := "permitting authority", what := "establish alternative limitations on best professional judgment basis", cond := ["safety considerations prevent attainment"], refs := [⟨UsLaw.Cfr.T40.«s420.43», "d/1", some 4⟩], quote := "permitting authority may establish alternative limitations" }] }],
+    worded := [none, some 0, some 1, some 2, some 4, some 5] }
+
+noncomputable def c_s420_44 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.44»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.44», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.44», "a", some 0⟩, rules := [{ kind := .prohibition, who := "new source semi-wet steelmaking operations", what := "not discharge process wastewater pollutants to navigable waters", quote := "No discharge of process wastewater" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.44», "b", some 1⟩, rules := [{ kind := .duty, who := "new source wet-suppressed combustion BOF operations", what := "meet specified daily and 30-day TSS, Lead, Zinc, pH standards", quote := "Subpart D Pollutant or pollutant" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.44», "c", some 2⟩, rules := [{ kind := .duty, who := "new source wet open combustion BOF and wet EAF operations", what := "meet specified daily and 30-day TSS, Lead, Zinc, pH standards", quote := "Subpart D Pollutant or pollutant" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s420_45 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.45»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.45», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.45», "a", some 0⟩, rules := [{ kind := .prohibition, who := "existing semi-wet EAF steelmaking operations", what := "not discharge process wastewater pollutants to navigable waters", exc := ["40 CFR 403.7 or 403.13 applies"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s403.13», "", none⟩], quote := "No discharge of process wastewater" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.45», "b", some 1⟩, rules := [{ kind := .duty, who := "existing wet-suppressed combustion BOF operations", what := "meet specified daily and 30-day Lead and Zinc standards", exc := ["40 CFR 403.7 or 403.13 applies"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s403.13», "", none⟩], quote := "Subpart D Pollutant or pollutant" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.45», "c", some 2⟩, rules := [{ kind := .duty, who := "existing wet open combustion BOF and wet EAF operations", what := "meet specified daily and 30-day Lead and Zinc standards", exc := ["40 CFR 403.7 or 403.13 applies"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s403.13», "", none⟩], quote := "Subpart D Pollutant or pollutant" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.45», "d/1", some 4⟩, rules := [{ kind := .prohibition, who := "existing semi-wet BOF steelmaking operations", what := "not discharge process wastewater pollutants to navigable waters", exc := ["40 CFR 403.7 or 403.13 applies", "alternative limitations established"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s403.13», "", none⟩, ⟨UsLaw.Cfr.T40.«s420.45», "d/2", some 5⟩], quote := "No discharge of process wastewater" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.45», "d/2", some 5⟩, rules := [{ kind := .power, who := "pretreatment control authority", what := "establish alternative limitations on best professional judgment basis", cond := ["permittee demonstrates safety considerations prevent attainment"], quote := "establish alternative limitations on a best" }] }],
+    worded := [none, some 0, some 1, some 2, some 4, some 5] }
+
+noncomputable def c_s420_46 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.46»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.46», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.46», "a", some 0⟩, rules := [{ kind := .prohibition, who := "new source semi-wet BOF and semi-wet EAF operations", what := "not discharge process wastewater pollutants to navigable waters", exc := ["40 CFR 403.7 applies"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩], quote := "No discharge of process wastewater" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.46», "b", some 1⟩, rules := [{ kind := .duty, who := "new source wet-suppressed combustion BOF operations", what := "meet specified daily and 30-day Lead and Zinc standards", exc := ["40 CFR 403.7 applies"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩], quote := "Subpart D Pollutant or pollutant" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.46», "c", some 2⟩, rules := [{ kind := .duty, who := "new source wet open combustion BOF and wet EAF operations", what := "meet specified daily and 30-day Lead and Zinc standards", exc := ["40 CFR 403.7 applies"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩], quote := "Subpart D Pollutant or pollutant" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s420_47 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.47»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.47», "a", some 0⟩, rules := [{ kind := .prohibition, who := "semi-wet EAF steelmaking operations", what := "not discharge process wastewater pollutants to navigable waters", quote := "No discharge of process wastewater" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.47», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.47», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.47», "d/1", some 4⟩, rules := [{ kind := .prohibition, who := "semi-wet BOF steelmaking operations", what := "not discharge process wastewater pollutants to navigable waters", exc := ["alternative limitations established"], refs := [⟨UsLaw.Cfr.T40.«s420.47», "d/2", some 5⟩], quote := "No discharge of process wastewater" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.47», "d/2", some 5⟩, rules := [{ kind := .power, who := "permitting authority", what := "establish alternative limitations on best professional judgment basis", cond := ["permittee demonstrates safety considerations prevent attainment"], quote := "establish alternative limitations on a best" }] }],
+    worded := [some 0, some 1, some 2, some 4, some 5] }
+
+noncomputable def c_s420_48 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.48»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.48», "", none⟩, rules := [{ kind := .duty, who := "existing source subject to § 420.45(d)", what := "achieve compliance with pretreatment standards", when := "not later than October 17, 2005", refs := [⟨UsLaw.Cfr.T40.«s420.45», "d", some 3⟩], quote := "is required not later than October" }] }],
+    worded := [none] }
+
+noncomputable def c_s420_50 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.50»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.50», "", none⟩, rules := [{ kind := .effect, who := "vacuum degassing operations subpart", what := "applies to discharges and POTW introductions from vacuum degassing", quote := "The provisions of this subpart are" }] }],
+    worded := [none] }
+
+noncomputable def c_s420_52 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.52»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.52», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to subpart", what := "achieve specified daily and 30-day TSS and pH limitations", exc := ["40 CFR 125.30 through 125.32 applies"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "any existing point source subject to" }] }],
+    worded := [none] }
+
+noncomputable def c_s420_53 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.53»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.53», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to subpart", what := "achieve specified daily and 30-day Lead and Zinc limitations", exc := ["40 CFR 125.30 through 125.32 applies"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "any existing point source subject to" }] }],
+    worded := [none] }
+
+noncomputable def c_s420_54 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.54»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.54», "", none⟩, rules := [{ kind := .duty, who := "new source subject to subpart", what := "not exceed specified daily and 30-day TSS, Lead, Zinc, pH standards", quote := "The discharge of wastewater pollutants from" }] }],
+    worded := [none] }
+
+noncomputable def c_s420_55 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.55»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.55», "", none⟩, rules := [{ kind := .duty, who := "existing source introducing pollutants into POTW", what := "comply with part 403 and meet specified Lead and Zinc standards", exc := ["40 CFR 403.7 or 403.13 applies"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s403.13», "", none⟩], quote := "any existing source subject to this" }] }],
+    worded := [none] }
+
+noncomputable def c_s420_56 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.56»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.56», "", none⟩, rules := [{ kind := .duty, who := "new source introducing pollutants into POTW", what := "comply with part 403 and meet specified Lead and Zinc standards", quote := "Any new source subject to this" }] }],
+    worded := [none] }
+
+noncomputable def c_s420_60 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.60»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.60», "", none⟩, rules := [{ kind := .effect, who := "continuous casting subpart", what := "applies to discharges and POTW introductions from continuous casting", quote := "The provisions of this subpart are" }] }],
+    worded := [none] }
+
+noncomputable def c_s420_62 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.62»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.62», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to subpart", what := "achieve specified daily and 30-day TSS, O&G, and pH limitations", exc := ["40 CFR 125.30 through 125.32 applies"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "any existing point source subject to" }] }],
+    worded := [none] }
+
+noncomputable def c_s420_63 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.63»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.63», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to subpart", what := "achieve specified daily and 30-day Lead and Zinc limitations", exc := ["40 CFR 125.30 through 125.32 applies"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "any existing point source subject to" }] }],
+    worded := [none] }
+
+noncomputable def c_s420_64 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.64»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.64», "", none⟩, rules := [{ kind := .duty, who := "new source subject to subpart", what := "not exceed specified TSS, O&G, Lead, Zinc, pH standards", quote := "The discharge of wastewater pollutants from" }] }],
+    worded := [none] }
+
+noncomputable def c_s420_65 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.65»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.65», "", none⟩, rules := [{ kind := .duty, who := "existing source introducing pollutants into POTW", what := "comply with part 403 and meet specified Lead and Zinc standards", exc := ["40 CFR 403.7 or 403.13 applies"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s403.13», "", none⟩], quote := "any existing source subject to this" }] }],
+    worded := [none] }
+
+noncomputable def c_s420_66 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.66»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.66», "", none⟩, rules := [{ kind := .duty, who := "new source introducing pollutants into POTW", what := "comply with part 403 and meet specified Lead and Zinc standards", quote := "Any new source subject to this" }] }],
+    worded := [none] }
+
+noncomputable def c_s420_70 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.70»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.70», "", none⟩, rules := [{ kind := .effect, who := "hot forming subcategory subpart", what := "applies to discharges and POTW introductions from hot forming operations", quote := "The provisions of this subpart are" }] }],
+    worded := [none] }
+
+noncomputable def c_s420_71 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.71»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.71», "a", some 0⟩, rules := [{ kind := .definition, who := "hot forming", what := "steel operations where solidified, heated steel is shaped by rolls", quote := "hot forming means those steel operations" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.71», "b", some 1⟩, rules := [{ kind := .definition, who := "primary mill", what := "steel hot forming operations reducing ingots to blooms or slabs", quote := "primary mill means those steel hot" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.71», "c", some 2⟩, rules := [{ kind := .definition, who := "section mill", what := "steel hot forming operations producing specified products other than other mills", refs := [⟨UsLaw.Cfr.T40.«s420.71», "d", some 3⟩, ⟨UsLaw.Cfr.T40.«s420.71», "e", some 4⟩, ⟨UsLaw.Cfr.T40.«s420.71», "g", some 6⟩, ⟨UsLaw.Cfr.T40.«s420.71», "h", some 7⟩], quote := "section mill means those steel hot" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.71», "d", some 3⟩, rules := [{ kind := .definition, who := "flat mill", what := "steel hot forming operations reducing heated slabs to flat products", quote := "flat mill means those steel hot" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.71», "e", some 4⟩, rules := [{ kind := .definition, who := "pipe and tube mill", what := "steel hot forming operations producing tubular steel products", quote := "pipe and tube mill means those" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.71», "f", some 5⟩, rules := [{ kind := .definition, who := "scarfing", what := "surface conditioning operations removing surface metal imperfections with combustion flames", quote := "scarfing means those steel surface conditioning" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.71», "g", some 6⟩, rules := [{ kind := .definition, who := "plate mill", what := "steel hot forming operations producing specified dimensions of flat hot-rolled products", quote := "plate mill means those steel hot" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.71», "h", some 7⟩, rules := [{ kind := .definition, who := "hot strip and sheet mill", what := "steel hot forming operations producing flat hot-rolled products other than plates", quote := "hot strip and sheet mill means" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.71», "i", some 8⟩, rules := [{ kind := .definition, who := "specialty steel", what := "steel products exceeding 3% individual or 5% total alloying elements", quote := "specialty steel means those steel products" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.71», "j", some 9⟩, rules := [{ kind := .definition, who := "carbon steel", what := "steel products other than specialty steel products", refs := [⟨UsLaw.Cfr.T40.«s420.71», "i", some 8⟩], quote := "carbon steel means those steel products" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.71», "k", some 10⟩, rules := [{ kind := .definition, who := "carbon hot forming operation", what := "hot forming operations producing majority of carbon steel products", refs := [⟨UsLaw.Cfr.T40.«s420.71», "j", some 9⟩], quote := "carbon hot forming operation (or “carbon”)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.71», "l", some 11⟩, rules := [{ kind := .definition, who := "specialty hot forming operation", what := "all hot forming operations other than carbon hot forming operations", refs := [⟨UsLaw.Cfr.T40.«s420.71», "k", some 10⟩], quote := "specialty hot forming operation (or “specialty”)" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s420_72 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.72»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.72», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.72», "a", some 0⟩, rules := [{ kind := .duty, who := "existing primary mill operations", what := "achieve specified BPT limitations for TSS, O&G, and pH", exc := ["40 CFR 125.30 through 125.32 applies"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "Primary mills, carbon and specialty" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.72», "b", some 3⟩, rules := [{ kind := .duty, who := "existing section mill operations", what := "achieve specified BPT limitations for TSS, O&G, and pH", exc := ["40 CFR 125.30 through 125.32 applies"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "Section mills—(1) Carbon." }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.72», "c", some 6⟩, rules := [{ kind := .duty, who := "existing flat mill operations", what := "achieve specified BPT limitations for TSS, O&G, and pH", exc := ["40 CFR 125.30 through 125.32 applies"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "Flat mills—(1) Hot strip" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.72», "d", some 10⟩, rules := [{ kind := .duty, who := "existing pipe and tube mill operations", what := "achieve specified BPT limitations for TSS, O&G, and pH", exc := ["40 CFR 125.30 through 125.32 applies"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "Pipe and tube mills, carbon and" }] }],
+    worded := [none, some 0, some 3, some 6, some 10] }
+
+noncomputable def c_s420_73 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.73»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.73», "", none⟩, rules := [{ kind := .purpose, who := "EPA", what := "not promulgate more stringent BAT limitations for hot forming wastewaters", quote := "the Agency is not promulgating more" }] }],
+    worded := [none] }
+
+noncomputable def c_s420_74 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.74»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.74», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.74», "a", some 0⟩, rules := [{ kind := .duty, who := "new source primary mill operations", what := "not exceed specified TSS, O&G, and pH performance standards", quote := "Primary mills, carbon and specialty" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.74», "b", some 3⟩, rules := [{ kind := .duty, who := "new source section mill operations", what := "not exceed specified TSS, O&G, and pH performance standards", quote := "Section mills—(1) Carbon." }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.74», "c", some 6⟩, rules := [{ kind := .duty, who := "new source flat mill operations", what := "not exceed specified TSS, O&G, and pH performance standards", quote := "Flat mills—(1) Hot strip" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.74», "d", some 10⟩, rules := [{ kind := .duty, who := "new source pipe and tube mill operations", what := "not exceed specified TSS, O&G, and pH performance standards", quote := "Pipe and tube mills, carbon and" }] }],
+    worded := [none, some 0, some 3, some 6, some 10] }
+
+noncomputable def c_s420_75 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.75»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.75», "", none⟩, rules := [{ kind := .duty, who := "existing source introducing pollutants into POTW", what := "comply with 40 CFR part 403", quote := "Any existing source subject to this" }] }],
+    worded := [none] }
+
+noncomputable def c_s420_76 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.76»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.76», "", none⟩, rules := [{ kind := .duty, who := "new source introducing pollutants into POTW", what := "comply with 40 CFR part 403", quote := "Any new source subject to this" }] }],
+    worded := [none] }
+
+noncomputable def c_s420_77 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.77»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.77», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.77», "a", some 0⟩, rules := [{ kind := .duty, who := "existing primary mill operations", what := "achieve specified BCT limitations for TSS, O&G, and pH", exc := ["40 CFR 125.30 through 125.32 applies"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "Primary mills, carbon and specialty" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.77», "b", some 3⟩, rules := [{ kind := .duty, who := "existing section mill operations", what := "achieve specified BCT limitations for TSS, O&G, and pH", exc := ["40 CFR 125.30 through 125.32 applies"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "Section mills—(1) Carbon." }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.77», "c", some 6⟩, rules := [{ kind := .duty, who := "existing flat mill operations", what := "achieve specified BCT limitations for TSS, O&G, and pH", exc := ["40 CFR 125.30 through 125.32 applies"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "Flat mills—(1) Hot strip" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.77», "d", some 10⟩, rules := [{ kind := .duty, who := "existing pipe and tube mill operations", what := "achieve specified BCT limitations for TSS, O&G, and pH", exc := ["40 CFR 125.30 through 125.32 applies"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "Pipe and tube mills, carbon and" }] }],
+    worded := [none, some 0, some 3, some 6, some 10] }
+
+noncomputable def c_s420_80 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.80»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.80», "", none⟩, rules := [{ kind := .effect, who := "salt bath descaling subcategory subpart", what := "applies to discharges and POTW introductions from salt bath descaling", quote := "The provisions of this subpart are" }] }],
+    worded := [none] }
+
+noncomputable def c_s420_81 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.81»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.81», "a", some 0⟩, rules := [{ kind := .definition, who := "salt bath descaling, oxidizing", what := "scale removal by molten salt baths without sodium hydride", quote := "salt bath descaling, oxidizing means the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.81», "b", some 1⟩, rules := [{ kind := .definition, who := "salt bath descaling, reducing", what := "scale removal by molten salt baths containing sodium hydride", quote := "salt bath descaling, reducing means the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.81», "c", some 2⟩, rules := [{ kind := .definition, who := "batch, sheet and plate", what := "descaling removing surface scale from sheet and plate in batches", quote := "batch, sheet and plate means those" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.81», "d", some 3⟩, rules := [{ kind := .definition, who := "batch, rod and wire", what := "descaling removing surface scale from rod and wire in batches", quote := "batch, rod and wire means those" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.81», "e", some 4⟩, rules := [{ kind := .definition, who := "batch, pipe and tube", what := "descaling removing surface scale from pipe and tube in batches", quote := "batch, pipe and tube means those" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.81», "f", some 5⟩, rules := [{ kind := .definition, who := "continuous", what := "descaling operations removing surface scale in continuous processes", quote := "continuous means those descaling operations" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.81», "g", some 6⟩, rules := [{ kind := .definition, who := "batch", what := "descaling operations in which products are processed in discrete batches", quote := "batch means those descaling operations in" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s420_82 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.82»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.82», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to subpart H", what := "achieve BPT effluent limitations", exc := ["40 CFR 125.30 through 125.32"], scope := "Subpart H", refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "any existing point source subject to this subpart" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.82», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.82», "b", some 5⟩, rules := [] }],
+    worded := [none, some 0, some 5] }
+
+noncomputable def c_s420_83 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.83»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.83», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to subpart H", what := "achieve BAT effluent limitations", exc := ["40 CFR 125.30 through 125.32"], scope := "Subpart H", refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "any existing point source subject to this subpart" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.83», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.83», "b", some 5⟩, rules := [] }],
+    worded := [none, some 0, some 5] }
+
+noncomputable def c_s420_84 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.84»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.84», "", none⟩, rules := [{ kind := .prohibition, who := "new source subject to subpart H", what := "discharge wastewater pollutants exceeding NSPS standards", scope := "Subpart H", quote := "shall not exceed the standards set forth below" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.84», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.84», "b", some 5⟩, rules := [] }],
+    worded := [none, some 0, some 5] }
+
+noncomputable def c_s420_85 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.85»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.85», "", none⟩, rules := [{ kind := .duty, who := "existing source introducing pollutants into POTW", what := "comply with part 403 and achieve PSES", exc := ["40 CFR 403.7", "40 CFR 403.13"], scope := "Subpart H", refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s403.13», "", none⟩], quote := "must comply with 40 CFR part 403" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.85», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.85», "b", some 5⟩, rules := [] }],
+    worded := [none, some 0, some 5] }
+
+noncomputable def c_s420_86 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.86»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.86», "", none⟩, rules := [{ kind := .duty, who := "new source introducing pollutants into POTW", what := "comply with part 403 and achieve PSNS", exc := ["40 CFR 403.7"], scope := "Subpart H", refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩], quote := "must comply with 40 CFR part 403" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.86», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.86», "b", some 5⟩, rules := [] }],
+    worded := [none, some 0, some 5] }
+
+noncomputable def c_s420_87 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.87»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.87», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to subpart H", what := "achieve BCT effluent limitations", exc := ["40 CFR 125.30 through 125.32"], scope := "Subpart H", refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "any existing point source subject to this subpart" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.87», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.87», "b", some 5⟩, rules := [] }],
+    worded := [none, some 0, some 5] }
+
+noncomputable def c_s420_90 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.90»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.90», "", none⟩, rules := [{ kind := .effect, who := "subpart I provisions", what := "apply to discharges and POTW introductions from acid pickling operations", scope := "Subpart I", quote := "The provisions of this subpart are applicable" }] }],
+    worded := [none] }
+
+noncomputable def c_s420_91 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.91»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.91», "a", some 0⟩, rules := [{ kind := .definition, who := "sulfuric acid pickling", what := "steel product immersion in sulfuric acid solutions and associated rinsing", quote := "The term sulfuric acid pickling means" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.91», "b", some 1⟩, rules := [{ kind := .definition, who := "hydrochloric acid pickling", what := "steel product immersion in hydrochloric acid solutions and associated rinsing", quote := "The term hydrochloric acid pickling means" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.91», "c", some 2⟩, rules := [{ kind := .definition, who := "combination acid pickling", what := "steel product immersion in multiple acid solutions and associated rinsing", quote := "The term combination acid pickling means" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.91», "d", some 3⟩, rules := [{ kind := .definition, who := "fume scrubber", what := "pollution control devices used to remove and clean pickling fumes", quote := "The term fume scrubber means" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.91», "e", some 4⟩, rules := [{ kind := .definition, who := "batch", what := "pickling operations processing steel products in discrete batches or bundles", quote := "The term batch means those pickling" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.91», "f", some 5⟩, rules := [{ kind := .definition, who := "continuous", what := "pickling operations processing steel products other than discrete batches", quote := "The term continuous means those pickling" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.91», "g", some 6⟩, rules := [{ kind := .definition, who := "acid recovery", what := "sulfuric acid pickling operations recovering unreacted acid from spent solutions", quote := "The term acid recovery means" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.91», "h", some 7⟩, rules := [{ kind := .definition, who := "acid regeneration", what := "hydrochloric acid pickling operations regenerating acid from spent solutions", quote := "The term acid regeneration means" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.91», "i", some 8⟩, rules := [{ kind := .definition, who := "neutralization", what := "acid pickling operations without acid recovery or acid regeneration", quote := "The term neutralization means" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.91», "j", some 9⟩, rules := [{ kind := .definition, who := "spent acid solution (or spent pickle liquor)", what := "used steel pickling acid solutions discharged or removed therefrom", quote := "The term spent acid solution (or" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.91», "k", some 10⟩, rules := [{ kind := .definition, who := "rod, wire and coil", what := "acid pickling operations pickling rod, wire, or coiled rod/wire", quote := "The term rod, wire and coil" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.91», "l", some 11⟩, rules := [{ kind := .definition, who := "bar, billet and bloom", what := "acid pickling operations pickling bar, billet, or bloom products", quote := "The term bar, billet and bloom" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.91», "m", some 12⟩, rules := [{ kind := .definition, who := "strip, sheet and plate", what := "acid pickling operations pickling strip, sheet, or plate products", quote := "The term strip, sheet and plate" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.91», "n", some 13⟩, rules := [{ kind := .definition, who := "pipe, tube and other", what := "acid pickling operations pickling pipes, tubes, or other steel products", refs := [⟨UsLaw.Cfr.T40.«s420.91», "k", some 10⟩, ⟨UsLaw.Cfr.T40.«s420.91», "l", some 11⟩, ⟨UsLaw.Cfr.T40.«s420.91», "m", some 12⟩], quote := "The term pipe, tube and other" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s420_92 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.92»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.92», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to subpart I", what := "achieve BPT effluent limitations", exc := ["40 CFR 125.30 through 125.32"], scope := "Subpart I", refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "any existing point source subject to this subpart" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.92», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.92», "b", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.92», "c", some 12⟩, rules := [] }],
+    worded := [none, some 0, some 6, some 12] }
+
+noncomputable def c_s420_93 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.93»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.93», "", none⟩, rules := [{ kind := .duty, who := "any existing point source subject to this subpart", what := "achieve BAT effluent limitations", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "any existing point source subject to this subpart must achieve" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.93», "a", some 0⟩, rules := [{ kind := .effect, who := "sulfuric acid pickling operations", what := "set BAT effluent limitations for sulfuric acid pickling operations", quote := "Sulfuric acid pickling (spent acid solutions and rinse waters)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.93», "b", some 6⟩, rules := [{ kind := .effect, who := "hydrochloric acid pickling operations", what := "set BAT effluent limitations for hydrochloric acid pickling operations", quote := "Hydrochloric acid pickling (spent acid solutions and rinse waters)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.93», "c", some 12⟩, rules := [{ kind := .effect, who := "combination acid pickling operations", what := "set BAT effluent limitations for combination acid pickling operations", quote := "Combination acid pickling (spent acid solution and rinse waters)" }] }],
+    worded := [none, some 0, some 6, some 12] }
+
+noncomputable def c_s420_94 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.94»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.94», "", none⟩, rules := [{ kind := .prohibition, who := "any new source subject to this subpart", what := "discharge wastewater pollutants exceeding NSPS standards", quote := "shall not exceed the standards set forth below" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.94», "a", some 0⟩, rules := [{ kind := .effect, who := "sulfuric acid pickling new sources", what := "set NSPS effluent standards for sulfuric acid pickling", quote := "Sulfuric acid pickling (spent acid solutions and rinse waters)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.94», "b", some 6⟩, rules := [{ kind := .effect, who := "hydrochloric acid pickling new sources", what := "set NSPS effluent standards for hydrochloric acid pickling", quote := "Hydrochloric acid pickling (spent acid solutions and rinse waters)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.94», "c", some 11⟩, rules := [{ kind := .effect, who := "combination acid pickling new sources", what := "set NSPS effluent standards for combination acid pickling", quote := "Combination acid pickling (spent acid solutions and rinse waters)" }] }],
+    worded := [none, some 0, some 6, some 11] }
+
+noncomputable def c_s420_95 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.95»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.95», "", none⟩, rules := [{ kind := .duty, who := "any existing source introducing pollutants into POTW", what := "comply with 40 CFR part 403 and achieve PSES", exc := ["provided in 40 CFR 403.7 and 403.13"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s403.13», "", none⟩], quote := "must comply with 40 CFR part 403 and achieve" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.95», "a", some 0⟩, rules := [{ kind := .effect, who := "sulfuric acid pickling existing sources", what := "set PSES limitations for sulfuric acid pickling operations", quote := "Sulfuric acid (spent acid solutions and rinse waters)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.95», "b", some 6⟩, rules := [{ kind := .effect, who := "hydrochloric acid pickling existing sources", what := "set PSES limitations for hydrochloric acid pickling operations", quote := "Hydrochloric acid pickling (spent acid solutions and rinse waters)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.95», "c", some 12⟩, rules := [{ kind := .effect, who := "combination acid pickling existing sources", what := "set PSES limitations for combination acid pickling operations", quote := "Combination acid pickling (spent acid solutions and rinse waters)" }] }],
+    worded := [none, some 0, some 6, some 12] }
+
+noncomputable def c_s420_96 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.96»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.96», "", none⟩, rules := [{ kind := .duty, who := "any new source introducing pollutants into POTW", what := "comply with 40 CFR part 403 and achieve PSNS", exc := ["provided in 40 CFR 403.7"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩], quote := "must comply with 40 CFR part 403 and achieve" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.96», "a", some 0⟩, rules := [{ kind := .effect, who := "sulfuric acid pickling new sources", what := "set PSNS limitations for sulfuric acid pickling operations", quote := "Sulfuric acid pickling (spent acid solutions and rinse waters)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.96», "b", some 6⟩, rules := [{ kind := .effect, who := "hydrochloric acid pickling new sources", what := "set PSNS limitations for hydrochloric acid pickling operations", quote := "Hydrochloric acid pickling (spent acid solutions and rinse waters)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.96», "c", some 11⟩, rules := [{ kind := .effect, who := "combination acid pickling new sources", what := "set PSNS limitations for combination acid pickling operations", quote := "Combination acid pickling (spent acid solutions and rinse waters)" }] }],
+    worded := [none, some 0, some 6, some 11] }
+
+noncomputable def c_s420_97 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s420.97»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s420.97», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.97», "a", some 0⟩, rules := [{ kind := .duty, who := "existing point source", what := "meet sulfuric acid pickling BCT effluent limitations", exc := ["provided in 40 CFR 125.30-125.32"], scope := "subpart I", refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "any existing point source subject to this subpart" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.97», "b", some 6⟩, rules := [{ kind := .duty, who := "existing point source", what := "meet hydrochloric acid pickling BCT effluent limitations", exc := ["provided in 40 CFR 125.30-125.32"], scope := "subpart I", refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "any existing point source subject to this subpart" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s420.97», "c", some 12⟩, rules := [{ kind := .duty, who := "existing point source", what := "meet combination acid pickling BCT effluent limitations", exc := ["provided in 40 CFR 125.30-125.32"], scope := "subpart I", refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "any existing point source subject to this subpart" }] }],
+    worded := [none, some 0, some 6, some 12] }
+
+noncomputable def c_s421_1 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s421.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s421.1», "", none⟩, rules := [{ kind := .effect, who := "this part", what := "applies to specified primary and secondary metals facilities discharging pollutants", quote := "This part applies to facilities producing primary" }] }],
+    worded := [none] }
+
+noncomputable def all : List Coverage := [c_s419_47, c_s419_50, c_s419_51, c_s419_52, c_s419_53, c_s419_54, c_s419_55, c_s419_56, c_s419_57, c_s420_01, c_s420_02, c_s420_03, c_s420_04, c_s420_05, c_s420_06, c_s420_07, c_s420_08, c_s420_10, c_s420_100, c_s420_101, c_s420_102, c_s420_103, c_s420_104, c_s420_105, c_s420_106, c_s420_107, c_s420_11, c_s420_110, c_s420_111, c_s420_112, c_s420_113, c_s420_114, c_s420_115, c_s420_116, c_s420_117, c_s420_12, c_s420_120, c_s420_121, c_s420_122, c_s420_123, c_s420_124, c_s420_125, c_s420_126, c_s420_127, c_s420_13, c_s420_130, c_s420_131, c_s420_132, c_s420_133, c_s420_134, c_s420_135, c_s420_136, c_s420_137, c_s420_14, c_s420_15, c_s420_16, c_s420_17, c_s420_18, c_s420_20, c_s420_21, c_s420_22, c_s420_23, c_s420_24, c_s420_25, c_s420_26, c_s420_28, c_s420_29, c_s420_30, c_s420_31, c_s420_32, c_s420_33, c_s420_34, c_s420_35, c_s420_36, c_s420_40, c_s420_41, c_s420_42, c_s420_43, c_s420_44, c_s420_45, c_s420_46, c_s420_47, c_s420_48, c_s420_50, c_s420_52, c_s420_53, c_s420_54, c_s420_55, c_s420_56, c_s420_60, c_s420_62, c_s420_63, c_s420_64, c_s420_65, c_s420_66, c_s420_70, c_s420_71, c_s420_72, c_s420_73, c_s420_74, c_s420_75, c_s420_76, c_s420_77, c_s420_80, c_s420_81, c_s420_82, c_s420_83, c_s420_84, c_s420_85, c_s420_86, c_s420_87, c_s420_90, c_s420_91, c_s420_92, c_s420_93, c_s420_94, c_s420_95, c_s420_96, c_s420_97, c_s421_1]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s63_11521, c_s63_11522, c_s63_11523, c_s63_11524, c_s63_11525, c_s63_11526, c_s63_11527, c_s63_11528, c_s63_11529, c_s63_11530, c_s63_11531, c_s63_11532, c_s63_11544, c_s63_11545, c_s63_11550, c_s63_11551, c_s63_11552, c_s63_11553, c_s63_11555, c_s63_11556, c_s63_11557, c_s63_11559, c_s63_11560, c_s63_11561, c_s63_11562, c_s63_11563, c_s63_11564].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s63_11565, c_s63_11566, c_s63_11567, c_s63_11579, c_s63_11580, c_s63_11581, c_s63_11582, c_s63_11583, c_s63_11584, c_s63_11585, c_s63_11586, c_s63_11587, c_s63_11588, c_s63_11599, c_s63_11600, c_s63_11601, c_s63_11602, c_s63_11603, c_s63_11605, c_p63_app_Appendix_A_to_Part_63].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_p63_app_Appendix_B_to_Part_63, c_p63_app_Appendix_C_to_Part_63, c_p63_app_Appendix_D_to_Part_63, c_p63_app_Appendix_E_to_Part_63, c_p63_app_Table_1_to_Subpart_CCCCCCC_of_Part_63, c_p63_app_Table_1_to_Subpart_DDDDDDD_of_Part_63, c_p63_app_Table_1_to_Subpart_EEEEEEE_of_Part_63, c_p63_app_Table_1_to_Subpart_HHHHHHH_of_Part_63, c_p63_app_Table_10_to_Subpart_HHHHHHH_of_Part_63, c_p63_app_Table_2_to_Subpart_HHHHHHH_of_Part_63, c_p63_app_Table_3_to_Subpart_HHHHHHH_of_Part_63, c_p63_app_Table_4_to_Subpart_HHHHHHH_of_Part_63, c_p63_app_Table_5_to_Subpart_HHHHHHH_of_Part_63, c_p63_app_Table_6_to_Subpart_HHHHHHH_of_Part_63, c_p63_app_Table_7_to_Subpart_HHHHHHH_of_Part_63, c_p63_app_Table_8_to_Subpart_HHHHHHH_of_Part_63, c_p63_app_Table_9_to_Subpart_HHHHHHH_of_Part_63, c_p65_app_Table_1_to_Subpart_A_of_Part_65, c_p65_app_Table_1_to_Subpart_D_of_Part_65, c_p65_app_Table_1_to_Subpart_F_of_Part_65, c_p65_app_Table_2_to_Subpart_A_of_Part_65, c_p65_app_Table_2_to_Subpart_D_of_Part_65, c_p65_app_Table_3_to_Subpart_A_of_Part_65, c_p65_app_Table_3_to_Subpart_D_of_Part_65, c_s63_11606, c_s63_11607, c_s63_11619, c_s63_11620, c_s63_11621, c_s63_11622, c_s63_11623, c_s63_11624, c_s63_11625, c_s63_11626, c_s63_11627, c_s63_11640, c_s63_11641, c_s63_11645, c_s63_11646, c_s63_11647, c_s63_11648, c_s63_11650, c_s63_11651, c_s63_11652, c_s63_11860, c_s63_11865, c_s63_11870, c_s63_11871, c_s63_11872, c_s63_11875, c_s63_11880, c_s63_11885, c_s63_11890].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s63_11895, c_s63_11896, c_s63_11900, c_s63_11905, c_s63_11910, c_s63_11915, c_s63_11920, c_s63_11925, c_s63_11930, c_s63_11935, c_s63_11940].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok4 : [c_s63_11945, c_s63_11950, c_s63_11955, c_s63_11956, c_s63_11960, c_s63_11965, c_s63_11970, c_s63_11975, c_s63_11980].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s419_47, c_s419_50, c_s419_51, c_s419_52, c_s419_53, c_s419_54, c_s419_55, c_s419_56, c_s419_57, c_s420_01, c_s420_02, c_s420_03, c_s420_04, c_s420_05, c_s420_06, c_s420_07, c_s420_08, c_s420_10, c_s420_100, c_s420_101, c_s420_102, c_s420_103, c_s420_104, c_s420_105, c_s420_106, c_s420_107, c_s420_11, c_s420_110, c_s420_111, c_s420_112, c_s420_113, c_s420_114, c_s420_115, c_s420_116, c_s420_117, c_s420_12, c_s420_120, c_s420_121, c_s420_122, c_s420_123, c_s420_124, c_s420_125, c_s420_126, c_s420_127, c_s420_13, c_s420_130, c_s420_131, c_s420_132, c_s420_133, c_s420_134, c_s420_135, c_s420_136, c_s420_137, c_s420_14, c_s420_15, c_s420_16, c_s420_17, c_s420_18, c_s420_20, c_s420_21, c_s420_22, c_s420_23, c_s420_24, c_s420_25, c_s420_26, c_s420_28, c_s420_29, c_s420_30, c_s420_31, c_s420_32, c_s420_33].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s420_34, c_s420_35, c_s420_36, c_s420_40, c_s420_41, c_s420_42, c_s420_43, c_s420_44, c_s420_45, c_s420_46, c_s420_47, c_s420_48, c_s420_50, c_s420_52, c_s420_53, c_s420_54, c_s420_55, c_s420_56, c_s420_60, c_s420_62, c_s420_63, c_s420_64, c_s420_65, c_s420_66, c_s420_70, c_s420_71, c_s420_72, c_s420_73, c_s420_74, c_s420_75, c_s420_76, c_s420_77, c_s420_80, c_s420_81, c_s420_82, c_s420_83, c_s420_84, c_s420_85, c_s420_86, c_s420_87, c_s420_90, c_s420_91, c_s420_92, c_s420_93, c_s420_94, c_s420_95, c_s420_96, c_s420_97, c_s421_1].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T40.N63

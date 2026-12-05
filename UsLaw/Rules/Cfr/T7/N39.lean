@@ -1,1672 +1,2086 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Cfr.T15.S2
-import UsLaw.Cfr.T48.S0
-import UsLaw.Cfr.T7.S0
-import UsLaw.Cfr.T7.S23
+import UsLaw.Cfr.T20.S14
+import UsLaw.Cfr.T7.S21
+import UsLaw.Cfr.T7.S22
+import UsLaw.Cfr.T7.S24
+import UsLaw.Cfr.T7.S25
+import UsLaw.Cfr.T7.S28
+import UsLaw.Usc.T31.S0
 import UsLaw.Usc.T42.S9
-import UsLaw.Usc.T44.S0
+import UsLaw.Usc.T43.S1
+import UsLaw.Usc.T48.S1
 import UsLaw.Usc.T5.S0
-import UsLaw.Usc.T5.S2
-import UsLaw.Usc.T7.S0
+import UsLaw.Usc.T5.S1
+import UsLaw.Usc.T7.S1
 import UsLaw.Usc.T7.S3
+import UsLaw.Usc.T7.S4
+import UsLaw.Usc.T7.S8
 
 namespace UsLaw.Rules.Cfr.T7.N39
 open UsLaw
 
-noncomputable def c_s789_10 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s789.10»,
+noncomputable def c_s250_53 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s250.53»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s789.10», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.10», "b", some 1⟩, rules := [{ kind := .duty, who := "Farm Service Agency Administrator", what := "coordinate APAS implementation through Director, Office of Homeland Security", quote := "The Farm Service Agency Administrator will" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s789_11 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s789.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s789.11», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.11», "a/1", some 1⟩, rules := [{ kind := .establishment, who := "APAS", what := "two priority levels identified by symbols DO and DX", quote := "There are two levels of priority" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.11», "a/2", some 2⟩, rules := [{ kind := .effect, who := "DO-rated order", what := "equal priority with other DO orders and precedes unrated", quote := "All DO-rated orders have equal priority" },
-        { kind := .effect, who := "DX-rated order", what := "equal priority with other DX orders and precedes DO", quote := "All DX-rated orders have equal priority" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.11», "a/3", some 3⟩, rules := [{ kind := .effect, who := "resource agency directive", what := "takes precedence over DX, DO, and unrated orders", refs := [⟨UsLaw.Cfr.T7.«s789.42», "", none⟩], quote := "In addition, a directive regarding priority" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.11», "b", some 4⟩, rules := [{ kind := .effect, who := "program identification symbol", what := "indicates approved program supported by rated order without priority", quote := "Program identification symbols indicate which approved" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.11», "c", some 5⟩, rules := [{ kind := .effect, who := "priority rating", what := "consists of symbol DO or DX and program symbol", quote := "A priority rating consists of the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s789_12 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s789.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s789.12», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.12», "a/1", some 1⟩, rules := [{ kind := .duty, who := "person placing rated order", what := "include appropriate priority rating in rated order", quote := "The appropriate priority rating (for example" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.12», "a/2", some 2⟩, rules := [{ kind := .duty, who := "person placing rated order", what := "include required delivery date or dates in rated order", quote := "A required delivery date or dates." }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.12», "a/3", some 3⟩, rules := [{ kind := .duty, who := "person placing rated order", what := "include authorized signature certifying compliance on rated order", quote := "The written signature on a manually" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.12», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.12», "a/4/i", some 5⟩, rules := [{ kind := .duty, who := "person placing rated order", what := "include national defense certification statement in rated order", quote := "This is a rated order certified" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.12», "a/4/ii", some 6⟩, rules := [{ kind := .permission, who := "person placing rated order", what := "add emergency preparedness sentences following required statement", cond := ["placed in support of emergency preparedness requirements"], refs := [⟨UsLaw.Cfr.T7.«s789.12», "a/4/i", some 5⟩, ⟨UsLaw.Cfr.T7.«s789.13», "e", some 18⟩], quote := "the following sentences should be added" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.12», "b", some 7⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s789_13 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s789.13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s789.13», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.13», "a/1", some 1⟩, rules := [{ kind := .duty, who := "a person", what := "accept every rated order received and fill them", refs := [⟨UsLaw.Cfr.T7.«s789.13», "", none⟩], quote := "a person must accept every rated order" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.13», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "a person", what := "discriminate against rated orders", quote := "must not discriminate against rated orders" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.13», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.13», "b/1", some 4⟩, rules := [{ kind := .prohibition, who := "a person", what := "accept rated order for specific date if unable to fill", exc := ["directed by USDA", "previously accepted lower or unrated"], refs := [⟨UsLaw.Cfr.T7.«s789.13», "b", some 3⟩], quote := "must not accept a rated order" },
-        { kind := .duty, who := "a person", what := "inform customer of earliest date and offer acceptance", cond := ["unable to fill by specific date"], exc := ["directed by USDA"], refs := [⟨UsLaw.Cfr.T7.«s789.13», "b", some 3⟩], quote := "must inform the customer of the earliest" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.13», "b/2", some 5⟩, rules := [{ kind := .prohibition, who := "a person", what := "accept DO-rated order interfering with previously accepted orders", exc := ["directed by USDA"], refs := [⟨UsLaw.Cfr.T7.«s789.13», "b", some 3⟩], quote := "must not accept a DO-rated order" },
-        { kind := .duty, who := "a person", what := "offer to accept order based on earliest possible date", cond := ["DO-rated order interferes with previous orders"], exc := ["directed by USDA"], refs := [⟨UsLaw.Cfr.T7.«s789.13», "b", some 3⟩], quote := "must offer to accept the order based" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.13», "b/3", some 6⟩, rules := [{ kind := .prohibition, who := "a person", what := "accept DX-rated order interfering with previously accepted DX orders", exc := ["directed by USDA"], refs := [⟨UsLaw.Cfr.T7.«s789.13», "b", some 3⟩], quote := "must not accept a DX-rated order" },
-        { kind := .duty, who := "a person", what := "offer to accept DX order based on earliest possible date", cond := ["DX order interferes with accepted DX orders"], exc := ["directed by USDA"], refs := [⟨UsLaw.Cfr.T7.«s789.13», "b", some 3⟩], quote := "must offer to accept the order based" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.13», "b/4", some 7⟩, rules := [{ kind := .duty, who := "a person", what := "accept only fillable rated orders based on earliest dates", cond := ["unable to fill equal priority orders same day"], exc := ["directed by USDA"], refs := [⟨UsLaw.Cfr.T7.«s789.13», "b", some 3⟩], quote := "must accept, based upon the earliest" },
-        { kind := .duty, who := "a person", what := "offer to accept rejected orders based on earliest delivery dates", cond := ["unable to fill equal priority orders same day"], exc := ["directed by USDA"], refs := [⟨UsLaw.Cfr.T7.«s789.13», "b", some 3⟩], quote := "must offer to accept the rejected orders" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.13», "b/5", some 8⟩, rules := [{ kind := .duty, who := "a person", what := "reject rated order if prohibited by Federal law", exc := ["directed by USDA"], refs := [⟨UsLaw.Cfr.T7.«s789.13», "b", some 3⟩], quote := "must reject the rated order if" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.13», "c", some 9⟩, rules := [{ kind := .permission, who := "a supplier", what := "reject rated orders in specified cases without discriminating", exc := ["directed by USDA"], refs := [⟨UsLaw.Cfr.T7.«s789.13», "c/1", some 10⟩, ⟨UsLaw.Cfr.T7.«s789.13», "c/2", some 11⟩, ⟨UsLaw.Cfr.T7.«s789.13», "c/3", some 12⟩, ⟨UsLaw.Cfr.T7.«s789.13», "c/4", some 13⟩, ⟨UsLaw.Cfr.T7.«s789.13», "c/5", some 14⟩], quote := "rated orders may be rejected in any" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.13», "c/1", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.13», "c/2", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.13», "c/3", some 12⟩, rules := [{ kind := .duty, who := "a supplier", what := "accept rated orders up to 2-year sold or provided portion", cond := ["supplier sold or provided similar items or services"], quote := "supplier is obligated to accept rated orders" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.13», "c/4", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.13», "c/5", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.13», "d", some 15⟩, rules := [{ kind := .duty, who := "a person in receipt of a rated order", what := "provide written or electronic notice of acceptance or rejection", quote := "is required to provide to the customer" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.13», "d/1", some 16⟩, rules := [{ kind := .duty, who := "a person", what := "accept or reject rated order within specified working days", exc := ["paragraph (e) applies"], when := "within 15 days DO, 10 DX", refs := [⟨UsLaw.Cfr.T7.«s789.13», "e", some 18⟩], quote := "must accept or reject a rated order" },
-        { kind := .duty, who := "a person", what := "give written or electronic reasons for rejection", cond := ["rated order is rejected"], quote := "must give reasons in writing or electronically" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.13», "d/2", some 17⟩, rules := [{ kind := .duty, who := "a person", what := "notify customer immediately and advise of new date", cond := ["accepted rated order shipment or performance delayed"], quote := "must notify the customer immediately" },
-        { kind := .duty, who := "a person", what := "provide written or electronic confirmation within 5 working days", cond := ["delay notification was given verbally"], when := "within 5 working days", quote := "written or electronic confirmation must be provided" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.13», "e", some 18⟩, rules := [{ kind := .duty, who := "a person", what := "accept or reject emergency preparedness order in writing or electronically", cond := ["order contains § 789.12(a)(4)(ii) statement"], refs := [⟨UsLaw.Cfr.T7.«s789.12», "a/4/ii", some 6⟩, ⟨UsLaw.Cfr.T7.«s789.13», "e/1", some 19⟩, ⟨UsLaw.Cfr.T7.«s789.13», "e/2", some 20⟩], quote := "must accept or reject a rated order" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.13», "e/1", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.13», "e/2", some 20⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
-
-noncomputable def c_s789_14 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s789.14»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s789.14», "a", some 0⟩, rules := [{ kind := .duty, who := "a person", what := "schedule operations in timely manner for rated order delivery", quote := "must schedule operations, including the acquisition" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.14», "b", some 1⟩, rules := [{ kind := .duty, who := "a person", what := "give DO orders preference over unrated, DX over DO/unrated", quote := "DO-rated orders must be given production" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.14», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.14», "c/1", some 3⟩, rules := [{ kind := .duty, who := "a person", what := "give precedence to conflicting rated orders by delivery sequence", cond := ["accepted rated orders of equal priority conflict"], quote := "must give precedence to the conflicting orders" },
-        { kind := .duty, who := "a person", what := "give precedence to conflicting orders with earliest receipt dates", cond := ["conflicting equal-priority orders have same delivery date"], quote := "must give precedence to those orders that" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.14», "c/2", some 4⟩, rules := [{ kind := .duty, who := "a person", what := "notify customer as provided in § 789.13(d)(2)", cond := ["delivery or performance will be delayed"], refs := [⟨UsLaw.Cfr.T7.«s789.13», "d/2", some 17⟩], quote := "must notify the customer as provided" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.14», "d", some 5⟩, rules := [{ kind := .duty, who := "a person", what := "fill rated order by using inventoried production items", cond := ["unable to purchase needed items in time"], quote := "must fill the rated order by using" },
-        { kind := .permission, who := "a person using inventoried items to fill rated order", what := "replace inventoried items with rated order", refs := [⟨UsLaw.Cfr.T7.«s789.17», "b", some 5⟩], quote := "may replace those items with the use" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s789_15 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s789.15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s789.15», "a", some 0⟩, rules := [{ kind := .duty, who := "a person", what := "use rated orders with suppliers to obtain needed items/services", quote := "must use rated orders as necessary with" },
-        { kind := .duty, who := "a person", what := "use priority rating indicated on customer's rated order", exc := ["otherwise provided or directed by USDA"], quote := "must use the priority rating indicated on" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.15», "b", some 1⟩, rules := [{ kind := .duty, who := "a person", what := "include priority rating as necessary on successive orders", quote := "priority rating must be included as necessary" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s789_16 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s789.16»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s789.16», "a", some 0⟩, rules := [{ kind := .power, who := "USDA or person placing rated order", what := "change or cancel priority rating on rated order", refs := [⟨UsLaw.Cfr.T7.«s789.16», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s789.16», "a/2", some 2⟩], quote := "may be changed or canceled by" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.16», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.16», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.16», "b", some 3⟩, rules := [{ kind := .duty, who := "a supplier", what := "give preferential treatment to amended rated order upon receipt", cond := ["unrated order becomes rated or DO becomes DX"], quote := "supplier must give the appropriate preferential treatment" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.16», "c", some 4⟩, rules := [{ kind := .effect, who := "amendment significantly altering original schedule", what := "constitutes a new rated order as of receipt date", quote := "constitutes a new rated order as of" },
-        { kind := .duty, who := "the supplier", what := "accept or reject amended order under § 789.13", refs := [⟨UsLaw.Cfr.T7.«s789.13», "", none⟩], quote := "must accept or reject the amended order" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.16», "d", some 5⟩, rules := [{ kind := .effect, who := "listed amendments", what := "do not constitute a new rated order", refs := [⟨UsLaw.Cfr.T7.«s789.16», "d/1", some 6⟩, ⟨UsLaw.Cfr.T7.«s789.16», "d/2", some 7⟩, ⟨UsLaw.Cfr.T7.«s789.16», "d/3", some 8⟩, ⟨UsLaw.Cfr.T7.«s789.16», "d/4", some 9⟩, ⟨UsLaw.Cfr.T7.«s789.16», "d/5", some 10⟩], quote := "amendments do not constitute a new rated" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.16», "d/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.16», "d/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.16», "d/3", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.16», "d/4", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.16», "d/5", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.16», "e", some 11⟩, rules := [{ kind := .duty, who := "a person", what := "cancel supplier rated orders or ratings when no longer needed", cond := ["person no longer needs items or services"], quote := "must be canceled" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.16», "f", some 12⟩, rules := [{ kind := .duty, who := "a person adding, changing, or canceling rating", what := "promptly notify all suppliers in writing", quote := "all suppliers must be promptly notified in" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s789_17 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s789.17»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s789.17», "a", some 0⟩, rules := [{ kind := .duty, who := "a person", what := "use rated orders to obtain needed items, packaging, services, MRO", refs := [⟨UsLaw.Cfr.T7.«s789.17», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s789.17», "a/2", some 2⟩, ⟨UsLaw.Cfr.T7.«s789.17», "a/3", some 3⟩, ⟨UsLaw.Cfr.T7.«s789.17», "a/4", some 4⟩], quote := "must use rated orders as necessary to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.17», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.17», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.17», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.17», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.17», "b", some 5⟩, rules := [{ kind := .permission, who := "a person", what := "use rated order to replace inventory used for rated orders", refs := [⟨UsLaw.Cfr.T7.«s789.17», "b/1", some 6⟩, ⟨UsLaw.Cfr.T7.«s789.17», "b/2", some 7⟩, ⟨UsLaw.Cfr.T7.«s789.17», "b/3", some 8⟩], quote := "may use a rated order to replace" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.17», "b/1", some 6⟩, rules := [{ kind := .duty, who := "a person replacing inventory with rated order", what := "place order within 90 days of inventory use", when := "within 90 days", quote := "order must be placed within 90 days" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.17», "b/2", some 7⟩, rules := [{ kind := .duty, who := "a person replacing inventory with rated order", what := "use DO rating and customer's program identification symbol", quote := "DO rating and the program identification symbol" },
-        { kind := .prohibition, who := "a person replacing inventory with rated order", what := "use DX rating", quote := "DX rating must not be used even" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.17», "b/3", some 8⟩, rules := [{ kind := .permission, who := "a person replacing inventory with rated order", what := "combine rated orders containing different program symbols", quote := "rated orders may be combined" },
-        { kind := .duty, who := "a person combining inventory replacement rated orders", what := "use program identification symbol DO-P4", cond := ["customer orders contain different program symbols"], quote := "symbol P4 must be used" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.17», "c", some 9⟩, rules := [{ kind := .permission, who := "a person", what := "combine DX- and DO-rated orders if identified separately", quote := "may combine DX- and DO-rated orders" },
-        { kind := .duty, who := "a person combining equal priority rated orders", what := "use program identification symbol P4", cond := ["different symbols indicated on orders of equal priority"], quote := "person must use the program identification symbol" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.17», "d", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.17», "d/1", some 11⟩, rules := [{ kind := .permission, who := "a person", what := "combine rated and unrated order quantities on one order", refs := [⟨UsLaw.Cfr.T7.«s789.17», "d/1/i", some 12⟩, ⟨UsLaw.Cfr.T7.«s789.17», "d/1/ii", some 13⟩], quote := "may combine rated and unrated order quantities" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.17», "d/1/i", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.17», "d/1/ii", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.17», "d/2", some 14⟩, rules := [{ kind := .duty, who := "a supplier", what := "accept or reject rated portion and give preferential treatment", refs := [⟨UsLaw.Cfr.T7.«s789.13», "", none⟩], quote := "must accept or reject the rated portion" },
-        { kind := .prohibition, who := "anyone", what := "use this part to require preference for unrated portion", quote := "must not be used to require preferential" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.17», "d/3", some 15⟩, rules := [{ kind := .permission, who := "a supplier", what := "submit request for adjustment or exception", refs := [⟨UsLaw.Cfr.T7.«s789.60», "", none⟩], quote := "may submit a request for adjustment or" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.17», "e", some 16⟩, rules := [{ kind := .permission, who := "a person", what := "place rated order for minimum commercially procurable quantity", quote := "may place a rated order for the" },
-        { kind := .duty, who := "a person", what := "combine rated orders if possible to obtain minimum quantities", refs := [⟨UsLaw.Cfr.T7.«s789.17», "c", some 9⟩], quote := "must combine rated orders as provided in" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.17», "f", some 17⟩, rules := [{ kind := .exemption, who := "a person", what := "priority rating requirement for orders under threshold", amt := "$75,000 or half SAT", refs := [⟨UsLaw.Cfr.T48.«s2.101», "", none⟩], quote := "not required to place a priority rating" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s789_18 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s789.18»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s789.18», "a", some 0⟩, rules := [{ kind := .permission, who := "persons with proper authority", what := "place rated orders for approved program needs", quote := "may be placed only by persons with" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.18», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "a person", what := "place DO- or DX-rated order without USDA authorization", quote := "must not place a DO- or DX-rated" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.18», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "anyone", what := "use rated orders for listed improper purposes", refs := [⟨UsLaw.Cfr.T7.«s789.18», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T7.«s789.18», "a/2/ii", some 4⟩, ⟨UsLaw.Cfr.T7.«s789.18», "a/2/iii", some 5⟩, ⟨UsLaw.Cfr.T7.«s789.18», "a/2/iv", some 6⟩, ⟨UsLaw.Cfr.T7.«s789.18», "a/2/v", some 7⟩, ⟨UsLaw.Cfr.T7.«s789.18», "a/2/vi", some 10⟩], quote := "must not be used to obtain" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.18», "a/2/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.18», "a/2/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.18», "a/2/iii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.18», "a/2/iv", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.18», "a/2/v", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.18», "a/2/v/A", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.18», "a/2/v/B", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.18», "a/2/vi", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.18», "b/1", some 12⟩, rules := [{ kind := .exemption, who := "specified resources", what := "provisions of this part do not apply", exc := ["authorized by resource agency with jurisdiction"], refs := [⟨UsLaw.Cfr.T7.«s789.10», "", none⟩, ⟨UsLaw.Cfr.T7.«s789.18», "b/1/i", some 13⟩, ⟨UsLaw.Cfr.T7.«s789.18», "b/1/ii", some 14⟩, ⟨UsLaw.Cfr.T7.«s789.18», "b/1/iii", some 15⟩, ⟨UsLaw.Cfr.T7.«s789.18», "b/1/iv", some 16⟩, ⟨UsLaw.Cfr.T7.«s789.18», "b/1/v", some 17⟩], quote := "provisions of this part are not applicable" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.18», "b/1/i", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.18», "b/1/ii", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.18», "b/1/iii", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.18», "b/1/iv", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.18», "b/1/v", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.18», "b/2", some 18⟩, rules := [{ kind := .prohibition, who := "anyone", what := "apply priorities and allocations authority to certain communications services", quote := "may not be applied to communications services" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s789_2 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s789.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s789.2», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.2», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "prioritize contracts and allocate food, livestock, plant health, farm resources", quote := "The Secretary of Agriculture with respect" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.2», "a/2", some 2⟩, rules := [{ kind := .power, who := "Secretary of Energy", what := "prioritize contracts and allocate all forms of energy", quote := "The Secretary of Energy with respect" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.2», "a/3", some 3⟩, rules := [{ kind := .power, who := "Secretary of Health and Human Services", what := "prioritize contracts and allocate health resources", quote := "The Secretary of Health and Human" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.2», "a/4", some 4⟩, rules := [{ kind := .power, who := "Secretary of Transportation", what := "prioritize contracts and allocate civil transportation", quote := "The Secretary of Transportation with respect" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.2», "a/5", some 5⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "prioritize contracts and allocate water resources", quote := "The Secretary of Defense with respect" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.2», "a/6", some 6⟩, rules := [{ kind := .power, who := "Secretary of Commerce", what := "prioritize contracts and allocate all other materials, services, facilities", quote := "The Secretary of Commerce with respect" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.2», "b", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.2», "b/1", some 8⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "determine programs to promote national defense in writing", quote := "The Secretary of Defense with respect" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.2», "b/2", some 9⟩, rules := [{ kind := .power, who := "Secretary of Energy", what := "determine programs to promote national defense in writing", quote := "The Secretary of Energy with respect" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.2», "b/3", some 10⟩, rules := [{ kind := .power, who := "Secretary of Homeland Security", what := "determine programs to promote national defense in writing", quote := "The Secretary of Homeland Security with" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s789_20 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s789.20»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s789.20», "a", some 0⟩, rules := [{ kind := .power, who := "USDA", what := "forward special priorities assistance request to another resource agency", cond := ["FSA unable to resolve and assistance warranted"], refs := [⟨UsLaw.Cfr.T7.«s789.73», "", none⟩], quote := "USDA may forward the request to another" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.20», "b", some 1⟩, rules := [{ kind := .permission, who := "a person", what := "use special priorities assistance for any consistent reason", quote := "assistance is available for any reason consistent" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.20», "c", some 2⟩, rules := [{ kind := .duty, who := "an applicant", what := "submit assistance request on Form AD-2102 to FSA", refs := [⟨UsLaw.Cfr.T7.«s789.20», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s789.73», "", none⟩], quote := "must be submitted on Form AD-2102" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s789_21 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s789.21»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s789.21», "a", some 0⟩, rules := [{ kind := .permission, who := "a person", what := "request authority to use priority rating for unrated items", cond := ["rated order likely delayed without needed items"], quote := "may request the authority to use a" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.21», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.21», "b/1", some 2⟩, rules := [{ kind := .duty, who := "an applicant", what := "submit equipment priority rating request to Commerce on BIS-999", refs := [⟨UsLaw.Cfr.T15.«s700.51», "", none⟩], quote := "must be submitted to the U.S. Department" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.21», "b/2", some 3⟩, rules := [{ kind := .permission, who := "a person authorized for equipment priority rating", what := "use rated order to purchase or lease equipment", refs := [⟨UsLaw.Cfr.T7.«s789.21», "b/2", some 3⟩], quote := "rated order may be used either to" },
-        { kind := .prohibition, who := "a person leasing equipment under rated order", what := "lease from person not leasing or unwilling to lease", quote := "equipment may be leased only from a" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.21», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.21», "c/1", some 5⟩, rules := [{ kind := .power, who := "USDA", what := "authorize person to place advance priority rating on supplier order", quote := "USDA, in order to promote the national" },
-        { kind := .duty, who := "a person requesting advance rating authority", what := "obtain sponsorship of request from USDA", quote := "must obtain sponsorship of the request from" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.21», "c/2", some 6⟩, rules := [{ kind := .duty, who := "a person requesting advance rating authority", what := "include required understanding statements in request", quote := "must state the following in the request" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.21», "c/3", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.21», "c/3/i", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.21», "c/3/ii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.21», "c/3/iii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.21», "c/3/iv", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.21», "c/3/v", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.21», "c/4", some 13⟩, rules := [{ kind := .power, who := "USDA", what := "require periodic reports on use of advance rating authority", refs := [⟨UsLaw.Cfr.T7.«s789.21», "c", some 4⟩], quote := "USDA may require periodic reports on the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.21», "c/5", some 14⟩, rules := [{ kind := .duty, who := "the person", what := "promptly notify supplier that priority rating is canceled", cond := ["rated prime contract is not issued"], quote := "will promptly notify each supplier who has" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s789_22 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s789.22»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s789.22», "a", some 0⟩, rules := [{ kind := .purpose, who := "USDA", what := "examples where special priorities assistance is usually provided", refs := [⟨UsLaw.Cfr.T7.«s789.22», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s789.22», "a/2", some 2⟩], quote := "usually provided in situations in which" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.22», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.22», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.22», "b", some 3⟩, rules := [{ kind := .purpose, who := "USDA", what := "other examples of special priorities assistance", refs := [⟨UsLaw.Cfr.T7.«s789.22», "b/1", some 4⟩, ⟨UsLaw.Cfr.T7.«s789.22», "b/2", some 5⟩, ⟨UsLaw.Cfr.T7.«s789.22», "b/3", some 6⟩, ⟨UsLaw.Cfr.T7.«s789.22», "b/4", some 7⟩, ⟨UsLaw.Cfr.T7.«s789.22», "b/5", some 8⟩], quote := "Other examples of special priorities assistance include" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.22», "b/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.22», "b/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.22», "b/3", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.22», "b/4", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.22», "b/5", some 8⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s789_23 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s789.23»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s789.23», "a", some 0⟩, rules := [{ kind := .duty, who := "an applicant", what := "establish urgent need and reasonable effort in assistance request", refs := [⟨UsLaw.Cfr.T7.«s789.23», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s789.23», "a/2", some 2⟩], quote := "must establish that" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.23», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.23», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.23», "b", some 3⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s789_24 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s789.24»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s789.24», "a", some 0⟩, rules := [{ kind := .prohibition, who := "USDA", what := "provide special priorities assistance in specified instances", refs := [⟨UsLaw.Cfr.T7.«s789.24», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s789.24», "a/2", some 2⟩, ⟨UsLaw.Cfr.T7.«s789.24», "a/3", some 3⟩, ⟨UsLaw.Cfr.T7.«s789.24», "a/4", some 4⟩, ⟨UsLaw.Cfr.T7.«s789.24», "a/5", some 5⟩], quote := "assistance must not be provided include" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.24», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.24», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.24», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.24», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.24», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.24», "b", some 6⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s789_3 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s789.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s789.3», "", none⟩, rules := [{ kind := .effect, who := "specified programs promoting national defense", what := "eligible for priorities and allocations support", quote := "Certain programs that promote the national" }] }],
-    worded := [none] }
-
-noncomputable def c_s789_30 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s789.30»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s789.30», "a", some 0⟩, rules := [{ kind := .purpose, who := "Federal Government", what := "allocations authority policy under Title I DPA", refs := [⟨UsLaw.Cfr.T7.«s789.30», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s789.30», "a/2", some 2⟩], quote := "policy of the Federal Government that the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.30», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.30», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "Federal Government", what := "use allocations authority to ration materials or services at retail", quote := "Not be used to ration materials or" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.30», "b", some 3⟩, rules := [{ kind := .duty, who := "USDA", what := "distribute allocations orders equitably among suppliers", quote := "Allocations orders, when used, will be distributed" },
-        { kind := .prohibition, who := "USDA", what := "require person to relinquish disproportionate civilian market share", quote := "not require any person to relinquish a" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s789_31 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s789.31»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s789.31», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.31», "a/1", some 1⟩, rules := [{ kind := .duty, who := "USDA", what := "include written determination under EO 13603 in plan", when := "planning to execute allocations authority", refs := [⟨UsLaw.Cfr.T7.«s789.31», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s789.31», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.31», "a/2", some 2⟩, rules := [{ kind := .duty, who := "USDA", what := "include detailed description of situation in plan", when := "planning to execute allocations authority", refs := [⟨UsLaw.Cfr.T7.«s789.31», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.31», "a/3", some 3⟩, rules := [{ kind := .duty, who := "USDA", what := "include statement of specific objectives in plan", when := "planning to execute allocations authority", refs := [⟨UsLaw.Cfr.T7.«s789.31», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.31», "a/4", some 4⟩, rules := [{ kind := .duty, who := "USDA", what := "include list of resources to be allocated in plan", when := "planning to execute allocations authority", refs := [⟨UsLaw.Cfr.T7.«s789.31», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.31», "a/5", some 5⟩, rules := [{ kind := .duty, who := "USDA", what := "include list of resource sources in plan", when := "planning to execute allocations authority", refs := [⟨UsLaw.Cfr.T7.«s789.31», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.31», "a/6", some 6⟩, rules := [{ kind := .duty, who := "USDA", what := "include detailed description of allocations orders in plan", when := "planning to execute allocations authority", refs := [⟨UsLaw.Cfr.T7.«s789.31», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.31», "a/7", some 7⟩, rules := [{ kind := .duty, who := "USDA", what := "include evaluation of civilian market impact in plan", when := "planning to execute allocations authority", refs := [⟨UsLaw.Cfr.T7.«s789.31», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.31», "a/8", some 8⟩, rules := [{ kind := .duty, who := "USDA", what := "include proposed actions to mitigate civilian market disruptions", when := "planning to execute allocations authority", refs := [⟨UsLaw.Cfr.T7.«s789.31», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.31», "b", some 9⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s789_32 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s789.32»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s789.32», "", none⟩, rules := [{ kind := .effect, who := "allocations order", what := "takes precedence over unrelated rated order or priorities directive", cond := ["conflict occurs between them"], quote := "allocations order takes precedence" }] }],
-    worded := [none] }
-
-noncomputable def c_s789_33 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s789.33»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s789.33», "a", some 0⟩, rules := [{ kind := .prohibition, who := "USDA", what := "must not control general distribution in civilian market", exc := ["Secretary satisfies finding, submission, and approval requirements"], refs := [⟨UsLaw.Cfr.T7.«s789.33», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s789.33», "a/2", some 4⟩, ⟨UsLaw.Cfr.T7.«s789.33», "a/3", some 5⟩], quote := "No allocations by USDA may be used" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.33», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "make written finding regarding scarce material and civilian dislocation", refs := [⟨UsLaw.Cfr.T7.«s789.33», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s789.33», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T7.«s789.33», "a/1/ii", some 3⟩], quote := "Made a written finding that" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.33», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.33», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.33», "a/2", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "submit finding for President's approval through specified Assistants", refs := [⟨UsLaw.Cfr.T7.«s789.33», "a", some 0⟩], quote := "Submitted the finding for the President's approval" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.33», "a/3", some 5⟩, rules := [{ kind := .duty, who := "President", what := "approve written finding", refs := [⟨UsLaw.Cfr.T7.«s789.33», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s789.33», "a/1", some 1⟩], quote := "The President has approved the finding" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.33», "b", some 6⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s789_34 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s789.34»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s789.34», "a", some 0⟩, rules := [{ kind := .definition, who := "allocations order", what := "means set-asides, directives, and allotments for allocations actions", refs := [⟨UsLaw.Cfr.T7.«s789.34», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s789.34», "a/2", some 2⟩, ⟨UsLaw.Cfr.T7.«s789.34», "a/3", some 3⟩], quote := "The three types of allocations orders" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.34», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.34», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.34», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.34», "b", some 4⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s789_35 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s789.35»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s789.35», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.35», "a/1", some 1⟩, rules := [{ kind := .duty, who := "USDA", what := "include detailed description of required allocations actions", scope := "allocations order", quote := "A detailed description of the required" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.35», "a/2", some 2⟩, rules := [{ kind := .duty, who := "USDA", what := "include specific start and end calendar dates", scope := "allocations order", quote := "Specific start and end calendar dates" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.35», "a/3", some 3⟩, rules := [{ kind := .duty, who := "USDA", what := "include Secretary's written signature, digital signature, or name", scope := "allocations order", quote := "The Secretary's written signature on a" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.35», "a/4", some 4⟩, rules := [{ kind := .duty, who := "USDA", what := "include mandatory national defense certification statement", scope := "allocations order", quote := "A statement that reads: “This is" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.35», "a/5", some 5⟩, rules := [{ kind := .duty, who := "USDA", what := "include current copy of APAS regulation", scope := "allocations order", quote := "A current copy of the APAS" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.35», "b", some 6⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s789_36 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s789.36»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s789.36», "a", some 0⟩, rules := [{ kind := .duty, who := "person", what := "accept and comply with fulfilled allocations orders received", quote := "A person must accept every allocations" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.36», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "must not discriminate against an allocations order", quote := "A person must not discriminate against" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.36», "c", some 2⟩, rules := [{ kind := .duty, who := "person", what := "comply with § 789.60 upon realizing inability", cond := ["circumstances prevent accepting allocations order"], refs := [⟨UsLaw.Cfr.T7.«s789.60», "", none⟩], quote := "must comply with the provisions specified" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s789_37 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s789.37»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s789.37», "", none⟩, rules := [{ kind := .permission, who := "USDA", what := "may change or cancel allocations order by official action", quote := "An allocations order may be changed" }] }],
-    worded := [none] }
-
-noncomputable def c_s789_40 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s789.40»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s789.40», "a", some 0⟩, rules := [{ kind := .power, who := "USDA", what := "take official actions implementing this part", quote := "USDA may take specific official actions" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.40», "b", some 1⟩, rules := [{ kind := .other, who := "official actions", what := "discussed in this subpart and § 789.51(c)", refs := [⟨UsLaw.Cfr.T7.«s789.51», "c", some 4⟩], quote := "Several of these official actions (rating" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s789_41 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s789.41»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s789.41», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.41», "a/1", some 1⟩, rules := [{ kind := .effect, who := "rating authorization", what := "permits person to place priority rating on unratable order", quote := "Permits a person to place a" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.41», "a/2", some 2⟩, rules := [{ kind := .effect, who := "rating authorization", what := "authorizes person to modify priority rating on specific order", quote := "Authorizes a person to modify a" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.41», "b", some 3⟩, rules := [{ kind := .procedure, who := "person", what := "request priority rating authority under § 789.21", refs := [⟨UsLaw.Cfr.T7.«s789.21», "", none⟩], quote := "To request priority rating authority, see" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s789_42 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s789.42»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s789.42», "a", some 0⟩, rules := [{ kind := .definition, who := "directive", what := "official action requiring taking or refraining from certain actions", quote := "A directive is an official action" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.42», "b", some 1⟩, rules := [{ kind := .duty, who := "person", what := "comply with each directive issued", quote := "A person must comply with each" },
-        { kind := .prohibition, who := "person", what := "must not use or extend directive for items", exc := ["expressly authorized in directive"], quote := "person may not use or extend" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.42», "c", some 2⟩, rules := [{ kind := .effect, who := "priorities directive", what := "takes precedence over DX-rated, DO-rated, and unrated orders", exc := ["contrary instruction appears in directive"], quote := "priorities directive takes precedence over all" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.42», "d", some 3⟩, rules := [{ kind := .effect, who := "allocations directive", what := "takes precedence over priorities directives, rated and unrated orders", exc := ["contrary instruction appears in directive"], quote := "allocations directive takes precedence over all" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s789_43 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s789.43»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s789.43», "a", some 0⟩, rules := [{ kind := .definition, who := "letter of understanding", what := "official action reflecting agreed resolution of priorities assistance", quote := "A letter of understanding is an" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.43», "b", some 1⟩, rules := [{ kind := .prohibition, who := "USDA", what := "must not use letter of understanding to alter scheduling", quote := "A letter of understanding is not" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s789_50 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s789.50»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s789.50», "a", some 0⟩, rules := [{ kind := .power, who := "USDA", what := "take official actions necessary for enforcement or administration", quote := "USDA may take specific official actions" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.50», "b", some 1⟩, rules := [{ kind := .duty, who := "person placing or receiving order", what := "comply with provisions of this part", quote := "Any person who places or receives" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.50», "c", some 2⟩, rules := [{ kind := .penalty, who := "person committing willful violation", what := "criminal penalties under Defense Production Act and § 789.54", refs := [⟨UsLaw.Cfr.T7.«s789.54», "", none⟩], quote := "Willful violation of the provisions of" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s789_51 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s789.51»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s789.51», "a", some 0⟩, rules := [{ kind := .definition, who := "audits and investigations", what := "official examinations of writings and information for compliance", quote := "Audits and investigations are official examinations" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.51», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.51», "b/1", some 2⟩, rules := [{ kind := .duty, who := "USDA", what := "define scope and purpose in official action", when := "undertaking audit, investigation, or inquiry", refs := [⟨UsLaw.Cfr.T7.«s789.51», "b", some 1⟩], quote := "Define the scope and purpose in" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.51», "b/2", some 3⟩, rules := [{ kind := .duty, who := "USDA", what := "ascertain sought information not available from responsible agencies", when := "undertaking audit, investigation, or inquiry", refs := [⟨UsLaw.Cfr.T7.«s789.51», "b", some 1⟩], quote := "Have ascertained that the information sought" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.51», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.51», "c/1", some 5⟩, rules := [{ kind := .power, who := "USDA", what := "issue administrative subpoena requiring appearance, testimony, or production", quote := "An administrative subpoena requires a person" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.51», "c/2", some 6⟩, rules := [{ kind := .power, who := "USDA", what := "issue demand for information to furnish necessary information", quote := "A demand for information requires a" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.51», "c/3", some 7⟩, rules := [{ kind := .power, who := "USDA", what := "issue inspection authorization requiring interviews and inspection", quote := "An inspection authorization requires a person" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.51», "d", some 8⟩, rules := [{ kind := .exemption, who := "person", what := "need not produce writings outside usual keeping place", cond := ["certified true copies or content stipulation furnished"], when := "prior to specified return date", quote := "The production of books, records, documents" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.51», "e", some 9⟩, rules := [{ kind := .duty, who := "USDA", what := "include recipient details, evidence sought, relevance, and requirements", scope := "administrative subpoena, demand, inspection authorization", quote := "An administrative subpoena, demand for information" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.51», "f", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.51», "f/1", some 11⟩, rules := [{ kind := .procedure, who := "USDA", what := "serve demand, inspection authorization, or subpoena as specified", quote := "Service of a demand for information" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.51», "f/2", some 12⟩, rules := [{ kind := .procedure, who := "USDA", what := "serve non-individual via partner or authorized agent", quote := "Service upon other than an individual" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.51», "f/3", some 13⟩, rules := [{ kind := .procedure, who := "individual 18 or over", what := "serve document, prepare affidavit, and return documents", quote := "Any individual 18 years of age" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s250.53», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.53», "a/1", some 1⟩, rules := [{ kind := .duty, who := "recipient agency", what := "include contract and procurement provision requiring food service management crediting", refs := [⟨UsLaw.Cfr.T7.«s250.53», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s250.51», "a", some 0⟩], quote := "A statement that the food service management company must credit" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.53», "a/2", some 2⟩, rules := [{ kind := .duty, who := "recipient agency", what := "include contract and procurement provision specifying method, frequency, documentation of crediting", refs := [⟨UsLaw.Cfr.T7.«s250.53», "a", some 0⟩], quote := "The method and frequency by which crediting" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.53», "a/3", some 3⟩, rules := [{ kind := .duty, who := "recipient agency", what := "include contract and procurement provision specifying crediting valuation method or actual values", refs := [⟨UsLaw.Cfr.T7.«s250.53», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s250.51», "c", some 4⟩], quote := "The method of determining the donated food values" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.53», "a/4", some 4⟩, rules := [{ kind := .duty, who := "recipient agency", what := "include contract and procurement provision specifying activities and part 250 compliance assurance", refs := [⟨UsLaw.Cfr.T7.«s250.53», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s250.50», "d", some 3⟩], quote := "Any activities relating to donated foods" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.53», "a/5", some 5⟩, rules := [{ kind := .duty, who := "recipient agency", what := "include contract and procurement statement requiring use of beef, pork, and end products", refs := [⟨UsLaw.Cfr.T7.«s250.53», "a", some 0⟩], quote := "A statement that the food service management company will use all donated beef" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.53», "a/6", some 6⟩, rules := [{ kind := .duty, who := "recipient agency", what := "include contract and procurement statement requiring use of other foods or substitutes", refs := [⟨UsLaw.Cfr.T7.«s250.53», "a", some 0⟩], quote := "A statement that the food service management company will use all other donated foods" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.53», "a/7", some 7⟩, rules := [{ kind := .duty, who := "recipient agency", what := "include contract and procurement assurance that end product procurement complies with requirements", refs := [⟨UsLaw.Cfr.T7.«s250.53», "a", some 0⟩], quote := "Assurance that the procurement of processed end products" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.53», "a/8", some 8⟩, rules := [{ kind := .duty, who := "recipient agency", what := "include contract and procurement assurance that company will not enter processing agreement", refs := [⟨UsLaw.Cfr.T7.«s250.53», "a", some 0⟩], quote := "Assurance that the food service management company will not itself enter" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.53», "a/9", some 9⟩, rules := [{ kind := .duty, who := "recipient agency", what := "include contract and procurement assurance that company complies with storage/inventory rules", refs := [⟨UsLaw.Cfr.T7.«s250.53», "a", some 0⟩], quote := "Assurance that the food service management company will comply with the storage" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.53», "a/10", some 10⟩, rules := [{ kind := .duty, who := "recipient agency", what := "include contract and procurement statement authorizing government onsite reviews of food service", refs := [⟨UsLaw.Cfr.T7.«s250.53», "a", some 0⟩], quote := "may perform onsite reviews of the food service" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.53», "a/11", some 11⟩, rules := [{ kind := .duty, who := "recipient agency", what := "include contract and procurement statement that company will maintain records under § 250.54(b)", refs := [⟨UsLaw.Cfr.T7.«s250.53», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s250.54», "b", some 4⟩], quote := "A statement that the food service management company will maintain records" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.53», "a/12", some 12⟩, rules := [{ kind := .duty, who := "recipient agency", what := "include contract and procurement statement that extensions/renewals depend on fulfilling provisions", refs := [⟨UsLaw.Cfr.T7.«s250.53», "a", some 0⟩], quote := "A statement that extensions or renewals" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.53», "b", some 13⟩, rules := [{ kind := .duty, who := "recipient agency", what := "include in cost-reimbursable contracts and procurements paragraph (a) provisions and no-charge statement", refs := [⟨UsLaw.Cfr.T7.«s250.53», "a", some 0⟩], quote := "cost-reimbursable contract must include the same provisions" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 
-noncomputable def c_s789_52 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s789.52»,
+noncomputable def c_s250_54 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s250.54»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s789.52», "a", some 0⟩, rules := [{ kind := .power, who := "USDA representative", what := "seek compulsory process", cond := ["person refuses access to premises or information"], quote := "USDA representative may seek compulsory process" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.52», "b", some 1⟩, rules := [{ kind := .power, who := "USDA", what := "seek compulsory process in advance", cond := ["reason to believe refusal or circumstances warrant"], quote := "Compulsory process may be sought in" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T7.«s250.54», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.54», "a/1", some 1⟩, rules := [{ kind := .duty, who := "recipient agency", what := "maintain records of donated foods and products received and provided", refs := [⟨UsLaw.Cfr.T7.«s250.54», "a", some 0⟩], quote := "recipient agency must maintain the following" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.54», "a/2", some 2⟩, rules := [{ kind := .duty, who := "recipient agency", what := "maintain documentation that food service management company credited it", refs := [⟨UsLaw.Cfr.T7.«s250.51», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s250.54», "a", some 0⟩], quote := "recipient agency must maintain the following" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.54», "a/3", some 3⟩, rules := [{ kind := .duty, who := "recipient agency", what := "maintain records of actual donated food values used", refs := [⟨UsLaw.Cfr.T7.«s250.54», "a", some 0⟩], quote := "recipient agency must maintain the following" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.54», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.54», "b/1", some 5⟩, rules := [{ kind := .duty, who := "food service management company", what := "maintain records of donated foods and products received", refs := [⟨UsLaw.Cfr.T7.«s250.54», "b", some 4⟩], quote := "food service management company must maintain" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.54», "b/2", some 6⟩, rules := [{ kind := .duty, who := "food service management company", what := "maintain documentation that it credited the recipient agency", refs := [⟨UsLaw.Cfr.T7.«s250.51», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s250.54», "b", some 4⟩], quote := "food service management company must maintain" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.54», "b/3", some 7⟩, rules := [{ kind := .duty, who := "food service management company", what := "maintain documentation of procurement of processed end products", refs := [⟨UsLaw.Cfr.T7.«s250.54», "b", some 4⟩], quote := "food service management company must maintain" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.54», "c", some 8⟩, rules := [{ kind := .duty, who := "recipient agency", what := "ensure food service management company compliance via monitoring", quote := "recipient agency must ensure that the" },
+        { kind := .duty, who := "recipient agency", what := "conduct reconciliation of credited donated food values", when := "at least annually and upon contract termination", refs := [⟨UsLaw.Cfr.T7.«s250.51», "a", some 0⟩], quote := "must also conduct a reconciliation at least" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.54», "d", some 9⟩, rules := [{ kind := .power, who := "Department", what := "conduct reviews of food service management company operations", quote := "Department may conduct reviews of food" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
 
-noncomputable def c_s789_53 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s789.53»,
+noncomputable def c_s250_56 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s250.56»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s789.53», "a", some 0⟩, rules := [{ kind := .permission, who := "USDA", what := "inform person in writing when compliance was not met", quote := "USDA may inform the person in" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.53», "b", some 1⟩, rules := [{ kind := .permission, who := "USDA", what := "inform person in writing of particulars and corrective action", cond := ["noncompliance was inadvertent"], quote := "person may be informed in writing" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s789_54 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s789.54»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s789.54», "a", some 0⟩, rules := [{ kind := .penalty, who := "person committing willful violation", what := "fine, imprisonment, or both upon conviction", amt := "max $10,000 or 1 year under DPA; max $50,000 or 3 years under MSSA", quote := "Willful violation of the Defense Production" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.54», "b", some 1⟩, rules := [{ kind := .power, who := "Government", what := "seek injunction from court to prohibit violation or enforce", quote := "The Government may also seek an" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.54», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.54», "c/1", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "must not solicit, influence, or permit prohibited acts", refs := [⟨UsLaw.Cfr.T7.«s789.54», "c", some 2⟩], quote := "Soliciting, influencing, or permitting another" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.54», "c/2", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "must not conspire or act in concert for violations", refs := [⟨UsLaw.Cfr.T7.«s789.54», "c", some 2⟩], quote := "Conspiring or acting in concert with" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.54», "c/3", some 5⟩, rules := [{ kind := .prohibition, who := "person", what := "must not deliver item believed used in violation", refs := [⟨UsLaw.Cfr.T7.«s789.54», "c", some 2⟩], quote := "Delivering any item if the person" },
-        { kind := .duty, who := "person withholding delivery", what := "immediately notify USDA delivery was not made", refs := [⟨UsLaw.Cfr.T7.«s789.54», "c", some 2⟩], quote := "person must immediately notify USDA that" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s789_55 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s789.55»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s789.55», "", none⟩, rules := [{ kind := .duty, who := "person", what := "immediately notify USDA for resolution of compliance conflict", cond := ["compliance would prevent filling order or complying"], quote := "person must immediately notify USDA for" }] }],
-    worded := [none] }
-
-noncomputable def c_s789_60 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s789.60»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s789.60», "a", some 0⟩, rules := [{ kind := .right, who := "person", what := "submit request for adjustment or exception", refs := [⟨UsLaw.Cfr.T7.«s789.73», "", none⟩, ⟨UsLaw.Cfr.T7.«s789.60», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s789.60», "a/2", some 2⟩], quote := "person may submit a request to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.60», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.60», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.60», "b", some 3⟩, rules := [{ kind := .duty, who := "person requesting relief", what := "submit written request containing facts, circumstances, and reasons", scope := "request for adjustment or exception", quote := "Each request for adjustment or exception" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.60», "c", some 4⟩, rules := [{ kind := .effect, who := "request for adjustment or exception", what := "does not relieve person from obligation to comply", exc := ["interim relief granted in writing by Deputy Administrator"], quote := "submission of a request for adjustment" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.60», "d", some 5⟩, rules := [{ kind := .right, who := "person", what := "appeal decision of Deputy Administrator to FSA Administrator", refs := [⟨UsLaw.Cfr.T7.«s789.61», "", none⟩], quote := "may be appealed to the Farm" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s789_61 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s789.61»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s789.61», "a", some 0⟩, rules := [{ kind := .right, who := "person denied adjustment or exception", what := "appeal denial to Farm Service Agency Administrator", refs := [⟨UsLaw.Cfr.T7.«s789.60», "", none⟩], quote := "may appeal to the Farm Service" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.61», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.61», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "appellant", what := "ensure appeal received by Administrator within 45 days", exc := ["paragraph (b)(2) applies", "Administrator accepts for good cause"], refs := [⟨UsLaw.Cfr.T7.«s789.61», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s789.61», "b/2", some 3⟩], quote := "appeal must be received by the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.61», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "appellant", what := "ensure emergency preparedness appeal received within 15 days", scope := "emergency preparedness rated orders", refs := [⟨UsLaw.Cfr.T7.«s789.61», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s789.13», "e", some 18⟩], quote := "appeal must be received by the Farm Service Agency Administrator no later than 15 days" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.61», "c", some 4⟩, rules := [{ kind := .prohibition, who := "appellant", what := "contract performance under order may not be stayed", quote := "Contract performance under the order may" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.61», "d", some 5⟩, rules := [{ kind := .duty, who := "appellant", what := "submit written appeal with full facts, circumstances, and reasons", quote := "Each appeal must be in writing" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.61», "e", some 6⟩, rules := [{ kind := .right, who := "appellant", what := "request in writing an informal hearing", quote := "appellant may request, in writing, an" },
-        { kind := .power, who := "Farm Service Agency Administrator", what := "grant or deny request for informal hearing", quote := "may be granted or denied at" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.61», "f", some 7⟩, rules := [{ kind := .power, who := "Farm Service Agency Administrator", what := "designate Farm Service Agency employee to conduct hearing", when := "hearing is granted", quote := "Farm Service Agency Administrator may designate" },
-        { kind := .power, who := "hearing officer", what := "determine procedural questions and impose reasonable limitations", when := "hearing is granted", quote := "hearing officer will determine all procedural" },
-        { kind := .duty, who := "appellant", what := "pay printed transcript expenses", cond := ["hearing officer decides printed transcript necessary"], quote := "transcript expenses must be paid by" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.61», "g", some 8⟩, rules := [{ kind := .power, who := "Farm Service Agency Administrator", what := "consider appeal information, recommendations, or consult others", when := "determining an appeal", quote := "Farm Service Agency Administrator may consider" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.61», "h", some 9⟩, rules := [{ kind := .effect, who := "appeal submission", what := "does not relieve obligation to comply", exc := ["relief granted in writing by Administrator"], quote := "submission of an appeal under this" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.61», "h/i", some 10⟩, rules := [{ kind := .duty, who := "Farm Service Agency Administrator", what := "decide appeal within 5 days, or 1 day for emergency", amt := "5 days, or 1 day", quote := "decision of the Farm Service Agency" },
-        { kind := .duty, who := "Farm Service Agency Administrator", what := "issue written statement of reasons to appellant", quote := "Administrator will issue a written statement" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s789_70 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s789.70»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s789.70», "", none⟩, rules := [{ kind := .exemption, who := "person", what := "not liable for damages or penalties from compliance", quote := "person will not be held liable" }] }],
-    worded := [none] }
-
-noncomputable def c_s789_71 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s789.71»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s789.71», "a", some 0⟩, rules := [{ kind := .duty, who := "person", what := "make and preserve accurate transaction records for 3 years", amt := "at least 3 years", quote := "make and preserve for at least" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.71», "b", some 1⟩, rules := [{ kind := .duty, who := "person", what := "maintain records in sufficient detail to permit compliance determination", quote := "Records must be maintained in sufficient" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.71», "c", some 2⟩, rules := [{ kind := .duty, who := "person", what := "make required records available for examination on demand", refs := [⟨UsLaw.Cfr.T7.«s789.51», "", none⟩], quote := "Records required to be maintained by" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.71», "d", some 3⟩, rules := [{ kind := .duty, who := "person", what := "develop, maintain, and submit required records and reports", quote := "persons must develop, maintain, and submit" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.71», "e", some 4⟩, rules := [{ kind := .effect, who := "submitted information", what := "deemed confidential under section 705(d) Defense Production Act", quote := "deemed to be confidential under section" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s250.56», "a", some 0⟩, rules := [{ kind := .duty, who := "Department", what := "provide donated foods in NSLP to distributing agencies", quote := "Department provides donated foods in NSLP" },
+        { kind := .duty, who := "distributing agencies", what := "provide donated foods to participating school food authorities", quote := "Distributing agencies provide donated foods to" },
+        { kind := .duty, who := "distributing agency", what := "confirm participation of school food authorities in NSLP", cond := ["State administering agency is different"], quote := "distributing agency must confirm the participation" },
+        { kind := .duty, who := "distributing agencies and school food authorities", what := "adhere to Federal regulations in 7 CFR part 210", quote := "must adhere to Federal regulations in" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.56», "b", some 1⟩, rules := [{ kind := .duty, who := "Department", what := "purchase wide variety of foods for NSLP distribution", when := "each school year", quote := "Department purchases a wide variety of" },
+        { kind := .duty, who := "Department", what := "post list of available foods on FNS Web site", quote := "list of available foods is posted" },
+        { kind := .permission, who := "distributing agency", what := "receive Section 14, 32, 416, or 709 foods", refs := [⟨UsLaw.Usc.T42.«s1762», "a", some 0⟩, ⟨UsLaw.Usc.T7.«s612c», "", none⟩, ⟨UsLaw.Usc.T7.«s1431», "", none⟩, ⟨UsLaw.Usc.T7.«s1446a–1», "", none⟩], quote := "distributing agency may also receive Section" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.56», "c", some 2⟩, rules := [{ kind := .right, who := "distributing agency", what := "receive minimum national per-meal value multiplied by reimbursable lunches", when := "each school year", refs := [⟨UsLaw.Usc.T42.«s1755», "c", some 5⟩], quote := "distributing agency receives, at a minimum" },
+        { kind := .duty, who := "Department", what := "adjust national per-meal value based on Producer Price Index", when := "each year", quote := "national per-meal value is adjusted each" },
+        { kind := .duty, who := "Department", what := "publish adjusted value in Federal Register notice", when := "in July of each year", quote := "adjusted value is published in a notice" },
+        { kind := .definition, who := "reimbursable lunches", what := "lunches meeting standards in 7 CFR part 210", quote := "Reimbursable lunches are those that meet" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.56», "d", some 3⟩, rules := [{ kind := .duty, who := "FNS", what := "use average price for USDA purchases to credit entitlement", quote := "FNS uses the average price (cost" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.56», "e", some 4⟩, rules := [{ kind := .permission, who := "States phasing out facilities before July 1, 1974", what := "choose to receive cash in lieu of donated foods", refs := [⟨UsLaw.Usc.T42.«s1765», "", none⟩], quote := "permitted to choose to receive cash in" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s789_72 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s789.72»,
+noncomputable def c_s250_57 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s250.57»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s789.72», "a", some 0⟩, rules := [{ kind := .other, who := "this part and official actions", what := "applies to transactions in States, territories, possessions, DC", exc := ["specifically stated otherwise"], quote := "apply to transactions in any State" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.72», "b", some 1⟩, rules := [{ kind := .other, who := "this part and official actions", what := "applies to affiliate, subsidiary, and internal entity deliveries", quote := "apply not only to deliveries to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.72», "c", some 2⟩, rules := [{ kind := .effect, who := "prior administrative actions and contracts", what := "continue in full force and effect under this part", exc := ["modified or terminated by proper authority"], quote := "will continue in full force and" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s789_73 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s789.73»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s789.73», "", none⟩, rules := [{ kind := .procedure, who := "sender", what := "address communications, requests, and appeals to FSA Administrator", refs := [⟨UsLaw.Cfr.T7.«s789.60», "", none⟩, ⟨UsLaw.Cfr.T7.«s789.61», "", none⟩], quote := "all communications concerning this part, including" },
-        { kind := .procedure, who := "applicant", what := "address adjustment or exception requests to FSA Deputy Administrator", refs := [⟨UsLaw.Cfr.T7.«s789.60», "", none⟩], quote := "address is also to be used" }] }],
-    worded := [none] }
-
-noncomputable def c_s789_8 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s789.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s789.8», "", none⟩, rules := [{ kind := .definition, who := "Allocations", what := "control of distribution of materials, services, facilities", quote := "Allocations means the control of the" },
-        { kind := .definition, who := "Allocations order", what := "official action to control distribution", quote := "Allocations order means an official action" },
-        { kind := .definition, who := "Allotment", what := "official action specifying maximum quantity for specific use", quote := "Allotment means an official action that" },
-        { kind := .definition, who := "Animal", what := "any member of animal kingdom except a human", quote := "Animal means any member of the" },
-        { kind := .definition, who := "APAS", what := "Agriculture Priorities and Allocations System established by part", quote := "APAS means the Agriculture Priorities and" },
-        { kind := .definition, who := "Applicant", what := "person applying for assistance under APAS", quote := "Applicant means the person applying for" },
-        { kind := .definition, who := "Approved program", what := "program determined necessary or appropriate for national defense", refs := [⟨UsLaw.Cfr.T7.«s789.8», "", none⟩], quote := "Approved program means a program determined" },
-        { kind := .definition, who := "Civil transportation", what := "movement of persons and property by transportation modes", quote := "Civil transportation includes movement of persons" },
-        { kind := .definition, who := "Construction", what := "erection, addition, extension, alteration using integral permanent materials", quote := "Construction means the erection, addition, extension" },
-        { kind := .definition, who := "Critical infrastructure", what := "vital systems and assets with debilitating security impact", quote := "Critical infrastructure means any systems and" },
-        { kind := .definition, who := "Defense Production Act", what := "Defense Production Act of 1950, as amended", quote := "Defense Production Act means the Defense" },
-        { kind := .definition, who := "Delegate agency", what := "government agency authorized by USDA to place ratings", quote := "Delegate agency means a government agency" },
-        { kind := .definition, who := "Directive", what := "official action requiring person to act or refrain", quote := "Directive means an official action that" },
-        { kind := .definition, who := "Emergency preparedness", what := "activities to prepare for or minimize hazard effects", quote := "Emergency preparedness means all those activities" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.8», "1", some 0⟩, rules := [{ kind := .definition, who := "Emergency preparedness measures in preparation for anticipated hazards", what := "measures undertaken in preparation for anticipated hazards", quote := "Measures to be undertaken in preparation" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.8», "2", some 1⟩, rules := [{ kind := .definition, who := "Emergency preparedness measures during a hazard", what := "measures undertaken during a hazard", quote := "Measures to be undertaken during a" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.8», "3", some 2⟩, rules := [{ kind := .definition, who := "Emergency preparedness measures following a hazard", what := "measures undertaken following a hazard", quote := "Measures to be undertaken following a" },
-        { kind := .definition, who := "Energy", what := "all forms of energy and related activities", quote := "Energy means all forms of energy" },
-        { kind := .definition, who := "Facilities", what := "buildings, structures, real property improvements excluding farms, dwellings", quote := "Facilities includes all types of buildings" },
-        { kind := .definition, who := "Farm equipment", what := "equipment, machinery, repair parts manufactured for farm use", quote := "Farm equipment means equipment, machinery, and" },
-        { kind := .definition, who := "Feed", what := "nutritionally adequate manufactured food for livestock and poultry", quote := "Feed is a nutritionally adequate manufactured" },
-        { kind := .definition, who := "Fertilizer", what := "product containing nitrogen, phosphorus, or potassium plant nutrient", quote := "Fertilizer means any product or combination" },
-        { kind := .definition, who := "Food resources", what := "ingestible commodities, packaged potable water, starches, oils, seeds", quote := "Food resources means all commodities and" },
-        { kind := .definition, who := "Food resource facilities", what := "facilities required for production, processing, distribution, storage", quote := "Food resource facilities means plants, machinery" },
-        { kind := .definition, who := "Hazard", what := "emergency or disaster from natural, accidental, man-caused event", quote := "Hazard means an emergency or disaster" },
-        { kind := .definition, who := "Health resources", what := "drugs, devices, supplies, equipment to treat health conditions", quote := "Health resources means drugs, biological products" },
-        { kind := .definition, who := "Homeland security", what := "efforts to prevent, reduce, minimize, recover from attacks", quote := "Homeland security includes efforts:" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.8», "4", some 3⟩, rules := [{ kind := .definition, who := "Homeland security recovery", what := "efforts to recover from terrorist attack in US", quote := "To recover from a terrorist attack" },
-        { kind := .definition, who := "Industrial resources", what := "materials, services, facilities excluding food, energy, health, transportation, water", quote := "Industrial resources means all materials, services" },
-        { kind := .definition, who := "Item", what := "any raw or manufactured material, component, information, service", quote := "Item means any raw, in process" },
-        { kind := .definition, who := "Letter of understanding", what := "official action reflecting agreement in special assistance cases", quote := "Letter of understanding means an official" },
-        { kind := .definition, who := "Livestock", what := "all farm-raised animals", quote := "Livestock means all farm-raised animals." },
-        { kind := .definition, who := "Livestock resources", what := "materials, facilities, supplies, equipment for livestock production", quote := "Livestock resources means materials, facilities, vehicles" },
-        { kind := .definition, who := "Maintenance and repair and operating supplies (MRO)", what := "maintenance upkeep, repair restoration, and operating supplies", quote := "Maintenance and repair and operating supplies" },
-        { kind := .definition, who := "Materials", what := "raw materials, commodities, articles, components, technical information, services", quote := "Materials includes: (1) Any raw materials" },
-        { kind := .definition, who := "National defense", what := "programs for military, energy, homeland security, Stafford Act", quote := "National defense means programs for military" },
-        { kind := .definition, who := "Official action", what := "action taken by USDA or resource agency", quote := "Official action means an action taken" },
-        { kind := .definition, who := "Person", what := "individual, corporation, association, group, government, or agency", quote := "Person includes an individual, corporation, partnership" },
-        { kind := .definition, who := "Plant health resources", what := "biological products, materials, facilities, equipment for plant health", quote := "Plant health resources means biological products" },
-        { kind := .definition, who := "Rated order", what := "prime contract, subcontract, or purchase order supporting approved program", quote := "Rated order means a prime contract" },
-        { kind := .permission, who := "Persons", what := "request order be rated in response to defined need", quote := "Persons may request an order (contract)" },
-        { kind := .duty, who := "USDA", what := "assign rating priority for each approved rating request", quote := "USDA will assign a rating priority" },
-        { kind := .definition, who := "Resource agency", what := "agency delegated priorities and allocations authority under § 789.2", refs := [⟨UsLaw.Cfr.T7.«s789.2», "", none⟩], quote := "Resource agency means any agency that" },
-        { kind := .definition, who := "Secretary", what := "Secretary of Agriculture", quote := "Secretary means the Secretary of Agriculture." },
-        { kind := .definition, who := "Seed", what := "seed grown and sold for planting agricultural crops", quote := "Seed is used with its commonly" },
-        { kind := .definition, who := "Services", what := "effort needed for industrial resources, facilities, transportation, defense", quote := "Services includes any effort that is" },
-        { kind := .definition, who := "Set-aside", what := "official action requiring reservation of capacity for rated orders", quote := "Set-aside means an official action that" },
-        { kind := .definition, who := "Stafford Act", what := "Robert T. Stafford Disaster Relief and Emergency Assistance Act", quote := "Stafford Act means the Robert T." },
-        { kind := .definition, who := "USDA", what := "U.S. Department of Agriculture", quote := "USDA means the U.S. Department of Agriculture." },
-        { kind := .definition, who := "Veterinary resources", what := "drugs, devices, supplies, equipment to treat animal health", quote := "Veterinary resources means drugs, biological products" },
-        { kind := .definition, who := "Water resources", what := "usable water managed to meet emergency requirements excluding food", quote := "Water resources means all usable water" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s798_1 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s798.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s798.1», "", none⟩, rules := [{ kind := .effect, who := "regulations in this part", what := "govern availability of FSA and CCC records to the public", refs := [⟨UsLaw.Cfr.T7.«s1.1», "", none⟩], quote := "govern the availability of records of" }] }],
-    worded := [none] }
-
-noncomputable def c_s798_2 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s798.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s798.2», "", none⟩, rules := [{ kind := .right, who := "members of the public", what := "request access to materials maintained by FSA or CCC", when := "8:15 to 4:45 p.m., Monday-Friday", refs := [⟨UsLaw.Cfr.T7.«s798.2», "", none⟩], quote := "request access to such materials maintained" }] }],
-    worded := [none] }
-
-noncomputable def c_s798_3 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s798.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s798.3», "", none⟩, rules := [{ kind := .duty, who := "FSA", what := "maintain and make available public index at specified office", refs := [⟨UsLaw.Cfr.T7.«s798.2», "", none⟩], quote := "The index is maintained and available" }] }],
-    worded := [none] }
-
-noncomputable def c_s798_4 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s798.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s798.4», "", none⟩, rules := [{ kind := .procedure, who := "requester", what := "request records under 5 U.S.C. 552(a)(3) per 7 CFR 1.3", refs := [⟨UsLaw.Cfr.T7.«s1.3», "", none⟩], quote := "shall be made in accordance with" },
-        { kind := .permission, who := "FSA", what := "honor reasonable requests for uncompiled material", cond := ["compilation will not unduly interfere with operations"], quote := "Reasonable requests for material not in" },
-        { kind := .duty, who := "each FSA office and division", what := "make space available to inspect and copy nonexempt records", quote := "shall make space available to inspect" },
-        { kind := .duty, who := "each FSA office and division", what := "make copies of records available upon request", quote := "Copies of records shall also be" },
-        { kind := .power, who := "head of each office or division", what := "receive requests and make determinations regarding custody records", refs := [⟨UsLaw.Cfr.T7.«s1.4», "c", some 2⟩], quote := "authorized to receive requests for records" }] }],
-    worded := [none] }
-
-noncomputable def c_s798_5 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s798.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s798.5», "", none⟩, rules := [{ kind := .right, who := "person whose request is denied", what := "appeal denial to Administrator, FSA per 7 CFR 1.3(e)", refs := [⟨UsLaw.Cfr.T7.«s798.4», "", none⟩], quote := "shall have the right to appeal" }] }],
-    worded := [none] }
-
-noncomputable def c_s798_6 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s798.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s798.6», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s798.6», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s798.6», "a/1", some 1⟩, rules := [{ kind := .right, who := "program participant", what := "receive one copy of related directives or blank forms free", quote := "One copy each of related directives" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s798.6», "a/2", some 2⟩, rules := [{ kind := .right, who := "requester", what := "receive list of county committee members and county employees free", quote := "List of names and addresses of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s798.6», "a/3", some 3⟩, rules := [{ kind := .right, who := "appellant", what := "receive one copy of investigation report for program appeal free", quote := "One copy of an investigation report" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s798.6», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s798.6», "b/1", some 5⟩, rules := [{ kind := .effect, who := "national handbooks", what := "fee is $3 for first copy and $1 per additional", amt := "$3 first copy; $1 each additional", quote := "Three dollars for the first copy" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s798.6», "b/2", some 6⟩, rules := [{ kind := .effect, who := "field supplementation", what := "fee is 5 cents per page, not to exceed $3", amt := "$0.05 per page, max $3", quote := "Five cents per page, not to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s798.6», "b/3", some 7⟩, rules := [{ kind := .duty, who := "requester", what := "furnish necessary reels when computerized records furnished on tape", quote := "requester shall furnish the necessary reels" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s800_0 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.0»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.0», "a", some 0⟩, rules := [{ kind := .effect, who := "everyone", what := "words in singular imply plural and vice versa", quote := "singular form shall be considered" },
-        { kind := .effect, who := "everyone", what := "cited section refers to indicated section in regulations", quote := "refers to the indicated section" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.0», "b", some 1⟩, rules := [{ kind := .definition, who := "Act", what := "United States Grain Standards Act, as amended", refs := [⟨UsLaw.Usc.T7.«s71», "", none⟩], quote := "United States Grain Standards Act" },
-        { kind := .definition, who := "Additives", what := "approved materials added to grain for specified purposes", quote := "Materials approved by the Food" },
-        { kind := .definition, who := "Administrator", what := "Administrator of AMS or delegated person", quote := "Administrator of the Agricultural Marketing" },
-        { kind := .definition, who := "Agency", what := "delegated State or designated official agency", quote := "delegated State or an official" },
-        { kind := .definition, who := "Appeal inspection service", what := "official review by field office of inspection results", quote := "official review by a field" },
-        { kind := .definition, who := "Applicant", what := "interested person requesting official inspection or weighing", quote := "interested person who requests an" },
-        { kind := .definition, who := "Approved scale testing organization", what := "State, local agency, or person approved to test", quote := "State or local governmental agency," },
-        { kind := .definition, who := "Approved weigher", what := "person approved to perform or certify weighing services", quote := "person employed by or at" },
-        { kind := .definition, who := "Approved weighing equipment", what := "weighing device or equipment approved by Service", quote := "Any weighing device or related" },
-        { kind := .definition, who := "Approved weighing facility", what := "elevator approved by Service to receive weighing services", quote := "elevator that is approved by" },
-        { kind := .definition, who := "Assigned area of responsibility", what := "geographical area assigned to agency or field office", quote := "geographical area assigned to an" },
-        { kind := .definition, who := "Average grade", what := "multiple units graded individually then averaged", quote := "Multiple carrier units or sublots" },
-        { kind := .definition, who := "Board appeal inspection service", what := "official review by BAR of appeal inspection results", quote := "official review by the Board" },
-        { kind := .definition, who := "Board of Appeals and Review", what := "Board of Appeals and Review of the Service", quote := "Board of Appeals and Review" },
-        { kind := .definition, who := "Business day", what := "established working hours or non-holiday Monday through Friday", quote := "established field office working hours," },
-        { kind := .definition, who := "Cargo shipment", what := "bulk or sacked grain loaded directly aboard waterborne carrier", quote := "loaded directly aboard waterborne carrier" },
-        { kind := .definition, who := "Carrier", what := "container used to transport bulk or sacked grain", quote := "truck, trailer, truck/trailer(s) combination," },
-        { kind := .definition, who := "Chapter", what := "Chapter VIII of Title 7 Code of Federal Regulations", quote := "Chapter VIII of the Code" },
-        { kind := .definition, who := "Circuit", what := "geographical area assigned to a field office", quote := "geographical area assigned to a" },
-        { kind := .definition, who := "Class X or Class Y weighing equipment testing", what := "official operation to determine weighing equipment accuracy", quote := "operation or procedure performed by" },
-        { kind := .definition, who := "Combined lot", what := "grain loaded aboard or discharged from multiple carriers", quote := "Grain loaded aboard, or being" },
-        { kind := .definition, who := "Compliance", what := "conformance with requirements established by statute, regulation, instruction", quote := "Conformance with all requirements and" },
-        { kind := .definition, who := "Composite grade", what := "multiple samples combined into one sample for grade", quote := "Multiple samples obtained from the" },
-        { kind := .definition, who := "Container", what := "carrier or receptacle for grain", quote := "carrier, or a bin, other" },
-        { kind := .definition, who := "Contract grade", what := "official grade, factors, or criteria specified in contract", quote := "official grade, official factors, or" },
-        { kind := .definition, who := "Contract service", what := "service performed under contract between applicant and Service", quote := "inspection or weighing service performed" },
-        { kind := .definition, who := "Contractor", what := "person contracting with Service to perform inspection or monitoring", quote := "person who enters into a" },
-        { kind := .definition, who := "Date of official inspection service or Class X or Class Y weighing services", what := "day on which official inspection or weighing is completed", quote := "day on which an official" },
-        { kind := .definition, who := "Deceptive loading, handling, weighing, or sampling", what := "manner knowingly deceiving or attempting to deceive official personnel", quote := "knowingly deceives or attempts to" },
-        { kind := .definition, who := "Delegated State", what := "State agency delegated authority for export port locations", quote := "State agency delegated authority under" },
-        { kind := .definition, who := "Department of Agriculture and Department", what := "United States Department of Agriculture", quote := "United States Department of Agriculture" },
-        { kind := .definition, who := "Designated agency", what := "agency or person designated at non-export port locations", quote := "State or local governmental agency," },
-        { kind := .definition, who := "Door-probe sample", what := "sample taken with probe from restricted opening in carrier", quote := "sample taken with a probe" },
-        { kind := .definition, who := "Elevator", what := "warehouse, storage, or handling facility primarily for grain", quote := "warehouse, storage, or handling facility" },
-        { kind := .definition, who := "Elevator areas and facilities", what := "all operational areas, storage areas, and handling facilities", quote := "operational areas, including the automated" },
-        { kind := .definition, who := "Emergency", what := "situation outside applicant control preventing service within 24 hours", quote := "situation that is outside the" },
-        { kind := .definition, who := "Employed", what := "actually employed or employment withheld pending license issuance", quote := "actually employed or the employment" },
-        { kind := .definition, who := "Exporter", what := "person shipping grain in container transported outside United States", quote := "Any person who ships or" },
-        { kind := .definition, who := "Export elevator", what := "facility from which export grain is loaded and approved", quote := "grain elevator, warehouse, or other" },
-        { kind := .definition, who := "Export grain", what := "grain for shipment from United States to outside places", quote := "Grain for shipment from the" },
-        { kind := .definition, who := "Export port location", what := "commonly recognized port of export determined by Administrator", quote := "commonly recognized port of export" },
-        { kind := .definition, who := "False, incorrect, and misleading", what := "respectively false, incorrect, and misleading in any particular", quote := "Respectively false, incorrect, and misleading" },
-        { kind := .definition, who := "Federal Register", what := "official publication issued under Federal Register Act", refs := [⟨UsLaw.Usc.T44.«s301», "", none⟩], quote := "official U.S. Government publication issued" },
-        { kind := .definition, who := "Field Office", what := "office designated to perform or supervise inspection and weighing", quote := "office of the Service designated" },
-        { kind := .definition, who := "Field Office administrative costs", what := "management, support, and maintenance costs of Field Office", quote := "costs of management, support, and" },
-        { kind := .definition, who := "Grain", what := "specified grains and oilseeds having standards under Act", refs := [⟨UsLaw.Usc.T7.«s76», "", none⟩], quote := "Corn, wheat, rye, oats," },
-        { kind := .definition, who := "Handling", what := "loading, unloading, elevating, storing, mixing, cleaning, or treating grain", quote := "Loading, unloading, elevating, storing, binning," },
-        { kind := .definition, who := "High quality specialty grain", what := "grain sold under specified terms exceeding grade limits", quote := "sold under contract terms that" },
-        { kind := .definition, who := "Holiday", what := "legal public holidays under 5 U.S.C. 6103(a) or Executive Order", refs := [⟨UsLaw.Usc.T5.«s6103», "a", some 0⟩], quote := "legal public holidays specified in" },
-        { kind := .definition, who := "“IN” movement", what := "grain movement into elevator or location without identity loss", quote := "movement of grain into an" },
-        { kind := .definition, who := "Instructions", what := "Notices, Instructions, Handbooks, and other directives issued by Service", quote := "Notices, Instructions, Handbooks, and other" },
-        { kind := .definition, who := "Interested person", what := "person having contract or financial interest in grain", quote := "Any person having a contract" },
-        { kind := .definition, who := "Interstate or foreign commerce", what := "commerce between States or to or through foreign country", quote := "Commerce from any State to" },
-        { kind := .definition, who := "Licensee", what := "any person licensed by the Service", quote := "Any person licensed by the" },
-        { kind := .definition, who := "Loading", what := "placing grain in or aboard any carrier or container", quote := "Placing grain in or aboard" },
-        { kind := .definition, who := "“LOCAL” movement", what := "bin run, inhouse movement, or grain not in transit", quote := "bin run or other inhouse" },
-        { kind := .definition, who := "Lot", what := "specific quantity of grain identified as such", quote := "specific quantity of grain identified" },
-        { kind := .definition, who := "Material error", what := "error exceeding official tolerance, or any error in weighing", quote := "error in the results of" },
-        { kind := .definition, who := "Material portion", what := "subsample, component, or sublot determined inferior to contract", quote := "subsample, component, or sublot which" },
-        { kind := .definition, who := "Merchandiser", what := "person other than producer who buys, sells, takes title", quote := "person, other than a producer," },
-        { kind := .definition, who := "Monitoring", what := "observing or reviewing activities for adherence and preparing reports", quote := "Observing or reviewing activities performed" },
-        { kind := .definition, who := "National program administrative costs", what := "national management and support costs of inspection or weighing", quote := "costs of national management and" },
-        { kind := .definition, who := "Nonregular workday", what := "any Sunday or holiday", quote := "Any Sunday or holiday." },
-        { kind := .definition, who := "Official agency", what := "agency or person designated by Administrator under Act", refs := [⟨UsLaw.Usc.T7.«s79», "f", some 20⟩, ⟨UsLaw.Usc.T7.«s79a», "c", some 2⟩], quote := "State or local government agency," },
-        { kind := .definition, who := "Official certificate", what := "certificates showing results of official services performed under Act", quote := "Those certificates which show the" },
-        { kind := .definition, who := "Official criteria", what := "quantified property approved by Service to determine quality", quote := "quantified physical or chemical property" },
-        { kind := .definition, who := "Official factor", what := "quantified property as identified in Official U.S. Standards", quote := "quantified physical or chemical property of" },
-        { kind := .definition, who := "Official forms", what := "forms issued or approved showing Service or agency name", quote := "License, authorizations, and approvals; official" },
-        { kind := .definition, who := "Official grade designation", what := "numerical or sample grade designation specified in standards", quote := "numerical or sample grade designation," },
-        { kind := .definition, who := "Official inspection", what := "determination and certification by official personnel under standards", quote := "determination (by original inspection, and" },
-        { kind := .definition, who := "Official inspection equipment testing", what := "operation or procedure to determine inspection equipment accuracy", quote := "operation or procedure by official" },
-        { kind := .definition, who := "Official inspection technician", what := "personnel performing specified inspection services without certifying grade", quote := "personnel who perform or supervise" },
-        { kind := .definition, who := "Official inspector", what := "personnel performing inspection services and certifying results including grade", quote := "personnel who perform or supervise the" },
-        { kind := .definition, who := "Official marks", what := "specified symbols or terms listed in regulations", quote := "symbols or terms “official certificate,”" },
-        { kind := .definition, who := "Official personnel", what := "persons licensed or authorized under Section 8 of Act", refs := [⟨UsLaw.Usc.T7.«s84», "", none⟩], quote := "Persons licensed or otherwise authorized" },
-        { kind := .definition, who := "Official sample", what := "sample obtained and submitted for inspection by official personnel", quote := "sample obtained from a lot" },
-        { kind := .definition, who := "Official sampler", what := "personnel performing or supervising official sampling services", quote := "personnel who perform or supervise" },
-        { kind := .definition, who := "Official stowage examination", what := "operation or procedure determining carrier suitability to receive grain", quote := "examining operation or procedure performed" },
-        { kind := .definition, who := "Official tolerance", what := "statistical allowance prescribed by Service based on expected variation", quote := "statistical allowance prescribed by the" },
-        { kind := .definition, who := "Official U.S. Standards for Grain", what := "standards describing physical and biological condition of grain", quote := "Official U.S. Standards for Grain" },
-        { kind := .definition, who := "Official weigher", what := "personnel performing or supervising weighing and certifying weight", quote := "personnel who perform or supervise the performance" },
-        { kind := .definition, who := "Official weighing", what := "determination and certification of grain quantity by official personnel", quote := "determination and certification by official" },
-        { kind := .definition, who := "Official weighing technician", what := "personnel performing weighing services without certifying weight of grain", quote := "personnel who perform or supervise specified" },
-        { kind := .definition, who := "Official weight sample", what := "sacks of grain obtained at random from sacked lot", quote := "Sacks of grain obtained at" },
-        { kind := .definition, who := "Operating expenses", what := "total costs to Service to provide inspection or weighing", quote := "total costs to the Service" },
-        { kind := .definition, who := "Operating reserve", what := "amount of funds Service has available to provide services", quote := "amount of funds the Service" },
-        { kind := .definition, who := "Original inspection", what := "initial official inspection of grain", quote := "initial official inspection of grain." },
-        { kind := .definition, who := "“Out” movement", what := "movement of grain out of elevator or other location", quote := "movement of grain out of" },
-        { kind := .definition, who := "Person", what := "individual, partnership, corporation, association, or business entity", quote := "individual, partnership, corporation, association," },
-        { kind := .definition, who := "Quantity", what := "pounds, kilograms, tons, metric tons, or bushels", quote := "Pounds or kilograms, tons or" },
-        { kind := .definition, who := "Reasonably continuous operation", what := "operation not including inactive intervals exceeding 88 consecutive hours", quote := "not include inactive intervals in" },
-        { kind := .definition, who := "Regular workday", what := "any Monday through Saturday that is not a holiday", quote := "Monday, Tuesday, Wednesday, Thursday," },
-        { kind := .definition, who := "Regulations", what := "regulations in parts 800, 801, and 802", quote := "regulations in parts 800, 801," },
-        { kind := .definition, who := "Reinspection service", what := "official review of original inspection results by original office", quote := "official review of the results" },
-        { kind := .definition, who := "Respondent", what := "party proceeded against", quote := "party proceeded against." },
-        { kind := .definition, who := "Review of weighing service", what := "official review of Class X or Y weighing results", quote := "official review of the results of" },
-        { kind := .definition, who := "Secretary", what := "Secretary of Agriculture or delegated person", quote := "Secretary of Agriculture of the" },
-        { kind := .definition, who := "Service", what := "Federal Grain Inspection Service of AMS", quote := "Federal Grain Inspection Service of" },
-        { kind := .definition, who := "Service representative", what := "authorized salaried employee or contractor licensed by Administrator", quote := "authorized salaried employee of the" },
-        { kind := .definition, who := "Shallow-probe sample", what := "probe sample taken at angle greater than prescribed angle", quote := "sample taken with a probe from" },
-        { kind := .definition, who := "Ship", what := "transfer physical possession for transportation or transport own grain", quote := "transfer physical possession of the" },
-        { kind := .definition, who := "Shiplot grain", what := "grain loaded aboard or discharged from ocean-going vessel", quote := "Grain loaded aboard, or being" },
-        { kind := .definition, who := "Shipper's Export Declaration", what := "certificate filed with Bureau of Census", quote := "Shipper's Export Declaration certificate filed" },
-        { kind := .definition, who := "Specified service point", what := "location specified by agency for performing inspection or weighing", quote := "city, town, or other location" },
-        { kind := .definition, who := "Standardization", what := "act, process, or result of standardizing methodology and measurement", quote := "act, process, or result of" },
-        { kind := .definition, who := "State", what := "any State, Puerto Rico, DC, territory, or possession", quote := "any one of the States" },
-        { kind := .definition, who := "Submitted sample", what := "sample submitted by or for interested person, not official", quote := "sample submitted by or for" },
-        { kind := .definition, who := "Supervision", what := "effective guidance of agencies and personnel performing Act activities", quote := "effective guidance of agencies, official" },
-        { kind := .definition, who := "Supervision of weighing", what := "supervision by official personnel adequate to assure weighing integrity", quote := "supervision by official personnel of" },
-        { kind := .definition, who := "United States", what := "States, Puerto Rico, DC, territories, and possessions", quote := "States (including Puerto Rico) and" },
-        { kind := .definition, who := "Use of official inspection service", what := "use of services provided under delegation, designation, or Service", quote := "use of the services provided" },
-        { kind := .definition, who := "Uniform in quality", what := "lot of grain in which there are no material portions", quote := "lot of grain in which there" },
-        { kind := .definition, who := "Warehouseman's sampler", what := "elevator employee licensed under section 11 to sample", refs := [⟨UsLaw.Usc.T7.«s87», "", none⟩], quote := "elevator employee licensed by the" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s250.57», "a", some 0⟩, rules := [{ kind := .definition, who := "Commodity schools", what := "schools operating nonprofit food service receiving food instead of general cash", refs := [⟨UsLaw.Usc.T42.«s1753», "", none⟩], quote := "Commodity schools are schools that operate" },
+        { kind := .duty, who := "commodity schools", what := "adhere to Federal regulations in 7 CFR part 210", quote := "commodity schools must adhere to Federal" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.57», "b", some 1⟩, rules := [{ kind := .right, who := "distributing agency", what := "receive donated foods valued at per-meal plus cash assistance", refs := [⟨UsLaw.Usc.T42.«s1753», "", none⟩], quote := "distributing agency receives donated foods valued" },
+        { kind := .permission, who := "commodity school", what := "elect to receive up to 5 cents per meal in cash", amt := "up to 5 cents per meal", quote := "commodity school may elect to receive" },
+        { kind := .permission, who := "distributing agency", what := "receive Section 32, Section 416, or Section 709 foods", refs := [⟨UsLaw.Usc.T42.«s1755», "", none⟩, ⟨UsLaw.Usc.T42.«s1762», "a", some 0⟩, ⟨UsLaw.Usc.T7.«s612c», "", none⟩, ⟨UsLaw.Usc.T7.«s1431», "", none⟩, ⟨UsLaw.Usc.T7.«s1446a–1», "", none⟩], quote := "distributing agency may also receive donated" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s800_1 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.1»,
+noncomputable def c_s250_58 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s250.58»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.1», "", none⟩, rules := [{ kind := .purpose, who := "Federal Grain Inspection Service", what := "facilitate marketing of grain and related commodities", refs := [⟨UsLaw.Cfr.T7.«s800.1», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s800.1», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s800.1», "c", some 2⟩, ⟨UsLaw.Cfr.T7.«s800.1», "d", some 3⟩, ⟨UsLaw.Cfr.T7.«s800.1», "e", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "Federal Grain Inspection Service", what := "establish descriptive standards and terms", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.1», "b", some 1⟩, rules := [{ kind := .purpose, who := "Federal Grain Inspection Service", what := "accurately and consistently certify quality", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.1», "c", some 2⟩, rules := [{ kind := .purpose, who := "Federal Grain Inspection Service", what := "provide uniform official inspection and weighing", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.1», "d", some 3⟩, rules := [{ kind := .purpose, who := "Federal Grain Inspection Service", what := "carry out assigned regulatory and service responsibilities", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.1», "e", some 4⟩, rules := [{ kind := .purpose, who := "Federal Grain Inspection Service", what := "provide framework for quality improvement incentives", quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s800_115 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.115»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.115», "a", some 0⟩, rules := [{ kind := .right, who := "any interested person", what := "request original inspection and weighing services", refs := [⟨UsLaw.Cfr.T7.«s800.75», "", none⟩], quote := "Any interested person may request original" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.115», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "cover required lots and minimum three months", cond := ["requesting Class Y weighing services"], quote := "A request for Class Y weighing" },
-        { kind := .permission, who := "facility", what := "exempt specific unit trains from request", cond := ["satisfactory notification given"], quote := "facility may, upon satisfactory notification, exempt" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.115», "c", some 2⟩, rules := [{ kind := .right, who := "any interested person", what := "enter into service contract with agency", quote := "Any interested person may enter into" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s800_116 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.116»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.116», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "file original service request with area office", exc := ["§ 800.117 provides otherwise"], refs := [⟨UsLaw.Cfr.T7.«s800.46», "", none⟩, ⟨UsLaw.Cfr.T7.«s800.117», "", none⟩], quote := "requests for original services shall be" },
-        { kind := .duty, who := "applicant", what := "confirm verbal requests in writing", cond := ["requested by official personnel"], refs := [⟨UsLaw.Cfr.T7.«s800.46», "", none⟩], quote := "Verbal requests shall be confirmed in" },
-        { kind := .power, who := "official personnel", what := "withhold service pending receipt of § 800.46 information", refs := [⟨UsLaw.Cfr.T7.«s800.46», "", none⟩], quote := "official personnel may, at their discretion" },
-        { kind := .prohibition, who := "official personnel", what := "issue official certificate without required information", refs := [⟨UsLaw.Cfr.T7.«s800.46», "", none⟩], quote := "official certificate shall not be issued" },
-        { kind := .duty, who := "official personnel", what := "include record that sufficient information was available", quote := "record that sufficient information was made" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.116», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "submit service request to responsible area office", exc := ["submitted sample inspection requested"], refs := [⟨UsLaw.Cfr.T7.«s800.117», "", none⟩], quote := "requests for original services, other than" },
-        { kind := .permission, who := "applicant", what := "submit submitted sample inspection request anywhere", quote := "Requests for submitted sample inspections may" },
-        { kind := .duty, who := "applicant", what := "submit loading/unloading request in advance", quote := "must be received in advance of" },
-        { kind := .effect, who := "service request", what := "considered filed", when := "official personnel receive the request", quote := "requests will be considered filed when" },
-        { kind := .duty, who := "official personnel", what := "maintain a record for all requests", quote := "record shall be maintained for all" },
-        { kind := .duty, who := "applicant", what := "submit outside-hours request by 2 p.m. preceding", quote := "must be received by 2 p.m." }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s800_117 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.117»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.117», "a", some 0⟩, rules := [{ kind := .duty, who := "assigned agency or field office", what := "perform original services", exc := ["exception under paragraph (b) applies"], refs := [⟨UsLaw.Cfr.T7.«s800.117», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.117», "b", some 1⟩, rules := [{ kind := .permission, who := "official agency", what := "provide service to applicant outside geographic area", cond := ["Service grants an exception"], quote := "" },
-        { kind := .power, who := "Service", what := "grant service exceptions outside geographic area", quote := "" },
-        { kind := .duty, who := "applicants requesting exception", what := "submit requests for service exception to Service", exc := ["requests for probe inspections barge-lot basis"], refs := [⟨UsLaw.Cfr.T7.«s800.117», "b/3", some 40⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.117», "b/1", some 2⟩, rules := [{ kind := .definition, who := "timely service", what := "not timely if not within 6 hours or violates § 800.160(c)", quote := "" },
-        { kind := .duty, who := "applicant", what := "submit request for timely service exception to Service", quote := "" },
-        { kind := .permission, who := "applicant", what := "make timely service exception request orally or writing", quote := "" },
-        { kind := .duty, who := "applicant", what := "submit written request within two business days", cond := ["applicant requests timely service exception orally"], when := "within two business days of request", quote := "" },
-        { kind := .duty, who := "applicant", what := "clearly state and support identified reason for exception", quote := "" },
-        { kind := .duty, who := "applicants requesting 90-day or long-term exceptions", what := "progress through each previous tier sequentially", quote := "" },
-        { kind := .duty, who := "Service", what := "review timely service exception requests", quote := "" },
-        { kind := .permission, who := "Service", what := "contact applicant or agencies with questions during review", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.117», "b/1/i", some 3⟩, rules := [{ kind := .permission, who := "applicant", what := "use another official agency for pending service request", cond := ["assigned agency unable to provide timely service"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.117», "b/1/i/A", some 4⟩, rules := [{ kind := .duty, who := "Service", what := "provide decision that day", cond := ["request is made during customary business hours"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.117», "b/1/i/B", some 5⟩, rules := [{ kind := .permission, who := "outside official agency", what := "provide one-time service", cond := ["urgent request outside Service customary business hours"], quote := "" },
-        { kind := .duty, who := "gaining official agency", what := "provide written notification to Service", cond := ["providing urgent service"], when := "within two business days after service", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.117», "b/1/i/C", some 6⟩, rules := [{ kind := .duty, who := "Service", what := "review and verify circumstances and statutory consistency", when := "upon returning to official office hours", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.117», "b/1/ii", some 7⟩, rules := [{ kind := .permission, who := "applicant", what := "request 90-day timely service exception", cond := ["untimely service within 180 days of (b)(1)(i) occurrence"], refs := [⟨UsLaw.Cfr.T7.«s800.117», "b/1/i", some 3⟩], quote := "" },
-        { kind := .effect, who := "90-day window", what := "begin the day exception is granted", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.117», "b/1/iii", some 8⟩, rules := [{ kind := .permission, who := "applicant", what := "request long-term timely service exception", cond := ["untimely service within 365 days of return"], refs := [⟨UsLaw.Cfr.T7.«s800.117», "b/1/ii", some 7⟩], quote := "" },
-        { kind := .power, who := "Service", what := "continue exception up to gaining agency designation termination", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.117», "b/1/iv", some 9⟩, rules := [{ kind := .duty, who := "applicant", what := "submit request for timely service exception to Service", quote := "" },
-        { kind := .permission, who := "applicant", what := "include associated supporting documentation felt warranted", quote := "" },
-        { kind := .duty, who := "Service", what := "provide parties opportunity to submit additional information", when := "after receipt of request", quote := "" },
-        { kind := .duty, who := "Service", what := "request additional information if needed", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.117», "b/1/v", some 10⟩, rules := [{ kind := .duty, who := "Service", what := "review and verify information submitted with request", exc := ["as provided in paragraph (b)(1)(i)"], refs := [⟨UsLaw.Cfr.T7.«s800.117», "b/1/i", some 3⟩], quote := "" },
-        { kind := .duty, who := "Service", what := "issue written acknowledgment of receipt to parties", when := "timely service exception request received", quote := "" },
-        { kind := .duty, who := "Service", what := "attempt to make oral contact when possible", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.117», "b/1/vi", some 11⟩, rules := [{ kind := .duty, who := "Service", what := "notify applicant and begin review timeline", when := "applicant request received", quote := "" },
-        { kind := .duty, who := "Service", what := "issue determination within 15 business days", exc := ["challenge from assigned official agency"], when := "within 15 business days", quote := "" },
-        { kind := .permission, who := "applicant", what := "receive service from potential gaining official agency", when := "awaiting final decision on 90-day/long-term exceptions", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.117», "b/1/vii", some 12⟩, rules := [{ kind := .duty, who := "Service", what := "notify assigned official agency in writing", when := "upon receipt of request", quote := "" },
-        { kind := .duty, who := "Service", what := "issue written notification of determination to parties", when := "at completion of request review process", quote := "" },
-        { kind := .duty, who := "Service", what := "attempt to make oral contact when possible", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.117», "b/1/viii", some 13⟩, rules := [{ kind := .permission, who := "assigned official agency", what := "challenge request for timely service exception", quote := "" },
-        { kind := .duty, who := "assigned official agency", what := "object in writing and submit challenge to Service", cond := ["challenging request for timely service exception"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.117», "b/1/viii/A", some 14⟩, rules := [{ kind := .duty, who := "assigned official agency", what := "challenge without further delaying applicant receiving service", cond := ["challenging urgent one-time service request"], quote := "" },
-        { kind := .permission, who := "assigned official agency", what := "challenge Service determination within 14 calendar days", cond := ["one-time exception already granted or used"], when := "within 14 calendar days", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.117», "b/1/viii/B", some 15⟩, rules := [{ kind := .duty, who := "assigned official agency", what := "submit challenge and supporting documents", cond := ["challenging 90-day or long-term exception"], when := "within 14 calendar days of notification", quote := "" },
-        { kind := .duty, who := "challenge documents", what := "clearly identify objection and support identified reason", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.117», "b/1/ix", some 16⟩, rules := [{ kind := .duty, who := "Service", what := "grant timely service exception", cond := ["assigned agency unable to provide timely services"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.117», "b/1/x", some 17⟩, rules := [{ kind := .prohibition, who := "Service", what := "grant exception", cond := ["applicant request determined false or misleading"], quote := "" },
-        { kind := .power, who := "Service", what := "limit applicant submitting further requests up to 180 days", cond := ["applicant submitted false or misleading request"], amt := "up to 180 days", quote := "" },
-        { kind := .power, who := "Service", what := "deny applicant future timely service exceptions", cond := ["urgent request granted on false or misleading basis"], amt := "up to 180 days", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.117», "b/1/xi", some 18⟩, rules := [{ kind := .right, who := "applicant", what := "return to assigned official agency", when := "within 60 days of termination notification", quote := "" },
-        { kind := .duty, who := "applicant", what := "submit written notification requesting termination to parties", cond := ["returning to assigned official agency"], quote := "" },
-        { kind := .effect, who := "timely service exception", what := "cancelled upon request", quote := "" },
-        { kind := .duty, who := "future timely service exception requests", what := "considered at beginning of successive-tiered system", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.117», "b/1/xii", some 19⟩, rules := [{ kind := .power, who := "Service", what := "terminate 90-day or long-term timely service exception", cond := ["limited inability resolved", "after consultation with parties"], quote := "" },
-        { kind := .power, who := "Service", what := "elect not to terminate timely service exception", cond := ["associated with 6-hour delay or certificate failure"], quote := "" },
-        { kind := .duty, who := "Service", what := "notify parties of termination decisions in writing", quote := "" },
-        { kind := .duty, who := "assigned official agency", what := "resume service within 60 days of notification", when := "within 60 days of notification", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.117», "b/2", some 20⟩, rules := [{ kind := .permission, who := "applicant", what := "request in writing nonuse of service exception", cond := ["no service from assigned agency within 90 days"], when := "within last 90 days", quote := "" },
-        { kind := .effect, who := "nonuse periods from timely service exceptions", what := "do not qualify as part of nonuse period", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.117», "b/2/i", some 21⟩, rules := [{ kind := .duty, who := "applicant", what := "submit required supporting documentation with exception request", refs := [⟨UsLaw.Cfr.T7.«s800.117», "b/2/i/A", some 22⟩], quote := "" },
-        { kind := .permission, who := "applicant", what := "submit additional supporting material to Service", quote := "" },
-        { kind := .duty, who := "Service", what := "provide parties opportunity to submit additional information", when := "after receipt of request", quote := "" },
-        { kind := .duty, who := "Service", what := "request additional information if needed", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.117», "b/2/i/A", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.117», "b/2/i/A/1", some 23⟩, rules := [{ kind := .duty, who := "nonuse of service exception request", what := "include last date of service from assigned agency", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.117», "b/2/i/A/2", some 24⟩, rules := [{ kind := .duty, who := "nonuse of service exception request", what := "include reason service not received during time frame", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.117», "b/2/i/A/3", some 25⟩, rules := [{ kind := .duty, who := "nonuse of service exception request", what := "include identified reason for request", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.117», "b/2/i/B", some 26⟩, rules := [{ kind := .permission, who := "applicants", what := "submit additional relevant supporting information", refs := [⟨UsLaw.Cfr.T7.«s800.117», "b/2/i/B/1", some 27⟩, ⟨UsLaw.Cfr.T7.«s800.117», "b/2/i/B/2", some 28⟩, ⟨UsLaw.Cfr.T7.«s800.117», "b/2/i/B/3", some 29⟩, ⟨UsLaw.Cfr.T7.«s800.117», "b/2/i/B/4", some 30⟩, ⟨UsLaw.Cfr.T7.«s800.117», "b/2/i/B/5", some 31⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.117», "b/2/i/B/1", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.117», "b/2/i/B/2", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.117», "b/2/i/B/3", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.117», "b/2/i/B/4", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.117», "b/2/i/B/5", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.117», "b/2/ii", some 32⟩, rules := [{ kind := .duty, who := "Service", what := "review request and documentation and conduct impact analysis", refs := [⟨UsLaw.Cfr.T7.«s800.117», "b/2/vi", some 36⟩], quote := "" },
-        { kind := .duty, who := "Service", what := "issue written acknowledgment of receipt to parties", when := "nonuse of service exception request received", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.117», "b/2/iii", some 33⟩, rules := [{ kind := .duty, who := "Service", what := "attempt to complete determination process timely", quote := "" },
-        { kind := .duty, who := "applicant", what := "continue with nonuse of service during determination", quote := "" },
-        { kind := .power, who := "Service", what := "extend determination timeline when necessary", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.117», "b/2/iv", some 34⟩, rules := [{ kind := .duty, who := "Service", what := "notify assigned official agency in writing", when := "upon receipt of nonuse exception request", quote := "" },
-        { kind := .duty, who := "Service", what := "issue written notification of determination to parties", when := "at completion of process", quote := "" },
-        { kind := .duty, who := "Service", what := "attempt to make oral contact when possible", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.117», "b/2/v", some 35⟩, rules := [{ kind := .permission, who := "assigned official agency", what := "challenge request for nonuse of service exception", quote := "" },
-        { kind := .duty, who := "assigned official agency", what := "submit written challenge and supporting documentation", cond := ["challenging nonuse of service exception"], when := "within 14 calendar days from notification", quote := "" },
-        { kind := .duty, who := "challenge documents", what := "clearly identify objection and support identified reason", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.117», "b/2/vi", some 36⟩, rules := [{ kind := .duty, who := "Service", what := "consider impacts and statutory policies before deciding", quote := "" },
-        { kind := .duty, who := "Service", what := "provide decision in writing to parties", quote := "" },
-        { kind := .permission, who := "applicant", what := "receive service from assigned agency or gaining agency", cond := ["nonuse exception approved"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.117», "b/2/vii", some 37⟩, rules := [{ kind := .prohibition, who := "Service", what := "grant nonuse of service exception", cond := ["applicant request determined false or misleading"], quote := "" },
-        { kind := .power, who := "Service", what := "limit applicant submitting further requests up to 180 days", cond := ["request determined false or misleading"], amt := "up to 180 days", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.117», "b/2/viii", some 38⟩, rules := [{ kind := .effect, who := "nonuse of service exception", what := "lasts for period of gaining agency designation", quote := "" },
-        { kind := .duty, who := "Service", what := "review nonuse exception and verify information", when := "at end of designation", quote := "" },
-        { kind := .duty, who := "Service", what := "renew nonuse exception for new designation period", exc := ["parties and Service all agree to terminate"], quote := "" },
-        { kind := .effect, who := "nonuse of service exception", what := "automatically terminate and applicant returns to assigned agency", cond := ["gaining agency no longer designated"], quote := "" },
-        { kind := .effect, who := "nonuse of service exception", what := "automatically terminate upon transfer of facility ownership", cond := ["applicant transfers ownership of facility"], quote := "" },
-        { kind := .duty, who := "new applicant or facility owner", what := "request new nonuse exception for outside service", cond := ["applicant transfers ownership of facility"], quote := "" },
-        { kind := .duty, who := "Service", what := "terminate nonuse exception", cond := ["applicant, agencies, and FGIS agree in writing"], quote := "" },
-        { kind := .duty, who := "assigned official agency", what := "resume service within 60 days of notification", cond := ["nonuse exception terminated"], when := "within 60 days of notification", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.117», "b/2/ix", some 39⟩, rules := [{ kind := .effect, who := "historic nonuse exceptions active on rule effectuation", what := "incorporated within list of active nonuse exceptions", cond := ["in place as of March 30, 2019"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.117», "b/3", some 40⟩, rules := [{ kind := .permission, who := "official agency", what := "provide probe sampling and barge-lot inspection without restrictions", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.117», "b/4", some 41⟩, rules := [{ kind := .permission, who := "adjacent official agency", what := "provide service at particular location", cond := ["assigned agency agrees in writing", "notice to Service", "conforms to Act"], refs := [⟨UsLaw.Usc.T7.«s71», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.117», "c", some 42⟩, rules := [{ kind := .duty, who := "authorized Secretary employees or licensed persons", what := "provide interim service", cond := ["assigned agency unavailable and no proxy willing"], refs := [⟨UsLaw.Cfr.T7.«s800.196», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42] }
-
-noncomputable def c_s800_118 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.118»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.118», "", none⟩, rules := [{ kind := .duty, who := "official personnel", what := "issue official certificates according to § 800.160", refs := [⟨UsLaw.Cfr.T7.«s800.160», "", none⟩], quote := "" },
-        { kind := .permission, who := "agency or field office", what := "issue combination inspection and Class X weighing certificate", cond := ["continuous operation at same location by same entity"], quote := "" },
-        { kind := .prohibition, who := "agency or field office", what := "issue official certificate", exc := ["§ 800.46 information submitted or sufficient info determined"], refs := [⟨UsLaw.Cfr.T7.«s800.46», "", none⟩], quote := "" },
-        { kind := .duty, who := "official personnel", what := "include record that sufficient info available in service record", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s800_125 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.125»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.125», "a", some 0⟩, rules := [{ kind := .right, who := "interested person", what := "request reinspection or review of weighing service", exc := ["exception in § 800.86(c)(5)"], quote := "" },
-        { kind := .effect, who := "reinspection or review of weighing", what := "limited to one per original service", amt := "max 1", quote := "" },
-        { kind := .effect, who := "first person to file", what := "applicant of record", cond := ["multiple interested persons request service"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.125», "b", some 1⟩, rules := [{ kind := .effect, who := "reinspection or review of weighing", what := "limited to kind and scope of original service", quote := "" },
-        { kind := .duty, who := "official personnel", what := "dismiss request specifying different kind or scope", quote := "" },
-        { kind := .permission, who := "applicant", what := "request reinspection of specific factor, grade, or criteria", quote := "" },
-        { kind := .permission, who := "official personnel", what := "include review of pertinent factors in grade reinspections", quote := "" },
-        { kind := .effect, who := "official criteria", what := "considered separately from official grade or factors", quote := "" },
-        { kind := .permission, who := "official personnel", what := "handle grade/factors and criteria reinspections separately", cond := ["requested"], quote := "" },
-        { kind := .permission, who := "applicant", what := "request reinspection on either inspection or weighing results", cond := ["combination inspection and Class X certificate"], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s800_126 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.126»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.126», "a", some 0⟩, rules := [{ kind := .duty, who := "requester", what := "make requests with agency performing original service", quote := "" },
-        { kind := .duty, who := "requester", what := "include information specified in § 800.46 in requests", refs := [⟨UsLaw.Cfr.T7.«s800.46», "", none⟩], quote := "" },
-        { kind := .duty, who := "requester", what := "confirm verbal requests in writing", cond := ["requested by official personnel"], quote := "" },
-        { kind := .right, who := "requester", what := "obtain copies of request forms from agency", quote := "" },
-        { kind := .power, who := "official personnel", what := "withhold services pending receipt of documentation", cond := ["required documentation not available when filed"], refs := [⟨UsLaw.Cfr.T7.«s800.46», "", none⟩], quote := "" },
-        { kind := .prohibition, who := "official personnel", what := "issue reinspection certificate or review results", exc := ["documentation submitted or sufficient info determined"], refs := [⟨UsLaw.Cfr.T7.«s800.46», "", none⟩], quote := "" },
-        { kind := .duty, who := "official personnel", what := "include record that sufficient info available in service record", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.126», "b", some 1⟩, rules := [{ kind := .effect, who := "requests", what := "considered filed on date received by official personnel", quote := "" },
-        { kind := .duty, who := "official personnel", what := "maintain record for all requests", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.126», "b/1", some 2⟩, rules := [{ kind := .duty, who := "requester", what := "submit reinspection request satisfying service point and timing requirements", quote := "" },
-        { kind := .power, who := "official personnel", what := "waive filing requirements", cond := ["representative file sample is available"], refs := [⟨UsLaw.Cfr.T7.«s800.82», "", none⟩], quote := "" },
-        { kind := .power, who := "official personnel", what := "waive service point requirement", cond := ["written consent of applicant and interested persons"], refs := [⟨UsLaw.Cfr.T7.«s800.126», "b/1", some 2⟩], quote := "" },
-        { kind := .power, who := "official personnel", what := "waive timing and identity requirements", cond := ["requested by applicant or other interested persons"], refs := [⟨UsLaw.Cfr.T7.«s800.126», "b/1", some 2⟩], quote := "" },
-        { kind := .power, who := "official personnel", what := "waive two-day deadline", cond := ["showing of fraud, distance, or good cause"], refs := [⟨UsLaw.Cfr.T7.«s800.126», "b/1", some 2⟩], quote := "" },
-        { kind := .duty, who := "official personnel", what := "include record of waiver in reinspection service record", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.126», "b/2", some 3⟩, rules := [{ kind := .duty, who := "requester", what := "submit weighing review request within 90 calendar days", when := "within 90 calendar days of service", amt := "90 calendar days", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s800_127 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.127»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.127», "", none⟩, rules := [{ kind := .duty, who := "agency or field office performing original service", what := "perform reinspection or review of weighing services", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s800_128 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.128»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.128», "", none⟩, rules := [{ kind := .prohibition, who := "official personnel", what := "perform or certify reinspection or review", cond := ["participated in original service"], exc := ["only one qualified person available"], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s800_129 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.129»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.129», "a", some 0⟩, rules := [{ kind := .duty, who := "official personnel", what := "issue official certificates under § 800.160 and instructions", exc := ["paragraph (a)(1) applies"], refs := [⟨UsLaw.Cfr.T7.«s800.160», "", none⟩, ⟨UsLaw.Cfr.T7.«s800.129», "a/1", some 1⟩], quote := "" },
-        { kind := .duty, who := "official personnel", what := "report only result of reinspection service", exc := ["paragraph (b)(2) applies"], refs := [⟨UsLaw.Cfr.T7.«s800.129», "b/2", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.129», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "official personnel", what := "average reinspection results with original inspection results", cond := ["reinspection on material portion detects no material error"], quote := "they shall be averaged with" },
-        { kind := .definition, who := "material error", what := "results differing by more than two standard deviations", quote := "a material error is defined" },
-        { kind := .effect, who := "averaged inspection results", what := "replace original inspection results on official inspection log", quote := "averaged inspection results shall replace" },
-        { kind := .effect, who := "reinspection results", what := "replace original inspection results on official inspection log", cond := ["material error is detected"], quote := "Reinspection results shall replace the" },
-        { kind := .prohibition, who := "official personnel", what := "issue certificates for material portion sublots", exc := ["requested by applicant or deemed necessary"], quote := "No certificates will be issued" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.129», "a/2", some 2⟩, rules := [{ kind := .duty, who := "official personnel", what := "notify applicant in writing", when := "review indicates original weighing results correct", quote := "applicant will be notified in" },
-        { kind := .duty, who := "official personnel", what := "issue corrected certificate according to § 800.165", when := "original weighing service results are incorrect", refs := [⟨UsLaw.Cfr.T7.«s800.165», "", none⟩], quote := "corrected weight certificate or, if" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.129», "b", some 3⟩, rules := [{ kind := .duty, who := "official personnel", what := "show required statements on reinspection certificates", refs := [⟨UsLaw.Cfr.T7.«s800.161», "", none⟩], quote := "Each reinspection certificate shall show" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.129», "b/1", some 4⟩, rules := [{ kind := .duty, who := "official personnel", what := "show term \"Reinspection\" and identify superseded certificate", quote := "Each reinspection certificate must clearly" },
-        { kind := .effect, who := "superseded certificate", what := "considered null and void as of reinspection date", quote := "superseded certificate will be considered" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.129», "b/2", some 5⟩, rules := [{ kind := .duty, who := "official personnel", what := "show statement distinguishing reinspection from original results", when := "grade/factors, Class X weighing, criteria combined", quote := "reinspection certificate shall show a" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.129», "b/3", some 6⟩, rules := [{ kind := .duty, who := "official personnel", what := "mark superseded certificate \"Void\"", cond := ["superseded certificate is in custody"], quote := "superseded certificate shall be marked" },
-        { kind := .duty, who := "official personnel", what := "show statement that superseded certificate not surrendered", cond := ["superseded certificate not in custody"], quote := "statement indicating that the superseded" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.129», "b/4", some 7⟩, rules := [{ kind := .effect, who := "superseded certificate", what := "void as of issuance date and not used", quote := "superseded certificate for the original" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.129», "b/5", some 8⟩, rules := [{ kind := .duty, who := "official personnel", what := "show statement that results replaced original and invalid", cond := ["certificates issued under paragraph (a)(1)"], refs := [⟨UsLaw.Cfr.T7.«s800.129», "a/1", some 1⟩], quote := "reinspection certificate shall show a" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s800_135 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.135»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.135», "a", some 0⟩, rules := [{ kind := .right, who := "any interested person", what := "request appeal or Board appeal inspection services", exc := ["provided for in § 800.86(c)(5)"], quote := "Any interested person may request" },
-        { kind := .effect, who := "first person to file", what := "applicant of record", when := "multiple interested persons request appeal", quote := "first person to file is" },
-        { kind := .right, who := "applicant", what := "obtain only one appeal inspection per original/reinspection", quote := "Only one appeal inspection may" },
-        { kind := .right, who := "applicant", what := "obtain only one Board appeal inspection per appeal", quote := "Only one Board appeal inspection" },
-        { kind := .procedure, who := "Board of Appeals and Review", what := "perform Board appeal inspections on official file sample", quote := "Board appeal inspections will be" },
-        { kind := .exemption, who := "stowage examination services", what := "Board appeal inspections not available", quote := "Board appeal inspections are not" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.135», "b", some 1⟩, rules := [{ kind := .procedure, who := "official personnel", what := "limit appeal inspection to kind and scope requested", quote := "appeal inspection service is limited" },
-        { kind := .duty, who := "official personnel", what := "dismiss request specifying different kind or scope", quote := "request shall be dismissed but" },
-        { kind := .permission, who := "applicant", what := "resubmit dismissed request as request for original services", quote := "may be resubmitted as a" },
-        { kind := .right, who := "applicant for service", what := "request appeal of specific factor, grade/factors, criteria", quote := "applicant for service may request" },
-        { kind := .power, who := "official personnel", what := "review any pertinent factors deemed necessary for grade", quote := "appeal and Board Appeal inspections" },
-        { kind := .procedure, who := "official personnel", what := "consider official criteria separately from grade or factors", quote := "Official criteria are considered separately" },
-        { kind := .permission, who := "official personnel", what := "handle grade/factors and official criteria appeals separately", when := "requested", quote := "may be handled separately even" },
-        { kind := .right, who := "applicant", what := "request appeal on inspection results from combination certificate", quote := "appeal inspection may be requested" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s800_136 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.136»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.136», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "file request with field office for original service", quote := "Requests shall be filed with" },
-        { kind := .permission, who := "applicant", what := "file Board appeal with Board or field office", quote := "Requests for Board appeal inspections" },
-        { kind := .duty, who := "applicant", what := "include information specified in § 800.46 in request", refs := [⟨UsLaw.Cfr.T7.«s800.46», "", none⟩], quote := "All requests shall include the" },
-        { kind := .duty, who := "applicant", what := "confirm verbal requests in writing when requested", refs := [⟨UsLaw.Cfr.T7.«s800.46», "", none⟩], quote := "Verbal requests shall be confirmed" },
-        { kind := .right, who := "applicant", what := "obtain copies of request forms from field office", quote := "Copies of request forms may" },
-        { kind := .power, who := "official personnel", what := "withhold service pending receipt of required documentation", quote := "official personnel may, at their" },
-        { kind := .prohibition, who := "official personnel", what := "issue appeal certificate without required documentation or sufficient information", refs := [⟨UsLaw.Cfr.T7.«s800.46», "", none⟩], quote := "appeal inspection certificate will not" },
-        { kind := .duty, who := "official personnel", what := "include record of sufficient information in official service", quote := "record that sufficient information has" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.136», "b", some 1⟩, rules := [{ kind := .effect, who := "request", what := "considered filed on date received by official personnel", quote := "Requests will be considered filed" },
-        { kind := .duty, who := "official personnel", what := "maintain a record for all requests", quote := "record shall be maintained for" },
-        { kind := .duty, who := "applicant", what := "file request before grain leaves specified service point", quote := "before the grain has left" },
-        { kind := .duty, who := "applicant", what := "file request by second business day following inspection", amt := "2 business days", quote := "no later than the close" },
-        { kind := .duty, who := "applicant", what := "file request before identity of grain is lost", quote := "before the identity of the" },
-        { kind := .power, who := "official personnel", what := "waive filing requirements if representative file sample available", refs := [⟨UsLaw.Cfr.T7.«s800.82», "", none⟩], quote := "official personnel may waive the" },
-        { kind := .power, who := "official personnel", what := "waive service point departure requirement upon written consent", refs := [⟨UsLaw.Cfr.T7.«s800.136», "b", some 1⟩], quote := "requirements of paragraph (b)(1)" },
-        { kind := .power, who := "official personnel", what := "waive deadline and identity requirements at interested person's request", refs := [⟨UsLaw.Cfr.T7.«s800.136», "b", some 1⟩], quote := "requirements of paragraphs (b)(2)" },
-        { kind := .power, who := "official personnel", what := "waive deadline on showing of fraud, distance, good cause", refs := [⟨UsLaw.Cfr.T7.«s800.136», "b", some 1⟩], quote := "requirement of paragraph (b)(2)" },
-        { kind := .duty, who := "official personnel", what := "include record of waiver in appeal inspection record", quote := "record of each waiver shall" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s800_137 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.137»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.137», "a", some 0⟩, rules := [{ kind := .duty, who := "field office", what := "perform appeal inspection services for its area", quote := "Appeal inspection services shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.137», "b", some 1⟩, rules := [{ kind := .duty, who := "Board of Appeals and Review", what := "perform Board appeal inspection services", quote := "Board appeal inspection services shall" },
-        { kind := .duty, who := "field office", what := "act as liaison between Board and applicant", quote := "field office that performed the" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s800_138 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.138»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.138», "", none⟩, rules := [{ kind := .prohibition, who := "official personnel", what := "perform or issue certificate for appeal if previously participated", exc := ["only one qualified person available"], quote := "Official personnel cannot perform or" }] }],
-    worded := [none] }
-
-noncomputable def c_s800_139 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.139»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.139», "a", some 0⟩, rules := [{ kind := .duty, who := "official personnel", what := "issue official certificate under § 800.160 and instructions", exc := ["paragraph (b) applies"], refs := [⟨UsLaw.Cfr.T7.«s800.160», "", none⟩, ⟨UsLaw.Cfr.T7.«s800.139», "b", some 1⟩], quote := "official certificate shall be issued" },
-        { kind := .duty, who := "official personnel", what := "report only results of appeal inspection service", exc := ["paragraph (c)(2) applies"], refs := [⟨UsLaw.Cfr.T7.«s800.139», "c/2", some 4⟩], quote := "only the results of the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.139», "b", some 1⟩, rules := [{ kind := .procedure, who := "official personnel", what := "average appeal results with previous results on official log", cond := ["appeal on material portion detects no material error"], quote := "they shall be averaged with" },
-        { kind := .definition, who := "material error", what := "results differing by more than two standard deviations", quote := "a material error is defined" },
-        { kind := .effect, who := "appeal inspection results", what := "replace previous inspection results on official inspection log", cond := ["material error is detected"], quote := "appeal or Board appeal inspection" },
-        { kind := .prohibition, who := "inspection personnel", what := "issue certificate for material portion sublots", exc := ["requested by applicant or deemed necessary"], quote := "No certificate will be issued" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.139», "c", some 2⟩, rules := [{ kind := .duty, who := "official personnel", what := "show required statements on appeal certificate", refs := [⟨UsLaw.Cfr.T7.«s800.161», "", none⟩], quote := "Each appeal certificate shall show" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.139», "c/1", some 3⟩, rules := [{ kind := .duty, who := "official personnel", what := "show term \"Appeal\"/\"Board appeal\" and identify superseded certificate", quote := "Each appeal inspection certificate shall" },
-        { kind := .effect, who := "superseded certificate", what := "considered null and void as of certificate date", quote := "superseded certificate will be considered" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.139», "c/2", some 4⟩, rules := [{ kind := .duty, who := "official personnel", what := "show statement that appeal results are based on specified items", when := "grade/factors, Class X weighing, criteria combined", quote := "appeal inspection certificate shall show" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.139», "c/3", some 5⟩, rules := [{ kind := .duty, who := "Service", what := "mark superseded certificates held by Service \"Void\"", quote := "Superseded certificates held by the" },
-        { kind := .duty, who := "official personnel", what := "show statement that superseded certificate not surrendered", cond := ["superseded certificate not in Service custody"], quote := "statement indicating that the superseded" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.139», "c/4", some 6⟩, rules := [{ kind := .effect, who := "superseded certificate", what := "void as of issuance date and not used", quote := "superseded certificate for the original" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.139», "c/5", some 7⟩, rules := [{ kind := .duty, who := "official personnel", what := "show statement results replaced previous results and invalid", cond := ["certificates issued under paragraph (b)"], refs := [⟨UsLaw.Cfr.T7.«s800.139», "b", some 1⟩], quote := "appeal inspection certificate shall show" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.139», "d", some 8⟩, rules := [{ kind := .effect, who := "Board appeal inspection", what := "final appeal inspection service", quote := "Board appeal inspection will be" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s800_145 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.145»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.145», "a", some 0⟩, rules := [{ kind := .duty, who := "official personnel", what := "prepare and maintain specified records facilitating daily use/audits", refs := [⟨UsLaw.Cfr.T7.«s800.146», "", none⟩, ⟨UsLaw.Cfr.T7.«s800.159», "", none⟩], quote := "records specified in §§ 800.146-800.159" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.145», "b", some 1⟩, rules := [{ kind := .duty, who := "record keeper", what := "retain records for not less than specified period", refs := [⟨UsLaw.Cfr.T7.«s800.146», "", none⟩, ⟨UsLaw.Cfr.T7.«s800.159», "", none⟩], quote := "Records shall be retained for" },
-        { kind := .power, who := "Administrator", what := "require additional record retention for not over 3 years", amt := "3 years", quote := "Administrator may require that records" },
-        { kind := .permission, who := "record keeper", what := "keep records longer than specified retention period", quote := "records may be kept for" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s800_146 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.146»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.146», "", none⟩, rules := [{ kind := .duty, who := "agencies, contractors, and scale testing organizations", what := "maintain complete records of Act, regulations, standards, instructions", quote := "Agencies, contractors, and approved scale" },
-        { kind := .duty, who := "agencies, contractors, and scale testing organizations", what := "maintain records of Act and instructions until superseded/revoked", quote := "These records shall be maintained" }] }],
-    worded := [none] }
-
-noncomputable def c_s800_147 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.147»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.147», "", none⟩, rules := [{ kind := .duty, who := "agencies, contractors, and scale testing organizations", what := "maintain complete records of delegation, designation, contract, approval", quote := "Agencies, contractors, and approved scale" },
-        { kind := .duty, who := "agencies, contractors, and scale testing organizations", what := "maintain authorization records until superseded, terminated, revoked, cancelled", quote := "These records shall be maintained" }] }],
-    worded := [none] }
-
-noncomputable def c_s800_148 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.148»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.148», "a", some 0⟩, rules := [{ kind := .duty, who := "agencies, contractors, and scale testing organizations", what := "maintain complete records of organization for 5 years", amt := "5 years", quote := "Agencies, contractors, and approved scale" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.148», "b", some 1⟩, rules := [{ kind := .duty, who := "agencies, contractors, and scale testing organizations", what := "maintain complete records of employees for 5 years", amt := "5 years", quote := "complete records of their employees" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.148», "c", some 2⟩, rules := [{ kind := .duty, who := "agencies, contractors, and scale testing organizations", what := "maintain complete budget records and accounts for 5 years", amt := "5 years", quote := "maintain complete records of their" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s800_149 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.149»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.149», "a", some 0⟩, rules := [{ kind := .duty, who := "agencies, contractors, and scale testing organizations", what := "maintain complete license records for licensee's tenure", quote := "complete records of licenses" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.149», "b", some 1⟩, rules := [{ kind := .duty, who := "agencies", what := "maintain complete records of approved weighers for tenure", quote := "Agencies shall maintain complete records" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s800_15 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.15», "a", some 0⟩, rules := [{ kind := .purpose, who := "regulations", what := "implement national inspection and weighing system", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.15», "b", some 1⟩, rules := [{ kind := .duty, who := "exporter", what := "comply with export grain inspection and certification requirements", refs := [⟨UsLaw.Cfr.T7.«s810.401», "", none⟩], quote := "" },
-        { kind := .duty, who := "exporter", what := "have exported corn tested for aflatoxin contamination", exc := ["buyer and seller agree not to test"], refs := [⟨UsLaw.Cfr.T7.«s810.401», "", none⟩], quote := "" },
-        { kind := .duty, who := "Service", what := "perform aflatoxin testing service", exc := ["buyer and seller agree on other entity"], quote := "" },
-        { kind := .duty, who := "person", what := "determine container grain is officially inspected and qualified", cond := ["placing designation or grain in container"], quote := "" },
-        { kind := .duty, who := "person", what := "determine grain inspection or weight representation is true", cond := ["making representation regarding official inspection"], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s800_150 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.150»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.150», "", none⟩, rules := [{ kind := .duty, who := "agencies, contractors, and scale testing organizations", what := "maintain complete records on fee schedules for 5 years", amt := "5 years", quote := "Agencies, contractors, and approved scale" }] }],
-    worded := [none] }
-
-noncomputable def c_s800_151 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.151»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.151», "a", some 0⟩, rules := [{ kind := .duty, who := "agencies", what := "maintain complete records on space for 5 years", amt := "5 years", quote := "Agencies shall maintain complete records" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.151», "b", some 1⟩, rules := [{ kind := .duty, who := "agencies", what := "maintain complete records on equipment for 5 years", amt := "5 years", quote := "complete records on equipment" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s800_152 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.152»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.152», "a", some 0⟩, rules := [{ kind := .duty, who := "Service and agencies", what := "maintain complete file samples for minimum retention period", quote := "Service and agencies shall maintain" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.152», "b", some 1⟩, rules := [{ kind := .power, who := "Service", what := "approve shorter file sample retention periods upon agency request", quote := "with the approval of the" },
-        { kind := .effect, who := "carrier file samples", what := "retain file samples for prescribed days by carrier", quote := "Carrier In Out Export Other" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.152», "c", some 2⟩, rules := [{ kind := .power, who := "Administrator", what := "require file samples retained for not over 90 days", amt := "90 calendar days", quote := "Administrator may require that file" },
-        { kind := .permission, who := "Service, agencies, and record keepers", what := "keep file samples longer than regular retention period", quote := "File samples may be kept" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s800_153 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.153»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.153», "", none⟩, rules := [{ kind := .duty, who := "agencies and approved scale testing organizations", what := "maintain inspection and testing work records for 5 years", amt := "5 years", quote := "Agencies and approved scale testing" }] }],
-    worded := [none] }
-
-noncomputable def c_s800_154 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.154»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.154», "a", some 0⟩, rules := [{ kind := .duty, who := "agencies, contractors, and scale testing organizations", what := "permit authorized officials access and copying during business hours", refs := [⟨UsLaw.Cfr.T7.«s800.146», "", none⟩, ⟨UsLaw.Cfr.T7.«s800.159», "", none⟩], quote := "Each agency, contractor, and approved" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.154», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.154», "b/i", some 2⟩, rules := [{ kind := .right, who := "public", what := "inspect copies of Act, regulations, standards, instructions", quote := "Copies of the Act, the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.154», "b/ii", some 3⟩, rules := [{ kind := .right, who := "public", what := "inspect delegation, designation, contract, or approval records", quote := "delegation, designation, contract, or approval" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.154», "b/iii", some 4⟩, rules := [{ kind := .right, who := "public", what := "inspect organization and staffing records", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.154», "b/iv", some 5⟩, rules := [{ kind := .right, who := "public", what := "inspect list of licenses and approvals", quote := "list of licenses and approvals" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.154», "b/v", some 6⟩, rules := [{ kind := .right, who := "public", what := "inspect approved fee schedule of agency", quote := "approved fee schedule of the" },
-        { kind := .right, who := "public", what := "inspect Service records under FOIA and USDA regulations", refs := [⟨UsLaw.Usc.T5.«s552», "a/3", some 19⟩], quote := "Records of the Service are" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.154», "c", some 7⟩, rules := [{ kind := .duty, who := "agencies, contractors, and scale testing organizations", what := "retain public records at principal place of business", quote := "Records of agencies, contractors, and" },
-        { kind := .duty, who := "Service", what := "retain public records at field offices and Washington headquarters", quote := "Records of the Service available" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s800_155 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.155»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.155», "a", some 0⟩, rules := [{ kind := .duty, who := "official personnel", what := "prepare detailed work records conforming to requirements", quote := "Detailed work records shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.155», "b", some 1⟩, rules := [{ kind := .duty, who := "official personnel", what := "use detailed work records as basis for designated actions", quote := "Detailed work records shall be" },
-        { kind := .permission, who := "official personnel", what := "use detailed work records to report results in advance", quote := "records may be used to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.155», "c", some 2⟩, rules := [{ kind := .duty, who := "Service", what := "furnish specified standard forms to agency", quote := "following standard forms shall be" },
-        { kind := .duty, who := "agency", what := "furnish other forms used in performing official services", quote := "Other forms used by an" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s800_156 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.156»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.156», "a", some 0⟩, rules := [{ kind := .duty, who := "official personnel", what := "include one or more pan tickets in inspection record", refs := [⟨UsLaw.Cfr.T7.«s800.76», "", none⟩], quote := "record for each kind of" },
-        { kind := .duty, who := "agency or field office", what := "retain original copy of each pan ticket", quote := "original copy of each pan" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.156», "b", some 1⟩, rules := [{ kind := .duty, who := "official personnel", what := "include official inspection log for combined/shiplots", quote := "record of an official inspection" },
-        { kind := .duty, who := "agency or field office", what := "retain original copy of each inspection log", quote := "original copy of each inspection" },
-        { kind := .duty, who := "agency", what := "promptly send one inspection log copy to field office", quote := "one copy of the inspection" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.156», "c", some 2⟩, rules := [{ kind := .duty, who := "official personnel", what := "record detailed tests on other prescribed forms", quote := "Any detailed test that cannot" },
-        { kind := .permission, who := "official personnel", what := "use approved abbreviation if space does not permit full name", quote := "approved abbreviation may be used" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.156», "d", some 3⟩, rules := [{ kind := .duty, who := "official personnel", what := "include file samples in inspection record based on examination", quote := "record for an official inspection" },
-        { kind := .duty, who := "official personnel", what := "take file sample sized to permit reinspection or appeals", quote := "Each file sample shall consist" },
-        { kind := .duty, who := "official personnel", what := "retain entire submitted sample if undersized sample received", quote := "entire sample shall be retained" },
-        { kind := .duty, who := "agency or field office", what := "retain file sample preserving representativeness until discarded", quote := "Each file sample shall be" },
-        { kind := .duty, who := "agency", what := "establish and maintain uniform file sample system", quote := "agencies shall establish and maintain" },
-        { kind := .duty, who := "agency", what := "furnish file samples to supervising office/Board upon request", quote := "each agency shall furnish file" },
-        { kind := .right, who := "agency", what := "reimbursement by Service for locating and forwarding file sample", refs := [⟨UsLaw.Cfr.T7.«s800.71», "", none⟩], quote := "agency may, upon request, be" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s800_157 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.157»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.157», "a", some 0⟩, rules := [{ kind := .effect, who := "record for Class X or Class Y weighing", what := "consist of scale ticket, scale tape, or prescribed record", refs := [⟨UsLaw.Cfr.T7.«s800.157», "a", some 0⟩], quote := "record for each Class X or Class Y" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.157», "b", some 1⟩, rules := [{ kind := .duty, who := "official personnel", what := "include official weighing log in weighing record", cond := ["performed on bulk grain in combined lot or bulk shiplot"], refs := [⟨UsLaw.Cfr.T7.«s800.157», "b", some 1⟩], quote := "record of a Class X or Class Y" },
-        { kind := .duty, who := "field office or agency", what := "retain original copy of each weighing log", refs := [⟨UsLaw.Cfr.T7.«s800.157», "b", some 1⟩], quote := "original copy of each weighing log shall be retained" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s800_158 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.158»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.158», "", none⟩, rules := [{ kind := .effect, who := "record for official equipment testing service", what := "consist of official equipment testing report", refs := [⟨UsLaw.Cfr.T7.«s800.158», "", none⟩], quote := "record for each official equipment testing service" },
-        { kind := .permission, who := "official personnel", what := "issue testing report copies to equipment owner or operator", when := "upon request after completion of official equipment test", refs := [⟨UsLaw.Cfr.T7.«s800.158», "", none⟩], quote := "copies of the completed testing report may" },
-        { kind := .duty, who := "official personnel", what := "show specified items (a) through (h) on testing report", refs := [⟨UsLaw.Cfr.T7.«s800.158», "", none⟩], quote := "testing report shall show the (a) date" }] }],
-    worded := [none] }
-
-noncomputable def c_s800_159 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.159»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.159», "a", some 0⟩, rules := [{ kind := .duty, who := "field offices and agencies", what := "prepare periodic reports of inspection and weighing volume", refs := [⟨UsLaw.Cfr.T7.«s800.159», "a", some 0⟩], quote := "Field offices and agencies shall prepare periodic reports" },
-        { kind := .duty, who := "field offices and agencies", what := "submit volume report copies to Service under instructions", refs := [⟨UsLaw.Cfr.T7.«s800.159», "a", some 0⟩], quote := "copies shall be submitted to the Service" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.159», "b", some 1⟩, rules := [{ kind := .duty, who := "field offices and agencies", what := "maintain complete record of withdrawn, withheld, dismissed requests", refs := [⟨UsLaw.Cfr.T7.«s800.159», "b", some 1⟩], quote := "maintain a complete record of requests" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.159», "c", some 2⟩, rules := [{ kind := .duty, who := "licensees", what := "keep license issued by the Service", refs := [⟨UsLaw.Cfr.T7.«s800.159», "c", some 2⟩], quote := "keep the license issued to them" },
-        { kind := .duty, who := "licensees", what := "keep or have reasonable access to official authorities", refs := [⟨UsLaw.Cfr.T7.«s800.159», "c", some 2⟩], quote := "keep or have reasonable access to a complete" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s800_16 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.16»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.16», "a", some 0⟩, rules := [{ kind := .duty, who := "Service", what := "issue official export certificates according to § 800.162", refs := [⟨UsLaw.Cfr.T7.«s800.162», "", none⟩], quote := "" },
-        { kind := .effect, who := "official export certificate", what := "satisfy compliance with Act export requirements", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.16», "b", some 1⟩, rules := [{ kind := .effect, who := "export certificate", what := "deemed promptly furnished if forwarded within 10 business days", when := "within 10 business days", amt := "10 business days", quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s800_160 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.160»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.160», "a", some 0⟩, rules := [{ kind := .duty, who := "official personnel", what := "issue official certificate for inspection and weighing services", exc := ["provided in §§ 800.84, 800.129, 800.139, or paragraph (b)"], refs := [⟨UsLaw.Cfr.T7.«s800.84», "", none⟩, ⟨UsLaw.Cfr.T7.«s800.129», "", none⟩, ⟨UsLaw.Cfr.T7.«s800.139», "", none⟩, ⟨UsLaw.Cfr.T7.«s800.160», "b", some 1⟩], quote := "official certificate shall be issued for each" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.160», "b", some 1⟩, rules := [{ kind := .duty, who := "official personnel", what := "distribute export original and at least three copies", refs := [⟨UsLaw.Cfr.T7.«s800.160», "b", some 1⟩], quote := "original and at least three copies of each" },
-        { kind := .duty, who := "agency, field office, or Board of Appeals and Review", what := "retain one copy of each export certificate", refs := [⟨UsLaw.Cfr.T7.«s800.160», "b", some 1⟩], quote := "One copy of each certificate shall be retained" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.160», "ii", some 2⟩, rules := [{ kind := .duty, who := "official personnel", what := "distribute nonexport original and at least one copy", refs := [⟨UsLaw.Cfr.T7.«s800.160», "ii", some 2⟩], quote := "original and at least one copy of each" },
-        { kind := .duty, who := "applicant", what := "deliver one copy to grain owner at delivery", cond := ["inbound trucklot grain"], refs := [⟨UsLaw.Cfr.T7.«s800.160», "ii", some 2⟩], quote := "one copy shall be delivered by the applicant" },
-        { kind := .duty, who := "agency, field office, or Board of Appeals and Review", what := "retain one copy of each nonexport certificate", refs := [⟨UsLaw.Cfr.T7.«s800.160», "ii", some 2⟩], quote := "One copy of each certificate shall be retained" },
-        { kind := .prohibition, who := "official personnel", what := "issue certificates for returned portion of shiplot inspection", exc := ["requested by applicant or deemed necessary by personnel"], refs := [⟨UsLaw.Cfr.T7.«s800.160», "ii", some 2⟩], quote := "certificates representing the inspection service shall not" },
-        { kind := .duty, who := "official personnel", what := "distribute one copy of reinspection/appeal certificate to record persons", refs := [⟨UsLaw.Cfr.T7.«s800.160», "ii", some 2⟩], quote := "one copy of each reinspection or appeal" },
-        { kind := .duty, who := "official personnel", what := "furnish additional certificate copies upon request", refs := [⟨UsLaw.Cfr.T7.«s800.160», "ii", some 2⟩], quote := "Additional copies of certificates will be furnished" },
-        { kind := .permission, who := "agency or Service", what := "assess fees for extra copies under fee schedules", refs := [⟨UsLaw.Cfr.T7.«s800.160», "ii", some 2⟩], quote := "Fees for extra copies may be assessed" },
-        { kind := .duty, who := "official personnel", what := "report service results to applicant on completion date", refs := [⟨UsLaw.Cfr.T7.«s800.160», "ii", some 2⟩], quote := "results of the inspection or weighing service shall" },
-        { kind := .duty, who := "official personnel", what := "issue certificates no later than next business day close", refs := [⟨UsLaw.Cfr.T7.«s800.160», "ii", some 2⟩], quote := "Certificates shall be issued as soon as possible" },
-        { kind := .power, who := "Service", what := "waive prompt certificate issuance requirements upon request", cond := ["results reported before issuing certificate"], refs := [⟨UsLaw.Cfr.T7.«s800.160», "ii", some 2⟩], quote := "requirements of this paragraph may be waived" },
-        { kind := .prohibition, who := "anyone", what := "issue certificates for inspection or Class X weighing", exc := ["official personnel specifically licensed or authorized"], refs := [⟨UsLaw.Cfr.T7.«s800.160», "ii", some 2⟩], quote := "may be issued only be official personnel" },
-        { kind := .prohibition, who := "anyone", what := "issue certificates for Class Y weighing services", exc := ["licensed, authorized, or approved to perform results"], refs := [⟨UsLaw.Cfr.T7.«s800.160», "ii", some 2⟩], quote := "may be issued only by individuals who" },
-        { kind := .duty, who := "official personnel", what := "show typewritten name and signature on export certificates", refs := [⟨UsLaw.Cfr.T7.«s800.160», "ii", some 2⟩], quote := "typewritten name and signature of the individual" },
-        { kind := .duty, who := "official personnel", what := "show name or signature on other certificates", refs := [⟨UsLaw.Cfr.T7.«s800.160», "ii", some 2⟩], quote := "name or signature of the individual issuing" },
-        { kind := .permission, who := "official personnel", what := "show name and signature on other certificates upon request", refs := [⟨UsLaw.Cfr.T7.«s800.160», "ii", some 2⟩], quote := "name and signature may be shown on" },
-        { kind := .permission, who := "official personnel", what := "affix official personnel name or signature to certificates", cond := ["prepared from signed or initialed work records"], refs := [⟨UsLaw.Cfr.T7.«s800.160», "ii", some 2⟩], quote := "name or signature of official personnel may" },
-        { kind := .duty, who := "agent", what := "meet employment, designation, and power of attorney requirements", refs := [⟨UsLaw.Cfr.T7.«s800.160», "ii", some 2⟩], quote := "An agent affixing the name and signature" },
-        { kind := .duty, who := "agent", what := "place agent initials directly below or following signature", refs := [⟨UsLaw.Cfr.T7.«s800.160», "ii", some 2⟩], quote := "initials of the agent shall appear directly" },
-        { kind := .permission, who := "official personnel", what := "furnish certificate contents in advance upon request", refs := [⟨UsLaw.Cfr.T7.«s800.160», "ii", some 2⟩], quote := "contents of an official certificate may be" },
-        { kind := .duty, who := "requesting party", what := "bear additional expense of advance certificate information", refs := [⟨UsLaw.Cfr.T7.«s800.160», "ii", some 2⟩], quote := "any additional expense shall be borne by" },
-        { kind := .prohibition, who := "official personnel", what := "issue official certificate after request withdrawn or dismissed", refs := [⟨UsLaw.Cfr.T7.«s800.160», "ii", some 2⟩], quote := "certificate cannot be issued for a service after" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s800_161 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.161»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.161», "a", some 0⟩, rules := [{ kind := .duty, who := "official personnel", what := "show required information and statements on official certificates", refs := [⟨UsLaw.Cfr.T7.«s800.161», "", none⟩, ⟨UsLaw.Cfr.T7.«s800.162», "", none⟩, ⟨UsLaw.Cfr.T7.«s800.163», "", none⟩, ⟨UsLaw.Cfr.T7.«s800.164», "", none⟩, ⟨UsLaw.Cfr.T7.«s800.165», "", none⟩], quote := "Official certificates shall show the information and" },
-        { kind := .power, who := "Administrator", what := "approve other reported information and statements", refs := [⟨UsLaw.Cfr.T7.«s800.161», "a", some 0⟩], quote := "Administrator shall approve any other information" },
-        { kind := .duty, who := "official personnel", what := "report information uniformly, accurately, concisely, in English, legible", refs := [⟨UsLaw.Cfr.T7.«s800.161», "a", some 0⟩], quote := "Information shall be reported in a uniform" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.161», "b", some 1⟩, rules := [{ kind := .duty, who := "official personnel", what := "conform certificates to prescribed size, shape, color, format", refs := [⟨UsLaw.Cfr.T7.«s800.161», "b", some 1⟩], quote := "Official certificates shall be uniform in size" },
-        { kind := .power, who := "Service", what := "approve special design certificates upon request for cause", refs := [⟨UsLaw.Cfr.T7.«s800.161», "b", some 1⟩], quote := "Service may approve special design certificates" },
-        { kind := .duty, who := "official personnel", what := "show all information and statements on certificate front", exc := ["exceptions (1) or (2) apply"], refs := [⟨UsLaw.Cfr.T7.«s800.161», "b", some 1⟩], quote := "All information and statements shall be shown" },
-        { kind := .duty, who := "official personnel", what := "show statement See reverse side on front of certificate", when := "information is recorded on the back", refs := [⟨UsLaw.Cfr.T7.«s800.161», "b", some 1⟩], quote := "statement “See reverse side” must be shown" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.161», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.161», "c/1", some 3⟩, rules := [{ kind := .duty, who := "official personnel", what := "show specified USDA-FGIS identification for export agency or FGIS", refs := [⟨UsLaw.Cfr.T7.«s800.161», "c/1", some 3⟩], quote := "United States Department of Agriculture—Federal Grain Inspection" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.161», "c/2", some 4⟩, rules := [{ kind := .duty, who := "official personnel", what := "show designated agency name", refs := [⟨UsLaw.Cfr.T7.«s800.161», "c/2", some 4⟩], quote := "name of the agency, as applicable" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.161», "c/3", some 5⟩, rules := [{ kind := .duty, who := "official personnel", what := "show captions identifying kind of service", refs := [⟨UsLaw.Cfr.T7.«s800.161», "c/3", some 5⟩], quote := "Captions identifying the kind of service" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.161», "c/4", some 6⟩, rules := [{ kind := .duty, who := "official personnel", what := "show preprinted serial number and lettered prefix", refs := [⟨UsLaw.Cfr.T7.«s800.161», "c/4", some 6⟩], quote := "preprinted serial number and lettered prefix" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.161», "c/5", some 7⟩, rules := [{ kind := .duty, who := "official personnel", what := "show Original or copy as applicable", refs := [⟨UsLaw.Cfr.T7.«s800.161», "c/5", some 7⟩], quote := "“Original” or “copy,” as applicable" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.161», "c/6", some 8⟩, rules := [{ kind := .duty, who := "official personnel", what := "show Divided lot, duplicate, or corrected as applicable", refs := [⟨UsLaw.Cfr.T7.«s800.161», "c/6", some 8⟩], quote := "“Divided lot,” “duplicate,” or “corrected,” as applicable" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.161», "c/7", some 9⟩, rules := [{ kind := .duty, who := "official personnel", what := "show identification of carrier or container", refs := [⟨UsLaw.Cfr.T7.«s800.161», "c/7", some 9⟩], quote := "identification of the carrier or container" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.161», "c/8", some 10⟩, rules := [{ kind := .duty, who := "official personnel", what := "show date service was performed", refs := [⟨UsLaw.Cfr.T7.«s800.161», "c/8", some 10⟩], quote := "date the service was performed" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.161», "c/9", some 11⟩, rules := [{ kind := .duty, who := "official personnel", what := "show date and method of sampling", refs := [⟨UsLaw.Cfr.T7.«s800.161», "c/9", some 11⟩], quote := "date and method of sampling" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.161», "c/10", some 12⟩, rules := [{ kind := .duty, who := "official personnel", what := "show kind of movement and level of service performed", refs := [⟨UsLaw.Cfr.T7.«s800.161», "c/10", some 12⟩], quote := "kind of movement and the level" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.161», "c/11", some 13⟩, rules := [{ kind := .duty, who := "official personnel", what := "show grade and kind or Not Standardized Grain", refs := [⟨UsLaw.Cfr.T7.«s800.161», "c/11", some 13⟩], quote := "grade and kind or “Not Standardized Grain,”" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.161», "c/12", some 14⟩, rules := [{ kind := .duty, who := "official personnel", what := "show results of service performed", refs := [⟨UsLaw.Cfr.T7.«s800.161», "c/12", some 14⟩], quote := "results of the service performed" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.161», "c/13", some 15⟩, rules := [{ kind := .duty, who := "official personnel", what := "show location of issuing office", refs := [⟨UsLaw.Cfr.T7.«s800.161», "c/13", some 15⟩], quote := "location of the issuing office" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.161», "c/14", some 16⟩, rules := [{ kind := .duty, who := "official personnel", what := "show location of grain when service performed", refs := [⟨UsLaw.Cfr.T7.«s800.161», "c/14", some 16⟩], quote := "location of the grain when the service" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.161», "c/15", some 17⟩, rules := [{ kind := .duty, who := "official personnel", what := "include space for remarks", refs := [⟨UsLaw.Cfr.T7.«s800.161», "c/15", some 17⟩], quote := "space for remarks" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.161», "c/16", some 18⟩, rules := [{ kind := .duty, who := "official personnel", what := "show whether reinspection or appeal was based on files", when := "file samples are used", refs := [⟨UsLaw.Cfr.T7.«s800.161», "c/16", some 18⟩], quote := "reinspection or appeal inspection service was based" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.161», "c/17", some 19⟩, rules := [{ kind := .duty, who := "official personnel", what := "show statement of stowage examination results when applicable", refs := [⟨UsLaw.Cfr.T7.«s800.161», "c/17", some 19⟩], quote := "statement reflecting the results of a stowage" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.161», "c/18", some 20⟩, rules := [{ kind := .duty, who := "official personnel", what := "show seal records when applicable", refs := [⟨UsLaw.Cfr.T7.«s800.161», "c/18", some 20⟩], quote := "Seal records, when applicable" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.161», "c/19", some 21⟩, rules := [{ kind := .duty, who := "official personnel", what := "show name of person issuing certificate", refs := [⟨UsLaw.Cfr.T7.«s800.161», "c/19", some 21⟩], quote := "name of the person issuing the certificate" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.161», "d", some 22⟩, rules := [{ kind := .duty, who := "official personnel", what := "include mandatory statements and front overlays on certificates", refs := [⟨UsLaw.Cfr.T7.«s800.161», "d", some 22⟩], quote := "Each official certificate shall include the following" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.161», "e", some 23⟩, rules := [{ kind := .permission, who := "applicant", what := "have permissive information and statements shown on certificate", cond := ["approved in instructions or by Administrator"], refs := [⟨UsLaw.Cfr.T7.«s800.161», "e", some 23⟩], quote := "requested by the applicant but not required" },
-        { kind := .permission, who := "official personnel", what := "show permissive applicant information on letterhead stationary", cond := ["conditions (i), (ii), and (iii) met"], refs := [⟨UsLaw.Cfr.T7.«s800.160», "", none⟩, ⟨UsLaw.Cfr.T7.«s800.161», "e", some 23⟩], quote := "shown on letterhead stationary of the Service" },
-        { kind := .duty, who := "official personnel", what := "use Service letterhead stationary for all export grain", refs := [⟨UsLaw.Cfr.T7.«s800.161», "e", some 23⟩], quote := "Letterhead stationary of the Service shall be" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
-
-noncomputable def c_s800_162 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.162»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.162», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.162», "a/1", some 1⟩, rules := [{ kind := .duty, who := "official personnel", what := "show grade and factor information required by standards", exc := ["provided in paragraph (c)"], refs := [⟨UsLaw.Cfr.T7.«s800.162», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s800.162», "c", some 9⟩], quote := "grade and factor information required by the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.162», "a/2", some 2⟩, rules := [{ kind := .duty, who := "official personnel", what := "show test weight of grain if applicable", exc := ["provided in paragraph (c)"], refs := [⟨UsLaw.Cfr.T7.«s800.162», "a/2", some 2⟩, ⟨UsLaw.Cfr.T7.«s800.162», "c", some 9⟩], quote := "test weight of the grain, if applicable" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.162», "a/3", some 3⟩, rules := [{ kind := .duty, who := "official personnel", what := "show moisture content of grain", exc := ["provided in paragraph (c)"], refs := [⟨UsLaw.Cfr.T7.«s800.162», "a/3", some 3⟩, ⟨UsLaw.Cfr.T7.«s800.162», "c", some 9⟩], quote := "moisture content of the grain" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.162», "a/4", some 4⟩, rules := [{ kind := .duty, who := "official personnel", what := "show results for each determined official factor", exc := ["provided in paragraph (c)"], refs := [⟨UsLaw.Cfr.T7.«s800.162», "a/4", some 4⟩, ⟨UsLaw.Cfr.T7.«s800.162», "c", some 9⟩], quote := "results for each official factor for which" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.162», "a/5", some 5⟩, rules := [{ kind := .duty, who := "official personnel", what := "show determining factors when graded other than U.S. No. 1", exc := ["provided in paragraph (c)"], refs := [⟨UsLaw.Cfr.T7.«s800.162», "a/5", some 5⟩, ⟨UsLaw.Cfr.T7.«s800.162», "c", some 9⟩], quote := "results for each official factor that determined" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.162», "a/6", some 6⟩, rules := [{ kind := .duty, who := "official personnel", what := "show other factor information considered necessary", exc := ["provided in paragraph (c)"], refs := [⟨UsLaw.Cfr.T7.«s800.162», "a/6", some 6⟩, ⟨UsLaw.Cfr.T7.«s800.162», "c", some 9⟩], quote := "other factor information considered necessary to describe" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.162», "a/7", some 7⟩, rules := [{ kind := .duty, who := "official personnel", what := "show additional factor results requested by applicant", exc := ["provided in paragraph (c)"], refs := [⟨UsLaw.Cfr.T7.«s800.162», "a/7", some 7⟩, ⟨UsLaw.Cfr.T7.«s800.162», "c", some 9⟩], quote := "additional factor results requested by the applicant" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.162», "b", some 8⟩, rules := [{ kind := .duty, who := "official personnel", what := "show all official grade factor results for cargo shipments", refs := [⟨UsLaw.Cfr.T7.«s800.162», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s800.162», "b", some 8⟩], quote := "results of all official grade factors defined" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.162», "c", some 9⟩, rules := [{ kind := .duty, who := "official personnel", what := "show canola test weight per bushel only upon applicant request", refs := [⟨UsLaw.Cfr.T7.«s800.162», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s800.162», "b", some 8⟩, ⟨UsLaw.Cfr.T7.«s800.162», "c", some 9⟩], quote := "official test weight per bushel only upon" },
-        { kind := .duty, who := "official personnel", what := "show soybean test weight per bushel unless applicant requests otherwise", refs := [⟨UsLaw.Cfr.T7.«s800.162», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s800.162», "b", some 8⟩, ⟨UsLaw.Cfr.T7.«s800.162», "c", some 9⟩], quote := "official test weight per bushel unless the" },
-        { kind := .duty, who := "official personnel", what := "omit determining or reporting soybean test weight upon request", refs := [⟨UsLaw.Cfr.T7.«s800.162», "c", some 9⟩], quote := "soybean test weight results will not be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.162», "d", some 10⟩, rules := [{ kind := .duty, who := "official personnel", what := "show official aflatoxin test results on corn export certificates", cond := ["required under § 800.15(b)"], refs := [⟨UsLaw.Cfr.T7.«s800.15», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s800.162», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s800.162», "b", some 8⟩, ⟨UsLaw.Cfr.T7.«s800.162», "c", some 9⟩, ⟨UsLaw.Cfr.T7.«s800.162», "d", some 10⟩], quote := "official aflatoxin test results if required under" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s800_163 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.163»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.163», "a", some 0⟩, rules := [{ kind := .permission, who := "applicant", what := "exchange shiplot certificate for divided-lot certificates", cond := ["shiplot offered and certificated as single lot"], refs := [⟨UsLaw.Cfr.T7.«s800.163», "a", some 0⟩], quote := "applicant may exchange the official certificate for" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.163», "b", some 1⟩, rules := [{ kind := .procedure, who := "applicant", what := "request divided-lot certificates under conditions (1) through (5)", refs := [⟨UsLaw.Cfr.T7.«s800.163», "b", some 1⟩], quote := "Requests for divided-lot certificates shall be made" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.163», "c", some 2⟩, rules := [{ kind := .prohibition, who := "official personnel", what := "show aggregate quantity different from superseded certificate", refs := [⟨UsLaw.Cfr.T7.«s800.163», "c", some 2⟩], quote := "not show an aggregate quantity different than" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.163», "d", some 3⟩, rules := [{ kind := .duty, who := "official personnel", what := "maintain custody, mark Void, and show divided-lot identification", refs := [⟨UsLaw.Cfr.T7.«s800.163», "d", some 3⟩], quote := "certificate that will be superseded shall (1)" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.163», "e", some 4⟩, rules := [{ kind := .duty, who := "official personnel", what := "include superseded certificate statements and items (1)-(4)", refs := [⟨UsLaw.Cfr.T7.«s800.163», "e", some 4⟩], quote := "same information and statements, including permissive statements" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.163», "f", some 5⟩, rules := [{ kind := .duty, who := "official personnel", what := "issue divided-lot certificates by next business day close", refs := [⟨UsLaw.Cfr.T7.«s800.160», "", none⟩, ⟨UsLaw.Cfr.T7.«s800.163», "f", some 5⟩], quote := "issued no later than the close of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.163», "g", some 6⟩, rules := [{ kind := .prohibition, who := "official personnel", what := "issue divided-lot certificate for nonsingle shiplot or superseded certificate", refs := [⟨UsLaw.Cfr.T7.«s800.163», "g", some 6⟩], quote := "No divided-lot certificate can be issued" },
-        { kind := .prohibition, who := "anyone", what := "further divide or combine issued divided-lot certificates", exc := ["approved by the Service"], refs := [⟨UsLaw.Cfr.T7.«s800.163», "g", some 6⟩], quote := "further dividing or combining is prohibited except" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.163», "h", some 7⟩, rules := [{ kind := .effect, who := "superseded certificate", what := "void and prohibited from use or representing grain", when := "as of divided-lot certificate date", refs := [⟨UsLaw.Cfr.T7.«s800.163», "h", some 7⟩], quote := "superseded certificate will be void and shall" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s800_164 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.164»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.164», "", none⟩, rules := [{ kind := .permission, who := "official personnel", what := "issue duplicate certificate for lost or destroyed certificate", when := "upon request", refs := [⟨UsLaw.Cfr.T7.«s800.164», "", none⟩], quote := "duplicate certificate may be issued for a" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.164», "a", some 0⟩, rules := [{ kind := .procedure, who := "applicant", what := "file duplicate certificate request meeting conditions (1)-(3)", refs := [⟨UsLaw.Cfr.T7.«s800.164», "a", some 0⟩], quote := "Requests for duplicate certificates shall be filed" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.164», "b", some 1⟩, rules := [{ kind := .duty, who := "official personnel", what := "show original statements, duplicate designations, and loss statement", refs := [⟨UsLaw.Cfr.T7.«s800.164», "b", some 1⟩], quote := "same information and statements, including permissive" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.164», "c", some 2⟩, rules := [{ kind := .duty, who := "official personnel", what := "issue duplicate certificates promptly and distribute per § 800.160", refs := [⟨UsLaw.Cfr.T7.«s800.160», "", none⟩, ⟨UsLaw.Cfr.T7.«s800.164», "c", some 2⟩], quote := "issued as promptly as possible and distributed" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.164», "d", some 3⟩, rules := [{ kind := .prohibition, who := "official personnel", what := "issue duplicate certificates for superseded certificates", refs := [⟨UsLaw.Cfr.T7.«s800.164», "d", some 3⟩], quote := "Duplicate certificates will not be issued for" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s800_165 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.165»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.165», "a", some 0⟩, rules := [{ kind := .duty, who := "signing individual or authorized agent", what := "verify accuracy of official certificate contents", refs := [⟨UsLaw.Cfr.T7.«s800.165», "a", some 0⟩], quote := "accuracy of the statements and information shown" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.165», "b", some 1⟩, rules := [{ kind := .prohibition, who := "anyone", what := "make corrections, erasures, additions, or changes to certificates", exc := ["official personnel or their authorized agents"], refs := [⟨UsLaw.Cfr.T7.«s800.165», "b", some 1⟩], quote := "Only official personnel or their authorized agents" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.165», "c", some 2⟩, rules := [{ kind := .prohibition, who := "official personnel", what := "make corrections, erasures, additions, or changes to export certificates", refs := [⟨UsLaw.Cfr.T7.«s800.165», "c", some 2⟩], quote := "No corrections, erasures, additions, or other" },
-        { kind := .duty, who := "official personnel", what := "prepare and issue new certificate and mark incorrect Void", cond := ["error found prior to export certificate issuance"], refs := [⟨UsLaw.Cfr.T7.«s800.165», "c", some 2⟩], quote := "new certificate shall be prepared and issued" },
-        { kind := .prohibition, who := "official personnel", what := "make changes to nonexport certificates regarding identification, grade, weights", refs := [⟨UsLaw.Cfr.T7.«s800.165», "c", some 2⟩], quote := "other than export certificates which involve identification" },
-        { kind := .permission, who := "official personnel", what := "correct other nonexport errors under conditions (i) through (iii)", refs := [⟨UsLaw.Cfr.T7.«s800.165», "c", some 2⟩], quote := "Otherwise, errors may be corrected provided that" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.165», "d", some 3⟩, rules := [{ kind := .duty, who := "official personnel", what := "replace incorrect certificate found within 1 year with corrected", refs := [⟨UsLaw.Cfr.T7.«s800.165», "d", some 3⟩], quote := "errors shall be corrected by obtaining the" },
-        { kind := .permission, who := "official personnel", what := "issue superseding corrected certificate when incorrect cannot be obtained", refs := [⟨UsLaw.Cfr.T7.«s800.165», "d", some 3⟩], quote := "corrected certificate can be issued superseding the" },
-        { kind := .duty, who := "official personnel", what := "show original and corrected information and required items (i)-(iv)", refs := [⟨UsLaw.Cfr.T7.«s800.165», "d", some 3⟩], quote := "same statements and information, including permissive statements" },
-        { kind := .duty, who := "official personnel", what := "mark incorrect certificate Void when submitted", refs := [⟨UsLaw.Cfr.T7.«s800.165», "d", some 3⟩], quote := "incorrect certificate shall be marked “Void” when" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.165», "e", some 4⟩, rules := [{ kind := .prohibition, who := "official personnel", what := "issue corrected certificate for superseded certificate or subsequent quality analysis", refs := [⟨UsLaw.Cfr.T7.«s800.165», "e", some 4⟩], quote := "Corrected certificates cannot be issued for a" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.165», "f", some 5⟩, rules := [{ kind := .effect, who := "superseded certificate", what := "void and prohibited from use to represent grain", when := "as of date of corrected certificate issuance", refs := [⟨UsLaw.Cfr.T7.«s800.165», "f", some 5⟩], quote := "superseded certificate will be void and shall" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s800_166 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.166»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.166», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "photo copy or similarly reproduce official certificates", refs := [⟨UsLaw.Cfr.T7.«s800.166», "", none⟩], quote := "Official certificates may be photo copied or" }] }],
-    worded := [none] }
-
-noncomputable def c_s800_17 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.17»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.17», "a", some 0⟩, rules := [{ kind := .duty, who := "exporter", what := "officially inspect, Class X weigh, and checkload sacked grain", exc := ["waived under § 800.18"], refs := [⟨UsLaw.Cfr.T7.«s800.18», "", none⟩, ⟨UsLaw.Cfr.T7.«s800.17», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s800.17», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.17», "b", some 1⟩, rules := [{ kind := .duty, who := "Service", what := "issue export certificates identifying export carrier", cond := ["services performed at one location and time"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.17», "c", some 2⟩, rules := [{ kind := .duty, who := "Service", what := "issue official OUT certificates", cond := ["services performed prior to loading date"], quote := "" },
-        { kind := .duty, who := "official personnel", what := "examine condition and checkloading as grain is loaded", quote := "" },
-        { kind := .duty, who := "Service", what := "issue certificates based on OUT certificates and checkloading", cond := ["identity, quantity, and condition have not changed"], quote := "" },
-        { kind := .duty, who := "Service", what := "issue certificates based on representative loading samples", cond := ["identity, quantity, or condition changed"], quote := "" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s800_170 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.170»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.170», "a/1", some 1⟩, rules := [{ kind := .duty, who := "individual", what := "obtain license or authorization from Service", cond := ["performing/representing inspection or Class X weighing under Act"], refs := [⟨UsLaw.Cfr.T7.«s800.170», "a/1", some 1⟩], quote := "must be licensed or authorized by the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.170», "a/2", some 2⟩, rules := [{ kind := .duty, who := "individual", what := "obtain license, authorization, or approval from Service", cond := ["performing/representing Class Y weighing services under Act"], refs := [⟨UsLaw.Cfr.T7.«s800.170», "a/2", some 2⟩], quote := "must be licensed or authorized, or approved" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.170», "b", some 3⟩, rules := [{ kind := .exemption, who := "individual", what := "license, authorization, or approval not required for excepted activities", refs := [⟨UsLaw.Cfr.T7.«s800.170», "b", some 3⟩], quote := "license or authorization, or approval for weighing" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.170», "c", some 4⟩, rules := [{ kind := .permission, who := "prospective license applicant", what := "help perform sampling, inspection, weighing up to 30 days", cond := ["under direct physical supervision of licensed individual"], refs := [⟨UsLaw.Cfr.T7.«s800.170», "c", some 4⟩], quote := "may, for a period of time" },
-        { kind := .duty, who := "supervising individual", what := "bear full responsibility and initial prospective applicant work forms", refs := [⟨UsLaw.Cfr.T7.«s800.170», "c", some 4⟩], quote := "supervising individual shall be fully responsible for" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.170», "d", some 5⟩, rules := [{ kind := .prohibition, who := "Service", what := "assess fee for licensing agency- or contractor-employed individual", refs := [⟨UsLaw.Cfr.T7.«s800.170», "d", some 5⟩], quote := "No fee will be assessed by the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.170», "e", some 6⟩, rules := [{ kind := .permission, who := "agency", what := "examine warehouse sampler applicant and assess fee per § 800.70", when := "at request of Service", refs := [⟨UsLaw.Cfr.T7.«s800.70», "", none⟩, ⟨UsLaw.Cfr.T7.«s800.170», "e", some 6⟩], quote := "agency may help examine an applicant for" },
-        { kind := .duty, who := "applicant or employer elevator", what := "pay warehouse sampler examination fee", refs := [⟨UsLaw.Cfr.T7.«s800.170», "e", some 6⟩], quote := "fee shall be paid by the applicant" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s800_171 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.171»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.171», "a", some 0⟩, rules := [{ kind := .prohibition, who := "any person", what := "not be licensed or authorized", cond := ["has conflict of interest"], refs := [⟨UsLaw.Cfr.T7.«s800.187», "", none⟩], quote := "No person may be licensed" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.171», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.171», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.171», "d", some 3⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s800_172 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.172»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.172», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "apply to Service on furnished forms satisfying requirements", quote := "Each application shall (1) be in" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.172», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "furnish additional information considered necessary by Service", quote := "An applicant shall furnish any additional" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.172», "c", some 2⟩, rules := [{ kind := .permission, who := "applicant", what := "withdraw license application at any time", quote := "may be withdrawn by an applicant" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.172», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.172», "e", some 4⟩, rules := [{ kind := .procedure, who := "Service", what := "dismiss renewal or return under § 800.179 or notify applicant", refs := [⟨UsLaw.Cfr.T7.«s800.179», "", none⟩], quote := "dismissal shall be performed in accordance" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s800_173 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.173»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.173», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant or licensee", what := "submit to examinations or reexaminations at Service discretion", quote := "shall, at the discretion of the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.173», "b", some 1⟩, rules := [{ kind := .duty, who := "official personnel designated by Service", what := "conduct examinations at reasonable time and place under instructions", quote := "shall be conducted by official personnel" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.173», "c", some 2⟩, rules := [{ kind := .permission, who := "Service", what := "include oral, written, performance, vision, or olfactory tests", quote := "Examinations or reexaminations may include oral" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.173», "d", some 3⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s800_174 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.174»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.174», "a", some 0⟩, rules := [{ kind := .power, who := "Service", what := "license or authorize eligible individuals for specified services", refs := [⟨UsLaw.Cfr.T7.«s800.171», "", none⟩], quote := "eligible individuals may be licensed or" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.174», "a/1", some 1⟩, rules := [{ kind := .permission, who := "agency, Service, or contract employee", what := "be licensed or authorized as official sampler", quote := "may be licensed or authorized, as" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.174», "a/2", some 2⟩, rules := [{ kind := .permission, who := "elevator or warehouse employee", what := "be licensed to sample grain and perform stowage examinations", exc := ["sampling export grain, testing, grading, or certifying"], quote := "Elevator or warehouse employees may be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.174», "a/3", some 3⟩, rules := [{ kind := .permission, who := "agency, Service, or contract employee", what := "be licensed or authorized as official inspection technician", quote := "may be licensed or authorized to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.174», "a/4", some 4⟩, rules := [{ kind := .permission, who := "agency or Service employee", what := "be licensed or authorized as official inspector", quote := "may be licensed or authorized to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.174», "a/5", some 5⟩, rules := [{ kind := .permission, who := "agency or Service employee", what := "be licensed or authorized as official weighing technician", cond := ["employed to observe grain loading, unloading, handling"], quote := "may be licensed or authorized to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.174», "a/6", some 6⟩, rules := [{ kind := .permission, who := "agency or Service employee", what := "be licensed or authorized as official weigher", quote := "may be licensed or authorized to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.174», "a/7", some 7⟩, rules := [{ kind := .permission, who := "Service employee", what := "be authorized to test scales and approve or certify scales", quote := "Individuals employed by the Service may" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.174», "b", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.174», "c", some 9⟩, rules := [{ kind := .duty, who := "Service", what := "issue duplicate license upon proof of loss or destruction", quote := "duplicate will be issued by the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.174», "d", some 10⟩, rules := [{ kind := .duty, who := "license holder", what := "retain license for examination upon request by Service", quote := "Each license shall be retained by" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s800_175 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.175»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.175», "a", some 0⟩, rules := [{ kind := .effect, who := "license", what := "terminate on date shown on license under paragraph (b)", amt := "5 to 6 years initially, 5 years thereafter", quote := "Each license shall terminate in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.175», "b", some 1⟩, rules := [{ kind := .effect, who := "license", what := "terminate on last day of month scheduled by last name", refs := [⟨UsLaw.Cfr.T7.«s800.175», "a", some 0⟩], quote := "licenses shall terminate on the last" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.175», "c", some 2⟩, rules := [{ kind := .duty, who := "Service", what := "issue termination notice at least 60 days before termination", amt := "60 days", quote := "Service shall issue notice of termination" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.175», "d", some 3⟩, rules := [{ kind := .duty, who := "Service", what := "mark renewed licenses with number, date, and \"Renewed\"", quote := "Licenses that are renewed shall show" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.175», "e", some 4⟩, rules := [{ kind := .effect, who := "license", what := "retain termination date despite suspension unless timely renewal filed", quote := "Any suspension of a license, including" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.175», "f", some 5⟩, rules := [{ kind := .duty, who := "licensee", what := "promptly surrender terminated, suspended, or canceled license to field office", refs := [⟨UsLaw.Cfr.T7.«s800.176», "", none⟩, ⟨UsLaw.Cfr.T7.«s800.177», "", none⟩, ⟨UsLaw.Cfr.T7.«s800.178», "", none⟩, ⟨UsLaw.Cfr.T7.«s800.179», "", none⟩], quote := "promptly surrendered to the field office." }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.175», "g", some 6⟩, rules := [{ kind := .duty, who := "Service", what := "mark surrendered terminated, canceled, or revoked license \"Canceled\"", quote := "shall be marked “Canceled.”" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s250.58», "a", some 0⟩, rules := [{ kind := .duty, who := "distributing agency", what := "ensure school food authorities can submit orders via electronic system", quote := "distributing agency must ensure that school" },
+        { kind := .duty, who := "distributing agency", what := "ensure school food authorities have annual opportunity to provide input", when := "at least annually", quote := "must ensure that all school food" },
+        { kind := .duty, who := "distributing agency", what := "ensure distribution of ordered donated foods cost-effectively and without waste", quote := "must ensure distribution to school food" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.58», "b", some 1⟩, rules := [{ kind := .duty, who := "distributing agency", what := "offer school food authority at least commodity offer value", refs := [⟨UsLaw.Usc.T42.«s1755», "c", some 5⟩], quote := "distributing agency must offer the school" },
+        { kind := .duty, who := "distributing agency", what := "offer commodity school sum of per-meal value and cash payment", refs := [⟨UsLaw.Usc.T42.«s1753», "", none⟩], quote := "For a commodity school, the distributing" },
+        { kind := .permission, who := "school food authority", what := "receive bonus foods as available", refs := [⟨UsLaw.Usc.T42.«s1755», "", none⟩], quote := "school food authority may also receive" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.58», "c", some 2⟩, rules := [{ kind := .effect, who := "adjusted assistance level", what := "receipt of less donated foods than commodity offer value", quote := "adjusted assistance level if:" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.58», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.58», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.58», "d", some 5⟩, rules := [{ kind := .permission, who := "school food authority", what := "receive more donated foods than commodity offer value", cond := ["efficient utilization determined and more foods available"], quote := "school food authority may receive more" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.58», "e", some 6⟩, rules := [{ kind := .duty, who := "distributing agency", what := "use specified USDA prices in meeting commodity offer value", quote := "distributing agency must use the cost-per-pound" },
+        { kind := .duty, who := "distributing agency", what := "credit school food authority using USDA purchase price", quote := "distributing agency must credit the school" },
+        { kind := .duty, who := "distributing agency", what := "update price at least semi-annually", when := "at least semi-annually", quote := "update the price at least semi-annually" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s800_176 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.176»,
+noncomputable def c_s250_59 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s250.59»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.176», "", none⟩, rules := [{ kind := .power, who := "Service", what := "cancel license or suspend for up to 1 year upon request", amt := "1 year", quote := "Service may cancel a license or" }] }],
-    worded := [none] }
-
-noncomputable def c_s800_177 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.177»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.177», "", none⟩, rules := [{ kind := .effect, who := "license", what := "automatically suspended upon individual ceasing employment with agency", quote := "automatically suspended when the individual ceases" }] }],
-    worded := [none] }
-
-noncomputable def c_s800_178 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.178»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.178», "", none⟩, rules := [{ kind := .power, who := "Service", what := "summarily revoke license upon finding of specified criminal conviction", quote := "Licenses may be summarily revoked upon" }] }],
-    worded := [none] }
-
-noncomputable def c_s800_179 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.179»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.179», "a", some 0⟩, rules := [{ kind := .power, who := "Service", what := "suspend, revoke, or refuse renewal or return for cause", quote := "A license may be suspended or" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.179», "b", some 1⟩, rules := [{ kind := .power, who := "Service", what := "summarily suspend license without prior hearing pending final determination", quote := "summarily suspended pending final determination, whenever" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.179», "c", some 2⟩, rules := [{ kind := .procedure, who := "Service", what := "notify respondent and afford views or formal hearing before adverse action", exc := ["summary action under paragraph (b)"], refs := [⟨UsLaw.Cfr.T7.«s800.179», "b", some 1⟩], quote := "before the Service refuses to renew" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s800_18 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.18»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.18», "a", some 0⟩, rules := [{ kind := .power, who := "Service", what := "provide waivers from official inspection and Class X weighing", refs := [⟨UsLaw.Cfr.T7.«s800.18», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.18», "b", some 1⟩, rules := [{ kind := .exemption, who := "exporter or elevator operator", what := "exempt from inspection and Class X weighing", cond := ["exported under 15,000 metric tons"], amt := "15,000 metric tons", quote := "" },
-        { kind := .duty, who := "exporter or elevator operator", what := "keep records and notify Service in writing", cond := ["granted 15,000 metric ton waiver"], quote := "" },
-        { kind := .exemption, who := "exporter", what := "exempt from inspection and Class X weighing", cond := ["grain exported for seeding purposes"], quote := "" },
-        { kind := .exemption, who := "shipper", what := "exempt from inspection and weighing", cond := ["grain shipped foreign to foreign in bond"], quote := "" },
-        { kind := .exemption, who := "exporter", what := "exempt from inspection and weighing", cond := ["grain exported by rail or truck to Canada or Mexico"], quote := "" },
-        { kind := .power, who := "Service", what := "waive inspection on shipment basis for grain not sold by grade", quote := "" },
-        { kind := .power, who := "Service", what := "waive inspection or Class X weighing when service not available", quote := "" },
-        { kind := .power, who := "Service", what := "waive inspection or Class X weighing for emergencies", refs := [⟨UsLaw.Cfr.T7.«s800.18», "ii", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.18», "ii", some 2⟩, rules := [{ kind := .duty, who := "exporter or elevator operator", what := "submit timely request and comply with required conditions", cond := ["seeking emergency waiver"], quote := "" },
-        { kind := .exemption, who := "exporter", what := "exempt from inspection and weighing", cond := ["high quality specialty grain containerized"], quote := "" },
-        { kind := .duty, who := "exporter", what := "maintain records for 3 years and provide to Service", amt := "3 years", quote := "" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s800_180 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.180»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.180», "", none⟩, rules := [{ kind := .power, who := "Service", what := "summarily cancel license upon 1-year suspension, death, or failure to surrender", refs := [⟨UsLaw.Cfr.T7.«s800.172», "", none⟩, ⟨UsLaw.Cfr.T7.«s800.175», "f", some 5⟩], quote := "A license may be summarily canceled" }] }],
-    worded := [none] }
-
-noncomputable def c_s800_185 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.185»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.185», "a", some 0⟩, rules := [{ kind := .duty, who := "official personnel and warehouse samplers", what := "comply with Act, regulations, and instructions during official duties", quote := "comply with the Act, the regulations," }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.185», "b", some 1⟩, rules := [{ kind := .duty, who := "official personnel", what := "perform inspection and weighing services without discrimination and promptly", quote := "Official personnel shall perform requested official" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.185», "c", some 2⟩, rules := [{ kind := .duty, who := "official personnel", what := "affix security seals and show seal records upon request", refs := [⟨UsLaw.Cfr.T7.«s800.161», "", none⟩], quote := "official personnel shall (1) when feasible," }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.185», "d", some 3⟩, rules := [{ kind := .duty, who := "official personnel and warehouse samplers", what := "operate only within scope of license and assigned area", exc := ["specific consent of the Service"], refs := [⟨UsLaw.Cfr.T7.«s800.117», "", none⟩], quote := "shall operate only within the scope" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.185», "e", some 4⟩, rules := [{ kind := .duty, who := "official personnel and warehouse samplers", what := "maintain working knowledge of Act, regulations, standards, instructions", quote := "maintaining a working knowledge of the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.185», "f", some 5⟩, rules := [{ kind := .duty, who := "official personnel and warehouse samplers", what := "permit financially interested persons to observe inspection and weighing", quote := "shall permit any person (or the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.185», "g", some 6⟩, rules := [{ kind := .duty, who := "official personnel and warehouse samplers", what := "promptly report information showing violations or contrary instructions", quote := "promptly report (1) information which shows" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.185», "h", some 7⟩, rules := [{ kind := .duty, who := "official personnel and warehouse samplers", what := "assist in training other employees desiring licensing when practicable", quote := "assist in training other employees who" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.185», "h/i", some 8⟩, rules := [{ kind := .duty, who := "official personnel and warehouse samplers", what := "carry out instructions and inform Service regarding services performed", quote := "carry out all written instructions or" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s250.59», "a", some 0⟩, rules := [{ kind := .duty, who := "distributing agency", what := "ensure compliance with §§ 250.12 and 250.13 for storage", refs := [⟨UsLaw.Cfr.T7.«s250.12», "", none⟩, ⟨UsLaw.Cfr.T7.«s250.13», "", none⟩], quote := "distributing agency must ensure compliance with" },
+        { kind := .duty, who := "school food authority", what := "ensure compliance with storage and inventory requirements", refs := [⟨UsLaw.Cfr.T7.«s210.13», "", none⟩, ⟨UsLaw.Cfr.T7.«s250.13», "", none⟩, ⟨UsLaw.Cfr.T7.«s250.14», "", none⟩], quote := "school food authority must ensure compliance" },
+        { kind := .permission, who := "school food authority", what := "commingle donated and purchased foods in single inventory", refs := [⟨UsLaw.Cfr.T7.«s250.14», "c", some 2⟩], quote := "school food authority may commingle donated" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.59», "b", some 1⟩, rules := [{ kind := .duty, who := "school food authority", what := "use donated foods as much as practical in lunches", quote := "school food authority must use donated" },
+        { kind := .permission, who := "school food authority", what := "use donated foods in other nonprofit food service activities", refs := [⟨UsLaw.Cfr.T7.«s250.59», "b/1", some 2⟩, ⟨UsLaw.Cfr.T7.«s250.59», "b/2", some 3⟩, ⟨UsLaw.Cfr.T7.«s250.59», "b/3", some 4⟩, ⟨UsLaw.Cfr.T7.«s250.59», "b/4", some 5⟩], quote := "school food authority may also use" },
+        { kind := .duty, who := "school food authority", what := "accrue revenues from activities to nonprofit food service account", refs := [⟨UsLaw.Cfr.T7.«s210.14», "", none⟩], quote := "Revenues received from such activities must" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.59», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.59», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.59», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.59», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.59», "c", some 6⟩, rules := [{ kind := .duty, who := "school food authority", what := "ensure reimbursement to nonprofit food service for outside use", quote := "school food authority must ensure reimbursement" },
+        { kind := .duty, who := "school food authority", what := "establish alternate method of reimbursement", cond := ["reimbursement cannot be based on actual usage"], quote := "school food authority must establish an" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.59», "d", some 7⟩, rules := [{ kind := .duty, who := "school food authority", what := "ensure compliance with subpart D under management company contract", refs := [⟨UsLaw.Cfr.T7.«s210.16», "", none⟩], quote := "must ensure compliance with requirements in" },
+        { kind := .duty, who := "school food authority", what := "ensure compliance with paragraphs (b) and (c) under contract", refs := [⟨UsLaw.Cfr.T7.«s250.59», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s250.59», "c", some 6⟩], quote := "must also ensure compliance with the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.59», "e", some 8⟩, rules := [{ kind := .permission, who := "two or more school food authorities", what := "conduct nonprofit food service activities as collective unit", quote := "Two or more school food authorities" },
+        { kind := .duty, who := "school food authority collective unit", what := "conduct activities in accordance with written agreement or contract", quote := "Such activities must be conducted in" },
+        { kind := .effect, who := "school food authority collective unit", what := "subject to same requirements as single school food authority", quote := "collective unit is subject to the" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
-noncomputable def c_s800_186 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.186»,
+noncomputable def c_s250_60 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s250.60»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.186», "a", some 0⟩, rules := [{ kind := .duty, who := "official personnel and warehouse samplers", what := "maintain high standards of honesty, integrity, and impartiality", quote := "must maintain high standards of honesty," }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.186», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.186», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "official personnel and warehouse samplers", what := "perform inspection, weighing, or equipment testing unless licensed or authorized", quote := "unless licensed or authorized to do" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.186», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "official personnel and warehouse samplers", what := "engage in criminal, dishonest, disgraceful, or prejudicial conduct", quote := "Engage in criminal, dishonest, or notoriously" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.186», "b/3", some 4⟩, rules := [{ kind := .prohibition, who := "official personnel and warehouse samplers", what := "report intoxicated or consume intoxicants or drugs on duty", quote := "Report for duty in an intoxicated" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.186», "b/4", some 5⟩, rules := [{ kind := .prohibition, who := "official personnel and warehouse samplers", what := "smoke in prohibited areas or perform services unsafely", quote := "Smoke in prohibited areas in elevators" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.186», "b/5", some 6⟩, rules := [{ kind := .prohibition, who := "official personnel and warehouse samplers", what := "make unwarranted criticisms or accusations against personnel or Department employees", quote := "Make unwarranted criticisms or accusations against" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.186», "b/6", some 7⟩, rules := [{ kind := .prohibition, who := "official personnel and warehouse samplers", what := "refuse to testify or respond during official inquiries", quote := "Refuse to testify or respond to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.186», "b/7", some 8⟩, rules := [{ kind := .prohibition, who := "official personnel and warehouse samplers", what := "coerce any person to provide undue benefits", quote := "Coerce or attempt to coerce any" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.186», "c", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.186», "c/1", some 10⟩, rules := [{ kind := .prohibition, who := "official personnel", what := "solicit or make contributions for Service employee", exc := ["occasional voluntary gifts of nominal value"], quote := "Solicit contributions from other official personnel" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.186», "c/2", some 11⟩, rules := [{ kind := .prohibition, who := "official personnel", what := "take action creating appearance of partiality or undermining public confidence", quote := "Take any action that might (i)" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.186», "c/3", some 12⟩, rules := [{ kind := .prohibition, who := "official personnel", what := "engage in outside work impairing efficiency, duplicating services, or conflicting", exc := ["provided in § 800.76(a)"], refs := [⟨UsLaw.Cfr.T7.«s800.76», "a", some 0⟩], quote := "engage in any outside (unofficial) work" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.186», "c/3/i", some 13⟩, rules := [{ kind := .prohibition, who := "official personnel", what := "engage in outside work that impairs efficiency", refs := [⟨UsLaw.Cfr.T7.«s800.186», "c", some 9⟩, ⟨UsLaw.Cfr.T7.«s800.186», "c/3", some 12⟩], quote := "May impair their efficiency in" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.186», "c/3/ii", some 14⟩, rules := [{ kind := .prohibition, who := "official personnel", what := "engage in outside sampling, inspection, testing, or weighing", refs := [⟨UsLaw.Cfr.T7.«s800.186», "c", some 9⟩, ⟨UsLaw.Cfr.T7.«s800.186», "c/3", some 12⟩], quote := "Consists in whole or in part" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.186», "c/3/iii", some 15⟩, rules := [{ kind := .prohibition, who := "official personnel", what := "engage in outside work creating conflict of interest", refs := [⟨UsLaw.Cfr.T7.«s800.186», "c", some 9⟩, ⟨UsLaw.Cfr.T7.«s800.186», "c/3", some 12⟩], quote := "May result in the acquisition of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.186», "c/3/iv", some 16⟩, rules := [{ kind := .prohibition, who := "official personnel", what := "engage in outside work bringing criticism or embarrassment", refs := [⟨UsLaw.Cfr.T7.«s800.186», "c", some 9⟩, ⟨UsLaw.Cfr.T7.«s800.186», "c/3", some 12⟩], quote := "May tend to bring criticism on" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.186», "c/4", some 17⟩, rules := [{ kind := .prohibition, who := "official personnel", what := "issue instructions inconsistent with Act, regulations, standards, or instructions", quote := "Issue to other official personnel, warehouse" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.186», "c/5", some 18⟩, rules := [{ kind := .prohibition, who := "official personnel", what := "establish, officer, recruit for, or accept benefits from farm organization", quote := "Organize or help establish a general" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.186», "c/6", some 19⟩, rules := [{ kind := .prohibition, who := "official personnel", what := "advocate farm organization over others or recommend agency functions to it", quote := "Advocate that any general or specialized" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
+      { loc := ⟨UsLaw.Cfr.T7.«s250.60», "a", some 0⟩, rules := [{ kind := .duty, who := "Department", what := "provide donated foods in CACFP to distributing agencies", quote := "Department provides donated foods in CACFP" },
+        { kind := .duty, who := "distributing agencies", what := "provide donated foods to participating child and adult care institutions", quote := "provide them to child care and" },
+        { kind := .duty, who := "distributing agencies and care institutions", what := "adhere to Federal regulations in 7 CFR part 226", quote := "must also adhere to Federal regulations" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.60», "b", some 1⟩, rules := [{ kind := .right, who := "distributing agency", what := "receive minimum national per-meal value multiplied by reimbursable meals", when := "each school year", refs := [⟨UsLaw.Usc.T42.«s1755», "c", some 5⟩], quote := "distributing agency receives, at a minimum" },
+        { kind := .duty, who := "Department", what := "adjust national per-meal value based on Producer Price Index", when := "each year", quote := "national per-meal value is adjusted each" },
+        { kind := .duty, who := "Department", what := "publish adjusted value in Federal Register notice", when := "in July of each year", quote := "adjusted per-meal value is published in" },
+        { kind := .effect, who := "reimbursable lunches and suppers", what := "may be adjusted during or at end of school year", quote := "lunches and suppers may be adjusted" },
+        { kind := .permission, who := "distributing agency", what := "receive Section 14, 32, 416, or 709 foods", refs := [⟨UsLaw.Usc.T42.«s1755», "c", some 5⟩, ⟨UsLaw.Usc.T42.«s1762», "a", some 0⟩, ⟨UsLaw.Usc.T7.«s612c», "", none⟩, ⟨UsLaw.Usc.T7.«s1431», "", none⟩, ⟨UsLaw.Usc.T7.«s1446a–1», "", none⟩], quote := "distributing agency may also receive Section" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.60», "c", some 2⟩, rules := [{ kind := .duty, who := "State administering agency", what := "determine preference and ensure preferred assistance form is received", quote := "State administering agency must determine whether" },
+        { kind := .duty, who := "State administering agency", what := "inform distributing agency of institutions wishing donated foods", cond := ["distributing agency is a different agency"], quote := "State administering agency must inform the" },
+        { kind := .duty, who := "State administering agency", what := "ensure donated foods are provided to requesting institutions", quote := "must ensure that such foods are" },
+        { kind := .power, who := "State administering agency", what := "provide cash payments instead with FNS concurrence", cond := ["distribution of donated foods would not be cost-effective"], quote := "may, with the concurrence of FNS" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.60», "d", some 3⟩, rules := [{ kind := .permission, who := "child care or adult care institution", what := "use donated foods in food service management contract", quote := "child care or adult care institution" },
+        { kind := .duty, who := "child care or adult care institution", what := "ensure contract meets subpart D and federal procurement requirements", quote := "contract must meet the requirements in" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.60», "e", some 4⟩, rules := [{ kind := .effect, who := "subpart requirements", what := "apply to CACFP ordering, storage, inventory management, and use", quote := "requirements in this subpart relating to" },
+        { kind := .effect, who := "child care or adult care institution", what := "considered food service management company if preparing meals for others", quote := "considered a food service management company" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s800_187 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.187»,
+noncomputable def c_s250_61 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s250.61»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.187», "a", some 0⟩, rules := [{ kind := .exemption, who := "warehouse samplers", what := "exempt from conflict-of-interest provisions of this section", refs := [⟨UsLaw.Cfr.T7.«s800.187», "", none⟩], quote := "Warehouse samplers are exempt from" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.187», "b", some 1⟩, rules := [{ kind := .definition, who := "gratuity", what := "favor, gift, loan, or monetary value thing", exc := ["occasional coffee or nominal courtesies", "unsolicited advertising material of nominal value", "usual courtesies in family/personal relationship"], quote := "the term “gratuity” shall include" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.187», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.187», "c/1", some 3⟩, rules := [{ kind := .prohibition, who := "official personnel", what := "accept any gratuity", refs := [⟨UsLaw.Cfr.T7.«s800.187», "b", some 1⟩], quote := "Accept any gratuity." }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.187», "c/2", some 4⟩, rules := [{ kind := .prohibition, who := "official personnel", what := "accept fee or monetary value causing undue gain", quote := "Accept any fee or charge" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.187», "c/3", some 5⟩, rules := [{ kind := .prohibition, who := "official personnel", what := "perform inspection or weighing with financial interest", quote := "Knowingly perform, or participate in performing" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.187», "c/4", some 6⟩, rules := [{ kind := .prohibition, who := "official personnel", what := "engage in grain business or container equipment merchandising", exc := ["grower of grain", "disposition of inspection samples", "equipment for official services"], quote := "Engage in the business by buying" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.187», "c/5", some 7⟩, rules := [{ kind := .prohibition, who := "official personnel", what := "seek or hold office in grain industry organization", exc := ["organizations of official inspectors or weighers"], quote := "Seek or hold any appointive or" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.187», "c/6", some 8⟩, rules := [{ kind := .prohibition, who := "official personnel", what := "participate in property transaction interfering with impartial duties", exc := ["producing/selling grain as grower", "bona fide non-grain investments", "borrowing money on customary terms"], quote := "Participate in any transaction involving the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.187», "d", some 9⟩, rules := [{ kind := .duty, who := "official personnel", what := "report employment or financial interests required by Service", quote := "Official personnel shall report information regarding" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.187», "e", some 10⟩, rules := [{ kind := .prohibition, who := "official personnel", what := "acquire conflict interest or permit household members to", refs := [⟨UsLaw.Cfr.T7.«s800.187», "", none⟩, ⟨UsLaw.Cfr.T7.«s800.186», "", none⟩], quote := "Official personnel shall not acquire any" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.187», "f", some 11⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s250.61», "a", some 0⟩, rules := [{ kind := .duty, who := "Department", what := "provide donated foods in SFSP to distributing agencies", quote := "Department provides donated foods in SFSP" },
+        { kind := .duty, who := "distributing agencies", what := "provide donated foods to eligible service institutions in SFSP", quote := "provide them to eligible service institutions" },
+        { kind := .duty, who := "distributing agencies and service institutions", what := "adhere to Federal regulations in 7 CFR part 225", quote := "must also adhere to Federal regulations" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.61», "b", some 1⟩, rules := [{ kind := .right, who := "distributing agency", what := "receive donated foods available under Sections 6 and 14", refs := [⟨UsLaw.Usc.T42.«s1755», "", none⟩, ⟨UsLaw.Usc.T42.«s1762», "", none⟩], quote := "distributing agency receives donated foods available" },
+        { kind := .permission, who := "distributing agency", what := "receive Section 32, Section 416, or Section 709 foods", refs := [⟨UsLaw.Usc.T7.«s612c», "", none⟩, ⟨UsLaw.Usc.T7.«s1431», "", none⟩, ⟨UsLaw.Usc.T7.«s1446a–1», "", none⟩], quote := "may also receive donated foods under" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.61», "c", some 2⟩, rules := [{ kind := .duty, who := "distributing agency", what := "provide assistance to service institutions based on eligible meals", quote := "distributing agency provides donated food assistance" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.61», "d", some 3⟩, rules := [{ kind := .permission, who := "service institution", what := "use donated foods in food service management contract", quote := "service institution may use donated foods" },
+        { kind := .duty, who := "service institution", what := "ensure contract complies with subpart D and federal requirements", quote := "contract must meet the requirements in" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.61», "e", some 4⟩, rules := [{ kind := .effect, who := "subpart requirements", what := "apply to SFSP ordering, storage, inventory management, and use", quote := "requirements in this subpart relating to" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s250_63 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s250.63»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s250.63», "a", some 0⟩, rules := [{ kind := .duty, who := "Department", what := "provide donated foods in CSFP to distributing agency", quote := "Department provides donated foods in CSFP" },
+        { kind := .duty, who := "State agencies and recipient agencies", what := "comply with part requirements consistent with 7 CFR part 247", exc := ["inconsistent with requirements in part 247"], quote := "must comply with the requirements of" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.63», "b", some 1⟩, rules := [{ kind := .effect, who := "Section 4(a) foods", what := "distributed in CSFP", quote := "Donated foods distributed in CSFP include" },
+        { kind := .permission, who := "distributing agency", what := "receive Section 32, Section 416, or Section 709 foods", quote := "provided under Section 32, Section 416" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s250_64 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s250.64»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s250.64», "a", some 0⟩, rules := [{ kind := .duty, who := "Department", what := "provide donated foods in TEFAP to distributing agency", quote := "Department provides donated foods in TEFAP" },
+        { kind := .duty, who := "State agencies and recipient agencies", what := "comply with part requirements consistent with 7 CFR part 251", exc := ["inconsistent with requirements in part 251"], quote := "must comply with the requirements of" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.64», "b", some 1⟩, rules := [{ kind := .effect, who := "Section 27 foods", what := "distributed in TEFAP", quote := "Donated foods distributed in TEFAP include" },
+        { kind := .permission, who := "distributing agency", what := "receive Section 32, Section 416, or Section 709 foods", quote := "provided under Section 32, Section 416" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s250_65 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s250.65»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s250.65», "a", some 0⟩, rules := [{ kind := .duty, who := "Department", what := "provide donated foods in FDPIR to distributing agency", quote := "Department provides donated foods in FDPIR" },
+        { kind := .duty, who := "State agency", what := "comply with part requirements consistent with 7 CFR parts 253/254", exc := ["inconsistent with requirements in parts 253/254"], quote := "State agency must comply with the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.65», "b", some 1⟩, rules := [{ kind := .effect, who := "Section 4(a) foods", what := "distributed in FDPIR", quote := "Donated foods distributed in FDPIR include" },
+        { kind := .permission, who := "distributing agency", what := "receive Section 32, Section 416, or Section 709 foods", quote := "provided under Section 32, Section 416" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s250_67 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s250.67»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s250.67», "a", some 0⟩, rules := [{ kind := .duty, who := "The Department", what := "provide donated foods to distributing agencies for charitable institutions", quote := "Department provides donated foods to" },
+        { kind := .duty, who := "charitable institution", what := "have signed agreement with distributing agency to receive foods", refs := [⟨UsLaw.Cfr.T7.«s250.12», "b", some 1⟩], quote := "must have a signed agreement with" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.67», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "listed child nutrition and commodity school entities", what := "receive donated foods as charitable institutions", quote := "following organizations may not receive donated" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.67», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "non-rehabilitating adult correctional institutions", what := "receive donated foods as charitable institutions", quote := "may not receive donated foods as" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.67», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.67», "b/1", some 4⟩, rules := [{ kind := .permission, who := "hospitals or retirement homes", what := "receive donated foods", cond := ["meet requirements of this section"], quote := "may receive donated foods, if they" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.67», "b/2", some 5⟩, rules := [{ kind := .permission, who := "emergency shelters, soup kitchens, or emergency kitchens", what := "receive donated foods", cond := ["meet requirements of this section"], quote := "may receive donated foods, if they" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.67», "b/3", some 6⟩, rules := [{ kind := .permission, who := "elderly nutrition projects or adult day care centers", what := "receive donated foods", cond := ["meet requirements of this section"], quote := "may receive donated foods, if they" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.67», "b/4", some 7⟩, rules := [{ kind := .permission, who := "non-participating schools, camps, service and child care institutions", what := "receive donated foods", cond := ["meet requirements of this section"], quote := "may receive donated foods, if they" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.67», "b/5", some 8⟩, rules := [{ kind := .permission, who := "adult correctional institutions conducting rehabilitation for majority of inmates", what := "receive donated foods", cond := ["meet requirements of this section"], quote := "may receive donated foods, if they" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.67», "c", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.67», "c/1", some 10⟩, rules := [{ kind := .duty, who := "distributing agency", what := "use socioeconomic data to determine service to needy persons", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.67», "c/2", some 11⟩, rules := [{ kind := .duty, who := "distributing agency", what := "use social service agency or State advisory board data", refs := [⟨UsLaw.Cfr.T7.«s251.4», "h/4", some 24⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.67», "c/3", some 12⟩, rules := [{ kind := .duty, who := "distributing agency", what := "use other similar data to determine needy persons served", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.67», "d", some 13⟩, rules := [{ kind := .permission, who := "charitable institution", what := "receive donated foods under Section 4(a), 32, 416, 709", cond := ["available"], quote := "may receive donated foods under Section" },
+        { kind := .duty, who := "distributing agency", what := "distribute donated foods based on effective utilization and available quantities", quote := "distributing agency must distribute donated foods" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.67», "e", some 14⟩, rules := [{ kind := .permission, who := "charitable institution", what := "use donated foods in contract with food service management company", quote := "may use donated foods in a" },
+        { kind := .duty, who := "food service contract", what := "ensure donated foods received in fiscal year are used therein", quote := "contract must ensure that all donated" },
+        { kind := .exemption, who := "charitable institution", what := "other requirements in subpart D relating to food service contracts", quote := "not subject to the other requirements" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s250_68 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s250.68»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s250.68», "a", some 0⟩, rules := [{ kind := .duty, who := "The Department", what := "provide donated foods in NSIP to State Units on Aging", quote := "Department provides donated foods in NSIP" },
+        { kind := .duty, who := "ACL", what := "provide an NSIP grant each year to State Units on Aging", quote := "provides an NSIP grant each year" },
+        { kind := .permission, who := "State agencies", what := "choose to receive grant all or part as donated foods", quote := "may choose to receive all, or" },
+        { kind := .duty, who := "The Department", what := "purchase donated foods and deliver to State Units on Aging", quote := "Department is responsible for the purchase" },
+        { kind := .duty, who := "ACL", what := "transfer funds to Department for food purchases and related expenses", quote := "ACL is responsible for transferring funds" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.68», "b", some 1⟩, rules := [{ kind := .permission, who := "State Unit on Aging and elderly nutrition projects", what := "receive available donated food types distributed cost-effectively", quote := "may receive any types of donated" },
+        { kind := .permission, who := "State Unit on Aging", what := "receive donated foods with value equal to NSIP grant", amt := "value equal to its NSIP grant", quote := "may receive donated foods with a" },
+        { kind := .permission, who := "State Unit on Aging and elderly nutrition project", what := "receive donated foods under Section 32, 416, 709, and 14", refs := [⟨UsLaw.Usc.T42.«s1762», "a", some 0⟩], quote := "may also receive donated foods under" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.68», "c", some 2⟩, rules := [{ kind := .duty, who := "The Department", what := "deliver NSIP donated foods to distributing agencies", quote := "Department delivers NSIP donated foods to" },
+        { kind := .duty, who := "distributing agency", what := "distribute donated foods to elderly nutrition projects", quote := "which distribute them to elderly nutrition" },
+        { kind := .prohibition, who := "distributing agency", what := "distribute donated foods without signed agreements", quote := "may only distribute donated foods to" },
+        { kind := .duty, who := "agreements between distributing agency and elderly nutrition projects", what := "describe roles of each party for ordering, storing, distributing", quote := "agreements must contain provisions that describe" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.68», "d", some 3⟩, rules := [{ kind := .effect, who := "FNS", what := "use average purchase price in contract period to credit grant", quote := "FNS uses the average price (cost" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.68», "e", some 4⟩, rules := [{ kind := .duty, who := "FNS and ACL", what := "coordinate NSIP roles through execution of annual agreements", quote := "FNS and ACL coordinate their respective" },
+        { kind := .duty, who := "annual agreement between FNS and ACL", what := "ensure ACL transfers sufficient funds to FNS", quote := "agreement ensures that ACL transfers funds" },
+        { kind := .power, who := "annual agreement between FNS and ACL", what := "authorize FNS to carry over unused funds to following year", quote := "agreement also authorizes FNS to carry" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s250_69 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s250.69»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s250.69», "a", some 0⟩, rules := [{ kind := .permission, who := "distributing agency", what := "provide USDA Foods to disaster organization for congregate meals", refs := [⟨UsLaw.Cfr.T7.«s250.2», "", none⟩], quote := "may provide USDA Foods from current" },
+        { kind := .exemption, who := "distributing agency", what := "FNS approval requirement for congregate meal USDA Foods", quote := "FNS approval is not required for" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.69», "a/1", some 1⟩, rules := [{ kind := .duty, who := "distributing agency", what := "notify FNS of congregate meals assistance prior to using foods", when := "prior to using USDA Foods", quote := "distributing agency must notify FNS that" },
+        { kind := .permission, who := "distributing agency", what := "extend period of assistance as needs dictate", quote := "distributing agency may extend such period" },
+        { kind := .duty, who := "distributing agency", what := "notify FNS of extension of period of assistance", quote := "must notify FNS of such extension" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.69», "a/2", some 2⟩, rules := [{ kind := .duty, who := "distributing agency", what := "choose disaster organizations to implement congregate meal service", refs := [⟨UsLaw.Cfr.T7.«s250.69», "a/1", some 1⟩], quote := "Distributing agencies are responsible for choosing" },
+        { kind := .duty, who := "distributing agency", what := "review and approve written application before distribution", when := "before distribution of USDA Foods", quote := "distributing agency must review and approve" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.69», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "disaster organization's application", what := "include description of disaster situation", quote := "application must, to the extent possible, include" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.69», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "disaster organization's application", what := "include number of people requiring assistance", quote := "application must, to the extent possible, include" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.69», "a/2/iii", some 5⟩, rules := [{ kind := .duty, who := "disaster organization's application", what := "include period of time for which foods are requested", quote := "application must, to the extent possible, include" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.69», "a/2/iv", some 6⟩, rules := [{ kind := .duty, who := "disaster organization's application", what := "include quantity and types of USDA Foods needed", quote := "application must, to the extent possible, include" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.69», "a/2/v", some 7⟩, rules := [{ kind := .duty, who := "disaster organization's application", what := "include name, number, and location of sites", quote := "application must, to the extent possible, include" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.69», "a/3", some 8⟩, rules := [{ kind := .permission, who := "disaster organization", what := "use USDA Foods to provide meals to emergency relief workers", quote := "disaster organization may use USDA Foods" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.69», "b", some 9⟩, rules := [{ kind := .permission, who := "distributing agency", what := "provide USDA Foods to disaster organization for household distribution", cond := ["approved by FNS", "in accordance with paragraph (c)"], refs := [⟨UsLaw.Cfr.T7.«s250.69», "c", some 19⟩], quote := "distributing agency may provide USDA Foods" },
+        { kind := .permission, who := "distributing agency", what := "continue household distribution for period determined necessary by FNS", quote := "such distribution may continue for the" },
+        { kind := .permission, who := "distributing agency", what := "request extension of household distribution period", quote := "Distributing agencies may request an extension" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.69», "b/1", some 10⟩, rules := [{ kind := .duty, who := "distributing agency", what := "submit application to FNS for review and approval", when := "before permitting distribution", quote := "distributing agency must submit an application" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.69», "b/1/i", some 11⟩, rules := [{ kind := .duty, who := "distributing agency's application", what := "include description of disaster situation", quote := "application must, to the extent possible, include" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.69», "b/1/ii", some 12⟩, rules := [{ kind := .duty, who := "distributing agency's application", what := "include number of people requiring assistance", quote := "application must, to the extent possible, include" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.69», "b/1/iii", some 13⟩, rules := [{ kind := .duty, who := "distributing agency's application", what := "include period of time for which foods requested", quote := "application must, to the extent possible, include" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.69», "b/1/iv", some 14⟩, rules := [{ kind := .duty, who := "distributing agency's application", what := "include quantity and types of USDA Foods needed", quote := "application must, to the extent possible, include" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.69», "b/1/v", some 15⟩, rules := [{ kind := .duty, who := "distributing agency's application", what := "include name, number, and location of sites", quote := "application must, to the extent possible, include" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.69», "b/1/vi", some 16⟩, rules := [{ kind := .duty, who := "distributing agency's application", what := "include explanation why household distribution is needed", quote := "application must, to the extent possible, include" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.69», "b/1/vii", some 17⟩, rules := [{ kind := .duty, who := "distributing agency's application", what := "include method(s) of distribution available", quote := "application must, to the extent possible, include" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.69», "b/2", some 18⟩, rules := [{ kind := .duty, who := "distributing agency", what := "choose disaster organizations to implement household distribution", refs := [⟨UsLaw.Cfr.T7.«s250.69», "b/1", some 10⟩], quote := "Distributing agencies are responsible for choosing" },
+        { kind := .duty, who := "distributing agency", what := "review and approve written or electronic disaster organization application", when := "before distribution of USDA Foods", quote := "distributing agency must review and approve" },
+        { kind := .duty, who := "distributing agency", what := "submit application to FNS for review and approval", when := "before permitting distribution to households", quote := "must also submit such application to" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.69», "c", some 19⟩, rules := [{ kind := .duty, who := "distributing agency", what := "ensure disaster operations do not negatively impact regular programs", quote := "Distributing agencies must ensure that the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.69», "d", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.69», "d/1", some 21⟩, rules := [{ kind := .duty, who := "distributing agency", what := "report sites used in disaster meals or distribution to FNS", when := "as these sites are established", quote := "distributing agency must report the following" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.69», "d/2", some 22⟩, rules := [{ kind := .duty, who := "distributing agency", what := "electronically submit Form FNS-292A to FNS", when := "within 45 days from termination", refs := [⟨UsLaw.Cfr.T7.«s250.69», "e", some 29⟩], quote := "utilizing form FNS-292A, Report of" },
+        { kind := .duty, who := "distributing agency", what := "maintain records of reports and disaster information", quote := "distributing agency must maintain records of" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.69», "d/3", some 23⟩, rules := [{ kind := .duty, who := "distributing agency", what := "submit biweekly report electronically to FNS", cond := ["operating disaster household distribution per 250.69(b)"], when := "biweekly during approved period", refs := [⟨UsLaw.Cfr.T7.«s250.69», "b", some 9⟩], quote := "distributing agency must submit a biweekly" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.69», "d/3/i", some 24⟩, rules := [{ kind := .duty, who := "biweekly report", what := "include weekly distribution start and end dates", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.69», "d/3/ii", some 25⟩, rules := [{ kind := .duty, who := "biweekly report", what := "include total number of household members receiving assistance", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.69», "d/3/iii", some 26⟩, rules := [{ kind := .duty, who := "biweekly report", what := "include material identification codes for foods distributed", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.69», "d/3/iv", some 27⟩, rules := [{ kind := .duty, who := "biweekly report", what := "include USDA Foods description of foods distributed", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.69», "d/3/v", some 28⟩, rules := [{ kind := .duty, who := "biweekly report", what := "include total units of each food distributed", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.69», "e", some 29⟩, rules := [{ kind := .duty, who := "distributing agency", what := "submit Form FNS-292A to request replacement of foods", when := "within 45 days following termination", quote := "submit to FNS a request for" },
+        { kind := .permission, who := "distributing agency", what := "request replacement of commingled inventory foods", cond := ["recipient agency received same type during year"], quote := "distributing agency may request replacement of" },
+        { kind := .duty, who := "FNS", what := "replace commingled USDA Foods in lesser of used or prior-year amount", amt := "lesser of used or prior year", quote := "FNS will replace such USDA Foods" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.69», "f", some 30⟩, rules := [{ kind := .duty, who := "distributing agency", what := "submit public voucher to FNS for transportation cost reimbursement", quote := "distributing agency must submit a public" },
+        { kind := .duty, who := "FNS", what := "review request and reimburse distributing agency transportation costs", quote := "FNS will review the request and" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30] }
+
+noncomputable def c_s250_70 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s250.70»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s250.70», "a", some 0⟩, rules := [{ kind := .permission, who := "distributing agency", what := "provide USDA Foods to disaster organization for distress congregate meals", refs := [⟨UsLaw.Cfr.T7.«s250.2», "", none⟩], quote := "may provide USDA Foods from current" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.70», "a/1", some 1⟩, rules := [{ kind := .permission, who := "distributing agency", what := "provide congregate meals up to 30 days without FNS approval", cond := ["situation of distress results from natural event"], amt := "not to exceed 30 days", quote := "congregate meals may be provided for" },
+        { kind := .duty, who := "distributing agency", what := "notify FNS that natural distress assistance is provided", cond := ["situation of distress results from natural event"], quote := "distributing agency must notify FNS that" },
+        { kind := .duty, who := "distributing agency", what := "obtain FNS approval for natural distress assistance exceeding 30 days", cond := ["period exceeding 30 days"], quote := "FNS approval must be obtained to" },
+        { kind := .duty, who := "distributing agency", what := "obtain FNS approval for non-natural distress assistance for any period", cond := ["results from other than natural event"], quote := "FNS approval is required to permit" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.70», "a/2", some 2⟩, rules := [{ kind := .duty, who := "distributing agency", what := "choose disaster organizations to implement congregate meal service", refs := [⟨UsLaw.Cfr.T7.«s250.70», "a/1", some 1⟩], quote := "Distributing agencies are responsible for choosing" },
+        { kind := .duty, who := "distributing agency", what := "review and approve written organization application", when := "before distribution of USDA Foods", quote := "distributing agency must review and approve" },
+        { kind := .duty, who := "distributing agency", what := "submit application to FNS if not from natural event", cond := ["not the result of natural event"], when := "before permitting distribution", quote := "must also submit such application to" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.70», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "disaster organization's application", what := "include description of situation of distress", quote := "application must, to the extent possible, include" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.70», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "disaster organization's application", what := "include number of people requiring assistance", quote := "application must, to the extent possible, include" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.70», "a/2/iii", some 5⟩, rules := [{ kind := .duty, who := "disaster organization's application", what := "include period of time for which foods requested", quote := "application must, to the extent possible, include" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.70», "a/2/iv", some 6⟩, rules := [{ kind := .duty, who := "disaster organization's application", what := "include quantity and types of USDA Foods needed", quote := "application must, to the extent possible, include" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.70», "a/2/v", some 7⟩, rules := [{ kind := .duty, who := "disaster organization's application", what := "include name, number, and location of sites", quote := "application must, to the extent possible, include" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.70», "a/3", some 8⟩, rules := [{ kind := .permission, who := "disaster organization", what := "use USDA Foods to provide meals to emergency relief workers", quote := "disaster organization may use USDA Foods" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.70», "b", some 9⟩, rules := [{ kind := .duty, who := "distributing agency", what := "obtain FNS approval to provide USDA Foods for distress household distribution", refs := [⟨UsLaw.Cfr.T7.«s250.70», "c", some 17⟩], quote := "distributing agency must receive FNS" },
+        { kind := .permission, who := "distributing agency", what := "continue household distribution for period determined necessary by FNS", quote := "distribution may continue for the period" },
+        { kind := .duty, who := "distributing agency", what := "submit application to FNS for review and approval", when := "before permitting distribution", quote := "distributing agency must submit an application" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.70», "b/1", some 10⟩, rules := [{ kind := .duty, who := "distributing agency's application", what := "include description of situation of distress", quote := "application must, to the extent possible, include" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.70», "b/2", some 11⟩, rules := [{ kind := .duty, who := "distributing agency's application", what := "include number of people requiring assistance", quote := "application must, to the extent possible, include" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.70», "b/3", some 12⟩, rules := [{ kind := .duty, who := "distributing agency's application", what := "include period of time for which foods requested", quote := "application must, to the extent possible, include" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.70», "b/4", some 13⟩, rules := [{ kind := .duty, who := "distributing agency's application", what := "include quantity and types of USDA Foods needed", quote := "application must, to the extent possible, include" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.70», "b/5", some 14⟩, rules := [{ kind := .duty, who := "distributing agency's application", what := "include name, number, and location of sites", quote := "application must, to the extent possible, include" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.70», "b/6", some 15⟩, rules := [{ kind := .duty, who := "distributing agency's application", what := "include explanation why household distribution is needed", quote := "application must, to the extent possible, include" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.70», "b/7", some 16⟩, rules := [{ kind := .duty, who := "distributing agency's application", what := "include method(s) of distribution available", quote := "application must, to the extent possible, include" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.70», "c", some 17⟩, rules := [{ kind := .duty, who := "distributing agency", what := "ensure distress operations do not negatively impact regular programs", quote := "Distributing agencies must ensure that the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.70», "d", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.70», "d/1", some 19⟩, rules := [{ kind := .duty, who := "distributing agency", what := "report sites used in distress meals or distribution to FNS", when := "as these sites are established", quote := "distributing agency must report the following" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.70», "d/2", some 20⟩, rules := [{ kind := .duty, who := "distributing agency", what := "electronically submit Form FNS-292A to FNS", when := "within 45 days from termination", refs := [⟨UsLaw.Cfr.T7.«s250.70», "e", some 27⟩], quote := "utilizing form FNS-292A, Report of" },
+        { kind := .duty, who := "distributing agency", what := "maintain records of reports and situation of distress information", quote := "distributing agency must maintain records of" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.70», "d/3", some 21⟩, rules := [{ kind := .duty, who := "distributing agency", what := "submit biweekly report electronically to FNS", cond := ["operating disaster household distribution per 250.70(b)"], when := "biweekly during approved period", refs := [⟨UsLaw.Cfr.T7.«s250.70», "b", some 9⟩], quote := "distributing agency must submit a biweekly" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.70», "d/3/i", some 22⟩, rules := [{ kind := .duty, who := "biweekly report", what := "include weekly distribution start and end dates", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.70», "d/3/ii", some 23⟩, rules := [{ kind := .duty, who := "biweekly report", what := "include total number of household members receiving assistance", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.70», "d/3/iii", some 24⟩, rules := [{ kind := .duty, who := "biweekly report", what := "include material identification codes for foods distributed", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.70», "d/3/iv", some 25⟩, rules := [{ kind := .duty, who := "biweekly report", what := "include USDA Foods description of foods distributed", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.70», "d/3/v", some 26⟩, rules := [{ kind := .duty, who := "biweekly report", what := "include total units of each food distributed", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.70», "e", some 27⟩, rules := [{ kind := .duty, who := "distributing agency", what := "electronically submit Form FNS-292A to request replacement", when := "within 45 days from termination", quote := "distributing agency must submit to FNS" },
+        { kind := .permission, who := "distributing agency", what := "request replacement of commingled foods", cond := ["recipient agency received same type during year"], quote := "distributing agency may request replacement of" },
+        { kind := .duty, who := "FNS", what := "replace distress USDA Foods in lesser amount", cond := ["funds are available"], amt := "lesser of used or prior year", quote := "FNS will replace such USDA Foods" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.70», "f", some 28⟩, rules := [{ kind := .duty, who := "distributing agency", what := "submit public voucher to FNS for transportation cost reimbursement", quote := "distributing agency must submit a public" },
+        { kind := .duty, who := "FNS", what := "reimburse distributing agency transportation costs to extent funds are available", cond := ["funds are available"], quote := "FNS will review the request and" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28] }
+
+noncomputable def c_s250_71 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s250.71»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s250.71», "", none⟩, rules := [{ kind := .effect, who := "Part 250 information collections", what := "accounted for in specified OMB control numbers", scope := "7 CFR part 250", refs := [⟨UsLaw.Cfr.T7.«s250.4», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s250.19», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s250.69», "f", some 30⟩, ⟨UsLaw.Cfr.T7.«s250.70», "f", some 28⟩], quote := "requirements in 7 CFR part 250" }] }],
+    worded := [none] }
+
+noncomputable def c_s2500_001 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s2500.001»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.001», "", none⟩, rules := [{ kind := .effect, who := "subparts A through E of this part", what := "apply to programs under section 14013 FCEA", quote := "regulations in subparts A through E" },
+        { kind := .purpose, who := "this part", what := "set forth regulations for assistance agreements through OAO", quote := "purpose of this part is to" }] }],
+    worded := [none] }
+
+noncomputable def c_s2500_002 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s2500.002»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.002», "", none⟩, rules := [{ kind := .definition, who := "Applicant", what := "entity submitting proposal in response to OAO RFP", quote := "Applicant means the entity that has" },
+        { kind := .definition, who := "Authorized Departmental Officer (ADO)", what := "Secretary or employee delegated authority to issue awards", quote := "Authorized Departmental Officer (ADO) means the" },
+        { kind := .definition, who := "Authorized Organizational Representative (AOR)", what := "official authorized to commit applicant resources to project", quote := "Authorized Organizational Representative (AOR) means the" },
+        { kind := .definition, who := "Award", what := "financial assistance supporting accomplishment of public purpose", quote := "Award means financial assistance that provides" },
+        { kind := .definition, who := "Award agreement", what := "agreement between OAO and awardee setting terms", quote := "Award agreement means the agreement between" },
+        { kind := .definition, who := "Award closeout", what := "process concluding award operation at expiration or termination", quote := "Award closeout means the process by" },
+        { kind := .definition, who := "Award period", what := "timeframe of award from beginning to ending date", quote := "Award period means the timeframe of" },
+        { kind := .definition, who := "Awardee", what := "legal entity designated to receive the award", quote := "Awardee means the entity designated in" },
+        { kind := .definition, who := "Baseline monitoring", what := "minimum basic ongoing monitoring throughout award lifetime", quote := "Baseline monitoring is the minimum, basic" },
+        { kind := .definition, who := "Beginning date", what := "date award agreement executed from which costs incur", quote := "Beginning date means the date the" },
+        { kind := .definition, who := "Community-based organization", what := "nongovernmental organization with well-defined community constituency", quote := "Community-based organization means a nongovernmental" },
+        { kind := .definition, who := "Cooperative agreement", what := "award of funds assisting project with substantial involvement", quote := "Cooperative agreement means the award of" },
+        { kind := .definition, who := "Department", what := "U.S. Department of Agriculture", quote := "Department means the U.S. Department of" },
+        { kind := .definition, who := "Disallowed costs", what := "unauthorized use of funds under Federal cost principles", quote := "Disallowed costs means the use of" },
+        { kind := .definition, who := "Ending date", what := "date award scheduled to be completed", quote := "Ending date means the date the" },
+        { kind := .definition, who := "Participant", what := "individual or entity participating in awardee-led funded activities", quote := "Participant means an individual or entity" },
+        { kind := .definition, who := "Partnering", what := "joint effort among eligible entities conducting projects", quote := "Partnering means a joint effort among" },
+        { kind := .definition, who := "Program leader", what := "program supervisor within OAO", quote := "Program leader means the program supervisor" },
+        { kind := .definition, who := "Project", what := "activities supported under an OAO award", quote := "Project means activities supported under an" },
+        { kind := .definition, who := "Project Director (PD)", what := "individual approved by ADO managing the award", quote := "Project Director (PD) means the individual" },
+        { kind := .definition, who := "Project Officer (PO)", what := "OAO individual responsible for programmatic oversight of award", quote := "Project Officer (PO) means an individual" },
+        { kind := .definition, who := "Request for Proposals (RFP)", what := "official USDA funding opportunity", quote := "Request for Proposals (RFP) means an" },
+        { kind := .definition, who := "Review panel", what := "evaluation process involving qualified individuals advising OAO", quote := "Review panel means an evaluation process" },
+        { kind := .definition, who := "Secretary", what := "Secretary of Agriculture or delegated officer or employee", quote := "Secretary means the Secretary of Agriculture" },
+        { kind := .definition, who := "Terminate funding", what := "cancellation of Federal assistance before ending date", quote := "Terminate funding means the cancellation of" }] }],
+    worded := [none] }
+
+noncomputable def c_s2500_003 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s2500.003»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.003», "", none⟩, rules := [{ kind := .effect, who := "Federal statutes and regulations", what := "apply to OAO proposals, grants, and agreements", quote := "Several Federal statutes and regulations apply" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.003», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.003», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.003», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.003», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.003», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.003», "f", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.003», "g", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.003», "h", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.003», "i", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.003», "j", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.003», "k", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.003», "l", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.003», "m", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.003», "n", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.003», "o", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.003», "p", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.003», "q", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.003», "r", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.003», "s", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.003», "t", some 19⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
+
+noncomputable def c_s2500_011 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s2500.011»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.011», "a", some 0⟩, rules := [{ kind := .duty, who := "OAO", what := "enter into discretionary awards only after competition", exc := ["restricted by statute", "exception under paragraph (b)"], refs := [⟨UsLaw.Cfr.T7.«s2500.011», "b", some 1⟩], quote := "OAO will enter into discretionary grants" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.011», "b", some 1⟩, rules := [{ kind := .power, who := "OAO ADO", what := "determine in writing that competition is not appropriate", quote := "OAO ADO may make a determination" },
+        { kind := .duty, who := "OAO", what := "comply with 7 CFR 3015.158(d) for non-competitive determinations", quote := "Non-competitive determinations will comply with regulations" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s2500_012 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s2500.012»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.012», "a", some 0⟩, rules := [{ kind := .duty, who := "OAO", what := "prepare program solicitation for competitive awards", quote := "OAO will prepare a program solicitation" },
+        { kind := .permission, who := "OAO", what := "include listed items in RFP", quote := "RFP may include all or a" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.012», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.012», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.012», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.012», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.012», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.012», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.012», "a/7", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.012», "a/8", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.012», "a/9", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.012», "a/10", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.012», "a/11", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.012», "a/12", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.012», "a/13", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.012», "a/14", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.012», "a/15", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.012», "a/16", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.012», "a/17", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.012», "b", some 18⟩, rules := [{ kind := .duty, who := "OAO", what := "address program-specific variations in RFP", cond := ["requirements differ from this part"], quote := "program solicitations will also address any" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.012», "b/1", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.012», "b/2", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.012», "b/3", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.012», "b/4", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.012», "b/5", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.012», "b/6", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.012», "b/7", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.012», "b/8", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.012», "b/9", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.012», "c", some 28⟩, rules := [{ kind := .permission, who := "OAO", what := "issue program announcements to alert potential applicants", quote := "OAO will issue a program announcement" },
+        { kind := .prohibition, who := "OAO", what := "solicit proposals under a program announcement", quote := "No proposals are solicited under a" },
+        { kind := .duty, who := "OAO", what := "announce PAs in Federal Register or website", quote := "PAs will be announced in the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28] }
+
+noncomputable def c_s2500_013 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s2500.013»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.013», "", none⟩, rules := [{ kind := .duty, who := "OAO", what := "stipulate proposal requirements in RFP", quote := "RFP will stipulate what will be" }] }],
+    worded := [none] }
+
+noncomputable def c_s2500_014 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s2500.014»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.014», "", none⟩, rules := [{ kind := .effect, who := "program-specific eligibility requirements", what := "appear in applicable subparts and corresponding RFPs", quote := "Program-specific eligibility requirements appear in the" }] }],
+    worded := [none] }
+
+noncomputable def c_s2500_015 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s2500.015»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.015», "", none⟩, rules := [{ kind := .duty, who := "OAO", what := "post RFP on Grants.gov", quote := "RFP will be posted on http://www.Grants.gov" },
+        { kind := .permission, who := "OAO", what := "publish RFP in Federal Register", quote := "OAO may also publish the RFP" }] }],
+    worded := [none] }
+
+noncomputable def c_s2500_016 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s2500.016»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.016», "", none⟩, rules := [{ kind := .duty, who := "OAO", what := "provide submission deadlines in RFP", quote := "RFP will provide deadlines for the" },
+        { kind := .permission, who := "OAO", what := "issue separate RFPs and establish separate deadlines", quote := "OAO may issue separate RFPs and/or" },
+        { kind := .prohibition, who := "OAO", what := "consider proposals not received by applicable deadlines", exc := ["extenuating circumstances exist with justification"], quote := "they will not be considered for" },
+        { kind := .permission, who := "OAO", what := "consider late proposals with extenuating circumstances", cond := ["extenuating circumstances exist", "justification provided"], quote := "Exceptions will be considered only when" },
+        { kind := .duty, who := "applicant", what := "strictly conform with preparation and submission instructions", exc := ["deviation has been approved"], quote := "Conformance with preparation and submission instructions" },
+        { kind := .power, who := "OAO", what := "establish additional submission requirements", quote := "OAO may establish additional requirements" },
+        { kind := .power, who := "OAO", what := "return without review nonconforming proposals", quote := "OAO may return without review proposals" }] }],
+    worded := [none] }
+
+noncomputable def c_s2500_017 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s2500.017»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.017», "a", some 0⟩, rules := [{ kind := .duty, who := "OAO", what := "keep applicant names, proposal contents, and evaluations confidential", scope := "except to review process participants", quote := "will be kept confidential to the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.017», "b", some 1⟩, rules := [{ kind := .effect, who := "proprietary information marked by applicant", what := "treated in confidence to extent permitted by law", quote := "will be treated in confidence to" },
+        { kind := .duty, who := "applicant", what := "mark proprietary information and include specified statement", quote := "following statement must be included at" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.017», "c", some 2⟩, rules := [{ kind := .power, who := "OAO", what := "make final decisions whether information kept in confidence", quote := "OAO is required to make the" },
+        { kind := .effect, who := "information in unsuccessful proposals", what := "remains property of applicant", quote := "Information contained in unsuccessful proposals will" },
+        { kind := .duty, who := "Department", what := "retain one file copy of each proposal for 3 years", quote := "Department will retain for three years" },
+        { kind := .effect, who := "funded proposal", what := "becomes integral part of award available upon request", exc := ["designated proprietary by OAO"], quote := "funded will be considered an integral" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.017», "d", some 3⟩, rules := [{ kind := .permission, who := "applicant", what := "submit proprietary information if necessary for proper evaluation", quote := "proprietary information is discouraged unless it" },
+        { kind := .power, who := "OAO", what := "reject proposals attempting to restrict large amounts of information", quote := "constitute grounds for return of the" },
+        { kind := .duty, who := "OAO", what := "limit dissemination of proprietary information to employees and reviewers", quote := "OAO will limit dissemination of such" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s2500_018 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s2500.018»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.018», "", none⟩, rules := [{ kind := .permission, who := "Applicants and awardees", what := "submit proposals and reports in electronic form", quote := "encouraged, but not required, to submit" }] }],
+    worded := [none] }
+
+noncomputable def c_s2500_021 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s2500.021»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.021», "", none⟩, rules := [{ kind := .duty, who := "OAO", what := "provide opportunity for applicant feedback", when := "after evaluation process by review panel", quote := "OAO will provide an opportunity for" }] }],
+    worded := [none] }
+
+noncomputable def c_s2500_022 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s2500.022»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.022», "", none⟩, rules := [{ kind := .procedure, who := "OAO", what := "conduct preliminary review of proposals for administrative responsiveness", when := "prior to technical examination", quote := "a preliminary review will be made" }] }],
+    worded := [none] }
+
+noncomputable def c_s2500_023 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s2500.023»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.023», "a", some 0⟩, rules := [{ kind := .duty, who := "OAO", what := "perform review of proposals submitted to competitive award programs", quote := "OAO is responsible for performing a" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.023», "b", some 1⟩, rules := [{ kind := .prohibition, who := "OAO", what := "release names of reviewers to applicants", quote := "names of reviewers will not be" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.023», "c", some 2⟩, rules := [{ kind := .duty, who := "Reviewers", what := "comply with RFP Conflict-of-Interest process", quote := "Reviewers are expected to be in" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s2500_024 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s2500.024»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.024», "a", some 0⟩, rules := [{ kind := .procedure, who := "OAO", what := "evaluate proposal content based on predetermined RFP review criteria", quote := "content of each proposal submitted to" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.024», "b", some 1⟩, rules := [{ kind := .duty, who := "Reviewers", what := "judge merit using only specified evaluation criteria", quote := "use those same evaluation criteria, and" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s2500_025 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s2500.025»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.025», "", none⟩, rules := [{ kind := .power, who := "OAO", what := "implement business processes minimizing unnecessary duplication of awards", quote := "OAO may implement appropriate business processes" }] }],
+    worded := [none] }
+
+noncomputable def c_s2500_026 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s2500.026»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.026», "", none⟩, rules := [{ kind := .right, who := "Unsuccessful applicants", what := "submit written request to OAO for applicant feedback", when := "within 10 days after receiving notice", quote := "Unsuccessful applicants may submit a request" }] }],
+    worded := [none] }
+
+noncomputable def c_s2500_031 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s2500.031»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.031», "a", some 0⟩, rules := [{ kind := .duty, who := "OAO ADO", what := "make awards to meritorious applicants within available funds", quote := "OAO ADO shall make Federal assistance" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.031», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.031», "b/1", some 2⟩, rules := [{ kind := .duty, who := "OAO", what := "include performing organization legal name and address in agreement", refs := [⟨UsLaw.Cfr.T7.«s2500.031», "b", some 1⟩], quote := "Legal name and address of performing" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.031», "b/2", some 3⟩, rules := [{ kind := .duty, who := "OAO", what := "include title of project in award agreement", refs := [⟨UsLaw.Cfr.T7.«s2500.031», "b", some 1⟩], quote := "Title of project." }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.031», "b/3", some 4⟩, rules := [{ kind := .duty, who := "OAO", what := "include names of Project Directors in award agreement", refs := [⟨UsLaw.Cfr.T7.«s2500.031», "b", some 1⟩], quote := "Name(s) of Project Director(s)." }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.031», "b/4", some 5⟩, rules := [{ kind := .duty, who := "OAO", what := "include identifying award number in award agreement", refs := [⟨UsLaw.Cfr.T7.«s2500.031», "b", some 1⟩], quote := "Identifying award number assigned by OAO." }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.031», "b/5", some 6⟩, rules := [{ kind := .duty, who := "OAO", what := "include project period in award agreement", refs := [⟨UsLaw.Cfr.T7.«s2500.031», "b", some 1⟩], quote := "Project period." }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.031», "b/6", some 7⟩, rules := [{ kind := .duty, who := "OAO", what := "include total approved financial assistance in award agreement", refs := [⟨UsLaw.Cfr.T7.«s2500.031», "b", some 1⟩], quote := "Total amount of OAO financial assistance" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.031», "b/7", some 8⟩, rules := [{ kind := .duty, who := "OAO", what := "include legal authority in award agreement", refs := [⟨UsLaw.Cfr.T7.«s2500.031», "b", some 1⟩], quote := "Legal authority under which the grant" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.031», "b/8", some 9⟩, rules := [{ kind := .duty, who := "OAO", what := "include appropriate CFDA number in award agreement", refs := [⟨UsLaw.Cfr.T7.«s2500.031», "b", some 1⟩], quote := "Appropriate CFDA number." }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.031», "b/9", some 10⟩, rules := [{ kind := .duty, who := "OAO", what := "include approved budget plan in award agreement", refs := [⟨UsLaw.Cfr.T7.«s2500.031», "b", some 1⟩], quote := "Approved budget plan (that may be" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.031», "b/10", some 11⟩, rules := [{ kind := .duty, who := "OAO", what := "include terms and conditions in award agreement", refs := [⟨UsLaw.Cfr.T7.«s2500.031», "b", some 1⟩], quote := "Terms and Conditions" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
-noncomputable def c_s800_188 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.188»,
+noncomputable def c_s2500_041 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s2500.041»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.188», "", none⟩, rules := [{ kind := .prohibition, who := "official personnel", what := "certify or state production year, origin, or variety", quote := "No official personnel shall certify or" }] }],
-    worded := [none] }
-
-noncomputable def c_s800_189 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.189»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.189», "a", some 0⟩, rules := [{ kind := .penalty, who := "official personnel and warehouse samplers", what := "criminal prosecution under section 14 of Act", cond := ["commit offense prohibited by section 13"], quote := "are subject to criminal prosecution in" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.189», "b", some 1⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.041», "a", some 0⟩, rules := [{ kind := .duty, who := "OAO", what := "make payments in advance via approved EFT method", exc := ["deviation accepted", "specified in b"], refs := [⟨UsLaw.Cfr.T7.«s2500.041», "b", some 1⟩], quote := "All payments will be made in" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.041», "b", some 1⟩, rules := [{ kind := .duty, who := "OAO", what := "use reimbursement method", cond := ["advance payment infeasible", "awardee lacks fund control written procedures"], quote := "OAO shall use the reimbursement method" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s800_195 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.195»,
+noncomputable def c_s2500_042 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s2500.042»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.195», "a", some 0⟩, rules := [{ kind := .power, who := "Service", what := "delegate authority to eligible States for official services", scope := "export port locations", quote := "Eligible States may be delegated authority" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.195», "b", some 1⟩, rules := [{ kind := .prohibition, who := "any person other than Service or delegated State", what := "perform official inspection or weighing at export port", quote := "Only the Service or the delegated" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.195», "c", some 2⟩, rules := [{ kind := .permission, who := "States", what := "apply to Service for a delegation", cond := ["qualified under c/1 or c/2"], quote := "may apply to the Service for" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.195», "d", some 3⟩, rules := [{ kind := .procedure, who := "State", what := "file delegation request or revision with specified contents", when := "not less than 90 days before", quote := "A request for authority to operate" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.195», "e", some 4⟩, rules := [{ kind := .power, who := "Service", what := "grant delegation or promptly notify applicant of dismissal", refs := [⟨UsLaw.Cfr.T7.«s800.195», "c", some 2⟩], quote := "The requested delegation may be granted" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.195», "f", some 5⟩, rules := [{ kind := .duty, who := "delegated State", what := "provide each authorized official service at export elevators", scope := "export port locations", quote := "Each delegated State shall be responsible" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.195», "ii", some 6⟩, rules := [{ kind := .prohibition, who := "delegated State or State personnel", what := "not perform unofficial service identical to delegated official services", quote := "shall not perform any unofficial service" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.042», "a", some 0⟩, rules := [{ kind := .effect, who := "Awardees", what := "may be required to match Federal award funds", quote := "Awardees may be required to match" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.042», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Awardees", what := "claim indirect costs on both Federal and nonfederal portions", exc := ["explicitly authorized in RFP"], quote := "indirect costs may not be claimed" }] }],
+    worded := [some 0, some 1] }
 
-noncomputable def c_s800_196 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.196»,
+noncomputable def c_s2500_043 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s2500.043»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.196», "a", some 0⟩, rules := [{ kind := .permission, who := "eligible persons or governmental agencies", what := "be designated to perform official services", scope := "specified area other than export port locations", quote := "may be designated to perform official services" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.196», "b", some 1⟩, rules := [{ kind := .prohibition, who := "any person", what := "perform Class X and Class Y weighing", cond := ["inspection performed by designated agency", "agency does not apply or unqualified"], exc := ["another qualified agency designated", "or Service performs"], quote := "may be performed only by the designated" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.196», "ii", some 2⟩, rules := [{ kind := .power, who := "Service", what := "perform interim inspection and weighing services", scope := "area other than export port locations", quote := "Official inspection services and/or Class X" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.196», "ii/1", some 3⟩, rules := [{ kind := .procedure, who := "applicant", what := "submit application on form furnished by Service", quote := "Shall be submitted on a form furnished" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.196», "ii/2", some 4⟩, rules := [{ kind := .procedure, who := "applicant", what := "submit application typewritten or legibly written in English", quote := "Shall be typewritten or legibly written" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.196», "ii/3", some 5⟩, rules := [{ kind := .procedure, who := "applicant", what := "show all information requested or required", quote := "Shall show or be accompanied by documents" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.196», "ii/4", some 6⟩, rules := [{ kind := .procedure, who := "applicant or chief operating officer", what := "sign application for designation", quote := "Shall be signed by the applicant or" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.196», "ii/4/i", some 7⟩, rules := [{ kind := .power, who := "Service", what := "grant requested designation", cond := ["consistent with need", "applicant meets criteria", "applicant is best able", "applicant addresses concerns"], refs := [⟨UsLaw.Cfr.T7.«s800.196», "ii/4/ii", some 8⟩, ⟨UsLaw.Cfr.T7.«s800.196», "ii/4/iii", some 9⟩, ⟨UsLaw.Cfr.T7.«s800.196», "ii/4/iv", some 10⟩], quote := "requested designation may be granted if" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.196», "ii/4/ii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.196», "ii/4/iii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.196», "ii/4/iv", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.196», "ii/5", some 11⟩, rules := [{ kind := .duty, who := "agency and its officials", what := "supervise daily activities and conduct of official services", quote := "The agency and its officials shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.196», "ii/6", some 12⟩, rules := [{ kind := .prohibition, who := "agency and related entities", what := "have a conflict of interest", exc := ["waived pursuant to § 800.199(d)"], refs := [⟨UsLaw.Cfr.T7.«s800.199», "d", some 12⟩], quote := "shall not have a conflict of interest" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.196», "ii/7", some 13⟩, rules := [{ kind := .duty, who := "agency", what := "provide suitable facilities and test equipment", quote := "laboratory and office facilities of each agency" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.196», "ii/8", some 14⟩, rules := [{ kind := .duty, who := "agency", what := "provide sufficient security for samples and records", quote := "Each agency shall provide sufficient security" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.196», "ii/9", some 15⟩, rules := [{ kind := .duty, who := "agency", what := "establish certificate control system", quote := "Each agency shall establish a certificate control" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.196», "ii/10", some 16⟩, rules := [{ kind := .duty, who := "agency", what := "maintain specified records", refs := [⟨UsLaw.Cfr.T7.«s800.145», "", none⟩, ⟨UsLaw.Cfr.T7.«s800.159», "", none⟩], quote := "Each agency shall maintain the records specified" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.196», "ii/10/A", some 17⟩, rules := [{ kind := .power, who := "Administrator", what := "decline to renew designation", cond := ["agency fails criteria or another applicant better"], refs := [⟨UsLaw.Cfr.T7.«s800.196», "ii/10/B", some 18⟩], quote := "Administrator may decline to renew a designation" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.196», "ii/10/B", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.196», "ii/10/B/i", some 19⟩, rules := [{ kind := .duty, who := "Service", what := "attempt to arrange replacement agency", cond := ["designation suspended, terminated, or renewal not granted"], quote := "Service shall attempt, upon a finding of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s800_197 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.197»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.197», "a", some 0⟩, rules := [{ kind := .permission, who := "State, local government, or person", what := "request approval to perform scale testing and certification", quote := "may request approval to perform scale testing" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.197», "b", some 1⟩, rules := [{ kind := .procedure, who := "applicant", what := "file request not less than 90 days before", when := "not less than 90 calendar days", quote := "should be filed with the Service not" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.197», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "applicant", what := "show all information required by Service", quote := "Show or be accompanied by documents which" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.197», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "applicant", what := "certify competence and working knowledge of employees", quote := "Certify that each employee scheduled to perform" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.197», "b/3", some 4⟩, rules := [{ kind := .procedure, who := "applicant", what := "accompany request with prescribed fee", refs := [⟨UsLaw.Cfr.T7.«s800.71», "", none⟩], quote := "Be accompanied by the fee prescribed in" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.197», "b/4", some 5⟩, rules := [{ kind := .procedure, who := "applicant or chief operating officer", what := "sign request for approval", quote := "Be signed by the applicant or its" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.197», "c", some 6⟩, rules := [{ kind := .duty, who := "Service", what := "evaluate applicant policies and procedures for scale testing", quote := "review of an applicant for authority to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.197», "d", some 7⟩, rules := [{ kind := .power, who := "Administrator", what := "suspend or revoke approval", cond := ["organization violated Act, regulations, or Title 18"], quote := "approval is subject to suspension or revocation" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.197», "ii", some 8⟩, rules := [{ kind := .power, who := "Service", what := "suspend approval without prior hearing opportunity", cond := ["reason to believe cause for revocation exists"], quote := "suspend an approval or refuse to reinstate" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s800_198 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.198»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.198», "a", some 0⟩, rules := [{ kind := .power, who := "Service", what := "contract for occasional testing and monitoring activities", refs := [⟨UsLaw.Cfr.T7.«s800.198», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s800.198», "a/2", some 2⟩], quote := "may enter into a contract with any" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.198», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Service", what := "contract for specified sampling or laboratory testing", scope := "occasional basis", quote := "Specified official sampling, laboratory testing, or" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.198», "a/2", some 2⟩, rules := [{ kind := .effect, who := "Service", what := "contract for monitoring activities in foreign ports", scope := "occasional basis", quote := "Monitoring activities in foreign ports with respect" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.198», "b", some 3⟩, rules := [{ kind := .prohibition, who := "person or governmental agency", what := "enter into contract with Service", cond := ["conflict of interest exists"], refs := [⟨UsLaw.Cfr.T7.«s800.199», "", none⟩], quote := "shall not be eligible to enter into" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.198», "c", some 4⟩, rules := [{ kind := .procedure, who := "applicant", what := "apply for contractual arrangement under specified format", quote := "An application for a contractual arrangement shall" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.198», "d", some 5⟩, rules := [{ kind := .effect, who := "contract with the Service", what := "terminate annually", exc := ["otherwise provided in contract"], quote := "shall terminate annually unless othewise provided" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.198», "e", some 6⟩, rules := [{ kind := .power, who := "Department", what := "cancel contract upon contractor request", quote := "may, upon request of the governmental agency" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s800_199 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.199»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.199», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.199», "a/1", some 1⟩, rules := [{ kind := .definition, who := "grain business", what := "entity handling grain commercially or trade group composed of entities", quote := "The term “grain business” shall include" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.199», "a/2", some 2⟩, rules := [{ kind := .definition, who := "interest", what := "interest of spouse, minor child, or resident blood relative", quote := "The term “interest” when used with" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.199», "a/3", some 3⟩, rules := [{ kind := .definition, who := "related", what := "entity owning, controlling, owned, controlled, or under common control", quote := "The term “related” when used in reference" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.199», "a/4", some 4⟩, rules := [{ kind := .definition, who := "substantial stockholder", what := "person holding 2% or 100 shares voting stock", quote := "The term “substantial stockholder” means any" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.199», "b", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.199», "b/1", some 6⟩, rules := [{ kind := .prohibition, who := "agency, contractor, personnel, or related entity", what := "must not have interest in grain business or § 800.187(b) conflict", exc := ["waived by Administrator"], refs := [⟨UsLaw.Cfr.T7.«s800.199», "b", some 5⟩, ⟨UsLaw.Cfr.T7.«s800.187», "b", some 1⟩], quote := "No agency or contractor, or any" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.199», "b/2", some 7⟩, rules := [{ kind := .prohibition, who := "grain business, personnel, or related entity", what := "must not operate, be employed by, or hold interest in agency", exc := ["waived by Administrator"], refs := [⟨UsLaw.Cfr.T7.«s800.199», "b", some 5⟩], quote := "No grain business or governmental entity" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.199», "b/3", some 8⟩, rules := [{ kind := .prohibition, who := "substantial stockholder in agency or contractor", what := "must not engage in, hold stock in grain business, or § 800.187(b) conflict", exc := ["waived by Administrator"], refs := [⟨UsLaw.Cfr.T7.«s800.199», "b", some 5⟩, ⟨UsLaw.Cfr.T7.«s800.187», "b", some 1⟩], quote := "No substantial stockholder in any agency" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.199», "b/4", some 9⟩, rules := [{ kind := .prohibition, who := "substantial stockholder in grain business", what := "must not operate, work for, or hold interest in agency", exc := ["waived by Administrator"], refs := [⟨UsLaw.Cfr.T7.«s800.199», "b", some 5⟩], quote := "No substantial stockholder in any grain" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.199», "b/5", some 10⟩, rules := [{ kind := .prohibition, who := "person described in paragraph (b)(1) or (b)(2)", what := "must not give or accept gratuity to or from each other", exc := ["waived by Administrator"], refs := [⟨UsLaw.Cfr.T7.«s800.199», "b", some 5⟩, ⟨UsLaw.Cfr.T7.«s800.199», "b/1", some 6⟩, ⟨UsLaw.Cfr.T7.«s800.199», "b/2", some 7⟩, ⟨UsLaw.Cfr.T7.«s800.187», "a", some 0⟩], quote := "No person described in paragraph (b)(1)" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.199», "c", some 11⟩, rules := [{ kind := .permission, who := "agency or contractor", what := "may use space or equipment owned by grain business if approved", when := "approved by Service for onsite services", quote := "An agency or contractor may use" },
-        { kind := .permission, who := "bona fide financial institution", what := "may have financial relationship with agency, contractor, or related entity", quote := "A bona fide financial institution that" },
-        { kind := .permission, who := "grain business or related entity", what := "may furnish space or equipment for use by agency or contractor", when := "approved by Service for onsite services", quote := "A grain business or related entity may" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.199», "d", some 12⟩, rules := [{ kind := .duty, who := "agency", what := "must take immediate action to resolve conflict and inform Service", when := "informed of prohibited conflict of interest", quote := "the agency shall take immediate action" },
-        { kind := .permission, who := "agency", what := "may request waiver by forwarding written statement of facts", cond := ["believing remedial action causes undue economic hardship"], quote := "An agency which believes that remedial" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s800_2 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.2», "", none⟩, rules := [{ kind := .power, who := "Administrator", what := "administer Act and Agricultural Marketing Act provisions", refs := [⟨UsLaw.Usc.T7.«s1621», "", none⟩], quote := "" },
-        { kind := .power, who := "Administrator", what := "establish policies, guidelines, and regulations for Service", refs := [⟨UsLaw.Usc.T7.«s1621», "", none⟩], quote := "" },
-        { kind := .power, who := "Administrator", what := "take action required or necessary under Act", quote := "" },
-        { kind := .power, who := "Administrator", what := "delegate authority to Deputy Administrator and other employees", quote := "" },
-        { kind := .power, who := "Administrator", what := "suspend regulations or grain standards during emergencies", quote := "" },
-        { kind := .power, who := "Administrator", what := "authorize research, experimentation, and testing of new procedures", quote := "" },
-        { kind := .power, who := "Administrator", what := "waive official inspection and weighing requirements", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s800_215 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.215»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.215», "a", some 0⟩, rules := [{ kind := .procedure, who := "official personnel", what := "supervise activities described in section in accordance with instructions", refs := [⟨UsLaw.Cfr.T7.«s800.215», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s800.215», "c", some 2⟩], quote := "Supervision of the activities described in" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.215», "b", some 1⟩, rules := [{ kind := .effect, who := "administrative activities", what := "include staffing, withholding services, records, fees, personnel, supervising", quote := "Administrative activities subject to supervision include" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.215», "c", some 2⟩, rules := [{ kind := .effect, who := "technical activities", what := "include equipment testing, inspection, weighing, and prototype testing activities", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.043», "a", some 0⟩, rules := [{ kind := .duty, who := "OAO", what := "apply subpart standards for accounting for program income", quote := "OAO shall apply the standards set" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.043», "b", some 1⟩, rules := [{ kind := .duty, who := "awardee", what := "retain and add program income to project funds", exc := ["otherwise provided in authorizing statute"], quote := "program income earned during the project" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.043», "c", some 2⟩, rules := [{ kind := .duty, who := "awardees", what := "follow terms and conditions of OAO award", exc := ["individual subpart program regulations provide otherwise"], quote := "awardees shall follow the terms and" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s800_216 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.216»,
+noncomputable def c_s2500_044 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s2500.044»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.216», "a", some 0⟩, rules := [{ kind := .procedure, who := "official personnel", what := "monitor activities in § 800.215 and section under instructions", refs := [⟨UsLaw.Cfr.T7.«s800.215», "", none⟩, ⟨UsLaw.Cfr.T7.«s800.216», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s800.216», "c", some 2⟩, ⟨UsLaw.Cfr.T7.«s800.216», "d", some 7⟩, ⟨UsLaw.Cfr.T7.«s800.216», "e", some 8⟩], quote := "Each of the administrative and technical" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.216», "b", some 1⟩, rules := [{ kind := .effect, who := "grain merchandising activities subject to monitoring", what := "include certificate defaults, non-official grades, false descriptions, unregistered export sales", quote := "Grain merchandising activities subject to monitoring" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.216», "c", some 2⟩, rules := [{ kind := .effect, who := "grain handling activities subject to monitoring", what := "include uninspected export, violations, deceptive handling, and unregistered exporting", refs := [⟨UsLaw.Cfr.T7.«s800.216», "c/1", some 3⟩, ⟨UsLaw.Cfr.T7.«s800.216», "c/2", some 4⟩, ⟨UsLaw.Cfr.T7.«s800.216», "c/3", some 5⟩, ⟨UsLaw.Cfr.T7.«s800.216», "c/4", some 6⟩], quote := "Grain handling activities subject to monitoring" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.216», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.216», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.216», "c/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.216», "c/4", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.216», "d", some 7⟩, rules := [{ kind := .effect, who := "elevator and merchandising recordkeeping activities", what := "subject to monitoring include those in Act section 12(d) and § 800.25", refs := [⟨UsLaw.Cfr.T7.«s800.25», "", none⟩], quote := "Elevator and merchandising recordkeeping activities subject" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.216», "e", some 8⟩, rules := [{ kind := .effect, who := "other activities subject to monitoring", what := "include conflict resolution, facility access, interfering with personnel, impersonation, deception", quote := "Other activities subject to monitoring for" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.044», "", none⟩, rules := [{ kind := .procedure, who := "OAO", what := "determine indirect cost rates under applicable regulations and principles", exc := ["superseded by another authority"], quote := "Indirect cost rates for grants and" }] }],
+    worded := [none] }
+
+noncomputable def c_s2500_045 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s2500.045»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.045», "", none⟩, rules := [{ kind := .duty, who := "awardee", what := "document supported projects per award agreement terms and conditions", quote := "All projects supported with Federal funds" }] }],
+    worded := [none] }
+
+noncomputable def c_s2500_046 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s2500.046»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.046», "a", some 0⟩, rules := [{ kind := .duty, who := "awardee", what := "submit final SF-425 electronically", when := "within 90 days after award expiration", refs := [⟨UsLaw.Cfr.T7.«s2500.046», "c", some 2⟩], quote := "a final SF-425, Federal Financial" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.046», "b", some 1⟩, rules := [{ kind := .duty, who := "awardee", what := "submit annual SF-425", cond := ["award requires matching contribution"], when := "no later than 45 days post-period", quote := "an annual SF-425, Federal Financial" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.046», "c", some 2⟩, rules := [{ kind := .procedure, who := "awardee", what := "request consideration of late final SF-425", cond := ["extenuating circumstances"], when := "up to 30 days post-due-date", refs := [⟨UsLaw.Cfr.T7.«s2500.046», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s2500.046», "d", some 3⟩], quote := "Requests to submit a late final" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.046», "d", some 3⟩, rules := [{ kind := .effect, who := "awardee balances", what := "restricted in EFT system", cond := ["SF-425 or required financial report overdue"], refs := [⟨UsLaw.Cfr.T7.«s2500.046», "c", some 2⟩], quote := "will have their applicable balances in" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.046», "e", some 4⟩, rules := [{ kind := .power, who := "OAO", what := "require forecasts or excess advance reports in Remarks section", quote := "OAO may require forecasts of Federal" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s2500_047 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s2500.047»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.047», "", none⟩, rules := [{ kind := .power, who := "OAO Project Officers", what := "use conference calls, workshops, and meetings to monitor performance", quote := "OAO Project Officers may use regular" }] }],
+    worded := [none] }
+
+noncomputable def c_s2500_048 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s2500.048»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.048», "a", some 0⟩, rules := [{ kind := .duty, who := "OAO", what := "provide written notice of intent to disallow cost", cond := ["PO determines basis for disallowance"], quote := "OAO shall provide the awardee written" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.048», "b", some 1⟩, rules := [{ kind := .permission, who := "awardee", what := "respond with written evidence and arguments", when := "within 60 days of receiving notice", quote := "awardee may respond with written evidence" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.048», "c", some 2⟩, rules := [{ kind := .duty, who := "PO", what := "issue management decision stating whether cost is disallowed", when := "within 60 days of response", refs := [⟨UsLaw.Cfr.T7.«s2500.048», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s2500.048», "b", some 1⟩], quote := "PO shall issue a management decision" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.048», "d", some 3⟩, rules := [{ kind := .duty, who := "PO", what := "provide required demand and notice under 7 CFR 3.11", cond := ["management decision disallows cost"], refs := [⟨UsLaw.Cfr.T7.«s2500.048», "c", some 2⟩, ⟨UsLaw.Cfr.T7.«s3.11», "", none⟩], quote := "PO shall provide the required demand" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.048», "e", some 4⟩, rules := [{ kind := .right, who := "awardee", what := "request OAO Director review of debt existence and amount", when := "within 60 days of demand notice", refs := [⟨UsLaw.Cfr.T7.«s2500.048», "d", some 3⟩], quote := "awardee may submit a written request" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s2500_049 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s2500.049»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.049», "a", some 0⟩, rules := [{ kind := .prohibition, who := "awardee", what := "subcontract more than 50 percent without prior ADO approval", amt := "<= 50%", quote := "No more than 50 percent of" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.049», "b", some 1⟩, rules := [{ kind := .permission, who := "Awardees", what := "initiate one-time no-cost extension up to 12 months", exc := ["award terms prohibit", "requires funds", "changes scope"], amt := "<= 12 months", refs := [⟨UsLaw.Cfr.T7.«s2500.049», "b/2", some 3⟩], quote := "Awardees may initiate a one-time" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s2500_050 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s2500.050»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.050», "a", some 0⟩, rules := [{ kind := .power, who := "OAO", what := "suspend or terminate award for material noncompliance", quote := "OAO may take certain enforcement actions" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.050», "b", some 1⟩, rules := [{ kind := .power, who := "OAO", what := "terminate award without first suspending if deficiency is serious", quote := "OAO may terminate, without first suspending" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.050», "c", some 2⟩, rules := [{ kind := .power, who := "awardee or OAO", what := "terminate award partially or wholly with mutual consent", quote := "award also may be terminated, partially" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s2500_051 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s2500.051»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.051», "", none⟩, rules := [{ kind := .procedure, who := "OAO", what := "collect debts under 7 CFR part 3 and section 2500.048", refs := [⟨UsLaw.Cfr.T7.«s2500.048», "", none⟩], quote := "The collection of debts owed to" }] }],
+    worded := [none] }
+
+noncomputable def c_s2500_052 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s2500.052»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.052», "a", some 0⟩, rules := [{ kind := .right, who := "awardees", what := "appeal certain adverse post-award administrative decisions", refs := [⟨UsLaw.Cfr.T7.«s2500.048», "", none⟩], quote := "OAO permits awardees to appeal certain" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.052», "b", some 1⟩, rules := [{ kind := .procedure, who := "awardee", what := "submit request for review of adverse determination", when := "within 60 days after receiving notification", quote := "awardee must submit a request for" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s2500_053 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s2500.053»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.053», "a", some 0⟩, rules := [{ kind := .effect, who := "unexpended funds", what := "expire per 31 U.S.C. 1552", when := "September 30th of 5th fiscal year", refs := [⟨UsLaw.Usc.T31.«s1552», "", none⟩], quote := "funds for these appropriations accounts expire" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.053», "b", some 1⟩, rules := [{ kind := .power, who := "OAO", what := "require draws completed prior to June 30th fifth year", quote := "OAO may require that all draws" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s2500_055 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s2500.055»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.055», "", none⟩, rules := [{ kind := .duty, who := "Awardees", what := "comply with audit requirements of 7 CFR part 3052", quote := "Awardees must comply with the audit" }] }],
+    worded := [none] }
+
+noncomputable def c_s2500_056 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s2500.056»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.056», "", none⟩, rules := [{ kind := .prohibition, who := "recipient", what := "discriminate on grounds of race, color, or national origin", quote := "no person in the United States" }] }],
+    worded := [none] }
+
+noncomputable def c_s2500_101 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s2500.101»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.101», "", none⟩, rules := [{ kind := .other, who := "subpart", what := "applies to OASDFR Program under 7 U.S.C. 2279", refs := [⟨UsLaw.Usc.T7.«s2279», "", none⟩], quote := "regulations in this subpart apply to" }] }],
+    worded := [none] }
+
+noncomputable def c_s2500_102 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s2500.102»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.102», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.102», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "OASDFR Program", what := "encourage socially disadvantaged farmers to own and operate farms", quote := "assist socially disadvantaged farmers and ranchers in" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.102», "a/2", some 2⟩, rules := [{ kind := .purpose, who := "OASDFR Program", what := "encourage equitable participation in Department agricultural programs", quote := "participating equitably in the full range" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.102», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.102», "b/1", some 4⟩, rules := [{ kind := .duty, who := "awardee", what := "use awards exclusively to enhance agricultural outreach coordination", refs := [⟨UsLaw.Cfr.T7.«s2500.102», "b", some 3⟩], quote := "Enhance coordination of the outreach" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.102», "b/2", some 5⟩, rules := [{ kind := .duty, who := "awardee", what := "use awards exclusively to reach disadvantaged producers appropriately", refs := [⟨UsLaw.Cfr.T7.«s2500.102», "b", some 3⟩], quote := "Assist in reaching current and prospective" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.102», "b/3", some 6⟩, rules := [{ kind := .duty, who := "awardee", what := "use awards exclusively to improve agricultural program participation", refs := [⟨UsLaw.Cfr.T7.«s2500.102», "b", some 3⟩], quote := "Improve the participation of those farmers" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s2500_103 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s2500.103»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.103», "", none⟩, rules := [{ kind := .effect, who := "OASDFR Program", what := "apply subpart A definitions to this subpart", quote := "definitions provided in subpart A apply" },
+        { kind := .definition, who := "Agriculture programs", what := "programs administered within Department by listed or determined agencies", quote := "Agriculture programs means those programs administered" },
+        { kind := .definition, who := "Alaska Native", what := "US citizen with specified Alaska native blood degree", quote := "Alaska Native means a citizen of" },
+        { kind := .definition, who := "Alaska Native cooperative colleges", what := "eligible post-secondary institution with 20 percent Alaska Native enrollment", quote := "Alaska Native cooperative colleges means an" },
+        { kind := .definition, who := "Assistance", what := "educational and technical assistance to socially disadvantaged producers", quote := "Assistance means providing educational and technical" },
+        { kind := .definition, who := "Farmer, rancher, or forest landowner", what := "person primarily cultivating, operating, or managing for profit", quote := "Farmer, rancher, or forest landowner means" },
+        { kind := .definition, who := "Hispanic-serving institution", what := "eligible institution with 25 percent Hispanic undergraduate enrollment", quote := "Hispanic-serving institution means an eligible institution" },
+        { kind := .definition, who := "Indian tribe", what := "recognized Indian entity eligible for special federal services", quote := "Indian tribe means any Indian tribe" },
+        { kind := .definition, who := "Indian tribal community college", what := "post-secondary institution controlled, sanctioned, or chartered by tribe", quote := "Indian tribal community college means a" },
+        { kind := .definition, who := "Institution of higher education", what := "accredited public or nonprofit institution awarding bachelor's degrees", quote := "Institution of higher education means an" },
+        { kind := .definition, who := "Outreach", what := "linguistically appropriate educational materials and activities assisting producers", quote := "Outreach means the use of formal" },
+        { kind := .definition, who := "Socially disadvantaged farmer, rancher or forest landowner", what := "farmer, rancher, or forest landowner member of disadvantaged group", quote := "" },
+        { kind := .definition, who := "Socially disadvantaged group", what := "group whose members were subjected to racial prejudice", quote := "" },
+        { kind := .definition, who := "State", what := "any State, DC, specified territories, or Indian tribe", quote := "" },
+        { kind := .definition, who := "Supplemental funding", what := "additional funding to existing awardee within original scope", quote := "" },
+        { kind := .definition, who := "Tribal organization", what := "recognized governing body or controlled organization of tribe", quote := "" },
+        { kind := .duty, who := "OAO", what := "obtain approval of each participating tribe before award", cond := ["award benefits more than one tribe"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.103», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.103», "2", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s2500_104 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s2500.104»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.104», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.104», "a", some 0⟩, rules := [{ kind := .permission, who := "community-based organization", what := "submit proposal", cond := ["has demonstrated experience", "provided Secretary 3-year evidence", "complies with 501(c)(3)"], refs := [⟨UsLaw.Cfr.T7.«s2500.104», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s2500.104», "a/2", some 2⟩, ⟨UsLaw.Cfr.T7.«s2500.104», "a/3", some 3⟩], quote := "Proposals may be submitted by any" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.104», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.104», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.104», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.104», "b", some 4⟩, rules := [{ kind := .permission, who := "1890 or 1994 institution", what := "submit proposal", quote := "An 1890 institution or 1994 institution" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.104», "c", some 5⟩, rules := [{ kind := .permission, who := "Indian tribal community or Alaska Native cooperative college", what := "submit proposal", quote := "An Indian tribal community college or" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.104», "d", some 6⟩, rules := [{ kind := .permission, who := "Hispanic-serving institution", what := "submit proposal", quote := "A Hispanic-serving institution (as defined in" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.104», "e", some 7⟩, rules := [{ kind := .permission, who := "institution of higher education", what := "submit proposal", cond := ["has demonstrated experience serving disadvantaged producers"], quote := "Any other institution of higher education" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.104», "f", some 8⟩, rules := [{ kind := .permission, who := "Indian tribe or national tribal organization", what := "submit proposal", cond := ["has demonstrated experience serving disadvantaged producers"], quote := "An Indian tribe (as defined in" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.104», "g", some 9⟩, rules := [{ kind := .permission, who := "prior funded organization", what := "submit proposal", cond := ["funded before January 1, 1996"], scope := "similar projects previously carried out", quote := "Other organizations or institutions that received funding" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s2500_105 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s2500.105»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.105», "", none⟩, rules := [{ kind := .power, who := "OAO", what := "develop and include project types and focus areas", scope := "each RFP", quote := "OAO may develop and include the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.105», "a", some 0⟩, rules := [{ kind := .purpose, who := "OASDFR projects", what := "encourage and assist in owning and operating farms", quote := "Owning and operating farms and ranches" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.105», "b", some 1⟩, rules := [{ kind := .purpose, who := "OASDFR projects", what := "encourage equitable participation in Department agricultural programs", quote := "Participating equitably in the full range" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.105», "c", some 2⟩, rules := [{ kind := .purpose, who := "OASDFR projects", what := "support other focus areas specified by Secretary", quote := "Other areas as specified by the" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s2500_106 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s2500.106»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.106», "", none⟩, rules := [{ kind := .prohibition, who := "awardee", what := "use funds for building construction, acquisition, or remodeling", quote := "Funds made available under this subpart" }] }],
+    worded := [none] }
+
+noncomputable def c_s2500_107 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s2500.107»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.107», "", none⟩, rules := [{ kind := .exemption, who := "applicant", what := "provide matching funds", quote := "Matching funds are not required as" }] }],
+    worded := [none] }
+
+noncomputable def c_s2500_108 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s2500.108»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.108», "", none⟩, rules := [{ kind := .effect, who := "award term", what := "defined in OAO award agreement", quote := "award term will be defined in" },
+        { kind := .power, who := "OAO", what := "amend award term upon approval", quote := "can be later amended upon approval" }] }],
+    worded := [none] }
+
+noncomputable def c_s2500_109 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s2500.109»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s2500.109», "", none⟩, rules := [{ kind := .duty, who := "awardee", what := "address Department priorities assisting disadvantaged producers", quote := "Grants and cooperative agreements under this" }] }],
+    worded := [none] }
+
+noncomputable def c_s2502_1 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s2502.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s2502.1», "a", some 0⟩, rules := [{ kind := .other, who := "part 2502", what := "contains program-specific definitions for ACE Grants Program", quote := "This part contains program-specific definitions" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2502.1», "b", some 1⟩, rules := [{ kind := .establishment, who := "subpart B", what := "establishes eligibility criteria and service requirements for ACE", quote := "Subpart B establishes the criteria to" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2502.1», "c", some 2⟩, rules := [{ kind := .procedure, who := "applicant", what := "apply procedures set forth in part 2500", exc := ["otherwise provided herein"], quote := "procedures for applying for ACE grants" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s2502_2 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s2502.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s2502.2», "", none⟩, rules := [{ kind := .definition, who := "Agency", what := "Office of Advocacy and Outreach or successor agency", quote := "Agency means the Office of Advocacy" },
+        { kind := .definition, who := "Agricultural Employer", what := "person or entity employing individuals in agricultural employment", quote := "Agricultural Employer means any person or" },
+        { kind := .definition, who := "Agricultural Employment", what := "service or activity defined in listed agricultural labor laws", quote := "Agricultural Employment means any service or" },
+        { kind := .definition, who := "Authorized Departmental Officer (ADO)", what := "individual responsible for executing and administering awards", quote := "Authorized Departmental Officer (ADO) means the" },
+        { kind := .definition, who := "Community-based organization", what := "nongovernmental organization with well-defined constituency in community", quote := "Community-based organization means a non-governmental" },
+        { kind := .definition, who := "Consortium", what := "group formed to pool resources for joint project", quote := "Consortium means a group formed by" },
+        { kind := .definition, who := "Eligible entity", what := "nonprofit or qualifying consortium with capacity to train", quote := "Eligible entity, as described in section" },
+        { kind := .definition, who := "Farmworker", what := "individual hired to perform agricultural employment", quote := "Farmworker means an individual hired to" },
+        { kind := .definition, who := "Grantee", what := "organization designated in grant award document as recipient", quote := "Grantee means the organization designated in" },
+        { kind := .definition, who := "Legally present in the United States", what := "lawfully present as defined at 8 CFR 103.12(a)", quote := "Legally present in the United States" },
+        { kind := .definition, who := "Notice of Funding Availability (NOFA)", what := "Federal Register notice announcing grant funding availability", quote := "Notice of Funding Availability (NOFA) means" },
+        { kind := .definition, who := "Office of Advocacy and Outreach (OAO)", what := "Office of Advocacy and Outreach within USDA", quote := "Office of Advocacy and Outreach (OAO)" },
+        { kind := .definition, who := "Request for Proposal (RFP)", what := "grant competition notice or solicitation for grant applications", quote := "Request for Proposal (RFP) refers to" },
+        { kind := .definition, who := "Retaining an agricultural job", what := "continuing agricultural employment, including upgraded employment", quote := "Retaining an agricultural job means continuing" },
+        { kind := .definition, who := "Returning from an agricultural job", what := "returning to home area from agricultural employment position", quote := "Returning from an agricultural job means" },
+        { kind := .definition, who := "Secretary", what := "Secretary of Agriculture or delegated officer or employee", quote := "Secretary means the Secretary of Agriculture" },
+        { kind := .definition, who := "Securing an agricultural job", what := "obtaining agricultural employment", quote := "Securing an agricultural job means obtaining" },
+        { kind := .definition, who := "State", what := "any State, DC, Virgin Islands, Puerto Rico, Guam", quote := "State means any of the States" },
+        { kind := .definition, who := "United States worker (U.S. worker)", what := "US worker as defined at 20 CFR 655.4", refs := [⟨UsLaw.Cfr.T20.«s655.4», "", none⟩], quote := "United States worker (U.S. worker)" },
+        { kind := .definition, who := "Upgrading an agricultural job", what := "advancement in agricultural employment offering better terms or wages", quote := "Upgrading an agricultural job means advancement" }] }],
+    worded := [none] }
+
+noncomputable def c_s2502_3 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s2502.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s2502.3», "", none⟩, rules := [{ kind := .procedure, who := "applicant or grantee", what := "submit waiver or deviation request to ADO", quote := "request by the applicant or grantee" },
+        { kind := .duty, who := "OAO", what := "review request and notify decision within 30 days", when := "within 30 days of receipt", quote := "OAO shall review the request and" },
+        { kind := .duty, who := "OAO", what := "inform applicant in writing of expected decision date", cond := ["request still under consideration after 30 days"], quote := "OAO shall inform the applicant/grantee in" }] }],
+    worded := [none] }
+
+noncomputable def c_s2502_4 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s2502.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s2502.4», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2502.4», "a/1", some 1⟩, rules := [{ kind := .right, who := "non-profit organization", what := "eligible to apply for and receive ACE grant", quote := "A non-profit organization;" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2502.4», "a/2", some 2⟩, rules := [{ kind := .right, who := "consortium of nonprofit organizations", what := "eligible to apply for and receive ACE grant", quote := "A consortium of nonprofit organizations; or" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2502.4», "a/3", some 3⟩, rules := [{ kind := .right, who := "qualifying consortium", what := "eligible to apply for and receive ACE grant", quote := "A consortium which includes a non-profit" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2502.4», "b", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "demonstrate understanding, familiarity, and administrative capacity", refs := [⟨UsLaw.Cfr.T7.«s2502.4», "b/1", some 5⟩, ⟨UsLaw.Cfr.T7.«s2502.4», "b/2", some 6⟩, ⟨UsLaw.Cfr.T7.«s2502.4», "b/3", some 7⟩], quote := "entity shall be required to demonstrate" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2502.4», "b/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2502.4», "b/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2502.4», "b/3", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2502.4», "c", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "submit grant application information specified in RFP or FOA", quote := "applicant will be required to submit" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
-noncomputable def c_s800_217 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.217»,
+noncomputable def c_s2502_5 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s2502.5»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.217», "a", some 0⟩, rules := [{ kind := .procedure, who := "official personnel", what := "test equipment and prototype equipment in accordance with instructions", refs := [⟨UsLaw.Cfr.T7.«s800.217», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s800.217», "c", some 2⟩, ⟨UsLaw.Cfr.T7.«s800.217», "d", some 3⟩], quote := "Testing of equipment and prototype equipment" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.217», "b", some 1⟩, rules := [{ kind := .duty, who := "official personnel", what := "examine inspection equipment for approved functioning and test for accuracy", quote := "Each unit of equipment used in" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.217», "c", some 2⟩, rules := [{ kind := .duty, who := "official personnel", what := "examine weighing equipment and handling/computer systems and test accuracy", quote := "Each unit of equipment used in" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.217», "d", some 3⟩, rules := [{ kind := .permission, who := "Service", what := "may test prototype grain inspection or weighing equipment for official use", cond := ["requested by interested party", "Administrator concurs"], quote := "prototype grain inspection or weighing equipment" },
-        { kind := .power, who := "Service", what := "may develop, contract for, purchase, and test prototype equipment", when := "upon determination of need", quote := "the Service may develop, contract for," }] }],
-    worded := [some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T7.«s2502.5», "a", some 0⟩, rules := [{ kind := .procedure, who := "USDA", what := "centrally administer ACE program consistent with listed regulations", quote := "ACE grants program will be centrally" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2502.5», "b", some 1⟩, rules := [{ kind := .establishment, who := "Office of Advocacy and Outreach (OAO)", what := "designated organizational unit administering ACE program", quote := "Office of Advocacy and Outreach (OAO) has" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2502.5», "c", some 2⟩, rules := [{ kind := .other, who := "grantee", what := "limit ACE program services to assisting eligible farmworkers", quote := "Services and benefits provided under the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2502.5», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2502.5», "d/1", some 4⟩, rules := [{ kind := .permission, who := "grantee", what := "provide agricultural labor skills development services", quote := "Agricultural labor skills development" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2502.5», "d/2", some 5⟩, rules := [{ kind := .permission, who := "grantee", what := "provide agricultural labor market information", quote := "Provision of agricultural labor market information" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2502.5», "d/3", some 6⟩, rules := [{ kind := .permission, who := "grantee", what := "provide transportation services", quote := "Transportation:" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2502.5», "d/4", some 7⟩, rules := [{ kind := .permission, who := "grantee", what := "provide short-term transit housing to worksite", quote := "Short-term housing while in transit" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2502.5», "d/5", some 8⟩, rules := [{ kind := .permission, who := "grantee", what := "provide workplace literacy and ESL assistance", quote := "Workplace literacy and assistance with English" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2502.5», "d/6", some 9⟩, rules := [{ kind := .permission, who := "grantee", what := "provide health and safety instruction", quote := "Health and safety instruction, including ways" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2502.5», "d/7", some 10⟩, rules := [{ kind := .permission, who := "grantee", what := "provide other services deemed appropriate by Secretary", quote := "Such other services as the Secretary" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2502.5», "e", some 11⟩, rules := [{ kind := .prohibition, who := "grantee", what := "use grant funds for legally obliged employer services", quote := "Grant funds shall not be used" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
-noncomputable def c_s800_218 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.218»,
+noncomputable def c_s2502_6 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s2502.6»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.218», "", none⟩, rules := [{ kind := .right, who := "any person", what := "may file complaint with Service regarding equipment rejection, disapproval, discrepancy", quote := "Any person desiring to complain of" }] }],
-    worded := [none] }
-
-noncomputable def c_s800_219 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.219»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.219», "a", some 0⟩, rules := [{ kind := .effect, who := "in-use equipment", what := "conditionally considered adopted and approved by Service", quote := "Equipment that is in use under" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.219», "b", some 1⟩, rules := [{ kind := .power, who := "Service", what := "may later reject or disapprove conditionally approved equipment", when := "determined improper, malfunctioning, inaccurate, or inconsistent", refs := [⟨UsLaw.Cfr.T7.«s800.219», "a", some 0⟩], quote := "This conditional approval shall not bar" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s2502.6», "a", some 0⟩, rules := [{ kind := .right, who := "farmworker", what := "eligible for ACE program services", cond := ["meets definition of United States Worker"], refs := [⟨UsLaw.Cfr.T7.«s2502.2», "", none⟩], quote := "eligible to receive program services or" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2502.6», "b", some 1⟩, rules := [{ kind := .duty, who := "grantee", what := "verify employment of actively employed participating farmworkers", quote := "Grantees shall be responsible for verifying" },
+        { kind := .duty, who := "unemployed farmworker", what := "certify eligibility for program services and benefits", quote := "Unemployed farmworkers seeking to participate shall" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s800_25 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.25»,
+noncomputable def c_s2502_7 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s2502.7»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.25», "a", some 0⟩, rules := [{ kind := .duty, who := "elevator owner, operator, or merchandiser", what := "keep records disclosing transactions concerning official service lots", exc := ["exempt under § 800.18"], refs := [⟨UsLaw.Cfr.T7.«s800.18», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.25», "b", some 1⟩, rules := [{ kind := .permission, who := "elevator owner, operator, or merchandiser", what := "dispose of records after 3 years", exc := ["notified in writing by Administrator to retain longer"], amt := "3 years", quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s800_26 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.26»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.26», "a", some 0⟩, rules := [{ kind := .duty, who := "authorized representative", what := "notify manager of presence and furnish identity and authority", when := "prior to examination or inspection", quote := "" },
-        { kind := .duty, who := "authorized representative", what := "abide by safety regulations in effect at elevator", scope := "while in elevator", quote := "" },
-        { kind := .duty, who := "elevator owner, operator, or merchandiser", what := "permit authorized representatives access and inspection during normal hours", quote := "" },
-        { kind := .duty, who := "Service", what := "bear cost of all copies of elevator records", quote := "" },
-        { kind := .duty, who := "elevator owner, operator, or merchandiser", what := "make reasonable accommodations available for record examination", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.26», "b", some 1⟩, rules := [{ kind := .prohibition, who := "FGIS employee or representative", what := "divulge or disclose business information acquired under Act", exc := ["authorized by Administrator, court, or law"], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s800_3 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.3», "", none⟩, rules := [{ kind := .purpose, who := "Service", what := "promote adherence to Civil Rights Act of 1964", refs := [⟨UsLaw.Usc.T42.«s2000a», "", none⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s800_30 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s800.30»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s800.30», "", none⟩, rules := [{ kind := .definition, who := "Foreign commerce grain business", what := "buying, handling, weighing, or transporting grain for foreign commerce", refs := [⟨UsLaw.Cfr.T7.«s800.30», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s800.30», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s800.30», "c", some 2⟩, ⟨UsLaw.Cfr.T7.«s800.30», "d", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.30», "a", some 0⟩, rules := [{ kind := .exemption, who := "person", what := "exempt from foreign commerce grain business definition", cond := ["only incidentally or occasionally buying or handling grain"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.30», "b", some 1⟩, rules := [{ kind := .exemption, who := "grain producer", what := "exempt from foreign commerce grain business definition", cond := ["only incidentally or occasionally selling or transporting purchased grain"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.30», "c", some 2⟩, rules := [{ kind := .exemption, who := "person", what := "exempt from foreign commerce grain business definition", cond := ["transporting grain for hire without financial interest"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.30», "d", some 3⟩, rules := [{ kind := .exemption, who := "person", what := "exempt from foreign commerce grain business definition", cond := ["buying grain for feeding/processing and selling incidentally"], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s2502.7», "", none⟩, rules := [{ kind := .duty, who := "grantee", what := "provide authorized services according to approved grant plan", quote := "Each grantee is responsible for providing" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2502.7», "a", some 0⟩, rules := [{ kind := .duty, who := "grantee", what := "include farmworker employment and education needs in plan", quote := "employment and education needs of the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2502.7», "b", some 1⟩, rules := [{ kind := .duty, who := "grantee", what := "describe how proposed services assist in agricultural jobs", quote := "manner in which the proposed services" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2502.7», "c", some 2⟩, rules := [{ kind := .duty, who := "grantee", what := "describe coordination of proposed services with other services", quote := "proposed services will be coordinated with" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2502.7», "d", some 3⟩, rules := [{ kind := .duty, who := "grantee", what := "state expected participants, results, and expenditures by service", quote := "number of participants the grantee expects" }] }],
     worded := [none, some 0, some 1, some 2, some 3] }
 
-noncomputable def all : List Coverage := [c_s789_10, c_s789_11, c_s789_12, c_s789_13, c_s789_14, c_s789_15, c_s789_16, c_s789_17, c_s789_18, c_s789_2, c_s789_20, c_s789_21, c_s789_22, c_s789_23, c_s789_24, c_s789_3, c_s789_30, c_s789_31, c_s789_32, c_s789_33, c_s789_34, c_s789_35, c_s789_36, c_s789_37, c_s789_40, c_s789_41, c_s789_42, c_s789_43, c_s789_50, c_s789_51, c_s789_52, c_s789_53, c_s789_54, c_s789_55, c_s789_60, c_s789_61, c_s789_70, c_s789_71, c_s789_72, c_s789_73, c_s789_8, c_s798_1, c_s798_2, c_s798_3, c_s798_4, c_s798_5, c_s798_6, c_s800_0, c_s800_1, c_s800_115, c_s800_116, c_s800_117, c_s800_118, c_s800_125, c_s800_126, c_s800_127, c_s800_128, c_s800_129, c_s800_135, c_s800_136, c_s800_137, c_s800_138, c_s800_139, c_s800_145, c_s800_146, c_s800_147, c_s800_148, c_s800_149, c_s800_15, c_s800_150, c_s800_151, c_s800_152, c_s800_153, c_s800_154, c_s800_155, c_s800_156, c_s800_157, c_s800_158, c_s800_159, c_s800_16, c_s800_160, c_s800_161, c_s800_162, c_s800_163, c_s800_164, c_s800_165, c_s800_166, c_s800_17, c_s800_170, c_s800_171, c_s800_172, c_s800_173, c_s800_174, c_s800_175, c_s800_176, c_s800_177, c_s800_178, c_s800_179, c_s800_18, c_s800_180, c_s800_185, c_s800_186, c_s800_187, c_s800_188, c_s800_189, c_s800_195, c_s800_196, c_s800_197, c_s800_198, c_s800_199, c_s800_2, c_s800_215, c_s800_216, c_s800_217, c_s800_218, c_s800_219, c_s800_25, c_s800_26, c_s800_3, c_s800_30]
+noncomputable def c_s2502_8 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s2502.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s2502.8», "a", some 0⟩, rules := [{ kind := .procedure, who := "applicant and OAO", what := "apply part 2500 procedures to ACE grants", exc := ["otherwise provided in this rule"], quote := "requirements governing pre-award solicitation and submission" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2502.8», "b", some 1⟩, rules := [{ kind := .exemption, who := "ACE Grants Program", what := "exempt from prior approval rules of 7 CFR 2500.49", quote := "7 CFR 2500.49, “Prior Approvals,”" },
+        { kind := .prohibition, who := "awardee", what := "subcontract over 20 percent without prior ADO approval", amt := "20%", quote := "not subcontract more than 20 percent" },
+        { kind := .procedure, who := "awardee", what := "submit written justification, performance statement, and budget to ADO", cond := ["requesting approval to subcontract over 20 percent"], quote := "justification for the proposed subcontract, a" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s251_1 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s251.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s251.1», "", none⟩, rules := [{ kind := .purpose, who := "Part 251", what := "carry out provisions of Emergency Food Assistance Act of 1983", scope := "7 CFR part 251", refs := [⟨UsLaw.Usc.T7.«s612c», "", none⟩], quote := "regulations necessary to carry out certain" }] }],
+    worded := [none] }
+
+noncomputable def c_s251_10 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s251.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s251.10», "a", some 0⟩, rules := [{ kind := .duty, who := "State, subdistributing, and eligible recipient agencies", what := "maintain records documenting receipt, disposal, and inventory", refs := [⟨UsLaw.Cfr.T7.«s250.3», "", none⟩, ⟨UsLaw.Cfr.T7.«s250.16», "", none⟩], quote := "must maintain records to document the" },
+        { kind := .duty, who := "eligible recipient agency", what := "sign receipt for USDA Foods received", quote := "Eligible recipient agencies must sign a" },
+        { kind := .duty, who := "State agency", what := "maintain records of administrative funds received and paid", quote := "State agencies must maintain records to" },
+        { kind := .duty, who := "State agency", what := "ensure eligible recipient agencies maintain administrative records", quote := "State agencies must also ensure that" },
+        { kind := .duty, who := "State agency", what := "maintain list of eligible recipient agencies", quote := "State agencies must maintain a list" },
+        { kind := .duty, who := "distribution site", what := "collect and maintain household eligibility and composition records", quote := "Each distribution site must collect and" },
+        { kind := .duty, who := "State, subdistributing, and recipient agencies", what := "retain required records for 3 years or longer", when := "3 years from FY close", quote := "All records required by this section" },
+        { kind := .permission, who := "State agency", what := "take physical possession of records for recipient agencies", quote := "State agencies may take physical possession" },
+        { kind := .duty, who := "State and recipient agencies", what := "keep records reasonably accessible at all times", quote := "records must be reasonably accessible at" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.10», "b", some 6⟩, rules := [{ kind := .duty, who := "designated State agency", what := "submit Form FNS-667 identifying administrative costs quarterly and annually", refs := [⟨UsLaw.Cfr.T7.«s250.18», "a", some 0⟩], quote := "Designated State agencies must identify funds" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.10», "c", some 11⟩, rules := [{ kind := .duty, who := "State and local agency", what := "protect confidentiality of TEFAP applicants, participants, and complainants", quote := "State and local agencies must restrict the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.10», "b/1", some 7⟩, rules := [{ kind := .duty, who := "designated State agency", what := "submit Form FNS-667 quarterly and final reports", when := "quarterly within 30 days; final 90", quote := "Designated State agencies must identify funds" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.10», "b/2", some 8⟩, rules := [{ kind := .duty, who := "State agency", what := "submit excessive inventory reports to FNS", refs := [⟨UsLaw.Cfr.T7.«s250.18», "a", some 0⟩], quote := "Each State agency must complete and" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.10», "b/3", some 9⟩, rules := [{ kind := .duty, who := "State agency", what := "submit eligible recipient agency list annually to FNS", when := "annually", refs := [⟨UsLaw.Cfr.T7.«s251.10», "a/3", some 3⟩], quote := "Each State agency must provide the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.10», "b/4", some 10⟩, rules := [{ kind := .duty, who := "State agency", what := "report total persons served for home consumption quarterly", when := "quarterly", refs := [⟨UsLaw.Cfr.T7.«s251.10», "a/4", some 4⟩], quote := "State agencies must report the total" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.10», "c/1", some 12⟩, rules := [{ kind := .definition, who := "confidential applicant and participant information", what := "identifying information about applicant or participant and family", quote := "Confidential applicant and participant information is" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.10», "c/2", some 13⟩, rules := [{ kind := .duty, who := "State and local agencies", what := "restrict disclosure of applicant or participant information", quote := "State and local agencies must restrict" },
+        { kind := .permission, who := "State or local agency", what := "share participant information with other welfare programs", cond := ["participant consents"], quote := "With the consent of the participant," },
+        { kind := .duty, who := "State agency", what := "sign agreement restricting information use by recipient agencies", refs := [⟨UsLaw.Cfr.T7.«s251.10», "c/2", some 13⟩], quote := "State agency must sign an agreement" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.10», "c/3", some 14⟩, rules := [{ kind := .duty, who := "State and local agencies", what := "protect confidentiality and rights of complainants", exc := ["necessary for investigation, hearing, or proceeding"], quote := "State and local agency must protect" }] }],
+    worded := [some 0, some 6, some 11] }
+
+noncomputable def c_s251_11 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s251.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s251.11», "a", some 0⟩, rules := [{ kind := .duty, who := "State agency", what := "monitor program operation for compliance", quote := "Each State agency must monitor the" },
+        { kind := .prohibition, who := "State agency", what := "delegate program monitoring responsibility", quote := "State agencies may not delegate this" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.11», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.11», "b/1", some 2⟩, rules := [{ kind := .duty, who := "State agency", what := "conduct annual review of recipient agencies under agreement", amt := ">= 25%", refs := [⟨UsLaw.Cfr.T7.«s251.2», "c", some 2⟩, ⟨UsLaw.Cfr.T7.«s251.11», "b", some 1⟩], quote := "An annual review of at least" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.11», "b/2", some 3⟩, rules := [{ kind := .duty, who := "State agency", what := "conduct annual review of secondary recipient agencies", amt := "min(10%, 20)", refs := [⟨UsLaw.Cfr.T7.«s251.11», "b", some 1⟩], quote := "An annual review of one-tenth or" },
+        { kind := .duty, who := "State agency", what := "develop system for selecting agencies for review", quote := "State agencies must develop a system" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.11», "c", some 4⟩, rules := [{ kind := .duty, who := "State agency", what := "encompass specified operational areas in reviews", quote := "Each review must encompass, as applicable," }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.11», "d", some 5⟩, rules := [{ kind := .permission, who := "State agency", what := "incorporate FNS-conducted reviews into minimum coverage", cond := ["FNS concurs"], refs := [⟨UsLaw.Cfr.T7.«s251.11», "b", some 1⟩], quote := "reviews of eligible recipient agencies which" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.11», "e", some 6⟩, rules := [{ kind := .duty, who := "State agency", what := "submit findings report and ensure corrective action", cond := ["deficiencies disclosed through review"], quote := "State agency must submit a report" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s251_12 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s251.12»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s251.12», "a", some 0⟩, rules := [{ kind := .permission, who := "person", what := "conduct unrelated activities at distribution sites", cond := ["conditions 1 through 4 met"], refs := [⟨UsLaw.Cfr.T7.«s251.12», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s251.12», "a/2", some 2⟩, ⟨UsLaw.Cfr.T7.«s251.12», "a/3", some 3⟩, ⟨UsLaw.Cfr.T7.«s251.12», "a/4", some 4⟩], quote := "Activities unrelated to the distribution of" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.12», "a/1", some 1⟩, rules := [{ kind := .duty, who := "person conducting activity", what := "clarify activity is not TEFAP or USDA endorsed", exc := ["distributing nutrition education or program information"], quote := "person(s) conducting the activity makes clear" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.12», "a/2", some 2⟩, rules := [{ kind := .duty, who := "person conducting activity", what := "clarify cooperation is not condition of receiving foods", quote := "person(s) conducting the activity makes clear" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.12», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "person conducting activity", what := "disrupt distribution of foods or meal service", quote := "activity is not conducted in a" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.12», "a/4", some 4⟩, rules := [{ kind := .prohibition, who := "person conducting activity", what := "place unrelated information in or on food containers", quote := "activity does not involve information unrelated" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.12», "b", some 5⟩, rules := [{ kind := .duty, who := "eligible recipient agencies and distribution sites", what := "ensure unrelated activities comply with paragraph (a)", refs := [⟨UsLaw.Cfr.T7.«s251.12», "a", some 0⟩], quote := "Eligible recipient agencies and distribution sites" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.12», "c", some 6⟩, rules := [{ kind := .duty, who := "State agency", what := "terminate noncompliant eligible recipient agency from TEFAP", exc := ["exception under paragraph (d) applies"], refs := [⟨UsLaw.Cfr.T7.«s251.12», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s251.12», "d", some 7⟩], quote := "State agencies shall immediately terminate from" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.12», "d", some 7⟩, rules := [{ kind := .power, who := "State agency", what := "withhold termination of violating organization", cond := ["unable to find replacement recipient agency"], refs := [⟨UsLaw.Cfr.T7.«s251.12», "c", some 6⟩], quote := "State agency may withhold termination of" },
+        { kind := .duty, who := "State agency", what := "monitor violating organization to prevent further violations", cond := ["termination withheld"], quote := "State agency shall monitor the violating" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s251_13 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s251.13»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s251.13», "a", some 0⟩, rules := [{ kind := .definition, who := "Farm to Food Bank Projects", what := "harvesting, processing, packaging, or transportation of unharvested, unprocessed, unpackaged foods", quote := "Farm to Food Bank Projects are" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.13», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.13», "b/1", some 2⟩, rules := [{ kind := .duty, who := "State agencies", what := "update and resubmit plan of operation annually by requested dates", quote := "must be updated and resubmitted" },
+        { kind := .duty, who := "Department", what := "distribute Farm to Food Bank funds to States with approved amendments", refs := [⟨UsLaw.Cfr.T7.«s251.13», "e", some 17⟩], quote := "will be distributed to State agencies" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.13», "b/2", some 3⟩, rules := [{ kind := .effect, who := "Department", what := "distribute funds each fiscal year using formula in § 251.3(h)", refs := [⟨UsLaw.Cfr.T7.«s251.3», "h", some 24⟩], quote := "distributed each fiscal year to State agencies" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.13», "b/3", some 4⟩, rules := [{ kind := .effect, who := "State agencies", what := "funds available for one year from date of allocation", quote := "available to State agencies for one year" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.13», "c", some 5⟩, rules := [{ kind := .prohibition, who := "State agencies", what := "use funds except for carrying out Farm to Food Bank Project", quote := "may only use funds made available" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.13», "c/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.13», "c/1/i", some 7⟩, rules := [{ kind := .purpose, who := "Farm to Food Bank Projects", what := "reduce food waste through donation of food", quote := "Reducing food waste at the agricultural" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.13», "c/1/ii", some 8⟩, rules := [{ kind := .purpose, who := "Farm to Food Bank Projects", what := "provide food to individuals in need", quote := "Providing food to individuals in need" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.13», "c/1/iii", some 9⟩, rules := [{ kind := .purpose, who := "Farm to Food Bank Projects", what := "build relationships between agricultural entities and emergency feeding organizations", quote := "Building relationships between agricultural producers" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.13», "c/2", some 10⟩, rules := [{ kind := .prohibition, who := "State agencies", what := "use project funds except for specified harvesting, processing, packaging, or transportation", quote := "Project funds may only be used" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.13», "c/3", some 11⟩, rules := [{ kind := .prohibition, who := "State agencies", what := "use project funds to purchase foods or for agricultural production", quote := "Project funds cannot be used" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.13», "d", some 12⟩, rules := [{ kind := .duty, who := "State agency", what := "provide matching contribution at least equal to funding received", refs := [⟨UsLaw.Cfr.T7.«s251.9», "c", some 2⟩], quote := "must provide a cash or in-kind" },
+        { kind := .permission, who := "State agency", what := "count cash or in-kind contributions from partner emergency feeding organizations", quote := "contributions from emergency feeding organizations that partner" },
+        { kind := .prohibition, who := "State agency", what := "count donations of foods toward matching requirement", quote := "cannot count toward the match requirement" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.13», "e", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.13», "e/1", some 18⟩, rules := [{ kind := .duty, who := "State agency", what := "include high-level summary of project in plan of operation", quote := "A high-level summary of the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.13», "e/2", some 19⟩, rules := [{ kind := .duty, who := "State agency", what := "include description of expected donated foods in plan of operation", quote := "A description of the types of" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.13», "e/3", some 20⟩, rules := [{ kind := .duty, who := "State agency", what := "include list of partner emergency feeding organizations in plan", quote := "A list of emergency feeding organizations" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.13», "e/4", some 21⟩, rules := [{ kind := .duty, who := "State agency", what := "include list of cooperative agreement State agencies in plan", quote := "A list of any State agencies" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.13», "e/5", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.13», "e/5/i", some 23⟩, rules := [{ kind := .duty, who := "State agency", what := "describe how project will reduce food waste through donation", quote := "Reduce food waste at the agricultural" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.13», "e/5/ii", some 24⟩, rules := [{ kind := .duty, who := "State agency", what := "describe how project will provide food to individuals in need", quote := "Provide food to individuals in need" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.13», "e/5/iii", some 25⟩, rules := [{ kind := .duty, who := "State agency", what := "describe how project will build relationships through donation", quote := "Build relationships between agricultural producers" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.13», "e/6", some 26⟩, rules := [{ kind := .duty, who := "State agency", what := "include fiscal year project begins operating in plan", quote := "The fiscal year in which the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.13», "e/7", some 27⟩, rules := [{ kind := .duty, who := "State agency", what := "include description of how match requirement will be met", quote := "A description of how the match" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.13», "f", some 28⟩, rules := [{ kind := .duty, who := "Department", what := "reallocate unexpended funds to other eligible State agencies", cond := ["Department determines State will not expend all funds"], quote := "the Department shall reallocate the unexpended" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.13», "g", some 29⟩, rules := [{ kind := .duty, who := "State agency", what := "submit semiannual and final Form SF-425 reports by requested dates", quote := "must submit a report describing use" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.13», "h", some 30⟩, rules := [{ kind := .permission, who := "State agencies", what := "enter into cooperative agreements with other States", quote := "may enter into cooperative agreements with" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30] }
+
+noncomputable def c_s251_14 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s251.14»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s251.14», "a", some 0⟩, rules := [{ kind := .effect, who := "USDA Foods", what := "not considered income or resources under any law", quote := "shall not be considered income or" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.14», "b", some 1⟩, rules := [{ kind := .prohibition, who := "any person", what := "discriminate in food distribution or meal availability based on protected traits", quote := "There shall be no discrimination in" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.14», "c", some 2⟩, rules := [{ kind := .duty, who := "State agencies and eligible recipient agencies", what := "use volunteer workers and donated foods to maximum extent practicable", quote := "shall, to the maximum extent practicable" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.14», "d", some 3⟩, rules := [{ kind := .prohibition, who := "State", what := "reduce expenditure of own funds below baseline level", quote := "The State may not reduce the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.14», "e", some 4⟩, rules := [{ kind := .duty, who := "any entity", what := "adhere to SNAP recruitment regulations under § 277.4(b)(6)", refs := [⟨UsLaw.Cfr.T7.«s277.4», "b/6", some 10⟩], quote := "must adhere to regulations set forth" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s251_2 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s251.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s251.2», "a", some 0⟩, rules := [{ kind := .duty, who := "FNS", what := "distribute USDA Foods and allocate funds under this part", quote := "shall have responsibility for the distribution" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.2», "b", some 1⟩, rules := [{ kind := .duty, who := "designated State agency", what := "distribute to eligible recipient agencies and receive storage/distribution payments", refs := [⟨UsLaw.Cfr.T7.«s251.2», "c", some 2⟩, ⟨UsLaw.Cfr.T7.«s251.8», "", none⟩], quote := "shall be the responsibility of the State agency" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.2», "c", some 2⟩, rules := [{ kind := .duty, who := "State agency", what := "perform distribution and receipt functions pursuant to Department agreement", refs := [⟨UsLaw.Cfr.T7.«s251.8», "", none⟩], quote := "must perform those functions pursuant" },
+        { kind := .effect, who := "agreement between Department and State", what := "permanent with State amendments subject to Department approval", quote := "agreement will be considered permanent" },
+        { kind := .duty, who := "State agency", what := "enter written agreement with eligible recipient agencies before distributing", refs := [⟨UsLaw.Cfr.T7.«s251.2», "d", some 5⟩], quote := "must enter into a written agreement" },
+        { kind := .duty, who := "State agency", what := "ensure recipient agencies enter written agreements before transfers", refs := [⟨UsLaw.Cfr.T7.«s251.2», "d", some 5⟩], quote := "must ensure that eligible recipient agencies" },
+        { kind := .effect, who := "agreement between eligible recipient agencies", what := "permanent and terminable by either party upon 30 days notice", amt := "30 days", quote := "be considered permanent, with amendments" },
+        { kind := .duty, who := "State agency", what := "ensure recipient agencies provide program administration change information", refs := [⟨UsLaw.Cfr.T7.«s251.2», "d", some 5⟩], quote := "ensure that eligible recipient agencies provide" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.2», "d/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.2», "d/1/i", some 7⟩, rules := [{ kind := .duty, who := "eligible recipient agency", what := "agree to operate program under part 251 and applicable part 250", quote := "agree to operate the program" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.2», "d/1/ii", some 8⟩, rules := [{ kind := .duty, who := "State agency and eligible recipient agency", what := "provide name and address of recipient agency receiving foods/funds", quote := "name and address of the eligible recipient" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.2», "d/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.2», "d/2/i", some 10⟩, rules := [{ kind := .duty, who := "State agency and eligible recipient agency", what := "identify each delegated function in agreement or incorporated document", refs := [⟨UsLaw.Cfr.T7.«s251.5», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s251.5», "b", some 8⟩], quote := "each function for which the eligible recipient" },
+        { kind := .prohibition, who := "State agency", what := "delegate establishing eligibility criteria or conducting reviews", refs := [⟨UsLaw.Cfr.T7.«s251.5», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s251.5», "b", some 8⟩], quote := "in no case may State agencies delegate" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.2», "d/2/ii", some 11⟩, rules := [{ kind := .duty, who := "State agency and eligible recipient agency", what := "identify terms and conditions for further distribution to other agencies", cond := ["receiving agency is allowed to further distribute"], quote := "specific terms and conditions for doing so" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.2», "d/2/iii", some 12⟩, rules := [{ kind := .duty, who := "State agency and eligible recipient agency", what := "identify specific types of permitted administrative expenses", cond := ["administrative fund use is restricted"], refs := [⟨UsLaw.Cfr.T7.«s251.8», "e/2", some 14⟩], quote := "specific types of administrative expenses" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.2», "d/2/iv", some 13⟩, rules := [{ kind := .duty, who := "State agency and eligible recipient agency", what := "identify any other conditions set forth by State agency", quote := "Any other conditions set forth" }] }],
+    worded := [some 0, some 1, some 2, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s251_3 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s251.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s251.3», "a", some 0⟩, rules := [{ kind := .definition, who := "part 250 defined terms", what := "meanings ascribed in part 250 unless differently defined herein", quote := "have the meanings ascribed to them therein" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.3», "b", some 1⟩, rules := [{ kind := .definition, who := "Charitable institution", what := "public or tax-exempt non-penal organization providing food to needy", refs := [⟨UsLaw.Cfr.T7.«s251.5», "a/3", some 3⟩], quote := "Charitable institution (which is defined differently" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.3», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.3», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.3», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.3», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.3», "c", some 6⟩, rules := [{ kind := .definition, who := "Distribution site", what := "location where agency distributes USDA Foods or serves prepared meals", quote := "Distribution site means a location" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.3», "d", some 7⟩, rules := [{ kind := .definition, who := "Eligible recipient agency", what := "public/tax-exempt non-penal agency providing qualifying food under agreement", refs := [⟨UsLaw.Cfr.T7.«s251.2», "c", some 2⟩, ⟨UsLaw.Cfr.T7.«s251.5», "a/2", some 2⟩, ⟨UsLaw.Cfr.T7.«s251.5», "a/3", some 3⟩, ⟨UsLaw.Cfr.T7.«s251.5», "b", some 8⟩], quote := "Eligible recipient agency means an organization" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.3», "d/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.3», "d/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.3», "d/3", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.3», "d/4", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.3», "d/4/i", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.3», "d/4/ii", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.3», "d/5", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.3», "d/6", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.3», "d/6/i", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.3», "d/6/ii", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.3», "d/6/iii", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.3», "d/6/iv", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.3», "d/6/v", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.3», "e", some 21⟩, rules := [{ kind := .definition, who := "Emergency feeding organization", what := "eligible recipient agency providing nutrition assistance to relieve emergency/distress", refs := [⟨UsLaw.Cfr.T7.«s251.4», "h", some 18⟩], quote := "Emergency feeding organization means an eligible recipient" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.3», "f", some 22⟩, rules := [{ kind := .definition, who := "Food bank", what := "public or charitable institution providing food to feeding centers", quote := "Food bank means a public or charitable" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.3», "g", some 23⟩, rules := [{ kind := .definition, who := "Food pantry", what := "public or private nonprofit distributing food to relieve emergency/distress", quote := "Food pantry means a public or private" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.3», "h", some 24⟩, rules := [{ kind := .definition, who := "Formula", what := "Department allocation formula based 60% on poverty and 40% on unemployment", amt := "60%, 40%", quote := "Formula means the formula used by" },
+        { kind := .duty, who := "Department", what := "reallocate unaccepted section 214 foods to other States using formula", quote := "Department will reallocate the USDA Foods" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.3», "i", some 25⟩, rules := [{ kind := .definition, who := "State agency", what := "State government unit designated by executive and under agreement with USDA", refs := [⟨UsLaw.Cfr.T7.«s251.2», "c", some 2⟩], quote := "State agency means the State government unit" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.3», "j", some 26⟩, rules := [{ kind := .definition, who := "Soup kitchen", what := "public or charitable institution maintaining feeding operation for needy homeless", quote := "Soup kitchen means a public or charitable" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.3», "k", some 27⟩, rules := [{ kind := .definition, who := "Value of USDA Foods distributed", what := "Department's cost of acquiring USDA Foods for distribution under part", quote := "Value of USDA Foods distributed means the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
+
+noncomputable def c_s251_4 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s251.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s251.4», "a", some 0⟩, rules := [{ kind := .duty, who := "Department", what := "make USDA Foods available under this part and part 250", quote := "Department shall make USDA Foods available" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.4», "b", some 1⟩, rules := [{ kind := .duty, who := "State agency", what := "require recipient agencies not diminish normal food expenditures", quote := "State agencies shall require that eligible" },
+        { kind := .duty, who := "Secretary", what := "withhold USDA Foods if substituting for market products", quote := "Secretary shall withhold USDA Foods from distribution" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.4», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Department", what := "make allocations to State agencies based on § 251.3(h) formula", refs := [⟨UsLaw.Cfr.T7.«s251.3», "h", some 24⟩], quote := "Allocations of USDA Foods shall be made" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.4», "c/2", some 4⟩, rules := [{ kind := .duty, who := "FNS", what := "promptly notify State agencies of their USDA Foods allocations", quote := "FNS shall promptly notify State agencies" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.4», "c/3", some 5⟩, rules := [{ kind := .duty, who := "State agency", what := "notify FNSRO of accepted foods at least 30 days before shipping", when := "not later than 30 days prior", amt := "30 days", quote := "State agencies shall notify the appropriate FNSRO" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.4», "c/4", some 6⟩, rules := [{ kind := .duty, who := "FNS", what := "make allocations of foods or food funding available for two fiscal years", amt := "2 fiscal years", quote := "FNS will make allocations of USDA Foods" },
+        { kind := .permission, who := "State", what := "carry over unexpended USDA Foods funding into next fiscal year", quote := "States will be allowed to carry over" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.4», "c/5", some 7⟩, rules := [{ kind := .effect, who := "State USDA Foods funding allocation", what := "expires at end of fiscal year after initial appropriation year", quote := "funding allocation remaining at the end" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.4», "d", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.4», "d/1", some 9⟩, rules := [{ kind := .duty, who := "State agency", what := "request USDA Foods only in quantities utilized without waste", quote := "Request USDA Foods only in quantities which" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.4», "d/2", some 10⟩, rules := [{ kind := .duty, who := "State agency", what := "ensure no recipient agency receives foods in excess of anticipated use", quote := "Ensure that no eligible recipient agency receives" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.4», "e", some 11⟩, rules := [{ kind := .duty, who := "Department", what := "furnish USDA Foods in forms and units suitable for use", quote := "Department will furnish USDA Foods to be" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.4», "f", some 12⟩, rules := [{ kind := .permission, who := "Department", what := "make USDA Foods available to State agency or private processor", quote := "USDA Foods may be made available to" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.4», "f/1", some 13⟩, rules := [{ kind := .duty, who := "Department", what := "reimburse State agency at current flat rate for bulk processing", quote := "Department will reimburse the State agency" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.4», "f/2", some 14⟩, rules := [{ kind := .duty, who := "processor", what := "meet minimum yields and product specifications established by Department", quote := "Minimum yields and product specifications established" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.4», "f/3", some 15⟩, rules := [{ kind := .duty, who := "State agency", what := "require processor to meet Federal, State, and local health standards", quote := "State shall require the processor to meet" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.4», "f/4", some 16⟩, rules := [{ kind := .duty, who := "processor and State agency", what := "meet basic minimum requirements of § 250.30", refs := [⟨UsLaw.Cfr.T7.«s250.30», "", none⟩], quote := "Processors and State agencies shall also meet" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.4», "g", some 17⟩, rules := [{ kind := .duty, who := "State agency", what := "ensure distribution, control, and use comply with part 251 and 250", quote := "State agency must ensure that the distribution" },
+        { kind := .duty, who := "State agency", what := "ensure transfers comply with §§ 250.12(e) and 250.14(d)", refs := [⟨UsLaw.Cfr.T7.«s250.12», "e", some 9⟩, ⟨UsLaw.Cfr.T7.«s250.14», "d", some 3⟩], quote := "Transfers of USDA Foods must comply with" },
+        { kind := .duty, who := "State agency", what := "ensure restitution is made for loss of foods or improper funds", refs := [⟨UsLaw.Cfr.T7.«s250.16», "", none⟩], quote := "ensure that restitution is made for the" },
+        { kind := .effect, who := "State agency", what := "subject to claims for losses or failure to pursue claims", quote := "State agency is also subject to claims" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.4», "h/1", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.4», "h/1/i", some 20⟩, rules := [{ kind := .duty, who := "State agency", what := "give first priority to emergency feeding organizations if demand exceeds supply", refs := [⟨UsLaw.Cfr.T7.«s251.3», "e", some 21⟩], quote := "give priority in the distribution of such" },
+        { kind := .permission, who := "State agency", what := "concentrate USDA Foods on certain types of emergency feeding organizations", quote := "concentrate USDA Foods resources upon a certain" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.4», "h/1/ii", some 21⟩, rules := [{ kind := .duty, who := "State agency", what := "distribute remaining USDA Foods to other eligible recipient agencies", when := "after meeting needs of emergency feeding organizations", quote := "distribute any remaining program USDA Foods" },
+        { kind := .permission, who := "State agency", what := "concentrate USDA Foods resources upon certain type of other agencies", quote := "concentrate USDA Foods resources upon a certain type" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.4», "h/2", some 22⟩, rules := [{ kind := .duty, who := "eligible recipient agency", what := "ensure distribution complies with priority system", cond := ["delegated authority to select other agencies"], refs := [⟨UsLaw.Cfr.T7.«s251.4», "h/1/i", some 20⟩, ⟨UsLaw.Cfr.T7.«s251.4», "h/1/ii", some 21⟩], quote := "ensure that any USDA Foods are distributed" },
+        { kind := .effect, who := "State and recipient agencies", what := "deemed in compliance with priority system if emergency feeding organizations served first", quote := "deemed to be in compliance with the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.4», "h/3", some 23⟩, rules := [{ kind := .permission, who := "State agency", what := "give priority to existing food bank networks and primary food distributors", refs := [⟨UsLaw.Cfr.T7.«s251.4», "h/1/i", some 20⟩, ⟨UsLaw.Cfr.T7.«s251.4», "h/1/ii", some 21⟩], quote := "State agencies may give priority in the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.4», "h/4", some 24⟩, rules := [{ kind := .permission, who := "State agency", what := "establish State advisory board representing interested public and private entities", quote := "encouraged to establish a State advisory board" },
+        { kind := .permission, who := "State agency", what := "expend TEFAP administrative funds to support advisory board activities", refs := [⟨UsLaw.Cfr.T7.«s251.8», "", none⟩], quote := "expend TEFAP administrative funds to support" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.4», "i", some 25⟩, rules := [{ kind := .permission, who := "eligible recipient agency", what := "incorporate donated non-USDA foods or distribute them separately", quote := "Eligible recipient agencies may incorporate the distribution" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.4», "j", some 26⟩, rules := [{ kind := .permission, who := "State agency", what := "enter interagency cooperative agreements for contiguous border areas", quote := "State agencies may enter into interagency" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.4», "k", some 27⟩, rules := [{ kind := .other, who := "FNS", what := "encourage distribution expansion in rural, remote, and Tribal areas", quote := "FNS encourages State agencies and eligible" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.4», "l", some 28⟩, rules := [{ kind := .duty, who := "State agency", what := "make publicly available recipient agency list and uniform eligibility criteria", refs := [⟨UsLaw.Cfr.T7.«s251.5», "b", some 8⟩], quote := "State agencies must make publicly available" },
+        { kind := .duty, who := "State agency", what := "publicly post agency names, addresses, and telephone numbers", quote := "must publicly post the names, addresses" },
+        { kind := .duty, who := "State agency", what := "post on internet web page and update annually or on changes", when := "annually or on eligibility criteria changes", quote := "posted on a publicly available internet web" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28] }
+
+noncomputable def c_s251_5 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s251.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s251.5», "a", some 0⟩, rules := [{ kind := .duty, who := "State agency or delegated agency", what := "ensure applicant organization meets eligible recipient agency definition", refs := [⟨UsLaw.Cfr.T7.«s251.3», "d", some 7⟩], quote := "must ensure that an organization applying" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.5», "a/1", some 1⟩, rules := [{ kind := .duty, who := "household distributing organization", what := "limit food distribution to households meeting State eligibility criteria", refs := [⟨UsLaw.Cfr.T7.«s251.5», "b", some 8⟩], quote := "limit the distribution of USDA Foods provided" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.5», "a/2", some 2⟩, rules := [{ kind := .duty, who := "prepared meal organization", what := "demonstrate serving predominantly needy persons", refs := [⟨UsLaw.Cfr.T7.«s251.5», "a", some 0⟩], quote := "demonstrate, to the satisfaction of the" },
+        { kind := .power, who := "State agency", what := "establish higher standard than predominantly and consider area socioeconomic data", quote := "establish a higher standard than “predominantly”" },
+        { kind := .prohibition, who := "State agency", what := "require means test or records solely to demonstrate recipients are needy", quote := "State agencies may not, however, require" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.5», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.5», "a/3/i", some 4⟩, rules := [{ kind := .permission, who := "private applicant organization", what := "qualify via operating another Federal program requiring IRC tax-exempt status", quote := "operating another Federal program requiring tax-exempt" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.5», "a/3/ii", some 5⟩, rules := [{ kind := .permission, who := "private applicant organization", what := "qualify via IRS documentation recognizing IRC tax-exempt status", quote := "Possess documentation from the Internal Revenue" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.5», "a/3/iii", some 6⟩, rules := [{ kind := .permission, who := "private applicant organization", what := "qualify via automatic tax exemption for exclusive religious purposes under IRC", quote := "automatically tax exempt as “organized or" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.5», "a/3/iv", some 7⟩, rules := [{ kind := .duty, who := "applicant organization", what := "apply for IRC tax-exempt status and pursue compliance", cond := ["required to file application to obtain status"], quote := "have made application for recognition of" },
+        { kind := .duty, who := "participating organization", what := "immediately notify agency upon IRS denial of tax-exempt status", quote := "organization must immediately notify the State" },
+        { kind := .duty, who := "State agency or recipient agency", what := "terminate organization agreement and participation immediately upon notice of IRS denial", quote := "terminate the organization's agreement and participation" },
+        { kind := .duty, who := "State agency or recipient agency", what := "terminate organization participation if IRS documentation not forwarded within 180 days", exc := ["single extension not to exceed 90 days granted"], amt := "180 days", quote := "must terminate the organization's participation until" },
+        { kind := .power, who := "State agency or recipient agency", what := "grant single extension up to 90 days for delay beyond control", amt := "90 days", quote := "grant a single extension not to" },
+        { kind := .duty, who := "participating organization", what := "document compliance with IRS requirements and timely information provision", quote := "responsibility of the organization to document" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.5», "b", some 8⟩, rules := [{ kind := .duty, who := "State agency", what := "establish uniform Statewide recipient eligibility criteria and post publicly", refs := [⟨UsLaw.Cfr.T7.«s251.4», "l", some 28⟩], quote := "Each State agency must establish uniform" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.5», "b/1", some 9⟩, rules := [{ kind := .duty, who := "State agency", what := "ensure recipient eligibility criteria restrict foods to inadequate income households", quote := "ensure only households that need food" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.5», "b/2", some 10⟩, rules := [{ kind := .duty, who := "State agency", what := "include income standards with threshold between 185% and 300% poverty guidelines", amt := "185% to 300%", quote := "maximum income eligibility threshold at or" },
+        { kind := .power, who := "State agency", what := "propose alternative income standards above threshold subject to FNS approval", quote := "States may propose alternative income-based eligibility" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.5», "b/3", some 11⟩, rules := [{ kind := .duty, who := "State agency", what := "require household residence in service location at application and determination method", quote := "Include a requirement that the household" },
+        { kind := .prohibition, who := "State agency", what := "use length of residency, address, or identification documents as eligibility criterion", quote := "Length of residency, address, or identification" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.5», "c", some 12⟩, rules := [{ kind := .power, who := "State agency", what := "delegate food/fund distribution and agency selection/eligibility determinations", quote := "delegate to one or more eligible" },
+        { kind := .prohibition, who := "State agency", what := "delegate establishing organization or recipient eligibility criteria", refs := [⟨UsLaw.Cfr.T7.«s251.5», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s251.5», "b", some 8⟩], quote := "responsibility for establishing eligibility criteria for" },
+        { kind := .duty, who := "delegated recipient agency", what := "determine organization eligibility in accordance with part 251 and State plan", quote := "eligibility must be determined in accordance with" },
+        { kind := .duty, who := "State agency", what := "ensure USDA Foods and administrative funds are distributed under part 251", quote := "remain responsible for ensuring that USDA" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s251_6 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s251.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s251.6», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.6», "a/1", some 1⟩, rules := [{ kind := .duty, who := "State agency", what := "submit distribution plan designating agency responsible and address", refs := [⟨UsLaw.Cfr.T7.«s251.6», "a", some 0⟩], quote := "submit for approval by the appropriate" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.6», "a/2", some 2⟩, rules := [{ kind := .duty, who := "State agency", what := "submit distribution plan containing operation and administration plan", refs := [⟨UsLaw.Cfr.T7.«s251.6», "a", some 0⟩], quote := "submit for approval by the appropriate" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.6», "a/3", some 3⟩, rules := [{ kind := .duty, who := "State agency", what := "submit plan describing recipient agency eligibility standards", refs := [⟨UsLaw.Cfr.T7.«s251.6», "a", some 0⟩], quote := "submit for approval by the appropriate" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.6», "a/4", some 4⟩, rules := [{ kind := .duty, who := "State agency", what := "submit plan describing household eligibility criteria", refs := [⟨UsLaw.Cfr.T7.«s251.5», "b", some 8⟩, ⟨UsLaw.Cfr.T7.«s251.6», "a", some 0⟩], quote := "submit for approval by the appropriate" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.6», "a/5", some 5⟩, rules := [{ kind := .duty, who := "State agency", what := "submit plan of operation for Farm Projects", cond := ["State agency chooses Farm to Food Projects"], refs := [⟨UsLaw.Cfr.T7.«s251.13», "", none⟩, ⟨UsLaw.Cfr.T7.«s251.13», "e", some 17⟩], quote := "At the option of the State" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.6», "a/6", some 6⟩, rules := [{ kind := .duty, who := "State agency", what := "submit plan providing EFO input opportunity", refs := [⟨UsLaw.Cfr.T7.«s251.4», "h/4", some 24⟩], quote := "submit for approval by the appropriate" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.6», "b", some 7⟩, rules := [{ kind := .effect, who := "State plans", what := "permanent once approved", quote := "Once approved, State plans are permanent." },
+        { kind := .duty, who := "State agency", what := "submit plan amendments when necessary or requested", refs := [⟨UsLaw.Cfr.T7.«s251.6», "b", some 7⟩], quote := "State agencies must submit amendments to" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.6», "c", some 8⟩, rules := [{ kind := .duty, who := "State agency", what := "submit amendments necessary for operational changes or requested", refs := [⟨UsLaw.Cfr.T7.«s251.6», "c", some 8⟩], quote := "State agencies must submit amendments to" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s251_7 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s251.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s251.7», "a", some 0⟩, rules := [{ kind := .duty, who := "Department", what := "make annual commodity allocation adjustments on unemployment statistics", quote := "Department will make annual adjustments to" },
+        { kind := .effect, who := "adjusted allocations", what := "effective for entire fiscal year", refs := [⟨UsLaw.Cfr.T7.«s251.7», "a", some 0⟩], quote := "adjusted allocations will be effective for" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.7», "b", some 1⟩, rules := [{ kind := .duty, who := "Department", what := "make annual funds allocation adjustments on unemployment statistics", quote := "Department will make annual adjustments of" },
+        { kind := .effect, who := "adjusted funds allocations", what := "effective for fiscal year unless recovered, withheld, reallocated", refs := [⟨UsLaw.Cfr.T7.«s251.8», "f", some 22⟩], quote := "adjusted allocations will be effective for" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s251_8 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s251.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s251.8», "a", some 0⟩, rules := [{ kind := .duty, who := "Department", what := "distribute administrative funds based on funding formula", refs := [⟨UsLaw.Cfr.T7.«s251.3», "h", some 24⟩], quote := "shall, in any fiscal year, be" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.8», "b", some 1⟩, rules := [{ kind := .effect, who := "funds under section", what := "subject to uniform federal assistance regulations", quote := "shall be subject to the regulations" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.8», "c/1", some 3⟩, rules := [{ kind := .procedure, who := "Department", what := "make funds available by letters of credit", quote := "Funds under this section shall be" },
+        { kind := .duty, who := "State agency", what := "use received funds without delay", refs := [⟨UsLaw.Cfr.T7.«s251.8», "d", some 6⟩], quote := "State agency shall use any funds" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.8», "c/2", some 4⟩, rules := [{ kind := .duty, who := "FNS", what := "issue grant award and promptly make funds available", refs := [⟨UsLaw.Cfr.T7.«s251.2», "c", some 2⟩], quote := "FNS shall issue a grant award" },
+        { kind := .procedure, who := "FNS", what := "make funds available on an advance basis", refs := [⟨UsLaw.Cfr.T7.«s251.8», "f", some 22⟩], quote := "funds will be made available to" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.8», "c/3", some 5⟩, rules := [{ kind := .duty, who := "State agency", what := "return unobligated fiscal year funds to FNS", when := "within 30 days of demand", quote := "Each State agency shall return to" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.8», "d", some 6⟩, rules := [{ kind := .duty, who := "State and eligible recipient agencies", what := "ensure administrative funding needs of ERA receiving foods met", quote := "must ensure that the administrative funding" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.8», "e", some 7⟩, rules := [{ kind := .permission, who := "State and eligible recipient agencies", what := "use funds for direct food distribution expenses", refs := [⟨UsLaw.Cfr.T7.«s251.2», "", none⟩], quote := "may use funds made available under" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.8», "e/1/i", some 9⟩, rules := [{ kind := .effect, who := "direct expenses", what := "includes intrastate and earmarked interstate food transport costs", quote := "intrastate and interstate transport, storing, handling," }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.8», "e/1/ii", some 10⟩, rules := [{ kind := .effect, who := "direct expenses", what := "includes eligibility determination, verification, and documentation costs", quote := "Costs associated with determinations of eligibility," }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.8», "e/1/iii", some 11⟩, rules := [{ kind := .effect, who := "direct expenses", what := "includes food storage and preparation information costs", quote := "Costs of providing information to persons" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.8», "e/1/iv", some 12⟩, rules := [{ kind := .effect, who := "direct expenses", what := "includes costs of publishing distribution announcements", quote := "Costs involved in publishing announcements of" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.8», "e/1/v", some 13⟩, rules := [{ kind := .effect, who := "direct expenses", what := "includes recordkeeping, auditing, and administrative procedure costs", quote := "Costs of recordkeeping, auditing, and other" },
+        { kind := .permission, who := "State agency", what := "restrict allowable administrative costs for recipient agencies", refs := [⟨UsLaw.Cfr.T7.«s251.8», "e", some 7⟩], quote := "State agency may restrict the use" },
+        { kind := .duty, who := "State agency", what := "identify allowable expense types in agreements", cond := ["State agency restricts use of administrative funds"], quote := "specific types of expenses the State" },
+        { kind := .right, who := "eligible recipient agency", what := "be eligible for administrative funds", cond := ["agency entered into required agreement"], refs := [⟨UsLaw.Cfr.T7.«s251.2», "c", some 2⟩, ⟨UsLaw.Cfr.T7.«s251.8», "e", some 7⟩], quote := "In order to be eligible for" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.8», "e/4/i/A", some 18⟩, rules := [{ kind := .duty, who := "State agency", what := "provide pass-through administrative funds to emergency feeding organizations", amt := ">= 40%", refs := [⟨UsLaw.Cfr.T7.«s251.8», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s251.8», "e", some 7⟩], quote := "Provided by the State agency to" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.8», "e/4/i/B", some 19⟩, rules := [{ kind := .duty, who := "State agency", what := "expend pass-through funds directly for emergency feeding organizations", amt := ">= 40%", refs := [⟨UsLaw.Cfr.T7.«s251.8», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s251.8», "e", some 7⟩], quote := "Directly expended by the State agency" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.8», "e/4/ii", some 20⟩, rules := [{ kind := .prohibition, who := "State agency", what := "count funds for non-EFO recipient agencies toward pass-through", quote := "shall not count toward meeting the" },
+        { kind := .prohibition, who := "State agency", what := "charge eligible recipient agencies for USDA Foods", quote := "State agencies must not charge for" },
+        { kind := .duty, who := "Department", what := "recover or withhold and reallocate unused funds", cond := ["State agency unable to use funds"], quote := "Department shall recover or withhold and" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 18, some 19, some 20] }
+
+noncomputable def c_s251_9 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s251.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s251.9», "a", some 0⟩, rules := [{ kind := .duty, who := "State", what := "provide matching cash or in-kind contribution", refs := [⟨UsLaw.Cfr.T7.«s251.3», "e", some 21⟩, ⟨UsLaw.Cfr.T7.«s251.8», "", none⟩], quote := "State must provide a cash or" },
+        { kind := .exemption, who := "State agency", what := "matching pass-through administrative costs for EFOs", refs := [⟨UsLaw.Cfr.T7.«s251.8», "e/4", some 16⟩], quote := "State agency will not be required" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.9», "b", some 1⟩, rules := [{ kind := .exemption, who := "specified territories", what := "matching requirements if requirement under $200,000", amt := "< $200,000", refs := [⟨UsLaw.Usc.T48.«s1469a», "", none⟩, ⟨UsLaw.Cfr.T7.«s251.9», "a", some 0⟩], quote := "shall be exempt from the matching" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.9», "c", some 2⟩, rules := [{ kind := .duty, who := "State", what := "meet match from non-Federal sources", refs := [⟨UsLaw.Cfr.T7.«s251.9», "a", some 0⟩], quote := "States shall meet the requirements of" },
+        { kind := .prohibition, who := "State", what := "meet matching requirement with other Federal grant contributions", exc := ["provided by Federal statute"], refs := [⟨UsLaw.Cfr.T7.«s251.9», "c", some 2⟩], quote := "matching requirement shall not be met" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.9», "c/1", some 3⟩, rules := [{ kind := .definition, who := "allowable cash contribution", what := "cash outlay for specifically identifiable administrative cost", quote := "allowable cash contribution is any cash" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.9», "c/2/i", some 5⟩, rules := [{ kind := .definition, who := "allowable in-kind contributions", what := "non-cash outlays specifically identifiable with administrative costs", quote := "Allowable in-kind contributions are any" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.9», "c/2/ii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.9», "c/2/ii/A", some 7⟩, rules := [{ kind := .duty, who := "State", what := "meet past performance sustained period criterion", refs := [⟨UsLaw.Cfr.T7.«s251.9», "c/2/ii", some 6⟩], quote := "State has performed this type of" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.9», "c/2/ii/B", some 8⟩, rules := [{ kind := .duty, who := "State", what := "meet not previously performed on behalf criterion", refs := [⟨UsLaw.Cfr.T7.«s251.9», "c/2/ii", some 6⟩], quote := "function was not previously performed by" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.9», "c/2/ii/C", some 9⟩, rules := [{ kind := .duty, who := "State", what := "meet normal administrative performance responsibility criterion", refs := [⟨UsLaw.Cfr.T7.«s251.9», "c/2/ii", some 6⟩], quote := "State would normally perform the function" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.9», "d", some 10⟩, rules := [{ kind := .prohibition, who := "State", what := "assess fees for USDA Foods distribution", quote := "States shall not assess any fees" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.9», "e", some 11⟩, rules := [{ kind := .duty, who := "State agency", what := "identify matching contribution on Form FNS-667", refs := [⟨UsLaw.Cfr.T7.«s251.10», "b/1", some 7⟩], quote := "State agencies must identify their matching" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s251.9», "f", some 12⟩, rules := [{ kind := .duty, who := "Department", what := "suspend or disallow unmatched portion of Federal funds", cond := ["quarterly FNS-667 indicates match shortfall"], refs := [⟨UsLaw.Cfr.T7.«s251.9», "a", some 0⟩], quote := "Department shall suspend or disallow the" },
+        { kind := .power, who := "FNS", what := "disallow unmatched portion of Federal funds", cond := ["final FNS-667 confirms match unmet"], refs := [⟨UsLaw.Cfr.T7.«s251.9», "a", some 0⟩], quote := "unmatched portion of Federal funds subject" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s252_1 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s252.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s252.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "FNS", what := "program for agreements with food processors to process and distribute donated food", quote := "provides a program whereby the Food" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.1», "b", some 1⟩, rules := [{ kind := .other, who := "§", what := "terms under which processors enter agreements with FNS and minimum requirements", quote := "The terms and conditions set forth" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.1», "c", some 2⟩, rules := [{ kind := .right, who := "Recipient agencies", what := "participate in NCP Program to extent of eligibility to receive food", quote := "Recipient agencies shall be eligible to" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s252_2 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s252.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s252.2», "", none⟩, rules := [{ kind := .definition, who := "terms used in this part", what := "defined in §§ 250.3 and 251.3 unless set forth herein", refs := [⟨UsLaw.Cfr.T7.«s250.3», "", none⟩, ⟨UsLaw.Cfr.T7.«s251.3», "", none⟩], quote := "have the meanings ascribed to them" },
+        { kind := .definition, who := "Agreement value of the donated commodity", what := "price assigned by Department reflecting current acquisition, transportation, processing costs", quote := "Agreement value of the donated commodity" },
+        { kind := .definition, who := "Distributing agencies", what := "agencies contracting with Department for food distribution, including FNS for NCP", quote := "Distributing agencies means State, Federal or" },
+        { kind := .definition, who := "Donated food value return system", what := "system used by processor or distributor to reduce end product price", quote := "Donated food value return system means" },
+        { kind := .definition, who := "NCP Program", what := "program where FNS and private processors contract to process donated food", quote := "NCP Program means a program under" },
+        { kind := .definition, who := "Recipient agency", what := "specified recipient organizations, camps, schools, welfare agencies, and feeding organizations", quote := "Recipient agency means disaster organizations," },
+        { kind := .definition, who := "Refund", what := "credit or check issued to distributor or check to recipient agency", quote := "Refund means (1) a credit or" },
+        { kind := .definition, who := "Substitution", what := "replacement of donated food with like commercial food or concentrated skim milk", quote := "Substitution means (1) the replacement" }] }],
+    worded := [none] }
+
+noncomputable def c_s252_3 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s252.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s252.3», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "designate commodities available under NCP Program", quote := "The Secretary will designate those commodities" },
+        { kind := .effect, who := "commodities", what := "available under NCP only if made available without charge or credit", quote := "Only commodities made available without charge" },
+        { kind := .duty, who := "FNS", what := "act as distributing and contracting agency under NCP Program", quote := "FNS will act as the distributing" },
+        { kind := .duty, who := "Department", what := "pay costs for delivering donated commodities to participating processors", quote := "The Department will pay costs for" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.3», "b", some 1⟩, rules := [{ kind := .duty, who := "FNS", what := "determine if ordered food quantities are consistent with processor ability/performance", quote := "FNS will determine whether the quantities" },
+        { kind := .duty, who := "FNS", what := "request donated food from CCC upon approving order quantities", cond := ["quantities are appropriate"], quote := "FNS will request from CCC the" },
+        { kind := .effect, who := "commodities", what := "title transfers to FNS upon acceptance by processor", quote := "title to these commodities transfers to" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.3», "b/1", some 2⟩, rules := [{ kind := .effect, who := "commodities", what := "recipient agency takes title upon distribution in processed form", quote := "recipient agency takes title" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.3», "b/2", some 3⟩, rules := [{ kind := .effect, who := "commodities", what := "FNS title terminates when disposed of as damaged or out-of-condition", quote := "disposed of because they are damaged" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.3», "b/3", some 4⟩, rules := [{ kind := .effect, who := "commodities", what := "title transfers to processor upon agreement termination", quote := "Title is transferred to the NCP" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.3», "c", some 5⟩, rules := [{ kind := .effect, who := "substituted food", what := "title transfers to FNS upon initiation of end product processing", refs := [⟨UsLaw.Cfr.T7.«s252.4», "c/7", some 17⟩], quote := "title to the substituted food shall" },
+        { kind := .effect, who := "donated food", what := "title transfers to processor at initiation of processing", exc := ["substitution replaces missing or out-of-condition food"], quote := "Title to the equivalent amount of" },
+        { kind := .duty, who := "processor", what := "use substituted food in accordance with this part", when := "after title has transferred", quote := "the processor shall use the substituted" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.3», "d", some 6⟩, rules := [{ kind := .duty, who := "FNS", what := "monitor food processor inventory to ensure lowest cost-efficient level", quote := "FNS will monitor the inventory of" },
+        { kind := .prohibition, who := "processor", what := "hold inventory exceeding six-month supply without specific FNS approval", exc := ["higher level approved by FNS"], quote := "In no event shall a processor" },
+        { kind := .prohibition, who := "processor", what := "request more donated food than processor can accept and store", quote := "Under no circumstances should the amount" },
+        { kind := .duty, who := "FNS", what := "withhold further distribution to processor exceeding inventory limits until reduced", cond := ["inventory exceeds limits"], quote := "FNS will make no further distribution" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.3», "e", some 7⟩, rules := [{ kind := .duty, who := "FNS", what := "register eligible recipient agencies upon request", quote := "FNS will register, upon request" },
+        { kind := .duty, who := "FNS", what := "make available listing of registered eligible recipient agencies to processors", quote := "FNS will make available to food" },
+        { kind := .duty, who := "Department", what := "charge fee for additional listings commensurate with user fee policy", cond := ["processor desires additional listings"], quote := "charged a fee for the listing" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s252_4 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s252.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "a", some 0⟩, rules := [{ kind := .right, who := "any food processor", what := "apply for participation in the NCP Program", quote := "eligible to apply for participation in" },
+        { kind := .permission, who := "any food processor", what := "file agreement applications with FNS at any time", quote := "Agreement applications may be filed with" },
+        { kind := .duty, who := "FNS", what := "accept or reject food processor applications within 30 days", exc := ["FNS extends period for information"], quote := "accept or reject the application of each" },
+        { kind := .power, who := "FNS", what := "extend application determination period if more information is needed", quote := "extend such period if it needs" },
+        { kind := .duty, who := "FNS", what := "consider specified matters when determining application acceptance", refs := [⟨UsLaw.Cfr.T7.«s252.4», "a", some 0⟩], quote := "shall take into consideration at least" },
+        { kind := .duty, who := "processors", what := "demonstrate ability to sell end products by supporting documentation", quote := "must demonstrate their ability to sell" },
+        { kind := .power, who := "FNS", what := "make final determination based on all available documentation", quote := "will make a final determination based" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "b", some 1⟩, rules := [{ kind := .duty, who := "FNS", what := "enter into agreement with applicant food processor", when := "upon approval of application", quote := "shall enter into an agreement with" },
+        { kind := .effect, who := "NCP Program agreements", what := "terminate on June 30th following agreement approval date", quote := "will terminate on the June 30th" },
+        { kind := .power, who := "FNS", what := "extend processing contracts for two 1-year periods", cond := ["changed information updated before extension granted"], refs := [⟨UsLaw.Cfr.T7.«s252.4», "c/1", some 3⟩, ⟨UsLaw.Cfr.T7.«s252.4», "c/5", some 15⟩], quote := "extend processing contracts for two 1-year" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c", some 2⟩, rules := [{ kind := .permission, who := "participating processor", what := "sell end product containing donated food to recipient agency", quote := "may sell to any eligible recipient" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c/1", some 3⟩, rules := [{ kind := .duty, who := "processor", what := "submit end product data schedules to FNS", refs := [⟨UsLaw.Cfr.T7.«s252.4», "c/1", some 3⟩], quote := "shall submit to FNS end product" },
+        { kind := .power, who := "FNS", what := "permit processors to specify quantity without identifying ingredients", quote := "may permit processors to specify the" },
+        { kind := .duty, who := "processor", what := "provide pricing information and explanation on data schedule", quote := "data schedule shall provide pricing information" },
+        { kind := .effect, who := "end product data schedule", what := "is part of the NCP agreement", quote := "schedule shall be made a part" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c/2", some 4⟩, rules := [{ kind := .duty, who := "processor", what := "use agreement value of donated food assigned by Department", quote := "shall use the agreement value of" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c/3", some 5⟩, rules := [{ kind := .duty, who := "processor", what := "demonstrate internal controls preventing duplicate sales reporting", quote := "shall demonstrate to the satisfaction of" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c/4", some 6⟩, rules := [{ kind := .duty, who := "processor", what := "use selling method ensuring end product price is reduced", quote := "shall use a method of selling" },
+        { kind := .duty, who := "processor", what := "select donated food value return systems subject to approval", quote := "shall select one or more of" },
+        { kind := .duty, who := "processor", what := "provide pricing information summaries to recipient agencies", when := "as soon as possible after approval", quote := "shall provide pricing information summaries to" },
+        { kind := .duty, who := "processor", what := "provide updated pricing information 30 days prior to change", cond := ["pricing information changes during contract"], quote := "shall provide updated pricing information to" },
+        { kind := .duty, who := "processor", what := "reduce inventory only by amount of discount or refund", quote := "shall reduce his inventory only by" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c/4/i", some 7⟩, rules := [{ kind := .definition, who := "direct sale", what := "sale by processor directly to eligible recipient agency", quote := "A direct sale is a sale" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c/4/i/A", some 8⟩, rules := [{ kind := .duty, who := "processor", what := "invoice recipient agency at net case price reflecting discount", when := "recipient agency pays processor directly", quote := "shall invoice the recipient agency at" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c/4/i/B", some 9⟩, rules := [{ kind := .duty, who := "processor", what := "invoice recipient agency for commercial gross price of product", quote := "shall invoice the recipient agency for" },
+        { kind := .duty, who := "recipient agency", what := "submit refund application to processor within 30 days", exc := ["purchases 25 dollars or less quarterly"], amt := "$25 or less", quote := "shall submit a refund application to" },
+        { kind := .permission, who := "recipient agency", what := "submit refund applications to single processor quarterly", cond := ["total anticipated refund is 25 dollars or less"], amt := "$25 or less", quote := "may submit refund applications to a" },
+        { kind := .duty, who := "processor", what := "pay refund directly to recipient agency within 30 days", exc := ["grouped quarterly when 25 dollars or less"], refs := [⟨UsLaw.Cfr.T7.«s252.4», "c/4/i/B", some 9⟩], quote := "shall pay directly to the eligible" },
+        { kind := .permission, who := "processor", what := "group refund applications for recipient agency quarterly", cond := ["total anticipated refund is 25 dollars or less"], amt := "$25 or less", quote := "may group together refund applications for" },
+        { kind := .prohibition, who := "processor", what := "accept refund applications later than 60 days post-agreement", quote := "In no event shall refund applications" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c/4/ii", some 10⟩, rules := [{ kind := .definition, who := "indirect sale", what := "sale by processor through distributor to recipient agency", quote := "An indirect sale is a sale" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c/4/ii/A", some 11⟩, rules := [{ kind := .duty, who := "processor", what := "invoice recipient agencies directly at net case price", when := "selling through distributor with dual billing", quote := "processor shall invoice the recipient agencies" },
+        { kind := .duty, who := "processor", what := "ensure distributor bills only for handling and delivery services", when := "selling through distributor with dual billing", quote := "processor shall ensure that the distributor" },
+        { kind := .duty, who := "processor", what := "maintain delivery and billing invoices substantiating quantity and price", when := "selling through distributor with dual billing", quote := "processor shall maintain delivery and/or billing" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c/4/ii/B", some 12⟩, rules := [{ kind := .duty, who := "processor", what := "provide refunds to distributor and ensure distributor provides discounts", when := "selling through distributor without dual billing", quote := "processors shall provide refunds to the" },
+        { kind := .duty, who := "processor", what := "sell end products to distributor at commercial gross price", when := "selling through distributor without dual billing", quote := "shall sell end products to a" },
+        { kind := .duty, who := "processor", what := "reflect value of commodities on invoice", when := "selling through distributor without dual billing", quote := "processor's invoice shall reflect the value" },
+        { kind := .duty, who := "processor", what := "ensure distributor submits refund application within 30 days", when := "selling through distributor without dual billing", quote := "ensure that the distributor submits a" },
+        { kind := .duty, who := "processor", what := "ensure distributor refund application includes documentation of eligible purchases", when := "selling through distributor without dual billing", quote := "ensure that the refund application includes" },
+        { kind := .duty, who := "processor", what := "issue payment directly to distributor within 30 days", when := "within 30 days of refund application", quote := "shall issue payment directly to the" },
+        { kind := .prohibition, who := "processor", what := "accept refund applications later than 60 days post-agreement", when := "selling through distributor without dual billing", quote := "In no event shall refund applications" },
+        { kind := .duty, who := "processor", what := "verify sample of discount sales at 95 percent confidence", when := "at the end of each quarter", quote := "shall verify a statistically valid sample" },
+        { kind := .duty, who := "processor", what := "verify sales were to eligible agencies and passed through", when := "selling through distributor without dual billing", quote := "Processors shall verify that sales were" },
+        { kind := .duty, who := "processor", what := "report invalid or inaccurate sales to FNS within 60 days", when := "within 60 days after quarter close", quote := "shall report to FNS the level" },
+        { kind := .duty, who := "processor", what := "submit corrective action plan to FNS with quarterly report", when := "at time report is submitted", quote := "shall submit to FNS a corrective" },
+        { kind := .duty, who := "processor", what := "adjust performance reports to reflect identified invalid sales", when := "selling through distributor without dual billing", quote := "shall adjust performance reports to reflect" },
+        { kind := .power, who := "FNS", what := "assert claim against processor for unpassed value or improper distribution", refs := [⟨UsLaw.Cfr.T7.«s252.4», "c/4/ii/B", some 12⟩], quote := "FNS may assert a claim against" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c/4/ii/C", some 13⟩, rules := [{ kind := .duty, who := "processor", what := "sell end products to distributors at commercial gross price", when := "selling under refund system", quote := "processors shall sell end products to" },
+        { kind := .duty, who := "distributor", what := "sell end products to recipient agencies at commercial gross price", when := "selling under refund system", quote := "Distributors shall sell end products to" },
+        { kind := .duty, who := "processor", what := "ensure processor and distributor invoices identify agreement discount", when := "selling under refund system", quote := "Processors shall ensure that their invoices" },
+        { kind := .duty, who := "recipient agency", what := "submit refund applications to processors within 30 days", when := "within 30 days of receipt", quote := "Recipient agencies shall submit refund applications" },
+        { kind := .duty, who := "processor", what := "compute and pay refund directly to recipient agency", when := "within 30 days of refund application", quote := "shall compute the amount and issue" },
+        { kind := .prohibition, who := "processor", what := "accept refund applications later than 60 days post-agreement", when := "selling through distributor with refund", quote := "In no event shall refund applications" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c/4/iii", some 14⟩, rules := [{ kind := .permission, who := "processor", what := "submit proposed alternative value pass-through system to FNS", quote := "Processors may submit to FNS for" },
+        { kind := .duty, who := "processor", what := "comply with sales verification requirements for approved alternative systems", refs := [⟨UsLaw.Cfr.T7.«s252.4», "c/4/ii/B", some 12⟩], quote := "must comply with the sales verification" },
+        { kind := .duty, who := "FNS", what := "notify States where alternative system will be used", when := "if an alternative system is approved", quote := "FNS will notify the States in" },
+        { kind := .power, who := "Department", what := "inspect and review all pertinent records under VPT systems", quote := "Department retains the authority to inspect" },
+        { kind := .power, who := "FNS", what := "deny approval of labor-intensive alternative VPT systems", refs := [⟨UsLaw.Cfr.T7.«s252.4», "c/4", some 6⟩], quote := "reserves the right to deny approval" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c/5", some 15⟩, rules := [{ kind := .duty, who := "processor", what := "furnish performance supply and surety bond or letter of credit", when := "prior to ordering donated food", refs := [⟨UsLaw.Cfr.T7.«s252.4», "c/5", some 15⟩], quote := "processor shall furnish to FNS prior" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c/6", some 16⟩, rules := [{ kind := .duty, who := "processor", what := "draw down inventory only for donated food used", quote := "processor shall draw down inventory only" },
+        { kind := .duty, who := "processor", what := "draw down nonfat dry milk inventory based on solids content", when := "concentrated skim milk is substituted", quote := "draw down donated nonfat dry milk" },
+        { kind := .duty, who := "processor", what := "physically contain 100 percent of donated food in products", quote := "Processors shall ensure that an amount" },
+        { kind := .duty, who := "processor", what := "obtain additional commodities for production loss from non-donated food", quote := "Additional commodities required to account for" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c/7/i", some 18⟩, rules := [{ kind := .prohibition, who := "processor", what := "substitute foods other than listed or FNS-approved foods", refs := [⟨UsLaw.Cfr.T7.«s252.2», "", none⟩, ⟨UsLaw.Cfr.T7.«s252.4», "c/7/i/A", some 19⟩], quote := "Only butter, cheese, corn grits, cornmeal" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c/7/i/A", some 19⟩, rules := [{ kind := .permission, who := "processor", what := "request FNS approval to substitute commercial foods in writing", refs := [⟨UsLaw.Cfr.T7.«s252.4», "c/7/i", some 18⟩, ⟨UsLaw.Cfr.T7.«s252.4», "c/7", some 17⟩], quote := "Processors may request approval to substitute" },
+        { kind := .duty, who := "FNS", what := "notify processor in writing of substitution authorization", quote := "FNS will notify the processor in" },
+        { kind := .effect, who := "FNS substitution authorization", what := "applies for duration of current contracts under this section", refs := [⟨UsLaw.Cfr.T7.«s252.4», "", none⟩], quote := "authorization shall apply for the duration" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c/7/i/B", some 20⟩, rules := [{ kind := .duty, who := "processor", what := "maintain records substantiating commercial food acquisitions and disposition", quote := "processor shall maintain records to substantiate" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c/7/i/C", some 21⟩, rules := [{ kind := .duty, who := "FNS", what := "withhold deliveries of donated food from specified reducing processors", quote := "FNS shall withhold deliveries of donated" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c/7/ii", some 22⟩, rules := [{ kind := .duty, who := "processor", what := "include specified addendum when requesting concentrated skim milk substitution", refs := [⟨UsLaw.Cfr.T7.«s252.4», "c/7/i/A", some 19⟩, ⟨UsLaw.Cfr.T7.«s252.4», "c/7/ii/A", some 23⟩, ⟨UsLaw.Cfr.T7.«s252.4», "c/7/ii/B", some 24⟩, ⟨UsLaw.Cfr.T7.«s252.4», "c/7/ii/C", some 28⟩, ⟨UsLaw.Cfr.T7.«s252.4», "c/7/ii/D", some 29⟩, ⟨UsLaw.Cfr.T7.«s252.4», "c/7/ii/E", some 30⟩], quote := "an addendum must be added to" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c/7/ii/A", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c/7/ii/B", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c/7/ii/B/1", some 25⟩, rules := [{ kind := .definition, who := "weight ratio", what := "weight of concentrated skim milk equaling one pound nonfat dry milk", quote := "weight ratio is the weight of" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c/7/ii/B/2", some 26⟩, rules := [{ kind := .effect, who := "nonfat dry milk", what := "deemed to contain 96.5 percent milk solids", quote := "nonfat dry milk shall be considered" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c/7/ii/B/3", some 27⟩, rules := [{ kind := .duty, who := "processor", what := "specify separate weight ratio for each milk concentration", cond := ["more than one concentration used"], quote := "separate weight ratio must be specified" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c/7/ii/C", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c/7/ii/D", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c/7/ii/E", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c/7/iii", some 31⟩, rules := [{ kind := .prohibition, who := "processor", what := "substitute solely to sell or dispose in commercial channels", quote := "Substitution must not be made solely" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c/8", some 32⟩, rules := [{ kind := .effect, who := "processor", what := "is liable for all donated food provided under agreement", quote := "processor shall be liable for all" },
+        { kind := .duty, who := "processor", what := "report loss or damage to donated food immediately", quote := "shall immediately report to FNS any" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c/9", some 33⟩, rules := [{ kind := .duty, who := "processor", what := "submit monthly performance reports reflecting sales and delivery", quote := "processor shall submit to FNS monthly" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c/9/i", some 34⟩, rules := [{ kind := .duty, who := "processor", what := "postmark monthly report by last day of following month", refs := [⟨UsLaw.Cfr.T7.«s252.4», "c/9/i/A", some 35⟩, ⟨UsLaw.Cfr.T7.«s252.4», "c/9/i/B", some 36⟩, ⟨UsLaw.Cfr.T7.«s252.4», "c/9/i/C", some 37⟩, ⟨UsLaw.Cfr.T7.«s252.4», "c/9/i/D", some 38⟩, ⟨UsLaw.Cfr.T7.«s252.4», "c/9/i/E", some 39⟩, ⟨UsLaw.Cfr.T7.«s252.4», "c/9/i/F", some 40⟩, ⟨UsLaw.Cfr.T7.«s252.4», "c/9/i/G", some 41⟩, ⟨UsLaw.Cfr.T7.«s252.4», "c/9/i/H", some 42⟩], quote := "report is postmarked no later than" },
+        { kind := .duty, who := "processor", what := "identify month of delivery for each sale reported", quote := "processor shall identify the month of" },
+        { kind := .permission, who := "processor", what := "include sale and delivery for prior month on report", quote := "prior month may be included on" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c/9/i/A", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c/9/i/B", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c/9/i/C", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c/9/i/D", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c/9/i/E", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c/9/i/F", some 40⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c/9/i/G", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c/9/i/H", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c/9/ii", some 43⟩, rules := [{ kind := .duty, who := "processor", what := "report additional information when substituting concentrated skim milk", refs := [⟨UsLaw.Cfr.T7.«s252.4», "c/9/i", some 34⟩, ⟨UsLaw.Cfr.T7.«s252.4», "c/9/ii/A", some 44⟩, ⟨UsLaw.Cfr.T7.«s252.4», "c/9/ii/B", some 45⟩], quote := "shall report the following information for" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c/9/ii/A", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c/9/ii/B", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c/9/iii", some 46⟩, rules := [{ kind := .right, who := "processor", what := "adjust NCP sales for any month during 90-day reconciliation", when := "at end of each agreement period", quote := "final 90 day reconciliation period in" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c/10", some 47⟩, rules := [{ kind := .duty, who := "processor", what := "maintain complete and accurate records of donated food inventory", quote := "processor shall maintain complete and accurate" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c/10/i", some 48⟩, rules := [{ kind := .duty, who := "processor", what := "keep production, loadout, shipping, and billing records", quote := "processor shall keep production records, formulae" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c/10/ii", some 49⟩, rules := [{ kind := .duty, who := "processor", what := "document reported sales were to eligible agencies at discount", refs := [⟨UsLaw.Cfr.T7.«s252.4», "c/9", some 33⟩], quote := "processor shall document that sales reported" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c/10/iii", some 50⟩, rules := [{ kind := .duty, who := "processor", what := "maintain records permitting accurate determination of commingled inventory", quote := "processor shall maintain records which will" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c/10/iv", some 51⟩, rules := [{ kind := .duty, who := "processor", what := "make pertinent records available to FNS and GAO", quote := "make all pertinent records available for" },
+        { kind := .duty, who := "processor", what := "retain all records for three years from fiscal year close", quote := "records must be retained for a" },
+        { kind := .duty, who := "processor", what := "retain records longer for audit resolution or litigation", cond := ["required for audit or litigation resolution"], quote := "Longer retention may be required for" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c/11", some 52⟩, rules := [{ kind := .duty, who := "processor", what := "obtain Federal acceptance service grading upon FNS request", quote := "shall obtain, upon FNS request, Federal" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c/12", some 53⟩, rules := [{ kind := .duty, who := "processor", what := "indemnify FNS and recipient agencies against third-party claims", quote := "shall indemnify and save FNS and" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c/13", some 54⟩, rules := [{ kind := .effect, who := "processor", what := "is liable for payment for uncommitted food inventory", when := "at agreement termination", quote := "processor shall be liable for payment" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c/13/i", some 55⟩, rules := [{ kind := .duty, who := "processor", what := "pay FNS highest specified valuation plus expenses upon fault termination", quote := "processor shall pay FNS an amount" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c/13/ii", some 56⟩, rules := [{ kind := .duty, who := "processor", what := "pay FNS highest specified valuation upon no-fault termination", exc := ["FNS and processor mutually agree on another value"], quote := "processor shall pay FNS an amount" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c/14", some 57⟩, rules := [{ kind := .prohibition, who := "processor", what := "assign processing contract or subcontract without FNS written consent", quote := "processor shall not assign the processing" },
+        { kind := .duty, who := "subcontractor", what := "become party to contract and conform to contract conditions", quote := "subcontractor shall be required to become" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c/15", some 58⟩, rules := [{ kind := .duty, who := "processor", what := "comply fully with agreement and relevant Federal regulations", quote := "processor shall comply fully with the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c/16", some 59⟩, rules := [{ kind := .duty, who := "processor", what := "label end products per 250.15(j) and specified appendices", quote := "processor shall label end products in" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c/17", some 60⟩, rules := [{ kind := .duty, who := "processor", what := "return container and by-product proceeds to FNS", quote := "shall return to FNS any funds" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c/18", some 61⟩, rules := [{ kind := .duty, who := "processor", what := "obtain annual independent CPA audit", cond := ["processor receives more than $250,000 in donated food"], amt := ">$250,000", quote := "processor shall obtain an independent audit" },
+        { kind := .duty, who := "processor", what := "obtain biennial independent CPA audit", cond := ["processor receives $75,000 to $250,000 in donated food"], amt := "$75,000-$250,000", quote := "obtain an independent audit conducted by" },
+        { kind := .duty, who := "processor", what := "obtain triennial independent CPA audit", cond := ["processor receives less than $75,000 in donated food"], amt := "<$75,000", quote := "obtain an independent audit conducted by" },
+        { kind := .duty, who := "processor", what := "move to two-year audit cycle upon reaching $75,000", cond := ["processor was in three-year audit cycle"], amt := "$75,000", quote := "shall move into the two year" },
+        { kind := .effect, who := "processor", what := "is subject to additional OIG audits upon FNS request", cond := ["Department determines audit unacceptable or deficient"], quote := "shall be subject to additional audits" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c/18/i", some 62⟩, rules := [{ kind := .procedure, who := "auditor", what := "conduct audits per Standards for Audit and FNS Guide", quote := "Audits shall be conducted in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c/18/ii", some 63⟩, rules := [{ kind := .duty, who := "processor", what := "bear costs of independent audits", quote := "costs of the audits shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c/18/iii", some 64⟩, rules := [{ kind := .duty, who := "processor", what := "submit audit findings to FNS", quote := "Audit findings shall be submitted by" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.4», "c/18/iv", some 65⟩, rules := [{ kind := .effect, who := "processor", what := "ineligible for processing contracts until required audit conducted", cond := ["noncompliant with audit requirement"], quote := "render the processor ineligible to enter" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65] }
+
+noncomputable def c_s252_5 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s252.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s252.5», "a", some 0⟩, rules := [{ kind := .permission, who := "Recipient agencies", what := "register with FNS to participate in NCP Program", cond := ["approved agreements with State distributing agencies"], quote := "may register with FNS on an" },
+        { kind := .duty, who := "FNS", what := "provide recipient agencies with registration forms", when := "upon request", quote := "FNS will provide recipient agencies" },
+        { kind := .duty, who := "Recipient agencies", what := "notify FNS when no longer eligible", quote := "shall notify FNS when they are" },
+        { kind := .effect, who := "Recipient agencies", what := "subject to claim action", cond := ["failure to notify FNS"], quote := "Failure to notify FNS shall result" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.5», "b", some 1⟩, rules := [{ kind := .duty, who := "Each recipient agency", what := "maintain accurate and complete records", quote := "shall maintain accurate and complete records" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.5», "c", some 2⟩, rules := [{ kind := .duty, who := "recipient agency", what := "submit refund application to processor within 30 days", exc := ["quarterly submission for 25 dollars or less"], refs := [⟨UsLaw.Cfr.T7.«s252.5», "c", some 2⟩], quote := "shall submit a refund application supplied" },
+        { kind := .permission, who := "recipient agencies", what := "submit refund applications quarterly to a single processor", cond := ["anticipated refund is 25 dollars or less"], amt := "$25 or less", quote := "may submit refund applications to a" },
+        { kind := .duty, who := "Recipient agencies", what := "designate refund payments for food service department", quote := "must insure that any funds received" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.5», "d", some 3⟩, rules := [{ kind := .duty, who := "each recipient agency", what := "cooperate in verification of end product sales", cond := ["requested by FNS"], quote := "shall cooperate in the verification of" },
+        { kind := .effect, who := "recipient agency", what := "subject to requests to verify purchases and discounts", quote := "may be requested to verify actual" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s252_6 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s252.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s252.6», "a", some 0⟩, rules := [{ kind := .duty, who := "FNS", what := "require processor pay value of donated food", cond := ["processor improperly distributes or causes loss"], quote := "FNS shall require the processor to" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.6», "b", some 1⟩, rules := [{ kind := .duty, who := "processor or recipient agency", what := "dispose of unfit food per Department instructions", quote := "shall be disposed of in accordance" },
+        { kind := .duty, who := "Department", what := "instruct unfit food be sold with net proceeds remitted", quote := "instruction shall direct that unfit donated" },
+        { kind := .duty, who := "processor", what := "pay expenses incurred for unfit donated food", cond := ["Department or health officials require destruction"], quote := "processor shall pay for any expenses" },
+        { kind := .power, who := "Department", what := "repossess damaged or out-of-condition donated food", quote := "Department may, in any event, repossess" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.6», "c", some 2⟩, rules := [{ kind := .power, who := "FNS", what := "conduct verification of processor reported sales", quote := "FNS may conduct a verification of" },
+        { kind := .power, who := "FNS", what := "assert claim against processor", cond := ["value not passed on or improper distribution"], quote := "FNS may assert a claim against" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.6», "d", some 3⟩, rules := [{ kind := .power, who := "Department", what := "disqualify noncomplying processor or recipient agency", quote := "may, at the discretion of the" },
+        { kind := .power, who := "Department", what := "reinstate disqualified processor or recipient agency", quote := "Reinstatement may be made at the" },
+        { kind := .effect, who := "Department", what := "retention of other actions including Federal criminal prosecution", quote := "Disqualification shall not prevent the Department" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s252.6», "e", some 4⟩, rules := [{ kind := .penalty, who := "Whoever", what := "subject to Federal criminal prosecution", cond := ["embezzling or misusing donated commodities or funds"], refs := [⟨UsLaw.Usc.T42.«s1760», "g", some 28⟩, ⟨UsLaw.Usc.T7.«s612c», "", none⟩], quote := "shall be subject to Federal criminal" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s252_7 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s252.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s252.7», "", none⟩, rules := [{ kind := .effect, who := "OMB", what := "approves information collection under control number 0584-0325", quote := "have been approved by the Office" }] }],
+    worded := [none] }
+
+noncomputable def c_s253_1 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s253.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s253.1», "", none⟩, rules := [{ kind := .purpose, who := "Department", what := "describes terms for distributing USDA Foods on reservations", quote := "This part describes the terms and" }] }],
+    worded := [none] }
+
+noncomputable def c_s253_10 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s253.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s253.10», "a", some 0⟩, rules := [{ kind := .duty, who := "State agency", what := "control, account for, and issue foods", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.10», "b", some 1⟩, rules := [{ kind := .duty, who := "State agency", what := "maintain inventory and develop monitoring procedure", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.10», "c", some 2⟩, rules := [{ kind := .duty, who := "State agency", what := "ensure USDA Foods stored per regulations", refs := [⟨UsLaw.Cfr.T7.«s250.12», "", none⟩, ⟨UsLaw.Cfr.T7.«s250.14», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.10», "d", some 3⟩, rules := [{ kind := .prohibition, who := "State agency", what := "distribute USDA Foods to ineligible households", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.10», "d/1", some 4⟩, rules := [{ kind := .duty, who := "State agency", what := "notify certified households of site details", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.10», "d/2", some 5⟩, rules := [{ kind := .duty, who := "State agency", what := "maintain adequate supply at distribution sites", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.10», "d/3", some 6⟩, rules := [{ kind := .duty, who := "State agency", what := "locate sufficient sites by population density", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.10», "d/4", some 7⟩, rules := [{ kind := .duty, who := "State agency", what := "maintain sufficient distribution days and hours", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.10», "d/5", some 8⟩, rules := [{ kind := .duty, who := "State agency", what := "advise households they may refuse foods", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.10», "d/6", some 9⟩, rules := [{ kind := .duty, who := "State agency", what := "provide emergency issuance for expedited service", refs := [⟨UsLaw.Cfr.T7.«s253.7», "a/9", some 18⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.10», "d/7", some 10⟩, rules := [{ kind := .duty, who := "State agency", what := "identify eligible households prior to issuance", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.10», "d/8", some 11⟩, rules := [{ kind := .duty, who := "State agency", what := "obtain signatures and record issue dates", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.10», "d/9", some 12⟩, rules := [{ kind := .duty, who := "State agency", what := "display posters advising consumption-level acceptance", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.10», "d/10", some 13⟩, rules := [{ kind := .duty, who := "State agency", what := "keep complete and current inventory records", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.10», "d/11", some 14⟩, rules := [{ kind := .duty, who := "State agency", what := "display food list for preference indication", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.10», "e", some 15⟩, rules := [{ kind := .duty, who := "State agencies", what := "obtain restitution for improper distribution or loss", refs := [⟨UsLaw.Cfr.T7.«s250.16», "", none⟩, ⟨UsLaw.Cfr.T7.«s250.17», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.10», "f", some 16⟩, rules := [{ kind := .duty, who := "State agency", what := "notify regional office of damaged foods", refs := [⟨UsLaw.Cfr.T7.«s250.15», "", none⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s253_11 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s253.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s253.11», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.11», "a/1", some 1⟩, rules := [{ kind := .effect, who := "FNS", what := "allocate 65 percent of funds by participant share", when := "each fiscal year", refs := [⟨UsLaw.Cfr.T7.«s253.11», "a", some 0⟩], quote := "65 percent of all administrative funds" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.11», "a/2", some 2⟩, rules := [{ kind := .effect, who := "FNS", what := "allocate 35 percent of funds by agency share", when := "each fiscal year", refs := [⟨UsLaw.Cfr.T7.«s253.11», "a", some 0⟩], quote := "35 percent of all administrative funds" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.11», "b", some 3⟩, rules := [{ kind := .duty, who := "State agencies", what := "submit proposed budget reflecting planned costs to FNSRO", when := "prior to receiving administrative funds", quote := "State agencies must submit a proposed" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.11», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.11», "c/1", some 5⟩, rules := [{ kind := .duty, who := "each State agency", what := "contribute 20 percent of total approved costs", exc := ["Federal administrative funding approved higher"], amt := "20 percent", refs := [⟨UsLaw.Cfr.T7.«s253.11», "c/2", some 10⟩], quote := "each State agency must contribute 20" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.11», "c/1/i", some 6⟩, rules := [{ kind := .duty, who := "State agencies", what := "ensure matching contributions are verifiable", refs := [⟨UsLaw.Cfr.T7.«s253.11», "c/1", some 5⟩], quote := "Be verifiable" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.11», "c/1/ii", some 7⟩, rules := [{ kind := .duty, who := "State agencies", what := "ensure contributions are necessary and reasonable", refs := [⟨UsLaw.Cfr.T7.«s253.11», "c/1", some 5⟩], quote := "Be necessary and reasonable to accomplish" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.11», "c/1/iii", some 8⟩, rules := [{ kind := .duty, who := "State agencies", what := "ensure contributions are allowable under part 277", refs := [⟨UsLaw.Cfr.T7.«s253.11», "c/1", some 5⟩], quote := "Be allowable under part 277" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.11», "c/1/iv", some 9⟩, rules := [{ kind := .duty, who := "State agencies", what := "ensure contributions are included in approved budget", refs := [⟨UsLaw.Cfr.T7.«s253.11», "c/1", some 5⟩], quote := "Be included in the approved budget" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.11», "c/2", some 10⟩, rules := [{ kind := .power, who := "FNS Regional Office", what := "approve waiver reducing State agency match below 20 percent", quote := "may approve a waiver reducing a" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.11», "c/2/i", some 11⟩, rules := [{ kind := .duty, who := "State agency", what := "submit summary and recent financial documents", cond := ["waiver based on financial inability"], refs := [⟨UsLaw.Cfr.T7.«s253.11», "c/2", some 10⟩], quote := "a summary statement and recent financial" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.11», "c/2/ii", some 12⟩, rules := [{ kind := .duty, who := "State agency", what := "submit signed letter from leadership describing burden", cond := ["waiver based on substantial burden"], refs := [⟨UsLaw.Cfr.T7.«s253.11», "c/2", some 10⟩], quote := "a signed letter from the leadership" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.11», "c/3", some 13⟩, rules := [{ kind := .prohibition, who := "FNS Regional Office", what := "reduce benefits or services to State agencies granted waiver", refs := [⟨UsLaw.Cfr.T7.«s253.11», "c/2", some 10⟩], quote := "may not reduce any benefits or" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.11», "d", some 14⟩, rules := [{ kind := .prohibition, who := "State agencies", what := "use funds for unallowable costs or other Federal costs", quote := "Such funds may not be used" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.11», "e/1", some 16⟩, rules := [{ kind := .duty, who := "State agency", what := "submit form SF-424 to appropriate FNSRO", when := "at least three months prior", quote := "shall submit form SF-424" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.11», "e/2", some 17⟩, rules := [{ kind := .effect, who := "FNS", what := "approval of application is prerequisite to payment of funds", refs := [⟨UsLaw.Cfr.T7.«s253.11», "e/1", some 16⟩], quote := "Approval of the application by FNS" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.11», "f/1", some 19⟩, rules := [{ kind := .duty, who := "FNS", what := "review budget information and notify State agency in writing", refs := [⟨UsLaw.Cfr.T7.«s253.11», "e/1", some 16⟩], quote := "FNS shall review and evaluate the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.11», "f/2", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.11», "f/2/i", some 21⟩, rules := [{ kind := .duty, who := "FNS", what := "evaluate applications and give priority to continuing programs", quote := "Applications from State agencies which desire" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.11», "f/2/ii", some 22⟩, rules := [{ kind := .duty, who := "FNS", what := "evaluate applications and give second priority by order received", quote := "Applications from State agencies, in the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.11», "f/2/iii", some 23⟩, rules := [{ kind := .duty, who := "FNS", what := "evaluate applications and give third priority to other agencies", quote := "Applications from other States agencies, in" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.11», "g/1", some 25⟩, rules := [{ kind := .duty, who := "FNS", what := "use Letter of Credit unless advances under $120,000", amt := "$120,000", quote := "Letter of Credit funding method shall" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.11», "g/2", some 26⟩, rules := [{ kind := .duty, who := "State official", what := "prepare and certify Standard Form 183", refs := [⟨UsLaw.Cfr.T7.«s253.11», "g/1", some 25⟩], quote := "Standard Form 183, “Request for" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.11», "g/3", some 27⟩, rules := [{ kind := .permission, who := "State agencies", what := "request payments before cash outlays are made", cond := ["advance by Treasury check method used"], refs := [⟨UsLaw.Cfr.T7.«s253.11», "g/1", some 25⟩], quote := "may request payments before cash outlays" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.11», "g/4", some 28⟩, rules := [{ kind := .duty, who := "State agency", what := "have in place compliant financial management system", refs := [⟨UsLaw.Cfr.T7.«s253.11», "g/1", some 25⟩], quote := "shall have in place and in" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.11», "h", some 29⟩, rules := [{ kind := .duty, who := "State agency", what := "establish and maintain effective fiscal control and accounting", quote := "shall establish and maintain an effective" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.11», "i/1", some 31⟩, rules := [{ kind := .power, who := "FNS", what := "require return of unobligated funds or reduce apportionments", refs := [⟨UsLaw.Cfr.T7.«s253.11», "i/1/i", some 32⟩, ⟨UsLaw.Cfr.T7.«s253.11», "i/1/ii", some 33⟩], quote := "FNS may require State agencies to" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.11», "i/1/i", some 32⟩, rules := [{ kind := .other, who := "FNS", what := "State agency not administering program per plan or part", refs := [⟨UsLaw.Cfr.T7.«s253.11», "i/1", some 31⟩], quote := "State agency is not administering the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.11», "i/1/ii", some 33⟩, rules := [{ kind := .duty, who := "State agency", what := "return unobligated funds within 90 days after period", when := "within 90 days following close", refs := [⟨UsLaw.Cfr.T7.«s253.11», "i/1", some 31⟩], quote := "shall return to FNS, within ninety" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.11», "j/1/i", some 38⟩, rules := [{ kind := .duty, who := "State agency", what := "keep accounts and records to determine compliance", quote := "Keep such accounts and records as" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.11», "j/1/ii", some 39⟩, rules := [{ kind := .duty, who := "State agency", what := "adhere to record retention and submit quarterly reports", when := "by 30th day after quarter", refs := [⟨UsLaw.Cfr.T7.«s277.4», "", none⟩], quote := "Adhere to the retention and custodial" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 16, some 17, some 19, some 20, some 21, some 22, some 23, some 25, some 26, some 27, some 28, some 29, some 31, some 32, some 33, some 38, some 39] }
+
+noncomputable def c_s253_12 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s253.12»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s253.12», "a", some 0⟩, rules := [{ kind := .power, who := "Administrator of FNS", what := "waive or modify regulatory provisions of this part", refs := [⟨UsLaw.Cfr.T7.«s253.12», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s253.12», "a/2", some 2⟩, ⟨UsLaw.Cfr.T7.«s253.12», "a/3", some 3⟩], quote := "Administrator of the Food and Nutrition" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.12», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.12», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.12», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.12», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.12», "b/1", some 5⟩, rules := [{ kind := .prohibition, who := "FNS", what := "approve waiver inconsistent with Food and Nutrition Act", refs := [⟨UsLaw.Cfr.T7.«s253.12», "a", some 0⟩], quote := "FNS shall not approve waivers when" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.12», "b/2", some 6⟩, rules := [{ kind := .prohibition, who := "FNS", what := "approve waiver materially impairing participant rights", refs := [⟨UsLaw.Cfr.T7.«s253.12», "a", some 0⟩], quote := "waiver would result in material impairment" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.12», "c", some 7⟩, rules := [{ kind := .duty, who := "FNS", what := "approve waivers for period not exceeding one year", exc := ["waiver is for on-going situation"], quote := "approve waivers for a period not" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.12», "d", some 8⟩, rules := [{ kind := .duty, who := "State agencies", what := "provide compelling justification and specified minimums", when := "submitting requests for waivers", refs := [⟨UsLaw.Cfr.T7.«s253.12», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s253.12», "a/2", some 2⟩, ⟨UsLaw.Cfr.T7.«s253.12», "a/3", some 3⟩, ⟨UsLaw.Cfr.T7.«s253.12», "d/1", some 9⟩, ⟨UsLaw.Cfr.T7.«s253.12», "d/2", some 10⟩, ⟨UsLaw.Cfr.T7.«s253.12», "d/3", some 11⟩, ⟨UsLaw.Cfr.T7.«s253.12», "d/4", some 12⟩], quote := "State agencies shall provide compelling justification" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.12», "d/1", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.12», "d/2", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.12», "d/3", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.12», "d/4", some 12⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s253_2 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s253.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s253.2», "", none⟩, rules := [{ kind := .definition, who := "Disabled member", what := "member of household meeting specified disability criteria", refs := [⟨UsLaw.Cfr.T7.«s253.2», "1", some 0⟩, ⟨UsLaw.Cfr.T7.«s253.2», "2", some 1⟩, ⟨UsLaw.Cfr.T7.«s253.2», "3", some 2⟩, ⟨UsLaw.Cfr.T7.«s253.2», "4", some 3⟩, ⟨UsLaw.Cfr.T7.«s253.2», "5", some 4⟩, ⟨UsLaw.Cfr.T7.«s253.2», "6", some 5⟩, ⟨UsLaw.Cfr.T7.«s253.2», "7", some 6⟩, ⟨UsLaw.Cfr.T7.«s253.2», "8", some 7⟩, ⟨UsLaw.Cfr.T7.«s253.2», "9", some 8⟩, ⟨UsLaw.Cfr.T7.«s253.2», "10", some 9⟩], quote := "Disabled member means a member of" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.2», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.2», "2", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.2», "3", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.2», "4", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.2», "5", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.2», "6", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.2», "7", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.2», "8", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.2», "9", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.2», "10", some 9⟩, rules := [{ kind := .definition, who := "Elderly member", what := "member of household sixty years or older", quote := "Elderly member means a member of" },
+        { kind := .definition, who := "Exercises governmental jurisdiction", what := "active exercise of powers by Indian tribal organization", quote := "Exercises governmental jurisdiction means the active" },
+        { kind := .definition, who := "Food distribution program", what := "program for households on Indian reservations", refs := [⟨UsLaw.Usc.T7.«s2013», "b", some 17⟩], quote := "Food distribution program means a food" },
+        { kind := .definition, who := "Indian tribal household", what := "household with at least one tribal member", refs := [⟨UsLaw.Cfr.T7.«s253.2», "", none⟩], quote := "Indian tribal household means a household" },
+        { kind := .definition, who := "Indian Tribal Organization (ITO)", what := "recognized governing body or authorized intertribal organization", quote := "Indian Tribal Organization (ITO) means" },
+        { kind := .definition, who := "Indian tribe", what := "recognized tribe on reservation or holding State treaty", refs := [⟨UsLaw.Usc.T43.«s1601», "", none⟩], quote := "Indian tribe means (1) any Indian" },
+        { kind := .definition, who := "Overissuance", what := "dollar value excess of issued USDA Foods", quote := "Overissuance means the dollar value of" },
+        { kind := .definition, who := "Reservation", what := "geographically defined area under ITO jurisdiction set aside", quote := "Reservation means the geographically defined area" },
+        { kind := .definition, who := "State", what := "any State, DC, or qualifying reservation ITO", refs := [⟨UsLaw.Usc.T7.«s2011», "", none⟩], quote := "State means any one of the" },
+        { kind := .definition, who := "State agency", what := "State agency or capable ITO distributing USDA Foods", quote := "State agency means: (1) The agency" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s253_3 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s253.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s253.3», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Department", what := "distributing USDA Foods where SNAP operates", exc := ["disaster, part 250 programs, or ITO request"], refs := [⟨UsLaw.Cfr.T7.«s253.3», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s253.3», "a/2", some 2⟩, ⟨UsLaw.Cfr.T7.«s253.3», "a/3", some 3⟩], quote := "there shall be no distribution of" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.3», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.3», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.3», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.3», "b", some 4⟩, rules := [{ kind := .duty, who := "Department", what := "distribute USDA Foods under approved Food Distribution Program", when := "ITO application approved by FNS", refs := [⟨UsLaw.Cfr.T7.«s253.3», "b/1", some 5⟩], quote := "Distribution of USDA Foods under the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.3», "b/1", some 5⟩, rules := [{ kind := .right, who := "all eligible households", what := "participate in Food Distribution Program or elect SNAP", exc := ["FNS determines mandatory concurrent operation"], refs := [⟨UsLaw.Cfr.T7.«s253.3», "b/2", some 6⟩], quote := "all eligible households within those boundaries" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.3», "b/2", some 6⟩, rules := [{ kind := .power, who := "FNS", what := "determine concurrent operation necessary based on non-Indian households", quote := "FNS may determine, based on the" },
+        { kind := .right, who := "all households", what := "apply for SNAP or Food Distribution Program", when := "concurrent operation determined necessary", quote := "all households residing in such areas" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.3», "c", some 7⟩, rules := [{ kind := .effect, who := "USDA Foods", what := "available for distribution to households under part 250", refs := [⟨UsLaw.Usc.T7.«s1431», "", none⟩, ⟨UsLaw.Usc.T7.«s612c», "", none⟩], quote := "may be made available under part" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.3», "d", some 8⟩, rules := [{ kind := .right, who := "Households", what := "receive monthly food package by household size", quote := "shall receive a monthly food package" },
+        { kind := .duty, who := "Department", what := "offer nutritious food package alternative to SNAP", quote := "The food package offered to each" },
+        { kind := .duty, who := "State agency", what := "offer variety of foods from each food group", quote := "shall contain a variety of foods" },
+        { kind := .duty, who := "FNS", what := "periodically notify State agencies of proposed USDA Foods", quote := "FNS shall periodically notify State agencies" },
+        { kind := .duty, who := "Department", what := "deliver similar USDA Foods if proposed unavailable", quote := "Department shall arrange for delivery of" },
+        { kind := .duty, who := "FNS", what := "assess and adjust food package to align", quote := "FNS shall periodically assess how the" },
+        { kind := .prohibition, who := "Department", what := "decrease food package benefit based on alignment adjustment", quote := "food package benefit will not decrease" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s253_4 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s253.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s253.4», "a", some 0⟩, rules := [{ kind := .power, who := "FNS", what := "administer Food Distribution Program and settle claims", quote := "FNS shall have the power to" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.4», "b/1", some 2⟩, rules := [{ kind := .duty, who := "ITO", what := "administer Food Distribution Program on reservation", cond := ["FNS determines ITO is capable"], exc := ["State agency administers by written agreement"], refs := [⟨UsLaw.Cfr.T7.«s253.4», "b/1", some 2⟩], quote := "the ITO shall administer the Food" },
+        { kind := .duty, who := "State agency", what := "administer Food Distribution Program on reservation", cond := ["FNS determines ITO not capable"], quote := "appropriate agency of the State government" },
+        { kind := .permission, who := "State agency", what := "administer program on behalf of capable tribe", cond := ["agreed to in writing by parties"], quote := "appropriate agency of the State government" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.4», "b/2", some 3⟩, rules := [{ kind := .permission, who := "ITO and State agencies", what := "request approval for single State agency administration", cond := ["reservation crosses State lines"], quote := "may jointly request FNS approval that" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.4», "b/3", some 4⟩, rules := [{ kind := .permission, who := "State agency", what := "delegate noncertification Program functions to an ITO", refs := [⟨UsLaw.Cfr.T7.«s253.4», "b/3", some 4⟩], quote := "may delegate Program functions to an" },
+        { kind := .prohibition, who := "State agency", what := "delegate certification activities to incapable ITO", quote := "State agency shall not delegate responsibility" },
+        { kind := .duty, who := "State agency", what := "retain full responsibility for program administration", quote := "State agency shall retain full responsibility" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.4», "c/1", some 6⟩, rules := [{ kind := .effect, who := "ITO", what := "qualifies for participation upon demonstrating reservation status", exc := ["FNS determines area does not qualify"], refs := [⟨UsLaw.Cfr.T7.«s253.4», "c/1", some 6⟩], quote := "will qualify for participation under the" },
+        { kind := .effect, who := "ITO", what := "presumed to exercise governmental jurisdiction on established reservation", exc := ["otherwise determined by FNS"], quote := "appropriate ITO is presumed to exercise" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.4», "c/2", some 7⟩, rules := [{ kind := .duty, who := "ITO", what := "show governmental jurisdiction and clear boundary description", cond := ["applying for non-established reservation areas"], refs := [⟨UsLaw.Cfr.T7.«s253.4», "c/2/i", some 8⟩, ⟨UsLaw.Cfr.T7.«s253.4», "c/2/ii", some 9⟩], quote := "must show to FNS" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.4», "c/2/i", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.4», "c/2/ii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.4», "d", some 10⟩, rules := [{ kind := .duty, who := "ITO", what := "file application specifying programs, areas, and qualifications", refs := [⟨UsLaw.Cfr.T7.«s253.4», "c", some 5⟩], quote := "Any ITO which desires to participate" },
+        { kind := .duty, who := "FNS Regional Office", what := "acknowledge application in writing within five working days", when := "within five working days of receipt", quote := "acknowledged by the FNS Regional Office" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.4», "e/1", some 12⟩, rules := [{ kind := .duty, who := "FNS", what := "evaluate ITO capability consulting BIA and considering factors", refs := [⟨UsLaw.Cfr.T7.«s253.4», "e/1/i", some 13⟩, ⟨UsLaw.Cfr.T7.«s253.4», "e/1/ii", some 14⟩, ⟨UsLaw.Cfr.T7.«s253.4», "e/1/iii", some 15⟩, ⟨UsLaw.Cfr.T7.«s253.4», "e/1/iv", some 16⟩, ⟨UsLaw.Cfr.T7.«s253.4», "e/1/v", some 17⟩, ⟨UsLaw.Cfr.T7.«s253.4», "e/1/vi", some 18⟩, ⟨UsLaw.Cfr.T7.«s253.4», "e/1/vii", some 19⟩], quote := "FNS shall consult with other sources" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.4», "e/1/i", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.4», "e/1/ii", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.4», "e/1/iii", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.4», "e/1/iv", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.4», "e/1/v", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.4», "e/1/vi", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.4», "e/1/vii", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.4», "e/2", some 20⟩, rules := [{ kind := .duty, who := "FNS", what := "determine potential ITO capability within 30 days", when := "within 30 days of receipt", quote := "make a determination of potential Indian" },
+        { kind := .duty, who := "FNS", what := "promptly advise ITOs of need for additional information", when := "incomplete application received", quote := "FNS shall promptly advise ITOs of" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.4», "e/3", some 21⟩, rules := [{ kind := .duty, who := "FNS", what := "provide training and technical assistance to capable ITO", cond := ["requested by potentially capable ITO"], quote := "FNS shall, if requested by" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
+
+noncomputable def c_s253_5 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s253.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s253.5», "a/1", some 1⟩, rules := [{ kind := .duty, who := "State agency", what := "submit a plan of operation for approval by FNS", quote := "shall submit a plan of operation" },
+        { kind := .other, who := "State agency", what := "have approved plan before donation of USDA Foods", quote := "Approval of the plan shall be a prerequisite" },
+        { kind := .effect, who := "approved plan", what := "be considered permanent with amendments added as specified", quote := "approved plan shall be considered permanent" },
+        { kind := .prohibition, who := "State agency", what := "make amendment effective without prior approval of FNS", quote := "No amendment to the plan of operation" },
+        { kind := .power, who := "FNS", what := "require amendment of any plan as condition of continuing approval", quote := "FNS may require amendment of any plan" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.5», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "State government agency", what := "consult in good faith with the ITO on reservation", cond := ["agency is not an ITO"], quote := "Consult in good faith with the ITO" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.5», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "State agency", what := "submit plan, budget, substantive amendments to ITO for comment", cond := ["agency is not an ITO"], exc := ["amendments required by FNS under § 253.7(a)(1)"], when := "at least 45 days prior to submission", refs := [⟨UsLaw.Cfr.T7.«s253.7», "a/1", some 1⟩], quote := "submit its plan of operation, budget and any" },
+        { kind := .duty, who := "State agency", what := "attach ITO comments to submission to FNS", cond := ["agency is not an ITO"], refs := [⟨UsLaw.Cfr.T7.«s253.7», "a/1", some 1⟩], quote := "Comments by the ITO shall be attached" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.5», "a/2", some 4⟩, rules := [{ kind := .duty, who := "State agency", what := "describe specified distribution matters and include required assurances in plan", quote := "plan of operation shall describe the manner" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.5», "a/2/i", some 5⟩, rules := [{ kind := .prohibition, who := "household", what := "participate simultaneously in SNAP and Food Distribution Program", scope := "on any Indian reservation", quote := "No household on any Indian reservation shall" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.5», "a/2/ii", some 6⟩, rules := [{ kind := .effect, who := "value of USDA Foods", what := "not be considered income or resources under laws", quote := "shall not be considered income or resources" },
+        { kind := .prohibition, who := "State agency", what := "decrease assistance otherwise provided because of receipt of foods", quote := "no State agency shall decrease any assistance" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.5», "a/2/iii", some 7⟩, rules := [{ kind := .prohibition, who := "anyone", what := "use distribution of USDA Foods to further political interests", quote := "distribution of USDA Foods shall not be used" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.5», "a/2/iv", some 8⟩, rules := [{ kind := .prohibition, who := "State agency", what := "discriminate in certification or distribution based on protected traits", quote := "There shall be no discrimination in the certification" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.5», "a/2/v", some 9⟩, rules := [{ kind := .prohibition, who := "State agency", what := "require payments or solicit voluntary cash contributions for foods", quote := "Households shall not be required to make any payments" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.5», "a/2/vi", some 10⟩, rules := [{ kind := .duty, who := "State agency", what := "provide adequate personnel to review program compliance", quote := "Adequate personnel, including supervisory personnel, to review" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.5», "a/2/vii", some 11⟩, rules := [{ kind := .duty, who := "State agency", what := "restrict disclosure of applicant information to authorized program persons", refs := [⟨UsLaw.Cfr.T7.«s273.2», "j/2", some 219⟩], quote := "Use of disclosure of information obtained from" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.5», "b", some 12⟩, rules := [{ kind := .duty, who := "State agency", what := "maintain ongoing ITO consultation and submit internal policies to FNS", quote := "maintain ongoing consultation with the ITO in developing" },
+        { kind := .duty, who := "State agency", what := "file any ITO comments or recommendations for FNS review", quote := "State agency shall file any comments or recommendations" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.5», "c", some 13⟩, rules := [{ kind := .duty, who := "State agency", what := "employ certification personnel under specified merit system standards", quote := "Personnel used in the certification process shall be employed" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.5», "d/1", some 15⟩, rules := [{ kind := .duty, who := "State agency", what := "provide bilingual staff, certification forms, and outreach materials", cond := ["100+ low-income or majority are single-language minority"], refs := [⟨UsLaw.Cfr.T7.«s253.7», "a/2", some 2⟩, ⟨UsLaw.Cfr.T7.«s253.7», "b/3", some 39⟩, ⟨UsLaw.Cfr.T7.«s253.7», "c", some 55⟩], quote := "State agency shall provide bilingual staff, certification" },
+        { kind := .definition, who := "Single-language minority", what := "households speaking same non-English language lacking English-fluent adult", quote := "Single-language minority refers to households which speak" },
+        { kind := .duty, who := "State agency", what := "provide bilingual staff but not bilingual material", cond := ["non-English language is spoken but not written"], quote := "shall provide bilingual staff, if required, but" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.5», "d/2", some 16⟩, rules := [{ kind := .duty, who := "State agency", what := "ensure offices provide sufficient bilingual staff for timely processing", cond := ["reservation subject to paragraph (d)(1) criteria"], refs := [⟨UsLaw.Cfr.T7.«s253.5», "d/1", some 15⟩], quote := "ensure that offices serving reservations subject to" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.5», "d/3", some 17⟩, rules := [{ kind := .duty, who := "State agency", what := "estimate low-income single-language minority households using census and knowledge", quote := "State agency shall develop estimates of the numbers" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.5», "e", some 18⟩, rules := [{ kind := .duty, who := "State agency", what := "inform potentially eligible households of program availability and distribute information", quote := "State agency shall inform potentially eligible households" },
+        { kind := .duty, who := "State agency", what := "include right to same-day application in outreach material", quote := "Outreach material shall contain information about a household's" },
+        { kind := .duty, who := "State agency", what := "be familiar with related programs, identify applicants, and provide referrals", quote := "State agency shall be sufficiently familiar with general" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.5», "f", some 19⟩, rules := [{ kind := .duty, who := "State agency", what := "institute training program for specified personnel", quote := "State agency shall institute a training program for" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.5», "f/1", some 20⟩, rules := [{ kind := .duty, who := "State agency", what := "cover specified subjects in training and periodically review materials", quote := "State agency training programs shall cover eligibility criteria" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.5», "f/2", some 21⟩, rules := [{ kind := .duty, who := "FNS", what := "review effectiveness of State agency training", quote := "FNS shall review the effectiveness of State agency" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.5», "g", some 22⟩, rules := [{ kind := .duty, who := "State agency", what := "publicize food use and storage and encourage nutrition information", quote := "State agency shall publicize how USDA Foods may" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.5», "h", some 23⟩, rules := [{ kind := .duty, who := "State agency", what := "keep records and submit reports as required by FNS", quote := "State agency shall keep records and submit reports" },
+        { kind := .duty, who := "State agency", what := "retain records for three years or until audit/litigation resolved", amt := "3 years", quote := "Records required under this part shall be retained" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.5», "i", some 24⟩, rules := [{ kind := .duty, who := "State agency", what := "monitor and review operations to ensure compliance", quote := "State agency shall monitor and review its operations" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.5», "i/1", some 25⟩, rules := [{ kind := .duty, who := "State agency", what := "review operations annually, document deficiencies, and implement corrective plans", when := "at least annually", quote := "State agency shall review program operations at least" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.5», "i/2", some 26⟩, rules := [{ kind := .duty, who := "State agency", what := "include specified subjects in operations reviews", quote := "Reviews of operations shall include, but not be" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.5», "i/3", some 27⟩, rules := [{ kind := .duty, who := "State agency", what := "make program reviews and corrective action plans available to FNS", quote := "Program reviews and corrective action plans shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.5», "j", some 28⟩, rules := [{ kind := .duty, who := "State agency", what := "promptly investigate complaints of irregularities and take corrective action", quote := "State agency shall promptly investigate complaints received" },
+        { kind := .duty, who := "State agency", what := "document each investigation and action in sufficient detail", quote := "State agency shall document each investigation and action" },
+        { kind := .duty, who := "Department", what := "make investigations when requested or determined necessary", quote := "Department shall make investigations at the request of" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.5», "k", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.5», "k/1", some 30⟩, rules := [{ kind := .power, who := "FNS", what := "take funds action under § 253.11(g) or disqualify State agency", cond := ["State agency fails to comply"], refs := [⟨UsLaw.Cfr.T7.«s253.11», "g", some 24⟩], quote := "Take action against any State agency under § 253.11(g)" },
+        { kind := .effect, who := "disqualification", what := "not prevent FNS or Department from taking other actions", quote := "Disqualification of the State agency shall not prevent" },
+        { kind := .other, who := "State agency", what := "obtain FNS approval of corrective plan for reinstatement", quote := "Reinstatement shall be contingent upon approval by FNS" },
+        { kind := .duty, who := "State government agency", what := "administer Food Distribution Program on reservation if ITO disqualified", cond := ["ITO is disqualified as State agency"], quote := "an appropriate agency of State government shall administer" },
+        { kind := .right, who := "ITO", what := "request written capability determination if State government agency disqualified", cond := ["State agency is disqualified"], refs := [⟨UsLaw.Cfr.T7.«s253.4», "", none⟩], quote := "ITO may request in writing a capability determination" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.5», "l/1", some 32⟩, rules := [{ kind := .right, who := "State agency or ITO", what := "appeal initial FNS determination on specified issues", refs := [⟨UsLaw.Cfr.T7.«s253.5», "k", some 29⟩, ⟨UsLaw.Cfr.T7.«s253.11», "g", some 24⟩], quote := "may appeal an initial determination by FNS" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.5», "l/1/i", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.5», "l/1/ii", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.5», "l/1/iii", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.5», "l/1/iv", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.5», "l/2", some 37⟩, rules := [{ kind := .duty, who := "FNS", what := "advise State agency or ITO of appeal and meeting rights", when := "at time FNS advises of determination", refs := [⟨UsLaw.Cfr.T7.«s253.5», "l/3/ii", some 40⟩], quote := "FNS shall also advise the State agency" },
+        { kind := .duty, who := "FNS", what := "review supportive information submitted if meeting is not scheduled", refs := [⟨UsLaw.Cfr.T7.«s253.5», "l/3/ii", some 40⟩], quote := "Otherwise, FNS shall review supportive information submitted" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.5», "l/3", some 38⟩, rules := [{ kind := .duty, who := "State agency or ITO", what := "notify FNS Administrator in writing within 15 days of determination", when := "within 15 days from date of determination", refs := [⟨UsLaw.Cfr.T7.«s253.5», "l/1", some 32⟩, ⟨UsLaw.Cfr.T7.«s253.5», "l/1/i", some 33⟩, ⟨UsLaw.Cfr.T7.«s253.5», "l/1/ii", some 34⟩, ⟨UsLaw.Cfr.T7.«s253.5», "l/3/ii", some 40⟩, ⟨UsLaw.Cfr.T7.«s253.4», "e/2", some 20⟩], quote := "must notify the Administrator of FNS, in writing" },
+        { kind := .effect, who := "specified timeframes", what := "be suspended from appeal request until final determination", cond := ["appeal concerns paragraph (l)(1)(i) or (ii)"], refs := [⟨UsLaw.Cfr.T7.«s253.5», "l/1/i", some 33⟩, ⟨UsLaw.Cfr.T7.«s253.5», "l/1/ii", some 34⟩, ⟨UsLaw.Cfr.T7.«s253.5», "l/3/ii", some 40⟩, ⟨UsLaw.Cfr.T7.«s253.4», "e/2", some 20⟩], quote := "implementation timeframes as specified in paragraph (m)" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.5», "l/3/ii", some 40⟩, rules := [{ kind := .duty, who := "FNS", what := "provide written acknowledgment of appeal request by certified mail", when := "within 5 days of receipt of request", refs := [⟨UsLaw.Cfr.T7.«s253.5», "l/3/ii", some 40⟩], quote := "Within five days of receipt by the Administrator" },
+        { kind := .duty, who := "State agency or ITO", what := "submit written information supporting position within 10 days of acknowledgment", when := "within 10 days of receipt of acknowledgment", quote := "within ten days of receipt of the acknowledgment" },
+        { kind := .duty, who := "FNS", what := "advise State agency or ITO of meeting details by certified mail", cond := ["Administrator grants a meeting"], when := "at least 10 days in advance of meeting", quote := "FNS shall advise the State agency or ITO" },
+        { kind := .duty, who := "FNS", what := "conduct meeting and decide appeal within 60 days of submission", cond := ["meeting granted"], when := "within 60 days of receipt of information", refs := [⟨UsLaw.Cfr.T7.«s253.5», "l/3/ii", some 40⟩], quote := "FNS shall schedule and conduct the meeting and" },
+        { kind := .duty, who := "designated official", what := "review information and make final written determination within 45 days", cond := ["no meeting is conducted"], when := "within 45 days of receipt of information", refs := [⟨UsLaw.Cfr.T7.«s253.5», "l/3/ii", some 40⟩], quote := "official designated by the Administrator, FNS, shall review" },
+        { kind := .effect, who := "official's decision", what := "be final after meeting or review", quote := "official's decision after a meeting or a review" },
+        { kind := .duty, who := "State agency", what := "implement changes required by amendments per amendment schedules", quote := "State agency shall implement changes required by amendments" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.5», "m/1/i", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.5», "m/1/i/A", some 47⟩, rules := [{ kind := .duty, who := "FNS", what := "determine tribal eligibility and capability within 60 days of application", cond := ["ITO participates in but does not administer program"], when := "within 60 days of receipt of completed application", quote := "FNS shall determine tribal eligibility and capability to" },
+        { kind := .duty, who := "FNS", what := "notify ITO within 15 days of required additional information", cond := ["incomplete application received"], when := "within 15 days", quote := "FNS shall within 15 days, notify the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.5», "m/1/i/B", some 48⟩, rules := [{ kind := .duty, who := "FNS", what := "plan for and provide training and technical assistance", cond := ["FNS determines ITO will administer program"], quote := "FNS shall expeditiously plan for and provide needed" },
+        { kind := .duty, who := "ITO", what := "submit plan, manuals, and commence operations within 120 days", cond := ["FNS determines ITO will administer program"], when := "within 120 days from FNS determination", refs := [⟨UsLaw.Cfr.T7.«s253.5», "m/1/i/A", some 47⟩], quote := "ITO shall have 120 days from FNS'" },
+        { kind := .power, who := "FNS", what := "grant extensions to ITOs upon showing of good cause", cond := ["good cause is shown"], quote := "Extensions may be granted by FNS to ITOs" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.5», "m/1/i/C", some 49⟩, rules := [{ kind := .duty, who := "FNS", what := "direct State to continue and submit plan within 120 days", cond := ["FNS determines ITO is not capable of administering"], when := "within 120 days from FNS determination", refs := [⟨UsLaw.Cfr.T7.«s253.5», "m/1/i/A", some 47⟩], quote := "FNS shall direct the State to continue program" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.5», "m/1/ii", some 50⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.5», "m/1/ii/A", some 51⟩, rules := [{ kind := .duty, who := "FNS", what := "determine tribal eligibility and capability within 30 days of application", cond := ["ITO currently administers program"], when := "within 30 days of receipt of completed application", quote := "FNS shall determine tribal eligibility and capability to" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.5», "m/1/ii/B", some 52⟩, rules := [{ kind := .duty, who := "FNS", what := "direct ITO to continue operations until State government can commence", cond := ["FNS determines ITO will not administer program"], quote := "FNS shall direct the ITO to continue program" },
+        { kind := .duty, who := "State government", what := "submit plan and commence program operations within 120 days", cond := ["FNS determines ITO will not administer program"], when := "within 120 days from FNS determination", refs := [⟨UsLaw.Cfr.T7.«s253.5», "m/1/i/A", some 47⟩], quote := "State government shall have 120 days from" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.5», "m/1/iii", some 53⟩, rules := [{ kind := .duty, who := "FNS", what := "direct State to submit plan and commence within 180 days", cond := ["ITO does not currently participate and cannot administer"], when := "within 180 days from determination", quote := "FNS shall direct the State to submit a" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.5», "m/1/iv", some 54⟩, rules := [{ kind := .power, who := "FNS", what := "grant extensions to implementation timeframe for compelling justification", refs := [⟨UsLaw.Cfr.T7.«s253.5», "m/1/i/A", some 47⟩, ⟨UsLaw.Cfr.T7.«s253.5», "m/1/ii/A", some 51⟩], quote := "Extensions to the above implementation timeframe (except for" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 40, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54] }
+
+noncomputable def c_s253_6 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s253.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s253.6», "a/1", some 1⟩, rules := [{ kind := .duty, who := "State agency", what := "determine program eligibility on a household basis", quote := "State agency shall determine eligibility" },
+        { kind := .definition, who := "Household", what := "individuals or groups living alone, together, or separated", exc := ["boarders or residents of institution"], refs := [⟨UsLaw.Cfr.T7.«s253.6», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T7.«s253.6», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T7.«s253.6», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T7.«s253.6», "a/1/iv", some 5⟩], quote := "Household means any of the following" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.6», "a/1/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.6», "a/1/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.6», "a/1/iii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.6», "a/1/iv", some 5⟩, rules := [{ kind := .effect, who := "spouses living separately and apart", what := "deemed separate households", quote := "spouses living separately and apart are" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.6», "a/2", some 6⟩, rules := [{ kind := .effect, who := "nonhousehold members residing with household", what := "excluded from household in determining eligibility", refs := [⟨UsLaw.Cfr.T7.«s253.6», "a/2/i", some 7⟩, ⟨UsLaw.Cfr.T7.«s253.6», "a/2/ii", some 8⟩, ⟨UsLaw.Cfr.T7.«s253.6», "a/2/iii", some 9⟩, ⟨UsLaw.Cfr.T7.«s253.6», "a/2/iv", some 10⟩], quote := "shall not be considered household members" },
+        { kind := .permission, who := "roomers", what := "participate in Program as separate households", cond := ["otherwise eligible"], refs := [⟨UsLaw.Cfr.T7.«s253.6», "a/2/i", some 7⟩], quote := "who are otherwise eligible may participate" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.6», "a/2/i", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.6», "a/2/ii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.6», "a/2/iii", some 9⟩, rules := [{ kind := .prohibition, who := "individuals not lawfully living in US", what := "receive food distribution benefits", quote := "persons receiving food distribution benefits must" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.6», "a/2/iv", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.6», "a/3", some 11⟩, rules := [{ kind := .permission, who := "head of household, spouse, or responsible member", what := "designate authorized representative to apply or obtain foods", refs := [⟨UsLaw.Cfr.T7.«s253.7», "a/10/i", some 20⟩, ⟨UsLaw.Cfr.T7.«s253.7», "a/10/ii", some 21⟩], quote := "may designate an authorized representative to" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.6», "a/4", some 12⟩, rules := [{ kind := .duty, who := "State agency", what := "consider qualifying non-foster child under 18 a household member", exc := ["State law defines person as adult"], quote := "must be considered a member of" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.6», "b/1", some 14⟩, rules := [{ kind := .right, who := "households residing on reservation where FDPIR operates", what := "eligible to apply for program benefits", quote := "eligible to apply for program benefits" },
+        { kind := .right, who := "Indian tribal households residing in near areas", what := "eligible to apply for program benefits", refs := [⟨UsLaw.Cfr.T7.«s253.2», "", none⟩, ⟨UsLaw.Cfr.T7.«s253.4», "d", some 10⟩], quote := "All Indian tribal households as defined" },
+        { kind := .duty, who := "ITO or State agency", what := "serve income-eligible applicants on reservation and near areas", quote := "shall serve all income-eligible applicant" },
+        { kind := .duty, who := "ITO or State agency", what := "accept proof of tribal membership from tribe of origin", scope := "near areas", quote := "accept documentation from a household member's" },
+        { kind := .prohibition, who := "State agency", what := "define residency as domicile or impose durational residency", quote := "Residency shall not mean domicile nor" },
+        { kind := .effect, who := "persons on reservation solely for vacations", what := "not considered residents", quote := "" },
+        { kind := .prohibition, who := "household", what := "participate in Food Distribution Program in multiple areas simultaneously", quote := "No household may participate in or" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.6», "b/2", some 15⟩, rules := [{ kind := .prohibition, who := "person", what := "participate on reservation unless legally a resident of US", refs := [⟨UsLaw.Cfr.T7.«s253.6», "a/2/iv", some 10⟩], quote := "No person shall participate in the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.6», "c/1", some 17⟩, rules := [{ kind := .right, who := "public assistance or SSI recipient households", what := "participate in Program without regard to member income", cond := ["all members included in grant", "otherwise eligible"], quote := "determined to be eligible to participate" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.6», "c/2", some 18⟩, rules := [{ kind := .right, who := "general assistance recipient households", what := "participate in Program without regard to member income", cond := ["all members in grant", "need criteria similar"], quote := "determined to be eligible to participate" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.6», "d", some 19⟩, rules := [{ kind := .duty, who := "State agency", what := "apply uniform national income eligibility standards", exc := ["all members receive PA, SSI, or GA"], refs := [⟨UsLaw.Cfr.T7.«s253.6», "c/1", some 17⟩, ⟨UsLaw.Cfr.T7.«s253.6», "c/2", some 18⟩], quote := "State agency shall apply uniform national" },
+        { kind := .effect, who := "income eligibility standards", what := "set at SNAP net monthly limits plus standard deduction", quote := "applicable SNAP net monthly income eligibility" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.6», "d/1/ii", some 22⟩, rules := [{ kind := .duty, who := "State agency", what := "adjust income eligibility standards each October 1", when := "each October 1", quote := "adjusted each October 1, as necessary" },
+        { kind := .definition, who := "Household income", what := "all income from whatever source", exc := ["items specified as excluded"], refs := [⟨UsLaw.Cfr.T7.«s253.6», "d/2/iii/B", some 38⟩, ⟨UsLaw.Cfr.T7.«s253.6», "d/3/iv", some 45⟩, ⟨UsLaw.Cfr.T7.«s253.6», "d/3/v", some 46⟩, ⟨UsLaw.Cfr.T7.«s253.6», "d/3/vi", some 47⟩, ⟨UsLaw.Cfr.T7.«s253.6», "d/3/vii", some 48⟩, ⟨UsLaw.Cfr.T7.«s253.6», "d/3/viii", some 49⟩, ⟨UsLaw.Cfr.T7.«s253.6», "d/3/ix", some 50⟩, ⟨UsLaw.Cfr.T7.«s253.6», "d/3/x", some 51⟩, ⟨UsLaw.Cfr.T7.«s253.6», "d/3/xi", some 57⟩, ⟨UsLaw.Cfr.T7.«s253.6», "d/3/xii", some 58⟩], quote := "Household income shall mean all income" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.6», "d/2/i", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.6», "d/2/i/A", some 25⟩, rules := [{ kind := .effect, who := "employee wages and salaries", what := "included in earned income", quote := "All wages and salaries of an" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.6», "d/2/i/B", some 26⟩, rules := [{ kind := .effect, who := "gross self-employment income, roomer payments, rental returns", what := "included in earned income", quote := "total gross income from a self-employment" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.6», "d/2/i/C", some 27⟩, rules := [{ kind := .effect, who := "recognized vocational and rehabilitative training allowances", what := "included in earned income", exc := ["reimbursement"], quote := "Training allowances from vocational and rehabilitative" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.6», "d/2/ii", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.6», "d/2/ii/A", some 29⟩, rules := [{ kind := .effect, who := "PA, SSI, TANF, GA, or need-based assistance payments", what := "included in unearned income", quote := "Assistance payments from Federal or Federally" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.6», "d/2/ii/B", some 30⟩, rules := [{ kind := .effect, who := "annuities, pensions, retirement, benefits, and strike or foster payments", what := "included in unearned income", quote := "Annuities; pensions; retirement; veteran's or" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.6», "d/2/ii/C", some 31⟩, rules := [{ kind := .effect, who := "direct support or alimony payments from nonhousehold members", what := "included in unearned income", quote := "Support or alimony payments made directly" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.6», "d/2/ii/D", some 32⟩, rules := [{ kind := .effect, who := "educational grants and benefits exceeding tuition exclusions", what := "included in unearned income", refs := [⟨UsLaw.Cfr.T7.«s253.6», "d/2/iii/B", some 38⟩], quote := "Scholarships, education grants, fellowships, deferred" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.6», "d/2/ii/E", some 33⟩, rules := [{ kind := .effect, who := "government-sponsored payments, dividends, interest, royalties, and gains", what := "included in unearned income", quote := "Payments from Government-sponsored programs, dividends" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.6», "d/2/ii/F", some 34⟩, rules := [{ kind := .effect, who := "monthly per capita payments from Tribal enterprise profits", what := "included in unearned income", quote := "Per capita payments that are derived" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.6», "d/2/ii/G", some 35⟩, rules := [{ kind := .effect, who := "disqualified individual's income less pro rata share", what := "counted as income", refs := [⟨UsLaw.Cfr.T7.«s253.7», "", none⟩], quote := "earned or unearned income of an" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.6», "d/2/iii", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.6», "d/2/iii/A", some 37⟩, rules := [{ kind := .exemption, who := "monies withheld or returned to repay prior overpayment", what := "excluded from income", quote := "Income shall not include the following" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.6», "d/2/iii/B", some 38⟩, rules := [{ kind := .exemption, who := "child support required to be transferred under title IV-D", what := "excluded from income", quote := "Child support payments received by TANF" },
+        { kind := .exemption, who := "non-money gains, vendor payments, infrequent income, and educational expenses", what := "excluded from household income", amt := "$30 per quarter max for infrequent income", quote := "Only the following items shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.6», "d/3/iv", some 45⟩, rules := [{ kind := .exemption, who := "non-educational loans", what := "excluded from income", quote := "All loans, including loans from private" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.6», "d/3/v", some 46⟩, rules := [{ kind := .exemption, who := "expense reimbursements not exceeding actual expenses", what := "excluded from income", quote := "Reimbursements for past or future expenses" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.6», "d/3/vi", some 47⟩, rules := [{ kind := .exemption, who := "monies received and used for care of third-party beneficiary", what := "excluded from income", quote := "Monies received and used for care" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.6», "d/3/vii", some 48⟩, rules := [{ kind := .exemption, who := "earned income of student children under 18", what := "excluded from income", refs := [⟨UsLaw.Cfr.T7.«s253.6», "d/2/i", some 24⟩], quote := "earned income (as defined in paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.6», "d/3/viii", some 49⟩, rules := [{ kind := .exemption, who := "nonrecurring lump sum payments", what := "excluded from income", quote := "Money received in the form of" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.6», "d/3/ix", some 50⟩, rules := [{ kind := .exemption, who := "cost of producing self-employment income", what := "excluded from income", refs := [⟨UsLaw.Cfr.T7.«s253.7», "b/1/iii", some 26⟩], quote := "cost of producing self-employment income" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.6», "d/3/x", some 51⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.6», "d/3/x/A", some 52⟩, rules := [{ kind := .exemption, who := "reimbursements under Uniform Relocation Act", what := "excluded from income", quote := "Reimbursements from the Uniform Relocation Assistance" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.6», "d/3/x/B", some 53⟩, rules := [{ kind := .exemption, who := "payments under Alaska Native Claims Settlement Act", what := "excluded from income", quote := "Payments received under the Alaska Native" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.6», "d/3/x/C", some 54⟩, rules := [{ kind := .exemption, who := "volunteer payments under Domestic Volunteer Services Act titles", what := "excluded from income", exc := ["new applicants not previously receiving assistance"], quote := "Any payment to volunteers under Title" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.6», "d/3/x/D", some 55⟩, rules := [{ kind := .exemption, who := "income from submarginal land held in trust", what := "excluded from income", quote := "Income derived from certain submarginal land" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.6», "d/3/x/E", some 56⟩, rules := [{ kind := .exemption, who := "Grand River Band Ottawa Indians payments under Pub. L. 94-540", what := "excluded from income", quote := "Payments received by certain Indian tribal" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.6», "d/3/xi", some 57⟩, rules := [{ kind := .exemption, who := "combat pay", what := "excluded from income", quote := "Combat pay is defined as additional" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.6», "d/3/xii", some 58⟩, rules := [{ kind := .exemption, who := "non-monthly per capita payments from Tribal enterprise profits", what := "excluded from income", quote := "Per capita payments that are derived" },
+        { kind := .right, who := "households with earned income", what := "receive 20 percent deduction of gross earned income", amt := "20%", refs := [⟨UsLaw.Cfr.T7.«s253.6», "d/2/i", some 24⟩, ⟨UsLaw.Cfr.T7.«s253.6», "d/2/iii/B", some 38⟩], quote := "allowed a deduction of twenty percent" },
+        { kind := .right, who := "households incurring necessary dependent care costs", what := "receive deduction for actual dependent care costs", quote := "receive a deduction for the actual" },
+        { kind := .right, who := "households paying legally required child support", what := "receive deduction for child support and arrearages", quote := "receive a deduction for legally required" },
+        { kind := .duty, who := "State agency", what := "allow child support deduction for arrearages", quote := "State agency must allow a deduction" },
+        { kind := .right, who := "households with elderly or disabled member", what := "receive deduction for allowable medical expenses exceeding $35 monthly", amt := "> $35 per month", refs := [⟨UsLaw.Cfr.T7.«s253.2», "", none⟩], quote := "must receive a medical deduction for" },
+        { kind := .right, who := "households incurring monthly allowable shelter/utility expenses", what := "receive shelter/utility standard deduction or actual expenses up to 50% net income", amt := "50% net monthly income max for actual expenses", quote := "will receive a shelter/utility deduction" },
+        { kind := .duty, who := "FNS", what := "set standard deductions and advise State agencies annually", when := "prior to October 1", quote := "FNS will advise the State agencies" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 17, some 18, some 19, some 22, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58] }
+
+noncomputable def c_s253_7 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s253.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s253.7», "a", some 0⟩, rules := [{ kind := .duty, who := "State agency", what := "act promptly on all applications", quote := "shall act promptly on all" },
+        { kind := .right, who := "household in immediate need", what := "receive expedited service", quote := "Expedited service shall be available" },
+        { kind := .permission, who := "ITO", what := "receive copies of certification and termination notices", cond := ["State agency is other than ITO"], quote := "ITO, when appropriate, may receive copies" },
+        { kind := .power, who := "State agencies and ITOs", what := "develop formalized mechanisms to ensure notice receipt", quote := "may develop formalized mechanisms to ensure" },
+        { kind := .duty, who := "State agency", what := "use application form acceptable to FNS", quote := "shall use an application form acceptable" },
+        { kind := .duty, who := "State agency", what := "consult with ITO in developing application form", quote := "shall consult with the ITO" },
+        { kind := .duty, who := "State agency", what := "make application forms readily accessible", quote := "shall make application forms readily accessible" },
+        { kind := .duty, who := "State agency", what := "provide application form to anyone requesting it", quote := "shall also provide an application form" },
+        { kind := .duty, who := "State agency", what := "follow paragraph (g) requirements for application form", cond := ["electing joint PA or GA procedures"], refs := [⟨UsLaw.Cfr.T7.«s253.7», "d/3", some 66⟩], quote := "shall follow the requirements of paragraph (g)" },
+        { kind := .permission, who := "State agency", what := "use an abbreviated recertification form", quote := "may also use an abbreviated recertification" },
+        { kind := .duty, who := "Household", what := "file application by submitting form to certification office", quote := "Households must file an application" },
+        { kind := .duty, who := "State agency", what := "document date application was received", quote := "shall document the date the application" },
+        { kind := .right, who := "Household", what := "file application form same day it contacts office", when := "during office hours on reservation", quote := "right to file an application form" },
+        { kind := .duty, who := "State agency", what := "advise household of right to file incomplete application", quote := "household shall be advised that it" },
+        { kind := .effect, who := "application", what := "denied upon determination of refusal to cooperate", cond := ["household refuses to cooperate"], quote := "application shall be denied upon a" },
+        { kind := .prohibition, who := "State agency", what := "deny household solely for merely failing to cooperate", cond := ["question whether failure vs refusal"], quote := "shall not be denied solely for" },
+        { kind := .effect, who := "Household", what := "determined ineligible upon refusing to cooperate in review", cond := ["refuses to cooperate in subsequent review"], quote := "also be determined ineligible if it" },
+        { kind := .effect, who := "Household", what := "eligible only after cooperating", cond := ["previously denied or terminated for refusal"], quote := "shall not be determined eligible until" },
+        { kind := .duty, who := "applicant household", what := "have interview prior to initial certification and recertifications", quote := "shall have an interview with a" },
+        { kind := .power, who := "State agency", what := "interview applicants by telephone or in home", quote := "applicants may be interviewed by telephone" },
+        { kind := .prohibition, who := "State agency", what := "interview household by phone two consecutive certifications", exc := ["face-to-face interview intervenes"], quote := "No household shall be interviewed by" },
+        { kind := .duty, who := "State agency", what := "attempt to schedule home visits in advance", quote := "must attempt to schedule home visits" },
+        { kind := .prohibition, who := "State agency", what := "extend processing standards via home visits", refs := [⟨UsLaw.Cfr.T7.«s253.7», "a/6/v", some 15⟩], quote := "cannot extend required processing standards" },
+        { kind := .permission, who := "Household", what := "be accompanied to interview by anyone of choice", quote := "may be accompanied to the interview" },
+        { kind := .duty, who := "Interviewer", what := "explore and resolve unclear and incomplete information", quote := "shall explore and resolve with the" },
+        { kind := .duty, who := "State agency", what := "advise households of rights and responsibilities during interview", quote := "shall be advised of their rights" },
+        { kind := .duty, who := "State agency", what := "protect applicant's right to privacy during interview", quote := "right to privacy shall be protected" },
+        { kind := .duty, who := "State agency", what := "provide facilities adequate to preserve interview privacy", quote := "Facilities shall be adequate to preserve" },
+        { kind := .definition, who := "Verification", what := "use of third party information to establish accuracy", quote := "Verification is the use of third" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.7», "a/6/i/A", some 8⟩, rules := [{ kind := .duty, who := "State agency", what := "verify each household's gross non-exempt income", exc := ["certified under expedited service standards"], refs := [⟨UsLaw.Cfr.T7.«s253.7», "a/6/v", some 15⟩], quote := "must obtain verification of each household's" },
+        { kind := .duty, who := "eligibility worker", what := "determine certification income from best available information", cond := ["unable to verify household's income"], quote := "worker must determine an amount to" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.7», "a/6/i/B", some 9⟩, rules := [{ kind := .duty, who := "State agency", what := "verify legal obligation and actual child support payments", quote := "must obtain verification of the household's" },
+        { kind := .prohibition, who := "State agency", what := "use legal obligation documentation to verify actual payments", quote := "cannot be used to verify the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.7», "a/6/i/C", some 10⟩, rules := [{ kind := .duty, who := "State agency", what := "verify deductible medical expenses per § 253.6(e)(4)", refs := [⟨UsLaw.Cfr.T7.«s253.6», "e/4", some 63⟩], quote := "must obtain verification for those medical" },
+        { kind := .exemption, who := "reimbursed medical expense", what := "not deductible", quote := "reimbursed to the household by an" },
+        { kind := .duty, who := "State agency", what := "verify household eligibility for medical deduction if questionable", quote := "deduction (i.e., the household includes" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.7», "a/6/i/D", some 11⟩, rules := [{ kind := .duty, who := "Household", what := "incur monthly allowable shelter/utility expense to qualify", refs := [⟨UsLaw.Cfr.T7.«s253.6», "e/5/i", some 65⟩], quote := "must incur, on a monthly basis" },
+        { kind := .duty, who := "State agency", what := "verify household incurs shelter/utility expense", quote := "must verify that the household incurs" },
+        { kind := .duty, who := "State agency", what := "verify each deduction if household provides actual expenses", cond := ["household provides actual expenses"], quote := "must obtain verification for each shelter/utility" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.7», "a/6/ii", some 12⟩, rules := [{ kind := .duty, who := "State agency", what := "verify non-income criteria prior to certification", cond := ["criteria are questionable"], quote := "shall be verified prior to certification" },
+        { kind := .duty, who := "State agency", what := "generally accept household's statement regarding food preparation", quote := "shall generally accept the household's statement" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.7», "a/6/iii", some 13⟩, rules := [{ kind := .duty, who := "Household", what := "provide documentary evidence or collateral contact", quote := "primary responsibility for providing documentary evidence" },
+        { kind := .duty, who := "State agency", what := "assist household in obtaining needed verification", quote := "shall assist the household in obtaining" },
+        { kind := .duty, who := "State agency", what := "accept any reasonable documentary evidence provided", quote := "shall accept any reasonable documentary evidence" },
+        { kind := .duty, who := "State agency", what := "accept accurate third party verification from collateral contacts", quote := "shall also accept verification from collateral" },
+        { kind := .duty, who := "State agency", what := "ask for alternate collateral contact and document casefile", cond := ["designated collateral contact is unacceptable"], quote := "shall ask the household to designate" },
+        { kind := .duty, who := "State agency", what := "use collateral contacts if acceptable and better service", quote := "shall use collateral contacts, rather than" },
+        { kind := .duty, who := "State agency", what := "use home visits only if other verification unavailable", cond := ["agency attempts advance scheduling"], quote := "Home visits shall be used as" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.7», "a/6/iv", some 14⟩, rules := [{ kind := .duty, who := "State agency", what := "document casefiles in sufficient detail", quote := "Casefiles must be documented to support" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.7», "a/6/v", some 15⟩, rules := [{ kind := .duty, who := "State agency", what := "verify gross income change if source or amount changed", cond := ["source changed or amount changed >$100"], amt := "$100", quote := "shall verify a change in gross" },
+        { kind := .permission, who := "State agency", what := "verify unchanged or small income changes", quote := "may verify income which is unchanged" },
+        { kind := .prohibition, who := "State agency", what := "verify unchanged non-income information at recertification", exc := ["information is questionable"], refs := [⟨UsLaw.Cfr.T7.«s253.7», "a/6/ii", some 12⟩], quote := "shall not be verified at recertification" },
+        { kind := .duty, who := "State agency", what := "provide eligible households opportunity to participate", when := "within seven calendar days excluding weekends", quote := "not later than seven calendar days" },
+        { kind := .definition, who := "filed application", what := "application received with name, address, and signature", quote := "An application is filed the day" },
+        { kind := .duty, who := "State agency", what := "authorize USDA Foods distribution for one month pending verification", cond := ["eligibility not determined in seven days"], quote := "shall authorize the distribution of USDA" },
+        { kind := .prohibition, who := "State agency", what := "distribute further USDA Foods without completing eligibility determination", quote := "No further distribution of USDA Foods" },
+        { kind := .duty, who := "State agency", what := "provide opportunity to obtain USDA Foods within one day", cond := ["no income or hardship likely"], when := "within one calendar day excluding weekends", quote := "within one calendar day excluding weekends" },
+        { kind := .duty, who := "State agency", what := "provide same day expedited service if possible", cond := ["household likely to suffer hardship returning"], quote := "shall provide same day service, if" },
+        { kind := .power, who := "FNS", what := "approve other expedited timeframes based on circumstances", cond := ["State agency demonstrates need"], quote := "FNS may approve other expedited timeframes" },
+        { kind := .duty, who := "State agency", what := "postpone verification under paragraph (a)(6) for expedited households", refs := [⟨UsLaw.Cfr.T7.«s253.7», "a", some 0⟩], quote := "shall postpone the verification required under" },
+        { kind := .duty, who := "State agency", what := "verify identity and address through contact or documentary evidence", quote := "shall verify the household's identity and" },
+        { kind := .duty, who := "State agency", what := "complete verification prior to subsequent month distribution", scope := "expedited certifications", quote := "shall complete the verification for households" },
+        { kind := .permission, who := "Household", what := "designate authorized representative for certification or food distribution", quote := "may designate an authorized representative to" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.7», "a/10/i", some 20⟩, rules := [{ kind := .permission, who := "Household", what := "designate adult nonhousehold member in writing as representative", cond := ["head or spouse cannot apply"], quote := "adult nonhousehold member may be designated" },
+        { kind := .duty, who := "Household", what := "designate nonhousehold member as representative only if aware", quote := "only if they are sufficiently aware" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.7», "a/10/ii", some 21⟩, rules := [{ kind := .permission, who := "Household", what := "designate emergency authorized representative in writing", cond := ["illness or unforeseen circumstances prevent obtaining"], quote := "permitted to designate an emergency authorized" },
+        { kind := .power, who := "State agency", what := "distribute USDA Foods to members or representatives presenting ID", quote := "may distribute USDA Foods to household" },
+        { kind := .duty, who := "State agency", what := "take into account received income and reasonably certain income", quote := "shall take into account the income" },
+        { kind := .prohibition, who := "State agency", what := "count uncertain anticipated income", quote := "uncertain shall not be counted by" },
+        { kind := .power, who := "State agency", what := "elect to average income", cond := ["receipt certain, amount fluctuates, near limit"], quote := "may elect to average income provided" },
+        { kind := .duty, who := "State agency", what := "use past 30 days income as indicator of future", exc := ["income changes occurred or can anticipate"], quote := "shall use income received in the" },
+        { kind := .effect, who := "income anticipated during certification period", what := "counted as income only in expected month", exc := ["income is averaged"], quote := "counted as income only in the" },
+        { kind := .duty, who := "State agency", what := "annualize self-employment income over 12 months", cond := ["income represents household's annual support"], quote := "shall be annualized over a 12-month" },
+        { kind := .duty, who := "State agency", what := "average self-employment income over intended period", cond := ["income represents part of annual support"], quote := "shall be averaged over the period" },
+        { kind := .duty, who := "State agency", what := "divide net self-employment income by number of months", quote := "divide the net self-employment income" },
+        { kind := .effect, who := "capital payments, taxes, retirement savings, personal expenses", what := "not allowable costs of doing business", quote := "will not be allowable costs of" },
+        { kind := .duty, who := "State agency", what := "add net self-employment income to other earned income", quote := "net self-employment income shall be" },
+        { kind := .duty, who := "State agency", what := "subtract dependent care costs from total monthly income", quote := "dependent care shall be subtracted from" },
+        { kind := .duty, who := "State agency", what := "compare total net monthly income to eligibility standard", quote := "total net monthly income shall be" },
+        { kind := .duty, who := "State agency", what := "establish definite certification periods for receiving benefits", quote := "shall establish definite periods of time" },
+        { kind := .duty, who := "State agency", what := "conform certification periods to calendar months", quote := "Certification periods shall conform to calendar" },
+        { kind := .duty, who := "State agency", what := "assign certification period based on expected stability", quote := "shall be assigned a certification period" },
+        { kind := .prohibition, who := "State agency", what := "assign certification period exceeding 12 months", exc := ["all adult members elderly or disabled"], amt := "12 months; 24 months", quote := "In no event may a certification" },
+        { kind := .duty, who := "State agency", what := "contact household member at least once every 12 months", cond := ["certification period exceeds 12 months"], quote := "must be contacted by the State" },
+        { kind := .duty, who := "State agency", what := "document annual contact in case file", quote := "case file must document the contact" },
+        { kind := .duty, who := "State agency", what := "provide written notice of eligibility with period dates", cond := ["application is approved"], quote := "shall provide the household a written" },
+        { kind := .duty, who := "State agency", what := "advise expedited households of postponed verification condition", quote := "advised that the subsequent month's eligibility" },
+        { kind := .duty, who := "State agency", what := "provide written notice of denial explaining basis and rights", cond := ["application is denied"], quote := "shall provide the household written notice" },
+        { kind := .duty, who := "State agency", what := "provide timely and adequate advance notice before adverse action", exc := ["voluntarily switching to SNAP"], when := "within 10 days of determination", quote := "shall provide the household timely and" },
+        { kind := .effect, who := "adverse action", what := "takes effect next distribution following advance notice expiration", exc := ["household requests fair hearing"], quote := "adverse action must take effect with" },
+        { kind := .effect, who := "advance notice of adverse action", what := "timely if notice period includes at least 10 days", amt := "10 days", quote := "considered timely if the advance notice" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.7», "b/3/iii/C/1", some 46⟩, rules := [{ kind := .duty, who := "State agency", what := "include reason for adverse action in notice", scope := "notice of adverse action", refs := [⟨UsLaw.Cfr.T7.«s253.7», "a/10/ii", some 21⟩], quote := "reason for the adverse action" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.7», "b/3/iii/C/2", some 47⟩, rules := [{ kind := .duty, who := "State agency", what := "include effective date of adverse action in notice", scope := "notice of adverse action", refs := [⟨UsLaw.Cfr.T7.«s253.7», "a/10/ii", some 21⟩], quote := "date the adverse action will take" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.7», "b/3/iii/C/3", some 48⟩, rules := [{ kind := .duty, who := "State agency", what := "include right to fair hearing and continued benefits in notice", scope := "notice of adverse action", refs := [⟨UsLaw.Cfr.T7.«s253.7», "a/10/ii", some 21⟩], quote := "right to request a fair hearing" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.7», "b/3/iii/C/4", some 49⟩, rules := [{ kind := .duty, who := "State agency", what := "include deadline to request fair hearing in notice", scope := "notice of adverse action", refs := [⟨UsLaw.Cfr.T7.«s253.7», "a/10/ii", some 21⟩], quote := "date by which the household must" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.7», "b/3/iii/C/5", some 50⟩, rules := [{ kind := .duty, who := "State agency", what := "include liability for overissuances in notice", scope := "notice of adverse action", refs := [⟨UsLaw.Cfr.T7.«s253.7», "a/10/ii", some 21⟩], quote := "liability of the household for any" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.7», "b/3/iii/C/6", some 51⟩, rules := [{ kind := .duty, who := "State agency", what := "include contact telephone and address in notice", scope := "notice of adverse action", refs := [⟨UsLaw.Cfr.T7.«s253.7», "a/10/ii", some 21⟩], quote := "telephone number and address of someone" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.7», "b/3/iii/C/7", some 52⟩, rules := [{ kind := .duty, who := "State agency", what := "include free legal representation contact in notice", cond := ["free legal representation available"], scope := "notice of adverse action", refs := [⟨UsLaw.Cfr.T7.«s253.7», "a/10/ii", some 21⟩], quote := "individual or organization that provides free" },
+        { kind := .duty, who := "State agency", what := "continue USDA Foods distribution pending fair hearing", cond := ["household requests hearing during advance period"], quote := "continue distribution of USDA Foods to" },
+        { kind := .duty, who := "State agency", what := "establish claim against household for overissuances", cond := ["household received excess USDA Foods"], refs := [⟨UsLaw.Cfr.T7.«s253.9», "", none⟩], quote := "must establish a claim against the" },
+        { kind := .duty, who := "State agency", what := "provide initial demand letter with notice of adverse action", quote := "initial demand letter for repayment must" },
+        { kind := .duty, who := "State agency", what := "develop procedures for reporting household circumstance changes", quote := "must develop procedures for how changes" },
+        { kind := .duty, who := "Participating household", what := "report specified changes within 10 calendar days", when := "within 10 calendar days", quote := "required to report the following changes" },
+        { kind := .duty, who := "State agency", what := "issue adverse action notice within 10 days of report", cond := ["household ineligible or reduced benefits"], when := "not later than ten days", quote := "notice of adverse action not later" },
+        { kind := .duty, who := "State agency", what := "notify household of benefit increase effective next month", cond := ["reported change increases USDA Foods"], when := "not later than the month following", quote := "increase shall be effective not later" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.7», "c/1/i", some 57⟩, rules := [{ kind := .duty, who := "Participating household", what := "report change in household composition", scope := "reporting changes", refs := [⟨UsLaw.Cfr.T7.«s253.7», "b/3/iii/C/7", some 52⟩], quote := "change in household composition" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.7», "c/1/ii", some 58⟩, rules := [{ kind := .duty, who := "Participating household", what := "report increase in gross monthly income over $100", amt := "$100", scope := "reporting changes", refs := [⟨UsLaw.Cfr.T7.«s253.7», "b/3/iii/C/7", some 52⟩], quote := "gross monthly income of more than" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.7», "c/1/iii", some 59⟩, rules := [{ kind := .duty, who := "Participating household", what := "report change in residence", scope := "reporting changes", refs := [⟨UsLaw.Cfr.T7.«s253.7», "b/3/iii/C/7", some 52⟩], quote := "change in residence" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.7», "c/1/iv", some 60⟩, rules := [{ kind := .duty, who := "Participating household", what := "report when household no longer incurs shelter/utility expense", scope := "reporting changes", refs := [⟨UsLaw.Cfr.T7.«s253.7», "b/3/iii/C/7", some 52⟩], quote := "no longer incurs a shelter and" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.7», "c/1/v", some 61⟩, rules := [{ kind := .duty, who := "Participating household", what := "report change in legal obligation to pay child support", scope := "reporting changes", refs := [⟨UsLaw.Cfr.T7.«s253.7», "b/3/iii/C/7", some 52⟩], quote := "change in the legal obligation to" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.7», "d/1", some 64⟩, rules := [{ kind := .duty, who := "State agency", what := "develop procedure for notifying household of expiration and recertification", quote := "develop a procedure for notifying the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.7», "d/2", some 65⟩, rules := [{ kind := .duty, who := "State agency", what := "approve or deny recertification prior to expiration", quote := "approve or deny a household's application" },
+        { kind := .duty, who := "State agency", what := "provide uninterrupted USDA Foods distribution", cond := ["household applies in last month of period"], quote := "opportunity to obtain USDA Foods distribution" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.7», "d/3", some 66⟩, rules := [{ kind := .duty, who := "State agency", what := "continue USDA Foods distribution if fair hearing timely requested", cond := ["denied at recertification and timely requests"], quote := "continue distribution of USDA Foods to" },
+        { kind := .prohibition, who := "Household", what := "participate simultaneously in SNAP and Food Distribution Program", quote := "No household shall be allowed to" },
+        { kind := .duty, who := "State agency", what := "inform applicant households of dual participation prohibition", quote := "shall inform each applicant household of" },
+        { kind := .duty, who := "State agency", what := "develop method employing monthly lists to detect dual participation", quote := "shall develop a method to detect" },
+        { kind := .right, who := "Household", what := "elect to participate in SNAP or Food Distribution Program", cond := ["eligible for both on reservation"], quote := "may elect to participate in either" },
+        { kind := .permission, who := "Household", what := "switch programs within certification period by terminating participation", quote := "switch from one program to the" },
+        { kind := .effect, who := "Household", what := "receive benefits only in currently certified program", when := "during certified month", quote := "can only receive benefits in the" },
+        { kind := .effect, who := "Household", what := "eligibility terminated on last day of notice month", cond := ["voluntarily withdrawing to switch programs"], quote := "eligibility terminated for the program in" },
+        { kind := .effect, who := "Household", what := "entitlement begins month following termination in previous program", quote := "begin in the month following the" },
+        { kind := .exemption, who := "Disqualified member", what := "ineligible to participate in Food Distribution Program", cond := ["IPV or failure to pay claim"], refs := [⟨UsLaw.Cfr.T7.«s253.8», "", none⟩, ⟨UsLaw.Cfr.T7.«s273.16», "", none⟩], quote := "following are not eligible to participate" },
+        { kind := .effect, who := "Disqualified member income", what := "pro rata share counted as income to remaining members", quote := "pro rata share of the income" },
+        { kind := .prohibition, who := "State agency", what := "include disqualified member when determining household size", quote := "disqualified member will not be included" },
+        { kind := .permission, who := "State agency", what := "allow joint Food Distribution and PA or GA application", cond := ["administers both programs on reservation"], quote := "allow a household to apply for" },
+        { kind := .duty, who := "State agency", what := "use joint application forms under joint processing", quote := "shall use joint application forms that" },
+        { kind := .duty, who := "State agency", what := "process PA/GA application as Food Distribution application", exc := ["household indicates it does not want Foods"], quote := "process all applications for PA or" },
+        { kind := .duty, who := "State agency", what := "conduct single interview for PA/GA and Food Distribution", exc := ["unable within Food Distribution processing standards"], refs := [⟨UsLaw.Cfr.T7.«s253.7», "a/6/v", some 15⟩], quote := "conduct a single interview for PA" },
+        { kind := .permission, who := "State agency", what := "verify PA/GA eligibility factors under PA/GA rules", quote := "may verify those factors of eligibility" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.7», "g/4", some 82⟩, rules := [{ kind := .duty, who := "PA household", what := "comply with food distribution reporting requirements", quote := "same reporting requirements as any other" },
+        { kind := .effect, who := "change reported to PA worker", what := "considered reported for food distribution purposes", quote := "considered to have reported the change" },
+        { kind := .duty, who := "GA household", what := "comply with PA reporting requirements under joint processing", quote := "applied to GA households in project" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.7», "g/5", some 83⟩, rules := [{ kind := .duty, who := "State agency", what := "follow Food Distribution Program timeliness rules for certification", quote := "must follow all Food Distribution Program" },
+        { kind := .duty, who := "State agency", what := "provide fair hearing to aggrieved household", quote := "shall provide a fair hearing to" },
+        { kind := .duty, who := "State agency", what := "conduct hearing, decide, and notify within 60 days", when := "within 60 days of request", quote := "notify the household of the decision" },
+        { kind := .duty, who := "State agency", what := "implement hearing changes effective next scheduled distribution", quote := "implement these changes to be effective" },
+        { kind := .right, who := "Household", what := "receive postponement of scheduled hearing up to 30 days", amt := "30 days", quote := "entitled to receive, a postponement of" },
+        { kind := .duty, who := "State agency", what := "inform household of hearing rights at application", quote := "shall be informed of its right" },
+        { kind := .duty, who := "State agency", what := "publish hearing procedures and make available", quote := "Hearing procedures shall be published by" },
+        { kind := .right, who := "Household", what := "request hearing on agency action in prior 90 days", amt := "90 days", quote := "allowed to request a hearing on" },
+        { kind := .definition, who := "Request for a hearing", what := "clear expression by household wishing higher authority review", quote := "clear expression, oral or written, by" },
+        { kind := .duty, who := "State agency", what := "make hearing preparation materials available without charge", quote := "make available without charge the specific" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.7», "h/6", some 92⟩, rules := [{ kind := .prohibition, who := "State agency", what := "deny or dismiss hearing request", exc := ["untimely, withdrawn in writing, or unexcused absence"], quote := "shall not deny or dismiss a" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.7», "h/7", some 96⟩, rules := [{ kind := .duty, who := "State agency", what := "provide written notice of hearing at least 15 days prior", when := "at least 15 days prior", quote := "advance written notice shall be provided" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.7», "h/8", some 101⟩, rules := [{ kind := .duty, who := "State agency", what := "designate impartial hearing official with no personal interest", quote := "Hearings shall be conducted by an" },
+        { kind := .duty, who := "Hearing official", what := "render hearing decision resolving dispute", refs := [⟨UsLaw.Cfr.T7.«s253.7», "h/10", some 108⟩], quote := "Render a hearing decision in the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.7», "h/9", some 107⟩, rules := [{ kind := .duty, who := "State agency representative and household", what := "attend fair hearing", quote := "hearing shall be attended by a" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.7», "h/10", some 108⟩, rules := [{ kind := .duty, who := "State agency", what := "provide household adequate opportunity to examine records and present case", quote := "must be given adequate opportunity to" },
+        { kind := .duty, who := "State agency", what := "provide free copy of relevant casefile portions upon request", quote := "provide a free copy of the" },
+        { kind := .prohibition, who := "State agency", what := "introduce protected confidential information at hearing", quote := "Confidential information that is protected from" },
+        { kind := .duty, who := "Hearing official", what := "base decision on exclusive record complying with Federal law", quote := "Decisions of the hearing officials shall" },
+        { kind := .effect, who := "hearing decision", what := "binding on State agency", quote := "binding on the State agency and" },
+        { kind := .duty, who := "State agency", what := "issue decision notice to household within 10 days", when := "within 10 days of decision", quote := "must issue a notice to the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.7», "h/11/iii/A", some 119⟩, rules := [{ kind := .duty, who := "State agency", what := "advise household of right to judicial review", cond := ["decision upheld adverse action"], quote := "advise the household of the right" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.7», "h/11/iii/B", some 120⟩, rules := [{ kind := .duty, who := "State agency", what := "include disqualification details in notice", cond := ["decision upheld disqualification"], quote := "notice must also include the reason" },
+        { kind := .duty, who := "State agency", what := "revise demand letter to include appeal overissuances", exc := ["decision requires claim cancellation"], quote := "must revise the demand letter for" },
+        { kind := .duty, who := "State agency", what := "offer agency conference to household requesting immediate resolution", quote := "shall offer agency conferences to households" },
+        { kind := .duty, who := "State agency", what := "advise household that agency conference is optional", quote := "advise households that use of an" },
+        { kind := .duty, who := "State agency", what := "schedule agency conference within four working days", exc := ["household requests later or declines"], when := "within four working days of request", quote := "scheduled within four working days of" }] }],
+    worded := [some 0, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 20, some 21, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 57, some 58, some 59, some 60, some 61, some 64, some 65, some 66, some 82, some 83, some 92, some 96, some 101, some 107, some 108, some 119, some 120] }
+
+noncomputable def c_s253_8 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s253.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s253.8», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.8», "a/1", some 1⟩, rules := [{ kind := .definition, who := "intentional program violation", what := "act obtaining benefits without entitlement deceitfully", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.8», "a/2", some 2⟩, rules := [{ kind := .definition, who := "intentional program violation", what := "violating statute or regulation deceitfully", refs := [⟨UsLaw.Cfr.T7.«s253.8», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.8», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.8», "b/1", some 4⟩, rules := [{ kind := .effect, who := "household member", what := "ineligible to participate for 12 months", cond := ["first intentional program violation"], refs := [⟨UsLaw.Cfr.T7.«s253.8», "b", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.8», "b/2", some 5⟩, rules := [{ kind := .effect, who := "household member", what := "ineligible to participate for 24 months", cond := ["second intentional program violation"], refs := [⟨UsLaw.Cfr.T7.«s253.8», "b", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.8», "b/3", some 6⟩, rules := [{ kind := .effect, who := "household member", what := "ineligible to participate permanently", cond := ["third intentional program violation"], refs := [⟨UsLaw.Cfr.T7.«s253.8», "b", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.8», "c", some 7⟩, rules := [{ kind := .effect, who := "household member", what := "only violator disqualified from participation", refs := [⟨UsLaw.Cfr.T7.«s253.8», "e/5", some 14⟩, ⟨UsLaw.Cfr.T7.«s253.8», "h", some 26⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.8», "d", some 8⟩, rules := [{ kind := .right, who := "household member", what := "appeal intentional program violation disqualification", refs := [⟨UsLaw.Cfr.T7.«s253.7», "h/1", some 85⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.8», "e", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.8», "f", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.8», "g", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.8», "g/2/i", some 24⟩, rules := [{ kind := .duty, who := "State agency", what := "warn failure to appear bases decision on agency info", refs := [⟨UsLaw.Cfr.T7.«s253.7», "h/7", some 96⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.8», "g/2/ii", some 25⟩, rules := [{ kind := .duty, who := "State agency", what := "state hearing does not prevent prosecution or collection", refs := [⟨UsLaw.Cfr.T7.«s253.7», "h/7", some 96⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.8», "h", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.8», "e/1", some 10⟩, rules := [{ kind := .duty, who := "State agency", what := "implement administrative disqualification procedures", refs := [⟨UsLaw.Cfr.T7.«s253.8», "", none⟩], quote := "\"must implement administrative disqualification procedures\"" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.8», "e/2", some 11⟩, rules := [{ kind := .duty, who := "State agency", what := "inform households in writing of penalties", when := "each application or recertification", quote := "\"must inform households in writing\"" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.8», "e/3", some 12⟩, rules := [{ kind := .duty, who := "State agency", what := "attempt to substantiate intentional program violations", refs := [⟨UsLaw.Cfr.T7.«s253.8», "a", some 0⟩], quote := "\"must attempt to substantiate all\"" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.8», "e/4", some 13⟩, rules := [{ kind := .duty, who := "State agency", what := "provide household member disqualification notice", when := "within 10 days of substantiating", refs := [⟨UsLaw.Cfr.T7.«s253.8», "f", some 18⟩], quote := "\"must provide the household member\"" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.8», "e/5", some 14⟩, rules := [{ kind := .duty, who := "State agency", what := "advise remaining members of benefit changes", refs := [⟨UsLaw.Cfr.T7.«s253.8», "c", some 7⟩], quote := "\"must advise any remaining household\"" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.8», "e/6", some 15⟩, rules := [{ kind := .duty, who := "State agency", what := "provide opportunity for fair hearing appeal", refs := [⟨UsLaw.Cfr.T7.«s253.7», "h", some 84⟩], quote := "\"must provide the household member\"" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.8», "e/7", some 16⟩, rules := [{ kind := .duty, who := "State agency", what := "refer substantiated violations for prosecution", exc := ["legal criteria for prosecution unmet"], quote := "\"must refer all substantiated cases\"" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.8», "e/8", some 17⟩, rules := [{ kind := .duty, who := "State agency", what := "establish claims and pursue collection", refs := [⟨UsLaw.Cfr.T7.«s253.9», "", none⟩], quote := "\"must establish claims, and pursue\"" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.8», "f/1", some 19⟩, rules := [{ kind := .duty, who := "State agency", what := "issue disqualification notice with advance period", when := "within 10 days of substantiating", quote := "\"must issue to the household member\"" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.8», "f/2", some 20⟩, rules := [{ kind := .duty, who := "State agency", what := "ensure notice conforms to adverse action requirements", refs := [⟨UsLaw.Cfr.T7.«s253.7», "b/3/iii/C", some 45⟩], quote := "\"must conform to the requirements\"" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.8», "g/1", some 22⟩, rules := [{ kind := .right, who := "household member", what := "request fair hearing to appeal disqualification", refs := [⟨UsLaw.Cfr.T7.«s253.7», "h", some 84⟩], quote := "\"has the right to request\"" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.8», "h/1", some 27⟩, rules := [{ kind := .procedure, who := "State agency", what := "begin disqualification on next scheduled distribution", exc := ["household member requested fair hearing"], refs := [⟨UsLaw.Cfr.T7.«s253.8», "f/1", some 19⟩], quote := "\"must begin with the next scheduled\"" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.8», "h/2", some 28⟩, rules := [{ kind := .procedure, who := "State agency", what := "begin disqualification on next scheduled distribution", cond := ["disqualification upheld by hearing official"], refs := [⟨UsLaw.Cfr.T7.«s253.7», "h/11/iii/B", some 120⟩], quote := "\"must begin with the next scheduled\"" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.8», "h/3", some 29⟩, rules := [{ kind := .procedure, who := "State agency", what := "enforce disqualification uninterrupted for penalty period", refs := [⟨UsLaw.Cfr.T7.«s253.8», "b", some 3⟩], quote := "\"must continue uninterrupted for the\"" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.8», "h/4", some 30⟩, rules := [{ kind := .effect, who := "State agency", what := "apply single penalty for continuous violation", quote := "\"will not be separated so\"" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.8», "h/5", some 31⟩, rules := [{ kind := .duty, who := "State agency", what := "follow court order imposing disqualification", quote := "\"must follow the court order\"" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 18, some 21, some 24, some 25, some 26] }
+
+noncomputable def c_s253_9 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s253.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s253.9», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.9», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.9», "a/1", some 1⟩, rules := [{ kind := .duty, who := "State agency", what := "establish claim against overissued household", quote := "\"must establish a claim against\"" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.9», "a/2", some 2⟩, rules := [{ kind := .effect, who := "State agency", what := "claims procedures specified in FNS Handbook 501", quote := "\"are specified in FNS Handbook\"" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.9», "b/1", some 4⟩, rules := [{ kind := .effect, who := "adult household members", what := "jointly and separately liable for repayment", quote := "\"jointly and separately liable for\"" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s253.9», "b/2", some 5⟩, rules := [{ kind := .effect, who := "adult household members", what := "responsibility for repayment continues post-participation", refs := [⟨UsLaw.Cfr.T7.«s253.9», "b/1", some 4⟩], quote := "\"Responsibility for repayment continues even\"" }] }],
+    worded := [some 0, some 3] }
+
+noncomputable def c_s254_1 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s254.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s254.1», "", none⟩, rules := [{ kind := .purpose, who := "Department", what := "set requirements for USDA Foods distribution in Oklahoma", quote := "sets the requirement under which USDA" }] }],
+    worded := [none] }
+
+noncomputable def c_s254_2 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s254.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s254.2», "a", some 0⟩, rules := [{ kind := .definition, who := "Exercises governmental jurisdiction", what := "exercise of authorities granted to ITOs under specified authorities", quote := "Exercises governmental jurisdiction means the exercise" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s254.2», "b", some 1⟩, rules := [{ kind := .definition, who := "FNS service area", what := "areas over which FNS approved food distribution program", quote := "FNS service area means the areas" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s254.2», "c", some 2⟩, rules := [{ kind := .definition, who := "Food Distribution Program", what := "program for households on Indian reservations under specified statutes", quote := "Food Distribution Program means a food" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s254.2», "d", some 3⟩, rules := [{ kind := .definition, who := "Indian tribal household", what := "household with at least one member recognized by Indian tribe", refs := [⟨UsLaw.Cfr.T7.«s253.2», "", none⟩], quote := "Indian tribal household means a household" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s254.2», "e", some 4⟩, rules := [{ kind := .definition, who := "Indian tribal organization (ITO)", what := "tribe, band, group, tribal organization, or intertribal council", quote := "Indian tribal organization (ITO) means (1)" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s254.2», "f", some 5⟩, rules := [{ kind := .definition, who := "Overissuance", what := "dollar value of issued foods exceeding eligible dollar value", quote := "Overissuance means the dollar value of" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s254.2», "g", some 6⟩, rules := [{ kind := .definition, who := "State agency", what := "capable ITO or agency of State government administering program", quote := "State agency means the ITO of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s254_3 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s254.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s254.3», "a", some 0⟩, rules := [{ kind := .effect, who := "Department", what := "incorporate all provisions of part 253 except as modified", quote := "provisions of part 253 are herein" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s254.3», "b", some 1⟩, rules := [{ kind := .effect, who := "Department", what := "replace section 253.4 with section 254.3", refs := [⟨UsLaw.Cfr.T7.«s253.4», "", none⟩, ⟨UsLaw.Cfr.T7.«s254.3», "", none⟩], quote := "Section 253.4 Administration, does not" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s254.3», "c", some 2⟩, rules := [{ kind := .power, who := "FNS", what := "determine, settle, and adjust claims against an ITO", quote := "power to determine the amount of" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s254.3», "d", some 3⟩, rules := [{ kind := .duty, who := "ITO", what := "administer program within approved FNS service areas", cond := ["FNS determines ITO capable"], quote := "shall be responsible for the Food" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s254.3», "e", some 4⟩, rules := [{ kind := .duty, who := "ITO of tribe in Oklahoma", what := "document organization under Oklahoma Act or BIA regulations", refs := [⟨UsLaw.Cfr.T7.«s254.2», "", none⟩], quote := "must document to the satisfaction of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s254_4 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s254.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s254.4», "a", some 0⟩, rules := [{ kind := .duty, who := "ITO", what := "file application with FNS Regional Office", quote := "shall file an application with the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s254.4», "b/1", some 2⟩, rules := [{ kind := .duty, who := "FNS", what := "consult sources and consider management and fiscal capabilities", when := "determining potential capability of ITO", refs := [⟨UsLaw.Cfr.T7.«s254.4», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T7.«s254.4», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T7.«s254.4», "b/1/iii", some 5⟩, ⟨UsLaw.Cfr.T7.«s254.4», "b/1/iv", some 6⟩, ⟨UsLaw.Cfr.T7.«s254.4», "b/1/v", some 7⟩, ⟨UsLaw.Cfr.T7.«s254.4», "b/1/vi", some 8⟩, ⟨UsLaw.Cfr.T7.«s254.4», "b/1/vii", some 9⟩], quote := "FNS shall consult with other sources" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s254.4», "b/1/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s254.4», "b/1/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s254.4», "b/1/iii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s254.4», "b/1/iv", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s254.4», "b/1/v", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s254.4», "b/1/vi", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s254.4», "b/1/vii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s254.4», "b/2", some 10⟩, rules := [{ kind := .duty, who := "FNS", what := "determine potential ITO capability within 60 days", when := "within 60 days of receipt", refs := [⟨UsLaw.Cfr.T7.«s254.3», "", none⟩], quote := "determination of potential ITO capability within" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s254.4», "b/3", some 11⟩, rules := [{ kind := .duty, who := "FNS", what := "provide training and technical assistance upon ITO request", cond := ["ITO determined potentially capable"], quote := "provide the ITO's designees with appropriate" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s254.4», "c", some 12⟩, rules := [{ kind := .duty, who := "FNS", what := "select most capable tribe where applicant tribes overlap", quote := "FNS shall select the tribe most" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s254_5 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s254.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s254.5», "a", some 0⟩, rules := [{ kind := .duty, who := "State agency", what := "certify applicant households under sections 253.6 and 253.7", refs := [⟨UsLaw.Cfr.T7.«s253.6», "", none⟩, ⟨UsLaw.Cfr.T7.«s253.7», "", none⟩], quote := "All applicant households shall be certified" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s254.5», "b", some 1⟩, rules := [{ kind := .right, who := "Indian tribal households", what := "participate in Food Distribution Program in FNS service areas", scope := "FNS service areas", refs := [⟨UsLaw.Cfr.T7.«s254.2», "", none⟩], quote := "Only Indian tribal households, as defined" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s2610_1 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s2610.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s2610.1», "a", some 0⟩, rules := [{ kind := .establishment, who := "Office of Inspector General", what := "independent and objective unit headed by Inspector General", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2610.1», "b", some 1⟩, rules := [{ kind := .duty, who := "OIG", what := "conduct and supervise audits and investigations, and inform Secretary and Congress", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2610.1», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2610.1», "c/1", some 3⟩, rules := [{ kind := .power, who := "IG", what := "provide policy direction, conduct, supervise, and coordinate audits and investigations", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2610.1», "c/2", some 4⟩, rules := [{ kind := .duty, who := "IG", what := "review legislation and regulations and recommend to Secretary and Congress", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2610.1», "c/3", some 5⟩, rules := [{ kind := .power, who := "IG", what := "recommend policies, conduct, supervise, or coordinate other USDA activities", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2610.1», "c/4", some 6⟩, rules := [{ kind := .power, who := "IG", what := "recommend policies, conduct, supervise, or coordinate interagency relationships", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2610.1», "c/5", some 7⟩, rules := [{ kind := .duty, who := "IG", what := "keep Secretary and Congress fully and currently informed", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2610.1», "c/6", some 8⟩, rules := [{ kind := .duty, who := "IG", what := "report expeditiously to Attorney General suspected Federal criminal violations", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2610.1», "c/7", some 9⟩, rules := [{ kind := .right, who := "IG", what := "access all records and materials available to USDA relating to programs", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2610.1», "c/8", some 10⟩, rules := [{ kind := .power, who := "IG", what := "make necessary or desirable investigations and reports", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2610.1», "c/9", some 11⟩, rules := [{ kind := .power, who := "IG", what := "request necessary information or assistance from governmental agencies", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2610.1», "c/10", some 12⟩, rules := [{ kind := .power, who := "IG", what := "issue subpoenas for information, documents, records, data, and evidence", exc := ["from Federal agencies"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2610.1», "c/11", some 13⟩, rules := [{ kind := .power, who := "IG", what := "administer to or take oaths, affirmations, or affidavits", when := "necessary in performance of functions", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2610.1», "c/12", some 14⟩, rules := [{ kind := .right, who := "IG", what := "direct and prompt access to Secretary when necessary", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2610.1», "c/13", some 15⟩, rules := [{ kind := .power, who := "IG", what := "select, appoint, and employ necessary OIG officers and employees", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2610.1», "c/14", some 16⟩, rules := [{ kind := .power, who := "IG", what := "obtain services under 5 U.S.C. 3109", refs := [⟨UsLaw.Usc.T5.«s3109», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2610.1», "c/15", some 17⟩, rules := [{ kind := .power, who := "IG", what := "enter into contracts and arrangements and make necessary payments", cond := ["provided in advance by appropriation act"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2610.1», "c/16", some 18⟩, rules := [{ kind := .power, who := "IG", what := "receive and investigate complaints from Department employees", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2610.1», "c/17", some 19⟩, rules := [{ kind := .duty, who := "IG", what := "designate Whistleblower Protection Ombudsman to educate employees", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2610.1», "d", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2610.1», "d/1", some 21⟩, rules := [{ kind := .power, who := "IG", what := "advise Secretary and General officers in planning, development, and execution", refs := [⟨UsLaw.Cfr.T7.«s2.33», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2610.1», "d/2", some 22⟩, rules := [{ kind := .power, who := "IG", what := "determine availability of OIG personnel to assist security office", when := "requested by Secretary's security office", refs := [⟨UsLaw.Cfr.T7.«s2.33», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2610.1», "d/3", some 23⟩, rules := [{ kind := .duty, who := "IG", what := "serve as Department liaison official for GAO audits", refs := [⟨UsLaw.Cfr.T7.«s2.33», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2610.1», "e", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2610.1», "e/1", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2610.1», "e/1/i", some 26⟩, rules := [{ kind := .power, who := "designated OIG employees", what := "make arrest without warrant for criminal felony violations", refs := [⟨UsLaw.Usc.T7.«s2270», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2610.1», "e/1/ii", some 27⟩, rules := [{ kind := .power, who := "designated OIG employees", what := "execute and serve warrants for arrest, search, or seizure", refs := [⟨UsLaw.Usc.T7.«s2270», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2610.1», "e/1/iii", some 28⟩, rules := [{ kind := .power, who := "designated OIG employees", what := "carry a firearm", refs := [⟨UsLaw.Usc.T7.«s2270», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2610.1», "e/2", some 29⟩, rules := [{ kind := .power, who := "IG", what := "issue directives and take actions prescribed by Secretary's rules", refs := [⟨UsLaw.Usc.T7.«s2270», "", none⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29] }
+
+noncomputable def c_s2610_2 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s2610.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s2610.2», "a", some 0⟩, rules := [{ kind := .establishment, who := "OIG headquarters", what := "headquarters in DC with immediate office and four operational units", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2610.2», "b/1", some 2⟩, rules := [{ kind := .power, who := "Director of OCI", what := "perform quality assurance, internal control reviews, and misconduct investigations", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2610.2», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Counsel to the Inspector General", what := "provide legal advice and representation and manage specified OIG programs", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2610.2», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Director of the Office of Diversity and Conflict Resolution", what := "advise leadership and guide personnel on civil rights and dispute processes", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2610.2», "c/1", some 6⟩, rules := [{ kind := .duty, who := "AIG/A", what := "carry out domestic and foreign audit operations through designated offices", refs := [⟨UsLaw.Cfr.T7.«s2610.3», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2610.2», "c/2", some 7⟩, rules := [{ kind := .duty, who := "Assistant Inspector General for Data Sciences", what := "carry out OIG data sciences operations through headquarters office", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2610.2», "c/3", some 8⟩, rules := [{ kind := .duty, who := "AIG/I", what := "carry out domestic and foreign investigative operations through designated offices", refs := [⟨UsLaw.Cfr.T7.«s2610.3», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2610.2», "c/4", some 9⟩, rules := [{ kind := .duty, who := "Assistant Inspector General for Management", what := "manage OIG policies, procedures, management programs, and IT systems", quote := "" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s2610_3 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s2610.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s2610.3», "a", some 0⟩, rules := [{ kind := .duty, who := "each regional Audit Director", what := "supervise OIG auditing activities within assigned geographic area", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2610.3», "b", some 1⟩, rules := [{ kind := .duty, who := "each regional Special Agent-in-Charge", what := "supervise OIG investigative activities within assigned geographic area", quote := "" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s2610_4 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s2610.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s2610.4», "a", some 0⟩, rules := [{ kind := .procedure, who := "Heads of USDA agencies", what := "direct requests for audit or investigative service to designated OIG officials", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2610.4», "b", some 1⟩, rules := [{ kind := .permission, who := "Agency officials or other employees", what := "direct any warranting audit or investigation matter to IG", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2610.4», "c", some 2⟩, rules := [{ kind := .permission, who := "non-USDA personnel", what := "address communications regarding audit or investigative matters to IG", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2610.4», "d", some 3⟩, rules := [{ kind := .procedure, who := "USDA employees and the general public", what := "report fraud, waste, abuse, mismanagement, or misconduct through designated channels", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2610.4», "d/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2610.4», "d/1/i", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2610.4», "d/1/ii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2610.4», "d/1/iii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2610.4», "d/1/iv", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2610.4», "d/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2610.4», "d/3", some 10⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s2610_5 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s2610.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s2610.5», "a", some 0⟩, rules := [{ kind := .power, who := "designated AIGs, Directors, Counsel, and SACs", what := "take necessary actions to carry out assigned functions, including redelegation", refs := [⟨UsLaw.Cfr.T7.«s2610.2», "", none⟩, ⟨UsLaw.Cfr.T7.«s2610.3», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2610.5», "b", some 1⟩, rules := [{ kind := .power, who := "IG", what := "establish policies, allocate funds, determine jurisdiction, and exercise delegated powers", quote := "" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s2620_1 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s2620.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s2620.1», "", none⟩, rules := [{ kind := .purpose, who := "OIG", what := "govern availability of OIG records to public upon request", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s2620_2 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s2620.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s2620.2», "", none⟩, rules := [{ kind := .procedure, who := "OIG", what := "make records available for public inspection on OIG website", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s2620_3 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s2620.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s2620.3», "", none⟩, rules := [{ kind := .procedure, who := "record requesters", what := "submit requests for OIG records to OIG's Office of Counsel", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s2620_4 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s2620.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s2620.4», "", none⟩, rules := [{ kind := .duty, who := "Counsel to the Inspector General or designee", what := "give written notice of denial", cond := ["record is exempt and discretionary release improper"], quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s2620_5 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s2620.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s2620.5», "", none⟩, rules := [{ kind := .procedure, who := "requesters", what := "appeal record denial to Inspector General", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s27_1 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s27.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s27.1», "", none⟩, rules := [{ kind := .effect, who := "words in this subpart", what := "singular imports plural and plural imports singular", quote := "shall be deemed to import the" }] }],
+    worded := [none] }
+
+noncomputable def c_s27_10 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s27.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s27.10», "", none⟩, rules := [{ kind := .duty, who := "Authorized employees of the Cotton Division", what := "supervise inspection, weighing, sampling of cotton to be classified", when := "when necessary", quote := "will act, when necessary, as" }] }],
+    worded := [none] }
+
+noncomputable def c_s27_100 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s27.100»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s27.100», "", none⟩, rules := [{ kind := .power, who := "Director", what := "approve or prescribe method of administration in spot markets", scope := "each bona fide spot market", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s27_11 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s27.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s27.11», "", none⟩, rules := [{ kind := .duty, who := "Area Director of each Marketing Services Office", what := "properly perform duties imposed on such office and personnel", refs := [⟨UsLaw.Cfr.T7.«s27.11», "", none⟩], quote := "shall be responsible for the proper" }] }],
+    worded := [none] }
+
+noncomputable def c_s27_12 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s27.12»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s27.12», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "make separate written request for separate classification and certification", quote := "applicant shall make a separate written" }] }],
+    worded := [none] }
+
+noncomputable def c_s27_13 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s27.13»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s27.13», "", none⟩, rules := [{ kind := .permission, who := "applicant", what := "include request for Micronaire determination in classification request", quote := "classification request may include a request" }] }],
+    worded := [none] }
+
+noncomputable def all : List Coverage := [c_s250_53, c_s250_54, c_s250_56, c_s250_57, c_s250_58, c_s250_59, c_s250_60, c_s250_61, c_s250_63, c_s250_64, c_s250_65, c_s250_67, c_s250_68, c_s250_69, c_s250_70, c_s250_71, c_s2500_001, c_s2500_002, c_s2500_003, c_s2500_011, c_s2500_012, c_s2500_013, c_s2500_014, c_s2500_015, c_s2500_016, c_s2500_017, c_s2500_018, c_s2500_021, c_s2500_022, c_s2500_023, c_s2500_024, c_s2500_025, c_s2500_026, c_s2500_031, c_s2500_041, c_s2500_042, c_s2500_043, c_s2500_044, c_s2500_045, c_s2500_046, c_s2500_047, c_s2500_048, c_s2500_049, c_s2500_050, c_s2500_051, c_s2500_052, c_s2500_053, c_s2500_055, c_s2500_056, c_s2500_101, c_s2500_102, c_s2500_103, c_s2500_104, c_s2500_105, c_s2500_106, c_s2500_107, c_s2500_108, c_s2500_109, c_s2502_1, c_s2502_2, c_s2502_3, c_s2502_4, c_s2502_5, c_s2502_6, c_s2502_7, c_s2502_8, c_s251_1, c_s251_10, c_s251_11, c_s251_12, c_s251_13, c_s251_14, c_s251_2, c_s251_3, c_s251_4, c_s251_5, c_s251_6, c_s251_7, c_s251_8, c_s251_9, c_s252_1, c_s252_2, c_s252_3, c_s252_4, c_s252_5, c_s252_6, c_s252_7, c_s253_1, c_s253_10, c_s253_11, c_s253_12, c_s253_2, c_s253_3, c_s253_4, c_s253_5, c_s253_6, c_s253_7, c_s253_8, c_s253_9, c_s254_1, c_s254_2, c_s254_3, c_s254_4, c_s254_5, c_s2610_1, c_s2610_2, c_s2610_3, c_s2610_4, c_s2610_5, c_s2620_1, c_s2620_2, c_s2620_3, c_s2620_4, c_s2620_5, c_s27_1, c_s27_10, c_s27_100, c_s27_11, c_s27_12, c_s27_13]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s789_10, c_s789_11, c_s789_12, c_s789_13, c_s789_14, c_s789_15, c_s789_16, c_s789_17, c_s789_18, c_s789_2, c_s789_20, c_s789_21, c_s789_22, c_s789_23, c_s789_24, c_s789_3, c_s789_30, c_s789_31, c_s789_32, c_s789_33, c_s789_34, c_s789_35, c_s789_36, c_s789_37, c_s789_40, c_s789_41, c_s789_42, c_s789_43, c_s789_50, c_s789_51, c_s789_52, c_s789_53, c_s789_54, c_s789_55, c_s789_60, c_s789_61, c_s789_70, c_s789_71, c_s789_72, c_s789_73, c_s789_8, c_s798_1, c_s798_2, c_s798_3, c_s798_4, c_s798_5, c_s798_6, c_s800_0, c_s800_1, c_s800_115, c_s800_116, c_s800_117].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s800_118, c_s800_125, c_s800_126, c_s800_127, c_s800_128, c_s800_129, c_s800_135, c_s800_136, c_s800_137, c_s800_138, c_s800_139, c_s800_145, c_s800_146, c_s800_147, c_s800_148, c_s800_149, c_s800_15, c_s800_150, c_s800_151, c_s800_152, c_s800_153, c_s800_154, c_s800_155, c_s800_156, c_s800_157, c_s800_158, c_s800_159, c_s800_16, c_s800_160, c_s800_161, c_s800_162, c_s800_163, c_s800_164, c_s800_165, c_s800_166, c_s800_17, c_s800_170, c_s800_171, c_s800_172, c_s800_173, c_s800_174, c_s800_175, c_s800_176, c_s800_177, c_s800_178, c_s800_179, c_s800_18, c_s800_180, c_s800_185, c_s800_186, c_s800_187, c_s800_188, c_s800_189, c_s800_195, c_s800_196, c_s800_197, c_s800_198, c_s800_199, c_s800_2, c_s800_215, c_s800_216, c_s800_217].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s800_218, c_s800_219, c_s800_25, c_s800_26, c_s800_3, c_s800_30].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s250_53, c_s250_54, c_s250_56, c_s250_57, c_s250_58, c_s250_59, c_s250_60, c_s250_61, c_s250_63, c_s250_64, c_s250_65, c_s250_67, c_s250_68, c_s250_69, c_s250_70, c_s250_71, c_s2500_001, c_s2500_002, c_s2500_003, c_s2500_011, c_s2500_012, c_s2500_013, c_s2500_014, c_s2500_015, c_s2500_016, c_s2500_017, c_s2500_018, c_s2500_021, c_s2500_022, c_s2500_023, c_s2500_024, c_s2500_025, c_s2500_026, c_s2500_031, c_s2500_041, c_s2500_042, c_s2500_043, c_s2500_044, c_s2500_045, c_s2500_046, c_s2500_047, c_s2500_048, c_s2500_049, c_s2500_050, c_s2500_051, c_s2500_052, c_s2500_053, c_s2500_055, c_s2500_056, c_s2500_101, c_s2500_102, c_s2500_103, c_s2500_104, c_s2500_105, c_s2500_106, c_s2500_107, c_s2500_108, c_s2500_109, c_s2502_1, c_s2502_2, c_s2502_3, c_s2502_4].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s2502_5, c_s2502_6, c_s2502_7, c_s2502_8, c_s251_1, c_s251_10, c_s251_11, c_s251_12, c_s251_13, c_s251_14, c_s251_2, c_s251_3, c_s251_4, c_s251_5, c_s251_6, c_s251_7, c_s251_8, c_s251_9, c_s252_1, c_s252_2, c_s252_3, c_s252_4, c_s252_5, c_s252_6, c_s252_7, c_s253_1, c_s253_10].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s253_11, c_s253_12, c_s253_2, c_s253_3, c_s253_4, c_s253_5, c_s253_6, c_s253_7, c_s253_8, c_s253_9, c_s254_1, c_s254_2, c_s254_3, c_s254_4, c_s254_5, c_s2610_1].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s2610_2, c_s2610_3, c_s2610_4, c_s2610_5, c_s2620_1, c_s2620_2, c_s2620_3, c_s2620_4, c_s2620_5, c_s27_1, c_s27_10, c_s27_100, c_s27_11, c_s27_12, c_s27_13].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T7.N39

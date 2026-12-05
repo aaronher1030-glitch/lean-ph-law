@@ -1,11 +1,10 @@
 import UsLaw.Kernel.Norm
+import UsLaw.Usc.T10.S0
+import UsLaw.Usc.T10.S1
 import UsLaw.Usc.T10.S10
-import UsLaw.Usc.T10.S12
-import UsLaw.Usc.T10.S2
 import UsLaw.Usc.T10.S3
-import UsLaw.Usc.T10.S4
 import UsLaw.Usc.T37.S0
-import UsLaw.Usc.T42.S15
+import UsLaw.Usc.T42.S25
 import UsLaw.Usc.T5.S1
 import UsLaw.Usc.T5.S3
 
@@ -372,7 +371,7 @@ noncomputable def c_s205 : Coverage :=
       { loc := ⟨UsLaw.Usc.T37.«s205», "e/1", some 29⟩, rules := [{ kind := .prohibition, who := "member who enlists in reserve component", what := "cannot count period of service described in paragraph (2)", refs := [⟨UsLaw.Usc.T37.«s205», "e/2", some 30⟩, ⟨UsLaw.Usc.T37.«s205», "a", some 0⟩], quote := "may not be counted under this section" }] },
       { loc := ⟨UsLaw.Usc.T37.«s205», "e/2", some 30⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T37.«s205», "e/2/A", some 31⟩, rules := [{ kind := .effect, who := "member of reserve component", what := "pre-active duty service under 10 USC 12103(b)/(d) uncreditable", exc := ["member performs inactive-duty training before active duty"], refs := [⟨UsLaw.Usc.T10.«s12103», "b", some 1⟩, ⟨UsLaw.Usc.T10.«s12103», "d", some 5⟩], quote := "before the member begins service on active" }] },
-      { loc := ⟨UsLaw.Usc.T37.«s205», "e/2/B", some 32⟩, rules := [{ kind := .effect, who := "member of reserve component", what := "service under cited enlistment uncreditable", exc := ["active duty ordered under title 10 chapter 1209"], quote := "under an enlistment under [ref] (other than" }] },
+      { loc := ⟨UsLaw.Usc.T37.«s205», "e/2/B", some 32⟩, rules := [{ kind := .effect, who := "member of reserve component", what := "service under cited enlistment uncreditable", exc := ["active duty ordered under title 10 chapter 1209"], quote := "under an enlistment under section 513 of title 10 (other than" }] },
       { loc := ⟨UsLaw.Usc.T37.«s205», "f", some 33⟩, rules := [{ kind := .prohibition, who := "commissioned officer appointed under cited law", what := "cannot count PLC and Marine Corps Reserve concurrent service", exc := ["pre-commissioning active duty or Selected Reserve service"], refs := [⟨UsLaw.Usc.T37.«s205», "a", some 0⟩], quote := "may not include a period of service" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 29, some 30, some 31, some 32, some 33] }
 
@@ -498,7 +497,7 @@ noncomputable def c_s301 : Coverage :=
       { loc := ⟨UsLaw.Usc.T37.«s301», "d/1", some 21⟩, rules := [{ kind := .power, who := "President", what := "suspend hazardous duty incentive pay", when := "in time of war", refs := [⟨UsLaw.Usc.T37.«s301», "a", some 0⟩], quote := "suspend the payment of incentive pay" }] },
       { loc := ⟨UsLaw.Usc.T37.«s301», "d/2", some 22⟩, rules := [{ kind := .prohibition, who := "member", what := "receive more than two hazardous incentive payments", quote := "not more than two payments of" }] },
       { loc := ⟨UsLaw.Usc.T37.«s301», "e", some 23⟩, rules := [{ kind := .permission, who := "member of a uniformed service", what := "receive up to $150 monthly firefighting pay", cond := ["entitled to basic pay", "regular firefighting crew duty"], amt := "up to $150 per month", quote := "may be paid incentive pay under" }] },
-      { loc := ⟨UsLaw.Usc.T37.«s301», "f/1", some 25⟩, rules := [{ kind := .right, who := "reserve or National Guard member", what := "receive 1/30 monthly hazardous incentive pay", cond := ["entitled to compensation under ref", "performing subsection (a) duty"], exc := ["entitled to basic pay for entire month"], refs := [⟨UsLaw.Usc.T37.«s301», "a", some 0⟩, ⟨UsLaw.Usc.T37.«s301», "b", some 14⟩, ⟨UsLaw.Usc.T37.«s301», "c", some 15⟩], quote := "increase in compensation equal to ⁄30" }] },
+      { loc := ⟨UsLaw.Usc.T37.«s301», "f/1", some 25⟩, rules := [{ kind := .right, who := "reserve or National Guard member", what := "receive 1/30 monthly hazardous incentive pay", cond := ["entitled to compensation under ref", "performing subsection (a) duty"], exc := ["entitled to basic pay for entire month"], refs := [⟨UsLaw.Usc.T37.«s301», "a", some 0⟩, ⟨UsLaw.Usc.T37.«s301», "b", some 14⟩, ⟨UsLaw.Usc.T37.«s301», "c", some 15⟩], quote := "increase in compensation equal to" }] },
       { loc := ⟨UsLaw.Usc.T37.«s301», "f/2/A", some 27⟩, rules := [{ kind := .right, who := "member performing f/1 and basic pay duty", what := "combine units and receive proportional compensation increase", cond := ["units meet President's minimum standard"], refs := [⟨UsLaw.Usc.T37.«s301», "f/1", some 25⟩, ⟨UsLaw.Usc.T37.«s301», "b", some 14⟩, ⟨UsLaw.Usc.T37.«s301», "c", some 15⟩], quote := "earned units of measuring entitlement for" }] },
       { loc := ⟨UsLaw.Usc.T37.«s301», "f/2/B", some 28⟩, rules := [{ kind := .right, who := "qualifying member", what := "receive daily increase under f/2/A", refs := [⟨UsLaw.Usc.T37.«s301», "f/2/A", some 27⟩], quote := "entitled to the increase for each" }] },
       { loc := ⟨UsLaw.Usc.T37.«s301», "f/2/C", some 29⟩, rules := [{ kind := .definition, who := "units", what := "significant increments of performance prescribed in regulations", quote := "“units” means the significant increments of" }] }],
@@ -526,7 +525,7 @@ noncomputable def c_s301a : Coverage :=
       { loc := ⟨UsLaw.Usc.T37.«s301a», "b/4/A", some 18⟩, rules := [{ kind := .effect, who := "air battle manager officer rate", what := "rate otherwise applicable under this subsection", refs := [⟨UsLaw.Usc.T37.«s301a», "b", some 11⟩], quote := "rate otherwise applicable to the member" }] },
       { loc := ⟨UsLaw.Usc.T37.«s301a», "b/4/B", some 19⟩, rules := [{ kind := .effect, who := "air battle manager officer rate", what := "prior incentive pay rate before entitlement under section", quote := "rate at which the member was" }] },
       { loc := ⟨UsLaw.Usc.T37.«s301a», "c", some 20⟩, rules := [{ kind := .power, who := "President", what := "suspend aviation career incentive pay", when := "in time of war", quote := "suspend the payment of aviation career" }] },
-      { loc := ⟨UsLaw.Usc.T37.«s301a», "d", some 21⟩, rules := [{ kind := .right, who := "reserve or National Guard member", what := "receive 1/30 monthly aviation career incentive pay", cond := ["entitled to compensation under ref", "performing subsection (a) duty"], exc := ["entitled to basic pay under ref"], refs := [⟨UsLaw.Usc.T37.«s301a», "a", some 0⟩, ⟨UsLaw.Usc.T37.«s301a», "b", some 11⟩], quote := "increase in compensation equal to ⁄30" }] }],
+      { loc := ⟨UsLaw.Usc.T37.«s301a», "d", some 21⟩, rules := [{ kind := .right, who := "reserve or National Guard member", what := "receive 1/30 monthly aviation career incentive pay", cond := ["entitled to compensation under ref", "performing subsection (a) duty"], exc := ["entitled to basic pay under ref"], refs := [⟨UsLaw.Usc.T37.«s301a», "a", some 0⟩, ⟨UsLaw.Usc.T37.«s301a», "b", some 11⟩], quote := "increase in compensation equal to" }] }],
     worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
 
 noncomputable def c_s301b : Coverage :=
@@ -1024,7 +1023,7 @@ noncomputable def c_s305b : Coverage :=
       { loc := ⟨UsLaw.Usc.T37.«s305b», "b", some 1⟩, rules := [{ kind := .effect, who := "monthly rate of special pay", what := "", amt := "<= $150", quote := "may not exceed $150" }] },
       { loc := ⟨UsLaw.Usc.T37.«s305b», "c", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T37.«s305b», "c/1", some 3⟩, rules := [{ kind := .permission, who := "Secretary of military department", what := "pay special pay under subsection (a)", cond := ["funds made available to carry out subsection", "member entitled compensation under ref", "performs duty under orders to Team"], refs := [⟨UsLaw.Usc.T37.«s305b», "a", some 0⟩], quote := "may pay the special pay under subsection" }] },
-      { loc := ⟨UsLaw.Usc.T37.«s305b», "c/2", some 4⟩, rules := [{ kind := .effect, who := "special pay for member under paragraph (1)", what := "= 1/30 monthly special pay rate per day", refs := [⟨UsLaw.Usc.T37.«s305b», "c/1", some 3⟩, ⟨UsLaw.Usc.T37.«s305b», "b", some 1⟩], quote := "shall be equal to ⁄30 of" }] },
+      { loc := ⟨UsLaw.Usc.T37.«s305b», "c/2", some 4⟩, rules := [{ kind := .effect, who := "special pay for member under paragraph (1)", what := "= 1/30 monthly special pay rate per day", refs := [⟨UsLaw.Usc.T37.«s305b», "c/1", some 3⟩, ⟨UsLaw.Usc.T37.«s305b», "b", some 1⟩], quote := "shall be equal to" }] },
       { loc := ⟨UsLaw.Usc.T37.«s305b», "d", some 5⟩, rules := [{ kind := .procedure, who := "special pay under section", what := "provided in accordance with regulations prescribed by SecDef", refs := [⟨UsLaw.Usc.T37.«s305b», "", none⟩], quote := "shall be provided in accordance with regulations" }] },
       { loc := ⟨UsLaw.Usc.T37.«s305b», "e", some 6⟩, rules := [{ kind := .definition, who := "Weapons of Mass Destruction Civil Support Team", what := "team established under ref in emergency preparedness programs", quote := "means a team of members of" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }

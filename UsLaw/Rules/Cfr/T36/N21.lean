@@ -1,1269 +1,2701 @@
 import UsLaw.Kernel.Norm
+import UsLaw.Cfr.T26.S6
+import UsLaw.Cfr.T36.S0
+import UsLaw.Cfr.T36.S4
+import UsLaw.Cfr.T36.S6
+import UsLaw.Cfr.T36.S7
 import UsLaw.Cfr.T36.S8
-import UsLaw.Usc.T20.S10
-import UsLaw.Usc.T20.S3
+import UsLaw.Cfr.T40.S77
+import UsLaw.Usc.T16.S0
+import UsLaw.Usc.T16.S1
+import UsLaw.Usc.T16.S2
+import UsLaw.Usc.T18.S0
 import UsLaw.Usc.T26.S1
-import UsLaw.Usc.T29.S0
-import UsLaw.Usc.T29.S1
-import UsLaw.Usc.T31.S0
-import UsLaw.Usc.T42.S13
-import UsLaw.Usc.T42.S3
-import UsLaw.Usc.T42.S9
-import UsLaw.Usc.T5.S0
+import UsLaw.Usc.T26.S3
+import UsLaw.Usc.T42.S24
+import UsLaw.Usc.T44.S0
 
 namespace UsLaw.Rules.Cfr.T36.N21
 open UsLaw
 
-noncomputable def c_s1202_60 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1202.60»,
+noncomputable def c_s60_10 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s60.10»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.60», "", none⟩, rules := [{ kind := .prohibition, who := "NARA", what := "disclose records in Privacy Act system without written consent", exc := ["permitted under paragraphs (a) through (l)"], refs := [⟨UsLaw.Cfr.T36.«s1202.60», "a", some 0⟩, ⟨UsLaw.Cfr.T36.«s1202.60», "b", some 1⟩, ⟨UsLaw.Cfr.T36.«s1202.60», "c", some 2⟩, ⟨UsLaw.Cfr.T36.«s1202.60», "d", some 3⟩, ⟨UsLaw.Cfr.T36.«s1202.60», "e", some 4⟩, ⟨UsLaw.Cfr.T36.«s1202.60», "f", some 5⟩, ⟨UsLaw.Cfr.T36.«s1202.60», "g", some 6⟩, ⟨UsLaw.Cfr.T36.«s1202.60», "h", some 7⟩, ⟨UsLaw.Cfr.T36.«s1202.60», "i", some 8⟩, ⟨UsLaw.Cfr.T36.«s1202.60», "j", some 9⟩, ⟨UsLaw.Cfr.T36.«s1202.60», "k", some 10⟩, ⟨UsLaw.Cfr.T36.«s1202.60», "l", some 11⟩], quote := "NARA will not disclose any records" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.60», "a", some 0⟩, rules := [{ kind := .exemption, who := "NARA", what := "disclose to NARA employees having official need", quote := "To NARA employees who have a" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.60», "b", some 1⟩, rules := [{ kind := .exemption, who := "NARA", what := "disclose when required by FOIA", quote := "Required by the provisions of the" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.60», "c", some 2⟩, rules := [{ kind := .exemption, who := "NARA", what := "disclose for routine use published in Federal Register", quote := "For a routine use that has" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.60», "d", some 3⟩, rules := [{ kind := .exemption, who := "NARA", what := "disclose to Census Bureau under title 13", quote := "To the Bureau of Census for" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.60», "e", some 4⟩, rules := [{ kind := .exemption, who := "NARA", what := "disclose for statistical research upon adequate written assurance", refs := [⟨UsLaw.Cfr.T36.«s1202.62», "a", some 0⟩], quote := "To a person who has provided" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.60», "f", some 5⟩, rules := [{ kind := .exemption, who := "NARA", what := "disclose to National Archives of the United States", quote := "To the National Archives of the" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.60», "g", some 6⟩, rules := [{ kind := .exemption, who := "NARA", what := "disclose to agency or jurisdiction for law enforcement activity", cond := ["authorized by law and written request made"], quote := "To another agency or any governmental" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.60», "h", some 7⟩, rules := [{ kind := .exemption, who := "NARA", what := "disclose upon showing compelling circumstances affecting health or safety", quote := "To a person showing compelling circumstances" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.60», "i", some 8⟩, rules := [{ kind := .exemption, who := "NARA", what := "disclose to Congress or congressional committee", quote := "To either House of Congress or" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.60», "j", some 9⟩, rules := [{ kind := .exemption, who := "NARA", what := "disclose to Comptroller General for official duties", quote := "To the Comptroller General or any" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.60», "k", some 10⟩, rules := [{ kind := .exemption, who := "NARA", what := "disclose pursuant to court order", quote := "Pursuant to the order of a" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.60», "l", some 11⟩, rules := [{ kind := .exemption, who := "NARA", what := "disclose to consumer reporting agency under 31 U.S.C. 3711(e)", refs := [⟨UsLaw.Usc.T31.«s3711», "e", some 11⟩], quote := "To a consumer reporting agency in" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s1202_62 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1202.62»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.62», "a", some 0⟩, rules := [{ kind := .procedure, who := "requester", what := "address third-party record requests to NARA Privacy Act Officer", refs := [⟨UsLaw.Cfr.T36.«s1202.60», "e", some 4⟩], quote := "address the request to the NARA" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.62», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "requester", what := "include statement of purpose for statistical research requests", quote := "A statement of the purpose for" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.62», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "requester", what := "certify records will be used only for statistical purposes", quote := "Certification that the records will be" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.62», "b", some 3⟩, rules := [{ kind := .duty, who := "NARA", what := "acknowledge request within 10 workdays and decide within 30", when := "within 10 workdays; within 30 workdays", quote := "NARA will acknowledge your request within" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.62», "c", some 4⟩, rules := [{ kind := .duty, who := "system manager", what := "make requested records available upon verification under § 1202.60", refs := [⟨UsLaw.Cfr.T36.«s1202.60», "", none⟩], quote := "the system manager will make the" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.62», "d", some 5⟩, rules := [{ kind := .duty, who := "system manager", what := "deny request in writing and inform of appeal rights", cond := ["disclosure is not permitted under § 1202.60"], refs := [⟨UsLaw.Cfr.T36.«s1202.60», "", none⟩], quote := "the system manager will deny your" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s1202_64 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1202.64»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.64», "a", some 0⟩, rules := [{ kind := .procedure, who := "requester", what := "address OIG denial review requests to Appeal Officer (N)", cond := ["records maintained by Inspector General"], quote := "Your request for a review of" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.64», "b", some 1⟩, rules := [{ kind := .procedure, who := "requester", what := "address other denial review requests to Appeal Officer (ND)", cond := ["records not maintained by Inspector General"], quote := "Requests for a review of a" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1202_66 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1202.66»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.66», "a", some 0⟩, rules := [{ kind := .duty, who := "NARA", what := "retain accurate accounting of disclosures for minimum 5 years", exc := ["disclosures under § 1202.60(a) or (b)"], when := "5 years or life of record", refs := [⟨UsLaw.Cfr.T36.«s1202.60», "a", some 0⟩, ⟨UsLaw.Cfr.T36.«s1202.60», "b", some 1⟩], quote := "NARA keeps an accurate accounting of" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.66», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "NARA", what := "include date of disclosure in accounting", quote := "Date of disclosure;" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.66», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "NARA", what := "include nature and purpose in accounting", quote := "Nature, and purpose of each disclosure;" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.66», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "NARA", what := "include recipient name and address in accounting", quote := "Name and address of the person" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.66», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.66», "b/1", some 5⟩, rules := [{ kind := .duty, who := "system manager", what := "maintain justification statement with accounting", quote := "A full statement of the justification" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.66», "b/2", some 6⟩, rules := [{ kind := .duty, who := "system manager", what := "maintain documentation of statistical or law enforcement disclosure", quote := "All documentation surrounding disclosure of a" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.66», "b/3", some 7⟩, rules := [{ kind := .duty, who := "system manager", what := "maintain evidence of written consent with accounting", quote := "Evidence of written consent by the" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.66», "c", some 8⟩, rules := [{ kind := .duty, who := "NARA", what := "make accounting of disclosures available upon request", exc := ["law enforcement or exempt system disclosures"], refs := [⟨UsLaw.Cfr.T36.«s1202.60», "g", some 6⟩], quote := "the accounting of disclosures will be" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s1202_70 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1202.70»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.70», "", none⟩, rules := [{ kind := .permission, who := "individual", what := "request amendment of inaccurate or incomplete record", quote := "you may request that the record" }] }],
-    worded := [none] }
-
-noncomputable def c_s1202_72 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1202.72»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.72», "a", some 0⟩, rules := [{ kind := .duty, who := "NARA", what := "acknowledge receipt of request to amend record", when := "within 10 workdays", refs := [⟨UsLaw.Cfr.T36.«s1202.76», "", none⟩], quote := "NARA will acknowledge receipt of a" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.72», "b", some 1⟩, rules := [{ kind := .duty, who := "system manager", what := "assess accuracy, relevance, timeliness, and completeness of record", quote := "the system manager will assess the" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1202_74 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1202.74»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.74», "", none⟩, rules := [{ kind := .duty, who := "NARA", what := "amend record, notify requester, and advise prior recipients", cond := ["amendment request is approved"], quote := "the system manager will promptly make" }] }],
-    worded := [none] }
-
-noncomputable def c_s1202_76 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1202.76»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.76», "", none⟩, rules := [{ kind := .duty, who := "NARA", what := "advise requester in writing of amendment denial or modification", refs := [⟨UsLaw.Cfr.T36.«s1202.76», "a", some 0⟩, ⟨UsLaw.Cfr.T36.«s1202.76», "b", some 1⟩, ⟨UsLaw.Cfr.T36.«s1202.76», "c", some 2⟩, ⟨UsLaw.Cfr.T36.«s1202.76», "d", some 3⟩], quote := "NARA will advise you in writing" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.76», "a", some 0⟩, rules := [{ kind := .duty, who := "NARA", what := "state reasons for amendment denial in denial letter", quote := "The reasons for the denial of" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.76», "b", some 1⟩, rules := [{ kind := .duty, who := "NARA", what := "propose alternative amendments in denial letter if appropriate", quote := "Proposed alternative amendments, if appropriate;" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.76», "c", some 2⟩, rules := [{ kind := .duty, who := "NARA", what := "state right to appeal denial in denial letter", quote := "Your right to appeal the denial;" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.76», "d", some 3⟩, rules := [{ kind := .duty, who := "NARA", what := "state procedures for appealing denial in denial letter", quote := "The procedures for appealing the denial." }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s1202_78 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1202.78»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.78», "", none⟩, rules := [{ kind := .duty, who := "requester", what := "notify Privacy Act Officer to accept alternative amendments", refs := [⟨UsLaw.Cfr.T36.«s1202.74», "", none⟩], quote := "you must notify the Privacy Act" }] }],
-    worded := [none] }
-
-noncomputable def c_s1202_8 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1202.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.8», "", none⟩, rules := [{ kind := .duty, who := "NARA", what := "provide access to Government-wide systems using governing agency's regulations", quote := "NARA provides access using that" }] }],
-    worded := [none] }
-
-noncomputable def c_s1202_80 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1202.80»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.80», "a", some 0⟩, rules := [{ kind := .right, who := "individual", what := "appeal denial of request to amend record", quote := "you can file an appeal of" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.80», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "requester", what := "address non-OIG appeals to Privacy Act Appeal Official (ND)", quote := "Address your appeal of the denial" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.80», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "requester", what := "address OIG appeals to Privacy Act Appeal Official (N)", quote := "Address the appeal of the denial" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.80», "a/3", some 3⟩, rules := [{ kind := .duty, who := "NARA", what := "provide employee with name and address of agency appeal official", cond := ["record maintained on behalf of another agency"], quote := "NARA will provide the employee with" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.80», "b", some 4⟩, rules := [{ kind := .procedure, who := "appellant", what := "submit written appeal postmarked within 35 calendar days", when := "within 35 calendar days from denial", quote := "Appeals to NARA must be in" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.80», "c", some 5⟩, rules := [{ kind := .duty, who := "appeal official", what := "instruct system manager to amend record and notify appellant", cond := ["determining that record should be amended"], refs := [⟨UsLaw.Cfr.T36.«s1202.74», "", none⟩], quote := "he or she will instruct the" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.80», "d", some 6⟩, rules := [{ kind := .duty, who := "appeal official", what := "notify appellant in writing of appeal rejection", cond := ["determining that appeal should be rejected"], refs := [⟨UsLaw.Cfr.T36.«s1202.80», "d/1", some 7⟩, ⟨UsLaw.Cfr.T36.«s1202.80», "d/2", some 8⟩, ⟨UsLaw.Cfr.T36.«s1202.80», "d/3", some 9⟩, ⟨UsLaw.Cfr.T36.«s1202.80», "d/4", some 10⟩], quote := "the NARA Privacy Act Appeal Official" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.80», "d/1", some 7⟩, rules := [{ kind := .duty, who := "appeal official", what := "include reason for rejection in notification letter", quote := "The reason for the rejection of" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.80», "d/2", some 8⟩, rules := [{ kind := .duty, who := "appeal official", what := "include proposed alternative amendments in notification letter", refs := [⟨UsLaw.Cfr.T36.«s1202.78», "", none⟩], quote := "Proposed alternative amendments, if appropriate," }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.80», "d/3", some 9⟩, rules := [{ kind := .duty, who := "appeal official", what := "include notice of right to file Statement of Disagreement", refs := [⟨UsLaw.Cfr.T36.«s1202.82», "", none⟩], quote := "Notice of your right to file" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.80», "d/4", some 10⟩, rules := [{ kind := .duty, who := "appeal official", what := "include notice of right to seek judicial review", refs := [⟨UsLaw.Cfr.T36.«s1202.84», "", none⟩], quote := "Notice of your right to seek" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.80», "e", some 11⟩, rules := [{ kind := .duty, who := "appeal official", what := "make final determination or notify extension", when := "within 30 workdays from receipt", quote := "The NARA final determination will be" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s1202_82 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1202.82»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.82», "", none⟩, rules := [{ kind := .right, who := "requester", what := "file Statement of Disagreement with system manager", cond := ["receiving final determination denying amendment"], refs := [⟨UsLaw.Cfr.T36.«s1202.60», "", none⟩], quote := "you may file a Statement of" }] }],
-    worded := [none] }
-
-noncomputable def c_s1202_84 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1202.84»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.84», "", none⟩, rules := [{ kind := .right, who := "individual", what := "seek judicial review in Federal District Court", when := "within 2 years of final determination", refs := [⟨UsLaw.Cfr.T36.«s1202.84», "a", some 0⟩, ⟨UsLaw.Cfr.T36.«s1202.84», "b", some 1⟩, ⟨UsLaw.Cfr.T36.«s1202.84», "c", some 2⟩, ⟨UsLaw.Cfr.T36.«s1202.54», "", none⟩, ⟨UsLaw.Cfr.T36.«s1202.80», "", none⟩], quote := "you may seek judicial review of" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.84», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.84», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.84», "c", some 2⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s1202_90 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1202.90»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.90», "a", some 0⟩, rules := [{ kind := .effect, who := "NARA-23 and NARA-24 systems", what := "eligible for exemption under 5 U.S.C. 552a(k)(1)", refs := [⟨UsLaw.Cfr.T36.«s1202.90», "a/1", some 1⟩, ⟨UsLaw.Cfr.T36.«s1202.90», "a/2", some 2⟩, ⟨UsLaw.Usc.T5.«s552a», "k/1", some 120⟩], quote := "eligible for exemption under 5 U.S.C." }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.90», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.90», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.90», "b", some 3⟩, rules := [{ kind := .exemption, who := "NARA-23 and NARA-24 systems", what := "exempt from 5 U.S.C. 552a(c)(3), (d), (e)(1), and (e)(4)(G)-(H)", refs := [⟨UsLaw.Cfr.T36.«s1202.90», "a", some 0⟩, ⟨UsLaw.Cfr.T36.«s1202.90», "b/1", some 4⟩, ⟨UsLaw.Cfr.T36.«s1202.90», "b/2", some 5⟩, ⟨UsLaw.Cfr.T36.«s1202.90», "b/3", some 6⟩, ⟨UsLaw.Cfr.T36.«s1202.90», "b/4", some 7⟩, ⟨UsLaw.Usc.T5.«s552a», "c/3", some 51⟩, ⟨UsLaw.Usc.T5.«s552a», "d", some 53⟩, ⟨UsLaw.Usc.T5.«s552a», "e/1", some 64⟩, ⟨UsLaw.Usc.T5.«s552a», "e/4/G", some 78⟩, ⟨UsLaw.Usc.T5.«s552a», "e/4/H", some 79⟩], quote := "The systems described in paragraph (a)" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.90», "b/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.90», "b/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.90», "b/3", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.90», "b/4", some 7⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s1202_92 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1202.92»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.92», "a", some 0⟩, rules := [{ kind := .exemption, who := "NARA-23 and NARA-45 systems", what := "exempt under 5 U.S.C. 552a(k)(2)", refs := [⟨UsLaw.Usc.T5.«s552a», "k/2", some 121⟩, ⟨UsLaw.Usc.T5.«s552a», "j/2", some 118⟩], quote := "systems of records are eligible for exemption" },
-        { kind := .duty, who := "NARA", what := "make record available to individual denied right, privilege, or benefit", cond := ["individual denied right privilege or benefit", "record result"], exc := ["info disclosing identity of confidential source"], refs := [⟨UsLaw.Usc.T5.«s552a», "k/2", some 121⟩], quote := "NARA will make the record available" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.92», "b", some 1⟩, rules := [{ kind := .exemption, who := "NARA-23 and NARA-45 systems", what := "exempt from specified Privacy Act subsections", refs := [⟨UsLaw.Cfr.T36.«s1202.92», "a", some 0⟩, ⟨UsLaw.Usc.T5.«s552a», "c/3", some 51⟩, ⟨UsLaw.Usc.T5.«s552a», "d", some 53⟩, ⟨UsLaw.Usc.T5.«s552a», "e/1", some 64⟩, ⟨UsLaw.Usc.T5.«s552a», "e/4/G", some 78⟩, ⟨UsLaw.Usc.T5.«s552a», "e/4/H", some 79⟩, ⟨UsLaw.Usc.T5.«s552a», "f", some 89⟩], quote := "systems described in paragraph (a) of this" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.92», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.92», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.92», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.92», "b/3/i", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.92», "b/3/ii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.92», "b/3/iii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.92», "b/4", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.92», "b/5", some 9⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s1202_94 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1202.94»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.94», "a", some 0⟩, rules := [{ kind := .exemption, who := "NARA-24 system of records", what := "exempt under 5 U.S.C. 552a(k)(5)", refs := [⟨UsLaw.Usc.T5.«s552a», "k/5", some 124⟩, ⟨UsLaw.Usc.T5.«s552a», "k/2", some 121⟩], quote := "system of records is eligible for exemption" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1202.94», "b", some 1⟩, rules := [{ kind := .exemption, who := "NARA-24 system of records", what := "exempt from 5 U.S.C. 552a(d)(1)", refs := [⟨UsLaw.Cfr.T36.«s1202.94», "a", some 0⟩, ⟨UsLaw.Usc.T5.«s552a», "d/1", some 54⟩], quote := "system of records described in paragraph (a)" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1206_1 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1206.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.1», "", none⟩, rules := [{ kind := .purpose, who := "NHPRC", what := "prescribe procedures and rules governing grant program operation", quote := "This part prescribes the procedures and rules" }] }],
-    worded := [none] }
-
-noncomputable def c_s1206_10 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1206.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.10», "a", some 0⟩, rules := [{ kind := .duty, who := "Commission", what := "annually determine grant opportunities, eligibility, deadlines, and programmatic requirements", quote := "Commission annually determines which grant opportunities it" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.10», "b", some 1⟩, rules := [{ kind := .duty, who := "NHPRC staff", what := "prepare and publish grant announcements at least three months before deadline", when := "at least 3 months before deadline", quote := "NHPRC staff prepares grant opportunity announcements" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.10», "c", some 2⟩, rules := [{ kind := .duty, who := "NHPRC staff", what := "publish announcement notice on grants.gov at least three months before deadline", when := "at least 3 months before deadline", quote := "NHPRC staff publishes notice of each announcement" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s1206_11 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1206.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.11», "", none⟩, rules := [{ kind := .permission, who := "applicant", what := "apply for grant using Grants.gov or other specified forms", quote := "Applicants may apply for a grant using" }] }],
-    worded := [none] }
-
-noncomputable def c_s1206_12 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1206.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.12», "a", some 0⟩, rules := [{ kind := .duty, who := "grant recipient", what := "comply with grants administration regulations in § 1206.72 and 2 CFR 200", refs := [⟨UsLaw.Cfr.T36.«s1206.72», "", none⟩], quote := "Comply with all Federal regulations about grants" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.12», "b", some 1⟩, rules := [{ kind := .duty, who := "grant recipient", what := "comply with NHPRC grant announcements and Commission guidance", quote := "Comply with NHPRC grant announcements and" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.12», "c", some 2⟩, rules := [{ kind := .duty, who := "grant recipient", what := "meet performance requirements defined in grant application", quote := "Meet performance requirements defined in your grant" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.12», "d", some 3⟩, rules := [{ kind := .duty, who := "grant recipient", what := "report on application performance requirements and award performance measures", quote := "Report on performance requirements defined in your" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.12», "e", some 4⟩, rules := [{ kind := .duty, who := "grant recipient", what := "comply with conditions set by Commission according to § 1206.52", refs := [⟨UsLaw.Cfr.T36.«s1206.52», "", none⟩], quote := "Comply with conditions set by the Commission" }] }],
+      { loc := ⟨UsLaw.Cfr.T36.«s60.10», "a", some 0⟩, rules := [{ kind := .permission, who := "Federal agencies", what := "nominate properties where portion is not under Federal ownership", quote := "Federal agencies may nominate properties where" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.10», "b", some 1⟩, rules := [{ kind := .duty, who := "Federal agency", what := "send completed nomination to SHPO for notification, comments, and Review Board", cond := ["area not on Federal land is integral cultural resource"], refs := [⟨UsLaw.Cfr.T36.«s60.6», "", none⟩], quote := "nomination form shall be sent to" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.10», "c", some 2⟩, rules := [{ kind := .procedure, who := "State Historic Preservation Officer", what := "sign and return nomination to Federal agency", cond := ["SHPO and State Review Board agree criteria met"], quote := "nomination is signed by the State" },
+        { kind := .procedure, who := "State Historic Preservation Officer", what := "return nomination to Federal agency with opinions and comments", cond := ["SHPO and State Review Board disagree"], quote := "shall be returned to the Federal" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.10», "d", some 3⟩, rules := [{ kind := .duty, who := "Federal Preservation Officer", what := "submit nomination to Keeper for determination of eligibility", cond := ["private owner or majority of owners objects"], quote := "shall submit the nomination to the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.10», "e", some 4⟩, rules := [{ kind := .duty, who := "State Historic Preservation Officer", what := "notify non-Federal owners when concurrent nomination is listed or determined eligible", refs := [⟨UsLaw.Cfr.T36.«s60.6», "", none⟩], quote := "shall notify the non-Federal owners" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s1206_20 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1206.20»,
+noncomputable def c_s60_11 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s60.11»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.20», "", none⟩, rules := [{ kind := .purpose, who := "NHPRC", what := "support projects making widely available source materials important to US history", quote := "Publications grants support projects intended to make" },
-        { kind := .duty, who := "applicant", what := "intend to publish historical records of national value and interest", quote := "project must intend to publish historical records" }] }],
-    worded := [none] }
-
-noncomputable def c_s1206_22 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1206.22»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.22», "a", some 0⟩, rules := [{ kind := .power, who := "Commission", what := "grant funds for publishing papers of US leaders and historical records", refs := [⟨UsLaw.Cfr.T36.«s1206.22», "a/1", some 1⟩, ⟨UsLaw.Cfr.T36.«s1206.22», "a/2", some 2⟩, ⟨UsLaw.Cfr.T36.«s1206.22», "a/3", some 3⟩, ⟨UsLaw.Cfr.T36.«s1206.22», "a/4", some 4⟩, ⟨UsLaw.Cfr.T36.«s1206.22», "a/5", some 5⟩], quote := "Commission provides grants for publishing papers of" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.22», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.22», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.22», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.22», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.22», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.22», "b", some 6⟩, rules := [{ kind := .power, who := "Commission", what := "support projects developing methods, tools, techniques, and IT for publishing", quote := "Commission may also support projects to develop" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.22», "c", some 7⟩, rules := [{ kind := .power, who := "Commission", what := "support subvention grants to nonprofit presses for publication costs", quote := "Commission may also support subvention grants to" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.22», "d", some 8⟩, rules := [{ kind := .power, who := "Commission", what := "support fellowships, institutes, and professional development opportunities", quote := "Commission may also support fellowships, institutes, and" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.22», "e", some 9⟩, rules := [{ kind := .other, who := "Commission", what := "set detailed programmatic requirements in grant opportunity announcements", quote := "Detailed programmatic requirements established by the Commission" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s1206_24 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1206.24»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.24», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.24», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "Commission", what := "support historical research beyond what is necessary for documentary publications", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.24», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "Commission", what := "support publishing papers of someone deceased fewer than ten years", quote := "publish the papers of someone who has" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.24», "b", some 3⟩, rules := [{ kind := .other, who := "Commission", what := "establish other programmatic limitations in grant announcements and website", quote := "Other programmatic limitations established by the Commission" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s1206_3 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1206.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.3», "", none⟩, rules := [{ kind := .definition, who := "Board", what := "State historical records advisory board", quote := "Board refers to a State historical records" },
-        { kind := .definition, who := "Commission", what := "NHPRC", quote := "Commission (see NHPRC)." },
-        { kind := .definition, who := "Coordinator", what := "coordinator of a State historical records advisory board", quote := "Coordinator means the coordinator of a State" },
-        { kind := .definition, who := "Cost sharing", what := "financial contribution applicant pledges toward total project cost", quote := "Cost sharing means the financial contribution the" },
-        { kind := .definition, who := "Direct costs", what := "expenses directly attributable to project cost", quote := "Direct costs means expenses that are attributable" },
-        { kind := .definition, who := "Grant opportunity announcement", what := "document published on NHPRC website and grants.gov describing grant", quote := "Grant opportunity announcement refers to a document" },
-        { kind := .definition, who := "Guidance", what := "non-binding document clarifying Commission policy or procedural details", quote := "Guidance refers to a non-binding document" },
-        { kind := .definition, who := "Historical records", what := "documentary material having permanent or enduring value", quote := "Historical records means documentary material having permanent" },
-        { kind := .definition, who := "Historical records repository", what := "organizations whose mission is acquiring, preserving, and promoting records", quote := "Historical records repository means organizations whose" },
-        { kind := .definition, who := "Indirect costs", what := "costs incurred for applicant's common or joint objectives", quote := "Indirect costs means costs incurred for common" },
-        { kind := .definition, who := "NHPRC", what := "members of Commission acting as a body", quote := "NHPRC means members of the National" },
-        { kind := .definition, who := "NHPRC staff", what := "Executive Director and staff of the Commission", quote := "NHPRC staff refers to the Executive" },
-        { kind := .definition, who := "State", what := "50 States, DC, Puerto Rico, VI, Guam, American Samoa, CNMI", scope := "/us/cfr/t36/s1206.40 ... /us/cfr/t36/s1206.42", quote := "State, in §§ 1206.40 through 1206.42, means" },
-        { kind := .definition, who := "The Manual of Suggested Practices", what := "Manual of Suggested Practices for State Historical Records Advisory Boards", quote := "The Manual of Suggested Practices refers to" }] }],
-    worded := [none] }
-
-noncomputable def c_s1206_30 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1206.30»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.30», "a", some 0⟩, rules := [{ kind := .purpose, who := "NHPRC", what := "support projects preserving and facilitating use of historical records", quote := "Records grants support projects designed to preserve" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.30», "b", some 1⟩, rules := [{ kind := .power, who := "Commission", what := "support projects advancing archival profession and continuing education", quote := "Commission also supports projects to develop methods" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1206_32 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1206.32»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.32», "a", some 0⟩, rules := [{ kind := .power, who := "Commission", what := "grant funds to repositories for preserving and encouraging records use", quote := "Commission provides grants to historical records repositories" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.32», "b", some 1⟩, rules := [{ kind := .power, who := "Commission", what := "provide support to repositories and institutions for specified archival purposes", refs := [⟨UsLaw.Cfr.T36.«s1206.32», "b/1", some 2⟩, ⟨UsLaw.Cfr.T36.«s1206.32», "b/2", some 3⟩, ⟨UsLaw.Cfr.T36.«s1206.32», "b/3", some 4⟩, ⟨UsLaw.Cfr.T36.«s1206.32», "b/4", some 5⟩], quote := "Commission provides support to historical records repositories" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.32», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.32», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.32», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.32», "b/4", some 5⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s1206_34 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1206.34»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.34», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.34», "a", some 0⟩, rules := [{ kind := .prohibition, who := "NHPRC", what := "support proposals for building projects", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.34», "b", some 1⟩, rules := [{ kind := .prohibition, who := "NHPRC", what := "support proposals to purchase manuscripts or historical records", quote := "To purchase manuscripts or historical records" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.34», "c", some 2⟩, rules := [{ kind := .prohibition, who := "NHPRC", what := "support projects involving substantial work with artifacts, library materials, art", quote := "For projects involving substantial work with artifacts" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.34», "d", some 3⟩, rules := [{ kind := .prohibition, who := "NHPRC", what := "support proposals for exhibits, celebrations, reenactments, or historical observations", quote := "For exhibits or celebrations, reenactments, and" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s1206_4 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1206.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.4», "", none⟩, rules := [{ kind := .purpose, who := "NHPRC", what := "support activities to preserve, publish, and encourage documentary sources", quote := "supports a wide range of activities to" }] }],
-    worded := [none] }
-
-noncomputable def c_s1206_40 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1206.40»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.40», "a", some 0⟩, rules := [{ kind := .right, who := "State", what := "eligible to receive NHPRC grants for boards, services, sub-grants", quote := "Each State is eligible to receive NHPRC" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.40», "b", some 1⟩, rules := [{ kind := .duty, who := "State historical records advisory board", what := "review and comment on NHPRC records project applications", quote := "Boards review and comment on applications for" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1206_41 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1206.41»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.41», "a", some 0⟩, rules := [{ kind := .duty, who := "State historical records advisory board", what := "act as central advisory body, submit State plan, review projects", quote := "board is the central advisory body for" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.41», "b", some 1⟩, rules := [{ kind := .duty, who := "State", what := "adopt appointment process and appoint board following Manual of Suggested Practices", quote := "Each State participating in the NHPRC State" },
-        { kind := .duty, who := "State", what := "report appointment process and membership at least annually to Commission", when := "at least annually", quote := "appointment process and membership must be reported" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1206_42 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1206.42»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.42», "a", some 0⟩, rules := [{ kind := .duty, who := "State coordinator", what := "report board appointment process, membership, and recommendations to NHPRC annually", when := "at least annually", quote := "reports the State board appointment process, membership" },
-        { kind := .permission, who := "State coordinator", what := "serve as board chair and perform other specified duties", quote := "may serve as chair of the board" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.42», "b", some 1⟩, rules := [{ kind := .effect, who := "State coordinator", what := "is not Federal official or employee and receives no Federal compensation", quote := "coordinator is not deemed to be an official" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.42», "c", some 2⟩, rules := [{ kind := .power, who := "State board", what := "select acting coordinator in absence of deputy coordinator", cond := ["deputy coordinator is absent"], quote := "State board may select an acting coordinator" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s1206_43 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1206.43»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.43», "", none⟩, rules := [{ kind := .power, who := "State coordinator", what := "designate deputy State coordinator to assist and serve as acting", quote := "coordinator may designate a deputy State coordinator" }] }],
-    worded := [none] }
-
-noncomputable def c_s1206_44 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1206.44»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.44», "", none⟩, rules := [{ kind := .right, who := "organizations in active board States", what := "eligible for sub-grants as determined by the board", refs := [⟨UsLaw.Cfr.T36.«s1206.54», "", none⟩], quote := "organizations located within a State that has" }] }],
-    worded := [none] }
-
-noncomputable def c_s1206_45 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1206.45»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.45», "a", some 0⟩, rules := [{ kind := .duty, who := "Commission", what := "annually establish guidance in grant announcements for sub-grants", when := "annually", refs := [⟨UsLaw.Cfr.T36.«s1206.45», "a/1", some 1⟩, ⟨UsLaw.Cfr.T36.«s1206.45», "a/2", some 2⟩, ⟨UsLaw.Cfr.T36.«s1206.45», "a/3", some 3⟩], quote := "Commission will annually establish guidance published in" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.45», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.45», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.45», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.45», "b", some 4⟩, rules := [{ kind := .duty, who := "participating State", what := "ensure sub-grantees comply with Federal grant administration and reporting requirements", quote := "Each participating State is responsible for ensuring" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.45», "c", some 5⟩, rules := [{ kind := .duty, who := "participating State", what := "annually prepare report to NHPRC on sub-grant program", when := "annually", refs := [⟨UsLaw.Cfr.T36.«s1206.80», "", none⟩], quote := "Each participating State must annually prepare a" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s1206_5 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1206.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.5», "", none⟩, rules := [{ kind := .establishment, who := "Commission", what := "15-member body chaired by Archivist representing three branches and associations", quote := "Commission is a 15-member body, chaired" }] }],
-    worded := [none] }
-
-noncomputable def c_s1206_50 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1206.50»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.50», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Matching grant", what := "Federal grant awarded only after applicant raises non-Federal support share", quote := "Matching grant. A matching grant is a" },
-        { kind := .duty, who := "NHPRC", what := "match only funds raised from non-Federal sources", quote := "We will match only funds raised from" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.50», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Outright grant", what := "awards made without matching requirement", quote := "Outright grants are those awards we make" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.50», "b/1", some 4⟩, rules := [{ kind := .definition, who := "Cost sharing", what := "applicant's contribution to project cost", quote := "Cost sharing consists of the applicant's contribution" },
-        { kind := .duty, who := "applicant", what := "provide cost sharing equal to Federal grant award", exc := ["exceptions set by Commission in announcement"], amt := "100% of award", quote := "applicant to provide cost sharing in an" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.50», "b/2", some 5⟩, rules := [{ kind := .permission, who := "applicant", what := "include cash or in-kind non-Federal third-party contributions in cost sharing", quote := "Cost sharing may include cash or in-kind" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.50», "b/3", some 6⟩, rules := [{ kind := .prohibition, who := "NHPRC", what := "pay indirect costs from grant funds", quote := "we do not pay indirect costs from" },
-        { kind := .permission, who := "applicant", what := "use indirect costs for cost sharing", quote := "allow indirect costs to be used for" }] }],
-    worded := [some 1, some 2, some 4, some 5, some 6] }
-
-noncomputable def c_s1206_52 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1206.52»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.52», "", none⟩, rules := [{ kind := .power, who := "Commission", what := "place conditions on grants described in grant opportunity announcements", quote := "Commission may place certain conditions on its" }] }],
-    worded := [none] }
-
-noncomputable def c_s1206_54 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1206.54»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.54», "", none⟩, rules := [{ kind := .right, who := "State and local agencies, nonprofits, Indian tribes", what := "apply for NHPRC grants", quote := "Commission will consider applications from State government" }] }],
-    worded := [none] }
-
-noncomputable def c_s1206_56 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1206.56»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.56», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "submit grant proposal by published deadline", quote := "All proposals must be submitted by the" }] }],
-    worded := [none] }
-
-noncomputable def c_s1206_58 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1206.58»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.58», "a", some 0⟩, rules := [{ kind := .permission, who := "applicant", what := "discuss proposal through correspondence, phone, or in person with staff", quote := "Commission encourages you to discuss your proposal" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.58», "b", some 1⟩, rules := [{ kind := .permission, who := "applicant", what := "discuss proposal with State historical records coordinator", exc := ["proposal is for publications/subvention", "applicant is American Indian tribe"], refs := [⟨UsLaw.Cfr.T36.«s1206.58», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T36.«s1206.58», "b/1/ii", some 4⟩], quote := "NHPRC encourages you to discuss your proposal" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.58», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.58», "b/1/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.58», "b/1/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.58», "b/2", some 5⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s1206_6 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1206.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.6», "", none⟩, rules := [{ kind := .effect, who := "NHPRC", what := "offer publications, records, state grants, and professional development", quote := "We offer grants to support publications projects" }] }],
-    worded := [none] }
-
-noncomputable def c_s1206_60 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1206.60»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.60», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "submit forms and documents listed in grant announcement", quote := "forms and other documents you must submit" }] }],
-    worded := [none] }
-
-noncomputable def c_s1206_62 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1206.62»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.62», "a", some 0⟩, rules := [{ kind := .permission, who := "State historical records advisory board", what := "evaluate proposal according to Commission grant opportunity announcements", quote := "State historical records advisory boards may evaluate" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.62», "b", some 1⟩, rules := [{ kind := .power, who := "NHPRC staff", what := "ask external peer reviewers to evaluate proposal", quote := "NHPRC staff may ask external peer" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.62», "c", some 2⟩, rules := [{ kind := .power, who := "Commission staff", what := "require additional reviews", quote := "Commission staff may require additional reviews." }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.62», "d", some 3⟩, rules := [{ kind := .duty, who := "NHPRC staff", what := "analyze comments, raise issues with applicant, make recommendations to Commission", quote := "NHPRC staff analyzes the reviewers' comments" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.62», "e", some 4⟩, rules := [{ kind := .duty, who := "Commission", what := "deliberate on eligible proposals and recommend action to Archivist", quote := "Commission deliberates on all eligible proposals and" },
-        { kind := .power, who := "Archivist of the United States", what := "make or deny a grant", quote := "final authority to make or deny a" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s1206_64 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1206.64»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.64», "a", some 0⟩, rules := [{ kind := .right, who := "successful grant applicant", what := "receive formal grant award document specifying grant terms", quote := "Successful grant applicants will receive a formal" },
-        { kind := .duty, who := "NHPRC staff", what := "inform project directors informally of awards and conditions upon approval", quote := "NHPRC staff notifies project directors informally" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.64», "b", some 1⟩, rules := [{ kind := .effect, who := "grant period", what := "begins and ends on dates specified in award document", quote := "grant period begins and ends on the" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1206_70 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1206.70»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.70», "", none⟩, rules := [{ kind := .duty, who := "grantee institution and project director", what := "share primary responsibility for administration of grants", quote := "institution and the institution-designated project director share" }] }],
-    worded := [none] }
-
-noncomputable def c_s1206_72 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1206.72»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.72», "a", some 0⟩, rules := [{ kind := .effect, who := "NARA regulations", what := "apply to NHPRC grants", quote := "NARA has issued other regulations that apply" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.72», "b", some 1⟩, rules := [{ kind := .procedure, who := "Commission", what := "provides additional policy guidance related to Title VI", quote := "Commission provides additional policy guidance" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1206_74 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1206.74»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.74», "", none⟩, rules := [{ kind := .duty, who := "grant recipient", what := "obtain prior written approval from NHPRC for project changes", quote := "You must obtain prior written approval" }] }],
-    worded := [none] }
-
-noncomputable def c_s1206_76 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1206.76»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.76», "", none⟩, rules := [{ kind := .procedure, who := "grantee's authorized representative", what := "sign and submit extension request within two months before period end", quote := "requests for extensions of the grant period" },
-        { kind := .prohibition, who := "NHPRC", what := "allow extensions", exc := ["project is up-to-date in reporting"], quote := "NHPRC will not allow extensions unless" }] }],
-    worded := [none] }
-
-noncomputable def c_s1206_8 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1206.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.8», "a", some 0⟩, rules := [{ kind := .duty, who := "Executive Director", what := "manage program under Commission guidance and Archivist's administrative direction", quote := "Executive Director manages the program under Commission" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.8», "b", some 1⟩, rules := [{ kind := .power, who := "Commission", what := "establish grant priorities and issue non-binding clarifying guidance", quote := "Commission establishes grant program priorities as reflected" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.8», "c", some 2⟩, rules := [{ kind := .duty, who := "Commission members and staff", what := "follow conflict-of-interest rules on NHPRC website", quote := "members of the Commission and its staff follow" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.8», "d", some 3⟩, rules := [{ kind := .duty, who := "grant applicants and recipients", what := "ensure purpose and work plan accord with Commission program guidance", quote := "grant projects must be in accord with" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.8», "e", some 4⟩, rules := [{ kind := .power, who := "Commission", what := "make funding recommendations to the Archivist", quote := "Commission makes funding recommendations to the Archivist" },
-        { kind := .power, who := "Archivist of the United States", what := "award grants", quote := "Archivist of the United States, who has" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s1206_80 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1206.80»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.80», "a", some 0⟩, rules := [{ kind := .duty, who := "grant recipients", what := "submit annual financial and semi-annual narrative progress reports", quote := "Grant recipients are generally required to submit" },
-        { kind := .duty, who := "grant recipients", what := "submit final financial and narrative reports at period conclusion", quote := "as well as final financial and narrative" },
-        { kind := .power, who := "NHPRC or Commission", what := "require additional reports or information at any time", quote := "Commission may require additional reports or information" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.80», "b", some 1⟩, rules := [] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1206_82 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1206.82»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.82», "", none⟩, rules := [{ kind := .duty, who := "grant recipients", what := "submit financial reports on Standard Form 425", quote := "Grant recipients must submit financial reports" },
-        { kind := .duty, who := "grantee's authorized representative or institutional fiscal officer", what := "sign financial reports", quote := "have them signed by the grantee's authorized" }] }],
-    worded := [none] }
-
-noncomputable def c_s1206_84 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1206.84»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.84», "a", some 0⟩, rules := [{ kind := .procedure, who := "interim narrative reports", what := "state performance objectives and activities accomplished during reporting period", quote := "Interim narrative reports should state briefly" },
-        { kind := .duty, who := "grant recipients", what := "include specified publication, finding aid, and publisher information", cond := ["project is documentary editing project"], quote := "For documentary editing projects, it also must" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.84», "b", some 1⟩, rules := [{ kind := .duty, who := "grant recipients", what := "provide detailed assessment of entire project in final report", refs := [⟨UsLaw.Cfr.T36.«s1206.84», "a", some 0⟩], quote := "final report must provide a detailed assessment" },
-        { kind := .duty, who := "grant recipients", what := "discuss project's impact in final report", quote := "You must discuss the project's impact" },
-        { kind := .duty, who := "grant recipients", what := "indicate whether project activities continue and funding sources", quote := "You must indicate whether all or part" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1206_86 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1206.86»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.86», "", none⟩, rules := [{ kind := .duty, who := "grant recipient", what := "submit materials required in announcements and award document", quote := "You must submit the materials required" }] }],
-    worded := [none] }
-
-noncomputable def c_s1206_88 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1206.88»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.88», "", none⟩, rules := [{ kind := .exemption, who := "NARA and the Commission", what := "assume liability for accidents, illnesses, or claims", quote := "cannot assume any liability for accidents" }] }],
-    worded := [none] }
-
-noncomputable def c_s1206_90 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1206.90»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1206.90», "", none⟩, rules := [{ kind := .permission, who := "grantee institutions, directors, or staff", what := "publish results of grant-supported work without Commission review", quote := "may publish results of any work" },
-        { kind := .duty, who := "grantee", what := "acknowledge assistance of NHPRC grant in project products", quote := "must acknowledge the assistance of the NHPRC" },
-        { kind := .duty, who := "grantee", what := "distribute copies paid for by grant at reasonable cost", quote := "all copies paid for by grant funds" }] }],
-    worded := [none] }
-
-noncomputable def c_s1208_101 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1208.101»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.101», "", none⟩, rules := [{ kind := .purpose, who := "Rehabilitation Act amendments", what := "prohibit discrimination on basis of handicap in conducted programs", refs := [⟨UsLaw.Usc.T29.«s794», "", none⟩], quote := "purpose of this regulation is to effectuate" }] }],
-    worded := [none] }
-
-noncomputable def c_s1208_102 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1208.102»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.102», "", none⟩, rules := [{ kind := .effect, who := "regulation", what := "applies to all agency-conducted programs or activities", exc := ["conducted outside US without US individuals with handicaps"], refs := [⟨UsLaw.Cfr.T36.«s1208.101», "", none⟩, ⟨UsLaw.Cfr.T36.«s1208.170», "", none⟩], quote := "applies to all programs or activities conducted" }] }],
-    worded := [none] }
-
-noncomputable def c_s1208_103 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1208.103»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.103», "", none⟩, rules := [{ kind := .definition, who := "Assistant Attorney General", what := "Assistant Attorney General, Civil Rights Division, Department of Justice", quote := "Assistant Attorney General means the Assistant" },
-        { kind := .definition, who := "Auxiliary aids", what := "services or devices enabling equal participation and benefit enjoyment", quote := "Auxiliary aids means services or devices" },
-        { kind := .definition, who := "Complete complaint", what := "written statement containing complainant details informing agency of alleged violation", refs := [⟨UsLaw.Usc.T29.«s794», "", none⟩], quote := "Complete complaint means a written statement" },
-        { kind := .definition, who := "Facility", what := "buildings, structures, equipment, roads, rolling stock, or property", quote := "Facility means all or any portion" },
-        { kind := .definition, who := "Historic preservation programs", what := "agency programs having preservation of historic properties as primary purpose", quote := "Historic preservation programs means programs conducted" },
-        { kind := .definition, who := "Historic properties", what := "properties listed or eligible for National Register or designated historic", quote := "Historic properties means those properties that" },
-        { kind := .definition, who := "Individual with handicaps", what := "person with impairment limiting major life activities, record, or regarded", quote := "Individual with handicaps means any person" },
-        { kind := .definition, who := "Qualified individual with handicaps", what := "individual with handicaps meeting specified educational, employment, or eligibility criteria", refs := [⟨UsLaw.Cfr.T36.«s1208.140», "", none⟩], quote := "" },
-        { kind := .definition, who := "Section 504", what := "section 504 of Rehabilitation Act of 1973 as amended", refs := [⟨UsLaw.Usc.T29.«s794», "", none⟩], quote := "" },
-        { kind := .definition, who := "Substantial impairment", what := "significant loss of integrity, design quality, or special character", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.103», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.103», "1/i", some 1⟩, rules := [{ kind := .definition, who := "Physical or mental impairment", what := "physiological disorder, condition, cosmetic disfigurement, or anatomical loss", quote := "Physical or mental impairment includes" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.103», "1/ii", some 2⟩, rules := [{ kind := .definition, who := "Physical or mental impairment", what := "mental or psychological disorder", quote := "Any mental or psychological disorder, such" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.103», "2", some 3⟩, rules := [{ kind := .definition, who := "Major life activities", what := "functions such as caring, manual tasks, sensory, breathing, working", quote := "Major life activities includes functions such" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.103», "3", some 4⟩, rules := [{ kind := .definition, who := "Has a record of such an impairment", what := "history of or misclassified as having limiting impairment", quote := "Has a record of such an impairment" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.103», "4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.103», "4/i", some 6⟩, rules := [{ kind := .definition, who := "Is regarded as having an impairment", what := "impairment treated by agency as substantially limiting", quote := "does not substantially limit major life activities" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.103», "4/ii", some 7⟩, rules := [{ kind := .definition, who := "Is regarded as having an impairment", what := "impairment substantially limiting only due to attitudes of others", quote := "substantially limits major life activities only" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.103», "4/iii", some 8⟩, rules := [{ kind := .definition, who := "Is regarded as having an impairment", what := "has no impairment but treated as having such impairment", refs := [⟨UsLaw.Cfr.T36.«s1208.103», "1", some 0⟩], quote := "Has none of the impairments defined" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s1208_110 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1208.110»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.110», "a", some 0⟩, rules := [{ kind := .duty, who := "agency", what := "evaluate policies and practices and make necessary modifications", when := "by September 6, 1989", quote := "agency shall, by September 6, 1989" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.110», "b", some 1⟩, rules := [{ kind := .duty, who := "agency", what := "provide opportunity to interested persons to participate via comments", quote := "agency shall provide an opportunity to interested" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.110», "c", some 2⟩, rules := [{ kind := .duty, who := "agency", what := "maintain files and make available for public inspection", when := "at least three years following completion", refs := [⟨UsLaw.Cfr.T36.«s1208.110», "c/1", some 3⟩, ⟨UsLaw.Cfr.T36.«s1208.110», "c/2", some 4⟩], quote := "agency shall, for at least three years" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.110», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.110», "c/2", some 4⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s1208_111 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1208.111»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.111», "", none⟩, rules := [{ kind := .duty, who := "agency", what := "make information on protections and applicability available to interested persons", refs := [⟨UsLaw.Usc.T29.«s794», "", none⟩], quote := "agency shall make available to employees" }] }],
-    worded := [none] }
-
-noncomputable def c_s1208_130 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1208.130»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.130», "a", some 0⟩, rules := [{ kind := .prohibition, who := "agency", what := "exclude, deny benefits, or discriminate against qualified individual with handicaps", quote := "No qualified individual with handicaps shall" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.130», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.130», "b/1/i", some 3⟩, rules := [{ kind := .prohibition, who := "agency", what := "deny qualified individual with handicaps opportunity to participate or benefit", quote := "Deny a qualified individual with handicaps" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.130», "b/1/ii", some 4⟩, rules := [{ kind := .prohibition, who := "agency", what := "afford qualified individual with handicaps unequal opportunity to participate", quote := "Afford a qualified individual with handicaps" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.130», "b/1/iii", some 5⟩, rules := [{ kind := .prohibition, who := "agency", what := "provide qualified individual with handicaps less effective aid, benefit, service", quote := "Provide a qualified individual with handicaps with an aid" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.130», "b/1/iv", some 6⟩, rules := [{ kind := .prohibition, who := "agency", what := "provide separate aids, benefits, or services to individuals with handicaps", exc := ["necessary to provide equally effective aid"], quote := "Provide different or separate aid, benefits" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.130», "b/1/v", some 7⟩, rules := [{ kind := .prohibition, who := "agency", what := "deny qualified individual with handicaps participation on planning boards", quote := "Deny a qualified individual with handicaps the opportunity to participate as" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.130», "b/1/vi", some 8⟩, rules := [{ kind := .prohibition, who := "agency", what := "limit qualified individual with handicaps enjoyment of rights or opportunities", quote := "Otherwise limit a qualified individual with" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.130», "b/2", some 9⟩, rules := [{ kind := .prohibition, who := "agency", what := "deny opportunity to participate in non-separate programs or activities", quote := "agency may not deny a qualified" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.130», "b/3", some 10⟩, rules := [{ kind := .prohibition, who := "agency", what := "utilize discriminatory criteria or methods of administration", refs := [⟨UsLaw.Cfr.T36.«s1208.130», "b/3/i", some 11⟩, ⟨UsLaw.Cfr.T36.«s1208.130», "b/3/ii", some 12⟩], quote := "utilize criteria or methods of administration" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.130», "b/3/i", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.130», "b/3/ii", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.130», "b/4", some 13⟩, rules := [{ kind := .prohibition, who := "agency", what := "select site or location having discriminatory purpose or effect", refs := [⟨UsLaw.Cfr.T36.«s1208.130», "b/4/i", some 14⟩, ⟨UsLaw.Cfr.T36.«s1208.130», "b/4/ii", some 15⟩], quote := "in determining the site or location" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.130», "b/4/i", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.130», "b/4/ii", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.130», "b/5", some 16⟩, rules := [{ kind := .prohibition, who := "agency", what := "use discriminatory criteria in selecting procurement contractors", quote := "selection of procurement contractors, may not" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.130», "b/6", some 17⟩, rules := [{ kind := .prohibition, who := "agency", what := "administer licensing or certification program in discriminatory manner", quote := "administer a licensing or certification program" },
-        { kind := .exemption, who := "licensed or certified entities' programs", what := "regulation coverage", quote := "programs or activities of entities that are licensed" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.130», "c", some 18⟩, rules := [{ kind := .exemption, who := "program", what := "exclusion of nonhandicapped or other classes from federally limited program", quote := "exclusion of nonhandicapped persons from the" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.130», "d", some 19⟩, rules := [{ kind := .duty, who := "agency", what := "administer programs and activities in most integrated setting appropriate", quote := "agency shall administer programs and activities" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s1208_140 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1208.140»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.140», "", none⟩, rules := [{ kind := .prohibition, who := "agency", what := "discriminate on basis of handicap in employment", quote := "No qualified individual with handicaps shall" },
-        { kind := .effect, who := "employment rules", what := "section 501 Rehabilitation Act procedures apply to federally conducted programs", refs := [⟨UsLaw.Usc.T29.«s791», "", none⟩], quote := "definitions, requirements, and procedures of section 501" }] }],
-    worded := [none] }
-
-noncomputable def c_s1208_149 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1208.149»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.149», "", none⟩, rules := [{ kind := .prohibition, who := "agency", what := "deny benefits, exclude, or discriminate due to facility inaccessibility", exc := ["§ 1208.150 applies"], refs := [⟨UsLaw.Cfr.T36.«s1208.150», "", none⟩], quote := "no qualified individual with handicaps shall" }] }],
-    worded := [none] }
-
-noncomputable def c_s1208_150 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1208.150»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.150», "a", some 0⟩, rules := [{ kind := .duty, who := "agency", what := "operate program or activity readily accessible when viewed in entirety", refs := [⟨UsLaw.Cfr.T36.«s1208.150», "a/1", some 1⟩, ⟨UsLaw.Cfr.T36.«s1208.150», "a/2", some 2⟩, ⟨UsLaw.Cfr.T36.«s1208.150», "a/3", some 3⟩], quote := "agency shall operate each program or" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.150», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "agency", what := "make each existing facility accessible and usable", quote := "make each of its existing facilities accessible" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.150», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "agency", what := "take action substantially impairing historic properties in preservation programs", quote := "take any action that would result in a substantial impairment" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.150», "a/3", some 3⟩, rules := [{ kind := .exemption, who := "agency", what := "take action causing fundamental program alteration or undue burdens", refs := [⟨UsLaw.Cfr.T36.«s1208.150», "a", some 0⟩], quote := "take any action that it can demonstrate" },
-        { kind := .duty, who := "agency", what := "take alternative action ensuring benefits if fundamental alteration would result", quote := "agency shall take any other action" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.150», "b", some 4⟩, rules := [{ kind := .permission, who := "agency", what := "comply through specified alternative means or structural changes", quote := "agency may comply with the requirements" },
-        { kind := .duty, who := "agency", what := "meet Architectural Barriers Act standards when making alterations", refs := [⟨UsLaw.Usc.T42.«s4151», "", none⟩], quote := "agency, in making alterations to existing" },
-        { kind := .duty, who := "agency", what := "prioritize methods offering programs in most integrated setting appropriate", quote := "agency shall give priority to those" },
-        { kind := .duty, who := "agency", what := "prioritize methods providing physical access in historic preservation programs", refs := [⟨UsLaw.Cfr.T36.«s1208.150», "a/2", some 2⟩, ⟨UsLaw.Cfr.T36.«s1208.150», "a/3", some 3⟩, ⟨UsLaw.Cfr.T36.«s1208.150», "b/i", some 5⟩, ⟨UsLaw.Cfr.T36.«s1208.150», "b/ii", some 6⟩, ⟨UsLaw.Cfr.T36.«s1208.150», "b/iii", some 7⟩], quote := "agency shall give priority to methods" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.150», "b/i", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.150», "b/ii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.150», "b/iii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.150», "c", some 8⟩, rules := [{ kind := .duty, who := "agency", what := "comply with section obligations expeditiously", when := "by November 7, 1988 or September 6, 1991", quote := "agency shall comply with the obligations" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.150», "d", some 9⟩, rules := [{ kind := .duty, who := "agency", what := "develop transition plan setting forth necessary structural changes", when := "by March 6, 1989", refs := [⟨UsLaw.Cfr.T36.«s1208.150», "d/1", some 10⟩, ⟨UsLaw.Cfr.T36.«s1208.150», "d/2", some 11⟩, ⟨UsLaw.Cfr.T36.«s1208.150», "d/3", some 12⟩, ⟨UsLaw.Cfr.T36.«s1208.150», "d/4", some 13⟩], quote := "agency shall develop, by March 6" },
-        { kind := .duty, who := "agency", what := "provide public comment opportunity on transition plan development", quote := "provide an opportunity to interested persons" },
-        { kind := .duty, who := "agency", what := "make transition plan available for public inspection", quote := "transition plan shall be made available" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.150», "d/1", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.150», "d/2", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.150», "d/3", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.150», "d/4", some 13⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s1208_151 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1208.151»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.151», "", none⟩, rules := [{ kind := .duty, who := "agency", what := "design, construct, or alter building to be readily accessible", quote := "Each building or part of a" },
-        { kind := .effect, who := "Architectural Barriers Act standards", what := "apply to buildings constructed or altered by agency", refs := [⟨UsLaw.Usc.T42.«s4151», "", none⟩], quote := "definitions, requirements, and standards of the Architectural" }] }],
-    worded := [none] }
-
-noncomputable def c_s1208_160 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1208.160»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.160», "a", some 0⟩, rules := [{ kind := .duty, who := "agency", what := "ensure effective communication with specified persons", quote := "shall take appropriate steps to ensure" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.160», "a/1", some 1⟩, rules := [{ kind := .duty, who := "agency", what := "furnish appropriate auxiliary aids to afford equal opportunity", quote := "shall furnish appropriate auxiliary aids" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.160», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "agency", what := "give primary consideration to individual's requests", quote := "shall give primary consideration to the" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.160», "a/1/ii", some 3⟩, rules := [{ kind := .exemption, who := "agency", what := "provide individually prescribed or personal devices", quote := "need not provide individually prescribed devices" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.160», "a/2", some 4⟩, rules := [{ kind := .duty, who := "agency", what := "use TDDs or equivalent systems for hearing impaired", cond := ["agency communicates by telephone"], quote := "TDD's) or equally effective telecommunication" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.160», "b", some 5⟩, rules := [{ kind := .duty, who := "agency", what := "ensure interested persons can obtain accessibility info", quote := "shall ensure that interested persons, including" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.160», "c", some 6⟩, rules := [{ kind := .duty, who := "agency", what := "provide directional signage at inaccessible facility entrances", quote := "shall provide signage at a primary" },
-        { kind := .duty, who := "agency", what := "use international accessibility symbol at accessible entrances", quote := "international symbol for accessibility shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.160», "d", some 7⟩, rules := [{ kind := .exemption, who := "agency", what := "take action resulting in fundamental alteration or burden", cond := ["agency demonstrates fundamental alteration or undue burden"], refs := [⟨UsLaw.Cfr.T36.«s1208.160», "", none⟩], quote := "does not require the agency to" },
-        { kind := .duty, who := "agency", what := "prove compliance would cause alteration or burdens", cond := ["personnel believe alteration or burden results"], refs := [⟨UsLaw.Cfr.T36.«s1208.160», "", none⟩], quote := "has the burden of proving that" },
-        { kind := .duty, who := "agency head or designee", what := "decide alteration or burden with written reasons", quote := "decision that compliance would result in" },
-        { kind := .duty, who := "agency", what := "take alternative action maximizing benefits and services", cond := ["compliance action causes alteration or burdens"], quote := "shall take any other action that" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s1208_170 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1208.170»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.170», "a", some 0⟩, rules := [{ kind := .effect, who := "this section", what := "applies to handicap discrimination allegations in agency programs", exc := ["paragraph (b) applies"], refs := [⟨UsLaw.Cfr.T36.«s1208.170», "b", some 1⟩], quote := "this section applies to all allegations" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.170», "b", some 1⟩, rules := [{ kind := .duty, who := "agency", what := "process employment complaints under 29 CFR 1613", quote := "shall process complaints alleging violations of" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.170», "c", some 2⟩, rules := [{ kind := .duty, who := "Assistant Archivist for Management and Administration", what := "coordinate implementation of this section", refs := [⟨UsLaw.Cfr.T36.«s1208.170», "", none⟩], quote := "shall be responsible for coordinating implementation" },
-        { kind := .permission, who := "person", what := "send complaints to NARA in Washington DC", quote := "Compliants may be sent to National" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.170», "d", some 3⟩, rules := [{ kind := .duty, who := "agency", what := "accept and investigate complete jurisdictional complaints", quote := "shall accept and investigate all complete" },
-        { kind := .duty, who := "complainant", what := "file complete complaint within 180 days", exc := ["agency extends time period"], amt := "180 days", quote := "must be filed within 180 days" },
-        { kind := .power, who := "agency", what := "extend complaint filing deadline for good cause", quote := "may extend this time period for" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.170», "e", some 4⟩, rules := [{ kind := .duty, who := "agency", what := "notify complainant and refer nonjurisdictional complaint", cond := ["agency lacks jurisdiction"], quote := "shall promptly notify the complainant and" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.170», "f", some 5⟩, rules := [{ kind := .duty, who := "agency", what := "notify ATBCB of Architectural Barriers Act complaints", quote := "shall notify the Architectural and Transportation" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.170», "g", some 6⟩, rules := [{ kind := .duty, who := "agency", what := "issue letter with findings, remedy, and appeal notice", when := "within 180 days of receipt", amt := "180 days", refs := [⟨UsLaw.Cfr.T36.«s1208.170», "g/1", some 7⟩, ⟨UsLaw.Cfr.T36.«s1208.170», "g/2", some 8⟩, ⟨UsLaw.Cfr.T36.«s1208.170», "g/3", some 9⟩], quote := "shall notify the complainant of the" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.170», "g/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.170», "g/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.170», "g/3", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.170», "h", some 10⟩, rules := [{ kind := .duty, who := "complainant", what := "file appeal within 90 days of letter", exc := ["agency extends time for good cause"], when := "within 90 days of receipt", amt := "90 days", refs := [⟨UsLaw.Cfr.T36.«s1208.170», "g", some 6⟩], quote := "must be filed by the complainant" },
-        { kind := .power, who := "agency", what := "extend appeal filing time for good cause", quote := "may extend this time for good" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.170», "i", some 11⟩, rules := [{ kind := .duty, who := "head of the agency", what := "accept and process timely appeals", quote := "Timely appeals shall be accepted and" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.170», "j", some 12⟩, rules := [{ kind := .duty, who := "head of the agency", what := "notify complainant of appeal results within 60 days", exc := ["additional information is needed"], when := "within 60 days of receipt", amt := "60 days", quote := "notify the complainant of the results" },
-        { kind := .duty, who := "head of the agency", what := "determine appeal within 60 days of additional info", cond := ["head determines additional information is needed"], when := "within 60 days of receipt", amt := "60 days", quote := "shall have 60 days from the" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.170», "k", some 13⟩, rules := [{ kind := .power, who := "Assistant Attorney General", what := "permit extension of specified time limits", refs := [⟨UsLaw.Cfr.T36.«s1208.170», "g", some 6⟩, ⟨UsLaw.Cfr.T36.«s1208.170», "j", some 12⟩], quote := "may be extended with the permission" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1208.170», "l", some 14⟩, rules := [{ kind := .power, who := "agency", what := "delegate complaint investigation authority to federal agencies", quote := "may delegate its authority for conducting" },
-        { kind := .prohibition, who := "agency", what := "delegate authority for making final determination", quote := "may not be delegated to another" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s1211_100 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1211.100»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.100», "", none⟩, rules := [{ kind := .purpose, who := "Title IX regulations", what := "effectuate Title IX of Education Amendments of 1972", refs := [⟨UsLaw.Usc.T20.«s1681», "", none⟩, ⟨UsLaw.Usc.T20.«s1682», "", none⟩, ⟨UsLaw.Usc.T20.«s1683», "", none⟩, ⟨UsLaw.Usc.T20.«s1685», "", none⟩, ⟨UsLaw.Usc.T20.«s1686», "", none⟩, ⟨UsLaw.Usc.T20.«s1687», "", none⟩, ⟨UsLaw.Usc.T20.«s1688», "", none⟩], quote := "purpose of these Title IX regulations" },
-        { kind := .effect, who := "Title IX regulations", what := "effective on September 29, 2000", when := "September 29, 2000", quote := "effective date of these Title IX" }] }],
-    worded := [none] }
-
-noncomputable def c_s1211_105 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1211.105»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.105», "", none⟩, rules := [{ kind := .definition, who := "Administratively separate unit", what := "school department or college with independent admission", quote := "Administratively separate unit means a school" },
-        { kind := .definition, who := "Admission", what := "selection for enrollment membership or matriculation in program", quote := "Admission means selection for part-time, full-time" },
-        { kind := .definition, who := "Applicant", what := "one submitting application required to become recipient", quote := "Applicant means one who submits an" },
-        { kind := .definition, who := "Designated agency official", what := "Executive Director, NHPRC", quote := "Designated agency official means Executive Director" },
-        { kind := .definition, who := "Educational institution", what := "LEA, preschool, private school, or higher education institution", quote := "Educational institution means a local educational" },
-        { kind := .definition, who := "Federal financial assistance", what := "authorized grants, property, services, reduced sales, or contracts", refs := [⟨UsLaw.Cfr.T36.«s1211.105», "1", some 0⟩, ⟨UsLaw.Cfr.T36.«s1211.105», "1/i", some 1⟩, ⟨UsLaw.Cfr.T36.«s1211.105», "1/ii", some 2⟩, ⟨UsLaw.Cfr.T36.«s1211.105», "2", some 3⟩, ⟨UsLaw.Cfr.T36.«s1211.105», "3", some 4⟩, ⟨UsLaw.Cfr.T36.«s1211.105», "4", some 5⟩, ⟨UsLaw.Cfr.T36.«s1211.105», "5", some 6⟩], quote := "Federal financial assistance means any of" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.105», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.105», "1/i", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.105», "1/ii", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.105», "2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.105», "3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.105», "4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.105», "5", some 6⟩, rules := [{ kind := .definition, who := "Institution of graduate higher education", what := "institution offering study beyond bachelor's or professional degree", quote := "Institution of graduate higher education means" },
-        { kind := .definition, who := "Institution of professional education", what := "institution offering study leading to recognized professional degree", quote := "Institution of professional education means an" },
-        { kind := .definition, who := "Institution of undergraduate higher education", what := "institution offering two-to-four-year college study or baccalaureate degrees", quote := "Institution of undergraduate higher education means:" },
-        { kind := .definition, who := "Institution of vocational education", what := "school primarily preparing students for technical or skilled occupation", quote := "Institution of vocational education means a" },
-        { kind := .definition, who := "Recipient", what := "entity receiving Federal financial assistance operating education program", quote := "Recipient means any State or political" },
-        { kind := .definition, who := "Student", what := "person who has gained admission", quote := "Student means a person who has" },
-        { kind := .definition, who := "Title IX", what := "Title IX of Education Amendments of 1972", quote := "Title IX means Title IX of" },
-        { kind := .definition, who := "Title IX regulations", what := "provisions set forth at 36 CFR 1211.100-1211.635", quote := "Title IX regulations means the provisions" },
-        { kind := .definition, who := "Transition plan", what := "plan approved by Secretary of Education for coeducation", refs := [⟨UsLaw.Usc.T20.«s1681», "a/2", some 2⟩], quote := "Transition plan means a plan subject" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s1211_110 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1211.110»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.110», "a", some 0⟩, rules := [{ kind := .duty, who := "recipient", what := "take remedial action deemed necessary by designated official", cond := ["official finds recipient discriminated by sex"], quote := "shall take such remedial action as" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.110», "b", some 1⟩, rules := [{ kind := .permission, who := "recipient", what := "take affirmative action to overcome conditions limiting participation", cond := ["absence of sex discrimination finding"], quote := "may take affirmative action consistent with" },
-        { kind := .effect, who := "Title IX regulations", what := "do not alter recipient's Executive Order affirmative action", quote := "Nothing in these Title IX regulations" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.110», "c", some 2⟩, rules := [{ kind := .duty, who := "recipient educational institution", what := "complete self-evaluation within one year of September 29, 2000", when := "within one year of September 29, 2000", refs := [⟨UsLaw.Cfr.T36.«s1211.110», "c/1", some 3⟩, ⟨UsLaw.Cfr.T36.«s1211.110», "c/2", some 4⟩, ⟨UsLaw.Cfr.T36.«s1211.110», "c/3", some 5⟩], quote := "Each recipient education institution shall, within" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.110», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.110», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.110», "c/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.110», "d", some 6⟩, rules := [{ kind := .duty, who := "recipient", what := "maintain self-evaluation materials on file for three years", when := "at least three years following completion", amt := "3 years", refs := [⟨UsLaw.Cfr.T36.«s1211.110», "c", some 2⟩, ⟨UsLaw.Cfr.T36.«s1211.110», "c/2", some 4⟩, ⟨UsLaw.Cfr.T36.«s1211.110», "c/3", some 5⟩], quote := "Recipients shall maintain on file for" },
-        { kind := .duty, who := "recipient", what := "provide modifications and remedial steps to official upon request", refs := [⟨UsLaw.Cfr.T36.«s1211.110», "c/2", some 4⟩, ⟨UsLaw.Cfr.T36.«s1211.110», "c/3", some 5⟩], quote := "shall provide to the designated agency" }] }],
+      { loc := ⟨UsLaw.Cfr.T36.«s60.11», "a", some 0⟩, rules := [{ kind := .duty, who := "SHPO or FPO", what := "respond in writing to nomination submittals or requests", when := "within 60 days", refs := [⟨UsLaw.Cfr.T36.«s60.4», "", none⟩], quote := "respond in writing within 60 days" },
+        { kind := .duty, who := "SHPO or FPO", what := "provide explanation if nomination form is inadequately documented", cond := ["nomination form determined inadequately documented"], quote := "provide the applicant with an explanation" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.11», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "provide necessary additional documentation", cond := ["nomination form does not appear adequately documented"], when := "upon receiving notification", quote := "responsibility of the applicant to provide" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.11», "c", some 2⟩, rules := [{ kind := .duty, who := "SHPO", what := "comply with notification requirements and schedule board presentation", cond := ["adequately documented and meets criteria"], refs := [⟨UsLaw.Cfr.T36.«s60.6», "", none⟩], quote := "comply with the notification requirements in § 60.6" },
+        { kind := .exemption, who := "SHPO", what := "need not process nomination", cond := ["adequately documented but fails criteria"], exc := ["Keeper requests pursuant to § 60.12"], refs := [⟨UsLaw.Cfr.T36.«s60.12», "", none⟩], quote := "need not process the nomination, unless" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.11», "d", some 3⟩, rules := [{ kind := .duty, who := "SHPO", what := "advise applicant of priority position and approximate board date", quote := "advise the applicant of the property's position" },
+        { kind := .duty, who := "SHPO", what := "provide applicant notice of Review Board meeting", when := "at least 30 but not over 75 days before", refs := [⟨UsLaw.Cfr.T36.«s60.6», "", none⟩], quote := "notice to the applicant of the time" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.11», "e", some 4⟩, rules := [{ kind := .duty, who := "SHPO", what := "submit nomination to NPS", cond := ["property considered eligible"], when := "within 90 days of board action", quote := "submit the nomination to the National Park Service" },
+        { kind := .duty, who := "SHPO", what := "advise applicant of non-eligibility", cond := ["property not considered eligible"], when := "within 45 days of board action", quote := "so advise the applicant within 45 days" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.11», "f", some 5⟩, rules := [{ kind := .permission, who := "SHPO or FPO", what := "treat substantially revised nomination form as new submittal", cond := ["applicant substantially revises form from comments"], quote := "may be treated by the State Historic" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.11», "g", some 6⟩, rules := [{ kind := .duty, who := "FPO", what := "request comments of SHPO and notify applicant in writing", when := "within 90 days of receipt", quote := "request the comments of the State Historic" },
+        { kind := .duty, who := "FPO", what := "submit adequately documented nomination to NPS", exc := ["property not eligible in officer's opinion"], quote := "submit an adequately documented nomination to the" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s1211_115 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1211.115»,
+noncomputable def c_s60_12 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s60.12»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.115», "a", some 0⟩, rules := [{ kind := .duty, who := "Federal agencies", what := "ensure applications or awards include Title IX assurance", quote := "Federal agencies must ensure that applications" },
-        { kind := .effect, who := "assurance of compliance", what := "not satisfactory if applicant fails to commit to remedy", refs := [⟨UsLaw.Cfr.T36.«s1211.110», "a", some 0⟩], quote := "shall not be satisfactory to the" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.115», "b/1", some 2⟩, rules := [{ kind := .effect, who := "assurance", what := "obligates recipient or transferee while real property used", cond := ["assistance provides real property or structures"], quote := "such assurance shall obligate the recipient" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.115», "b/2", some 3⟩, rules := [{ kind := .effect, who := "assurance", what := "obligates recipient while retaining ownership of personal property", cond := ["assistance provides personal property"], quote := "shall obligate the recipient for the" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.115», "b/3", some 4⟩, rules := [{ kind := .effect, who := "assurance", what := "obligates recipient for period assistance is extended", quote := "shall obligate the recipient for the" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.115», "c/1", some 6⟩, rules := [{ kind := .duty, who := "applicant or recipient", what := "include nondiscrimination compliance commitment in assurance", refs := [⟨UsLaw.Cfr.T36.«s1211.115», "a", some 0⟩], quote := "shall include that the applicant or" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.115», "c/2", some 7⟩, rules := [{ kind := .duty, who := "designated agency official", what := "specify required assurances for subgrantees, contractors, or successors", quote := "designated agency official will specify the" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 6, some 7] }
+      { loc := ⟨UsLaw.Cfr.T36.«s60.12», "a", some 0⟩, rules := [{ kind := .right, who := "any person or local government", what := "appeal nominating authority's failure or refusal to nominate", refs := [⟨UsLaw.Cfr.T36.«s60.11», "", none⟩, ⟨UsLaw.Cfr.T36.«s60.6», "t", some 26⟩], quote := "may appeal to the Keeper the failure" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.12», "b", some 1⟩, rules := [{ kind := .duty, who := "appellant", what := "include copy of nomination, explanation, and correspondence", quote := "Such appeal shall include a copy of" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.12», "c", some 2⟩, rules := [{ kind := .duty, who := "Keeper", what := "respond with written explanation denying or sustaining appeal", when := "within 45 days of receipt", quote := "respond to the appellant and the State" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.12», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Keeper", what := "request nomination submittal within 15 days", cond := ["appeal sustained and procedural requirements completed"], refs := [⟨UsLaw.Cfr.T36.«s60.6», "", none⟩, ⟨UsLaw.Cfr.T36.«s60.9», "", none⟩], quote := "Request the State Historic Preservation Officer" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.12», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Keeper", what := "request prompt processing and submittal of nomination", cond := ["appeal sustained and procedural requirements not completed"], refs := [⟨UsLaw.Cfr.T36.«s60.6», "", none⟩, ⟨UsLaw.Cfr.T36.«s60.9», "", none⟩], quote := "request the State Historic Preservation Officer or" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.12», "d", some 5⟩, rules := [{ kind := .duty, who := "SHPO and FPO", what := "process and submit nominations requested by Keeper", cond := ["Keeper requests pursuant to section"], quote := "shall process and submit such nominations" },
+        { kind := .power, who := "Secretary", what := "list properties or determine eligibility on own motion", when := "after 30-day comment period", quote := "reserves the right to list properties" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.12», "e", some 6⟩, rules := [{ kind := .effect, who := "applicant", what := "administrative remedies not exhausted until complying with section procedures", quote := "considered to have exhausted administrative remedies" },
+        { kind := .effect, who := "Keeper", what := "Keeper decision is final administrative action on appeals", quote := "decision of the Keeper is the final" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s1211_120 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1211.120»,
+noncomputable def c_s60_13 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s60.13»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.120», "", none⟩, rules := [{ kind := .effect, who := "transferor and transferee", what := "deemed recipients subject to 36 CFR 1211.205 through 1211.235(a)", cond := ["property transferred without proper accounting of Federal share"], quote := "both the transferor and the transferee" }] }],
-    worded := [none] }
-
-noncomputable def c_s1211_125 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1211.125»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.125», "a", some 0⟩, rules := [{ kind := .effect, who := "obligations under Title IX regulations", what := "independent of and do not alter other Federal obligations", refs := [⟨UsLaw.Usc.T42.«s295m», "", none⟩, ⟨UsLaw.Usc.T42.«s2000e», "", none⟩, ⟨UsLaw.Usc.T29.«s206», "", none⟩], quote := "obligations imposed by these Title IX" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.125», "b", some 1⟩, rules := [{ kind := .effect, who := "obligation to comply", what := "not obviated by State or local occupational laws", quote := "obligation to comply with these Title" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.125», "c", some 2⟩, rules := [{ kind := .effect, who := "obligation to comply", what := "not obviated by private organization rules or regulations", quote := "obligation to comply with these Title" }] }],
+      { loc := ⟨UsLaw.Cfr.T36.«s60.13», "a", some 0⟩, rules := [{ kind := .duty, who := "NPS", what := "publish notice in Federal Register of listing consideration", when := "nomination is received", quote := "NPS will publish notice in the Federal" },
+        { kind := .permission, who := "NPS", what := "shorten or waive 15-day commenting period", cond := ["necessary to assist historic property preservation"], quote := "this 15-day period may be shortened" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.13», "b", some 1⟩, rules := [{ kind := .duty, who := "NPS", what := "notify nominating entities and publish notice of listing", quote := "NPS shall notify the appropriate State Historic" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.13», "c", some 2⟩, rules := [{ kind := .duty, who := "NPS", what := "notify specified entities and publish eligibility determination notice", cond := ["owner objected and Keeper determined eligible"], quote := "NPS shall notify the State Historic Preservation" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s1211_130 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1211.130»,
+noncomputable def c_s60_14 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s60.14»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.130», "", none⟩, rules := [{ kind := .effect, who := "obligation to comply", what := "not obviated by limited sex-based employment opportunities", quote := "obligation to comply with these Title" }] }],
+      { loc := ⟨UsLaw.Cfr.T36.«s60.14», "a/1", some 1⟩, rules := [{ kind := .effect, who := "boundary alteration", what := "considered as new property nomination", refs := [⟨UsLaw.Cfr.T36.«s60.12», "", none⟩, ⟨UsLaw.Cfr.T36.«s60.15», "", none⟩], quote := "boundary alteration shall be considered as a" },
+        { kind := .duty, who := "SHPO, FPO, person or local government", what := "present professionally justified recommendation to NPS", quote := "professionally justified recommendation by the State Historic" },
+        { kind := .effect, who := "Keeper", what := "change accepted if recommendation accords with criteria", quote := "recommendation in accordance with the National Register" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.14», "a/2", some 2⟩, rules := [{ kind := .other, who := "NPS", what := "altered boundary permitted only under four enumerated justifications", quote := "Four justifications exist for altering a boundary" },
+        { kind := .prohibition, who := "nominating authority", what := "must not recommend enlargement without previously unrecognized significance", quote := "No enlargement of a boundary should be" },
+        { kind := .prohibition, who := "nominating authority", what := "must not recommend diminution unless properties fail criteria", quote := "No diminution of a boundary should be" },
+        { kind := .duty, who := "proponent", what := "document boundary alteration proposal in detail with photographs", quote := "alter a boundary has to be documented" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.14», "b/1", some 4⟩, rules := [{ kind := .other, who := "property owner", what := "properties listed should be moved only absent feasible alternative", quote := "moved only when there is no feasible" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.14», "b/2", some 5⟩, rules := [{ kind := .duty, who := "nominating authority", what := "submit specified documentation to NPS prior to move", cond := ["proponent wishes property to remain listed"], quote := "shall submit documentation to NPS prior to" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.14», "b/2/i", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.14», "b/2/ii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.14», "b/2/iii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.14», "b/2/iv", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.14», "b/3", some 10⟩, rules := [{ kind := .procedure, who := "Keeper", what := "respond to move request within 45 or 90 days", amt := "45 or 90 days", quote := "respond to a properly documented request within" },
+        { kind := .duty, who := "nominating authority", what := "submit specified post-move documentation to Keeper", when := "once the property is moved", quote := "submit to the Keeper for review" },
+        { kind := .procedure, who := "Keeper", what := "respond to post-move submittal within 45 days", when := "within 45 days of receipt", amt := "45 days", quote := "respond to a properly documented submittal" },
+        { kind := .effect, who := "relocated property", what := "automatically deleted from National Register if move unapproved", cond := ["Keeper does not approve the move"], quote := "automatically deleted from the National Register" },
+        { kind := .permission, who := "nominating authority", what := "resubmit nomination for removed property", cond := ["neglected prior approval or new significance accrued"], quote := "resubmit a nomination for the property" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.14», "b/3/i", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.14», "b/3/ii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.14», "b/3/iii", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.14», "b/3/iv", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.14», "b/3/v", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.14», "b/4", some 16⟩, rules := [{ kind := .effect, who := "moved property", what := "automatically deleted from National Register unless procedures followed", quote := "deletion from the National Register will be" },
+        { kind := .duty, who := "nominating authority", what := "notify NPS if property already moved", cond := ["property has already been moved"], quote := "responsibility of the State, Federal agency or" },
+        { kind := .duty, who := "nominating authority", what := "renominate on new forms with required documentation", cond := ["wishing structure reentered in National Register"], quote := "must be nominated again on new forms" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.14», "b/4/i", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.14», "b/4/ii", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.14», "b/4/iii", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.14», "b/5", some 20⟩, rules := [{ kind := .exemption, who := "moved property", what := "granted exception to § 60.14(b) procedures", cond := ["moved consistently with ACHP comments under part 800"], refs := [⟨UsLaw.Cfr.T36.«s60.14», "b", some 3⟩], quote := "granted as exception to § 60.12(b)" },
+        { kind := .duty, who := "SHPO or FPO", what := "notify Keeper of new location with new documentation", when := "after the move", quote := "notify the Keeper of the new location" }] }],
+    worded := [some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
+
+noncomputable def c_s60_15 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s60.15»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s60.15», "a", some 0⟩, rules := [{ kind := .other, who := "Keeper", what := "grounds for removing properties from National Register enumerated", quote := "Grounds for removing properties from the National" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.15», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.15», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.15», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.15», "a/4", some 4⟩, rules := [{ kind := .duty, who := "Keeper", what := "reconsider for listing after correction of procedural error", cond := ["removed for procedural error"], quote := "shall be reconsidered for listing by the" },
+        { kind := .effect, who := "property or district", what := "automatically considered eligible without further action", cond := ["removed for procedural deficiencies"], quote := "automatically be considered eligible for inclusion in" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.15», "b", some 5⟩, rules := [{ kind := .effect, who := "property listed prior to Dec 13, 1980", what := "removable only on grounds in paragraph (a)(1)", refs := [⟨UsLaw.Cfr.T36.«s60.15», "a/1", some 1⟩], quote := "only be removed from the National Register" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.15», "c", some 6⟩, rules := [{ kind := .right, who := "any person or organization", what := "petition in writing for removal on paragraph (a) grounds", refs := [⟨UsLaw.Cfr.T36.«s60.15», "a", some 0⟩], quote := "petition in writing for removal of a" },
+        { kind := .procedure, who := "petitioner", what := "submit removal petition through SHPO, FPO, or directly", quote := "Petitions for removal are submitted to the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.15», "d", some 7⟩, rules := [{ kind := .duty, who := "Keeper", what := "notify affected owners and chief elected local official", cond := ["petition from person/local government without approved program"], quote := "Keeper shall notify the affected owner(s) and" },
+        { kind := .duty, who := "SHPO", what := "notify affected owners and chief elected official", when := "prior to submitting petition for removal", quote := "notify the affected owner(s) and chief" },
+        { kind := .duty, who := "FPO", what := "notify and obtain comments of appropriate SHPO", when := "prior to forwarding appeal to NPS", quote := "notify and obtain the comments of the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.15», "e", some 8⟩, rules := [{ kind := .duty, who := "SHPO or FPO", what := "respond in writing to removal petition", when := "within 45 days of receipt", amt := "45 days", quote := "respond in writing within 45 days of" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.15», "f", some 9⟩, rules := [{ kind := .duty, who := "petitioner", what := "notify SHPO or FPO in writing to pursue request", when := "within 45 days of receiving written views", amt := "45 days", quote := "notify the State Historic Preservation Officer or" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.15», "g", some 10⟩, rules := [{ kind := .power, who := "SHPO", what := "elect Review Board consideration or forward directly to Keeper", exc := ["petition is on procedural grounds"], refs := [⟨UsLaw.Cfr.T36.«s60.6», "", none⟩], quote := "elect to have a property considered for" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.15», "h", some 11⟩, rules := [{ kind := .duty, who := "SHPO", what := "notify petitioner in writing of board date or forwarding", when := "within 15 days of petitioner notice", amt := "15 days", quote := "Within 15 days after receipt of" },
+        { kind := .duty, who := "SHPO", what := "forward petitions to Keeper for review", when := "within 15 days after completion", amt := "15 days", quote := "forward the petitions to the Keeper for" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.15», "i", some 12⟩, rules := [{ kind := .duty, who := "FPO", what := "forward petition with comments to Keeper", when := "within 15 days of receipt", amt := "15 days", quote := "forward the petition with his or her" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.15», "j", some 13⟩, rules := [{ kind := .duty, who := "Keeper", what := "respond to removal petition", when := "within 45 or 90 days of receipt", amt := "45 or 90 days", quote := "respond to a petition for removal within" },
+        { kind := .duty, who := "SHPO, FPO, or Keeper", what := "notify petitioner, owner(s), and chief official of decision", quote := "notify the petitioner, the owner(s), and" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.15», "k", some 14⟩, rules := [{ kind := .power, who := "Keeper", what := "remove property from National Register on own motion", refs := [⟨UsLaw.Cfr.T36.«s60.15», "a", some 0⟩, ⟨UsLaw.Cfr.T36.«s60.15», "a/1", some 1⟩], quote := "remove a property from the National Register" },
+        { kind := .duty, who := "Keeper", what := "notify authority, affected owners, and local official", when := "before removal on own motion", quote := "notify the nominating authority, the affected owner(s)" },
+        { kind := .duty, who := "nominating authority", what := "notify owner(s) and chief elected official of removal", when := "upon removal", quote := "notify the owner(s) and the chief" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.15», "l", some 15⟩, rules := [{ kind := .effect, who := "person", what := "administrative remedies not exhausted until Keeper denies petition", quote := "considered to have exhausted administrative remedies with" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s60_2 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s60.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s60.2», "", none⟩, rules := [{ kind := .exemption, who := "property owner", what := "Federal prohibition on actions regarding private property from listing", quote := "Listing of private property on the National" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.2», "a", some 0⟩, rules := [{ kind := .duty, who := "Federal agencies", what := "provide Advisory Council on Historic Preservation reasonable opportunity to comment", cond := ["undertaking project affecting listed or eligible property"], quote := "Federal agencies undertaking a project having an" },
+        { kind := .power, who := "Federal agency", what := "adopt any course of action it believes appropriate | after: complying with Advisory Council comment requirement", quote := "Federal agency may adopt any course of" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.2», "b", some 1⟩, rules := [{ kind := .right, who := "property owners", what := "be considered for Federal grants-in-aid for historic preservation", cond := ["property listed in National Register"], quote := "makes property owners eligible to be considered" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.2», "c", some 2⟩, rules := [{ kind := .purpose, who := "Congress", what := "describe tax incentives and rules applying to listed properties", quote := "provisions of the Tax Reform Act of" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.2», "d", some 3⟩, rules := [{ kind := .duty, who := "permitting authority", what := "consider historic values of listed property containing surface coal resources", when := "determining issuance of surface coal mining permit", quote := "require consideration of a property's historic values" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s60_3 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s60.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s60.3», "a", some 0⟩, rules := [{ kind := .definition, who := "Building", what := "shelter for human activity or historically related complex", quote := "A building is a structure created" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.3», "b", some 1⟩, rules := [{ kind := .definition, who := "Chief elected local official", what := "elected head of the local political jurisdiction", quote := "Chief elected local official means the mayor" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.3», "c", some 2⟩, rules := [{ kind := .definition, who := "Determination of eligibility", what := "DOI decision that property meets National Register criteria", quote := "A determination of eligibility is a decision" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.3», "d", some 3⟩, rules := [{ kind := .definition, who := "District", what := "geographically definable area with significant concentration of resources", quote := "A district is a geographically definable" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.3», "e", some 4⟩, rules := [{ kind := .definition, who := "Federal Preservation Officer", what := "official designated to coordinate agency NHPA activities", quote := "The Federal Preservation Officer is the official" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.3», "f", some 5⟩, rules := [{ kind := .definition, who := "Keeper of the National Register of Historic Places", what := "individual delegated authority by NPS to list properties", quote := "The Keeper is the individual who" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.3», "g", some 6⟩, rules := [{ kind := .definition, who := "Multiple Resource Format submission", what := "submission including cultural resources in specified area", quote := "A Multiple Resource Format submission" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.3», "h", some 7⟩, rules := [{ kind := .definition, who := "National Park Service (NPS)", what := "bureau delegated authority to administer National Register program", quote := "The National Park Service is the bureau" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.3», "i", some 8⟩, rules := [{ kind := .definition, who := "National Register Nomination Form", what := "specified NPS nomination forms, continuation sheets, maps, photographs", quote := "National Register Nomination Form means" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.3», "j", some 9⟩, rules := [{ kind := .definition, who := "Object", what := "material thing of functional, aesthetic, cultural value", quote := "An object is a material thing" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.3», "k", some 10⟩, rules := [{ kind := .definition, who := "Owner or owners", what := "entities holding fee simple title to property", quote := "The term owner or owners means" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.3», "l", some 11⟩, rules := [{ kind := .definition, who := "Site", what := "location of significant event, occupation, activity, or structure", quote := "A site is the location of" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.3», "m", some 12⟩, rules := [{ kind := .definition, who := "State Historic Preservation Officer", what := "person designated to administer State Historic Preservation Program", quote := "The State Historic Preservation Officer is" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.3», "n", some 13⟩, rules := [{ kind := .definition, who := "State Historic Preservation Program", what := "program established by State and approved by Secretary", quote := "The State Historic Preservation Program is" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.3», "o", some 14⟩, rules := [{ kind := .definition, who := "State Review Board", what := "multidisciplinary body reviewing and approving nominations prior to NPS", quote := "The State Review Board is a body" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.3», "p", some 15⟩, rules := [{ kind := .definition, who := "Structure", what := "work of interdependent parts in definite pattern", quote := "A structure is a work made up" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.3», "q", some 16⟩, rules := [{ kind := .definition, who := "Thematic Group Format submission", what := "submission including finite group of related resources", quote := "A Thematic Group Format submission for nominating" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.3», "r", some 17⟩, rules := [{ kind := .definition, who := "To nominate", what := "propose property listing by preparing adequate nomination form", quote := "To nominate is to propose that" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s60_4 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s60.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s60.4», "", none⟩, rules := [{ kind := .procedure, who := "nominating and evaluating authorities", what := "evaluate properties for National Register using specified criteria", scope := "properties other than National Park System/Landmarks", quote := "The following criteria shall be used" }] }],
     worded := [none] }
 
-noncomputable def c_s1211_135 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1211.135»,
+noncomputable def c_s60_5 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s60.5»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.135», "a", some 0⟩, rules := [{ kind := .duty, who := "recipient", what := "designate at least one Title IX coordinator", amt := "at least 1", quote := "designate at least one employee to" },
-        { kind := .duty, who := "recipient", what := "notify students and employees of coordinator contact information", refs := [⟨UsLaw.Cfr.T36.«s1211.135», "a", some 0⟩], quote := "shall notify all its students and" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.135», "b", some 1⟩, rules := [{ kind := .duty, who := "recipient", what := "adopt and publish prompt and equitable grievance procedures", quote := "shall adopt and publish grievance procedures" }] }],
+      { loc := ⟨UsLaw.Cfr.T36.«s60.5», "a", some 0⟩, rules := [{ kind := .duty, who := "nominating entity", what := "make all nominations on standard National Register forms", quote := "All nominations to the National Register" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.5», "b", some 1⟩, rules := [{ kind := .other, who := "Office of Management and Budget", what := "approve information collection requirements under clearance number 1024-0018", refs := [⟨UsLaw.Usc.T44.«s3507», "", none⟩], quote := "have been approved by the Office" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s1211_140 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1211.140»,
+noncomputable def c_s60_6 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s60.6»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.140», "a/1", some 1⟩, rules := [{ kind := .duty, who := "recipient", what := "notify students, employees, applicants, and unions of nondiscrimination", refs := [⟨UsLaw.Cfr.T36.«s1211.135», "", none⟩], quote := "implement specific and continuing steps to" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.140», "a/2", some 2⟩, rules := [{ kind := .duty, who := "recipient", what := "publish initial notification in publications and memoranda", when := "within 90 days of applicability", amt := "90 days", refs := [⟨UsLaw.Cfr.T36.«s1211.140», "a/1", some 1⟩, ⟨UsLaw.Cfr.T36.«s1211.140», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T36.«s1211.140», "a/2/ii", some 4⟩], quote := "shall make the initial notification required" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.140», "a/2/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.140», "a/2/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.140», "b/1", some 6⟩, rules := [{ kind := .duty, who := "recipient", what := "prominently include nondiscrimination statement in announcements and catalogs", refs := [⟨UsLaw.Cfr.T36.«s1211.140», "a", some 0⟩], quote := "prominently include a statement of the" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.140», "b/2", some 7⟩, rules := [{ kind := .prohibition, who := "recipient", what := "use publication suggesting disparate sex treatment", exc := ["permitted by Title IX regulations"], refs := [⟨UsLaw.Cfr.T36.«s1211.140», "b/1", some 6⟩], quote := "shall not use or distribute a" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.140», "c", some 8⟩, rules := [{ kind := .duty, who := "recipient", what := "distribute publication without discrimination based on sex", refs := [⟨UsLaw.Cfr.T36.«s1211.140», "b/1", some 6⟩], quote := "shall distribute without discrimination on the" },
-        { kind := .duty, who := "recipient", what := "apprise recruitment representatives of policy and require adherence", refs := [⟨UsLaw.Cfr.T36.«s1211.140», "a", some 0⟩], quote := "shall apprise each of its admission" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 6, some 7, some 8] }
+      { loc := ⟨UsLaw.Cfr.T36.«s60.6», "a", some 0⟩, rules := [{ kind := .duty, who := "State Historic Preservation Officer", what := "identify and nominate eligible properties to the National Register", quote := "responsible for identifying and nominating eligible" },
+        { kind := .duty, who := "State Historic Preservation Officer", what := "establish statewide priorities for preparation and submittal of nominations", quote := "establishes statewide priorities for preparation and" },
+        { kind := .procedure, who := "State", what := "submit all nominations in accord with State priorities", quote := "shall be submitted in accord with" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.6», "b", some 1⟩, rules := [{ kind := .duty, who := "State", what := "consult with local authorities in nomination process", quote := "shall consult with local authorities in" },
+        { kind := .procedure, who := "State", what := "provide notice of intent to nominate and solicit comments", quote := "provides notice of the intent to" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.6», "c", some 2⟩, rules := [{ kind := .duty, who := "State", what := "notify property owners in writing of intent to nominate", exc := ["/us/cfr/t36/s60.6/d"], when := "at least 30 but not more than 75 days before State Review Board meeting", refs := [⟨UsLaw.Cfr.T36.«s60.6», "d", some 3⟩], quote := "required to notify in writing the" },
+        { kind := .procedure, who := "State", what := "obtain owner list from land recordation or tax records", when := "within 90 days prior to notification", quote := "list of owners shall be obtained" },
+        { kind := .duty, who := "State", what := "notify Keeper in writing and request approval for alternative source", cond := ["land recordation or tax records not most appropriate"], quote := "shall notify the Keeper in writing" },
+        { kind := .duty, who := "State", what := "obtain National Register approval of content of notices", quote := "content of notices must be approved" },
+        { kind := .procedure, who := "State", what := "give owners 30 to 75 days to submit comments", quote := "notice shall give the owner(s) at" },
+        { kind := .duty, who := "State", what := "notify chief elected official of county and municipal jurisdiction", when := "at least 30 but not more than 75 days before State Review Board meeting", quote := "required to notify by the above" },
+        { kind := .duty, who := "State Historic Preservation Program", what := "keep nomination on file and make copy available during comment period", quote := "nomination shall be on file with" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.6», "d", some 3⟩, rules := [{ kind := .duty, who := "State", what := "notify chief elected local officials in writing", cond := ["nomination with more than 50 property owners"], when := "at least 30 but not more than 75 days before State Review Board meeting", scope := "nominations with >50 owners", quote := "required to notify in writing at" },
+        { kind := .duty, who := "State", what := "publish general notice in local newspapers of general circulation", cond := ["nomination with more than 50 property owners"], exc := ["State individually notifies all property owners"], when := "at least 30 but not more than 75 days before State Review Board meeting", scope := "nominations with >50 owners", refs := [⟨UsLaw.Cfr.T36.«s60.6», "c", some 2⟩], quote := "shall provide general notice to property" },
+        { kind := .permission, who := "State", what := "individually notify all property owners instead of general notice", cond := ["nomination with more than 50 property owners"], scope := "nominations with >50 owners", refs := [⟨UsLaw.Cfr.T36.«s60.6», "c", some 2⟩], quote := "may do so, pursuant to procedures" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.6», "e", some 4⟩, rules := [{ kind := .effect, who := "district, site, building, structure, and object", what := "treated as separate nomination for notification and objection purposes", scope := "Multiple Resource and Thematic Group Format", refs := [⟨UsLaw.Cfr.T36.«s60.6», "", none⟩], quote := "is treated as a separate nomination" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.6», "f", some 5⟩, rules := [{ kind := .procedure, who := "State", what := "waive commenting period following notifications", cond := ["all owners and chief elected official agree in writing"], quote := "can be waived only when all" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.6», "g", some 6⟩, rules := [{ kind := .procedure, who := "owner of private property", what := "submit notarized statement certifying ownership and objecting to listing", quote := "shall submit to the State Historic" },
+        { kind := .effect, who := "property", what := "not listed in National Register", cond := ["majority of owners object to listing"], quote := "property will not be listed if" },
+        { kind := .duty, who := "State Historic Preservation Officer", what := "ascertain whether a majority of owners have objected", quote := "responsibility of the State Historic Preservation" },
+        { kind := .effect, who := "owner of private property in district", what := "has one vote regardless of property owned or significance", scope := "districts", quote := "has one vote regardless of how" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.6», "h", some 7⟩, rules := [{ kind := .duty, who := "State Historic Preservation Officer", what := "afford owners opportunity to concur or object before submitting nomination", cond := ["approved by State Review Board prior to effective date"], exc := ["State Review Board resubmission"], quote := "shall afford owners of private property" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.6», "i", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.6», "j", some 9⟩, rules := [{ kind := .duty, who := "State Review Board", what := "review nomination forms and comments and make recommendation to SHPO", quote := "State Review Board shall review the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.6», "k", some 10⟩, rules := [{ kind := .procedure, who := "State Historic Preservation Officer", what := "submit approved and sufficient nominations and comments to Keeper", quote := "nominations are submitted to the Keeper" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.6», "l", some 11⟩, rules := [{ kind := .power, who := "State Historic Preservation Officer", what := "submit disputed nomination and opinions to Keeper", cond := ["SHPO and State Review Board disagree"], quote := "may submit the nomination with his" },
+        { kind := .duty, who := "State Historic Preservation Officer", what := "submit disputed nomination to Keeper", cond := ["requested within 45 days by Review Board or chief official"], when := "within 45 days of meeting", quote := "shall submit such disputed nominations if" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.6», "m", some 12⟩, rules := [{ kind := .duty, who := "State Historic Preservation Officer", what := "submit nominations to Keeper if requested under appeals process", refs := [⟨UsLaw.Cfr.T36.«s60.12», "", none⟩], quote := "shall also submit to the Keeper" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.6», "n", some 13⟩, rules := [{ kind := .duty, who := "State Historic Preservation Officer", what := "submit nomination to Keeper only for determination of eligibility", cond := ["owner or majority of owners have objected"], refs := [⟨UsLaw.Cfr.T36.«s60.6», "s", some 25⟩], quote := "shall submit the nomination to the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.6», "o", some 14⟩, rules := [{ kind := .duty, who := "State Historic Preservation Officer", what := "sign block 12 of nomination form certifying requirements", cond := ["in opinion property meets criteria"], refs := [⟨UsLaw.Cfr.T36.«s60.6», "o/1", some 15⟩, ⟨UsLaw.Cfr.T36.«s60.6», "o/2", some 16⟩, ⟨UsLaw.Cfr.T36.«s60.6», "o/3", some 17⟩, ⟨UsLaw.Cfr.T36.«s60.6», "o/4", some 18⟩], quote := "signs block 12 of the nomination" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.6», "o/1", some 15⟩, rules := [{ kind := .effect, who := "State Historic Preservation Officer signature", what := "certifies all procedural requirements have been met", quote := "All procedural requirements have been met" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.6», "o/2", some 16⟩, rules := [{ kind := .effect, who := "State Historic Preservation Officer signature", what := "certifies nomination form is adequately documented", quote := "nomination form is adequately documented" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.6», "o/3", some 17⟩, rules := [{ kind := .effect, who := "State Historic Preservation Officer signature", what := "certifies nomination form is technically and professionally correct", quote := "nomination form is technically and professionally" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.6», "o/4", some 18⟩, rules := [{ kind := .effect, who := "State Historic Preservation Officer signature", what := "certifies property meets National Register criteria in SHPO's opinion", quote := "property meets the National Register criteria" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.6», "p", some 19⟩, rules := [{ kind := .duty, who := "State Historic Preservation Officer", what := "sign continuation sheet Form NPS 10-900a explaining opinion and certifications", cond := ["SHPO does not believe property meets criteria"], refs := [⟨UsLaw.Cfr.T36.«s60.6», "p/1", some 20⟩, ⟨UsLaw.Cfr.T36.«s60.6», "p/2", some 21⟩, ⟨UsLaw.Cfr.T36.«s60.6», "p/3", some 22⟩], quote := "signs a continuation sheet Form NPS" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.6», "p/1", some 20⟩, rules := [{ kind := .effect, who := "State Historic Preservation Officer signature", what := "certifies all procedural requirements have been met", quote := "All procedural requirements have been met" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.6», "p/2", some 21⟩, rules := [{ kind := .effect, who := "State Historic Preservation Officer signature", what := "certifies nomination form is adequately documented", quote := "nomination form is adequately documented" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.6», "p/3", some 22⟩, rules := [{ kind := .effect, who := "State Historic Preservation Officer signature", what := "certifies nomination form is technically and professionally correct", quote := "nomination form is technically and professionally" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.6», "q", some 23⟩, rules := [{ kind := .duty, who := "National Park Service", what := "provide notice in Federal Register that nomination is considered", refs := [⟨UsLaw.Cfr.T36.«s60.13», "", none⟩], quote := "Notice will be provided in the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.6», "r", some 24⟩, rules := [{ kind := .duty, who := "Keeper of the National Register", what := "include nomination in National Register within 45 days of receipt", exc := ["disapproved, appeal filed, or owner objects"], when := "within 45 days of receipt", quote := "Nominations will be included in the" },
+        { kind := .duty, who := "Keeper of the National Register", what := "return inadequate nominations for correction or with explanation", quote := "will be returned for correction and" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.6», "s", some 25⟩, rules := [{ kind := .duty, who := "Keeper of the National Register", what := "review nomination and make eligibility determination within 45 days", cond := ["owner or majority objects prior to listing"], exc := ["appeal is filed"], when := "within 45 days of receipt", quote := "Keeper shall review the nomination and" },
+        { kind := .duty, who := "Keeper of the National Register", what := "list eligible property upon receipt of notarized statements withdrawing objections", quote := "Keeper shall list such properties determined" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.6», "t", some 26⟩, rules := [{ kind := .permission, who := "any person or organization", what := "petition Keeper to accept or reject a nomination", quote := "may petition the Keeper during the" },
+        { kind := .duty, who := "Keeper of the National Register", what := "consider timely petitions and substantively review nomination", quote := "will be considered by the Keeper" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.6», "u", some 27⟩, rules := [{ kind := .duty, who := "State Historic Preservation Officer", what := "inform property owners and chief elected local official of listing", refs := [⟨UsLaw.Cfr.T36.«s60.6», "d", some 3⟩], quote := "required to inform the property owners" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.6», "v", some 28⟩, rules := [{ kind := .duty, who := "State Historic Preservation Officer", what := "notify chief elected local official and owners of eligibility determination", cond := ["Keeper determined nomination eligible over owner objection"], refs := [⟨UsLaw.Cfr.T36.«s60.6», "d", some 3⟩], quote := "shall notify the appropriate chief elected" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.6», "w", some 29⟩, rules := [{ kind := .duty, who := "State Historic Preservation Officer", what := "renotify affected property owners and chief local official of major revisions", cond := ["major revisions made or rejected property renominated"], refs := [⟨UsLaw.Cfr.T36.«s60.6», "w", some 29⟩], quote := "shall notify the affected property owner(s)" },
+        { kind := .definition, who := "major revisions", what := "revisions of boundaries or important substantive revisions changing ultimate outcome", quote := "means revisions of boundaries or important" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.6», "x", some 30⟩, rules := [{ kind := .exemption, who := "State Historic Preservation Officer", what := "withhold specific location information creating risk of destruction or harm", exc := ["Federal agency, owner, chief official, or CLG commission"], quote := "need not make available to any" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.6», "y", some 31⟩, rules := [{ kind := .duty, who := "submitting party", what := "submit completed nomination forms to Federal Preservation Officer", scope := "property under Federal ownership or control", quote := "completed nomination forms shall be submitted" },
+        { kind := .power, who := "Federal Preservation Officer", what := "approve nomination and forward to Keeper", scope := "property under Federal ownership or control", quote := "may approve the nomination and forward" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31] }
 
-noncomputable def c_s1211_200 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1211.200»,
+noncomputable def c_s60_9 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s60.9»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.200», "", none⟩, rules := [{ kind := .effect, who := "Title IX regulations", what := "apply to every recipient and federally assisted program", exc := ["provided in 36 CFR 1211.205 through 1211.235(a)"], quote := "these Title IX regulations apply to" }] }],
+      { loc := ⟨UsLaw.Cfr.T36.«s60.9», "a", some 0⟩, rules := [{ kind := .duty, who := "each Federal agency", what := "establish program to locate, inventory, and nominate eligible properties", quote := "each Federal agency shall establish a" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.9», "b", some 1⟩, rules := [{ kind := .procedure, who := "Federal Preservation Officer", what := "supervise preparation of nomination forms", quote := "Nomination forms are prepared under the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.9», "c", some 2⟩, rules := [{ kind := .duty, who := "Federal agency", what := "submit completed nominations to State Historic Preservation Officer for comment", quote := "Completed nominations are submitted to the" },
+        { kind := .duty, who := "Federal agency", what := "notify chief elected local officials and give 45 days", when := "45 days in which to comment", quote := "notified and given 45 days" },
+        { kind := .procedure, who := "State Historic Preservation Officer", what := "sign block 12 of nomination form with recommendation", quote := "signs block 12 of the nomination" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.9», "d", some 3⟩, rules := [{ kind := .power, who := "Federal Preservation Officer", what := "approve nomination and forward to Keeper", when := "after comments or after 45 days without response", refs := [⟨UsLaw.Cfr.T36.«s60.9», "d/1", some 4⟩, ⟨UsLaw.Cfr.T36.«s60.9», "d/2", some 5⟩, ⟨UsLaw.Cfr.T36.«s60.9», "d/3", some 6⟩, ⟨UsLaw.Cfr.T36.«s60.9», "d/4", some 7⟩], quote := "Federal Preservation Officer may approve the" },
+        { kind := .duty, who := "Federal Preservation Officer", what := "sign block 12 certifying requirements", cond := ["in opinion property meets criteria"], refs := [⟨UsLaw.Cfr.T36.«s60.9», "d/1", some 4⟩, ⟨UsLaw.Cfr.T36.«s60.9», "d/2", some 5⟩, ⟨UsLaw.Cfr.T36.«s60.9», "d/3", some 6⟩, ⟨UsLaw.Cfr.T36.«s60.9», "d/4", some 7⟩], quote := "Federal Preservation Officer signs block 12" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.9», "d/1", some 4⟩, rules := [{ kind := .effect, who := "Federal Preservation Officer signature", what := "certifies all procedural requirements have been met", quote := "All procedural requirements have been met" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.9», "d/2", some 5⟩, rules := [{ kind := .effect, who := "Federal Preservation Officer signature", what := "certifies nomination form is adequately documented", quote := "nomination form is adequately documented" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.9», "d/3", some 6⟩, rules := [{ kind := .effect, who := "Federal Preservation Officer signature", what := "certifies nomination form is technically and professionally correct", quote := "nomination form is technically and professionally" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.9», "d/4", some 7⟩, rules := [{ kind := .effect, who := "Federal Preservation Officer signature", what := "certifies property meets National Register criteria in FPO's opinion", quote := "property meets the National Register criteria" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.9», "e", some 8⟩, rules := [{ kind := .duty, who := "Federal Preservation Officer", what := "sign continuation sheet Form NPS 10-900a explaining opinion and certifications", cond := ["FPO does not believe property meets criteria"], refs := [⟨UsLaw.Cfr.T36.«s60.9», "e/1", some 9⟩, ⟨UsLaw.Cfr.T36.«s60.9», "e/2", some 10⟩, ⟨UsLaw.Cfr.T36.«s60.9», "e/3", some 11⟩], quote := "signs a continuation sheet Form NPS" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.9», "e/1", some 9⟩, rules := [{ kind := .effect, who := "Federal Preservation Officer signature", what := "certifies all procedural requirements have been met", quote := "All procedural requirements have been met" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.9», "e/2", some 10⟩, rules := [{ kind := .effect, who := "Federal Preservation Officer signature", what := "certifies nomination form is adequately documented", quote := "nomination form is adequately documented" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.9», "e/3", some 11⟩, rules := [{ kind := .effect, who := "Federal Preservation Officer signature", what := "certifies nomination form is technically and professionally correct", quote := "nomination form is technically and professionally" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.9», "f", some 12⟩, rules := [{ kind := .duty, who := "Federal agency", what := "append comments or explanation to nomination submitted to Keeper", quote := "comments of the State Historic Preservation" },
+        { kind := .prohibition, who := "Federal agency", what := "submit concurrent nomination before consideration by State", refs := [⟨UsLaw.Cfr.T36.«s60.6», "", none⟩, ⟨UsLaw.Cfr.T36.«s60.10», "", none⟩], quote := "cannot be submitted, however, until" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.9», "g", some 13⟩, rules := [{ kind := .duty, who := "National Park Service", what := "provide notice in Federal Register that nomination is considered", refs := [⟨UsLaw.Cfr.T36.«s60.13», "", none⟩], quote := "Notice will be provided in the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.9», "h", some 14⟩, rules := [{ kind := .duty, who := "Keeper of the National Register", what := "include nomination in National Register within 45 days of receipt", exc := ["Keeper disapproves nomination or appeal filed"], when := "within 45 days of receipt", quote := "Nominations will be included in the" },
+        { kind := .duty, who := "Keeper of the National Register", what := "return inadequate nominations for correction or with explanation", quote := "will be returned for correction and" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.9», "h/i", some 15⟩, rules := [{ kind := .permission, who := "any person or organization", what := "petition Keeper to accept or reject a nomination", quote := "may petition the Keeper during the" },
+        { kind := .duty, who := "Keeper of the National Register", what := "consider timely petitions and substantively review nomination", quote := "will be considered by the Keeper" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s61_1 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s61.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s61.1», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.1», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.1», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "promulgate regulations for approving and overseeing State programs", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.1», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "promulgate regulations for certifying local governments", quote := "Certifying local governments to carry out the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.1», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "promulgate regulations ensuring SHPOs allocate grants to CLGs", quote := "Ensuring that applicable State Historic Preservation Officers" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.1», "a/4", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "promulgate regulations assisting Indian tribes in preserving properties", quote := "Assisting Indian tribes in preserving their particular" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.1», "b", some 5⟩, rules := [{ kind := .duty, who := "Secretary", what := "administer program of grants-in-aid to States and tribes", quote := "Directs the Secretary to administer a program" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.1», "c", some 6⟩, rules := [{ kind := .duty, who := "Secretary", what := "make available information concerning professional standards and methods", quote := "Requires the Secretary to make available information" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s61_10 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s61.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s61.10», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "waive non-mandated requirements of part", cond := ["preservation program benefits", "purposes and conditions not compromised"], quote := "Secretary may waive any of the requirements" }] }],
     worded := [none] }
 
-noncomputable def c_s1211_205 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1211.205»,
+noncomputable def c_s61_11 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s61.11»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.205», "a", some 0⟩, rules := [{ kind := .exemption, who := "Title IX regulations", what := "not apply to operations inconsistent with religious tenets", cond := ["institution is controlled by religious organization"], quote := "do not apply to any operation" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.205», "b", some 1⟩, rules := [{ kind := .procedure, who := "educational institution or other entity", what := "submit written statement to designated agency official", refs := [⟨UsLaw.Cfr.T36.«s1211.205», "a", some 0⟩], quote := "shall do so by submitting in writing" }] }],
+      { loc := ⟨UsLaw.Cfr.T36.«s61.11», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Federal agency", what := "conduct or sponsor collection without valid OMB control number", refs := [⟨UsLaw.Usc.T44.«s3507», "", none⟩], quote := "" },
+        { kind := .exemption, who := "person", what := "respond to collection lacking valid OMB control number", refs := [⟨UsLaw.Usc.T44.«s3507», "", none⟩], quote := "" },
+        { kind := .duty, who := "NPS", what := "tightly control release of damaging locational property information", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.11», "b", some 1⟩, rules := [{ kind := .procedure, who := "person", what := "send comments regarding burden estimate to designated addresses", quote := "" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s1211_210 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1211.210»,
+noncomputable def c_s61_2 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s61.2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.210», "", none⟩, rules := [{ kind := .exemption, who := "Title IX regulations", what := "not apply to military or merchant marine training institutions", quote := "These Title IX regulations do not apply" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T36.«s61.2», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.2», "a", some 0⟩, rules := [{ kind := .effect, who := "statutory definitions", what := "definitions in NHPA have same meaning in this part", quote := "All terms that the National Historic Preservation" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.2», "b", some 1⟩, rules := [{ kind := .definition, who := "Act", what := "National Historic Preservation Act of 1966, as amended", quote := "Act means the National Historic Preservation Act" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.2», "c", some 2⟩, rules := [{ kind := .definition, who := "Chief elected local official", what := "elected head of a local government", quote := "Chief elected local official means the elected" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.2», "d", some 3⟩, rules := [{ kind := .definition, who := "The Secretary's Standards", what := "only the Standards portions of Secretary's Standards and Guidelines", quote := "The Secretary's Standards means only the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.2», "e", some 4⟩, rules := [{ kind := .definition, who := "State historic preservation program", what := "State government organization meeting section 101(b) requirements", quote := "State historic preservation program or State program" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s1211_215 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1211.215»,
+noncomputable def c_s61_3 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s61.3»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.215», "a", some 0⟩, rules := [{ kind := .exemption, who := "Title IX regulations", what := "not apply to membership practices of qualifying fraternities and sororities", refs := [⟨UsLaw.Usc.T26.«s501», "a", some 0⟩], quote := "do not apply to the membership practices" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.215», "b", some 1⟩, rules := [{ kind := .exemption, who := "Title IX regulations", what := "not apply to membership practices of specified youth organizations", quote := "do not apply to the membership practices" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.215», "c", some 2⟩, rules := [{ kind := .exemption, who := "Title IX regulations", what := "not apply to membership practices of traditional single-sex youth organizations", refs := [⟨UsLaw.Usc.T26.«s501», "a", some 0⟩], quote := "do not apply to the membership practices" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T36.«s61.3», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.3», "a/1", some 1⟩, rules := [{ kind := .duty, who := "NPS", what := "limit direct Federal management review procedures", refs := [⟨UsLaw.Cfr.T36.«s61.3», "a", some 0⟩], quote := "Limit the use of direct Federal management" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.3», "a/2", some 2⟩, rules := [{ kind := .duty, who := "NPS", what := "presume state tribal local preservation officials accountable", refs := [⟨UsLaw.Cfr.T36.«s61.3», "a", some 0⟩], quote := "Presume that State, tribal, and local government" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.3», "a/3", some 3⟩, rules := [{ kind := .duty, who := "NPS", what := "rely on nonfederal management systems meeting standards", refs := [⟨UsLaw.Cfr.T36.«s61.3», "a", some 0⟩], quote := "Rely to the maximum extent feasible" },
+        { kind := .permission, who := "State, tribal, and local government", what := "substitute fiscal audit and management systems", cond := ["systems establish substantially similar accounting standards", "systems provide for independent peer review"], refs := [⟨UsLaw.Cfr.T36.«s61.3», "a", some 0⟩], quote := "may substitute its own fiscal audit" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.3», "b", some 4⟩, rules := [{ kind := .duty, who := "NPS", what := "use Secretary's Standards as technical performance standards", quote := "NPS will use the Secretary's Standards" },
+        { kind := .permission, who := "NPS", what := "use additional guidance as technical performance standards", when := "after appropriate consultation and notice", quote := "NPS may also use as technical performance" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.3», "c", some 5⟩, rules := [{ kind := .right, who := "Approved individual", what := "retain approved professional qualification status | until: individual no longer works or serves with affiliated body", quote := "will retain that status, regardless of" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.3», "d", some 6⟩, rules := [{ kind := .permission, who := "Person", what := "obtain publications and information by contacting NPS", quote := "You may obtain publications and other information" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s1211_220 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1211.220»,
+noncomputable def c_s61_4 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s61.4»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.220», "a", some 0⟩, rules := [{ kind := .exemption, who := "Title IX regulations", what := "do not cover admissions prior to June 24, 1973", quote := "are not covered by these Title IX" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.220», "b", some 1⟩, rules := [{ kind := .effect, who := "administratively separate unit", what := "deemed an educational institution", refs := [⟨UsLaw.Cfr.T36.«s1211.225», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.230», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.300», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.305», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.310», "", none⟩], quote := "each administratively separate unit shall be deemed" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.220», "c", some 2⟩, rules := [{ kind := .duty, who := "recipient", what := "not discriminate on basis of sex in admission or recruitment", exc := ["provided in paragraphs (d) and (e)"], refs := [⟨UsLaw.Cfr.T36.«s1211.220», "d", some 3⟩, ⟨UsLaw.Cfr.T36.«s1211.220», "e", some 4⟩, ⟨UsLaw.Cfr.T36.«s1211.300», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.305», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.310», "", none⟩], quote := "shall not discriminate on the basis of" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.220», "d", some 3⟩, rules := [{ kind := .effect, who := "§§ 1211.300 through 1211.310", what := "apply only to specified higher and vocational educational institutions", exc := ["provided in paragraph (e)"], refs := [⟨UsLaw.Cfr.T36.«s1211.220», "e", some 4⟩, ⟨UsLaw.Cfr.T36.«s1211.300», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.305», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.310», "", none⟩], quote := "apply only to institutions of vocational education" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.220», "e", some 4⟩, rules := [{ kind := .exemption, who := "public undergraduate higher education institution", what := "exempt from admissions rules if traditionally single-sex", refs := [⟨UsLaw.Cfr.T36.«s1211.300», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.305», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.310», "", none⟩], quote := "do not apply to any public institution" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
+      { loc := ⟨UsLaw.Cfr.T36.«s61.4», "a", some 0⟩, rules := [{ kind := .duty, who := "Governor", what := "appoint and designate a SHPO", cond := ["State to participate in program"], quote := "the Governor must appoint and designate" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.4», "b", some 1⟩, rules := [{ kind := .duty, who := "SHPO", what := "carry out statutory duties and activities", refs := [⟨UsLaw.Cfr.T36.«s61.4», "b/1", some 2⟩, ⟨UsLaw.Cfr.T36.«s61.4», "b/3", some 7⟩], quote := "It is the responsibility of the SHPO" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.4», "b/1", some 2⟩, rules := [{ kind := .duty, who := "SHPO", what := "carry out historic preservation planning process", refs := [⟨UsLaw.Cfr.T36.«s61.4», "b", some 1⟩], quote := "The SHPO must carry out a historic" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.4», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.4», "b/2/i", some 4⟩, rules := [{ kind := .permission, who := "SHPO", what := "obtain comparative data on National Register eligibility", refs := [⟨UsLaw.Cfr.T36.«s61.4», "b/2", some 3⟩], quote := "Comparative data valuable in determining" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.4», "b/2/ii", some 5⟩, rules := [{ kind := .permission, who := "SHPO", what := "obtain information on properties potentially eligible", refs := [⟨UsLaw.Cfr.T36.«s61.4», "b/2", some 3⟩], quote := "Information on properties that may become" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.4», "b/2/iii", some 6⟩, rules := [{ kind := .permission, who := "SHPO", what := "obtain information on absence of historic properties", refs := [⟨UsLaw.Cfr.T36.«s61.4», "b/2", some 3⟩], quote := "Information on the absence of historic" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.4», "b/3", some 7⟩, rules := [{ kind := .duty, who := "SHPO", what := "provide adequate public participation in program", refs := [⟨UsLaw.Cfr.T36.«s61.4», "b", some 1⟩], quote := "provide for adequate public participation in the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.4», "b/3/i", some 8⟩, rules := [{ kind := .duty, who := "SHPO", what := "comply with consultation and notification procedures", quote := "must comply with the consultation and notification" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.4», "b/3/ii", some 9⟩, rules := [{ kind := .permission, who := "SHPO", what := "authorize persons or entities to fulfill notice", quote := "may authorize other persons or entities" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.4», "b/3/iii", some 10⟩, rules := [{ kind := .permission, who := "SHPO", what := "authorize CLG Commission to act for Review Board", cond := ["Commission meets required qualifications", "Commission follows Secretary's written guidance"], refs := [⟨UsLaw.Cfr.T36.«s61.4», "f/1", some 27⟩], quote := "may authorize the historic preservation review" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.4», "b/3/iv", some 11⟩, rules := [{ kind := .permission, who := "Review Board or CLG Commission", what := "consider nomination without a face-to-face meeting", cond := ["property owners and chief elected official consent"], quote := "may consider the nomination without a face-to-face" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.4», "b/4", some 12⟩, rules := [{ kind := .permission, who := "SHPO", what := "carry out responsibilities by contract or agreement", quote := "may carry out all or any part" },
+        { kind := .prohibition, who := "SHPO", what := "delegate compliance responsibility for Act or grants", quote := "may not delegate the responsibility for compliance" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.4», "c", some 13⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider individual SHPO proposals for fewer duties", cond := ["proposal better serves balance of preservation needs"], quote := "The Secretary will consider individual SHPO proposals" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.4», "d/1", some 15⟩, rules := [{ kind := .duty, who := "Secretary", what := "evaluate each State program periodically", when := "not less often than every four years", refs := [⟨UsLaw.Cfr.T36.«s61.4», "a", some 0⟩, ⟨UsLaw.Cfr.T36.«s61.4», "b", some 1⟩, ⟨UsLaw.Cfr.T36.«s61.4», "e", some 22⟩, ⟨UsLaw.Cfr.T36.«s61.4», "f", some 26⟩], quote := "evaluate each State program for consistency" },
+        { kind := .duty, who := "Secretary", what := "approve State program", cond := ["meets requirements of paragraphs a, b, e, f"], refs := [⟨UsLaw.Cfr.T36.«s61.4», "a", some 0⟩, ⟨UsLaw.Cfr.T36.«s61.4», "b", some 1⟩, ⟨UsLaw.Cfr.T36.«s61.4», "e", some 22⟩, ⟨UsLaw.Cfr.T36.«s61.4», "f", some 26⟩], quote := "he or she will approve the State" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.4», "d/2", some 16⟩, rules := [{ kind := .permission, who := "Secretary", what := "use on-site or off-site inquiries for evaluation", refs := [⟨UsLaw.Cfr.T36.«s61.4», "d/1", some 15⟩], quote := "may use on-site and/or off-site inquiries" },
+        { kind := .duty, who := "Secretary", what := "provide SHPO timely report with findings and analyses", refs := [⟨UsLaw.Cfr.T36.«s61.4», "d/1", some 15⟩], quote := "provide the SHPO with a timely report" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.4», "d/3/i", some 18⟩, rules := [{ kind := .effect, who := "Secretary's report", what := "includes notice that approved status continues", cond := ["program is consistent with the Act"], refs := [⟨UsLaw.Cfr.T36.«s61.4», "d/2", some 16⟩], quote := "report will include notice that the State" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.4», "d/3/ii", some 19⟩, rules := [{ kind := .effect, who := "Secretary's report", what := "includes notice of deficiencies and required actions", cond := ["program has major aspects inconsistent with Act"], refs := [⟨UsLaw.Cfr.T36.«s61.4», "d/2", some 16⟩], quote := "report will include notice of deficiencies along" },
+        { kind := .duty, who := "Secretary", what := "provide specified period to correct or submit plan", exc := ["circumstances warrant immediate action"], quote := "will provide a specified period to allow" },
+        { kind := .right, who := "SHPO", what := "request Secretary reconsider findings and required actions", when := "during specified period", quote := "has the opportunity to request that the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.4», "d/3/iii", some 20⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide timely notice of continued approved status", cond := ["SHPO successfully resolves deficiencies"], quote := "provide timely notice of continued approved State" },
+        { kind := .permission, who := "Secretary", what := "conduct review more often than regular evaluation period", quote := "may conduct a review more often" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.4», "d/3/iv", some 21⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide timely notice of revocation of approval", cond := ["deficiencies warrant immediate action or remain uncorrected"], refs := [⟨UsLaw.Cfr.T36.«s61.4», "d/3/ii", some 19⟩], quote := "provide timely notice of the revocation of" },
+        { kind := .duty, who := "Secretary", what := "initiate financial suspension and other actions", when := "after revocation notice", quote := "will then initiate financial suspension and other" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.4», "e", some 22⟩, rules := [{ kind := .duty, who := "SHPO", what := "appoint or employ a professionally qualified staff", refs := [⟨UsLaw.Cfr.T36.«s61.4», "e/1", some 23⟩], quote := "The SHPO must appoint or employ a" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.4», "e/1", some 23⟩, rules := [{ kind := .duty, who := "SHPO", what := "include required disciplines on staff", exc := ["approved pursuant to paragraph (e)(2)"], refs := [⟨UsLaw.Cfr.T36.«s61.4», "e/2", some 24⟩], quote := "staff must include at a minimum, one" },
+        { kind := .permission, who := "SHPO", what := "determine additional professional staff members are necessary", quote := "may determine that additional professional staff members" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.4», "e/2", some 24⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider SHPO proposals for differing staff composition", cond := ["proposal better addresses preservation needs balance"], refs := [⟨UsLaw.Cfr.T36.«s61.4», "e/1", some 23⟩], quote := "Secretary will consider proposals from a SHPO" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.4», "e/3", some 25⟩, rules := [{ kind := .duty, who := "SHPO", what := "fill vacant required staff position in timely manner", refs := [⟨UsLaw.Cfr.T36.«s61.4», "e/1", some 23⟩], quote := "SHPO must fill the vacancy in a" },
+        { kind := .duty, who := "SHPO", what := "ensure appropriately qualified individuals address technical matters", when := "interim during staff vacancy", refs := [⟨UsLaw.Cfr.T36.«s61.4», "e/1", some 23⟩], quote := "SHPO must ensure that appropriately qualified individuals" },
+        { kind := .effect, who := "Staff vacancy persisting over six months", what := "is cause for review, comment, and action", refs := [⟨UsLaw.Cfr.T36.«s61.4», "e/1", some 23⟩], quote := "is cause for review, comment, and appropriate" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.4», "f", some 26⟩, rules := [{ kind := .duty, who := "SHPO", what := "appoint adequate qualified Review Board", exc := ["State law provides different method of appointment"], refs := [⟨UsLaw.Cfr.T36.«s61.4», "f/1", some 27⟩], quote := "SHPO must appoint an adequate and qualified" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.4», "f/1", some 27⟩, rules := [{ kind := .duty, who := "Review Board members", what := "demonstrate competence, interest, or knowledge in preservation", refs := [⟨UsLaw.Cfr.T36.«s61.4», "f", some 26⟩], quote := "All Review Board members must have demonstrated" },
+        { kind := .duty, who := "Review Board", what := "comprise majority meeting Professional Qualifications Standards", refs := [⟨UsLaw.Cfr.T36.«s61.4», "f", some 26⟩], quote := "A majority of Review Board members must" },
+        { kind := .duty, who := "Review Board", what := "include minimum individuals in required disciplines", refs := [⟨UsLaw.Cfr.T36.«s61.4», "f", some 26⟩], quote := "members meeting “the Secretary's (Historic Preservation)" },
+        { kind := .permission, who := "Individual", what := "meet Standards for more than one required discipline", refs := [⟨UsLaw.Cfr.T36.«s61.4», "f", some 26⟩], quote := "One person may meet the Standards for" },
+        { kind := .permission, who := "SHPO", what := "select disciplines for other members comprising majority", refs := [⟨UsLaw.Cfr.T36.«s61.4», "f", some 26⟩], quote := "subject to the SHPO's selection, any" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.4», "f/2", some 28⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider proposals for differing Review Board composition", cond := ["proposal better addresses preservation needs balance"], refs := [⟨UsLaw.Cfr.T36.«s61.4», "f/1", some 27⟩], quote := "Secretary will consider proposals from a SHPO" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.4», "f/3", some 29⟩, rules := [{ kind := .duty, who := "SHPO", what := "fill vacant Review Board position in timely manner", refs := [⟨UsLaw.Cfr.T36.«s61.4», "f/1", some 27⟩], quote := "SHPO must fill the vacancy in a" },
+        { kind := .duty, who := "SHPO", what := "ensure Review Board has access to qualified advice", when := "interim during vacancy", refs := [⟨UsLaw.Cfr.T36.«s61.4», "f/1", some 27⟩], quote := "ensure that the Review Board has access" },
+        { kind := .effect, who := "Review Board vacancy over one year", what := "is cause for review, comment, and action", refs := [⟨UsLaw.Cfr.T36.«s61.4», "f/1", some 27⟩], quote := "lapse of more than one year in" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.4», "f/4", some 30⟩, rules := [{ kind := .duty, who := "Review Board", what := "meet as often as necessary to complete work", when := "no less often than once a year", refs := [⟨UsLaw.Cfr.T36.«s61.4», "f", some 26⟩], quote := "Review Board must meet as often as" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.4», "f/5", some 31⟩, rules := [{ kind := .duty, who := "Review Board", what := "adopt written procedures governing operations", refs := [⟨UsLaw.Cfr.T36.«s61.4», "f", some 26⟩], quote := "Review Board must adopt written procedures governing" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.4», "f/6", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.4», "f/6/i", some 33⟩, rules := [{ kind := .duty, who := "Review Board", what := "provide advice to SHPO on Fund activities", refs := [⟨UsLaw.Cfr.T36.«s61.4», "f/6", some 32⟩], quote := "Providing advice to the SHPO on the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.4», "f/6/ii", some 34⟩, rules := [{ kind := .duty, who := "Review Board", what := "review and recommend on National Register nomination proposals", refs := [⟨UsLaw.Cfr.T36.«s61.4», "f/6", some 32⟩], quote := "Reviewing and making recommendations on National Register" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.4», "f/6/iii", some 35⟩, rules := [{ kind := .duty, who := "Review Board", what := "participate in review of nomination appeals", refs := [⟨UsLaw.Cfr.T36.«s61.4», "f/6", some 32⟩], quote := "Participating in the review of appeals to" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.4», "f/6/iv", some 36⟩, rules := [{ kind := .permission, who := "Review Board", what := "perform other appropriate duties", refs := [⟨UsLaw.Cfr.T36.«s61.4», "f/6", some 32⟩], quote := "Performing such other duties as may be" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36] }
 
-noncomputable def c_s1211_225 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1211.225»,
+noncomputable def c_s61_5 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s61.5»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.225», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.225», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.225», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.225», "b", some 3⟩, rules := [{ kind := .duty, who := "educational institution to which this section applies", what := "not discriminate on basis of sex in admission or recruitment", refs := [⟨UsLaw.Cfr.T36.«s1211.300», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.305», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.310», "", none⟩], quote := "shall not discriminate on the basis of" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s1211_230 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1211.230»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.230», "a", some 0⟩, rules := [{ kind := .permission, who := "institution to which § 1211.225 applies", what := "submit single transition plan or separate unit transition plans", refs := [⟨UsLaw.Cfr.T36.«s1211.225», "", none⟩], quote := "may submit either a single transition plan" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.230», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.230», "b/1", some 2⟩, rules := [{ kind := .duty, who := "transition plan", what := "state institution name, address, FICE code, and submitter info", quote := "State the name, address, and Federal" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.230», "b/2", some 3⟩, rules := [{ kind := .duty, who := "transition plan", what := "state whether coeducational and when coeducation began", quote := "State whether the educational institution or administratively" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.230», "b/3", some 4⟩, rules := [{ kind := .duty, who := "transition plan", what := "identify and describe obstacles to admitting students without sex discrimination", quote := "Identify and describe with respect to" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.230», "b/4", some 5⟩, rules := [{ kind := .duty, who := "transition plan", what := "describe steps, schedule, and responsible individual to eliminate obstacles", quote := "Describe in detail the steps necessary" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.230», "b/5", some 6⟩, rules := [{ kind := .duty, who := "transition plan", what := "include estimates of student applicants, admissions, and entrants by sex", quote := "Include estimates of the number of students" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.230», "c", some 7⟩, rules := [{ kind := .prohibition, who := "recipient to which § 1211.225 applies", what := "treat applicants or students in violation of §§ 1211.300 through 1211.310", exc := ["necessitated by identified obstacle with scheduled elimination"], refs := [⟨UsLaw.Cfr.T36.«s1211.225», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.230», "b/3", some 4⟩, ⟨UsLaw.Cfr.T36.«s1211.230», "b/4", some 5⟩, ⟨UsLaw.Cfr.T36.«s1211.300», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.305», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.310», "", none⟩], quote := "No policy or practice of a recipient" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.230», "d", some 8⟩, rules := [{ kind := .duty, who := "educational institution to which § 1211.225 applies", what := "include and implement steps to encourage previously excluded sex", refs := [⟨UsLaw.Cfr.T36.«s1211.225», "", none⟩], quote := "shall include in its transition plan" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s1211_235 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1211.235»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.235», "a", some 0⟩, rules := [{ kind := .purpose, who := "§ 1211.235", what := "address statutory amendments to Title IX", quote := "addresses statutory amendments to Title IX" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.235», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.235», "b/1", some 2⟩, rules := [{ kind := .exemption, who := "Title IX regulations", what := "not apply to American Legion Boys or Girls State or Nation", quote := "These Title IX regulations shall not apply" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.235», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.235», "b/2/i", some 4⟩, rules := [{ kind := .exemption, who := "Title IX regulations", what := "not apply to secondary school promotion of Boys or Girls conferences", quote := "These Title IX regulations shall not apply" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.235», "b/2/ii", some 5⟩, rules := [{ kind := .exemption, who := "Title IX regulations", what := "not apply to secondary school student selection for such conferences", quote := "These Title IX regulations shall not apply" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.235», "b/3", some 6⟩, rules := [{ kind := .exemption, who := "Title IX regulations", what := "not apply to father-son or mother-daughter activities", cond := ["reasonably comparable activities provided to other sex"], quote := "Father-son or mother-daughter activities at an" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.235», "b/4", some 7⟩, rules := [{ kind := .exemption, who := "Title IX regulations", what := "not apply to higher education awards from single-sex pageants", cond := ["pageant complies with other Federal nondiscrimination law"], quote := "Any scholarship or other financial assistance awarded" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.235», "c", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.235», "c/1", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.235», "c/1/i/A", some 11⟩, rules := [{ kind := .definition, who := "program or activity or program", what := "operations of State or local government department, agency, or instrumentality", quote := "A department, agency, special purpose district" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.235», "c/1/i/B", some 12⟩, rules := [{ kind := .definition, who := "program or activity or program", what := "State or local government entity distributing assistance and recipient departments", quote := "The entity of such State or local" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.235», "c/1/ii/A", some 14⟩, rules := [{ kind := .definition, who := "program or activity or program", what := "operations of college, university, postsecondary institution, or public system", quote := "A college, university, or other postsecondary" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.235», "c/1/ii/B", some 15⟩, rules := [{ kind := .definition, who := "program or activity or program", what := "local educational agency, vocational education system, or school system", refs := [⟨UsLaw.Usc.T20.«s8801», "", none⟩], quote := "A local educational agency (as defined" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.235», "c/1/iii/A", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.235», "c/1/iii/A/1", some 18⟩, rules := [{ kind := .definition, who := "program or activity or program", what := "entire private organization if assistance extended to it as whole", quote := "If assistance is extended to such corporation" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.235», "c/1/iii/A/2", some 19⟩, rules := [{ kind := .definition, who := "program or activity or program", what := "entire private organization principally engaged in education, health, housing, social services", quote := "Which is principally engaged in the business" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.235», "c/1/iii/B", some 20⟩, rules := [{ kind := .definition, who := "program or activity or program", what := "entire plant or comparable facility receiving Federal financial assistance", quote := "The entire plant or other comparable" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.235», "c/1/iv", some 21⟩, rules := [{ kind := .definition, who := "program or activity or program", what := "entity established by two or more listed entities", refs := [⟨UsLaw.Cfr.T36.«s1211.235», "c/1/i/A", some 11⟩, ⟨UsLaw.Cfr.T36.«s1211.235», "c/1/i/B", some 12⟩, ⟨UsLaw.Cfr.T36.«s1211.235», "c/1/ii/A", some 14⟩, ⟨UsLaw.Cfr.T36.«s1211.235», "c/1/ii/B", some 15⟩, ⟨UsLaw.Cfr.T36.«s1211.235», "c/1/iii/A/1", some 18⟩, ⟨UsLaw.Cfr.T36.«s1211.235», "c/1/iii/A/2", some 19⟩, ⟨UsLaw.Cfr.T36.«s1211.235», "c/1/iii/B", some 20⟩], quote := "Any other entity that is established" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.235», "c/2/i", some 23⟩, rules := [{ kind := .definition, who := "program or activity", what := "excludes operations of religiously controlled entity conflicting with religious tenets", refs := [⟨UsLaw.Usc.T20.«s1681», "", none⟩], quote := "Program or activity does not include" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.235», "c/2/ii", some 24⟩, rules := [{ kind := .purpose, who := "college or university operations", what := "illustrates operations included in program or activity", quote := "are part of a “program or" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.235», "d/1", some 26⟩, rules := [{ kind := .effect, who := "Title IX regulations", what := "do not require or prohibit providing or paying for abortion benefits", quote := "Nothing in these Title IX regulations shall" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.235», "d/2", some 27⟩, rules := [{ kind := .prohibition, who := "person", what := "exclude, deny benefits to, or discriminate against individual seeking abortion", refs := [⟨UsLaw.Cfr.T36.«s1211.235», "d/1", some 26⟩], quote := "no person shall be excluded from" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 14, some 15, some 17, some 18, some 19, some 20, some 21, some 23, some 24, some 26, some 27] }
-
-noncomputable def c_s1211_300 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1211.300»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.300», "a", some 0⟩, rules := [{ kind := .prohibition, who := "recipient", what := "deny admission or discriminate in admission on basis of sex", exc := ["provided in § 1211.225 and § 1211.230"], refs := [⟨UsLaw.Cfr.T36.«s1211.225», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.230», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.305», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.310», "", none⟩], quote := "No person shall, on the basis" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.300», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.300», "b/1/i", some 3⟩, rules := [{ kind := .prohibition, who := "recipient", what := "give admission preference to one person over another based on sex", refs := [⟨UsLaw.Cfr.T36.«s1211.305», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.310», "", none⟩], quote := "Give preference to one person over another" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.300», "b/1/ii", some 4⟩, rules := [{ kind := .prohibition, who := "recipient", what := "apply sex-based numerical limitations on admitted persons", refs := [⟨UsLaw.Cfr.T36.«s1211.305», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.310», "", none⟩], quote := "Apply numerical limitations upon the number" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.300», "b/1/iii", some 5⟩, rules := [{ kind := .prohibition, who := "recipient", what := "otherwise treat one individual differently from another on basis of sex", refs := [⟨UsLaw.Cfr.T36.«s1211.305», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.310», "", none⟩], quote := "Otherwise treat one individual differently from" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.300», "b/2", some 6⟩, rules := [{ kind := .prohibition, who := "recipient", what := "use admission tests having sex-based disparate impact", exc := ["test validly predicts success and no alternative test exists"], quote := "A recipient shall not administer or operate" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.300», "c", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.300», "c/1", some 8⟩, rules := [{ kind := .prohibition, who := "recipient", what := "apply rule on parental, family, or marital status differentiating by sex", refs := [⟨UsLaw.Cfr.T36.«s1211.305», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.310», "", none⟩], quote := "Shall not apply any rule concerning" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.300», "c/2", some 9⟩, rules := [{ kind := .prohibition, who := "recipient", what := "discriminate or exclude on basis of pregnancy, childbirth, or termination", refs := [⟨UsLaw.Cfr.T36.«s1211.305», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.310», "", none⟩], quote := "Shall not discriminate against or exclude" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.300», "c/3", some 10⟩, rules := [{ kind := .duty, who := "recipient", what := "treat pregnancy-related disabilities like other temporary disabilities", refs := [⟨UsLaw.Cfr.T36.«s1211.235», "d", some 25⟩, ⟨UsLaw.Cfr.T36.«s1211.305», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.310», "", none⟩], quote := "shall treat disabilities related to pregnancy" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.300», "c/4", some 11⟩, rules := [{ kind := .prohibition, who := "recipient", what := "make pre-admission inquiry into applicant marital status or discriminatory sex inquiry", refs := [⟨UsLaw.Cfr.T36.«s1211.305», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.310», "", none⟩], quote := "Shall not make pre-admission inquiry as" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s1211_305 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1211.305»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.305», "", none⟩, rules := [{ kind := .prohibition, who := "recipient", what := "give preference based on single-sex school attendance if discriminating by sex", refs := [⟨UsLaw.Cfr.T36.«s1211.300», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.310», "", none⟩], quote := "shall not give preference to applicants" }] }],
-    worded := [none] }
-
-noncomputable def c_s1211_310 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1211.310»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.310», "a", some 0⟩, rules := [{ kind := .prohibition, who := "recipient", what := "discriminate on basis of sex in student recruitment and admission", refs := [⟨UsLaw.Cfr.T36.«s1211.110», "a", some 0⟩, ⟨UsLaw.Cfr.T36.«s1211.110», "b", some 1⟩, ⟨UsLaw.Cfr.T36.«s1211.300», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.305», "", none⟩], quote := "shall not discriminate on the basis" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.310», "b", some 1⟩, rules := [{ kind := .prohibition, who := "recipient", what := "recruit primarily or exclusively at single-sex institutions if discriminatory", refs := [⟨UsLaw.Cfr.T36.«s1211.300», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.305», "", none⟩], quote := "shall not recruit primarily or exclusively" }] }],
+      { loc := ⟨UsLaw.Cfr.T36.«s61.5», "a", some 0⟩, rules := [{ kind := .right, who := "State with approved State program", what := "is eligible for HPF grants-in-aid", quote := "is eligible for grants-in-aid from the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.5», "b", some 1⟩, rules := [{ kind := .duty, who := "NPS", what := "administer HPF matching grants-in-aid per rules", quote := "" },
+        { kind := .effect, who := "Failure by State program", what := "is cause for comment and appropriate Secretarial action", quote := "is cause for comment and appropriate action" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s1211_400 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1211.400»,
+noncomputable def c_s61_6 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s61.6»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.400», "a", some 0⟩, rules := [{ kind := .prohibition, who := "recipient", what := "discriminate on basis of sex under any education program or activity", refs := [⟨UsLaw.Cfr.T36.«s1211.300», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.305», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.310», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.405», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.410», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.415», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.420», "", none⟩], quote := "no person shall, on the basis" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.400», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.400», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "recipient", what := "treat persons differently on sex basis for aid, benefits, or services", refs := [⟨UsLaw.Cfr.T36.«s1211.405», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.410», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.415», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.420», "", none⟩], quote := "Treat one person differently from another" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.400», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "recipient", what := "provide different aid, benefits, or services on basis of sex", refs := [⟨UsLaw.Cfr.T36.«s1211.405», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.410», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.415», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.420», "", none⟩], quote := "Provide different aid, benefits, or services" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.400», "b/3", some 4⟩, rules := [{ kind := .prohibition, who := "recipient", what := "deny any person aid, benefit, or service on sex basis", refs := [⟨UsLaw.Cfr.T36.«s1211.405», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.410», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.415», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.420», "", none⟩], quote := "Deny any person any such aid" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.400», "b/4", some 5⟩, rules := [{ kind := .prohibition, who := "recipient", what := "subject person to separate or different rules or sanctions by sex", refs := [⟨UsLaw.Cfr.T36.«s1211.405», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.410», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.415», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.420», "", none⟩], quote := "Subject any person to separate or" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.400», "b/5", some 6⟩, rules := [{ kind := .prohibition, who := "recipient", what := "apply student domicile or residence rules on basis of sex", refs := [⟨UsLaw.Cfr.T36.«s1211.405», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.410», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.415», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.420», "", none⟩], quote := "Apply any rule concerning the domicile" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.400», "b/6", some 7⟩, rules := [{ kind := .prohibition, who := "recipient", what := "provide significant assistance to entity discriminating on basis of sex", refs := [⟨UsLaw.Cfr.T36.«s1211.405», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.410», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.415», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.420», "", none⟩], quote := "Aid or perpetuate discrimination against any" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.400», "b/7", some 8⟩, rules := [{ kind := .prohibition, who := "recipient", what := "limit person in enjoyment of rights, privileges, advantages, or opportunities", refs := [⟨UsLaw.Cfr.T36.«s1211.405», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.410», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.415», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.420», "", none⟩], quote := "Otherwise limit any person in the" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.400», "c", some 9⟩, rules := [{ kind := .permission, who := "recipient educational institution", what := "administer single-sex study abroad awards if comparable opportunities exist", quote := "may administer or assist in the" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.400», "d/1", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.400», "d/2", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.400», "d/2/i", some 13⟩, rules := [{ kind := .duty, who := "recipient", what := "develop and implement procedure ensuring non-recipient operator compliance", refs := [⟨UsLaw.Cfr.T36.«s1211.400», "d/1", some 11⟩], quote := "Shall develop and implement a procedure" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.400», "d/2/ii", some 14⟩, rules := [{ kind := .prohibition, who := "recipient", what := "facilitate, require, permit, or consider participation if operator discriminates", refs := [⟨UsLaw.Cfr.T36.«s1211.400», "d/1", some 11⟩], quote := "Shall not facilitate, require, permit, or" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14] }
+      { loc := ⟨UsLaw.Cfr.T36.«s61.6», "a", some 0⟩, rules := [{ kind := .duty, who := "Approved State program", what := "provide mechanism for certification of local governments", quote := "must provide a mechanism for certification" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.6», "b", some 1⟩, rules := [{ kind := .duty, who := "SHPO", what := "follow Secretary-approved procedures for certification", refs := [⟨UsLaw.Cfr.T36.«s61.6», "a", some 0⟩], quote := "must follow procedures that the Secretary approves" },
+        { kind := .duty, who := "SHPO", what := "follow procedures for removal of CLG status", refs := [⟨UsLaw.Cfr.T36.«s61.6», "a", some 0⟩], quote := "must follow procedures for removal of certified" },
+        { kind := .duty, who := "SHPO", what := "submit proposed procedural amendments to Secretary", quote := "must submit any proposed amendment to its" },
+        { kind := .duty, who := "Secretary", what := "act on CLG procedure amendment proposal timely", when := "generally within 45 days of receipt", refs := [⟨UsLaw.Cfr.T36.«s61.6», "b", some 1⟩], quote := "Secretary will act on each proposal in" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.6», "c", some 2⟩, rules := [{ kind := .duty, who := "SHPO", what := "prepare written certification agreement with local government", when := "upon approving local certification request", refs := [⟨UsLaw.Cfr.T36.«s61.6», "a", some 0⟩], quote := "SHPO must prepare a written certification agreement" },
+        { kind := .duty, who := "Certification agreement", what := "list specific responsibilities of certified local government", refs := [⟨UsLaw.Cfr.T36.«s61.6», "c", some 2⟩], quote := "certification agreement must list the specific responsibilities" },
+        { kind := .duty, who := "SHPO", what := "submit agreement and information to Secretary", refs := [⟨UsLaw.Cfr.T36.«s61.6», "c", some 2⟩], quote := "SHPO must submit to the Secretary the" },
+        { kind := .effect, who := "Proposed local government certification", what := "is approved by Secretary", cond := ["Secretary does not disapprove within 15 working days"], refs := [⟨UsLaw.Cfr.T36.«s61.6», "c", some 2⟩], quote := "Secretary has certified the local government" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.6», "d", some 3⟩, rules := [{ kind := .permission, who := "SHPO", what := "delegate additional responsibilities to individual CLGs", quote := "may make additional delegations of responsibility" },
+        { kind := .prohibition, who := "SHPO", what := "delegate overall responsibility derived from Act or law", refs := [⟨UsLaw.Cfr.T36.«s61.6», "d", some 3⟩], quote := "delegations may not include the SHPO's" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.6», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.6», "e/1", some 5⟩, rules := [{ kind := .duty, who := "CLG", what := "enforce appropriate legislation designating and protecting properties", refs := [⟨UsLaw.Cfr.T36.«s61.6», "e", some 4⟩, ⟨UsLaw.Cfr.T36.«s61.6», "e/1/i", some 6⟩, ⟨UsLaw.Cfr.T36.«s61.6», "e/1/ii", some 7⟩, ⟨UsLaw.Cfr.T36.«s61.6», "e/1/iii", some 8⟩], quote := "Enforce appropriate State or local legislation for" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.6», "e/1/i", some 6⟩, rules := [{ kind := .duty, who := "State procedures", what := "define appropriate legislation including identification and registration", refs := [⟨UsLaw.Cfr.T36.«s61.6», "e/1", some 5⟩], quote := "Designation provisions in such legislation include the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.6», "e/1/ii", some 7⟩, rules := [{ kind := .duty, who := "State procedures", what := "define appropriate legislation including local review process", refs := [⟨UsLaw.Cfr.T36.«s61.6», "e/1", some 5⟩], quote := "Protection provisions in such legislation include a" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.6», "e/1/iii", some 8⟩, rules := [{ kind := .duty, who := "Appropriate legislation", what := "be otherwise consistent with the Act", refs := [⟨UsLaw.Cfr.T36.«s61.6», "e/1", some 5⟩], quote := "legislation otherwise is consistent with the Act" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.6», "e/2", some 9⟩, rules := [{ kind := .duty, who := "CLG", what := "establish by law and maintain qualified Commission", refs := [⟨UsLaw.Cfr.T36.«s61.6», "e", some 4⟩], quote := "Establish by State or local law and" },
+        { kind := .duty, who := "Commission members", what := "have demonstrated interest, competence, or knowledge", refs := [⟨UsLaw.Cfr.T36.«s61.6», "e/2", some 9⟩], quote := "All Commission members must have a demonstrated" },
+        { kind := .duty, who := "Chief elected local official", what := "appoint all Commission members", exc := ["State or local legislation provides different method"], refs := [⟨UsLaw.Cfr.T36.«s61.6», "e/2", some 9⟩], quote := "chief elected local official must appoint all" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.6», "e/2/i", some 10⟩, rules := [{ kind := .duty, who := "State procedures", what := "encourage CLGs to include qualified individuals on Commission", refs := [⟨UsLaw.Cfr.T36.«s61.6», "e/2", some 9⟩], quote := "State procedures must encourage certified local governments" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.6», "e/2/ii", some 11⟩, rules := [{ kind := .permission, who := "State procedures", what := "specify minimum number and disciplines of Commission members", refs := [⟨UsLaw.Cfr.T36.«s61.6», "e/2", some 9⟩], quote := "State procedures may specify the minimum number" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.6», "e/2/iii", some 12⟩, rules := [{ kind := .permission, who := "SHPO", what := "certify local government without required Commission disciplines", cond := ["reasonable effort made or alternative composition optimal"], refs := [⟨UsLaw.Cfr.T36.«s61.6», "e/2", some 9⟩], quote := "SHPO may certify a local government without" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.6», "e/2/iv", some 13⟩, rules := [{ kind := .duty, who := "SHPO", what := "provide orientation materials and training to Commission", refs := [⟨UsLaw.Cfr.T36.«s61.6», "e/2", some 9⟩], quote := "SHPO must make available to each Commission" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.6», "e/3", some 14⟩, rules := [{ kind := .duty, who := "CLG", what := "maintain survey and inventory system for historic properties", refs := [⟨UsLaw.Cfr.T36.«s61.6», "e", some 4⟩], quote := "Maintain a system for the survey and" },
+        { kind := .duty, who := "SHPO", what := "ensure survey systems are compatible with statewide inventories", refs := [⟨UsLaw.Cfr.T36.«s61.6», "e/3", some 14⟩], quote := "SHPO must ensure that such systems and" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.6», "e/4", some 15⟩, rules := [{ kind := .duty, who := "CLG", what := "provide for adequate public participation in program", refs := [⟨UsLaw.Cfr.T36.«s61.6», "e", some 4⟩], quote := "Provide for adequate public participation in the" },
+        { kind := .duty, who := "SHPO", what := "provide CLG guidance on ensuring public participation", refs := [⟨UsLaw.Cfr.T36.«s61.6», "e/4", some 15⟩], quote := "SHPO must provide each CLG with" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.6», "e/5", some 16⟩, rules := [{ kind := .duty, who := "CLG", what := "satisfactorily perform delegated responsibilities under the Act", refs := [⟨UsLaw.Cfr.T36.«s61.6», "e", some 4⟩], quote := "Satisfactorily perform the responsibilities delegated to" },
+        { kind := .duty, who := "SHPO", what := "monitor and evaluate CLG performance by written standards", refs := [⟨UsLaw.Cfr.T36.«s61.6», "e/5", some 16⟩], quote := "SHPO must monitor and evaluate the performance" },
+        { kind := .duty, who := "SHPO", what := "suggest written ways to improve inadequate CLG performance", cond := ["CLG performance evaluation indicates inadequacy"], refs := [⟨UsLaw.Cfr.T36.«s61.6», "e/5", some 16⟩], quote := "must suggest in writing ways to improve" },
+        { kind := .permission, who := "SHPO", what := "recommend Secretary decertify local government", cond := ["CLG fails to improve performance after stipulated period"], refs := [⟨UsLaw.Cfr.T36.«s61.6», "e/5", some 16⟩], quote := "SHPO may recommend that the Secretary decertify" },
+        { kind := .effect, who := "Decertification recommendation", what := "is approved by Secretary", cond := ["Secretary does not object within 30 working days"], refs := [⟨UsLaw.Cfr.T36.«s61.6», "e/5", some 16⟩], quote := "Secretary has approved the decertification" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.6», "f", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.6», "f/1", some 18⟩, rules := [{ kind := .effect, who := "CLG certification", what := "includes participation in National Register nomination process", refs := [⟨UsLaw.Cfr.T36.«s61.6», "f", some 17⟩], quote := "Inclusion in the process of nominating properties" },
+        { kind := .permission, who := "SHPO", what := "delegate nomination processing responsibilities to CLG", refs := [⟨UsLaw.Cfr.T36.«s61.4», "b/3", some 7⟩], quote := "SHPO may delegate to a CLG any" },
+        { kind := .prohibition, who := "SHPO", what := "delegate authority to nominate properties directly to Register", refs := [⟨UsLaw.Cfr.T36.«s61.6», "f/1", some 18⟩], quote := "except for the authority to nominate properties" },
+        { kind := .permission, who := "CLG", what := "make nominations directly to NPS", cond := ["State does not have an approved program"], refs := [⟨UsLaw.Cfr.T36.«s61.4», "", none⟩], quote := "CLG may make nominations directly to NPS" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.6», "f/2", some 19⟩, rules := [{ kind := .right, who := "CLG", what := "eligible to apply for portion of HPF award", refs := [⟨UsLaw.Cfr.T36.«s61.6», "f", some 17⟩, ⟨UsLaw.Cfr.T36.«s61.7», "", none⟩], quote := "Eligibility to apply for a portion of" },
+        { kind := .duty, who := "State", what := "transfer at least 10 percent HPF grant to CLGs", amt := "at least 10%", refs := [⟨UsLaw.Cfr.T36.«s61.7», "", none⟩], quote := "Each State must transfer at least 10" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.6», "g", some 20⟩, rules := [{ kind := .exemption, who := "District of Columbia", what := "certification requirements of section", refs := [⟨UsLaw.Cfr.T36.«s61.6», "", none⟩], quote := "District of Columbia is exempt from the" },
+        { kind := .permission, who := "Non-state jurisdiction", what := "apply to Secretary for exemption", cond := ["its political subdivisions lack local government authorities"], refs := [⟨UsLaw.Cfr.T36.«s61.6», "", none⟩], quote := "may apply to the Secretary for exemption" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.6», "h", some 21⟩, rules := [{ kind := .duty, who := "Secretary", what := "ensure consistency and continuity in CLG program", scope := "State without approved program", refs := [⟨UsLaw.Cfr.T36.«s61.4», "", none⟩], quote := "Secretary will ensure that there is consistency" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.6», "h/1", some 22⟩, rules := [{ kind := .duty, who := "Local government", what := "apply directly to Secretary for certification", scope := "State without approved program", refs := [⟨UsLaw.Cfr.T36.«s61.6», "h", some 21⟩], quote := "local government wishing to become certified must" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.6», "h/2", some 23⟩, rules := [{ kind := .duty, who := "Direct certification application", what := "demonstrate local government meets certification specifications", refs := [⟨UsLaw.Cfr.T36.«s61.6», "e", some 4⟩, ⟨UsLaw.Cfr.T36.«s61.6», "h", some 21⟩], quote := "application must demonstrate that the local government" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.6», "h/3", some 24⟩, rules := [{ kind := .duty, who := "Secretary", what := "review direct certification applications timely", when := "generally within 90 days of receipt", refs := [⟨UsLaw.Cfr.T36.«s61.6», "h", some 21⟩], quote := "Secretary will review certification applications under this" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
 
-noncomputable def c_s1211_405 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1211.405»,
+noncomputable def c_s61_7 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s61.7»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.405», "a", some 0⟩, rules := [{ kind := .prohibition, who := "recipient", what := "apply sex-based rules, fees, services, or benefits related to housing", exc := ["provided in this section"], refs := [⟨UsLaw.Cfr.T36.«s1211.405», "b/1", some 2⟩, ⟨UsLaw.Cfr.T36.«s1211.405», "b/2", some 3⟩, ⟨UsLaw.Cfr.T36.«s1211.405», "c/1", some 7⟩, ⟨UsLaw.Cfr.T36.«s1211.405», "c/2/i", some 9⟩, ⟨UsLaw.Cfr.T36.«s1211.405», "c/2/ii", some 12⟩], quote := "shall not, on the basis of" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.405», "b/1", some 2⟩, rules := [{ kind := .permission, who := "recipient", what := "provide separate housing on the basis of sex", quote := "may provide separate housing on the" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.405», "b/2", some 3⟩, rules := [{ kind := .duty, who := "recipient", what := "provide sex-separated housing proportionate in quantity and comparable in quality/cost", refs := [⟨UsLaw.Cfr.T36.«s1211.405», "b/1", some 2⟩, ⟨UsLaw.Cfr.T36.«s1211.405», "b/2/i", some 4⟩, ⟨UsLaw.Cfr.T36.«s1211.405», "b/2/ii", some 5⟩], quote := "shall be as a whole" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.405», "b/2/i", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.405», "b/2/ii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.405», "c/1", some 7⟩, rules := [{ kind := .prohibition, who := "recipient", what := "administer sex-differentiated policies for student occupancy of other housing", quote := "shall not, on the basis of" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.405», "c/2/i", some 9⟩, rules := [{ kind := .duty, who := "recipient", what := "ensure assisted third-party housing is proportionate and comparable", refs := [⟨UsLaw.Cfr.T36.«s1211.405», "c/2/i/A", some 10⟩, ⟨UsLaw.Cfr.T36.«s1211.405», "c/2/i/B", some 11⟩], quote := "shall take such reasonable action as" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.405», "c/2/i/A", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.405», "c/2/i/B", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.405», "c/2/ii", some 12⟩, rules := [{ kind := .permission, who := "recipient", what := "assist entity providing housing to students of only one sex", refs := [⟨UsLaw.Cfr.T36.«s1211.405», "c/2/i", some 9⟩], quote := "may render such assistance to any" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 7, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s1211_410 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1211.410»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.410», "", none⟩, rules := [{ kind := .permission, who := "recipient", what := "provide sex-separate toilet, locker room, and shower facilities", cond := ["facilities provided for each sex are comparable"], quote := "may provide separate toilet, locker room" }] }],
-    worded := [none] }
-
-noncomputable def c_s1211_415 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1211.415»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.415», "a", some 0⟩, rules := [{ kind := .prohibition, who := "recipient", what := "provide courses separately or require/refuse participation on sex basis", quote := "shall not provide any course or" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.415», "b/1", some 2⟩, rules := [{ kind := .duty, who := "recipient", what := "comply fully with section for physical education classes", when := "within 1 to 3 years from September 29, 2000", quote := "shall comply fully with this section" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.415», "b/2", some 3⟩, rules := [{ kind := .permission, who := "recipient", what := "group students in physical education by ability assessed objectively", quote := "does not prohibit grouping of students" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.415», "b/3", some 4⟩, rules := [{ kind := .permission, who := "recipient", what := "separate students by sex during contact sports physical education", quote := "does not prohibit separation of students" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.415», "b/4", some 5⟩, rules := [{ kind := .duty, who := "recipient", what := "use standards without adverse effect when skill standard impacts one sex", quote := "the recipient shall use appropriate standards" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.415», "b/5", some 6⟩, rules := [{ kind := .permission, who := "elementary and secondary schools", what := "conduct human sexuality class portions in separate sessions by sex", quote := "may be conducted in separate sessions" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.415», "b/6", some 7⟩, rules := [{ kind := .permission, who := "recipients", what := "make chorus requirements based on vocal range or quality", quote := "Recipients may make requirements based on" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s1211_420 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1211.420»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.420», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.420», "a", some 0⟩, rules := [{ kind := .prohibition, who := "local educational agency recipient", what := "exclude person from vocational education institution on basis of sex", quote := "exclude any person from admission to" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.420», "b", some 1⟩, rules := [{ kind := .prohibition, who := "local educational agency recipient", what := "exclude person from other educational unit on basis of sex", exc := ["comparable courses, services, and facilities are made available"], quote := "Any other school or educational unit" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s1211_425 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1211.425»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.425», "a", some 0⟩, rules := [{ kind := .prohibition, who := "recipient", what := "not discriminate on basis of sex in counseling students or applicants", quote := "A recipient shall not discriminate against" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.425», "b", some 1⟩, rules := [{ kind := .prohibition, who := "recipient appraising or counseling students", what := "not use different materials or treatment on basis of sex", exc := ["materials cover same areas and eliminate sex bias"], quote := "shall not use different materials for students" },
-        { kind := .duty, who := "recipient", what := "develop and use procedures ensuring materials do not discriminate", quote := "Recipients shall develop and use internal procedures" },
-        { kind := .duty, who := "recipient", what := "ensure disproportion in course or classification not from discrimination", when := "test results in substantially disproportionate members of sex", quote := "the recipient shall take such action as" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.425», "c", some 2⟩, rules := [{ kind := .duty, who := "recipient", what := "ensure class disproportion not from sex discrimination in counseling", when := "class contains substantially disproportionate number of one sex", quote := "the recipient shall take such action as" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s1211_430 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1211.430»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.430», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.430», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "recipient", what := "not provide different assistance amounts, limit eligibility, or discriminate", exc := ["exception in paragraph (b) or (c)"], refs := [⟨UsLaw.Cfr.T36.«s1211.430», "b", some 4⟩, ⟨UsLaw.Cfr.T36.«s1211.430», "c", some 10⟩], quote := "provide different amounts or types of such" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.430», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "recipient", what := "not assist any entity providing student assistance that discriminates", exc := ["exception in paragraph (b) or (c)"], refs := [⟨UsLaw.Cfr.T36.«s1211.430», "b", some 4⟩, ⟨UsLaw.Cfr.T36.«s1211.430», "c", some 10⟩], quote := "assist any foundation, trust, agency, organization" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.430», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "recipient", what := "not apply or assist eligibility rule differentiating marital/parental status", exc := ["exception in paragraph (b) or (c)"], refs := [⟨UsLaw.Cfr.T36.«s1211.430», "b", some 4⟩, ⟨UsLaw.Cfr.T36.«s1211.430», "c", some 10⟩], quote := "Apply any rule or assist in application" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.430», "b/1", some 5⟩, rules := [{ kind := .permission, who := "recipient", what := "administer sex-restricted financial assistance established by legal instrument", cond := ["overall effect of award does not discriminate"], quote := "A recipient may administer or assist in" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.430», "b/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.430», "b/2/i", some 7⟩, rules := [{ kind := .duty, who := "recipient", what := "develop and use procedures selecting students by nondiscriminatory criteria", refs := [⟨UsLaw.Cfr.T36.«s1211.430», "b/1", some 5⟩], quote := "Students are selected for award of financial" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.430», "b/2/ii", some 8⟩, rules := [{ kind := .duty, who := "recipient", what := "allocate appropriate sex-restricted assistance to each selected student", refs := [⟨UsLaw.Cfr.T36.«s1211.430», "b/2/i", some 7⟩], quote := "An appropriate sex-restricted scholarship, fellowship, or" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.430», "b/2/iii", some 9⟩, rules := [{ kind := .duty, who := "recipient", what := "ensure no selected student denied award for lack of sex-designated funds", refs := [⟨UsLaw.Cfr.T36.«s1211.430», "b/2/i", some 7⟩], quote := "No student is denied the award for" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.430», "c/1", some 11⟩, rules := [{ kind := .duty, who := "recipient", what := "provide reasonable athletic scholarship opportunities proportional to athletic participation", cond := ["recipient awards athletic scholarships or grants-in-aid"], quote := "it must provide reasonable opportunities for such" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.430», "c/2", some 12⟩, rules := [{ kind := .permission, who := "recipient", what := "provide separate sex-specific athletic scholarships for separate teams", scope := "consistent with paragraph (c) and § 1211.450", refs := [⟨UsLaw.Cfr.T36.«s1211.430», "c", some 10⟩, ⟨UsLaw.Cfr.T36.«s1211.450», "", none⟩], quote := "A recipient may provide separate athletic scholarships" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 11, some 12] }
-
-noncomputable def c_s1211_435 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1211.435»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.435», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.435», "a/1", some 1⟩, rules := [{ kind := .duty, who := "recipient assisting outside student employment", what := "assure student employment is made available without sex discrimination", quote := "Shall assure itself that such employment is" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.435», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "recipient assisting outside student employment", what := "not render employment services to entity discriminating on sex", quote := "Shall not render such services to any" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.435», "b", some 3⟩, rules := [{ kind := .prohibition, who := "recipient employing students", what := "not employ students in violation of §§ 1211.500 through 1211.550", refs := [⟨UsLaw.Cfr.T36.«s1211.500», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.550», "", none⟩], quote := "not do so in a manner that" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s1211_440 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1211.440»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.440», "", none⟩, rules := [{ kind := .prohibition, who := "recipient providing health or insurance benefits", what := "not discriminate on basis of sex or violate employee standards", scope := "subject to § 1211.235(d)", refs := [⟨UsLaw.Cfr.T36.«s1211.235», "d", some 25⟩, ⟨UsLaw.Cfr.T36.«s1211.500», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.550», "", none⟩], quote := "a recipient shall not discriminate on the" },
-        { kind := .permission, who := "recipient", what := "provide benefit or service used disproportionately by one sex", quote := "shall not prohibit a recipient from providing" },
-        { kind := .duty, who := "recipient providing full coverage health service", what := "provide gynecological care", quote := "that provides full coverage health service shall" }] }],
-    worded := [none] }
-
-noncomputable def c_s1211_445 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1211.445»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.445», "a", some 0⟩, rules := [{ kind := .prohibition, who := "recipient", what := "not apply marital, family, or parental rules treating students differently", quote := "A recipient shall not apply any rule" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.445», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "recipient", what := "not discriminate against student based on pregnancy or related conditions", exc := ["student requests voluntarily to participate in separate portion"], quote := "A recipient shall not discriminate against any" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.445», "b/2", some 3⟩, rules := [{ kind := .permission, who := "recipient", what := "require physician certification for pregnancy if required for all conditions", quote := "A recipient may require such a student" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.445», "b/3", some 4⟩, rules := [{ kind := .duty, who := "recipient operating separate voluntary program for pregnant students", what := "ensure separate portion is comparable to non-pregnant program", refs := [⟨UsLaw.Cfr.T36.«s1211.445», "b/1", some 2⟩], quote := "shall ensure that the separate portion is" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.445», "b/4", some 5⟩, rules := [{ kind := .duty, who := "recipient", what := "treat pregnancy and related conditions as any other temporary disability", scope := "subject to § 1211.235(d)", refs := [⟨UsLaw.Cfr.T36.«s1211.235», "d", some 25⟩], quote := "a recipient shall treat pregnancy, childbirth, false" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.445», "b/5", some 6⟩, rules := [{ kind := .duty, who := "recipient lacking leave policy", what := "treat pregnancy and related conditions as justified leave with reinstatement", quote := "a recipient shall treat pregnancy, childbirth, false" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s1211_450 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1211.450»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.450», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "not be excluded or discriminated against in athletics on sex basis", quote := "No person shall, on the basis of" },
-        { kind := .prohibition, who := "recipient", what := "not provide athletics separately on basis of sex", quote := "no recipient shall provide any such athletics" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.450», "b", some 1⟩, rules := [{ kind := .permission, who := "recipient", what := "operate or sponsor separate teams based on skill or contact sport", quote := "a recipient may operate or sponsor separate" },
-        { kind := .duty, who := "recipient", what := "allow excluded sex to try out for offered team", cond := ["single sex team, non-contact sport, opportunities limited"], quote := "members of the excluded sex must be" },
-        { kind := .definition, who := "contact sports", what := "sports whose purpose or major activity involves bodily contact", quote := "contact sports include boxing, wrestling, rugby, ice" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.450», "c/1", some 3⟩, rules := [{ kind := .duty, who := "recipient operating or sponsoring athletics", what := "provide equal athletic opportunity for members of both sexes", quote := "shall provide equal athletic opportunity for members" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.450», "c/1/i", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.450», "c/1/ii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.450», "c/1/iii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.450», "c/1/iv", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.450», "c/1/v", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.450», "c/1/vi", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.450», "c/1/vii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.450», "c/1/viii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.450», "c/1/ix", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.450», "c/1/x", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.450», "c/2", some 14⟩, rules := [{ kind := .effect, who := "unequal aggregate athletic expenditures", what := "not constitute noncompliance with section by itself", quote := "will not constitute noncompliance with this section" },
-        { kind := .permission, who := "designated agency official", what := "consider failure to provide necessary funds when assessing equal opportunity", quote := "the designated agency official may consider the" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.450», "d", some 15⟩, rules := [{ kind := .duty, who := "recipient operating elementary athletics", what := "comply fully with section as expeditiously as possible", when := "no later than one year from September 29, 2000", quote := "comply fully with this section as expeditiously" },
-        { kind := .duty, who := "recipient operating secondary or postsecondary athletics", what := "comply fully with section as expeditiously as possible", when := "no later than three years from September 29, 2000", quote := "A recipient that operates or sponsors interscholastic, intercollegiate, club, or intramural athletics at the secondary" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s1211_455 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1211.455»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.455», "", none⟩, rules := [{ kind := .effect, who := "Title IX regulations", what := "shall not require, prohibit, or abridge use of textbooks/curriculum", quote := "Nothing in these Title IX regulations shall" }] }],
-    worded := [none] }
-
-noncomputable def c_s1211_500 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1211.500»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.500», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "not be excluded or discriminated against in employment based on sex", scope := "under federally assisted education programs or activities", quote := "No person shall, on the basis of" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.500», "a/2", some 2⟩, rules := [{ kind := .duty, who := "recipient", what := "make all employment decisions in nondiscriminatory manner without adverse classification", quote := "A recipient shall make all employment decisions" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.500», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "recipient", what := "not enter contractual relationships causing prohibited employment discrimination", refs := [⟨UsLaw.Cfr.T36.«s1211.500», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.550», "", none⟩], quote := "A recipient shall not enter into any" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.500», "a/4", some 4⟩, rules := [{ kind := .prohibition, who := "recipient", what := "not grant preferences for attending single-sex entities if discriminating", quote := "A recipient shall not grant preferences to" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.500», "b", some 5⟩, rules := [{ kind := .effect, who := "§§ 1211.500 through 1211.550", what := "apply to listed employment terms, conditions, privileges, and practices", refs := [⟨UsLaw.Cfr.T36.«s1211.500», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.550», "", none⟩], quote := "The provisions of §§ 1211.500 through 1211.550 apply" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.500», "b/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.500», "b/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.500», "b/3", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.500», "b/4", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.500», "b/5", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.500», "b/6", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.500», "b/7", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.500», "b/8", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.500», "b/9", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.500», "b/10", some 15⟩, rules := [] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s1211_505 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1211.505»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.505», "", none⟩, rules := [{ kind := .prohibition, who := "recipient", what := "not administer employment test with disproportionate adverse effect on sex", exc := ["test validly predicts performance and alternatives unavailable"], refs := [⟨UsLaw.Cfr.T36.«s1211.505», "a", some 0⟩, ⟨UsLaw.Cfr.T36.«s1211.505», "b", some 1⟩], quote := "A recipient shall not administer or" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.505», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.505», "b", some 1⟩, rules := [] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s1211_510 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1211.510»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.510», "a", some 0⟩, rules := [{ kind := .prohibition, who := "recipient", what := "not discriminate on basis of sex in employee recruitment/hiring", quote := "A recipient shall not discriminate on the" },
-        { kind := .duty, who := "recipient found to have discriminated", what := "recruit discriminated sex to overcome effects of discrimination", quote := "the recipient shall recruit members of the" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.510», "b", some 1⟩, rules := [{ kind := .prohibition, who := "recipient", what := "not recruit primarily at single-sex entities if resulting in discrimination", refs := [⟨UsLaw.Cfr.T36.«s1211.500», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.550», "", none⟩], quote := "A recipient shall not recruit primarily or" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1211_515 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1211.515»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.515», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.515», "a", some 0⟩, rules := [{ kind := .prohibition, who := "recipient", what := "not make policy or practice making compensation distinctions on sex", quote := "Makes distinctions in rates of pay or" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.515», "b", some 1⟩, rules := [{ kind := .prohibition, who := "recipient", what := "not pay unequal wages for equal work on basis of sex", quote := "Results in the payment of wages to" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s1211_520 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1211.520»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.520», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.520», "a", some 0⟩, rules := [{ kind := .prohibition, who := "recipient", what := "not classify job as being for males or for females", quote := "Classify a job as being for males" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.520», "b", some 1⟩, rules := [{ kind := .prohibition, who := "recipient", what := "not maintain sex-based separate lines of progression or seniority", quote := "Maintain or establish separate lines of progression, seniority lists, career ladders, or tenure systems based on sex" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.520», "c", some 2⟩, rules := [{ kind := .prohibition, who := "recipient", what := "not maintain sex-based progression or classification for similar jobs", exc := ["sex is bona fide occupational qualification under § 1211.550"], refs := [⟨UsLaw.Cfr.T36.«s1211.550», "", none⟩], quote := "Maintain or establish separate lines of progression, seniority systems, career ladders, or tenure systems for similar jobs" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s1211_525 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1211.525»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.525», "a", some 0⟩, rules := [{ kind := .definition, who := "fringe benefits", what := "employment benefit, plan, service, leave not subject to § 1211.515", refs := [⟨UsLaw.Cfr.T36.«s1211.515», "", none⟩], quote := "fringe benefits means: Any medical, hospital" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.525», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.525», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "recipient", what := "not discriminate on sex regarding employee or dependent fringe benefits", quote := "Discriminate on the basis of sex with" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.525», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "recipient", what := "not administer fringe benefit plan lacking equal periodic benefits/contributions", quote := "Administer, operate, offer, or participate in" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.525», "b/3", some 4⟩, rules := [{ kind := .prohibition, who := "recipient", what := "not administer pension plan with sex-based retirement ages or benefits", quote := "Administer, operate, offer, or participate in a pension or retirement plan" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s1211_530 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1211.530»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.530», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.530», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "recipient", what := "not apply marital, family, or parental policy differentiating by sex", quote := "Concerning the potential marital, parental, or" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.530», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "recipient", what := "not base employment action on head of household status", quote := "Which is based upon whether an employee" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.530», "b", some 3⟩, rules := [{ kind := .prohibition, who := "recipient", what := "not discriminate against employee or applicant due to pregnancy", quote := "A recipient shall not discriminate against or" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.530», "c", some 4⟩, rules := [{ kind := .duty, who := "recipient", what := "treat pregnancy and related conditions as temporary disability for employment", scope := "subject to § 1211.235(d)", refs := [⟨UsLaw.Cfr.T36.«s1211.235», "d", some 25⟩], quote := "a recipient shall treat pregnancy, childbirth, false" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.530», "d", some 5⟩, rules := [{ kind := .duty, who := "recipient lacking leave policy", what := "provide reasonable unpaid leave for pregnancy with reinstatement", quote := "a recipient shall treat pregnancy, childbirth, false" }] }],
+      { loc := ⟨UsLaw.Cfr.T36.«s61.7», "a", some 0⟩, rules := [{ kind := .duty, who := "SHPO", what := "transfer at least 10 percent HPF grant to CLGs", amt := ">= 10%", quote := "SHPO must transfer at least 10 percent" },
+        { kind := .duty, who := "SHPO", what := "transfer half of HPF grant amount over $65,000,000", cond := ["annual HPF State grant appropriation exceeds $65,000,000"], amt := "50% of amount over $65,000,000", quote := "SHPOs must transfer one half of the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.7», "b", some 1⟩, rules := [{ kind := .right, who := "CLG", what := "eligible to receive funds from CLG share", amt := ">= 10%", refs := [⟨UsLaw.Cfr.T36.«s61.7», "a", some 0⟩], quote := "Each CLG is eligible to receive funds" },
+        { kind := .exemption, who := "SHPO", what := "duty to award funds to all CLGs", refs := [⟨UsLaw.Cfr.T36.«s61.7», "a", some 0⟩], quote := "SHPO need not award funds to all" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.7», "c", some 2⟩, rules := [{ kind := .duty, who := "SHPO", what := "maintain and follow Secretary-approved procedure for CLG funding", refs := [⟨UsLaw.Cfr.T36.«s61.7», "a", some 0⟩], quote := "SHPO must maintain and follow a procedure" },
+        { kind := .duty, who := "SHPO", what := "submit proposed funding procedure amendment to Secretary", refs := [⟨UsLaw.Cfr.T36.«s61.7», "c", some 2⟩], quote := "SHPO must submit any proposed amendment to" },
+        { kind := .duty, who := "Secretary", what := "respond to funding procedure proposal timely", when := "generally within 45 days of receipt", refs := [⟨UsLaw.Cfr.T36.«s61.7», "c", some 2⟩], quote := "Secretary will respond to such a proposal" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.7», "d", some 3⟩, rules := [{ kind := .duty, who := "SHPO", what := "notify each CLG annually of HPF funding opportunity", quote := "SHPO must notify annually each CLG of" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.7», "e", some 4⟩, rules := [{ kind := .effect, who := "CLG receiving HPF grant award", what := "is subgrantee of the State", quote := "is a subgrantee of the State" },
+        { kind := .duty, who := "SHPO", what := "ensure CLG adheres to all applicable grant conditions", refs := [⟨UsLaw.Cfr.T36.«s61.7», "e", some 4⟩], quote := "SHPO must ensure that each CLG adheres" },
+        { kind := .permission, who := "SHPO", what := "require specific uses of subgranted funds", refs := [⟨UsLaw.Cfr.T36.«s61.7», "e", some 4⟩], quote := "SHPO may require specific uses of funds" },
+        { kind := .prohibition, who := "CLG", what := "apply subgranted HPF monies as federal matching share", refs := [⟨UsLaw.Cfr.T36.«s61.7», "e", some 4⟩], quote := "CLGs may not apply subgranted HPF" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s61.7», "f", some 5⟩, rules := [{ kind := .power, who := "Secretary", what := "determine method for allocating CLG funds", scope := "State without approved program", refs := [⟨UsLaw.Cfr.T36.«s61.4», "", none⟩], quote := "Secretary will determine the method for allocating" },
+        { kind := .duty, who := "Secretary", what := "ensure consistency and continuity in funding allocation", scope := "State without approved program", refs := [⟨UsLaw.Cfr.T36.«s61.4», "", none⟩], quote := "ensure consistency and continuity in the funding" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s1211_535 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1211.535»,
+noncomputable def c_s62_1 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s62.1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.535», "a", some 0⟩, rules := [{ kind := .effect, who := "obligation to comply with §§ 1211.500 through 1211.550", what := "not obviated or alleviated by state or local sex prohibitions", refs := [⟨UsLaw.Cfr.T36.«s1211.500», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.550», "", none⟩], quote := "The obligation to comply with §§ 1211.500" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.535», "b", some 1⟩, rules := [{ kind := .duty, who := "recipient providing state-mandated benefit to one sex", what := "provide same compensation, service, or benefit to other sex", quote := "shall provide the same compensation, service" }] }],
+      { loc := ⟨UsLaw.Cfr.T36.«s62.1», "", none⟩, rules := [{ kind := .purpose, who := "National Natural Landmarks Program", what := "set forth criteria for identifying and monitoring landmarks", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "National Natural Landmarks Program", what := "focus attention on areas of exceptional natural value", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.1», "b", some 1⟩, rules := [{ kind := .purpose, who := "National Natural Landmarks Program", what := "identify and preserve natural areas illustrating nation's character", quote := "" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s62_2 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s62.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s62.2», "", none⟩, rules := [{ kind := .definition, who := "National Natural Landmark", what := "area designated by Secretary as of national significance", quote := "" },
+        { kind := .definition, who := "National Registry of Natural Landmarks", what := "official listing of all designated national natural landmarks", quote := "" },
+        { kind := .definition, who := "National significance", what := "area that is one of best regional examples", quote := "" },
+        { kind := .definition, who := "Natural region", what := "distinct physiographic province having similar geologic history", quote := "" },
+        { kind := .definition, who := "Owner", what := "fee simple title holder or responsible public administrator", quote := "" },
+        { kind := .definition, who := "Potential national natural landmark", what := "area meriting further study for possible landmark designation", quote := "" },
+        { kind := .definition, who := "Prejudicial procedural error", what := "error reasonably considered to affect designation outcome", quote := "" },
+        { kind := .definition, who := "Representative", what := "party performing landmark actions with or for NPS", refs := [⟨UsLaw.Cfr.T36.«s62.2», "", none⟩], quote := "" },
+        { kind := .definition, who := "Scientist", what := "individual qualified by training and experience in region", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s62_3 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s62.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s62.3», "a", some 0⟩, rules := [{ kind := .effect, who := "designation", what := "does not withdraw land, change ownership, or dictate activity", refs := [⟨UsLaw.Cfr.T36.«s62.6», "f", some 10⟩], quote := "" },
+        { kind := .duty, who := "Federal agencies", what := "consider landmark properties in planning and impact analysis", refs := [⟨UsLaw.Cfr.T36.«s62.6», "f", some 10⟩], quote := "" },
+        { kind := .effect, who := "designation", what := "does not mandate State or local land-use actions", quote := "" },
+        { kind := .effect, who := "Owners", what := "do not surrender legal rights and privileges of ownership", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.3», "b", some 1⟩, rules := [{ kind := .right, who := "owners", what := "may claim charitable deduction for qualified conservation contributions", refs := [⟨UsLaw.Usc.T26.«s170», "h", some 348⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.3», "c", some 2⟩, rules := [{ kind := .duty, who := "Secretary of the Interior", what := "provide annual report to Congress on threatened landmarks", refs := [⟨UsLaw.Cfr.T36.«s62.6», "b", some 1⟩], quote := "" },
+        { kind := .duty, who := "Secretary of the Interior", what := "report landmarks endangered by surface mining to ACHP", refs := [⟨UsLaw.Cfr.T36.«s62.6», "e", some 9⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s62_4 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s62.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s62.4», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.4», "a/1", some 1⟩, rules := [{ kind := .duty, who := "NPS", what := "conduct inventories of characteristic natural region features", quote := "NPS conducts inventories of the characteristic" },
+        { kind := .duty, who := "NPS", what := "ensure completion of natural region studies", quote := "NPS is responsible for the completion" },
+        { kind := .prohibition, who := "NPS or its representative", what := "enter land without owner written permission", exc := ["land is publicly owned and open"], quote := "may enter onto land only after" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.4», "a/2/i", some 3⟩, rules := [{ kind := .permission, who := "any public or private entity", what := "suggest area for study and possible designation", quote := "Any public or private entity may suggest" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.4», "a/2/i/A", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.4», "a/2/i/B", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.4», "a/2/ii", some 6⟩, rules := [{ kind := .duty, who := "individual, agency or organization", what := "obtain owner written permission before land entry", cond := ["entity is not area owner"], exc := ["land is publicly owned and open"], quote := "written permission of the owner(s) is required" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.4», "a/3", some 7⟩, rules := [{ kind := .duty, who := "NPS", what := "determine which potential landmarks merit further study", refs := [⟨UsLaw.Cfr.T36.«s62.5», "", none⟩], quote := "NPS determines which PNNL merit further study" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.4», "b/1", some 9⟩, rules := [{ kind := .duty, who := "NPS", what := "notify owners in writing before scientific evaluation", exc := ["area has 50 or more owners"], refs := [⟨UsLaw.Cfr.T36.«s62.4», "b/2", some 13⟩, ⟨UsLaw.Cfr.T36.«s62.4», "c", some 16⟩], quote := "NPS notifies the owner(s) in writing" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.4», "b/1/i", some 10⟩, rules := [{ kind := .duty, who := "NPS", what := "advise owners of potential study and program effects", refs := [⟨UsLaw.Cfr.T36.«s62.3», "", none⟩], quote := "This notice advises the owner(s) that" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.4», "b/1/ii", some 11⟩, rules := [{ kind := .duty, who := "NPS", what := "provide available information and solicit owner comments", quote := "notice also provides the owner with" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.4», "b/1/iii", some 12⟩, rules := [{ kind := .duty, who := "NPS", what := "request land entry permission and advise of procedures", exc := ["area is otherwise open to public"], refs := [⟨UsLaw.Cfr.T36.«s62.4», "c", some 16⟩], quote := "notice also requests owner permission to enter" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.4», "b/2", some 13⟩, rules := [{ kind := .duty, who := "NPS", what := "publish general notice in local newspapers before evaluation", cond := ["area has 50 or more owners"], refs := [⟨UsLaw.Cfr.T36.«s62.4», "b/1", some 9⟩, ⟨UsLaw.Cfr.T36.«s62.4», "c", some 16⟩], quote := "NPS provides general notice to property owners" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.4», "b/3", some 14⟩, rules := [{ kind := .prohibition, who := "NPS or its representative", what := "enter land without owner permission during evaluation", exc := ["land is publicly owned and open"], refs := [⟨UsLaw.Cfr.T36.«s62.4», "c", some 16⟩], quote := "will not enter onto land without permission" },
+        { kind := .permission, who := "NPS", what := "complete evaluations using other existing information", quote := "NPS may complete evaluations of PNNL" },
+        { kind := .duty, who := "NPS", what := "notify owners if area evaluated from existing information", quote := "NPS notifies owners if areas are evaluated" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.4», "b/4", some 15⟩, rules := [{ kind := .duty, who := "NPS", what := "perform first notification and receiving responses without delegation", quote := "are the responsibility of the NPS and" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.4», "c/1", some 17⟩, rules := [{ kind := .duty, who := "NPS", what := "evaluate potential landmark using natural landmark criteria", refs := [⟨UsLaw.Cfr.T36.«s62.5», "", none⟩], quote := "NPS uses the national natural landmark criteria" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.4», "c/2", some 18⟩, rules := [{ kind := .duty, who := "qualified scientists", what := "describe area, propose boundary map, and assess standing", refs := [⟨UsLaw.Cfr.T36.«s62.5», "", none⟩], quote := "Evaluators make a detailed description" },
+        { kind := .prohibition, who := "NPS", what := "consider evaluation reports completed over 2 years prior", quote := "Evaluation reports must have been completed" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.4», "c/3", some 19⟩, rules := [{ kind := .duty, who := "no fewer than three peer reviewers", what := "review evaluation reports and provide findings to NPS", quote := "Completed evaluation reports are reviewed by" },
+        { kind := .duty, who := "NPS", what := "determine landmark qualification or need for additional information", refs := [⟨UsLaw.Cfr.T36.«s62.4», "c/3/i", some 20⟩, ⟨UsLaw.Cfr.T36.«s62.4», "c/3/ii", some 21⟩], quote := "NPS makes a determination that" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.4», "c/3/i", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.4», "c/3/ii", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.4», "c/4", some 22⟩, rules := [{ kind := .duty, who := "NPS", what := "notify owners when landmark does not qualify", refs := [⟨UsLaw.Cfr.T36.«s62.4», "b/1", some 9⟩, ⟨UsLaw.Cfr.T36.«s62.4», "b/2", some 13⟩], quote := "NPS notifies the owner(s) as prescribed" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.4», "d/1", some 24⟩, rules := [{ kind := .duty, who := "NPS", what := "notify owners in writing upon finding national significance", exc := ["area has more than 50 owners"], refs := [⟨UsLaw.Cfr.T36.«s62.4», "d/2", some 28⟩], quote := "NPS notifies the owner(s) in writing" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.4», "d/1/i", some 25⟩, rules := [{ kind := .duty, who := "NPS", what := "provide notice content, evaluation report, and comment opportunity", refs := [⟨UsLaw.Cfr.T36.«s62.3», "", none⟩], quote := "The notice references the rules in this" },
+        { kind := .duty, who := "NPS", what := "obtain owner list within 90 days before notification", when := "within 90 days before notification", quote := "list of owners must be obtained from" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.4», "d/1/ii", some 26⟩, rules := [{ kind := .permission, who := "NPS", what := "seek alternative sources to identify owners", cond := ["land or tax records not helpful"], quote := "NPS can seek alternative sources to identify" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.4», "d/1/iii", some 27⟩, rules := [{ kind := .duty, who := "NPS", what := "notify only owners whose names appear on list", quote := "NPS is responsible for notifying only owners" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.4», "d/2", some 28⟩, rules := [{ kind := .duty, who := "NPS", what := "publish general notice in local newspapers", cond := ["area has more than 50 owners"], quote := "NPS will publish a general notice in" },
+        { kind := .duty, who := "NPS", what := "make copy of evaluation report available on request", cond := ["area has more than 50 owners"], quote := "copy of the evaluation report is made" },
+        { kind := .permission, who := "NPS", what := "conduct public information meeting", cond := ["public interest warrants or executive requests"], quote := "NPS may conduct a public information meeting" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.4», "d/3", some 29⟩, rules := [{ kind := .duty, who := "NPS", what := "notify appropriate authorities, organizations, and individuals", refs := [⟨UsLaw.Cfr.T36.«s62.3», "", none⟩, ⟨UsLaw.Cfr.T36.«s62.4», "d/3/i", some 30⟩, ⟨UsLaw.Cfr.T36.«s62.4», "d/3/ii", some 31⟩, ⟨UsLaw.Cfr.T36.«s62.4», "d/3/iii", some 32⟩, ⟨UsLaw.Cfr.T36.«s62.4», "d/3/iv", some 33⟩, ⟨UsLaw.Cfr.T36.«s62.4», "d/3/v", some 34⟩, ⟨UsLaw.Cfr.T36.«s62.4», "d/3/vi", some 35⟩], quote := "NPS notifies appropriate authorities, organizations and" },
+        { kind := .duty, who := "NPS", what := "publish notice of proposed action in Federal Register", quote := "Notice of the proposed action is published" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.4», "d/3/i", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.4», "d/3/ii", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.4», "d/3/iii", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.4», "d/3/iv", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.4», "d/3/v", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.4», "d/3/vi", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.4», "d/4", some 36⟩, rules := [{ kind := .right, who := "notified entities", what := "provide comments within 60 days", when := "within 60 days of notice", quote := "All notified entities, including non-owners, have" },
+        { kind := .permission, who := "any party", what := "request reasonable extension of comment period", quote := "Any party may request a reasonable extension" },
+        { kind := .power, who := "Director", what := "grant requests for comment period extension", cond := ["Director determines extension in public interest"], quote := "Director may grant these requests if" },
+        { kind := .duty, who := "NPS", what := "consider all comments received in designation process", quote := "All comments received are considered in the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.4», "d/5", some 37⟩, rules := [{ kind := .duty, who := "private property owner", what := "submit notarized statement to Director to object", cond := ["owner wishes to object to designation"], when := "during 60-day comment period", quote := "must submit a notarized statement to the" },
+        { kind := .duty, who := "NPS", what := "determine extent of objecting owners for multiple parcels", quote := "NPS must determine how much of it" },
+        { kind := .duty, who := "NPS", what := "take into account views of non-listed certifying owner", cond := ["non-listed owner certifies ownership by notarized statement"], quote := "NPS will take into account his or" },
+        { kind := .duty, who := "majority of owners", what := "submit objection to designation for shared single parcel", cond := ["single parcel has multiple fee simple owners"], quote := "objection to designation of that property must" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.4», "d/6", some 38⟩, rules := [{ kind := .duty, who := "NPS", what := "perform second notification procedures without delegation", quote := "are the responsibility of the NPS and" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.4», "e/1", some 40⟩, rules := [{ kind := .duty, who := "NPS", what := "review all documentation", quote := "NPS will review all documentation including" },
+        { kind := .duty, who := "NPS", what := "notify owners land is no longer under consideration", cond := ["area does not meet criteria"], refs := [⟨UsLaw.Cfr.T36.«s62.5», "", none⟩], quote := "NPS will notify the owner(s) in" },
+        { kind := .duty, who := "NPS", what := "publish general notice", cond := ["area does not qualify", "area owned by 50 or more parties"], refs := [⟨UsLaw.Cfr.T36.«s62.4», "d/2", some 28⟩], quote := "NPS will publish a general notice as" },
+        { kind := .duty, who := "NPS", what := "notify authorities, individuals, and organizations in writing", cond := ["area does not meet criteria"], refs := [⟨UsLaw.Cfr.T36.«s62.4», "d/3", some 29⟩], quote := "NPS will notify in writing officials" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.4», "e/2", some 41⟩, rules := [{ kind := .duty, who := "NPS", what := "determine whether private property owners submitted valid objections", cond := ["area meets national significance criteria"], quote := "NPS determines whether any private property owners" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.4», "f", some 42⟩, rules := [{ kind := .duty, who := "NPS", what := "maintain information for environmental analysis under NEPA", cond := ["criteria met but private owners object"], quote := "NPS maintains all this information about the" },
+        { kind := .duty, who := "NPS", what := "provide notice of action to owners and entities", refs := [⟨UsLaw.Cfr.T36.«s62.4», "d/1", some 24⟩, ⟨UsLaw.Cfr.T36.«s62.4», "d/2", some 28⟩, ⟨UsLaw.Cfr.T36.«s62.4», "d/3", some 29⟩], quote := "Notice of this action is provided by" },
+        { kind := .duty, who := "NPS", what := "exclude objecting properties and proceed only if sufficient representation", cond := ["some but not all owners object"], quote := "NPS will exclude the objecting properties and" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.4», "g/1", some 44⟩, rules := [{ kind := .duty, who := "Director", what := "review documentation of area meeting criteria", quote := "Director of the NPS reviews the documentation" },
+        { kind := .duty, who := "Director", what := "submit area information to Advisory Board", cond := ["requirements met and adequate non-objecting portion exists"], quote := "Director submits the information on the area" },
+        { kind := .power, who := "National Park System Advisory Board", what := "recommend whether area qualifies for landmark designation", quote := "board reviews the information and recommends whether" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.4», "g/2", some 45⟩, rules := [{ kind := .duty, who := "NPS", what := "publish notice of Advisory Board meetings 60 days advance", when := "at least 60 days in advance", quote := "provided at least 60 days in advance" },
+        { kind := .duty, who := "NPS", what := "mail copies of meeting notice to consenting owners", quote := "NPS also mails copies of the notice" },
+        { kind := .permission, who := "interested parties", what := "attend meeting and address Advisory Board upon request", quote := "Interested parties may also attend the board" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.4», "h", some 46⟩, rules := [{ kind := .duty, who := "Director", what := "submit Advisory Board recommendation and materials to Secretary", quote := "Director submits the recommendation of the Advisory" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.4», "i", some 47⟩, rules := [{ kind := .power, who := "Secretary", what := "review materials and decide on national natural landmark designation", quote := "Secretary reviews the materials that the Director" },
+        { kind := .effect, who := "area designated by Secretary", what := "added to National Registry of Natural Landmarks", quote := "are added to the National Registry of" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.4», "j", some 48⟩, rules := [{ kind := .duty, who := "Secretary", what := "notify owners in writing of landmark designation", exc := ["area has 50 or more owners"], quote := "Secretary notifies in writing the landmark owner(s)" },
+        { kind := .duty, who := "Secretary", what := "publish general notice in local newspapers for designation", cond := ["area has 50 or more owners"], quote := "general notice of designated areas with 50" },
+        { kind := .duty, who := "Secretary", what := "notify local executive, tribes, governor, congress, and others", quote := "Secretary also notifies the executive of the" },
+        { kind := .duty, who := "NPS", what := "prepare notifications and distribute them", quote := "NPS prepares the notifications and is responsible" },
+        { kind := .duty, who := "NPS", what := "publish notices of new designations in Federal Register", quote := "Notices of new designations are also published" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.4», "k/1", some 50⟩, rules := [{ kind := .permission, who := "NPS", what := "provide requested certificate to owner at no cost", quote := "NPS may provide each owner who so" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.4», "k/2", some 51⟩, rules := [{ kind := .permission, who := "NPS", what := "provide bronze plaque for display without charge", quote := "NPS may also provide without charge a" },
+        { kind := .permission, who := "NPS", what := "help arrange and participate in presentation ceremony", quote := "NPS may help arrange and participate in" },
+        { kind := .effect, who := "acceptance of plaque or certificate", what := "conveys no property interest and relinquishes no rights", quote := "owners give up none of the rights" },
+        { kind := .effect, who := "bronze plaque", what := "remains property of NPS after presentation", quote := "plaque remains the property of NPS" },
+        { kind := .permission, who := "NPS", what := "reclaim bronze plaque upon removal of landmark designation", refs := [⟨UsLaw.Cfr.T36.«s62.8», "", none⟩], quote := "NPS may reclaim the plaque" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 17, some 18, some 19, some 20, some 21, some 22, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 40, some 41, some 42, some 44, some 45, some 46, some 47, some 48, some 50, some 51] }
+
+noncomputable def c_s62_5 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s62.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s62.5», "a/1", some 1⟩, rules := [{ kind := .definition, who := "National significance", what := "area that is best example of characteristic regional feature", quote := "National significance describes an area that is" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.5», "a/2", some 2⟩, rules := [{ kind := .permission, who := "NPS", what := "evaluate only significant segment of large natural feature", quote := "NPS may further evaluate only a significant" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.5», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.5», "b/1", some 4⟩, rules := [{ kind := .effect, who := "Primary criteria", what := "main basis for landmark selection", quote := "Primary criteria for a specific type of" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.5», "b/2", some 5⟩, rules := [{ kind := .effect, who := "Secondary criteria", what := "additional consideration if primary criteria cannot rank similar areas", quote := "Secondary criteria are provided for additional consideration" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s62_6 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s62.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s62.6», "a", some 0⟩, rules := [{ kind := .duty, who := "NPS Field Offices", what := "maintain periodic contacts with landmark owners", quote := "maintain periodic contacts with the owners" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.6», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "prepare annual report to Congress on landmarks", refs := [⟨UsLaw.Usc.T16.«s1a–5», "", none⟩], quote := "prepares an annual report to the Congress" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.6», "c/1", some 3⟩, rules := [{ kind := .duty, who := "NPS or representative", what := "notify landmark owner of pending visit and purpose", quote := "notifies the owner(s) of a national natural landmark" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.6», "c/2", some 4⟩, rules := [{ kind := .prohibition, who := "NPS or representative", what := "enter private or restricted public lands without permission", quote := "will enter onto private property" },
+        { kind := .permission, who := "NPS", what := "monitor landmark condition using existing information without entry", cond := ["required permission has not been granted"], refs := [⟨UsLaw.Cfr.T36.«s62.6», "c/2", some 4⟩], quote := "may monitor landmark condition without entering" },
+        { kind := .duty, who := "NPS", what := "provide owners copies of monitoring reports", quote := "provides owners with copies of monitoring reports" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.6», "d/1", some 6⟩, rules := [{ kind := .duty, who := "NPS Regional Offices", what := "forward findings and recommendations to Washington Office", when := "after completion of landmark monitoring", quote := "forward their findings and recommendations" },
+        { kind := .duty, who := "NPS Washington Office", what := "review regional findings and prepare draft report", quote := "reviews the Regional Office findings and recommendations" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.6», "d/2", some 7⟩, rules := [{ kind := .duty, who := "NPS", what := "provide pertinent portions of draft report to owners", quote := "are provided to the owner(s) or administrator(s)" },
+        { kind := .right, who := "all individuals", what := "provide written comments to NPS on draft report", when := "within 30 days", quote := "have 30 days to provide written comments" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.6», "d/3", some 8⟩, rules := [{ kind := .duty, who := "NPS", what := "review draft comments and prepare final report", quote := "reviews all comments on the draft report" },
+        { kind := .duty, who := "Director", what := "transmit final report to Secretary for Congress", quote := "Director transmits to the Secretary" },
+        { kind := .duty, who := "NPS", what := "provide copy of final report to requesting owners", when := "upon release of final report", quote := "provide a copy of the report" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.6», "e", some 9⟩, rules := [{ kind := .duty, who := "NPS", what := "notify actor and prepare report on mining danger", cond := ["landmark may be irreparably lost by mining"], refs := [⟨UsLaw.Usc.T16.«s1908», "", none⟩], quote := "notifies the person that is conducting the activity" },
+        { kind := .duty, who := "NPS", what := "notify landmark owner in writing of finding", cond := ["landmark may be irreparably lost by mining"], quote := "notifies the owner(s) of the national natural landmark" },
+        { kind := .duty, who := "NPS", what := "submit report and advice request to ACHP", cond := ["landmark may be irreparably lost by mining"], refs := [⟨UsLaw.Usc.T16.«s1908», "", none⟩], quote := "submits to the Advisory Council on Historic Preservation" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.6», "f", some 10⟩, rules := [{ kind := .duty, who := "NPS", what := "provide requested information about Program for assessments", refs := [⟨UsLaw.Usc.T42.«s4321», "", none⟩], quote := "responsible for providing requested information" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s62_7 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s62.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s62.7», "a", some 0⟩, rules := [{ kind := .power, who := "NPS", what := "determine that landmark modifications are necessary", quote := "determines that landmark modifications are necessary" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.7», "b/1", some 2⟩, rules := [{ kind := .effect, who := "enlargement of landmark boundary", what := "permitted only upon three specified justifications", quote := "Three justifications exist for enlarging the boundary" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.7», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "NPS", what := "use designation process in § 62.4(b)-(j)", cond := ["expansion of landmark boundary is appropriate"], refs := [⟨UsLaw.Cfr.T36.«s62.4», "b", some 8⟩, ⟨UsLaw.Cfr.T36.«s62.4», "j", some 48⟩], quote := "will use the designation process outlined" },
+        { kind := .duty, who := "NPS", what := "notify only owners in newly considered portion", cond := ["boundary is expanded"], quote := "only the owners in the newly considered" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.7», "c", some 4⟩, rules := [{ kind := .effect, who := "reduction of landmark boundary", what := "permitted only upon two specified justifications", quote := "Two justifications exist for reducing the boundary" },
+        { kind := .procedure, who := "NPS", what := "use designation removal process outlined in § 62.8", cond := ["reduction in landmark boundary is indicated"], refs := [⟨UsLaw.Cfr.T36.«s62.8», "", none⟩], quote := "designation removal process outlined in § 62.8 is used" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.7», "d", some 5⟩, rules := [{ kind := .duty, who := "NPS and Director", what := "prepare and submit recommended value changes to Board", cond := ["change in description of values is warranted"], quote := "prepares the recommended changes and the Director submits" },
+        { kind := .duty, who := "Advisory Board", what := "review submitted information and make recommendations to Secretary", quote := "reviews the information submitted by the Director" },
+        { kind := .power, who := "Secretary", what := "approve changes in landmark's nationally significant values", quote := "may approve changes in the description" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.7», "e", some 6⟩, rules := [{ kind := .power, who := "Director", what := "approve minor technical boundary corrections and administrative changes | without: review by Board or approval by Secretary", refs := [⟨UsLaw.Cfr.T36.«s62.7», "a", some 0⟩, ⟨UsLaw.Cfr.T36.«s62.7», "b", some 1⟩, ⟨UsLaw.Cfr.T36.«s62.7», "c", some 4⟩, ⟨UsLaw.Cfr.T36.«s62.7», "d", some 5⟩], quote := "may be approved by the Director without a review" },
+        { kind := .definition, who := "minor technical boundary corrections", what := "changes involving less than five percent total area", amt := "< 5%", quote := "defined as those that involve a change in less than five percent" },
+        { kind := .duty, who := "NPS", what := "notify owners of proposed minor technical corrections", refs := [⟨UsLaw.Cfr.T36.«s62.7», "e", some 6⟩], quote := "notifies owners of proposed minor technical boundary corrections" },
+        { kind := .power, who := "NPS", what := "determine whether change is minor or requires § 62.4", refs := [⟨UsLaw.Cfr.T36.«s62.4», "d", some 23⟩, ⟨UsLaw.Cfr.T36.«s62.4», "j", some 48⟩], quote := "determines whether the proposed change is a minor technical correction" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s62_8 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s62.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s62.8», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.8», "a/1/i", some 2⟩, rules := [{ kind := .effect, who := "national natural landmark designation", what := "removed from an area for professional judgment error", exc := ["f"], quote := "error in professional judgment was made" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.8», "a/1/ii", some 3⟩, rules := [{ kind := .effect, who := "national natural landmark designation", what := "removed from an area when values are lost", exc := ["f"], quote := "values which originally qualified it for designation have been lost" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.8», "a/1/iii", some 4⟩, rules := [{ kind := .effect, who := "national natural landmark designation", what := "removed when designation procedures failed prejudicially", exc := ["f"], quote := "designation procedures were not followed because of prejudicial failure" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.8», "a/2", some 5⟩, rules := [{ kind := .right, who := "affected owner", what := "submit request to Director for removal of designation", quote := "may initiate the removal by submitting to the Director" },
+        { kind := .definition, who := "prejudicial procedural error", what := "error reasonably considered to affect outcome of designation", quote := "reasonably may be considered to have affected the outcome" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.8», "a/3", some 6⟩, rules := [{ kind := .duty, who := "NPS", what := "notify requester whether documentation is sufficient", when := "within 60 days of receiving request", quote := "within 60 days of receiving a removal request" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.8», "b", some 7⟩, rules := [{ kind := .duty, who := "NPS", what := "review removal grounds and determine if designation merited", refs := [⟨UsLaw.Cfr.T36.«s62.4», "c", some 16⟩], quote := "reviews the information outlining the grounds for removal" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.8», "c", some 8⟩, rules := [{ kind := .duty, who := "NPS", what := "notify owner and interested parties of proposed removal", refs := [⟨UsLaw.Cfr.T36.«s62.4», "d/1", some 24⟩, ⟨UsLaw.Cfr.T36.«s62.4», "d/3", some 29⟩], quote := "notifies the owner(s) and other interested parties" },
+        { kind := .duty, who := "NPS", what := "publish notice of proposed removal in Federal Register", quote := "Notice of the proposed removal is also published" },
+        { kind := .right, who := "notified individuals", what := "comment on proposed removal", when := "within 60 days of date of notice", quote := "comment within 60 days of the date" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.8», "d/1", some 10⟩, rules := [{ kind := .duty, who := "Director", what := "review removal info and submit recommendation to Board", cond := ["Director confirms findings"], quote := "submits a recommendation for removal to the National Park System Advisory Board" },
+        { kind := .duty, who := "Advisory Board", what := "review info and recommend removal or retention", quote := "reviews the submitted information and recommends the removal" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.8», "d/2", some 11⟩, rules := [{ kind := .duty, who := "Director", what := "submit Board and Director recommendations to Secretary", quote := "submitted by the Director to the Secretary" },
+        { kind := .power, who := "Secretary", what := "direct removal of landmark from National Registry", cond := ["Secretary concurs"], quote := "directs the removal of the landmark" },
+        { kind := .effect, who := "area withdrawn solely for procedural error", what := "continues to meet criteria for national significance", refs := [⟨UsLaw.Cfr.T36.«s62.8», "a/1/iii", some 4⟩], quote := "continues to meet the criteria for national significance" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.8», "e", some 12⟩, rules := [{ kind := .duty, who := "Secretary", what := "notify owner and officials upon removing landmark", refs := [⟨UsLaw.Cfr.T36.«s62.4», "d/1", some 24⟩, ⟨UsLaw.Cfr.T36.«s62.4», "d/3", some 29⟩], quote := "Secretary will notify the national natural landmark owner(s)" },
+        { kind := .duty, who := "NPS", what := "prepare and distribute notices and publish in FR", quote := "responsible for preparing and distributing the written notices" },
+        { kind := .permission, who := "NPS", what := "reclaim natural landmark plaque", when := "landmark is removed from Registry", quote := "may reclaim the natural landmark plaque" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.8», "f/1", some 14⟩, rules := [{ kind := .duty, who := "NPS", what := "notify owners of previously designated landmarks of removal option", quote := "will notify owners of national natural landmarks designated before" },
+        { kind := .effect, who := "national natural landmark designation", what := "retained if owner does not respond within 90 days", quote := "designations of their properties will be retained" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.8», "f/2", some 15⟩, rules := [{ kind := .power, who := "NPS", what := "determine whether remaining acreage demonstrates features", cond := ["only some owners request removal"], quote := "determines whether, after removal of these portions, a sufficient acreage" },
+        { kind := .effect, who := "landmark boundary or entire designation", what := "adjusted to remove objecting owners or removed entirely", refs := [⟨UsLaw.Cfr.T36.«s62.8», "f/2", some 15⟩], quote := "boundaries of the national natural landmark are adjusted" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.8», "f/3", some 16⟩, rules := [{ kind := .duty, who := "Director", what := "present removal and boundary adjustments to Advisory Board", quote := "must be presented by the Director to the National Park System Advisory Board" },
+        { kind := .power, who := "Secretary", what := "formally remove landmark from registry or adjust boundary", quote := "formally removes a national natural landmark from the national registry" },
+        { kind := .permission, who := "NPS", what := "reconsider removed area for designation under these regulations", cond := ["ownership or other circumstances change"], quote := "may be reconsidered for designation under these regulations" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 14, some 15, some 16] }
+
+noncomputable def c_s62_9 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s62.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s62.9», "a", some 0⟩, rules := [{ kind := .permission, who := "NPS", what := "enter into agreements to administer Landmarks Program", quote := "may enter into contracts, memoranda of agreement" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.9», "b", some 1⟩, rules := [{ kind := .permission, who := "NPS", what := "conduct educational and scientific activities to disseminate information", quote := "may conduct educational and scientific activities" },
+        { kind := .power, who := "NPS", what := "restrict information dissemination on fragile or sensitive areas", cond := ["release may endanger or harm resources"], quote := "may be restricted when release of the information may endanger" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.9», "c", some 2⟩, rules := [{ kind := .duty, who := "representative of NPS", what := "follow this part in program activities", quote := "required to follow this part" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.9», "d", some 3⟩, rules := [{ kind := .other, who := "NPS", what := "make available further program guidance documents", quote := "may be found in other program documents" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s62.9», "e", some 4⟩, rules := [{ kind := .right, who := "any person", what := "insist NPS take into account all part provisions", quote := "has the right to insist that NPS take into account" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s63_1 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s63.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s63.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "regulations", what := "assist Federal agencies in evaluating property eligibility", quote := "developed to assist Federal agencies in identifying" }] }],
+    worded := [some 0] }
+
+noncomputable def c_s63_2 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s63.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s63.2», "", none⟩, rules := [{ kind := .duty, who := "Department of the Interior", what := "respond to documented eligibility request within 45 days", when := "within 45 days of receipt", refs := [⟨UsLaw.Cfr.T36.«s63.2», "a", some 0⟩, ⟨UsLaw.Cfr.T36.«s63.2», "b", some 5⟩, ⟨UsLaw.Cfr.T36.«s63.2», "c", some 6⟩, ⟨UsLaw.Cfr.T36.«s63.2», "d", some 7⟩, ⟨UsLaw.Cfr.T36.«s63.2», "e", some 8⟩], quote := "will respond within 45 days of receipt" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s63.2», "a", some 0⟩, rules := [{ kind := .duty, who := "Federal agency", what := "consult State Historic Preservation Officer to identify properties", refs := [⟨UsLaw.Cfr.T36.«s63.2», "a/1", some 1⟩, ⟨UsLaw.Cfr.T36.«s63.2», "a/2", some 2⟩, ⟨UsLaw.Cfr.T36.«s63.2», "a/3", some 3⟩, ⟨UsLaw.Cfr.T36.«s63.2», "a/4", some 4⟩], quote := "agency shall consult the State Historic Preservation Officer" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s63.2», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s63.2», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s63.2», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s63.2», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s63.2», "b", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s63.2», "c", some 6⟩, rules := [{ kind := .duty, who := "Federal agency", what := "apply National Register Criteria in consultation with SHPO", refs := [⟨UsLaw.Cfr.T36.«s60.6», "", none⟩], quote := "shall, in consultation with the State Historic Preservation Officer, apply" },
+        { kind := .procedure, who := "Federal agency", what := "follow procedures in § 63.3", cond := ["property appears to meet Criteria and SHPO agrees"], refs := [⟨UsLaw.Cfr.T36.«s63.3», "", none⟩], quote := "should follow the procedures in § 63.3" },
+        { kind := .duty, who := "Federal agency", what := "complete procedures in § 63.3(d)", cond := ["there is a question whether Criteria met"], quote := "agency shall complete the procedures in § 63.3(d)" },
+        { kind := .duty, who := "Department of the Interior", what := "provide advice and bring public information to agency", quote := "will provide general and specific advice" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s63.2», "d", some 7⟩, rules := [{ kind := .duty, who := "Federal agency", what := "submit letter of request for eligibility to Keeper", refs := [⟨UsLaw.Cfr.T36.«s63.3», "", none⟩], quote := "agency shall submit a letter of request" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s63.2», "e", some 8⟩, rules := [{ kind := .duty, who := "Keeper of the National Register", what := "respond in writing to request within 45 days", when := "within 45 days of receipt", refs := [⟨UsLaw.Cfr.T36.«s63.2», "d", some 7⟩], quote := "will respond in writing to the agency's request within 45 days" },
+        { kind := .duty, who := "Keeper of the National Register", what := "provide request copy to SHPO and ask opinion", cond := ["SHPO opinion not included with request"], quote := "will provide to the State Historic Preservation Officer a copy" },
+        { kind := .procedure, who := "Keeper of the National Register", what := "proceed without SHPO opinion", cond := ["SHPO response not received within three weeks"], when := "within three weeks", quote := "will proceed with the determination" },
+        { kind := .duty, who := "Keeper of the National Register", what := "advise agency in writing of needed additional information", cond := ["submitted documentation not sufficient"], quote := "will advise the agency in writing of the additional information" },
+        { kind := .duty, who := "Keeper of the National Register", what := "respond within 45 days of receiving requested documentation", when := "within 45 days of receipt", quote := "respond to the agency's request within 45 days of receipt" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s63_3 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s63.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s63.3», "", none⟩, rules := [{ kind := .duty, who := "Federal agency or SHPO", what := "forward agreement letter and SHPO statement to Keeper", cond := ["agency and SHPO agree property meets Criteria"], refs := [⟨UsLaw.Cfr.T36.«s63.2», "c", some 6⟩], quote := "shall forward to the Keeper of the National Register" },
+        { kind := .duty, who := "Keeper of the National Register", what := "give written notice of determination within 10 days", when := "within 10 working days of receipt", quote := "shall give written notice of his determination" },
+        { kind := .duty, who := "Keeper of the National Register", what := "inform agency and SHPO and recommend § 63.2 process", cond := ["property not accurately identified and evaluated"], when := "within 10 working days", refs := [⟨UsLaw.Cfr.T36.«s63.2», "", none⟩], quote := "will inform the agency and the State Historic Preservation Officer" },
+        { kind := .permission, who := "Federal agency or Keeper", what := "consider property eligible to obtain ACHP comments", quote := "may consider the property eligible for the purpose" },
+        { kind := .duty, who := "agency and SHPO", what := "keep documentation on eligible properties on file", quote := "Documentation concerning properties determined eligible for the National Register shall be kept on file" }] }],
+    worded := [none] }
+
+noncomputable def c_s63_4 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s63.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s63.4», "a", some 0⟩, rules := [{ kind := .duty, who := "Keeper of the National Register", what := "make eligibility determinations before returning nominations", cond := ["sufficient information exists to establish significance and eligibility"], quote := "Keeper of the National Register will" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s63.4», "b", some 1⟩, rules := [{ kind := .effect, who := "property or district removed for procedural deficiencies", what := "considered eligible for National Register inclusion", quote := "automatically be considered eligible for inclusion" },
+        { kind := .duty, who := "Keeper of the National Register", what := "publish eligibility of removed properties in Federal Register", quote := "will be published as such" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s63.4», "c", some 2⟩, rules := [{ kind := .power, who := "Keeper of the National Register", what := "determine properties eligible for National Register listing", cond := ["necessary to protect historic resources", "consultation held"], quote := "may determine properties to be eligible" },
+        { kind := .duty, who := "Keeper of the National Register", what := "publish determinations in Federal Register", when := "after investigation and onsite inspection", quote := "shall publish such determinations in the" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s63_5 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s63.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s63.5», "", none⟩, rules := [{ kind := .duty, who := "Keeper of the National Register", what := "publish public notice in Federal Register", when := "at regular intervals and cumulative annual edition", refs := [⟨UsLaw.Cfr.T36.«s63.3», "", none⟩], quote := "public notice of properties determined eligible" }] }],
+    worded := [none] }
+
+noncomputable def c_s63_6 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s63.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s63.6», "", none⟩, rules := [{ kind := .duty, who := "Keeper of the National Register", what := "conduct annual review of eligible property conditions", quote := "will conduct an annual review of" },
+        { kind := .duty, who := "Keeper of the National Register", what := "obtain eligible property decisions from Advisory Council", quote := "will obtain from the Advisory Council" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s63.6», "a", some 0⟩, rules := [{ kind := .duty, who := "Keeper of the National Register", what := "request Federal agency nominate property within six months", cond := ["agency owns or controls property", "no nomination provision in MOA", "retains characteristics"], quote := "will request the Federal agency to" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s63.6», "b", some 1⟩, rules := [{ kind := .duty, who := "Keeper of the National Register", what := "request State Historic Preservation Office nominate property within six months", cond := ["property not under Federal jurisdiction", "no nomination provision in MOA", "retains characteristics"], quote := "will request that the State Historic" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s63.6», "c", some 2⟩, rules := [{ kind := .duty, who := "Keeper of the National Register", what := "inform SHPO and agency and remove property from eligible list", cond := ["property lost characteristics making it eligible"], quote := "will inform the State Historic Preservation" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s64_1 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s64.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s64.1», "", none⟩, rules := [{ kind := .purpose, who := "Bureau of Outdoor Recreation", what := "prescribe funding policies for converting abandoned railroad rights-of-way", quote := "purpose of these guidelines is to" }] }],
+    worded := [none] }
+
+noncomputable def c_s64_10 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s64.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s64.10», "", none⟩, rules := [{ kind := .permission, who := "State or local applicant", what := "provide matching share through cash or in-kind contributions", quote := "matching share may consist of cash" }] }],
+    worded := [none] }
+
+noncomputable def c_s64_11 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s64.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s64.11», "", none⟩, rules := [{ kind := .duty, who := "State or local applicant", what := "insure project is completed to Bureau standards with reasonable promptness", quote := "shall be responsible for insuring the project" },
+        { kind := .power, who := "Bureau of Outdoor Recreation", what := "terminate financial assistance", cond := ["satisfactory progress has not been maintained"], quote := "Financial assistance may be terminated upon determination" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.11», "a", some 0⟩, rules := [{ kind := .duty, who := "State or local applicant", what := "conform all acquisitions to Pub. L. 91-646 and manual", refs := [⟨UsLaw.Cfr.T36.«s64.11», "a/1", some 1⟩], quote := "All acquisition must conform to" },
+        { kind := .duty, who := "State or local applicant", what := "appraise real property before negotiations and provide just compensation statement", when := "before the initiation of negotiations", quote := "Real property must be appraised before" },
+        { kind := .prohibition, who := "State or local applicant", what := "set just compensation below approved appraisal fair market value", quote := "In no event can the amount" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.11», "a/1", some 1⟩, rules := [{ kind := .duty, who := "State or local applicant", what := "secure at least one appraisal by qualified appraiser per parcel", quote := "should secure at least one appraisal" },
+        { kind := .duty, who := "State or local applicant", what := "follow appraisal standards consistent with Uniform Appraisal Standards and manual", quote := "Standards for appraisals shall be consistent" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.11», "a/2", some 2⟩, rules := [{ kind := .duty, who := "State or local applicant", what := "have appraisal reviewed and approved by qualified appraiser", when := "prior to the initiation of negotiations", quote := "appraisal will be reviewed and approved" },
+        { kind := .power, who := "Bureau of Outdoor Recreation", what := "review all appraisal documentation prior to or after acquisition", quote := "reserves the right to review all" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.11», "a/3", some 3⟩, rules := [{ kind := .duty, who := "State or local applicant", what := "keep acquisition documentation available for examination", quote := "must be kept available for examination" },
+        { kind := .duty, who := "State or local applicant", what := "retain and make records available for three years after final payment", when := "three years after final payment", quote := "All such records shall be retained" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.11», "b", some 4⟩, rules := [{ kind := .permission, who := "State or local applicant", what := "accomplish development work by contract or by force account", quote := "Development work may be accomplished by" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.11», "b/1", some 5⟩, rules := [{ kind := .duty, who := "State or local agency", what := "base force account labor costs on approved payrolls", quote := "Labor costs charged to a project" },
+        { kind := .duty, who := "State or local agency", what := "support payrolls with time and attendance or equivalent records", quote := "Payrolls must be supported by time" },
+        { kind := .duty, who := "State or local agency", what := "support split-objective salaries and wages with time distribution records", quote := "Salaries and wages of employee chargeable" },
+        { kind := .permission, who := "participant", what := "charge owned equipment costs based on participant-developed rate", quote := "Costs for equipment owned by the participant" },
+        { kind := .duty, who := "participant", what := "charge other costs as outlined in Circular A-102 and manual", quote := "Other costs such as material costs" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.11», "b/2", some 6⟩, rules := [{ kind := .duty, who := "State or local applicant", what := "require competitive open bidding for contracts exceeding $10,000", amt := "> $10,000", quote := "Competitive open bidding shall be required" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.11», "b/2/ii", some 8⟩, rules := [{ kind := .duty, who := "recipient, contractor, subgrantee", what := "include Executive Order 11246 compliance provision in construction contracts", cond := ["contract value exceeds $10,000"], amt := "> $10,000", quote := "All construction contracts awarded by recipients" },
+        { kind := .duty, who := "recipient, contractor, subgrantee", what := "follow equal employment contract compliance requirements for plan areas", quote := "Equal employment contract compliance requirements" },
+        { kind := .duty, who := "State or local applicant", what := "comply with procurement standards in Attachment O of Circular A-102", quote := "applicant will comply with all other" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.11», "b/3/i", some 11⟩, rules := [{ kind := .duty, who := "applicant", what := "provide all engineering services necessary for design and construction", quote := "Providing all engineering services necessary" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.11», "b/3/ii", some 12⟩, rules := [{ kind := .duty, who := "applicant", what := "provide internal technical review of construction plans and specifications", quote := "Providing an internal technical review" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.11», "b/3/iii", some 13⟩, rules := [{ kind := .duty, who := "applicant", what := "insure construction plans and specifications meet State health and safety standards", quote := "Insuring that construction plans and" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.11», "b/3/iv", some 14⟩, rules := [{ kind := .power, who := "Bureau of Outdoor Recreation", what := "require submission of plans and specifications prior to project approval", when := "prior to project approval", quote := "reserves the right to require the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.11», "b/3/v", some 15⟩, rules := [{ kind := .duty, who := "participant", what := "retain construction plans, specifications, contracts, and change orders", when := "three years after final payment", quote := "All construction plans, specifications, contracts, and" },
+        { kind := .duty, who := "applicant", what := "design all facilities to comply with handicapped accessibility specifications", quote := "All facilities developed will be designed" },
+        { kind := .duty, who := "applicant", what := "conduct inspections to insure contractor compliance with accessibility specifications", quote := "responsible for conducting inspections to insure" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s64_12 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s64.12»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s64.12», "", none⟩, rules := [{ kind := .duty, who := "grantee", what := "maintain financial management systems meeting OMB Circular A-102 Attachment G standards", quote := "Financial Management Systems shall meet the" }] }],
+    worded := [none] }
+
+noncomputable def c_s64_13 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s64.13»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s64.13», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.13», "a", some 0⟩, rules := [{ kind := .duty, who := "grantee", what := "submit quarterly performance reports presenting status of project scope work", when := "quarterly", quote := "status of the work required under" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.13», "b", some 1⟩, rules := [{ kind := .duty, who := "grantee", what := "submit quarterly performance reports presenting delays and expected impact", when := "quarterly", quote := "Other pertinent information including, when appropriate" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s64_14 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s64.14»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s64.14», "", none⟩, rules := [{ kind := .duty, who := "Bureau of Outdoor Recreation", what := "conduct final inspection of State and local projects before final payment", when := "prior to final payment of Federal funds", quote := "All State and local projects will" },
+        { kind := .permission, who := "Bureau of Outdoor Recreation", what := "conduct progress inspections as deemed necessary", quote := "Progress inspections will be conducted as" },
+        { kind := .permission, who := "Bureau Regional Office", what := "conduct preapproval inspections prior to project selection", when := "prior to project selection", quote := "Preapproval inspections will also be conducted" }] }],
+    worded := [none] }
+
+noncomputable def c_s64_15 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s64.15»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s64.15», "", none⟩, rules := [{ kind := .effect, who := "applicant", what := "payment made by Treasury check reimbursement or Treasury check advance", quote := "Payments to applicants will either be" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.15», "a", some 0⟩, rules := [{ kind := .duty, who := "grantee", what := "submit reimbursement requests using standard form not more frequently than monthly", when := "not more frequently than monthly", quote := "Requests for reimbursement shall be submitted" },
+        { kind := .duty, who := "grantee", what := "submit reimbursement request in original and three copies to Regional Office", quote := "submitted by the grantee in an" },
+        { kind := .duty, who := "Regional Office", what := "forward original and two copies of reimbursement request to Washington", quote := "Regions will forward to the Division" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.15», "b", some 1⟩, rules := [{ kind := .duty, who := "grantee", what := "submit advance requests using standard form", quote := "standard form for all requests for" },
+        { kind := .effect, who := "grantee", what := "advance is payment made upon request or predetermined schedule", quote := "advance by Treasury check is a" },
+        { kind := .duty, who := "Bureau of Outdoor Recreation", what := "limit advances to minimum actual cash requirements for one month", amt := "<= 1 month cash requirements", quote := "Advances shall be limited to one" },
+        { kind := .duty, who := "grantee", what := "submit advance request in original and three copies to Regional Office", quote := "request for advance shall be submitted" },
+        { kind := .duty, who := "Regional Office", what := "forward original and two copies of advance request to Washington", quote := "Region will forward to the Division" },
+        { kind := .duty, who := "grantee", what := "submit monthly construction outlay report showing expenditures from advanced funds", when := "monthly", quote := "Grantees must submit an “Outlay Report" },
+        { kind := .duty, who := "Bureau of Outdoor Recreation", what := "use accepted expenditure reports to liquidate obligations and reduce advance", quote := "reports shall be used as the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.15», "c", some 2⟩, rules := [{ kind := .duty, who := "grantee", what := "submit original and three copies of cash report within 15 days post-quarter", cond := ["funds are advanced with Treasury checks"], when := "within 15 working days post-quarter", quote := "Grantees shall submit the original and" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s64_16 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s64.16»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s64.16», "a", some 0⟩, rules := [{ kind := .duty, who := "grantee", what := "retain grant records for three years after final payment", exc := ["audit findings have not been resolved"], when := "three years after final payment", quote := "shall be retained for a period" },
+        { kind := .duty, who := "grantee", what := "retain grant records beyond three years until audit findings are resolved", cond := ["audit findings have not been resolved"], quote := "shall be retained beyond the three-year" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.16», "b", some 1⟩, rules := [{ kind := .right, who := "Secretary of the Interior, Comptroller General", what := "access project books, documents, papers, and records for audit", quote := "shall have access to any books" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s1211_540 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1211.540»,
+noncomputable def c_s64_17 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s64.17»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.540», "", none⟩, rules := [{ kind := .prohibition, who := "recipient", what := "not indicate sex preference in employment advertising", exc := ["sex is bona fide occupational qualification"], quote := "A recipient shall not in any advertising" }] }],
+      { loc := ⟨UsLaw.Cfr.T36.«s64.17», "", none⟩, rules := [{ kind := .procedure, who := "Bureau of Outdoor Recreation, grantee", what := "follow manual chapter 675.8 for project termination and settlement", quote := "Project Termination and Settlement Procedures will" }] }],
     worded := [none] }
 
-noncomputable def c_s1211_545 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1211.545»,
+noncomputable def c_s64_18 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s64.18»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.545», "a", some 0⟩, rules := [{ kind := .prohibition, who := "recipient", what := "not make pre-employment inquiry as to applicant's marital status", quote := "A recipient shall not make pre-employment" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.545», "b", some 1⟩, rules := [{ kind := .permission, who := "recipient", what := "make pre-employment sex inquiry if asked equally and nondiscriminatorily", quote := "A recipient may make pre-employment inquiry" }] }],
+      { loc := ⟨UsLaw.Cfr.T36.«s64.18», "", none⟩, rules := [{ kind := .duty, who := "State or local government", what := "keep acquired or developed property available to public for recreation/conservation", quote := "will be available to the general" },
+        { kind := .duty, who := "acquiring agency", what := "place restriction in legal title precluding non-recreation/conservation conversion without approval", quote := "acquiring agency will cause to have" },
+        { kind := .prohibition, who := "Secretary of the Interior", what := "permit conversion precluding future reactivation of rail transportation", quote := "Secretary shall not permit conversion to" }] }],
+    worded := [none] }
+
+noncomputable def c_s64_2 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s64.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s64.2», "a", some 0⟩, rules := [{ kind := .definition, who := "Abandoned Railroad Rights-of-Way", what := "real property common carrier ceased or will cease operating on", quote := "An abandoned railroad right-of-way is" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.2», "b", some 1⟩, rules := [{ kind := .definition, who := "Project Applicant", what := "Federal, State, or local governmental agencies", quote := "Project Applicant. Federal, State, or" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s1211_550 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1211.550»,
+noncomputable def c_s64_3 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s64.3»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.550», "", none⟩, rules := [{ kind := .permission, who := "recipient", what := "take action otherwise prohibited where sex is bona fide qualification", refs := [⟨UsLaw.Cfr.T36.«s1211.500», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.550», "", none⟩], quote := "A recipient may take action otherwise" },
-        { kind := .prohibition, who := "recipient", what := "not base bona fide qualification action on stereotypes or preferences", quote := "A recipient shall not take action pursuant" },
-        { kind := .permission, who := "recipient", what := "consider employee's sex for single-sex locker room or toilet facility", quote := "nothing contained in this section shall prevent" }] }],
+      { loc := ⟨UsLaw.Cfr.T36.«s64.3», "", none⟩, rules := [{ kind := .duty, who := "Bureau of Outdoor Recreation", what := "provide financial assistance in accordance with section 809(b)(2)-(3)", quote := "responsible for providing financial assistance in" }] }],
     worded := [none] }
 
-noncomputable def c_s1211_600 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1211.600»,
+noncomputable def c_s64_4 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s64.4»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.600», "", none⟩, rules := [{ kind := .duty, who := "Federal agency awarding Federal financial assistance", what := "publish notice of Title IX covered programs in Federal Register", when := "within 60 days of September 29, 2000", quote := "Each Federal agency that awards Federal financial assistance shall publish in the Federal Register a notice of the programs covered" },
-        { kind := .duty, who := "Federal agency awarding Federal financial assistance", what := "periodically republish notice to reflect changes in covered programs", quote := "Each such Federal agency shall periodically" },
-        { kind := .duty, who := "Federal agency office enforcing Title IX", what := "make copies of notice available upon request", quote := "Copies of this notice also shall be" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T36.«s64.4», "a", some 0⟩, rules := [{ kind := .duty, who := "Bureau of Outdoor Recreation", what := "provide funding assistance to State and local entities", amt := "not more than 90 percent", quote := "assistance authorized by section 809(b)(2) shall" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.4», "b", some 1⟩, rules := [{ kind := .duty, who := "Bureau of Outdoor Recreation", what := "make allocations to Federal agencies to acquire rights-of-way", amt := "up to purchase price plus incidental expenses", quote := "Allocations authorized by section 809(b)(3) shall" }] }],
+    worded := [some 0, some 1] }
 
-noncomputable def c_s1211_605 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1211.605»,
+noncomputable def c_s64_5 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s64.5»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.605», "a", some 0⟩, rules := [{ kind := .duty, who := "designated agency official", what := "seek recipient cooperation and provide compliance assistance", quote := "designated agency official shall to the fullest" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.605», "b", some 1⟩, rules := [{ kind := .duty, who := "each recipient", what := "keep records and submit timely compliance reports", quote := "Each recipient shall keep such records" },
-        { kind := .duty, who := "other recipient", what := "submit compliance reports to primary recipient", cond := ["primary recipient extends assistance to other recipient"], quote := "such other recipient shall also submit" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.605», "c", some 2⟩, rules := [{ kind := .duty, who := "each recipient", what := "permit access during normal business hours to information", quote := "Each recipient shall permit access" },
-        { kind := .duty, who := "recipient", what := "certify other entity failure and describe efforts", cond := ["required information in exclusive possession of another"], quote := "the recipient shall so certify" },
-        { kind := .prohibition, who := "recipient", what := "assert privacy or confidentiality to bar compliance evaluation", quote := "Asserted considerations of privacy or confidentiality" },
-        { kind := .prohibition, who := "agency", what := "disclose confidential information", exc := ["formal enforcement proceedings or required by law"], quote := "shall not be disclosed except" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.605», "d", some 3⟩, rules := [{ kind := .duty, who := "each recipient", what := "make Title IX information available to participants", quote := "Each recipient shall make available" }] }],
+      { loc := ⟨UsLaw.Cfr.T36.«s64.5», "a", some 0⟩, rules := [{ kind := .effect, who := "abandoned railroad projects", what := "be for recreation or conservation and sponsored by authorized applicant", quote := "Abandoned railroad projects will be for" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.5», "a/1", some 1⟩, rules := [{ kind := .effect, who := "eligible project elements", what := "include fee acquisition, long term leases, and easements", amt := "not less than 25 years", quote := "acquisition of fee or less than" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.5», "a/2", some 2⟩, rules := [{ kind := .effect, who := "eligible project elements", what := "include development of facilities necessary for public use", quote := "development of facilities which are necessary" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.5», "b", some 3⟩, rules := [{ kind := .effect, who := "Federal allocations", what := "be made for acquisition of lands in existing areas", cond := ["authorized by law and land usable"], quote := "Allocations made to Federal agencies will" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.5», "c", some 4⟩, rules := [{ kind := .duty, who := "project applicants", what := "propose projects in accord with State comprehensive outdoor recreation plan", quote := "shall be in accordance with the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s64_6 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s64.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s64.6», "", none⟩, rules := [{ kind := .duty, who := "State and local grant applicants", what := "comply with circulars A-95, FMC 74-4, and A-102", quote := "applying for grants under this program" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.6», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "submit preapplication to screen and select projects", quote := "preapplication will be used to initially" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.6», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "include Standard Form 424 in preapplication", quote := "Standard Form 424 (may be" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.6», "a/2", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "include map showing property location and relation to surroundings", quote := "map showing the location of the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.6», "a/3", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "include program narrative statement in preapplication", quote := "program narrative statement" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.6», "a/3/i", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "include narrative with acres and property interest and abandonment notice", quote := "number of acres and real property" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.6», "a/3/ii", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "include narrative with planned recreational or conservation use and development", quote := "type of recreational/conservation use planned" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.6», "a/3/iii", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "include statement indicating estimated acquisition and development costs separately", quote := "statement indicating separately the estimated acquisition" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.6», "a/3/iv", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "include time schedule for completing acquisition and development", quote := "time schedule for completing the acquisition" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.6», "a/3/v", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "include brief discussion of how project embodies selection criteria", refs := [⟨UsLaw.Cfr.T36.«s64.8», "", none⟩], quote := "brief discussion of how the project" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.6», "a/4", some 9⟩, rules := [{ kind := .duty, who := "applicant", what := "indicate known problems in obtaining clear title", quote := "Indicate any known problems that will" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.6», "a/5", some 10⟩, rules := [{ kind := .permission, who := "applicant", what := "provide alternative plan indicating viable segment funded at lower amount", quote := "applicants are encouraged to provide an" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.6», "b", some 11⟩, rules := [{ kind := .duty, who := "selected applicant", what := "submit standard application from Attachment M of OMB Circular A-102", quote := "applicant shall submit the standard application" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.6», "b/1", some 12⟩, rules := [{ kind := .duty, who := "applicant", what := "obtain and include State and areawide clearinghouse comments", quote := "applicant will obtain and include in" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.6», "b/2", some 13⟩, rules := [{ kind := .duty, who := "Bureau of Outdoor Recreation", what := "review environmental information and determine need for EIS", quote := "Bureau of Outdoor Recreation will review" },
+        { kind := .duty, who := "applicant", what := "provide additional environmental information when necessary", cond := ["additional information required to assess impact"], quote := "applicant will provide additional information from" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.6», "b/3", some 14⟩, rules := [{ kind := .duty, who := "applicant", what := "provide SHPO proposal and allow 30 days to comment", amt := "30 days", quote := "provide the State's Historic Preservation Officer" },
+        { kind := .duty, who := "applicant", what := "include comments of SHPO with application", quote := "comments of the SHPO will be" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.6», "b/4", some 15⟩, rules := [{ kind := .duty, who := "applicant", what := "purchase flood insurance for improvements in identified flood plain", quote := "Applicants will be required to purchase" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.6», "b/5", some 16⟩, rules := [{ kind := .duty, who := "applicant", what := "include evidence that permit action has been initiated", cond := ["project requires Corps of Engineers permit"], quote := "applicants will include evidence in the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.6», "b/6", some 17⟩, rules := [{ kind := .duty, who := "applicant", what := "indicate any known project conflict with Endangered Species Act", refs := [⟨UsLaw.Cfr.T36.«s64.6», "b/6", some 17⟩], quote := "indicate any known project conflict with" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.6», "b/7", some 18⟩, rules := [{ kind := .duty, who := "applicant", what := "include maps, site plans, cost breakdowns, and acquisition schedules", quote := "Each application will include copies of" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.6», "b/8", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.6», "b/8/i", some 20⟩, rules := [{ kind := .duty, who := "applicant", what := "provide type of recreation or conservation activity intended", quote := "type of recreation/conservation activity intended for" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.6», "b/8/ii", some 21⟩, rules := [{ kind := .duty, who := "applicant", what := "provide completion schedule and plans for operation and maintenance", quote := "time schedule for completing the project" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.6», "b/8/iii", some 22⟩, rules := [{ kind := .duty, who := "applicant", what := "provide brief discussion of how project embodies selection criteria", refs := [⟨UsLaw.Cfr.T36.«s64.8», "", none⟩], quote := "brief discussion of how the project embodies" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.6», "c", some 23⟩, rules := [{ kind := .duty, who := "Federal agency", what := "include specified minimum information in proposal", quote := "Each proposal should include the following" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.6», "c/1", some 24⟩, rules := [{ kind := .duty, who := "Federal agency", what := "identify and describe property proposed for acquisition", quote := "Identification and description of the property" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.6», "c/2", some 25⟩, rules := [{ kind := .duty, who := "Federal agency", what := "state planned use and relationship to currently administered land", quote := "statement indicating the recreational and/or conservation" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.6», "c/3", some 26⟩, rules := [{ kind := .duty, who := "Federal agency", what := "include map showing location relative to currently administered land", quote := "map showing the location of the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.6», "c/4", some 27⟩, rules := [{ kind := .duty, who := "Federal agency", what := "specify real property interest proposed for acquisition", quote := "real property interest proposed for acquisition" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.6», "c/5", some 28⟩, rules := [{ kind := .duty, who := "Federal agency", what := "include environmental assessment of acquisition and subsequent development", quote := "environmental assessment of the acquisition and" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.6», "c/6", some 29⟩, rules := [{ kind := .duty, who := "Federal agency", what := "cite statutory authority and discuss accord with authority", quote := "citation of the statutory or other" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.6», "c/7", some 30⟩, rules := [{ kind := .duty, who := "Federal agency", what := "summarize requested funds and estimated land and incidental costs", quote := "funds being requested for the project" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.6», "c/8", some 31⟩, rules := [{ kind := .duty, who := "Federal agency", what := "discuss how acquisition and development embody selection criteria", refs := [⟨UsLaw.Cfr.T36.«s64.8», "", none⟩], quote := "discussion of how acquisition of the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.6», "d/1", some 33⟩, rules := [{ kind := .duty, who := "applicant", what := "submit project proposals to Bureau Regional Office", quote := "shall be submitted to the appropriate" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.6», "d/2", some 34⟩, rules := [{ kind := .duty, who := "Bureau of Outdoor Recreation", what := "consider projects for funding quarterly until funds are obligated", quote := "Projects will be considered for funding" },
+        { kind := .prohibition, who := "Bureau of Outdoor Recreation", what := "accept projects once all funds have been obligated", exc := ["additional appropriations become available"], quote := "projects will not be accepted until" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 33, some 34] }
+
+noncomputable def c_s64_7 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s64.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s64.7», "a", some 0⟩, rules := [{ kind := .duty, who := "Bureau of Outdoor Recreation Regional Office", what := "review preapplications and Federal proposals for completeness and eligibility", quote := "Regional Office will review all preapplications" },
+        { kind := .duty, who := "Bureau of Outdoor Recreation Regional Office", what := "submit eligible preapplications and proposals to Washington Office", quote := "will be submitted to the Washington" },
+        { kind := .duty, who := "Bureau of Outdoor Recreation Regional Office", what := "submit information copy to State Liaison Officer", quote := "information copy of each project preapplication" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.7», "b", some 1⟩, rules := [{ kind := .duty, who := "Washington Office of the Bureau of Outdoor Recreation", what := "evaluate all projects submitted by Regional Offices", quote := "will evaluate all projects submitted by" },
+        { kind := .power, who := "Director of the Bureau of Outdoor Recreation", what := "make final selection of projects to be funded", quote := "Final selection of projects to be" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.7», "c", some 2⟩, rules := [{ kind := .power, who := "Regional Director", what := "approve and obligate funds for selected State and local projects", quote := "will be approved and funds obligated" },
+        { kind := .prohibition, who := "Regional Director", what := "obligate funds before meeting applicant on grant terms", quote := "Funds will not be obligated until" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.7», "d", some 3⟩, rules := [{ kind := .duty, who := "Bureau of Outdoor Recreation", what := "fund Federal projects by transfer of funds to sponsoring agency", amt := "up to project cost", quote := "will be funded by transfer of" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s1211_610 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1211.610»,
+noncomputable def c_s64_8 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s64.8»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.610», "a", some 0⟩, rules := [{ kind := .duty, who := "designated agency official (or designee)", what := "review recipient practices periodically for compliance", quote := "designated agency official (or designee) shall" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.610», "b", some 1⟩, rules := [{ kind := .permission, who := "person", what := "file written discrimination complaint", refs := [⟨UsLaw.Cfr.T36.«s1211.610», "b", some 1⟩], quote := "may by himself or herself or" },
-        { kind := .procedure, who := "complainant", what := "file complaint within 180 days of discrimination", exc := ["time extended by official"], quote := "must be filed not later than 180" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.610», "c", some 2⟩, rules := [{ kind := .duty, who := "designated agency official (or designee)", what := "make prompt investigation upon indication of noncompliance", quote := "will make a prompt investigation" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.610», "d/1", some 4⟩, rules := [{ kind := .duty, who := "designated agency official (or designee)", what := "inform recipient of noncompliance finding", cond := ["investigation indicates noncompliance"], quote := "designated agency official (or designee) will so" },
-        { kind := .duty, who := "agency", what := "resolve noncompliance matter informally whenever possible", cond := ["investigation indicates noncompliance"], quote := "matter will be resolved by informal" },
-        { kind := .duty, who := "agency", what := "take action under § 1211.615", cond := ["matter cannot be resolved informally"], refs := [⟨UsLaw.Cfr.T36.«s1211.615», "", none⟩], quote := "action will be taken as provided" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.610», "d/2", some 5⟩, rules := [{ kind := .duty, who := "designated agency official (or designee)", what := "inform recipient and complainant in writing of no action", cond := ["investigation does not warrant action"], refs := [⟨UsLaw.Cfr.T36.«s1211.610», "d/1", some 4⟩], quote := "will so inform the recipient and" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.610», "e", some 6⟩, rules := [{ kind := .prohibition, who := "recipient or other person", what := "retaliate against any individual participating under Title IX", quote := "No recipient or other person shall" },
-        { kind := .duty, who := "agency", what := "keep complainant identity confidential", exc := ["necessary for investigations hearings or judicial proceedings"], quote := "identity of complainants shall be kept" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 6] }
+      { loc := ⟨UsLaw.Cfr.T36.«s64.8», "", none⟩, rules := [{ kind := .procedure, who := "Director of the Bureau of Outdoor Recreation", what := "select projects that best meet listed criteria", refs := [⟨UsLaw.Cfr.T36.«s64.8», "a", some 0⟩, ⟨UsLaw.Cfr.T36.«s64.8», "b", some 1⟩, ⟨UsLaw.Cfr.T36.«s64.8», "c", some 2⟩, ⟨UsLaw.Cfr.T36.«s64.8», "d", some 3⟩, ⟨UsLaw.Cfr.T36.«s64.8», "e", some 4⟩, ⟨UsLaw.Cfr.T36.«s64.8», "f", some 5⟩, ⟨UsLaw.Cfr.T36.«s64.8», "g", some 6⟩, ⟨UsLaw.Cfr.T36.«s64.8», "h", some 7⟩, ⟨UsLaw.Cfr.T36.«s64.8», "i", some 8⟩, ⟨UsLaw.Cfr.T36.«s64.8», "j", some 9⟩, ⟨UsLaw.Cfr.T36.«s64.8», "k", some 10⟩, ⟨UsLaw.Cfr.T36.«s64.8», "l", some 11⟩], quote := "best meet the following criteria will" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.8», "a", some 0⟩, rules := [{ kind := .other, who := "Director of the Bureau of Outdoor Recreation", what := "consider clearance of abandonment procedures and assured land control", quote := "cleared abandonment procedures and for which" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.8», "b", some 1⟩, rules := [{ kind := .other, who := "Director of the Bureau of Outdoor Recreation", what := "consider location or origination in Standard Metropolitan Statistical Areas", quote := "located or originate in Standard Metropolitan" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.8», "c", some 2⟩, rules := [{ kind := .other, who := "Director of the Bureau of Outdoor Recreation", what := "consider demonstration of maximum beneficial public use", quote := "demonstrates maximum beneficial public use of" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.8», "d", some 3⟩, rules := [{ kind := .other, who := "Director of the Bureau of Outdoor Recreation", what := "consider ease of accessibility to large numbers of potential users", quote := "ease of accessibility to large numbers" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.8», "e", some 4⟩, rules := [{ kind := .other, who := "Director of the Bureau of Outdoor Recreation", what := "consider effectiveness in enhancing existing recreation or conservation resources", quote := "enhancing existing Federal, State, or local" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.8», "f", some 5⟩, rules := [{ kind := .other, who := "Director of the Bureau of Outdoor Recreation", what := "consider identification in existing State, Federal, or local plans", quote := "identified in existing State, Federal, or" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.8», "g", some 6⟩, rules := [{ kind := .other, who := "Director of the Bureau of Outdoor Recreation", what := "consider advancing new ideas and nonmotorized transportation", quote := "advances new ideas in recreation/conservation use" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.8», "h", some 7⟩, rules := [{ kind := .other, who := "Director of the Bureau of Outdoor Recreation", what := "consider recreation or conservation potential of traversed environment", quote := "recreation/conservation potential of the environment traversed" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.8», "i", some 8⟩, rules := [{ kind := .other, who := "Director of the Bureau of Outdoor Recreation", what := "consider energy conservation potential for recreation or commuting", quote := "energy conservation potential of using the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.8», "j", some 9⟩, rules := [{ kind := .other, who := "Director of the Bureau of Outdoor Recreation", what := "consider urgency reflected by owner's plans to sell to others", quote := "urgency of the acquisition as reflected" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.8», "k", some 10⟩, rules := [{ kind := .other, who := "Director of the Bureau of Outdoor Recreation", what := "consider degree to which land use controls protect right-of-way", quote := "land use controls will protect the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.8», "l", some 11⟩, rules := [{ kind := .effect, who := "State and local development-only projects", what := "receive lower funding priority than acquisition and development projects", quote := "will be given lower funding priority" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
-noncomputable def c_s1211_615 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1211.615»,
+noncomputable def c_s64_9 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s64.9»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.615», "a", some 0⟩, rules := [{ kind := .power, who := "agency", what := "effect compliance by assistance termination or other lawful means", cond := ["noncompliance cannot be corrected informally"], refs := [⟨UsLaw.Cfr.T36.«s1211.615», "a/1", some 1⟩, ⟨UsLaw.Cfr.T36.«s1211.615», "a/2", some 2⟩], quote := "compliance with these Title IX regulations" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.615», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.615», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.615», "b", some 3⟩, rules := [{ kind := .power, who := "agency", what := "refuse assistance under paragraph (c) procedures", cond := ["applicant fails or refuses to comply with § 1211.115"], refs := [⟨UsLaw.Cfr.T36.«s1211.115», "", none⟩, ⟨UsLaw.Cfr.T36.«s1211.615», "c/1", some 5⟩], quote := "Federal financial assistance may be refused" },
-        { kind := .exemption, who := "agency", what := "providing assistance during administrative proceedings", exc := ["assistance due under application approved before September 29, 2000"], refs := [⟨UsLaw.Cfr.T36.«s1211.615», "c/1", some 5⟩], quote := "The agency shall not be required" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.615», "c/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.615», "c/1/i", some 6⟩, rules := [{ kind := .duty, who := "designated agency official", what := "advise applicant or recipient and determine voluntary compliance impossible", quote := "designated agency official has advised the applicant" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.615», "c/1/ii", some 7⟩, rules := [{ kind := .effect, who := "order suspending terminating or refusing assistance", what := "requires express finding on record after hearing opportunity", quote := "There has been an express finding" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.615», "c/1/iii", some 8⟩, rules := [{ kind := .effect, who := "order suspending terminating or refusing assistance", what := "requires 30 days expiration after Archivist reports to committees", quote := "The expiration of 30 days after" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.615», "c/2", some 9⟩, rules := [{ kind := .effect, who := "assistance suspension termination or refusal", what := "limited to finding entity and specific noncompliant program", quote := "Any action to suspend or terminate" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.615», "d/1", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.615», "d/1/i", some 12⟩, rules := [{ kind := .effect, who := "other lawful action", what := "requires determination that voluntary compliance cannot be secured", quote := "designated agency official has determined that compliance" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.615», "d/1/ii", some 13⟩, rules := [{ kind := .effect, who := "other lawful action", what := "requires notice to recipient of failure and action", quote := "The recipient has been notified of its" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.615», "d/1/iii", some 14⟩, rules := [{ kind := .effect, who := "other lawful action", what := "requires expiration of at least 10 days from notice mailing", quote := "expiration of at least 10 days" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.615», "d/2", some 15⟩, rules := [{ kind := .duty, who := "agency", what := "make additional efforts to persuade recipient compliance | during: 10 days following notice mailing", refs := [⟨UsLaw.Cfr.T36.«s1211.615», "d/1/iii", some 14⟩], quote := "additional efforts shall be made to persuade" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 15] }
+      { loc := ⟨UsLaw.Cfr.T36.«s64.9», "", none⟩, rules := [{ kind := .duty, who := "State and local applicant", what := "incur costs after approval and during project period", exc := ["waiver granted or planning costs under § 64.9(a)(3)"], refs := [⟨UsLaw.Cfr.T36.«s64.9», "a/3", some 3⟩], quote := "must be incurred after the date" },
+        { kind := .power, who := "Bureau of Outdoor Recreation", what := "grant waivers to proceed with acquisition prior to project approval", cond := ["applicant shows need for immediate action"], quote := "Waivers will be granted to proceed" },
+        { kind := .permission, who := "applicant", what := "incur project-related planning costs prior to project approval", refs := [⟨UsLaw.Cfr.T36.«s64.9», "a/3", some 3⟩], quote := "may be incurred prior to project" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.9», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.9», "a/1", some 1⟩, rules := [{ kind := .effect, who := "acquisition costs", what := "eligible on lesser of price paid or appraised value", amt := "lesser of price paid or appraised value", quote := "assisted on the basis of the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.9», "a/2", some 2⟩, rules := [{ kind := .effect, who := "construction costs", what := "eligible if associated with developing right-of-way for recreation", quote := "Construction costs associated with developing the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.9», "a/3", some 3⟩, rules := [{ kind := .effect, who := "project-related planning costs", what := "eligible for required acquisition, development, and use planning", quote := "Project-related planning required for the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.9», "a/4", some 4⟩, rules := [{ kind := .effect, who := "administrative and legal costs", what := "eligible for funding under program", quote := "Legal costs, audit costs, inspection fees" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.9», "b", some 5⟩, rules := [{ kind := .prohibition, who := "Bureau of Outdoor Recreation", what := "reimburse cost overruns or extend additional funding after approval", quote := "Cost overruns will not be eligible" },
+        { kind := .duty, who := "grantee", what := "fund any cost overrun incurred on a project", quote := "must be funded by the grantee" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s64.9», "c", some 6⟩, rules := [{ kind := .effect, who := "cost principles and standards", what := "governed by FMC 74-4 and Bureau Manual part 670", quote := "Principles and standards for determining costs" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s1211_620 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1211.620»,
+noncomputable def c_s65_1 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s65.1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.620», "a", some 0⟩, rules := [{ kind := .duty, who := "agency", what := "give reasonable notice by registered or certified mail", when := "opportunity for hearing required by § 1211.615(c)", refs := [⟨UsLaw.Cfr.T36.«s1211.615», "c", some 4⟩, ⟨UsLaw.Cfr.T36.«s1211.620», "a/1", some 1⟩, ⟨UsLaw.Cfr.T36.«s1211.620», "a/2", some 2⟩], quote := "reasonable notice shall be given by registered" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.620», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "agency", what := "fix date at least 20 days to request hearing", quote := "Fix a date not less than 20" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.620», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "agency", what := "advise applicant or recipient matter set for hearing", quote := "Advise the applicant or recipient that the" },
-        { kind := .duty, who := "agency", what := "advise complainant of time and place of hearing", cond := ["complainant exists"], quote := "complainant, if any, shall be advised" },
-        { kind := .permission, who := "applicant or recipient", what := "waive hearing and submit written information and argument", quote := "applicant or recipient may waive a hearing" },
-        { kind := .effect, who := "failure to request hearing", what := "constitutes waiver of hearing right and consent to decision", refs := [⟨UsLaw.Cfr.T36.«s1211.615», "c", some 4⟩], quote := "shall be deemed to be a waiver" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.620», "b", some 3⟩, rules := [{ kind := .duty, who := "agency", what := "hold hearings at agency offices in Washington DC", exc := ["official determines another place required"], quote := "Hearings shall be held at the offices" },
-        { kind := .duty, who := "agency", what := "hold hearing before designated hearing officer", refs := [⟨UsLaw.Usc.T5.«s556», "b", some 1⟩], quote := "held before a hearing officer designated" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.620», "c", some 4⟩, rules := [{ kind := .right, who := "applicant or recipient and agency", what := "representation by counsel in all section proceedings", quote := "shall have the right to be represented" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.620», "d/1", some 6⟩, rules := [{ kind := .duty, who := "hearing officer", what := "conduct hearing conformity with 5 U.S.C. 554-557", refs := [⟨UsLaw.Usc.T5.«s554», "", none⟩], quote := "conducted in conformity with 5 U.S.C." },
-        { kind := .right, who := "agency and applicant or recipient", what := "introduce all relevant evidence on stated issues", quote := "Both the agency and the applicant or" },
-        { kind := .permission, who := "agency", what := "reimburse invited non-employee government witness travel expenses", amt := "<= standard travel regulations", quote := "may be reimbursed for his or her" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.620», "d/2", some 7⟩, rules := [{ kind := .exemption, who := "hearings", what := "technical rules of evidence", quote := "Technical rules of evidence shall not apply" },
-        { kind := .power, who := "hearing officer", what := "exclude irrelevant immaterial or unduly repetitious evidence", quote := "hearing officer may exclude irrelevant, immaterial" },
-        { kind := .right, who := "parties", what := "examine documents and refute facts and arguments", quote := "open to examination by the parties" },
-        { kind := .duty, who := "agency", what := "make transcript of oral evidence", exc := ["substance is stipulated for record"], quote := "A transcript shall be made of the" },
-        { kind := .duty, who := "hearing officer", what := "base all decisions on record with written findings", quote := "All decisions shall be based upon the" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.620», "e", some 8⟩, rules := [{ kind := .power, who := "designated agency official", what := "provide for consolidated or joint hearings by agreement", quote := "designated agency official may, by agreement" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8] }
+      { loc := ⟨UsLaw.Cfr.T36.«s65.1», "", none⟩, rules := [{ kind := .purpose, who := "National Historic Landmarks Program", what := "identify and designate National Historic Landmarks and encourage preservation", quote := "purpose of the National Historic Landmarks" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "Congress", what := "preserve historic sites, buildings, and objects of national significance", quote := "national policy to preserve for public" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.1», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.1», "b/1", some 2⟩, rules := [{ kind := .power, who := "Secretary of the Interior", what := "make survey of historic and archeological sites, buildings, and objects", quote := "survey of historic and archeological sites" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.1», "b/2", some 3⟩, rules := [{ kind := .power, who := "Secretary of the Interior", what := "investigate and research particular sites, buildings, or objects", quote := "make necessary investigations and researches" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.1», "b/3", some 4⟩, rules := [{ kind := .power, who := "Secretary of the Interior", what := "erect and maintain tablets to commemorate historic places and events", quote := "erect and maintain tablets to mark" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.1», "c", some 5⟩, rules := [{ kind := .duty, who := "National Park Service", what := "administer National Historic Landmarks Program on behalf of Secretary", quote := "National Park Service (NPS) administers" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s1211_625 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1211.625»,
+noncomputable def c_s65_10 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s65.10»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.625», "a", some 0⟩, rules := [{ kind := .duty, who := "hearing officer", what := "make initial decision or certify record for final decision", quote := "hearing officer shall either make an initial" },
-        { kind := .duty, who := "agency", what := "mail copy of initial decision or certification to parties", quote := "a copy of such initial decision or" },
-        { kind := .permission, who := "applicant recipient or counsel", what := "file exceptions to initial decision with reviewing authority", quote := "file with the reviewing authority exceptions to" },
-        { kind := .duty, who := "reviewing authority", what := "review initial decision and issue own reasoned decision", cond := ["exceptions filed"], refs := [⟨UsLaw.Cfr.T36.«s1211.625», "a", some 0⟩], quote := "reviewing authority shall review the initial decision" },
-        { kind := .effect, who := "initial decision without exceptions", what := "constitutes final decision subject to paragraph (e)", refs := [⟨UsLaw.Cfr.T36.«s1211.625», "e", some 4⟩], quote := "initial decision shall constitute the final decision" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.625», "b", some 1⟩, rules := [{ kind := .duty, who := "reviewing authority", what := "provide opportunity to file briefs upon certified record review", quote := "applicant or recipient shall be given reasonable" },
-        { kind := .duty, who := "reviewing authority", what := "provide written copy of final decision to parties", quote := "copy of the final decision of the" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.625», "c", some 2⟩, rules := [{ kind := .duty, who := "reviewing authority", what := "make final decision or refer to hearing officer on record", when := "hearing is waived", refs := [⟨UsLaw.Cfr.T36.«s1211.620», "", none⟩], quote := "reviewing authority shall make its final decision" },
-        { kind := .duty, who := "reviewing authority", what := "provide written copy of decision to parties", when := "hearing is waived", quote := "copy of such decision shall be given" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.625», "d", some 3⟩, rules := [{ kind := .duty, who := "hearing officer or reviewing authority", what := "set forth rulings on findings, conclusions, and exceptions", quote := "Each decision of a hearing officer or" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.625», "e", some 4⟩, rules := [{ kind := .permission, who := "recipient applicant or counsel", what := "request Archivist review of reviewing authority decision", exc := ["Archivist personally made final decision"], refs := [⟨UsLaw.Cfr.T36.«s1211.625», "a", some 0⟩, ⟨UsLaw.Cfr.T36.«s1211.625», "b", some 1⟩, ⟨UsLaw.Cfr.T36.«s1211.625», "c", some 2⟩], quote := "may request the Archivist to review" },
-        { kind := .power, who := "Archivist", what := "review decision upon own motion or request", refs := [⟨UsLaw.Cfr.T36.«s1211.625», "a", some 0⟩, ⟨UsLaw.Cfr.T36.«s1211.625», "b", some 1⟩, ⟨UsLaw.Cfr.T36.«s1211.625», "c", some 2⟩], quote := "Archivist may also review such a" },
-        { kind := .effect, who := "unreviewed final decision", what := "becomes final agency decision upon Congressional transmission", refs := [⟨UsLaw.Cfr.T36.«s1211.625», "a", some 0⟩, ⟨UsLaw.Cfr.T36.«s1211.625», "b", some 1⟩, ⟨UsLaw.Cfr.T36.«s1211.625», "c", some 2⟩], quote := "shall become the final decision of the" },
-        { kind := .effect, who := "failure to file exception or request review", what := "does not exhaust remedies for judicial review", refs := [⟨UsLaw.Cfr.T36.«s1211.625», "e", some 4⟩], quote := "shall not be deemed a failure to" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.625», "f", some 5⟩, rules := [{ kind := .power, who := "reviewing authority or Archivist", what := "order assistance suspension, termination, refusal, or compliance conditions", quote := "final decision may provide for suspension or" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.625», "g/1", some 7⟩, rules := [{ kind := .right, who := "applicant or recipient", what := "restoration to full eligibility upon satisfying order or regulations", refs := [⟨UsLaw.Cfr.T36.«s1211.625», "f", some 5⟩], quote := "restored to full eligibility to receive Federal" },
-        { kind := .right, who := "elementary or secondary school", what := "restoration to full eligibility upon filing court order or plan", refs := [⟨UsLaw.Cfr.T36.«s1211.625», "f", some 5⟩], quote := "restored to full eligibility to receive Federal financial" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.625», "g/2", some 8⟩, rules := [{ kind := .permission, who := "applicant or recipient", what := "request designated agency official to restore eligibility", refs := [⟨UsLaw.Cfr.T36.«s1211.625», "f", some 5⟩, ⟨UsLaw.Cfr.T36.«s1211.625», "g/1", some 7⟩], quote := "may at any time request the designated" },
-        { kind := .duty, who := "designated agency official", what := "restore eligibility", cond := ["requirements of paragraph (g)(1) satisfied"], refs := [⟨UsLaw.Cfr.T36.«s1211.625», "g/1", some 7⟩], quote := "official shall restore such eligibility" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.625», "g/3", some 9⟩, rules := [{ kind := .right, who := "applicant or recipient", what := "expeditious hearing on record upon denial of restoration", cond := ["applicant requests hearing in writing"], refs := [⟨UsLaw.Cfr.T36.«s1211.625», "g/1", some 7⟩], quote := "given an expeditious hearing, with a" },
-        { kind := .effect, who := "sanctions in paragraph (f) order", what := "remain in effect during paragraph (g) proceedings", refs := [⟨UsLaw.Cfr.T36.«s1211.625», "f", some 5⟩, ⟨UsLaw.Cfr.T36.«s1211.625», "g/1", some 7⟩], quote := "sanctions imposed by the order issued under" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9] }
+      { loc := ⟨UsLaw.Cfr.T36.«s65.10», "a", some 0⟩, rules := [{ kind := .right, who := "applicant", what := "appeal designation directly to Director NPS under specified circumstances", quote := "may appeal, stating the grounds for" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.10», "a/1", some 1⟩, rules := [{ kind := .effect, who := "applicant", what := "may appeal when disagreeing with initial NPS decision not to submit to Board", quote := "Disagrees with the initial decision of" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.10», "a/2", some 2⟩, rules := [{ kind := .effect, who := "applicant", what := "may appeal when disagreeing with Secretary decision property does not meet criteria", quote := "Disagrees with the decision of the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.10», "b", some 3⟩, rules := [{ kind := .duty, who := "Director NPS", what := "respond to appellant within 60 days", amt := "60 days", quote := "Director will respond to the appellant" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.10», "b/1", some 4⟩, rules := [{ kind := .power, who := "Director NPS", what := "deny appeal", quote := "Deny the appeal;" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.10», "b/2", some 5⟩, rules := [{ kind := .power, who := "Director NPS", what := "direct Landmark nomination be prepared and processed", quote := "Direct that a National Historic Landmark" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.10», "b/3", some 6⟩, rules := [{ kind := .power, who := "Director NPS", what := "resubmit nomination to Secretary for reconsideration and final decision", quote := "Resubmit the nomination to the Secretary" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.10», "c", some 7⟩, rules := [{ kind := .permission, who := "person or organization", what := "submit appeal to Director NPS supporting or opposing designation", quote := "may submit an appeal to the" },
+        { kind := .duty, who := "Director, Advisory Board, Secretary", what := "consider appeals received before study or submission to Board", quote := "will be considered by the Director" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.10», "d", some 8⟩, rules := [{ kind := .effect, who := "person", what := "not considered to have exhausted administrative remedies until complying with section", quote := "No person shall be considered to" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
-noncomputable def c_s1211_630 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1211.630»,
+noncomputable def c_s65_2 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s65.2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.630», "", none⟩, rules := [{ kind := .effect, who := "action taken under 20 U.S.C. 1682", what := "subject to judicial review under 20 U.S.C. 1683", refs := [⟨UsLaw.Usc.T20.«s1682», "", none⟩, ⟨UsLaw.Usc.T20.«s1683», "", none⟩], quote := "subject to judicial review as provided in" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T36.«s65.2», "a", some 0⟩, rules := [{ kind := .purpose, who := "National Historic Landmarks Program", what := "focus attention on properties of exceptional value to the nation", quote := "focus attention on properties of exceptional" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.2», "b", some 1⟩, rules := [{ kind := .effect, who := "National Historic Landmark", what := "listed in National Register of Historic Places upon designation", quote := "listed in the National Register of" },
+        { kind := .effect, who := "private property owner", what := "listing on National Register does not prohibit actions otherwise permissible", quote := "Listing of private property on the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.2», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.2», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Federal agency", what := "provide Advisory Council opportunity to comment on undertakings affecting property", quote := "provide the Advisory Council on Historic" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.2», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Federal agency head", what := "minimize harm and afford Advisory Council comment before approving undertaking", quote := "undertake such planning and actions as" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.2», "c/3", some 5⟩, rules := [{ kind := .right, who := "property owner", what := "eligible for historic preservation grants-in-aid and loan guarantees", cond := ["property is listed in National Register"], quote := "makes property owners eligible to be" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.2», "c/4", some 6⟩, rules := [{ kind := .effect, who := "property owner", what := "special Federal income tax provisions may apply", cond := ["property is listed in National Register"], quote := "certain special Federal income tax provisions" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.2», "c/5", some 7⟩, rules := [{ kind := .duty, who := "permit authority", what := "consider historic values of listed coal-bearing property in permit determinations", cond := ["property contains surface coal resources and is listed"], quote := "require consideration of a property's historic" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.2», "c/6", some 8⟩, rules := [{ kind := .duty, who := "Secretary of the Interior", what := "prepare annual report to Congress identifying damaged or threatened landmarks", when := "annually", quote := "prepare an annual report to Congress" },
+        { kind := .permission, who := "National Park Service", what := "study National Historic Landmarks for possible recommendation to Congress", quote := "may be studied by NPS for" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.2», "c/7", some 9⟩, rules := [{ kind := .duty, who := "Secretary of the Interior", what := "report surface mining activity threatening landmark and request mitigation advice", quote := "submit to the Advisory Council a" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
 
-noncomputable def c_s1211_635 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1211.635»,
+noncomputable def c_s65_3 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s65.3»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.635», "a", some 0⟩, rules := [{ kind := .duty, who := "designated agency official", what := "issue and make available Title IX forms, instructions, procedures", quote := "designated agency official shall issue and promptly" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1211.635», "b", some 1⟩, rules := [{ kind := .power, who := "Archivist or designee", what := "assign Title IX responsibilities to agency or government officials", exc := ["responsibility for review under § 1211.625(e)"], refs := [⟨UsLaw.Cfr.T36.«s1211.625», "e", some 4⟩], quote := "assign to officials of the agency, or" },
-        { kind := .effect, who := "action by assigned official", what := "has same effect as action by designated official", refs := [⟨UsLaw.Cfr.T36.«s1211.635», "b", some 1⟩], quote := "shall have the same effect as though" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T36.«s65.3», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.3», "a", some 0⟩, rules := [{ kind := .definition, who := "Advisory Council", what := "Advisory Council on Historic Preservation", quote := "Advisory Council means the Advisory Council" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.3», "b", some 1⟩, rules := [{ kind := .definition, who := "Chief elected local official", what := "elected head of the local political jurisdiction where property located", quote := "Chief elected local official means the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.3», "c", some 2⟩, rules := [{ kind := .definition, who := "Advisory Board", what := "National Park System Advisory Board appointed by Secretary", quote := "Advisory Board means the National Park" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.3», "d", some 3⟩, rules := [{ kind := .definition, who := "District", what := "geographically definable area possessing concentration, linkage, or continuity of sites", quote := "District means a geographically definable area" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.3», "e", some 4⟩, rules := [{ kind := .definition, who := "Endangered property", what := "historic property subjected to major impact damaging its landmark eligibility", quote := "Endangered property means a historic property" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.3», "f", some 5⟩, rules := [{ kind := .definition, who := "Federal Preservation Officer", what := "official designated by Federal agency head coordinating Preservation Act activities", quote := "Federal Preservation Officer means the official" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.3», "g", some 6⟩, rules := [{ kind := .definition, who := "Keeper", what := "Keeper of the National Register of Historic Places", quote := "Keeper means the Keeper of the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.3», "h", some 7⟩, rules := [{ kind := .definition, who := "Landmark", what := "district, site, building, structure, or object designated by Secretary", quote := "Landmark means National Historic Landmark and" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.3», "i", some 8⟩, rules := [{ kind := .definition, who := "National Register", what := "National Register of Historic Places maintained by Secretary", quote := "National Register means the National Register" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.3», "j", some 9⟩, rules := [{ kind := .definition, who := "National Historic Landmarks Program", what := "program identifying, designating, recognizing, listing, and monitoring landmarks", quote := "National Historic Landmarks Program means the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.3», "k", some 10⟩, rules := [{ kind := .definition, who := "Object", what := "material thing of value that may be movable yet setting-related", quote := "Object means a material thing of" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.3», "l", some 11⟩, rules := [{ kind := .definition, who := "Owner or owners", what := "entities holding fee simple title to property excluding lesser interests", quote := "Owner or owners means those individuals" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.3», "m", some 12⟩, rules := [{ kind := .definition, who := "Property", what := "site, building, object, structure, or collection forming a district", quote := "Property means a site, building, object" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.3», "n", some 13⟩, rules := [{ kind := .definition, who := "Site", what := "location of significant event, occupation, activity, building, or structure", quote := "Site means the location of a" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.3», "o", some 14⟩, rules := [{ kind := .definition, who := "State official", what := "person designated to administer State Historic Preservation Program", quote := "State official means the person who" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.3», "p", some 15⟩, rules := [{ kind := .definition, who := "Structure", what := "human-made work of interdependent parts in definite pattern", quote := "Structure means a work made by" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
 
-noncomputable def c_s1212_100 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1212.100»,
+noncomputable def c_s65_4 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s65.4»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1212.100», "", none⟩, rules := [{ kind := .purpose, who := "part 1212", what := "carries out Drug-Free Workplace Act for grants and awards", quote := "This part carries out the portion of" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T36.«s65.4», "", none⟩, rules := [{ kind := .duty, who := "NPS", what := "use criteria in preparing and evaluating studies", quote := "These criteria shall be used by NPS" },
+        { kind := .duty, who := "Advisory Board", what := "use criteria in reviewing studies and recommendations", quote := "They shall be used by the Advisory" },
+        { kind := .prohibition, who := "Secretary", what := "designate property as landmark", exc := ["nationally significant"], quote := "designated National Historic Landmarks only if" },
+        { kind := .other, who := "criteria", what := "establish qualitative framework for comparative professional analysis", quote := "criteria establish the qualitative framework in" },
+        { kind := .power, who := "Secretary", what := "decide whether property possesses national significance", quote := "final decision on whether a property" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.4», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.4», "a/1", some 1⟩, rules := [{ kind := .definition, who := "quality of national significance", what := "associated with broad national patterns of US history", quote := "associated with events that have made" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.4», "a/2", some 2⟩, rules := [{ kind := .definition, who := "quality of national significance", what := "associated importantly with nationally significant historical persons", quote := "associated importantly with the lives of" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.4», "a/3", some 3⟩, rules := [{ kind := .definition, who := "quality of national significance", what := "represents great idea or ideal of American people", quote := "represent some great idea or ideal" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.4», "a/4", some 4⟩, rules := [{ kind := .definition, who := "quality of national significance", what := "embodies distinguishing characteristics of architectural type specimen", quote := "embody the distinguishing characteristics of an" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.4», "a/5", some 5⟩, rules := [{ kind := .definition, who := "quality of national significance", what := "collective entity of exceptional historical or artistic significance", quote := "composed of integral parts of the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.4», "a/6", some 6⟩, rules := [{ kind := .definition, who := "quality of national significance", what := "yielded or likely to yield major scientific information", quote := "yielded or may be likely to" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.4», "b", some 7⟩, rules := [{ kind := .effect, who := "excluded property types", what := "ordinarily not eligible for designation", exc := ["falls within paragraphs (b)(1) through (8)"], refs := [⟨UsLaw.Cfr.T36.«s65.4», "b/1", some 8⟩, ⟨UsLaw.Cfr.T36.«s65.4», "b/2", some 9⟩, ⟨UsLaw.Cfr.T36.«s65.4», "b/3", some 10⟩, ⟨UsLaw.Cfr.T36.«s65.4», "b/4", some 11⟩, ⟨UsLaw.Cfr.T36.«s65.4», "b/5", some 12⟩, ⟨UsLaw.Cfr.T36.«s65.4», "b/6", some 13⟩, ⟨UsLaw.Cfr.T36.«s65.4», "b/7", some 14⟩, ⟨UsLaw.Cfr.T36.«s65.4», "b/8", some 15⟩], quote := "Ordinarily, cemeteries, birthplaces, graves of historical" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.4», "b/1", some 8⟩, rules := [{ kind := .right, who := "religious property", what := "qualify for landmark designation", cond := ["national significance from architectural distinction or history"], quote := "religious property deriving its primary national" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.4», "b/2", some 9⟩, rules := [{ kind := .right, who := "moved building or structure", what := "qualify for landmark designation", cond := ["significant for architectural merit or transcendent association"], quote := "building or structure removed from its" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.4», "b/3", some 10⟩, rules := [{ kind := .right, who := "site of vanished structure", what := "qualify for landmark designation", cond := ["person or event of transcendent importance"], quote := "site of a building or structure" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.4», "b/4", some 11⟩, rules := [{ kind := .right, who := "birthplace or grave", what := "qualify for landmark designation", cond := ["transcendent person and no other associated site"], quote := "birthplace, grave or burial if it" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.4», "b/5", some 12⟩, rules := [{ kind := .right, who := "cemetery", what := "qualify for landmark designation", cond := ["transcendent graves, distinctive design, or significant event"], quote := "cemetery that derives its primary national" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.4», "b/6", some 13⟩, rules := [{ kind := .right, who := "reconstructed building ensemble", what := "qualify for landmark designation", cond := ["extraordinary significance, accurate, dignified, and unique"], quote := "reconstructed building or ensemble of buildings" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.4», "b/7", some 14⟩, rules := [{ kind := .right, who := "commemorative property", what := "qualify for landmark designation", cond := ["invested with own national historical significance"], quote := "property primarily commemorative in intent if" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.4», "b/8", some 15⟩, rules := [{ kind := .right, who := "property under 50 years old", what := "qualify for landmark designation", cond := ["of extraordinary national importance"], quote := "property achieving national significance within the" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
 
-noncomputable def c_s1212_105 : Coverage :=
-  { sec := UsLaw.Cfr.T36.«s1212.105»,
+noncomputable def c_s65_5 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s65.5»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s1212.105», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1212.105», "a/1", some 1⟩, rules := [{ kind := .effect, who := "part 1212", what := "applies to recipient of NARA assistance award", refs := [⟨UsLaw.Cfr.T36.«s1212.660», "", none⟩], quote := "recipient of an assistance award from the" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1212.105», "a/2", some 2⟩, rules := [{ kind := .effect, who := "part 1212", what := "applies to NARA awarding official", refs := [⟨UsLaw.Cfr.T36.«s1212.605», "", none⟩], quote := "A(n) NARA awarding official" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1212.105», "b", some 3⟩, rules := [{ kind := .effect, who := "subparts A, B, and E", what := "apply to recipient who is not an individual", quote := "recipient who is not an individual A," },
-        { kind := .effect, who := "subparts A, C, and E", what := "apply to recipient who is an individual", quote := "recipient who is an individual A, C" },
-        { kind := .effect, who := "subparts A, D, and E", what := "apply to NARA awarding official", quote := "NARA awarding official A, D and" }] }],
+      { loc := ⟨UsLaw.Cfr.T36.«s65.5», "", none⟩, rules := [{ kind := .procedure, who := "NPS", what := "consider outside nominations in scheduling and conducting studies", quote := "Nominations and recommendations made by the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.5», "a", some 0⟩, rules := [{ kind := .duty, who := "NPS", what := "define and systematically conduct organized theme studies", quote := "NPS defines and systematically conducts organized" },
+        { kind := .duty, who := "NPS", what := "announce theme studies in advance by notice", quote := "Theme studies will be announced in" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.5», "a/1", some 1⟩, rules := [{ kind := .effect, who := "unbegun theme study", what := "ordered according to landmark study priorities", refs := [⟨UsLaw.Cfr.T36.«s65.5», "a", some 0⟩], quote := "Theme studies not yet begun as" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.5», "a/2", some 2⟩, rules := [{ kind := .effect, who := "revised theme study", what := "ordered according to landmark study priorities", refs := [⟨UsLaw.Cfr.T36.«s65.5», "a", some 0⟩], quote := "Theme studies in serious need of" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.5», "a/3", some 3⟩, rules := [{ kind := .effect, who := "study with many National Register properties", what := "ordered according to landmark study priorities", refs := [⟨UsLaw.Cfr.T36.«s65.5», "a", some 0⟩], quote := "Theme studies which relate to a" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.5», "a/4", some 4⟩, rules := [{ kind := .effect, who := "non-program-funded broad-planning theme study", what := "ordered according to landmark study priorities", refs := [⟨UsLaw.Cfr.T36.«s65.5», "a", some 0⟩], quote := "Themes which reflect the broad planning" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.5», "b", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.5», "b/1", some 6⟩, rules := [{ kind := .effect, who := "mandated special study", what := "receives highest special study priority", refs := [⟨UsLaw.Cfr.T36.«s65.5», "b", some 5⟩], quote := "Studies authorized by Congress or mandated" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.5», "b/2", some 7⟩, rules := [{ kind := .effect, who := "endangered property special study", what := "ordered according to special study priorities", refs := [⟨UsLaw.Cfr.T36.«s65.5», "b", some 5⟩], quote := "Properties which NPS determines are endangered" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.5», "b/3", some 8⟩, rules := [{ kind := .effect, who := "concurred recommended property special study", what := "ordered according to special study priorities", refs := [⟨UsLaw.Cfr.T36.«s65.5», "b", some 5⟩], quote := "Properties listed in the National Register" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.5», "c/1", some 10⟩, rules := [{ kind := .duty, who := "NPS", what := "notify owners, local official, State official, Congress, tribe", exc := ["provided otherwise in paragraph (c)"], refs := [⟨UsLaw.Cfr.T36.«s65.5», "c/2", some 11⟩, ⟨UsLaw.Cfr.T36.«s65.5», "c/3", some 12⟩], quote := "NPS will notify in writing, except" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.5», "c/2", some 11⟩, rules := [{ kind := .duty, who := "NPS", what := "notify officials and publish general notice", cond := ["property has more than 50 owners"], quote := "When the property has more than" },
+        { kind := .duty, who := "researcher", what := "visit each property selected for study", exc := ["determined that onsite investigation is unnecessary"], quote := "researcher will visit each property selected" },
+        { kind := .permission, who := "NPS", what := "conduct public information meeting", cond := ["district with over 50 owners and requested"], quote := "NPS may conduct a public information" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.5», "c/3", some 12⟩, rules := [{ kind := .exemption, who := "pre-effective-date studied property", what := "requirements of paragraphs (c)(1) and (2)", refs := [⟨UsLaw.Cfr.T36.«s65.5», "c/1", some 10⟩, ⟨UsLaw.Cfr.T36.«s65.5», "c/2", some 11⟩], quote := "not subject to the requirements of" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.5», "c/4", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.5», "c/4/i", some 14⟩, rules := [{ kind := .procedure, who := "NPS", what := "include precise description in study report", refs := [⟨UsLaw.Cfr.T36.«s65.5», "c/4", some 13⟩], quote := "precise description of the property studied" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.5», "c/4/ii", some 15⟩, rules := [{ kind := .procedure, who := "NPS", what := "include analysis of significance in study report", refs := [⟨UsLaw.Cfr.T36.«s65.5», "c/4", some 13⟩], quote := "analysis of the significance of the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.5», "d/1", some 17⟩, rules := [{ kind := .duty, who := "NPS", what := "present qualifying properties to Advisory Board", exc := ["specified in paragraph (h)"], refs := [⟨UsLaw.Cfr.T36.«s65.5», "h/1", some 33⟩, ⟨UsLaw.Cfr.T36.«s65.5», "h/2", some 34⟩, ⟨UsLaw.Cfr.T36.«s65.5», "h/3", some 35⟩, ⟨UsLaw.Cfr.T36.«s65.5», "h/4", some 36⟩, ⟨UsLaw.Cfr.T36.«s65.5», "h/5", some 37⟩, ⟨UsLaw.Cfr.T36.«s65.5», "h/6", some 38⟩], quote := "will be presented to the Advisory" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.5», "d/2", some 18⟩, rules := [{ kind := .duty, who := "NPS", what := "provide written notice and study report before review", exc := ["property has more than 50 owners"], refs := [⟨UsLaw.Cfr.T36.«s65.5», "d/3", some 19⟩], quote := "NPS will provide written notice of" },
+        { kind := .procedure, who := "NPS", what := "obtain owner list from records within 90 days", quote := "list of owners shall be obtained" },
+        { kind := .duty, who := "NPS", what := "notify each separate owner appearing on list", quote := "Where there is more than one" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.5», "d/3", some 19⟩, rules := [{ kind := .duty, who := "NPS", what := "notify officials, publish general notice, and provide report", cond := ["property has more than 50 owners"], quote := "NPS will notify, in writing, (i)" },
+        { kind := .duty, who := "NPS", what := "publish notice of Advisory Board review in Federal Register", quote := "Notice of Advisory Board review will also" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.5», "d/4", some 20⟩, rules := [{ kind := .duty, who := "NPS", what := "give notice at least 60 days before meeting", amt := ">= 60 days", quote := "Notice of Advisory Board review will be" },
+        { kind := .right, who := "private property owner", what := "concur in or object to designation in writing", amt := "<= 60 days", quote := "provide the owners of private property" },
+        { kind := .right, who := "interested party", what := "attend Advisory Board meeting and request to speak", quote := "Interested parties may also attend the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.5», "d/5", some 21⟩, rules := [{ kind := .procedure, who := "objecting private property owner", what := "submit notarized objection statement to Chief, History Division", when := "during 60-day commenting period", amt := "60 days", quote := "submit to the Chief, History Division," },
+        { kind := .duty, who := "NPS", what := "ascertain whether majority of owners have objected", quote := "responsibility of NPS to ascertain whether" },
+        { kind := .duty, who := "NPS", what := "count certified non-listed owner toward objection majority", quote := "such owner shall be counted by" },
+        { kind := .right, who := "private property owner in district", what := "cast one vote regardless of property amount", amt := "1 vote", quote := "Each owner of private property in" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.5», "d/6", some 22⟩, rules := [{ kind := .effect, who := "commenting period", what := "waived only if all owners and local official agree", quote := "commenting period following notification can be" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.5», "e/1", some 24⟩, rules := [{ kind := .power, who := "Advisory Board", what := "recommend designation, deferral, or non-designation", quote := "Board finds that these conditions are" },
+        { kind := .duty, who := "Advisory Board", what := "state whether landmarks program criteria have been met", cond := ["possible"], quote := "Board shall state, if possible, whether" },
+        { kind := .effect, who := "designation recommendation", what := "requires simple majority and is advisory", quote := "simple majority is required to make" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.5», "e/2", some 25⟩, rules := [{ kind := .exemption, who := "study submitted before effective date", what := "resubmission to Advisory Board", quote := "need not be resubmitted to the" },
+        { kind := .duty, who := "NPS", what := "provide notice, report, and 30-day commenting period", cond := ["pre-effective-date studied property appears to qualify"], amt := ">= 30 days", refs := [⟨UsLaw.Cfr.T36.«s65.5», "d/2", some 18⟩, ⟨UsLaw.Cfr.T36.«s65.5», "d/3", some 19⟩], quote := "NPS will provide notice and a" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.5», "e/3", some 26⟩, rules := [{ kind := .duty, who := "Director", what := "review report, certify procedures, and transmit to Secretary", quote := "Director reviews the study report and" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.5», "f", some 27⟩, rules := [{ kind := .power, who := "Secretary", what := "decide National Historic Landmark designation", quote := "makes a decision on National Historic" },
+        { kind := .effect, who := "designated landmark", what := "entered in National Register of Historic Places", quote := "Properties that are designated National Historic" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.5», "f/1", some 28⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "make National Historic Landmark designation", cond := ["majority of private owners object by notarized statements"], quote := "Secretary shall not make a National" },
+        { kind := .duty, who := "Secretary", what := "review nomination and determine landmark eligibility", cond := ["majority of private owners object by notarized statements"], quote := "shall review the nomination and make" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.5», "f/2", some 29⟩, rules := [{ kind := .power, who := "Secretary", what := "designate property as landmark", cond := ["owners submit notarized statements withdrawing objection"], refs := [⟨UsLaw.Cfr.T36.«s65.5», "f/1", some 28⟩], quote := "Secretary may thereafter designate such properties" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.5», "f/3", some 30⟩, rules := [{ kind := .power, who := "Keeper", what := "list in or determine eligible for National Register", cond := ["property meets 36 CFR part 60 criteria"], quote := "Keeper may list in the National" },
+        { kind := .effect, who := "property determined eligible as landmark", what := "determined eligible for National Register", quote := "property determined eligible for National Historic" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.5», "g", some 31⟩, rules := [{ kind := .duty, who := "NPS", what := "send notice of designation or eligibility", refs := [⟨UsLaw.Cfr.T36.«s65.5», "d/2", some 18⟩, ⟨UsLaw.Cfr.T36.«s65.5», "d/3", some 19⟩], quote := "Notice of National Historic Landmark designation," },
+        { kind := .duty, who := "NPS", what := "notify Advisory Council of eligibility determinations", quote := "Advisory Council will also be notified." },
+        { kind := .duty, who := "NPS", what := "publish notice of designation or eligibility in Federal Register", quote := "Notice will be published in the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.5», "h/1", some 33⟩, rules := [{ kind := .power, who := "Secretary", what := "designate landmark without Advisory Board review", cond := ["necessary to preserve endangered nationally significant property"], quote := "Secretary may designate a National Historic" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.5», "h/2", some 34⟩, rules := [{ kind := .duty, who := "NPS", what := "conduct study and prepare study report", refs := [⟨UsLaw.Cfr.T36.«s65.5», "c/4", some 13⟩], quote := "NPS will conduct the study and" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.5», "h/3", some 35⟩, rules := [{ kind := .duty, who := "NPS", what := "provide notice, study report, and commenting opportunity", cond := ["property appears to qualify for accelerated designation"], amt := ">= 30 days", refs := [⟨UsLaw.Cfr.T36.«s65.5», "d/2", some 18⟩, ⟨UsLaw.Cfr.T36.«s65.5», "d/3", some 19⟩, ⟨UsLaw.Cfr.T36.«s65.5», "d/5", some 21⟩], quote := "National Park Service will provide notice" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.5», "h/4", some 36⟩, rules := [{ kind := .duty, who := "Director", what := "review report, certify procedures, and transmit to Secretary", quote := "Director will review the study report" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.5», "h/5", some 37⟩, rules := [{ kind := .power, who := "Secretary", what := "decide landmark designation or eligibility", cond := ["private owners or majority object"], quote := "Secretary will review the nomination and" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.5», "h/6", some 38⟩, rules := [{ kind := .duty, who := "NPS", what := "send notice of designation or eligibility", refs := [⟨UsLaw.Cfr.T36.«s65.5», "d/2", some 18⟩, ⟨UsLaw.Cfr.T36.«s65.5», "d/3", some 19⟩], quote := "Notice of National Historic Landmark designation" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 17, some 18, some 19, some 20, some 21, some 22, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 33, some 34, some 35, some 36, some 37, some 38] }
+
+noncomputable def c_s65_6 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s65.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s65.6», "a", some 0⟩, rules := [{ kind := .right, who := "owner of designated landmark", what := "receive certificate of designation", quote := "owner(s) will receive a certificate of" },
+        { kind := .duty, who := "NPS", what := "deliver district certificate to local official or organization", quote := "certificate will be delivered to the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.6», "b", some 1⟩, rules := [{ kind := .duty, who := "NPS", what := "invite landmark owner to accept plaque free of charge", quote := "NPS will invite the owner of" },
+        { kind := .permission, who := "district representative", what := "accept landmark plaque on behalf of owners", quote := "may accept the plaque on behalf" },
+        { kind := .duty, who := "NPS", what := "present plaque to qualifying property", cond := ["recipient agrees to display it publicly and appropriately"], quote := "plaque will be presented to properties" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.6», "c", some 2⟩, rules := [{ kind := .right, who := "recipient", what := "accept plaque at any time after designation", quote := "appropriate recipient(s) may accept the plaque" },
+        { kind := .effect, who := "acceptance of plaque", what := "transfers no ownership rights and creates no DOI interest", quote := "owners give up none of the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.6», "d", some 3⟩, rules := [{ kind := .duty, who := "NPS", what := "provide one standard certificate and plaque per landmark", amt := "1 certificate, 1 plaque", quote := "NPS will provide one standard certificate" },
+        { kind := .effect, who := "certificate and plaque", what := "remain property of NPS", quote := "certificate and plaque remain the property" },
+        { kind := .duty, who := "NPS", what := "reclaim certificate and plaque", cond := ["designation withdrawn or plaque not displayed properly"], refs := [⟨UsLaw.Cfr.T36.«s65.9», "", none⟩], quote := "certificate and the plaque, if issued," }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.6», "e", some 4⟩, rules := [{ kind := .permission, who := "NPS", what := "arrange and participate in presentation ceremony", cond := ["requested and feasible"], quote := "NPS will help arrange and participate" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s65_7 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s65.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s65.7», "a", some 0⟩, rules := [{ kind := .duty, who := "NPS", what := "maintain continuing relationship with landmark owners", quote := "NPS maintains a continuing relationship with" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.7», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "identify damaged or threatened landmarks in annual report", refs := [⟨UsLaw.Cfr.T36.«s65.4», "", none⟩], quote := "Secretary's annual report will identify those" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.7», "c", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "notify person conducting mining of irreparable loss finding", cond := ["landmark may be irreparably damaged by surface mining"], quote := "notify the person conducting such activity" },
+        { kind := .duty, who := "Secretary", what := "submit report to Advisory Council on mining threat", cond := ["landmark may be irreparably damaged by surface mining"], quote := "Submit a report thereon, including the" },
+        { kind := .duty, who := "Secretary", what := "request advice from Advisory Council on mitigating mining", cond := ["landmark may be irreparably damaged by surface mining"], quote := "Request from the Council advice as" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.7», "d", some 3⟩, rules := [{ kind := .duty, who := "NPS regional offices", what := "carry out monitoring under Preservation Assistance Division direction", quote := "Monitoring activities described in this section," }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def all : List Coverage := [c_s1202_60, c_s1202_62, c_s1202_64, c_s1202_66, c_s1202_70, c_s1202_72, c_s1202_74, c_s1202_76, c_s1202_78, c_s1202_8, c_s1202_80, c_s1202_82, c_s1202_84, c_s1202_90, c_s1202_92, c_s1202_94, c_s1206_1, c_s1206_10, c_s1206_11, c_s1206_12, c_s1206_20, c_s1206_22, c_s1206_24, c_s1206_3, c_s1206_30, c_s1206_32, c_s1206_34, c_s1206_4, c_s1206_40, c_s1206_41, c_s1206_42, c_s1206_43, c_s1206_44, c_s1206_45, c_s1206_5, c_s1206_50, c_s1206_52, c_s1206_54, c_s1206_56, c_s1206_58, c_s1206_6, c_s1206_60, c_s1206_62, c_s1206_64, c_s1206_70, c_s1206_72, c_s1206_74, c_s1206_76, c_s1206_8, c_s1206_80, c_s1206_82, c_s1206_84, c_s1206_86, c_s1206_88, c_s1206_90, c_s1208_101, c_s1208_102, c_s1208_103, c_s1208_110, c_s1208_111, c_s1208_130, c_s1208_140, c_s1208_149, c_s1208_150, c_s1208_151, c_s1208_160, c_s1208_170, c_s1211_100, c_s1211_105, c_s1211_110, c_s1211_115, c_s1211_120, c_s1211_125, c_s1211_130, c_s1211_135, c_s1211_140, c_s1211_200, c_s1211_205, c_s1211_210, c_s1211_215, c_s1211_220, c_s1211_225, c_s1211_230, c_s1211_235, c_s1211_300, c_s1211_305, c_s1211_310, c_s1211_400, c_s1211_405, c_s1211_410, c_s1211_415, c_s1211_420, c_s1211_425, c_s1211_430, c_s1211_435, c_s1211_440, c_s1211_445, c_s1211_450, c_s1211_455, c_s1211_500, c_s1211_505, c_s1211_510, c_s1211_515, c_s1211_520, c_s1211_525, c_s1211_530, c_s1211_535, c_s1211_540, c_s1211_545, c_s1211_550, c_s1211_600, c_s1211_605, c_s1211_610, c_s1211_615, c_s1211_620, c_s1211_625, c_s1211_630, c_s1211_635, c_s1212_100, c_s1212_105]
+noncomputable def c_s65_8 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s65.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s65.8», "a", some 0⟩, rules := [{ kind := .effect, who := "boundary enlargement", what := "approved only when area possesses or contributes directly to landmark characteristics", quote := "approved only when the area" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.8», "b", some 1⟩, rules := [{ kind := .effect, who := "boundary reduction", what := "approved only when area does not possess or lost landmark characteristics", quote := "approved only when the area" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.8», "c", some 2⟩, rules := [{ kind := .permission, who := "anyone", what := "submit landmark boundary enlargement or reduction proposal to History Division NPS", quote := "may be submitted to or can" },
+        { kind := .power, who := "NPS", what := "restudy landmark and make proposal under 65.5(c)-(h)", refs := [⟨UsLaw.Cfr.T36.«s65.5», "c", some 9⟩, ⟨UsLaw.Cfr.T36.«s65.5», "d", some 16⟩, ⟨UsLaw.Cfr.T36.«s65.5», "e", some 23⟩, ⟨UsLaw.Cfr.T36.«s65.5», "f", some 27⟩, ⟨UsLaw.Cfr.T36.«s65.5», "g", some 31⟩, ⟨UsLaw.Cfr.T36.«s65.5», "h", some 32⟩], quote := "NPS may restudy the National" },
+        { kind := .procedure, who := "NPS", what := "notify only owners in newly nominated area for boundary enlargement", cond := ["boundary enlargements"], quote := "only those owners in the newly" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.8», "d/1", some 4⟩, rules := [{ kind := .duty, who := "NPS", what := "provide written notice of proposed boundary and allow 30 to 60 days", when := "no specific boundary identified at designation", amt := "30 to 60 days", refs := [⟨UsLaw.Cfr.T36.«s65.5», "d/3", some 19⟩], quote := "NPS shall provide notice, in writing" },
+        { kind := .procedure, who := "NPS", what := "publish proposed boundaries in Federal Register and submit to congressional committees", cond := ["landmark district with no boundaries established"], amt := "30 to 60 days", quote := "proposed boundaries shall be published" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.8», "d/2", some 5⟩, rules := [{ kind := .duty, who := "NPS", what := "submit proposed boundary and comments to Associate Director for National Register Programs", quote := "shall be submitted to the Associated" },
+        { kind := .power, who := "Associate Director for National Register Programs NPS", what := "approve boundary without reference to Advisory Board or Secretary", quote := "who may approve the boundary without" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.8», "d/3", some 6⟩, rules := [{ kind := .duty, who := "NPS", what := "provide written notice of approved boundary to d(1) parties and in Federal Register", refs := [⟨UsLaw.Cfr.T36.«s65.8», "d/1", some 4⟩], quote := "NPS will provide written notice" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.8», "d/4", some 7⟩, rules := [{ kind := .duty, who := "National Register of Historic Places NPS", what := "handle management of activities described in d(1)-(3)", refs := [⟨UsLaw.Cfr.T36.«s65.8», "d/1", some 4⟩, ⟨UsLaw.Cfr.T36.«s65.8», "d/2", some 5⟩, ⟨UsLaw.Cfr.T36.«s65.8», "d/3", some 6⟩], quote := "Management of the activities described" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.8», "e", some 8⟩, rules := [{ kind := .power, who := "Chief, History Division", what := "approve technical correction to boundary without Board review or Secretarial approval", quote := "may be approved by the Chief" },
+        { kind := .duty, who := "NPS", what := "provide written notice of technical correction to d(1) parties", refs := [⟨UsLaw.Cfr.T36.«s65.8», "d/1", some 4⟩], quote := "NPS will provide notice, in writing" }] }],
+    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s65_9 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s65.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s65.9», "a", some 0⟩, rules := [{ kind := .procedure, who := "Secretary", what := "consider landmarks for withdrawal of designation only upon owner request or Secretary initiative", quote := "will be considered for withdrawal" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.9», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.9», "b/1", some 2⟩, rules := [{ kind := .effect, who := "landmark withdrawal", what := "justified if property ceased to meet criteria due to lost qualities", quote := "The property has ceased to meet" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.9», "b/2", some 3⟩, rules := [{ kind := .effect, who := "landmark withdrawal", what := "justified if additional information shows conclusively lack of sufficient significance", quote := "Additional information shows conclusively that" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.9», "b/3", some 4⟩, rules := [{ kind := .effect, who := "landmark withdrawal", what := "justified if professional error in designation", quote := "Professional error in the designation" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.9», "b/4", some 5⟩, rules := [{ kind := .effect, who := "landmark withdrawal", what := "justified if prejudicial procedural error in designation process", quote := "Prejudicial procedural error in the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.9», "c", some 6⟩, rules := [{ kind := .effect, who := "landmark designated before December 13, 1980", what := "dedesignated only on grounds established in (b)(1)", quote := "can be dedesignated only on" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.9», "d", some 7⟩, rules := [{ kind := .permission, who := "owner", what := "appeal to have property dedesignated by submitting request stating grounds to Chief", quote := "owner may appeal to have" },
+        { kind := .duty, who := "NPS", what := "respond within 60 days regarding sufficiency of documentation for restudy", amt := "60 days", quote := "appellant will receive a response within" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.9», "e", some 8⟩, rules := [{ kind := .power, who := "Secretary", what := "initiate restudy and withdrawal proposal as specified in 65.5(c)-(h)", refs := [⟨UsLaw.Cfr.T36.«s65.5», "c", some 9⟩, ⟨UsLaw.Cfr.T36.«s65.5», "d", some 16⟩, ⟨UsLaw.Cfr.T36.«s65.5», "e", some 23⟩, ⟨UsLaw.Cfr.T36.«s65.5», "f", some 27⟩, ⟨UsLaw.Cfr.T36.«s65.5», "g", some 31⟩, ⟨UsLaw.Cfr.T36.«s65.5», "h", some 32⟩], quote := "Secretary may initiate a restudy" },
+        { kind := .prohibition, who := "Secretary", what := "submit withdrawal proposal to Advisory Board if grounds are procedural", cond := ["grounds for removal are procedural"], quote := "Proposals will not be submitted to" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.9», "f/1", some 10⟩, rules := [{ kind := .effect, who := "property", what := "remain listed in National Register if Keeper determines criteria met under 36 CFR 60.4", exc := ["property redesignated on procedural grounds"], refs := [⟨UsLaw.Cfr.T36.«s60.4», "", none⟩], quote := "property will remain listed in the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.9», "f/2", some 11⟩, rules := [{ kind := .effect, who := "property withdrawn for procedural error", what := "automatically considered eligible for inclusion in National Register as Landmark", quote := "automatically be considered eligible for inclusion" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.9», "g/1", some 13⟩, rules := [{ kind := .duty, who := "NPS", what := "provide written notice of withdrawal and status and report to designated parties", refs := [⟨UsLaw.Cfr.T36.«s65.5», "d/3", some 19⟩], quote := "National Park Service will provide written" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.9», "g/2", some 14⟩, rules := [{ kind := .duty, who := "NPS", what := "publish notice of withdrawal and related determinations periodically in Federal Register", quote := "Notice of withdrawal of designation and" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.9», "h", some 15⟩, rules := [{ kind := .duty, who := "NPS", what := "reclaim certificate and plaque upon landmark designation withdrawal", quote := "NPS will reclaim the certificate and" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s65.9», "h/i", some 16⟩, rules := [{ kind := .effect, who := "owner", what := "not considered to have exhausted administrative remedies until after appeal and response", quote := "not be considered as having exhausted" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s67_1 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s67.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s67.1», "a", some 0⟩, rules := [{ kind := .power, who := "NPS WASO", what := "issue historic preservation tax certifications under delegation from Secretary", refs := [⟨UsLaw.Usc.T26.«s47», "", none⟩], quote := "the following office issues those certifications" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.1», "b", some 1⟩, rules := [{ kind := .power, who := "NPS WASO", what := "establish program direction and consider appeals of certification denials", quote := "NPS WASO establishes program direction and" },
+        { kind := .duty, who := "owner", what := "provide sufficient documentation to Secretary to make certification decisions", quote := "responsibility of owners wishing certifications to" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.1», "c", some 2⟩, rules := [{ kind := .power, who := "SHPO", what := "participate in review of certification requests through recommendations to Secretary", quote := "participate in the review of requests" },
+        { kind := .effect, who := "NPS", what := "not responsible for any actions errors or omissions of SHPO", quote := "NPS is not responsible for any" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.1», "c/1", some 3⟩, rules := [{ kind := .duty, who := "owner", what := "send requests for certifications and approvals first to appropriate SHPO", quote := "Requests for certifications and approvals of" },
+        { kind := .power, who := "Secretary", what := "make all certification decisions based on professional review", quote := "all certification decisions are made by" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.1», "c/2", some 4⟩, rules := [{ kind := .permission, who := "State", what := "choose not to participate in review of certification requests", quote := "State may choose not to participate" },
+        { kind := .duty, who := "State", what := "notify Secretary in writing of nonparticipation in comment process", cond := ["not wishing to participate"], quote := "should notify the Secretary in writing" },
+        { kind := .permission, who := "owner", what := "send applications directly to NPS WASO", cond := ["State does not participate in review"], quote := "sending their applications directly to the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.1», "d", some 5⟩, rules := [{ kind := .power, who := "Internal Revenue Service", what := "responsible for all procedures legal determinations and regulations concerning tax consequences", quote := "Internal Revenue Service is responsible for" },
+        { kind := .effect, who := "certification made by Secretary", what := "not binding upon Internal Revenue Service or Secretary of the Treasury", quote := "not be considered as binding upon" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s67_10 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s67.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s67.10», "a", some 0⟩, rules := [{ kind := .right, who := "owner or authorized representative", what := "appeal certifications, denials of certification, or decisions under § 67.6(f)", refs := [⟨UsLaw.Cfr.T36.«s67.6», "f", some 18⟩], quote := "may appeal any of the certifications or" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.10», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.10», "a/1/i", some 2⟩, rules := [{ kind := .procedure, who := "appellant", what := "submit appeal in writing", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.10», "a/1/ii", some 3⟩, rules := [{ kind := .procedure, who := "appellant", what := "address appeal to Chief Appeals Officer", quote := "Be addressed to the Chief Appeals Officer" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.10», "a/1/iii", some 4⟩, rules := [{ kind := .procedure, who := "appellant", what := "ensure appeal received by NPS within 30 days of decision", quote := "Be received by NPS within 30 days" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.10», "a/1/iv", some 5⟩, rules := [{ kind := .procedure, who := "appellant", what := "include all information owner wishes considered", quote := "Include all information the owner wishes the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.10», "a/2", some 6⟩, rules := [{ kind := .right, who := "appellant", what := "request meeting to discuss appeal", quote := "appellant may request a meeting to discuss" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.10», "a/3", some 7⟩, rules := [{ kind := .duty, who := "NPS", what := "notify SHPO that appeal is pending", quote := "NPS will notify the SHPO that an" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.10», "a/4", some 8⟩, rules := [{ kind := .duty, who := "Chief Appeals Officer", what := "consider record and provide written decision promptly", quote := "Chief Appeals Officer will consider the record" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.10», "a/5", some 9⟩, rules := [{ kind := .effect, who := "appeal under section", what := "constitutes administrative review not adjudicative proceeding", quote := "constitute an administrative review of the decision" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.10», "b", some 10⟩, rules := [{ kind := .prohibition, who := "owner", what := "not appeal denial of preliminary determination of significance", quote := "denial of a preliminary determination of significance" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.10», "c", some 11⟩, rules := [{ kind := .power, who := "Chief Appeals Officer", what := "reverse, affirm, resubmit, or withhold decision on appeal", refs := [⟨UsLaw.Cfr.T36.«s67.6», "b/2", some 5⟩], quote := "Chief Appeals Officer's decision may" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.10», "c/1", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.10», "c/2", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.10», "c/3", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.10», "c/4", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.10», "d", some 16⟩, rules := [{ kind := .effect, who := "decision of Chief Appeals Officer", what := "is final administrative decision on appeal", quote := "shall be the final administrative decision on" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s67_11 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s67.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s67.11», "a", some 0⟩, rules := [{ kind := .effect, who := "certification review fees", what := "charged according to schedule published in Federal Register", quote := "Fees are charged for reviewing certification requests" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.11», "b", some 1⟩, rules := [{ kind := .duty, who := "NPS", what := "withhold certification decision until remittance is received", quote := "decision will not be issued on an" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.11», "c", some 2⟩, rules := [{ kind := .effect, who := "certification fees", what := "are nonrefundable", quote := "Fees are nonrefundable." }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s67_2 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s67.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s67.2», "", none⟩, rules := [{ kind := .definition, who := "Certified Historic Structure", what := "depreciable building individually listed in Register or certified significant to historic district", refs := [⟨UsLaw.Usc.T26.«s47», "", none⟩, ⟨UsLaw.Usc.T26.«s167», "", none⟩], quote := "Certified Historic Structure means a building" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.2», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.2», "b", some 1⟩, rules := [{ kind := .effect, who := "single condominium apartment unit", what := "not independently considered certified historic structure", quote := "are no independently considered certified historic" },
+        { kind := .effect, who := "rowhouses", what := "considered as separate buildings even with party walls", quote := "Rowhouses, even with abutting or party" },
+        { kind := .definition, who := "Certified Rehabilitation", what := "certified rehabilitation of certified historic structure consistent with historic character", quote := "Certified Rehabilitation means any rehabilitation of" },
+        { kind := .definition, who := "Duly Authorized Representative", what := "Chief Elected Official or authorized representative applying for statute/district certification", quote := "Duly Authorized Representative means a State" },
+        { kind := .definition, who := "Historic District", what := "geographically definable area possessing significant concentration linkage or continuity of sites/structures", quote := "Historic District means a geographically definable" },
+        { kind := .definition, who := "Inspection", what := "visit by Secretary representative or SHPO to review structure or rehabilitation", quote := "Inspection means a visit by an" },
+        { kind := .definition, who := "National Register of Historic Places", what := "National Register of significant historic properties maintained under NHPA section 101(a)(1)", quote := "National Register of Historic Places means" },
+        { kind := .definition, who := "Owner", what := "person partnership corporation or agency holding fee-simple interest or recognized by IRC", quote := "Owner means a person, partnership, corporation" },
+        { kind := .definition, who := "Property", what := "building and its site and landscape features", quote := "Property means a building and its" },
+        { kind := .definition, who := "Registered Historic District", what := "district listed in National Register or certified state/local historic district", quote := "Registered Historic District means any district" },
+        { kind := .definition, who := "Rehabilitation", what := "returning building to utility while preserving significant historic features", quote := "Rehabilitation means the process of returning" },
+        { kind := .definition, who := "Standards for Rehabilitation", what := "Secretary Standards for Rehabilitation set forth in section 67.7", refs := [⟨UsLaw.Cfr.T36.«s67.7», "", none⟩], quote := "Standards for Rehabilitation means the Secretary's" },
+        { kind := .definition, who := "State Historic Preservation Officer", what := "official designated to act as liaison for administering State historic preservation", quote := "State Historic Preservation Officer means the" },
+        { kind := .definition, who := "State or Local Statute", what := "law of State or local government designating or providing method for district", quote := "State or Local Statute means a" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s67_3 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s67.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s67.3», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.3», "a/1", some 1⟩, rules := [{ kind := .permission, who := "fee simple owner", what := "apply for certifications described in §§ 67.4 and 67.6", refs := [⟨UsLaw.Cfr.T36.«s67.4», "", none⟩, ⟨UsLaw.Cfr.T36.«s67.6», "", none⟩], quote := "" },
+        { kind := .duty, who := "applicant", what := "accompany application with written statement from fee simple owner", cond := ["application made by other than fee simple owner"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.3», "a/2", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "determine whether property in registered historic district qualifies as certified", refs := [⟨UsLaw.Cfr.T36.«s67.3», "a/2", some 2⟩], quote := "" },
+        { kind := .duty, who := "Secretary", what := "notify fee simple owner, inform of tax consequences, permit 30-day comment", exc := ["time period for comment waived by owner"], refs := [⟨UsLaw.Cfr.T36.«s67.3», "a/2", some 2⟩], quote := "" },
+        { kind := .permission, who := "fee simple owner", what := "waive 30-day time period for comment", refs := [⟨UsLaw.Cfr.T36.«s67.3», "a/2", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.3», "a/3", some 3⟩, rules := [{ kind := .power, who := "Secretary", what := "undertake certifications in §§ 67.4 and 67.6 on own initiative", refs := [⟨UsLaw.Cfr.T36.«s67.3», "a/2", some 2⟩, ⟨UsLaw.Cfr.T36.«s67.4», "", none⟩, ⟨UsLaw.Cfr.T36.«s67.6», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.3», "a/4", some 4⟩, rules := [{ kind := .right, who := "property owner", what := "request preliminary determination whether property qualifies as certified historic structure", refs := [⟨UsLaw.Cfr.T36.«s67.4», "", none⟩, ⟨UsLaw.Cfr.T36.«s67.5», "c", some 5⟩], quote := "" },
+        { kind := .effect, who := "preliminary determination", what := "is not binding on Secretary", quote := "" },
+        { kind := .effect, who := "preliminary determination", what := "becomes final upon listing of property or district in National Register", quote := "" },
+        { kind := .effect, who := "preliminary determination", what := "becomes final when district documentation is formally amended", scope := "properties outside period or area of significance", quote := "" },
+        { kind := .effect, who := "certified historic structure designation", what := "is denied if property no longer contributes due to post-determination changes", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.3», "a/5", some 5⟩, rules := [{ kind := .right, who := "property owner", what := "obtain determination whether rehabilitation proposal meets Standards for Rehabilitation", cond := ["owner requested preliminary determination of significance"], refs := [⟨UsLaw.Cfr.T36.«s67.3», "a/4", some 4⟩, ⟨UsLaw.Cfr.T36.«s67.6», "", none⟩], quote := "" },
+        { kind := .effect, who := "final certification of rehabilitation", what := "issued only to owners of certified historic structures", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.3», "b", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.3», "b/1", some 7⟩, rules := [{ kind := .procedure, who := "applicant", what := "request certifications on Historic Preservation Certification Applications", amt := "2 copies", refs := [⟨UsLaw.Usc.T44.«s3507», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.3», "b/2", some 8⟩, rules := [{ kind := .right, who := "applicant", what := "obtain application forms from NPS WASO or SHPOs", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.3», "b/3", some 9⟩, rules := [{ kind := .procedure, who := "applicant", what := "send requests to SHPO in participating States or NPS WASO", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.3», "b/4", some 10⟩, rules := [{ kind := .duty, who := "NPS", what := "notify owner of additional information needed", cond := ["adequate documentation is not provided"], refs := [⟨UsLaw.Cfr.T36.«s67.4», "", none⟩, ⟨UsLaw.Cfr.T36.«s67.6», "", none⟩], quote := "" },
+        { kind := .effect, who := "review period", what := "failure to complete review within designated periods does not waive requirements", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.3», "b/5", some 11⟩, rules := [{ kind := .effect, who := "application approval", what := "conveyed only in writing by authorized officials of NPS", quote := "" },
+        { kind := .procedure, who := "applicant", what := "resolve discrepancy between application form and supplementary material in writing", quote := "" },
+        { kind := .effect, who := "application form description", what := "takes precedence if discrepancy is not resolved", quote := "" },
+        { kind := .penalty, who := "applicant", what := "criminal fine or imprisonment for falsification of factual representations", amt := "up to $10000; up to 5 years", refs := [⟨UsLaw.Usc.T18.«s1001», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.3», "b/6", some 12⟩, rules := [{ kind := .duty, who := "owner", what := "notify Secretary if application reviews not completed within specified periods", quote := "" },
+        { kind := .duty, who := "Secretary", what := "consult with appropriate office to ensure timely review", when := "notified by owner", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.3», "b/7", some 13⟩, rules := [{ kind := .duty, who := "owner", what := "submit part 1 of application prior to or with part 2", quote := "" },
+        { kind := .effect, who := "part 2 application", what := "will not be processed until adequately documented part 1 acted upon", exc := ["property is already certified historic structure"], quote := "" },
+        { kind := .prohibition, who := "NPS", what := "undertake reviews of rehabilitation projects if owner objected to listing", quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s67_4 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s67.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s67.4», "a", some 0⟩, rules := [{ kind := .permission, who := "owner", what := "request certification of historic significance", refs := [⟨UsLaw.Cfr.T36.«s67.4», "a/1", some 1⟩, ⟨UsLaw.Cfr.T36.«s67.4», "a/2", some 2⟩, ⟨UsLaw.Cfr.T36.«s67.4», "a/3", some 3⟩, ⟨UsLaw.Cfr.T36.«s67.4», "a/4", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.4», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.4», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.4», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.4», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.4», "b", some 5⟩, rules := [{ kind := .permission, who := "owner", what := "consult National Register listing in Federal Register or contact SHPO", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.4», "c", some 6⟩, rules := [{ kind := .duty, who := "owner", what := "complete part 1 of Historic Preservation Certification Application", refs := [⟨UsLaw.Cfr.T36.«s67.3», "a/4", some 4⟩, ⟨UsLaw.Cfr.T36.«s67.4», "c/1", some 7⟩, ⟨UsLaw.Cfr.T36.«s67.4», "c/2", some 8⟩, ⟨UsLaw.Cfr.T36.«s67.4», "c/3", some 9⟩, ⟨UsLaw.Cfr.T36.«s67.4», "c/4", some 10⟩, ⟨UsLaw.Cfr.T36.«s67.4», "c/5", some 11⟩, ⟨UsLaw.Cfr.T36.«s67.4», "c/6", some 12⟩, ⟨UsLaw.Cfr.T36.«s67.4», "c/7", some 13⟩, ⟨UsLaw.Cfr.T36.«s67.4», "c/8", some 14⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.4», "c/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.4», "c/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.4», "c/3", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.4», "c/4", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.4», "c/5", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.4», "c/6", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.4», "c/7", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.4», "c/8", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.4», "d", some 15⟩, rules := [{ kind := .effect, who := "individually listed property", what := "generally considered certified historic structure without further certification", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.4», "d/1", some 16⟩, rules := [{ kind := .procedure, who := "owner", what := "refer to delisting procedures in 36 CFR part 60", cond := ["individually listed property has lost nomination characteristics"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.4», "d/2", some 17⟩, rules := [{ kind := .duty, who := "owner", what := "submit single part 1 application describing all buildings within listing", cond := ["property includes more than one building"], refs := [⟨UsLaw.Cfr.T36.«s67.4», "c", some 6⟩, ⟨UsLaw.Cfr.T36.«s67.5», "", none⟩], quote := "" },
+        { kind := .duty, who := "Secretary", what := "utilize Standards for Evaluating Significance to determine contributing buildings", refs := [⟨UsLaw.Cfr.T36.«s67.5», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.4», "e", some 18⟩, rules := [{ kind := .effect, who := "functionally related buildings", what := "treated as single certified historic structure when rehabilitated together", refs := [⟨UsLaw.Cfr.T36.«s67.4», "i", some 30⟩, ⟨UsLaw.Cfr.T36.«s67.6», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.4», "f", some 19⟩, rules := [{ kind := .procedure, who := "applicant", what := "meet documentation requirements and include SHPO or representative written assurance", quote := "" },
+        { kind := .effect, who := "preliminary determination", what := "will not become final unless listing occurs or documentation is approved", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.4», "g", some 20⟩, rules := [{ kind := .effect, who := "district properties", what := "presumed to contribute to significance unless certified nonsignificant", refs := [⟨UsLaw.Usc.T26.«s47», "", none⟩], quote := "" },
+        { kind := .duty, who := "owner", what := "obtain certification of nonsignificance to qualify for other rehabilitation credits", refs := [⟨UsLaw.Usc.T26.«s47», "", none⟩], quote := "" },
+        { kind := .right, who := "owner", what := "request certification of nonsignificance prior to substantial rehabilitation", cond := ["began or completed rehabilitation without knowledge of requirements"], refs := [⟨UsLaw.Cfr.T36.«s67.4», "c", some 6⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.4», "h", some 21⟩, rules := [{ kind := .effect, who := "moved building", what := "may be removed from Register or denied certification of significance", refs := [⟨UsLaw.Cfr.T36.«s67.4», "h/1", some 22⟩, ⟨UsLaw.Cfr.T36.«s67.4», "h/2", some 28⟩, ⟨UsLaw.Cfr.T36.«s67.4», "h/3", some 29⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.4», "h/1", some 22⟩, rules := [{ kind := .duty, who := "owner", what := "submit documentation demonstrating effect, photographs, evidence, character, and moving method", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.4», "h/1/i", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.4», "h/1/ii", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.4», "h/1/iii", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.4», "h/1/iv", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.4», "h/1/v", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.4», "h/2", some 28⟩, rules := [{ kind := .duty, who := "owner", what := "follow 36 CFR part 60 procedures prior to move", scope := "individually listed buildings", quote := "" },
+        { kind := .permission, who := "owner", what := "submit part 1 application for preliminary determination regarding move", quote := "" },
+        { kind := .duty, who := "SHPO", what := "follow remaining 36 CFR part 60 procedures", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.4», "h/3", some 29⟩, rules := [{ kind := .duty, who := "owner", what := "submit part 1 application containing required moving information", cond := ["moving building into or within registered historic district"], refs := [⟨UsLaw.Cfr.T36.«s67.4», "h/1", some 22⟩, ⟨UsLaw.Cfr.T36.«s67.4», "i", some 30⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.4», "i", some 30⟩, rules := [{ kind := .procedure, who := "Secretary", what := "evaluate district properties using Standards for Evaluating Significance", refs := [⟨UsLaw.Cfr.T36.«s67.5», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.4», "j", some 31⟩, rules := [{ kind := .duty, who := "Secretary", what := "send written notification of significance determination to owner and SHPO", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.4», "k", some 32⟩, rules := [{ kind := .duty, who := "owner", what := "report substantial damage, alteration, or changes to Secretary through SHPO", when := "after significance certification and prior to rehabilitation certification", refs := [⟨UsLaw.Cfr.T36.«s67.6», "f", some 18⟩], quote := "" },
+        { kind := .power, who := "Secretary", what := "withdraw certification of significance upon 30 days notice", cond := ["property has been damaged, altered, or changed"], refs := [⟨UsLaw.Cfr.T36.«s67.10», "", none⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32] }
+
+noncomputable def c_s67_5 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s67.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s67.5», "a", some 0⟩, rules := [{ kind := .procedure, who := "Secretary", what := "review properties to determine if they contribute", quote := "Properties located within registered historic districts" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.5», "a/1", some 1⟩, rules := [{ kind := .definition, who := "building contributing to the historic significance of a district", what := "building that adds to district's sense of time, place, development", quote := "A building contributing to the historic" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.5», "a/2", some 2⟩, rules := [{ kind := .definition, who := "building not contributing to the historic significance of a district", what := "building that does not add or whose integrity is irretrievably lost", quote := "A building not contributing to the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.5», "a/3", some 3⟩, rules := [{ kind := .effect, who := "building built within past 50 years", what := "not considered contributing to district significance", exc := ["strong justification given", "district attributes less than 50 years old"], quote := "Ordinarily buildings that have been built" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.5», "b", some 4⟩, rules := [{ kind := .effect, who := "condemnation order", what := "not sufficient evidence alone for nonsignificance certification", quote := "will not of itself be considered" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.5», "c", some 5⟩, rules := [{ kind := .procedure, who := "Secretary", what := "evaluate significance using application, National Register documentation, other info", refs := [⟨UsLaw.Cfr.T36.«s67.5», "c", some 5⟩], quote := "Certifications of significance and nonsignificance will" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.5», "d", some 6⟩, rules := [{ kind := .effect, who := "certifications of significance", what := "evaluate appearance and condition of property before rehabilitation", when := "rehabilitation credits are sought", quote := "certifications of significance will be made" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.5», "e", some 7⟩, rules := [{ kind := .effect, who := "property with obscured facade", what := "presumed contributing and not eligible for other tax credits", cond := ["obscuring nonhistoric material remains on nonsignificance request"], refs := [⟨UsLaw.Cfr.T36.«s67.4», "a/2", some 2⟩, ⟨UsLaw.Usc.T26.«s47», "", none⟩], quote := "the property will be presumed to" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.5», "f", some 8⟩, rules := [{ kind := .other, who := "SHPO and NPS WASO", what := "provide additional guidance on historic significance certifications", quote := "Additional guidance on certifications of historic" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s67_6 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s67.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s67.6», "a", some 0⟩, rules := [{ kind := .duty, who := "owner", what := "comply with procedures and pay fee before certification", refs := [⟨UsLaw.Cfr.T36.«s67.11», "", none⟩], quote := "shall comply with the procedures listed" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.6», "a/1", some 1⟩, rules := [{ kind := .duty, who := "owner", what := "complete part 2 of application with required documentation", quote := "an owner must complete part 2" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.6», "a/2", some 2⟩, rules := [{ kind := .duty, who := "owner", what := "submit Request for Certification of Completed Work with required items", when := "requesting certification of completed rehabilitation project", quote := "the owner shall submit a Request" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.6», "b", some 3⟩, rules := [{ kind := .definition, who := "rehabilitation project for certification purposes", what := "all work on structure, site, environment, and related work", quote := "encompasses all work on the interior" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.6», "b/1", some 4⟩, rules := [{ kind := .duty, who := "owner", what := "ensure all project elements meet Standards for Rehabilitation", refs := [⟨UsLaw.Cfr.T36.«s67.7», "", none⟩], quote := "must meet the Secretary's ten Standards" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.6», "b/2", some 5⟩, rules := [{ kind := .power, who := "Secretary", what := "deny certification or withhold decision pending IRS ruling", cond := ["project does not include entire rehabilitation project"], quote := "may choose to deny a rehabilitation" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.6», "b/3", some 6⟩, rules := [{ kind := .effect, who := "Secretary", what := "determine conformance based on property condition prior to rehabilitation", refs := [⟨UsLaw.Cfr.T36.«s67.6», "b/3", some 6⟩], quote := "Conformance to the Standards will be" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.6», "b/4", some 7⟩, rules := [{ kind := .effect, who := "Secretary", what := "issue certification on overall project or per structure", quote := "rehabilitation certification will be issued on" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.6», "b/5", some 8⟩, rules := [{ kind := .permission, who := "Secretary", what := "approve demolition of functionally related component", cond := ["component outside period, irretrievably lost, or secondary"], refs := [⟨UsLaw.Cfr.T36.«s67.4», "a", some 0⟩], quote := "demolition of a component may be" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.6», "b/5/i", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.6», "b/5/ii", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.6», "b/5/iii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.6», "b/6", some 12⟩, rules := [{ kind := .procedure, who := "Secretary", what := "review project first regarding structure and second regarding district", quote := "the Secretary will review the rehabilitation" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.6», "b/7", some 13⟩, rules := [{ kind := .effect, who := "Secretary", what := "base certification decision on review of overall rehabilitation project", when := "owner requests certification for portion of structure", quote := "will be based on review of" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.6», "b/8", some 14⟩, rules := [{ kind := .effect, who := "NPS", what := "consider 60-month phased project as single rehabilitation", refs := [⟨UsLaw.Usc.T26.«s47», "", none⟩, ⟨UsLaw.Cfr.T26.«s1.48-12», "", none⟩], quote := "the NPS will consider the project" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.6», "c", some 15⟩, rules := [{ kind := .duty, who := "Secretary", what := "determine consistency with Standards and notify owner in writing", refs := [⟨UsLaw.Cfr.T36.«s67.6», "f", some 18⟩], quote := "the Secretary shall determine if the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.6», "d", some 16⟩, rules := [{ kind := .duty, who := "owner", what := "promptly bring substantive work changes in writing through SHPO", quote := "substantive changes in the work as" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.6», "e", some 17⟩, rules := [{ kind := .power, who := "Secretary", what := "inspect completed projects and revoke certification within five years", quote := "The Secretary reserves the right to" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.6», "f", some 18⟩, rules := [{ kind := .procedure, who := "Secretary", what := "send explanatory letter and take delisting or decertification action", refs := [⟨UsLaw.Cfr.T36.«s67.4», "", none⟩, ⟨UsLaw.Cfr.T36.«s67.5», "", none⟩], quote := "an explanatory letter will be sent" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
+
+noncomputable def c_s67_7 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s67.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s67.7», "a", some 0⟩, rules := [{ kind := .effect, who := "rehabilitation project", what := "qualifies as certified rehabilitation only if consistent with historic character", quote := "to determine if a rehabilitation project qualifies" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.7», "b", some 1⟩, rules := [{ kind := .procedure, who := "Secretary", what := "apply Standards in reasonable manner considering economic and technical feasibility", quote := "applied to specific rehabilitation projects in" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.7», "b/1", some 2⟩, rules := [{ kind := .duty, who := "property owner", what := "use property for historic purpose or compatible new use", quote := "property shall be used for its historic" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.7», "b/2", some 3⟩, rules := [{ kind := .duty, who := "property owner", what := "retain and preserve historic character and avoid removing historic materials", quote := "historic character of a property shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.7», "b/3", some 4⟩, rules := [{ kind := .duty, who := "property owner", what := "recognize property as physical record and avoid conjectural changes", quote := "Each property shall be recognized as a" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.7», "b/4", some 5⟩, rules := [{ kind := .duty, who := "property owner", what := "retain and preserve changes acquiring historic significance", quote := "changes that have acquired historic significance" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.7», "b/5", some 6⟩, rules := [{ kind := .duty, who := "property owner", what := "preserve distinctive features finishes and craftsmanship techniques", quote := "Distinctive features, finishes, and construction techniques" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.7», "b/6", some 7⟩, rules := [{ kind := .duty, who := "property owner", what := "repair deteriorated features or match old upon replacement", quote := "Deteriorated historic features shall be repaired" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.7», "b/7", some 8⟩, rules := [{ kind := .prohibition, who := "property owner", what := "not use damaging chemical or physical treatments", quote := "treatments, such as sandblasting, that cause" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.7», "b/8", some 9⟩, rules := [{ kind := .duty, who := "property owner", what := "protect archeological resources and undertake mitigation if disturbed", quote := "Significant archeological resources affected by a" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.7», "b/9", some 10⟩, rules := [{ kind := .duty, who := "property owner", what := "avoid destroying historic materials and make new work compatible", quote := "New additions, exterior alterations, or related" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.7», "b/10", some 11⟩, rules := [{ kind := .duty, who := "property owner", what := "undertake additions so property integrity remains unimpaired if removed", quote := "New additions and adjacent or related new" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.7», "c", some 12⟩, rules := [{ kind := .duty, who := "property owner", what := "match quality of materials and craftsmanship to historic building", quote := "quality of materials and craftsmanship used in" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.7», "d", some 13⟩, rules := [{ kind := .permission, who := "Secretary", what := "consider dismantling and rebuilding portions as certified rehabilitation", cond := ["justified by documentation", "significant features retained", "adequate materials retained"], quote := "Secretary will consider such extreme intervention" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.7», "d/1", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.7», "d/2", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.7», "d/3", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.7», "e", some 17⟩, rules := [{ kind := .effect, who := "Secretary's Standards for Rehabilitation", what := "take precedence over other regulations and codes", quote := "Standards for Rehabilitation take precedence over" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.7», "f", some 18⟩, rules := [{ kind := .effect, who := "certified historic structure qualities", what := "determined taking into account all available information", quote := "determined taking into account all available information" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
+
+noncomputable def c_s67_8 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s67.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s67.8», "a", some 0⟩, rules := [{ kind := .definition, who := "State or local statute", what := "law designating or providing method for designating historic districts", quote := "State or local statute is a law" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.8», "b", some 1⟩, rules := [{ kind := .purpose, who := "Secretary", what := "encourage State consultation with local officials prior to request", quote := "Secretary encourages State governments to notify" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.8», "c", some 2⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "not certify State enabling legislation unless accompanied by implementing statutes", quote := "will not be certified unless accompanied" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.8», "d", some 3⟩, rules := [{ kind := .permission, who := "Chief Elected Official", what := "request certification of State or local statutes", quote := "Requests for certification of State or local" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.8», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.8», "e/1", some 5⟩, rules := [{ kind := .procedure, who := "authorized representative", what := "submit written certification request with documentation and statutes", quote := "request shall be made in writing from" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.8», "e/2", some 6⟩, rules := [{ kind := .procedure, who := "applicant", what := "send requests to SHPO or NPS WASO", quote := "Requests shall be sent to the SHPO" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.8», "e/3", some 7⟩, rules := [{ kind := .duty, who := "Secretary", what := "review statute, allow SHPO 30-day comments, and certify if conforming", quote := "Secretary shall review the statute(s) and" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.8», "e/4", some 8⟩, rules := [{ kind := .procedure, who := "Secretary", what := "provide written notification of decision within 30 days of receipt", quote := "written notification within 30 days of" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.8», "f", some 9⟩, rules := [{ kind := .duty, who := "State or local government", what := "notify Secretary upon repeal of certified statute", quote := "must notify the Secretary in the event" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.8», "g", some 10⟩, rules := [{ kind := .power, who := "Secretary", what := "withdraw statute certification on own initiative upon 30 days notice", cond := ["statute repealed or amended inconsistently"], quote := "Secretary may withdraw certification of a statute" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s67_9 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s67.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s67.9», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "require district certification before processing individual property certification requests", quote := "must also be certified by the Secretary" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.9», "b", some 1⟩, rules := [{ kind := .effect, who := "uncertified State or local district", what := "section provisions do not apply to properties within it", quote := "provision described herein will not apply" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.9», "c", some 2⟩, rules := [{ kind := .effect, who := "authorized representative", what := "considered official responsible for submitting district documentation", quote := "Secretary considers the duly authorized representative" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.9», "d", some 3⟩, rules := [{ kind := .procedure, who := "applicant", what := "send requests with documentation to SHPO or NPS WASO", quote := "Requests shall be sent to the SHPO" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.9», "d/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.9», "d/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.9», "d/3", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.9», "d/4", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.9», "d/5", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.9», "e", some 9⟩, rules := [{ kind := .duty, who := "Secretary", what := "evaluate districts using National Register criteria within 30 days of receipt", quote := "evaluated using the National Register criteria" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.9», "f", some 10⟩, rules := [{ kind := .effect, who := "certification of statutes and districts", what := "does not constitute certification of individual properties or projects", quote := "does not constitute certification of significance" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.9», "g", some 11⟩, rules := [{ kind := .effect, who := "certified district", what := "determined eligible for listing in National Register and published", quote := "determined eligible for listing in the National" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.9», "h", some 12⟩, rules := [{ kind := .procedure, who := "applicant", what := "submit documentation for additional districts under certified statute", quote := "Documentation on additional districts designated under a" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.9», "i", some 13⟩, rules := [{ kind := .duty, who := "State or local government", what := "notify Secretary if certified district designation is amended or repealed", quote := "shall notify the Secretary if a certified" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.9», "j", some 14⟩, rules := [{ kind := .power, who := "Secretary", what := "withdraw district certification on own initiative after 30 days comment", cond := ["district ceases meeting National Register Criteria"], quote := "Secretary may withdraw certification of a district" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s67.9», "k", some 15⟩, rules := [{ kind := .purpose, who := "Secretary", what := "urge State and local review boards to consider Standards", quote := "Secretary urges State and local review boards" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s68_1 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s68.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s68.1», "", none⟩, rules := [{ kind := .purpose, who := "National Park Service", what := "set forth standards for treatment of historic properties", quote := "set forth standards for the treatment of" }] }],
+    worded := [none] }
+
+noncomputable def c_s68_2 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s68.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s68.2», "", none⟩, rules := [{ kind := .duty, who := "National Park Service and SHPOs", what := "use standards for historic properties treatment", quote := "will be used by the National" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s68.2», "a", some 0⟩, rules := [{ kind := .definition, who := "Preservation", what := "sustaining existing form, integrity, and materials of historic property", refs := [⟨UsLaw.Cfr.T36.«s68.2», "", none⟩], quote := "Preservation means the act or process" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s68.2», "b", some 1⟩, rules := [{ kind := .definition, who := "Rehabilitation", what := "making possible efficient compatible use while preserving values", refs := [⟨UsLaw.Cfr.T36.«s68.2», "", none⟩], quote := "Rehabilitation means the act or process" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s68.2», "c", some 2⟩, rules := [{ kind := .definition, who := "Restoration", what := "accurately depicting form, features, character at particular period", refs := [⟨UsLaw.Cfr.T36.«s68.2», "", none⟩], quote := "Restoration means the act or process" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s68.2», "d", some 3⟩, rules := [{ kind := .definition, who := "Reconstruction", what := "depicting non-surviving site, building, or object by new construction", refs := [⟨UsLaw.Cfr.T36.«s68.2», "", none⟩], quote := "Reconstruction means the act or process" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s68_3 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s68.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s68.3», "", none⟩, rules := [{ kind := .effect, who := "treatment standards", what := "one set applies based on significance, condition, documentation, goals", quote := "One set of standards—preservation, rehabilitation," }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s68.3», "a/1", some 1⟩, rules := [{ kind := .duty, who := "property under preservation", what := "use historically or maximize retention of materials and spaces", refs := [⟨UsLaw.Cfr.T36.«s68.3», "a", some 0⟩], quote := "property will be used as it" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s68.3», "a/2", some 2⟩, rules := [{ kind := .duty, who := "property under preservation", what := "retain and preserve historic character; avoid replacement", refs := [⟨UsLaw.Cfr.T36.«s68.3», "a", some 0⟩], quote := "historic character of a property will" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s68.3», "a/3", some 3⟩, rules := [{ kind := .duty, who := "property under preservation", what := "recognize as physical record; make stabilization compatible and documented", refs := [⟨UsLaw.Cfr.T36.«s68.3», "a", some 0⟩], quote := "Each property will be recognized as" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s68.3», "a/4", some 4⟩, rules := [{ kind := .duty, who := "property under preservation", what := "retain and preserve changes acquiring historic significance", refs := [⟨UsLaw.Cfr.T36.«s68.3», "a", some 0⟩], quote := "Changes to a property that have" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s68.3», "a/5", some 5⟩, rules := [{ kind := .duty, who := "property under preservation", what := "preserve distinctive materials, features, finishes, and craftsmanship", refs := [⟨UsLaw.Cfr.T36.«s68.3», "a", some 0⟩], quote := "Distinctive materials, features, finishes and" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s68.3», "a/6", some 6⟩, rules := [{ kind := .duty, who := "property under preservation", what := "evaluate condition; match new material in composition, design, color", refs := [⟨UsLaw.Cfr.T36.«s68.3», "a", some 0⟩], quote := "existing condition of historic features will" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s68.3», "a/7", some 7⟩, rules := [{ kind := .duty, who := "property under preservation", what := "use gentlest means possible; avoid damaging treatments", refs := [⟨UsLaw.Cfr.T36.«s68.3», "a", some 0⟩], quote := "Chemical or physical treatments, if appropriate," }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s68.3», "a/8", some 8⟩, rules := [{ kind := .duty, who := "property under preservation", what := "protect archeological resources in place; undertake mitigation if disturbed", refs := [⟨UsLaw.Cfr.T36.«s68.3», "a", some 0⟩], quote := "Archeological resources will be protected and" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s68.3», "b/1", some 10⟩, rules := [{ kind := .duty, who := "property under rehabilitation", what := "use historically or require minimal change to distinctive elements", refs := [⟨UsLaw.Cfr.T36.«s68.3», "b", some 9⟩], quote := "property will be used as it" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s68.3», "b/2", some 11⟩, rules := [{ kind := .duty, who := "property under rehabilitation", what := "retain historic character; avoid removing distinctive materials or altering", refs := [⟨UsLaw.Cfr.T36.«s68.3», "b", some 9⟩], quote := "historic character of a property will" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s68.3», "b/3", some 12⟩, rules := [{ kind := .duty, who := "property under rehabilitation", what := "recognize as physical record; avoid creating false historic sense", refs := [⟨UsLaw.Cfr.T36.«s68.3», "b", some 9⟩], quote := "Each property will be recognized as" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s68.3», "b/4", some 13⟩, rules := [{ kind := .duty, who := "property under rehabilitation", what := "retain and preserve changes acquiring historic significance", refs := [⟨UsLaw.Cfr.T36.«s68.3», "b", some 9⟩], quote := "Changes to a property that have" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s68.3», "b/5", some 14⟩, rules := [{ kind := .duty, who := "property under rehabilitation", what := "preserve distinctive materials, features, finishes, and craftsmanship", refs := [⟨UsLaw.Cfr.T36.«s68.3», "b", some 9⟩], quote := "Distinctive materials, features, finishes and" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s68.3», "b/6", some 15⟩, rules := [{ kind := .duty, who := "property under rehabilitation", what := "repair deteriorated features; match replacement; substantiate missing features", refs := [⟨UsLaw.Cfr.T36.«s68.3», "b", some 9⟩], quote := "Deteriorated historic features will be repaired" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s68.3», "b/7", some 16⟩, rules := [{ kind := .duty, who := "property under rehabilitation", what := "use gentlest treatments; avoid damaging historic materials", refs := [⟨UsLaw.Cfr.T36.«s68.3», "b", some 9⟩], quote := "Chemical or physical treatments, if appropriate," }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s68.3», "b/8", some 17⟩, rules := [{ kind := .duty, who := "property under rehabilitation", what := "protect archeological resources in place; undertake mitigation if disturbed", refs := [⟨UsLaw.Cfr.T36.«s68.3», "b", some 9⟩], quote := "Archeological resources will be protected and" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s68.3», "b/9", some 18⟩, rules := [{ kind := .duty, who := "property under rehabilitation", what := "avoid destroying historic materials; make new work differentiated and compatible", refs := [⟨UsLaw.Cfr.T36.«s68.3», "b", some 9⟩], quote := "New additions, exterior alterations or related" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s68.3», "b/10", some 19⟩, rules := [{ kind := .duty, who := "property under rehabilitation", what := "construct additions so historic form remains unimpaired if removed", refs := [⟨UsLaw.Cfr.T36.«s68.3», "b", some 9⟩], quote := "New additions and adjacent or related" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s68.3», "c/1", some 21⟩, rules := [{ kind := .duty, who := "property under restoration", what := "use historically or interpret restoration period", refs := [⟨UsLaw.Cfr.T36.«s68.3», "c", some 20⟩], quote := "property will be used as it" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s68.3», "c/2", some 22⟩, rules := [{ kind := .duty, who := "property under restoration", what := "retain and preserve restoration period materials; avoid removing them", refs := [⟨UsLaw.Cfr.T36.«s68.3», "c", some 20⟩], quote := "Materials and features from the restoration" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s68.3», "c/3", some 23⟩, rules := [{ kind := .duty, who := "property under restoration", what := "recognize as physical record; make stabilization compatible and documented", refs := [⟨UsLaw.Cfr.T36.«s68.3», "c", some 20⟩], quote := "Each property will be recognized as" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s68.3», "c/4", some 24⟩, rules := [{ kind := .duty, who := "property under restoration", what := "document other period materials prior to alteration or removal", refs := [⟨UsLaw.Cfr.T36.«s68.3», "c", some 20⟩], quote := "Materials, features, spaces and finishes" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s68.3», "c/5", some 25⟩, rules := [{ kind := .duty, who := "property under restoration", what := "preserve distinctive materials and craftsmanship characterizing restoration period", refs := [⟨UsLaw.Cfr.T36.«s68.3», "c", some 20⟩], quote := "Distinctive materials, features, finishes and" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s68.3», "c/6", some 26⟩, rules := [{ kind := .duty, who := "property under restoration", what := "repair deteriorated features; match replacement in design, color, texture", refs := [⟨UsLaw.Cfr.T36.«s68.3», "c", some 20⟩], quote := "Deteriorated features from the restoration" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s68.3», "c/7", some 27⟩, rules := [{ kind := .duty, who := "property under restoration", what := "substantiate missing features; avoid creating false sense of history", refs := [⟨UsLaw.Cfr.T36.«s68.3», "c", some 20⟩], quote := "Replacement of missing features from the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s68.3», "c/8", some 28⟩, rules := [{ kind := .duty, who := "property under restoration", what := "use gentlest means possible; avoid damaging treatments", refs := [⟨UsLaw.Cfr.T36.«s68.3», "c", some 20⟩], quote := "Chemical or physical treatments, if appropriate," }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s68.3», "c/9", some 29⟩, rules := [{ kind := .duty, who := "property under restoration", what := "protect archeological resources; undertake mitigation if disturbed", refs := [⟨UsLaw.Cfr.T36.«s68.3», "c", some 20⟩], quote := "Archeological resources affected by a project" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s68.3», "c/10", some 30⟩, rules := [{ kind := .prohibition, who := "property under restoration", what := "must not construct designs never executed historically", refs := [⟨UsLaw.Cfr.T36.«s68.3», "c", some 20⟩], quote := "Designs that were never executed historically" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s68.3», "d/1", some 32⟩, rules := [{ kind := .duty, who := "property under reconstruction", what := "depict vanished portions only when evidence permits minimal conjecture", refs := [⟨UsLaw.Cfr.T36.«s68.3», "d", some 31⟩], quote := "Reconstruction will be used to depict" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s68.3», "d/2", some 33⟩, rules := [{ kind := .duty, who := "property under reconstruction", what := "precede with archeological investigation; undertake mitigation if disturbed", refs := [⟨UsLaw.Cfr.T36.«s68.3», "d", some 31⟩], quote := "Reconstruction of a landscape, building, structure" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s68.3», "d/3", some 34⟩, rules := [{ kind := .duty, who := "property under reconstruction", what := "include measures to preserve remaining historic materials and spaces", refs := [⟨UsLaw.Cfr.T36.«s68.3», "d", some 31⟩], quote := "Reconstruction will include measures to preserve" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s68.3», "d/4", some 35⟩, rules := [{ kind := .duty, who := "property under reconstruction", what := "duplicate substantiated features; recreate appearance without conjecture", refs := [⟨UsLaw.Cfr.T36.«s68.3», "d", some 31⟩], quote := "Reconstruction will be based on the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s68.3», "d/5", some 36⟩, rules := [{ kind := .duty, who := "property under reconstruction", what := "clearly identify reconstruction as contemporary re-creation", refs := [⟨UsLaw.Cfr.T36.«s68.3», "d", some 31⟩], quote := "reconstruction will be clearly identified as" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s68.3», "d/6", some 37⟩, rules := [{ kind := .prohibition, who := "property under reconstruction", what := "must not construct designs never executed historically", refs := [⟨UsLaw.Cfr.T36.«s68.3», "d", some 31⟩], quote := "Designs that were never executed historically" }] }],
+    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 32, some 33, some 34, some 35, some 36, some 37] }
+
+noncomputable def c_s7_10 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s7.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s7.10», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "operator", what := "operate oversized vehicle without superintendent convoy service", quote := "may not operate such vehicle on" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.10», "a/2", some 2⟩, rules := [{ kind := .effect, who := "operator", what := "pay single trip convoy fee of $15", exc := ["official government vehicle on official business"], amt := "$15", quote := "single trip convoy fee of $15" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.10», "b", some 3⟩, rules := [{ kind := .power, who := "superintendent", what := "permit snowmobiles on designated routes", quote := "superintendent may permit the use of" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.10», "b/1", some 4⟩, rules := [{ kind := .effect, who := "designated route", what := "Kolob Terrace Road paved portion three and one-half miles", amt := "3.5 miles", quote := "paved portion of the Kolob Terrace" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.10», "b/2", some 5⟩, rules := [{ kind := .effect, who := "designated route", what := "Kolob Terrace Road unplowed paved portion approximately five miles", amt := "5 miles", quote := "unplowed, paved portions of the Kolob" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.10», "b/3", some 6⟩, rules := [{ kind := .effect, who := "designated route", what := "unplowed graded dirt road south to Lava Point Lookout", amt := "1 mile", quote := "unplowed, graded dirt road from the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.10», "b/4", some 7⟩, rules := [{ kind := .effect, who := "designated route", what := "unplowed graded dirt road Lava Point to West Rim", amt := "2 miles", quote := "unplowed, graded dirt road from the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.10», "b/5", some 8⟩, rules := [{ kind := .effect, who := "designated route", what := "unplowed graded dirt road Lava Point north to boundary", amt := "0.25 miles", quote := "unplowed, graded dirt road from the" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s7_100 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s7.100»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s7.100», "a", some 0⟩, rules := [{ kind := .prohibition, who := "any person", what := "use bicycles, motorcycles or other motor vehicles", scope := "Appalachian National Scenic Trail", refs := [⟨UsLaw.Cfr.T36.«s7.100», "b", some 3⟩], quote := "use of bicycles, motorcycles or other" },
+        { kind := .prohibition, who := "any person", what := "use horses or pack animals", exc := ["in locations designated for their use"], scope := "Appalachian National Scenic Trail", quote := "use of horses or pack animals" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.100», "b", some 3⟩, rules := [{ kind := .permission, who := "any person", what := "cross Appalachian Trail corridor using established State-approved snowmobile trails", cond := ["allowed by deeded or public right-of-way", "in ME, NH, VT, MA, or CT"], scope := "Appalachian National Scenic Trail corridor", quote := "You may cross the Appalachian National" },
+        { kind := .permission, who := "any person", what := "cross NPS administered lands at designated locations", scope := "Nahmakanta Lake, Lake Hebron, Lower Goose", refs := [⟨UsLaw.Cfr.T36.«s7.100», "b/5", some 8⟩], quote := "cross National Park Service administered lands" },
+        { kind := .power, who := "Park Manager", what := "designate temporary snowmobile crossings in Superintendent's Compendium of Orders", when := "designated routes dislocated by road closures", scope := "NPS administered Appalachian Trail lands", quote := "Temporary crossings of National Park Service" },
+        { kind := .right, who := "any person", what := "obtain snowmobile crossing maps from Park Manager", scope := "Appalachian National Scenic Trail", quote := "Maps that show the crossings of" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.100», "c", some 10⟩, rules := [{ kind := .permission, who := "any person", what := "use devices designed for powerless flight", cond := ["pursuant to terms of permit"], when := "at times designated by Park Manager", scope := "locations designated by Park Manager", quote := "powerless flight is allowed at times" }] }],
+    worded := [some 0, some 3, some 10] }
+
+noncomputable def c_s7_11 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s7.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s7.11», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.11», "a/1/i", some 2⟩, rules := [{ kind := .effect, who := "designated route", what := "portion of Cactus Forest Trail inside Cactus Forest Drive", quote := "That portion of the Cactus Forest" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.11», "a/1/ii", some 3⟩, rules := [{ kind := .effect, who := "designated route", what := "Hope Camp Trail from Loma Alta to State Trust", amt := "0.2 miles", quote := "Hope Camp Trail, from the Loma" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.11», "a/2", some 4⟩, rules := [{ kind := .power, who := "Superintendent", what := "open, close, or restrict designated routes for bicycle use", quote := "Superintendent may open or close designated" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.11», "a/2/i", some 5⟩, rules := [{ kind := .duty, who := "Superintendent", what := "provide public notice of route actions", refs := [⟨UsLaw.Cfr.T36.«s1.7», "", none⟩], quote := "Superintendent will provide public notice of" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.11», "a/2/ii", some 6⟩, rules := [{ kind := .prohibition, who := "person", what := "violate bicycle route closure, condition, or restriction", quote := "Violating a closure, condition, or restriction" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.11», "b", some 7⟩, rules := [] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s7_12 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s7.12»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s7.12», "a/1", some 1⟩, rules := [{ kind := .permission, who := "person", what := "operate aircraft on Seashore waters surrounding specified islands", exc := ["within 500 feet of beaches"], amt := "500 feet", quote := "Aircraft may be operated on the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.12», "a/2", some 2⟩, rules := [{ kind := .permission, who := "person", what := "moor aircraft to island beaches", quote := "Aircraft may be moored to island" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.12», "a/3", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "maintain 500 feet distance from developed facilities", amt := "500 feet", quote := "Aircraft operating in the vicinity of" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.12», "a/4", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "land or take off aircraft from land, estuaries, ponds", exc := ["authorized by prior Superintendent permission"], quote := "Aircraft are prohibited from landing on" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.12», "b", some 5⟩, rules := [{ kind := .effect, who := "motor vehicle operation", what := "limited to oversand routes designated under § 4.10(b)", refs := [⟨UsLaw.Cfr.T36.«s4.10», "b", some 1⟩], quote := "limited to oversand routes designated by" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.12», "b/1/ii", some 8⟩, rules := [{ kind := .power, who := "Superintendent", what := "designate oversand routes in Perdido Key or Santa Rosa", quote := "Oversand routes may be designated by" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.12», "b/1/ii/A", some 9⟩, rules := [{ kind := .effect, who := "oversand route location", what := "eastern Perdido Key excluding Perdido Key Historic District", quote := "eastern portion of Perdido Key, from" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.12», "b/1/ii/B", some 10⟩, rules := [{ kind := .effect, who := "oversand route location", what := "western Santa Rosa Island Fort Pickens to west end", quote := "westernmost portion of Santa Rosa Island" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.12», "b/2/v/C", some 22⟩, rules := [{ kind := .duty, who := "driver", what := "carry required emergency equipment at all times on oversand", quote := "Contain the following equipment to be" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.12», "c/1/i", some 35⟩, rules := [{ kind := .prohibition, who := "person", what := "operate PWC in specified lakes, ponds, lagoons, inlets", quote := "lakes, ponds, lagoons, and inlets" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.12», "c/1/ii", some 36⟩, rules := [{ kind := .prohibition, who := "person", what := "operate PWC in lagoons of Perdido Key within Big Lagoon", quote := "lagoons of Perdido Key within Big" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.12», "c/1/iii", some 37⟩, rules := [{ kind := .prohibition, who := "person", what := "operate PWC within 200 feet of Fort Pickens piers", amt := "200 feet", quote := "Within 200 feet from the remnants" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.12», "c/1/iv", some 38⟩, rules := [{ kind := .prohibition, who := "person", what := "operate PWC within 200 feet of non-motorized vessels", amt := "200 feet", quote := "Within 200 feet of non-motorized" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 8, some 9, some 10, some 22, some 35, some 36, some 37, some 38] }
+
+noncomputable def c_s7_13 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s7.13»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s7.13», "a/1", some 1⟩, rules := [{ kind := .permission, who := "commercial vehicles", what := "operate on U.S. Highway 191", refs := [⟨UsLaw.Cfr.T36.«s5.6», "", none⟩], quote := "commercial vehicles are allowed to operate" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.13», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "anyone", what := "transport placarded hazardous materials on US Highway 191", exc := ["permitted by superintendent for emergency or access"], scope := "U.S. Highway 191", refs := [⟨UsLaw.Cfr.T36.«s7.13», "a/4", some 4⟩], quote := "The transporting on U.S. Highway 191" },
+        { kind := .power, who := "superintendent", what := "issue permits for hazardous material transportation", cond := ["in emergency or necessary for access"], scope := "U.S. Highway 191", quote := "superintendent may issue permits and establish" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.13», "a/3", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "comply with all applicable hazmat transportation regulations", refs := [⟨UsLaw.Cfr.T36.«s7.13», "a/2", some 2⟩], quote := "not relieved in any manner from" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.13», "a/4", some 4⟩, rules := [{ kind := .power, who := "superintendent", what := "require permit and conditions for commercial vehicle operation", refs := [⟨UsLaw.Cfr.T36.«s1.6», "", none⟩], quote := "superintendent may require a permit and" },
+        { kind := .power, who := "superintendent", what := "charge fee for commercial vehicle permits", quote := "superintendent may charge a fee for" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.13», "a/5", some 5⟩, rules := [{ kind := .prohibition, who := "anyone", what := "operate commercial vehicle without or violating permit", refs := [⟨UsLaw.Cfr.T36.«s7.13», "a/4", some 4⟩], quote := "Operating without, or violating a term" },
+        { kind := .penalty, who := "superintendent", what := "suspend or revoke commercial vehicle permit", cond := ["term or condition of permit violated"], refs := [⟨UsLaw.Cfr.T36.«s7.13», "a/4", some 4⟩], quote := "may result in the suspension or" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.13», "b", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.13», "b/1", some 7⟩, rules := [{ kind := .duty, who := "motor vehicle operator", what := "register employee motor vehicle and obtain permit", refs := [⟨UsLaw.Cfr.T36.«s7.13», "b/2", some 8⟩], quote := "shall be registered with the Superintendent" },
+        { kind := .prohibition, who := "anyone", what := "operate motor vehicle on park roads unless registered", quote := "No motor vehicle may be operated" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.13», "b/2", some 8⟩, rules := [{ kind := .effect, who := "employee motor vehicle permit", what := "valid only for calendar year of issue", quote := "permit is valid only for the" },
+        { kind := .duty, who := "employee motor vehicle owner", what := "secure permit by deadline and affix designatedly", amt := "7 days", quote := "Registry must be completed and permits" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.13», "c", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.13», "d", some 10⟩, rules := [{ kind := .duty, who := "vessel operator", what := "carry general permit aboard and exhibit on request", refs := [⟨UsLaw.Cfr.T36.«s7.13», "d/1/ii", some 13⟩], quote := "general permit, issued by the Superintendent" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.13», "d/1/ii", some 13⟩, rules := [{ kind := .power, who := "superintendent", what := "issue special permit for South or Southeast Arms", cond := ["applicant files statement and signs certification"], refs := [⟨UsLaw.Cfr.T36.«s7.13», "d/6/i", some 24⟩, ⟨UsLaw.Cfr.T36.«s7.13», "d/6/ii", some 25⟩, ⟨UsLaw.Cfr.T36.«s7.13», "d/6/iii", some 26⟩], quote := "special permit shall be issued by" },
+        { kind := .prohibition, who := "anyone", what := "keep private vessels or boating equipment in park", when := "November 1 to April 30", quote := "will not be permitted in the" },
+        { kind := .duty, who := "owner", what := "remove privately owned vessels and equipment by November 1", quote := "must be removed by November 1" },
+        { kind := .prohibition, who := "anyone", what := "land vessel on Yellowstone Lake shore between creeks", exc := ["written permission of superintendent"], when := "prior to July 1", quote := "landing of any vessel on the" },
+        { kind := .prohibition, who := "anyone", what := "land or beach vessel except at piers", scope := "Bridge Bay and Grant Village marinas", quote := "landing or beaching of any vessel" },
+        { kind := .prohibition, who := "anyone", what := "operate vessels on closed waters", scope := "Sylvan, Eleanor, Twin, Beach Springs", quote := "Vessels are prohibited on Sylvan Lake" },
+        { kind := .prohibition, who := "anyone", what := "operate vessels on park rivers and streams", exc := ["hand-propelled on Lewis-Shoshone channel"], quote := "Vessels are prohibited on park rivers" },
+        { kind := .permission, who := "anyone", what := "operate motorboats on Lewis Lake", scope := "Lewis Lake", quote := "Motorboats are permitted on Lewis Lake" },
+        { kind := .permission, who := "anyone", what := "operate motorboats on Yellowstone Lake", exc := ["Flat Mountain Arm or designated non-motor zones"], refs := [⟨UsLaw.Cfr.T36.«s7.13», "d/6/i", some 24⟩, ⟨UsLaw.Cfr.T36.«s7.13», "d/6/ii", some 25⟩, ⟨UsLaw.Cfr.T36.«s7.13», "d/6/iii", some 26⟩], quote := "Motorboats are permitted on Yellowstone Lake" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.13», "d/6/i", some 24⟩, rules := [{ kind := .prohibition, who := "anyone", what := "operate motorized vessels in portion of Flat Mountain Arm", scope := "Flat Mountain Arm", quote := "restricted to hand-propelled vessels" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.13», "d/6/ii", some 25⟩, rules := [{ kind := .prohibition, who := "anyone", what := "operate motorboats south of monument line in South Arm", scope := "South Arm", quote := "Operation of motorboats south of the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.13», "d/6/iii", some 26⟩, rules := [{ kind := .prohibition, who := "anyone", what := "operate motorboats south of monument line in Southeast Arm", scope := "Southeast Arm", quote := "Operation of motorboats south of the" },
+        { kind := .prohibition, who := "anyone", what := "operate motorboats on park waters", exc := ["permitted on Lewis Lake or Yellowstone Lake"], refs := [⟨UsLaw.Cfr.T36.«s7.13», "d/1/ii", some 13⟩, ⟨UsLaw.Cfr.T36.«s7.13», "d/6/i", some 24⟩, ⟨UsLaw.Cfr.T36.«s7.13», "d/6/ii", some 25⟩], quote := "Motorboats are prohibited on park waters" },
+        { kind := .permission, who := "anyone", what := "operate hand-propelled and sail vessels on open waters", exc := ["closed waters under paragraph (d)(4)"], refs := [⟨UsLaw.Cfr.T36.«s7.13», "d/1/ii", some 13⟩], quote := "Hand-propelled vessels and sail vessels may" },
+        { kind := .prohibition, who := "motorboat operator", what := "proceed closer than 1/4 mile from shoreline", exc := ["debarking, embarking, or moored while ashore"], scope := "Five Mile Per Hour Zones", quote := "Class 1 and Class 2 motorboats" },
+        { kind := .duty, who := "motorboat operator", what := "complete and file statement before entering 5mph zone", refs := [⟨UsLaw.Cfr.T36.«s7.13», "d/10/iv", some 36⟩, ⟨UsLaw.Cfr.T36.«s7.13», "d/10/v", some 37⟩, ⟨UsLaw.Cfr.T36.«s7.13», "d/10/vi", some 38⟩], quote := "Written authority for motorboats to enter" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.13», "d/10/iv", some 36⟩, rules := [{ kind := .duty, who := "applicant for special permit", what := "provide number of persons in party", refs := [⟨UsLaw.Cfr.T36.«s7.13», "d/1/ii", some 13⟩], quote := "Number of persons in party." }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.13», "d/10/v", some 37⟩, rules := [{ kind := .duty, who := "applicant for special permit", what := "provide number of nights planned in each Five Mile Per Hour Zone", refs := [⟨UsLaw.Cfr.T36.«s7.13», "d/1/ii", some 13⟩], quote := "Number of nights planned to spend" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.13», "d/10/vi", some 38⟩, rules := [{ kind := .prohibition, who := "anyone", what := "disturb birds or approach within 1/4 mile of Molly Islands", scope := "Molly Islands", quote := "disturbance of birds inhabiting or nesting" },
+        { kind := .prohibition, who := "anyone", what := "engage in boat racing, water pageants, or unsafe use", scope := "park waters", quote := "Boat racing, water pageants, and spectacular" },
+        { kind := .duty, who := "superintendent", what := "establish fishing restrictions annually", quote := "Fishing restrictions, based on management objectives" },
+        { kind := .power, who := "superintendent", what := "impose closures and conditions on fishing activities", refs := [⟨UsLaw.Cfr.T36.«s1.5», "", none⟩, ⟨UsLaw.Cfr.T36.«s1.7», "", none⟩], quote := "superintendent may impose closures and establish" },
+        { kind := .prohibition, who := "anyone", what := "fish in closed waters listed in paragraph (e)(3)", refs := [⟨UsLaw.Cfr.T36.«s7.13», "e/3/vii", some 51⟩], quote := "waters of the park are closed" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.13», "e/3/vii", some 51⟩, rules := [{ kind := .prohibition, who := "anyone", what := "fish in closed waters or violate fishing restrictions", quote := "Fishing in closed waters or violating" },
+        { kind := .permission, who := "motor vehicle operator", what := "transport passengers commercially on infrequent nonscheduled tour", exc := ["regular duplicating service or unauthorized sightseeing"], refs := [⟨UsLaw.Cfr.T36.«s5.4», "", none⟩], quote := "accorded admission to the park for" },
+        { kind := .power, who := "superintendent", what := "specify route for commercial passenger tour vehicles", quote := "superintendent shall have the authority to" },
+        { kind := .prohibition, who := "camper", what := "camp over 30 days combined during fall/spring", when := "Labor Day through June 30", amt := "30 days", quote := "shall not exceed 30 days" },
+        { kind := .prohibition, who := "camper", what := "camp over 14 days combined during peak season", when := "July 1 to Labor Day", amt := "14 days", quote := "limited to a total of 14" },
+        { kind := .permission, who := "dog or cat owner", what := "possess restrained dogs and cats near roads", scope := "within 100 feet of roads/parking", quote := "Dogs and cats on leash, crated" },
+        { kind := .prohibition, who := "dog or cat owner", what := "bring dogs or cats on trails and boardwalks", quote := "Dogs and cats are prohibited on" },
+        { kind := .duty, who := "pedestrian", what := "confine foot travel to maintained boardwalks or trails", scope := "thermal areas and Yellowstone Canyon", quote := "Foot travel in all thermal areas" },
+        { kind := .prohibition, who := "anyone", what := "operate portable engines or motors in park", exc := ["designated campgrounds, park operations, or authorized projects"], quote := "operation of motor-driven chain saws, portable" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.13», "l/1", some 62⟩, rules := [{ kind := .effect, who := "ii/l/1", what := "paragraph (l) applies to snowcoaches and snowmobiles", quote := "regulations contained in paragraphs (l)(2) through" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.13», "l/2", some 63⟩, rules := [{ kind := .definition, who := "Affiliated persons", what := "persons other than guides or park visitors", quote := "Affiliated persons means persons other than" },
+        { kind := .definition, who := "Commercial guide", what := "guide operating for fee under contract or authorization", quote := "Commercial guide means a person who" },
+        { kind := .definition, who := "Commercial tour operator", what := "person authorized to operate oversnow vehicle tours", quote := "Commercial tour operator means a person" },
+        { kind := .definition, who := "Enhanced emission standards", what := "snowmobile maximum 65 dBA/60g CO; snowcoach 71 dBA", amt := "65 dB(A)", quote := "Enhanced emission standards means for snowmobiles" },
+        { kind := .definition, who := "Guide", what := "commercial guide or a non-commercial guide", quote := "Guide means a commercial guide or" },
+        { kind := .definition, who := "Non-commercial guide", what := "certified person operating snowmobile under access program", quote := "Non-commercial guide means a person who" },
+        { kind := .definition, who := "Non-commercially guided group", what := "group of up to 5 snowmobiles under program", amt := "5 snowmobiles", quote := "Non-commercially guided group means a" },
+        { kind := .definition, who := "Non-commercially Guided Snowmobile Access Program", what := "program permitting authorized parties without commercial guide", quote := "Non-commercially Guided Snowmobile Access Program" },
+        { kind := .definition, who := "Oversnow route", what := "portion of unplowed roadway between shoulders designated", quote := "Oversnow route means that portion of" },
+        { kind := .definition, who := "Oversnow vehicle", what := "snowmobile, snowcoach, or authorized motorized snow vehicle", quote := "Oversnow vehicle means a snowmobile, snowcoach" },
+        { kind := .definition, who := "Snowcoach", what := "self-propelled snow mass transit vehicle 8-32 passengers", amt := "1000 pounds", quote := "Snowcoach means a self-propelled mass" },
+        { kind := .definition, who := "Snowcoach transportation event", what := "one regular or two enhanced snowcoaches traveling", quote := "Snowcoach transportation event means one snowcoach" },
+        { kind := .definition, who := "Snowmobile", what := "self-propelled snow vehicle maximum 1000 lbs", amt := "1000 pounds", quote := "Snowmobile means a self-propelled vehicle intended" },
+        { kind := .definition, who := "Snowmobile transportation event", what := "group of up to 10 commercial snowmobiles", amt := "10 snowmobiles", quote := "Snowmobile transportation event means a group" },
+        { kind := .definition, who := "Snowplane", what := "self-propelled oversnow vehicle driven by propeller", quote := "Snowplane means a self-propelled vehicle intended" },
+        { kind := .definition, who := "Transportation event", what := "snowmobile transportation event or snowcoach transportation event", quote := "Transportation event means a snowmobile transportation" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.13», "l/3", some 64⟩, rules := [{ kind := .prohibition, who := "snowmobile operator", what := "operate snowmobile except complying with limits and conditions", quote := "operate a snowmobile in Yellowstone National" },
+        { kind := .power, who := "superintendent", what := "establish additional snowmobile operating conditions with notice", refs := [⟨UsLaw.Cfr.T36.«s1.7», "", none⟩], quote := "Superintendent may establish additional operating conditions" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.13», "l/4", some 65⟩, rules := [{ kind := .prohibition, who := "snowcoach operator", what := "operate snowcoach without concession contract or commercial authorization", quote := "operated in Yellowstone National Park only" },
+        { kind := .power, who := "superintendent", what := "establish additional operating conditions and snowcoach emission standards", refs := [⟨UsLaw.Cfr.T36.«s1.7», "", none⟩], quote := "Superintendent may establish additional operating conditions," }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.13», "l/4/ii/A", some 68⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.13», "l/4/ii/B", some 69⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.13», "l/4/ii/C", some 70⟩, rules := [{ kind := .duty, who := "snowcoach operator", what := "meet applicable air and sound emission requirements", amt := "75 dB(A)", refs := [⟨UsLaw.Cfr.T36.«s7.13», "l/4/ii/A", some 68⟩, ⟨UsLaw.Cfr.T36.«s7.13», "l/4/ii/B", some 69⟩], quote := "following air emission requirements apply to" },
+        { kind := .duty, who := "snowcoach operator", what := "maintain properly functioning emission-related exhaust components", refs := [⟨UsLaw.Cfr.T40.«s86.004-25», "", none⟩], quote := "All emission-related exhaust components (as listed" },
+        { kind := .prohibition, who := "snowcoach operator", what := "operate snowcoach with original pollution equipment disabled", quote := "Operating a snowcoach with the original" },
+        { kind := .duty, who := "manufacturer or tour operator", what := "demonstrate snowcoach meets air and sound standards", quote := "snowcoach manufacturer or a commercial tour" },
+        { kind := .effect, who := "compliant snowcoach", what := "operational through season within 10 years of manufacture", amt := "10 years", quote := "operated in the park through the" },
+        { kind := .effect, who := "snowcoach", what := "subject to periodic and unannounced inspections", quote := "Snowcoaches are subject to periodic and" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.13», "l/5", some 78⟩, rules := [{ kind := .prohibition, who := "snowmobile operator", what := "operate snowmobile model not approved by superintendent", quote := "Any snowmobile model not approved by" },
+        { kind := .duty, who := "snowmobile manufacturer", what := "demonstrate snowmobile meets emission standards before season", quote := "snowmobile manufacturer must demonstrate, by means" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.13», "l/6", some 79⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.13», "l/6/i/A", some 81⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.13», "l/6/i/B", some 82⟩, rules := [{ kind := .duty, who := "snowmobile operator", what := "meet certified air and sound emission standards", amt := "67 dB(A)", refs := [⟨UsLaw.Cfr.T36.«s7.13», "l/6/i/A", some 81⟩], quote := "all snowmobiles must be certified under" },
+        { kind := .effect, who := "compliant snowmobile", what := "operational for 6 years or 6,000 miles", amt := "6 years; 6000 miles", quote := "operated in the park for a" },
+        { kind := .prohibition, who := "snowmobile operator", what := "operate snowmobile modified to adversely affect emissions", quote := "Operating a snowmobile that has been" },
+        { kind := .exemption, who := "snowmobile operator", what := "Cave Falls Road exempt from emission requirements", scope := "Cave Falls Road", quote := "requirements do not apply to snowmobiles" },
+        { kind := .effect, who := "snowmobile", what := "subject to periodic and unannounced inspections", quote := "Snowmobiles are subject to periodic and" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.13», "l/7", some 91⟩, rules := [{ kind := .prohibition, who := "snowmobile operator", what := "operate snowmobile off designated oversnow routes", refs := [⟨UsLaw.Cfr.T36.«s2.18», "c", some 2⟩, ⟨UsLaw.Cfr.T36.«s7.13», "l/7/i/A", some 93⟩, ⟨UsLaw.Cfr.T36.«s7.13», "l/7/i/B", some 94⟩, ⟨UsLaw.Cfr.T36.«s7.13», "l/7/i/C", some 95⟩, ⟨UsLaw.Cfr.T36.«s7.13», "l/7/i/D", some 96⟩], quote := "operate an authorized snowmobile only upon" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.13», "l/7/i/A", some 93⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.13», "l/7/i/B", some 94⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.13», "l/7/i/C", some 95⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.13», "l/7/i/D", some 96⟩, rules := [{ kind := .power, who := "superintendent", what := "open or close oversnow routes for snowmobiles", refs := [⟨UsLaw.Cfr.T36.«s1.7», "", none⟩], quote := "Superintendent may open or close these" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.13», "l/8", some 100⟩, rules := [{ kind := .permission, who := "snowcoach operator", what := "operate snowcoaches on designated snowmobile and specific routes", refs := [⟨UsLaw.Cfr.T36.«s7.13», "l/7/i/A", some 93⟩, ⟨UsLaw.Cfr.T36.«s7.13», "l/7/i/B", some 94⟩, ⟨UsLaw.Cfr.T36.«s7.13», "l/7/i/C", some 95⟩, ⟨UsLaw.Cfr.T36.«s7.13», "l/7/i/D", some 96⟩], quote := "Authorized snowcoaches may be operated on" },
+        { kind := .power, who := "superintendent", what := "open or close snowcoach oversnow routes with notice", refs := [⟨UsLaw.Cfr.T36.«s1.7», "", none⟩], quote := "Superintendent may open or close these" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.13», "l/9", some 104⟩, rules := [{ kind := .duty, who := "visitor", what := "be accompanied by guide when operating snowmobile", exc := ["Cave Falls Road"], quote := "All visitors operating snowmobiles in the" },
+        { kind := .prohibition, who := "visitor", what := "access park on snowmobile unguided", exc := ["Cave Falls Road"], quote := "Unguided snowmobile access is prohibited." },
+        { kind := .power, who := "superintendent", what := "establish training and certification requirements for guides", quote := "Superintendent will establish the requirements, including" },
+        { kind := .duty, who := "guided party", what := "travel together within one-third mile of leader", amt := "0.333 mile", quote := "Guided parties must travel together within" },
+        { kind := .duty, who := "non-commercial guide", what := "clearly mark snowmobiles as non-commercially guided", quote := "Snowmobiles operated by non-commercial guides must" },
+        { kind := .duty, who := "non-commercial guide", what := "obtain special use permit prior to entering park", quote := "Non-commercial guides must obtain a special" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.13», "l/10", some 112⟩, rules := [{ kind := .prohibition, who := "anyone", what := "exceed 110 transportation events in park daily", amt := "110 events", quote := "No more than 110 transportation" },
+        { kind := .prohibition, who := "anyone", what := "exceed 50 snowmobile transportation events daily", amt := "50 events", quote := "No more than 50 of the" },
+        { kind := .effect, who := "non-commercial groups", what := "four daily snowmobile events reserved for access program", amt := "4 events", quote := "Four of the 50 snowmobile" },
+        { kind := .power, who := "superintendent", what := "adjust, terminate, or redistribute non-commercial access events", refs := [⟨UsLaw.Cfr.T36.«s1.7», "", none⟩], quote := "Superintendent may adjust or terminate the" },
+        { kind := .permission, who := "commercial tour operator", what := "exchange allocated transportation events for same entrance", quote := "may be exchanged among commercial tour" },
+        { kind := .permission, who := "commercial tour operator", what := "choose daily allocation between snowmobiles and snowcoaches", quote := "Commercial tour operators may decide whether" },
+        { kind := .prohibition, who := "anyone", what := "exceed maximum oversnow vehicles allowed per event", quote := "Transportation events may not exceed the" },
+        { kind := .prohibition, who := "commercial tour operator", what := "exceed seasonal average snowmobile group size limits", amt := "7 snowmobiles; 8 snowmobiles", quote := "may not exceed an average of" },
+        { kind := .prohibition, who := "commercial tour operator", what := "exceed 1.5 snowcoaches average for enhanced fleet", amt := "1.5 snowcoaches", quote := "may not exceed an average of" },
+        { kind := .permission, who := "commercial tour operator", what := "count unused or exchanged transportation event as zero", quote := "count that event as “0” against" },
+        { kind := .permission, who := "snowmobile operator", what := "enter Cave Falls Road up to 50 daily", amt := "50 snowmobiles", scope := "Cave Falls Road", quote := "Up to 50 snowmobiles may" },
+        { kind := .effect, who := "commercial tour operator", what := "daily entry limits allocated by entrance per table", quote := "Daily allocations and entrance distributions for" },
+        { kind := .power, who := "superintendent", what := "decrease maximum transportation events or reallocate entrances", refs := [⟨UsLaw.Cfr.T36.«s1.7», "", none⟩], quote := "Superintendent may decrease the maximum number" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.13», "l/11", some 128⟩, rules := [{ kind := .duty, who := "commercial tour operator", what := "maintain daily transportation event records", quote := "Each commercial tour operator must maintain" },
+        { kind := .duty, who := "commercial tour operator", what := "make event records available for inspection", quote := "must be made available for inspection" },
+        { kind := .duty, who := "commercial tour operator", what := "submit monthly report of oversnow vehicle use", refs := [⟨UsLaw.Cfr.T36.«s7.13», "l/11/iii/A", some 132⟩, ⟨UsLaw.Cfr.T36.«s7.13», "l/11/iii/B", some 133⟩], quote := "must submit a monthly report to" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.13», "l/11/iii/A", some 132⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.13», "l/11/iii/B", some 133⟩, rules := [{ kind := .duty, who := "commercial tour operator", what := "qualify for larger averages by demonstrating enhanced standards", quote := "To qualify for the increased average" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.13», "l/12", some 137⟩, rules := [{ kind := .duty, who := "superintendent", what := "determine winter season dates between Dec 15-Mar 15", when := "December 15 to March 15", quote := "Determine the start and end dates" },
+        { kind := .duty, who := "superintendent", what := "determine and notify public of hours, dates, levels", refs := [⟨UsLaw.Cfr.T36.«s1.7», "", none⟩], quote := "Determine operating hours, dates, and use" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.13», "l/13", some 142⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.13», "l/13/i/A", some 144⟩, rules := [{ kind := .prohibition, who := "oversnow vehicle operator", what := "idle oversnow vehicle more than three minutes", amt := "3 minutes", quote := "Idling an oversnow vehicle for more" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.13», "l/13/i/B", some 145⟩, rules := [{ kind := .prohibition, who := "oversnow vehicle operator", what := "drive oversnow vehicle while license suspended or revoked", quote := "Driving an oversnow vehicle while the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.13», "l/13/i/C", some 146⟩, rules := [{ kind := .prohibition, who := "oversnow vehicle owner", what := "allow unlicensed driver to operate oversnow vehicle", quote := "Allowing or permitting an unlicensed driver" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.13», "l/13/i/D", some 147⟩, rules := [{ kind := .prohibition, who := "oversnow vehicle operator", what := "drive oversnow vehicle recklessly or with disregard", quote := "Driving an oversnow vehicle with disregard" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.13», "l/13/i/E", some 148⟩, rules := [{ kind := .prohibition, who := "oversnow vehicle operator", what := "operate oversnow vehicle without lighted headlamp and taillight", quote := "Operating an oversnow vehicle without a" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.13», "l/13/i/F", some 149⟩, rules := [{ kind := .prohibition, who := "oversnow vehicle operator", what := "operate oversnow vehicle without working brakes", quote := "Operating an oversnow vehicle that does" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.13», "l/13/i/G", some 150⟩, rules := [{ kind := .prohibition, who := "oversnow vehicle operator", what := "tow persons on sliding devices", exc := ["emergency situations"], quote := "towing of persons on skis, sleds" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.13», "l/13/i/H", some 151⟩, rules := [{ kind := .prohibition, who := "snowmobile operator", what := "race or exceed 35 mph or posted speed", amt := "35 mph", refs := [⟨UsLaw.Cfr.T36.«s4.21», "a/1", some 1⟩, ⟨UsLaw.Cfr.T36.«s4.21», "a/2", some 2⟩], quote := "Racing snowmobiles, or operating a snowmobile" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.13», "l/13/i/I", some 152⟩, rules := [{ kind := .prohibition, who := "snowcoach operator", what := "operate snowcoach in excess of 25 mph", amt := "25 mph", refs := [⟨UsLaw.Cfr.T36.«s4.21», "a/1", some 1⟩, ⟨UsLaw.Cfr.T36.«s4.21», "a/2", some 2⟩], quote := "Operating a snowcoach in excess of" },
+        { kind := .duty, who := "oversnow vehicle operator", what := "pull over to right and avoid impeding traffic", quote := "All oversnow vehicles that stop on" },
+        { kind := .duty, who := "oversnow vehicle operator", what := "carry valid government driver's license at all times", quote := "Oversnow vehicle drivers must possess and" },
+        { kind := .duty, who := "snowmobile operator", what := "hitch towed equipment sled with rigid hitching mechanism", quote := "Equipment sleds towed by a snowmobile" },
+        { kind := .duty, who := "snowmobile owner", what := "register snowmobile properly and display valid registration", quote := "Snowmobiles must be properly registered in" },
+        { kind := .prohibition, who := "motor vehicle operator", what := "operate non-oversnow motor vehicle on oversnow routes", quote := "only motor vehicles permitted on oversnow" },
+        { kind := .duty, who := "oversnow vehicle operator", what := "comply with snowmobile requirements if not snowcoach", quote := "oversnow vehicle that does not meet" },
+        { kind := .power, who := "superintendent", what := "impose additional oversnow vehicle terms and conditions", refs := [⟨UsLaw.Cfr.T36.«s1.7», "", none⟩], quote := "Superintendent may impose other terms and" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.13», "l/14", some 162⟩, rules := [{ kind := .prohibition, who := "oversnow vehicle operator", what := "operate with BAC 0.02 or higher under 21", cond := ["under 21 years of age"], amt := "0.02 grams", refs := [⟨UsLaw.Cfr.T36.«s4.23», "", none⟩], quote := "operator is under 21 years of" },
+        { kind := .prohibition, who := "oversnow vehicle operator", what := "operate with BAC 0.04 or higher when guiding", cond := ["operator is a guide"], amt := "0.04 grams", refs := [⟨UsLaw.Cfr.T36.«s4.23», "", none⟩], quote := "operator is a guide and the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.13», "l/15", some 166⟩, rules := [{ kind := .effect, who := "oversnow vehicle use", what := "subject to 36 CFR 2.18(a),(c); exempt from others", refs := [⟨UsLaw.Cfr.T36.«s2.18», "a", some 0⟩, ⟨UsLaw.Cfr.T36.«s2.18», "b", some 1⟩, ⟨UsLaw.Cfr.T36.«s2.18», "c", some 2⟩, ⟨UsLaw.Cfr.T36.«s2.18», "d", some 3⟩, ⟨UsLaw.Cfr.T36.«s2.18», "e", some 8⟩, ⟨UsLaw.Cfr.T36.«s2.19», "b", some 1⟩], quote := "use of oversnow vehicles in Yellowstone" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.13», "l/16", some 169⟩, rules := [{ kind := .permission, who := "anyone", what := "engage in non-motorized oversnow travel", quote := "Non-motorized travel consisting of skiing, skating" },
+        { kind := .power, who := "superintendent", what := "close areas or set terms for non-motorized travel", refs := [⟨UsLaw.Cfr.T36.«s1.7», "", none⟩], quote := "Superintendent may designate areas of the" },
+        { kind := .prohibition, who := "anyone", what := "dog sled or ski-jor in park", quote := "Dog sledding and ski-joring (a skier" },
+        { kind := .prohibition, who := "bicycle rider", what := "operate bicycles on oversnow routes", quote := "Bicycles, including bicycles modified for oversnow" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.13», "l/17", some 173⟩, rules := [{ kind := .prohibition, who := "anyone", what := "operate snowplane in Yellowstone National Park", quote := "operation of a snowplane in Yellowstone" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.13», "l/18", some 174⟩, rules := [{ kind := .prohibition, who := "anyone", what := "violate any requirement of paragraph (l)", quote := "Violating a term, condition, or requirement" },
+        { kind := .penalty, who := "guide", what := "administrative revocation of guiding privileges", cond := ["violation of term or condition of (l)"], quote := "administrative revocation of guiding privileges" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.13», "l/19", some 177⟩, rules := [{ kind := .other, who := "OMB", what := "approved information collection requirements under OMB Control 1024-0266", amt := "1024-0266", quote := "Office of Management and Budget has" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.13», "m", some 178⟩, rules := [{ kind := .prohibition, who := "anyone", what := "swim or bathe in thermal pool or thermal stream", quote := "swimming or bathing in a natural" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 13, some 24, some 25, some 26, some 36, some 37, some 38, some 51, some 62, some 63, some 64, some 65, some 68, some 69, some 70, some 78, some 79, some 81, some 82, some 91, some 93, some 94, some 95, some 96, some 100, some 104, some 112, some 128, some 132, some 133, some 137, some 142, some 144, some 145, some 146, some 147, some 148, some 149, some 150, some 151, some 152, some 162, some 166, some 169, some 173, some 174, some 177, some 178] }
+
+noncomputable def c_s7_14 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s7.14»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s7.14», "a", some 0⟩, rules := [{ kind := .duty, who := "person fishing in park", what := "possess proper State fishing license", scope := "Great Smoky Mountains National Park", quote := "must have in possession the proper" },
+        { kind := .permission, who := "holder of valid state license", what := "fish throughout park irrespective of state boundaries", exc := ["in Closed and Excluded Waters"], scope := "Great Smoky Mountains National Park", quote := "may fish throughout the park" },
+        { kind := .prohibition, who := "any person", what := "fish in Closed and Excluded Waters", scope := "Mingus Creek, Lands Creek, Chestnut Branch, posted LeConte Creek", quote := "are closed to and excluded from" },
+        { kind := .permission, who := "any person", what := "fish under Cherokee Fish and Game regulations", scope := "specified portions Oconaluftee River and Raven Fork", quote := "are open to fishing in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.14», "a/3/ii", some 5⟩, rules := [{ kind := .permission, who := "any person", what := "fish in accordance with NPS regulations", scope := "park waters other than closed/Cherokee waters", quote := "open to fishing in accordance with" },
+        { kind := .permission, who := "any person", what := "fish for specified species all year", scope := "Great Smoky Mountains National Park", quote := "Open all year for rainbow and" },
+        { kind := .prohibition, who := "any person", what := "take fish species other than designated game species", scope := "Great Smoky Mountains National Park", quote := "may not be taken by any" },
+        { kind := .permission, who := "any person", what := "fish from sunrise to sunset only", when := "sunrise to sunset", scope := "Great Smoky Mountains National Park", quote := "Fishing is permitted from sunrise to" },
+        { kind := .permission, who := "any person", what := "fish only using one handheld rod and line", scope := "Great Smoky Mountains National Park", quote := "Fishing is permitted only by use" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.14», "a/6/i", some 9⟩, rules := [{ kind := .permission, who := "any person", what := "use only artificial flies or lures with single hook", scope := "Great Smoky Mountains National Park", quote := "Only artificial flies or lures having" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.14», "a/6/ii", some 10⟩, rules := [{ kind := .prohibition, who := "any person", what := "possess unauthorized bait while having tackle on park stream", scope := "Great Smoky Mountains National Park streams", quote := "use or possession of any form" },
+        { kind := .duty, who := "person catching undersized trout or bass", what := "immediately return fish unharmed to water", scope := "Great Smoky Mountains National Park", quote := "shall be immediately returned unharmed to" },
+        { kind := .prohibition, who := "any person", what := "retain trout or bass less than 7 inches length", amt := "7 inches", scope := "Great Smoky Mountains National Park", quote := "No trout or bass less than" },
+        { kind := .exemption, who := "any person", what := "fish for redeye without size limit", scope := "Great Smoky Mountains National Park", quote := "No size limit on redeye" },
+        { kind := .definition, who := "Possession limit", what := "number of caught trout, bass, or redeye possessed", scope := "Great Smoky Mountains National Park", quote := "Possession limit shall mean and include" },
+        { kind := .duty, who := "person reaching possession limit", what := "cease fishing for remainder of day", scope := "Great Smoky Mountains National Park", quote := "must stop and desist from fishing" },
+        { kind := .effect, who := "daily catch or possession limit", what := "maximum five fish total of specified species", amt := "5 fish", scope := "Great Smoky Mountains National Park", quote := "Five, fish, trout, bass, or" },
+        { kind := .power, who := "superintendent", what := "designate Experimental Fish Management Waters and issue special rules", scope := "Great Smoky Mountains National Park", quote := "superintendent may designate certain waters as" },
+        { kind := .duty, who := "all persons", what := "observe officially posted rules for experimental waters", scope := "designated Experimental Fish Management Waters", quote := "All persons shall observe and abide" },
+        { kind := .prohibition, who := "any person", what := "possess beer or alcoholic beverage in unsealed container", exc := ["in designated picnic, camping, or lodging facilities"], scope := "Great Smoky Mountains National Park", quote := "possession of beer or any alcoholic" }] }],
+    worded := [some 0, some 5, some 9, some 10] }
+
+noncomputable def c_s7_15 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s7.15»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s7.15», "a", some 0⟩, rules := [{ kind := .definition, who := "backcountry camping", what := "use of portable shelter or sleeping equipment in backcountry", scope := "Shenandoah National Park", quote := "“backcountry camping” is defined as any" },
+        { kind := .definition, who := "Backcountry", what := "park areas >250 yards from paved road and >0.5 mile from facilities", scope := "Shenandoah National Park", quote := "“Backcountry” is defined as those areas" },
+        { kind := .power, who := "Superintendent", what := "designate areas where backcountry camping is prohibited", scope := "Shenandoah National Park", quote := "Superintendent may designate areas where backcountry" },
+        { kind := .duty, who := "Superintendent", what := "mark prohibited backcountry camping areas on public maps", scope := "Shenandoah National Park", quote := "Such areas will be marked on" },
+        { kind := .permission, who := "person or group", what := "camp overnight at non-prohibited backcountry locations", exc := ["prohibited by paragraphs (a)(1) through (a)(4)"], scope := "Shenandoah National Park backcountry", quote := "may camp overnight at any other" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.15», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "person or group traveling together", what := "backcountry camp without valid permit", scope := "Shenandoah National Park", quote := "may camp without a valid backcountry" },
+        { kind := .power, who := "Superintendent", what := "deny backcountry camping permit", scope := "Shenandoah National Park", quote := "issuance of this permit may be" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.15», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "camp in or with group of more than 9 others", amt := "9 persons", scope := "Shenandoah National Park backcountry", quote := "camp in or with a group" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.15», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.15», "a/3/i", some 4⟩, rules := [{ kind := .prohibition, who := "person or group", what := "backcountry camp within 250 yards or in view of paved road", amt := "250 yards", scope := "Shenandoah National Park", quote := "Within 250 yards or in view" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.15», "a/3/ii", some 5⟩, rules := [{ kind := .prohibition, who := "person or group", what := "backcountry camp within half-mile or in view of specified facilities", amt := "0.5 mile", scope := "Shenandoah National Park", quote := "Within one-half mile or in view" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.15», "a/3/iii", some 6⟩, rules := [{ kind := .prohibition, who := "person or group", what := "backcountry camp on or visible from trail, unpaved road, sign", scope := "Shenandoah National Park", quote := "On or in view from any" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.15», "a/3/iv", some 7⟩, rules := [{ kind := .prohibition, who := "person or group", what := "camp in view of party or inside/in view of shelter", exc := ["during severely unseasonable weather needing shelter"], scope := "Shenandoah National Park backcountry", quote := "Within view of another camping party" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.15», "a/3/v", some 8⟩, rules := [{ kind := .prohibition, who := "person or group", what := "backcountry camp within 25 feet of any stream", amt := "25 feet", scope := "Shenandoah National Park", quote := "Within 25 feet of any stream" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.15», "a/4", some 9⟩, rules := [{ kind := .prohibition, who := "person", what := "backcountry camp over 2 consecutive nights at single location", amt := "2 consecutive nights", scope := "Shenandoah National Park backcountry", quote := "camp more than two (2) consecutive" },
+        { kind := .definition, who := "location", what := "campsite and surrounding area within 250 yard radius", amt := "250 yard radius", scope := "Shenandoah National Park backcountry", quote := "“location” shall mean that particular campsite" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.15», "b", some 10⟩, rules := [{ kind := .permission, who := "person", what := "use powerless flight devices at designated times and locations", cond := ["pursuant to permit terms and conditions"], scope := "Shenandoah National Park", quote := "powerless flight is allowed at times" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.15», "c/1", some 12⟩, rules := [{ kind := .prohibition, who := "person", what := "possess food or beverage in discardable glass containers", scope := "Shenandoah National Park backcountry", quote := "possession of food or beverage in" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.15», "c/2", some 13⟩, rules := [{ kind := .prohibition, who := "person", what := "urinate or defecate within 10 yards of stream, trail, facility", exc := ["in comfort facilities provided therefor"], amt := "10 yards", scope := "Shenandoah National Park backcountry", quote := "urinate or defecate within ten (10)" },
+        { kind := .duty, who := "person in backcountry", what := "bury fecal material under at least 3 inches of soil", amt := "3 inches", scope := "Shenandoah National Park backcountry", quote := "covered with not less than three" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13] }
+
+noncomputable def c_s7_16 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s7.16»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s7.16», "a", some 0⟩, rules := [{ kind := .effect, who := "open season and catch limits", what := "conform to California Central Sierra Region rules", scope := "Yosemite National Park", refs := [⟨UsLaw.Cfr.T36.«s7.16», "j/1/ii", some 27⟩], quote := "open season for fishing and the" },
+        { kind := .prohibition, who := "any person", what := "fish from horseback in any lake or stream", scope := "Yosemite National Park", quote := "Fishing from horseback in any lake" },
+        { kind := .prohibition, who := "any person", what := "gather grubs for bait by destroying downed trees near visibility corridors", scope := "Yosemite National Park", quote := "Gathering or securing grubs for bait" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.16», "b/1", some 7⟩, rules := [{ kind := .prohibition, who := "any person", what := "travel by motor vehicle on Hetch Hetchy-Lake Eleanor road", exc := ["vehicle belongs to US, California, or San Francisco"], scope := "road between Hetch Hetchy Dam and Lake Eleanor", quote := "road between Hetch Hetchy Dam and" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.16», "b/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.16», "c", some 9⟩, rules := [{ kind := .permission, who := "person", what := "use powerless flight devices at designated times and locations", cond := ["pursuant to permit terms and conditions"], scope := "Yosemite National Park", quote := "powerless flight is allowed at times" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.16», "d", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.16», "e/1", some 12⟩, rules := [{ kind := .permission, who := "any person", what := "camp in Yosemite National Park up to 30 days annually", amt := "30 days", scope := "Yosemite National Park", quote := "Camping is permitted in Yosemite National" },
+        { kind := .effect, who := "camping limit June 1 to September 15", what := "maximum 7 days in Yosemite Valley and 14 days elsewhere", when := "June 1 to September 15", amt := "7 days to 14 days", scope := "Yosemite National Park", quote := "camping within the Yosemite Valley is" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.16», "e/2", some 13⟩, rules := [{ kind := .duty, who := "campers", what := "maintain quiet between 10 p.m. and 6 a.m.", when := "10 p.m. to 6 a.m.", scope := "Yosemite National Park camps", quote := "Quiet shall be maintained at all" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.16», "f", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.16», "h/1", some 17⟩, rules := [{ kind := .prohibition, who := "person", what := "operate eating/drinking establishment on private park land without permit", scope := "privately owned lands within Yosemite National Park", quote := "may be operated on any privately-owned" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.16», "h/2", some 18⟩, rules := [{ kind := .duty, who := "Superintendent", what := "issue eating/drinking establishment permit only upon health officer compliance notice", scope := "Yosemite National Park", quote := "Superintendent will issue such a permit" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.16», "h/3", some 19⟩, rules := [{ kind := .right, who := "Superintendent or authorized representative", what := "inspect eating and drinking establishments at reasonable times", scope := "Yosemite National Park", quote := "right of inspection at all reasonable" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.16», "h/4", some 20⟩, rules := [{ kind := .prohibition, who := "Superintendent", what := "charge fee for eating/drinking establishment permit issuance", scope := "Yosemite National Park", quote := "No fee will be charged for" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.16», "h/5", some 21⟩, rules := [{ kind := .right, who := "applicant or permittee", what := "appeal Superintendent permit decision to Regional Director within 20 days", when := "within 20 days after notice", scope := "Yosemite National Park", quote := "appeal to the Regional Director, National" },
+        { kind := .right, who := "applicant or permittee", what := "appeal Regional Director decision to NPS Director within 15 days", when := "within 15 days after notice", scope := "Yosemite National Park", quote := "appealed to the Director of the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.16», "h/6", some 22⟩, rules := [{ kind := .duty, who := "Superintendent", what := "include prescribed general provisions and form in eating/drinking establishment permits", scope := "Yosemite National Park", quote := "revocable permit for eating and drinking" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.16», "i", some 23⟩, rules := [{ kind := .prohibition, who := "any person", what := "operate motorboats on natural lakes and streams", scope := "Yosemite National Park natural lakes and streams", quote := "Motorboats are prohibited on all the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.16», "j", some 24⟩, rules := [{ kind := .duty, who := "owner or developer", what := "serve dwelling or establishment with approved sewage system before occupancy", scope := "privately owned land within Yosemite National Park", quote := "must be served by an approved" },
+        { kind := .prohibition, who := "person", what := "construct or rebuild sewage disposal system without Superintendent permit", scope := "privately owned land within Yosemite National Park", quote := "initially constructed or rebuilt without a" },
+        { kind := .duty, who := "Superintendent", what := "issue sewage construction permit only upon County Health Officer notification", scope := "Yosemite National Park", quote := "permit shall be issued only after" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.16», "j/1/ii", some 27⟩, rules := [{ kind := .right, who := "County Health Officer", what := "inspect existing private sewage systems for compliance with health laws", scope := "Yosemite National Park private lands", quote := "subject to inspection by the County" },
+        { kind := .duty, who := "controlling party of substandard sewage system", what := "comply with health laws within one year of written notice", when := "within 1 year after notice", scope := "Yosemite National Park private lands", quote := "shall have one (1) year" },
+        { kind := .effect, who := "structure with unremedied substandard sewage system", what := "deemed unfit for human habitation and vacated", scope := "Yosemite National Park private lands", quote := "shall be deemed unfit for human" },
+        { kind := .prohibition, who := "person", what := "construct or reconstruct multi-family or public water facilities without permit", scope := "privately owned land within Yosemite National Park", quote := "constructed, installed, or reconstructed on" },
+        { kind := .duty, who := "Superintendent", what := "issue water system permit only upon County Health Officer notification", scope := "Yosemite National Park", quote := "permit will be issued only after" },
+        { kind := .right, who := "County Health Officer", what := "inspect multi-family or public water systems for health compliance", scope := "Yosemite National Park private lands", quote := "subject to inspection from time to time" },
+        { kind := .duty, who := "controlling party of substandard water system", what := "comply with health laws within one year of written notice", when := "within 1 year after notice", scope := "Yosemite National Park private lands", quote := "controlling the premises served by such" },
+        { kind := .effect, who := "structure with unremedied substandard water facility", what := "considered unfit for human habitation and vacated", scope := "Yosemite National Park private lands", quote := "considered unfit for human habitation and" },
+        { kind := .right, who := "County Health Officer", what := "inspect private water supplies and sewage systems to verify compliance", scope := "Yosemite National Park private lands", quote := "County Health Officer or his duly" },
+        { kind := .duty, who := "Superintendent", what := "issue water and sewage permits without charge upon health conformity", scope := "Yosemite National Park", quote := "issued without charge by the Superintendent" },
+        { kind := .right, who := "applicant or permittee", what := "appeal water/sewage permit action to Regional Director within 20 days", when := "within 20 days after notice", scope := "Yosemite National Park", quote := "appeal to the Regional Director, National" },
+        { kind := .right, who := "applicant or permittee", what := "appeal Regional Director decision to NPS Director within 15 days", when := "within 15 days after notice", scope := "Yosemite National Park", quote := "similarly appealed to the Director of" },
+        { kind := .duty, who := "Superintendent", what := "use prescribed form and provisions for water/sewage construction permits", scope := "Yosemite National Park", quote := "Permit to construct or reconstruct domestic" },
+        { kind := .prohibition, who := "any person", what := "fish in Skelton Lakes or described Delaney Creek portion", scope := "Skelton Lakes and specified Delaney Creek portion", quote := "are closed to all public fishing" },
+        { kind := .duty, who := "driver or owner", what := "register motor vehicle and display license plates on park roads", scope := "Yosemite National Park roads", quote := "must be registered and properly display" },
+        { kind := .effect, who := "vehicle registration fee", what := "charge six dollars annually for non-park-connected vehicles registered with superintendent", amt := "$6", scope := "Yosemite National Park", quote := "annual registration fee of $6 will" },
+        { kind := .effect, who := "emergency special trucking permit fee", what := "automobile fee for <1 ton; $5 per ton for 1-10 tons", amt := "$5 per ton or auto fee", scope := "Yosemite National Park", refs := [⟨UsLaw.Cfr.T36.«s5.6», "b", some 1⟩], quote := "based on the licensed capacity of" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.16», "m/1/i", some 38⟩, rules := [{ kind := .effect, who := "trucking permit fee duration", what := "covers one round trip in 24 hours or one-way trip", scope := "Yosemite National Park", quote := "fee charged is for one round" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.16», "m/1/ii", some 39⟩, rules := [{ kind := .permission, who := "trucks carrying visitors, luggage, or camping gear", what := "enter park upon paying regular recreation fees", scope := "Yosemite National Park", quote := "enter the park upon payment of" },
+        { kind := .effect, who := "contiguous private land trucking fee", what := "apply paragraph (m)(1) fee as annual vehicle fee", scope := "Yosemite National Park", refs := [⟨UsLaw.Cfr.T36.«s7.16», "j/1/ii", some 27⟩], quote := "fee provided in paragraph (m)(1)" }] }],
+    worded := [some 0, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 27, some 38, some 39] }
+
+noncomputable def c_s7_17 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s7.17»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s7.17», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "possess or consume open receptacle containing alcoholic beverage", exc := ["in residences", "authorized by superintendent"], quote := "possession or consumption of a bottle" },
+        { kind := .definition, who := "alcoholic beverages", what := "liquid beverage containing 1/2 of 1 percent or more alcohol", quote := "Any liquid beverage containing 1/2" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.17», "b/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.17», "b/1/i", some 5⟩, rules := [{ kind := .power, who := "Superintendent", what := "authorize bicycle use on East Rim trail", quote := "authorize bicycle use on all or" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.17», "b/1/ii", some 6⟩, rules := [{ kind := .power, who := "Superintendent", what := "authorize bicycle use on Old Carriage Connector Trail", quote := "authorize bicycle use on all or" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.17», "b/1/iii", some 7⟩, rules := [{ kind := .power, who := "Superintendent", what := "authorize bicycle use on Highland Connector Trail", quote := "authorize bicycle use on all or" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.17», "b/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.17», "b/2/i", some 9⟩, rules := [{ kind := .duty, who := "Superintendent", what := "make written determination of public use and protection consistency", when := "after trail construction is complete", refs := [⟨UsLaw.Cfr.T36.«s7.17», "b/2/i/A", some 10⟩, ⟨UsLaw.Cfr.T36.«s7.17», "b/2/i/B", some 11⟩], quote := "must make a written determination that" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.17», "b/2/i/A", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.17», "b/2/i/B", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.17», "b/2/ii", some 12⟩, rules := [{ kind := .duty, who := "Superintendent", what := "provide public notice through methods in § 1.7", refs := [⟨UsLaw.Cfr.T36.«s1.7», "", none⟩], quote := "Superintendent will provide public notice" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.17», "b/3", some 13⟩, rules := [{ kind := .power, who := "Superintendent", what := "open or close authorized trails or impose conditions or restrictions", quote := "open or close authorized trails" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.17», "b/3/i", some 14⟩, rules := [{ kind := .duty, who := "Superintendent", what := "provide public notice through methods in § 1.7", refs := [⟨UsLaw.Cfr.T36.«s1.7», "", none⟩], quote := "Superintendent will provide public notice" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.17», "b/3/ii", some 15⟩, rules := [{ kind := .prohibition, who := "person", what := "violate a closure, condition, or restriction", quote := "Violating a closure, condition, or restriction" }] }],
+    worded := [some 0, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s7_18 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s7.18»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s7.18», "a", some 0⟩, rules := [{ kind := .duty, who := "commercial passenger-carrying vehicle operator", what := "obtain permit to carry passengers for hire over park roads", scope := "Hot Springs National Park", quote := "Permits shall be required for the operation" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.18», "a/1", some 1⟩, rules := [{ kind := .effect, who := "fleet operator", what := "fee for calendar-year permit is $25", amt := "$25", quote := "Calendar-year permit—$25" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.18», "a/2", some 2⟩, rules := [{ kind := .effect, who := "bus operator", what := "fee for calendar-year permit is $20", amt := "$20", quote := "Calendar-year permit—$20" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.18», "a/3", some 3⟩, rules := [{ kind := .effect, who := "taxicab operator", what := "fee for calendar-year permit is $12", amt := "$12", quote := "Calendar-year permit—$12" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.18», "a/4", some 4⟩, rules := [{ kind := .effect, who := "commercial passenger-carrying vehicle operator", what := "permit fee is one-half normal rate", cond := ["operations start on or after July 1"], refs := [⟨UsLaw.Cfr.T36.«s7.18», "a/1", some 1⟩, ⟨UsLaw.Cfr.T36.«s7.18», "a/2", some 2⟩, ⟨UsLaw.Cfr.T36.«s7.18», "a/3", some 3⟩], quote := "will be one-half of the respective" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.18», "b", some 5⟩, rules := [{ kind := .prohibition, who := "person", what := "take or carry away water for sale or non-drinking use", scope := "Hot Springs National Park", quote := "taking or carrying away of water" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.18», "c/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.18», "c/1/i", some 8⟩, rules := [{ kind := .power, who := "Superintendent", what := "designate Pullman Avenue Trail Connection as open to bicycle use", quote := "designate all or a portion of" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.18», "c/1/ii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.18», "c/2", some 10⟩, rules := [{ kind := .duty, who := "Superintendent", what := "make trail map available and provide notice under § 1.7", refs := [⟨UsLaw.Cfr.T36.«s1.7», "", none⟩], quote := "map showing trails open to bicycle" },
+        { kind := .power, who := "Superintendent", what := "limit, restrict, condition, close, or reopen trail to bicycles", refs := [⟨UsLaw.Cfr.T36.«s4.30», "", none⟩], quote := "limit, restrict, or impose conditions on" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s7_19 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s7.19»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s7.19», "a", some 0⟩, rules := [{ kind := .prohibition, who := "visitor", what := "enter canyons unless accompanied by NPS employee or authorized guide", exc := ["canyon designated by Superintendent on public map"], scope := "Canyon de Chelly National Monument", quote := "prohibited from entering the canyons" },
+        { kind := .power, who := "Superintendent", what := "designate canyons or portions entered without accompaniment", scope := "Canyon de Chelly National Monument", quote := "Superintendent may designate, by marking on" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.19», "b", some 1⟩, rules := [{ kind := .power, who := "Superintendent", what := "issue permits to qualified persons to act as guides", scope := "Canyon de Chelly National Monument", quote := "Superintendent may issue permits to properly" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s7_2 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s7.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s7.2», "a", some 0⟩, rules := [{ kind := .permission, who := "person", what := "fishing in Crater Lake and park streams", when := "May 20 through October 31", scope := "Crater Lake and park streams", quote := "Fishing in Crater Lake and park" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.2», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "not use private vessel or motor on waters", scope := "waters of the park", quote := "No private vessel or motor may" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.2», "c", some 2⟩, rules := [{ kind := .permission, who := "person", what := "snowmobile use on designated North Entrance Road sections", cond := ["roadway is closed to public wheeled vehicles"], scope := "North Entrance Road detours", quote := "Snowmobile use is permitted in Crater" },
+        { kind := .prohibition, who := "person", what := "not use snowmobiles on North Entrance Road sections", exc := ["marked detour or intended for wheeled vehicles"], scope := "North Entrance Road", quote := "only that portion of the North" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s7_20 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s7.20»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s7.20», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.20», "a/1/i", some 2⟩, rules := [{ kind := .definition, who := "“Act”", what := "Act of September 11, 1964 authorizing the Seashore", quote := "“Act” means the Act" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.20», "a/1/ii", some 3⟩, rules := [{ kind := .definition, who := "“Seashore lands”", what := "lands or interests owned by US within Seashore boundaries", quote := "“Seashore lands” means any lands" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.20», "a/1/iii", some 4⟩, rules := [{ kind := .definition, who := "“Island”", what := "entirety of Fire Island, New York", quote := "“Island” means the entirety" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.20», "a/1/iv", some 5⟩, rules := [{ kind := .definition, who := "“Mainland”", what := "land of Long Island, N.Y.", quote := "“Mainland” means the land" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.20», "a/1/v", some 6⟩, rules := [{ kind := .definition, who := "“Motor vehicle”", what := "device self-propelled transporting person or material on land", quote := "“Motor vehicle” means a device" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.20», "a/1/vi", some 7⟩, rules := [{ kind := .definition, who := "“Dune crossing”", what := "designated access route over a primary dune", quote := "“Dune crossing” means an access" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.20», "a/1/vii", some 8⟩, rules := [{ kind := .definition, who := "“Public utility vehicle”", what := "motor vehicle operated by franchised utility supplying service", quote := "“Public utility vehicle” means any" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.20», "a/1/viii", some 9⟩, rules := [{ kind := .definition, who := "“Year-round residents”", what := "domiciled persons physically residing continuously 12 months yearly", quote := "“Year-round residents” means those persons" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.20», "a/1/ix", some 10⟩, rules := [{ kind := .definition, who := "“Part-time residents”", what := "persons physically residing continuously for under 12 months", quote := "“Part-time residents” means those persons" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.20», "a/1/x", some 11⟩, rules := [{ kind := .definition, who := "“Essential service vehicle”", what := "non-public-utility vehicle essential to island residences' use", quote := "“Essential service vehicle” means any" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.20», "a/1/x/A", some 12⟩, rules := [{ kind := .definition, who := "essential service vehicle", what := "includes vehicle transporting heating fuel and bottled gas", quote := "Transporting heating fuel and bottled gas" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.20», "a/1/x/B", some 13⟩, rules := [{ kind := .definition, who := "essential service vehicle", what := "includes vehicle used for sanitation or refuse removal", quote := "Sanitation or refuse removal." }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.20», "a/1/xi", some 14⟩, rules := [{ kind := .definition, who := "“Official vehicle”", what := "agency vehicle transacting official business excluding police/fire", quote := "“Official vehicle” means any motor" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.20», "a/1/xii", some 15⟩, rules := [{ kind := .definition, who := "“Construction and business vehicle”", what := "vehicle involved in island construction, repair, or retail", quote := "“Construction and business vehicle” means" },
+        { kind := .prohibition, who := "anyone", what := "not operate motor vehicle on Seashore lands except designated", refs := [⟨UsLaw.Cfr.T36.«s7.20», "a", some 0⟩], quote := "No motor vehicle may be operated" },
+        { kind := .duty, who := "Superintendent", what := "designate off-road travel routes on map or signs", quote := "routes for off-road motor vehicle travel" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.20», "a/2/i", some 17⟩, rules := [{ kind := .permission, who := "operator", what := "travel between water's edge and 20 feet seaward", scope := "Atlantic Ocean south shore Fire Island", quote := "within the Seashore boundaries between" },
+        { kind := .prohibition, who := "operator", what := "travel by vehicle", cond := ["water higher than 20-foot line"], scope := "Atlantic Ocean south shore Fire Island", quote := "no vehicle travel is permitted." }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.20», "a/2/ii", some 18⟩, rules := [{ kind := .permission, who := "operator", what := "travel on 1-mile interior route crossing Lighthouse Tract", scope := "Lighthouse Tract", quote := "1-mile route in the interior" },
+        { kind := .permission, who := "operator of utility or emergency vehicle", what := "travel Burma Road interior route", quote := "limited travel by public utility" },
+        { kind := .permission, who := "operator", what := "travel posted dune crossings to Burma Road or communities", quote := "Posted dune crossings from the beach" },
+        { kind := .duty, who := "Superintendent", what := "require maximum possible reliance on non-private motor vehicles", quote := "Superintendent shall require maximum possible reliance" },
+        { kind := .definition, who := "“alternative transportation”", what := "waterborne conveyance licensed for hire between mainland and island", refs := [⟨UsLaw.Cfr.T36.«s7.20», "a", some 0⟩], quote := "“alternative transportation” shall mean a" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.20», "a/3/i", some 22⟩, rules := [{ kind := .effect, who := "alternative transportation", what := "deemed to exist", cond := ["schedule allows departure before 9am and after 5pm", "ii/ii", "ii/iii", "ii/iv"], quote := "deemed to exist for each particular" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.20», "a/3/ii", some 23⟩, rules := [{ kind := .effect, who := "alternative transportation", what := "deemed to exist", cond := ["interval over 8 hours provides round trip", "ii/i", "ii/iii", "ii/iv"], quote := "provides at least one round trip" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.20», "a/3/iii", some 24⟩, rules := [{ kind := .effect, who := "alternative transportation", what := "deemed to exist", cond := ["terminal within one mile of origin or destination", "ii/i", "ii/ii", "ii/iv"], quote := "terminal in question is no more" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.20», "a/3/iv", some 25⟩, rules := [{ kind := .effect, who := "alternative transportation", what := "deemed to exist", cond := ["mode adequate to carry person or object", "ii/i", "ii/ii", "ii/iii"], quote := "mode of transportation in question is" },
+        { kind := .prohibition, who := "anyone", what := "not operate motor vehicle on Seashore lands without permit", exc := ["firefighting apparatus", "law enforcement agency vehicle"], scope := "Seashore lands", quote := "No motor vehicle, other than" },
+        { kind := .right, who := "eligible applicant", what := "apply to Superintendent for motor vehicle permit", quote := "may apply to the Superintendent" },
+        { kind := .right, who := "year-round resident", what := "eligible to submit permit application", quote := "Those persons who are year-round" },
+        { kind := .right, who := "pre-1978 part-time permit holder", what := "eligible to submit permit application", quote := "held part-time permits prior to" },
+        { kind := .right, who := "essential service provider", what := "eligible to submit permit application", quote := "provide services essential to public facilities" },
+        { kind := .right, who := "hunter or fisher", what := "eligible to submit permit application", cond := ["access compatible with resource conservation"], quote := "engage in fishing or hunting thereon" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.20», "a/5/v", some 32⟩, rules := [{ kind := .right, who := "island real property owner", what := "eligible to submit permit application", cond := ["demonstrated need when no alternative transportation"], quote := "demonstrated need for temporary access" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.20», "a/5/vi", some 33⟩, rules := [{ kind := .right, who := "rights-holder", what := "eligible to submit permit application", quote := "Holders of reserved rights of use" },
+        { kind := .prohibition, who := "Superintendent", what := "not issue permits for convenience of travel", scope := "Seashore lands", quote := "Permits will not be issued for" },
+        { kind := .power, who := "Superintendent", what := "approve or deny motor vehicle permit application", refs := [⟨UsLaw.Cfr.T36.«s7.20», "a", some 0⟩], quote := "Superintendent shall approve an application" },
+        { kind := .duty, who := "Superintendent", what := "issue permit only if vehicle travel deemed essential", scope := "Seashore lands", quote := "Permits will be issued only for" },
+        { kind := .duty, who := "Superintendent", what := "consider Act purposes, alternative transportation, and factors", refs := [⟨UsLaw.Cfr.T36.«s7.20», "a/1/viii", some 9⟩], quote := "Superintendent shall consider the purposes of" },
+        { kind := .duty, who := "applicant", what := "have valid local government permit or authorization", cond := ["permission required by agency"], quote := "Have a valid permit or other" },
+        { kind := .duty, who := "applicant", what := "ensure vehicle capable of four-wheel drive operation", quote := "Be capable of four-wheel drive operation." },
+        { kind := .duty, who := "applicant", what := "ensure gross vehicle weight not over 10,000 pounds", exc := ["larger vehicle results in travel reduction"], amt := "10,000 pounds", quote := "not in excess of 10,000 pounds" },
+        { kind := .duty, who := "applicant", what := "meet vehicle safety requirements and applicable State laws", refs := [⟨UsLaw.Cfr.T36.«s4.10», "c/3", some 5⟩], quote := "Meet the requirements of § 4.10(c)(3)" },
+        { kind := .power, who := "Superintendent", what := "limit total or categorical motor vehicle permits", refs := [⟨UsLaw.Cfr.T36.«s7.20», "a/1/v", some 6⟩], quote := "Superintendent may limit the total number" },
+        { kind := .duty, who := "Superintendent", what := "consider specified factors in establishing permit limits", quote := "Superintendent shall consider such factors as" },
+        { kind := .duty, who := "Superintendent", what := "publish revision of limitations in Federal Register", exc := ["emergency closures under regulations"], refs := [⟨UsLaw.Cfr.T36.«s1.5», "", none⟩, ⟨UsLaw.Cfr.T36.«s1.7», "", none⟩], quote := "published as a rule in the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.20», "a/8/ii/A", some 43⟩, rules := [{ kind := .effect, who := "year-round resident permits", what := "limited to maximum 145 outstanding at any time", amt := "145 permits", quote := "No more than 145 permits" },
+        { kind := .duty, who := "Superintendent", what := "place denied year-round resident applicant on waiting list", quote := "is placed on a waiting list." },
+        { kind := .duty, who := "Superintendent", what := "issue permits in application receipt order", cond := ["outstanding permits drop below 145"], amt := "145 permits", quote := "issued in order of the date" },
+        { kind := .duty, who := "Superintendent", what := "prioritize applicants living and working full-time on Island", cond := ["multiple applications received on same day"], quote := "priority is given to persons both" },
+        { kind := .effect, who := "household", what := "allowed maximum one year-round resident permit", amt := "1 permit", quote := "One year-round resident permit is" },
+        { kind := .duty, who := "Superintendent", what := "mail permit renewal applications by December 1 yearly", when := "by December 1 annually", quote := "mailed by the Superintendent by December" },
+        { kind := .effect, who := "late renewal application", what := "not considered renewal and placed at waiting list end", when := "received after January 31", quote := "not considered as renewals of existing" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.20», "a/8/ii/B", some 44⟩, rules := [{ kind := .duty, who := "Superintendent", what := "issue part-time permits only to pre-1978 holders", quote := "issued only to part-time residents" },
+        { kind := .effect, who := "part-time resident permits", what := "limited to maximum 100 permits", amt := "100 permits", quote := "No more than 100 part-time" },
+        { kind := .right, who := "part-time resident", what := "apply for year-round permit upon becoming year-round", refs := [⟨UsLaw.Cfr.T36.«s7.20», "a/8/ii/A", some 43⟩], quote := "eligible to apply for a year-round" },
+        { kind := .right, who := "pre-1978 year-round permit holder", what := "obtain part-time permit if qualified and within limit", quote := "eligible to obtain a part-time" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.20», "a/8/ii/C", some 45⟩, rules := [{ kind := .duty, who := "Superintendent", what := "issue permit consistent with retained use rights terms", scope := "eight-mile area described in Act", quote := "is issued a permit consistent with" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.20», "a/8/ii/D", some 46⟩, rules := [{ kind := .effect, who := "public utility and service permits", what := "limited to maximum 30 permits at any time", amt := "30 permits", quote := "No more than 30 permits" },
+        { kind := .power, who := "Superintendent", what := "apportion permits among communities after consultation", quote := "Superintendent may apportion permits to allow" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.20», "a/8/ii/E", some 47⟩, rules := [{ kind := .effect, who := "construction and business permits", what := "limited to maximum 80 permits at any time", amt := "80 permits", quote := "No more than 80 permits" },
+        { kind := .duty, who := "Superintendent", what := "place denied applicant on waiting list and issue by date", quote := "placed on a waiting list." },
+        { kind := .right, who := "construction or business vehicle operator", what := "apply for 30-day or one-year letter permit", quote := "may apply for either a 30-day-per-job" },
+        { kind := .right, who := "year-round construction firm or business", what := "eligible for one-year letter permit while operating", quote := "Only a year-round construction firm" },
+        { kind := .duty, who := "firm or business", what := "transport materials, supplies, crews by water transportation", cond := ["water transportation is available"], quote := "shall accomplish all transportation of materials" },
+        { kind := .duty, who := "30-day permit holder", what := "remove vehicle upon completion of job", cond := ["water transportation is available"], quote := "must be removed upon the completion" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.20», "a/8/ii/F", some 48⟩, rules := [{ kind := .right, who := "municipal employee", what := "eligible for municipal employee permit", cond := ["employment necessitates year-round residence"], quote := "eligible for a permit if such" },
+        { kind := .effect, who := "municipal employee permits", what := "five permits available for each village or community", exc := ["documented community need"], amt := "5 permits", quote := "Five (5) municipal employee permits" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.20», "a/8/ii/G", some 49⟩, rules := [{ kind := .permission, who := "recreational vehicle operator", what := "travel route between Smith Point and Long Cove", refs := [⟨UsLaw.Cfr.T36.«s7.20», "a/1/xii", some 15⟩], quote := "Recreational vehicles may travel between" },
+        { kind := .effect, who := "recreational vehicle trips", what := "limited to 5000 one-way trips annually", amt := "5,000 trips", quote := "total of 5000 one-way trips" },
+        { kind := .right, who := "recreational vehicle operator", what := "obtain permit from Smith Point Visitor Center", quote := "Permits for recreational vehicles may be" },
+        { kind := .procedure, who := "Superintendent", what := "count annual trips starting September through June or cap", amt := "5,000 trips", quote := "trip counts commence in September" },
+        { kind := .effect, who := "permit", what := "valid for maximum one year", amt := "1 year", quote := "valid for more than one year." },
+        { kind := .power, who := "Superintendent", what := "issue permits for periods under one year", quote := "Superintendent may issue permits for lesser" },
+        { kind := .duty, who := "Superintendent", what := "specify vehicle number and identify authorized vehicles", scope := "utility, service, official vehicle permits", quote := "specify the number of vehicles and" },
+        { kind := .effect, who := "permit", what := "non-transferable to another vehicle, owner, or lessee", quote := "Permits are not transferable to another" },
+        { kind := .power, who := "Superintendent", what := "specify permitted uses or purposes on permit", refs := [⟨UsLaw.Cfr.T36.«s7.20», "a/8/ii/G", some 49⟩], quote := "Permits may specify a single or" },
+        { kind := .power, who := "Superintendent", what := "include limitations or conditions in permits", refs := [⟨UsLaw.Cfr.T36.«s7.20», "a", some 0⟩], quote := "Permits may contain such other limitations" },
+        { kind := .prohibition, who := "permitted vehicle operator", what := "travel on Seashore lands when served by alternative transportation", exc := ["specifically provided elsewhere"], scope := "Seashore lands", refs := [⟨UsLaw.Cfr.T36.«s7.20», "a/3/i", some 22⟩, ⟨UsLaw.Cfr.T36.«s7.20», "a/3/ii", some 23⟩, ⟨UsLaw.Cfr.T36.«s7.20», "a/3/iii", some 24⟩, ⟨UsLaw.Cfr.T36.«s7.20», "a/3/iv", some 25⟩], quote := "authorized only on those days in" },
+        { kind := .duty, who := "permitted vehicle operator", what := "limit travel to one round trip daily", exc := ["ii/vi/G"], refs := [⟨UsLaw.Cfr.T36.«s7.20», "a/8/ii/G", some 49⟩], quote := "limited to not more than one" },
+        { kind := .prohibition, who := "permitted vehicle operator", what := "travel during restricted daytime weekend and holiday hours", when := "May 1 to June 13; Sep 15 to Oct 31", refs := [⟨UsLaw.Cfr.T36.«s7.20», "a/8/ii/G", some 49⟩], quote := "9 a.m. to 6 p.m." },
+        { kind := .prohibition, who := "permitted vehicle operator", what := "travel during restricted weekday daytime or weekend hours", when := "June 14 to Sep 14", refs := [⟨UsLaw.Cfr.T36.«s7.20», "a/8/ii/G", some 49⟩], quote := "9 a.m. to 6 p.m. on all weekdays" },
+        { kind := .permission, who := "year-round resident", what := "make up to two round trips daily for residential purposes", when := "after Labor Day through before Memorial Day", amt := "2 trips", quote := "make no more than two round" },
+        { kind := .prohibition, who := "recreational vehicle operator", what := "travel in Seashore", when := "Jan 1 to Mar 31; Jun 14 to Sep 14", scope := "Seashore", quote := "Seashore is closed to all recreational" },
+        { kind := .permission, who := "recreational vehicle operator", what := "make up to two round trips daily", cond := ["Seashore open for recreational vehicles"], amt := "2 trips", quote := "make no more than two round" },
+        { kind := .permission, who := "recreational vehicle operator", what := "enter Island until 9 a.m. on weekend days", when := "September and October", quote := "enter the Island until 9:00 a.m." },
+        { kind := .prohibition, who := "recreational vehicle operator", what := "re-enter Island until after 6:00 p.m.", when := "weekend days in September and October", quote := "not re-enter the Island until after" },
+        { kind := .power, who := "Superintendent", what := "authorize additional trips or hours for severe hardship", refs := [⟨UsLaw.Cfr.T36.«s7.20», "a/8/ii/G", some 49⟩], quote := "Superintendent may, for situations where" },
+        { kind := .power, who := "Superintendent", what := "authorize utility, service, official travel anytime essential", quote := "authorize travel on Seashore lands at" },
+        { kind := .effect, who := "recurring travel authorization", what := "authorized only under terms of original permit", refs := [⟨UsLaw.Cfr.T36.«s7.20», "a/8/ii/G", some 49⟩], quote := "authorized only pursuant to the terms" },
+        { kind := .effect, who := "single occasion travel authorization", what := "authorized only pursuant to case-by-case permit", refs := [⟨UsLaw.Cfr.T36.«s7.20», "a/8/ii/G", some 49⟩], quote := "single occasion travel is authorized only" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.20», "a/10/vii", some 67⟩, rules := [{ kind := .permission, who := "permitted motor vehicle operator", what := "travel at any time during life/property emergency", quote := "travel by a motor vehicle which" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.20», "a/10/viii", some 68⟩, rules := [{ kind := .power, who := "Superintendent", what := "suspend permitted motor vehicle travel for inconsistency or hazard", refs := [⟨UsLaw.Cfr.T36.«s7.20», "a/1/i", some 2⟩], quote := "Superintendent may suspend any travel" },
+        { kind := .procedure, who := "Superintendent", what := "announce travel suspension by signs or verbal order", quote := "announced by the posting of appropriate" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.20», "a/10/ix", some 69⟩, rules := [{ kind := .power, who := "Superintendent", what := "limit number of motor vehicles on Seashore lands", scope := "Seashore lands", refs := [⟨UsLaw.Cfr.T36.«s1.5», "", none⟩], quote := "establish a limit on the number" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.20», "a/10/x", some 70⟩, rules := [{ kind := .exemption, who := "firefighting apparatus and police vehicles", what := "travel restrictions in paragraph (a)(10) do not apply", refs := [⟨UsLaw.Cfr.T36.«s7.20», "a/8/ii/G", some 49⟩, ⟨UsLaw.Cfr.T36.«s7.20», "a/10/vii", some 67⟩, ⟨UsLaw.Cfr.T36.«s7.20», "a/10/viii", some 68⟩, ⟨UsLaw.Cfr.T36.«s7.20», "a/10/ix", some 69⟩], quote := "provisions of this paragraph (a)(10) shall" },
+        { kind := .duty, who := "operators of oncoming vehicles", what := "reduce speed and yield right of way to right", cond := ["water is to operator's left"], scope := "Seashore lands", quote := "reduce speed and the operator with" },
+        { kind := .prohibition, who := "operator", what := "operate motor vehicle on dune except dune crossings", scope := "Seashore lands", quote := "No motor vehicle shall be operated" },
+        { kind := .prohibition, who := "person", what := "operate motor vehicle at speed exceeding 20 mph", amt := "20 mph", scope := "Seashore lands", quote := "speed in excess of 20 miles" },
+        { kind := .duty, who := "operator", what := "reduce speed to 5 mph near pedestrian or crossing", amt := "5 mph", scope := "Seashore lands", quote := "reduced to five miles per hour" },
+        { kind := .effect, who := "permit condition non-compliance", what := "constitutes violation of regulations", refs := [⟨UsLaw.Cfr.T36.«s7.20», "a", some 0⟩], quote := "Failure to comply with the conditions" },
+        { kind := .power, who := "Superintendent", what := "suspend or revoke permit for regulatory violation", refs := [⟨UsLaw.Cfr.T36.«s1.3», "a", some 0⟩, ⟨UsLaw.Cfr.T36.«s7.20», "a", some 0⟩], quote := "suspend or revoke the permit of" },
+        { kind := .permission, who := "operator", what := "operate aircraft on Great South Bay and Atlantic Ocean", exc := ["restricted by section 2.17 or (b)(2)"], scope := "Fire Island National Seashore waters", refs := [⟨UsLaw.Cfr.T36.«s2.17», "", none⟩, ⟨UsLaw.Cfr.T36.«s7.20», "a/10/x", some 70⟩], quote := "Aircraft may be operated on the" },
+        { kind := .prohibition, who := "operator", what := "conduct aircraft operations within 1000 feet of shoreline", exc := ["taxiing under (b)(3)"], amt := "1,000 feet", scope := "Great South Bay and Atlantic Ocean", refs := [⟨UsLaw.Cfr.T36.«s7.20», "a/10/x", some 70⟩], quote := "Within 1000 feet of any shoreline" },
+        { kind := .prohibition, who := "operator", what := "conduct aircraft operations within 1000 feet of villages", exc := ["taxiing under (b)(3)"], amt := "1,000 feet", scope := "Ocean Beach, Saltaire, Seaview", refs := [⟨UsLaw.Cfr.T36.«s7.20», "a/10/x", some 70⟩], quote := "Within 1000 feet of lands" },
+        { kind := .permission, who := "operator", what := "taxi perpendicular to shoreline to designated docking facilities", scope := "Kismet, Lonelyville, Atlantique, Pines, Water Island, Davis Park", quote := "Aircraft may taxi on routes perpendicular" },
+        { kind := .duty, who := "operator", what := "operate aircraft with due caution near marine facilities", quote := "performed with due caution and regard" },
+        { kind := .prohibition, who := "operator", what := "land or take off aircraft from land or wetlands", exc := ["prior authorization of Superintendent"], quote := "Aircraft are prohibited from landing or" },
+        { kind := .power, who := "Superintendent", what := "authorize aircraft land landings based on need", quote := "Permission shall be based on the" },
+        { kind := .duty, who := "operator", what := "comply with federal, state, and county flight rules", scope := "Fire Island area", quote := "comply with all Federal, State and" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.20», "c", some 94⟩, rules := [{ kind := .other, who := "Office of Management and Budget", what := "approved information collection requirements under clearance number 1024-0026", refs := [⟨UsLaw.Usc.T44.«s3501», "", none⟩], quote := "approved by the Office of Management" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.20», "d/1", some 96⟩, rules := [{ kind := .permission, who := "operator", what := "operate personal watercraft in designated Seashore waters", scope := "Great South Bay, marked channels, Intracoastal Waterway", quote := "Personal watercraft (PWC) may operate" },
+        { kind := .duty, who := "operator", what := "maintain flat wake maximum 6 mph in channels", amt := "6 mph", scope := "designated marked channels to docks", quote := "maximum 6 mph) within designated" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.20», "d/2", some 101⟩, rules := [{ kind := .power, who := "Superintendent", what := "temporarily limit, restrict, or terminate PWC access", refs := [⟨UsLaw.Cfr.T36.«s7.20», "d/1", some 96⟩], quote := "Superintendent may temporarily limit, restrict" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 17, some 18, some 22, some 23, some 24, some 25, some 32, some 33, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 67, some 68, some 69, some 70, some 94, some 96, some 101] }
+
+noncomputable def c_s7_21 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s7.21»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s7.21», "a/1", some 1⟩, rules := [{ kind := .effect, who := "paragraphs (a)(2) through (a)(17)", what := "apply to snowcoaches and recreational snowmobiles", refs := [⟨UsLaw.Cfr.T36.«s7.21», "a/2", some 2⟩, ⟨UsLaw.Cfr.T36.«s7.21», "a/3", some 3⟩, ⟨UsLaw.Cfr.T36.«s7.21», "a/4", some 4⟩, ⟨UsLaw.Cfr.T36.«s7.21», "a/5", some 5⟩, ⟨UsLaw.Cfr.T36.«s7.21», "a/6", some 14⟩, ⟨UsLaw.Cfr.T36.«s7.21», "a/7", some 19⟩, ⟨UsLaw.Cfr.T36.«s7.21», "a/8", some 20⟩, ⟨UsLaw.Cfr.T36.«s7.21», "a/9", some 23⟩, ⟨UsLaw.Cfr.T36.«s7.21», "a/10", some 24⟩, ⟨UsLaw.Cfr.T36.«s7.21», "a/11", some 40⟩, ⟨UsLaw.Cfr.T36.«s7.21», "a/12", some 44⟩, ⟨UsLaw.Cfr.T36.«s7.21», "a/13", some 47⟩, ⟨UsLaw.Cfr.T36.«s7.21», "a/14", some 50⟩, ⟨UsLaw.Cfr.T36.«s7.21», "a/15", some 51⟩], quote := "The regulations contained in paragraphs (a)(2)" },
+        { kind := .exemption, who := "non-administrative oversnow vehicle use", what := "exempt from paragraphs (a)(2) through (a)(15)", exc := ["otherwise indicated"], refs := [⟨UsLaw.Cfr.T36.«s7.21», "a/2", some 2⟩, ⟨UsLaw.Cfr.T36.«s7.21», "a/3", some 3⟩, ⟨UsLaw.Cfr.T36.«s7.21», "a/4", some 4⟩, ⟨UsLaw.Cfr.T36.«s7.21», "a/5", some 5⟩, ⟨UsLaw.Cfr.T36.«s7.21», "a/6", some 14⟩, ⟨UsLaw.Cfr.T36.«s7.21», "a/7", some 19⟩, ⟨UsLaw.Cfr.T36.«s7.21», "a/8", some 20⟩, ⟨UsLaw.Cfr.T36.«s7.21», "a/9", some 23⟩, ⟨UsLaw.Cfr.T36.«s7.21», "a/10", some 24⟩, ⟨UsLaw.Cfr.T36.«s7.21», "a/11", some 40⟩, ⟨UsLaw.Cfr.T36.«s7.21», "a/12", some 44⟩, ⟨UsLaw.Cfr.T36.«s7.21», "a/13", some 47⟩, ⟨UsLaw.Cfr.T36.«s7.21», "a/14", some 50⟩, ⟨UsLaw.Cfr.T36.«s7.21», "a/15", some 51⟩], quote := "Except where indicated, paragraphs (a)(2) through" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.21», "a/2", some 2⟩, rules := [{ kind := .effect, who := "definitions in paragraph (a)(2)", what := "apply to non-administrative oversnow vehicle use", refs := [⟨UsLaw.Cfr.T36.«s7.21», "a/2", some 2⟩], quote := "The definitions in this paragraph (a)(2)" },
+        { kind := .definition, who := "Commercial guide", what := "guide operating snowmobile or snowcoach for compensation under concession contract", quote := "Commercial guide means a guide who" },
+        { kind := .definition, who := "guide", what := "commercial guide", quote := "“guide” also means “commercial guide.”" },
+        { kind := .definition, who := "Historic snowcoach", what := "Bombardier snowcoach manufactured in 1983 or earlier", quote := "Historic snowcoach means a Bombardier snowcoach" },
+        { kind := .definition, who := "non-historic snowcoach", what := "any snowcoach other than an historic snowcoach", quote := "Any other snowcoach is considered a" },
+        { kind := .definition, who := "Oversnow route", what := "unplowed roadway portion designated for regulated oversnow activity", quote := "Oversnow route means that portion of" },
+        { kind := .effect, who := "oversnow route", what := "includes adjacent groomed or marked pullouts or parking areas", quote := "Oversnow routes include pullouts or parking" },
+        { kind := .prohibition, who := "person", what := "operating motorized vehicles other than oversnow vehicles on oversnow routes", scope := "oversnow routes", quote := "The only motorized vehicles permitted on" },
+        { kind := .definition, who := "Oversnow vehicle", what := "motorized vehicle intended for snow travel authorized by Superintendent", quote := "Oversnow vehicle means a snowmobile, snowcoach," },
+        { kind := .duty, who := "oversnow vehicle not meeting snowcoach definition", what := "comply with all requirements applicable to snowmobiles", quote := "An oversnow vehicle that does not" },
+        { kind := .definition, who := "Snowcoach", what := "self-propelled mass transit vehicle for snow travel meeting specified criteria", quote := "Snowcoach means a self-propelled mass transit" },
+        { kind := .definition, who := "Snowmobile", what := "self-propelled vehicle for snow travel meeting specified criteria", quote := "Snowmobile means a self-propelled vehicle intended" },
+        { kind := .definition, who := "Snowplane", what := "self-propelled oversnow vehicle driven by air-displacing propeller", quote := "Snowplane means a self-propelled vehicle intended" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.21», "a/3", some 3⟩, rules := [{ kind := .permission, who := "person", what := "operate snowmobile in Parkway", cond := ["complying with established limits, requirements, and conditions"], scope := "Parkway", refs := [⟨UsLaw.Cfr.T36.«s7.21», "", none⟩], quote := "You may operate a snowmobile in" },
+        { kind := .power, who := "Superintendent", what := "establish additional snowmobile operating conditions", scope := "Parkway", refs := [⟨UsLaw.Cfr.T36.«s1.7», "a", some 0⟩], quote := "The Superintendent may establish additional operating" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.21», "a/4", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "operate snowcoach in Parkway without concessions contract", scope := "Parkway", refs := [⟨UsLaw.Cfr.T36.«s7.21», "", none⟩], quote := "Snowcoaches may only be operated in" },
+        { kind := .duty, who := "snowcoach operator", what := "comply with concessions contract and section conditions", scope := "Parkway", refs := [⟨UsLaw.Cfr.T36.«s7.21», "", none⟩], quote := "Snowcoach operation is subject to the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.21», "a/5", some 5⟩, rules := [{ kind := .prohibition, who := "person", what := "operate snowmobile off designated oversnow routes established under § 2.18(c)", scope := "Parkway", refs := [⟨UsLaw.Cfr.T36.«s2.18», "c", some 2⟩, ⟨UsLaw.Cfr.T36.«s7.21», "a/5/i/A", some 7⟩, ⟨UsLaw.Cfr.T36.«s7.21», "a/5/i/B", some 8⟩, ⟨UsLaw.Cfr.T36.«s7.21», "a/5/i/C", some 9⟩], quote := "You may operate your snowmobile only" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.21», "a/5/i/A", some 7⟩, rules := [{ kind := .effect, who := "U.S. Highway 89/191/287 from Flagg Ranch to northern Parkway boundary", what := "designated oversnow route for snowmobile use", scope := "Parkway", quote := "On U.S. Highway 89/191/287 from" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.21», "a/5/i/B", some 8⟩, rules := [{ kind := .effect, who := "Grassy Lake Road from Flagg Ranch to western Parkway boundary", what := "designated oversnow route for snowmobile use", scope := "Parkway", quote := "Grassy Lake Road from Flagg Ranch" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.21», "a/5/i/C", some 9⟩, rules := [{ kind := .effect, who := "Flagg Ranch developed area", what := "designated oversnow route for snowmobile use", scope := "Parkway", quote := "Flagg Ranch developed area." }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.21», "a/5/ii", some 10⟩, rules := [{ kind := .power, who := "Superintendent", what := "open or close oversnow routes for snowmobile travel", scope := "Parkway", refs := [⟨UsLaw.Cfr.T36.«s1.7», "a", some 0⟩], quote := "The Superintendent may open or close" },
+        { kind := .duty, who := "oversnow vehicle user on Highway 89/191/287 route", what := "comply with emissions, guiding, and entry limits in § 7.13(l)", scope := "Highway 89/191/287 route", refs := [⟨UsLaw.Cfr.T36.«s7.21», "a/5/i/A", some 7⟩, ⟨UsLaw.Cfr.T36.«s7.13», "l", some 61⟩], quote := "The route described in paragraph (a)(5)(i)(A)" },
+        { kind := .effect, who := "paragraph (a)(5)", what := "applies to authorized non-administrative oversnow vehicle use", refs := [⟨UsLaw.Cfr.T36.«s7.21», "a/5", some 5⟩], quote := "This paragraph (a)(5) also applies" },
+        { kind := .duty, who := "Park Headquarters", what := "make maps detailing designated oversnow routes available", scope := "Park Headquarters", quote := "Maps detailing the designated oversnow routes" },
+        { kind := .prohibition, who := "person", what := "operate authorized snowcoach outside routes designated in (a)(6)(i)(A) and (C)", exc := ["opened under (a)(6)(ii)"], refs := [⟨UsLaw.Cfr.T36.«s7.21», "a/5/ii", some 10⟩, ⟨UsLaw.Cfr.T36.«s7.21», "a/5/i/A", some 7⟩, ⟨UsLaw.Cfr.T36.«s7.21», "a/5/i/C", some 9⟩], quote := "Authorized snowcoaches may only be operated" },
+        { kind := .power, who := "Superintendent", what := "open, close, or designate new snowcoach oversnow routes", scope := "Parkway", refs := [⟨UsLaw.Cfr.T36.«s1.7», "a", some 0⟩], quote := "The Superintendent may open or close these" },
+        { kind := .duty, who := "snowcoach operator", what := "comply with emissions requirements and daily entry limits in § 7.13(l)", scope := "designated snowcoach routes", refs := [⟨UsLaw.Cfr.T36.«s7.13», "l", some 61⟩], quote := "The routes described in paragraph (a)(6)(i)" },
+        { kind := .effect, who := "paragraph (a)(6)", what := "applies to authorized non-administrative snowcoach use", quote := "This paragraph (a)(6) also applies to" },
+        { kind := .exemption, who := "person snowmobiling in Parkway", what := "using commercial guide", exc := ["required under paragraph (a)(5)(iii)"], scope := "Parkway", refs := [⟨UsLaw.Cfr.T36.«s7.21», "a/5/ii", some 10⟩], quote := "you are not required to use a" },
+        { kind := .effect, who := "Grassy Lake Road", what := "daily limit of 25 snowmobiles applies", amt := "25 snowmobiles per day", scope := "Grassy Lake Road", quote := "A limit of 25 snowmobiles per" },
+        { kind := .effect, who := "route from Flagg Ranch to South Entrance of Yellowstone", what := "daily entry limits established in § 7.13(l)", refs := [⟨UsLaw.Cfr.T36.«s7.13», "l", some 61⟩], quote := "The daily entry limits for snowmobiles" },
+        { kind := .power, who := "Superintendent", what := "determine operating hours and dates for snowmobiles and snowcoaches", scope := "Parkway", refs := [⟨UsLaw.Cfr.T36.«s1.7», "a", some 0⟩], quote := "The Superintendent will determine operating hours" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.21», "a/10/i/A", some 26⟩, rules := [{ kind := .prohibition, who := "person", what := "idling oversnow vehicle more than 5 minutes at one time", amt := "5 minutes", scope := "Parkway", quote := "Idling an oversnow vehicle more than" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.21», "a/10/i/B", some 27⟩, rules := [{ kind := .prohibition, who := "person", what := "driving oversnow vehicle while license or privilege is suspended or revoked", scope := "Parkway", quote := "Driving an oversnow vehicle while the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.21», "a/10/i/C", some 28⟩, rules := [{ kind := .prohibition, who := "person", what := "allowing or permitting unlicensed driver to operate oversnow vehicle", scope := "Parkway", quote := "Allowing or permitting an unlicensed driver" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.21», "a/10/i/D", some 29⟩, rules := [{ kind := .prohibition, who := "person", what := "driving oversnow vehicle recklessly or in willful or wanton disregard", scope := "Parkway", quote := "Driving an oversnow vehicle in willful" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.21», "a/10/i/E", some 30⟩, rules := [{ kind := .prohibition, who := "person", what := "operating oversnow vehicle without lighted white headlamp and red taillight", scope := "Parkway", quote := "Operating an oversnow vehicle without a" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.21», "a/10/i/F", some 31⟩, rules := [{ kind := .prohibition, who := "person", what := "operating oversnow vehicle without brakes in good working order", scope := "Parkway", quote := "Operating an oversnow vehicle that does" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.21», "a/10/i/G", some 32⟩, rules := [{ kind := .prohibition, who := "person", what := "towing persons on sliding devices by oversnow vehicle", exc := ["in emergency situations"], scope := "Parkway", quote := "Towing persons on skis, sleds or" },
+        { kind := .duty, who := "oversnow vehicle operator stopping on designated route", what := "pull over to far right next to snow berm", scope := "designated routes", quote := "All oversnow vehicles that stop on" },
+        { kind := .duty, who := "oversnow vehicle operator stopping on designated route", what := "use pullouts where available and accessible", scope := "designated routes", quote := "Pullouts must be used where available" },
+        { kind := .prohibition, who := "person", what := "stopping oversnow vehicle in hazardous or view-obscured location", scope := "designated routes", quote := "Oversnow vehicles may not be stopped" },
+        { kind := .prohibition, who := "person", what := "operating oversnow vehicle so slowly as to interfere with traffic", scope := "designated routes", quote := "or operated so slowly as to" },
+        { kind := .duty, who := "oversnow vehicle driver", what := "possess valid motor vehicle driver's license carried at all times", scope := "Parkway", quote := "Oversnow vehicle drivers must possess a" },
+        { kind := .duty, who := "snowmobile operator towing equipment sled", what := "pull sled behind snowmobile fastened with rigid hitching mechanism", scope := "Parkway", quote := "Equipment sleds towed by a snowmobile" },
+        { kind := .duty, who := "snowmobile owner or operator", what := "ensure snowmobile is properly registered and displaying valid registration", scope := "Parkway", quote := "Snowmobiles must be properly registered and" },
+        { kind := .power, who := "Superintendent", what := "impose other terms and conditions to protect resources, visitors, employees", scope := "Parkway", refs := [⟨UsLaw.Cfr.T36.«s1.7», "a", some 0⟩], quote := "The Superintendent may impose other terms" },
+        { kind := .effect, who := "paragraph (a)(10)", what := "applies to authorized non-administrative oversnow vehicle use", refs := [⟨UsLaw.Cfr.T36.«s7.21», "a/5/ii", some 10⟩, ⟨UsLaw.Cfr.T36.«s7.21», "a/10/i/A", some 26⟩, ⟨UsLaw.Cfr.T36.«s7.21», "a/10/i/B", some 27⟩, ⟨UsLaw.Cfr.T36.«s7.21», "a/10/i/C", some 28⟩, ⟨UsLaw.Cfr.T36.«s7.21», "a/10/i/D", some 29⟩, ⟨UsLaw.Cfr.T36.«s7.21», "a/10/i/E", some 30⟩, ⟨UsLaw.Cfr.T36.«s7.21», "a/10/i/F", some 31⟩, ⟨UsLaw.Cfr.T36.«s7.21», "a/10/i/G", some 32⟩], quote := "This paragraph (a)(10) also applies" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.21», "a/11/i", some 41⟩, rules := [{ kind := .prohibition, who := "driver under 21 years of age", what := "operating or controlling oversnow vehicle with blood alcohol 0.02 or higher", amt := "0.02 grams alcohol", scope := "Parkway", refs := [⟨UsLaw.Cfr.T36.«s4.23», "", none⟩], quote := "Operating or being in actual physical" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.21», "a/11/ii", some 42⟩, rules := [{ kind := .prohibition, who := "snowmobile guide or snowcoach driver", what := "operating or controlling oversnow vehicle with blood alcohol 0.04 or higher", amt := "0.04 grams alcohol", scope := "Parkway", refs := [⟨UsLaw.Cfr.T36.«s4.23», "", none⟩], quote := "Operating or being in actual physical control" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.21», "a/11/iii", some 43⟩, rules := [{ kind := .effect, who := "paragraph (a)(11)", what := "applies to authorized non-administrative oversnow vehicle use", refs := [⟨UsLaw.Cfr.T36.«s7.21», "a/10/i/G", some 32⟩, ⟨UsLaw.Cfr.T36.«s7.21», "a/11/i", some 41⟩, ⟨UsLaw.Cfr.T36.«s7.21», "a/11/ii", some 42⟩], quote := "This paragraph (a)(11) also applies" },
+        { kind := .effect, who := "oversnow vehicle use in Parkway", what := "subject to § 2.18(a)-(c) but not § 2.18(d)-(e) and § 2.19(b)", scope := "Parkway", refs := [⟨UsLaw.Cfr.T36.«s2.18», "a", some 0⟩, ⟨UsLaw.Cfr.T36.«s2.18», "b", some 1⟩, ⟨UsLaw.Cfr.T36.«s2.18», "c", some 2⟩, ⟨UsLaw.Cfr.T36.«s2.18», "d", some 3⟩, ⟨UsLaw.Cfr.T36.«s2.18», "e", some 8⟩, ⟨UsLaw.Cfr.T36.«s2.19», "b", some 1⟩], quote := "The use of oversnow vehicles in" },
+        { kind := .effect, who := "paragraph (a)(12)", what := "applies to authorized non-administrative oversnow vehicle use", refs := [⟨UsLaw.Cfr.T36.«s7.21», "a/11/iii", some 43⟩], quote := "This paragraph (a)(12) also applies to" },
+        { kind := .permission, who := "person", what := "engage in non-motorized travel", exc := ["otherwise restricted under section or NPS regulations"], scope := "Parkway", refs := [⟨UsLaw.Cfr.T36.«s7.21», "", none⟩], quote := "Non-motorized travel consisting of skiing," },
+        { kind := .power, who := "Superintendent", what := "close, reopen, or set conditions for non-motorized travel in Parkway", scope := "Parkway", refs := [⟨UsLaw.Cfr.T36.«s1.7», "a", some 0⟩], quote := "The Superintendent may designate areas of" },
+        { kind := .prohibition, who := "person", what := "operating snowplane in Parkway", scope := "Parkway", quote := "The operation of a snowplane in" },
+        { kind := .prohibition, who := "person", what := "violating terms, conditions, or requirements of paragraphs (a)(3) through (a)(14)", scope := "Parkway", refs := [⟨UsLaw.Cfr.T36.«s7.21», "a/3", some 3⟩, ⟨UsLaw.Cfr.T36.«s7.21», "a/4", some 4⟩, ⟨UsLaw.Cfr.T36.«s7.21», "a/5", some 5⟩, ⟨UsLaw.Cfr.T36.«s7.21», "a/5/ii", some 10⟩, ⟨UsLaw.Cfr.T36.«s7.21», "a/10/i/A", some 26⟩, ⟨UsLaw.Cfr.T36.«s7.21», "a/10/i/B", some 27⟩, ⟨UsLaw.Cfr.T36.«s7.21», "a/10/i/C", some 28⟩, ⟨UsLaw.Cfr.T36.«s7.21», "a/10/i/D", some 29⟩, ⟨UsLaw.Cfr.T36.«s7.21», "a/10/i/E", some 30⟩, ⟨UsLaw.Cfr.T36.«s7.21», "a/10/i/F", some 31⟩, ⟨UsLaw.Cfr.T36.«s7.21», "a/10/i/G", some 32⟩, ⟨UsLaw.Cfr.T36.«s7.21», "a/11/i", some 41⟩, ⟨UsLaw.Cfr.T36.«s7.21», "a/11/ii", some 42⟩, ⟨UsLaw.Cfr.T36.«s7.21», "a/11/iii", some 43⟩], quote := "Violating any of the terms, conditions" },
+        { kind := .penalty, who := "violator of regulation terms, conditions, or requirements", what := "considered to have committed one separate offense per violation", refs := [⟨UsLaw.Cfr.T36.«s7.21», "", none⟩], quote := "Anyone who violates any of the" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 41, some 42, some 43] }
+
+noncomputable def c_s7_22 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s7.22»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Jackson Airport", what := "designated as an airstrip", quote := "Jackson Airport, located in SE 1/4SE 1/4" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "b/1", some 4⟩, rules := [{ kind := .prohibition, who := "anyone", what := "fish in specified closed waters", scope := "specified closed waters", quote := "waters are closed to fishing" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "b/2", some 5⟩, rules := [{ kind := .prohibition, who := "anyone", what := "fish from any bridge or boat dock", quote := "Fishing from any bridge or boat dock" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "b/3/i", some 7⟩, rules := [{ kind := .prohibition, who := "anyone", what := "use or possess fish eggs or fish for bait", exc := ["permitted under b/3/ii"], scope := "shores of all park waters", refs := [⟨UsLaw.Cfr.T36.«s7.22», "b/3/ii", some 8⟩], quote := "use or possession of fish eggs" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "b/3/ii", some 8⟩, rules := [{ kind := .permission, who := "anyone", what := "possess or use specified dead non-game fish as bait", scope := "shores of Jackson Lake", refs := [⟨UsLaw.Cfr.T36.«s7.22», "b/3/i", some 7⟩], quote := "permissible to possess or use the following" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "c/1", some 10⟩, rules := [{ kind := .effect, who := "domestic livestock grazing privileges", what := "continue in effect or renew periodically", refs := [⟨UsLaw.Cfr.T36.«s7.22», "c/1/i", some 11⟩, ⟨UsLaw.Cfr.T36.«s7.22», "c/1/ii", some 12⟩, ⟨UsLaw.Cfr.T36.«s7.22», "c/1/iii", some 13⟩, ⟨UsLaw.Cfr.T36.«s7.22», "c/1/iv", some 14⟩, ⟨UsLaw.Cfr.T36.«s7.22», "c/1/v", some 15⟩, ⟨UsLaw.Cfr.T36.«s7.22», "c/1/vi", some 16⟩], quote := "shall continue in effect or shall be renewed" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "c/1/i", some 11⟩, rules := [{ kind := .prohibition, who := "United States", what := "withdraw in-park grazing privileges before title vests", exc := ["default after reasonable notice"], refs := [⟨UsLaw.Cfr.T36.«s7.22», "c/1", some 10⟩], quote := "shall not be withdrawn until title" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "c/1/ii", some 12⟩, rules := [{ kind := .effect, who := "outside-park grazing privileges", what := "survive 25 years and continue for family lifetime", exc := ["default after reasonable notice"], refs := [⟨UsLaw.Cfr.T36.«s7.22», "c/1", some 10⟩, ⟨UsLaw.Cfr.T36.«s7.22», "c/1/iii", some 13⟩], quote := "shall not be withdrawn for a period" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "c/1/iii", some 13⟩, rules := [{ kind := .definition, who := "Members of the immediate family", what := "persons related to and dependent upon base land graziers", when := "as of September 14, 1950", refs := [⟨UsLaw.Cfr.T36.«s7.22», "c/1/ii", some 12⟩, ⟨UsLaw.Cfr.T36.«s7.22», "c/1/iv", some 14⟩], quote := "Members of the immediate family are those" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "c/1/iv", some 14⟩, rules := [{ kind := .effect, who := "outside-park base lands grazing preference", what := "limited to 25 years from September 14, 1950", cond := ["conveyed or leased outside immediate family"], refs := [⟨UsLaw.Cfr.T36.«s7.22», "c/1/iii", some 13⟩], quote := "grazing preference shall be recognized only for" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "c/1/v", some 15⟩, rules := [{ kind := .effect, who := "base land transferee or lessee", what := "acquire proportional share of entire grazing privileges", refs := [⟨UsLaw.Cfr.T36.«s7.22», "c/1", some 10⟩], quote := "new owner or lessee will take with" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "c/1/vi", some 16⟩, rules := [{ kind := .prohibition, who := "base land owner", what := "convey grazing privileges separately from base lands", refs := [⟨UsLaw.Cfr.T36.«s7.22», "c/1", some 10⟩], quote := "shall not be conveyed separately therefrom" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "c/2", some 17⟩, rules := [{ kind := .duty, who := "Superintendent", what := "grant temporary nonfee annual stock driveway permit upon request", cond := ["no reasonable ingress or egress available"], quote := "Superintendent will grant, upon request" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "c/3", some 18⟩, rules := [{ kind := .prohibition, who := "grazing permittees", what := "increase number of animals or animal unit months", scope := "Federal lands in the park", quote := "no increase in the number of animals" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "c/4/i", some 20⟩, rules := [{ kind := .right, who := "in-park base land permittee", what := "receive total nonuse or reduced benefits without loss", quote := "will be granted total nonuse or reduced" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "c/4/ii", some 21⟩, rules := [{ kind := .permission, who := "Superintendent", what := "grant outside-park permittee total nonuse up to three years", refs := [⟨UsLaw.Cfr.T36.«s7.22», "c/4/iii", some 22⟩], quote := "may be granted total nonuse on a" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "c/4/iii", some 22⟩, rules := [{ kind := .duty, who := "grazing permittee", what := "apply in writing to Superintendent for non-use", refs := [⟨UsLaw.Cfr.T36.«s7.22», "c/4/i", some 20⟩, ⟨UsLaw.Cfr.T36.«s7.22», "c/4/ii", some 21⟩], quote := "application must be made in writing" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "c/5", some 23⟩, rules := [{ kind := .effect, who := "Grazing fees", what := "equal fees approved for Teton National Forest", quote := "Grazing fees shall be the same as" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "c/6", some 24⟩, rules := [{ kind := .penalty, who := "unauthorized stock grazers or herders", what := "assessed fifty cents per day per animal damages", amt := "$0.50 per day per animal", scope := "Federal lands within the park", quote := "assessed fifty cents per day per animal" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "c/7", some 25⟩, rules := [{ kind := .power, who := "Superintendent", what := "accept written relinquishment or waiver of grazing privileges", cond := ["written consent of base land owner provided"], quote := "Superintendent may accept a written relinquishment" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "c/8", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "c/8/i", some 27⟩, rules := [{ kind := .duty, who := "permittee and employees", what := "prevent and assist extinguishing fires and preserve order", quote := "shall use all possible care in preventing" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "c/8/ii", some 28⟩, rules := [{ kind := .power, who := "Superintendent", what := "require permittee to gather livestock for counting", quote := "Superintendent may require the permittee before driving" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "c/8/iii", some 29⟩, rules := [{ kind := .prohibition, who := "permittee", what := "allow stock to graze outside designated allotment", quote := "Stock will be allowed to graze only" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "c/8/iv", some 30⟩, rules := [{ kind := .duty, who := "permittee", what := "file copy of stock brand or mark with Superintendent", quote := "permittee shall file with the Superintendent" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "c/8/v", some 31⟩, rules := [{ kind := .duty, who := "permittee", what := "keep livestock off or remove from allotment on notice", cond := ["Superintendent determines danger to range"], quote := "place no livestock on the allotment" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "c/8/vi", some 32⟩, rules := [{ kind := .duty, who := "permittee", what := "pay all fees at least 15 days in advance", quote := "must be paid at least 15 days" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "c/8/vii", some 33⟩, rules := [{ kind := .prohibition, who := "permittee", what := "erect structure or improvement without approved plans", quote := "No building or other structure shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "c/8/viii", some 34⟩, rules := [{ kind := .duty, who := "permittee", what := "utilize lands in manner preventing soil erosion", quote := "utilize the lands covered by the permit" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "c/8/ix", some 35⟩, rules := [{ kind := .power, who := "National Park Service", what := "adjust permit fees to conform with Teton National Forest", quote := "right is reserved to adjust the fees" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "c/8/x", some 36⟩, rules := [{ kind := .effect, who := "livestock at six months of age", what := "considered mature animals for animal unit month counts", quote := "considered as mature animals at six months" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "c/8/xi", some 37⟩, rules := [{ kind := .power, who := "Superintendent", what := "prescribe additional permit terms and conditions", quote := "Superintendent may prescribe additional terms and conditions" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "c/9", some 38⟩, rules := [{ kind := .effect, who := "breach of permit terms or conditions", what := "grounds for termination, suspension, or reduction of privileges", refs := [⟨UsLaw.Cfr.T36.«s7.22», "c/8", some 26⟩], quote := "breach of any of the terms or" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "c/10", some 39⟩, rules := [{ kind := .procedure, who := "grazing privilege appellant", what := "appeal decisions under NPS Order 14 and Regional Order 3", quote := "Appeals from the decision of the Superintendent" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "c/11", some 40⟩, rules := [{ kind := .effect, who := "section provisions", what := "do not prevent enforcement of general or special regulations", quote := "Nothing in these regulations shall be construed" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "d/1", some 42⟩, rules := [{ kind := .prohibition, who := "person, party, or organization", what := "camp more than 30 days in calendar year", amt := "30 days", scope := "designated sites within the Park", quote := "camp more than 30 days in" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "d/2", some 43⟩, rules := [{ kind := .prohibition, who := "campers", what := "camp more than six persons to a site", exc := ["in group campsites and backcountry sites"], amt := "6 persons", quote := "limited to six persons to a site" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "d/3", some 44⟩, rules := [{ kind := .duty, who := "campers at Jenny Lake Campground", what := "register and camp no more than 10 days yearly", amt := "10 days", scope := "Jenny Lake Campground", quote := "Registration is required for camping at the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "e/1", some 46⟩, rules := [{ kind := .prohibition, who := "anyone", what := "operate power-driven vessels", exc := ["on Jackson Lake and Jenny Lake"], scope := "all park waters", refs := [⟨UsLaw.Cfr.T36.«s7.22», "e/2", some 47⟩], quote := "Power-driven vessels are prohibited on all" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "e/2", some 47⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "e/2/i", some 48⟩, rules := [{ kind := .prohibition, who := "anyone", what := "operate power-driven vessel exceeding 7 1/2 horsepower", exc := ["authorized concessioner under e/2/ii"], scope := "Jenny Lake", refs := [⟨UsLaw.Cfr.T36.«s7.22», "e/2/ii", some 49⟩], quote := "motor exceeding 7 1/2 horsepower" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "e/2/ii", some 49⟩, rules := [{ kind := .permission, who := "NPS authorized boating concessioner", what := "operate power-driven vessels under Superintendent specified conditions", scope := "Jenny Lake", refs := [⟨UsLaw.Cfr.T36.«s7.22», "e/2/i", some 48⟩], quote := "boating concessioner may operate power-driven vessels" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "e/3", some 50⟩, rules := [{ kind := .permission, who := "boaters", what := "use hand-propelled vessels on specified lakes and Snake River", exc := ["within 1,000 feet of Jackson Lake Dam"], scope := "specified lakes and Snake River", quote := "Hand-propelled vessels may be used on" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "e/4", some 51⟩, rules := [{ kind := .prohibition, who := "boaters", what := "use sailboats", exc := ["on Jackson Lake"], quote := "Sailboats may be used only on Jackson" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "e/5", some 52⟩, rules := [{ kind := .prohibition, who := "person", what := "moor or beach vessel on designated harbor area", exc := ["authorized concessioner", "emergency"], scope := "designated harbor area", quote := "moor or beach a vessel on the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "f", some 53⟩, rules := [{ kind := .effect, who := "Wyoming laws and regulations", what := "govern elk management under formal reduction programs", quote := "Wyoming shall govern elk management as associated" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "g/1", some 55⟩, rules := [{ kind := .purpose, who := "National Park Service", what := "apply oversnow vehicle regulations and exempt non-recreational users", refs := [⟨UsLaw.Cfr.T36.«s7.22», "g/2", some 56⟩, ⟨UsLaw.Cfr.T36.«s7.22», "g/3", some 64⟩, ⟨UsLaw.Cfr.T36.«s7.22», "g/4", some 65⟩, ⟨UsLaw.Cfr.T36.«s7.22», "g/5", some 66⟩, ⟨UsLaw.Cfr.T36.«s7.22», "g/6", some 67⟩, ⟨UsLaw.Cfr.T36.«s7.22», "g/6/ii", some 72⟩, ⟨UsLaw.Cfr.T36.«s7.22», "g/7/i/A", some 78⟩, ⟨UsLaw.Cfr.T36.«s7.22», "g/7/i/B", some 79⟩, ⟨UsLaw.Cfr.T36.«s7.22», "g/7/i/C", some 80⟩, ⟨UsLaw.Cfr.T36.«s7.22», "g/11/i/D", some 94⟩, ⟨UsLaw.Cfr.T36.«s7.22», "g/11/i/E", some 95⟩, ⟨UsLaw.Cfr.T36.«s7.22», "g/11/i/F", some 96⟩, ⟨UsLaw.Cfr.T36.«s7.22», "g/11/i/G", some 97⟩, ⟨UsLaw.Cfr.T36.«s7.22», "g/12/i", some 106⟩, ⟨UsLaw.Cfr.T36.«s7.22», "g/12/ii", some 107⟩, ⟨UsLaw.Cfr.T36.«s7.22», "g/12/iii", some 108⟩, ⟨UsLaw.Cfr.T36.«s7.22», "g/16/iv", some 119⟩, ⟨UsLaw.Cfr.T36.«s7.22», "g/18/v", some 126⟩, ⟨UsLaw.Cfr.T36.«s7.22», "g/18/vi", some 127⟩, ⟨UsLaw.Cfr.T36.«s7.22», "g/18/vii", some 128⟩, ⟨UsLaw.Cfr.T36.«s7.22», "g/18/viii", some 129⟩], quote := "regulations contained in paragraphs (g)(2) through" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "g/2", some 56⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "g/2/i", some 57⟩, rules := [{ kind := .definition, who := "Commercial guide", what := "guide operating for fee and authorized under concession contract", quote := "guide who operates as a snowmobile or" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "g/2/ii", some 58⟩, rules := [{ kind := .definition, who := "Historic snowcoach", what := "Bombardier snowcoach manufactured in 1983 or earlier", quote := "Bombardier snowcoach manufactured in 1983 or" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "g/2/iii", some 59⟩, rules := [{ kind := .definition, who := "Oversnow route", what := "unplowed roadway portion designated for oversnow activity", quote := "portion of the unplowed roadway located between" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "g/2/iv", some 60⟩, rules := [{ kind := .definition, who := "Oversnow vehicle", what := "motorized vehicle intended primarily for travel on snow", quote := "motorized vehicle that is intended for travel" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "g/2/v", some 61⟩, rules := [{ kind := .definition, who := "Snowcoach", what := "mass transit oversnow vehicle over 1,000 pounds", quote := "self-propelled mass transit vehicle intended for" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "g/2/vi", some 62⟩, rules := [{ kind := .definition, who := "Snowmobile", what := "self-propelled oversnow vehicle weighing 1,000 pounds or less", quote := "self-propelled vehicle intended for travel on" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "g/2/vii", some 63⟩, rules := [{ kind := .definition, who := "Snowplane", what := "oversnow vehicle driven by an air-displacing propeller", quote := "vehicle intended for oversnow travel and driven" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "g/3", some 64⟩, rules := [{ kind := .permission, who := "visitor", what := "operate snowmobile in Grand Teton National Park", refs := [⟨UsLaw.Cfr.T36.«s1.7», "a", some 0⟩], quote := "You may operate a snowmobile in Grand" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "g/4", some 65⟩, rules := [{ kind := .prohibition, who := "anyone", what := "operate a snowcoach in Grand Teton National Park", exc := ["authorized by the Superintendent"], quote := "prohibited to operate a snowcoach in Grand" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "g/5", some 66⟩, rules := [{ kind := .prohibition, who := "anyone", what := "operate snowmobile not approved by Superintendent", quote := "Any snowmobile model not approved by the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "g/6", some 67⟩, rules := [{ kind := .duty, who := "snowmobile manufacturers and operators", what := "certify post-2004 snowmobiles to hydrocarbon and CO limits", amt := "15 g/kW-hr HC; 120 g/kW-hr CO", quote := "certified under 40 CFR Part 1051" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "g/6/i/A", some 69⟩, rules := [{ kind := .permission, who := "snowmobile operators", what := "use measured air emissions levels for 2004 models", refs := [⟨UsLaw.Cfr.T36.«s7.22», "g/6", some 67⟩], quote := "2004 model year snowmobiles may use" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "g/6/i/B", some 70⟩, rules := [{ kind := .prohibition, who := "snowmobile operators", what := "operate pre-2004 snowmobiles exceeding emission limits", refs := [⟨UsLaw.Cfr.T36.«s7.22», "g/6", some 67⟩], quote := "Snowmobiles manufactured before the 2004 model" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "g/6/i/C", some 71⟩, rules := [{ kind := .duty, who := "snowmobile testers", what := "use EPA test procedures for air emissions", quote := "test procedures specified by EPA (40 CFR" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "g/6/ii", some 72⟩, rules := [{ kind := .duty, who := "snowmobile operators", what := "operate at or below 73 dBA sound limit", amt := "73 dBA", quote := "operate at or below 73 dBA" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "g/7/i/A", some 78⟩, rules := [{ kind := .duty, who := "snowmobile operator on Jackson Lake", what := "be ice fishing and licensed to fish in Wyoming", refs := [⟨UsLaw.Cfr.T36.«s7.22», "g/6/ii", some 72⟩, ⟨UsLaw.Cfr.T36.«s7.22», "g/7/i/B", some 79⟩, ⟨UsLaw.Cfr.T36.«s7.22», "g/7/i/C", some 80⟩], quote := "licensed or otherwise permitted to fish in" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "g/7/i/B", some 79⟩, rules := [{ kind := .duty, who := "snowmobile operator on Jackson Lake", what := "possess proper fishing gear", refs := [⟨UsLaw.Cfr.T36.«s7.22», "g/6/ii", some 72⟩, ⟨UsLaw.Cfr.T36.«s7.22», "g/7/i/A", some 78⟩, ⟨UsLaw.Cfr.T36.«s7.22», "g/7/i/C", some 80⟩], quote := "You possess the proper fishing gear" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "g/7/i/C", some 80⟩, rules := [{ kind := .duty, who := "snowmobile operator on Jackson Lake", what := "limit snowmobile travel to direct fishing routes", refs := [⟨UsLaw.Cfr.T36.«s7.22», "g/6/ii", some 72⟩, ⟨UsLaw.Cfr.T36.«s7.22», "g/7/i/A", some 78⟩, ⟨UsLaw.Cfr.T36.«s7.22», "g/7/i/B", some 79⟩], quote := "limit your snowmobile travel to a direct" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "g/11/i/D", some 94⟩, rules := [{ kind := .prohibition, who := "oversnow vehicle operator", what := "drive in willful, wanton, or reckless manner", quote := "willful or wanton disregard for the safety" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "g/11/i/E", some 95⟩, rules := [{ kind := .prohibition, who := "oversnow vehicle operator", what := "operate without lighted white headlamp and red taillight", quote := "without a lighted white headlamp and red" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "g/11/i/F", some 96⟩, rules := [{ kind := .prohibition, who := "oversnow vehicle operator", what := "operate vehicle without brakes in good working order", quote := "does not have brakes in good working" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "g/11/i/G", some 97⟩, rules := [{ kind := .prohibition, who := "oversnow vehicle operator", what := "tow persons on skis, sleds, or sliding devices", quote := "towing of persons on skis, sleds or" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "g/12/i", some 106⟩, rules := [{ kind := .prohibition, who := "driver under 21", what := "operate oversnow vehicle with 0.02 or more alcohol", amt := "0.02 grams alcohol", refs := [⟨UsLaw.Cfr.T36.«s4.23», "", none⟩], quote := "driver is under 21 years of age" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "g/12/ii", some 107⟩, rules := [{ kind := .prohibition, who := "guide or snowcoach driver", what := "operate oversnow vehicle with 0.04 or more alcohol", amt := "0.04 grams alcohol", refs := [⟨UsLaw.Cfr.T36.«s4.23», "", none⟩], quote := "driver is a snowmobile guide or a" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "g/12/iii", some 108⟩, rules := [{ kind := .effect, who := "oversnow vehicle alcohol rules", what := "apply to non-administrative oversnow users", refs := [⟨UsLaw.Cfr.T36.«s7.22», "g/12/i", some 106⟩, ⟨UsLaw.Cfr.T36.«s7.22», "g/12/ii", some 107⟩], quote := "paragraph (g)(12) also applies to non-administrative" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "g/16/iv", some 119⟩, rules := [{ kind := .power, who := "Superintendent", what := "designate additional routes to access adjacent public lands", quote := "Superintendent may designate additional routes if necessary" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "g/18/v", some 126⟩, rules := [{ kind := .effect, who := "Highway 26/89/191 snowmobile route", what := "designated for access to specified private lands", refs := [⟨UsLaw.Cfr.T36.«s7.22», "g/18/viii", some 129⟩], quote := "from Highway 26/89/191 to those lands" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "g/18/vi", some 127⟩, rules := [{ kind := .effect, who := "Cunningham Cabin snowmobile route", what := "designated for access to Lost Creek Ranch", refs := [⟨UsLaw.Cfr.T36.«s7.22», "g/18/viii", some 129⟩], quote := "from Cunningham Cabin pullout on U.S." }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "g/18/vii", some 128⟩, rules := [{ kind := .power, who := "Superintendent", what := "designate additional routes for inholding or private access", refs := [⟨UsLaw.Cfr.T36.«s7.22», "g/18/viii", some 129⟩], quote := "Superintendent may designate additional routes if necessary" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.22», "g/18/viii", some 129⟩, rules := [{ kind := .duty, who := "snowmobile users", what := "use private access routes solely for private land access", refs := [⟨UsLaw.Cfr.T36.«s7.22», "g/18/vii", some 128⟩, ⟨UsLaw.Cfr.T36.«s4.30», "a", some 0⟩], quote := "routes designated in paragraph (g)(18) of" }] }],
+    worded := [some 1, some 2, some 4, some 5, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 42, some 43, some 44, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 69, some 70, some 71, some 72, some 78, some 79, some 80, some 94, some 95, some 96, some 97, some 106, some 107, some 108, some 119, some 126, some 127, some 128, some 129] }
+
+noncomputable def c_s7_23 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s7.23»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s7.23», "a/1", some 1⟩, rules := [{ kind := .permission, who := "local commercial vehicles", what := "operate on park road between Northeast and Interior entrances", refs := [⟨UsLaw.Cfr.T36.«s5.6», "", none⟩], quote := "local commercial vehicles may operate" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.23», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Local Commercial Vehicles", what := "commercial vehicle originating from or destined to specified ZIP codes", refs := [⟨UsLaw.Cfr.T36.«s5.6», "a", some 0⟩], quote := "The term “Local Commercial Vehicles”" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.23», "a/3", some 3⟩, rules := [{ kind := .power, who := "Superintendent", what := "require permit and establish conditions for local commercial vehicle operation", refs := [⟨UsLaw.Cfr.T36.«s1.6», "", none⟩], quote := "Superintendent may require a permit" },
+        { kind := .power, who := "Superintendent", what := "charge fee for commercial vehicle permits under annual schedule", quote := "Superintendent may charge a fee" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.23», "a/4", some 4⟩, rules := [{ kind := .prohibition, who := "anyone", what := "commercially transport placarded or marked hazardous substances between entrances", exc := ["local bulk deliveries of gasoline, fuel oil, LP gas", "permit issued"], quote := "commercial transport on the park road" },
+        { kind := .power, who := "Superintendent", what := "issue permits for transporting hazardous substances in emergencies or necessary access", refs := [⟨UsLaw.Cfr.T36.«s5.6», "", none⟩], quote := "Superintendent may issue permits for the transportation" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.23», "a/5", some 5⟩, rules := [{ kind := .duty, who := "operator of motor vehicle", what := "comply with hazardous materials laws despite permit", quote := "is not relieved in any manner" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.23», "a/6", some 6⟩, rules := [{ kind := .prohibition, who := "anyone", what := "transport or use oversize or overweight commercial vehicles between entrances", exc := ["Superintendent issues permit"], quote := "transportation or use of oversize" },
+        { kind := .power, who := "Superintendent", what := "issue and condition permits for oversize or overweight commercial vehicles", refs := [⟨UsLaw.Cfr.T36.«s5.6», "", none⟩], quote := "Superintendent may issue permits for transportation" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.23», "a/7", some 7⟩, rules := [{ kind := .prohibition, who := "anyone", what := "operate without or violate permit issued under this section", quote := "Operating without, or violating a term" },
+        { kind := .penalty, who := "permit holder", what := "suspension or revocation of permit", cond := ["violating term or condition of permit"], quote := "result in the suspension or revocation" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.23», "b", some 8⟩, rules := [] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s7_24 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s7.24»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s7.24», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "fish in any manner authorized under applicable State law", scope := "Upper Delaware Scenic and Recreational River", quote := "Fishing in any manner authorized" }] }],
+    worded := [none] }
+
+noncomputable def c_s7_25 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s7.25»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s7.25», "a", some 0⟩, rules := [{ kind := .prohibition, who := "anyone", what := "commercial fish from parklands above high waterline", exc := ["provided for below"], quote := "Commercial fishing from parklands" },
+        { kind := .prohibition, who := "anyone", what := "use nets in fishing from parklands above high waterline", exc := ["throw nets"], quote := "use of nets in fishing" },
+        { kind := .right, who := "Native Hawaiian residents and guided visitors", what := "exclusive privileges of fishing or gathering seafood from Kalapana coastline", scope := "Kalapana extension area coastline", quote := "granted the exclusive privileges of fishing" },
+        { kind := .permission, who := "Native Hawaiian residents and guided visitors", what := "engage in commercial fishing under proper State permit", scope := "Kalapana extension area coastline", quote := "may engage in commercial fishing" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.25», "a/3/ii", some 5⟩, rules := [{ kind := .definition, who := "native Hawaiian", what := "descendent of not less than one-half blood of pre-1778 inhabitants", quote := "term “native Hawaiian” means any descendent" },
+        { kind := .duty, who := "person", what := "register with superintendent before exploring or climbing lava tubes or pit craters", exc := ["maintained trail through Thruston Tube or Kilauea Iki"], quote := "No person shall explore or climb" }] }],
+    worded := [some 0, some 5] }
+
+noncomputable def c_s7_26 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s7.26»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s7.26», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.26», "a/1", some 1⟩, rules := [{ kind := .duty, who := "mining claim occupant", what := "occupy and use claim exclusively for mineral exploration and development", exc := ["written permission for other specified purposes"], scope := "Death Valley National Park", quote := "claim shall be occupied and used" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.26», "a/2", some 2⟩, rules := [{ kind := .duty, who := "owner of claim and holders", what := "conform to all rules and regulations governing park occupancy", scope := "Death Valley National Park", quote := "conform to all rules and regulations" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.26», "a/3", some 3⟩, rules := [{ kind := .effect, who := "paragraphs (a)(1) and (2)", what := "apply to mining claims located after specified dates within park", scope := "Death Valley National Park", refs := [⟨UsLaw.Cfr.T36.«s7.26», "a/1", some 1⟩, ⟨UsLaw.Cfr.T36.«s7.26», "a/2", some 2⟩], quote := "shall apply to all such claims" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.26», "a/4", some 4⟩, rules := [{ kind := .prohibition, who := "prospectors or miners", what := "open or construct roads or vehicle trails without written permission", scope := "Death Valley National Park", quote := "shall not open or construct roads" },
+        { kind := .duty, who := "applicant for road permit", what := "accompany application with map or sketch of property and road", scope := "Death Valley National Park", quote := "Applications for permits shall be accompanied" },
+        { kind := .effect, who := "permit", what := "may be conditioned upon maintaining road or trail in passable condition", scope := "Death Valley National Park", quote := "permit may be conditioned upon" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.26», "a/5", some 5⟩, rules := [{ kind := .prohibition, who := "anyone", what := "construct, develop, or dump on specified entries without written NPS approval", scope := "Death Valley National Park", refs := [⟨UsLaw.Cfr.T36.«s7.26», "a/5/i", some 6⟩, ⟨UsLaw.Cfr.T36.«s7.26», "a/5/ii", some 7⟩, ⟨UsLaw.Cfr.T36.«s7.26», "a/5/iii", some 8⟩], quote := "no construction, development, or dumping" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.26», "a/5/i", some 6⟩, rules := [{ kind := .effect, who := "land within 200 feet of public road centerline", what := "subject to written approval requirement for construction, development, dumping", scope := "Death Valley National Park", refs := [⟨UsLaw.Cfr.T36.«s7.26», "a/5", some 5⟩], quote := "All land within 200 feet" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.26», "a/5/ii", some 7⟩, rules := [{ kind := .effect, who := "land within survey subdivision containing spring or waterhole or quarter mile", what := "subject to written approval requirement for construction, development, dumping", scope := "Death Valley National Park", refs := [⟨UsLaw.Cfr.T36.«s7.26», "a/5", some 5⟩], quote := "All land within the smallest legal subdivision" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.26», "a/5/iii", some 8⟩, rules := [{ kind := .effect, who := "land within NPS residential, administrative, or campground sites", what := "subject to written approval requirement for construction, development, dumping", scope := "Death Valley National Park", refs := [⟨UsLaw.Cfr.T36.«s7.26», "a/5", some 5⟩], quote := "All land within any site developed" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.26», "b", some 9⟩, rules := [{ kind := .prohibition, who := "anyone", what := "construct water works or system without approved permit", scope := "Death Valley National Park", quote := "No works or water system" },
+        { kind := .duty, who := "applicant for water permit", what := "accompany application with plans of proposed construction", scope := "Death Valley National Park", quote := "Application for such permit shall be accompanied" },
+        { kind := .effect, who := "water permit", what := "must contain public need, tap/spigot, and US public use conditions", scope := "Death Valley National Park", quote := "permit shall contain the following conditions" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.26», "c", some 10⟩, rules := [{ kind := .procedure, who := "applicant", what := "make application for any required permit through Park Superintendent", scope := "Death Valley National Park", quote := "Application for any permit required" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.26», "d", some 11⟩, rules := [{ kind := .duty, who := "person filing mining location", what := "furnish copies filed in County Recorder to Park Superintendent", scope := "Death Valley National Park", quote := "copies of all mining locations filed" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.26», "e", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.26», "e/1", some 13⟩, rules := [{ kind := .permission, who := "aircraft operator", what := "operate aircraft at Death Valley Airport", scope := "Death Valley Airport", refs := [⟨UsLaw.Cfr.T36.«s7.26», "e", some 12⟩], quote := "Death Valley Airport, latitude" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.26», "e/2", some 14⟩, rules := [{ kind := .permission, who := "aircraft operator", what := "operate aircraft at Stovepipe Wells Airport", scope := "Stovepipe Wells Airport", refs := [⟨UsLaw.Cfr.T36.«s7.26», "e", some 12⟩], quote := "Stovepipe Wells Airport, latitude" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.26», "e/3", some 15⟩, rules := [{ kind := .permission, who := "aircraft operator", what := "operate aircraft at Saline Valley Warm Springs Airfield", scope := "Saline Valley Warm Springs Airfield", refs := [⟨UsLaw.Cfr.T36.«s7.26», "e", some 12⟩], quote := "Saline Valley Warm Springs Airfield, latitude" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s7_27 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s7.27»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s7.27», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.27», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.27», "a/1/i", some 2⟩, rules := [{ kind := .definition, who := "Bait fish", what := "includes Ballyhoo", quote := "Ballyhoo (family Exocioetidae" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.27», "a/1/ii", some 3⟩, rules := [{ kind := .definition, who := "Bait fish", what := "includes Minnow", quote := "Minnow (families Cyprinodontidae" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.27», "a/1/iii", some 4⟩, rules := [{ kind := .definition, who := "Bait fish", what := "includes Mojarra", quote := "Mojarra (family Gerreidae)" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.27», "a/1/iv", some 5⟩, rules := [{ kind := .definition, who := "Bait fish", what := "includes Mullet", quote := "Mullet (family Mugilidae)" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.27», "a/1/v", some 6⟩, rules := [{ kind := .definition, who := "Bait fish", what := "includes Pilchard", quote := "Pilchard (family Clupeidae)" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.27», "a/1/vi", some 7⟩, rules := [{ kind := .definition, who := "Bait fish", what := "includes Pinfish", quote := "Pinfish (family Sparidae, genus Lagodon)" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.27», "a/2", some 8⟩, rules := [{ kind := .definition, who := "Cast net", what := "circular falling net weighted on periphery measuring 14 feet or less", quote := "Cast net means a type" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.27», "a/3", some 9⟩, rules := [{ kind := .definition, who := "Designated anchorage", what := "area of sand within one nautical mile of Fort Jefferson Light", quote := "Designated anchorage means any area" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.27», "a/4", some 10⟩, rules := [{ kind := .definition, who := "Dip net", what := "handheld framed netting device not exceeding 3 feet at widest point", quote := "Dip net means a hand held" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.27», "a/5", some 11⟩, rules := [{ kind := .definition, who := "Finfish", what := "member of subclasses Agnatha, Chondrichthyes, or Osteichthyes", quote := "Finfish means a member of" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.27», "a/6", some 12⟩, rules := [{ kind := .definition, who := "Flat wake speed", what := "minimum speed maintaining steerageway up to 5 statute miles per hour", amt := "5 statute miles per hour", quote := "Flat wake speed means the minimum" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.27», "a/7", some 13⟩, rules := [{ kind := .definition, who := "Guide operations", what := "activity providing services for hire to park visitors", quote := "Guide operations means the activity" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.27», "a/8", some 14⟩, rules := [{ kind := .definition, who := "Live rock", what := "living marine organism attached to hard substrate excluding mollusk shells", quote := "Live rock means any living" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.27», "a/9", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.27», "a/9/i", some 16⟩, rules := [{ kind := .definition, who := "Lobster", what := "includes Shovelnosed or Spanish Lobster", quote := "Shovelnosed or Spanish Lobster" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.27», "a/9/ii", some 17⟩, rules := [{ kind := .definition, who := "Lobster", what := "includes Slipper lobster", quote := "Slipper lobster (Parribacus antarcticus)" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.27», "a/9/iii", some 18⟩, rules := [{ kind := .definition, who := "Lobster", what := "includes Caribbean spiny lobster", quote := "Caribbean spiny lobster (Panulirus argus)" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.27», "a/9/iv", some 19⟩, rules := [{ kind := .definition, who := "Lobster", what := "includes Spotted spiny lobster", quote := "Spotted spiny lobster (Panulirus guttatus)" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.27», "a/10", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.27», "a/10/i", some 21⟩, rules := [{ kind := .definition, who := "Marine life", what := "includes named invertebrates and corals", quote := "Sponges, sea anenomes, corals" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.27», "a/10/ii", some 22⟩, rules := [{ kind := .definition, who := "Marine life", what := "includes animals belonging to listed invertebrate phyla", quote := "Other animals belonging to the Phyla" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.27», "a/11", some 23⟩, rules := [{ kind := .definition, who := "Not available for immediate use", what := "not readily accessible for immediate use", quote := "Not available for immediate use means" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.27», "a/12", some 24⟩, rules := [{ kind := .definition, who := "Ornamental tropical fish", what := "brightly colored coral-associated fish belonging to specified families", quote := "Ornamental tropical fish means" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.27», "a/13", some 25⟩, rules := [{ kind := .definition, who := "Permit", what := "authorization in writing or orally", refs := [⟨UsLaw.Cfr.T36.«s7.27», "", none⟩], quote := "Permit, in the case of 36 CFR" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.27», "a/14", some 26⟩, rules := [{ kind := .definition, who := "Research Natural Area (RNA) at Dry Tortugas National Park", what := "46-square-statute-mile northwest area enclosed by specified lines excluding listed areas", refs := [⟨UsLaw.Cfr.T36.«s7.27», "a/14/i", some 27⟩, ⟨UsLaw.Cfr.T36.«s7.27», "a/14/ii", some 28⟩, ⟨UsLaw.Cfr.T36.«s7.27», "a/14/iii", some 29⟩], quote := "Research Natural Area (RNA) at Dry" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.27», "a/14/i", some 27⟩, rules := [{ kind := .exemption, who := "designated anchorage", what := "excluded from Research Natural Area definition", refs := [⟨UsLaw.Cfr.T36.«s7.27», "a/14", some 26⟩], quote := "The designated anchorage" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.27», "a/14/ii", some 28⟩, rules := [{ kind := .exemption, who := "Garden Key, Bush Key, Long Key", what := "excluded from Research Natural Area definition", refs := [⟨UsLaw.Cfr.T36.«s7.27», "a/14", some 26⟩], quote := "Garden Key, Bush Key and Long" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.27», "a/14/iii", some 29⟩, rules := [{ kind := .exemption, who := "central portion of Loggerhead key", what := "excluded from Research Natural Area definition", refs := [⟨UsLaw.Cfr.T36.«s7.27», "a/14", some 26⟩], quote := "central portion of Loggerhead key" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.27», "a/15", some 30⟩, rules := [{ kind := .definition, who := "Shrimp", what := "member of the genus Farfantepenaeus, Penaeus sp.", quote := "Shrimp means a member of" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.27», "b", some 31⟩, rules := [{ kind := .power, who := "Superintendent", what := "impose closures and establish fishing restrictions after consulting Florida commission", refs := [⟨UsLaw.Cfr.T36.«s1.7», "", none⟩], quote := "Superintendent may impose closures and establish" },
+        { kind := .power, who := "Superintendent", what := "impose temporary emergency fishing closures up to 30 days plus extension", amt := "30 days", quote := "Superintendent may impose temporary closures" },
+        { kind := .duty, who := "Superintendent", what := "consult with Florida commission within 24 hours of emergency closure", when := "within 24 hours of initiation", quote := "Superintendent will consult with the Florida" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.27», "b/2/i", some 34⟩, rules := [{ kind := .permission, who := "anyone", what := "legally take fin fish by closely attended hook-and-line", scope := "Dry Tortugas National Park", quote := "Fin fish by closely attended" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.27», "b/2/ii", some 35⟩, rules := [{ kind := .permission, who := "anyone", what := "legally take bait fish by hook-and-line, dip net, or cast net", amt := "5 gallons per vessel per day", scope := "Dry Tortugas National Park", quote := "Bait fish by closely attended hook" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.27», "b/2/iii", some 36⟩, rules := [{ kind := .permission, who := "anyone", what := "take shrimp by dip net or cast net", scope := "Dry Tortugas National Park", quote := "Shrimp may be taken by dip" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.27», "b/3/i", some 38⟩, rules := [{ kind := .prohibition, who := "anyone", what := "fish in the Research Natural Area", scope := "Research Natural Area", quote := "" },
+        { kind := .permission, who := "vessel", what := "possess fish aboard in RNA if stowed and vessel continuously transiting", scope := "Research Natural Area", quote := "Fish and fishing gear may be" },
+        { kind := .permission, who := "vessel", what := "possess harvesting gear aboard in RNA if not immediately available", scope := "Research Natural Area", quote := "Gear capable of harvesting fish may" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.27», "b/3/ii", some 39⟩, rules := [{ kind := .prohibition, who := "anyone", what := "fish in Garden Key moat, buoyed areas, coaling docks, helipads", scope := "Garden Key moat, docks, helipads", quote := "Garden Key moat; (iii) Within any" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.27», "b/4/i", some 44⟩, rules := [{ kind := .prohibition, who := "anyone", what := "possess lobster within park boundaries", exc := ["taken outside park with proper licenses and permits"], scope := "Dry Tortugas National Park", quote := "Possessing lobster within the boundaries" },
+        { kind := .prohibition, who := "vessel with lobster taken outside", what := "have persons overboard in park waters", scope := "Dry Tortugas National Park", quote := "may not have persons overboard in" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.27», "b/4/ii", some 45⟩, rules := [{ kind := .prohibition, who := "anyone", what := "take fish by speargun, spear, bow, or explosive powered weapon", scope := "Dry Tortugas National Park", quote := "Taking fish by pole spear" },
+        { kind := .duty, who := "operator of vessel", what := "break down and store spearfishing weapons not available for immediate use", scope := "Dry Tortugas National Park", quote := "break down and store all weapons" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.27», "b/4/iii", some 46⟩, rules := [{ kind := .prohibition, who := "anyone", what := "use handheld hook, gig, gaff, or snare", exc := ["gaff used for landing fish lawfully caught by hook-and-line"], scope := "Dry Tortugas National Park", quote := "Use of a hand held hook" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.27», "b/4/iv", some 47⟩, rules := [{ kind := .prohibition, who := "anyone", what := "take, possess, or touch ornamental tropical fish or marine life", exc := ["expressly provided in this section"], scope := "Dry Tortugas National Park", quote := "Taking, possessing, or touching any ornamental" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.27», "b/4/v", some 48⟩, rules := [{ kind := .prohibition, who := "anyone", what := "drag or trawl a dip net or cast net", scope := "Dry Tortugas National Park", quote := "Dragging or trawling a dip net" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.27», "b/4/vi", some 49⟩, rules := [{ kind := .prohibition, who := "anyone", what := "use nets", exc := ["provided in paragraphs (b)(3)(ii) and (iii) of this section"], refs := [⟨UsLaw.Cfr.T36.«s7.27», "b/2/ii", some 35⟩, ⟨UsLaw.Cfr.T36.«s7.27», "b/2/iii", some 36⟩], quote := "The use of nets except as" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.27», "b/4/vii", some 50⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.27», "b/4/vii/A", some 51⟩, rules := [{ kind := .prohibition, who := "anyone", what := "engage in fee-for-service guide operations", exc := ["in accordance with permit, contract, or commercial use authorization"], scope := "Dry Tortugas National Park", quote := "Engaging in guide operations (fee for" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.27», "b/4/vii/B", some 52⟩, rules := [{ kind := .prohibition, who := "anyone", what := "engage in fee-for-service guide operations", exc := ["in accordance with written agreement with United States"], scope := "Dry Tortugas National Park", quote := "Other written agreement with the United" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.27», "c", some 53⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.27», "c/1", some 54⟩, rules := [{ kind := .prohibition, who := "public", what := "enter coral patches southeast of Long and Bush Keys within 100 yards", amt := "100 yards", quote := "tidal channel southeast of Long and" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.27», "c/2", some 55⟩, rules := [{ kind := .prohibition, who := "public", what := "enter Hospital and Long Keys", scope := "Hospital and Long Keys", quote := "Hospital and Long Keys; and" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.27», "c/3", some 56⟩, rules := [{ kind := .power, who := "Superintendent", what := "designate closures to public under § 1.5 with notice under § 1.7", refs := [⟨UsLaw.Cfr.T36.«s1.5», "", none⟩, ⟨UsLaw.Cfr.T36.«s1.7», "", none⟩], quote := "Areas that the Superintendent designates" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.27», "d", some 57⟩, rules := [{ kind := .power, who := "Superintendent", what := "designate open areas, closures, and conditions on Loggerhead Key", scope := "Loggerhead Key", refs := [⟨UsLaw.Cfr.T36.«s1.7», "", none⟩], quote := "Superintendent will, as necessary to protect" },
+        { kind := .prohibition, who := "anyone", what := "anchor in the Research Natural Area", scope := "Research Natural Area", quote := "Anchoring in the Research Natural Area" },
+        { kind := .duty, who := "all vessels in RNA", what := "use designated mooring buoys", scope := "Research Natural Area", quote := "All vessels in the RNA must" },
+        { kind := .prohibition, who := "anyone", what := "anchor between sunset and sunrise outside designated Garden Key anchorage", when := "between sunset and sunrise", scope := "Dry Tortugas National Park", quote := "Anchoring between sunset and sunrise is" },
+        { kind := .prohibition, who := "commercial fishing or shrimping vessels", what := "anchor outside Bird Key Harbor near Garden/Bush Keys", exc := ["emergency involving danger to life or property"], quote := "must not anchor in any of" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.27», "f/1", some 69⟩, rules := [{ kind := .prohibition, who := "anyone", what := "operate a vessel in Fort Jefferson Moat", scope := "Fort Jefferson Moat", quote := "Operating a vessel in the Fort" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.27», "f/2", some 70⟩, rules := [{ kind := .prohibition, who := "anyone", what := "operate vessel above flat wake speed in Garden/Bird Key areas", scope := "Garden Key and Bird Key Harbor", quote := "Operating a vessel above a flat" },
+        { kind := .prohibition, who := "anyone", what := "discharge or deposit materials or substances in park waters", exc := ["permitted cooling water, engine exhaust, or specified vessel discharges"], scope := "Dry Tortugas National Park", refs := [⟨UsLaw.Cfr.T36.«s7.27», "g/1/ii/A", some 75⟩, ⟨UsLaw.Cfr.T36.«s7.27», "g/1/ii/B", some 76⟩, ⟨UsLaw.Cfr.T36.«s7.27», "g/1/ii/C", some 77⟩], quote := "Discharging or depositing materials or substances" },
+        { kind := .power, who := "Superintendent", what := "impose further discharge restrictions with public notice", scope := "Dry Tortugas National Park", refs := [⟨UsLaw.Cfr.T36.«s1.7», "", none⟩], quote := "Superintendent may impose further restrictions" },
+        { kind := .duty, who := "non-commercial recreational vessels", what := "obtain Superintendent permit for recreational activities and RNA use", scope := "Dry Tortugas National Park", quote := "A permit, issued by the Superintendent" },
+        { kind := .duty, who := "research conductors", what := "obtain Superintendent permit to conduct research activities in park", scope := "Dry Tortugas National Park", quote := "permit, issued by the Superintendent, is required for a person" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.27», "g/1/ii/A", some 75⟩, rules := [{ kind := .exemption, who := "recreational fishing discharges", what := "allowed outside Research Natural Area", scope := "Park Waters Outside Research Natural Area", quote := "Fish, fish parts, chumming materials" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.27», "g/1/ii/B", some 76⟩, rules := [{ kind := .exemption, who := "routine vessel wash and sink graywater", what := "allowed outside Research Natural Area", scope := "Park Waters Outside Research Natural Area", quote := "Water generated by routine vessel operations" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.27», "g/1/ii/C", some 77⟩, rules := [{ kind := .exemption, who := "uncontaminated cooling water, exhaust, or bilge water", what := "allowed outside Research Natural Area", scope := "Park Waters Outside Research Natural Area", quote := "Vessel cooling water, engine exhaust" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.27», "h/3", some 82⟩, rules := [{ kind := .exemption, who := "vessels transiting park without interruption", what := "do not require a permit", scope := "Dry Tortugas National Park", quote := "Vessels transiting the park without interruption" },
+        { kind := .prohibition, who := "anyone", what := "take, remove, touch, damage, or disturb coral, seagrass, or organisms", scope := "Dry Tortugas National Park", quote := "Taking, possessing, removing, damaging, touching" },
+        { kind := .prohibition, who := "vessel operators", what := "allow vessel to strike or damage coral, seagrass, seabed organisms", scope := "Dry Tortugas National Park", quote := "Vessel operators are prohibited from allowing" },
+        { kind := .prohibition, who := "vessel operators", what := "allow mooring devices to strike, break, or damage underwater resources", scope := "Dry Tortugas National Park", quote := "" },
+        { kind := .prohibition, who := "person", what := "destroy, molest, remove, deface, displace, or tamper with shipwrecks", scope := "Dry Tortugas National Park", quote := "No person may destroy, molest, remove" },
+        { kind := .prohibition, who := "anyone", what := "survey, inventory, dismantle, or recover wreck or cargo", exc := ["permitted in writing by Superintendent"], scope := "Dry Tortugas National Park", quote := "Surveying, inventorying, dismantling, or recovering" },
+        { kind := .permission, who := "aircraft operator", what := "land aircraft in park in accordance with Superintendent permit", scope := "Dry Tortugas National Park", refs := [⟨UsLaw.Cfr.T36.«s1.6», "", none⟩], quote := "Landing an aircraft in Dry Tortugas" },
+        { kind := .permission, who := "aircraft operator", what := "land on waters within 1 mile of Garden Key", exc := ["within 500 feet of Garden Key or closed area"], amt := "1 mile", scope := "waters within 1 mile of Garden Key", quote := "Aircraft may be landed on the" },
+        { kind := .permission, who := "seaplane operator", what := "taxi closer than 500 feet to Garden Dock en route to ramp", amt := "500 feet", scope := "Garden Dock", refs := [⟨UsLaw.Cfr.T36.«s2.17», "", none⟩], quote := "seaplanes may be taxied closer than" },
+        { kind := .duty, who := "seaplane operator", what := "moor or bring up on land only on designated beach", scope := "designated beach north of Garden Key dock", quote := "Seaplanes may be moored or brought" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 34, some 35, some 36, some 38, some 39, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 69, some 70, some 75, some 76, some 77, some 82] }
+
+noncomputable def c_s7_28 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s7.28»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s7.28», "a", some 0⟩, rules := [{ kind := .permission, who := "person", what := "fish in Olympic National Park", scope := "Olympic National Park", quote := "All waters within Olympic National Park" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.28», "a/1/i", some 2⟩, rules := [{ kind := .effect, who := "person", what := "have possession limit equal to daily limit", exc := ["four steelhead over 20 inches", "two steelhead Queets River summer"], quote := "Possession limit. This shall be the" },
+        { kind := .permission, who := "person", what := "possess four steelhead over 20 inches", quote := "lawful to possess four steelhead over" },
+        { kind := .effect, who := "person", what := "have summer possession limit of two steelhead", amt := "2 steelhead", scope := "Queets River and tributaries", quote := "Queets River and tributaries the summer" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.28», "a/1/ii", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "take more than two daily steelhead", when := "general summer season", amt := "2 fish", quote := "catch limit shall not exceed two" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.28», "a/1/ii/A", some 4⟩, rules := [{ kind := .effect, who := "person", what := "have Queets summer daily limit of one steelhead", amt := "1 steelhead", scope := "Queets River and tributaries", quote := "have a summer season daily limit" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.28», "a/1/ii/B", some 5⟩, rules := [{ kind := .prohibition, who := "person", what := "take steelhead above confluence of Forks", scope := "Quinault River above confluence of Forks", quote := "Quinault River is closed to the" },
+        { kind := .permission, who := "person", what := "take two rainbow trout 10 to 20 inches", when := "general summer season", amt := "2 rainbow trout", scope := "Quinault River", quote := "open in its entirety during the" },
+        { kind := .permission, who := "person", what := "fish for salmon in specified waters", cond := ["adjacent State waters are open"], quote := "Salmon fishing is permitted on the" },
+        { kind := .procedure, who := "National Park Service", what := "establish salmon seasons and bag limits annually", quote := "Seasons and bag limits shall be" },
+        { kind := .power, who := "superintendent", what := "alter season and change daily limits", quote := "superintendent may, by local publication and" },
+        { kind := .prohibition, who := "person", what := "fish in closed waters", scope := "Morse Creek watershed; Kalaloch Creek water supply", quote := "closed to fishing." },
+        { kind := .prohibition, who := "person", what := "fish from boats upstream from South Fork launch", scope := "Hoh River upstream South Fork launch", quote := "Fishing from boats is prohibited on" },
+        { kind := .prohibition, who := "person", what := "fish with more than specified gear attachments", quote := "Fishing with a line, gear or" },
+        { kind := .permission, who := "person", what := "use nonpreserved fish eggs", quote := "The use of nonpreserved fish eggs" },
+        { kind := .exemption, who := "treaty Indians", what := "need State punch card", cond := ["exercising treaty-secured rights"], quote := "except treaty Indians fishing in the" },
+        { kind := .duty, who := "person", what := "possess State of Washington punch card", cond := ["fishing for steelhead or salmon"], exc := ["treaty Indians exercising treaty rights"], quote := "shall have in his/her possession a" },
+        { kind := .duty, who := "person", what := "account for steelhead and salmon on punch cards", quote := "Steelhead and salmon shall be accounted" },
+        { kind := .permission, who := "Indian tribe members", what := "fish in usual and accustomed park waters", scope := "Olympic National Park", quote := "open to fishing by members of" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.28», "a/8/ii", some 14⟩, rules := [{ kind := .duty, who := "Indian tribe members", what := "carry identification cards when fishing", quote := "shall carry identification cards conforming to" },
+        { kind := .duty, who := "person", what := "produce identification card upon officer request", quote := "Such persons shall produce said card" },
+        { kind := .duty, who := "person", what := "attach tribally issued tag to unattended gear", quote := "A tribally issued identification tag shall" },
+        { kind := .power, who := "superintendent", what := "close stream or limit catch for Indian fishing", cond := ["reasonable/necessary for conservation or proper allocation"], quote := "superintendent may close a stream or" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.28», "a/8/iii/A", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.28», "a/8/iii/B", some 17⟩, rules := [{ kind := .duty, who := "Indian fishermen", what := "furnish catch reports prescribed by superintendent", quote := "Indian fishermen shall furnish catch reports" },
+        { kind := .prohibition, who := "person", what := "conduct fish cultural activity without permission", quote := "No fish cultural, planting, or propagation" },
+        { kind := .duty, who := "Indian fishermen", what := "conform with general regulations in parts 1-6", quote := "Indian treaty fishing shall be in" },
+        { kind := .prohibition, who := "person", what := "operate vessel on park waters", exc := ["permitted by regulation"], scope := "Olympic National Park", quote := "All vessels are prohibited on park" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.28», "b/1", some 22⟩, rules := [{ kind := .permission, who := "person", what := "operate hand propelled vessels and sailboats", exc := ["Dosewalips River"], quote := "Hand propelled vessels and sailboats are" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.28», "b/2", some 23⟩, rules := [{ kind := .permission, who := "person", what := "operate motorboats on specified waters", quote := "Motorboats are permitted on the following" },
+        { kind := .prohibition, who := "person", what := "bring dogs or cats on park land", exc := ["designated roads/parking", "quarter-mile of camp/facility", "guide dogs"], quote := "Dogs (except guide dogs) and cats" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.28», "e/1/i", some 28⟩, rules := [{ kind := .prohibition, who := "person", what := "occupy building lacking conforming water/sewage systems", scope := "privately owned lands Olympic NP", refs := [⟨UsLaw.Cfr.T36.«s7.28», "e/1/iii", some 30⟩], quote := "no person shall occupy any building" },
+        { kind := .prohibition, who := "person", what := "construct rebuild or alter system without permit", quote := "No person shall construct, rebuild or" },
+        { kind := .duty, who := "superintendent", what := "issue permit upon notification of compliance", quote := "Superintendent will issue such permit only" },
+        { kind := .right, who := "aggrieved person", what := "appeal permit action in writing to Director", quote := "Any person aggrieved by an action" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.28», "e/1/ii", some 29⟩, rules := [{ kind := .power, who := "authorized officers", what := "inspect water supply or sewage disposal system", cond := ["occupant consents or pursuant to warrant"], quote := "may inspect any water supply or" },
+        { kind := .power, who := "authorized officers", what := "inspect system without consent or warrant", cond := ["probable cause of immediate severe danger"], quote := "inspected without the consent of the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.28», "e/1/iii", some 30⟩, rules := [{ kind := .duty, who := "superintendent", what := "send written notice of nonconforming system", quote := "Superintendent will send to the ostensible" },
+        { kind := .effect, who := "nonconforming system", what := "constitute violation after 1 year uncorrected", when := "after 1 year has elapsed", quote := "deficiency shall constitute a violation of" },
+        { kind := .duty, who := "superintendent", what := "post notice if immediate severe danger exists", quote := "Superintendent shall post appropriate notices at" },
+        { kind := .prohibition, who := "person", what := "occupy premises with hazardous system", when := "after notice posted until remedial measures", quote := "no person shall occupy or use" },
+        { kind := .duty, who := "timber harvester", what := "comply with Washington State forest practices standards", scope := "ceded privately owned lands", quote := "comply with the standards concerning forest" },
+        { kind := .exemption, who := "timber harvester", what := "obtain Washington State forest permits or pay fees", scope := "ceded privately owned lands", quote := "no person, firm, or corporation" },
+        { kind := .duty, who := "timber harvester", what := "register operations with superintendent prior to cutting", scope := "ceded privately owned lands", quote := "such operations shall be registered with" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.28», "e/3", some 32⟩, rules := [{ kind := .effect, who := "Federal law", what := "prevail over conflicting or lower State standards", refs := [⟨UsLaw.Cfr.T36.«s7.28», "e/1/i", some 28⟩, ⟨UsLaw.Cfr.T36.«s7.28», "e/1/iii", some 30⟩], quote := "the latter shall prevail." },
+        { kind := .prohibition, who := "person", what := "use snowmobiles", exc := ["designated areas and routes"], scope := "Olympic National Park", quote := "use of snowmobiles is prohibited except" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.28», "f/1/i", some 35⟩, rules := [{ kind := .permission, who := "person", what := "use snowmobile on Staircase Road", quote := "Staircase Road from the park boundary" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.28», "f/1/ii", some 36⟩, rules := [{ kind := .permission, who := "person", what := "use snowmobile on Whiskey Bend Road", quote := "Whiskey Bend Road from the function" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.28», "f/1/iii", some 37⟩, rules := [{ kind := .permission, who := "person", what := "use snowmobile on Boulder Creek Road", quote := "Boulder Creek Road from Glines Canyon" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.28», "f/1/iv", some 38⟩, rules := [{ kind := .permission, who := "person", what := "use snowmobile on North Fork Quinault Road", quote := "North Fork Quinault Road from the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.28», "f/1/v", some 39⟩, rules := [{ kind := .permission, who := "person", what := "use snowmobile on South Shore Road", quote := "South Shore Road from the end" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 14, some 16, some 17, some 22, some 23, some 28, some 29, some 30, some 32, some 35, some 36, some 37, some 38, some 39] }
+
+noncomputable def c_s7_29 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s7.29»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s7.29», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "operate motor vehicles outside established roads", exc := ["emergency vehicles", "designated beaches and routes"], refs := [⟨UsLaw.Cfr.T36.«s4.10», "b", some 1⟩], quote := "operation of motor vehicles, other than" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.29», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "operate vehicle oversand without permit", quote := "designated oversand routes without a permit" },
+        { kind := .duty, who := "vehicle operator", what := "carry specified equipment at all times", quote := "equipment which must be carried in" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.29», "b/1/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.29», "b/1/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.29», "b/1/iii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.29», "b/1/iv", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.29», "b/1/v", some 7⟩, rules := [{ kind := .duty, who := "vehicle operator", what := "show compliance with vehicle laws before permit", quote := "operators must show compliance with Federal" },
+        { kind := .duty, who := "vehicle operator", what := "affix permit to vehicle as instructed", quote := "permits shall be affixed to the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.29», "b/2", some 8⟩, rules := [{ kind := .prohibition, who := "person", what := "drive off designated marked routes or beaches", quote := "Driving off designated, marked oversand routes" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.29», "b/3", some 9⟩, rules := [{ kind := .prohibition, who := "person", what := "park in oversand routes or interfere with traffic", quote := "Vehicles shall not be parked in" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.29», "b/4", some 10⟩, rules := [{ kind := .duty, who := "vehicle operator", what := "fill ruts or holes before vehicle removal", cond := ["freeing stuck vehicle results in ruts"], quote := "ruts or holes shall be filled" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.29», "b/5", some 11⟩, rules := [{ kind := .prohibition, who := "person", what := "operate motorcycle on oversand route or beach", quote := "operation of a motorcycle on an" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.29», "b/6", some 12⟩, rules := [{ kind := .power, who := "superintendent", what := "limit number of oversand vehicles permitted", quote := "Superintendent may establish limits on the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.29», "c", some 13⟩, rules := [{ kind := .effect, who := "New York Penal Code s245.00", what := "adopted and incorporated into regulations", quote := "Section 245.00 of the New" },
+        { kind := .prohibition, who := "person", what := "commit public lewdness", quote := "intentionally exposes the private and intimate" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s7_3 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s7.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s7.3», "a/1", some 1⟩, rules := [{ kind := .power, who := "Superintendent", what := "establish fishing regulations annually", refs := [⟨UsLaw.Cfr.T36.«s7.3», "a", some 0⟩], quote := "are established annually by the Superintendent." }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.3», "a/2", some 2⟩, rules := [{ kind := .power, who := "Superintendent", what := "impose closures and establish fishing restrictions", refs := [⟨UsLaw.Cfr.T36.«s1.5», "", none⟩, ⟨UsLaw.Cfr.T36.«s1.7», "", none⟩], quote := "may impose closures and establish conditions" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.3», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "fish in violation of established conditions", refs := [⟨UsLaw.Cfr.T36.«s7.3», "a/2", some 2⟩], quote := "Fishing in violation of a condition" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.3», "b/1", some 5⟩, rules := [{ kind := .prohibition, who := "person", what := "operate eating drinking lodging establishment", exc := ["permit obtained from Superintendent"], scope := "privately owned lands within Glacier NP", quote := "No eating, drinking, or lodging establishment" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.3», "b/2", some 6⟩, rules := [{ kind := .duty, who := "Superintendent", what := "issue permit only after inspection and compliance", scope := "privately owned lands within Glacier NP", quote := "will issue a permit only after" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.3», "b/3", some 7⟩, rules := [{ kind := .prohibition, who := "Superintendent", what := "charge fee for permit issuance", refs := [⟨UsLaw.Cfr.T36.«s7.3», "b/1", some 5⟩], quote := "No fee will be charged" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.3», "b/4", some 8⟩, rules := [{ kind := .right, who := "Superintendent", what := "inspect premises at all reasonable times", refs := [⟨UsLaw.Cfr.T36.«s7.3», "b/1", some 5⟩], quote := "shall have the right of inspection" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.3», "b/5", some 9⟩, rules := [{ kind := .effect, who := "permittee noncompliance", what := "grounds for revocation of permit", refs := [⟨UsLaw.Cfr.T36.«s7.3», "b/1", some 5⟩], quote := "will be grounds for revocation" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.3», "b/6", some 10⟩, rules := [{ kind := .right, who := "applicant or permittee", what := "appeal Superintendent final action to Regional Director", when := "within 30 days after notice", refs := [⟨UsLaw.Cfr.T36.«s7.3», "b/1", some 5⟩], quote := "may appeal to the Regional Director" },
+        { kind := .right, who := "applicant or permittee", what := "appeal Regional Director decision to Director", when := "within 30 days after notice", refs := [⟨UsLaw.Cfr.T36.«s7.3», "b/1", some 5⟩], quote := "appealed to the Director, National Park" },
+        { kind := .prohibition, who := "applicant or permittee", what := "operate establishment during appeal consideration", when := "appeal being considered", refs := [⟨UsLaw.Cfr.T36.«s7.3», "b/1", some 5⟩], quote := "shall not be operated." }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.3», "b/7", some 11⟩, rules := [{ kind := .duty, who := "Superintendent", what := "include general regulatory provisions in revocable permit", refs := [⟨UsLaw.Cfr.T36.«s7.3», "b/1", some 5⟩], quote := "shall contain general regulatory provisions" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.3», "c", some 12⟩, rules := [{ kind := .effect, who := "paragraph c", what := "applies to privately owned lands in park", scope := "Glacier National Park", refs := [⟨UsLaw.Cfr.T36.«s5.10», "", none⟩], quote := "apply to the privately owned lands" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.3», "c/1/i", some 14⟩, rules := [{ kind := .prohibition, who := "person", what := "occupy building lacking compliant water sewage systems", quote := "no person shall occupy any building" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.3», "c/1/ii", some 15⟩, rules := [{ kind := .prohibition, who := "person", what := "construct rebuild alter water sewage system", exc := ["written permit issued by Superintendent"], quote := "No person shall construct, rebuild or" },
+        { kind := .duty, who := "Superintendent", what := "issue permit only upon notification of compliance", refs := [⟨UsLaw.Cfr.T36.«s7.3», "c/1/ii", some 15⟩], quote := "will issue such permit only after" },
+        { kind := .prohibition, who := "Superintendent", what := "charge fee for permit", refs := [⟨UsLaw.Cfr.T36.«s7.3», "c/1/ii", some 15⟩], quote := "There shall be no charge" },
+        { kind := .right, who := "person aggrieved", what := "appeal permit action in writing to Director", refs := [⟨UsLaw.Cfr.T36.«s7.3», "c/1/ii", some 15⟩], quote := "may appeal in writing to the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.3», "c/2/i", some 17⟩, rules := [{ kind := .permission, who := "inspecting officer", what := "inspect water supply or sewage disposal system", exc := ["consent granted or warrant obtained"], refs := [⟨UsLaw.Cfr.T36.«s7.3», "c/2/ii", some 18⟩], quote := "may inspect any water supply or" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.3», "c/2/ii", some 18⟩, rules := [{ kind := .permission, who := "inspecting officer", what := "inspect system without consent or warrant", cond := ["probable cause of immediate severe danger"], refs := [⟨UsLaw.Cfr.T36.«s7.3», "c/2/i", some 17⟩], quote := "may be inspected without the consent" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.3», "c/3/i", some 20⟩, rules := [{ kind := .duty, who := "Superintendent", what := "send nonconformance notice by certified mail", cond := ["system found not conforming on inspection"], quote := "will send to the ostensible owner" },
+        { kind := .effect, who := "uncorrected deficiency", what := "constitutes violation and basis for court action", when := "after one year from notice mailing", refs := [⟨UsLaw.Cfr.T36.«s7.3», "c/3/i", some 20⟩], quote := "shall constitute a violation of this" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.3», "c/3/ii", some 21⟩, rules := [{ kind := .duty, who := "Superintendent", what := "post notices on premises with severe danger", cond := ["nonconforming and immediate severe danger found"], quote := "shall post appropriate notices at conspicuous" },
+        { kind := .prohibition, who := "person", what := "occupy premises after posting | until: Superintendent satisfied remedial measures taken", refs := [⟨UsLaw.Cfr.T36.«s7.3», "c/3/ii", some 21⟩], quote := "no person shall occupy the premises" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.3», "d/1", some 23⟩, rules := [{ kind := .prohibition, who := "person", what := "operate motorboat exceeding 10 horsepower", exc := ["concessioner sightseeing vessel on Two Medicine"], amt := "<= 10 hp", scope := "Bowman and Two Medicine Lakes", quote := "are limited to ten (10) horsepower" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.3», "d/2", some 24⟩, rules := [{ kind := .prohibition, who := "person", what := "operate motorboats or motor vessels", exc := ["authorized concessioner sightseeing vessels"], scope := "Swiftcurrent Lake", quote := "All motorboats and motor vessels except" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.3», "d/3", some 25⟩, rules := [{ kind := .prohibition, who := "person", what := "operate motorboats and motor vessels", scope := "Kintla Lake", quote := "operation of all motorboats and motor" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.3», "e", some 26⟩, rules := [{ kind := .duty, who := "National Park Service", what := "accept Canadian dollars at official exchange rate", scope := "Glacier National Park", refs := [⟨UsLaw.Usc.T16.«s161a», "", none⟩], quote := "Canadian dollars tendered by Canadian visitors" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.3», "f", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.3», "f/1", some 28⟩, rules := [{ kind := .permission, who := "person", what := "operate commercial passenger motor vehicles", scope := "specified road portions in park", refs := [⟨UsLaw.Cfr.T36.«s5.4», "", none⟩], quote := "Commercial transport of passengers by motor" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.3», "f/2", some 29⟩, rules := [{ kind := .permission, who := "person", what := "operate incidental nonscheduled passenger tours", exc := ["conflicting with authorized public tours"], scope := "specified road portions in park", refs := [⟨UsLaw.Cfr.T36.«s7.3», "f/1", some 28⟩], quote := "will be accorded admission to the" }] }],
+    worded := [some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 17, some 18, some 20, some 21, some 23, some 24, some 25, some 26, some 27, some 28, some 29] }
+
+noncomputable def c_s7_30 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s7.30»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s7.30», "a", some 0⟩, rules := [{ kind := .duty, who := "climber", what := "register with park ranger prior to climb", scope := "Devils Tower above talus slopes", quote := "Registration with a park ranger is" },
+        { kind := .duty, who := "climber", what := "sign in immediately upon completion of climb", scope := "Devils Tower above talus slopes", quote := "required to sign in immediately upon" }] }],
+    worded := [some 0] }
+
+noncomputable def c_s7_31 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s7.31»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s7.31», "", none⟩, rules := [{ kind := .power, who := "superintendent", what := "permit snowmobile use on designated land", quote := "superintendent may permit the use of" }] }],
+    worded := [none] }
+
+noncomputable def c_s7_32 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s7.32»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s7.32», "a/1", some 1⟩, rules := [{ kind := .permission, who := "person", what := "use snowmobiles on designated routes and waters", quote := "Snowmobiles are allowed on the following" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.32», "a/1/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.32», "a/1/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.32», "a/1/iii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.32», "a/1/iv", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.32», "a/1/v", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.32», "a/1/vi", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.32», "a/1/vii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.32», "a/1/viii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.32», "a/1/ix", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.32», "a/1/x", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.32», "a/1/xi", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.32», "a/1/xii", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.32», "a/1/xiii", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.32», "a/1/xiv", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.32», "a/1/xv", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.32», "a/1/xvi", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.32», "a/2", some 18⟩, rules := [{ kind := .duty, who := "superintendent", what := "make route maps available at headquarters", quote := "Maps showing designated routes shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.32», "a/3", some 19⟩, rules := [{ kind := .prohibition, who := "person", what := "use snowmobiles outside designated routes or waters", exc := ["NPS or law enforcement emergency travel"], quote := "Snowmobile use outside designated routes" },
+        { kind := .duty, who := "snowmobile operator", what := "restrict snowmobiles to shoulders on plowed routes", quote := "restricted to the road shoulders of" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.32», "a/4", some 20⟩, rules := [{ kind := .power, who := "superintendent", what := "open or close routes and water surfaces", refs := [⟨UsLaw.Cfr.T36.«s1.7», "a", some 0⟩], quote := "Superintendent may open or close these" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.32», "b", some 21⟩, rules := [{ kind := .permission, who := "person", what := "fish in manner authorized by State law", exc := ["otherwise designated"], quote := "fishing in a manner authorized under" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.32», "c", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.32», "c/1", some 23⟩, rules := [{ kind := .prohibition, who := "person", what := "hunt in Sand Point area", scope := "Sand Point area", quote := "Sand Point area. All that portion" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.32», "c/2/i", some 25⟩, rules := [{ kind := .prohibition, who := "person", what := "hunt within 150 yards of campsites", scope := "Little Beaver, Twelvemile, Hurricane River campgrounds", quote := "within 150 yards of any" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.32», "c/2/ii", some 26⟩, rules := [{ kind := .prohibition, who := "person", what := "hunt within specified distance of Miners Castle", scope := "Miners Castle and Falls area", quote := "within 150 yards of the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.32», "c/2/iii", some 27⟩, rules := [{ kind := .prohibition, who := "person", what := "hunt within 100 feet of listed lots", scope := "listed parking lots, platforms, walkways", quote := "within 100 feet of: the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.32», "c/2/iv", some 28⟩, rules := [{ kind := .prohibition, who := "person", what := "hunt near Au Sable Light Station", scope := "Au Sable Light Station area", quote := "within 150 yards of any" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.32», "c/2/v", some 29⟩, rules := [{ kind := .prohibition, who := "person", what := "hunt near Sable Falls facilities and road", scope := "Sable Falls area", quote := "within 150 yards of the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.32», "c/2/vi", some 30⟩, rules := [{ kind := .prohibition, who := "person", what := "hunt near Grand Sable Center or quarters", scope := "Grand Sable Center; Grand Marais", quote := "within 150 yards of: the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.32», "c/2/vii", some 31⟩, rules := [{ kind := .prohibition, who := "person", what := "hunt on Coast Guard Point tract", scope := "Coast Guard Point Grand Marais", quote := "8.6 acre tract comprising structures" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.32», "c/3", some 32⟩, rules := [{ kind := .prohibition, who := "person", what := "hunt park wide April 1 through Labor Day", when := "April 1 through Labor Day", scope := "Pictured Rocks National Lakeshore", quote := "Hunting is prohibited park wide during" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.32», "d/1", some 34⟩, rules := [{ kind := .permission, who := "person", what := "operate PWC on waters from boundary to Miners Beach", scope := "Pictured Rocks National Lakeshore", quote := "PWC are allowed on the waters" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.32», "d/2", some 35⟩, rules := [{ kind := .prohibition, who := "person", what := "launch PWC at location other than Sand Point", quote := "launched only from a designated launch" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.32», "d/3", some 36⟩, rules := [{ kind := .prohibition, who := "person", what := "beach PWC except at Sand Point or Miners Beach", quote := "beach their craft only at Sand" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.32», "d/4", some 37⟩, rules := [{ kind := .power, who := "superintendent", what := "limit, restrict, or terminate PWC access", quote := "Superintendent may temporarily limit, restrict, or" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 34, some 35, some 36, some 37] }
+
+noncomputable def c_s7_33 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s7.33»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s7.33», "a", some 0⟩, rules := [{ kind := .permission, who := "person", what := "fish under applicable State law", exc := ["otherwise designated"], quote := "fishing in a manner authorized under" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.33», "b/1", some 2⟩, rules := [{ kind := .permission, who := "person", what := "use snowmobiles on designated lakes and trails", quote := "open to snowmobile use:" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.33», "b/1/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.33», "b/1/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.33», "b/1/iii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.33», "b/1/iv", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.33», "b/2", some 7⟩, rules := [{ kind := .permission, who := "person", what := "use snowmobiles across marked safety portages", quote := "Snowmobile use is allowed across the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.33», "b/3", some 8⟩, rules := [{ kind := .power, who := "superintendent", what := "determine dates and temporarily close trails or lakes", quote := "Superintendent may determine yearly opening and" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.33», "b/4", some 9⟩, rules := [{ kind := .duty, who := "superintendent", what := "make maps available at headquarters and ranger stations", quote := "Maps showing the designated routes are" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.33», "b/5", some 10⟩, rules := [{ kind := .prohibition, who := "person", what := "use snowmobiles outside designated routes and lakes", quote := "Snowmobile use outside open designated" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.33», "c/1", some 12⟩, rules := [{ kind := .permission, who := "person", what := "operate aircraft on designated lake surfaces", refs := [⟨UsLaw.Cfr.T36.«s2.17», "", none⟩, ⟨UsLaw.Cfr.T36.«s7.33», "c/4", some 15⟩], quote := "Aircraft may be operated on the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.33», "c/2", some 13⟩, rules := [{ kind := .prohibition, who := "aircraft operator", what := "approach, land, or take off within 500 feet", scope := "within 500 feet of facility", quote := "not be made within 500" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.33», "c/3", some 14⟩, rules := [{ kind := .permission, who := "aircraft operator", what := "taxi to dock or ramp for mooring", quote := "Aircraft may taxi to and from" },
+        { kind := .duty, who := "aircraft operator", what := "operate aircraft with due care and obey signs", quote := "operated with due care and regard" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.33», "c/4", some 15⟩, rules := [{ kind := .power, who := "superintendent", what := "close areas within designated lakes to aircraft", quote := "closed to aircraft use by the" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s7_34 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s7.34»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s7.34», "a", some 0⟩, rules := [{ kind := .power, who := "Superintendent", what := "allow snowmobiles on paved motor road and overlooks", scope := "between U.S. 220 and Adney Gap", quote := "Superintendent may allow the use of snowmobiles" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.34», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "fish", when := "sunset +30m to sunrise -30m", quote := "Fishing is prohibited from one-half hour after" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.34», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "fish from specified dam, footbridge, or parkway bridge", scope := "Price Lake and James River Parkway Bridge", quote := "Fishing from the dam at Price Lake" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.34», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.34», "b/3/i", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.34», "b/3/i/A", some 6⟩, rules := [{ kind := .prohibition, who := "person", what := "use bait other than single-hook artificial lures", exc := ["artificial flies on designated stream sections"], scope := "designated North Carolina parkway waters", refs := [⟨UsLaw.Cfr.T36.«s7.34», "b/3/i", some 5⟩], quote := "use of bait other than artificial lures" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.34», "b/3/i/B", some 7⟩, rules := [{ kind := .duty, who := "Superintendent", what := "post daily creel and size limits", scope := "designated North Carolina parkway waters", refs := [⟨UsLaw.Cfr.T36.«s7.34», "b/3/i", some 5⟩], quote := "daily creel and size limits shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.34», "b/3/ii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.34», "b/3/ii/A", some 9⟩, rules := [{ kind := .prohibition, who := "person", what := "use bait other than single-hook artificial lures", scope := "Peaks of Otter Lake", refs := [⟨UsLaw.Cfr.T36.«s7.34», "b/3/ii", some 8⟩], quote := "use of bait other than artificial lures" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.34», "b/3/ii/B", some 10⟩, rules := [{ kind := .effect, who := "angler", what := "daily creel and size limits as posted", scope := "Peaks of Otter Lake", refs := [⟨UsLaw.Cfr.T36.«s7.34», "b/3/ii", some 8⟩], quote := "daily creel and size limits shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.34», "b/4", some 11⟩, rules := [{ kind := .prohibition, who := "person possessing tackle", what := "possess or use organic bait", scope := "waters in paragraphs (b)(3)(i) and (ii)", refs := [⟨UsLaw.Cfr.T36.«s7.34», "b/3/i", some 5⟩, ⟨UsLaw.Cfr.T36.«s7.34», "b/3/ii", some 8⟩], quote := "Possession of or use as bait of" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.34», "c", some 12⟩, rules := [{ kind := .permission, who := "person", what := "operate powerless flight devices under permit", quote := "powerless flight is allowed at times and" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.34», "d/1", some 14⟩, rules := [{ kind := .prohibition, who := "person", what := "use vessel on Blue Ridge Parkway waters", exc := ["on the waters of Price Lake"], refs := [⟨UsLaw.Cfr.T36.«s3.1», "", none⟩], quote := "use of any vessel, as defined in" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.34», "d/2", some 15⟩, rules := [{ kind := .duty, who := "vessel user", what := "propel vessel solely by oars or paddles", scope := "Price Lake", quote := "restricted to vessels propelled solely by oars" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.34», "d/3", some 16⟩, rules := [{ kind := .permission, who := "person", what := "launch vessel only at established or designated ramps", scope := "Price Lake", quote := "may be launched only at established or" },
+        { kind := .duty, who := "person", what := "remove vessel from water for the night", scope := "Price Lake", quote := "shall be removed from the water for" },
+        { kind := .duty, who := "camper", what := "remove vessel from water to campsite at night", scope := "Price Lake", quote := "Campers shall remove their vessels from the" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16] }
+
+noncomputable def c_s7_35 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s7.35»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s7.35», "a/1", some 1⟩, rules := [{ kind := .permission, who := "person", what := "fish in manner authorized under state law", exc := ["otherwise designated by Superintendent"], quote := "fishing in a manner authorized under applicable" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.35», "a/2", some 2⟩, rules := [{ kind := .power, who := "Superintendent", what := "designate conditions for digging bait for personal use", quote := "Superintendent may designate times when and locations" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.35», "a/3", some 3⟩, rules := [{ kind := .power, who := "Superintendent", what := "designate conditions for collecting insects for personal use", quote := "Superintendent may designate times when and locations" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.35», "a/4", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "violate designation or condition established by Superintendent", refs := [⟨UsLaw.Cfr.T36.«s7.35», "a/2", some 2⟩, ⟨UsLaw.Cfr.T36.«s7.35», "a/3", some 3⟩], quote := "Violating a designation or condition established by" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.35», "b", some 5⟩, rules := [{ kind := .power, who := "Superintendent", what := "designate conditions for taking frogs, turtles, and crayfish", quote := "Superintendent may designate times and locations and" },
+        { kind := .prohibition, who := "person", what := "violate designation or condition established by Superintendent", refs := [⟨UsLaw.Cfr.T36.«s7.35», "b", some 5⟩], quote := "Violating a designation or condition established by" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.35», "c/1", some 7⟩, rules := [{ kind := .prohibition, who := "person", what := "operate motorized vessel from Erbie Ford to White River", exc := ["engine rated 10 horsepower or less"], scope := "Erbie Ford to White River", quote := "operating a motorized vessel from Erbie Ford" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.35», "c/2", some 8⟩, rules := [{ kind := .prohibition, who := "person", what := "operate motor-propelled vessel above Erbie Ford", scope := "above Erbie Ford", quote := "Operating a vessel propelled by a motor" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.35», "c/3", some 9⟩, rules := [{ kind := .exemption, who := "public agency vessel", what := "motorized vessel restrictions do not apply", scope := "official use", refs := [⟨UsLaw.Cfr.T36.«s7.35», "c/1", some 7⟩, ⟨UsLaw.Cfr.T36.«s7.35», "c/2", some 8⟩], quote := "provisions of paragraph (c) do not apply" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9] }
+
+noncomputable def c_s7_36 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s7.36»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s7.36», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.36», "a", some 0⟩, rules := [{ kind := .duty, who := "person using trot or throw lines", what := "space hooks at least 30 inches apart", quote := "hooks which are spaced at least 30" },
+        { kind := .permission, who := "person", what := "use seines to catch bait in designated waters", scope := "specified runs and creeks", quote := "use of seines is permitted only in" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.36», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "person using seine", what := "limit seine size to 4 by 6 feet", amt := "<= 4 x 6 ft, mesh <= 0.25 in", quote := "Seines shall not exceed 4 × 6" },
+        { kind := .prohibition, who := "person", what := "use live bait other than worms in specified waters", scope := "Sloans Crossing Pond, Green, Doyle, First Creek", quote := "Worms are the only form of live" },
+        { kind := .permission, who := "person", what := "use live minnows and worms in other waters", scope := "waters not restricted to worms", quote := "Live minnows and worms may be used" },
+        { kind := .prohibition, who := "person", what := "enter cave without Superintendent permit", exc := ["cave portions open to general public"], quote := "no person shall enter any cave within" },
+        { kind := .duty, who := "person on guided cave tour", what := "stay on designated trails and with group", quote := "must stay on the established designated trails" },
+        { kind := .prohibition, who := "person on guided cave tour", what := "explore side passages or leave group", quote := "Exploration of side passages, going ahead of" },
+        { kind := .duty, who := "person on self-guided cave tour", what := "stay on established designated trails", quote := "must stay in the established, designated trails" },
+        { kind := .prohibition, who := "person on self-guided cave tour", what := "explore side passages or take alternate routes", quote := "Exploration of side passages or taking alternate" },
+        { kind := .permission, who := "bicyclist", what := "use designated bicycle routes", quote := "designated as routes open to bicycle use" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.36», "c/1/i", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.36», "c/1/ii", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.36», "c/1/iii", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.36», "c/1/iv", some 17⟩, rules := [{ kind := .prohibition, who := "person", what := "possess bicycle on non-designated routes or trails", quote := "Possessing a bicycle on routes or trails" },
+        { kind := .prohibition, who := "bicyclist", what := "operate bicycle in excess of 15 mph", exc := ["posted otherwise"], amt := "<= 15 mph", quote := "operating a bicycle in excess of 15" },
+        { kind := .duty, who := "bicyclist", what := "yield right of way to horses or hikers", quote := "Failing to yield the right of way" },
+        { kind := .power, who := "Superintendent", what := "open, close, or restrict designated bicycle routes", refs := [⟨UsLaw.Cfr.T36.«s1.7», "", none⟩], quote := "Superintendent may open or close designated bicycle" },
+        { kind := .prohibition, who := "person", what := "violate bicycle closure, condition, or restriction", refs := [⟨UsLaw.Cfr.T36.«s7.36», "c/1/iv", some 17⟩], quote := "Violating a closure, condition, or restriction" }] }],
+    worded := [none, some 0, some 4, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s7_37 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s7.37»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s7.37», "a/1", some 1⟩, rules := [{ kind := .permission, who := "person", what := "fish in manner authorized under state law", exc := ["otherwise designated"], quote := "fishing in a manner authorized under applicable" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.37», "a/2", some 2⟩, rules := [{ kind := .power, who := "Superintendent", what := "designate conditions for taking crayfish", scope := "Barataria Marsh unit", refs := [⟨UsLaw.Cfr.T36.«s7.37», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T36.«s7.37», "a/2/ii", some 4⟩, ⟨UsLaw.Cfr.T36.«s7.37», "a/2/iii", some 5⟩], quote := "superintendent may designate times and locations and" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.37», "a/2/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.37», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.37», "a/2/iii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.37», "a/3", some 6⟩, rules := [{ kind := .prohibition, who := "person", what := "violate conditions or designations for taking crayfish", refs := [⟨UsLaw.Cfr.T36.«s7.37», "a/2", some 2⟩], quote := "Violation of established conditions or designations for" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s7_38 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s7.38»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s7.38», "a/1", some 1⟩, rules := [{ kind := .effect, who := "aircraft", what := "portion of Tobin Harbor designated landing area", scope := "Tobin Harbor", quote := "portion of Tobin Harbor located in the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.38», "a/2", some 2⟩, rules := [{ kind := .effect, who := "aircraft", what := "portion of Rock Harbor designated landing area", scope := "Rock Harbor", quote := "portion of Rock Harbor located in the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.38», "a/3", some 3⟩, rules := [{ kind := .effect, who := "aircraft", what := "portion of Washington Harbor designated landing area", scope := "Washington Harbor", quote := "portion of Washington Harbor located in the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.38», "b", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "dive with underwater breathing apparatus without registering", quote := "without first registering with the Superintendent" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.38», "c", some 5⟩, rules := [{ kind := .prohibition, who := "person", what := "bring or possess dogs, cats, other mammals", exc := ["guide dogs accompanying the blind"], quote := "mammals may not be brought into or" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s7_39 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s7.39»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s7.39», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "visit cliff dwellings unaccompanied by uniformed NPS employee", exc := ["under special written permit"], refs := [⟨UsLaw.Cfr.T36.«s7.39», "a/1", some 1⟩, ⟨UsLaw.Cfr.T36.«s7.39», "a/2", some 2⟩, ⟨UsLaw.Cfr.T36.«s7.39», "a/3", some 3⟩, ⟨UsLaw.Cfr.T36.«s7.39», "a/4", some 4⟩], quote := "Visiting of cliff dwellings is prohibited except" },
+        { kind := .power, who := "Superintendent", what := "issue special written permits for cliff dwelling visits", refs := [⟨UsLaw.Cfr.T36.«s7.39», "a/1", some 1⟩, ⟨UsLaw.Cfr.T36.«s7.39», "a/2", some 2⟩, ⟨UsLaw.Cfr.T36.«s7.39», "a/3", some 3⟩, ⟨UsLaw.Cfr.T36.«s7.39», "a/4", some 4⟩], quote := "Superintendent may issue special written permits to" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.39», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.39», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.39», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.39», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.39», "b", some 5⟩, rules := [{ kind := .permission, who := "person", what := "hike only on trails designated by Superintendent", quote := "Hiking is permitted only on trails designated" },
+        { kind := .duty, who := "hiker", what := "register in advance with Superintendent", scope := "Pictograph Point or Spruce Canyon Trails", quote := "must register in advance with the Superintendent" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.39», "c", some 6⟩, rules := [{ kind := .exemption, who := "commercial tour vehicle", what := "admission allowed if nonduplicative infrequent tour", refs := [⟨UsLaw.Cfr.T36.«s5.4», "", none⟩], quote := "accorded admission to the park upon establishing" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s7_4 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s7.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s7.4», "a", some 0⟩, rules := [{ kind := .permission, who := "person", what := "operate commercial passenger vehicles on tours", cond := ["tour is general, infrequent, and nonscheduled"], scope := "Grand Canyon National Park", refs := [⟨UsLaw.Cfr.T36.«s5.4», "", none⟩], quote := "will be accorded admission to the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.4», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.4», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "operate upstream vessel or vessel over 55hp", amt := "<= 55 hp", scope := "Colorado River within Grand Canyon NP", refs := [⟨UsLaw.Cfr.T36.«s7.4», "b", some 1⟩], quote := "No person shall operate a vessel" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.4», "b/2", some 3⟩, rules := [{ kind := .duty, who := "person", what := "wear USCG approved life preserver", scope := "Colorado River within Grand Canyon NP", refs := [⟨UsLaw.Cfr.T36.«s7.4», "b", some 1⟩], quote := "U.S. Coast Guard approved life preservers" },
+        { kind := .duty, who := "river trip party", what := "carry one extra preserver per ten persons", amt := "1 extra / 10 persons", scope := "Colorado River within Grand Canyon NP", refs := [⟨UsLaw.Cfr.T36.«s7.4», "b", some 1⟩], quote := "One extra preserver must be carried" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.4», "b/3", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "conduct lead or guide river trip", exc := ["person possesses permit from Superintendent"], scope := "Colorado River within Grand Canyon NP", refs := [⟨UsLaw.Cfr.T36.«s7.4», "b", some 1⟩], quote := "No person shall conduct, lead, or" },
+        { kind := .power, who := "National Park Service", what := "limit permits or persons on trips", refs := [⟨UsLaw.Cfr.T36.«s7.4», "b/3", some 4⟩], quote := "reserves the right to limit the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.4», "b/3/i", some 5⟩, rules := [{ kind := .duty, who := "Superintendent", what := "issue permit upon qualification and equipment determination", refs := [⟨UsLaw.Cfr.T36.«s7.4», "b/3", some 4⟩], quote := "shall issue a permit upon a" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.4», "b/3/ii", some 6⟩, rules := [{ kind := .prohibition, who := "person", what := "conduct lead guide outfit commercial trip", exc := ["possesses river permit and commercial permit"], refs := [⟨UsLaw.Cfr.T36.«s7.4», "b/3", some 4⟩], quote := "No person shall conduct, lead, guide," }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.4», "b/3/iii", some 7⟩, rules := [{ kind := .definition, who := "commercial operation", what := "fee charge or compensation collected for trip", refs := [⟨UsLaw.Cfr.T36.«s7.4», "b/3/ii", some 6⟩], quote := "An operation is commercial if any" },
+        { kind := .definition, who := "non-commercial trip", what := "bona fide sharing of actual expenses", refs := [⟨UsLaw.Cfr.T36.«s7.4», "b/3/ii", some 6⟩], quote := "is not commercial if there is" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.4», "b/4", some 8⟩, rules := [{ kind := .duty, who := "person", what := "pack out and properly dispose human waste", scope := "Grand Canyon National Park", refs := [⟨UsLaw.Cfr.T36.«s7.4», "b", some 1⟩], quote := "All human waste will be taken" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.4», "b/5", some 9⟩, rules := [{ kind := .prohibition, who := "person", what := "take pet on river trip", scope := "Colorado River within Grand Canyon NP", refs := [⟨UsLaw.Cfr.T36.«s7.4», "b", some 1⟩], quote := "No person shall take a dog," }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.4», "b/6", some 10⟩, rules := [{ kind := .permission, who := "person", what := "kindle fire on beaches", scope := "Colorado River within Grand Canyon NP", refs := [⟨UsLaw.Cfr.T36.«s7.4», "b", some 1⟩], quote := "kindling of a fire is permitted" },
+        { kind := .duty, who := "person", what := "extinguish fire completely only with water", scope := "Colorado River within Grand Canyon NP", refs := [⟨UsLaw.Cfr.T36.«s7.4», "b", some 1⟩], quote := "must be completely extinguished only with" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.4», "b/7", some 11⟩, rules := [{ kind := .permission, who := "person", what := "picnic on beach areas along Colorado River", scope := "Colorado River within Grand Canyon NP", refs := [⟨UsLaw.Cfr.T36.«s7.4», "b", some 1⟩], quote := "Picnicking is permitted on beach areas" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.4», "b/8", some 12⟩, rules := [{ kind := .permission, who := "person", what := "swim and bathe", exc := ["immediately above rapids or near rough water"], scope := "Colorado River within Grand Canyon NP", refs := [⟨UsLaw.Cfr.T36.«s7.4», "b", some 1⟩], quote := "Swimming and bathing are permitted except" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.4», "b/9", some 13⟩, rules := [{ kind := .permission, who := "river trip permit holder", what := "camp along Colorado River", exc := ["Hualapai Reservation or specified prohibited sites"], scope := "Colorado River within Grand Canyon NP", refs := [⟨UsLaw.Cfr.T36.«s7.4», "b/3", some 4⟩], quote := "also authorizes camping along the Colorado" },
+        { kind := .prohibition, who := "person", what := "camp at specified sensitive locations", scope := "Red Wall Cavern, Elves Chasm, etc.", refs := [⟨UsLaw.Cfr.T36.«s7.4», "b", some 1⟩], quote := "no person shall camp at Red" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.4», "b/10", some 14⟩, rules := [{ kind := .duty, who := "permittee", what := "comply with permit terms and conditions", refs := [⟨UsLaw.Cfr.T36.«s7.4», "b/3", some 4⟩], quote := "shall comply with all the terms" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.4», "c/1", some 16⟩, rules := [{ kind := .definition, who := "immobilized vehicle", what := "vehicle incapable of moving under own power", refs := [⟨UsLaw.Cfr.T36.«s7.4», "c", some 15⟩], quote := "An immobilized vehicle is a motor" },
+        { kind := .definition, who := "legally inoperative vehicle", what := "vehicle capable of movement but not licensed", refs := [⟨UsLaw.Cfr.T36.«s7.4», "c", some 15⟩], quote := "A legally inoperative vehicle is a" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.4», "c/2", some 17⟩, rules := [{ kind := .prohibition, who := "person", what := "leave immobilized or legally inoperative vehicle", exc := ["under terms of permit"], when := "exceeding 30 days", scope := "federally owned lands in park", refs := [⟨UsLaw.Cfr.T36.«s7.4», "c/3", some 18⟩], quote := "Leaving, storing, or placing upon federally" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.4», "c/3", some 18⟩, rules := [{ kind := .power, who := "Superintendent", what := "issue revocable vehicle permit without fee", refs := [⟨UsLaw.Cfr.T36.«s7.4», "c/2", some 17⟩], quote := "permit for an immobilized or legally" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.4», "c/3/i", some 19⟩, rules := [{ kind := .effect, who := "vehicle permit", what := "valid for period and location stated", refs := [⟨UsLaw.Cfr.T36.«s7.4», "c/3", some 18⟩], quote := "Any permit issued will be valid" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.4», "c/3/ii", some 20⟩, rules := [{ kind := .duty, who := "permittee", what := "affix permit securely and conspicuously to vehicle", refs := [⟨UsLaw.Cfr.T36.«s7.4», "c/3", some 18⟩], quote := "will affix the permit securely and" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.4», "c/3/iii", some 21⟩, rules := [{ kind := .effect, who := "vehicle permit", what := "nontransferable", refs := [⟨UsLaw.Cfr.T36.«s7.4», "c/3", some 18⟩], quote := "The permit shall be nontransferable." }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.4», "c/3/iv", some 22⟩, rules := [{ kind := .duty, who := "permittee", what := "comply with permit terms and conditions", refs := [⟨UsLaw.Cfr.T36.«s7.4», "c/3", some 18⟩], quote := "shall comply with all terms and" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.4», "c/3/v", some 23⟩, rules := [{ kind := .power, who := "Superintendent", what := "revoke vehicle permit at any time", refs := [⟨UsLaw.Cfr.T36.«s7.4», "c/3", some 18⟩], quote := "A permit may be revoked at" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.4», "c/4", some 24⟩, rules := [{ kind := .effect, who := "vehicle left over 30 days", what := "removed at owner's expense", when := "exceeding 30 days without permit", refs := [⟨UsLaw.Cfr.T36.«s7.4», "c/2", some 17⟩], quote := "will be removed at the owner's" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.4», "c/5", some 25⟩, rules := [{ kind := .effect, who := "hazardous or obstructing vehicle", what := "removed immediately at owner's expense", refs := [⟨UsLaw.Cfr.T36.«s7.4», "c/1", some 16⟩], quote := "will be removed immediately at the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.4», "c/6", some 26⟩, rules := [{ kind := .right, who := "Superintendent", what := "inspect at reasonable times for vehicle compliance", refs := [⟨UsLaw.Cfr.T36.«s7.4», "c", some 15⟩], quote := "shall have the right of inspection" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26] }
+
+noncomputable def c_s7_40 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s7.40»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s7.40», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "fish between sunset and sunrise", quote := "Fishing between sunset and sunrise is prohibited" }] }],
+    worded := [some 1] }
+
+noncomputable def c_s7_41 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s7.41»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s7.41», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "fish, collect bait, take or release fish", exc := ["authorized by Superintendent"], scope := "rare fish ponds and springs", quote := "closed to fishing and bait collecting" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.41», "b/1", some 2⟩, rules := [{ kind := .permission, who := "angler", what := "fish with pole, rod, or line year-round", scope := "US side of Rio Grande", quote := "rod and reel, and trot and" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.41», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "use seines and nets", exc := ["minnow seines up to 20 feet"], amt := "<= 20 ft", quote := "use of seines and nets is prohibited" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.41», "c", some 4⟩, rules := [{ kind := .duty, who := "angler", what := "limit catch to 25 fish per day", exc := ["minnows caught for bait"], amt := "<= 25 fish", quote := "limit of catch per person per day" }] }],
+    worded := [some 0, some 2, some 3, some 4] }
+
+noncomputable def c_s7_42 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s7.42»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s7.42», "a", some 0⟩, rules := [{ kind := .duty, who := "American Indian quarrying catlinite", what := "obtain permit from Superintendent", quote := "shall first secure a permit from the" },
+        { kind := .duty, who := "Superintendent", what := "issue catlinite quarrying permit", cond := ["applicant is American Indian", "preservation and area conditions met"], quote := "Superintendent shall issue a permit to any" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.42», "b", some 1⟩, rules := [{ kind := .duty, who := "American Indian selling handicrafts", what := "apply for permit from Superintendent", quote := "shall apply to the Superintendent" },
+        { kind := .duty, who := "Superintendent", what := "grant handicraft sales permit", cond := ["applicant is American Indian", "visitor enjoyment and area met"], quote := "Superintendent shall grant the permit provided that" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s7_43 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s7.43»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s7.43», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.43», "c", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "operate trucks over one ton rated capacity", scope := "Natchez Trace Parkway", quote := "Trucks over one ton rated capacity are" },
+        { kind := .permission, who := "person", what := "operate trucks up to one ton capacity", cond := ["used solely for recreational purposes"], scope := "Natchez Trace Parkway", quote := "Trucks, not exceeding one ton rated capacity" },
+        { kind := .prohibition, who := "person", what := "operate animal-drawn vehicles or implements", scope := "main parkway road", quote := "Animal-drawn vehicles or implements are prohibited" },
+        { kind := .prohibition, who := "person", what := "operate farm vehicles and agricultural implements", exc := ["authorized by Superintendent or for parkway maintenance"], scope := "Natchez Trace Parkway", quote := "Farm vehicles, including agricultural implements, with" },
+        { kind := .permission, who := "person", what := "operate recreational vehicles solely for recreational purposes", scope := "Natchez Trace Parkway", quote := "Recreational vehicles, including but not limited to" },
+        { kind := .permission, who := "person", what := "use trailers non-commercially for recreational purposes", cond := ["criteria in paragraphs (c)(i)-(iii) are met"], scope := "Natchez Trace Parkway", refs := [⟨UsLaw.Cfr.T36.«s7.43», "c/5/i", some 8⟩, ⟨UsLaw.Cfr.T36.«s7.43», "c/5/ii", some 9⟩, ⟨UsLaw.Cfr.T36.«s7.43», "c/5/iii", some 10⟩], quote := "Trailers are permitted when used non-commercially" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.43», "c/5/i", some 8⟩, rules := [{ kind := .duty, who := "trailer operator", what := "enclose or cover utility trailer not exceeding 5x8", amt := "<= 5 x 8 ft", quote := "Utility type trailers must be enclosed or" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.43», "c/5/ii", some 9⟩, rules := [{ kind := .duty, who := "trailer operator", what := "equip trailer with required lights and signals", quote := "Trailers must be equipped with red taillights" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.43», "c/5/iii", some 10⟩, rules := [{ kind := .duty, who := "driver towing trailer", what := "tow only one trailer; combined length <= 55ft", amt := "<= 1 trailer, <= 55 ft", quote := "Only one trailer of any type may" },
+        { kind := .permission, who := "commercial passenger bus", what := "travel parkway with advance written permission", cond := ["used for touring purposes"], scope := "Natchez Trace Parkway", quote := "Commercial passenger carrying buses, when used for" },
+        { kind := .permission, who := "school bus", what := "travel parkway without written permission", cond := ["transporting for recreational or educational purposes"], scope := "Natchez Trace Parkway", quote := "School buses may travel on the parkway" },
+        { kind := .duty, who := "driver towing vehicle", what := "use rigid tow bar, chains, lights; length <= 55ft", amt := "<= 55 ft", quote := "Such vehicles must be towed with a" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.43», "d", some 13⟩, rules := [{ kind := .prohibition, who := "person", what := "possess open alcoholic beverage container", exc := ["designated picnic, lodging, residence, or camping"], scope := "Natchez Trace Parkway", quote := "possession of beer or any alcoholic beverage" }] }],
+    worded := [some 0, some 2, some 8, some 9, some 10, some 13] }
+
+noncomputable def c_s7_44 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s7.44»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s7.44», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "use motorized vehicles", scope := "Salt Creek Canyon above Peekaboo campsite", quote := "Motorized vehicles are prohibited in Salt Creek" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.44», "b", some 1⟩, rules := [] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s7_45 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s7.45»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s7.45», "a", some 0⟩, rules := [{ kind := .purpose, who := "Superintendent", what := "solicit information necessary to issue permits", quote := "solicit information necessary for the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.45», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "operate vessel other than hand-propelled vessel", scope := "marshes, wetlands, or the glades", quote := "Only hand-propelled vessels may be" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.45», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.45», "c/1", some 3⟩, rules := [{ kind := .definition, who := "Ballyhoo", what := "member of the genus Hemiramphus", quote := "Ballyhoo means a member of the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.45», "c/2", some 4⟩, rules := [{ kind := .definition, who := "Cast net", what := "circular falling net thrown and retrieved by hand", quote := "Cast net means a type of" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.45», "c/3", some 5⟩, rules := [{ kind := .definition, who := "Commercial fishing", what := "taking aquatic life for sale or barter", quote := "Commercial fishing means the activity of" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.45», "c/4", some 6⟩, rules := [{ kind := .definition, who := "Dipnet", what := "hand-held bait device with netting in frame", quote := "Dipnet means a hand-held device for" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.45», "c/5", some 7⟩, rules := [{ kind := .definition, who := "Guide fishing", what := "commercial entity providing fishing services for hire", quote := "Guide fishing means the activity, of" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.45», "c/6", some 8⟩, rules := [{ kind := .definition, who := "Minnow", what := "bait fish of specified families", quote := "Minnow means a fish used for" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.45», "c/7", some 9⟩, rules := [{ kind := .definition, who := "Mojarra or “goats”", what := "member of the family Gerreidae", quote := "Mojarra or “goats” means a member" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.45», "c/8", some 10⟩, rules := [{ kind := .definition, who := "Oyster", what := "mollusk of the suborder Ostraeaccea", quote := "Oyster means a mollusk of the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.45», "c/9", some 11⟩, rules := [{ kind := .definition, who := "Personal watercraft", what := "specified motor-powered vessel ridden primarily on or behind", quote := "Personal watercraft means a vessel powered" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.45», "c/10", some 12⟩, rules := [{ kind := .definition, who := "Pilchard", what := "member of herring family used for bait", quote := "Pilchard means a member of the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.45», "c/11", some 13⟩, rules := [{ kind := .definition, who := "Pinfish", what := "member of genus Lagodon, family Spiradae", quote := "Pinfish means a member of the" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.45», "d/1", some 15⟩, rules := [{ kind := .duty, who := "Superintendent", what := "establish fishing restrictions annually", quote := "Fishing restrictions, based on management objectives" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.45», "d/2", some 16⟩, rules := [{ kind := .power, who := "Superintendent", what := "impose closures, conditions, or restrictions on fishing", refs := [⟨UsLaw.Cfr.T36.«s1.5», "", none⟩, ⟨UsLaw.Cfr.T36.«s1.7», "", none⟩], quote := "The Superintendent may impose closures and" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.45», "d/3", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.45», "d/3/i", some 18⟩, rules := [{ kind := .prohibition, who := "person", what := "fish in specified Royal Palm Visitor Center waters", exc := ["Hole in Donut, Hidden Lake, Pine Island Lake"], scope := "T. 58 S., R. 37 E., sections 10-15", quote := "All waters of T. 58 S.," }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.45», "d/3/ii", some 19⟩, rules := [{ kind := .prohibition, who := "person", what := "fish in Shark Valley Loop Road waters", scope := "specified sections T.54-55 S., R. 36 E.", quote := "All waters in T.54 S., R." }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.45», "d/4", some 20⟩, rules := [{ kind := .prohibition, who := "person", what := "engage in guide fishing without permit", refs := [⟨UsLaw.Cfr.T36.«s1.6», "", none⟩], quote := "Guide fishing without a valid permit" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.45», "d/5", some 21⟩, rules := [{ kind := .prohibition, who := "person", what := "take, possess, or disturb aquatic life", exc := ["taking finfish, shrimp, bait, crabs, oysters"], refs := [⟨UsLaw.Cfr.T36.«s1.5», "", none⟩], quote := "taking, possession, or disturbance of any" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.45», "d/6", some 22⟩, rules := [{ kind := .prohibition, who := "person", what := "fish with gear other than attended hook and line", exc := ["as provided in this section"], quote := "only a closely attended hook and" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.45», "d/6/i", some 23⟩, rules := [{ kind := .prohibition, who := "person", what := "crab with unattended gear or over 5 traps", amt := "5 traps, 100 feet", quote := "Unattended gear or use of more" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.45», "d/6/ii", some 24⟩, rules := [{ kind := .permission, who := "person", what := "take specified bait with hook, dipnet, or cast net", amt := "3 feet, 8 inches", quote := "Shrimp, mullet, and bait fish" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.45», "d/6/iii", some 25⟩, rules := [{ kind := .prohibition, who := "person", what := "drag, trawl, or suspend dipnet or cast net", quote := "dipnet or cast net may not" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.45», "d/7", some 26⟩, rules := [{ kind := .prohibition, who := "person", what := "tag, mark, clip, or disturb caught fish", exc := ["written authorization from Superintendent"], quote := "disturbance to a caught fish, prior" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.45», "d/8", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.45», "d/8/i", some 28⟩, rules := [{ kind := .permission, who := "person", what := "produce up to 4 filets for immediate consumption", amt := "4 filets", scope := "designated campsites or vessels with cooking facilities", quote := "Up to four (4) filets per" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.45», "d/8/ii", some 29⟩, rules := [{ kind := .permission, who := "person", what := "filet fish at designated fish cleaning facilities", quote := "Fish may be fileted while at" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.45», "d/9", some 30⟩, rules := [{ kind := .prohibition, who := "person", what := "transport certain legal State gear or catch through park", exc := ["transiting specified passes and bay along direct route"], quote := "may be transported through the park" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.45», "d/9/i", some 31⟩, rules := [{ kind := .duty, who := "operator of boat", what := "remain in transit through specified passages", exc := ["disabled or unsafe conditions necessitate anchoring"], quote := "must remain in transit unless disabled" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.45», "d/9/ii", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.45», "e/1", some 34⟩, rules := [{ kind := .power, who := "Superintendent", what := "close areas to motorized vessels or restrict horsepower", refs := [⟨UsLaw.Cfr.T36.«s1.5», "", none⟩, ⟨UsLaw.Cfr.T36.«s1.7», "", none⟩], quote := "close an area to all motorized" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.45», "e/2", some 35⟩, rules := [{ kind := .effect, who := "vessel", what := "considered not motorized if motor removed and stored", quote := "is considered to be not motorized" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.45», "e/3", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.45», "e/3/i", some 37⟩, rules := [{ kind := .prohibition, who := "person", what := "operate vessel in specified Shark Valley waters", scope := "specified sections T.54-55 S., R. 36 E.", quote := "T. 54 S., R. 36" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.45», "e/3/ii", some 38⟩, rules := [{ kind := .prohibition, who := "person", what := "operate vessel in specified ponds and lakes", exc := ["Hidden Lake"], scope := "Eco, Mrazek, Royal Palm Ponds, etc.", quote := "Eco Pond, Mrazek Pond, Royal" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.45», "e/4", some 39⟩, rules := [{ kind := .prohibition, who := "person", what := "operate motorized vessel in specified inland waters", scope := "Coot Bay Pond, Nine Mile Pond, etc.", quote := "closed to the use of motorized" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.45», "e/5", some 40⟩, rules := [{ kind := .prohibition, who := "person", what := "operate motorized vessel in specified coastal waters", scope := "Mud, Bear, East Fox Lakes, etc.", quote := "closed to the use of motorized" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.45», "e/6", some 41⟩, rules := [{ kind := .prohibition, who := "person", what := "land on Florida Bay keys or mainland shorelines", exc := ["marked open", "to rescue", "or officially authorized"], scope := "Florida Bay keys, Terrapin Pt to US 1", quote := "no person shall land on keys" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.45», "e/7", some 42⟩, rules := [{ kind := .prohibition, who := "person", what := "operate vessel in West Lake when feeding birds use", quote := "closed to all vessels when they" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.45», "e/8", some 43⟩, rules := [{ kind := .prohibition, who := "person", what := "keep or operate living quarters vessel over 14 days", exc := ["permit issued by Superintendent"], amt := "14 days", quote := "Vessels used as living quarters shall" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.45», "f", some 44⟩, rules := [{ kind := .prohibition, who := "person", what := "violate any provision of § 7.45", refs := [⟨UsLaw.Cfr.T36.«s7.45», "", none⟩], quote := "Violation of any of the provisions" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44] }
+
+noncomputable def c_s7_46 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s7.46»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s7.46», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "engage in extractive uses within Monument", scope := "Virgin Islands Coral Reef National Monument", quote := "All extractive uses are prohibited within" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.46», "a/2", some 2⟩, rules := [{ kind := .effect, who := "submerged cultural resources", what := "protected under ARPA and Abandoned Shipwrecks Act", quote := "All submerged cultural resources are protected" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.46», "b/1", some 4⟩, rules := [{ kind := .power, who := "Superintendent", what := "issue permits for bait fishing or blue runner fishing", scope := "Hurricane Hole; south of St. John", quote := "Superintendent shall issue permits for such" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.46», "b/2", some 5⟩, rules := [{ kind := .permission, who := "person", what := "bait fish with cast net seaward of prop roots", amt := "10 feet", scope := "seaward of mangrove prop roots", quote := "Bait fishing shall be permitted with" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.46», "b/3", some 6⟩, rules := [{ kind := .prohibition, who := "fisherman", what := "take more than 3 gallons baitfish per day", amt := "3 gallons per day", quote := "maximum of three gallons of baitfish" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.46», "b/4", some 7⟩, rules := [{ kind := .duty, who := "person", what := "catch blue runner using hand lines and chum", quote := "Blue runner shall be caught using" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.46», "b/5", some 8⟩, rules := [{ kind := .duty, who := "person", what := "release any fish caught other than blue runner", quote := "Any fish caught other than blue" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.46», "b/6", some 9⟩, rules := [{ kind := .permission, who := "operator of vessel", what := "use designated moorings while catching blue runner", quote := "Vessels involved in the catch of" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.46», "c", some 10⟩, rules := [{ kind := .prohibition, who := "person", what := "dredge, excavate, fill, or deposit related materials", scope := "Virgin Islands Coral Reef National Monument", quote := "No dredging, excavating, or filling" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.46», "d", some 11⟩, rules := [{ kind := .prohibition, who := "person", what := "molest, remove, deface, or tamper with wrecks", exc := ["permitted in writing by NPS official"], quote := "No person shall destroy or molest" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.46», "e/1", some 13⟩, rules := [{ kind := .prohibition, who := "operator of watercraft", what := "strike or cause damage to underwater feature", quote := "strike or otherwise cause damage to" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.46», "e/2", some 14⟩, rules := [{ kind := .duty, who := "operator of watercraft", what := "comply with Coast Guard and Virgin Islands laws", cond := ["carrying passengers for hire"], quote := "carrying passengers, for hire, shall" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.46», "e/3", some 15⟩, rules := [{ kind := .prohibition, who := "person", what := "anchor watercraft", exc := ["emergency situation to protect life and property"], quote := "Anchoring will only be permitted in" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.46», "e/4", some 16⟩, rules := [{ kind := .prohibition, who := "person", what := "anchor outside 48 hours before or after hurricane", when := "48 hours before landfall to 48 hours post-passage", quote := "Anchoring shall only be permitted from" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.46», "e/5", some 17⟩, rules := [{ kind := .prohibition, who := "person", what := "attach lines or ropes to mangroves or vegetation", quote := "No lines or ropes shall be" }] }],
+    worded := [some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s7_47 : Coverage :=
+  { sec := UsLaw.Cfr.T36.«s7.47»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T36.«s7.47», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "enter cave or undeveloped passage without permit", exc := ["guided or supervised by NPS employees"], scope := "Carlsbad Caverns National Park", quote := "no person shall enter any cave" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.47», "a/2", some 2⟩, rules := [{ kind := .power, who := "Superintendent", what := "issue written permits for unescorted cave entry", cond := ["scientific/educational", "demonstrable value", "equipped and experienced"], quote := "Superintendent may issue written permits for" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.47», "a/2/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.47», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s7.47», "a/3", some 5⟩, rules := [{ kind := .prohibition, who := "person", what := "conduct solo exploration or investigation in any cave", scope := "Carlsbad Caverns National Park", quote := "Solo exploration or investigation is not" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def all : List Coverage := [c_s60_10, c_s60_11, c_s60_12, c_s60_13, c_s60_14, c_s60_15, c_s60_2, c_s60_3, c_s60_4, c_s60_5, c_s60_6, c_s60_9, c_s61_1, c_s61_10, c_s61_11, c_s61_2, c_s61_3, c_s61_4, c_s61_5, c_s61_6, c_s61_7, c_s62_1, c_s62_2, c_s62_3, c_s62_4, c_s62_5, c_s62_6, c_s62_7, c_s62_8, c_s62_9, c_s63_1, c_s63_2, c_s63_3, c_s63_4, c_s63_5, c_s63_6, c_s64_1, c_s64_10, c_s64_11, c_s64_12, c_s64_13, c_s64_14, c_s64_15, c_s64_16, c_s64_17, c_s64_18, c_s64_2, c_s64_3, c_s64_4, c_s64_5, c_s64_6, c_s64_7, c_s64_8, c_s64_9, c_s65_1, c_s65_10, c_s65_2, c_s65_3, c_s65_4, c_s65_5, c_s65_6, c_s65_7, c_s65_8, c_s65_9, c_s67_1, c_s67_10, c_s67_11, c_s67_2, c_s67_3, c_s67_4, c_s67_5, c_s67_6, c_s67_7, c_s67_8, c_s67_9, c_s68_1, c_s68_2, c_s68_3, c_s7_10, c_s7_100, c_s7_11, c_s7_12, c_s7_13, c_s7_14, c_s7_15, c_s7_16, c_s7_17, c_s7_18, c_s7_19, c_s7_2, c_s7_20, c_s7_21, c_s7_22, c_s7_23, c_s7_24, c_s7_25, c_s7_26, c_s7_27, c_s7_28, c_s7_29, c_s7_3, c_s7_30, c_s7_31, c_s7_32, c_s7_33, c_s7_34, c_s7_35, c_s7_36, c_s7_37, c_s7_38, c_s7_39, c_s7_4, c_s7_40, c_s7_41, c_s7_42, c_s7_43, c_s7_44, c_s7_45, c_s7_46, c_s7_47]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s1202_60, c_s1202_62, c_s1202_64, c_s1202_66, c_s1202_70, c_s1202_72, c_s1202_74, c_s1202_76, c_s1202_78, c_s1202_8, c_s1202_80, c_s1202_82, c_s1202_84, c_s1202_90, c_s1202_92, c_s1202_94, c_s1206_1, c_s1206_10, c_s1206_11, c_s1206_12, c_s1206_20, c_s1206_22, c_s1206_24, c_s1206_3, c_s1206_30, c_s1206_32, c_s1206_34, c_s1206_4, c_s1206_40, c_s1206_41, c_s1206_42, c_s1206_43, c_s1206_44, c_s1206_45, c_s1206_5, c_s1206_50, c_s1206_52, c_s1206_54, c_s1206_56, c_s1206_58, c_s1206_6, c_s1206_60, c_s1206_62, c_s1206_64, c_s1206_70, c_s1206_72, c_s1206_74, c_s1206_76, c_s1206_8, c_s1206_80, c_s1206_82, c_s1206_84, c_s1206_86, c_s1206_88, c_s1206_90, c_s1208_101, c_s1208_102, c_s1208_103, c_s1208_110, c_s1208_111, c_s1208_130, c_s1208_140, c_s1208_149, c_s1208_150, c_s1208_151, c_s1208_160, c_s1208_170, c_s1211_100, c_s1211_105, c_s1211_110, c_s1211_115, c_s1211_120, c_s1211_125, c_s1211_130, c_s1211_135, c_s1211_140, c_s1211_200, c_s1211_205, c_s1211_210, c_s1211_215, c_s1211_220].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s1211_225, c_s1211_230, c_s1211_235, c_s1211_300, c_s1211_305, c_s1211_310, c_s1211_400, c_s1211_405, c_s1211_410, c_s1211_415, c_s1211_420, c_s1211_425, c_s1211_430, c_s1211_435, c_s1211_440, c_s1211_445, c_s1211_450, c_s1211_455, c_s1211_500, c_s1211_505, c_s1211_510, c_s1211_515, c_s1211_520, c_s1211_525, c_s1211_530, c_s1211_535, c_s1211_540, c_s1211_545, c_s1211_550, c_s1211_600, c_s1211_605, c_s1211_610, c_s1211_615, c_s1211_620, c_s1211_625, c_s1211_630, c_s1211_635, c_s1212_100, c_s1212_105].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s60_10, c_s60_11, c_s60_12, c_s60_13, c_s60_14, c_s60_15, c_s60_2, c_s60_3, c_s60_4, c_s60_5, c_s60_6, c_s60_9, c_s61_1, c_s61_10, c_s61_11, c_s61_2, c_s61_3, c_s61_4, c_s61_5, c_s61_6, c_s61_7, c_s62_1, c_s62_2, c_s62_3, c_s62_4, c_s62_5, c_s62_6, c_s62_7, c_s62_8].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s62_9, c_s63_1, c_s63_2, c_s63_3, c_s63_4, c_s63_5, c_s63_6, c_s64_1, c_s64_10, c_s64_11, c_s64_12, c_s64_13, c_s64_14, c_s64_15, c_s64_16, c_s64_17, c_s64_18, c_s64_2, c_s64_3, c_s64_4, c_s64_5, c_s64_6, c_s64_7, c_s64_8, c_s64_9, c_s65_1, c_s65_10, c_s65_2, c_s65_3, c_s65_4, c_s65_5, c_s65_6, c_s65_7, c_s65_8, c_s65_9, c_s67_1, c_s67_10, c_s67_11, c_s67_2, c_s67_3, c_s67_4].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s67_5, c_s67_6, c_s67_7, c_s67_8, c_s67_9, c_s68_1, c_s68_2, c_s68_3, c_s7_10, c_s7_100, c_s7_11, c_s7_12, c_s7_13, c_s7_14, c_s7_15, c_s7_16, c_s7_17, c_s7_18, c_s7_19, c_s7_2, c_s7_20].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s7_21, c_s7_22, c_s7_23, c_s7_24, c_s7_25, c_s7_26, c_s7_27, c_s7_28, c_s7_29, c_s7_3, c_s7_30, c_s7_31, c_s7_32, c_s7_33, c_s7_34].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok4 : [c_s7_35, c_s7_36, c_s7_37, c_s7_38, c_s7_39, c_s7_4, c_s7_40, c_s7_41, c_s7_42, c_s7_43, c_s7_44, c_s7_45, c_s7_46, c_s7_47].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T36.N21

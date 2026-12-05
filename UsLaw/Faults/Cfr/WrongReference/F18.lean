@@ -1,24 +1,22 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Cfr.T40.S0
-import UsLaw.Cfr.T40.S1
-import UsLaw.Cfr.T40.S42
-import UsLaw.Cfr.T40.S43
-import UsLaw.Cfr.T40.S44
-import UsLaw.Cfr.T40.S45
-import UsLaw.Cfr.T40.S46
-import UsLaw.Cfr.T40.S47
-import UsLaw.Cfr.T40.S48
-import UsLaw.Cfr.T40.S49
-import UsLaw.Cfr.T40.S50
-import UsLaw.Cfr.T40.S51
-import UsLaw.Cfr.T40.S52
-import UsLaw.Cfr.T40.S53
-import UsLaw.Cfr.T40.S54
-import UsLaw.Cfr.T40.S55
-import UsLaw.Cfr.T40.S56
-import UsLaw.Cfr.T40.S57
-import UsLaw.Cfr.T40.S58
-import UsLaw.Cfr.T40.S86
+import UsLaw.Cfr.T40.S10
+import UsLaw.Cfr.T40.S11
+import UsLaw.Cfr.T40.S13
+import UsLaw.Cfr.T40.S14
+import UsLaw.Cfr.T40.S15
+import UsLaw.Cfr.T40.S16
+import UsLaw.Cfr.T40.S17
+import UsLaw.Cfr.T40.S18
+import UsLaw.Cfr.T40.S19
+import UsLaw.Cfr.T40.S20
+import UsLaw.Cfr.T40.S21
+import UsLaw.Cfr.T40.S22
+import UsLaw.Cfr.T40.S4
+import UsLaw.Cfr.T40.S5
+import UsLaw.Cfr.T40.S6
+import UsLaw.Cfr.T40.S7
+import UsLaw.Cfr.T40.S8
+import UsLaw.Cfr.T40.S9
 
 namespace UsLaw.Faults.Cfr.WrongReference.F18
 open UsLaw
@@ -42,7 +40,7 @@ noncomputable def f_0fda5fa539e4 : Fault := { id := "0fda5fa539e4", kind := .wro
 /-- /us/cfr/t40/s141.152/a: Citation "§ 141.153(8)(h)(i)" has an invalid numerical top-level paragraph designation. -/
 noncomputable def f_3713d1f77854 : Fault := { id := "3713d1f77854", kind := .wrongReference, site := ⟨UsLaw.Cfr.T40.«s141.152», "a", some 0⟩, words := "except § 141.153(8)(h)(i)", evidence := .reading "except § 141.153(8)(h)(i)" "Citation \"§ 141.153(8)(h)(i)\" has an invalid numerical top-level paragraph designation.", note := "Citation \"§ 141.153(8)(h)(i)\" has an invalid numerical top-level paragraph designation." }
 /-- /us/cfr/t40/s141.24/f/9: Refers to "paragraph (5) of this section" instead of paragraph (f)(5). -/
-noncomputable def f_e89ae676c63c : Fault := { id := "e89ae676c63c", kind := .wrongReference, site := ⟨UsLaw.Cfr.T40.«s141.24», "f/9", some 20⟩, words := "specified in paragraph (5) of this section.", evidence := .reading "specified in paragraph (5) of this section." "Refers to \"paragraph (5) of this section\" instead of paragraph (f)(5).", note := "Refers to \"paragraph (5) of this section\" instead of paragraph (f)(5)." }
+noncomputable def f_e89ae676c63c : Fault := { id := "e89ae676c63c", kind := .wrongReference, site := ⟨UsLaw.Cfr.T40.«s141.24», "f/9", some 23⟩, words := "specified in paragraph (5) of this section.", evidence := .reading "specified in paragraph (5) of this section." "Refers to \"paragraph (5) of this section\" instead of paragraph (f)(5).", note := "Refers to \"paragraph (5) of this section\" instead of paragraph (f)(5)." }
 /-- /us/cfr/t40/s141.717/a/3: The section has no top-level paragraph (3); the reference omits '(a)' and should cite paragraph (a)(3)(i) or (ii). -/
 noncomputable def f_ad31a7c3e44b : Fault := { id := "ad31a7c3e44b", kind := .wrongReference, site := ⟨UsLaw.Cfr.T40.«s141.717», "a/3", some 3⟩, words := "in paragraph (3)(i) or (ii)", evidence := .reading "in paragraph (3)(i) or (ii)" "The section has no top-level paragraph (3); the reference omits '(a)' and should cite paragraph (a)(3)(i) or (ii).", note := "The section has no top-level paragraph (3); the reference omits '(a)' and should cite paragraph (a)(3)(i) or (ii)." }
 /-- /us/cfr/t40/s141.73: Section 141.73 only has paragraphs (a) through (d); paragraph (e) does not exist. -/
@@ -94,7 +92,7 @@ noncomputable def f_5ae6c58c6803 : Fault := { id := "5ae6c58c6803", kind := .wro
 /-- /us/cfr/t40/s170.311/b/9/iii: Cites § 170.313(b)(9)(ii) instead of § 170.311(b)(9)(ii), which immediately precedes it and sets the request requirements. -/
 noncomputable def f_609ec0dcc011 : Fault := { id := "609ec0dcc011", kind := .wrongReference, site := ⟨UsLaw.Cfr.T40.«s170.311», "b/9/iii", some 51⟩, words := "specified in § 170.313(b)(9)(ii)", evidence := .reading "specified in § 170.313(b)(9)(ii)" "Cites § 170.313(b)(9)(ii) instead of § 170.311(b)(9)(ii), which immediately precedes it and sets the request requirements.", note := "Cites § 170.313(b)(9)(ii) instead of § 170.311(b)(9)(ii), which immediately precedes it and sets the request requirements." }
 /-- /us/cfr/t40/s171.311/e/7: Paragraph (e)(7) cites paragraph (e)(4)(iv), which does not exist because the fourth item in (e)(4) is misnumbered (iii). -/
-noncomputable def f_03e3fe4a7037 : Fault := { id := "03e3fe4a7037", kind := .wrongReference, site := ⟨UsLaw.Cfr.T40.«s171.311», "e/7", some 48⟩, words := "under paragraph (e)(4)(iv) of this section", evidence := .reading "under paragraph (e)(4)(iv) of this section" "Paragraph (e)(7) cites paragraph (e)(4)(iv), which does not exist because the fourth item in (e)(4) is misnumbered (iii).", note := "Paragraph (e)(7) cites paragraph (e)(4)(iv), which does not exist because the fourth item in (e)(4) is misnumbered (iii)." }
+noncomputable def f_03e3fe4a7037 : Fault := { id := "03e3fe4a7037", kind := .wrongReference, site := ⟨UsLaw.Cfr.T40.«s171.311», "e/7", some 49⟩, words := "under paragraph (e)(4)(iv) of this section", evidence := .reading "under paragraph (e)(4)(iv) of this section" "Paragraph (e)(7) cites paragraph (e)(4)(iv), which does not exist because the fourth item in (e)(4) is misnumbered (iii).", note := "Paragraph (e)(7) cites paragraph (e)(4)(iv), which does not exist because the fourth item in (e)(4) is misnumbered (iii)." }
 /-- /us/cfr/t40/s178.27/d: Section 178.27 has no paragraph (a)(3); paragraph (c) describes the written documents referenced. -/
 noncomputable def f_1519a526c4e0 : Fault := { id := "1519a526c4e0", kind := .wrongReference, site := ⟨UsLaw.Cfr.T40.«s178.27», "d", some 3⟩, words := "described in paragraph (a)(3) of this", evidence := .reading "described in paragraph (a)(3) of this" "Section 178.27 has no paragraph (a)(3); paragraph (c) describes the written documents referenced.", note := "Section 178.27 has no paragraph (a)(3); paragraph (c) describes the written documents referenced." }
 /-- /us/cfr/t40/s180.1/e/1: Paragraph (e)(1) refers to a tolerance under "this section", but § 180.1 contains definitions, not tolerances. -/
@@ -115,8 +113,8 @@ noncomputable def f_aff5bc65eca4 : Fault := { id := "aff5bc65eca4", kind := .wro
 noncomputable def f_dab000c856f4 : Fault := { id := "dab000c856f4", kind := .wrongReference, site := ⟨UsLaw.Cfr.T40.«s2.311», "g/4", some 16⟩, words := "are to be used as paragraph (g)(3)", evidence := .reading "are to be used as paragraph (g)(3)" "Paragraph (g)(4) erroneously states § 2.301(g)(4) is to be used as paragraph (g)(3), which is already assigned in (g)(3), instead of (g)(4).", note := "Paragraph (g)(4) erroneously states § 2.301(g)(4) is to be used as paragraph (g)(3), which is already assigned in (g)(3), instead of (g)(4)." }
 /-- /us/cfr/t40/s205.157-2/a/3: Paragraph (a)(2) is reserved, so paragraph (a)(2)(iii) does not exist. -/
 noncomputable def f_7b123f44cf0b : Fault := { id := "7b123f44cf0b", kind := .wrongReference, site := ⟨UsLaw.Cfr.T40.«s205.157-2», "a/3", some 3⟩, words := "notice under paragraph (a)(2)(iii) of this section", evidence := .reading "notice under paragraph (a)(2)(iii) of this section" "Paragraph (a)(2) is reserved, so paragraph (a)(2)(iii) does not exist.", note := "Paragraph (a)(2) is reserved, so paragraph (a)(2)(iii) does not exist." }
-/-- /us/cfr/t40/s205.54-1/i/5: Paragraph (c)(2)(i)(c)(4) does not exist; the intended target is the immediately preceding paragraph (c)(2)(i)(4). -/
-noncomputable def f_75d2afe9f9cc : Fault := { id := "75d2afe9f9cc", kind := .wrongReference, site := ⟨UsLaw.Cfr.T40.«s205.54-1», "i/5", some 37⟩, words := "paragraph (c)(2)(i)(c)(4)", evidence := .reading "paragraph (c)(2)(i)(c)(4)" "Paragraph (c)(2)(i)(c)(4) does not exist; the intended target is the immediately preceding paragraph (c)(2)(i)(4).", note := "Paragraph (c)(2)(i)(c)(4) does not exist; the intended target is the immediately preceding paragraph (c)(2)(i)(4)." }
+/-- /us/cfr/t40/s205.54-1/c/2/i/c/5: Paragraph (c)(2)(i)(c)(4) does not exist; the intended target is the immediately preceding paragraph (c)(2)(i)(4). -/
+noncomputable def f_75d2afe9f9cc : Fault := { id := "75d2afe9f9cc", kind := .wrongReference, site := ⟨UsLaw.Cfr.T40.«s205.54-1», "c/2/i/c/5", some 45⟩, words := "paragraph (c)(2)(i)(c)(4)", evidence := .reading "paragraph (c)(2)(i)(c)(4)" "Paragraph (c)(2)(i)(c)(4) does not exist; the intended target is the immediately preceding paragraph (c)(2)(i)(4).", note := "Paragraph (c)(2)(i)(c)(4) does not exist; the intended target is the immediately preceding paragraph (c)(2)(i)(4)." }
 /-- /us/cfr/t40/s205.54-2/a: Paragraph (a) itself sets out the qualification requirements, so citing 'this section (§ 205.54-2(b))' misidentifies the applicable paragraph. -/
 noncomputable def f_3d8f20758d0b : Fault := { id := "3d8f20758d0b", kind := .wrongReference, site := ⟨UsLaw.Cfr.T40.«s205.54-2», "a", some 0⟩, words := "this section (§ 205.54-2(b))", evidence := .reading "this section (§ 205.54-2(b))" "Paragraph (a) itself sets out the qualification requirements, so citing 'this section (§ 205.54-2(b))' misidentifies the applicable paragraph.", note := "Paragraph (a) itself sets out the qualification requirements, so citing 'this section (§ 205.54-2(b))' misidentifies the applicable paragraph." }
 /-- /us/cfr/t40/s205.54-2/a/1: There is no 'section (2)'; the intended reference is paragraph (a)(2) of this section. -/
@@ -158,11 +156,11 @@ noncomputable def f_c46b23550dd6 : Fault := { id := "c46b23550dd6", kind := .wro
 /-- /us/cfr/t40/s261.4/a/25/ix: Section 261.4 has no top-level paragraph (iii); it clearly intends paragraph (a)(25)(iii). -/
 noncomputable def f_0951e3c78ade : Fault := { id := "0951e3c78ade", kind := .wrongReference, site := ⟨UsLaw.Cfr.T40.«s261.4», "a/25/ix", some 159⟩, words := "in accordance with paragraph (iii) of this section", evidence := .reading "in accordance with paragraph (iii) of this section" "Section 261.4 has no top-level paragraph (iii); it clearly intends paragraph (a)(25)(iii).", note := "Section 261.4 has no top-level paragraph (iii); it clearly intends paragraph (a)(25)(iii)." }
 /-- /us/cfr/t40/s262.83/c/4/v: Paragraph (d)(2)(xvii) covers optional electronic exchange transmittal; receipt certification by sending the movement document is in (d)(2)(xv). -/
-noncomputable def f_952133adf9a7 : Fault := { id := "952133adf9a7", kind := .wrongReference, site := ⟨UsLaw.Cfr.T40.«s262.83», "c/4/v", some 55⟩, words := "per paragraph (d)(2)(xvii) of this section", evidence := .reading "per paragraph (d)(2)(xvii) of this section" "Paragraph (d)(2)(xvii) covers optional electronic exchange transmittal; receipt certification by sending the movement document is in (d)(2)(xv).", note := "Paragraph (d)(2)(xvii) covers optional electronic exchange transmittal; receipt certification by sending the movement document is in (d)(2)(xv)." }
+noncomputable def f_952133adf9a7 : Fault := { id := "952133adf9a7", kind := .wrongReference, site := ⟨UsLaw.Cfr.T40.«s262.83», "c/4/v", some 63⟩, words := "per paragraph (d)(2)(xvii) of this section", evidence := .reading "per paragraph (d)(2)(xvii) of this section" "Paragraph (d)(2)(xvii) covers optional electronic exchange transmittal; receipt certification by sending the movement document is in (d)(2)(xv).", note := "Paragraph (d)(2)(xvii) covers optional electronic exchange transmittal; receipt certification by sending the movement document is in (d)(2)(xv)." }
 /-- /us/cfr/t40/s262.83/d/2: Paragraph (d)(2) lists items (i) through (xvii), omitting (xvi) and (xvii) from the stated range. -/
-noncomputable def f_909e04d1fff3 : Fault := { id := "909e04d1fff3", kind := .wrongReference, site := ⟨UsLaw.Cfr.T40.«s262.83», "d/2", some 60⟩, words := "following paragraphs (d)(2)(i) through (xv) of this section", evidence := .reading "following paragraphs (d)(2)(i) through (xv) of this section" "Paragraph (d)(2) lists items (i) through (xvii), omitting (xvi) and (xvii) from the stated range.", note := "Paragraph (d)(2) lists items (i) through (xvii), omitting (xvi) and (xvii) from the stated range." }
+noncomputable def f_909e04d1fff3 : Fault := { id := "909e04d1fff3", kind := .wrongReference, site := ⟨UsLaw.Cfr.T40.«s262.83», "d/2", some 68⟩, words := "following paragraphs (d)(2)(i) through (xv) of this section", evidence := .reading "following paragraphs (d)(2)(i) through (xv) of this section" "Paragraph (d)(2) lists items (i) through (xvii), omitting (xvi) and (xvii) from the stated range.", note := "Paragraph (d)(2) lists items (i) through (xvii), omitting (xvi) and (xvii) from the stated range." }
 /-- /us/cfr/t40/s262.83/f/3/iii: The transmittals by the transporter or foreign receiving facility to the exporter or EPA are set out in (f)(3)(i), not paragraph (i). -/
-noncomputable def f_be5f77501a09 : Fault := { id := "be5f77501a09", kind := .wrongReference, site := ⟨UsLaw.Cfr.T40.«s262.83», "f/3/iii", some 91⟩, words := "under paragraph (i) of this section", evidence := .reading "under paragraph (i) of this section" "The transmittals by the transporter or foreign receiving facility to the exporter or EPA are set out in (f)(3)(i), not paragraph (i).", note := "The transmittals by the transporter or foreign receiving facility to the exporter or EPA are set out in (f)(3)(i), not paragraph (i)." }
+noncomputable def f_be5f77501a09 : Fault := { id := "be5f77501a09", kind := .wrongReference, site := ⟨UsLaw.Cfr.T40.«s262.83», "f/3/iii", some 99⟩, words := "under paragraph (i) of this section", evidence := .reading "under paragraph (i) of this section" "The transmittals by the transporter or foreign receiving facility to the exporter or EPA are set out in (f)(3)(i), not paragraph (i).", note := "The transmittals by the transporter or foreign receiving facility to the exporter or EPA are set out in (f)(3)(i), not paragraph (i)." }
 /-- /us/cfr/t40/s262.84/f/4/iii: Paragraph (f)(4)(iii) cites 'paragraph (i) of this section' instead of paragraph (f)(4)(i), which governs the transporter or receiving facility transmittals. -/
 noncomputable def f_c2b5e0dcd951 : Fault := { id := "c2b5e0dcd951", kind := .wrongReference, site := ⟨UsLaw.Cfr.T40.«s262.84», "f/4/iii", some 67⟩, words := "under paragraph (i) of this section", evidence := .reading "under paragraph (i) of this section" "Paragraph (f)(4)(iii) cites 'paragraph (i) of this section' instead of paragraph (f)(4)(i), which governs the transporter or receiving facility transmittals.", note := "Paragraph (f)(4)(iii) cites 'paragraph (i) of this section' instead of paragraph (f)(4)(i), which governs the transporter or receiving facility transmittals." }
 /-- /us/cfr/t40/s264.1080/f/2/ii/D/6: Cites (f)(2)(iii)(D) (closed-vent system records) instead of (f)(2)(ii)(D) for the start-up, shutdown, and malfunction plan. -/
@@ -194,7 +192,7 @@ noncomputable def f_ff77b3528d11 : Fault := { id := "ff77b3528d11", kind := .wro
 /-- /us/cfr/t40/s265.340/b/2: Part 265 interim status rule cites § 264.351 instead of § 265.351, which paragraph (c) correctly cites for closure. -/
 noncomputable def f_37eb57733d7f : Fault := { id := "37eb57733d7f", kind := .wrongReference, site := ⟨UsLaw.Cfr.T40.«s265.340», "b/2", some 3⟩, words := "closure requirements of § 264.351", evidence := .reading "closure requirements of § 264.351" "Part 265 interim status rule cites § 264.351 instead of § 265.351, which paragraph (c) correctly cites for closure.", note := "Part 265 interim status rule cites § 264.351 instead of § 265.351, which paragraph (c) correctly cites for closure." }
 /-- /us/cfr/t40/s267.147/g/1: Paragraph (f) ends at (f)(2)(vi) before (g)(1); no paragraph (f)(3) exists in the section. -/
-noncomputable def f_0ddbf8614146 : Fault := { id := "0ddbf8614146", kind := .wrongReference, site := ⟨UsLaw.Cfr.T40.«s267.147», "g/1", some 34⟩, words := "paragraphs (f)(1) through (f)(3) of this section", evidence := .reading "paragraphs (f)(1) through (f)(3) of this section" "Paragraph (f) ends at (f)(2)(vi) before (g)(1); no paragraph (f)(3) exists in the section.", note := "Paragraph (f) ends at (f)(2)(vi) before (g)(1); no paragraph (f)(3) exists in the section." }
+noncomputable def f_0ddbf8614146 : Fault := { id := "0ddbf8614146", kind := .wrongReference, site := ⟨UsLaw.Cfr.T40.«s267.147», "g/1", some 36⟩, words := "paragraphs (f)(1) through (f)(3) of this section", evidence := .reading "paragraphs (f)(1) through (f)(3) of this section" "Paragraph (f) ends at (f)(2)(vi) before (g)(1); no paragraph (f)(3) exists in the section.", note := "Paragraph (f) ends at (f)(2)(vi) before (g)(1); no paragraph (f)(3) exists in the section." }
 /-- /us/cfr/t40/s268.6/k: Paragraph (k) cites approval under paragraph (g), but paragraph (g) only sets out the petitioner's certification statement. -/
 noncomputable def f_9f14817d7740 : Fault := { id := "9f14817d7740", kind := .wrongReference, site := ⟨UsLaw.Cfr.T40.«s268.6», "k", some 42⟩, words := "provided under paragraph (g) of this section", evidence := .reading "provided under paragraph (g) of this section" "Paragraph (k) cites approval under paragraph (g), but paragraph (g) only sets out the petitioner's certification statement.", note := "Paragraph (k) cites approval under paragraph (g), but paragraph (g) only sets out the petitioner's certification statement." }
 /-- /us/cfr/t40/s270.280/a/2: 40 CFR part 277 does not exist; '277.315' is a typo for '270.315' in the standardized permit subpart. -/
@@ -219,8 +217,8 @@ noncomputable def f_8e5249e91ebd : Fault := { id := "8e5249e91ebd", kind := .wro
 noncomputable def f_37737c6ffaaf : Fault := { id := "37737c6ffaaf", kind := .wrongReference, site := ⟨UsLaw.Cfr.T40.«s280.111», "a", some 0⟩, words := "this subpart under § 208.113", evidence := .reading "this subpart under § 208.113" "Transposes digits in '§ 208.113' when referring to release from requirements of this subpart (Part 280, § 280.113).", note := "Transposes digits in '§ 208.113' when referring to release from requirements of this subpart (Part 280, § 280.113)." }
 /-- /us/cfr/t40/s280.40/a/3: Paragraphs (a)(1) and (2) are not the two options in (a)(3) (manufacturer's instructions and codes of practice). -/
 noncomputable def f_a5654154bc05 : Fault := { id := "a5654154bc05", kind := .wrongReference, site := ⟨UsLaw.Cfr.T40.«s280.40», "a/3", some 3⟩, words := "paragraphs (a)(1) and (2) of this section", evidence := .reading "paragraphs (a)(1) and (2) of this section" "Paragraphs (a)(1) and (2) are not the two options in (a)(3) (manufacturer's instructions and codes of practice).", note := "Paragraphs (a)(1) and (2) are not the two options in (a)(3) (manufacturer's instructions and codes of practice)." }
-/-- /us/cfr/t40/s282.56/ii/A/1: Cites Section 22a-177a under Connecticut General Statutes Title 4; the Title 4 contested-cases provision is Section 4-177a. -/
-noncomputable def f_7295d608a5a6 : Fault := { id := "7295d608a5a6", kind := .wrongReference, site := ⟨UsLaw.Cfr.T40.«s282.56», "ii/A/1", some 9⟩, words := "Section 22a-177a. Contested cases. Party Intervenor", evidence := .reading "Section 22a-177a. Contested cases. Party Intervenor" "Cites Section 22a-177a under Connecticut General Statutes Title 4; the Title 4 contested-cases provision is Section 4-177a.", note := "Cites Section 22a-177a under Connecticut General Statutes Title 4; the Title 4 contested-cases provision is Section 4-177a." }
+/-- /us/cfr/t40/s282.56/d/1/ii/A/1: Cites Section 22a-177a under Connecticut General Statutes Title 4; the Title 4 contested-cases provision is Section 4-177a. -/
+noncomputable def f_7295d608a5a6 : Fault := { id := "7295d608a5a6", kind := .wrongReference, site := ⟨UsLaw.Cfr.T40.«s282.56», "d/1/ii/A/1", some 10⟩, words := "Section 22a-177a. Contested cases. Party Intervenor", evidence := .reading "Section 22a-177a. Contested cases. Party Intervenor" "Cites Section 22a-177a under Connecticut General Statutes Title 4; the Title 4 contested-cases provision is Section 4-177a.", note := "Cites Section 22a-177a under Connecticut General Statutes Title 4; the Title 4 contested-cases provision is Section 4-177a." }
 /-- /us/cfr/t40/s307.14/3: The Solid Waste Disposal Act is codified at 42 U.S.C. 6901 et seq., not 42 U.S.C. 6801 et seq. -/
 noncomputable def f_b95a05ad5ff2 : Fault := { id := "b95a05ad5ff2", kind := .wrongReference, site := ⟨UsLaw.Cfr.T40.«s307.14», "3", some 2⟩, words := "Solid Waste Disposal Act (42 U.S.C. 6801 et seq.)", evidence := .reading "Solid Waste Disposal Act (42 U.S.C. 6801 et seq.)" "The Solid Waste Disposal Act is codified at 42 U.S.C. 6901 et seq., not 42 U.S.C. 6801 et seq.", note := "The Solid Waste Disposal Act is codified at 42 U.S.C. 6901 et seq., not 42 U.S.C. 6801 et seq." }
 

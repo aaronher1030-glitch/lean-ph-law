@@ -1,2306 +1,1583 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Cfr.T14.S10
-import UsLaw.Cfr.T14.S12
-import UsLaw.Cfr.T14.S9
-import UsLaw.Cfr.T21.S25
-import UsLaw.Cfr.T49.S30
-import UsLaw.Usc.T18.S0
-import UsLaw.Usc.T18.S1
-import UsLaw.Usc.T31.S1
-import UsLaw.Usc.T33.S6
+import UsLaw.Cfr.T29.S5
+import UsLaw.Cfr.T33.S0
+import UsLaw.Cfr.T33.S6
+import UsLaw.Cfr.T49.S0
+import UsLaw.Cfr.T49.S15
+import UsLaw.Cfr.T49.S3
+import UsLaw.Cfr.T49.S4
+import UsLaw.Cfr.T49.S5
+import UsLaw.Usc.T10.S10
+import UsLaw.Usc.T15.S6
+import UsLaw.Usc.T33.S0
+import UsLaw.Usc.T39.S0
+import UsLaw.Usc.T46.S2
 import UsLaw.Usc.T46.S3
 import UsLaw.Usc.T49.S0
-import UsLaw.Usc.T49.S1
 import UsLaw.Usc.T49.S2
 import UsLaw.Usc.T49.S3
 import UsLaw.Usc.T5.S0
-import UsLaw.Usc.T6.S1
+import UsLaw.Usc.T5.S1
+import UsLaw.Usc.T6.S0
+import UsLaw.Usc.T7.S9
+import UsLaw.Usc.T8.S0
 
 namespace UsLaw.Rules.Cfr.T49.N58
 open UsLaw
 
-noncomputable def c_s1511_11 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1511.11»,
+noncomputable def c_s1280_7 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1280.7»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1511.11», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1511.11», "a/1", some 1⟩, rules := [{ kind := .duty, who := "air carrier and foreign air carrier", what := "permit audit of books to verify screening cost submissions", refs := [⟨UsLaw.Usc.T49.«s44940», "a/2/B", some 13⟩], quote := "allow any authorized representative of the Administrator" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1511.11», "a/2", some 2⟩, rules := [{ kind := .duty, who := "air carrier and foreign air carrier", what := "permit audit of books to verify fee remittances", quote := "Aviation Security Infrastructure Fees were remitted consistent" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s1511_13 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1511.13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1511.13», "a", some 0⟩, rules := [{ kind := .penalty, who := "party", what := "fine or imprisonment under 18 U.S.C. 1001 for willful falsification", refs := [⟨UsLaw.Usc.T18.«s1001», "", none⟩, ⟨UsLaw.Cfr.T49.«s1511.5», "", none⟩], quote := "willful falsification by any party, directly or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1511.13», "b", some 1⟩, rules := [{ kind := .effect, who := "air carrier and foreign air carrier", what := "noncompliance creates claim collectible under 31 U.S.C. ch. 37", refs := [⟨UsLaw.Usc.T49.«s44940», "", none⟩], quote := "result in a claim due the United" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1511_15 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1511.15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1511.15», "", none⟩, rules := [{ kind := .exemption, who := "air carrier and foreign air carrier", what := "no further fee obligations incurred beginning September 30, 2014", when := "beginning 11:59 p.m. EDT September 30, 2014", refs := [⟨UsLaw.Cfr.T49.«s1511.5», "", none⟩, ⟨UsLaw.Cfr.T49.«s1511.7», "", none⟩], quote := "will not incur any further obligations to" },
-        { kind := .duty, who := "air carrier and foreign air carrier", what := "pay unremitted fees incurred before September 30, 2014 by October 31, 2014", when := "by October 31, 2014", quote := "unremitted Aviation Security Infrastructure Fees incurred" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s1280.7», "", none⟩, rules := [{ kind := .duty, who := "Surface Transportation Board", what := "advise cleared employees of part 1280 procedures", quote := "All employees who have been granted a" },
+        { kind := .duty, who := "cleared employees", what := "review Executive Order 12356 and ISOO directives", quote := "They shall also be required to review" }] }],
     worded := [none] }
 
-noncomputable def c_s1511_3 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1511.3»,
+noncomputable def c_s1280_8 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1280.8»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1511.3», "", none⟩, rules := [{ kind := .definition, who := "Administrator", what := "Administrator of TSA or designee", quote := "Administrator means the Administrator of the" },
-        { kind := .definition, who := "Air transportation", what := "carriage of persons or property by passenger aircraft for compensation", quote := "Air transportation means the carriage by passenger" },
-        { kind := .definition, who := "Aircraft", what := "device used or intended for flight in air", quote := "Aircraft means a device that is used" },
-        { kind := .definition, who := "Fiscal year", what := "federal fiscal year beginning October 1 and ending September 30", quote := "Fiscal year means the fiscal year for" },
-        { kind := .definition, who := "Foreign air transportation", what := "air transportation between US place and place outside US", quote := "Foreign air transportation means air transportation between" },
-        { kind := .definition, who := "Interstate air transportation", what := "air transportation within the United States", quote := "Interstate air transportation means air transportation within" },
-        { kind := .definition, who := "Intrastate air transportation", what := "air transportation wholly within the same State", quote := "Intrastate air transportation means air transportation wholly" },
-        { kind := .definition, who := "Passenger aircraft", what := "aircraft used to transport passengers in air transportation", quote := "Passenger aircraft means an aircraft that is" },
-        { kind := .definition, who := "Property", what := "transported articles excluding property under Known Shipper Program", quote := "Property means mail, cargo, carry-on and" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s1280.8», "", none⟩, rules := [{ kind := .duty, who := "Emergency Coordinator", what := "coordinate mandatory review requests with issuing Department or Agency", quote := "any requests made for mandatory review shall" }] }],
     worded := [none] }
 
-noncomputable def c_s1511_5 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1511.5»,
+noncomputable def c_s130_1 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s130.1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1511.5», "a", some 0⟩, rules := [{ kind := .effect, who := "carrier and foreign air carrier", what := "Aviation Security Infrastructure Fee imposed beginning February 18, 2002", when := "effective February 18, 2002", quote := "Aviation Security Infrastructure Fee will be imposed" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1511.5», "b", some 1⟩, rules := [{ kind := .effect, who := "Administrator", what := "annual fee aggregate limited to CY 2000 screening amounts paid", quote := "amount of the Aviation Security Infrastructure Fee" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1511.5», "c", some 2⟩, rules := [{ kind := .effect, who := "carrier and foreign air carrier", what := "FY 2002-2004 fee limited to carrier's CY 2000 screening costs", quote := "For fiscal years 2002, 2003 and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1511.5», "d", some 3⟩, rules := [{ kind := .duty, who := "carrier and foreign air carrier", what := "submit Appendix A CY 2000 costs form by May 18, 2002", when := "by May 18, 2002", quote := "must fully complete the form set forth" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1511.5», "e", some 4⟩, rules := [{ kind := .duty, who := "successor entity", what := "include predecessor CY 2000 screening costs in Appendix A form", refs := [⟨UsLaw.Cfr.T49.«s1511.5», "d", some 3⟩], quote := "successor entity must include those screening costs" },
-        { kind := .duty, who := "carrier and foreign air carrier", what := "submit Appendix A form despite no longer providing air transportation", refs := [⟨UsLaw.Cfr.T49.«s1511.5», "d", some 3⟩], quote := "no longer providing air transportation must also" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1511.5», "f", some 5⟩, rules := [{ kind := .effect, who := "Administrator", what := "submitted screening information classified as Sensitive Security Information", refs := [⟨UsLaw.Usc.T49.«s44940», "a/2/B", some 13⟩, ⟨UsLaw.Usc.T49.«s40119», "b", some 12⟩], quote := "information submitted pursuant to this part and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1511.5», "g", some 6⟩, rules := [{ kind := .power, who := "Administrator", what := "redetermine fee for FY 2005 and beyond based on market share", refs := [⟨UsLaw.Cfr.T49.«s1511.5», "c", some 2⟩], quote := "redetermined for fiscal years 2005 and" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s1511_7 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1511.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1511.7», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1511.7», "a/1", some 1⟩, rules := [{ kind := .duty, who := "air carrier and foreign air carrier", what := "remit 3.273 percent of Appendix A amount by May 31, 2002", when := "by May 31, 2002", amt := "3.273% of Appendix A", quote := "3.273 percent of the total amount" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1511.7», "a/2", some 2⟩, rules := [{ kind := .duty, who := "air carrier and foreign air carrier", what := "remit 16.666 percent of Appendix A amount by May 31, 2002", when := "by May 31, 2002", amt := "16.666% of Appendix A", quote := "16.666 percent of the total amount" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1511.7», "b", some 3⟩, rules := [{ kind := .duty, who := "air carrier and foreign air carrier", what := "remit 8.333 percent monthly from June 2002 through September 2004", when := "monthly through September 2004", amt := "8.333% of Appendix A", quote := "remit to TSA 8.333 percent of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1511.7», "c", some 4⟩, rules := [{ kind := .duty, who := "air carrier and foreign air carrier", what := "remit 8.333 percent monthly following September 2004 as redetermined", when := "monthly following September 2004", refs := [⟨UsLaw.Cfr.T49.«s1511.5», "g", some 6⟩], quote := "remit to TSA 8.333 percent of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1511.7», "d", some 5⟩, rules := [{ kind := .effect, who := "air carrier and foreign air carrier", what := "fees payable to TSA in US currency drawn on US bank", quote := "payable to the “Transportation Security Administration”" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1511.7», "d/1", some 6⟩, rules := [{ kind := .duty, who := "air carrier and foreign air carrier", what := "remit fees of $1,000 or more by electronic funds transfer", cond := ["fees of $1,000 or more"], amt := ">= $1,000", quote := "Fees of $1,000 or more must" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1511.7», "d/2", some 7⟩, rules := [{ kind := .permission, who := "air carrier and foreign air carrier", what := "remit fees under $1,000 by EFT, check, money order, or draft", cond := ["fees under $1,000"], amt := "< $1,000", quote := "Fees under $1,000 may be remitted" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1511.7», "e", some 8⟩, rules := [{ kind := .duty, who := "air carrier and foreign air carrier", what := "pay bank processing charges assessed on US government", cond := ["charges assessed on U.S. government"], quote := "responsible for paying any bank processing charges" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s1515_1 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1515.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "applicants", what := "part applies to appeals of Initial Determination of Threat Assessment", refs := [⟨UsLaw.Cfr.T49.«s1515.1», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s1515.1», "a/2", some 2⟩], quote := "This part applies to applicants who" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.1», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.1», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.1», "b", some 3⟩, rules := [{ kind := .purpose, who := "applicants", what := "part applies to waiver requests for HME or TWIC", quote := "This part applies to applicants for" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s1515_11 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1515.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.11», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.11», "a/1", some 1⟩, rules := [{ kind := .effect, who := "applicant", what := "apply section to waiver denial review", refs := [⟨UsLaw.Cfr.T49.«s1515.7», "", none⟩], quote := "seeks review of a decision by" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.11», "a/2", some 2⟩, rules := [{ kind := .effect, who := "applicant", what := "apply section to HME or TWIC Final Determination", refs := [⟨UsLaw.Cfr.T49.«s1515.9», "", none⟩], quote := "applicant for an HME or a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.11», "a/3", some 3⟩, rules := [{ kind := .effect, who := "applicant", what := "apply section to air cargo Final Determination", refs := [⟨UsLaw.Cfr.T49.«s1515.9», "", none⟩], quote := "individual engaged in air cargo operations" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.11», "b", some 4⟩, rules := [{ kind := .right, who := "applicant", what := "request ALJ review", when := "within 30 days of service", quote := "applicant may request a review" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.11», "b/1", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "state issues and include supporting documents in request", refs := [⟨UsLaw.Cfr.T49.«s1515.11», "b/1/i", some 6⟩, ⟨UsLaw.Cfr.T49.«s1515.11», "b/1/ii", some 7⟩], quote := "request for review must clearly state" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.11», "b/1/i", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "include waiver materials; bar new evidence before ALJ", scope := "waiver denial review", refs := [⟨UsLaw.Cfr.T49.«s1515.7», "", none⟩], quote := "In the case of a review" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.11», "b/1/ii", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "include threat assessment materials; bar new evidence", scope := "threat assessment review", refs := [⟨UsLaw.Cfr.T49.«s1515.9», "", none⟩], quote := "In the case of a review" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.11», "b/2", some 8⟩, rules := [{ kind := .permission, who := "applicant", what := "request in-person hearing before ALJ", quote := "request for an in-person hearing before" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.11», "b/3", some 9⟩, rules := [{ kind := .duty, who := "applicant", what := "file request for review with ALJ Docketing Center", quote := "applicant must file the request for" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.11», "c", some 10⟩, rules := [{ kind := .power, who := "ALJ", what := "grant extension of time limits for good cause", quote := "ALJ may grant an extension of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.11», "d", some 11⟩, rules := [{ kind := .power, who := "ALJ", what := "exercise adjudicative and hearing authorities", refs := [⟨UsLaw.Cfr.T49.«s1515.11», "d/1", some 12⟩, ⟨UsLaw.Cfr.T49.«s1515.11», "d/2", some 13⟩, ⟨UsLaw.Cfr.T49.«s1515.11», "d/3", some 16⟩, ⟨UsLaw.Cfr.T49.«s1515.11», "d/4", some 17⟩, ⟨UsLaw.Cfr.T49.«s1515.11», "d/5", some 18⟩, ⟨UsLaw.Cfr.T49.«s1515.11», "d/6", some 19⟩, ⟨UsLaw.Cfr.T49.«s1515.11», "d/7", some 20⟩], quote := "Duties of the Administrative Law Judge" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.11», "d/1", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.11», "d/2", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.11», "d/2/i", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.11», "d/2/ii", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.11», "d/3", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.11», "d/4", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.11», "d/5", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.11», "d/6", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.11», "d/7", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.11», "e", some 21⟩, rules := [{ kind := .procedure, who := "ALJ", what := "begin hearing within 60 days of request receipt", exc := ["good cause shown"], when := "within 60 days of receipt", quote := "it will begin within 60 calendar" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.11», "e/1", some 22⟩, rules := [{ kind := .duty, who := "TSA", what := "provide unclassified summary of classified evidence upon request", cond := ["applicable and upon request"], quote := "TSA will provide to the applicant" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.11», "e/1/i", some 23⟩, rules := [{ kind := .prohibition, who := "TSA", what := "disclose classified information to applicant or counsel", refs := [⟨UsLaw.Cfr.T49.«s1515.11», "e/1/i", some 23⟩], quote := "TSA will not disclose to the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.11», "e/1/ii", some 24⟩, rules := [{ kind := .right, who := "TSA", what := "withhold non-warranted or protected information", quote := "TSA reserves the right not to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.11», "e/2", some 25⟩, rules := [{ kind := .right, who := "applicant", what := "present testimony and evidence as permitted by ALJ", quote := "applicant may present the case by" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.11», "e/3", some 26⟩, rules := [{ kind := .duty, who := "ALJ", what := "review classified information ex parte and in camera", quote := "ALJ will review any classified information" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.11», "e/4", some 27⟩, rules := [{ kind := .effect, who := "standard of proof", what := "substantial evidence on the record", quote := "standard of proof is substantial evidence" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.11», "e/5", some 28⟩, rules := [{ kind := .permission, who := "parties", what := "submit proposed findings of fact and conclusions", quote := "parties may submit proposed findings of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.11», "e/6", some 29⟩, rules := [{ kind := .power, who := "ALJ", what := "issue default judgment", cond := ["applicant fails to appear"], quote := "ALJ may issue a default judgment" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.11», "e/7", some 30⟩, rules := [{ kind := .duty, who := "ALJ", what := "make verbatim hearing transcript", quote := "verbatim transcript will be made of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.11», "e/8", some 31⟩, rules := [{ kind := .procedure, who := "hearing", what := "hold at TSA Headquarters or alternate location", quote := "hearing will be held at TSA's" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.11», "f/1", some 33⟩, rules := [{ kind := .effect, who := "record", what := "close once certified transcript and materials submitted", quote := "record is closed once the certified" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.11», "f/2", some 34⟩, rules := [{ kind := .duty, who := "ALJ", what := "issue unclassified written decision to applicant", when := "within 30 days from close", quote := "ALJ issues an unclassified written decision" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.11», "f/3", some 35⟩, rules := [{ kind := .right, who := "party", what := "appeal ALJ decision to TSA Final Decision Maker", refs := [⟨UsLaw.Cfr.T49.«s1515.11», "g/1", some 44⟩], quote := "ALJ's decision may be appealed by" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.11», "f/3/i", some 36⟩, rules := [{ kind := .duty, who := "TSA", what := "issue Final Order Denying a Waiver to applicant", cond := ["ALJ upholds waiver denial"], exc := ["appealed to Final Decision Maker"], quote := "TSA will issue a Final Order" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.11», "f/3/ii", some 37⟩, rules := [{ kind := .duty, who := "TSA", what := "issue Final Order granting waiver to applicant", cond := ["ALJ reverses waiver denial"], exc := ["appealed to Final Decision Maker"], refs := [⟨UsLaw.Cfr.T49.«s1515.11», "f/3/ii/A", some 38⟩, ⟨UsLaw.Cfr.T49.«s1515.11», "f/3/ii/B", some 39⟩, ⟨UsLaw.Cfr.T49.«s1515.11», "f/3/ii/C", some 40⟩], quote := "TSA will issue a Final Order" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.11», "f/3/ii/A", some 38⟩, rules := [{ kind := .duty, who := "TSA", what := "send Determination of No Security Threat to State", cond := ["ALJ reverses HME waiver denial"], scope := "HME", quote := "send a Determination of No Security" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.11», "f/3/ii/B", some 39⟩, rules := [{ kind := .duty, who := "TSA", what := "send Determination of No Security Threat to Coast Guard", cond := ["ALJ reverses TWIC waiver denial"], scope := "TWIC", quote := "send a Determination of No Security" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.11», "f/3/ii/C", some 40⟩, rules := [{ kind := .duty, who := "TSA", what := "send Determination of No Security Threat to operator", cond := ["ALJ reverses waiver denial"], scope := "air cargo worker", quote := "send a Determination of No Security" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.11», "f/3/iii", some 41⟩, rules := [{ kind := .duty, who := "TSA", what := "issue Final Order of Threat Assessment to applicant", cond := ["ALJ determines applicant poses threat"], exc := ["appealed to Final Decision Maker"], refs := [⟨UsLaw.Cfr.T49.«s1515.9», "", none⟩], quote := "TSA will issue a Final Order" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.11», "f/3/iv", some 42⟩, rules := [{ kind := .duty, who := "TSA", what := "issue Withdrawal of Final Determination", cond := ["ALJ determines applicant poses no threat"], exc := ["appealed to Final Decision Maker"], refs := [⟨UsLaw.Cfr.T49.«s1515.9», "", none⟩], quote := "TSA will issue a Withdrawal of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.11», "g/1", some 44⟩, rules := [{ kind := .right, who := "party", what := "request review by TSA Final Decision Maker", when := "within 30 days after service", refs := [⟨UsLaw.Cfr.T49.«s1515.11», "g/1/i", some 45⟩, ⟨UsLaw.Cfr.T49.«s1515.11», "g/1/ii", some 46⟩], quote := "Either party may request that the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.11», "g/1/i", some 45⟩, rules := [{ kind := .duty, who := "party", what := "submit request in writing on substantial evidence grounds", quote := "request must be in writing, served" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.11», "g/1/ii", some 46⟩, rules := [{ kind := .right, who := "party", what := "file response to review request", when := "within 30 days after receipt", quote := "other party may file a response" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.11», "g/2", some 47⟩, rules := [{ kind := .duty, who := "ALJ", what := "provide certified transcript and record materials", quote := "ALJ will provide the TSA Final" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.11», "g/3", some 48⟩, rules := [{ kind := .duty, who := "TSA Final Decision Maker", what := "issue unclassified decision to parties", when := "within 60 days after request", refs := [⟨UsLaw.Cfr.T49.«s1515.11», "g/3/i", some 49⟩, ⟨UsLaw.Cfr.T49.«s1515.11», "g/3/ii", some 50⟩, ⟨UsLaw.Cfr.T49.«s1515.11», "g/3/iii", some 54⟩, ⟨UsLaw.Cfr.T49.«s1515.11», "g/3/iv", some 55⟩], quote := "TSA Final Decision Maker issues an" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.11», "g/3/i", some 49⟩, rules := [{ kind := .duty, who := "TSA", what := "issue Final Order Denying a Waiver to applicant", cond := ["Final Decision Maker upholds waiver denial"], quote := "TSA issues a Final Order Denying" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.11», "g/3/ii", some 50⟩, rules := [{ kind := .duty, who := "TSA", what := "grant waiver", cond := ["Final Decision Maker reverses waiver denial"], refs := [⟨UsLaw.Cfr.T49.«s1515.11», "g/3/ii/A", some 51⟩, ⟨UsLaw.Cfr.T49.«s1515.11», "g/3/ii/B", some 52⟩, ⟨UsLaw.Cfr.T49.«s1515.11», "g/3/ii/C", some 53⟩], quote := "TSA will grant the waiver; and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.11», "g/3/ii/A", some 51⟩, rules := [{ kind := .duty, who := "TSA", what := "send Determination of No Security Threat to State", cond := ["Final Decision Maker reverses waiver denial"], scope := "HME", quote := "send a Determination of No Security" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.11», "g/3/ii/B", some 52⟩, rules := [{ kind := .duty, who := "TSA", what := "send Determination of No Security Threat to Coast Guard", cond := ["Final Decision Maker reverses waiver denial"], scope := "TWIC", quote := "send a Determination of No Security" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.11», "g/3/ii/C", some 53⟩, rules := [{ kind := .duty, who := "TSA", what := "send Determination of No Security Threat to operator", cond := ["Final Decision Maker reverses waiver denial"], scope := "air cargo worker", quote := "send a Determination of No Security" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.11», "g/3/iii", some 54⟩, rules := [{ kind := .duty, who := "TSA", what := "issue Final Order of Threat Assessment to applicant", cond := ["Final Decision Maker determines threat posed"], refs := [⟨UsLaw.Cfr.T49.«s1515.9», "", none⟩], quote := "TSA will issue a Final Order" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.11», "g/3/iv", some 55⟩, rules := [{ kind := .duty, who := "TSA", what := "issue Withdrawal of Final Determination", cond := ["Final Decision Maker determines no threat"], refs := [⟨UsLaw.Cfr.T49.«s1515.9», "", none⟩], quote := "TSA will issue a Withdrawal of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.11», "h", some 56⟩, rules := [{ kind := .right, who := "person", what := "seek judicial review of final order", refs := [⟨UsLaw.Usc.T49.«s46110», "", none⟩], quote := "person may seek judicial review of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56] }
-
-noncomputable def c_s1515_3 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1515.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.3», "", none⟩, rules := [{ kind := .definition, who := "Administrative law judge", what := "administrative law judge appointed pursuant to 5 U.S.C. 3105", refs := [⟨UsLaw.Usc.T5.«s3105», "", none⟩], quote := "Administrative law judge means an administrative" },
-        { kind := .definition, who := "Applicant", what := "individual applying for security threat assessment under § 1515.1", refs := [⟨UsLaw.Cfr.T49.«s1515.1», "", none⟩], quote := "Applicant means an individual who has" },
-        { kind := .definition, who := "Date of service", what := "date of personal delivery, mailing date, or electronic transmission date", refs := [⟨UsLaw.Cfr.T49.«s1515.3», "1", some 0⟩, ⟨UsLaw.Cfr.T49.«s1515.3», "2", some 1⟩, ⟨UsLaw.Cfr.T49.«s1515.3», "3", some 2⟩, ⟨UsLaw.Cfr.T49.«s1515.3», "4", some 3⟩, ⟨UsLaw.Cfr.T49.«s1515.3», "5", some 4⟩], quote := "Date of service means" },
-        { kind := .definition, who := "Final Agency Order", what := "order issued by the TSA Final Decision Maker", quote := "" },
-        { kind := .definition, who := "Decision denying a review of a waiver", what := "document issued by administrative law judge denying waiver under § 1515.7", refs := [⟨UsLaw.Cfr.T49.«s1515.7», "", none⟩], quote := "" },
-        { kind := .definition, who := "Mail", what := "U.S. mail or use of an express courier service", quote := "" },
-        { kind := .definition, who := "Party", what := "the applicant or the agency attorney", quote := "" },
-        { kind := .definition, who := "Personal delivery", what := "hand-delivery or messenger service excluding Government interoffice mail", quote := "" },
-        { kind := .definition, who := "Properly addressed", what := "document showing address in agency records or reasonable available means", quote := "" },
-        { kind := .definition, who := "Substantial Evidence", what := "relevant evidence reasonable person might accept to support conclusion", quote := "" },
-        { kind := .definition, who := "Security threat assessment", what := "threat assessment applied for as described in § 1515.1", refs := [⟨UsLaw.Cfr.T49.«s1515.1», "", none⟩], quote := "" },
-        { kind := .definition, who := "TSA Final Decision Maker", what := "Administrator or delegated person authorized to issue final decision", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.3», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.3», "2", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.3», "3", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.3», "4", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.3», "5", some 4⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s1515_5 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1515.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.5», "a", some 0⟩, rules := [{ kind := .purpose, who := "applicants", what := "section applies to appeals based on conviction, immigration, or mental capacity", refs := [⟨UsLaw.Cfr.T49.«s1515.5», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s1515.5», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s1515.5», "a/3", some 3⟩], quote := "This section applies to applicants appealing" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.5», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.5», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.5», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.5», "b", some 4⟩, rules := [{ kind := .right, who := "applicant", what := "appeal Initial Determination asserting standards are met", quote := "applicant may appeal an Initial Determination" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.5», "b/1", some 5⟩, rules := [{ kind := .procedure, who := "applicant", what := "initiate appeal within 60 days of receipt", refs := [⟨UsLaw.Cfr.T49.«s1515.5», "f", some 27⟩], quote := "applicant initiates an appeal by submitting" },
-        { kind := .effect, who := "Initial Determination of Threat Assessment", what := "becomes Final Determination of Threat Assessment", exc := ["applicant initiates appeal within 60 days"], refs := [⟨UsLaw.Cfr.T49.«s1515.5», "b/1/i", some 6⟩, ⟨UsLaw.Cfr.T49.«s1515.5», "b/1/ii", some 7⟩, ⟨UsLaw.Cfr.T49.«s1515.5», "b/1/iii", some 8⟩], quote := "Initial Determination of Threat Assessment becomes" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.5», "b/1/i", some 6⟩, rules := [{ kind := .duty, who := "TSA", what := "serve Final Determination on licensing State for HME", quote := "TSA also serves a Final Determination" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.5», "b/1/ii", some 7⟩, rules := [{ kind := .duty, who := "TSA", what := "serve Final Determination on Coast Guard for mariner TWIC", quote := "TSA also serves a Final Determination" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.5», "b/1/iii", some 8⟩, rules := [{ kind := .duty, who := "TSA", what := "serve Final Determination on appropriate FMSC for TWIC", quote := "TSA serves a Final Determination of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.5», "b/2", some 9⟩, rules := [{ kind := .permission, who := "applicant", what := "request copies of materials within 60 days of service", when := "within 60 days of date of service", quote := "applicant may serve upon TSA a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.5», "b/3/i", some 11⟩, rules := [{ kind := .duty, who := "TSA", what := "serve applicant releasable materials within 60 days of request", when := "within 60 days of receiving request", refs := [⟨UsLaw.Cfr.T49.«s1515.5», "f", some 27⟩], quote := "TSA serves the applicant with copies" },
-        { kind := .prohibition, who := "TSA", what := "include classified information or protected information in response", refs := [⟨UsLaw.Cfr.T49.«s1515.5», "f", some 27⟩], quote := "TSA will not include any classified" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.5», "b/3/ii", some 12⟩, rules := [{ kind := .power, who := "TSA", what := "request additional information or documents from applicant", when := "within 60 days of receiving request", quote := "TSA may request additional information or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.5», "b/4", some 13⟩, rules := [{ kind := .permission, who := "applicant", what := "correct record on which Initial Determination was based", refs := [⟨UsLaw.Cfr.T49.«s1515.5», "b/4/i", some 14⟩, ⟨UsLaw.Cfr.T49.«s1515.5», "b/4/ii", some 15⟩], quote := "applicant may correct the record, as" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.5», "b/4/i", some 14⟩, rules := [{ kind := .procedure, who := "applicant", what := "contact responsible entity and attempt to correct record", quote := "applicant contacts the jurisdiction or entity" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.5», "b/4/ii", some 15⟩, rules := [{ kind := .procedure, who := "applicant", what := "provide TSA revised record before TSA determines standards met", quote := "applicant provides TSA with the revised" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.5», "b/5/i", some 17⟩, rules := [{ kind := .permission, who := "applicant", what := "serve written reply within 60 days of service", when := "within 60 days of service", refs := [⟨UsLaw.Cfr.T49.«s1515.5», "b/1", some 5⟩], quote := "applicant may serve upon TSA a" },
-        { kind := .duty, who := "applicant", what := "include rationale and disputing information in reply", quote := "reply must include the rationale and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.5», "b/5/ii", some 18⟩, rules := [{ kind := .duty, who := "TSA", what := "consider only material relevant to applicable threat assessment standards", quote := "TSA will consider only material that" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.5», "b/6", some 19⟩, rules := [{ kind := .duty, who := "TSA", what := "serve Final Determination or Withdrawal within 60 days", when := "within 60 days after TSA receives reply", refs := [⟨UsLaw.Cfr.T49.«s1515.5», "c", some 20⟩, ⟨UsLaw.Cfr.T49.«s1515.5», "d", some 25⟩], quote := "TSA serves a Final Determination of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.5», "c/1", some 21⟩, rules := [{ kind := .duty, who := "TSA", what := "serve Final Determination upon applicant", cond := ["Assistant Administrator concludes standards not met"], refs := [⟨UsLaw.Cfr.T49.«s1572.103», "", none⟩, ⟨UsLaw.Cfr.T49.«s1572.105», "", none⟩, ⟨UsLaw.Cfr.T49.«s1572.109», "", none⟩, ⟨UsLaw.Cfr.T49.«s1515.5», "c/1/i", some 22⟩, ⟨UsLaw.Cfr.T49.«s1515.5», "c/1/ii", some 23⟩], quote := "TSA serves a Final Determination of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.5», "c/1/i", some 22⟩, rules := [{ kind := .duty, who := "TSA", what := "serve Final Determination on licensing State for HME", quote := "TSA serves a Final Determination of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.5», "c/1/ii", some 23⟩, rules := [{ kind := .duty, who := "TSA", what := "serve Final Determination on Coast Guard for TWIC", quote := "TSA serves a Final Determination of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.5», "c/2", some 24⟩, rules := [{ kind := .duty, who := "TSA", what := "include statement of review and determination in Final Determination", quote := "Final Determination includes a statement that" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.5», "d", some 25⟩, rules := [{ kind := .duty, who := "TSA", what := "serve Withdrawal upon applicant and employer if applicable", cond := ["Assistant Administrator or Assistant Secretary concludes no threat"], quote := "TSA serves a Withdrawal of the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.5», "e", some 26⟩, rules := [{ kind := .prohibition, who := "TSA", what := "disclose classified information to applicant", quote := "TSA does not disclose classified information" },
-        { kind := .power, who := "TSA", what := "withhold other information not warranting disclosure or protected", quote := "reserves the right not to disclose" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.5», "f", some 27⟩, rules := [{ kind := .power, who := "TSA", what := "grant applicant extension of time limits for good cause", quote := "TSA may grant an applicant an" },
-        { kind := .procedure, who := "applicant", what := "request extension of time in writing", quote := "request for an extension of time" },
-        { kind := .power, who := "TSA", what := "grant itself extension of time for good cause", quote := "TSA may grant itself an extension" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.5», "g", some 28⟩, rules := [{ kind := .effect, who := "Final Determination of Threat Assessment", what := "constitutes final TSA order of determination for judicial review", refs := [⟨UsLaw.Usc.T49.«s46110», "", none⟩], quote := "Final Determination of Threat Assessment constitutes" },
-        { kind := .effect, who := "Final Determination of Threat Assessment", what := "is not final TSA order to grant or deny waiver", refs := [⟨UsLaw.Cfr.T49.«s1515.7», "", none⟩, ⟨UsLaw.Cfr.T49.«s1515.11», "", none⟩], quote := "Final Determination is not a final" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.5», "h", some 29⟩, rules := [{ kind := .right, who := "applicant", what := "appeal immediate revocation under paragraph (b) procedures", refs := [⟨UsLaw.Cfr.T49.«s1515.5», "b", some 4⟩, ⟨UsLaw.Cfr.T49.«s1515.5», "h/1", some 30⟩, ⟨UsLaw.Cfr.T49.«s1515.5», "h/2", some 31⟩], quote := "applicant may appeal this determination by" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.5», "h/1", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.5», "h/2", some 31⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 15, some 17, some 18, some 19, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31] }
-
-noncomputable def c_s1515_7 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1515.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.7», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.7», "a/i", some 1⟩, rules := [{ kind := .procedure, who := "applicant", what := "request waiver of disqualifying criminal offense", refs := [⟨UsLaw.Cfr.T49.«s1572.103», "a/5", some 5⟩, ⟨UsLaw.Cfr.T49.«s1572.103», "b", some 13⟩], quote := "applicant for an HME or TWIC" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.7», "a/ii", some 2⟩, rules := [{ kind := .procedure, who := "applicant", what := "request waiver for temporary protected status", refs := [⟨UsLaw.Cfr.T49.«s1572.105», "", none⟩], quote := "alien under temporary protected status" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.7», "a/iii", some 3⟩, rules := [{ kind := .procedure, who := "applicant", what := "request waiver for lack of mental capacity", refs := [⟨UsLaw.Cfr.T49.«s1572.109», "", none⟩], quote := "lacks mental capacity as described" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.7», "b", some 4⟩, rules := [{ kind := .power, who := "TSA", what := "issue waiver and grant HME or TWIC", cond := ["applicant does not pose security threat"], refs := [⟨UsLaw.Cfr.T49.«s1515.7», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s1515.7», "c", some 5⟩], quote := "TSA may issue a waiver" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.7», "c/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.7», "c/1/i", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "provide required HME or TWIC application information", refs := [⟨UsLaw.Cfr.T49.«s1572.9», "", none⟩, ⟨UsLaw.Cfr.T49.«s1572.17», "", none⟩], quote := "Providing to TSA the information required" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.7», "c/1/ii", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "pay required HME or TWIC fees", refs := [⟨UsLaw.Cfr.T49.«s1572.405», "", none⟩, ⟨UsLaw.Cfr.T49.«s1572.501», "", none⟩], quote := "Paying the fees required in 49 CFR" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.7», "c/1/iii", some 9⟩, rules := [{ kind := .procedure, who := "applicant", what := "send written waiver request to TSA", when := "within 60 days of service", refs := [⟨UsLaw.Cfr.T49.«s1515.5», "", none⟩], quote := "Sending a written request to TSA" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.7», "c/2", some 10⟩, rules := [{ kind := .duty, who := "TSA", what := "consider specified factors applicable to disqualifying condition", refs := [⟨UsLaw.Cfr.T49.«s1515.7», "c/2/i", some 11⟩, ⟨UsLaw.Cfr.T49.«s1515.7», "c/2/ii", some 12⟩, ⟨UsLaw.Cfr.T49.«s1515.7», "c/2/iii", some 13⟩, ⟨UsLaw.Cfr.T49.«s1515.7», "c/2/iv", some 14⟩, ⟨UsLaw.Cfr.T49.«s1515.7», "c/2/v", some 15⟩], quote := "TSA will consider the following factors" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.7», "c/2/i", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.7», "c/2/ii", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.7», "c/2/iii", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.7», "c/2/iv", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.7», "c/2/v", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.7», "d/1", some 17⟩, rules := [{ kind := .duty, who := "Assistant Administrator", what := "send written decision granting or denying waiver", when := "within 60 days of service", quote := "Assistant Administrator will send a written" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.7», "d/2", some 18⟩, rules := [{ kind := .duty, who := "Assistant Administrator", what := "send Determination of No Security Threat to State", cond := ["Assistant Administrator grants HME waiver"], when := "within 60 days of service", scope := "HME", quote := "send a Determination of No Security" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.7», "d/3", some 19⟩, rules := [{ kind := .duty, who := "Assistant Administrator", what := "send Determination of No Security Threat to Coast Guard", cond := ["Assistant Administrator grants TWIC waiver"], when := "within 60 days of service", scope := "TWIC mariner", quote := "send a Determination of No Security" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.7», "d/4", some 20⟩, rules := [{ kind := .right, who := "applicant", what := "seek review of waiver denial", refs := [⟨UsLaw.Cfr.T49.«s1515.11», "", none⟩, ⟨UsLaw.Usc.T49.«s46110», "", none⟩], quote := "seek review in accordance with 49" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.7», "e", some 21⟩, rules := [{ kind := .power, who := "TSA", what := "grant extension of time limits for good cause", quote := "TSA may grant an applicant an" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 17, some 18, some 19, some 20, some 21] }
-
-noncomputable def c_s1515_9 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1515.9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.9», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.9», "a/1", some 1⟩, rules := [{ kind := .effect, who := "applicant", what := "apply appeal procedures for HME or TWIC", refs := [⟨UsLaw.Cfr.T49.«s1572.107», "", none⟩], quote := "applicant for an HME or TWIC" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.9», "a/2", some 2⟩, rules := [{ kind := .effect, who := "applicant", what := "apply appeal procedures for air cargo worker", refs := [⟨UsLaw.Cfr.T49.«s1540.205», "", none⟩], quote := "air cargo worker poses a security" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.9», "a/3", some 3⟩, rules := [{ kind := .effect, who := "applicant", what := "apply appeal procedures for air cargo operations individual", refs := [⟨UsLaw.Cfr.T49.«s1549.109», "", none⟩], quote := "individual engaged in air cargo operations" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.9», "b", some 4⟩, rules := [{ kind := .right, who := "applicant", what := "appeal Initial Determination asserting no security threat", refs := [⟨UsLaw.Cfr.T49.«s1515.5», "b", some 4⟩, ⟨UsLaw.Cfr.T49.«s1515.5», "e", some 26⟩, ⟨UsLaw.Cfr.T49.«s1515.5», "f", some 27⟩], quote := "applicant may appeal an Initial Determination" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.9», "c/1", some 6⟩, rules := [{ kind := .duty, who := "TSA", what := "serve Final Determination of Threat Assessment upon applicant", cond := ["Assistant Administrator concludes threat poses"], quote := "TSA serves a Final Determination of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.9», "c/1/i", some 7⟩, rules := [{ kind := .duty, who := "TSA", what := "serve Final Determination on licensing State", cond := ["Assistant Administrator concludes threat poses"], scope := "HME", quote := "serves a Final Determination of Threat" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.9», "c/1/ii", some 8⟩, rules := [{ kind := .duty, who := "TSA", what := "serve Final Determination on Coast Guard", cond := ["Assistant Administrator concludes threat poses"], scope := "TWIC", quote := "serves a Final Determination of Threat" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.9», "c/1/iii", some 9⟩, rules := [{ kind := .duty, who := "TSA", what := "serve Final Determination on operator", cond := ["Assistant Administrator concludes threat poses"], scope := "air cargo worker", quote := "serves a Final Determination of Threat" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.9», "c/1/iv", some 10⟩, rules := [{ kind := .duty, who := "TSA", what := "serve Final Determination on operator", cond := ["Assistant Administrator concludes threat poses"], scope := "cargo screening worker", quote := "serves a Final Determination of Threat" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.9», "c/2", some 11⟩, rules := [{ kind := .effect, who := "Final Determination", what := "include statement regarding review and threat determination", quote := "Final Determination includes a statement that" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.9», "d", some 12⟩, rules := [{ kind := .duty, who := "TSA", what := "serve Withdrawal of Initial Determination", cond := ["Assistant Administrator concludes no security threat"], quote := "TSA serves a Withdrawal of the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.9», "e", some 13⟩, rules := [{ kind := .right, who := "applicant", what := "seek review of denied appeal", refs := [⟨UsLaw.Cfr.T49.«s1515.11», "", none⟩, ⟨UsLaw.Usc.T49.«s46110», "", none⟩], quote := "seek review in accordance with § 1515.11" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.9», "f", some 14⟩, rules := [{ kind := .right, who := "applicant", what := "appeal immediate revocation determination", refs := [⟨UsLaw.Cfr.T49.«s1515.9», "b", some 4⟩, ⟨UsLaw.Cfr.T49.«s1515.9», "f/1", some 15⟩, ⟨UsLaw.Cfr.T49.«s1515.9», "f/2", some 16⟩, ⟨UsLaw.Cfr.T49.«s1515.9», "f/3", some 17⟩], quote := "applicant may appeal this determination by" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.9», "f/1", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.9», "f/2", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1515.9», "f/3", some 17⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s1520_1 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1520.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.1», "a", some 0⟩, rules := [{ kind := .effect, who := "49 CFR part 1520", what := "govern maintenance, safeguarding, and disclosure of SSI", refs := [⟨UsLaw.Cfr.T49.«s1520.5», "", none⟩], quote := "part governs the maintenance, safeguarding, and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.1», "b", some 1⟩, rules := [{ kind := .power, who := "TSA and Coast Guard", what := "delegate authority under this part", quote := "authority of TSA and the Coast" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1520_11 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1520.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.11», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.11», "a/1", some 1⟩, rules := [{ kind := .definition, who := "need to know", what := "requiring access to carry out approved security activities", refs := [⟨UsLaw.Cfr.T49.«s1520.11», "a", some 0⟩], quote := "requires access to specific SSI" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.11», "a/2", some 2⟩, rules := [{ kind := .definition, who := "need to know", what := "being in training for approved security activities", refs := [⟨UsLaw.Cfr.T49.«s1520.11», "a", some 0⟩], quote := "is in training to carry" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.11», "a/3", some 3⟩, rules := [{ kind := .definition, who := "need to know", what := "needing information to manage approved security activities", refs := [⟨UsLaw.Cfr.T49.«s1520.11», "a", some 0⟩], quote := "necessary for the person to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.11», "a/4", some 4⟩, rules := [{ kind := .definition, who := "need to know", what := "needing information to provide legal or technical advice", refs := [⟨UsLaw.Cfr.T49.«s1520.11», "a", some 0⟩], quote := "needs the information to provide" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.11», "a/5", some 5⟩, rules := [{ kind := .definition, who := "need to know", what := "needing information to represent covered person in proceedings", refs := [⟨UsLaw.Cfr.T49.«s1520.11», "a", some 0⟩], quote := "needs the information to represent" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.11», "b/1", some 7⟩, rules := [{ kind := .definition, who := "need to know", what := "government employee needing access for official duties", quote := "A Federal, State, local, or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.11», "b/2", some 8⟩, rules := [{ kind := .definition, who := "need to know", what := "government contractor or grantee needing access for performance", quote := "A person acting in the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.11», "c", some 9⟩, rules := [{ kind := .power, who := "TSA or Coast Guard", what := "condition SSI access on background check or safeguards", quote := "make an individual's access to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.11», "d", some 10⟩, rules := [{ kind := .power, who := "DHS or DOT", what := "limit need to know to specific persons or classes", quote := "make a finding that only" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s1520_13 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1520.13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.13», "a", some 0⟩, rules := [{ kind := .duty, who := "covered person", what := "mark top and bottom of covers, title page, pages", refs := [⟨UsLaw.Cfr.T49.«s1520.13», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s1520.13», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s1520.13», "a/3", some 3⟩], quote := "mark the record by placing" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.13», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.13», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.13», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.13», "b", some 4⟩, rules := [{ kind := .effect, who := "protective marking", what := "is SENSITIVE SECURITY INFORMATION", quote := "SENSITIVE SECURITY INFORMATION." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.13», "c", some 5⟩, rules := [{ kind := .effect, who := "distribution limitation statement", what := "is text starting WARNING: This record contains...", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "WARNING: This record contains Sensitive" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.13», "d", some 6⟩, rules := [{ kind := .duty, who := "covered person", what := "clearly mark non-paper records with protective marking and statement", quote := "clearly and conspicuously mark the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s1520_15 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1520.15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.15», "a", some 0⟩, rules := [{ kind := .effect, who := "records containing SSI", what := "unavailable for public inspection or release without need to know", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩, ⟨UsLaw.Usc.T5.«s552a», "", none⟩], quote := "records containing SSI are not" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.15», "b", some 1⟩, rules := [{ kind := .permission, who := "TSA or Coast Guard", what := "disclose record under FOIA or Privacy Act with SSI redacted", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩, ⟨UsLaw.Usc.T5.«s552a», "", none⟩], quote := "disclose the record with the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.15», "c", some 2⟩, rules := [{ kind := .permission, who := "TSA or Coast Guard", what := "disclose SSI to congressional committees or Comptroller General", quote := "disclosing SSI to a committee" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.15», "d", some 3⟩, rules := [{ kind := .permission, who := "TSA or Coast Guard", what := "provide SSI in enforcement proceeding and require background check", quote := "provide SSI to a person" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.15», "e", some 4⟩, rules := [{ kind := .power, who := "TSA", what := "authorize conditional disclosure not detrimental to transportation security", quote := "authorize a conditional disclosure of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.15», "f", some 5⟩, rules := [{ kind := .effect, who := "recipient of SSI", what := "becomes covered person subject to part 1520", refs := [⟨UsLaw.Cfr.T49.«s1520.15», "d", some 3⟩, ⟨UsLaw.Cfr.T49.«s1520.15», "e", some 4⟩, ⟨UsLaw.Cfr.T49.«s1520.7», "", none⟩], quote := "becomes a covered person under" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.15», "g", some 6⟩, rules := [{ kind := .effect, who := "disclosure under paragraphs (b) through (e)", what := "is not a public release under FOIA", refs := [⟨UsLaw.Cfr.T49.«s1520.15», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s1520.15», "c", some 2⟩, ⟨UsLaw.Cfr.T49.«s1520.15», "d", some 3⟩, ⟨UsLaw.Cfr.T49.«s1520.15», "e", some 4⟩, ⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "not a public release of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.15», "h", some 7⟩, rules := [{ kind := .effect, who := "critical infrastructure information", what := "disclosure governed solely by section 214 of Homeland Security Act", quote := "governed solely by the requirements" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s1520_17 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1520.17»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.17», "", none⟩, rules := [{ kind := .penalty, who := "violator of part 1520", what := "civil penalty, enforcement, corrective action, or personnel action", quote := "grounds for a civil penalty" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s130.1», "", none⟩, rules := [{ kind := .purpose, who := "Department of Transportation", what := "prescribes prevention, containment, and response planning requirements for oil", quote := "prescribes prevention, containment and response planning" }] }],
     worded := [none] }
 
-noncomputable def c_s1520_19 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1520.19»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.19», "a", some 0⟩, rules := [{ kind := .duty, who := "DHS", what := "destroy SSI when no longer needed", refs := [⟨UsLaw.Usc.T5.«s105», "", none⟩], quote := "DHS destroys SSI when no" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.19», "b", some 1⟩, rules := [{ kind := .duty, who := "covered person", what := "completely destroy unneeded SSI", exc := ["State or local agency required to preserve"], quote := "destroy SSI completely to preclude" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1520_3 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1520.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.3», "", none⟩, rules := [{ kind := .definition, who := "Administrator", what := "Under Secretary of Transportation for Security or designee", refs := [⟨UsLaw.Usc.T49.«s114», "b", some 1⟩], quote := "Administrator means the Under Secretary of" },
-        { kind := .definition, who := "Coast Guard", what := "United States Coast Guard", quote := "Coast Guard means the United States" },
-        { kind := .definition, who := "Covered person", what := "organization, entity, individual, or applicant described", refs := [⟨UsLaw.Cfr.T49.«s1520.7», "", none⟩], quote := "Covered person means any organization, entity" },
-        { kind := .definition, who := "Federal Flight Deck Officer", what := "pilot participating in Federal Flight Deck Officer Program", refs := [⟨UsLaw.Usc.T49.«s44921», "", none⟩], quote := "Federal Flight Deck Officer means a" },
-        { kind := .definition, who := "Maritime facility", what := "any facility as defined in 33 CFR 101", quote := "Maritime facility means any facility as" },
-        { kind := .definition, who := "Rail secure area", what := "rail secure area defined in 49 CFR 1580.3", refs := [⟨UsLaw.Cfr.T49.«s1580.3», "", none⟩], quote := "Rail secure area means “rail secure" },
-        { kind := .definition, who := "Railroad carrier", what := "railroad carrier defined in 49 U.S.C. 20102(2)", refs := [⟨UsLaw.Usc.T49.«s20102», "2", some 1⟩], quote := "Railroad carrier means “railroad carrier” as" },
-        { kind := .definition, who := "Security contingency plan", what := "plan detailing transportation security incident response procedures", quote := "Security contingency plan means a plan" },
-        { kind := .definition, who := "Security screening", what := "evaluating person or property for threat to security", quote := "Security screening means evaluating a person" },
-        { kind := .definition, who := "SSI", what := "sensitive security information described in 49 CFR 1520.5", refs := [⟨UsLaw.Cfr.T49.«s1520.5», "", none⟩], quote := "SSI means sensitive security information, as" },
-        { kind := .definition, who := "Threat image projection system", what := "evaluation tool presenting fictional threat images to operators", quote := "Threat image projection system means an" },
-        { kind := .definition, who := "TSA", what := "Transportation Security Administration", quote := "TSA means the Transportation Security Administration" }] }],
-    worded := [none] }
-
-noncomputable def c_s1520_5 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1520.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.5», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.5», "a/1", some 1⟩, rules := [{ kind := .definition, who := "SSI", what := "information obtaining privacy invasion upon disclosure", refs := [⟨UsLaw.Usc.T49.«s114», "s", some 115⟩], quote := "Constitute an unwarranted invasion of privacy" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.5», "a/2", some 2⟩, rules := [{ kind := .definition, who := "SSI", what := "information revealing trade secrets or confidential data", refs := [⟨UsLaw.Usc.T49.«s114», "s", some 115⟩], quote := "Reveal trade secrets or privileged" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.5», "a/3", some 3⟩, rules := [{ kind := .definition, who := "SSI", what := "information detrimental to transportation security upon disclosure", refs := [⟨UsLaw.Usc.T49.«s114», "s", some 115⟩], quote := "Be detrimental to the security" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.5», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.5», "b/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.5», "b/1/i", some 6⟩, rules := [{ kind := .definition, who := "SSI", what := "covered aircraft, airport, fixed base, cargo programs", exc := ["TSA provides otherwise in writing"], refs := [⟨UsLaw.Cfr.T49.«s1520.5», "b/1", some 5⟩], quote := "Any aircraft operator, airport operator" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.5», "b/1/ii", some 7⟩, rules := [{ kind := .definition, who := "SSI", what := "vessel, maritime facility, or port security plans", exc := ["TSA provides otherwise in writing"], refs := [⟨UsLaw.Cfr.T49.«s1520.5», "b/1", some 5⟩], quote := "Any vessel, maritime facility" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.5», "b/1/iii", some 8⟩, rules := [{ kind := .definition, who := "SSI", what := "national or area security plans under section 70103", exc := ["TSA provides otherwise in writing"], refs := [⟨UsLaw.Cfr.T49.«s1520.5», "b/1", some 5⟩, ⟨UsLaw.Usc.T46.«s70103», "", none⟩], quote := "Any national or area security" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.5», "b/1/iv", some 9⟩, rules := [{ kind := .definition, who := "SSI", what := "incident response plans under section 70104", exc := ["TSA provides otherwise in writing"], refs := [⟨UsLaw.Cfr.T49.«s1520.5», "b/1", some 5⟩, ⟨UsLaw.Usc.T46.«s70104», "", none⟩], quote := "Any security incident response plan" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.5», "b/1/v", some 10⟩, rules := [{ kind := .definition, who := "SSI", what := "security programs or plans under subchapter D", exc := ["TSA provides otherwise in writing"], refs := [⟨UsLaw.Cfr.T49.«s1520.5», "b/1", some 5⟩], quote := "Any security program or plan" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.5», "b/2", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.5», "b/2/i", some 12⟩, rules := [{ kind := .definition, who := "SSI", what := "security directives issued by TSA", exc := ["TSA provides otherwise in writing"], refs := [⟨UsLaw.Cfr.T49.«s1520.5», "b/2", some 11⟩, ⟨UsLaw.Cfr.T49.«s1542.303», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.305», "", none⟩, ⟨UsLaw.Cfr.T49.«s1548.19», "", none⟩], quote := "Issued by TSA under 49" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.5», "b/2/ii", some 13⟩, rules := [{ kind := .definition, who := "SSI", what := "maritime security directives issued by Coast Guard", exc := ["TSA provides otherwise in writing"], refs := [⟨UsLaw.Cfr.T49.«s1520.5», "b/2", some 11⟩, ⟨UsLaw.Usc.T33.«s1221», "", none⟩], quote := "Issued by the Coast Guard" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.5», "b/2/iii", some 14⟩, rules := [{ kind := .definition, who := "SSI", what := "comments, instructions, guidance on security directives", exc := ["TSA provides otherwise in writing"], refs := [⟨UsLaw.Cfr.T49.«s1520.5», "b/2", some 11⟩], quote := "Any comments, instructions, and implementing" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.5», "b/3", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.5», "b/3/i", some 16⟩, rules := [{ kind := .definition, who := "SSI", what := "TSA threat information circulars", exc := ["TSA provides otherwise in writing"], refs := [⟨UsLaw.Cfr.T49.«s1520.5», "b/3", some 15⟩, ⟨UsLaw.Cfr.T49.«s1542.303», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.305», "", none⟩, ⟨UsLaw.Cfr.T49.«s1548.19», "", none⟩], quote := "Information circular issued by TSA" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.5», "b/3/ii", some 17⟩, rules := [{ kind := .definition, who := "SSI", what := "Coast Guard navigation or inspection circulars on security", exc := ["TSA provides otherwise in writing"], refs := [⟨UsLaw.Cfr.T49.«s1520.5», "b/3", some 15⟩], quote := "Navigation or Vessel Inspection Circular" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.5», "b/4", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.5», "b/4/i", some 19⟩, rules := [{ kind := .definition, who := "SSI", what := "specifications and test procedures for security detection devices", exc := ["TSA provides otherwise in writing"], refs := [⟨UsLaw.Cfr.T49.«s1520.5», "b/4", some 18⟩], quote := "Any device used by the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.5», "b/4/ii", some 20⟩, rules := [{ kind := .definition, who := "SSI", what := "specifications and test procedures for security communications equipment", exc := ["TSA provides otherwise in writing"], refs := [⟨UsLaw.Cfr.T49.«s1520.5», "b/4", some 18⟩], quote := "Any communications equipment used by" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.5», "b/5", some 21⟩, rules := [{ kind := .definition, who := "SSI", what := "vulnerability assessments supporting federal security programs", exc := ["TSA provides otherwise in writing"], quote := "Any vulnerability assessment directed, created" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.5», "b/6/i", some 23⟩, rules := [{ kind := .definition, who := "SSI", what := "transportation security inspection or investigation details revealing vulnerabilities", exc := ["TSA provides otherwise in writing"], quote := "Details of any aviation, maritime" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.5», "b/6/ii", some 24⟩, rules := [{ kind := .effect, who := "TSA inspection information", what := "constitutes SSI within 12 months with specific exceptions", exc := ["TSA provides otherwise in writing"], refs := [⟨UsLaw.Cfr.T49.«s1520.5», "b/6/i", some 23⟩], quote := "In the case of inspections" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.5», "b/7", some 25⟩, rules := [{ kind := .definition, who := "SSI", what := "threat information and sources or methods held federally", exc := ["TSA provides otherwise in writing"], quote := "Any information held by the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.5», "b/8", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.5», "b/8/i", some 27⟩, rules := [{ kind := .definition, who := "SSI", what := "security measures or protocols recommended federally", exc := ["TSA provides otherwise in writing"], refs := [⟨UsLaw.Cfr.T49.«s1520.5», "b/8", some 26⟩], quote := "Security measures or protocols recommended" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.5», "b/8/ii", some 28⟩, rules := [{ kind := .definition, who := "SSI", what := "unclassified details on Coast Guard or Air Marshals", exc := ["TSA provides otherwise in writing"], refs := [⟨UsLaw.Cfr.T49.«s1520.5», "b/8", some 26⟩], quote := "Information concerning the deployments, numbers" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.5», "b/8/iii", some 29⟩, rules := [{ kind := .definition, who := "SSI", what := "deployments, operations, and aggregated numbers of FFDOs", exc := ["TSA provides otherwise in writing"], refs := [⟨UsLaw.Cfr.T49.«s1520.5», "b/8", some 26⟩], quote := "Information concerning the deployments and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.5», "b/8/iv", some 30⟩, rules := [{ kind := .definition, who := "SSI", what := "armed security officer procedures under part 1562", exc := ["TSA provides otherwise in writing"], refs := [⟨UsLaw.Cfr.T49.«s1520.5», "b/8", some 26⟩], quote := "Any armed security officer procedures" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.5», "b/9", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.5», "b/9/i", some 32⟩, rules := [{ kind := .definition, who := "SSI", what := "security screening procedures, selection criteria, and guidance", exc := ["TSA provides otherwise in writing"], refs := [⟨UsLaw.Cfr.T49.«s1520.5», "b/9", some 31⟩], quote := "Any procedures, including selection criteria" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.5», "b/9/ii", some 33⟩, rules := [{ kind := .definition, who := "SSI", what := "screening program information and sources of information", exc := ["TSA provides otherwise in writing"], refs := [⟨UsLaw.Cfr.T49.«s1520.5», "b/9", some 31⟩], quote := "Information and sources of information" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.5», "b/9/iii", some 34⟩, rules := [{ kind := .definition, who := "SSI", what := "screening locations if determined by TSA", cond := ["determined by TSA to be SSI"], exc := ["TSA provides otherwise in writing"], refs := [⟨UsLaw.Cfr.T49.«s1520.5», "b/9", some 31⟩], quote := "Detailed information about the locations" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.5», "b/9/iv", some 35⟩, rules := [{ kind := .definition, who := "SSI", what := "screener tests and scores of tests", exc := ["TSA provides otherwise in writing"], refs := [⟨UsLaw.Cfr.T49.«s1520.5», "b/9", some 31⟩], quote := "Any security screener test and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.5», "b/9/v", some 36⟩, rules := [{ kind := .definition, who := "SSI", what := "performance or testing data from security equipment", exc := ["TSA provides otherwise in writing"], refs := [⟨UsLaw.Cfr.T49.«s1520.5», "b/9", some 31⟩], quote := "Performance or testing data from" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.5», "b/9/vi", some 37⟩, rules := [{ kind := .definition, who := "SSI", what := "electronic images shown on screening monitors", exc := ["TSA provides otherwise in writing"], refs := [⟨UsLaw.Cfr.T49.«s1520.5», "b/9", some 31⟩], quote := "Any electronic image shown on" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.5», "b/10", some 38⟩, rules := [{ kind := .definition, who := "SSI", what := "records for training persons in security measures", exc := ["TSA provides otherwise in writing"], quote := "Records created or obtained for" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.5», "b/11/i", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.5», "b/11/i/A", some 41⟩, rules := [{ kind := .definition, who := "SSI", what := "lists identifying persons with secure area access", exc := ["TSA provides otherwise in writing"], refs := [⟨UsLaw.Cfr.T49.«s1520.5», "b/11/i", some 40⟩], quote := "Having unescorted access to a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.5», "b/11/i/B", some 42⟩, rules := [{ kind := .definition, who := "SSI", what := "lists of screeners aggregated by airport", exc := ["TSA provides otherwise in writing"], refs := [⟨UsLaw.Cfr.T49.«s1520.5», "b/11/i", some 40⟩], quote := "Holding a position as a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.5», "b/11/i/C", some 43⟩, rules := [{ kind := .definition, who := "SSI", what := "lists of certain Coast Guard personnel", exc := ["TSA provides otherwise in writing"], refs := [⟨UsLaw.Cfr.T49.«s1520.5», "b/11/i", some 40⟩], quote := "Holding a position with the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.5», "b/11/i/D", some 44⟩, rules := [{ kind := .definition, who := "SSI", what := "lists of Federal Air Marshals", exc := ["TSA provides otherwise in writing"], refs := [⟨UsLaw.Cfr.T49.«s1520.5», "b/11/i", some 40⟩], quote := "Holding a position as a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.5», "b/11/ii", some 45⟩, rules := [{ kind := .definition, who := "SSI", what := "identity of current, former, or applicant FFDOs", exc := ["TSA provides otherwise in writing"], quote := "The name or other identifying" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.5», "b/12", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.5», "b/12/i", some 47⟩, rules := [{ kind := .definition, who := "SSI", what := "vital infrastructure lists prepared by DHS or DOT", exc := ["TSA provides otherwise in writing"], refs := [⟨UsLaw.Cfr.T49.«s1520.5», "b/12", some 46⟩], quote := "Prepared by DHS or DOT" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.5», "b/12/ii", some 48⟩, rules := [{ kind := .definition, who := "SSI", what := "state or local infrastructure lists submitted federally", exc := ["TSA provides otherwise in writing"], refs := [⟨UsLaw.Cfr.T49.«s1520.5», "b/12", some 46⟩], quote := "Prepared by a State or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.5», "b/13", some 49⟩, rules := [{ kind := .definition, who := "SSI", what := "security information regarding critical federal data systems", exc := ["TSA provides otherwise in writing"], quote := "Any information involving the security" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.5», "b/14/i", some 51⟩, rules := [{ kind := .definition, who := "SSI", what := "security proposals and related negotiations received federally", exc := ["TSA provides otherwise in writing"], refs := [⟨UsLaw.Cfr.T49.«s1520.5», "b/14/i", some 51⟩], quote := "Solicited or unsolicited proposals received" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.5», "b/14/ii", some 52⟩, rules := [{ kind := .definition, who := "SSI", what := "trade secrets obtained in security responsibilities", exc := ["TSA provides otherwise in writing"], refs := [⟨UsLaw.Cfr.T49.«s1520.5», "b/14/ii", some 52⟩], quote := "Trade secret information, including information" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.5», "b/14/iii", some 53⟩, rules := [{ kind := .definition, who := "SSI", what := "uncustomarily disclosed commercial or financial information", exc := ["TSA provides otherwise in writing"], refs := [⟨UsLaw.Cfr.T49.«s1520.5», "b/14/iii", some 53⟩], quote := "Commercial or financial information, including" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.5», "b/15", some 54⟩, rules := [{ kind := .definition, who := "SSI", what := "federally supported transportation security research and results", exc := ["TSA provides otherwise in writing"], quote := "Information obtained or developed in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.5», "b/16", some 55⟩, rules := [{ kind := .power, who := "TSA or Secretary of DOT", what := "designate additional information as SSI", refs := [⟨UsLaw.Usc.T49.«s114», "s", some 115⟩, ⟨UsLaw.Usc.T49.«s40119», "", none⟩], quote := "designate as SSI information not" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.5», "c", some 56⟩, rules := [{ kind := .power, who := "TSA or Coast Guard", what := "determine that specified information no longer constitutes SSI", refs := [⟨UsLaw.Cfr.T49.«s1520.5», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s1520.5», "b", some 4⟩], quote := "determine in writing that information" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 51, some 52, some 53, some 54, some 55, some 56] }
-
-noncomputable def c_s1520_7 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1520.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.7», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.7», "a", some 0⟩, rules := [{ kind := .definition, who := "covered persons", what := "airport, aircraft, and fixed base operators, and armed officers", quote := "Each airport operator, aircraft operator" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.7», "b", some 1⟩, rules := [{ kind := .definition, who := "covered persons", what := "indirect air carriers and certified cargo screening facilities", quote := "Each indirect air carrier (IAC)" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.7», "c", some 2⟩, rules := [{ kind := .definition, who := "covered persons", what := "vessel owners, charterers, and operators needing security plans", quote := "Each owner, charterer, or operator" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.7», "d", some 3⟩, rules := [{ kind := .definition, who := "covered persons", what := "maritime facility owners/operators needing security plans", refs := [⟨UsLaw.Usc.T46.«s70101», "", none⟩, ⟨UsLaw.Usc.T33.«s1221», "", none⟩], quote := "Each owner or operator of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.7», "e", some 4⟩, rules := [{ kind := .definition, who := "covered persons", what := "computer reservation or global distribution system operators", quote := "Each person performing the function" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.7», "f", some 5⟩, rules := [{ kind := .definition, who := "covered persons", what := "participants in national, area, or port security committees", refs := [⟨UsLaw.Usc.T46.«s70112», "", none⟩], quote := "Each person participating in a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.7», "g", some 6⟩, rules := [{ kind := .definition, who := "covered persons", what := "industry trade associations having non-disclosure agreements", quote := "Each industry trade association that" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.7», "h", some 7⟩, rules := [{ kind := .definition, who := "covered persons", what := "DHS and DOT", quote := "DHS and DOT." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.7», "i", some 8⟩, rules := [{ kind := .definition, who := "covered persons", what := "persons conducting federally supported security research", quote := "Each person conducting research and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.7», "j", some 9⟩, rules := [{ kind := .definition, who := "covered persons", what := "persons who have access to SSI", refs := [⟨UsLaw.Cfr.T49.«s1520.11», "", none⟩], quote := "Each person who has access" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.7», "k", some 10⟩, rules := [{ kind := .definition, who := "covered persons", what := "persons acting for covered persons or grantees", quote := "Each person employed by, contracted" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.7», "l", some 11⟩, rules := [{ kind := .definition, who := "covered persons", what := "persons subject to or preparing federal vulnerability assessments", quote := "Each person for which a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.7», "m", some 12⟩, rules := [{ kind := .definition, who := "covered persons", what := "persons receiving SSI under section 1520.15(d) or (e)", refs := [⟨UsLaw.Cfr.T49.«s1520.15», "d", some 3⟩, ⟨UsLaw.Cfr.T49.«s1520.15», "e", some 4⟩], quote := "Each person receiving SSI under" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.7», "n", some 13⟩, rules := [{ kind := .definition, who := "covered persons", what := "maritime or surface transportation owners/operators under subchapter D", quote := "Each owner/operator of maritime or" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s1520_9 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1520.9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.9», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.9», "a/1", some 1⟩, rules := [{ kind := .duty, who := "covered person", what := "safeguard SSI from unauthorized disclosure and store properly", refs := [⟨UsLaw.Cfr.T49.«s1520.9», "a", some 0⟩], quote := "Take reasonable steps to safeguard" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.9», "a/2", some 2⟩, rules := [{ kind := .duty, who := "covered person", what := "disclose SSI only to covered persons needing to know", exc := ["authorized in writing by TSA, Coast Guard, DOT"], refs := [⟨UsLaw.Cfr.T49.«s1520.9», "a", some 0⟩], quote := "Disclose, or otherwise provide access" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.9», "a/3", some 3⟩, rules := [{ kind := .duty, who := "covered person", what := "refer requests for SSI to TSA, DOT, or DHS", refs := [⟨UsLaw.Cfr.T49.«s1520.9», "a", some 0⟩], quote := "Refer requests by other persons" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.9», "a/4", some 4⟩, rules := [{ kind := .duty, who := "covered person", what := "mark SSI as specified in section 1520.13", refs := [⟨UsLaw.Cfr.T49.«s1520.9», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s1520.13», "", none⟩], quote := "Mark SSI as specified in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.9», "a/5", some 5⟩, rules := [{ kind := .duty, who := "covered person", what := "dispose of SSI as specified in section 1520.19", refs := [⟨UsLaw.Cfr.T49.«s1520.9», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s1520.19», "", none⟩], quote := "Dispose of SSI as specified" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.9», "b", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.9», "b/1", some 7⟩, rules := [{ kind := .duty, who := "covered person", what := "mark unmarked SSI record as specified", refs := [⟨UsLaw.Cfr.T49.«s1520.9», "b", some 6⟩, ⟨UsLaw.Cfr.T49.«s1520.13», "", none⟩], quote := "Mark the record as specified" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.9», "b/2", some 8⟩, rules := [{ kind := .duty, who := "covered person", what := "inform sender that record must be marked", refs := [⟨UsLaw.Cfr.T49.«s1520.9», "b", some 6⟩, ⟨UsLaw.Cfr.T49.«s1520.13», "", none⟩], quote := "Inform the sender of the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.9», "c", some 9⟩, rules := [{ kind := .duty, who := "covered person", what := "promptly report unauthorized SSI release to TSA, DOT, or DHS", when := "aware of release to unauthorized persons", quote := "promptly inform TSA or the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1520.9», "d", some 10⟩, rules := [{ kind := .duty, who := "covered federal employee", what := "comply with critical infrastructure information restrictions", refs := [⟨UsLaw.Usc.T6.«s133», "", none⟩], quote := "comply with the disclosure restrictions" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s1540_1 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1540.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.1», "", none⟩, rules := [{ kind := .effect, who := "subchapter C and part 1540", what := "apply to persons engaged in aviation-related activities", quote := "apply to persons engaged in" }] }],
-    worded := [none] }
-
-noncomputable def c_s1540_101 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1540.101»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.101», "", none⟩, rules := [{ kind := .effect, who := "this subpart", what := "applies to individuals and other persons", scope := "this subpart", quote := "This subpart applies to individuals and other" }] }],
-    worded := [none] }
-
-noncomputable def c_s1540_103 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1540.103»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.103», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.103», "a", some 0⟩, rules := [{ kind := .prohibition, who := "any person", what := "make or cause fraudulent or false statement in application under subchapter", scope := "this subchapter", quote := "Any fraudulent or intentionally false statement in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.103», "b", some 1⟩, rules := [{ kind := .prohibition, who := "any person", what := "make or cause fraudulent or false entry in record or report", scope := "this subchapter", quote := "Any fraudulent or intentionally false entry in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.103», "c", some 2⟩, rules := [{ kind := .prohibition, who := "any person", what := "reproduce or alter for fraudulent purpose any report, record, or credential", scope := "this subchapter", quote := "Any reproduction or alteration, for fraudulent purpose" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s1540_105 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1540.105»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.105», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.105», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "tamper with, compromise, modify, or circumvent any security system or measure", scope := "this subchapter", quote := "Tamper or interfere with, compromise, modify" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.105», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "enter or be present in secured area, AOA, SIDA, or sterile area noncompliant", quote := "Enter, or be present within, a secured" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.105», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "use or cause use of airport access/identification medium unauthorized manner", scope := "this subchapter", quote := "Use, allow to be used, or cause" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.105», "b", some 4⟩, rules := [{ kind := .exemption, who := "person", what := "paragraphs (a)(1) through (a)(3)", cond := ["authorized by TSA or operator per TSA program", "conducting inspections or tests to determine compliance"], refs := [⟨UsLaw.Cfr.T49.«s1540.105», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s1540.105», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s1540.105», "a/3", some 3⟩, ⟨UsLaw.Cfr.T49.«s1540.105», "b/1", some 5⟩, ⟨UsLaw.Cfr.T49.«s1540.105», "b/2", some 6⟩], quote := "The provisions of paragraph (a) of this" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.105», "b/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.105», "b/2", some 6⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s1540_107 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1540.107»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.107», "a", some 0⟩, rules := [{ kind := .prohibition, who := "individual", what := "enter sterile area or board aircraft without submitting to screening and inspection", scope := "this subchapter", quote := "No individual may enter a sterile area" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.107», "b", some 1⟩, rules := [{ kind := .duty, who := "individual", what := "provide full name, date of birth, and sex", when := "making covered flight reservation or requesting sterile area access", refs := [⟨UsLaw.Cfr.T49.«s1540.107», "b/1", some 2⟩, ⟨UsLaw.Cfr.T49.«s1540.107», "b/2", some 3⟩, ⟨UsLaw.Cfr.T49.«s1560.3», "", none⟩], quote := "An individual must provide his or her" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.107», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.107», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.107», "c", some 4⟩, rules := [{ kind := .prohibition, who := "individual", what := "enter sterile area or board aircraft without presenting requested verifying identity document", exc := ["otherwise authorized by TSA on case-by-case basis"], refs := [⟨UsLaw.Cfr.T49.«s1560.3», "", none⟩, ⟨UsLaw.Cfr.T49.«s1560.105», "c", some 14⟩], quote := "An individual may not enter a sterile" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.107», "d", some 5⟩, rules := [{ kind := .permission, who := "TSA", what := "use advanced imaging technology for screening and inspection described in paragraph (a)", refs := [⟨UsLaw.Cfr.T49.«s1540.107», "a", some 0⟩], quote := "The screening and inspection described in paragraph" },
-        { kind := .duty, who := "TSA", what := "equip advanced imaging technology with automatic target recognition software and privacy requirements", scope := "passenger screening", quote := "Advanced imaging technology used for the screening" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.107», "d/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.107», "d/1/i", some 7⟩, rules := [{ kind := .definition, who := "advanced imaging technology", what := "device used in passenger screening creating visual image of skin surface", quote := "Means a device used in the screening" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.107», "d/1/ii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.107», "d/2", some 9⟩, rules := [{ kind := .definition, who := "automatic target recognition software", what := "software producing generic image identical for all screened individuals", quote := "automatic target recognition software means software installed" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s1540_109 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1540.109»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.109», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "interfere with, assault, threaten, or intimidate screening personnel performing duties", scope := "this subchapter", quote := "No person may interfere with, assault, threaten" }] }],
-    worded := [none] }
-
-noncomputable def c_s1540_111 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1540.111»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.111», "a", some 0⟩, rules := [{ kind := .prohibition, who := "individual", what := "have weapon, explosive, or incendiary on person or accessible property", exc := ["individual authorized under paragraph (b)"], when := "at screening, entering sterile area, or boarding aircraft", refs := [⟨UsLaw.Cfr.T49.«s1540.111», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s1540.111», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s1540.111», "a/3", some 3⟩, ⟨UsLaw.Cfr.T49.«s1540.111», "b", some 4⟩], quote := "an individual may not have a weapon" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.111», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.111», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.111», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.111», "b", some 4⟩, rules := [{ kind := .exemption, who := "individual", what := "carriage prohibition in paragraph (a)", cond := ["law enforcement officer on duty, or authorized by regulations or program"], refs := [⟨UsLaw.Cfr.T49.«s1540.111», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s1540.111», "b/1", some 5⟩, ⟨UsLaw.Cfr.T49.«s1540.111», "b/2", some 6⟩, ⟨UsLaw.Cfr.T49.«s1540.111», "b/3", some 7⟩, ⟨UsLaw.Cfr.T49.«s1544.219», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.221», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.223», "", none⟩, ⟨UsLaw.Cfr.T49.«s1546.211», "", none⟩], quote := "Paragraph (a) of this section does not" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.111», "b/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.111», "b/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.111», "b/3", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.111», "c", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.111», "c/1", some 9⟩, rules := [{ kind := .prohibition, who := "passenger", what := "transport or offer for transport loaded firearm in checked baggage", refs := [⟨UsLaw.Cfr.T49.«s1562.23», "", none⟩], quote := "Any loaded firearm(s)." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.111», "c/2", some 10⟩, rules := [{ kind := .prohibition, who := "passenger", what := "transport or offer for transport unloaded firearm in checked baggage", exc := ["declared, unloaded, locked in hard-sided container, and passenger retains key"], refs := [⟨UsLaw.Cfr.T49.«s1540.111», "c/2/i", some 11⟩, ⟨UsLaw.Cfr.T49.«s1540.111», "c/2/ii", some 12⟩, ⟨UsLaw.Cfr.T49.«s1540.111», "c/2/iii", some 13⟩, ⟨UsLaw.Cfr.T49.«s1540.111», "c/2/iv", some 14⟩], quote := "Any unloaded firearm(s) unless—" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.111», "c/2/i", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.111», "c/2/ii", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.111», "c/2/iii", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.111», "c/2/iv", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.111», "c/3", some 15⟩, rules := [{ kind := .prohibition, who := "passenger", what := "transport or offer for transport unauthorized explosive or incendiary in checked baggage", refs := [⟨UsLaw.Cfr.T49.«s1562.23», "", none⟩], quote := "Any unauthorized explosive or incendiary." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.111», "d", some 16⟩, rules := [{ kind := .permission, who := "passenger", what := "carry ammunition in checked baggage or in firearm container", quote := "This section does not prohibit the carriage" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s1540_113 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1540.113»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.113», "", none⟩, rules := [{ kind := .duty, who := "individual holding FAA airman certificate, medical certificate, authorization, or license", what := "present certificate, authorization, or license for inspection upon TSA request", quote := "Each individual who holds an airman certificate" }] }],
-    worded := [none] }
-
-noncomputable def c_s1540_115 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1540.115»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.115», "a", some 0⟩, rules := [{ kind := .effect, who := "this section", what := "applies when TSA determines citizen airman poses security threat", scope := "this section", quote := "This section applies when TSA has determined" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.115», "b", some 1⟩, rules := [{ kind := .definition, who := "Administrator", what := "Administrator of the Transportation Security Administration", quote := "Administrator means the Administrator of the Transportation" },
-        { kind := .definition, who := "Assistant Administrator", what := "Assistant Administrator for Intelligence for TSA", quote := "Assistant Administrator means the Assistant Administrator for" },
-        { kind := .definition, who := "Date of service", what := "personal delivery date, certificate mailing date, postmark, or other proof date", refs := [⟨UsLaw.Cfr.T49.«s1540.115», "b/1", some 2⟩, ⟨UsLaw.Cfr.T49.«s1540.115», "b/2", some 3⟩, ⟨UsLaw.Cfr.T49.«s1540.115», "b/3", some 4⟩, ⟨UsLaw.Cfr.T49.«s1540.115», "b/4", some 5⟩], quote := "Date of service means—" },
-        { kind := .definition, who := "Deputy Administrator", what := "officer next in rank below the Administrator", quote := "Deputy Administrator means the officer next in" },
-        { kind := .definition, who := "FAA Administrator", what := "Administrator of the Federal Aviation Administration", quote := "FAA Administrator means the Administrator of the Federal" },
-        { kind := .definition, who := "Individual", what := "individual whom TSA determines poses a security threat", quote := "Individual means an individual whom TSA determines" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.115», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.115», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.115», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.115», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.115», "c", some 6⟩, rules := [{ kind := .definition, who := "security threat", what := "suspected or known threat to transportation, civil aviation, airlines, or passengers", refs := [⟨UsLaw.Cfr.T49.«s1540.115», "c/1", some 7⟩, ⟨UsLaw.Cfr.T49.«s1540.115», "c/2", some 8⟩, ⟨UsLaw.Cfr.T49.«s1540.115», "c/3", some 9⟩, ⟨UsLaw.Cfr.T49.«s1540.115», "c/4", some 10⟩], quote := "An individual poses a security threat when" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.115», "c/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.115», "c/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.115», "c/3", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.115», "c/4", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.115», "d", some 11⟩, rules := [{ kind := .permission, who := "individual", what := "be represented by counsel at own expense", quote := "The individual may, if he or she" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.115», "e", some 12⟩, rules := [{ kind := .duty, who := "Assistant Administrator", what := "serve Initial Notification on individual and FAA Administrator", cond := ["Assistant Administrator determines individual poses security threat"], refs := [⟨UsLaw.Cfr.T49.«s1540.115», "e/i", some 13⟩, ⟨UsLaw.Cfr.T49.«s1540.115», "e/ii", some 14⟩], quote := "the Assistant Administrator serves upon the individual" },
-        { kind := .permission, who := "individual", what := "serve written request for releasable materials on TSA", when := "within 15 calendar days after service of Initial Notification", quote := "the individual may serve a written request" },
-        { kind := .duty, who := "TSA", what := "serve response to individual request for releasable materials", exc := ["information is classified or protected under paragraph (g)"], when := "within 30 calendar days or extension for good cause", refs := [⟨UsLaw.Cfr.T49.«s1540.115», "g", some 16⟩], quote := "TSA serves a response. TSA will not" },
-        { kind := .permission, who := "individual", what := "serve written reply to Initial Notification upon TSA", when := "within 15 calendar days after service of notification or response", quote := "The individual may serve upon TSA a" },
-        { kind := .duty, who := "TSA", what := "serve final determination", when := "within 30 calendar days after receiving reply, or good-cause extension", refs := [⟨UsLaw.Cfr.T49.«s1540.115», "f", some 15⟩], quote := "TSA serves a final determination in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.115», "e/i", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.115», "e/ii", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.115», "f", some 15⟩, rules := [{ kind := .procedure, who := "Deputy Administrator and Administrator", what := "review materials and issue or withdraw Final Notification of Threat Assessment", quote := "Deputy Administrator reviews the Initial Notification," }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.115», "g", some 16⟩, rules := [{ kind := .prohibition, who := "TSA", what := "disclose classified information to individual in threat assessment proceedings", quote := "TSA does not disclose to the individual" },
-        { kind := .power, who := "TSA", what := "withhold other protected or non-warranted information or material", quote := "reserves the right not to disclose any" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s1540_117 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1540.117»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.117», "a", some 0⟩, rules := [{ kind := .effect, who := "this section", what := "applies when individual holds/applies for FAA certificate and poses threat", quote := "This section applies when TSA" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.117», "b", some 1⟩, rules := [{ kind := .definition, who := "Assistant Administrator", what := "Assistant Administrator for Intelligence for TSA", quote := "Assistant Administrator means the Assistant" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.117», "b/1", some 2⟩, rules := [{ kind := .definition, who := "Date of service", what := "date of personal delivery in personal service", quote := "The date of personal delivery" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.117», "b/2", some 3⟩, rules := [{ kind := .definition, who := "Date of service", what := "mailing date shown on certificate of service", quote := "The mailing date shown on" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.117», "b/3", some 4⟩, rules := [{ kind := .definition, who := "Date of service", what := "date shown on postmark without certificate of service", cond := ["no certificate of service"], quote := "The date shown on the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.117», "b/4", some 5⟩, rules := [{ kind := .definition, who := "Date of service", what := "another mailing date shown by other evidence", cond := ["no certificate of service or postmark"], quote := "Another mailing date shown by" },
-        { kind := .definition, who := "Deputy Administrator", what := "officer next in rank below Administrator", quote := "Deputy Administrator means the officer" },
-        { kind := .definition, who := "FAA Administrator", what := "Administrator of Federal Aviation Administration", quote := "FAA Administrator means the Administrator" },
-        { kind := .definition, who := "Individual", what := "individual whom TSA determines poses security threat", quote := "Individual means an individual whom" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.117», "c", some 6⟩, rules := [{ kind := .effect, who := "individual", what := "poses security threat if suspected or known threat", quote := "An individual poses a security" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.117», "c/1", some 7⟩, rules := [{ kind := .effect, who := "individual", what := "poses security threat if threat to transportation/national security", refs := [⟨UsLaw.Cfr.T49.«s1540.117», "c", some 6⟩], quote := "A threat to transportation or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.117», "c/2", some 8⟩, rules := [{ kind := .effect, who := "individual", what := "poses security threat if threat of air piracy/terrorism", refs := [⟨UsLaw.Cfr.T49.«s1540.117», "c", some 6⟩], quote := "A threat of air piracy" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.117», "c/3", some 9⟩, rules := [{ kind := .effect, who := "individual", what := "poses security threat if threat to airline/passenger security", refs := [⟨UsLaw.Cfr.T49.«s1540.117», "c", some 6⟩], quote := "A threat to airline or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.117», "c/4", some 10⟩, rules := [{ kind := .effect, who := "individual", what := "poses security threat if threat to civil aviation security", refs := [⟨UsLaw.Cfr.T49.«s1540.117», "c", some 6⟩], quote := "A threat to civil aviation" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.117», "d", some 11⟩, rules := [{ kind := .right, who := "individual", what := "be represented by counsel at own expense", quote := "individual may, if he or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.117», "e", some 12⟩, rules := [{ kind := .duty, who := "Assistant Administrator", what := "serve Initial Notification on individual and FAA Administrator", cond := ["Assistant Administrator determines individual poses threat"], refs := [⟨UsLaw.Cfr.T49.«s1540.117», "e/i", some 13⟩, ⟨UsLaw.Cfr.T49.«s1540.117», "e/ii", some 14⟩], quote := "serves upon the individual an" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.117», "e/i", some 13⟩, rules := [{ kind := .procedure, who := "Initial Notification", what := "must include statement Assistant Administrator personally reviewed materials", refs := [⟨UsLaw.Cfr.T49.«s1540.117», "e", some 12⟩], quote := "A statement that the Assistant" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.117», "e/ii", some 14⟩, rules := [{ kind := .procedure, who := "Initial Notification", what := "must include statement Assistant Administrator determined threat", refs := [⟨UsLaw.Cfr.T49.«s1540.117», "e", some 12⟩], quote := "A statement that the Assistant" },
-        { kind := .permission, who := "individual", what := "serve written request for releasable materials copies", when := "within 15 calendar days of service", refs := [⟨UsLaw.Cfr.T49.«s1540.117», "e", some 12⟩], quote := "individual may serve a written" },
-        { kind := .duty, who := "TSA", what := "serve response to individual's materials request", when := "within 30 calendar days or longer", refs := [⟨UsLaw.Cfr.T49.«s1540.117», "g", some 16⟩], quote := "TSA serves a response." },
-        { kind := .prohibition, who := "TSA", what := "include classified information or paragraph (g) info in response", refs := [⟨UsLaw.Cfr.T49.«s1540.117», "g", some 16⟩], quote := "TSA will not include in" },
-        { kind := .permission, who := "individual", what := "serve written reply to Initial Notification", when := "within 15 calendar days of service", refs := [⟨UsLaw.Cfr.T49.«s1540.117», "e/ii", some 14⟩], quote := "individual may serve upon TSA" },
-        { kind := .duty, who := "TSA", what := "serve final determination under paragraph (f)", when := "within 30 calendar days after reply", refs := [⟨UsLaw.Cfr.T49.«s1540.117», "f", some 15⟩], quote := "TSA serves a final determination" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.117», "f", some 15⟩, rules := [{ kind := .duty, who := "Deputy Administrator", what := "review Initial Notification, materials, reply, and other info", refs := [⟨UsLaw.Cfr.T49.«s1540.117», "f", some 15⟩], quote := "Deputy Administrator reviews the Initial" },
-        { kind := .duty, who := "Deputy Administrator", what := "serve Final Notification on individual and FAA Administrator", cond := ["Deputy Administrator determines individual poses threat"], refs := [⟨UsLaw.Cfr.T49.«s1540.117», "f", some 15⟩], quote := "Deputy Administrator serves upon the" },
-        { kind := .duty, who := "TSA", what := "serve Withdrawal of Initial Notification on individual and FAA", cond := ["Deputy Administrator does not determine threat"], refs := [⟨UsLaw.Cfr.T49.«s1540.117», "f", some 15⟩], quote := "TSA serves upon the individual" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.117», "g", some 16⟩, rules := [{ kind := .prohibition, who := "TSA", what := "disclose classified information to individual", quote := "TSA does not disclose to" },
-        { kind := .power, who := "TSA", what := "withhold other info not warranting disclosure or protected", quote := "TSA reserves the right not" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s1540_201 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1540.201»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.201», "a", some 0⟩, rules := [{ kind := .procedure, who := "aircraft operators, foreign air carriers, indirect air carriers, CCSFs", what := "must use procedures to have security threat assessments performed", refs := [⟨UsLaw.Cfr.T49.«s1540.201», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s1540.201», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s1540.201», "a/3", some 3⟩, ⟨UsLaw.Cfr.T49.«s1540.201», "a/4", some 4⟩, ⟨UsLaw.Cfr.T49.«s1540.201», "a/5", some 5⟩, ⟨UsLaw.Cfr.T49.«s1540.201», "a/6", some 6⟩, ⟨UsLaw.Cfr.T49.«s1540.201», "a/7", some 7⟩, ⟨UsLaw.Cfr.T49.«s1540.201», "a/8", some 8⟩, ⟨UsLaw.Cfr.T49.«s1540.201», "a/9", some 9⟩], quote := "includes the procedures that certain" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.201», "a/1", some 1⟩, rules := [{ kind := .effect, who := "this subpart", what := "applies to aircraft operators under full or all-cargo program", quote := "Each aircraft operator operating under" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.201», "a/2", some 2⟩, rules := [{ kind := .effect, who := "this subpart", what := "applies to foreign air carriers operating under specified program", quote := "Each foreign air carrier operating" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.201», "a/3", some 3⟩, rules := [{ kind := .effect, who := "this subpart", what := "applies to indirect air carriers under part 1548", quote := "Each indirect air carrier operating" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.201», "a/4", some 4⟩, rules := [{ kind := .effect, who := "this subpart", what := "applies to applicants applying for unescorted access to cargo", refs := [⟨UsLaw.Cfr.T49.«s1540.201», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s1540.201», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s1540.201», "a/3", some 3⟩], quote := "Each applicant applying for unescorted" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.201», "a/5", some 5⟩, rules := [{ kind := .effect, who := "this subpart", what := "applies to proprietors, partners, officers, directors, owners of IAC", quote := "Each proprietor, general partner, officer," }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.201», "a/6", some 6⟩, rules := [{ kind := .effect, who := "this subpart", what := "applies to certified cargo screening facilities under part 1549", quote := "Each certified cargo screening facility" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.201», "a/7", some 7⟩, rules := [{ kind := .effect, who := "this subpart", what := "applies to individuals authorized to perform or supervise screening", quote := "Each individual a certified cargo" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.201», "a/8", some 8⟩, rules := [{ kind := .effect, who := "this subpart", what := "applies to individuals authorized to have unescorted access to cargo", quote := "Each individual the certified cargo" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.201», "a/9", some 9⟩, rules := [{ kind := .effect, who := "this subpart", what := "applies to senior managers or representatives controlling CCSF operations", quote := "The senior manager or representative" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.201», "b", some 10⟩, rules := [{ kind := .definition, who := "Applicant", what := "individuals listed in paragraph (a) of this section", refs := [⟨UsLaw.Cfr.T49.«s1540.201», "a", some 0⟩], quote := "Applicant means the individuals listed" },
-        { kind := .definition, who := "Operator", what := "aircraft operator, foreign/indirect air carrier, or CCSF", refs := [⟨UsLaw.Cfr.T49.«s1540.201», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s1540.201», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s1540.201», "a/3", some 3⟩, ⟨UsLaw.Cfr.T49.«s1540.201», "a/6", some 6⟩], quote := "Operator means an aircraft operator," }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.201», "c", some 11⟩, rules := [{ kind := .effect, who := "applicant", what := "poses security threat when TSA determines known/suspected threat", refs := [⟨UsLaw.Cfr.T49.«s1540.201», "c/1", some 12⟩, ⟨UsLaw.Cfr.T49.«s1540.201», "c/2", some 13⟩, ⟨UsLaw.Cfr.T49.«s1540.201», "c/3", some 14⟩], quote := "applicant poses a security threat" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.201», "c/1", some 12⟩, rules := [{ kind := .effect, who := "applicant", what := "threat standard includes threat to national security", refs := [⟨UsLaw.Cfr.T49.«s1540.201», "c", some 11⟩], quote := "To national security;" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.201», "c/2", some 13⟩, rules := [{ kind := .effect, who := "applicant", what := "threat standard includes threat to transportation security", refs := [⟨UsLaw.Cfr.T49.«s1540.201», "c", some 11⟩], quote := "To transportation security; or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.201», "c/3", some 14⟩, rules := [{ kind := .effect, who := "applicant", what := "threat standard includes threat of terrorism", refs := [⟨UsLaw.Cfr.T49.«s1540.201», "c", some 11⟩], quote := "Of terrorism." }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s1540_203 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1540.203»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.203», "a", some 0⟩, rules := [{ kind := .duty, who := "each operator", what := "ensure listed persons undergo security threat assessment or comparable assessment", refs := [⟨UsLaw.Cfr.T49.«s1540.205», "", none⟩, ⟨UsLaw.Cfr.T49.«s1540.203», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s1540.203», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s1540.203», "a/3", some 3⟩, ⟨UsLaw.Cfr.T49.«s1540.203», "a/4", some 4⟩, ⟨UsLaw.Cfr.T49.«s1540.203», "a/5", some 5⟩], quote := "Each operator subject to this" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.203», "a/1", some 1⟩, rules := [{ kind := .effect, who := "cargo personnel in US", what := "must undergo security threat assessment", refs := [⟨UsLaw.Cfr.T49.«s1540.203», "a", some 0⟩], quote := "Cargo personnel in the United" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.203», "a/2", some 2⟩, rules := [{ kind := .effect, who := "cargo personnel in US", what := "must undergo security threat assessment", refs := [⟨UsLaw.Cfr.T49.«s1540.203», "a", some 0⟩], quote := "Cargo personnel in the United" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.203», "a/3", some 3⟩, rules := [{ kind := .effect, who := "individuals with unescorted access to cargo", what := "must undergo security threat assessment", refs := [⟨UsLaw.Cfr.T49.«s1540.203», "a", some 0⟩], quote := "Individuals with unescorted access to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.203», "a/4", some 4⟩, rules := [{ kind := .effect, who := "proprietors, partners, officers, directors, owners of IAC", what := "must undergo security threat assessment", refs := [⟨UsLaw.Cfr.T49.«s1540.203», "a", some 0⟩], quote := "Proprietors, general partners, officers, directors," }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.203», "a/5", some 5⟩, rules := [{ kind := .effect, who := "personnel of certified cargo screening facilities", what := "must undergo security threat assessment", refs := [⟨UsLaw.Cfr.T49.«s1540.203», "a", some 0⟩], quote := "Personnel of certified cargo screening" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.203», "b", some 6⟩, rules := [{ kind := .duty, who := "each operator", what := "verify identity and work authorization and examine presented documents", quote := "Each operator must verify the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.203», "c", some 7⟩, rules := [{ kind := .duty, who := "each operator", what := "submit signed, dated STA application containing specified items to TSA", refs := [⟨UsLaw.Cfr.T49.«s1540.203», "c/1", some 8⟩, ⟨UsLaw.Cfr.T49.«s1540.203», "c/2", some 9⟩, ⟨UsLaw.Cfr.T49.«s1540.203», "c/3", some 10⟩, ⟨UsLaw.Cfr.T49.«s1540.203», "c/4", some 11⟩, ⟨UsLaw.Cfr.T49.«s1540.203», "c/5", some 12⟩, ⟨UsLaw.Cfr.T49.«s1540.203», "c/6", some 13⟩, ⟨UsLaw.Cfr.T49.«s1540.203», "c/7", some 14⟩, ⟨UsLaw.Cfr.T49.«s1540.203», "c/8", some 15⟩, ⟨UsLaw.Cfr.T49.«s1540.203», "c/9", some 16⟩, ⟨UsLaw.Cfr.T49.«s1540.203», "c/10", some 17⟩, ⟨UsLaw.Cfr.T49.«s1540.203», "c/11", some 18⟩], quote := "Each operator must submit to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.203», "c/1", some 8⟩, rules := [{ kind := .procedure, who := "STA application", what := "must include full legal name, suffix, and prior names", refs := [⟨UsLaw.Cfr.T49.«s1540.203», "c", some 7⟩], quote := "Legal name, including first, middle," }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.203», "c/2", some 9⟩, rules := [{ kind := .procedure, who := "STA application", what := "must include current and 5-year residential addresses, and email", refs := [⟨UsLaw.Cfr.T49.«s1540.203», "c", some 7⟩], quote := "Current mailing address, including residential" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.203», "c/3", some 10⟩, rules := [{ kind := .procedure, who := "STA application", what := "must include date and place of birth", refs := [⟨UsLaw.Cfr.T49.«s1540.203», "c", some 7⟩], quote := "Date and place of birth." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.203», "c/4", some 11⟩, rules := [{ kind := .procedure, who := "applicant", what := "may voluntarily submit social security number", refs := [⟨UsLaw.Cfr.T49.«s1540.203», "c", some 7⟩], quote := "Social security number (submission is" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.203», "c/5", some 12⟩, rules := [{ kind := .procedure, who := "STA application", what := "must include sex", refs := [⟨UsLaw.Cfr.T49.«s1540.203», "c", some 7⟩], quote := "Sex." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.203», "c/6", some 13⟩, rules := [{ kind := .procedure, who := "STA application", what := "must include country of citizenship", refs := [⟨UsLaw.Cfr.T49.«s1540.203», "c", some 7⟩], quote := "Country of citizenship." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.203», "c/7", some 14⟩, rules := [{ kind := .procedure, who := "STA application", what := "must include U.S. passport or Form DS-1350 number", cond := ["applicant is citizen born abroad or naturalized"], refs := [⟨UsLaw.Cfr.T49.«s1540.203», "c", some 7⟩], quote := "If the applicant is a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.203», "c/8", some 15⟩, rules := [{ kind := .procedure, who := "STA application", what := "must include Alien Registration Number, I-94 number, or authorized doc", cond := ["applicant is not U.S. citizen"], refs := [⟨UsLaw.Cfr.T49.«s1540.203», "c", some 7⟩], quote := "If the applicant is not" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.203», "c/9", some 16⟩, rules := [{ kind := .procedure, who := "STA application", what := "must include daytime telephone number", refs := [⟨UsLaw.Cfr.T49.«s1540.203», "c", some 7⟩], quote := "The applicant's daytime telephone number." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.203», "c/10", some 17⟩, rules := [{ kind := .procedure, who := "STA application", what := "must include current employer(s) name, address, and telephone number", refs := [⟨UsLaw.Cfr.T49.«s1540.203», "c", some 7⟩], quote := "The applicant's current employer(s), and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.203», "c/11", some 18⟩, rules := [{ kind := .procedure, who := "STA application", what := "must include Privacy Notice and specified applicant certification statement", refs := [⟨UsLaw.Cfr.T49.«s1540.203», "c", some 7⟩], quote := "A Privacy Notice as required" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.203», "d", some 19⟩, rules := [{ kind := .duty, who := "each operator", what := "retain specified records for 180 days after service ends", when := "for 180 days following end of service", refs := [⟨UsLaw.Cfr.T49.«s1540.203», "d/1", some 20⟩, ⟨UsLaw.Cfr.T49.«s1540.203», "d/2", some 21⟩, ⟨UsLaw.Cfr.T49.«s1540.203», "d/3", some 22⟩, ⟨UsLaw.Cfr.T49.«s1540.203», "d/4", some 23⟩], quote := "Each operator must retain the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.203», "d/1", some 20⟩, rules := [{ kind := .duty, who := "each operator", what := "retain signed STA application", refs := [⟨UsLaw.Cfr.T49.«s1540.203», "d", some 19⟩], quote := "The applicant's signed security threat" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.203», "d/2", some 21⟩, rules := [{ kind := .duty, who := "each operator", what := "retain copies of identity and work authorization documents", refs := [⟨UsLaw.Cfr.T49.«s1540.203», "d", some 19⟩], quote := "Copies of the applicant's document(s)" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.203», "d/3", some 22⟩, rules := [{ kind := .duty, who := "each operator", what := "retain notifications and documents sent to or received from TSA", refs := [⟨UsLaw.Cfr.T49.«s1540.203», "d", some 19⟩], quote := "Any notifications or documents sent" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.203», "d/4", some 23⟩, rules := [{ kind := .duty, who := "each operator", what := "retain credential copy evidencing comparable threat assessment", refs := [⟨UsLaw.Cfr.T49.«s1540.203», "d", some 19⟩, ⟨UsLaw.Cfr.T49.«s1540.203», "f", some 25⟩], quote := "As applicable, a copy of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.203», "e", some 24⟩, rules := [{ kind := .permission, who := "operator", what := "use electronic documents with electronic signature or personal authentication", cond := ["accepted by TSA"], quote := "Records under this section may" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.203», "f", some 25⟩, rules := [{ kind := .power, who := "TSA", what := "determine security threat assessment by another agency is comparable", refs := [⟨UsLaw.Cfr.T49.«s1540.203», "f/i", some 26⟩, ⟨UsLaw.Cfr.T49.«s1540.203», "f/ii", some 27⟩, ⟨UsLaw.Cfr.T49.«s1540.203», "f/iii", some 28⟩, ⟨UsLaw.Cfr.T49.«s1540.203», "f/iv", some 29⟩], quote := "TSA may determine that a" },
-        { kind := .exemption, who := "individuals completing comparable assessment", what := "need not undergo security threat assessments under this subpart", quote := "Individuals who have successfully completed" },
-        { kind := .duty, who := "TSA", what := "notify public if comparability determination is made", quote := "If TSA makes a comparability" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.203», "f/i", some 26⟩, rules := [{ kind := .procedure, who := "TSA", what := "consider minimum standards used for threat assessment", refs := [⟨UsLaw.Cfr.T49.«s1540.203», "f", some 25⟩], quote := "The minimum standards used for" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.203», "f/ii", some 27⟩, rules := [{ kind := .procedure, who := "TSA", what := "consider frequency of security threat assessment", refs := [⟨UsLaw.Cfr.T49.«s1540.203», "f", some 25⟩], quote := "The frequency of the security" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.203», "f/iii", some 28⟩, rules := [{ kind := .procedure, who := "TSA", what := "consider date of most recent threat assessment", refs := [⟨UsLaw.Cfr.T49.«s1540.203», "f", some 25⟩], quote := "The date of the most" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.203», "f/iv", some 29⟩, rules := [{ kind := .procedure, who := "TSA", what := "consider other factors deemed appropriate", refs := [⟨UsLaw.Cfr.T49.«s1540.203», "f", some 25⟩], quote := "Other factors TSA deems appropriate." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.203», "g", some 30⟩, rules := [{ kind := .procedure, who := "agency seeking determination", what := "contact Assistant Program Manager at specified Arlington address", quote := "To apply for a comparability" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.203», "h", some 31⟩, rules := [{ kind := .effect, who := "TSA", what := "has determined CHRC, TWIC/HME, and FAST assessments are comparable", refs := [⟨UsLaw.Cfr.T49.«s1540.203», "h/1", some 32⟩, ⟨UsLaw.Cfr.T49.«s1540.203», "h/2", some 33⟩, ⟨UsLaw.Cfr.T49.«s1540.203», "h/3", some 34⟩], quote := "TSA has determined that each" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.203», "h/1", some 32⟩, rules := [{ kind := .effect, who := "TSA", what := "deems CHRC with name-based check comparable", refs := [⟨UsLaw.Cfr.T49.«s1540.203», "h", some 31⟩], quote := "A CHRC conducted in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.203», "h/2", some 33⟩, rules := [{ kind := .effect, who := "TSA", what := "deems TWIC or HME threat assessment comparable", refs := [⟨UsLaw.Cfr.T49.«s1540.203», "h", some 31⟩], quote := "A security threat assessment conducted" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.203», "h/3", some 34⟩, rules := [{ kind := .effect, who := "TSA", what := "deems FAST program threat assessment comparable", refs := [⟨UsLaw.Cfr.T49.«s1540.203», "h", some 31⟩], quote := "A security threat assessment conducted" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.203», "h/3/i", some 35⟩, rules := [{ kind := .duty, who := "individual", what := "present credential to operator and notify operator of expiration/revocation", cond := ["asserting completion of comparable threat assessment"], refs := [⟨UsLaw.Cfr.T49.«s1540.203», "h", some 31⟩], quote := "If asserting completion of a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.203», "j", some 36⟩, rules := [{ kind := .effect, who := "security threat assessment", what := "remains valid for 5 years from issuance date", exc := ["applicant loses lawful presence", "credential expires or is revoked"], refs := [⟨UsLaw.Cfr.T49.«s1540.203», "j/1", some 37⟩, ⟨UsLaw.Cfr.T49.«s1540.203», "j/2", some 38⟩], quote := "A security threat assessment conducted" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.203», "j/1", some 37⟩, rules := [{ kind := .effect, who := "STA and privileges", what := "expire on date lawful presence expires", cond := ["applicant no longer authorized in US"], refs := [⟨UsLaw.Cfr.T49.«s1540.203», "j", some 36⟩], quote := "If the applicant is no" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.203», "j/2", some 38⟩, rules := [{ kind := .effect, who := "comparable STA", what := "expires five years from credential issuance or upon revocation", cond := ["applicant asserts comparable threat assessment"], refs := [⟨UsLaw.Cfr.T49.«s1540.203», "j", some 36⟩], quote := "If the applicant asserts completion" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38] }
-
-noncomputable def c_s1540_205 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1540.205»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.205», "a", some 0⟩, rules := [{ kind := .effect, who := "security threat assessment", what := "includes intelligence-related check and final disposition", quote := "security threat assessment TSA conducts" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.205», "b", some 1⟩, rules := [{ kind := .procedure, who := "TSA", what := "complete listed intelligence-related check procedures", refs := [⟨UsLaw.Cfr.T49.«s1540.205», "b/1", some 2⟩, ⟨UsLaw.Cfr.T49.«s1540.205», "b/2", some 3⟩, ⟨UsLaw.Cfr.T49.«s1540.205», "b/3", some 4⟩], quote := "To conduct an intelligence-related check," }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.205», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "TSA", what := "review applicant information required in § 1540.203", refs := [⟨UsLaw.Cfr.T49.«s1540.205», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s1540.203», "", none⟩], quote := "Reviews the applicant information required" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.205», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "TSA", what := "search government databases to determine standards or confirm identity", refs := [⟨UsLaw.Cfr.T49.«s1540.205», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s1540.201», "c", some 11⟩], quote := "Searches domestic and international government" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.205», "b/3", some 4⟩, rules := [{ kind := .procedure, who := "TSA", what := "adjudicate search results in accordance with § 1540.201(c)", refs := [⟨UsLaw.Cfr.T49.«s1540.205», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s1540.201», "c", some 11⟩], quote := "Adjudicates the results in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.205», "c", some 5⟩, rules := [{ kind := .duty, who := "TSA", what := "send applicant info to appropriate law enforcement or immigration agency", cond := ["searches indicate outstanding want, warrant, or deportable alien"], refs := [⟨UsLaw.Cfr.T49.«s1540.205», "b/2", some 3⟩], quote := "TSA sends the applicant's information" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.205», "d", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.205», "d/1", some 7⟩, rules := [{ kind := .duty, who := "TSA", what := "serve Determination of No Security Threat on applicant and operator", cond := ["applicant meets threat assessment standards"], refs := [⟨UsLaw.Cfr.T49.«s1540.201», "c", some 11⟩], quote := "TSA serves a Determination of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.205», "d/2", some 8⟩, rules := [{ kind := .duty, who := "TSA", what := "serve Initial Determination of Threat Assessment on applicant", cond := ["applicant does not meet threat assessment standards"], refs := [⟨UsLaw.Cfr.T49.«s1540.201», "c", some 11⟩, ⟨UsLaw.Cfr.T49.«s1540.205», "d/2/i", some 9⟩, ⟨UsLaw.Cfr.T49.«s1540.205», "d/2/ii", some 10⟩, ⟨UsLaw.Cfr.T49.«s1540.205», "d/2/iii", some 11⟩, ⟨UsLaw.Cfr.T49.«s1540.205», "d/2/iv", some 12⟩], quote := "TSA serves an Initial Determination" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.205», "d/2/i", some 9⟩, rules := [{ kind := .procedure, who := "Initial Determination", what := "must state applicant suspected of posing or poses threat", refs := [⟨UsLaw.Cfr.T49.«s1540.205», "d/2", some 8⟩], quote := "A statement that TSA has" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.205», "d/2/ii", some 10⟩, rules := [{ kind := .procedure, who := "Initial Determination", what := "must include basis for determination", refs := [⟨UsLaw.Cfr.T49.«s1540.205», "d/2", some 8⟩], quote := "The basis for the determination;" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.205», "d/2/iii", some 11⟩, rules := [{ kind := .procedure, who := "Initial Determination", what := "must include information on appeal procedures under § 1515.9", refs := [⟨UsLaw.Cfr.T49.«s1540.205», "d/2", some 8⟩, ⟨UsLaw.Cfr.T49.«s1515.9», "", none⟩], quote := "Information about how the applicant" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.205», "d/2/iv", some 12⟩, rules := [{ kind := .procedure, who := "Initial Determination", what := "must state Initial Determination becomes final if unappealed within 60 days", refs := [⟨UsLaw.Cfr.T49.«s1540.205», "d/2", some 8⟩], quote := "A statement that if the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.205», "d/3", some 13⟩, rules := [{ kind := .duty, who := "TSA", what := "serve Initial Determination and Immediate Revocation", cond := ["applicant fails standards and may pose imminent threat"], refs := [⟨UsLaw.Cfr.T49.«s1540.201», "c", some 11⟩, ⟨UsLaw.Cfr.T49.«s1540.205», "d/3/i", some 14⟩, ⟨UsLaw.Cfr.T49.«s1540.205», "d/3/ii", some 15⟩, ⟨UsLaw.Cfr.T49.«s1540.205», "d/3/iii", some 16⟩, ⟨UsLaw.Cfr.T49.«s1540.205», "d/3/iv", some 17⟩], quote := "TSA serves an Initial Determination" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.205», "d/3/i", some 14⟩, rules := [{ kind := .procedure, who := "Initial Determination and Immediate Revocation", what := "must state applicant suspected of posing or poses imminent threat", refs := [⟨UsLaw.Cfr.T49.«s1540.205», "d/3", some 13⟩], quote := "A statement that TSA has" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.205», "d/3/ii", some 15⟩, rules := [{ kind := .procedure, who := "Initial Determination and Immediate Revocation", what := "must include basis for determination", refs := [⟨UsLaw.Cfr.T49.«s1540.205», "d/3", some 13⟩], quote := "The basis for the determination;" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.205», "d/3/iii", some 16⟩, rules := [{ kind := .procedure, who := "Initial Determination and Immediate Revocation", what := "must include appeal information under § 1515.5(h) or § 1515.9(h)", refs := [⟨UsLaw.Cfr.T49.«s1540.205», "d/3", some 13⟩, ⟨UsLaw.Cfr.T49.«s1515.5», "h", some 29⟩], quote := "Information about how the applicant" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.205», "d/3/iv", some 17⟩, rules := [{ kind := .procedure, who := "Initial Determination and Immediate Revocation", what := "must state determination becomes final if unappealed within 60 days", refs := [⟨UsLaw.Cfr.T49.«s1540.205», "d/3", some 13⟩], quote := "A statement that if the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.205», "d/4", some 18⟩, rules := [{ kind := .duty, who := "TSA", what := "serve Final Determination on individual and applicant", cond := ["applicant does not appeal or TSA denies appeal"], refs := [⟨UsLaw.Cfr.T49.«s1540.205», "d/2", some 8⟩, ⟨UsLaw.Cfr.T49.«s1540.205», "d/3", some 13⟩], quote := "TSA serves a Final Determination" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.205», "d/5", some 19⟩, rules := [{ kind := .procedure, who := "applicant and TSA", what := "appeal procedures in 49 CFR 1515.5 or 1515.9 apply", cond := ["applicant appeals Initial Determination"], refs := [⟨UsLaw.Cfr.T49.«s1515.5», "", none⟩, ⟨UsLaw.Cfr.T49.«s1515.9», "", none⟩, ⟨UsLaw.Cfr.T49.«s1540.205», "d/2", some 8⟩], quote := "If the applicant appeals an" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s1540_209 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1540.209»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.209», "", none⟩, rules := [{ kind := .purpose, who := "this section", what := "describes payment process for STA completion under this subpart", quote := "describes the payment process for" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.209», "a/1", some 1⟩, rules := [{ kind := .power, who := "TSA", what := "establish and collect fees to conduct STA process", quote := "TSA routinely establishes and collects" },
-        { kind := .effect, who := "STA fees", what := "apply to all entities requesting security threat assessment", quote := "These fees apply to all" },
-        { kind := .duty, who := "TSA", what := "review fee amount periodically, at least once every two years", when := "at least once every two years", refs := [⟨UsLaw.Usc.T31.«s9701», "", none⟩], quote := "TSA reviews the amount of" },
-        { kind := .duty, who := "TSA", what := "determine and revise fee amounts based on current costs", refs := [⟨UsLaw.Usc.T31.«s9701», "", none⟩], quote := "TSA determines fee amounts and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.209», "a/2", some 2⟩, rules := [{ kind := .duty, who := "TSA", what := "publish fee amounts and revisions as notice in Federal Register", quote := "TSA will publish fee amounts" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.209», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.209», "c/1", some 5⟩, rules := [{ kind := .duty, who := "applicant or operator", what := "remit required fees in acceptable form and manner upon submission", refs := [⟨UsLaw.Cfr.T49.«s1540.203», "", none⟩, ⟨UsLaw.Cfr.T49.«s1540.207», "", none⟩], quote := "The fees required under this" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.209», "c/2", some 6⟩, rules := [{ kind := .duty, who := "applicant or operator", what := "pay fees to Transportation Security Administration in US currency on US bank", quote := "Fees remitted to TSA under" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.209», "c/3", some 7⟩, rules := [{ kind := .prohibition, who := "TSA", what := "issue fee refunds", exc := ["fee was paid in error"], quote := "TSA will not issue any" }] }],
-    worded := [none, some 1, some 2, some 3, some 5, some 6, some 7] }
-
-noncomputable def c_s1540_3 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1540.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.3», "a", some 0⟩, rules := [{ kind := .effect, who := "authority of Administrator", what := "exercised by Administrator, Deputy, or designated acting individual", quote := "authority is exercised by the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.3», "b", some 1⟩, rules := [{ kind := .effect, who := "authority of TSA or designated official", what := "exercised by official designated by Administrator", quote := "exercised by the official designated" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1540_301 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1540.301»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.301», "a", some 0⟩, rules := [{ kind := .effect, who := "this section", what := "applies to holders of security programs approved under subchapter C", scope := "/us/cfr/t49/cXII/scC", quote := "This section applies to holders" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.301», "b", some 1⟩, rules := [{ kind := .power, who := "TSA", what := "withdraw approval of security program", cond := ["continued operation contrary to security and public interest"], quote := "TSA may withdraw the approval" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.301», "b/1", some 2⟩, rules := [{ kind := .duty, who := "TSA", what := "serve Notice of Proposed Withdrawal of Approval", quote := "TSA will serve a Notice" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.301», "b/2", some 3⟩, rules := [{ kind := .permission, who := "holder of the security program", what := "respond to Notice of Proposed Withdrawal of Approval", when := "within 15 calendar days of receipt", refs := [⟨UsLaw.Cfr.T49.«s1540.301», "b/1", some 2⟩], quote := "holder of the security program may respond" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.301», "b/3", some 4⟩, rules := [{ kind := .duty, who := "designated official", what := "consider all information available before deciding on withdrawal", refs := [⟨UsLaw.Cfr.T49.«s1540.301», "b/1", some 2⟩, ⟨UsLaw.Cfr.T49.«s1540.301», "b/2", some 3⟩], quote := "designated official will consider all information" },
-        { kind := .effect, who := "Withdrawal of Approval", what := "becomes effective on receipt or 15 calendar days after service", quote := "becomes effective upon receipt by the holder" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.301», "b/4", some 5⟩, rules := [{ kind := .permission, who := "holder of the security program", what := "petition TSA to reconsider Withdrawal of Approval", when := "within 15 calendar days of receipt", refs := [⟨UsLaw.Cfr.T49.«s1540.301», "b/3", some 4⟩], quote := "may petition TSA to reconsider" },
-        { kind := .duty, who := "holder of the security program", what := "serve Petition for Reconsideration on designated official", refs := [⟨UsLaw.Cfr.T49.«s1540.301», "b/4", some 5⟩], quote := "must serve the Petition for Reconsideration" },
-        { kind := .effect, who := "Petition for Reconsideration", what := "does not stay Withdrawal of Approval", refs := [⟨UsLaw.Cfr.T49.«s1540.301», "b/4", some 5⟩], quote := "will not stay the Withdrawal" },
-        { kind := .permission, who := "holder of the security program", what := "request designated official stay Withdrawal of Approval", refs := [⟨UsLaw.Cfr.T49.«s1540.301», "b/3", some 4⟩, ⟨UsLaw.Cfr.T49.«s1540.301», "b/4", some 5⟩], quote := "may request the designated official" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.301», "b/5", some 6⟩, rules := [{ kind := .duty, who := "designated official", what := "transmit Petition and pertinent information to Assistant Secretary", refs := [⟨UsLaw.Cfr.T49.«s1540.301», "b/4", some 5⟩], quote := "designated official transmits the Petition" },
-        { kind := .duty, who := "Assistant Secretary", what := "dispose of Petition by directing rescission or affirming withdrawal", when := "within 15 calendar days of receipt", refs := [⟨UsLaw.Cfr.T49.«s1540.301», "b/4", some 5⟩], quote := "Assistant Secretary will dispose of" },
-        { kind := .effect, who := "decision of the Assistant Secretary", what := "constitutes final agency order subject to judicial review", refs := [⟨UsLaw.Usc.T49.«s46110», "", none⟩], quote := "constitutes a final agency order subject" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.301», "b/6", some 7⟩, rules := [{ kind := .power, who := "designated official", what := "issue Emergency Withdrawal of Approval without proposed notice", cond := ["emergency requiring immediate action contrary to public interest"], quote := "designated official may issue an Emergency" },
-        { kind := .effect, who := "Emergency Withdrawal", what := "effective on date holder receives emergency withdrawal", refs := [⟨UsLaw.Cfr.T49.«s1540.301», "b/6", some 7⟩], quote := "effective on the date that the holder" },
-        { kind := .duty, who := "designated official", what := "send holder statement of facts, charges, and applicable law", refs := [⟨UsLaw.Cfr.T49.«s1540.301», "b/6", some 7⟩], quote := "designated official will send the holder" },
-        { kind := .permission, who := "holder of the security program", what := "submit Petition for Reconsideration under paragraphs (b)(4) through (b)(5)", refs := [⟨UsLaw.Cfr.T49.«s1540.301», "b/4", some 5⟩, ⟨UsLaw.Cfr.T49.«s1540.301», "b/5", some 6⟩], quote := "may submit a Petition for Reconsideration" },
-        { kind := .effect, who := "Petition for Reconsideration", what := "does not stay effective date of Emergency Withdrawal", refs := [⟨UsLaw.Cfr.T49.«s1540.301», "b/4", some 5⟩, ⟨UsLaw.Cfr.T49.«s1540.301», "b/6", some 7⟩], quote := "will not stay the effective date" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.301», "c", some 8⟩, rules := [{ kind := .permission, who := "serving party", what := "accomplish service by personal delivery, certified mail, or express courier", quote := "Service may be accomplished by personal" },
-        { kind := .duty, who := "serving party", what := "serve holder at designated official place of business", quote := "Documents served on the holder of" },
-        { kind := .duty, who := "serving party", what := "serve TSA at address in notice or withdrawal", quote := "Documents served on TSA must be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.301», "c/1", some 9⟩, rules := [{ kind := .permission, who := "individual", what := "attach certificate of service to document tendered for filing", quote := "individual may attach a certificate of" },
-        { kind := .duty, who := "certificate of service", what := "consist of dated and signed statement specifying method and date", quote := "certificate of service must consist of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.301», "c/2", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.301», "c/2/i", some 11⟩, rules := [{ kind := .effect, who := "date of service", what := "is date of personal delivery", cond := ["personally delivered"], quote := "The date of personal delivery" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.301», "c/2/ii", some 12⟩, rules := [{ kind := .effect, who := "date of service", what := "is mailing date on certificate, postmark, or other evidence", cond := ["served by certified mail"], quote := "mailing date shown on the certificate" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.301», "c/2/iii", some 13⟩, rules := [{ kind := .effect, who := "date of service", what := "is service date on certificate or shown by other evidence", cond := ["served by express courier"], quote := "service date shown on the certificate" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.301», "d", some 14⟩, rules := [{ kind := .power, who := "TSA", what := "grant extension of time limits for good cause shown", quote := "TSA may grant an extension of" },
-        { kind := .duty, who := "security program holder", what := "submit written extension request received at least two days before due date", quote := "must submit a request for an" },
-        { kind := .power, who := "TSA", what := "grant itself extension of time for good cause", quote := "TSA may grant itself an extension" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s1540_5 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1540.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.5», "", none⟩, rules := [{ kind := .definition, who := "Air operations area (AOA)", what := "portion of an airport where specified security measures are carried out", quote := "Air operations area (AOA) means a" },
-        { kind := .definition, who := "Aircraft operator", what := "person using or authorizing an aircraft for air navigation", quote := "Aircraft operator means a person who uses" },
-        { kind := .definition, who := "Airport operator", what := "person operating airport serving regulated aircraft operator or foreign carrier", quote := "Airport operator means a person that operates" },
-        { kind := .definition, who := "Airport security program", what := "security program approved by TSA under 1542.101", refs := [⟨UsLaw.Cfr.T49.«s1542.101», "", none⟩], quote := "Airport security program means a security program" },
-        { kind := .definition, who := "Airport tenant", what := "person having agreement with airport operator to conduct business on airport", quote := "Airport tenant means any person, other than" },
-        { kind := .definition, who := "Airport tenant security program", what := "agreement between airport operator and tenant specifying security functions approved by TSA", refs := [⟨UsLaw.Cfr.T49.«s1542.113», "", none⟩], quote := "Airport tenant security program means the agreement" },
-        { kind := .definition, who := "Approved", what := "approved by TSA unless used with reference to another person", quote := "Approved, unless used with reference to" },
-        { kind := .definition, who := "Cargo", what := "property tendered for air transportation accounted for on an air waybill", quote := "Cargo means property tendered for air" },
-        { kind := .definition, who := "Certified cargo screening facility (CCSF)", what := "facility certified by TSA to screen air cargo under part 1549", quote := "Certified cargo screening facility (CCSF) means" },
-        { kind := .definition, who := "Certified cargo screening program (CCSP)", what := "program authorizing facilities to screen cargo under part 1549", quote := "Certified cargo screening program (CCSP) means" },
-        { kind := .definition, who := "Checked baggage", what := "passenger property accepted by aircraft operator inaccessible to passengers during flight", quote := "Checked baggage means property tendered by or" },
-        { kind := .definition, who := "Escort", what := "accompany or monitor individual lacking unescorted access authority in secured area/SIDA", quote := "Escort means to accompany or monitor" },
-        { kind := .definition, who := "Exclusive area", what := "portion of area for which operator assumed responsibility under 1542.111", refs := [⟨UsLaw.Cfr.T49.«s1542.111», "", none⟩], quote := "Exclusive area means any portion of" },
-        { kind := .definition, who := "Exclusive area agreement", what := "agreement permitting operator to assume responsibility for specified security measures", refs := [⟨UsLaw.Cfr.T49.«s1542.111», "", none⟩], quote := "Exclusive area agreement means an agreement" },
-        { kind := .definition, who := "FAA", what := "Federal Aviation Administration", quote := "FAA means the Federal Aviation Administration." },
-        { kind := .definition, who := "Flightcrew member", what := "pilot, flight engineer, or flight navigator assigned during flight time", quote := "Flightcrew member means a pilot, flight engineer" },
-        { kind := .definition, who := "Indirect air carrier (IAC)", what := "person engaging indirectly in air cargo transportation using air carrier services", quote := "Indirect air carrier (IAC) means any" },
-        { kind := .definition, who := "Loaded firearm", what := "firearm with live ammunition or component in chamber, cylinder, or magazine", quote := "Loaded firearm means a firearm that has" },
-        { kind := .definition, who := "Passenger seating configuration", what := "total maximum number of seats aircraft is type certificated for passenger use", quote := "Passenger seating configuration means the total" },
-        { kind := .definition, who := "Public charter", what := "any charter flight that is not a private charter", refs := [⟨UsLaw.Cfr.T49.«s1540.5», "1", some 0⟩, ⟨UsLaw.Cfr.T49.«s1540.5», "2", some 1⟩], quote := "" },
-        { kind := .definition, who := "Scheduled passenger operation", what := "flight from identified terminals held out by published timetable or schedule", quote := "" },
-        { kind := .definition, who := "Screening function", what := "inspection of individuals and property for weapons, explosives, and incendiaries", quote := "" },
-        { kind := .definition, who := "Screening location", what := "site at which individuals or property are inspected for prohibited items", quote := "" },
-        { kind := .definition, who := "Secured area", what := "airport portion specified in security program where operators enplane/deplane and load", quote := "" },
-        { kind := .definition, who := "Security Identification Display Area (SIDA)", what := "airport portion specified in security program where specified security measures apply", quote := "" },
-        { kind := .definition, who := "Standard security program", what := "TSA-issued security program serving as baseline for particular operator type", quote := "" },
-        { kind := .definition, who := "Sterile area", what := "airport portion providing boarding access with access generally controlled through screening", quote := "" },
-        { kind := .definition, who := "Unescorted access authority", what := "authority granted to individuals to enter secured areas and SIDAs unescorted", quote := "" },
-        { kind := .definition, who := "Unescorted access to cargo", what := "authority granted by aircraft operator or IAC to access air cargo unescorted", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.5», "1", some 0⟩, rules := [{ kind := .definition, who := "Private charter", what := "flight chartering total capacity where passengers invited and cost entirely borne", quote := "For which the charterer engages the total" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.5», "2", some 1⟩, rules := [{ kind := .definition, who := "Private charter", what := "flight using total passenger capacity for government civilian or military movement", quote := "For which the total passenger capacity of" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s1540_7 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1540.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1540.7», "", none⟩, rules := [{ kind := .effect, who := "invalid or unenforceable provision", what := "construed to give maximum effect permitted by law unless invalid in all", scope := "this subchapter", quote := "Any provision of this subchapter held to" },
-        { kind := .effect, who := "provision invalid in all circumstances", what := "severable from remainder of subchapter", quote := "in which event the provision shall be" }] }],
-    worded := [none] }
-
-noncomputable def c_s1542_1 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1542.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.1», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.1», "a", some 0⟩, rules := [{ kind := .effect, who := "this part", what := "governs operation of airports serving operations required under part 1544", quote := "operation of airports regularly serving aircraft" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.1», "b", some 1⟩, rules := [{ kind := .effect, who := "this part", what := "governs operation of airports serving operations required under part 1546", quote := "operation of airport regularly serving foreign" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.1», "c", some 2⟩, rules := [{ kind := .effect, who := "this part", what := "governs airport operators and persons receiving Security Directives or Information Circulars", quote := "Each airport operator that receives a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.1», "d", some 3⟩, rules := [{ kind := .effect, who := "this part", what := "governs airport operators without security programs serving covered aircraft operators", quote := "Each airport operator that does not" },
-        { kind := .duty, who := "airport operators without a security program under this part", what := "comply with § 1542.5(e)", quote := "Such airport operators must comply with" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s1542_101 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1542.101»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.101», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "operate airport subject to § 1542.103 without compliant approved security program", refs := [⟨UsLaw.Cfr.T49.«s1542.103», "", none⟩, ⟨UsLaw.Cfr.T49.«s1542.101», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s1542.101», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s1542.101», "a/3", some 3⟩, ⟨UsLaw.Cfr.T49.«s1542.101», "a/4", some 4⟩, ⟨UsLaw.Cfr.T49.«s1542.101», "a/5", some 5⟩], quote := "No person may operate an airport" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.101», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.101», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.101», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.101», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.101», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.101», "b", some 6⟩, rules := [{ kind := .duty, who := "airport operator subject to § 1542.103", what := "maintain one current complete program copy and provide to TSA on request", refs := [⟨UsLaw.Cfr.T49.«s1542.103», "", none⟩], quote := "must maintain one current and complete" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.101», "c", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.101», "c/1", some 8⟩, rules := [{ kind := .duty, who := "airport operator subject to § 1542.103", what := "restrict SSI distribution, disclosure, and availability to persons with need", refs := [⟨UsLaw.Cfr.T49.«s1542.103», "", none⟩], quote := "Restrict the distribution, disclosure, and availability" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.101», "c/2", some 9⟩, rules := [{ kind := .duty, who := "airport operator subject to § 1542.103", what := "refer all requests for SSI by other persons to TSA", refs := [⟨UsLaw.Cfr.T49.«s1542.103», "", none⟩], quote := "Refer all requests for SSI by" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s1542_103 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1542.103»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.103», "a", some 0⟩, rules := [{ kind := .duty, who := "airport operator serving operations under § 1544.101(a)(1) or § 1546.101(a)", what := "include in security program required complete program items", exc := ["otherwise approved by TSA"], refs := [⟨UsLaw.Cfr.T49.«s1544.101», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s1546.101», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s1542.103», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s1542.103», "a/3", some 3⟩, ⟨UsLaw.Cfr.T49.«s1542.103», "a/4", some 9⟩, ⟨UsLaw.Cfr.T49.«s1542.103», "a/5", some 15⟩, ⟨UsLaw.Cfr.T49.«s1542.103», "a/6", some 18⟩, ⟨UsLaw.Cfr.T49.«s1542.103», "a/7", some 22⟩, ⟨UsLaw.Cfr.T49.«s1542.103», "a/8", some 23⟩, ⟨UsLaw.Cfr.T49.«s1542.103», "a/9", some 24⟩, ⟨UsLaw.Cfr.T49.«s1542.103», "a/10", some 25⟩, ⟨UsLaw.Cfr.T49.«s1542.103», "a/11", some 26⟩, ⟨UsLaw.Cfr.T49.«s1542.103», "a/12", some 27⟩, ⟨UsLaw.Cfr.T49.«s1542.103», "a/13", some 28⟩, ⟨UsLaw.Cfr.T49.«s1542.103», "a/14", some 29⟩, ⟨UsLaw.Cfr.T49.«s1542.103», "a/15", some 30⟩, ⟨UsLaw.Cfr.T49.«s1542.103», "a/16", some 31⟩, ⟨UsLaw.Cfr.T49.«s1542.103», "a/17", some 32⟩, ⟨UsLaw.Cfr.T49.«s1542.103», "a/18", some 33⟩, ⟨UsLaw.Cfr.T49.«s1542.103», "a/19", some 34⟩, ⟨UsLaw.Cfr.T49.«s1542.103», "a/20", some 35⟩, ⟨UsLaw.Cfr.T49.«s1542.103», "a/21", some 36⟩], quote := "must include in its security program" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.103», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.103», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.103», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.103», "a/3/i", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.103», "a/3/ii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.103», "a/3/iii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.103», "a/3/iv", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.103», "a/3/v", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.103», "a/4", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.103», "a/4/i", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.103», "a/4/ii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.103», "a/4/iii", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.103», "a/4/iv", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.103», "a/4/v", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.103», "a/5", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.103», "a/5/i", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.103», "a/5/ii", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.103», "a/6", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.103», "a/6/i", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.103», "a/6/ii", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.103», "a/6/iii", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.103», "a/7", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.103», "a/8", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.103», "a/9", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.103», "a/10", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.103», "a/11", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.103», "a/12", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.103», "a/13", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.103», "a/14", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.103», "a/15", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.103», "a/16", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.103», "a/17", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.103», "a/18", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.103», "a/19", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.103», "a/20", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.103», "a/21", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.103», "b", some 37⟩, rules := [{ kind := .duty, who := "airport regularly serving operations under § 1544.101(a)(2), (f), or § 1546.101(b), (c)", what := "include in security program description of supporting program items", exc := ["otherwise approved by TSA"], refs := [⟨UsLaw.Cfr.T49.«s1544.101», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s1544.101», "f", some 19⟩, ⟨UsLaw.Cfr.T49.«s1546.101», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s1546.101», "c", some 2⟩, ⟨UsLaw.Cfr.T49.«s1542.103», "b/1", some 38⟩, ⟨UsLaw.Cfr.T49.«s1542.103», "b/2", some 39⟩, ⟨UsLaw.Cfr.T49.«s1542.103», "b/3", some 40⟩, ⟨UsLaw.Cfr.T49.«s1542.103», "b/4", some 41⟩, ⟨UsLaw.Cfr.T49.«s1542.103», "b/5", some 42⟩, ⟨UsLaw.Cfr.T49.«s1542.103», "b/6", some 43⟩, ⟨UsLaw.Cfr.T49.«s1542.103», "b/7", some 44⟩, ⟨UsLaw.Cfr.T49.«s1542.103», "b/8", some 45⟩], quote := "must include in its security program a description of the following:" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.103», "b/1", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.103», "b/2", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.103», "b/3", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.103», "b/4", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.103», "b/5", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.103», "b/6", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.103», "b/7", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.103», "b/8", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.103», "c", some 46⟩, rules := [{ kind := .duty, who := "airport regularly serving operations under § 1544.101(b) or § 1546.101(d)", what := "include in security program description of partial program items", exc := ["otherwise approved by TSA"], refs := [⟨UsLaw.Cfr.T49.«s1544.101», "b", some 3⟩, ⟨UsLaw.Cfr.T49.«s1546.101», "d", some 3⟩, ⟨UsLaw.Cfr.T49.«s1542.103», "c/1", some 47⟩, ⟨UsLaw.Cfr.T49.«s1542.103», "c/2", some 48⟩, ⟨UsLaw.Cfr.T49.«s1542.103», "c/3", some 49⟩, ⟨UsLaw.Cfr.T49.«s1542.103», "c/4", some 50⟩, ⟨UsLaw.Cfr.T49.«s1542.103», "c/5", some 51⟩, ⟨UsLaw.Cfr.T49.«s1542.103», "c/6", some 52⟩, ⟨UsLaw.Cfr.T49.«s1542.103», "c/7", some 53⟩], quote := "must include in its security program a description of the following:" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.103», "c/1", some 47⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.103», "c/2", some 48⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.103», "c/3", some 49⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.103», "c/4", some 50⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.103», "c/5", some 51⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.103», "c/6", some 52⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.103», "c/7", some 53⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.103», "d", some 54⟩, rules := [{ kind := .permission, who := "airport operator", what := "comply with paragraphs (a), (b), and (c) via referenced appendix", refs := [⟨UsLaw.Cfr.T49.«s1542.103», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s1542.103», "b", some 37⟩, ⟨UsLaw.Cfr.T49.«s1542.103», "c", some 46⟩], quote := "airport operator may comply with paragraphs" },
-        { kind := .duty, who := "airport operator", what := "reference appendix in corresponding sections of security program", cond := ["appendix used"], refs := [⟨UsLaw.Cfr.T49.«s1542.103», "d", some 54⟩], quote := "appendix must be referenced in the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54] }
-
-noncomputable def c_s1542_105 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1542.105»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.105», "a", some 0⟩, rules := [{ kind := .duty, who := "airport operator required to have security program", what := "submit initial proposed security program at least 90 days before operations", exc := ["otherwise authorized by designated official"], amt := ">= 90 days", quote := "must submit its initial proposed security" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.105», "a/1", some 1⟩, rules := [{ kind := .duty, who := "designated official", what := "approve program or give written notice to modify", when := "within 30 days after receipt", amt := "<= 30 days", refs := [⟨UsLaw.Cfr.T49.«s1542.105», "a", some 0⟩], quote := "designated official, within 30 days" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.105», "a/2", some 2⟩, rules := [{ kind := .permission, who := "airport operator", what := "submit modified program or petition Administrator to reconsider notice to modify", when := "within 30 days of receiving notice", amt := "<= 30 days", refs := [⟨UsLaw.Cfr.T49.«s1542.105», "a/1", some 1⟩], quote := "airport operator may either submit a" },
-        { kind := .duty, who := "airport operator", what := "file petition for reconsideration with designated official", refs := [⟨UsLaw.Cfr.T49.«s1542.105», "a/2", some 2⟩], quote := "petition for reconsideration must be filed" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.105», "a/3", some 3⟩, rules := [{ kind := .duty, who := "designated official", what := "amend/withdraw notice or transmit petition to Administrator", refs := [⟨UsLaw.Cfr.T49.«s1542.105», "a/2", some 2⟩], quote := "designated official, upon receipt of" },
-        { kind := .duty, who := "Administrator", what := "dispose of petition by directing action or affirming notice", when := "within 30 days of receipt", amt := "<= 30 days", refs := [⟨UsLaw.Cfr.T49.«s1542.105», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s1542.105», "a/3", some 3⟩], quote := "Administrator disposes of the petition within" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.105», "b", some 4⟩, rules := [{ kind := .permission, who := "airport operator", what := "submit request to designated official to amend security program", exc := ["provided in § 1542.103(c)"], refs := [⟨UsLaw.Cfr.T49.«s1542.103», "c", some 46⟩], quote := "airport operator may submit a request" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.105», "b/1", some 5⟩, rules := [{ kind := .duty, who := "airport operator", what := "file amendment request at least 45 days before proposed effective date", exc := ["shorter period allowed by designated official"], amt := ">= 45 days", refs := [⟨UsLaw.Cfr.T49.«s1542.105», "b", some 4⟩], quote := "request for an amendment must be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.105», "b/2", some 6⟩, rules := [{ kind := .duty, who := "designated official", what := "approve or deny request to amend in writing", when := "within 30 days after receiving request", amt := "<= 30 days", refs := [⟨UsLaw.Cfr.T49.«s1542.105», "b", some 4⟩], quote := "designated official, in writing, either" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.105», "b/3", some 7⟩, rules := [{ kind := .power, who := "designated official", what := "approve amendment if safety and public interest allow and security maintained", refs := [⟨UsLaw.Cfr.T49.«s1542.105», "b", some 4⟩], quote := "amendment to a security program may" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.105», "b/4", some 8⟩, rules := [{ kind := .permission, who := "airport operator", what := "petition Administrator to reconsider denial", when := "within 30 days after receiving denial", amt := "<= 30 days", refs := [⟨UsLaw.Cfr.T49.«s1542.105», "b/2", some 6⟩], quote := "airport operator may petition the Administrator" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.105», "b/5", some 9⟩, rules := [{ kind := .duty, who := "designated official", what := "approve amendment or transmit petition to Administrator within 30 days", amt := "<= 30 days", refs := [⟨UsLaw.Cfr.T49.«s1542.105», "b/4", some 8⟩], quote := "designated official either approves the request" },
-        { kind := .duty, who := "Administrator", what := "dispose of petition by directing approval or affirming denial", when := "within 30 days of receipt", amt := "<= 30 days", refs := [⟨UsLaw.Cfr.T49.«s1542.105», "b/4", some 8⟩], quote := "Administrator disposes of the petition within 30 days of receipt by" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.105», "c", some 10⟩, rules := [{ kind := .power, who := "designated official", what := "amend security program", cond := ["safety and public interest require amendment"], quote := "designated official may amend a security" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.105», "c/1", some 11⟩, rules := [{ kind := .duty, who := "designated official", what := "send notice of proposed amendment with at least 30-day response period", amt := ">= 30 days", refs := [⟨UsLaw.Cfr.T49.«s1542.105», "c", some 10⟩], quote := "designated official sends to the airport" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.105», "c/2", some 12⟩, rules := [{ kind := .duty, who := "designated official", what := "notify airport operator of amendment adopted or rescind notice", refs := [⟨UsLaw.Cfr.T49.«s1542.105», "c/1", some 11⟩], quote := "designated official notifies the airport operator" },
-        { kind := .effect, who := "adopted amendment", what := "effective at least 30 days after receipt", exc := ["petitioned for reconsideration >= 15 days before effective date"], amt := ">= 30 days", refs := [⟨UsLaw.Cfr.T49.«s1542.105», "c/2", some 12⟩], quote := "becomes effective not less than 30" },
-        { kind := .duty, who := "airport operator", what := "send petition for reconsideration to designated official", refs := [⟨UsLaw.Cfr.T49.«s1542.105», "c/2", some 12⟩], quote := "airport operator must send the petition" },
-        { kind := .effect, who := "timely petition for reconsideration", what := "stays effective date of amendment", refs := [⟨UsLaw.Cfr.T49.«s1542.105», "c/2", some 12⟩], quote := "timely petition for reconsideration stays the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.105», "c/3", some 13⟩, rules := [{ kind := .duty, who := "designated official", what := "amend/withdraw notice or transmit petition to Administrator", refs := [⟨UsLaw.Cfr.T49.«s1542.105», "c/2", some 12⟩], quote := "designated official either amends or withdraws" },
-        { kind := .duty, who := "Administrator", what := "dispose of petition within 30 days of receipt", amt := "<= 30 days", refs := [⟨UsLaw.Cfr.T49.«s1542.105», "c/2", some 12⟩], quote := "Administrator disposes of the petition within 30 days of receipt by either directing" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.105», "d", some 14⟩, rules := [{ kind := .power, who := "designated official", what := "issue emergency amendment effective without stay on receipt", cond := ["emergency requiring immediate action makes procedures contrary to public interest"], refs := [⟨UsLaw.Cfr.T49.«s1542.105», "c", some 10⟩], quote := "designated official may issue an amendment" },
-        { kind := .duty, who := "designated official", what := "incorporate brief statement of reasons and findings in emergency amendment notice", refs := [⟨UsLaw.Cfr.T49.«s1542.105», "d", some 14⟩], quote := "designated official must incorporate in the" },
-        { kind := .permission, who := "airport operator", what := "file petition for reconsideration under paragraph (c)", refs := [⟨UsLaw.Cfr.T49.«s1542.105», "c", some 10⟩, ⟨UsLaw.Cfr.T49.«s1542.105», "d", some 14⟩], quote := "airport operator may file a petition" },
-        { kind := .effect, who := "petition for reconsideration", what := "does not stay effective date of emergency amendment", refs := [⟨UsLaw.Cfr.T49.«s1542.105», "d", some 14⟩], quote := "does not stay the effective date" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s1542_107 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1542.107»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.107», "a", some 0⟩, rules := [{ kind := .duty, who := "airport operator", what := "notify TSA when changes have occurred to specified conditions", when := "after approval of security program", refs := [⟨UsLaw.Cfr.T49.«s1542.107», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s1542.107», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s1542.107», "a/3", some 3⟩], quote := "each airport operator must notify TSA" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.107», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.107», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.107», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.107», "b", some 4⟩, rules := [{ kind := .duty, who := "airport operator", what := "notify TSA no more than 6 hours after discovery of changed condition", amt := "<= 6 hours", refs := [⟨UsLaw.Cfr.T49.«s1542.107», "a", some 0⟩], quote := "notify TSA no more than 6" },
-        { kind := .duty, who := "airport operator", what := "inform TSA of each interim measure being taken to maintain security", refs := [⟨UsLaw.Cfr.T49.«s1542.107», "a", some 0⟩], quote := "airport operator must inform TSA of" },
-        { kind := .duty, who := "interim measure", what := "be acceptable to TSA", refs := [⟨UsLaw.Cfr.T49.«s1542.107», "b", some 4⟩], quote := "Each interim measure must be acceptable" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.107», "c", some 5⟩, rules := [{ kind := .duty, who := "airport operator", what := "forward required information in writing to TSA within 72 hours", when := "changed conditions expected < 60 days duration", amt := "<= 72 hours, < 60 days", refs := [⟨UsLaw.Cfr.T49.«s1542.107», "b", some 4⟩], quote := "forward the information required in paragraph" },
-        { kind := .duty, who := "TSA", what := "notify airport operator of disposition of notification in writing", refs := [⟨UsLaw.Cfr.T49.«s1542.107», "c", some 5⟩], quote := "TSA will notify the airport operator" },
-        { kind := .effect, who := "approved written notification", what := "becomes part of airport security program for duration of changed condition", cond := ["approved by TSA"], refs := [⟨UsLaw.Cfr.T49.«s1542.107», "c", some 5⟩], quote := "written notification becomes a part of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.107», "d", some 6⟩, rules := [{ kind := .duty, who := "airport operator", what := "forward required information as proposed amendment within 30 days of discovery", when := "changed conditions expected >= 60 days duration", amt := "<= 30 days, >= 60 days", refs := [⟨UsLaw.Cfr.T49.«s1542.107», "b", some 4⟩, ⟨UsLaw.Cfr.T49.«s1542.105», "", none⟩], quote := "forward the information required in paragraph (b) of this section in the form of a proposed amendment" },
-        { kind := .duty, who := "TSA", what := "respond to amendment request in accordance with § 1542.105", refs := [⟨UsLaw.Cfr.T49.«s1542.105», "", none⟩, ⟨UsLaw.Cfr.T49.«s1542.107», "d", some 6⟩], quote := "TSA will respond to the request" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s1542_109 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1542.109»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.109», "", none⟩, rules := [{ kind := .power, who := "TSA", what := "approve security program providing for alternate measures", cond := ["overall safety and security not diminished", "service determined seasonal or infrequent"], quote := "TSA may approve a security program" }] }],
-    worded := [none] }
-
-noncomputable def c_s1542_111 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1542.111»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.111», "a", some 0⟩, rules := [{ kind := .power, who := "TSA", what := "approve exclusive area amendment to airport security program", refs := [⟨UsLaw.Cfr.T49.«s1542.201», "", none⟩, ⟨UsLaw.Cfr.T49.«s1542.203», "", none⟩, ⟨UsLaw.Cfr.T49.«s1542.205», "", none⟩], quote := "TSA may approve an amendment" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.111», "b", some 1⟩, rules := [{ kind := .duty, who := "airport operator and aircraft operator or foreign air carrier", what := "enter written, signed exclusive area agreement maintained in security program", quote := "An exclusive area agreement must be in writing" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.111», "b/1", some 2⟩, rules := [{ kind := .duty, who := "airport operator and aircraft operator or foreign air carrier", what := "include boundary description, map, and diagram of exclusive area", refs := [⟨UsLaw.Cfr.T49.«s1542.111», "b", some 1⟩], quote := "This agreement must contain the following" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.111», "b/2", some 3⟩, rules := [{ kind := .duty, who := "airport operator and aircraft operator or foreign air carrier", what := "include description of compliance measures", refs := [⟨UsLaw.Cfr.T49.«s1542.111», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s1542.201», "", none⟩, ⟨UsLaw.Cfr.T49.«s1542.203», "", none⟩, ⟨UsLaw.Cfr.T49.«s1542.205», "", none⟩], quote := "A description of the measures used" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.111», "b/3", some 4⟩, rules := [{ kind := .duty, who := "airport operator and aircraft operator or foreign air carrier", what := "include immediate notification and alternative measures procedures", refs := [⟨UsLaw.Cfr.T49.«s1542.111», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s1542.103», "a", some 0⟩], quote := "Procedures by which the aircraft operator" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.111», "c", some 5⟩, rules := [{ kind := .duty, who := "airport operator", what := "ensure existing exclusive area agreements meet requirements", when := "no later than November 14, 2002", refs := [⟨UsLaw.Cfr.T49.«s1544.227», "", none⟩], quote := "must meet the requirements of this section" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s1542_113 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1542.113»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.113», "a", some 0⟩, rules := [{ kind := .power, who := "TSA", what := "approve airport tenant security program", refs := [⟨UsLaw.Cfr.T49.«s1542.113», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s1542.113», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s1542.113», "a/3", some 3⟩, ⟨UsLaw.Cfr.T49.«s1542.113», "a/4", some 4⟩, ⟨UsLaw.Cfr.T49.«s1542.113», "a/5", some 5⟩], quote := "TSA may approve an airport tenant" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.113», "a/1", some 1⟩, rules := [{ kind := .duty, who := "tenant", what := "assume specified security measures for secured area, AOA, or SIDA", refs := [⟨UsLaw.Cfr.T49.«s1542.201», "", none⟩, ⟨UsLaw.Cfr.T49.«s1542.203», "", none⟩, ⟨UsLaw.Cfr.T49.«s1542.205», "", none⟩], quote := "The tenant must assume responsibility for" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.113», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "tenant", what := "assume responsibility for law enforcement support", refs := [⟨UsLaw.Cfr.T49.«s1542.215», "", none⟩], quote := "tenant may not assume responsibility for" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.113», "a/3", some 3⟩, rules := [{ kind := .duty, who := "tenant", what := "assume responsibility within leased or exclusive areas", quote := "tenant must assume the responsibility within" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.113», "a/4", some 4⟩, rules := [{ kind := .prohibition, who := "tenants", what := "share responsibility among tenants", quote := "shared responsibility among tenants is not permitted" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.113», "a/5", some 5⟩, rules := [{ kind := .duty, who := "TSA", what := "find tenant able and willing to carry out program", quote := "TSA must find that the tenant" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.113», "b", some 6⟩, rules := [{ kind := .duty, who := "airport operator and airport tenant", what := "maintain written, signed tenant program in airport security program", refs := [⟨UsLaw.Cfr.T49.«s1542.113», "b/1", some 7⟩, ⟨UsLaw.Cfr.T49.«s1542.113», "b/2", some 8⟩, ⟨UsLaw.Cfr.T49.«s1542.113», "b/3", some 9⟩, ⟨UsLaw.Cfr.T49.«s1542.113», "b/4", some 10⟩, ⟨UsLaw.Cfr.T49.«s1542.113», "b/5", some 11⟩, ⟨UsLaw.Cfr.T49.«s1542.113», "b/6", some 12⟩, ⟨UsLaw.Cfr.T49.«s1542.113», "b/7", some 13⟩, ⟨UsLaw.Cfr.T49.«s1542.113», "b/8", some 14⟩], quote := "An airport tenant security program must" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.113», "b/1", some 7⟩, rules := [{ kind := .duty, who := "airport operator and airport tenant", what := "include area boundary description and map in tenant security program", refs := [⟨UsLaw.Cfr.T49.«s1542.113», "b", some 6⟩], quote := "A description and a map of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.113», "b/2", some 8⟩, rules := [{ kind := .duty, who := "airport operator and airport tenant", what := "include description of assumed measures in tenant security program", refs := [⟨UsLaw.Cfr.T49.«s1542.113», "b", some 6⟩], quote := "A description of the measures the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.113», "b/3", some 9⟩, rules := [{ kind := .duty, who := "airport operator and airport tenant", what := "include monitoring and auditing compliance measures in tenant security program", refs := [⟨UsLaw.Cfr.T49.«s1542.113», "b", some 6⟩], quote := "Measures by which the airport operator" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.113», "b/4", some 10⟩, rules := [{ kind := .duty, who := "airport operator and airport tenant", what := "include monetary and other failure penalties in tenant security program", refs := [⟨UsLaw.Cfr.T49.«s1542.113», "b", some 6⟩], quote := "Monetary and other penalties to which" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.113», "b/5", some 11⟩, rules := [{ kind := .duty, who := "airport operator and airport tenant", what := "include program termination circumstances for cause in tenant security program", refs := [⟨UsLaw.Cfr.T49.«s1542.113», "b", some 6⟩], quote := "Circumstances under which the airport operator" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.113», "b/6", some 12⟩, rules := [{ kind := .duty, who := "airport operator and airport tenant", what := "include provision acknowledging TSA inspection in tenant security program", refs := [⟨UsLaw.Cfr.T49.«s1542.113», "b", some 6⟩, ⟨UsLaw.Cfr.T49.«s1542.5», "", none⟩], quote := "A provision acknowledging that the tenant" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.113», "b/7", some 13⟩, rules := [{ kind := .duty, who := "airport operator and airport tenant", what := "include provision acknowledging sensitive security information protection and penalties", refs := [⟨UsLaw.Cfr.T49.«s1542.113», "b", some 6⟩], quote := "A provision acknowledging that individuals who" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.113», "b/8", some 14⟩, rules := [{ kind := .duty, who := "airport operator and airport tenant", what := "include immediate notification and alternative measures procedures for changed conditions", refs := [⟨UsLaw.Cfr.T49.«s1542.113», "b", some 6⟩, ⟨UsLaw.Cfr.T49.«s1542.103», "a", some 0⟩], quote := "Procedures by which the tenant will" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.113», "c", some 15⟩, rules := [{ kind := .exemption, who := "airport operator", what := "not be found in violation of part 1542", cond := ["TSA approved tenant program", "c/1", "c/2"], refs := [⟨UsLaw.Cfr.T49.«s1542.113», "c/1", some 16⟩, ⟨UsLaw.Cfr.T49.«s1542.113», "c/2", some 17⟩], quote := "airport operator may not be found" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.113», "c/1", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.113», "c/2", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.113», "d", some 18⟩, rules := [{ kind := .power, who := "TSA", what := "amend or terminate airport tenant security program", refs := [⟨UsLaw.Cfr.T49.«s1542.105», "", none⟩], quote := "TSA may amend or terminate an" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s1542_201 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1542.201»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.201», "a", some 0⟩, rules := [{ kind := .duty, who := "airport operator", what := "establish at least one secured area", cond := ["required to have program under § 1542.103(a)"], refs := [⟨UsLaw.Cfr.T49.«s1542.103», "a", some 0⟩], quote := "must establish at least one secured" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.201», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.201», "b/1", some 2⟩, rules := [{ kind := .duty, who := "airport operator", what := "establish and carry out entry control measures for secured areas", refs := [⟨UsLaw.Cfr.T49.«s1542.207», "", none⟩], quote := "Establish and carry out measures for" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.201», "b/2", some 3⟩, rules := [{ kind := .duty, who := "airport operator", what := "provide for detection and response to unauthorized presence or movement", quote := "Provide for detection of, and response" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.201», "b/3", some 4⟩, rules := [{ kind := .duty, who := "airport operator", what := "establish and carry out personnel identification system", refs := [⟨UsLaw.Cfr.T49.«s1542.211», "", none⟩], quote := "Establish and carry out a personnel" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.201», "b/4", some 5⟩, rules := [{ kind := .duty, who := "airport operator", what := "verify employment history before authorizing unescorted access", refs := [⟨UsLaw.Cfr.T49.«s1542.209», "", none⟩], quote := "Subject each individual to employment history" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.201», "b/5", some 6⟩, rules := [{ kind := .duty, who := "airport operator", what := "train individual before granting unescorted access to secured area", refs := [⟨UsLaw.Cfr.T49.«s1542.213», "b", some 1⟩], quote := "Train each individual before granting unescorted" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.201», "b/6", some 7⟩, rules := [{ kind := .duty, who := "airport operator", what := "post warning signs at secured area access points and perimeter", when := "not later than November 14, 2003", quote := "Post signs at secured area access" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s1542_203 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1542.203»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.203», "a", some 0⟩, rules := [{ kind := .duty, who := "airport operator", what := "establish an AOA", cond := ["required to have program under § 1542.103(a)"], exc := ["entire area is designated secured area"], refs := [⟨UsLaw.Cfr.T49.«s1542.103», "a", some 0⟩], quote := "must establish an AOA, unless the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.203», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.203», "b/1", some 2⟩, rules := [{ kind := .duty, who := "airport operator", what := "establish and carry out measures controlling entry to AOA", refs := [⟨UsLaw.Cfr.T49.«s1542.207», "", none⟩], quote := "Establish and carry out measures for" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.203», "b/2", some 3⟩, rules := [{ kind := .duty, who := "airport operator", what := "provide detection of and response to unauthorized AOA access", quote := "Provide for detection of, and response" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.203», "b/3", some 4⟩, rules := [{ kind := .duty, who := "airport operator", what := "provide security information to individuals with unescorted access", refs := [⟨UsLaw.Cfr.T49.«s1542.213», "c", some 8⟩], quote := "Provide security information as described in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.203», "b/4", some 5⟩, rules := [{ kind := .duty, who := "airport operator", what := "post warning signs on AOA access points and perimeters", when := "not later than November 14, 2003", quote := "Post signs on AOA access points" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.203», "b/5", some 6⟩, rules := [{ kind := .permission, who := "airport operator", what := "designate AOA as SIDA or use alternative identification system", cond := ["approved by TSA"], refs := [⟨UsLaw.Cfr.T49.«s1542.205», "", none⟩], quote := "airport operator may designate all or" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s1542_205 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1542.205»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.205», "a", some 0⟩, rules := [{ kind := .duty, who := "airport operator", what := "establish at least one SIDA", cond := ["required to have complete program under § 1542.103(a)"], refs := [⟨UsLaw.Cfr.T49.«s1542.205», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s1542.205», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s1542.205», "a/3", some 3⟩, ⟨UsLaw.Cfr.T49.«s1542.103», "a", some 0⟩], quote := "must establish at least one SIDA" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.205», "a/1", some 1⟩, rules := [{ kind := .effect, who := "secured area", what := "is a SIDA", quote := "Each secured area must be a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.205», "a/2", some 2⟩, rules := [{ kind := .effect, who := "cargo air operations area", what := "is a SIDA", refs := [⟨UsLaw.Cfr.T49.«s1544.101», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s1544.101», "h", some 28⟩, ⟨UsLaw.Cfr.T49.«s1546.101», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s1546.101», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s1546.101», "e", some 4⟩], quote := "regularly used to load cargo on" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.205», "a/3", some 3⟩, rules := [{ kind := .effect, who := "accepted cargo area on airport", what := "is a SIDA", refs := [⟨UsLaw.Cfr.T49.«s1544.101», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s1544.101», "h", some 28⟩, ⟨UsLaw.Cfr.T49.«s1546.101», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s1546.101», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s1546.101», "e", some 4⟩], quote := "cargo is present after an aircraft" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.205», "a/4", some 4⟩, rules := [{ kind := .permission, who := "airport operator", what := "designate other airport areas as SIDAs", quote := "Other areas of the airport may" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.205», "b", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.205», "b/1", some 6⟩, rules := [{ kind := .duty, who := "airport operator", what := "establish and carry out personnel identification system in SIDA", refs := [⟨UsLaw.Cfr.T49.«s1542.211», "", none⟩], quote := "Establish and carry out a personnel" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.205», "b/2", some 7⟩, rules := [{ kind := .duty, who := "airport operator", what := "subject individuals to criminal history check before unescorted access", refs := [⟨UsLaw.Cfr.T49.«s1542.209», "", none⟩], quote := "Subject each individual to a criminal" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.205», "b/3", some 8⟩, rules := [{ kind := .duty, who := "airport operator", what := "train individuals before granting unescorted access to SIDA", refs := [⟨UsLaw.Cfr.T49.«s1542.213», "b", some 1⟩], quote := "Train each individual before granting unescorted" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.205», "c", some 9⟩, rules := [{ kind := .exemption, who := "airport operator", what := "establish a SIDA", cond := ["not required to have complete program"], refs := [⟨UsLaw.Cfr.T49.«s1542.103», "a", some 0⟩], quote := "not required to establish a SIDA" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s1542_207 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1542.207»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.207», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.207», "a/1", some 1⟩, rules := [{ kind := .duty, who := "airport operator", what := "ensure only authorized individuals enter secured area", exc := ["TSA approves alternative measures"], refs := [⟨UsLaw.Cfr.T49.«s1542.207», "b", some 4⟩, ⟨UsLaw.Cfr.T49.«s1542.201», "b/1", some 2⟩], quote := "Ensure that only those individuals authorized" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.207», "a/2", some 2⟩, rules := [{ kind := .duty, who := "airport operator", what := "immediately deny entry when access authority is withdrawn", exc := ["TSA approves alternative measures"], refs := [⟨UsLaw.Cfr.T49.«s1542.207», "b", some 4⟩, ⟨UsLaw.Cfr.T49.«s1542.201», "b/1", some 2⟩], quote := "Ensure that an individual is immediately" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.207», "a/3", some 3⟩, rules := [{ kind := .duty, who := "airport operator", what := "provide means to differentiate general from partial secured area access", exc := ["TSA approves alternative measures"], refs := [⟨UsLaw.Cfr.T49.«s1542.207», "b", some 4⟩, ⟨UsLaw.Cfr.T49.«s1542.201», "b/1", some 2⟩], quote := "Provide a means to differentiate between" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.207», "b", some 4⟩, rules := [{ kind := .power, who := "TSA", what := "approve amendment providing alternative access control measures", refs := [⟨UsLaw.Cfr.T49.«s1542.207», "a", some 0⟩], quote := "TSA may approve an amendment to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.207», "c", some 5⟩, rules := [{ kind := .duty, who := "airport operator", what := "incorporate accountability procedures to maintain entry control integrity", refs := [⟨UsLaw.Cfr.T49.«s1542.203», "b/1", some 2⟩], quote := "must incorporate accountability procedures to maintain" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.207», "d", some 6⟩, rules := [{ kind := .permission, who := "airport operator", what := "issue secondary access medium to authorized individual", cond := ["d/1", "d/2", "d/3", "d/4", "d/5"], refs := [⟨UsLaw.Cfr.T49.«s1542.207», "d/1", some 7⟩, ⟨UsLaw.Cfr.T49.«s1542.207», "d/2", some 8⟩, ⟨UsLaw.Cfr.T49.«s1542.207», "d/3", some 9⟩, ⟨UsLaw.Cfr.T49.«s1542.207», "d/4", some 10⟩, ⟨UsLaw.Cfr.T49.«s1542.207», "d/5", some 11⟩], quote := "airport operator may issue a second" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.207», "d/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.207», "d/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.207», "d/3", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.207», "d/4", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.207», "d/5", some 11⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s1542_209 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1542.209»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "a/1", some 1⟩, rules := [{ kind := .effect, who := "airport operator and airport user", what := "are within the scope of this section", quote := "Each airport operator and airport user." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "a/2", some 2⟩, rules := [{ kind := .effect, who := "individual with SIDA access or authorizer", what := "is within the scope of this section", refs := [⟨UsLaw.Cfr.T49.«s1542.209», "a/2", some 2⟩], quote := "Each individual currently having unescorted access" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "a/3", some 3⟩, rules := [{ kind := .effect, who := "individual seeking unescorted access authority", what := "is within the scope of this section", quote := "Each individual seeking unescorted access authority." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "a/4", some 4⟩, rules := [{ kind := .effect, who := "airport user and aircraft operator certifying", what := "are within the scope of this section", refs := [⟨UsLaw.Cfr.T49.«s1542.209», "ii/4/ii", some 80⟩], quote := "Each airport user and aircraft operator" },
-        { kind := .definition, who := "airport user", what := "person other than aircraft operator making certification", scope := "this section", refs := [⟨UsLaw.Cfr.T49.«s1544.229», "", none⟩], quote := "An airport user, for the purposes" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "b", some 5⟩, rules := [{ kind := .duty, who := "each airport operator", what := "ensure no individual granted unescorted access without CHRC", exc := ["individual falls under paragraph (m) exceptions"], refs := [⟨UsLaw.Cfr.T49.«s1542.209», "d", some 9⟩, ⟨UsLaw.Cfr.T49.«s1542.209», "ii/4", some 78⟩], quote := "each airport operator must ensure that" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "c/1", some 7⟩, rules := [{ kind := .duty, who := "each airport operator", what := "ensure no individual retains unescorted access without fingerprint", exc := ["individual falls under paragraph (m) exceptions"], when := "after December 6, 2002", refs := [⟨UsLaw.Cfr.T49.«s1542.209», "ii/4", some 78⟩], quote := "each airport operator must ensure that" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "c/2", some 8⟩, rules := [{ kind := .duty, who := "airport operator", what := "immediately suspend individual's unescorted access authority", cond := ["CHRC discloses disqualifying offense after Dec 6 1991"], when := "conviction or finding on/after Dec 6 1991", quote := "airport operator must immediately suspend that" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "d", some 9⟩, rules := [{ kind := .definition, who := "disqualifying criminal offense", what := "conviction or insanity finding of listed crime within 10y", refs := [⟨UsLaw.Cfr.T49.«s1542.209», "d/1", some 10⟩, ⟨UsLaw.Cfr.T49.«s1542.209», "d/2", some 11⟩, ⟨UsLaw.Cfr.T49.«s1542.209», "d/3", some 12⟩, ⟨UsLaw.Cfr.T49.«s1542.209», "d/4", some 13⟩, ⟨UsLaw.Cfr.T49.«s1542.209», "d/5", some 14⟩, ⟨UsLaw.Cfr.T49.«s1542.209», "d/6", some 15⟩, ⟨UsLaw.Cfr.T49.«s1542.209», "d/7", some 16⟩, ⟨UsLaw.Cfr.T49.«s1542.209», "d/8", some 17⟩, ⟨UsLaw.Cfr.T49.«s1542.209», "d/9", some 18⟩, ⟨UsLaw.Cfr.T49.«s1542.209», "d/10", some 19⟩, ⟨UsLaw.Cfr.T49.«s1542.209», "d/11", some 20⟩, ⟨UsLaw.Cfr.T49.«s1542.209», "d/12", some 21⟩, ⟨UsLaw.Cfr.T49.«s1542.209», "d/13", some 22⟩, ⟨UsLaw.Cfr.T49.«s1542.209», "d/14", some 23⟩, ⟨UsLaw.Cfr.T49.«s1542.209», "d/15", some 24⟩, ⟨UsLaw.Cfr.T49.«s1542.209», "d/16", some 25⟩, ⟨UsLaw.Cfr.T49.«s1542.209», "d/17", some 26⟩, ⟨UsLaw.Cfr.T49.«s1542.209», "d/18", some 27⟩, ⟨UsLaw.Cfr.T49.«s1542.209», "d/19", some 28⟩, ⟨UsLaw.Cfr.T49.«s1542.209», "d/20", some 29⟩, ⟨UsLaw.Cfr.T49.«s1542.209», "d/21", some 30⟩, ⟨UsLaw.Cfr.T49.«s1542.209», "d/22", some 31⟩, ⟨UsLaw.Cfr.T49.«s1542.209», "d/23", some 32⟩, ⟨UsLaw.Cfr.T49.«s1542.209», "d/24", some 33⟩, ⟨UsLaw.Cfr.T49.«s1542.209», "d/25", some 34⟩, ⟨UsLaw.Cfr.T49.«s1542.209», "d/26", some 35⟩, ⟨UsLaw.Cfr.T49.«s1542.209», "d/27", some 45⟩, ⟨UsLaw.Cfr.T49.«s1542.209», "d/28", some 46⟩], quote := "An individual has a disqualifying criminal" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "d/1", some 10⟩, rules := [{ kind := .other, who := "disqualifying criminal offense", what := "includes aircraft registration violations", refs := [⟨UsLaw.Usc.T49.«s46306», "", none⟩], quote := "Forgery of certificates, false marking of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "d/2", some 11⟩, rules := [{ kind := .other, who := "disqualifying criminal offense", what := "includes interference with air navigation", refs := [⟨UsLaw.Usc.T49.«s46308», "", none⟩], quote := "Interference with air navigation; 49 U.S.C." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "d/3", some 12⟩, rules := [{ kind := .other, who := "disqualifying criminal offense", what := "includes improper transportation of hazardous material", refs := [⟨UsLaw.Usc.T49.«s46312», "", none⟩], quote := "Improper transportation of a hazardous material;" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "d/4", some 13⟩, rules := [{ kind := .other, who := "disqualifying criminal offense", what := "includes aircraft piracy", refs := [⟨UsLaw.Usc.T49.«s46502», "", none⟩], quote := "Aircraft piracy; 49 U.S.C. 46502." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "d/5", some 14⟩, rules := [{ kind := .other, who := "disqualifying criminal offense", what := "includes interference with flight crew members", refs := [⟨UsLaw.Usc.T49.«s46504», "", none⟩], quote := "Interference with flight crew members or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "d/6", some 15⟩, rules := [{ kind := .other, who := "disqualifying criminal offense", what := "includes crimes aboard aircraft in flight", refs := [⟨UsLaw.Usc.T49.«s46506», "", none⟩], quote := "Commission of certain crimes aboard aircraft" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "d/7", some 16⟩, rules := [{ kind := .other, who := "disqualifying criminal offense", what := "includes carrying weapon or explosive aboard aircraft", refs := [⟨UsLaw.Usc.T49.«s46505», "", none⟩], quote := "Carrying a weapon or explosive aboard" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "d/8", some 17⟩, rules := [{ kind := .other, who := "disqualifying criminal offense", what := "includes conveying false information and threats", refs := [⟨UsLaw.Usc.T49.«s46507», "", none⟩], quote := "Conveying false information and threats; 49" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "d/9", some 18⟩, rules := [{ kind := .other, who := "disqualifying criminal offense", what := "includes aircraft piracy outside special aircraft jurisdiction", refs := [⟨UsLaw.Usc.T49.«s46502», "b", some 7⟩], quote := "Aircraft piracy outside the special aircraft" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "d/10", some 19⟩, rules := [{ kind := .other, who := "disqualifying criminal offense", what := "includes lighting violations involving controlled substances", refs := [⟨UsLaw.Usc.T49.«s46315», "", none⟩], quote := "Lighting violations involving transporting controlled substances;" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "d/11", some 20⟩, rules := [{ kind := .other, who := "disqualifying criminal offense", what := "includes unlawful entry into aircraft or airport area", refs := [⟨UsLaw.Usc.T49.«s46314», "", none⟩], quote := "Unlawful entry into an aircraft or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "d/12", some 21⟩, rules := [{ kind := .other, who := "disqualifying criminal offense", what := "includes destruction of aircraft or aircraft facility", refs := [⟨UsLaw.Usc.T18.«s32», "", none⟩], quote := "Destruction of an aircraft or aircraft" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "d/13", some 22⟩, rules := [{ kind := .other, who := "disqualifying criminal offense", what := "includes murder", quote := "Murder." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "d/14", some 23⟩, rules := [{ kind := .other, who := "disqualifying criminal offense", what := "includes assault with intent to murder", quote := "Assault with intent to murder." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "d/15", some 24⟩, rules := [{ kind := .other, who := "disqualifying criminal offense", what := "includes espionage", quote := "Espionage." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "d/16", some 25⟩, rules := [{ kind := .other, who := "disqualifying criminal offense", what := "includes sedition", quote := "Sedition." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "d/17", some 26⟩, rules := [{ kind := .other, who := "disqualifying criminal offense", what := "includes kidnapping or hostage taking", quote := "Kidnapping or hostage taking." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "d/18", some 27⟩, rules := [{ kind := .other, who := "disqualifying criminal offense", what := "includes treason", quote := "Treason." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "d/19", some 28⟩, rules := [{ kind := .other, who := "disqualifying criminal offense", what := "includes rape or aggravated sexual abuse", quote := "Rape or aggravated sexual abuse." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "d/20", some 29⟩, rules := [{ kind := .other, who := "disqualifying criminal offense", what := "includes unlawful weapon or explosive activity", quote := "Unlawful possession, use, sale, distribution," }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "d/21", some 30⟩, rules := [{ kind := .other, who := "disqualifying criminal offense", what := "includes extortion", quote := "Extortion." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "d/22", some 31⟩, rules := [{ kind := .other, who := "disqualifying criminal offense", what := "includes armed or felony unarmed robbery", quote := "Armed or felony unarmed robbery." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "d/23", some 32⟩, rules := [{ kind := .other, who := "disqualifying criminal offense", what := "includes distribution or intent to distribute controlled substance", quote := "Distribution of, or intent to distribute," }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "d/24", some 33⟩, rules := [{ kind := .other, who := "disqualifying criminal offense", what := "includes felony arson", quote := "Felony arson." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "d/25", some 34⟩, rules := [{ kind := .other, who := "disqualifying criminal offense", what := "includes felony involving a threat", quote := "Felony involving a threat." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "d/26", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "d/26/i", some 36⟩, rules := [{ kind := .other, who := "disqualifying criminal offense", what := "includes felony involving willful destruction of property", quote := "Willful destruction of property;" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "d/26/ii", some 37⟩, rules := [{ kind := .other, who := "disqualifying criminal offense", what := "includes felony involving controlled substance import/manufacture", quote := "Importation or manufacture of a controlled" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "d/26/iii", some 38⟩, rules := [{ kind := .other, who := "disqualifying criminal offense", what := "includes felony involving burglary", quote := "Burglary;" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "d/26/iv", some 39⟩, rules := [{ kind := .other, who := "disqualifying criminal offense", what := "includes felony involving theft", quote := "Theft;" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "d/26/v", some 40⟩, rules := [{ kind := .other, who := "disqualifying criminal offense", what := "includes felony involving dishonesty fraud or misrepresentation", quote := "Dishonesty, fraud, or misrepresentation;" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "d/26/vi", some 41⟩, rules := [{ kind := .other, who := "disqualifying criminal offense", what := "includes felony involving possession/distribution of stolen property", quote := "Possession or distribution of stolen property;" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "d/26/vii", some 42⟩, rules := [{ kind := .other, who := "disqualifying criminal offense", what := "includes felony involving aggravated assault", quote := "Aggravated assault;" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "d/26/viii", some 43⟩, rules := [{ kind := .other, who := "disqualifying criminal offense", what := "includes felony involving bribery", quote := "Bribery; or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "d/26/ix", some 44⟩, rules := [{ kind := .other, who := "disqualifying criminal offense", what := "includes felony involving illegal controlled substance possession", quote := "Illegal possession of a controlled substance" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "d/27", some 45⟩, rules := [{ kind := .other, who := "disqualifying criminal offense", what := "includes violence at international airports", refs := [⟨UsLaw.Usc.T18.«s37», "", none⟩], quote := "Violence at international airports; 18 U.S.C." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "d/28", some 46⟩, rules := [{ kind := .other, who := "disqualifying criminal offense", what := "includes conspiracy or attempt to commit listed offenses", refs := [⟨UsLaw.Cfr.T49.«s1542.209», "d", some 9⟩], quote := "Conspiracy or attempt to commit any" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "e/1", some 48⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "e/1/i", some 49⟩, rules := [{ kind := .duty, who := "airport operator", what := "provide application including disqualifying criminal offenses", when := "at time of fingerprinting", refs := [⟨UsLaw.Cfr.T49.«s1542.209», "d", some 9⟩], quote := "The disqualifying criminal offenses described in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "e/1/ii", some 50⟩, rules := [{ kind := .duty, who := "airport operator", what := "provide application including non-disqualification statement", when := "at time of fingerprinting", quote := "A statement that the individual signing" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "e/1/iii", some 51⟩, rules := [{ kind := .duty, who := "airport operator", what := "provide application informing of 24-hour reporting obligation", when := "at time of fingerprinting", refs := [⟨UsLaw.Cfr.T49.«s1542.209», "ii/4", some 78⟩], quote := "A statement informing the individual that" },
-        { kind := .permission, who := "airport operator", what := "use preprinted statements referring to 14 CFR 107.209", when := "after February 17, 2002", quote := "airport operator may use statements that" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "e/1/iv", some 52⟩, rules := [{ kind := .duty, who := "airport operator", what := "provide application containing specified good faith statement", when := "at time of fingerprinting", refs := [⟨UsLaw.Usc.T18.«s1001», "", none⟩], quote := "A statement reading, “The information I" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "e/1/v", some 53⟩, rules := [{ kind := .duty, who := "airport operator", what := "provide application with line for printed name", when := "at time of fingerprinting", quote := "A line for the printed name" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "e/1/vi", some 54⟩, rules := [{ kind := .duty, who := "airport operator", what := "provide application with line for signature and date", when := "at time of fingerprinting", quote := "A line for the individual's signature" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "e/2", some 55⟩, rules := [{ kind := .duty, who := "each individual", what := "complete and sign application prior to submitting fingerprints", when := "prior to submitting fingerprints", refs := [⟨UsLaw.Cfr.T49.«s1542.209», "e/1", some 48⟩], quote := "Each individual must complete and sign" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "e/3", some 56⟩, rules := [{ kind := .duty, who := "airport operator", what := "verify identity via two IDs and ensure legible name", when := "prior to fingerprinting", quote := "The airport operator must verify the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "e/4", some 57⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "e/4/i", some 58⟩, rules := [{ kind := .duty, who := "airport operator", what := "advise individual of right to copy of FBI record", cond := ["requested in writing"], quote := "A copy of the criminal record" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "e/4/ii", some 59⟩, rules := [{ kind := .duty, who := "airport operator", what := "advise individual that ASC is point of contact", quote := "The ASC is the individual's point" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "e/5", some 60⟩, rules := [{ kind := .duty, who := "airport operator", what := "collect control and process one set of fingerprints", quote := "The airport operator must collect, control," }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "e/6", some 61⟩, rules := [{ kind := .permission, who := "airport operator", what := "obtain and process fingerprints electronically or on cards", quote := "Fingerprints may be obtained and processed" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "e/7", some 62⟩, rules := [{ kind := .duty, who := "airport operator", what := "forward fingerprint submission to TSA as specified", refs := [⟨UsLaw.Cfr.T49.«s1542.209», "", none⟩], quote := "The fingerprint submission must be forwarded" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "f", some 63⟩, rules := [{ kind := .duty, who := "airport operators", what := "pay for all fingerprints in TSA-approved manner", amt := "designated rate", quote := "Airport operators must pay for all" },
-        { kind := .prohibition, who := "person", what := "submit individual personal checks for fingerprint payment", quote := "Individual personal checks are not acceptable." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "g/1", some 65⟩, rules := [{ kind := .duty, who := "airport operator", what := "determine arrest did not result in disqualifying offense", cond := ["CHRC shows arrest without disposition"], when := "before granting unescorted access authority", refs := [⟨UsLaw.Cfr.T49.«s1542.209», "d", some 9⟩], quote := "airport operator must determine, after investigation," },
-        { kind := .effect, who := "individual", what := "is not disqualified under this section", cond := ["no disposition or no disqualifying conviction/insanity finding"], refs := [⟨UsLaw.Cfr.T49.«s1542.209», "d", some 9⟩], quote := "the individual is not disqualified under" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "g/2", some 66⟩, rules := [{ kind := .duty, who := "airport operator", what := "suspend access within 45 days unless no disqualification", cond := ["CHRC discloses arrest without disposition"], when := "not later than 45 days", refs := [⟨UsLaw.Cfr.T49.«s1542.209», "d", some 9⟩], quote := "airport operator must suspend the individual's" },
-        { kind := .effect, who := "individual", what := "is not disqualified under this section", cond := ["no disposition or no disqualifying conviction/insanity finding"], refs := [⟨UsLaw.Cfr.T49.«s1542.209», "d", some 9⟩], quote := "individual is not disqualified under this" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "g/3", some 67⟩, rules := [{ kind := .permission, who := "airport operator", what := "make arrest determinations only for its issued individuals", refs := [⟨UsLaw.Cfr.T49.«s1542.209», "g/1", some 65⟩, ⟨UsLaw.Cfr.T49.«s1542.209», "g/2", some 66⟩, ⟨UsLaw.Cfr.T49.«s1542.209», "ii/4/ii", some 80⟩], quote := "airport operator may only make the" },
-        { kind := .prohibition, who := "airport operator", what := "make arrest determinations for individuals in § 1544.229", refs := [⟨UsLaw.Cfr.T49.«s1544.229», "", none⟩], quote := "airport operator may not make determinations" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "h/1", some 69⟩, rules := [{ kind := .duty, who := "airport operator", what := "advise individual of disqualifying record and provide copy", cond := ["individual requests FBI record copy"], when := "before final decision to deny access", refs := [⟨UsLaw.Cfr.T49.«s1542.209», "b", some 5⟩], quote := "airport operator must advise him or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "h/2", some 70⟩, rules := [{ kind := .duty, who := "airport operator", what := "notify individual that final grant/deny decision made", quote := "airport operator must notify an individual" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "h/3", some 71⟩, rules := [{ kind := .duty, who := "airport operator", what := "advise individual of disqualification and provide FBI copy", cond := ["individual requests FBI record copy"], when := "immediately following suspension of access", quote := "Immediately following the suspension of unescorted" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "h/3/i", some 72⟩, rules := [{ kind := .permission, who := "individual", what := "contact local jurisdiction and FBI to correct record", refs := [⟨UsLaw.Cfr.T49.«s1542.209», "i", some 73⟩, ⟨UsLaw.Cfr.T49.«s1542.209», "ii", some 74⟩], quote := "The individual may contact the local" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "i", some 73⟩, rules := [{ kind := .duty, who := "individual", what := "notify airport operator in writing of intent to correct", when := "within 30 days after being advised", quote := "individual must notify the airport operator" },
-        { kind := .duty, who := "airport operator", what := "obtain or accept revised FBI record or court copy", when := "prior to granting unescorted access authority", quote := "airport operator must obtain a copy," }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "ii", some 74⟩, rules := [{ kind := .power, who := "airport operator", what := "make final determination to deny unescorted access authority", cond := ["no notification received within 30 days"], when := "within 30 days", refs := [⟨UsLaw.Cfr.T49.«s1542.209», "h/1", some 69⟩], quote := "airport operator may make a final" },
-        { kind := .duty, who := "individual with access pre-12/6/2001", what := "notify airport operator in writing of intent to correct", when := "within 30 days after being advised", quote := "individual must notify the airport operator in" },
-        { kind := .duty, who := "airport operator", what := "obtain or accept revised FBI record or court copy", when := "prior to reinstating unescorted access", quote := "airport operator must obtain a copy, or" },
-        { kind := .power, who := "person", what := "use FBI criminal record information", scope := "carry out § 1542.209 and § 1544.229", refs := [⟨UsLaw.Cfr.T49.«s1544.229», "", none⟩], quote := "may be used only to carry" },
-        { kind := .prohibition, who := "person", what := "disseminate CHRC results to unauthorized persons", refs := [⟨UsLaw.Cfr.T49.«s1542.209», "ii/1", some 75⟩, ⟨UsLaw.Cfr.T49.«s1542.209», "ii/2", some 76⟩, ⟨UsLaw.Cfr.T49.«s1542.209», "ii/3", some 77⟩, ⟨UsLaw.Cfr.T49.«s1542.209», "ii/4", some 78⟩], quote := "No person may disseminate the results" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "ii/1", some 75⟩, rules := [{ kind := .exemption, who := "person", what := "disseminate CHRC results to individual or authorized representative", refs := [⟨UsLaw.Cfr.T49.«s1542.209», "ii", some 74⟩], quote := "The individual to whom the record" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "ii/2", some 76⟩, rules := [{ kind := .exemption, who := "person", what := "disseminate CHRC results to officials of other airport operators", refs := [⟨UsLaw.Cfr.T49.«s1542.209», "ii", some 74⟩], quote := "Officials of other airport operators who" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "ii/3", some 77⟩, rules := [{ kind := .exemption, who := "person", what := "disseminate CHRC results to aircraft operators for access/screening", refs := [⟨UsLaw.Cfr.T49.«s1542.209», "ii", some 74⟩], quote := "Aircraft operators who are determining whether" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "ii/4", some 78⟩, rules := [{ kind := .exemption, who := "person", what := "disseminate CHRC results to others designated by TSA", refs := [⟨UsLaw.Cfr.T49.«s1542.209», "ii", some 74⟩], quote := "Others designated by TSA." },
-        { kind := .duty, who := "airport operator", what := "maintain identification media information electronically or paper", refs := [⟨UsLaw.Cfr.T49.«s1542.209», "ii/4", some 78⟩], quote := "airport operator must maintain the following" },
-        { kind := .duty, who := "airport operator", what := "physically maintain control and destroy fingerprint application/records", exc := ["airport operator received certification under paragraph (n)"], refs := [⟨UsLaw.Cfr.T49.«s1542.209», "ii/4/ii", some 80⟩], quote := "airport operator must physically maintain, control," },
-        { kind := .effect, who := "direct airport operator employees", what := "only ones permitted to handle criminal records", quote := "Only direct airport operator employees may" },
-        { kind := .duty, who := "airport operator", what := "maintain certifications provided under paragraph (n)", refs := [⟨UsLaw.Cfr.T49.«s1542.209», "ii/4/ii", some 80⟩], quote := "airport operator must maintain the certifications" },
-        { kind := .duty, who := "airport operator", what := "maintain records protecting individual confidentiality", quote := "records required by this section must" },
-        { kind := .duty, who := "airport operator", what := "maintain records until 180 days after access termination", when := "until 180 days after termination", quote := "must be maintained until 180 days" },
-        { kind := .duty, who := "airport operator", what := "destroy criminal record when files no longer maintained", when := "when files are no longer maintained", quote := "criminal record must be destroyed." },
-        { kind := .duty, who := "individual with access on Dec 6 2001", what := "report disqualifying offense and surrender SIDA medium", when := "by January 7, 2002", refs := [⟨UsLaw.Cfr.T49.«s1542.209», "d", some 9⟩], quote := "must, by January 7, 2002, report" },
-        { kind := .duty, who := "individual with unescorted access", what := "report offense and surrender SIDA access medium", when := "within 24 hours of conviction/insanity finding", refs := [⟨UsLaw.Cfr.T49.«s1542.209», "d", some 9⟩], quote := "must report the offense to the" },
-        { kind := .duty, who := "airport operator", what := "determine status of conviction", cond := ["info indicates access holder has disqualifying offense"], quote := "airport operator must determine the status" },
-        { kind := .duty, who := "airport operator", what := "immediately revoke unescorted access authority", cond := ["disqualifying offense is confirmed"], quote := "airport operator must immediately revoke any" },
-        { kind := .duty, who := "airport operator", what := "authorize unescorted access to investigated government employee", refs := [⟨UsLaw.Cfr.T49.«s1542.209», "ii/4", some 78⟩], quote := "airport operator must authorize the following" },
-        { kind := .permission, who := "airport operator", what := "authorize unescorted access to continuously employed individual", refs := [⟨UsLaw.Cfr.T49.«s1542.209», "ii/4/i", some 79⟩, ⟨UsLaw.Cfr.T49.«s1542.209», "ii/4/ii", some 80⟩], quote := "airport operator may authorize the following" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "ii/4/i", some 79⟩, rules := [{ kind := .effect, who := "continuously employed access holder", what := "eligible for unescorted access under paragraph (m)(2)", quote := "individual who has been continuously employed" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.209», "ii/4/ii", some 80⟩, rules := [{ kind := .effect, who := "continuously employed screening personnel", what := "eligible for unescorted access under paragraph (m)(2)", quote := "individual who has been continuously employed by" },
-        { kind := .effect, who := "airport operator", what := "complies with (b) or (c) by accepting certification", refs := [⟨UsLaw.Cfr.T49.«s1542.209», "b", some 5⟩, ⟨UsLaw.Cfr.T49.«s1542.209», "c/1", some 7⟩, ⟨UsLaw.Cfr.T49.«s1544.229», "", none⟩], quote := "airport operator is in compliance with" },
-        { kind := .prohibition, who := "airport operator", what := "require aircraft operator to provide copy of CHRC", cond := ["airport operator accepts aircraft operator certification"], quote := "airport operator may not require the" },
-        { kind := .duty, who := "airport operator", what := "designate ASC or employee for record destruction", refs := [⟨UsLaw.Cfr.T49.«s1542.209», "ii/4", some 78⟩], quote := "Designate the ASC, in the security" },
-        { kind := .duty, who := "airport operator", what := "designate ASC to receive correction notifications", quote := "Designate the ASC, in the security program," },
-        { kind := .duty, who := "airport operator", what := "audit employment history investigations in security program", refs := [⟨UsLaw.Cfr.T14.«s107.31», "", none⟩], quote := "Audit the employment history investigations performed" },
-        { kind := .duty, who := "airport user", what := "report info indicating individual may have disqualifying offense", quote := "airport user must report to the" },
-        { kind := .duty, who := "airport user", what := "maintain and control employment history investigation files", exc := ["airport operator decides to maintain and control"], refs := [⟨UsLaw.Cfr.T49.«s1542.209», "ii/4", some 78⟩], quote := "airport user must maintain and control," },
-        { kind := .duty, who := "airport user", what := "provide custodian info, location address, and phone", quote := "airport user must provide the airport" },
-        { kind := .duty, who := "airport user", what := "provide airport operator and TSA with file access", quote := "airport user must provide the airport operator" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 65, some 66, some 67, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80] }
-
-noncomputable def c_s1542_211 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1542.211»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.211», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.211», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.211», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "airport operator", what := "include full-face image name employer and ID number", scope := "personnel identification media", quote := "Convey a full-face image, full name," }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.211», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "airport operator", what := "indicate access and movement privileges clearly", scope := "personnel identification media", quote := "Indicate clearly the scope of the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.211», "a/1/iii", some 4⟩, rules := [{ kind := .duty, who := "airport operator", what := "indicate expiration date clearly", scope := "personnel identification media", quote := "Indicate clearly an expiration date; and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.211», "a/1/iv", some 5⟩, rules := [{ kind := .duty, who := "airport operator", what := "ensure media are readily observable for challenge", scope := "personnel identification media", quote := "Are of sufficient size and appearance" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.211», "a/2", some 6⟩, rules := [{ kind := .duty, who := "airport operator", what := "ensure identification medium displayed on outermost garment", exc := ["individual is under escort"], scope := "secured area or SIDA", quote := "continuously displays the identification medium issued" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.211», "a/3", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.211», "a/3/i", some 8⟩, rules := [{ kind := .duty, who := "airport operator", what := "retrieve expired media and media of unauthorized persons", quote := "Retrieving expired identification media and media" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.211», "a/3/ii", some 9⟩, rules := [{ kind := .duty, who := "airport operator", what := "report lost or stolen identification media", quote := "Reporting lost or stolen identification media." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.211», "a/3/iii", some 10⟩, rules := [{ kind := .duty, who := "airport operator", what := "secure unissued identification media stock and supplies", quote := "Securing unissued identification media stock and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.211», "a/3/iv", some 11⟩, rules := [{ kind := .duty, who := "airport operator", what := "audit identification system at least annually", when := "at minimum once a year", quote := "Auditing the system at a minimum" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.211», "a/3/v", some 12⟩, rules := [{ kind := .duty, who := "airport operator", what := "revalidate system or reissue media when unaccounted for", quote := "revalidate the identification system or reissue" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.211», "a/3/vi", some 13⟩, rules := [{ kind := .duty, who := "airport operator", what := "ensure only one identification medium issued per individual", exc := ["individual employed with multiple companies"], quote := "Ensure that only one identification medium" },
-        { kind := .permission, who := "airport operator", what := "issue replacement ID only upon written loss declaration", quote := "replacement identification medium may only be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.211», "b", some 14⟩, rules := [{ kind := .permission, who := "airport operator", what := "issue temporary personnel identification media per program", quote := "airport operator may issue personnel identification" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.211», "b/1", some 15⟩, rules := [{ kind := .duty, who := "airport operator", what := "include procedures to retrieve temporary identification media", scope := "temporary identification media system", quote := "Retrieve temporary identification media;" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.211», "b/2", some 16⟩, rules := [{ kind := .duty, who := "airport operator", what := "authorize temporary media use for limited time only", scope := "temporary identification media system", quote := "Authorize the use of a temporary" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.211», "b/3", some 17⟩, rules := [{ kind := .duty, who := "airport operator", what := "ensure temporary media distinct and display expiration date", scope := "temporary identification media system", quote := "Ensure that temporary media are distinct" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.211», "b/4", some 18⟩, rules := [{ kind := .duty, who := "airport operator", what := "ensure access identification media meet § 1542.207(d) criteria", scope := "temporary identification media system", refs := [⟨UsLaw.Cfr.T49.«s1542.207», "d", some 6⟩], quote := "meet the criteria of § 1542.207(d)." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.211», "c", some 19⟩, rules := [{ kind := .power, who := "TSA", what := "approve amendment allowing third-party identification media", quote := "TSA may approve an amendment to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.211», "d", some 20⟩, rules := [{ kind := .duty, who := "each airport operator", what := "establish challenge program requiring unescorted access holders challenge", scope := "secured areas and SIDAs", refs := [⟨UsLaw.Cfr.T49.«s1542.211», "d/1", some 21⟩, ⟨UsLaw.Cfr.T49.«s1542.211», "d/2", some 22⟩, ⟨UsLaw.Cfr.T49.«s1542.211», "d/3", some 23⟩], quote := "Each airport operator must establish and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.211», "d/1", some 21⟩, rules := [{ kind := .duty, who := "airport operator", what := "apply challenge procedure uniformly across all areas", scope := "secured areas, SIDAs, exclusive areas", quote := "Apply uniformly in secured areas, SIDAs," }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.211», "d/2", some 22⟩, rules := [{ kind := .duty, who := "airport operator", what := "describe challenge or reporting procedures and notification", scope := "challenge program", quote := "Describe how to challenge an individual" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.211», "d/3", some 23⟩, rules := [{ kind := .duty, who := "airport operator", what := "describe challenge procedure support including law enforcement", scope := "challenge program", quote := "Describe support of challenge procedures, including" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.211», "e", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.211», "e/1", some 25⟩, rules := [{ kind := .duty, who := "airport operator", what := "ensure only unescorted access holders escort others", scope := "escorting procedures", quote := "Ensure that only individuals with unescorted" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.211», "e/2", some 26⟩, rules := [{ kind := .duty, who := "airport operator", what := "ensure escorted individuals continuously accompanied or monitored", scope := "escorting procedures", quote := "Ensure that the escorted individuals are" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.211», "e/3", some 27⟩, rules := [{ kind := .duty, who := "airport operator", what := "identify escort action if escorted individual unauthorizedly acts", scope := "escorting procedures", quote := "Identify what action is to be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.211», "e/4", some 28⟩, rules := [{ kind := .duty, who := "airport operator", what := "prescribe law enforcement support for escort procedures", scope := "escorting procedures", quote := "Prescribe law enforcement support for escort" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.211», "e/5", some 29⟩, rules := [{ kind := .duty, who := "airport operator", what := "ensure unscreened sterile area escorts remain until exit", refs := [⟨UsLaw.Cfr.T49.«s1544.201», "", none⟩, ⟨UsLaw.Cfr.T49.«s1546.201», "", none⟩], quote := "Ensure that individuals escorted into a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.211», "f", some 30⟩, rules := [{ kind := .duty, who := "each airport operator", what := "implement identification systems by deadline", when := "not later than November 14, 2003", refs := [⟨UsLaw.Cfr.T49.«s1542.211», "", none⟩], quote := "identification systems described in this section" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30] }
-
-noncomputable def c_s1542_213 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1542.213»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.213», "a", some 0⟩, rules := [{ kind := .duty, who := "each airport operator", what := "ensure security personnel receive required security briefings", quote := "Each airport operator must ensure that" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.213», "b", some 1⟩, rules := [{ kind := .prohibition, who := "an airport operator", what := "authorize unescorted access to secured area or SIDA", exc := ["individual completed TSA-approved curriculum training", "provided in § 1542.5"], refs := [⟨UsLaw.Cfr.T49.«s1542.5», "", none⟩], quote := "An airport operator may not authorize" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.213», "b/1", some 2⟩, rules := [{ kind := .duty, who := "each airport operator", what := "include unescorted access authority in curriculum", refs := [⟨UsLaw.Cfr.T49.«s1542.213», "b", some 1⟩], quote := "include at least the following topics—" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.213», "b/2", some 3⟩, rules := [{ kind := .duty, who := "each airport operator", what := "include access and identification media control in curriculum", refs := [⟨UsLaw.Cfr.T49.«s1542.213», "b", some 1⟩], quote := "Control, use, and display of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.213», "b/3", some 4⟩, rules := [{ kind := .duty, who := "each airport operator", what := "include escort and challenge procedures in curriculum", refs := [⟨UsLaw.Cfr.T49.«s1542.213», "b", some 1⟩], quote := "Escort and challenge procedures and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.213», "b/4", some 5⟩, rules := [{ kind := .duty, who := "each airport operator", what := "include security responsibilities in curriculum", refs := [⟨UsLaw.Cfr.T49.«s1542.213», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s1540.105», "", none⟩], quote := "Security responsibilities as specified in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.213», "b/5", some 6⟩, rules := [{ kind := .duty, who := "each airport operator", what := "include SSI divulgement restrictions in curriculum", refs := [⟨UsLaw.Cfr.T49.«s1542.213», "b", some 1⟩], quote := "Restrictions on divulging sensitive security" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.213», "b/6", some 7⟩, rules := [{ kind := .duty, who := "each airport operator", what := "include any other program-specified topics in curriculum", refs := [⟨UsLaw.Cfr.T49.«s1542.213», "b", some 1⟩], quote := "Any other topics specified in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.213», "c", some 8⟩, rules := [{ kind := .prohibition, who := "an airport operator", what := "authorize unescorted access to the AOA", exc := ["individual provided information under security program", "provided in § 1542.5"], refs := [⟨UsLaw.Cfr.T49.«s1542.5», "", none⟩], quote := "An airport operator may not authorize" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.213», "c/1", some 9⟩, rules := [{ kind := .duty, who := "each airport operator", what := "include unescorted access authority in AOA information", refs := [⟨UsLaw.Cfr.T49.«s1542.213», "c", some 8⟩], quote := "including—" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.213», "c/2", some 10⟩, rules := [{ kind := .duty, who := "each airport operator", what := "include media control and display in AOA information", cond := ["appropriate"], refs := [⟨UsLaw.Cfr.T49.«s1542.213», "c", some 8⟩], quote := "Control, use, and display of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.213», "c/3", some 11⟩, rules := [{ kind := .duty, who := "each airport operator", what := "include escort and challenge procedures in AOA information", cond := ["applicable"], refs := [⟨UsLaw.Cfr.T49.«s1542.213», "c", some 8⟩], quote := "Escort and challenge procedures and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.213», "c/4", some 12⟩, rules := [{ kind := .duty, who := "each airport operator", what := "include security responsibilities in AOA information", refs := [⟨UsLaw.Cfr.T49.«s1542.213», "c", some 8⟩, ⟨UsLaw.Cfr.T49.«s1540.105», "", none⟩], quote := "Security responsibilities as specified in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.213», "c/5", some 13⟩, rules := [{ kind := .duty, who := "each airport operator", what := "include SSI divulgement restrictions in AOA information", refs := [⟨UsLaw.Cfr.T49.«s1542.213», "c", some 8⟩], quote := "Restrictions on divulging sensitive security" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.213», "c/6", some 14⟩, rules := [{ kind := .duty, who := "each airport operator", what := "include other program-specified topics in AOA information", refs := [⟨UsLaw.Cfr.T49.«s1542.213», "c", some 8⟩], quote := "Any other topics specified in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.213», "d", some 15⟩, rules := [{ kind := .duty, who := "each airport operator", what := "maintain record of training and information", when := "for 180 days after access termination", refs := [⟨UsLaw.Cfr.T49.«s1542.213», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s1542.213», "c", some 8⟩], quote := "Each airport operator must maintain a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.213», "e", some 16⟩, rules := [{ kind := .permission, who := "each airport operator", what := "provide responsibility training by making relevant security information available", cond := ["person had SIDA unescorted access on November 14, 2001"], refs := [⟨UsLaw.Cfr.T49.«s1540.105», "", none⟩], quote := "training on responsibility under § 1540.105" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.213», "f", some 17⟩, rules := [{ kind := .duty, who := "each airport operator", what := "implement training described in paragraph (c)", when := "not later than November 14, 2002", refs := [⟨UsLaw.Cfr.T49.«s1542.213», "c", some 8⟩], quote := "Training described in paragraph (c) of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s1542_215 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1542.215»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.215», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.215», "a/1", some 1⟩, rules := [{ kind := .duty, who := "each airport operator required to have security program under § 1542.103(a) or (b)", what := "provide adequate law enforcement personnel to support security program", refs := [⟨UsLaw.Cfr.T49.«s1542.103», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s1542.103», "b", some 37⟩, ⟨UsLaw.Cfr.T49.«s1542.217», "", none⟩], quote := "Law enforcement personnel in the number" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.215», "a/2", some 2⟩, rules := [{ kind := .duty, who := "each airport operator required to have security program under § 1542.103(a) or (b)", what := "provide adequate uniformed law enforcement personnel to support screening systems", exc := ["TSA provides Federal law enforcement support"], refs := [⟨UsLaw.Cfr.T49.«s1542.103», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s1542.103», "b", some 37⟩], quote := "Uniformed law enforcement personnel in the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.215», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.215», "b/1", some 4⟩, rules := [{ kind := .duty, who := "each airport required to have security program under § 1542.103(c)", what := "ensure law enforcement personnel available and committed to respond", refs := [⟨UsLaw.Cfr.T49.«s1542.103», "c", some 46⟩], quote := "Law enforcement personnel are available and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.215», "b/2", some 5⟩, rules := [{ kind := .duty, who := "each airport required to have security program under § 1542.103(c)", what := "provide request procedures for law enforcement support to aircraft operators", refs := [⟨UsLaw.Cfr.T49.«s1542.103», "c", some 46⟩], quote := "The procedures by which to request" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s1542_217 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1542.217»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.217», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.217», "a/1", some 1⟩, rules := [{ kind := .duty, who := "each airport operator", what := "ensure law enforcement personnel have required arrest authority", refs := [⟨UsLaw.Cfr.T49.«s1542.215», "", none⟩, ⟨UsLaw.Cfr.T49.«s1542.217», "b", some 5⟩], quote := "Have arrest authority described in paragraph" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.217», "a/2", some 2⟩, rules := [{ kind := .duty, who := "each airport operator", what := "ensure law enforcement personnel are identifiable by indicia", refs := [⟨UsLaw.Cfr.T49.«s1542.215», "", none⟩], quote := "Are identifiable by appropriate indicia of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.217», "a/3", some 3⟩, rules := [{ kind := .duty, who := "each airport operator", what := "ensure law enforcement personnel are armed and authorized", refs := [⟨UsLaw.Cfr.T49.«s1542.215», "", none⟩], quote := "Are armed with a firearm and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.217», "a/4", some 4⟩, rules := [{ kind := .duty, who := "each airport operator", what := "ensure law enforcement personnel completed required training", refs := [⟨UsLaw.Cfr.T49.«s1542.215», "", none⟩, ⟨UsLaw.Cfr.T49.«s1542.217», "c", some 8⟩, ⟨UsLaw.Cfr.T49.«s1542.217», "d", some 16⟩], quote := "Have completed a training program that" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.217», "b", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.217», "b/1", some 6⟩, rules := [{ kind := .duty, who := "each airport operator", what := "ensure personnel have authority to arrest for crime committed in presence", refs := [⟨UsLaw.Cfr.T49.«s1542.215», "", none⟩], quote := "A crime committed in the presence" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.217», "b/2", some 7⟩, rules := [{ kind := .duty, who := "each airport operator", what := "ensure personnel have authority to arrest for believed felony", refs := [⟨UsLaw.Cfr.T49.«s1542.215», "", none⟩], quote := "A felony, when the individual has" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.217», "c", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.217», "c/1", some 9⟩, rules := [{ kind := .duty, who := "each airport operator", what := "meet comparable jurisdiction training standards in program", refs := [⟨UsLaw.Cfr.T49.«s1542.217», "a/4", some 4⟩], quote := "Meet the training standard for law" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.217», "c/2", some 10⟩, rules := [{ kind := .duty, who := "each airport operator", what := "specify and require TSA-acceptable private law enforcement training standards", cond := ["jurisdiction does not prescribe standards meeting paragraph (a)"], refs := [⟨UsLaw.Cfr.T49.«s1542.217», "a/4", some 4⟩, ⟨UsLaw.Cfr.T49.«s1542.217», "a", some 0⟩], quote := "Specify and require training standards for" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.217», "c/3", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.217», "c/3/i", some 12⟩, rules := [{ kind := .duty, who := "each airport operator", what := "include firearms training in program", refs := [⟨UsLaw.Cfr.T49.«s1542.217», "a/4", some 4⟩], quote := "The use of firearms;" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.217», "c/3/ii", some 13⟩, rules := [{ kind := .duty, who := "each airport operator", what := "include courteous and efficient treatment training in program", refs := [⟨UsLaw.Cfr.T49.«s1542.217», "a/4", some 4⟩], quote := "The courteous and efficient treatment of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.217», "c/3/iii", some 14⟩, rules := [{ kind := .duty, who := "each airport operator", what := "include security program responsibilities training in program", refs := [⟨UsLaw.Cfr.T49.«s1542.217», "a/4", some 4⟩], quote := "The responsibilities of law enforcement personnel" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.217», "c/3/iv", some 15⟩, rules := [{ kind := .duty, who := "each airport operator", what := "include any other TSA-determined subject in program", refs := [⟨UsLaw.Cfr.T49.«s1542.217», "a/4", some 4⟩], quote := "Any other subject TSA determines is" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.217», "d", some 16⟩, rules := [{ kind := .duty, who := "each airport operator", what := "document and maintain training program documentation", when := "until 180 days after departure or removal", refs := [⟨UsLaw.Cfr.T49.«s1542.217», "a/4", some 4⟩], quote := "Each airport operator must document the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s1542_219 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1542.219»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.219», "a", some 0⟩, rules := [{ kind := .power, who := "TSA", what := "authorize airport operator to use Federal personnel on reimbursable basis", cond := ["TSA decides not enough qualified personnel are available"], refs := [⟨UsLaw.Cfr.T49.«s1542.215», "", none⟩], quote := "TSA may authorize the airport operator" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.219», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.219», "b/1", some 2⟩, rules := [{ kind := .duty, who := "each airport operator submitting Federal personnel request", what := "include passenger enplanement numbers in request", refs := [⟨UsLaw.Cfr.T49.«s1542.219», "a", some 0⟩], quote := "The number of passengers enplaned at" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.219», "b/2", some 3⟩, rules := [{ kind := .duty, who := "each airport operator submitting Federal personnel request", what := "include anticipated unlawful interference risk in request", refs := [⟨UsLaw.Cfr.T49.«s1542.219», "a", some 0⟩], quote := "The anticipated risk of criminal violence," }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.219», "b/3", some 4⟩, rules := [{ kind := .duty, who := "each airport operator submitting Federal personnel request", what := "include copy of program law enforcement support portion in request", refs := [⟨UsLaw.Cfr.T49.«s1542.219», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s1542.215», "", none⟩], quote := "A copy of that portion of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.219», "b/4", some 5⟩, rules := [{ kind := .duty, who := "each airport operator submitting Federal personnel request", what := "include availability of qualified personnel and effort description in request", refs := [⟨UsLaw.Cfr.T49.«s1542.219», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s1542.217», "", none⟩], quote := "The availability of law enforcement personnel" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.219», "b/5", some 6⟩, rules := [{ kind := .duty, who := "each airport operator submitting Federal personnel request", what := "include estimate of Federal personnel needed and period in request", refs := [⟨UsLaw.Cfr.T49.«s1542.219», "a", some 0⟩], quote := "The airport operator's estimate of the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.219», "b/6", some 7⟩, rules := [{ kind := .duty, who := "each airport operator submitting Federal personnel request", what := "include statement acknowledging reimbursement responsibility in request", refs := [⟨UsLaw.Cfr.T49.«s1542.219», "a", some 0⟩], quote := "A statement acknowledging responsibility for providing" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.219», "b/7", some 8⟩, rules := [{ kind := .duty, who := "each airport operator submitting Federal personnel request", what := "include any other necessary information in request", refs := [⟨UsLaw.Cfr.T49.«s1542.219», "a", some 0⟩], quote := "Any other information TSA considers necessary." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.219», "c", some 9⟩, rules := [{ kind := .power, who := "TSA", what := "authorize use of Federal agency personnel on reimbursable basis", quote := "TSA may authorize, on a reimbursable" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s1542_221 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1542.221»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.221», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.221», "a/1", some 1⟩, rules := [{ kind := .duty, who := "each airport operator", what := "ensure record made of each law enforcement action", quote := "A record is made of each" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.221», "a/2", some 2⟩, rules := [{ kind := .duty, who := "each airport operator", what := "maintain record for minimum 180 days", refs := [⟨UsLaw.Cfr.T49.«s1542.221», "a/1", some 1⟩], quote := "The record is maintained for a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.221», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.221», "b/1", some 4⟩, rules := [{ kind := .duty, who := "each airport operator", what := "include passenger-screening weapons, explosives, and incendiaries data in records", exc := ["authorized by TSA"], refs := [⟨UsLaw.Cfr.T49.«s1542.221», "a", some 0⟩], quote := "The number and type of weapons," }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.221», "b/2", some 5⟩, rules := [{ kind := .duty, who := "each airport operator", what := "include number of aircraft piracy acts and attempts in records", exc := ["authorized by TSA"], refs := [⟨UsLaw.Cfr.T49.«s1542.221», "a", some 0⟩], quote := "The number of acts and attempted" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.221», "b/3", some 6⟩, rules := [{ kind := .duty, who := "each airport operator", what := "include bomb threats, bombs found, and detonations in records", exc := ["authorized by TSA"], refs := [⟨UsLaw.Cfr.T49.«s1542.221», "a", some 0⟩], quote := "The number of bomb threats received," }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.221», "b/4", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.221», "b/4/i", some 8⟩, rules := [{ kind := .duty, who := "each airport operator", what := "include name, address, and immediate disposition of arrestees", exc := ["authorized by TSA"], refs := [⟨UsLaw.Cfr.T49.«s1542.221», "a", some 0⟩], quote := "Name, address, and the immediate" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.221», "b/4/ii", some 9⟩, rules := [{ kind := .duty, who := "each airport operator", what := "include type of weapon, explosive, or incendiary confiscated", exc := ["authorized by TSA"], refs := [⟨UsLaw.Cfr.T49.«s1542.221», "a", some 0⟩], quote := "Type of weapon, explosive, or incendiary" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.221», "b/4/iii", some 10⟩, rules := [{ kind := .duty, who := "each airport operator", what := "include identification of associated aircraft operators or foreign air carriers", exc := ["authorized by TSA"], refs := [⟨UsLaw.Cfr.T49.«s1542.221», "a", some 0⟩], quote := "Identification of the aircraft operators or" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s1542_3 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1542.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.3», "a", some 0⟩, rules := [{ kind := .duty, who := "airport operator", what := "designate one or more ASCs in its security program", quote := "Each airport operator must designate one" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.3», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.3», "b/1", some 2⟩, rules := [{ kind := .duty, who := "airport operator", what := "ensure ASC serves as primary and immediate contact with TSA", quote := "Serve as the airport operator's primary" },
-        { kind := .permission, who := "individual designated as an ASC", what := "perform other duties in addition to ASC duties", quote := "may perform other duties in addition" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.3», "b/2", some 3⟩, rules := [{ kind := .duty, who := "airport operator", what := "ensure one or more ASCs is available to TSA 24-hours", quote := "Is available to TSA on a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.3», "b/3", some 4⟩, rules := [{ kind := .duty, who := "airport operator", what := "ensure ASC reviews security functions for effectiveness and compliance", quote := "Review with sufficient frequency all security-related" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.3», "b/4", some 5⟩, rules := [{ kind := .duty, who := "airport operator", what := "ensure ASC immediately initiates corrective action for non-compliance", quote := "Immediately initiate corrective action for any" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.3», "b/5", some 6⟩, rules := [{ kind := .duty, who := "airport operator", what := "ensure ASC reviews and controls required record check results", refs := [⟨UsLaw.Cfr.T49.«s1542.209», "", none⟩], quote := "Review and control the results of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.3», "b/6", some 7⟩, rules := [{ kind := .duty, who := "airport operator", what := "ensure ASC receives unescorted access applicant notifications regarding FBI records", quote := "Serve as the contact to receive" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.3», "c", some 8⟩, rules := [{ kind := .prohibition, who := "airport operator", what := "use or designate any person as ASC without completed subject matter training", when := "after July 17, 2003", quote := "no airport operator may use, nor" },
-        { kind := .duty, who := "airport operator", what := "maintain ASC training documentation until at least 180 days after withdrawal", amt := ">= 180 days", quote := "airport operator must maintain ASC training" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.3», "d", some 9⟩, rules := [{ kind := .effect, who := "completion of initial ASC training", what := "satisfies training requirement for future designations except site-specific info", exc := ["two or more year break in service"], refs := [⟨UsLaw.Cfr.T49.«s1542.3», "c", some 8⟩], quote := "satisfies that requirement for all future" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s1542_301 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1542.301»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.301», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.301», "a/1", some 1⟩, rules := [{ kind := .duty, who := "each airport operator required to have security program under § 1542.103(a) and (b)", what := "adopt contingency plan and implement it when directed by TSA", refs := [⟨UsLaw.Cfr.T49.«s1542.103», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s1542.103», "b", some 37⟩], quote := "Implement its contingency plan when directed" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.301», "a/2", some 2⟩, rules := [{ kind := .duty, who := "each airport operator required to have security program under § 1542.103(a) and (b)", what := "conduct reviews and exercises of contingency plan as specified", refs := [⟨UsLaw.Cfr.T49.«s1542.103», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s1542.103», "b", some 37⟩], quote := "Conduct reviews and exercises of its" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.301», "a/3", some 3⟩, rules := [{ kind := .duty, who := "each airport operator required to have security program under § 1542.103(a) and (b)", what := "ensure parties know responsibilities and plan information is current", refs := [⟨UsLaw.Cfr.T49.«s1542.103», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s1542.103», "b", some 37⟩], quote := "Ensure that all parties involved know" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.301», "b", some 4⟩, rules := [{ kind := .power, who := "TSA", what := "approve alternative contingency plan measures, reviews, and exercises", refs := [⟨UsLaw.Cfr.T49.«s1542.301», "a", some 0⟩], quote := "TSA may approve alternative implementation" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s1542_303 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1542.303»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.303», "a", some 0⟩, rules := [{ kind := .power, who := "TSA", what := "issue Information Circular or Security Directive", quote := "TSA may issue an Information Circular" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.303», "b", some 1⟩, rules := [{ kind := .duty, who := "each airport operator", what := "comply with each Security Directive within prescribed time", refs := [⟨UsLaw.Cfr.T49.«s1542.303», "a", some 0⟩], quote := "Each airport operator must comply with" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.303», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.303», "c/1", some 3⟩, rules := [{ kind := .duty, who := "each airport operator that receives a Security Directive", what := "verbally acknowledge receipt of Security Directive to TSA within prescribed time", refs := [⟨UsLaw.Cfr.T49.«s1542.303», "a", some 0⟩], quote := "verbally acknowledge receipt of the Security" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.303», "c/2", some 4⟩, rules := [{ kind := .duty, who := "each airport operator that receives a Security Directive", what := "specify implementation method within prescribed time", refs := [⟨UsLaw.Cfr.T49.«s1542.303», "a", some 0⟩], quote := "specify the method by which the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.303», "d", some 5⟩, rules := [{ kind := .duty, who := "airport operator unable to implement Security Directive", what := "submit proposed alternative measures to TSA and implement approved alternatives", refs := [⟨UsLaw.Cfr.T49.«s1542.303», "a", some 0⟩], quote := "In the event that the airport" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.303», "e", some 6⟩, rules := [{ kind := .permission, who := "each airport operator that receives a Security Directive", what := "comment on Security Directive in writing to TSA", refs := [⟨UsLaw.Cfr.T49.«s1542.303», "a", some 0⟩], quote := "Each airport operator that receives a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.303», "f", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.303», "f/1", some 8⟩, rules := [{ kind := .duty, who := "each recipient of Security Directive or Information Circular", what := "restrict availability to persons with operational need-to-know", refs := [⟨UsLaw.Cfr.T49.«s1542.303», "a", some 0⟩], quote := "Restrict the availability of the Security" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.303», "f/2", some 9⟩, rules := [{ kind := .prohibition, who := "each recipient of Security Directive or Information Circular", what := "release document or information without prior written TSA consent", exc := ["recipient has operational need to know"], refs := [⟨UsLaw.Cfr.T49.«s1542.303», "a", some 0⟩], quote := "Refuse to release the Security Directive" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s1542_305 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1542.305»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.305», "", none⟩, rules := [{ kind := .duty, who := "each airport operator", what := "display and maintain information concerning ineffective foreign airports", when := "advised by TSA", quote := "When advised by TSA, each airport" }] }],
-    worded := [none] }
-
-noncomputable def c_s1542_307 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1542.307»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.307», "a", some 0⟩, rules := [{ kind := .duty, who := "each airport operator", what := "establish procedures to evaluate civil aviation threats", quote := "Each airport operator must establish procedures" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.307», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.307», "b/1", some 2⟩, rules := [{ kind := .duty, who := "each airport operator", what := "evaluate threat in accordance with security program immediately", refs := [⟨UsLaw.Cfr.T49.«s1542.307», "a", some 0⟩], quote := "Evaluate the threat in accordance with" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.307», "b/2", some 3⟩, rules := [{ kind := .duty, who := "each airport operator", what := "initiate appropriate action under Airport Emergency Plan", refs := [⟨UsLaw.Cfr.T49.«s1542.307», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s139.325», "", none⟩], quote := "Initiate appropriate action as specified in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.307», "b/3", some 4⟩, rules := [{ kind := .duty, who := "each airport operator", what := "immediately notify TSA of acts or suspected acts", refs := [⟨UsLaw.Cfr.T49.«s1542.307», "a", some 0⟩], quote := "Immediately notify TSA of acts, or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.307», "c", some 5⟩, rules := [{ kind := .duty, who := "airport operators under § 1542.103(c) not subject to part 139", what := "develop emergency response procedures to identified threat incidents", refs := [⟨UsLaw.Cfr.T49.«s1542.307», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s1542.103», "c", some 46⟩], quote := "Airport operators required to have a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1542.307», "d", some 6⟩, rules := [{ kind := .duty, who := "each airport operator", what := "review procedures with responsible persons every 12 calendar months", refs := [⟨UsLaw.Cfr.T49.«s1542.307», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s1542.307», "b", some 1⟩], quote := "at least once every 12 calendar" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s1544_1 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1544.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.1», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.1», "a/1", some 1⟩, rules := [{ kind := .effect, who := "this part", what := "govern operations of specified certificated aircraft operators", quote := "This part prescribes aviation security rules" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.1», "a/2", some 2⟩, rules := [{ kind := .effect, who := "this part", what := "govern armed flying law enforcement officers", refs := [⟨UsLaw.Cfr.T49.«s1544.1», "a/1", some 1⟩], quote := "Each law enforcement officer flying armed" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.1», "a/3", some 3⟩, rules := [{ kind := .effect, who := "this part", what := "govern recipients of Security Directives or Information Circulars", quote := "Each aircraft operator that receives a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.1», "b", some 4⟩, rules := [{ kind := .definition, who := "aircraft operator", what := "an aircraft operator subject to this part under § 1544.101", refs := [⟨UsLaw.Cfr.T49.«s1544.101», "", none⟩], quote := "“aircraft operator” means an aircraft operator" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s1544_101 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1544.101»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.101», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.101», "a/1", some 1⟩, rules := [{ kind := .duty, who := "each aircraft operator", what := "adopt and carry out full security program", cond := ["operating scheduled/public charter with 61 or more passenger seats"], refs := [⟨UsLaw.Cfr.T49.«s1544.103», "", none⟩], quote := "Each aircraft operator must carry out" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.101», "a/2", some 2⟩, rules := [{ kind := .duty, who := "each aircraft operator", what := "adopt and carry out full security program", cond := ["scheduled/public charter <=60 seats enplaning/deplaning sterile area"], refs := [⟨UsLaw.Cfr.T49.«s1544.103», "", none⟩], quote := "A scheduled passenger or public charter" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.101», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.101», "b/1", some 4⟩, rules := [{ kind := .duty, who := "each aircraft operator", what := "carry out partial program requirements under paragraph (c)", cond := ["scheduled/public charter 31-60 seats not using sterile area"], refs := [⟨UsLaw.Cfr.T49.«s1544.101», "c", some 6⟩], quote := "A scheduled passenger or public charter" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.101», "b/2", some 5⟩, rules := [{ kind := .duty, who := "each aircraft operator", what := "carry out partial program requirements under paragraph (c)", cond := ["scheduled/public charter <=60 seats international not using sterile area"], refs := [⟨UsLaw.Cfr.T49.«s1544.101», "c", some 6⟩], quote := "A scheduled passenger or public charter" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.101», "c", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.101», "c/1", some 7⟩, rules := [{ kind := .duty, who := "aircraft operator under paragraph (b)", what := "adopt and carry out security program meeting listed sections", refs := [⟨UsLaw.Cfr.T49.«s1544.101», "b", some 3⟩, ⟨UsLaw.Cfr.T49.«s1544.103», "c", some 10⟩, ⟨UsLaw.Cfr.T49.«s1544.215», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.217», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.219», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.223», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.230», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.235», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.237», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.301», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.303», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.305», "", none⟩], quote := "The requirements of §§ 1544.215, 1544.217," }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.101», "c/2", some 8⟩, rules := [{ kind := .duty, who := "aircraft operator under paragraph (b)", what := "carry out TSA-approved provisions of subparts C, D, and E", refs := [⟨UsLaw.Cfr.T49.«s1544.101», "b", some 3⟩], quote := "Other provisions of subparts C, D," }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.101», "c/3", some 9⟩, rules := [{ kind := .duty, who := "aircraft operator under paragraph (b)", what := "carry out remaining subparts C, D, and E requirements", when := "TSA notifies in writing that security threat exists", refs := [⟨UsLaw.Cfr.T49.«s1544.101», "b", some 3⟩], quote := "The remaining requirements of subparts C," }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.101», "d", some 10⟩, rules := [{ kind := .duty, who := "each aircraft operator", what := "carry out requirements of paragraph (e)", cond := ["MTOW > 12,500 lbs, scheduled/charter, carrying pass/cargo, not other program"], refs := [⟨UsLaw.Cfr.T49.«s1544.101», "e", some 15⟩, ⟨UsLaw.Cfr.T49.«s1544.101», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s1544.101», "b", some 3⟩, ⟨UsLaw.Cfr.T49.«s1544.101», "h", some 28⟩], quote := "Each aircraft operator must carry out" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.101», "d/1", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.101», "d/2", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.101», "d/3", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.101», "d/4", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.101», "e", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.101», "e/1", some 16⟩, rules := [{ kind := .duty, who := "aircraft operator under paragraph (d)", what := "adopt and carry out program meeting listed requirements", refs := [⟨UsLaw.Cfr.T49.«s1544.101», "d", some 10⟩, ⟨UsLaw.Cfr.T49.«s1544.103», "c", some 10⟩, ⟨UsLaw.Cfr.T49.«s1544.215», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.217», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.219», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.223», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.230», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.235», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.237», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.301», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s1544.301», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s1544.303», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.305», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.202», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.205», "", none⟩], quote := "The requirements of §§ 1544.215, 1544.217," }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.101», "e/2", some 17⟩, rules := [{ kind := .duty, who := "aircraft operator under paragraph (d)", what := "carry out TSA-approved provisions of subparts C, D, and E", refs := [⟨UsLaw.Cfr.T49.«s1544.101», "d", some 10⟩], quote := "Other provisions of subparts C, D," }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.101», "e/3", some 18⟩, rules := [{ kind := .duty, who := "aircraft operator under paragraph (d)", what := "carry out remaining subparts C, D, and E requirements", when := "TSA notifies in writing that security threat exists", refs := [⟨UsLaw.Cfr.T49.«s1544.101», "d", some 10⟩], quote := "The remaining requirements of subparts C," }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.101», "f", some 19⟩, rules := [{ kind := .duty, who := "each aircraft operator", what := "carry out listed sections and subpart E", refs := [⟨UsLaw.Cfr.T49.«s1544.201», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.207», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.209», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.211», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.215», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.217», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.219», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.225», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.229», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.230», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.233», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.235», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.303», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.305», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.101», "d", some 10⟩], quote := "In addition to paragraph (d) of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.101», "f/1", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.101», "f/1/i", some 21⟩, rules := [{ kind := .duty, who := "each aircraft operator", what := "adopt and carry out security program under § 1544.103", cond := ["private charter passengers enplane from or deplane into sterile area"], refs := [⟨UsLaw.Cfr.T49.«s1544.103», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.101», "f", some 19⟩], quote := "The passengers are enplaned from or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.101», "f/1/ii", some 22⟩, rules := [{ kind := .duty, who := "each aircraft operator", what := "adopt and carry out security program under § 1544.103", cond := ["private charter MTOW > 45,500kg or >=61 seats, non-governmental"], refs := [⟨UsLaw.Cfr.T49.«s1544.103», "", none⟩, ⟨UsLaw.Cfr.T49.«s1540.5», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.101», "f", some 19⟩], quote := "The aircraft has a maximum certificated" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.101», "f/2", some 23⟩, rules := [{ kind := .power, who := "TSA Administrator", what := "authorize alternate procedures under paragraph (f)(1)", refs := [⟨UsLaw.Cfr.T49.«s1544.101», "f/1/i", some 21⟩, ⟨UsLaw.Cfr.T49.«s1544.101», "f/1/ii", some 22⟩], quote := "The Administrator may authorize alternate procedures" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.101», "g", some 24⟩, rules := [{ kind := .power, who := "TSA", what := "approve limited security program upon request", refs := [⟨UsLaw.Cfr.T49.«s1544.101», "d", some 10⟩], quote := "TSA may approve a security program" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.101», "g/1", some 25⟩, rules := [{ kind := .duty, who := "aircraft operator with approved limited program", what := "carry out selected provisions of subparts C, D, and E", refs := [⟨UsLaw.Cfr.T49.«s1544.101», "g", some 24⟩], quote := "Carry out selected provisions of subparts" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.101», "g/2", some 26⟩, rules := [{ kind := .duty, who := "aircraft operator with approved limited program", what := "carry out § 1544.305 provisions as specified in program", refs := [⟨UsLaw.Cfr.T49.«s1544.101», "g", some 24⟩, ⟨UsLaw.Cfr.T49.«s1544.305», "", none⟩], quote := "Carry out the provisions of § 1544.305," }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.101», "g/3", some 27⟩, rules := [{ kind := .duty, who := "aircraft operator with approved limited program", what := "adopt and carry out security program meeting § 1544.103(c)", refs := [⟨UsLaw.Cfr.T49.«s1544.101», "g", some 24⟩, ⟨UsLaw.Cfr.T49.«s1544.103», "c", some 10⟩], quote := "Adopt and carry out a security program" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.101», "h", some 28⟩, rules := [{ kind := .duty, who := "each aircraft operator", what := "carry out requirements of paragraph (i)", cond := ["MTOW > 45,500 kg, carrying cargo and authorized persons, no passengers"], refs := [⟨UsLaw.Cfr.T49.«s1544.101», "h/2/i", some 31⟩], quote := "Each aircraft operator must carry out" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.101», "h/1", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.101», "h/2", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.101», "h/2/i", some 31⟩, rules := [{ kind := .duty, who := "aircraft operator under paragraph (h)", what := "carry out listed requirements and approved subpart C provisions", refs := [⟨UsLaw.Cfr.T49.«s1544.101», "h", some 28⟩, ⟨UsLaw.Cfr.T49.«s1544.103», "c", some 10⟩], quote := "Full all-cargo program—contents: For each" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.101», "h/3", some 32⟩, rules := [{ kind := .duty, who := "aircraft operator under paragraph (h)", what := "carry out remaining subpart C requirements", when := "TSA notifies in writing that security threat exists", refs := [⟨UsLaw.Cfr.T49.«s1544.101», "h", some 28⟩], quote := "The remaining requirements of subpart C" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32] }
-
-noncomputable def c_s1544_103 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1544.103»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.103», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.103», "a/1", some 1⟩, rules := [{ kind := .duty, who := "each security program", what := "protect persons and property against violence and air piracy", quote := "Provide for the safety of persons" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.103», "a/2", some 2⟩, rules := [{ kind := .duty, who := "each security program", what := "be in writing and signed", quote := "Be in writing and signed" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.103», "a/3", some 3⟩, rules := [{ kind := .duty, who := "each security program", what := "be approved by TSA", quote := "Be approved by TSA." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.103», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.103», "b/1", some 5⟩, rules := [{ kind := .duty, who := "each aircraft operator", what := "maintain original security program at corporate office", quote := "Maintain an original copy of the security" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.103», "b/2", some 6⟩, rules := [{ kind := .duty, who := "each aircraft operator", what := "have accessible complete or pertinent program at airports", scope := "at each airport served", quote := "Have accessible a complete copy" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.103», "b/3", some 7⟩, rules := [{ kind := .duty, who := "each aircraft operator", what := "make security program available to TSA upon request", quote := "Make a copy of the security" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.103», "b/4", some 8⟩, rules := [{ kind := .duty, who := "each aircraft operator", what := "restrict program distribution to persons with need-to-know", quote := "Restrict the distribution, disclosure, and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.103», "b/5", some 9⟩, rules := [{ kind := .duty, who := "each aircraft operator", what := "refer information requests by other persons to TSA", quote := "Refer requests for such information by" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.103», "c", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.103», "c/1", some 11⟩, rules := [{ kind := .duty, who := "each security program", what := "include procedures, facilities, and equipment under § 1544.201", refs := [⟨UsLaw.Cfr.T49.«s1544.101», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.201», "", none⟩], quote := "The procedures and description of the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.103», "c/2", some 12⟩, rules := [{ kind := .duty, who := "each security program", what := "include procedures, facilities, and equipment under § 1544.203", refs := [⟨UsLaw.Cfr.T49.«s1544.101», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.203», "", none⟩], quote := "The procedures and description of the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.103», "c/3", some 13⟩, rules := [{ kind := .duty, who := "each security program", what := "include procedures, facilities, and equipment under § 1544.205", refs := [⟨UsLaw.Cfr.T49.«s1544.101», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.205», "", none⟩], quote := "The procedures and description of the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.103», "c/4", some 14⟩, rules := [{ kind := .duty, who := "each security program", what := "include procedures, facilities, and equipment under § 1544.207", refs := [⟨UsLaw.Cfr.T49.«s1544.101», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.207», "", none⟩], quote := "The procedures and description of the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.103», "c/5", some 15⟩, rules := [{ kind := .duty, who := "each security program", what := "include procedures, facilities, and equipment under § 1544.209", refs := [⟨UsLaw.Cfr.T49.«s1544.101», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.209», "", none⟩], quote := "The procedures and description of the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.103», "c/6", some 16⟩, rules := [{ kind := .duty, who := "each security program", what := "include procedures, facilities, and equipment under § 1544.211", refs := [⟨UsLaw.Cfr.T49.«s1544.101», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.211», "", none⟩], quote := "The procedures and description of the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.103», "c/7", some 17⟩, rules := [{ kind := .duty, who := "each security program", what := "include procedures, facilities, and equipment under § 1544.213", refs := [⟨UsLaw.Cfr.T49.«s1544.101», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.213», "", none⟩], quote := "The procedures and description of the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.103», "c/8", some 18⟩, rules := [{ kind := .duty, who := "each security program", what := "include security coordinator procedures, names, and contact means", refs := [⟨UsLaw.Cfr.T49.«s1544.101», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.215», "", none⟩], quote := "The procedures used to comply with" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.103», "c/9", some 19⟩, rules := [{ kind := .duty, who := "each security program", what := "include law enforcement personnel procedures under § 1544.217", refs := [⟨UsLaw.Cfr.T49.«s1544.101», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.217», "", none⟩], quote := "The procedures used to comply with" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.103», "c/10", some 20⟩, rules := [{ kind := .duty, who := "each security program", what := "include accessible weapons procedures under § 1544.219", refs := [⟨UsLaw.Cfr.T49.«s1544.101», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.219», "", none⟩], quote := "The procedures used to comply with" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.103», "c/11", some 21⟩, rules := [{ kind := .duty, who := "each security program", what := "include prisoner carriage procedures under § 1544.221", refs := [⟨UsLaw.Cfr.T49.«s1544.101», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.221», "", none⟩], quote := "The procedures used to comply with" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.103», "c/12", some 22⟩, rules := [{ kind := .duty, who := "each security program", what := "include Federal Air Marshal procedures under § 1544.223", refs := [⟨UsLaw.Cfr.T49.«s1544.101», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.223», "", none⟩], quote := "The procedures used to comply with" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.103», "c/13", some 23⟩, rules := [{ kind := .duty, who := "each security program", what := "include aircraft and facilities control procedures under § 1544.225", refs := [⟨UsLaw.Cfr.T49.«s1544.101», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.225», "", none⟩], quote := "The procedures and description of the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.103», "c/14", some 24⟩, rules := [{ kind := .duty, who := "each security program", what := "include exclusive area agreement locations under § 1544.227", refs := [⟨UsLaw.Cfr.T49.«s1544.101», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.227», "", none⟩], quote := "The specific locations where the air" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.103», "c/15", some 25⟩, rules := [{ kind := .duty, who := "each security program", what := "include criminal history check procedures under §§ 1544.229 and 1544.230", refs := [⟨UsLaw.Cfr.T49.«s1544.101», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.229», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.230», "", none⟩], quote := "The procedures used to comply with" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.103», "c/16", some 26⟩, rules := [{ kind := .duty, who := "each security program", what := "include personnel identification procedures under § 1544.231", refs := [⟨UsLaw.Cfr.T49.«s1544.101», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.231», "", none⟩], quote := "The procedures used to comply with" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.103», "c/17", some 27⟩, rules := [{ kind := .duty, who := "each security program", what := "include training procedures and syllabi under § 1544.233", refs := [⟨UsLaw.Cfr.T49.«s1544.101», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.233», "", none⟩], quote := "The procedures and syllabi used to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.103», "c/18", some 28⟩, rules := [{ kind := .duty, who := "each security program", what := "include training procedures and syllabi under § 1544.235", refs := [⟨UsLaw.Cfr.T49.«s1544.101», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.235», "", none⟩], quote := "The procedures and syllabi used to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.103», "c/19", some 29⟩, rules := [{ kind := .duty, who := "each security program", what := "include aviation security contingency plan under § 1544.301", refs := [⟨UsLaw.Cfr.T49.«s1544.101», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.301», "", none⟩], quote := "An aviation security contingency plan as" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.103», "c/20", some 30⟩, rules := [{ kind := .duty, who := "each security program", what := "include bomb and air piracy procedures under § 1544.303", refs := [⟨UsLaw.Cfr.T49.«s1544.101», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.303», "", none⟩], quote := "The procedures used to comply with" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.103», "c/21", some 31⟩, rules := [{ kind := .duty, who := "each security program", what := "include flight deck privileges procedures under § 1544.237", refs := [⟨UsLaw.Cfr.T49.«s1544.101», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.237», "", none⟩], quote := "The procedures used to comply with" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.103», "c/22", some 32⟩, rules := [{ kind := .duty, who := "each security program", what := "include Aircraft Operator Implementation Plan under 49 CFR 1560.109", refs := [⟨UsLaw.Cfr.T49.«s1544.101», "", none⟩, ⟨UsLaw.Cfr.T49.«s1560.109», "", none⟩], quote := "The Aircraft Operator Implementation Plan (AOIP)" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32] }
-
-noncomputable def c_s1544_105 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1544.105»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.105», "a", some 0⟩, rules := [{ kind := .duty, who := "each aircraft operator", what := "submit proposed security program at least 90 days before operations", exc := ["otherwise authorized by TSA"], when := "at least 90 days before operations", refs := [⟨UsLaw.Cfr.T49.«s1544.101», "", none⟩], quote := "submit its proposed security program to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.105», "a/1", some 1⟩, rules := [{ kind := .duty, who := "designated official", what := "approve program or give written notice to modify", when := "within 30 days after receiving program", quote := "will either approve the program or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.105», "a/2", some 2⟩, rules := [{ kind := .permission, who := "aircraft operator", what := "submit modified program or petition Administrator to reconsider notice", when := "within 30 days of receiving notice", quote := "submit a modified security program to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.105», "a/3", some 3⟩, rules := [{ kind := .duty, who := "designated official", what := "amend or withdraw notice, or transmit petition to Administrator", when := "upon receipt of petition for reconsideration", quote := "either amends or withdraws the notice" },
-        { kind := .duty, who := "Administrator", what := "dispose of petition by directing action or affirming notice", when := "within 30 days of receipt", quote := "Administrator disposes of the petition within" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.105», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.105», "b/1", some 5⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "file amendment request at least 45 days before proposed date", exc := ["shorter period allowed by designated official"], when := "at least 45 days before date", quote := "The request for an amendment must" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.105», "b/2", some 6⟩, rules := [{ kind := .duty, who := "designated official", what := "approve or deny amendment request in writing", when := "within 30 days after receiving request", quote := "in writing, either approves or denies" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.105», "b/3", some 7⟩, rules := [{ kind := .power, who := "designated official", what := "approve amendment to aircraft operator security program", cond := ["safety and public interest allow", "required security level provided"], quote := "An amendment to an aircraft operator" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.105», "b/4", some 8⟩, rules := [{ kind := .permission, who := "aircraft operator", what := "petition Administrator to reconsider denial", when := "within 30 days after receiving denial", quote := "petition the Administrator to reconsider the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.105», "b/5", some 9⟩, rules := [{ kind := .duty, who := "designated official", what := "approve request to amend or transmit petition to Administrator", when := "upon receipt of petition for reconsideration", quote := "either approves the request to amend" },
-        { kind := .duty, who := "Administrator", what := "dispose of petition by directing approval or affirming denial", when := "within 30 days of receipt", quote := "Administrator disposes of the petition within" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.105», "b/6", some 10⟩, rules := [{ kind := .permission, who := "any aircraft operator", what := "submit group amendment proposal co-signed with other operators", quote := "submit a group proposal for an" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.105», "c", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.105», "c/1", some 12⟩, rules := [{ kind := .duty, who := "designated official", what := "notify aircraft operator of proposed amendment with 30-day period", cond := ["safety and public interest require amendment"], when := "fixing period not less than 30 days", quote := "notifies the aircraft operator, in writing" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.105», "c/2", some 13⟩, rules := [{ kind := .duty, who := "designated official", what := "notify aircraft operator of adopted amendment or rescind notice", quote := "notifies the aircraft operator of any" },
-        { kind := .effect, who := "adopted amendment", what := "become effective at least 30 days after notice", exc := ["aircraft operator petitions for reconsideration"], when := "not less than 30 days after notice", quote := "becomes effective not less than 30" },
-        { kind := .permission, who := "aircraft operator", what := "petition Administrator to reconsider adopted amendment", when := "no later than 15 days before effective date", quote := "petitions the Administrator to reconsider no" },
-        { kind := .effect, who := "timely petition for reconsideration", what := "stay effective date of amendment", quote := "A timely petition for reconsideration stays" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.105», "c/3", some 14⟩, rules := [{ kind := .duty, who := "designated official", what := "amend or withdraw notice or transmit petition to Administrator", when := "upon receipt of petition for reconsideration", quote := "either amends or withdraws the notice" },
-        { kind := .duty, who := "Administrator", what := "dispose of petition by directing action or affirming amendment", when := "within 30 days of receipt", quote := "Administrator disposes of the petition within" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.105», "d", some 15⟩, rules := [{ kind := .power, who := "designated official", what := "issue emergency amendment without prior notice and comment", cond := ["emergency requires immediate action for safety"], quote := "may issue an amendment, without the" },
-        { kind := .effect, who := "emergency amendment", what := "effective without stay on date notice received", quote := "effective without stay on the date" },
-        { kind := .duty, who := "designated official", what := "incorporate statement of reasons and findings in notice", cond := ["emergency amendment issued"], quote := "incorporate in the notice a brief" },
-        { kind := .permission, who := "aircraft operator", what := "file petition for reconsideration under paragraph (c)", refs := [⟨UsLaw.Cfr.T49.«s1544.105», "c", some 11⟩], quote := "file a petition for reconsideration under" },
-        { kind := .effect, who := "petition for reconsideration of emergency amendment", what := "not stay effective date of emergency amendment", quote := "does not stay the effective date" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s1544_201 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1544.201»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.201», "a", some 0⟩, rules := [{ kind := .duty, who := "each aircraft operator", what := "prevent or deter weapons, explosives, and incendiaries on persons or property", quote := "use the measures in its security" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.201», "b", some 1⟩, rules := [{ kind := .duty, who := "each aircraft operator", what := "inspect individuals entering sterile area and accessible property", exc := ["as provided in security program"], refs := [⟨UsLaw.Cfr.T49.«s1544.207», "", none⟩], quote := "ensure that each individual entering a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.201», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.201», "c/1", some 3⟩, rules := [{ kind := .duty, who := "each aircraft operator", what := "deny sterile area entry and refuse transport to unconsenting individual", quote := "deny entry into a sterile area" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.201», "c/2", some 4⟩, rules := [{ kind := .duty, who := "each aircraft operator", what := "refuse to transport property if consent to search is withheld", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.201», "d", some 5⟩, rules := [{ kind := .prohibition, who := "no aircraft operator", what := "permit individual onboard with weapon, explosive, or incendiary", exc := ["as provided in §§ 1544.219, 1544.221, 1544.223"], refs := [⟨UsLaw.Cfr.T49.«s1544.219», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.221», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.223», "", none⟩], quote := "no aircraft operator may permit any" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.201», "e", some 6⟩, rules := [{ kind := .duty, who := "each aircraft operator", what := "staff security screening checkpoints in accordance with security program", quote := "staff its security screening checkpoints with" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s1544_202 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1544.202»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.202», "", none⟩, rules := [{ kind := .duty, who := "each aircraft operator", what := "apply security measures to prevent unauthorized persons, weapons, explosives", cond := ["full all-cargo or twelve-five cargo program"], quote := "apply the security measures in its" }] }],
-    worded := [none] }
-
-noncomputable def c_s1544_203 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1544.203»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.203», "a", some 0⟩, rules := [{ kind := .duty, who := "each aircraft operator", what := "prevent or deter unauthorized explosives or incendiaries in checked baggage", quote := "prevent or deter the carriage of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.203», "b", some 1⟩, rules := [{ kind := .duty, who := "each aircraft operator", what := "ensure checked baggage is received by authorized representative", quote := "ensure that checked baggage carried in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.203», "c", some 2⟩, rules := [{ kind := .duty, who := "each aircraft operator", what := "inspect checked baggage for explosives and incendiaries before loading", exc := ["as provided in security program"], refs := [⟨UsLaw.Cfr.T49.«s1544.207», "", none⟩], quote := "ensure that all checked baggage is" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.203», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.203», "d/1", some 4⟩, rules := [{ kind := .duty, who := "each aircraft operator", what := "control checked baggage to prevent unauthorized explosives or incendiaries", quote := "Prevents the unauthorized carriage of any" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.203», "d/2", some 5⟩, rules := [{ kind := .duty, who := "each aircraft operator", what := "control checked baggage to prevent access by unauthorized persons", quote := "Prevents access by persons other than" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.203», "e", some 6⟩, rules := [{ kind := .duty, who := "each aircraft operator", what := "refuse transport if individual does not consent to search", quote := "refuse to transport any individual's checked" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.203», "f", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.203», "f/1", some 8⟩, rules := [{ kind := .prohibition, who := "no aircraft operator", what := "knowingly permit transport of loaded firearms in checked baggage", quote := "knowingly permit any person to transport" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.203», "f/2", some 9⟩, rules := [{ kind := .prohibition, who := "no aircraft operator", what := "knowingly permit transport of unloaded firearms in checked baggage", exc := ["declared, hard-sided, locked, key kept, inaccessible"], quote := "Any unloaded firearm(s) unless—" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.203», "f/2/i", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.203», "f/2/ii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.203», "f/2/iii", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.203», "f/2/iv", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.203», "f/3", some 14⟩, rules := [{ kind := .prohibition, who := "no aircraft operator", what := "knowingly permit transport of unauthorized explosive or incendiary", quote := "Any unauthorized explosive or incendiary." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.203», "g", some 15⟩, rules := [{ kind := .exemption, who := "this section", what := "not prohibit carriage of ammunition in checked baggage or container", quote := "does not prohibit the carriage of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s1544_205 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1544.205»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.205», "a", some 0⟩, rules := [{ kind := .duty, who := "each aircraft operator", what := "prevent unauthorized persons, explosives, incendiaries in cargo", cond := ["full, full all-cargo, or twelve-five cargo program"], quote := "prevent or deter the carriage of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.205», "b", some 1⟩, rules := [{ kind := .duty, who := "each aircraft operator", what := "screen and inspect cargo before loading", cond := ["full, full all-cargo, or twelve-five cargo program"], refs := [⟨UsLaw.Cfr.T49.«s1544.207», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.239», "", none⟩], quote := "ensure that cargo is screened and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.205», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.205», "c/1", some 3⟩, rules := [{ kind := .duty, who := "each aircraft operator", what := "control cargo to prevent carriage of unauthorized persons and explosives", cond := ["full program or full all-cargo program"], quote := "Prevents the carriage of any unauthorized" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.205», "c/2", some 4⟩, rules := [{ kind := .duty, who := "each aircraft operator", what := "control cargo to prevent unauthorized unescorted access", cond := ["full program or full all-cargo program"], quote := "Prevents unescorted access by persons other" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.205», "d", some 5⟩, rules := [{ kind := .duty, who := "each aircraft operator", what := "refuse cargo transport if shipper withholds consent to search", cond := ["full, full all-cargo, or twelve-five cargo program"], exc := ["otherwise provided in program"], quote := "refuse to transport any cargo if" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.205», "e", some 6⟩, rules := [{ kind := .permission, who := "each aircraft operator", what := "accept cargo in US only from specified authorized entities", cond := ["full program or full all-cargo program"], scope := "loaded in the United States", quote := "accept cargo to be loaded in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.205», "f", some 7⟩, rules := [{ kind := .duty, who := "each aircraft operator", what := "carry out security program requirements for foreign cargo", scope := "outside the United States", quote := "carry out the requirements of its" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.205», "g", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.205», "g/1/i", some 10⟩, rules := [{ kind := .duty, who := "each operator under full program", what := "screen at least 50 percent of passenger cargo", cond := ["cargo loaded in United States"], when := "not later than February 3, 2009", amt := "50 percent", scope := "United States", refs := [⟨UsLaw.Cfr.T49.«s1544.101», "a", some 0⟩], quote := "at least 50 percent of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.205», "g/1/ii", some 11⟩, rules := [{ kind := .duty, who := "each operator under full program", what := "screen 100 percent of cargo prior to passenger transport", cond := ["cargo loaded in United States"], when := "not later than August 3, 2010", amt := "100 percent", scope := "United States", refs := [⟨UsLaw.Cfr.T49.«s1544.101», "a", some 0⟩], quote := "100 percent of its cargo" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.205», "g/2", some 12⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "screen cargo using physical examination or non-intrusive method", refs := [⟨UsLaw.Cfr.T49.«s1544.205», "g", some 8⟩], quote := "cargo is screened using a physical" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.205», "g/3", some 13⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "conduct cargo screening only through authorized entities or TSA", quote := "Screening must be conducted by the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.205», "g/4", some 14⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "verify intact chain of custody or re-screen cargo", when := "prior to loading cargo on aircraft", quote := "verify that the chain of custody" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s1544_207 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1544.207»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.207», "a", some 0⟩, rules := [{ kind := .effect, who := "this section", what := "apply to inspection of individuals, accessible property, baggage, cargo", quote := "applies to the inspection of individuals" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.207», "b", some 1⟩, rules := [{ kind := .duty, who := "each aircraft operator", what := "ensure individuals and property inspected by TSA before boarding", cond := ["TSA conducts screening at US location"], scope := "within the United States", quote := "ensure that the individuals or property" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.207», "c", some 2⟩, rules := [{ kind := .duty, who := "each aircraft operator", what := "inspect individual or property using security program and subpart E", exc := ["at locations under paragraphs (b) or (d)"], refs := [⟨UsLaw.Cfr.T49.«s1544.207», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s1544.207», "d", some 3⟩], quote := "use the measures in its security" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.207», "d", some 3⟩, rules := [{ kind := .duty, who := "each aircraft operator", what := "ensure individuals and property inspected by foreign government", cond := ["foreign government conducts screening"], scope := "outside the United States", quote := "ensure that all individuals and property" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s1544_209 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1544.209»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.209», "a", some 0⟩, rules := [{ kind := .prohibition, who := "no aircraft operator", what := "use metal detection device to inspect persons without authorization", exc := ["specifically authorized under security program"], scope := "United States or operational control", quote := "use a metal detection device within" },
-        { kind := .prohibition, who := "no aircraft operator", what := "use metal detection device contrary to security program", scope := "United States or operational control", quote := "use such a device contrary to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.209», "b", some 1⟩, rules := [{ kind := .duty, who := "metal detection devices", what := "meet calibration standards established by TSA", quote := "meet the calibration standards established by" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1544_211 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1544.211»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.211», "a", some 0⟩, rules := [{ kind := .prohibition, who := "aircraft operator", what := "not use X-ray system to inspect property", exc := ["specifically authorized under security program"], quote := "No aircraft operator may use" },
-        { kind := .prohibition, who := "aircraft operator", what := "not use X-ray system contrary to security program", quote := "No aircraft operator may use such" },
-        { kind := .power, who := "TSA", what := "authorize use of X-ray systems", cond := ["aircraft operator shows requirements met"], refs := [⟨UsLaw.Cfr.T49.«s1544.211», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s1544.211», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s1544.211», "a/3", some 3⟩], quote := "TSA authorizes aircraft operators to use" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.211», "a/1", some 1⟩, rules := [{ kind := .other, who := "aircraft operator", what := "show cabinet X-ray meets FDA standards", refs := [⟨UsLaw.Cfr.T21.«s1020.40», "", none⟩], quote := "The system meets the standards for" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.211», "a/2", some 2⟩, rules := [{ kind := .other, who := "aircraft operator", what := "show operator training program is established", quote := "A program for initial and recurrent" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.211», "a/3", some 3⟩, rules := [{ kind := .other, who := "aircraft operator", what := "show system meets specified imaging requirements", refs := [⟨UsLaw.Cfr.T49.«s1544.211», "g", some 15⟩], quote := "The system meets the imaging requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.211», "b", some 4⟩, rules := [{ kind := .prohibition, who := "aircraft operator", what := "not use X-ray system", exc := ["annual radiation survey meets standards"], when := "within preceding 12 calendar months", refs := [⟨UsLaw.Cfr.T21.«s1020.40», "", none⟩], quote := "No aircraft operator may use any" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.211», "c", some 5⟩, rules := [{ kind := .prohibition, who := "aircraft operator", what := "not use X-ray system after installation or moving", exc := ["survey shows standards met", "mobile unit performance unaltered"], refs := [⟨UsLaw.Cfr.T21.«s1020.40», "", none⟩], quote := "No aircraft operator may use any" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.211», "d", some 6⟩, rules := [{ kind := .prohibition, who := "aircraft operator", what := "not use X-ray system noncompliant with FDA", exc := ["FDA advised TSA no significant injury risk"], quote := "No aircraft operator may use any" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.211», "e/1", some 8⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "post conspicuous sign at screening checkpoint", scope := "accessible property inspection checkpoints", quote := "aircraft operator must ensure that a sign" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.211», "e/2", some 9⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "post conspicuous sign where checked baggage accepted", scope := "checked baggage inspection locations", quote := "aircraft operator must ensure that a sign" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.211», "e/3", some 10⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "include specified film warnings on signs", refs := [⟨UsLaw.Cfr.T49.«s1544.211», "e/1", some 8⟩, ⟨UsLaw.Cfr.T49.«s1544.211», "e/2", some 9⟩], quote := "The signs required under this paragraph" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.211», "e/4", some 11⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "inspect photographic equipment without X-ray exposure", cond := ["requested by individuals"], quote := "their photographic equipment and film packages" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.211», "f", some 12⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "maintain copy of recent radiation survey results", refs := [⟨UsLaw.Cfr.T49.«s1544.211», "b", some 4⟩, ⟨UsLaw.Cfr.T49.«s1544.211», "c", some 5⟩, ⟨UsLaw.Cfr.T49.«s1544.211», "f/1", some 13⟩, ⟨UsLaw.Cfr.T49.«s1544.211», "f/2", some 14⟩], quote := "Each aircraft operator must maintain at" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.211», "f/1", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.211», "f/2", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.211», "g", some 15⟩, rules := [{ kind := .procedure, who := "aircraft operator", what := "incorporate ASTM Standard F792-88 by reference", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "is approved for incorporation by reference" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.211», "h", some 16⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "comply with duty time limitations", quote := "Each aircraft operator must comply with" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s1544_213 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1544.213»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.213», "a", some 0⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "use approved explosives detection system for checked baggage", cond := ["TSA requires by security program amendment"], scope := "international flights", quote := "each aircraft operator required to conduct" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.213», "b/1", some 2⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "post conspicuous sign where checked baggage accepted", scope := "X-ray explosives detection locations", quote := "aircraft operator must ensure that a sign" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.213», "b/2", some 3⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "post sign advising film removal", cond := ["baggage exposed to over one milliroentgen"], quote := "aircraft operator must post a sign" },
-        { kind := .duty, who := "aircraft operator", what := "inspect photographic equipment without explosives detection exposure", cond := ["requested by individuals"], quote := "their photographic equipment and film packages" }] }],
-    worded := [some 0, some 2, some 3] }
-
-noncomputable def c_s1544_215 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1544.215»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.215», "a", some 0⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "designate and use Aircraft Operator Security Coordinator", quote := "Each aircraft operator must designate and" },
-        { kind := .duty, who := "AOSC", what := "be available on a 24-hour basis", quote := "Either the AOSC, or an alternate" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.215», "b", some 1⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "designate and use Ground Security Coordinator", scope := "each domestic and international flight departure", quote := "Each aircraft operator must designate and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.215», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Ground Security Coordinator", what := "review security-related functions daily for effectiveness and compliance", quote := "A review of all security-related functions" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.215», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Ground Security Coordinator", what := "immediately initiate corrective action for noncompliance instances", quote := "Immediate initiation of corrective action for" },
-        { kind := .duty, who := "aircraft operator", what := "notify TSA for assistance at foreign airports", scope := "security provided by foreign agency or contractor", quote := "aircraft operator must notify TSA for" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.215», "c", some 4⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "designate and use pilot in command as ISC", scope := "each domestic and international flight", quote := "Each aircraft operator must designate and" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s1544_217 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1544.217»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.217», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.217», "a/1", some 1⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "provide qualified law enforcement personnel", scope := "non-1542 airports", refs := [⟨UsLaw.Cfr.T49.«s1544.101», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s1542.215», "", none⟩, ⟨UsLaw.Cfr.T49.«s1542.217», "", none⟩], quote := "each aircraft operator must provide for" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.217», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.217», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "arrange for qualified law enforcement personnel", scope := "non-1542 airports", refs := [⟨UsLaw.Cfr.T49.«s1544.101», "b", some 3⟩, ⟨UsLaw.Cfr.T49.«s1544.101», "c", some 6⟩, ⟨UsLaw.Cfr.T49.«s1544.101», "d", some 10⟩, ⟨UsLaw.Cfr.T49.«s1544.101», "e", some 15⟩, ⟨UsLaw.Cfr.T49.«s1544.101», "f", some 19⟩, ⟨UsLaw.Cfr.T49.«s1544.101», "h", some 28⟩, ⟨UsLaw.Cfr.T49.«s1542.217», "", none⟩], quote := "Arrange for law enforcement personnel meeting" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.217», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "provide employees current law enforcement assistance procedures", scope := "non-1542 airports", refs := [⟨UsLaw.Cfr.T49.«s1544.101», "b", some 3⟩, ⟨UsLaw.Cfr.T49.«s1544.101», "c", some 6⟩, ⟨UsLaw.Cfr.T49.«s1544.101», "d", some 10⟩, ⟨UsLaw.Cfr.T49.«s1544.101», "e", some 15⟩, ⟨UsLaw.Cfr.T49.«s1544.101», "f", some 19⟩, ⟨UsLaw.Cfr.T49.«s1544.101», "h", some 28⟩], quote := "Provide its employees, including crewmembers, current" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.217», "b", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.217», "b/1", some 6⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "arrange for qualified law enforcement personnel", scope := "airports under part 1542", refs := [⟨UsLaw.Cfr.T49.«s1544.101», "b", some 3⟩, ⟨UsLaw.Cfr.T49.«s1544.101», "c", some 6⟩, ⟨UsLaw.Cfr.T49.«s1544.101», "d", some 10⟩, ⟨UsLaw.Cfr.T49.«s1544.101», "e", some 15⟩, ⟨UsLaw.Cfr.T49.«s1544.101», "f", some 19⟩, ⟨UsLaw.Cfr.T49.«s1544.101», "h", some 28⟩, ⟨UsLaw.Cfr.T49.«s1542.217», "", none⟩], quote := "Arrange with TSA and the airport" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.217», "b/2", some 7⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "provide employees current law enforcement assistance procedures", scope := "airports under part 1542", refs := [⟨UsLaw.Cfr.T49.«s1544.101», "b", some 3⟩, ⟨UsLaw.Cfr.T49.«s1544.101», "c", some 6⟩, ⟨UsLaw.Cfr.T49.«s1544.101», "d", some 10⟩, ⟨UsLaw.Cfr.T49.«s1544.101», "e", some 15⟩, ⟨UsLaw.Cfr.T49.«s1544.101», "f", some 19⟩, ⟨UsLaw.Cfr.T49.«s1544.101», "h", some 28⟩], quote := "Provide its employees, including crewmembers, current" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s1544_219 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1544.219»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.219», "a", some 0⟩, rules := [{ kind := .exemption, who := "law enforcement officer", what := "accessible weapons provisions do not apply", cond := ["requirements of section are met"], exc := ["Federal Air Marshal on duty status"], refs := [⟨UsLaw.Cfr.T49.«s1544.201», "d", some 5⟩, ⟨UsLaw.Cfr.T49.«s1544.223», "", none⟩], quote := "The provisions of § 1544.201(d), with" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.219», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.219», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "armed LEO", what := "be direct employee law enforcement officer", exc := ["otherwise authorized by TSA"], quote := "Be a Federal law enforcement officer" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.219», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "armed LEO", what := "be sworn and commissioned to enforce statutes", exc := ["otherwise authorized by TSA"], quote := "Be sworn and commissioned to enforce" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.219», "a/1/iii", some 4⟩, rules := [{ kind := .duty, who := "armed LEO", what := "be authorized by employing agency to have weapon", exc := ["otherwise authorized by TSA"], quote := "Be authorized by the employing agency" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.219», "a/1/iv", some 5⟩, rules := [{ kind := .duty, who := "armed LEO", what := "complete training program Law Enforcement Officers Flying Armed", exc := ["otherwise authorized by TSA"], quote := "Has completed the training program “Law" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.219», "a/2", some 6⟩, rules := [{ kind := .duty, who := "armed LEO", what := "have agency-determined need to have weapon accessible", refs := [⟨UsLaw.Cfr.T49.«s1544.219», "a/2/i", some 7⟩, ⟨UsLaw.Cfr.T49.«s1544.219», "a/2/ii", some 8⟩, ⟨UsLaw.Cfr.T49.«s1544.219», "a/2/iii", some 9⟩, ⟨UsLaw.Cfr.T49.«s1544.219», "a/2/iv", some 10⟩, ⟨UsLaw.Cfr.T49.«s1544.219», "a/2/v", some 11⟩, ⟨UsLaw.Cfr.T49.«s1544.219», "a/2/vi", some 12⟩], quote := "the armed LEO must have a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.219», "a/2/i", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.219», "a/2/ii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.219», "a/2/iii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.219», "a/2/iv", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.219», "a/2/v", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.219», "a/2/vi", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.219», "a/3", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.219», "a/3/i", some 14⟩, rules := [{ kind := .duty, who := "armed LEO", what := "notify aircraft operator of flights needing accessible weapon", when := "at least 1 hour before departure", quote := "All armed LEOs must notify the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.219», "a/3/ii", some 15⟩, rules := [{ kind := .duty, who := "armed LEO", what := "present qualifying credentials with photo and signature", quote := "Identify himself or herself to the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.219», "a/3/iii", some 16⟩, rules := [{ kind := .duty, who := "armed LEO", what := "present original letter of authority", cond := ["State, county, or municipal LEO"], quote := "he or she must present an" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.219», "a/3/iv", some 17⟩, rules := [{ kind := .permission, who := "armed LEO", what := "satisfy notification through State Department notification", cond := ["escort for a foreign official"], refs := [⟨UsLaw.Cfr.T49.«s1544.219», "a/3", some 13⟩], quote := "this paragraph (a)(3) may be satisfied" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.219», "a/4", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.219», "a/4/i", some 19⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "obtain required information or documentation", refs := [⟨UsLaw.Cfr.T49.«s1544.219», "a/3/ii", some 15⟩, ⟨UsLaw.Cfr.T49.«s1544.219», "a/3/iii", some 16⟩, ⟨UsLaw.Cfr.T49.«s1544.219», "a/3/iv", some 17⟩], quote := "Obtain information or documentation required in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.219», "a/4/ii", some 20⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "advise armed LEO before boarding of procedures", quote := "Advise the armed LEO, before boarding," }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.219», "a/4/iii", some 21⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "have LEO confirm completion of training program", exc := ["otherwise authorized by TSA"], quote := "Have the LEO confirm he/she has" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.219», "a/4/iv", some 22⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "ensure armed LEO identity known to security personnel", quote := "Ensure that the identity of the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.219», "a/4/v", some 23⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "notify pilot, crewmembers, and other armed LEOs", quote := "Notify the pilot in command and" },
-        { kind := .prohibition, who := "aircraft operator", what := "not close doors until notification is complete", cond := ["under circumstances described in security program"], quote := "the aircraft operator must not close" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.219», "a/4/vi", some 24⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "furnish information to flight crew of connecting flights", refs := [⟨UsLaw.Cfr.T49.«s1544.219», "a/3/i", some 14⟩, ⟨UsLaw.Cfr.T49.«s1544.219», "a/3/ii", some 15⟩], quote := "Ensure that the information required in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.219», "b", some 25⟩, rules := [{ kind := .exemption, who := "law enforcement officer", what := "accessible weapons provisions do not apply", cond := ["paragraphs (a)(1), (3), (4) met"], scope := "flights without screening", refs := [⟨UsLaw.Cfr.T49.«s1544.201», "d", some 5⟩, ⟨UsLaw.Cfr.T49.«s1544.219», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s1544.219», "a/3", some 13⟩, ⟨UsLaw.Cfr.T49.«s1544.219», "a/4", some 18⟩], quote := "The provisions of § 1544.201(d), with" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.219», "c/1", some 27⟩, rules := [{ kind := .prohibition, who := "aircraft operator", what := "not serve alcoholic beverage to armed LEO", quote := "No aircraft operator may serve any" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.219», "c/2", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.219», "c/2/i", some 29⟩, rules := [{ kind := .prohibition, who := "armed LEO", what := "not consume alcoholic beverage aboard aircraft", quote := "Consume any alcoholic beverage while aboard" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.219», "c/2/ii", some 30⟩, rules := [{ kind := .prohibition, who := "armed LEO", what := "not board aircraft armed if alcohol consumed", when := "within previous 8 hours", quote := "Board an aircraft armed if they" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.219», "d/1", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.219», "d/1/i", some 33⟩, rules := [{ kind := .duty, who := "individual", what := "keep weapon concealed and in immediate reach", cond := ["armed and not in uniform"], quote := "Concealed and out of view, either" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.219», "d/1/ii", some 34⟩, rules := [{ kind := .duty, who := "individual", what := "keep weapon on person", cond := ["armed and in uniform"], quote := "On their person, if the armed" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.219», "d/2", some 35⟩, rules := [{ kind := .prohibition, who := "individual", what := "not place weapon in overhead storage bin", quote := "No individual may place a weapon" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 27, some 28, some 29, some 30, some 32, some 33, some 34, some 35] }
-
-noncomputable def c_s1544_221 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1544.221»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.221», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.221», "a/1", some 1⟩, rules := [{ kind := .effect, who := "§", what := "applies to transport of escorted prisoners", quote := "applies to the transport of prisoners" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.221», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "§", what := "does not apply to voluntary protective escorts", quote := "This section does not apply to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.221», "a/3", some 3⟩, rules := [{ kind := .exemption, who := "§", what := "does not apply to non-violent INS detainees", quote := "This section does not apply to" },
-        { kind := .exemption, who := "§", what := "does not apply to individuals traveling with prisoner", quote := "does not apply to individuals who" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.221», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.221», "b/1", some 5⟩, rules := [{ kind := .definition, who := "High risk prisoner", what := "prisoner exceptional escape risk and violent crime charged", quote := "“High risk prisoner” means a prisoner" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.221», "b/2", some 6⟩, rules := [{ kind := .definition, who := "Low risk prisoner", what := "any prisoner not designated as high risk", refs := [⟨UsLaw.Cfr.T49.«s1544.221», "b/1", some 5⟩], quote := "“Low risk prisoner” means any prisoner" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.221», "c", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.221», "c/1", some 8⟩, rules := [{ kind := .prohibition, who := "aircraft operator", what := "not carry prisoner aboard aircraft", exc := ["agency determined whether high or low risk"], refs := [⟨UsLaw.Cfr.T49.«s1544.219», "", none⟩], quote := "No aircraft operator may carry a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.221», "c/2", some 9⟩, rules := [{ kind := .prohibition, who := "aircraft operator", what := "not carry more than one high risk prisoner", exc := ["otherwise authorized by TSA"], quote := "no more than one high risk" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.221», "d", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.221», "d/1", some 11⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "assign minimum one officer per low risk prisoner", cond := ["flight scheduled 4 hours or less"], amt := "max 2 prisoners per officer", quote := "A minimum of one armed law" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.221», "d/2", some 12⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "assign minimum two officers per low risk prisoner", cond := ["flight scheduled over 4 hours"], amt := "max 2 prisoners per 2 officers", quote := "A minimum of two armed law" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.221», "d/3", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.221», "d/3/i", some 14⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "assign minimum two officers per high risk prisoner", amt := "2 officers", scope := "one high risk prisoner", quote := "A minimum of two armed law" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.221», "d/3/ii", some 15⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "assign one officer per prisoner plus one additional", cond := ["TSA authorized multiple high risk prisoners"], refs := [⟨UsLaw.Cfr.T49.«s1544.221», "c/2", some 9⟩], quote := "a minimum of one armed law" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.221», "e", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.221», "e/1", some 17⟩, rules := [{ kind := .duty, who := "armed LEO", what := "notify aircraft operator of prisoner identity and risk", when := "at least 24 hours before departure", refs := [⟨UsLaw.Cfr.T49.«s1544.221», "e/1/i", some 18⟩, ⟨UsLaw.Cfr.T49.«s1544.221», "e/1/ii", some 19⟩], quote := "Must notify the aircraft operator at" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.221», "e/1/i", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.221», "e/1/ii", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.221», "e/2", some 20⟩, rules := [{ kind := .duty, who := "armed LEO", what := "arrive at check-in counter", when := "at least 1 hour before departure", quote := "Must arrive at the check-in counter" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.221», "e/3", some 21⟩, rules := [{ kind := .duty, who := "armed LEO", what := "assure aircraft operator that prisoner has been searched", when := "before departure", quote := "Must assure the aircraft operator, before" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.221», "e/4", some 22⟩, rules := [{ kind := .duty, who := "armed LEO", what := "be seated between prisoner and aisle", quote := "Must be seated between the prisoner" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.221», "e/5", some 23⟩, rules := [{ kind := .duty, who := "armed LEO", what := "accompany prisoner at all times aboard aircraft", quote := "Must accompany the prisoner at all" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.221», "f", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.221», "f/1", some 25⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "board prisoner first and deplane last", cond := ["practicable"], quote := "When practicable, the prisoner must be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.221», "f/2", some 26⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "seat prisoner away from lounge and exit", quote := "The prisoner must be seated in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.221», "g", some 27⟩, rules := [{ kind := .duty, who := "armed LEO", what := "ensure prisoner hands restrained with minimum movement", quote := "Each armed law enforcement officer escorting" },
-        { kind := .prohibition, who := "armed LEO", what := "not use leg irons on prisoner", quote := "ensure that leg irons are not" },
-        { kind := .duty, who := "aircraft operator", what := "ensure prisoner hands restrained with minimum movement", quote := "each aircraft operator must ensure that" },
-        { kind := .prohibition, who := "aircraft operator", what := "not use leg irons on prisoner", quote := "ensure that leg irons are not" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.221», "h", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.221», "h/1", some 29⟩, rules := [{ kind := .prohibition, who := "aircraft operator", what := "not provide prisoner food or metal utensils", exc := ["authorized by armed LEO"], quote := "With food or beverage or metal" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.221», "h/2", some 30⟩, rules := [{ kind := .prohibition, who := "aircraft operator", what := "not provide prisoner alcoholic beverage", quote := "With any alcoholic beverage." }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30] }
-
-noncomputable def c_s1544_223 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1544.223»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.223», "a", some 0⟩, rules := [{ kind := .permission, who := "Federal Air Marshal", what := "have accessible weapon aboard aircraft", cond := ["on duty status"], quote := "A Federal Air Marshal on duty" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.223», "b", some 1⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "carry Federal Air Marshals as specified by TSA", quote := "Each aircraft operator must carry Federal" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.223», "c", some 2⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "carry Federal Air Marshal on first priority basis", amt := "without charge", quote := "Each Federal Air Marshal must be" },
-        { kind := .duty, who := "aircraft operator", what := "carry Federal Air Marshal on designated alternate flight", cond := ["assigned flight canceled"], amt := "without charge", quote := "the aircraft operator must carry that" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.223», "d", some 3⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "assign specific seat requested by Federal Air Marshal", quote := "Each aircraft operator must assign the" },
-        { kind := .duty, who := "aircraft operator", what := "inform Federal Air Marshal if requested seat occupied", quote := "the aircraft operator must inform the" },
-        { kind := .duty, who := "Federal Air Marshal", what := "coordinate seat assignments with other LEO", quote := "The Federal Air Marshal will coordinate" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.223», "e", some 4⟩, rules := [{ kind := .procedure, who := "Federal Air Marshal", what := "identify self by presenting credentials", quote := "The Federal Air Marshal identifies himself" },
-        { kind := .prohibition, who := "aircraft operator", what := "not accept badge or shield as sole identification", quote := "A badge, shield, or similar device" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.223», "f", some 5⟩, rules := [{ kind := .exemption, who := "Federal Air Marshal", what := "accessible weapons screening requirements do not apply", cond := ["on duty status"], refs := [⟨UsLaw.Cfr.T49.«s1544.219», "a", some 0⟩], quote := "The requirements of § 1544.219(a) do" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.223», "g", some 6⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "restrict Federal Air Marshal information to operational need", quote := "Each aircraft operator must restrict any" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.223», "h", some 7⟩, rules := [{ kind := .duty, who := "Federal Air Marshal", what := "contact armed LEO on same flight directly", quote := "will be contacted directly by a" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s1544_225 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1544.225»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.225», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.225», "a", some 0⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "prevent unauthorized access to exclusive areas", refs := [⟨UsLaw.Cfr.T49.«s1542.111», "", none⟩], quote := "Prevent unauthorized access to areas controlled" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.225», "b", some 1⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "prevent unauthorized access to each aircraft", quote := "Prevent unauthorized access to each aircraft." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.225», "c", some 2⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "conduct security inspection of passenger aircraft", cond := ["access not controlled under security program"], when := "before placing into passenger operations", quote := "Conduct a security inspection of each" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.225», "d", some 3⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "prevent unauthorized access while loading cargo", cond := ["operating under full or all-cargo program"], quote := "prevent unauthorized access to the operational" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s1544_227 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1544.227»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.227», "a", some 0⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "carry out exclusive area agreement", refs := [⟨UsLaw.Cfr.T49.«s1542.111», "", none⟩], quote := "must carry out that exclusive area" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.227», "b", some 1⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "list exclusive area agreement locations in security program", quote := "The aircraft operator must list in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.227», "c", some 2⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "provide exclusive area agreement to TSA upon request", quote := "The aircraft operator must provide the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.227», "d", some 3⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "ensure existing exclusive area agreements meet requirements", when := "no later than November 14, 2002", refs := [⟨UsLaw.Cfr.T49.«s1542.111», "", none⟩], quote := "must meet the requirements of this" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s1544_228 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1544.228»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.228», "", none⟩, rules := [{ kind := .effect, who := "aircraft operator", what := "section applies to specified aircraft operators", scope := "United States", refs := [⟨UsLaw.Cfr.T49.«s1544.101», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s1544.101», "h", some 28⟩], quote := "This section applies in the United States" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.228», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.228», "a/1", some 1⟩, rules := [{ kind := .duty, who := "individual", what := "complete security threat assessment or comparable assessment", when := "before performing paragraph (b) function", refs := [⟨UsLaw.Cfr.T49.«s1544.228», "b", some 3⟩], quote := "Each individual must successfully complete a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.228», "a/2", some 2⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "complete the requirements in part 1540 subpart C", when := "before authorizing paragraph (b) function", refs := [⟨UsLaw.Cfr.T49.«s1544.228», "b", some 3⟩], quote := "Each aircraft operator must complete the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.228», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.228», "b/1", some 4⟩, rules := [{ kind := .effect, who := "individual", what := "assessment applies to individual accessing or handling cargo", refs := [⟨UsLaw.Cfr.T49.«s1544.228», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s1544.228», "b/1/i", some 5⟩, ⟨UsLaw.Cfr.T49.«s1544.228», "b/1/ii", some 6⟩], quote := "Each individual who has unescorted access" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.228», "b/1/i", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.228», "b/1/ii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.228», "b/1/ii/A", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.228», "b/1/ii/B", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.228», "b/1/ii/C", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.228», "b/2", some 10⟩, rules := [{ kind := .effect, who := "individual", what := "assessment applies to cargo screening personnel", refs := [⟨UsLaw.Cfr.T49.«s1544.228», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s1544.205», "", none⟩], quote := "Each individual the aircraft operator authorizes" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s1544_229 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1544.229»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "", none⟩, rules := [{ kind := .effect, who := "aircraft operator", what := "section applies to specified aircraft operators", quote := "This section applies to each aircraft" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "a", some 0⟩, rules := [{ kind := .definition, who := "covered functions", what := "unescorted access, screening, or checked baggage/cargo authority", quote := "are collectively referred to as “covered" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "a/1/i", some 2⟩, rules := [{ kind := .effect, who := "employee or contract employee", what := "falls under covered functions scope", cond := ["covered under airport certification on/after Dec 6 2001"], quote := "Each employee or contract employee covered" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "a/1/ii", some 3⟩, rules := [{ kind := .effect, who := "individual", what := "falls under unescorted access authority scope", cond := ["issued airport-accepted identification media on/after Dec 6 2001"], refs := [⟨UsLaw.Cfr.T49.«s1542.205», "", none⟩], quote := "Each individual issued on or after" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "a/1/iii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "a/1/iii/A", some 5⟩, rules := [{ kind := .effect, who := "individual", what := "falls under screening authority scope", scope := "United States", quote := "Screening passengers or property that will" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "a/1/iii/B", some 6⟩, rules := [{ kind := .effect, who := "individual", what := "falls under screening authority scope", scope := "United States", refs := [⟨UsLaw.Cfr.T49.«s1544.229», "a/1/iii/A", some 5⟩, ⟨UsLaw.Cfr.T49.«s1544.229», "a/1/iii/C", some 7⟩], quote := "Serving as an immediate supervisor" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "a/1/iii/C", some 7⟩, rules := [{ kind := .effect, who := "individual", what := "falls under screening authority scope", scope := "United States", quote := "Screening cargo that will be carried" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "a/2/i", some 9⟩, rules := [{ kind := .effect, who := "employee or contract employee", what := "falls under current authority scope", quote := "Each employee or contract employee covered under" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "a/2/ii", some 10⟩, rules := [{ kind := .effect, who := "individual", what := "falls under current unescorted access authority scope", refs := [⟨UsLaw.Cfr.T49.«s1542.205», "", none⟩], quote := "Each individual who holds on December" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "a/2/iii", some 11⟩, rules := [{ kind := .effect, who := "individual", what := "falls under current screening authority scope", refs := [⟨UsLaw.Cfr.T49.«s1544.229», "a/1/iii", some 4⟩], quote := "Each individual who is performing on" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "a/3", some 12⟩, rules := [{ kind := .effect, who := "individual", what := "falls under new baggage or cargo authority scope", exc := ["described in paragraph (a)(1)"], refs := [⟨UsLaw.Cfr.T49.«s1544.229», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s1544.229», "a/3/i", some 13⟩, ⟨UsLaw.Cfr.T49.«s1544.229», "a/3/ii", some 14⟩], quote := "Each individual who, on and after" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "a/3/i", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "a/3/ii", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "a/4", some 15⟩, rules := [{ kind := .effect, who := "individual", what := "falls under current baggage or cargo authority scope", exc := ["described in paragraph (a)(1) or (2)"], refs := [⟨UsLaw.Cfr.T49.«s1544.229», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s1544.229», "a/2", some 8⟩], quote := "Each individual who holds on February" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "b", some 16⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "ensure individual completed fingerprint-based CHRC without disqualifying offense", when := "before certifying, issuing media, or authorizing functions", refs := [⟨UsLaw.Cfr.T49.«s1544.229», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s1544.229», "a/3", some 12⟩, ⟨UsLaw.Cfr.T49.«s1544.229», "d", some 25⟩, ⟨UsLaw.Cfr.T49.«s1544.229», "b/1", some 17⟩, ⟨UsLaw.Cfr.T49.«s1544.229», "b/2", some 18⟩, ⟨UsLaw.Cfr.T49.«s1544.229», "b/3", some 19⟩, ⟨UsLaw.Cfr.T49.«s1544.229», "b/4", some 20⟩], quote := "Each aircraft operator must ensure that" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "b/1", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "b/2", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "b/3", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "b/4", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "c", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "c/i", some 22⟩, rules := [{ kind := .prohibition, who := "individual", what := "retain unescorted access authority", exc := ["subject to fingerprint-based CHRC"], when := "on and after December 6, 2002", quote := "No individual retains unescorted access authority" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "c/ii", some 23⟩, rules := [{ kind := .prohibition, who := "individual", what := "continue screening authority described in paragraph (a)(1)(iii)", exc := ["subject to fingerprint-based CHRC"], when := "on and after December 6, 2002", refs := [⟨UsLaw.Cfr.T49.«s1544.229», "a/1/iii", some 4⟩], quote := "No individual continues to have authority" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "c/iii", some 24⟩, rules := [{ kind := .prohibition, who := "individual", what := "continue checked baggage or cargo authority", exc := ["subject to fingerprint-based CHRC"], when := "on and after December 6, 2002", refs := [⟨UsLaw.Cfr.T49.«s1544.229», "a/3", some 12⟩], quote := "No individual continues to have authority to perform checked baggage" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "d", some 25⟩, rules := [{ kind := .definition, who := "disqualifying criminal offense", what := "conviction or insanity finding for listed crime within 10 years", refs := [⟨UsLaw.Cfr.T49.«s1544.229», "d/1", some 26⟩, ⟨UsLaw.Cfr.T49.«s1544.229», "d/2", some 27⟩, ⟨UsLaw.Cfr.T49.«s1544.229», "d/3", some 28⟩, ⟨UsLaw.Cfr.T49.«s1544.229», "d/4", some 29⟩, ⟨UsLaw.Cfr.T49.«s1544.229», "d/5", some 30⟩, ⟨UsLaw.Cfr.T49.«s1544.229», "d/6", some 31⟩, ⟨UsLaw.Cfr.T49.«s1544.229», "d/7", some 32⟩, ⟨UsLaw.Cfr.T49.«s1544.229», "d/8", some 33⟩, ⟨UsLaw.Cfr.T49.«s1544.229», "d/9", some 34⟩, ⟨UsLaw.Cfr.T49.«s1544.229», "d/10", some 35⟩, ⟨UsLaw.Cfr.T49.«s1544.229», "d/11", some 36⟩, ⟨UsLaw.Cfr.T49.«s1544.229», "d/12", some 37⟩, ⟨UsLaw.Cfr.T49.«s1544.229», "d/13", some 38⟩, ⟨UsLaw.Cfr.T49.«s1544.229», "d/14", some 39⟩, ⟨UsLaw.Cfr.T49.«s1544.229», "d/15", some 40⟩, ⟨UsLaw.Cfr.T49.«s1544.229», "d/16", some 41⟩, ⟨UsLaw.Cfr.T49.«s1544.229», "d/17", some 42⟩, ⟨UsLaw.Cfr.T49.«s1544.229», "d/18", some 43⟩, ⟨UsLaw.Cfr.T49.«s1544.229», "d/19", some 44⟩, ⟨UsLaw.Cfr.T49.«s1544.229», "d/20", some 45⟩, ⟨UsLaw.Cfr.T49.«s1544.229», "d/21", some 46⟩, ⟨UsLaw.Cfr.T49.«s1544.229», "d/22", some 47⟩, ⟨UsLaw.Cfr.T49.«s1544.229», "d/23", some 48⟩, ⟨UsLaw.Cfr.T49.«s1544.229», "d/24", some 49⟩, ⟨UsLaw.Cfr.T49.«s1544.229», "d/25", some 50⟩, ⟨UsLaw.Cfr.T49.«s1544.229», "d/26", some 51⟩, ⟨UsLaw.Cfr.T49.«s1544.229», "d/27", some 61⟩, ⟨UsLaw.Cfr.T49.«s1544.229», "d/28", some 62⟩], quote := "An individual has a disqualifying criminal" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "d/1", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "d/2", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "d/3", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "d/4", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "d/5", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "d/6", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "d/7", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "d/8", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "d/9", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "d/10", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "d/11", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "d/12", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "d/13", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "d/14", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "d/15", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "d/16", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "d/17", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "d/18", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "d/19", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "d/20", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "d/21", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "d/22", some 47⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "d/23", some 48⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "d/24", some 49⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "d/25", some 50⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "d/26", some 51⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "d/26/i", some 52⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "d/26/ii", some 53⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "d/26/iii", some 54⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "d/26/iv", some 55⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "d/26/v", some 56⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "d/26/vi", some 57⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "d/26/vii", some 58⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "d/26/viii", some 59⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "d/26/ix", some 60⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "d/27", some 61⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "d/28", some 62⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "e/1", some 64⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "provide fingerprint application with only specified items", when := "at time of fingerprinting", refs := [⟨UsLaw.Cfr.T49.«s1544.229», "e/1/i", some 65⟩, ⟨UsLaw.Cfr.T49.«s1544.229», "e/1/ii", some 66⟩, ⟨UsLaw.Cfr.T49.«s1544.229», "e/1/iii", some 67⟩, ⟨UsLaw.Cfr.T49.«s1544.229», "e/1/iv", some 68⟩, ⟨UsLaw.Cfr.T49.«s1544.229», "e/1/v", some 69⟩, ⟨UsLaw.Cfr.T49.«s1544.229», "e/1/vi", some 70⟩], quote := "the aircraft operator must provide the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "e/1/i", some 65⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "e/1/ii", some 66⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "e/1/iii", some 67⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "e/1/iv", some 68⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "e/1/v", some 69⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "e/1/vi", some 70⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "e/2", some 71⟩, rules := [{ kind := .duty, who := "individual", what := "complete and sign application", when := "prior to submitting fingerprints", quote := "Each individual must complete and sign" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "e/3", some 72⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "verify identity via two forms of ID and ensure legibility", when := "prior to fingerprinting", quote := "The aircraft operator must verify the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "e/4", some 73⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "e/4/i", some 74⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "advise individual FBI criminal record copy will be provided", cond := ["requested by individual in writing"], quote := "Advise the individual that a copy" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "e/4/ii", some 75⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "identify point of contact for CHRC result questions", quote := "Identify a point of contact if" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "e/5", some 76⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "collect, control, process one set under direct observation", quote := "The aircraft operator must collect, control" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "e/6", some 77⟩, rules := [{ kind := .permission, who := "aircraft operator", what := "obtain and process fingerprints electronically or on approved cards", refs := [⟨UsLaw.Cfr.T49.«s1544.229», "", none⟩], quote := "Fingerprints may be obtained and processed" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "e/7", some 78⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "forward fingerprint submission to TSA as specified", quote := "The fingerprint submission must be forwarded" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "f", some 79⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "pay for fingerprints in approved form and manner", amt := "designated rate", quote := "Aircraft operators must pay for all" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "g/1", some 81⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "determine arrest did not result in disqualifying offense", when := "before granting covered function authority", refs := [⟨UsLaw.Cfr.T49.«s1544.229», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s1544.229», "a/3", some 12⟩, ⟨UsLaw.Cfr.T49.«s1544.229», "d", some 25⟩], quote := "the aircraft operator must determine, after" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "g/2", some 82⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "suspend authority unless investigation shows no disqualifying offense", when := "within 45 days after obtaining CHRC", refs := [⟨UsLaw.Cfr.T49.«s1544.229», "a/2", some 8⟩, ⟨UsLaw.Cfr.T49.«s1544.229», "a/4", some 15⟩, ⟨UsLaw.Cfr.T49.«s1544.229», "d", some 25⟩], quote := "the aircraft operator must suspend the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "g/3", some 83⟩, rules := [{ kind := .power, who := "aircraft operator", what := "determine arrest status only for authorized or certified individuals", refs := [⟨UsLaw.Cfr.T49.«s1544.229», "g/1", some 81⟩, ⟨UsLaw.Cfr.T49.«s1544.229», "g/2", some 82⟩], quote := "The aircraft operator may only make" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "h/1", some 85⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "advise individual of disqualifying FBI record and provide copy", when := "before denying authority; upon request", refs := [⟨UsLaw.Cfr.T49.«s1544.229», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s1544.229», "a/3", some 12⟩], quote := "the aircraft operator must advise him" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "h/2", some 86⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "notify individual of final grant or denial decision", quote := "The aircraft operator must notify an" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "h/3", some 87⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "advise individual of disqualifying FBI record and provide copy", when := "immediately following suspension; upon request", quote := "Immediately following the suspension of authority" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "h/3/i", some 88⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "i", some 89⟩, rules := [{ kind := .duty, who := "individual", what := "notify aircraft operator in writing of intent to correct record", when := "within 30 days after advisement", refs := [⟨UsLaw.Cfr.T49.«s1544.229», "", none⟩], quote := "the individual must notify the aircraft" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "ii", some 90⟩, rules := [{ kind := .permission, who := "aircraft operator", what := "make final determination to deny authority", cond := ["no notification received within 30 days"], refs := [⟨UsLaw.Cfr.T49.«s1544.229», "h/1", some 85⟩], quote := "the aircraft operator may make a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "ii/1", some 91⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "ii/2", some 92⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "ii/3", some 93⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.229», "ii/4", some 94⟩, rules := [] }],
-    worded := [none, some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 81, some 82, some 83, some 85, some 86, some 87, some 88, some 89, some 90, some 91, some 92, some 93, some 94] }
-
-noncomputable def c_s1544_230 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1544.230»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.230», "a", some 0⟩, rules := [{ kind := .effect, who := "this section", what := "applies to flightcrew members for aircraft operators", exc := ["subject to § 1544.229"], refs := [⟨UsLaw.Cfr.T49.«s1544.229», "", none⟩], quote := "applies to each flightcrew member" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.230», "b", some 1⟩, rules := [{ kind := .duty, who := "each aircraft operator", what := "ensure flightcrew member underwent CHRC disclosing no disqualifying offense", when := "before allowing service as flightcrew member", refs := [⟨UsLaw.Cfr.T49.«s1544.229», "d", some 25⟩], quote := "must ensure that each flightcrew member" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.230», "c", some 2⟩, rules := [{ kind := .duty, who := "each aircraft operator", what := "ensure fingerprints are obtained and submitted under § 1544.229", refs := [⟨UsLaw.Cfr.T49.«s1544.229», "e", some 63⟩, ⟨UsLaw.Cfr.T49.«s1544.229», "f", some 79⟩], quote := "must ensure that each flightcrew" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.230», "d/1", some 4⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "determine after investigation that arrest lacked disqualifying result", cond := ["CHRC discloses disqualifying arrest without disposition"], when := "before individual may serve", refs := [⟨UsLaw.Cfr.T49.«s1544.229», "d", some 25⟩], quote := "must determine, after investigation, that" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.230», "d/2", some 5⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "suspend flightcrew privileges within 45 days after CHRC", cond := ["CHRC discloses disqualifying arrest without disposition"], exc := ["operator determines arrest lacked disqualifying offense"], refs := [⟨UsLaw.Cfr.T49.«s1544.229», "d", some 25⟩], quote := "must suspend the individual's flightcrew" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.230», "d/3", some 6⟩, rules := [{ kind := .power, who := "aircraft operator", what := "make arrest determinations only for own flightcrew members", scope := "own flightcrew members", refs := [⟨UsLaw.Cfr.T49.«s1544.230», "d/1", some 4⟩, ⟨UsLaw.Cfr.T49.«s1544.230», "d/2", some 5⟩, ⟨UsLaw.Cfr.T49.«s1542.209», "a", some 0⟩], quote := "may only make the determinations" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.230», "e/1", some 8⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "advise individual of disqualifying record and provide copy on request", when := "before final decision denying flightcrew status", quote := "must advise the individual that" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.230», "e/2", some 9⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "notify individual of final decision on flightcrew status", quote := "must notify the individual that" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.230», "e/3", some 10⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "advise individual of disqualifying record and provide copy on request", when := "immediately following denial of flightcrew status", quote := "Immediately following the denial of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.230», "f", some 11⟩, rules := [{ kind := .permission, who := "individual", what := "contact local jurisdiction and FBI to correct record", quote := "may contact the local jurisdiction" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.230», "f/1", some 12⟩, rules := [{ kind := .duty, who := "individual", what := "notify operator in writing of intent to correct record", when := "within 30 days of advice", quote := "must notify the aircraft operator" },
-        { kind := .duty, who := "aircraft operator", what := "obtain or accept revised FBI record or certified court copy", when := "prior to allowing service", quote := "must obtain a copy, or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.230», "f/2", some 13⟩, rules := [{ kind := .permission, who := "aircraft operator", what := "make final determination denying flightcrew status", cond := ["no notification received within 30 days"], refs := [⟨UsLaw.Cfr.T49.«s1544.230», "f/1", some 12⟩], quote := "may make a final determination" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.230», "g", some 14⟩, rules := [{ kind := .effect, who := "criminal record information", what := "may be used only to carry out this section", quote := "may be used only to carry" },
-        { kind := .prohibition, who := "no person", what := "disseminate CHRC results to non-designated persons", exc := ["individual, authorized representative, or TSA designee"], refs := [⟨UsLaw.Cfr.T49.«s1544.230», "g/1", some 15⟩, ⟨UsLaw.Cfr.T49.«s1544.230», "g/2", some 16⟩], quote := "No person may disseminate the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.230», "g/1", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.230», "g/2", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.230», "h", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.230», "h/1", some 18⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "maintain, control, and destroy fingerprint application and criminal record", quote := "must physically maintain, control, and" },
-        { kind := .duty, who := "direct aircraft operator employees", what := "carry out maintenance, control, and destruction of criminal records", quote := "Only direct aircraft operator employees" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.230», "h/2", some 19⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "maintain records acceptable to TSA protecting confidentiality", quote := "must be maintained by the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.230», "h/3", some 20⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "make records available upon request to TSA", quote := "must be made available upon" },
-        { kind := .duty, who := "aircraft operator", what := "maintain records until 180 days after privilege termination", quote := "maintained until 180 days after" },
-        { kind := .duty, who := "aircraft operator", what := "destroy criminal record when files no longer maintained", quote := "criminal record must be destroyed" },
-        { kind := .duty, who := "flightcrew member", what := "report disqualifying criminal offense within 24 hours", when := "within 24 hours of conviction", quote := "must report the offense to" },
-        { kind := .duty, who := "aircraft operator", what := "determine status of possible conviction and bar confirmed offenders", cond := ["information indicates possible disqualifying conviction"], refs := [⟨UsLaw.Cfr.T49.«s1544.229», "d", some 25⟩], quote := "must determine the status of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.230», "j", some 22⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "designate direct employee to maintain, control, and destroy records", quote := "Designate a direct employee to" },
-        { kind := .duty, who := "aircraft operator", what := "designate individual to maintain CHRC results", quote := "Designate an individual(s) to maintain" },
-        { kind := .duty, who := "aircraft operator", what := "designate individuals at locations to receive correction notifications", quote := "Designate an individual(s) at appropriate" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.230», "k", some 23⟩, rules := [{ kind := .duty, who := "each aircraft operator", what := "comply with section for each flightcrew member", when := "not later than December 6, 2002", quote := "must comply with this section" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 22, some 23] }
-
-noncomputable def c_s1544_231 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1544.231»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.231», "a", some 0⟩, rules := [{ kind := .duty, who := "each aircraft operator", what := "establish and carry out personnel identification system", quote := "must establish and carry out" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.231», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.231», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "issue media conveying face image, name, employer, and ID number", quote := "Convey a full face image" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.231», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "issue media indicating scope of access and movement privileges", quote := "Indicate clearly the scope of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.231», "a/1/iii", some 4⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "issue media indicating an expiration date", quote := "Indicate clearly an expiration date" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.231», "a/1/iv", some 5⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "issue media readily observable for challenge purposes", quote := "Are of sufficient size and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.231», "a/2", some 6⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "ensure individuals in secured area or SIDA display media or escort", quote := "continuously displays the identification medium" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.231», "a/3", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.231», "a/3/i", some 8⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "establish procedures for retrieving expired identification media", quote := "Retrieving expired identification media" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.231», "a/3/ii", some 9⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "establish procedures for reporting lost or stolen identification media", quote := "Reporting lost or stolen identification" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.231», "a/3/iii", some 10⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "establish procedures for securing unissued identification stock and supplies", quote := "Securing unissued identification media stock" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.231», "a/3/iv", some 11⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "audit identification system at least once a year", quote := "Auditing the system at a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.231», "a/3/v", some 12⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "revalidate system or reissue media if required portion lost", quote := "revalidate the identification system or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.231», "a/3/vi", some 13⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "issue only one identification medium to an individual at a time", quote := "Ensure that only one identification" },
-        { kind := .permission, who := "aircraft operator", what := "issue replacement medium only if declared lost or stolen in writing", quote := "replacement identification medium may only" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.231», "b", some 14⟩, rules := [{ kind := .permission, who := "aircraft operator", what := "request temporary media system approval or arrange airport media use", refs := [⟨UsLaw.Cfr.T49.«s1542.211», "b", some 14⟩], quote := "may request approval of a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.231», "c", some 15⟩, rules := [{ kind := .duty, who := "each aircraft operator", what := "submit plan to TSA and fully implement it", when := "submit by May 13, 2002; implement by November 14, 2003", quote := "must submit a plan to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s1544_233 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1544.233»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.233», "a", some 0⟩, rules := [{ kind := .prohibition, who := "aircraft operator", what := "use individual as Ground Security Coordinator", exc := ["completed security training within preceding 12 months"], quote := "No aircraft operator may use" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.233», "b", some 1⟩, rules := [{ kind := .prohibition, who := "aircraft operator", what := "use individual as in-flight coordinator or crewmember", exc := ["completed security training within 12 months or under AQP"], refs := [⟨UsLaw.Cfr.T14.«s121.417», "b/3/v", some 13⟩, ⟨UsLaw.Cfr.T14.«s135.331», "b/3/v", some 12⟩], quote := "No aircraft operator may use any" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.233», "c", some 2⟩, rules := [{ kind := .effect, who := "individual", what := "deemed to complete recurrent training in required calendar month", cond := ["completed within one month earlier or later"], quote := "considered to have completed the" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s1544_235 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1544.235»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.235», "a", some 0⟩, rules := [{ kind := .prohibition, who := "aircraft operator", what := "use employee for security duties without security training", refs := [⟨UsLaw.Cfr.T49.«s1540.105», "", none⟩], quote := "No aircraft operator may use" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.235», "b", some 1⟩, rules := [{ kind := .duty, who := "each aircraft operator", what := "ensure security personnel know applicable rules, directives, and programs", quote := "must ensure that individuals performing" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1544_237 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1544.237»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.237», "a", some 0⟩, rules := [{ kind := .duty, who := "each aircraft operator", what := "restrict flight deck access as provided in security program", cond := ["aircraft has flight deck door"], quote := "must restrict access to the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.237», "b", some 1⟩, rules := [{ kind := .exemption, who := "FAA inspector, NTSB representative, Secret Service Agent, Federal Air Marshal", what := "this section does not restrict flight deck access", quote := "This section does not restrict" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1544_239 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1544.239»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.239», "", none⟩, rules := [{ kind := .effect, who := "this section", what := "applies to full program operators and approved cargo transfer operators", refs := [⟨UsLaw.Cfr.T49.«s1544.101», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s1546.101», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s1546.101», "b", some 1⟩], quote := "This section applies to each" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.239», "a", some 0⟩, rules := [{ kind := .duty, who := "each aircraft operator", what := "maintain and carry out known shipper program", scope := "cargo loaded in United States", quote := "must have and carry out" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.239», "a/1", some 1⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "determine shipper validity and integrity under security program", quote := "Determine the shipper's validity and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.239», "a/2", some 2⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "separate known shipper cargo from unknown shipper cargo", quote := "separate known shipper cargo from" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.239», "a/3", some 3⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "ensure cargo is screened or inspected under security program", quote := "cargo is screened or inspected" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.239», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.239», "b/1", some 5⟩, rules := [{ kind := .duty, who := "each aircraft operator", what := "submit known shipper information to TSA", when := "required by TSA", quote := "submit in a form and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.239», "b/2", some 6⟩, rules := [{ kind := .duty, who := "each aircraft operator", what := "submit corrections and updates upon learning of change", when := "required by TSA", refs := [⟨UsLaw.Cfr.T49.«s1544.239», "b/1", some 5⟩], quote := "Corrections and updates of this" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s1544_301 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1544.301»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.301», "", none⟩, rules := [{ kind := .duty, who := "each aircraft operator", what := "adopt a contingency plan", quote := "must adopt a contingency plan" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.301», "a", some 0⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "implement contingency plan when directed by TSA", quote := "Implement its contingency plan when" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.301», "b", some 1⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "update plan annually and notify appropriate persons of changes", quote := "updated annually and that appropriate" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.301», "c", some 2⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "participate in airport-sponsored contingency plan exercise", quote := "Participate in an airport-sponsored exercise" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s1544_303 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1544.303»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.303», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.303», "a/1", some 1⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "immediately notify security coordinators of specific flight threat", quote := "Immediately notify the ground and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.303», "a/2", some 2⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "ensure in-flight coordinator notifies crewmembers of flight threat", quote := "Ensure that the in-flight security" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.303», "a/3", some 3⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "immediately notify airport operator of flight threat", quote := "Immediately notify the appropriate airport" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.303», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.303», "b/1", some 5⟩, rules := [{ kind := .duty, who := "each aircraft operator", what := "conduct ground security inspection before next flight or after landing", quote := "Conduct a security inspection on" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.303», "b/2", some 6⟩, rules := [{ kind := .duty, who := "each aircraft operator", what := "deplane passengers and search aircraft immediately", cond := ["aircraft is on the ground"], quote := "immediately deplane all passengers and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.303», "b/3", some 7⟩, rules := [{ kind := .duty, who := "each aircraft operator", what := "advise pilot in command of pertinent information immediately", cond := ["aircraft is in flight"], quote := "immediately advise the pilot in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.303», "c", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.303», "c/1", some 9⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "immediately notify airport operator of facility threat", quote := "Immediately notify the appropriate airport operator" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.303», "c/2", some 10⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "inform other operators and foreign carriers at threatened facility", quote := "Inform all other aircraft operators" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.303», "c/3", some 11⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "conduct security inspection of threatened ground facility", quote := "Conduct a security inspection" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.303», "d", some 12⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "notify TSA upon bomb threat or piracy information", quote := "also must notify TSA" },
-        { kind := .duty, who := "aircraft operator", what := "notify foreign state authorities", cond := ["aircraft in non-US airspace or landing in foreign territory"], quote := "notify the appropriate authorities of" },
-        { kind := .effect, who := "notification of air traffic control", what := "meets foreign authority notification requirement", quote := "Notification of the appropriate air" }] }],
+noncomputable def c_s130_100 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s130.100»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s130.100», "a", some 0⟩, rules := [{ kind := .duty, who := "Railroads", what := "have current written COSRPs for specified oil transport routes", refs := [⟨UsLaw.Cfr.T49.«s130.100», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s130.100», "a/2", some 2⟩], quote := "Railroads must have current, written comprehensive" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.100», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.100», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.100», "a/2/i", some 3⟩, rules := [{ kind := .exemption, who := "tank cars", what := "excluded from tank car count if not Class 3 or containing residue", quote := "not required to be included when" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.100», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.100», "b", some 5⟩, rules := [{ kind := .exemption, who := "this subpart", what := "does not apply if oil is excepted per § 130.2(c)", refs := [⟨UsLaw.Cfr.T49.«s130.2», "c", some 4⟩], quote := "do not apply if the oil" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.100», "c", some 6⟩, rules := [{ kind := .prohibition, who := "railroad", what := "transport applicable oil quantities without approved plan and compliance", exc := ["meets paragraph (d) criteria"], refs := [⟨UsLaw.Cfr.T49.«s130.100», "c/1", some 7⟩, ⟨UsLaw.Cfr.T49.«s130.100», "c/2", some 8⟩, ⟨UsLaw.Cfr.T49.«s130.100», "d", some 9⟩], quote := "may not transport applicable quantities of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.100», "c/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.100», "c/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.100», "d", some 9⟩, rules := [{ kind := .permission, who := "railroad", what := "continue transport without PHMSA approval if meeting specified criteria", cond := ["submitted plan in 2 years", "certified", "compliant", "no final adverse decision"], refs := [⟨UsLaw.Cfr.T49.«s130.100», "d/1", some 10⟩, ⟨UsLaw.Cfr.T49.«s130.100», "d/2", some 11⟩, ⟨UsLaw.Cfr.T49.«s130.100», "d/3", some 12⟩, ⟨UsLaw.Cfr.T49.«s130.100», "d/4", some 13⟩], quote := "may continue to transport oil without" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.100», "d/1", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.100», "d/2", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.100», "d/3", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.100», "d/4", some 13⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s130_105 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s130.105»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s130.105», "a", some 0⟩, rules := [{ kind := .duty, who := "railroad", what := "prepare and submit worst-case discharge response plan using NIMS and ICS", quote := "prepare and submit a plan, including" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.105», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.105», "b/1", some 2⟩, rules := [{ kind := .duty, who := "railroad", what := "include core plan if response plan has multiple response zones", cond := ["more than one response zone"], refs := [⟨UsLaw.Cfr.T49.«s130.120», "", none⟩], quote := "must include a core plan containing" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.105», "b/2", some 3⟩, rules := [{ kind := .duty, who := "railroad", what := "include response zone appendix for each response zone", refs := [⟨UsLaw.Cfr.T49.«s130.120», "", none⟩, ⟨UsLaw.Cfr.T49.«s130.105», "b/2/i", some 4⟩, ⟨UsLaw.Cfr.T49.«s130.105», "b/2/ii", some 5⟩, ⟨UsLaw.Cfr.T49.«s130.105», "b/2/iii", some 6⟩, ⟨UsLaw.Cfr.T49.«s130.105», "b/2/iv", some 7⟩], quote := "must include a response zone appendix" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.105», "b/2/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.105», "b/2/ii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.105», "b/2/iii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.105», "b/2/iv", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.105», "c", some 8⟩, rules := [{ kind := .permission, who := "railroad", what := "submit applicable Integrated Contingency Plan Annexes meeting federal minimum requirements", quote := "may submit an applicable Annex(es) of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.105», "d", some 9⟩, rules := [{ kind := .permission, who := "railroad", what := "submit state law compliant response plan meeting federal minimum requirements", refs := [⟨UsLaw.Cfr.T49.«s130.105», "d/1", some 10⟩, ⟨UsLaw.Cfr.T49.«s130.105», "d/2", some 11⟩, ⟨UsLaw.Cfr.T49.«s130.105», "d/3", some 12⟩], quote := "may submit a response plan that" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.105», "d/1", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.105», "d/2", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.105», "d/3", some 12⟩, rules := [] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
-noncomputable def c_s1544_305 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1544.305»,
+noncomputable def c_s130_11 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s130.11»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.305», "a", some 0⟩, rules := [{ kind := .power, who := "TSA", what := "issue Information Circular to notify operators of security concerns", quote := "may issue an Information Circular" },
-        { kind := .power, who := "TSA", what := "issue Security Directive setting mandatory measures", quote := "TSA issues a Security Directive" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.305», "b", some 1⟩, rules := [{ kind := .duty, who := "each aircraft operator", what := "comply with each Security Directive within prescribed time", quote := "must comply with each Security" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.305», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.305», "c/1", some 3⟩, rules := [{ kind := .duty, who := "each aircraft operator", what := "verbally acknowledge receipt of Security Directive to TSA", when := "within prescribed time", quote := "verbally acknowledge receipt of the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.305», "c/2", some 4⟩, rules := [{ kind := .duty, who := "each aircraft operator", what := "specify implementation method of Security Directive to TSA", when := "within prescribed time", quote := "specify the method by which" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.305», "d", some 5⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "submit proposed alternative measures to TSA for approval", cond := ["unable to implement Security Directive"], when := "within prescribed time", quote := "must submit proposed alternative measures" },
-        { kind := .duty, who := "aircraft operator", what := "implement alternative measures approved by TSA", quote := "must implement any alternative measures" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.305», "e", some 6⟩, rules := [{ kind := .permission, who := "each aircraft operator", what := "submit comments on Security Directive in writing to TSA", quote := "may comment on the Security" },
-        { kind := .power, who := "TSA", what := "amend Security Directive based on comments received", quote := "may amend the Security Directive" },
-        { kind := .effect, who := "comment submission", what := "does not delay effective date of Security Directive", quote := "Submission of a comment does" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.305», "f", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.305», "f/1", some 8⟩, rules := [{ kind := .duty, who := "each recipient", what := "restrict availability of directive or circular to operational need-to-know", quote := "Restrict the availability of the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.305», "f/2", some 9⟩, rules := [{ kind := .duty, who := "each recipient", what := "refuse release of directive or circular without TSA consent", exc := ["person has operational need-to-know"], quote := "Refuse to release the Security" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+      { loc := ⟨UsLaw.Cfr.T49.«s130.11», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "offer oil for transport without document indicating shipment contains oil", quote := "No person may offer oil subject" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.11», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "transport oil without readily available oil document in operator possession", quote := "No person may transport oil subject" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.11», "c", some 2⟩, rules := [{ kind := .exemption, who := "material", what := "need not be specifically identified as oil if accurately described", cond := ["accurately described by listed fuel terms"], quote := "need not be specifically identified as" }] }],
+    worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s1544_401 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1544.401»,
+noncomputable def c_s130_110 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s130.110»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.401», "", none⟩, rules := [{ kind := .effect, who := "this subpart", what := "applies when aircraft operator conducts inspections under § 1544.207", refs := [⟨UsLaw.Cfr.T49.«s1544.207», "", none⟩], quote := "applies when the aircraft operator" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T49.«s130.110», "a", some 0⟩, rules := [{ kind := .duty, who := "railroad", what := "certify review of NCP and response plan consistency", quote := "railroad must certify in the response" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.110», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.110», "b/1", some 2⟩, rules := [{ kind := .duty, who := "comprehensive response plan", what := "demonstrate understanding of ICS, Unified Command, and OSC roles", quote := "Demonstrate a railroad's clear understanding" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.110», "b/2", some 3⟩, rules := [{ kind := .duty, who := "comprehensive response plan", what := "include procedures to immediately notify NRC", quote := "Include procedures to immediately notify" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.110», "b/3", some 4⟩, rules := [{ kind := .duty, who := "comprehensive response plan", what := "establish provisions to ensure safety at response site", quote := "Establish provisions to ensure safety" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s1544_405 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1544.405»,
+noncomputable def c_s130_115 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s130.115»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.405», "a", some 0⟩, rules := [{ kind := .prohibition, who := "individual", what := "perform screening function without required qualifications", refs := [⟨UsLaw.Cfr.T49.«s1544.405», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.411», "", none⟩], quote := "No individual subject to this" },
-        { kind := .prohibition, who := "aircraft operator", what := "use unqualified individual to perform screening function", refs := [⟨UsLaw.Cfr.T49.«s1544.405», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.411», "", none⟩], quote := "No aircraft operator may use" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.405», "b", some 1⟩, rules := [{ kind := .duty, who := "screener", what := "achieve satisfactory or better score on TSA selection test", quote := "must have a satisfactory or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.405», "c", some 2⟩, rules := [{ kind := .duty, who := "screener", what := "be a citizen of the United States", quote := "must be a citizen of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.405», "d", some 3⟩, rules := [{ kind := .duty, who := "screener", what := "possess diploma, GED, or sufficient education-experience combination", quote := "must have a high school" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.405», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.405», "e/1", some 5⟩, rules := [{ kind := .duty, who := "screeners operating equipment", what := "distinguish appropriate imaging standard on monitor", quote := "distinguish on the screening equipment" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.405», "e/2", some 6⟩, rules := [{ kind := .duty, who := "screeners operating equipment", what := "distinguish each equipment color and explain significance", quote := "distinguish each color displayed on" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.405», "e/3", some 7⟩, rules := [{ kind := .duty, who := "screeners", what := "hear and respond to spoken voice and audible alarms", quote := "hear and respond to the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.405», "e/4", some 8⟩, rules := [{ kind := .duty, who := "screeners performing searches", what := "efficiently and thoroughly manipulate and handle screened objects", quote := "efficiently and thoroughly manipulate and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.405», "e/5", some 9⟩, rules := [{ kind := .duty, who := "screeners performing pat-downs", what := "have dexterity to conduct searches over entire body", quote := "sufficient dexterity and capability to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.405», "f", some 10⟩, rules := [{ kind := .duty, who := "screener", what := "read, speak, and write English to perform screening duties", refs := [⟨UsLaw.Cfr.T49.«s1544.405», "f/1", some 11⟩, ⟨UsLaw.Cfr.T49.«s1544.405», "f/2", some 12⟩, ⟨UsLaw.Cfr.T49.«s1544.405», "f/3", some 13⟩, ⟨UsLaw.Cfr.T49.«s1544.405», "f/4", some 14⟩], quote := "read, speak, and write English" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.405», "f/1", some 11⟩, rules := [{ kind := .right, who := "screener", what := "have English proficiency to carry out written and oral instructions", quote := "Carry out written and oral instructions" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.405», "f/2", some 12⟩, rules := [{ kind := .right, who := "screener", what := "have English proficiency to read screening-related documents and media", quote := "Read English language identification media, credentials," }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.405», "f/3", some 13⟩, rules := [{ kind := .right, who := "screener", what := "have English proficiency to direct and converse with screened individuals", quote := "Provide direction to and understand and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.405», "f/4", some 14⟩, rules := [{ kind := .right, who := "screener", what := "have English proficiency to write incident reports and log entries", quote := "Write incident reports and statements and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.405», "g", some 15⟩, rules := [{ kind := .permission, who := "aircraft operator", what := "use screeners lacking English fluency or citizenship", cond := ["at foreign locations with English-speaking representative present"], refs := [⟨UsLaw.Cfr.T49.«s1544.405», "f", some 10⟩], quote := "may use screeners who do" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s1544_407 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1544.407»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.407», "a", some 0⟩, rules := [{ kind := .duty, who := "individual", what := "complete initial, recurrent, and specialized training before screening", quote := "must have completed initial, recurrent" },
-        { kind := .prohibition, who := "aircraft operator", what := "use screener or supervisor lacking required training", exc := ["on-the-job training under § 1544.409(b)"], refs := [⟨UsLaw.Cfr.T49.«s1544.409», "b", some 8⟩], quote := "No aircraft operator may use" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.407», "b", some 1⟩, rules := [{ kind := .duty, who := "screener training", what := "be conducted under programs provided by TSA", quote := "must be conducted under programs" },
-        { kind := .duty, who := "screener supervisor training", what := "be conducted in accordance with security program", quote := "must be conducted in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.407», "c", some 2⟩, rules := [{ kind := .duty, who := "screener", what := "be a citizen or national of the United States", quote := "must be a citizen or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.407», "d", some 3⟩, rules := [{ kind := .duty, who := "screener trainee", what := "pass TSA screener readiness test before on-the-job training", quote := "must pass the screener readiness" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.407», "e", some 4⟩, rules := [{ kind := .duty, who := "each screener", what := "complete 60 hours on-the-job training and pass test", quote := "complete at least 60 hours" },
-        { kind := .prohibition, who := "aircraft operator", what := "permit screener trainee independent judgment before passing test", quote := "No aircraft operator may permit" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.407», "f", some 5⟩, rules := [{ kind := .duty, who := "each aircraft operator", what := "ensure screeners and supervisors know rules, program, and directives", quote := "must ensure that individuals performing" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.407», "g", some 6⟩, rules := [{ kind := .prohibition, who := "aircraft operator", what := "permit trainee sensitive security information access without CHRC", exc := ["CHRC completed with no disqualifying offense"], refs := [⟨UsLaw.Cfr.T49.«s1544.229», "", none⟩], quote := "may not permit a trainee" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s130.115», "a", some 0⟩, rules := [{ kind := .duty, who := "railroad", what := "certify review of applicable ACP or RCP", scope := "each response zone", quote := "railroad must certify for each response" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.115», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.115», "b/1", some 2⟩, rules := [{ kind := .duty, who := "comprehensive response plan", what := "address removal or mitigation of worst-case discharge", quote := "Address the removal of a worst-case" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.115», "b/2", some 3⟩, rules := [{ kind := .duty, who := "comprehensive response plan", what := "identify environmentally sensitive areas by reviewing ACP or RCP", refs := [⟨UsLaw.Cfr.T49.«s130.5», "", none⟩], quote := "Identify environmentally sensitive or significant areas" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.115», "b/3", some 4⟩, rules := [{ kind := .duty, who := "comprehensive response plan", what := "incorporate ACP or RCP strategies to protect sensitive areas", refs := [⟨UsLaw.Cfr.T49.«s130.115», "b/2", some 3⟩], quote := "Incorporate appropriate strategies identified in applicable" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.115», "b/4", some 5⟩, rules := [{ kind := .duty, who := "comprehensive response plan", what := "describe railroad and agency discharge responsibilities", quote := "Describe the responsibilities of the railroad" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.115», "b/5", some 6⟩, rules := [{ kind := .duty, who := "comprehensive response plan", what := "identify procedures for alternative response strategy authorization", quote := "Identify the procedures to obtain any" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s1544_409 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1544.409»,
+noncomputable def c_s130_120 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s130.120»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.409», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.409», "a/1/i", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "not copy or intentionally remove screener test", exc := ["authorized by TSA"], refs := [⟨UsLaw.Cfr.T49.«s1544.409», "a/1", some 1⟩], quote := "Copy or intentionally remove a test" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.409», "a/1/ii", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "not give or receive test part or copy", exc := ["authorized by TSA"], refs := [⟨UsLaw.Cfr.T49.«s1544.409», "a/1", some 1⟩], quote := "Give to another or receive from" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.409», "a/1/iii", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "not give or receive help on test", exc := ["authorized by TSA"], when := "test is being given", refs := [⟨UsLaw.Cfr.T49.«s1544.409», "a/1", some 1⟩], quote := "Give help on that test to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.409», "a/1/iv", some 5⟩, rules := [{ kind := .prohibition, who := "person", what := "not use any material or aid", exc := ["authorized by TSA"], when := "test is being given", refs := [⟨UsLaw.Cfr.T49.«s1544.409», "a/1", some 1⟩], quote := "Use any material or aid during" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.409», "a/2", some 6⟩, rules := [{ kind := .prohibition, who := "person", what := "not take test part on another's behalf", quote := "take any part of that test" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.409», "a/3", some 7⟩, rules := [{ kind := .prohibition, who := "person", what := "not intentionally cause, assist, or participate in prohibited act", refs := [⟨UsLaw.Cfr.T49.«s1544.409», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s1544.409», "a/2", some 6⟩], quote := "cause, assist, or participate intentionally in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.409», "b/1", some 9⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "notify TSA of screener readiness test time and location", refs := [⟨UsLaw.Cfr.T49.«s1544.405», "d", some 3⟩], quote := "notify TSA of the time and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.409», "b/2", some 10⟩, rules := [{ kind := .duty, who := "TSA or aircraft operator", what := "administer and monitor screener readiness test", quote := "Either TSA or the aircraft operator" },
-        { kind := .power, who := "TSA", what := "authorize operator or carrier employee to monitor test", scope := "shared screening location", quote := "TSA may authorize an employee of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.409», "b/3", some 11⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "provide direct employee to administer and monitor test", cond := ["TSA not available"], quote := "provide a direct employee to administer" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.409», "b/4", some 12⟩, rules := [{ kind := .prohibition, who := "aircraft operator employee", what := "not administer and monitor test", cond := ["is instructor, screener, or screening supervisor"], quote := "must not be an instructor, screener" },
-        { kind := .duty, who := "aircraft operator employee", what := "be familiar with procedures and capable of observing cheating", cond := ["administers and monitors test"], quote := "must be familiar with the procedures" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12] }
+      { loc := ⟨UsLaw.Cfr.T49.«s130.120», "a", some 0⟩, rules := [{ kind := .duty, who := "person preparing comprehensive response plan", what := "include core plan and response zone information summaries", quote := "Each person preparing a comprehensive response" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.120», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.120», "b/1", some 2⟩, rules := [{ kind := .duty, who := "information summary for core plan", what := "include name and mailing address of railroad", quote := "The name and mailing address of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.120», "b/2", some 3⟩, rules := [{ kind := .duty, who := "information summary for core plan", what := "include listing and description of each response zone", quote := "A listing and description of each" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.120», "b/3", some 4⟩, rules := [{ kind := .duty, who := "information summary for core plan", what := "include 24-hour contact information for qualified individuals", quote := "The name or title of the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.120», "c", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.120», "c/1", some 6⟩, rules := [{ kind := .duty, who := "information summary for response zone appendix", what := "include name and mailing address of railroad", quote := "The name and mailing address of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.120», "c/2", some 7⟩, rules := [{ kind := .duty, who := "information summary for response zone appendix", what := "include description of the response zone", quote := "A description of the response zone" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.120», "c/3", some 8⟩, rules := [{ kind := .duty, who := "information summary for response zone appendix", what := "include 24-hour contact information for qualified individuals", quote := "The name or title of the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.120», "c/4", some 9⟩, rules := [{ kind := .duty, who := "information summary for response zone appendix", what := "include type of oil expected to be carried", quote := "The type(s) of oil expected" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.120», "c/5", some 10⟩, rules := [{ kind := .duty, who := "information summary for response zone appendix", what := "include worst-case discharge determination and supporting calculations", quote := "Determination of the worst-case discharge" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.120», "d", some 11⟩, rules := [{ kind := .procedure, who := "information summary", what := "be listed first or clearly identified by visual aids", quote := "information summary should be listed first" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
-noncomputable def c_s1544_411 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1544.411»,
+noncomputable def c_s130_125 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s130.125»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.411», "a", some 0⟩, rules := [{ kind := .prohibition, who := "individual", what := "not perform screening function", cond := ["shows evidence of impairment"], quote := "No individual may perform a screening" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.411», "b", some 1⟩, rules := [{ kind := .permission, who := "individual", what := "be deployed during on-the-job training for security functions", cond := ["closely supervised", "makes no independent sterile-access judgments"], refs := [⟨UsLaw.Cfr.T49.«s1544.405», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.411», "b/1", some 2⟩, ⟨UsLaw.Cfr.T49.«s1544.411», "b/2", some 3⟩], quote := "deployed during the on-the-job portion" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.411», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.411», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.411», "c", some 4⟩, rules := [{ kind := .prohibition, who := "aircraft operator", what := "not use individual for screening after failed operational test | until: successfully completed remedial training", quote := "No aircraft operator may use an" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.411», "d", some 5⟩, rules := [{ kind := .right, who := "individual assigned screening duties", what := "receive an annual evaluation", quote := "Each individual assigned screening duties shall" },
-        { kind := .duty, who := "aircraft operator", what := "ensure Ground Security Coordinator evaluates screening personnel annually", quote := "ensure that a Ground Security Coordinator" },
-        { kind := .prohibition, who := "individual", what := "not continue screening functions", exc := ["evaluation demonstrates meeting standards, record, and skills"], refs := [⟨UsLaw.Cfr.T49.«s1544.411», "d/1", some 6⟩, ⟨UsLaw.Cfr.T49.«s1544.411», "d/2", some 7⟩, ⟨UsLaw.Cfr.T49.«s1544.411», "d/3", some 8⟩], quote := "may not continue to perform such" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.411», "d/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.411», "d/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1544.411», "d/3", some 8⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+      { loc := ⟨UsLaw.Cfr.T49.«s130.125», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.125», "a/1", some 1⟩, rules := [{ kind := .duty, who := "railroad", what := "develop procedures for immediate notification and communications", quote := "Procedures for immediate notification of the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.125», "a/2", some 2⟩, rules := [{ kind := .duty, who := "railroad", what := "include checklist of required notifications prioritized", quote := "A checklist of the notifications required" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.125», "a/3", some 3⟩, rules := [{ kind := .duty, who := "railroad", what := "include primary and secondary notification communication methods", quote := "The primary and secondary communication methods" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.125», "a/4", some 4⟩, rules := [{ kind := .duty, who := "railroad", what := "include notification circumstances and time frames", quote := "The circumstances and necessary time frames" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.125», "a/5", some 5⟩, rules := [{ kind := .duty, who := "railroad", what := "include information required in initial and follow-up notifications", quote := "The information to be provided in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.125», "b", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.125», "b/1", some 7⟩, rules := [{ kind := .duty, who := "notification procedures", what := "include NRC 24-hour ten-digit telephone number", quote := "The National Response Center (NRC);" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.125», "b/2", some 8⟩, rules := [{ kind := .duty, who := "notification procedures", what := "include qualified individual 24-hour ten-digit telephone number", quote := "Qualified individual, or alternative;" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.125», "b/3", some 9⟩, rules := [{ kind := .duty, who := "notification procedures", what := "include pollution control agencies 24-hour ten-digit telephone numbers", quote := "Federal, State, and local agencies" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.125», "b/4", some 10⟩, rules := [{ kind := .duty, who := "notification procedures", what := "include resource activation contacts 24-hour ten-digit telephone numbers", refs := [⟨UsLaw.Cfr.T49.«s130.130», "", none⟩], quote := "Personnel or organizations to notify for" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
-noncomputable def c_s1546_1 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1546.1»,
+noncomputable def c_s130_130 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s130.130»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.1», "", none⟩, rules := [{ kind := .purpose, who := "Part 1546", what := "prescribe aviation security rules for specified foreign carrier operations", refs := [⟨UsLaw.Cfr.T49.«s1546.1», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s1546.1», "b", some 1⟩], quote := "This part prescribes aviation security rules" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.1», "a", some 0⟩, rules := [{ kind := .other, who := "Part 1546", what := "govern US operation of foreign air carriers under permit", refs := [⟨UsLaw.Usc.T49.«s41302», "", none⟩], quote := "operation within the United States of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.1», "b", some 1⟩, rules := [{ kind := .other, who := "Part 1546", what := "govern armed law enforcement officers on covered carrier aircraft", refs := [⟨UsLaw.Cfr.T49.«s1546.1», "a", some 0⟩], quote := "law enforcement officer flying armed aboard" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s130.130», "a", some 0⟩, rules := [{ kind := .duty, who := "railroad", what := "certify secured private response resources for worst-case discharge", quote := "Each railroad must certify that it" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.130», "b", some 1⟩, rules := [{ kind := .duty, who := "railroad", what := "identify response resources available onsite within 12 hours", quote := "Each railroad must identify and describe" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.130», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.130», "c/1", some 3⟩, rules := [{ kind := .duty, who := "response plan", what := "identify methods of initial discharge detection", quote := "Methods of initial discharge detection;" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.130», "c/2", some 4⟩, rules := [{ kind := .duty, who := "response plan", what := "identify personnel responsibilities and actions before arrival", quote := "Responsibilities of, and actions to be" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.130», "c/3", some 5⟩, rules := [{ kind := .duty, who := "response plan", what := "identify qualified individual's responsibilities and authority", quote := "The qualified individual's responsibilities and authority;" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.130», "c/4", some 6⟩, rules := [{ kind := .duty, who := "response plan", what := "identify coordination procedures with EPA or USCG OSC", quote := "Procedures for coordinating the actions of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.130», "c/5", some 7⟩, rules := [{ kind := .duty, who := "response plan", what := "identify Oil Spill Removal Organization responsibilities and authority", quote := "The Oil Spill Removal Organization's responsibilities" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.130», "c/6", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.130», "c/6/i", some 9⟩, rules := [{ kind := .duty, who := "response plan", what := "list available equipment, supplies, and personnel", exc := ["c/6/ii"], quote := "Equipment, supplies, and personnel available, and" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.130», "c/6/ii", some 10⟩, rules := [{ kind := .permission, who := "railroad", what := "state OSRO has USCG classification under specified regulations", refs := [⟨UsLaw.Cfr.T33.«s154.1035», "", none⟩, ⟨UsLaw.Cfr.T33.«s155.1035», "", none⟩], quote := "statement that the Oil Spill Removal" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s130_135 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s130.135»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s130.135», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.135», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.135», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "railroad", what := "certify employees know responsibilities under response plan", quote := "Their responsibilities under the comprehensive oil" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.135», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "railroad", what := "certify employees know 24-hour contact for qualified individual", quote := "The name of, and procedures for" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.135», "a/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.135», "a/2/i", some 5⟩, rules := [{ kind := .duty, who := "railroad", what := "certify reporting personnel know information summary content", quote := "The content of the information summary" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.135», "a/2/ii", some 6⟩, rules := [{ kind := .duty, who := "railroad", what := "certify reporting personnel know NRC toll-free number", quote := "The toll-free telephone number of the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.135», "a/2/iii", some 7⟩, rules := [{ kind := .duty, who := "railroad", what := "certify reporting personnel know notification process under § 130.105", refs := [⟨UsLaw.Cfr.T49.«s130.105», "", none⟩], quote := "The notification process required by § 130.105" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.135», "a/3", some 8⟩, rules := [{ kind := .permission, who := "railroad", what := "train qualified individual or Incident Commander at commander level", quote := "may be trained in the Incident" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.135», "b", some 9⟩, rules := [{ kind := .duty, who := "employee subject to section", what := "be trained at least once every five years", quote := "Employees subject to this section must" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.135», "c", some 10⟩, rules := [{ kind := .duty, who := "railroad", what := "retain employee training records for employment plus 90 days", quote := "Each railroad must create and retain" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.135», "c/1", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.135», "c/2", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.135», "c/3", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.135», "c/4", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.135», "d", some 15⟩, rules := [{ kind := .effect, who := "person", what := "training duties under other regulations remain in effect", refs := [⟨UsLaw.Cfr.T29.«s1910.120», "", none⟩, ⟨UsLaw.Cfr.T49.«s171.8», "", none⟩], quote := "Nothing in this section relieves a" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s130_140 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s130.140»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s130.140», "a", some 0⟩, rules := [{ kind := .duty, who := "plan", what := "describe methods ensuring equipment testing meets standards", quote := "The plan must include a description" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.140», "b", some 1⟩, rules := [{ kind := .duty, who := "railroad", what := "implement and describe exercise program following or equivalent to PREP", quote := "A railroad must implement and describe" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.140», "c", some 2⟩, rules := [{ kind := .duty, who := "railroad", what := "keep exercise records and provide copies to DOT", quote := "Railroads must keep records showing the" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s130_145 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s130.145»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s130.145», "a", some 0⟩, rules := [{ kind := .definition, who := "copy", what := "hardcopy or electronic version", scope := "/us/cfr/t49/p130", quote := "copy means a hardcopy or an" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.145», "a/1", some 1⟩, rules := [{ kind := .duty, who := "railroad", what := "maintain complete plan copy at principal place of business", quote := "Maintain a copy of the complete" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.145», "a/2", some 2⟩, rules := [{ kind := .duty, who := "railroad", what := "provide core plan and zone appendix to qualified individuals", quote := "Provide a copy of the core" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.145», "a/3", some 3⟩, rules := [{ kind := .duty, who := "railroad", what := "provide information summary copy to zone dispatchers", quote := "Provide a copy of the information" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.145», "b", some 4⟩, rules := [{ kind := .duty, who := "railroad", what := "include procedures to review plan after activation discharge", quote := "Each railroad must include procedures to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.145», "c", some 5⟩, rules := [{ kind := .duty, who := "railroad", what := "update plan and review in full every 5 years", quote := "Each railroad must update its plan" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.145», "d", some 6⟩, rules := [{ kind := .duty, who := "railroad", what := "provide updated plan copies to individuals under paragraph (a)", cond := ["plan changes made"], refs := [⟨UsLaw.Cfr.T49.«s130.145», "a", some 0⟩], quote := "updated copies of the plan must" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.145», "e", some 7⟩, rules := [{ kind := .duty, who := "railroad", what := "immediately modify plan and submit change to PHMSA within 90 days", cond := ["conditions substantially affect implementation"], quote := "railroad must immediately modify its plan" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.145», "e/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.145», "e/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.145», "e/3", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.145», "e/4", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.145», "e/5", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.145», "e/6", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.145», "e/7", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.145», "f", some 15⟩, rules := [{ kind := .duty, who := "PHMSA", what := "notify operator of deficiencies and provide opportunity to respond", cond := ["plan change noncompliant"], quote := "PHMSA will notify the operator of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.145», "g", some 16⟩, rules := [{ kind := .right, who := "railroad", what := "petition PHMSA for reconsideration of deficiency determination", when := "within 30 days of notice", quote := "petition PHMSA for reconsideration within 30" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s130_150 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s130.150»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s130.150», "a", some 0⟩, rules := [{ kind := .duty, who := "railroad", what := "submit electronic copy of COSRP to PHMSA Associate Administrator", quote := "Each railroad must submit an electronic" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.150», "b", some 1⟩, rules := [{ kind := .duty, who := "PHMSA", what := "notify railroad of deficiencies and give opportunity to respond", cond := ["response plan noncompliant"], quote := "PHMSA will notify the railroad of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.150», "c", some 2⟩, rules := [{ kind := .right, who := "railroad", what := "petition PHMSA for reconsideration within 30 days of notice", when := "within 30 days of notice", quote := "petition PHMSA for reconsideration within 30" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.150», "d", some 3⟩, rules := [{ kind := .duty, who := "PHMSA", what := "approve response plan meeting part requirements", quote := "PHMSA will approve the response plan" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.150», "e", some 4⟩, rules := [{ kind := .duty, who := "PHMSA", what := "give Federal OSC plan copy upon request", cond := ["Federal OSC requests plan review"], quote := "PHMSA will give a copy of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.150», "f", some 5⟩, rules := [{ kind := .permission, who := "railroad", what := "ask for confidential treatment under § 105.30", refs := [⟨UsLaw.Cfr.T49.«s105.30», "", none⟩], quote := "railroad may ask for confidential treatment" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s130_155 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s130.155»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s130.155», "", none⟩, rules := [{ kind := .duty, who := "person transporting oil", what := "implement response plan under § 130.100 consistently with NCP", cond := ["oil discharge occurs during transportation"], refs := [⟨UsLaw.Cfr.T49.«s130.100», "", none⟩], quote := "person transporting the oil must implement" }] }],
+    worded := [none] }
+
+noncomputable def c_s130_2 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s130.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s130.2», "a", some 0⟩, rules := [{ kind := .effect, who := "requirements of this part", what := "apply to oil subject to response plan under subparts B, C", quote := "apply to oil that is subject" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.2», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.2», "b/1", some 2⟩, rules := [{ kind := .effect, who := "requirements of this part", what := "have no effect on subchapter C applicability", quote := "have no effect on—" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.2», "b/2", some 3⟩, rules := [{ kind := .effect, who := "requirements of this part", what := "have no effect on Coast Guard and EPA discharge notifications", quote := "have no effect on—" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.2», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.2», "c/1", some 5⟩, rules := [{ kind := .exemption, who := "mixture or solution", what := "exempt if oil concentration by weight is under 10 percent", cond := ["oil concentration under 10 percent"], amt := "10 percent", quote := "oil is in a concentration by" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.2», "c/2", some 6⟩, rules := [{ kind := .exemption, who := "transportation of oil", what := "exempt from this part if by aircraft or vessel", cond := ["by aircraft or vessel"], quote := "Transportation of oil by aircraft or" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.2», "c/3", some 7⟩, rules := [{ kind := .exemption, who := "petroleum oil", what := "exempt if carried in propulsion fuel tank", cond := ["carried in propulsion fuel tank"], quote := "carried in a fuel tank for" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.2», "c/4", some 8⟩, rules := [{ kind := .exemption, who := "oil transport", what := "exempt if exclusively within non-transportation or terminal facility", cond := ["exclusively within non-transportation or terminal facility"], quote := "transport exclusively within the confines of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.2», "d", some 9⟩, rules := [{ kind := .exemption, who := "mobile marine transportation-related facilities", what := "exempt from subpart C requirements", quote := "requirements in subpart C of this" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s130_21 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s130.21»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s130.21», "", none⟩, rules := [{ kind := .duty, who := "person", what := "design, construct, maintain, close, and load packaging without oil release", quote := "Each packaging used for the transportation" }] }],
+    worded := [none] }
+
+noncomputable def c_s130_3 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s130.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s130.3», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "offer, accept, or transport oil subject to this part", exc := ["complies with part", "instructed on requirements"], refs := [⟨UsLaw.Cfr.T49.«s130.3», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s130.3», "b", some 1⟩], quote := "No person may offer or accept" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.3», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.3», "b", some 1⟩, rules := [] }],
     worded := [none, some 0, some 1] }
 
-noncomputable def c_s1546_101 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1546.101»,
+noncomputable def c_s130_31 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s130.31»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.101», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.101», "a", some 0⟩, rules := [{ kind := .duty, who := "foreign air carrier", what := "adopt and carry out security program", scope := "passenger operation with 61+ seats", refs := [⟨UsLaw.Cfr.T49.«s1546.103», "b", some 3⟩], quote := "adopt and carry out, for each" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.101», "b", some 1⟩, rules := [{ kind := .duty, who := "foreign air carrier", what := "adopt and carry out security program", scope := "sterile area access uncontrolled under part 1544/1546", refs := [⟨UsLaw.Cfr.T49.«s1546.103», "b", some 3⟩], quote := "Section 1546.103(b) for each operation" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.101», "c", some 2⟩, rules := [{ kind := .duty, who := "foreign air carrier", what := "adopt and carry out security program", cond := ["TSA notified carrier in writing of threat"], scope := "31 to 60 seat airplane", refs := [⟨UsLaw.Cfr.T49.«s1546.103», "b", some 3⟩], quote := "Section 1546.103(b) for each operation" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.101», "d", some 3⟩, rules := [{ kind := .duty, who := "foreign air carrier", what := "adopt and carry out security program", cond := ["TSA has not notified carrier of threat"], scope := "31 to 60 seat airplane", refs := [⟨UsLaw.Cfr.T49.«s1546.103», "c", some 8⟩], quote := "Section 1546.103(c) for each operation" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.101», "e", some 4⟩, rules := [{ kind := .duty, who := "foreign air carrier", what := "adopt and carry out security program", scope := "all-cargo aircraft over 45,500 kg MTOW", refs := [⟨UsLaw.Cfr.T49.«s1546.103», "b/2", some 5⟩, ⟨UsLaw.Cfr.T49.«s1546.103», "b/4", some 7⟩, ⟨UsLaw.Cfr.T49.«s1546.202», "", none⟩, ⟨UsLaw.Cfr.T49.«s1546.205», "", none⟩, ⟨UsLaw.Cfr.T49.«s1546.207», "", none⟩, ⟨UsLaw.Cfr.T49.«s1546.211», "", none⟩, ⟨UsLaw.Cfr.T49.«s1546.213», "", none⟩, ⟨UsLaw.Cfr.T49.«s1546.301», "", none⟩], quote := "each all-cargo operation with an aircraft" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.101», "f", some 5⟩, rules := [{ kind := .duty, who := "foreign air carrier", what := "adopt and carry out security program", scope := "all-cargo aircraft over 12,500 lbs up to 45,500 kg", refs := [⟨UsLaw.Cfr.T49.«s1546.103», "b/2", some 5⟩, ⟨UsLaw.Cfr.T49.«s1546.103», "b/4", some 7⟩, ⟨UsLaw.Cfr.T49.«s1546.202», "", none⟩, ⟨UsLaw.Cfr.T49.«s1546.205», "", none⟩, ⟨UsLaw.Cfr.T49.«s1546.211», "", none⟩, ⟨UsLaw.Cfr.T49.«s1546.301», "", none⟩], quote := "maximum certificated take-off weight more than" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s130.31», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "transport liquid petroleum oil in 3,500+ gallon packaging without basic plan", exc := ["has current basic written plan"], amt := "3500 gallons", refs := [⟨UsLaw.Cfr.T49.«s130.31», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s130.31», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s130.31», "a/3", some 3⟩, ⟨UsLaw.Cfr.T49.«s130.31», "a/4", some 4⟩, ⟨UsLaw.Cfr.T49.«s130.31», "a/5", some 5⟩], quote := "No person may transport liquid petroleum" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.31», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.31», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.31», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.31», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.31», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.31», "b", some 6⟩, rules := [{ kind := .exemption, who := "railroad", what := "not required to have basic plan for comprehensive plan routes", cond := ["has conforming subpart C plan"], quote := "not required to have a basic" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s130_33 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s130.33»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s130.33», "", none⟩, rules := [{ kind := .duty, who := "person transporting oil", what := "implement § 130.31 plan consistently with NCP or OSC direction", cond := ["discharge occurs into navigable waters or shorelines"], refs := [⟨UsLaw.Cfr.T49.«s130.31», "", none⟩], quote := "person transporting the oil shall implement" }] }],
+    worded := [none] }
+
+noncomputable def c_s130_5 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s130.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s130.5», "", none⟩, rules := [{ kind := .definition, who := "Adverse weather", what := "weather conditions considered when identifying response systems and equipment", quote := "Adverse weather means the weather conditions" },
+        { kind := .definition, who := "Contract or other means", what := "written response contract, owner certification, or OSRO membership documentation", refs := [⟨UsLaw.Cfr.T49.«s130.5», "1", some 0⟩, ⟨UsLaw.Cfr.T49.«s130.5», "2", some 1⟩, ⟨UsLaw.Cfr.T49.«s130.5», "3", some 2⟩], quote := "Contract or other means is:" },
+        { kind := .definition, who := "Response plan", what := "basic or comprehensive oil spill response plan under subpart B or C", quote := "" },
+        { kind := .definition, who := "Worst-case discharge", what := "largest foreseeable discharge in adverse weather conditions under 33 U.S.C. 1321(a)(24)", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.5», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.5», "2", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s130.5», "3", some 2⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s1300_1 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1300.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1300.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "rail carrier", what := "address requirements imposed by listed statutory sections", refs := [⟨UsLaw.Usc.T49.«s11101», "b", some 1⟩, ⟨UsLaw.Usc.T49.«s11101», "c", some 4⟩, ⟨UsLaw.Usc.T49.«s11101», "d", some 7⟩, ⟨UsLaw.Usc.T49.«s11101», "f", some 9⟩], quote := "address the requirements imposed on rail carriers" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1300.1», "b", some 1⟩, rules := [{ kind := .effect, who := "this part", what := "applies to STB-jurisdiction common carriage rail transportation", exc := ["otherwise provided in this section"], refs := [⟨UsLaw.Usc.T49.«s10501», "", none⟩], quote := "apply to any common carriage transportation" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1300.1», "c", some 2⟩, rules := [{ kind := .exemption, who := "this part", what := "does not apply to contract transportation", refs := [⟨UsLaw.Usc.T49.«s10709», "", none⟩], quote := "do not apply to any transportation or service" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1300.1», "d", some 3⟩, rules := [{ kind := .exemption, who := "this part", what := "does not apply to rate-notice-exempted transportation", refs := [⟨UsLaw.Usc.T49.«s10502», "", none⟩], quote := "do not apply to any transportation or service" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1300.1», "e", some 4⟩, rules := [{ kind := .definition, who := "service terms", what := "classifications rules and practices affecting rail rates or service", quote := "“service terms” means all classifications, rules, and" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s1300_2 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1300.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1300.2», "a", some 0⟩, rules := [{ kind := .duty, who := "rail carrier", what := "disclose requested rates charges and service terms", when := "upon formal request", refs := [⟨UsLaw.Cfr.T49.«s1300.4», "a/1", some 1⟩], quote := "must disclose to any person, upon formal" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1300.2», "b", some 1⟩, rules := [{ kind := .procedure, who := "rail carrier", what := "provide rate information immediately in agreed form", quote := "must be provided immediately" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1300.2», "c", some 2⟩, rules := [{ kind := .permission, who := "rail carrier", what := "require requests be written or electronic or permit oral", quote := "require that all requests submitted under this" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s1300_3 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1300.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1300.3», "", none⟩, rules := [{ kind := .duty, who := "carrier", what := "establish and provide requested rate and service terms", when := "within 10 business days unless agreed otherwise", quote := "must promptly establish and provide to the" }] }],
+    worded := [none] }
+
+noncomputable def c_s1300_4 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1300.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1300.4», "a", some 0⟩, rules := [{ kind := .prohibition, who := "rail carrier", what := "increase rates or change terms without 20 days notice", exc := ["changes equivalent to rate reductions", "20 days expired after notice"], refs := [⟨UsLaw.Cfr.T49.«s1300.4», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s1300.4», "a/2", some 2⟩], quote := "may not increase any rates or charges" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1300.4», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1300.4», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1300.4», "b", some 3⟩, rules := [{ kind := .procedure, who := "rail carrier", what := "provide notice in agreed form or electronic or writing", quote := "may be in written or electronic form" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1300.4», "c", some 4⟩, rules := [{ kind := .effect, who := "mailed notice", what := "deemed provided on date postmarked", quote := "deemed “provided” on the date such notice" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1300.4», "d", some 5⟩, rules := [{ kind := .duty, who := "rail carrier", what := "clearly identify rate increases or service term changes", quote := "must clearly identify the increases in rates" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s1300_5 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1300.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1300.5», "a", some 0⟩, rules := [{ kind := .duty, who := "rail carrier", what := "publish and retain agricultural and fertilizer rates and terms", refs := [⟨UsLaw.Usc.T7.«s75», "", none⟩, ⟨UsLaw.Cfr.T49.«s1300.2», "", none⟩, ⟨UsLaw.Cfr.T49.«s1300.3», "", none⟩, ⟨UsLaw.Cfr.T49.«s1300.4», "", none⟩], quote := "shall publish, make available, and retain" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1300.5», "b", some 1⟩, rules := [{ kind := .duty, who := "rail carrier", what := "include accurate description of services and symbolize changes", quote := "must include an accurate description of the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1300.5», "c", some 2⟩, rules := [{ kind := .duty, who := "rail carrier", what := "make information available at rate offices and online", quote := "must make the information available at offices" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1300.5», "d", some 3⟩, rules := [{ kind := .duty, who := "rail carrier", what := "make publications available to subscribers", quote := "must also make the required publications available" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s1302_41 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1302.41»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1302.41», "", none⟩, rules := [{ kind := .effect, who := "section 28 of Merchant Marine Act", what := "suspended from January 1 1921 until Board order", quote := "are hereby further suspended from and including" }] }],
+    worded := [none] }
+
+noncomputable def c_s1302_42 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1302.42»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1302.42», "a", some 0⟩, rules := [{ kind := .effect, who := "Order of March 11 1924", what := "vacated and set aside", quote := "is hereby vacated and set aside" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1302.42», "b", some 1⟩, rules := [{ kind := .effect, who := "order of June 14 1920", what := "continues in force until further order of Board", refs := [⟨UsLaw.Cfr.T49.«s1302.42», "a", some 0⟩], quote := "shall continue in force until further order" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s1302_43 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1302.43»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1302.43», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1302.43», "a", some 0⟩, rules := [{ kind := .duty, who := "common carriers", what := "apply export rates in force on date of delivery", quote := "the rates to the ports in force" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1302.43», "b", some 1⟩, rules := [{ kind := .duty, who := "common carriers", what := "apply import rates in force on date of delivery", quote := "the rates from the ports in force" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s1305_1 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1305.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1305.1», "a", some 0⟩, rules := [{ kind := .effect, who := "this part", what := "addresses non-water gas or oil pipeline requirements", refs := [⟨UsLaw.Usc.T49.«s15701», "b", some 1⟩, ⟨UsLaw.Usc.T49.«s15701», "c", some 4⟩], quote := "address the requirements imposed on pipeline carriers" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1305.1», "b", some 1⟩, rules := [{ kind := .effect, who := "this part", what := "applies to STB-jurisdiction pipeline carrier transportation", exc := ["exempted under paragraph (c)"], refs := [⟨UsLaw.Usc.T49.«s15301», "", none⟩, ⟨UsLaw.Cfr.T49.«s1305.1», "c", some 2⟩], quote := "apply to any transportation or service provided" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1305.1», "c", some 2⟩, rules := [{ kind := .exemption, who := "this part", what := "does not apply to pipeline transportation exempted under statute", refs := [⟨UsLaw.Usc.T49.«s15302», "", none⟩], quote := "do not apply to any transportation or" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1305.1», "d", some 3⟩, rules := [{ kind := .definition, who := "service terms", what := "classifications rules and practices affecting pipeline rates or service", quote := "service terms means all classifications, rules, and" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s1305_2 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1305.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1305.2», "a", some 0⟩, rules := [{ kind := .duty, who := "pipeline carrier", what := "disclose requested rates charges and service terms", when := "on request", quote := "must disclose to any person, on request" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1305.2», "b", some 1⟩, rules := [{ kind := .procedure, who := "pipeline carrier", what := "provide rate information immediately in agreed form", quote := "must be provided immediately" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1305.2», "c", some 2⟩, rules := [{ kind := .permission, who := "pipeline carrier", what := "require requests be written or electronic or permit oral", quote := "require that all requests submitted under this" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s1305_3 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1305.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1305.3», "", none⟩, rules := [{ kind := .duty, who := "carrier", what := "establish and provide requested rate and service terms", when := "within 10 business days unless agreed otherwise", quote := "must promptly establish and provide to the" }] }],
+    worded := [none] }
+
+noncomputable def c_s1305_4 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1305.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1305.4», "a", some 0⟩, rules := [{ kind := .prohibition, who := "pipeline carrier", what := "increase rates or change terms without 20 days notice", exc := ["changes equivalent to rate reductions", "20 days expired after notice"], refs := [⟨UsLaw.Cfr.T49.«s1305.4», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s1305.4», "a/2", some 2⟩], quote := "may not increase any rates or charges" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1305.4», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1305.4», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1305.4», "b", some 3⟩, rules := [{ kind := .procedure, who := "pipeline carrier", what := "provide notice in agreed form or electronic or writing", quote := "may be provided either in writing or" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1305.4», "c", some 4⟩, rules := [{ kind := .effect, who := "mailed notice", what := "deemed provided on date postmarked", quote := "deemed “provided” on the date such notice" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1305.4», "d", some 5⟩, rules := [{ kind := .duty, who := "pipeline carrier", what := "clearly identify rate increases or service term changes", quote := "must clearly identify the increase in rates" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s1310_1 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1310.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1310.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "this part", what := "addresses household goods motor carrier and forwarder tariff requirements", refs := [⟨UsLaw.Usc.T49.«s13702», "", none⟩], quote := "address the tariff requirements imposed by 49" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1310.1», "b", some 1⟩, rules := [{ kind := .effect, who := "this part", what := "applies to non-contract household goods movements", refs := [⟨UsLaw.Usc.T49.«s14101», "b", some 1⟩, ⟨UsLaw.Usc.T49.«s10702», "", none⟩, ⟨UsLaw.Cfr.T49.«s1310.1», "c/1", some 3⟩, ⟨UsLaw.Cfr.T49.«s1310.1», "c/2", some 4⟩], quote := "apply to all movements of household goods" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1310.1», "c", some 2⟩, rules := [{ kind := .definition, who := "household goods", what := "personal effects and property used in a dwelling", refs := [⟨UsLaw.Cfr.T49.«s1310.1», "c/1", some 3⟩, ⟨UsLaw.Cfr.T49.«s1310.1», "c/2", some 4⟩], quote := "household goods means personal effects and property" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1310.1», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1310.1», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1310.1», "d", some 5⟩, rules := [{ kind := .definition, who := "service terms", what := "classifications rules and practices affecting household goods rates", quote := "service terms means all classifications, rules, regulations" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s1310_2 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1310.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1310.2», "a", some 0⟩, rules := [{ kind := .prohibition, who := "carriers", what := "transport household goods without published effective tariff or deviate", exc := ["providing transportation for charitable purposes without charge"], quote := "may provide transportation or service for movements" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1310.2», "b", some 1⟩, rules := [{ kind := .duty, who := "carriers", what := "make tariffs available for inspection and provide to Board", quote := "must be available for inspection by the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1310.2», "c", some 2⟩, rules := [{ kind := .prohibition, who := "carrier", what := "enforce tariff provisions without providing required notice", refs := [⟨UsLaw.Cfr.T49.«s1310.4», "", none⟩], quote := "may not enforce the provisions of the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1310.2», "d", some 3⟩, rules := [{ kind := .power, who := "Board", what := "invalidate carrier tariff that violates statute or regulations", refs := [⟨UsLaw.Usc.T49.«s13702», "", none⟩], quote := "may invalidate a tariff prepared by or" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s1310_3 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1310.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1310.3», "a", some 0⟩, rules := [{ kind := .duty, who := "carrier", what := "include accurate description of services and symbolize tariff changes", quote := "must include an accurate description of the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1310.3», "b", some 1⟩, rules := [{ kind := .duty, who := "carriers", what := "cross-reference linked tariffs and make them available to shippers", quote := "must make specific reference to all other" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s1310_4 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1310.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1310.4», "a", some 0⟩, rules := [{ kind := .permission, who := "Carriers", what := "incorporate tariff terms by reference into carriage contract", cond := ["notice given and terms made available for inspection"], refs := [⟨UsLaw.Cfr.T49.«s1310.4», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s1310.4», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s1310.4», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T49.«s1310.4», "a/2/ii", some 4⟩, ⟨UsLaw.Cfr.T49.«s1310.4», "a/2/iii", some 5⟩], quote := "may incorporate the terms of such tariffs" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1310.4», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1310.4», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1310.4», "a/2/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1310.4», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1310.4», "a/2/iii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1310.4», "b", some 6⟩, rules := [{ kind := .effect, who := "incorporated tariff term", what := "unenforceable against shipper or consignee unless carrier complies", refs := [⟨UsLaw.Cfr.T49.«s1310.4», "a", some 0⟩], quote := "shall not be bound by, any tariff" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1310.4», "c", some 7⟩, rules := [{ kind := .effect, who := "disclosure requirements", what := "preempt state requirements on incorporation of tariff terms", quote := "preempt any State requirements on the same" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s1310_5 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1310.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1310.5», "a", some 0⟩, rules := [{ kind := .duty, who := "carrier", what := "maintain complete set of effective tariffs at principal office", quote := "maintain, at its principal office, a complete" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1310.5», "b", some 1⟩, rules := [{ kind := .duty, who := "carrier", what := "maintain requested tariffs at other offices and provide locations", quote := "maintain some or all of its tariffs" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1310.5», "c", some 2⟩, rules := [{ kind := .duty, who := "carrier", what := "make tariffs available for inspection and display large notice", quote := "made available for inspection by any person" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1310.5», "d", some 3⟩, rules := [{ kind := .duty, who := "carrier", what := "display notice of nearest tariff and provide on request", when := "within 20 days", quote := "display a notice advising the public of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1310.5», "e", some 4⟩, rules := [{ kind := .duty, who := "carrier", what := "maintain any publication referred to in tariff with tariff", quote := "Any publication referred to in a tariff" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1310.5», "f", some 5⟩, rules := [{ kind := .permission, who := "carrier", what := "discontinue unused tariff at office until requested again", when := "within 20 days", refs := [⟨UsLaw.Cfr.T49.«s1310.5», "b", some 1⟩], quote := "availability of that tariff, including its reissues" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s1310_6 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1310.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1310.6», "a", some 0⟩, rules := [{ kind := .duty, who := "carrier", what := "provide copies of tariffs or subscriptions upon request", quote := "shall be provided upon request to any" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1310.6», "b", some 1⟩, rules := [{ kind := .permission, who := "carriers", what := "assess reasonable non-discriminatory charges for furnishing tariff copies", exc := ["providing incorporated terms under § 1310.4(a)(1)"], refs := [⟨UsLaw.Cfr.T49.«s1310.4», "a/1", some 1⟩], quote := "may assess charges for furnishing copies of" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s1312_1 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1312.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "Board", what := "state tariff filing requirements under 49 U.S.C. 13702", refs := [⟨UsLaw.Usc.T49.«s13702», "", none⟩], quote := "The provisions of this part address" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.1», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.1», "b/1", some 2⟩, rules := [{ kind := .exemption, who := "carrier", what := "exempt from part 1312 for transportation under 49 U.S.C. 14101(b)", refs := [⟨UsLaw.Usc.T49.«s14101», "b", some 1⟩], quote := "Any transportation or service provided" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.1», "b/2", some 3⟩, rules := [{ kind := .exemption, who := "carrier", what := "exempt from part 1312 for unregulated cargo or service", refs := [⟨UsLaw.Cfr.T49.«s1312.1», "b", some 1⟩], quote := "cargo or type of cargo" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.1», "c", some 4⟩, rules := [{ kind := .definition, who := "Act", what := "part B of subtitle IV of title 49 of the United States Code", quote := "Act means part B of subtitle" },
+        { kind := .definition, who := "Agent", what := "person, association or corporation authorized to publish tariffs in its name", quote := "Agent means a person, association" },
+        { kind := .definition, who := "Agent's tariff", what := "tariff filed in the name of an agent", quote := "Agent's tariff means a tariff" },
+        { kind := .definition, who := "Board", what := "Surface Transportation Board", quote := "Board means the Surface Transportation Board." },
+        { kind := .definition, who := "Bound tariff", what := "tariff consisting of sheets bound at left edge or single-sheet tariff", quote := "Bound tariff means a tariff consisting" },
+        { kind := .definition, who := "Carrier", what := "motor carrier, water carrier or freight forwarder under Chapter 135 jurisdiction", quote := "Carrier means a motor carrier, water" },
+        { kind := .definition, who := "Carrier's tariff", what := "tariff filed in the name of a carrier", quote := "Carrier's tariff means a tariff" },
+        { kind := .definition, who := "Collectively established tariff matter", what := "tariff provision established pursuant to 49 U.S.C. 13703", refs := [⟨UsLaw.Usc.T49.«s13703», "", none⟩], quote := "Collectively established tariff matter means a" },
+        { kind := .definition, who := "Independently established tariff matter", what := "tariff provision not established pursuant to 49 U.S.C. 13703", refs := [⟨UsLaw.Usc.T49.«s13703», "", none⟩], quote := "Independently established tariff matter means any" },
+        { kind := .definition, who := "Item", what := "tariff provision of any kind bearing an item number designation", quote := "Item means a tariff provision" },
+        { kind := .definition, who := "Joint rate", what := "rate applying over routes of multiple carriers by agreement", quote := "Joint rate means a rate that" },
+        { kind := .definition, who := "Joint tariff", what := "tariff that contains joint rates or provisions affecting joint rates", quote := "Joint tariff means a tariff that" },
+        { kind := .definition, who := "Local rate", what := "rate that applies only to one carrier", quote := "Local rate means a rate that" },
+        { kind := .definition, who := "Local tariff", what := "tariff containing local rates or provisions affecting local rates", quote := "Local tariff means a tariff that" },
+        { kind := .definition, who := "Looseleaf page", what := "single page published as part of or amendment to looseleaf tariff", quote := "Looseleaf page means a single page" },
+        { kind := .definition, who := "Looseleaf tariff", what := "tariff consisting of looseleaf pages", quote := "Looseleaf tariff means a tariff consisting" },
+        { kind := .definition, who := "Noncontiguous domestic trade", what := "Chapter 135 transportation involving traffic to or from noncontiguous territories", quote := "Noncontiguous domestic trade means transportation" },
+        { kind := .definition, who := "Original tariff", what := "bound or looseleaf tariff as originally filed excluding amendments", quote := "Original tariff means a bound or" },
+        { kind := .definition, who := "Page", what := "portion of a tariff or supplement printed on one side", quote := "Page means that portion of a" },
+        { kind := .definition, who := "Post", what := "making filed tariffs available to the public", quote := "Post refers to making filed tariffs" },
+        { kind := .definition, who := "Publication", what := "bound tariff, supplement, looseleaf page, or electronically published tariff", quote := "Publication means a bound tariff, a" },
+        { kind := .definition, who := "Rate", what := "rate or charge", quote := "Rate means a rate or charge." },
+        { kind := .definition, who := "Service terms", what := "classifications, rules and practices affecting rates or service level", quote := "Service terms mean all classifications, rules" },
+        { kind := .definition, who := "Supplement", what := "sheet(s) identified as supplement published to amend bound or looseleaf tariff", quote := "Supplement means a single sheet, or" },
+        { kind := .definition, who := "Tariff", what := "issuance bearing required designations and containing rates published and filed", refs := [⟨UsLaw.Usc.T49.«s13702», "", none⟩], quote := "Tariff means an issuance (in whole" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s1312_10 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1312.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.10», "", none⟩, rules := [{ kind := .duty, who := "filer", what := "clearly identify tariff changes and their nature in every publication", quote := "Every publication filed with the Board" }] }],
+    worded := [none] }
+
+noncomputable def c_s1312_11 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1312.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.11», "", none⟩, rules := [{ kind := .duty, who := "filer", what := "indicate Board decision or court order and authorized notice days", cond := ["matter filed in compliance with decision or order"], quote := "Every tariff publication containing matter filed" }] }],
+    worded := [none] }
+
+noncomputable def c_s1312_12 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1312.12»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.12», "a/1", some 1⟩, rules := [{ kind := .duty, who := "carrier", what := "maintain complete set of proposed and effective tariffs at principal office", quote := "Each carrier shall maintain, at its" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.12», "a/2", some 2⟩, rules := [{ kind := .duty, who := "carrier", what := "maintain tariffs at other locations as useful and provide location information", quote := "Each carrier shall also maintain some" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.12», "a/3", some 3⟩, rules := [{ kind := .duty, who := "carrier", what := "make posted tariffs available for inspection during normal business hours", quote := "made available for inspection by any" },
+        { kind := .duty, who := "carrier", what := "post large-print notice of tariff public availability at posting points", quote := "post, in a conspicuous place in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.12», "a/4", some 4⟩, rules := [{ kind := .duty, who := "carrier", what := "display notice at other business offices advising location of nearest tariff", quote := "display a notice advising the public" },
+        { kind := .duty, who := "carrier", what := "provide requested tariff within 20 days or orally if satisfactory", amt := "20 days", quote := "make particular tariffs available at that" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.12», "a/5", some 5⟩, rules := [{ kind := .duty, who := "carrier", what := "post any publication referred to in tariff with that tariff", quote := "Any publication referred to in a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.12», "b", some 6⟩, rules := [{ kind := .permission, who := "carrier", what := "discontinue posting unused secondary location tariff until requested", refs := [⟨UsLaw.Cfr.T49.«s1312.12», "a/2", some 2⟩], quote := "posting of that tariff, including its" },
+        { kind := .duty, who := "carrier", what := "repost discontinued tariff within 20 days upon request", amt := "20 days", quote := "It shall then be reposted within" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.12», "c", some 7⟩, rules := [{ kind := .exemption, who := "water carrier", what := "exempt from posting requirements if tariffs published and filed electronically", refs := [⟨UsLaw.Cfr.T49.«s1312.4», "b", some 7⟩], quote := "exempt from the posting requirements of" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s1312_13 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1312.13»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.13», "a", some 0⟩, rules := [{ kind := .definition, who := "Subscriber", what := "person voluntarily furnished or requesting copy of tariff publication", quote := "Subscriber, as used in this section," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.13», "b/1", some 2⟩, rules := [{ kind := .duty, who := "carrier", what := "send newly-issued publication to subscribers by first class mail or requested means", quote := "publishing carrier or agent shall send" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.13», "b/2", some 3⟩, rules := [{ kind := .duty, who := "carrier", what := "send publications to subscriber not later than official filing transmittal", quote := "sent to each subscriber not later" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.13», "b/3", some 4⟩, rules := [{ kind := .permission, who := "carrier", what := "furnish only specific portions of tariffs if acceptable to subscriber", quote := "furnish only specific portions of original" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.13», "c", some 5⟩, rules := [{ kind := .duty, who := "filer", what := "include compliance certification in transmittal letter accompanying filed copies", refs := [⟨UsLaw.Cfr.T49.«s1312.13», "", none⟩], quote := "letter of transmittal accompanying the copies" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.13», "d/1", some 7⟩, rules := [{ kind := .duty, who := "carrier", what := "charge reasonable and identical amounts if charging subscribers for publications", quote := "charge for copies of tariff publications" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.13», "d/2", some 8⟩, rules := [{ kind := .prohibition, who := "carrier", what := "not charge subscriber for any publication invalidated by Board", quote := "No charge may be made (even" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.13», "e", some 9⟩, rules := [{ kind := .duty, who := "carrier", what := "notify subscribers if publication is invalidated", quote := "subscribers shall be notified." }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.13», "f", some 10⟩, rules := [{ kind := .duty, who := "carrier", what := "make standard subscription service available to any requesting subscriber", quote := "service described in this section must" },
+        { kind := .permission, who := "carrier", what := "offer different services to subscribers requesting those services", quote := "does not preclude the offering of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.13», "g", some 11⟩, rules := [{ kind := .exemption, who := "water carrier", what := "exempt from section if tariffs published and filed electronically", refs := [⟨UsLaw.Cfr.T49.«s1312.4», "b", some 7⟩], quote := "electronically in accordance with § 1312.4(b)" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s1312_14 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1312.14»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.14», "a", some 0⟩, rules := [{ kind := .duty, who := "carrier", what := "file rates and services in tariff issued in its name", exc := ["filed in agent's tariff", "filed in tariff of another carrier"], refs := [⟨UsLaw.Cfr.T49.«s1312.14», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s1312.14», "a/2", some 2⟩], quote := "Rates and services of a carrier" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.14», "a/1", some 1⟩, rules := [{ kind := .permission, who := "carrier", what := "file rates and services in agent's tariff", cond := ["carrier executed power of attorney authorizing agent"], quote := "In an agent's tariff when" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.14», "a/2", some 2⟩, rules := [{ kind := .permission, who := "carrier", what := "file in another carrier's tariff via concurrence", cond := ["concurrence authorizes participation in joint rates"], quote := "In a tariff of another carrier" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.14», "b", some 3⟩, rules := [{ kind := .duty, who := "carrier", what := "provide powers of attorney and concurrences on request", quote := "Powers of attorney and concurrences are" },
+        { kind := .prohibition, who := "carrier", what := "file powers of attorney and concurrences with Board", quote := "not to be filed with the Board" },
+        { kind := .exemption, who := "carriers executing power of attorney to same agent", what := "exchange concurrences to participate in joint rates", quote := "not necessary for those carriers to exchange" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s1312_15 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1312.15»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.15», "a", some 0⟩, rules := [{ kind := .duty, who := "carrier", what := "amend all affected tariffs to reflect change", cond := ["carrier name changed or fiduciary assumes control"], when := "promptly and within 60 days thereafter", refs := [⟨UsLaw.Cfr.T49.«s1312.4», "b", some 7⟩], quote := "all affected tariffs must be amended" },
+        { kind := .effect, who := "tariff amendment", what := "takes effect on the date the event occurs", quote := "effective date for an amendment required" },
+        { kind := .duty, who := "water carrier", what := "email change to tariffs@stb.gov", when := "promptly and within 20 days after date", refs := [⟨UsLaw.Cfr.T49.«s1312.4», "b", some 7⟩], quote := "promptly submit any such change by email" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.15», "b", some 1⟩, rules := [{ kind := .duty, who := "carrier", what := "amend superseded agent's effective tariffs immediately", cond := ["new agent appointed or alternate assumes duties"], quote := "each of the superseded agent's effective" },
+        { kind := .effect, who := "tariff amendment", what := "bears effective date same as transfer date", quote := "bearing an effective date the same" },
+        { kind := .duty, who := "carrier", what := "amend tariffs and cancel non-issuing carriers", when := "at the same time", quote := "all affected tariffs will be amended" },
+        { kind := .duty, who := "water carrier", what := "email change of agent to tariffs@stb.gov", when := "promptly and within 200 days after date", refs := [⟨UsLaw.Cfr.T49.«s1312.4», "b", some 7⟩], quote := "promptly submit any such change of agent" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s1312_16 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1312.16»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.16», "", none⟩, rules := [{ kind := .permission, who := "Carrier A", what := "substitute services of Carrier B for movement", cond := ["shipment on Carrier A bill of lading", "Carrier A assumes responsibility for lading", "movement made prior or subsequent to Carrier B"], refs := [⟨UsLaw.Cfr.T49.«s1312.16», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s1312.16», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s1312.16», "c", some 2⟩], quote := "it may do so if" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.16», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.16», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.16», "c", some 2⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s1312_2 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1312.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.2», "a", some 0⟩, rules := [{ kind := .duty, who := "carrier", what := "provide transportation described in § 1312.1(a) only under published effective tariff", exc := ["charitable purposes without charge", "§ 1312.1(b) transportation"], refs := [⟨UsLaw.Cfr.T49.«s1312.1», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s1312.1», "b", some 1⟩], quote := "may provide transportation or service described" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.2», "b", some 1⟩, rules := [{ kind := .prohibition, who := "carrier", what := "not charge or receive different compensation than specified in tariff", quote := "The carrier may not charge or" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.2», "c", some 2⟩, rules := [{ kind := .permission, who := "carrier", what := "include provisions for informational purposes in tariff if clearly identified", quote := "Provisions for information purposes only may" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.2», "d", some 3⟩, rules := [{ kind := .effect, who := "Board", what := "acceptance of tariff does not relieve carrier liability or affect complaints", quote := "tender of a tariff and its" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.2», "e", some 4⟩, rules := [{ kind := .power, who := "Board", what := "invalidate tariffs that violate section 13702 of the Act or regulations", refs := [⟨UsLaw.Usc.T49.«s13702», "", none⟩], quote := "may be invalidated by the Board." },
+        { kind := .duty, who := "Board", what := "furnish written explanation of reasons to filer when invalidating tariff", when := "tariff is invalidated", quote := "party that filed it will be" },
+        { kind := .duty, who := "filer", what := "state in replacement tariff that it is issued in lieu of invalidated", quote := "Tariffs issued in lieu of invalidated" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s1312_3 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1312.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.3», "a", some 0⟩, rules := [{ kind := .duty, who := "filer", what := "file tariff in English with accurate descriptions, specific rates, and arrangement", refs := [⟨UsLaw.Cfr.T49.«s1312.4», "b", some 7⟩], quote := "Tariffs filed with the Board, including" },
+        { kind := .duty, who := "filer", what := "provide internet initial appearance date and effective date on electronic tariffs", cond := ["tariff electronically kept on the internet"], quote := "Tariffs that are electronically kept on" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.3», "b", some 1⟩, rules := [{ kind := .duty, who := "filer", what := "reference linked tariffs by STB designation and participate in linked tariffs", cond := ["multiple tariffs used for rates"], quote := "tariff containing the rates must make" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.3», "c", some 2⟩, rules := [{ kind := .duty, who := "filer", what := "present tariff information clearly without ambiguous terms or complex presentation", quote := "Tariff information must be presented in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.3», "d", some 3⟩, rules := [{ kind := .duty, who := "filer", what := "explain reference marks and abbreviations in used item or separate item", exc := ["commonly used abbreviations"], quote := "Reference marks and abbreviations, other than" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s1312_4 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1312.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.4», "a/1", some 1⟩, rules := [{ kind := .duty, who := "filer", what := "file two paper copies printed on paper at most 8.5x11 inches", quote := "Two copies of each tariff publication" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.4», "a/2", some 2⟩, rules := [{ kind := .duty, who := "filer", what := "accompany paper filing with transmittal document and filing fee", quote := "paper tariff filing must be accompanied" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.4», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "filer", what := "indicate assigned alpha code in upper left corner of transmittal letter", quote := "assigned alpha code of the issuing" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.4», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "filer", what := "indicate number of pages transmitted in transmittal letter", quote := "number of pages transmitted;" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.4», "a/2/iii", some 5⟩, rules := [{ kind := .duty, who := "filer", what := "indicate enclosed filing fee payment method in transmittal letter", refs := [⟨UsLaw.Cfr.T49.«s1002.2», "a", some 0⟩], quote := "filing fee enclosed method of payment" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.4», "a/2/iv", some 6⟩, rules := [{ kind := .duty, who := "filer", what := "indicate transmittal number in transmittal letter if transmittal numbers utilized", quote := "transmittal number if the filer utilizes" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.4», "b", some 7⟩, rules := [{ kind := .permission, who := "water carrier", what := "file tariffs electronically under section procedures instead of paper procedures", refs := [⟨UsLaw.Usc.T49.«s13702», "b", some 3⟩, ⟨UsLaw.Cfr.T49.«s1312.4», "a", some 0⟩], quote := "water carrier may file its tariffs" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.4», "b/1", some 8⟩, rules := [{ kind := .duty, who := "water carrier", what := "electronically file annual corporate officer certification with Board", when := "first business day in October each year", quote := "must electronically file an annual certification" },
+        { kind := .duty, who := "Director of the Office of Public Assistance, Governmental Affairs, and Compliance", what := "acknowledge receipt of carrier's annual certification in writing", quote := "designee will acknowledge receipt of each" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.4», "b/1/i", some 9⟩, rules := [{ kind := .duty, who := "water carrier", what := "include in annual certification that it operates in noncontiguous domestic trade", quote := "Certification that it is a water" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.4», "b/1/ii", some 10⟩, rules := [{ kind := .duty, who := "water carrier", what := "include in annual certification compliance with electronic tariff regulations", quote := "Certification that it is in compliance" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.4», "b/1/iii", some 11⟩, rules := [{ kind := .duty, who := "water carrier", what := "include in annual certification compliance with other part 1312 regulations", quote := "Certification that it is in compliance" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.4», "b/1/iv", some 12⟩, rules := [{ kind := .duty, who := "water carrier", what := "include active link to internet address of tariffs in certification", quote := "active link to the internet address" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.4», "b/1/v", some 13⟩, rules := [{ kind := .duty, who := "water carrier", what := "include assigned alpha code in annual certification", quote := "assigned alpha code of the issuing" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.4», "b/1/vi", some 14⟩, rules := [{ kind := .duty, who := "water carrier", what := "include confirmation of electronic filing fee payment in annual certification", refs := [⟨UsLaw.Cfr.T49.«s1002.2», "a", some 0⟩], quote := "Confirmation of electronic payment of the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.4», "b/2", some 15⟩, rules := [{ kind := .procedure, who := "water carrier", what := "submit annual certification formatted according to prescribed sample text", quote := "Sample text for the annual certification." }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.4», "b/3/i", some 17⟩, rules := [{ kind := .duty, who := "water carrier", what := "notify Board of planned outage at least two business days in advance", quote := "provide the Board with at least" },
+        { kind := .duty, who := "water carrier", what := "provide prompt notice to Board via email upon unplanned tariff outage", quote := "prompt notice on any occasion when" },
+        { kind := .duty, who := "water carrier", what := "make alternative arrangements with Board during outage to ensure tariff receipt", when := "tariff outage occurs", quote := "make alternative arrangements with the agency" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.4», "b/3/ii", some 18⟩, rules := [{ kind := .permission, who := "water carrier", what := "establish reasonable registration requirements for public access to tariffs", quote := "may establish reasonable registration requirements for" },
+        { kind := .prohibition, who := "water carrier", what := "not limit access to classes of users or impose unreasonable burdens", quote := "may not limit tariff access to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.4», "b/4", some 19⟩, rules := [{ kind := .duty, who := "water carrier", what := "allow retrieval of historical versions for at least 5 years", amt := "5 years", quote := "retrieve historical versions, including all rates" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 17, some 18, some 19] }
+
+noncomputable def c_s1312_5 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1312.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.5», "a", some 0⟩, rules := [{ kind := .procedure, who := "filer", what := "amend tariffs by supplements, new or revised pages, or cancellations", refs := [⟨UsLaw.Cfr.T49.«s1312.7», "", none⟩], quote := "Supplements are the tariff publications used" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.5», "b", some 1⟩, rules := [{ kind := .duty, who := "filer", what := "consecutively number supplements and identify canceled and effective supplements", quote := "Supplements issued to amend a tariff" },
+        { kind := .permission, who := "filer", what := "carry forward tariff amendment to later supplements if identified as reissued", quote := "amendment published in a supplement may" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.5», "c", some 2⟩, rules := [{ kind := .duty, who := "filer", what := "designate original looseleaf pages as Original and number revision pages consecutively", quote := "Looseleaf pages to an original tariff" },
+        { kind := .permission, who := "filer", what := "issue additional original pages using higher numbers or alphabetic suffixes", quote := "Additional original pages may also be" },
+        { kind := .duty, who := "filer", what := "include Check Sheet or method of determining looseleaf amendatory pages", quote := "Each looseleaf tariff shall include a" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s1312_6 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1312.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.6», "a", some 0⟩, rules := [{ kind := .duty, who := "filer", what := "file tariffs with Board on not less than notice under paragraph (b)", exc := ["specifically authorized by the Board"], refs := [⟨UsLaw.Cfr.T49.«s1312.6», "b", some 1⟩], quote := "tariffs must be filed with the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.6», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.6», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "filer", what := "not make collectively established tariff matter effective within 30 days of filing", amt := "30 days", quote := "Thirty days after filing for all" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.6», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "filer", what := "not make independently established increased tariff matter effective within 7 workdays", amt := "7 workdays", quote := "Seven workdays after filing for independently" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.6», "b/3", some 4⟩, rules := [{ kind := .permission, who := "filer", what := "make specified new, reduced, or administrative tariff matter effective upon filing", quote := "Upon filing for independently established new" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.6», "c", some 5⟩, rules := [{ kind := .procedure, who := "Board", what := "receive tariff filings between 8:30 AM and 5:00 PM Eastern Time on workdays", quote := "receive tariff filings between the hours" },
+        { kind := .effect, who := "tariff filing", what := "filing delivered outside business hours deemed received on next workday", quote := "considered as received the next workday." }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.6», "d", some 6⟩, rules := [{ kind := .definition, who := "Increased", what := "tariff change resulting in higher charges or reduced service at same rate", quote := "Increased means any tariff change that" },
+        { kind := .definition, who := "New", what := "initial rate or other provision for a new service", quote := "New means an initial rate or" },
+        { kind := .definition, who := "Reduced", what := "tariff change resulting in lower charges or expanded service at same rate", quote := "Reduced means any tariff change that" },
+        { kind := .definition, who := "Workdays", what := "all days except Saturdays, Sundays, and DC-observed Federal holidays", quote := "Workdays means all days except Saturdays," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.6», "e", some 7⟩, rules := [{ kind := .duty, who := "water carrier", what := "calculate notice periods from date matter first appears on internet", refs := [⟨UsLaw.Cfr.T49.«s1312.6», "b/1", some 2⟩, ⟨UsLaw.Cfr.T49.«s1312.6», "b/2", some 3⟩], quote := "notice periods set forth in paragraphs" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s1312_7 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1312.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.7», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.7», "a/1", some 1⟩, rules := [{ kind := .duty, who := "filer", what := "show the characters STB in authorized tariff designation", quote := "The characters “STB”;" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.7», "a/2", some 2⟩, rules := [{ kind := .duty, who := "filer", what := "show assigned alpha code of carrier or agent in tariff designation", quote := "assigned alpha code of the carrier" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.7», "a/3/i", some 4⟩, rules := [{ kind := .duty, who := "filer", what := "show distinguishing tariff number not exceeding 5 numerical digits and 2 letters", quote := "Tariff numbers shall not exceed 5" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.7», "a/3/ii", some 5⟩, rules := [{ kind := .prohibition, who := "filer", what := "not use suffixes except to designate reissues of tariffs", quote := "Suffixes may be used only to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.7», "b", some 6⟩, rules := [{ kind := .procedure, who := "National Motor Freight Traffic Association, Inc.", what := "assign alpha codes to carriers and tariff agents", quote := "Alpha codes are assigned to carriers" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.7», "c", some 7⟩, rules := [{ kind := .permission, who := "National Motor Freight Traffic Association, Inc.", what := "assess fees for code assignment not exceeding processing costs", quote := "Fees may be assessed for the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.7», "d", some 8⟩, rules := [{ kind := .duty, who := "National Motor Freight Traffic Association, Inc.", what := "submit code list and subsequent changes to Board's Section of Tariffs", quote := "list of the assigned alphabetical codes," }] }],
+    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s1312_8 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1312.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.8», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.8», "a/1", some 1⟩, rules := [{ kind := .duty, who := "filer", what := "include STB tariff designation in every tariff publication", quote := "The STB tariff designation;" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.8», "a/2", some 2⟩, rules := [{ kind := .duty, who := "filer", what := "include name of issuing carrier or agent in tariff publication", quote := "The name of the issuing carrier" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.8», "a/3", some 3⟩, rules := [{ kind := .duty, who := "filer", what := "include name of tariff in every tariff publication", quote := "The name of the tariff; and" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.8», "a/4", some 4⟩, rules := [{ kind := .duty, who := "filer", what := "include issue and effective dates in every tariff publication", quote := "issue and effective dates of the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.8», "b", some 5⟩, rules := [{ kind := .duty, who := "filer", what := "include notation Except as Noted if matter effective on different date", quote := "Except as Noted) shall be included" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s1312_9 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1312.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.9», "", none⟩, rules := [{ kind := .duty, who := "filer", what := "lead tariff or supplement with title page including specified identification information", quote := "Every new or reissued tariff or" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.9», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1312.9», "b", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s1313_1 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1313.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "Surface Transportation Board", what := "address provisions of 49 U.S.C. 10709", refs := [⟨UsLaw.Usc.T49.«s10709», "", none⟩, ⟨UsLaw.Usc.T7.«s75», "", none⟩], quote := "This part addresses the provisions of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.1», "b", some 1⟩, rules := [{ kind := .exemption, who := "transportation exempted under 49 U.S.C. 10502 or 10505", what := "provisions of this part", refs := [⟨UsLaw.Usc.T49.«s10502», "", none⟩], quote := "do not apply to any transportation" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.1», "c", some 2⟩, rules := [{ kind := .definition, who := "contract", what := "agreement to provide specified transportation under rates and conditions", refs := [⟨UsLaw.Usc.T7.«s75», "", none⟩], quote := "contract means an agreement, including any" },
+        { kind := .definition, who := "amendment", what := "contract modifications agreed to by the parties", quote := "amendment includes contract modifications agreed to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.1», "d", some 3⟩, rules := [{ kind := .effect, who := "amended contract", what := "treated as a new contract under this part", quote := "An amended contract is treated as" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s1313_10 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1313.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.10», "a", some 0⟩, rules := [{ kind := .procedure, who := "complainant", what := "file complaint", when := "by 18th day after contract summary filed", quote := "Complaints must be filed by the 18th" },
+        { kind := .duty, who := "complainant", what := "accompany complaint with any discovery petition", quote := "Any discovery petition must accompany the complaint." },
+        { kind := .duty, who := "complainant", what := "include unabbreviated names and addresses in complaint", quote := "A complaint must contain the correct, unabbreviated" },
+        { kind := .duty, who := "complainant", what := "set out statutory standing provisions and unlawfulness reasons", quote := "The complainant must set out the statutory" },
+        { kind := .duty, who := "petitioner", what := "note required title and contract number on front page", quote := "A discovery petition must note on the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.10», "a/3/i", some 4⟩, rules := [{ kind := .procedure, who := "petitioner", what := "provide grounds under section 1313.9", refs := [⟨UsLaw.Cfr.T49.«s1313.9», "", none⟩], quote := "The ground upon which the petitioner's complaint" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.10», "a/3/ii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.10», "a/3/ii/A", some 6⟩, rules := [{ kind := .procedure, who := "petitioner", what := "provide nature and volume of relevant business", quote := "The nature and volume of petitioner's relevant" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.10», "a/3/ii/B", some 7⟩, rules := [{ kind := .procedure, who := "petitioner", what := "provide relevant commodities shipped or received", quote := "The relevant commodities that petitioner ships or" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.10», "a/3/ii/C", some 8⟩, rules := [{ kind := .procedure, who := "petitioner", what := "compare commodities, facilities, traffic patterns, and serving carriers", quote := "Comparisons of the petitioner's commodities, locations" },
+        { kind := .duty, who := "petitioner", what := "state whether petitioner is consignor or consignee", quote := "State whether petitioner is a consignor or" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.10», "a/3/ii/D", some 9⟩, rules := [{ kind := .procedure, who := "petitioner", what := "provide ability to ship commodity at generally simultaneous time", quote := "The petitioner's ability to ship the commodity" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.10», "a/3/ii/E", some 10⟩, rules := [{ kind := .procedure, who := "petitioner", what := "provide potential effect of contract on relevant business", quote := "The potential effect of the contract on" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.10», "a/3/ii/F", some 11⟩, rules := [{ kind := .procedure, who := "petitioner", what := "provide additional supporting information including prior negotiations", quote := "Any additional supporting information, including prior" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.10», "a/3/iii", some 12⟩, rules := [{ kind := .procedure, who := "petitioner", what := "provide relevance of information sought to challenge", quote := "The relevance of the information sought to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.10», "a/3/iv", some 13⟩, rules := [{ kind := .procedure, who := "petitioner", what := "provide nexus between sought info and common carrier obligation", cond := ["complaint challenges performance of common carrier obligation"], quote := "Where the complaint challenges a carrier's ability" },
+        { kind := .duty, who := "complainant", what := "certify service of two copies on contracting carriers", when := "same day as filed at Board", quote := "The complainant must certify that 2 copies" },
+        { kind := .duty, who := "contracting carrier", what := "serve contracting shipper with complaint and petition copy", quote := "The contracting carrier shall in turn serve" },
+        { kind := .duty, who := "respondent", what := "serve replies on complainant or petitioner similarly", quote := "Replies shall be served in the same" },
+        { kind := .duty, who := "rail carrier", what := "forward subject contract or amended contract to Board", when := "immediately upon filing of complaint", quote := "Immediately upon the filing of a complaint," },
+        { kind := .procedure, who := "respondent", what := "file replies to complaint or petition", when := "within 5 days; no later than 23rd day", quote := "Replies to the complaint/petition are due within" },
+        { kind := .duty, who := "filer", what := "mark paper complaint, petition, or reply as confidential", cond := ["filed in paper"], quote := "If a complaint, petition, or reply is" },
+        { kind := .duty, who := "filer", what := "designate electronic complaint, petition, or reply as confidential", cond := ["electronically filed"], quote := "If a complaint, petition, or reply is" },
+        { kind := .right, who := "person", what := "appeal delegated authority discovery action to Board", cond := ["action taken under delegated authority"], quote := "If action on a petition for discovery" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.10», "a/8/i", some 19⟩, rules := [{ kind := .procedure, who := "appellant", what := "file discovery appeal with Board", when := "within 2 days; no later than 28th day", quote := "An appeal must be received within 2" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.10», "a/8/ii", some 20⟩, rules := [{ kind := .duty, who := "appellant", what := "mark appeal as specified", quote := "The appeal must be marked “Appeal of" },
+        { kind := .duty, who := "appellant", what := "give telegraphic or equivalent notice to opposing parties", quote := "Telegraphic notice or its equivalent must be" },
+        { kind := .procedure, who := "respondent", what := "file replies to discovery appeal", when := "within 1 day after appeal filed", quote := "Replies to the appeal must be filed" },
+        { kind := .duty, who := "carrier", what := "furnish required information to petitioner", cond := ["discovery is granted"], when := "by 1st working day after decision", quote := "If discovery is granted, the carrier must" },
+        { kind := .permission, who := "petitioner", what := "request informal discovery from carrier", when := "prior to filing formal discovery petition", quote := "a petitioner may request discovery from the" },
+        { kind := .duty, who := "carrier", what := "promptly grant or deny informal discovery request", quote := "The carrier must promptly grant or deny" },
+        { kind := .permission, who := "carriers and shippers", what := "enter into informal discovery agreements", quote := "Agreements between carriers and shippers for informal" },
+        { kind := .procedure, who := "filer", what := "submit confidential contract data as separate marked package", cond := ["confidential contract data filed in pleading"], quote := "the party filing these data should submit" },
+        { kind := .effect, who := "specified parties", what := "protective order applies to parties receiving confidential information", refs := [⟨UsLaw.Cfr.T49.«s1313.10», "d", some 29⟩], quote := "The order in paragraph (d) of this" },
+        { kind := .duty, who := "petitioner and carriers", what := "limit use of confidential contract information to complaint proceeding", quote := "Petitioner and carriers, and their duly authorized" },
+        { kind := .effect, who := "released contract term", what := "restricted use is condition to release of contract term", quote := "This restriction shall be a condition to release" },
+        { kind := .duty, who := "parties and carriers", what := "keep confidential all information pertaining to contract and parties", quote := "Any information pertaining to parties to the" },
+        { kind := .prohibition, who := "receiving party", what := "disclose confidential information or its existence to third parties", exc := ["bound consultant", "publicly available", "no fault", "unrestricted"], quote := "Neither the information nor the existence of the" },
+        { kind := .duty, who := "petitioner, complainant, and carrier", what := "take all necessary steps to assure employee confidentiality", quote := "The petitioner/complainant or carrier must take all" },
+        { kind := .prohibition, who := "parties not originally privy", what := "retain copies of confidential information after termination of proceeding", quote := "No copies of the contract terms or other" },
+        { kind := .procedure, who := "complainant", what := "submit case-in-chief in contract review proceeding", cond := ["Board institutes contract review proceeding"], when := "9 days after instituted; within 39 days", quote := "the complainant's case-in-chief is due 9 days" },
+        { kind := .procedure, who := "respondent", what := "file replies in contract review proceeding", cond := ["Board institutes contract review proceeding"], when := "16 days after instituted; within 46 days", quote := "Replies are due 16 days after the" }] }],
+    worded := [some 0, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 19, some 20] }
+
+noncomputable def c_s1313_2 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1313.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.2», "a", some 0⟩, rules := [{ kind := .duty, who := "rail carriers subject to STB jurisdiction", what := "promptly file contract summary with Board", refs := [⟨UsLaw.Usc.T49.«s10501», "", none⟩], quote := "must promptly file with the Board" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.2», "b", some 1⟩, rules := [{ kind := .power, who := "Board", what := "reject contract summaries not complying with part", quote := "may be rejected by the Board" },
+        { kind := .effect, who := "rejected contract summary", what := "considered as not filed", quote := "it will be considered as not" },
+        { kind := .duty, who := "carrier", what := "promptly file corrected contract summary", cond := ["contract summary is rejected"], quote := "carrier must promptly file a corrected" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s1313_3 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1313.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.3», "a", some 0⟩, rules := [{ kind := .power, who := "Board", what := "begin proceeding to review contract on complaint", when := "no later than 30 days after filing", refs := [⟨UsLaw.Cfr.T49.«s1313.9», "", none⟩], quote := "Board may, on complaint, begin" },
+        { kind := .duty, who := "Board", what := "determine whether contract violates 49 U.S.C. 10709", when := "within 30 days after proceeding commenced", refs := [⟨UsLaw.Usc.T49.«s10709», "", none⟩], quote := "it shall determine, within 30 days" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.3», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.3», "b/1", some 2⟩, rules := [{ kind := .power, who := "Board", what := "disapprove the contract", cond := ["Board finds contract violates 49 U.S.C. 10709"], refs := [⟨UsLaw.Usc.T49.«s10709», "", none⟩], quote := "Disapprove the contract; or" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.3», "b/2", some 3⟩, rules := [{ kind := .power, who := "Board", what := "order carrier to provide complainant similar rates and service", cond := ["Board finds unreasonable discrimination"], refs := [⟨UsLaw.Usc.T49.«s10709», "g/2/B/i", some 17⟩], quote := "order the contracting carrier(s) to provide" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.3», "c", some 4⟩, rules := [{ kind := .effect, who := "non-contract rates or prior provisions", what := "applicable if Board disapproves contract or amendment", quote := "non-contract rates/charges (or the contract provisions" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s1313_4 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1313.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.4», "a/1", some 1⟩, rules := [{ kind := .duty, who := "carrier", what := "file two copies of contract summary with Board", when := "within 7 days after contract date", refs := [⟨UsLaw.Cfr.T49.«s1313.6», "", none⟩, ⟨UsLaw.Cfr.T49.«s1313.7», "", none⟩, ⟨UsLaw.Cfr.T49.«s1313.8», "", none⟩], quote := "Two copies of each contract summary" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.4», "a/2", some 2⟩, rules := [{ kind := .duty, who := "carrier", what := "prominently mark envelope and address to Tariffs Branch", quote := "wrapper containing one or more contract" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.4», "a/3", some 3⟩, rules := [{ kind := .duty, who := "carrier", what := "accompany filing with transmittal letter identifying publications", refs := [⟨UsLaw.Cfr.T49.«s1313.4», "a/3/i", some 4⟩, ⟨UsLaw.Cfr.T49.«s1313.4», "a/3/ii", some 5⟩, ⟨UsLaw.Cfr.T49.«s1313.4», "a/3/iii", some 6⟩, ⟨UsLaw.Cfr.T49.«s1313.4», "a/3/iv", some 7⟩, ⟨UsLaw.Cfr.T49.«s1002.2», "a", some 0⟩], quote := "transmittal letter identifying the submitted publication(s)" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.4», "a/3/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.4», "a/3/ii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.4», "a/3/iii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.4», "a/3/iv", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.4», "b", some 8⟩, rules := [{ kind := .duty, who := "carrier", what := "include only specified information on title page", refs := [⟨UsLaw.Cfr.T49.«s1313.4», "b/1", some 9⟩, ⟨UsLaw.Cfr.T49.«s1313.4», "b/2", some 10⟩, ⟨UsLaw.Cfr.T49.«s1313.4», "b/3", some 11⟩, ⟨UsLaw.Cfr.T49.«s1313.4», "b/4", some 12⟩], quote := "title page of each contract summary" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.4», "b/1", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.4», "b/2", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.4», "b/3", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.4», "b/4", some 12⟩, rules := [{ kind := .right, who := "complainant", what := "rely on service to individual submitting filing", exc := ["otherwise noted"], quote := "complainant may rely on service to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.4», "c/1", some 14⟩, rules := [{ kind := .duty, who := "carrier", what := "format identification number as STB, code, C, number", quote := "contract summary identification number must include" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.4», "c/2", some 15⟩, rules := [{ kind := .permission, who := "carrier", what := "issue contract summaries with nonconsecutive numbers", cond := ["assigns blocks of numbers for specific uses"], quote := "At its option, the carrier may" },
+        { kind := .duty, who := "carrier", what := "file index to reserved number blocks with Board", cond := ["assigns blocks of nonconsecutive numbers"], quote := "index to the blocks of reserved" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.4», "d/1", some 17⟩, rules := [{ kind := .duty, who := "carrier", what := "enumerate and complete each required item in summary", refs := [⟨UsLaw.Cfr.T49.«s1313.6», "", none⟩, ⟨UsLaw.Cfr.T49.«s1313.7», "", none⟩, ⟨UsLaw.Cfr.T49.«s1313.8», "", none⟩], quote := "contract summary must enumerate and have" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.4», "d/2", some 18⟩, rules := [{ kind := .duty, who := "carrier", what := "underscore changes in prior summaries with descriptive phrase", quote := "Changes in prior contract summaries must" },
+        { kind := .duty, who := "carrier", what := "state if change is only in confidential matter", cond := ["contract change only in confidential matter"], quote := "statement to that effect must be" },
+        { kind := .permission, who := "carrier", what := "use \"not applicable\" with notation in amended summary", cond := ["\"not applicable\" permitted in original summary"], refs := [⟨UsLaw.Cfr.T49.«s1313.6», "", none⟩, ⟨UsLaw.Cfr.T49.«s1313.8», "", none⟩], quote := "amended summary may use “not applicable”" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.4», "d/3", some 19⟩, rules := [{ kind := .prohibition, who := "carrier", what := "substitute \"not applicable\" where disclosure originally required", quote := "may not substitute phrases such as" },
+        { kind := .duty, who := "carrier", what := "set forth all required non-confidential terms", quote := "amended contract summaries must set forth" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 17, some 18, some 19] }
+
+noncomputable def c_s1313_5 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1313.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.5», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Surface Transportation Board", what := "make contract summary available for public inspection", scope := "Tariffs Branch", quote := "shall be made available for public" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.5», "a/2", some 2⟩, rules := [{ kind := .duty, who := "participating carrier", what := "make contract summary available upon reasonable request", quote := "shall be made available by the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.5», "b", some 3⟩, rules := [{ kind := .duty, who := "carrier", what := "immediately provide contract to Board upon request", refs := [⟨UsLaw.Cfr.T49.«s1313.10», "a/5", some 15⟩], quote := "contract for which a summary is" }] }],
+    worded := [some 1, some 2, some 3] }
+
+noncomputable def c_s1313_6 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1313.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.6», "a", some 0⟩, rules := [{ kind := .duty, who := "rail carrier", what := "include specified information in agricultural commodity summary", refs := [⟨UsLaw.Cfr.T49.«s1313.6», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s1313.6», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s1313.6», "a/3", some 3⟩, ⟨UsLaw.Cfr.T49.«s1313.6», "a/4/i", some 5⟩, ⟨UsLaw.Cfr.T49.«s1313.6», "a/4/ii", some 6⟩, ⟨UsLaw.Cfr.T49.«s1313.6», "a/4/iii", some 7⟩, ⟨UsLaw.Cfr.T49.«s1313.6», "a/4/iv", some 8⟩, ⟨UsLaw.Cfr.T49.«s1313.6», "a/5/i", some 10⟩, ⟨UsLaw.Cfr.T49.«s1313.6», "a/5/ii", some 11⟩, ⟨UsLaw.Cfr.T49.«s1313.6», "a/5/iii", some 12⟩, ⟨UsLaw.Cfr.T49.«s1313.6», "a/6/i", some 14⟩, ⟨UsLaw.Cfr.T49.«s1313.6», "a/7/i", some 24⟩, ⟨UsLaw.Cfr.T49.«s1313.6», "a/7/ii", some 25⟩, ⟨UsLaw.Cfr.T49.«s1313.6», "a/8", some 26⟩, ⟨UsLaw.Cfr.T49.«s1313.6», "a/9", some 30⟩], quote := "summary of a contract for the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.6», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.6», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "rail carrier", what := "use vague commodity descriptions in contract summary", quote := "Vague commodity descriptions such as “grain”" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.6», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.6», "a/4/i", some 5⟩, rules := [{ kind := .prohibition, who := "rail carrier", what := "use vague origin and destination descriptions", quote := "Vague descriptions such as “various points" },
+        { kind := .permission, who := "rail carrier", what := "use broad geographic descriptions", cond := ["used in contract and specifically identifiable"], quote := "Broad geographic descriptions such as “all" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.6», "a/4/ii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.6», "a/4/iii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.6», "a/4/iv", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.6», "a/5/i", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.6», "a/5/ii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.6», "a/5/iii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.6», "a/6/i", some 14⟩, rules := [{ kind := .duty, who := "rail carrier", what := "provide car data or certified statement", refs := [⟨UsLaw.Cfr.T49.«s1313.6», "a/6/i/A", some 15⟩, ⟨UsLaw.Cfr.T49.«s1313.6», "a/6/i/B", some 19⟩], quote := "Either the information in paragraph (a)(6)(A)" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.6», "a/6/i/A", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.6», "a/6/i/A/1", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.6», "a/6/i/A/2", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.6», "a/6/i/A/3", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.6», "a/6/i/B", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.6», "a/6/i/B/1", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.6», "a/6/i/B/2", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.6», "a/6/ii", some 22⟩, rules := [{ kind := .duty, who := "rail carrier", what := "include equipment percentage statement", when := "on or before September 30, 1998", amt := "<= 40 percent", quote := "contract summaries filed on or before" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.6», "a/7/i", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.6», "a/7/ii", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.6», "a/8", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.6», "a/8/i", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.6», "a/8/ii", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.6», "a/8/iii", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.6», "a/9", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.6», "b", some 31⟩, rules := [{ kind := .duty, who := "carrier", what := "immediately supplement contract summary with specified car data", cond := ["common carrier obligation complaint filed"], refs := [⟨UsLaw.Cfr.T49.«s1313.6», "b/1", some 32⟩, ⟨UsLaw.Cfr.T49.«s1313.6», "b/2", some 33⟩, ⟨UsLaw.Cfr.T49.«s1313.6», "b/3", some 34⟩], quote := "carrier(s) shall immediately supplement the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.6», "b/1", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.6», "b/2", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.6», "b/3", some 34⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34] }
+
+noncomputable def c_s1313_7 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1313.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.7», "a", some 0⟩, rules := [{ kind := .duty, who := "rail carrier", what := "include specified information in port grain contract summary", refs := [⟨UsLaw.Cfr.T49.«s1313.7», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s1313.7», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s1313.7», "a/3/i", some 4⟩, ⟨UsLaw.Cfr.T49.«s1313.7», "a/3/ii", some 5⟩, ⟨UsLaw.Cfr.T49.«s1313.7», "a/4/i", some 7⟩, ⟨UsLaw.Cfr.T49.«s1313.7», "a/4/ii", some 8⟩, ⟨UsLaw.Cfr.T49.«s1313.7», "a/5", some 9⟩, ⟨UsLaw.Cfr.T49.«s1313.7», "a/6", some 10⟩, ⟨UsLaw.Cfr.T49.«s1313.7», "a/7", some 11⟩, ⟨UsLaw.Cfr.T49.«s1313.7», "a/8/i", some 20⟩, ⟨UsLaw.Cfr.T49.«s1313.7», "a/8/ii", some 21⟩], quote := "summary of a contract for the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.7», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.7», "a/2", some 2⟩, rules := [{ kind := .permission, who := "rail carrier", what := "use broad commodity descriptions", cond := ["that is commodity description in contract"], quote := "Broad commodity descriptions such as “grain" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.7», "a/3/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.7», "a/3/ii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.7», "a/4/i", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.7», "a/4/ii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.7», "a/5", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.7», "a/6", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.7», "a/7", some 11⟩, rules := [{ kind := .duty, who := "rail carrier", what := "provide car data or certified statement", refs := [⟨UsLaw.Cfr.T49.«s1313.7», "a/7/i", some 12⟩, ⟨UsLaw.Cfr.T49.«s1313.7», "a/7/ii", some 16⟩], quote := "Either the information in paragraph (a)(7)(i)" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.7», "a/7/i", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.7», "a/7/i/A", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.7», "a/7/i/B", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.7», "a/7/i/C", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.7», "a/7/ii", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.7», "a/7/ii/A", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.7», "a/7/ii/B", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.7», "a/8/i", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.7», "a/8/ii", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.7», "b", some 22⟩, rules := [{ kind := .duty, who := "carrier", what := "immediately supplement contract summary with specified car data", cond := ["common carrier obligation complaint filed"], refs := [⟨UsLaw.Cfr.T49.«s1313.7», "b/1", some 23⟩, ⟨UsLaw.Cfr.T49.«s1313.7», "b/2", some 24⟩, ⟨UsLaw.Cfr.T49.«s1313.7», "b/3", some 25⟩], quote := "carrier(s) shall immediately supplement the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.7», "b/1", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.7», "b/2", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.7», "b/3", some 25⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 20, some 21, some 22, some 23, some 24, some 25] }
+
+noncomputable def c_s1313_8 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1313.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.8», "a", some 0⟩, rules := [{ kind := .duty, who := "rail carrier", what := "include specified information in non-port grain contract summary", refs := [⟨UsLaw.Cfr.T49.«s1313.7», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s1313.7», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s1313.7», "a/3", some 3⟩, ⟨UsLaw.Cfr.T49.«s1313.7», "a/7", some 11⟩], quote := "summary of a contract for the" },
+        { kind := .duty, who := "rail carrier", what := "include § 1313.7(a)(6) information in non-port grain summary", cond := ["contract contains such terms"], refs := [⟨UsLaw.Cfr.T49.«s1313.7», "a/6", some 10⟩], quote := "It must also contain the information" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.8», "b", some 1⟩, rules := [{ kind := .duty, who := "carrier", what := "immediately supplement contract summary with data in § 1313.7(b)", cond := ["common carrier obligation complaint filed"], refs := [⟨UsLaw.Cfr.T49.«s1313.7», "b", some 22⟩], quote := "carrier(s) shall immediately supplement the" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s1313_9 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1313.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.9», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.9», "a/1", some 1⟩, rules := [{ kind := .right, who := "shipper", what := "file complaint against contract harming common carrier obligations", refs := [⟨UsLaw.Usc.T49.«s11101», "", none⟩], quote := "By any shipper on the ground" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.9», "a/2", some 2⟩, rules := [{ kind := .right, who := "port", what := "file complaint against contract resulting in unreasonable discrimination", quote := "By a port on the ground" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.9», "a/3", some 3⟩, rules := [{ kind := .right, who := "shipper of agricultural commodities", what := "file complaint against contract harming shipper", refs := [⟨UsLaw.Cfr.T49.«s1313.9», "a/3/i", some 4⟩, ⟨UsLaw.Cfr.T49.«s1313.9», "a/3/ii", some 5⟩], quote := "By a shipper of agricultural commodities" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.9», "a/3/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.9», "a/3/ii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1313.9», "b", some 6⟩, rules := [{ kind := .definition, who := "Unreasonable discrimination", what := "meaning under 49 U.S.C. 10741", scope := "paragraph (a)(3)(i)", refs := [⟨UsLaw.Cfr.T49.«s1313.9», "a/3/i", some 4⟩, ⟨UsLaw.Usc.T49.«s10741», "", none⟩], quote := "Unreasonable discrimination, for purposes of paragraph" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s1319_1 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1319.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1319.1», "", none⟩, rules := [{ kind := .exemption, who := "freight forwarders", what := "exempt from tariff filing requirements", refs := [⟨UsLaw.Usc.T49.«s13531», "", none⟩, ⟨UsLaw.Usc.T49.«s13702», "", none⟩], quote := "Freight forwarders subject to the Board's jurisdiction" }] }],
+    worded := [none] }
+
+noncomputable def c_s1325_1 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1325.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1325.1», "", none⟩, rules := [{ kind := .prohibition, who := "regulated persons", what := "provide goods or services for federal candidates without payment security", quote := "Persons subject to regulation by the Surface" },
+        { kind := .prohibition, who := "regulated persons", what := "extend credit to federal candidates exceeding posted security", quote := "The extension of credit to such persons" }] }],
+    worded := [none] }
+
+noncomputable def c_s1325_2 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1325.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1325.2», "a", some 0⟩, rules := [{ kind := .duty, who := "regulated persons", what := "execute credit agreement in writing describing security and signed", quote := "All agreements to extend credit to candidates" },
+        { kind := .duty, who := "regulated persons", what := "file copy of credit agreement with Bureau of Operations", when := "within 20 days of execution", quote := "A copy of each such agreement must" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1325.2», "b", some 1⟩, rules := [] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s1325_3 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1325.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1325.3», "", none⟩, rules := [{ kind := .definition, who := "Federal office", what := "office of President, Vice President, Senator, Representative, Delegate, Resident Commissioner", quote := "Federal office means the office of President" }] }],
+    worded := [none] }
+
+noncomputable def c_s1331_1 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1331.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1331.1», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "conform application and exhibits to 49 CFR part 1104", quote := "The application and supporting exhibits shall conform" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1331.1», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "show name, address, business type, and corporate/partnership details", quote := "Full name and business address of the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1331.1», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "show name, address, and entity type of represented entities", quote := "Full name and business address of each" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1331.1», "c", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "show carrier or business class of applicant and represented entities", quote := "Whether applicant and each entity on whose" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1331.1», "d", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "describe organization, subunits, functions, operations, arrangements, or other agreements", quote := "If the agreement of which approval is" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1331.1», "e", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "show facts establishing agreement promotes national transportation policy", refs := [⟨UsLaw.Usc.T49.«s10101», "", none⟩], quote := "The facts and circumstances relied upon to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1331.1», "f", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "show name, title, and address of correspondence recipient", quote := "The name, title, and address of the" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s1546_103 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1546.103»,
+noncomputable def c_s1331_2 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1331.2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.103», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.103», "a/1", some 1⟩, rules := [{ kind := .effect, who := "foreign air carrier security program", what := "acceptable only if providing protection level similar to US operators", quote := "acceptable only if TSA finds that" },
-        { kind := .duty, who := "foreign air carrier", what := "employ procedures equivalent to US operators serving same airport", cond := ["TSA determines necessary for similar protection"], quote := "must employ procedures equivalent to those" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.103», "a/2", some 2⟩, rules := [{ kind := .duty, who := "foreign air carrier", what := "maintain security program in English", exc := ["TSA requests official language of carrier's country"], quote := "In English unless TSA requests that" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.103», "b", some 3⟩, rules := [{ kind := .duty, who := "foreign air carrier", what := "design security program to prevent weapons, access, and unhandled cargo", refs := [⟨UsLaw.Cfr.T49.«s1546.101», "", none⟩, ⟨UsLaw.Cfr.T49.«s1546.103», "b/1", some 4⟩, ⟨UsLaw.Cfr.T49.«s1546.103», "b/2", some 5⟩, ⟨UsLaw.Cfr.T49.«s1546.103», "b/3", some 6⟩, ⟨UsLaw.Cfr.T49.«s1546.103», "b/4", some 7⟩], quote := "Each security program required by § 1546.101" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.103», "b/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.103», "b/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.103», "b/3", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.103», "b/4", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.103», "c", some 8⟩, rules := [{ kind := .duty, who := "foreign air carrier", what := "include procedures for law enforcement officer compliance in program", refs := [⟨UsLaw.Cfr.T49.«s1546.101», "d", some 3⟩, ⟨UsLaw.Cfr.T49.«s1546.209», "", none⟩], quote := "include the procedures used to comply" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.103», "d", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.103», "d/1", some 10⟩, rules := [{ kind := .duty, who := "foreign air carrier", what := "restrict distribution and disclosure of SSI to need-to-know persons", quote := "Restrict the distribution, disclosure, and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.103», "d/2", some 11⟩, rules := [{ kind := .duty, who := "foreign air carrier", what := "refer requests for sensitive security information to TSA", quote := "Refer requests for sensitive security information" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+      { loc := ⟨UsLaw.Cfr.T49.«s1331.2», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1331.2», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "file true copy of agreement as Exhibit 1", quote := "As Exhibit 1, a true copy" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1331.2», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1331.2», "b/1", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "file constitution, bylaws, or organizational writings as Exhibit 2", cond := ["agreement pertains to organization"], exc := ["incorporated in agreement in Exhibit 1"], quote := "As Exhibit 2, a copy of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1331.2», "b/2", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "file organization chart as Exhibit 3", cond := ["agreement pertains to organization"], quote := "As Exhibit 3, an organization chart;" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1331.2», "b/3", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "file schedule of charges or expense allocation statement as Exhibit 4", cond := ["agreement pertains to organization"], quote := "As Exhibit 4, a schedule of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1331.2», "c", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "file opinion of counsel under 49 U.S.C. 10706 as Exhibit 5", refs := [⟨UsLaw.Usc.T49.«s10706», "", none⟩], quote := "As Exhibit 5, opinion of counsel" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s1546_105 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1546.105»,
+noncomputable def c_s1331_3 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1331.3»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.105», "a", some 0⟩, rules := [{ kind := .procedure, who := "foreign air carrier", what := "submit proposed program to TSA at least 90 days before operations", exc := ["otherwise authorized by TSA"], quote := "submit its proposed program to TSA" },
-        { kind := .duty, who := "TSA", what := "notify carrier of program acceptability or required modifications", when := "within 30 days after receiving program", quote := "TSA will notify the foreign air" },
-        { kind := .permission, who := "foreign air carrier", what := "petition TSA to reconsider notice to modify security program", when := "within 30 days after receiving notice", quote := "petition TSA to reconsider the notice" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.105», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.105», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "foreign air carrier", what := "file proposed amendment with designated official at least 45 days early", exc := ["shorter period allowed by designated official"], quote := "filed with the designated official at" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.105», "b/2", some 3⟩, rules := [{ kind := .duty, who := "designated official", what := "approve or deny amendment request in writing", when := "within 30 calendar days of receipt", quote := "either approves or denies the request" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.105», "b/3", some 4⟩, rules := [{ kind := .power, who := "designated official", what := "approve amendment to foreign air carrier security program", cond := ["safety and public interest allow and security level met"], quote := "amendment to a foreign air carrier" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.105», "b/4", some 5⟩, rules := [{ kind := .permission, who := "foreign air carrier", what := "petition Administrator to reconsider denial", when := "within 45 calendar days after denial", quote := "petition the Administrator to reconsider the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.105», "b/5", some 6⟩, rules := [{ kind := .duty, who := "designated official", what := "approve amendment or transmit petition and information to Administrator", when := "upon receipt of petition for reconsideration", quote := "either approves the request to amend" },
-        { kind := .duty, who := "Administrator", what := "dispose of petition by directing approval or affirming denial", when := "within 30 calendar days of receipt", quote := "Administrator disposes of the petition within" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.105», "b/6", some 7⟩, rules := [{ kind := .permission, who := "foreign air carrier", what := "submit group proposal for amendment co-signed with other operators", quote := "submit a group proposal for an" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.105», "c", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.105», "c/1", some 9⟩, rules := [{ kind := .procedure, who := "designated official", what := "notify carrier of proposed amendment fixing at least 45-day comment period", cond := ["safety and public interest require amendment"], quote := "notifies the foreign air carrier, in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.105», "c/2", some 10⟩, rules := [{ kind := .procedure, who := "designated official", what := "notify carrier of amendment adopted or rescind notice", quote := "notifies the foreign air carrier of" },
-        { kind := .effect, who := "adopted amendment", what := "effective not less than 30 calendar days after notice", exc := ["carrier petitions reconsideration at least 15 days before"], quote := "becomes effective not less than 30" },
-        { kind := .effect, who := "timely petition for reconsideration", what := "stay effective date of amendment", quote := "timely petition for reconsideration stays the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.105», "c/3", some 11⟩, rules := [{ kind := .duty, who := "designated official", what := "amend or withdraw notice or transmit petition to Administrator", when := "upon receipt of petition for reconsideration", quote := "either amends or withdraws the notice" },
-        { kind := .duty, who := "Administrator", what := "dispose of petition by directing withdrawal, amendment, or affirmance", when := "within 30 calendar days of receipt", quote := "disposes of the petition within 30" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.105», "d", some 12⟩, rules := [{ kind := .power, who := "designated official", what := "issue emergency amendment effective without stay upon carrier's notice", cond := ["emergency requiring immediate action exists"], quote := "issue an amendment, without the prior" },
-        { kind := .duty, who := "designated official", what := "incorporate brief statement of reasons and findings in emergency notice", quote := "incorporate in the notice a brief" },
-        { kind := .permission, who := "foreign air carrier", what := "petition for reconsideration of emergency amendment", refs := [⟨UsLaw.Cfr.T49.«s1546.105», "c", some 8⟩], quote := "file a petition for reconsideration under" },
-        { kind := .effect, who := "petition for reconsideration of emergency amendment", what := "does not stay effectiveness of emergency amendment", quote := "does not stay the effectiveness of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s1546_201 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1546.201»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.201», "a", some 0⟩, rules := [{ kind := .duty, who := "foreign air carrier", what := "use security measures to prevent carriage of weapons or explosives", exc := ["otherwise authorized by TSA"], quote := "use the measures in its security" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.201», "b", some 1⟩, rules := [{ kind := .duty, who := "foreign air carrier", what := "ensure individuals entering sterile area and accessible property inspected", exc := ["as provided in security program"], refs := [⟨UsLaw.Cfr.T49.«s1546.207», "", none⟩], quote := "ensure that each individual entering a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.201», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.201», "c/1", some 3⟩, rules := [{ kind := .prohibition, who := "foreign air carrier", what := "not transport individual refusing consent to search", refs := [⟨UsLaw.Cfr.T49.«s1546.101», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s1546.101», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s1546.101», "c", some 2⟩], quote := "Any individual who does not consent" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.201», "c/2", some 4⟩, rules := [{ kind := .prohibition, who := "foreign air carrier", what := "not transport property of person refusing consent to search", refs := [⟨UsLaw.Cfr.T49.«s1546.101», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s1546.101», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s1546.101», "c", some 2⟩], quote := "Any property of any individual or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.201», "d", some 5⟩, rules := [{ kind := .prohibition, who := "individual", what := "not carry deadly or dangerous weapon on carrier aircraft", scope := "aboard foreign carrier aircraft in US", quote := "carry on or about his person" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.201», "d/1", some 6⟩, rules := [{ kind := .exemption, who := "state of registry officials or employees authorized to carry arms", what := "exempt from weapon prohibition on board aircraft", refs := [⟨UsLaw.Cfr.T49.«s1546.201», "d", some 5⟩], quote := "Officials or employees of the state" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.201», "d/2", some 7⟩, rules := [{ kind := .exemption, who := "crewmembers and individuals authorized by carrier to carry arms", what := "exempt from weapon prohibition on board aircraft", refs := [⟨UsLaw.Cfr.T49.«s1546.201», "d", some 5⟩], quote := "Crewmembers and other individuals authorized by" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s1546_202 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1546.202»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.202», "", none⟩, rules := [{ kind := .duty, who := "foreign air carrier", what := "apply security measures to prevent unauthorized persons, weapons, and explosives", refs := [⟨UsLaw.Cfr.T49.«s1546.101», "e", some 4⟩, ⟨UsLaw.Cfr.T49.«s1546.101», "f", some 5⟩], quote := "apply the security measures in its" }] }],
-    worded := [none] }
-
-noncomputable def c_s1546_203 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1546.203»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.203», "a", some 0⟩, rules := [{ kind := .duty, who := "foreign air carrier", what := "prevent carriage of unauthorized explosives or incendiaries in checked baggage", quote := "prevent or deter the carriage of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.203», "b", some 1⟩, rules := [{ kind := .prohibition, who := "foreign air carrier", what := "not transport checked baggage or property if individual refuses search", quote := "refuse to transport any individual's checked" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.203», "c", some 2⟩, rules := [{ kind := .prohibition, who := "foreign air carrier", what := "not knowingly permit person to transport firearm in checked baggage", exc := ["carrier notified beforehand", "baggage inaccessible to passengers"], scope := "aircraft in US", refs := [⟨UsLaw.Cfr.T49.«s1546.203», "c/1", some 3⟩, ⟨UsLaw.Cfr.T49.«s1546.203», "c/2", some 4⟩], quote := "No foreign air carrier may knowingly" },
-        { kind := .prohibition, who := "person", what := "not transport firearm in checked baggage aboard aircraft in US", exc := ["carrier notified beforehand", "baggage inaccessible to passengers"], refs := [⟨UsLaw.Cfr.T49.«s1546.203», "c/1", some 3⟩, ⟨UsLaw.Cfr.T49.«s1546.203», "c/2", some 4⟩], quote := "nor may any person transport, while" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.203», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.203», "c/2", some 4⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s1546_205 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1546.205»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.205», "a", some 0⟩, rules := [{ kind := .duty, who := "foreign air carrier", what := "use security procedures to prevent unauthorized persons and explosives in cargo", refs := [⟨UsLaw.Cfr.T49.«s1546.101», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s1546.101», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s1546.101», "e", some 4⟩, ⟨UsLaw.Cfr.T49.«s1546.101», "f", some 5⟩], quote := "prevent or deter the carriage of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.205», "b", some 1⟩, rules := [{ kind := .prohibition, who := "foreign air carrier", what := "not transport cargo if shipper refuses search or inspection consent", refs := [⟨UsLaw.Cfr.T49.«s1546.101», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s1546.101», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s1546.101», "e", some 4⟩, ⟨UsLaw.Cfr.T49.«s1546.101», "f", some 5⟩], quote := "refuse to transport any cargo, if" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.205», "c", some 2⟩, rules := [{ kind := .duty, who := "foreign air carrier", what := "control cargo to prevent unauthorized persons, explosives, and access", refs := [⟨UsLaw.Cfr.T49.«s1546.101», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s1546.101», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s1546.101», "e", some 4⟩, ⟨UsLaw.Cfr.T49.«s1546.205», "c/1", some 3⟩, ⟨UsLaw.Cfr.T49.«s1546.205», "c/2", some 4⟩], quote := "control cargo that it accepts for" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.205», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.205», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.205», "d", some 5⟩, rules := [{ kind := .duty, who := "foreign air carrier", what := "screen and inspect cargo before loading on aircraft in US", refs := [⟨UsLaw.Cfr.T49.«s1546.101», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s1546.101», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s1546.101», "e", some 4⟩, ⟨UsLaw.Cfr.T49.«s1546.101», "f", some 5⟩, ⟨UsLaw.Cfr.T49.«s1546.207», "", none⟩, ⟨UsLaw.Cfr.T49.«s1546.213», "", none⟩], quote := "cargo is screened and inspected for" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.205», "e", some 6⟩, rules := [{ kind := .permission, who := "foreign air carrier", what := "accept cargo loaded in US only from shipper or authorized entity", exc := ["otherwise provided in its program"], refs := [⟨UsLaw.Cfr.T49.«s1546.101», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s1546.101», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s1546.101», "e", some 4⟩, ⟨UsLaw.Cfr.T49.«s1546.101», "f", some 5⟩], quote := "accept cargo for air transportation to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.205», "f", some 7⟩, rules := [{ kind := .duty, who := "foreign air carrier", what := "carry out security program requirements for cargo loaded to US", quote := "carry out the requirements of its" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.205», "g", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.205», "g/1/i", some 10⟩, rules := [{ kind := .duty, who := "foreign air carrier", what := "ensure at least 50 percent of cargo screened before passenger transport", when := "not later than February 3, 2009", amt := "50%", refs := [⟨UsLaw.Cfr.T49.«s1546.101», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s1546.101», "b", some 1⟩], quote := "at least 50 percent of its" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.205», "g/1/ii", some 11⟩, rules := [{ kind := .duty, who := "foreign air carrier", what := "ensure 100 percent of cargo screened prior to passenger transport", when := "not later than August 3, 2010", amt := "100%", refs := [⟨UsLaw.Cfr.T49.«s1546.101», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s1546.101», "b", some 1⟩], quote := "100 percent of its cargo is" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.205», "g/2", some 12⟩, rules := [{ kind := .duty, who := "foreign air carrier", what := "screen cargo using physical exam or approved non-intrusive method", refs := [⟨UsLaw.Cfr.T49.«s1546.205», "g", some 8⟩], quote := "cargo is screened using a physical" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.205», "g/3", some 13⟩, rules := [{ kind := .duty, who := "foreign air carrier", what := "ensure cargo screening conducted only by authorized carrier, CCSF, or TSA", quote := "Screening must be conducted by the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.205», "g/4", some 14⟩, rules := [{ kind := .duty, who := "foreign air carrier", what := "verify chain of custody intact or ensure cargo is re-screened", quote := "verify that the chain of custody" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s1546_207 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1546.207»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.207», "a", some 0⟩, rules := [{ kind := .other, who := "section", what := "apply to inspection of individuals, accessible property, baggage, and cargo", quote := "applies to the inspection of individuals" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.207», "b", some 1⟩, rules := [{ kind := .duty, who := "foreign air carrier", what := "ensure all individuals or property inspected by TSA before boarding/loading", scope := "locations in US where TSA screens", quote := "all individuals or property have been" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.207», "c", some 2⟩, rules := [{ kind := .duty, who := "foreign air carrier", what := "inspect individual or property using security program measures", exc := ["locations where TSA conducts screening"], refs := [⟨UsLaw.Cfr.T49.«s1546.207», "b", some 1⟩], quote := "inspect the individual or property. This" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s1546_209 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1546.209»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.209», "a", some 0⟩, rules := [{ kind := .prohibition, who := "foreign air carrier", what := "not use X-ray system to screen property or baggage", exc := ["authorized under its security program"], scope := "United States", quote := "No foreign air carrier may use" },
-        { kind := .prohibition, who := "foreign air carrier", what := "not use X-ray system contrary to its security program", quote := "No foreign air carrier may use such" },
-        { kind := .power, who := "TSA", what := "authorize foreign air carriers to use X-ray systems", cond := ["conditions in paragraphs (a)(1) through (a)(3) met"], refs := [⟨UsLaw.Cfr.T49.«s1546.209», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s1546.209», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s1546.209», "a/3", some 3⟩], quote := "TSA authorizes foreign air carriers to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.209», "a/1", some 1⟩, rules := [{ kind := .effect, who := "X-ray system", what := "meet FDA cabinet X-ray standards in 21 CFR 1020.40", refs := [⟨UsLaw.Cfr.T21.«s1020.40», "", none⟩], quote := "The system meets the standards for" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.209», "a/2", some 2⟩, rules := [{ kind := .effect, who := "training program", what := "establish initial and recurrent operator training program", quote := "A program for initial and recurrent" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.209», "a/3", some 3⟩, rules := [{ kind := .effect, who := "X-ray system", what := "meet imaging requirements using ASTM F792-88 step wedge", refs := [⟨UsLaw.Cfr.T49.«s1546.209», "g", some 15⟩], quote := "The system meets the imaging requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.209», "b", some 4⟩, rules := [{ kind := .prohibition, who := "foreign air carrier", what := "not use X-ray system without annual radiation survey", exc := ["radiation survey conducted within preceding 12 months"], refs := [⟨UsLaw.Cfr.T21.«s1020.40», "", none⟩], quote := "No foreign air carrier may use any" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.209», "c", some 5⟩, rules := [{ kind := .prohibition, who := "foreign air carrier", what := "not use X-ray system after install or move", exc := ["radiation survey conducted", "mobile unit performance unaltered"], refs := [⟨UsLaw.Cfr.T21.«s1020.40», "", none⟩], quote := "No foreign air carrier may use any" },
-        { kind := .exemption, who := "mobile X-ray system", what := "radiation survey not required after move", cond := ["designed mobile and performance unaltered"], quote := "A radiation survey is not required" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.209», "d", some 6⟩, rules := [{ kind := .prohibition, who := "foreign air carrier", what := "not use X-ray system noncompliant with FDA notice", exc := ["FDA advised TSA of no significant risk"], quote := "No foreign air carrier may use any" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.209», "e/1", some 8⟩, rules := [{ kind := .duty, who := "foreign air carrier", what := "post sign in conspicuous place at screening checkpoint", when := "using X-ray system to inspect accessible property", quote := "foreign air carrier must ensure that" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.209», "e/2", some 9⟩, rules := [{ kind := .duty, who := "foreign air carrier", what := "post sign conspicuously where checked baggage accepted", when := "foreign air carrier or TSA inspects baggage", quote := "foreign air carrier must ensure that" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.209», "e/3", some 10⟩, rules := [{ kind := .effect, who := "required signs", what := "notify individuals of X-ray and advise film removal", refs := [⟨UsLaw.Cfr.T49.«s1546.209», "e/1", some 8⟩, ⟨UsLaw.Cfr.T49.«s1546.209», "e/2", some 9⟩], quote := "The signs required under this paragraph" },
-        { kind := .effect, who := "required signs", what := "advise individuals of right to manual inspection request", refs := [⟨UsLaw.Cfr.T49.«s1546.209», "e/1", some 8⟩, ⟨UsLaw.Cfr.T49.«s1546.209», "e/2", some 9⟩], quote := "This sign must also advise individuals" },
-        { kind := .effect, who := "required signs", what := "advise removal of all film if over 1 mR", amt := "1 milliroentgen", refs := [⟨UsLaw.Cfr.T49.«s1546.209», "e/1", some 8⟩, ⟨UsLaw.Cfr.T49.«s1546.209», "e/2", some 9⟩], quote := "If the X-ray system exposes" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.209», "e/4", some 11⟩, rules := [{ kind := .duty, who := "foreign air carrier", what := "inspect photographic equipment and film without X-ray exposure", cond := ["requested by individuals"], quote := "their photographic equipment and film packages" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.209», "f", some 12⟩, rules := [{ kind := .duty, who := "foreign air carrier", what := "maintain and make available latest radiation survey copy", refs := [⟨UsLaw.Cfr.T49.«s1546.209», "b", some 4⟩, ⟨UsLaw.Cfr.T49.«s1546.209», "c", some 5⟩, ⟨UsLaw.Cfr.T49.«s1546.209», "f/1", some 13⟩, ⟨UsLaw.Cfr.T49.«s1546.209», "f/2", some 14⟩], quote := "Each foreign air carrier must maintain" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.209», "f/1", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.209», "f/2", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.209», "g", some 15⟩, rules := [{ kind := .effect, who := "ASTM Standard F792-88", what := "incorporated by reference", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "Standard F792-88 (Reapproved 1993), “Standard" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.209», "h", some 16⟩, rules := [{ kind := .duty, who := "foreign air carrier", what := "comply with X-ray operator duty time limitations", quote := "Each foreign air carrier must comply" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s1546_211 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1546.211»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.211», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.211», "a/1", some 1⟩, rules := [{ kind := .duty, who := "foreign air carrier", what := "provide law enforcement officers meeting part 1542 standards", when := "using screening system under § 1546.101(a)-(c)", scope := "US airports not governed by part 1542", refs := [⟨UsLaw.Cfr.T49.«s1546.211», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s1546.101», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s1546.101», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s1546.101», "c", some 2⟩], quote := "provide for law enforcement officers meeting" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.211», "a/2", some 2⟩, rules := [{ kind := .duty, who := "foreign air carrier", what := "arrange available LEOs and provide assistance procedures", when := "using 31-60 seat plane without screening system", amt := "31 to 60 seats", scope := "US airports not governed by part 1542", refs := [⟨UsLaw.Cfr.T49.«s1546.211», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s1546.101», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s1546.101», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s1546.101», "c", some 2⟩], quote := "arrange for law enforcement officers meeting" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.211», "b", some 3⟩, rules := [{ kind := .duty, who := "foreign air carrier", what := "arrange available LEOs and provide assistance procedures", when := "scheduled or charter using 31-60 seat airplane", amt := "31 to 60 seats", scope := "airports governed by part 1542", refs := [⟨UsLaw.Cfr.T49.«s1546.101», "c", some 2⟩], quote := "arrange for law enforcement personnel meeting" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s1331.3», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "serve application on state or territorial rate regulatory bodies", quote := "Applicant shall serve a copy of the" },
+        { kind := .duty, who := "applicant", what := "include certificate of service in original application to Board", quote := "the original application filed with the Board" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1331.3», "b", some 1⟩, rules := [{ kind := .duty, who := "Board", what := "publish notice of filed application in Federal Register", quote := "The Board will publish in the Federal" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1331.3», "c", some 2⟩, rules := [{ kind := .procedure, who := "protestant", what := "conform protest to 49 CFR part 1104", quote := "A protest to an application should conform" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1331.3», "d", some 3⟩, rules := [{ kind := .effect, who := "Board general rules of practice", what := "govern procedural matters not specifically covered", quote := "The Board's general rules of practice" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s1546_213 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1546.213»,
+noncomputable def c_s1331_4 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1331.4»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.213», "", none⟩, rules := [{ kind := .effect, who := "this section", what := "applies in US to foreign air carriers", scope := "United States", refs := [⟨UsLaw.Cfr.T49.«s1546.101», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s1546.101», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s1546.101», "e", some 4⟩], quote := "This section applies in the United" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.213», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.213», "a/1", some 1⟩, rules := [{ kind := .duty, who := "individual", what := "successfully complete security threat assessment", when := "before performing paragraph (b) function", refs := [⟨UsLaw.Cfr.T49.«s1546.213», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s1546.213», "b", some 3⟩], quote := "Each individual must successfully complete a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.213», "a/2", some 2⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "complete part 1540 subpart C requirements", when := "before authorizing individual for paragraph (b) function", refs := [⟨UsLaw.Cfr.T49.«s1546.213», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s1546.213», "b", some 3⟩], quote := "Each aircraft operator must complete the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.213», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.213», "b/1", some 4⟩, rules := [{ kind := .effect, who := "security threat assessment requirement", what := "applies to cargo personnel described in paragraphs (i)-(ii)", refs := [⟨UsLaw.Cfr.T49.«s1546.213», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s1546.213», "b/1/i", some 5⟩, ⟨UsLaw.Cfr.T49.«s1546.213», "b/1/ii", some 6⟩], quote := "Each individual who has unescorted access" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.213», "b/1/i", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.213», "b/1/ii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.213», "b/1/ii/A", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.213», "b/1/ii/B", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.213», "b/1/ii/C", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.213», "b/2", some 10⟩, rules := [{ kind := .effect, who := "security threat assessment requirement", what := "applies to cargo screeners and screening supervisors", refs := [⟨UsLaw.Cfr.T49.«s1546.213», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s1546.205», "", none⟩], quote := "Each individual the foreign air carrier" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s1546_215 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1546.215»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.215», "", none⟩, rules := [{ kind := .effect, who := "this section", what := "applies to carriers operating under § 1546.101(a) or (b)", refs := [⟨UsLaw.Cfr.T49.«s1546.101», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s1546.101», "b", some 1⟩], quote := "This section applies to each foreign" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.215», "a", some 0⟩, rules := [{ kind := .duty, who := "foreign air carrier", what := "have and carry out known shipper program", scope := "United States", refs := [⟨UsLaw.Cfr.T49.«s1546.215», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s1546.215», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s1546.215», "a/3", some 3⟩], quote := "each foreign air carrier must have" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.215», "a/1", some 1⟩, rules := [{ kind := .effect, who := "known shipper program", what := "determine shipper validity and integrity", quote := "Determine the shipper's validity and integrity" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.215», "a/2", some 2⟩, rules := [{ kind := .effect, who := "known shipper program", what := "provide separation of known and unknown shipper cargo", quote := "Provide that the foreign air carrier" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.215», "a/3", some 3⟩, rules := [{ kind := .effect, who := "known shipper program", what := "ensure cargo is screened or inspected", quote := "Provide for the foreign air carrier" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.215», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.215», "b/1", some 5⟩, rules := [{ kind := .duty, who := "foreign air carrier", what := "submit known shipper applicant and shipper info", when := "required by TSA", refs := [⟨UsLaw.Cfr.T49.«s1546.215», "b", some 4⟩], quote := "Information identified in its security program" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.215», "b/2", some 6⟩, rules := [{ kind := .duty, who := "foreign air carrier", what := "submit corrections and updates to known shipper info", when := "required by TSA and upon learning change", refs := [⟨UsLaw.Cfr.T49.«s1546.215», "b", some 4⟩, ⟨UsLaw.Cfr.T49.«s1546.215», "b/1", some 5⟩], quote := "Corrections and updates to the information" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s1546_301 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1546.301»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.301», "", none⟩, rules := [{ kind := .prohibition, who := "foreign air carrier", what := "not land or take off threatened airplane", exc := ["actions in (a), (b), and (c) taken"], scope := "United States", refs := [⟨UsLaw.Cfr.T49.«s1546.301», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s1546.301», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s1546.301», "c", some 2⟩], quote := "No foreign air carrier may land" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.301», "a", some 0⟩, rules := [{ kind := .duty, who := "foreign air carrier", what := "advise pilot to submit airplane for immediate inspection", cond := ["threatened airplane on ground", "scheduled US flight"], refs := [⟨UsLaw.Cfr.T49.«s1546.301», "", none⟩], quote := "foreign air carrier ensures that the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.301», "b", some 1⟩, rules := [{ kind := .duty, who := "foreign air carrier", what := "advise pilot immediately and conduct post-landing inspection", cond := ["airplane in flight to United States"], refs := [⟨UsLaw.Cfr.T49.«s1546.301», "", none⟩], quote := "foreign air carrier ensures that the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.301», "c", some 2⟩, rules := [{ kind := .duty, who := "foreign air carrier", what := "notify appropriate State territorial authorities of threat", cond := ["bomb or air piracy threat received"], refs := [⟨UsLaw.Cfr.T49.«s1546.301», "", none⟩, ⟨UsLaw.Cfr.T49.«s1546.301», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s1546.301», "b", some 1⟩], quote := "foreign air carrier ensures that notification" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s1546_401 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1546.401»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.401», "", none⟩, rules := [{ kind := .effect, who := "this subpart", what := "applies when aircraft operator conducts § 1546.207 inspections", refs := [⟨UsLaw.Cfr.T49.«s1546.207», "", none⟩], quote := "This subpart applies when the aircraft" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s1331.4», "", none⟩, rules := [{ kind := .effect, who := "approved agreement", what := "approval extends to joining carrier upon filing verified statement", refs := [⟨UsLaw.Cfr.T49.«s1331.1», "b", some 1⟩], quote := "such approval will extend to such carrier" },
+        { kind := .duty, who := "joining carrier", what := "include section 1331.1(b) information in verified statement", refs := [⟨UsLaw.Cfr.T49.«s1331.1», "b", some 1⟩], quote := "which statement shall show the information" },
+        { kind := .permission, who := "joining carrier", what := "provide transportation under joint rates or through routes", quote := "Such carrier may provide transportation under joint" },
+        { kind := .prohibition, who := "joining carrier", what := "act with carriers of different class beyond joint/through routes", refs := [⟨UsLaw.Usc.T49.«s10706», "d", some 29⟩], quote := "but may not otherwise act with carriers" }] }],
     worded := [none] }
 
-noncomputable def c_s1546_405 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1546.405»,
+noncomputable def c_s1331_5 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1331.5»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.405», "a", some 0⟩, rules := [{ kind := .prohibition, who := "individual", what := "not perform screening function without qualifications", refs := [⟨UsLaw.Cfr.T49.«s1546.405», "", none⟩, ⟨UsLaw.Cfr.T49.«s1546.407», "", none⟩, ⟨UsLaw.Cfr.T49.«s1546.409», "", none⟩, ⟨UsLaw.Cfr.T49.«s1546.411», "", none⟩], quote := "No individual subject to this subpart" },
-        { kind := .prohibition, who := "foreign air carrier", what := "not use individual noncompliant with qualifications", refs := [⟨UsLaw.Cfr.T49.«s1546.405», "", none⟩, ⟨UsLaw.Cfr.T49.«s1546.407», "", none⟩, ⟨UsLaw.Cfr.T49.«s1546.409», "", none⟩, ⟨UsLaw.Cfr.T49.«s1546.411», "", none⟩], quote := "No foreign air carrier may use" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.405», "b", some 1⟩, rules := [{ kind := .effect, who := "screener", what := "have satisfactory score on TSA screener test", quote := "A screener must have a satisfactory" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.405», "c", some 2⟩, rules := [{ kind := .effect, who := "screener", what := "be a citizen of the United States", exc := ["permitted outside US under paragraph (g)"], refs := [⟨UsLaw.Cfr.T49.«s1546.405», "g", some 15⟩], quote := "A screener must be a citizen" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.405», "d", some 3⟩, rules := [{ kind := .effect, who := "screener", what := "have high school diploma, GED, or equivalent", quote := "A screener must have a high" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.405», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.405», "e/1", some 5⟩, rules := [{ kind := .effect, who := "screener", what := "distinguish monitor imaging standard", refs := [⟨UsLaw.Cfr.T49.«s1546.405», "e", some 4⟩], quote := "Screeners operating screening equipment must be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.405», "e/2", some 6⟩, rules := [{ kind := .effect, who := "screener", what := "distinguish and explain displayed colors", refs := [⟨UsLaw.Cfr.T49.«s1546.405», "e", some 4⟩], quote := "Screeners operating any screening equipment must" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.405», "e/3", some 7⟩, rules := [{ kind := .effect, who := "screener", what := "hear and respond to voice and audible alarms", refs := [⟨UsLaw.Cfr.T49.«s1546.405», "e", some 4⟩], quote := "Screeners must be able to hear" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.405», "e/4", some 8⟩, rules := [{ kind := .effect, who := "screener", what := "manipulate and handle baggage, cargo, and objects", refs := [⟨UsLaw.Cfr.T49.«s1546.405», "e", some 4⟩], quote := "Screeners who perform physical searches or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.405», "e/5", some 9⟩, rules := [{ kind := .effect, who := "screener", what := "possess dexterity for body pat-downs and searches", refs := [⟨UsLaw.Cfr.T49.«s1546.405», "e", some 4⟩], quote := "Screeners who perform pat-downs or hand-held" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.405», "f", some 10⟩, rules := [{ kind := .effect, who := "screener", what := "read, speak, and write English", exc := ["permitted outside US under paragraph (g)"], refs := [⟨UsLaw.Cfr.T49.«s1546.405», "f/1", some 11⟩, ⟨UsLaw.Cfr.T49.«s1546.405», "f/2", some 12⟩, ⟨UsLaw.Cfr.T49.«s1546.405», "f/3", some 13⟩, ⟨UsLaw.Cfr.T49.«s1546.405», "f/4", some 14⟩, ⟨UsLaw.Cfr.T49.«s1546.405», "g", some 15⟩], quote := "A screener must have the ability" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.405», "f/1", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.405», "f/2", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.405», "f/3", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.405», "f/4", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.405», "g", some 15⟩, rules := [{ kind := .permission, who := "foreign air carrier", what := "use screeners lacking English skills outside US", scope := "last departure point outside US under operational control", refs := [⟨UsLaw.Cfr.T49.«s1546.405», "f", some 10⟩], quote := "the foreign air carrier may use" },
-        { kind := .permission, who := "foreign air carrier", what := "use non-US citizen screeners outside US", scope := "last departure point outside US under operational control", refs := [⟨UsLaw.Cfr.T49.«s1546.405», "c", some 2⟩], quote := "the foreign air carrier may use screeners" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s1546_407 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1546.407»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.407», "a", some 0⟩, rules := [{ kind := .duty, who := "individual", what := "complete required training before performing screening functions", exc := ["performing screening during on-the-job training"], refs := [⟨UsLaw.Cfr.T49.«s1544.409», "b", some 8⟩], quote := "Before performing screening functions, an individual" },
-        { kind := .prohibition, who := "foreign air carrier", what := "not use screener unless training satisfactorily completed", exc := ["performing screening during on-the-job training"], refs := [⟨UsLaw.Cfr.T49.«s1544.409», "b", some 8⟩], quote := "No foreign air carrier may use" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.407», "b", some 1⟩, rules := [{ kind := .duty, who := "foreign air carrier", what := "conduct screener training under TSA-provided programs", quote := "Training for screeners must be conducted" },
-        { kind := .duty, who := "foreign air carrier", what := "conduct supervisor training in accordance with security program", quote := "Training programs for screeners-in-charge and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.407», "c", some 2⟩, rules := [{ kind := .duty, who := "screener", what := "complete 40 hours classroom training or equivalent", amt := "40 hours", quote := "Each screener must complete at least" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.407», "d", some 3⟩, rules := [{ kind := .duty, who := "screener trainee", what := "pass TSA screener readiness test before OJT", quote := "Before beginning on-the-job training, a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.407», "e", some 4⟩, rules := [{ kind := .duty, who := "screener", what := "complete 60 hours OJT and pass test", amt := "60 hours", quote := "Each screener must complete at least" },
-        { kind := .prohibition, who := "foreign air carrier", what := "not permit trainee independent judgment until test passed", quote := "No foreign air carrier may permit" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.407», "f", some 5⟩, rules := [{ kind := .duty, who := "foreign air carrier", what := "ensure screening personnel have requisite knowledge", quote := "Each foreign air carrier must ensure" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s1546_409 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1546.409»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.409», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.409», "a/1/i", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "not copy or intentionally remove test", exc := ["authorized by TSA"], refs := [⟨UsLaw.Cfr.T49.«s1546.409», "a/1", some 1⟩], quote := "Copy or intentionally remove a test" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.409», "a/1/ii", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "not give or receive test part or copy", exc := ["authorized by TSA"], refs := [⟨UsLaw.Cfr.T49.«s1546.409», "a/1", some 1⟩], quote := "Give to another or receive from" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.409», "a/1/iii", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "not give or receive test help during test", exc := ["authorized by TSA"], refs := [⟨UsLaw.Cfr.T49.«s1546.409», "a/1", some 1⟩], quote := "Give help on that test to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.409», "a/1/iv", some 5⟩, rules := [{ kind := .prohibition, who := "person", what := "not use unauthorized material or aid during test", exc := ["authorized by TSA"], refs := [⟨UsLaw.Cfr.T49.«s1546.409», "a/1", some 1⟩], quote := "Use any material or aid during" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.409», "a/2", some 6⟩, rules := [{ kind := .prohibition, who := "person", what := "not take test on behalf of another", quote := "No person may take any part" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.409», "a/3", some 7⟩, rules := [{ kind := .prohibition, who := "person", what := "not cause, assist, or participate in cheating", refs := [⟨UsLaw.Cfr.T49.«s1546.409», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s1546.409», "a/2", some 6⟩], quote := "No person may cause, assist, or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.409», "b/1", some 9⟩, rules := [{ kind := .duty, who := "foreign air carrier", what := "notify TSA of time and location of test", refs := [⟨UsLaw.Cfr.T49.«s1544.405», "d", some 3⟩], quote := "Each foreign air carrier must notify" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.409», "b/2", some 10⟩, rules := [{ kind := .power, who := "TSA", what := "administer readiness test or authorize foreign carrier employee", quote := "Either TSA or the foreign air" },
-        { kind := .permission, who := "foreign air carrier", what := "administer and monitor the screener readiness test", quote := "Either TSA or the foreign air carrier" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.409», "b/3", some 11⟩, rules := [{ kind := .duty, who := "foreign air carrier", what := "provide direct employee to administer and monitor test", cond := ["TSA representative not available"], quote := "foreign air carrier must provide a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.409», "b/4", some 12⟩, rules := [{ kind := .prohibition, who := "foreign air carrier employee", what := "test administrator not be screener or supervisor", refs := [⟨UsLaw.Cfr.T49.«s1546.409», "b/3", some 11⟩], quote := "An foreign air carrier employee who" },
-        { kind := .duty, who := "foreign air carrier employee", what := "be familiar with procedures and capable of observation", refs := [⟨UsLaw.Cfr.T49.«s1546.409», "b/3", some 11⟩], quote := "The employee must be familiar with" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s1546_411 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1546.411»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.411», "a", some 0⟩, rules := [{ kind := .prohibition, who := "individual", what := "not perform screening function if impaired", quote := "No individual may perform a screening" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.411», "b", some 1⟩, rules := [{ kind := .permission, who := "individual", what := "perform security functions during OJT before completing training", cond := ["closely supervised", "no independent sterile entry judgment"], refs := [⟨UsLaw.Cfr.T49.«s1546.411», "b/1", some 2⟩, ⟨UsLaw.Cfr.T49.«s1546.411», "b/2", some 3⟩, ⟨UsLaw.Cfr.T49.«s1546.405», "", none⟩], quote := "An individual who has not completed" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.411», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.411», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.411», "c", some 4⟩, rules := [{ kind := .prohibition, who := "foreign air carrier", what := "not use individual who failed operational test | until: remedial training successfully completed", quote := "No foreign air carrier may use" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.411», "d", some 5⟩, rules := [{ kind := .duty, who := "foreign air carrier", what := "conduct and document annual evaluation of screeners", refs := [⟨UsLaw.Cfr.T49.«s1546.411», "d/1", some 6⟩, ⟨UsLaw.Cfr.T49.«s1546.411», "d/2", some 7⟩, ⟨UsLaw.Cfr.T49.«s1546.411», "d/3", some 8⟩], quote := "foreign air carrier must conduct and" },
-        { kind := .prohibition, who := "individual", what := "not perform screening functions unless annual evaluation passed", refs := [⟨UsLaw.Cfr.T49.«s1546.411», "d/1", some 6⟩, ⟨UsLaw.Cfr.T49.«s1546.411», "d/2", some 7⟩, ⟨UsLaw.Cfr.T49.«s1546.411», "d/3", some 8⟩], quote := "An individual who performs screening functions" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.411», "d/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.411», "d/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1546.411», "d/3", some 8⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s1548_1 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1548.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1548.1», "", none⟩, rules := [{ kind := .effect, who := "this part", what := "prescribes aviation security rules governing indirect air carriers", quote := "This part prescribes aviation security rules" }] }],
-    worded := [none] }
-
-noncomputable def c_s1548_11 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s1548.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s1548.11», "a", some 0⟩, rules := [{ kind := .prohibition, who := "indirect air carrier", what := "use employee or agent for security duties without specified training", refs := [⟨UsLaw.Cfr.T49.«s1540.105», "", none⟩], quote := "No indirect air carrier may use an" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1548.11», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1548.11», "b/1", some 2⟩, rules := [{ kind := .duty, who := "indirect air carrier", what := "ensure cargo employees or agents have knowledge of this part", refs := [⟨UsLaw.Cfr.T49.«s1548.11», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1548.11», "b/2", some 3⟩, rules := [{ kind := .duty, who := "indirect air carrier", what := "ensure cargo employees or agents know applicable Security Directives and Circulars", refs := [⟨UsLaw.Cfr.T49.«s1548.11», "b", some 1⟩], quote := "Applicable Security Directives and Information Circulars" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1548.11», "b/3", some 4⟩, rules := [{ kind := .duty, who := "indirect air carrier", what := "ensure cargo employees or agents know applicable approved airport security programs", refs := [⟨UsLaw.Cfr.T49.«s1548.11», "b", some 1⟩], quote := "approved airport security program(s) applicable" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1548.11», "b/4", some 5⟩, rules := [{ kind := .duty, who := "indirect air carrier", what := "ensure cargo employees or agents know applicable aircraft operator or IAC programs", refs := [⟨UsLaw.Cfr.T49.«s1548.11», "b", some 1⟩], quote := "aircraft operator's or indirect air carrier's" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1548.11», "c", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1548.11», "c/1", some 7⟩, rules := [{ kind := .duty, who := "indirect air carrier", what := "ensure annual recurrent training of cargo employees or agents under § 1540.105", refs := [⟨UsLaw.Cfr.T49.«s1548.11», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s1540.105», "", none⟩], quote := "successfully completes recurrent training at least annually" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1548.11», "c/2", some 8⟩, rules := [{ kind := .duty, who := "indirect air carrier", what := "ensure annual recurrent training of cargo personnel on this part", refs := [⟨UsLaw.Cfr.T49.«s1548.11», "b", some 1⟩], quote := "applicable provisions of this part" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1548.11», "c/3", some 9⟩, rules := [{ kind := .duty, who := "indirect air carrier", what := "ensure annual recurrent training of cargo personnel on Directives and Circulars", refs := [⟨UsLaw.Cfr.T49.«s1548.11», "b", some 1⟩], quote := "Applicable Security Directives and Information Circulars;" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1548.11», "c/4", some 10⟩, rules := [{ kind := .duty, who := "indirect air carrier", what := "ensure annual recurrent training on applicable airport security programs", refs := [⟨UsLaw.Cfr.T49.«s1548.11», "b", some 1⟩], quote := "approved airport security program(s) applicable" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1548.11», "c/5", some 11⟩, rules := [{ kind := .duty, who := "indirect air carrier", what := "ensure annual recurrent training on operator or IAC security program", refs := [⟨UsLaw.Cfr.T49.«s1548.11», "b", some 1⟩], quote := "aircraft operator's or indirect air carrier's security" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1548.11», "d", some 12⟩, rules := [{ kind := .duty, who := "operators", what := "comply with section", when := "<= 2006-11-22 for direct employees; <= 2007-06-15 for agents", quote := "Operators must comply with the requirements" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s1331.5», "a", some 0⟩, rules := [{ kind := .duty, who := "rate bureaus", what := "comply with terms of approved agreements", quote := "Rate bureaus must comply with the terms" },
+        { kind := .effect, who := "rate bureau", what := "failure to comply results in loss of immunity", quote := "Failure to do so will result in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1331.5», "b", some 1⟩, rules := [{ kind := .duty, who := "rate bureaus", what := "maintain detailed minutes of meetings discussing immunized matters", quote := "The bureaus are required to maintain detailed" },
+        { kind := .effect, who := "rate bureau", what := "immunity subject to withdrawal for serious continuing violations", quote := "The bureaus will be subject to withdrawal" },
+        { kind := .effect, who := "individual tariff publications", what := "subject to rejection, suspension, or investigation for improprieties", quote := "individual tariff publications will be subject to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1331.5», "c", some 2⟩, rules := [{ kind := .prohibition, who := "rate bureau", what := "change approved agreement without Board approval", quote := "Absent Board approval, no other changes may" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1331.5», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1331.5», "d/1", some 4⟩, rules := [{ kind := .definition, who := "general increase", what := "proposed general adjustment of substantially all bureau tariff rates", quote := "A general increase is a proposed general" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1331.5», "d/2", some 5⟩, rules := [{ kind := .definition, who := "broad change in tariff structure", what := "non-uniform modification of relationship between most tariff rates", quote := "A broad change in tariff structure modifies" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1331.5», "d/3", some 6⟩, rules := [{ kind := .power, who := "Board", what := "issue opinions on whether rate proposals are innovative", quote := "the Board will, on request, issue" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1331.5», "d/3/i", some 7⟩, rules := [{ kind := .definition, who := "innovative fare", what := "fare for unlimited passenger travel", quote := "A fare for unlimited passenger travel;" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1331.5», "d/3/ii", some 8⟩, rules := [{ kind := .definition, who := "innovative fare", what := "experimental fare for transportation over multiple carriers", quote := "An experimental fare providing for transportation at" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1331.5», "d/4", some 9⟩, rules := [{ kind := .definition, who := "promotional fare", what := "fare with limited duration, attractive price/quality, and added feature", quote := "A promotional fare generally has three characteristics:" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1331.5», "d/4/i", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1331.5», "d/4/ii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1331.5», "d/4/iii", some 12⟩, rules := [] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
-noncomputable def all : List Coverage := [c_s1511_11, c_s1511_13, c_s1511_15, c_s1511_3, c_s1511_5, c_s1511_7, c_s1515_1, c_s1515_11, c_s1515_3, c_s1515_5, c_s1515_7, c_s1515_9, c_s1520_1, c_s1520_11, c_s1520_13, c_s1520_15, c_s1520_17, c_s1520_19, c_s1520_3, c_s1520_5, c_s1520_7, c_s1520_9, c_s1540_1, c_s1540_101, c_s1540_103, c_s1540_105, c_s1540_107, c_s1540_109, c_s1540_111, c_s1540_113, c_s1540_115, c_s1540_117, c_s1540_201, c_s1540_203, c_s1540_205, c_s1540_209, c_s1540_3, c_s1540_301, c_s1540_5, c_s1540_7, c_s1542_1, c_s1542_101, c_s1542_103, c_s1542_105, c_s1542_107, c_s1542_109, c_s1542_111, c_s1542_113, c_s1542_201, c_s1542_203, c_s1542_205, c_s1542_207, c_s1542_209, c_s1542_211, c_s1542_213, c_s1542_215, c_s1542_217, c_s1542_219, c_s1542_221, c_s1542_3, c_s1542_301, c_s1542_303, c_s1542_305, c_s1542_307, c_s1544_1, c_s1544_101, c_s1544_103, c_s1544_105, c_s1544_201, c_s1544_202, c_s1544_203, c_s1544_205, c_s1544_207, c_s1544_209, c_s1544_211, c_s1544_213, c_s1544_215, c_s1544_217, c_s1544_219, c_s1544_221, c_s1544_223, c_s1544_225, c_s1544_227, c_s1544_228, c_s1544_229, c_s1544_230, c_s1544_231, c_s1544_233, c_s1544_235, c_s1544_237, c_s1544_239, c_s1544_301, c_s1544_303, c_s1544_305, c_s1544_401, c_s1544_405, c_s1544_407, c_s1544_409, c_s1544_411, c_s1546_1, c_s1546_101, c_s1546_103, c_s1546_105, c_s1546_201, c_s1546_202, c_s1546_203, c_s1546_205, c_s1546_207, c_s1546_209, c_s1546_211, c_s1546_213, c_s1546_215, c_s1546_301, c_s1546_401, c_s1546_405, c_s1546_407, c_s1546_409, c_s1546_411, c_s1548_1, c_s1548_11]
+noncomputable def c_s1332_1 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1332.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1332.1», "", none⟩, rules := [{ kind := .effect, who := "part 1332", what := "applies to USPS surface mail transportation contracts", refs := [⟨UsLaw.Usc.T39.«s5001», "", none⟩, ⟨UsLaw.Usc.T39.«s5201», "", none⟩], quote := "The provisions of this part shall apply" }] }],
+    worded := [none] }
+
+noncomputable def c_s1332_2 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1332.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1332.2», "", none⟩, rules := [{ kind := .duty, who := "Board", what := "obtain requested contract from USPS and make available", cond := ["requested by member of public"], when := "between effective date and 15 days prior", refs := [⟨UsLaw.Cfr.T49.«s1332.1», "", none⟩], quote := "the Board will obtain the requested contract(s)" }] }],
+    worded := [none] }
+
+noncomputable def c_s1332_3 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1332.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1332.3», "", none⟩, rules := [{ kind := .duty, who := "U.S. Postal Service", what := "submit copy of requested contract to Board", quote := "The U.S. Postal Service will submit" },
+        { kind := .duty, who := "U.S. Postal Service", what := "submit contract by facsimile, messenger, or fastest mail", quote := "Such contract(s) or agreement(s) will be" }] }],
+    worded := [none] }
+
+noncomputable def c_s1333_1 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1333.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1333.1», "", none⟩, rules := [{ kind := .definition, who := "Demurrage", what := "charge compensating for detained cars and penalizing undue car detention", quote := "Demurrage is a charge that both" }] }],
+    worded := [none] }
+
+noncomputable def c_s1333_2 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1333.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1333.2», "", none⟩, rules := [{ kind := .permission, who := "serving carrier and customers", what := "enter into contracts pertaining to demurrage", quote := "A serving carrier and its customers (including" },
+        { kind := .permission, who := "third-party intermediary and shipper or consignee", what := "contract that shipper or consignee be billed for demurrage", refs := [⟨UsLaw.Cfr.T49.«s1333.3», "b", some 1⟩], quote := "a third-party intermediary may enter into" },
+        { kind := .effect, who := "demurrage", what := "governed by carrier tariff absent contracts", quote := "demurrage will be governed by the demurrage" }] }],
+    worded := [none] }
+
+noncomputable def c_s1333_3 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1333.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1333.3», "a", some 0⟩, rules := [{ kind := .effect, who := "person receiving rail cars", what := "liable for demurrage for detaining cars beyond free time", cond := ["carrier provided prior actual notice of tariff"], quote := "Any person receiving rail cars from a" },
+        { kind := .duty, who := "rail carrier", what := "provide notice in written or electronic form", quote := "The notice required by this section shall" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1333.3», "b", some 1⟩, rules := [{ kind := .duty, who := "serving Class I carrier", what := "bill shipper or consignee directly without guarantor requirement", cond := ["jointly notified of agreement"], exc := ["notified agreement is no longer in force"], quote := "then the serving Class I carrier shall," },
+        { kind := .effect, who := "shipper or consignee", what := "liable to Class I carrier for demurrage", refs := [⟨UsLaw.Cfr.T49.«s1333.3», "b", some 1⟩], quote := "the shipper (or consignee) shall be" },
+        { kind := .right, who := "shipper or consignee", what := "seek payment from third-party intermediary pursuant to agreement", quote := "shall not be prohibited from seeking payment" },
+        { kind := .procedure, who := "shipper, consignee, and intermediary", what := "provide joint notice in hard copy or electronic form", quote := "The joint notice required by this paragraph" },
+        { kind := .duty, who := "shipper, consignee, and intermediary", what := "include contact information and effective billing date in joint notice", when := "effective date no earlier than 20 days", quote := "and must contain the contact information for" },
+        { kind := .effect, who := "Class I carrier direct-billing obligation", what := "single-party termination statement terminates direct billing requirement", quote := "a statement from one party that the" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s1333_4 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1333.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1333.4», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1333.4», "a", some 0⟩, rules := [{ kind := .duty, who := "Class I carriers", what := "provide covered billing cycle on demurrage invoices", quote := "The billing cycle covered by the invoice;" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1333.4», "b", some 1⟩, rules := [{ kind := .duty, who := "Class I carriers", what := "provide unique identifying information of each car on invoices", quote := "The unique identifying information (e.g., reporting" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1333.4», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1333.4», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Class I carriers", what := "provide date waybill was created on demurrage invoices", cond := ["applicable"], quote := "The date the waybill was created;" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1333.4», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Class I carriers", what := "provide loaded or empty status of car on invoices", cond := ["applicable"], quote := "The status of each car as loaded" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1333.4», "c/3", some 5⟩, rules := [{ kind := .duty, who := "Class I carriers", what := "provide commodity shipped on invoices", cond := ["car is loaded"], quote := "The commodity being shipped (if the car" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1333.4», "c/4", some 6⟩, rules := [{ kind := .duty, who := "Class I carriers", what := "provide identity of shipper, consignee, or care-of party", cond := ["applicable"], quote := "The identity of the shipper, consignee," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1333.4», "c/5", some 7⟩, rules := [{ kind := .duty, who := "Class I carriers", what := "provide origin station and state of shipment on invoices", cond := ["applicable"], quote := "The origin station and state of the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1333.4», "d", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1333.4», "d/1", some 9⟩, rules := [{ kind := .duty, who := "Class I carriers", what := "provide date and time of original estimated arrival", quote := "Original estimated arrival of each car, as" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1333.4», "d/2", some 10⟩, rules := [{ kind := .duty, who := "Class I carriers", what := "provide date and time of last interchange receipt", cond := ["applicable"], quote := "Receipt of each car at the last" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1333.4», "d/3", some 11⟩, rules := [{ kind := .duty, who := "Class I carriers", what := "provide date and time of actual placement", quote := "Actual placement of each car;" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1333.4», "d/4", some 12⟩, rules := [{ kind := .duty, who := "Class I carriers", what := "provide date and time of constructive placement", cond := ["applicable and different from actual placement"], quote := "Constructive placement of each car (if applicable" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1333.4», "d/5", some 13⟩, rules := [{ kind := .duty, who := "Class I carriers", what := "provide date and time of constructive placement notice", cond := ["applicable"], quote := "Notification of constructive placement to the shipper" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1333.4», "d/6", some 14⟩, rules := [{ kind := .duty, who := "Class I carriers", what := "provide date and time car ordered in", cond := ["applicable"], quote := "Each car ordered in (if applicable)" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1333.4», "d/7", some 15⟩, rules := [{ kind := .duty, who := "Class I carriers", what := "provide date and time of release of each car", quote := "release of each car; and" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1333.4», "e", some 16⟩, rules := [{ kind := .duty, who := "Class I carriers", what := "provide number of credits and debits per car", cond := ["applicable"], quote := "The number of credits and debits attributable" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s1333_5 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1333.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1333.5», "", none⟩, rules := [{ kind := .duty, who := "Class I carriers", what := "provide machine-readable access to information listed in section 1333.4", refs := [⟨UsLaw.Cfr.T49.«s1333.4», "", none⟩], quote := "Class I carriers shall provide machine-readable access" },
+        { kind := .definition, who := "machine-readable", what := "open format data easily processed by computer without human intervention", quote := "machine-readable' means data in an open" },
+        { kind := .definition, who := "open format", what := "format not limited to software program or re-use restrictions", quote := "An `open format' is a format that" }] }],
+    worded := [none] }
+
+noncomputable def c_s15_1 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s15.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s15.1», "a", some 0⟩, rules := [{ kind := .other, who := "DOT", what := "part 15 governs maintenance, safeguarding, and disclosure of DOT SSI", refs := [⟨UsLaw.Cfr.T49.«s15.5», "", none⟩], quote := "This part governs the maintenance, safeguarding," },
+        { kind := .exemption, who := "classified national security information", what := "part 15 does not apply", quote := "This part does not apply to" },
+        { kind := .effect, who := "critical infrastructure information", what := "section 214 of Homeland Security Act governs", quote := "receipt, maintenance, or disclosure of such" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.1», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary of DOT", what := "may delegate authority under this part within DOT", quote := "authority of the Secretary under this part" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s15_11 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s15.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s15.11», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.11», "a/1", some 1⟩, rules := [{ kind := .definition, who := "need to know", what := "person requires access to carry out transportation security activities", quote := "When the person requires access to specific" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.11», "a/2", some 2⟩, rules := [{ kind := .definition, who := "need to know", what := "person is in training for transportation security activities", quote := "When the person is in training to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.11», "a/3", some 3⟩, rules := [{ kind := .definition, who := "need to know", what := "necessary to supervise or manage transportation security activities", quote := "When the information is necessary for the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.11», "a/4", some 4⟩, rules := [{ kind := .definition, who := "need to know", what := "necessary to provide technical or legal advice to covered person", quote := "When the person needs the information to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.11», "a/5", some 5⟩, rules := [{ kind := .definition, who := "need to know", what := "necessary to represent covered person in judicial or administrative proceeding", quote := "When the person needs the information to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.11», "b/1", some 7⟩, rules := [{ kind := .effect, who := "Federal employee", what := "has need to know SSI if necessary for official duties", quote := "A Federal employee has a need to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.11», "b/2", some 8⟩, rules := [{ kind := .effect, who := "DHS or DOT contractor or grantee", what := "has need to know SSI if necessary to contract/grant performance", quote := "A person acting in the performance of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.11», "c", some 9⟩, rules := [{ kind := .power, who := "Secretary of DOT", what := "may condition SSI access on background check and safeguarding procedures", quote := "Secretary of DOT may make an individual's" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.11», "d", some 10⟩, rules := [{ kind := .power, who := "DHS or DOT", what := "may limit need to know to specific persons or classes", quote := "DHS or DOT may make a finding" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s15_13 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s15.13»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s15.13», "a", some 0⟩, rules := [{ kind := .duty, who := "covered person", what := "must mark paper records on covers, title page, and pages", refs := [⟨UsLaw.Cfr.T49.«s15.13», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s15.13», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s15.13», "a/3", some 3⟩], quote := "In the case of paper records containing" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.13», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.13», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.13», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.13», "b", some 4⟩, rules := [{ kind := .effect, who := "protective marking", what := "is SENSITIVE SECURITY INFORMATION", quote := "protective marking is: SENSITIVE SECURITY INFORMATION." }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.13», "c", some 5⟩, rules := [{ kind := .effect, who := "distribution limitation statement", what := "is text set forth in paragraph (c)", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "The distribution limitation statement is: WARNING: This" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.13», "d", some 6⟩, rules := [{ kind := .duty, who := "covered person", what := "must clearly mark non-paper records with protective marking and statement", quote := "covered person must clearly and conspicuously mark" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s15_15 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s15.15»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s15.15», "a", some 0⟩, rules := [{ kind := .prohibition, who := "DOT", what := "not release SSI records to persons without need", exc := ["otherwise provided in this section"], refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩, ⟨UsLaw.Usc.T5.«s552a», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.15», "b", some 1⟩, rules := [{ kind := .permission, who := "DOT", what := "disclose record with SSI redacted under FOIA or Privacy Act", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩, ⟨UsLaw.Usc.T5.«s552a», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.15», "c", some 2⟩, rules := [{ kind := .permission, who := "DOT", what := "disclose SSI to congressional committees or Comptroller General", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.15», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.15», "e", some 6⟩, rules := [{ kind := .power, who := "Secretary of DOT", what := "authorize conditional disclosure of SSI upon written determination", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.15», "f", some 7⟩, rules := [{ kind := .effect, who := "individual receiving SSI", what := "becomes covered person under § 15.7", refs := [⟨UsLaw.Cfr.T49.«s15.7», "", none⟩, ⟨UsLaw.Cfr.T49.«s15.15», "d", some 3⟩, ⟨UsLaw.Cfr.T49.«s15.15», "e", some 6⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.15», "g", some 8⟩, rules := [{ kind := .effect, who := "DOT", what := "disclosure of SSI is not public release under FOIA", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩, ⟨UsLaw.Cfr.T49.«s15.15», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s15.15», "c", some 2⟩, ⟨UsLaw.Cfr.T49.«s15.15», "d", some 3⟩, ⟨UsLaw.Cfr.T49.«s15.15», "e", some 6⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.15», "h", some 9⟩, rules := [{ kind := .effect, who := "SSI designated as critical infrastructure information", what := "governed solely by section 214 and implementing regulations", refs := [⟨UsLaw.Usc.T6.«s133», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.15», "d/1", some 4⟩, rules := [{ kind := .power, who := "Secretary of DOT", what := "provide SSI to person in administrative enforcement proceeding", quote := "\"may provide SSI to a person in the context\"" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.15», "d/2", some 5⟩, rules := [{ kind := .power, who := "Secretary of DOT", what := "require background check prior to providing SSI", refs := [⟨UsLaw.Cfr.T49.«s15.15», "d/1", some 4⟩], quote := "\"may require the individual or, in the case\"" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s15_17 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s15.17»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s15.17», "", none⟩, rules := [{ kind := .penalty, who := "violator of part", what := "subject to civil penalty, personnel action, or corrective order", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s15_19 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s15.19»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s15.19», "a", some 0⟩, rules := [{ kind := .duty, who := "DOT", what := "destroy SSI when no longer needed", refs := [⟨UsLaw.Usc.T5.«s105», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.19», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.19», "b/1", some 2⟩, rules := [{ kind := .duty, who := "covered person", what := "destroy SSI completely when no longer needed", quote := "\"must destroy SSI completely to preclude recognition\"" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.19», "b/2", some 3⟩, rules := [{ kind := .exemption, who := "State or local government agency", what := "need not destroy information required to preserve under law", refs := [⟨UsLaw.Cfr.T49.«s15.19», "b/1", some 2⟩], quote := "\"does not require a State or local government\"" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s15_3 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s15.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s15.3», "", none⟩, rules := [{ kind := .definition, who := "Administrator", what := "Under Secretary of Transportation for Security or designee", refs := [⟨UsLaw.Usc.T49.«s114», "b", some 1⟩], quote := "Administrator means the Under Secretary of" },
+        { kind := .definition, who := "Coast Guard", what := "United States Coast Guard", quote := "Coast Guard means the United States" },
+        { kind := .definition, who := "Covered person", what := "person described in § 15.7, including applicants and trainees", refs := [⟨UsLaw.Cfr.T49.«s15.7», "", none⟩], quote := "Covered person means any organization, entity," },
+        { kind := .definition, who := "DHS", what := "Department of Homeland Security and any component", quote := "DHS means the Department of Homeland" },
+        { kind := .definition, who := "DOT", what := "Department of Transportation and any operating administration", quote := "DOT means the Department of Transportation" },
+        { kind := .definition, who := "Federal Flight Deck Officer", what := "pilot participating in program under 49 U.S.C. 44921", refs := [⟨UsLaw.Usc.T49.«s44921», "", none⟩], quote := "Federal Flight Deck Officer means a pilot" },
+        { kind := .definition, who := "Maritime facility", what := "facility defined in 33 CFR part 101", quote := "Maritime facility means any facility as" },
+        { kind := .definition, who := "Record", what := "means preserving information, including drafts or changes", quote := "Record includes any means by which" },
+        { kind := .definition, who := "Security contingency plan", what := "plan detailing response procedures to transportation security incident", quote := "Security contingency plan means a plan" },
+        { kind := .definition, who := "Security program", what := "program, plan, or amendments for designated transportation security", quote := "Security program means a program or plan" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.3», "1", some 0⟩, rules := [{ kind := .definition, who := "Security program", what := "covers airport, aircraft, or aviation cargo operation", quote := "An airport, aircraft, or aviation cargo" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.3», "2", some 1⟩, rules := [{ kind := .definition, who := "Security program", what := "covers maritime facility, vessel, or port area", quote := "A maritime facility, vessel, or port" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.3», "3", some 2⟩, rules := [{ kind := .definition, who := "Security program", what := "covers transportation automated system or network", quote := "A transportation-related automated system or network" },
+        { kind := .definition, who := "Security screening", what := "evaluating person or property for threat to security", quote := "Security screening means evaluating a person" },
+        { kind := .definition, who := "SSI", what := "sensitive security information as described in § 15.5", refs := [⟨UsLaw.Cfr.T49.«s15.5», "", none⟩], quote := "SSI means sensitive security information, as" },
+        { kind := .definition, who := "Threat image projection system", what := "evaluation tool presenting fictional threat images to operators", quote := "Threat image projection system means an evaluation" },
+        { kind := .definition, who := "TSA", what := "Transportation Security Administration", quote := "TSA means the Transportation Security Administration." },
+        { kind := .definition, who := "Vulnerability assessment", what := "review examining transportation asset vulnerability to unlawful interference", quote := "Vulnerability assessment means any review, audit," }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s15_5 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s15.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s15.5», "a", some 0⟩, rules := [{ kind := .definition, who := "SSI", what := "information developed in security activities meeting invasion, secrets, safety criteria", quote := "SSI is information obtained or developed in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.5», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.5», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.5», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.5», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.5», "b/1", some 5⟩, rules := [{ kind := .definition, who := "SSI", what := "DOT or DHS security programs and contingency plans", exc := ["provided otherwise in writing by Secretary"], quote := "Any security program or security contingency plan" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.5», "b/1/i", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.5», "b/1/ii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.5», "b/1/iii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.5», "b/1/iv", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.5», "b/2", some 10⟩, rules := [{ kind := .definition, who := "SSI", what := "Security Directive or order issued by TSA or Coast Guard", exc := ["provided otherwise in writing by Secretary"], refs := [⟨UsLaw.Cfr.T49.«s1542.303», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.305», "", none⟩], quote := "Any Security Directive or order" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.5», "b/2/i", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.5», "b/2/ii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.5», "b/2/iii", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.5», "b/3", some 14⟩, rules := [{ kind := .definition, who := "SSI", what := "notice issued by DHS or DOT regarding transportation threats", exc := ["provided otherwise in writing by Secretary"], refs := [⟨UsLaw.Cfr.T49.«s1542.303», "", none⟩, ⟨UsLaw.Cfr.T49.«s1544.305», "", none⟩], quote := "Any notice issued by DHS or DOT" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.5», "b/3/i", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.5», "b/3/ii", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.5», "b/4", some 17⟩, rules := [{ kind := .definition, who := "SSI", what := "performance specifications, test objects, or procedures for security equipment", exc := ["provided otherwise in writing by Secretary"], quote := "Any performance specification and any description of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.5», "b/4/i", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.5», "b/4/ii", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.5», "b/5", some 20⟩, rules := [{ kind := .definition, who := "SSI", what := "vulnerability assessment directed, held, funded, or approved by DOT or DHS", exc := ["provided otherwise in writing by Secretary"], quote := "Any vulnerability assessment directed, created, held," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.5», "b/6/i", some 22⟩, rules := [{ kind := .definition, who := "SSI", what := "details of transportation security inspection or investigation revealing vulnerability", exc := ["provided otherwise in writing by Secretary"], quote := "Details of any security inspection or investigation" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.5», "b/6/ii", some 23⟩, rules := [{ kind := .definition, who := "SSI", what := "TSA inspection information within 12 months of release", exc := ["provided otherwise in writing by Secretary"], quote := "this includes the following information as to" },
+        { kind := .duty, who := "TSA", what := "must release certain inspection information after 12-month period", when := "after relevant 12-month period", quote := "Such information will be released after the" },
+        { kind := .prohibition, who := "TSA", what := "must not release specific gate or airport location", quote := "TSA will not release the specific gate" },
+        { kind := .permission, who := "TSA", what := "may release violation summaries within 12 months of release", when := "within 12 months of date", quote := "TSA may release summaries of an aircraft" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.5», "b/7", some 24⟩, rules := [{ kind := .definition, who := "SSI", what := "transportation threat information held by Federal government", exc := ["provided otherwise in writing by Secretary"], quote := "Any information held by the Federal government" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.5», "b/8", some 25⟩, rules := [{ kind := .definition, who := "SSI", what := "specific operational and technical aviation or maritime security measures", exc := ["provided otherwise in writing by Secretary"], quote := "Specific details of aviation or maritime transportation" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.5», "b/8/i", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.5», "b/8/ii", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.5», "b/8/iii", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.5», "b/9", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.5», "b/9/i", some 30⟩, rules := [{ kind := .definition, who := "SSI", what := "screening procedures for persons, baggage, stores, or cargo", exc := ["provided otherwise in writing by Secretary"], quote := "Any procedures, including selection criteria and any" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.5», "b/9/ii", some 31⟩, rules := [{ kind := .definition, who := "SSI", what := "information used by passenger or property screening system", exc := ["provided otherwise in writing by Secretary"], quote := "Information and sources of information used by" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.5», "b/9/iii", some 32⟩, rules := [{ kind := .definition, who := "SSI", what := "locations of screening methods or equipment determined by TSA", cond := ["determined by TSA to be SSI"], exc := ["provided otherwise in writing by Secretary"], quote := "Detailed information about the locations at which" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.5», "b/9/iv", some 33⟩, rules := [{ kind := .definition, who := "SSI", what := "security screener tests and scores", exc := ["provided otherwise in writing by Secretary"], quote := "Any security screener test and scores of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.5», "b/9/v", some 34⟩, rules := [{ kind := .definition, who := "SSI", what := "performance or testing data from security screening systems", exc := ["provided otherwise in writing by Secretary"], quote := "Performance or testing data from security equipment" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.5», "b/9/vi", some 35⟩, rules := [{ kind := .definition, who := "SSI", what := "electronic image shown on screening monitors", exc := ["provided otherwise in writing by Secretary"], quote := "Any electronic image shown on any screening" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.5», "b/10", some 36⟩, rules := [{ kind := .definition, who := "SSI", what := "records created or obtained for security training", exc := ["provided otherwise in writing by Secretary"], quote := "Records created or obtained for the purpose" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.5», "b/11/i", some 38⟩, rules := [{ kind := .definition, who := "SSI", what := "lists identifying persons with unescorted access or specific security positions", exc := ["provided otherwise in writing by Secretary"], quote := "Lists of the names or other identifying" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.5», "b/11/i/A", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.5», "b/11/i/B", some 40⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.5», "b/11/i/C", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.5», "b/11/i/D", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.5», "b/11/ii", some 43⟩, rules := [{ kind := .definition, who := "SSI", what := "identifying information of Federal Flight Deck Officer or applicant", exc := ["provided otherwise in writing by Secretary"], quote := "The name or other identifying information that" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.5», "b/12", some 44⟩, rules := [{ kind := .definition, who := "SSI", what := "list of critical aviation or maritime infrastructure assets", exc := ["provided otherwise in writing by Secretary"], quote := "Any list identifying systems or assets, whether" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.5», "b/12/i", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.5», "b/12/ii", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.5», "b/13", some 47⟩, rules := [{ kind := .definition, who := "SSI", what := "operational or administrative data systems security information", exc := ["provided otherwise in writing by Secretary"], quote := "Any information involving the security of operational" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.5», "b/14/i", some 49⟩, rules := [{ kind := .definition, who := "SSI", what := "proposals and negotiations for aviation or maritime security work", exc := ["provided otherwise in writing by Secretary"], quote := "Solicited or unsolicited proposals received by DHS" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.5», "b/14/ii", some 50⟩, rules := [{ kind := .definition, who := "SSI", what := "trade secrets obtained carrying out security responsibilities", exc := ["provided otherwise in writing by Secretary"], quote := "Trade secret information, including information required or" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.5», "b/14/iii", some 51⟩, rules := [{ kind := .definition, who := "SSI", what := "commercial or financial information obtained carrying out security responsibilities", cond := ["source does not customarily disclose publicly"], exc := ["provided otherwise in writing by Secretary"], quote := "Commercial or financial information, including information required" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.5», "b/15", some 52⟩, rules := [{ kind := .definition, who := "SSI", what := "research and development information for aviation or maritime security", exc := ["provided otherwise in writing by Secretary"], quote := "Information obtained or developed in the conduct" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.5», "b/16", some 53⟩, rules := [{ kind := .definition, who := "SSI", what := "information TSA or Secretary of DOT determines is SSI", refs := [⟨UsLaw.Usc.T49.«s114», "s", some 115⟩, ⟨UsLaw.Usc.T49.«s40119», "", none⟩], quote := "Any information not otherwise described in this" },
+        { kind := .power, who := "Secretary of DOT", what := "may designate requested information from Federal agencies as SSI", quote := "Secretary of DOT may designate as SSI" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.5», "c", some 54⟩, rules := [{ kind := .power, who := "Secretary of DOT", what := "may determine in writing that information is no longer SSI", refs := [⟨UsLaw.Cfr.T49.«s15.5», "b", some 4⟩, ⟨UsLaw.Cfr.T49.«s15.5», "a", some 0⟩], quote := "Secretary of DOT may determine in writing" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 49, some 50, some 51, some 52, some 53, some 54] }
+
+noncomputable def c_s15_7 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s15.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s15.7», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.7», "a", some 0⟩, rules := [{ kind := .definition, who := "Covered person", what := "airport operator and aircraft operator subject to Subchapter C", quote := "Each airport operator and aircraft operator subject" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.7», "b", some 1⟩, rules := [{ kind := .definition, who := "Covered person", what := "indirect air carrier defined in 49 CFR 1540.5", refs := [⟨UsLaw.Cfr.T49.«s1540.5», "", none⟩], quote := "Each indirect air carrier, as defined in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.7», "c", some 2⟩, rules := [{ kind := .definition, who := "Covered person", what := "owner, charterer, or operator of vessel requiring security plan", quote := "Each owner, charterer, or operator of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.7», "d", some 3⟩, rules := [{ kind := .definition, who := "Covered person", what := "owner or operator of maritime facility requiring security plan", refs := [⟨UsLaw.Usc.T46.«s70101», "", none⟩, ⟨UsLaw.Usc.T33.«s1221», "", none⟩], quote := "Each owner or operator of a maritime" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.7», "e", some 4⟩, rules := [{ kind := .definition, who := "Covered person", what := "person performing computer reservation or global distribution system function", quote := "Each person performing the function of a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.7», "f", some 5⟩, rules := [{ kind := .definition, who := "Covered person", what := "person participating in security committee under 46 U.S.C. 70112", refs := [⟨UsLaw.Usc.T46.«s70112», "", none⟩], quote := "Each person participating in a national or" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.7», "g", some 6⟩, rules := [{ kind := .definition, who := "Covered person", what := "industry trade association under NDA with DHS or DOT", quote := "Each industry trade association that represents covered" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.7», "h", some 7⟩, rules := [{ kind := .definition, who := "Covered person", what := "DHS and DOT", quote := "DHS and DOT." }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.7», "i", some 8⟩, rules := [{ kind := .definition, who := "Covered person", what := "person conducting approved aviation or maritime security R&D", quote := "Each person conducting research and development activities" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.7», "j", some 9⟩, rules := [{ kind := .definition, who := "Covered person", what := "person who has access to SSI under § 15.11", refs := [⟨UsLaw.Cfr.T49.«s15.11», "", none⟩], quote := "Each person who has access to SSI," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.7», "k", some 10⟩, rules := [{ kind := .definition, who := "Covered person", what := "person employed by, contracted to, or acting for covered person", quote := "Each person employed by, contracted to," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.7», "l", some 11⟩, rules := [{ kind := .definition, who := "Covered person", what := "person for which vulnerability assessment was prepared or directed", quote := "Each person for which a vulnerability assessment" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.7», "m", some 12⟩, rules := [{ kind := .definition, who := "Covered person", what := "person receiving SSI under § 1520.15(d) or (e)", refs := [⟨UsLaw.Cfr.T49.«s1520.15», "d", some 3⟩, ⟨UsLaw.Cfr.T49.«s1520.15», "e", some 6⟩], quote := "Each person receiving SSI under § 1520.15(d)" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s15_9 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s15.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s15.9», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.9», "a/1", some 1⟩, rules := [{ kind := .duty, who := "covered person", what := "must safeguard SSI from unauthorized disclosure and securely store", quote := "Take reasonable steps to safeguard SSI in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.9», "a/2", some 2⟩, rules := [{ kind := .duty, who := "covered person", what := "must disclose SSI only to covered persons with need to know", exc := ["authorized in writing by TSA, Coast Guard, or DOT"], quote := "Disclose, or otherwise provide access to," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.9», "a/3", some 3⟩, rules := [{ kind := .duty, who := "covered person", what := "must refer other persons' requests for SSI to TSA or DOT/DHS", quote := "Refer requests by other persons for SSI" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.9», "a/4", some 4⟩, rules := [{ kind := .duty, who := "covered person", what := "must mark SSI as specified in § 15.13", refs := [⟨UsLaw.Cfr.T49.«s15.13», "", none⟩], quote := "Mark SSI as specified in § 15.13." }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.9», "a/5", some 5⟩, rules := [{ kind := .duty, who := "covered person", what := "must dispose of SSI as specified in § 15.19", refs := [⟨UsLaw.Cfr.T49.«s15.19», "", none⟩], quote := "Dispose of SSI as specified in §" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.9», "b", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.9», "b/1", some 7⟩, rules := [{ kind := .duty, who := "covered person", what := "must mark received unmarked SSI record as specified in § 15.13", cond := ["receives SSI record not marked per § 1520.13"], refs := [⟨UsLaw.Cfr.T49.«s1520.13», "", none⟩, ⟨UsLaw.Cfr.T49.«s15.13», "", none⟩], quote := "Mark the record as specified in §" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.9», "b/2", some 8⟩, rules := [{ kind := .duty, who := "covered person", what := "must inform sender that record must be marked under § 15.13", cond := ["receives SSI record not marked per § 1520.13"], refs := [⟨UsLaw.Cfr.T49.«s1520.13», "", none⟩, ⟨UsLaw.Cfr.T49.«s15.13», "", none⟩], quote := "Inform the sender of the record that" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.9», "c", some 9⟩, rules := [{ kind := .duty, who := "covered person", what := "must promptly inform TSA or DOT/DHS of unauthorized release", when := "becomes aware of unauthorized release", quote := "When a covered person becomes aware that" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s15.9», "d", some 10⟩, rules := [{ kind := .duty, who := "covered person", what := "Federal employee must comply with section 214 disclosure restrictions", cond := ["info is SSI and critical infrastructure information"], quote := "any covered person who is a Federal" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s1500_1 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1500.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1500.1», "", none⟩, rules := [{ kind := .effect, who := "chapter XII, subchapter A, and part 1500", what := "apply to all matters regulated by TSA", quote := "This chapter, this subchapter, and this part" }] }],
+    worded := [none] }
+
+noncomputable def c_s1500_3 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1500.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1500.3», "", none⟩, rules := [{ kind := .definition, who := "Administrator", what := "Assistant Secretary for Homeland Security, TSA, or designee", refs := [⟨UsLaw.Usc.T49.«s114», "b", some 1⟩], quote := "" },
+        { kind := .definition, who := "Alien", what := "alien defined in 8 U.S.C. 1101(a)(3)", refs := [⟨UsLaw.Usc.T8.«s1101», "a/3", some 3⟩], quote := "" },
+        { kind := .definition, who := "Authorized representative", what := "non-employee authorized to act on regulated person's behalf", quote := "" },
+        { kind := .definition, who := "Bus", what := "motor vehicles used to provide passenger transportation", quote := "" },
+        { kind := .definition, who := "Bus transit system", what := "public transportation system providing frequent service between bus stops", quote := "" },
+        { kind := .definition, who := "Citizen of the United States or U.S. Citizen", what := "person who is United States citizen by law", refs := [⟨UsLaw.Usc.T8.«s1401», "", none⟩], quote := "" },
+        { kind := .definition, who := "Commuter bus system", what := "system providing passenger service primarily during peak periods", quote := "" },
+        { kind := .definition, who := "Commuter passenger train service", what := "commuter train defined in 49 CFR 238.5", refs := [⟨UsLaw.Cfr.T49.«s238.5», "", none⟩], quote := "" },
+        { kind := .definition, who := "Day", what := "calendar day, unless called business day", quote := "" },
+        { kind := .definition, who := "DHS", what := "Department of Homeland Security and any component", quote := "" },
+        { kind := .definition, who := "DOT", what := "Department of Transportation and any operating administration", quote := "" },
+        { kind := .definition, who := "Fixed-route service", what := "transportation by private entities operated along prescribed route", quote := "" },
+        { kind := .definition, who := "General railroad system of transportation", what := "standard gauge track network defined in part 209", quote := "" },
+        { kind := .definition, who := "Hazardous material", what := "hazardous material defined in 49 CFR 171.8", refs := [⟨UsLaw.Cfr.T49.«s171.8», "", none⟩], quote := "" },
+        { kind := .definition, who := "Heavy rail transit", what := "service by self-propelled electric railcars typically drawing third-rail power", quote := "" },
+        { kind := .definition, who := "Host railroad", what := "railroad with effective control over track segment", quote := "" },
+        { kind := .definition, who := "Improvised explosive device (IED)", what := "device fabricated in improvised manner incorporating explosives or chemicals", quote := "" },
+        { kind := .definition, who := "Intercity passenger train service", what := "long-distance or short-distance intercity passenger train", refs := [⟨UsLaw.Cfr.T49.«s238.5», "", none⟩], quote := "" },
+        { kind := .definition, who := "Lawful permanent resident", what := "person lawfully admitted for permanent residence", refs := [⟨UsLaw.Usc.T8.«s1101», "a/20", some 123⟩], quote := "" },
+        { kind := .definition, who := "Light rail transit", what := "service by self-propelled electric railcars drawing overhead-wire power", quote := "" },
+        { kind := .definition, who := "Motor vehicle", what := "mechanical vehicle used on highways for transport", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1500.3», "1", some 0⟩, rules := [{ kind := .definition, who := "National of the United States or U.S. national", what := "citizen of the United States", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1500.3», "2", some 1⟩, rules := [{ kind := .definition, who := "National of the United States or U.S. national", what := "non-citizen owing permanent allegiance to United States", refs := [⟨UsLaw.Usc.T8.«s1101», "a/22", some 125⟩], quote := "" },
+        { kind := .definition, who := "Over-the-Road Bus (OTRB)", what := "bus with elevated passenger deck over baggage compartment", quote := "" },
+        { kind := .definition, who := "Owner/operator", what := "person owning or maintaining operational control over infrastructure asset", refs := [⟨UsLaw.Cfr.T33.«s101.105», "", none⟩, ⟨UsLaw.Cfr.T49.«s1552.1», "b", some 1⟩], quote := "" },
+        { kind := .definition, who := "Passenger rail car", what := "rail rolling equipment intended for general public transportation", quote := "" },
+        { kind := .definition, who := "Passenger railroad carrier", what := "railroad carrier transporting persons in intercity or commuter service", quote := "" },
+        { kind := .definition, who := "Passenger train", what := "train transporting or available to transport general public", quote := "" },
+        { kind := .definition, who := "Person", what := "individual, entity, or governmental authority, including representative", quote := "" },
+        { kind := .definition, who := "Private rail car", what := "rail rolling equipment used only for excursion, recreation, or privacy", quote := "" },
+        { kind := .definition, who := "Public transportation", what := "transportation provided to general public by public transportation agency", refs := [⟨UsLaw.Usc.T49.«s20102», "1", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1500.3», "3", some 2⟩, rules := [{ kind := .definition, who := "Public transportation", what := "automated guideway, cable car, inclined plane, funicular, monorail", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1500.3», "4", some 3⟩, rules := [{ kind := .definition, who := "Public transportation", what := "bus transit or commuter bus service", quote := "" },
+        { kind := .definition, who := "Public transportation agency", what := "publicly-owned or operated provider of regular public transportation", quote := "" },
+        { kind := .definition, who := "Rail hazardous materials receiver", what := "owner/operator of fixed-site facility receiving security-sensitive materials", refs := [⟨UsLaw.Cfr.T49.«s1580.3», "", none⟩], quote := "" },
+        { kind := .definition, who := "Rail hazardous materials shipper", what := "owner/operator of fixed-site facility shipping security-sensitive materials", refs := [⟨UsLaw.Cfr.T49.«s1580.3», "", none⟩, ⟨UsLaw.Cfr.T49.«s171.8», "", none⟩], quote := "" },
+        { kind := .definition, who := "Rail secure area", what := "secure location identified for hazardous materials transportation functions", quote := "" },
+        { kind := .definition, who := "Rail transit facility", what := "rail transit stations, terminals, maintenance, and operations locations", quote := "" },
+        { kind := .definition, who := "Rail transit system or “Rail Fixed Guideway System”", what := "light, heavy, or rapid rail system not on general railroad", quote := "" },
+        { kind := .definition, who := "Railroad carrier", what := "owner/operator providing railroad transportation", quote := "" },
+        { kind := .definition, who := "Railroad transportation", what := "non-highway ground transportation running on rails or guideways", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1500.3», "4/i", some 4⟩, rules := [{ kind := .definition, who := "Railroad transportation", what := "commuter or other short-haul rail passenger service", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1500.3», "4/ii", some 5⟩, rules := [{ kind := .definition, who := "Railroad transportation", what := "high speed ground transportation systems connecting metropolitan areas", quote := "" },
+        { kind := .definition, who := "Record", what := "any means by which information is preserved", quote := "" },
+        { kind := .definition, who := "Sensitive security information (SSI)", what := "information described in and managed under 49 CFR 1520", quote := "" },
+        { kind := .definition, who := "State", what := "State of the United States and District of Columbia", quote := "" },
+        { kind := .definition, who := "Tourist, scenic, historic, or excursion operation", what := "operation carrying passengers without conveyance being principal purpose", quote := "" },
+        { kind := .definition, who := "Transit", what := "mass transportation providing regular and continuing transportation to public", quote := "" },
+        { kind := .definition, who := "Transportation or transport", what := "movement of property or people, including incidental operations", quote := "" },
+        { kind := .definition, who := "Transportation facility", what := "location where cargo/equipment stored, transferred, or operated", quote := "" },
+        { kind := .definition, who := "Transportation security equipment and systems", what := "items used to detect, deter, prevent, or respond to threats", quote := "" },
+        { kind := .definition, who := "Transportation Security Regulations (TSR)", what := "regulations issued by TSA in 49 CFR chapter XII", quote := "" },
+        { kind := .definition, who := "Transportation Security-Sensitive Material (TSSM)", what := "hazardous materials identified in 49 CFR 172.800(b)", refs := [⟨UsLaw.Cfr.T49.«s172.800», "b", some 1⟩], quote := "" },
+        { kind := .definition, who := "TSA", what := "Transportation Security Administration", quote := "" },
+        { kind := .definition, who := "United States", what := "States, District of Columbia, territories, possessions, waters, and airspace", quote := "" },
+        { kind := .definition, who := "Vulnerability assessment", what := "review or examination of transportation system security", quote := "" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s1500_5 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1500.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1500.5», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1500.5», "a/1", some 1⟩, rules := [{ kind := .effect, who := "words importing the singular", what := "include the plural", exc := ["context requires otherwise"], scope := "this chapter", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1500.5», "a/2", some 2⟩, rules := [{ kind := .effect, who := "words importing the plural", what := "include the singular", exc := ["context requires otherwise"], scope := "this chapter", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1500.5», "a/3", some 3⟩, rules := [{ kind := .effect, who := "words importing the masculine sex", what := "include the feminine", exc := ["context requires otherwise"], scope := "this chapter", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1500.5», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1500.5», "b/1", some 5⟩, rules := [{ kind := .effect, who := "“Must”", what := "used in an imperative sense", scope := "this chapter", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1500.5», "b/2", some 6⟩, rules := [{ kind := .effect, who := "“May”", what := "used in a permissive sense", scope := "this chapter", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1500.5», "b/3", some 7⟩, rules := [{ kind := .effect, who := "“Includes”", what := "means includes but is not limited to", scope := "this chapter", quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s1502_1 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1502.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1502.1», "a", some 0⟩, rules := [{ kind := .duty, who := "Administrator", what := "oversee planning, direction, and control of TSA and transportation security", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1502.1», "b", some 1⟩, rules := [{ kind := .establishment, who := "Deputy Administrator", what := "first assistant to Administrator under Vacancies Reform Act", quote := "" },
+        { kind := .duty, who := "Deputy Administrator", what := "serve as Acting Administrator", cond := ["Administrator dies, resigns, or is unable"], quote := "" },
+        { kind := .duty, who := "officials designated by TSA's succession order", what := "serve as Acting Deputy Administrator and perform Administrator duties", cond := ["Administrator and Deputy Administrator are absent/disabled"], quote := "" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s1503_1 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1503.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.1», "", none⟩, rules := [{ kind := .purpose, who := "TSA", what := "provide information on investigative and enforcement procedures", scope := "/us/cfr/t49/pt1503", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s1503_101 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1503.101»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.101», "a", some 0⟩, rules := [{ kind := .effect, who := "investigative and enforcement procedures", what := "apply to violations of TSA requirements", scope := "/us/cfr/t49/pt1503", refs := [⟨UsLaw.Cfr.T49.«s1503.101», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.101», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.101», "b/1", some 2⟩, rules := [{ kind := .definition, who := "TSA requirements", what := "title 49 U.S.C. provisions administered by Administrator", scope := "/us/cfr/t49/pt1503", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.101», "b/2", some 3⟩, rules := [{ kind := .definition, who := "TSA requirements", what := "46 U.S.C. chapter 701 and regulations/orders thereunder", scope := "/us/cfr/t49/pt1503", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.101», "b/3", some 4⟩, rules := [{ kind := .definition, who := "TSA requirements", what := "uncodified provisions of Public Law 110-53 administered by Administrator", scope := "/us/cfr/t49/pt1503", quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s1503_103 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1503.103»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.103», "", none⟩, rules := [{ kind := .definition, who := "Administrative law judge or ALJ", what := "ALJ appointed pursuant to 5 U.S.C. 3105", refs := [⟨UsLaw.Usc.T5.«s3105», "", none⟩], quote := "" },
+        { kind := .definition, who := "Agency attorney", what := "Deputy Chief Counsel for Enforcement or designated attorney", exc := ["attorney advises decision maker or is supervised by advisor"], refs := [⟨UsLaw.Cfr.T49.«s1503.103», "1", some 0⟩, ⟨UsLaw.Cfr.T49.«s1503.103», "2", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.103», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.103», "2", some 1⟩, rules := [{ kind := .definition, who := "Attorney", what := "person eligible and in good standing to practice law", quote := "" },
+        { kind := .definition, who := "Enforcement Investigative Report or EIR", what := "written report detailing results of inspection or investigation", quote := "" },
+        { kind := .definition, who := "Mail", what := "regular First Class, certified, or registered U.S. mail", quote := "" },
+        { kind := .definition, who := "Party", what := "respondent or TSA", quote := "" },
+        { kind := .definition, who := "Personal delivery", what := "hand-delivery or messenger service, excluding Government interoffice mail", quote := "" },
+        { kind := .definition, who := "Pleading", what := "complaint, answer, motion, amendment, or written submission to ALJ", quote := "" },
+        { kind := .definition, who := "Properly addressed", what := "document showing address in agency records or obtained reasonably", quote := "" },
+        { kind := .definition, who := "Respondent", what := "person named in penalty notice, order, or complaint", quote := "" },
+        { kind := .definition, who := "TSA decision maker", what := "Administrator on appeal or authorized delegatee in penalty action", quote := "" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s1503_201 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1503.201»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.201», "a", some 0⟩, rules := [{ kind := .other, who := "Any person", what := "report violation of TSA requirement to TSA office", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.201», "b", some 1⟩, rules := [{ kind := .duty, who := "TSA", what := "review violation reports to determine appropriate response", quote := "" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s1503_203 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1503.203»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.203», "a", some 0⟩, rules := [{ kind := .power, who := "Administrator", what := "conduct investigations, hold hearings, issue subpoenas, and take depositions", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.203», "b", some 1⟩, rules := [{ kind := .power, who := "agency's various offices", what := "exercise Administrator's routine investigative authority within their areas", quote := "" },
+        { kind := .power, who := "designated officials", what := "exercise Administrator's compulsory process authority", refs := [⟨UsLaw.Usc.T49.«s46104», "", none⟩], quote := "" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s1503_205 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1503.205»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.205», "", none⟩, rules := [{ kind := .permission, who := "Administrator", what := "use required records, documents, and reports in investigations", quote := "" },
+        { kind := .permission, who := "Administrator", what := "use required records, documents, and reports in legal proceedings", exc := ["use specifically limited or prohibited by imposing section"], quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s1503_207 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1503.207»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.207», "a", some 0⟩, rules := [{ kind := .duty, who := "person subject to this chapter", what := "allow TSA and authorized DHS officials to inspect and copy", quote := "must allow TSA and other authorized" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.207», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.207», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.207», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.207», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.207», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.207», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.207», "a/7", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.207», "a/8", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.207», "b", some 9⟩, rules := [{ kind := .duty, who := "person subject to this chapter", what := "provide evidence of compliance including copies of records", quote := "must provide evidence of compliance with" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.207», "c", some 10⟩, rules := [{ kind := .permission, who := "TSA and authorized DHS officials", what := "enter and be present within covered areas without access media", quote := "may enter, without advance notice, and" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.207», "d", some 11⟩, rules := [{ kind := .duty, who := "TSA inspectors and authorized DHS officials", what := "present credentials for examination on request", quote := "will, on request, present their credentials" },
+        { kind := .prohibition, who := "any person", what := "photocopy or otherwise reproduce credentials", quote := "credentials may not be photocopied or" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s1503_3 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1503.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.3», "", none⟩, rules := [{ kind := .purpose, who := "persons", what := "obtain receipt for reporting security problems and vulnerabilities", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.3», "a", some 0⟩, rules := [{ kind := .right, who := "Any person", what := "receive receipt for reporting security problem to TSA", cond := ["provides valid contact info and reports via designated channels"], refs := [⟨UsLaw.Cfr.T49.«s1503.3», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s1503.3», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s1503.3», "a/3", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.3», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.3», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.3», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.3», "b", some 4⟩, rules := [{ kind := .procedure, who := "TSA", what := "issue receipts by mail, email, or call identifier", quote := "" },
+        { kind := .procedure, who := "person who made report", what := "contact TSA HQ with call identifier to obtain paper copy", cond := ["report provided by phone"], refs := [⟨UsLaw.Cfr.T49.«s1503.3», "a/1", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.3», "c", some 5⟩, rules := [{ kind := .duty, who := "TSA", what := "review report and take appropriate steps to address problems", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.3», "d", some 6⟩, rules := [{ kind := .effect, who := "any person", what := "not relieved of separate reporting obligations under law", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.3», "e", some 7⟩, rules := [{ kind := .other, who := "person", what := "report emergency concerns to local operators and waste/fraud to DHS IG", quote := "" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s1503_301 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1503.301»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.301», "a", some 0⟩, rules := [{ kind := .permission, who := "appropriate TSA official", what := "take administrative action in disposition of the case", cond := ["violation does not require civil penalty"], quote := "may take administrative action in disposition" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.301», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.301», "b/1", some 2⟩, rules := [{ kind := .permission, who := "appropriate TSA official", what := "issue Warning Notice to alleged violator", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.301», "b/2", some 3⟩, rules := [{ kind := .permission, who := "appropriate TSA official", what := "issue Letter of Correction to alleged violator", quote := "" },
+        { kind := .permission, who := "TSA", what := "take legal enforcement action", cond := ["agreed corrective action not fully completed"], quote := "legal enforcement action may be taken" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.301», "c", some 4⟩, rules := [{ kind := .prohibition, who := "any person", what := "appeal issuance of Warning Notice or Letter of Correction", quote := "is not subject to appeal under" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.301», "d", some 5⟩, rules := [{ kind := .duty, who := "appropriate TSA official", what := "seek correction through written Notice of Noncompliance", cond := ["public transportation agency violates TSA requirement"], quote := "will seek correction of the violation" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.301», "e", some 6⟩, rules := [{ kind := .prohibition, who := "TSA", what := "take legal enforcement action against public transportation agency", exc := ["provided notice and agency fails to correct"], refs := [⟨UsLaw.Cfr.T49.«s1503.301», "d", some 5⟩], quote := "TSA will not take legal enforcement" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.301», "f", some 7⟩, rules := [{ kind := .prohibition, who := "TSA", what := "initiate civil enforcement action for grant requirement violations", quote := "TSA will not initiate civil enforcement" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s1503_401 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1503.401»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.401», "a", some 0⟩, rules := [{ kind := .power, who := "TSA", what := "assess civil penalties not exceeding prescribed amounts", quote := "TSA may assess civil penalties not" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.401», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.401», "b/1", some 2⟩, rules := [{ kind := .power, who := "TSA", what := "impose civil penalty on individual or small business", cond := ["violation on or before November 2, 2015"], amt := "$10000 per violation, $50000 max", refs := [⟨UsLaw.Usc.T15.«s632», "", none⟩], quote := "$10,000 per violation, up to" },
+        { kind := .power, who := "TSA", what := "impose civil penalty on individual or small business", cond := ["violation occurred after November 2, 2015"], amt := "$14602 per violation, $73011 max", refs := [⟨UsLaw.Usc.T15.«s632», "", none⟩], quote := "$14,602 per violation, up to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.401», "b/2", some 3⟩, rules := [{ kind := .power, who := "TSA", what := "impose civil penalty on any other person", cond := ["violation on or before November 2, 2015"], amt := "$10000 per violation, $400000 max", quote := "$10,000 per violation, up to a total of $400,000" },
+        { kind := .power, who := "TSA", what := "impose civil penalty on any other person", cond := ["violation occurred after November 2, 2015"], amt := "$14602 per violation, $584078 max", quote := "$14,602 per violation, up to a total of $584,078" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.401», "c/1", some 5⟩, rules := [{ kind := .power, who := "TSA", what := "impose civil penalty for aviation violation", when := "after May 16, 2024", amt := "$17062 per violation, $100000 max", refs := [⟨UsLaw.Usc.T15.«s632», "", none⟩], quote := "$17,062 per violation, up to a total of $100,000" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.401», "c/2", some 6⟩, rules := [{ kind := .power, who := "TSA", what := "impose civil penalty for aviation violation", when := "after May 16, 2024", amt := "$17062 per violation, $1200000 max", quote := "$17,062 per violation, up to a total of $1,200,000" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.401», "c/3", some 7⟩, rules := [{ kind := .power, who := "TSA", what := "impose civil penalty for aviation violation", when := "after May 16, 2024", amt := "$42657 per violation, $1200000 max", quote := "$42,657 per violation, up to a total of $1,200,000" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7] }
+
+noncomputable def c_s1503_403 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1503.403»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.403», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.403», "a", some 0⟩, rules := [{ kind := .power, who := "Chief Counsel and Deputy Chief Counsel for Enforcement", what := "initiate and assess civil penalties", refs := [⟨UsLaw.Usc.T49.«s114», "", none⟩, ⟨UsLaw.Usc.T49.«s46301», "", none⟩], quote := "initiate and assess civil penalties under" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.403», "b", some 1⟩, rules := [{ kind := .power, who := "Chief Counsel and Deputy Chief Counsel for Enforcement", what := "compromise civil penalties initiated under this subpart", quote := "compromise civil penalties initiated under this" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.403», "c", some 2⟩, rules := [{ kind := .power, who := "Chief Counsel and Deputy Chief Counsel for Enforcement", what := "refer cases to Attorney General for collection", quote := "refer cases to the Attorney General" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s1503_405 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1503.405»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.405», "", none⟩, rules := [{ kind := .power, who := "Chief Counsel or Deputy Chief Counsel for Enforcement", what := "request Attorney General bring action in district court", cond := ["person engaged or about to engage"], refs := [⟨UsLaw.Usc.T49.«s114», "", none⟩, ⟨UsLaw.Usc.T49.«s46107», "", none⟩], quote := "may request the Attorney General of" }] }],
+    worded := [none] }
+
+noncomputable def c_s1503_407 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1503.407»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.407», "", none⟩, rules := [{ kind := .duty, who := "agency official", what := "send copy of report to military authority", cond := ["military personnel or DOD civilian violated"], refs := [⟨UsLaw.Usc.T10.«s801», "", none⟩], quote := "will send a copy of the" }] }],
+    worded := [none] }
+
+noncomputable def c_s1503_409 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1503.409»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.409», "a", some 0⟩, rules := [{ kind := .other, who := "this section", what := "govern service of documents under this part", quote := "This section governs service of documents" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.409», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.409», "b/1", some 2⟩, rules := [{ kind := .permission, who := "person", what := "serve documents by personal delivery", quote := "personal delivery;" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.409», "b/2", some 3⟩, rules := [{ kind := .permission, who := "person", what := "serve documents by mail", quote := "Mail, or" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.409», "b/3", some 4⟩, rules := [{ kind := .permission, who := "person", what := "serve documents by email or fax", cond := ["consented to in writing"], exc := ["credible information attempted service failed"], quote := "Electronic mail or facsimile transmission, if" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.409», "c", some 5⟩, rules := [{ kind := .duty, who := "party serving pleading by email or fax", what := "file copy of consent with Enforcement Docket Clerk", when := "during hearing proceedings", quote := "must file with the Enforcement Docket" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.409», "d", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.409», "d/1", some 7⟩, rules := [{ kind := .effect, who := "date of service", what := "date of personal delivery", cond := ["served by personal delivery"], quote := "The date of personal delivery." }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.409», "d/2", some 8⟩, rules := [{ kind := .effect, who := "date of service", what := "mailing date on certificate, postmark, or other evidence", cond := ["mailed"], quote := "If mailed, the mailing date stated" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.409», "d/3", some 9⟩, rules := [{ kind := .effect, who := "date of service", what := "date of transmission", cond := ["sent by email or fax"], quote := "If sent by electronic mail or" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.409», "e", some 10⟩, rules := [{ kind := .effect, who := "returned, unclaimed, or refused document", what := "deemed served in accordance with this part", cond := ["properly addressed and sent under this part"], quote := "is deemed to have been served" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.409», "f", some 11⟩, rules := [{ kind := .effect, who := "receipt acknowledgement", what := "presumption of service", cond := ["person customarily receives mail at location"], quote := "will be a presumption of service" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.409», "g", some 12⟩, rules := [{ kind := .effect, who := "prescribed period after service by mail", what := "add 5 days to prescribed period", cond := ["party has right or duty to act"], quote := "5 days will be added to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.409», "h", some 13⟩, rules := [{ kind := .duty, who := "person filing with Enforcement Docket", what := "serve copy on each party and ALJ", quote := "must serve a copy of any" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.409», "i", some 14⟩, rules := [{ kind := .duty, who := "party tendering document for filing", what := "attach certificate of service to document", quote := "Each party must attach a certificate" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.409», "j", some 15⟩, rules := [{ kind := .duty, who := "ALJ", what := "serve copy of each issued document on each party", quote := "The ALJ must serve a copy" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s1503_411 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1503.411»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.411», "a", some 0⟩, rules := [{ kind := .other, who := "this section", what := "apply to time prescribed by part or ALJ", quote := "applies to any period of time" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.411», "b", some 1⟩, rules := [{ kind := .procedure, who := "computation of time", what := "exclude date of triggering act, event, or default", quote := "is not included in a computation" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.411», "c", some 2⟩, rules := [{ kind := .procedure, who := "computation of time", what := "include last day unless weekend, holiday, or docket closed", quote := "last day of a time period" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s1503_413 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1503.413»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.413», "a", some 0⟩, rules := [{ kind := .power, who := "TSA", what := "initiate civil penalty action by serving notice", quote := "TSA may initiate a civil penalty" },
+        { kind := .duty, who := "TSA", what := "serve notice on individual, president, or designated representative", quote := "TSA will serve the Notice of" },
+        { kind := .permission, who := "corporation or company", what := "designate in writing person to receive subsequent service", quote := "may designate in writing to TSA" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.413», "b", some 1⟩, rules := [{ kind := .procedure, who := "Notice of Proposed Civil Penalty", what := "contain facts, law violated, penalty amount, and certificate", quote := "Notice of Proposed Civil Penalty contains" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.413», "c", some 2⟩, rules := [{ kind := .permission, who := "person charged", what := "select one response option", when := "within 30 days after receipt", quote := "may take one, and only one," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.413», "c/1", some 3⟩, rules := [{ kind := .permission, who := "person charged", what := "pay proposed civil penalty by check, money order, or online", quote := "Submit a certified check or money" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.413», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.413», "c/2/i", some 5⟩, rules := [{ kind := .permission, who := "person charged", what := "request issuance of Order Assessing Civil Penalty", quote := "A written request that TSA issue" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.413», "c/2/ii", some 6⟩, rules := [{ kind := .permission, who := "person charged", what := "submit written information demonstrating no violation or penalty unwarranted", quote := "Written information and other evidence, including" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.413», "c/2/iii", some 7⟩, rules := [{ kind := .permission, who := "person charged", what := "request reduction of penalty with supporting financial documents", quote := "A written request to reduce the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.413», "c/2/iv", some 8⟩, rules := [{ kind := .permission, who := "person charged", what := "request informal conference to discuss matter with agency attorney", quote := "A written request for an Informal" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.413», "c/3", some 9⟩, rules := [{ kind := .permission, who := "person charged", what := "request formal hearing before ALJ", quote := "Submit to the agency attorney and" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s1503_415 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1503.415»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.415», "a", some 0⟩, rules := [{ kind := .permission, who := "person charged or designated representative", what := "request non-privileged portions of relevant EIR", when := "upon receipt of Notice", quote := "may request from the agency attorney" },
+        { kind := .other, who := "EIR information released", what := "provided solely to prepare response to Notice", quote := "will be provided for the sole" },
+        { kind := .exemption, who := "information released under this section", what := "exempt from production under Freedom of Information Act", quote := "is not produced under the Freedom" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.415», "b", some 1⟩, rules := [{ kind := .duty, who := "person not listed in paragraph (a)", what := "submit FOIA request to obtain EIR copy", refs := [⟨UsLaw.Cfr.T49.«s1503.415», "a", some 0⟩, ⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "must submit a FOIA request pursuant" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s1503_417 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1503.417»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.417», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.417», "a/1", some 1⟩, rules := [{ kind := .power, who := "TSA", what := "issue Final Notice and Order", cond := ["person failed to respond within 30 days"], quote := "TSA may issue a Final Notice" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.417», "a/2", some 2⟩, rules := [{ kind := .power, who := "TSA", what := "issue Final Notice and Order", cond := ["person requested Informal Conference but failed to attend"], refs := [⟨UsLaw.Cfr.T49.«s1503.413», "c/2", some 4⟩], quote := "failed to attend the conference or" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.417», "a/3", some 3⟩, rules := [{ kind := .power, who := "TSA", what := "issue Final Notice and Order", cond := ["informal proceedings concluded without compromise or withdrawal"], refs := [⟨UsLaw.Cfr.T49.«s1503.413», "c/2", some 4⟩], quote := "parties have participated in an Informal" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.417», "b", some 4⟩, rules := [{ kind := .procedure, who := "Final Notice and Order", what := "contain facts, law violated, and proposed penalty amount", quote := "Final Notice and Order will contain" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s1503_419 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1503.419»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.419», "a", some 0⟩, rules := [{ kind := .duty, who := "TSA", what := "issue Order Assessing Civil Penalty pursuant to settlement", cond := ["parties agreed to civil penalty in compromise"], refs := [⟨UsLaw.Cfr.T49.«s1503.413», "c/2", some 4⟩], quote := "TSA will issue an Order Assessing" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.419», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.419», "b/1", some 2⟩, rules := [{ kind := .effect, who := "Final Notice and Order", what := "convert automatically to Order Assessing Civil Penalty", cond := ["person submits payment of reflected amount"], quote := "automatically converts to an Order Assessing" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.419», "b/2", some 3⟩, rules := [{ kind := .effect, who := "Final Notice and Order", what := "convert automatically to Order Assessing Civil Penalty", cond := ["person fails to respond within 15 days"], quote := "fails to respond to the Final" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s1503_421 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1503.421»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.421», "a", some 0⟩, rules := [{ kind := .power, who := "TSA", what := "initiate civil penalty action by Notice of Violation", quote := "TSA, at the agency's discretion, may" },
+        { kind := .power, who := "TSA", what := "serve Notice of Violation on individual", cond := ["weapon explosive or incendiary presented", "proposed civil penalty under $5,000"], amt := "< $5,000", refs := [⟨UsLaw.Cfr.T49.«s1503.421», "a", some 0⟩], quote := "TSA may serve a Notice of Violation" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.421», "b", some 1⟩, rules := [{ kind := .effect, who := "Notice of Violation", what := "contain charges, proposed penalty, and settlement offer", quote := "A Notice of Violation contains a statement" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.421», "c", some 2⟩, rules := [{ kind := .duty, who := "individual charged", what := "respond to TSA by taking one option", when := "not later than 30 days after receipt", refs := [⟨UsLaw.Cfr.T49.«s1503.421», "c/1", some 3⟩, ⟨UsLaw.Cfr.T49.«s1503.421», "c/2", some 4⟩, ⟨UsLaw.Cfr.T49.«s1503.421», "c/3", some 8⟩], quote := "must respond to TSA by taking one" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.421», "c/1", some 3⟩, rules := [{ kind := .permission, who := "individual charged", what := "submit check or money order or pay online", quote := "Submit a certified check or money" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.421», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.421», "c/2/i", some 5⟩, rules := [{ kind := .permission, who := "individual charged", what := "submit evidence demonstrating no violation or unwarranted penalty", quote := "Written information and other evidence, including" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.421», "c/2/ii", some 6⟩, rules := [{ kind := .permission, who := "individual charged", what := "submit request to reduce proposed civil penalty", quote := "A written request to reduce the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.421», "c/2/iii", some 7⟩, rules := [{ kind := .permission, who := "individual charged", what := "submit request for Informal Conference", quote := "A written request for an Informal" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.421», "c/3", some 8⟩, rules := [{ kind := .permission, who := "individual charged", what := "submit request for formal hearing before ALJ", refs := [⟨UsLaw.Cfr.T49.«s1503.413», "c/3", some 9⟩], quote := "Submit to the office identified in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.421», "d", some 9⟩, rules := [{ kind := .power, who := "TSA", what := "issue Final Notice and Order", cond := ["individual failed to respond within 30 days"], refs := [⟨UsLaw.Cfr.T49.«s1503.421», "d/1", some 10⟩], quote := "TSA may issue a Final Notice" },
+        { kind := .power, who := "TSA", what := "issue Final Notice and Order", cond := ["individual failed to attend informal conference", "good cause not shown"], refs := [⟨UsLaw.Cfr.T49.«s1503.421», "c/2/iii", some 7⟩, ⟨UsLaw.Cfr.T49.«s1503.421», "d/2", some 11⟩], quote := "TSA may issue a Final Notice" },
+        { kind := .power, who := "TSA", what := "issue Final Notice and Order", cond := ["informal proceedings held without compromise or withdrawal"], refs := [⟨UsLaw.Cfr.T49.«s1503.421», "c/2", some 4⟩, ⟨UsLaw.Cfr.T49.«s1503.421», "d/3", some 12⟩], quote := "TSA may issue a Final Notice" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.421», "d/1", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.421», "d/2", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.421», "d/3", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.421», "e", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.421», "e/1", some 14⟩, rules := [{ kind := .effect, who := "Final Notice and Order", what := "convert to Order Assessing Civil Penalty", cond := ["payment submitted or made electronically"], refs := [⟨UsLaw.Cfr.T49.«s1503.421», "e", some 13⟩], quote := "automatically converts to an Order Assessing" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.421», "e/2", some 15⟩, rules := [{ kind := .effect, who := "Final Notice and Order", what := "convert to Order Assessing Civil Penalty", cond := ["individual fails to respond or request hearing"], when := "within 15 days after receipt", refs := [⟨UsLaw.Cfr.T49.«s1503.421», "e", some 13⟩], quote := "fails to respond to the Final" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.421», "f", some 16⟩, rules := [{ kind := .effect, who := "Administrator authority", what := "delegated to Assistant Administrator for Security Operations", refs := [⟨UsLaw.Usc.T49.«s46301», "", none⟩], quote := "is delegated to the Assistant Administrator" },
+        { kind := .power, who := "Assistant Administrator", what := "further delegate civil penalty authority under section", refs := [⟨UsLaw.Cfr.T49.«s1503.421», "f", some 16⟩], quote := "This authority may be further delegated." }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s1503_423 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1503.423»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.423», "a", some 0⟩, rules := [{ kind := .power, who := "agency attorney and person", what := "agree to dispose of case by consent order", when := "before Order Assessing Civil Penalty", quote := "may agree to dispose of the" },
+        { kind := .power, who := "agency official and person", what := "agree to dispose of case by consent order", when := "before Order Assessing Civil Penalty", quote := "may agree to dispose of the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.423», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.423», "b/1", some 2⟩, rules := [{ kind := .effect, who := "consent order", what := "contain admission of all jurisdictional facts", quote := "An admission of all jurisdictional facts." }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.423», "b/2", some 3⟩, rules := [{ kind := .effect, who := "consent order", what := "contain admission of agreed-upon allegations", quote := "An admission of agreed-upon allegations." }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.423», "b/3", some 4⟩, rules := [{ kind := .effect, who := "consent order", what := "contain statement of law violated", quote := "A statement of the law violated." }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.423», "b/4", some 5⟩, rules := [{ kind := .effect, who := "consent order", what := "contain finding of violation", quote := "A finding of violation." }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.423», "b/5", some 6⟩, rules := [{ kind := .effect, who := "consent order", what := "contain waiver of procedural and review rights", quote := "An express waiver of the right" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s1503_425 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1503.425»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.425», "a", some 0⟩, rules := [{ kind := .power, who := "agency attorney and person", what := "agree to dispose of case by compromise order", when := "before Order Assessing Civil Penalty", quote := "may agree to dispose of the" },
+        { kind := .power, who := "agency official and person", what := "agree to dispose of case by compromise order", when := "before Order Assessing Civil Penalty", quote := "may agree to dispose of the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.425», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.425», "b/1", some 2⟩, rules := [{ kind := .effect, who := "compromise order", what := "contain all jurisdictional facts", quote := "All jurisdictional facts." }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.425», "b/2", some 3⟩, rules := [{ kind := .effect, who := "compromise order", what := "contain all allegations", quote := "All allegations." }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.425», "b/3", some 4⟩, rules := [{ kind := .effect, who := "compromise order", what := "contain statement agreeing to pay penalty", quote := "A statement that the person agrees" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.425», "b/4", some 5⟩, rules := [{ kind := .effect, who := "compromise order", what := "contain statement TSA makes no violation finding", quote := "A statement that TSA makes no" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.425», "b/5", some 6⟩, rules := [{ kind := .effect, who := "compromise order", what := "contain statement order not used as prior violation", quote := "A statement that the compromise order" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s1503_427 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s1503.427»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.427», "a", some 0⟩, rules := [{ kind := .right, who := "respondent", what := "request formal hearing under subpart G", refs := [⟨UsLaw.Cfr.T49.«s1503.413», "c/3", some 9⟩, ⟨UsLaw.Cfr.T49.«s1503.421», "c/3", some 8⟩], quote := "Any respondent may request a formal" },
+        { kind := .effect, who := "request for formal hearing", what := "does not guarantee opportunity to appear in person", quote := "does not guarantee a person an" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.427», "b", some 1⟩, rules := [{ kind := .duty, who := "person requesting hearing", what := "date and sign request and include current address", quote := "must date and sign the request," },
+        { kind := .procedure, who := "person requesting hearing", what := "submit typewritten or legibly handwritten request", quote := "must be typewritten or legibly handwritten." }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s1503.427», "c", some 2⟩, rules := [{ kind := .duty, who := "person requesting hearing", what := "file written request with Enforcement Docket Clerk", refs := [⟨UsLaw.Cfr.T49.«s1503.429», "", none⟩], quote := "must file a written request for" },
+        { kind := .duty, who := "person requesting hearing", what := "serve copy of request on issuing official", refs := [⟨UsLaw.Cfr.T49.«s1503.429», "", none⟩], quote := "must serve a copy of the" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def all : List Coverage := [c_s1280_7, c_s1280_8, c_s130_1, c_s130_100, c_s130_105, c_s130_11, c_s130_110, c_s130_115, c_s130_120, c_s130_125, c_s130_130, c_s130_135, c_s130_140, c_s130_145, c_s130_150, c_s130_155, c_s130_2, c_s130_21, c_s130_3, c_s130_31, c_s130_33, c_s130_5, c_s1300_1, c_s1300_2, c_s1300_3, c_s1300_4, c_s1300_5, c_s1302_41, c_s1302_42, c_s1302_43, c_s1305_1, c_s1305_2, c_s1305_3, c_s1305_4, c_s1310_1, c_s1310_2, c_s1310_3, c_s1310_4, c_s1310_5, c_s1310_6, c_s1312_1, c_s1312_10, c_s1312_11, c_s1312_12, c_s1312_13, c_s1312_14, c_s1312_15, c_s1312_16, c_s1312_2, c_s1312_3, c_s1312_4, c_s1312_5, c_s1312_6, c_s1312_7, c_s1312_8, c_s1312_9, c_s1313_1, c_s1313_10, c_s1313_2, c_s1313_3, c_s1313_4, c_s1313_5, c_s1313_6, c_s1313_7, c_s1313_8, c_s1313_9, c_s1319_1, c_s1325_1, c_s1325_2, c_s1325_3, c_s1331_1, c_s1331_2, c_s1331_3, c_s1331_4, c_s1331_5, c_s1332_1, c_s1332_2, c_s1332_3, c_s1333_1, c_s1333_2, c_s1333_3, c_s1333_4, c_s1333_5, c_s15_1, c_s15_11, c_s15_13, c_s15_15, c_s15_17, c_s15_19, c_s15_3, c_s15_5, c_s15_7, c_s15_9, c_s1500_1, c_s1500_3, c_s1500_5, c_s1502_1, c_s1503_1, c_s1503_101, c_s1503_103, c_s1503_201, c_s1503_203, c_s1503_205, c_s1503_207, c_s1503_3, c_s1503_301, c_s1503_401, c_s1503_403, c_s1503_405, c_s1503_407, c_s1503_409, c_s1503_411, c_s1503_413, c_s1503_415, c_s1503_417, c_s1503_419, c_s1503_421, c_s1503_423, c_s1503_425, c_s1503_427]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s1511_11, c_s1511_13, c_s1511_15, c_s1511_3, c_s1511_5, c_s1511_7, c_s1515_1, c_s1515_11, c_s1515_3, c_s1515_5, c_s1515_7, c_s1515_9, c_s1520_1, c_s1520_11, c_s1520_13, c_s1520_15, c_s1520_17, c_s1520_19, c_s1520_3, c_s1520_5, c_s1520_7, c_s1520_9, c_s1540_1, c_s1540_101, c_s1540_103, c_s1540_105, c_s1540_107, c_s1540_109, c_s1540_111].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s1540_113, c_s1540_115, c_s1540_117, c_s1540_201, c_s1540_203, c_s1540_205, c_s1540_209, c_s1540_3, c_s1540_301, c_s1540_5, c_s1540_7, c_s1542_1, c_s1542_101, c_s1542_103, c_s1542_105, c_s1542_107, c_s1542_109, c_s1542_111, c_s1542_113, c_s1542_201, c_s1542_203, c_s1542_205, c_s1542_207, c_s1542_209].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s1542_211, c_s1542_213, c_s1542_215, c_s1542_217, c_s1542_219, c_s1542_221, c_s1542_3, c_s1542_301, c_s1542_303, c_s1542_305, c_s1542_307, c_s1544_1, c_s1544_101, c_s1544_103, c_s1544_105, c_s1544_201, c_s1544_202, c_s1544_203, c_s1544_205, c_s1544_207, c_s1544_209, c_s1544_211, c_s1544_213, c_s1544_215, c_s1544_217, c_s1544_219].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s1544_221, c_s1544_223, c_s1544_225, c_s1544_227, c_s1544_228, c_s1544_229, c_s1544_230, c_s1544_231, c_s1544_233, c_s1544_235, c_s1544_237, c_s1544_239, c_s1544_301, c_s1544_303, c_s1544_305, c_s1544_401, c_s1544_405, c_s1544_407, c_s1544_409, c_s1544_411, c_s1546_1, c_s1546_101, c_s1546_103, c_s1546_105].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok4 : [c_s1546_201, c_s1546_202, c_s1546_203, c_s1546_205, c_s1546_207, c_s1546_209, c_s1546_211, c_s1546_213, c_s1546_215, c_s1546_301, c_s1546_401, c_s1546_405, c_s1546_407, c_s1546_409, c_s1546_411, c_s1548_1, c_s1548_11].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s1280_7, c_s1280_8, c_s130_1, c_s130_100, c_s130_105, c_s130_11, c_s130_110, c_s130_115, c_s130_120, c_s130_125, c_s130_130, c_s130_135, c_s130_140, c_s130_145, c_s130_150, c_s130_155, c_s130_2, c_s130_21, c_s130_3, c_s130_31, c_s130_33, c_s130_5, c_s1300_1, c_s1300_2, c_s1300_3, c_s1300_4, c_s1300_5, c_s1302_41, c_s1302_42, c_s1302_43, c_s1305_1, c_s1305_2, c_s1305_3, c_s1305_4, c_s1310_1, c_s1310_2, c_s1310_3, c_s1310_4, c_s1310_5, c_s1310_6, c_s1312_1, c_s1312_10, c_s1312_11, c_s1312_12, c_s1312_13, c_s1312_14, c_s1312_15, c_s1312_16, c_s1312_2, c_s1312_3, c_s1312_4, c_s1312_5, c_s1312_6, c_s1312_7, c_s1312_8].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s1312_9, c_s1313_1, c_s1313_10, c_s1313_2, c_s1313_3, c_s1313_4, c_s1313_5, c_s1313_6, c_s1313_7, c_s1313_8, c_s1313_9, c_s1319_1, c_s1325_1, c_s1325_2, c_s1325_3, c_s1331_1, c_s1331_2, c_s1331_3, c_s1331_4, c_s1331_5, c_s1332_1, c_s1332_2, c_s1332_3, c_s1333_1, c_s1333_2, c_s1333_3, c_s1333_4, c_s1333_5, c_s15_1, c_s15_11, c_s15_13, c_s15_15, c_s15_17, c_s15_19, c_s15_3, c_s15_5, c_s15_7, c_s15_9, c_s1500_1, c_s1500_3, c_s1500_5].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s1502_1, c_s1503_1, c_s1503_101, c_s1503_103, c_s1503_201, c_s1503_203, c_s1503_205, c_s1503_207, c_s1503_3, c_s1503_301, c_s1503_401, c_s1503_403, c_s1503_405, c_s1503_407, c_s1503_409, c_s1503_411, c_s1503_413, c_s1503_415, c_s1503_417, c_s1503_419, c_s1503_421, c_s1503_423, c_s1503_425, c_s1503_427].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T49.N58

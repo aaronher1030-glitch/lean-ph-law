@@ -4,7 +4,6 @@ import UsLaw.Usc.T47.S1
 import UsLaw.Usc.T48.S1
 import UsLaw.Usc.T48.S2
 import UsLaw.Usc.T49.S0
-import UsLaw.Usc.T49.S1
 
 namespace UsLaw.Faults.Usc.Typo.F60
 open UsLaw

@@ -1,5 +1,5 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Usc.T42.S18
+import UsLaw.Usc.T42.S30
 
 namespace UsLaw.Faults.Usc.Typo.F55
 open UsLaw

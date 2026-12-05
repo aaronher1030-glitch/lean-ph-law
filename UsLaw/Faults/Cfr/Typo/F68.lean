@@ -1,9 +1,7 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Cfr.T40.S11
-import UsLaw.Cfr.T40.S12
-import UsLaw.Cfr.T40.S13
-import UsLaw.Cfr.T40.S15
-import UsLaw.Cfr.T40.S16
+import UsLaw.Cfr.T40.S45
+import UsLaw.Cfr.T40.S46
+import UsLaw.Cfr.T40.S47
 
 namespace UsLaw.Faults.Cfr.Typo.F68
 open UsLaw
@@ -48,8 +46,8 @@ noncomputable def f_1c9884aa6e01 : Fault := { id := "1c9884aa6e01", kind := .typ
 noncomputable def f_07e9bf9d40f1 : Fault := { id := "07e9bf9d40f1", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s60.4372a», "a", some 0⟩, words := "paragraph (b) through (e)", evidence := .reading "paragraph (b) through (e)" "Singular 'paragraph' should be plural 'paragraphs' before the range '(b) through (e)'.", note := "Singular 'paragraph' should be plural 'paragraphs' before the range '(b) through (e)'." }
 /-- /us/cfr/t40/s60.4372a/e: The first sentence of paragraph (e) is a noun phrase fragment lacking a main verb connecting it to any duty. -/
 noncomputable def f_025a940c8397 : Fault := { id := "025a940c8397", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s60.4372a», "e", some 7⟩, words := "Representative fuel sampling data following the procedures", evidence := .reading "Representative fuel sampling data following the procedures" "The first sentence of paragraph (e) is a noun phrase fragment lacking a main verb connecting it to any duty.", note := "The first sentence of paragraph (e) is a noun phrase fragment lacking a main verb connecting it to any duty." }
-/-- /us/cfr/t40/s60.43Da/ii/iii: Uses 'shall caused' instead of 'shall cause'. -/
-noncomputable def f_7412851ef9ac : Fault := { id := "7412851ef9ac", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s60.43Da», "ii/iii", some 24⟩, words := "shall caused to be discharged", evidence := .reading "shall caused to be discharged" "Uses 'shall caused' instead of 'shall cause'.", note := "Uses 'shall caused' instead of 'shall cause'." }
+/-- /us/cfr/t40/s60.43Da/i/2/iii: Uses 'shall caused' instead of 'shall cause'. -/
+noncomputable def f_7412851ef9ac : Fault := { id := "7412851ef9ac", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s60.43Da», "i/2/iii", some 26⟩, words := "shall caused to be discharged", evidence := .reading "shall caused to be discharged" "Uses 'shall caused' instead of 'shall cause'.", note := "Uses 'shall caused' instead of 'shall cause'." }
 /-- /us/cfr/t40/s60.4420a/3: The citation '§§ CFR 51.18 and 51.24 of this chapter' erroneously inserts 'CFR' after the section symbols. -/
 noncomputable def f_7115efcf3133 : Fault := { id := "7115efcf3133", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s60.4420a», "3", some 2⟩, words := "permit requirements established under § 52.21 or §§ CFR 51.18 and 51.24", evidence := .reading "permit requirements established under § 52.21 or §§ CFR 51.18 and 51.24" "The citation '§§ CFR 51.18 and 51.24 of this chapter' erroneously inserts 'CFR' after the section symbols.", note := "The citation '§§ CFR 51.18 and 51.24 of this chapter' erroneously inserts 'CFR' after the section symbols." }
 /-- /us/cfr/t40/s60.44c/b: 'affect facility' is a clear typo for 'affected facility'. -/
@@ -77,7 +75,7 @@ noncomputable def f_a473b13f9d62 : Fault := { id := "a473b13f9d62", kind := .typ
 /-- /us/cfr/t40/s60.4870/h/3/ii: Defines minimum carrier gas pressure drop as equal to the lowest 4-hour average carrier gas flow rate instead of pressure drop. -/
 noncomputable def f_801de8fa8519 : Fault := { id := "801de8fa8519", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s60.4870», "h/3/ii", some 17⟩, words := "lowest 4-hour average carrier gas flow rate", evidence := .reading "lowest 4-hour average carrier gas flow rate" "Defines minimum carrier gas pressure drop as equal to the lowest 4-hour average carrier gas flow rate instead of pressure drop.", note := "Defines minimum carrier gas pressure drop as equal to the lowest 4-hour average carrier gas flow rate instead of pressure drop." }
 /-- /us/cfr/t40/s60.487a/g: Extraneous pronoun 'you' appears before 'an owner or operator'. -/
-noncomputable def f_3b1a91a322c7 : Fault := { id := "3b1a91a322c7", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s60.487a», "g", some 22⟩, words := "if you an owner or operator", evidence := .reading "if you an owner or operator" "Extraneous pronoun 'you' appears before 'an owner or operator'.", note := "Extraneous pronoun 'you' appears before 'an owner or operator'." }
+noncomputable def f_3b1a91a322c7 : Fault := { id := "3b1a91a322c7", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s60.487a», "g", some 25⟩, words := "if you an owner or operator", evidence := .reading "if you an owner or operator" "Extraneous pronoun 'you' appears before 'an owner or operator'.", note := "Extraneous pronoun 'you' appears before 'an owner or operator'." }
 /-- /us/cfr/t40/s60.4880/a/3/i/D: Uses the wrong word 'section' instead of 'paragraph' in 'section (a)(7)(i) of this section'. -/
 noncomputable def f_e461ca0fedce : Fault := { id := "e461ca0fedce", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s60.4880», "a/3/i/D", some 8⟩, words := "section (a)(7)(i) of this section", evidence := .reading "section (a)(7)(i) of this section" "Uses the wrong word 'section' instead of 'paragraph' in 'section (a)(7)(i) of this section'.", note := "Uses the wrong word 'section' instead of 'paragraph' in 'section (a)(7)(i) of this section'." }
 /-- /us/cfr/t40/s60.489: The CAS number for carbon disulfide is 75-15-0; 75-1-50 is a malformed CAS number typo. -/
@@ -94,8 +92,8 @@ noncomputable def f_8ff9c54aae58 : Fault := { id := "8ff9c54aae58", kind := .typ
 noncomputable def f_312afa77238b : Fault := { id := "312afa77238b", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s60.493», "b/2/i/A", some 12⟩, words := "where He an Hh shall be", evidence := .reading "where He an Hh shall be" "'an' is a typo for 'and' in 'where He an Hh'.", note := "'an' is a typo for 'and' in 'where He an Hh'." }
 /-- /us/cfr/t40/s60.493/b/3/iv: 'afffected' is a misspelling of 'affected'. -/
 noncomputable def f_37ba305800ac : Fault := { id := "37ba305800ac", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s60.493», "b/3/iv", some 22⟩, words := "month for the afffected facility using", evidence := .reading "month for the afffected facility using" "'afffected' is a misspelling of 'affected'.", note := "'afffected' is a misspelling of 'affected'." }
-/-- /us/cfr/t40/s60.49Da/ii/6/v: Erroneous apostrophe in the plural noun 'Audit's', contrasting with 'Audits' later in the same sentence. -/
-noncomputable def f_297c8f664e1f : Fault := { id := "297c8f664e1f", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s60.49Da», "ii/6/v", some 60⟩, words := "Relative Response Audit's must", evidence := .reading "Relative Response Audit's must" "Erroneous apostrophe in the plural noun 'Audit's', contrasting with 'Audits' later in the same sentence.", note := "Erroneous apostrophe in the plural noun 'Audit's', contrasting with 'Audits' later in the same sentence." }
+/-- /us/cfr/t40/s60.49Da/v: Erroneous apostrophe in the plural noun 'Audit's', contrasting with 'Audits' later in the same sentence. -/
+noncomputable def f_297c8f664e1f : Fault := { id := "297c8f664e1f", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s60.49Da», "v", some 88⟩, words := "Relative Response Audit's must", evidence := .reading "Relative Response Audit's must" "Erroneous apostrophe in the plural noun 'Audit's', contrasting with 'Audits' later in the same sentence.", note := "Erroneous apostrophe in the plural noun 'Audit's', contrasting with 'Audits' later in the same sentence." }
 /-- /us/cfr/t40/s60.49b/k/11: "Of each fired" omits the noun "fuel" between "each" and "fired". -/
 noncomputable def f_5517099dd58d : Fault := { id := "5517099dd58d", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s60.49b», "k/11", some 56⟩, words := "each fired as provided", evidence := .reading "each fired as provided" "\"Of each fired\" omits the noun \"fuel\" between \"each\" and \"fired\".", note := "\"Of each fired\" omits the noun \"fuel\" between \"each\" and \"fired\"." }
 /-- /us/cfr/t40/s60.49b/l/9: "Appendix F 1 of this part" contains a stray "1"; compare "appendix F, Procedure 1 of this part" in (k)(10). -/

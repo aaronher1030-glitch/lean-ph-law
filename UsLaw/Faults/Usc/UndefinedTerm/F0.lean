@@ -1,10 +1,10 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Usc.T10.S4
-import UsLaw.Usc.T15.S8
-import UsLaw.Usc.T16.S11
-import UsLaw.Usc.T33.S5
-import UsLaw.Usc.T36.S3
-import UsLaw.Usc.T42.S0
+import UsLaw.Usc.T10.S2
+import UsLaw.Usc.T15.S9
+import UsLaw.Usc.T16.S17
+import UsLaw.Usc.T33.S3
+import UsLaw.Usc.T36.S2
+import UsLaw.Usc.T42.S15
 import UsLaw.Usc.T46.S2
 
 namespace UsLaw.Faults.Usc.UndefinedTerm.F0

@@ -752,7 +752,7 @@ noncomputable def c_s51101 : Coverage :=
   { sec := UsLaw.Usc.T51.«s51101»,
     items := [
       { loc := ⟨UsLaw.Usc.T51.«s51101», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T51.«s51101», "1", some 0⟩, rules := [{ kind := .effect, who := "definitions", what := "apply definitions in cited reference", quote := "definitions in [ref] apply" }] },
+      { loc := ⟨UsLaw.Usc.T51.«s51101», "1", some 0⟩, rules := [{ kind := .effect, who := "definitions", what := "apply definitions in cited reference", quote := "definitions in section 50501 of this title apply" }] },
       { loc := ⟨UsLaw.Usc.T51.«s51101», "2", some 1⟩, rules := [{ kind := .definition, who := "commercial space transportation infrastructure development", what := "includes US infrastructure construction, engineering, and technical studies", quote := "“commercial space transportation infrastructure development” includes" }] },
       { loc := ⟨UsLaw.Usc.T51.«s51101», "2/A", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T51.«s51101», "2/B", some 3⟩, rules := [] },

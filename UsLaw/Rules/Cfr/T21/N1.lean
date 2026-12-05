@@ -1,26 +1,56 @@
 import UsLaw.Kernel.Norm
 import UsLaw.Cfr.T21.S0
 import UsLaw.Cfr.T21.S1
-import UsLaw.Cfr.T21.S11
-import UsLaw.Cfr.T21.S16
-import UsLaw.Cfr.T21.S25
-import UsLaw.Cfr.T21.S26
-import UsLaw.Cfr.T21.S4
-import UsLaw.Cfr.T21.S5
-import UsLaw.Cfr.T21.S9
-import UsLaw.Usc.T15.S4
-import UsLaw.Usc.T19.S1
+import UsLaw.Cfr.T21.S10
+import UsLaw.Cfr.T21.S12
+import UsLaw.Cfr.T21.S19
+import UsLaw.Cfr.T21.S2
+import UsLaw.Cfr.T21.S28
+import UsLaw.Cfr.T21.S3
+import UsLaw.Cfr.T21.S6
+import UsLaw.Usc.T15.S0
+import UsLaw.Usc.T19.S0
 import UsLaw.Usc.T21.S0
 import UsLaw.Usc.T21.S1
-import UsLaw.Usc.T26.S4
+import UsLaw.Usc.T21.S2
+import UsLaw.Usc.T26.S3
 import UsLaw.Usc.T27.S0
-import UsLaw.Usc.T42.S0
-import UsLaw.Usc.T42.S1
-import UsLaw.Usc.T5.S0
+import UsLaw.Usc.T42.S13
+import UsLaw.Usc.T42.S15
+import UsLaw.Usc.T5.S2
 import UsLaw.Usc.T7.S0
 
 namespace UsLaw.Rules.Cfr.T21.N1
 open UsLaw
+
+noncomputable def c_s1_363 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s1.363»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s1.363», "a", some 0⟩, rules := [{ kind := .penalty, who := "a person failing to establish or maintain records", what := "commits a prohibited act under FD&C Act section 301", refs := [⟨UsLaw.Usc.T21.«s331», "", none⟩, ⟨UsLaw.Usc.T21.«s350c», "b", some 4⟩], quote := "is a prohibited act under section 301" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.363», "b", some 1⟩, rules := [{ kind := .penalty, who := "an agreeing nontransporter", what := "commits a prohibited act under FD&C Act section 301 for failure", refs := [⟨UsLaw.Usc.T21.«s331», "", none⟩, ⟨UsLaw.Cfr.T21.«s1.352», "", none⟩], quote := "is a prohibited act under section 301" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.363», "c", some 2⟩, rules := [{ kind := .penalty, who := "a person failing to make records available", what := "commits a prohibited act under FD&C Act section 301", refs := [⟨UsLaw.Usc.T21.«s331», "", none⟩, ⟨UsLaw.Usc.T21.«s350c», "", none⟩, ⟨UsLaw.Usc.T21.«s374», "a", some 0⟩], quote := "is a prohibited act under section 301" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s1_368 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s1.368»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s1.368», "", none⟩, rules := [{ kind := .effect, who := "general compliance date", what := "was December 9, 2005", when := "December 9, 2005", quote := "compliance date for the requirements in this subpart" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.368», "a", some 0⟩, rules := [{ kind := .effect, who := "small business compliance date", what := "was June 9, 2006", when := "June 9, 2006", quote := "compliance date for the requirements in this subpart" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.368», "b", some 1⟩, rules := [{ kind := .effect, who := "very small business compliance date", what := "was December 11, 2006", when := "December 11, 2006", quote := "compliance date for the requirements in this subpart" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s1_377 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s1.377»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s1.377», "", none⟩, rules := [{ kind := .definition, who := "Act", what := "means the Federal Food, Drug, and Cosmetic Act", quote := "Act means the Federal Food, Drug, and" },
+        { kind := .definition, who := "Authorized FDA representative", what := "means an FDA Division Director or official senior to such director", quote := "Authorized FDA representative means an FDA Division" },
+        { kind := .definition, who := "Calendar day", what := "means every day shown on the calendar", quote := "Calendar day means every day shown" },
+        { kind := .definition, who := "Food", what := "has meaning in FD&C Act section 201(f)", refs := [⟨UsLaw.Usc.T21.«s321», "f", some 7⟩], quote := "Food has the meaning given in section" },
+        { kind := .definition, who := "Perishable food", what := "means non-preserved food adversely affected after 7 calendar days", amt := "7 calendar days", quote := "Perishable food means food that is not" },
+        { kind := .definition, who := "We", what := "means the U.S. Food and Drug Administration", quote := "We means the U.S. Food and" },
+        { kind := .definition, who := "Working day", what := "means Monday through Friday, excluding Federal holidays", quote := "Working day means any day from Monday" },
+        { kind := .definition, who := "You", what := "means person receiving detention order or representative", quote := "You means any person who received the" }] }],
+    worded := [none] }
 
 noncomputable def c_s1_378 : Coverage :=
   { sec := UsLaw.Cfr.T21.«s1.378»,
@@ -219,7 +249,7 @@ noncomputable def c_s1_500 : Coverage :=
         { kind := .definition, who := "Microorganisms", what := "yeasts, molds, bacteria, viruses, protozoa, and microscopic parasites", quote := "Microorganisms means yeasts, molds, bacteria, viruses, protozoa," },
         { kind := .definition, who := "Packing", what := "placing food into container other than packaging, and incidental activities", quote := "Packing means placing food into a container other" },
         { kind := .definition, who := "Pathogen", what := "microorganism of public health significance", quote := "Pathogen means a microorganism of public health significance." },
-        { kind := .definition, who := "Qualified auditor", what := "qualified individual with technical expertise to perform specified auditing", quote := "Qualified auditor means a person who is a" },
+        { kind := .definition, who := "Qualified auditor", what := "qualified individual with technical expertise to perform specified auditing", refs := [⟨UsLaw.Cfr.T21.«s1.506», "e/1/i", some 17⟩, ⟨UsLaw.Cfr.T21.«s1.511», "c/5/i/A", some 18⟩], quote := "Qualified auditor means a person who is a" },
         { kind := .definition, who := "Qualified individual", what := "person with education, training, experience, and language skills required", quote := "Qualified individual means a person who has the" },
         { kind := .definition, who := "Raw agricultural commodity", what := "meaning given in section 201(r) of FD&C Act", quote := "Raw agricultural commodity has the meaning given in" },
         { kind := .definition, who := "Ready-to-eat food (RTE food)", what := "food eaten raw or reasonably foreseeably without further hazard processing", quote := "Ready-to-eat food (RTE food) means any" },
@@ -236,32 +266,32 @@ noncomputable def c_s1_501 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T21.«s1.501», "b", some 1⟩, rules := [{ kind := .exemption, who := "subpart", what := "juice and seafood products compliant with part 120 or 123", quote := "This subpart does not apply with respect to" },
         { kind := .duty, who := "importer", what := "comply with importer requirements under § 120.14 or § 123.12", refs := [⟨UsLaw.Cfr.T21.«s120.14», "", none⟩, ⟨UsLaw.Cfr.T21.«s123.12», "", none⟩], quote := "you must comply with the requirements applicable to" },
         { kind := .exemption, who := "subpart", what := "imported juice or seafood raw materials compliant with relevant part", quote := "This subpart does not apply with respect to any raw materials" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.501», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.501», "c/1", some 3⟩, rules := [{ kind := .exemption, who := "subpart", what := "food imported for research/evaluation not sold to public", cond := ["conditions in paragraphs (c)(1)-(4) met"], refs := [⟨UsLaw.Cfr.T21.«s1.501», "c/2", some 4⟩, ⟨UsLaw.Cfr.T21.«s1.501», "c/3", some 5⟩, ⟨UsLaw.Cfr.T21.«s1.501», "c/4", some 6⟩], quote := "This subpart does not apply to food" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.501», "c/2", some 4⟩, rules := [{ kind := .exemption, who := "subpart", what := "food labeled for research or evaluation use", cond := ["conditions in paragraphs (c)(1)-(4) met"], refs := [⟨UsLaw.Cfr.T21.«s1.501», "c/1", some 3⟩, ⟨UsLaw.Cfr.T21.«s1.501», "c/3", some 5⟩, ⟨UsLaw.Cfr.T21.«s1.501», "c/4", some 6⟩], quote := "Is labeled with the statement “Food for" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.501», "c/3", some 5⟩, rules := [{ kind := .exemption, who := "subpart", what := "food imported in small research quantity and unused disposed", cond := ["conditions in paragraphs (c)(1)-(4) met"], refs := [⟨UsLaw.Cfr.T21.«s1.501», "c/1", some 3⟩, ⟨UsLaw.Cfr.T21.«s1.501», "c/2", some 4⟩, ⟨UsLaw.Cfr.T21.«s1.501», "c/4", some 6⟩], quote := "Is imported in a small quantity that is" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.501», "c/4", some 6⟩, rules := [{ kind := .exemption, who := "subpart", what := "food accompanied by electronic CBP research declaration", cond := ["conditions in paragraphs (c)(1)-(4) met"], refs := [⟨UsLaw.Cfr.T21.«s1.501», "c/1", some 3⟩, ⟨UsLaw.Cfr.T21.«s1.501», "c/2", some 4⟩, ⟨UsLaw.Cfr.T21.«s1.501», "c/3", some 5⟩], quote := "Is accompanied, when filing entry with U.S." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.501», "d", some 7⟩, rules := [{ kind := .exemption, who := "subpart", what := "food imported in small quantity for personal non-commercial consumption", quote := "This subpart does not apply to food that is imported for personal consumption," }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.501», "e/1", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.501», "e/1/i", some 10⟩, rules := [{ kind := .exemption, who := "subpart", what := "alcoholic beverages from foreign facility meeting specified Treasury conditions", cond := ["foreign facility required to register under section 415"], refs := [⟨UsLaw.Cfr.T21.«s1.501», "e/1/ii", some 11⟩, ⟨UsLaw.Usc.T27.«s201», "", none⟩, ⟨UsLaw.Usc.T26.«s5001», "", none⟩], quote := "This subpart does not apply with respect to alcoholic beverages" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.501», "e/1/ii", some 11⟩, rules := [{ kind := .exemption, who := "subpart", what := "alcoholic beverages from foreign facility registered under section 415", cond := ["foreign facility meets specified Treasury conditions"], refs := [⟨UsLaw.Cfr.T21.«s1.501», "e/1/i", some 10⟩], quote := "Under section 415 of the Federal Food," }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.501», "e/2", some 12⟩, rules := [{ kind := .exemption, who := "subpart", what := "non-alcoholic food prepackaged and at most 5 percent sales", cond := ["imported from foreign supplier in paragraph (e)(1)"], amt := "<= 5% sales", refs := [⟨UsLaw.Cfr.T21.«s1.501», "e/1", some 9⟩, ⟨UsLaw.Cfr.T21.«s1.501», "e/2/i", some 13⟩, ⟨UsLaw.Cfr.T21.«s1.501», "e/2/ii", some 14⟩], quote := "This subpart does not apply with respect to food that is not an alcoholic" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.501», "e/2/i", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.501», "e/2/ii", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.501», "e/3", some 15⟩, rules := [{ kind := .exemption, who := "subpart", what := "raw materials imported by importer for alcoholic beverages", cond := ["importer registers, processes, and exempt under § 117.5(i)"], refs := [⟨UsLaw.Cfr.T21.«s1.501», "e/3/i", some 16⟩, ⟨UsLaw.Cfr.T21.«s1.501», "e/3/ii", some 17⟩, ⟨UsLaw.Cfr.T21.«s1.501», "e/3/iii", some 18⟩, ⟨UsLaw.Cfr.T21.«s1.501», "e/3/iv", some 19⟩, ⟨UsLaw.Cfr.T21.«s117.5», "i", some 71⟩], quote := "This subpart does not apply with respect to raw materials and other ingredients" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.501», "e/3/i", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.501», "e/3/ii", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.501», "e/3/iii", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.501», "e/3/iv", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.501», "f", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.501», "f/1", some 21⟩, rules := [{ kind := .exemption, who := "subpart", what := "food transshipped through US and not sold to US public", quote := "That is transshipped through the United States" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.501», "f/2", some 22⟩, rules := [{ kind := .exemption, who := "subpart", what := "food imported for processing and export without US public sale", quote := "That is imported for processing and future export" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.501», "g", some 23⟩, rules := [{ kind := .exemption, who := "subpart", what := "US food returned without foreign manufacturing/processing", quote := "This subpart does not apply to food that" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.501», "h", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.501», "h/1", some 25⟩, rules := [{ kind := .exemption, who := "subpart", what := "meat food products subject to USDA Federal Meat Inspection Act", refs := [⟨UsLaw.Usc.T21.«s601», "", none⟩], quote := "Meat food products that at the time of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.501», "h/2", some 26⟩, rules := [{ kind := .exemption, who := "subpart", what := "poultry products subject to USDA Poultry Products Inspection Act", refs := [⟨UsLaw.Usc.T21.«s451», "", none⟩], quote := "Poultry products that at the time of importation" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.501», "h/3", some 27⟩, rules := [{ kind := .exemption, who := "subpart", what := "egg products subject to USDA Egg Products Inspection Act", refs := [⟨UsLaw.Usc.T21.«s1031», "", none⟩], quote := "Egg products that at the time of importation" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
+      { loc := ⟨UsLaw.Cfr.T21.«s1.501», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.501», "c/1", some 5⟩, rules := [{ kind := .exemption, who := "subpart", what := "food imported for research/evaluation not sold to public", cond := ["conditions in paragraphs (c)(1)-(4) met"], refs := [⟨UsLaw.Cfr.T21.«s1.501», "c/2", some 6⟩, ⟨UsLaw.Cfr.T21.«s1.501», "c/3", some 7⟩, ⟨UsLaw.Cfr.T21.«s1.501», "c/4", some 8⟩], quote := "This subpart does not apply to food" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.501», "c/2", some 6⟩, rules := [{ kind := .exemption, who := "subpart", what := "food labeled for research or evaluation use", cond := ["conditions in paragraphs (c)(1)-(4) met"], refs := [⟨UsLaw.Cfr.T21.«s1.501», "c/1", some 5⟩, ⟨UsLaw.Cfr.T21.«s1.501», "c/3", some 7⟩, ⟨UsLaw.Cfr.T21.«s1.501», "c/4", some 8⟩], quote := "Is labeled with the statement “Food for" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.501», "c/3", some 7⟩, rules := [{ kind := .exemption, who := "subpart", what := "food imported in small research quantity and unused disposed", cond := ["conditions in paragraphs (c)(1)-(4) met"], refs := [⟨UsLaw.Cfr.T21.«s1.501», "c/1", some 5⟩, ⟨UsLaw.Cfr.T21.«s1.501», "c/2", some 6⟩, ⟨UsLaw.Cfr.T21.«s1.501», "c/4", some 8⟩], quote := "Is imported in a small quantity that is" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.501», "c/4", some 8⟩, rules := [{ kind := .exemption, who := "subpart", what := "food accompanied by electronic CBP research declaration", cond := ["conditions in paragraphs (c)(1)-(4) met"], refs := [⟨UsLaw.Cfr.T21.«s1.501», "c/1", some 5⟩, ⟨UsLaw.Cfr.T21.«s1.501», "c/2", some 6⟩, ⟨UsLaw.Cfr.T21.«s1.501», "c/3", some 7⟩], quote := "Is accompanied, when filing entry with U.S." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.501», "d", some 9⟩, rules := [{ kind := .exemption, who := "subpart", what := "food imported in small quantity for personal non-commercial consumption", quote := "This subpart does not apply to food that is imported for personal consumption," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.501», "e/1", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.501», "e/1/i", some 12⟩, rules := [{ kind := .exemption, who := "subpart", what := "alcoholic beverages from foreign facility meeting specified Treasury conditions", cond := ["foreign facility required to register under section 415"], refs := [⟨UsLaw.Cfr.T21.«s1.501», "e/1/ii", some 13⟩, ⟨UsLaw.Usc.T27.«s201», "", none⟩, ⟨UsLaw.Usc.T26.«s5001», "", none⟩], quote := "This subpart does not apply with respect to alcoholic beverages" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.501», "e/1/ii", some 13⟩, rules := [{ kind := .exemption, who := "subpart", what := "alcoholic beverages from foreign facility registered under section 415", cond := ["foreign facility meets specified Treasury conditions"], refs := [⟨UsLaw.Cfr.T21.«s1.501», "e/1/i", some 12⟩], quote := "Under section 415 of the Federal Food," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.501», "e/2", some 14⟩, rules := [{ kind := .exemption, who := "subpart", what := "non-alcoholic food prepackaged and at most 5 percent sales", cond := ["imported from foreign supplier in paragraph (e)(1)"], amt := "<= 5% sales", refs := [⟨UsLaw.Cfr.T21.«s1.501», "e/1", some 11⟩, ⟨UsLaw.Cfr.T21.«s1.501», "e/2/i", some 15⟩, ⟨UsLaw.Cfr.T21.«s1.501», "e/2/ii", some 16⟩], quote := "This subpart does not apply with respect to food that is not an alcoholic" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.501», "e/2/i", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.501», "e/2/ii", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.501», "e/3", some 17⟩, rules := [{ kind := .exemption, who := "subpart", what := "raw materials imported by importer for alcoholic beverages", cond := ["importer registers, processes, and exempt under § 117.5(i)"], refs := [⟨UsLaw.Cfr.T21.«s1.501», "e/3/i", some 18⟩, ⟨UsLaw.Cfr.T21.«s1.501», "e/3/ii", some 19⟩, ⟨UsLaw.Cfr.T21.«s1.501», "e/3/iii", some 20⟩, ⟨UsLaw.Cfr.T21.«s1.501», "e/3/iv", some 21⟩, ⟨UsLaw.Cfr.T21.«s117.5», "i", some 71⟩], quote := "This subpart does not apply with respect to raw materials and other ingredients" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.501», "e/3/i", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.501», "e/3/ii", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.501», "e/3/iii", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.501», "e/3/iv", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.501», "f", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.501», "f/1", some 23⟩, rules := [{ kind := .exemption, who := "subpart", what := "food transshipped through US and not sold to US public", quote := "That is transshipped through the United States" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.501», "f/2", some 24⟩, rules := [{ kind := .exemption, who := "subpart", what := "food imported for processing and export without US public sale", quote := "That is imported for processing and future export" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.501», "g", some 25⟩, rules := [{ kind := .exemption, who := "subpart", what := "US food returned without foreign manufacturing/processing", quote := "This subpart does not apply to food that" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.501», "h", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.501», "h/1", some 27⟩, rules := [{ kind := .exemption, who := "subpart", what := "meat food products subject to USDA Federal Meat Inspection Act", refs := [⟨UsLaw.Usc.T21.«s601», "", none⟩], quote := "Meat food products that at the time of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.501», "h/2", some 28⟩, rules := [{ kind := .exemption, who := "subpart", what := "poultry products subject to USDA Poultry Products Inspection Act", refs := [⟨UsLaw.Usc.T21.«s451», "", none⟩], quote := "Poultry products that at the time of importation" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.501», "h/3", some 29⟩, rules := [{ kind := .exemption, who := "subpart", what := "egg products subject to USDA Egg Products Inspection Act", refs := [⟨UsLaw.Usc.T21.«s1031», "", none⟩], quote := "Egg products that at the time of importation" }] }],
+    worded := [some 0, some 1, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29] }
 
 noncomputable def c_s1_502 : Coverage :=
   { sec := UsLaw.Cfr.T21.«s1.502»,
@@ -271,17 +301,17 @@ noncomputable def c_s1_502 : Coverage :=
         { kind := .duty, who := "importer", what := "have FSVP under paragraph (a) for uncontrolled matters", scope := "matters not controlled by part 113", refs := [⟨UsLaw.Cfr.T21.«s1.502», "a", some 0⟩], quote := "you must have an FSVP as specified" },
         { kind := .exemption, who := "subpart", what := "imported raw materials for low-acid canned foods compliant with 113", scope := "microbiological hazards controlled by part 113", quote := "you are not required to comply with the" },
         { kind := .duty, who := "importer", what := "have FSVP under paragraph (a) for imported raw materials", scope := "hazards other than microbiological controlled by part 113", refs := [⟨UsLaw.Cfr.T21.«s1.502», "a", some 0⟩], quote := "you must have an FSVP as specified in paragraph (a) of this section for the imported raw materials" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.502», "c", some 2⟩, rules := [{ kind := .effect, who := "receiving facility", what := "deemed in compliance with subpart except § 1.509", cond := ["compliant with (c)(1), (c)(2), or (c)(3)"], refs := [⟨UsLaw.Cfr.T21.«s1.502», "c/1", some 3⟩, ⟨UsLaw.Cfr.T21.«s1.502», "c/2", some 4⟩, ⟨UsLaw.Cfr.T21.«s1.502», "c/3", some 5⟩, ⟨UsLaw.Cfr.T21.«s1.509», "", none⟩], quote := "You are deemed to be in compliance with" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.502», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.502», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.502», "c/3", some 5⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+      { loc := ⟨UsLaw.Cfr.T21.«s1.502», "c", some 4⟩, rules := [{ kind := .effect, who := "receiving facility", what := "deemed in compliance with subpart except § 1.509", cond := ["compliant with (c)(1), (c)(2), or (c)(3)"], refs := [⟨UsLaw.Cfr.T21.«s1.502», "c/1", some 5⟩, ⟨UsLaw.Cfr.T21.«s1.502», "c/2", some 6⟩, ⟨UsLaw.Cfr.T21.«s1.502», "c/3", some 7⟩, ⟨UsLaw.Cfr.T21.«s1.509», "", none⟩], quote := "You are deemed to be in compliance with" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.502», "c/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.502», "c/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.502», "c/3", some 7⟩, rules := [] }],
+    worded := [some 0, some 1, some 4, some 5, some 6, some 7] }
 
 noncomputable def c_s1_503 : Coverage :=
   { sec := UsLaw.Cfr.T21.«s1.503»,
     items := [
       { loc := ⟨UsLaw.Cfr.T21.«s1.503», "a", some 0⟩, rules := [{ kind := .duty, who := "qualified individual", what := "develop FSVP and perform each subpart activity", quote := "A qualified individual must develop your FSVP" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.503», "b", some 1⟩, rules := [{ kind := .duty, who := "qualified auditor", what := "conduct any audit conducted under § 1.506(e)(1)(i) or § 1.511(c)(5)(i)(A)", quote := "A qualified auditor must conduct any audit conducted" }] }],
+      { loc := ⟨UsLaw.Cfr.T21.«s1.503», "b", some 1⟩, rules := [{ kind := .duty, who := "qualified auditor", what := "conduct any audit conducted under § 1.506(e)(1)(i) or § 1.511(c)(5)(i)(A)", refs := [⟨UsLaw.Cfr.T21.«s1.506», "e/1/i", some 17⟩, ⟨UsLaw.Cfr.T21.«s1.511», "c/5/i/A", some 18⟩], quote := "A qualified auditor must conduct any audit conducted" }] }],
     worded := [some 0, some 1] }
 
 noncomputable def c_s1_504 : Coverage :=
@@ -340,16 +370,16 @@ noncomputable def c_s1_506 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T21.«s1.506», "a/2", some 2⟩, rules := [{ kind := .permission, who := "importer", what := "rely on another entity's approval procedures and activities", cond := ["importer reviews, assesses, and documents them"], refs := [⟨UsLaw.Cfr.T21.«s1.506», "a/1", some 1⟩], quote := "You may rely on an entity" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s1.506», "b", some 3⟩, rules := [{ kind := .duty, who := "importer", what := "establish and follow written supplier verification procedures", quote := "You must establish and follow adequate" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s1.506», "c", some 4⟩, rules := [{ kind := .effect, who := "foreign supplier verification activities", what := "must assure imported food hazards are minimized or prevented", quote := "must provide assurance that the hazards" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.506», "d", some 5⟩, rules := [{ kind := .duty, who := "importer", what := "determine and document appropriate verification activities and frequency", exc := ["/us/cfr/t21/s1.506/ii"], refs := [⟨UsLaw.Cfr.T21.«s1.505», "", none⟩, ⟨UsLaw.Cfr.T21.«s1.506», "c", some 4⟩, ⟨UsLaw.Cfr.T21.«s1.506», "ii", some 6⟩], quote := "you must determine and document which" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.506», "ii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.506», "ii/A", some 7⟩, rules := [{ kind := .effect, who := "onsite audits", what := "are appropriate supplier verification activities", refs := [⟨UsLaw.Cfr.T21.«s1.506», "ii", some 6⟩], quote := "Onsite audits as specified in paragraph" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.506», "ii/B", some 8⟩, rules := [{ kind := .effect, who := "sampling and testing of a food", what := "is an appropriate supplier verification activity", refs := [⟨UsLaw.Cfr.T21.«s1.506», "ii/E/2", some 14⟩], quote := "Sampling and testing of a food" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.506», "ii/C", some 9⟩, rules := [{ kind := .effect, who := "review of foreign supplier's relevant food safety records", what := "is an appropriate supplier verification activity", refs := [⟨UsLaw.Cfr.T21.«s1.506», "ii/E/2", some 14⟩], quote := "Review of the foreign supplier's relevant" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.506», "ii/D", some 10⟩, rules := [{ kind := .effect, who := "other appropriate supplier verification activities", what := "are appropriate supplier verification activities", refs := [⟨UsLaw.Cfr.T21.«s1.506», "ii/E/2", some 14⟩], quote := "Other appropriate supplier verification activities as" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.506», "ii/E", some 12⟩, rules := [{ kind := .duty, who := "importer", what := "conduct or document annual onsite audit for serious hazards", refs := [⟨UsLaw.Cfr.T21.«s1.505», "", none⟩, ⟨UsLaw.Cfr.T21.«s1.506», "c", some 4⟩, ⟨UsLaw.Cfr.T21.«s1.506», "ii", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.506», "ii/E/1", some 13⟩, rules := [{ kind := .permission, who := "importer", what := "substitute Federal, State, local, tribal, territorial inspection results", cond := ["conducted within 1 year of audit"], quote := "The written results of an appropriate" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.506», "ii/E/2", some 14⟩, rules := [{ kind := .permission, who := "importer", what := "substitute recognized foreign country food safety inspection results", cond := ["conducted within 1 year of audit"], refs := [⟨UsLaw.Cfr.T21.«s1.508», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s1.510», "b", some 4⟩], quote := "The written results of an inspection" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14] }
+      { loc := ⟨UsLaw.Cfr.T21.«s1.506», "d", some 5⟩, rules := [{ kind := .duty, who := "importer", what := "determine and document appropriate verification activities and frequency", exc := ["/us/cfr/t21/s1.506/d/1/ii"], refs := [⟨UsLaw.Cfr.T21.«s1.505», "", none⟩, ⟨UsLaw.Cfr.T21.«s1.506», "c", some 4⟩, ⟨UsLaw.Cfr.T21.«s1.506», "d/1/ii", some 8⟩], quote := "you must determine and document which" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.506», "d/1/ii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.506», "d/1/ii/A", some 9⟩, rules := [{ kind := .effect, who := "onsite audits", what := "are appropriate supplier verification activities", refs := [⟨UsLaw.Cfr.T21.«s1.506», "d/1/ii", some 8⟩], quote := "Onsite audits as specified in paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.506», "d/1/ii/B", some 10⟩, rules := [{ kind := .effect, who := "sampling and testing of a food", what := "is an appropriate supplier verification activity", refs := [⟨UsLaw.Cfr.T21.«s1.506», "e/1/i/E/2", some 24⟩], quote := "Sampling and testing of a food" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.506», "d/1/ii/C", some 11⟩, rules := [{ kind := .effect, who := "review of foreign supplier's relevant food safety records", what := "is an appropriate supplier verification activity", refs := [⟨UsLaw.Cfr.T21.«s1.506», "e/1/i/E/2", some 24⟩], quote := "Review of the foreign supplier's relevant" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.506», "d/1/ii/D", some 12⟩, rules := [{ kind := .effect, who := "other appropriate supplier verification activities", what := "are appropriate supplier verification activities", refs := [⟨UsLaw.Cfr.T21.«s1.506», "e/1/i/E/2", some 24⟩], quote := "Other appropriate supplier verification activities as" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.506», "e/1/i/E", some 22⟩, rules := [{ kind := .duty, who := "importer", what := "conduct or document annual onsite audit for serious hazards", refs := [⟨UsLaw.Cfr.T21.«s1.505», "", none⟩, ⟨UsLaw.Cfr.T21.«s1.506», "c", some 4⟩, ⟨UsLaw.Cfr.T21.«s1.506», "d/1/ii", some 8⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.506», "e/1/i/E/1", some 23⟩, rules := [{ kind := .permission, who := "importer", what := "substitute Federal, State, local, tribal, territorial inspection results", cond := ["conducted within 1 year of audit"], quote := "The written results of an appropriate" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.506», "e/1/i/E/2", some 24⟩, rules := [{ kind := .permission, who := "importer", what := "substitute recognized foreign country food safety inspection results", cond := ["conducted within 1 year of audit"], refs := [⟨UsLaw.Cfr.T21.«s1.508», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s1.510», "b", some 4⟩], quote := "The written results of an inspection" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 8, some 9, some 10, some 11, some 12, some 22, some 23, some 24] }
 
 noncomputable def c_s1_507 : Coverage :=
   { sec := UsLaw.Cfr.T21.«s1.507»,
@@ -415,19 +445,19 @@ noncomputable def c_s1_511 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T21.«s1.511», "a", some 0⟩, rules := [{ kind := .duty, who := "importer", what := "comply with §§ 1.503 and 1.509 for specified imported foods", cond := ["importer required to establish specifications under § 111.70(b) or (d)"], refs := [⟨UsLaw.Cfr.T21.«s1.502», "", none⟩, ⟨UsLaw.Cfr.T21.«s1.503», "", none⟩, ⟨UsLaw.Cfr.T21.«s1.509», "", none⟩, ⟨UsLaw.Cfr.T21.«s1.510», "", none⟩, ⟨UsLaw.Cfr.T21.«s111.70», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s111.70», "d", some 9⟩, ⟨UsLaw.Cfr.T21.«s111.73», "", none⟩, ⟨UsLaw.Cfr.T21.«s111.75», "", none⟩], quote := "you must comply with the requirements in" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s1.511», "b", some 1⟩, rules := [{ kind := .duty, who := "importer", what := "comply with §§ 1.503, 1.509, and 1.510 for imported food", cond := ["customer compliant with § 111.70 and annual assurance obtained"], refs := [⟨UsLaw.Cfr.T21.«s1.502», "", none⟩, ⟨UsLaw.Cfr.T21.«s1.503», "", none⟩, ⟨UsLaw.Cfr.T21.«s1.509», "", none⟩, ⟨UsLaw.Cfr.T21.«s1.510», "", none⟩, ⟨UsLaw.Cfr.T21.«s111.70», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s111.70», "d", some 9⟩, ⟨UsLaw.Cfr.T21.«s111.73», "", none⟩, ⟨UsLaw.Cfr.T21.«s111.75», "", none⟩], quote := "you must comply with the requirements in" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s1.511», "c", some 2⟩, rules := [{ kind := .duty, who := "importer", what := "establish and follow written approved supplier procedures and document use", cond := ["food is dietary supplement and paragraphs (a) and (b) inapplicable"], refs := [⟨UsLaw.Cfr.T21.«s1.503», "", none⟩, ⟨UsLaw.Cfr.T21.«s1.504», "", none⟩, ⟨UsLaw.Cfr.T21.«s1.505», "", none⟩, ⟨UsLaw.Cfr.T21.«s1.506», "", none⟩, ⟨UsLaw.Cfr.T21.«s1.507», "", none⟩, ⟨UsLaw.Cfr.T21.«s1.508», "", none⟩, ⟨UsLaw.Cfr.T21.«s1.509», "", none⟩, ⟨UsLaw.Cfr.T21.«s1.510», "", none⟩], quote := "You must establish and follow written procedures" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.511», "ii", some 3⟩, rules := [{ kind := .duty, who := "importer", what := "determine, base on evaluation, and document required verification activities", when := "before importing dietary supplement from foreign supplier", refs := [⟨UsLaw.Cfr.T21.«s1.505», "", none⟩], quote := "you must determine and document which verification" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.511», "ii/A", some 4⟩, rules := [{ kind := .definition, who := "appropriate verification activity", what := "onsite audits as specified in paragraph (c)(5)(i)(A)", quote := "Onsite audits as specified in paragraph (c)(5)(i)(A)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.511», "ii/B", some 5⟩, rules := [{ kind := .definition, who := "appropriate verification activity", what := "sampling and testing of food specified in (c)(5)(i)(B)", quote := "Sampling and testing of a food as" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.511», "ii/C", some 6⟩, rules := [{ kind := .definition, who := "appropriate verification activity", what := "review of foreign supplier's relevant food safety records", quote := "Review of the foreign supplier's relevant food" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.511», "ii/D", some 7⟩, rules := [{ kind := .duty, who := "importer", what := "conduct or obtain documentation of verification activities before importing", when := "before importing dietary supplement and periodically thereafter", quote := "you must conduct (and document) or obtain" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.511», "ii/D/1", some 8⟩, rules := [{ kind := .duty, who := "qualified auditor", what := "perform onsite audit of foreign supplier", quote := "An onsite audit of a foreign supplier" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.511», "ii/D/2", some 9⟩, rules := [{ kind := .duty, who := "qualified auditor", what := "consider part 111 and review supplier's written food safety plan", quote := "The onsite audit must consider the applicable" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.511», "ii/D/3", some 10⟩, rules := [{ kind := .exemption, who := "onsite audit", what := "exempt from subpart M if conducted solely under paragraph (c)(5)", quote := "the audit is not subject to the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.511», "ii/D/4", some 11⟩, rules := [{ kind := .duty, who := "importer", what := "retain documentation of each onsite audit including specified audit details", quote := "You must retain documentation of each onsite" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.511», "ii/D/5", some 12⟩, rules := [{ kind := .permission, who := "importer", what := "substitute specified inspection results for required onsite audit", when := "inspection conducted within 1 year of required audit", refs := [⟨UsLaw.Cfr.T21.«s1.511», "ii/D/5/i", some 13⟩, ⟨UsLaw.Cfr.T21.«s1.511», "ii/D/5/ii", some 14⟩], quote := "inspection results may be substituted for an" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.511», "ii/D/5/i", some 13⟩, rules := [{ kind := .definition, who := "substitute inspection results", what := "written results of inspection by FDA, USDA, or state/local/tribal agencies", quote := "The written results of appropriate inspection of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.511», "ii/D/5/ii", some 14⟩, rules := [{ kind := .duty, who := "importer", what := "retain documentation of sampling and testing, record reviews, and activities", quote := "You must retain documentation of each sampling" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+      { loc := ⟨UsLaw.Cfr.T21.«s1.511», "c/2/ii", some 6⟩, rules := [{ kind := .duty, who := "importer", what := "determine, base on evaluation, and document required verification activities", when := "before importing dietary supplement from foreign supplier", refs := [⟨UsLaw.Cfr.T21.«s1.505», "", none⟩], quote := "you must determine and document which verification" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.511», "c/4/ii/A", some 11⟩, rules := [{ kind := .definition, who := "appropriate verification activity", what := "onsite audits as specified in paragraph (c)(5)(i)(A)", quote := "Onsite audits as specified in paragraph (c)(5)(i)(A)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.511», "c/4/ii/B", some 12⟩, rules := [{ kind := .definition, who := "appropriate verification activity", what := "sampling and testing of food specified in (c)(5)(i)(B)", quote := "Sampling and testing of a food as" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.511», "c/4/ii/C", some 13⟩, rules := [{ kind := .definition, who := "appropriate verification activity", what := "review of foreign supplier's relevant food safety records", quote := "Review of the foreign supplier's relevant food" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.511», "c/4/ii/D", some 14⟩, rules := [{ kind := .duty, who := "importer", what := "conduct or obtain documentation of verification activities before importing", when := "before importing dietary supplement and periodically thereafter", quote := "you must conduct (and document) or obtain" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.511», "c/5/i/A/1", some 19⟩, rules := [{ kind := .duty, who := "qualified auditor", what := "perform onsite audit of foreign supplier", quote := "An onsite audit of a foreign supplier" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.511», "c/5/i/A/2", some 20⟩, rules := [{ kind := .duty, who := "qualified auditor", what := "consider part 111 and review supplier's written food safety plan", quote := "The onsite audit must consider the applicable" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.511», "c/5/i/A/3", some 21⟩, rules := [{ kind := .exemption, who := "onsite audit", what := "exempt from subpart M if conducted solely under paragraph (c)(5)", quote := "the audit is not subject to the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.511», "c/5/i/A/4", some 22⟩, rules := [{ kind := .duty, who := "importer", what := "retain documentation of each onsite audit including specified audit details", quote := "You must retain documentation of each onsite" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.511», "c/5/i/A/5", some 23⟩, rules := [{ kind := .permission, who := "importer", what := "substitute specified inspection results for required onsite audit", when := "inspection conducted within 1 year of required audit", refs := [⟨UsLaw.Cfr.T21.«s1.511», "c/5/i/A/5/i", some 24⟩, ⟨UsLaw.Cfr.T21.«s1.511», "c/5/i/A/5/ii", some 25⟩], quote := "inspection results may be substituted for an" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.511», "c/5/i/A/5/i", some 24⟩, rules := [{ kind := .definition, who := "substitute inspection results", what := "written results of inspection by FDA, USDA, or state/local/tribal agencies", quote := "The written results of appropriate inspection of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.511», "c/5/i/A/5/ii", some 25⟩, rules := [{ kind := .duty, who := "importer", what := "retain documentation of sampling and testing, record reviews, and activities", quote := "You must retain documentation of each sampling" }] }],
+    worded := [some 0, some 1, some 2, some 6, some 11, some 12, some 13, some 14, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
 
 noncomputable def c_s1_512 : Coverage :=
   { sec := UsLaw.Cfr.T21.«s1.512»,
@@ -439,15 +469,15 @@ noncomputable def c_s1_512 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T21.«s1.512», "a/2/ii", some 4⟩, rules := [{ kind := .effect, who := "§ 1.512", what := "section applies if importing produce from non-covered farm", refs := [⟨UsLaw.Cfr.T21.«s1.512», "", none⟩, ⟨UsLaw.Cfr.T21.«s112.4», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s112.4», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s112.5», "", none⟩], quote := "importing produce from a foreign supplier" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s1.512», "a/2/iii", some 5⟩, rules := [{ kind := .effect, who := "§ 1.512", what := "section applies if importing shell eggs from specified supplier", refs := [⟨UsLaw.Cfr.T21.«s1.512», "", none⟩], quote := "importing shell eggs from a foreign supplier" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s1.512», "b", some 6⟩, rules := [{ kind := .duty, who := "importer", what := "document meeting very small importer definition", cond := ["choosing section compliance"], when := "before importing and annually by December 31", refs := [⟨UsLaw.Cfr.T21.«s1.500», "", none⟩], quote := "must document that you meet the definition" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.512», "ii", some 7⟩, rules := [{ kind := .duty, who := "importer", what := "obtain written assurance supplier meets criteria", cond := ["importing from specified small supplier", "choosing section compliance"], when := "before approving and annually by December 31", refs := [⟨UsLaw.Cfr.T21.«s1.512», "a/2", some 2⟩], quote := "must obtain written assurance that your" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.512», "ii/A", some 8⟩, rules := [{ kind := .duty, who := "importer", what := "include brief description of preventive controls in assurance", refs := [⟨UsLaw.Cfr.T21.«s1.512», "ii", some 7⟩], quote := "A brief description of the preventive" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.512», "ii/B", some 9⟩, rules := [{ kind := .duty, who := "importer", what := "include statement of compliance with food safety law", refs := [⟨UsLaw.Cfr.T21.«s1.512», "ii", some 7⟩], quote := "A statement that the supplier is" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.512», "ii/C", some 10⟩, rules := [{ kind := .duty, who := "importer", what := "keep records legible and stored to prevent loss", quote := "records must be legible and stored" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.512», "ii/C/1", some 11⟩, rules := [{ kind := .duty, who := "importer", what := "evaluate and document foreign supplier compliance history", cond := ["importing from small foreign supplier", "not very small importer"], exc := ["reviewing evaluation by other entity"], when := "approving foreign suppliers", refs := [⟨UsLaw.Cfr.T21.«s1.512», "a/2", some 2⟩], quote := "you must evaluate the applicable FDA" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.512», "ii/C/2", some 12⟩, rules := [{ kind := .duty, who := "importer", what := "approve and document foreign suppliers based on evaluation", refs := [⟨UsLaw.Cfr.T21.«s1.512», "ii/C/1", some 11⟩], quote := "must approve your foreign suppliers on" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.512», "ii/C/3/i", some 14⟩, rules := [{ kind := .duty, who := "importer", what := "establish and follow written procedures using approved suppliers", refs := [⟨UsLaw.Cfr.T21.«s1.512», "ii/C/1", some 11⟩], quote := "establish and follow written procedures to ensure" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.512», "ii/C/3/ii", some 15⟩, rules := [{ kind := .permission, who := "importer", what := "rely on entity other than foreign supplier for procedures", refs := [⟨UsLaw.Cfr.T21.«s1.512», "ii/C/3/i", some 14⟩], quote := "may rely on an entity other than" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15] }
+      { loc := ⟨UsLaw.Cfr.T21.«s1.512», "b/1/ii", some 11⟩, rules := [{ kind := .duty, who := "importer", what := "obtain written assurance supplier meets criteria", cond := ["importing from specified small supplier", "choosing section compliance"], when := "before approving and annually by December 31", refs := [⟨UsLaw.Cfr.T21.«s1.512», "a/2", some 2⟩], quote := "must obtain written assurance that your" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.512», "b/3/ii/A", some 16⟩, rules := [{ kind := .duty, who := "importer", what := "include brief description of preventive controls in assurance", refs := [⟨UsLaw.Cfr.T21.«s1.512», "b/1/ii", some 11⟩], quote := "A brief description of the preventive" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.512», "b/3/ii/B", some 17⟩, rules := [{ kind := .duty, who := "importer", what := "include statement of compliance with food safety law", refs := [⟨UsLaw.Cfr.T21.«s1.512», "b/1/ii", some 11⟩], quote := "A statement that the supplier is" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.512», "b/5/i/C", some 25⟩, rules := [{ kind := .duty, who := "importer", what := "keep records legible and stored to prevent loss", quote := "records must be legible and stored" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.512», "c/1", some 40⟩, rules := [{ kind := .duty, who := "importer", what := "evaluate and document foreign supplier compliance history", cond := ["importing from small foreign supplier", "not very small importer"], exc := ["reviewing evaluation by other entity"], when := "approving foreign suppliers", refs := [⟨UsLaw.Cfr.T21.«s1.512», "a/2", some 2⟩], quote := "you must evaluate the applicable FDA" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.512», "c/2", some 46⟩, rules := [{ kind := .duty, who := "importer", what := "approve and document foreign suppliers based on evaluation", refs := [⟨UsLaw.Cfr.T21.«s1.512», "c/1", some 40⟩], quote := "must approve your foreign suppliers on" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.512», "c/3/i", some 48⟩, rules := [{ kind := .duty, who := "importer", what := "establish and follow written procedures using approved suppliers", refs := [⟨UsLaw.Cfr.T21.«s1.512», "c/1", some 40⟩], quote := "establish and follow written procedures to ensure" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.512», "c/3/ii", some 49⟩, rules := [{ kind := .permission, who := "importer", what := "rely on entity other than foreign supplier for procedures", refs := [⟨UsLaw.Cfr.T21.«s1.512», "c/3/i", some 48⟩], quote := "may rely on an entity other than" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 11, some 16, some 17, some 25, some 40, some 46, some 48, some 49] }
 
 noncomputable def c_s1_513 : Coverage :=
   { sec := UsLaw.Cfr.T21.«s1.513»,
@@ -479,8 +509,8 @@ noncomputable def c_s1_600 : Coverage :=
         { kind := .definition, who := "Audit", what := "systematic functionally independent examination of eligible entity", refs := [⟨UsLaw.Usc.T21.«s374», "", none⟩], quote := "Audit means the systematic and functionally" },
         { kind := .definition, who := "Audit agent", what := "qualified individual employee or agent of accredited certification body", quote := "Audit agent means an individual who" },
         { kind := .definition, who := "Consultative audit", what := "audit of eligible entity under paragraph criteria", quote := "Consultative audit means an audit of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.600», "i", some 5⟩, rules := [{ kind := .effect, who := "Consultative audit criterion 1", what := "determine compliance with FD&C Act, regulations, and industry standards", quote := "To determine whether such entity is" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.600», "ii", some 6⟩, rules := [{ kind := .effect, who := "Consultative audit criterion 2", what := "results are for internal purposes and in preparation for regulatory audit", quote := "The results of which are for" },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.600», "i", some 5⟩, rules := [{ kind := .effect, who := "Consultative audit criterion 1", what := "determine compliance with FD&C Act, regulations, and industry standards", quote := "To determine whether such entity is" },
+        { kind := .effect, who := "Consultative audit criterion 2", what := "results are for internal purposes and in preparation for regulatory audit", quote := "The results of which are for" },
         { kind := .definition, who := "Direct accreditation", what := "accreditation of third-party certification body by FDA", quote := "Direct accreditation means accreditation of a" },
         { kind := .definition, who := "Eligible entity", what := "foreign entity in import supply chain choosing food safety audit", quote := "Eligible entity means a foreign entity" },
         { kind := .definition, who := "Facility", what := "structure or structures of eligible entity under one ownership", quote := "Facility means any structure, or structures" },
@@ -492,13 +522,13 @@ noncomputable def c_s1_600 : Coverage :=
         { kind := .definition, who := "Foreign cooperative", what := "autonomous association united to aggregate food for export to US", quote := "Foreign cooperative means an autonomous association" },
         { kind := .definition, who := "Recognized accreditation body", what := "accreditation body FDA determines meets subpart requirements", quote := "Recognized accreditation body means an accreditation" },
         { kind := .definition, who := "Regulatory audit", what := "audit of an eligible entity under paragraph criteria", quote := "Regulatory audit means an audit of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.600», "ii/i", some 7⟩, rules := [{ kind := .effect, who := "Regulatory audit criterion 1", what := "determine compliance with FD&C Act and FDA regulations", quote := "To determine whether such entity is" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.600», "ii/ii", some 8⟩, rules := [{ kind := .effect, who := "Regulatory audit criterion 2", what := "results determine eligibility under section 801(q) or 806", refs := [⟨UsLaw.Usc.T21.«s381», "q", some 112⟩, ⟨UsLaw.Usc.T21.«s384b», "", none⟩], quote := "The results of which are used" },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.600», "i/i", some 6⟩, rules := [{ kind := .effect, who := "Regulatory audit criterion 1", what := "determine compliance with FD&C Act and FDA regulations", quote := "To determine whether such entity is" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.600», "i/ii", some 7⟩, rules := [{ kind := .effect, who := "Regulatory audit criterion 2", what := "results determine eligibility under section 801(q) or 806", refs := [⟨UsLaw.Usc.T21.«s381», "q", some 112⟩, ⟨UsLaw.Usc.T21.«s384b», "", none⟩], quote := "The results of which are used" },
         { kind := .definition, who := "Relinquishment", what := "voluntary cession of accreditation or recognition authority prior to expiration", quote := "Relinquishment means: (i) With respect" },
         { kind := .definition, who := "Self-assessment", what := "evaluation of competency and capacity by body itself", quote := "Self-assessment means an evaluation conducted by" },
         { kind := .definition, who := "Third-party certification body", what := "foreign government, agency, cooperative, or other eligible entity", refs := [⟨UsLaw.Usc.T21.«s384d», "a/3", some 3⟩], quote := "Third-party certification body has the same" },
         { kind := .permission, who := "third-party certification body", what := "use audit agents to conduct food safety audits", cond := ["accredited"], quote := "Once accredited, a third-party certification body" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
 
 noncomputable def c_s1_601 : Coverage :=
   { sec := UsLaw.Cfr.T21.«s1.601»,
@@ -508,20 +538,20 @@ noncomputable def c_s1_601 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T21.«s1.601», "b/1", some 2⟩, rules := [{ kind := .other, who := "certification body", what := "seeking accreditation for conducting food safety audits", quote := "Conducting food safety audits; and" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s1.601», "b/2", some 3⟩, rules := [{ kind := .other, who := "certification body", what := "seeking accreditation for issuing section 801(q) or 806 certifications", refs := [⟨UsLaw.Usc.T21.«s381», "q", some 112⟩, ⟨UsLaw.Usc.T21.«s384b», "", none⟩], quote := "Issuing certifications that may be used" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s1.601», "c", some 4⟩, rules := [{ kind := .other, who := "eligible entity", what := "seeking food safety audit or certification under subpart", quote := "Any eligible entity seeking a food" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.601», "d", some 5⟩, rules := [{ kind := .exemption, who := "eligible entity facility", what := "section 801(q) certification not required for alcoholic beverages", cond := ["foreign facility requiring Treasury permit if domestic", "registered under FD&C Act section 415"], refs := [⟨UsLaw.Cfr.T21.«s1.601», "d/A", some 6⟩, ⟨UsLaw.Cfr.T21.«s1.601», "d/B", some 7⟩, ⟨UsLaw.Usc.T21.«s381», "q", some 112⟩], quote := "Any certification required under section 801(q)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.601», "d/A", some 6⟩, rules := [{ kind := .effect, who := "eligible entity facility", what := "condition: facility would require Treasury permit or registration if domestic", refs := [⟨UsLaw.Usc.T26.«stE», "ch51", some 0⟩], quote := "Under the Federal Alcohol Administration Act" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.601», "d/B", some 7⟩, rules := [{ kind := .effect, who := "eligible entity facility", what := "condition: facility required to register under FD&C Act section 415", refs := [⟨UsLaw.Usc.T21.«s350d», "", none⟩], quote := "Under section 415 of the FD&C" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.601», "ii", some 8⟩, rules := [{ kind := .exemption, who := "facility described in paragraph (d)(1)(i)", what := "section 801(q) certification not required for non-alcoholic food", cond := ["prepackaged preventing direct human contact", "sales not exceeding 5 percent"], amt := "5 percent", refs := [⟨UsLaw.Cfr.T21.«s1.601», "d", some 5⟩, ⟨UsLaw.Cfr.T21.«s1.601», "ii/A", some 9⟩, ⟨UsLaw.Cfr.T21.«s1.601», "ii/B", some 10⟩, ⟨UsLaw.Usc.T21.«s381», "q", some 112⟩], quote := "Any certification required under section 801(q)" },
-        { kind := .exemption, who := "importer", what := "section 801(q) certification not required for raw materials or ingredients", cond := ["used in alcoholic beverages", "manufacturing performed by importer", "importer registered and exempt"], refs := [⟨UsLaw.Cfr.T21.«s1.601», "ii/C", some 11⟩, ⟨UsLaw.Cfr.T21.«s1.601», "ii/D", some 12⟩, ⟨UsLaw.Usc.T21.«s381», "q", some 112⟩], quote := "Any certification required under section 801(q)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.601», "ii/A", some 9⟩, rules := [{ kind := .effect, who := "food", what := "condition: received and distributed in prepackaged protective form", quote := "Is received and distributed in prepackaged" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.601», "ii/B", some 10⟩, rules := [{ kind := .effect, who := "food", what := "condition: constitutes at most 5 percent of facility sales", amt := "5 percent", quote := "Constitutes not more than 5 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.601», "ii/C", some 11⟩, rules := [{ kind := .effect, who := "importer", what := "condition: importer required to register under FD&C Act section 415", refs := [⟨UsLaw.Usc.T21.«s350d», "", none⟩], quote := "The importer is required to register" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.601», "ii/D", some 12⟩, rules := [{ kind := .effect, who := "importer", what := "condition: importer exempt from part 117 under section 117.5(i)", refs := [⟨UsLaw.Cfr.T21.«s117.5», "i", some 71⟩], quote := "The importer is exempt from the" },
-        { kind := .exemption, who := "person importing meat, poultry, or egg products", what := "section 801(q) certification does not apply", refs := [⟨UsLaw.Cfr.T21.«s1.601», "ii/D/i", some 13⟩, ⟨UsLaw.Cfr.T21.«s1.601», "ii/D/ii", some 14⟩, ⟨UsLaw.Cfr.T21.«s1.601», "ii/D/iii", some 15⟩, ⟨UsLaw.Usc.T21.«s381», "q", some 112⟩], quote := "Any certification required under section 801(q)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.601», "ii/D/i", some 13⟩, rules := [{ kind := .effect, who := "meat food products", what := "condition: subject to USDA requirements under FMIA at importation", quote := "Meat food products that at the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.601», "ii/D/ii", some 14⟩, rules := [{ kind := .effect, who := "poultry products", what := "condition: subject to USDA requirements under PPIA at importation", quote := "Poultry products that at the time" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.601», "ii/D/iii", some 15⟩, rules := [{ kind := .effect, who := "egg products", what := "condition: subject to USDA requirements under EPIA at importation", quote := "Egg products that at the time" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+      { loc := ⟨UsLaw.Cfr.T21.«s1.601», "d", some 5⟩, rules := [{ kind := .exemption, who := "eligible entity facility", what := "section 801(q) certification not required for alcoholic beverages", cond := ["foreign facility requiring Treasury permit if domestic", "registered under FD&C Act section 415"], refs := [⟨UsLaw.Cfr.T21.«s1.601», "d/1/i/A", some 8⟩, ⟨UsLaw.Cfr.T21.«s1.601», "d/1/i/B", some 9⟩, ⟨UsLaw.Usc.T21.«s381», "q", some 112⟩], quote := "Any certification required under section 801(q)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.601», "d/1/i/A", some 8⟩, rules := [{ kind := .effect, who := "eligible entity facility", what := "condition: facility would require Treasury permit or registration if domestic", quote := "Under the Federal Alcohol Administration Act" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.601», "d/1/i/B", some 9⟩, rules := [{ kind := .effect, who := "eligible entity facility", what := "condition: facility required to register under FD&C Act section 415", refs := [⟨UsLaw.Usc.T21.«s350d», "", none⟩], quote := "Under section 415 of the FD&C" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.601», "d/1/ii", some 10⟩, rules := [{ kind := .exemption, who := "facility described in paragraph (d)(1)(i)", what := "section 801(q) certification not required for non-alcoholic food", cond := ["prepackaged preventing direct human contact", "sales not exceeding 5 percent"], amt := "5 percent", refs := [⟨UsLaw.Cfr.T21.«s1.601», "d", some 5⟩, ⟨UsLaw.Cfr.T21.«s1.601», "d/1/ii/A", some 11⟩, ⟨UsLaw.Cfr.T21.«s1.601», "d/1/ii/B", some 12⟩, ⟨UsLaw.Usc.T21.«s381», "q", some 112⟩], quote := "Any certification required under section 801(q)" },
+        { kind := .exemption, who := "importer", what := "section 801(q) certification not required for raw materials or ingredients", cond := ["used in alcoholic beverages", "manufacturing performed by importer", "importer registered and exempt"], refs := [⟨UsLaw.Cfr.T21.«s1.601», "d/1/iii/C", some 16⟩, ⟨UsLaw.Cfr.T21.«s1.601», "d/1/iii/D", some 17⟩, ⟨UsLaw.Usc.T21.«s381», "q", some 112⟩], quote := "Any certification required under section 801(q)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.601», "d/1/ii/A", some 11⟩, rules := [{ kind := .effect, who := "food", what := "condition: received and distributed in prepackaged protective form", quote := "Is received and distributed in prepackaged" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.601», "d/1/ii/B", some 12⟩, rules := [{ kind := .effect, who := "food", what := "condition: constitutes at most 5 percent of facility sales", amt := "5 percent", quote := "Constitutes not more than 5 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.601», "d/1/iii/C", some 16⟩, rules := [{ kind := .effect, who := "importer", what := "condition: importer required to register under FD&C Act section 415", refs := [⟨UsLaw.Usc.T21.«s350d», "", none⟩], quote := "The importer is required to register" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.601», "d/1/iii/D", some 17⟩, rules := [{ kind := .effect, who := "importer", what := "condition: importer exempt from part 117 under section 117.5(i)", refs := [⟨UsLaw.Cfr.T21.«s117.5», "i", some 71⟩], quote := "The importer is exempt from the" },
+        { kind := .exemption, who := "person importing meat, poultry, or egg products", what := "section 801(q) certification does not apply", refs := [⟨UsLaw.Cfr.T21.«s1.601», "d/2/i", some 19⟩, ⟨UsLaw.Cfr.T21.«s1.601», "d/2/ii", some 20⟩, ⟨UsLaw.Cfr.T21.«s1.601», "d/2/iii", some 21⟩, ⟨UsLaw.Usc.T21.«s381», "q", some 112⟩], quote := "Any certification required under section 801(q)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.601», "d/2/i", some 19⟩, rules := [{ kind := .effect, who := "meat food products", what := "condition: subject to USDA requirements under FMIA at importation", quote := "Meat food products that at the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.601», "d/2/ii", some 20⟩, rules := [{ kind := .effect, who := "poultry products", what := "condition: subject to USDA requirements under PPIA at importation", quote := "Poultry products that at the time" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.601», "d/2/iii", some 21⟩, rules := [{ kind := .effect, who := "egg products", what := "condition: subject to USDA requirements under EPIA at importation", quote := "Egg products that at the time" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 8, some 9, some 10, some 11, some 12, some 16, some 17, some 19, some 20, some 21] }
 
 noncomputable def c_s1_610 : Coverage :=
   { sec := UsLaw.Cfr.T21.«s1.610»,
@@ -1238,7 +1268,7 @@ noncomputable def c_s1_71 : Coverage :=
         { kind := .definition, who := "Food", what := "food as defined in section 201(f) FD&C Act", refs := [⟨UsLaw.Usc.T21.«s321», "f", some 7⟩], quote := "Food means food as defined in" },
         { kind := .definition, who := "Food contact substance", what := "substance under section 409(h)(6) FD&C Act lacking food technical effect", refs := [⟨UsLaw.Usc.T21.«s348», "h/6", some 66⟩], quote := "Food contact substance means any substance" },
         { kind := .definition, who := "HCT/Ps", what := "human cells, tissues, or cellular or tissue-based products under § 1271.3(d)", refs := [⟨UsLaw.Cfr.T21.«s1271.3», "d", some 5⟩], quote := "HCT/Ps means human cells, tissues" },
-        { kind := .definition, who := "Low-acid canned food", what := "thermally processed low-acid food in hermetically sealed container", refs := [⟨UsLaw.Cfr.T21.«s113.3», "n", some 17⟩, ⟨UsLaw.Cfr.T21.«s113.3», "j", some 13⟩], quote := "Low-acid canned food means a thermally" },
+        { kind := .definition, who := "Low-acid canned food", what := "thermally processed low-acid food in hermetically sealed container", refs := [⟨UsLaw.Cfr.T21.«s113.3», "n", some 19⟩, ⟨UsLaw.Cfr.T21.«s113.3», "j", some 15⟩], quote := "Low-acid canned food means a thermally" },
         { kind := .definition, who := "Medical device", what := "human device as defined in section 201(h) FD&C Act", refs := [⟨UsLaw.Usc.T21.«s321», "h", some 11⟩], quote := "Medical device means a device as" },
         { kind := .definition, who := "Radiation-emitting electronic product", what := "electronic product as defined in section 531 FD&C Act", refs := [⟨UsLaw.Usc.T21.«s360hh», "", none⟩], quote := "Radiation-emitting electronic product means an electronic" },
         { kind := .definition, who := "Tobacco product", what := "tobacco product under section 201(rr) FD&C Act", refs := [⟨UsLaw.Usc.T21.«s321», "rr", some 132⟩], quote := "Tobacco product means a tobacco product" },
@@ -1535,33 +1565,10 @@ noncomputable def c_s1_918 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T21.«s1.918», "b", some 1⟩, rules := [{ kind := .duty, who := "petitioner", what := "present information showing waiver avoids unsafe food and serves public interest", refs := [⟨UsLaw.Cfr.T21.«s1.918», "", none⟩], quote := "Present information demonstrating that the waiver will" }] }],
     worded := [none, some 0, some 1] }
 
-noncomputable def c_s1_920 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s1.920»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s1.920», "", none⟩, rules := [{ kind := .effect, who := "FDA", what := "presume petition information and comments are nonexempt and public", quote := "We will presume that information submitted in" }] }],
-    worded := [none] }
-
-noncomputable def c_s1_922 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s1.922»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s1.922», "", none⟩, rules := [{ kind := .power, who := "CFSAN or CVM official", what := "respond to petition requesting waiver", quote := "will respond to a petition requesting a" }] }],
-    worded := [none] }
-
-noncomputable def c_s1_924 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s1.924»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s1.924», "a", some 0⟩, rules := [{ kind := .effect, who := "§ 10.30 procedures", what := "govern FDA response to waiver petition", refs := [⟨UsLaw.Cfr.T21.«s10.30», "", none⟩], quote := "procedures set forth in § 10.30" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.924», "b", some 1⟩, rules := [{ kind := .duty, who := "FDA", what := "publish notice in Federal Register requesting views on filed petition", refs := [⟨UsLaw.Cfr.T21.«s10.30», "h/3", some 22⟩], quote := "we will publish a notice in the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.924», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.924», "c/1", some 3⟩, rules := [{ kind := .duty, who := "FDA", what := "publish notice in Federal Register setting forth granted waiver", cond := ["FDA grants petition in whole or in part"], refs := [⟨UsLaw.Cfr.T21.«s1.924», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s10.30», "e/3", some 14⟩], quote := "publish a notice in the Federal Register" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.924», "c/2", some 4⟩, rules := [{ kind := .duty, who := "FDA", what := "explain reasons for denial in written response to petitioner", cond := ["FDA denies petition"], refs := [⟨UsLaw.Cfr.T21.«s1.924», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s10.30», "e/3", some 14⟩], quote := "our written response to the petitioner will" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.924», "d", some 5⟩, rules := [{ kind := .duty, who := "FDA", what := "make accessible to public and periodically update list of petitions", quote := "We will make readily accessible to the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def all : List Coverage := [c_s1_378, c_s1_379, c_s1_380, c_s1_381, c_s1_382, c_s1_383, c_s1_384, c_s1_391, c_s1_392, c_s1_393, c_s1_4, c_s1_401, c_s1_402, c_s1_403, c_s1_404, c_s1_405, c_s1_406, c_s1_500, c_s1_501, c_s1_502, c_s1_503, c_s1_504, c_s1_505, c_s1_506, c_s1_507, c_s1_508, c_s1_509, c_s1_510, c_s1_511, c_s1_512, c_s1_513, c_s1_514, c_s1_600, c_s1_601, c_s1_610, c_s1_611, c_s1_612, c_s1_613, c_s1_614, c_s1_615, c_s1_620, c_s1_621, c_s1_622, c_s1_623, c_s1_624, c_s1_625, c_s1_630, c_s1_631, c_s1_632, c_s1_633, c_s1_634, c_s1_635, c_s1_636, c_s1_640, c_s1_641, c_s1_642, c_s1_643, c_s1_644, c_s1_645, c_s1_650, c_s1_651, c_s1_652, c_s1_653, c_s1_654, c_s1_655, c_s1_656, c_s1_657, c_s1_658, c_s1_660, c_s1_661, c_s1_662, c_s1_663, c_s1_664, c_s1_665, c_s1_666, c_s1_670, c_s1_671, c_s1_672, c_s1_680, c_s1_681, c_s1_690, c_s1_691, c_s1_692, c_s1_693, c_s1_694, c_s1_695, c_s1_70, c_s1_700, c_s1_705, c_s1_71, c_s1_710, c_s1_715, c_s1_72, c_s1_720, c_s1_725, c_s1_73, c_s1_74, c_s1_75, c_s1_76, c_s1_77, c_s1_78, c_s1_79, c_s1_80, c_s1_81, c_s1_83, c_s1_90, c_s1_900, c_s1_902, c_s1_904, c_s1_906, c_s1_908, c_s1_91, c_s1_910, c_s1_912, c_s1_914, c_s1_916, c_s1_918, c_s1_920, c_s1_922, c_s1_924]
+noncomputable def all : List Coverage := [c_s1_363, c_s1_368, c_s1_377, c_s1_378, c_s1_379, c_s1_380, c_s1_381, c_s1_382, c_s1_383, c_s1_384, c_s1_391, c_s1_392, c_s1_393, c_s1_4, c_s1_401, c_s1_402, c_s1_403, c_s1_404, c_s1_405, c_s1_406, c_s1_500, c_s1_501, c_s1_502, c_s1_503, c_s1_504, c_s1_505, c_s1_506, c_s1_507, c_s1_508, c_s1_509, c_s1_510, c_s1_511, c_s1_512, c_s1_513, c_s1_514, c_s1_600, c_s1_601, c_s1_610, c_s1_611, c_s1_612, c_s1_613, c_s1_614, c_s1_615, c_s1_620, c_s1_621, c_s1_622, c_s1_623, c_s1_624, c_s1_625, c_s1_630, c_s1_631, c_s1_632, c_s1_633, c_s1_634, c_s1_635, c_s1_636, c_s1_640, c_s1_641, c_s1_642, c_s1_643, c_s1_644, c_s1_645, c_s1_650, c_s1_651, c_s1_652, c_s1_653, c_s1_654, c_s1_655, c_s1_656, c_s1_657, c_s1_658, c_s1_660, c_s1_661, c_s1_662, c_s1_663, c_s1_664, c_s1_665, c_s1_666, c_s1_670, c_s1_671, c_s1_672, c_s1_680, c_s1_681, c_s1_690, c_s1_691, c_s1_692, c_s1_693, c_s1_694, c_s1_695, c_s1_70, c_s1_700, c_s1_705, c_s1_71, c_s1_710, c_s1_715, c_s1_72, c_s1_720, c_s1_725, c_s1_73, c_s1_74, c_s1_75, c_s1_76, c_s1_77, c_s1_78, c_s1_79, c_s1_80, c_s1_81, c_s1_83, c_s1_90, c_s1_900, c_s1_902, c_s1_904, c_s1_906, c_s1_908, c_s1_91, c_s1_910, c_s1_912, c_s1_914, c_s1_916, c_s1_918]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s1_378, c_s1_379, c_s1_380, c_s1_381, c_s1_382, c_s1_383, c_s1_384, c_s1_391, c_s1_392, c_s1_393, c_s1_4, c_s1_401, c_s1_402, c_s1_403, c_s1_404, c_s1_405, c_s1_406, c_s1_500, c_s1_501, c_s1_502, c_s1_503, c_s1_504, c_s1_505, c_s1_506, c_s1_507, c_s1_508, c_s1_509, c_s1_510, c_s1_511, c_s1_512, c_s1_513, c_s1_514, c_s1_600, c_s1_601, c_s1_610, c_s1_611, c_s1_612, c_s1_613, c_s1_614, c_s1_615, c_s1_620].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s1_363, c_s1_368, c_s1_377, c_s1_378, c_s1_379, c_s1_380, c_s1_381, c_s1_382, c_s1_383, c_s1_384, c_s1_391, c_s1_392, c_s1_393, c_s1_4, c_s1_401, c_s1_402, c_s1_403, c_s1_404, c_s1_405, c_s1_406, c_s1_500, c_s1_501, c_s1_502, c_s1_503, c_s1_504, c_s1_505, c_s1_506, c_s1_507, c_s1_508, c_s1_509, c_s1_510, c_s1_511, c_s1_512, c_s1_513, c_s1_514, c_s1_600, c_s1_601, c_s1_610, c_s1_611, c_s1_612, c_s1_613, c_s1_614, c_s1_615, c_s1_620].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s1_621, c_s1_622, c_s1_623, c_s1_624, c_s1_625, c_s1_630, c_s1_631, c_s1_632, c_s1_633, c_s1_634, c_s1_635, c_s1_636, c_s1_640, c_s1_641, c_s1_642, c_s1_643, c_s1_644, c_s1_645, c_s1_650, c_s1_651, c_s1_652, c_s1_653, c_s1_654, c_s1_655, c_s1_656, c_s1_657, c_s1_658, c_s1_660, c_s1_661, c_s1_662, c_s1_663, c_s1_664, c_s1_665, c_s1_666].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s1_670, c_s1_671, c_s1_672, c_s1_680, c_s1_681, c_s1_690, c_s1_691, c_s1_692, c_s1_693, c_s1_694, c_s1_695, c_s1_70, c_s1_700, c_s1_705, c_s1_71, c_s1_710, c_s1_715, c_s1_72, c_s1_720, c_s1_725, c_s1_73, c_s1_74, c_s1_75, c_s1_76, c_s1_77, c_s1_78, c_s1_79, c_s1_80, c_s1_81, c_s1_83, c_s1_90, c_s1_900, c_s1_902, c_s1_904, c_s1_906, c_s1_908, c_s1_91, c_s1_910, c_s1_912, c_s1_914, c_s1_916, c_s1_918, c_s1_920, c_s1_922, c_s1_924].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s1_670, c_s1_671, c_s1_672, c_s1_680, c_s1_681, c_s1_690, c_s1_691, c_s1_692, c_s1_693, c_s1_694, c_s1_695, c_s1_70, c_s1_700, c_s1_705, c_s1_71, c_s1_710, c_s1_715, c_s1_72, c_s1_720, c_s1_725, c_s1_73, c_s1_74, c_s1_75, c_s1_76, c_s1_77, c_s1_78, c_s1_79, c_s1_80, c_s1_81, c_s1_83, c_s1_90, c_s1_900, c_s1_902, c_s1_904, c_s1_906, c_s1_908, c_s1_91, c_s1_910, c_s1_912, c_s1_914, c_s1_916, c_s1_918].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T21.N1

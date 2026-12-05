@@ -1,27 +1,28 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Cfr.T10.S11
-import UsLaw.Cfr.T12.S16
-import UsLaw.Cfr.T14.S20
-import UsLaw.Cfr.T18.S3
+import UsLaw.Cfr.T10.S8
+import UsLaw.Cfr.T12.S22
+import UsLaw.Cfr.T14.S4
 import UsLaw.Cfr.T18.S4
 import UsLaw.Cfr.T22.S4
 import UsLaw.Cfr.T23.S2
-import UsLaw.Cfr.T24.S6
-import UsLaw.Cfr.T29.S21
-import UsLaw.Cfr.T37.S4
-import UsLaw.Cfr.T40.S47
-import UsLaw.Cfr.T40.S61
-import UsLaw.Cfr.T40.S66
+import UsLaw.Cfr.T24.S5
+import UsLaw.Cfr.T29.S11
+import UsLaw.Cfr.T37.S3
+import UsLaw.Cfr.T40.S10
+import UsLaw.Cfr.T40.S27
+import UsLaw.Cfr.T40.S32
+import UsLaw.Cfr.T42.S17
+import UsLaw.Cfr.T42.S18
 import UsLaw.Cfr.T42.S20
-import UsLaw.Cfr.T42.S21
-import UsLaw.Cfr.T42.S23
-import UsLaw.Cfr.T43.S10
-import UsLaw.Cfr.T5.S10
+import UsLaw.Cfr.T43.S6
+import UsLaw.Cfr.T43.S7
+import UsLaw.Cfr.T5.S15
+import UsLaw.Cfr.T5.S16
 import UsLaw.Cfr.T5.S17
 import UsLaw.Cfr.T7.S0
-import UsLaw.Cfr.T7.S52
+import UsLaw.Cfr.T7.S31
 import UsLaw.Cfr.T8.S0
-import UsLaw.Cfr.T8.S1
+import UsLaw.Cfr.T8.S2
 
 namespace UsLaw.Faults.Cfr.ConflictingDefinition.F0
 open UsLaw
@@ -59,7 +60,7 @@ noncomputable def f_614491edb54f : Fault := { id := "614491edb54f", kind := .con
 /-- /us/cfr/t24/s232.800/a: Both apply in Subpart D; A incorporates Subpart B provisions and general endorsement, while B requires endorsement upon the note and incorporates Subpart D provisions. -/
 noncomputable def f_0585813b66db : Fault := { id := "0585813b66db", kind := .conflictingDefinition, site := ⟨UsLaw.Cfr.T24.«s232.800», "a", some 0⟩, words := "contract of insurance", evidence := .overlap ⟨UsLaw.Cfr.T24.«s232.252», "a", some 0⟩ "contract of insurance" "Both apply in Subpart D; A incorporates Subpart B provisions and general endorsement, while B requires endorsement upon the note and incorporates Subpart D provisions.", note := "Both apply in Subpart D; A incorporates Subpart B provisions and general endorsement, while B requires endorsement upon the note and incorporates Subpart D provisions." }
 /-- /us/cfr/t29/s2550.404a-5/i/1/vi/B: Both apply in § 2550.404a-5(i) with different formulas (SEC Form N-1A/N-3/N-4 vs. single-share stock formula), and neither excerpt expressly yields. -/
-noncomputable def f_8193eb1463c1 : Fault := { id := "8193eb1463c1", kind := .conflictingDefinition, site := ⟨UsLaw.Cfr.T29.«s2550.404a-5», "i/1/vi/B", some 95⟩, words := "average annual total return", evidence := .overlap ⟨UsLaw.Cfr.T29.«s2550.404a-5», "h/3", some 78⟩ "average annual total return" "Both apply in § 2550.404a-5(i) with different formulas (SEC Form N-1A/N-3/N-4 vs. single-share stock formula), and neither excerpt expressly yields.", note := "Both apply in § 2550.404a-5(i) with different formulas (SEC Form N-1A/N-3/N-4 vs. single-share stock formula), and neither excerpt expressly yields." }
+noncomputable def f_8193eb1463c1 : Fault := { id := "8193eb1463c1", kind := .conflictingDefinition, site := ⟨UsLaw.Cfr.T29.«s2550.404a-5», "i/1/vi/B", some 97⟩, words := "average annual total return", evidence := .overlap ⟨UsLaw.Cfr.T29.«s2550.404a-5», "h/3", some 80⟩ "average annual total return" "Both apply in § 2550.404a-5(i) with different formulas (SEC Form N-1A/N-3/N-4 vs. single-share stock formula), and neither excerpt expressly yields.", note := "Both apply in § 2550.404a-5(i) with different formulas (SEC Form N-1A/N-3/N-4 vs. single-share stock formula), and neither excerpt expressly yields." }
 /-- /us/cfr/t37/s380.40: In subpart E, both apply without yielding; § 380.7 includes subscription transmissions, while § 380.40 limits Eligible Transmission to nonsubscription transmissions. -/
 noncomputable def f_3f198550ede4 : Fault := { id := "3f198550ede4", kind := .conflictingDefinition, site := ⟨UsLaw.Cfr.T37.«s380.40», "", none⟩, words := "eligible transmission", evidence := .overlap ⟨UsLaw.Cfr.T37.«s380.7», "", none⟩ "eligible transmission" "In subpart E, both apply without yielding; § 380.7 includes subscription transmissions, while § 380.40 limits Eligible Transmission to nonsubscription transmissions.", note := "In subpart E, both apply without yielding; § 380.7 includes subscription transmissions, while § 380.40 limits Eligible Transmission to nonsubscription transmissions." }
 /-- /us/cfr/t37/s380.50: In subpart F, both apply without yielding; § 380.7 includes subscription transmissions, while § 380.50 limits Eligible Transmission to eligible nonsubscription transmissions. -/

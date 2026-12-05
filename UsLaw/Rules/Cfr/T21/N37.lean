@@ -1,1658 +1,1675 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Cfr.T21.S16
-import UsLaw.Cfr.T21.S17
+import UsLaw.Cfr.T21.S19
+import UsLaw.Cfr.T21.S20
 import UsLaw.Cfr.T21.S21
 import UsLaw.Cfr.T21.S22
+import UsLaw.Usc.T21.S1
+import UsLaw.Usc.T42.S14
 
 namespace UsLaw.Rules.Cfr.T21.N37
 open UsLaw
 
-noncomputable def c_s876_5012 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s876.5012»,
+noncomputable def c_s866_3215 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3215»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5012», "a", some 0⟩, rules := [{ kind := .definition, who := "biliary stent, drain, and dilator accessories", what := "manual devices aiding introduction and connection of biliary stents, drains, or dilators", quote := "Biliary stent, drain, and dilator" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5012», "b", some 1⟩, rules := [{ kind := .effect, who := "biliary stent, drain, and dilator accessories", what := "classified as class I general controls", quote := "Class I (general controls)." },
-        { kind := .exemption, who := "biliary stent, drain, and dilator accessories", what := "exempt from premarket notification procedures", exc := ["exceeds § 876.9 limitations"], refs := [⟨UsLaw.Cfr.T21.«s876.9», "", none⟩], quote := "The device is exempt from" }] }],
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3215», "a", some 0⟩, rules := [{ kind := .definition, who := "device to detect and measure non-microbial analyte(s) in human clinical specimens to aid in assessment of patients with suspected sepsis", what := "in vitro device measuring non-microbial analytes in human specimens", quote := "A device to detect and measure" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3215», "b", some 1⟩, rules := [{ kind := .effect, who := "device to detect and measure non-microbial analyte(s) in human clinical specimens to aid in assessment of patients with suspected sepsis", what := "classified as class II subject to special controls", quote := "Class II (special controls)." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3215», "b/1", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "include detailed Indications for Use statement in premarket notification", quote := "Premarket notification submissions must include the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3215», "b/2", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "include detailed documentation of device description in premarket notification", quote := "Premarket notification submissions must include detailed" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3215», "b/3", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "include detailed documentation of analytical studies in premarket notification", quote := "Premarket notification submissions must include detailed documentation of applicable" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3215», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3215», "b/4/i", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "demonstrate adequate device performance relative to well-accepted comparator", quote := "Results must demonstrate adequate device performance" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3215», "b/4/ii", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "demonstrate consistency of device output throughout measuring range", quote := "Clinical sample results must demonstrate consistency" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3215», "b/4/iii", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "include original protocol, study report, and statistical analyses", quote := "Clinical study documentation must include the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3215», "b/5", some 9⟩, rules := [{ kind := .duty, who := "applicant", what := "include evaluation of analyte level in asymptomatic demographic-matched patients", quote := "Premarket notification submissions must include evaluation" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3215», "b/6", some 10⟩, rules := [{ kind := .duty, who := "applicant", what := "document end user device training program offered for risk mitigation", refs := [⟨UsLaw.Cfr.T21.«s820.10», "c", some 6⟩], quote := "you must document an appropriate end" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3215», "b/7", some 11⟩, rules := [{ kind := .duty, who := "applicant", what := "include interpretation, acceptance criteria, and sample limitations in labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b/10", some 52⟩, ⟨UsLaw.Cfr.T21.«s809.10», "b/9", some 51⟩], quote := "A detailed explanation of the interpretation" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s866_3220 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3220»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3220», "a", some 0⟩, rules := [{ kind := .definition, who := "Entamoeba histolytica serological reagents", what := "devices identifying antibodies to Entamoeba histolytica or identifying parasite", quote := "Entamoeba histolytica serological reagents are" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3220», "b", some 1⟩, rules := [{ kind := .effect, who := "Entamoeba histolytica serological reagents", what := "classified as class II special controls", quote := "Class II (special controls)." },
+        { kind := .exemption, who := "Entamoeba histolytica serological reagents", what := "exempt from premarket notification procedures", exc := ["limitation in § 866.9 applies"], refs := [⟨UsLaw.Cfr.T21.«s866.9», "", none⟩], quote := "exempt from the premarket notification procedures" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s876_5015 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s876.5015»,
+noncomputable def c_s866_3225 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3225»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5015», "a", some 0⟩, rules := [{ kind := .definition, who := "pancreatic drainage stent", what := "prescription metallic stent placed to facilitate transmural endoscopic drainage of pancreatic pseudocysts", quote := "A pancreatic drainage stent is" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5015», "b", some 1⟩, rules := [{ kind := .effect, who := "pancreatic drainage stent", what := "classified as class II special controls", refs := [⟨UsLaw.Cfr.T21.«s876.5015», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s876.5015», "b/2", some 3⟩, ⟨UsLaw.Cfr.T21.«s876.5015», "b/3", some 4⟩, ⟨UsLaw.Cfr.T21.«s876.5015», "b/4", some 5⟩, ⟨UsLaw.Cfr.T21.«s876.5015», "b/5", some 14⟩, ⟨UsLaw.Cfr.T21.«s876.5015», "b/6", some 15⟩, ⟨UsLaw.Cfr.T21.«s876.5015», "b/7", some 16⟩], quote := "Class II (special controls)." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5015», "b/1", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate patient-contacting stent and delivery device elements are biocompatible", quote := "The device and elements of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5015», "b/2", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate sterility of patient-contacting device components", quote := "Performance data must demonstrate the sterility of patient-contacting" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5015», "b/3", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "support shelf life demonstrating sterility, package integrity, and functionality", quote := "Performance data must support the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5015», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5015», "b/4/i", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "conduct deployment testing under simulated use conditions", refs := [⟨UsLaw.Cfr.T21.«s876.5015», "b/4", some 5⟩], quote := "Deployment testing of the stent" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5015», "b/4/ii", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "conduct removal force testing demonstrating safe removal and retention under forces", refs := [⟨UsLaw.Cfr.T21.«s876.5015», "b/4", some 5⟩], quote := "Removal force testing must be" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5015», "b/4/iii", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "conduct expansion force testing demonstrating surrounding tissue is not damaged", refs := [⟨UsLaw.Cfr.T21.«s876.5015», "b/4", some 5⟩], quote := "Expansion force testing must be" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5015», "b/4/iv", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "conduct compression force testing demonstrating stent withstands use forces", refs := [⟨UsLaw.Cfr.T21.«s876.5015», "b/4", some 5⟩], quote := "Compression force testing must be" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5015», "b/4/v", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "conduct dimensional verification testing", refs := [⟨UsLaw.Cfr.T21.«s876.5015», "b/4", some 5⟩], quote := "Dimensional verification testing must be" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5015», "b/4/vi", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "conduct tensile testing of joints and materials with adequate acceptance criteria", refs := [⟨UsLaw.Cfr.T21.«s876.5015», "b/4", some 5⟩], quote := "Tensile testing of joints and" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5015», "b/4/vii", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "conduct fatigue testing demonstrating material strength withstands use forces", refs := [⟨UsLaw.Cfr.T21.«s876.5015», "b/4", some 5⟩], quote := "Fatigue testing must be conducted." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5015», "b/4/viii", some 13⟩, rules := [{ kind := .duty, who := "manufacturer", what := "conduct corrosion testing demonstrating corrosion resistance withstands use conditions", refs := [⟨UsLaw.Cfr.T21.«s876.5015», "b/4", some 5⟩], quote := "Corrosion testing must be conducted." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5015», "b/5", some 14⟩, rules := [{ kind := .duty, who := "manufacturer", what := "evaluate MR environment compatibility of stent", quote := "Non-clinical testing must evaluate the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5015», "b/6", some 15⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate safe, effective use and capture adverse events via clinical experience", quote := "Well-documented clinical experience must demonstrate" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5015», "b/7", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5015», "b/7/i", some 17⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include safe use instructions, warnings, cautions, and limitations in labeling", refs := [⟨UsLaw.Cfr.T21.«s876.5015», "b/7", some 16⟩], quote := "Appropriate instructions, warnings, cautions, limitations," }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5015», "b/7/ii", some 18⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include warning that safety and patency unestablished beyond documented experience duration", refs := [⟨UsLaw.Cfr.T21.«s876.5015», "b/7", some 16⟩], quote := "A warning that the safety" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5015», "b/7/iii", some 19⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include specific instructions, qualifications, and training needed in labeling", refs := [⟨UsLaw.Cfr.T21.«s876.5015», "b/7", some 16⟩], quote := "Specific instructions and the qualifications" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5015», "b/7/iv", some 20⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include information on proven effective patient population in labeling", refs := [⟨UsLaw.Cfr.T21.«s876.5015», "b/7", some 16⟩], quote := "Information on the patient population" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5015», "b/7/v", some 21⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed summary of clinical experience in labeling", refs := [⟨UsLaw.Cfr.T21.«s876.5015», "b/7", some 16⟩], quote := "A detailed summary of the clinical experience" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5015», "b/7/vi", some 22⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed summary of device technical parameters in labeling", refs := [⟨UsLaw.Cfr.T21.«s876.5015», "b/7", some 16⟩], quote := "A detailed summary of the device technical parameters." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5015», "b/7/vii", some 23⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed summary of device- and procedure-related complications in labeling", refs := [⟨UsLaw.Cfr.T21.«s876.5015», "b/7", some 16⟩], quote := "A detailed summary of the device- and procedure-related complications" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5015», "b/7/viii", some 24⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include expiration date or shelf life in labeling", refs := [⟨UsLaw.Cfr.T21.«s876.5015», "b/7", some 16⟩], quote := "An expiration date/shelf life." }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
-
-noncomputable def c_s876_5020 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s876.5020»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5020», "a", some 0⟩, rules := [{ kind := .definition, who := "external penile rigidity devices", what := "devices intended to create or maintain penile rigidity for sexual intercourse", quote := "External penile rigidity devices are" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5020», "b", some 1⟩, rules := [{ kind := .effect, who := "external penile rigidity devices", what := "classified as class II special controls", refs := [⟨UsLaw.Cfr.T21.«s876.1», "e", some 4⟩], quote := "Class II (special controls)." },
-        { kind := .exemption, who := "external penile rigidity devices", what := "exempt from premarket notification procedures", exc := ["exceeds § 876.9 limitations"], refs := [⟨UsLaw.Cfr.T21.«s876.9», "", none⟩], quote := "The devices are exempt from" }] }],
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3225», "a", some 0⟩, rules := [{ kind := .definition, who := "enterovirus nucleic acid assay", what := "device for amplification and detection of enterovirus RNA in CSF", quote := "enterovirus nucleic acid assay is a device" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3225», "b", some 1⟩, rules := [{ kind := .effect, who := "enterovirus nucleic acid assay", what := "classified as class II subject to special control guidance document", refs := [⟨UsLaw.Cfr.T21.«s866.1», "e", some 4⟩], quote := "Class II (special controls)" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s876_5021 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s876.5021»,
+noncomputable def c_s866_3230 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3230»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5021», "a", some 0⟩, rules := [{ kind := .definition, who := "non-medicated topical formulation for treatment of erectile dysfunction", what := "device applied on penis stimulating nerves inducing temperature change", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5021», "b", some 1⟩, rules := [{ kind := .effect, who := "non-medicated topical formulation for treatment of erectile dysfunction", what := "classified as class II subject to special controls", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5021», "b/1", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate the device to be biocompatible", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5021», "b/2", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "perform non-clinical performance testing under anticipated conditions of use", refs := [⟨UsLaw.Cfr.T21.«s876.5021», "b/2/i", some 4⟩, ⟨UsLaw.Cfr.T21.«s876.5021», "b/2/ii", some 5⟩, ⟨UsLaw.Cfr.T21.«s876.5021», "b/2/iii", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5021», "b/2/i", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5021», "b/2/ii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5021», "b/2/iii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5021», "b/3", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide performance data supporting shelf life meeting specifications", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5021», "b/4", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5021», "b/4/i", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include information regarding compatibility with condoms in labeling", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5021», "b/4/ii", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include an expiration date in labeling", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5021», "b/4/iii", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include statement that product is not contraceptive in labeling", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5021», "b/4/iv", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include information for correct diagnosis of erectile dysfunction in labeling", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5021», "b/4/v", some 13⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include dosage and frequency of use in labeling", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s876_5025 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s876.5025»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5025», "a", some 0⟩, rules := [{ kind := .definition, who := "vibrator for climax control of premature ejaculation", what := "device increasing time between arousal and ejaculation using vibration", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5025», "b", some 1⟩, rules := [{ kind := .effect, who := "vibrator for climax control of premature ejaculation", what := "classified as class II subject to special controls", quote := "" },
-        { kind := .exemption, who := "vibrator for climax control of premature ejaculation", what := "exempt from premarket notification in subpart E of part 807", exc := ["limited by § 876.9"], refs := [⟨UsLaw.Cfr.T21.«s876.9», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5025», "b/1", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include specific instructions regarding proper placement and use in labeling", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5025», "b/2", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate biocompatibility of patient-contacting portions of the device", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5025», "b/3", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate electromagnetic compatibility, electrical safety, and thermal safety", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5025», "b/4", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate with mechanical safety testing device withstands forces during use", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s876_5026 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s876.5026»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5026», "a", some 0⟩, rules := [{ kind := .definition, who := "non-implanted electrical stimulation device for management of premature ejaculation", what := "device delivering electrical stimulation to perineal muscles and nerves", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5026», "b", some 1⟩, rules := [{ kind := .effect, who := "non-implanted electrical stimulation device for management of premature ejaculation", what := "classified as class II subject to special controls", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5026», "b/1", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate the device to be biocompatible", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5026», "b/2", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate electromagnetic compatibility, electrical safety, and thermal safety", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5026», "b/3", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate through non-clinical testing device performs as intended under use", refs := [⟨UsLaw.Cfr.T21.«s876.5026», "b/3/i", some 5⟩, ⟨UsLaw.Cfr.T21.«s876.5026», "b/3/ii", some 6⟩, ⟨UsLaw.Cfr.T21.«s876.5026», "b/3/iii", some 7⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5026», "b/3/i", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5026», "b/3/ii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5026», "b/3/iii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5026», "b/4", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate continued device functionality over identified shelf life", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5026», "b/5", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "perform software verification, validation, and hazard analysis", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5026», "b/6", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5026», "b/6/i", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include safe placement and correct use instructions in labeling", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5026», "b/6/ii", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include warnings against use with active implanted medical devices", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5026», "b/6/iii", some 13⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include a shelf life in labeling", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s876_5030 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s876.5030»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5030», "a", some 0⟩, rules := [{ kind := .definition, who := "continent ileostomy catheter", what := "flexible tubular device providing drainage and routine emptying after continent ileostomy", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5030», "b", some 1⟩, rules := [{ kind := .effect, who := "continent ileostomy catheter", what := "classified as class I general controls", quote := "" },
-        { kind := .exemption, who := "continent ileostomy catheter", what := "exempt from premarket notification in subpart E of part 807", exc := ["limited by § 876.9"], refs := [⟨UsLaw.Cfr.T21.«s876.9», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s876_5090 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s876.5090»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5090», "a", some 0⟩, rules := [{ kind := .definition, who := "suprapubic urological catheter and accessories", what := "flexible tubular device inserted into bladder to pass fluids", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5090», "b/1", some 2⟩, rules := [{ kind := .effect, who := "suprapubic urological catheter and accessories", what := "classified as class II performance standards", exc := ["specified under b/2"], refs := [⟨UsLaw.Cfr.T21.«s876.5090», "b/2", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5090», "b/2", some 3⟩, rules := [{ kind := .effect, who := "catheter punch instrument, nondisposable cannula and trocar, and gastro-urological trocar", what := "classified as class I", quote := "" },
-        { kind := .exemption, who := "devices subject to paragraph (b)(2)", what := "exempt from premarket notification in subpart E of part 807", exc := ["limited by § 876.9"], refs := [⟨UsLaw.Cfr.T21.«s876.9», "", none⟩, ⟨UsLaw.Cfr.T21.«s876.5090», "b/2", some 3⟩], quote := "" }] }],
-    worded := [some 0, some 2, some 3] }
-
-noncomputable def c_s876_5100 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s876.5100»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5100», "a", some 0⟩, rules := [{ kind := .definition, who := "suprapubic catheter accessories", what := "manual devices used to facilitate placement of a suprapubic catheter", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5100», "b", some 1⟩, rules := [{ kind := .effect, who := "suprapubic catheter accessories", what := "classified as class I general controls", quote := "" },
-        { kind := .exemption, who := "suprapubic catheter accessories", what := "exempt from premarket notification in subpart E of part 807", exc := ["limited by § 876.9"], refs := [⟨UsLaw.Cfr.T21.«s876.9», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s876_5130 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s876.5130»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5130», "a", some 0⟩, rules := [{ kind := .definition, who := "urological catheter and accessories", what := "flexible tubular device inserted through urethra to pass fluids", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5130», "b/1", some 2⟩, rules := [{ kind := .effect, who := "urological catheter and accessories", what := "classified as class II performance standards", exc := ["specified under b/2"], refs := [⟨UsLaw.Cfr.T21.«s876.5130», "b/2", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5130», "b/2", some 3⟩, rules := [{ kind := .effect, who := "ureteral stylet, gastrourological catheter stylet, and specified adapters, connectors, holders", what := "classified as class I", quote := "" },
-        { kind := .exemption, who := "devices subject to paragraph (b)(2)", what := "exempt from premarket notification in subpart E of part 807", exc := ["limited by § 876.9"], refs := [⟨UsLaw.Cfr.T21.«s876.9», "", none⟩, ⟨UsLaw.Cfr.T21.«s876.5130», "b/2", some 3⟩], quote := "" }] }],
-    worded := [some 0, some 2, some 3] }
-
-noncomputable def c_s876_5140 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s876.5140»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5140», "a", some 0⟩, rules := [{ kind := .definition, who := "urethral insert with pump for bladder drainage", what := "catheter-like device with internal pump placed in female urethra", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5140», "b", some 1⟩, rules := [{ kind := .effect, who := "urethral insert with pump for bladder drainage", what := "classified as class II special controls", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5140», "b/1", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate biocompatibility of elements contacting the urinary tract", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5140», "b/2", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate sterility of device components contacting urinary tract", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5140», "b/3", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate continued sterility, package integrity, and functionality over shelf life", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5140», "b/4", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate by non-clinical testing device performs as intended under use", refs := [⟨UsLaw.Cfr.T21.«s876.5140», "b/4/i", some 6⟩, ⟨UsLaw.Cfr.T21.«s876.5140», "b/4/ii", some 7⟩, ⟨UsLaw.Cfr.T21.«s876.5140», "b/4/iii", some 8⟩, ⟨UsLaw.Cfr.T21.«s876.5140», "b/4/iv", some 9⟩, ⟨UsLaw.Cfr.T21.«s876.5140», "b/4/v", some 10⟩, ⟨UsLaw.Cfr.T21.«s876.5140», "b/4/vi", some 11⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5140», "b/4/i", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5140», "b/4/ii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5140», "b/4/iii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5140», "b/4/iv", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5140», "b/4/v", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5140», "b/4/vi", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5140», "b/5", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate safety, efficacy, acceptance rate, and adverse event profile clinically", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5140», "b/6", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5140», "b/6/i", some 14⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include instructions, contraindications, warnings, cautions, limitations, and training in labeling", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5140», "b/6/ii", some 15⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include statement of maximum insert indwelling period in labeling", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5140», "b/6/iii", some 16⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include patient education and support program information in labeling", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5140», "b/6/iv", some 17⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include safe and effective patient population information in labeling", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5140», "b/6/v", some 18⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include device operation and treatment regimen information in labeling", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5140», "b/6/vi", some 19⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed summary of complications or adverse events in labeling", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5140», "b/6/vii", some 20⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include expiration date or shelf life in labeling", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5140», "b/7", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5140», "b/7/i", some 22⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include contraindications, warnings, precautions, and adverse events in patient labeling", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5140», "b/7/ii", some 23⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include operation and recommended treatment regimen in patient labeling", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5140», "b/7/iii", some 24⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include education and support program information in patient labeling", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5140», "b/7/iv", some 25⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include clinical evidence patient population information in patient labeling", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5140», "b/7/v", some 26⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include potential risks and benefits in patient labeling", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5140», "b/7/vi", some 27⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include post-insertion care instructions in patient labeling", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5140», "b/7/vii", some 28⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include alternative treatments in patient labeling", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28] }
-
-noncomputable def c_s876_5160 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s876.5160»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5160», "a", some 0⟩, rules := [{ kind := .definition, who := "urological clamp for males", what := "external device used to close male urethra to control incontinence", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5160», "b", some 1⟩, rules := [{ kind := .effect, who := "urological clamp", what := "classified as class I general controls", quote := "" },
-        { kind := .exemption, who := "urological clamp", what := "exempt from premarket notification in subpart E of part 807", exc := ["intended for internal use", "limited by § 876.9"], refs := [⟨UsLaw.Cfr.T21.«s876.9», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s876_5210 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s876.5210»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5210», "a", some 0⟩, rules := [{ kind := .definition, who := "enema kit", what := "device intended to instill fluids into colon to promote evacuation", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5210», "b", some 1⟩, rules := [{ kind := .effect, who := "enema kit", what := "classified as class I general controls", quote := "" },
-        { kind := .exemption, who := "enema kit", what := "exempt from premarket notification in subpart E of part 807", exc := ["limited by § 876.9"], refs := [⟨UsLaw.Cfr.T21.«s876.9», "", none⟩], quote := "" },
-        { kind := .exemption, who := "enema kit", what := "exempt from CGMP quality management requirements in part 820", exc := ["requirements concerning records and complaints under § 820.35"], refs := [⟨UsLaw.Cfr.T21.«s820.35», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s876_5220 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s876.5220»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5220», "a", some 0⟩, rules := [{ kind := .definition, who := "colonic irrigation system", what := "device intended to instill water into colon and evacuate contents", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5220», "b/1", some 2⟩, rules := [{ kind := .effect, who := "colonic irrigation system", what := "classified as class II performance standards", cond := ["intended for colon cleansing when medically indicated"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5220», "b/2", some 3⟩, rules := [{ kind := .effect, who := "colonic irrigation system", what := "classified as class III premarket approval", cond := ["intended for other uses including routine cleansing"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5220», "c", some 4⟩, rules := [{ kind := .duty, who := "person distributing colonic irrigation system described in paragraph (b)(2)", what := "file PMA or PDP completion notice with FDA", when := "on or before December 26, 1996", refs := [⟨UsLaw.Cfr.T21.«s876.5220», "b/2", some 3⟩], quote := "" },
-        { kind := .prohibition, who := "person distributing other colonic irrigation system", what := "place in commercial distribution without approved PMA in effect", quote := "" }] }],
-    worded := [some 0, some 2, some 3, some 4] }
-
-noncomputable def c_s876_5250 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s876.5250»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5250», "a", some 0⟩, rules := [{ kind := .definition, who := "urine collector and accessories", what := "device intended to collect urine", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5250», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5250», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5250», "b", some 3⟩, rules := [{ kind := .effect, who := "urine collector and accessories intended to be connected to indwelling catheter", what := "classified as class II special controls", refs := [⟨UsLaw.Cfr.T21.«s876.5250», "a/1", some 1⟩], quote := "" },
-        { kind := .exemption, who := "urine collector and accessories intended to be connected to indwelling catheter", what := "exempt from premarket notification in subpart E of part 807", exc := ["limited by § 876.9"], refs := [⟨UsLaw.Cfr.T21.«s876.9», "", none⟩], quote := "" },
-        { kind := .effect, who := "urine collector and accessories not intended to be connected to indwelling catheter", what := "classified as class I general controls", refs := [⟨UsLaw.Cfr.T21.«s876.5250», "a/2", some 2⟩], quote := "" },
-        { kind := .exemption, who := "urine collector and accessories not intended to be connected to indwelling catheter", what := "exempt from premarket notification in subpart E of part 807", exc := ["limited by § 876.9"], refs := [⟨UsLaw.Cfr.T21.«s876.9», "", none⟩], quote := "" },
-        { kind := .exemption, who := "non-sterile urine collector not intended for indwelling catheter", what := "exempt from CGMP quality management requirements in part 820", exc := ["records and complaint file requirements under § 820.35"], refs := [⟨UsLaw.Cfr.T21.«s820.35», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s876_5270 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s876.5270»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5270», "a", some 0⟩, rules := [{ kind := .definition, who := "implanted electrical urinary continence device", what := "device for treating incontinence with implanted receiver, pulsed electrodes, external transmitter", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5270», "b", some 1⟩, rules := [{ kind := .effect, who := "implanted electrical urinary continence device", what := "classified as class III premarket approval", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5270», "c", some 2⟩, rules := [{ kind := .duty, who := "person distributing pre-amendment implanted electrical urinary continence device", what := "file PMA or notice of PDP completion with FDA", when := "on or before December 26, 1996", quote := "" },
-        { kind := .prohibition, who := "person distributing other implanted electrical urinary continence device", what := "place in commercial distribution without approved PMA or declared PDP", quote := "" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s876_5280 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s876.5280»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5280», "a", some 0⟩, rules := [{ kind := .definition, who := "implanted mechanical/hydraulic urinary continence device", what := "device occluding urethra to treat urinary incontinence via pressure", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5280», "b", some 1⟩, rules := [{ kind := .effect, who := "implanted mechanical/hydraulic urinary continence device", what := "classified as class III premarket approval", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5280», "c", some 2⟩, rules := [{ kind := .duty, who := "person distributing pre-amendment mechanical/hydraulic urinary continence device", what := "file PMA or notice of PDP completion with FDA", when := "on or before December 26, 2000", quote := "" },
-        { kind := .prohibition, who := "person distributing other mechanical/hydraulic urinary continence device", what := "place in commercial distribution without approved PMA or declared PDP", quote := "" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s876_5290 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s876.5290»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5290», "a", some 0⟩, rules := [{ kind := .definition, who := "implanted mechanical/hydraulic urinary continence device surgical accessories", what := "manual devices used for surgical implantation of continence device", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5290», "b", some 1⟩, rules := [{ kind := .effect, who := "implanted mechanical/hydraulic urinary continence device surgical accessories", what := "classified as class I general controls", quote := "" },
-        { kind := .exemption, who := "implanted mechanical/hydraulic urinary continence device surgical accessories", what := "exempt from premarket notification in subpart E of part 807", exc := ["limited by § 876.9"], refs := [⟨UsLaw.Cfr.T21.«s876.9», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s876_5305 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s876.5305»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5305», "a", some 0⟩, rules := [{ kind := .definition, who := "implanted tibial electrical urinary continence device", what := "implanted prescription device providing electrical stimulation to tibial nerve near ankle", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5305», "b", some 1⟩, rules := [{ kind := .effect, who := "implanted tibial electrical urinary continence device", what := "classified as class II special controls", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5305», "b/1", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "conduct electrical performance and force testing under anticipated conditions", refs := [⟨UsLaw.Cfr.T21.«s876.5305», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T21.«s876.5305», "b/1/ii", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5305», "b/1/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5305», "b/1/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5305», "b/2", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate patient-contacting components to be biocompatible", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5305», "b/3", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate sterility of patient-contacting components", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5305», "b/4", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate shelf life for sterility, packaging, and device functionality", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5305», "b/5", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate electromagnetic compatibility, electrical, thermal safety, and wireless performance", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5305», "b/6", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "perform software verification, validation, and hazard analysis", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5305», "b/7", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "evaluate compatibility of device in magnetic resonance environment", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5305», "b/8", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5305», "b/8/i", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include contraindication against use during pregnancy in device labeling", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5305», "b/8/ii", some 13⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include contraindication against use with BPH or obstructions in labeling", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5305», "b/8/iii", some 14⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include summary of technical parameters and treatment course in labeling", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5305», "b/8/iv", some 15⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include device- and procedure-related adverse events in labeling", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5305», "b/8/v", some 16⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include shelf life for sterile components in labeling", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5305», "b/9", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5305», "b/9/i", some 18⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include post-operative care instructions in patient labeling", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5305», "b/9/ii", some 19⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include instructions avoiding overstimulation nerve and tissue damage in patient labeling", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5305», "b/9/iii", some 20⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include instructions avoiding mechanical injuries from implanted component in patient labeling", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5305», "b/9/iv", some 21⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include instructions for reprocessing/cleaning reusable components in patient labeling", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5305», "b/9/v", some 22⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include clinical performance reported by relevant subgroups in patient labeling", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5305», "b/9/vi", some 23⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include risks and benefits associated with use in patient labeling", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5305», "b/9/vii", some 24⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include information on typical course of treatment in patient labeling", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5305», "b/9/viii", some 25⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include instructions to avoid pain and discomfort in patient labeling", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5305», "b/9/ix", some 26⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include instructions avoiding interference with other devices in patient labeling", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26] }
-
-noncomputable def c_s876_5310 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s876.5310»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5310», "a", some 0⟩, rules := [{ kind := .definition, who := "nonimplanted, peripheral electrical continence device", what := "peripheral electrode connected to pulse source stimulating pelvic nerves", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5310», "b", some 1⟩, rules := [{ kind := .effect, who := "nonimplanted, peripheral electrical continence device", what := "classified as class II subject to special controls", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5310», "b/1", some 2⟩, rules := [{ kind := .duty, who := "seller or distributor", what := "restrict sale, distribution, and use to prescription under § 801.109", refs := [⟨UsLaw.Cfr.T21.«s801.109», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5310», "b/2", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include required safe and effective use clinical summary on labeling", refs := [⟨UsLaw.Cfr.T21.«s801.109», "c", some 8⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s876_5320 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s876.5320»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5320», "a", some 0⟩, rules := [{ kind := .definition, who := "nonimplanted electrical continence device", what := "plug or pessary electrode connected to pulse source stimulating pelvic floor", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5320», "b", some 1⟩, rules := [{ kind := .effect, who := "nonimplanted electrical continence device", what := "classified as class II performance standards", quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s876_5330 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s876.5330»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5330», "a", some 0⟩, rules := [{ kind := .definition, who := "transcutaneous electrical continence device", what := "cutaneous electrodes applying external stimulation to reduce urinary incontinence", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5330», "b", some 1⟩, rules := [{ kind := .effect, who := "transcutaneous electrical continence device", what := "classified as class II special controls", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5330», "b/1", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "characterize electrical stimulation parameters through non-clinical performance testing", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5330», "b/2", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate patient-contacting materials to be biocompatible", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5330», "b/3", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate EMC, electrical safety, thermal safety, and mechanical safety", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5330», "b/4", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "perform software verification, validation, and hazard analysis", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5330», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5330», "b/5/i", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include instructions for use and electrode placement in labeling", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5330», "b/5/ii", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include summary of electrical stimulation parameters in labeling", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5330», "b/5/iii", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include cleaning instructions and reuse information in labeling", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s876_5340 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s876.5340»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5340», "a", some 0⟩, rules := [{ kind := .definition, who := "nonimplanted nerve stimulator for functional abdominal pain relief", what := "device stimulating nerves remotely from pain source to relieve abdominal pain", quote := "A nonimplanted nerve stimulator for functional" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5340», "b", some 1⟩, rules := [{ kind := .effect, who := "nonimplanted nerve stimulator for functional abdominal pain relief", what := "classified as class II special controls", quote := "Class II (special controls)." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5340», "b/1", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate biocompatibility of patient-contacting components of the device", quote := "patient-contacting components of the device must" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5340», "b/2", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "perform electromagnetic compatibility and electrical, mechanical, and thermal safety testing", quote := "Electromagnetic compatibility and electrical, mechanical, and" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5340», "b/3", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "conduct electrical performance testing to validate output and stimulation duration", quote := "Electrical performance testing of the device" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5340», "b/4", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "perform software verification, validation, and hazard analysis", quote := "Software verification, validation, and hazard analysis" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5340», "b/5", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "perform sterility testing of percutaneous components of the device", quote := "Sterility testing of the percutaneous components" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5340», "b/6", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "perform shelf life testing demonstrating sterility, package integrity, functionality", quote := "Shelf life testing must be performed" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5340», "b/7", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5340», "b/7/i", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed summary of device technical parameters in labeling", quote := "A detailed summary of the device" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5340», "b/7/ii", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include warning that device is only for clean, intact skin", quote := "A warning stating that the device" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5340», "b/7/iii", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include instructions for use, including placement of device on patient", quote := "Instructions for use, including placement of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5340», "b/7/iv", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include shelf life in labeling", quote := "A shelf life." }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s876_5360 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s876.5360»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5360», "a", some 0⟩, rules := [{ kind := .definition, who := "laparoscopic gastrointestinal sizing tool", what := "prescription device for laparoscopically measuring extraluminal dimensional parameter of GI organs", quote := "A laparoscopic gastrointestinal sizing tool is" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5360», "b", some 1⟩, rules := [{ kind := .effect, who := "laparoscopic gastrointestinal sizing tool", what := "classified as class II special controls", quote := "Class II (special controls)." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5360», "b/1", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate through performance testing that sizing tool performs as intended", quote := "Performance testing must demonstrate that the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5360», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include trocar compatibility including shaft bending force characterization in testing", quote := "Trocar compatibility, which includes shaft bending" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5360», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include joint strength tensile testing in performance testing", quote := "Joint strength tensile testing;" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5360», "b/1/iii", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include distal loop extension/retraction force characterization in testing", quote := "Distal loop extension/retraction force characterization;" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5360», "b/1/iv", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include material selection analysis including corrosion and visual inspection", quote := "Material selection analysis, which includes corrosion" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5360», "b/1/v", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include accuracy of dimensional measurement in performance testing", quote := "Accuracy of the dimensional measurement." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5360», "b/2", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "support sterility or reprocessing and shelf life via performance testing", quote := "Performance testing must support the sterility" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5360», "b/3", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate biocompatibility of patient-contacting components of device", quote := "patient-contacting components of the device must" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5360», "b/4", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5360», "b/4/i", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include statement regarding metal allergies in labeling", cond := ["device is made from metallic components"], quote := "A statement regarding metal allergies if" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5360», "b/4/ii", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5360», "b/4/ii/A", some 13⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include instructions for inspection of device prior to use", quote := "Inspection of device prior to use;" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5360», "b/4/ii/B", some 14⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include instructions regarding surgical access techniques or methodologies", quote := "Surgical access techniques or methodologies;" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5360», "b/4/ii/C", some 15⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include instructions for avoiding structural damage to vagus nerve bundle", quote := "Instructions for avoiding structural damage to" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5360», "b/4/ii/D", some 16⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include information regarding trocar compatibility in labeling", quote := "Trocar compatibility;" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5360», "b/4/ii/E", some 17⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include information regarding sizing methodology in labeling", quote := "Sizing methodology; and" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5360», "b/4/ii/F", some 18⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include minimum and maximum dimensional parameters device can measure", quote := "Minimum and maximum dimensional parameters that" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5360», "b/4/iii", some 19⟩, rules := [{ kind := .duty, who := "manufacturer", what := "identify compatible associated parent device in labeling", quote := "Identification of the associated parent device" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5360», "b/4/iv", some 20⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include expiration date in labeling", quote := "An expiration date." }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
-
-noncomputable def c_s876_5365 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s876.5365»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5365», "a", some 0⟩, rules := [{ kind := .definition, who := "esophageal dilator", what := "cylindrical instrument used to dilate a stricture of the esophagus", quote := "An esophageal dilator is a device" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5365», "b", some 1⟩, rules := [{ kind := .effect, who := "esophageal dilator", what := "classified as class II special controls", quote := "Class II (special controls)." },
-        { kind := .exemption, who := "esophageal dilator", what := "exempt from premarket notification procedures in subpart E part 807", exc := ["limited by § 876.9"], refs := [⟨UsLaw.Cfr.T21.«s876.9», "", none⟩], quote := "device is exempt from the premarket" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s876_5450 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s876.5450»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5450», "a", some 0⟩, rules := [{ kind := .definition, who := "rectal dilator", what := "device designed to dilate anal sphincter and canal", quote := "A rectal dilator is a device" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5450», "b", some 1⟩, rules := [{ kind := .effect, who := "rectal dilator", what := "classified as class I general controls", quote := "Class I (general controls)." },
-        { kind := .exemption, who := "rectal dilator", what := "exempt from premarket notification procedures in subpart E part 807", exc := ["limited by § 876.9"], refs := [⟨UsLaw.Cfr.T21.«s876.9», "", none⟩], quote := "device is exempt from the premarket" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s876_5470 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s876.5470»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5470», "a", some 0⟩, rules := [{ kind := .definition, who := "ureteral dilator", what := "specially shaped catheter or bougie used to dilate the ureter", quote := "A ureteral dilator is a device" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5470», "b", some 1⟩, rules := [{ kind := .effect, who := "ureteral dilator", what := "classified as class II performance standards", quote := "Class II (performance standards)." }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s876_5510 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s876.5510»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5510», "a", some 0⟩, rules := [{ kind := .definition, who := "temporarily-placed urethral opening system for symptoms of benign prostatic hyperplasia", what := "prescription device inserted transurethrally and deployed at prostate for BPH", quote := "A temporarily-placed urethral opening system for" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5510», "b", some 1⟩, rules := [{ kind := .effect, who := "temporarily-placed urethral opening system for symptoms of benign prostatic hyperplasia", what := "classified as class II special controls", quote := "Class II (special controls)." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5510», "b/1", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "evaluate urinary outflow symptom improvement and document adverse event profile clinically", quote := "Clinical performance testing with the device" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5510», "b/2", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate biocompatibility of patient-contacting components of device", quote := "patient-contacting components of the device must" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5510», "b/3", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate sterility of patient-contacting components via performance data", quote := "Performance data must demonstrate the sterility" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5510», "b/4", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "support shelf life with data showing sterility, integrity, functionality", quote := "Performance data must support the shelf" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5510», "b/5", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate via non-clinical performance testing that device performs as intended", quote := "Non-clinical performance testing must demonstrate that" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5510», "b/5/i", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "test deployment and removal performance characteristics", quote := "Deployment and removal; and" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5510», "b/5/ii", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "test mechanical strength performance characteristics", quote := "Mechanical strength." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5510», "b/6", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5510», "b/6/i", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include instructions for use and recommended training in labeling", quote := "Instructions for use, including the recommended" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5510», "b/6/ii", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include summary of clinical performance testing and adverse events", quote := "A summary of the clinical performance" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5510», "b/6/iii", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include shelf life in labeling", quote := "A shelf life." }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s876_5520 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s876.5520»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5520», "a", some 0⟩, rules := [{ kind := .definition, who := "urethral dilator", what := "slender instrument used to dilate the urethra", quote := "A urethral dilator is a device" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5520», "b/1", some 2⟩, rules := [{ kind := .effect, who := "urethral dilator", what := "classified as class II special controls", quote := "Class II (special controls)." },
-        { kind := .exemption, who := "urethral dilator", what := "exempt from premarket notification procedures in subpart E part 807", exc := ["mechanical urethral dilator", "limited by § 876.9"], refs := [⟨UsLaw.Cfr.T21.«s876.9», "", none⟩], quote := "Except when it is a mechanical" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5520», "b/2", some 3⟩, rules := [{ kind := .effect, who := "urethrometer, urological bougie, filiform, filiform follower, metal or plastic urethral sound", what := "classified as class I", quote := "Class I for the urethrometer, urological" },
-        { kind := .exemption, who := "urethrometer, urological bougie, filiform, filiform follower, metal or plastic urethral sound", what := "exempt from premarket notification procedures in subpart E part 807", exc := ["limited by § 876.9"], refs := [⟨UsLaw.Cfr.T21.«s876.9», "", none⟩], quote := "devices subject to this paragraph (b)(2)" }] }],
-    worded := [some 0, some 2, some 3] }
-
-noncomputable def c_s876_5530 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s876.5530»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5530», "a", some 0⟩, rules := [{ kind := .definition, who := "implantable transprostatic tissue retractor system", what := "prescription delivery device and implant transurethrally deployed through prostate", quote := "An implantable transprostatic tissue retractor system" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5530», "b", some 1⟩, rules := [{ kind := .effect, who := "implantable transprostatic tissue retractor system", what := "classified as class II special controls", quote := "Class II (special controls)." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5530», "b/1", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate biocompatibility of elements of device contacting patient", quote := "elements of the device that may" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5530», "b/2", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate sterility of patient-contacting components with performance data", quote := "Performance data must demonstrate the sterility" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5530», "b/3", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "support shelf life demonstrating continued sterility, integrity, and functionality", quote := "Performance data must support shelf life" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5530», "b/4", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate through non-clinical testing data that device performs as intended", quote := "Non-clinical testing data must demonstrate that" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5530», "b/4/i", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "conduct deployment testing", quote := "Deployment testing must be conducted." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5530», "b/4/ii", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "conduct mechanical strength testing", quote := "Mechanical strength must be conducted." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5530», "b/4/iii", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "conduct resistance-to-degradation testing", quote := "Resistance-to-degradation testing must be conducted." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5530», "b/5", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "evaluate compatibility of device in magnetic resonance environment non-clinically", quote := "Non-clinical testing must evaluate the compatibility" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5530», "b/6", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate safe and effective use through in vivo testing", quote := "In vivo testing must demonstrate safe" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5530», "b/6/i", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "conduct in vivo deployment testing", quote := "Deployment testing must be conducted." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5530», "b/6/ii", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "conduct implant migration testing", quote := "Implant migration must be conducted." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5530», "b/7", some 13⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include all information required for safe and effective use", quote := "Labeling must bear all information required" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5530», "b/7/i", some 14⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include specific instructions, warnings, cautions, limitations, and clinical training", quote := "Specific instructions, warnings, cautions, limitations, and" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5530», "b/7/ii", some 15⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include information on effective patient population in labeling", quote := "Information on the patient population for" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5530», "b/7/iii", some 16⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed summary of device technical parameters in labeling", quote := "A detailed summary of the device" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5530», "b/7/iv", some 17⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include information on operation and typical treatment course", quote := "Information on how the device operates" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5530», "b/7/v", some 18⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include expiration date or shelf life in labeling", quote := "An expiration date/shelf life." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5530», "b/7/vi", some 19⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed summary of device- and procedure-related complications or adverse events", quote := "A detailed summary of the device-" }] }],
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3230», "a", some 0⟩, rules := [{ kind := .definition, who := "device to detect and measure non-microbial analytes", what := "IVD for non-microbial analytes to aid localized human infection assessment", quote := "device to detect and measure non-microbial" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3230», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3230», "b/1", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "use sample collection device cleared, approved, exempt, or cleared with device", quote := "Any sample collection device used must be" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3230», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3230», "b/2/i", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include specified intended use details in labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "An intended use with a detailed description" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3230», "b/2/ii", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed performance characteristics description in labeling", refs := [⟨UsLaw.Cfr.T21.«s866.3230», "b/3/ii", some 14⟩, ⟨UsLaw.Cfr.T21.«s866.3230», "b/3/iii", some 15⟩, ⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "A detailed description of the performance" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3230», "b/2/iii", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed explanation of result interpretation in labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "A detailed explanation of the interpretation" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3230», "b/2/iv", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3230», "b/2/iv/A", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include statement negative result does not preclude infection", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "A statement that a negative test" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3230», "b/2/iv/B", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include statement to interpret results with other clinical data", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "statement that the test results should" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3230», "b/2/iv/C", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include statement regarding specimen handling dependence in labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "statement that consistent device performance is" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3230», "b/2/iv/D", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include statement detailing sample limitations in labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "statement that details any limitations associated" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3230», "b/3", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3230», "b/3/i", some 13⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed device description in design verification and validation", quote := "detailed device description, including as appropriate" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3230», "b/3/ii", some 14⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include analytical studies documentation in design verification and validation", quote := "Detailed documentation of analytical studies including" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3230», "b/3/iii", some 15⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include clinical study documentation in design verification and validation", quote := "Detailed documentation and results either from" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3230», "b/3/iv", some 16⟩, rules := [{ kind := .duty, who := "manufacturer", what := "evaluate non-microbial analyte level in asymptomatic demographic patients", quote := "An evaluation of the level of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3230», "b/3/v", some 17⟩, rules := [{ kind := .duty, who := "manufacturer", what := "document appropriate end user device training program", quote := "Documentation of an appropriate end user" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3230», "b/3/vi", some 18⟩, rules := [{ kind := .duty, who := "manufacturer", what := "establish risk mitigation strategy protecting indicated devices functions", quote := "An appropriate risk mitigation strategy to" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3230», "b/3/vii", some 19⟩, rules := [{ kind := .duty, who := "manufacturer", what := "describe impact of software on device functions", quote := "detailed description of the impact of" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
 
-noncomputable def c_s876_5540 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s876.5540»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5540», "a", some 0⟩, rules := [{ kind := .definition, who := "blood access device and accessories", what := "device intended to provide access to patient's blood", quote := "A blood access device and accessories" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5540», "a/1", some 1⟩, rules := [{ kind := .definition, who := "implanted blood access device", what := "prescription flexible or rigid tubes surgically implanted for 30+ days", quote := "The implanted blood access device is" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5540», "a/2", some 2⟩, rules := [{ kind := .definition, who := "nonimplanted blood access device", what := "flexible or rigid tubes inserted into vessels for under 30 days", quote := "The nonimplanted blood access device consists" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5540», "a/3", some 3⟩, rules := [{ kind := .definition, who := "accessories common to either type", what := "shunt adaptor, clamp, connector, stabilizer, dilator, forceps, guard, pliers, rings, tray", quote := "Accessories common to either type include" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5540», "b/1", some 5⟩, rules := [{ kind := .effect, who := "implanted blood access device", what := "classified as class II special controls", quote := "Class II (special controls) for the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5540», "b/1/i", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate biocompatibility and provide material names and designation numbers", quote := "Components of the device that come" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5540», "b/1/ii", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate performance under anticipated conditions of use with performance data", quote := "Performance data must demonstrate that the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5540», "b/1/ii/A", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "establish pressure versus flow rates in 100 ml/min increments; state fluid and viscosity", quote := "Pressure versus flow rates for both" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5540», "b/1/ii/B", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "establish forward and reverse recirculation rates and provide assay protocol", quote := "Recirculation rates for both forward" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5540», "b/1/ii/C", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "establish priming volumes", quote := "Priming volumes must be established." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5540», "b/1/ii/D", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "conduct tensile testing of joints and materials meeting adequate criteria", quote := "Tensile testing of joints and materials" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5540», "b/1/ii/E", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "conduct air leakage testing and liquid leakage testing", quote := "Air leakage testing and liquid leakage" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5540», "b/1/ii/F", some 13⟩, rules := [{ kind := .duty, who := "manufacturer", what := "conduct repeated clamping testing simulating use and retest for leakage", quote := "Testing of the repeated clamping of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5540», "b/1/ii/G", some 14⟩, rules := [{ kind := .duty, who := "manufacturer", what := "conduct mechanical hemolysis testing for designs affecting blood flow pattern", quote := "Mechanical hemolysis testing must be conducted" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5540», "b/1/ii/H", some 15⟩, rules := [{ kind := .duty, who := "manufacturer", what := "establish chemical tolerance of device to repeated exposure to disinfection agents", quote := "Chemical tolerance of the device to" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5540», "b/1/iii", some 16⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate sterility of the device with performance data", quote := "Performance data must demonstrate the sterility" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5540», "b/1/iv", some 17⟩, rules := [{ kind := .duty, who := "manufacturer", what := "support shelf life with data including tensile, repeated clamping, leakage testing", quote := "Performance data must support the shelf" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5540», "b/1/v", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5540», "b/1/v/A", some 19⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide arterial and venous pressure versus flow rates, fluid, and viscosity", scope := "hemodialysis", quote := "Labeling must provide arterial and venous" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5540», "b/1/v/B", some 20⟩, rules := [{ kind := .duty, who := "manufacturer", what := "specify forward and reverse recirculation rates in labeling", scope := "hemodialysis", quote := "Labeling must specify the forward and" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5540», "b/1/v/C", some 21⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide arterial and venous priming volumes in labeling", scope := "hemodialysis", quote := "Labeling must provide the arterial and" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5540», "b/1/v/D", some 22⟩, rules := [{ kind := .duty, who := "manufacturer", what := "specify an expiration date in labeling", scope := "hemodialysis", quote := "Labeling must specify an expiration date." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5540», "b/1/v/E", some 23⟩, rules := [{ kind := .duty, who := "manufacturer", what := "identify disinfecting agents that cannot be used to clean device", scope := "hemodialysis", quote := "Labeling must identify any disinfecting agents" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5540», "b/1/v/F", some 24⟩, rules := [{ kind := .duty, who := "manufacturer", what := "identify contraindicated disinfecting agents on catheter or medical record and patient instructions", scope := "hemodialysis", quote := "Any contraindicated disinfecting agents due to" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5540», "b/1/v/G", some 25⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include patient implant card in labeling", scope := "hemodialysis", quote := "Labeling must include a patient implant" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5540», "b/1/v/H", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5540», "b/1/v/H/1", some 27⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include comprehensive instructions for preparation and insertion of device", scope := "hemodialysis", quote := "Preparation and insertion of the device," }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5540», "b/1/v/H/2", some 28⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include instructions for care and maintenance of device and exit site", scope := "hemodialysis", quote := "Proper care and maintenance of the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5540», "b/1/v/H/3", some 29⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include instructions for removal of device in labeling", scope := "hemodialysis", quote := "Removal of the device;" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5540», "b/1/v/H/4", some 30⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include instructions for anticoagulation in labeling", scope := "hemodialysis", quote := "Anticoagulation;" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5540», "b/1/v/H/5", some 31⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include instructions for management of obstruction and thrombus formation", scope := "hemodialysis", quote := "Management of obstruction and thrombus formation;" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5540», "b/1/v/H/6", some 32⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include qualifications for clinical providers performing insertion, maintenance, removal", scope := "hemodialysis", quote := "Qualifications for clinical providers performing the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5540», "b/1/vi", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5540», "b/1/vi/A", some 34⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include recommended needle type and care and maintenance instructions in labeling", cond := ["device includes subcutaneous ports"], quote := "Labeling must include the recommended type" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5540», "b/1/vi/B", some 35⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include test results on repeated port use simulating life of device", cond := ["device includes subcutaneous ports"], quote := "Performance testing must include results on" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5540», "b/1/vi/C", some 36⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate safe and effective use and capture adverse events clinically", cond := ["device includes subcutaneous ports"], quote := "Clinical performance testing must demonstrate safe" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5540», "b/1/vii", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5540», "b/1/vii/A", some 38⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide description, characterization, purpose, duration of effectiveness, application of coating/additive", cond := ["device has coatings or additives"], quote := "A description and material characterization of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5540», "b/1/vii/B", some 39⟩, rules := [{ kind := .duty, who := "manufacturer", what := "identify coatings/additives in labeling and summarize performance testing results", cond := ["device has coatings or additives"], quote := "An identification in the labeling of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5540», "b/1/vii/C", some 40⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide warning statement for allergic reactions if coating/additive contains allergens", cond := ["device has coatings or additives"], quote := "A Warning Statement in the labeling" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5540», "b/1/vii/D", some 41⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate efficacy of coating or additive and duration of effectiveness", cond := ["device has coatings or additives"], quote := "Performance data must demonstrate efficacy of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5540», "b/1/viii", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5540», "b/1/viii/A", some 43⟩, rules := [{ kind := .duty, who := "manufacturer", what := "comply with b/1/i through b/1/v except b/1/ii/B, b/1/ii/C, b/1/v/B, b/1/v/C", scope := "A-V shunt cannulae (with vessel tips)", refs := [⟨UsLaw.Cfr.T21.«s876.5540», "b/1/i", some 6⟩, ⟨UsLaw.Cfr.T21.«s876.5540», "b/1/ii", some 7⟩, ⟨UsLaw.Cfr.T21.«s876.5540», "b/1/iii", some 16⟩, ⟨UsLaw.Cfr.T21.«s876.5540», "b/1/iv", some 17⟩, ⟨UsLaw.Cfr.T21.«s876.5540», "b/1/v", some 18⟩, ⟨UsLaw.Cfr.T21.«s876.5540», "b/1/ii/B", some 9⟩, ⟨UsLaw.Cfr.T21.«s876.5540», "b/1/ii/C", some 10⟩, ⟨UsLaw.Cfr.T21.«s876.5540», "b/1/v/B", some 20⟩, ⟨UsLaw.Cfr.T21.«s876.5540», "b/1/v/C", some 21⟩], quote := "device must comply with Special Controls" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5540», "b/1/viii/B", some 44⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include warning statements addressing vascular access steal syndrome, stenosis, thrombosis, hemorrhage", scope := "A-V shunt cannulae (with vessel tips)", quote := "Labeling must include Warning Statements to" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5540», "b/1/viii/C", some 45⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate safe and effective use and capture adverse events clinically", scope := "A-V shunt cannulae (with vessel tips)", quote := "Clinical performance testing must demonstrate safe" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5540», "b/2", some 46⟩, rules := [{ kind := .effect, who := "nonimplanted blood access device", what := "classified as class II performance standards", quote := "Class II (performance standards) for the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5540», "b/3", some 47⟩, rules := [{ kind := .effect, who := "accessories for implanted and nonimplanted blood access devices not listed in b/4", what := "classified as class II performance standards", refs := [⟨UsLaw.Cfr.T21.«s876.5540», "b/4", some 48⟩], quote := "Class II (performance standards) for accessories" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5540», "b/4", some 48⟩, rules := [{ kind := .effect, who := "cannula clamp, disconnect forceps, crimp plier, tube plier, crimp ring, joint ring", what := "classified as class I", quote := "Class I for the cannula clamp," },
-        { kind := .exemption, who := "cannula clamp, disconnect forceps, crimp plier, tube plier, crimp ring, joint ring", what := "exempt from premarket notification procedures in subpart E part 807", exc := ["limited by § 876.9"], refs := [⟨UsLaw.Cfr.T21.«s876.9», "", none⟩], quote := "devices subject to this paragraph (b)(4)" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48] }
-
-noncomputable def c_s876_5550 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s876.5550»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5550», "a", some 0⟩, rules := [{ kind := .definition, who := "prostatic artery embolization device", what := "intravascular implant intended to occlude prostatic arteries to reduce BPH symptoms", quote := "A prostatic artery embolization device is" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5550», "b", some 1⟩, rules := [{ kind := .effect, who := "prostatic artery embolization device", what := "classified as class II special controls", quote := "Class II (special controls)." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5550», "b/1", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate biocompatibility of the device", quote := "device must be demonstrated to be" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5550», "b/2", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate device performs as intended under anticipated conditions through non-clinical testing", quote := "Non-clinical performance testing must demonstrate that" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5550», "b/2/i", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "evaluate suitability for injection through catheters intended for embolization", quote := "Evaluation of suitability for injection through" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5550», "b/2/ii", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "evaluate size distribution of the device", quote := "Evaluation of the size distribution of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5550», "b/3", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "support sterility and pyrogenicity of device with performance data", quote := "Performance data must support the sterility" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5550», "b/4", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "support shelf life demonstrating sterility, package integrity, and functionality", quote := "Performance data must support the shelf" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5550», "b/5", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "evaluate post-embolization damage due to non-target embolization using clinical data", quote := "Clinical data must evaluate post-embolization damage" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5550», "b/6", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5550», "b/6/i", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include specific instructions on safe device preparation and use", quote := "Specific instructions on safe device preparation" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5550», "b/6/ii", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include device shelf life in labeling", quote := "The device shelf life;" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5550», "b/6/iii", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include data regarding urinary retention in labeling", quote := "Data regarding urinary retention; and" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5550», "b/6/iv", some 13⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include data regarding post-prostatic artery embolization syndrome in labeling", quote := "Data regarding post-prostatic artery embolization" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s876_5600 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s876.5600»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5600», "a", some 0⟩, rules := [{ kind := .definition, who := "sorbent regenerated dialysate delivery system for hemodialysis", what := "artificial kidney device circulating dialysate through sorbent cartridge and dialyzer", refs := [⟨UsLaw.Cfr.T21.«s876.5820», "", none⟩], quote := "A sorbent regenerated dialysate delivery system" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5600», "b", some 1⟩, rules := [{ kind := .effect, who := "sorbent regenerated dialysate delivery system for hemodialysis", what := "classified as class II performance standards", quote := "Class II (performance standards)." }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s876_5630 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s876.5630»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5630», "a/1", some 1⟩, rules := [{ kind := .definition, who := "peritoneal dialysis system and accessories", what := "artificial kidney device system providing peritoneal access, administration set, and dialysate", quote := "A peritoneal dialysis system and accessories" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5630», "a/2", some 2⟩, rules := [{ kind := .definition, who := "peritoneal access device", what := "flexible tube implanted through abdominal wall into peritoneal cavity", quote := "The peritoneal access device is a" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5630», "a/3", some 3⟩, rules := [{ kind := .definition, who := "disposable administration set for peritoneal dialysis", what := "tubing, optional reservoir bag, connectors, and optional dialysate filter", quote := "The disposable administration set for peritoneal" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5630», "a/4", some 4⟩, rules := [{ kind := .definition, who := "source of dialysate", what := "sterile prepackaged dialysate or dialysate prepared from concentrate and purified water", quote := "The source of dialysate may be" },
-        { kind := .effect, who := "prepackaged dialysate intended for peritoneal dialysate delivery systems", what := "regulated by FDA as a drug", quote := "Prepackaged dialysate intended for use with" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5630», "b", some 5⟩, rules := [{ kind := .effect, who := "peritoneal dialysis system and accessories", what := "classified as class II special controls", quote := "Class II (special controls)." },
-        { kind := .exemption, who := "non-patient contacting single-use catheter finger grip, CAPD belt, non-scale catheter stand", what := "exempt from premarket notification procedures in subpart E part 807", exc := ["limited by § 876.9"], refs := [⟨UsLaw.Cfr.T21.«s876.9», "", none⟩], quote := "following accessories are exempt from the" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s876_5665 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s876.5665»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5665», "a", some 0⟩, rules := [{ kind := .definition, who := "water purification system for hemodialysis", what := "device to remove substances and contaminants from water for dialysate", quote := "A water purification system for hemodialysis" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5665», "b", some 1⟩, rules := [{ kind := .effect, who := "water purification system for hemodialysis", what := "classified as class II special controls", quote := "Class II (special controls)." },
-        { kind := .exemption, who := "water purification subsystem disinfectant", what := "exempt from premarket notification procedures subject to limitations", cond := ["device is a water purification subsystem disinfectant"], refs := [⟨UsLaw.Cfr.T21.«s876.9», "", none⟩], quote := "exempt from the premarket notification procedures" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s876_5820 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s876.5820»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5820», "a", some 0⟩, rules := [{ kind := .definition, who := "hemodialysis system and accessories", what := "artificial kidney system consisting of extracorporeal blood and dialysate systems", quote := "A hemodialysis system and accessories is" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5820», "a/1", some 1⟩, rules := [{ kind := .definition, who := "extracorporeal blood system and accessories", what := "tubing, pumps, monitors, detectors, alarms moving blood safely", refs := [⟨UsLaw.Cfr.T21.«s876.5540», "", none⟩], quote := "The extracorporeal blood system and accessories" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5820», "a/2", some 2⟩, rules := [{ kind := .definition, who := "conventional dialyzer", what := "dialyzer allowing water and solute transfer through semipermeable membrane", refs := [⟨UsLaw.Cfr.T21.«s876.5830», "", none⟩, ⟨UsLaw.Cfr.T21.«s876.5860», "", none⟩], quote := "The conventional dialyzer allows a transfer" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5820», "a/3", some 3⟩, rules := [{ kind := .definition, who := "dialysate delivery system", what := "mechanisms monitoring, controlling, and circulating dialysate through dialyzer compartment", refs := [⟨UsLaw.Cfr.T21.«s876.5600», "", none⟩, ⟨UsLaw.Cfr.T21.«s876.5630», "", none⟩, ⟨UsLaw.Cfr.T21.«s876.5860», "", none⟩], quote := "The dialysate delivery system consists of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5820», "a/4", some 4⟩, rules := [{ kind := .definition, who := "remote accessories to the hemodialysis system", what := "unpowered or powered chairs, holder set, tie gun, tray", quote := "Remote accessories to the hemodialysis system" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5820», "b/1", some 6⟩, rules := [{ kind := .effect, who := "hemodialysis system and directly associated accessories", what := "classified as class II performance standards", quote := "Class II (performance standards) for hemodialysis" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5820», "b/2", some 7⟩, rules := [{ kind := .effect, who := "remote accessories of hemodialysis system", what := "classified as class I", quote := "Class I for other accessories of" },
-        { kind := .exemption, who := "remote accessories of hemodialysis system", what := "exempt from premarket notification procedures subject to limitations", refs := [⟨UsLaw.Cfr.T21.«s876.9», "", none⟩], quote := "exempt from the premarket notification procedures" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7] }
-
-noncomputable def c_s876_5830 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s876.5830»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5830», "a", some 0⟩, rules := [{ kind := .definition, who := "hemodialyzer with disposable inserts (Kiil type)", what := "artificial kidney system part with disposable inserts between support plates", refs := [⟨UsLaw.Cfr.T21.«s876.5820», "", none⟩], quote := "A hemodialyzer with disposable inserts (Kiil" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5830», "b", some 1⟩, rules := [{ kind := .effect, who := "hemodialyzer with disposable inserts (Kiil type)", what := "classified as class II performance standards", quote := "Class II (performance standards)." }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s876_5860 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s876.5860»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5860», "a", some 0⟩, rules := [{ kind := .definition, who := "high permeability hemodialysis system", what := "artificial kidney system using dialyzer membrane more permeable to water", refs := [⟨UsLaw.Cfr.T21.«s876.5820», "", none⟩], quote := "A high permeability hemodialysis system is" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5860», "a/1", some 1⟩, rules := [{ kind := .definition, who := "hemodialyzer", what := "semipermeable membrane with Kuf greater than 8 ml/hr/mmHg", quote := "The hemodialyzer consists of a semipermeable" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5860», "a/2", some 2⟩, rules := [{ kind := .definition, who := "hemodialysis delivery machine", what := "extracorporeal and dialysate delivery system with ultrafiltration controller", refs := [⟨UsLaw.Cfr.T21.«s876.5820», "", none⟩], quote := "The hemodialysis delivery machine is similar" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5860», "a/3", some 3⟩, rules := [{ kind := .definition, who := "high permeability hemodialysis system accessories", what := "accessories including tubing lines and various treatment related monitors", quote := "The high permeability hemodialysis system accessories" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5860», "b", some 4⟩, rules := [{ kind := .effect, who := "high permeability hemodialysis system", what := "classified as class II subject to specified special controls", refs := [⟨UsLaw.Cfr.T21.«s876.5860», "b/1", some 5⟩, ⟨UsLaw.Cfr.T21.«s876.5860», "b/2", some 6⟩, ⟨UsLaw.Cfr.T21.«s876.5860», "b/3", some 7⟩, ⟨UsLaw.Cfr.T21.«s876.5860», "b/4", some 8⟩, ⟨UsLaw.Cfr.T21.«s876.5860», "b/5", some 9⟩], quote := "Class II. The special controls for" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5860», "b/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5860», "b/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5860», "b/3", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5860», "b/4", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5860», "b/5", some 9⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s876_5861 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s876.5861»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5861», "a", some 0⟩, rules := [{ kind := .definition, who := "pediatric continuous renal replacement therapy hemodialysis system", what := "device for managing pediatric acute kidney injury or fluid overload", refs := [⟨UsLaw.Cfr.T21.«s876.5540», "", none⟩], quote := "A pediatric continuous renal replacement therapy" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5861», "b", some 1⟩, rules := [{ kind := .effect, who := "pediatric continuous renal replacement therapy hemodialysis system", what := "classified as class II special controls", refs := [⟨UsLaw.Cfr.T21.«s876.5861», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s876.5861», "b/2", some 3⟩, ⟨UsLaw.Cfr.T21.«s876.5861», "b/3", some 4⟩, ⟨UsLaw.Cfr.T21.«s876.5861», "b/4", some 27⟩, ⟨UsLaw.Cfr.T21.«s876.5861», "b/5", some 28⟩, ⟨UsLaw.Cfr.T21.«s876.5861», "b/6", some 29⟩, ⟨UsLaw.Cfr.T21.«s876.5861», "b/7", some 30⟩, ⟨UsLaw.Cfr.T21.«s876.5861», "b/8", some 31⟩, ⟨UsLaw.Cfr.T21.«s876.5861», "b/9", some 32⟩, ⟨UsLaw.Cfr.T21.«s876.5861», "b/10", some 33⟩, ⟨UsLaw.Cfr.T21.«s876.5861», "b/11", some 34⟩], quote := "Class II (special controls)." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5861», "b/1", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "confirm safety, accuracy, precision, and reproducibility through clinical testing", quote := "Clinical performance testing must confirm the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5861», "b/2", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate usability based solely on instructions for use", quote := "Usability testing must demonstrate that a" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5861», "b/3", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate through non-clinical testing that device performs as intended", refs := [⟨UsLaw.Cfr.T21.«s876.5861», "b/3/i", some 5⟩, ⟨UsLaw.Cfr.T21.«s876.5861», "b/3/ii", some 8⟩, ⟨UsLaw.Cfr.T21.«s876.5861», "b/3/iii", some 18⟩], quote := "Non-clinical performance testing data must demonstrate" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5861», "b/3/i", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5861», "b/3/i/A", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5861», "b/3/i/B", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5861», "b/3/ii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5861», "b/3/ii/A", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5861», "b/3/ii/B", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5861», "b/3/ii/C", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5861», "b/3/ii/D", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5861», "b/3/ii/E", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5861», "b/3/ii/F", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5861», "b/3/ii/G", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5861», "b/3/ii/H", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5861», "b/3/ii/I", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5861», "b/3/iii", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5861», "b/3/iii/A", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5861», "b/3/iii/B", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5861», "b/3/iii/C", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5861», "b/3/iii/D", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5861», "b/3/iii/E", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5861», "b/3/iii/F", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5861», "b/3/iii/G", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5861», "b/3/iii/H", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5861», "b/4", some 27⟩, rules := [{ kind := .duty, who := "manufacturer", what := "perform software verification, validation, and hazard analysis", quote := "Software verification, validation, and hazard analysis" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5861», "b/5", some 28⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate electromagnetic compatibility, electrical safety, and wireless compatibility", quote := "Performance data must demonstrate the electromagnetic" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5861», "b/6", some 29⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate biocompatibility of tissue-contacting components", quote := "The tissue-contacting components of the device" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5861», "b/7", some 30⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate sterility of patient-contacting components", quote := "Performance data must demonstrate the sterility" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5861», "b/8", some 31⟩, rules := [{ kind := .duty, who := "manufacturer", what := "validate reprocessing instructions for reusable components", quote := "Performance data must validate the reprocessing" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5861», "b/9", some 32⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate patient-contacting components are non-pyrogenic", quote := "The patient-contacting components of the device" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5861», "b/10", some 33⟩, rules := [{ kind := .duty, who := "manufacturer", what := "support shelf life demonstrating sterility, package integrity, and functionality", quote := "Performance data must support the shelf" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5861», "b/11", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5861», "b/11/i", some 35⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide detailed hemodialysis delivery system safe use labeling", refs := [⟨UsLaw.Cfr.T21.«s876.5861», "b/11/i/A", some 36⟩, ⟨UsLaw.Cfr.T21.«s876.5861», "b/11/i/B", some 37⟩, ⟨UsLaw.Cfr.T21.«s876.5861», "b/11/i/C", some 38⟩, ⟨UsLaw.Cfr.T21.«s876.5861», "b/11/i/D", some 39⟩, ⟨UsLaw.Cfr.T21.«s876.5861», "b/11/i/E", some 40⟩, ⟨UsLaw.Cfr.T21.«s876.5861», "b/11/i/F", some 41⟩], quote := "Hemodialysis delivery system labeling must provide" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5861», "b/11/i/A", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5861», "b/11/i/B", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5861», "b/11/i/C", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5861», "b/11/i/D", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5861», "b/11/i/E", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5861», "b/11/i/F", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5861», "b/11/ii", some 42⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include specified hemodialyzer compatibility, storage, performance, and use information", refs := [⟨UsLaw.Cfr.T21.«s876.5861», "b/11/ii/A", some 43⟩, ⟨UsLaw.Cfr.T21.«s876.5861», "b/11/ii/B", some 44⟩, ⟨UsLaw.Cfr.T21.«s876.5861», "b/11/ii/C", some 45⟩, ⟨UsLaw.Cfr.T21.«s876.5861», "b/11/ii/D", some 46⟩, ⟨UsLaw.Cfr.T21.«s876.5861», "b/11/ii/E", some 47⟩, ⟨UsLaw.Cfr.T21.«s876.5861», "b/11/ii/F", some 48⟩, ⟨UsLaw.Cfr.T21.«s876.5861», "b/11/ii/G", some 49⟩], quote := "Hemodialyzer labeling must include:" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5861», "b/11/ii/A", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5861», "b/11/ii/B", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5861», "b/11/ii/C", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5861», "b/11/ii/D", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5861», "b/11/ii/E", some 47⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5861», "b/11/ii/F", some 48⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5861», "b/11/ii/G", some 49⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5861», "b/11/iii", some 50⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide detailed blood tubing set safe use labeling", refs := [⟨UsLaw.Cfr.T21.«s876.5861», "b/11/iii/A", some 51⟩, ⟨UsLaw.Cfr.T21.«s876.5861», "b/11/iii/B", some 52⟩, ⟨UsLaw.Cfr.T21.«s876.5861», "b/11/iii/C", some 53⟩, ⟨UsLaw.Cfr.T21.«s876.5861», "b/11/iii/D", some 54⟩, ⟨UsLaw.Cfr.T21.«s876.5861», "b/11/iii/E", some 55⟩, ⟨UsLaw.Cfr.T21.«s876.5861», "b/11/iii/F", some 56⟩, ⟨UsLaw.Cfr.T21.«s876.5861», "b/11/iii/G", some 57⟩, ⟨UsLaw.Cfr.T21.«s876.5861», "b/11/iii/H", some 58⟩, ⟨UsLaw.Cfr.T21.«s876.5861», "b/11/iii/I", some 59⟩, ⟨UsLaw.Cfr.T21.«s876.5861», "b/11/iii/J", some 60⟩], quote := "Blood tubing set labeling must provide" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5861», "b/11/iii/A", some 51⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5861», "b/11/iii/B", some 52⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5861», "b/11/iii/C", some 53⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5861», "b/11/iii/D", some 54⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5861», "b/11/iii/E", some 55⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5861», "b/11/iii/F", some 56⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5861», "b/11/iii/G", some 57⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5861», "b/11/iii/H", some 58⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5861», "b/11/iii/I", some 59⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5861», "b/11/iii/J", some 60⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60] }
-
-noncomputable def c_s876_5862 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s876.5862»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5862», "a", some 0⟩, rules := [{ kind := .definition, who := "hemodialyzer with expanded solute removal profile", what := "hemodialyzer with modified membrane increasing removal of middle-weight solutes", refs := [⟨UsLaw.Cfr.T21.«s876.5540», "", none⟩, ⟨UsLaw.Cfr.T21.«s876.5600», "", none⟩, ⟨UsLaw.Cfr.T21.«s876.5820», "", none⟩, ⟨UsLaw.Cfr.T21.«s876.5860», "", none⟩], quote := "A hemodialyzer with expanded solute removal" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5862», "b", some 1⟩, rules := [{ kind := .effect, who := "hemodialyzer with expanded solute removal profile", what := "classified as class II special controls", refs := [⟨UsLaw.Cfr.T21.«s876.5862», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s876.5862», "b/2", some 3⟩, ⟨UsLaw.Cfr.T21.«s876.5862», "b/3", some 13⟩, ⟨UsLaw.Cfr.T21.«s876.5862», "b/4", some 14⟩, ⟨UsLaw.Cfr.T21.«s876.5862», "b/5", some 15⟩, ⟨UsLaw.Cfr.T21.«s876.5862», "b/6", some 16⟩, ⟨UsLaw.Cfr.T21.«s876.5862», "b/7", some 17⟩], quote := "Class II (special controls)." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5862», "b/1", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "evaluate solute removal profile and document adverse events in testing", quote := "Clinical performance testing under anticipated conditions" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5862», "b/2", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate through non-clinical testing that device performs as intended", refs := [⟨UsLaw.Cfr.T21.«s876.5862», "b/2/i", some 4⟩, ⟨UsLaw.Cfr.T21.«s876.5862», "b/2/ii", some 5⟩, ⟨UsLaw.Cfr.T21.«s876.5862», "b/2/iii", some 6⟩, ⟨UsLaw.Cfr.T21.«s876.5862», "b/2/iv", some 7⟩, ⟨UsLaw.Cfr.T21.«s876.5862», "b/2/v", some 8⟩, ⟨UsLaw.Cfr.T21.«s876.5862», "b/2/vi", some 9⟩, ⟨UsLaw.Cfr.T21.«s876.5862», "b/2/vii", some 10⟩, ⟨UsLaw.Cfr.T21.«s876.5862», "b/2/viii", some 11⟩, ⟨UsLaw.Cfr.T21.«s876.5862», "b/2/ix", some 12⟩], quote := "Non-clinical performance testing data must demonstrate" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5862», "b/2/i", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5862», "b/2/ii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5862», "b/2/iii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5862», "b/2/iv", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5862», "b/2/v", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5862», "b/2/vi", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5862», "b/2/vii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5862», "b/2/viii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5862», "b/2/ix", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5862», "b/3", some 13⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate tissue-contacting components biocompatibility including chemical analysis of membrane", quote := "The tissue-contacting components of the device" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5862», "b/4", some 14⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate sterility of patient-contacting components", quote := "Performance data must demonstrate the sterility" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5862», "b/5", some 15⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate patient-contacting components are non-pyrogenic", quote := "The patient-contacting components of the device" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5862», "b/6", some 16⟩, rules := [{ kind := .duty, who := "manufacturer", what := "support shelf life demonstrating sterility, package integrity, and functionality", quote := "Performance data must support the shelf" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5862», "b/7", some 17⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include specified performance, shelf life, storage, instructions, and pyrogenicity labeling", refs := [⟨UsLaw.Cfr.T21.«s876.5862», "b/7/i", some 18⟩, ⟨UsLaw.Cfr.T21.«s876.5862», "b/7/ii", some 19⟩, ⟨UsLaw.Cfr.T21.«s876.5862», "b/7/iii", some 20⟩, ⟨UsLaw.Cfr.T21.«s876.5862», "b/7/iv", some 21⟩, ⟨UsLaw.Cfr.T21.«s876.5862», "b/7/v", some 22⟩, ⟨UsLaw.Cfr.T21.«s876.5862», "b/7/vi", some 23⟩, ⟨UsLaw.Cfr.T21.«s876.5862», "b/7/vii", some 24⟩], quote := "Device labeling must include:" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5862», "b/7/i", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5862», "b/7/ii", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5862», "b/7/iii", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5862», "b/7/iv", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5862», "b/7/v", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5862», "b/7/vi", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5862», "b/7/vii", some 24⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
-
-noncomputable def c_s876_5870 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s876.5870»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5870», "a", some 0⟩, rules := [{ kind := .definition, who := "sorbent hemoperfusion system", what := "device with extracorporeal blood system and adsorbent material container", refs := [⟨UsLaw.Cfr.T21.«s876.5820», "", none⟩], quote := "A sorbent hemoperfusion system is a" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5870», "b/1", some 2⟩, rules := [{ kind := .effect, who := "sorbent hemoperfusion system", what := "classified as class II special controls for poisoning or drug overdose", refs := [⟨UsLaw.Cfr.T21.«s876.5870», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T21.«s876.5870», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T21.«s876.5870», "b/1/iii", some 5⟩, ⟨UsLaw.Cfr.T21.«s876.5870», "b/1/iv", some 6⟩, ⟨UsLaw.Cfr.T21.«s876.5870», "b/1/v", some 7⟩, ⟨UsLaw.Cfr.T21.«s876.5870», "b/1/vi", some 8⟩, ⟨UsLaw.Cfr.T21.«s876.5870», "b/1/vii", some 11⟩], quote := "Class II (special controls) when the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5870», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate device biocompatibility", quote := "The device must be demonstrated to" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5870», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate mechanical integrity under anticipated conditions of use", quote := "Performance data must demonstrate the mechanical" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5870», "b/1/iii", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate device sterility and shelf life", quote := "Performance data must demonstrate device sterility" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5870», "b/1/iv", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate removal of substances, toxins, and drugs, and validate safeguards", quote := "Bench performance testing must demonstrate device" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5870», "b/1/v", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide summary of clinical experience analyzing safety, performance, and adverse events", quote := "A summary of clinical experience with" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5870», "b/1/vi", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include complications summary and performance data summary in device labeling", refs := [⟨UsLaw.Cfr.T21.«s876.5870», "b/1/vi/A", some 9⟩, ⟨UsLaw.Cfr.T21.«s876.5870», "b/1/vi/B", some 10⟩], quote := "Labeling must include the following:" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5870», "b/1/vi/A", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5870», "b/1/vi/B", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5870», "b/1/vii", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "verify electrical safety and electromagnetic compatibility for electrical components", quote := "For those devices that incorporate electrical" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5870», "b/2", some 12⟩, rules := [{ kind := .effect, who := "sorbent hemoperfusion system", what := "classified as class III for hepatic coma and metabolic disturbances", quote := "Class III (premarket approval) when" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5870», "c", some 13⟩, rules := [{ kind := .duty, who := "applicant", what := "file PMA or notice of completion of PDP with FDA", when := "by April 17, 2014", quote := "PMA or notice of completion of" },
-        { kind := .prohibition, who := "distributor", what := "distribute sorbent hemoperfusion system for hepatic coma or metabolic disturbances", exc := ["approved PMA or declared completed PDP in effect"], quote := "shall have an approved PMA or" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s876_5880 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s876.5880»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5880», "a", some 0⟩, rules := [{ kind := .definition, who := "isolated kidney perfusion and transport system and accessories", what := "device to support and maintain kidney until transplantation", quote := "An isolated kidney perfusion and transport" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5880», "b", some 1⟩, rules := [{ kind := .effect, who := "isolated kidney perfusion and transport system and accessories", what := "classified as class II performance standards", quote := "Class II (performance standards)." }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s876_5885 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s876.5885»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5885», "a", some 0⟩, rules := [{ kind := .definition, who := "tissue culture media for human ex vivo tissue and cell culture processing applications", what := "chemically defined media and components essential for ex vivo cell maintenance", quote := "Tissue culture media for human ex" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5885», "b", some 1⟩, rules := [{ kind := .effect, who := "tissue culture media for human ex vivo tissue and cell culture processing applications", what := "classified as class II special controls", quote := "Class II (special controls): FDA" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s876_5895 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s876.5895»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5895», "a", some 0⟩, rules := [{ kind := .definition, who := "ostomy irrigator", what := "container and tubing used to wash colon through colostomy", quote := "An ostomy irrigator is a device" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5895», "b", some 1⟩, rules := [{ kind := .effect, who := "ostomy irrigator", what := "classified as class II special controls", quote := "Class II (special controls). The" },
-        { kind := .exemption, who := "ostomy irrigator", what := "exempt from premarket notification procedures subject to limitations", refs := [⟨UsLaw.Cfr.T21.«s876.9», "", none⟩], quote := "exempt from the premarket notification procedures" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s876_5900 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s876.5900»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5900», "a", some 0⟩, rules := [{ kind := .definition, who := "ostomy pouch and accessories", what := "bag attached by adhesive to collect fecal material or urine", quote := "An ostomy pouch and accessories is" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5900», "b", some 1⟩, rules := [{ kind := .effect, who := "ostomy pouch and accessories", what := "classified as class I general controls", quote := "Class I (general controls). The" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s876_5920 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s876.5920»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5920», "a", some 0⟩, rules := [{ kind := .definition, who := "protective garment for incontinence", what := "absorbent padding and fluid barrier protecting garments from excreta", quote := "A protective garment for incontinence is" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5920», "b", some 1⟩, rules := [{ kind := .effect, who := "protective garment for incontinence", what := "classified as class I general controls", quote := "Class I (general controls). The" },
-        { kind := .exemption, who := "protective garment for incontinence", what := "exempt from premarket notification procedures subject to limitations", refs := [⟨UsLaw.Cfr.T21.«s876.9», "", none⟩], quote := "exempt from the premarket notification procedures" },
-        { kind := .exemption, who := "protective garment for incontinence", what := "exempt from quality management system requirements", exc := ["records and complaint files requirements under 820.35 apply"], refs := [⟨UsLaw.Cfr.T21.«s820.35», "", none⟩], quote := "exempt from the current good manufacturing" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s876_5930 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s876.5930»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5930», "a", some 0⟩, rules := [{ kind := .definition, who := "rectal control system", what := "prescription device controlling rectal lumen size to treat fecal incontinence", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5930», "b", some 1⟩, rules := [{ kind := .effect, who := "rectal control system", what := "classified as Class II with special controls", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5930», "b/1", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "clinical testing must document acceptance, adverse events, and intended performance", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5930», "b/2", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate biocompatibility of device elements contacting vaginal tissue", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5930», "b/3", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "validate cleaning and disinfection instructions for the device", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5930», "b/4", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "non-clinical bench testing must demonstrate intended performance under anticipated use", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5930», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5930», "b/5/i", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "bench testing must demonstrate device does not enhance Staphylococcus aureus growth", refs := [⟨UsLaw.Cfr.T21.«s876.5930», "b/5", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5930», "b/5/ii", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "bench testing must demonstrate device does not increase Toxic Shock Syndrome Toxin-1", refs := [⟨UsLaw.Cfr.T21.«s876.5930», "b/5", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5930», "b/5/iii", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "bench testing must demonstrate device does not alter normal vaginal flora", refs := [⟨UsLaw.Cfr.T21.«s876.5930», "b/5", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5930», "b/6", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5930», "b/6/i", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "labeling must include specific instructions, contraindications, warnings, cautions, limitations, clinical training", refs := [⟨UsLaw.Cfr.T21.«s876.5930», "b/6", some 10⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5930», "b/6/ii", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "labeling must include intended patient population and use environment", refs := [⟨UsLaw.Cfr.T21.«s876.5930», "b/6", some 10⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5930», "b/6/iii", some 13⟩, rules := [{ kind := .duty, who := "manufacturer", what := "labeling must include fitting, operation, and maintenance recommendations", refs := [⟨UsLaw.Cfr.T21.«s876.5930», "b/6", some 10⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5930», "b/6/iv", some 14⟩, rules := [{ kind := .duty, who := "manufacturer", what := "labeling must include clinical testing summary, complications, and performance information", refs := [⟨UsLaw.Cfr.T21.«s876.5930», "b/6", some 10⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5930», "b/7", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5930», "b/7/i", some 16⟩, rules := [{ kind := .duty, who := "manufacturer", what := "patient labeling must include relevant contraindications, warnings, precautions, and adverse events", refs := [⟨UsLaw.Cfr.T21.«s876.5930», "b/7", some 15⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5930», "b/7/ii", some 17⟩, rules := [{ kind := .duty, who := "manufacturer", what := "patient labeling must include operation information and recommended maintenance instructions", refs := [⟨UsLaw.Cfr.T21.«s876.5930», "b/7", some 15⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5930», "b/7/iii", some 18⟩, rules := [{ kind := .duty, who := "manufacturer", what := "patient labeling must include patient population with favorable benefit/risk assessment", refs := [⟨UsLaw.Cfr.T21.«s876.5930», "b/7", some 15⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5930», "b/7/iv", some 19⟩, rules := [{ kind := .duty, who := "manufacturer", what := "patient labeling must include potential risks and benefits of device use", refs := [⟨UsLaw.Cfr.T21.«s876.5930», "b/7", some 15⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s876_5940 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s876.5940»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5940», "a", some 0⟩, rules := [{ kind := .definition, who := "orally ingested transient device for constipation", what := "electric swallowable capsule naturally passing through gastrointestinal tract for constipation", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5940», "b", some 1⟩, rules := [{ kind := .effect, who := "orally ingested transient device for constipation", what := "classified as Class II with special controls", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5940», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5940», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "clinical data must demonstrate intended performance and evaluate constipation treatment", refs := [⟨UsLaw.Cfr.T21.«s876.5940», "b/1", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5940», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "clinical data must demonstrate intended performance and evaluate adverse events", refs := [⟨UsLaw.Cfr.T21.«s876.5940», "b/1", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5940», "b/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5940», "b/2/i", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "verify device dimensions via dimensional testing", refs := [⟨UsLaw.Cfr.T21.«s876.5940», "b/2", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5940», "b/2/ii", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "verify functional aspects of design via performance bench testing", refs := [⟨UsLaw.Cfr.T21.«s876.5940», "b/2", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5940», "b/2/iii", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "verify device integrity under worst case clinical conditions via leak testing", refs := [⟨UsLaw.Cfr.T21.«s876.5940», "b/2", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5940», "b/2/iv", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate device can withstand bite forces via bite testing", refs := [⟨UsLaw.Cfr.T21.«s876.5940», "b/2", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5940», "b/2/v", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "evaluate capsule integrity over physiological pH range via resistance testing", refs := [⟨UsLaw.Cfr.T21.«s876.5940», "b/2", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5940», "b/2/vi", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate device poses no infection risk through shelf life via bioburden testing", refs := [⟨UsLaw.Cfr.T21.«s876.5940», "b/2", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5940», "b/3", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate biocompatibility of patient-contacting components of the device", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5940», "b/4", some 13⟩, rules := [{ kind := .duty, who := "manufacturer", what := "support shelf life with data demonstrating package integrity and functionality", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5940», "b/5", some 14⟩, rules := [{ kind := .duty, who := "manufacturer", what := "perform software validation, verification, and hazard analysis", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5940», "b/6", some 15⟩, rules := [{ kind := .duty, who := "manufacturer", what := "perform electrical safety and electromagnetic compatibility testing for electrical components", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5940», "b/7", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5940», "b/7/i", some 17⟩, rules := [{ kind := .duty, who := "manufacturer", what := "labeling must include clinical data summary discussing adverse events and clinical benefit", refs := [⟨UsLaw.Cfr.T21.«s876.5940», "b/7", some 16⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5940», "b/7/ii", some 18⟩, rules := [{ kind := .duty, who := "manufacturer", what := "labeling must include a shelf life", refs := [⟨UsLaw.Cfr.T21.«s876.5940», "b/7", some 16⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s876_5955 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s876.5955»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5955», "a", some 0⟩, rules := [{ kind := .definition, who := "peritoneo-venous shunt", what := "implanted catheter and valve enabling ascitic fluid flow into venous system", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5955», "b", some 1⟩, rules := [{ kind := .effect, who := "peritoneo-venous shunt", what := "classified as Class II subject to specified special controls", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5955», "b/1", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "comply with ISO 10993 biological evaluation and testing guidance", refs := [⟨UsLaw.Cfr.T21.«s876.5955», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5955», "b/2", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "comply with 510(k) Sterility Review Guidance K90-1", refs := [⟨UsLaw.Cfr.T21.«s876.5955», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5955», "b/3", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "conduct backflow specification and testing to prevent shunt blood reflux", refs := [⟨UsLaw.Cfr.T21.«s876.5955», "b", some 1⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s876_5960 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s876.5960»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5960», "a", some 0⟩, rules := [{ kind := .definition, who := "computerized behavioral therapy device for treating symptoms of gastrointestinal conditions", what := "prescription device providing computerized condition-specific therapy adjunct for gastrointestinal conditions", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5960», "b", some 1⟩, rules := [{ kind := .effect, who := "computerized behavioral therapy device for treating symptoms of gastrointestinal conditions", what := "classified as Class II with special controls", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5960», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5960», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "clinical data must describe a therapy model for indicated conditions", refs := [⟨UsLaw.Cfr.T21.«s876.5960», "b/1", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5960», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "clinical data must validate therapy model using clinically defined endpoint", refs := [⟨UsLaw.Cfr.T21.«s876.5960», "b/1", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5960», "b/1/iii", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "clinical data must evaluate all adverse events", refs := [⟨UsLaw.Cfr.T21.«s876.5960», "b/1", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5960», "b/2", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "document software specifications, verification, validation, hazard analysis, and behavioral model implementation", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5960», "b/3", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate safe and correct use by intended users via usability assessment", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5960», "b/4", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5960», "b/4/i", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "labeling must include instructions for use with interactive images", refs := [⟨UsLaw.Cfr.T21.«s876.5960», "b/4", some 8⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5960», "b/4/ii", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "patient and physician labeling must list minimum supporting operating system requirements", refs := [⟨UsLaw.Cfr.T21.«s876.5960», "b/4", some 8⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5960», "b/4/iii", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "labeling must warn device is not substitute for standard therapy or medication", refs := [⟨UsLaw.Cfr.T21.«s876.5960», "b/4", some 8⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5960», "b/4/iv", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "labeling must warn to seek medical care if having self-harm thoughts", refs := [⟨UsLaw.Cfr.T21.«s876.5960», "b/4", some 8⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5960», "b/4/v", some 13⟩, rules := [{ kind := .duty, who := "manufacturer", what := "physician and patient labeling must include clinical testing summary", refs := [⟨UsLaw.Cfr.T21.«s876.5960», "b/4", some 8⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s876_5970 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s876.5970»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5970», "a", some 0⟩, rules := [{ kind := .definition, who := "hernia support", what := "device placed over hernial opening to prevent abdominal contents protrusion", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5970», "b", some 1⟩, rules := [{ kind := .effect, who := "hernia support", what := "classified as Class I", quote := "" },
-        { kind := .exemption, who := "hernia support", what := "exempt from premarket notification under part 807 subpart E", refs := [⟨UsLaw.Cfr.T21.«s876.9», "", none⟩], quote := "" },
-        { kind := .exemption, who := "hernia support", what := "exempt from GMP quality management regulation except records and complaints", exc := ["records and complaints under § 820.35"], refs := [⟨UsLaw.Cfr.T21.«s820.35», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s876_5980 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s876.5980»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5980», "a", some 0⟩, rules := [{ kind := .definition, who := "gastrointestinal tube and accessories", what := "flexible or semi-rigid tubing used for instilling, withdrawing, splinting, or hemostasis", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5980», "b/1", some 2⟩, rules := [{ kind := .effect, who := "gastrointestinal tube and accessories", what := "classified as Class II", quote := "" },
-        { kind := .exemption, who := "person", what := "exempt barium enema retention catheter and tip from premarket notification", refs := [⟨UsLaw.Cfr.T21.«s876.9», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5980», "b/2", some 3⟩, rules := [{ kind := .effect, who := "dissolvable nasogastric feed tube guide", what := "classified as Class I", quote := "" },
-        { kind := .exemption, who := "person", what := "exempt dissolvable nasogastric feed tube guide from premarket notification", refs := [⟨UsLaw.Cfr.T21.«s876.9», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 2, some 3] }
-
-noncomputable def c_s876_5981 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s876.5981»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5981», "a", some 0⟩, rules := [{ kind := .definition, who := "oral removable palatal space occupying device for weight management and/or weight loss", what := "prescription device worn during meals to limit bite size", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5981», "b", some 1⟩, rules := [{ kind := .effect, who := "oral removable palatal space occupying device for weight management and/or weight loss", what := "classified as Class II with special controls", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5981», "b/1", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate biocompatibility of patient-contacting components for intended use", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5981», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5981», "b/2/i", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "mechanical testing must demonstrate performance and avoid tooth movement or damage", refs := [⟨UsLaw.Cfr.T21.«s876.5981», "b/2", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5981», "b/2/ii", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "electrical safety and electromagnetic compatibility testing must demonstrate intended performance", refs := [⟨UsLaw.Cfr.T21.«s876.5981», "b/2", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5981», "b/2/iii", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "software verification and validation must demonstrate intended performance", refs := [⟨UsLaw.Cfr.T21.«s876.5981», "b/2", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5981», "b/2/iv", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "battery testing must demonstrate device battery performs as intended", refs := [⟨UsLaw.Cfr.T21.«s876.5981», "b/2", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5981», "b/3", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "clinical performance testing must demonstrate intended performance including choking evaluation", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5981», "b/4", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5981», "b/4/i", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5981», "b/4/i/A", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "patient labeling must state weight loss clinical benefit via percent total weight loss", refs := [⟨UsLaw.Cfr.T21.«s876.5981», "b/4/i", some 10⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5981», "b/4/i/B", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "patient labeling must state treatment requires combination with behavioral modification program", refs := [⟨UsLaw.Cfr.T21.«s876.5981», "b/4/i", some 10⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5981», "b/4/i/C", some 13⟩, rules := [{ kind := .duty, who := "manufacturer", what := "patient labeling must state instructions on how to use device as intended", refs := [⟨UsLaw.Cfr.T21.«s876.5981», "b/4/i", some 10⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5981», "b/4/i/D", some 14⟩, rules := [{ kind := .duty, who := "manufacturer", what := "patient labeling must state the use life of the device", refs := [⟨UsLaw.Cfr.T21.«s876.5981», "b/4/i", some 10⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5981», "b/4/ii", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5981», "b/4/ii/A", some 16⟩, rules := [{ kind := .duty, who := "manufacturer", what := "physician labeling must state clinical benefit via percent total body weight loss", refs := [⟨UsLaw.Cfr.T21.«s876.5981», "b/4/ii", some 15⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5981», "b/4/ii/B", some 17⟩, rules := [{ kind := .duty, who := "manufacturer", what := "physician labeling must state treatment requires combination with behavioral modification program", refs := [⟨UsLaw.Cfr.T21.«s876.5981», "b/4/ii", some 15⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5981», "b/4/ii/C", some 18⟩, rules := [{ kind := .duty, who := "manufacturer", what := "physician labeling must state instructions on how to use device as intended", refs := [⟨UsLaw.Cfr.T21.«s876.5981», "b/4/ii", some 15⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5981», "b/4/ii/D", some 19⟩, rules := [{ kind := .duty, who := "manufacturer", what := "physician labeling must state the use life of the device", refs := [⟨UsLaw.Cfr.T21.«s876.5981», "b/4/ii", some 15⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5981», "b/5", some 20⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide health professional training on oral health, mold making, and device servicing", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
-
-noncomputable def c_s876_5982 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s876.5982»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5982», "a", some 0⟩, rules := [{ kind := .definition, who := "ingested, transient, space occupying device for weight management and/or weight loss", what := "ingested material transiently occupying stomach space and passing via gastrointestinal tract", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5982», "b", some 1⟩, rules := [{ kind := .effect, who := "ingested, transient, space occupying device for weight management and/or weight loss", what := "classified as Class II with special controls", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5982», "b/1", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate biocompatibility of patient-contacting components for intended use", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5982», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5982», "b/2/i", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "bench testing in simulated model must evaluate disintegration and hydration state", refs := [⟨UsLaw.Cfr.T21.«s876.5982», "b/2", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5982», "b/2/ii", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "assess bioburden and moisture content to evaluate infection risk over shelf life", refs := [⟨UsLaw.Cfr.T21.«s876.5982», "b/2", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5982», "b/2/iii", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "support shelf life demonstrating continued package integrity and device functionality", refs := [⟨UsLaw.Cfr.T21.«s876.5982», "b/2", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5982», "b/3", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5982», "b/3/i", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "clinical performance testing must evaluate weight change", refs := [⟨UsLaw.Cfr.T21.«s876.5982», "b/3", some 7⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5982», "b/3/ii", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "clinical performance testing must evaluate all adverse events", refs := [⟨UsLaw.Cfr.T21.«s876.5982», "b/3", some 7⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5982», "b/3/iii", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "clinical performance testing must evaluate interaction with representative medications", refs := [⟨UsLaw.Cfr.T21.«s876.5982», "b/3", some 7⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5982», "b/4", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5982», "b/4/i", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "labeling must state clinical benefit assessed by percent total body weight loss", refs := [⟨UsLaw.Cfr.T21.«s876.5982», "b/4", some 11⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5982», "b/4/ii", some 13⟩, rules := [{ kind := .duty, who := "manufacturer", what := "labeling must state treatment must be offered in combination with diet and exercise", refs := [⟨UsLaw.Cfr.T21.«s876.5982», "b/4", some 11⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5982», "b/4/iii", some 14⟩, rules := [{ kind := .duty, who := "manufacturer", what := "labeling must state instructions for use including avoiding medication interactions", refs := [⟨UsLaw.Cfr.T21.«s876.5982», "b/4", some 11⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5982», "b/4/iv", some 15⟩, rules := [{ kind := .duty, who := "manufacturer", what := "labeling must state the shelf life of the device", refs := [⟨UsLaw.Cfr.T21.«s876.5982», "b/4", some 11⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s876_5983 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s876.5983»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5983», "a", some 0⟩, rules := [{ kind := .definition, who := "endoscopic suturing device for altering gastric anatomy for weight loss", what := "device using suturing to approximate gastric tissue and restrict stomach volume", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5983», "b", some 1⟩, rules := [{ kind := .effect, who := "endoscopic suturing device for altering gastric anatomy for weight loss", what := "classified as Class II with special controls", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5983», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5983», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "clinical performance testing must evaluate weight change", refs := [⟨UsLaw.Cfr.T21.«s876.5983», "b/1", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5983», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "clinical performance testing must evaluate all adverse events", refs := [⟨UsLaw.Cfr.T21.«s876.5983», "b/1", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5983», "b/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5983», "b/2/i", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "simulated use bench testing must verify functional design and support durability", refs := [⟨UsLaw.Cfr.T21.«s876.5983», "b/2", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5983», "b/2/ii", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "dimensional specifications must be verified", refs := [⟨UsLaw.Cfr.T21.«s876.5983», "b/2", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5983», "b/2/iii", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "tensile strength testing must be performed for all articulating components", refs := [⟨UsLaw.Cfr.T21.«s876.5983», "b/2", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5983», "b/3", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "support shelf life demonstrating continued package integrity and functionality", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5983», "b/4", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate sterility of patient-contacting components of the device", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5983», "b/5", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate biocompatibility of patient-contacting components of the device", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5983», "b/6", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide training on correct tissue approximation altering gastric anatomy safely", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5983», "b/7", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5983», "b/7/i", some 14⟩, rules := [{ kind := .duty, who := "manufacturer", what := "labeling must summarize clinical performance testing, adverse events, and percent weight loss", refs := [⟨UsLaw.Cfr.T21.«s876.5983», "b/7", some 13⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5983», "b/7/ii", some 15⟩, rules := [{ kind := .duty, who := "manufacturer", what := "labeling must include a shelf life", refs := [⟨UsLaw.Cfr.T21.«s876.5983», "b/7", some 13⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s876_5985 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s876.5985»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5985», "a", some 0⟩, rules := [{ kind := .definition, who := "enzyme packed cartridge", what := "ex vivo prescription device for enzymatic hydrolysis of delivery macronutrients", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5985», "b", some 1⟩, rules := [{ kind := .effect, who := "enzyme packed cartridge", what := "classified as Class II with special controls", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5985», "b/1", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate biocompatibility of patient contacting components of the device", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5985», "b/2", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "perform in vivo testing demonstrating neither adverse tissue response nor adverse performance", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5985», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5985», "b/3/i", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "mechanical testing must demonstrate device can withstand clinical forces", refs := [⟨UsLaw.Cfr.T21.«s876.5985», "b/3", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5985», "b/3/ii", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "flow rate and leakage testing must demonstrate unhindered enteral formula flow", refs := [⟨UsLaw.Cfr.T21.«s876.5985», "b/3", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5985», "b/3/iii", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate enzymatic effect on intended macronutrient", refs := [⟨UsLaw.Cfr.T21.«s876.5985», "b/3", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5985», "b/3/iv", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "characterize the amount of enzyme that exits the cartridge", refs := [⟨UsLaw.Cfr.T21.«s876.5985», "b/3", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5985», "b/3/v", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "validate device does not adversely impact nutritional composition of enteral formula", refs := [⟨UsLaw.Cfr.T21.«s876.5985», "b/3", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5985», "b/3/vi", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "validate device does not impede enteral feeding pump flow alarms", refs := [⟨UsLaw.Cfr.T21.«s876.5985», "b/3", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5985», "b/4", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "perform human factors testing to characterize use error risks", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5985», "b/5", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "support shelf life demonstrating package integrity and device functionality", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5985», "b/6", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5985», "b/6/i", some 14⟩, rules := [{ kind := .duty, who := "manufacturer", what := "labeling must summarize in vivo testing including adverse events", refs := [⟨UsLaw.Cfr.T21.«s876.5985», "b/6", some 13⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5985», "b/6/ii", some 15⟩, rules := [{ kind := .duty, who := "manufacturer", what := "labeling must summarize compatible formulas and expected enzymatic conversion percentage", refs := [⟨UsLaw.Cfr.T21.«s876.5985», "b/6", some 13⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5985», "b/6/iii", some 16⟩, rules := [{ kind := .duty, who := "manufacturer", what := "labeling must provide detailed circuit placement instructions", refs := [⟨UsLaw.Cfr.T21.«s876.5985», "b/6", some 13⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5985», "b/6/iv", some 17⟩, rules := [{ kind := .duty, who := "manufacturer", what := "labeling must include a warning regarding misconnections", refs := [⟨UsLaw.Cfr.T21.«s876.5985», "b/6", some 13⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5985», "b/6/v", some 18⟩, rules := [{ kind := .duty, who := "manufacturer", what := "labeling must state expiration date or shelf life", refs := [⟨UsLaw.Cfr.T21.«s876.5985», "b/6", some 13⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5985», "b/7", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5985», "b/7/i", some 20⟩, rules := [{ kind := .duty, who := "manufacturer", what := "patient labeling must include relevant warnings, precautions, adverse effects, complications", refs := [⟨UsLaw.Cfr.T21.«s876.5985», "b/7", some 19⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5985», "b/7/ii", some 21⟩, rules := [{ kind := .duty, who := "manufacturer", what := "patient labeling must describe device and how it operates", refs := [⟨UsLaw.Cfr.T21.«s876.5985», "b/7", some 19⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5985», "b/7/iii", some 22⟩, rules := [{ kind := .duty, who := "manufacturer", what := "patient labeling must include instructions on correct device use", refs := [⟨UsLaw.Cfr.T21.«s876.5985», "b/7", some 19⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5985», "b/7/iv", some 23⟩, rules := [{ kind := .duty, who := "manufacturer", what := "patient labeling must include benefits and risks associated with use", refs := [⟨UsLaw.Cfr.T21.«s876.5985», "b/7", some 19⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
-
-noncomputable def c_s876_5990 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s876.5990»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5990», "a", some 0⟩, rules := [{ kind := .definition, who := "extracorporeal shock wave lithotripter", what := "device focusing ultrasonic shock waves to noninvasively fragment urinary calculi", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s876.5990», "b", some 1⟩, rules := [{ kind := .effect, who := "extracorporeal shock wave lithotripter", what := "classified as Class II subject to special controls guidance", quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s878_1 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "FDA", what := "sets forth classification of commercial general and plastic surgery devices", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.1», "b", some 1⟩, rules := [{ kind := .duty, who := "manufacturer", what := "premarket notification must state substantial equivalence to other devices", refs := [⟨UsLaw.Cfr.T21.«s807.87», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.1», "c", some 2⟩, rules := [{ kind := .effect, who := "device", what := "general and plastic surgery device with multiple uses listed in one subpart", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.1», "d", some 3⟩, rules := [{ kind := .effect, who := "reference", what := "CFR references in part are to chapter I of title 21", exc := ["otherwise noted"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.1», "e", some 4⟩, rules := [{ kind := .effect, who := "guidance documents", what := "guidance documents referenced in part are available at specified internet address", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s878_1800 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.1800»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.1800», "a", some 0⟩, rules := [{ kind := .definition, who := "speculum", what := "device inserted into body cavity aiding observation", quote := "speculum is a device intended to" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.1800», "b", some 1⟩, rules := [{ kind := .effect, who := "speculum", what := "class I and premarket notification exempt", refs := [⟨UsLaw.Cfr.T21.«s878.9», "", none⟩], quote := "Class I (general controls). The device" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s878_1820 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.1820»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.1820», "a", some 0⟩, rules := [{ kind := .definition, who := "software-aided adjunctive diagnostic device", what := "prescription device analyzing skin lesion physical properties", quote := "software-aided adjunctive diagnostic device for use" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.1820», "b", some 1⟩, rules := [{ kind := .effect, who := "software-aided adjunctive diagnostic device", what := "class II with special controls", quote := "Class II (special controls)." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.1820», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.1820», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "demonstrate superior accuracy of device-aided users", refs := [⟨UsLaw.Cfr.T21.«s878.1820», "b/1", some 2⟩], quote := "Demonstrate superior accuracy of device-aided users'" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.1820», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "evaluate patients across risk factors", refs := [⟨UsLaw.Cfr.T21.«s878.1820», "b/1", some 2⟩], quote := "Include an evaluation of patients across" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.1820», "b/1/iii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.1820», "b/1/iii/A", some 6⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "demonstrate at least 90 percent sensitivity", amt := ">= 90%", refs := [⟨UsLaw.Cfr.T21.«s878.1820», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s878.1820», "b/1/iii", some 5⟩], quote := "Testing must demonstrate at least 90%" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.1820», "b/1/iii/B", some 7⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "select lesions by representative users with justification", refs := [⟨UsLaw.Cfr.T21.«s878.1820», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s878.1820», "b/1/iii", some 5⟩], quote := "Lesions must be selected by representative" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.1820», "b/1/iii/C", some 8⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "provide justification supporting ground truth determination", refs := [⟨UsLaw.Cfr.T21.«s878.1820», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s878.1820», "b/1/iii", some 5⟩], quote := "Justification must be provided to support" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.1820», "b/1/iii/D", some 9⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "include representative range and subgroup analysis", refs := [⟨UsLaw.Cfr.T21.«s878.1820», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s878.1820», "b/1/iii", some 5⟩], quote := "Testing must include a representative range" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.1820», "b/2", some 10⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "demonstrate device performance via post-market surveillance", exc := ["FDA determines data not required"], refs := [⟨UsLaw.Cfr.T21.«s878.1820», "b/1", some 2⟩], quote := "Data obtained from post-market surveillance must" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.1820», "b/3", some 11⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "demonstrate performance via non-clinical testing", quote := "Non-clinical performance testing must demonstrate that" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.1820», "b/4", some 12⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "demonstrate device precision across operators and conditions", quote := "Performance testing must demonstrate device precision" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.1820», "b/5", some 13⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "demonstrate electrical, mechanical, thermal safety and EMC", quote := "Performance testing must demonstrate electromagnetic compatibility" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.1820», "b/6", some 14⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "validate reprocessing instructions for reusable components", quote := "Performance testing must validate reprocessing instructions" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.1820», "b/7", some 15⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "validate sterilization, package integrity, and functionality", quote := "Sterilization validation must be conducted for" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.1820», "b/8", some 16⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "demonstrate patient-contacting components biocompatibility", quote := "patient-contacting components of the device must" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.1820», "b/9", some 17⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "perform software verification, validation, and hazard analysis", quote := "Software verification, validation, and hazard analysis" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.1820», "b/10", some 18⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "demonstrate safe use via human factors assessment", quote := "human factors assessment must demonstrate that" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.1820», "b/11", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.1820», "b/11/i", some 20⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "include performance testing summary in labeling", refs := [⟨UsLaw.Cfr.T21.«s878.1820», "b/11", some 19⟩], quote := "summary of standalone and clinical performance" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.1820», "b/11/ii", some 21⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "include patient population description in labeling", refs := [⟨UsLaw.Cfr.T21.«s878.1820», "b/11", some 19⟩], quote := "description of the patient population that" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.1820», "b/11/iii", some 22⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "include performance limitations and subpopulations in labeling", refs := [⟨UsLaw.Cfr.T21.«s878.1820», "b/11", some 19⟩], quote := "Information related to the limitations of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.1820», "b/11/iv", some 23⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "include interpretation information and risks in labeling", refs := [⟨UsLaw.Cfr.T21.«s878.1820», "b/11", some 19⟩], quote := "Information needed to facilitate interpretation of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.1820», "b/11/v", some 24⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "include non-standalone and non-confirmation statement in labeling", refs := [⟨UsLaw.Cfr.T21.«s878.1820», "b/11", some 19⟩], quote := "statement that the device is not" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.1820», "b/11/vi", some 25⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "include user qualifications and training in labeling", refs := [⟨UsLaw.Cfr.T21.«s878.1820», "b/11", some 19⟩], quote := "User qualifications needed for safe use" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.1820», "b/11/vii", some 26⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "include energy-emitting component warnings in labeling", refs := [⟨UsLaw.Cfr.T21.«s878.1820», "b/11", some 19⟩], quote := "Warnings to avoid unsafe exposure to" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.1820», "b/11/viii", some 27⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "include maintenance and reprocessing instructions in labeling", refs := [⟨UsLaw.Cfr.T21.«s878.1820», "b/11", some 19⟩], quote := "Instructions for device maintenance and validated" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
-
-noncomputable def c_s878_1830 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.1830»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.1830», "a", some 0⟩, rules := [{ kind := .definition, who := "software-aided adjunctive diagnostic device", what := "prescription device analyzing skin lesion physical properties", quote := "software-aided adjunctive diagnostic device for use" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.1830», "b", some 1⟩, rules := [{ kind := .effect, who := "software-aided adjunctive diagnostic device", what := "class II with special controls", quote := "Class II (special controls)." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.1830», "b/1", some 2⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "demonstrate performance via clinical testing and surveillance", exc := ["FDA determines surveillance data not required"], quote := "Data obtained from premarket clinical performance" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.1830», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "demonstrate superior accuracy of device-aided users", refs := [⟨UsLaw.Cfr.T21.«s878.1830», "b/1", some 2⟩], quote := "Data must demonstrate superior accuracy of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.1830», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "evaluate patients across skin phototypes and factors", refs := [⟨UsLaw.Cfr.T21.«s878.1830», "b/1", some 2⟩], quote := "Clinical testing must evaluate patients across" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.1830», "b/1/iii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.1830», "b/1/iii/A", some 6⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "demonstrate at least 90 percent sensitivity", amt := ">= 90%", refs := [⟨UsLaw.Cfr.T21.«s878.1830», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s878.1830», "b/1/iii", some 5⟩], quote := "Testing must demonstrate at least 90 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.1830», "b/1/iii/B", some 7⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "select lesions by representative users with justification", refs := [⟨UsLaw.Cfr.T21.«s878.1830», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s878.1830», "b/1/iii", some 5⟩], quote := "Lesions must be selected by representative" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.1830», "b/1/iii/C", some 8⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "provide justification for ground truth determination", refs := [⟨UsLaw.Cfr.T21.«s878.1830», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s878.1830», "b/1/iii", some 5⟩], quote := "Justification must be provided for the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.1830», "b/1/iii/D", some 9⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "include representative range and subgroup analysis", refs := [⟨UsLaw.Cfr.T21.«s878.1830», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s878.1830», "b/1/iii", some 5⟩], quote := "Testing must include a representative range" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.1830», "b/2", some 10⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "demonstrate performance via non-clinical testing", quote := "Non-clinical performance testing must demonstrate that" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.1830», "b/3", some 11⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "demonstrate device precision across operators and conditions", quote := "Performance testing must demonstrate device precision" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.1830», "b/4", some 12⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "demonstrate electrical, mechanical, thermal safety and EMC", quote := "Performance testing must demonstrate the electrical" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.1830», "b/5", some 13⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "validate reprocessing instructions for reusable components", quote := "Performance testing must validate reprocessing instructions" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.1830», "b/6", some 14⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "demonstrate biocompatibility of patient-contacting components", quote := "patient-contacting components of the device must" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.1830», "b/7", some 15⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "perform software verification, validation, and hazard analysis", quote := "Software verification, validation, and hazard analysis" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.1830», "b/8", some 16⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "demonstrate safe use via human factors assessment", quote := "Human factors assessment must demonstrate that" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.1830», "b/9", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.1830», "b/9/i", some 18⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "include performance testing summary in labeling", refs := [⟨UsLaw.Cfr.T21.«s878.1830», "b/9", some 17⟩], quote := "summary of standalone and clinical performance" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.1830», "b/9/ii", some 19⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "include patient population description in labeling", refs := [⟨UsLaw.Cfr.T21.«s878.1830», "b/9", some 17⟩], quote := "description of the patient population that" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.1830», "b/9/iii", some 20⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "include device limitations and subpopulations in labeling", refs := [⟨UsLaw.Cfr.T21.«s878.1830», "b/9", some 17⟩], quote := "Device limitations or subpopulations for which" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.1830», "b/9/iv", some 21⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "include interpretation information and risks in labeling", refs := [⟨UsLaw.Cfr.T21.«s878.1830», "b/9", some 17⟩], quote := "Information for interpretation of the device" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.1830», "b/9/v", some 22⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "include energy-emitting component warnings in labeling", refs := [⟨UsLaw.Cfr.T21.«s878.1830», "b/9", some 17⟩], quote := "Warnings to avoid unsafe exposure to" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.1830», "b/9/vi", some 23⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "include non-standalone diagnostic statement in labeling", refs := [⟨UsLaw.Cfr.T21.«s878.1830», "b/9", some 17⟩], quote := "statement that the device is not" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.1830», "b/9/vii", some 24⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "include maintenance and reprocessing instructions in labeling", refs := [⟨UsLaw.Cfr.T21.«s878.1830», "b/9", some 17⟩], quote := "Instructions for device maintenance and validated" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
-
-noncomputable def c_s878_3 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "commercially distribute Class III device without approved PMA or completed PDP", exc := ["granted exemption under section 520(g)(2)"], when := "after date shown in classifying regulation", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3», "a", some 0⟩, rules := [{ kind := .duty, who := "FDA", what := "promulgate 515(b) regulation before requiring 515 approval for preamendment devices", exc := ["provided in paragraphs (b) and (c)"], refs := [⟨UsLaw.Cfr.T21.«s878.3», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s878.3», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s878.3», "c", some 2⟩], quote := "" },
-        { kind := .effect, who := "regulation", what := "section 515(b) regulation not effective during specified statutory grace period", quote := "" },
-        { kind := .permission, who := "person", what := "commercially distribute Class III device without PMA or PDP order", cond := ["no premarket approval effective date shown in regulation"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3», "b", some 1⟩, rules := [{ kind := .effect, who := "new device", what := "new non-substantially equivalent device commercially distributed on/after May 28, 1976 classified Class III", quote := "" },
-        { kind := .duty, who := "person", what := "obtain PMA approval or completed PDP order before commercially distributing new device", exc := ["reclassified"], quote := "" },
-        { kind := .power, who := "FDA", what := "codify statutory Class III classification for new intended use", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3», "c", some 2⟩, rules := [{ kind := .effect, who := "transitional device", what := "Class III device subject to section 520(l) is automatically classified into Class III", quote := "" },
-        { kind := .duty, who := "person", what := "obtain section 515 approval before commercially distributing Class III transitional device", quote := "" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s878_3250 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.3250»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3250», "a", some 0⟩, rules := [{ kind := .definition, who := "external facial fracture fixation appliance", what := "metal apparatus immobilizing maxillofacial bone fragments surgically", quote := "external facial fracture fixation appliance is" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3250», "b", some 1⟩, rules := [{ kind := .effect, who := "external facial fracture fixation appliance", what := "class I and premarket notification exempt", refs := [⟨UsLaw.Cfr.T21.«s878.9», "", none⟩], quote := "Class I (general controls). The device" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s878_3300 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.3300»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3300», "a", some 0⟩, rules := [{ kind := .definition, who := "surgical mesh", what := "screen implanted to reinforce soft tissue weakness", quote := "Surgical mesh is a metallic or" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3300», "b", some 1⟩, rules := [{ kind := .effect, who := "surgical mesh", what := "class II", quote := "Class II." }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s878_3500 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.3500»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3500», "a", some 0⟩, rules := [{ kind := .definition, who := "polytetrafluoroethylene with carbon fibers composite", what := "porous space-occupying implant material for facial surgery", quote := "polytetrafluoroethylene with carbon fibers composite implant" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3500», "b", some 1⟩, rules := [{ kind := .effect, who := "polytetrafluoroethylene with carbon fibers composite", what := "class II", quote := "Class II." }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s878_3510 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.3510»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3510», "a", some 0⟩, rules := [{ kind := .definition, who := "carbon dioxide gas controlled tissue expander", what := "prescription implantable inflatable shell expanding skin surgically", quote := "carbon dioxide gas controlled tissue expander" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3510», "b", some 1⟩, rules := [{ kind := .effect, who := "carbon dioxide gas controlled tissue expander", what := "class II with special controls", quote := "Class II (special controls)." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3510», "b/1", some 2⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "conduct in-vivo performance testing", quote := "In-vivo performance testing must be conducted" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3510», "b/2", some 3⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "demonstrate biocompatibility of patient-contacting components", quote := "patient-contacting components of the device must" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3510», "b/3", some 4⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "demonstrate sterility of patient-contacting components", quote := "Performance data must demonstrate the sterility" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3510», "b/4", some 5⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "demonstrate non-clinical performance under anticipated conditions", quote := "Non-clinical performance testing must demonstrate that" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3510», "b/4/i", some 6⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "test repeated cycling without leaks or tears", refs := [⟨UsLaw.Cfr.T21.«s878.3510», "b/4", some 5⟩], quote := "Cycle testing of expander showing that" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3510», "b/4/ii", some 7⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "assess implanted CO2 canister mechanically", refs := [⟨UsLaw.Cfr.T21.«s878.3510», "b/4", some 5⟩], quote := "Mechanical assessment of implanted carbon dioxide" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3510», "b/4/iii", some 8⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "test expander showing no CO2 leaks", refs := [⟨UsLaw.Cfr.T21.«s878.3510», "b/4", some 5⟩], quote := "Leak testing of expander showing that" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3510», "b/4/iv", some 9⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "assess gas permeability during and after expansion", refs := [⟨UsLaw.Cfr.T21.«s878.3510», "b/4", some 5⟩], quote := "Assessment of gas permeability during expansion" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3510», "b/4/v", some 10⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "assess expander mechanically", refs := [⟨UsLaw.Cfr.T21.«s878.3510», "b/4", some 5⟩], quote := "Mechanical assessment of expander (tensile set" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3510», "b/5", some 11⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "demonstrate electromagnetic, electrical, and wireless safety", quote := "Performance data must be provided to" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3510», "b/6", some 12⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "perform software verification, validation, and hazard analysis", quote := "Software verification, validation, and hazard analysis" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3510», "b/7", some 13⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "demonstrate sterility, package integrity, and shelf life", quote := "Performance data must support shelf life" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3510», "b/8", some 14⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "validate design and labeling by human factors", quote := "Human factors testing and analysis must" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3510», "b/9", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3510», "b/9/i", some 16⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "include dosage controller operating parameters in labeling", refs := [⟨UsLaw.Cfr.T21.«s878.3510», "b/9", some 15⟩], quote := "operating parameters, name, and model number" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3510», "b/9/ii", some 17⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "include operation and treatment course in labeling", refs := [⟨UsLaw.Cfr.T21.«s878.3510», "b/9", some 15⟩], quote := "Information on how the device operates" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3510», "b/9/iii", some 18⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "include effective population information in labeling", refs := [⟨UsLaw.Cfr.T21.«s878.3510», "b/9", some 15⟩], quote := "Information on the population for which" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3510», "b/9/iv", some 19⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "include technical parameters summary in labeling", refs := [⟨UsLaw.Cfr.T21.«s878.3510», "b/9", some 15⟩], quote := "detailed summary of the device technical" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3510», "b/9/v", some 20⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "include implant sizing exchange provisions in labeling", refs := [⟨UsLaw.Cfr.T21.«s878.3510», "b/9", some 15⟩], quote := "Provisions for choosing an appropriate size" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3510», "b/10", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3510», "b/10/i", some 22⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "include warnings, contraindications, and complications in labeling", refs := [⟨UsLaw.Cfr.T21.«s878.3510», "b/10", some 21⟩], quote := "Warnings, precautions, and contraindications, and" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3510», "b/10/ii", some 23⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "include operation and treatment course in patient labeling", refs := [⟨UsLaw.Cfr.T21.«s878.3510», "b/10", some 21⟩], quote := "Information on how the device operates" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3510», "b/10/iii", some 24⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "include probable risks and benefits in patient labeling", refs := [⟨UsLaw.Cfr.T21.«s878.3510», "b/10", some 21⟩], quote := "probable risks and benefits associated with" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3510», "b/10/iv", some 25⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "include post-operative care instructions in patient labeling", refs := [⟨UsLaw.Cfr.T21.«s878.3510», "b/10", some 21⟩], quote := "Post-operative care instructions; and" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3510», "b/10/v", some 26⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "include alternative treatments in patient labeling", refs := [⟨UsLaw.Cfr.T21.«s878.3510», "b/10", some 21⟩], quote := "Alternative treatments." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3510», "b/11", some 27⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "provide patient training for device use", quote := "Patient training must include instructions for" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
-
-noncomputable def c_s878_3530 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.3530»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3530», "a", some 0⟩, rules := [{ kind := .definition, who := "silicone inflatable breast prosthesis", what := "silicone rubber shell inflated with saline implant", quote := "silicone inflatable breast prosthesis is a" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3530», "b", some 1⟩, rules := [{ kind := .effect, who := "silicone inflatable breast prosthesis", what := "class III", quote := "Class III." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3530», "c", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "have approved PMA or declared completed PDP", when := "before commercial distribution", quote := "Any other silicone inflatable breast prosthesis" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s878_3540 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.3540»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3540», "a", some 0⟩, rules := [{ kind := .definition, who := "silicone gel-filled breast prosthesis", what := "single-lumen, double-lumen, or polyurethane-covered silicone gel implant", quote := "silicone gel-filled breast prosthesis is a" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3540», "b", some 1⟩, rules := [{ kind := .effect, who := "silicone gel-filled breast prosthesis", what := "class III", quote := "Class III." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3540», "c", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "have approved PMA", when := "before commercial distribution", quote := "Any other silicone gel-filled breast prosthesis" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s878_3550 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.3550»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3550», "a", some 0⟩, rules := [{ kind := .definition, who := "chin prosthesis", what := "silicone rubber solid device augmenting chin", quote := "chin prosthesis is a silicone rubber" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3550», "b", some 1⟩, rules := [{ kind := .effect, who := "chin prosthesis", what := "class II", quote := "Class II." }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s878_3590 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.3590»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3590», "a", some 0⟩, rules := [{ kind := .definition, who := "ear prosthesis", what := "silicone rubber solid device reconstructing external ear", quote := "ear prosthesis is a silicone rubber" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3590», "b", some 1⟩, rules := [{ kind := .effect, who := "ear prosthesis", what := "class II", quote := "Class II." }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s878_3610 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.3610»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3610», "a", some 0⟩, rules := [{ kind := .definition, who := "esophageal prosthesis", what := "tubular device restoring esophageal structure or function", quote := "esophageal prosthesis is a rigid, flexible" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3610», "b", some 1⟩, rules := [{ kind := .effect, who := "esophageal prosthesis", what := "class II subject to specified guidance", quote := "Class II. The special control for" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s878_3680 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.3680»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3680», "a", some 0⟩, rules := [{ kind := .definition, who := "nose prosthesis", what := "silicone rubber solid device augmenting nasal dorsum", quote := "nose prosthesis is a silicone rubber" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3680», "b", some 1⟩, rules := [{ kind := .effect, who := "nose prosthesis", what := "class II", quote := "Class II." }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s878_3720 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.3720»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3720», "a", some 0⟩, rules := [{ kind := .definition, who := "tracheal prosthesis", what := "tubular device restoring trachea or tracheobronchial function", quote := "tracheal prosthesis is a rigid, flexible" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3720», "b", some 1⟩, rules := [{ kind := .effect, who := "tracheal prosthesis", what := "class II subject to specified guidance", quote := "Class II. The special control for" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s878_3750 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.3750»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3750», "a", some 0⟩, rules := [{ kind := .definition, who := "external prosthesis adhesive", what := "silicone-type adhesive to fasten external aesthetic restoration prosthesis to body", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3750», "b", some 1⟩, rules := [{ kind := .effect, who := "external prosthesis adhesive", what := "classified as class I general controls", refs := [⟨UsLaw.Cfr.T21.«s878.9», "", none⟩], quote := "" },
-        { kind := .exemption, who := "external prosthesis adhesive", what := "exempt from premarket notification procedures", refs := [⟨UsLaw.Cfr.T21.«s878.9», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s878_3800 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.3800»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3800», "a", some 0⟩, rules := [{ kind := .definition, who := "external aesthetic restoration prosthesis", what := "device to construct external artificial body structure not implanted", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3800», "b", some 1⟩, rules := [{ kind := .effect, who := "external aesthetic restoration prosthesis", what := "classified as class I general controls", refs := [⟨UsLaw.Cfr.T21.«s878.9», "", none⟩], quote := "" },
-        { kind := .exemption, who := "external aesthetic restoration prosthesis", what := "exempt from premarket notification procedures", refs := [⟨UsLaw.Cfr.T21.«s878.9», "", none⟩], quote := "" },
-        { kind := .exemption, who := "external aesthetic restoration prosthesis", what := "exempt from part 820 quality management system regulation except 820.35", cond := ["intended for use without external prosthesis adhesive"], refs := [⟨UsLaw.Cfr.T21.«s820.35», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s878_3900 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.3900»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3900», "a", some 0⟩, rules := [{ kind := .definition, who := "inflatable extremity splint", what := "device intended to be inflated to immobilize limb or extremity", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3900», "b", some 1⟩, rules := [{ kind := .effect, who := "inflatable extremity splint", what := "classified as class I general controls", refs := [⟨UsLaw.Cfr.T21.«s878.9», "", none⟩], quote := "" },
-        { kind := .exemption, who := "inflatable extremity splint", what := "exempt from premarket notification procedures", refs := [⟨UsLaw.Cfr.T21.«s878.9», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s878_3910 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.3910»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3910», "a", some 0⟩, rules := [{ kind := .definition, who := "noninflatable extremity splint", what := "noninflatable device intended to immobilize a limb or extremity", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3910», "b", some 1⟩, rules := [{ kind := .effect, who := "noninflatable extremity splint", what := "classified as class I general controls", refs := [⟨UsLaw.Cfr.T21.«s878.9», "", none⟩], quote := "" },
-        { kind := .exemption, who := "noninflatable extremity splint", what := "exempt from premarket notification procedures", refs := [⟨UsLaw.Cfr.T21.«s878.9», "", none⟩], quote := "" },
-        { kind := .exemption, who := "noninflatable extremity splint", what := "exempt from part 820 quality management system regulation except 820.35", cond := ["not labeled or otherwise represented as sterile"], refs := [⟨UsLaw.Cfr.T21.«s820.35», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s878_3925 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.3925»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3925», "a", some 0⟩, rules := [{ kind := .definition, who := "plastic surgery kit and accessories", what := "surgical instruments and materials to make maxillofacial impressions", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.3925», "b", some 1⟩, rules := [{ kind := .effect, who := "plastic surgery kit and accessories", what := "classified as class I general controls", refs := [⟨UsLaw.Cfr.T21.«s878.9», "", none⟩], quote := "" },
-        { kind := .exemption, who := "plastic surgery kit and accessories", what := "exempt from premarket notification procedures", refs := [⟨UsLaw.Cfr.T21.«s878.9», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s878_4010 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.4010»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4010», "a", some 0⟩, rules := [{ kind := .definition, who := "tissue adhesive for topical approximation of skin", what := "device intended for topical closure of surgical incisions and lacerations", quote := "" },
-        { kind := .effect, who := "tissue adhesive for topical approximation of skin", what := "classified as class II special controls", refs := [⟨UsLaw.Cfr.T21.«s878.1», "e", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4010», "b", some 1⟩, rules := [{ kind := .definition, who := "tissue adhesive for non-topical use", what := "device used for adhesion of internal tissues and vessels", quote := "" },
-        { kind := .effect, who := "tissue adhesive for non-topical use", what := "classified as class III premarket approval", refs := [⟨UsLaw.Cfr.T21.«s878.3», "", none⟩], quote := "" },
-        { kind := .prohibition, who := "distributor", what := "commercially distribute tissue adhesive for non-topical use without section 515 approval", when := "as of May 28, 1976", refs := [⟨UsLaw.Cfr.T21.«s878.3», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s878_4011 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.4011»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4011», "a", some 0⟩, rules := [{ kind := .definition, who := "tissue adhesive with adjunct wound closure device", what := "device indicated for topical application to hold closed skin edges", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4011», "b", some 1⟩, rules := [{ kind := .effect, who := "tissue adhesive with adjunct wound closure device", what := "classified as class II special controls governed by guidance document", refs := [⟨UsLaw.Cfr.T21.«s878.1», "e", some 4⟩], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s878_4014 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.4014»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4014», "a", some 0⟩, rules := [{ kind := .definition, who := "nonresorbable gauze/sponge for external use", what := "external wound pad excluding added drugs, biologics, or animal materials", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4014», "b", some 1⟩, rules := [{ kind := .effect, who := "nonresorbable gauze/sponge for external use", what := "classified as class I general controls", refs := [⟨UsLaw.Cfr.T21.«s878.9», "", none⟩], quote := "" },
-        { kind := .exemption, who := "nonresorbable gauze/sponge for external use", what := "exempt from premarket notification procedures", refs := [⟨UsLaw.Cfr.T21.«s878.9», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s878_4015 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.4015»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4015», "a", some 0⟩, rules := [{ kind := .definition, who := "wound dressing with pDADMAC additive", what := "dressing intended for exuding wounds, burns, surgical wounds, or packing", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4015», "b", some 1⟩, rules := [{ kind := .effect, who := "wound dressing with pDADMAC additive", what := "classified as class II special controls governed by guidance document", refs := [⟨UsLaw.Cfr.T21.«s878.1», "e", some 4⟩], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s878_4018 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.4018»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4018», "a", some 0⟩, rules := [{ kind := .definition, who := "hydrophilic wound dressing", what := "nonresorbable hydrophilic wound cover excluding added drugs, biologics, animal materials", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4018», "b", some 1⟩, rules := [{ kind := .effect, who := "hydrophilic wound dressing", what := "classified as class I general controls", refs := [⟨UsLaw.Cfr.T21.«s878.9», "", none⟩], quote := "" },
-        { kind := .exemption, who := "hydrophilic wound dressing", what := "exempt from premarket notification procedures", refs := [⟨UsLaw.Cfr.T21.«s878.9», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s878_4020 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.4020»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4020», "a", some 0⟩, rules := [{ kind := .definition, who := "occlusive wound dressing", what := "nonresorbable synthetic polymeric moist wound dressing excluding drugs, biologics, animal materials", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4020», "b", some 1⟩, rules := [{ kind := .effect, who := "occlusive wound dressing", what := "classified as class I general controls", refs := [⟨UsLaw.Cfr.T21.«s878.9», "", none⟩], quote := "" },
-        { kind := .exemption, who := "occlusive wound dressing", what := "exempt from premarket notification procedures", refs := [⟨UsLaw.Cfr.T21.«s878.9», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s878_4022 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.4022»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4022», "a", some 0⟩, rules := [{ kind := .definition, who := "hydrogel wound dressing", what := "hydrophilic polymer nonresorbable matrix wound dressing with at least 50% water", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4022», "b", some 1⟩, rules := [{ kind := .effect, who := "hydrogel wound dressing", what := "classified as class I general controls", refs := [⟨UsLaw.Cfr.T21.«s878.9», "", none⟩], quote := "" },
-        { kind := .exemption, who := "hydrogel wound dressing", what := "exempt from premarket notification procedures", refs := [⟨UsLaw.Cfr.T21.«s878.9», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s878_4025 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.4025»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4025», "a", some 0⟩, rules := [{ kind := .definition, who := "silicone sheeting", what := "sheeting intended for management of closed hyperproliferative scars", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4025», "b", some 1⟩, rules := [{ kind := .effect, who := "silicone sheeting", what := "classified as class I general controls", refs := [⟨UsLaw.Cfr.T21.«s878.9», "", none⟩], quote := "" },
-        { kind := .exemption, who := "silicone sheeting", what := "exempt from premarket notification procedures", refs := [⟨UsLaw.Cfr.T21.«s878.9», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s878_4040 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.4040»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4040», "a", some 0⟩, rules := [{ kind := .definition, who := "surgical apparel", what := "devices intended to be worn by operating room personnel during surgery", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4040», "b/1", some 2⟩, rules := [{ kind := .effect, who := "surgical gowns and surgical masks", what := "classified as class II special controls", quote := "" },
-        { kind := .exemption, who := "surgical N95 respirator or N95 filtering facepiece respirator", what := "exempt from premarket notification procedures", exc := ["intended to prevent specific diseases", "represented as filtering smoke or killing microbes", "contains unrelated coating technologies"], refs := [⟨UsLaw.Cfr.T21.«s878.4040», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T21.«s878.4040», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T21.«s878.4040», "b/1/iii", some 7⟩, ⟨UsLaw.Cfr.T21.«s878.9», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4040», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate user contacting components are biocompatible", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4040», "b/1/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4040», "b/1/ii/A", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "characterize flammability appropriate for intended use environment", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4040», "b/1/ii/B", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate ability to resist penetration by fluids at velocity", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4040», "b/1/iii", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "obtain NIOSH approval under its regulation", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4040», "b/2", some 8⟩, rules := [{ kind := .effect, who := "surgical apparel other than gowns and masks", what := "classified as class I general controls", refs := [⟨UsLaw.Cfr.T21.«s878.9», "", none⟩], quote := "" },
-        { kind := .exemption, who := "surgical apparel other than gowns and masks", what := "exempt from premarket notification procedures", refs := [⟨UsLaw.Cfr.T21.«s878.9», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s878_4100 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.4100»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4100», "a", some 0⟩, rules := [{ kind := .definition, who := "organ bag", what := "flexible plastic bag temporary receptacle for organ during surgery", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4100», "b", some 1⟩, rules := [{ kind := .effect, who := "organ bag", what := "classified as class I general controls", refs := [⟨UsLaw.Cfr.T21.«s878.9», "", none⟩], quote := "" },
-        { kind := .exemption, who := "organ bag", what := "exempt from premarket notification procedures", refs := [⟨UsLaw.Cfr.T21.«s878.9», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s878_4160 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.4160»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4160», "a", some 0⟩, rules := [{ kind := .definition, who := "surgical camera and accessories", what := "device intended to be used to record operative procedures", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4160», "b", some 1⟩, rules := [{ kind := .effect, who := "surgical camera and accessories", what := "classified as class I general controls", refs := [⟨UsLaw.Cfr.T21.«s878.9», "", none⟩], quote := "" },
-        { kind := .exemption, who := "surgical camera and accessories", what := "exempt from premarket notification procedures", refs := [⟨UsLaw.Cfr.T21.«s878.9», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s878_4165 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.4165»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4165», "a", some 0⟩, rules := [{ kind := .definition, who := "wound autofluorescence imaging device", what := "tool to view non-quantitative, non-diagnostic autofluorescence images from skin wounds", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4165», "b", some 1⟩, rules := [{ kind := .effect, who := "wound autofluorescence imaging device", what := "classified as class I general controls", refs := [⟨UsLaw.Cfr.T21.«s878.9», "", none⟩], quote := "" },
-        { kind := .exemption, who := "wound autofluorescence imaging device", what := "exempt from premarket notification procedures", refs := [⟨UsLaw.Cfr.T21.«s878.9», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s878_4200 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.4200»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4200», "a", some 0⟩, rules := [{ kind := .definition, who := "introduction/drainage catheter and accessories", what := "flexible tube to introduce nondrug fluids, drain, or evaluate conditions", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4200», "b", some 1⟩, rules := [{ kind := .effect, who := "introduction/drainage catheter and accessories", what := "classified as class I general controls", refs := [⟨UsLaw.Cfr.T21.«s878.9», "", none⟩], quote := "" },
-        { kind := .exemption, who := "introduction/drainage catheter and accessories", what := "exempt from premarket notification procedures", refs := [⟨UsLaw.Cfr.T21.«s878.9», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s878_4300 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.4300»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4300», "a", some 0⟩, rules := [{ kind := .definition, who := "implantable clip", what := "non-absorbable clip-like device intended to connect internal tissues", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4300», "b", some 1⟩, rules := [{ kind := .effect, who := "implantable clip", what := "classified as class II", quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s878_4320 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.4320»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4320», "a", some 0⟩, rules := [{ kind := .definition, who := "removable skin clip", what := "non-absorbable clip-like device intended to connect skin tissues temporarily", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4320», "b", some 1⟩, rules := [{ kind := .effect, who := "removable skin clip", what := "classified as class I general controls", refs := [⟨UsLaw.Cfr.T21.«s878.9», "", none⟩], quote := "" },
-        { kind := .exemption, who := "removable skin clip", what := "exempt from premarket notification procedures", refs := [⟨UsLaw.Cfr.T21.«s878.9», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s878_4340 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.4340»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4340», "a", some 0⟩, rules := [{ kind := .definition, who := "contact cooling system for aesthetic use", what := "cooling pad with vacuum or massager to disrupt adipocyte cells", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4340», "b", some 1⟩, rules := [{ kind := .effect, who := "contact cooling system for aesthetic use", what := "classified as class II special controls governed by guidance document", refs := [⟨UsLaw.Cfr.T21.«s878.1», "e", some 4⟩], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s878_4350 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.4350»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4350», "a", some 0⟩, rules := [{ kind := .definition, who := "cryosurgical unit and accessories", what := "device destroying surgical tissue using liquid nitrogen, nitrous oxide, carbon dioxide", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4350», "b", some 1⟩, rules := [{ kind := .effect, who := "cryosurgical unit and accessories", what := "classified as class II", quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s878_4360 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.4360»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4360», "a", some 0⟩, rules := [{ kind := .definition, who := "scalp cooling system to reduce chemotherapy-induced alopecia", what := "prescription device to reduce alopecia frequency and severity during chemotherapy", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4360», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4360», "b/1", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate design specifications, performance requirements, and temperature control accuracy", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4360», "b/2", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate electromagnetic compatibility and electrical safety through performance testing", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4360», "b/3", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "perform software verification, validation, and hazard analysis", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4360», "b/4", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate biocompatibility of patient contacting components and provide material names", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4360», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4360», "b/5/i", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include statement describing potential risk of developing scalp metastasis", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4360», "b/5/ii", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include information on patient population and chemotherapeutic agents/regimen", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4360», "b/5/iii", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include summary of non-clinical and/or clinical testing", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4360», "b/5/iv", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include summary of technical parameters including temperature cooling range and duration", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4360», "b/5/v", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include summary of device- and procedure-related adverse events", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4360», "b/5/vi", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include information on operation and typical course of treatment", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4360», "b/6", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4360», "b/6/i", some 14⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include relevant contraindications, warnings, precautions, and adverse effects/complications in patient labeling", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4360», "b/6/ii", some 15⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include device operation and course of treatment in patient labeling", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4360», "b/6/iii", some 16⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include patient population with clinical evidence in patient labeling", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4360», "b/6/iv", some 17⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include potential risks and benefits in patient labeling", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4360», "b/6/v", some 18⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include postoperative care instructions in patient labeling", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4360», "b/6/vi", some 19⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include statement describing potential scalp metastasis risk in patient labeling", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s878_4370 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.4370»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4370», "a", some 0⟩, rules := [{ kind := .definition, who := "surgical drape and drape accessories", what := "natural or synthetic material device used as protective patient covering", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4370», "b", some 1⟩, rules := [{ kind := .effect, who := "surgical drape and drape accessories", what := "classified as class II special controls", refs := [⟨UsLaw.Cfr.T21.«s878.9», "", none⟩], quote := "" },
-        { kind := .exemption, who := "surgical drape and drape accessories", what := "exempt from premarket notification procedures", cond := ["specified drape type or lacks antimicrobial agent"], refs := [⟨UsLaw.Cfr.T21.«s878.9», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s878_4371 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.4371»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4371», "a", some 0⟩, rules := [{ kind := .definition, who := "irrigating wound retractor device", what := "prescription device to retract, access, protect, irrigate, and remove fluid", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4371», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4371», "b/1", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate patient-contacting components biocompatibility and evaluate particulate matter", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4371», "b/2", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate sterility and pyrogenicity of patient-contacting components with performance data", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4371», "b/3", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate continued functionality and sterility of device over identified shelf life", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4371», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4371», "b/4/i", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "characterize tear resistance, tensile strength, and elongation of barrier material", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4371», "b/4/ii", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate liquid barrier material blood penetration resistance and non-flammability", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4371», "b/4/iii", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "characterize forces required to deploy device", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4371», "b/4/iv", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "characterize operating ranges including flow rates and maximum suction pressures", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4371», "b/4/v", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate irrigation apparatus ability to maintain user defined or preset flow", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4371», "b/4/vi", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate ability to maintain user defined or preset removal rates", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4371», "b/5", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4371», "b/5/i", some 13⟩, rules := [{ kind := .duty, who := "manufacturer", what := "state device size or incision length range on labeling", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4371», "b/5/ii", some 14⟩, rules := [{ kind := .duty, who := "manufacturer", what := "state method of sterilization on labeling", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4371», "b/5/iii", some 15⟩, rules := [{ kind := .duty, who := "manufacturer", what := "state flammability classification on labeling", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4371», "b/5/iv", some 16⟩, rules := [{ kind := .duty, who := "manufacturer", what := "state non-pyrogenic on labeling", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4371», "b/5/v", some 17⟩, rules := [{ kind := .duty, who := "manufacturer", what := "state shelf life on labeling", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4371», "b/5/vi", some 18⟩, rules := [{ kind := .duty, who := "manufacturer", what := "state maximum flow rate and suction pressure on labeling", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s878_4380 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.4380»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4380», "a", some 0⟩, rules := [{ kind := .definition, who := "drape adhesive", what := "device intended to be placed on skin to attach surgical drape", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4380», "b", some 1⟩, rules := [{ kind := .effect, who := "drape adhesive", what := "classified as class I general controls", refs := [⟨UsLaw.Cfr.T21.«s878.9», "", none⟩], quote := "" },
-        { kind := .exemption, who := "drape adhesive", what := "exempt from premarket notification procedures", refs := [⟨UsLaw.Cfr.T21.«s878.9», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s878_4400 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.4400»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4400», "a", some 0⟩, rules := [{ kind := .definition, who := "electrosurgical cutting and coagulation device and accessories", what := "device to remove tissue and control bleeding using high-frequency current", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4400», "b", some 1⟩, rules := [{ kind := .effect, who := "electrosurgical cutting and coagulation device and accessories", what := "classified as class II", quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s878_4405 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.4405»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4405», "a", some 0⟩, rules := [{ kind := .definition, who := "focused ultrasound system for non-thermal mechanical tissue ablation", what := "device using focused ultrasound to mechanically ablate soft tissue non-thermally", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4405», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4405», "b/1", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate clinical performance under anticipated conditions, document adverse events, characterize destruction", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4405», "b/2", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate mechanical destruction of target tissue and chronic safety in animals", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4405», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4405», "b/3/i", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "test acoustic characterization at clinically relevant settings", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4405», "b/3/ii", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "determine minimum drive voltages to sustain bubble cloud in target tissue", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4405», "b/3/iii", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "validate mechanisms preventing energy delivery resulting in adverse thermal effects", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4405», "b/3/iv", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide real-time monitoring during procedure", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4405», "b/3/v", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "validate treatment zone is limited to defined target tissue", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4405», "b/3/vi", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "validate mechanisms to prevent, pause, and terminate ablation upon failure", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4405», "b/4", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "support electrical safety and electromagnetic compatibility with performance data", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4405», "b/5", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate biocompatibility of all patient-contacting components", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4405», "b/6", some 13⟩, rules := [{ kind := .duty, who := "manufacturer", what := "perform software validation, verification, and hazard analysis", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4405», "b/7", some 14⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate through human factors testing that user can safely use device", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4405», "b/8", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4405», "b/8/i", some 16⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include warning that ablation requires sufficient functional reserve", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4405», "b/8/ii", some 17⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include statement that device has not been evaluated for specific diseases", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4405», "b/8/iii", some 18⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed summary of clinical testing in labeling", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s878_4410 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.4410»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4410», "a", some 0⟩, rules := [{ kind := .definition, who := "low energy ultrasound wound cleaner", what := "device using ultrasound energy to vaporize solution for wound cleaning", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4410», "b", some 1⟩, rules := [{ kind := .effect, who := "low energy ultrasound wound cleaner", what := "classified as class II special controls governed by guidance document", refs := [⟨UsLaw.Cfr.T21.«s878.1», "e", some 4⟩], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s878_4420 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.4420»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4420», "a", some 0⟩, rules := [{ kind := .definition, who := "electrosurgical device for over-the-counter aesthetic use", what := "device using radiofrequency energy for non-invasive aesthetic use", quote := "An electrosurgical device for over-the-counter" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4420», "b", some 1⟩, rules := [{ kind := .effect, who := "electrosurgical device for over-the-counter aesthetic use", what := "classified as class II subject to special controls", quote := "Class II (special controls)." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4420», "b/1", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate device meets design specifications and performance requirements through non-clinical data", quote := "Non-clinical performance data must demonstrate" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4420», "b/2", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "evaluate label comprehension and self-selection performance", quote := "Label comprehension and self-selection performance" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4420», "b/3", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate user can correctly use device solely from directions", quote := "Usability performance evaluation must demonstrate" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4420», "b/4", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate device performs as intended through clinical performance evaluation", quote := "Clinical performance evaluation must demonstrate" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4420», "b/5", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate patient-contacting components of device are biocompatible", quote := "patient-contacting components of the device" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4420», "b/6", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "validate instructions for cleaning the device", quote := "Instructions for cleaning the device" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4420», "b/7", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide performance data demonstrating electromagnetic compatibility and electrical safety", quote := "Performance data must be provided" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4420», "b/8", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "perform software verification, validation, and hazard analysis", quote := "Software verification, validation, and hazard" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4420», "b/9", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4420», "b/9/i", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include warnings, precautions, and contraindications in labeling", quote := "Warnings, precautions, and contraindications to" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4420», "b/9/ii", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include statement on unknown safety and effectiveness for other uses", quote := "A statement that the safety" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4420», "b/9/iii", some 13⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include summary of clinical information and observed adverse events", quote := "A summary of the clinical" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s878_4425 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.4425»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4425», "a", some 0⟩, rules := [{ kind := .definition, who := "skin patch for treatment of hyperhidrosis", what := "prescription topical patch utilizing chemical reaction generating thermal energy in situ", quote := "A skin patch for treatment" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4425», "b", some 1⟩, rules := [{ kind := .effect, who := "skin patch for treatment of hyperhidrosis", what := "classified as class II subject to special controls", quote := "Class II (special controls)." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4425», "b/1", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate intended performance and evaluate required endpoints through clinical testing", quote := "Clinical performance testing must demonstrate" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4425», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "evaluate reduction in hyperhidrosis using a validated measure", quote := "Reduction in hyperhidrosis using a" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4425», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "evaluate all adverse events", quote := "All adverse events; and" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4425», "b/1/iii", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "evaluate impact of residual chemical on the skin", quote := "Impact of residual chemical on" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4425», "b/2", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate intended performance through non-clinical performance testing", quote := "Non-clinical performance testing must demonstrate" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4425», "b/2/i", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "test thermal reactivity of active device components", quote := "Thermal reactivity of the active" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4425», "b/2/ii", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "test total energy and energy flux available to induce heating", quote := "total energy and energy flux" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4425», "b/2/iii", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "test distribution and homogeneity of chemicals on and within device", quote := "Characterization of the distribution and" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4425», "b/3", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate patient-contacting components of device are biocompatible", quote := "patient-contacting components of the device" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4425», "b/4", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "support shelf life of device by performance testing", quote := "Performance testing must support the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4425», "b/5", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4425», "b/5/i", some 13⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include summary of clinical performance testing in patient and physician labeling", quote := "A summary of the clinical" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4425», "b/5/ii", some 14⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include listing of known risks in patient and physician labeling", quote := "A listing of known risks" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4425», "b/5/iii", some 15⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include information about known duration of effect in labeling", quote := "Information about the known duration" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4425», "b/6", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4425», "b/6/i", some 17⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include instructions for safe disposal in physician labeling", quote := "Instructions for safe disposal of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4425», "b/6/ii", some 18⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include a shelf life in physician labeling", quote := "A shelf life." }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s878_4430 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.4430»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4430», "a", some 0⟩, rules := [{ kind := .definition, who := "microneedling device for aesthetic use", what := "device using needles to mechanically puncture skin tissue for aesthetic use", quote := "A microneedling device for aesthetic" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4430», "b", some 1⟩, rules := [{ kind := .effect, who := "microneedling device for aesthetic use", what := "classified as class II subject to special controls", quote := "Class II (special controls)." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4430», "b/1", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "identify technical specifications and needle characteristics", quote := "technical specifications and needle characteristics" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4430», "b/2", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate device performs as intended through non-clinical performance data", quote := "Non-clinical performance data must demonstrate" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4430», "b/2/i", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "test accuracy of needle penetration depth and puncture rate", quote := "Accuracy of needle penetration depth" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4430», "b/2/ii", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "test safety features protecting against cross-contamination and fluid ingress", quote := "Safety features built into the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4430», "b/2/iii", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "identify maximum safe needle penetration depth for labeled indications", quote := "Identification of the maximum safe" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4430», "b/3", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate sterility of patient-contacting components of device", quote := "Performance data must demonstrate the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4430», "b/4", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "support shelf life demonstrating continued sterility, integrity, and functionality", quote := "Performance data must support the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4430», "b/5", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate electrical safety and electromagnetic compatibility of electrical components", quote := "Performance data must demonstrate the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4430», "b/6", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "perform software verification, validation, and hazard analysis", quote := "Software verification, validation, and hazard" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4430», "b/7", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate patient-contacting components of device are biocompatible", quote := "patient-contacting components of the device" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4430», "b/8", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "validate cleaning and disinfection instructions for reusable components", quote := "Performance data must validate the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4430», "b/9", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4430», "b/9/i", some 14⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include operational information and typical course of treatment in labeling", quote := "Information on how to operate" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4430», "b/9/ii", some 15⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include summary of device technical parameters in labeling", quote := "A summary of the device" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4430», "b/9/iii", some 16⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include validated reprocessing methods and instructions for reusable components", quote := "Validated methods and instructions for" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4430», "b/9/iv", some 17⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include disposal instructions in labeling", quote := "Disposal instructions; and" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4430», "b/9/v", some 18⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include a shelf life in labeling", quote := "A shelf life." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4430», "b/10", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4430», "b/10/i", some 20⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide patient labeling with operational information and typical course", quote := "Information on how the device" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4430», "b/10/ii", some 21⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide patient labeling with probable risks and benefits", quote := "probable risks and benefits associated" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4430», "b/10/iii", some 22⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide patient labeling with postoperative care instructions", quote := "Postoperative care instructions." }] }],
+noncomputable def c_s866_3231 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3231»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3231», "a", some 0⟩, rules := [{ kind := .definition, who := "device to detect bacterial protease activity", what := "lateral flow IVD assessing non-healing risk of chronic ulcers", quote := "device to detect bacterial protease activity" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3231», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3231», "b/1", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "use swab cleared, approved, exempt, or cleared with device", quote := "Any swab used to collect a" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3231», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3231», "b/2/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3231», "b/2/i/A", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include statement device detects bacterial proteases from swab", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "statement that the device detects and" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3231», "b/2/i/B", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include statement device provides qualitative non-healing risk output", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "statement that the device provides a" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3231», "b/2/i/C", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include description of clinical indications for test use", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "description of the clinical indications for" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3231», "b/2/i/D", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include specific population intended in labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "specific population(s) for which the device" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3231», "b/2/i/E", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include description of recommended training in labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "description of the recommended training" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3231», "b/2/ii", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed performance characteristics from studies in labeling", refs := [⟨UsLaw.Cfr.T21.«s866.3231», "b/3/ii", some 21⟩, ⟨UsLaw.Cfr.T21.«s866.3231», "b/3/iii", some 22⟩, ⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "detailed description of the performance characteristics" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3231», "b/2/iii", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed explanation of interpretation of results in labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "detailed explanation of the interpretation of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3231», "b/2/iv", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include warning statement describing unvalidated situations in labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "warning statement describing situations where the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3231», "b/2/v", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3231», "b/2/v/A", some 14⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include limiting statement excluding infection risk assessment or monitoring", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "device is not intended to provide" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3231», "b/2/v/B", some 15⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include limiting statement negative result does not exclude proteases", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "negative result does not exclude the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3231», "b/2/v/C", some 16⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include limiting statement device validated on wound fluid only", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "device has been validated using wound" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3231», "b/2/v/D", some 17⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include limiting statement intact skin swab contact should be avoided", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "skin flora may secrete bacterial proteases" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3231», "b/2/vi", some 18⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include healthcare professional reference sheet in labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "Labeling must include a brief reference" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3231», "b/3", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3231», "b/3/i", some 20⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed device description in design verification and validation", quote := "detailed device description (e.g., all device" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3231», "b/3/ii", some 21⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include analytical studies documentation in design verification and validation", quote := "Detailed documentation and results from analytical" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3231», "b/3/iii", some 22⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include clinical study documentation in design verification and validation", quote := "Detailed documentation and results from a" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
 
-noncomputable def c_s878_4440 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.4440»,
+noncomputable def c_s866_3235 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3235»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4440», "a", some 0⟩, rules := [{ kind := .definition, who := "eye pad", what := "device consisting of pad intended as bandage over eye", quote := "An eye pad is a" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4440», "b", some 1⟩, rules := [{ kind := .effect, who := "eye pad", what := "classified as class I general controls", quote := "Class I (general controls)." },
-        { kind := .exemption, who := "eye pad", what := "exempt from part 807 subpart E premarket notification", exc := ["limitations in § 878.9 apply"], refs := [⟨UsLaw.Cfr.T21.«s878.9», "", none⟩], quote := "exempt from the premarket notification" }] }],
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3235», "a", some 0⟩, rules := [{ kind := .definition, who := "Epstein-Barr virus serological reagents", what := "devices with antigens and antisera identifying Epstein-Barr virus antibodies", quote := "Epstein-Barr virus serological reagents are" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3235», "b", some 1⟩, rules := [{ kind := .effect, who := "Epstein-Barr virus serological reagents", what := "classified as class I general controls", quote := "Class I (general controls)" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s878_4450 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.4450»,
+noncomputable def c_s866_3236 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3236»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4450», "a", some 0⟩, rules := [{ kind := .definition, who := "nonabsorbable gauze for internal use", what := "open mesh fabric device containing x-ray detectable elements for internal use", quote := "Nonabsorbable gauze for internal use" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4450», "b", some 1⟩, rules := [{ kind := .effect, who := "nonabsorbable gauze for internal use", what := "classified as class I general controls", quote := "Class I (general controls)." },
-        { kind := .exemption, who := "nonabsorbable gauze for internal use", what := "exempt from part 807 subpart E premarket notification", exc := ["limitations in § 878.9 apply"], refs := [⟨UsLaw.Cfr.T21.«s878.9», "", none⟩], quote := "exempt from the premarket notification" }] }],
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3236», "a", some 0⟩, rules := [{ kind := .definition, who := "device to detect viral nucleic acid", what := "IVD detecting viral nucleic acid associated with head-neck cancers", quote := "device to detect or measure nucleic" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3236», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3236», "b/1", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "use collection device cleared, approved, exempt, or cleared together", quote := "Any device used for specimen collection" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3236», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3236», "b/2/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3236», "b/2/i/A", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include analyte detected by device in intended use statement", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "The analyte(s) detected by the device" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3236», "b/2/i/B", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include data output in intended use statement", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "Data output of the device (qualitative" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3236», "b/2/i/C", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include specimen types in intended use statement", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "The specimen types with which the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3236», "b/2/i/D", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include clinical indications in intended use statement", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "The clinical indications appropriate for test" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3236», "b/2/i/E", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include intended use populations in intended use statement", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "The intended use populations (e.g., signs" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3236», "b/2/i/F", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include intended use locations in intended use statement", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "The intended use location(s) (e.g." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3236», "b/2/ii", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed device description in labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "detailed device description, including reagents, instruments" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3236», "b/2/iii", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed explanation of result interpretation in labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "detailed explanation of the interpretation of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3236», "b/2/iv", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3236», "b/2/iv/A", some 14⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include limiting statement not for asymptomatic cancer screening", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "not intended for use in screening" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3236», "b/2/iv/B", some 15⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include limiting statement results not predictive of future risk", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "not predictive of a patient's future" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3236», "b/2/iv/C", some 16⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include limiting statement regarding standard of care negative management", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "Patients who test negative for the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3236», "b/2/iv/D", some 17⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include limiting statement results not sole basis for decisions", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "not intended to be used as" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3236», "b/3", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3236», "b/3/i", some 19⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed device description in design verification and validation", quote := "detailed device description including pre-analytical specimen" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3236», "b/3/ii", some 20⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include analytical performance studies documentation and results", quote := "Detailed documentation and results from analytical" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3236», "b/3/iii", some 21⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include clinical performance study documentation with protocol and report", quote := "Detailed documentation of a clinical performance" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3236», "b/3/iv", some 22⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed description of software impact on functions", quote := "detailed description of the impact of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
+
+noncomputable def c_s866_3240 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3240»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3240», "a", some 0⟩, rules := [{ kind := .definition, who := "Equine encephalomyelitis virus serological reagents", what := "devices identifying antibodies to equine encephalomyelitis virus in serum", quote := "Equine encephalomyelitis virus serological reagents" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3240», "b", some 1⟩, rules := [{ kind := .effect, who := "equine encephalomyelitis virus serological reagents", what := "classified as class I general controls", quote := "Class I (general controls)" },
+        { kind := .exemption, who := "equine encephalomyelitis virus serological reagents", what := "exempt from premarket notification procedures subject to limitation", refs := [⟨UsLaw.Cfr.T21.«s866.9», "", none⟩], quote := "exempt from the premarket notification procedures" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s878_4452 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.4452»,
+noncomputable def c_s866_3250 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3250»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4452», "a", some 0⟩, rules := [{ kind := .definition, who := "nonabsorbable expandable hemostatic sponge for temporary internal use", what := "prescription device placed temporarily in junctional non-compressible wounds controlling bleeding", quote := "A nonabsorbable expandable hemostatic sponge" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4452», "b", some 1⟩, rules := [{ kind := .effect, who := "nonabsorbable expandable hemostatic sponge for temporary internal use", what := "classified as class II subject to special controls", quote := "Class II (special controls)." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4452», "b/1", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate biocompatibility of patient-contacting components with performance data", quote := "Performance data must demonstrate the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4452», "b/2", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate sterility of patient-contacting components including endotoxin assessments", quote := "Performance data must demonstrate the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4452», "b/3", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "support device stability over requested shelf life", quote := "Performance data must support device" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4452», "b/4", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "assess material characteristics to support safety under anticipated conditions", quote := "Assessment of material characteristics must" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4452», "b/4/i", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "assess material specifications", quote := "Material specifications." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4452», "b/4/ii", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "assess immunogenicity", quote := "Immunogenicity." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4452», "b/4/iii", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "assess viral inactivation for animal-derived materials", cond := ["device contains animal-derived materials"], quote := "Viral inactivation for animal-derived materials." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4452», "b/5", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate intended performance through non-clinical testing of specified characteristics", quote := "Non-clinical performance data must demonstrate" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4452», "b/5/i", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "test absorption capacity", quote := "Absorption capacity." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4452», "b/5/ii", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "test extent of swelling", quote := "Extent of swelling." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4452», "b/5/iii", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "test mechanical properties", quote := "Mechanical properties." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4452», "b/5/iv", some 13⟩, rules := [{ kind := .duty, who := "manufacturer", what := "test expansion force or pressure", quote := "Expansion force/pressure." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4452», "b/5/v", some 14⟩, rules := [{ kind := .duty, who := "manufacturer", what := "test radiopacity", quote := "Radiopacity." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4452», "b/5/vi", some 15⟩, rules := [{ kind := .duty, who := "manufacturer", what := "test deployment or applicator functionality", quote := "Deployment/applicator functionality." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4452», "b/6", some 16⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate safe and effective use through in vivo testing", quote := "In vivo performance data must" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4452», "b/6/i", some 17⟩, rules := [{ kind := .duty, who := "manufacturer", what := "test deployment in vivo", quote := "Deployment." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4452», "b/6/ii", some 18⟩, rules := [{ kind := .duty, who := "manufacturer", what := "test control of bleeding in vivo", quote := "Control of bleeding." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4452», "b/6/iii", some 19⟩, rules := [{ kind := .duty, who := "manufacturer", what := "test radiopacity in vivo", quote := "Radiopacity." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4452», "b/6/iv", some 20⟩, rules := [{ kind := .duty, who := "manufacturer", what := "test retrieval in vivo", quote := "Retrieval." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4452», "b/6/v", some 21⟩, rules := [{ kind := .duty, who := "manufacturer", what := "assess local and systemic effects in vivo", quote := "Assessment of local and systemic" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4452», "b/7", some 22⟩, rules := [{ kind := .duty, who := "manufacturer", what := "validate device design and labeling through human factors testing", quote := "Human factors testing and analysis" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4452», "b/8", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4452», "b/8/i", some 24⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include specific deployment and retrieval instructions in labeling", quote := "Specific instructions for deployment by" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4452», "b/8/ii", some 25⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include warnings, cautions, and limitations in labeling", quote := "Warnings, cautions, and limitations needed" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4452», "b/8/iii", some 26⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include operational information and typical course of treatment in labeling", quote := "Information on how the device" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4452», "b/8/iv", some 27⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include summary of in vivo and human factors testing", quote := "A detailed summary of the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4452», "b/8/v", some 28⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include appropriate imaging information in labeling", quote := "Appropriate imaging information to ensure" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4452», "b/8/vi", some 29⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include expiration date or shelf life in labeling", quote := "An expiration date/shelf life." }] }],
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3250», "a", some 0⟩, rules := [{ kind := .definition, who := "Erysipelothrix rhusiopathiae serological reagents", what := "devices identifying Erysipelothrix rhusiopathiae from cultured isolates", quote := "Erysipelothrix rhusiopathiae serological reagents are" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3250», "b", some 1⟩, rules := [{ kind := .effect, who := "Erysipelothrix rhusiopathiae serological reagents", what := "classified as class I general controls", quote := "Class I (general controls)" },
+        { kind := .exemption, who := "Erysipelothrix rhusiopathiae serological reagents", what := "exempt from premarket notification procedures subject to limitations", refs := [⟨UsLaw.Cfr.T21.«s866.9», "", none⟩], quote := "exempt from the premarket notification procedures" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_3255 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3255»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3255», "a", some 0⟩, rules := [{ kind := .definition, who := "Escherichia coli serological reagents", what := "devices identifying Escherichia coli in clinical specimens or cultures", quote := "Escherichia coli serological reagents are devices" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3255», "b", some 1⟩, rules := [{ kind := .effect, who := "Escherichia coli serological reagents", what := "classified as class I general controls", quote := "Class I (general controls)" },
+        { kind := .exemption, who := "Escherichia coli serological reagents", what := "exempt from premarket notification procedures subject to limitations", refs := [⟨UsLaw.Cfr.T21.«s866.9», "", none⟩], quote := "exempt from the premarket notification procedures" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_3270 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3270»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3270», "a", some 0⟩, rules := [{ kind := .definition, who := "Flavobacterium spp. serological reagents", what := "devices identifying Flavobacterium spp. from cultured isolates", quote := "Flavobacterium spp. serological reagents are" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3270», "b", some 1⟩, rules := [{ kind := .effect, who := "Flavobacterium spp. serological reagents", what := "classified as class I general controls", quote := "Class I (general controls)" },
+        { kind := .exemption, who := "Flavobacterium spp. serological reagents", what := "exempt from premarket notification procedures subject to limitations", refs := [⟨UsLaw.Cfr.T21.«s866.9», "", none⟩], quote := "exempt from the premarket notification procedures" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_3280 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3280»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3280», "a", some 0⟩, rules := [{ kind := .definition, who := "Francisella tularensis serological reagents", what := "devices identifying Francisella tularensis antibodies or bacterium in specimens", quote := "Francisella tularensis serological reagents are" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3280», "b", some 1⟩, rules := [{ kind := .effect, who := "Francisella tularensis serological reagents", what := "classified as class II special controls", quote := "Class II (special controls)" },
+        { kind := .exemption, who := "Francisella tularensis serological reagents", what := "exempt from premarket notification procedures subject to limitations", refs := [⟨UsLaw.Cfr.T21.«s866.9», "", none⟩], quote := "exempt from the premarket notification procedures" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_3290 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3290»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3290», "a", some 0⟩, rules := [{ kind := .definition, who := "gonococcal antibody test (GAT)", what := "IVD identifying Neisseria gonorrhoeae antibodies in asymptomatic females", quote := "gonococcal antibody test (GAT) is" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3290», "b", some 1⟩, rules := [{ kind := .effect, who := "gonococcal antibody test (GAT)", what := "classified as class III premarket approval transitional device", quote := "Class III (premarket approval)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3290», "c", some 2⟩, rules := [{ kind := .prohibition, who := "anyone", what := "commercially distribute device without section 515 approval", when := "starting May 28, 1976", refs := [⟨UsLaw.Cfr.T21.«s866.3», "", none⟩], quote := "approval under section 515 of the" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s866_3300 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3300»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3300», "a", some 0⟩, rules := [{ kind := .definition, who := "Haemophilus spp. serological reagents", what := "devices identifying Haemophilus spp. directly or from culture isolates", quote := "Haemophilus spp. serological reagents are" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3300», "b", some 1⟩, rules := [{ kind := .effect, who := "Haemophilus spp. serological reagents", what := "classified as class II special controls", quote := "Class II (special controls)" },
+        { kind := .exemption, who := "Haemophilus spp. serological reagents", what := "exempt from premarket notification procedures subject to limitations", refs := [⟨UsLaw.Cfr.T21.«s866.9», "", none⟩], quote := "exempt from the premarket notification procedures" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_3305 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3305»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3305», "a", some 0⟩, rules := [{ kind := .definition, who := "Herpes simplex virus serological assays", what := "devices identifying antibodies to herpes simplex virus in serum", quote := "Herpes simplex virus serological assays are" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3305», "b", some 1⟩, rules := [{ kind := .effect, who := "herpes simplex virus serological assays", what := "classified as class II subject to special controls guidance", refs := [⟨UsLaw.Cfr.T21.«s866.1», "e", some 4⟩], quote := "classified as class II (special controls)" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_3307 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3307»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3307», "a", some 0⟩, rules := [{ kind := .definition, who := "herpes simplex virus nucleic acid-based assay for CNS infections", what := "qualitative in vitro diagnostic device detecting HSV-1 and HSV-2 in CSF", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3307», "b", some 1⟩, rules := [{ kind := .effect, who := "herpes simplex virus nucleic acid-based assay for CNS infections", what := "classified as class II subject to special controls", refs := [⟨UsLaw.Cfr.T21.«s866.3307», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s866.3307», "b/2", some 8⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3307», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3307», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed documentation for device description and methodology in design verification", refs := [⟨UsLaw.Cfr.T21.«s866.3307», "b/1", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3307», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed documentation from specified analytical and clinical performance studies", refs := [⟨UsLaw.Cfr.T21.«s866.3307», "b/1", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3307», "b/1/iii", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed documentation comparing device performance to two PCR methods followed by sequencing", refs := [⟨UsLaw.Cfr.T21.«s866.3307», "b/1", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3307», "b/1/iv", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "document appropriate end user device training program to mitigate risk", refs := [⟨UsLaw.Cfr.T21.«s866.3307», "b/1", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3307», "b/1/v", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include quality assurance protocols and documentation for device software", refs := [⟨UsLaw.Cfr.T21.«s866.3307», "b/1", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3307», "b/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3307», "b/2/i", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed explanation of interpretation of results and acceptance criteria", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩, ⟨UsLaw.Cfr.T21.«s866.3307», "b/2", some 8⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3307», "b/2/ii", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include limiting statement that negative results do not preclude infection", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩, ⟨UsLaw.Cfr.T21.«s866.3307», "b/2", some 8⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s866_3309 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3309»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3309», "a", some 0⟩, rules := [{ kind := .definition, who := "herpes virus nucleic acid-based cutaneous and mucocutaneous lesion panel", what := "qualitative in vitro diagnostic device detecting herpes viruses in lesion samples", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3309», "b", some 1⟩, rules := [{ kind := .effect, who := "herpes virus nucleic acid-based cutaneous and mucocutaneous lesion panel", what := "classified as class II subject to special controls", refs := [⟨UsLaw.Cfr.T21.«s866.3309», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s866.3309», "b/2", some 3⟩, ⟨UsLaw.Cfr.T21.«s866.3309», "b/3", some 4⟩, ⟨UsLaw.Cfr.T21.«s866.3309», "b/4", some 5⟩, ⟨UsLaw.Cfr.T21.«s866.3309», "b/5", some 6⟩, ⟨UsLaw.Cfr.T21.«s866.3309», "b/6", some 7⟩, ⟨UsLaw.Cfr.T21.«s866.3309», "b/7", some 8⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3309», "b/1", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "include detailed documentation for device description, components, reagents, and methodology", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3309», "b/2", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "include detailed documentation from specified analytical and clinical performance studies", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3309», "b/3", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "include detailed documentation of clinical study comparing device to reference method", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3309», "b/4", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed explanation of interpretation of results and acceptance criteria", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b/9", some 51⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3309», "b/5", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include specific limitation statement regarding cerebrospinal fluid and CNS infections", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3309», "b/6", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "include quality assurance protocols and detailed documentation for device software", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3309», "b/7", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "document appropriate end user training program under risk management activities", refs := [⟨UsLaw.Cfr.T21.«s820.10», "c", some 6⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s866_3310 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3310»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3310», "a", some 0⟩, rules := [{ kind := .definition, who := "HAV serological assays", what := "devices consisting of antigens and antisera for detecting hepatitis A antibodies", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3310», "b", some 1⟩, rules := [{ kind := .effect, who := "HAV serological assays", what := "classified as class II subject to special controls guidance document", refs := [⟨UsLaw.Cfr.T21.«s866.1», "e", some 4⟩], quote := "" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_3320 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3320»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3320», "a", some 0⟩, rules := [{ kind := .definition, who := "Histoplasma capsulatum serological reagents", what := "devices consisting of antigens and antisera used to identify antibodies or fungus", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3320», "b", some 1⟩, rules := [{ kind := .effect, who := "Histoplasma capsulatum serological reagents", what := "classified as class II subject to special controls", quote := "" },
+        { kind := .exemption, who := "Histoplasma capsulatum serological reagents", what := "exempt from premarket notification procedures", exc := ["/us/cfr/t21/s866.9 applies"], refs := [⟨UsLaw.Cfr.T21.«s866.9», "", none⟩], quote := "" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_3328 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3328»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3328», "a", some 0⟩, rules := [{ kind := .definition, who := "influenza virus antigen detection test system", what := "device intended for qualitative detection of influenza viral antigens from clinical specimens", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3328», "b", some 1⟩, rules := [{ kind := .effect, who := "influenza virus antigen detection test system", what := "classified as class II subject to special controls", refs := [⟨UsLaw.Cfr.T21.«s866.3328», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s866.3328», "b/2", some 9⟩, ⟨UsLaw.Cfr.T21.«s866.3328», "b/3", some 10⟩, ⟨UsLaw.Cfr.T21.«s866.3328», "b/4", some 16⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3328», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3328», "b/1/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3328», "b/1/i/A", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate positive percent agreement at least 80 percent with lower bound at least 70", cond := ["evaluated compared to non-culture comparator method"], refs := [⟨UsLaw.Cfr.T21.«s866.3328», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s866.3328», "b/1/i", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3328», "b/1/i/B", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate negative percent agreement at least 95 percent with lower bound at least 90", cond := ["evaluated compared to non-culture comparator method"], refs := [⟨UsLaw.Cfr.T21.«s866.3328», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s866.3328», "b/1/i", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3328», "b/1/ii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3328», "b/1/ii/A", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate sensitivity meeting specified estimates and lower bounds for influenza A and B", cond := ["evaluated compared to viral culture method"], refs := [⟨UsLaw.Cfr.T21.«s866.3328», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s866.3328», "b/1/ii", some 6⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3328», "b/1/ii/B", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate specificity estimate at least 95 percent with lower bound at least 90", cond := ["evaluated compared to viral culture method"], refs := [⟨UsLaw.Cfr.T21.«s866.3328», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s866.3328», "b/1/ii", some 6⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3328», "b/2", some 9⟩, rules := [{ kind := .duty, who := "person performing testing", what := "use currently appropriate and FDA accepted comparator method in clinical studies", refs := [⟨UsLaw.Cfr.T21.«s866.3328», "b/1", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3328», "b/3", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3328», "b/3/i", some 11⟩, rules := [{ kind := .duty, who := "FDA", what := "identify appropriate strains in consultation with CDC and source or designate source", refs := [⟨UsLaw.Cfr.T21.«s866.3328», "b/3", some 10⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3328», "b/3/ii", some 12⟩, rules := [{ kind := .duty, who := "person performing testing", what := "conduct testing according to standardized protocol determined acceptable by FDA", refs := [⟨UsLaw.Cfr.T21.«s866.3328», "b/3", some 10⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3328», "b/3/iii", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3328», "b/3/iii/A", some 14⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include past 3 years analytical reactivity testing results directly in labeling", exc := ["hyperlink provided under paragraph (b)(3)(iii)(B)"], when := "by July 31 of each calendar year", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩, ⟨UsLaw.Cfr.T21.«s866.3328», "b/3/iii", some 13⟩, ⟨UsLaw.Cfr.T21.«s866.3328», "b/3/iii/B", some 15⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3328», "b/3/iii/B", some 15⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide prominent hyperlink to website with analytical reactivity testing data", exc := ["results placed directly in labeling under paragraph (b)(3)(iii)(A)"], when := "by July 31 of each calendar year", refs := [⟨UsLaw.Cfr.T21.«s866.3328», "b/3/iii", some 13⟩, ⟨UsLaw.Cfr.T21.«s866.3328», "b/3/iii/A", some 14⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3328», "b/4", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3328», "b/4/i", some 17⟩, rules := [{ kind := .duty, who := "manufacturer", what := "perform device testing with characterized viral samples under FDA standardized protocol", cond := ["section 564 declaration or section 319 PHE determination occurs"], when := "within 30 days from FDA sample notification", refs := [⟨UsLaw.Usc.T21.«s360bbb–3», "b/1", some 13⟩, ⟨UsLaw.Usc.T42.«s247d», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s866.3328», "b/4", some 16⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3328», "b/4/ii", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3328», "b/4/ii/A", some 19⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include emergency analytical reactivity testing results directly in labeling", exc := ["hyperlink provided under paragraph (b)(4)(ii)(B)"], when := "within 60 days from FDA sample notification", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩, ⟨UsLaw.Cfr.T21.«s866.3328», "b/4", some 16⟩, ⟨UsLaw.Cfr.T21.«s866.3328», "b/4/ii", some 18⟩, ⟨UsLaw.Cfr.T21.«s866.3328», "b/4/ii/B", some 20⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3328», "b/4/ii/B", some 20⟩, rules := [{ kind := .duty, who := "manufacturer", what := "prominently provide hyperlink on label or accompanying labeling to emergency testing results", exc := ["results placed directly in labeling under paragraph (b)(4)(ii)(A)"], when := "within 60 days from FDA sample notification", refs := [⟨UsLaw.Cfr.T21.«s866.3328», "b/4", some 16⟩, ⟨UsLaw.Cfr.T21.«s866.3328», "b/4/ii", some 18⟩, ⟨UsLaw.Cfr.T21.«s866.3328», "b/4/ii/A", some 19⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
+
+noncomputable def c_s866_3330 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3330»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3330», "a", some 0⟩, rules := [{ kind := .definition, who := "influenza virus serological reagents", what := "devices consisting of antigens and antisera to identify influenza antibodies", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3330», "b", some 1⟩, rules := [{ kind := .effect, who := "influenza virus serological reagents", what := "classified as class I general controls", quote := "" },
+        { kind := .exemption, who := "influenza virus serological reagents", what := "exempt from premarket notification procedures", exc := ["/us/cfr/t21/s866.9 applies"], refs := [⟨UsLaw.Cfr.T21.«s866.9», "", none⟩], quote := "" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_3332 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3332»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3332», "a", some 0⟩, rules := [{ kind := .definition, who := "reagents for detection of specific novel influenza A viruses", what := "devices intended for nucleic acid amplification test detecting virus RNA", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3332», "b", some 1⟩, rules := [{ kind := .effect, who := "reagents for detection of specific novel influenza A viruses", what := "classified as class II subject to special controls", refs := [⟨UsLaw.Cfr.T21.«s866.3332», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s866.3332», "b/2", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3332», "b/1", some 2⟩, rules := [{ kind := .effect, who := "reagents for detection of specific novel influenza A viruses", what := "subject to FDA novel influenza A virus guidance document", refs := [⟨UsLaw.Cfr.T21.«s866.1», "e", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3332», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "distributor", what := "distribute devices to unauthorized laboratories lacking experienced personnel and equipment", quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s866_3336 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3336»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3336», "a", some 0⟩, rules := [{ kind := .definition, who := "John Cunningham Virus serological reagents", what := "devices consisting of antigens and antisera to identify JCV antibodies", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3336», "b", some 1⟩, rules := [{ kind := .effect, who := "John Cunningham Virus serological reagents", what := "classified as class II subject to special controls guideline document", refs := [⟨UsLaw.Cfr.T21.«s866.1», "e", some 4⟩], quote := "" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_3340 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3340»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3340», "a", some 0⟩, rules := [{ kind := .definition, who := "Klebsiella spp. serological reagents", what := "devices consisting of antigens and antisera to identify Klebsiella spp.", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3340», "b", some 1⟩, rules := [{ kind := .effect, who := "Klebsiella spp. serological reagents", what := "classified as class I general controls", quote := "" },
+        { kind := .exemption, who := "Klebsiella spp. serological reagents", what := "exempt from premarket notification procedures", exc := ["/us/cfr/t21/s866.9 applies"], refs := [⟨UsLaw.Cfr.T21.«s866.9», "", none⟩], quote := "" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_3350 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3350»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3350», "a", some 0⟩, rules := [{ kind := .definition, who := "Leptospira spp. serological reagents", what := "devices consisting of antigens and antisera to identify Leptospira antibodies or organisms", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3350», "b", some 1⟩, rules := [{ kind := .effect, who := "Leptospira spp. serological reagents", what := "classified as class II subject to special controls", quote := "" },
+        { kind := .exemption, who := "Leptospira spp. serological reagents", what := "exempt from premarket notification procedures", exc := ["/us/cfr/t21/s866.9 applies"], refs := [⟨UsLaw.Cfr.T21.«s866.9», "", none⟩], quote := "" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_3355 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3355»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3355», "a", some 0⟩, rules := [{ kind := .definition, who := "Listeria spp. serological reagents", what := "devices consisting of antigens and antisera to identify Listeria spp.", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3355», "b", some 1⟩, rules := [{ kind := .effect, who := "Listeria spp. serological reagents", what := "classified as class I general controls", quote := "" },
+        { kind := .exemption, who := "Listeria spp. serological reagents", what := "exempt from premarket notification procedures", exc := ["/us/cfr/t21/s866.9 applies"], refs := [⟨UsLaw.Cfr.T21.«s866.9», "", none⟩], quote := "" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_3360 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3360»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3360», "a", some 0⟩, rules := [{ kind := .definition, who := "lymphocytic choriomeningitis virus serological reagents", what := "devices consisting of antigens and antisera identifying lymphocytic choriomeningitis virus antibodies", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3360», "b", some 1⟩, rules := [{ kind := .effect, who := "lymphocytic choriomeningitis virus serological reagents", what := "classified as class I general controls", quote := "" },
+        { kind := .exemption, who := "lymphocytic choriomeningitis virus serological reagents", what := "exempt from premarket notification procedures", exc := ["/us/cfr/t21/s866.9 applies"], refs := [⟨UsLaw.Cfr.T21.«s866.9», "", none⟩], quote := "" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_3361 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3361»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3361», "a", some 0⟩, rules := [{ kind := .definition, who := "mass spectrometer system for clinical use for identification of microorganisms", what := "qualitative in vitro diagnostic device identifying microorganisms cultured from human specimens", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3361», "b", some 1⟩, rules := [{ kind := .effect, who := "mass spectrometer system for clinical use for identification of microorganisms", what := "classified as class II subject to special controls", refs := [⟨UsLaw.Cfr.T21.«s866.3361», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s866.3361», "b/2", some 3⟩, ⟨UsLaw.Cfr.T21.«s866.3361», "b/3", some 4⟩, ⟨UsLaw.Cfr.T21.«s866.3361», "b/4", some 5⟩, ⟨UsLaw.Cfr.T21.«s866.3361», "b/5", some 6⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3361», "b/1", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "include detailed documentation for device software in premarket notification submissions", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3361», "b/2", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "include database implementation methodology, construction parameters, and QA protocols in premarket submissions", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3361», "b/3", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed explanation of result interpretation and acceptance criteria in labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b/9", some 51⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3361», "b/4", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "document appropriate end user device training program in design and development", refs := [⟨UsLaw.Cfr.T21.«s820.10», "c", some 6⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3361», "b/5", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "include details on end user device training program in premarket submissions", quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s866_3365 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3365»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3365», "a", some 0⟩, rules := [{ kind := .definition, who := "multiplex nucleic acid assay for identification of microorganisms and resistance markers from positive blood cultures", what := "qualitative in vitro device detecting microorganism nucleic acids from positive blood cultures", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3365», "b", some 1⟩, rules := [{ kind := .effect, who := "multiplex nucleic acid assay for identification of microorganisms and resistance markers from positive blood cultures", what := "classified as class II subject to special controls guideline document", refs := [⟨UsLaw.Cfr.T21.«s866.1», "e", some 4⟩], quote := "" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_3367 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3367»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3367», "a", some 0⟩, rules := [{ kind := .definition, who := "device to detect and identify microbial nucleic acids by FISH in clinical specimens", what := "in vitro diagnostic device intended for detection of microbial pathogens", quote := "is an in vitro diagnostic device" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3367», "b", some 1⟩, rules := [{ kind := .effect, who := "device to detect and identify microbial nucleic acids by FISH in clinical specimens", what := "classified as class II with special controls", quote := "Class II (special controls)." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3367», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3367», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed device description documentation in design verification and validation", refs := [⟨UsLaw.Cfr.T21.«s866.3367», "b/1", some 2⟩], quote := "Detailed device description documentation, including" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3367», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed description of fluorophores, signal source, detection mechanism, interpretation", refs := [⟨UsLaw.Cfr.T21.«s866.3367», "b/1", some 2⟩], quote := "Detailed description of the fluorophores," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3367», "b/1/iii", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed documentation from specified analytical studies", refs := [⟨UsLaw.Cfr.T21.«s866.3367», "b/1", some 2⟩], quote := "Detailed documentation from the following analytical" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3367», "b/1/iv", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed documentation from clinical study comparing to accepted comparator", refs := [⟨UsLaw.Cfr.T21.«s866.3367», "b/1", some 2⟩], quote := "Detailed documentation from a clinical study" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3367», "b/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3367», "b/2/i", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include statement that device is intended used with clinical findings", refs := [⟨UsLaw.Cfr.T21.«s866.3367», "b/2", some 7⟩, ⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "A statement that the device is" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3367», "b/2/ii", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed explanation of interpretation and quality control acceptance criteria", refs := [⟨UsLaw.Cfr.T21.«s866.3367», "b/2", some 7⟩, ⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "A detailed explanation of the interpretation" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3367», "b/2/iii", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include limitation that negative results do not preclude infection", refs := [⟨UsLaw.Cfr.T21.«s866.3367», "b/2", some 7⟩, ⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "A limitation that negative results do" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s866_3370 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3370»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3370», "a", some 0⟩, rules := [{ kind := .definition, who := "Mycobacterium tuberculosis immunofluorescent reagents", what := "devices of antisera conjugated with fluorescent dye identifying M. tuberculosis", quote := "are devices that consist of antisera" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3370», "b", some 1⟩, rules := [{ kind := .effect, who := "Mycobacterium tuberculosis immunofluorescent reagents", what := "classified as class I general controls", quote := "Class I (general controls)." }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_3372 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3372»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3372», "a", some 0⟩, rules := [{ kind := .definition, who := "nucleic acid-based in vitro diagnostic devices for detection of Mycobacterium tuberculosis complex in respiratory specimens", what := "qualitative nucleic acid-based devices detecting M. tuberculosis complex", quote := "are qualitative nucleic acid-based in vitro" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3372», "b", some 1⟩, rules := [{ kind := .effect, who := "nucleic acid-based in vitro diagnostic devices for detection of Mycobacterium tuberculosis complex in respiratory specimens", what := "classified as class II with special control guideline document", refs := [⟨UsLaw.Cfr.T21.«s866.1», "e", some 4⟩], quote := "Class II (special controls)." }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_3373 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3373»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3373», "a", some 0⟩, rules := [{ kind := .definition, who := "nucleic acid-based in vitro diagnostic devices for detection of MTB-complex and genetic mutations associated with antibiotic resistance", what := "qualitative nucleic acid-based devices detecting MTB-complex sequences in respiratory samples", quote := "are qualitative nucleic acid-based devices that" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3373», "b", some 1⟩, rules := [{ kind := .effect, who := "nucleic acid-based in vitro diagnostic devices for detection of MTB-complex and genetic mutations associated with antibiotic resistance", what := "classified as class II with special controls", quote := "Class II (special controls)." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3373», "b/1", some 2⟩, rules := [{ kind := .effect, who := "device", what := "subject to FDA Class II Special Controls Guideline", refs := [⟨UsLaw.Cfr.T21.«s866.1», "e", some 4⟩], quote := "The FDA document entitled “Class II" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3373», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3373», "b/2/i", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include external positive assay control as appropriate in device", refs := [⟨UsLaw.Cfr.T21.«s866.3373», "b/2", some 3⟩], quote := "The device must include an external" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3373», "b/2/ii", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include internal controls as appropriate in device", refs := [⟨UsLaw.Cfr.T21.«s866.3373», "b/2", some 3⟩], quote := "The device must include internal controls" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3373», "b/2/iii", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include scope of targeted antibiotic resistance in intended use", refs := [⟨UsLaw.Cfr.T21.«s866.3373», "b/2", some 3⟩], quote := "The device's intended use must include" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3373», "b/2/iv", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include information regarding specificity and non-specific binding in labeling", refs := [⟨UsLaw.Cfr.T21.«s866.3373», "b/2", some 3⟩], quote := "The specific performance characteristics section of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3373», "b/2/v", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3373», "b/2/v/A", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3373», "b/2/v/A/1", some 10⟩, rules := [{ kind := .duty, who := "person demonstrating device performance", what := "evaluate effect of freezing and multiple freeze/thaw cycles on strains", cond := ["frozen samples used or claimed", "refs: b/2/v"], quote := "If there is use of any" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3373», "b/2/v/A/2", some 11⟩, rules := [{ kind := .duty, who := "person demonstrating device performance", what := "parallel extraction methods used for MTB-complex nucleic acid detection", refs := [⟨UsLaw.Cfr.T21.«s866.3373», "b/2/v", some 8⟩], quote := "Extraction methods must parallel those used" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3373», "b/2/v/B", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3373», "b/2/v/B/1", some 13⟩, rules := [{ kind := .duty, who := "person demonstrating device performance", what := "determine limit of detection in most challenging claimed matrix", refs := [⟨UsLaw.Cfr.T21.«s866.3373», "b/2/v", some 8⟩], quote := "Limit of Detection must be determined" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3373», "b/2/v/B/2", some 14⟩, rules := [{ kind := .duty, who := "person demonstrating device performance", what := "evaluate ability to detect mutations in diversity of MTB-complex strains", refs := [⟨UsLaw.Cfr.T21.«s866.3373», "b/2/v", some 8⟩], quote := "Testing must be conducted to evaluate" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3373», "b/2/v/B/3", some 15⟩, rules := [{ kind := .duty, who := "person demonstrating device performance", what := "include at least one resistant and one susceptible strain", cond := ["within-laboratory precision studies appropriate", "refs: b/2/v"], quote := "Within-laboratory precision studies, if appropriate, must" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3373», "b/2/v/B/4", some 16⟩, rules := [{ kind := .duty, who := "person demonstrating device performance", what := "include at least one resistant and one susceptible strain", refs := [⟨UsLaw.Cfr.T21.«s866.3373», "b/2/v", some 8⟩], quote := "the panel must include at least" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3373», "b/2/v/C", some 17⟩, rules := [{ kind := .duty, who := "person demonstrating device performance", what := "conduct prospective clinical studies comparing to phenotypic and genotypic reference methods", refs := [⟨UsLaw.Cfr.T21.«s866.3373», "b/2/v", some 8⟩], quote := "Clinical performance of the device must" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s866_3375 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3375»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3375», "a", some 0⟩, rules := [{ kind := .definition, who := "Mycoplasma spp. serological reagents", what := "devices of antigens and antisera identifying Mycoplasma antibodies or organisms", quote := "are devices that consist of antigens" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3375», "b", some 1⟩, rules := [{ kind := .effect, who := "Mycoplasma spp. serological reagents", what := "classified as class I general controls", quote := "Class I (general controls)." },
+        { kind := .exemption, who := "Mycoplasma spp. serological reagents", what := "exempt from premarket notification procedures", exc := ["limited by /us/cfr/t21/s866.9"], scope := "/us/cfr/t21/pt807/sbptE", refs := [⟨UsLaw.Cfr.T21.«s866.9», "", none⟩], quote := "exempt from the premarket notification procedures" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_3376 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3376»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3376», "a", some 0⟩, rules := [{ kind := .definition, who := "device to detect and identify fungal nucleic acids directly in respiratory specimens", what := "in vitro diagnostic device detecting fungal pathogens in respiratory specimens", quote := "is an in vitro diagnostic device intended" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3376», "b", some 1⟩, rules := [{ kind := .effect, who := "device to detect and identify fungal nucleic acids directly in respiratory specimens", what := "classified as class II with special controls", quote := "Class II (special controls)." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3376», "b/1", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed description of detection, results, indications, and populations", quote := "The intended use must include a" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3376», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3376», "b/2/i", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed device description and pre-analytical methods in labeling", refs := [⟨UsLaw.Cfr.T21.«s866.3376», "b/2", some 3⟩, ⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "A detailed device description, including the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3376», "b/2/ii", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include performance characteristics from analytical studies in labeling", refs := [⟨UsLaw.Cfr.T21.«s866.3376», "b/2", some 3⟩, ⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "Performance characteristics from analytical studies, including" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3376», "b/2/iii", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include statement that device is intended used with other findings", refs := [⟨UsLaw.Cfr.T21.«s866.3376», "b/2", some 3⟩, ⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "A statement that the device is" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3376», "b/2/iv", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include explanation of interpretation of test results and QC criteria", refs := [⟨UsLaw.Cfr.T21.«s866.3376», "b/2", some 3⟩, ⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "A detailed explanation of the interpretation" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3376», "b/2/v", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include limiting statement that negative results do not preclude infection", refs := [⟨UsLaw.Cfr.T21.«s866.3376», "b/2", some 3⟩, ⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "A limiting statement that negative results" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3376», "b/3", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3376», "b/3/i", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include clinical study performance characteristics comparing to comparator methods", refs := [⟨UsLaw.Cfr.T21.«s866.3376», "b/3", some 9⟩], quote := "Performance characteristics from clinical studies that" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3376», "b/3/ii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3376», "b/3/ii/A", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include description of overall device design and control elements", refs := [⟨UsLaw.Cfr.T21.«s866.3376», "b/3", some 9⟩, ⟨UsLaw.Cfr.T21.«s866.3376», "b/3/ii", some 11⟩], quote := "Overall device design including all parts" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3376», "b/3/ii/B", some 13⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include thorough description of methodology and primer/probe design and sequences", refs := [⟨UsLaw.Cfr.T21.«s866.3376», "b/3", some 9⟩, ⟨UsLaw.Cfr.T21.«s866.3376», "b/3/ii", some 11⟩], quote := "Thorough description of the methodology including," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3376», "b/3/ii/C", some 14⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include computational path from collected raw data to reported result", refs := [⟨UsLaw.Cfr.T21.«s866.3376», "b/3", some 9⟩, ⟨UsLaw.Cfr.T21.«s866.3376», "b/3/ii", some 11⟩], quote := "Computational path from collected raw data" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3376», "b/3/iii", some 15⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed documentation for device software", refs := [⟨UsLaw.Cfr.T21.«s866.3376», "b/3", some 9⟩], quote := "A detailed documentation for device software," }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s866_3378 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3378»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3378», "a", some 0⟩, rules := [{ kind := .definition, who := "clinical mass spectrometry microorganism identification and differentiation system", what := "qualitative in vitro diagnostic device identifying microorganisms from processed specimens", quote := "is a qualitative in vitro diagnostic device" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3378», "b", some 1⟩, rules := [{ kind := .effect, who := "clinical mass spectrometry microorganism identification and differentiation system", what := "classified as class II with special controls", quote := "Class II (special controls)." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3378», "b/1", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed description of detection, results, indications, and populations", quote := "The intended use statement must include" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3378», "b/2", some 3⟩, rules := [{ kind := .duty, who := "user", what := "use sample collection device that is FDA-cleared, -approved, or 510(k)-exempt", quote := "Any sample collection device used must" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3378», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3378», "b/3/i", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed device description, methodology, algorithm, and validated inactivation", refs := [⟨UsLaw.Cfr.T21.«s866.3378», "b/3", some 4⟩, ⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "A detailed device description, including all" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3378», "b/3/ii", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include performance characteristics from clinical studies for claimed sample types", refs := [⟨UsLaw.Cfr.T21.«s866.3378», "b/3", some 4⟩, ⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "Performance characteristics for all claimed sample" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3378», "b/3/iii", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include performance characteristics from analytical studies for claimed sample types", refs := [⟨UsLaw.Cfr.T21.«s866.3378», "b/3", some 4⟩, ⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "Performance characteristics of the device for" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3378», "b/3/iv", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed explanation of result interpretation and quality control acceptance", refs := [⟨UsLaw.Cfr.T21.«s866.3378», "b/3", some 4⟩, ⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "A detailed explanation of the interpretation" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3378», "b/4", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include prominent website hyperlink to most recent labeling and updates", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "include a prominent hyperlink to the" },
+        { kind := .duty, who := "manufacturer", what := "grant FDA unrestricted website access or provide acceptable alternative method", quote := "FDA must have unrestricted access to" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3378», "b/5", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3378», "b/5/i", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "perform clinical studies representative of intended population comparing to accepted method", refs := [⟨UsLaw.Cfr.T21.«s866.3378», "b/5", some 10⟩], quote := "Any clinical studies must be performed" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3378», "b/5/ii", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include performance characteristics for analytical and clinical studies for specified processes", refs := [⟨UsLaw.Cfr.T21.«s866.3378», "b/5", some 10⟩], quote := "Performance characteristics for analytical and clinical" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3378», "b/5/ii/A", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3378», "b/5/ii/B", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3378», "b/5/ii/C", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3378», "b/5/ii/D", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3378», "b/5/ii/E", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3378», "b/5/ii/F", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3378», "b/5/ii/G", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3378», "b/5/ii/H", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3378», "b/5/iii", some 21⟩, rules := [{ kind := .duty, who := "manufacturer", what := "document that risk mitigation ensures indicated devices achieve intended use", refs := [⟨UsLaw.Cfr.T21.«s866.3378», "b/5", some 10⟩], quote := "Documentation that the manufacturer's risk mitigation" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3378», "b/5/iv", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3378», "b/5/iv/A", some 23⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed description of overall device design and control elements", refs := [⟨UsLaw.Cfr.T21.«s866.3378», "b/5", some 10⟩, ⟨UsLaw.Cfr.T21.«s866.3378», "b/5/iv", some 22⟩], quote := "Overall device design, including all device" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3378», "b/5/iv/B", some 24⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include algorithm used to generate final result from raw data", refs := [⟨UsLaw.Cfr.T21.«s866.3378», "b/5", some 10⟩, ⟨UsLaw.Cfr.T21.«s866.3378», "b/5/iv", some 22⟩], quote := "Algorithm used to generate a final" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3378», "b/5/iv/C", some 25⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed description of device software including validation", refs := [⟨UsLaw.Cfr.T21.«s866.3378», "b/5", some 10⟩, ⟨UsLaw.Cfr.T21.«s866.3378», "b/5/iv", some 22⟩], quote := "A detailed description of device software," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3378», "b/5/iv/D", some 26⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include acquisition parameters used to generate microorganism-specific data", refs := [⟨UsLaw.Cfr.T21.«s866.3378», "b/5", some 10⟩, ⟨UsLaw.Cfr.T21.«s866.3378», "b/5/iv", some 22⟩], quote := "Acquisition parameters (e.g., mass range," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3378», "b/5/iv/E", some 27⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include implementation methodology, construction parameters, and quality assurance protocols", refs := [⟨UsLaw.Cfr.T21.«s866.3378», "b/5", some 10⟩, ⟨UsLaw.Cfr.T21.«s866.3378», "b/5/iv", some 22⟩], quote := "Implementation methodology, construction parameters, and" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3378», "b/5/iv/F", some 28⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include minimum five reference entries per organism or FDA-accepted justification", refs := [⟨UsLaw.Cfr.T21.«s866.3378», "b/5", some 10⟩, ⟨UsLaw.Cfr.T21.«s866.3378», "b/5/iv", some 22⟩], quote := "a minimum of five reference entries" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3378», "b/5/iv/G", some 29⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide DNA sequence analysis characterizing required strains or FDA-accepted justification", refs := [⟨UsLaw.Cfr.T21.«s866.3378», "b/5", some 10⟩, ⟨UsLaw.Cfr.T21.«s866.3378», "b/5/iv", some 22⟩], quote := "DNA sequence analysis characterizing all type" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3378», "b/5/iv/H", some 30⟩, rules := [{ kind := .duty, who := "manufacturer", what := "offer appropriate end user device training program", refs := [⟨UsLaw.Cfr.T21.«s866.3378», "b/5", some 10⟩, ⟨UsLaw.Cfr.T21.«s866.3378», "b/5/iv", some 22⟩], quote := "an appropriate end user device training" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30] }
+
+noncomputable def c_s866_3380 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3380»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3380», "a", some 0⟩, rules := [{ kind := .definition, who := "mumps virus serological reagents", what := "devices of antigens and antisera identifying mumps virus antibodies or virus", quote := "consist of antigens and antisera used" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3380», "b", some 1⟩, rules := [{ kind := .effect, who := "mumps virus serological reagents", what := "classified as class I general controls", quote := "Class I (general controls)." },
+        { kind := .exemption, who := "mumps virus serological reagents", what := "exempt from premarket notification procedures", exc := ["limited by /us/cfr/t21/s866.9"], scope := "/us/cfr/t21/pt807/sbptE", refs := [⟨UsLaw.Cfr.T21.«s866.9», "", none⟩], quote := "exempt from the premarket notification procedures" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_3385 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3385»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3385», "a", some 0⟩, rules := [{ kind := .definition, who := "this device", what := "in vitro diagnostic system for STI non-viral microorganism nucleic acids", quote := "This device is an in vitro diagnostic" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3385», "b", some 1⟩, rules := [{ kind := .effect, who := "this device", what := "classified as class II with special controls", quote := "Class II (special controls)." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3385», "b/1", some 2⟩, rules := [{ kind := .duty, who := "test", what := "use qualified sample collection device or premarket cleared collection device", refs := [⟨UsLaw.Cfr.T21.«s866.3385», "b/1", some 2⟩], quote := "The test must use a sample" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3385», "b/2", some 3⟩, rules := [{ kind := .duty, who := "labeling", what := "include description of analytes, indications, specimens, populations, facility, conditions", refs := [⟨UsLaw.Cfr.T21.«s809.10», "", none⟩], quote := "The intended use in the labeling" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3385», "b/3", some 4⟩, rules := [{ kind := .duty, who := "intended use of the device", what := "only include indications for specimens appropriate for lay collection", quote := "The intended use of the device" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3385», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3385», "b/4/i", some 6⟩, rules := [{ kind := .duty, who := "design verification and validation", what := "include detailed test description and explanation of methodology", quote := "A detailed test description of test" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3385», "b/4/ii", some 7⟩, rules := [{ kind := .duty, who := "design verification and validation", what := "include description of process from kit acquisition to reporting", quote := "A description of the process from acquisition" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3385», "b/4/iii", some 8⟩, rules := [{ kind := .duty, who := "design verification and validation", what := "include detailed descriptions of procedure, interpretation, and QC criteria", quote := "Detailed descriptions of the test procedure" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3385», "b/4/iv", some 9⟩, rules := [{ kind := .duty, who := "design verification and validation", what := "include detailed clinical study documentation and performance results", quote := "Detailed documentation and test performance results" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3385», "b/4/v", some 10⟩, rules := [{ kind := .duty, who := "design verification and validation", what := "include risk analysis and documentation of risk control measures", quote := "Risk analysis and documentation demonstrating how" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3385», "b/4/vi", some 11⟩, rules := [{ kind := .duty, who := "design verification and validation", what := "include detailed documentation of analytical studies", quote := "Detailed documentation of analytical studies, including" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3385», "b/4/vii", some 12⟩, rules := [{ kind := .duty, who := "design verification and validation", what := "include validation data supporting specimen integrity during handling and shipping", quote := "Validation data to support specimen integrity" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3385», "b/4/viii", some 13⟩, rules := [{ kind := .duty, who := "design verification and validation", what := "include detailed documentation of reagent stability studies", quote := "Detailed documentation of reagent stability studies." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3385», "b/4/ix", some 14⟩, rules := [{ kind := .duty, who := "design verification and validation", what := "include detailed description of device software and verification activities", cond := ["device has associated software or instrumentation"], quote := "For devices with associated software or" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3385», "b/5", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3385», "b/5/i", some 16⟩, rules := [{ kind := .duty, who := "labeling", what := "include clear instructions, explanation of results, and technical assistance info", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "Clear information written in appropriate language" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3385», "b/5/ii", some 17⟩, rules := [{ kind := .duty, who := "labeling", what := "include frequently asked questions section providing technical and educational info", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "A frequently asked questions section that" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3385», "b/5/iii", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3385», "b/5/iii/A", some 19⟩, rules := [{ kind := .duty, who := "labeling", what := "include warning that negative result does not preclude other infection", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "A negative test result does not" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3385», "b/5/iii/B", some 20⟩, rules := [{ kind := .duty, who := "labeling", what := "include statement system is not substitute for healthcare provider visits", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "The test system is not a" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3385», "b/5/iii/C", some 21⟩, rules := [{ kind := .duty, who := "labeling", what := "include warning that recent STI contacts should visit healthcare provider", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "Anyone with recent sexual contact with" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3385», "b/5/iii/D", some 22⟩, rules := [{ kind := .duty, who := "labeling", what := "include statement to contact healthcare provider prior to collecting sample", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "Contact a healthcare provider prior to" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3385», "b/5/iii/E", some 23⟩, rules := [{ kind := .duty, who := "labeling", what := "include statement accurate results depend on storage and adherence", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "Accurate results are dependent on adequate" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3385», "b/5/iii/F", some 24⟩, rules := [{ kind := .duty, who := "labeling", what := "include warning that failure to follow procedures causes incorrect results", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "Failure to follow test procedures can" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3385», "b/5/iii/G", some 25⟩, rules := [{ kind := .duty, who := "labeling", what := "include warning that home collection kit must not be expired", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "The home collection kit must not" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3385», "b/5/iv", some 26⟩, rules := [{ kind := .duty, who := "labeling", what := "include accessioning criteria for acceptability of received samples", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "Accessioning criteria for acceptability of samples" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3385», "b/6", some 27⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include website hyperlink in labeling and make required information public", quote := "The device's labeling must include a" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3385», "b/6/i", some 28⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include brief summary of purpose of test on website", quote := "A brief summary of the purpose" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3385», "b/6/ii", some 29⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed sample collection, shipping, and result interpretation instructions", quote := "Detailed instructions for proper sample collection" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3385», "b/6/iii", some 30⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include required warnings and limitation statements on website", quote := "Required warnings and limitation statements." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3385», "b/6/iv", some 31⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include contact information for technical assistance on website", quote := "Contact information for technical assistance with" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3385», "b/6/v", some 32⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include user appropriateness information on website", cond := ["test intended for over-the-counter use"], quote := "For tests intended for over-the-counter use," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3385», "b/6/vi", some 33⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include information on follow-up actions on website", cond := ["test intended for over-the-counter use"], quote := "For tests intended for over-the-counter use, information" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3385», "b/6/vii", some 34⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include performance characteristics established in required studies on website", quote := "The performance characteristics established in required" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3385», "b/6/viii", some 35⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include information if clinical performance is inferior in subpopulation", cond := ["appropriate as determined by FDA"], quote := "If appropriate (e.g., recommended by the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3385», "b/6/ix", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3385», "b/6/ix/A", some 37⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include limiting statement negative resistance results do not indicate susceptibility", cond := ["device detects antimicrobial resistance markers"], quote := "Negative results for claimed resistance markers" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3385», "b/6/ix/B", some 38⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include limiting statement resistance markers cannot definitively link to microorganisms", cond := ["device detects antimicrobial resistance markers"], quote := "Detection of resistance markers cannot be" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3385», "b/6/ix/C", some 39⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include limiting statement resistance markers may not correlate with phenotype", cond := ["device detects antimicrobial resistance markers"], quote := "Detection of antibiotic resistance markers may" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3385», "b/6/ix/D", some 40⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include limiting statement therapeutic outcome cannot be determined from results", cond := ["device detects antimicrobial resistance markers"], quote := "Therapeutic failure or success cannot be" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3385», "b/7", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3385», "b/7/i", some 42⟩, rules := [{ kind := .duty, who := "outer box label", what := "include description of authorized users and intended age", refs := [⟨UsLaw.Cfr.T21.«s809.10», "a", some 0⟩], quote := "A description of who may use" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3385», "b/7/ii", some 43⟩, rules := [{ kind := .duty, who := "outer box label", what := "include list of included components", refs := [⟨UsLaw.Cfr.T21.«s809.10», "a", some 0⟩], quote := "A list of the components included." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3385», "b/7/iii", some 44⟩, rules := [{ kind := .duty, who := "outer box label", what := "include list of required components not provided", refs := [⟨UsLaw.Cfr.T21.«s809.10», "a", some 0⟩], quote := "A list of the components required," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3385», "b/7/iv", some 45⟩, rules := [{ kind := .duty, who := "outer box label", what := "include statement requiring timely sample shipping to laboratory", refs := [⟨UsLaw.Cfr.T21.«s809.10», "a", some 0⟩], quote := "A statement that this is a" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3385», "b/7/v", some 46⟩, rules := [{ kind := .duty, who := "outer box label", what := "include statement that recent STI contacts should visit healthcare provider", refs := [⟨UsLaw.Cfr.T21.«s809.10», "a", some 0⟩], quote := "A statement that anyone with recent" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46] }
+
+noncomputable def c_s866_3390 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3390»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3390», "a", some 0⟩, rules := [{ kind := .definition, who := "Neisseria spp. direct serological test reagents", what := "devices consisting of antigens and antisera to identify Neisseria spp.", quote := "Neisseria spp. direct serological test reagents" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3390», "b", some 1⟩, rules := [{ kind := .effect, who := "Neisseria spp. direct serological test reagents", what := "classified as class II with performance standards", quote := "Class II (performance standards)." }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_3393 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3393»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3393», "a", some 0⟩, rules := [{ kind := .definition, who := "device to detect nucleic acids from non-viral microorganism(s) causing sexually transmitted infections and associated resistance marker(s)", what := "IVD device detecting STI non-viral microorganism nucleic acids and resistance markers", quote := "A device to detect nucleic acids" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3393», "b", some 1⟩, rules := [{ kind := .effect, who := "device to detect nucleic acids from non-viral microorganism(s) causing sexually transmitted infections and associated resistance marker(s)", what := "classified as class II with special controls", quote := "Class II (special controls)." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3393», "b/1", some 2⟩, rules := [{ kind := .duty, who := "intended use for the labeling", what := "include detailed description of targets, results, indications, and populations", refs := [⟨UsLaw.Cfr.T21.«s809.10», "", none⟩], quote := "The intended use for the labeling" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3393», "b/2", some 3⟩, rules := [{ kind := .duty, who := "sample collection device", what := "be cleared, approved, or exempt, or cleared in premarket submission", quote := "Any sample collection device used must" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3393», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3393», "b/3/i", some 5⟩, rules := [{ kind := .duty, who := "labeling", what := "include detailed device description, reagents, instruments, materials, controls, and methodology", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "A detailed device description, including reagents," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3393», "b/3/ii", some 6⟩, rules := [{ kind := .duty, who := "labeling", what := "include detailed discussion of performance characteristics across claimed specimens", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "Detailed discussion of the performance characteristics" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3393», "b/3/iii", some 7⟩, rules := [{ kind := .duty, who := "labeling", what := "include test procedure descriptions, result interpretation, and QC acceptance criteria", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "Detailed descriptions of the test procedure," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3393», "b/3/iv", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3393», "b/3/iv/A", some 9⟩, rules := [{ kind := .duty, who := "labeling", what := "include statement negative test result does not preclude infection", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "A negative test result does not" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3393», "b/3/iv/B", some 10⟩, rules := [{ kind := .duty, who := "labeling", what := "include statement test results should be interpreted with clinical data", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "The test results should be interpreted" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3393», "b/3/iv/C", some 11⟩, rules := [{ kind := .duty, who := "labeling", what := "include statement reliable results depend on proper collection and handling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "Reliable results are dependent on adequate" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3393», "b/3/iv/D", some 12⟩, rules := [{ kind := .duty, who := "labeling", what := "include statement that clinical performance is inferior in specific subpopulation", cond := ["appropriate"], refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "If appropriate (e.g., recommended by the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3393», "b/3/v", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3393», "b/3/v/A", some 14⟩, rules := [{ kind := .duty, who := "labeling", what := "include statement negative resistance markers do not indicate susceptibility", cond := ["device detects antimicrobial resistance markers"], refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "Negative results for claimed resistance markers" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3393», "b/3/v/B", some 15⟩, rules := [{ kind := .duty, who := "labeling", what := "include statement resistance markers cannot definitively link to specific microorganisms", cond := ["device detects antimicrobial resistance markers"], refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "Detection of resistance markers cannot be" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3393», "b/3/v/C", some 16⟩, rules := [{ kind := .duty, who := "labeling", what := "include statement detection of resistance markers may not correlate phenotypic", cond := ["device detects antimicrobial resistance markers"], refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "Detection of antibiotic resistance markers may" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3393», "b/3/v/D", some 17⟩, rules := [{ kind := .duty, who := "labeling", what := "include statement therapeutic failure or success cannot be determined", cond := ["device detects antimicrobial resistance markers"], refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "Therapeutic failure or success cannot be" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3393», "b/4", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3393», "b/4/i", some 19⟩, rules := [{ kind := .duty, who := "design verification and validation", what := "include detailed device description documentation, primer/probe design, and computational path", quote := "Detailed device description documentation, including methodology" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3393», "b/4/ii", some 20⟩, rules := [{ kind := .duty, who := "design verification and validation", what := "include detailed documentation of analytical studies", quote := "Detailed documentation of analytical studies, including," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3393», "b/4/iii", some 21⟩, rules := [{ kind := .duty, who := "design verification and validation", what := "include clinical study documentation and performance results with comparator methods", quote := "Detailed documentation and performance results from" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3393», "b/4/iv", some 22⟩, rules := [{ kind := .duty, who := "design verification and validation", what := "include detailed description of impact of software on device functions", quote := "A detailed description of the impact" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
+
+noncomputable def c_s866_3395 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3395»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3395», "a", some 0⟩, rules := [{ kind := .definition, who := "Norovirus serological reagents", what := "devices with antigens and antisera detecting norovirus antigens in feces", quote := "Norovirus serological reagents are devices that" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3395», "b", some 1⟩, rules := [{ kind := .effect, who := "Norovirus serological reagents", what := "classified as class II with special controls and premarket exempt", refs := [⟨UsLaw.Cfr.T21.«s866.9», "", none⟩], quote := "Class II (special controls). The device" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_3400 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3400»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3400», "a", some 0⟩, rules := [{ kind := .definition, who := "Parainfluenza virus serological reagents", what := "devices with antigens and antisera identifying parainfluenza virus antibodies", quote := "Parainfluenza virus serological reagents are devices" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3400», "b", some 1⟩, rules := [{ kind := .effect, who := "Parainfluenza virus serological reagents", what := "classified as class I and exempt from premarket notification", refs := [⟨UsLaw.Cfr.T21.«s866.9», "", none⟩], quote := "Class I (general controls). The device" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_3402 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3402»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3402», "a", some 0⟩, rules := [{ kind := .definition, who := "Plasmodium species antigen detection assay", what := "device employing antibodies detecting specific malaria parasite antigens in whole blood", quote := "A Plasmodium species antigen detection assay" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3402», "b", some 1⟩, rules := [{ kind := .effect, who := "Plasmodium species antigen detection assay", what := "classified as class II with special controls", quote := "Class II (special controls). The special" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_3405 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3405»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3405», "a", some 0⟩, rules := [{ kind := .definition, who := "Poliovirus serological reagents", what := "devices identifying antibodies to poliovirus or identifying polioviruses", quote := "Poliovirus serological reagents are devices that" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3405», "b", some 1⟩, rules := [{ kind := .effect, who := "Poliovirus serological reagents", what := "classified as class I and exempt from premarket notification", refs := [⟨UsLaw.Cfr.T21.«s866.9», "", none⟩], quote := "Class I (general controls). The device" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_3410 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3410»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3410», "a", some 0⟩, rules := [{ kind := .definition, who := "Proteus spp. (Weil-Felix) serological reagents", what := "devices detecting antibodies to rickettsia in serum using Proteus antigens", quote := "Proteus spp. (Weil-Felix) serological reagents are" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3410», "b", some 1⟩, rules := [{ kind := .effect, who := "Proteus spp. (Weil-Felix) serological reagents", what := "classified as class I and exempt from premarket notification", refs := [⟨UsLaw.Cfr.T21.«s866.9», "", none⟩], quote := "Class I (general controls). The device" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_3415 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3415»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3415», "a", some 0⟩, rules := [{ kind := .definition, who := "Pseudomonas spp. serological reagents", what := "devices identifying Pseudomonas spp. from clinical specimens or cultured isolates", quote := "Pseudomonas spp. serological reagents are devices" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3415», "b", some 1⟩, rules := [{ kind := .effect, who := "Pseudomonas spp. serological reagents", what := "classified as class II and exempt from premarket notification", refs := [⟨UsLaw.Cfr.T21.«s866.9», "", none⟩], quote := "Class II (special controls). The device" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_3460 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3460»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3460», "a", some 0⟩, rules := [{ kind := .definition, who := "Rabiesvirus immunofluorescent reagents", what := "devices using fluorescent dye-conjugated antisera to identify rabiesvirus in animals", quote := "Rabiesvirus immunofluorescent reagents are devices that" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3460», "b", some 1⟩, rules := [{ kind := .effect, who := "Rabiesvirus immunofluorescent reagents", what := "classified as class II with performance standards", quote := "Class II (performance standards)." }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_3470 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3470»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3470», "a", some 0⟩, rules := [{ kind := .definition, who := "Reovirus serological reagents", what := "devices identifying antibodies to reovirus in serum", quote := "Reovirus serological reagents are devices that" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3470», "b", some 1⟩, rules := [{ kind := .effect, who := "Reovirus serological reagents", what := "classified as class I and exempt from premarket notification", refs := [⟨UsLaw.Cfr.T21.«s866.9», "", none⟩], quote := "Class I (general controls). The device" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_3480 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3480»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3480», "a", some 0⟩, rules := [{ kind := .definition, who := "respiratory syncytial virus serological reagents", what := "devices of antigens and antisera to identify respiratory syncytial virus antibodies", quote := "Respiratory syncytial virus serological reagents are" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3480», "b", some 1⟩, rules := [{ kind := .effect, who := "respiratory syncytial virus serological reagents", what := "classified as class I general controls", quote := "Class I (general controls)." },
+        { kind := .exemption, who := "respiratory syncytial virus serological reagents", what := "exempt from premarket notification procedures", exc := ["§ 866.9 limits apply"], refs := [⟨UsLaw.Cfr.T21.«s866.9», "", none⟩], quote := "exempt from the premarket notification procedures" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_3490 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3490»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3490», "a", some 0⟩, rules := [{ kind := .definition, who := "rhinovirus serological reagents", what := "devices of antigens and antisera to identify rhinovirus antibodies in serum", quote := "Rhinovirus serological reagents are devices" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3490», "b", some 1⟩, rules := [{ kind := .effect, who := "rhinovirus serological reagents", what := "classified as class I general controls", quote := "Class I (general controls)." },
+        { kind := .exemption, who := "rhinovirus serological reagents", what := "exempt from premarket notification procedures", exc := ["§ 866.9 limitations apply"], refs := [⟨UsLaw.Cfr.T21.«s866.9», "", none⟩], quote := "exempt from the premarket notification procedures" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_3500 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3500»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3500», "a", some 0⟩, rules := [{ kind := .definition, who := "rickettsia serological reagents", what := "devices of antigens and antisera to identify antibodies to rickettsia", quote := "Rickettsia serological reagents are devices" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3500», "b", some 1⟩, rules := [{ kind := .effect, who := "rickettsia serological reagents", what := "classified as class I general controls", quote := "Class I (general controls)." },
+        { kind := .exemption, who := "rickettsia serological reagents", what := "exempt from premarket notification procedures", exc := ["§ 866.9 limits apply"], refs := [⟨UsLaw.Cfr.T21.«s866.9», "", none⟩], quote := "exempt from the premarket notification procedures" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_3510 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3510»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3510», "a", some 0⟩, rules := [{ kind := .definition, who := "rubella virus serological reagents", what := "devices of antigens and antisera to identify rubella virus antibodies", quote := "Rubella virus serological reagents are devices" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3510», "b", some 1⟩, rules := [{ kind := .effect, who := "rubella virus serological reagents", what := "classified as class II subject to listed special controls", refs := [⟨UsLaw.Cfr.T21.«s866.3510», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T21.«s866.3510», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T21.«s866.3510», "b/1/iii", some 5⟩, ⟨UsLaw.Cfr.T21.«s866.3510», "b/1/iv", some 6⟩, ⟨UsLaw.Cfr.T21.«s866.3510», "b/1/v", some 7⟩, ⟨UsLaw.Cfr.T21.«s866.3510», "b/2/i", some 9⟩, ⟨UsLaw.Cfr.T21.«s866.3510», "b/2/ii", some 10⟩, ⟨UsLaw.Cfr.T21.«s866.3510», "b/3", some 11⟩], quote := "Class II. The special controls" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3510», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3510», "b/1/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3510», "b/1/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3510», "b/1/iii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3510», "b/1/iv", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3510», "b/1/v", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3510», "b/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3510», "b/2/i", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3510», "b/2/ii", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3510», "b/3", some 11⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s866_3520 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3520»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3520», "a", some 0⟩, rules := [{ kind := .definition, who := "rubeola (measles) virus serological reagents", what := "devices of antigens and antisera to identify rubeola virus antibodies", quote := "Rubeola (measles) virus serological reagents are" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3520», "b", some 1⟩, rules := [{ kind := .effect, who := "rubeola (measles) virus serological reagents", what := "classified as class I general controls", quote := "Class I (general controls)." },
+        { kind := .exemption, who := "rubeola (measles) virus serological reagents", what := "exempt from premarket notification procedures", exc := ["§ 866.9 limitations apply"], refs := [⟨UsLaw.Cfr.T21.«s866.9», "", none⟩], quote := "exempt from the premarket notification procedures" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_3550 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3550»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3550», "a", some 0⟩, rules := [{ kind := .definition, who := "Salmonella spp. serological reagents", what := "devices of antigens and antisera to identify Salmonella spp.", quote := "Salmonella spp. serological reagents are devices" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3550», "b", some 1⟩, rules := [{ kind := .effect, who := "Salmonella spp. serological reagents", what := "classified as class II special controls", quote := "Class II (special controls)." },
+        { kind := .exemption, who := "Salmonella spp. serological reagents", what := "exempt from premarket notification procedures", exc := ["§ 866.9 limits apply"], refs := [⟨UsLaw.Cfr.T21.«s866.9», "", none⟩], quote := "exempt from the premarket notification procedures" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_3600 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3600»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3600», "a", some 0⟩, rules := [{ kind := .definition, who := "Schistosoma spp. serological reagents", what := "devices of antigens and antisera to identify Schistosoma antibodies in serum", quote := "Schistosoma spp. serological reagents are devices" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3600», "b", some 1⟩, rules := [{ kind := .effect, who := "Schistosoma spp. serological reagents", what := "classified as class I general controls", quote := "Class I (general controls)." },
+        { kind := .exemption, who := "Schistosoma spp. serological reagents", what := "exempt from premarket notification procedures", exc := ["§ 866.9 limits apply"], refs := [⟨UsLaw.Cfr.T21.«s866.9», "", none⟩], quote := "exempt from the premarket notification procedures" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_3630 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3630»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3630», "a", some 0⟩, rules := [{ kind := .definition, who := "Serratia spp. serological reagents", what := "devices of antigens and antisera to identify Serratia spp. from isolates", quote := "Serratia spp. serological reagents are devices" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3630», "b", some 1⟩, rules := [{ kind := .effect, who := "Serratia spp. serological reagents", what := "classified as class I general controls", quote := "Class I (general controls)." },
+        { kind := .exemption, who := "Serratia spp. serological reagents", what := "exempt from premarket notification procedures", exc := ["§ 866.9 limitations apply"], refs := [⟨UsLaw.Cfr.T21.«s866.9», "", none⟩], quote := "exempt from the premarket notification procedures" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_3660 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3660»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3660», "a", some 0⟩, rules := [{ kind := .definition, who := "Shigella spp. serological reagents", what := "devices of antigens and antisera to identify Shigella spp. from isolates", quote := "Shigella spp. serological reagents are devices" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3660», "b", some 1⟩, rules := [{ kind := .effect, who := "Shigella spp. serological reagents", what := "classified as class II special controls", quote := "Class II (special controls)." },
+        { kind := .exemption, who := "Shigella spp. serological reagents", what := "exempt from premarket notification procedures", exc := ["§ 866.9 limits apply"], refs := [⟨UsLaw.Cfr.T21.«s866.9», "", none⟩], quote := "exempt from the premarket notification procedures" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_3680 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3680»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3680», "a", some 0⟩, rules := [{ kind := .definition, who := "Sporothrix schenckii serological reagents", what := "devices of antigens and antisera to identify Sporothrix schenckii antibodies", quote := "Sporothrix schenckii serological reagents are devices" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3680», "b", some 1⟩, rules := [{ kind := .effect, who := "Sporothrix schenckii serological reagents", what := "classified as class I general controls", quote := "Class I (general controls)." },
+        { kind := .exemption, who := "Sporothrix schenckii serological reagents", what := "exempt from premarket notification procedures", exc := ["§ 866.9 limits apply"], refs := [⟨UsLaw.Cfr.T21.«s866.9», "", none⟩], quote := "exempt from the premarket notification procedures" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_3700 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3700»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3700», "a", some 0⟩, rules := [{ kind := .definition, who := "Staphylococcus aureus serological reagents", what := "devices of antigens and antisera identifying enterotoxin producing staphylococci", quote := "Staphylococcus aureus serological reagents are devices" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3700», "b", some 1⟩, rules := [{ kind := .effect, who := "Staphylococcus aureus serological reagents", what := "classified as class I general controls", quote := "Class I (general controls)." },
+        { kind := .exemption, who := "Staphylococcus aureus serological reagents", what := "exempt from premarket notification procedures", exc := ["§ 866.9 limitations apply"], refs := [⟨UsLaw.Cfr.T21.«s866.9», "", none⟩], quote := "exempt from the premarket notification procedures" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_3720 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3720»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3720», "a", some 0⟩, rules := [{ kind := .definition, who := "Streptococcus spp. exoenzyme reagents", what := "devices used to identify antibodies to Streptococcus spp. exoenzyme", quote := "Streptococcus spp. exoenzyme reagents are devices" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3720», "b", some 1⟩, rules := [{ kind := .effect, who := "Streptococcus spp. exoenzyme reagents", what := "classified as class I general controls", quote := "Class I (general controls)." },
+        { kind := .exemption, who := "Streptococcus spp. exoenzyme reagents", what := "exempt from premarket notification procedures", exc := ["§ 866.9 limitations apply"], refs := [⟨UsLaw.Cfr.T21.«s866.9», "", none⟩], quote := "exempt from the premarket notification procedures" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_3740 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3740»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3740», "a", some 0⟩, rules := [{ kind := .definition, who := "Streptococcus spp. serological reagents", what := "devices of antigens and antisera to identify Streptococcus spp.", quote := "Streptococcus spp. serological reagents are devices" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3740», "b", some 1⟩, rules := [{ kind := .effect, who := "Streptococcus spp. serological reagents", what := "classified as class I general controls", quote := "Class I (general controls)." },
+        { kind := .exemption, who := "Streptococcus spp. serological reagents", what := "exempt from premarket notification procedures", exc := ["§ 866.9 limits apply"], refs := [⟨UsLaw.Cfr.T21.«s866.9», "", none⟩], quote := "exempt from the premarket notification procedures" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_3780 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3780»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3780», "a", some 0⟩, rules := [{ kind := .definition, who := "Toxoplasma gondii serological reagents", what := "devices of antigens and antisera to identify Toxoplasma gondii", quote := "Toxoplasma gondii serological reagents are devices" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3780», "b", some 1⟩, rules := [{ kind := .effect, who := "Toxoplasma gondii serological reagents", what := "classified as class II performance standards", quote := "Class II (performance standards)." }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_3820 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3820»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3820», "a", some 0⟩, rules := [{ kind := .definition, who := "Treponema pallidum nontreponemal test reagents", what := "devices of nontreponemal antigens and control sera to identify reagin", quote := "Treponema pallidum nontreponemal test reagents are" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3820», "b", some 1⟩, rules := [{ kind := .effect, who := "Treponema pallidum nontreponemal test reagents", what := "classified as class II performance standards", quote := "Class II (performance standards)." }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_3830 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3830»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3830», "a", some 0⟩, rules := [{ kind := .definition, who := "Treponema pallidum treponemal test reagents", what := "devices of treponemal antigens, antisera, and control reagents", quote := "Treponema pallidum treponemal test reagents are" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3830», "b", some 1⟩, rules := [{ kind := .effect, who := "Treponema pallidum treponemal test reagents", what := "classified as class II performance standards", quote := "Class II (performance standards)." }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_3850 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3850»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3850», "a", some 0⟩, rules := [{ kind := .definition, who := "Trichinella spiralis serological reagents", what := "devices of antigens and antisera to identify Trichinella spiralis antibodies", quote := "Trichinella spiralis serological reagents are devices" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3850», "b", some 1⟩, rules := [{ kind := .effect, who := "Trichinella spiralis serological reagents", what := "classified as class I general controls", quote := "Class I (general controls)." },
+        { kind := .exemption, who := "Trichinella spiralis serological reagents", what := "exempt from premarket notification procedures", exc := ["§ 866.9 limits apply"], refs := [⟨UsLaw.Cfr.T21.«s866.9», "", none⟩], quote := "exempt from the premarket notification procedures" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_3860 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3860»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3860», "a", some 0⟩, rules := [{ kind := .definition, who := "Trichomonas vaginalis nucleic acid assay", what := "device of primers, probes, enzymes, controls detecting trichomonas nucleic acids", quote := "A Trichomonas vaginalis nucleic acid assay is" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3860», "b", some 1⟩, rules := [{ kind := .effect, who := "Trichomonas vaginalis nucleic acid assay", what := "classified as class II special controls", refs := [⟨UsLaw.Cfr.T21.«s866.1», "e", some 4⟩], quote := "Class II (special controls). The special" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_3870 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3870»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3870», "a", some 0⟩, rules := [{ kind := .definition, who := "Trypanosoma spp. serological reagents", what := "devices of antigens and antisera identifying Trypanosoma spp. antibodies", quote := "Trypanosoma spp. serological reagents are devices" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3870», "b", some 1⟩, rules := [{ kind := .effect, who := "Trypanosoma spp. serological reagents", what := "classified as class I general controls", quote := "Class I (general controls)." }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_3900 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3900»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3900», "a", some 0⟩, rules := [{ kind := .definition, who := "Varicella-zoster virus serological reagents", what := "devices of antigens and antisera identifying varicella-zoster antibodies", quote := "Varicella-zoster virus serological reagents are devices" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3900», "b", some 1⟩, rules := [{ kind := .effect, who := "Varicella-zoster virus serological reagents", what := "classified as class II performance standards", quote := "Class II (performance standards)." }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_3920 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3920»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3920», "a", some 0⟩, rules := [{ kind := .definition, who := "assayed quality control material for clinical microbiology assays", what := "device indicated to estimate test precision or detect systematic deviations", quote := "An assayed quality control material for clinical" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3920», "b", some 1⟩, rules := [{ kind := .effect, who := "assayed quality control material for clinical microbiology assays", what := "classified as class II special controls", refs := [⟨UsLaw.Cfr.T21.«s866.3920», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s866.3920», "b/2", some 10⟩, ⟨UsLaw.Cfr.T21.«s866.3920», "b/3", some 17⟩, ⟨UsLaw.Cfr.T21.«s866.3920», "b/4", some 18⟩], quote := "Class II (special controls). The special" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3920», "b/1", some 2⟩, rules := [{ kind := .duty, who := "premarket notification submitter", what := "include detailed description documentation and composition information", refs := [⟨UsLaw.Cfr.T21.«s866.3920», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T21.«s866.3920», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T21.«s866.3920», "b/1/iii", some 5⟩, ⟨UsLaw.Cfr.T21.«s866.3920», "b/1/iv", some 6⟩, ⟨UsLaw.Cfr.T21.«s866.3920», "b/1/v", some 7⟩, ⟨UsLaw.Cfr.T21.«s866.3920», "b/1/vi", some 8⟩, ⟨UsLaw.Cfr.T21.«s866.3920», "b/1/vii", some 9⟩], quote := "Premarket notification submissions must include detailed" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3920», "b/1/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3920», "b/1/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3920», "b/1/iii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3920», "b/1/iv", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3920», "b/1/v", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3920», "b/1/vi", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3920», "b/1/vii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3920», "b/2", some 10⟩, rules := [{ kind := .duty, who := "premarket notification submitter", what := "include line data, protocols, and statistical analysis plan establishing performance", refs := [⟨UsLaw.Cfr.T21.«s866.3920», "b/2/i", some 11⟩, ⟨UsLaw.Cfr.T21.«s866.3920», "b/2/ii", some 12⟩, ⟨UsLaw.Cfr.T21.«s866.3920», "b/2/iii", some 13⟩, ⟨UsLaw.Cfr.T21.«s866.3920», "b/2/iv", some 14⟩, ⟨UsLaw.Cfr.T21.«s866.3920», "b/2/v", some 15⟩, ⟨UsLaw.Cfr.T21.«s866.3920», "b/2/vi", some 16⟩], quote := "Premarket notification submissions must include detailed" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3920», "b/2/i", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3920», "b/2/ii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3920», "b/2/iii", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3920», "b/2/iv", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3920», "b/2/v", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3920», "b/2/vi", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3920», "b/3", some 17⟩, rules := [{ kind := .duty, who := "premarket notification submitter", what := "include adequate mitigation against risk of false results from assay modifications", refs := [⟨UsLaw.Cfr.T21.«s809.10», "", none⟩], quote := "Premarket notification submissions must include an" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3920», "b/4", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3920», "b/4/i", some 19⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include specified intended use items in labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s809.10», "b/2", some 19⟩, ⟨UsLaw.Cfr.T21.«s866.3920», "b/4/i/A", some 20⟩, ⟨UsLaw.Cfr.T21.«s866.3920», "b/4/i/B", some 21⟩, ⟨UsLaw.Cfr.T21.«s866.3920», "b/4/i/C", some 22⟩, ⟨UsLaw.Cfr.T21.«s866.3920», "b/4/i/D", some 23⟩], quote := "The intended use of your 21" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3920», "b/4/i/A", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3920», "b/4/i/B", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3920», "b/4/i/C", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3920», "b/4/i/D", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3920», "b/4/ii", some 24⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include required replacement statement in intended use labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s809.10», "b/2", some 19⟩], quote := "intended use in your 21 CFR" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3920», "b/4/iii", some 25⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include limiting statement regarding use under regulations and accreditation requirements", quote := "A limiting statement that reads “Quality" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
+
+noncomputable def c_s866_3930 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3930»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3930», "a", some 0⟩, rules := [{ kind := .definition, who := "Vibrio cholerae serological reagents", what := "devices used in agglutination tests to identify Vibrio cholerae", quote := "Vibrio cholerae serological reagents are devices" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3930», "b", some 1⟩, rules := [{ kind := .effect, who := "Vibrio cholerae serological reagents", what := "classified as class II special controls", quote := "Class II (special controls)." },
+        { kind := .exemption, who := "Vibrio cholerae serological reagents", what := "exempt from premarket notification procedures", exc := ["§ 866.9 limits apply"], refs := [⟨UsLaw.Cfr.T21.«s866.9», "", none⟩], quote := "exempt from the premarket notification procedures" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_3935 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3935»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3935», "a", some 0⟩, rules := [{ kind := .definition, who := "Zika virus serological reagents", what := "in vitro diagnostic devices for detecting Zika virus or antibodies", quote := "Zika virus serological reagents are in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3935», "b", some 1⟩, rules := [{ kind := .effect, who := "Zika virus serological reagents", what := "classified as class II subject to special controls", quote := "Class II (special controls)." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3935», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3935», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include specified intended use details in required labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "An intended use with a detailed" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3935», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include performance characteristics from studies in required labeling", refs := [⟨UsLaw.Cfr.T21.«s866.3935», "b/2/ii", some 14⟩, ⟨UsLaw.Cfr.T21.«s866.3935», "b/2/iii", some 15⟩, ⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "Performance characteristics from analytical and" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3935», "b/1/iii", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed explanation of result interpretation and validity criteria in labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "A detailed explanation of the interpretation" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3935», "b/1/iv", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3935», "b/1/iv/A", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include limiting statement that results are not sole basis for management", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "Results are not intended to be" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3935», "b/1/iv/B", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include statement that results follow latest professional guidelines", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "Device results are intended to be" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3935», "b/1/iv/C", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include statement that negative results do not preclude infection", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "Negative test results do not preclude" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3935», "b/1/iv/D", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include statement that specimens outside response window risk false negatives", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "Specimens can result in false negative" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3935», "b/1/v", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include instructions for use that minimize false positive or negative risk", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "Detailed instructions for use that minimize" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3935», "b/2", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3935», "b/2/i", some 13⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed device description in design verification and validation", quote := "A detailed device description, including all" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3935», "b/2/ii", some 14⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include analytical performance study documentation and results in verification", quote := "Detailed documentation and results from analytical" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3935», "b/2/iii", some 15⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include clinical study documentation, results, and representative samples in validation", quote := "Detailed documentation and results from clinical" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s866_3940 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3940»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3940», "a", some 0⟩, rules := [{ kind := .definition, who := "West Nile virus serological reagents", what := "devices for detecting anti-West Nile virus IgM antibodies in serum", quote := "West Nile virus serological reagents are" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3940», "b", some 1⟩, rules := [{ kind := .effect, who := "West Nile virus serological reagents", what := "classified as class II with special controls guidance document", refs := [⟨UsLaw.Cfr.T21.«s866.1», "e", some 4⟩], quote := "Class II (special controls). The special" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_3945 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3945»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3945», "a", some 0⟩, rules := [{ kind := .definition, who := "Dengue virus serological reagents", what := "devices for detecting dengue virus and antibodies in symptomatic individuals", quote := "Dengue virus serological reagents are devices" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3945», "b", some 1⟩, rules := [{ kind := .effect, who := "Dengue virus serological reagents", what := "classified as class II with special controls guideline document", refs := [⟨UsLaw.Cfr.T21.«s866.1», "e", some 4⟩], quote := "Class II (special controls). The special" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_3946 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3946»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3946», "a", some 0⟩, rules := [{ kind := .definition, who := "Dengue virus nucleic acid amplification test reagents", what := "devices for amplification and detection of dengue serotypes 1-4 RNA", quote := "Dengue virus nucleic acid amplification test" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3946», "b", some 1⟩, rules := [{ kind := .effect, who := "Dengue virus nucleic acid amplification test reagents", what := "classified as class II with special controls guideline document", refs := [⟨UsLaw.Cfr.T21.«s866.1», "e", some 4⟩], quote := "Class II (special controls). The special" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_3950 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3950»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3950», "a", some 0⟩, rules := [{ kind := .definition, who := "in vitro HIV drug resistance genotype assay", what := "device for predicting drug resistance based on nucleic acid results", quote := "The in vitro HIV drug resistance" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3950», "b", some 1⟩, rules := [{ kind := .effect, who := "in vitro HIV drug resistance genotype assay", what := "classified as class II with special controls guidance document", refs := [⟨UsLaw.Cfr.T21.«s866.1», "e", some 4⟩], quote := "Class II (special controls). The special" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_3955 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3955»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3955», "a", some 0⟩, rules := [{ kind := .definition, who := "HIV drug resistance genotyping assay using next generation sequencing technology", what := "prescription in vitro diagnostic device detecting resistance-conferring HIV mutations", quote := "The HIV drug resistance genotyping assay" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3955», "b", some 1⟩, rules := [{ kind := .effect, who := "HIV drug resistance genotyping assay using next generation sequencing technology", what := "classified as class II subject to special controls", quote := "Class II (special controls). The special" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3955», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3955», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "specify analyte, genes, indications, sample type, and population in intended use", quote := "Specify the analyte (RNA or DNA)," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3955», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "state intended use exclusions regarding diagnosis, confirmation, or donor screening", quote := "State that the device in not" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3955», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3955», "b/2/i", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed device description and procedural steps in labeling", quote := "A detailed device description, including but" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3955», "b/2/ii", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include performance characteristics from analytical studies in labeling", quote := "Performance characteristics from analytical studies and" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3955», "b/2/iii", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include list of specific detected mutations in labeling", quote := "A list of specific mutations detected." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3955», "b/2/iv", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include name and version of sequence database in labeling", quote := "The name and version of the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3955», "b/2/v", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include explanation of result interpretation and run acceptance criteria in labeling", quote := "A detailed explanation of the interpretation" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3955», "b/2/vi", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include limitation statement requiring use with clinical history and interpretation", quote := "A limitation statement that the device" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3955», "b/2/vii", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include limitation statement that non-detection does not preclude genetic mutation", quote := "A limitation statement that lack of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3955», "b/2/viii", some 13⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include limitation statement listing database mutations not detected by test", quote := "A limitation statement indicating the relevant" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3955», "b/2/ix", some 14⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include limitation statement that genomic mutation may not correlate with phenotype", quote := "A limitation statement that detection of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3955», "b/2/x", some 15⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include limitation statement that test does not detect all mutations", quote := "A limitation statement that the test" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3955», "b/2/xi", some 16⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include limitation statement listing excluded HIV types in labeling", quote := "A limitation statement listing the HIV" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3955», "b/3", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3955», "b/3/i", some 18⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include primer design and selection rationale in verification and validation", quote := "Design of primer sequences and rationale" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3955», "b/3/ii", some 19⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include computational path from raw data to result in validation", quote := "Computational path from collected raw data" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3955», "b/3/iii", some 20⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include documentation of analytical studies for all claimed genomic mutations", quote := "Detailed documentation of analytical studies including," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3955», "b/3/iv", some 21⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include precision studies for all claimed genomic mutations in validation", quote := "Precision studies that include all genomic" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3955», "b/3/v", some 22⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include documentation of multisite clinical study meeting performance benchmarks", quote := "Detailed documentation of a multisite clinical" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3955», "b/3/vi", some 23⟩, rules := [{ kind := .duty, who := "manufacturer", what := "document variant calling coverage supporting positive detection of all claimed mutations", quote := "Documentation that variant calling is performed" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3955», "b/3/vii", some 24⟩, rules := [{ kind := .duty, who := "manufacturer", what := "document limit of detection testing on minimum 100 HIV-positive samples", quote := "Detailed documentation of limit of detection" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3955», "b/3/vii/A", some 25⟩, rules := [{ kind := .duty, who := "manufacturer", what := "determine LoD with minimum 10 genotypes and meet 95 percent rate", quote := "The LoD for the device must" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3955», "b/3/vii/B", some 26⟩, rules := [{ kind := .duty, who := "manufacturer", what := "establish LoD of genetic mutations at frequency levels under 20 percent", quote := "The LoD of genetic mutations at" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3955», "b/3/viii", some 27⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include predefined bioinformatics analysis pipeline describing sequencing data analysis", quote := "A predefined HIV genotyping bioinformatics analysis" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3955», "b/3/ix", some 28⟩, rules := [{ kind := .duty, who := "manufacturer", what := "describe selection and use of standardized database in verification and validation", quote := "A clear description of the selection" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3955», "b/4", some 29⟩, rules := [{ kind := .duty, who := "applicant", what := "include verification and validation information in premarket notification submissions", refs := [⟨UsLaw.Cfr.T21.«s866.3955», "b/3/i", some 18⟩, ⟨UsLaw.Cfr.T21.«s866.3955», "b/3/ii", some 19⟩, ⟨UsLaw.Cfr.T21.«s866.3955», "b/3/iii", some 20⟩, ⟨UsLaw.Cfr.T21.«s866.3955», "b/3/iv", some 21⟩, ⟨UsLaw.Cfr.T21.«s866.3955», "b/3/v", some 22⟩, ⟨UsLaw.Cfr.T21.«s866.3955», "b/3/vi", some 23⟩, ⟨UsLaw.Cfr.T21.«s866.3955», "b/3/vii", some 24⟩, ⟨UsLaw.Cfr.T21.«s866.3955», "b/3/viii", some 27⟩, ⟨UsLaw.Cfr.T21.«s866.3955», "b/3/ix", some 28⟩], quote := "Premarket notification submissions must include the" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29] }
 
-noncomputable def c_s878_4454 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.4454»,
+noncomputable def c_s866_3956 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3956»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4454», "a", some 0⟩, rules := [{ kind := .definition, who := "non-absorbable, hemostatic gauze for temporary internal use", what := "prescription device placed temporarily for control of severely bleeding wounds", quote := "A non-absorbable, hemostatic gauze for" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4454», "b", some 1⟩, rules := [{ kind := .effect, who := "non-absorbable, hemostatic gauze for temporary internal use", what := "classified as class II subject to special controls", quote := "Class II (special controls)." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4454», "b/1", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate intended performance and required endpoints through animal testing", quote := "Animal performance testing must demonstrate" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4454», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate device achieves hemostasis in animal testing", quote := "Demonstrate that the device is" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4454», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate device is radiographically detectable in animal testing", quote := "Demonstrate that the device can" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4454», "b/1/iii", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "assess safety endpoints including vascular obstruction and adhesion formation", quote := "Assess pertinent safety endpoints including" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4454», "b/2", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate device is biocompatible", quote := "The device must be demonstrated" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4454», "b/3", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate intended performance through non-clinical testing", quote := "Non-clinical performance data must demonstrate" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4454», "b/3/i", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "perform in vitro clot assessment", quote := "In vitro clot assessment;" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4454», "b/3/ii", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "perform particulate release testing", quote := "Particulate release testing;" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4454», "b/3/iii", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "perform physical characterization", quote := "Physical characterization, including swelling percent" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4454», "b/3/iv", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "perform chemical characterization", quote := "Chemical characterization;" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4454», "b/3/v", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "perform radiopacity testing", quote := "Radiopacity testing; and" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4454», "b/3/vi", some 13⟩, rules := [{ kind := .duty, who := "manufacturer", what := "perform mechanical integrity testing", quote := "Mechanical integrity testing, including tensile" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4454», "b/4", some 14⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate sterility of the device with performance data", quote := "Performance data must demonstrate the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4454», "b/5", some 15⟩, rules := [{ kind := .duty, who := "manufacturer", what := "support shelf life demonstrating sterility, package integrity, and functionality", quote := "Performance data must support the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4454», "b/6", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4454», "b/6/i", some 17⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include instructions for use with irrigation removal instructions", quote := "Instructions for use, including an" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4454», "b/6/ii", some 18⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include maximum time device may remain within body", quote := "The maximum amount of time" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4454», "b/6/iii", some 19⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include shelf life in labeling", quote := "A shelf life;" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4454», "b/6/iv", some 20⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include contraindication for intravascular use in labeling", quote := "A contraindication for intravascular use" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4454», "b/6/v", some 21⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include warning regarding adhesion formation potential in labeling", quote := "A warning regarding the potential" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3956», "a", some 0⟩, rules := [{ kind := .definition, who := "HIV serological diagnostic and supplemental tests", what := "prescription devices qualitatively detecting HIV antigens or antibodies in human fluids/tissues", quote := "Human immunodeficiency virus (HIV) serological diagnostic" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3956», "b", some 1⟩, rules := [{ kind := .effect, who := "HIV serological diagnostic and supplemental tests", what := "classified as class II subject to special controls", refs := [⟨UsLaw.Cfr.T21.«s866.3956», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s866.3956», "b/2", some 29⟩, ⟨UsLaw.Cfr.T21.«s866.3956», "b/3", some 42⟩, ⟨UsLaw.Cfr.T21.«s866.3956», "b/4", some 45⟩, ⟨UsLaw.Cfr.T21.«s866.3956», "b/5", some 49⟩], quote := "Class II (special controls)." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3956», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3956», "b/1/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3956», "b/1/i/A", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include intended use stating not for donor screening", refs := [⟨UsLaw.Cfr.T21.«s866.3956», "b/1", some 2⟩], quote := "An intended use that states that" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3956», "b/1/i/B", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed explanation of operational principles and assay procedures", refs := [⟨UsLaw.Cfr.T21.«s866.3956», "b/1", some 2⟩], quote := "detailed explanation of the principles of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3956», "b/1/i/C", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include explanation of result interpretation and recommended actions", refs := [⟨UsLaw.Cfr.T21.«s866.3956», "b/1", some 2⟩], quote := "detailed explanation of the interpretation of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3956», "b/1/i/D", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "update labeling limitations reflecting clinical practice, disease presentation, and management", refs := [⟨UsLaw.Cfr.T21.«s866.3956», "b/1", some 2⟩], quote := "Limitations, which must be updated to" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3956», "b/1/i/D/1", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include cleared matrices and inaccurate result warning for uncleared types", refs := [⟨UsLaw.Cfr.T21.«s866.3956», "b/1", some 2⟩], quote := "The matrices with which the device" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3956», "b/1/i/D/2", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "state test not for monitoring individuals undergoing HIV treatment", refs := [⟨UsLaw.Cfr.T21.«s866.3956», "b/1", some 2⟩], quote := "The test is not intended to" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3956», "b/1/i/D/3", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "state reactive specimens should be investigated following current guidelines", refs := [⟨UsLaw.Cfr.T21.«s866.3956», "b/1", some 2⟩], quote := "A specimen with a reactive result" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3956», "b/1/i/D/4", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "state all results should be interpreted with clinical presentation/history/labs", refs := [⟨UsLaw.Cfr.T21.«s866.3956», "b/1", some 2⟩], quote := "All test results should be interpreted" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3956», "b/1/i/D/5", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "state nonreactive result does not exclude exposure or infection", refs := [⟨UsLaw.Cfr.T21.«s866.3956», "b/1", some 2⟩], quote := "A test result that is nonreactive" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3956», "b/1/ii", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3956», "b/1/ii/A", some 14⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed device description, methodology, and technology-appropriate information", refs := [⟨UsLaw.Cfr.T21.«s866.3956», "b/1", some 2⟩], quote := "Detailed device description, including the device" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3956», "b/1/ii/B", some 15⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include quantitation standards design, traceability, and perform lot-transition testing", cond := ["device includes assay calibrators"], refs := [⟨UsLaw.Cfr.T21.«s866.3956», "b/1", some 2⟩], quote := "For devices with assay calibrators, the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3956», "b/1/ii/C", some 16⟩, rules := [{ kind := .duty, who := "manufacturer", what := "document analytical performance studies using clinically relevant circulating US genotypes", refs := [⟨UsLaw.Cfr.T21.«s866.3956», "b/1", some 2⟩], quote := "Detailed documentation of analytical performance studies" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3956», "b/1/ii/D", some 17⟩, rules := [{ kind := .duty, who := "manufacturer", what := "conduct multisite reproducibility study testing three independent production lots", refs := [⟨UsLaw.Cfr.T21.«s866.3956», "b/1", some 2⟩], quote := "Multisite reproducibility study that includes the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3956», "b/1/ii/E", some 18⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate analytical sensitivity and specificity meeting or exceeding cleared/approved comparators", refs := [⟨UsLaw.Cfr.T21.«s866.3956», "b/1", some 2⟩], quote := "Analytical sensitivity of the test must" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3956», "b/1/ii/F", some 19⟩, rules := [{ kind := .duty, who := "manufacturer", what := "document multisite clinical study performance relative to cleared or approved comparator", refs := [⟨UsLaw.Cfr.T21.«s866.3956», "b/1", some 2⟩], quote := "Detailed documentation of performance from a" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3956», "b/1/ii/F/1", some 20⟩, rules := [{ kind := .duty, who := "manufacturer", what := "achieve clinical sensitivity 95 percent confidence interval lower bound >= 99%", amt := "99%", refs := [⟨UsLaw.Cfr.T21.«s866.3956», "b/1", some 2⟩], quote := "Clinical sensitivity of the test must" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3956», "b/1/ii/F/2", some 21⟩, rules := [{ kind := .duty, who := "manufacturer", what := "achieve clinical specificity 95 percent confidence interval lower bound >= 99%", amt := "99%", refs := [⟨UsLaw.Cfr.T21.«s866.3956», "b/1", some 2⟩], quote := "Clinical specificity of the test must" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3956», "b/1/ii/G", some 22⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide strategies detecting new emerging strains, types, subtypes, and mutations", refs := [⟨UsLaw.Cfr.T21.«s866.3956», "b/1", some 2⟩], quote := "Strategies for detection of new strains," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3956», "b/1/ii/H", some 23⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide risk analysis and management strategies impacting test performance", refs := [⟨UsLaw.Cfr.T21.«s866.3956», "b/1", some 2⟩], quote := "Risk analysis and management strategies, such" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3956», "b/1/ii/I", some 24⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide final lot release criteria demonstrating performance at specification extremes", refs := [⟨UsLaw.Cfr.T21.«s866.3956», "b/1", some 2⟩], quote := "Final release criteria to be used" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3956», "b/1/ii/J", some 25⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide all stability protocols including acceptance criteria", refs := [⟨UsLaw.Cfr.T21.«s866.3956», "b/1", some 2⟩], quote := "All stability protocols, including acceptance criteria." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3956», "b/1/ii/K", some 26⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide acceptable procedures for evaluating complaints determining medical device reporting", refs := [⟨UsLaw.Cfr.T21.«s866.3956», "b/1", some 2⟩], quote := "Appropriate and acceptable procedure(s) for evaluating" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3956», "b/1/ii/L", some 27⟩, rules := [{ kind := .duty, who := "applicant", what := "include paragraph (b)(1)(ii)(A) through (K) information in premarket notification", refs := [⟨UsLaw.Cfr.T21.«s866.3956», "b/1/ii/A", some 14⟩, ⟨UsLaw.Cfr.T21.«s866.3956», "b/1/ii/B", some 15⟩, ⟨UsLaw.Cfr.T21.«s866.3956», "b/1/ii/C", some 16⟩, ⟨UsLaw.Cfr.T21.«s866.3956», "b/1/ii/D", some 17⟩, ⟨UsLaw.Cfr.T21.«s866.3956», "b/1/ii/E", some 18⟩, ⟨UsLaw.Cfr.T21.«s866.3956», "b/1/ii/F", some 19⟩, ⟨UsLaw.Cfr.T21.«s866.3956», "b/1/ii/G", some 22⟩, ⟨UsLaw.Cfr.T21.«s866.3956», "b/1/ii/H", some 23⟩, ⟨UsLaw.Cfr.T21.«s866.3956», "b/1/ii/I", some 24⟩, ⟨UsLaw.Cfr.T21.«s866.3956», "b/1/ii/J", some 25⟩, ⟨UsLaw.Cfr.T21.«s866.3956», "b/1/ii/K", some 26⟩], quote := "Premarket notification submissions must include the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3956», "b/1/iii", some 28⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit annual log of all complaints for 5 years following clearance", when := "annually for 5 years", quote := "Manufacturers must submit a log of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3956», "b/2", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3956», "b/2/i", some 30⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include statement that test is intended for PoC use", cond := ["test is intended for PoC use"], refs := [⟨UsLaw.Cfr.T21.«s866.3956», "b/2", some 29⟩], quote := "The PoC labeling must include a" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3956», "b/2/ii", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3956», "b/2/ii/A", some 32⟩, rules := [{ kind := .duty, who := "manufacturer", what := "state test is for laboratories with adequate quality assurance programs", cond := ["test is intended for PoC use"], refs := [⟨UsLaw.Cfr.T21.«s866.3956», "b/2", some 29⟩], quote := "That the test is for distribution" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3956», "b/2/ii/B", some 33⟩, rules := [{ kind := .duty, who := "manufacturer", what := "state test is for use only by clinical laboratory agents", cond := ["test is intended for PoC use"], refs := [⟨UsLaw.Cfr.T21.«s866.3956», "b/2", some 29⟩], quote := "That the test is for use" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3956», "b/2/ii/C", some 34⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include instructions for providing Subject Information Notice and test result information", cond := ["test is intended for PoC use"], refs := [⟨UsLaw.Cfr.T21.«s866.3956», "b/2", some 29⟩], quote := "Instructions for individuals to receive the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3956», "b/2/iii", some 35⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include instructions to follow current guidelines for informing individuals of results", cond := ["test is intended for PoC use"], refs := [⟨UsLaw.Cfr.T21.«s866.3956», "b/2", some 29⟩], quote := "PoC labeling must include instructions to" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3956», "b/2/iv", some 36⟩, rules := [{ kind := .duty, who := "manufacturer", what := "state reactive results are preliminary and should be confirmed per guidelines", cond := ["test is intended for PoC use"], refs := [⟨UsLaw.Cfr.T21.«s866.3956», "b/2", some 29⟩], quote := "The instructions in the labeling must" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3956», "b/2/v", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3956», "b/2/v/A", some 38⟩, rules := [{ kind := .duty, who := "manufacturer", what := "document multisite clinical study performance at appropriate PoC sites", cond := ["test is intended for PoC use"], refs := [⟨UsLaw.Cfr.T21.«s866.3956», "b/2", some 29⟩], quote := "Detailed documentation of performance from a" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3956», "b/2/v/A/1", some 39⟩, rules := [{ kind := .duty, who := "manufacturer", what := "achieve PoC clinical sensitivity 95% confidence interval lower bound >= 98%", cond := ["test is intended for PoC use"], amt := "98%", refs := [⟨UsLaw.Cfr.T21.«s866.3956», "b/2", some 29⟩], quote := "Clinical sensitivity of the test must" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3956», "b/2/v/A/2", some 40⟩, rules := [{ kind := .duty, who := "manufacturer", what := "achieve PoC clinical specificity 95% confidence interval lower bound >= 98%", cond := ["test is intended for PoC use"], amt := "98%", refs := [⟨UsLaw.Cfr.T21.«s866.3956», "b/2", some 29⟩], quote := "Clinical specificity of the test must" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3956», "b/2/v/B", some 41⟩, rules := [{ kind := .duty, who := "applicant", what := "include paragraph (b)(2)(v)(A) information in premarket notification submissions", cond := ["test is intended for PoC use"], refs := [⟨UsLaw.Cfr.T21.«s866.3956», "b/2/v/A", some 38⟩], quote := "Premarket notification submissions must include the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3956», "b/3", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3956», "b/3/i", some 43⟩, rules := [{ kind := .duty, who := "manufacturer", what := "state test is intended to confirm HIV antibodies/antigens in repeatedly reactives", cond := ["intended for supplemental and initial diagnosis"], refs := [⟨UsLaw.Cfr.T21.«s866.3956», "b/3", some 42⟩], quote := "The labeling must include a statement" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3956», "b/3/ii", some 44⟩, rules := [{ kind := .duty, who := "applicant", what := "include clinical study with initial/repeated reactives negative/indeterminate on confirmatory test", cond := ["intended for supplemental and initial diagnosis"], refs := [⟨UsLaw.Cfr.T21.«s866.3956», "b/3", some 42⟩], quote := "Device validation and verification for supplemental" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3956», "b/4", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3956», "b/4/i", some 46⟩, rules := [{ kind := .duty, who := "manufacturer", what := "state test is intended to confirm HIV antibodies/antigens in repeatedly reactives", cond := ["test is intended solely as supplemental"], refs := [⟨UsLaw.Cfr.T21.«s866.3956», "b/4", some 45⟩], quote := "The labeling must include a statement" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3956», "b/4/ii", some 47⟩, rules := [{ kind := .duty, who := "manufacturer", what := "state test is not for initial diagnosis or first-line test", cond := ["test is intended solely as supplemental"], refs := [⟨UsLaw.Cfr.T21.«s866.3956», "b/4", some 45⟩], quote := "The labeling must clearly state that" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3956», "b/4/iii", some 48⟩, rules := [{ kind := .duty, who := "applicant", what := "include clinical study with initial/repeated reactives negative/indeterminate on confirmatory test", cond := ["test is intended solely as supplemental"], refs := [⟨UsLaw.Cfr.T21.«s866.3956», "b/4", some 45⟩], quote := "Device validation and verification must include" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3956», "b/5", some 49⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3956», "b/5/i", some 50⟩, rules := [{ kind := .duty, who := "manufacturer", what := "state test is intended for confirmation and differentiation of HIV types", cond := ["test differentiates different HIV types"], refs := [⟨UsLaw.Cfr.T21.«s866.3956», "b/5", some 49⟩], quote := "The labeling must include the statement" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3956», "b/5/ii", some 51⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include instructions for interpreting results including un-typeable and co-infections", cond := ["test differentiates different HIV types"], refs := [⟨UsLaw.Cfr.T21.«s866.3956», "b/5", some 49⟩], quote := "The results interpretation in the labeling" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3956», "b/5/iii", some 52⟩, rules := [{ kind := .duty, who := "applicant", what := "evaluate analytical and clinical sensitivity/specificity for each differentiated type/strain/subtype", cond := ["test differentiates different HIV types"], refs := [⟨UsLaw.Cfr.T21.«s866.3956», "b/5", some 49⟩], quote := "Device validation and verification must include" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52] }
 
-noncomputable def c_s878_4456 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.4456»,
+noncomputable def c_s866_3957 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3957»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4456», "a", some 0⟩, rules := [{ kind := .definition, who := "hemostatic device for intraluminal gastrointestinal use", what := "prescription device applied endoscopically to gastrointestinal tract producing hemostasis physically", quote := "A hemostatic device for intraluminal" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4456», "b", some 1⟩, rules := [{ kind := .effect, who := "hemostatic device for intraluminal gastrointestinal use", what := "classified as class II subject to special controls", quote := "Class II (special controls)." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4456», "b/1", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate device is biocompatible", quote := "The device must be demonstrated" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4456», "b/2", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "support sterility and pyrogenicity with performance data", quote := "Performance data must support the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4456», "b/3", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "support shelf life demonstrating sterility, integrity, and functionality", quote := "Performance data must support the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4456», "b/4", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "evaluate delivery, hemostasis, and safety endpoints in vivo", quote := "In vivo performance testing must" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4456», "b/4/i", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "evaluate ability to deliver hemostatic material to bleeding site", quote := "The ability to deliver the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4456», "b/4/ii", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "evaluate ability to achieve hemostasis in clinically relevant model", quote := "The ability to achieve hemostasis" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4456», "b/4/iii", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "evaluate safety endpoints including thromboembolic events and toxicity", quote := "Safety endpoints, including thromboembolic events," }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4456», "b/5", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4456», "b/5/i", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "characterize materials of all components demonstrating device meets specifications", quote := "Materials characterization of all components" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4456», "b/5/ii", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate mechanical integrity and delivery system functionality through testing", quote := "Performance testing must demonstrate the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4456», "b/6", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4456», "b/6/i", some 13⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include information identifying and explaining device use in labeling", quote := "Information identifying and explaining how" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4456», "b/6/ii", some 14⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include shelf life in labeling", quote := "A shelf life." }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3957», "a", some 0⟩, rules := [{ kind := .definition, who := "HIV nucleic acid diagnostic and supplemental tests", what := "prescription devices qualitatively detecting HIV nucleic acid in human fluids/tissues", quote := "Human immunodeficiency virus (HIV) nucleic acid" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3957», "b", some 1⟩, rules := [{ kind := .effect, who := "HIV NAT diagnostic and supplemental tests", what := "classified as class II subject to special controls", refs := [⟨UsLaw.Cfr.T21.«s866.3957», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s866.3957», "b/2", some 29⟩, ⟨UsLaw.Cfr.T21.«s866.3957», "b/3", some 42⟩, ⟨UsLaw.Cfr.T21.«s866.3957», "b/4", some 45⟩, ⟨UsLaw.Cfr.T21.«s866.3957», "b/5", some 49⟩], quote := "Class II (special controls)." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3957», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3957», "b/1/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3957», "b/1/i/A", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include intended use stating not for donor screening", refs := [⟨UsLaw.Cfr.T21.«s866.3957», "b/1", some 2⟩], quote := "An intended use that states that" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3957», "b/1/i/B", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed explanation of operational principles and assay procedures", refs := [⟨UsLaw.Cfr.T21.«s866.3957», "b/1", some 2⟩], quote := "detailed explanation of the principles of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3957», "b/1/i/C", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include explanation of result interpretation and recommended actions", refs := [⟨UsLaw.Cfr.T21.«s866.3957», "b/1", some 2⟩], quote := "detailed explanation of the interpretation of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3957», "b/1/i/D", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "update labeling limitations reflecting clinical practice, disease presentation, and management", refs := [⟨UsLaw.Cfr.T21.«s866.3957», "b/1", some 2⟩], quote := "Limitations, which must be updated to" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3957», "b/1/i/D/1", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include cleared matrices and inaccurate result warning for uncleared types", refs := [⟨UsLaw.Cfr.T21.«s866.3957», "b/1", some 2⟩], quote := "The matrices with which the device" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3957», "b/1/i/D/2", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "state test not for monitoring individuals undergoing HIV treatment", refs := [⟨UsLaw.Cfr.T21.«s866.3957», "b/1", some 2⟩], quote := "The test is not intended to" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3957», "b/1/i/D/3", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "state reactive specimens should be investigated following current guidelines", refs := [⟨UsLaw.Cfr.T21.«s866.3957», "b/1", some 2⟩], quote := "A specimen with a reactive result" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3957», "b/1/i/D/4", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "state all results should be interpreted with clinical presentation/history/labs", refs := [⟨UsLaw.Cfr.T21.«s866.3957», "b/1", some 2⟩], quote := "All test results should be interpreted" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3957», "b/1/i/D/5", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "state nonreactive result does not exclude exposure or infection", refs := [⟨UsLaw.Cfr.T21.«s866.3957», "b/1", some 2⟩], quote := "A test result that is nonreactive" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3957», "b/1/ii", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3957», "b/1/ii/A", some 14⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed device description, methodology, and primer/probe designs", refs := [⟨UsLaw.Cfr.T21.«s866.3957», "b/1", some 2⟩], quote := "Detailed device description, including the device" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3957», "b/1/ii/B", some 15⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include quantitation standards design, traceability, and perform lot-transition testing", cond := ["device includes assay calibrators"], refs := [⟨UsLaw.Cfr.T21.«s866.3957», "b/1", some 2⟩], quote := "For devices with assay calibrators, the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3957», "b/1/ii/C", some 16⟩, rules := [{ kind := .duty, who := "manufacturer", what := "document analytical performance studies evaluating US genotypes and isolation/purification procedures", refs := [⟨UsLaw.Cfr.T21.«s866.3957», "b/1", some 2⟩], quote := "Detailed documentation of analytical performance studies" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3957», "b/1/ii/D", some 17⟩, rules := [{ kind := .duty, who := "manufacturer", what := "conduct multisite reproducibility study testing three independent production lots", refs := [⟨UsLaw.Cfr.T21.«s866.3957», "b/1", some 2⟩], quote := "Multisite reproducibility study that includes the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3957», "b/1/ii/E", some 18⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate analytical sensitivity and specificity meeting or exceeding cleared/approved comparators", refs := [⟨UsLaw.Cfr.T21.«s866.3957», "b/1", some 2⟩], quote := "Analytical sensitivity of the test must" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3957», "b/1/ii/F", some 19⟩, rules := [{ kind := .duty, who := "manufacturer", what := "document multisite clinical study performance relative to cleared or approved comparator", refs := [⟨UsLaw.Cfr.T21.«s866.3957», "b/1", some 2⟩], quote := "Detailed documentation of performance from a" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3957», "b/1/ii/F/1", some 20⟩, rules := [{ kind := .duty, who := "manufacturer", what := "achieve clinical sensitivity 95 percent confidence interval lower bound >= 99%", amt := "99%", refs := [⟨UsLaw.Cfr.T21.«s866.3957», "b/1", some 2⟩], quote := "Clinical sensitivity of the test must" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3957», "b/1/ii/F/2", some 21⟩, rules := [{ kind := .duty, who := "manufacturer", what := "achieve clinical specificity 95 percent confidence interval lower bound >= 99%", amt := "99%", refs := [⟨UsLaw.Cfr.T21.«s866.3957», "b/1", some 2⟩], quote := "Clinical specificity of the test must" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3957», "b/1/ii/G", some 22⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide strategies detecting new emerging strains, types, subtypes, and mutations", refs := [⟨UsLaw.Cfr.T21.«s866.3957», "b/1", some 2⟩], quote := "Strategies for detection of new strains," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3957», "b/1/ii/H", some 23⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide risk analysis and management strategies impacting test performance", refs := [⟨UsLaw.Cfr.T21.«s866.3957», "b/1", some 2⟩], quote := "Risk analysis and management strategies, such" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3957», "b/1/ii/I", some 24⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide final lot release criteria demonstrating performance at specification extremes", refs := [⟨UsLaw.Cfr.T21.«s866.3957», "b/1", some 2⟩], quote := "Final release criteria to be used" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3957», "b/1/ii/J", some 25⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide all stability protocols including acceptance criteria", refs := [⟨UsLaw.Cfr.T21.«s866.3957», "b/1", some 2⟩], quote := "All stability protocols, including acceptance criteria." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3957», "b/1/ii/K", some 26⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide acceptable procedures for evaluating complaints determining medical device reporting", refs := [⟨UsLaw.Cfr.T21.«s866.3957», "b/1", some 2⟩], quote := "Appropriate and acceptable procedure(s) for evaluating" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3957», "b/1/ii/L", some 27⟩, rules := [{ kind := .duty, who := "applicant", what := "include paragraph (b)(1)(ii)(A) through (K) information in premarket notification", refs := [⟨UsLaw.Cfr.T21.«s866.3957», "b/1/ii/A", some 14⟩, ⟨UsLaw.Cfr.T21.«s866.3957», "b/1/ii/B", some 15⟩, ⟨UsLaw.Cfr.T21.«s866.3957», "b/1/ii/C", some 16⟩, ⟨UsLaw.Cfr.T21.«s866.3957», "b/1/ii/D", some 17⟩, ⟨UsLaw.Cfr.T21.«s866.3957», "b/1/ii/E", some 18⟩, ⟨UsLaw.Cfr.T21.«s866.3957», "b/1/ii/F", some 19⟩, ⟨UsLaw.Cfr.T21.«s866.3957», "b/1/ii/G", some 22⟩, ⟨UsLaw.Cfr.T21.«s866.3957», "b/1/ii/H", some 23⟩, ⟨UsLaw.Cfr.T21.«s866.3957», "b/1/ii/I", some 24⟩, ⟨UsLaw.Cfr.T21.«s866.3957», "b/1/ii/J", some 25⟩, ⟨UsLaw.Cfr.T21.«s866.3957», "b/1/ii/K", some 26⟩], quote := "Premarket notification submissions must include the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3957», "b/1/iii", some 28⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit annual log of all complaints for 5 years following clearance", when := "annually for 5 years", quote := "Manufacturers must submit a log of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3957», "b/2", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3957», "b/2/i", some 30⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include statement that test is intended for PoC use", cond := ["test is intended for PoC use"], refs := [⟨UsLaw.Cfr.T21.«s866.3957», "b/2", some 29⟩], quote := "The PoC labeling must include a" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3957», "b/2/ii", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3957», "b/2/ii/A", some 32⟩, rules := [{ kind := .duty, who := "manufacturer", what := "state test is for laboratories with adequate quality assurance programs", cond := ["test is intended for PoC use"], refs := [⟨UsLaw.Cfr.T21.«s866.3957», "b/2", some 29⟩], quote := "That the test is for distribution" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3957», "b/2/ii/B", some 33⟩, rules := [{ kind := .duty, who := "manufacturer", what := "state test is for use only by clinical laboratory agents", cond := ["test is intended for PoC use"], refs := [⟨UsLaw.Cfr.T21.«s866.3957», "b/2", some 29⟩], quote := "That the test is for use" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3957», "b/2/ii/C", some 34⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include instructions for providing Subject Information Notice and test result information", cond := ["test is intended for PoC use"], refs := [⟨UsLaw.Cfr.T21.«s866.3957», "b/2", some 29⟩], quote := "Instructions for individuals to receive the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3957», "b/2/iii", some 35⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include instructions to follow current guidelines for informing individuals of results", cond := ["test is intended for PoC use"], refs := [⟨UsLaw.Cfr.T21.«s866.3957», "b/2", some 29⟩], quote := "PoC labeling must include instructions to" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3957», "b/2/iv", some 36⟩, rules := [{ kind := .duty, who := "manufacturer", what := "state reactive results are preliminary and should be confirmed per guidelines", cond := ["test is intended for PoC use"], refs := [⟨UsLaw.Cfr.T21.«s866.3957», "b/2", some 29⟩], quote := "The instructions in the labeling must" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3957», "b/2/v", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3957», "b/2/v/A", some 38⟩, rules := [{ kind := .duty, who := "manufacturer", what := "document multisite clinical study performance at appropriate PoC sites", cond := ["test is intended for PoC use"], refs := [⟨UsLaw.Cfr.T21.«s866.3957», "b/2", some 29⟩], quote := "Detailed documentation from a well-conducted" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3957», "b/2/v/A/1", some 39⟩, rules := [{ kind := .duty, who := "manufacturer", what := "achieve PoC clinical sensitivity 95% confidence interval lower bound >= 98%", cond := ["test is intended for PoC use"], amt := "98%", refs := [⟨UsLaw.Cfr.T21.«s866.3957», "b/2", some 29⟩], quote := "Clinical sensitivity of the test must" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3957», "b/2/v/A/2", some 40⟩, rules := [{ kind := .duty, who := "manufacturer", what := "achieve PoC clinical specificity 95% confidence interval lower bound >= 98%", cond := ["test is intended for PoC use"], amt := "98%", refs := [⟨UsLaw.Cfr.T21.«s866.3957», "b/2", some 29⟩], quote := "Clinical specificity of the test must" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3957», "b/2/v/B", some 41⟩, rules := [{ kind := .duty, who := "applicant", what := "include paragraph (b)(2)(v)(A) information in premarket notification submissions", cond := ["test is intended for PoC use"], refs := [⟨UsLaw.Cfr.T21.«s866.3957», "b/2/v/A", some 38⟩], quote := "Premarket notification submissions must include the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3957», "b/3", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3957», "b/3/i", some 43⟩, rules := [{ kind := .duty, who := "manufacturer", what := "state test is intended to confirm HIV viral nucleic acid in repeatedly reactives", cond := ["intended for supplemental and initial diagnosis"], refs := [⟨UsLaw.Cfr.T21.«s866.3957», "b/3", some 42⟩], quote := "The labeling must include a statement" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3957», "b/3/ii", some 44⟩, rules := [{ kind := .duty, who := "applicant", what := "include clinical study with initial/repeated reactives negative/indeterminate on confirmatory test", cond := ["intended for supplemental and initial diagnosis"], refs := [⟨UsLaw.Cfr.T21.«s866.3957», "b/3", some 42⟩], quote := "Device validation and verification for supplemental" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3957», "b/4", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3957», "b/4/i", some 46⟩, rules := [{ kind := .duty, who := "manufacturer", what := "state test is intended to confirm HIV viral nucleic acid in repeatedly reactives", cond := ["test is intended solely as supplemental"], refs := [⟨UsLaw.Cfr.T21.«s866.3957», "b/4", some 45⟩], quote := "The labeling must include a statement" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3957», "b/4/ii", some 47⟩, rules := [{ kind := .duty, who := "manufacturer", what := "state test is not for initial diagnosis or first-line test", cond := ["test is intended solely as supplemental"], refs := [⟨UsLaw.Cfr.T21.«s866.3957», "b/4", some 45⟩], quote := "The labeling must clearly state that" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3957», "b/4/iii", some 48⟩, rules := [{ kind := .duty, who := "applicant", what := "include clinical study with initial/repeated reactives negative/indeterminate on confirmatory test", cond := ["test is intended solely as supplemental"], refs := [⟨UsLaw.Cfr.T21.«s866.3957», "b/4", some 45⟩], quote := "Device validation and verification must include" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3957», "b/5", some 49⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3957», "b/5/i", some 50⟩, rules := [{ kind := .duty, who := "manufacturer", what := "state test is intended for confirmation and differentiation of HIV types", cond := ["test differentiates different HIV types"], refs := [⟨UsLaw.Cfr.T21.«s866.3957», "b/5", some 49⟩], quote := "The labeling must include the statement" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3957», "b/5/ii", some 51⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include instructions for interpreting results including un-typeable and co-infections", cond := ["test differentiates different HIV types"], refs := [⟨UsLaw.Cfr.T21.«s866.3957», "b/5", some 49⟩], quote := "The results interpretation in the labeling" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3957», "b/5/iii", some 52⟩, rules := [{ kind := .duty, who := "applicant", what := "evaluate analytical and clinical sensitivity/specificity for each differentiated type/strain/subtype", cond := ["test differentiates different HIV types"], refs := [⟨UsLaw.Cfr.T21.«s866.3957», "b/5", some 49⟩], quote := "Device validation and verification must include" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52] }
 
-noncomputable def c_s878_4460 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.4460»,
+noncomputable def c_s866_3958 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3958»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4460», "a", some 0⟩, rules := [{ kind := .definition, who := "non-powdered surgeon's glove", what := "device worn on hands of personnel protecting surgical wound", quote := "A non-powdered surgeon's glove is" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4460», "b", some 1⟩, rules := [{ kind := .effect, who := "non-powdered surgeon's glove", what := "classified as class I general controls", quote := "Class I (general controls)." }] }],
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3958», "a", some 0⟩, rules := [{ kind := .definition, who := "HIV viral load monitoring test", what := "in vitro diagnostic prescription device quantitating HIV RNA", quote := "A human immunodeficiency virus (HIV) viral load" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3958», "b", some 1⟩, rules := [{ kind := .effect, who := "HIV viral load monitoring test", what := "classified as class II with special controls", refs := [⟨UsLaw.Cfr.T21.«s866.3958», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s866.3958», "b/2", some 10⟩], quote := "Class II (special controls)." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3958», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3958», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include non-aid-in-diagnosis and non-donor-screening intended use in device labeling", refs := [⟨UsLaw.Cfr.T21.«s866.3958», "b/1", some 2⟩], quote := "An intended use that states that" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3958», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed explanation of principles and procedures in device labeling", refs := [⟨UsLaw.Cfr.T21.«s866.3958», "b/1", some 2⟩], quote := "A detailed explanation of the principles" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3958», "b/1/iii", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed explanation of results interpretation in device labeling", refs := [⟨UsLaw.Cfr.T21.«s866.3958», "b/1", some 2⟩], quote := "A detailed explanation of the interpretation" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3958», "b/1/iv", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include updated limitations reflecting clinical practice and patient management", refs := [⟨UsLaw.Cfr.T21.«s866.3958», "b/1", some 2⟩], quote := "Limitations, which must be updated" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3958», "b/1/iv/A", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include statement indicating cleared matrices and sample types", refs := [⟨UsLaw.Cfr.T21.«s866.3958», "b/1/iv", some 6⟩], quote := "The matrices and sample types with" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3958», "b/1/iv/B", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include statement indicating mutations in conserved regions impact", refs := [⟨UsLaw.Cfr.T21.«s866.3958», "b/1/iv", some 6⟩], quote := "Mutations in highly conserved regions may" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3958», "b/1/iv/C", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include statement indicating interpretation with clinical presentation and history", refs := [⟨UsLaw.Cfr.T21.«s866.3958», "b/1/iv", some 6⟩], quote := "All test results should be interpreted" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3958», "b/2", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3958», "b/2/i", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed device description and methodology in verification/validation", refs := [⟨UsLaw.Cfr.T21.«s866.3958», "b/2", some 10⟩], quote := "Detailed device description, including the device" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3958», "b/2/ii", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include quantitation standards design, traceability, and post-release testing", cond := ["device includes assay calibrators"], refs := [⟨UsLaw.Cfr.T21.«s866.3958», "b/2", some 10⟩], quote := "For devices with assay calibrators, the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3958», "b/2/iii", some 13⟩, rules := [{ kind := .duty, who := "manufacturer", what := "document analytical performance studies using clinically relevant US genotypes", refs := [⟨UsLaw.Cfr.T21.«s866.3958», "b/2", some 10⟩], quote := "Detailed documentation of analytical performance studies" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3958», "b/2/iv", some 14⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include multisite reproducibility study testing three independent production lots", refs := [⟨UsLaw.Cfr.T21.«s866.3958», "b/2", some 10⟩], quote := "Multisite reproducibility study that includes the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3958», "b/2/v", some 15⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate acceptable analytical sensitivity and specificity performance", refs := [⟨UsLaw.Cfr.T21.«s866.3958», "b/2", some 10⟩], quote := "Analytical sensitivity of the device must" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3958», "b/2/vi", some 16⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include performance documentation from multisite clinical or method comparison study", refs := [⟨UsLaw.Cfr.T21.«s866.3958», "b/2", some 10⟩], quote := "Detailed documentation of performance from a" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3958», "b/2/vi/A", some 17⟩, rules := [{ kind := .duty, who := "manufacturer", what := "use monitoring specimens and compare results to clinical status", cond := ["evaluated in multisite clinical study"], refs := [⟨UsLaw.Cfr.T21.«s866.3958», "b/2/vi", some 16⟩], quote := "For devices evaluated in a multisite" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3958», "b/2/vi/B", some 18⟩, rules := [{ kind := .duty, who := "manufacturer", what := "compare performance to cleared/approved comparator across measuring range", cond := ["evaluated in multisite method comparison"], refs := [⟨UsLaw.Cfr.T21.«s866.3958», "b/2/vi", some 16⟩], quote := "For tests evaluated in a multisite" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3958», "b/2/vi/B/1", some 19⟩, rules := [{ kind := .duty, who := "manufacturer", what := "achieve agreement r2 greater than or equal to 0.95", cond := ["evaluated in multisite method comparison"], refs := [⟨UsLaw.Cfr.T21.«s866.3958», "b/2/vi/B", some 18⟩], quote := "Agreement between the two tests across" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3958», "b/2/vi/B/2", some 20⟩, rules := [{ kind := .duty, who := "manufacturer", what := "maintain bias less than or equal to 0.5 log copies/mL", cond := ["evaluated in multisite method comparison"], refs := [⟨UsLaw.Cfr.T21.«s866.3958», "b/2/vi/B", some 18⟩], quote := "The bias between the test and" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3958», "b/2/vii", some 21⟩, rules := [{ kind := .duty, who := "manufacturer", what := "document single-site analytical method comparison study meeting specified criteria", cond := ["multisite clinical study performed"], refs := [⟨UsLaw.Cfr.T21.«s866.3958», "b/2/vi", some 16⟩, ⟨UsLaw.Cfr.T21.«s866.3958», "b/2/vi/B/1", some 19⟩, ⟨UsLaw.Cfr.T21.«s866.3958», "b/2/vi/B/2", some 20⟩], quote := "Detailed documentation of a single-site analytical" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3958», "b/2/viii", some 22⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include strategies for detection of newly emerging strains and mutations", refs := [⟨UsLaw.Cfr.T21.«s866.3958», "b/2", some 10⟩], quote := "Strategies for detection of new strains," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3958», "b/2/ix", some 23⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include risk analysis and management strategies impacting test performance", refs := [⟨UsLaw.Cfr.T21.«s866.3958», "b/2", some 10⟩], quote := "Risk analysis and management strategies, such" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3958», "b/2/x", some 24⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include final release criteria and justification for manufactured device lots", refs := [⟨UsLaw.Cfr.T21.«s866.3958», "b/2", some 10⟩], quote := "Final release criteria to be used" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3958», "b/2/xi", some 25⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include all stability protocols and acceptance criteria", refs := [⟨UsLaw.Cfr.T21.«s866.3958», "b/2", some 10⟩], quote := "All stability protocols, including acceptance criteria." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3958», "b/2/xii", some 26⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include acceptable procedures addressing complaints determining medical device report submissions", refs := [⟨UsLaw.Cfr.T21.«s866.3958», "b/2", some 10⟩], quote := "Appropriate and acceptable procedure(s) for addressing" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3958», "b/2/xiii", some 27⟩, rules := [{ kind := .duty, who := "submitter", what := "include information in paragraphs (b)(2)(i) through (xii) in premarket submission", refs := [⟨UsLaw.Cfr.T21.«s866.3958», "b/2/i", some 11⟩, ⟨UsLaw.Cfr.T21.«s866.3958», "b/2/ii", some 12⟩, ⟨UsLaw.Cfr.T21.«s866.3958», "b/2/iii", some 13⟩, ⟨UsLaw.Cfr.T21.«s866.3958», "b/2/iv", some 14⟩, ⟨UsLaw.Cfr.T21.«s866.3958», "b/2/v", some 15⟩, ⟨UsLaw.Cfr.T21.«s866.3958», "b/2/vi", some 16⟩, ⟨UsLaw.Cfr.T21.«s866.3958», "b/2/vii", some 21⟩, ⟨UsLaw.Cfr.T21.«s866.3958», "b/2/viii", some 22⟩, ⟨UsLaw.Cfr.T21.«s866.3958», "b/2/ix", some 23⟩, ⟨UsLaw.Cfr.T21.«s866.3958», "b/2/x", some 24⟩, ⟨UsLaw.Cfr.T21.«s866.3958», "b/2/xi", some 25⟩, ⟨UsLaw.Cfr.T21.«s866.3958», "b/2/xii", some 26⟩], quote := "Premarket notification submissions must include the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
+
+noncomputable def c_s866_3960 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3960»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3960», "a", some 0⟩, rules := [{ kind := .definition, who := "nucleic acid-based microbial pathogen device", what := "qualitative in vitro device detecting microbial nucleic acid from whole blood", quote := "A nucleic acid-based device for the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3960», "b", some 1⟩, rules := [{ kind := .effect, who := "nucleic acid-based microbial pathogen device", what := "classified as class II with special controls", refs := [⟨UsLaw.Cfr.T21.«s866.3960», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s866.3960», "b/2", some 3⟩, ⟨UsLaw.Cfr.T21.«s866.3960», "b/3", some 4⟩, ⟨UsLaw.Cfr.T21.«s866.3960», "b/4", some 5⟩, ⟨UsLaw.Cfr.T21.«s866.3960», "b/5", some 6⟩, ⟨UsLaw.Cfr.T21.«s866.3960», "b/6", some 7⟩, ⟨UsLaw.Cfr.T21.«s866.3960», "b/7", some 8⟩, ⟨UsLaw.Cfr.T21.«s866.3960», "b/8", some 9⟩], quote := "Class II (special controls)." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3960», "b/1", some 2⟩, rules := [{ kind := .duty, who := "submitter", what := "include detailed device description and methodology documentation in premarket notification", refs := [⟨UsLaw.Cfr.T21.«s866.3960», "b", some 1⟩], quote := "Premarket notification submissions must include detailed" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3960», "b/2", some 3⟩, rules := [{ kind := .duty, who := "submitter", what := "include analytical and clinical performance studies documentation in premarket notification", refs := [⟨UsLaw.Cfr.T21.«s866.3960», "b", some 1⟩], quote := "Premarket notification submissions must include detailed documentation from the following analytical" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3960», "b/3", some 4⟩, rules := [{ kind := .duty, who := "submitter", what := "include clinical study documentation comparing performance to well-accepted reference methods", refs := [⟨UsLaw.Cfr.T21.«s866.3960», "b", some 1⟩], quote := "Premarket notification submissions must include detailed documentation from a clinical study." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3960», "b/4", some 5⟩, rules := [{ kind := .duty, who := "submitter", what := "include software documentation in premarket notification submissions", refs := [⟨UsLaw.Cfr.T21.«s866.3960», "b", some 1⟩], quote := "Premarket notification submissions must include detailed documentation for device software," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3960», "b/5", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include limitations regarding culture confirmation of negative specimens in labeling", refs := [⟨UsLaw.Cfr.T21.«s866.3960», "b", some 1⟩], quote := "The device labeling must include limitations" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3960», "b/6", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed results interpretation and acceptance criteria in compliant labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b/9", some 51⟩], quote := "A detailed explanation of the interpretation" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3960», "b/7", some 8⟩, rules := [{ kind := .duty, who := "submitter", what := "include details on offered end user device training program", refs := [⟨UsLaw.Cfr.T21.«s866.3960», "b", some 1⟩], quote := "Premarket notification submissions must include details" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3960», "b/8", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "document end user device training program as risk management activity", refs := [⟨UsLaw.Cfr.T21.«s820.10», "c", some 6⟩], quote := "you must document an appropriate end" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s866_3966 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3966»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3966», "a", some 0⟩, rules := [{ kind := .definition, who := "acute febrile illness microbial detection device", what := "in vitro device detecting microbial agents causing acute febrile illness", quote := "A device to detect and identify" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3966», "b", some 1⟩, rules := [{ kind := .effect, who := "acute febrile illness microbial detection device", what := "classified as class II with special controls", refs := [⟨UsLaw.Cfr.T21.«s866.3966», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s866.3966», "b/2", some 3⟩, ⟨UsLaw.Cfr.T21.«s866.3966», "b/3", some 13⟩], quote := "Class II (special controls)." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3966», "b/1", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "use FDA-cleared, approved, exempt, or premarket cleared sample collection device", refs := [⟨UsLaw.Cfr.T21.«s866.3966», "b", some 1⟩], quote := "Any sample collection device used must" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3966», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3966», "b/2/i", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed intended use in required labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "An intended use that includes a" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3966», "b/2/ii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3966», "b/2/ii/A", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include limiting statement that test does not detect all febrile pathogens", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "Not all pathogens that cause febrile" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3966», "b/2/ii/B", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include statement to consider more common causes of acute febrile illness", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "Evaluation of more common causes of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3966», "b/2/ii/C", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include statement that results are interpreted with clinical/epidemiologic/laboratory data", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "Test results are to be interpreted" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3966», "b/2/ii/D", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include statement to consider patient travel history and exposure risk", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "When using this test, consider patient" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3966», "b/2/iii", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed device description and specimen processing methodology in labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "A detailed device description, including reagents," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3966», "b/2/iv", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include performance discussion for claimed specimens in labeling excluding stability", refs := [⟨UsLaw.Cfr.T21.«s866.3966», "b/3/ii", some 15⟩, ⟨UsLaw.Cfr.T21.«s866.3966», "b/3/iii", some 16⟩, ⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "Detailed discussion of the performance characteristics" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3966», "b/2/v", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include statement that nationally notifiable results must be reported", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "A statement that nationally notifiable results" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3966», "b/3", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3966», "b/3/i", some 14⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed device description and raw data computational path", refs := [⟨UsLaw.Cfr.T21.«s866.3966», "b/3", some 13⟩], quote := "A detailed device description (e.g., all" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3966», "b/3/ii", some 15⟩, rules := [{ kind := .duty, who := "manufacturer", what := "document analytical studies demonstrating specified analytical parameters", refs := [⟨UsLaw.Cfr.T21.«s866.3966», "b/3", some 13⟩], quote := "Detailed documentation of analytical studies, including" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3966», "b/3/iii", some 16⟩, rules := [{ kind := .duty, who := "manufacturer", what := "document clinical study comparing performance to FDA-accepted comparator methods", refs := [⟨UsLaw.Cfr.T21.«s866.3966», "b/3", some 13⟩], quote := "Detailed documentation and performance results from" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3966», "b/3/iv", some 17⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed description of software impact on device functions", refs := [⟨UsLaw.Cfr.T21.«s866.3966», "b/3", some 13⟩], quote := "A detailed description of the impact" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s866_3970 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3970»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3970», "a", some 0⟩, rules := [{ kind := .definition, who := "CSF microbial pathogen nucleic acid device", what := "qualitative in vitro device detecting microbial nucleic acid from CSF", quote := "A device to detect and identify" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3970», "b", some 1⟩, rules := [{ kind := .effect, who := "CSF microbial pathogen nucleic acid device", what := "classified as class II with special controls", refs := [⟨UsLaw.Cfr.T21.«s866.3970», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s866.3970», "b/2", some 3⟩, ⟨UsLaw.Cfr.T21.«s866.3970», "b/3", some 4⟩, ⟨UsLaw.Cfr.T21.«s866.3970», "b/4", some 5⟩, ⟨UsLaw.Cfr.T21.«s866.3970», "b/5", some 6⟩, ⟨UsLaw.Cfr.T21.«s866.3970», "b/6", some 7⟩, ⟨UsLaw.Cfr.T21.«s866.3970», "b/7", some 8⟩, ⟨UsLaw.Cfr.T21.«s866.3970», "b/8", some 9⟩, ⟨UsLaw.Cfr.T21.«s866.3970», "b/9", some 10⟩, ⟨UsLaw.Cfr.T21.«s866.3970», "b/10", some 11⟩], quote := "Class II (special controls)." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3970», "b/1", some 2⟩, rules := [{ kind := .duty, who := "submitter", what := "include detailed device description and methodology documentation in premarket notification", refs := [⟨UsLaw.Cfr.T21.«s866.3970», "b", some 1⟩], quote := "Premarket notification submissions must include detailed device description documentation," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3970», "b/2", some 3⟩, rules := [{ kind := .duty, who := "submitter", what := "include detailed documentation from specified analytical studies in premarket notification", refs := [⟨UsLaw.Cfr.T21.«s866.3970», "b", some 1⟩], quote := "Premarket notification submissions must include detailed documentation from the following analytical" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3970», "b/3", some 4⟩, rules := [{ kind := .duty, who := "submitter", what := "include clinical study documentation comparing performance to well-accepted comparator methods", refs := [⟨UsLaw.Cfr.T21.«s866.3970», "b", some 1⟩], quote := "Premarket notification submissions must include detailed documentation from a clinical study." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3970», "b/4", some 5⟩, rules := [{ kind := .duty, who := "submitter", what := "include detailed device software documentation in premarket notification submissions", refs := [⟨UsLaw.Cfr.T21.«s866.3970», "b", some 1⟩], quote := "Premarket notification submissions must include detailed documentation for device software," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3970», "b/5", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "state intended use in conjunction with standard of care culture", refs := [⟨UsLaw.Cfr.T21.«s866.3970», "b", some 1⟩], quote := "The Intended Use statement in the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3970», "b/6", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed results interpretation and acceptance criteria in compliant labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b/9", some 51⟩], quote := "A detailed explanation of the interpretation" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3970», "b/7", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include limitation that negative results do not preclude CNS infection", refs := [⟨UsLaw.Cfr.T21.«s866.3970», "b", some 1⟩], quote := "The device labeling must include a limitation stating that the negative" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3970», "b/8", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include limitation that results are not sole basis for decisions", refs := [⟨UsLaw.Cfr.T21.«s866.3970», "b", some 1⟩], quote := "The device labeling must include a limitation stating that device results" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3970», "b/9", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include limitation that positive results do not prove organism infectivity/causation", refs := [⟨UsLaw.Cfr.T21.«s866.3970», "b", some 1⟩], quote := "The device labeling must include a limitation stating that positive results" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3970», "b/10", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "document end user device training program as risk management activity", refs := [⟨UsLaw.Cfr.T21.«s820.10», "c", some 6⟩], quote := "you must document an appropriate end" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s866_3975 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3975»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3975», "a", some 0⟩, rules := [{ kind := .definition, who := "vaginitis and bacterial vaginosis nucleic acid device", what := "qualitative in vitro device detecting vaginitis-associated microbial nucleic acid", quote := "A device that detects nucleic acid" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3975», "b", some 1⟩, rules := [{ kind := .effect, who := "vaginitis and bacterial vaginosis nucleic acid device", what := "classified as class II with special controls", refs := [⟨UsLaw.Cfr.T21.«s866.3975», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s866.3975», "b/2", some 13⟩], quote := "Class II (special controls)." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3975», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3975», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "document device components, required ancillary reagents, and methodology details", refs := [⟨UsLaw.Cfr.T21.«s866.3975», "b/1", some 2⟩], quote := "Documentation with a detailed device description" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3975», "b/1/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3975», "b/1/ii/A", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "document Limit of Detection performance characteristics", refs := [⟨UsLaw.Cfr.T21.«s866.3975», "b/1/ii", some 4⟩], quote := "Limit of Detection;" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3975», "b/1/ii/B", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "document Precision (reproductivity) performance characteristics", refs := [⟨UsLaw.Cfr.T21.«s866.3975», "b/1/ii", some 4⟩], quote := "Precision (reproductivity);" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3975», "b/1/ii/C", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "document Analytical specificity performance characteristics", refs := [⟨UsLaw.Cfr.T21.«s866.3975», "b/1/ii", some 4⟩], quote := "Analytical specificity;" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3975», "b/1/ii/D", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "document Analytical reactivity (inclusivity) performance characteristics", refs := [⟨UsLaw.Cfr.T21.«s866.3975», "b/1/ii", some 4⟩], quote := "Analytical reactivity (inclusivity);" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3975», "b/1/ii/E", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "document Specimen stability performance characteristics", refs := [⟨UsLaw.Cfr.T21.«s866.3975», "b/1/ii", some 4⟩], quote := "Specimen stability; and" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3975», "b/1/ii/F", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "document Effects of interfering substances performance characteristics", refs := [⟨UsLaw.Cfr.T21.«s866.3975», "b/1/ii", some 4⟩], quote := "Effects of interfering substances." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3975», "b/1/iii", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "document prospective clinical study comparing device to well-accepted comparator methods", refs := [⟨UsLaw.Cfr.T21.«s866.3975», "b/1", some 2⟩], quote := "Detailed documentation from a prospective clinical" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3975», "b/1/iv", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed documentation for device software", refs := [⟨UsLaw.Cfr.T21.«s866.3975», "b/1", some 2⟩], quote := "Detailed documentation for device software, including" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3975», "b/2", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3975», "b/2/i", some 14⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed results interpretation and acceptance criteria in labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "A detailed explanation of the interpretation" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3975», "b/2/ii", some 15⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include demographic-stratified clinical performance in labeling", cond := ["intended to detect bacterial vaginosis bacteria"], refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "For devices with an intended use that includes detection of nucleic acid sequences from bacteria associated with bacterial vaginosis, clinical" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3975», "b/2/iii", some 16⟩, rules := [{ kind := .duty, who := "manufacturer", what := "summarize asymptomatic population results in labeling", cond := ["intended to detect bacterial vaginosis bacteria"], refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "a summary of device results in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3975», "b/2/iv", some 17⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include normal vaginal flora limitation statement in labeling", cond := ["intended to detect Candida or bacterial vaginosis"], refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "For devices with an intended use that includes detection of either Candida" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s866_3980 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3980»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3980», "a", some 0⟩, rules := [{ kind := .definition, who := "respiratory viral panel multiplex nucleic acid assay", what := "qualitative in vitro device detecting multiple specified respiratory viral nucleic acids", refs := [⟨UsLaw.Cfr.T21.«s866.3980», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s866.3980», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s866.3980», "a/3", some 3⟩, ⟨UsLaw.Cfr.T21.«s866.3980», "a/4", some 4⟩, ⟨UsLaw.Cfr.T21.«s866.3980», "a/5", some 5⟩, ⟨UsLaw.Cfr.T21.«s866.3980», "a/6", some 6⟩, ⟨UsLaw.Cfr.T21.«s866.3980», "a/7", some 7⟩], quote := "A respiratory viral panel multiplex nucleic" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3980», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3980», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3980», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3980», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3980», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3980», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3980», "a/7", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3980», "b", some 8⟩, rules := [{ kind := .effect, who := "respiratory viral panel multiplex nucleic acid assay", what := "classified as class II with special controls", refs := [⟨UsLaw.Cfr.T21.«s866.3980», "b/1", some 9⟩, ⟨UsLaw.Cfr.T21.«s866.3980», "b/2", some 10⟩, ⟨UsLaw.Cfr.T21.«s866.3980», "b/3", some 11⟩], quote := "Class II (special controls)." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3980», "b/1", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "comply with Class II Special Controls Guidance Document for assay", refs := [⟨UsLaw.Cfr.T21.«s866.1», "e", some 4⟩], quote := "FDA's guidance document entitled “Class II Special Controls Guidance Document: Respiratory Viral Panel Multiplex Nucleic Acid Assay;”" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3980», "b/2", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "comply with Special Controls Guidance Document for Human Metapneumovirus", cond := ["detecting Human Metapneumovirus"], refs := [⟨UsLaw.Cfr.T21.«s866.1», "e", some 4⟩], quote := "For a device that detects and" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3980», "b/3", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "comply with Special Controls Guidance Document for Influenza A subtypes", cond := ["detecting Influenza A H1 and H3"], refs := [⟨UsLaw.Cfr.T21.«s866.1», "e", some 4⟩], quote := "For a device that detects and" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s866_3981 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3981»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3981», "a", some 0⟩, rules := [{ kind := .definition, who := "device to detect and identify nucleic acid targets", what := "in vitro diagnostic device intended for detection and identification of microbial agents", quote := "is an in vitro diagnostic device" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3981», "b", some 1⟩, rules := [{ kind := .effect, who := "device to detect and identify nucleic acid targets", what := "classified as class II subject to special controls", refs := [⟨UsLaw.Cfr.T21.«s866.3981», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s866.3981», "b/2", some 3⟩, ⟨UsLaw.Cfr.T21.«s866.3981», "b/3", some 4⟩, ⟨UsLaw.Cfr.T21.«s866.3981», "b/4", some 17⟩, ⟨UsLaw.Cfr.T21.«s866.3981», "b/5", some 25⟩, ⟨UsLaw.Cfr.T21.«s866.3981», "b/6", some 26⟩, ⟨UsLaw.Cfr.T21.«s866.3981», "b/7", some 31⟩], quote := "Class II (special controls)." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3981», "b/1", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include specified descriptions in intended use labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "", none⟩], quote := "must include a description of the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3981», "b/2", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "use sample collection device FDA-cleared, -approved, 510(k)-exempt, or cleared with device", quote := "Any sample collection device used must" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3981», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3981», "b/3/i", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed device description and methodology explanation in labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "A detailed device description, including reagents," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3981», "b/3/ii", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed performance characteristics descriptions for each specimen type in labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "Detailed descriptions of the performance characteristics" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3981», "b/3/iii", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include test procedures, result interpretations, and quality control acceptance criteria", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "Detailed descriptions of the test procedure(s)," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3981», "b/3/iv", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include warning statement against viral culture absent appropriate biosafety level", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "A warning statement that viral culture" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3981», "b/3/v", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include prominent statement that performance unestablished for unlisted populations", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "A prominent statement that device performance" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3981», "b/3/vi", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3981», "b/3/vi/A", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include statement that negative result does not preclude infection", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "A negative test result does not" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3981», "b/3/vi/B", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include statement that results must be interpreted with other data", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "The test results should be interpreted" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3981», "b/3/vi/C", some 13⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include statement regarding risk of incorrect results from sequence variants", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "There is a risk of incorrect" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3981», "b/3/vi/D", some 14⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include statement that predictive values depend on prevalence", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "That positive and negative predictive values" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3981», "b/3/vi/E", some 15⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include statement that accuracy depends on specimen handling procedures", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "Accurate results are dependent on adequate" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3981», "b/3/vi/F", some 16⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include statement that performance may be affected by subpopulation or specimen", cond := ["applicable"], refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "clinical performance may be affected by" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3981», "b/4", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3981», "b/4/i", some 18⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed documentation and results from clinical study comparing appropriate comparator", quote := "Detailed documentation, including performance results, from" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3981», "b/4/ii", some 19⟩, rules := [{ kind := .duty, who := "manufacturer", what := "conduct risk analysis, monitor pathogen mutations, submit evaluations, and report impacts", quote := "Risk analysis and documentation demonstrating how" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3981», "b/4/iii", some 20⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include pathogen characterization descriptions and result interpretation documentation", quote := "A detailed description of the identity," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3981», "b/4/iv", some 21⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed device description, methodology, and computational path", quote := "A detailed device description, including device" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3981», "b/4/v", some 22⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed description and cybersecurity documentation for device software", quote := "A detailed description of device software," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3981», "b/4/vi", some 23⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include analytical study performance results and documentation for reference panel", cond := ["FDA recommended reference panel is available"], quote := "design verification and validation must include" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3981», "b/4/vii", some 24⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include pathogen characterization, diagnostic algorithm description, comparator evaluation, and documentation", cond := ["intended use includes Influenza A and B"], quote := "design verification and validation must include" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3981», "b/5", some 25⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include reference panel analytical study performance results in labeling", cond := ["applicable"], refs := [⟨UsLaw.Cfr.T21.«s866.3981», "b/4/vi", some 23⟩, ⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "must be included in the device's" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3981», "b/6", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3981», "b/6/i", some 27⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include statement regarding circulating Influenza A subtypes when performance established", cond := ["applicable", "intended use includes Influenza A and B"], refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "a limiting statement that performance characteristics" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3981», "b/6/ii", some 28⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include warning statement regarding novel Influenza A infection procedures", cond := ["applicable", "intended use includes Influenza A and B"], refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "a warning statement that reads if" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3981», "b/6/iii", some 29⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include clear interpretation instructions and followup recommendations for multi-target outputs", cond := ["intended use includes Influenza A and B", "results interpretation involves combining outputs"], refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "device's labeling must include a clear" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3981», "b/6/iv", some 30⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include limiting statement requiring public health notification for unsubtyped Influenza A", cond := ["intended use includes Influenza A and B"], refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "A limiting statement that if a" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3981», "b/7", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3981», "b/7/i", some 32⟩, rules := [{ kind := .duty, who := "manufacturer", what := "test device with influenza viral samples under standardized protocol", cond := ["influenza emergency declaration or determination occurs"], when := "within 30 days of sample notification", quote := "the manufacturer must have testing performed" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3981», "b/7/ii", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3981», "b/7/ii/A", some 34⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include emergency reactivity testing results directly in device labeling", cond := ["influenza emergency declaration occurs", "manufacturer chooses direct labeling"], when := "within 60 days until 3 years", refs := [⟨UsLaw.Cfr.T21.«s866.3981», "b/7", some 31⟩, ⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "Placing the results directly in the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3981», "b/7/ii/B", some 35⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide prominent hyperlink to website containing reactivity testing data", cond := ["influenza emergency declaration occurs", "manufacturer chooses website hyperlink"], when := "within 60 days until 3 years", refs := [⟨UsLaw.Cfr.T21.«s866.3981», "b/7", some 31⟩], quote := "prominently providing a hyperlink to the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35] }
+
+noncomputable def c_s866_3982 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3982»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3982», "a", some 0⟩, rules := [{ kind := .definition, who := "simple point-of-care device to detect SARS-CoV-2 viral targets directly from clinical specimens in near-patient settings", what := "in vitro diagnostic device for direct detection of SARS-CoV-2", quote := "is an in vitro diagnostic device" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3982», "b", some 1⟩, rules := [{ kind := .effect, who := "simple point-of-care device to directly detect SARS-CoV-2 viral targets from clinical specimens in near-patient settings", what := "classified as Class II with special controls", quote := "Class II (special controls)." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3982», "b/1", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include specified intended use descriptions in device labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "", none⟩], quote := "must include a description of the following:" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3982», "b/2", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "limit intended use indications to respiratory specimens testing", quote := "must only include indications for testing" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3982», "b/3", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "use cleared, approved, or 510(k)-exempt sample collection devices", cond := ["sample collection devices are used"], quote := "any sample collection device used must be" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3982», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3982», "b/4/i", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed comprehensive device description in labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3982», "b/4/ii", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed descriptions of performance characteristics in labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "Detailed descriptions of the performance characteristics" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3982», "b/4/iii", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include test procedures, result interpretations, and QC criteria in labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "Detailed descriptions of the test procedure(s)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3982», "b/4/iv", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include co-infection and diagnosis limitation statement in intended use", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "A statement in the intended use that" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3982», "b/4/v", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include instructions minimizing user exposure to microbial agents in labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "Detailed instructions for minimizing the risk of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3982», "b/4/vi", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include instructions minimizing false positive carry-over risk in labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "Detailed instructions for minimizing the risk of generating" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3982», "b/4/vii", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include Quick Reference Instructions brief reference sheet in labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "A brief reference sheet (Quick Reference Instructions)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3982», "b/4/viii", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3982», "b/4/viii/A", some 14⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include post-symptom-onset days or performance range statement in labeling", cond := ["intended for testing in symptomatic subjects"], refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "a statement that specifies the number of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3982», "b/4/viii/B", some 15⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include negative result co-infection non-preclusion statement in labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "A negative test result does not preclude" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3982», "b/4/viii/C", some 16⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include clinical and laboratory data conjunction interpretation statement", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "The test results should be interpreted in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3982», "b/4/viii/D", some 17⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include novel emerging variant false negative risk statement in labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "There is a risk of erroneous results" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3982», "b/4/viii/E", some 18⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include low-prevalence false-positive risk statement in labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "False positive test results are more likely" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3982», "b/4/viii/F", some 19⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include specimen handling dependency warning statement in labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "Accurate results are dependent on adequate specimen" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3982», "b/4/viii/G", some 20⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include expiration date prohibition warning statement in labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "This test should not be used beyond" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3982», "b/4/viii/H", some 21⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include variant prevalence and mutation impact statement in labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "The performance characteristics for that analyte were" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3982», "b/5", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3982», "b/5/i", some 23⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed device description in design verification and validation", quote := "A detailed device description, including device components" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3982», "b/5/ii", some 24⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include documented prospective multisite clinical study vs molecular comparator", quote := "Detailed documentation of data from a prospective" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3982», "b/5/iii", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3982», "b/5/iii/A", some 26⟩, rules := [{ kind := .duty, who := "manufacturer", what := "meet 95% CI lower bound PPA >= 80% with mitigations", quote := "The lower bound of the two-sided 95" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3982», "b/5/iii/B", some 27⟩, rules := [{ kind := .duty, who := "manufacturer", what := "meet 95% CI lower bound PPA >= 70% with serial testing", quote := "The lower bound of the two-sided 95 percent confidence interval of the positive percent agreement must be greater than or equal to 70" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3982», "b/5/iv", some 28⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed documentation of analytical studies in verification", quote := "Detailed documentation of analytical studies, including those" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3982», "b/5/v", some 29⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include critical reagent characterization and stability studies in submission", quote := "Detailed documentation and characterization (e.g., determination" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3982», "b/5/vi", some 30⟩, rules := [{ kind := .duty, who := "manufacturer", what := "establish final release criteria meeting specifications at extremes", quote := "Final release criteria to be used for" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3982», "b/5/vii", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3982», "b/5/vii/A", some 32⟩, rules := [{ kind := .duty, who := "manufacturer", what := "document mutation monitoring protocol and report findings to FDA", quote := "This documentation must include a detailed description" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3982», "b/5/vii/B", some 33⟩, rules := [{ kind := .duty, who := "manufacturer", what := "document effectiveness of risk control measures and device robustness", quote := "This must include detailed documentation that demonstrates" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3982», "b/5/viii", some 34⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include software description, verification, validation, and cybersecurity assessment", cond := ["device has associated software or instrumentation"], quote := "documentation must include a detailed description of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3982», "b/5/ix", some 35⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include analytical study testing FDA-recommended reference material", cond := ["FDA recommended reference material is available"], quote := "design verification and validation must include the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3982», "b/6", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3982», "b/6/i", some 37⟩, rules := [{ kind := .duty, who := "manufacturer", what := "perform testing with characterized samples per FDA standardized protocol", cond := ["emergency declaration or determination occurs"], when := "within 30 days of FDA availability notification", refs := [⟨UsLaw.Usc.T21.«s360bbb–3», "b/1", some 13⟩, ⟨UsLaw.Usc.T42.«s247d», "a", some 0⟩], quote := "the manufacturer must have testing performed on" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3982», "b/6/ii", some 38⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include emergency reactivity testing results in labeling tabular format", cond := ["emergency declaration or determination occurs"], when := "within 60 days of notification until 3 years", refs := [⟨UsLaw.Usc.T21.«s360bbb–3», "b/1", some 13⟩, ⟨UsLaw.Usc.T42.«s247d», "a", some 0⟩], quote := "the results of the emergency analytical reactivity" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38] }
+
+noncomputable def c_s866_3983 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3983»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3983», "a", some 0⟩, rules := [{ kind := .definition, who := "SARS-CoV-2 serology test", what := "prescription in vitro diagnostic device detecting specific binding antibodies to SARS-CoV-2", quote := "A SARS-CoV-2 serology test is" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3983», "b", some 1⟩, rules := [{ kind := .effect, who := "SARS-CoV-2 serology test", what := "classified as class II subject to special controls", refs := [⟨UsLaw.Cfr.T21.«s866.3983», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s866.3983», "b/2", some 3⟩, ⟨UsLaw.Cfr.T21.«s866.3983», "b/3", some 4⟩, ⟨UsLaw.Cfr.T21.«s866.3983», "b/4", some 20⟩, ⟨UsLaw.Cfr.T21.«s866.3983», "b/5", some 33⟩, ⟨UsLaw.Cfr.T21.«s866.3983», "b/6", some 34⟩], quote := "Class II (special controls)." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3983», "b/1", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include specified intended use descriptions in labeling under § 809.10", refs := [⟨UsLaw.Cfr.T21.«s809.10», "", none⟩], quote := "The intended use in the labeling" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3983», "b/2", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "use FDA-cleared, -approved, or 510(k)-exempt sample collection devices", cond := ["sample collection devices are used"], quote := "any sample collection device used must" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3983», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3983», "b/3/i", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed device description and methodology explanation in labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "A detailed device description, including reagents," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3983», "b/3/ii", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed performance characteristics descriptions for each claimed specimen type", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "Detailed descriptions of the performance characteristics" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3983», "b/3/iii", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed test procedures, result interpretations, and quality control acceptance criteria", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "Detailed descriptions of the test procedure(s)," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3983», "b/3/iv", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include performance results of standardized reference material testing in labeling", cond := ["applicable"], refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "When applicable, performance results of the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3983», "b/3/v", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3983», "b/3/v/A", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include statement that negative result does not preclude infection", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "A negative test result does not" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3983», "b/3/v/B", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include statement explaining reasons why negative result can occur", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "A negative result can occur if" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3983», "b/3/v/C", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include statement on risk of erroneous negative results from novel variants", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "There is a risk of erroneous" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3983», "b/3/v/D", some 13⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include statement regarding prevalent strain when performance was established", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "The performance characteristics for that analyte" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3983», "b/3/v/E", some 14⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include statement to interpret results with other clinical and laboratory data", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "The test results should be interpreted" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3983», "b/3/v/F", some 15⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include statement that predictive values are highly dependent on prevalence", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "Positive and negative predictive values are" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3983», "b/3/v/G", some 16⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include statement that accurate results depend on proper specimen handling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "Accurate results are dependent on adequate" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3983», "b/3/v/H", some 17⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include statement that test is not intended for donor screening", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "The test is not intended for" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3983», "b/3/v/I", some 18⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include statement that test is not intended to diagnose acute infection", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "The test is not intended to" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3983», "b/3/vi", some 19⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include prominent statement of calibrator traceability and limits in labeling", cond := ["intended for quantitative detection of antibodies"], refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "labeling must include a prominent statement" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3983», "b/4", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3983», "b/4/i", some 21⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed documentation of multisite clinical study performance in design verification", quote := "Detailed documentation of performance from a" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3983», "b/4/ii", some 22⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include documentation demonstrating risk controls and robustness in near-patient settings", cond := ["intended for use in near-patient settings"], quote := "For any SARS-CoV-2 antibody test intended" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3983», "b/4/iii", some 23⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include risk analysis, monitoring protocol, documented results, and submissions to FDA", quote := "Risk analysis and documentation demonstrating how" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3983», "b/4/iv", some 24⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include documentation of specific amino acid sequence of target protein(s)", quote := "Documentation of the specific amino acid" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3983», "b/4/v", some 25⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed device description, methodology, target sequence, and computational path", quote := "A detailed device description, including device" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3983», "b/4/vi", some 26⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed documentation of device software verification, validation, and cybersecurity", cond := ["device has associated software or instrumentation"], quote := "documentation must include a detailed description" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3983», "b/4/vii", some 27⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include performance results and documentation of testing available standardized reference material", cond := ["standardized reference material is available"], quote := "For devices intended for the detection" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3983», "b/4/viii", some 28⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed documentation of analytical studies appropriate to technology and intended use", quote := "Detailed documentation of analytical studies conducted" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3983», "b/4/ix", some 29⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed documentation of real-time reagent stability study across three lots", quote := "Detailed documentation of data and protocols," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3983», "b/4/x", some 30⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed documentation of multisite reproducibility study at minimum three sites", quote := "Detailed documentation of a multisite reproducibility" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3983», "b/4/xi", some 31⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include final release criteria for manufactured test lots demonstrating performance", quote := "Final release criteria to be used" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3983», "b/4/xii", some 32⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include lot-to-lot precision studies, as appropriate", quote := "Lot-to-lot precision studies, as appropriate." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3983», "b/5", some 33⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include brief reference sheet for intended users in labeling", cond := ["intended for near-patient settings"], quote := "labeling must also include a brief" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3983», "b/6", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3983», "b/6/i", some 35⟩, rules := [{ kind := .duty, who := "manufacturer", what := "have testing performed with characterized samples under FDA standardized protocol", cond := ["qualifying emergency declaration or determination occurs"], when := "within 30 days of notification", refs := [⟨UsLaw.Usc.T21.«s360bbb–3», "b/1", some 13⟩, ⟨UsLaw.Usc.T42.«s247d», "a", some 0⟩], quote := "the manufacturer must have testing performed" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3983», "b/6/ii", some 36⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include emergency analytical reactivity testing results in labeling in tabular format", cond := ["qualifying emergency declaration or determination occurs"], when := "within 60 days until 3 years", refs := [⟨UsLaw.Usc.T21.«s360bbb–3», "b/1", some 13⟩, ⟨UsLaw.Usc.T42.«s247d», "a", some 0⟩], quote := "the results of the emergency analytical" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36] }
+
+noncomputable def c_s866_3984 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3984»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3984», "a", some 0⟩, rules := [{ kind := .definition, who := "over-the-counter test to detect SARS-CoV-2 from clinical specimens", what := "in vitro diagnostic device detecting SARS-CoV-2 in clinical specimens", quote := "is an in vitro diagnostic device" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3984», "b", some 1⟩, rules := [{ kind := .effect, who := "over-the-counter test to detect SARS-CoV-2 from clinical specimens", what := "classified as Class II with special controls", refs := [⟨UsLaw.Cfr.T21.«s866.3984», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s866.3984», "b/2", some 3⟩, ⟨UsLaw.Cfr.T21.«s866.3984», "b/3", some 4⟩, ⟨UsLaw.Cfr.T21.«s866.3984», "b/4", some 21⟩, ⟨UsLaw.Cfr.T21.«s866.3984», "b/5", some 26⟩, ⟨UsLaw.Cfr.T21.«s866.3984», "b/6", some 31⟩, ⟨UsLaw.Cfr.T21.«s866.3984», "b/7", some 42⟩], quote := "Class II (special controls)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3984», "b/1", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include specified analyte, specimen, results, indications, and population descriptions", refs := [⟨UsLaw.Cfr.T21.«s809.10», "", none⟩], quote := "must include a description of the following" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3984», "b/2", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "limit intended use to appropriate lay-collected respiratory specimens", quote := "must only include indications for testing" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3984», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3984», "b/3/i", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include statement that positive results do not rule out co-infection", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "must include the following" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3984», "b/3/ii", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include summary instructions, results explanation, warnings, and FAQs", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩, ⟨UsLaw.Cfr.T21.«s866.3984», "b/5/iii", some 29⟩], quote := "Summary instructions and information written" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3984», "b/3/iii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3984», "b/3/iii/A", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "specify days post symptom onset and performance range", cond := ["intended for symptomatic subjects"], refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "specification of the number of days post" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3984», "b/3/iii/B", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "state negative/positive results do not preclude other infections", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "Statements that a negative test result does" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3984», "b/3/iii/C", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "state persons with risk factors should consult healthcare provider", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "statement that persons with risk factors" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3984», "b/3/iii/D", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "state test does not substitute for provider consultation or treatments", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "test is not a substitute for consultation" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3984», "b/3/iii/E", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "state importance of discussing results if listed conditions occur", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩, ⟨UsLaw.Cfr.T21.«s866.3984», "b/3/iii/E/1", some 13⟩, ⟨UsLaw.Cfr.T21.«s866.3984», "b/3/iii/E/2", some 14⟩, ⟨UsLaw.Cfr.T21.«s866.3984», "b/3/iii/E/3", some 15⟩, ⟨UsLaw.Cfr.T21.«s866.3984», "b/3/iii/E/4", some 16⟩], quote := "especially important to discuss any test results" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3984», "b/3/iii/E/1", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3984», "b/3/iii/E/2", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3984», "b/3/iii/E/3", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3984», "b/3/iii/E/4", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3984», "b/3/iii/F", some 17⟩, rules := [{ kind := .duty, who := "manufacturer", what := "state accuracy depends on storage and procedure adherence", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "accurate results are dependent on adequate product" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3984», "b/3/iii/G", some 18⟩, rules := [{ kind := .duty, who := "manufacturer", what := "state test must not be used beyond expiration date", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "test must not be used beyond the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3984», "b/3/iii/H", some 19⟩, rules := [{ kind := .duty, who := "manufacturer", what := "state false positives more likely when prevalence is low", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "false positive test results are more likely" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3984», "b/3/iii/I", some 20⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include specified statement regarding strain dominance and variant emergence", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "statement that includes all of the following" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3984», "b/4", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3984», "b/4/i", some 22⟩, rules := [{ kind := .duty, who := "manufacturer", what := "describe test users including symptoms, days post onset, age restrictions", refs := [⟨UsLaw.Cfr.T21.«s809.10», "a", some 0⟩], quote := "description of who may use the test" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3984», "b/4/ii", some 23⟩, rules := [{ kind := .duty, who := "manufacturer", what := "list components included with test", refs := [⟨UsLaw.Cfr.T21.«s809.10», "a", some 0⟩], quote := "list of the components included with the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3984», "b/4/iii", some 24⟩, rules := [{ kind := .duty, who := "manufacturer", what := "list required test components not provided", refs := [⟨UsLaw.Cfr.T21.«s809.10», "a", some 0⟩], quote := "list of the components required to run" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3984», "b/4/iv", some 25⟩, rules := [{ kind := .duty, who := "manufacturer", what := "state persons with risk factors should consult healthcare provider", refs := [⟨UsLaw.Cfr.T21.«s809.10», "a", some 0⟩], quote := "statement that persons with risk factors for" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3984», "b/5", some 26⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include prominent hyperlink on labeling and publish required information online", refs := [⟨UsLaw.Cfr.T21.«s866.3984», "b/5/i", some 27⟩, ⟨UsLaw.Cfr.T21.«s866.3984», "b/5/ii", some 28⟩, ⟨UsLaw.Cfr.T21.«s866.3984», "b/5/iii", some 29⟩, ⟨UsLaw.Cfr.T21.«s866.3984», "b/5/iv", some 30⟩], quote := "must include a prominent hyperlink to the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3984», "b/5/i", some 27⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide brief summary of test purpose on website", refs := [⟨UsLaw.Cfr.T21.«s866.3984», "b/5", some 26⟩], quote := "brief summary of the purpose of the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3984», "b/5/ii", some 28⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide detailed instructions, interpretation guidance, warnings, and assistance on website", refs := [⟨UsLaw.Cfr.T21.«s866.3984», "b/5", some 26⟩], quote := "Instructions that describe how to appropriately perform" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3984», "b/5/iii", some 29⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide FAQ document with technical and educational information on website", refs := [⟨UsLaw.Cfr.T21.«s866.3984», "b/5", some 26⟩], quote := "FAQ: This document must provide technical and" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3984», "b/5/iv", some 30⟩, rules := [{ kind := .duty, who := "manufacturer", what := "post information demonstrating performance characteristics from paragraph (b)(6) studies online", refs := [⟨UsLaw.Cfr.T21.«s866.3984», "b/5", some 26⟩, ⟨UsLaw.Cfr.T21.«s866.3984», "b/6", some 31⟩], quote := "Information that demonstrates the performance characteristics" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3984», "b/6", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3984», "b/6/i", some 32⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed device description and methodology explanation in design validation", refs := [⟨UsLaw.Cfr.T21.«s866.3984», "b/6", some 31⟩], quote := "detailed device description, including, but not" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3984», "b/6/ii", some 33⟩, rules := [{ kind := .duty, who := "manufacturer", what := "document prospective multisite clinical study comparing device to molecular comparator", refs := [⟨UsLaw.Cfr.T21.«s866.3984», "b/6", some 31⟩], quote := "Detailed documentation of data from a prospective" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3984», "b/6/iii", some 34⟩, rules := [{ kind := .duty, who := "manufacturer", what := "ensure clinical study achieves lower bound 95% confidence interval >70%", refs := [⟨UsLaw.Cfr.T21.«s866.3984», "b/6", some 31⟩], quote := "lower bound of the two-sided 95" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3984», "b/6/iv", some 35⟩, rules := [{ kind := .duty, who := "manufacturer", what := "document analytical studies evaluating limit of detection, cross-reactivity, and interference", refs := [⟨UsLaw.Cfr.T21.«s866.3984», "b/6", some 31⟩], quote := "Detailed documentation of analytical studies, including" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3984», "b/6/v", some 36⟩, rules := [{ kind := .duty, who := "manufacturer", what := "document critical reagents characterization and multi-lot stability study protocols", refs := [⟨UsLaw.Cfr.T21.«s866.3984», "b/6", some 31⟩], quote := "Detailed documentation and characterization (e.g., determination" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3984», "b/6/vi", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3984», "b/6/vi/A", some 38⟩, rules := [{ kind := .duty, who := "manufacturer", what := "maintain mutation monitoring protocol and submit requested evaluations within 48 hours", when := "within 48 hours of FDA request", refs := [⟨UsLaw.Cfr.T21.«s866.3984», "b/6", some 31⟩], quote := "protocol (including all procedures and methods) for" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3984», "b/6/vi/B", some 39⟩, rules := [{ kind := .duty, who := "manufacturer", what := "document risk control measure effectiveness and device robustness via studies", refs := [⟨UsLaw.Cfr.T21.«s866.3984», "b/6", some 31⟩], quote := "documentation that demonstrates the effectiveness of risk" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3984», "b/6/vii", some 40⟩, rules := [{ kind := .duty, who := "manufacturer", what := "document software description, verification, validation, and cybersecurity hazard analysis", refs := [⟨UsLaw.Cfr.T21.«s866.3984», "b/6", some 31⟩], quote := "documentation must include a detailed description of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3984», "b/6/viii", some 41⟩, rules := [{ kind := .duty, who := "manufacturer", what := "document performance results from testing FDA recommended reference material", cond := ["FDA recommended reference material or panel available"], refs := [⟨UsLaw.Cfr.T21.«s866.3984», "b/6", some 31⟩], quote := "performance results of an analytical study testing" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3984», "b/7", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3984», "b/7/i", some 43⟩, rules := [{ kind := .duty, who := "manufacturer", what := "perform device testing with characterized samples per FDA standardized protocol", cond := ["564(b)(1) action or section 319(a) emergency declared"], when := "within 30 days of notification", quote := "manufacturer must have testing performed on the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3984», "b/7/ii", some 44⟩, rules := [{ kind := .duty, who := "manufacturer", what := "post emergency testing results in tabular format on website hyperlink", cond := ["564(b)(1) action or section 319(a) emergency declared"], when := "within 60 days continuing for 3 years", refs := [⟨UsLaw.Cfr.T21.«s866.3984», "b/5", some 26⟩], quote := "results of the emergency analytical reactivity testing" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44] }
+
+noncomputable def c_s866_3985 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3985»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3985», "a", some 0⟩, rules := [{ kind := .definition, who := "device to detect and identify microorganisms and associated resistance marker nucleic acids directly from respiratory specimens", what := "in vitro diagnostic device detecting microorganisms and resistance markers in respiratory specimens", quote := "is an in vitro diagnostic device intended" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3985», "b", some 1⟩, rules := [{ kind := .effect, who := "device to detect and identify microorganisms and associated resistance marker nucleic acids directly from respiratory specimens", what := "classified as Class II with special controls", refs := [⟨UsLaw.Cfr.T21.«s866.3985», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s866.3985», "b/2", some 3⟩, ⟨UsLaw.Cfr.T21.«s866.3985», "b/3", some 12⟩, ⟨UsLaw.Cfr.T21.«s866.3985», "b/4", some 13⟩], quote := "Class II (special controls)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3985», "b/1", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed targets, results, indications, and population in intended use", refs := [⟨UsLaw.Cfr.T21.«s809.10», "", none⟩], quote := "intended use for the 21 CFR" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3985», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3985», "b/2/i", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed device description, components, controls, instruments, and methodology in labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "detailed device description, including all device components" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3985», "b/2/ii", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include performance characteristics from analytical studies in labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "Performance characteristics from analytical studies, including" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3985», "b/2/iii", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include limiting statement that device is used with clinical history/tests", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "limiting statement that the device is intended" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3985», "b/2/iv", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed explanation of result interpretation and quality control criteria", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "detailed explanation of the interpretation of test" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3985», "b/2/v", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include statement that negative results do not preclude infection", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "limiting statement that negative results for microorganisms" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3985», "b/2/vi", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include limiting statement that detected microorganisms may represent normal flora", cond := ["applicable"], refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "limiting statement that detected microorganisms may not" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3985», "b/2/vii", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include limiting statement that resistance markers cannot definitively link to organisms", cond := ["applicable"], refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "limiting statement that detection of resistance markers" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3985», "b/2/viii", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include limiting statement that resistance markers may not correlate with phenotype", cond := ["applicable"], refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "limiting statement that detection of antibiotic resistance" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3985», "b/3", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "state negative resistance marker results do not indicate susceptibility", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "must include a limiting statement that negative" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3985», "b/4", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3985», "b/4/i", some 14⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include clinical study performance characteristics compared to FDA accepted method", refs := [⟨UsLaw.Cfr.T21.«s866.3985», "b/4", some 13⟩], quote := "Performance characteristics from clinical studies that include" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3985», "b/4/ii", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3985», "b/4/ii/A", some 16⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include thorough assay methodology description in design verification and validation", refs := [⟨UsLaw.Cfr.T21.«s866.3985», "b/4", some 13⟩], quote := "Thorough description of the assay methodology including" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3985», "b/4/ii/B", some 17⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include algorithm converting raw data to reported result in validation", refs := [⟨UsLaw.Cfr.T21.«s866.3985», "b/4", some 13⟩], quote := "Algorithm used to generate a final result" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3985», "b/4/iii", some 18⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed description of device software and validation activities", refs := [⟨UsLaw.Cfr.T21.«s866.3985», "b/4", some 13⟩], quote := "detailed description of device software, including, but" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3985», "b/4/iv", some 19⟩, rules := [{ kind := .duty, who := "manufacturer", what := "offer appropriate end user device training program to mitigate errors", refs := [⟨UsLaw.Cfr.T21.«s866.3985», "b/4", some 13⟩], quote := "end user device training program must be" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
+
+noncomputable def c_s866_3988 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3988»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3988», "a", some 0⟩, rules := [{ kind := .definition, who := "device to detect and identify microorganism nucleic acids and resistance markers from patients with suspected orthopedic infection", what := "qualitative in vitro device detecting microorganism nucleic acids and resistance markers", quote := "is a qualitative in vitro device intended" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3988», "b", some 1⟩, rules := [{ kind := .effect, who := "device to detect and identify microorganism nucleic acids and resistance markers from patients with suspected orthopedic infection", what := "classified as Class II with special controls", refs := [⟨UsLaw.Cfr.T21.«s866.3988», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s866.3988», "b/2", some 3⟩, ⟨UsLaw.Cfr.T21.«s866.3988», "b/3", some 11⟩], quote := "Class II (special controls)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3988», "b/1", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "use sample collection device that is cleared, approved, or 510(k)-exempt", quote := "Any sample collection device used must be" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3988», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3988», "b/2/i", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed targets, results, indications, and intended population in labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "intended use that includes a detailed description" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3988», "b/2/ii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3988», "b/2/ii/A", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "state device is used in conjunction with clinical history and tests", cond := ["applicable"], refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "device is intended to be used in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3988», "b/2/ii/B", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "state resistance markers cannot be definitively linked to specific microorganisms", cond := ["applicable"], refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "Detection of resistance markers cannot be definitively" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3988», "b/2/ii/C", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "state not-detected resistance result does not indicate antimicrobial susceptibility", cond := ["applicable"], refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "Antimicrobial resistance can occur via multiple mechanisms" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3988», "b/2/iii", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed description of device, reagents, instruments, controls, and methodology", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "detailed device description, including reagents, instruments," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3988», "b/2/iv", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "describe performance characteristics from required analytical and clinical studies", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩, ⟨UsLaw.Cfr.T21.«s866.3988», "b/3/iii", some 14⟩, ⟨UsLaw.Cfr.T21.«s866.3988», "b/3/iv", some 15⟩], quote := "Detailed descriptions of the performance characteristics of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3988», "b/3", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3988», "b/3/i", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed device description, parts, controls, and computational path", refs := [⟨UsLaw.Cfr.T21.«s866.3988», "b/3", some 11⟩], quote := "detailed device description, including all device parts" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3988», "b/3/ii", some 13⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed description of software impact on device functions", refs := [⟨UsLaw.Cfr.T21.«s866.3988», "b/3", some 11⟩], quote := "detailed description of the impact of any" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3988», "b/3/iii", some 14⟩, rules := [{ kind := .duty, who := "manufacturer", what := "document analytical studies evaluating detection limit, inclusivity, cross-reactivity, and stability", refs := [⟨UsLaw.Cfr.T21.«s866.3988», "b/3", some 11⟩], quote := "Detailed documentation of analytical studies, including those" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3988», "b/3/iv", some 15⟩, rules := [{ kind := .duty, who := "manufacturer", what := "document clinical study comparing device performance to FDA-approved comparator method", refs := [⟨UsLaw.Cfr.T21.«s866.3988», "b/3", some 11⟩], quote := "Detailed documentation and performance results from a" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s866_3990 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.3990»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3990», "a", some 0⟩, rules := [{ kind := .definition, who := "gastrointestinal microorganism multiplex nucleic acid-based assay", what := "qualitative in vitro diagnostic device detecting gastrointestinal microbial nucleic acids", quote := "is a qualitative in vitro diagnostic device" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.3990», "b", some 1⟩, rules := [{ kind := .effect, who := "gastrointestinal microorganism multiplex nucleic acid-based assay", what := "classified as Class II under Class II Special Controls Guideline", refs := [⟨UsLaw.Cfr.T21.«s866.1», "e", some 4⟩], quote := "Class II (special controls)" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s878_4470 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.4470»,
+noncomputable def c_s866_4001 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.4001»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4470», "a", some 0⟩, rules := [{ kind := .definition, who := "surgeon's gloving cream", what := "ointment intended to lubricate hand before putting on glove", quote := "Surgeon's gloving cream is an" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4470», "b", some 1⟩, rules := [{ kind := .effect, who := "surgeon's gloving cream", what := "classified as class I general controls", quote := "Class I (general controls)." },
-        { kind := .exemption, who := "surgeon's gloving cream", what := "exempt from part 807 subpart E premarket notification", exc := ["limitations in § 878.9 apply"], refs := [⟨UsLaw.Cfr.T21.«s878.9», "", none⟩], quote := "exempt from the premarket notification" }] }],
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4001», "a", some 0⟩, rules := [{ kind := .definition, who := "multiplex respiratory panel", what := "in vitro diagnostic device for detection of emerging and common respiratory pathogens", quote := "is identified as an in vitro diagnostic" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4001», "b", some 1⟩, rules := [{ kind := .effect, who := "multiplex respiratory panel", what := "classified as Class II with special controls", refs := [⟨UsLaw.Cfr.T21.«s866.4001», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s866.4001», "b/2", some 3⟩, ⟨UsLaw.Cfr.T21.«s866.4001», "b/3", some 25⟩, ⟨UsLaw.Cfr.T21.«s866.4001», "b/4", some 33⟩, ⟨UsLaw.Cfr.T21.«s866.4001», "b/5", some 38⟩, ⟨UsLaw.Cfr.T21.«s866.4001», "b/6", some 44⟩], quote := "Class II (special controls)." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4001», "b/1", some 2⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "include specified intended use descriptions in labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "", none⟩], quote := "must include a description of what" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4001», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4001», "b/2/i", some 4⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "include device description and methodology in labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "", none⟩], quote := "A device description, including the parts" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4001», "b/2/ii", some 5⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "include analytical study performance characteristics in labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "", none⟩], quote := "Performance characteristics from analytical studies, including" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4001», "b/2/iii", some 6⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "include detailed user exposure minimization instructions in labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "", none⟩], quote := "Detailed instructions for minimizing the risk" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4001», "b/2/iv", some 7⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "include detailed carry-over contamination risk minimization instructions in labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "", none⟩], quote := "Detailed instructions for minimizing the risk of generating" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4001», "b/2/v", some 8⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "include warning that result interpretation requires experienced healthcare professionals in labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "", none⟩], quote := "A warning statement that the interpretation" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4001», "b/2/vi", some 9⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "include warning against attempting culture without appropriate biosafety facility in labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "", none⟩], quote := "A warning statement that culture should" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4001», "b/2/vii", some 10⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "include warning that positive common pathogen results do not rule out co-infection in labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "", none⟩], quote := "A warning statement that device positive" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4001», "b/2/viii", some 11⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "include warning that detected pathogen may not be definite disease cause in labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "", none⟩], quote := "A warning statement that respiratory pathogen(s)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4001», "b/2/ix", some 12⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "include warning that additional testing and clinical presentation are needed for diagnosis in labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "", none⟩], quote := "A warning statement that the use" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4001», "b/2/x", some 13⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "include statement that negative common pathogen results do not preclude infection in labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "", none⟩], quote := "A limiting statement that device negative" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4001», "b/2/xi", some 14⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "include limiting statement regarding in vivo analyte persistence and viability in labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "", none⟩], quote := "A limiting statement that analyte targets" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4001», "b/2/xii", some 15⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "include limiting statement that detection depends on proper specimen handling in labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "", none⟩], quote := "A limiting statement that detection of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4001», "b/2/xiii", some 16⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "include limiting statement of false positive risk from cross-contamination in labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "", none⟩], quote := "A limiting statement that there is" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4001», "b/2/xiv", some 17⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "include limiting statement of false negative risk from sequence variants in labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "", none⟩], quote := "A limiting statement that there is a risk of false negative results" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4001», "b/2/xv", some 18⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "include statement that performance was not established in immunocompromised patients in labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "", none⟩], quote := "A limiting statement that device performance" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4001», "b/2/xvi", some 19⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "include limiting statement regarding prevalence dependence and false positives in labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "", none⟩], quote := "A limiting statement that positive and" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4001», "b/2/xvii", some 20⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "include limiting statement on performance based on retrospective or contrived specimens", cond := ["performance estimated largely on banked or contrived specimens"], refs := [⟨UsLaw.Cfr.T21.«s809.10», "", none⟩], quote := "a limiting statement that the estimated" },
+        { kind := .duty, who := "device manufacturer", what := "include limiting statement restricting testing to patients meeting criteria", cond := ["intended use includes detection of emerging pathogens"], refs := [⟨UsLaw.Cfr.T21.«s809.10», "", none⟩], quote := "a limiting statement that testing with" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4001», "b/2/xix", some 21⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "include statement that positive emerging pathogen results are presumptive in labeling", cond := ["intended use includes detection of emerging pathogens"], refs := [⟨UsLaw.Cfr.T21.«s809.10», "", none⟩], quote := "positive results obtained with the device" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4001», "b/2/xx", some 22⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "include statement that negative emerging pathogen results do not preclude infection in labeling", cond := ["intended use includes detection of emerging pathogens"], refs := [⟨UsLaw.Cfr.T21.«s809.10», "", none⟩], quote := "negative results for the emerging respiratory" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4001», "b/2/xxi", some 23⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "include statement explaining negative emerging pathogen results and asymptomatic infection in labeling", cond := ["intended use includes detection of emerging pathogens"], refs := [⟨UsLaw.Cfr.T21.«s809.10», "", none⟩], quote := "negative results for the emerging respiratory pathogen may be due" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4001», "b/2/xxii", some 24⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "include statement requiring reporting of nationally notifiable Rare Diseases in labeling", cond := ["intended use includes detection of emerging pathogens"], refs := [⟨UsLaw.Cfr.T21.«s809.10», "", none⟩], quote := "a nationally notifiable Rare Disease of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4001», "b/3", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4001», "b/3/i", some 26⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "include clinical study performance results and detailed documentation in verification and validation", quote := "Performance results of an appropriate clinical" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4001», "b/3/ii", some 27⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "include analytical study results testing FDA reference panel in verification and validation", cond := ["intended use includes emerging pathogen with recommended panel"], quote := "design verification and validation must include" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4001», "b/3/iii", some 28⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "include risk mitigation strategy for post-market identification of mutations in validation", quote := "An appropriate risk mitigation strategy, including" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4001», "b/3/iv", some 29⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "include common pathogen characterization, algorithm description, and comparator evaluation in validation", cond := ["intended use includes detection of multiple common pathogens"], quote := "a detailed description of the identity," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4001», "b/3/v", some 30⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "include detailed device description and explanation of methodology in verification and validation", quote := "A detailed device description, including the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4001», "b/3/vi", some 31⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "include detailed description of device software in verification and validation", quote := "A detailed description of the device" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4001», "b/3/vii", some 32⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "include Influenza virus characterization, algorithm, clinical parameters, and evaluation in validation", cond := ["intended use includes Influenza A or B detection or differentiation"], quote := "a detailed description of the identity, phylogenetic relationship," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4001», "b/4", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4001», "b/4/i", some 34⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "include limiting statement on circulating Influenza A strains in labeling", cond := ["applicable"], refs := [⟨UsLaw.Cfr.T21.«s809.10», "", none⟩], quote := "a limiting statement that performance characteristics" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4001», "b/4/ii", some 35⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "include warning statement on suspected novel Influenza A virus handling in labeling", cond := ["applicable"], refs := [⟨UsLaw.Cfr.T21.«s809.10», "", none⟩], quote := "a warning statement that reads if" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4001», "b/4/iii", some 36⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "include interpretation instructions and recommendations for unexpected results in labeling", cond := ["interpretation combines multiple target outputs"], refs := [⟨UsLaw.Cfr.T21.«s809.10», "b/9", some 51⟩], quote := "must include a clear interpretation instruction" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4001», "b/4/iv", some 37⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "include statement requiring public health notification for unsubtypable Influenza A in labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "", none⟩], quote := "A limiting statement that if a" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4001», "b/5", some 38⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "perform annual analytical reactivity testing with contemporary influenza strains", quote := "The manufacturer must perform annual analytical" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4001», "b/5/i", some 39⟩, rules := [{ kind := .power, who := "FDA", what := "identify test strains and designate alternative source if unavailable from CDC", quote := "will be identified by FDA in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4001», "b/5/ii", some 40⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "conduct annual reactivity testing under FDA-accepted standardized protocol", quote := "The testing must be conducted according" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4001», "b/5/iii", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4001», "b/5/iii/A", some 42⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "include past 3 years reactivity test results physically in labeling", when := "by July 31 of each calendar year", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "Placing the results directly in the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4001», "b/5/iii/B", some 43⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "provide prominent website hyperlink to reactivity test data on accompanying labeling", when := "by July 31 of each calendar year", quote := "prominently providing a hyperlink to the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4001», "b/6", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4001», "b/6/i", some 45⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "test device with characterized viral samples per FDA protocol", cond := ["FD&C Act 564 action or PHS Act 319 emergency declared"], when := "within 30 days of FDA notification", quote := "the manufacturer must have testing performed" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4001», "b/6/ii", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4001», "b/6/ii/A", some 47⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "include emergency reactivity test results directly in physical labeling", when := "within 60 days of notification, for 3 years", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩], quote := "Placing the results directly in the device's labeling" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4001», "b/6/ii/B", some 48⟩, rules := [{ kind := .duty, who := "device manufacturer", what := "provide prominent website hyperlink to emergency reactivity test data on labeling", when := "within 60 days of notification, for 3 years", quote := "In a section of the device's" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48] }
+
+noncomputable def c_s866_4070 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.4070»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4070», "a", some 0⟩, rules := [{ kind := .definition, who := "RNA Preanalytical Systems", what := "devices intended to collect, store, transport specimens and stabilize intracellular RNA", quote := "are devices intended to collect, store," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4070», "b", some 1⟩, rules := [{ kind := .effect, who := "RNA Preanalytical Systems", what := "classified as Class II with specified special controls guidance", refs := [⟨UsLaw.Cfr.T21.«s866.1», "e", some 4⟩], quote := "Class II (special controls). The special" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s878_4490 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.4490»,
+noncomputable def c_s866_4100 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.4100»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4490», "a", some 0⟩, rules := [{ kind := .definition, who := "absorbable hemostatic agent or dressing", what := "absorbable device intended to accelerate clotting process of blood", quote := "An absorbable hemostatic agent or" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4490», "b", some 1⟩, rules := [{ kind := .effect, who := "absorbable hemostatic agent or dressing", what := "classified as class III", quote := "Class III." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4490», "c", some 2⟩, rules := [{ kind := .duty, who := "commercial distributor", what := "obtain section 515 approval before commercially distributing device", when := "As of May 28, 1976", refs := [⟨UsLaw.Cfr.T21.«s878.3», "", none⟩], quote := "an approval under section 515" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s878_4493 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.4493»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4493», "a", some 0⟩, rules := [{ kind := .definition, who := "absorbable poly(glycolide/l-lactide) surgical suture", what := "absorbable sterile flexible strand synthesized from glycolide and l-lactide copolymers", quote := "An absorbable poly(glycolide/l-lactide) surgical suture" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4493», "b", some 1⟩, rules := [{ kind := .effect, who := "absorbable poly(glycolide/l-lactide) surgical suture", what := "classified as class II subject to special controls", refs := [⟨UsLaw.Cfr.T21.«s878.1», "e", some 4⟩], quote := "Class II (special controls)." }] }],
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4100», "a", some 0⟩, rules := [{ kind := .definition, who := "complement reagent", what := "device consisting of complement serum protein from warm-blooded animal", quote := "is a device that consists of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4100», "b", some 1⟩, rules := [{ kind := .effect, who := "complement reagent", what := "classified as Class I general controls", quote := "Class I (general controls)." },
+        { kind := .exemption, who := "complement reagent", what := "exempt from premarket notification procedures subject to section 866.9 limitations", refs := [⟨UsLaw.Cfr.T21.«s866.9», "", none⟩], quote := "exempt from the premarket notification procedures" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s878_4494 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.4494»,
+noncomputable def c_s866_4500 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.4500»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4494», "a", some 0⟩, rules := [{ kind := .definition, who := "absorbable poly(hydroxybutyrate) surgical suture", what := "absorbable suture from prokaryotic cells produced by recombinant DNA technology", quote := "An absorbable poly(hydroxybutyrate) surgical suture" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4494», "b", some 1⟩, rules := [{ kind := .effect, who := "absorbable poly(hydroxybutyrate) surgical suture produced by recombinant DNA technology", what := "classified as class II subject to special controls", refs := [⟨UsLaw.Cfr.T21.«s878.1», "e", some 4⟩], quote := "Class II (special controls)." }] }],
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4500», "a", some 0⟩, rules := [{ kind := .definition, who := "Immunoelectrophoresis equipment", what := "device used for separating protein molecules with electrical power supply", quote := "is a device used for separating" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4500», "b", some 1⟩, rules := [{ kind := .effect, who := "Immunoelectrophoresis equipment", what := "classified as Class I general controls", quote := "Class I (general controls)." },
+        { kind := .exemption, who := "Immunoelectrophoresis equipment", what := "exempt from premarket notification procedures subject to section 866.9 limitations", refs := [⟨UsLaw.Cfr.T21.«s866.9», "", none⟩], quote := "exempt from the premarket notification procedures" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s878_4495 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.4495»,
+noncomputable def c_s866_4520 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.4520»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4495», "a", some 0⟩, rules := [{ kind := .definition, who := "stainless steel suture", what := "nonabsorbable 316L stainless steel surgical suture in sizes 12-0 through 10", quote := "A stainless steel suture is" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4495», "b", some 1⟩, rules := [{ kind := .effect, who := "stainless steel suture", what := "classified as class II subject to special controls", refs := [⟨UsLaw.Cfr.T21.«s878.1», "e", some 4⟩], quote := "Class II (special controls)." },
-        { kind := .exemption, who := "stainless steel suture", what := "exempt from part 807 subpart E premarket notification", cond := ["steel monofilament, uncoated, and without barbs"], exc := ["limitations in § 878.9 apply"], refs := [⟨UsLaw.Cfr.T21.«s878.9», "", none⟩], quote := "exempt from the premarket notification" }] }],
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4520», "a", some 0⟩, rules := [{ kind := .definition, who := "Immunofluorometer equipment", what := "device used to measure fluorescence of fluorochrome-labeled antigen-antibody complexes", quote := "is a device used to measure" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4520», "b", some 1⟩, rules := [{ kind := .effect, who := "Immunofluorometer equipment", what := "classified as Class I general controls", quote := "Class I (general controls)." },
+        { kind := .exemption, who := "Immunofluorometer equipment", what := "exempt from premarket notification procedures subject to section 866.9 limitations", refs := [⟨UsLaw.Cfr.T21.«s866.9», "", none⟩], quote := "exempt from the premarket notification procedures" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s878_4520 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.4520»,
+noncomputable def c_s866_4540 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.4540»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4520», "a", some 0⟩, rules := [{ kind := .definition, who := "polytetrafluoroethylene injectable", what := "injectable paste prosthetic device composed of polytetrafluoroethylene", quote := "Polytetrafluoroethylene injectable is an injectable" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4520», "b", some 1⟩, rules := [{ kind := .effect, who := "polytetrafluoroethylene injectable", what := "classified as class III", quote := "Class III." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4520», "c", some 2⟩, rules := [{ kind := .duty, who := "commercial distributor", what := "obtain section 515 approval before commercially distributing device", when := "As of May 28, 1976", refs := [⟨UsLaw.Cfr.T21.«s878.3», "", none⟩], quote := "an approval under section 515" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s878_4550 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.4550»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4550», "a", some 0⟩, rules := [{ kind := .definition, who := "autofluorescence detection device for general surgery and dermatological use", what := "adjunct tool using autofluorescence to detect tissues or structures", quote := "An autofluorescence detection device for" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4550», "b", some 1⟩, rules := [{ kind := .effect, who := "autofluorescence detection device for general surgery and dermatological use", what := "classified as class II subject to special controls", quote := "Class II (special controls)." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4550», "b/1", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "characterize autofluorescent signal detection ability through in vivo testing", quote := "In vivo testing under anticipated" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4550», "b/2", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate patient-contacting components of device are biocompatible", quote := "patient-contacting components of the device" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4550», "b/3", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate electromagnetic compatibility and electrical, mechanical, and thermal safety", quote := "Performance testing must demonstrate the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4550», "b/4", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "perform software verification, validation, and hazard analysis", quote := "Software verification, validation, and hazard" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4550», "b/5", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate sterility of patient-contacting components through performance testing", quote := "Performance testing must demonstrate the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4550», "b/6", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "support shelf life of sterile components by performance testing", quote := "Performance testing must support the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4550», "b/7", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate laser and light safety for eye, tissue, and skin", quote := "Performance testing must demonstrate laser" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4550», "b/8", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4550», "b/8/i", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include instructions for use in labeling", quote := "Instructions for use;" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4550», "b/8/ii", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detection performance characteristics in labeling", quote := "The detection performance characteristics of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4550», "b/8/iii", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include shelf life for sterile components in labeling", quote := "A shelf life for any" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s878_4580 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.4580»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4580», "a", some 0⟩, rules := [{ kind := .definition, who := "surgical lamp", what := "device intended to provide visible illumination of surgical field or patient", quote := "A surgical lamp (including a" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4580», "b", some 1⟩, rules := [{ kind := .effect, who := "surgical lamp", what := "classified as class II special controls", quote := "Class II (special controls)." },
-        { kind := .exemption, who := "surgical lamp", what := "exempt from part 807 subpart E premarket notification", cond := ["specified operating room, instrument, floor, endoscopic, or other listed lamp"], exc := ["limitations in § 878.9 apply"], refs := [⟨UsLaw.Cfr.T21.«s878.9», "", none⟩], quote := "exempt from the premarket notification" }] }],
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4540», "a", some 0⟩, rules := [{ kind := .definition, who := "Immunonephelometer equipment", what := "device that measures light scattering from antigen-antibody complexes", quote := "is a device that measures light" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4540», "b", some 1⟩, rules := [{ kind := .effect, who := "Immunonephelometer equipment", what := "classified as Class I general controls", quote := "Class I (general controls)." },
+        { kind := .exemption, who := "Immunonephelometer equipment", what := "exempt from premarket notification procedures subject to section 866.9 limitations", refs := [⟨UsLaw.Cfr.T21.«s866.9», "", none⟩], quote := "exempt from the premarket notification procedures" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s878_4590 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s878.4590»,
+noncomputable def c_s866_4600 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.4600»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4590», "a", some 0⟩, rules := [{ kind := .definition, who := "Focused Ultrasound Stimulator System for Aesthetic Use", what := "device using focused ultrasound producing localized motion for heating or membrane disruption", quote := "A Focused Ultrasound Stimulator System" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s878.4590», "b", some 1⟩, rules := [{ kind := .effect, who := "Focused Ultrasound Stimulator System for Aesthetic Use", what := "classified as class II subject to special controls", refs := [⟨UsLaw.Cfr.T21.«s878.1», "e", some 4⟩], quote := "Class II (special controls)." }] }],
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4600», "a", some 0⟩, rules := [{ kind := .definition, who := "ouchterlony agar plate for clinical use", what := "device containing agar gel used to examine antigen-antibody reactions", quote := "An ouchterlony agar plate for clinical" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4600», "b", some 1⟩, rules := [{ kind := .effect, who := "ouchterlony agar plate for clinical use", what := "classified as class I general controls", refs := [⟨UsLaw.Cfr.T21.«s866.4600», "a", some 0⟩], quote := "Class I (general controls)." },
+        { kind := .exemption, who := "ouchterlony agar plate for clinical use", what := "exempt from premarket notification procedures", exc := ["limited under 21 CFR 866.9"], refs := [⟨UsLaw.Cfr.T21.«s866.9», "", none⟩, ⟨UsLaw.Cfr.T21.«s866.4600», "a", some 0⟩], quote := "exempt from the premarket notification procedures" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def all : List Coverage := [c_s876_5012, c_s876_5015, c_s876_5020, c_s876_5021, c_s876_5025, c_s876_5026, c_s876_5030, c_s876_5090, c_s876_5100, c_s876_5130, c_s876_5140, c_s876_5160, c_s876_5210, c_s876_5220, c_s876_5250, c_s876_5270, c_s876_5280, c_s876_5290, c_s876_5305, c_s876_5310, c_s876_5320, c_s876_5330, c_s876_5340, c_s876_5360, c_s876_5365, c_s876_5450, c_s876_5470, c_s876_5510, c_s876_5520, c_s876_5530, c_s876_5540, c_s876_5550, c_s876_5600, c_s876_5630, c_s876_5665, c_s876_5820, c_s876_5830, c_s876_5860, c_s876_5861, c_s876_5862, c_s876_5870, c_s876_5880, c_s876_5885, c_s876_5895, c_s876_5900, c_s876_5920, c_s876_5930, c_s876_5940, c_s876_5955, c_s876_5960, c_s876_5970, c_s876_5980, c_s876_5981, c_s876_5982, c_s876_5983, c_s876_5985, c_s876_5990, c_s878_1, c_s878_1800, c_s878_1820, c_s878_1830, c_s878_3, c_s878_3250, c_s878_3300, c_s878_3500, c_s878_3510, c_s878_3530, c_s878_3540, c_s878_3550, c_s878_3590, c_s878_3610, c_s878_3680, c_s878_3720, c_s878_3750, c_s878_3800, c_s878_3900, c_s878_3910, c_s878_3925, c_s878_4010, c_s878_4011, c_s878_4014, c_s878_4015, c_s878_4018, c_s878_4020, c_s878_4022, c_s878_4025, c_s878_4040, c_s878_4100, c_s878_4160, c_s878_4165, c_s878_4200, c_s878_4300, c_s878_4320, c_s878_4340, c_s878_4350, c_s878_4360, c_s878_4370, c_s878_4371, c_s878_4380, c_s878_4400, c_s878_4405, c_s878_4410, c_s878_4420, c_s878_4425, c_s878_4430, c_s878_4440, c_s878_4450, c_s878_4452, c_s878_4454, c_s878_4456, c_s878_4460, c_s878_4470, c_s878_4490, c_s878_4493, c_s878_4494, c_s878_4495, c_s878_4520, c_s878_4550, c_s878_4580, c_s878_4590]
+noncomputable def c_s866_4700 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.4700»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4700», "a", some 0⟩, rules := [{ kind := .definition, who := "automated FISH enumeration system", what := "device consisting of automated scanning microscope, image analysis, customized software", quote := "An automated FISH enumeration system is" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4700», "b", some 1⟩, rules := [{ kind := .effect, who := "automated FISH enumeration system", what := "classified as class II special controls", refs := [⟨UsLaw.Cfr.T21.«s866.4700», "a", some 0⟩], quote := "Class II (special controls)." },
+        { kind := .other, who := "FDA", what := "establishes special control guidance document for automated FISH enumeration systems", refs := [⟨UsLaw.Cfr.T21.«s866.1», "e", some 4⟩, ⟨UsLaw.Cfr.T21.«s866.4700», "a", some 0⟩], quote := "The special control is FDA's guidance" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_4750 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.4750»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4750», "a", some 0⟩, rules := [{ kind := .definition, who := "automated indirect immunofluorescence microscope and software-assisted system", what := "device that acquires, analyzes, stores, and displays indirect immunofluorescent slides", quote := "An automated indirect immunofluorescence microscope and" },
+        { kind := .duty, who := "trained operator", what := "confirm results generated with the device", refs := [⟨UsLaw.Cfr.T21.«s866.4750», "a", some 0⟩], quote := "A trained operator must confirm results" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4750», "b", some 1⟩, rules := [{ kind := .effect, who := "automated indirect immunofluorescence microscope and software-assisted system", what := "classified as class II special controls", refs := [⟨UsLaw.Cfr.T21.«s866.4750», "a", some 0⟩], quote := "Class II (special controls)." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4750», "b/1", some 2⟩, rules := [{ kind := .duty, who := "device labeler", what := "reference legally marketed assays intended for use with the device", refs := [⟨UsLaw.Cfr.T21.«s866.4750», "a", some 0⟩], quote := "The labeling for the device must" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4750», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4750», "b/2/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4750», "b/2/i/A", some 5⟩, rules := [{ kind := .duty, who := "premarket notification submitter", what := "include detailed description of instrumentation, equipment, and nonstandard equipment illustrations", refs := [⟨UsLaw.Cfr.T21.«s866.4750», "a", some 0⟩], quote := "A detailed description of instrumentation and" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4750», "b/2/i/B", some 6⟩, rules := [{ kind := .duty, who := "premarket notification submitter", what := "include detailed documentation of stand-alone and hardware-incorporated software", refs := [⟨UsLaw.Cfr.T21.«s866.4750», "a", some 0⟩], quote := "Detailed documentation of the software, including," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4750», "b/2/i/C", some 7⟩, rules := [{ kind := .duty, who := "premarket notification submitter", what := "include detailed description of internal and external quality controls", refs := [⟨UsLaw.Cfr.T21.«s866.4750», "a", some 0⟩], quote := "A detailed description of appropriate internal" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4750», "b/2/i/D", some 8⟩, rules := [{ kind := .duty, who := "premarket notification submitter", what := "include detailed description and specifications for sample preparation, processing, storage", refs := [⟨UsLaw.Cfr.T21.«s866.4750», "a", some 0⟩], quote := "Detailed description and specifications for sample" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4750», "b/2/i/E", some 9⟩, rules := [{ kind := .duty, who := "premarket notification submitter", what := "include methodology and protocols for detecting fluorescence and visualizing results", refs := [⟨UsLaw.Cfr.T21.«s866.4750», "a", some 0⟩], quote := "Methodology and protocols for detecting fluorescence" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4750», "b/2/i/F", some 10⟩, rules := [{ kind := .duty, who := "premarket notification submitter", what := "include detailed specification of criteria for interpretation and reporting", refs := [⟨UsLaw.Cfr.T21.«s866.4750», "a", some 0⟩], quote := "Detailed specification of the criteria for" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4750», "b/2/ii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4750», "b/2/ii/A", some 12⟩, rules := [{ kind := .duty, who := "premarket notification submitter", what := "include comparison study between manual method, device, and softwareless digital reading", refs := [⟨UsLaw.Cfr.T21.«s866.4750», "a", some 0⟩], quote := "A comparison study of the results" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4750», "b/2/ii/B", some 13⟩, rules := [{ kind := .duty, who := "premarket notification submitter", what := "establish clinical performance comparing multi-site device results to US diagnostic standard", refs := [⟨UsLaw.Cfr.T21.«s866.4750», "a", some 0⟩], quote := "Device clinical performance established by comparing" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4750», "b/2/ii/C", some 14⟩, rules := [{ kind := .duty, who := "premarket notification submitter", what := "include device precision and reproducibility data across required test variables", refs := [⟨UsLaw.Cfr.T21.«s866.4750», "a", some 0⟩], quote := "Device precision/reproducibility data generated from" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4750», "b/2/ii/D", some 15⟩, rules := [{ kind := .duty, who := "premarket notification submitter", what := "include device linearity data covering assay measuring range", cond := ["applicable"], refs := [⟨UsLaw.Cfr.T21.«s866.4750», "a", some 0⟩], quote := "Device linearity data generated from patient" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4750», "b/2/ii/E", some 16⟩, rules := [{ kind := .duty, who := "premarket notification submitter", what := "include analytical sensitivity data including blank, detection, and quantitation limits", cond := ["applicable"], refs := [⟨UsLaw.Cfr.T21.«s866.4750», "a", some 0⟩], quote := "Device analytical sensitivity data, including limit" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4750», "b/2/ii/F", some 17⟩, rules := [{ kind := .duty, who := "premarket notification submitter", what := "include device assay specific cutoff", cond := ["applicable"], refs := [⟨UsLaw.Cfr.T21.«s866.4750», "a", some 0⟩], quote := "Device assay specific cutoff, if applicable" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4750», "b/2/ii/G", some 18⟩, rules := [{ kind := .duty, who := "premarket notification submitter", what := "include analytical specificity data including endogenous and exogenous interference", cond := ["applicable"], refs := [⟨UsLaw.Cfr.T21.«s866.4750», "a", some 0⟩], quote := "Device analytical specificity data, including interference" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4750», "b/2/ii/H", some 19⟩, rules := [{ kind := .duty, who := "premarket notification submitter", what := "include device instrument carryover data", cond := ["applicable"], refs := [⟨UsLaw.Cfr.T21.«s866.4750», "a", some 0⟩], quote := "Device instrument carryover data, if applicable" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4750», "b/2/ii/I", some 20⟩, rules := [{ kind := .duty, who := "premarket notification submitter", what := "include device stability data including real-time storage times and temperatures", cond := ["applicable"], refs := [⟨UsLaw.Cfr.T21.«s866.4750», "a", some 0⟩], quote := "Device stability data including real-time stability" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4750», "b/2/ii/J", some 21⟩, rules := [{ kind := .duty, who := "premarket notification submitter", what := "include reference material traceability and calibrator/control value assignment descriptions", cond := ["applicable"], refs := [⟨UsLaw.Cfr.T21.«s866.4750», "a", some 0⟩], quote := "Information on traceability to a reference" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4750», "b/2/iii", some 22⟩, rules := [{ kind := .duty, who := "premarket notification submitter", what := "identify risk mitigation elements and describe risk-mitigating directions for use", refs := [⟨UsLaw.Cfr.T21.«s866.4750», "a", some 0⟩], quote := "Identification of risk mitigation elements used" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4750», "b/3", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4750», "b/3/i", some 24⟩, rules := [{ kind := .duty, who := "device labeler", what := "include specified warning statement restricting use to trained operator", refs := [⟨UsLaw.Cfr.T21.«s809.10», "", none⟩, ⟨UsLaw.Cfr.T21.«s866.4750», "a", some 0⟩], quote := "A warning statement that reads “The" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4750», "b/3/ii", some 25⟩, rules := [{ kind := .duty, who := "device labeler", what := "include specified warning statement requiring operator confirmation of software results", refs := [⟨UsLaw.Cfr.T21.«s809.10», "", none⟩, ⟨UsLaw.Cfr.T21.«s866.4750», "a", some 0⟩], quote := "A warning statement that reads “All" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4750», "b/3/iii", some 26⟩, rules := [{ kind := .duty, who := "device labeler", what := "include specified warning statement restricting reagents to indicated ones", refs := [⟨UsLaw.Cfr.T21.«s809.10», "", none⟩, ⟨UsLaw.Cfr.T21.«s866.4750», "a", some 0⟩], quote := "A warning statement that reads “This" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4750», "b/3/iv", some 27⟩, rules := [{ kind := .duty, who := "device labeler", what := "include description and summary of paragraph (b)(2)(ii) performance protocols and studies", cond := ["applicable"], refs := [⟨UsLaw.Cfr.T21.«s809.10», "", none⟩, ⟨UsLaw.Cfr.T21.«s866.4750», "b/2/ii", some 11⟩], quote := "A description of the protocol and" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
+
+noncomputable def c_s866_4800 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.4800»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4800», "a", some 0⟩, rules := [{ kind := .definition, who := "radial immunodiffusion plate for clinical use", what := "plastic plate with agar gel containing antiserum added", quote := "A radial immunodiffusion plate for clinical" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4800», "b", some 1⟩, rules := [{ kind := .effect, who := "radial immunodiffusion plate for clinical use", what := "classified as class I general controls", refs := [⟨UsLaw.Cfr.T21.«s866.4800», "a", some 0⟩], quote := "Class I (general controls)." },
+        { kind := .exemption, who := "radial immunodiffusion plate for clinical use", what := "exempt from premarket notification procedures", exc := ["limited under 21 CFR 866.9"], refs := [⟨UsLaw.Cfr.T21.«s866.9», "", none⟩, ⟨UsLaw.Cfr.T21.«s866.4800», "a", some 0⟩], quote := "exempt from the premarket notification procedures" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_4830 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.4830»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4830», "a", some 0⟩, rules := [{ kind := .definition, who := "rocket immunoelectrophoresis equipment for clinical use", what := "device used to test proteins using rocket immunoelectrophoresis", quote := "Rocket immunoelectrophoresis equipment for clinical use" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4830», "b", some 1⟩, rules := [{ kind := .effect, who := "rocket immunoelectrophoresis equipment for clinical use", what := "classified as class I general controls", refs := [⟨UsLaw.Cfr.T21.«s866.4830», "a", some 0⟩], quote := "Class I (general controls)." },
+        { kind := .exemption, who := "rocket immunoelectrophoresis equipment for clinical use", what := "exempt from premarket notification procedures", exc := ["limited under 21 CFR 866.9"], refs := [⟨UsLaw.Cfr.T21.«s866.9», "", none⟩, ⟨UsLaw.Cfr.T21.«s866.4830», "a", some 0⟩], quote := "exempt from the premarket notification procedures" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_4900 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.4900»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4900», "a", some 0⟩, rules := [{ kind := .definition, who := "support gel for clinical use", what := "agar or agarose preparation used when measuring protein molecules", quote := "A support gel for clinical use" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.4900», "b", some 1⟩, rules := [{ kind := .effect, who := "support gel for clinical use", what := "classified as class I general controls", refs := [⟨UsLaw.Cfr.T21.«s866.4900», "a", some 0⟩], quote := "Class I (general controls)." },
+        { kind := .exemption, who := "support gel for clinical use", what := "exempt from premarket notification procedures", exc := ["limited under 21 CFR 866.9"], refs := [⟨UsLaw.Cfr.T21.«s866.9», "", none⟩, ⟨UsLaw.Cfr.T21.«s866.4900», "a", some 0⟩], quote := "exempt from the premarket notification procedures" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_5040 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.5040»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.5040», "a", some 0⟩, rules := [{ kind := .definition, who := "albumin immunological test system", what := "device consisting of reagents used to immunochemically measure albumin", quote := "An albumin immunological test system is" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.5040», "b", some 1⟩, rules := [{ kind := .effect, who := "albumin immunological test system", what := "classified as class II special controls", refs := [⟨UsLaw.Cfr.T21.«s866.5040», "a", some 0⟩], quote := "Class II (special controls)." },
+        { kind := .exemption, who := "albumin immunological test system", what := "exempt from premarket notification procedures", exc := ["limited under 21 CFR 866.9"], refs := [⟨UsLaw.Cfr.T21.«s866.9», "", none⟩, ⟨UsLaw.Cfr.T21.«s866.5040», "a", some 0⟩], quote := "exempt from the premarket notification procedures" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_5060 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.5060»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.5060», "a", some 0⟩, rules := [{ kind := .definition, who := "prealbumin immunological test system", what := "device consisting of reagents used to immunochemically measure prealbumin", quote := "A prealbumin immunological test system is" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.5060», "b", some 1⟩, rules := [{ kind := .effect, who := "prealbumin immunological test system", what := "classified as class I general controls", refs := [⟨UsLaw.Cfr.T21.«s866.5060», "a", some 0⟩], quote := "Class I (general controls)." },
+        { kind := .exemption, who := "prealbumin immunological test system", what := "exempt from premarket notification procedures", exc := ["limited under 21 CFR 866.9"], refs := [⟨UsLaw.Cfr.T21.«s866.9», "", none⟩, ⟨UsLaw.Cfr.T21.«s866.5060», "a", some 0⟩], quote := "exempt from the premarket notification procedures" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_5065 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.5065»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.5065», "a", some 0⟩, rules := [{ kind := .definition, who := "human allotypic marker immunological test system", what := "device consisting of reagents used to identify human protein allotypic markers", quote := "A human allotypic marker immunological test" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.5065», "b", some 1⟩, rules := [{ kind := .effect, who := "human allotypic marker immunological test system", what := "classified as class I general controls", refs := [⟨UsLaw.Cfr.T21.«s866.5065», "a", some 0⟩], quote := "Class I (general controls)." },
+        { kind := .exemption, who := "human allotypic marker immunological test system", what := "exempt from premarket notification procedures", exc := ["limited under 21 CFR 866.9"], refs := [⟨UsLaw.Cfr.T21.«s866.9», "", none⟩, ⟨UsLaw.Cfr.T21.«s866.5065», "a", some 0⟩], quote := "exempt from the premarket notification procedures" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_5080 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.5080»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.5080», "a", some 0⟩, rules := [{ kind := .definition, who := "alpha-1-antichymotrypsin immunological test system", what := "device consisting of reagents used to immunochemically measure alpha-1-antichymotrypsin", quote := "An alpha-1-antichymotrypsin immunological test system" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.5080», "b", some 1⟩, rules := [{ kind := .effect, who := "alpha-1-antichymotrypsin immunological test system", what := "classified as class II performance standards", refs := [⟨UsLaw.Cfr.T21.«s866.5080», "a", some 0⟩], quote := "Class II (performance standards)." }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_5090 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.5090»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.5090», "a", some 0⟩, rules := [{ kind := .definition, who := "antimitochondrial antibody immunological test system", what := "device consisting of reagents used to immunochemically measure antimitochondrial antibodies", quote := "An antimitochondrial antibody immunological test system" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.5090», "b", some 1⟩, rules := [{ kind := .effect, who := "antimitochondrial antibody immunological test system", what := "classified as class II performance standards", refs := [⟨UsLaw.Cfr.T21.«s866.5090», "a", some 0⟩], quote := "Class II (performance standards)." }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_5100 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.5100»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.5100», "a", some 0⟩, rules := [{ kind := .definition, who := "antinuclear antibody immunological test system", what := "device consisting of reagents used to immunochemically measure antinuclear antibodies", quote := "An antinuclear antibody immunological test system" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.5100», "b", some 1⟩, rules := [{ kind := .effect, who := "antinuclear antibody immunological test system", what := "classified as class II performance standards", refs := [⟨UsLaw.Cfr.T21.«s866.5100», "a", some 0⟩], quote := "Class II (performance standards)." }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_5110 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.5110»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.5110», "a", some 0⟩, rules := [{ kind := .definition, who := "antiparietal antibody immunological test system", what := "device consisting of reagents used to immunochemically measure gastric parietal antibodies", quote := "An antiparietal antibody immunological test system" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.5110», "b", some 1⟩, rules := [{ kind := .effect, who := "antiparietal antibody immunological test system", what := "classified as class II performance standards", refs := [⟨UsLaw.Cfr.T21.«s866.5110», "a", some 0⟩], quote := "Class II (performance standards)." }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_5120 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.5120»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.5120», "a", some 0⟩, rules := [{ kind := .definition, who := "antismooth muscle antibody immunological test system", what := "device consisting of reagents used to immunochemically measure antismooth muscle antibodies", quote := "An antismooth muscle antibody immunological test" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.5120», "b", some 1⟩, rules := [{ kind := .effect, who := "antismooth muscle antibody immunological test system", what := "classified as class II performance standards", refs := [⟨UsLaw.Cfr.T21.«s866.5120», "a", some 0⟩], quote := "Class II (performance standards)." }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_5130 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.5130»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.5130», "a", some 0⟩, rules := [{ kind := .definition, who := "alpha-1-antitrypsin immunological test system", what := "device consisting of reagents used to immunochemically measure alpha-1-antitrypsin", quote := "An alpha-1-antitrypsin immunological test system" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.5130», "b", some 1⟩, rules := [{ kind := .effect, who := "alpha-1-antitrypsin immunological test system", what := "classified as class II performance standards", refs := [⟨UsLaw.Cfr.T21.«s866.5130», "a", some 0⟩], quote := "Class II (performance standards)." }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_5150 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.5150»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.5150», "a", some 0⟩, rules := [{ kind := .definition, who := "Bence-Jones proteins immunological test system", what := "device consisting of reagents used to immunochemically measure Bence-Jones proteins", quote := "A Bence-Jones proteins immunological test system" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.5150», "b", some 1⟩, rules := [{ kind := .effect, who := "Bence-Jones proteins immunological test system", what := "classified as class II performance standards", refs := [⟨UsLaw.Cfr.T21.«s866.5150», "a", some 0⟩], quote := "Class II (performance standards)." }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_5160 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.5160»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.5160», "a", some 0⟩, rules := [{ kind := .definition, who := "beta-globulin immunological test system", what := "device consisting of reagents used to immunochemically measure beta globulins", quote := "A beta-globulin immunological test system is" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.5160», "b", some 1⟩, rules := [{ kind := .effect, who := "beta-globulin immunological test system", what := "classified as class I general controls", refs := [⟨UsLaw.Cfr.T21.«s866.5160», "a", some 0⟩], quote := "Class I (general controls)." },
+        { kind := .exemption, who := "beta-globulin immunological test system", what := "exempt from premarket notification procedures", exc := ["limited under 21 CFR 866.9"], refs := [⟨UsLaw.Cfr.T21.«s866.9», "", none⟩, ⟨UsLaw.Cfr.T21.«s866.5160», "a", some 0⟩], quote := "exempt from the premarket notification procedures" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_5170 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.5170»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.5170», "a", some 0⟩, rules := [{ kind := .definition, who := "breast milk immunological test system", what := "device consisting of reagents used to immunochemically measure breast milk proteins", quote := "A breast milk immunological test system" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.5170», "b", some 1⟩, rules := [{ kind := .effect, who := "breast milk immunological test system", what := "classified as class I general controls", refs := [⟨UsLaw.Cfr.T21.«s866.5170», "a", some 0⟩], quote := "Class I (general controls)." },
+        { kind := .exemption, who := "breast milk immunological test system", what := "exempt from premarket notification procedures", exc := ["limited under 21 CFR 866.9"], refs := [⟨UsLaw.Cfr.T21.«s866.9», "", none⟩, ⟨UsLaw.Cfr.T21.«s866.5170», "a", some 0⟩], quote := "exempt from the premarket notification procedures" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_5180 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.5180»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.5180», "a", some 0⟩, rules := [{ kind := .definition, who := "fecal calprotectin immunological test system", what := "in vitro diagnostic device used to quantitatively immunochemically measure fecal calprotectin", quote := "A fecal calprotectin immunological test system" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.5180», "b", some 1⟩, rules := [{ kind := .effect, who := "fecal calprotectin immunological test system", what := "classified as class II special controls", refs := [⟨UsLaw.Cfr.T21.«s866.5180», "a", some 0⟩], quote := "Class II (special controls)." },
+        { kind := .other, who := "FDA", what := "establishes special control guidance document for fecal calprotectin immunological test systems", refs := [⟨UsLaw.Cfr.T21.«s866.1», "e", some 4⟩, ⟨UsLaw.Cfr.T21.«s866.5180», "a", some 0⟩], quote := "The special control for these devices" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_5200 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.5200»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.5200», "a", some 0⟩, rules := [{ kind := .definition, who := "carbonic anhydrase B and C immunological test system", what := "device consisting of reagents used to measure specific carbonic anhydrase proteins", quote := "A carbonic anhydrase B and C" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.5200», "b", some 1⟩, rules := [{ kind := .effect, who := "carbonic anhydrase B and C immunological test system", what := "classified as class I general controls", refs := [⟨UsLaw.Cfr.T21.«s866.5200», "a", some 0⟩], quote := "Class I (general controls)." },
+        { kind := .exemption, who := "carbonic anhydrase B and C immunological test system", what := "exempt from premarket notification procedures", exc := ["limited under 21 CFR 866.9"], refs := [⟨UsLaw.Cfr.T21.«s866.9», "", none⟩, ⟨UsLaw.Cfr.T21.«s866.5200», "a", some 0⟩], quote := "exempt from the premarket notification procedures" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_5210 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.5210»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.5210», "a", some 0⟩, rules := [{ kind := .definition, who := "ceruloplasmin immunological test system", what := "device consisting of reagents used to immunochemically measure ceruloplasmin", quote := "A ceruloplasmin immunological test system is" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.5210», "b", some 1⟩, rules := [{ kind := .effect, who := "ceruloplasmin immunological test system", what := "classified as class II special controls", refs := [⟨UsLaw.Cfr.T21.«s866.5210», "a", some 0⟩], quote := "Class II (special controls)." },
+        { kind := .exemption, who := "ceruloplasmin immunological test system", what := "exempt from premarket notification procedures", exc := ["limited under 21 CFR 866.9"], refs := [⟨UsLaw.Cfr.T21.«s866.9», "", none⟩, ⟨UsLaw.Cfr.T21.«s866.5210», "a", some 0⟩], quote := "exempt from the premarket notification procedures" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_5220 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.5220»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.5220», "a", some 0⟩, rules := [{ kind := .definition, who := "Cohn fraction II immunological test system", what := "device consisting of reagents containing or measuring plasma IgG gamma globulins", quote := "A Cohn fraction II immunological test" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.5220», "b", some 1⟩, rules := [{ kind := .effect, who := "Cohn fraction II immunological test system", what := "classified as class I general controls", refs := [⟨UsLaw.Cfr.T21.«s866.5220», "a", some 0⟩], quote := "Class I (general controls)." },
+        { kind := .exemption, who := "Cohn fraction II immunological test system", what := "exempt from premarket notification procedures", exc := ["limited under 21 CFR 866.9"], refs := [⟨UsLaw.Cfr.T21.«s866.9», "", none⟩, ⟨UsLaw.Cfr.T21.«s866.5220», "a", some 0⟩], quote := "exempt from the premarket notification procedures" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s866_5230 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s866.5230»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s866.5230», "a", some 0⟩, rules := [{ kind := .definition, who := "colostrum immunological test system", what := "device consisting of reagents used to immunochemically measure colostrum proteins", quote := "A colostrum immunological test system is" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s866.5230», "b", some 1⟩, rules := [{ kind := .effect, who := "colostrum immunological test system", what := "classified as class I general controls", refs := [⟨UsLaw.Cfr.T21.«s866.5230», "a", some 0⟩], quote := "Class I (general controls)." },
+        { kind := .exemption, who := "colostrum immunological test system", what := "exempt from premarket notification procedures", exc := ["limited under 21 CFR 866.9"], refs := [⟨UsLaw.Cfr.T21.«s866.9», "", none⟩, ⟨UsLaw.Cfr.T21.«s866.5230», "a", some 0⟩], quote := "exempt from the premarket notification procedures" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def all : List Coverage := [c_s866_3215, c_s866_3220, c_s866_3225, c_s866_3230, c_s866_3231, c_s866_3235, c_s866_3236, c_s866_3240, c_s866_3250, c_s866_3255, c_s866_3270, c_s866_3280, c_s866_3290, c_s866_3300, c_s866_3305, c_s866_3307, c_s866_3309, c_s866_3310, c_s866_3320, c_s866_3328, c_s866_3330, c_s866_3332, c_s866_3336, c_s866_3340, c_s866_3350, c_s866_3355, c_s866_3360, c_s866_3361, c_s866_3365, c_s866_3367, c_s866_3370, c_s866_3372, c_s866_3373, c_s866_3375, c_s866_3376, c_s866_3378, c_s866_3380, c_s866_3385, c_s866_3390, c_s866_3393, c_s866_3395, c_s866_3400, c_s866_3402, c_s866_3405, c_s866_3410, c_s866_3415, c_s866_3460, c_s866_3470, c_s866_3480, c_s866_3490, c_s866_3500, c_s866_3510, c_s866_3520, c_s866_3550, c_s866_3600, c_s866_3630, c_s866_3660, c_s866_3680, c_s866_3700, c_s866_3720, c_s866_3740, c_s866_3780, c_s866_3820, c_s866_3830, c_s866_3850, c_s866_3860, c_s866_3870, c_s866_3900, c_s866_3920, c_s866_3930, c_s866_3935, c_s866_3940, c_s866_3945, c_s866_3946, c_s866_3950, c_s866_3955, c_s866_3956, c_s866_3957, c_s866_3958, c_s866_3960, c_s866_3966, c_s866_3970, c_s866_3975, c_s866_3980, c_s866_3981, c_s866_3982, c_s866_3983, c_s866_3984, c_s866_3985, c_s866_3988, c_s866_3990, c_s866_4001, c_s866_4070, c_s866_4100, c_s866_4500, c_s866_4520, c_s866_4540, c_s866_4600, c_s866_4700, c_s866_4750, c_s866_4800, c_s866_4830, c_s866_4900, c_s866_5040, c_s866_5060, c_s866_5065, c_s866_5080, c_s866_5090, c_s866_5100, c_s866_5110, c_s866_5120, c_s866_5130, c_s866_5150, c_s866_5160, c_s866_5170, c_s866_5180, c_s866_5200, c_s866_5210, c_s866_5220, c_s866_5230]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s876_5012, c_s876_5015, c_s876_5020, c_s876_5021, c_s876_5025, c_s876_5026, c_s876_5030, c_s876_5090, c_s876_5100, c_s876_5130, c_s876_5140, c_s876_5160, c_s876_5210, c_s876_5220, c_s876_5250, c_s876_5270, c_s876_5280, c_s876_5290, c_s876_5305, c_s876_5310, c_s876_5320, c_s876_5330, c_s876_5340, c_s876_5360, c_s876_5365, c_s876_5450, c_s876_5470, c_s876_5510, c_s876_5520, c_s876_5530, c_s876_5540, c_s876_5550].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s876_5600, c_s876_5630, c_s876_5665, c_s876_5820, c_s876_5830, c_s876_5860, c_s876_5861, c_s876_5862, c_s876_5870, c_s876_5880, c_s876_5885, c_s876_5895, c_s876_5900, c_s876_5920, c_s876_5930, c_s876_5940, c_s876_5955, c_s876_5960, c_s876_5970, c_s876_5980, c_s876_5981, c_s876_5982, c_s876_5983, c_s876_5985, c_s876_5990, c_s878_1, c_s878_1800, c_s878_1820].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s878_1830, c_s878_3, c_s878_3250, c_s878_3300, c_s878_3500, c_s878_3510, c_s878_3530, c_s878_3540, c_s878_3550, c_s878_3590, c_s878_3610, c_s878_3680, c_s878_3720, c_s878_3750, c_s878_3800, c_s878_3900, c_s878_3910, c_s878_3925, c_s878_4010, c_s878_4011, c_s878_4014, c_s878_4015, c_s878_4018, c_s878_4020, c_s878_4022, c_s878_4025, c_s878_4040, c_s878_4100, c_s878_4160, c_s878_4165, c_s878_4200, c_s878_4300, c_s878_4320, c_s878_4340, c_s878_4350, c_s878_4360, c_s878_4370, c_s878_4371, c_s878_4380, c_s878_4400, c_s878_4405, c_s878_4410, c_s878_4420, c_s878_4425, c_s878_4430, c_s878_4440, c_s878_4450, c_s878_4452, c_s878_4454].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s878_4456, c_s878_4460, c_s878_4470, c_s878_4490, c_s878_4493, c_s878_4494, c_s878_4495, c_s878_4520, c_s878_4550, c_s878_4580, c_s878_4590].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s866_3215, c_s866_3220, c_s866_3225, c_s866_3230, c_s866_3231, c_s866_3235, c_s866_3236, c_s866_3240, c_s866_3250, c_s866_3255, c_s866_3270, c_s866_3280, c_s866_3290, c_s866_3300, c_s866_3305, c_s866_3307, c_s866_3309, c_s866_3310, c_s866_3320, c_s866_3328, c_s866_3330, c_s866_3332, c_s866_3336, c_s866_3340, c_s866_3350, c_s866_3355, c_s866_3360, c_s866_3361, c_s866_3365, c_s866_3367, c_s866_3370, c_s866_3372, c_s866_3373, c_s866_3375, c_s866_3376, c_s866_3378, c_s866_3380, c_s866_3385].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s866_3390, c_s866_3393, c_s866_3395, c_s866_3400, c_s866_3402, c_s866_3405, c_s866_3410, c_s866_3415, c_s866_3460, c_s866_3470, c_s866_3480, c_s866_3490, c_s866_3500, c_s866_3510, c_s866_3520, c_s866_3550, c_s866_3600, c_s866_3630, c_s866_3660, c_s866_3680, c_s866_3700, c_s866_3720, c_s866_3740, c_s866_3780, c_s866_3820, c_s866_3830, c_s866_3850, c_s866_3860, c_s866_3870, c_s866_3900, c_s866_3920, c_s866_3930, c_s866_3935, c_s866_3940, c_s866_3945, c_s866_3946, c_s866_3950, c_s866_3955, c_s866_3956, c_s866_3957, c_s866_3958].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s866_3960, c_s866_3966, c_s866_3970, c_s866_3975, c_s866_3980, c_s866_3981, c_s866_3982, c_s866_3983, c_s866_3984, c_s866_3985, c_s866_3988, c_s866_3990, c_s866_4001].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s866_4070, c_s866_4100, c_s866_4500, c_s866_4520, c_s866_4540, c_s866_4600, c_s866_4700, c_s866_4750, c_s866_4800, c_s866_4830, c_s866_4900, c_s866_5040, c_s866_5060, c_s866_5065, c_s866_5080, c_s866_5090, c_s866_5100, c_s866_5110, c_s866_5120, c_s866_5130, c_s866_5150, c_s866_5160, c_s866_5170, c_s866_5180, c_s866_5200, c_s866_5210, c_s866_5220, c_s866_5230].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T21.N37

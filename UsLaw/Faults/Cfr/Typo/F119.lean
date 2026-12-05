@@ -1,13 +1,13 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Cfr.T7.S10
-import UsLaw.Cfr.T7.S11
-import UsLaw.Cfr.T7.S12
-import UsLaw.Cfr.T7.S19
-import UsLaw.Cfr.T7.S20
-import UsLaw.Cfr.T7.S21
-import UsLaw.Cfr.T7.S22
-import UsLaw.Cfr.T7.S7
-import UsLaw.Cfr.T7.S9
+import UsLaw.Cfr.T7.S40
+import UsLaw.Cfr.T7.S41
+import UsLaw.Cfr.T7.S42
+import UsLaw.Cfr.T7.S43
+import UsLaw.Cfr.T7.S44
+import UsLaw.Cfr.T7.S45
+import UsLaw.Cfr.T7.S46
+import UsLaw.Cfr.T7.S47
+import UsLaw.Cfr.T7.S48
 
 namespace UsLaw.Faults.Cfr.Typo.F119
 open UsLaw
@@ -115,7 +115,7 @@ noncomputable def f_377e0ff2edbe : Fault := { id := "377e0ff2edbe", kind := .typ
 /-- /us/cfr/t7/s634.4/c/6: 'adminster' is a misspelling of 'administer'. -/
 noncomputable def f_fa51b2158305 : Fault := { id := "fa51b2158305", kind := .typo, site := ⟨UsLaw.Cfr.T7.«s634.4», "c/6", some 22⟩, words := "to adminster all or part of", evidence := .reading "to adminster all or part of" "'adminster' is a misspelling of 'administer'.", note := "'adminster' is a misspelling of 'administer'." }
 /-- /us/cfr/t7/s634.4/n/1: 'priorty' is a misspelling of 'priority'. -/
-noncomputable def f_b51f30131c94 : Fault := { id := "b51f30131c94", kind := .typo, site := ⟨UsLaw.Cfr.T7.«s634.4», "n/1", some 90⟩, words := "determine the priorty for assistance", evidence := .reading "determine the priorty for assistance" "'priorty' is a misspelling of 'priority'.", note := "'priorty' is a misspelling of 'priority'." }
+noncomputable def f_b51f30131c94 : Fault := { id := "b51f30131c94", kind := .typo, site := ⟨UsLaw.Cfr.T7.«s634.4», "n/1", some 92⟩, words := "determine the priorty for assistance", evidence := .reading "determine the priorty for assistance" "'priorty' is a misspelling of 'priority'.", note := "'priorty' is a misspelling of 'priority'." }
 /-- /us/cfr/t7/s634.40/a/3: 'State of local administering agency' is a typo for 'State or local administering agency', as used in (a)(4). -/
 noncomputable def f_017e3b97ad15 : Fault := { id := "017e3b97ad15", kind := .typo, site := ⟨UsLaw.Cfr.T7.«s634.40», "a/3", some 3⟩, words := "The State of local administering agency", evidence := .reading "The State of local administering agency" "'State of local administering agency' is a typo for 'State or local administering agency', as used in (a)(4).", note := "'State of local administering agency' is a typo for 'State or local administering agency', as used in (a)(4)." }
 /-- /us/cfr/t7/s634.5/o: 'Financal' is a misspelling of 'Financial'. -/

@@ -1,1264 +1,1295 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Cfr.T33.S0
 import UsLaw.Cfr.T33.S1
-import UsLaw.Cfr.T33.S10
 import UsLaw.Cfr.T33.S2
 import UsLaw.Cfr.T33.S3
-import UsLaw.Cfr.T33.S4
-import UsLaw.Cfr.T33.S6
-import UsLaw.Cfr.T46.S11
-import UsLaw.Cfr.T46.S12
-import UsLaw.Cfr.T46.S2
-import UsLaw.Cfr.T46.S21
-import UsLaw.Usc.T33.S3
 import UsLaw.Usc.T46.S0
-import UsLaw.Usc.T46.S3
 
 namespace UsLaw.Rules.Cfr.T33.N19
 open UsLaw
 
-noncomputable def c_s100_169 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s100.169»,
+noncomputable def c_s117_239 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.239»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s100.169», "a", some 0⟩, rules := [{ kind := .definition, who := "regulated area", what := "Chequamegon Bay waters within 100 yards of line", amt := "100 yards", scope := "Chequamegon Bay, WI", quote := "waters of Chequamegon Bay within 100 yards" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.169», "b", some 1⟩, rules := [{ kind := .duty, who := "COTP Duluth", what := "announce enforcement dates via notices or other outreach | | q: COTP, Duluth, will announce enforcement dates", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.169», "c", some 2⟩, rules := [{ kind := .duty, who := "vessels transiting within regulated area", what := "travel at a no-wake speed", exc := ["permitted by COTP or designated representative"], quote := "travel at a no-wake speed except" },
-        { kind := .duty, who := "vessels transiting within regulated area", what := "yield right-of-way for event participants and safety craft | | q: yield right-of-way for event participants", quote := "" },
-        { kind := .duty, who := "vessels transiting within regulated area", what := "follow directions given by event representatives", when := "during the event", quote := "follow directions given by event representatives" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s100_170 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s100.170»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s100.170», "a", some 0⟩, rules := [{ kind := .definition, who := "regulated area", what := "navigable waters of Keweenaw Waterway between designated positions", scope := "Keweenaw Waterway, MI", quote := "navigable waters of the Keweenaw Waterway" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.170», "b", some 1⟩, rules := [{ kind := .duty, who := "COTP Duluth", what := "announce enforcement dates via notices or other outreach | | q: COTP) will announce enforcement dates", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.170», "c", some 2⟩, rules := [{ kind := .duty, who := "vessels transiting within regulated area", what := "travel at a no-wake speed", exc := ["permitted by COTP or designated representative"], quote := "travel at a no-wake speed except" },
-        { kind := .duty, who := "vessels transiting within regulated area", what := "yield right-of-way for event participants and safety craft | | q: yield right-of-way for event participants", quote := "" },
-        { kind := .duty, who := "vessels transiting within regulated area", what := "follow directions given by event representatives", when := "during the event", quote := "follow directions given by event representatives" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s100_1701 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s100.1701»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s100.1701», "a", some 0⟩, rules := [{ kind := .definition, who := "race area", what := "specified waters of Zimovia Straits, Wrangell, AK", scope := "Zimovia Straits, Wrangell, AK", quote := "specified as a race area: All waters" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.1701», "b", some 1⟩, rules := [{ kind := .prohibition, who := "non-participating persons and vessels", what := "must not enter the regulated area", exc := ["participating in event and authorized by sponsor"], when := "prior to, during, and after event", scope := "regulated area", quote := "regulated area shall be closed immediately prior" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.1701», "c", some 2⟩, rules := [{ kind := .duty, who := "persons or vessels desiring entry", what := "obtain permission from on-scene patrol craft on VHF Ch 9", when := "while section is enforced", quote := "must obtain permission from the on-scene" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.1701», "d", some 3⟩, rules := [{ kind := .effect, who := "section", what := "enforced from 11 a.m. to 7 p.m. July 4 annually", exc := ["otherwise specified in USCG Notice to Mariners"], when := "11 a.m. to 7 p.m. July 4", refs := [⟨UsLaw.Cfr.T33.«s100.1701», "", none⟩], quote := "will be enforced from 11 a.m." }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s100_20 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s100.20»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s100.20», "a", some 0⟩, rules := [{ kind := .duty, who := "District Commander", what := "forward application to cognizant State authority", when := "upon receipt of assigned event application", quote := "District Commander will forward the application" },
-        { kind := .duty, who := "State", what := "conduct processing and decision upon application", quote := "Further processing and decision upon such" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.20», "b", some 1⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s117.239», "a", some 0⟩, rules := [{ kind := .duty, who := "drawtender", what := "open Savannah Road/SR 18 Bridge on signal", cond := ["at least four hours notice is given"], scope := "Savannah Road/SR 18 Bridge, mile 1.7", quote := "shall open on signal if at least" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.239», "b", some 1⟩, rules := [{ kind := .duty, who := "drawtender", what := "open SR 14A Bridge on signal", cond := ["at least 24 hours notice is given"], scope := "SR 14A Bridge, mile 6.7, Rehoboth", quote := "shall open on signal if at least" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s100_25 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s100.25»,
+noncomputable def c_s117_24 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.24»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s100.25», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.25», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Commander of a Coast Guard District", what := "determine whether event safe to hold", quote := "determine whether the proposed regatta or" },
-        { kind := .power, who := "Commander of a Coast Guard District", what := "hold public hearing on proposed regatta", quote := "may, if he or she deems" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.25», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Commander of a Coast Guard District", what := "notify applicant of approval, requirements, or disapproval", refs := [⟨UsLaw.Cfr.T33.«s100.25», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T33.«s100.25», "a/2/ii", some 4⟩, ⟨UsLaw.Cfr.T33.«s100.25», "a/2/iii", some 5⟩, ⟨UsLaw.Cfr.T33.«s100.25», "a/2/iv", some 6⟩], quote := "notify the individual or organization which" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.25», "a/2/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.25», "a/2/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.25», "a/2/iii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.25», "a/2/iv", some 6⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s100_30 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s100.30»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s100.30», "a", some 0⟩, rules := [{ kind := .prohibition, who := "any person", what := "hold event requiring application without approval", exc := ["applications referred to a State"], refs := [⟨UsLaw.Cfr.T33.«s100.10», "", none⟩, ⟨UsLaw.Cfr.T33.«s100.15», "a", some 0⟩], quote := "shall be held only after approval" }] }],
-    worded := [some 0] }
-
-noncomputable def c_s100_35 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s100.35»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s100.35», "a", some 0⟩, rules := [{ kind := .power, who := "Commander of a Coast Guard District or COTP", what := "promulgate special local regulations for regattas", refs := [⟨UsLaw.Cfr.T33.«s1.05-1», "i", some 18⟩], quote := "authorized to promulgate such special local" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.35», "b", some 1⟩, rules := [{ kind := .duty, who := "Commander of a Coast Guard District or COTP", what := "give public full notice of dates, regulations", when := "after approving plans and promulgating regulations", refs := [⟨UsLaw.Cfr.T33.«s1.05-1», "i", some 18⟩], quote := "must give the public full and" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.35», "c", some 2⟩, rules := [{ kind := .effect, who := "special local regulations", what := "status of regulations issued under 46 USC 70041", refs := [⟨UsLaw.Cfr.T33.«s100.35», "a", some 0⟩, ⟨UsLaw.Usc.T46.«s70041», "", none⟩], quote := "must have the status of regulations" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.35», "d", some 3⟩, rules := [{ kind := .other, who := "Coast Guard", what := "organize special local regulations by district", quote := "organized the special local regulations by" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s117.24», "a", some 0⟩, rules := [{ kind := .power, who := "District Commander", what := "require installation of VHF radiotelephone identification signs on drawbridge", refs := [⟨UsLaw.Cfr.T33.«s117.23», "", none⟩], quote := "District Commander may require the installation of" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.24», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.24», "b/1", some 2⟩, rules := [{ kind := .effect, who := "radiotelephone identification sign", what := "give notice of radiotelephone and channels in plain language", quote := "In plain language; or" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.24», "b/2", some 3⟩, rules := [{ kind := .effect, who := "radiotelephone identification sign", what := "give notice by handset and lightning slash symbol with channels", amt := "27 to 36 inches", quote := "sign consisting of the outline of a" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s100_40 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s100.40»,
+noncomputable def c_s117_241 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.241»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s100.40», "a", some 0⟩, rules := [{ kind := .power, who := "Commander of a Coast Guard District", what := "detail Coast Guard vessels to patrol event", quote := "detail, if he or she deems" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.40», "b", some 1⟩, rules := [{ kind := .power, who := "Commander of a Coast Guard District", what := "utilize private vessels to enforce regulations", quote := "utilize any private vessel or vessels" },
-        { kind := .duty, who := "Coast Guard officer or petty officer", what := "be on board private vessel and in charge", scope := "private vessels utilized under paragraph (b)", quote := "have on board an officer or" },
-        { kind := .duty, who := "private vessel utilized", what := "display Coast Guard ensign during duty", scope := "private vessels utilized under paragraph (b)", quote := "display the Coast Guard ensign while" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.40», "c", some 2⟩, rules := [{ kind := .power, who := "Commander of a Coast Guard District", what := "utilize private vessels to patrol and assist", quote := "utilize any private vessel or vessels" },
-        { kind := .prohibition, who := "vessels utilized under paragraph (c)", what := "enforce special local regulations or laws generally", refs := [⟨UsLaw.Cfr.T33.«s100.40», "c", some 2⟩], quote := "not authorized to enforce the special" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s100_45 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s100.45»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s100.45», "", none⟩, rules := [{ kind := .duty, who := "District Commander", what := "establish and maintain only necessary aids to navigation", quote := "establish and maintain only those aids" },
-        { kind := .effect, who := "aids incidental to regatta", what := "deemed private aids to navigation under Part 66", quote := "All other aids to navigation incidental" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s117.241», "", none⟩, rules := [{ kind := .duty, who := "drawtender", what := "open Route 1/Rehoboth Blvd. Bridge on signal", cond := ["at least 24 hours notice is given"], scope := "Route 1/Rehoboth Blvd. Bridge, mile 11.0", quote := "shall open on signal if at least" }] }],
     worded := [none] }
 
-noncomputable def c_s100_501 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s100.501»,
+noncomputable def c_s117_243 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.243»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s100.501», "a", some 0⟩, rules := [{ kind := .effect, who := "marine events listed in paragraph (i)", what := "paragraphs (a) through (i) apply to listed marine events", quote := "" },
-        { kind := .effect, who := "§ 100.501", what := "regulations effective annually for duration of each listed event", quote := "" },
-        { kind := .duty, who := "Coast Guard", what := "publish annual notice in Local Notices and Broadcast Notice", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.501», "b", some 1⟩, rules := [{ kind := .definition, who := "Buffer zone", what := "neutral area surrounding regulated or race area perimeter", quote := "" },
-        { kind := .definition, who := "Captain of the Port Representative", what := "Coast Guard officer designated by COTP to verify permit compliance", quote := "" },
-        { kind := .definition, who := "Event Patrol Commander", what := "Coast Guard officer designated by Sector COTP to enforce regulations", quote := "" },
-        { kind := .definition, who := "Non-participant", what := "person or vessel not registered with event sponsor", quote := "" },
-        { kind := .definition, who := "Official patrol vessel", what := "vessel assigned by COTP with officer on board or approved law enforcement", quote := "" },
-        { kind := .definition, who := "Participant", what := "person or vessel registered or designated by event sponsor", quote := "" },
-        { kind := .definition, who := "Race area", what := "coordinates-bound area within regulated area holding actual racing events", quote := "" },
-        { kind := .definition, who := "Regulated area", what := "area where special local regulations apply to specific waterway", quote := "" },
-        { kind := .definition, who := "Spectator area", what := "coordinates-bound area within regulated area reserved for non-participant vessels", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.501», "c", some 2⟩, rules := [{ kind := .power, who := "respective COTP", what := "assign one or more official patrol vessels to regulated event", refs := [⟨UsLaw.Cfr.T33.«s100.40», "", none⟩], quote := "" },
-        { kind := .duty, who := "respective COTP", what := "designate Event PATCOM to oversee patrol", when := "event assigned patrol vessel", quote := "" },
-        { kind := .power, who := "Event PATCOM", what := "terminate event or participating vessel operation for safety", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.501», "d", some 3⟩, rules := [{ kind := .power, who := "Event PATCOM or official patrol vessel", what := "forbid and control movement of persons and vessels", scope := "regulated area", quote := "" },
-        { kind := .duty, who := "person or vessel being hailed", what := "immediately comply with all directions given", when := "hailed or signaled by official patrol", quote := "" },
-        { kind := .penalty, who := "person or vessel failing to comply", what := "expulsion from area, citation for failure to comply, or both", when := "failure to comply when hailed", quote := "" },
-        { kind := .duty, who := "operator of vessel", what := "stop vessel immediately and proceed only as directed", when := "directed by official patrol vessel", scope := "regulated area", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.501», "ii", some 4⟩, rules := [{ kind := .duty, who := "person or vessel", what := "comply with all instructions of Event PATCOM or patrol", quote := "" },
-        { kind := .permission, who := "vessel operator", what := "request permission to transit regulated area via VHF-FM channel 16", quote := "" },
-        { kind := .duty, who := "vessel authorized to transit", what := "proceed at minimum speed necessary to maintain safe course", when := "authorized to transit regulated area", quote := "" },
-        { kind := .prohibition, who := "non-participant or unauthorized vessel", what := "enter race area", exc := ["participant or official patrol vessel"], scope := "race area", quote := "" },
-        { kind := .prohibition, who := "non-participant", what := "enter inside regulated area", exc := ["remaining in spectator area or authorized to transit"], scope := "regulated area", quote := "" },
-        { kind := .duty, who := "non-participant vessel", what := "be stationary or operate at safe speed", scope := "designated spectator area", quote := "" },
-        { kind := .duty, who := "Event PATCOM or on-scene patrol vessel", what := "direct non-participant vessels to spectator area", quote := "" },
-        { kind := .duty, who := "non-participant", what := "contact Event PATCOM or patrol to request transit permission", quote := "" },
-        { kind := .duty, who := "non-participant granted permission", what := "pass directly through at minimum speed without loitering", when := "permission to transit is granted", scope := "regulated area", quote := "" },
-        { kind := .duty, who := "non-participant", what := "contact Event PATCOM or patrol to enter spectator area or pass", quote := "" },
-        { kind := .permission, who := "non-participant", what := "enter spectator area or pass directly through as instructed", cond := ["permission is granted"], scope := "regulated area", quote := "" },
-        { kind := .power, who := "respective COTP or Event PATCOM", what := "postpone or cancel marine event for life or property", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.501», "ii/1", some 5⟩, rules := [{ kind := .other, who := "Captain of the Port", what := "provide contact information for Sector Delaware Bay", quote := "Coast Guard Sector Delaware Bay—Captain of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.501», "ii/2", some 6⟩, rules := [{ kind := .other, who := "Captain of the Port", what := "provide contact info for Sector Maryland-National Capital Region", quote := "Coast Guard Sector Maryland-National Capital Region—Captain" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.501», "ii/3", some 7⟩, rules := [{ kind := .other, who := "Captain of the Port", what := "provide contact information for Sector Virginia", quote := "Coast Guard Sector Virginia—Captain of the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.501», "ii/4", some 8⟩, rules := [{ kind := .effect, who := "applicant for marine event", what := "application requirements of § 100.15 apply to listed marine events", refs := [⟨UsLaw.Cfr.T33.«s100.15», "", none⟩], quote := "" },
-        { kind := .duty, who := "Coast Guard", what := "announce event details and enforcement period before event", quote := "" },
-        { kind := .power, who := "respective COTP", what := "conduct event within 30 days before or after listed date", when := "inclement weather or other just cause", quote := "" },
-        { kind := .duty, who := "Coast Guard", what := "publish notice in Federal Register announcing alternate dates", when := "event held on alternate date", quote := "" },
-        { kind := .prohibition, who := "vessel", what := "anchor or maintain station within spectator area", exc := ["emergency situation or permission granted"], scope := "USNA Blue Angels Air Show spectator area", quote := "" },
-        { kind := .effect, who := "USNA Blue Angels Air Show spectator area", what := "designated and closed except for certificated commercial small passenger vessels", refs := [⟨UsLaw.Cfr.T46.«s114.110», "", none⟩, ⟨UsLaw.Cfr.T46.«s175.110», "", none⟩], quote := "" },
-        { kind := .permission, who := "qualifying vessel", what := "request access to Severn River spectator area from City Harbormaster", quote := "" },
-        { kind := .duty, who := "applicant vessel", what := "submit spectator area application at least 10 days prior", amt := "10 calendar days", quote := "" },
-        { kind := .duty, who := "COTP Maryland-NCR or representative", what := "notify applicants regarding status and instructions", quote := "" },
-        { kind := .duty, who := "vessel", what := "contact Event PATCOM on VHF-FM 16 or 22A prior to transiting", scope := "USNA Blue Angels Air Show", quote := "" },
-        { kind := .duty, who := "approved vessel", what := "follow instructions of patrol vessels or PATCOM entering area", scope := "USNA Blue Angels Air Show", quote := "" },
-        { kind := .effect, who := "anchorage grounds at Annapolis Harbor, MD", what := "access restricted to specified anchorages", quote := "" },
-        { kind := .prohibition, who := "vessel", what := "anchor or hold station within spectator area", exc := ["emergency situation or permission granted"], scope := "Air Show Baltimore spectator area", quote := "" },
-        { kind := .effect, who := "Air Show Baltimore spectator area", what := "designated and closed except for certificated commercial small passenger vessels", refs := [⟨UsLaw.Cfr.T46.«s114.110», "", none⟩, ⟨UsLaw.Cfr.T46.«s175.110», "", none⟩], quote := "" },
-        { kind := .permission, who := "qualifying vessel", what := "request access to Patapsco River spectator area from Sail Baltimore", quote := "" },
-        { kind := .duty, who := "applicant vessel", what := "submit spectator area application at least 10 days prior", amt := "10 calendar days", quote := "" },
-        { kind := .duty, who := "COTP Maryland-NCR or representative", what := "notify applicants regarding status and instructions", quote := "" },
-        { kind := .duty, who := "vessel", what := "contact Event PATCOM on VHF-FM 16 or 22A prior to transiting", scope := "Air Show Baltimore", quote := "" },
-        { kind := .duty, who := "approved vessel", what := "follow instructions of patrol vessels or PATCOM entering area", scope := "Air Show Baltimore", quote := "" },
-        { kind := .effect, who := "Baltimore Harbor anchorage grounds", what := "access restricted to specified anchorages", refs := [⟨UsLaw.Cfr.T33.«s110.158», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.501», "ii/4/i", some 9⟩, rules := [{ kind := .effect, who := "Baltimore Harbor Anchorage No. 1", what := "access restricted during Air Show Baltimore", refs := [⟨UsLaw.Cfr.T33.«s110.158», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.501», "ii/4/ii", some 10⟩, rules := [{ kind := .effect, who := "Baltimore Harbor Anchorage No. 2", what := "access restricted during Air Show Baltimore", refs := [⟨UsLaw.Cfr.T33.«s110.158», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.501», "ii/4/iii", some 11⟩, rules := [{ kind := .effect, who := "Baltimore Harbor Anchorage No. 3A", what := "access restricted during Air Show Baltimore", refs := [⟨UsLaw.Cfr.T33.«s110.158», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.501», "ii/4/iv", some 12⟩, rules := [{ kind := .effect, who := "Baltimore Harbor Anchorage No. 3B", what := "access restricted during Air Show Baltimore", refs := [⟨UsLaw.Cfr.T33.«s110.158», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.501», "ii/4/v", some 13⟩, rules := [{ kind := .effect, who := "Baltimore Harbor Anchorage No. 3C", what := "access restricted during Air Show Baltimore", refs := [⟨UsLaw.Cfr.T33.«s110.158», "", none⟩], quote := "" },
-        { kind := .duty, who := "Captain of the Port", what := "provide public notice in Federal Register and Broadcast Notice", when := "change of enforcement dates or indeterminate dates", quote := "" },
-        { kind := .effect, who := "Table 1 recurring events", what := "regulated areas and enforcement periods established for Delaware Bay", scope := "Sector Delaware Bay COTP Zone", quote := "" },
-        { kind := .effect, who := "Table 2 recurring events", what := "regulated areas and enforcement periods established for Maryland-NCR", scope := "Sector Maryland-NCR COTP Zone", quote := "" },
-        { kind := .effect, who := "Table 3 recurring events", what := "regulated areas and enforcement periods established for Virginia", scope := "Sector Virginia COTP Zone", quote := "" },
-        { kind := .effect, who := "Table 4 recurring events", what := "regulated areas and enforcement periods established for North Carolina", scope := "Sector North Carolina COTP Zone", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+      { loc := ⟨UsLaw.Cfr.T33.«s117.243», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.243», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Delmarva Central Railroad Company", what := "open Norfolk Southern Railway Bridge draw on signal", when := "Mar 15-Nov 15, 5 a.m.-11 p.m.", scope := "Norfolk Southern Railway Bridge, mile 39.4", quote := "will open on signal for all vessels" },
+        { kind := .duty, who := "Delmarva Central Railroad Company", what := "open Norfolk Southern Railway Bridge draw on signal", cond := ["at least 2 1/2 hours notice given"], when := "Mar 15-Nov 15, 11 p.m.-5 a.m.", scope := "Norfolk Southern Railway Bridge, mile 39.4", quote := "from 11 p.m. to 5 a.m." }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.243», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Delmarva Central Railroad Company", what := "open Norfolk Southern Railway Bridge draw on signal", cond := ["at least 2 1/2 hours notice given"], when := "Nov 16 through Mar 14", scope := "Norfolk Southern Railway Bridge, mile 39.4", quote := "will open on signal if at least" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.243», "a/3", some 3⟩, rules := [{ kind := .duty, who := "vessel owner or operator", what := "contact bridge operator with estimated passage time by calling phone", cond := ["notice is required"], scope := "Norfolk Southern Railway Bridge, mile 39.4", quote := "owner operator of the vessel must contact" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.243», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.243», "b/1", some 5⟩, rules := [{ kind := .duty, who := "drawtender", what := "open SR 13 Bridge draw on signal", when := "Apr 1-Oct 31, 8 a.m.-6 p.m.", scope := "SR 13 Bridge, mile 39.6, Seaford", quote := "Open on signal, except from 6 p.m." },
+        { kind := .duty, who := "drawtender", what := "open SR 13 Bridge draw on signal", cond := ["at least four hours notice given"], when := "Apr 1-Oct 31 nights; Nov 1-Mar 31 off-peak", scope := "SR 13 Bridge, mile 39.6, Seaford", quote := "if at least four hours notice is" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.243», "b/2", some 6⟩, rules := [{ kind := .duty, who := "drawtender", what := "open SR 13 Bridge draw on signal", cond := ["at least 24 hours notice given"], when := "Nov 1-Mar 31, Sat-Sun 7:31 a.m.-3:29 p.m.", scope := "SR 13 Bridge, mile 39.6, Seaford", quote := "Open on signal, on Saturday and Sunday" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s100_701 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s100.701»,
+noncomputable def c_s117_245 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.245»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s100.701», "", none⟩, rules := [{ kind := .effect, who := "regulations", what := "regulations apply to listed marine events", refs := [⟨UsLaw.Cfr.T33.«s100.701», "e", some 15⟩], quote := "The following regulations apply to the marine events" },
-        { kind := .effect, who := "regulations", what := "regulations are effective annually for duration of each event", refs := [⟨UsLaw.Cfr.T33.«s100.701», "e", some 15⟩], quote := "These regulations will be effective annually, for the" },
-        { kind := .duty, who := "Coast Guard", what := "publish annual notice in local notice to mariners and broadcast", quote := "Annual notice of the exact dates and times" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.701», "a", some 0⟩, rules := [{ kind := .definition, who := "Patrol Commander", what := "commissioned warrant or petty officer designated to enforce regulations", quote := "A Patrol Commander is a commissioned, warrant, or" },
-        { kind := .definition, who := "Spectators", what := "all persons and vessels not registered as participants or patrol", quote := "All persons and vessels not registered with the event" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.701», "b", some 1⟩, rules := [{ kind := .power, who := "Coast Guard", what := "assign an event patrol to each regulated event", refs := [⟨UsLaw.Cfr.T33.«s100.40», "", none⟩, ⟨UsLaw.Cfr.T33.«s100.701», "e", some 15⟩], quote := "Coast Guard may assign an event patrol, as" },
-        { kind := .power, who := "Coast Guard", what := "assign Patrol Commander to oversee patrol", quote := "a Patrol Commander may be assigned to oversee" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.701», "c/1", some 3⟩, rules := [{ kind := .power, who := "Coast Guard Patrol Commander", what := "forbid and control movement of all vessels in regulated areas", quote := "Patrol Commander may forbid and control the movement" },
-        { kind := .duty, who := "vessel", what := "immediately comply with directions given when hailed or signaled", quote := "a vessel in these areas shall immediately comply" },
-        { kind := .penalty, who := "vessel", what := "expulsion from area, citation for failure to comply, or both", quote := "result in expulsion from the area, citation for" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.701», "c/2", some 4⟩, rules := [{ kind := .power, who := "Coast Guard Patrol Commander", what := "terminate event or vessel operation for protection of life or property", quote := "terminate the event, or the operation of any" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.701», "c/3", some 5⟩, rules := [{ kind := .prohibition, who := "person", what := "not enter regulated area", exc := ["designated participant", "official patrol vessel"], quote := "Only event sponsor designated participants and official patrol" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.701», "c/4", some 6⟩, rules := [{ kind := .prohibition, who := "Spectators", what := "not be inside regulated area", exc := ["remain within designated spectator area"], quote := "Spectators are only allowed inside the regulated area" },
-        { kind := .permission, who := "Spectators", what := "contact Coast Guard Patrol Commander to request permission to pass", quote := "Spectators may contact the Coast Guard Patrol Commander" },
-        { kind := .duty, who := "Spectators", what := "pass directly through regulated area at safe speed without loitering", cond := ["permission is granted"], quote := "spectators must pass directly through the regulated area" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.701», "d", some 7⟩, rules := [{ kind := .procedure, who := "person", what := "address marine event questions to local Coast Guard Captain of Port", quote := "Questions about marine events should be addressed to" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.701», "d/1", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.701», "d/2", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.701», "d/3", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.701», "d/4", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.701», "d/5", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.701», "d/6", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.701», "d/7", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.701», "e", some 15⟩, rules := [{ kind := .effect, who := "application requirements", what := "application requirements of section 100.15 apply to listed events", refs := [⟨UsLaw.Cfr.T33.«s100.15», "", none⟩], quote := "application requirements of § 100.15 of this" }] }],
-    worded := [none, some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+      { loc := ⟨UsLaw.Cfr.T33.«s117.245», "", none⟩, rules := [{ kind := .duty, who := "drawtender", what := "open Delaware highway bridge on signal", cond := ["at least 24 hours notice is given"], scope := "Delaware highway bridge, mile 4.0", quote := "shall open on signal if at least" }] }],
+    worded := [none] }
 
-noncomputable def c_s100_702 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s100.702»,
+noncomputable def c_s117_253 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.253»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s100.702», "", none⟩, rules := [{ kind := .effect, who := "marine events listed in Table 1", what := "regulations apply annually for listed duration", refs := [⟨UsLaw.Cfr.T33.«s100.702», "c/4", some 8⟩], quote := "apply to the marine events listed" },
-        { kind := .duty, who := "Coast Guard", what := "notify maritime community of exact dates, times, and nature", quote := "Coast Guard will notify the maritime community" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.702», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.702», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Designated Representative", what := "Coast Guard Patrol Commanders and designated or assisting officers", refs := [⟨UsLaw.Cfr.T33.«s100.702», "", none⟩], quote := "“Designated Representative” means Coast Guard Patrol" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.702», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Spectators", what := "all persons and vessels not registered as participants", quote := "All persons and vessels not registered" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.702», "b", some 3⟩, rules := [{ kind := .permission, who := "Coast Guard", what := "assign an event patrol to each regulated event", refs := [⟨UsLaw.Cfr.T33.«s100.40», "", none⟩], quote := "Coast Guard may assign an event patrol" },
-        { kind := .permission, who := "Coast Guard", what := "assign a Patrol Commander to oversee patrol", quote := "Patrol Commander may be assigned" },
-        { kind := .permission, who := "any person", what := "contact event patrol and Patrol Commander on VHF Channel 16", quote := "may be contacted on VHF Channel 16" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.702», "c/1", some 5⟩, rules := [{ kind := .power, who := "COTP Miami or Designated Representative", what := "control movement of all vessels in regulated area", quote := "may control the movement of all" },
-        { kind := .duty, who := "vessel in regulated areas", what := "immediately comply with directions given", when := "hailed or signaled by official patrol vessel", quote := "shall immediately comply with the directions" },
-        { kind := .penalty, who := "vessel noncompliant with directions", what := "removal from area, citation for failure to comply, or both", quote := "may result in removal from the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.702», "c/2", some 6⟩, rules := [{ kind := .power, who := "COTP Miami or Designated Representative", what := "terminate event or vessel operation for life or property protection", quote := "may terminate the event, or the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.702», "c/3", some 7⟩, rules := [{ kind := .prohibition, who := "persons and vessels", what := "enter regulated area", exc := ["event sponsor designated participant, official patrol vessel, or authorized"], refs := [⟨UsLaw.Cfr.T33.«s100.702», "a/1", some 1⟩], quote := "Only event sponsor designated participants and" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.702», "c/4", some 8⟩, rules := [{ kind := .permission, who := "spectators", what := "request permission to enter, transit, remain, or anchor", refs := [⟨UsLaw.Cfr.T33.«s100.702», "a/1", some 1⟩], quote := "Spectators may request permission from the" },
-        { kind := .duty, who := "spectators", what := "abide by directions of COTP Miami or Designated Representative", cond := ["permission is granted"], refs := [⟨UsLaw.Cfr.T33.«s100.702», "a/1", some 1⟩], quote := "spectators must abide by the directions" },
-        { kind := .power, who := "COTP Miami or Designated Representative", what := "delay or terminate any event to ensure safety", refs := [⟨UsLaw.Cfr.T33.«s100.702», "a/1", some 1⟩], quote := "may delay or terminate any event" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s100_703 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s100.703»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s100.703», "", none⟩, rules := [{ kind := .effect, who := "marine events listed in table 1", what := "regulations apply annually for duration of each event", refs := [⟨UsLaw.Cfr.T33.«s100.703», "c/4", some 8⟩], quote := "applies to the marine events listed" },
-        { kind := .duty, who := "Coast Guard", what := "provide annual notice of dates, times, area, and details", quote := "Annual notice of the exact dates" },
-        { kind := .duty, who := "Coast Guard", what := "announce exact enforcement dates and times in Federal Register", cond := ["event does not have date listed"], quote := "exact dates and times of the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.703», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.703», "a/1", some 1⟩, rules := [{ kind := .definition, who := "designated representative", what := "Coast Guard Patrol Commanders and designated or assisting officers", refs := [⟨UsLaw.Cfr.T33.«s100.703», "", none⟩], quote := "“designated representative” means Coast Guard Patrol" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.703», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Spectators", what := "all persons and vessels not registered as participants", quote := "All persons and vessels not registered" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.703», "b", some 3⟩, rules := [{ kind := .permission, who := "Coast Guard", what := "assign an event patrol to each regulated event", refs := [⟨UsLaw.Cfr.T33.«s100.40», "", none⟩], quote := "Coast Guard may assign an event patrol" },
-        { kind := .permission, who := "Coast Guard", what := "assign a Patrol Commander to oversee patrol", quote := "Patrol Commander may be assigned" },
-        { kind := .permission, who := "any person", what := "contact event patrol and Patrol Commander on VHF Channel 16", quote := "may be contacted on VHF Channel 16" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.703», "c/1", some 5⟩, rules := [{ kind := .power, who := "COTP St. Petersburg or designated representative", what := "forbid and control movement of all vessels in regulated area", quote := "may forbid and control the movement" },
-        { kind := .duty, who := "vessel in regulated areas", what := "immediately comply with directions given", when := "hailed or signaled by official patrol vessel", quote := "shall immediately comply with the directions" },
-        { kind := .penalty, who := "vessel noncompliant with directions", what := "expulsion from area, citation for failure to comply, or both", quote := "may result in expulsion from the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.703», "c/2", some 6⟩, rules := [{ kind := .power, who := "COTP St. Petersburg or designated representative", what := "terminate event or vessel operation for life or property protection", quote := "may terminate the event, or the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.703», "c/3", some 7⟩, rules := [{ kind := .prohibition, who := "persons and vessels", what := "enter regulated area", exc := ["event sponsor designated participant, official patrol vessel, or authorized"], refs := [⟨UsLaw.Cfr.T33.«s100.703», "a/1", some 1⟩], quote := "Only event sponsor designated participants and" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.703», "c/4", some 8⟩, rules := [{ kind := .prohibition, who := "spectators", what := "enter or remain inside regulated area", exc := ["remaining within designated spectator area"], quote := "Spectators are only allowed inside the" },
-        { kind := .permission, who := "spectators", what := "request permission to enter, transit, remain, or anchor", refs := [⟨UsLaw.Cfr.T33.«s100.703», "a/1", some 1⟩], quote := "may contact the COTP St. Petersburg" },
-        { kind := .duty, who := "spectators", what := "abide by directions of COTP St. Petersburg or designated representative", cond := ["permission is granted"], refs := [⟨UsLaw.Cfr.T33.«s100.703», "a/1", some 1⟩], quote := "spectators must abide by the directions" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s100_704 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s100.704»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s100.704», "", none⟩, rules := [{ kind := .duty, who := "Coast Guard", what := "notify maritime community of exact dates, times, and nature", quote := "Coast Guard will notify the maritime" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.704», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.704», "a/1", some 1⟩, rules := [{ kind := .definition, who := "designated representative", what := "Coast Guard Patrol Commanders and designated or assisting officers", refs := [⟨UsLaw.Cfr.T33.«s100.704», "d", some 9⟩], quote := "The term “designated representative” means" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.704», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Spectators", what := "all persons and vessels not registered with event sponsor", quote := "All persons and vessels not registered" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.704», "b", some 3⟩, rules := [{ kind := .permission, who := "Coast Guard", what := "assign an event patrol and Patrol Commander", refs := [⟨UsLaw.Cfr.T33.«s100.40», "", none⟩, ⟨UsLaw.Cfr.T33.«s100.704», "d", some 9⟩], quote := "Coast Guard may assign an event patrol" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.704», "c/1", some 5⟩, rules := [{ kind := .power, who := "COTP Charleston or designated representative", what := "control movement of all vessels in regulated area", quote := "may control the movement of all" },
-        { kind := .duty, who := "vessel", what := "immediately comply with directions given by official patrol", cond := ["hailed or signaled by official patrol vessel"], quote := "shall immediately comply with the directions" },
-        { kind := .penalty, who := "vessel", what := "removal from area, citation, or both", cond := ["failure to comply with directions"], quote := "may result in removal from the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.704», "c/2", some 6⟩, rules := [{ kind := .power, who := "COTP Charleston or designated representative", what := "terminate event or operation of any participating vessel", cond := ["deemed necessary for protection of life"], quote := "may terminate the event, or the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.704», "c/3", some 7⟩, rules := [{ kind := .prohibition, who := "anyone", what := "enter regulated area", exc := ["event sponsor designated participant, official patrol, or authorized"], quote := "Only event sponsor designated participants and" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.704», "c/4", some 8⟩, rules := [{ kind := .permission, who := "Spectators", what := "request permission to enter, transit, remain, or anchor", quote := "Spectators may request permission from the" },
-        { kind := .duty, who := "spectators", what := "abide by directions of COTP or designated representative", cond := ["permission is granted"], quote := "spectators must abide by the directions" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.704», "d", some 9⟩, rules := [{ kind := .power, who := "COTP Charleston or designated representative", what := "delay or terminate any event to ensure safety", quote := "may delay or terminate any event" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s100_721 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s100.721»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s100.721», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.721», "a/1", some 1⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "Race Area in Gulf of Mexico", quote := "Race Area. All waters of the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.721», "a/2", some 2⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "Spectator Area seaward at least 150 yards", quote := "Spectator Area. All waters of Gulf" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.721», "a/3", some 3⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "Enforcement Area in Gulf of Mexico", quote := "Enforcement Area. All waters of the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.721», "b", some 4⟩, rules := [{ kind := .definition, who := "designated representative", what := "Coast Guard Patrol Commanders and designated or assisting officers", quote := "term “designated representative” means Coast Guard" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.721», "c/1", some 6⟩, rules := [{ kind := .prohibition, who := "persons and vessels", what := "enter, transit through, anchor in, or remain in Race Area", exc := ["authorized race participant"], refs := [⟨UsLaw.Cfr.T33.«s100.721», "a/1", some 1⟩], quote := "All persons and vessels are prohibited" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.721», "c/2", some 7⟩, rules := [{ kind := .power, who := "designated representatives", what := "control vessel traffic throughout enforcement area", refs := [⟨UsLaw.Cfr.T33.«s100.721», "a/3", some 3⟩], quote := "Designated representatives may control vessel traffic" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.721», "c/3", some 8⟩, rules := [{ kind := .duty, who := "all vessels", what := "be anchored or operate at No Wake Speed", scope := "spectator area", refs := [⟨UsLaw.Cfr.T33.«s100.721», "a/2", some 2⟩], quote := "All vessels are to be anchored" },
-        { kind := .duty, who := "on-scene designated representatives", what := "direct spectator vessels to spectator area", refs := [⟨UsLaw.Cfr.T33.«s100.721», "a/2", some 2⟩], quote := "On-scene designated representatives will direct spectator" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.721», "c/4", some 9⟩, rules := [{ kind := .permission, who := "persons and vessels", what := "request authorization to enter, transit, anchor, or remain", refs := [⟨UsLaw.Cfr.T33.«s100.721», "a/1", some 1⟩, ⟨UsLaw.Cfr.T33.«s100.721», "a/2", some 2⟩, ⟨UsLaw.Cfr.T33.«s100.721», "a/3", some 3⟩], quote := "Persons and vessels may request authorization" },
-        { kind := .duty, who := "persons and vessels", what := "comply with instructions of COTP or designated representative", cond := ["authorization is granted"], quote := "must comply with the instructions of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.721», "d", some 10⟩, rules := [{ kind := .effect, who := "section", what := "enforced annually from 10 a.m. to 5 p.m. EDT", when := "last Saturday and Sunday of September", quote := "This section will be enforced annually" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s100_724 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s100.724»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s100.724», "a", some 0⟩, rules := [{ kind := .definition, who := "Regulated area", what := "Savannah River between Fifth Street Bridge and Eliot's Fish Camp", quote := "The regulated area is formed by" },
-        { kind := .definition, who := "Coast Guard Patrol Commander", what := "officer designated by Commander, Coast Guard Sector Charleston", quote := "Coast Guard patrol Commander is a" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.724», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "non-participants", what := "enter regulated area", refs := [⟨UsLaw.Cfr.T33.«s100.724», "a", some 0⟩], quote := "Entry into the regulated area is" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.724», "b/2", some 3⟩, rules := [{ kind := .permission, who := "all vessels", what := "resume normal operations at discretion of Patrol Commander", when := "after daily termination or during event intervals", refs := [⟨UsLaw.Cfr.T33.«s100.724», "a", some 0⟩], quote := "all vessels may resume normal operations" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.724», "c", some 4⟩, rules := [{ kind := .effect, who := "section", what := "effective annually 7 a.m. to 5 p.m. local time", when := "Thursday through Sunday, third weekend of March", quote := "This section is effective at 7" }] }],
-    worded := [some 0, some 2, some 3, some 4] }
-
-noncomputable def c_s100_732 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s100.732»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s100.732», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.732», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Regulated Area", what := "Savannah River between US Highway 1 Bridge and mile 197", quote := "The regulated area is formed by" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.732», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Coast Guard Patrol Commander", what := "officer designated by Commander, Coast Guard Sector Charleston", quote := "Coast Guard Patrol Commander is a" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.732», "b/1", some 4⟩, rules := [{ kind := .prohibition, who := "non-participants", what := "enter regulated area", refs := [⟨UsLaw.Cfr.T33.«s100.732», "a/1", some 1⟩], quote := "Entry into the regulated area is" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.732», "b/2", some 5⟩, rules := [{ kind := .permission, who := "all vessels", what := "resume normal operations at discretion of Patrol Commander", when := "after daily termination or during event intervals", refs := [⟨UsLaw.Cfr.T33.«s100.732», "a/2", some 2⟩], quote := "all vessels may resume normal operations" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.732», "b/3", some 6⟩, rules := [{ kind := .duty, who := "Captain of the Port Charleston", what := "issue Marine Safety Information Broadcast Notice to Mariners", quote := "Captain of the Port Charleston will" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.732», "c", some 7⟩, rules := [{ kind := .effect, who := "regulations", what := "effective annually 7 a.m. to 5 p.m. EDT each day", exc := ["otherwise specified in notice to mariners"], when := "third Friday, Saturday and Sunday of May", quote := "These regulations become effective annually from" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s100_801 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s100.801»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s100.801», "", none⟩, rules := [{ kind := .effect, who := "marine events listed in Tables 1 through 7", what := "be subject to regulations of this section annually for event duration", refs := [⟨UsLaw.Cfr.T33.«s100.801», "j", some 9⟩], quote := "regulations in this section apply" },
-        { kind := .duty, who := "Coast Guard", what := "publish annual notice of exact effective dates, times, area, and details", refs := [⟨UsLaw.Cfr.T33.«s100.801», "j", some 9⟩], quote := "Annual notice of the exact dates" },
-        { kind := .duty, who := "sponsors of events listed in Tables 1 through 7", what := "submit application each year in accordance with § 100.15", refs := [⟨UsLaw.Cfr.T33.«s100.15», "", none⟩, ⟨UsLaw.Cfr.T33.«s100.801», "j", some 9⟩], quote := "must submit an application each year" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.801», "a", some 0⟩, rules := [{ kind := .permission, who := "Coast Guard", what := "patrol the event area under designated Coast Guard Patrol Commander", quote := "Coast Guard may patrol the event" },
-        { kind := .permission, who := "person", what := "contact Patrol Commander on Channel 16 VHF-FM by PATCOM", quote := "Patrol Commander may be contacted" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.801», "b", some 1⟩, rules := [{ kind := .definition, who := "spectators", what := "persons and vessels not registered as participants or official patrol vessels", quote := "are considered spectators" },
-        { kind := .definition, who := "official patrol vessels", what := "law enforcement and sponsor-provided vessels approved by Heartland District Commander", quote := "“official patrol vessels” consist of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.801», "c", some 2⟩, rules := [{ kind := .prohibition, who := "spectator vessels", what := "transit regulated area", exc := ["approved and directed by Patrol Commander"], quote := "only with prior approval of the" },
-        { kind := .duty, who := "spectator vessels transiting regulated area", what := "operate at no wake speed not endangering participants or other craft", quote := "will be operated at a no" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.801», "d", some 3⟩, rules := [{ kind := .prohibition, who := "spectator", what := "anchor, block, loiter, or impede transit of participants or patrol vessels", exc := ["cleared for entry by or through official patrol vessel"], when := "during effective dates and times", scope := "regulated area", quote := "No spectator shall anchor, block, loiter" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.801», "e", some 4⟩, rules := [{ kind := .power, who := "Patrol Commander", what := "forbid and control movement of all vessels in regulated area", scope := "regulated area", quote := "may forbid and control the movement" },
-        { kind := .duty, who := "vessel", what := "stop immediately and comply with directions when hailed by patrol vessel", quote := "vessel shall come to an immediate" },
-        { kind := .penalty, who := "vessel failing to stop or comply", what := "expulsion from area, citation for failure to comply, or both", refs := [⟨UsLaw.Cfr.T33.«s100.801», "e", some 4⟩], quote := "result in expulsion from the area" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.801», "f", some 5⟩, rules := [{ kind := .permission, who := "spectator vessel", what := "anchor outside regulated area specified in Tables 1 through 7", refs := [⟨UsLaw.Cfr.T33.«s100.801», "j", some 9⟩], quote := "Any spectator vessel may anchor outside" },
-        { kind := .prohibition, who := "spectator vessel", what := "anchor in, block, or loiter in a navigable channel", quote := "may not anchor in, block" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.801», "g", some 6⟩, rules := [{ kind := .power, who := "Patrol Commander", what := "terminate event or operation of any vessel for protection of life/property", quote := "terminate the event or the operation" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.801», "h", some 7⟩, rules := [{ kind := .duty, who := "Patrol Commander", what := "terminate enforcement of special regulations at conclusion of event", quote := "will terminate enforcement of the special" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.801», "i", some 8⟩, rules := [{ kind := .definition, who := "regulated area described by river, channel or lake miles", what := "all waters between indicated miles perpendicular to shore passing through indicated points", refs := [⟨UsLaw.Cfr.T33.«s100.801», "j", some 9⟩], quote := "regulated area includes all waters between" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.801», "j", some 9⟩, rules := [{ kind := .duty, who := "Coast Guard", what := "advertise exact date and times through Local and Broadcast Notices", cond := ["alternative dates are described in Tables 1 through 7"], quote := "exact date and times will be" },
-        { kind := .effect, who := "Tables 1 through 7 to § 100.801", what := "establish regulated areas and schedules for recurring marine events", quote := "Table 1 to § 100.801—Sector Ohio Valley" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s117.253», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.253», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.253», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Benning Yard controller", what := "open CSX Railroad Bridge on signal", scope := "CSX Railroad Bridge, mile 3.4", quote := "At all times for public vessels of" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.253», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Benning Yard controller", what := "open CSX Railroad Bridge on signal", when := "May 15-Sep 30, 9 a.m.-12 p.m., 1-6 p.m.", scope := "CSX Railroad Bridge, mile 3.4", quote := "Between 9 a.m. and 12 p.m." }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.253», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Benning Yard controller", what := "open CSX Railroad Bridge on signal", cond := ["notice given to controller by 6 p.m. that day"], when := "May 15-Sep 30, 6 p.m.-7 p.m.", scope := "CSX Railroad Bridge, mile 3.4", quote := "Between 6 p.m. and 7 p.m." }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.253», "a/4", some 4⟩, rules := [{ kind := .duty, who := "Benning Yard controller", what := "open CSX Railroad Bridge on signal", cond := ["at least 48 hours notice given to controller"], when := "at all other times", scope := "CSX Railroad Bridge, mile 3.4", quote := "At all other times, if at least" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.253», "b", some 5⟩, rules := [{ kind := .prohibition, who := "Benning Yard controller", what := "operate CSX Railroad Bridge", cond := ["sensor, scanner, camera, radio failure or obstruction"], scope := "CSX Railroad Bridge, mile 3.4", quote := "shall not be operated by the controller" },
+        { kind := .duty, who := "bridge operator", what := "call bridge tender to operate bridge on-site", cond := ["sensor, scanner, camera, radio failure or obstruction"], scope := "CSX Railroad Bridge, mile 3.4", quote := "bridge tender must be called to operate" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.253», "c", some 6⟩, rules := [{ kind := .prohibition, who := "bridge operator", what := "delay draw opening more than 10 minutes after rail clearance", exc := ["as provided in § 117.31(b)"], scope := "CSX Railroad Bridge, mile 3.4", refs := [⟨UsLaw.Cfr.T33.«s117.31», "b", some 1⟩], quote := "opening of the draw shall not exceed" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.253», "d", some 7⟩, rules := [{ kind := .procedure, who := "bridge operator", what := "sound horn and flash lights during open span movement", scope := "CSX Railroad Bridge, mile 3.4", quote := "horn will sound one prolonged blast" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.253», "e", some 8⟩, rules := [{ kind := .procedure, who := "bridge operator", what := "sound horn, flash lights, and announce during closing span movement", scope := "CSX Railroad Bridge, mile 3.4", quote := "horn will sound five short blasts" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.253», "f", some 9⟩, rules := [{ kind := .duty, who := "bridge owners", what := "provide and maintain two vertical clearance board gauges", scope := "CSX Railroad Bridge, mile 3.4", quote := "owners of the bridge shall provide and" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
 
-noncomputable def c_s100_901 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s100.901»,
+noncomputable def c_s117_255 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.255»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s100.901», "", none⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "permanent special local regulations for marine events in Table 1", scope := "Table 1 events", refs := [⟨UsLaw.Cfr.T33.«s100.15», "", none⟩], quote := "Permanent special local regulations are hereby established" },
-        { kind := .procedure, who := "Coast Guard", what := "publish annual notice of dates, times, areas, and event details", quote := "Annual notice of the exact dates" },
-        { kind := .duty, who := "event sponsors", what := "submit application each year under 33 CFR 100.15", refs := [⟨UsLaw.Cfr.T33.«s100.15», "", none⟩], quote := "Sponsors of events listed in Table 1" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.901», "a", some 0⟩, rules := [{ kind := .duty, who := "Coast Guard", what := "patrol regatta area under direction of designated Patrol Commander", quote := "Coast Guard will patrol the regatta" },
-        { kind := .prohibition, who := "vessels", what := "transit regulated area", exc := ["event participants", "patrol vessels on duty"], quote := "Vessels desiring to transit the regulated" },
-        { kind := .duty, who := "vessels", what := "operate at no wake speed not endangering participants or craft", exc := ["event participants", "patrol vessels on duty"], quote := "Vessels will be operated at a" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.901», "b", some 1⟩, rules := [{ kind := .power, who := "Patrol Commander", what := "direct anchoring, mooring, or movement of boats in regatta area", quote := "Patrol Commander may direct the anchoring" },
-        { kind := .effect, who := "whistle or horn signals", what := "succession of sharp short signals serves as signal to stop", quote := "succession of sharp, short signals" },
-        { kind := .duty, who := "vessels", what := "stop and comply with orders when signaled", quote := "Vessels so signaled shall stop" },
-        { kind := .penalty, who := "noncompliant vessel", what := "expulsion from area, citation for failure to comply, or both", cond := ["failure to comply"], quote := "result in expulsion from the area" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.901», "c", some 2⟩, rules := [{ kind := .power, who := "Patrol Commander", what := "establish vessel size and speed limitations and operating conditions", quote := "Patrol Commander may establish vessel size" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.901», "d", some 3⟩, rules := [{ kind := .power, who := "Patrol Commander", what := "restrict vessel operation to vessels having particular operating characteristics", scope := "regatta area", quote := "restrict vessel operation within the regatta" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.901», "e", some 4⟩, rules := [{ kind := .power, who := "Patrol Commander", what := "terminate marine event or vessel operation for protection of life/property", quote := "Patrol Commander may terminate the marine" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.901», "f", some 5⟩, rules := [{ kind := .definition, who := "Patrol Commander", what := "designated officer authorized to monitor area and issue enforceable orders", quote := "Patrol Commander means a Coast Guard" },
-        { kind := .duty, who := "vessels transiting caution area", what := "operate at bare steerageway with minimum wake and high caution", scope := "Presque Isle Bay caution area", quote := "All vessels transiting the caution area" },
-        { kind := .effect, who := "Captain of the Port", what := "provide notice of enforcement date/time changes via Federal Register", quote := "Captain of the Port will provide notice" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s117.255», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.255», "a/1", some 1⟩, rules := [{ kind := .duty, who := "bridge tender", what := "open Woodrow Wilson Memorial bridge on signal at any time", scope := "Woodrow Wilson Memorial bridge; vessels in distress", refs := [⟨UsLaw.Cfr.T33.«s117.31», "", none⟩], quote := "Shall open on signal at any time" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.255», "a/2", some 2⟩, rules := [{ kind := .duty, who := "bridge tender", what := "open bridge for commercial vessel at any time", exc := ["Mon-Fri peak hours or weekend/holiday 2-7 p.m."], scope := "Woodrow Wilson Memorial bridge", refs := [⟨UsLaw.Cfr.T33.«s117.255», "a/3", some 5⟩], quote := "Shall open for the passage of a" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.255», "a/2/i", some 3⟩, rules := [{ kind := .exemption, who := "bridge tender", what := "open bridge for commercial vessel", when := "Mon-Fri 5 a.m.-8 p.m. except Federal holidays", scope := "Woodrow Wilson Memorial bridge", quote := "From Monday through Friday (except Federal holidays)" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.255», "a/2/ii", some 4⟩, rules := [{ kind := .exemption, who := "bridge tender", what := "open bridge for commercial vessel", when := "Sat, Sun, Federal holidays 2 p.m.-7 p.m.", scope := "Woodrow Wilson Memorial bridge", quote := "Saturday, Sunday, and Federal holidays, 2" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.255», "a/3", some 5⟩, rules := [{ kind := .exemption, who := "bridge tender", what := "open bridge for commercial vessel", exc := ["estimate given 12 hours prior and notice 4 hours prior"], scope := "Woodrow Wilson Memorial bridge", refs := [⟨UsLaw.Cfr.T33.«s117.255», "a/2", some 2⟩], quote := "Need not open for the passage of" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.255», "a/3/i", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.255», "a/3/ii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.255», "a/4", some 8⟩, rules := [{ kind := .duty, who := "bridge tender", what := "open bridge for recreational vessel at any time", exc := ["Mon-Fri 5 a.m.-midnight or weekend/holiday 7 a.m.-midnight"], scope := "Woodrow Wilson Memorial bridge", refs := [⟨UsLaw.Cfr.T33.«s117.255», "a/4/iii", some 11⟩, ⟨UsLaw.Cfr.T33.«s117.255», "a/5", some 12⟩], quote := "Shall open for the passage of a" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.255», "a/4/i", some 9⟩, rules := [{ kind := .exemption, who := "bridge tender", what := "open bridge for recreational vessel", when := "Mon-Fri 5 a.m.-midnight except Federal holidays", scope := "Woodrow Wilson Memorial bridge", quote := "Monday through Friday (except Federal holidays)" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.255», "a/4/ii", some 10⟩, rules := [{ kind := .exemption, who := "bridge tender", what := "open bridge for recreational vessel", exc := ["opening beginning at 10 p.m. with 12 hours notice"], when := "Sat, Sun, Federal holidays 7 a.m.-midnight", scope := "Woodrow Wilson Memorial bridge", refs := [⟨UsLaw.Cfr.T33.«s117.255», "a/4/iii", some 11⟩], quote := "Saturday, Sunday, and Federal holidays, 7" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.255», "a/4/iii", some 11⟩, rules := [{ kind := .permission, who := "bridge tender", what := "open bridge for recreational vessel beginning at 10 p.m.", cond := ["vessel operator gave notice at least 12 hours before"], when := "Sat, Sun, or Federal holiday beginning at 10 p.m.", scope := "Woodrow Wilson Memorial bridge", refs := [⟨UsLaw.Cfr.T33.«s117.255», "a/4/ii", some 10⟩], quote := "bridge may open beginning at 10" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.255», "a/5", some 12⟩, rules := [{ kind := .exemption, who := "bridge tender", what := "open bridge for recreational vessel", exc := ["estimate given 12 hours prior and notice 4 hours prior"], scope := "Woodrow Wilson Memorial bridge", refs := [⟨UsLaw.Cfr.T33.«s117.255», "a/4", some 8⟩], quote := "Need not open for the passage of" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.255», "a/5/i", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.255», "a/5/ii", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.255», "a/6", some 15⟩, rules := [{ kind := .permission, who := "recreational vessel", what := "pass through drawspan", when := "open for commercial vessel passage", scope := "Woodrow Wilson Memorial bridge", quote := "recreational vessel may pass through the drawspan" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.255», "b", some 16⟩, rules := [{ kind := .exemption, who := "bridge tenders", what := "open all other Potomac River bridges for vessels", scope := "all other Potomac River bridges", quote := "draws of all other bridges need not" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.255», "c", some 17⟩, rules := [{ kind := .other, who := "Coast Guard", what := "cite statutory authority Pub. L. 102-587, 106 Stat. 5039", scope := "Potomac River bridges", quote := "section is also issued under the authority" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s117_258 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.258»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.258», "a", some 0⟩, rules := [{ kind := .effect, who := "Apalachicola and Northern Railroad Bridge", what := "maintained in fully open position and untended", scope := "Apalachicola and Northern Railroad Bridge, mile 4.5", quote := "maintained in the fully open-to-navigation position" },
+        { kind := .prohibition, who := "bridge owner", what := "return bridge to service", exc := ["notification published in Federal Register"], scope := "Apalachicola and Northern Railroad Bridge, mile 4.5", quote := "bridge will not be returned to service" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.258», "b", some 1⟩, rules := [{ kind := .duty, who := "drawtender", what := "open CSX Railroad Bridge on signal", cond := ["at least eight hours notice is given"], scope := "CSX Railroad Bridge, mile 105.9", quote := "shall open on signal if at least" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s117_261 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.261»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.261», "", none⟩, rules := [{ kind := .duty, who := "drawtenders", what := "pass US public vessels and tugs with tows through drawspan", when := "at any time", scope := "drawbridges listed in § 117.261", quote := "Public vessels of the United States and" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.261», "a", some 0⟩, rules := [{ kind := .duty, who := "drawtender", what := "open Bridge of Lions on signal", exc := ["scheduled opening periods apply"], scope := "Bridge of Lions, mile 777.9", quote := "Bridge of Lions (SR A1A) Bridge" },
+        { kind := .duty, who := "drawtender", what := "open Bridge of Lions only on hour and half-hour", exc := ["8 a.m., 12 noon, 5 p.m. Mon-Fri non-holiday"], when := "7 a.m. to 6 p.m.", scope := "Bridge of Lions, mile 777.9", quote := "need open only on the hour and" },
+        { kind := .exemption, who := "drawtender", what := "open Bridge of Lions", when := "Mon-Fri 8 a.m., 12 noon, 5 p.m. except Federal holidays", scope := "Bridge of Lions, mile 777.9", quote := "need not open at 8 a.m." }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.261», "b", some 1⟩, rules := [{ kind := .duty, who := "drawtender", what := "open George Musson Bridge on signal", exc := ["daily 7 a.m. to 7 p.m."], scope := "George Musson Bridge, mile 845", quote := "George Musson (SR 44) Bridge, mile" },
+        { kind := .duty, who := "drawtender", what := "open George Musson Bridge on hour and half-hour", when := "daily 7 a.m. to 7 p.m.", scope := "George Musson Bridge, mile 845", quote := "open on the hour and half-hour" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.261», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.261», "c/1", some 3⟩, rules := [{ kind := .effect, who := "NASA Railroad Bridge", what := "bridge is not constantly tended", scope := "NASA Railroad Bridge, mile 876.6", quote := "draw is not constantly tended" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.261», "c/2", some 4⟩, rules := [{ kind := .effect, who := "NASA Railroad Bridge", what := "draw normally in fully open position with flashing green lights", scope := "NASA Railroad Bridge, mile 876.6", quote := "normally in the fully open position" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.261», "c/3", some 5⟩, rules := [{ kind := .procedure, who := "NASA Railroad Bridge operator", what := "stop train, initiate lower command, and lock draw", cond := ["scanning equipment reveals nothing under draw"], scope := "NASA Railroad Bridge, mile 876.6", quote := "When a train approaches the bridge" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.261», "c/4", some 6⟩, rules := [{ kind := .procedure, who := "NASA Railroad Bridge operator", what := "open draw and return lights to flashing green after train clears", scope := "NASA Railroad Bridge, mile 876.6", quote := "After the train has cleared, the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.261», "e", some 7⟩, rules := [{ kind := .duty, who := "drawtender", what := "open Indiantown Road Bridge on hour and half hour", scope := "Indiantown Road Bridge, mile 1006.2", quote := "draw shall open on the hour and" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.261», "f", some 8⟩, rules := [{ kind := .duty, who := "drawtender", what := "open Donald Ross Bridge on hour and half-hour", scope := "Donald Ross Bridge, mile 1009.3", quote := "Donald Ross Bridge, mile 1009.3, at" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.261», "g", some 9⟩, rules := [{ kind := .duty, who := "drawtender", what := "open PGA Boulevard Bridge on hour and half-hour", scope := "PGA Boulevard Bridge, mile 1012.6", quote := "PGA Boulevard Bridge, mile 1012.6, at" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.261», "h", some 10⟩, rules := [{ kind := .duty, who := "drawtender", what := "open Parker (US 1) Bridge on quarter and three-quarter hour", scope := "Parker (US 1) Bridge, mile 1013.7", quote := "Parker (US 1) Bridge, mile 1013.7" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.261», "i/1", some 12⟩, rules := [{ kind := .duty, who := "drawtender", what := "open Flagler Memorial Bridge on quarter and three-quarter hour", exc := ["Mon-Fri non-holiday rush hours"], scope := "Flagler Memorial Bridge, mile 1021.8", quote := "draw will open on the quarter and" },
+        { kind := .duty, who := "drawtender", what := "open Flagler Memorial Bridge only on quarter hour", when := "Mon-Fri 7:30-9 a.m., 4-6 p.m. except Federal holidays", scope := "Flagler Memorial Bridge, mile 1021.8", quote := "need only open on the quarter hour" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.261», "i/2", some 13⟩, rules := [{ kind := .duty, who := "drawtender", what := "open Flagler Memorial Bridge on quarter and three-quarter hour", cond := ["Presidential Security Zone is enforced"], exc := ["Mon-Fri non-holiday rush hours"], scope := "Flagler Memorial Bridge, mile 1021.8", quote := "When the Presidential Security Zone is enforced" },
+        { kind := .duty, who := "drawtender", what := "open Flagler Memorial Bridge only on quarter hour", cond := ["Presidential Security Zone enforced"], when := "Mon-Fri 7:30-9 a.m., 2:15-6 p.m. except Federal holidays", scope := "Flagler Memorial Bridge, mile 1021.8", quote := "from 2:15 p.m. to 6 p.m." }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.261», "j/1", some 15⟩, rules := [{ kind := .duty, who := "drawtender", what := "open Royal Park Bridge on hour and half hour", exc := ["Mon-Fri non-holiday rush hours"], scope := "Royal Park Bridge, mile 1022.6", quote := "Royal Park (SR 704) Bridge" },
+        { kind := .duty, who := "drawtender", what := "open Royal Park Bridge only on half hour", when := "Mon-Fri 7:30-9 a.m., 4-6 p.m. except Federal holidays", scope := "Royal Park Bridge, mile 1022.6", quote := "need only open on the half hour" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.261», "j/2", some 16⟩, rules := [{ kind := .duty, who := "drawtender", what := "open Royal Park Bridge on hour and half hour", cond := ["Presidential Security Zone is enforced"], exc := ["Mon-Fri non-holiday rush hours"], scope := "Royal Park Bridge, mile 1022.6", quote := "open on the hour and half hour, except Monday through Friday" },
+        { kind := .duty, who := "drawtender", what := "open Royal Park Bridge only on half hour", cond := ["Presidential Security Zone enforced"], when := "Mon-Fri 7:30-9 a.m., 2:15-6 p.m. except Federal holidays", scope := "Royal Park Bridge, mile 1022.6", quote := "draw need only open on the half" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.261», "k/1", some 18⟩, rules := [{ kind := .duty, who := "drawtender", what := "open Southern Boulevard Bridge on quarter and three-quarter hour", exc := ["Mon-Fri non-holiday rush hours"], scope := "Southern Boulevard Bridge, mile 1024.7", quote := "Southern Boulevard (SR 80) Bridge" },
+        { kind := .duty, who := "drawtender", what := "open Southern Boulevard Bridge only on quarter hour", when := "Mon-Fri 7:30-9 a.m., 4-6 p.m. except Federal holidays", scope := "Southern Boulevard Bridge, mile 1024.7", quote := "only open on the quarter hour" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.261», "k/2", some 19⟩, rules := [{ kind := .permission, who := "drawtender", what := "close Southern Boulevard Bridge without advance notice for dignitaries", cond := ["Presidential Security Zone is enforced"], scope := "Southern Boulevard Bridge, mile 1024.7", quote := "draw may be closed without advance" },
+        { kind := .duty, who := "drawtender", what := "open bridge on quarter/three-quarter hour or as directed", cond := ["Presidential Security Zone is enforced"], scope := "Southern Boulevard Bridge, mile 1024.7", quote := "bridge shall open on the quarter" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.261», "l", some 20⟩, rules := [{ kind := .duty, who := "drawtender", what := "open East Ocean Avenue Bridge on hour and half-hour", scope := "East Ocean Avenue Bridge, mile 1031.0", quote := "East Ocean Avenue Bridge, mile 1031.0" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.261», "m", some 21⟩, rules := [{ kind := .duty, who := "drawtender", what := "open Ocean Avenue Bridge on hour and half-hour", scope := "Ocean Avenue Bridge, mile 1035.0", quote := "Ocean Avenue Bridge, mile 1035.0" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.261», "n", some 22⟩, rules := [{ kind := .duty, who := "drawtender", what := "open East Atlantic Avenue Bridge on quarter and three-quarter-hour", scope := "East Atlantic Avenue Bridge, mile 1039.6", quote := "East Atlantic Avenue (SR 806)" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.261», "o", some 23⟩, rules := [{ kind := .duty, who := "drawtender", what := "open Linton Boulevard Bridge on hour and half-hour", scope := "Linton Boulevard Bridge, mile 1041.1", quote := "Linton Boulevard Bridge, mile 1041.1" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.261», "p", some 24⟩, rules := [{ kind := .duty, who := "drawtender", what := "open Spanish River Boulevard Bridge on hour and half-hour", scope := "Spanish River Boulevard Bridge, mile 1044.9", quote := "Spanish River Boulevard Bridge, mile 1044.9" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.261», "q", some 25⟩, rules := [{ kind := .duty, who := "drawtender", what := "open East Palmetto Park Road Bridge on hour and half-hour", scope := "East Palmetto Park Road Bridge, mile 1047.5", quote := "East Palmetto Park Road Bridge, mile" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.261», "r", some 26⟩, rules := [{ kind := .duty, who := "drawtender", what := "open East Camino Real Bridge on hour, 20 and 40 minutes past", scope := "East Camino Real Bridge, mile 1048.2", quote := "East Camino Real Bridge, mile 1048.2" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.261», "s", some 27⟩, rules := [{ kind := .duty, who := "drawtender", what := "open East Hillsboro Boulevard Bridge on hour and half-hour", scope := "East Hillsboro Boulevard Bridge, mile 1050.0", quote := "East Hillsboro Boulevard Bridge (SR 810)" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.261», "t", some 28⟩, rules := [{ kind := .duty, who := "drawtender", what := "open Northeast 14th Street Bridge on quarter and three-quarter hour", scope := "Northeast 14th Street Bridge, mile 1055.0", quote := "Northeast 14th Street Bridge, mile 1055.0" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.261», "u", some 29⟩, rules := [{ kind := .duty, who := "drawtender", what := "open East Atlantic Boulevard Bridge on hour and half-hour", scope := "East Atlantic Boulevard Bridge, mile 1056.0", quote := "East Atlantic Boulevard (SR 814)" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.261», "v", some 30⟩, rules := [{ kind := .duty, who := "drawtender", what := "open East Commercial Boulevard Bridge on hour and half-hour", scope := "East Commercial Boulevard Bridge, mile 1059.0", quote := "East Commercial Boulevard (SR 870)" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.261», "w", some 31⟩, rules := [{ kind := .duty, who := "drawtender", what := "open East Oakland Park Boulevard Bridge on quarter/three-quarter hour", scope := "East Oakland Park Boulevard Bridge, mile 1060.5", quote := "East Oakland Park Boulevard Bridge, mile" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.261», "x", some 32⟩, rules := [{ kind := .duty, who := "drawtender", what := "open East Sunrise Boulevard Bridge on hour and half-hour", scope := "East Sunrise Boulevard Bridge, mile 1062.6", quote := "East Sunrise Boulevard (SR 838)" },
+        { kind := .exemption, who := "drawtender", what := "open East Sunrise Boulevard Bridge", when := "first weekend in May, Sat-Sun 4-6 p.m., Sat 9:45-10:45 p.m.", scope := "East Sunrise Boulevard Bridge, mile 1062.6", quote := "draw need not open from 4" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.261», "y", some 33⟩, rules := [{ kind := .duty, who := "drawtender", what := "open East Las Olas Bridge on quarter-hour and three-quarter hour", scope := "East Las Olas Bridge, mile 1064", quote := "East Las Olas Bridge, mile 1064" },
+        { kind := .exemption, who := "drawtender", what := "open East Las Olas Bridge", when := "first weekend in May, Sat-Sun 4-6 p.m., Sat 9:45-10:45 p.m.", scope := "East Las Olas Bridge, mile 1064", quote := "first weekend in May, the draw" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.261», "z", some 34⟩, rules := [{ kind := .duty, who := "drawtender", what := "open Southeast 17th Street Bridge on hour and half-hour", exc := ["Mon-Fri non-holiday rush hours"], scope := "Southeast 17th Street Bridge, mile 1065.9", quote := "Southeast 17th Street (Brooks Memorial)" },
+        { kind := .duty, who := "drawtender", what := "open Southeast 17th Street Bridge once an hour at top of hour", when := "Mon-Fri 6:50-9:10 a.m., 3:50-6:10 p.m. except Federal holidays", scope := "Southeast 17th Street Bridge, mile 1065.9", quote := "open once an hour at the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.261», "aa", some 35⟩, rules := [{ kind := .duty, who := "drawtender", what := "open Dania Beach Boulevard Bridge on hour and half-hour", scope := "Dania Beach Boulevard Bridge, mile 1069.4", quote := "Dania Beach Boulevard Bridge, mile 1069.4" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.261», "bb", some 36⟩, rules := [{ kind := .duty, who := "drawtender", what := "open Sheridan Street Bridge on quarter-hour and three-quarter hour", scope := "Sheridan Street Bridge, mile 1070.5", quote := "Sheridan Street Bridge, mile 1070.5" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.261», "cc", some 37⟩, rules := [{ kind := .duty, who := "drawtender", what := "open Hollywood Beach Boulevard Bridge on hour and half-hour", scope := "Hollywood Beach Boulevard Bridge, mile 1072.2", quote := "Hollywood Beach Boulevard (SR 820)" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.261», "dd", some 38⟩, rules := [{ kind := .duty, who := "drawtender", what := "open Hallandale Beach Boulevard Bridge on quarter/three-quarter hour", scope := "Hallandale Beach Boulevard Bridge, mile 1074.0", quote := "Hallandale Beach Boulevard (SR 824)" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.261», "ee", some 39⟩, rules := [{ kind := .duty, who := "drawtender", what := "open N.E. 163rd Street Bridge on signal", exc := ["scheduled opening intervals apply"], scope := "N.E. 163rd Street Bridge, mile 1078.0", quote := "N.E. 163rd Street (SR 826)" },
+        { kind := .duty, who := "drawtender", what := "open N.E. 163rd Street Bridge on quarter/three-quarter hour", when := "Mon-Fri 7 a.m.-6 p.m. except holidays; Sat-Sun/holidays 10 a.m.-6 p.m.", scope := "N.E. 163rd Street Bridge, mile 1078.0", quote := "need open only on the quarter-hour" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.261», "ff", some 40⟩, rules := [{ kind := .duty, who := "drawtender", what := "open Broad Causeway Bridge on signal", exc := ["8 a.m. to 6 p.m."], scope := "Broad Causeway Bridge, mile 1081.4", quote := "Broad Causeway Bridge, mile 1081.4" },
+        { kind := .duty, who := "drawtender", what := "open Broad Causeway Bridge on quarter-hour and three-quarter hour", when := "8 a.m. to 6 p.m.", scope := "Broad Causeway Bridge, mile 1081.4", quote := "draw need open only on the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.261», "gg", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.261», "gg/1", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.261», "gg/1/i", some 43⟩, rules := [{ kind := .duty, who := "drawtender", what := "open West 79th Street Bridge on the hour", when := "Mon-Fri 7 a.m. to 10 a.m. except holidays", scope := "West 79th Street Bridge, mile 1084.6", quote := "7 a.m. to 10 a.m." }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.261», "gg/1/ii", some 44⟩, rules := [{ kind := .duty, who := "drawtender", what := "open West 79th Street Bridge on hour and half hour", when := "Mon-Fri 10 a.m. to 4 p.m. except holidays", scope := "West 79th Street Bridge, mile 1084.6", quote := "10 a.m. to 4 p.m." }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.261», "gg/1/iii", some 45⟩, rules := [{ kind := .duty, who := "drawtender", what := "open West 79th Street Bridge on the hour", when := "Mon-Fri 4 p.m. to 7 p.m. except holidays", scope := "West 79th Street Bridge, mile 1084.6", quote := "4 p.m. to 7 p.m." }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.261», "gg/1/iv", some 46⟩, rules := [{ kind := .duty, who := "drawtender", what := "open West 79th Street Bridge on signal", when := "Mon-Fri 7 p.m. to 7 a.m. except holidays", scope := "West 79th Street Bridge, mile 1084.6", quote := "7 p.m. to 7 a.m." }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.261», "gg/2", some 47⟩, rules := [{ kind := .duty, who := "drawtender", what := "open West 79th Street Bridge on signal", when := "Saturday, Sunday, and Federal holidays", scope := "West 79th Street Bridge, mile 1084.6", quote := "Saturday, Sunday, and Federal holidays the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.261», "hh", some 48⟩, rules := [{ kind := .duty, who := "drawtender", what := "open West Venetian Causeway Bridge on signal", exc := ["daily 7 a.m. to 7 p.m."], scope := "West Venetian Causeway Bridge, mile 1088.6", quote := "West Venetian Causeway Bridge, mile 1088.6" },
+        { kind := .duty, who := "drawtender", what := "open West Venetian Causeway Bridge on hour and half hour", when := "daily 7 a.m. to 7 p.m. including holidays", scope := "West Venetian Causeway Bridge, mile 1088.6", quote := "need only open on the hour" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 15, some 16, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48] }
+
+noncomputable def c_s117_263 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.263»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.263», "a", some 0⟩, rules := [{ kind := .duty, who := "drawtender", what := "open Mathers (SR A-1-A) Bridge on signal", exc := ["Mon-Fri 10 p.m. to 6 a.m. except holidays"], scope := "Mathers Bridge, mile 0.5", quote := "The draw of the Mathers (SR" },
+        { kind := .duty, who := "drawtender", what := "open Mathers Bridge on signal", cond := ["at least two hours notice given"], when := "Mon-Fri 10 p.m. to 6 a.m. except holidays", scope := "Mathers Bridge, mile 0.5", quote := "draw shall open on signal if" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.263», "b", some 1⟩, rules := [{ kind := .duty, who := "drawtender", what := "open NASA Causeway bridge on signal", cond := ["at least four hours notice given to NASA Security Office"], scope := "NASA Causeway bridge, mile 27.6", quote := "shall open on signal if at least" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s117_268 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.268»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.268», "", none⟩, rules := [{ kind := .exemption, who := "drawtender", what := "open State Road 80 bridge for passage of vessels", scope := "State Road 80 bridge, Fort Myers", quote := "need not be opened for the" },
+        { kind := .duty, who := "bridge owner", what := "restore draw to operable condition within 6 months after notification", cond := ["notified by District Commander to do so"], scope := "State Road 80 bridge, Fort Myers", quote := "shall be restored to operable condition" }] }],
+    worded := [none] }
+
+noncomputable def c_s117_269 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.269»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.269», "", none⟩, rules := [{ kind := .duty, who := "drawtender", what := "open Venetian Causeway Bridge (East) on signal", exc := ["daily 7 a.m. to 7 p.m."], scope := "Venetian Causeway Bridge (East)", quote := "draw shall open on signal, except" },
+        { kind := .duty, who := "drawtender", what := "open Venetian Causeway Bridge (East) on hour and half hour", when := "daily 7 a.m. to 7 p.m. including Federal holidays", scope := "Venetian Causeway Bridge (East)", quote := "need only open on the hour" }] }],
+    worded := [none] }
+
+noncomputable def c_s117_271 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.271»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.271», "", none⟩, rules := [{ kind := .duty, who := "drawtender", what := "open CSX Transportation Railroad bridge on signal", exc := ["8 p.m. to 4 a.m."], scope := "CSX Transportation Railroad bridge, mile 2.8", quote := "The draw of the CSX Transportation" },
+        { kind := .duty, who := "drawtender", what := "open CSX Transportation Railroad bridge on signal", cond := ["at least eight hours notice given"], when := "8 p.m. to 4 a.m.", scope := "CSX Transportation Railroad bridge, mile 2.8", quote := "draw shall open on signal if" }] }],
+    worded := [none] }
+
+noncomputable def c_s117_273 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.273»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.273», "a", some 0⟩, rules := [{ kind := .duty, who := "drawtender", what := "open Christa McAuliffe Drawbridge on hour and half-hour", exc := ["Mon-Fri non-holiday rush hours"], when := "daily 6 a.m. to 10 p.m.", scope := "Christa McAuliffe Drawbridge, mile 1.0", quote := "need only open daily for vessel" },
+        { kind := .exemption, who := "drawtender", what := "open Christa McAuliffe Drawbridge", when := "Mon-Fri 6:15-8:15 a.m., 3:10-5:59 p.m. except holidays", scope := "Christa McAuliffe Drawbridge, mile 1.0", quote := "drawspan need not open" },
+        { kind := .duty, who := "drawtender", what := "open Christa McAuliffe Drawbridge on signal", cond := ["at least 3 hours notice given to drawtender"], when := "everyday 10:01 p.m. to 5:59 a.m.", scope := "Christa McAuliffe Drawbridge, mile 1.0", quote := "drawspan must open on signal if" },
+        { kind := .duty, who := "drawtender", what := "open Christa McAuliffe Drawbridge as soon as possible", scope := "Christa McAuliffe Drawbridge; US public vessels and tows", quote := "drawspan must open as soon as" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.273», "b", some 1⟩, rules := [{ kind := .duty, who := "drawtender", what := "open SR401 Drawbridges on signal", exc := ["weekday rush hours, weekend 11 a.m.-2 p.m., or 10 p.m.-6 a.m."], scope := "SR401 Drawbridges, mile 5.5, Port Canaveral", quote := "SR401 Drawbridges, mile 5.5 at" },
+        { kind := .exemption, who := "drawtender", what := "open SR401 Drawbridges for vessels", when := "Mon-Fri 6:30-8 a.m., 3:30-5:15 p.m. except holidays; Sat-Sun 11 a.m.-2 p.m.", scope := "SR401 Drawbridges, mile 5.5, Port Canaveral", quote := "drawspans need not be opened for" },
+        { kind := .duty, who := "drawtender", what := "open SR401 Drawbridges on signal", cond := ["at least three hours notice given"], when := "10 p.m. to 6 a.m.", scope := "SR401 Drawbridges, mile 5.5, Port Canaveral", quote := "drawspans must open on signal if" },
+        { kind := .duty, who := "drawtender", what := "open SR401 Drawbridges as soon as possible", scope := "SR401 Drawbridges; US public vessels and tows", quote := "drawspans must open as soon as" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s117_279 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.279»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.279», "", none⟩, rules := [{ kind := .exemption, who := "drawtender", what := "open Snell Isle Boulevard bridge for passage of vessels", scope := "Snell Isle Boulevard bridge, mile 0.4", quote := "need not be opened for the" }] }],
+    worded := [none] }
+
+noncomputable def c_s117_283 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.283»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.283», "", none⟩, rules := [{ kind := .duty, who := "drawtender", what := "open US17 bridge on signal", cond := ["at least three hours notice given"], scope := "US17 bridge, mile 0.9, Satsuma", quote := "shall open on signal if at least" }] }],
+    worded := [none] }
+
+noncomputable def c_s117_285 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.285»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.285», "a", some 0⟩, rules := [{ kind := .duty, who := "Lansing Island Bridge draw tender", what := "open draw on signal", exc := ["between 10 p.m. and 6 a.m."], quote := "shall open on signal, except that" },
+        { kind := .exemption, who := "Lansing Island Bridge draw tender", what := "open draw for passage of vessels", when := "10 p.m. to 6 a.m. daily", quote := "draw need not open for the passage" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.285», "b", some 1⟩, rules := [{ kind := .duty, who := "Tortoise Island bridge draw tender", what := "open draw on signal", exc := ["10 p.m. to 6 a.m."], quote := "shall open on signal; except that" },
+        { kind := .duty, who := "Tortoise Island bridge draw tender", what := "open draw on signal", cond := ["at least 2 hours advance notice given"], when := "10 p.m. to 6 a.m. Sunday through Friday", quote := "shall open on signal if at least 2 hours" },
+        { kind := .duty, who := "Tortoise Island bridge draw tender", what := "open draw on signal", cond := ["at least 30 minutes advance notice given"], when := "10 p.m. to 6 a.m. Friday, Saturday, pre-holiday", quote := "shall open on signal if at least 30 minutes" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s117_287 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.287»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.287», "", none⟩, rules := [{ kind := .duty, who := "drawbridge tender", what := "pass US public vessels and tugs with tows", when := "at any time", scope := "/us/cfr/t33/s117.287", quote := "must be passed through the drawspan" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.287», "a", some 0⟩, rules := [{ kind := .duty, who := "Boca Grande Swing Bridge draw tender", what := "open draw on signal", exc := ["7 a.m. to 6 p.m."], quote := "shall open on signal; except that" },
+        { kind := .duty, who := "Boca Grande Swing Bridge draw tender", what := "open draw on hour and half hour", exc := ["Federal holidays"], when := "7 a.m. to 6 p.m. Monday through Friday", quote := "need only open on the hour and half hour" },
+        { kind := .duty, who := "Boca Grande Swing Bridge draw tender", what := "open draw on hour, quarter, half, three-quarter", when := "7 a.m. to 6 p.m. Saturday, Sunday, holidays", quote := "need only open on the hour, quarter hour" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.287», "b", some 1⟩, rules := [{ kind := .duty, who := "Venice Avenue Bridge draw tender", what := "open draw on signal", exc := ["7 a.m. to 4:30 p.m.", "4:35 p.m. to 5:35 p.m."], quote := "shall open on signal, except that" },
+        { kind := .duty, who := "Venice Avenue Bridge draw tender", what := "open draw at 10, 30, and 50 minutes after hour", exc := ["Federal holidays"], when := "7 a.m. to 4:30 p.m. Monday through Friday", quote := "need only open at 10 minutes after" },
+        { kind := .exemption, who := "Venice Avenue Bridge draw tender", what := "open draw", exc := ["Federal holidays"], when := "between 4:35 p.m. and 5:35 p.m. Monday through Friday", quote := "when the draw need not open" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.287», "c", some 2⟩, rules := [{ kind := .duty, who := "Hatchett Creek Bridge draw tender", what := "open draw on signal", exc := ["7 a.m. to 4:20 p.m.", "4:25 to 5:25 p.m."], quote := "shall open on signal, except that" },
+        { kind := .duty, who := "Hatchett Creek Bridge draw tender", what := "open draw on hour, 20 and 40 minutes after", exc := ["Federal holidays"], when := "7 a.m. to 4:20 p.m. Monday through Friday", quote := "need only open on the hour, 20 minutes" },
+        { kind := .exemption, who := "Hatchett Creek Bridge draw tender", what := "open draw", exc := ["Federal holidays"], when := "between 4:25 p.m. and 5:25 p.m. Monday through Friday", quote := "when the draw need not open" },
+        { kind := .duty, who := "Hatchett Creek Bridge draw tender", what := "open draw on hour, quarter, half, three-quarter", when := "7:30 a.m. to 6 p.m. Saturdays, Sundays, holidays", quote := "need only open on the hour, quarter-hour" },
+        { kind := .exemption, who := "Hatchett Creek Bridge draw tender", what := "open draw to navigation", when := "second Sunday of November, 9 a.m. to 5 p.m.", quote := "need not open to navigation on the second Sunday" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.287», "d", some 3⟩, rules := [{ kind := .duty, who := "Blackburn Point Bridge draw tender", what := "open draw on signal", exc := ["7 a.m. to 7 p.m. Monday through Friday"], quote := "shall open on signal; except that" },
+        { kind := .duty, who := "Blackburn Point Bridge draw tender", what := "open draw on hour, 20 and 40 minutes after", exc := ["Federal holidays"], when := "7 a.m. to 7 p.m. Monday through Friday", quote := "need only open on the hour, 20 minutes" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.287», "e", some 4⟩, rules := [{ kind := .duty, who := "Stickney Point Bridge draw tender", what := "open draw on signal", exc := ["6 a.m. to 7 p.m. daily"], quote := "shall open on signal, except that" },
+        { kind := .duty, who := "Stickney Point Bridge draw tender", what := "open draw on hour and half hour", when := "6 a.m. to 7 p.m. daily", quote := "need only open on the hour and half hour" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.287», "f", some 5⟩, rules := [{ kind := .duty, who := "Siesta Drive Bridge draw tender", what := "open draw on signal", exc := ["6 a.m. to 7 p.m. daily"], quote := "shall open on signal, except that" },
+        { kind := .duty, who := "Siesta Drive Bridge draw tender", what := "open draw on hour and half hour", when := "6 a.m. to 7 p.m. daily", quote := "need only open on the hour and half hour" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.287», "g", some 6⟩, rules := [{ kind := .duty, who := "Cortez Bridge draw tender", what := "open draw on signal", exc := ["6 a.m. to 7 p.m. daily"], quote := "shall open on signal, except that" },
+        { kind := .duty, who := "Cortez Bridge draw tender", what := "open draw on quarter and three-quarter hour", when := "6 a.m. to 7 p.m. daily", quote := "need only open on the quarter hour" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.287», "h", some 7⟩, rules := [{ kind := .duty, who := "Anna Maria Bridge draw tender", what := "open draw on signal", exc := ["6 a.m. to 7 p.m. daily"], quote := "shall open on signal, except that" },
+        { kind := .duty, who := "Anna Maria Bridge draw tender", what := "open draw on quarter and three-quarter hour", when := "6 a.m. to 7 p.m. daily", quote := "need only open on the quarter hour" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.287», "i", some 8⟩, rules := [{ kind := .duty, who := "Corey Causeway Bridge draw tender", what := "open draw on signal", exc := ["8 a.m. (or 10 a.m.) to 7 p.m."], quote := "shall open on signal; except that" },
+        { kind := .duty, who := "Corey Causeway Bridge draw tender", what := "open draw on hour, 20 and 40 minutes after", when := "8 a.m. to 7 p.m. Mon-Fri; 10 a.m. to 7 p.m. weekends/holidays", quote := "need only open on the hour, 20 minutes" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.287», "j", some 9⟩, rules := [{ kind := .duty, who := "Treasure Island Causeway Bridge draw tender", what := "open draw on signal", exc := ["7 a.m. to 7 p.m."], quote := "shall open on signal except that" },
+        { kind := .duty, who := "Treasure Island Causeway Bridge draw tender", what := "open draw on hour, 20 and 40 minutes after", when := "7 a.m. to 7 p.m. Monday through Friday", quote := "need only open on the hour, 20 minutes" },
+        { kind := .duty, who := "Treasure Island Causeway Bridge draw tender", what := "open draw on quarter and three-quarter hour", when := "7 a.m. to 7 p.m. Saturday, Sunday, holidays", quote := "on the quarter hour and three-quarter hour" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.287», "k", some 10⟩, rules := [{ kind := .duty, who := "Welch Causeway Bridge draw tender", what := "open draw on signal", exc := ["7 a.m. to 7 p.m. daily except holidays"], quote := "shall open on signal; except that" },
+        { kind := .duty, who := "Welch Causeway Bridge draw tender", what := "open draw on hour and half hour", exc := ["Federal holidays"], when := "7 a.m. to 7 p.m. daily", quote := "need only open on the hour and half hour" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s117_289 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.289»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.289», "", none⟩, rules := [{ kind := .duty, who := "SR A-1-A Drawbridge draw tender", what := "open drawspans on signal", exc := ["7 a.m. to 6 p.m."], quote := "must open on signal; except that" },
+        { kind := .duty, who := "SR A-1-A Drawbridge draw tender", what := "open drawspans on hour, quarter, half, three-quarter", when := "7 a.m. to 6 p.m.", quote := "need be opened only on the hour" },
+        { kind := .duty, who := "SR A-1-A Drawbridge draw tender", what := "pass US public vessels and tugs with tows", when := "at any time", quote := "must be passed at anytime" }] }],
+    worded := [none] }
+
+noncomputable def c_s117_291 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.291»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.291», "a", some 0⟩, rules := [{ kind := .duty, who := "drawbridge tender", what := "open drawspans on signal", cond := ["at least two hours notice is given"], exc := ["public vessels of the United States"], scope := "Platt St to West Hillsborough Ave", quote := "must open on signal if at least" },
+        { kind := .duty, who := "drawbridge tender", what := "open drawspans on signal as soon as possible", scope := "Platt St to West Hillsborough Ave", quote := "must open on signal as soon as" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.291», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.291», "b/1", some 2⟩, rules := [{ kind := .other, who := "CSX Railroad Bridge", what := "bridge is not tended", quote := "bridge is not tended" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.291», "b/2", some 3⟩, rules := [{ kind := .effect, who := "CSX Railroad Bridge", what := "draw normally fully open displaying green lights", quote := "normally in the fully open position" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.291», "b/3", some 4⟩, rules := [{ kind := .effect, who := "CSX Railroad Bridge", what := "lights flash red, horn sounds, draw closes for train", cond := ["laser scanners detect no vessel under draw"], when := "as train approaches", quote := "lights change to flashing red and a horn" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.291», "b/4", some 5⟩, rules := [{ kind := .effect, who := "CSX Railroad Bridge", what := "horn sounds and draw opens until fully open", when := "after train clears the bridge", quote := "horn again continuously sounds while the draw" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s117_293 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.293»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.293», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.293», "a", some 0⟩, rules := [{ kind := .duty, who := "63rd Street Bridge draw tender", what := "open draw on hour and half-hour", exc := ["Federal holidays"], when := "7 a.m. to 7 p.m. daily", quote := "need open only on the hour and" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.293», "b", some 1⟩, rules := [{ kind := .exemption, who := "63rd Street Bridge draw tender", what := "open draw for passage of vessels", exc := ["Federal holidays"], when := "7:10–9:55 a.m., 4:05–6:59 p.m. Mon-Fri", quote := "draw need not open for the passage" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.293», "c", some 2⟩, rules := [{ kind := .exemption, who := "63rd Street Bridge draw tender", what := "open bridge except 10 minutes at top of hour", when := "10 a.m. to 4 p.m. during designated boat show period", quote := "bridge need not open except for 10 minutes" },
+        { kind := .duty, who := "63rd Street Bridge draw tender", what := "operate bridge on normal schedule", when := "at all other times", quote := "shall operate on its normal schedule" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s117_297 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.297»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.297», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.297», "a", some 0⟩, rules := [{ kind := .duty, who := "CSX Railroad Bridge operator", what := "normally maintain bridge in closed position", quote := "normally maintained in the closed position" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.297», "b", some 1⟩, rules := [{ kind := .duty, who := "remote bridge tender", what := "monitor and operate CSX Railroad Bridge remotely", quote := "monitored and operated by a remote bridge" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.297», "c", some 2⟩, rules := [{ kind := .duty, who := "remote bridge tender", what := "maintain marine radio communication with mariners", quote := "Marine radio communication shall be maintained" },
+        { kind := .duty, who := "CSX Railroad Bridge owner", what := "maintain visual monitoring with cameras", quote := "Visual monitoring of the waterway shall be maintained" },
+        { kind := .duty, who := "CSX Railroad Bridge owner", what := "install vessel detection sensors within swing span radius", quote := "Detection sensors shall be installed" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.297», "d", some 3⟩, rules := [{ kind := .duty, who := "remote bridge tender", what := "open draw on signal", cond := ["at least 3 hours advance notice requested"], quote := "must open on signal if at least" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.297», "e", some 4⟩, rules := [{ kind := .prohibition, who := "remote bridge tender", what := "operate bridge from remote location", cond := ["failure or obstruction of sensors, cameras, or radio"], quote := "shall not be operated from the remote" },
+        { kind := .duty, who := "bridge tender", what := "be on-site and locally operate bridge", cond := ["failure or obstruction of sensors, cameras, or radio"], quote := "bridge tender must be on-site and" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s117_299 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.299»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.299», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.299», "a", some 0⟩, rules := [{ kind := .other, who := "FEC Railway bridge", what := "bridge is not constantly tended", quote := "bridge is not constantly tended" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.299», "b", some 1⟩, rules := [{ kind := .effect, who := "FEC Railway bridge", what := "draw normally fully open displaying flashing green lights", quote := "normally in the fully open position" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.299», "c", some 2⟩, rules := [{ kind := .effect, who := "FEC Railway bridge", what := "draw lowers and locks after lights flash, horn sounds", cond := ["scanning equipment reveals nothing under draw"], when := "train approaches", quote := "lights go to flashing red and a horn" },
+        { kind := .effect, who := "FEC Railway bridge", what := "draw remains down for eight minutes or occupied circuit", quote := "draw remains down for a period of" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.299», "d", some 3⟩, rules := [{ kind := .effect, who := "FEC Railway bridge", what := "draw opens and lights return to flashing green", when := "after train has cleared", quote := "draw opens and the lights return to" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s117_300 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.300»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.300», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.300», "a", some 0⟩, rules := [{ kind := .other, who := "CSX Railroad Bridge", what := "bridge is not tended", quote := "bridge is not tended" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.300», "b", some 1⟩, rules := [{ kind := .effect, who := "CSX Railroad Bridge", what := "draw normally fully open displaying green lights", quote := "normally in the fully open position" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.300», "c", some 2⟩, rules := [{ kind := .effect, who := "CSX Railroad Bridge", what := "lights flash red, horn sounds, draw closes for train", cond := ["scanners do not detect vessel under draw"], when := "train approaches", quote := "lights change to flashing red and a horn" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.300», "d", some 3⟩, rules := [{ kind := .effect, who := "CSX Railroad Bridge", what := "horn sounds and draw opens until fully open", when := "after train clears bridge", quote := "horn again continuously sounds while the draw" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s117_301 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.301»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.301», "", none⟩, rules := [{ kind := .duty, who := "Tarpon Dock bridge draw tender", what := "open draw on signal", exc := ["9 p.m. to 11 p.m. on July 4"], quote := "shall open on signal; except that" },
+        { kind := .exemption, who := "Tarpon Dock bridge draw tender", what := "open draw for passage of vessels", when := "9 p.m. to 11 p.m. on July 4 annually", quote := "draw need not open for the passage" },
+        { kind := .duty, who := "Tarpon Dock bridge draw tender", what := "open draw at any time for vessel in distress", quote := "will open at any time for a" }] }],
+    worded := [none] }
+
+noncomputable def c_s117_303 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.303»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.303», "", none⟩, rules := [{ kind := .duty, who := "SR78 bridge draw tender", what := "open draw on signal", when := "8–10 a.m. and 3–7 p.m. Monday–Saturday; 7–10 a.m. and 3–7 p.m. Sunday", quote := "shall open on signal from 8 a.m." },
+        { kind := .exemption, who := "SR78 bridge draw tender", what := "open draw for passage of vessels", when := "at all other times", quote := "draw need not be opened for the" }] }],
+    worded := [none] }
+
+noncomputable def c_s117_304 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.304»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.304», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.304», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.304», "a/1", some 1⟩, rules := [{ kind := .duty, who := "East 79th Street Bridge draw tender", what := "open draw on hour", exc := ["Federal holidays"], when := "7 a.m. to 10 a.m. Monday through Friday", quote := "need only open on the hour" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.304», "a/2", some 2⟩, rules := [{ kind := .duty, who := "East 79th Street Bridge draw tender", what := "open draw on hour and half hour", exc := ["Federal holidays"], when := "10 a.m. to 4 p.m. Monday through Friday", quote := "need only open on the hour and" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.304», "a/3", some 3⟩, rules := [{ kind := .duty, who := "East 79th Street Bridge draw tender", what := "open draw on hour", exc := ["Federal holidays"], when := "4 p.m. to 7 p.m. Monday through Friday", quote := "need only open on the hour" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.304», "a/4", some 4⟩, rules := [{ kind := .duty, who := "East 79th Street Bridge draw tender", what := "open draw on signal", exc := ["Federal holidays"], when := "7 p.m. to 7 a.m. Monday through Friday", quote := "shall open on signal" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.304», "b", some 5⟩, rules := [{ kind := .duty, who := "East 79th Street Bridge draw tender", what := "open draw on signal", when := "Saturday, Sunday, and Federal holidays", quote := "shall open on signal" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s100_902 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s100.902»,
+noncomputable def c_s117_305 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.305»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s100.902», "a", some 0⟩, rules := [{ kind := .effect, who := "regulated area", what := "encompasses described waters of Black River, St. Clair River, Huron", quote := "Special Local Regulations apply to all" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.902», "b", some 1⟩, rules := [{ kind := .procedure, who := "Coast Guard", what := "enforce regulations annually for approximately seven hours in July", quote := "enforced annually at the commencement" },
-        { kind := .procedure, who := "Coast Guard", what := "notify public of exact dates and times via Federal Register", quote := "Coast Guard will notify the public" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.902», "c/1", some 3⟩, rules := [{ kind := .prohibition, who := "vessels", what := "enter regulated area", exc := ["prior approval from designated Patrol Commander"], refs := [⟨UsLaw.Cfr.T33.«s100.902», "a", some 0⟩], quote := "No vessel may enter the regulated" },
-        { kind := .power, who := "PATCOM", what := "restrict operation in regulated area to particular vessel characteristics", refs := [⟨UsLaw.Cfr.T33.«s100.902», "a", some 0⟩], quote := "PATCOM may restrict vessel operation" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.902», "c/2", some 4⟩, rules := [{ kind := .duty, who := "permitted vessels", what := "operate at no wake speed not endangering participants or craft", scope := "regulated area", quote := "Vessels permitted to enter this regulated" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.902», "c/3", some 5⟩, rules := [{ kind := .power, who := "PATCOM", what := "direct anchoring, mooring, or movement of vessels in area", scope := "regulated area", quote := "PATCOM may direct the anchoring, mooring" },
-        { kind := .effect, who := "whistle or horn signals", what := "succession of sharp short signals serves as signal to stop", quote := "succession of sharp, short signals" },
-        { kind := .duty, who := "signaled vessels", what := "stop and comply with orders of PATCOM", quote := "Vessels so signaled shall stop" },
-        { kind := .penalty, who := "noncompliant vessel", what := "expulsion from area, Notice of Violation, or both", cond := ["failure to comply"], quote := "expulsion from the area, a Notice" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.902», "c/4", some 6⟩, rules := [{ kind := .power, who := "PATCOM", what := "terminate marine event or vessel operation within regulated area", when := "deemed necessary for protection of life/property", quote := "PATCOM may terminate at any time" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.902», "c/5", some 7⟩, rules := [{ kind := .duty, who := "Coast Guard", what := "patrol regatta area under direction of designated Patrol Commander", refs := [⟨UsLaw.Cfr.T33.«s100.35», "", none⟩], quote := "Coast Guard will patrol the regatta" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.902», "c/6", some 8⟩, rules := [{ kind := .exemption, who := "participating and government patrol vessels", what := "exempt from rules in this section", quote := "rules in this section shall not apply" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8] }
+      { loc := ⟨UsLaw.Cfr.T33.«s117.305», "a", some 0⟩, rules := [{ kind := .duty, who := "bridge tender", what := "pass US public vessels, tugs, vessels in danger", when := "at any time upon proper signal", scope := "each bridge listed in this section", quote := "shall, upon proper signal, be passed" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.305», "b", some 1⟩, rules := [{ kind := .duty, who := "draw tender", what := "open draws on signal", exc := ["7:35–8:59 a.m. or 4:45–5:59 p.m. Mon-Fri"], scope := "S.W. First St to N.W. 27th Ave", quote := "shall open on signal; except that" },
+        { kind := .exemption, who := "draw tender", what := "open draws for passage of vessels", exc := ["Federal holidays"], when := "7:35–8:59 a.m., 4:45–5:59 p.m. Mon-Fri", scope := "S.W. First St to N.W. 27th Ave", quote := "draws need not open for the passage" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.305», "c", some 2⟩, rules := [{ kind := .duty, who := "draw tender", what := "open draws on signal", exc := ["7:35–8:59 a.m., 12:05–12:59 p.m., 4:35–5:59 p.m. Mon-Fri"], scope := "Miami Ave and S.W. Second Ave", quote := "shall open on signal; except that" },
+        { kind := .exemption, who := "draw tender", what := "open draws for passage of vessels", exc := ["Federal holidays"], when := "7:35–8:59 a.m., 12:05–12:59 p.m., 4:35–5:59 p.m. Mon-Fri", scope := "Miami Ave and S.W. Second Ave", quote := "draws need not open for the passage" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.305», "d", some 3⟩, rules := [{ kind := .duty, who := "Brickell Avenue Bridge draw tender", what := "open draw on signal", exc := ["7 a.m. to 7 p.m. Monday through Friday"], quote := "shall open on signal; except that" },
+        { kind := .duty, who := "Brickell Avenue Bridge draw tender", what := "open draw on hour and half-hour", exc := ["Federal holidays", "times in paragraph (d) sentence 2"], when := "7 a.m. to 7 p.m. Monday through Friday", quote := "need open only on the hour and" },
+        { kind := .exemption, who := "Brickell Avenue Bridge draw tender", what := "open draw for passage of vessels", exc := ["Federal holidays"], when := "7:35–8:59 a.m., 12:05–12:59 p.m., 4:35–5:59 p.m. Mon-Fri", quote := "draw need not open for the passage" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s100_903 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s100.903»,
+noncomputable def c_s117_307 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.307»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s100.903», "a/1", some 1⟩, rules := [{ kind := .effect, who := "regulations", what := "apply along with § 100.901 to Table 1 marine events", refs := [⟨UsLaw.Cfr.T33.«s100.901», "", none⟩], quote := "along with the regulations of § 100.901" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.903», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "Coast Guard", what := "enforce regulations for duration of events and publish notices", quote := "enforced for the duration of each event" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.903», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "Coast Guard", what := "publish Notice of Enforcement if event dates or times change", quote := "Coast Guard will publish a Notice" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.903», "a/4", some 4⟩, rules := [{ kind := .duty, who := "event sponsors", what := "submit marine event permit applications under § 100.15", refs := [⟨UsLaw.Cfr.T33.«s100.15», "", none⟩], quote := "required to submit applications for marine" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.903», "b/1", some 6⟩, rules := [{ kind := .prohibition, who := "vessels", what := "enter, transit through, or anchor within advertised regulated area", exc := ["permission of Coast Guard Patrol Commander"], refs := [⟨UsLaw.Cfr.T33.«s100.903», "a/2", some 2⟩], quote := "No vessel may enter, transit through" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.903», "b/2", some 7⟩, rules := [{ kind := .duty, who := "vessel operators", what := "contact Patrol Commander for permission to enter or operate", scope := "regulated area", quote := "Vessel operators desiring to enter or operate" },
-        { kind := .duty, who := "permitted vessel operators", what := "comply with all directions given by Coast Guard Patrol Commander", scope := "regulated area", quote := "must comply with all directions given" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.903», "b/3", some 8⟩, rules := [] }],
-    worded := [some 1, some 2, some 3, some 4, some 6, some 7, some 8] }
+      { loc := ⟨UsLaw.Cfr.T33.«s117.307», "", none⟩, rules := [{ kind := .duty, who := "FDOT Railroad Bridge draw tender", what := "open draw on signal", cond := ["at least 48-hour notice given to CSX"], quote := "shall open on signal if at least" }] }],
+    worded := [none] }
 
-noncomputable def c_s100_908 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s100.908»,
+noncomputable def c_s117_307T : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.307T»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s100.908», "a", some 0⟩, rules := [{ kind := .effect, who := "regulated area", what := "encompasses all waters of Round Lake, Charlevoix, MI", quote := "All waters of Round Lake, Charlevoix" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.908», "b", some 1⟩, rules := [{ kind := .effect, who := "regulations", what := "regulations of § 100.901 apply", refs := [⟨UsLaw.Cfr.T33.«s100.901», "", none⟩], quote := "regulations of § 100.901 apply" },
-        { kind := .prohibition, who := "vessels", what := "enter, transit through, or anchor within regulated area", exc := ["permission of Coast Guard Patrol Commander"], refs := [⟨UsLaw.Cfr.T33.«s100.908», "a", some 0⟩], quote := "No vessel may enter, transit through" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.908», "c", some 2⟩, rules := [{ kind := .procedure, who := "Coast Guard", what := "publish document in Federal Register announcing annual late-July date", quote := "Coast Guard will publish a document" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T33.«s117.307T», "", none⟩, rules := [{ kind := .exemption, who := "FDOT Railroad Bridge draw tender", what := "open draw to navigation", quote := "need not open to navigation" }] }],
+    worded := [none] }
 
-noncomputable def c_s100_911 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s100.911»,
+noncomputable def c_s117_31 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.31»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s100.911», "a", some 0⟩, rules := [{ kind := .effect, who := "regulations", what := "apply along with § 100.901 to Table 1 marine events", refs := [⟨UsLaw.Cfr.T33.«s100.901», "", none⟩], quote := "along with the requirements of § 100.901" },
-        { kind := .procedure, who := "Coast Guard", what := "publish exact enforcement dates, times, and details annually", quote := "Annual notice of the exact dates" },
-        { kind := .duty, who := "event sponsors", what := "submit marine event applications in accordance with § 100.15", refs := [⟨UsLaw.Cfr.T33.«s100.15», "", none⟩], quote := "required to submit marine event applications" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.911», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "vessels", what := "enter, transit through, or anchor within regulated area", exc := ["permission of Coast Guard Patrol Commander"], quote := "No vessel may enter, transit through" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.911», "b/2", some 3⟩, rules := [{ kind := .duty, who := "vessel operators", what := "contact Patrol Commander for permission to enter or operate", scope := "regulated area", quote := "Vessel operators desiring to enter or operate" },
-        { kind := .duty, who := "permitted vessel operators", what := "comply with all directions given by Coast Guard Patrol Commander", scope := "regulated area", quote := "must comply with all directions given" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.911», "b/3", some 4⟩, rules := [] }],
-    worded := [some 0, some 2, some 3, some 4] }
-
-noncomputable def c_s100_922 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s100.922»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s100.922», "a", some 0⟩, rules := [{ kind := .effect, who := "regulated area", what := "encompasses described Marquette Bay waters", scope := "Marquette Bay, Hessel, MI", quote := "apply to all U.S. navigable waters" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.922», "b", some 1⟩, rules := [{ kind := .duty, who := "Coast Guard", what := "issue notice of enforcement with exact time and date", when := "for one day in mid-August", quote := "will issue a notice of enforcement" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.922», "c", some 2⟩, rules := [{ kind := .duty, who := "all vessels", what := "operate at no wake speed and follow patrol commander directions", scope := "regulated area", quote := "all vessels will operate at a no" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s100_929 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s100.929»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s100.929», "a", some 0⟩, rules := [{ kind := .effect, who := "regulated area", what := "encompasses described waters of Round Lake and Pine River Channel", scope := "Charlevoix, MI", quote := "apply to all U.S. navigable waters" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.929», "b", some 1⟩, rules := [{ kind := .effect, who := "regulations of § 100.901", what := "apply to regulated area", refs := [⟨UsLaw.Cfr.T33.«s100.901», "", none⟩], quote := "The regulations of § 100.901 apply." },
-        { kind := .prohibition, who := "vessel", what := "enter, transit through, or anchor within regulated area", exc := ["permitted by Coast Guard Patrol Commander"], scope := "regulated area", quote := "No vessel may enter, transit through," }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.929», "c", some 2⟩, rules := [{ kind := .duty, who := "Coast Guard", what := "issue Notice of Enforcement for July regulated area", when := "July", quote := "The Coast Guard will issue a" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s101_100 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s101.100»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s101.100», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s101.100», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "subchapter", what := "implement portions of maritime security regime under MTSA of 2002", quote := "implement portions of the maritime security regime" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s101.100», "a/2", some 2⟩, rules := [{ kind := .purpose, who := "subchapter", what := "align domestic maritime security regulations with international standards", quote := "align, where appropriate, the requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s101.100», "a/3", some 3⟩, rules := [{ kind := .purpose, who := "subchapter", what := "ensure security arrangements are compatible for vessels trading internationally", quote := "ensure security arrangements are as compatible" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s101.100», "b", some 4⟩, rules := [{ kind := .purpose, who := "subchapter requirements", what := "emphasize local cooperation where international standards do not directly apply", quote := "emphasize cooperation and coordination with local" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s101.100», "c", some 5⟩, rules := [{ kind := .purpose, who := "required assessments and plans", what := "intended for implementing security measures at various MARSEC Levels", quote := "intended for use in implementing security measures" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s117.31», "a", some 0⟩, rules := [{ kind := .duty, who := "drawtender", what := "make all reasonable efforts to close drawspan upon notification of emergency", quote := "drawtender must make all reasonable efforts to" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.31», "b", some 1⟩, rules := [{ kind := .duty, who := "drawtender", what := "take reasonable measures to open draw for emergency passage", exc := ["conflicting with approved local emergency management procedures"], refs := [⟨UsLaw.Cfr.T33.«s117.15», "", none⟩, ⟨UsLaw.Cfr.T33.«s117.31», "b/1", some 2⟩, ⟨UsLaw.Cfr.T33.«s117.31», "b/2", some 3⟩, ⟨UsLaw.Cfr.T33.«s117.31», "b/3", some 4⟩, ⟨UsLaw.Cfr.T33.«s117.31», "b/4", some 5⟩], quote := "take all reasonable measures to have the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.31», "b/1", some 2⟩, rules := [{ kind := .effect, who := "emergency passage vessel", what := "federal, state, and local government vessels used for public safety", quote := "Federal, State, and local government vessels used" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.31», "b/2", some 3⟩, rules := [{ kind := .effect, who := "emergency passage vessel", what := "vessels in distress where delay would endanger life or property", quote := "Vessels in distress where a delay would" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.31», "b/3", some 4⟩, rules := [{ kind := .effect, who := "emergency passage vessel", what := "commercial vessels engaged in rescue or emergency salvage operations", quote := "Commercial vessels engaged in rescue or emergency" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.31», "b/4", some 5⟩, rules := [{ kind := .effect, who := "emergency passage vessel", what := "vessels seeking shelter from severe weather", quote := "Vessels seeking shelter from severe weather." }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s101_105 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s101.105»,
+noncomputable def c_s117_311 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.311»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s101.105», "", none⟩, rules := [{ kind := .definition, who := "Alternative Security Program", what := "standard determined to provide equivalent level of security", quote := "Alternative Security Program means a third-party" },
-        { kind := .definition, who := "Area Commander", what := "USCG officer designated to command Coast Guard Area", quote := "Area Commander means the U.S. Coast" },
-        { kind := .definition, who := "Area Maritime Security (AMS) Assessment", what := "analysis evaluating infrastructure and operations of a port", quote := "Area Maritime Security (AMS) Assessment means" },
-        { kind := .definition, who := "Area Maritime Security (AMS) Committee", what := "committee established pursuant to 46 USC 70112(a)(2)(A)", refs := [⟨UsLaw.Usc.T46.«s70112», "a/2/A", some 3⟩], quote := "Area Maritime Security (AMS) Committee means" },
-        { kind := .definition, who := "Area Maritime Security (AMS) Plan", what := "plan developed pursuant to 46 USC 70103(b)", refs := [⟨UsLaw.Usc.T46.«s70103», "b", some 21⟩], quote := "Area Maritime Security (AMS) Plan means" },
-        { kind := .definition, who := "Area of Responsibility (AOR)", what := "CG area, district, marine inspection zone, COTP zone", quote := "Area of Responsibility (AOR) means a" },
-        { kind := .definition, who := "Audit", what := "evaluation of security assessment or plan identifying deficiencies", quote := "Audit means an evaluation of a" },
-        { kind := .definition, who := "Barge", what := "non-self-propelled vessel", refs := [⟨UsLaw.Cfr.T46.«s24.10-1», "", none⟩], quote := "Barge means a non-self-propelled vessel" },
-        { kind := .definition, who := "Barge fleeting facility", what := "commercial area for making up, breaking down barge tows", quote := "Barge fleeting facility means a commercial" },
-        { kind := .definition, who := "Biometric match", what := "confirmation TWIC or PACS biometric matches scanned template", quote := "Biometric match means a confirmation that" },
-        { kind := .definition, who := "Breach of security", what := "incident circumventing, eluding, or violating security measures", quote := "Breach of security means an incident" },
-        { kind := .definition, who := "Bulk or in bulk", what := "commodity loaded or carried without containers or labels", quote := "Bulk or in bulk means a" },
-        { kind := .definition, who := "Bunkers", what := "a vessel's fuel supply", quote := "Bunkers means a vessel's fuel" },
-        { kind := .definition, who := "Canceled Card List (CCL)", what := "list of invalidated or revoked FASC-Ns", quote := "Canceled Card List (CCL) is a" },
-        { kind := .definition, who := "Captain of the Port (COTP)", what := "local officer exercising authority for COTP zones", refs := [⟨UsLaw.Usc.T46.«s70103», "a/2/G", some 11⟩], quote := "Captain of the Port (COTP) means" },
-        { kind := .definition, who := "Card Holder Unique Identifier (CHUID)", what := "standardized data object comprised of FASC-N and credentials", quote := "Card Holder Unique Identifier (CHUID) means" },
-        { kind := .definition, who := "Card validity check", what := "electronic verification that TWIC is not invalidated or revoked", quote := "Card validity check means electronic verification" },
-        { kind := .definition, who := "Cargo", what := "goods, wares, or merchandise carried for consideration", quote := "Cargo means any goods, wares, or" },
-        { kind := .definition, who := "Cargo vessel", what := "vessel that carries, or intends to carry, cargo", quote := "Cargo vessel means a vessel that" },
-        { kind := .definition, who := "Carry-on item", what := "individual's accessible property intended for carriage onto vessel", quote := "Carry-on item means an individual's accessible" },
-        { kind := .definition, who := "Certain Dangerous Cargo (CDC)", what := "same as defined in 33 CFR 160.202", refs := [⟨UsLaw.Cfr.T33.«s160.202», "", none⟩], quote := "Certain Dangerous Cargo (CDC) means the" },
-        { kind := .definition, who := "Checked baggage", what := "individual's personal property tendered to and accepted by operator", quote := "Checked baggage means an individual's personal" },
-        { kind := .definition, who := "Commandant", what := "Commandant of the U.S. Coast Guard", quote := "Commandant means the Commandant of the" },
-        { kind := .definition, who := "Company", what := "person or entity owning or operating subject facility/vessel", quote := "Company means any person or entity" },
-        { kind := .definition, who := "Company Security Officer (CSO)", what := "person designated by Company responsible for security liaison", quote := "Company Security Officer (CSO) means the" },
-        { kind := .definition, who := "Contracting Government", what := "government of a nation signatory to SOLAS besides US", quote := "Contracting Government means any government of" },
-        { kind := .definition, who := "Cruise ship", what := "vessel over 100 GRT carrying over 12 passengers", quote := "Cruise ship means any vessel over" },
-        { kind := .definition, who := "Cruise ship terminal", what := "portion of facility receiving cruise ship for embarkation/disembarkation", quote := "Cruise ship terminal means any portion" },
-        { kind := .definition, who := "Cruise ship voyage", what := "cruise ship's entire course of travel embarking passengers", quote := "Cruise ship voyage means a cruise" },
-        { kind := .definition, who := "Dangerous goods and/or hazardous substances", what := "cargoes regulated by parts 126, 127, or 154", quote := "Dangerous goods and/or hazardous substances, for" },
-        { kind := .definition, who := "Dangerous substances or devices", what := "material, substance, or item potentially causing security incident", quote := "Dangerous substances or devices means any" },
-        { kind := .definition, who := "Declaration of Security (DoS)", what := "agreement executed between responsible security officers ensuring security", quote := "Declaration of Security (DoS) means an" },
-        { kind := .definition, who := "Designated Recurring Access Area (DRAA)", what := "area designated where persons are permitted recurring access", refs := [⟨UsLaw.Cfr.T33.«s101.555», "", none⟩], quote := "Designated Recurring Access Area (DRAA) means" },
-        { kind := .definition, who := "Disembark", what := "any time that crew or passengers leave ship", quote := "Disembark means any time that the" },
-        { kind := .definition, who := "District Commander", what := "USCG officer designated to command Coast Guard District", quote := "District Commander means the U.S. Coast" },
-        { kind := .definition, who := "Drill", what := "training event testing at least one security component", quote := "Drill means a training event that" },
-        { kind := .definition, who := "Electronic TWIC inspection", what := "process authenticating TWIC and matching stored biometric template", quote := "Electronic TWIC inspection means the process" },
-        { kind := .definition, who := "Embark", what := "any time crew or passengers board the ship", quote := "Embark means any time that crew" },
-        { kind := .definition, who := "Escorting", what := "ensuring escorted individual is continuously accompanied in secure area", quote := "Escorting means ensuring that the escorted" },
-        { kind := .prohibition, who := "individual without TWIC", what := "not enter restricted areas without TWIC companion", exc := ["exception under 104.267, 105.257, 106.262 applies"], refs := [⟨UsLaw.Cfr.T33.«s104.267», "", none⟩, ⟨UsLaw.Cfr.T33.«s105.257», "", none⟩, ⟨UsLaw.Cfr.T33.«s106.262», "", none⟩], quote := "Individuals without TWICs may not enter" },
-        { kind := .definition, who := "Exercise", what := "comprehensive training event involving several security functional elements", quote := "Exercise means a comprehensive training event" },
-        { kind := .definition, who := "Explosives detection system", what := "any system or canines able to detect explosives", quote := "Explosives detection system means any system," },
-        { kind := .definition, who := "Facility", what := "structure or facility adjacent to waters subject to US", quote := "Facility means any structure or facility" },
-        { kind := .definition, who := "Facility Security Assessment (FSA)", what := "analysis evaluating infrastructure and operations of facility", quote := "Facility Security Assessment (FSA) means an" },
-        { kind := .definition, who := "Facility Security Officer (FSO)", what := "person designated responsible for facility security plan", quote := "Facility Security Officer (FSO) means the" },
-        { kind := .definition, who := "Facility Security Plan (FSP)", what := "plan developed to ensure security measures protecting facility", quote := "Facility Security Plan (FSP) means the" },
-        { kind := .definition, who := "Ferry", what := "vessel limited to carriage of deck passengers/vehicles", quote := "Ferry means a vessel which is" },
-        { kind := .definition, who := "Foreign vessel", what := "vessel of foreign registry or operated under foreign authority", quote := "Foreign vessel means a vessel of" },
-        { kind := .definition, who := "Gross register tons (GRT)", what := "gross ton measurement under 46 USC chapter 145", quote := "" },
-        { kind := .definition, who := "Gross tonnage, ITC (GT ITC)", what := "gross tonnage measurement under 46 USC chapter 143", quote := "" },
-        { kind := .definition, who := "Hazardous materials", what := "materials subject to 46 CFR or 49 CFR regulations", quote := "" },
-        { kind := .definition, who := "High seas", what := "waters defined in 33 CFR 2.32(d)", refs := [⟨UsLaw.Cfr.T33.«s2.32», "d", some 3⟩], quote := "" },
-        { kind := .definition, who := "Identity verification", what := "process verifying individual presenting TWIC is its owner", quote := "" },
-        { kind := .definition, who := "Infrastructure", what := "facilities, systems, or services vital to port and economy", quote := "" },
-        { kind := .definition, who := "International voyage", what := "voyage between country subject to SOLAS and foreign port", quote := "" },
-        { kind := .definition, who := "ISPS Code", what := "International Ship and Port Facility Security Code", quote := "" },
-        { kind := .definition, who := "Maritime Security (MARSEC) Directive", what := "instruction mandating specific security measures for vessels and facilities", quote := "" },
-        { kind := .definition, who := "Maritime Security (MARSEC) Level", what := "level set to reflect prevailing marine transportation threat", quote := "" },
-        { kind := .definition, who := "MARSEC Level 1", what := "level where minimum appropriate protective measures maintained at all times", quote := "" },
-        { kind := .definition, who := "MARSEC Level 2", what := "level where additional protective security measures maintained for heightened risk", quote := "" },
-        { kind := .definition, who := "MARSEC Level 3", what := "level where further specific protective measures maintained when TSI probable", quote := "" },
-        { kind := .definition, who := "Master", what := "holder of valid credential authorizing service as master or operator", quote := "" },
-        { kind := .definition, who := "Merchant mariner credential or MMC", what := "single credential issued by Coast Guard under 46 CFR", quote := "" },
-        { kind := .definition, who := "Mobile Offshore Drilling Unit (MODU)", what := "same as defined in 33 CFR 140.10", refs := [⟨UsLaw.Cfr.T33.«s140.10», "", none⟩], quote := "" },
-        { kind := .definition, who := "Non-TWIC visual identity verification", what := "matching individual granted unescorted access to PACS or government ID", quote := "" },
-        { kind := .definition, who := "OCS Facility", what := "structure permanently or temporarily attached to subsoil/seabed of OCS", refs := [⟨UsLaw.Usc.T33.«s1502», "", none⟩], quote := "" },
-        { kind := .definition, who := "Offshore Supply Vessel (OSV)", what := "same as defined in 46 CFR 125.160", refs := [⟨UsLaw.Cfr.T46.«s125.160», "", none⟩], quote := "" },
-        { kind := .definition, who := "Operator, Uninspected Towing Vessel", what := "individual holding credential described in 46 CFR 15.805 or 15.810", refs := [⟨UsLaw.Cfr.T46.«s15.805», "a/5", some 5⟩, ⟨UsLaw.Cfr.T46.«s15.810», "d", some 12⟩], quote := "" },
-        { kind := .definition, who := "Owner or operator", what := "person or entity owning or maintaining operational control over facility/vessel", quote := "" },
-        { kind := .definition, who := "Passenger vessel", what := "international voyage vessel carrying over 12 passengers with passenger-for-hire", quote := "" },
-        { kind := .definition, who := "Passenger-for-hire", what := "passenger for whom consideration is contributed as condition of carriage", quote := "" },
-        { kind := .definition, who := "Personal Identification Number (PIN)", what := "personally selected number stored electronically on TWIC", quote := "" },
-        { kind := .definition, who := "Physical Access Control System (PACS)", what := "system controlling access to and within facility or vessel", quote := "" },
-        { kind := .definition, who := "Port of call", what := "US port where cruise ship stops allowing passenger embarkation/disembarkation", quote := "" },
-        { kind := .definition, who := "Public access facility", what := "facility used primarily for public purposes with minimal maritime infrastructure", quote := "" },
-        { kind := .definition, who := "Qualified Reader", what := "electronic device listed on TSA QTL capable of reading TWIC", quote := "" },
-        { kind := .definition, who := "Recurring unescorted access", what := "special access procedures within DRAA entering without per-entry electronic inspection", quote := "" },
-        { kind := .definition, who := "Registered length", what := "registered length as defined in 46 CFR part 69", quote := "" },
-        { kind := .definition, who := "Restricted areas", what := "infrastructures or locations requiring limited access and higher security protection", quote := "" },
-        { kind := .definition, who := "Review and approval", what := "process Coast Guard evaluates plan to determine regulatory compliance", quote := "" },
-        { kind := .definition, who := "Risk Group", what := "risk ranking assigned to vessel, facility, or OCS facility", refs := [⟨UsLaw.Cfr.T33.«s104.263», "", none⟩, ⟨UsLaw.Cfr.T33.«s105.253», "", none⟩, ⟨UsLaw.Cfr.T33.«s106.258», "", none⟩], quote := "" },
-        { kind := .definition, who := "Screener", what := "individual trained and authorized to screen persons, baggage, and vehicles", quote := "" },
-        { kind := .definition, who := "Screening", what := "reasonable examination of persons, cargo, vehicles, or baggage", quote := "" },
-        { kind := .definition, who := "Secure area", what := "area with security measures implemented under Coast Guard approved plan", refs := [⟨UsLaw.Cfr.T33.«s104.106», "", none⟩, ⟨UsLaw.Cfr.T33.«s104.107», "", none⟩, ⟨UsLaw.Cfr.T33.«s105.106», "", none⟩, ⟨UsLaw.Usc.T46.«s8103», "b/3/A", some 13⟩, ⟨UsLaw.Usc.T46.«s8103», "b/3/B", some 14⟩], quote := "" },
-        { kind := .permission, who := "facility subject to part 105", what := "designate only maritime transportation or risk portions as secure areas", quote := "" },
-        { kind := .definition, who := "Security sweep", what := "walkthrough visually inspecting unrestricted areas for unattended packages", quote := "" },
-        { kind := .definition, who := "Security system", what := "device or multiple devices operated to monitor or detect threats", quote := "" },
-        { kind := .definition, who := "Sensitive security information (SSI)", what := "information within the scope of 49 CFR part 1520", quote := "" },
-        { kind := .definition, who := "SOLAS", what := "International Convention for the Safety of Life at Sea, 1974", quote := "" },
-        { kind := .definition, who := "Survey", what := "on-scene examination of physical characteristics and security systems", quote := "" },
-        { kind := .definition, who := "Terminal screening program or TSP", what := "written program for cruise ship terminal documenting screening methods", quote := "" },
-        { kind := .definition, who := "Transparent Reader", what := "device reading TWIC information and transmitting to electronic inspection system", quote := "" },
-        { kind := .definition, who := "Transportation security incident (TSI)", what := "security incident resulting in significant loss of life or disruption", quote := "" },
-        { kind := .definition, who := "TWIC", what := "valid, non-revoked transportation worker identification credential", quote := "" },
-        { kind := .definition, who := "TWIC Program", what := "procedures and systems implemented to assess and validate TWICs", quote := "" },
-        { kind := .definition, who := "TWIC reader", what := "device capable of conducting an electronic TWIC inspection", quote := "" },
-        { kind := .definition, who := "Unaccompanied baggage", what := "baggage not brought on board on behalf of boarding passenger", quote := "" },
-        { kind := .definition, who := "Unescorted access", what := "authority to enter and move about secure area without escort", quote := "" },
-        { kind := .definition, who := "Vessel-to-facility interface", what := "interaction when vessel is directly affected by facility services/movements", quote := "" },
-        { kind := .definition, who := "Vessel-to-port interface", what := "interaction when vessel is directly affected by port services/movements", quote := "" },
-        { kind := .definition, who := "Vessel Security Assessment (VSA)", what := "analysis evaluating vessel infrastructure and operations", quote := "" },
-        { kind := .definition, who := "Vessel Security Plan (VSP)", what := "plan developed to ensure security measures protecting vessel/facility", quote := "" },
-        { kind := .definition, who := "Vessel Security Officer (VSO)", what := "person onboard designated by Company responsible for vessel security", quote := "" },
-        { kind := .definition, who := "Vessel stores", what := "materials onboard for upkeep, maintenance, safety, operation or passengers", quote := "" },
-        { kind := .definition, who := "Vessel-to-vessel activity", what := "activity involving transfer of cargo, stores, or persons between vessels", quote := "" },
-        { kind := .definition, who := "Visual TWIC inspection", what := "process authenticating TWIC and matching person to credential photo", quote := "" },
-        { kind := .definition, who := "Waters subject to the jurisdiction of the U.S.", what := "waters in 2.36(a), EEZ resources, and OCS superjacent waters", refs := [⟨UsLaw.Cfr.T33.«s2.36», "a", some 0⟩], quote := "Waters subject to the jurisdiction of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s101.105», "1", some 0⟩, rules := [{ kind := .definition, who := "General shipyard facility", what := "structure designed on land for vessel construction or repair", quote := "For operations on land, any structure" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s101.105», "2", some 1⟩, rules := [{ kind := .definition, who := "General shipyard facility", what := "vessel, floating drydock, or barge used for shipyard activities", quote := "For operations other than on land," }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s101.105», "2/i", some 2⟩, rules := [{ kind := .definition, who := "Passenger vessel", what := "domestic vessel at least 100 GRT carrying over 12 passengers", quote := "A vessel of at least 100" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s101.105», "2/ii", some 3⟩, rules := [{ kind := .definition, who := "Passenger vessel", what := "domestic vessel under 100 GRT carrying over 6 passengers", quote := "A vessel of less than 100" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s101.105», "2/iii", some 4⟩, rules := [{ kind := .definition, who := "Passenger vessel", what := "chartered domestic vessel carrying more than 12 passengers", quote := "A vessel that is chartered and" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s101.105», "2/iv", some 5⟩, rules := [{ kind := .definition, who := "Passenger vessel", what := "submersible domestic vessel carrying at least one passenger-for-hire", quote := "A submersible vessel that is carrying" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s101.105», "2/v", some 6⟩, rules := [{ kind := .definition, who := "Passenger vessel", what := "wing-in-ground craft carrying at least one passenger-for-hire", quote := "A wing-in-ground craft, regardless of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s101.105», "3", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s101.105», "3/i", some 8⟩, rules := [{ kind := .definition, who := "Public access facility", what := "facility receiving only vessels not subject to part 104", quote := "Vessels not subject to part 104" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s101.105», "3/ii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s101.105», "3/ii/A", some 10⟩, rules := [{ kind := .definition, who := "Public access facility", what := "facility receiving passenger vessels except ferries carrying vehicles", quote := "Ferries certificated to carry vehicles;" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s101.105», "3/ii/B", some 11⟩, rules := [{ kind := .definition, who := "Public access facility", what := "facility receiving passenger vessels except cruise ships", quote := "Cruise ships; or" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s101.105», "3/ii/C", some 12⟩, rules := [{ kind := .definition, who := "Public access facility", what := "facility receiving passenger vessels except vessels subject to SOLAS XI", quote := "Passenger vessels subject to SOLAS Chapter" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s101_110 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s101.110»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s101.110», "", none⟩, rules := [{ kind := .effect, who := "subchapter", what := "applies to vessels, structures, and facilities in or adjacent to US waters", exc := ["otherwise specified"], quote := "this subchapter applies to vessels, structures" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s117.311», "", none⟩, rules := [{ kind := .duty, who := "State Road 789 Drawbridge draw tender", what := "open drawspan on hour, 20 and 40 past", when := "7 a.m. to 6 p.m.", quote := "need only open on the hour, twenty" },
+        { kind := .duty, who := "State Road 789 Drawbridge draw tender", what := "open drawspan on signal", cond := ["at least 3 hours notice given"], when := "6 p.m. to 7 a.m.", quote := "must open on signal if at least" },
+        { kind := .duty, who := "State Road 789 Drawbridge draw tender", what := "pass US public vessels and tugs with tows", when := "at anytime", quote := "must be passed at anytime" }] }],
     worded := [none] }
 
-noncomputable def c_s80_1102 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.1102»,
+noncomputable def c_s117_313 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.313»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.1102», "", none⟩, rules := [{ kind := .effect, who := "72 COLREGS", what := "applies to harbors on Santa Catalina Island", quote := "The 72 COLREGS shall apply" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T33.«s117.313», "a", some 0⟩, rules := [{ kind := .duty, who := "SE. Third Avenue bridge draw tender", what := "open draw on signal", exc := ["7:30–9 a.m. or 4:30–6 p.m. Mon-Fri"], quote := "shall open on signal; except that" },
+        { kind := .exemption, who := "SE. Third Avenue bridge draw tender", what := "open draw", exc := ["Federal holidays"], when := "7:30–9 a.m., 4:30–6 p.m. Mon-Fri", quote := "draw need not open" },
+        { kind := .duty, who := "SE. Third Avenue bridge draw tender", what := "pass US public vessels, tugs, distress vessels", when := "at any time", quote := "shall be passed at any time" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.313», "b", some 1⟩, rules := [{ kind := .duty, who := "Andrews Avenue bridge draw tender", what := "open draw on signal", exc := ["7:30–9 a.m. or 4:30–6 p.m. Mon-Fri"], quote := "shall open on signal; except that" },
+        { kind := .exemption, who := "Andrews Avenue bridge draw tender", what := "open draw", exc := ["Federal holidays"], when := "7:30–9 a.m., 4:30–6 p.m. Mon-Fri", quote := "draw need not open." },
+        { kind := .exemption, who := "Andrews Avenue bridge draw tender", what := "open draw for inbound vessels", cond := ["FEC Railroad bridge closed for train"], quote := "need not open for inbound vessels" },
+        { kind := .duty, who := "Andrews Avenue bridge draw tender", what := "pass US public vessels, tugs, distress vessels", when := "at any time", quote := "shall be passed at any time" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.313», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.313», "c/1", some 3⟩, rules := [{ kind := .duty, who := "FEC Railroad Bridge owner", what := "maintain drawbridge fully open-to-navigation", exc := ["closed for rail traffic, inspections, periodic maintenance"], quote := "maintained in the fully open-to-navigation position" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.313», "c/2", some 4⟩, rules := [{ kind := .prohibition, who := "FEC Railroad Bridge owner", what := "close drawbridge to navigation for >60 consecutive minutes", quote := "shall not be closed to navigation for" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.313», "c/3", some 5⟩, rules := [{ kind := .duty, who := "FEC Railroad Bridge owner", what := "open drawbridge for fixed 10-minute period each hour", when := "5 a.m. to 11:59 p.m.", refs := [⟨UsLaw.Cfr.T33.«s117.313», "c/1", some 3⟩], quote := "shall open and remain open to navigation" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.313», "c/3/i", some 6⟩, rules := [{ kind := .duty, who := "FEC Railroad Bridge owner", what := "open drawbridge for additional 10-minute period each hour", when := "12:00 p.m. to 2:59 p.m.", quote := "open and remain open to navigation for" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.313», "c/3/ii", some 7⟩, rules := [{ kind := .duty, who := "FEC Railroad Bridge owner", what := "publish 10-minute opening periods quarterly", quote := "published on a quarterly basis by the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.313», "c/4", some 8⟩, rules := [{ kind := .duty, who := "FEC Railroad Bridge owner", what := "have drawbridge tender onsite at all times", quote := "shall have a drawbridge tender onsite at" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.313», "c/4/i", some 9⟩, rules := [{ kind := .duty, who := "FEC Railroad Bridge draw tender", what := "provide estimated opening and closure times upon request", quote := "shall provide estimated times of drawbridge" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.313», "c/4/ii", some 10⟩, rules := [{ kind := .duty, who := "FEC Railroad Bridge owner", what := "provide operational info 24 hours daily on radio/phone", quote := "Operational information will be provided 24 hours" },
+        { kind := .duty, who := "FEC Railroad Bridge owner", what := "post signs visible to marine traffic with contact info", quote := "Signs shall be posted visible to marine" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.313», "c/5", some 11⟩, rules := [{ kind := .duty, who := "FEC Railroad Bridge owner", what := "notify Coast Guard Captain of Port Miami immediately", cond := ["failure or emergency impacting normal drawbridge operations"], quote := "shall immediately notify the Coast Guard Captain" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.313», "c/6", some 12⟩, rules := [{ kind := .duty, who := "FEC Railroad Bridge owner", what := "maintain drawbridge log including opening/closing times", quote := "drawbridge log shall be maintained including" },
+        { kind := .duty, who := "FEC Railroad Bridge owner", what := "provide drawbridge log to Coast Guard upon request", quote := "upon request, be provided to the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.313», "c/7", some 13⟩, rules := [{ kind := .duty, who := "FEC Railroad Bridge owner", what := "maintain website and mobile application and publish items", refs := [⟨UsLaw.Cfr.T33.«s117.313», "c/7/i", some 14⟩, ⟨UsLaw.Cfr.T33.«s117.313», "c/7/ii", some 15⟩, ⟨UsLaw.Cfr.T33.«s117.313», "c/7/iii", some 16⟩, ⟨UsLaw.Cfr.T33.«s117.313», "c/7/iv", some 17⟩], quote := "website and mobile application shall be maintained" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.313», "c/7/i", some 14⟩, rules := [{ kind := .duty, who := "FEC Railroad Bridge owner", what := "publish required drawbridge opening times", refs := [⟨UsLaw.Cfr.T33.«s117.313», "c", some 2⟩], quote := "Drawbridge opening times required by this paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.313», "c/7/ii", some 15⟩, rules := [{ kind := .duty, who := "FEC Railroad Bridge owner", what := "publish timely updates to schedules", quote := "Timely updates to schedules; including but" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.313», "c/7/iii", some 16⟩, rules := [{ kind := .duty, who := "FEC Railroad Bridge owner", what := "publish at least 24-hour advance notice for schedules", quote := "At least 24-hour advance notice for" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.313», "c/7/iv", some 17⟩, rules := [{ kind := .duty, who := "FEC Railroad Bridge owner", what := "publish at least 60-minutes advance notice of changes", exc := ["not reasonably practicable"], quote := "at least 60-minutes advance notice of" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.313», "c/8", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.313», "c/8/i", some 19⟩, rules := [{ kind := .duty, who := "FEC Railroad Bridge owner", what := "display green lights when fully open", quote := "green lights shall be displayed to indicate" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.313», "c/8/ii", some 20⟩, rules := [{ kind := .duty, who := "FEC Railroad Bridge owner", what := "display flashing red lights when rail traffic approaches", quote := "lights shall go to flashing red" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.313», "c/8/iii", some 21⟩, rules := [{ kind := .duty, who := "FEC Railroad Bridge owner", what := "open drawbridge and return lights to green", when := "after rail traffic has cleared drawbridge", quote := "drawbridge shall open and the lights return" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.313», "d", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.313», "e", some 23⟩, rules := [{ kind := .duty, who := "Marshal bridge draw tender", what := "open draw on signal", exc := ["7:30–9 a.m. or 4:30–6 p.m. Mon-Fri"], quote := "shall open on signal; except that" },
+        { kind := .exemption, who := "Marshal bridge draw tender", what := "open draw", exc := ["Federal holidays"], when := "7:30–9 a.m., 4:30–6 p.m. Mon-Fri", quote := "draw need not open." },
+        { kind := .duty, who := "Marshal bridge draw tender", what := "pass US public vessels, tugs, distress vessels", when := "at any time", quote := "shall be passed at any time" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
 
-noncomputable def c_s80_1104 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.1104»,
+noncomputable def c_s117_315 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.315»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.1104», "", none⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from Zuniga Jetty Light “V” to “Z” to Point Loma Light", quote := "A line drawn from Zuniga Jetty" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_1106 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.1106»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.1106», "", none⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from Mission Bay South Jetty Light 2 to North Jetty Light 1", quote := "A line drawn from Mission Bay" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_1108 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.1108»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.1108», "", none⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from Oceanside South Jetty Light 4 to Breakwater Light 3", quote := "A line drawn from Oceanside South" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_1110 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.1110»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.1110», "", none⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from Dana Point Jetty Light 4 to Breakwater Light 3", quote := "A line drawn from Dana Point Jetty" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_1112 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.1112»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.1112», "", none⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from Newport Bay East Jetty Light 4 to West Jetty Light 3", quote := "A line drawn from Newport Bay" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_1114 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.1114»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.1114», "a", some 0⟩, rules := [{ kind := .effect, who := "boundary line", what := "line across Anaheim Bay Entrance Jetties to Long Beach Breakwater Light 1", quote := "A line drawn across the seaward" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.1114», "b", some 1⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from Long Beach Channel Entrance Light 2 to Long Beach Light", quote := "A line drawn from Long Beach" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.1114», "c", some 2⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from Los Angeles Main Entrance Channel Light 2 to Los Angeles Light", quote := "A line drawn from Los Angeles" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s80_1116 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.1116»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.1116», "", none⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from Redondo Beach East Jetty Light 2 to West Jetty Light 3", quote := "A line drawn from Redondo Beach" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_1118 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.1118»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.1118», "a", some 0⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from Marina Del Rey Breakwater South Light 1 to Light 4", quote := "A line drawn from Marina Del" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.1118», "b", some 1⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from Marina Del Rey Breakwater North Light 2 to Light 3", quote := "A line drawn from Marina Del" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.1118», "c", some 2⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from Marina Del Rey Light 4 to Ballona Creek South Jetty", quote := "A line drawn from Marina Del" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s80_1120 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.1120»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.1120», "a", some 0⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from Port Hueneme East Jetty Light 4 to West Jetty Light 3", quote := "A line drawn from Port Hueneme" }] }],
-    worded := [some 0] }
-
-noncomputable def c_s80_1122 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.1122»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.1122», "a", some 0⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from South Jetty Light 2 to Breakwater South Light 1", quote := "A line drawn from Channel Islands" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.1122», "b", some 1⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from Breakwater North Light to North Jetty Light 5", quote := "A line drawn from Channel Islands" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s117.315», "a", some 0⟩, rules := [{ kind := .duty, who := "Davie Boulevard bridge draw tender", what := "open draw on signal", exc := ["7:30–9 a.m. or 4:30–6 p.m. Mon-Fri"], quote := "shall open on signal; except that" },
+        { kind := .exemption, who := "Davie Boulevard bridge draw tender", what := "open draw", exc := ["Federal holidays"], when := "7:30–9 a.m., 4:30–6 p.m. Mon-Fri", quote := "draw need not open" },
+        { kind := .duty, who := "Davie Boulevard bridge draw tender", what := "pass US public vessels, tugs, distress vessels", when := "at any time", quote := "shall be passed at any time" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.315», "b", some 1⟩, rules := [{ kind := .duty, who := "SR84 Drawbridge draw tender", what := "open drawspan on signal", cond := ["at least 24 hours notice is given"], quote := "must open on signal if at least" },
+        { kind := .duty, who := "SR84 Drawbridge draw tender", what := "pass US public vessels and tugs with tows", when := "as soon as possible", quote := "must be passed through the draw as" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s80_1124 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.1124»,
+noncomputable def c_s117_317 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.317»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.1124», "", none⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from South Jetty Light 6 to Breakwater Light 3 to Light 7", quote := "A line drawn from Ventura Marina" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T33.«s117.317», "a", some 0⟩, rules := [{ kind := .definition, who := "Exempt vessels", what := "public vessels of the United States and tugs with tows", quote := "term means public vessels of the United" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.317», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.317», "b/1", some 2⟩, rules := [{ kind := .duty, who := "FEC Railroad Bridge owner", what := "maintain drawbridge fully open-to-navigation", exc := ["closed for trains, inspections, authorized maintenance"], quote := "maintained in the fully open-to-navigation position" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.317», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "FEC Railroad Bridge owner", what := "close drawbridge >50 consecutive minutes per daytime hour", when := "6 a.m. to 8 p.m.", quote := "will not be closed for more than" },
+        { kind := .prohibition, who := "FEC Railroad Bridge owner", what := "close drawbridge >7 total hours during daytime operations", when := "6 a.m. to 8 p.m.", quote := "more than 7 total hours during" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.317», "b/3", some 4⟩, rules := [{ kind := .duty, who := "FEC Railroad Bridge owner", what := "open drawbridge for fixed 10-minute period hourly", when := "6 a.m. to 8 p.m.", refs := [⟨UsLaw.Cfr.T33.«s117.317», "b/1", some 2⟩], quote := "will open and remain open to navigation" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.317», "b/4", some 5⟩, rules := [{ kind := .duty, who := "FEC Railroad Bridge owner", what := "maintain drawbridge fully open-to-navigation", exc := ["closed for trains, inspections, authorized maintenance"], when := "8:01 p.m. to 5:59 a.m. daily", quote := "will remain in the fully open-to-navigation" },
+        { kind := .prohibition, who := "FEC Railroad Bridge owner", what := "close drawbridge more than 60 consecutive minutes", when := "8:01 p.m. to 5:59 a.m.", quote := "not be closed more than 60 consecutive" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.317», "b/5", some 6⟩, rules := [{ kind := .permission, who := "FEC Railroad Bridge owner", what := "delay fixed opening period up to five minutes", cond := ["train is in track circuit at opening period start"], quote := "opening may be delayed up to, but" },
+        { kind := .duty, who := "FEC Railroad Bridge owner", what := "open bridge immediately for fixed opening period", when := "train has cleared the circuit", quote := "bridge must open immediately for navigation" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.317», "b/6", some 7⟩, rules := [{ kind := .duty, who := "FEC Railroad Bridge owner", what := "tend drawbridge daily from 6 a.m. to 8 p.m.", quote := "will be tended from 6 a.m." },
+        { kind := .duty, who := "FEC Railroad Bridge tender", what := "monitor VHF-FM 9 and 16 and provide estimated times", quote := "bridge tender will monitor VHF-FM channels" },
+        { kind := .duty, who := "FEC Railroad Bridge owner", what := "provide operational information 24 hours daily by phone", quote := "Operational information will be provided 24 hours" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.317», "b/7", some 8⟩, rules := [{ kind := .duty, who := "FEC Railroad Bridge owner", what := "maintain mobile app and publish opening times and updates", quote := "maintain a mobile application. The drawbridge owner" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.317», "b/8", some 9⟩, rules := [{ kind := .duty, who := "FEC Railroad Bridge owner", what := "post signs visible to marine traffic with contact info", quote := "Signs will be posted and visible to" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.317», "c", some 10⟩, rules := [{ kind := .duty, who := "SR 707 Bridge draw tender", what := "open draw on signal", exc := ["adjacent railroad bridge is in closed position"], quote := "shall open on signal; except when the" },
+        { kind := .duty, who := "SR 707 Bridge draw tender", what := "open draw immediately to pass accumulated vessels", when := "adjacent railroad bridge opens", quote := "must open immediately upon opening of the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.317», "d", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.317», "d/1", some 12⟩, rules := [{ kind := .duty, who := "remote operator", what := "monitor and operate CSX Railroad Bridge remotely", quote := "monitored and operated by a remote operator" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.317», "d/2", some 13⟩, rules := [{ kind := .duty, who := "remote operator", what := "maintain marine radio communication with mariners", quote := "Marine radio communication shall be maintained" },
+        { kind := .duty, who := "CSX Railroad Bridge owner", what := "maintain visual monitoring with cameras", quote := "Visual monitoring of the waterway shall be maintained" },
+        { kind := .duty, who := "CSX Railroad Bridge owner", what := "install vessel detection sensors", quote := "Detection sensors shall be installed" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.317», "d/3", some 14⟩, rules := [{ kind := .duty, who := "remote operator", what := "maintain bridge in open position displaying green lights", when := "7 a.m. to 7 p.m.", quote := "bridge will be maintained in the open" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.317», "d/4", some 15⟩, rules := [{ kind := .duty, who := "remote operator", what := "monitor for vessels when train approaches", quote := "remote operator shall monitor for vessels" },
+        { kind := .duty, who := "remote operator", what := "sound horn and close bridge displaying red lights", cond := ["sensors detect no vessel entering swing radius"], when := "train approaches", quote := "operator shall initiate the closing sequence" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.317», "d/5", some 16⟩, rules := [{ kind := .duty, who := "remote operator", what := "open span and display green lights", when := "after train cleared track circuit", quote := "span shall open and green lights will" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.317», "d/6", some 17⟩, rules := [{ kind := .duty, who := "remote operator", what := "keep bridge closed and open if 3-hour notice requested", when := "7 p.m. to 7 a.m.", quote := "open if at least a three hour" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.317», "d/7", some 18⟩, rules := [{ kind := .prohibition, who := "remote operator", what := "operate bridge from remote location", cond := ["sensor/camera/actuation/radio failure, or Coast Guard direction"], quote := "shall not be operated from the remote" },
+        { kind := .duty, who := "bridge operator", what := "be on-site and locally operate bridge", cond := ["sensor/camera/actuation/radio failure, or Coast Guard direction"], quote := "bridge operator must be on-site and" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.317», "e", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.317», "e/1", some 20⟩, rules := [{ kind := .other, who := "FEC Railroad bridge", what := "bridge is not constantly tended", quote := "bridge is not constantly tended" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.317», "e/2", some 21⟩, rules := [{ kind := .effect, who := "FEC Railroad bridge", what := "draw normally fully open displaying flashing green lights", quote := "normally in the fully open position" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.317», "e/3", some 22⟩, rules := [{ kind := .duty, who := "train crewmember", what := "stop train and observe waterway for approaching vessels", when := "train approaches bridge", quote := "will stop and a crewmember will observe" },
+        { kind := .effect, who := "FEC Railroad bridge", what := "lights flash red, horn sounds, draw lowers and locks", cond := ["scanning reveals nothing under span"], when := "upon manual signal", quote := "bridge lights will go to flashing red" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.317», "e/4", some 23⟩, rules := [{ kind := .effect, who := "FEC Railroad bridge", what := "draw opens and lights return to flashing green", when := "after train has cleared", quote := "draw will open, and the lights will" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.317», "f", some 24⟩, rules := [{ kind := .duty, who := "Belle Glade Dike bridge draw tender", what := "open draw on signal", when := "7 a.m.–6 p.m. Mon–Thu; 7 a.m.–7 p.m. Fri–Sun", quote := "shall open on signal from 7 a.m." },
+        { kind := .exemption, who := "Belle Glade Dike bridge draw tender", what := "open draw for passage of vessels", when := "at all other times", quote := "draw need not be opened for the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.317», "g", some 25⟩, rules := [{ kind := .duty, who := "Seaboard System Railroad bridge draw tender", what := "open draw on signal", exc := ["10 p.m. to 6 a.m."], quote := "shall open on signal; except that" },
+        { kind := .exemption, who := "Seaboard System Railroad bridge draw tender", what := "open draw for passage of vessels", when := "10 p.m. to 6 a.m.", quote := "draw need not be opened for the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.317», "h", some 26⟩, rules := [{ kind := .duty, who := "highway drawbridge tender", what := "open draws on signal", exc := ["10 p.m. to 6 a.m."], scope := "Moore Haven, La Belle, Denaud, Alva, Olga", quote := "draws shall open on signal; except that" },
+        { kind := .duty, who := "highway drawbridge tender", what := "open draws on signal", cond := ["at least three hours notice is given"], when := "10 p.m. to 6 a.m.", scope := "Moore Haven, La Belle, Denaud, Alva, Olga", quote := "draws shall open on signal if at" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.317», "h/i", some 27⟩, rules := [{ kind := .duty, who := "Caloosahatchee River Bridge draw tender", what := "open bridge on signal", exc := ["7–9 a.m. or 4–6 p.m. Mon–Fri except holidays"], quote := "shall open on signal, except that from" },
+        { kind := .exemption, who := "Caloosahatchee River Bridge draw tender", what := "open bridge", exc := ["Federal holidays"], when := "7–9 a.m., 4–6 p.m. Mon–Fri", quote := "bridge need not open" },
+        { kind := .duty, who := "Caloosahatchee River Bridge draw tender", what := "pass exempt vessels at any time", refs := [⟨UsLaw.Cfr.T33.«s117.317», "a", some 0⟩], quote := "Exempt vessels shall be passed at any" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
 
-noncomputable def c_s80_1126 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.1126»,
+noncomputable def c_s117_319 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.319»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.1126», "", none⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from Santa Barbara Harbor Light 4 to Breakwater Light", quote := "A line drawn from Santa Barbara" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_1130 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.1130»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.1130», "", none⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from Fossil Point to Whaler Island Breakwater seaward extremity", quote := "A line drawn from the southernmost" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_1132 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.1132»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.1132», "", none⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from Morro Bay East Breakwater to West Breakwater Light", quote := "A line drawn from the seaward" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_1134 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.1134»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.1134», "", none⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from Monterey Harbor Light 6 to Municipal Wharf 2 northern extremity", quote := "A line drawn from Monterey Harbor" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_1136 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.1136»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.1136», "", none⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from pier south of entrance to North Breakwater seaward extremity", quote := "A line drawn from the seaward" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_1138 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.1138»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.1138», "", none⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from East Breakwater to West Breakwater Light to Santa Cruz Light", quote := "A line drawn from the seaward" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_1140 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.1140»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.1140», "", none⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from Pillar Point Harbor Light 6 to Entrance Light", quote := "A line drawn from Pillar Point" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_1142 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.1142»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.1142», "", none⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from Point Bonita Light through Mile Rocks Light to shore", quote := "A straight line drawn from Point" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_1144 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.1144»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.1144», "a", some 0⟩, rules := [{ kind := .effect, who := "boundary line", what := "east-west line drawn from Sand Point to Avalis Beach", quote := "An east-west line drawn from" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.1144», "b", some 1⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from Bodega Harbor North Breakwater to Entrance Light 1", quote := "A line drawn from the seaward" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s80_1146 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.1146»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.1146», "", none⟩, rules := [{ kind := .effect, who := "boundary line", what := "line drawn on axis of 030° true through Light 1 across cove", quote := "A line drawn on an axis" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_1148 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.1148»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.1148», "", none⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from Noyo River Entrance Daybeacon 4 to Entrance Light 5", quote := "A line drawn from Noyo River" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_1150 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.1150»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.1150», "", none⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from Humboldt Bay Entrance Light 4 to Entrance Light 3", quote := "A line drawn from Humboldt Bay" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_1152 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.1152»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.1152», "", none⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from Crescent City Entrance Light to Whaler Island southeasternmost extremity", quote := "A line drawn from Crescent City" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_1305 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.1305»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.1305», "", none⟩, rules := [{ kind := .effect, who := "boundary line", what := "line drawn across seaward extremities of Chetco River Entrance Jetties", quote := "A line drawn across the seaward" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_1310 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.1310»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.1310», "", none⟩, rules := [{ kind := .effect, who := "boundary line", what := "line drawn across seaward extremities of Rogue River Entrance Jetties", quote := "A line drawn across the seaward" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_1315 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.1315»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.1315», "", none⟩, rules := [{ kind := .effect, who := "boundary line", what := "line drawn across seaward extremities of Coquille River Entrance Jetties", quote := "A line drawn across the seaward" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_1320 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.1320»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.1320», "", none⟩, rules := [{ kind := .effect, who := "boundary line", what := "line drawn across seaward extremities of Coos Bay Entrance Jetties", quote := "A line drawn across the seaward" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_1325 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.1325»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.1325», "", none⟩, rules := [{ kind := .effect, who := "boundary line", what := "line drawn across seaward extremities of Umpqua River Entrance Jetties", quote := "A line drawn across the seaward" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_1330 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.1330»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.1330», "", none⟩, rules := [{ kind := .effect, who := "boundary line", what := "line drawn across seaward extremities of Siuslaw River Entrance Jetties", quote := "A line drawn across the seaward" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_1335 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.1335»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.1335», "", none⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from north shoreline of entrance 165° true across channel", quote := "A line drawn from the seaward" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_1340 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.1340»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.1340», "", none⟩, rules := [{ kind := .effect, who := "boundary line", what := "line drawn across seaward extremities of Yaquina Bay Entrance Jetties", quote := "A line drawn across the seaward" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_1345 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.1345»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.1345», "", none⟩, rules := [{ kind := .effect, who := "boundary line", what := "line across Depoe Bay Channel entrance parallel to shoreline trend", quote := "A line drawn across the Depoe" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_1350 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.1350»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.1350», "", none⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from south side shore northernmost extremity north to opposite shore", quote := "A line drawn from the northernmost" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_1355 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.1355»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.1355», "", none⟩, rules := [{ kind := .effect, who := "boundary line", what := "line drawn across seaward extremities of Tillamook Bay Entrance Jetties", quote := "A line drawn across the seaward" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_1360 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.1360»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.1360», "", none⟩, rules := [{ kind := .effect, who := "boundary line", what := "line across Nehalem River Entrance approximately parallel to shoreline trend", quote := "A line drawn approximately parallel with" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_1365 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.1365»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.1365», "", none⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from North Jetty 155° true to South Jetty above water", quote := "A line drawn from the seaward" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_1370 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.1370»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.1370», "", none⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from Willapa Bay Light 169.8° true to westernmost tripod", quote := "A line drawn from Willapa Bay" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_1375 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.1375»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.1375», "", none⟩, rules := [{ kind := .effect, who := "boundary line", what := "line across seaward extremities above water of Grays Harbor Entrance Jetties", quote := "A line drawn across the seaward" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_1380 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.1380»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.1380», "", none⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from East Jetty to James Island tower thence through Light 3", quote := "A line drawn from the seaward" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_1385 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.1385»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.1385», "", none⟩, rules := [{ kind := .effect, who := "72 COLREGS", what := "applies on all waters of Strait of Juan de Fuca", quote := "The 72 COLREGS shall apply" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_1390 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.1390»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.1390», "", none⟩, rules := [{ kind := .effect, who := "72 COLREGS", what := "applies on all waters of Haro Strait and Strait of Georgia", quote := "The 72 COLREGS shall apply" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_1395 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.1395»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.1395», "", none⟩, rules := [{ kind := .effect, who := "72 COLREGS", what := "applies on Puget Sound and adjacent waters including named lakes/tributaries", quote := "The 72 COLREGS shall apply" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_1410 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.1410»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.1410», "", none⟩, rules := [{ kind := .effect, who := "72 COLREGS", what := "applies on bays, harbors, and lagoons of Hawaiian Island including Midway", exc := ["provided elsewhere in part for specified bays/harbors"], quote := "the 72 COLREGS shall apply" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_1420 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.1420»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.1420», "", none⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from Barbers Point Light to Diamond Head Light", quote := "A line drawn from 21°17′46.9″ N." }] }],
-    worded := [none] }
-
-noncomputable def c_s80_1430 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.1430»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.1430», "", none⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from Pyramid Rock Light through Mokolii Island center to shoreline", quote := "A line drawn from 21°27′44.1″ N." }] }],
-    worded := [none] }
-
-noncomputable def c_s80_1440 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.1440»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.1440», "", none⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from Puolo Point Light to Hanapepe Breakwater Light 2", quote := "A line drawn from 21°53′34.3″ N." }] }],
-    worded := [none] }
-
-noncomputable def c_s80_1450 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.1450»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.1450», "", none⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from seaward extremity of Breakwater Light to Kukii Point Light", quote := "A line drawn from the seaward" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_1460 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.1460»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.1460», "", none⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from Kahului Breakwater Light 4 to Breakwater Light 3", quote := "A line drawn from 20°54′04.1″ N." }] }],
-    worded := [none] }
-
-noncomputable def c_s80_1470 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.1470»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.1470», "", none⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from Kawaihae Light to Kawaihae South Breakwater seaward extremity", quote := "A line drawn from 20°02′29.1″ N." }] }],
-    worded := [none] }
-
-noncomputable def c_s80_1480 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.1480»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.1480», "", none⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from seaward extremity of Hilo Breakwater 265° true to shoreline", quote := "A line drawn from the seaward" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_1490 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.1490»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.1490», "", none⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from Orote Island westernmost extremity to Glass Breakwater westernmost extremity", quote := "A line drawn from the westernmost" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_1495 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.1495»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.1495», "", none⟩, rules := [{ kind := .effect, who := "72 COLREGS", what := "applies on bays, harbors, lagoons, waters of named Pacific possessions", quote := "The 72 COLREGS shall apply" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_1705 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.1705»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.1705», "", none⟩, rules := [{ kind := .effect, who := "72 COLREGS", what := "applies on all sounds, bays, harbors, and inlets of Alaska", quote := "The 72 COLREGS shall apply" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_520 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.520»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.520», "a", some 0⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn Hatteras Inlet Lookout Tower to Ocracoke Island", scope := "Cape Hatteras NC to Cape Lookout", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line drawn from Hatteras Inlet Lookout" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.520», "b", some 1⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn Ocracoke Island to Portsmouth Island", scope := "Cape Hatteras NC to Cape Lookout", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line drawn from the westernmost extremity" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.520», "c", some 2⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn across Drum Inlet parallel to shoreline", scope := "Cape Hatteras NC to Cape Lookout", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line drawn across Drum Inlet parallel" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s117.319», "a", some 0⟩, rules := [{ kind := .duty, who := "Sharpes Ferry bridge draw tender", what := "open draw on signal", cond := ["at least three hours notice is given"], quote := "shall open on signal if at least" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.319», "b", some 1⟩, rules := [{ kind := .exemption, who := "Moss Bluff bridge draw tender", what := "open draw for passage of vessels", quote := "need not open for the passage of" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.319», "c", some 2⟩, rules := [{ kind := .exemption, who := "Muclan Farms bridge draw tender", what := "open draw for passage of vessels", quote := "need not open for the passage of" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s80_525 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.525»,
+noncomputable def c_s117_323 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.323»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.525», "a", some 0⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn Cape Lookout Light to Shackleford Banks", scope := "Cape Lookout NC to Cape Fear", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line drawn from Cape lookout Light" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.525», "b", some 1⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn Morehead City Channel Range to Beaufort west jetty", scope := "Cape Lookout NC to Cape Fear", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line drawn from Morehead City Channel" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.525», "c", some 2⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn Bogue Banks across Bogue Inlet to Bear Beach", scope := "Cape Lookout NC to Cape Fear", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line drawn from the southernmost extremity" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.525», "d", some 3⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn across New River Inlet", scope := "Cape Lookout NC to Cape Fear", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line drawn from the easternmost extremity" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.525», "e", some 4⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn across New Topsail Inlet parallel to shoreline", scope := "Cape Lookout NC to Cape Fear", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line drawn across New Topsail Inlet" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.525», "f", some 5⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn between Masonboro Inlet jetty extremities", scope := "Cape Lookout NC to Cape Fear", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line drawn from the seaward extremity" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.525», "g", some 6⟩, rules := [{ kind := .effect, who := "demarcation lines", what := "drawn parallel highwater shoreline across bay entrances", scope := "Cape Lookout NC to Cape Fear", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "lines drawn parallel with the general trend" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s80_530 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.530»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.530», "a", some 0⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn Cape Fear River Entrance to Oak Island Light", scope := "Cape Fear NC to Little River Inlet", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line drawn from the abandoned lighthouse" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.530», "b", some 1⟩, rules := [{ kind := .effect, who := "demarcation lines", what := "drawn parallel highwater shoreline across inlet entrances", scope := "Cape Fear NC to Little River Inlet", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "lines drawn parallel with the general trend" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s80_703 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.703»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.703», "a", some 0⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn Bird Island spit to Waties Island", scope := "Little River Inlet SC to Cape Romain", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line drawn from the westernmost extremity" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.703», "b", some 1⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn parallel shoreline Hog Murrels Midway Pawleys North Inlets", scope := "Little River Inlet SC to Cape Romain", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "From Little River Inlet, a line drawn" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.703», "c", some 2⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn Winyah Bay Buoy 2N south to South Jetty", scope := "Little River Inlet SC to Cape Romain", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line drawn from the charted position" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.703», "d", some 3⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn Santee Point to Cedar Island", scope := "Little River Inlet SC to Cape Romain", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line drawn from Santee Point to" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.703», "e", some 4⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn Cedar Island Point west to Murphy Island", scope := "Little River Inlet SC to Cape Romain", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line drawn from Cedar Island Point" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.703», "f", some 5⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn north-south Cape Island Point to Murphy Island", scope := "Little River Inlet SC to Cape Romain", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A north-south line drawn from the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s80_707 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.707»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.707», "a", some 0⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn Cape Romain to Raccoon Key", scope := "Cape Romain SC to Sullivans Island", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line drawn from the westernmost point" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.707», "b", some 1⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn Raccoon Key to Northeast Point", scope := "Cape Romain SC to Sullivans Island", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line drawn from the westernmost extremity" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.707», "c", some 2⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn Bull Island to Capers Island", scope := "Cape Romain SC to Sullivans Island", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line drawn from the southernmost extremity" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.707», "d", some 3⟩, rules := [{ kind := .effect, who := "demarcation line", what := "formed by overhead power cable Capers to Dewees Island", scope := "Cape Romain SC to Sullivans Island", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line formed by the overhead power" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.707», "e", some 4⟩, rules := [{ kind := .effect, who := "demarcation line", what := "formed by overhead power cable Dewees to Isle of Palms", scope := "Cape Romain SC to Sullivans Island", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line formed by the overhead power" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.707», "f", some 5⟩, rules := [{ kind := .effect, who := "demarcation line", what := "formed by highway bridge centerline Isle of Palms to Sullivans", scope := "Cape Romain SC to Sullivans Island", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line formed by the centerline of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s80_710 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.710»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.710», "a", some 0⟩, rules := [{ kind := .effect, who := "demarcation line", what := "formed by submerged north jetty from shore to west end", scope := "Charleston Harbor, SC", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line formed by the submerged north" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.710», "b", some 1⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn across seaward extremity of Charleston Harbor Jetties", scope := "Charleston Harbor, SC", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line drawn from across the seaward" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.710», "c", some 2⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn west end South Jetty across South Entrance", scope := "Charleston Harbor, SC", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line drawn from the west end" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s80_712 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.712»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.712», "a", some 0⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn Folly Island to Morris Island shoreline", scope := "Morris Island SC to Hilton Head", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line drawn from the easternmost tip" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.712», "b", some 1⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn Folly Island across Stono River to Sandy Point", scope := "Morris Island SC to Hilton Head", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line drawn from the seaward tangent" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.712», "c", some 2⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn Seabrook Island across North Edisto River to Botany Bay", scope := "Morris Island SC to Hilton Head", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line drawn from the southernmost extremity" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.712», "d", some 3⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn Edisto Beach antenna across St. Helena Sound to Hunting", scope := "Morris Island SC to Hilton Head", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line drawn from the microwave antenna" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.712», "e", some 4⟩, rules := [{ kind := .effect, who := "demarcation line", what := "formed by highway bridge centerline Hunting to Fripp Island", scope := "Morris Island SC to Hilton Head", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line formed by the centerline of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.712», "f", some 5⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn Capers Island to Port Royal Sound Range to Hilton Head", scope := "Morris Island SC to Hilton Head", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line drawn from the westernmost extremity" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s80_715 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.715»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.715», "", none⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn Hilton Head Island to Tybee Light", scope := "Savannah River", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line drawn from the southernmost tank" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s117.323», "", none⟩, rules := [{ kind := .duty, who := "Boardwalk Drawbridge draw tender", what := "open drawspan on signal", cond := ["at least 30 minutes advance notice given"], quote := "shall open on signal if at least" }] }],
     worded := [none] }
 
-noncomputable def c_s80_717 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.717»,
+noncomputable def c_s117_324 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.324»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.717», "a", some 0⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn Tybee Island across Tybee Inlet to Little Tybee", scope := "Tybee Island GA to St. Simons", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line drawn from the southernmost extremity" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.717», "b", some 1⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn Wassaw Island through Tybee River Daybeacon to Little Tybee", scope := "Tybee Island GA to St. Simons", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A straight line drawn from the northeasternmost" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.717», "c", some 2⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn parallel shorelines Wassaw Island to Ossabaw Island", scope := "Tybee Island GA to St. Simons", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line drawn approximately parallel with the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.717», "d", some 3⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn north-south Ossabaw Island to St. Catherines Island", scope := "Tybee Island GA to St. Simons", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A north-south line (longitude 81°08.4′ W.) drawn" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.717», "e", some 4⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn north-south St. Catherines Island to Blackbeard Island", scope := "Tybee Island GA to St. Simons", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A north-south line (longitude 81°10.6′ W.) drawn" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.717», "f", some 5⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn following seaward highwater shoreline across Cabretta Inlet", scope := "Tybee Island GA to St. Simons", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line following the general trend of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.717», "g", some 6⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn north-south Sapelo Island to Wolf Island", scope := "Tybee Island GA to St. Simons", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A north-south line (longitude 81°16.9′ W.) drawn" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.717», "h", some 7⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn north-south Wolf Island to Little St. Simons Island", scope := "Tybee Island GA to St. Simons", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A north-south line (longitude 81°17.1′ W.) drawn" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.717», "i", some 8⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn Sea Island to Little St. Simons Island", scope := "Tybee Island GA to St. Simons", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line drawn from the northeasternmost extremity" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.717», "j", some 9⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn east-west Sea Island across Goulds Inlet to St. Simons", scope := "Tybee Island GA to St. Simons", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "An east-west line from the southernmost extremity" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s117.324», "", none⟩, rules := [{ kind := .duty, who := "CSX Railroad Swing Bridge tender", what := "open draw with 24-hour advance notice to CSX", cond := ["24-hour advance notice given"], scope := "mile 0.8, Putnam County, FL", quote := "shall open with a 24-hour advance" }] }],
+    worded := [none] }
+
+noncomputable def c_s117_325 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.325»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.325», "a", some 0⟩, rules := [{ kind := .duty, who := "Main Street drawbridge tender", what := "open drawspan on signal", exc := ["Monday-Saturday except Federal holidays 7-8:30am, 4:30-6pm"], scope := "mile 24.7, Jacksonville", quote := "must open on signal except that" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.325», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.325», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Florida East Coast railroad bridge tender", what := "constantly tend bridge and maintain override capability and radiotelephone", scope := "mile 24.9", quote := "shall be constantly tended and have" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.325», "b/2", some 3⟩, rules := [{ kind := .effect, who := "Florida East Coast railroad bridge draw", what := "rests normally in fully open position displaying flashing green lights", scope := "mile 24.9", quote := "is normally in the fully open" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.325», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Florida East Coast automated railroad bridge", what := "flash signs, display red lights, sound siren, lower draw", when := "train approaches", scope := "mile 24.9", quote := "flash “Bridge Coming Down,” the lights" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.325», "b/4", some 5⟩, rules := [{ kind := .duty, who := "Florida East Coast automated railroad bridge", what := "open draw and return lights to flashing green", when := "train has cleared", scope := "mile 24.9", quote := "draw opens and the lights return" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.325», "c", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.325», "c/1", some 7⟩, rules := [{ kind := .effect, who := "Buffalo Bluff CSX automated Railroad Bridge", what := "operated and monitored by remote tender, not tendered locally", scope := "mile 94.5, Satsuma, FL", quote := "operated and monitored by a remote" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.325», "c/2", some 8⟩, rules := [{ kind := .duty, who := "Buffalo Bluff CSX automated Railroad Bridge owner", what := "provide local and mechanical override capabilities over remote operation", scope := "mile 94.5, Satsuma, FL", quote := "shall have local and mechanical override" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.325», "c/3", some 9⟩, rules := [{ kind := .duty, who := "Buffalo Bluff CSX automated Railroad Bridge tender", what := "maintain marine radio, camera monitoring, and vessel detection sensors", scope := "mile 94.5, Satsuma, FL", quote := "Marine radio communication shall be maintained" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.325», "c/4", some 10⟩, rules := [{ kind := .effect, who := "Buffalo Bluff CSX automated Railroad Bridge span", what := "rests normally in fully open position displaying green lights", scope := "mile 94.5, Satsuma, FL", quote := "span is normally in the fully" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.325», "c/5", some 11⟩, rules := [{ kind := .duty, who := "remote tender", what := "monitor for approaching vessels and warn them on VHF channel 9", when := "train approaches", scope := "mile 94.5, Satsuma, FL", quote := "remote tender shall monitor for vessels" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.325», "c/6", some 12⟩, rules := [{ kind := .duty, who := "remote tender", what := "initiate span lowering sequence with horn and red lights", cond := ["sensors do not detect vessel under span"], scope := "mile 94.5, Satsuma, FL", quote := "tender shall initiate the span lowering" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.325», "c/7", some 13⟩, rules := [{ kind := .duty, who := "Buffalo Bluff CSX automated Railroad Bridge", what := "open span and display green lights", when := "train has cleared bridge track circuit", scope := "mile 94.5, Satsuma, FL", quote := "span shall open and the green" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s117_329 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.329»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.329», "", none⟩, rules := [{ kind := .duty, who := "US17 and Seaboard System bridge tenders", what := "open on signal", cond := ["at least 48 hours notice given"], scope := "Kingsland", quote := "shall open on signal if at" }] }],
+    worded := [none] }
+
+noncomputable def c_s117_33 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.33»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.33», "", none⟩, rules := [{ kind := .exemption, who := "drawbridge owner", what := "need not open drawbridge during natural disasters or civil disorders", exc := ["provided in Subpart B", "directed by District Commander"], quote := "Drawbridges need not open for the passage" }] }],
+    worded := [none] }
+
+noncomputable def c_s117_331 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.331»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.331», "", none⟩, rules := [{ kind := .duty, who := "Snake Creek Bridge tender", what := "open on signal", when := "7 a.m. to 6 p.m. only on hour", scope := "Islamorada, Florida", quote := "will open on signal, except that" }] }],
+    worded := [none] }
+
+noncomputable def c_s117_335 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.335»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.335», "", none⟩, rules := [{ kind := .duty, who := "US441 bridge tender", what := "open on signal", cond := ["at least two hours notice given"], scope := "mile 0.3 at Okeechobee", quote := "shall open on signal if at" }] }],
+    worded := [none] }
+
+noncomputable def c_s117_337 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.337»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.337», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.337», "a", some 0⟩, rules := [{ kind := .effect, who := "CSX Railroad Bridge across Trout River", what := "is not tended", scope := "mile 0.9 at Jacksonville", quote := "The bridge is not tended." }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.337», "b", some 1⟩, rules := [{ kind := .effect, who := "CSX Railroad Bridge draw", what := "rests normally in fully open position displaying green lights", scope := "mile 0.9 at Jacksonville", quote := "draw is normally in the fully" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.337», "c", some 2⟩, rules := [{ kind := .duty, who := "CSX Railroad Bridge", what := "change lights to flashing red, sound horn, and close draw", cond := ["scanners detect no vessel under draw"], when := "train approaches", scope := "mile 0.9 at Jacksonville", quote := "lights change to flashing red and" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.337», "d", some 3⟩, rules := [{ kind := .duty, who := "CSX Railroad Bridge", what := "flash red, sound horn, open draw, return to green", when := "train clears bridge", scope := "mile 0.9 at Jacksonville", quote := "lights continue to flash red and" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s117_341 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.341»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.341», "", none⟩, rules := [{ kind := .duty, who := "Beckett Bridge tender", what := "open on signal", cond := ["at least two hours notice given"], scope := "mile 0.5, Tarpon Springs, Florida", quote := "shall open on signal if at" }] }],
+    worded := [none] }
+
+noncomputable def c_s117_35 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.35»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.35», "a", some 0⟩, rules := [{ kind := .power, who := "District Commander", what := "issue deviation approval letter and publish notice for changes up to 180 days", amt := "<= 180 days", quote := "District Commander may issue a deviation approval" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.35», "b", some 1⟩, rules := [{ kind := .duty, who := "District Commander", what := "follow rulemaking procedures and publish temporary rule before action starts", cond := ["temporary change is greater than 180 days"], amt := "> 180 days", quote := "District Commander will follow appropriate rulemaking procedures" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.35», "c/1", some 3⟩, rules := [{ kind := .duty, who := "bridge owner", what := "submit written request to District Commander for temporary schedule change", quote := "bridge owner must submit a written request" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.35», "c/2", some 4⟩, rules := [{ kind := .duty, who := "request for change", what := "describe reason and scheduled start and end dates and times", quote := "request must describe the reason for the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.35», "c/3", some 5⟩, rules := [{ kind := .procedure, who := "bridge owner", what := "submit request preferably 90 days before action start", amt := "90 days", quote := "preferably 90 days before the start" },
+        { kind := .power, who := "District Commander", what := "accept temporary change requests submitted less than 90 days in advance", amt := "< 90 days", quote := "District Commanders have discretion to accept requests" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.35», "d", some 6⟩, rules := [{ kind := .procedure, who := "District Commander", what := "forward determination or denial reasons normally within ten working days", amt := "10 working days", quote := "determination to allow the schedule change is" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.35», "e", some 7⟩, rules := [{ kind := .duty, who := "drawbridge owner", what := "return drawbridge to regular operating schedule immediately at end of period", quote := "drawbridge must return to its regular operating" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.35», "f", some 8⟩, rules := [{ kind := .duty, who := "drawbridge owner", what := "provide openings for navigation between separate authorized schedule changes", quote := "drawbridge must provide openings for navigation between" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.35», "g", some 9⟩, rules := [{ kind := .duty, who := "District Commander", what := "announce operating schedule change in Local Notice to Mariners and local media", quote := "District Commander will also announce the change" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s117_351 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.351»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.351», "a", some 0⟩, rules := [{ kind := .duty, who := "Altamaha River bridge tenders", what := "open on signal", cond := ["at least 24 hours notice given"], exc := ["Seaboard System Railroad bridge, mile 59.4"], scope := "Altamaha River", quote := "shall open on signal if at" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.351», "b", some 1⟩, rules := [{ kind := .duty, who := "Seaboard System Railroad bridge tender", what := "open on signal", cond := ["at least seven days notice given"], scope := "mile 59.4 at Doctortown", quote := "shall open on signal if at" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s117_359 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.359»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.359», "", none⟩, rules := [{ kind := .other, who := "vessel operators and bridge tenders", what := "see 33 CFR 117.107 for Chattahoochee River bridges", refs := [⟨UsLaw.Cfr.T33.«s117.107», "", none⟩], quote := "See § 117.107, Chattahoochee River, listed" }] }],
+    worded := [none] }
+
+noncomputable def c_s117_36 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.36»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.36», "a", some 0⟩, rules := [{ kind := .duty, who := "drawbridge owner", what := "notify District Commander of closure without delay and give reason and estimated return", cond := ["drawbridge inoperable unexpectedly or for mechanical/structural defect"], quote := "drawbridge owner must notify the District" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.36», "b", some 1⟩, rules := [{ kind := .duty, who := "District Commander", what := "notify mariners about drawbridge status through notices and local media", quote := "District Commander will notify mariners about" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.36», "c", some 2⟩, rules := [{ kind := .duty, who := "drawbridge owner", what := "perform repair work with all due speed to return to operation", refs := [⟨UsLaw.Cfr.T33.«s117.36», "", none⟩], quote := "Repair work under this section must" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s117_361 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.361»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.361», "", none⟩, rules := [{ kind := .duty, who := "CSX Transportation Railroad bridge tenders", what := "open on signal", cond := ["at least 15 days notice given"], scope := "miles 28.0 and 28.7, Bainbridge", quote := "shall open on signal if at" }] }],
+    worded := [none] }
+
+noncomputable def c_s117_363 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.363»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.363», "", none⟩, rules := [{ kind := .duty, who := "Ocmulgee River bridge tenders", what := "open on signal", cond := ["at least 24 hours notice given"], scope := "Ocmulgee River", quote := "shall open on signal if at" }] }],
+    worded := [none] }
+
+noncomputable def c_s117_371 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.371»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.371», "a", some 0⟩, rules := [{ kind := .duty, who := "CSX Transportation Railroad Bridge tender", what := "open draw", cond := ["at least 24-hour advance notice given"], scope := "mile 27.4 near Hardeeville, SC", quote := "shall open if at least a" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.371», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.371», "c", some 2⟩, rules := [{ kind := .duty, who := "Seaboard System Railroad bridge tender", what := "open on signal", cond := ["at least three hours notice given"], scope := "mile 195.4 near Augusta", quote := "shall open on signal if at" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s117_373 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.373»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.373», "", none⟩, rules := [{ kind := .other, who := "vessel operators and bridge tenders", what := "see 33 CFR 117.329 for St. Marys River bridges", refs := [⟨UsLaw.Cfr.T33.«s117.329», "", none⟩], quote := "See § 117.329, St. Marys River, listed" }] }],
+    worded := [none] }
+
+noncomputable def c_s117_381 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.381»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.381», "", none⟩, rules := [{ kind := .duty, who := "Camas Prairie railroad bridge tender", what := "open on signal", cond := ["at least three hours notice given"], scope := "mile 0.6 at Lewiston", quote := "shall open on signal if at" }] }],
+    worded := [none] }
+
+noncomputable def c_s117_383 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.383»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.383», "", none⟩, rules := [{ kind := .exemption, who := "Burlington Northern Santa Fe bridge tender", what := "draw need not open for passage of vessels", scope := "mile 111.3 near Sand-point", quote := "need not be opened for the" }] }],
+    worded := [none] }
+
+noncomputable def c_s117_385 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.385»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.385», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.385», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.385», "a/1", some 1⟩, rules := [{ kind := .duty, who := "U.S. 12 bridge tender", what := "open for vessels at 6am, 10am, 3pm, 7pm, 9pm", when := "March 15 through November 15", scope := "mile 140.0", refs := [⟨UsLaw.Cfr.T33.«s117.385», "b", some 3⟩], quote := "at 6 a.m., 10 a.m.," }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.385», "a/2", some 2⟩, rules := [{ kind := .duty, who := "U.S. 12 bridge tender", what := "open for vessels at 9am, 10am, 2pm, 3pm", when := "November 16 through March 14", scope := "mile 140.0", refs := [⟨UsLaw.Cfr.T33.«s117.385», "b", some 3⟩], quote := "at 9 a.m., 10 a.m.," }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.385», "b", some 3⟩, rules := [{ kind := .procedure, who := "vessel operator", what := "submit opening requests to Washington State Department of Transportation", scope := "mile 140.0", quote := "Requests for openings shall be given" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.385», "b/1", some 4⟩, rules := [{ kind := .duty, who := "U.S. 12 bridge tender", what := "open draw", cond := ["at least two hours notice given"], when := "Monday through Thursday except holidays", scope := "mile 140.0", quote := "draw shall open if at least" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.385», "b/2", some 5⟩, rules := [{ kind := .duty, who := "U.S. 12 bridge tender", what := "open draw", cond := ["notice given by 5 p.m. preceding Wednesday"], when := "Friday through Sunday except holidays", scope := "mile 140.0", quote := "shall open if notice is given" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.385», "b/3", some 6⟩, rules := [{ kind := .duty, who := "U.S. 12 bridge tender", what := "open draw on holidays", cond := ["notice given by 5 p.m. two workdays prior"], scope := "mile 140.0", quote := "shall open on holidays if notice" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.385», "b/4", some 7⟩, rules := [{ kind := .duty, who := "U.S. 12 bridge tender", what := "open at any time for emergency vessels", scope := "mile 140.0", quote := "shall open at any time for" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s117_39 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.39»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.39», "a", some 0⟩, rules := [{ kind := .permission, who := "bridge owner", what := "request in writing that District Commander authorize closed and untended status", cond := ["no opening requests for at least two years"], quote := "bridge owner may request in writing" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.39», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.39», "b/1", some 2⟩, rules := [{ kind := .power, who := "District Commander", what := "authorize closure of drawbridge", refs := [⟨UsLaw.Cfr.T33.«s117.39», "b", some 1⟩], quote := "Authorize the closure of the drawbridge" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.39», "b/2", some 3⟩, rules := [{ kind := .power, who := "District Commander", what := "set out additional conditions beyond paragraph (d) requirements", refs := [⟨UsLaw.Cfr.T33.«s117.39», "b", some 1⟩, ⟨UsLaw.Cfr.T33.«s117.39», "d", some 6⟩], quote := "Set out any conditions in addition" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.39», "b/3", some 4⟩, rules := [{ kind := .power, who := "District Commander", what := "revoke authorization and order drawbridge returned to operation", when := "necessary", refs := [⟨UsLaw.Cfr.T33.«s117.39», "b", some 1⟩], quote := "Revoke an authorization and order the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.39», "c", some 5⟩, rules := [{ kind := .duty, who := "drawbridge owner", what := "maintain drawbridge in operable condition", refs := [⟨UsLaw.Cfr.T33.«s117.39», "", none⟩], quote := "must be maintained in operable condition" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.39», "d", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.39», "d/1", some 7⟩, rules := [{ kind := .effect, who := "authorization under section", what := "not authorize physical changes to drawbridge structure", refs := [⟨UsLaw.Cfr.T33.«s117.39», "", none⟩], quote := "Authorize physical changes to the drawbridge" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.39», "d/2", some 8⟩, rules := [{ kind := .effect, who := "authorization under section", what := "not authorize removal of operating machinery", refs := [⟨UsLaw.Cfr.T33.«s117.39», "", none⟩], quote := "Authorize removal of the operating machinery" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.39», "e", some 9⟩, rules := [{ kind := .other, who := "drawbridges authorized under section", what := "identified in subpart B of this part", refs := [⟨UsLaw.Cfr.T33.«s117.39», "", none⟩], quote := "Drawbridges authorized under this section to" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
 
-noncomputable def c_s80_720 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.720»,
+noncomputable def c_s117_391 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.391»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.720», "a", some 0⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn St. Simons Light to Jekyll Island tank", scope := "St. Simons Island GA to Amelia Island", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line drawn from St. Simons Light" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.720», "b", some 1⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn Jekyll Island tank via coordinate to Little Cumberland", scope := "St. Simons Island GA to Amelia Island", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line drawn from the southernmost tank" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.720», "c", some 2⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn across seaward extremity of St. Marys Entrance Jetties", scope := "St. Simons Island GA to Amelia Island", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line drawn across the seaward extremity" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T33.«s117.391», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.391», "a", some 0⟩, rules := [{ kind := .duty, who := "City of Chicago bridge tenders", what := "open commercial vessels on signal", cond := ["at least 12-hours advance notice provided"], exc := ["Monday-Friday 7-9:30am, 4-6:30pm except Federal holidays"], scope := "Main, North, South Branches", quote := "all bridges shall open on signal" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.391», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.391», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.391», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "City of Chicago bridge tenders", what := "schedule openings before 1 p.m. twice Saturdays and Sundays", cond := ["requests received at least 20 hours advance"], when := "April 1 through November 30", scope := "Main, North, South Branches", quote := "scheduled to open, before 1 p.m.," }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.391», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "City of Chicago bridge tenders", what := "open Monday and Friday after 6:30 p.m.", cond := ["notice given at least 6 hours advance"], when := "April 1 through November 30", scope := "Main, North, South Branches", quote := "shall open on Monday and Friday," }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.391», "b/1/iii", some 5⟩, rules := [{ kind := .duty, who := "City of Chicago bridge tenders", what := "open Wednesdays at 10 a.m. or soon thereafter", cond := ["request given at least 20 hours advance"], when := "April 1 through November 30", scope := "Main, North, South Branches", quote := "shall open on Wednesdays at 10" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.391», "b/1/iv", some 6⟩, rules := [{ kind := .duty, who := "City of Chicago bridge tenders", what := "open for flotilla of at least five vessels", cond := ["notice given at least 20 hours advance"], exc := ["Monday-Friday 7-9:30am, 4-6:30pm except Federal holidays"], scope := "Main, North, South Branches", refs := [⟨UsLaw.Cfr.T33.«s117.391», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T33.«s117.391», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T33.«s117.391», "b/1/iii", some 5⟩], quote := "shall open at times in addition" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.391», "b/2", some 7⟩, rules := [{ kind := .duty, who := "City of Chicago bridge tenders", what := "open recreational vessels on signal", cond := ["at least 48 hours notice given"], exc := ["Monday-Friday 7-9:30am, 4-6:30pm except Federal holidays"], when := "December 1 through March 31", scope := "Main, North, South Branches", quote := "shall open on signal if at" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.391», "c", some 8⟩, rules := [{ kind := .exemption, who := "specified bridge tenders", what := "need not open draws for passage of vessels", scope := "Chicago River branches and Canal", quote := "need not be opened for the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.391», "d", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.391», "e", some 10⟩, rules := [{ kind := .permission, who := "Amtrak Bridge tender", what := "operate remotely and open to intermediate position on signal", exc := ["request for full opening received"], scope := "mile 3.77", quote := "authorized to operate remotely and open" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
-noncomputable def c_s80_723 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.723»,
+noncomputable def c_s117_393 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.393»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.723», "a", some 0⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn Amelia Island to Little Talbot Island", scope := "Amelia Island FL to Cape Canaveral", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line drawn from the southernmost extremity" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.723», "b", some 1⟩, rules := [{ kind := .effect, who := "demarcation line", what := "formed highway bridge centerline Little Talbot to Fort George Island", scope := "Amelia Island FL to Cape Canaveral", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line formed by the centerline of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.723», "c", some 2⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn across seaward extremity of St. Johns Entrance Jetties", scope := "Amelia Island FL to Cape Canaveral", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line drawn across the seaward extremity" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.723», "d", some 3⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn across seaward extremity of St. Augustine Inlet Jetties", scope := "Amelia Island FL to Cape Canaveral", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line drawn across the seaward extremity" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.723», "e", some 4⟩, rules := [{ kind := .effect, who := "demarcation line", what := "formed by highway bridge centerline over Matanzas Inlet", scope := "Amelia Island FL to Cape Canaveral", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line formed by the centerline of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.723», "f", some 5⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn across seaward extremity of Ponce de Leon Jetties", scope := "Amelia Island FL to Cape Canaveral", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line drawn across the seaward extremity" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+      { loc := ⟨UsLaw.Cfr.T33.«s117.393», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.393», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Burlington Northern Santa Fe railroad bridge draw", what := "maintained normally fully open displaying green light", scope := "mile 88.8 at Beardstown, IL", quote := "normally maintained in the fully open" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.393», "a/2", some 2⟩, rules := [{ kind := .duty, who := "approaching vessel operator", what := "establish radiotelephone contact with remote operator", when := "vessel approaching and draw open", scope := "mile 88.8 at Beardstown, IL", quote := "contact shall be established by radiotelephone" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.393», "a/3", some 3⟩, rules := [{ kind := .duty, who := "approaching vessel operator", what := "establish radiotelephone contact with remote operator", when := "vessel approaching and draw closed", scope := "mile 88.8 at Beardstown, IL", quote := "contact shall be established by radiotelephone" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.393», "a/4", some 4⟩, rules := [{ kind := .duty, who := "remote operator", what := "activate red lights, sound horn, scan radar, broadcast closure", when := "train approaches bridge and draw open", scope := "mile 88.8 at Beardstown, IL", quote := "operator shall activate alternate flashing red" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.393», "a/5", some 5⟩, rules := [{ kind := .duty, who := "remote operator", what := "raise draw to full height, lock, change lights green", when := "train has cleared bridge", scope := "mile 88.8 at Beardstown, IL", quote := "draw shall be raised to its" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.393», "b", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.393», "b/1", some 7⟩, rules := [{ kind := .effect, who := "Chessie Railroad Bridge draw", what := "maintained normally fully open displaying green lights", scope := "mile 254.1 at Seneca, IL", quote := "normally maintained in the fully open" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.393», "b/2", some 8⟩, rules := [{ kind := .duty, who := "train operator", what := "stop train, walk out on bridge, and scan river", when := "train approaches and draw open", scope := "mile 254.1 at Seneca, IL", quote := "train operator shall walk out on" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.393», "b/3", some 9⟩, rules := [{ kind := .duty, who := "train operator", what := "keep draw in fully open position until vessel clears", cond := ["vessel approaching bridge"], scope := "mile 254.1 at Seneca, IL", quote := "train operator shall keep the draw" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.393», "b/4", some 10⟩, rules := [{ kind := .duty, who := "train operator", what := "broadcast five-minute warning message on VHF-FM channel 16", cond := ["no vessels observed"], scope := "mile 254.1 at Seneca, IL", quote := "initiates a five minute warning period" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.393», "b/5", some 11⟩, rules := [{ kind := .duty, who := "train operator", what := "sound siren for 10 seconds, flash red lights, lower draw", cond := ["no vessels approaching after warning"], scope := "mile 254.1 at Seneca, IL", quote := "sound the siren for 10 seconds," }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.393», "b/6", some 12⟩, rules := [{ kind := .duty, who := "train operator", what := "raise draw to full height, lock, display green lights", when := "train has cleared bridge", scope := "mile 254.1 at Seneca, IL", quote := "draw shall be raised to its" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.393», "c", some 13⟩, rules := [{ kind := .duty, who := "Joliet bridge tenders", what := "open on signal", exc := ["Monday-Saturday 7:30-8:30am, 4:15-5:15pm"], scope := "miles 287.3 through 288.7, Joliet", quote := "shall open on signal, except that" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.393», "d", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.393», "d/1", some 15⟩, rules := [{ kind := .effect, who := "Elgin, Joliet and Eastern Railway drawspan", what := "maintained normally fully open displaying green center lights", scope := "mile 290.1 at Lockport, IL", quote := "normally maintained in the fully open" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.393», "d/2", some 16⟩, rules := [{ kind := .duty, who := "Elgin, Joliet and Eastern Railway", what := "equip Lockport bridge with specified communication, radar, sensors, lights", scope := "mile 290.1 at Lockport, IL", quote := "bridge is equipped with the following" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.393», "d/2/i", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.393», "d/2/ii", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.393», "d/2/iii", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.393», "d/2/iv", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.393», "d/2/v", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.393», "d/2/vi", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.393», "d/3", some 23⟩, rules := [{ kind := .duty, who := "remote bridge operator", what := "maintain 24-hour VHF marine radio watch", scope := "mile 290.1 at Lockport, IL", quote := "maintain a 24 hour VHF" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.393», "d/4", some 24⟩, rules := [{ kind := .duty, who := "remote bridge operator", what := "broadcast one-minute warning and sound 20-second siren", when := "rail traffic approaches and drawspan open", scope := "mile 290.1 at Lockport, IL", quote := "initiates a one minute warning period" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.393», "d/5", some 25⟩, rules := [{ kind := .duty, who := "remote bridge operator", what := "keep drawspan open until vessel or vessels clear bridge", cond := ["approaching vessel detected or radio contact received"], scope := "mile 290.1 at Lockport, IL", quote := "remote operator shall not close the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.393», "d/6", some 26⟩, rules := [{ kind := .permission, who := "remote bridge operator", what := "begin lowering drawspan", cond := ["no river traffic approaching or under drawspan"], when := "at end of one-minute warning", scope := "mile 290.1 at Lockport, IL", quote := "remote bridge operator may begin lowering" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.393», "d/7", some 27⟩, rules := [{ kind := .duty, who := "remote bridge operator", what := "stop and raise drawspan to fully open position", cond := ["vessel or obstruction discovered during lowering"], scope := "mile 290.1 at Lockport, IL", quote := "drawspan shall be stopped and raised" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.393», "d/8", some 28⟩, rules := [{ kind := .duty, who := "remote bridge operator", what := "broadcast that EJ&E bridge is closed to navigation", when := "drawspan lowered and locked", scope := "mile 290.1 at Lockport, IL", quote := "periodically broadcasts, via marine radio, that" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.393», "d/9", some 29⟩, rules := [{ kind := .prohibition, who := "remote bridge operator", what := "lower drawspan from remote location", cond := ["radar, radiotelephone, boat detectors, motion sensors fail"], scope := "mile 290.1 at Lockport, IL", quote := "Failure of the radar system, radio" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.393», "d/10", some 30⟩, rules := [{ kind := .duty, who := "remote bridge operator", what := "raise drawspan, broadcast opening, change lights to green", when := "rail traffic has cleared bridge", scope := "mile 290.1 at Lockport, IL", quote := "remote bridge operator shall raise the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30] }
 
-noncomputable def c_s80_727 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.727»,
+noncomputable def c_s117_397 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.397»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.727», "a", some 0⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn across seaward extremity of Port Canaveral Jetties", scope := "Cape Canaveral FL to Miami Beach", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line drawn across the seaward extremity" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.727», "b", some 1⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn across seaward extremity of Sebastian Inlet Jetties", scope := "Cape Canaveral FL to Miami Beach", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line drawn across the seaward extremity" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.727», "c", some 2⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn across seaward extremity of Fort Pierce Inlet Jetties", scope := "Cape Canaveral FL to Miami Beach", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line drawn across the seaward extremity" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.727», "d", some 3⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn north-south across St. Lucie Inlet", scope := "Cape Canaveral FL to Miami Beach", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A north-south line (longitude 80°09.7′ W.) drawn" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.727», "e", some 4⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn Jupiter Inlet North Jetty to concrete apron", scope := "Cape Canaveral FL to Miami Beach", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line drawn from the seaward extremity" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.727», "f", some 5⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn across seaward extremity of Lake Worth Inlet Jetties", scope := "Cape Canaveral FL to Miami Beach", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line drawn across the seaward extremity" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.727», "g", some 6⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn across seaward extremity of Boynton Inlet Jetties", scope := "Cape Canaveral FL to Miami Beach", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line drawn across the seaward extremity" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.727», "h", some 7⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn Boca Raton Jetty Light 2 to Light 1", scope := "Cape Canaveral FL to Miami Beach", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line drawn from Boca Raton Inlet" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.727», "i", some 8⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn Hillsboro Inlet Light to shoreline", scope := "Cape Canaveral FL to Miami Beach", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line drawn from Hillsboro Inlet Light" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.727», "j", some 9⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn across seaward extremity of Port Everglades Jetties", scope := "Cape Canaveral FL to Miami Beach", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line drawn across the seaward extremity" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.727», "k", some 10⟩, rules := [{ kind := .effect, who := "demarcation line", what := "formed by highway bridge centerline over Bakers Haulover Inlet", scope := "Cape Canaveral FL to Miami Beach", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line formed by the centerline of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s80_730 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.730»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.730», "", none⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn across Miami Harbor Government Cut Jetties", scope := "Miami Harbor, FL", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line drawn across the seaward extremity" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s117.397», "", none⟩, rules := [{ kind := .exemption, who := "Wabash River bridge tenders", what := "need not open draws for passage of vessels", scope := "Wabash River", quote := "need not be opened for the" }] }],
     worded := [none] }
 
-noncomputable def c_s80_735 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.735»,
+noncomputable def c_s117_4 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.4»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.735», "a", some 0⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn Fisher Island to Virginia Key", scope := "Miami FL to Long Key FL", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line drawn from the southernmost extremity" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.735», "b", some 1⟩, rules := [{ kind := .effect, who := "demarcation line", what := "formed by highway bridge centerline Virginia Key to Key Biscayne", scope := "Miami FL to Long Key FL", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line formed by the centerline of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.735», "c", some 2⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn Cape Florida Light to Soldier Key", scope := "Miami FL to Long Key FL", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line drawn from Cape Florida Light" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.735», "d", some 3⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn Soldier Key to Ragged Keys", scope := "Miami FL to Long Key FL", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line drawn from the southernmost extremity" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.735», "e", some 4⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn Ragged Keys to Angelfish Key", scope := "Miami FL to Long Key FL", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line drawn from the Ragged Keys" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.735», "f", some 5⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn Overseas Highway centerline Little Angelfish Creek to Long Key", scope := "Miami FL to Long Key FL", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line drawn on the centerline of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+      { loc := ⟨UsLaw.Cfr.T33.«s117.4», "", none⟩, rules := [{ kind := .definition, who := "Appurtenance", what := "attachment or accessory extending beyond hull not essential to capabilities", quote := "Appurtenance means an attachment or accessory extending" },
+        { kind := .definition, who := "Automated drawbridge", what := "drawbridge operated by automated mechanism normally kept open to navigation", quote := "Automated drawbridge means a drawbridge that is" },
+        { kind := .definition, who := "Deviation", what := "District Commander action authorizing temporary noncompliance with opening requirements", quote := "Deviation means a District Commander's action authorizing" },
+        { kind := .definition, who := "Drawbridge", what := "bridge with operational span intended to open for waterway traffic", quote := "Drawbridge means a bridge with an operational" },
+        { kind := .definition, who := "Drawspan", what := "operational span of a drawbridge", quote := "Drawspan means the operational span of a" },
+        { kind := .definition, who := "Lowerable", what := "non-structural vessel appurtenance that can be mechanically or manually lowered", quote := "Lowerable means a non-structural vessel appurtenance" },
+        { kind := .definition, who := "Nonstructural", what := "item not rigidly fixed to vessel that can be relocated", quote := "Nonstructural means that the item is not" },
+        { kind := .definition, who := "Not essential to navigation", what := "nonstructural appurtenance when lowered would not adversely affect vessel capabilities", quote := "Not essential to navigation means that a" },
+        { kind := .definition, who := "Public vessel", what := "vessel owned and operated by US Government not in commercial service", refs := [⟨UsLaw.Usc.T46.«s2101», "", none⟩], quote := "Public vessel means a vessel that is" },
+        { kind := .definition, who := "Remotely operated drawbridge", what := "drawbridge operated by remote control away from bridge", quote := "Remotely operated drawbridge means a drawbridge that" },
+        { kind := .definition, who := "Removable span bridge", what := "bridge requiring span removal by other means to open", quote := "Removable span bridge means a bridge that" },
+        { kind := .definition, who := "Untended", what := "there is no drawtender at the drawbridge", quote := "Untended means that there is no drawtender" }] }],
+    worded := [none] }
 
-noncomputable def c_s80_738 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.738»,
+noncomputable def c_s117_40 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.40»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.738», "a", some 0⟩, rules := [{ kind := .effect, who := "bays harbors and lagoons", what := "subject to 72 COLREGS", exc := ["inside lines specifically described in this section"], scope := "Puerto Rico and U.S. Virgin Islands", refs := [⟨UsLaw.Cfr.T33.«s80.738», "b", some 1⟩], quote := "72 COLREGS shall apply on all" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.738», "b", some 1⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn Puerto San Juan Light to Isla de Cabras", scope := "San Juan Harbor entrance", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line drawn from Puerto San Juan" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s117.40», "a", some 0⟩, rules := [{ kind := .power, who := "District Commander", what := "authorize drawbridge to operate under advance notice for opening", quote := "District Commander may authorize a drawbridge" },
+        { kind := .duty, who := "drawbridge tender", what := "open drawbridge at requested time and allow reasonable arrival delay | after: receiving advance notice", quote := "drawbridge tender, after receiving the advance" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.40», "b", some 1⟩, rules := [{ kind := .effect, who := "description of advanced notice", what := "added to subpart B of this part upon approval", cond := ["request is approved"], quote := "description of the advanced notice for" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s80_740 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.740»,
+noncomputable def c_s117_400 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.400»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.740», "", none⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn Long Key tower via lights to East Cape", scope := "Long Key FL to Cape Sable", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line drawn from the microwave tower" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T33.«s117.400», "a", some 0⟩, rules := [{ kind := .duty, who := "train crewmember", what := "broadcast SECURITE calls at 10 and 5 minutes before lowering", scope := "mile 0.68, Indiana Harbor Canal", quote := "initiate a SECURITE call on VHF-FM" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.400», "b", some 1⟩, rules := [{ kind := .duty, who := "train crewmember", what := "broadcast SECURITE calls at 10 and 5 minutes before lowering", scope := "mile 1.89, Indiana Harbor Canal", quote := "initiate a SECURITE call on VHF-FM" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.400», "c", some 2⟩, rules := [{ kind := .duty, who := "Indianapolis Boulevard Bridge tender", what := "open on signal", cond := ["at least twelve hours notice given"], scope := "mile 2.59 at East Chicago", quote := "shall open on signal if at" }] }],
+    worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s80_745 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.745»,
+noncomputable def c_s117_401 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.401»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.745», "a", some 0⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn Cape Sable following shoreline to coordinate 25°41.8′ N.", scope := "Cape Sable FL to Cape Romano", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line drawn following the general trend" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.745», "b", some 1⟩, rules := [{ kind := .effect, who := "waters surrounding Ten Thousand Islands", what := "subject to 72 COLREGS", exc := ["inside lines specifically described in this part"], scope := "Chatham Bend to Marco Island FL", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "72 COLREGS shall apply to the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.745», "c", some 2⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn north-south across entrance to Lopez River", scope := "Cape Sable FL to Cape Romano", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A north-south line drawn at longitude" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.745», "d", some 3⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn across entrance to Turner River parallel shoreline", scope := "Cape Sable FL to Cape Romano", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line drawn across the entrance to" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.745», "e", some 4⟩, rules := [{ kind := .effect, who := "demarcation line", what := "formed centerline of Highway 92 Bridge Goodland", scope := "Cape Sable FL to Cape Romano", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line formed by the centerline of" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s117.401», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.401», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Franklin Street bridge tender", what := "open on signal", when := "6:15am-11:15pm open only around quarter/three-quarter hour", scope := "March 16 through November 30", quote := "draw shall open on signal; except" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.401», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Franklin Street bridge tender", what := "open on signal", cond := ["at least 12-hours advance notice provided"], when := "December 1 through March 15", scope := "mile 0.5 at Michigan City", quote := "shall open on signal if at" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.401», "b", some 3⟩, rules := [{ kind := .duty, who := "Amtrak Railroad Bridge tender", what := "open on signal", cond := ["at least 12-hours advance notice given"], when := "December 1 through March 15", scope := "mile 0.9 at Michigan City", quote := "shall open on signal, except from" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.401», "c", some 4⟩, rules := [{ kind := .duty, who := "Trail Creek bridge tenders", what := "pass public safety vessels, distressed vessels, and shelter-seeking vessels", scope := "Trail Creek bridges", quote := "shall be passed through the draws" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s80_748 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.748»,
+noncomputable def c_s117_403 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.403»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.748», "a", some 0⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn across Big Marco Pass parallel shoreline", scope := "Cape Romano FL to Sanibel Island", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line drawn across Big Marco Pass" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.748», "b", some 1⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn Coconut Island across Capri Pass", scope := "Cape Romano FL to Sanibel Island", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line drawn from the northwesternmost extremity" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.748», "c", some 2⟩, rules := [{ kind := .effect, who := "demarcation lines", what := "drawn across Hurricane and Little Marco Passes", scope := "Cape Romano FL to Sanibel Island", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "Lines drawn across Hurricane and Little" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.748», "d", some 3⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn Gordon Pass South Jetty to shoreline", scope := "Cape Romano FL to Sanibel Island", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line from the seaward extremity" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.748», "e", some 4⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn across seaward extremity of Doctors Pass Jetties", scope := "Cape Romano FL to Sanibel Island", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line drawn across the seaward extremity" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.748», "f", some 5⟩, rules := [{ kind := .effect, who := "demarcation lines", what := "drawn across Wiggins Big Hickory New Big Carlos Passes", scope := "Cape Romano FL to Sanibel Island", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "Lines drawn across Wiggins, Big Hickory" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.748», "g", some 6⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn Sanibel Island Light to Estero Island", scope := "Cape Romano FL to Sanibel Island", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A straight line drawn from Sanibel" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+      { loc := ⟨UsLaw.Cfr.T33.«s117.403», "", none⟩, rules := [{ kind := .other, who := "vessel operators and bridge tenders", what := "see 33 CFR 117.397 for Wabash River bridges", refs := [⟨UsLaw.Cfr.T33.«s117.397», "", none⟩], quote := "See § 117.397, Wabash River, listed" }] }],
+    worded := [none] }
 
-noncomputable def c_s80_750 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.750»,
+noncomputable def c_s117_407 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.407»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.750», "a", some 0⟩, rules := [{ kind := .effect, who := "boundary line", what := "centerline of Blind Pass bridge and lines across Redfish, Captiva Passes", quote := "A line formed by the centerline" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.750», "b", some 1⟩, rules := [{ kind := .effect, who := "boundary line", what := "line across Charlotte Harbor entrance between specified coordinates and light", quote := "A line drawn across the Charlotte" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.750», "c", some 2⟩, rules := [{ kind := .effect, who := "boundary line", what := "lines across Gasparilla and Stump Passes parallel to seaward shorelines", quote := "Lines drawn across Gasparilla and Stump" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.750», "d", some 3⟩, rules := [{ kind := .effect, who := "boundary line", what := "line across seaward extremity of Venice Inlet Jetties", quote := "A line across the seaward extremity" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.750», "e", some 4⟩, rules := [{ kind := .effect, who := "boundary line", what := "line across Midnight Pass parallel to general trend of shoreline", quote := "A line drawn across Midnight Pass" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.750», "f", some 5⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from specified coordinates to southernmost extremity of Lido Key", quote := "A line drawn from position latitude" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.750», "g", some 6⟩, rules := [{ kind := .effect, who := "boundary line", what := "line across New Pass tangent to seaward shoreline", quote := "A line drawn across New Pass" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.750», "h", some 7⟩, rules := [{ kind := .effect, who := "boundary line", what := "line across Longboat Pass parallel to seaward shoreline", quote := "A line drawn across Longboat Pass" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.750», "i", some 8⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from Bean Point to southeasternmost extremity of Egmont Key", quote := "A line drawn from the northwesternmost" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.750», "j", some 9⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from Egmont Key Light through Rear Light to Mullet Key", quote := "A straight line drawn from Egmont" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.750», "k", some 10⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from Mullet Key across passes to specified lights and Long Key", quote := "A line drawn from the northernmost" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+      { loc := ⟨UsLaw.Cfr.T33.«s117.407», "", none⟩, rules := [{ kind := .other, who := "vessel operators and bridge tenders", what := "see 33 CFR 117.691 for Missouri River bridges", refs := [⟨UsLaw.Cfr.T33.«s117.691», "", none⟩], quote := "See § 117.691, Missouri River listed" }] }],
+    worded := [none] }
 
-noncomputable def c_s80_753 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.753»,
+noncomputable def c_s117_41 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.41»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.753», "a", some 0⟩, rules := [{ kind := .effect, who := "boundary line", what := "line across Blind Pass from Long Key to Treasure Island jetty", quote := "A line drawn across Blind Pass" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.753», "b", some 1⟩, rules := [{ kind := .effect, who := "boundary line", what := "lines formed by centerline of bridges over Johns and Clearwater Passes", quote := "Lines formed by the centerline of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.753», "c", some 2⟩, rules := [{ kind := .effect, who := "boundary line", what := "line across Dunedin and Hurricane Passes parallel to seaward shoreline", quote := "A line drawn across Dunedin and" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.753», "d", some 3⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from Honeymoon Island to Anclote Key and specified positions", quote := "A line drawn from the northernmost" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s117.41», "a", some 0⟩, rules := [{ kind := .permission, who := "drawbridge owner", what := "discontinue drawtender service", cond := ["permanently maintained fully open to navigation"], quote := "may discontinue drawtender service as long" },
+        { kind := .duty, who := "drawbridge owner", what := "keep drawbridge in fully open position until service restored", cond := ["drawtender service discontinued"], quote := "drawbridge must remain in the fully" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.41», "b", some 1⟩, rules := [{ kind := .duty, who := "drawbridge owner", what := "tend drawbridge normally fully open but closing for traffic", exc := ["b/1", "b/2"], quote := "drawbridge must be tended unless" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.41», "b/1", some 2⟩, rules := [{ kind := .exemption, who := "drawbridge owner", what := "not tend drawbridge if special operating requirements in subpart B", refs := [⟨UsLaw.Cfr.T33.«s117.41», "b", some 1⟩], quote := "Special operating requirements are established in" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.41», "b/2", some 3⟩, rules := [{ kind := .exemption, who := "drawbridge owner", what := "not tend drawbridge if remotely operated or automated", refs := [⟨UsLaw.Cfr.T33.«s117.41», "b", some 1⟩], quote := "The drawbridge is remotely operated or" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s80_755 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.755»,
+noncomputable def c_s117_411 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.411»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.755», "a", some 0⟩, rules := [{ kind := .effect, who := "72 COLREGS", what := "applies on specified waters from Anclote to Suncoast Keys", exc := ["inside lines specifically described in this section"], refs := [⟨UsLaw.Cfr.T33.«s80.755», "b", some 1⟩], quote := "the 72 COLREGS shall apply" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.755», "b", some 1⟩, rules := [{ kind := .effect, who := "boundary line", what := "north-south line at longitude 82°38.3′ W. across Chassahowitzka River Entrance", quote := "A north-south line drawn at" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s117.411», "a", some 0⟩, rules := [{ kind := .duty, who := "Missouri River bridge tenders", what := "open on signal", cond := ["at least 24 hours advance notice given"], when := "winter season navigation closure", scope := "Missouri River", quote := "shall open on signal; except during" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.411», "b", some 1⟩, rules := [{ kind := .duty, who := "Atchison Railroad Bridge tender", what := "open draw", cond := ["two-hour advance notice given"], when := "commercial navigation season", scope := "Mile 422.5, Missouri River", quote := "need not open unless a two-hour" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s80_757 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.757»,
+noncomputable def c_s117_415 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.415»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.757», "a", some 0⟩, rules := [{ kind := .effect, who := "72 COLREGS", what := "applies on specified waters from Suncoast Keys to Horseshoe Point", exc := ["inside lines specifically described in section"], refs := [⟨UsLaw.Cfr.T33.«s80.757», "b", some 1⟩, ⟨UsLaw.Cfr.T33.«s80.757», "c", some 2⟩, ⟨UsLaw.Cfr.T33.«s80.757», "d", some 3⟩, ⟨UsLaw.Cfr.T33.«s80.757», "e", some 4⟩, ⟨UsLaw.Cfr.T33.«s80.757», "f", some 5⟩, ⟨UsLaw.Cfr.T33.«s80.757», "g", some 6⟩, ⟨UsLaw.Cfr.T33.«s80.757», "h", some 7⟩], quote := "the 72 COLREGS shall apply" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.757», "b", some 1⟩, rules := [{ kind := .effect, who := "boundary line", what := "line formed by centerline of Highway 44 Bridge over Salt River", quote := "A line formed by the centerline" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.757», "c", some 2⟩, rules := [{ kind := .effect, who := "boundary line", what := "north-south line through Crystal River Entrance Daybeacon 25 across entrance", quote := "A north-south line drawn through" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.757», "d", some 3⟩, rules := [{ kind := .effect, who := "boundary line", what := "north-south line through Cross Florida Barge Canal Daybeacon 48", quote := "A north-south line drawn through" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.757», "e", some 4⟩, rules := [{ kind := .effect, who := "boundary line", what := "north-south line through Withlacoochee River Daybeacon 40 across river", quote := "A north-south line drawn through" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.757», "f", some 5⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from South Point north to shoreline across Waccasassa River", quote := "A line drawn from the westernmost" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.757», "g", some 6⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from specified position 300° true to Hog Island shoreline", quote := "A line drawn from position latitude" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.757», "h", some 7⟩, rules := [{ kind := .effect, who := "boundary line", what := "north-south line through Suwannee River Mcgriff Pass Daybeacons 30, 31", quote := "A north-south line drawn through" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+      { loc := ⟨UsLaw.Cfr.T33.«s117.415», "a", some 0⟩, rules := [{ kind := .duty, who := "CSX Transportation railroad bridge tender", what := "open on signal", cond := ["at least four hours notice given"], when := "vertical clearance is over 40 feet", scope := "Mile 8.3 at Spottsville", quote := "shall open on signal when there" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.415», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel operator and bridge operator", what := "request opening via radiotelephone and maintain continuous contact until cleared", scope := "Mile 94.8 at Rockport", quote := "Vessels requiring more clearance for passage" }] }],
+    worded := [some 0, some 1] }
 
-noncomputable def c_s80_760 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.760»,
+noncomputable def c_s117_417 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.417»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.760», "a", some 0⟩, rules := [{ kind := .effect, who := "72 COLREGS", what := "applies on waters from Horseshoe Point to Rock Islands", exc := ["inside lines specifically described provided in section"], refs := [⟨UsLaw.Cfr.T33.«s80.760», "b", some 1⟩, ⟨UsLaw.Cfr.T33.«s80.760», "c", some 2⟩], quote := "the 72 COLREGS shall apply" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.760», "b", some 1⟩, rules := [{ kind := .effect, who := "boundary line", what := "north-south line drawn through Steinhatchee River Light 21", quote := "A north-south line drawn through" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.760», "c", some 2⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from Fenholloway River Approach Light FR east across entrance", quote := "A line drawn from Fenholloway River" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s80_805 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.805»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.805», "a", some 0⟩, rules := [{ kind := .effect, who := "boundary line", what := "south-north line from Econfina River Light to opposite shore", quote := "A south-north line drawn from" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.805», "b", some 1⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from Gamble Point Light to Cabell Point southernmost extremity", quote := "A line drawn from Gamble Point" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.805», "c", some 2⟩, rules := [{ kind := .effect, who := "boundary line", what := "line connecting St. Mark's Rear Light to Bald Point along meridian", quote := "A line drawn from St. Mark's" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.805», "d", some 3⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from Southwest Cape to Dog Island Reef Light and Island", quote := "A line drawn from the south" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.805», "e", some 4⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from Dog Island western extremity to St. George Island", quote := "A line drawn from the westernmost" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.805», "f", some 5⟩, rules := [{ kind := .effect, who := "boundary line", what := "line across seaward extremity of St. George Island Channel Jetties", quote := "A line drawn across the seaward" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.805», "g", some 6⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from Sand Island northwesternmost extremity to West Pass Light 7", quote := "A line drawn from the northwesternmost" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.805», "h", some 7⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from St. Vincent Island to Indian Peninsula shoreline at 85°13.5′ W.", quote := "A line drawn from the westernmost" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s80_810 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.810»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.810», "a", some 0⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from Range A Rear Light through B Front Light to Point", quote := "A line drawn from St. Joseph" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.810», "b", some 1⟩, rules := [{ kind := .effect, who := "boundary line", what := "line across mouth of Salt Creek continuing across inlet to sound", quote := "A line drawn across the mouth" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.810», "c", some 2⟩, rules := [{ kind := .effect, who := "boundary line", what := "line between seaward end of St. Andrews Bay Entrance Jetties", quote := "A line drawn between the seaward" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.810», "d", some 3⟩, rules := [{ kind := .effect, who := "boundary line", what := "line between seaward end of Choctawatchee Bay Entrance Jetties", quote := "A line drawn between the seaward" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.810», "e", some 4⟩, rules := [{ kind := .effect, who := "boundary line", what := "east-west line from Fort McRee Leading Light across Pensacola Bay", quote := "An east-west line drawn from" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.810», "f", some 5⟩, rules := [{ kind := .effect, who := "boundary line", what := "line between seaward end of Perdido Pass Jetties", quote := "A line drawn between the seaward" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s80_815 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.815»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.815», "a", some 0⟩, rules := [{ kind := .effect, who := "boundary line", what := "line drawn across inlets to Little Lagoon along trend of shoreline", quote := "A line drawn across the inlets" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.815», "b", some 1⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from Mobile Point Light to Channel Light 1 to Fort Gaines", quote := "A line drawn from 30°14′41.4″ N." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.815», "c", some 2⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from Dauphin Island westernmost extremity to Petit Bois Island", quote := "A line drawn from the western-most" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.815», "d", some 3⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from Range Front Light on Petit Bois to Horn Island", quote := "A line drawn from Horn Island Pass" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.815», "e", some 4⟩, rules := [{ kind := .effect, who := "boundary line", what := "east-west line at latitude 30°14.7′ N. from Horn to Ship Island", quote := "An east-west line (latitude 30°14.7′" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.815», "f", some 5⟩, rules := [{ kind := .effect, who := "boundary line", what := "curved line following general trend of Ship Island seaward shoreline", quote := "A curved line drawn following the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.815», "g", some 6⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from Ship Island Light to Chandeleur Light to specified coordinates", quote := "A line drawn from the Ship" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s80_825 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.825»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.825», "a", some 0⟩, rules := [{ kind := .effect, who := "boundary line", what := "line connecting four specified geographical coordinates", quote := "A line drawn from latitude 29°26.5′" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.825», "b", some 1⟩, rules := [{ kind := .effect, who := "boundary line", what := "line connecting specified coordinates along general trend of seaward shoreline", quote := "A line drawn from latitude 28°58.8′" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.825», "c", some 2⟩, rules := [{ kind := .effect, who := "boundary line", what := "line connecting specified coordinates to Southwest Pass West Jetty seaward extremity", quote := "A line drawn from latitude 28°57.7′" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s80_830 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.830»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.830», "a", some 0⟩, rules := [{ kind := .effect, who := "boundary line", what := "line following jetty/shoreline to Old Tower and Point Au Fer Island", exc := ["otherwise described in this section"], refs := [⟨UsLaw.Cfr.T33.«s80.830», "b", some 1⟩, ⟨UsLaw.Cfr.T33.«s80.830», "c", some 2⟩, ⟨UsLaw.Cfr.T33.«s80.830», "d", some 3⟩, ⟨UsLaw.Cfr.T33.«s80.830», "e", some 4⟩, ⟨UsLaw.Cfr.T33.«s80.830», "f", some 5⟩, ⟨UsLaw.Cfr.T33.«s80.830», "g", some 6⟩, ⟨UsLaw.Cfr.T33.«s80.830», "h", some 7⟩], quote := "A line drawn from the seaward" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.830», "b", some 1⟩, rules := [{ kind := .effect, who := "boundary line", what := "line across seaward extremity of Empire Waterway entrance jetties", quote := "A line drawn across the seaward" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.830», "c", some 2⟩, rules := [{ kind := .effect, who := "boundary line", what := "east-west line from Grand Terre Islands 194° true to Jetty Light", quote := "An east-west line drawn from" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.830», "d", some 3⟩, rules := [{ kind := .effect, who := "boundary line", what := "line between seaward extremity of Belle Pass Jetties", quote := "A line drawn between the seaward" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.830», "e", some 4⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from Timbalier Island westernmost extremity to Isles Dernieres easternmost extremity", quote := "A line drawn from the westernmost" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.830», "f", some 5⟩, rules := [{ kind := .effect, who := "boundary line", what := "south-north line from Caillou Bay Light 13 across Caillou Boca", quote := "A south-north line drawn from" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.830», "g", some 6⟩, rules := [{ kind := .effect, who := "boundary line", what := "line drawn 107° true from Caillou Bay Light across bayou entrances", quote := "A line drawn 107° true from" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.830», "h", some 7⟩, rules := [{ kind := .effect, who := "boundary line", what := "line drawn 103° true through Light 2 across bayou entrances", quote := "A line drawn on an axis" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s80_835 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.835»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.835», "a", some 0⟩, rules := [{ kind := .effect, who := "boundary line", what := "line connecting Point Au Fer through Atchafalaya lights to South Point", quote := "A line drawn from Point Au" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.835», "b", some 1⟩, rules := [{ kind := .effect, who := "boundary line", what := "lines across bayou and canal inlets from South Point to Calcasieu", exc := ["otherwise described in this section"], refs := [⟨UsLaw.Cfr.T33.«s80.835», "c", some 2⟩, ⟨UsLaw.Cfr.T33.«s80.835», "d", some 3⟩, ⟨UsLaw.Cfr.T33.«s80.835», "e", some 4⟩, ⟨UsLaw.Cfr.T33.«s80.835», "f", some 5⟩, ⟨UsLaw.Cfr.T33.«s80.835», "g", some 6⟩], quote := "Lines following the general trend of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.835», "c", some 2⟩, rules := [{ kind := .effect, who := "boundary line", what := "line on axis 140° true through Light 4 across Southwest Pass", quote := "A line drawn on an axis" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.835», "d", some 3⟩, rules := [{ kind := .effect, who := "boundary line", what := "line across seaward extremity of Freshwater Bayou Canal Entrance Jetties", quote := "A line drawn across the seaward" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.835», "e", some 4⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from Mermentau Channel East Jetty Light to West Jetty Light", quote := "A line drawn from Mermentau Channel" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.835», "f", some 5⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from radio tower 115° true across Mermentau Pass", quote := "A line drawn from the radio" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.835», "g", some 6⟩, rules := [{ kind := .effect, who := "boundary line", what := "line across seaward extremity of Calcasieu Pass Jetties", quote := "A line drawn across the seaward" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s80_840 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.840»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.840», "a", some 0⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from Sabine Pass East Jetty Light to West Jetty seaward end", quote := "A line drawn from the Sabine" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.840», "b", some 1⟩, rules := [{ kind := .effect, who := "boundary line", what := "lines across small boat passes through Sabine Pass East/West Jetties", quote := "Lines drawn across the small boat" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.840», "c", some 2⟩, rules := [{ kind := .effect, who := "boundary line", what := "line formed by centerline of highway bridge over Rollover Pass", quote := "A line formed by the centerline" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s80_845 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.845»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.845», "a", some 0⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from Galveston North Jetty Light 6A to South Jetty Light 5A", quote := "A line drawn from Galveston North" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.845», "b", some 1⟩, rules := [{ kind := .effect, who := "boundary line", what := "line formed by centerline of highway bridge over San Luis Pass", quote := "A line formed by the centerline" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.845», "c", some 2⟩, rules := [{ kind := .effect, who := "boundary line", what := "lines formed by centerlines of highway bridges over specified bay inlets", quote := "Lines formed by the centerlines of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.845», "d", some 3⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from Freeport North Jetty to Lights 6, 7 and South Jetty", quote := "A line drawn from the seaward" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s80_850 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s80.850»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s80.850», "a", some 0⟩, rules := [{ kind := .effect, who := "boundary line", what := "lines continuing general trend of seaward shoreline across specified coastal inlets", exc := ["otherwise described in this section"], refs := [⟨UsLaw.Cfr.T33.«s80.850», "b", some 1⟩, ⟨UsLaw.Cfr.T33.«s80.850», "c", some 2⟩, ⟨UsLaw.Cfr.T33.«s80.850», "d", some 3⟩, ⟨UsLaw.Cfr.T33.«s80.850», "e", some 4⟩, ⟨UsLaw.Cfr.T33.«s80.850», "f", some 5⟩], quote := "Except as otherwise described in" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.850», "b", some 1⟩, rules := [{ kind := .effect, who := "boundary line", what := "line across seaward extremity of Matagorda Ship Channel North Jetties", quote := "A line drawn across the seaward" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.850», "c", some 2⟩, rules := [{ kind := .effect, who := "boundary line", what := "line from seaward tangent of Matagorda Peninsula to Matagorda Light", quote := "A line drawn from the seaward" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.850», "d", some 3⟩, rules := [{ kind := .effect, who := "boundary line", what := "line across seaward extremity of Aransas Pass Jetties", quote := "A line drawn across the seaward" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.850», "e", some 4⟩, rules := [{ kind := .effect, who := "boundary line", what := "line across seaward extremity of Port Mansfield Entrance Jetties", quote := "A line drawn across the seaward" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.850», "f", some 5⟩, rules := [{ kind := .effect, who := "boundary line", what := "line across seaward extremity of Brazos Santiago Pass Jetties", quote := "A line drawn across the seaward" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s81_1 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s81.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s81.1», "", none⟩, rules := [{ kind := .definition, who := "72 COLREGS", what := "International Regulations for Preventing Collisions at Sea, 1972, as amended", quote := "72 COLREGS refers to the" },
-        { kind := .definition, who := "vessel of special construction or purpose", what := "vessel designed/modified to perform special function making arrangement relatively inflexible", quote := "A vessel of special construction" },
-        { kind := .definition, who := "Interference with the special function of the vessel", what := "installation/use of lights/shapes/appliances prevents or hinders usually engaged operation", quote := "Interference with the special function" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s117.417», "", none⟩, rules := [{ kind := .exemption, who := "Southern Railway railroad bridge tender", what := "need not open draw for passage of vessels", scope := "mile 607.4 at New Albany", quote := "need not be opened for the" }] }],
     worded := [none] }
 
-noncomputable def c_s81_17 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s81.17»,
+noncomputable def c_s117_42 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.42»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s81.17», "", none⟩, rules := [{ kind := .effect, who := "Certificate of Alternative Compliance", what := "terminates if application information or Certificate is no longer applicable", refs := [⟨UsLaw.Cfr.T33.«s81.5», "a", some 0⟩, ⟨UsLaw.Cfr.T33.«s81.9», "", none⟩], quote := "Certificate of Alternative Compliance terminates" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s117.42», "a", some 0⟩, rules := [{ kind := .power, who := "District Commander", what := "authorize drawbridge operation under automated system or remotely", quote := "District Commander may authorize a drawbridge" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.42», "b", some 1⟩, rules := [{ kind := .effect, who := "description of full operation", what := "added to subpart B of this part upon approval", cond := ["request is approved"], quote := "full operation of the remotely operated" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s117_422 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.422»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.422», "a", some 0⟩, rules := [{ kind := .duty, who := "S22 bridge tender", what := "open on signal", cond := ["at least four hours notice given"], scope := "mile 6.0 at Clio", quote := "shall open on signal if at" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.422», "b", some 1⟩, rules := [{ kind := .duty, who := "S16 and S42 bridge tenders", what := "open on signal", cond := ["at least 48 hours notice given"], scope := "miles 21.4 and 32.0", quote := "shall open on signal if at" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s117_423 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.423»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.423», "", none⟩, rules := [{ kind := .duty, who := "Kansas City Southern Railway bridge tender", what := "open on signal", cond := ["at least three hours advance notice"], scope := "mile 133.1 at Simmesport", quote := "shall open on signal if at" }] }],
     worded := [none] }
 
-noncomputable def c_s81_18 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s81.18»,
+noncomputable def c_s117_424 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.424»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s81.18», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s81.18», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Coast Guard", what := "publish notice in Federal Register of Certificate of Alternative Compliance", refs := [⟨UsLaw.Usc.T33.«s1605», "c", some 2⟩, ⟨UsLaw.Cfr.T33.«s81.9», "", none⟩], quote := "a notice is published in the Federal Register" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s81.18», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Coast Guard", what := "publish notice of determined Coast Guard vessel", refs := [⟨UsLaw.Usc.T33.«s1605», "c", some 2⟩], quote := "a notice is published in the Federal Register" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s81.18», "b", some 3⟩, rules := [{ kind := .right, who := "public", what := "inspect Certificate copies and Coast Guard documentation", scope := "CG Headquarters", quote := "are available for inspection at Marine Transportation" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s81.18», "c", some 4⟩, rules := [{ kind := .duty, who := "owner or operator", what := "ensure vessel does not operate without Certificate on board", exc := ["Certificate or certified copy available on board"], quote := "shall ensure that the vessel does not operate" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s117.424», "", none⟩, rules := [{ kind := .duty, who := "SR70 bridge tender", what := "open on signal", cond := ["at least four hours notice from 10pm-6am"], when := "June 1-August 31 open on hour 6am-10pm", scope := "mile 23.8 near Belle River", quote := "shall open on signal; except that," }] }],
+    worded := [none] }
+
+noncomputable def c_s117_425 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.425»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.425», "", none⟩, rules := [{ kind := .duty, who := "Terrebonne Parish Police Jury bridge tenders", what := "open on signal", cond := ["at least 24 hours notice given"], exc := ["US182 bridge, mile 7.0"], scope := "miles 7.5, 15.0, 18.7, 22.5", quote := "shall open on signal if at" }] }],
+    worded := [none] }
+
+noncomputable def c_s117_429 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.429»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.429», "", none⟩, rules := [{ kind := .duty, who := "S307 bridge tender", what := "open on signal", cond := ["at least 12 hours notice from 9pm-5am"], scope := "mile 1.3 at Kraemer", quote := "shall open on signal; except that," }] }],
+    worded := [none] }
+
+noncomputable def c_s117_433 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.433»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.433», "", none⟩, rules := [{ kind := .duty, who := "drawtender", what := "open S433 Bridge draw on signal", quote := "shall open on signal" },
+        { kind := .duty, who := "drawtender", what := "open S433 Bridge draw on signal", cond := ["at least two hours notice given"], when := "6 p.m. to 6 a.m. Nov 1 to Feb 28/29", quote := "shall open on signal if at least two hours" },
+        { kind := .duty, who := "drawtender", what := "open S433 Bridge draw on signal", cond := ["at least two hours notice given"], when := "9 p.m. to 7 a.m. Mar 1 to Oct 30", quote := "draw shall open on signal if at least two hours" },
+        { kind := .exemption, who := "drawtender", what := "need not open S433 Bridge draw", exc := ["Federal holidays"], when := "Mon-Fri 7-8 a.m. and 1:45-2:45 p.m.", quote := "need not open for the passage of vessels" }] }],
+    worded := [none] }
+
+noncomputable def c_s117_434 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.434»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.434», "", none⟩, rules := [{ kind := .duty, who := "drawtender", what := "open bridge draw on signal", cond := ["at least 24 hours notice given"], quote := "shall open on signal if at least 24 hours" }] }],
+    worded := [none] }
+
+noncomputable def c_s117_435 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.435»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.435», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.435», "a/1", some 1⟩, rules := [{ kind := .duty, who := "bridge owner", what := "maintain draw in fully open position", exc := ["closed for passage of rail traffic"], quote := "maintained in the fully open position" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.435», "a/2", some 2⟩, rules := [{ kind := .duty, who := "train crew", what := "stop train and observe waterway for approaching vessels", when := "train approaches bridge", quote := "will stop and a crewmember from the train" },
+        { kind := .duty, who := "train crew", what := "allow approaching vessels to pass prior to lowering", cond := ["vessels are observed approaching bridge"], quote := "allowed to pass prior to lowering" },
+        { kind := .duty, who := "train crew", what := "verify adjacent highway bridge is closed to navigation", quote := "verify that the adjacent highway bridge is in" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.435», "a/3", some 3⟩, rules := [{ kind := .duty, who := "train crew", what := "initiate bridge raising sequence", when := "train has completely passed over bridge", quote := "initiate the raising sequence" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.435», "a/4", some 4⟩, rules := [{ kind := .permission, who := "mariner", what := "call LDRR Signal Supervisor to request opening", quote := "mariners may call the LDRR Signal Supervisor" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.435», "b", some 5⟩, rules := [{ kind := .duty, who := "drawtender", what := "open S14 bridge draw on signal", quote := "shall open on signal" },
+        { kind := .duty, who := "drawtender", what := "open S14 bridge draw on signal", cond := ["at least four hours notice given"], when := "9 p.m. to 5 a.m.", quote := "open on signal if at least four hours notice" },
+        { kind := .duty, who := "drawtender", what := "open S14 bridge draw on less notice", cond := ["emergency or temporary traffic surge"], amt := "less than 4 hours notice", quote := "open on less than four hours notice for an emergency" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s117_436 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.436»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.436», "", none⟩, rules := [{ kind := .duty, who := "drawtender", what := "open US Highway 90 bridge draw on signal", quote := "shall open on signal" },
+        { kind := .duty, who := "drawtender", what := "open draw only on hour and half-hour", exc := ["Federal holidays", "vessel in distress"], when := "5:30 to 7:30 a.m. Mon-Fri", quote := "open only on the hour and on the half-hour" },
+        { kind := .duty, who := "drawtender", what := "open draw at any time for vessel in distress", quote := "open at any time for a vessel in distress" }] }],
+    worded := [none] }
+
+noncomputable def c_s117_438 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.438»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.438», "", none⟩, rules := [{ kind := .duty, who := "bridge owner", what := "remove span for passage of vessels", cond := ["at least 48 hours notice given"], quote := "removed for the passage of vessels if at least" }] }],
+    worded := [none] }
+
+noncomputable def c_s117_439 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.439»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.439», "a", some 0⟩, rules := [{ kind := .duty, who := "drawtender", what := "open LA1 bridge draw on signal", quote := "shall open on signal" },
+        { kind := .duty, who := "drawtender", what := "open LA1 bridge draw on signal", cond := ["at least four hours notice given"], when := "6 p.m. to 10 a.m.", quote := "open on signal if at least four hours notice" },
+        { kind := .duty, who := "drawtender", what := "open LA1 draw on less notice", cond := ["emergency or temporary traffic surge"], amt := "less than 4 hours notice", quote := "open on less than four hours notice" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.439», "b", some 1⟩, rules := [{ kind := .duty, who := "drawtender", what := "open S24 bridge draw on signal", quote := "shall open on signal; except that" },
+        { kind := .duty, who := "drawtender", what := "open S24 bridge draw on signal", cond := ["at least four hours notice given"], when := "10 p.m. to 6 a.m.", quote := "open on signal if at least four hours notice is given" },
+        { kind := .duty, who := "drawtender", what := "open S24 draw on less notice", cond := ["emergency or temporary traffic surge"], amt := "less than 4 hours notice", quote := "open on less than four hours notice for an emergency" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s117_440 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.440»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.440», "a", some 0⟩, rules := [{ kind := .duty, who := "drawtender", what := "open S631 bridge draw on signal", cond := ["at least four hours notice given"], quote := "open on signal if at least four hours notice" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.440», "b", some 1⟩, rules := [{ kind := .duty, who := "drawtender", what := "open BNSF Railroad bridge draw on signal", when := "Mon-Fri 7 a.m. to 3 p.m.", quote := "open on signal Monday through Friday from 7 a.m." },
+        { kind := .duty, who := "drawtender", what := "open BNSF Railroad bridge draw on signal", cond := ["at least 4 hours notice given"], when := "times other than Mon-Fri 7 a.m.-3 p.m.", quote := "open on signal if at least 4 hours notice" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s117_441 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.441»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.441», "", none⟩, rules := [{ kind := .duty, who := "drawtender", what := "open UP railroad bridge draw on signal", cond := ["at least 72 hours notice given"], refs := [⟨UsLaw.Cfr.T33.«s117.441», "", none⟩], quote := "open on signal if at least 72 hours notice" }] }],
+    worded := [none] }
+
+noncomputable def c_s117_443 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.443»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.443», "", none⟩, rules := [{ kind := .duty, who := "drawtender", what := "open Terrebonne Parish bridge draw on signal", quote := "shall open on signal" },
+        { kind := .duty, who := "drawtender", what := "open Terrebonne Parish bridge draw on signal", cond := ["at least 12 hours notice given"], when := "9 p.m. to 5 a.m.", quote := "open on signal if at least 12 hours notice" }] }],
+    worded := [none] }
+
+noncomputable def c_s117_444 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.444»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.444», "", none⟩, rules := [{ kind := .duty, who := "drawtender", what := "open LA 315 bridge draw on signal", quote := "shall open on signal" },
+        { kind := .exemption, who := "drawtender", what := "need not open LA 315 bridge draw", exc := ["holidays", "emergency aboard vessel"], when := "Aug 15-Jun 5 Mon-Fri 7-8 a.m., 3-4 p.m.", quote := "need not be opened from 7 a.m." },
+        { kind := .duty, who := "drawtender", what := "open LA 315 bridge draw at any time", cond := ["emergency aboard a vessel"], quote := "open on signal at any time for an emergency" }] }],
+    worded := [none] }
+
+noncomputable def c_s117_445 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.445»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.445», "", none⟩, rules := [{ kind := .duty, who := "drawtender", what := "open Chatsworth Bridge draw on signal", cond := ["at least one hour notice given"], when := "5 a.m. to 9 p.m.", quote := "open on signal from 5 a.m. to 9 p.m." },
+        { kind := .duty, who := "drawtender", what := "open Chatsworth Bridge draw on signal", cond := ["at least three hours notice given"], when := "Oct 1-Jan 31 9 p.m. to 5 a.m.", quote := "opened on signal if at least three hours notice" },
+        { kind := .duty, who := "drawtender", what := "open Chatsworth Bridge draw on signal", cond := ["at least 12 hours notice given"], when := "Feb 1-Sep 30 9 p.m. to 5 a.m.", quote := "open on signal if at least 12 hours notice" }] }],
+    worded := [none] }
+
+noncomputable def c_s117_449 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.449»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.449», "", none⟩, rules := [{ kind := .duty, who := "bridge owner", what := "open removable span of S377 Bridge", cond := ["at least 48 hours notice given"], quote := "opened for the passage of vessels if at least" }] }],
+    worded := [none] }
+
+noncomputable def c_s117_451 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.451»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.451», "a", some 0⟩, rules := [{ kind := .duty, who := "drawtender", what := "open Lapalco Boulevard Bridge draw on signal", quote := "shall open on signal" },
+        { kind := .exemption, who := "drawtender", what := "need not open Lapalco Boulevard Bridge draw", exc := ["holidays"], when := "Mon-Fri 6:30-8:30 a.m., 3:45-5:45 p.m.", quote := "need not be opened for the passage of vessels" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.451», "b", some 1⟩, rules := [{ kind := .duty, who := "drawtender", what := "open SR 23 bridge draw on signal", quote := "shall open on signal; except that, from 6 a.m." },
+        { kind := .exemption, who := "drawtender", what := "need not open SR 23 bridge draw", exc := ["Federal holidays"], when := "Mon-Fri 6-8:30 a.m., 3:30-5:30 p.m.", quote := "need not be opened for the passage of vessels." }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.451», "c", some 2⟩, rules := [{ kind := .duty, who := "drawtender", what := "open SR 315 bridge draw on signal", quote := "shall open on signal; except that, the draw need" },
+        { kind := .exemption, who := "drawtender", what := "need not open SR 315 bridge draw", exc := ["Federal holidays"], when := "Mon-Fri 6:30-8:30 a.m., 11:45 a.m.-12:15 p.m., 12:45-1:15 p.m., 4:30-6 p.m.", quote := "need not open for the passage of vessels Monday" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.451», "d", some 3⟩, rules := [{ kind := .duty, who := "drawtender", what := "open SR 319 bridge draw on signal", cond := ["at least 24 hours notice given"], quote := "open on signal if at least 24 hours notice" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.451», "e", some 4⟩, rules := [{ kind := .duty, who := "drawtender", what := "open Louisiana highway bridge draw on signal", cond := [">50 ft vertical clearance", "4 hours notice"], amt := "> 50 feet vertical clearance", quote := "open on signal when more than 50 feet" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s81_20 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s81.20»,
+noncomputable def c_s117_453 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.453»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s81.20», "", none⟩, rules := [{ kind := .exemption, who := "vessel under 72 COLREGS", what := "exempt from 72 COLREGS requirements under Rule 38", cond := ["keel laid before July 15, 1977", "meets International Regulations 1960"], exc := ["vessels of the Navy"], refs := [⟨UsLaw.Cfr.T33.«s81.20», "a", some 0⟩, ⟨UsLaw.Cfr.T33.«s81.20», "b", some 1⟩], quote := "is exempt from the requirements of the 72 COLREGS" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s81.20», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s81.20», "b", some 1⟩, rules := [] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s81_3 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s81.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s81.3», "", none⟩, rules := [{ kind := .permission, who := "vessels of special construction or purpose", what := "meet alternative requirements instead of 72 COLREGS signal provisions", cond := ["cannot fully comply without interfering with function"], quote := "may instead meet alternative requirements" },
-        { kind := .power, who := "Chief of Prevention Division", what := "determine and require alternative compliance be as close as possible", quote := "makes this determination and requires" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s117.453», "", none⟩, rules := [{ kind := .duty, who := "drawtender", what := "open S3197 bridge draw on signal", cond := ["at least four hours notice given"], quote := "open on signal if at least four hours notice" }] }],
     worded := [none] }
 
-noncomputable def all : List Coverage := [c_s100_169, c_s100_170, c_s100_1701, c_s100_20, c_s100_25, c_s100_30, c_s100_35, c_s100_40, c_s100_45, c_s100_501, c_s100_701, c_s100_702, c_s100_703, c_s100_704, c_s100_721, c_s100_724, c_s100_732, c_s100_801, c_s100_901, c_s100_902, c_s100_903, c_s100_908, c_s100_911, c_s100_922, c_s100_929, c_s101_100, c_s101_105, c_s101_110, c_s80_1102, c_s80_1104, c_s80_1106, c_s80_1108, c_s80_1110, c_s80_1112, c_s80_1114, c_s80_1116, c_s80_1118, c_s80_1120, c_s80_1122, c_s80_1124, c_s80_1126, c_s80_1130, c_s80_1132, c_s80_1134, c_s80_1136, c_s80_1138, c_s80_1140, c_s80_1142, c_s80_1144, c_s80_1146, c_s80_1148, c_s80_1150, c_s80_1152, c_s80_1305, c_s80_1310, c_s80_1315, c_s80_1320, c_s80_1325, c_s80_1330, c_s80_1335, c_s80_1340, c_s80_1345, c_s80_1350, c_s80_1355, c_s80_1360, c_s80_1365, c_s80_1370, c_s80_1375, c_s80_1380, c_s80_1385, c_s80_1390, c_s80_1395, c_s80_1410, c_s80_1420, c_s80_1430, c_s80_1440, c_s80_1450, c_s80_1460, c_s80_1470, c_s80_1480, c_s80_1490, c_s80_1495, c_s80_1705, c_s80_520, c_s80_525, c_s80_530, c_s80_703, c_s80_707, c_s80_710, c_s80_712, c_s80_715, c_s80_717, c_s80_720, c_s80_723, c_s80_727, c_s80_730, c_s80_735, c_s80_738, c_s80_740, c_s80_745, c_s80_748, c_s80_750, c_s80_753, c_s80_755, c_s80_757, c_s80_760, c_s80_805, c_s80_810, c_s80_815, c_s80_825, c_s80_830, c_s80_835, c_s80_840, c_s80_845, c_s80_850, c_s81_1, c_s81_17, c_s81_18, c_s81_20, c_s81_3]
+noncomputable def c_s117_455 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.455»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.455», "", none⟩, rules := [{ kind := .duty, who := "drawtender", what := "open SR 661 bridge draw on signal", quote := "shall open on signal" },
+        { kind := .exemption, who := "drawtender", what := "need not open SR 661 bridge draw", exc := ["Federal holidays"], when := "Mon-Fri 6:30-8:30 a.m., 11:45 a.m.-12:15 p.m., 12:45-1:15 p.m., 4:30-6 p.m.", quote := "need not open for the passage of vessels Monday" }] }],
+    worded := [none] }
+
+noncomputable def c_s117_457 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.457»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.457», "", none⟩, rules := [{ kind := .duty, who := "drawtender", what := "open KCS Railroad bridge draw on signal", cond := ["at least 24 hours notice given"], quote := "open on signal if at least 24 hours notice" }] }],
+    worded := [none] }
+
+noncomputable def c_s117_458 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.458»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.458», "a", some 0⟩, rules := [{ kind := .duty, who := "drawtender", what := "open specified bridge draws on signal", quote := "shall open on signal; except that" },
+        { kind := .exemption, who := "drawtender", what := "need not open specified bridge draws", exc := ["federal holidays", "vessel in distress"], when := "Mon-Fri 6:30-8:30 a.m., 3:30-5:45 p.m.", quote := "need not open for the passage of vessels." },
+        { kind := .duty, who := "drawtender", what := "open specified bridge draws at any time", cond := ["vessel in distress"], quote := "open at any time for a vessel in distress" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.458», "b", some 1⟩, rules := [{ kind := .duty, who := "drawtender", what := "open US 90 Bridge draw on signal", cond := ["at least two hours notice given"], quote := "open on signal if at least two hours notice" },
+        { kind := .exemption, who := "drawtender", what := "need not open US 90 Bridge draw", when := "Mon-Fri 7-8:30 a.m., 5-6:30 p.m.", quote := "need not be opened from 7 a.m. to 8:30 a.m." }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.458», "c", some 2⟩, rules := [{ kind := .duty, who := "drawtender", what := "open Seabrook Bridge draw on signal", when := "7 a.m. to 8 p.m.", quote := "open on signal from 7 a.m. to 8 p.m." },
+        { kind := .exemption, who := "drawtender", what := "need not open Seabrook Bridge draw", when := "Mon-Fri 7-8:30 a.m., 5-6:30 p.m.", quote := "need not open from 7 a.m. to 8:30 a.m." },
+        { kind := .duty, who := "drawtender", what := "open Seabrook Bridge draw on signal", cond := ["at least two hours notice given"], when := "8 p.m. to 7 a.m.", quote := "open on signal if at least two hours notice" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s117_459 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.459»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.459», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.459», "a", some 0⟩, rules := [{ kind := .duty, who := "drawtender", what := "open S27 bridge draw on signal", when := "May 20-Oct 31 7 a.m. to 7 p.m.", quote := "open on signal from 7 a.m. to 7 p.m." },
+        { kind := .duty, who := "drawtender", what := "open S27 bridge draw on signal", cond := ["at least four hours notice given"], when := "May 20-Oct 31 7 p.m. to 7 a.m.", quote := "open on signal if at least four hours notice" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.459», "b", some 1⟩, rules := [{ kind := .duty, who := "drawtender", what := "open S27 bridge draw on signal", when := "Nov 1-Dec 22 7 a.m. to 3 p.m.", quote := "open on signal from 7 a.m. to 3 p.m." },
+        { kind := .duty, who := "drawtender", what := "open S27 bridge draw on signal", cond := ["at least four hours notice given"], when := "Nov 1-Dec 22 3 p.m. to 7 a.m.", quote := "open on signal if at least four hours notice is given" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.459», "c", some 2⟩, rules := [{ kind := .duty, who := "drawtender", what := "open S27 bridge draw on signal", cond := ["at least 24 hours notice given"], when := "Dec 23 through May 19", quote := "open on signal if at least 24 hours notice" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s117_460 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.460»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.460», "", none⟩, rules := [{ kind := .duty, who := "drawtender", what := "open S661 bridge draw on signal", cond := ["at least four hours advance notice"], quote := "open on signal if at least four hours advance" },
+        { kind := .exemption, who := "drawtender", what := "need not open S661 bridge draw", exc := ["holidays"], when := "Mon-Fri 7-8:30 a.m., 4:30-6 p.m.", quote := "need not be opened for the passage of vessels" }] }],
+    worded := [none] }
+
+noncomputable def c_s117_461 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.461»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.461», "", none⟩, rules := [{ kind := .duty, who := "drawtender", what := "open specified bridge draws on signal", cond := ["at least 24 hours notice given"], quote := "open on signal if at least 24 hours notice" }] }],
+    worded := [none] }
+
+noncomputable def c_s117_463 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.463»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.463», "a", some 0⟩, rules := [{ kind := .duty, who := "drawtender", what := "open US190 bridge draw on signal", cond := ["at least 48 hours notice given"], quote := "open on signal if at least 48 hours notice" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.463», "b", some 1⟩, rules := [{ kind := .duty, who := "drawtender", what := "open Tammany Trace bridge draw on signal", cond := ["at least 2 hours notice given"], quote := "open on signal if at least 2 hours notice" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s117_465 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.465»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.465», "a", some 0⟩, rules := [{ kind := .duty, who := "drawtender", what := "open specified bridge draws on signal", refs := [⟨UsLaw.Cfr.T33.«s117.465», "a/1", some 1⟩, ⟨UsLaw.Cfr.T33.«s117.465», "a/2", some 2⟩, ⟨UsLaw.Cfr.T33.«s117.465», "a/4", some 4⟩, ⟨UsLaw.Cfr.T33.«s117.465», "a/5", some 5⟩, ⟨UsLaw.Cfr.T33.«s117.465», "a/6", some 6⟩], quote := "shall open on signal; except that" },
+        { kind := .exemption, who := "drawtender", what := "need not open specified bridge draws", exc := ["Federal holidays"], when := "Aug 1-May 31 Mon-Fri 7-8:30 a.m., 2-4, 4:30-5:30 p.m.", refs := [⟨UsLaw.Cfr.T33.«s117.465», "a/1", some 1⟩, ⟨UsLaw.Cfr.T33.«s117.465», "a/2", some 2⟩, ⟨UsLaw.Cfr.T33.«s117.465», "a/4", some 4⟩, ⟨UsLaw.Cfr.T33.«s117.465», "a/5", some 5⟩, ⟨UsLaw.Cfr.T33.«s117.465», "a/6", some 6⟩], quote := "need not open for the passage of vessels Monday" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.465», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.465», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.465», "a/3", some 3⟩, rules := [{ kind := .duty, who := "drawtender", what := "open SR 308 Tarpon Bridge on signal", quote := "SR 308 (South Lafourche (Tarpon)) Bridge" },
+        { kind := .exemption, who := "drawtender", what := "need not open SR 308 Tarpon Bridge", exc := ["Federal holidays"], when := "Aug 1-May 31 Mon-Fri 6:45-8:30 a.m., 2-4, 4:30-5:30 p.m.", quote := "need not open for the passage of vessels from" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.465», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.465», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.465», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.465», "b", some 7⟩, rules := [{ kind := .duty, who := "drawtender", what := "open Valentine bridge draw on signal", quote := "shall open on signal; except that, from 6 p.m." },
+        { kind := .duty, who := "drawtender", what := "open Valentine bridge draw on signal", cond := ["at least four hours notice given"], when := "6 p.m. to 6 a.m.", quote := "open on signal if at least four hours advance" },
+        { kind := .duty, who := "drawtender", what := "open Valentine bridge draw on less notice", cond := ["emergency or temporary traffic surge"], amt := "less than 4 hours notice", quote := "open on less than four hours notice for an emergency" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.465», "c", some 8⟩, rules := [{ kind := .duty, who := "drawtender", what := "open specified bridge draws on signal", when := "10 a.m. to 6 p.m.", quote := "shall open on signal; except that, from 6 p.m." },
+        { kind := .duty, who := "drawtender", what := "open specified bridge draws on signal", cond := ["at least four hours notice given"], when := "6 p.m. to 10 a.m.", quote := "open on signal if at least four hours notice" },
+        { kind := .duty, who := "drawtender", what := "open specified bridge draws on less notice", cond := ["emergency or temporary traffic surge"], amt := "less than 4 hours notice", quote := "open on less than four hours notice for an emergency and" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.465», "d", some 9⟩, rules := [{ kind := .duty, who := "drawtender", what := "open LA 654 bridge draw on signal", cond := ["at least four hours notice given"], quote := "open on signal if at least four hours notice" },
+        { kind := .duty, who := "drawtender", what := "open LA 654 bridge draw on less notice", cond := ["emergency or temporary traffic surge"], amt := "less than 4 hours notice", quote := "open on less than four hours notice for an emergency and" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.465», "e", some 10⟩, rules := [{ kind := .duty, who := "drawtender", what := "open specified bridge draws on signal", cond := ["at least six hours notice given"], quote := "open on signal if at least six hours notice" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.465», "f", some 11⟩, rules := [{ kind := .duty, who := "drawtender", what := "open S649 bridge draw on signal", cond := ["at least forty-eight hours notice given"], quote := "open on signal if at least forty-eight hours notice" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.465», "g", some 12⟩, rules := [{ kind := .exemption, who := "drawtender", what := "need not open BNSF bridge and upstream draws", quote := "need not be opened for the passage of vessels" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s117_467 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.467»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.467», "a", some 0⟩, rules := [{ kind := .duty, who := "drawtender", what := "open S11 south draw on signal", cond := ["at least 48 hours notice given"], quote := "open on signal if at least 48 hours notice" },
+        { kind := .duty, who := "drawtender", what := "open S11 south draw within 12 hours", cond := ["emergency"], amt := "within 12 hours", quote := "open within 12 hours and shall be kept" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.467», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.467», "b/1", some 2⟩, rules := [{ kind := .duty, who := "bridge owner", what := "maintain draw in fully open-to-navigation position", exc := ["rail traffic passage or periodic maintenance"], quote := "maintained in the fully open-to-navigation position" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.467», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "drawtender", what := "remotely operate draw from Decatur Alabama", quote := "remotely operated by the drawtender at Norfolk Southern's" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.467», "b/3", some 4⟩, rules := [{ kind := .duty, who := "drawtender", what := "initiate bridge closing warning signal", when := "train approaches bridge", quote := "initiate the bridge closing warning signal" },
+        { kind := .duty, who := "drawtender", what := "broadcast radio calls at 5 and 2 minutes", amt := "5 minutes and 2 minutes prior", quote := "radio calls will be broadcast at five (5)" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.467», "b/4", some 5⟩, rules := [{ kind := .duty, who := "drawtender", what := "continuously monitor waterway traffic using closed-circuit cameras", quote := "continuously monitor waterway traffic in the area" },
+        { kind := .prohibition, who := "drawtender", what := "close draw", exc := ["channel clear and no vessels transiting"], quote := "draw will only be closed if the drawtender's" },
+        { kind := .prohibition, who := "drawtender", what := "close draw", cond := ["S11 bascule bridge is open to navigation"], quote := "draw will not be closed if the S11" },
+        { kind := .duty, who := "drawtender", what := "operate draw only on site", cond := ["2+ cameras inoperable or inclement weather"], quote := "only be operated by a drawtender located on site" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.467», "b/5", some 6⟩, rules := [{ kind := .effect, who := "automated system", what := "draw closing sequence automatically proceeds", cond := ["2-min warning ends and no vessels detected"], quote := "draw closing sequence will automatically proceed" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.467», "b/6", some 7⟩, rules := [{ kind := .duty, who := "automated system", what := "return draw to fully open-to-navigation position", when := "train passes bridge", quote := "returned to the fully open-to-navigation position" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.467», "b/7", some 8⟩, rules := [{ kind := .duty, who := "bridge operator", what := "return draw to fully open position", when := "after passage of each train", quote := "returned to its fully open-to-navigation position" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.467», "b/8", some 9⟩, rules := [{ kind := .permission, who := "mariner", what := "contact Norfolk Southern Railway to request opening", when := "span is closed to navigation", quote := "mariners may contact Norfolk Southern Railway" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.467», "b/9", some 10⟩, rules := [{ kind := .duty, who := "drawtender", what := "operate draw locally", cond := ["specified communication, equipment, weather, or USCG conditions met"], refs := [⟨UsLaw.Cfr.T33.«s117.467», "b/9/i", some 11⟩, ⟨UsLaw.Cfr.T33.«s117.467», "b/9/ii", some 12⟩, ⟨UsLaw.Cfr.T33.«s117.467», "b/9/iii", some 13⟩, ⟨UsLaw.Cfr.T33.«s117.467», "b/9/iv", some 14⟩, ⟨UsLaw.Cfr.T33.«s117.467», "b/9/v", some 15⟩], quote := "draw will be operated locally if" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.467», "b/9/i", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.467», "b/9/ii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.467», "b/9/iii", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.467», "b/9/iv", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.467», "b/9/v", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.467», "c", some 16⟩, rules := [{ kind := .duty, who := "drawtender", what := "open causeway draw on signal", cond := ["at least three hours notice given"], quote := "open on signal if at least three hours notice" },
+        { kind := .exemption, who := "drawtender", what := "need not open causeway draw", exc := ["Federal holidays", "distress or waiting vessel"], when := "Mon-Fri 5:30-9:30 a.m., 3-7 p.m.", quote := "need not be opened for the passage of vessels" },
+        { kind := .duty, who := "drawtender", what := "open causeway draw on signal", cond := ["vessel in distress or waiting immediately after closures"], quote := "open on signal for any vessel in distress" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s117_469 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.469»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.469», "", none⟩, rules := [{ kind := .duty, who := "drawtender", what := "open S433 Bridge draw on signal", quote := "shall open on signal" },
+        { kind := .duty, who := "drawtender", what := "open S433 Bridge draw on signal", cond := ["at least two hours notice given"], when := "7 p.m. to 7 a.m.", quote := "open on signal if at least two hours notice" }] }],
+    worded := [none] }
+
+noncomputable def c_s117_47 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.47»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.47», "a", some 0⟩, rules := [{ kind := .duty, who := "drawbridge owner", what := "provide clearance gauges across specified Atlantic and Gulf waters", exc := ["Mississippi River and its tributaries and outlets"], quote := "Clearance gauges are required for drawbridges" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.47», "b", some 1⟩, rules := [{ kind := .duty, who := "drawbridge owner", what := "design install and maintain clearance gauges under § 118.160", exc := ["provisions in part specify otherwise"], refs := [⟨UsLaw.Cfr.T33.«s118.160», "", none⟩], quote := "clearance gauges shall be designed, installed" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s117_475 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.475»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.475», "a", some 0⟩, rules := [{ kind := .duty, who := "drawtender", what := "open specified bridge draws on signal", quote := "shall open on signal; except that, from 9 p.m." },
+        { kind := .duty, who := "drawtender", what := "open specified bridge draws on signal", cond := ["at least 12 hours notice given"], when := "9 p.m. to 5 a.m.", quote := "open on signal if at least 12 hours notice" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.475», "b", some 1⟩, rules := [{ kind := .duty, who := "drawtender", what := "open specified bridge draws on signal", cond := ["at least four hours notice given"], quote := "open on signal if at least four hours notice" },
+        { kind := .duty, who := "drawtender", what := "open specified bridge draws on less notice", cond := ["emergency or temporary traffic surge"], amt := "less than 4 hours notice", quote := "open on less than four hours notice for an emergency" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s117_477 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.477»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.477», "", none⟩, rules := [{ kind := .duty, who := "drawtender", what := "open St. Mary Parish bridge draw on signal", when := "5 a.m. to 9 p.m.", quote := "open on signal from 5 a.m. to 9 p.m." },
+        { kind := .duty, who := "drawtender", what := "open St. Mary Parish bridge draw on signal", cond := ["at least three hours notice given"], when := "Oct 1-Jan 31 9 p.m. to 5 a.m.", quote := "open on signal if at least three hours notice" },
+        { kind := .duty, who := "drawtender", what := "open St. Mary Parish bridge draw on signal", cond := ["at least 12 hours notice given"], when := "Feb 1-Sep 30 9 p.m. to 5 a.m.", quote := "open on signal if at least 12 hours notice" }] }],
+    worded := [none] }
+
+noncomputable def c_s117_478 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.478»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.478», "a", some 0⟩, rules := [{ kind := .duty, who := "drawtender", what := "open LA 75 bridge draw on signal", quote := "shall open on signal" },
+        { kind := .exemption, who := "drawtender", what := "need not open LA 75 bridge draw", exc := ["holidays", "emergency aboard vessel"], when := "Aug 15-Jun 5 Mon-Fri 6-8 a.m., 3-4:30 p.m.", quote := "need not be opened from 6 a.m." },
+        { kind := .duty, who := "drawtender", what := "open LA 75 bridge draw at any time", cond := ["emergency aboard a vessel"], quote := "open on signal at any time for an emergency" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.478», "b", some 1⟩, rules := [{ kind := .duty, who := "drawtender", what := "open LA 77 bridge draw on signal", quote := "shall open on signal; except that" },
+        { kind := .exemption, who := "drawtender", what := "need not open LA 77 bridge draw", exc := ["Federal holidays", "emergency aboard vessel"], when := "Aug 15-Jun 5 Mon-Fri 6-8 a.m., 2:30-4:30 p.m.", quote := "need not be opened from 6 a.m. to 8 a.m. and from 2:30 p.m." },
+        { kind := .duty, who := "drawtender", what := "open LA 77 bridge draw at any time", cond := ["emergency aboard a vessel"], quote := "open on signal at any time for an emergency aboard" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.478», "c", some 2⟩, rules := [{ kind := .duty, who := "drawtender", what := "open S997 bridge draw on signal", quote := "shall open on signal; except that, from 10 p.m." },
+        { kind := .duty, who := "drawtender", what := "open S997 bridge draw on signal", cond := ["at least four hours notice given"], when := "10 p.m. to 6 a.m.", quote := "open on signal if at least four hours notice" },
+        { kind := .duty, who := "drawtender", what := "open S997 bridge draw on less notice", cond := ["emergency or temporary traffic surge"], amt := "less than 4 hours notice", quote := "open on less than four hours notice for an emergency" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s117_480 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.480»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.480», "", none⟩, rules := [{ kind := .duty, who := "drawtender", what := "open S82 bridge draw on signal", quote := "shall open on signal" },
+        { kind := .duty, who := "drawtender", what := "open S82 bridge draw on signal", cond := ["at least 4 hours notice given"], when := "6 p.m. to 6 a.m.", quote := "open on signal if at least 4 hours notice" },
+        { kind := .duty, who := "drawtender", what := "open S82 bridge draw on less notice", cond := ["emergency or temporary traffic surge"], amt := "less than 4 hours notice", quote := "open on less than 4 hours notice" }] }],
+    worded := [none] }
+
+noncomputable def c_s117_481 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.481»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.481», "", none⟩, rules := [{ kind := .duty, who := "drawtender", what := "open Stephensville Bridge draw on signal", cond := ["at least one hour advance notice given"], quote := "open on signal if at least one hour" },
+        { kind := .duty, who := "drawtender", what := "open Stephensville Bridge draw on less notice", cond := ["emergency or temporary traffic surge"], amt := "less than 1 hour notice", quote := "open on less than one hour notice" }] }],
+    worded := [none] }
+
+noncomputable def c_s117_484 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.484»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.484», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.484», "a", some 0⟩, rules := [{ kind := .effect, who := "automated bridge", what := "bridge is maintained in open position", quote := "normally be maintained in the open position" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.484», "b", some 1⟩, rules := [{ kind := .procedure, who := "automated bridge", what := "detect approaching train and broadcast warnings", amt := "6 minutes in advance", quote := "detect an approaching train and initiate bridge closing" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.484», "c", some 2⟩, rules := [{ kind := .duty, who := "yardmaster", what := "continuously monitor marine radio broadcasts", when := "warning period and bridge closure", quote := "yardmaster will continuously monitor marine radio broadcasts" },
+        { kind := .permission, who := "yardmaster", what := "communicate with waterway users via marine radio", cond := ["necessary"], quote := "communicate with waterway users via the marine" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.484», "d", some 3⟩, rules := [{ kind := .effect, who := "automated bridge", what := "bridge lowering sequence automatically proceeds", cond := ["no vessels detected and no interruptions performed"], when := "end of warning period", quote := "lowering sequence will automatically proceed" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.484», "e", some 4⟩, rules := [{ kind := .effect, who := "automated bridge", what := "bridge automatically opens upon passage of train", when := "upon passage of train", quote := "bridge will automatically open" },
+        { kind := .right, who := "authorized personnel", what := "manually operate bridge from trackside control locations", quote := "bridge will also be manually operable" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.484», "f", some 5⟩, rules := [{ kind := .power, who := "yardmaster", what := "stop bridge operation and return to open position", cond := ["vessel operator urgently requests opening"], quote := "stop the bridge operation, interrupt the lowering" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s117_486 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.486»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.486», "a", some 0⟩, rules := [{ kind := .duty, who := "drawtender", what := "open CSX bridge draw on signal", quote := "shall open on signal" },
+        { kind := .duty, who := "drawtender", what := "open CSX bridge draw on signal", cond := ["at least four hours notice given"], when := "9 p.m. to 5 a.m.", quote := "open on signal if at least four hours notice" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.486», "b", some 1⟩, rules := [{ kind := .duty, who := "drawtender", what := "open US 90 bridge draw on signal", quote := "shall open on signal; except that, from 7 p.m." },
+        { kind := .duty, who := "drawtender", what := "open US 90 bridge draw on signal", cond := ["at least four hours notice given"], when := "7 p.m. to 7 a.m.", quote := "open on signal if at least four hours notice is given" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s117_487 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.487»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.487», "", none⟩, rules := [{ kind := .duty, who := "drawtender", what := "open S70 bridge draw on signal", quote := "shall open on signal" },
+        { kind := .duty, who := "drawtender", what := "open S70 bridge draw on signal", cond := ["at least four hours notice given"], when := "10 p.m. to 6 a.m.", quote := "open on signal if at least four hours notice" },
+        { kind := .duty, who := "drawtender", what := "open S70 bridge draw on less notice", cond := ["emergency or temporary traffic surge"], amt := "less than 4 hours notice", quote := "open on less than four hours notice" }] }],
+    worded := [none] }
+
+noncomputable def c_s117_488 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.488»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.488», "a", some 0⟩, rules := [{ kind := .duty, who := "drawtender", what := "open S3066 bridge draw on signal", cond := ["at least four hours notice given"], quote := "open on signal if at least four hours notice" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.488», "b", some 1⟩, rules := [{ kind := .exemption, who := "drawtender", what := "need not open UP railroad and S1 bridge draws", quote := "need not be opened for the passage of vessels" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s117_489 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.489»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.489», "", none⟩, rules := [{ kind := .duty, who := "drawtender", what := "open S91 bridge draw on signal", cond := ["at least four hours notice given"], when := "5 a.m. to 9 p.m.", quote := "open on signal from 5 a.m. to 9 p.m." },
+        { kind := .duty, who := "drawtender", what := "open S91 bridge draw on signal", cond := ["at least 12 hours notice given"], when := "9 p.m. to 5 a.m.", quote := "open on signal if at least 12 hours notice" }] }],
+    worded := [none] }
+
+noncomputable def c_s117_49 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.49»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.49», "a", some 0⟩, rules := [{ kind := .procedure, who := "person filing complaint", what := "submit complaints of alleged violations to District Commander", quote := "Complaints of alleged violations under this" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.49», "b", some 1⟩, rules := [{ kind := .procedure, who := "Coast Guard", what := "assess and collect penalties under Subpart 1.07 of Part 1", quote := "Penalties for violations under this part" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s117_491 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.491»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.491», "a", some 0⟩, rules := [{ kind := .duty, who := "drawtender", what := "open UP Railroad bridge draw on signal", cond := ["at least eight hours notice given"], quote := "open on signal if at least eight hours notice" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.491», "b", some 1⟩, rules := [{ kind := .duty, who := "drawtender", what := "open US 165 bridge draw on signal", cond := ["at least eight hours notice given"], quote := "shall open on signal if at least eight hours" },
+        { kind := .exemption, who := "drawtender", what := "need not open US 165 bridge draw", exc := ["holidays"], when := "Mon-Fri 7-9 a.m., 4-6 p.m.", quote := "need not be opened Monday through Friday" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.491», "c", some 2⟩, rules := [{ kind := .exemption, who := "drawtender", what := "need not open draws above mile 105.8 through 234.4", quote := "need not open for passage of vessels" },
+        { kind := .duty, who := "bridge owner or controller", what := "restore draw to full operation", cond := ["notified by District Commander"], amt := "within three months", quote := "restore the draw to full operation within" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.491», "d", some 3⟩, rules := [{ kind := .duty, who := "drawtender", what := "remain on duty to open draw", cond := ["notified vessel fails to arrive on time"], amt := "up to two additional hours", quote := "remain on duty for up to two additional" },
+        { kind := .effect, who := "vessel operator", what := "new notice required", when := "after drawtender's two additional hours expire", quote := "new notice of the appropriate length of time" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s117_493 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.493»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.493», "", none⟩, rules := [{ kind := .duty, who := "drawtender", what := "open UP railroad bridge draw on signal", cond := ["at least 14 days' notice given"], quote := "open on signal if at least 14 days' notice" }] }],
+    worded := [none] }
+
+noncomputable def c_s117_494 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.494»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.494», "", none⟩, rules := [{ kind := .duty, who := "drawtender", what := "open S82 bridge draw on signal", quote := "shall open on signal" },
+        { kind := .duty, who := "drawtender", what := "open S82 bridge draw on signal", cond := ["at least four hours notice given"], when := "10 p.m. to 6 a.m.", quote := "open on signal if at least four hours notice" },
+        { kind := .duty, who := "drawtender", what := "open S82 bridge draw on less notice", cond := ["emergency or temporary traffic surge"], amt := "less than 4 hours notice", quote := "open on less than four hours notice" }] }],
+    worded := [none] }
+
+noncomputable def c_s117_497 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.497»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.497», "", none⟩, rules := [{ kind := .duty, who := "bridge owner", what := "remove span for passage of vessels", cond := ["at least six days notice given"], quote := "removed for the passage of vessels if at least" }] }],
+    worded := [none] }
+
+noncomputable def c_s117_5 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.5», "", none⟩, rules := [{ kind := .duty, who := "drawbridge owner", what := "open drawbridges promptly and fully upon request or signal", exc := ["otherwise authorized or required by this part"], quote := "drawbridges must open promptly and fully for" }] }],
+    worded := [none] }
+
+noncomputable def c_s117_500 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.500»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.500», "", none⟩, rules := [{ kind := .duty, who := "drawtender of SR 22 Bridge", what := "open draw on signal", when := "Monday through Friday from 6 p.m. to 5:59 a.m.", quote := "From 6 p.m. to 5:59 a.m. the draw will open on signal" },
+        { kind := .exemption, who := "drawtender of SR 22 Bridge", what := "need not open draw", when := "Monday through Friday from 6 a.m. to 7:59 a.m.", quote := "from 6 a.m. to 7:59 a.m. the draw need not open" },
+        { kind := .duty, who := "drawtender of SR 22 Bridge", what := "open draw on signal on the hour", when := "Monday through Friday from 8 a.m. to 4 p.m.", quote := "from 8 a.m. to 4 p.m. the draw will open on signal on the hour" },
+        { kind := .exemption, who := "drawtender of SR 22 Bridge", what := "need not open draw", when := "Monday through Friday from 4:01 p.m. to 6 p.m.", quote := "from 4:01 p.m. to 6 p.m. the draw need not open" },
+        { kind := .duty, who := "drawtender of SR 22 Bridge", what := "open draw on signal", when := "Saturday and Sunday from 6 p.m. to 6 a.m.", quote := "From 6 p.m. to 6 a.m. the draw will open on signal" },
+        { kind := .duty, who := "drawtender of SR 22 Bridge", what := "open draw on signal on the hour", when := "Saturday and Sunday from 6 a.m. to 6 p.m.", quote := "from 6 a.m. to 6 p.m. the draw will open on signal on the hour" }] }],
+    worded := [none] }
+
+noncomputable def c_s117_501 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.501»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.501», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.501», "a/1", some 1⟩, rules := [{ kind := .duty, who := "drawtender of St. Mary Parish bridge, mile 3.9", what := "open on signal", cond := ["at least four hours notice is given"], quote := "shall open on signal if at least four hours notice is given" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.501», "a/2", some 2⟩, rules := [{ kind := .duty, who := "drawtender of St. Mary Parish bridge, mile 11.8", what := "open on signal", cond := ["at least four hours notice is given"], quote := "shall open on signal if at least four hours notice is given" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.501», "a/3", some 3⟩, rules := [{ kind := .duty, who := "drawtender of S3069 bridge, mile 16.3", what := "open on signal", cond := ["at least four hours notice is given"], quote := "shall open on signal if at least four hours notice is given" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.501», "a/4", some 4⟩, rules := [{ kind := .duty, who := "drawtender of S322 bridge, mile 17.2", what := "open on signal", cond := ["at least four hours notice is given"], quote := "shall open on signal if at least four hours notice is given" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.501», "a/5", some 5⟩, rules := [{ kind := .duty, who := "drawtender of S323 bridge, mile 22.3", what := "open on signal", cond := ["at least four hours notice is given"], quote := "shall open on signal if at least four hours notice is given" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.501», "a/6", some 6⟩, rules := [{ kind := .duty, who := "drawtender of St. Mary Parish bridge, mile 27.0", what := "open on signal", cond := ["at least four hours notice is given"], quote := "shall open on signal if at least four hours notice is given" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.501», "a/7", some 7⟩, rules := [{ kind := .duty, who := "drawtender of S324 bridge, mile 32.5", what := "open on signal", cond := ["at least four hours notice is given"], quote := "shall open on signal if at least four hours notice is given" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.501», "a/8", some 8⟩, rules := [{ kind := .duty, who := "drawtender of S670 bridge, mile 37.0", what := "open on signal", cond := ["at least four hours notice is given"], quote := "shall open on signal if at least four hours notice is given" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.501», "a/9", some 9⟩, rules := [{ kind := .duty, who := "drawtender of St. Mary Parish bridge, mile 38.9", what := "open on signal", cond := ["at least four hours notice is given"], quote := "shall open on signal if at least four hours notice is given" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.501», "a/10", some 10⟩, rules := [{ kind := .duty, who := "drawtender of S671 bridge, mile 41.8", what := "open on signal", cond := ["at least four hours notice is given"], quote := "shall open on signal if at least four hours notice is given" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.501», "a/11", some 11⟩, rules := [{ kind := .duty, who := "drawtender of S3182 bridge, mile 43.5", what := "open on signal", cond := ["at least four hours notice is given"], quote := "shall open on signal if at least four hours notice is given" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.501», "a/12", some 12⟩, rules := [{ kind := .duty, who := "drawtender of LSU Agri bridge, mile 46.5", what := "open on signal", cond := ["at least four hours notice is given"], when := "7 a.m. to 5 p.m., Monday through Friday except holidays", quote := "notice required for opening from 7 a.m." }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.501», "a/13", some 13⟩, rules := [{ kind := .duty, who := "drawtender of S320 bridge, mile 48.7", what := "open on signal", cond := ["at least four hours notice is given"], quote := "shall open on signal if at least four hours notice is given" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.501», "a/14", some 14⟩, rules := [{ kind := .duty, who := "drawtender of S3195 bridge, mile 50.4", what := "open on signal", cond := ["at least four hours notice is given"], quote := "shall open on signal if at least four hours notice is given" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.501», "a/15", some 15⟩, rules := [{ kind := .duty, who := "drawtender of S87 Spur bridge, mile 52.5", what := "open on signal", cond := ["at least four hours notice is given"], quote := "shall open on signal if at least four hours notice is given" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.501», "a/16", some 16⟩, rules := [{ kind := .duty, who := "drawtender of S86 bridge, mile 53.0", what := "open on signal", cond := ["at least four hours notice is given"], quote := "shall open on signal if at least four hours notice is given" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.501», "a/17", some 17⟩, rules := [{ kind := .duty, who := "drawtender of S3156 bridge, mile 53.3", what := "open on signal", cond := ["at least four hours notice is given"], quote := "shall open on signal if at least four hours notice is given" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.501», "a/18", some 18⟩, rules := [{ kind := .duty, who := "drawtender of S44 bridge, mile 56.7", what := "open on signal", cond := ["at least four hours notice is given"], quote := "shall open on signal if at least four hours notice is given" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.501», "a/19", some 19⟩, rules := [{ kind := .duty, who := "drawtender of Iberia Parish bridge, mile 58.0", what := "open on signal", cond := ["at least four hours notice is given"], quote := "shall open on signal if at least four hours notice is given" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.501», "a/20", some 20⟩, rules := [{ kind := .duty, who := "drawtender of Iberia Parish bridge, mile 60.7", what := "open on signal", cond := ["at least four hours notice is given"], quote := "shall open on signal if at least four hours notice is given" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.501», "a/21", some 21⟩, rules := [{ kind := .duty, who := "drawtender of S344 bridge, mile 62.5", what := "open on signal", cond := ["at least four hours notice is given"], quote := "shall open on signal if at least four hours notice is given" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.501», "a/22", some 22⟩, rules := [{ kind := .duty, who := "drawtender of S86 bridge, mile 69.0", what := "open on signal", cond := ["at least four hours notice is given"], quote := "shall open on signal if at least four hours notice is given" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.501», "a/23", some 23⟩, rules := [{ kind := .duty, who := "drawtender of S92 bridge, mile 73.3", what := "open on signal", cond := ["at least four hours notice is given"], quote := "shall open on signal if at least four hours notice is given" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.501», "b", some 24⟩, rules := [{ kind := .duty, who := "drawtenders of S96 and S350 bridges", what := "open on signal", cond := ["at least 24 hours notice is given"], quote := "shall open on signal if at least 24 hours notice is given" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.501», "c", some 25⟩, rules := [{ kind := .duty, who := "drawtender of S31 bridge", what := "open on signal", cond := ["at least 48 hours notice is given"], quote := "shall open on signal if at least 48 hours notice is given" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s117.501», "d", some 26⟩, rules := [{ kind := .duty, who := "drawtenders of bridges listed in paragraph (a)", what := "open on less than four hours notice", cond := ["emergency occurs during advance notice period"], refs := [⟨UsLaw.Cfr.T33.«s117.501», "a", some 0⟩], quote := "shall open on less than four hours notice for an emergency" },
+        { kind := .duty, who := "drawtenders of bridges listed in paragraph (a)", what := "open on signal", cond := ["temporary surge in waterway traffic occurs"], refs := [⟨UsLaw.Cfr.T33.«s117.501», "a", some 0⟩], quote := "shall open on signal should a temporary surge" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26] }
+
+noncomputable def c_s117_503 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s117.503»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s117.503», "", none⟩, rules := [{ kind := .duty, who := "drawtender of S15 bridge", what := "open on signal", cond := ["at least 48 hours notice is given"], quote := "shall open on signal if at least 48 hours notice is given" }] }],
+    worded := [none] }
+
+noncomputable def all : List Coverage := [c_s117_239, c_s117_24, c_s117_241, c_s117_243, c_s117_245, c_s117_253, c_s117_255, c_s117_258, c_s117_261, c_s117_263, c_s117_268, c_s117_269, c_s117_271, c_s117_273, c_s117_279, c_s117_283, c_s117_285, c_s117_287, c_s117_289, c_s117_291, c_s117_293, c_s117_297, c_s117_299, c_s117_300, c_s117_301, c_s117_303, c_s117_304, c_s117_305, c_s117_307, c_s117_307T, c_s117_31, c_s117_311, c_s117_313, c_s117_315, c_s117_317, c_s117_319, c_s117_323, c_s117_324, c_s117_325, c_s117_329, c_s117_33, c_s117_331, c_s117_335, c_s117_337, c_s117_341, c_s117_35, c_s117_351, c_s117_359, c_s117_36, c_s117_361, c_s117_363, c_s117_371, c_s117_373, c_s117_381, c_s117_383, c_s117_385, c_s117_39, c_s117_391, c_s117_393, c_s117_397, c_s117_4, c_s117_40, c_s117_400, c_s117_401, c_s117_403, c_s117_407, c_s117_41, c_s117_411, c_s117_415, c_s117_417, c_s117_42, c_s117_422, c_s117_423, c_s117_424, c_s117_425, c_s117_429, c_s117_433, c_s117_434, c_s117_435, c_s117_436, c_s117_438, c_s117_439, c_s117_440, c_s117_441, c_s117_443, c_s117_444, c_s117_445, c_s117_449, c_s117_451, c_s117_453, c_s117_455, c_s117_457, c_s117_458, c_s117_459, c_s117_460, c_s117_461, c_s117_463, c_s117_465, c_s117_467, c_s117_469, c_s117_47, c_s117_475, c_s117_477, c_s117_478, c_s117_480, c_s117_481, c_s117_484, c_s117_486, c_s117_487, c_s117_488, c_s117_489, c_s117_49, c_s117_491, c_s117_493, c_s117_494, c_s117_497, c_s117_5, c_s117_500, c_s117_501, c_s117_503]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s100_169, c_s100_170, c_s100_1701, c_s100_20, c_s100_25, c_s100_30, c_s100_35, c_s100_40, c_s100_45, c_s100_501, c_s100_701, c_s100_702, c_s100_703, c_s100_704, c_s100_721, c_s100_724, c_s100_732, c_s100_801, c_s100_901, c_s100_902, c_s100_903, c_s100_908, c_s100_911, c_s100_922, c_s100_929, c_s101_100, c_s101_105, c_s101_110, c_s80_1102, c_s80_1104, c_s80_1106, c_s80_1108, c_s80_1110, c_s80_1112, c_s80_1114, c_s80_1116, c_s80_1118, c_s80_1120, c_s80_1122, c_s80_1124, c_s80_1126, c_s80_1130, c_s80_1132, c_s80_1134, c_s80_1136, c_s80_1138, c_s80_1140, c_s80_1142, c_s80_1144, c_s80_1146, c_s80_1148, c_s80_1150, c_s80_1152, c_s80_1305, c_s80_1310, c_s80_1315, c_s80_1320, c_s80_1325, c_s80_1330, c_s80_1335, c_s80_1340, c_s80_1345, c_s80_1350, c_s80_1355, c_s80_1360, c_s80_1365, c_s80_1370, c_s80_1375, c_s80_1380, c_s80_1385, c_s80_1390, c_s80_1395, c_s80_1410, c_s80_1420, c_s80_1430, c_s80_1440, c_s80_1450, c_s80_1460, c_s80_1470, c_s80_1480, c_s80_1490, c_s80_1495, c_s80_1705, c_s80_520, c_s80_525, c_s80_530, c_s80_703, c_s80_707, c_s80_710, c_s80_712, c_s80_715, c_s80_717, c_s80_720, c_s80_723, c_s80_727, c_s80_730].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s80_735, c_s80_738, c_s80_740, c_s80_745, c_s80_748, c_s80_750, c_s80_753, c_s80_755, c_s80_757, c_s80_760, c_s80_805, c_s80_810, c_s80_815, c_s80_825, c_s80_830, c_s80_835, c_s80_840, c_s80_845, c_s80_850, c_s81_1, c_s81_17, c_s81_18, c_s81_20, c_s81_3].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s117_239, c_s117_24, c_s117_241, c_s117_243, c_s117_245, c_s117_253, c_s117_255, c_s117_258, c_s117_261, c_s117_263, c_s117_268, c_s117_269, c_s117_271, c_s117_273, c_s117_279, c_s117_283, c_s117_285, c_s117_287, c_s117_289, c_s117_291, c_s117_293, c_s117_297, c_s117_299, c_s117_300, c_s117_301, c_s117_303, c_s117_304, c_s117_305, c_s117_307, c_s117_307T, c_s117_31, c_s117_311, c_s117_313, c_s117_315, c_s117_317, c_s117_319, c_s117_323, c_s117_324, c_s117_325, c_s117_329, c_s117_33, c_s117_331, c_s117_335, c_s117_337, c_s117_341, c_s117_35, c_s117_351, c_s117_359, c_s117_36, c_s117_361, c_s117_363, c_s117_371, c_s117_373, c_s117_381, c_s117_383, c_s117_385, c_s117_39, c_s117_391].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s117_393, c_s117_397, c_s117_4, c_s117_40, c_s117_400, c_s117_401, c_s117_403, c_s117_407, c_s117_41, c_s117_411, c_s117_415, c_s117_417, c_s117_42, c_s117_422, c_s117_423, c_s117_424, c_s117_425, c_s117_429, c_s117_433, c_s117_434, c_s117_435, c_s117_436, c_s117_438, c_s117_439, c_s117_440, c_s117_441, c_s117_443, c_s117_444, c_s117_445, c_s117_449, c_s117_451, c_s117_453, c_s117_455, c_s117_457, c_s117_458, c_s117_459, c_s117_460, c_s117_461, c_s117_463, c_s117_465, c_s117_467, c_s117_469, c_s117_47, c_s117_475, c_s117_477, c_s117_478, c_s117_480, c_s117_481, c_s117_484, c_s117_486, c_s117_487, c_s117_488, c_s117_489, c_s117_49, c_s117_491, c_s117_493, c_s117_494, c_s117_497, c_s117_5, c_s117_500, c_s117_501, c_s117_503].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T33.N19

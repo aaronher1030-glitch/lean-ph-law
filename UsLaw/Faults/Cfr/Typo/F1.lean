@@ -1,13 +1,11 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Cfr.T10.S0
-import UsLaw.Cfr.T10.S1
-import UsLaw.Cfr.T10.S10
-import UsLaw.Cfr.T10.S11
-import UsLaw.Cfr.T10.S17
-import UsLaw.Cfr.T10.S18
 import UsLaw.Cfr.T10.S2
 import UsLaw.Cfr.T10.S3
 import UsLaw.Cfr.T10.S4
+import UsLaw.Cfr.T10.S5
+import UsLaw.Cfr.T10.S6
+import UsLaw.Cfr.T10.S7
+import UsLaw.Cfr.T10.S8
 import UsLaw.Cfr.T10.S9
 
 namespace UsLaw.Faults.Cfr.Typo.F1
@@ -121,8 +119,8 @@ noncomputable def f_f29d03f46554 : Fault := { id := "f29d03f46554", kind := .typ
 noncomputable def f_3a12fa6fb68d : Fault := { id := "3a12fa6fb68d", kind := .typo, site := ⟨UsLaw.Cfr.T10.«s429.46», "a/2/ii", some 6⟩, words := "shall be greater than or equal to the higher of", evidence := .reading "shall be greater than or equal to the higher of" "Higher-favored efficiency measures use LCL/0.95 and must be less than or equal to the lower value, not greater than or equal to the higher.", note := "Higher-favored efficiency measures use LCL/0.95 and must be less than or equal to the lower value, not greater than or equal to the higher." }
 /-- /us/cfr/t10/s429.61/b/3: Missing preposition 'for' between 'certification report' and 'coolers'. -/
 noncomputable def f_dfa799127d6e : Fault := { id := "dfa799127d6e", kind := .typo, site := ⟨UsLaw.Cfr.T10.«s429.61», "b/3", some 13⟩, words := "certification report coolers or combination", evidence := .reading "certification report coolers or combination" "Missing preposition 'for' between 'certification report' and 'coolers'.", note := "Missing preposition 'for' between 'certification report' and 'coolers'." }
-/-- /us/cfr/t10/s429.63/ii/B: The word 'be' is duplicated in 'must be either be determined'. -/
-noncomputable def f_b982be9cc9a5 : Fault := { id := "b982be9cc9a5", kind := .typo, site := ⟨UsLaw.Cfr.T10.«s429.63», "ii/B", some 16⟩, words := "must be either be determined as", evidence := .reading "must be either be determined as" "The word 'be' is duplicated in 'must be either be determined'.", note := "The word 'be' is duplicated in 'must be either be determined'." }
+/-- /us/cfr/t10/s429.63/a/3/ii/B: The word 'be' is duplicated in 'must be either be determined'. -/
+noncomputable def f_b982be9cc9a5 : Fault := { id := "b982be9cc9a5", kind := .typo, site := ⟨UsLaw.Cfr.T10.«s429.63», "a/3/ii/B", some 17⟩, words := "must be either be determined as", evidence := .reading "must be either be determined as" "The word 'be' is duplicated in 'must be either be determined'.", note := "The word 'be' is duplicated in 'must be either be determined'." }
 /-- /us/cfr/t10/s429.64/a/3: Omits 'not' in 'but are subject to', contradicting paragraphs (a)(1)-(2) and altering scope. -/
 noncomputable def f_8d0f85924260 : Fault := { id := "8d0f85924260", kind := .typo, site := ⟨UsLaw.Cfr.T10.«s429.64», "a/3", some 3⟩, words := "but are subject to the energy", evidence := .reading "but are subject to the energy" "Omits 'not' in 'but are subject to', contradicting paragraphs (a)(1)-(2) and altering scope.", note := "Omits 'not' in 'but are subject to', contradicting paragraphs (a)(1)-(2) and altering scope." }
 /-- /us/cfr/t10/s429.68/a/2: 'Basic mode' is a typo for 'basic model', as used consistently in paragraphs (a)(3) through (a)(6). -/
@@ -202,11 +200,11 @@ noncomputable def f_62c72601b0a9 : Fault := { id := "62c72601b0a9", kind := .typ
 /-- /us/cfr/t10/s50.49/h: Paragraph (h) says 'Each license shall notify the Commission' instead of 'Each licensee'. -/
 noncomputable def f_6ebde4dc7bf0 : Fault := { id := "6ebde4dc7bf0", kind := .typo, site := ⟨UsLaw.Cfr.T10.«s50.49», "h", some 30⟩, words := "Each license shall notify the", evidence := .reading "Each license shall notify the" "Paragraph (h) says 'Each license shall notify the Commission' instead of 'Each licensee'.", note := "Paragraph (h) says 'Each license shall notify the Commission' instead of 'Each licensee'." }
 /-- /us/cfr/t10/s50.55a/b/2/xxv: Heading says "Section XV" instead of "Section XI", contradicting paragraph (b)(2) and the following provisions (A) and (B). -/
-noncomputable def f_8aa2e43194f7 : Fault := { id := "8aa2e43194f7", kind := .typo, site := ⟨UsLaw.Cfr.T10.«s50.55a», "b/2/xxv", some 298⟩, words := "Section XV Condition: Mitigation of", evidence := .reading "Section XV Condition: Mitigation of" "Heading says \"Section XV\" instead of \"Section XI\", contradicting paragraph (b)(2) and the following provisions (A) and (B).", note := "Heading says \"Section XV\" instead of \"Section XI\", contradicting paragraph (b)(2) and the following provisions (A) and (B)." }
+noncomputable def f_8aa2e43194f7 : Fault := { id := "8aa2e43194f7", kind := .typo, site := ⟨UsLaw.Cfr.T10.«s50.55a», "b/2/xxv", some 352⟩, words := "Section XV Condition: Mitigation of", evidence := .reading "Section XV Condition: Mitigation of" "Heading says \"Section XV\" instead of \"Section XI\", contradicting paragraph (b)(2) and the following provisions (A) and (B).", note := "Heading says \"Section XV\" instead of \"Section XI\", contradicting paragraph (b)(2) and the following provisions (A) and (B)." }
 /-- /us/cfr/t10/s50.61a/g: Paragraph (g) prints 'P [wt-&%]' with a stray ampersand, unlike the other elements which use '[wt-%]'. -/
 noncomputable def f_c43ff5b9b60a : Fault := { id := "c43ff5b9b60a", kind := .typo, site := ⟨UsLaw.Cfr.T10.«s50.61a», "g", some 61⟩, words := "P [wt-&%] = phosphorus content", evidence := .reading "P [wt-&%] = phosphorus content" "Paragraph (g) prints 'P [wt-&%]' with a stray ampersand, unlike the other elements which use '[wt-%]'.", note := "Paragraph (g) prints 'P [wt-&%]' with a stray ampersand, unlike the other elements which use '[wt-%]'." }
-/-- /us/cfr/t10/s50.63/c/iii: Missing preposition 'of' in 'paragraph (a) this section'. -/
-noncomputable def f_a4c461391b84 : Fault := { id := "a4c461391b84", kind := .typo, site := ⟨UsLaw.Cfr.T10.«s50.63», "c/iii", some 11⟩, words := "compliance with paragraph (a) this section", evidence := .reading "compliance with paragraph (a) this section" "Missing preposition 'of' in 'paragraph (a) this section'.", note := "Missing preposition 'of' in 'paragraph (a) this section'." }
+/-- /us/cfr/t10/s50.63/c/1/iii: Missing preposition 'of' in 'paragraph (a) this section'. -/
+noncomputable def f_a4c461391b84 : Fault := { id := "a4c461391b84", kind := .typo, site := ⟨UsLaw.Cfr.T10.«s50.63», "c/1/iii", some 12⟩, words := "compliance with paragraph (a) this section", evidence := .reading "compliance with paragraph (a) this section" "Missing preposition 'of' in 'paragraph (a) this section'.", note := "Missing preposition 'of' in 'paragraph (a) this section'." }
 /-- /us/cfr/t10/s50.64/b/3: Typo misspelling 'Commission' as 'Commisson'. -/
 noncomputable def f_8208f280ff22 : Fault := { id := "8208f280ff22", kind := .typo, site := ⟨UsLaw.Cfr.T10.«s50.64», "b/3", some 6⟩, words := "acceptable to the Commisson.", evidence := .reading "acceptable to the Commisson." "Typo misspelling 'Commission' as 'Commisson'.", note := "Typo misspelling 'Commission' as 'Commisson'." }
 /-- /us/cfr/t10/s50.64/c/2: Typo misspelling 'Commission' as 'Commisson'. -/

@@ -1,2031 +1,2232 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Cfr.T21.S25
-import UsLaw.Cfr.T21.S9
-import UsLaw.Cfr.T42.S10
-import UsLaw.Cfr.T42.S11
-import UsLaw.Cfr.T42.S12
 import UsLaw.Cfr.T42.S14
 import UsLaw.Cfr.T42.S17
-import UsLaw.Cfr.T42.S20
-import UsLaw.Cfr.T42.S21
-import UsLaw.Cfr.T42.S22
+import UsLaw.Cfr.T42.S18
+import UsLaw.Cfr.T42.S3
+import UsLaw.Cfr.T42.S4
+import UsLaw.Cfr.T42.S5
 import UsLaw.Cfr.T42.S6
+import UsLaw.Cfr.T42.S7
 import UsLaw.Cfr.T42.S8
-import UsLaw.Cfr.T42.S9
-import UsLaw.Usc.T42.S6
+import UsLaw.Cfr.T45.S7
+import UsLaw.Cfr.T8.S1
 
 namespace UsLaw.Rules.Cfr.T42.N57
 open UsLaw
 
-noncomputable def c_s408_65 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s408.65»,
+noncomputable def c_s418_113 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s418.113»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s408.65», "a", some 0⟩, rules := [{ kind := .prohibition, who := "CMS", what := "ask enrollee to pay premiums at enrollment", quote := "is not asked to pay premiums at" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s408.65», "b", some 1⟩, rules := [{ kind := .permission, who := "enrollee", what := "pay one to 12 months or one to four quarters", when := "at time of enrollment", quote := "he or she may pay from one" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "", none⟩, rules := [{ kind := .duty, who := "hospice", what := "establish and maintain emergency preparedness program complying with applicable laws", quote := "The hospice must comply with all" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "a", some 0⟩, rules := [{ kind := .duty, who := "hospice", what := "develop and maintain emergency preparedness plan reviewed and updated every 2 years", when := "at least every 2 years", quote := "The hospice must develop and maintain" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "a/1", some 1⟩, rules := [{ kind := .duty, who := "hospice", what := "base emergency plan on documented facility-based and community-based risk assessment", quote := "Be based on and include a" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "a/2", some 2⟩, rules := [{ kind := .duty, who := "hospice", what := "include strategies for addressing emergency events identified by risk assessment", quote := "Include strategies for addressing emergency events" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "a/3", some 3⟩, rules := [{ kind := .duty, who := "hospice", what := "address patient population, emergency service capabilities, and continuity of operations", quote := "Address patient population, including, but not" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "a/4", some 4⟩, rules := [{ kind := .duty, who := "hospice", what := "include process for cooperation and collaboration with emergency preparedness officials", quote := "Include a process for cooperation and" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "b", some 5⟩, rules := [{ kind := .duty, who := "hospice", what := "develop and implement emergency policies and procedures reviewed every 2 years", when := "at least every 2 years", refs := [⟨UsLaw.Cfr.T42.«s418.113», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s418.113», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s418.113», "c", some 23⟩], quote := "The hospice must develop and implement" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "b/1", some 6⟩, rules := [{ kind := .duty, who := "hospice", what := "follow up with staff and patients and report uncontacted persons", quote := "Procedures to follow up with on-duty" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "b/2", some 7⟩, rules := [{ kind := .duty, who := "hospice", what := "maintain procedures to inform officials of patients needing evacuation", quote := "Procedures to inform State and local" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "b/3", some 8⟩, rules := [{ kind := .duty, who := "hospice", what := "maintain medical documentation system preserving information and confidentiality", quote := "A system of medical documentation that" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "b/4", some 9⟩, rules := [{ kind := .duty, who := "hospice", what := "establish policies on employee use and emergency staffing surge integration", quote := "The use of hospice employees in" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "b/5", some 10⟩, rules := [{ kind := .duty, who := "hospice", what := "develop arrangements with other hospices and providers to receive patients", quote := "The development of arrangements with other" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "b/6", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "b/6/i", some 12⟩, rules := [{ kind := .duty, who := "hospice-operated inpatient care facility", what := "address means to shelter in place for patients and employees", scope := "hospice-operated inpatient care facilities only", quote := "A means to shelter in place" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "b/6/ii", some 13⟩, rules := [{ kind := .duty, who := "hospice-operated inpatient care facility", what := "address safe evacuation, care needs, transport, and communication", scope := "hospice-operated inpatient care facilities only", quote := "Safe evacuation from the hospice, which" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "b/6/iii", some 14⟩, rules := [{ kind := .duty, who := "hospice-operated inpatient care facility", what := "address provision of subsistence needs for employees and patients", scope := "hospice-operated inpatient care facilities only", refs := [⟨UsLaw.Cfr.T42.«s418.113», "b/6/iii/A", some 15⟩, ⟨UsLaw.Cfr.T42.«s418.113», "b/6/iii/B", some 16⟩, ⟨UsLaw.Cfr.T42.«s418.113», "b/6/iii/C", some 20⟩], quote := "The provision of subsistence needs for" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "b/6/iii/A", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "b/6/iii/B", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "b/6/iii/B/1", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "b/6/iii/B/2", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "b/6/iii/B/3", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "b/6/iii/C", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "b/6/iv", some 21⟩, rules := [{ kind := .duty, who := "hospice-operated inpatient care facility", what := "address hospice role under section 1135 waiver at alternate site", scope := "hospice-operated inpatient care facilities only", quote := "The role of the hospice under" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "b/6/v", some 22⟩, rules := [{ kind := .duty, who := "hospice-operated inpatient care facility", what := "track location of on-duty employees and sheltered patients during emergency", scope := "hospice-operated inpatient care facilities only", quote := "A system to track the location" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "c", some 23⟩, rules := [{ kind := .duty, who := "hospice", what := "develop and maintain emergency communication plan reviewed every 2 years", when := "at least every 2 years", refs := [⟨UsLaw.Cfr.T42.«s418.113», "c/1", some 24⟩, ⟨UsLaw.Cfr.T42.«s418.113», "c/2", some 29⟩, ⟨UsLaw.Cfr.T42.«s418.113», "c/3", some 32⟩, ⟨UsLaw.Cfr.T42.«s418.113», "c/4", some 35⟩, ⟨UsLaw.Cfr.T42.«s418.113», "c/5", some 36⟩, ⟨UsLaw.Cfr.T42.«s418.113», "c/6", some 37⟩, ⟨UsLaw.Cfr.T42.«s418.113», "c/7", some 38⟩], quote := "The hospice must develop and maintain" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "c/1", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "c/1/i", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "c/1/ii", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "c/1/iii", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "c/1/iv", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "c/2", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "c/2/i", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "c/2/ii", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "c/3", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "c/3/i", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "c/3/ii", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "c/4", some 35⟩, rules := [{ kind := .duty, who := "hospice", what := "include method for sharing patient information and medical records with providers", quote := "A method for sharing information and" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "c/5", some 36⟩, rules := [{ kind := .duty, who := "hospice", what := "include means to release patient information upon evacuation under HIPAA", refs := [⟨UsLaw.Cfr.T45.«s164.510», "b/1/ii", some 19⟩], quote := "A means, in the event of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "c/6", some 37⟩, rules := [{ kind := .duty, who := "hospice", what := "include means of providing patient condition and location information under HIPAA", refs := [⟨UsLaw.Cfr.T45.«s164.510», "b/4", some 25⟩], quote := "A means of providing information about" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "c/7", some 38⟩, rules := [{ kind := .duty, who := "hospice", what := "include means of reporting occupancy, needs, and assistance to authorities", quote := "A means of providing information about the hospice's inpatient" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "d", some 39⟩, rules := [{ kind := .duty, who := "hospice", what := "develop and maintain emergency training and testing program reviewed every 2 years", when := "at least every 2 years", refs := [⟨UsLaw.Cfr.T42.«s418.113», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s418.113», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s418.113», "b", some 5⟩, ⟨UsLaw.Cfr.T42.«s418.113», "c", some 23⟩], quote := "The hospice must develop and maintain an emergency preparedness training" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "d/1", some 40⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "d/1/i", some 41⟩, rules := [{ kind := .duty, who := "hospice", what := "provide initial emergency preparedness training to employees and arranged personnel", quote := "Initial training in emergency preparedness policies" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "d/1/ii", some 42⟩, rules := [{ kind := .duty, who := "hospice", what := "demonstrate staff knowledge of emergency procedures", quote := "Demonstrate staff knowledge of emergency procedures." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "d/1/iii", some 43⟩, rules := [{ kind := .duty, who := "hospice", what := "provide emergency preparedness training at least every 2 years", when := "at least every 2 years", quote := "Provide emergency preparedness training at least" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "d/1/iv", some 44⟩, rules := [{ kind := .duty, who := "hospice", what := "periodically review and rehearse emergency preparedness plan with employees", quote := "Periodically review and rehearse its emergency" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "d/1/v", some 45⟩, rules := [{ kind := .duty, who := "hospice", what := "maintain documentation of all emergency preparedness training", quote := "Maintain documentation of all emergency preparedness" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "d/1/vi", some 46⟩, rules := [{ kind := .duty, who := "hospice", what := "conduct training on significantly updated policies and procedures", cond := ["policies and procedures are significantly updated"], quote := "If the emergency preparedness policies and" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "d/2", some 47⟩, rules := [{ kind := .duty, who := "hospice providing care in patient's home", what := "conduct exercises testing emergency plan at least annually", when := "at least annually", scope := "hospices providing care in patient's home", refs := [⟨UsLaw.Cfr.T42.«s418.113», "d/2/i", some 48⟩, ⟨UsLaw.Cfr.T42.«s418.113», "d/2/ii", some 51⟩], quote := "The hospice must conduct exercises to" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "d/2/i", some 48⟩, rules := [{ kind := .duty, who := "hospice providing care in patient's home", what := "participate in community-based full-scale exercise every 2 years", exc := ["d/2/i/A", "d/2/i/B"], when := "every 2 years", scope := "hospices providing care in patient's home", quote := "Participate in a full-scale exercise that" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "d/2/i/A", some 49⟩, rules := [{ kind := .permission, who := "hospice providing care in patient's home", what := "conduct individual facility-based functional exercise every 2 years", cond := ["community-based exercise is not accessible"], scope := "hospices providing care in patient's home", quote := "conduct an individual facility-based functional" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "d/2/i/B", some 50⟩, rules := [{ kind := .exemption, who := "hospice providing care in patient's home", what := "exempt from next full-scale or functional exercise", cond := ["hospice experiences emergency requiring plan activation"], scope := "hospices providing care in patient's home", quote := "is exempt from engaging in its" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "d/2/ii", some 51⟩, rules := [{ kind := .duty, who := "hospice providing care in patient's home", what := "conduct additional exercise every 2 years opposite full-scale exercise", when := "every 2 years", scope := "hospices providing care in patient's home", refs := [⟨UsLaw.Cfr.T42.«s418.113», "d/2/i", some 48⟩, ⟨UsLaw.Cfr.T42.«s418.113», "d/2/ii/A", some 52⟩, ⟨UsLaw.Cfr.T42.«s418.113», "d/2/ii/B", some 53⟩, ⟨UsLaw.Cfr.T42.«s418.113», "d/2/ii/C", some 54⟩], quote := "Conduct an additional exercise every 2" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "d/2/ii/A", some 52⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "d/2/ii/B", some 53⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "d/2/ii/C", some 54⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "d/3", some 55⟩, rules := [{ kind := .duty, who := "hospice providing inpatient care directly", what := "conduct exercises to test emergency plan twice per year", when := "twice per year", scope := "hospices providing inpatient care directly", refs := [⟨UsLaw.Cfr.T42.«s418.113», "d/3/i", some 56⟩, ⟨UsLaw.Cfr.T42.«s418.113», "d/3/ii", some 59⟩, ⟨UsLaw.Cfr.T42.«s418.113», "d/3/iii", some 63⟩], quote := "The hospice must conduct exercises to test the emergency plan twice" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "d/3/i", some 56⟩, rules := [{ kind := .duty, who := "hospice providing inpatient care directly", what := "participate in annual full-scale community-based exercise", exc := ["d/3/i/A", "d/3/i/B"], when := "annually", scope := "hospices providing inpatient care directly", quote := "Participate in an annual full-scale exercise" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "d/3/i/A", some 57⟩, rules := [{ kind := .permission, who := "hospice providing inpatient care directly", what := "conduct annual individual facility-based functional exercise", cond := ["community-based exercise is not accessible"], when := "annually", scope := "hospices providing inpatient care directly", quote := "conduct an annual individual facility-based" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "d/3/i/B", some 58⟩, rules := [{ kind := .exemption, who := "hospice providing inpatient care directly", what := "exempt from next full-scale or facility-based functional exercise", cond := ["hospice experiences emergency requiring plan activation"], scope := "hospices providing inpatient care directly", quote := "the hospice is exempt from engaging" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "d/3/ii", some 59⟩, rules := [{ kind := .duty, who := "hospice providing inpatient care directly", what := "conduct an additional annual exercise", when := "annually", scope := "hospices providing inpatient care directly", refs := [⟨UsLaw.Cfr.T42.«s418.113», "d/3/ii/A", some 60⟩, ⟨UsLaw.Cfr.T42.«s418.113», "d/3/ii/B", some 61⟩, ⟨UsLaw.Cfr.T42.«s418.113», "d/3/ii/C", some 62⟩], quote := "Conduct an additional annual exercise that" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "d/3/ii/A", some 60⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "d/3/ii/B", some 61⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "d/3/ii/C", some 62⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "d/3/iii", some 63⟩, rules := [{ kind := .duty, who := "hospice providing inpatient care directly", what := "analyze response, document exercises, and revise plan as needed", scope := "hospices providing inpatient care directly", quote := "Analyze the hospice's response to and" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "e", some 64⟩, rules := [{ kind := .permission, who := "hospice part of healthcare system", what := "choose to participate in system's coordinated emergency preparedness program", quote := "the hospice may choose to participate" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "e/1", some 65⟩, rules := [{ kind := .duty, who := "unified and integrated emergency preparedness program", what := "demonstrate active participation by each separately certified facility", quote := "Demonstrate that each separately certified facility" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "e/2", some 66⟩, rules := [{ kind := .duty, who := "unified and integrated emergency preparedness program", what := "account for each facility's unique circumstances, populations, and services", quote := "Be developed and maintained in a" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "e/3", some 67⟩, rules := [{ kind := .duty, who := "unified and integrated emergency preparedness program", what := "demonstrate each facility can actively use and complies with program", quote := "Demonstrate that each separately certified facility is capable" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "e/4", some 68⟩, rules := [{ kind := .duty, who := "unified and integrated emergency preparedness program", what := "include unified emergency plan meeting paragraphs (a)(2)-(4) and risk assessments", refs := [⟨UsLaw.Cfr.T42.«s418.113», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s418.113», "a/3", some 3⟩, ⟨UsLaw.Cfr.T42.«s418.113», "a/4", some 4⟩, ⟨UsLaw.Cfr.T42.«s418.113», "e/4/i", some 69⟩, ⟨UsLaw.Cfr.T42.«s418.113», "e/4/ii", some 70⟩], quote := "Include a unified and integrated emergency" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "e/4/i", some 69⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "e/4/ii", some 70⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.113», "e/5", some 71⟩, rules := [{ kind := .duty, who := "unified and integrated emergency preparedness program", what := "include integrated policies, communication plan, and training and testing programs", refs := [⟨UsLaw.Cfr.T42.«s418.113», "b", some 5⟩, ⟨UsLaw.Cfr.T42.«s418.113», "c", some 23⟩, ⟨UsLaw.Cfr.T42.«s418.113», "d", some 39⟩], quote := "Include integrated policies and procedures that" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71] }
 
-noncomputable def c_s408_68 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s408.68»,
+noncomputable def c_s418_114 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s418.114»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s408.68», "a", some 0⟩, rules := [{ kind := .effect, who := "premium", what := "considered paid if check paid on first or second presentation", quote := "The premium is considered paid if the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s408.68», "b/1", some 2⟩, rules := [{ kind := .effect, who := "premium", what := "considered paid within grace period if delivered or mailed timely", quote := "A premium is considered paid within the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s408.68», "b/2", some 3⟩, rules := [{ kind := .effect, who := "premium payment", what := "considered mailed 7 days before receipt by CMS", quote := "A premium payment is considered to have" }] }],
-    worded := [some 0, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "a", some 0⟩, rules := [{ kind := .duty, who := "professionals furnishing hospice services", what := "be legally authorized and act within scope", exc := ["/us/cfr/t42/s418.114/c"], quote := "must be legally authorized" },
+        { kind := .duty, who := "hospice professionals", what := "keep all personnel qualifications current at all times", quote := "must be kept current at all" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b", some 1⟩, rules := [{ kind := .duty, who := "hospice personnel", what := "satisfy the specified personnel qualifications", quote := "The following qualifications must be met" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/1", some 2⟩, rules := [{ kind := .duty, who := "physicians", what := "meet defined qualifications and conditions", refs := [⟨UsLaw.Cfr.T42.«s410.20», "", none⟩], quote := "must meet the qualifications and conditions" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/2", some 3⟩, rules := [{ kind := .duty, who := "hospice aides", what := "meet required qualifications", refs := [⟨UsLaw.Cfr.T42.«s418.76», "", none⟩], quote := "must meet the qualifications required" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/3", some 4⟩, rules := [{ kind := .definition, who := "social worker", what := "person meeting education, experience, or employment requirements", refs := [⟨UsLaw.Cfr.T42.«s418.114», "b/3/i/A", some 6⟩, ⟨UsLaw.Cfr.T42.«s418.114», "b/3/i/B", some 7⟩, ⟨UsLaw.Cfr.T42.«s418.114», "b/3/ii", some 8⟩, ⟨UsLaw.Cfr.T42.«s418.114», "b/3/iii", some 9⟩], quote := "A person who" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/3/i/A", some 6⟩, rules := [{ kind := .definition, who := "social worker", what := "person holding MSW from CSWE-accredited school", quote := "Has a Master of Social Work" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/3/i/B", some 7⟩, rules := [{ kind := .definition, who := "social worker", what := "person with specified degree and MSW supervision", refs := [⟨UsLaw.Cfr.T42.«s418.114», "b/3/i/A", some 6⟩], quote := "Has a baccalaureate degree in social" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/3/ii", some 8⟩, rules := [{ kind := .definition, who := "social worker", what := "person with one year healthcare social work experience", quote := "Has 1 year of social work" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/3/iii", some 9⟩, rules := [{ kind := .definition, who := "social worker", what := "person with CSWE-accredited baccalaureate employed before Dec 2 2008", when := "before December 2, 2008", quote := "Has a baccalaureate degree from a" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/4", some 10⟩, rules := [{ kind := .definition, who := "speech language pathologist", what := "person meeting CCC-SLP requirements or accumulating experience", refs := [⟨UsLaw.Cfr.T42.«s418.114», "b/4/i", some 11⟩, ⟨UsLaw.Cfr.T42.«s418.114», "b/4/ii", some 12⟩], quote := "A person who meets either" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/4/i", some 11⟩, rules := [{ kind := .definition, who := "speech language pathologist", what := "person meeting ASHA Certificate of Clinical Competence requirements", quote := "The education and experience requirements for" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/4/ii", some 12⟩, rules := [{ kind := .definition, who := "speech language pathologist", what := "person meeting certification educational requirements accumulating supervised experience", quote := "The educational requirements for certification and" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/5", some 13⟩, rules := [{ kind := .definition, who := "occupational therapist", what := "person meeting licensing, education, examination, or experience requirements", refs := [⟨UsLaw.Cfr.T42.«s418.114», "b/5/i/A", some 15⟩, ⟨UsLaw.Cfr.T42.«s418.114», "b/5/ii", some 18⟩, ⟨UsLaw.Cfr.T42.«s418.114», "b/5/iii", some 23⟩, ⟨UsLaw.Cfr.T42.«s418.114», "b/5/iv", some 26⟩, ⟨UsLaw.Cfr.T42.«s418.114», "b/5/v", some 29⟩], quote := "A person who" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/5/i/A", some 15⟩, rules := [{ kind := .definition, who := "occupational therapist", what := "person licensed or regulated by State unless inapplicable", quote := "Is licensed or otherwise regulated, if" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/5/i/B", some 16⟩, rules := [{ kind := .definition, who := "occupational therapist", what := "graduate of ACOTE or successor accredited education program", quote := "Graduated after successful completion of an" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/5/i/C", some 17⟩, rules := [{ kind := .definition, who := "occupational therapist", what := "person eligible for or passing NBCOT certification exam", quote := "Is eligible to take, or has" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/5/ii", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/5/ii/A", some 19⟩, rules := [{ kind := .definition, who := "occupational therapist", what := "person licensed or regulated by State in which practicing", when := "on or before December 31, 2009", quote := "Is licensed or otherwise regulated, if" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/5/ii/B", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/5/ii/B/1", some 21⟩, rules := [{ kind := .definition, who := "occupational therapist", what := "graduate of ACOTE or successor accredited education program", cond := ["licensure or other regulation does not apply"], when := "on or before December 31, 2009", quote := "Graduated after successful completion of an" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/5/ii/B/2", some 22⟩, rules := [{ kind := .definition, who := "occupational therapist", what := "person eligible for or passing NBCOT certification exam", cond := ["licensure or other regulation does not apply"], when := "on or before December 31, 2009", quote := "Is eligible to take, or has" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/5/iii", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/5/iii/A", some 24⟩, rules := [{ kind := .definition, who := "occupational therapist", what := "graduate of CAHEA and AOTA jointly accredited program", when := "on or before January 1, 2008", quote := "Graduated after successful completion of an" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/5/iii/B", some 25⟩, rules := [{ kind := .definition, who := "occupational therapist", what := "person eligible for AOTA or NBCOT National Registration Examination", when := "on or before January 1, 2008", quote := "Is eligible for the National Registration" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/5/iv", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/5/iv/A", some 27⟩, rules := [{ kind := .definition, who := "occupational therapist", what := "person with two years appropriate experience as OT", when := "on or before December 31, 1977", quote := "Had 2 years of appropriate experience" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/5/iv/B", some 28⟩, rules := [{ kind := .definition, who := "occupational therapist", what := "person passing US Public Health Service OT proficiency exam", when := "on or before December 31, 1977", quote := "Had achieved a satisfactory grade on" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/5/v", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/5/v/A", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/5/v/A/1", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/5/v/A/1/i", some 32⟩, rules := [{ kind := .definition, who := "occupational therapist", what := "foreign graduate of ACOTE accredited equivalent program", cond := ["educated outside the United States"], quote := "The Accreditation Council for Occupational Therapy" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/5/v/A/1/ii", some 33⟩, rules := [{ kind := .definition, who := "occupational therapist", what := "foreign graduate of ACOTE successor accredited equivalent program", cond := ["educated outside the United States"], quote := "Successor organizations of ACOTE." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/5/v/A/1/iii", some 34⟩, rules := [{ kind := .definition, who := "occupational therapist", what := "foreign graduate of WFOT accredited equivalent program", cond := ["educated outside the United States"], quote := "The World Federation of Occupational Therapists." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/5/v/A/1/iv", some 35⟩, rules := [{ kind := .definition, who := "occupational therapist", what := "foreign graduate of AOTA-approved body accredited equivalent program", cond := ["educated outside the United States"], quote := "A credentialing body approved by the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/5/v/A/1/v", some 36⟩, rules := [{ kind := .definition, who := "occupational therapist", what := "person successfully completing NBCOT entry level certification exam", cond := ["educated outside the United States"], quote := "Successfully completed the entry level certification" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/5/v/A/2", some 37⟩, rules := [{ kind := .definition, who := "occupational therapist", what := "foreign-educated person licensed or regulated by State of practice", cond := ["educated outside the United States"], when := "on or before December 31, 2009", quote := "On or before December 31, 2009," }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/6", some 38⟩, rules := [{ kind := .definition, who := "occupational therapy assistant", what := "person meeting licensing, education, examination, or experience requirements", refs := [⟨UsLaw.Cfr.T42.«s418.114», "b/6/i", some 39⟩, ⟨UsLaw.Cfr.T42.«s418.114», "b/6/ii", some 43⟩, ⟨UsLaw.Cfr.T42.«s418.114», "b/6/iii", some 48⟩, ⟨UsLaw.Cfr.T42.«s418.114», "b/6/iv", some 51⟩, ⟨UsLaw.Cfr.T42.«s418.114», "b/6/v", some 54⟩], quote := "A person who" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/6/i", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/6/i/A", some 40⟩, rules := [{ kind := .definition, who := "occupational therapy assistant", what := "person licensed or regulated by State unless licensure applies", quote := "Is licensed or otherwise regulated, if" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/6/i/B", some 41⟩, rules := [{ kind := .definition, who := "occupational therapy assistant", what := "graduate of ACOTE or successor accredited OTA program", quote := "Graduated after successful completion of an" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/6/i/C", some 42⟩, rules := [{ kind := .definition, who := "occupational therapy assistant", what := "person eligible for or passing NBCOT entry-level exam", quote := "Is eligible to take or successfully" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/6/ii", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/6/ii/A", some 44⟩, rules := [{ kind := .definition, who := "occupational therapy assistant", what := "person licensed, regulated, or meeting State-defined qualifications", when := "on or before December 31, 2009", quote := "Is licensed or otherwise regulated as" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/6/ii/B", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/6/ii/B/1", some 46⟩, rules := [{ kind := .definition, who := "occupational therapy assistant", what := "person completing AOTA-approved credentialing organization certification requirements", when := "on or before December 31, 2009", quote := "Completed certification requirements to practice as" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/6/ii/B/2", some 47⟩, rules := [{ kind := .definition, who := "occupational therapy assistant", what := "person meeting requirements of paragraph (b)(6)(i) of this section", when := "after January 1, 2010", refs := [⟨UsLaw.Cfr.T42.«s418.114», "b/6/i", some 39⟩], quote := "After January 1, 2010, meets" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/6/iii", some 48⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/6/iii/A", some 49⟩, rules := [{ kind := .definition, who := "occupational therapy assistant", what := "person completing AOTA-approved credentialing organization certification requirements", when := "after Dec 31 1977 and on/before Dec 31 2007", quote := "Completed certification requirements to practice as" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/6/iii/B", some 50⟩, rules := [{ kind := .definition, who := "occupational therapy assistant", what := "person completing State practice requirements for OTA", when := "after Dec 31 1977 and on/before Dec 31 2007", quote := "Completed the requirements to practice as" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/6/iv", some 51⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/6/iv/A", some 52⟩, rules := [{ kind := .definition, who := "occupational therapy assistant", what := "person with two years appropriate experience as OTA", when := "on or before December 31, 1977", quote := "Had 2 years of appropriate experience" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/6/iv/B", some 53⟩, rules := [{ kind := .definition, who := "occupational therapy assistant", what := "person passing US Public Health Service OTA proficiency exam", when := "on or before December 31, 1977", quote := "Had achieved a satisfactory grade on" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/6/v", some 54⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/6/v/A", some 55⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/6/v/A/1", some 56⟩, rules := [{ kind := .definition, who := "occupational therapy assistant", what := "foreign-educated graduate of ACOTE accredited equivalent program", cond := ["educated outside United States"], when := "on or after January 1, 2008", quote := "The Accreditation Council for Occupational Therapy" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/6/v/A/2", some 57⟩, rules := [{ kind := .definition, who := "occupational therapy assistant", what := "foreign-educated graduate of ACOTE successor accredited equivalent program", cond := ["educated outside United States"], when := "on or after January 1, 2008", quote := "Its successor organizations." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/6/v/A/3", some 58⟩, rules := [{ kind := .definition, who := "occupational therapy assistant", what := "foreign-educated graduate of WFOT accredited equivalent program", cond := ["educated outside United States"], when := "on or after January 1, 2008", quote := "The World Federation of Occupational Therapists." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/6/v/A/4", some 59⟩, rules := [{ kind := .definition, who := "occupational therapy assistant", what := "foreign-educated graduate of AOTA-approved body accredited equivalent program", cond := ["educated outside United States"], when := "on or after January 1, 2008", quote := "By a credentialing body approved by" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/6/v/A/5", some 60⟩, rules := [{ kind := .definition, who := "occupational therapy assistant", what := "foreign-educated person passing NBCOT entry level exam", cond := ["educated outside United States"], when := "on or after January 1, 2008", quote := "Successfully completed the entry level certification" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/7", some 61⟩, rules := [{ kind := .definition, who := "physical therapist", what := "person licensed if applicable meeting education, exam, or experience", refs := [⟨UsLaw.Cfr.T42.«s418.114», "b/7/i", some 62⟩, ⟨UsLaw.Cfr.T42.«s418.114», "b/7/ii", some 67⟩, ⟨UsLaw.Cfr.T42.«s418.114», "b/7/iii", some 72⟩, ⟨UsLaw.Cfr.T42.«s418.114», "b/7/iv", some 77⟩, ⟨UsLaw.Cfr.T42.«s418.114», "b/7/v", some 80⟩, ⟨UsLaw.Cfr.T42.«s418.114», "b/7/vi", some 84⟩, ⟨UsLaw.Cfr.T42.«s418.114», "b/7/vii", some 85⟩], quote := "A person who is licensed" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/7/i", some 62⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/7/i/A", some 63⟩, rules := [{ kind := .definition, who := "physical therapist", what := "graduate of CAPTE approved PT education program", quote := "The Commission on Accreditation in Physical" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/7/i/B", some 64⟩, rules := [{ kind := .definition, who := "physical therapist", what := "graduate of CAPTE successor approved PT education program", quote := "Successor organizations of CAPTE." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/7/i/C", some 65⟩, rules := [{ kind := .definition, who := "physical therapist", what := "graduate of approved equivalent non-US PT program", refs := [⟨UsLaw.Cfr.T8.«s212.15», "e", some 21⟩], quote := "An education program outside the United" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/7/i/D", some 66⟩, rules := [{ kind := .definition, who := "physical therapist", what := "person passing State-approved examination for physical therapists", quote := "Passed an examination for physical therapists" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/7/ii", some 67⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/7/ii/A", some 68⟩, rules := [{ kind := .definition, who := "physical therapist", what := "graduate of CAPTE approved physical therapy curriculum", when := "on or before December 31, 2009", quote := "Graduated after successful completion of a" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/7/ii/B", some 69⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/7/ii/B/1", some 70⟩, rules := [{ kind := .definition, who := "physical therapist", what := "graduate of approved equivalent PT education program", when := "on or before December 31, 2009", refs := [⟨UsLaw.Cfr.T8.«s212.15», "e", some 21⟩], quote := "Graduated after successful completion of an" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/7/ii/B/2", some 71⟩, rules := [{ kind := .definition, who := "physical therapist", what := "person passing State-approved examination for physical therapists", when := "on or before December 31, 2009", quote := "Passed an examination for physical therapists" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/7/iii", some 72⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/7/iii/A", some 73⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/7/iii/A/1", some 74⟩, rules := [{ kind := .definition, who := "physical therapist", what := "graduate of APTA approved physical therapy curriculum", when := "before January 1, 2008", quote := "The American Physical Therapy Association." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/7/iii/A/2", some 75⟩, rules := [{ kind := .definition, who := "physical therapist", what := "graduate of AMA CAHEA approved PT curriculum", when := "before January 1, 2008", quote := "The Committee on Allied Health Education" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/7/iii/A/3", some 76⟩, rules := [{ kind := .definition, who := "physical therapist", what := "graduate of AMA CME and APTA approved curriculum", when := "before January 1, 2008", quote := "The Council on Medical Education of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/7/iv", some 77⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/7/iv/A", some 78⟩, rules := [{ kind := .definition, who := "physical therapist", what := "person with two years appropriate experience as PT", when := "on or before December 31, 1977", quote := "Has 2 years of appropriate experience" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/7/iv/B", some 79⟩, rules := [{ kind := .definition, who := "physical therapist", what := "person passing US Public Health Service PT proficiency exam", when := "on or before December 31, 1977", quote := "Has achieved a satisfactory grade on" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/7/v", some 80⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/7/v/A", some 81⟩, rules := [{ kind := .definition, who := "physical therapist", what := "person admitted to APTA membership", when := "before January 1, 1966", quote := "Was admitted to membership by the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/7/v/B", some 82⟩, rules := [{ kind := .definition, who := "physical therapist", what := "person admitted to registration by ARPT", when := "before January 1, 1966", quote := "Was admitted to registration by the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/7/v/C", some 83⟩, rules := [{ kind := .definition, who := "physical therapist", what := "graduate of State education department approved 4-year PT curriculum", when := "before January 1, 1966", quote := "Graduated from a physical therapy curriculum" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/7/vi", some 84⟩, rules := [{ kind := .definition, who := "physical therapist", what := "person licensed/registered before 1966 with 15 years experience before 1970", when := "before January 1, 1970", quote := "Before January 1, 1966 was" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/7/vii", some 85⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/7/vii/A", some 86⟩, rules := [{ kind := .definition, who := "physical therapist", what := "foreign graduate since 1928 from WCPT member country curriculum", cond := ["trained outside US before Jan 1 2008"], when := "since 1928", quote := "Was graduated since 1928 from" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/7/vii/B", some 87⟩, rules := [{ kind := .definition, who := "physical therapist", what := "person meeting WCPT member organization membership requirements", cond := ["trained outside US before Jan 1 2008"], quote := "Meets the requirements for membership in" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/8", some 88⟩, rules := [{ kind := .definition, who := "physical therapist assistant", what := "person licensed if applicable meeting education, exam, or experience", refs := [⟨UsLaw.Cfr.T42.«s418.114», "b/8/i", some 89⟩, ⟨UsLaw.Cfr.T42.«s418.114», "b/8/ii", some 90⟩], quote := "A person who is licensed, registered" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/8/i", some 89⟩, rules := [{ kind := .definition, who := "physical therapist assistant", what := "graduate of CAPTE-approved or substantially equivalent curriculum", refs := [⟨UsLaw.Cfr.T8.«s212.15», "e", some 21⟩], quote := "Graduated from a physical therapist assistant" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/8/ii", some 90⟩, rules := [{ kind := .definition, who := "physical therapist assistant", what := "person passing national examination for physical therapist assistants", quote := "Passed a national examination for physical" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/8/ii/A", some 91⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/8/ii/A/1", some 92⟩, rules := [{ kind := .definition, who := "physical therapist assistant", what := "person licensed or otherwise regulated in State of practice", when := "on or before December 31, 2009", quote := "Is licensed, or otherwise regulated in" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/8/ii/A/2", some 93⟩, rules := [{ kind := .definition, who := "physical therapist assistant", what := "graduate of APTA-approved program meeting paragraph (b)(8) requirements", when := "graduated before December 31, 2009", refs := [⟨UsLaw.Cfr.T42.«s418.114», "b/8", some 88⟩], quote := "In States where licensure or other" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/8/ii/A/3", some 94⟩, rules := [{ kind := .definition, who := "physical therapist assistant", what := "graduate of APTA-approved 2-year college-level program", when := "before January 1, 2008", quote := "Before January 1, 2008, where" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/8/ii/A/4", some 95⟩, rules := [{ kind := .definition, who := "physical therapist assistant", what := "person licensed/qualified and passing US Public Health Service exam", when := "on or before December 31, 1977", quote := "On or before December 31, 1977," }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/9", some 96⟩, rules := [{ kind := .definition, who := "marriage and family therapist", what := "marriage and family therapist defined at § 410.53", refs := [⟨UsLaw.Cfr.T42.«s410.53», "", none⟩], quote := "Marriage and family therapist as defined" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "b/10", some 97⟩, rules := [{ kind := .definition, who := "mental health counselor", what := "mental health counselor defined at § 410.54", refs := [⟨UsLaw.Cfr.T42.«s410.54», "", none⟩], quote := "Mental health counselor as defined" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "c", some 98⟩, rules := [{ kind := .duty, who := "hospice personnel", what := "meet specified requirements", cond := ["no State licensing, certification or registration exist"], quote := "the following requirements must be met" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "c/1", some 99⟩, rules := [{ kind := .definition, who := "registered nurse", what := "graduate of a school of professional nursing", cond := ["no State licensing, certification or registration exists"], scope := "/us/cfr/t42/s418.114/c", quote := "A graduate of a school of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "c/2", some 100⟩, rules := [{ kind := .definition, who := "licensed practical nurse", what := "person who completed practical nursing program", cond := ["no State licensing, certification or registration exists"], scope := "/us/cfr/t42/s418.114/c", quote := "A person who has completed a" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "d/1", some 102⟩, rules := [{ kind := .duty, who := "hospice", what := "obtain criminal background checks on direct contact or record employees", quote := "The hospice must obtain a criminal" },
+        { kind := .duty, who := "hospice", what := "require contractors obtain background checks on contact or records employees", quote := "Hospice contracts must require that all" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.114», "d/2", some 103⟩, rules := [{ kind := .duty, who := "hospice", what := "obtain criminal background checks per State requirements", quote := "Criminal background checks must be obtained" },
+        { kind := .duty, who := "hospice", what := "obtain background checks within three months for prior 3 years", cond := ["absence of State requirements"], when := "within three months of employment", quote := "must be obtained within three months" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82, some 83, some 84, some 85, some 86, some 87, some 88, some 89, some 90, some 91, some 92, some 93, some 94, some 95, some 96, some 97, some 98, some 99, some 100, some 102, some 103] }
 
-noncomputable def c_s408_70 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s408.70»,
+noncomputable def c_s418_116 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s418.116»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s408.70», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s408.70», "a", some 0⟩, rules := [{ kind := .effect, who := "first monthly bill", what := "covers one month", cond := ["enrollee requests change and is paid up quarterly"], quote := "the first monthly bill is for one" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s408.70», "b", some 1⟩, rules := [{ kind := .effect, who := "first bill", what := "includes all premiums due", cond := ["enrollee requests change and not paid up quarterly"], quote := "the first bill includes all premiums due." }] }],
+      { loc := ⟨UsLaw.Cfr.T42.«s418.116», "", none⟩, rules := [{ kind := .duty, who := "hospice and its staff", what := "operate and furnish services in compliance with health and safety laws", quote := "must operate and furnish services" },
+        { kind := .duty, who := "hospice", what := "be licensed", cond := ["State or local law provides for licensing"], quote := "the hospice must be licensed" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.116», "a", some 0⟩, rules := [{ kind := .duty, who := "hospice", what := "comply with ownership and control disclosure requirements", refs := [⟨UsLaw.Cfr.T42.«s420.206», "", none⟩], quote := "Every hospice must comply with" },
+        { kind := .duty, who := "hospice multiple locations", what := "be Medicare-approved and State-licensed before providing reimbursed services", when := "before providing Medicare reimbursed services", quote := "All hospice multiple locations must" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.116», "b/1", some 2⟩, rules := [{ kind := .duty, who := "hospice", what := "comply with part 493 laboratory testing requirements", cond := ["hospice engages in non-FDA-approved self-administered laboratory testing"], quote := "the hospice must be in compliance" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.116», "b/2", some 3⟩, rules := [{ kind := .duty, who := "reference laboratory", what := "be certified in appropriate specialties and subspecialties under part 493", cond := ["hospice refers specimens for testing"], quote := "the reference laboratory must be certified" }] }],
+    worded := [none, some 0, some 2, some 3] }
+
+noncomputable def c_s418_2 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s418.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s418.2», "", none⟩, rules := [{ kind := .purpose, who := "this part", what := "specifies hospice care scope and rules", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s418_20 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s418.20»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s418.20», "", none⟩, rules := [{ kind := .right, who := "individual", what := "eligible to elect hospice care under Medicare", cond := ["entitled to Part A", "certified terminally ill"], refs := [⟨UsLaw.Cfr.T42.«s418.20», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s418.20», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.20», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.20», "b", some 1⟩, rules := [] }],
     worded := [none, some 0, some 1] }
 
-noncomputable def c_s408_71 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s408.71»,
+noncomputable def c_s418_200 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s418.200»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s408.71», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s408.71», "a/1", some 1⟩, rules := [{ kind := .duty, who := "SMI enrollee", what := "pay by direct remittance", cond := ["entitlement to SSA or RRB benefits ends non-death"], quote := "An SMI enrollee is required to pay" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s408.71», "a/2", some 2⟩, rules := [{ kind := .duty, who := "SMI enrollee", what := "pay by direct remittance", cond := ["premiums no longer deductible from civil service annuity"], quote := "An SMI enrollee is required to pay" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s408.71», "a/3", some 3⟩, rules := [{ kind := .duty, who := "SMI enrollee", what := "pay by direct remittance", cond := ["State buy-in ends and lacks monthly benefits"], quote := "An SMI enrollee is required to pay" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s408.71», "b", some 4⟩, rules := [{ kind := .duty, who := "CMS or its agents", what := "bill enrollee for direct remittance", when := "paragraph (a) event occurs", refs := [⟨UsLaw.Cfr.T42.«s408.71», "a", some 0⟩], quote := "CMS or its agents bill the enrollee" }] }],
+      { loc := ⟨UsLaw.Cfr.T42.«s418.200», "", none⟩, rules := [{ kind := .duty, who := "hospice services", what := "meet specified coverage requirements", quote := "hospice services must meet the following" },
+        { kind := .duty, who := "hospice services", what := "be reasonable and necessary for palliation and management", quote := "must be reasonable and necessary for" },
+        { kind := .duty, who := "individual", what := "elect hospice care in accordance with § 418.24", refs := [⟨UsLaw.Cfr.T42.«s418.24», "", none⟩], quote := "must elect hospice care in accordance" },
+        { kind := .duty, who := "attending physician, medical director, and IDG", what := "establish and periodically review plan of care", refs := [⟨UsLaw.Cfr.T42.«s418.56», "", none⟩], quote := "A plan of care must be" },
+        { kind := .duty, who := "hospice", what := "establish plan of care before hospice care is provided", when := "before hospice care is provided", quote := "plan of care must be established" },
+        { kind := .duty, who := "hospice", what := "provide services consistent with plan of care", quote := "services provided must be consistent with" },
+        { kind := .duty, who := "physician", what := "complete certification of terminal illness", refs := [⟨UsLaw.Cfr.T42.«s418.22», "", none⟩], quote := "certification that the individual is terminally" }] }],
+    worded := [none] }
+
+noncomputable def c_s418_202 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s418.202»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s418.202», "", none⟩, rules := [{ kind := .duty, who := "hospice personnel", what := "be appropriately qualified to perform services", quote := "All services must be performed by" },
+        { kind := .effect, who := "nature of service", what := "determine coverage category rather than provider qualification", quote := "determines the coverage category of the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.202», "a", some 0⟩, rules := [{ kind := .effect, who := "nursing care", what := "is a covered hospice service", cond := ["provided by or supervised by RN"], quote := "Nursing care provided by or under" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.202», "b", some 1⟩, rules := [{ kind := .effect, who := "medical social services", what := "is a covered hospice service", cond := ["provided by social worker under physician direction"], quote := "Medical social services provided by a" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.202», "c", some 2⟩, rules := [{ kind := .effect, who := "physicians' services", what := "is a covered hospice service", refs := [⟨UsLaw.Cfr.T42.«s410.20», "", none⟩], quote := "Physicians' services performed by a physician" },
+        { kind := .duty, who := "hospice medical director or IDG physician", what := "be a doctor of medicine or osteopathy", quote := "must be performed by a doctor" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.202», "d", some 3⟩, rules := [{ kind := .effect, who := "counseling services", what := "is a covered hospice service", quote := "Counseling services provided to the terminally" },
+        { kind := .permission, who := "hospice", what := "provide counseling to train caregivers and assist with death adjustment", quote := "Counseling, including dietary counseling, may be" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.202», "e", some 4⟩, rules := [{ kind := .effect, who := "short-term inpatient care", what := "is a covered hospice service", refs := [⟨UsLaw.Cfr.T42.«s418.108», "b", some 3⟩, ⟨UsLaw.Cfr.T42.«s418.302», "", none⟩], quote := "Short-term inpatient care provided in a" },
+        { kind := .duty, who := "hospice", what := "ensure inpatient services conform to written plan of care", quote := "Services provided in an inpatient setting" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.202», "f", some 5⟩, rules := [{ kind := .effect, who := "medical appliances and supplies, drugs, and biologicals", what := "is a covered hospice service", refs := [⟨UsLaw.Cfr.T42.«s410.38», "", none⟩], quote := "Medical appliances and supplies, including drugs" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.202», "g", some 6⟩, rules := [{ kind := .effect, who := "hospice aide and homemaker services", what := "is a covered hospice service", refs := [⟨UsLaw.Cfr.T42.«s409.45», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s418.76», "", none⟩], quote := "Home health or hospice aide services" },
+        { kind := .duty, who := "hospice aide services", what := "be provided under general supervision of registered nurse", quote := "Aide services must be provided under" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.202», "h", some 7⟩, rules := [{ kind := .effect, who := "therapy services", what := "is a covered hospice service", refs := [⟨UsLaw.Cfr.T42.«s409.33», "b", some 10⟩, ⟨UsLaw.Cfr.T42.«s409.33», "c", some 20⟩], quote := "Physical therapy, occupational therapy and speech-language" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.202», "h/i", some 8⟩, rules := [{ kind := .effect, who := "other reasonable and necessary service", what := "is a covered hospice service", when := "effective April 1, 1998", quote := "any other service that is specified" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s418_204 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s418.204»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s418.204», "a", some 0⟩, rules := [{ kind := .permission, who := "Medicare", what := "cover nursing care continuously up to 24 hours daily during crisis", when := "during periods of crisis", quote := "Nursing care may be covered on" },
+        { kind := .permission, who := "Medicare", what := "cover homemaker or hospice aide services continuously during crisis", when := "during periods of crisis", quote := "homemaker or home health aide (also" },
+        { kind := .duty, who := "hospice", what := "ensure crisis care is predominantly nursing care", when := "during periods of crisis", quote := "care during these periods must be" },
+        { kind := .definition, who := "period of crisis", what := "period requiring continuous care for acute symptom palliation and management", quote := "A period of crisis is a" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.204», "b/1", some 2⟩, rules := [{ kind := .definition, who := "respite care", what := "short-term inpatient care provided only to relieve caregivers", quote := "Respite care is short-term inpatient" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.204», "b/2", some 3⟩, rules := [{ kind := .permission, who := "hospice", what := "provide respite care only on occasional basis", quote := "Respite care may be provided only" },
+        { kind := .prohibition, who := "Medicare", what := "reimburse respite care for more than five consecutive days", amt := "5 consecutive days", quote := "may not be reimbursed for more" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.204», "c", some 4⟩, rules := [{ kind := .duty, who := "hospice", what := "provide bereavement counseling", quote := "Bereavement counseling is a required hospice" },
+        { kind := .prohibition, who := "Medicare", what := "reimburse bereavement counseling", quote := "but it is not reimbursable" }] }],
+    worded := [some 0, some 2, some 3, some 4] }
+
+noncomputable def c_s418_205 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s418.205»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s418.205», "a", some 0⟩, rules := [{ kind := .definition, who := "Terminal illness", what := "meaning defined in § 418.3", refs := [⟨UsLaw.Cfr.T42.«s418.3», "", none⟩], quote := "Terminal illness has the same meaning" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.205», "b", some 1⟩, rules := [{ kind := .permission, who := "hospice", what := "receive payment for hospice pre-election evaluation and counseling services", cond := ["requirements of this section are met"], when := "effective January 1, 2005", refs := [⟨UsLaw.Cfr.T42.«s418.304», "d", some 5⟩], quote := "payment for hospice pre-election evaluation" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.205», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.205», "b/1/i", some 3⟩, rules := [{ kind := .other, who := "Medicare beneficiary", what := "diagnosed as having a terminal illness as defined in § 418.3", refs := [⟨UsLaw.Cfr.T42.«s418.3», "", none⟩], quote := "diagnosed as having a terminal illness" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.205», "b/1/ii", some 4⟩, rules := [{ kind := .other, who := "Medicare beneficiary", what := "not made a hospice election", quote := "Has not made a hospice election" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.205», "b/1/iii", some 5⟩, rules := [{ kind := .other, who := "Medicare beneficiary", what := "not previously received hospice pre-election evaluation and consultation services", quote := "not previously received hospice pre-election" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.205», "b/2", some 6⟩, rules := [{ kind := .effect, who := "hospice pre-election services", what := "include pain and symptom evaluation, care counseling, and advance care planning", quote := "hospice pre-election services include an evaluation" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.205», "b/3/i", some 8⟩, rules := [{ kind := .duty, who := "physician", what := "furnish the hospice pre-election services", quote := "services must be furnished by a" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.205», "b/3/ii", some 9⟩, rules := [{ kind := .duty, who := "physician furnishing services", what := "be employee or medical director of the billing hospice", quote := "must be an employee or medical" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.205», "b/3/iii", some 10⟩, rules := [{ kind := .prohibition, who := "hospice personnel other than employed physicians", what := "furnish the pre-election services", quote := "services cannot be furnished by hospice" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.205», "b/3/iv", some 11⟩, rules := [{ kind := .prohibition, who := "attending physician employee or medical director", what := "provide or have hospice bill for pre-election services", cond := ["attending physician is hospice medical director or employee"], quote := "attending physician may not provide nor" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.205», "b/4/i", some 13⟩, rules := [{ kind := .duty, who := "individual's physician", what := "ensure appropriate documentation when initiating request for services", cond := ["individual's physician initiates request"], quote := "appropriate documentation is required" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.205», "b/4/ii", some 14⟩, rules := [{ kind := .duty, who := "hospice medical director or physician employee", what := "provide written note on patient record for written request or referral", quote := "request or referral must be in" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.205», "b/4/iii", some 15⟩, rules := [{ kind := .duty, who := "hospice agency", what := "maintain written record of the services furnished", quote := "required to maintain a written record" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.205», "b/4/iv", some 16⟩, rules := [{ kind := .duty, who := "hospice agency", what := "maintain record of services and documentation of physician communication", cond := ["services initiated by beneficiary"], quote := "required to maintain a record of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s418_21 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s418.21»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s418.21», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.21», "a/1", some 1⟩, rules := [{ kind := .right, who := "individual", what := "elect hospice care for initial 90-day period", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.21», "a/2", some 2⟩, rules := [{ kind := .right, who := "individual", what := "elect hospice care for subsequent 90-day period", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.21», "a/3", some 3⟩, rules := [{ kind := .right, who := "individual", what := "elect unlimited subsequent 60-day periods", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.21», "b", some 4⟩, rules := [{ kind := .procedure, who := "individual", what := "elect care periods in order and separately", quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s408_8 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s408.8»,
+noncomputable def c_s418_22 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s418.22»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s408.8», "a/1", some 1⟩, rules := [{ kind := .effect, who := "grace period", what := "ends last day of third month after billing month", scope := "initial and subsequent monthly or quarterly payments", quote := "grace period ends with the last day" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s408.8», "a/2", some 2⟩, rules := [{ kind := .effect, who := "grace period", what := "ends April 30 of year following due calendar year", cond := ["monthly benefit is less than monthly premium"], quote := "grace period ends on April 30" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s408.8», "b", some 3⟩, rules := [{ kind := .effect, who := "grace period", what := "extended to next succeeding work day", cond := ["last day is Saturday, Sunday, holiday, or nonwork day"], quote := "grace period is extended to the next succeeding" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s408.8», "c", some 4⟩, rules := [{ kind := .effect, who := "SMI coverage", what := "terminates at end of grace period for unpaid premiums", refs := [⟨UsLaw.Cfr.T42.«s408.68», "", none⟩], quote := "end of the grace period is the termination" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s408.8», "d/1", some 6⟩, rules := [{ kind := .power, who := "CMS", what := "reinstate entitlement without coverage interruption", cond := ["individual shows good cause and pays overdue premiums"], when := "within three months after termination date", quote := "CMS may reinstate entitlement, without interruption" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s408.8», "d/2", some 7⟩, rules := [{ kind := .effect, who := "good cause", what := "found if failure due to uncontrollable or unforeseeable conditions", quote := "Good cause will be found if the individual" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 6, some 7] }
+      { loc := ⟨UsLaw.Cfr.T42.«s418.22», "a", some 0⟩, rules := [{ kind := .duty, who := "hospice", what := "obtain written certification of terminal illness", refs := [⟨UsLaw.Cfr.T42.«s418.21», "", none⟩, ⟨UsLaw.Cfr.T42.«s418.24», "c", some 10⟩], quote := "" },
+        { kind := .duty, who := "hospice", what := "obtain written certification before submitting claim", exc := ["oral certification obtained within 2 days"], refs := [⟨UsLaw.Cfr.T42.«s418.22», "a", some 0⟩], quote := "" },
+        { kind := .duty, who := "hospice", what := "obtain oral certification within 2 calendar days", cond := ["cannot obtain written certification within 2 days"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.22», "a/3/ii", some 5⟩, rules := [{ kind := .permission, who := "hospice", what := "complete certification up to 15 days prior", quote := "" },
+        { kind := .permission, who := "hospice", what := "complete recertification up to 15 days prior", quote := "" },
+        { kind := .duty, who := "hospice physician or nurse practitioner", what := "face-to-face encounter with patient reaching 3rd period", when := "prior to 3rd benefit period recertification", quote := "" },
+        { kind := .permission, who := "hospice physician or nurse practitioner", what := "conduct face-to-face encounter via telecommunications technology", exc := ["moratorium", "enhanced oversight", "not enrolled practitioner"], refs := [⟨UsLaw.Cfr.T42.«s418.22», "a/4/ii/A", some 10⟩, ⟨UsLaw.Cfr.T42.«s418.22», "a/4/ii/B", some 11⟩, ⟨UsLaw.Cfr.T42.«s418.22», "a/4/ii/C", some 12⟩], quote := "" },
+        { kind := .duty, who := "hospice", what := "report telecommunications encounters on claim", when := "on or after January 1, 2027", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.22», "a/4/ii/A", some 10⟩, rules := [{ kind := .prohibition, who := "hospice physician or nurse practitioner", what := "use telehealth for face-to-face encounter", cond := ["patient located in enrollment moratorium area"], when := "beginning January 31, 2026", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.22», "a/4/ii/B", some 11⟩, rules := [{ kind := .prohibition, who := "hospice physician or nurse practitioner", what := "use telehealth for face-to-face encounter", cond := ["hospice subject to enhanced oversight"], when := "beginning January 31, 2026", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.22», "a/4/ii/C", some 12⟩, rules := [{ kind := .prohibition, who := "hospice physician or nurse practitioner", what := "use telehealth for face-to-face encounter", cond := ["practitioner not enrolled and not opt-out"], when := "beginning January 31, 2026", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.22», "b/1", some 14⟩, rules := [{ kind := .duty, who := "certification", what := "specify prognosis life expectancy 6 months or less", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.22», "b/2", some 15⟩, rules := [{ kind := .duty, who := "hospice", what := "file clinical information supporting prognosis with certification", refs := [⟨UsLaw.Cfr.T42.«s418.22», "d", some 29⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.22», "b/3", some 16⟩, rules := [{ kind := .duty, who := "physician", what := "include narrative explanation of clinical findings", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.22», "b/3/i", some 17⟩, rules := [{ kind := .duty, who := "physician", what := "locate narrative immediately prior to signature", cond := ["narrative part of form"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.22», "b/3/ii", some 18⟩, rules := [{ kind := .duty, who := "physician", what := "sign narrative immediately following addendum", cond := ["narrative exists as addendum"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.22», "b/3/iii", some 19⟩, rules := [{ kind := .duty, who := "narrative", what := "include attestation statement directly above signature", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.22», "b/3/iv", some 20⟩, rules := [{ kind := .duty, who := "narrative", what := "reflect patient's individual clinical circumstances", quote := "" },
+        { kind := .prohibition, who := "narrative", what := "contain check boxes or standard language", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.22», "b/3/v", some 21⟩, rules := [{ kind := .duty, who := "narrative", what := "explain findings supporting life expectancy 6 months", when := "3rd and subsequent recertifications", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.22», "b/4", some 22⟩, rules := [{ kind := .duty, who := "physician or nurse practitioner", what := "attest in writing to face-to-face encounter", refs := [⟨UsLaw.Cfr.T42.«s418.22», "a/3/ii", some 5⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.22», "b/5", some 23⟩, rules := [{ kind := .duty, who := "physician", what := "sign and date certifications and recertifications", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.22», "c/1/i", some 26⟩, rules := [{ kind := .duty, who := "hospice", what := "obtain initial certification from hospice medical director", when := "initial 90-day period", refs := [⟨UsLaw.Cfr.T42.«s418.3», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.22», "c/1/ii", some 27⟩, rules := [{ kind := .duty, who := "hospice", what := "obtain initial certification from attending physician", cond := ["individual has attending physician"], when := "initial 90-day period", refs := [⟨UsLaw.Cfr.T42.«s410.20», "", none⟩], quote := "" },
+        { kind := .duty, who := "hospice", what := "obtain subsequent certification from specified hospice physician", when := "subsequent periods", refs := [⟨UsLaw.Cfr.T42.«s418.22», "c/1/i", some 26⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.22», "d", some 29⟩, rules := [{ kind := .duty, who := "hospice staff", what := "enter oral certification in medical record", when := "as soon as received", quote := "" },
+        { kind := .duty, who := "hospice staff", what := "file written certifications in medical record", quote := "" }] }],
+    worded := [some 0, some 5, some 10, some 11, some 12, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 26, some 27, some 29] }
 
-noncomputable def c_s408_80 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s408.80»,
+noncomputable def c_s418_24 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s418.24»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s408.80», "a", some 0⟩, rules := [{ kind := .permission, who := "employer or organization", what := "pay SMI premiums on behalf of one or more enrollees", quote := "An employer, a lodge, union, or" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s408.80», "b", some 1⟩, rules := [{ kind := .permission, who := "enrollees and organizations", what := "turn over notices and send single identified payment", quote := "Enrollees may turn over their premium notices" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s408.80», "c", some 2⟩, rules := [{ kind := .permission, who := "CMS", what := "send single notice for premiums due from group", cond := ["conditions in paragraphs (c)(1) and (c)(2) met"], refs := [⟨UsLaw.Cfr.T42.«s408.80», "c/1", some 3⟩, ⟨UsLaw.Cfr.T42.«s408.80», "c/2", some 6⟩], quote := "CMS may send a single notice for" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s408.80», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s408.80», "c/1/i", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s408.80», "c/1/ii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s408.80», "c/2", some 6⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+      { loc := ⟨UsLaw.Cfr.T42.«s418.24», "a", some 0⟩, rules := [{ kind := .permission, who := "individual", what := "file election statement with a particular hospice", refs := [⟨UsLaw.Cfr.T42.«s418.20», "", none⟩], quote := "may file an election statement" },
+        { kind := .permission, who := "representative", what := "file election statement for individual", cond := ["individual is physically or mentally incapacitated"], refs := [⟨UsLaw.Cfr.T42.«s418.3», "", none⟩], quote := "his or her representative (as defined" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.24», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.24», "b/1", some 2⟩, rules := [{ kind := .duty, who := "individual or representative", what := "acknowledge that identified attending physician was choice", quote := "must acknowledge that the identified" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.24», "b/2", some 3⟩, rules := [{ kind := .duty, who := "individual or representative", what := "acknowledge full understanding of palliative nature of hospice care", quote := "acknowledgement that he or she has" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.24», "b/3", some 4⟩, rules := [{ kind := .effect, who := "individual", what := "acknowledge coverage responsibility and Medicare waiver info", refs := [⟨UsLaw.Cfr.T42.«s418.24», "g", some 39⟩], quote := "Acknowledgement that the individual has been" },
+        { kind := .duty, who := "hospice", what := "provide info that unrelated services are exceptional and unusual", when := "beginning on or after October 1, 2020", quote := "hospice should be providing virtually all" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.24», "b/4", some 5⟩, rules := [{ kind := .effect, who := "election", what := "effective on first day or later but not earlier than election", quote := "may be no earlier than the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.24», "b/5", some 6⟩, rules := [{ kind := .duty, who := "hospice", what := "provide information on individual cost-sharing for hospice services", when := "on or after October 1, 2020", quote := "must provide information on individual cost-sharing" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.24», "b/6", some 7⟩, rules := [{ kind := .duty, who := "hospice", what := "provide election statement addendum of non-covered items", when := "on or after October 1, 2026", refs := [⟨UsLaw.Cfr.T42.«s418.24», "c", some 10⟩, ⟨UsLaw.Cfr.T42.«s418.24», "d", some 23⟩], quote := "must provide the individual (or representative)" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.24», "b/7", some 8⟩, rules := [{ kind := .duty, who := "hospice", what := "provide information on BFCC-QIO, immediate advocacy, and contact info", when := "on or after October 1, 2020", quote := "must provide information on the Beneficiary" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.24», "b/8", some 9⟩, rules := [{ kind := .duty, who := "individual or representative", what := "sign election statement", quote := "signature of the individual or representative" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.24», "c", some 10⟩, rules := [{ kind := .duty, who := "hospice", what := "provide election statement addendum", when := "on or after October 1, 2026", quote := "must provide the individual (or representative)" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.24», "c/1", some 11⟩, rules := [{ kind := .duty, who := "hospice", what := "title addendum \"Patient Notification of Hospice Non-Covered Items, Services, and Drugs\"", quote := "must be titled “Patient Notification of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.24», "c/2", some 12⟩, rules := [{ kind := .duty, who := "hospice", what := "include name of hospice in addendum", quote := "Name of the hospice." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.24», "c/3", some 13⟩, rules := [{ kind := .duty, who := "hospice", what := "include individual's name and medical record identifier in addendum", quote := "Individual's name and hospice medical record" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.24», "c/4", some 14⟩, rules := [{ kind := .duty, who := "hospice", what := "identify individual's terminal illness and related conditions in addendum", quote := "Identification of the individual's terminal illness" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.24», "c/5", some 15⟩, rules := [{ kind := .duty, who := "hospice", what := "list present conditions and associated non-covered items in addendum", quote := "list of the individual's conditions present" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.24», "c/6", some 16⟩, rules := [{ kind := .duty, who := "hospice", what := "provide written clinical explanation and patient-specific decision statement in addendum", quote := "written clinical explanation, in language the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.24», "c/7", some 17⟩, rules := [{ kind := .duty, who := "hospice", what := "include references to relevant clinical practice, policy, or coverage guidelines", quote := "References to any relevant clinical practice" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.24», "c/8", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.24», "c/8/i", some 19⟩, rules := [{ kind := .duty, who := "hospice", what := "include statement of addendum purpose in addendum", quote := "purpose of the addendum is to" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.24», "c/8/ii", some 20⟩, rules := [{ kind := .duty, who := "hospice", what := "include notice of right to immediate advocacy through BFCC-QIO", quote := "must include language that immediate advocacy" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.24», "c/9", some 21⟩, rules := [{ kind := .duty, who := "individual or representative", what := "sign and date addendum acknowledging receipt", quote := "Name and signature of the individual" },
+        { kind := .duty, who := "hospice", what := "document reason not signed on addendum if signature refused", cond := ["individual or representative refuses to sign"], quote := "must document on the addendum the" },
+        { kind := .duty, who := "hospice", what := "make addendum available for non-hospice providers and Medicare contractors", quote := "must also be available for non-hospice" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.24», "c/10", some 22⟩, rules := [{ kind := .duty, who := "hospice", what := "record date addendum furnished to individual or representative", quote := "Date the hospice furnished the addendum" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.24», "d/1", some 24⟩, rules := [{ kind := .duty, who := "hospice", what := "provide written addendum within 5 days of election effective date", when := "on or after October 1, 2026", refs := [⟨UsLaw.Cfr.T42.«s418.24», "c", some 10⟩, ⟨UsLaw.Cfr.T42.«s418.24», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s418.24», "b", some 1⟩], quote := "at the time of the hospice" },
+        { kind := .duty, who := "hospice", what := "file addendum with election statement", when := "on or after October 1, 2026", refs := [⟨UsLaw.Cfr.T42.«s418.24», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s418.24», "b", some 1⟩], quote := "must also file this information with" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.24», "d/2", some 25⟩, rules := [{ kind := .duty, who := "hospice", what := "update addendum within 3 days of plan of care changes", refs := [⟨UsLaw.Cfr.T42.«s418.24», "c", some 10⟩], quote := "must update the addendum, within 3" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.24», "d/3", some 26⟩, rules := [{ kind := .exemption, who := "hospice", what := "provide written addendum to individual or representative", cond := ["individual dies, revokes, or discharged before addendum provided"], refs := [⟨UsLaw.Cfr.T42.«s418.24», "d/1", some 24⟩, ⟨UsLaw.Cfr.T42.«s418.24», "d/2", some 25⟩, ⟨UsLaw.Cfr.T42.«s418.24», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s418.24», "b", some 1⟩], quote := "addendum would not be required to" },
+        { kind := .duty, who := "hospice", what := "note reason addendum not completed or provided in medical record", cond := ["individual dies, revokes, or discharged before addendum provided"], refs := [⟨UsLaw.Cfr.T42.«s418.24», "d/1", some 24⟩, ⟨UsLaw.Cfr.T42.«s418.24», "d/2", some 25⟩], quote := "must note the reason the addendum" },
+        { kind := .duty, who := "hospice", what := "file completed addendum with election statement", cond := ["addendum was completed"], refs := [⟨UsLaw.Cfr.T42.«s418.24», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s418.24», "b", some 1⟩], quote := "must still file the addendum (and" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.24», "d/4", some 27⟩, rules := [{ kind := .exemption, who := "hospice", what := "obtain signature on addendum for hospice to receive payment", cond := ["individual dies, revokes, or discharged before signing"], refs := [⟨UsLaw.Cfr.T42.«s418.24», "d/1", some 24⟩, ⟨UsLaw.Cfr.T42.«s418.24», "d/2", some 25⟩, ⟨UsLaw.Cfr.T42.«s418.24», "c", some 10⟩], quote := "addendum would not be required to" },
+        { kind := .duty, who := "hospice", what := "note reason addendum was not signed on addendum itself", cond := ["individual dies, revokes, or discharged before signing"], quote := "must note (on the addendum itself)" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.24», "e", some 28⟩, rules := [{ kind := .duty, who := "hospice", what := "file Notice of Election with Medicare contractor within 5 calendar days", quote := "must file the Notice of Election" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.24», "e/1", some 29⟩, rules := [{ kind := .effect, who := "Medicare", what := "will not cover hospice care days prior to NOE filing", cond := ["hospice fails to file NOE within 5 days"], quote := "Medicare will not cover and pay" },
+        { kind := .prohibition, who := "hospice", what := "bill beneficiary for days not covered due to late NOE", quote := "provider may not bill the beneficiary" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.24», "e/2", some 30⟩, rules := [{ kind := .power, who := "CMS", what := "waive consequences of late-filed NOE for exceptional circumstances", refs := [⟨UsLaw.Cfr.T42.«s418.24», "e/1", some 29⟩], quote := "CMS may waive the consequences of" },
+        { kind := .duty, who := "hospice", what := "document and furnish requested documentation to CMS for exception waiver", quote := "must fully document and furnish any" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.24», "e/2/i", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.24», "e/2/ii", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.24», "e/2/iii", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.24», "e/2/iv", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.24», "f", some 35⟩, rules := [{ kind := .effect, who := "election", what := "continues through initial and subsequent election periods without break", cond := ["individual meets f/1-f/3"], refs := [⟨UsLaw.Cfr.T42.«s418.24», "f/1", some 36⟩, ⟨UsLaw.Cfr.T42.«s418.24», "f/2", some 37⟩, ⟨UsLaw.Cfr.T42.«s418.24», "f/3", some 38⟩, ⟨UsLaw.Cfr.T42.«s418.26», "", none⟩], quote := "considered to continue through the initial" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.24», "f/1", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.24», "f/2", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.24», "f/3", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.24», "g", some 39⟩, rules := [{ kind := .effect, who := "individual", what := "waives rights to Medicare payments for designated services during election", refs := [⟨UsLaw.Cfr.T42.«s418.24», "g/1", some 40⟩, ⟨UsLaw.Cfr.T42.«s418.24», "g/2", some 41⟩], quote := "waives all rights to Medicare payments" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.24», "g/1", some 40⟩, rules := [{ kind := .effect, who := "individual", what := "waives Medicare payment for care by non-designated hospice", exc := ["provided under arrangements by designated hospice"], quote := "Hospice care provided by a hospice" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.24», "g/2", some 41⟩, rules := [{ kind := .effect, who := "individual", what := "waives Medicare payment for related services or equivalent care", exc := ["services meet g/2/i, g/2/ii, or g/2/iii"], refs := [⟨UsLaw.Cfr.T42.«s418.24», "g/2/i", some 42⟩, ⟨UsLaw.Cfr.T42.«s418.24», "g/2/ii", some 43⟩, ⟨UsLaw.Cfr.T42.«s418.24», "g/2/iii", some 44⟩], quote := "Any Medicare services that are related" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.24», "g/2/i", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.24», "g/2/ii", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.24», "g/2/iii", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.24», "h", some 45⟩, rules := [{ kind := .permission, who := "individual or representative", what := "file re-election for available election period", when := "election revoked under § 418.28", refs := [⟨UsLaw.Cfr.T42.«s418.28», "", none⟩], quote := "may at any time file an" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.24», "h/i", some 46⟩, rules := [{ kind := .duty, who := "individual or representative", what := "file signed statement with hospice to change designated attending physician", quote := "must file a signed statement with" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.24», "h/i/1", some 47⟩, rules := [{ kind := .duty, who := "individual or representative", what := "identify new attending physician, effective date, and date signed", quote := "statement must identify the new attending" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.24», "h/i/2", some 48⟩, rules := [{ kind := .duty, who := "individual or representative", what := "acknowledge that change in attending physician is due to choice", quote := "must acknowledge that the change in" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.24», "h/i/3", some 49⟩, rules := [{ kind := .prohibition, who := "individual or representative", what := "designate attending physician change effective date before signing date", quote := "cannot be before the date the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49] }
 
-noncomputable def c_s408_82 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s408.82»,
+noncomputable def c_s418_25 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s418.25»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s408.82», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s408.82», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s408.82», "a/1", some 1⟩, rules := [{ kind := .duty, who := "group payer", what := "submit written request showing payments from payer or enrollee funds", scope := "group billing arrangement", quote := "Showing that all or part of the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s408.82», "a/2", some 2⟩, rules := [{ kind := .duty, who := "group payer", what := "agree not to charge enrollees for service or administrative costs", scope := "group billing arrangement", quote := "Agreeing not to charge the enrollees for" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s408.82», "b/1", some 4⟩, rules := [{ kind := .permission, who := "group payer", what := "make group payment only for enrolled direct remittance individuals", refs := [⟨UsLaw.Cfr.T42.«s408.82», "", none⟩], quote := "Group payment may be made only on" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s408.82», "b/2", some 5⟩, rules := [{ kind := .prohibition, who := "group payer", what := "make group payment for benefit-deducted or buy-in enrollees", quote := "Group payment may not be made for" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s408.82», "c", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s408.82», "c/1", some 7⟩, rules := [{ kind := .prohibition, who := "CMS and group payer", what := "jeopardize enrollees' right to confidentiality", scope := "group billing arrangement", quote := "To confidentiality of personal information;" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s408.82», "c/2", some 8⟩, rules := [{ kind := .prohibition, who := "CMS and group payer", what := "jeopardize enrollees' right to terminate enrollment", scope := "group billing arrangement", quote := "To terminate enrollment;" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s408.82», "c/3", some 9⟩, rules := [{ kind := .prohibition, who := "CMS and group payer", what := "jeopardize enrollees' right to resume individual payment", scope := "group billing arrangement", quote := "To resume individual payment of premiums if" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s408.82», "c/4", some 10⟩, rules := [{ kind := .prohibition, who := "CMS and group payer", what := "jeopardize enrollees' right to notice affecting benefits", scope := "group billing arrangement", quote := "To receive notice of any action that" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s408.82», "d/1", some 12⟩, rules := [{ kind := .duty, who := "each enrollee", what := "give written authorization", refs := [⟨UsLaw.Cfr.T42.«s408.84», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s408.82», "c", some 6⟩], quote := "each enrollee must give written authorization" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s408.82», "d/2", some 13⟩, rules := [{ kind := .duty, who := "non-governmental group payer", what := "submit all enrollee authorizations to CMS", quote := "A group payer that is not an" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s408.82», "d/3", some 14⟩, rules := [{ kind := .permission, who := "governmental group payer", what := "retain authorizations and certify to CMS", quote := "A group payer that is an entity" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s408.82», "d/4", some 15⟩, rules := [{ kind := .power, who := "CMS", what := "send group payer enrollee information based on authorization", quote := "CMS sends the group payer information about" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s408.82», "e", some 16⟩, rules := [{ kind := .effect, who := "group size", what := "must be at least 20 enrollees", amt := "20", refs := [⟨UsLaw.Cfr.T42.«s408.80», "b", some 1⟩], quote := "The number of enrollees must be at" }] }],
-    worded := [none, some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s408_84 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s408.84»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s408.84», "a/1", some 1⟩, rules := [{ kind := .duty, who := "CMS or its agent", what := "send initial premium notice to enrollee", quote := "always sends the initial premium notice" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s408.84», "a/2", some 2⟩, rules := [{ kind := .duty, who := "enrollee", what := "give notice and authorization to group payer", cond := ["wishing premiums paid on group basis"], quote := "must give the notice to the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s408.84», "b", some 3⟩, rules := [{ kind := .procedure, who := "CMS", what := "bill group premiums on monthly basis", quote := "Group premiums are billed on a" },
-        { kind := .permission, who := "group payer", what := "pay up to 12 months in advance", amt := "up to 12 months", quote := "may pay up to 12 months" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s408.84», "c", some 4⟩, rules := [{ kind := .duty, who := "group payer", what := "make payments within 30 days after billing", when := "within 30 days after billing", quote := "must make their payments within 30" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s408.84», "d", some 5⟩, rules := [{ kind := .effect, who := "payment by group payer", what := "count as payment by enrollee", quote := "considered payment by the enrollee" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s408_86 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s408.86»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s408.86», "a/1", some 1⟩, rules := [{ kind := .duty, who := "enrollee", what := "remain responsible for premium payments", quote := "enrollee is still responsible for premium" },
-        { kind := .duty, who := "SSA", what := "notify agent and enrollee account is delinquent", cond := ["agent fails to pay or misidentifies"], quote := "SSA notifies both the agent and" },
-        { kind := .effect, who := "entitlement", what := "terminate for nonpayment of premiums", cond := ["enrollee fails to take action"], quote := "entitlement is terminated for nonpayment of" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s408.86», "a/2", some 2⟩, rules := [{ kind := .duty, who := "enrollee", what := "promptly notify SSA and group payer of address change", quote := "must promptly notify both SSA and" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s408.86», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s408.86», "b/1", some 4⟩, rules := [{ kind := .duty, who := "group payer", what := "make premium payments promptly upon notice receipt", quote := "Make premium payments promptly upon receipt" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s408.86», "b/2", some 5⟩, rules := [{ kind := .duty, who := "group payer", what := "promptly notify CMS and enrollee when dropping enrollee", quote := "Promptly notify both CMS and the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s408.86», "b/3", some 6⟩, rules := [{ kind := .duty, who := "group payer", what := "pay to facilitate efficient and economical processing", quote := "Make payments in a way that" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s408.86», "b/4", some 7⟩, rules := [{ kind := .duty, who := "group payer", what := "maintain confidentiality of personal information from CMS", quote := "Maintain the confidentiality of the personal" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s408.86», "c", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s408.86», "c/1", some 9⟩, rules := [{ kind := .duty, who := "CMS", what := "send bill to group payer upon enrollee authorization", quote := "Sends the bill to the group" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s408.86», "c/2", some 10⟩, rules := [{ kind := .duty, who := "CMS", what := "notify payer and enrollee if payer fails timely payments", quote := "Notifies both the payer and the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s408.86», "c/3", some 11⟩, rules := [{ kind := .duty, who := "CMS", what := "refund excess premiums in accordance with section 408.88", refs := [⟨UsLaw.Cfr.T42.«s408.88», "", none⟩], quote := "Refunds excess premiums in accordance with" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s408_88 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s408.88»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s408.88», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s408.88», "a/1", some 1⟩, rules := [{ kind := .effect, who := "group payment", what := "refund if for month after SMI coverage terminated or death", refs := [⟨UsLaw.Cfr.T42.«s408.88», "a", some 0⟩], quote := "premium was for a month after" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s408.88», "a/2", some 2⟩, rules := [{ kind := .effect, who := "group payment", what := "refund if for month after timely drop notice given", refs := [⟨UsLaw.Cfr.T42.«s408.88», "a", some 0⟩], quote := "premium was for a month after the month in which" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s408.88», "b", some 3⟩, rules := [{ kind := .other, who := "CMS", what := "apply example for refund of December premium to group payer", refs := [⟨UsLaw.Cfr.T42.«s408.88», "a", some 0⟩], quote := "premium paid for December would be" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s408.88», "c/1", some 5⟩, rules := [{ kind := .duty, who := "CMS", what := "refund specified premiums to group payer", exc := ["c/2"], refs := [⟨UsLaw.Cfr.T42.«s408.88», "a", some 0⟩], quote := "CMS ordinarily refunds to the group" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s408.88», "c/2", some 6⟩, rules := [{ kind := .duty, who := "CMS", what := "send refund to enrollee if paid from enrollee funds", refs := [⟨UsLaw.Cfr.T42.«s408.88», "a", some 0⟩], quote := "sends the refund to the enrollee" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 5, some 6] }
-
-noncomputable def c_s408_90 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s408.90»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s408.90», "a", some 0⟩, rules := [{ kind := .permission, who := "group payer or CMS", what := "terminate group billing arrangement upon 30 days notice", when := "upon 30 days notice", quote := "may be terminated either by the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s408.90», "b", some 1⟩, rules := [{ kind := .power, who := "CMS", what := "terminate arrangement if not in enrollee interest or inconvenient", quote := "CMS may terminate the arrangement if" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s408_92 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s408.92»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s408.92», "a/1", some 1⟩, rules := [{ kind := .duty, who := "CMS", what := "notify group payer to discontinue payment for enrollee", cond := ["enrollee entitled to monthly deductible benefits"], quote := "CMS notifies the group payer to" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s408.92», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "CMS", what := "explain reason for excluding enrollee to group payer", quote := "CMS does not explain to the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s408.92», "a/3", some 3⟩, rules := [{ kind := .duty, who := "CMS", what := "deduct premiums from monthly benefits", quote := "premiums are thereafter deducted from the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s408.92», "b/1", some 5⟩, rules := [{ kind := .duty, who := "group payer", what := "promptly notify CMS and enrollee when ineligible", quote := "group payer must promptly notify CMS" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s408.92», "b/2", some 6⟩, rules := [{ kind := .duty, who := "CMS or its agents", what := "resume sending individual bills to enrollee", refs := [⟨UsLaw.Cfr.T42.«s408.8», "", none⟩], quote := "resume sending individual bills to the" }] }],
-    worded := [some 1, some 2, some 3, some 5, some 6] }
-
-noncomputable def c_s409_1 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s409.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s409.1», "", none⟩, rules := [{ kind := .purpose, who := "Part 409", what := "establish statutory basis under Social Security Act provisions", scope := "/us/cfr/t42/pt409", refs := [⟨UsLaw.Cfr.T42.«s409.1», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s409.1», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s409.1», "c", some 2⟩, ⟨UsLaw.Cfr.T42.«s409.1», "d", some 3⟩, ⟨UsLaw.Cfr.T42.«s409.1», "e", some 4⟩, ⟨UsLaw.Cfr.T42.«s409.1», "f", some 5⟩], quote := "This part is based on the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "Sections 1812 and 1813", what := "establish Part A scope of benefits and cost-sharing", scope := "/us/cfr/t42/pt409", quote := "establish the scope of benefits of" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.1», "b", some 1⟩, rules := [{ kind := .purpose, who := "Sections 1814 and 1815", what := "establish conditions and limitations on provider payment", scope := "/us/cfr/t42/pt409", quote := "establish conditions for, and limitations on" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.1», "c", some 2⟩, rules := [{ kind := .purpose, who := "Section 1820", what := "establish critical access hospital program", scope := "/us/cfr/t42/pt409", quote := "establishes the critical access hospital program" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.1», "d", some 3⟩, rules := [{ kind := .purpose, who := "Section 1861", what := "describe covered Part A services and benefit periods", scope := "/us/cfr/t42/pt409", quote := "describes the services covered under Medicare" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.1», "e", some 4⟩, rules := [{ kind := .purpose, who := "Section 1862(a)", what := "specify exclusions from coverage", scope := "/us/cfr/t42/pt409", quote := "specifies exclusions from coverage" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.1», "f", some 5⟩, rules := [{ kind := .purpose, who := "Section 1881", what := "set rules for ESRD individuals, donors, and services", scope := "/us/cfr/t42/pt409", quote := "sets forth the rules for individuals" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s409_10 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s409.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s409.10», "a", some 0⟩, rules := [{ kind := .definition, who := "inpatient hospital or inpatient CAH services", what := "specified services furnished to inpatient of participating hospital, CAH, or qualified", quote := "inpatient hospital or inpatient CAH services" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.10», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.10», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.10», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.10», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.10», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.10», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.10», "a/7", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.10», "a/8", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.10», "b", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.10», "b/1", some 10⟩, rules := [{ kind := .definition, who := "inpatient hospital services", what := "excludes posthospital SNF care furnished by swing-bed hospital or CAH", refs := [⟨UsLaw.Cfr.T42.«s409.20», "", none⟩], quote := "does not include the following" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.10», "b/2", some 11⟩, rules := [{ kind := .definition, who := "inpatient hospital services", what := "excludes nursing facility services furnished as Medicaid service in swing-bed hospital", refs := [⟨UsLaw.Cfr.T42.«s440.155», "", none⟩], quote := "Nursing facility services, described in" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.10», "b/3", some 12⟩, rules := [{ kind := .definition, who := "inpatient hospital services", what := "excludes physician services meeting fee schedule payment requirements", refs := [⟨UsLaw.Cfr.T42.«s415.102», "a", some 0⟩], quote := "Physician services that meet the requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.10», "b/4", some 13⟩, rules := [{ kind := .definition, who := "inpatient hospital services", what := "excludes physician assistant services", quote := "Physician assistant services, as defined" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.10», "b/5", some 14⟩, rules := [{ kind := .definition, who := "inpatient hospital services", what := "excludes nurse practitioner and clinical nurse specialist services", quote := "Nurse practitioner and clinical nurse specialist" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.10», "b/6", some 15⟩, rules := [{ kind := .definition, who := "inpatient hospital services", what := "excludes certified nurse mid-wife services", quote := "Certified nurse mid-wife services, as" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.10», "b/7", some 16⟩, rules := [{ kind := .definition, who := "inpatient hospital services", what := "excludes qualified psychologist services", quote := "Qualified psychologist services, as defined" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.10», "b/8", some 17⟩, rules := [{ kind := .definition, who := "inpatient hospital services", what := "excludes services of an anesthetist", refs := [⟨UsLaw.Cfr.T42.«s410.69», "", none⟩], quote := "Services of an anesthetist, as defined" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s409_100 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s409.100»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s409.100», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.100», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Medicare", what := "pay hospital insurance benefits only to participating provider", exc := ["emergency services", "Canadian or Mexican hospital"], refs := [⟨UsLaw.Cfr.T42.«s409.100», "b/1", some 4⟩, ⟨UsLaw.Cfr.T42.«s409.100», "b/2", some 5⟩], quote := "pays hospital insurance benefits only to a" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.100», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Medicare", what := "pay HHA for home health services furnished under plan", quote := "payment is made to the HHA" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.100», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.100», "b/1", some 4⟩, rules := [{ kind := .permission, who := "Medicare", what := "pay nonparticipating hospital or beneficiary for emergency services", quote := "Medicare may pay hospital insurance benefits as" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.100», "b/2", some 5⟩, rules := [{ kind := .permission, who := "Medicare", what := "pay Canadian or Mexican hospital or beneficiary for services", quote := "services furnished by a Canadian or Mexican" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s409_102 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s409.102»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s409.102», "a", some 0⟩, rules := [{ kind := .effect, who := "Medicare payment amounts", what := "determined in accordance with part 412 or 413", quote := "determined in accordance with part 412 or" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.102», "b", some 1⟩, rules := [{ kind := .effect, who := "hospital insurance benefits", what := "subject to subpart G deductible and coinsurance", exc := ["exempt under § 409.61(d) or § 409.89"], refs := [⟨UsLaw.Cfr.T42.«s409.89», "", none⟩], quote := "subject to the deductible and coinsurance requirements" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s409_11 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s409.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s409.11», "a", some 0⟩, rules := [{ kind := .duty, who := "Medicare Part A", what := "pay in full for bed and board and semiprivate or ward", exc := ["applicable deductible and coinsurance amounts"], quote := "Medicare Part A pays in full" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.11», "b", some 1⟩, rules := [{ kind := .duty, who := "Medicare Part A", what := "pay in full for private room", cond := ["condition requires isolation", "or hospital lacks semiprivate or ward accommodations", "or semiprivate and ward accommodations are fully occupied"], exc := ["applicable deductible and coinsurance amounts"], refs := [⟨UsLaw.Cfr.T42.«s409.11», "b/i", some 2⟩, ⟨UsLaw.Cfr.T42.«s409.11», "b/ii", some 3⟩, ⟨UsLaw.Cfr.T42.«s409.11», "b/iii", some 4⟩], quote := "pays in full for a private" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.11», "b/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.11», "b/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.11», "b/iii", some 4⟩, rules := [{ kind := .duty, who := "Medicare", what := "pay for private room until isolation not required or accommodations available", when := "isolation required or semiprivate/ward accommodations occupied", refs := [⟨UsLaw.Cfr.T42.«s409.11», "b/i", some 2⟩, ⟨UsLaw.Cfr.T42.«s409.11», "b/iii", some 4⟩], quote := "Medicare pays for a private room" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.11», "i", some 5⟩, rules := [{ kind := .permission, who := "hospital or CAH", what := "charge patient difference between customary private and prevalent semiprivate charge", cond := ["conditions of paragraph (b)(1) not met", "private room requested after fee disclosure"], refs := [⟨UsLaw.Cfr.T42.«s409.11», "b/i", some 2⟩, ⟨UsLaw.Cfr.T42.«s409.11», "b/ii", some 3⟩, ⟨UsLaw.Cfr.T42.«s409.11», "b/iii", some 4⟩, ⟨UsLaw.Cfr.T42.«s409.11», "ii", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.11», "ii", some 6⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s409_12 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s409.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s409.12», "a", some 0⟩, rules := [{ kind := .duty, who := "Medicare", what := "pay for nursing, facilities, and medical social services as inpatient services", cond := ["ordinarily furnished by hospital or CAH for inpatient care"], exc := ["services of private duty nurse or attendant"], refs := [⟨UsLaw.Cfr.T42.«s409.12», "b", some 1⟩], quote := "Medicare pays for nursing and related" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.12», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Medicare", what := "pay for services of private duty nurse or attendant", quote := "Medicare does not pay for the" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s409_13 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s409.13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s409.13», "a", some 0⟩, rules := [{ kind := .duty, who := "Medicare", what := "pay for drugs and biologicals as inpatient services", cond := ["represent cost to hospital", "ordinarily furnished for inpatients", "furnished for inpatient use"], exc := ["limited supply medically necessary to facilitate departure"], refs := [⟨UsLaw.Cfr.T42.«s409.13», "b", some 4⟩], quote := "Medicare pays for drugs and biologicals" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.13», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Medicare", what := "pays for drugs and biologicals as inpatient hospital services", cond := ["cost to hospital", "ordinarily furnished to inpatients", "furnished for use in hospital"], refs := [⟨UsLaw.Cfr.T42.«s409.13», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s409.13», "a/3", some 3⟩], quote := "They represent a cost to the hospital" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.13», "a/2", some 2⟩, rules := [{ kind := .effect, who := "Medicare", what := "pays for drugs and biologicals as inpatient hospital services", cond := ["ordinarily furnished to inpatients", "cost to hospital", "furnished for use in hospital"], refs := [⟨UsLaw.Cfr.T42.«s409.13», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s409.13», "a/3", some 3⟩], quote := "They are ordinarily furnished by the hospital" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.13», "a/3", some 3⟩, rules := [{ kind := .effect, who := "Medicare", what := "pays for drugs and biologicals as inpatient hospital services", cond := ["furnished for use in hospital", "cost to hospital", "ordinarily furnished to inpatients"], refs := [⟨UsLaw.Cfr.T42.«s409.13», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s409.13», "a/2", some 2⟩], quote := "They are furnished to an inpatient for" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.13», "b", some 4⟩, rules := [{ kind := .duty, who := "Medicare", what := "pay for limited supply of drugs for use outside hospital", cond := ["medically necessary to facilitate departure until continuing supply obtained"], quote := "Medicare pays for a limited supply" }] }],
+      { loc := ⟨UsLaw.Cfr.T42.«s418.25», "a", some 0⟩, rules := [{ kind := .duty, who := "hospice", what := "admit patient only on required physician recommendation with attending consultation", refs := [⟨UsLaw.Cfr.T42.«s418.3», "", none⟩], quote := "admits a patient only on the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.25», "b", some 1⟩, rules := [{ kind := .duty, who := "hospice medical director or physician member", what := "consider specified diagnostic and clinical information to certify terminal illness", refs := [⟨UsLaw.Cfr.T42.«s418.25», "b/1", some 2⟩, ⟨UsLaw.Cfr.T42.«s418.25», "b/2", some 3⟩, ⟨UsLaw.Cfr.T42.«s418.25», "b/3", some 4⟩, ⟨UsLaw.Cfr.T42.«s418.3», "", none⟩], quote := "must consider at least the following" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.25», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.25», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.25», "b/3", some 4⟩, rules := [] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s409_14 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s409.14»,
+noncomputable def c_s418_26 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s418.26»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s409.14», "a", some 0⟩, rules := [{ kind := .duty, who := "Medicare", what := "pay for supplies, appliances, and equipment as inpatient services", cond := ["ordinarily furnished to inpatients", "furnished for use in hospital or CAH"], exc := ["items to be used beyond stay"], refs := [⟨UsLaw.Cfr.T42.«s409.14», "b", some 3⟩], quote := "Medicare pays for supplies, appliances, and" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.14», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Medicare", what := "pays for supplies, appliances, and equipment as inpatient services", cond := ["ordinarily furnished to inpatients", "furnished to inpatients for use in hospital"], refs := [⟨UsLaw.Cfr.T42.«s409.14», "a/2", some 2⟩], quote := "They are ordinarily furnished by the hospital" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.14», "a/2", some 2⟩, rules := [{ kind := .effect, who := "Medicare", what := "pays for supplies, appliances, and equipment as inpatient services", cond := ["furnished to inpatients for use in hospital", "ordinarily furnished to inpatients"], refs := [⟨UsLaw.Cfr.T42.«s409.14», "a/1", some 1⟩], quote := "They are furnished to inpatients for use" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.14», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.14», "b/1", some 4⟩, rules := [{ kind := .duty, who := "Medicare", what := "pay for items to be used beyond hospital or CAH stay", cond := ["beneficiary must continue using item after leaving"], quote := "pays for items to be used" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.14», "b/2", some 5⟩, rules := [{ kind := .duty, who := "Medicare", what := "pay for items to be used beyond hospital or CAH stay", cond := ["medically necessary to permit departure until continuing supply obtained"], quote := "medically necessary to permit or facilitate" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+      { loc := ⟨UsLaw.Cfr.T42.«s418.26», "a", some 0⟩, rules := [{ kind := .permission, who := "hospice", what := "discharge a patient", cond := ["patient moves, is no longer terminal, or disruptive under policy"], refs := [⟨UsLaw.Cfr.T42.«s418.26», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s418.26», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s418.26», "a/3", some 3⟩], quote := "A hospice may discharge a patient" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.26», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.26», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.26», "a/3", some 3⟩, rules := [{ kind := .duty, who := "hospice", what := "satisfy pre-discharge procedures before seeking discharge for cause", refs := [⟨UsLaw.Cfr.T42.«s418.26», "a/3/i", some 4⟩, ⟨UsLaw.Cfr.T42.«s418.26», "a/3/ii", some 5⟩, ⟨UsLaw.Cfr.T42.«s418.26», "a/3/iii", some 6⟩, ⟨UsLaw.Cfr.T42.«s418.26», "a/3/iv", some 7⟩], quote := "hospice must do the following before" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.26», "a/3/i", some 4⟩, rules := [{ kind := .duty, who := "hospice", what := "advise patient that discharge for cause is being considered", quote := "Advise the patient that a discharge" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.26», "a/3/ii", some 5⟩, rules := [{ kind := .duty, who := "hospice", what := "make serious effort to resolve problems presented by patient", quote := "Make a serious effort to resolve" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.26», "a/3/iii", some 6⟩, rules := [{ kind := .duty, who := "hospice", what := "ascertain proposed discharge is not due to using necessary services", quote := "Ascertain that the patient's proposed discharge" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.26», "a/3/iv", some 7⟩, rules := [{ kind := .duty, who := "hospice", what := "document problems and resolution efforts in medical records", quote := "Document the problem(s) and efforts made" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.26», "b", some 8⟩, rules := [{ kind := .duty, who := "hospice", what := "obtain written physician discharge order prior to discharge", refs := [⟨UsLaw.Cfr.T42.«s418.26», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s418.3», "", none⟩], quote := "must obtain a written physician's discharge" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.26», "c", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.26», "c/1", some 10⟩, rules := [{ kind := .effect, who := "individual", what := "loses Medicare coverage for hospice care upon discharge", exc := ["immediate transfer to another hospice"], quote := "Is no longer covered under Medicare" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.26», "c/2", some 11⟩, rules := [{ kind := .effect, who := "individual", what := "resumes Medicare coverage of waived benefits upon discharge", exc := ["immediate transfer to another hospice"], refs := [⟨UsLaw.Cfr.T42.«s418.24», "g", some 39⟩], quote := "Resumes Medicare coverage of the benefits" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.26», "c/3", some 12⟩, rules := [{ kind := .permission, who := "individual", what := "elect hospice care at any time if eligible", quote := "May at any time elect to" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.26», "d/1", some 14⟩, rules := [{ kind := .duty, who := "hospice", what := "maintain discharge planning process accounting for stabilization or change", quote := "must have in place a discharge" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.26», "d/2", some 15⟩, rules := [{ kind := .duty, who := "hospice", what := "include family counseling, education, or other services in discharge planning", quote := "discharge planning process must include planning" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.26», "e", some 16⟩, rules := [{ kind := .duty, who := "hospice", what := "file termination notice with Medicare contractor within 5 calendar days", exc := ["final claim already filed"], quote := "must file a notice of termination/revocation" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16] }
 
-noncomputable def c_s409_15 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s409.15»,
+noncomputable def c_s418_28 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s418.28»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s409.15», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.15», "a", some 0⟩, rules := [{ kind := .definition, who := "inpatient hospital or inpatient CAH services", what := "includes medical or surgical services by intern/resident under approved medical/osteopathic program", quote := "under a teaching program approved by" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.15», "b", some 1⟩, rules := [{ kind := .definition, who := "inpatient hospital or inpatient CAH services", what := "includes medical or surgical services by dental intern/resident under approved dental program", quote := "under a teaching program approved by" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.15», "c", some 2⟩, rules := [{ kind := .definition, who := "inpatient hospital or inpatient CAH services", what := "includes medical or surgical services by podiatry intern/resident under approved podiatry program", quote := "under a teaching program approved by" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s409_16 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s409.16»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s409.16», "", none⟩, rules := [{ kind := .effect, who := "diagnostic or therapeutic services", what := "deemed inpatient hospital or CAH services", cond := ["furnished by/under arrangements", "billed through facility", "ordinarily furnished to inpatients"], refs := [⟨UsLaw.Cfr.T42.«s409.16», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s409.16», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s409.16», "c", some 2⟩, ⟨UsLaw.Cfr.T42.«s409.12», "", none⟩, ⟨UsLaw.Cfr.T42.«s409.13», "", none⟩, ⟨UsLaw.Cfr.T42.«s409.14», "", none⟩], quote := "considered as inpatient hospital or inpatient" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.16», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.16», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.16», "c", some 2⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s409_17 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s409.17»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s409.17», "a/1", some 1⟩, rules := [{ kind := .duty, who := "provider", what := "furnish PT, OT, or SLP services only by qualified professionals", quote := "must be furnished by qualified physical" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.17», "a/2", some 2⟩, rules := [{ kind := .duty, who := "provider", what := "furnish PT, OT, or SLP services under compliant treatment plan", refs := [⟨UsLaw.Cfr.T42.«s409.17», "b", some 3⟩, ⟨UsLaw.Cfr.T42.«s409.17», "c", some 9⟩, ⟨UsLaw.Cfr.T42.«s409.17», "d", some 12⟩], quote := "must be furnished under a plan" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.17», "b", some 3⟩, rules := [{ kind := .duty, who := "provider", what := "establish plan before treatment begins by authorized professional", refs := [⟨UsLaw.Cfr.T42.«s409.17», "b/1", some 4⟩, ⟨UsLaw.Cfr.T42.«s409.17», "b/2", some 5⟩, ⟨UsLaw.Cfr.T42.«s409.17», "b/3", some 6⟩, ⟨UsLaw.Cfr.T42.«s409.17», "b/4", some 7⟩, ⟨UsLaw.Cfr.T42.«s409.17», "b/5", some 8⟩], quote := "must be established before treatment begins" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.17», "b/1", some 4⟩, rules := [{ kind := .permission, who := "physician", what := "establish therapy plan of care before treatment begins", refs := [⟨UsLaw.Cfr.T42.«s409.17», "b/2", some 5⟩, ⟨UsLaw.Cfr.T42.«s409.17», "b/3", some 6⟩, ⟨UsLaw.Cfr.T42.«s409.17», "b/4", some 7⟩, ⟨UsLaw.Cfr.T42.«s409.17», "b/5", some 8⟩], quote := "A physician." }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.17», "b/2", some 5⟩, rules := [{ kind := .permission, who := "nurse practitioner, clinical nurse specialist, or physician assistant", what := "establish therapy plan of care before treatment begins", refs := [⟨UsLaw.Cfr.T42.«s409.17», "b/1", some 4⟩, ⟨UsLaw.Cfr.T42.«s409.17», "b/3", some 6⟩, ⟨UsLaw.Cfr.T42.«s409.17», "b/4", some 7⟩, ⟨UsLaw.Cfr.T42.«s409.17», "b/5", some 8⟩], quote := "A nurse practitioner, a clinical nurse specialist" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.17», "b/3", some 6⟩, rules := [{ kind := .permission, who := "physical therapist", what := "establish physical therapy plan before treatment begins", cond := ["furnishing the physical therapy services"], refs := [⟨UsLaw.Cfr.T42.«s409.17», "b/1", some 4⟩, ⟨UsLaw.Cfr.T42.«s409.17», "b/2", some 5⟩], quote := "The physical therapist furnishing the physical therapy" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.17», "b/4", some 7⟩, rules := [{ kind := .permission, who := "speech-language pathologist", what := "establish speech-language pathology plan before treatment begins", cond := ["furnishing speech-language pathology services"], refs := [⟨UsLaw.Cfr.T42.«s409.17», "b/1", some 4⟩, ⟨UsLaw.Cfr.T42.«s409.17», "b/2", some 5⟩], quote := "A speech-language pathologist furnishing the speech-language" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.17», "b/5", some 8⟩, rules := [{ kind := .permission, who := "occupational therapist", what := "establish occupational therapy plan before treatment begins", cond := ["furnishing occupational therapy services"], refs := [⟨UsLaw.Cfr.T42.«s409.17», "b/1", some 4⟩, ⟨UsLaw.Cfr.T42.«s409.17», "b/2", some 5⟩], quote := "An occupational therapist furnishing the occupational" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.17», "c", some 9⟩, rules := [{ kind := .duty, who := "plan", what := "prescribe type, amount, frequency, duration, diagnosis, and anticipated goals", refs := [⟨UsLaw.Cfr.T42.«s409.17», "c/1", some 10⟩, ⟨UsLaw.Cfr.T42.«s409.17», "c/2", some 11⟩], quote := "Prescribes the type, amount, frequency" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.17», "c/1", some 10⟩, rules := [{ kind := .duty, who := "plan", what := "prescribe type, amount, frequency, and duration of therapy services", quote := "Prescribes the type, amount, frequency, and" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.17», "c/2", some 11⟩, rules := [{ kind := .duty, who := "plan", what := "indicate diagnosis and anticipated goals", quote := "Indicates the diagnosis and anticipated goals." }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.17», "d", some 12⟩, rules := [{ kind := .duty, who := "provider", what := "implement plan changes in accordance with provider policies and procedures", quote := "Any changes in the plan are" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s409_18 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s409.18»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s409.18», "a", some 0⟩, rules := [{ kind := .duty, who := "Medicare", what := "pay for kidney transplantation surgery only if in approved center", quote := "Medicare pays for kidney transplantation surgery" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.18», "b", some 1⟩, rules := [{ kind := .duty, who := "Medicare", what := "pay for donor evaluation, preparation, donation, and recovery services", cond := ["kidney intended for ESRD individual entitled to Medicare"], refs := [⟨UsLaw.Cfr.T42.«s409.18», "b/1", some 2⟩, ⟨UsLaw.Cfr.T42.«s409.18», "b/2", some 3⟩], quote := "Medicare pays for services related to" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.18», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.18», "b/2", some 3⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s409_2 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s409.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s409.2», "", none⟩, rules := [{ kind := .purpose, who := "subparts A through G", what := "describe Medicare Part A benefits and beneficiary payment limitations", scope := "/us/cfr/t42/pt409/sbptA, /us/cfr/t42/pt409/sbptG", quote := "Subparts A through G of this" }] }],
-    worded := [none] }
-
-noncomputable def c_s409_20 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s409.20»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s409.20», "a", some 0⟩, rules := [{ kind := .definition, who := "posthospital SNF care", what := "specified services furnished to inpatient of participating SNF or swing-bed facility", quote := "posthospital SNF care” means the following" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.20», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.20», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.20», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.20», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.20», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.20», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.20», "a/7", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.20», "b", some 8⟩, rules := [{ kind := .definition, who := "posthospital SNF care", what := "excludes services not included as inpatient hospital services or not generally provided", refs := [⟨UsLaw.Cfr.T42.«s409.11», "", none⟩, ⟨UsLaw.Cfr.T42.«s409.18», "", none⟩, ⟨UsLaw.Cfr.T42.«s409.21», "", none⟩, ⟨UsLaw.Cfr.T42.«s409.27», "", none⟩], quote := "No service is included as posthospital" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.20», "c", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.20», "c/1", some 10⟩, rules := [{ kind := .definition, who := "SNF and swing-bed hospital", what := "terms applied when context applies to particular facility", scope := "/us/cfr/t42/s409.21, /us/cfr/t42/s409.36", quote := "SNF and swing-bed hospital are" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.20», "c/2", some 11⟩, rules := [{ kind := .definition, who := "facility", what := "both SNFs and swing-bed hospitals", scope := "/us/cfr/t42/s409.21, /us/cfr/t42/s409.36", quote := "term facility is used to mean" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.20», "c/3", some 12⟩, rules := [{ kind := .definition, who := "swing-bed hospital", what := "includes CAH with swing-bed approval under part 485 subpart F", scope := "/us/cfr/t42/s409.21, /us/cfr/t42/s409.36", quote := "includes a CAH with swing-bed" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.20», "c/4", some 13⟩, rules := [{ kind := .definition, who := "post-hospital SNF care", what := "includes SNF care not following hospital stay for eligible M+C enrollee", scope := "/us/cfr/t42/s409.21, /us/cfr/t42/s409.36", refs := [⟨UsLaw.Cfr.T42.«s422.4», "", none⟩, ⟨UsLaw.Cfr.T42.«s422.101», "c", some 18⟩], quote := "includes SNF care that does not" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s409_21 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s409.21»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s409.21», "a", some 0⟩, rules := [{ kind := .duty, who := "Medicare", what := "pay for nursing care as posthospital SNF care", when := "provided by or supervised by registered professional nurse", quote := "Medicare pays for nursing care as" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.21», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Medicare", what := "pay for services of private duty nurse or attendant", quote := "Medicare does not pay for the" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s409_22 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s409.22»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s409.22», "a", some 0⟩, rules := [{ kind := .duty, who := "Medicare Part A", what := "pay in full for semiprivate or ward accommodations", exc := ["applicable deductible and coinsurance amounts"], quote := "Medicare Part A pays in full" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.22», "b", some 1⟩, rules := [{ kind := .duty, who := "Medicare", what := "pay in full for private room", cond := ["patient requires isolation", "SNF lacks semiprivate/ward", "or semiprivate/ward fully occupied"], exc := ["applicable coinsurance amounts"], refs := [⟨UsLaw.Cfr.T42.«s409.22», "b/i", some 2⟩, ⟨UsLaw.Cfr.T42.«s409.22», "b/ii", some 3⟩, ⟨UsLaw.Cfr.T42.«s409.22», "b/iii", some 4⟩], quote := "Medicare pays in full for a" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.22», "b/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.22», "b/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.22», "b/iii", some 4⟩, rules := [{ kind := .duty, who := "Medicare", what := "pay for private room until isolation unneeded or accommodations available", when := "isolation required or semiprivate/ward accommodations occupied", refs := [⟨UsLaw.Cfr.T42.«s409.22», "b/i", some 2⟩, ⟨UsLaw.Cfr.T42.«s409.22», "b/iii", some 4⟩], quote := "Medicare pays for a private room" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.22», "i", some 5⟩, rules := [{ kind := .permission, who := "facility", what := "charge patient difference between customary private and prevalent semiprivate charge", cond := ["conditions of paragraph (b)(1) not met", "private room requested after fee disclosure"], refs := [⟨UsLaw.Cfr.T42.«s409.22», "b/i", some 2⟩, ⟨UsLaw.Cfr.T42.«s409.22», "b/ii", some 3⟩, ⟨UsLaw.Cfr.T42.«s409.22», "b/iii", some 4⟩, ⟨UsLaw.Cfr.T42.«s409.22», "ii", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.22», "ii", some 6⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s409_23 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s409.23»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s409.23», "", none⟩, rules := [{ kind := .duty, who := "Medicare", what := "pay for PT, OT, or SLP as posthospital SNF care", cond := ["furnished and billed by facility", "by qualified personnel", "under compliant plan"], refs := [⟨UsLaw.Cfr.T42.«s409.23», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s409.23», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s409.23», "c", some 2⟩, ⟨UsLaw.Cfr.T42.«s409.17», "b", some 3⟩], quote := "Medicare pays for physical therapy, occupational" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.23», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.23», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.23», "c", some 2⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s409_24 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s409.24»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s409.24», "", none⟩, rules := [{ kind := .duty, who := "Medicare", what := "pay for medical social services as posthospital SNF care", refs := [⟨UsLaw.Cfr.T42.«s409.24», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s409.24», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s409.24», "c", some 2⟩], quote := "Medicare pays for medical social services" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.24», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.24», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.24», "c", some 2⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s409_25 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s409.25»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s409.25», "a", some 0⟩, rules := [{ kind := .duty, who := "Medicare", what := "pay for drugs and biologicals as posthospital SNF care", cond := ["represent cost", "ordinarily furnished to inpatients", "furnished for inpatient use"], exc := ["limited departure supply medically necessary"], refs := [⟨UsLaw.Cfr.T42.«s409.25», "b", some 4⟩], quote := "Medicare pays for drugs and biologicals" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.25», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.25», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.25», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.25», "b", some 4⟩, rules := [{ kind := .duty, who := "Medicare", what := "pay for limited supply of drugs for use outside facility", cond := ["medically necessary to facilitate departure until continuing supply obtained"], quote := "Medicare pays for a limited supply" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.25», "c", some 5⟩, rules := [{ kind := .duty, who := "Medicare", what := "pay for supplies, appliances, equipment as posthospital SNF care", cond := ["ordinarily furnished to inpatients", "furnished for use in facility"], exc := ["items used after leaving"], refs := [⟨UsLaw.Cfr.T42.«s409.25», "d", some 8⟩], quote := "Medicare pays for supplies, appliances, and" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.25», "c/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.25», "c/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.25», "d", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.25», "d/1", some 9⟩, rules := [{ kind := .duty, who := "Medicare", what := "pay for items used after leaving facility", cond := ["beneficiary must continue to use item after leaving"], quote := "must continue to use after leaving" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.25», "d/2", some 10⟩, rules := [{ kind := .duty, who := "Medicare", what := "pay for items used after leaving facility", cond := ["medically necessary to facilitate departure until continuing supply obtained"], quote := "necessary to permit or facilitate the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s409_26 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s409.26»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s409.26», "a", some 0⟩, rules := [{ kind := .duty, who := "Medicare", what := "pay for intern/resident medical services as posthospital SNF care", cond := ["under approved program", "in transfer agreement hospital or swing-bed hospital"], refs := [⟨UsLaw.Cfr.T42.«s409.26», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s409.26», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s409.15», "", none⟩, ⟨UsLaw.Cfr.T42.«s483.70», "j", some 51⟩], quote := "Medicare pays for medical services that" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.26», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.26», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.26», "b", some 3⟩, rules := [{ kind := .duty, who := "Medicare", what := "pay for other diagnostic or therapeutic services as posthospital SNF care", cond := ["provided by transfer agreement hospital or swing-bed hospital/CAH"], refs := [⟨UsLaw.Cfr.T42.«s409.26», "b/1", some 4⟩, ⟨UsLaw.Cfr.T42.«s409.26», "b/2", some 5⟩, ⟨UsLaw.Cfr.T42.«s409.26», "a/1", some 1⟩], quote := "Medicare pays for other diagnostic or" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.26», "b/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.26», "b/2", some 5⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s409_27 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s409.27»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s409.27», "", none⟩, rules := [{ kind := .duty, who := "Medicare", what := "pay for other diagnostic and therapeutic services generally provided by SNFs", refs := [⟨UsLaw.Cfr.T42.«s409.27», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s409.27», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s409.27», "c", some 2⟩, ⟨UsLaw.Cfr.T42.«s409.21», "", none⟩, ⟨UsLaw.Cfr.T42.«s409.26», "", none⟩], quote := "Medicare pays as posthospital SNF care" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.27», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.27», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.27», "c", some 2⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s409_3 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s409.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s409.3», "", none⟩, rules := [{ kind := .definition, who := "Arrangements", what := "provider arrangement discharging liability of beneficiary or other person", scope := "/us/cfr/t42/pt409", quote := "Arrangements means arrangements which provide that" },
-        { kind := .definition, who := "Covered", what := "services for which law and regulations authorize payment", scope := "/us/cfr/t42/pt409", quote := "Covered refers to services for which" },
-        { kind := .definition, who := "Nominal charge provider", what := "provider furnishing services free or at nominal charge meeting criteria", scope := "/us/cfr/t42/pt409", quote := "Nominal charge provider means a provider" },
-        { kind := .definition, who := "Participating", what := "hospital or facility meeting conditions and having Medicare provider agreement", scope := "/us/cfr/t42/pt409", quote := "Participating refers to a hospital or" },
-        { kind := .definition, who := "Qualified hospital", what := "facility satisfying paragraphs (a) through (e)", scope := "/us/cfr/t42/pt409", refs := [⟨UsLaw.Cfr.T42.«s409.3», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s409.3», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s409.3», "c", some 2⟩, ⟨UsLaw.Cfr.T42.«s409.3», "d", some 3⟩, ⟨UsLaw.Cfr.T42.«s409.3», "e", some 4⟩], quote := "Qualified hospital means a facility that" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.3», "a", some 0⟩, rules := [{ kind := .procedure, who := "Qualified hospital", what := "primarily provide inpatient diagnosis, treatment, and care or rehabilitation", refs := [⟨UsLaw.Cfr.T42.«s409.3», "", none⟩], quote := "primarily engaged in providing, by or" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.3», "b", some 1⟩, rules := [{ kind := .procedure, who := "Qualified hospital", what := "not be primarily engaged in skilled nursing inpatient care", refs := [⟨UsLaw.Cfr.T42.«s409.3», "", none⟩], quote := "not primarily engaged in providing skilled" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.3», "c", some 2⟩, rules := [{ kind := .procedure, who := "Qualified hospital", what := "provide 24-hour nursing service under section 1861(e)(5)", refs := [⟨UsLaw.Cfr.T42.«s409.3», "", none⟩], quote := "Provides 24-hour nursing service in" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.3», "d", some 3⟩, rules := [{ kind := .procedure, who := "Qualified hospital", what := "be licensed or approved by State or local agency", cond := ["hospital is a U.S. hospital"], refs := [⟨UsLaw.Cfr.T42.«s409.3», "", none⟩], quote := "licensed, or approved as meeting the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.3», "e", some 4⟩, rules := [{ kind := .procedure, who := "Qualified hospital", what := "be licensed by foreign agency and accredited or equivalent", cond := ["hospital is a foreign hospital"], refs := [⟨UsLaw.Cfr.T42.«s409.3», "", none⟩], quote := "licensed, or approved as meeting the standard" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s409_30 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s409.30»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s409.30», "", none⟩, rules := [{ kind := .effect, who := "posthospital SNF care", what := "covered only if beneficiary meets requirements and needs/receives covered care", refs := [⟨UsLaw.Cfr.T42.«s409.30», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s409.30», "b", some 3⟩, ⟨UsLaw.Cfr.T42.«s409.31», "", none⟩], quote := "covered only if the beneficiary meets" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.30», "a", some 0⟩, rules := [{ kind := .duty, who := "beneficiary", what := "meet pre-admission hospital stay and discharge age/entitlement requirements", refs := [⟨UsLaw.Cfr.T42.«s409.30», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s409.30», "a/2", some 2⟩], quote := "The beneficiary must—" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.30», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.30», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.30», "b", some 3⟩, rules := [{ kind := .duty, who := "beneficiary", what := "be admitted and receive needed care within 30 calendar days", exc := ["medically appropriate delay", "or enrolled in qualifying M+C plan"], refs := [⟨UsLaw.Cfr.T42.«s409.30», "b/i", some 4⟩, ⟨UsLaw.Cfr.T42.«s409.30», "b/ii", some 5⟩], quote := "admitted to the facility, and receive" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.30», "b/i", some 4⟩, rules := [{ kind := .permission, who := "beneficiary", what := "be admitted when medically appropriate to begin active course of treatment", cond := ["SNF care not medically appropriate within 30 days or M+C enrollee"], quote := "may be admitted at the time" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.30», "b/ii", some 5⟩, rules := [{ kind := .effect, who := "M+C enrollee", what := "deemed to meet admission and level of care requirements for stay", cond := ["enrolled in qualifying M+C plan upon SNF admission"], refs := [⟨UsLaw.Cfr.T42.«s409.30», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s409.30», "b", some 3⟩, ⟨UsLaw.Cfr.T42.«s409.31», "b/2", some 6⟩, ⟨UsLaw.Cfr.T42.«s422.4», "", none⟩, ⟨UsLaw.Cfr.T42.«s422.101», "c", some 18⟩], quote := "considered to have met the requirements" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s409_31 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s409.31»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s409.31», "a", some 0⟩, rules := [{ kind := .definition, who := "skilled nursing and skilled rehabilitation services", what := "services ordered by physician, requiring technical/professional skills, furnished/supervised by them", refs := [⟨UsLaw.Cfr.T42.«s409.31», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s409.31», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s409.31», "a/3", some 3⟩], quote := "skilled nursing and skilled rehabilitation services" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.31», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.31», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.31», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.31», "b/1", some 5⟩, rules := [{ kind := .duty, who := "beneficiary", what := "require skilled nursing or rehabilitation services on a daily basis", quote := "must require skilled nursing or skilled" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.31», "b/2", some 6⟩, rules := [{ kind := .duty, who := "beneficiary", what := "receive skilled services for condition treated inpatient or arising during stay", refs := [⟨UsLaw.Cfr.T42.«s409.31», "b/2/i", some 7⟩, ⟨UsLaw.Cfr.T42.«s409.31», "b/2/ii", some 8⟩, ⟨UsLaw.Cfr.T42.«s409.31», "b/2/iii", some 9⟩], quote := "services must be furnished for a" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.31», "b/2/i", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.31», "b/2/ii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.31», "b/2/iii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.31», "b/3", some 10⟩, rules := [{ kind := .duty, who := "beneficiary", what := "require daily skilled services practically providable only inpatient in SNF", quote := "can only be provided in a" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s409_32 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s409.32»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s409.32», "a", some 0⟩, rules := [{ kind := .definition, who := "skilled service", what := "service inherently complex requiring performance or supervision by professional or technical personnel", quote := "To be considered a skilled service" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.32», "b", some 1⟩, rules := [{ kind := .effect, who := "nonskilled service", what := "considered skilled service when special complications require skilled personnel", cond := ["complications and services documented by orders and notes"], quote := "may be considered skilled because it" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.32», "c", some 2⟩, rules := [{ kind := .effect, who := "restoration potential", what := "not deciding factor in determining whether skilled services are needed", refs := [⟨UsLaw.Cfr.T42.«s409.33», "", none⟩], quote := "not the deciding factor in determining" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s409_33 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s409.33»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s409.33», "a", some 0⟩, rules := [{ kind := .effect, who := "patient care plan management", what := "constitute skilled services", cond := ["condition requires technical or professional personnel"], quote := "constitute skilled services when, because" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.33», "ii", some 1⟩, rules := [{ kind := .effect, who := "patient care services", what := "constitute skilled or non-skilled services", quote := "constitute skilled services when the skills" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.33», "ii/1", some 2⟩, rules := [{ kind := .effect, who := "oral medications, eye drops, ointments", what := "not skilled services", exc := ["specified in § 409.32(b)"], refs := [⟨UsLaw.Cfr.T42.«s409.32», "b", some 1⟩], quote := "Administration of routine oral medications" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.33», "ii/2", some 3⟩, rules := [{ kind := .effect, who := "care of colostomy and ileostomy", what := "not skilled services", exc := ["specified in § 409.32(b)"], refs := [⟨UsLaw.Cfr.T42.«s409.32», "b", some 1⟩], quote := "General maintenance care of colostomy" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.33», "ii/3", some 4⟩, rules := [{ kind := .effect, who := "routine bladder catheter care", what := "not skilled services", exc := ["specified in § 409.32(b)"], refs := [⟨UsLaw.Cfr.T42.«s409.32», "b", some 1⟩], quote := "Routine services to maintain satisfactory functioning" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.33», "ii/4", some 5⟩, rules := [{ kind := .effect, who := "noninfected dressing changes", what := "not skilled services", exc := ["specified in § 409.32(b)"], refs := [⟨UsLaw.Cfr.T42.«s409.32», "b", some 1⟩], quote := "Changes of dressings for noninfected postoperative" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.33», "ii/5", some 6⟩, rules := [{ kind := .effect, who := "prophylactic and palliative skin care", what := "not skilled services", exc := ["specified in § 409.32(b)"], refs := [⟨UsLaw.Cfr.T42.«s409.32», "b", some 1⟩], quote := "Prophylactic and palliative skin care" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.33», "ii/6", some 7⟩, rules := [{ kind := .effect, who := "routine incontinent patient care", what := "not skilled services", exc := ["specified in § 409.32(b)"], refs := [⟨UsLaw.Cfr.T42.«s409.32», "b", some 1⟩], quote := "Routine care of the incontinent patient" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.33», "ii/7", some 8⟩, rules := [{ kind := .effect, who := "plaster cast maintenance", what := "not skilled services", exc := ["specified in § 409.32(b)"], refs := [⟨UsLaw.Cfr.T42.«s409.32», "b", some 1⟩], quote := "General maintenance care in connection" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.33», "ii/8", some 9⟩, rules := [{ kind := .effect, who := "brace routine care", what := "not skilled services", exc := ["specified in § 409.32(b)"], refs := [⟨UsLaw.Cfr.T42.«s409.32», "b", some 1⟩], quote := "Routine care in connection with braces" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.33», "ii/9", some 10⟩, rules := [{ kind := .effect, who := "heat as palliative measure", what := "not skilled services", exc := ["specified in § 409.32(b)"], refs := [⟨UsLaw.Cfr.T42.«s409.32», "b", some 1⟩], quote := "Use of heat as a palliative" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.33», "ii/10", some 11⟩, rules := [{ kind := .effect, who := "routine medical gas administration", what := "not skilled services", exc := ["specified in § 409.32(b)"], refs := [⟨UsLaw.Cfr.T42.«s409.32», "b", some 1⟩], quote := "Routine administration of medical gases after" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.33», "ii/11", some 12⟩, rules := [{ kind := .effect, who := "dressing, eating, toileting assistance", what := "not skilled services", exc := ["specified in § 409.32(b)"], refs := [⟨UsLaw.Cfr.T42.«s409.32», "b", some 1⟩], quote := "Assistance in dressing, eating, and going" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.33», "ii/12", some 13⟩, rules := [{ kind := .effect, who := "bed turning and positioning", what := "not skilled services", exc := ["specified in § 409.32(b)"], refs := [⟨UsLaw.Cfr.T42.«s409.32», "b", some 1⟩], quote := "Periodic turning and positioning in bed" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.33», "ii/13", some 14⟩, rules := [{ kind := .effect, who := "exercise general supervision", what := "not skilled services", exc := ["specified in § 409.32(b)"], refs := [⟨UsLaw.Cfr.T42.«s409.32», "b", some 1⟩], quote := "General supervision of exercises which have" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s409_34 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s409.34»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s409.34», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.34», "a/1", some 1⟩, rules := [{ kind := .effect, who := "skilled nursing or rehabilitation services", what := "must be needed and provided 7 days weekly", refs := [⟨UsLaw.Cfr.T42.«s409.31», "b/1", some 5⟩], quote := "must be needed and provided 7" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.34», "a/2", some 2⟩, rules := [{ kind := .effect, who := "skilled rehabilitation services", what := "must be needed and provided at least 5 days weekly", cond := ["not available 7 days a week"], refs := [⟨UsLaw.Cfr.T42.«s409.31», "b/1", some 5⟩], quote := "must be needed and provided at" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.34», "b", some 3⟩, rules := [{ kind := .effect, who := "break in rehabilitation services", what := "does not preclude coverage", cond := ["discharge would not be practical"], quote := "will not preclude coverage if discharge" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s409_35 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s409.35»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s409.35», "a", some 0⟩, rules := [{ kind := .procedure, who := "determination maker", what := "must consider patient condition and feasible alternatives without Medicare payment availability", refs := [⟨UsLaw.Cfr.T42.«s409.31», "b/3", some 10⟩], quote := "consideration must be given to the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.35», "b", some 1⟩, rules := [{ kind := .effect, who := "inpatient care", what := "meets practical matter criteria", quote := "Inpatient care would be required “as" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s409_36 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s409.36»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s409.36», "", none⟩, rules := [{ kind := .right, who := "beneficiary discharged from SNF", what := "is entitled to additional posthospital SNF services in benefit period", cond := ["readmitted within 30 days or re-hospitalized for 3 days"], refs := [⟨UsLaw.Cfr.T42.«s409.36», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s409.36», "b", some 1⟩], quote := "not entitled to additional services of" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.36», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.36», "b", some 1⟩, rules := [] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s409_40 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s409.40»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s409.40», "", none⟩, rules := [{ kind := .purpose, who := "subpart", what := "implements payment requirements for home health services", quote := "This subpart implements sections 1814(a)(2)(C), 1835(a)(2)(A)," }] }],
-    worded := [none] }
-
-noncomputable def c_s409_41 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s409.41»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s409.41», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.41», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.41», "a/1", some 1⟩, rules := [{ kind := .effect, who := "home health services", what := "qualify for payment", cond := ["furnished by HHA meeting conditions of participation"], quote := "Meets the conditions of participation for" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.41», "a/2", some 2⟩, rules := [{ kind := .effect, who := "home health services", what := "qualify for payment", cond := ["furnished by HHA with effective Medicare provider agreement"], quote := "Has in effect a Medicare provider" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.41», "b", some 3⟩, rules := [{ kind := .effect, who := "home health services", what := "qualify for payment", cond := ["meeting certification and recertification requirements of § 424.22"], refs := [⟨UsLaw.Cfr.T42.«s424.22», "", none⟩], quote := "certification and recertification requirements for home" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.41», "c", some 4⟩, rules := [{ kind := .effect, who := "home health services", what := "qualify for payment", cond := ["meeting requirements in §§ 409.42 through 409.47"], refs := [⟨UsLaw.Cfr.T42.«s409.42», "", none⟩, ⟨UsLaw.Cfr.T42.«s409.47», "", none⟩], quote := "All requirements contained in §§ 409.42" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s409_42 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s409.42»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s409.42», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.42», "a", some 0⟩, rules := [{ kind := .effect, who := "beneficiary", what := "qualifies for home health services coverage", cond := ["confined to home or qualifying institution"], quote := "The beneficiary must be confined to" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.42», "b", some 1⟩, rules := [{ kind := .effect, who := "beneficiary", what := "qualifies for home health services coverage", cond := ["under care of physician or allowed practitioner"], refs := [⟨UsLaw.Cfr.T42.«s484.2», "", none⟩], quote := "The beneficiary must be under the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.42», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.42», "c/1", some 3⟩, rules := [{ kind := .effect, who := "intermittent skilled nursing services", what := "qualify as needed skilled service for coverage", refs := [⟨UsLaw.Cfr.T42.«s409.32», "", none⟩, ⟨UsLaw.Cfr.T42.«s409.33», "a", some 0⟩], quote := "meet the criteria for skilled services" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.42», "c/1/i", some 4⟩, rules := [{ kind := .effect, who := "plan management and evaluation", what := "is skilled service only if licensed nurse required for safety", quote := "management and evaluation of a patient" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.42», "c/1/ii", some 5⟩, rules := [{ kind := .effect, who := "skilled education services", what := "cease to be considered skilled service", when := "apparent patient cannot be trained", quote := "skilled education services are no longer" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.42», "c/2", some 6⟩, rules := [{ kind := .effect, who := "physical therapy services", what := "qualify as needed skilled service for coverage", refs := [⟨UsLaw.Cfr.T42.«s409.44», "c", some 12⟩], quote := "Physical therapy services that meet the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.42», "c/3", some 7⟩, rules := [{ kind := .effect, who := "speech-language pathology services", what := "qualify as needed skilled service for coverage", refs := [⟨UsLaw.Cfr.T42.«s409.44», "c", some 12⟩], quote := "Speech-language pathology services that meet the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.42», "c/4", some 8⟩, rules := [{ kind := .effect, who := "occupational therapy services", what := "qualify as covered service under home health", refs := [⟨UsLaw.Cfr.T42.«s409.44», "c", some 12⟩, ⟨UsLaw.Cfr.T42.«s409.45», "d", some 24⟩], quote := "Occupational therapy services in the current" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.42», "d", some 9⟩, rules := [{ kind := .effect, who := "beneficiary", what := "qualifies for home health services coverage", cond := ["under plan of care meeting § 409.43 requirements"], refs := [⟨UsLaw.Cfr.T42.«s409.43», "", none⟩], quote := "must be under a plan of" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.42», "e", some 10⟩, rules := [{ kind := .effect, who := "home health services", what := "qualify for coverage", cond := ["furnished by or under arrangements with participating HHA"], quote := "must be furnished by, or under" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s409_43 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s409.43»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s409.43», "a", some 0⟩, rules := [{ kind := .duty, who := "certifying physician or allowed practitioner", what := "establish and periodically review individualized plan of care", quote := "individualized plan of care must be" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.43», "a/1", some 1⟩, rules := [{ kind := .effect, who := "HHA services", what := "are covered", cond := ["HHA acts upon plan of care meeting requirements"], quote := "HHA must be acting upon a" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.43», "a/2", some 2⟩, rules := [{ kind := .duty, who := "individualized plan of care", what := "specify services necessary to meet needs from comprehensive assessment", quote := "individualized plan of care must specify" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.43», "a/3/i", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.43», "a/3/i/A", some 5⟩, rules := [{ kind := .duty, who := "plan of care", what := "include disciplines, visit frequency and duration, and § 484.60(a) items", refs := [⟨UsLaw.Cfr.T42.«s484.60», "a", some 0⟩], quote := "plan of care must include all" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.43», "a/3/i/B", some 6⟩, rules := [{ kind := .prohibition, who := "remote patient monitoring or telecommunications", what := "must not substitute for ordered home visit or satisfy eligibility", refs := [⟨UsLaw.Cfr.T42.«s409.46», "e", some 4⟩], quote := "cannot substitute for a home visit" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.43», "a/3/ii", some 7⟩, rules := [{ kind := .duty, who := "HHA", what := "provide all care in accordance with plan of care", quote := "All care provided must be in" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.43», "b", some 8⟩, rules := [{ kind := .duty, who := "physician or allowed practitioner", what := "specify treatments, discipline, and frequency in orders", quote := "orders for services in the plan" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.43», "c", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.43», "c/i", some 10⟩, rules := [{ kind := .effect, who := "HHA", what := "may base request for anticipated payment on orders", refs := [⟨UsLaw.Cfr.T42.«s484.205», "", none⟩], quote := "request for the anticipated payment must" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.43», "c/i/A", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.43», "c/i/B", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.43», "c/i/C", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.43», "c/i/D", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.43», "c/ii", some 15⟩, rules := [{ kind := .effect, who := "HHA", what := "may base request for anticipated payment on signed physician referral", quote := "referral prescribing detailed orders for the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.43», "i", some 16⟩, rules := [{ kind := .duty, who := "physician or allowed practitioner", what := "sign and date plan of care before claim is submitted", refs := [⟨UsLaw.Cfr.T42.«s424.22», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.43», "ii", some 17⟩, rules := [{ kind := .duty, who := "physician or allowed practitioner", what := "sign and date any changes in plan of care", quote := "Any changes in the plan must" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.43», "ii/i", some 18⟩, rules := [{ kind := .duty, who := "physician or allowed practitioner", what := "review plan of care upon beneficiary elected transfer", quote := "Beneficiary elected transfer;" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.43», "ii/ii", some 19⟩, rules := [{ kind := .duty, who := "physician or allowed practitioner", what := "review plan of care upon significant change in condition", quote := "Significant change in condition; or" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.43», "ii/iii", some 20⟩, rules := [{ kind := .duty, who := "physician or allowed practitioner", what := "review plan of care if patient returns within 60 days", quote := "patient returns to home health care" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
-
-noncomputable def c_s409_44 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s409.44»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s409.44», "a", some 0⟩, rules := [{ kind := .procedure, who := "Medicare Administrative Contractor", what := "decide reasonable and necessary care based on beneficiary's individual medical condition", quote := "" },
-        { kind := .prohibition, who := "reviewer", what := "make coverage denial solely on general inferences or utilization data", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.44», "b/1", some 2⟩, rules := [{ kind := .definition, who := "Skilled nursing care", what := "services required by State law performed by nurse meeting criteria", refs := [⟨UsLaw.Cfr.T42.«s484.115», "", none⟩, ⟨UsLaw.Cfr.T42.«s409.32», "", none⟩, ⟨UsLaw.Cfr.T42.«s409.42», "c", some 2⟩, ⟨UsLaw.Cfr.T42.«s409.33», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.44», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "person determining nurse skill requirement", what := "consider inherent complexity, beneficiary condition, and accepted practice standards", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.44», "b/1/ii", some 4⟩, rules := [{ kind := .effect, who := "service", what := "is not skilled nursing service", cond := ["average nonmedical person can perform safely without direct supervision"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.44», "b/1/iii", some 5⟩, rules := [{ kind := .effect, who := "service performed by nurse", what := "retains skilled aspect despite teaching to beneficiary, family, or friends", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.44», "b/1/iv", some 6⟩, rules := [{ kind := .effect, who := "service", what := "is not skilled nursing service because no competent person is available", cond := ["average nonmedical person could perform it"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.44», "b/2", some 7⟩, rules := [{ kind := .duty, who := "skilled nursing care provider", what := "provide skilled nursing care on part-time or intermittent basis", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.44», "b/3", some 8⟩, rules := [{ kind := .duty, who := "skilled nursing service", what := "be reasonable and necessary for treatment of illness or injury", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.44», "b/3/i", some 9⟩, rules := [{ kind := .duty, who := "skilled nursing services", what := "be consistent with illness severity, medical needs, and practice standards", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.44», "b/3/ii", some 10⟩, rules := [{ kind := .duty, who := "skilled nursing care", what := "be reasonable within context of beneficiary's condition", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.44», "b/3/iii", some 11⟩, rules := [{ kind := .duty, who := "person determining skilled nursing necessity", what := "base determination solely on beneficiary's unique condition and individual needs", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.44», "c", some 12⟩, rules := [{ kind := .duty, who := "therapy services", what := "satisfy paragraphs (c)(1) and (2) criteria for coverage", refs := [⟨UsLaw.Cfr.T42.«s409.44», "c/1", some 13⟩, ⟨UsLaw.Cfr.T42.«s409.44», "c/2", some 18⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.44», "c/1", some 13⟩, rules := [{ kind := .duty, who := "therapy services", what := "relate directly and specifically to established treatment regimen treating condition", quote := "" },
-        { kind := .effect, who := "activities for general physical welfare", what := "are not physical therapy, occupational therapy, or speech-language pathology services", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.44», "c/1/i", some 14⟩, rules := [{ kind := .duty, who := "patient's plan of care", what := "describe therapy treatment course and therapy goals consistent with evaluation", quote := "" },
-        { kind := .duty, who := "qualified therapist and practitioner", what := "establish therapy goals in conjunction with physician or allowed practitioner", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.44», "c/1/ii", some 15⟩, rules := [{ kind := .duty, who := "patient's clinical record", what := "include documentation describing how therapy accords with professional practice standards", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.44», "c/1/iii", some 16⟩, rules := [{ kind := .duty, who := "plan of care therapy goals", what := "be measurable and pertain directly to illness, injury, and impairments", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.44», "c/1/iv", some 17⟩, rules := [{ kind := .duty, who := "patient's clinical record", what := "demonstrate function assessment method used objective measurements enabling successive comparison", quote := "" },
-        { kind := .permission, who := "qualified therapist", what := "use measurements assessing activities of daily living and cognitive factors", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.44», "c/2", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.44», "c/2/i", some 19⟩, rules := [{ kind := .duty, who := "therapy services", what := "be considered specific, safe, effective treatment under professional practice standards", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.44», "c/2/i/A", some 20⟩, rules := [{ kind := .duty, who := "qualified therapist", what := "initially assess and periodically reassess function using objective measurement", refs := [⟨UsLaw.Cfr.T42.«s409.44», "c/1/iv", some 17⟩], quote := "" },
-        { kind := .duty, who := "qualified therapist of each discipline", what := "perform assessment and periodic reassessments", cond := ["more than one therapy discipline provided"], quote := "" },
-        { kind := .duty, who := "provider", what := "document measurement results and therapy effectiveness in clinical record", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.44», "c/2/i/B", some 21⟩, rules := [{ kind := .duty, who := "qualified therapist", what := "provide therapy and functionally reassess patient at least every 30 days", when := "at least every 30 calendar days", refs := [⟨UsLaw.Cfr.T42.«s409.44», "c/2/i/A", some 20⟩], quote := "" },
-        { kind := .duty, who := "qualified therapist of each discipline", what := "provide therapy and functionally reassess patient at least every 30 days", cond := ["more than one discipline provided"], when := "at least every 30 calendar days", refs := [⟨UsLaw.Cfr.T42.«s409.44», "c/2/i/A", some 20⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.44», "c/2/i/C", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.44», "c/2/i/C/1", some 23⟩, rules := [{ kind := .right, who := "beneficiary", what := "receive coverage for therapy visits resuming with completed reassessment visit", cond := ["therapist completed reassessment", "c/2/i/C/2 met", "c/2/i/C/3 met"], refs := [⟨UsLaw.Cfr.T42.«s409.44», "c/2/i/C/2", some 24⟩, ⟨UsLaw.Cfr.T42.«s409.44», "c/2/i/C/3", some 25⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.44», "c/2/i/C/2", some 24⟩, rules := [{ kind := .duty, who := "qualified therapist", what := "determine if goals have been achieved or require updating", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.44», "c/2/i/C/3", some 25⟩, rules := [{ kind := .duty, who := "qualified therapist", what := "document measurement results and therapy effectiveness in clinical record", refs := [⟨UsLaw.Cfr.T42.«s409.44», "c/2/i/F", some 30⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.44», "c/2/i/D", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.44», "c/2/i/D/1", some 27⟩, rules := [{ kind := .duty, who := "qualified therapist and practitioner", what := "determine whether therapy is effective or discontinued if reassessment lacks progress", exc := ["maintenance therapy criteria met"], refs := [⟨UsLaw.Cfr.T42.«s409.44», "c/2/iii/B", some 41⟩, ⟨UsLaw.Cfr.T42.«s409.44», "c/2/iii/C", some 44⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.44», "c/2/i/D/2", some 28⟩, rules := [{ kind := .duty, who := "clinical record", what := "document supportable statement of expected goal attainment in predictable time", cond := ["therapy is to be continued"], refs := [⟨UsLaw.Cfr.T42.«s409.44», "c/2/iv/B/1", some 50⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.44», "c/2/i/E", some 29⟩, rules := [{ kind := .permission, who := "therapy assistants", what := "write clinical notes to supplement clinical record with required details", quote := "" },
-        { kind := .prohibition, who := "therapy assistants", what := "make clinical judgments about why progress was or was not made", quote := "" },
-        { kind := .duty, who := "therapy assistants", what := "report progress or therapy effectiveness objectively", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.44», "c/2/i/F", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.44», "c/2/i/F/1", some 31⟩, rules := [{ kind := .duty, who := "qualified therapist documentation", what := "include therapist assessment of therapy effectiveness relating to therapy goals", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.44», "c/2/i/F/2", some 32⟩, rules := [{ kind := .duty, who := "qualified therapist documentation", what := "include plans for continuing or discontinuing treatment", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.44», "c/2/i/F/3", some 33⟩, rules := [{ kind := .duty, who := "qualified therapist documentation", what := "include changes to goals or updated plan sent to practitioner", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.44», "c/2/i/F/4", some 34⟩, rules := [{ kind := .duty, who := "qualified therapist documentation", what := "include objective evidence or clinically supportable statement of expected progress", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.44», "c/2/ii", some 35⟩, rules := [{ kind := .duty, who := "therapy services", what := "require complexity safe and effective only by qualified therapist or supervised assistant", refs := [⟨UsLaw.Cfr.T42.«s484.115», "", none⟩], quote := "" },
-        { kind := .effect, who := "services not requiring therapist or assistant", what := "are not reasonable or necessary physical or occupational therapy services", quote := "" },
-        { kind := .effect, who := "services not requiring speech-language pathologist skills", what := "are not reasonable and necessary speech-language pathology services", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.44», "c/2/iii", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.44», "c/2/iii/A", some 37⟩, rules := [{ kind := .duty, who := "beneficiary's condition", what := "be expected to improve materially in reasonable period of time", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.44», "c/2/iii/A/1", some 38⟩, rules := [{ kind := .duty, who := "clinical record", what := "demonstrate patient is making improvement measured against condition at start", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.44», "c/2/iii/A/2", some 39⟩, rules := [{ kind := .effect, who := "therapy", what := "is not reasonable and necessary and not covered", cond := ["expected restorative potential is insignificant relative to required therapy"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.44», "c/2/iii/A/3", some 40⟩, rules := [{ kind := .effect, who := "services for transient easily reversible loss", what := "are not reasonable and necessary covered therapy services", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.44», "c/2/iii/B", some 41⟩, rules := [{ kind := .permission, who := "patient clinical condition", what := "require specialized therapist skills to design or establish maintenance program", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.44», "c/2/iii/B/1", some 42⟩, rules := [{ kind := .duty, who := "maintenance program establishment services", what := "include program design, instruction, and necessary periodic reevaluations by therapist", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.44», "c/2/iii/B/2", some 43⟩, rules := [{ kind := .duty, who := "qualified therapist", what := "establish maintenance program personally without an assistant", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.44», "c/2/iii/C", some 44⟩, rules := [{ kind := .right, who := "beneficiary", what := "receive coverage for reasonable and necessary maintenance program services", cond := ["c/2/iii/C/1 or c/2/iii/C/2 applies"], refs := [⟨UsLaw.Cfr.T42.«s409.44», "c/2/iii/C/1", some 45⟩, ⟨UsLaw.Cfr.T42.«s409.44», "c/2/iii/C/2", some 46⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.44», "c/2/iii/C/1", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.44», "c/2/iii/C/2", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.44», "c/2/iv", some 47⟩, rules := [{ kind := .duty, who := "therapy services amount, frequency, duration", what := "be reasonable and necessary as determined using accepted clinical standards", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.44», "c/2/iv/A", some 48⟩, rules := [{ kind := .duty, who := "plan of care or functional assessment", what := "document factors that influence amount, frequency, or duration of therapy", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.44», "c/2/iv/B", some 49⟩, rules := [{ kind := .duty, who := "clinical records", what := "include documentation using objective measures showing patient continues progressing toward goals", quote := "" },
-        { kind := .effect, who := "therapy services", what := "cease to be covered", exc := ["progress regresses or plateaus with documented justification", "maintenance therapy needed"], refs := [⟨UsLaw.Cfr.T42.«s409.44», "c/2/iv/B/1", some 50⟩, ⟨UsLaw.Cfr.T42.«s409.44», "c/2/iv/B/2", some 51⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.44», "c/2/iv/B/1", some 50⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.44», "c/2/iv/B/2", some 51⟩, rules := [] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51] }
-
-noncomputable def c_s409_45 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s409.45»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s409.45», "a", some 0⟩, rules := [{ kind := .right, who := "beneficiary", what := "receive coverage for dependent services", cond := ["beneficiary needs qualifying skilled services and meets qualifying criteria"], exc := ["furnished after final qualifying skilled service"], refs := [⟨UsLaw.Cfr.T42.«s409.44», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s409.44», "c", some 12⟩, ⟨UsLaw.Cfr.T42.«s409.42», "", none⟩], quote := "" },
-        { kind := .exemption, who := "dependent services furnished after final qualifying skilled service", what := "be covered", cond := ["not followed by skilled service due to inpatient admission, death, or unanticipated event"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.45», "b", some 1⟩, rules := [{ kind := .duty, who := "home health aide services", what := "meet requirements in paragraphs (b)(1) through (b)(3) to be covered", refs := [⟨UsLaw.Cfr.T42.«s409.45», "b/1", some 2⟩, ⟨UsLaw.Cfr.T42.«s409.45», "b/2", some 8⟩, ⟨UsLaw.Cfr.T42.«s409.45», "b/3", some 11⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.45», "b/1", some 2⟩, rules := [{ kind := .duty, who := "home health aide visits", what := "provide hands-on personal care or services maintaining health or facilitating treatment", quote := "" },
-        { kind := .duty, who := "physician or allowed practitioner orders", what := "indicate frequency of home health aide services required", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.45», "b/1/i", some 3⟩, rules := [{ kind := .permission, who := "home health aide services", what := "include specified personal care and routine elimination services", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.45», "b/1/ii", some 4⟩, rules := [{ kind := .permission, who := "home health aide services", what := "include simple dressing changes not requiring licensed nurse skills", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.45», "b/1/iii", some 5⟩, rules := [{ kind := .permission, who := "home health aide services", what := "include assistance with self-administered medications not requiring licensed nurse", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.45», "b/1/iv", some 6⟩, rules := [{ kind := .permission, who := "home health aide services", what := "include assistance with activities directly supportive of skilled therapy services", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.45», "b/1/v", some 7⟩, rules := [{ kind := .permission, who := "home health aide services", what := "include routine care of prosthetic and orthotic devices", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.45», "b/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.45», "b/2/i", some 9⟩, rules := [{ kind := .duty, who := "home health aide services", what := "be ordered by physician or allowed practitioner in plan of care", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.45», "b/2/ii", some 10⟩, rules := [{ kind := .duty, who := "home health aide services", what := "be provided by home health aide on part-time or intermittent basis", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.45», "b/3", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.45», "b/3/i", some 12⟩, rules := [{ kind := .duty, who := "home health aide services", what := "meet requirements of paragraph (b)(1)", refs := [⟨UsLaw.Cfr.T42.«s409.45», "b/1", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.45», "b/3/ii", some 13⟩, rules := [{ kind := .duty, who := "home health aide services", what := "be of a type beneficiary cannot perform for himself or herself", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.45», "b/3/iii", some 14⟩, rules := [{ kind := .duty, who := "home health aide services", what := "be of type without willing caregiver or beneficiary unwilling to use caregiver", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.45», "b/4", some 15⟩, rules := [{ kind := .permission, who := "home health aide", what := "perform services incidental to visit for qualifying care", refs := [⟨UsLaw.Cfr.T42.«s409.45», "b/3/i", some 12⟩, ⟨UsLaw.Cfr.T42.«s409.45», "b/3/ii", some 13⟩, ⟨UsLaw.Cfr.T42.«s409.45», "b/3/iii", some 14⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.45», "c", some 16⟩, rules := [{ kind := .right, who := "beneficiary", what := "receive coverage for medical social services", cond := ["requirements in paragraphs (c)(1) through (c)(5) are met"], refs := [⟨UsLaw.Cfr.T42.«s409.45», "c/1", some 17⟩, ⟨UsLaw.Cfr.T42.«s409.45», "c/2/i", some 19⟩, ⟨UsLaw.Cfr.T42.«s409.45», "c/2/ii", some 20⟩, ⟨UsLaw.Cfr.T42.«s409.45», "c/3", some 21⟩, ⟨UsLaw.Cfr.T42.«s409.45», "c/4", some 22⟩, ⟨UsLaw.Cfr.T42.«s409.45», "c/5", some 23⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.45», "c/1", some 17⟩, rules := [{ kind := .duty, who := "medical social services", what := "be ordered by practitioner and included in plan of care", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.45», "c/2/i", some 19⟩, rules := [{ kind := .duty, who := "medical social services", what := "be necessary to resolve social or emotional problems impeding treatment or recovery", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.45», "c/2/ii", some 20⟩, rules := [{ kind := .duty, who := "family or caregiver medical social services", what := "be furnished short-term to resolve clear and direct impediment to recovery", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.45», "c/3", some 21⟩, rules := [{ kind := .duty, who := "medical social services frequency and nature", what := "be reasonable and necessary to treatment of condition", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.45», "c/4", some 22⟩, rules := [{ kind := .duty, who := "medical social services", what := "be furnished by qualified social worker or supervised assistant", refs := [⟨UsLaw.Cfr.T42.«s484.115», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.45», "c/5", some 23⟩, rules := [{ kind := .duty, who := "social impediment resolution services", what := "require skills of social worker or supervised assistant safely and effectively", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.45», "d", some 24⟩, rules := [{ kind := .right, who := "beneficiary", what := "receive dependent coverage for occupational therapy", cond := ["requirements of § 409.44(c)(2)(i) through (iv) are met"], refs := [⟨UsLaw.Cfr.T42.«s409.44», "c", some 12⟩, ⟨UsLaw.Cfr.T42.«s409.44», "c/2/i", some 19⟩, ⟨UsLaw.Cfr.T42.«s409.44», "c/2/ii", some 35⟩, ⟨UsLaw.Cfr.T42.«s409.44», "c/2/iii", some 36⟩, ⟨UsLaw.Cfr.T42.«s409.44», "c/2/iv", some 47⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.45», "e", some 25⟩, rules := [{ kind := .right, who := "beneficiary", what := "receive home health benefit coverage for durable medical equipment", refs := [⟨UsLaw.Cfr.T42.«s410.38», "", none⟩], quote := "" },
-        { kind := .effect, who := "HHA-furnished durable medical equipment", what := "is covered by Part A", cond := ["beneficiary is entitled to Part A"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.45», "f", some 26⟩, rules := [{ kind := .right, who := "beneficiary", what := "receive home health benefit coverage for medical supplies", exc := ["supplies are drugs or biologicals"], quote := "" },
-        { kind := .duty, who := "medical supplies", what := "be needed to treat illness or injury occasioning home health care", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.45», "g", some 27⟩, rules := [{ kind := .right, who := "beneficiary", what := "receive coverage for intern and resident medical services", cond := ["ordered by plan physician and HHA affiliated with hospital"], refs := [⟨UsLaw.Cfr.T42.«s409.45», "g/1", some 28⟩, ⟨UsLaw.Cfr.T42.«s409.45», "g/2", some 29⟩, ⟨UsLaw.Cfr.T42.«s409.45», "g/3", some 30⟩, ⟨UsLaw.Cfr.T42.«s409.45», "g/4", some 31⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.45», "g/1", some 28⟩, rules := [{ kind := .definition, who := "Approved", what := "approved by Accreditation Council for Graduate Medical Education", scope := "g", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.45», "g/2", some 29⟩, rules := [{ kind := .definition, who := "Approved", what := "approved by Committee on Hospitals of Bureau of Professional Education", cond := ["hospital is an osteopathic hospital"], scope := "g", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.45», "g/3", some 30⟩, rules := [{ kind := .definition, who := "Approved", what := "approved by Council on Dental Education of American Dental Association", cond := ["intern or resident-in-training in dentistry"], scope := "g", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.45», "g/4", some 31⟩, rules := [{ kind := .definition, who := "Approved", what := "approved by Council on Podiatric Medical Education", cond := ["intern or resident-in-training in podiatry"], scope := "g", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31] }
-
-noncomputable def c_s409_46 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s409.46»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s409.46», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.46», "a", some 0⟩, rules := [{ kind := .effect, who := "Medicare", what := "initial RN evaluation visits are allowable administrative costs", quote := "are allowable administrative costs" },
-        { kind := .effect, who := "Medicare", what := "evaluation visit is billable as skilled nursing visit", cond := ["practitioner orders skilled service during evaluation", "agency accepts beneficiary", "coverage criteria met"], refs := [⟨UsLaw.Cfr.T42.«s409.46», "a", some 0⟩], quote := "visit is billable as a skilled nursing visit" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.46», "b", some 1⟩, rules := [{ kind := .effect, who := "Medicare", what := "supervisory visits by RNs or qualified professionals are allowable administrative costs", refs := [⟨UsLaw.Cfr.T42.«s484.80», "h", some 70⟩], quote := "are allowable administrative costs" },
-        { kind := .effect, who := "Medicare", what := "supervisory visit is billable as skilled nursing or therapist visit", cond := ["visit furnishes care meeting coverage criteria", "supervisory visit occurs simultaneously with covered care"], refs := [⟨UsLaw.Cfr.T42.«s409.44», "", none⟩], quote := "billable as a skilled nursing or therapist's visit" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.46», "c", some 2⟩, rules := [{ kind := .effect, who := "Medicare", what := "respiratory therapist consultative services are allowable administrative costs", cond := ["therapist trains or advises staff and incidentally serves beneficiaries"], quote := "allowable as administrative costs" },
-        { kind := .prohibition, who := "HHA", what := "must not separately bill respiratory therapist visits to beneficiary home", quote := "are not separately billable" },
-        { kind := .permission, who := "HHA", what := "may separately bill skilled respiratory therapy services by nurse or PT", cond := ["furnished under care plan", "constitute skilled care"], quote := "may be separately billed as skilled visits" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.46», "d", some 3⟩, rules := [{ kind := .effect, who := "Medicare", what := "dietician or nutritionist consultative services are allowable administrative costs", cond := ["dietician trains staff and incidentally provides home services"], quote := "allowable as administrative costs" },
-        { kind := .prohibition, who := "HHA", what := "must not separately bill dietician or nutritionist visits", quote := "are not separately billable" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.46», "e", some 4⟩, rules := [{ kind := .definition, who := "remote patient monitoring", what := "collection of physiologic data digitally stored or transmitted to HHA", quote := "collection of physiologic data (for example, ECG" },
-        { kind := .effect, who := "Medicare", what := "telecommunications technology costs are allowable only as administrative costs", quote := "allowable only as administrative costs" },
-        { kind := .prohibition, who := "HHA", what := "must not separately bill technology visits lacking skilled service", quote := "are not separately billable" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s409_47 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s409.47»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s409.47», "", none⟩, rules := [{ kind := .effect, who := "home health services", what := "covered only if furnished in home or outpatient setting", refs := [⟨UsLaw.Cfr.T42.«s409.47», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s409.47», "b", some 1⟩], quote := "must be furnished in either the beneficiary's home" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.47», "a", some 0⟩, rules := [{ kind := .definition, who := "beneficiary's home", what := "place where beneficiary resides other than hospital, SNF, or nursing facility", quote := "any place in which a beneficiary resides" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.47», "b", some 1⟩, rules := [{ kind := .effect, who := "outpatient setting", what := "may include arranged facility used for required equipment services", refs := [⟨UsLaw.Cfr.T42.«s484.105», "e", some 18⟩, ⟨UsLaw.Cfr.T42.«s409.47», "b/1", some 2⟩, ⟨UsLaw.Cfr.T42.«s409.47», "b/2", some 3⟩], quote := "an outpatient setting may include a hospital" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.47», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.47», "b/2", some 3⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s409_48 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s409.48»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s409.48», "a", some 0⟩, rules := [{ kind := .effect, who := "eligible beneficiary", what := "payment may cover unlimited home health visits under Part A", cond := ["coverage requirements met"], exc := ["no Part A entitlement"], quote := "unlimited number of covered home health visits" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.48», "b", some 1⟩, rules := [{ kind := .effect, who := "eligible beneficiary", what := "payment may cover unlimited home health visits under Part B", cond := ["coverage requirements met", "beneficiary not entitled to Part A"], quote := "covered under Part B only when" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.48», "c", some 2⟩, rules := [{ kind := .definition, who := "visit", what := "episode of personal contact with beneficiary to provide covered service", quote := "episode of personal contact with the beneficiary" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.48», "c/1", some 3⟩, rules := [{ kind := .effect, who := "Medicare", what := "one visit covered per home entry providing covered service", cond := ["beneficiary meets § 409.42 criteria"], refs := [⟨UsLaw.Cfr.T42.«s409.42», "", none⟩], quote := "one visit may be covered each time" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.48», "c/2", some 4⟩, rules := [{ kind := .effect, who := "Medicare", what := "one visit covered per service type provided in outpatient facility", quote := "one visit may be covered for each type" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.48», "c/3", some 5⟩, rules := [{ kind := .effect, who := "Medicare", what := "two visits covered if two individuals needed; otherwise one visit", quote := "two visits may be covered" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.48», "c/4", some 6⟩, rules := [{ kind := .effect, who := "visit", what := "begins with delivery of covered services and ends at conclusion", quote := "initiated with the delivery of covered home" },
-        { kind := .effect, who := "Medicare", what := "only one visit covered if all covered services could be provided", quote := "only one visit may be covered" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s409_49 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s409.49»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s409.49», "a", some 0⟩, rules := [{ kind := .effect, who := "drugs and biologicals", what := "excluded from payment under Medicare home health benefit", quote := "excluded from payment under the Medicare home" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.49», "a/1", some 1⟩, rules := [{ kind := .definition, who := "drug", what := "chemical compound used for diagnosis, treatment, prevention, or relief", quote := "any chemical compound that may be used" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.49», "a/2", some 2⟩, rules := [{ kind := .definition, who := "biological", what := "medicinal preparation made from living organisms and their products", quote := "any medicinal preparation made from living organisms" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.49», "b", some 3⟩, rules := [{ kind := .effect, who := "transportation of beneficiaries", what := "excluded from home health coverage", quote := "excluded from home health coverage" },
-        { kind := .effect, who := "transportation of equipment, supplies, or staff", what := "allowable as administrative costs without separate payment", quote := "allowable as administrative costs, but no separate" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.49», "c", some 4⟩, rules := [{ kind := .effect, who := "services not covered as inpatient services", what := "excluded from home health coverage", quote := "excluded from home health coverage" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.49», "d", some 5⟩, rules := [{ kind := .effect, who := "housekeeping services", what := "excluded from home health coverage", cond := ["sole purpose is enabling beneficiary to reside home"], quote := "excluded from home health coverage" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.49», "e", some 6⟩, rules := [{ kind := .effect, who := "ESRD program covered services", what := "excluded from coverage under Medicare home health benefit", quote := "excluded from coverage under the Medicare home" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.49», "f", some 7⟩, rules := [{ kind := .effect, who := "prosthetic devices", what := "items meeting § 410.36(a)(2) excluded from home health coverage", refs := [⟨UsLaw.Cfr.T42.«s410.36», "a/2", some 2⟩], quote := "excluded from home health coverage" },
-        { kind := .exemption, who := "catheters and ostomy supplies", what := "exempt from prosthetic exclusion if under care plan", quote := "not subject to this exclusion from coverage" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.49», "g", some 8⟩, rules := [{ kind := .effect, who := "medical social services to family members", what := "excluded from coverage unless incidental to beneficiary services", exc := ["provided in § 409.45(c)(2)"], refs := [⟨UsLaw.Cfr.T42.«s409.45», "c/2", some 18⟩], quote := "are not covered" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.49», "h", some 9⟩, rules := [{ kind := .effect, who := "home infusion therapy benefit services", what := "excluded from coverage under Medicare home health benefit", refs := [⟨UsLaw.Cfr.T42.«s486.505», "", none⟩, ⟨UsLaw.Cfr.T42.«s486.525», "", none⟩], quote := "excluded from coverage under the Medicare home" },
-        { kind := .permission, who := "HHA", what := "may provide unexcluded drug and biological services under home health", quote := "may continue to be provided under the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s409_5 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s409.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s409.5», "", none⟩, rules := [{ kind := .purpose, who := "Part A of Medicare", what := "pay for inpatient hospital, CAH, SNF, home health, hospice", scope := "/us/cfr/t42/pt409", quote := "Hospital insurance (Part A of Medicare)" }] }],
-    worded := [none] }
-
-noncomputable def c_s409_50 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s409.50»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s409.50», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.50», "a", some 0⟩, rules := [{ kind := .effect, who := "beneficiary", what := "coinsurance liability for DME is 20 percent of customary charge", amt := "20%", refs := [⟨UsLaw.Cfr.T42.«s409.50», "", none⟩], quote := "20 percent of the customary (insofar" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.50», "b", some 1⟩, rules := [{ kind := .effect, who := "beneficiary", what := "coinsurance liability for disposable NPWT device is 20 percent", amt := "20%", refs := [⟨UsLaw.Cfr.T42.«s484.202», "", none⟩], quote := "20 percent of the payment amount" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s409_60 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s409.60»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s409.60», "a", some 0⟩, rules := [{ kind := .effect, who := "benefit period", what := "begins when beneficiary first receives inpatient hospital, CAH, or SNF services", quote := "initial benefit period begins on the day" },
-        { kind := .effect, who := "benefit period", what := "new period begins upon inpatient services after previous period ended", refs := [⟨UsLaw.Cfr.T42.«s409.60», "b", some 1⟩], quote := "new benefit period begins whenever the beneficiary" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.60», "b", some 1⟩, rules := [{ kind := .effect, who := "benefit period", what := "ends when beneficiary is not inpatient for 60 consecutive days", refs := [⟨UsLaw.Cfr.T42.«s409.60», "b/i", some 2⟩, ⟨UsLaw.Cfr.T42.«s409.60», "b/ii", some 3⟩, ⟨UsLaw.Cfr.T42.«s409.60», "b/iii", some 4⟩], quote := "at least 60 consecutive days not" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.60», "b/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.60», "b/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.60», "b/iii", some 4⟩, rules := [{ kind := .effect, who := "beneficiary", what := "deemed inpatient of SNF if care met skilled level requirements", refs := [⟨UsLaw.Cfr.T42.«s409.31», "b/1", some 5⟩, ⟨UsLaw.Cfr.T42.«s409.31», "b/3", some 10⟩], quote := "beneficiary was an inpatient of a SNF" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.60», "c/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.60», "c/1/i", some 7⟩, rules := [{ kind := .effect, who := "beneficiary", what := "care met skilled requirements if inpatient SNF claims paid", exc := ["paid under § 411.400 or Medicaid administrative days", "Medicare denial and Medicaid payment occur"], refs := [⟨UsLaw.Cfr.T42.«s409.60», "c/1/i/A", some 8⟩, ⟨UsLaw.Cfr.T42.«s409.60», "c/1/i/B", some 9⟩, ⟨UsLaw.Cfr.T42.«s409.60», "c/2/ii", some 15⟩], quote := "care met the skilled level of care" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.60», "c/1/i/A", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.60», "c/1/i/B", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.60», "c/1/ii", some 10⟩, rules := [{ kind := .effect, who := "beneficiary", what := "care met skilled requirements if SNF claim paid under 1879(e)", quote := "care met the skilled level of care" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.60», "c/1/iii", some 11⟩, rules := [{ kind := .effect, who := "beneficiary", what := "care did not meet skilled requirements if paid under § 411.400", refs := [⟨UsLaw.Cfr.T42.«s411.400», "", none⟩], quote := "care did not meet the skilled level" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.60», "c/1/iv", some 12⟩, rules := [{ kind := .effect, who := "beneficiary", what := "care did not meet skilled requirements if Medicaid claim denied", quote := "care did not meet the skilled level" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.60», "c/2", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.60», "c/2/i", some 14⟩, rules := [{ kind := .effect, who := "beneficiary", what := "presumed to meet skilled requirements if assigned designated RUG", refs := [⟨UsLaw.Cfr.T42.«s409.30», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.60», "c/2/ii", some 15⟩, rules := [{ kind := .effect, who := "beneficiary", what := "presumed skilled if claim denied on other grounds", quote := "To have met the skilled level of" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.60», "c/2/iii", some 16⟩, rules := [{ kind := .effect, who := "beneficiary", what := "presumed not skilled if Medicare denied non-skilled without § 411.400", refs := [⟨UsLaw.Cfr.T42.«s411.400», "", none⟩], quote := "Not to have met the skilled level" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.60», "c/2/iv", some 17⟩, rules := [{ kind := .effect, who := "beneficiary", what := "presumed not skilled if no Medicare or Medicaid claim submitted", quote := "Not to have met the skilled level" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.60», "c/3", some 18⟩, rules := [{ kind := .power, who := "intermediary", what := "may review beneficiary medical records to determine inpatient SNF status", quote := "may, at its discretion review the beneficiary's" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.60», "c/4", some 19⟩, rules := [{ kind := .right, who := "beneficiary", what := "may appeal prior SNF claim determination to reverse benefit determination", quote := "beneficiary may seek to reverse the benefit" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.60», "c/5", some 20⟩, rules := [{ kind := .duty, who := "intermediary", what := "notify beneficiary of basis and right to rebut skilled determination", refs := [⟨UsLaw.Cfr.T42.«s409.31», "b/1", some 5⟩, ⟨UsLaw.Cfr.T42.«s409.31», "b/3", some 10⟩], quote := "beneficiary will be notified of the basis" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.60», "d", some 21⟩, rules := [{ kind := .effect, who := "Medicare", what := "recognizes only initial level of care characterization for prior stay", refs := [⟨UsLaw.Cfr.T42.«s409.60», "d/1", some 22⟩, ⟨UsLaw.Cfr.T42.«s409.60», "d/2", some 23⟩], quote := "Medicare will recognize only the initial level" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.60», "d/1", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.60», "d/2", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.60», "e", some 24⟩, rules := [{ kind := .effect, who := "Medicare", what := "benefit limitations, deductible, and coinsurance apply for each benefit period", refs := [⟨UsLaw.Cfr.T42.«s409.61», "", none⟩, ⟨UsLaw.Cfr.T42.«s409.63», "", none⟩, ⟨UsLaw.Cfr.T42.«s409.64», "", none⟩], quote := "apply for each benefit period" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
-
-noncomputable def c_s409_61 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s409.61»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s409.61», "a", some 0⟩, rules := [{ kind := .effect, who := "beneficiary", what := "90 inpatient hospital regular benefit days available each benefit period", amt := "90 days", refs := [⟨UsLaw.Cfr.T42.«s409.62», "", none⟩, ⟨UsLaw.Cfr.T42.«s409.63», "", none⟩], quote := "Up to 90 days are available" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.61», "a/i", some 1⟩, rules := [{ kind := .effect, who := "Medicare", what := "pays covered hospital services for first 60 days except deductible", amt := "60 days", refs := [⟨UsLaw.Cfr.T42.«s409.82», "", none⟩], quote := "pays the hospital or CAH for all" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.61», "a/ii", some 2⟩, rules := [{ kind := .effect, who := "Medicare", what := "pays covered hospital services next 30 days except daily coinsurance", amt := "30 days", refs := [⟨UsLaw.Cfr.T42.«s409.83», "", none⟩], quote := "pays for all covered services except for" },
-        { kind := .effect, who := "beneficiary", what := "has 60 non-renewable lifetime reserve inpatient hospital days", exc := ["beneficiary elects not to use reserve days"], amt := "60 days", refs := [⟨UsLaw.Cfr.T42.«s409.65», "", none⟩, ⟨UsLaw.Cfr.T42.«s409.83», "", none⟩], quote := "non-renewable lifetime reserve of 60 days" },
-        { kind := .effect, who := "Medicare", what := "pays inpatient services: 60 full days, 30 coinsurance, then reserve", refs := [⟨UsLaw.Cfr.T42.«s409.61», "i", some 3⟩, ⟨UsLaw.Cfr.T42.«s409.61», "ii", some 4⟩], quote := "pays for inpatient hospital services in the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.61», "i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.61», "ii", some 4⟩, rules := [{ kind := .effect, who := "beneficiary", what := "up to 100 posthospital SNF care days available per period", amt := "100 days", quote := "Up to 100 days are available" },
-        { kind := .effect, who := "Medicare", what := "pays all covered SNF services days 1-20, minus coinsurance 21-100", amt := "100 days", quote := "pays for all covered services except for" },
-        { kind := .effect, who := "beneficiary", what := "regular hospital and SNF days renew each period; reserve never renews", quote := "renewed each time he or she begins" },
-        { kind := .effect, who := "Medicare", what := "Part A pays covered home health services with no deductible", quote := "pays for all covered home health services" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.61», "ii/1", some 5⟩, rules := [{ kind := .effect, who := "Medicare", what := "Part A pays 80 percent fair compensation for nominal HHA DME", amt := "80%", quote := "pays 80 percent of fair compensation" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.61», "ii/2", some 6⟩, rules := [{ kind := .effect, who := "Medicare", what := "Part A pays lesser of formula amounts for non-nominal DME", refs := [⟨UsLaw.Cfr.T42.«s409.61», "ii/2/i", some 7⟩, ⟨UsLaw.Cfr.T42.«s409.61», "ii/2/ii", some 8⟩], quote := "pays the lesser of the following" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.61», "ii/2/i", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.61», "ii/2/ii", some 8⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T42.«s418.28», "a", some 0⟩, rules := [{ kind := .permission, who := "individual or representative", what := "revoke hospice care election at any time during election period", quote := "may revoke the individual's election of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.28», "b", some 1⟩, rules := [{ kind := .duty, who := "individual or representative", what := "file revocation statement with hospice", refs := [⟨UsLaw.Cfr.T42.«s418.28», "b/1", some 2⟩, ⟨UsLaw.Cfr.T42.«s418.28», "b/2", some 3⟩], quote := "must file a statement with the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.28», "b/1", some 2⟩, rules := [{ kind := .duty, who := "individual or representative", what := "provide signed statement revoking election for remainder of period", quote := "signed statement that the individual or" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.28», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "individual or representative", what := "designate revocation effective date earlier than date revocation made", quote := "may not designate an effective date" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.28», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.28», "c/1", some 5⟩, rules := [{ kind := .effect, who := "individual", what := "loses Medicare coverage for hospice care upon revocation", quote := "Is no longer covered under Medicare" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.28», "c/2", some 6⟩, rules := [{ kind := .effect, who := "individual", what := "resumes Medicare coverage of waived benefits upon revocation", refs := [⟨UsLaw.Cfr.T42.«s418.24», "g", some 39⟩], quote := "Resumes Medicare coverage of the benefits" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.28», "c/3", some 7⟩, rules := [{ kind := .permission, who := "individual", what := "elect hospice coverage for other available election periods", quote := "May at any time elect to" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.28», "d", some 8⟩, rules := [{ kind := .duty, who := "hospice", what := "file termination/revocation notice within 5 calendar days of revocation", exc := ["final claim already filed"], quote := "must file a notice of termination/revocation" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
-noncomputable def c_s409_62 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s409.62»,
+noncomputable def c_s418_3 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s418.3»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s409.62», "", none⟩, rules := [{ kind := .effect, who := "beneficiary", what := "limited to lifetime maximum of 190 inpatient psychiatric hospital days", amt := "190 days", quote := "lifetime maximum of 190 days on" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T42.«s418.3», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.3», "1/i", some 1⟩, rules := [{ kind := .definition, who := "Attending physician", what := "doctor of medicine or osteopathy legally authorized", refs := [⟨UsLaw.Cfr.T42.«s418.3», "2", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.3», "1/ii", some 2⟩, rules := [{ kind := .definition, who := "Attending physician", what := "nurse practitioner meeting section 410.75(b) requirements", refs := [⟨UsLaw.Cfr.T42.«s410.75», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s418.3», "2", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.3», "1/iii", some 3⟩, rules := [{ kind := .definition, who := "Attending physician", what := "physician assistant meeting section 410.74(c) requirements", refs := [⟨UsLaw.Cfr.T42.«s410.74», "c", some 12⟩, ⟨UsLaw.Cfr.T42.«s418.3», "2", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.3», "2", some 4⟩, rules := [{ kind := .definition, who := "Bereavement counseling", what := "emotional psychosocial and spiritual support services", quote := "" },
+        { kind := .definition, who := "BFCC-QIO", what := "Beneficiary and Family Centered Care Organization", quote := "" },
+        { kind := .definition, who := "Cap period", what := "twelve-month period ending September 30", refs := [⟨UsLaw.Cfr.T42.«s418.309», "", none⟩], quote := "" },
+        { kind := .definition, who := "Clinical note", what := "written and dated notation describing patient contacts", quote := "" },
+        { kind := .definition, who := "Comprehensive assessment", what := "thorough evaluation of patient's status and caregivers", quote := "" },
+        { kind := .definition, who := "Dietary counseling", what := "education and interventions regarding appropriate nutritional intake", quote := "" },
+        { kind := .definition, who := "Employee", what := "person working for hospice issuing W-2", refs := [⟨UsLaw.Cfr.T42.«s418.3», "3", some 5⟩], quote := "" },
+        { kind := .definition, who := "Employee", what := "agency employee assigned to the hospice", refs := [⟨UsLaw.Cfr.T42.«s418.3», "3", some 5⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.3», "3", some 5⟩, rules := [{ kind := .definition, who := "Employee", what := "volunteer under jurisdiction of the hospice", quote := "" },
+        { kind := .definition, who := "Hospice", what := "public or private agency providing hospice care", quote := "" },
+        { kind := .definition, who := "Hospice care", what := "comprehensive set of coordinated services", quote := "" },
+        { kind := .definition, who := "Initial assessment", what := "evaluation of status determining immediate needs", quote := "" },
+        { kind := .definition, who := "Licensed professional", what := "person licensed to provide patient care services", quote := "" },
+        { kind := .definition, who := "Multiple location", what := "Medicare-approved location providing full range of services", quote := "" },
+        { kind := .definition, who := "Palliative care", what := "care optimizing quality of life and suffering", quote := "" },
+        { kind := .definition, who := "Physician", what := "individual meeting section 1861(r) of the Act", refs := [⟨UsLaw.Cfr.T42.«s410.20», "", none⟩], quote := "" },
+        { kind := .definition, who := "Physician designee", what := "doctor assuming medical director responsibilities when unavailable", refs := [⟨UsLaw.Cfr.T42.«s418.3», "", none⟩], quote := "" },
+        { kind := .definition, who := "Pseudo-patient", what := "person or mannequin device for simulation", quote := "" },
+        { kind := .definition, who := "Representative", what := "individual authorized under State law for patient", quote := "" },
+        { kind := .definition, who := "Restraint", what := "manual method mechanical device material or drug", quote := "" },
+        { kind := .definition, who := "Seclusion", what := "involuntary confinement of a patient alone", quote := "" },
+        { kind := .definition, who := "Simulation", what := "training and assessment technique mimicking homecare reality", quote := "" },
+        { kind := .definition, who := "Terminally ill", what := "medical prognosis of life expectancy 6 months", quote := "" }] }],
+    worded := [none, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s409_63 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s409.63»,
+noncomputable def c_s418_30 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s418.30»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s409.63», "a/1", some 1⟩, rules := [{ kind := .effect, who := "individual", what := "psychiatric inpatient pre-entitlement days reduce initial 150 psychiatric benefit days", cond := ["inpatient on first day of entitlement and within preceding 150 days"], amt := "150 days", refs := [⟨UsLaw.Cfr.T42.«s409.63», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s409.63», "a/3", some 3⟩], quote := "those days are subtracted from the 150" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.63», "a/2", some 2⟩, rules := [{ kind := .effect, who := "Medicare", what := "reduction applies only if hospital participated as psychiatric hospital on entitlement", quote := "Reduction is required only if the hospital" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.63», "a/3", some 3⟩, rules := [{ kind := .effect, who := "beneficiary", what := "reduction applies only to initial benefit period", refs := [⟨UsLaw.Cfr.T42.«s409.62», "", none⟩], quote := "reduction applies only to the beneficiary's first" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.63», "b/1", some 5⟩, rules := [{ kind := .exemption, who := "individual", what := "pre-entitlement general hospital days are not subtracted from initial days", refs := [⟨UsLaw.Cfr.T42.«s409.63», "a", some 0⟩], quote := "are not subtracted under paragraph (a)" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.63», "b/2", some 6⟩, rules := [{ kind := .effect, who := "Medicare", what := "counts all post-entitlement general and psychiatric hospital psychiatric days toward limit", quote := "all psychiatric care days, whether in a" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.63», "c/1", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.63», "c/2", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.63», "c/3", some 10⟩, rules := [] }],
-    worded := [some 1, some 2, some 3, some 5, some 6, some 8, some 9, some 10] }
-
-noncomputable def c_s409_64 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s409.64»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s409.64», "a", some 0⟩, rules := [{ kind := .effect, who := "Medicare", what := "covered inpatient days and home health visits count toward allowable limits", cond := ["paid by Medicare", "or payable if requested", "or deductible exceeded payment"], exc := ["lifetime reserve days not elected under § 409.65"], refs := [⟨UsLaw.Cfr.T42.«s409.61», "", none⟩, ⟨UsLaw.Cfr.T42.«s409.62», "", none⟩, ⟨UsLaw.Cfr.T42.«s409.63», "", none⟩, ⟨UsLaw.Cfr.T42.«s409.64», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s409.64», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s409.64», "a/3", some 5⟩, ⟨UsLaw.Cfr.T42.«s409.64», "b", some 6⟩], quote := "counted toward the allowable amounts specified in" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.64», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.64», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.64», "a/2/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.64», "a/2/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.64», "a/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.64», "b", some 6⟩, rules := [{ kind := .exemption, who := "lifetime reserve days", what := "excluded from counted allowable amounts if beneficiary elects non-use", refs := [⟨UsLaw.Cfr.T42.«s409.64», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s409.65», "", none⟩], quote := "lifetime reserve days are not counted toward" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s409_65 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s409.65»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s409.65», "a/1", some 1⟩, rules := [{ kind := .permission, who := "hospital or CAH", what := "bill Medicare for lifetime reserve days", exc := ["beneficiary elects not to use them", "deemed to have elected not"], refs := [⟨UsLaw.Cfr.T42.«s409.65», "b", some 5⟩], quote := "may bill Medicare for lifetime reserve days" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.65», "a/2", some 2⟩, rules := [{ kind := .other, who := "beneficiary", what := "consider electing not to use lifetime reserve days", quote := "It may be advantageous to elect not to" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.65», "a/3", some 3⟩, rules := [{ kind := .effect, who := "lifetime reserve days", what := "remain available for later stay if not used", quote := "they are still available for a later stay" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.65», "a/4", some 4⟩, rules := [{ kind := .permission, who := "hospital or CAH", what := "require payment for services after regular days exhausted", quote := "may require him or her to pay" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.65», "b", some 5⟩, rules := [{ kind := .effect, who := "beneficiary", what := "deemed to elect not to use reserve days", cond := ["average daily charges <= coinsurance amount"], refs := [⟨UsLaw.Cfr.T42.«s409.83», "", none⟩], quote := "deemed to have elected not to use" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.65», "c", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.65», "c/1", some 7⟩, rules := [{ kind := .permission, who := "beneficiary", what := "file election not to use reserve days", refs := [⟨UsLaw.Cfr.T42.«s409.65», "c", some 6⟩], quote := "The beneficiary; or" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.65», "c/2", some 8⟩, rules := [{ kind := .permission, who := "legal representative or authorized person", what := "file election not to use reserve days", cond := ["beneficiary physically or mentally unable to act"], refs := [⟨UsLaw.Cfr.T42.«s409.65», "c", some 6⟩], quote := "by the beneficiary's legal representative" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.65», "d/1", some 10⟩, rules := [{ kind := .procedure, who := "beneficiary", what := "file election in writing with hospital or CAH", quote := "must be filed in writing with" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.65», "d/2", some 11⟩, rules := [{ kind := .procedure, who := "beneficiary", what := "file election from admission up to 90 days post-discharge", quote := "may be filed at the time of" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.65», "d/3", some 12⟩, rules := [{ kind := .effect, who := "retroactive election", what := "invalid unless approved by hospital or CAH", quote := "is not acceptable unless it is approved" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.65», "e", some 13⟩, rules := [{ kind := .procedure, who := "election not to use reserve days", what := "apply to entire stay or consecutive days", exc := ["inpatient stay paid under prospective payment system"], refs := [⟨UsLaw.Cfr.T42.«s409.65», "e/i", some 14⟩, ⟨UsLaw.Cfr.T42.«s409.65», "e/ii", some 15⟩, ⟨UsLaw.Cfr.T42.«s409.66», "", none⟩], quote := "may apply to an entire hospital or" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.65», "e/i", some 14⟩, rules := [{ kind := .effect, who := "election not to use reserve days", what := "apply automatically to non-outlier days", cond := ["one or more regular benefit days remain upon entering"], quote := "will apply automatically to all days that" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.65», "e/ii", some 15⟩, rules := [{ kind := .effect, who := "election not to use reserve days", what := "apply to entire hospital or CAH stay", cond := ["no regular benefit days remain upon entering"], quote := "must apply to the entire hospital or" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s409_66 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s409.66»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s409.66», "a", some 0⟩, rules := [{ kind := .permission, who := "beneficiary or authorized representative", what := "revoke election during hospitalization or within 90 days", exc := ["after beneficiary dies", "Part B claim filed for days"], refs := [⟨UsLaw.Cfr.T42.«s409.66», "c", some 2⟩], quote := "may revoke an election not to use" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.66», "b", some 1⟩, rules := [{ kind := .procedure, who := "person revoking", what := "submit revocation in writing identifying the stays", quote := "must be submitted to the hospital or" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.66», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.66», "c/1", some 3⟩, rules := [{ kind := .prohibition, who := "beneficiary or authorized representative", what := "file revocation after beneficiary dies", refs := [⟨UsLaw.Cfr.T42.«s409.66», "a", some 0⟩], quote := "After the beneficiary dies; or" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.66», "c/2", some 4⟩, rules := [{ kind := .prohibition, who := "beneficiary or authorized representative", what := "file revocation after Part B claim filed for days", refs := [⟨UsLaw.Cfr.T42.«s409.66», "a", some 0⟩], quote := "After the hospital or CAH has filed" }] }],
+      { loc := ⟨UsLaw.Cfr.T42.«s418.30», "a", some 0⟩, rules := [{ kind := .permission, who := "individual or representative", what := "change designated hospice once in each election period", quote := "may change, once in each election" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.30», "b", some 1⟩, rules := [{ kind := .effect, who := "change of designated hospice", what := "is not a revocation of election for that period", quote := "is not a revocation of the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.30», "c", some 2⟩, rules := [{ kind := .duty, who := "individual or representative", what := "file transfer statement with current and new hospices", refs := [⟨UsLaw.Cfr.T42.«s418.30», "c/1", some 3⟩, ⟨UsLaw.Cfr.T42.«s418.30», "c/2", some 4⟩], quote := "must file, with the hospice from" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.30», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.30», "c/2", some 4⟩, rules := [] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s409_68 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s409.68»,
+noncomputable def c_s418_301 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s418.301»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s409.68», "a", some 0⟩, rules := [{ kind := .permission, who := "Medicare", what := "pay for inpatient services after benefit days exhausted", cond := ["services furnished before notification", "hospital unaware and reasonably assumed entitlement", "payment precluded solely by lack of days", "reimbursement claimed and beneficiary payments refunded"], refs := [⟨UsLaw.Cfr.T42.«s409.68», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s409.68», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s409.68», "a/3", some 3⟩, ⟨UsLaw.Cfr.T42.«s409.68», "a/4", some 4⟩], quote := "Payment may be made for inpatient hospital" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.68», "a/1", some 1⟩, rules := [{ kind := .effect, who := "inpatient hospital or CAH services", what := "satisfy notification condition", refs := [⟨UsLaw.Cfr.T42.«s409.68», "a", some 0⟩], quote := "furnished before CMS or the intermediary notified" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.68», "a/2", some 2⟩, rules := [{ kind := .effect, who := "hospital or CAH", what := "satisfy lack-of-knowledge condition", refs := [⟨UsLaw.Cfr.T42.«s409.68», "a", some 0⟩], quote := "unaware that the beneficiary had exhausted" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.68», "a/3", some 3⟩, rules := [{ kind := .effect, who := "inpatient hospital or CAH services", what := "satisfy sole preclusion condition", refs := [⟨UsLaw.Cfr.T42.«s409.68», "a", some 0⟩], quote := "Payment would be precluded solely because" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.68», "a/4", some 4⟩, rules := [{ kind := .effect, who := "hospital or CAH", what := "satisfy claim and refund condition", refs := [⟨UsLaw.Cfr.T42.«s409.68», "a", some 0⟩], quote := "claims reimbursement for the services and refunds" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.68», "b/1", some 6⟩, rules := [{ kind := .effect, who := "Medicare payment", what := "payable for admission day plus up to 6 weekdays", cond := ["all conditions in paragraph (a) are met"], refs := [⟨UsLaw.Cfr.T42.«s409.68», "a", some 0⟩], quote := "Medicare payment may be made for the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.68», "b/2", some 7⟩, rules := [{ kind := .prohibition, who := "Medicare", what := "pay for any day after hospital notified of exhaustion", quote := "Payment may not be made under this" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.68», "c", some 8⟩, rules := [{ kind := .effect, who := "payment under section", what := "deemed overpayment to beneficiary recoverable under chapter", quote := "considered an overpayment to the beneficiary and" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8] }
-
-noncomputable def c_s409_80 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s409.80»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s409.80», "a/1", some 1⟩, rules := [{ kind := .definition, who := "inpatient deductible and coinsurance amounts", what := "portions of covered services cost Medicare does not pay", quote := "inpatient deductible and coinsurance amounts are portions" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.80», "a/2", some 2⟩, rules := [{ kind := .permission, who := "hospital or CAH or SNF", what := "charge deductible and coinsurance amounts to beneficiary", quote := "may charge these amounts to the beneficiary" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.80», "b/1", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "adjust inpatient hospital deductible annually using statutory formula", quote := "adjust the inpatient hospital deductible each year" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.80», "b/2", some 5⟩, rules := [{ kind := .effect, who := "coinsurance amounts", what := "change when deductible changes as statutory fractions", quote := "change when the deductible changes" }] }],
-    worded := [some 1, some 2, some 4, some 5] }
-
-noncomputable def c_s409_82 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s409.82»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s409.82», "a", some 0⟩, rules := [{ kind := .effect, who := "inpatient hospital deductible", what := "charged once per benefit period for first covered services", quote := "charged only once during that period" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.82», "b", some 1⟩, rules := [{ kind := .procedure, who := "Secretary", what := "publish specific deductible amounts in Federal Register by October 1", when := "no later than October 1", quote := "published in the Federal Register no later" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.82», "c", some 2⟩, rules := [{ kind := .effect, who := "deductible", what := "equal to total charge if charge is less than published", cond := ["total charge < published deductible amount"], quote := "amount of the charge is the deductible" }] }],
+      { loc := ⟨UsLaw.Cfr.T42.«s418.301», "a", some 0⟩, rules := [{ kind := .effect, who := "Medicare payment", what := "made in accordance with method set forth in § 418.302", refs := [⟨UsLaw.Cfr.T42.«s418.302», "", none⟩], quote := "payment for covered hospice care is" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.301», "b", some 1⟩, rules := [{ kind := .effect, who := "Medicare reimbursement", what := "limited to cap amount specified in § 418.309 in cap period", refs := [⟨UsLaw.Cfr.T42.«s418.309», "", none⟩], quote := "limited to a cap amount specified" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.301», "c", some 2⟩, rules := [{ kind := .prohibition, who := "hospice", what := "charge patient for services entitled to Medicare payment", refs := [⟨UsLaw.Cfr.T42.«s489.21», "", none⟩], quote := "hospice may not charge a patient" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s409_83 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s409.83»,
+noncomputable def c_s418_302 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s418.302»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s409.83», "a", some 0⟩, rules := [{ kind := .effect, who := "inpatient hospital coinsurance", what := "charged daily after first 60 days in benefit period", amt := "1/4 deductible for days 61-90, 1/2 for 91-150", quote := "amount chargeable to a beneficiary for each" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.83», "b", some 1⟩, rules := [{ kind := .procedure, who := "Secretary", what := "publish specific coinsurance amounts in Federal Register by October 1", when := "no later than October 1", quote := "published in the Federal Register no later" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.83», "c/1", some 3⟩, rules := [{ kind := .effect, who := "daily coinsurance amount", what := "equal to actual daily charge if charge is less", cond := ["actual daily charge < applicable coinsurance amount"], quote := "actual charge per day is the daily" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.83», "c/2", some 4⟩, rules := [{ kind := .effect, who := "beneficiary", what := "deemed to elect not to use lifetime reserve days", cond := ["actual charge < applicable coinsurance amount"], quote := "deemed to have elected not to use" }] }],
-    worded := [some 0, some 1, some 3, some 4] }
+      { loc := ⟨UsLaw.Cfr.T42.«s418.302», "a", some 0⟩, rules := [{ kind := .power, who := "CMS", what := "establish payment amounts for specific categories of covered hospice care", quote := "CMS establishes payment amounts for specific" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.302», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.302», "b/1", some 2⟩, rules := [{ kind := .definition, who := "Routine home care day", what := "day individual receiving hospice care at home without continuous care", refs := [⟨UsLaw.Cfr.T42.«s418.302», "b/2", some 5⟩], quote := "routine home care day is a" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.302», "b/1/i", some 3⟩, rules := [{ kind := .right, who := "hospice", what := "service intensity add-on payment for qualifying routine home care days", when := "last 7 days of election ending in death", quote := "eligible for a service intensity add-on" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.302», "b/1/ii", some 4⟩, rules := [{ kind := .effect, who := "service intensity add-on payment", what := "continuous home care hourly rate multiplied by direct RN/social worker care hours", amt := "up to 4 hours total per day", refs := [⟨UsLaw.Cfr.T42.«s418.302», "e/4", some 20⟩], quote := "service intensity add-on payment shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.302», "b/2", some 5⟩, rules := [{ kind := .definition, who := "Continuous home care day", what := "day patient receives predominantly continuous nursing care at home during crisis", refs := [⟨UsLaw.Cfr.T42.«s418.204», "a", some 0⟩], quote := "continuous home care day is a" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.302», "b/3", some 6⟩, rules := [{ kind := .definition, who := "Inpatient respite care day", what := "day individual receives short-term respite care in an approved facility", quote := "inpatient respite care day is a" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.302», "b/4", some 7⟩, rules := [{ kind := .definition, who := "General inpatient care day", what := "day individual receives general inpatient care for symptom management", quote := "general inpatient care day is a" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.302», "c", some 8⟩, rules := [{ kind := .power, who := "CMS", what := "establish fixed payment rates for four hospice care categories", refs := [⟨UsLaw.Cfr.T42.«s418.306», "", none⟩, ⟨UsLaw.Cfr.T42.«s418.302», "c/1", some 9⟩, ⟨UsLaw.Cfr.T42.«s418.302», "c/2", some 10⟩, ⟨UsLaw.Cfr.T42.«s418.302», "c/3", some 11⟩, ⟨UsLaw.Cfr.T42.«s418.302», "c/4", some 12⟩], quote := "payment amounts for the categories of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.302», "c/1", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.302», "c/2", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.302», "c/3", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.302», "c/4", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.302», "d/1", some 14⟩, rules := [{ kind := .duty, who := "Medicare Administrative Contractor", what := "reimburse hospice appropriate payment amount for each day beneficiary is under care", quote := "Medicare Administrative Contractor reimburses the hospice" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.302», "d/2", some 15⟩, rules := [{ kind := .duty, who := "Medicare Administrative Contractor", what := "reimburse hospice for which beneficiary made election under § 1861(dd)(5)(D) arrangements", when := "effective December 8, 2003", refs := [⟨UsLaw.Cfr.T42.«s418.302», "d/1", some 14⟩], quote := "Medicare Administrative Contractor reimburses the hospice" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.302», "e", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.302», "e/1", some 17⟩, rules := [{ kind := .duty, who := "Medicare Administrative Contractor", what := "pay hospice for each day beneficiary is eligible and under care", exc := ["as set out in paragraph (b)(1)(i)"], refs := [⟨UsLaw.Cfr.T42.«s418.302», "b/1/i", some 3⟩], quote := "Payment is made to the hospice" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.302», "e/2", some 18⟩, rules := [{ kind := .effect, who := "Medicare Administrative Contractor", what := "make payment for only one category of hospice care per day", refs := [⟨UsLaw.Cfr.T42.«s418.302», "b", some 1⟩], quote := "made for only one of the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.302», "e/3", some 19⟩, rules := [{ kind := .effect, who := "Medicare Administrative Contractor", what := "pay routine home care rate on non-inpatient day", exc := ["patient receives continuous care for at least 8 hours"], refs := [⟨UsLaw.Cfr.T42.«s418.302», "b/2", some 5⟩, ⟨UsLaw.Cfr.T42.«s418.302», "e/4", some 20⟩], quote := "hospice is paid the routine home" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.302», "e/4", some 20⟩, rules := [{ kind := .effect, who := "continuous care day payment", what := "continuous home care rate divided by 24 multiplied by continuous care hours", cond := ["minimum 8 hours furnished"], quote := "hospice payment on a continuous care" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.302», "e/5", some 21⟩, rules := [{ kind := .effect, who := "Medicare Administrative Contractor", what := "pay inpatient rate for admission and subsequent days except discharge day", refs := [⟨UsLaw.Cfr.T42.«s418.302», "f", some 22⟩], quote := "appropriate inpatient rate (general or respite)" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.302», "f", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.302», "f/1", some 23⟩, rules := [{ kind := .effect, who := "total inpatient care payment", what := "limited so total inpatient days not exceed 20 percent of total hospice days", quote := "total payment to the hospice for" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.302», "f/2", some 24⟩, rules := [{ kind := .duty, who := "Medicare Administrative Contractor", what := "calculate inpatient care payment limitation at end of cap period", quote := "Medicare Administrative Contractor calculates a limitation" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.302», "f/3", some 25⟩, rules := [{ kind := .effect, who := "Medicare Administrative Contractor", what := "make no adjustment if inpatient days are 20 percent or less", refs := [⟨UsLaw.Cfr.T42.«s418.309», "", none⟩], quote := "no adjustment is necessary" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.302», "f/4", some 26⟩, rules := [{ kind := .duty, who := "hospice", what := "refund excess reimbursement if inpatient care days exceed 20 percent", refs := [⟨UsLaw.Cfr.T42.«s418.302», "f/5", some 27⟩, ⟨UsLaw.Cfr.T42.«s418.309», "", none⟩], quote := "excess reimbursement must be refunded by" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.302», "f/5", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.302», "f/5/i", some 28⟩, rules := [{ kind := .procedure, who := "Medicare Administrative Contractor", what := "calculate ratio of maximum allowable inpatient days to actual inpatient days", quote := "Calculate the ratio of the maximum" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.302», "f/5/ii", some 29⟩, rules := [{ kind := .procedure, who := "Medicare Administrative Contractor", what := "multiply inpatient day ratio by total inpatient care reimbursement", quote := "Multiply this ratio by the total" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.302», "f/5/iii", some 30⟩, rules := [{ kind := .procedure, who := "Medicare Administrative Contractor", what := "multiply actual excess inpatient days by routine home care rate", quote := "Multiply the number of actual inpatient" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.302», "f/5/iv", some 31⟩, rules := [{ kind := .procedure, who := "Medicare Administrative Contractor", what := "add amounts calculated in paragraphs (f)(5)(ii) and (iii)", refs := [⟨UsLaw.Cfr.T42.«s418.302», "f/5/ii", some 29⟩, ⟨UsLaw.Cfr.T42.«s418.302», "f/5/iii", some 30⟩], quote := "Add the amounts calculated in paragraphs" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.302», "g", some 32⟩, rules := [{ kind := .effect, who := "payment", what := "made on basis of geographic location where services are provided", quote := "made on the basis of the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32] }
 
-noncomputable def c_s409_85 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s409.85»,
+noncomputable def c_s418_304 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s418.304»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s409.85», "a/1", some 1⟩, rules := [{ kind := .definition, who := "SNF care coinsurance", what := "amount chargeable after first 20 days of care", quote := "SNF care coinsurance is the amount" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.85», "a/2", some 2⟩, rules := [{ kind := .effect, who := "SNF coinsurance amount", what := "equal to 1/8 applicable inpatient hospital deductible", amt := "1/8 of applicable deductible", quote := "coinsurance is 1/8 of the applicable" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.85», "a/3", some 3⟩, rules := [{ kind := .effect, who := "coinsurance amount", what := "based on deductible for year benefit period began", when := "before January 1, 1982", quote := "based on the deductible applicable for the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.85», "a/4", some 4⟩, rules := [{ kind := .effect, who := "coinsurance amount", what := "based on deductible for year services furnished", when := "after December 31, 1981", quote := "based on the deductible applicable for the calendar" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.85», "b", some 5⟩, rules := [{ kind := .procedure, who := "Secretary", what := "publish SNF coinsurance amounts in Federal Register by October 1", when := "no later than October 1", quote := "published in the Federal Register no later" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.85», "c", some 6⟩, rules := [{ kind := .effect, who := "daily coinsurance", what := "equal to actual charge per day if charge less", cond := ["actual charge < applicable coinsurance amount"], quote := "actual charge per day is the daily" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6] }
+      { loc := ⟨UsLaw.Cfr.T42.«s418.304», "a", some 0⟩, rules := [{ kind := .effect, who := "physician and nurse practitioner services", what := "included in hospice care payment rates", refs := [⟨UsLaw.Cfr.T42.«s418.302», "", none⟩, ⟨UsLaw.Cfr.T42.«s418.304», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s418.304», "a/2", some 2⟩], quote := "included in the rates described in" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.304», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.304», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.304», "b", some 3⟩, rules := [{ kind := .duty, who := "specified Medicare contractor", what := "pay hospice 100 percent of physician fee schedule for covered physician services", refs := [⟨UsLaw.Cfr.T42.«s418.309», "", none⟩, ⟨UsLaw.Cfr.T42.«s418.304», "a", some 0⟩], quote := "specified Medicare contractor pays the hospice" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.304», "c", some 4⟩, rules := [{ kind := .effect, who := "non-employee attending physician services", what := "not considered hospice services and excluded from hospice cap limit", refs := [⟨UsLaw.Cfr.T42.«s418.309», "", none⟩], quote := "not considered hospice services and are" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.304», "d", some 5⟩, rules := [{ kind := .duty, who := "intermediary", what := "pay hospice physician fee schedule amount for pre-election evaluation and counseling", refs := [⟨UsLaw.Cfr.T42.«s418.205», "", none⟩], quote := "intermediary makes payment to the hospice" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.304», "e/1", some 7⟩, rules := [{ kind := .right, who := "nurse practitioners", what := "receive Medicare payment for attending physician services provided to hospice beneficiaries", when := "effective December 8, 2003", quote := "Medicare pays for attending physician services" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.304», "e/2", some 8⟩, rules := [{ kind := .permission, who := "nurse practitioners", what := "bill and receive payment for attending physician services", cond := ["requirements of (i) through (iv) are met"], refs := [⟨UsLaw.Cfr.T42.«s418.304», "e/2/i", some 9⟩, ⟨UsLaw.Cfr.T42.«s418.304», "e/2/ii", some 10⟩, ⟨UsLaw.Cfr.T42.«s418.304», "e/2/iii", some 11⟩, ⟨UsLaw.Cfr.T42.«s418.304», "e/2/iv", some 12⟩], quote := "Nurse practitioners may bill and receive" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.304», "e/2/i", some 9⟩, rules := [{ kind := .other, who := "nurse practitioner", what := "be beneficiary attending physician as defined in § 418.3", refs := [⟨UsLaw.Cfr.T42.«s418.3», "", none⟩], quote := "Nurse practitioner is the beneficiary's attending" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.304», "e/2/ii", some 10⟩, rules := [{ kind := .other, who := "nurse practitioner services", what := "be medically reasonable and necessary", quote := "Services are medically reasonable and necessary" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.304», "e/2/iii", some 11⟩, rules := [{ kind := .other, who := "nurse practitioner services", what := "be performed by physician in absence of nurse practitioner", quote := "Services are performed by a physician" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.304», "e/2/iv", some 12⟩, rules := [{ kind := .other, who := "nurse practitioner services", what := "not be related to certification of terminal illness in § 418.22", refs := [⟨UsLaw.Cfr.T42.«s418.22», "", none⟩], quote := "not related to the certification of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.304», "e/3", some 13⟩, rules := [{ kind := .effect, who := "payment for nurse practitioner services", what := "85 percent of the physician fee schedule amount", amt := "85 percent", quote := "made at 85 percent of the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.304», "f/1", some 15⟩, rules := [{ kind := .right, who := "physician assistants", what := "have employer or contractor receive payment for attending physician services", when := "effective January 1, 2019", quote := "Medicare pays for attending physician services" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.304», "f/2", some 16⟩, rules := [{ kind := .permission, who := "employer or contractor of a physician assistant", what := "bill and receive payment for physician assistant services", cond := ["requirements of (i) through (iv) are met"], refs := [⟨UsLaw.Cfr.T42.«s418.304», "f/2/i", some 17⟩, ⟨UsLaw.Cfr.T42.«s418.304», "f/2/ii", some 18⟩, ⟨UsLaw.Cfr.T42.«s418.304», "f/2/iii", some 19⟩, ⟨UsLaw.Cfr.T42.«s418.304», "f/2/iv", some 20⟩], quote := "employer or a contractor of a" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.304», "f/2/i", some 17⟩, rules := [{ kind := .other, who := "physician assistant", what := "be beneficiary attending physician as defined in § 418.3", refs := [⟨UsLaw.Cfr.T42.«s418.3», "", none⟩], quote := "Physician assistant is the beneficiary's attending" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.304», "f/2/ii", some 18⟩, rules := [{ kind := .other, who := "physician assistant services", what := "be medically reasonable and necessary", quote := "Services are medically reasonable and necessary" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.304», "f/2/iii", some 19⟩, rules := [{ kind := .other, who := "physician assistant services", what := "be performed by physician in absence and under general supervision", quote := "Services are performed by a physician" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.304», "f/2/iv", some 20⟩, rules := [{ kind := .other, who := "physician assistant services", what := "not be related to certification of terminal illness in § 418.22", refs := [⟨UsLaw.Cfr.T42.«s418.22», "", none⟩], quote := "not related to the certification of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.304», "f/3", some 21⟩, rules := [{ kind := .effect, who := "payment for physician assistant services", what := "85 percent of Medicare physician fee schedule payment", amt := "85 percent", quote := "payment amount for physician assistant services" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
 
-noncomputable def c_s409_87 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s409.87»,
+noncomputable def c_s418_306 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s418.306»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s409.87», "a/1", some 1⟩, rules := [{ kind := .definition, who := "packed red cells", what := "red blood cells remaining after plasma separation", quote := "packed red cells means the red blood" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.87», "a/2", some 2⟩, rules := [{ kind := .effect, who := "unit of packed red cells", what := "treated as equivalent of unit of whole blood", quote := "treated as the equivalent of a" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.87», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "Medicare", what := "pay for first 3 units of blood per year", amt := "3 units", quote := "does not pay for the first 3" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.87», "a/4", some 4⟩, rules := [{ kind := .exemption, who := "other blood components and processing costs", what := "blood deductible rule does not apply", quote := "deductible does not apply to other blood" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.87», "a/5", some 5⟩, rules := [{ kind := .effect, who := "blood deductible", what := "applies in addition to inpatient deductible and coinsurance", quote := "blood deductible is in addition to the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.87», "a/6", some 6⟩, rules := [{ kind := .effect, who := "Part A blood deductible", what := "reduced to extent Part B blood deductible applied", refs := [⟨UsLaw.Cfr.T42.«s410.161», "", none⟩], quote := "Part A blood deductible is reduced to" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.87», "b", some 7⟩, rules := [{ kind := .duty, who := "beneficiary", what := "pay charges for first 3 units or arrange replacement", exc := ["provider obtained blood at no non-processing charge"], amt := "3 units", refs := [⟨UsLaw.Cfr.T42.«s409.87», "d", some 12⟩], quote := "beneficiary is responsible for the first 3" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.87», "c", some 8⟩, rules := [{ kind := .permission, who := "provider", what := "charge customary charge for first 3 units", exc := ["replaced", "replacement offer received", "provider obtained at no charge"], amt := "3 units", refs := [⟨UsLaw.Cfr.T42.«s409.87», "c/i", some 9⟩, ⟨UsLaw.Cfr.T42.«s409.87», "c/ii", some 10⟩, ⟨UsLaw.Cfr.T42.«s409.87», "c/iii", some 11⟩], quote := "provider may charge a beneficiary its customary" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.87», "c/i", some 9⟩, rules := [{ kind := .effect, who := "provider", what := "precluded from charging beneficiary for blood", cond := ["blood or packed red cells replaced"], refs := [⟨UsLaw.Cfr.T42.«s409.87», "c", some 8⟩], quote := "blood or packed red cells has been" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.87», "c/ii", some 10⟩, rules := [{ kind := .effect, who := "provider", what := "precluded from charging beneficiary for blood", cond := ["qualifying replacement offer received"], refs := [⟨UsLaw.Cfr.T42.«s409.87», "c", some 8⟩, ⟨UsLaw.Cfr.T42.«s409.87», "d", some 12⟩], quote := "provider (or its blood supplier) receives, from" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.87», "c/iii", some 11⟩, rules := [{ kind := .effect, who := "provider", what := "precluded from charging beneficiary for blood", cond := ["provider obtained blood at no non-processing charge"], refs := [⟨UsLaw.Cfr.T42.«s409.87», "c", some 8⟩], quote := "provider obtained the blood or packed red" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.87», "d", some 12⟩, rules := [{ kind := .effect, who := "blood replacement offer", what := "discharges obligation to pay for deductible blood", cond := ["replacement blood meets 21 CFR part 640 criteria"], refs := [⟨UsLaw.Cfr.T42.«s409.87», "d/1", some 13⟩, ⟨UsLaw.Cfr.T42.«s409.87», "d/2", some 14⟩], quote := "discharges the beneficiary's obligation to pay" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.87», "d/1", some 13⟩, rules := [{ kind := .effect, who := "blood replacement", what := "satisfy criteria if beneficiary health not endangered", refs := [⟨UsLaw.Cfr.T42.«s409.87», "d", some 12⟩], quote := "replacement blood would not endanger the health" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s409.87», "d/2", some 14⟩, rules := [{ kind := .effect, who := "blood replacement", what := "satisfy criteria if prospective donor health not endangered", refs := [⟨UsLaw.Cfr.T42.«s409.87», "d", some 12⟩], quote := "prospective donor's health would not be" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+      { loc := ⟨UsLaw.Cfr.T42.«s418.306», "a", some 0⟩, rules := [{ kind := .power, who := "CMS", what := "establish payment rates for hospice care categories using statutory methodology", refs := [⟨UsLaw.Cfr.T42.«s418.302», "b", some 1⟩], quote := "CMS establishes payment rates for each" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.306», "b", some 1⟩, rules := [{ kind := .effect, who := "hospice payment rates", what := "previous fiscal year rate increased by hospice payment update percentage increase", quote := "payment rates for routine home care" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.306», "b/1", some 2⟩, rules := [{ kind := .effect, who := "hospice payment rates", what := "previous year rates increased by update percentage if quality data submitted", when := "fiscal year 2014 and subsequent years", quote := "payment rates are equal to the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.306», "b/2", some 3⟩, rules := [{ kind := .effect, who := "hospice payment rates", what := "update percentage reduced by 2 or 4 points if quality data omitted", when := "fiscal years 2014 and subsequent years", quote := "payment rates are equal to the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.306», "c/1", some 5⟩, rules := [{ kind := .duty, who := "CMS", what := "issue annually in Federal Register a hospice wage index based on hospital data", quote := "CMS will issue annually, in the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.306», "c/2", some 6⟩, rules := [{ kind := .duty, who := "CMS", what := "cap wage index decreases at 95 percent of prior fiscal year index", when := "beginning on October 1, 2022", quote := "CMS applies a cap on decreases" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.306», "d", some 7⟩, rules := [{ kind := .duty, who := "CMS", what := "publish in Federal Register any proposal to change rate determination methodology", quote := "CMS publishes as a notice in" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7] }
 
-noncomputable def c_s409_89 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s409.89»,
+noncomputable def c_s418_307 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s418.307»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s409.89», "", none⟩, rules := [{ kind := .exemption, who := "kidney donor services", what := "deductible and coinsurance requirements do not apply", scope := "kidney donation for transplant surgery", quote := "do not apply to any services furnished" }] }],
+      { loc := ⟨UsLaw.Cfr.T42.«s418.307», "", none⟩, rules := [{ kind := .permission, who := "hospice", what := "elect to receive periodic interim payments biweekly or longer", refs := [⟨UsLaw.Cfr.T42.«s413.64», "h", some 18⟩], quote := "hospice may elect to receive periodic" }] }],
     worded := [none] }
 
-noncomputable def c_s410_1 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s410.1»,
+noncomputable def c_s418_308 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s418.308»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s410.1», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.1», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "42 CFR part 410", what := "based on Social Security Act section 1832", quote := "Section 1832—Scope of benefits furnished under" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.1», "a/2", some 2⟩, rules := [{ kind := .purpose, who := "42 CFR part 410", what := "based on sections 1833 through 1835 and 1862", quote := "Section 1833 through 1835 and 1862—Amounts" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.1», "a/3", some 3⟩, rules := [{ kind := .purpose, who := "42 CFR part 410", what := "based on Social Security Act section 1861(qq)", quote := "Section 1861(qq)—Definition of the kinds" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.1», "a/4", some 4⟩, rules := [{ kind := .purpose, who := "42 CFR part 410", what := "based on Social Security Act section 1865(b)", quote := "Section 1865(b)—Permission for CMS to" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.1», "a/5", some 5⟩, rules := [{ kind := .purpose, who := "42 CFR part 410", what := "based on Social Security Act section 1881", quote := "Section 1881—Medicare coverage for end-stage" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.1», "a/6", some 6⟩, rules := [{ kind := .purpose, who := "42 CFR part 410", what := "based on Social Security Act section 1842(o)", quote := "Section 1842(o)—Payment for drugs and" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.1», "b", some 7⟩, rules := [{ kind := .purpose, who := "42 CFR part 410", what := "set forth Medicare Part B benefits and rules", quote := "This part sets forth the benefits available" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+      { loc := ⟨UsLaw.Cfr.T42.«s418.308», "a", some 0⟩, rules := [{ kind := .effect, who := "total Medicare payment", what := "limited by hospice cap amount specified in § 418.309", exc := ["as specified in paragraph (b)"], refs := [⟨UsLaw.Cfr.T42.«s418.309», "", none⟩, ⟨UsLaw.Cfr.T42.«s418.308», "b", some 1⟩], quote := "total Medicare payment to a hospice" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.308», "b", some 1⟩, rules := [{ kind := .exemption, who := "hospice operating before January 1, 1975", what := "hospice cap amount limitation does not apply", when := "until October 1, 1986", refs := [⟨UsLaw.Cfr.T42.«s418.309», "", none⟩], quote := "Until October 1, 1986, payment" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.308», "c", some 2⟩, rules := [{ kind := .duty, who := "hospice", what := "file aggregate cap determination notice within 5 months after cap year", quote := "hospice must file its aggregate cap" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.308», "d", some 3⟩, rules := [{ kind := .duty, who := "hospice", what := "refund payments made during cap period exceeding cap amount", quote := "Payments made to a hospice during" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s410_10 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s410.10»,
+noncomputable def c_s418_309 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s418.309»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s410.10», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.10», "a", some 0⟩, rules := [{ kind := .definition, who := "medical and other health services", what := "includes physicians' services", quote := "“medical and other health services” includes" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.10», "b", some 1⟩, rules := [{ kind := .definition, who := "medical and other health services", what := "includes incident services and supplies commonly furnished in physicians' offices", quote := "incident to a physician's professional services" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.10», "c", some 2⟩, rules := [{ kind := .definition, who := "medical and other health services", what := "includes outpatient services and supplies incident to physician services", quote := "incident to physician services and are" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.10», "d", some 3⟩, rules := [{ kind := .definition, who := "medical and other health services", what := "includes diagnostic services furnished to outpatients by hospital or CAH", quote := "Diagnostic services furnished to outpatients by" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.10», "e", some 4⟩, rules := [{ kind := .definition, who := "medical and other health services", what := "includes diagnostic laboratory, X-ray tests, and other diagnostic tests", refs := [⟨UsLaw.Cfr.T42.«s410.34», "b", some 11⟩], quote := "Diagnostic laboratory and X-ray tests" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.10», "f", some 5⟩, rules := [{ kind := .definition, who := "medical and other health services", what := "includes X-ray therapy and other radiation therapy services", quote := "X-ray therapy and other radiation therapy" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.10», "g", some 6⟩, rules := [{ kind := .definition, who := "medical and other health services", what := "includes medical supplies, appliances, and devices", quote := "Medical supplies, appliances, and devices." }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.10», "h", some 7⟩, rules := [{ kind := .definition, who := "medical and other health services", what := "includes durable medical equipment", quote := "Durable medical equipment." }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.10», "i", some 8⟩, rules := [{ kind := .definition, who := "medical and other health services", what := "includes ambulance services", quote := "Ambulance services." }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.10», "j", some 9⟩, rules := [{ kind := .definition, who := "medical and other health services", what := "includes rural health clinic services", quote := "Rural health clinic services." }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.10», "k", some 10⟩, rules := [{ kind := .definition, who := "medical and other health services", what := "includes dialysis supplies, equipment, epoetin, support, and institutional services", quote := "Home dialysis supplies and equipment" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.10», "l", some 11⟩, rules := [{ kind := .definition, who := "medical and other health services", what := "includes pneumococcal, influenza, and COVID-19 vaccines and administration", quote := "Pneumococcal, influenza, and COVID-19 vaccines" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.10», "m", some 12⟩, rules := [{ kind := .definition, who := "medical and other health services", what := "includes outpatient physical therapy and speech pathology services", quote := "Outpatient physical therapy and speech pathology" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.10», "n", some 13⟩, rules := [{ kind := .definition, who := "medical and other health services", what := "includes cardiac pacemakers and pacemaker leads", quote := "Cardiac pacemakers and pacemaker leads." }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.10», "o", some 14⟩, rules := [{ kind := .definition, who := "medical and other health services", what := "includes additional services furnished to HMO or CMP enrollees", refs := [⟨UsLaw.Cfr.T42.«s410.58», "", none⟩], quote := "Additional services furnished to enrollees of" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.10», "p", some 15⟩, rules := [{ kind := .definition, who := "medical and other health services", what := "includes hepatitis B vaccine and administration", refs := [⟨UsLaw.Cfr.T42.«s410.63», "a", some 0⟩], quote := "Hepatitis B vaccine and its administration" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.10», "q", some 16⟩, rules := [{ kind := .definition, who := "medical and other health services", what := "includes blood clotting factors for competent hemophilia patients", quote := "Blood clotting factors for hemophilia patients" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.10», "r", some 17⟩, rules := [{ kind := .definition, who := "medical and other health services", what := "includes screening mammography services", quote := "Screening mammography services." }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.10», "s", some 18⟩, rules := [{ kind := .definition, who := "medical and other health services", what := "includes Federally qualified health center services", quote := "Federally qualified health center services." }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.10», "t", some 19⟩, rules := [{ kind := .definition, who := "medical and other health services", what := "includes services of CRNA or anesthesiologist's assistant", quote := "Services of a certified registered nurse" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.10», "u", some 20⟩, rules := [{ kind := .definition, who := "medical and other health services", what := "includes prescription drugs used in immunosuppressive therapy", quote := "Prescription drugs used in immunosuppressive therapy." }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.10», "v", some 21⟩, rules := [{ kind := .definition, who := "medical and other health services", what := "includes clinical psychologist services and incident services and supplies", refs := [⟨UsLaw.Cfr.T42.«s410.71», "", none⟩], quote := "Clinical psychologist services and services and" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.10», "w", some 22⟩, rules := [{ kind := .definition, who := "medical and other health services", what := "includes clinical social worker services", refs := [⟨UsLaw.Cfr.T42.«s410.73», "", none⟩], quote := "Clinical social worker services, as provided" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.10», "x", some 23⟩, rules := [{ kind := .definition, who := "medical and other health services", what := "includes services of practitioners in or for IHS or tribal clinic", quote := "Services of physicians and other practitioners" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.10», "y", some 24⟩, rules := [{ kind := .definition, who := "medical and other health services", what := "includes intravenous immune globulin administered in home for PIDD", quote := "Intravenous immune globulin, including items" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.10», "z", some 25⟩, rules := [{ kind := .definition, who := "medical and other health services", what := "includes Marriage and Family Therapist services", refs := [⟨UsLaw.Cfr.T42.«s410.53», "", none⟩], quote := "Marriage and Family Therapist services, as" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.10», "aa", some 26⟩, rules := [{ kind := .definition, who := "medical and other health services", what := "includes Mental Health Counselor services", refs := [⟨UsLaw.Cfr.T42.«s410.54», "", none⟩], quote := "Mental Health Counselor services, as provided" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26] }
+      { loc := ⟨UsLaw.Cfr.T42.«s418.309», "", none⟩, rules := [{ kind := .effect, who := "hospice aggregate cap", what := "hospice aggregate cap = adjusted cap amount * Medicare beneficiaries", refs := [⟨UsLaw.Cfr.T42.«s418.309», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s418.309», "b", some 3⟩, ⟨UsLaw.Cfr.T42.«s418.309», "c", some 6⟩], quote := "calculated by multiplying the adjusted cap amount" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.309», "a", some 0⟩, rules := [{ kind := .effect, who := "cap amount", what := "cap amount updated per methodologies in (a)(1) or (a)(2)", amt := "$6,500", refs := [⟨UsLaw.Cfr.T42.«s418.309», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s418.309», "a/2", some 2⟩], quote := "updated using one of two methodologies" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.309», "a/1", some 1⟩, rules := [{ kind := .effect, who := "cap amount", what := "cap amount is adjusted for inflation using CPI medical care category", when := "end on/before Sep 30 2016 or on/after Oct 1 2035", quote := "adjusted for inflation by using the percentage" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.309», "a/2", some 2⟩, rules := [{ kind := .effect, who := "cap amount", what := "cap amount updated by percentage update to hospice payment rates", when := "end after Sep 30 2016 and before Oct 1 2035", quote := "updated by the percentage update to payment" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.309», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.309», "b/1", some 4⟩, rules := [{ kind := .effect, who := "hospice", what := "include in count Medicare beneficiaries electing hospice per § 418.24", cond := ["beneficiary received care from only one hospice"], refs := [⟨UsLaw.Cfr.T42.«s418.24», "", none⟩, ⟨UsLaw.Cfr.T42.«s418.3», "", none⟩], quote := "includes in its number of Medicare beneficiaries" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.309», "b/2", some 5⟩, rules := [{ kind := .effect, who := "hospice", what := "include only fraction representing days of care spent in that hospice", cond := ["beneficiary received care from multiple hospices"], quote := "includes in its number of Medicare beneficiaries" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.309», "c", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.309», "c/1", some 7⟩, rules := [{ kind := .effect, who := "hospice", what := "include only fraction representing days of care spent in that hospice", quote := "includes in its number of Medicare beneficiaries" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.309», "c/2", some 8⟩, rules := [{ kind := .power, who := "CMS", what := "adjust aggregate cap calculation for a given cap year", quote := "calculation for a given cap year may" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.309», "d/1", some 10⟩, rules := [{ kind := .effect, who := "hospice aggregate cap", what := "calculated using streamlined methodology", when := "cap years ending on/before Oct 31 2011", refs := [⟨UsLaw.Cfr.T42.«s418.309», "b", some 3⟩, ⟨UsLaw.Cfr.T42.«s418.309», "d/1/i", some 11⟩, ⟨UsLaw.Cfr.T42.«s418.309», "d/1/ii", some 12⟩], quote := "calculated using the streamlined methodology described" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.309», "d/1/i", some 11⟩, rules := [{ kind := .permission, who := "hospice", what := "elect cap determination calculated using patient-by-patient proportional methodology", cond := ["no cap determination received as of Oct 1 2011"], refs := [⟨UsLaw.Cfr.T42.«s418.309», "c", some 6⟩], quote := "may elect to have its final cap" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.309», "d/1/ii", some 12⟩, rules := [{ kind := .effect, who := "hospice", what := "deemed to elect patient-by-patient proportional methodology", cond := ["timely appeal filed regarding beneficiary methodology"], refs := [⟨UsLaw.Cfr.T42.«s418.309», "c", some 6⟩], quote := "deemed to have elected that its cap" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.309», "d/2", some 13⟩, rules := [{ kind := .effect, who := "hospice aggregate cap", what := "calculated using patient-by-patient proportional methodology", when := "cap years ending Oct 31 2012 and subsequent", refs := [⟨UsLaw.Cfr.T42.«s418.309», "c", some 6⟩, ⟨UsLaw.Cfr.T42.«s418.309», "d/2/i", some 14⟩, ⟨UsLaw.Cfr.T42.«s418.309», "d/2/ii", some 15⟩], quote := "calculated using the patient-by-patient proportional methodology" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.309», "d/2/i", some 14⟩, rules := [{ kind := .prohibition, who := "hospice", what := "must not elect streamlined methodology", cond := ["proportional methodology used prior to 2012 cap year"], refs := [⟨UsLaw.Cfr.T42.«s418.309», "c", some 6⟩], quote := "is not eligible to elect the streamlined" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.309», "d/2/ii", some 15⟩, rules := [{ kind := .procedure, who := "hospice", what := "make election within 60 days after receipt of 2012 cap determination", exc := ["d/2/ii/A", "d/2/ii/B"], quote := "must make that election no later than" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.309», "d/2/ii/A", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.309», "d/2/ii/B", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.309», "d/3", some 18⟩, rules := [{ kind := .effect, who := "hospice", what := "calculate aggregate cap using patient-by-patient proportional methodology", cond := ["hospice subsequently elects proportional methodology or appeals streamlined"], refs := [⟨UsLaw.Cfr.T42.«s418.309», "d/2/ii", some 15⟩, ⟨UsLaw.Cfr.T42.«s418.309», "d/2/ii/A", some 16⟩, ⟨UsLaw.Cfr.T42.«s418.309», "d/2/ii/B", some 17⟩], quote := "is to be calculated using the patient-by-patient" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
 
-noncomputable def c_s410_100 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s410.100»,
+noncomputable def c_s418_310 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s418.310»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s410.100», "", none⟩, rules := [{ kind := .definition, who := "CORF services", what := "specified services furnished to outpatient by qualified personnel", refs := [⟨UsLaw.Cfr.T42.«s410.102», "", none⟩, ⟨UsLaw.Cfr.T42.«s410.105», "", none⟩, ⟨UsLaw.Cfr.T42.«s485.70», "", none⟩, ⟨UsLaw.Cfr.T42.«s414.1105», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.100», "a", some 0⟩, rules := [{ kind := .definition, who := "CORF facility physician services", what := "administrative services including supervision, treatment reviews, and facility administration", refs := [⟨UsLaw.Cfr.T42.«s410.20», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.100», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.100», "b/1/i", some 3⟩, rules := [{ kind := .definition, who := "physical therapy services", what := "testing neuromuscular, musculoskeletal, cardiovascular and respiratory systems", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.100», "b/1/ii", some 4⟩, rules := [{ kind := .definition, who := "physical therapy services", what := "assessment and treatment to reduce disability and restore function", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.100», "b/2", some 5⟩, rules := [{ kind := .effect, who := "individual", what := "establishment of maintenance therapy program covered, but maintenance therapy uncovered", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.100», "c", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.100», "c/1", some 7⟩, rules := [{ kind := .definition, who := "occupational therapy services", what := "teaching compensatory techniques to engage in daily activities", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.100», "c/2", some 8⟩, rules := [{ kind := .definition, who := "occupational therapy services", what := "evaluation of individual's level of independent functioning", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.100», "c/3", some 9⟩, rules := [{ kind := .definition, who := "occupational therapy services", what := "selection and teaching of task-oriented therapeutic activities", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.100», "c/4", some 10⟩, rules := [{ kind := .definition, who := "occupational therapy services", what := "assessment of vocational potential", exc := ["related solely to vocational rehabilitation"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.100», "d", some 11⟩, rules := [{ kind := .definition, who := "speech-language pathology services", what := "diagnosis and treatment of speech and language disorders", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.100», "e/1", some 13⟩, rules := [{ kind := .definition, who := "respiratory therapy services", what := "assessment, treatment, and monitoring of cardiopulmonary deficiencies", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.100», "e/2", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.100», "e/2/i", some 15⟩, rules := [{ kind := .definition, who := "respiratory therapy services", what := "application of techniques for oxygenation and ventilation support", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.100», "e/2/ii", some 16⟩, rules := [{ kind := .definition, who := "respiratory therapy services", what := "therapeutic use and monitoring of gases, mists, aerosols", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.100», "e/2/iii", some 17⟩, rules := [{ kind := .definition, who := "respiratory therapy services", what := "bronchial hygiene therapy", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.100», "e/2/iv", some 18⟩, rules := [{ kind := .definition, who := "respiratory therapy services", what := "pulmonary rehabilitation techniques including physiologic monitoring and education", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.100», "f", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.100», "f/1", some 20⟩, rules := [{ kind := .definition, who := "prosthetic device services", what := "devices replacing internal organ, external member, or function", exc := ["dental devices or renal dialysis machines"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.100», "f/2", some 21⟩, rules := [{ kind := .definition, who := "prosthetic device services", what := "services to design, select materials, fit, align, instruct", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.100», "g", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.100», "g/1", some 23⟩, rules := [{ kind := .definition, who := "orthotic device services", what := "orthopedic devices supporting or aligning body parts or improving function", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.100», "g/2", some 24⟩, rules := [{ kind := .definition, who := "orthotic device services", what := "services to design, select materials, fit, align, instruct", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.100», "h", some 25⟩, rules := [{ kind := .definition, who := "social and psychological services", what := "assessment and treatment of mental functioning related to rehabilitation plan", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.100», "i", some 26⟩, rules := [{ kind := .definition, who := "nursing care services", what := "physician-prescribed registered nurse services necessary for rehabilitation goals", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.100», "j", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.100», "j/1", some 28⟩, rules := [{ kind := .definition, who := "drugs and biologicals", what := "physician-prescribed drugs administered by physician or RN", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.100», "j/2", some 29⟩, rules := [{ kind := .definition, who := "drugs and biologicals", what := "drugs and biologicals not excluded under § 410.29", refs := [⟨UsLaw.Cfr.T42.«s410.29», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.100», "k", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.100», "k/1", some 31⟩, rules := [{ kind := .definition, who := "supplies and durable medical equipment", what := "disposable supplies", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.100», "k/2", some 32⟩, rules := [{ kind := .definition, who := "supplies and durable medical equipment", what := "durable medical equipment specified in § 410.38 for outside use", exc := ["renal dialysis systems"], refs := [⟨UsLaw.Cfr.T42.«s410.38», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.100», "l", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.100», "l/1", some 34⟩, rules := [{ kind := .definition, who := "home environment evaluation", what := "single home visit evaluating home impact on rehabilitation goals", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.100», "l/2", some 35⟩, rules := [{ kind := .duty, who := "CORF", what := "require presence of patient and PT, OT, or SLP", quote := "" }] }],
-    worded := [none, some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35] }
-
-noncomputable def c_s410_102 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s410.102»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s410.102», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.102», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Medicare", what := "cover CORF service that would not be covered for hospital inpatient", refs := [⟨UsLaw.Cfr.T42.«s410.100», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.102», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Medicare", what := "cover CORF service not reasonable and necessary for diagnosis or treatment", refs := [⟨UsLaw.Cfr.T42.«s410.100», "", none⟩], quote := "" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s410_105 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s410.105»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s410.105», "", none⟩, rules := [{ kind := .effect, who := "CORF services", what := "covered if furnished by participating CORF meeting requirements", refs := [⟨UsLaw.Cfr.T42.«s410.100», "", none⟩, ⟨UsLaw.Cfr.T42.«s410.102», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.105», "a", some 0⟩, rules := [{ kind := .duty, who := "physician", what := "certify individual needs skilled rehabilitation and make specified information available", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.105», "a/1", some 1⟩, rules := [{ kind := .duty, who := "physician", what := "make individual's significant medical history available before or at treatment", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.105», "a/2", some 2⟩, rules := [{ kind := .duty, who := "physician", what := "make current medical findings available before or at treatment", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.105», "a/3", some 3⟩, rules := [{ kind := .duty, who := "physician", what := "make diagnosis and contraindications available before or at treatment", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.105», "a/4", some 4⟩, rules := [{ kind := .duty, who := "physician", what := "make rehabilitation goals available before or at treatment", cond := ["determined"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.105», "b/1", some 6⟩, rules := [{ kind := .duty, who := "CORF", what := "furnish all services while individual is under physician's care", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.105», "b/2", some 7⟩, rules := [{ kind := .duty, who := "CORF", what := "furnish services on CORF premises", exc := ["provided in paragraph (b)(3)"], refs := [⟨UsLaw.Cfr.T42.«s410.105», "b/3/i", some 9⟩, ⟨UsLaw.Cfr.T42.«s410.105», "b/3/ii", some 10⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.105», "b/3/i", some 9⟩, rules := [{ kind := .permission, who := "CORF", what := "furnish PT, OT, and SLP services away from CORF premises", when := "payment not otherwise made under Title XVIII", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.105», "b/3/ii", some 10⟩, rules := [{ kind := .effect, who := "Medicare", what := "cover single home environment evaluation visit specified in § 410.100(l)", refs := [⟨UsLaw.Cfr.T42.«s410.100», "l", some 33⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.105», "c/1", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.105», "c/1/i", some 13⟩, rules := [{ kind := .duty, who := "physician", what := "establish and sign written plan of treatment before treatment begins", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.105», "c/1/ii", some 14⟩, rules := [{ kind := .duty, who := "physician", what := "prescribe type, amount, frequency, duration, diagnosis, and goals in plan", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.105», "c/2", some 15⟩, rules := [{ kind := .duty, who := "physician", what := "review plan every 60 days for respiratory, 90 days others", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.105», "c/3", some 16⟩, rules := [{ kind := .duty, who := "physician", what := "certify plan followed, patient progressing, and no harmful effects", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.105», "d", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.105», "d/1", some 18⟩, rules := [{ kind := .duty, who := "claimant", what := "include prescribed modifier for services furnished in whole or part by assistant", when := "on or after January 1, 2020", refs := [⟨UsLaw.Cfr.T42.«s410.105», "c", some 11⟩, ⟨UsLaw.Cfr.T42.«s410.105», "d/3", some 20⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.105», "d/2", some 19⟩, rules := [{ kind := .effect, who := "Medicare", what := "pay 85 percent of applicable payment amount for assistant claims", when := "on or after January 1, 2022", amt := "85%", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.105», "d/3", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.105», "d/3/i", some 21⟩, rules := [{ kind := .definition, who := "furnished in whole or in part", what := "assistant furnishes all minutes of service exclusive of therapist", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.105», "d/3/ii", some 22⟩, rules := [{ kind := .definition, who := "furnished in whole or in part", what := "assistant furnishes portion of timed unit exceeding 10 percent", exc := ["paragraph (d)(3)(iii) applies"], refs := [⟨UsLaw.Cfr.T42.«s410.105», "d/3/iii", some 23⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.105», "d/3/iii", some 23⟩, rules := [{ kind := .exemption, who := "claimant", what := "10 percent rule inapplicable if therapist provides 8 or more minutes of last unit", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.105», "d/3/iv", some 24⟩, rules := [{ kind := .procedure, who := "claimant", what := "bill one unit with modifier and one without when split between 9-14 mins", when := "total time is at least 23 minutes", quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
-
-noncomputable def c_s410_110 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s410.110»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s410.110», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.110», "a", some 0⟩, rules := [{ kind := .effect, who := "partial hospitalization services", what := "covered under Part B if prescribed and supervised by physician", refs := [⟨UsLaw.Cfr.T42.«s410.2», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.110», "b", some 1⟩, rules := [{ kind := .effect, who := "partial hospitalization services", what := "covered under Part B if certified by physician under § 424.24(e)(1)", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.110», "c", some 2⟩, rules := [{ kind := .effect, who := "partial hospitalization services", what := "covered under Part B if furnished under plan meeting § 424.24(e)(2)", quote := "" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s410_111 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s410.111»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s410.111», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.111», "a", some 0⟩, rules := [{ kind := .effect, who := "intensive outpatient services", what := "covered under Part B if prescribed and supervised by physician", refs := [⟨UsLaw.Cfr.T42.«s410.2», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.111», "b", some 1⟩, rules := [{ kind := .effect, who := "intensive outpatient services", what := "covered under Part B if certified by physician under § 424.24(d)(1)", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.111», "c", some 2⟩, rules := [{ kind := .effect, who := "intensive outpatient services", what := "covered under Part B if furnished under plan meeting § 424.24(d)(2)", quote := "" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s410_12 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s410.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s410.12», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.12», "a/1", some 1⟩, rules := [{ kind := .effect, who := "medical and other health services", what := "covered by Part B only if furnished during period of entitlement", exc := ["excluded under subpart A of part 411"], refs := [⟨UsLaw.Cfr.T42.«s410.10», "", none⟩], quote := "furnished while the individual is in" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.12», "a/2", some 2⟩, rules := [{ kind := .effect, who := "medical and other health services", what := "covered only if furnished by facility or entity specified", exc := ["excluded under subpart A of part 411"], refs := [⟨UsLaw.Cfr.T42.«s410.10», "", none⟩, ⟨UsLaw.Cfr.T42.«s410.14», "", none⟩, ⟨UsLaw.Cfr.T42.«s410.69», "", none⟩], quote := "furnished by a facility or other" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.12», "a/3", some 3⟩, rules := [{ kind := .effect, who := "medical and other health services", what := "must be certified as medically necessary if subject to certification", exc := ["excluded under subpart A of part 411"], refs := [⟨UsLaw.Cfr.T42.«s410.10», "", none⟩], quote := "must be certified as being medically" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.12», "b", some 4⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "payment subject to limitations and annual and blood deductibles", refs := [⟨UsLaw.Cfr.T42.«s410.152», "", none⟩, ⟨UsLaw.Cfr.T42.«s410.155», "", none⟩, ⟨UsLaw.Cfr.T42.«s410.160», "", none⟩, ⟨UsLaw.Cfr.T42.«s410.161», "", none⟩], quote := "subject to limitations on the amounts" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s410_130 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s410.130»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s410.130», "", none⟩, rules := [{ kind := .definition, who := "chronic renal insufficiency", what := "renal disease stage with reduction in function not requiring dialysis (GFR 15-59)", quote := "" },
-        { kind := .definition, who := "diabetes", what := "diabetes mellitus, a condition of abnormal glucose metabolism", quote := "" },
-        { kind := .definition, who := "episode of care", what := "covered services in 12-month period coordinated with initial DSMT and calendar years thereafter", refs := [⟨UsLaw.Cfr.T42.«s410.132», "c", some 7⟩], quote := "" },
-        { kind := .definition, who := "medical nutrition therapy services", what := "nutritional diagnostic, therapeutic, and counseling services by dietitian for diabetes or renal disease", quote := "" },
-        { kind := .definition, who := "physician", what := "doctor of medicine or osteopathy legally authorized to practice medicine and surgery", quote := "" },
-        { kind := .definition, who := "renal disease", what := "chronic renal insufficiency, nondialysis ESRD, or within 36 months after kidney transplant", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T42.«s418.310», "", none⟩, rules := [{ kind := .duty, who := "hospice", what := "provide reports and keep records Secretary determines necessary", quote := "Hospices must provide reports and keep records" }] }],
     worded := [none] }
 
-noncomputable def c_s410_132 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s410.132»,
+noncomputable def c_s418_311 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s418.311»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s410.132», "a", some 0⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "pay for MNT services provided by registered dietitian upon physician referral", refs := [⟨UsLaw.Cfr.T42.«s410.134», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.132», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "Medicare Part B", what := "cover renal MNT services for beneficiaries receiving paid maintenance dialysis", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.132», "b/2", some 3⟩, rules := [{ kind := .effect, who := "beneficiary", what := "receive max hours under DSMT for both DSMT and MNT during initial period", exc := ["additional hours medically necessary under NCD"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.132», "b/3", some 4⟩, rules := [{ kind := .effect, who := "beneficiary", what := "receive max hours covered under MNT in follow-up years", exc := ["additional hours medically necessary under NCD"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.132», "b/4", some 5⟩, rules := [{ kind := .effect, who := "beneficiary", what := "receive max hours under renal MNT in episode of care", exc := ["receiving initial DSMT services, receiving whichever is greater"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.132», "b/5", some 6⟩, rules := [{ kind := .exemption, who := "beneficiary", what := "maximum hours limitations do not apply when physician determines qualifying condition change", refs := [⟨UsLaw.Cfr.T42.«s410.132», "b/2", some 3⟩, ⟨UsLaw.Cfr.T42.«s410.132», "b/3", some 4⟩, ⟨UsLaw.Cfr.T42.«s410.132», "b/4", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.132», "c", some 7⟩, rules := [{ kind := .permission, who := "physician", what := "refer beneficiary diagnosed with diabetes or renal disease for MNT", quote := "" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s410_134 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s410.134»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s410.134», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.134», "a", some 0⟩, rules := [{ kind := .definition, who := "registered dietitian or nutrition professional", what := "degree holder completing accredited nutrition program", when := "on or after December 22, 2000", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.134», "b", some 1⟩, rules := [{ kind := .definition, who := "registered dietitian or nutrition professional", what := "completed at least 900 hours supervised practice under registered dietitian", when := "on or after December 22, 2000", amt := "900 hours", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.134», "c", some 2⟩, rules := [{ kind := .definition, who := "registered dietitian or nutrition professional", what := "licensed/certified by State, or deemed via CDR or meeting paragraphs (a)-(b)", when := "on or after December 22, 2000", refs := [⟨UsLaw.Cfr.T42.«s410.134», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s410.134», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.134», "d/i", some 4⟩, rules := [{ kind := .exemption, who := "dietitian or nutritionist", what := "exempt from degrees and supervised practice requirements", cond := ["licensed or certified as of December 21, 2000"], refs := [⟨UsLaw.Cfr.T42.«s410.134», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s410.134», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.134», "d/ii", some 5⟩, rules := [{ kind := .effect, who := "registered dietitian", what := "deemed to meet degree and supervised practice requirements", cond := ["in good standing with CDR"], refs := [⟨UsLaw.Cfr.T42.«s410.134», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s410.134», "b", some 1⟩], quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 4, some 5] }
-
-noncomputable def c_s410_14 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s410.14»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s410.14», "", none⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "pays for foreign physician and ambulance services under specified conditions", cond := ["meet applicable conditions of § 410.12", "furnished in connection with covered inpatient hospital services"], refs := [⟨UsLaw.Cfr.T42.«s410.12», "", none⟩], quote := "pays for physicians' services and ambulance" }] }],
+      { loc := ⟨UsLaw.Cfr.T42.«s418.311», "", none⟩, rules := [{ kind := .permission, who := "hospice", what := "request review from intermediary or PRRB", cond := ["amount in controversy meets thresholds"], amt := ">= $1,000 for intermediary; >= $10,000 for PRRB", refs := [⟨UsLaw.Cfr.T42.«s405.1875», "", none⟩], quote := "may request a review from the intermediary" }] }],
     worded := [none] }
 
-noncomputable def c_s410_140 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s410.140»,
+noncomputable def c_s418_312 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s418.312»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s410.140», "", none⟩, rules := [{ kind := .definition, who := "ADA", what := "American Diabetes Association", quote := "" },
-        { kind := .definition, who := "approved entity", what := "entity accredited under § 410.144 and approved by CMS under § 410.141(e)", refs := [⟨UsLaw.Cfr.T42.«s410.144», "", none⟩], quote := "" },
-        { kind := .definition, who := "deemed entity", what := "entity accredited by approved organization but not yet approved by CMS", refs := [⟨UsLaw.Cfr.T42.«s410.145», "b", some 5⟩], quote := "" },
-        { kind := .definition, who := "diabetes", what := "diabetes mellitus, a condition of abnormal glucose metabolism", quote := "" },
-        { kind := .definition, who := "NSDSMEP", what := "National Standards for Diabetes Self Management Education Programs", quote := "" },
-        { kind := .definition, who := "organization", what := "national accreditation organization", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.140», "1", some 0⟩, rules := [{ kind := .definition, who := "rural", what := "non-urbanized area designated by governor and certified as personal health shortage", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.140», "2", some 1⟩, rules := [{ kind := .definition, who := "rural", what := "area designated by Secretary as shortage area or HPSA", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.140», "3", some 2⟩, rules := [{ kind := .definition, who := "rural", what := "area designated by IHS as health service delivery area", quote := "" },
-        { kind := .definition, who := "training", what := "outpatient diabetes self-management training", quote := "" }] }],
-    worded := [none, some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T42.«s418.312», "a", some 0⟩, rules := [{ kind := .duty, who := "Medicare-certified hospice", what := "submit data on selected measures to CMS", exc := ["g"], quote := "must submit to CMS data on measures" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.312», "b/1", some 2⟩, rules := [{ kind := .duty, who := "hospice", what := "complete and submit standardized items at admission, HUV, and discharge", quote := "Hospices are required to complete and submit" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.312», "b/2", some 3⟩, rules := [{ kind := .effect, who := "administrative data", what := "administrative data fulfill HQRP requirements for § 418.306(b)", refs := [⟨UsLaw.Cfr.T42.«s418.306», "b", some 1⟩], quote := "fulfill the HQRP requirements for § 418.306(b)" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.312», "b/3", some 4⟩, rules := [{ kind := .power, who := "CMS", what := "remove quality measure from Hospice QRP based on specified factors", refs := [⟨UsLaw.Cfr.T42.«s418.312», "b/3/i", some 5⟩, ⟨UsLaw.Cfr.T42.«s418.312», "b/3/ii", some 6⟩, ⟨UsLaw.Cfr.T42.«s418.312», "b/3/iii", some 7⟩, ⟨UsLaw.Cfr.T42.«s418.312», "b/3/iv", some 8⟩, ⟨UsLaw.Cfr.T42.«s418.312», "b/3/v", some 9⟩, ⟨UsLaw.Cfr.T42.«s418.312», "b/3/vi", some 10⟩, ⟨UsLaw.Cfr.T42.«s418.312», "b/3/vii", some 11⟩, ⟨UsLaw.Cfr.T42.«s418.312», "b/3/viii", some 12⟩], quote := "CMS may remove a quality measure from" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.312», "b/3/i", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.312», "b/3/ii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.312», "b/3/iii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.312», "b/3/iv", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.312», "b/3/v", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.312», "b/3/vi", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.312», "b/3/vii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.312», "b/3/viii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.312», "c", some 13⟩, rules := [{ kind := .duty, who := "hospice", what := "submit data for the calendar year", cond := ["notice of CCN received before Nov 1 prior calendar year"], quote := "must submit data for the calendar year" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.312», "d", some 14⟩, rules := [{ kind := .duty, who := "Medicare-certified hospice", what := "contract with CMS-approved vendors to collect CAHPS Hospice Survey data", quote := "must contract with CMS-approved vendors to collect" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.312», "e", some 15⟩, rules := [{ kind := .right, who := "hospice", what := "obtain exemption from CAHPS Hospice Survey reporting requirements", cond := ["survey-eligible deceased patient count < 50", "count submitted"], amt := "< 50 patients", quote := "eligible to be exempt from the CAHPS" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.312», "f", some 16⟩, rules := [{ kind := .duty, who := "vendor", what := "meet minimum business requirements to become CMS-approved CAHPS vendor", quote := "must meet the minimum business requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.312», "g", some 17⟩, rules := [{ kind := .prohibition, who := "hospice-affiliated entity", what := "must not administer Hospice CAHPS survey", quote := "No organization, firm, or business that owns" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.312», "h/1", some 19⟩, rules := [{ kind := .permission, who := "hospice", what := "request reconsideration of decision within 30 days of notification", quote := "A hospice may request reconsideration of a" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.312», "h/2", some 20⟩, rules := [{ kind := .procedure, who := "hospice", what := "comply with reconsideration request submission requirements on CMS website", quote := "Reconsideration request submission requirements are available" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.312», "h/3", some 21⟩, rules := [{ kind := .permission, who := "hospice", what := "file appeal with PRRB", cond := ["dissatisfied with CMS reconsideration decision"], quote := "may file an appeal with the Provider" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.312», "i/2/i", some 25⟩, rules := [{ kind := .procedure, who := "hospice", what := "submit exemption or extension request within 90 days with specified information", when := "within 90 days of extraordinary circumstances", refs := [⟨UsLaw.Cfr.T42.«s418.312», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s418.312», "i/2/ii", some 26⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.312», "i/2/ii", some 26⟩, rules := [{ kind := .power, who := "CMS", what := "grant exemptions or extensions without request", cond := ["ii/i", "ii/ii"], refs := [⟨UsLaw.Cfr.T42.«s418.312», "i/3/i", some 33⟩, ⟨UsLaw.Cfr.T42.«s418.312», "i/3/ii", some 34⟩], quote := "CMS may grant exemptions or extensions to" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.312», "i/3/i", some 33⟩, rules := [{ kind := .effect, who := "extraordinary circumstance condition", what := "extraordinary circumstance affects entire region or locale", quote := "An extraordinary circumstance, such as an act" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.312», "i/3/ii", some 34⟩, rules := [{ kind := .effect, who := "data system condition", what := "systemic problem with CMS data system directly affects submission", refs := [⟨UsLaw.Cfr.T42.«s418.312», "b", some 1⟩], quote := "A systemic problem with one of CMS'" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 19, some 20, some 21, some 25, some 26, some 33, some 34] }
 
-noncomputable def c_s410_141 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s410.141»,
+noncomputable def c_s418_400 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s418.400»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s410.141», "a", some 0⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "cover outpatient diabetes self-management training if subpart requirements met", refs := [⟨UsLaw.Cfr.T42.«s410.140», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.141», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.141», "b/1", some 2⟩, rules := [{ kind := .duty, who := "physician", what := "order training following evaluation of beneficiary's need", refs := [⟨UsLaw.Cfr.T42.«s410.32», "a/2", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.141», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.141», "b/2/i", some 4⟩, rules := [{ kind := .duty, who := "physician", what := "write plan describing content, sessions, frequency, and duration of training", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.141», "b/2/ii", some 5⟩, rules := [{ kind := .duty, who := "physician", what := "sign statement certifying management, training need, and identifying medical conditions", refs := [⟨UsLaw.Cfr.T42.«s410.141», "ii/B/d", some 24⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.141», "b/2/iii", some 6⟩, rules := [{ kind := .duty, who := "physician", what := "sign any changes to plan of care", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.141», "b/2/iv", some 7⟩, rules := [{ kind := .duty, who := "approved entity", what := "incorporate plan into medical record and make available to CMS", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.141», "b/3", some 8⟩, rules := [{ kind := .effect, who := "training", what := "must be reasonable and necessary for treating or monitoring beneficiary", refs := [⟨UsLaw.Cfr.T42.«s410.141», "ii/B/d", some 24⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.141», "c", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.141», "c/A", some 10⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "cover initial training only for beneficiary not previously receiving it", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.141», "c/B", some 11⟩, rules := [{ kind := .duty, who := "provider", what := "furnish initial training within continuous 12-month period", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.141», "c/C", some 12⟩, rules := [{ kind := .effect, who := "training", what := "initial training must not exceed 10 hours", amt := "10 hours", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.141», "c/D", some 13⟩, rules := [{ kind := .duty, who := "provider", what := "furnish 9 hours initial training in group of 2-20", exc := ["permitted under individual exception"], amt := "9 hours", refs := [⟨UsLaw.Cfr.T42.«s410.141», "ii", some 16⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.141», "c/E", some 14⟩, rules := [{ kind := .effect, who := "training", what := "furnish initial training in increments of no less than one-half hour", amt := "0.5 hours", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.141», "c/F", some 15⟩, rules := [{ kind := .permission, who := "provider", what := "include 1 hour individual training for assessment of training needs", amt := "1 hour", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.141», "ii", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.141», "ii/A", some 17⟩, rules := [{ kind := .permission, who := "provider", what := "furnish training individually if no group session available within 2 months", amt := "2 months", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.141», "ii/B", some 18⟩, rules := [{ kind := .permission, who := "provider", what := "furnish training individually if special needs hindering group participation documented", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.141», "ii/B/i", some 19⟩, rules := [{ kind := .effect, who := "follow-up training", what := "consist of no more than 2 hours individual or group training yearly", amt := "2 hours", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.141», "ii/B/ii", some 20⟩, rules := [{ kind := .effect, who := "follow-up training", what := "group training consists of 2 to 20 individuals", amt := "2 to 20 individuals", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.141», "ii/B/iii", some 21⟩, rules := [{ kind := .permission, who := "provider", what := "furnish follow-up training any time in calendar year following initial completion", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.141», "ii/B/iv", some 22⟩, rules := [{ kind := .effect, who := "follow-up training", what := "furnish follow-up training in increments of no less than one-half hour", amt := "0.5 hours", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.141», "ii/B/v", some 23⟩, rules := [{ kind := .duty, who := "physician", what := "document specific medical condition follow-up training must address in referral and record", refs := [⟨UsLaw.Cfr.T42.«s410.141», "ii/B/d", some 24⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.141», "ii/B/d", some 24⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "cover training for beneficiary diagnosed with diabetes", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.141», "ii/B/d/1", some 25⟩, rules := [{ kind := .duty, who := "training provider", what := "furnish other services for which direct Medicare payment may be made", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.141», "ii/B/d/2", some 26⟩, rules := [{ kind := .effect, who := "training provider", what := "must be eligible to receive payment under § 424.73 or § 424.80", refs := [⟨UsLaw.Cfr.T42.«s424.73», "", none⟩, ⟨UsLaw.Cfr.T42.«s424.80», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.141», "ii/B/d/3", some 27⟩, rules := [{ kind := .duty, who := "training provider", what := "submit documentation and obtain accreditation by approved accreditation organization", refs := [⟨UsLaw.Cfr.T42.«s410.142», "", none⟩, ⟨UsLaw.Cfr.T42.«s410.144», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.141», "ii/B/d/4", some 28⟩, rules := [{ kind := .duty, who := "training provider", what := "provide documentation to CMS, including outcome measurements under § 410.146", refs := [⟨UsLaw.Cfr.T42.«s410.146», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28] }
+      { loc := ⟨UsLaw.Cfr.T42.«s418.400», "", none⟩, rules := [{ kind := .effect, who := "individual", what := "individual electing hospice care is liable for coinsurance payments", refs := [⟨UsLaw.Cfr.T42.«s418.24», "", none⟩, ⟨UsLaw.Cfr.T42.«s418.400», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s418.400», "b/1", some 2⟩], quote := "is liable for the following coinsurance" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.400», "a", some 0⟩, rules := [{ kind := .effect, who := "individual", what := "coinsurance liability equals approx 5% of cost, capped at $5", amt := "5% of cost; <= $5", quote := "amount of coinsurance for each prescription approximates" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.400», "b/1", some 2⟩, rules := [{ kind := .effect, who := "individual", what := "respite care coinsurance equals 5% of payment made by CMS", amt := "5% of payment", quote := "equal to 5 percent of the payment" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.400», "b/2", some 3⟩, rules := [{ kind := .effect, who := "individual", what := "coinsurance liability for respite care capped at inpatient hospital deductible", quote := "may not exceed the inpatient hospital deductible" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.400», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.400», "b/3/i", some 5⟩, rules := [{ kind := .effect, who := "hospice coinsurance period", what := "begins first day hospice election is in effect", refs := [⟨UsLaw.Cfr.T42.«s418.24», "", none⟩], quote := "Begins on the first day an election" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.400», "b/3/ii", some 6⟩, rules := [{ kind := .effect, who := "hospice coinsurance period", what := "ends with close of first 14 consecutive days without election", quote := "Ends with the close of the first" }] }],
+    worded := [none, some 0, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s410_142 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s410.142»,
+noncomputable def c_s418_402 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s418.402»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s410.142», "a", some 0⟩, rules := [{ kind := .power, who := "CMS", what := "approve and recognize a qualifying organization | | | |", quote := "CMS may approve and recognize a nonprofit" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.142», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.142», "b/1", some 2⟩, rules := [{ kind := .duty, who := "organization", what := "furnish requirements and quality standards used | | | |", quote := "furnish to CMS the following information" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.142», "b/2", some 3⟩, rules := [{ kind := .duty, who := "organization", what := "furnish detailed comparison and crosswalk to CMS standards | |", exc := ["organization uses CMS standards or NSDSMEP standards"], refs := [⟨UsLaw.Cfr.T42.«s410.144», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s410.144», "b", some 54⟩], quote := "detailed comparison including a crosswalk" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.142», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.142», "b/3/i", some 5⟩, rules := [{ kind := .duty, who := "organization", what := "furnish frequency of accreditation to CMS | | | |", quote := "Frequency of accreditation." }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.142», "b/3/ii", some 6⟩, rules := [{ kind := .duty, who := "organization", what := "furnish copies of forms, guidelines, and instructions | | | |", quote := "Copies of accreditation forms, guidelines, and" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.142», "b/3/iii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.142», "b/3/iii/A", some 8⟩, rules := [{ kind := .duty, who := "organization", what := "furnish descriptions of review and decision making processes | | | |", quote := "accreditation review process and the accreditation status" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.142», "b/3/iii/B", some 9⟩, rules := [{ kind := .duty, who := "organization", what := "furnish descriptions of deficiency notification and monitoring procedures | | | |", quote := "procedures used to notify a deemed entity" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.142», "b/3/iii/C", some 10⟩, rules := [{ kind := .duty, who := "organization", what := "furnish descriptions of enforcement procedures | | | |", quote := "procedures used to enforce compliance with" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.142», "b/4", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.142», "b/4/i", some 12⟩, rules := [{ kind := .duty, who := "organization", what := "furnish education and experience requirements for evaluators | | | |", quote := "education and experience requirements for the individuals" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.142», "b/4/ii", some 13⟩, rules := [{ kind := .duty, who := "organization", what := "furnish content and frequency of evaluator continuing education | | | |", quote := "content and frequency of continuing education furnished" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.142», "b/4/iii", some 14⟩, rules := [{ kind := .duty, who := "organization", what := "furnish process used to monitor evaluator performance | | | |", quote := "process used to monitor the performance of" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.142», "b/4/iv", some 15⟩, rules := [{ kind := .duty, who := "organization", what := "furnish evaluator conflict policies and practices | | | |", quote := "policies and practices for participation in the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.142», "b/5", some 16⟩, rules := [{ kind := .duty, who := "organization", what := "furnish data management and analysis system description | | | |", quote := "description of the organization's data management" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.142», "b/6", some 17⟩, rules := [{ kind := .duty, who := "organization", what := "furnish complaint response and investigation procedures | | | |", quote := "description of the organization's procedures for" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.142», "b/7", some 18⟩, rules := [{ kind := .duty, who := "organization", what := "furnish accreditation withholding or removing policies | | | |", quote := "policies and procedures for withholding or removing" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.142», "b/8", some 19⟩, rules := [{ kind := .duty, who := "organization", what := "furnish description of accreditation types, categories, and durations | | | |", quote := "description of all types (for example, full" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.142», "b/9", some 20⟩, rules := [{ kind := .duty, who := "organization", what := "furnish list of approved entities currently accredited | | | |", quote := "list of all of the approved entities" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.142», "b/10", some 21⟩, rules := [{ kind := .duty, who := "organization", what := "furnish name and address of owning or controlling persons | | | |", quote := "name and address of each person with" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.142», "b/11", some 22⟩, rules := [{ kind := .duty, who := "organization", what := "furnish documentation of ability to furnish compatible electronic data | | | |", quote := "Documentation that demonstrates its ability to furnish" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.142», "b/12", some 23⟩, rules := [{ kind := .duty, who := "organization", what := "furnish resource analysis demonstrating adequate resources | | | |", quote := "resource analysis that demonstrates that its staffing" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.142», "b/13", some 24⟩, rules := [{ kind := .duty, who := "organization", what := "furnish statement acknowledging agreement to comply with requirements | | | | refs: /us/cfr/t42/s410.142, /us/cfr/t42/s410.146", quote := "statement acknowledging that, as a condition for" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.142», "b/14", some 25⟩, rules := [{ kind := .duty, who := "organization", what := "furnish additional information requested by CMS | | | |", quote := "Additional information CMS requests to enable it" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.142», "c", some 26⟩, rules := [{ kind := .permission, who := "CMS", what := "visit prospective organization's offices to verify information | | | |", quote := "CMS may visit the prospective organization's offices" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.142», "d", some 27⟩, rules := [{ kind := .procedure, who := "CMS", what := "publish proposed notice in Federal Register | | | |", quote := "CMS publishes a proposed notice in the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.142», "d/i", some 28⟩, rules := [{ kind := .procedure, who := "CMS", what := "include basis for approving organization in notice | | | |", quote := "basis for approving the organization." }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.142», "d/ii", some 29⟩, rules := [{ kind := .procedure, who := "CMS", what := "include description of how standards meet requirements in notice | | | | refs: /us/cfr/t42/s410.144/a, /us/cfr/t42/s410.144/b", quote := "description of how the organization's accreditation program" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.142», "d/iii", some 30⟩, rules := [{ kind := .procedure, who := "CMS", what := "provide opportunity for public comment in proposed notice | | | |", quote := "opportunity for public comment." }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.142», "ii", some 31⟩, rules := [{ kind := .duty, who := "CMS", what := "publish final notice in Federal Register | | | | q: publishes a final notice in the Federal", when := "after considering public comments", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.142», "ii/1", some 32⟩, rules := [{ kind := .other, who := "CMS", what := "consider whether standards meet or exceed required standards | | | | refs: /us/cfr/t42/s410.144/a, /us/cfr/t42/s410.144/b", quote := "organization uses and enforces quality standards that" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.142», "ii/2", some 33⟩, rules := [{ kind := .other, who := "CMS", what := "consider whether organization meets approved organization requirements | | | | refs: /us/cfr/t42/s410.143", quote := "organization meets the requirements for approved organizations" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.142», "ii/3", some 34⟩, rules := [{ kind := .other, who := "CMS", what := "consider whether organization is not owned or controlled by entities | | | | refs: /us/cfr/t42/s413.17/b/2, /us/cfr/t42/s413.17/b/3", quote := "organization is not owned or controlled by" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.142», "ii/4", some 35⟩, rules := [{ kind := .other, who := "CMS", what := "consider whether organization does not accredit owned or controlled entities | | | |", quote := "organization does not accredit any entity it" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.142», "ii/4/i", some 36⟩, rules := [{ kind := .duty, who := "organization", what := "revise accreditation program to correct deficiencies noted | | | |", quote := "Has revised its accreditation program to correct" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.142», "ii/4/ii", some 37⟩, rules := [{ kind := .duty, who := "organization", what := "demonstrate through documentation use of quality standards | | | | refs: /us/cfr/t42/s410.144", quote := "Demonstrates, through documentation, the use of" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.142», "ii/4/iii", some 38⟩, rules := [{ kind := .duty, who := "organization", what := "resubmit application in its entirety | | | |", quote := "Resubmits the application in its entirety." }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38] }
-
-noncomputable def c_s410_143 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s410.143»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s410.143», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.143», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.143», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "organization", what := "provide copies of accreditation decisions and required information | | | | refs: /us/cfr/t42/s410.144", when := "monthly", quote := "Copies of all accreditation decisions and any" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.143», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "organization", what := "provide notice of all complaints related to entities | | | | q: Notice of all complaints related to approved", when := "monthly", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.143», "a/1/iii", some 4⟩, rules := [{ kind := .duty, who := "organization", what := "provide information describing remedial or adverse action | | | | q: within 30 days of taking remedial or", when := "within 30 days of action", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.143», "a/1/iv", some 5⟩, rules := [{ kind := .duty, who := "organization", what := "provide notice of proposed changes in standards or process | | | |", quote := "Notice of any proposed changes in its" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.143», "a/2", some 6⟩, rules := [{ kind := .duty, who := "organization", what := "submit plan to alter standards including crosswalk | | refs: /us/cfr/t42/s410.144, /us/cfr/t42/s410.144/b", cond := ["wishing to change approved standards"], exc := ["organization uses NSDSMEP quality standards"], quote := "submit its plan to alter its quality" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.143», "a/3", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.143», "a/3/i", some 8⟩, rules := [{ kind := .duty, who := "organization", what := "submit plan to conform to revised quality standards | |", when := "within 30 days of CMS notification", refs := [⟨UsLaw.Cfr.T42.«s410.144», "a", some 0⟩], quote := "Submit to CMS, within 30 days" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.143», "a/3/ii", some 9⟩, rules := [{ kind := .duty, who := "organization", what := "implement changes by implementation date specified | | | |", quote := "Implement the changes to its accreditation program" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.143», "b", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.143», "b/1", some 11⟩, rules := [{ kind := .procedure, who := "CMS", what := "compare organization's standards and enforcement to quality standards | | | | refs: /us/cfr/t42/s410.144", quote := "CMS compares the organization's standards and its" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.143», "b/1/i", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.143», "b/1/ii", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.143», "b/1/iii", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.143», "b/2", some 15⟩, rules := [{ kind := .procedure, who := "CMS", what := "validate accreditation process by conducting evaluations | | | |", quote := "CMS validates an organization's accreditation process" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.143», "b/3", some 16⟩, rules := [{ kind := .permission, who := "CMS", what := "conduct onsite inspection of operations and offices | | | |", quote := "CMS may conduct an onsite inspection of" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.143», "b/4/i", some 18⟩, rules := [{ kind := .duty, who := "CMS", what := "give written notice of intent to withdraw approval | | | | refs: /us/cfr/t42/s410.142, /us/cfr/t42/s410.144", quote := "CMS gives an organization written notice of" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.143», "b/4/i/A", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.143», "b/4/i/B", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.143», "b/4/ii", some 21⟩, rules := [{ kind := .right, who := "organization", what := "request reconsideration of decision to withdraw approval | | | | refs: /us/cfr/t42/pt488/sptD", quote := "organization may request a reconsideration of CMS's" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 18, some 19, some 20, some 21] }
-
-noncomputable def c_s410_144 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s410.144»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s410.144», "", none⟩, rules := [{ kind := .permission, who := "organization", what := "accredit entity meeting one of the quality standards | | | | refs: a, b, c", quote := "may accredit an entity to meet one" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.144», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.144», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "entity", what := "provide educational resources supporting programs and beneficiaries | | | |", quote := "Provides the educational resources to support the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.144», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "entity", what := "define and document organizational relationships and policies | | | |", quote := "Defines clearly and documents the organizational relationships," }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.144», "a/1/iii", some 4⟩, rules := [{ kind := .duty, who := "entity", what := "maintain written policy affirming education in diabetes care | | | |", quote := "Maintains a written policy that affirms education" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.144», "a/1/iv", some 5⟩, rules := [{ kind := .duty, who := "entity", what := "include standards identifying training method amounts in policies | | | |", quote := "Includes in its operational policies, specific standards" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.144», "a/1/v", some 6⟩, rules := [{ kind := .duty, who := "entity", what := "assess service area to define target population | | | |", quote := "Assesses the service area to define the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.144», "a/1/vi", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.144», "a/1/vi/A", some 8⟩, rules := [{ kind := .duty, who := "entity", what := "identify minimal team member involvement in material development | | | |", quote := "Development of training materials." }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.144», "a/1/vi/B", some 9⟩, rules := [{ kind := .duty, who := "entity", what := "identify minimal team member involvement in instruction | | | |", quote := "Instruction of beneficiaries." }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.144», "a/2", some 10⟩, rules := [{ kind := .duty, who := "entity", what := "maintain safe and sanitary environment meeting safety codes | | | |", quote := "Maintains a safe and sanitary environment, properly" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.144», "a/3/i", some 12⟩, rules := [{ kind := .duty, who := "entity", what := "require program coordinator responsible for planning and evaluation | | | |", quote := "Requires a program coordinator who is responsible" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.144», "a/3/ii", some 13⟩, rules := [{ kind := .duty, who := "entity", what := "require nonphysician professional staff obtain continuing education | | | | q: Requires nonphysician professional staff to obtain", when := "every 2 years", amt := "12 hours", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.144», "a/4/i", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.144», "a/4/i/A", some 16⟩, rules := [{ kind := .duty, who := "entity", what := "include registered dietitian and certified diabetes educator | | unless: rural area exception applies | |", quote := "team includes at least a registered dietitian," }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.144», "a/4/i/B", some 17⟩, rules := [{ kind := .duty, who := "entity", what := "maintain instructional team qualified to teach required content | | | | refs: a/5", quote := "team is qualified to teach the training" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.144», "a/4/i/C", some 18⟩, rules := [{ kind := .duty, who := "entity", what := "have appropriate team members present and directly furnish training | | | |", quote := "All appropriate team members must be present" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.144», "a/4/ii", some 19⟩, rules := [{ kind := .permission, who := "individual", what := "furnish training as multidisciplinary team in rural area | |", cond := ["qualified as registered dietitian and certified CDE"], refs := [⟨UsLaw.Cfr.T42.«s410.144», "a/4/i", some 15⟩], quote := "In a rural area, an individual who" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.144», "a/5", some 20⟩, rules := [{ kind := .duty, who := "entity", what := "offer training on fifteen specified subjects | | | |", quote := "Offers training and is capable of meeting" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.144», "a/5/i", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.144», "a/5/ii", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.144», "a/5/iii", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.144», "a/5/iv", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.144», "a/5/v", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.144», "a/5/vi", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.144», "a/5/vii", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.144», "a/5/viii", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.144», "a/5/ix", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.144», "a/5/x", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.144», "a/5/xi", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.144», "a/5/xii", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.144», "a/5/xiii", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.144», "a/5/xiv", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.144», "a/5/xv", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.144», "a/6/i", some 37⟩, rules := [{ kind := .duty, who := "entity", what := "offer individual and group instruction for effective training | | | |", quote := "Offers individual and group instruction for effective" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.144», "a/6/ii", some 38⟩, rules := [{ kind := .duty, who := "entity", what := "use instructional methods and materials appropriate for participants | | | |", quote := "Uses instructional methods and materials that are" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.144», "a/6/iii", some 39⟩, rules := [{ kind := .duty, who := "entity", what := "use primarily interactive, collaborative, skill-based training methods | | | |", quote := "Uses primarily interactive, collaborative, skill-based training" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.144», "a/7/i", some 41⟩, rules := [{ kind := .duty, who := "entity", what := "review each beneficiary's plan of care | | | |", quote := "Reviews each beneficiary's plan of care." }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.144», "a/7/ii", some 42⟩, rules := [{ kind := .duty, who := "entity", what := "develop and update individual assessment in collaboration with beneficiary | | | |", quote := "Develops and updates an individual assessment, in" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.144», "a/7/iii", some 43⟩, rules := [{ kind := .duty, who := "entity", what := "develop individual education plan based on assessment | | | |", quote := "Based on the assessment, develops, in collaboration" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.144», "a/7/iv", some 44⟩, rules := [{ kind := .duty, who := "entity", what := "document results in beneficiary's medical record | | | |", quote := "Documents the results, including assessment, intervention, evaluation" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.144», "a/7/v", some 45⟩, rules := [{ kind := .duty, who := "entity", what := "forward copy of documentation to referring physician or practitioner | | | | refs: a/7/ii, a/7/iv", quote := "Forwards a copy of the documentation in" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.144», "a/7/vi", some 46⟩, rules := [{ kind := .duty, who := "entity", what := "periodically update referring physician about educational status | | | |", quote := "Periodically updates the beneficiary's referring physician" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.144», "a/8", some 47⟩, rules := [{ kind := .duty, who := "entity", what := "offer appropriate and timely educational intervention based on referral | | | |", quote := "Offers appropriate and timely educational intervention based" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.144», "a/9", some 48⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.144», "a/9/i", some 49⟩, rules := [{ kind := .duty, who := "entity", what := "stress health outcomes and collect, analyze, and report data | | | |", quote := "Stresses health outcomes (for example, improved beneficiary" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.144», "a/9/ii", some 50⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.144», "a/9/ii/A", some 51⟩, rules := [{ kind := .duty, who := "entity", what := "evaluate itself annually as to performance measures effectiveness | | | | q: Evaluate itself on an annual basis as", when := "annually", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.144», "a/9/ii/B", some 52⟩, rules := [{ kind := .duty, who := "entity", what := "improve performance on at least one outcome each year | | | | q: Improve its performance on at least one", when := "annually", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.144», "a/10", some 53⟩, rules := [{ kind := .duty, who := "entity", what := "participate in QIO projects or comparable internal project | | | |", quote := "Has an agreement with a QIO to" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.144», "b", some 54⟩, rules := [{ kind := .definition, who := "The National Standards for Diabetes Self-Management Education Programs", what := "quality standards contained in NSDSMEP or subsequently revised | | | |", quote := "The set of quality standards contained in" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.144», "c", some 55⟩, rules := [{ kind := .definition, who := "Standards of a national accreditation organization", what := "standards meeting CMS standards developed by qualifying organization | | | | refs: a", quote := "Standards that meet or exceed the CMS" }] }],
-    worded := [none, some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 37, some 38, some 39, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55] }
-
-noncomputable def c_s410_145 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s410.145»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s410.145», "a/1", some 1⟩, rules := [{ kind := .effect, who := "entity", what := "deemed to meet quality standards described in § 410.144", cond := ["accredited by approved organization", "not owned by accrediting organization"], exc := ["permitted in paragraph (a)(2)"], refs := [⟨UsLaw.Cfr.T42.«s410.145», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T42.«s410.145», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T42.«s410.145», "a/2", some 4⟩, ⟨UsLaw.Cfr.T42.«s410.144», "", none⟩], quote := "entity may be deemed to meet" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.145», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.145», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.145», "a/2", some 4⟩, rules := [{ kind := .power, who := "CMS", what := "deem entity to meet NSDSMEP quality standards", cond := ["provides contractor copy of current ADA certificate"], when := "before August 27, 2002", refs := [⟨UsLaw.Cfr.T42.«s410.144», "b", some 54⟩], quote := "Before August 27, 2002 CMS may deem" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.145», "b", some 5⟩, rules := [{ kind := .effect, who := "entity", what := "approved to furnish training", cond := ["conditions in paragraphs (b)(1) through (b)(4) met"], refs := [⟨UsLaw.Cfr.T42.«s410.145», "b/1", some 6⟩, ⟨UsLaw.Cfr.T42.«s410.145», "b/2", some 7⟩, ⟨UsLaw.Cfr.T42.«s410.145», "b/3", some 8⟩, ⟨UsLaw.Cfr.T42.«s410.145», "b/4", some 9⟩], quote := "approved to furnish training if" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.145», "b/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.145», "b/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.145», "b/3", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.145», "b/4", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.145», "c", some 10⟩, rules := [{ kind := .effect, who := "date entity deemed to meet quality standards", what := "later of approved date and accreditation date", exc := ["permitted in paragraph (c)(2)"], refs := [⟨UsLaw.Cfr.T42.«s410.145», "c/i", some 11⟩, ⟨UsLaw.Cfr.T42.«s410.145», "c/ii", some 12⟩, ⟨UsLaw.Cfr.T42.«s410.144», "", none⟩], quote := "is the later of one" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.145», "c/i", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.145», "c/ii", some 12⟩, rules := [{ kind := .effect, who := "CMS", what := "covers training furnished by deemed entity", when := "later of approval date and deemed date", refs := [⟨UsLaw.Cfr.T42.«s410.145», "i", some 13⟩, ⟨UsLaw.Cfr.T42.«s410.145», "ii", some 14⟩, ⟨UsLaw.Cfr.T42.«s410.144», "", none⟩], quote := "CMS covers the training furnished by" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.145», "i", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.145», "ii", some 14⟩, rules := [{ kind := .power, who := "CMS", what := "remove entity's approved status", cond := ["any reason in paragraphs (d)(1)(i) through (d)(1)(iii) met"], refs := [⟨UsLaw.Cfr.T42.«s410.145», "ii/i", some 15⟩, ⟨UsLaw.Cfr.T42.«s410.145», "ii/ii", some 16⟩, ⟨UsLaw.Cfr.T42.«s410.145», "ii/iii", some 17⟩], quote := "CMS removes an entity's approved status" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.145», "ii/i", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.145», "ii/ii", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.145», "ii/iii", some 17⟩, rules := [{ kind := .effect, who := "removal of entity's approved status", what := "effective 60 days after notice to entity", quote := "effective date of CMS's removal" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s410_146 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s410.146»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s410.146», "a", some 0⟩, rules := [{ kind := .duty, who := "approved entity", what := "collect and record patient assessment information quarterly", when := "beneficiary receives training under § 410.141", refs := [⟨UsLaw.Cfr.T42.«s410.146», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s410.146», "a/2", some 10⟩, ⟨UsLaw.Cfr.T42.«s410.141», "", none⟩], quote := "An approved entity must collect and record" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.146», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.146», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.146», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.146», "a/1/iii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.146», "a/1/iv", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.146», "a/1/v", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.146», "a/1/vi", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.146», "a/1/vii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.146», "a/1/viii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.146», "a/2", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.146», "a/2/i", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.146», "a/2/ii", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.146», "a/2/iii", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.146», "a/2/iv", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.146», "a/2/v", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.146», "b", some 16⟩, rules := [{ kind := .permission, who := "approved entity", what := "obtain follow-up assessment information from survey, physician, visits", quote := "approved entity may obtain information from" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s410_15 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s410.15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s410.15», "a", some 0⟩, rules := [{ kind := .definition, who := "review of any current opioid prescriptions", what := "means review of risk factors, pain evaluation, non-opioid info, referral", quote := "A review of any current opioid" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.15», "a/i", some 1⟩, rules := [{ kind := .definition, who := "review of any current opioid prescriptions", what := "includes review of potential risk factors for opioid use disorder", quote := "potential risk factors to the individual" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.15», "a/ii", some 2⟩, rules := [{ kind := .definition, who := "review of any current opioid prescriptions", what := "includes evaluation of pain severity and current treatment plan", quote := "evaluation of the individual's severity of" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.15», "a/iii", some 3⟩, rules := [{ kind := .definition, who := "review of any current opioid prescriptions", what := "includes provision of information on non-opioid treatment options", quote := "provision of information on non-opioid treatment" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.15», "a/iv", some 4⟩, rules := [{ kind := .definition, who := "eligible beneficiary", what := "means individual past 12 months after Part B without AWV/IPPE", quote := "Eligible beneficiary means an individual who" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.15», "i", some 5⟩, rules := [{ kind := .definition, who := "establishment of or update to medical and family history", what := "includes collection and documentation of past medical and surgical history", quote := "Past medical and surgical history, including" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.15», "ii", some 6⟩, rules := [{ kind := .definition, who := "establishment of or update to medical and family history", what := "includes use or exposure to medications and supplements", quote := "Use or exposure to medications and" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.15», "ii/i", some 7⟩, rules := [{ kind := .definition, who := "first annual wellness visit providing personalized prevention plan services", what := "includes review and administration of health risk assessment", quote := "Review (and administration if needed) of" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.15», "ii/ii", some 8⟩, rules := [{ kind := .definition, who := "first annual wellness visit providing personalized prevention plan services", what := "includes establishment of individual's medical and family history", quote := "Establishment of an individual's medical and" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.15», "ii/iii", some 9⟩, rules := [{ kind := .definition, who := "first annual wellness visit providing personalized prevention plan services", what := "includes establishment of list of current providers and suppliers", quote := "Establishment of a list of current" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.15», "ii/iv", some 10⟩, rules := [{ kind := .definition, who := "first annual wellness visit providing personalized prevention plan services", what := "includes measurement of height, weight, BMI, blood pressure, routine measurements", quote := "Measurement of an individual's height, weight" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.15», "ii/v", some 11⟩, rules := [{ kind := .definition, who := "first annual wellness visit providing personalized prevention plan services", what := "includes detection of any cognitive impairment", quote := "Detection of any cognitive impairment that" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.15», "ii/vi", some 12⟩, rules := [{ kind := .definition, who := "first annual wellness visit providing personalized prevention plan services", what := "includes review of individual's potential risk factors for depression", quote := "Review of the individual's potential (risk" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.15», "ii/vii", some 13⟩, rules := [{ kind := .definition, who := "first annual wellness visit providing personalized prevention plan services", what := "includes review of individual's functional ability and level of safety", quote := "Review of the individual's functional ability" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.15», "ii/viii", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.15», "ii/viii/A", some 15⟩, rules := [{ kind := .definition, who := "first annual wellness visit providing personalized prevention plan services", what := "includes establishment of written screening schedule for next 5-10 years", quote := "written screening schedule for the individual" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.15», "ii/viii/B", some 16⟩, rules := [{ kind := .definition, who := "first annual wellness visit providing personalized prevention plan services", what := "includes establishment of list of risk factors, conditions, and treatment options", refs := [⟨UsLaw.Cfr.T42.«s410.16», "", none⟩], quote := "list of risk factors and conditions" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.15», "ii/ix", some 17⟩, rules := [{ kind := .definition, who := "first annual wellness visit providing personalized prevention plan services", what := "includes personalized health advice and referral to education or programs", quote := "Furnishing of personalized health advice to" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.15», "ii/x", some 18⟩, rules := [{ kind := .definition, who := "first annual wellness visit providing personalized prevention plan services", what := "includes advance care planning services furnished at discretion of beneficiary", quote := "discretion of the beneficiary, furnish advance" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.15», "ii/xi", some 19⟩, rules := [{ kind := .definition, who := "first annual wellness visit providing personalized prevention plan services", what := "includes furnishing review of current opioid prescriptions", quote := "review of any current opioid prescriptions" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.15», "ii/xii", some 20⟩, rules := [{ kind := .definition, who := "first annual wellness visit providing personalized prevention plan services", what := "includes screening for potential substance use disorders and referral", quote := "Screening for potential substance use disorders" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.15», "ii/xiii", some 21⟩, rules := [{ kind := .definition, who := "first annual wellness visit providing personalized prevention plan services", what := "includes standardized Physical Activity and Nutrition Risk Assessment at mutual discretion", quote := "standardized and evidence-based." }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.15», "ii/xiv", some 22⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "pays for first and subsequent AWV furnished by health professional", cond := ["furnished to eligible beneficiary", "furnished by health professional"], when := "on or after January 1, 2011", quote := "Medicare Part B pays for first" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.15», "ii/xiv/A", some 23⟩, rules := [{ kind := .definition, who := "health risk assessment", what := "addresses demographic data", quote := "Demographic data, including but not limited" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.15», "ii/xiv/B", some 24⟩, rules := [{ kind := .definition, who := "health risk assessment", what := "addresses self assessment of health status, frailty, physical functioning", quote := "Self assessment of health status, frailty" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.15», "ii/xiv/C", some 25⟩, rules := [{ kind := .definition, who := "health risk assessment", what := "addresses psychosocial risks", quote := "Psychosocial risks, including but not" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.15», "ii/xiv/D", some 26⟩, rules := [{ kind := .definition, who := "health risk assessment", what := "addresses behavioral risks", quote := "Behavioral risks, including but not limited" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.15», "ii/xiv/E", some 27⟩, rules := [{ kind := .definition, who := "health risk assessment", what := "addresses activities of daily living", quote := "Activities of daily living (ADLs), including" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.15», "ii/xiv/F", some 28⟩, rules := [{ kind := .definition, who := "health risk assessment", what := "addresses instrumental activities of daily living", quote := "Instrumental activities of daily living (IADLs)" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.15», "ii/c", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.15», "ii/c/1", some 30⟩, rules := [{ kind := .prohibition, who := "Medicare Part B", what := "must not pay for AWV performed for ineligible individual", quote := "Payment may not be made for" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.15», "ii/c/2", some 31⟩, rules := [{ kind := .prohibition, who := "Medicare Part B", what := "must not pay for AWV if beneficiary received IPPE/AWV within past 12 months", refs := [⟨UsLaw.Cfr.T42.«s410.16», "", none⟩], quote := "performed within the past 12 months" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.15», "ii/d", some 32⟩, rules := [{ kind := .effect, who := "AWV providing personalized prevention plan services", what := "coverage effective for services furnished on or after January 1, 2011", when := "on or after January 1, 2011", quote := "effective for services furnished on or" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32] }
-
-noncomputable def c_s410_150 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s410.150»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s410.150», "a/1", some 1⟩, rules := [{ kind := .right, who := "SMI enrollee", what := "have payment made as specified in paragraph (b)", refs := [⟨UsLaw.Cfr.T42.«s410.150», "b", some 3⟩], quote := "entitled to have payment made" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.150», "a/2", some 2⟩, rules := [{ kind := .duty, who := "facility", what := "have provider agreement or participation agreement in effect", scope := "services in paragraphs (b)(5) through (b)(14)", refs := [⟨UsLaw.Cfr.T42.«s410.150», "b/5", some 8⟩, ⟨UsLaw.Cfr.T42.«s410.150», "b/6", some 9⟩, ⟨UsLaw.Cfr.T42.«s410.150», "b/7", some 10⟩, ⟨UsLaw.Cfr.T42.«s410.150», "b/8", some 11⟩, ⟨UsLaw.Cfr.T42.«s410.150», "b/9", some 12⟩, ⟨UsLaw.Cfr.T42.«s410.150», "b/10", some 13⟩, ⟨UsLaw.Cfr.T42.«s410.150», "b/11", some 14⟩, ⟨UsLaw.Cfr.T42.«s410.150», "b/12", some 15⟩, ⟨UsLaw.Cfr.T42.«s410.150», "b/13", some 16⟩, ⟨UsLaw.Cfr.T42.«s410.150», "b/14", some 17⟩], quote := "must be furnished by a facility" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.150», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.150», "b/1", some 4⟩, rules := [{ kind := .duty, who := "Medicare Part B", what := "pay individual or physician/supplier for furnished health services", refs := [⟨UsLaw.Cfr.T42.«s410.150», "a", some 0⟩], quote := "To the individual, or to a physician" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.150», "b/2", some 5⟩, rules := [{ kind := .duty, who := "Medicare Part B", what := "pay nonparticipating hospital for emergency outpatient services", refs := [⟨UsLaw.Cfr.T42.«s410.150», "a", some 0⟩], quote := "To a nonparticipating hospital on the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.150», "b/3", some 6⟩, rules := [{ kind := .duty, who := "Medicare Part B", what := "pay individual for nonparticipating hospital emergency outpatient services", refs := [⟨UsLaw.Cfr.T42.«s410.150», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s424.53», "", none⟩], quote := "To the individual, for emergency outpatient" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.150», "b/4", some 7⟩, rules := [{ kind := .duty, who := "Medicare Part B", what := "pay individual for foreign physician and ambulance services", refs := [⟨UsLaw.Cfr.T42.«s410.150», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s424.53», "", none⟩], quote := "for physicians' services and ambulance services" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.150», "b/5", some 8⟩, rules := [{ kind := .duty, who := "Medicare Part B", what := "pay provider for medical and other health services", refs := [⟨UsLaw.Cfr.T42.«s410.150», "a", some 0⟩], quote := "To a provider on the individual's" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.150», "b/6", some 9⟩, rules := [{ kind := .duty, who := "Medicare Part B", what := "pay home health agency for furnished home health services", refs := [⟨UsLaw.Cfr.T42.«s410.150», "a", some 0⟩], quote := "To a home health agency on" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.150», "b/7", some 10⟩, rules := [{ kind := .duty, who := "Medicare Part B", what := "pay clinic or agency for outpatient physical therapy or speech", refs := [⟨UsLaw.Cfr.T42.«s410.150», "a", some 0⟩], quote := "To a clinic, rehabilitation agency, or" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.150», "b/8", some 11⟩, rules := [{ kind := .duty, who := "Medicare Part B", what := "pay rural health clinic or FQHC for furnished services", refs := [⟨UsLaw.Cfr.T42.«s410.150», "a", some 0⟩], quote := "To a rural health clinic or" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.150», "b/9", some 12⟩, rules := [{ kind := .duty, who := "Medicare Part B", what := "pay ASC for covered ASC facility services", refs := [⟨UsLaw.Cfr.T42.«s410.150», "a", some 0⟩], quote := "To an ambulatory surgical center (ASC)" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.150», "b/10", some 13⟩, rules := [{ kind := .duty, who := "Medicare Part B", what := "pay CORF for comprehensive outpatient rehabilitation facility services", refs := [⟨UsLaw.Cfr.T42.«s410.150», "a", some 0⟩], quote := "To a comprehensive outpatient rehabilitation facility" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.150», "b/11", some 14⟩, rules := [{ kind := .duty, who := "Medicare Part B", what := "pay renal dialysis facility for dialysis services, supplies, equipment", refs := [⟨UsLaw.Cfr.T42.«s410.150», "a", some 0⟩], quote := "To a renal dialysis facility, on" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.150», "b/12", some 15⟩, rules := [{ kind := .duty, who := "Medicare Part B", what := "pay CAH for outpatient CAH services", refs := [⟨UsLaw.Cfr.T42.«s410.150», "a", some 0⟩], quote := "To a critical access hospital (CAH)" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.150», "b/13", some 16⟩, rules := [{ kind := .duty, who := "Medicare Part B", what := "pay CMHC for partial hospitalization or intensive outpatient services", refs := [⟨UsLaw.Cfr.T42.«s410.150», "a", some 0⟩], quote := "To a community mental health center" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.150», "b/14", some 17⟩, rules := [{ kind := .duty, who := "Medicare Part B", what := "pay SNF for services furnished to non-covered resident", refs := [⟨UsLaw.Cfr.T42.«s410.150», "a", some 0⟩], quote := "To an SNF for services (other" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.150», "b/15/i", some 19⟩, rules := [{ kind := .duty, who := "Medicare Part B", what := "pay qualified employer of physician assistant for PA services", exc := ["facility or other provider charges or paid"], when := "prior to January 1, 2022", refs := [⟨UsLaw.Cfr.T42.«s410.150», "a", some 0⟩], quote := "Prior to January 1, 2022, to" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.150», "b/15/ii", some 20⟩, rules := [{ kind := .duty, who := "Medicare Part B", what := "pay physician assistant for professional services furnished", exc := ["facility or other provider charges or paid"], when := "on or after January 1, 2022", refs := [⟨UsLaw.Cfr.T42.«s410.150», "a", some 0⟩], quote := "Effective on or after January 1, 2022," }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.150», "b/16", some 21⟩, rules := [{ kind := .duty, who := "Medicare Part B", what := "pay nurse practitioner or clinical nurse specialist for services", exc := ["facility or other provider charges or paid"], refs := [⟨UsLaw.Cfr.T42.«s410.150», "a", some 0⟩], quote := "To a nurse practitioner or clinical" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.150», "b/17", some 22⟩, rules := [{ kind := .duty, who := "Medicare Part B", what := "pay clinical psychologist for clinical psychologist services and incidentals", refs := [⟨UsLaw.Cfr.T42.«s410.150», "a", some 0⟩], quote := "To a clinical psychologist on the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.150», "b/18", some 23⟩, rules := [{ kind := .duty, who := "Medicare Part B", what := "pay clinical social worker for clinical social worker services", refs := [⟨UsLaw.Cfr.T42.«s410.150», "a", some 0⟩], quote := "To a clinical social worker on" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.150», "b/19", some 24⟩, rules := [{ kind := .duty, who := "Medicare Part B", what := "pay participating HHA for home health services under plan", refs := [⟨UsLaw.Cfr.T42.«s410.150», "a", some 0⟩], quote := "To a participating HHA, for home" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.150», "b/20", some 25⟩, rules := [{ kind := .duty, who := "Medicare Part B", what := "pay certified nurse-midwife for professional services and incidentals", exc := ["facility or other provider charges or paid"], refs := [⟨UsLaw.Cfr.T42.«s410.150», "a", some 0⟩], quote := "To a certified nurse-midwife for professional" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.150», "b/21", some 26⟩, rules := [{ kind := .duty, who := "Medicare Part B", what := "pay marriage and family therapist for MFT services", refs := [⟨UsLaw.Cfr.T42.«s410.150», "a", some 0⟩], quote := "To a marriage and family therapist" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.150», "b/22", some 27⟩, rules := [{ kind := .duty, who := "Medicare Part B", what := "pay mental health counselor for mental health counseling services", refs := [⟨UsLaw.Cfr.T42.«s410.150», "a", some 0⟩], quote := "To a mental health counselor on" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
-
-noncomputable def c_s410_152 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s410.152»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s410.152», "a", some 0⟩, rules := [{ kind := .definition, who := "incurred expenses", what := "expenses incurred during coverage period for covered Part B services", refs := [⟨UsLaw.Cfr.T42.«s410.152», "a/i", some 1⟩, ⟨UsLaw.Cfr.T42.«s410.152», "a/ii", some 2⟩, ⟨UsLaw.Cfr.T42.«s410.152», "a/iii", some 3⟩, ⟨UsLaw.Cfr.T42.«s410.152», "a/iv", some 4⟩, ⟨UsLaw.Cfr.T42.«s410.152», "a/v", some 5⟩], quote := "“incurred expenses” are expenses incurred" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.152», "a/i", some 1⟩, rules := [{ kind := .exemption, who := "individual", what := "Part A payable services excluded from incurred expenses", refs := [⟨UsLaw.Cfr.T42.«s410.152», "a", some 0⟩], quote := "Expenses incurred for services for which" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.152», "a/ii", some 2⟩, rules := [{ kind := .exemption, who := "individual", what := "Part B blood deductible excluded from incurred expenses", refs := [⟨UsLaw.Cfr.T42.«s410.152», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s410.161», "", none⟩], quote := "Expenses incurred in meeting the Part" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.152», "a/iii", some 3⟩, rules := [{ kind := .exemption, who := "individual", what := "formula excess expenses excluded from incurred expenses", refs := [⟨UsLaw.Cfr.T42.«s410.152», "a", some 0⟩], quote := "expenses in excess of any factor" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.152», "a/iv", some 4⟩, rules := [{ kind := .exemption, who := "individual", what := "mental health limitation excess expenses excluded from incurred expenses", refs := [⟨UsLaw.Cfr.T42.«s410.152», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s410.155», "", none⟩], quote := "Expenses in excess of the outpatient" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.152», "a/v", some 5⟩, rules := [{ kind := .exemption, who := "individual", what := "specified outpatient therapy expenses excluded from incurred expenses", refs := [⟨UsLaw.Cfr.T42.«s410.152», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s410.60», "e", some 22⟩, ⟨UsLaw.Cfr.T42.«s410.59», "e", some 22⟩], quote := "expenses excluded are from the incurred" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.152», "i", some 6⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "pays for incurred expenses subject to specified cost principles", refs := [⟨UsLaw.Cfr.T42.«s410.152», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.152», "ii", some 7⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "pays for incurred expenses subject to deductible and prepayment rules", refs := [⟨UsLaw.Cfr.T42.«s410.152», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s410.152», "ii/4", some 13⟩, ⟨UsLaw.Cfr.T42.«s410.160», "", none⟩], quote := "The Part B annual deductible" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.152», "ii/1", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.152», "ii/1/i", some 9⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "pays 80 percent of reasonable cost", cond := ["less than paragraph (b)(1)(ii) amount"], refs := [⟨UsLaw.Cfr.T42.«s410.152», "ii/1", some 8⟩, ⟨UsLaw.Cfr.T42.«s410.152», "ii/1/ii", some 10⟩], quote := "80 percent of the reasonable cost" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.152», "ii/1/ii", some 10⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "pays min(reasonable cost, customary charges) minus 20 percent customary", cond := ["less than 80 percent reasonable cost"], refs := [⟨UsLaw.Cfr.T42.«s410.152», "ii/1", some 8⟩, ⟨UsLaw.Cfr.T42.«s410.152», "ii/1/i", some 9⟩], quote := "minus 20 percent of the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.152», "ii/2", some 11⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "pays 80 percent of fair compensation", refs := [⟨UsLaw.Cfr.T42.«s410.152», "ii", some 7⟩], quote := "80 percent of fair compensation." }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.152», "ii/3", some 12⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "pays amount specified in paragraph (b)(1)", refs := [⟨UsLaw.Cfr.T42.«s410.152», "ii/1", some 8⟩], quote := "the amount specified in paragraph (b)(1)" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.152», "ii/4", some 13⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "pays 80 percent reasonable charges or payment basis amount", refs := [⟨UsLaw.Cfr.T42.«s410.152», "ii", some 7⟩], quote := "80 percent of the reasonable charges" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.152», "ii/4/i", some 14⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "pays 80 percent of fair compensation", refs := [⟨UsLaw.Cfr.T42.«s410.152», "ii/4", some 13⟩], quote := "Medicare Part B pays 80 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.152», "ii/4/ii", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.152», "ii/4/ii/A", some 16⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "pays 80 percent of reasonable cost of service", cond := ["less than paragraph (d)(1)(ii)(B) amount"], refs := [⟨UsLaw.Cfr.T42.«s410.152», "ii/4/ii", some 15⟩, ⟨UsLaw.Cfr.T42.«s410.152», "ii/4/ii/B", some 17⟩], quote := "80 percent of the reasonable cost" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.152», "ii/4/ii/B", some 17⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "pays min(reasonable cost, customary charge) minus 20 percent customary", cond := ["less than 80 percent reasonable cost", "not used DME at 25% discount"], refs := [⟨UsLaw.Cfr.T42.«s410.152», "ii/4/ii", some 15⟩, ⟨UsLaw.Cfr.T42.«s410.152», "ii/4/ii/A", some 16⟩], quote := "minus 20 percent of the customary" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.152», "ii/4/iii", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.152», "ii/4/iii/A", some 19⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "pays additional home vaccine administration payment", cond := ["patient has difficulty leaving home or faces barriers"], refs := [⟨UsLaw.Cfr.T42.«s410.152», "ii/4/iii", some 18⟩, ⟨UsLaw.Cfr.T42.«s410.152», "ii/4/iii/B", some 20⟩, ⟨UsLaw.Cfr.T42.«s410.152», "ii/4/iii/C", some 21⟩], quote := "patient has difficulty leaving the home" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.152», "ii/4/iii/B", some 20⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "pays additional home vaccine administration payment", cond := ["sole purpose of visit is vaccine administration"], refs := [⟨UsLaw.Cfr.T42.«s410.152», "ii/4/iii", some 18⟩, ⟨UsLaw.Cfr.T42.«s410.152», "ii/4/iii/A", some 19⟩, ⟨UsLaw.Cfr.T42.«s410.152», "ii/4/iii/C", some 21⟩], quote := "sole purpose of the visit is" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.152», "ii/4/iii/C", some 21⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "pays additional home vaccine administration payment", cond := ["home is not specified inpatient institution"], refs := [⟨UsLaw.Cfr.T42.«s410.152», "ii/4/iii", some 18⟩, ⟨UsLaw.Cfr.T42.«s410.152», "ii/4/iii/A", some 19⟩, ⟨UsLaw.Cfr.T42.«s410.152», "ii/4/iii/B", some 20⟩, ⟨UsLaw.Cfr.T42.«s409.42», "a", some 0⟩], quote := "home is not an institution that" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.152», "ii/5", some 22⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "updates preventive vaccine and home administration payment amounts by MEI", when := "on or after January 1, 2023", refs := [⟨UsLaw.Cfr.T42.«s410.152», "ii/4", some 13⟩], quote := "updated annually using the percentage change" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.152», "ii/5/ii", some 24⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "pays 75 percent of applicable payment amount", when := "between January 1, 2008 and December 31, 2010", quote := "Between January 1, 2008 and" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.152», "ii/5/l", some 25⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "pays 100 percent of applicable payment amount", refs := [⟨UsLaw.Cfr.T42.«s410.152», "ii/5/l/A", some 26⟩, ⟨UsLaw.Cfr.T42.«s410.152», "ii/5/l/B", some 27⟩, ⟨UsLaw.Cfr.T42.«s410.152», "ii/5/l/C", some 28⟩, ⟨UsLaw.Cfr.T42.«s410.152», "ii/5/l/D", some 29⟩, ⟨UsLaw.Cfr.T42.«s410.152», "ii/6", some 30⟩, ⟨UsLaw.Cfr.T42.«s410.152», "ii/7", some 31⟩, ⟨UsLaw.Cfr.T42.«s410.152», "ii/8", some 32⟩, ⟨UsLaw.Cfr.T42.«s410.152», "ii/9", some 33⟩, ⟨UsLaw.Cfr.T42.«s410.152», "ii/10", some 34⟩, ⟨UsLaw.Cfr.T42.«s410.152», "ii/11", some 35⟩, ⟨UsLaw.Cfr.T42.«s410.152», "ii/12", some 36⟩, ⟨UsLaw.Cfr.T42.«s410.152», "ii/13", some 37⟩], quote := "Medicare Part B pays 100 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.152», "ii/5/l/A", some 26⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "pays 80 percent for specified colorectal cancer screening", when := "CY 2022", refs := [⟨UsLaw.Cfr.T42.«s410.152», "ii/5/l", some 25⟩, ⟨UsLaw.Cfr.T42.«s410.37», "j", some 37⟩], quote := "80 percent for CY 2022." }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.152», "ii/5/l/B", some 27⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "pays 85 percent for specified colorectal cancer screening", when := "CY 2023 through 2026", refs := [⟨UsLaw.Cfr.T42.«s410.152», "ii/5/l", some 25⟩, ⟨UsLaw.Cfr.T42.«s410.37», "j", some 37⟩], quote := "85 percent for CY 2023" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.152», "ii/5/l/C", some 28⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "pays 90 percent for specified colorectal cancer screening", when := "2027 through 2029", refs := [⟨UsLaw.Cfr.T42.«s410.152», "ii/5/l", some 25⟩, ⟨UsLaw.Cfr.T42.«s410.37», "j", some 37⟩], quote := "90 percent for 2027 through" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.152», "ii/5/l/D", some 29⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "pays 100 percent for specified colorectal cancer screening", when := "beginning January 1, 2030", refs := [⟨UsLaw.Cfr.T42.«s410.152», "ii/5/l", some 25⟩, ⟨UsLaw.Cfr.T42.«s410.37», "j", some 37⟩], quote := "100 percent beginning January 1, 2030." }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.152», "ii/6", some 30⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "pays 100 percent for bone mass measurement", refs := [⟨UsLaw.Cfr.T42.«s410.152», "ii/5/l", some 25⟩], quote := "Bone mass measurement." }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.152», "ii/7", some 31⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "pays 100 percent for medical nutrition therapy services", refs := [⟨UsLaw.Cfr.T42.«s410.152», "ii/5/l", some 25⟩], quote := "Medical nutrition therapy (MNT) services." }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.152», "ii/8", some 32⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "pays 100 percent for cardiovascular screening blood tests", refs := [⟨UsLaw.Cfr.T42.«s410.152», "ii/5/l", some 25⟩], quote := "Cardiovascular screening blood tests." }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.152», "ii/9", some 33⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "pays 100 percent for diabetes screening tests", refs := [⟨UsLaw.Cfr.T42.«s410.152», "ii/5/l", some 25⟩], quote := "Diabetes screening tests." }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.152», "ii/10", some 34⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "pays 100 percent for ultrasound screening for AAA", refs := [⟨UsLaw.Cfr.T42.«s410.152», "ii/5/l", some 25⟩], quote := "Ultrasound screening for abdominal aortic aneurysm" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.152», "ii/11", some 35⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "pays 100 percent for additional NCD preventive services", refs := [⟨UsLaw.Cfr.T42.«s410.152», "ii/5/l", some 25⟩], quote := "Additional preventive services identified for coverage" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.152», "ii/12", some 36⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "pays 100 percent for Initial Preventive Physical Examination", refs := [⟨UsLaw.Cfr.T42.«s410.152», "ii/5/l", some 25⟩], quote := "Initial Preventive Physical Examination (IPPE)." }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.152», "ii/13", some 37⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "pays 100 percent for Annual Wellness Visit", refs := [⟨UsLaw.Cfr.T42.«s410.152», "ii/5/l", some 25⟩], quote := "Annual Wellness Visit (AWV), providing" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.152», "ii/13/i", some 38⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "pays 100 percent of actual charge", cond := ["actual charge is less than fee schedule"], refs := [⟨UsLaw.Cfr.T42.«s410.152», "ii/13", some 37⟩, ⟨UsLaw.Cfr.T42.«s410.152», "ii/13/ii", some 39⟩], quote := "actual charge on the claim for" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.152», "ii/13/ii", some 39⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "pays 100 percent of fee schedule amount", cond := ["fee schedule is less than actual charge"], refs := [⟨UsLaw.Cfr.T42.«s410.152», "ii/13", some 37⟩, ⟨UsLaw.Cfr.T42.«s410.152», "ii/13/i", some 38⟩, ⟨UsLaw.Cfr.T42.«s410.152», "ii/13/iii", some 40⟩, ⟨UsLaw.Cfr.T42.«s410.152», "ii/13/iv", some 41⟩], quote := "amount determined under the fee schedule" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.152», "ii/13/iii", some 40⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "sets payment limit from FSS pharmaceutical pricing data", cond := ["ASP data and NADAC prices are unavailable"], refs := [⟨UsLaw.Cfr.T42.«s410.152», "ii/13/ii", some 39⟩], quote := "payment limit is determined according to" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.152», "ii/13/iv", some 41⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "sets payment limit to invoice price determined by MAC", cond := ["ASP, NADAC, and FSS prices are unavailable"], refs := [⟨UsLaw.Cfr.T42.«s410.152», "ii/13/ii", some 39⟩], quote := "payment limit is the invoice price" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.152», "ii/13/iv/A", some 42⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "sets supplying fee limit to $24", amt := "$24", scope := "first prescription in 30-day period", refs := [⟨UsLaw.Cfr.T42.«s410.152», "ii/13/iv", some 41⟩], quote := "period for a drug covered as" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.152», "ii/13/iv/B", some 43⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "sets supplying fee limit to $16", amt := "$16", scope := "subsequent prescriptions in 30-day period", refs := [⟨UsLaw.Cfr.T42.«s410.152», "ii/13/iv", some 41⟩], quote := "subsequent prescriptions that the pharmacy provides" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43] }
-
-noncomputable def c_s410_155 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s410.155»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s410.155», "a", some 0⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "determines recognized incurred expenses percentage for mental health limitation", refs := [⟨UsLaw.Cfr.T42.«s410.155», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s410.155», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s410.155», "a/3", some 3⟩, ⟨UsLaw.Cfr.T42.«s410.155», "a/4", some 4⟩, ⟨UsLaw.Cfr.T42.«s410.155», "a/5", some 5⟩, ⟨UsLaw.Cfr.T42.«s410.155», "b", some 6⟩], quote := "percentage of the expenses incurred for" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.155», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "recognizes 62.5 percent of incurred expenses", when := "years before 2010", refs := [⟨UsLaw.Cfr.T42.«s410.155», "a", some 0⟩], quote := "expenses incurred in years before 2010," }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.155», "a/2", some 2⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "recognizes 68.75 percent of incurred expenses", when := "2010 and 2011", refs := [⟨UsLaw.Cfr.T42.«s410.155», "a", some 0⟩], quote := "expenses incurred in 2010 and" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.155», "a/3", some 3⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "recognizes 75 percent of incurred expenses", when := "2012", refs := [⟨UsLaw.Cfr.T42.«s410.155», "a", some 0⟩], quote := "expenses incurred in 2012, 75" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.155», "a/4", some 4⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "recognizes 81.25 percent of incurred expenses", when := "2013", refs := [⟨UsLaw.Cfr.T42.«s410.155», "a", some 0⟩], quote := "expenses incurred in 2013, 81" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.155», "a/5", some 5⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "recognizes 100 percent of incurred expenses", when := "CY 2014 and subsequent years", refs := [⟨UsLaw.Cfr.T42.«s410.155», "a", some 0⟩], quote := "expenses incurred in CY 2014" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.155», "b", some 6⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "subjects non-inpatient practitioner mental disorder treatment to limitation", exc := ["specified under paragraph (b)(2)"], refs := [⟨UsLaw.Cfr.T42.«s410.155», "b/i", some 7⟩, ⟨UsLaw.Cfr.T42.«s410.155», "b/ii", some 8⟩, ⟨UsLaw.Cfr.T42.«s410.155», "i", some 9⟩, ⟨UsLaw.Cfr.T42.«s410.155», "ii", some 10⟩], quote := "services furnished by physicians and other" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.155», "b/i", some 7⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "subjects practitioner mental health services to limitation", refs := [⟨UsLaw.Cfr.T42.«s410.155», "b", some 6⟩], quote := "Services furnished by physicians and other" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.155», "b/ii", some 8⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "subjects CORF mental health services to limitation", refs := [⟨UsLaw.Cfr.T42.«s410.155», "b", some 6⟩], quote := "Services provided by a CORF." }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.155», "i", some 9⟩, rules := [{ kind := .exemption, who := "hospital inpatient", what := "services furnished to inpatient not subject to limitation", refs := [⟨UsLaw.Cfr.T42.«s410.155», "b", some 6⟩], quote := "Services furnished to a hospital inpatient." }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.155», "ii", some 10⟩, rules := [{ kind := .exemption, who := "beneficiary", what := "specified psychiatric, diagnostic, testing, or management services exempt", refs := [⟨UsLaw.Cfr.T42.«s410.155», "b", some 6⟩], quote := "Brief office visits for the sole" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.155», "ii/1", some 11⟩, rules := [{ kind := .procedure, who := "Medicare Part B", what := "multiplies approved amount by recognized percentage", refs := [⟨UsLaw.Cfr.T42.«s410.155», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s410.155», "ii", some 10⟩], quote := "Multiply the Medicare approved amount by" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.155», "ii/2", some 12⟩, rules := [{ kind := .procedure, who := "Medicare Part B", what := "subtracts remaining Part B deductible from paragraph (c)(1) amount", refs := [⟨UsLaw.Cfr.T42.«s410.155», "ii/1", some 11⟩], quote := "Subtract from this amount the amount" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.155», "ii/3", some 13⟩, rules := [{ kind := .procedure, who := "Medicare Part B", what := "multiplies remaining amount by 0.80 to obtain payment", refs := [⟨UsLaw.Cfr.T42.«s410.155», "ii/2", some 12⟩], quote := "Multiply this amount by 0.80" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.155», "ii/4", some 14⟩, rules := [{ kind := .procedure, who := "beneficiary", what := "subtracts Medicare payment from approved amount for liability", refs := [⟨UsLaw.Cfr.T42.«s410.155», "ii/3", some 13⟩], quote := "Subtract the Medicare payment amount from" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s410_16 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s410.16»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s410.16», "a", some 0⟩, rules := [{ kind := .definition, who := "review of any current opioid prescriptions", what := "means risk factor review, pain evaluation, non-opioid info, referral", quote := "A review of any current opioid" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.16», "a/i", some 1⟩, rules := [{ kind := .definition, who := "review of any current opioid prescriptions", what := "includes review of potential risk factors for opioid use disorder", quote := "potential risk factors to the individual" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.16», "a/ii", some 2⟩, rules := [{ kind := .definition, who := "review of any current opioid prescriptions", what := "includes evaluation of individual's pain severity and treatment plan", quote := "evaluation of the individual's severity of" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.16», "a/iii", some 3⟩, rules := [{ kind := .definition, who := "review of any current opioid prescriptions", what := "includes provision of information on non-opioid treatment options", quote := "provision of information on non-opioid treatment" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.16», "a/iv", some 4⟩, rules := [{ kind := .definition, who := "end-of-life planning", what := "means verbal or written information regarding specified advance directive areas", quote := "End-of-life planning means, for purposes" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.16», "a/iv/1", some 5⟩, rules := [{ kind := .definition, who := "end-of-life planning", what := "includes individual's ability to prepare advance directive", quote := "prepare an advance directive in the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.16», "a/iv/2", some 6⟩, rules := [{ kind := .definition, who := "initial preventive physical examination", what := "includes review of medical and social history and depression screening", quote := "Initial preventive physical examination means all" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.16», "a/iv/3", some 7⟩, rules := [{ kind := .definition, who := "initial preventive physical examination", what := "includes review of functional ability and level of safety", quote := "Review of the beneficiary's functional ability" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.16», "a/iv/4", some 8⟩, rules := [{ kind := .definition, who := "initial preventive physical examination", what := "includes examination of height, weight, BMI, blood pressure, visual acuity", quote := "An examination to include measurement of" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.16», "a/iv/5", some 9⟩, rules := [{ kind := .definition, who := "initial preventive physical examination", what := "includes end-of-life planning upon agreement with individual", quote := "End-of-life planning as that term" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.16», "a/iv/6", some 10⟩, rules := [{ kind := .definition, who := "initial preventive physical examination", what := "includes review of current opioid prescriptions", quote := "review of any current opioid prescriptions" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.16», "a/iv/7", some 11⟩, rules := [{ kind := .definition, who := "initial preventive physical examination", what := "includes screening for potential substance use disorders and referral", quote := "Screening for potential substance use disorders" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.16», "a/iv/8", some 12⟩, rules := [{ kind := .definition, who := "initial preventive physical examination", what := "includes education, counseling, and referral based on evaluation results", quote := "Education, counseling, and referral, as" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.16», "a/iv/9", some 13⟩, rules := [{ kind := .definition, who := "initial preventive physical examination", what := "includes education, counseling, and checklist for ECG and preventive services", refs := [⟨UsLaw.Cfr.T42.«s410.74», "", none⟩, ⟨UsLaw.Cfr.T42.«s410.75», "", none⟩, ⟨UsLaw.Cfr.T42.«s410.76», "", none⟩], quote := "brief written plan such as a" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.16», "b", some 14⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "pays for IPPE provided to eligible beneficiary by qualified practitioner", cond := ["furnished by physician or qualified nonphysician practitioner"], quote := "pays for an initial preventive physical" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.16», "c", some 15⟩, rules := [{ kind := .prohibition, who := "Medicare Part B", what := "must not pay for IPPE performed for non-eligible individual", quote := "Payment may not be made for" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s410_160 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s410.160»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s410.160», "a", some 0⟩, rules := [{ kind := .effect, who := "incurred expenses", what := "subject to and count toward meeting annual deductible", exc := ["paragraph (b) applies"], refs := [⟨UsLaw.Cfr.T42.«s410.152», "", none⟩, ⟨UsLaw.Cfr.T42.«s410.160», "b", some 1⟩], quote := "subject to, and count toward meeting" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.160», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.160», "b/1", some 2⟩, rules := [{ kind := .exemption, who := "home health services expenses", what := "not subject to and do not count toward deductible", refs := [⟨UsLaw.Cfr.T42.«s410.160», "b", some 1⟩], quote := "not subject to the Part B" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.160», "b/2", some 3⟩, rules := [{ kind := .exemption, who := "specified vaccine expenses", what := "not subject to and do not count toward deductible", refs := [⟨UsLaw.Cfr.T42.«s410.160», "b", some 1⟩], quote := "vaccines and their administration" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.160», "b/3", some 4⟩, rules := [{ kind := .exemption, who := "FQHC service expenses", what := "not subject to and do not count toward deductible", refs := [⟨UsLaw.Cfr.T42.«s410.160», "b", some 1⟩], quote := "Federally qualified health center services" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.160», "b/4", some 5⟩, rules := [{ kind := .exemption, who := "specified historic ASC and physician expenses", what := "not subject to and do not count toward deductible", refs := [⟨UsLaw.Cfr.T42.«s410.160», "b", some 1⟩], quote := "ASC facility services furnished before July 1987" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.160», "b/5", some 6⟩, rules := [{ kind := .exemption, who := "screening mammography expenses", what := "not subject to and do not count toward deductible", refs := [⟨UsLaw.Cfr.T42.«s410.34», "c", some 14⟩, ⟨UsLaw.Cfr.T42.«s410.34», "d", some 15⟩, ⟨UsLaw.Cfr.T42.«s410.160», "b", some 1⟩], quote := "Screening mammography services as described" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.160», "b/6", some 7⟩, rules := [{ kind := .exemption, who := "screening pelvic examination expenses", what := "not subject to and do not count toward deductible", refs := [⟨UsLaw.Cfr.T42.«s410.56», "", none⟩, ⟨UsLaw.Cfr.T42.«s410.160», "b", some 1⟩], quote := "Screening pelvic examinations as described" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.160», "b/7", some 8⟩, rules := [{ kind := .exemption, who := "colorectal cancer screening expenses", what := "not subject to and do not count toward deductible", when := "beginning January 1, 2007", refs := [⟨UsLaw.Cfr.T42.«s410.37», "", none⟩, ⟨UsLaw.Cfr.T42.«s410.160», "b", some 1⟩], quote := "colorectal cancer screening tests as described" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.160», "b/8", some 9⟩, rules := [{ kind := .exemption, who := "colorectal cancer screening surgical and anesthesia expenses", what := "not subject to and do not count toward deductible", refs := [⟨UsLaw.Cfr.T42.«s410.37», "", none⟩, ⟨UsLaw.Cfr.T42.«s410.160», "b", some 1⟩], quote := "surgical or anesthesia service furnished" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.160», "b/9", some 10⟩, rules := [{ kind := .exemption, who := "initial preventive physical examination expenses", what := "not subject to and do not count toward deductible", when := "beginning January 1, 2009", refs := [⟨UsLaw.Cfr.T42.«s410.16», "", none⟩, ⟨UsLaw.Cfr.T42.«s410.160», "b", some 1⟩], quote := "initial preventive physical examinations as described" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.160», "b/10", some 11⟩, rules := [{ kind := .exemption, who := "bone mass measurement expenses", what := "not subject to and do not count toward deductible", refs := [⟨UsLaw.Cfr.T42.«s410.160», "b", some 1⟩], quote := "Bone mass measurement" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.160», "b/11", some 12⟩, rules := [{ kind := .exemption, who := "medical nutrition therapy expenses", what := "not subject to and do not count toward deductible", refs := [⟨UsLaw.Cfr.T42.«s410.160», "b", some 1⟩], quote := "Medical nutrition therapy (MNT) services" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.160», "b/12", some 13⟩, rules := [{ kind := .exemption, who := "annual wellness visit expenses", what := "not subject to and do not count toward deductible", refs := [⟨UsLaw.Cfr.T42.«s410.160», "b", some 1⟩], quote := "Annual Wellness Visit (AWV), providing" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.160», "b/13", some 14⟩, rules := [{ kind := .exemption, who := "additional NCD preventive service expenses", what := "not subject to and do not count toward deductible", refs := [⟨UsLaw.Cfr.T42.«s410.160», "b", some 1⟩], quote := "Additional preventive services identified for coverage" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.160», "c/1", some 16⟩, rules := [{ kind := .effect, who := "individual incurred expenses", what := "reduced by annual deductible before payment is made", refs := [⟨UsLaw.Cfr.T42.«s410.152», "", none⟩], quote := "reduced by the Part B annual deductible" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.160», "c/2", some 17⟩, rules := [{ kind := .procedure, who := "Medicare program", what := "apply annual deductible in order claims are processed", quote := "in the order in which claims" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.160», "c/3", some 18⟩, rules := [{ kind := .effect, who := "Medicare program", what := "only one annual deductible imposed per calendar year", quote := "Only one Part B annual deductible" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.160», "d/1", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.160», "d/1/i", some 21⟩, rules := [{ kind := .procedure, who := "Medicare intermediary", what := "reduce customary charges by unmet deductible", refs := [⟨UsLaw.Cfr.T42.«s410.160», "b", some 1⟩], quote := "Reduces the customary charges for the services" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.160», "d/1/ii", some 22⟩, rules := [{ kind := .procedure, who := "Medicare intermediary", what := "determine 20 percent of remaining customary charge", quote := "Determines 20 percent of any remaining" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.160», "d/1/iii", some 23⟩, rules := [{ kind := .procedure, who := "Medicare intermediary", what := "determine lesser of reasonable cost and customary charges", quote := "Determines the lesser of the reasonable" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.160», "d/1/iv", some 24⟩, rules := [{ kind := .procedure, who := "Medicare intermediary", what := "reduce d/1/iii amount by sum of d/1/i and d/1/ii", refs := [⟨UsLaw.Cfr.T42.«s410.160», "d/1/i", some 21⟩, ⟨UsLaw.Cfr.T42.«s410.160», "d/1/ii", some 22⟩, ⟨UsLaw.Cfr.T42.«s410.160», "d/1/iii", some 23⟩], quote := "Reduces the amount determined under paragraph" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.160», "d/1/v", some 25⟩, rules := [{ kind := .procedure, who := "Medicare intermediary", what := "reduce reasonable cost by d/1/i and multiply by 80%", refs := [⟨UsLaw.Cfr.T42.«s410.160», "d/1/i", some 21⟩], quote := "Reduces the reasonable cost of the services" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.160», "d/2", some 26⟩, rules := [{ kind := .effect, who := "Medicare program", what := "amount payable is lesser of d/1/iv or d/1/v", refs := [⟨UsLaw.Cfr.T42.«s410.160», "d/1/iv", some 24⟩, ⟨UsLaw.Cfr.T42.«s410.160», "d/1/v", some 25⟩], quote := "amount payable is the amount determined" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.160», "e", some 27⟩, rules := [{ kind := .effect, who := "Medicare program", what := "apply Part B annual deductible under cross-referenced section", quote := "in accordance with § 405.2425(b)(2)" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.160», "f/1", some 29⟩, rules := [{ kind := .effect, who := "annual deductible", what := "previous year deductible plus percentage increase in actuarial rate", when := "beginning calendar year 2006", quote := "previous year's deductible plus the annual" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.160», "f/2", some 30⟩, rules := [{ kind := .effect, who := "annual deductible", what := "amount is $110", when := "calendar year 2005", amt := "$110", quote := "For 2005, the deductible is $110" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.160», "f/3", some 31⟩, rules := [{ kind := .effect, who := "annual deductible", what := "amount was $100", when := "1991 through 2004", amt := "$100", quote := "From 1991 through 2004, the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.160», "f/4", some 32⟩, rules := [{ kind := .effect, who := "annual deductible", what := "amount was $75", when := "1982 through 1990", amt := "$75", quote := "From 1982 through 1990, the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.160», "f/5", some 33⟩, rules := [{ kind := .effect, who := "annual deductible", what := "amount was $60", when := "1973 through 1981", amt := "$60", quote := "From 1973 through 1981, the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.160», "f/6", some 34⟩, rules := [{ kind := .effect, who := "annual deductible", what := "amount was $50", when := "1966 through 1972", amt := "$50", quote := "From 1966 through 1972, the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.160», "g", some 35⟩, rules := [{ kind := .effect, who := "Part B annual deductible", what := "reduced by last quarter expenses applied in preceding year", when := "calendar years before 1982", quote := "reduced by the amount of expenses" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.160», "h/1", some 37⟩, rules := [{ kind := .other, who := "Medicare program", what := "illustrative application of annual deductible for 1982", quote := "Mr. A submitted claims for the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.160», "h/2", some 38⟩, rules := [{ kind := .other, who := "Medicare program", what := "illustrative application of deductible to noncovered/excess charges", quote := "Mr. B submitted a claim that" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.160», "h/3", some 39⟩, rules := [{ kind := .other, who := "Medicare program", what := "illustrative application of deductible for midyear enrollee", quote := "Mr. C became entitled to Medicare" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 16, some 17, some 18, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 37, some 38, some 39] }
-
-noncomputable def c_s410_161 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s410.161»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s410.161», "a/1", some 1⟩, rules := [{ kind := .definition, who := "packed red cells", what := "red blood cells remaining after plasma is separated", quote := "packed red cells means the red" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.161», "a/2", some 2⟩, rules := [{ kind := .effect, who := "unit of packed red cells", what := "treated as equivalent of pint of whole blood", quote := "treated as the equivalent of a" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.161», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "Medicare", what := "must not pay for first 3 units blood deductible", refs := [⟨UsLaw.Cfr.T42.«s410.161», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s410.161», "a/2", some 2⟩], quote := "Medicare does not pay for the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.161», "a/4", some 4⟩, rules := [{ kind := .exemption, who := "blood deductible", what := "does not apply to other blood components or processing", refs := [⟨UsLaw.Cfr.T42.«s410.161», "a/3", some 3⟩], quote := "blood deductible does not apply to" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.161», "a/5", some 5⟩, rules := [{ kind := .effect, who := "blood deductible", what := "in addition to Part B annual deductible", refs := [⟨UsLaw.Cfr.T42.«s410.160», "", none⟩], quote := "in addition to the Part B" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.161», "b/1", some 7⟩, rules := [{ kind := .duty, who := "beneficiary", what := "pay or replace first three units blood received", quote := "beneficiary is responsible for the first" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.161», "b/2", some 8⟩, rules := [{ kind := .effect, who := "Medicare program", what := "apply cross-referenced hospital and CAH rules", refs := [⟨UsLaw.Cfr.T42.«s409.87», "b", some 7⟩, ⟨UsLaw.Cfr.T42.«s409.87», "c", some 8⟩, ⟨UsLaw.Cfr.T42.«s409.87», "d", some 12⟩], quote := "rules set forth in § 409.87" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.161», "b/3", some 9⟩, rules := [{ kind := .permission, who := "supplier", what := "charge beneficiary reasonable charge for unreplaced 3 units", cond := ["supplier accepted assignment or claims under § 424.64"], refs := [⟨UsLaw.Cfr.T42.«s424.64», "", none⟩], quote := "supplier may charge the beneficiary the" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9] }
-
-noncomputable def c_s410_163 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s410.163»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s410.163», "", none⟩, rules := [{ kind := .exemption, who := "kidney donor", what := "no deductible or coinsurance requirements for transplant surgery services", quote := "no deductible or coinsurance requirements with" }] }],
+      { loc := ⟨UsLaw.Cfr.T42.«s418.402», "", none⟩, rules := [{ kind := .effect, who := "Medicare payment", what := "Medicare payment discharges individual liability for covered hospice services", refs := [⟨UsLaw.Cfr.T42.«s418.202», "", none⟩, ⟨UsLaw.Cfr.T42.«s418.400», "", none⟩], quote := "Medicare payment to the hospice discharges an" }] }],
     worded := [none] }
 
-noncomputable def c_s410_165 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s410.165»,
+noncomputable def c_s418_405 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s418.405»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s410.165», "a", some 0⟩, rules := [{ kind := .duty, who := "Medicare Part B", what := "pay for covered RHC and FQHC services", cond := ["requirements of subpart X and subpart A met", "written request filed on CMS form"], refs := [⟨UsLaw.Cfr.T42.«s410.165», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s410.165», "a/2", some 2⟩], quote := "Medicare Part B pays for covered" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.165», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.165», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.165», "b", some 3⟩, rules := [{ kind := .duty, who := "Medicare Part B", what := "pay for covered ASC services", cond := ["part 416 requirements met", "written request filed on CMS form"], refs := [⟨UsLaw.Cfr.T42.«s410.165», "b/1", some 4⟩, ⟨UsLaw.Cfr.T42.«s410.165», "b/2", some 5⟩], quote := "Medicare Part B pays for covered ambulatory" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.165», "b/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.165», "b/2", some 5⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s410_17 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s410.17»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s410.17», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.17», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Cardiovascular screening blood test", what := "lipid panel of total, HDL cholesterol, and triglyceride", quote := "lipid panel consisting of a total" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.17», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Cardiovascular screening blood test", what := "other USPSTF recommended blood tests determined by Secretary", refs := [⟨UsLaw.Cfr.T42.«s410.17», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.17», "a/3", some 3⟩, rules := [{ kind := .definition, who := "Cardiovascular screening blood test", what := "other non-invasive tests determined by Secretary", refs := [⟨UsLaw.Cfr.T42.«s410.17», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.17», "b", some 4⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "covers cardiovascular disease screening tests", cond := ["ordered by treating physician", "individual lacks apparent signs of CVD"], refs := [⟨UsLaw.Cfr.T42.«s410.32», "a", some 0⟩], quote := "covers cardiovascular disease screening tests" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.17», "c", some 5⟩, rules := [{ kind := .effect, who := "Payment", what := "allowed for asymptomatic individual only after 59 months", cond := ["not paid by Medicare in preceding 59 months"], quote := "Payment may be made for cardiovascular" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s410_170 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s410.170»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s410.170», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.170», "a", some 0⟩, rules := [{ kind := .duty, who := "Medicare Part B", what := "may pay provider or facility only if written request filed", refs := [⟨UsLaw.Cfr.T42.«s410.170», "", none⟩], quote := "written request for payment is filed" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.170», "b", some 1⟩, rules := [{ kind := .duty, who := "Medicare Part B", what := "may pay for home health services only with practitioner certification", refs := [⟨UsLaw.Cfr.T42.«s424.22», "", none⟩, ⟨UsLaw.Cfr.T42.«s410.170», "", none⟩], quote := "provides certification and recertification in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.170», "c", some 2⟩, rules := [{ kind := .duty, who := "Medicare Part B", what := "may pay for home dialysis support only under written plan", refs := [⟨UsLaw.Cfr.T42.«s410.52», "", none⟩, ⟨UsLaw.Cfr.T42.«s494.90», "", none⟩, ⟨UsLaw.Cfr.T42.«s410.170», "", none⟩], quote := "furnished in accordance with a written" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s410_172 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s410.172»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s410.172», "", none⟩, rules := [{ kind := .duty, who := "Medicare Part B", what := "pay for CMHC partial hospitalization only if conditions met", cond := ["written request on CMS-1450 filed", "§ 410.110 requirements met"], refs := [⟨UsLaw.Cfr.T42.«s410.110», "", none⟩, ⟨UsLaw.Cfr.T42.«s410.172», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s410.172», "b", some 1⟩], quote := "Medicare Part B pays for partial" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.172», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.172», "b", some 1⟩, rules := [] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s410_173 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s410.173»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s410.173», "", none⟩, rules := [{ kind := .duty, who := "Medicare Part B", what := "pay for CMHC intensive outpatient only if conditions met", cond := ["written request on CMS-1450 filed", "§ 410.111 requirements met"], refs := [⟨UsLaw.Cfr.T42.«s410.111», "", none⟩, ⟨UsLaw.Cfr.T42.«s410.173», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s410.173», "b", some 1⟩], quote := "Medicare Part B pays for intensive" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.173», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.173», "b", some 1⟩, rules := [] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s410_175 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s410.175»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s410.175», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.175», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Medicare", what := "must not pay Part B benefits to non-citizen absent 6 months", cond := ["individual absent from US for 6 months", "unpaid monthly social security benefits"], quote := "Medicare does not pay Part B" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.175», "b", some 1⟩, rules := [{ kind := .effect, who := "Medicare", what := "payment of benefits resumes first full month alien back", quote := "Payment of benefits resumes with services" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s410_18 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s410.18»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s410.18», "a", some 0⟩, rules := [{ kind := .definition, who := "Diabetes", what := "diabetes mellitus, condition of abnormal glucose metabolism", quote := "Diabetes means diabetes mellitus" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.18», "b", some 1⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "covers diabetes screening tests", cond := ["referred by physician or qualified practitioner", "individual at risk for diabetes"], quote := "Medicare Part B covers diabetes screening" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.18», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.18», "c/1", some 3⟩, rules := [{ kind := .effect, who := "Fasting blood glucose test", what := "covered diabetes screening test", quote := "Fasting blood glucose test." }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.18», "c/2", some 4⟩, rules := [{ kind := .effect, who := "Post-glucose challenges", what := "covered diabetes screening test", quote := "Post-glucose challenges including" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.18», "c/3", some 5⟩, rules := [{ kind := .effect, who := "Hemoglobin A1C test", what := "covered diabetes screening test", quote := "Hemoglobin A1C test." }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.18», "c/4", some 6⟩, rules := [{ kind := .effect, who := "Other tests", what := "covered diabetes screening test if determined by Secretary", quote := "Other tests as determined by" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.18», "d", some 7⟩, rules := [{ kind := .effect, who := "Medicare", what := "covers two tests within 12 months after test", amt := "2 tests", quote := "covers two tests within the 12-month" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.18», "e", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.18», "e/1", some 9⟩, rules := [{ kind := .definition, who := "Eligible risk factors", what := "hypertension", refs := [⟨UsLaw.Cfr.T42.«s410.18», "b", some 1⟩], quote := "Hypertension." }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.18», "e/2", some 10⟩, rules := [{ kind := .definition, who := "Eligible risk factors", what := "dyslipidemia", refs := [⟨UsLaw.Cfr.T42.«s410.18», "b", some 1⟩], quote := "Dyslipidemia." }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.18», "e/3", some 11⟩, rules := [{ kind := .definition, who := "Eligible risk factors", what := "obesity with BMI at least 30 kg/m2", refs := [⟨UsLaw.Cfr.T42.«s410.18», "b", some 1⟩], quote := "Obesity, defined as a body" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.18», "e/4", some 12⟩, rules := [{ kind := .definition, who := "Eligible risk factors", what := "prior impaired fasting glucose or glucose intolerance", refs := [⟨UsLaw.Cfr.T42.«s410.18», "b", some 1⟩], quote := "Prior identification of impaired fasting" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.18», "e/5", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.18», "e/5/i", some 14⟩, rules := [{ kind := .effect, who := "Characteristic", what := "overweight with BMI greater than 25 under 30", refs := [⟨UsLaw.Cfr.T42.«s410.18», "e/5", some 13⟩], quote := "Overweight, defined as body mass" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.18», "e/5/ii", some 15⟩, rules := [{ kind := .effect, who := "Characteristic", what := "family history of diabetes", refs := [⟨UsLaw.Cfr.T42.«s410.18», "e/5", some 13⟩], quote := "A family history of diabetes." }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.18», "e/5/iii", some 16⟩, rules := [{ kind := .effect, who := "Characteristic", what := "65 years of age or older", refs := [⟨UsLaw.Cfr.T42.«s410.18», "e/5", some 13⟩], quote := "65 years of age or older." }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.18», "e/5/iv", some 17⟩, rules := [{ kind := .effect, who := "Characteristic", what := "history of gestational diabetes or nine-pound baby", refs := [⟨UsLaw.Cfr.T42.«s410.18», "e/5", some 13⟩], quote := "A history of gestational diabetes" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s410_19 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s410.19»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s410.19», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.19», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Eligible beneficiary", what := "individual never furnished ultrasound AAA screening under Medicare", refs := [⟨UsLaw.Cfr.T42.«s410.19», "a/2", some 2⟩], quote := "Eligible beneficiary means an individual" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.19», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.19», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "Eligible beneficiary", what := "individual with family history of abdominal aortic aneurysm", refs := [⟨UsLaw.Cfr.T42.«s410.19», "a/1", some 1⟩], quote := "Has a family history of" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.19», "a/2/ii", some 4⟩, rules := [{ kind := .definition, who := "Eligible beneficiary", what := "man age 65-75 who smoked 100 cigarettes", refs := [⟨UsLaw.Cfr.T42.«s410.19», "a/1", some 1⟩], quote := "Is a man age 65 to" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.19», "a/2/iii", some 5⟩, rules := [{ kind := .definition, who := "Eligible beneficiary", what := "individual manifesting other USPSTF AAA risk factors", refs := [⟨UsLaw.Cfr.T42.«s410.19», "a/1", some 1⟩], quote := "manifests other risk factors in" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.19», "b", some 6⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "pays for one ultrasound AAA screening", cond := ["eligible beneficiary", "referred by physician or qualified practitioner", "authorized provider"], amt := "1 screening", refs := [⟨UsLaw.Cfr.T42.«s410.16», "a", some 0⟩], quote := "pays for one ultrasound screening" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.19», "c", some 7⟩, rules := [{ kind := .prohibition, who := "Medicare Part B", what := "must not pay for ultrasound AAA screening", cond := ["individual does not meet eligible beneficiary definition"], quote := "Payment may not be made for" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s410_2 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s410.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s410.2», "", none⟩, rules := [{ kind := .definition, who := "brace", what := "rigid or semi-rigid device supporting or restricting motion", quote := "Brace means a rigid or semi-rigid device" },
-        { kind := .definition, who := "custom fitted gradient compression garment", what := "uniquely sized garment fitting exact extremity dimensions", quote := "" },
-        { kind := .definition, who := "encounter", what := "direct personal contact between patient and authorized practitioner", quote := "" },
-        { kind := .definition, who := "gradient compression", what := "higher compression at distal end decreasing toward proximal", quote := "" },
-        { kind := .definition, who := "intensive outpatient services", what := "distinct organized treatment program offering < 24-hour daily care", refs := [⟨UsLaw.Cfr.T42.«s410.44», "", none⟩], quote := "" },
-        { kind := .definition, who := "lymphedema compression treatment item", what := "gradient compression items furnished for lymphedema diagnosis", refs := [⟨UsLaw.Cfr.T42.«s410.36», "a/4", some 10⟩], quote := "" },
-        { kind := .definition, who := "nominal charge provider", what := "provider furnishing services free or at nominal charge", quote := "" },
-        { kind := .definition, who := "outpatient", what := "person not admitted registered on hospital records receiving services", quote := "" },
-        { kind := .definition, who := "partial hospitalization services", what := "distinct organized treatment program offering < 24-hour daily care", refs := [⟨UsLaw.Cfr.T42.«s410.43», "", none⟩], quote := "" },
-        { kind := .definition, who := "participating", what := "provider having in effect Medicare participation agreement", quote := "" },
-        { kind := .definition, who := "preventive services", what := "specified preventive services, IPPE, and AWV", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.2», "1", some 0⟩, rules := [{ kind := .definition, who := "community mental health center", what := "entity providing specified outpatient services", refs := [⟨UsLaw.Cfr.T42.«s410.2», "", none⟩], quote := "Community mental health center (CMHC) means" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.2», "2", some 1⟩, rules := [{ kind := .definition, who := "community mental health center", what := "entity providing 24-hour emergency care", refs := [⟨UsLaw.Cfr.T42.«s410.2», "", none⟩], quote := "Provides 24-hour-a-day emergency care" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.2», "3", some 2⟩, rules := [{ kind := .definition, who := "community mental health center", what := "entity providing day treatment, intensive outpatient, or psychosocial", refs := [⟨UsLaw.Cfr.T42.«s410.2», "", none⟩], quote := "Provides day treatment or other partial hospitalization" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.2», "4", some 3⟩, rules := [{ kind := .definition, who := "community mental health center", what := "entity screening patients for admission to State facilities", refs := [⟨UsLaw.Cfr.T42.«s410.2», "", none⟩], quote := "Provides screening for patients being considered for" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.2», "5", some 4⟩, rules := [{ kind := .definition, who := "community mental health center", what := "entity meeting State licensing or certification requirements", refs := [⟨UsLaw.Cfr.T42.«s410.2», "", none⟩], quote := "Meets applicable licensing or certification requirements for" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.2», "6", some 5⟩, rules := [{ kind := .definition, who := "community mental health center", what := "entity providing >= 40% services to non-Medicare individuals", refs := [⟨UsLaw.Cfr.T42.«s410.2», "", none⟩], quote := "Provides at least 40 percent of its" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s410_20 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s410.20»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s410.20», "a", some 0⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "pays for physicians' services", quote := "pays for physicians' services, including" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.20», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.20», "b/1", some 2⟩, rules := [{ kind := .effect, who := "Doctor of medicine or osteopathy", what := "covered professional for physicians' services", cond := ["legally authorized by State", "acting within scope of license"], refs := [⟨UsLaw.Cfr.T42.«s410.20», "a", some 0⟩], quote := "A doctor of medicine or osteopathy" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.20», "b/2", some 3⟩, rules := [{ kind := .effect, who := "Doctor of dental surgery or dental medicine", what := "covered professional for physicians' services", cond := ["legally authorized by State", "acting within scope of license"], refs := [⟨UsLaw.Cfr.T42.«s410.20», "a", some 0⟩], quote := "A doctor of dental surgery or" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.20», "b/3", some 4⟩, rules := [{ kind := .effect, who := "Doctor of podiatric medicine", what := "covered professional for physicians' services", cond := ["legally authorized by State", "acting within scope of license"], refs := [⟨UsLaw.Cfr.T42.«s410.20», "a", some 0⟩], quote := "A doctor of podiatric medicine." }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.20», "b/4", some 5⟩, rules := [{ kind := .effect, who := "Doctor of optometry", what := "covered professional for physicians' services", cond := ["legally authorized by State", "acting within scope of license"], refs := [⟨UsLaw.Cfr.T42.«s410.20», "a", some 0⟩], quote := "A doctor of optometry." }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.20», "b/5", some 6⟩, rules := [{ kind := .effect, who := "Chiropractor", what := "covered professional for physicians' services", cond := ["meets qualifications in § 410.22", "legally authorized", "acting within scope"], refs := [⟨UsLaw.Cfr.T42.«s410.22», "", none⟩, ⟨UsLaw.Cfr.T42.«s410.20», "a", some 0⟩], quote := "A chiropractor who meets the qualifications" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.20», "c", some 7⟩, rules := [{ kind := .effect, who := "Physicians' services", what := "covered only within limitations in §§ 410.22 through 410.25", refs := [⟨UsLaw.Cfr.T42.«s410.22», "", none⟩, ⟨UsLaw.Cfr.T42.«s410.23», "", none⟩, ⟨UsLaw.Cfr.T42.«s410.24», "", none⟩, ⟨UsLaw.Cfr.T42.«s410.25», "", none⟩, ⟨UsLaw.Cfr.T42.«s410.20», "a", some 0⟩], quote := "The Services specified in paragraph (a)" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.20», "d", some 8⟩, rules := [{ kind := .definition, who := "Prior Determination of Medical Necessity", what := "individual decision by Medicare contractor on coverage before furnished", quote := "Prior Determination of Medical Necessity” means" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.20», "ii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.20», "ii/A", some 10⟩, rules := [{ kind := .definition, who := "eligible requester", what := "participating or assignment-accepting physician with beneficiary consent", quote := "A participating physician (or a physician" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.20», "ii/B", some 11⟩, rules := [{ kind := .definition, who := "eligible requester", what := "entitled individual who received advance beneficiary notice", quote := "An individual entitled to benefits under" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.20», "ii/B/i", some 12⟩, rules := [{ kind := .effect, who := "Medicare contractor", what := "must include CMS national list of expensive services", refs := [⟨UsLaw.Cfr.T42.«s410.20», "ii/B", some 11⟩], quote := "The national list, provided by CMS," }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.20», "ii/B/ii", some 13⟩, rules := [{ kind := .effect, who := "Medicare contractor", what := "must include CMS national list of plastic/dental surgeries", refs := [⟨UsLaw.Cfr.T42.«s410.20», "ii/B", some 11⟩], quote := "The national list, provided by CMS," }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.20», "ii/B/ii/1", some 14⟩, rules := [{ kind := .procedure, who := "Medicare contractor", what := "notice that physician's service is covered", refs := [⟨UsLaw.Cfr.T42.«s410.20», "ii/B", some 11⟩], quote := "The physician's service is covered (the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.20», "ii/B/ii/2", some 15⟩, rules := [{ kind := .procedure, who := "Medicare contractor", what := "notice that physician's service is not covered", refs := [⟨UsLaw.Cfr.T42.«s410.20», "ii/B", some 11⟩], quote := "The physician's service is not covered" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.20», "ii/B/ii/3", some 16⟩, rules := [{ kind := .procedure, who := "Medicare contractor", what := "notice of insufficient information to determine coverage", refs := [⟨UsLaw.Cfr.T42.«s410.20», "ii/B", some 11⟩], quote := "The contractor lacks sufficient information to" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.20», "ii/C", some 17⟩, rules := [{ kind := .duty, who := "Medicare contractor", what := "provide determination notice within 45 days of receipt", when := "within 45 days of receipt", refs := [⟨UsLaw.Cfr.T42.«s410.20», "ii/B/ii/1", some 14⟩, ⟨UsLaw.Cfr.T42.«s410.20», "ii/B/ii/2", some 15⟩, ⟨UsLaw.Cfr.T42.«s410.20», "ii/B/ii/3", some 16⟩], quote := "will be provided by the contractor within" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.20», "ii/D", some 18⟩, rules := [{ kind := .duty, who := "Medicare contractor", what := "inform beneficiary of non-coverage determination and claim rights", cond := ["request by participating or assignment-accepting physician"], refs := [⟨UsLaw.Cfr.T42.«s410.20», "ii/B/ii/2", some 15⟩], quote := "individual to whom the physician's service" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.20», "ii/D/1", some 19⟩, rules := [{ kind := .right, who := "Individual", what := "right to obtain services and submit claims", cond := ["decided not to seek prior determination"], quote := "Decides not to seek a prior" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.20», "ii/D/2", some 20⟩, rules := [{ kind := .right, who := "Individual", what := "right to obtain services and pursue administrative or judicial review", cond := ["received noncoverage determination"], refs := [⟨UsLaw.Cfr.T42.«s410.20», "ii/B/ii/2", some 15⟩], quote := "Seeks such a determination and has" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
-
-noncomputable def c_s410_21 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s410.21»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s410.21», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.21», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "Chiropractor", what := "must have high school equivalent preliminary education", cond := ["licensed or studying before July 1, 1974"], when := "licensed before July 1, 1974", refs := [⟨UsLaw.Cfr.T42.«s410.21», "a/1", some 1⟩], quote := "Had preliminary education equal to the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.21», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "Chiropractor", what := "must have graduated from approved chiropractic college 3-year course", cond := ["licensed or studying before July 1, 1974"], when := "licensed before July 1, 1974", refs := [⟨UsLaw.Cfr.T42.«s410.21», "a/1", some 1⟩], quote := "Graduated from a college of chiropractic" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.21», "a/1/iii", some 4⟩, rules := [{ kind := .duty, who := "Chiropractor", what := "must have passed examination prescribed by State chiropractic examiners", cond := ["licensed or studying before July 1, 1974"], when := "licensed before July 1, 1974", refs := [⟨UsLaw.Cfr.T42.«s410.21», "a/1", some 1⟩], quote := "Passed an examination prescribed by the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.21», "a/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.21», "a/2/i", some 6⟩, rules := [{ kind := .duty, who := "Chiropractor", what := "must have high school equivalent preliminary education", cond := ["licensed or studying after June 30, 1974"], when := "licensed after June 30, 1974", refs := [⟨UsLaw.Cfr.T42.«s410.21», "a/2", some 5⟩], quote := "Had preliminary education equal to the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.21», "a/2/ii", some 7⟩, rules := [{ kind := .duty, who := "Chiropractor", what := "must complete 2 years college pre-chiropractic study", cond := ["licensed or studying after June 30, 1974"], when := "licensed after June 30, 1974", refs := [⟨UsLaw.Cfr.T42.«s410.21», "a/2", some 5⟩], quote := "Satisfactorily completed 2 years of pre-chiropractic" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.21», "a/2/iii", some 8⟩, rules := [{ kind := .duty, who := "Chiropractor", what := "must complete approved 4-year chiropractic college course", cond := ["licensed or studying after June 30, 1974"], when := "licensed after June 30, 1974", refs := [⟨UsLaw.Cfr.T42.«s410.21», "a/2", some 5⟩], quote := "Satisfactorily completed a 4-year course" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.21», "a/2/iv", some 9⟩, rules := [{ kind := .duty, who := "Chiropractor", what := "must pass examination prescribed by State examiners", cond := ["licensed or studying after June 30, 1974"], when := "licensed after June 30, 1974", refs := [⟨UsLaw.Cfr.T42.«s410.21», "a/2", some 5⟩], quote := "Passed an examination prescribed by the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.21», "a/2/v", some 10⟩, rules := [{ kind := .duty, who := "Chiropractor", what := "must attain 21 years of age", cond := ["licensed or studying after June 30, 1974"], when := "licensed after June 30, 1974", amt := "21 years", refs := [⟨UsLaw.Cfr.T42.«s410.21», "a/2", some 5⟩], quote := "Attained 21 years of age." }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.21», "b/1", some 12⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "pays only for spinal manipulation to correct subluxation", cond := ["subluxation caused neuromusculoskeletal condition needing manipulation"], quote := "pays only for a chiropractor's manual" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.21», "b/2", some 13⟩, rules := [{ kind := .prohibition, who := "Medicare Part B", what := "must not pay for X-rays or other services from chiropractor", quote := "does not pay for X-rays or" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13] }
-
-noncomputable def c_s410_22 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s410.22»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s410.22», "", none⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "pays for authorized optometrist services under section 1861(s) and § 410.10", refs := [⟨UsLaw.Cfr.T42.«s410.10», "", none⟩], quote := "Medicare Part B pays for the" }] }],
+      { loc := ⟨UsLaw.Cfr.T42.«s418.405», "", none⟩, rules := [{ kind := .effect, who := "Medicare payment rates", what := "payment rates not reduced by individual coinsurance liability", refs := [⟨UsLaw.Cfr.T42.«s418.306», "", none⟩], quote := "Medicare payment rates established by CMS in" }] }],
     worded := [none] }
 
-noncomputable def c_s410_23 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s410.23»,
+noncomputable def c_s418_52 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s418.52»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s410.23», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.23», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Direct supervision in the office setting", what := "optometrist or ophthalmologist present in office suite and immediately available", quote := "optometrist or the ophthalmologist must be" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.23», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.23», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "Eligible beneficiary", what := "individual with diabetes mellitus", refs := [⟨UsLaw.Cfr.T42.«s410.23», "a/2", some 2⟩], quote := "Individual with diabetes mellitus." }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.23», "a/2/ii", some 4⟩, rules := [{ kind := .definition, who := "Eligible beneficiary", what := "individual with family history of glaucoma", refs := [⟨UsLaw.Cfr.T42.«s410.23», "a/2", some 2⟩], quote := "Individual with a family history of" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.23», "a/2/iii", some 5⟩, rules := [{ kind := .definition, who := "Eligible beneficiary", what := "African-Americans age 50 and over", refs := [⟨UsLaw.Cfr.T42.«s410.23», "a/2", some 2⟩], quote := "African-Americans age 50 and over." }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.23», "a/2/iv", some 6⟩, rules := [{ kind := .definition, who := "Eligible beneficiary", what := "Hispanic-Americans age 65 and over", refs := [⟨UsLaw.Cfr.T42.«s410.23», "a/2", some 2⟩], quote := "Hispanic-Americans age 65 and over." }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.23», "a/3", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.23», "a/3/i", some 8⟩, rules := [{ kind := .definition, who := "Screening for glaucoma", what := "dilated eye examination with intraocular pressure measurement", refs := [⟨UsLaw.Cfr.T42.«s410.23», "a/3", some 7⟩], quote := "dilated eye examination with an intraocular" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.23», "a/3/ii", some 9⟩, rules := [{ kind := .definition, who := "Screening for glaucoma", what := "direct ophthalmoscopy or slit-lamp biomicroscopic examination", refs := [⟨UsLaw.Cfr.T42.«s410.23», "a/3", some 7⟩], quote := "direct ophthalmoscopy examination, or a slit-lamp" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.23», "b", some 10⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "pays for glaucoma screening for eligible beneficiaries", cond := ["by or under direct supervision of optometrist or ophthalmologist"], refs := [⟨UsLaw.Cfr.T42.«s410.23», "a/2", some 2⟩], quote := "pays for glaucoma screening examinations provided" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.23», "c/1", some 12⟩, rules := [{ kind := .prohibition, who := "Medicare Part B", what := "must not pay for screening of non-eligible individual", refs := [⟨UsLaw.Cfr.T42.«s410.23», "a/2", some 2⟩], quote := "Payment may not be made for" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.23», "c/2", some 13⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "may pay for screening after 11 months from last", cond := ["eligible beneficiary", "11 months passed following month of last screening"], refs := [⟨UsLaw.Cfr.T42.«s410.23», "a/2", some 2⟩], quote := "Payment may be made for a" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13] }
+      { loc := ⟨UsLaw.Cfr.T42.«s418.52», "", none⟩, rules := [{ kind := .right, who := "patient", what := "be informed of rights", quote := "right to be informed of his" },
+        { kind := .duty, who := "hospice", what := "protect and promote exercise of patient rights", quote := "hospice must protect and promote the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.52», "a/1", some 1⟩, rules := [{ kind := .duty, who := "hospice", what := "provide verbal and written notice of rights during initial assessment", quote := "must provide the patient or representative" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.52», "a/2", some 2⟩, rules := [{ kind := .duty, who := "hospice", what := "comply with advance directive requirements and distribute written policy info", quote := "must comply with the requirements of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.52», "a/3", some 3⟩, rules := [{ kind := .duty, who := "hospice", what := "obtain patient or representative signature confirming receipt of rights notice", quote := "must obtain the patient's or representative's" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.52», "b/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.52», "b/1/i", some 6⟩, rules := [{ kind := .right, who := "patient", what := "exercise rights as hospice patient", quote := "exercise his or her rights as" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.52», "b/1/ii", some 7⟩, rules := [{ kind := .right, who := "patient", what := "have property and person treated with respect", quote := "have his or her property and" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.52», "b/1/iii", some 8⟩, rules := [{ kind := .right, who := "patient", what := "voice grievances regarding treatment, care, or property disrespect", quote := "voice grievances regarding treatment or care" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.52», "b/1/iv", some 9⟩, rules := [{ kind := .right, who := "patient", what := "be free from discrimination or reprisal for exercising rights", quote := "not be subjected to discrimination or" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.52», "b/2", some 10⟩, rules := [{ kind := .effect, who := "appointed representative", what := "exercises patient rights if patient adjudged incompetent by court", quote := "rights of the patient are exercised" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.52», "b/3", some 11⟩, rules := [{ kind := .effect, who := "designated legal representative", what := "exercises patient rights to extent allowed by state law", cond := ["patient not adjudged incompetent"], quote := "any legal representative designated by the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.52», "b/4", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.52», "b/4/i", some 13⟩, rules := [{ kind := .duty, who := "hospice employees and contracted staff", what := "report alleged abuse, neglect, mistreatment, or misappropriation immediately", quote := "reported immediately by hospice employees and" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.52», "b/4/ii", some 14⟩, rules := [{ kind := .duty, who := "hospice", what := "immediately investigate alleged violations and prevent further potential violations", quote := "Immediately investigate all alleged violations involving" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.52», "b/4/iii", some 15⟩, rules := [{ kind := .duty, who := "hospice", what := "take appropriate corrective action under state law if violation verified", quote := "Take appropriate corrective action in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.52», "b/4/iv", some 16⟩, rules := [{ kind := .duty, who := "hospice", what := "report verified violations to State and local authorities within 5 working days", quote := "Ensure that verified violations are reported" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.52», "c", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.52», "c/1", some 18⟩, rules := [{ kind := .right, who := "patient", what := "receive effective pain management and symptom control for related conditions", quote := "Receive effective pain management and symptom" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.52», "c/2", some 19⟩, rules := [{ kind := .right, who := "patient", what := "be involved in developing hospice plan of care", quote := "Be involved in developing his or" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.52», "c/3", some 20⟩, rules := [{ kind := .right, who := "patient", what := "refuse care or treatment", quote := "Refuse care or treatment" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.52», "c/4", some 21⟩, rules := [{ kind := .right, who := "patient", what := "choose attending physician", quote := "Choose his or her attending physician" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.52», "c/5", some 22⟩, rules := [{ kind := .right, who := "patient", what := "have a confidential clinical record", quote := "Have a confidential clinical record" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.52», "c/6", some 23⟩, rules := [{ kind := .right, who := "patient", what := "be free from mistreatment, neglect, abuse, and property misappropriation", quote := "Be free from mistreatment, neglect, or" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.52», "c/7", some 24⟩, rules := [{ kind := .right, who := "patient", what := "receive information about services covered under hospice benefit", quote := "Receive information about the services covered" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.52», "c/8", some 25⟩, rules := [{ kind := .right, who := "patient", what := "receive information about scope of services and specific limitations", quote := "Receive information about the scope of" }] }],
+    worded := [none, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
 
-noncomputable def c_s410_24 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s410.24»,
+noncomputable def c_s418_54 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s418.54»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s410.24», "", none⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "pays for dental doctor services within license covered for MD/DO", quote := "Medicare Part B pays for services" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T42.«s418.54», "", none⟩, rules := [{ kind := .duty, who := "hospice", what := "conduct and document written comprehensive assessment", quote := "conduct and document in writing" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.54», "a", some 0⟩, rules := [{ kind := .duty, who := "hospice registered nurse", what := "complete initial assessment", exc := ["physician, patient, representative requests faster"], when := "within 48 hours after election", refs := [⟨UsLaw.Cfr.T42.«s418.24», "", none⟩], quote := "complete an initial assessment within 48 hours" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.54», "b", some 1⟩, rules := [{ kind := .duty, who := "hospice interdisciplinary group", what := "complete comprehensive assessment in consultation with attending physician", when := "no later than 5 calendar days", refs := [⟨UsLaw.Cfr.T42.«s418.24», "", none⟩], quote := "complete the comprehensive assessment no later" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.54», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.54», "c/1", some 3⟩, rules := [{ kind := .duty, who := "hospice", what := "consider nature and condition causing admission in assessment", quote := "The comprehensive assessment must take into consideration" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.54», "c/2", some 4⟩, rules := [{ kind := .duty, who := "hospice", what := "consider complications and risk factors in assessment", quote := "Complications and risk factors that affect care" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.54», "c/3", some 5⟩, rules := [{ kind := .duty, who := "hospice", what := "consider functional status in assessment", quote := "Functional status, including the patient's ability" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.54», "c/4", some 6⟩, rules := [{ kind := .duty, who := "hospice", what := "consider imminence of death in assessment", quote := "Imminence of death." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.54», "c/5", some 7⟩, rules := [{ kind := .duty, who := "hospice", what := "consider severity of symptoms in assessment", quote := "Severity of symptoms." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.54», "c/6", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.54», "c/6/i", some 9⟩, rules := [{ kind := .duty, who := "hospice", what := "review effectiveness of drug therapy in drug profile", quote := "Effectiveness of drug therapy." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.54», "c/6/ii", some 10⟩, rules := [{ kind := .duty, who := "hospice", what := "review drug side effects in drug profile", quote := "Drug side effects." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.54», "c/6/iii", some 11⟩, rules := [{ kind := .duty, who := "hospice", what := "review drug interactions in drug profile", quote := "Actual or potential drug interactions." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.54», "c/6/iv", some 12⟩, rules := [{ kind := .duty, who := "hospice", what := "review duplicate drug therapy in drug profile", quote := "Duplicate drug therapy." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.54», "c/6/v", some 13⟩, rules := [{ kind := .duty, who := "hospice", what := "review drug therapy associated with laboratory monitoring", quote := "Drug therapy currently associated with laboratory" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.54», "c/7", some 14⟩, rules := [{ kind := .duty, who := "hospice", what := "conduct initial bereavement assessment and incorporate into plan", quote := "An initial bereavement assessment of the needs" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.54», "c/8", some 15⟩, rules := [{ kind := .duty, who := "hospice", what := "consider need for referrals and further evaluation", quote := "The need for referrals and further evaluation" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.54», "d", some 16⟩, rules := [{ kind := .duty, who := "hospice interdisciplinary group", what := "update comprehensive assessment at least every 15 days", when := "no less frequently than every 15 days", quote := "update of the comprehensive assessment must be accomplished" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.54», "e/1", some 18⟩, rules := [{ kind := .duty, who := "hospice", what := "include data elements allowing measurement of outcomes", quote := "comprehensive assessment must include data elements" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.54», "e/2", some 19⟩, rules := [{ kind := .duty, who := "hospice", what := "document data elements systematically and use in planning and QAPI", quote := "data elements must be an integral part" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 18, some 19] }
 
-noncomputable def c_s410_25 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s410.25»,
+noncomputable def c_s418_56 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s418.56»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s410.25», "", none⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "pays for podiatrist services within license covered for MD/DO", quote := "Medicare Part B pays for the" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T42.«s418.56», "", none⟩, rules := [{ kind := .duty, who := "hospice", what := "designate interdisciplinary group to prepare written plan of care", refs := [⟨UsLaw.Cfr.T42.«s418.56», "a", some 0⟩], quote := "designate an interdisciplinary group or groups" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.56», "a/1", some 1⟩, rules := [{ kind := .duty, who := "hospice", what := "designate interdisciplinary group and RN coordinator", quote := "designate an interdisciplinary group or groups composed" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.56», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "hospice", what := "include qualified doctor of medicine or osteopathy in group", quote := "A doctor of medicine or osteopathy" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.56», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "hospice", what := "include registered nurse in interdisciplinary group", quote := "A registered nurse." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.56», "a/1/iii", some 4⟩, rules := [{ kind := .duty, who := "hospice", what := "include social worker, marriage/family therapist, or counselor", quote := "A social worker, marriage and family therapist" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.56», "a/1/iv", some 5⟩, rules := [{ kind := .duty, who := "hospice", what := "include pastoral or other counselor in interdisciplinary group", quote := "A pastoral or other counselor." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.56», "a/2", some 6⟩, rules := [{ kind := .duty, who := "hospice", what := "identify designated interdisciplinary group to establish policies", cond := ["hospice has more than one interdisciplinary group"], quote := "identify a specifically designated interdisciplinary group" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.56», "b", some 7⟩, rules := [{ kind := .duty, who := "hospice", what := "ensure care follows written plan and provide training", quote := "All hospice care and services furnished" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.56», "c", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.56», "c/1", some 9⟩, rules := [{ kind := .duty, who := "hospice", what := "include interventions to manage pain and symptoms in plan", quote := "Interventions to manage pain and symptoms." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.56», "c/2", some 10⟩, rules := [{ kind := .duty, who := "hospice", what := "include detailed statement of scope and frequency of services", quote := "A detailed statement of the scope" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.56», "c/3", some 11⟩, rules := [{ kind := .duty, who := "hospice", what := "include anticipated measurable outcomes in plan of care", quote := "Measurable outcomes anticipated from implementing" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.56», "c/4", some 12⟩, rules := [{ kind := .duty, who := "hospice", what := "include necessary drugs and treatment in plan of care", quote := "Drugs and treatment necessary to meet" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.56», "c/5", some 13⟩, rules := [{ kind := .duty, who := "hospice", what := "include necessary medical supplies and appliances in plan", quote := "Medical supplies and appliances necessary to meet" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.56», "c/6", some 14⟩, rules := [{ kind := .duty, who := "interdisciplinary group", what := "document patient or representative understanding, involvement, and agreement", quote := "documentation of the patient's or representative's level" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.56», "d", some 15⟩, rules := [{ kind := .duty, who := "hospice interdisciplinary group", what := "review and revise plan at least every 15 days", when := "no less frequently than every 15 calendar days", quote := "review, revise and document the individualized plan" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.56», "e", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.56», "e/1", some 17⟩, rules := [{ kind := .duty, who := "hospice", what := "maintain communication system ensuring IDG responsibility", quote := "Ensure that the interdisciplinary group maintains responsibility" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.56», "e/2", some 18⟩, rules := [{ kind := .duty, who := "hospice", what := "maintain communication system ensuring care follows plan", quote := "Ensure that the care and services are provided" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.56», "e/3", some 19⟩, rules := [{ kind := .duty, who := "hospice", what := "maintain communication system ensuring care based on assessments", quote := "Ensure that the care and services provided" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.56», "e/4", some 20⟩, rules := [{ kind := .duty, who := "hospice", what := "ensure ongoing sharing of information between disciplines", quote := "Provide for and ensure the ongoing sharing" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.56», "e/5", some 21⟩, rules := [{ kind := .duty, who := "hospice", what := "provide ongoing sharing of information with non-hospice providers", quote := "Provide for an ongoing sharing of information" }] }],
+    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
 
-noncomputable def c_s410_26 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s410.26»,
+noncomputable def c_s418_58 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s418.58»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s410.26», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.26», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.26», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Auxiliary personnel", what := "individual acting under supervision who meets state requirements and enrollment conditions", refs := [⟨UsLaw.Cfr.T42.«s410.26», "a/1", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.26», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Direct supervision", what := "level of supervision defined in § 410.32(b)(3)(ii) including virtual presence for non-global surgery", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.26», "a/3", some 3⟩, rules := [{ kind := .definition, who := "General supervision", what := "service furnished under overall direction and control without required presence", refs := [⟨UsLaw.Cfr.T42.«s410.26», "a/3", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.26», "a/4", some 4⟩, rules := [{ kind := .definition, who := "Independent contractor", what := "individual or entity performing work receiving an IRS-1099 form", refs := [⟨UsLaw.Cfr.T42.«s410.26», "a/4", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.26», "a/5", some 5⟩, rules := [{ kind := .definition, who := "Leased employment", what := "employment relationship recognized by state law established by two employers by contract", refs := [⟨UsLaw.Cfr.T42.«s410.26», "a/5", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.26», "a/6", some 6⟩, rules := [{ kind := .definition, who := "Noninstitutional setting", what := "all settings other than a hospital or skilled nursing facility", refs := [⟨UsLaw.Cfr.T42.«s410.26», "a/6", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.26», "a/7", some 7⟩, rules := [{ kind := .definition, who := "Practitioner", what := "non-physician practitioner authorized to receive payment for incident to services", refs := [⟨UsLaw.Cfr.T42.«s410.26», "a/7", some 7⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.26», "a/8", some 8⟩, rules := [{ kind := .definition, who := "Services and supplies", what := "services or supplies in section 1861(s)(2)(A) not separately listed in Act", refs := [⟨UsLaw.Cfr.T42.«s410.26», "a/8", some 8⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.26», "b", some 9⟩, rules := [{ kind := .duty, who := "Medicare Part B", what := "pay for services and supplies incident to physician or practitioner service", refs := [⟨UsLaw.Cfr.T42.«s410.26», "b", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.26», "b/1", some 10⟩, rules := [{ kind := .duty, who := "services and supplies", what := "be furnished in a noninstitutional setting to noninstitutional patients", refs := [⟨UsLaw.Cfr.T42.«s410.26», "b/1", some 10⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.26», "b/2", some 11⟩, rules := [{ kind := .duty, who := "services and supplies", what := "be an integral though incidental part of physician or practitioner service", refs := [⟨UsLaw.Cfr.T42.«s410.26», "b/2", some 11⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.26», "b/3", some 12⟩, rules := [{ kind := .duty, who := "services and supplies", what := "be commonly furnished without charge or included in practitioner bill", refs := [⟨UsLaw.Cfr.T42.«s410.26», "b/3", some 12⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.26», "b/4", some 13⟩, rules := [{ kind := .duty, who := "services and supplies", what := "be of a type commonly furnished in physician or practitioner office", refs := [⟨UsLaw.Cfr.T42.«s410.26», "b/4", some 13⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.26», "b/5", some 14⟩, rules := [{ kind := .duty, who := "services and supplies", what := "be furnished under direct supervision unless care management or behavioral health", refs := [⟨UsLaw.Cfr.T42.«s410.26», "b/5", some 14⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.26», "b/6", some 15⟩, rules := [{ kind := .duty, who := "services and supplies", what := "be furnished by physician, practitioner with incident benefit, or auxiliary personnel", refs := [⟨UsLaw.Cfr.T42.«s410.26», "b/6", some 15⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.26», "b/7", some 16⟩, rules := [{ kind := .duty, who := "services and supplies", what := "be furnished in accordance with applicable State law", refs := [⟨UsLaw.Cfr.T42.«s410.26», "b/7", some 16⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.26», "b/8", some 17⟩, rules := [{ kind := .permission, who := "physician or other practitioner", what := "be an employee or an independent contractor", refs := [⟨UsLaw.Cfr.T42.«s410.26», "b/8", some 17⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.26», "b/9", some 18⟩, rules := [{ kind := .duty, who := "Medicare Part B", what := "pay claims for DME refill drugs solely to physician under Part B", refs := [⟨UsLaw.Cfr.T42.«s410.26», "b/9", some 18⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.26», "c/1", some 20⟩, rules := [{ kind := .effect, who := "drugs and biologicals", what := "subject to limitations specified in § 410.29", refs := [⟨UsLaw.Cfr.T42.«s410.29», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.26», "c/2", some 21⟩, rules := [{ kind := .effect, who := "therapy services", what := "subject to provisions in §§ 410.59(a)(3)(iii), 410.60(a)(3)(iii), and 410.62(a)(3)(iii)", refs := [⟨UsLaw.Cfr.T42.«s410.59», "a/3/iii", some 6⟩, ⟨UsLaw.Cfr.T42.«s410.60», "a/3/iii", some 6⟩, ⟨UsLaw.Cfr.T42.«s410.62», "a/3/iii", some 6⟩], quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 20, some 21] }
+      { loc := ⟨UsLaw.Cfr.T42.«s418.58», "", none⟩, rules := [{ kind := .duty, who := "hospice", what := "develop, implement, maintain data-driven QAPI program", quote := "develop, implement, and maintain an effective" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.58», "a/1", some 1⟩, rules := [{ kind := .duty, who := "hospice", what := "maintain program capable of showing measurable improvement", quote := "program must at least be capable" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.58», "a/2", some 2⟩, rules := [{ kind := .duty, who := "hospice", what := "measure, analyze, and track quality indicators", quote := "measure, analyze, and track quality indicators" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.58», "b/1", some 4⟩, rules := [{ kind := .duty, who := "hospice", what := "use quality indicator data in program design", quote := "program must use quality indicator data" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.58», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.58», "b/2/i", some 6⟩, rules := [{ kind := .duty, who := "hospice", what := "use collected data to monitor services and care", quote := "Monitor the effectiveness and safety of services" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.58», "b/2/ii", some 7⟩, rules := [{ kind := .duty, who := "hospice", what := "use collected data to identify improvement opportunities", quote := "Identify opportunities and priorities for improvement." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.58», "b/3", some 8⟩, rules := [{ kind := .duty, who := "hospice's governing body", what := "approve frequency and detail of data collection", quote := "frequency and detail of the data collection" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.58», "c/1", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.58», "c/1/i", some 11⟩, rules := [{ kind := .duty, who := "hospice", what := "focus performance improvement on high risk or problem-prone areas", quote := "Focus on high risk, high volume" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.58», "c/1/ii", some 12⟩, rules := [{ kind := .duty, who := "hospice", what := "consider incidence, prevalence, and severity of problems", quote := "Consider incidence, prevalence, and severity" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.58», "c/1/iii", some 13⟩, rules := [{ kind := .duty, who := "hospice", what := "ensure activities affect palliative outcomes, safety, and care", quote := "Affect palliative outcomes, patient safety" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.58», "c/2", some 14⟩, rules := [{ kind := .duty, who := "hospice", what := "track adverse patient events and implement preventive actions", quote := "Performance improvement activities must track adverse" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.58», "c/3", some 15⟩, rules := [{ kind := .duty, who := "hospice", what := "take performance improvement actions and measure success", quote := "take actions aimed at performance improvement" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.58», "d", some 16⟩, rules := [{ kind := .duty, who := "hospice", what := "develop, implement, and evaluate performance improvement projects", when := "beginning February 2, 2009", quote := "develop, implement, and evaluate performance improvement" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.58», "d/1", some 17⟩, rules := [{ kind := .duty, who := "hospice", what := "ensure project number and scope reflect operations", quote := "number and scope of distinct performance improvement" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.58», "d/2", some 18⟩, rules := [{ kind := .duty, who := "hospice", what := "document performance improvement projects and measurable progress", quote := "document what performance improvement projects are being" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.58», "e", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.58», "e/1", some 20⟩, rules := [{ kind := .duty, who := "hospice's governing body", what := "ensure ongoing QAPI program is defined, implemented, evaluated", quote := "ongoing program for quality improvement and patient" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.58», "e/2", some 21⟩, rules := [{ kind := .duty, who := "hospice's governing body", what := "ensure QAPI addresses priorities and evaluations occur", quote := "hospice-wide quality assessment and performance improvement" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.58», "e/3", some 22⟩, rules := [{ kind := .duty, who := "hospice's governing body", what := "designate individuals responsible for operating QAPI program", quote := "one or more individual(s) who are responsible" }] }],
+    worded := [none, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
 
-noncomputable def c_s410_27 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s410.27»,
+noncomputable def c_s418_60 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s418.60»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s410.27», "a", some 0⟩, rules := [{ kind := .duty, who := "Medicare Part B", what := "pay for incident therapeutic hospital or CAH services meeting conditions", refs := [⟨UsLaw.Cfr.T42.«s410.27», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.27», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.27», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "therapeutic hospital or CAH services", what := "be furnished by or under arrangements of participating hospital or CAH", exc := ["resident of SNF"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.27», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "therapeutic hospital or CAH services", what := "be furnished as integral although incidental part of professional services", refs := [⟨UsLaw.Cfr.T42.«s410.27», "a/1/ii", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.27», "a/1/iii", some 4⟩, rules := [{ kind := .duty, who := "therapeutic hospital or CAH services", what := "be furnished in hospital, CAH, or department unless mental health home", refs := [⟨UsLaw.Cfr.T42.«s413.65», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.27», "a/1/iv", some 5⟩, rules := [{ kind := .duty, who := "therapeutic hospital or CAH services", what := "be furnished under general supervision or specified CMS supervision level", refs := [⟨UsLaw.Cfr.T42.«s410.27», "g", some 20⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.27», "a/1/iv/A", some 6⟩, rules := [{ kind := .definition, who := "General supervision", what := "procedure furnished under overall direction and control without requiring presence", refs := [⟨UsLaw.Cfr.T42.«s413.65», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.27», "a/1/iv/B", some 7⟩, rules := [{ kind := .power, who := "CMS", what := "assign direct supervision or personal supervision to certain services", refs := [⟨UsLaw.Cfr.T42.«s410.27», "a/1/iv/B", some 7⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.27», "a/1/iv/B/1", some 8⟩, rules := [{ kind := .definition, who := "Direct supervision", what := "immediately available to furnish assistance and direction throughout procedure", refs := [⟨UsLaw.Cfr.T42.«s410.47», "", none⟩, ⟨UsLaw.Cfr.T42.«s410.49», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.27», "a/1/iv/B/2", some 9⟩, rules := [{ kind := .definition, who := "Personal supervision", what := "physician or nonphysician practitioner in attendance in the room", refs := [⟨UsLaw.Cfr.T42.«s410.27», "a/1/iv/B/2", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.27», "a/1/iv/C", some 10⟩, rules := [{ kind := .permission, who := "Nonphysician practitioners", what := "provide required supervision of services they may personally furnish", refs := [⟨UsLaw.Cfr.T42.«s410.71», "", none⟩, ⟨UsLaw.Cfr.T42.«s410.73», "", none⟩, ⟨UsLaw.Cfr.T42.«s410.74», "", none⟩, ⟨UsLaw.Cfr.T42.«s410.75», "", none⟩, ⟨UsLaw.Cfr.T42.«s410.76», "", none⟩, ⟨UsLaw.Cfr.T42.«s410.77», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.27», "a/1/v", some 11⟩, rules := [{ kind := .duty, who := "therapeutic hospital or CAH services", what := "be furnished in accordance with applicable State law", refs := [⟨UsLaw.Cfr.T42.«s410.27», "a/1/v", some 11⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.27», "a/2", some 12⟩, rules := [{ kind := .duty, who := "partial hospitalization and intensive outpatient services", what := "meet conditions of paragraph (e) of this section", refs := [⟨UsLaw.Cfr.T42.«s410.27», "e", some 16⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.27», "b", some 13⟩, rules := [{ kind := .effect, who := "drugs and biologicals", what := "subject to limitations specified in § 410.129", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.27», "c", some 14⟩, rules := [{ kind := .effect, who := "emergency services by nonparticipating hospitals", what := "specified in subpart G of Part 424", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.27», "d", some 15⟩, rules := [{ kind := .effect, who := "emergency services in foreign country", what := "specified in subpart H of Part 424", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.27», "e", some 16⟩, rules := [{ kind := .duty, who := "Medicare Part B", what := "pay for partial hospitalization and intensive outpatient services meeting conditions", refs := [⟨UsLaw.Cfr.T42.«s410.27», "e", some 16⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.27», "e/1", some 17⟩, rules := [{ kind := .duty, who := "partial hospitalization and intensive outpatient services", what := "be prescribed, certified, and recertified by physician under Part 424", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.27», "e/2", some 18⟩, rules := [{ kind := .duty, who := "partial hospitalization and intensive outpatient services", what := "be furnished under plan of treatment required under Part 424", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.27», "f", some 19⟩, rules := [{ kind := .effect, who := "services by entity other than hospital", what := "subject to limitations specified in § 410.42(a)", refs := [⟨UsLaw.Cfr.T42.«s410.42», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.27», "g", some 20⟩, rules := [{ kind := .definition, who := "nonphysician practitioner", what := "specified nonphysician clinical healthcare professionals", refs := [⟨UsLaw.Cfr.T42.«s410.27», "g", some 20⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
-
-noncomputable def c_s410_28 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s410.28»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s410.28», "a", some 0⟩, rules := [{ kind := .duty, who := "Medicare Part B", what := "pay for hospital or CAH outpatient diagnostic services meeting conditions", refs := [⟨UsLaw.Cfr.T42.«s410.28», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.28», "a/1", some 1⟩, rules := [{ kind := .duty, who := "diagnostic services", what := "be furnished by or under arrangements of participating hospital or CAH", exc := ["resident of SNF"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.28», "a/2", some 2⟩, rules := [{ kind := .duty, who := "diagnostic services", what := "be ordinarily furnished to outpatients for diagnostic study", refs := [⟨UsLaw.Cfr.T42.«s410.28», "a/2", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.28», "a/3", some 3⟩, rules := [{ kind := .duty, who := "diagnostic services", what := "be covered as inpatient hospital services if furnished to inpatient", refs := [⟨UsLaw.Cfr.T42.«s410.28», "a/3", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.28», "b", some 4⟩, rules := [{ kind := .effect, who := "drugs and biologicals", what := "subject to limitations specified in § 410.29(b) and (c)", refs := [⟨UsLaw.Cfr.T42.«s410.29», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s410.29», "c", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.28», "c", some 5⟩, rules := [{ kind := .effect, who := "nonhospital diagnostic services", what := "subject to limitations specified in § 410.42(a)", refs := [⟨UsLaw.Cfr.T42.«s410.42», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.28», "d", some 6⟩, rules := [{ kind := .effect, who := "emergency services by nonparticipating hospitals", what := "set forth in subpart G of part 424", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.28», "e", some 7⟩, rules := [{ kind := .duty, who := "Medicare Part B", what := "make payment under section 1833(t) only under specified supervision levels", refs := [⟨UsLaw.Cfr.T42.«s410.28», "e/1", some 8⟩, ⟨UsLaw.Cfr.T42.«s410.28», "e/2", some 9⟩, ⟨UsLaw.Cfr.T42.«s410.28», "e/3", some 13⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.28», "e/1", some 8⟩, rules := [{ kind := .definition, who := "General supervision", what := "furnished under overall direction and control without requiring presence", refs := [⟨UsLaw.Cfr.T42.«s410.28», "e/1", some 8⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.28», "e/2/i", some 10⟩, rules := [{ kind := .definition, who := "Direct supervision", what := "hospital or department supervision requiring immediate availability to furnish assistance", refs := [⟨UsLaw.Cfr.T42.«s413.65», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.28», "e/2/ii", some 11⟩, rules := [{ kind := .definition, who := "Direct supervision", what := "nonhospital location supervision requiring presence in office suite and immediate availability", refs := [⟨UsLaw.Cfr.T42.«s410.28», "e/2/ii", some 11⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.28», "e/2/iii", some 12⟩, rules := [{ kind := .effect, who := "presence of physician or nonphysician practitioner", what := "includes virtual presence via audio/video for non-global surgery", refs := [⟨UsLaw.Cfr.T42.«s410.28», "e/2/i", some 10⟩, ⟨UsLaw.Cfr.T42.«s410.28», "e/2/ii", some 11⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.28», "e/3", some 13⟩, rules := [{ kind := .definition, who := "Personal supervision", what := "physician or practitioner in attendance in room during procedure", refs := [⟨UsLaw.Cfr.T42.«s410.28», "e/3", some 13⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.28», "f", some 14⟩, rules := [{ kind := .effect, who := "clinical diagnostic laboratory tests", what := "subject to rules in §§ 410.32(a) and (d)(2) through (d)(4)", refs := [⟨UsLaw.Cfr.T42.«s410.32», "a", some 0⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s410_29 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s410.29»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s410.29», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.29», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Medicare part B", what := "pay for usually self-administered drugs or biologicals", exc := ["outpatient diagnostic services", "blood clotting factors", "EPO"], refs := [⟨UsLaw.Cfr.T42.«s410.28», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s410.63», "b", some 16⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.29», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.29», "b/1", some 2⟩, rules := [{ kind := .duty, who := "drug product", what := "have been approved by FDA before October 10, 1962", refs := [⟨UsLaw.Cfr.T42.«s410.29», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.29», "b/2", some 3⟩, rules := [{ kind := .duty, who := "drug product", what := "be available only through prescription", refs := [⟨UsLaw.Cfr.T42.«s410.29», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.29», "b/3", some 4⟩, rules := [{ kind := .duty, who := "drug product", what := "be subject to notice of opportunity for hearing under section 505(e)", refs := [⟨UsLaw.Cfr.T42.«s410.29», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.29», "b/4", some 5⟩, rules := [{ kind := .prohibition, who := "drug product", what := "be subject to FDA determination of compelling justification of medical need", refs := [⟨UsLaw.Cfr.T42.«s410.29», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s310.6», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.29», "c", some 6⟩, rules := [{ kind := .prohibition, who := "Medicare part B", what := "pay for identical, related, or similar drug products", refs := [⟨UsLaw.Cfr.T42.«s410.29», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s310.6», "", none⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T42.«s418.60», "", none⟩, rules := [{ kind := .duty, who := "hospice", what := "maintain and document effective infection control program", quote := "maintain and document an effective infection control" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.60», "a", some 0⟩, rules := [{ kind := .duty, who := "hospice", what := "follow accepted standards of practice to prevent infection", quote := "follow accepted standards of practice to prevent" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.60», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.60», "b/1", some 2⟩, rules := [{ kind := .duty, who := "hospice", what := "integrate infection control into QAPI program", quote := "Is an integral part of the hospice's" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.60», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.60», "b/2/i", some 4⟩, rules := [{ kind := .duty, who := "hospice", what := "include method of identifying infection problems in program", quote := "method of identifying infectious and communicable" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.60», "b/2/ii", some 5⟩, rules := [{ kind := .duty, who := "hospice", what := "include plan for implementing disease prevention actions", quote := "plan for implementing the appropriate actions" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.60», "c", some 6⟩, rules := [{ kind := .duty, who := "hospice", what := "provide infection control education", quote := "provide infection control education to employees" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s410_3 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s410.3»,
+noncomputable def c_s418_62 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s418.62»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s410.3», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.3», "a/1", some 1⟩, rules := [{ kind := .effect, who := "SMI program", what := "helps pay for specified medical and other health services", quote := "The SMI program helps pay" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.3», "a/2", some 2⟩, rules := [{ kind := .effect, who := "SMI program", what := "helps pay for services furnished by ASCs, HHAs, CORFs, CMHCs", quote := "Services furnished by ambulatory surgical centers" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.3», "a/3", some 3⟩, rules := [{ kind := .effect, who := "SMI program", what := "helps pay for other medical services, equipment, supplies", exc := ["covered under Medicare Part A"], quote := "Other medicial services, equipment, and supplies" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.3», "b/1", some 5⟩, rules := [{ kind := .effect, who := "beneficiary", what := "responsible for annual deductible, blood deductible, and specified coinsurance", quote := "beneficiary is responsible for an annual" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.3», "b/2", some 6⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "subject to payment rules set forth in subpart I", quote := "Specific rules on payment are set" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 5, some 6] }
+      { loc := ⟨UsLaw.Cfr.T42.«s418.62», "a", some 0⟩, rules := [{ kind := .duty, who := "hospice", what := "authorize, deliver, and supervise licensed services by qualified professionals", refs := [⟨UsLaw.Cfr.T42.«s418.114», "", none⟩], quote := "authorized, delivered, and supervised only by" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.62», "b", some 1⟩, rules := [{ kind := .duty, who := "licensed professionals", what := "actively participate in coordination of patient hospice care", quote := "Licensed professionals must actively participate in" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.62», "c", some 2⟩, rules := [{ kind := .duty, who := "licensed professionals", what := "participate in QAPI program and in-service training", quote := "participate in the hospice's quality assessment" }] }],
+    worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s410_30 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s410.30»,
+noncomputable def c_s418_64 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s418.64»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s410.30», "a", some 0⟩, rules := [{ kind := .permission, who := "Medicare Part B", what := "pay for prescription drugs used in immunosuppressive therapy meeting conditions", refs := [⟨UsLaw.Cfr.T42.«s410.30», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s410.30», "a/2", some 4⟩, ⟨UsLaw.Cfr.T42.«s410.30», "a/3", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.30», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.30», "a/1/i", some 2⟩, rules := [{ kind := .effect, who := "prescription drug", what := "approved by FDA with labeling indicating preventing or treating rejection", refs := [⟨UsLaw.Cfr.T42.«s410.30», "a/1", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.30», "a/1/ii", some 3⟩, rules := [{ kind := .effect, who := "prescription drug", what := "approved by FDA with labeling for conjunction use preventing rejection", refs := [⟨UsLaw.Cfr.T42.«s410.30», "a/1", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.30», "a/2", some 4⟩, rules := [{ kind := .effect, who := "prescription drug", what := "approved by FDA and determined by MAC to be reasonable/necessary", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.30», "a/3", some 5⟩, rules := [{ kind := .effect, who := "prescription drug", what := "compounded oral or enteral formulation derived solely from covered drugs", refs := [⟨UsLaw.Cfr.T42.«s410.30», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s410.30», "a/2", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.30», "b", some 6⟩, rules := [{ kind := .duty, who := "Medicare Part B", what := "cover immunosuppressive drugs only for eligible transplant recipients", when := "furnished on or after December 21, 2000", refs := [⟨UsLaw.Cfr.T42.«s407.55», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.30», "c", some 7⟩, rules := [{ kind := .effect, who := "prescription drug", what := "covered irrespective of whether self-administered", refs := [⟨UsLaw.Cfr.T42.«s410.30», "c", some 7⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+      { loc := ⟨UsLaw.Cfr.T42.«s418.64», "", none⟩, rules := [{ kind := .duty, who := "hospice", what := "routinely provide core services directly by hospice employees", quote := "routinely provide substantially all core services directly" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.64», "a", some 0⟩, rules := [{ kind := .duty, who := "hospice medical director, physician employees, contracted physicians", what := "palliate and manage terminal illness with attending physician", quote := "responsible for the palliation and management" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.64», "a/1", some 1⟩, rules := [{ kind := .duty, who := "physician employees and contracted physicians", what := "function under supervision of hospice medical director", quote := "function under the supervision of the hospice" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.64», "a/2", some 2⟩, rules := [{ kind := .duty, who := "physician employees and contracted physicians", what := "provide services directly or coordinate with attending physician", quote := "All physician employees and those under contract" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.64», "a/3", some 3⟩, rules := [{ kind := .duty, who := "hospice medical director, contracted physician, physician employee", what := "meet medical needs of patient", cond := ["attending physician is unavailable"], quote := "responsible for meeting the medical needs" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.64», "b/1", some 5⟩, rules := [{ kind := .duty, who := "hospice", what := "provide nursing care by or under RN supervision", quote := "provide nursing care and services by or" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.64», "b/2", some 6⟩, rules := [{ kind := .permission, who := "registered nurses", what := "provide services to hospice beneficiaries", cond := ["State law permits RNs to treat and order"], quote := "registered nurses may provide services to beneficiaries" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.64», "b/3", some 7⟩, rules := [{ kind := .permission, who := "hospice", what := "provide highly specialized nursing services under contract", cond := ["provision by direct employees impracticable and prohibitively expensive"], quote := "Highly specialized nursing services that are provided" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.64», "c", some 8⟩, rules := [{ kind := .duty, who := "qualified social worker", what := "provide medical social services under physician direction", quote := "Medical social services must be provided by" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.64», "d", some 9⟩, rules := [{ kind := .duty, who := "hospice", what := "make counseling services available to patient and family", quote := "Counseling services must be available to the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.64», "d/1", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.64», "d/1/i", some 11⟩, rules := [{ kind := .duty, who := "hospice", what := "maintain organized bereavement services under qualified professional", quote := "Have an organized program for the provision" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.64», "d/1/ii", some 12⟩, rules := [{ kind := .duty, who := "hospice", what := "make bereavement services available up to 1 year", when := "up to 1 year following death", quote := "Make bereavement services available to the family" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.64», "d/1/iii", some 13⟩, rules := [{ kind := .duty, who := "hospice", what := "ensure bereavement services reflect needs of bereaved", quote := "Ensure that bereavement services reflect the needs" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.64», "d/1/iv", some 14⟩, rules := [{ kind := .duty, who := "hospice", what := "develop bereavement plan of care", refs := [⟨UsLaw.Cfr.T42.«s418.204», "c", some 4⟩], quote := "Develop a bereavement plan of care that" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.64», "d/2", some 15⟩, rules := [{ kind := .duty, who := "qualified individual", what := "perform dietary counseling when identified in plan", quote := "Dietary counseling, when identified in the plan" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.64», "d/3", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.64», "d/3/i", some 17⟩, rules := [{ kind := .duty, who := "hospice", what := "provide assessment of spiritual needs", quote := "Provide an assessment of the patient's" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.64», "d/3/ii", some 18⟩, rules := [{ kind := .duty, who := "hospice", what := "provide spiritual counseling", quote := "Provide spiritual counseling to meet these needs" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.64», "d/3/iii", some 19⟩, rules := [{ kind := .duty, who := "hospice", what := "make reasonable efforts to facilitate clergy visits", quote := "Make all reasonable efforts to facilitate visits" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.64», "d/3/iv", some 20⟩, rules := [{ kind := .duty, who := "hospice", what := "advise patient and family of spiritual counseling service", quote := "Advise the patient and family of this" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
 
-noncomputable def c_s410_31 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s410.31»,
+noncomputable def c_s418_66 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s418.66»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s410.31», "a", some 0⟩, rules := [{ kind := .definition, who := "Bone mass measurement", what := "radiologic, radioisotopic, or other procedure meeting specified statutory conditions", refs := [⟨UsLaw.Cfr.T42.«s410.31», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s410.31», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s410.31», "a/3", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.31», "a/1", some 1⟩, rules := [{ kind := .duty, who := "bone mass measurement", what := "be performed to identify mass, detect loss, or determine quality", refs := [⟨UsLaw.Cfr.T42.«s410.31», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.31», "a/2", some 2⟩, rules := [{ kind := .duty, who := "bone mass measurement", what := "be performed with qualified FDA-cleared densitometer or sonometer", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.31», "a/3", some 3⟩, rules := [{ kind := .duty, who := "bone mass measurement", what := "include physician interpretation of procedure results", refs := [⟨UsLaw.Cfr.T42.«s410.31», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.31», "b/1", some 5⟩, rules := [{ kind := .duty, who := "Medicare", what := "cover medically necessary bone mass measurement meeting paragraph (b)(1) conditions", refs := [⟨UsLaw.Cfr.T42.«s410.31», "b/1/i", some 6⟩, ⟨UsLaw.Cfr.T42.«s410.31», "b/1/ii", some 7⟩, ⟨UsLaw.Cfr.T42.«s410.31», "b/1/iii", some 8⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.31», "b/1/i", some 6⟩, rules := [{ kind := .duty, who := "bone mass measurement", what := "be ordered by treating physician or qualified nonphysician practitioner", refs := [⟨UsLaw.Cfr.T42.«s410.32», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.31», "b/1/ii", some 7⟩, rules := [{ kind := .duty, who := "bone mass measurement", what := "be performed under appropriate level of physician supervision", refs := [⟨UsLaw.Cfr.T42.«s410.32», "b", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.31», "b/1/iii", some 8⟩, rules := [{ kind := .duty, who := "bone mass measurement", what := "be reasonable and necessary for beneficiary meeting paragraph (d) conditions", refs := [⟨UsLaw.Cfr.T42.«s410.31», "d", some 14⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.31», "b/2", some 9⟩, rules := [{ kind := .duty, who := "Medicare", what := "cover bone mass measurement using axial skeleton DEXA for paragraph (d)(5)", cond := ["conditions under paragraph (b)(1) are met"], refs := [⟨UsLaw.Cfr.T42.«s410.31», "d/5", some 19⟩, ⟨UsLaw.Cfr.T42.«s410.31», "b/1", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.31», "b/3", some 10⟩, rules := [{ kind := .duty, who := "Medicare", what := "cover confirmatory baseline DEXA measurement if initial was not DEXA", cond := ["conditions under paragraph (b)(1) are met"], refs := [⟨UsLaw.Cfr.T42.«s410.31», "d", some 14⟩, ⟨UsLaw.Cfr.T42.«s410.31», "b/1", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.31», "c", some 11⟩, rules := [{ kind := .permission, who := "Medicare", what := "cover bone mass measurement if at least 23 months elapsed", exc := ["medically necessary to cover more frequently"], amt := "23 months", refs := [⟨UsLaw.Cfr.T42.«s410.31», "c/i", some 12⟩, ⟨UsLaw.Cfr.T42.«s410.31», "c/ii", some 13⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.31», "c/i", some 12⟩, rules := [{ kind := .effect, who := "frequent bone mass measurement", what := "permitted for monitoring beneficiaries on long-term glucocorticoid therapy", when := "more than 3 months", refs := [⟨UsLaw.Cfr.T42.«s410.31», "c", some 11⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.31», "c/ii", some 13⟩, rules := [{ kind := .effect, who := "frequent bone mass measurement", what := "permitted for confirmatory baseline measurement satisfying paragraph (b)(3)", refs := [⟨UsLaw.Cfr.T42.«s410.31», "b/3", some 10⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.31», "d", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.31», "d/1", some 15⟩, rules := [{ kind := .effect, who := "estrogen-deficient woman at risk for osteoporosis", what := "eligible for Medicare coverage of bone mass measurement", refs := [⟨UsLaw.Cfr.T42.«s410.31», "d", some 14⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.31», "d/2", some 16⟩, rules := [{ kind := .effect, who := "individual with vertebral abnormalities on x-ray", what := "eligible for Medicare coverage of bone mass measurement", refs := [⟨UsLaw.Cfr.T42.«s410.31», "d", some 14⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.31», "d/3", some 17⟩, rules := [{ kind := .effect, who := "individual receiving qualifying glucocorticoid therapy", what := "eligible for Medicare coverage of bone mass measurement", when := "more than 3 months", amt := "5.0 mg prednisone per day", refs := [⟨UsLaw.Cfr.T42.«s410.31», "d", some 14⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.31», "d/4", some 18⟩, rules := [{ kind := .effect, who := "individual with primary hyperparathyroidism", what := "eligible for Medicare coverage of bone mass measurement", refs := [⟨UsLaw.Cfr.T42.«s410.31», "d", some 14⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.31», "d/5", some 19⟩, rules := [{ kind := .effect, who := "individual monitored for osteoporosis drug therapy", what := "eligible for Medicare coverage of bone mass measurement", refs := [⟨UsLaw.Cfr.T42.«s410.31», "d", some 14⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.31», "e", some 20⟩, rules := [{ kind := .effect, who := "noncompliant bone mass measurement", what := "excluded from Medicare coverage as not reasonable and necessary", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.31», "f", some 21⟩, rules := [{ kind := .power, who := "CMS", what := "determine through NCD process additional systems are reasonable and necessary", refs := [⟨UsLaw.Cfr.T42.«s410.31», "b/2", some 9⟩, ⟨UsLaw.Cfr.T42.«s410.31», "b/3", some 10⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
+      { loc := ⟨UsLaw.Cfr.T42.«s418.66», "a", some 0⟩, rules := [{ kind := .power, who := "CMS", what := "waive direct nursing services requirement", cond := ["hospice in non-urbanized area and made good-faith hiring effort"], refs := [⟨UsLaw.Cfr.T42.«s418.64», "b", some 4⟩], quote := "CMS may waive the requirement in § 418.64(b)" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.66», "a/1", some 1⟩, rules := [{ kind := .effect, who := "hospice", what := "central office location determines non-urbanized area eligibility", quote := "location of the hospice's central office is" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.66», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.66», "a/2/i", some 3⟩, rules := [{ kind := .effect, who := "applicant", what := "organization establishment before January 1, 1983 evidences operation", when := "on or before January 1, 1983", quote := "Proof that the organization was established to" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.66», "a/2/ii", some 4⟩, rules := [{ kind := .effect, who := "applicant", what := "hospice-type services furnished before January 1, 1983 evidences operation", when := "on or before January 1, 1983", quote := "Evidence that hospice-type services were furnished" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.66», "a/2/iii", some 5⟩, rules := [{ kind := .effect, who := "applicant", what := "discrete hospice activity before January 1, 1983 evidences operation", when := "on or before January 1, 1983", quote := "Evidence that hospice care was a discrete" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.66», "a/3", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.66», "a/3/i", some 7⟩, rules := [{ kind := .effect, who := "applicant", what := "local newspaper advertisements demonstrate good faith recruitment efforts", quote := "Copies of advertisements in local newspapers that" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.66», "a/3/ii", some 8⟩, rules := [{ kind := .effect, who := "applicant", what := "job descriptions for nurse employees demonstrate recruitment efforts", quote := "Job descriptions for nurse employees." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.66», "a/3/iii", some 9⟩, rules := [{ kind := .effect, who := "applicant", what := "competitive salary and benefits evidence good faith effort", quote := "Evidence that salary and benefits are competitive" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.66», "a/3/iv", some 10⟩, rules := [{ kind := .effect, who := "applicant", what := "other recruiting activities evidence good faith effort", quote := "Evidence of any other recruiting activities" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.66», "b", some 11⟩, rules := [{ kind := .effect, who := "waiver request", what := "deemed granted", exc := ["denied within 60 days after received"], when := "60 days after received", quote := "deemed to be granted unless it is denied" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.66», "c", some 12⟩, rules := [{ kind := .effect, who := "waiver", what := "effective for 1 year from request date", amt := "1 year", quote := "Waivers will remain effective for 1 year" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.66», "d", some 13⟩, rules := [{ kind := .procedure, who := "hospice", what := "submit request and certify unchanged conditions for extension", when := "before expiration of waiver period", quote := "submit a request to CMS before the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 
-noncomputable def c_s410_32 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s410.32»,
+noncomputable def c_s418_70 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s418.70»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s410.32», "a", some 0⟩, rules := [{ kind := .duty, who := "physician treating beneficiary", what := "order all diagnostic tests", exc := ["otherwise provided in this section"], quote := "all diagnostic x-ray tests, diagnostic" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.32», "a/1", some 1⟩, rules := [{ kind := .permission, who := "interpreting physician", what := "order diagnostic mammogram from screening findings", refs := [⟨UsLaw.Cfr.T42.«s410.34», "a/7", some 7⟩], quote := "may order a diagnostic mammogram" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.32», "a/2", some 2⟩, rules := [{ kind := .effect, who := "nonphysician practitioner", what := "treated as treating physician for ordering tests", cond := ["operating within scope of authority"], quote := "may be treated the same" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.32», "a/3", some 3⟩, rules := [{ kind := .exemption, who := "covered diagnostic laboratory test", what := "order of physician or practitioner not required", when := "during Public Health Emergency for COVID-19", refs := [⟨UsLaw.Cfr.T42.«s400.200», "", none⟩], quote := "the order of a physician" },
-        { kind := .effect, who := "subsequent COVID-19 test", what := "reasonable and necessary when ordered per state law", refs := [⟨UsLaw.Cfr.T42.«s410.32», "a", some 0⟩, ⟨UsLaw.Usc.T42.«s1395y», "a/1/A", some 2⟩], quote := "are reasonable and necessary when ordered" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.32», "a/4", some 4⟩, rules := [{ kind := .permission, who := "audiologist", what := "personally furnish diagnostic audiology test without order", amt := "once per patient per 12-month period", quote := "may personally furnish diagnostic audiology tests" },
-        { kind := .duty, who := "audiologist", what := "bill audiology services using CMS designated modifier", cond := ["furnished without treating practitioner order"], quote := "are billed using a modifier CMS designates" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.32», "b", some 5⟩, rules := [{ kind := .duty, who := "physician or authorized nonphysician practitioner", what := "furnish tests under appropriate supervision level", exc := ["tests indicated in paragraph (b)(2)"], refs := [⟨UsLaw.Usc.T42.«s1395x», "r", some 94⟩, ⟨UsLaw.Usc.T42.«s1395x», "s/3", some 151⟩, ⟨UsLaw.Cfr.T42.«s410.32», "b/i", some 6⟩, ⟨UsLaw.Cfr.T42.«s410.32», "b/ii", some 7⟩, ⟨UsLaw.Cfr.T42.«s410.32», "b/iii", some 8⟩, ⟨UsLaw.Cfr.T42.«s410.32», "b/iv", some 11⟩, ⟨UsLaw.Cfr.T42.«s410.32», "b/v", some 12⟩, ⟨UsLaw.Cfr.T42.«s410.32», "b/vi", some 13⟩, ⟨UsLaw.Cfr.T42.«s410.32», "b/vii", some 14⟩, ⟨UsLaw.Cfr.T42.«s410.32», "b/viii", some 15⟩, ⟨UsLaw.Cfr.T42.«s410.32», "b/ix", some 16⟩], quote := "must be furnished under the appropriate level" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.32», "b/i", some 6⟩, rules := [{ kind := .exemption, who := "diagnostic mammography procedure", what := "excluded from physician supervision requirement", quote := "Diagnostic mammography procedures, which are regulated" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.32», "b/ii", some 7⟩, rules := [{ kind := .exemption, who := "diagnostic test furnished by qualified audiologist", what := "excluded from physician supervision requirement", refs := [⟨UsLaw.Usc.T42.«s1395x», "ll/3", some 501⟩], quote := "Diagnostic tests personally furnished by a" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.32», "b/iii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.32», "b/iii/A", some 9⟩, rules := [{ kind := .exemption, who := "psychological testing service", what := "excluded from supervision requirement", cond := ["personally furnished by qualified psychologist"], quote := "Personally furnished by a clinical psychologist" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.32», "b/iii/B", some 10⟩, rules := [{ kind := .exemption, who := "psychological testing service", what := "excluded from supervision requirement", cond := ["under general supervision of practitioner"], quote := "Furnished under the general supervision of" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.32», "b/iv", some 11⟩, rules := [{ kind := .exemption, who := "diagnostic test performed by qualified physical therapist", what := "excluded from physician supervision requirement", quote := "personally performed by a physical therapist" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.32», "b/v", some 12⟩, rules := [{ kind := .exemption, who := "diagnostic test performed by NP or CNS", what := "excluded from physician supervision requirement", quote := "Diagnostic tests performed by a nurse" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.32», "b/vi", some 13⟩, rules := [{ kind := .exemption, who := "CPT 80000 series pathology and laboratory procedure", what := "excluded from physician supervision requirement", quote := "Pathology and laboratory procedures listed in" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.32», "b/vii", some 14⟩, rules := [{ kind := .exemption, who := "diagnostic test performed by certified nurse-midwife", what := "excluded from physician supervision requirement", quote := "Diagnostic tests performed by a certified" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.32», "b/viii", some 15⟩, rules := [{ kind := .exemption, who := "diagnostic test performed by physician assistant", what := "excluded from physician supervision requirement", when := "during COVID-19 Public Health Emergency", refs := [⟨UsLaw.Cfr.T42.«s400.200», "", none⟩], quote := "During the COVID-19 Public Health Emergency" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.32», "b/ix", some 16⟩, rules := [{ kind := .exemption, who := "diagnostic test performed by physician assistant", what := "excluded from physician supervision requirement", quote := "Diagnostic tests performed by a physician" },
-        { kind := .duty, who := "performing entity", what := "furnish diagnostic test under required supervision level", refs := [⟨UsLaw.Cfr.T42.«s410.32», "i", some 17⟩, ⟨UsLaw.Cfr.T42.«s410.32», "ii", some 18⟩], quote := "must be furnished under at least" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.32», "i", some 17⟩, rules := [{ kind := .definition, who := "general supervision", what := "procedure furnished under physician overall direction and control", quote := "General supervision means the procedure is" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.32», "ii", some 18⟩, rules := [{ kind := .definition, who := "direct supervision in office setting", what := "supervising practitioner present in office suite immediately available", quote := "Direct supervision in the office setting" },
-        { kind := .definition, who := "personal supervision", what := "physician in attendance in room during procedure", quote := "Personal supervision means a physician must" },
-        { kind := .permission, who := "registered radiologist assistant or RPA", what := "furnish personal supervision test under direct supervision", cond := ["permitted by state law"], refs := [⟨UsLaw.Cfr.T42.«s410.32», "b/ix", some 16⟩], quote := "may be furnished under a direct" },
-        { kind := .effect, who := "portable x-ray services in residence", what := "covered by Medicare", cond := ["conditions in paragraphs (c)(1) through (4) met"], refs := [⟨UsLaw.Cfr.T42.«s410.32», "ii/1", some 19⟩, ⟨UsLaw.Cfr.T42.«s410.32», "ii/2", some 20⟩, ⟨UsLaw.Cfr.T42.«s410.32», "ii/3", some 21⟩, ⟨UsLaw.Cfr.T42.«s410.32», "ii/4", some 22⟩], quote := "Portable x-ray services furnished in a" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.32», "ii/1", some 19⟩, rules := [{ kind := .duty, who := "provider of portable x-ray services", what := "furnish services under physician general supervision", refs := [⟨UsLaw.Cfr.T42.«s410.32», "i", some 17⟩], quote := "furnished under the general supervision of" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.32», "ii/2", some 20⟩, rules := [{ kind := .duty, who := "provider of portable x-ray services", what := "obtain order from physician or nonphysician practitioner", refs := [⟨UsLaw.Cfr.T42.«s410.32», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s410.32», "a/2", some 2⟩], quote := "ordered by a physician as provided" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.32», "ii/3", some 21⟩, rules := [{ kind := .duty, who := "supplier of portable x-ray services", what := "meet coverage conditions under part 486 subpart C", quote := "meets the requirements set forth in" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.32», "ii/4", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.32», "ii/4/i", some 23⟩, rules := [{ kind := .effect, who := "skeletal films", what := "covered portable x-ray procedure", quote := "Skeletal films involving the extremities, pelvis" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.32», "ii/4/ii", some 24⟩, rules := [{ kind := .effect, who := "noncontrast chest or abdominal films", what := "covered portable x-ray procedure", quote := "Chest or abdominal films that do" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.32», "ii/4/iii", some 25⟩, rules := [{ kind := .effect, who := "diagnostic mammograms", what := "covered portable x-ray procedure", cond := ["supplier meets certification requirements under PHSA"], quote := "meets the certification requirements of section" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.32», "ii/4/d", some 26⟩, rules := [{ kind := .effect, who := "covered diagnostic laboratory tests", what := "Medicare Part B pays if furnished by listed entities", refs := [⟨UsLaw.Cfr.T42.«s409.3», "", none⟩], quote := "Medicare Part B pays for covered" },
-        { kind := .duty, who := "ordering physician or nonphysician practitioner", what := "maintain documentation of medical necessity in medical record", exc := ["tests described in paragraph (a)(3)"], refs := [⟨UsLaw.Cfr.T42.«s410.32», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s410.32», "a/3", some 3⟩], quote := "must maintain documentation of medical necessity" },
-        { kind := .duty, who := "claim submitting entity", what := "maintain ordering documentation and accuracy verification", exc := ["tests described in paragraph (a)(3)"], refs := [⟨UsLaw.Cfr.T42.«s410.32», "a/3", some 3⟩, ⟨UsLaw.Cfr.T42.«s410.32», "ii/4/d/A", some 27⟩, ⟨UsLaw.Cfr.T42.«s410.32», "ii/4/d/B", some 28⟩], quote := "must maintain the following documentation" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.32», "ii/4/d/A", some 27⟩, rules := [{ kind := .effect, who := "entity documentation", what := "includes documentation received from ordering physician or practitioner", quote := "receives from the ordering physician or" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.32», "ii/4/d/B", some 28⟩, rules := [{ kind := .effect, who := "entity documentation", what := "includes verification submitted claim accurately reflects received documentation", quote := "submitted with the claim accurately reflects" },
-        { kind := .permission, who := "claim submitting entity", what := "request additional information to document medical necessity", quote := "may request additional diagnostic and other" },
-        { kind := .duty, who := "claim submitting entity", what := "provide required order and processing documentation upon request", exc := ["tests described in paragraph (a)(3)"], refs := [⟨UsLaw.Cfr.T42.«s410.32», "a/3", some 3⟩, ⟨UsLaw.Cfr.T42.«s410.32», "ii/4/d/C", some 29⟩], quote := "upon request by CMS, the entity" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.32», "ii/4/d/C", some 29⟩, rules := [{ kind := .effect, who := "entity documentation", what := "includes medical information supplied by ordering physician or practitioner", quote := "Diagnostic or other medical information supplied" },
-        { kind := .duty, who := "CMS", what := "request records and deny claim if documentation unsupplied", cond := ["documentation does not demonstrate reasonable necessity"], quote := "CMS takes the following actions" },
-        { kind := .permission, who := "claim submitting entity", what := "request additional information from ordering practitioner", quote := "may request additional diagnostic and other medical" },
-        { kind := .prohibition, who := "CMS", what := "deny claim exceeding parameters without reviewing relevant documentation", exc := ["specified by national coverage decision or LMRP"], quote := "CMS does not deny a claim" },
-        { kind := .power, who := "CMS", what := "automatically deny claim without manual review", cond := ["LMRP specifies or excluded by law"], quote := "CMS may automatically deny a claim" },
-        { kind := .effect, who := "diagnostic laboratory test provisions", what := "apply to outpatient tests furnished by hospitals and CAHs", refs := [⟨UsLaw.Cfr.T42.«s410.32», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s410.32», "ii/4/d", some 26⟩, ⟨UsLaw.Cfr.T42.«s410.32», "ii/4/d/A", some 27⟩, ⟨UsLaw.Cfr.T42.«s410.32», "ii/4/d/B", some 28⟩, ⟨UsLaw.Cfr.T42.«s410.32», "ii/4/d/C", some 29⟩], quote := "apply to all diagnostic laboratory test" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29] }
-
-noncomputable def c_s410_33 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s410.33»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s410.33», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.33», "a/1", some 1⟩, rules := [{ kind := .effect, who := "carriers", what := "pay for diagnostic procedures under physician fee schedule", cond := ["performed by authorized physician, practitioner, or IDTF"], when := "on or after March 15, 1999", quote := "carriers will pay for diagnostic procedures" },
-        { kind := .definition, who := "IDTF", what := "independent testing facility, mobile entity, or practitioner", quote := "An IDTF may be a fixed location" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.33», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.33», "a/2/i", some 3⟩, rules := [{ kind := .exemption, who := "diagnostic mammography procedures", what := "exempt from IDTF criteria", refs := [⟨UsLaw.Cfr.T42.«s410.33», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s410.33», "b/1", some 8⟩, ⟨UsLaw.Cfr.T42.«s410.33», "b/2", some 9⟩, ⟨UsLaw.Cfr.T42.«s410.33», "c/1", some 11⟩, ⟨UsLaw.Cfr.T42.«s410.33», "c/2", some 12⟩, ⟨UsLaw.Cfr.T42.«s410.33», "d", some 13⟩, ⟨UsLaw.Cfr.T42.«s410.33», "e/1", some 15⟩, ⟨UsLaw.Cfr.T42.«s410.33», "e/2", some 18⟩, ⟨UsLaw.Cfr.T42.«s410.33», "g", some 20⟩, ⟨UsLaw.Cfr.T42.«s410.33», "h", some 59⟩], quote := "Diagnostic mammography procedures, which are regulated" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.33», "a/2/ii", some 4⟩, rules := [{ kind := .exemption, who := "qualified audiologist", what := "exempt from IDTF criteria for furnished tests", refs := [⟨UsLaw.Cfr.T42.«s410.33», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s410.33», "b/1", some 8⟩, ⟨UsLaw.Cfr.T42.«s410.33», "b/2", some 9⟩, ⟨UsLaw.Cfr.T42.«s410.33», "c/1", some 11⟩, ⟨UsLaw.Cfr.T42.«s410.33», "c/2", some 12⟩, ⟨UsLaw.Cfr.T42.«s410.33», "d", some 13⟩, ⟨UsLaw.Cfr.T42.«s410.33», "e/1", some 15⟩, ⟨UsLaw.Cfr.T42.«s410.33», "e/2", some 18⟩, ⟨UsLaw.Cfr.T42.«s410.33», "g", some 20⟩, ⟨UsLaw.Cfr.T42.«s410.33», "h", some 59⟩], quote := "Diagnostic tests personally furnished by a qualified" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.33», "a/2/iii", some 5⟩, rules := [{ kind := .exemption, who := "clinical or qualified independent psychologist", what := "exempt from IDTF criteria for psychological testing", refs := [⟨UsLaw.Cfr.T42.«s410.33», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s410.33», "b/1", some 8⟩, ⟨UsLaw.Cfr.T42.«s410.33», "b/2", some 9⟩, ⟨UsLaw.Cfr.T42.«s410.33», "c/1", some 11⟩, ⟨UsLaw.Cfr.T42.«s410.33», "c/2", some 12⟩, ⟨UsLaw.Cfr.T42.«s410.33», "d", some 13⟩, ⟨UsLaw.Cfr.T42.«s410.33», "e/1", some 15⟩, ⟨UsLaw.Cfr.T42.«s410.33», "e/2", some 18⟩, ⟨UsLaw.Cfr.T42.«s410.33», "g", some 20⟩, ⟨UsLaw.Cfr.T42.«s410.33», "h", some 59⟩], quote := "Diagnostic psychological testing services personally furnished" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.33», "a/2/iv", some 6⟩, rules := [{ kind := .exemption, who := "qualified physical therapist", what := "exempt from IDTF criteria for electrophysiologic tests", refs := [⟨UsLaw.Cfr.T42.«s410.33», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s410.33», "b/1", some 8⟩, ⟨UsLaw.Cfr.T42.«s410.33», "b/2", some 9⟩, ⟨UsLaw.Cfr.T42.«s410.33», "c/1", some 11⟩, ⟨UsLaw.Cfr.T42.«s410.33», "c/2", some 12⟩, ⟨UsLaw.Cfr.T42.«s410.33», "d", some 13⟩, ⟨UsLaw.Cfr.T42.«s410.33», "e/1", some 15⟩, ⟨UsLaw.Cfr.T42.«s410.33», "e/2", some 18⟩, ⟨UsLaw.Cfr.T42.«s410.33», "g", some 20⟩, ⟨UsLaw.Cfr.T42.«s410.33», "h", some 59⟩], quote := "Diagnostic tests (as established through program" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.33», "b/1", some 8⟩, rules := [{ kind := .duty, who := "supervising physician", what := "provide general supervision to at most 3 IDTFs", amt := "3 sites", quote := "Each supervising physician must be limited" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.33», "b/2", some 9⟩, rules := [{ kind := .duty, who := "supervising physician", what := "evidence proficiency for each diagnostic procedure performed", quote := "The supervising physician must evidence proficiency" },
-        { kind := .duty, who := "supervising physician", what := "personally furnish direct or personal supervision when required", quote := "the IDTF's supervising physician must personally furnish" },
-        { kind := .duty, who := "IDTF", what := "maintain documentation of sufficient physician resources", quote := "The IDTF must maintain documentation of sufficient" },
-        { kind := .permission, who := "supervising physician", what := "oversee concurrent procedures requiring direct supervision", quote := "supervising physician may oversee concurrent procedures" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.33», "c/1", some 11⟩, rules := [{ kind := .duty, who := "IDTF nonphysician personnel", what := "demonstrate basic qualifications and training and proficiency", exc := ["services lack direct or in-person beneficiary interaction"], refs := [⟨UsLaw.Cfr.T42.«s410.33», "c/2", some 12⟩], quote := "any nonphysician personnel used by the IDTF" },
-        { kind := .duty, who := "IDTF", what := "maintain reviewable documentation of nonphysician personnel qualifications", exc := ["services lack direct or in-person beneficiary interaction"], refs := [⟨UsLaw.Cfr.T42.«s410.33», "c/2", some 12⟩], quote := "IDTF must maintain documentation available for review" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.33», "c/2", some 12⟩, rules := [{ kind := .duty, who := "IDTF nonphysician personnel", what := "meet applicable State licensure requirements", cond := ["services lack direct or in-person beneficiary interaction"], quote := "any nonphysician personnel used by the IDTF" },
-        { kind := .duty, who := "IDTF", what := "maintain reviewable documentation of applicable State licensure", cond := ["services lack direct or in-person beneficiary interaction"], quote := "the IDTF must maintain documentation available for review" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.33», "d", some 13⟩, rules := [{ kind := .duty, who := "treating physician", what := "specifically order all IDTF diagnostic procedures in writing", refs := [⟨UsLaw.Cfr.T42.«s410.32», "a/3", some 3⟩], quote := "All procedures performed by the IDTF must" },
-        { kind := .prohibition, who := "IDTF supervising physician", what := "order tests performed by the IDTF", exc := ["supervising physician is beneficiary's treating physician"], quote := "supervising physician for the IDTF may not order" },
-        { kind := .prohibition, who := "IDTF", what := "add procedures based on internal protocols without written order", quote := "The IDTF may not add any procedures" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.33», "e/1", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.33», "e/1/i", some 16⟩, rules := [{ kind := .duty, who := "multi-State IDTF", what := "maintain documentation of physician and technician licensure across States", quote := "Maintain documentation that its supervising physicians" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.33», "e/1/ii", some 17⟩, rules := [{ kind := .duty, who := "multi-State IDTF", what := "comply with applicable health and safety licensure and regulations", quote := "Operate in compliance with all applicable Federal, State" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.33», "e/2", some 18⟩, rules := [{ kind := .definition, who := "point of actual delivery of service", what := "place of service on the claim form", quote := "point of the actual delivery of service means" },
-        { kind := .effect, who := "place of service", what := "beneficiary location if entire diagnostic test performed there", quote := "beneficiary's location is the place of service" },
-        { kind := .effect, who := "place of service", what := "IDTF if one or more aspects performed there", quote := "IDTF is the place of service" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.33», "f", some 19⟩, rules := [{ kind := .duty, who := "IDTF", what := "comply with applicable laws of States where operating", quote := "IDTF must comply with the applicable laws" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.33», "g", some 20⟩, rules := [{ kind := .duty, who := "IDTF", what := "certify compliance with application standards in enrollment application", refs := [⟨UsLaw.Cfr.T42.«s410.33», "g/1", some 21⟩, ⟨UsLaw.Cfr.T42.«s410.33», "g/2", some 22⟩, ⟨UsLaw.Cfr.T42.«s410.33», "g/3", some 23⟩, ⟨UsLaw.Cfr.T42.«s410.33», "g/4", some 26⟩, ⟨UsLaw.Cfr.T42.«s410.33», "g/5", some 30⟩, ⟨UsLaw.Cfr.T42.«s410.33», "g/6", some 33⟩, ⟨UsLaw.Cfr.T42.«s410.33», "g/7", some 38⟩, ⟨UsLaw.Cfr.T42.«s410.33», "g/8", some 39⟩, ⟨UsLaw.Cfr.T42.«s410.33», "g/9", some 45⟩, ⟨UsLaw.Cfr.T42.«s410.33», "g/10", some 46⟩, ⟨UsLaw.Cfr.T42.«s410.33», "g/11", some 47⟩, ⟨UsLaw.Cfr.T42.«s410.33», "g/12", some 48⟩, ⟨UsLaw.Cfr.T42.«s410.33», "g/13", some 49⟩, ⟨UsLaw.Cfr.T42.«s410.33», "g/14", some 50⟩, ⟨UsLaw.Cfr.T42.«s410.33», "g/15", some 53⟩, ⟨UsLaw.Cfr.T42.«s410.33», "g/16", some 57⟩, ⟨UsLaw.Cfr.T42.«s410.33», "g/17", some 58⟩], quote := "IDTF must certify in its enrollment application" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.33», "g/1", some 21⟩, rules := [{ kind := .duty, who := "IDTF", what := "operate in compliance with Federal and State safety requirements", quote := "Operates its business in compliance with all" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.33», "g/2", some 22⟩, rules := [{ kind := .duty, who := "IDTF", what := "provide complete and accurate information on enrollment application", quote := "Provides complete and accurate information on its enrollment" },
-        { kind := .duty, who := "IDTF", what := "report ownership, location, supervision changes, legal actions in 30 days", when := "within 30 calendar days", quote := "must be reported to the Medicare fee-for-service" },
-        { kind := .duty, who := "IDTF", what := "report all other enrollment application changes within 90 days", when := "within 90 days", quote := "All other changes to the enrollment application" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.33», "g/3", some 23⟩, rules := [{ kind := .duty, who := "IDTF", what := "maintain physical facility on an appropriate site", quote := "Maintain a physical facility on an appropriate site" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.33», "g/3/i", some 24⟩, rules := [{ kind := .duty, who := "IDTF physical facility", what := "contain equipment space, handwashing, privacy accommodations, and record storage", quote := "physical facility, including mobile units, must contain" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.33», "g/3/ii", some 25⟩, rules := [{ kind := .exemption, who := "remote IDTF", what := "exempt from providing handwashing and patient privacy accommodations", quote := "IDTF suppliers that provide services remotely and" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.33», "g/4", some 26⟩, rules := [{ kind := .duty, who := "IDTF", what := "have applicable nonportable diagnostic testing equipment available at site", quote := "Has all applicable diagnostic testing equipment available" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.33», "g/4/i", some 27⟩, rules := [{ kind := .duty, who := "IDTF", what := "maintain catalog of portable diagnostic equipment and serial numbers", quote := "Maintain a catalog of portable diagnostic equipment" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.33», "g/4/ii", some 28⟩, rules := [{ kind := .duty, who := "IDTF", what := "make portable diagnostic testing equipment available for CMS inspection", when := "within 2 business days of request", quote := "Make portable diagnostic testing equipment available for inspection" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.33», "g/4/iii", some 29⟩, rules := [{ kind := .duty, who := "IDTF", what := "maintain current inventory, provide upon request, report changes", when := "within 90 days of equipment change", quote := "Maintain a current inventory of the diagnostic" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.33», "g/5", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.33», "g/5/i", some 31⟩, rules := [{ kind := .duty, who := "IDTF", what := "locate primary business phone at site or home office", quote := "Primary business phone located at the designated site" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.33», "g/5/ii", some 32⟩, rules := [{ kind := .duty, who := "IDTF", what := "make phone numbers available in directory and directory assistance", quote := "Telephone or toll free telephone numbers available" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.33», "g/6", some 33⟩, rules := [{ kind := .duty, who := "IDTF", what := "maintain liability insurance of at least $300,000 per location", amt := "$300,000", quote := "Have a comprehensive liability insurance policy of at least" },
-        { kind := .penalty, who := "CMS", what := "revoke IDTF billing privileges retroactive to insurance lapse date", cond := ["IDTF fails to maintain required insurance"], quote := "result in revocation of the IDTF's billing privileges" },
-        { kind := .duty, who := "IDTF", what := "provide contact information for issuing insurance agent and underwriter", quote := "IDTF suppliers are responsible for providing the contact" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.33», "g/6/i", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.33», "g/6/i/A", some 35⟩, rules := [{ kind := .duty, who := "IDTF", what := "ensure continuous insurance coverage of at least $300,000 per incident", exc := ["services lack direct or in-person beneficiary interaction"], amt := "$300,000", refs := [⟨UsLaw.Cfr.T42.«s410.33», "g/6/ii", some 37⟩], quote := "Ensure that the insurance policy must remain" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.33», "g/6/i/B", some 36⟩, rules := [{ kind := .duty, who := "IDTF", what := "notify CMS designated contractor in writing of policy changes", exc := ["services lack direct or in-person beneficiary interaction"], refs := [⟨UsLaw.Cfr.T42.«s410.33», "g/6/ii", some 37⟩], quote := "Notify the CMS designated contractor in writing" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.33», "g/6/ii", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.33», "g/7", some 38⟩, rules := [{ kind := .duty, who := "IDTF", what := "not solicit patients and accept only treating physician referrals", refs := [⟨UsLaw.Cfr.T42.«s410.32», "a/3", some 3⟩], quote := "Agree not to directly solicit patients" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.33», "g/8", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.33», "g/8/i", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.33», "g/8/i/A", some 41⟩, rules := [{ kind := .duty, who := "IDTF", what := "record beneficiary complaint contact and claim information", exc := ["services lack direct or in-person beneficiary interaction"], refs := [⟨UsLaw.Cfr.T42.«s410.33», "g/8/ii", some 44⟩], quote := "The name, address, telephone number, and" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.33», "g/8/i/B", some 42⟩, rules := [{ kind := .duty, who := "IDTF", what := "record date, receiver, and summary of complaint actions", exc := ["services lack direct or in-person beneficiary interaction"], refs := [⟨UsLaw.Cfr.T42.«s410.33», "g/8/ii", some 44⟩], quote := "The date the complaint was received; the name" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.33», "g/8/i/C", some 43⟩, rules := [{ kind := .duty, who := "IDTF", what := "record decision maker and reason if no investigation conducted", exc := ["services lack direct or in-person beneficiary interaction"], refs := [⟨UsLaw.Cfr.T42.«s410.33», "g/8/ii", some 44⟩], quote := "If an investigation was not conducted, the name" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.33», "g/8/ii", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.33», "g/9", some 45⟩, rules := [{ kind := .duty, who := "IDTF", what := "openly post standards for review by patients and public", exc := ["services lack direct or in-person beneficiary interaction"], quote := "Openly post these standards for review by patients" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.33», "g/10", some 46⟩, rules := [{ kind := .duty, who := "IDTF", what := "disclose persons with ownership, financial, or control interest", when := "at enrollment or within 30 days of change", quote := "Disclose to the government any person having ownership" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.33», "g/11", some 47⟩, rules := [{ kind := .duty, who := "IDTF", what := "calibrate and maintain equipment per manufacturer instructions and standards", quote := "Have its testing equipment calibrated and maintained" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.33», "g/12", some 48⟩, rules := [{ kind := .duty, who := "IDTF", what := "have credentialed technical staff on duty and produce licenses", quote := "Have technical staff on duty with the appropriate" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.33», "g/13", some 49⟩, rules := [{ kind := .duty, who := "IDTF", what := "store and retrieve medical records within 2 business days", when := "within 2 business days of request", quote := "retrieve medical records upon request from CMS" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.33», "g/14", some 50⟩, rules := [{ kind := .duty, who := "IDTF", what := "permit CMS and fee-for-service contractors unannounced on-site inspections", quote := "Permit CMS, including its agents, or its designated" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.33», "g/14/i", some 51⟩, rules := [{ kind := .duty, who := "IDTF", what := "be accessible during regular business hours to CMS and beneficiaries", quote := "Be accessible during regular business hours to CMS" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.33», "g/14/ii", some 52⟩, rules := [{ kind := .duty, who := "IDTF", what := "maintain visible sign posting normal business hours", quote := "Maintain a visible sign posting its normal business" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.33», "g/15", some 53⟩, rules := [{ kind := .prohibition, who := "fixed-base IDTF", what := "share location, lease operations/location, or share initial testing equipment", exc := ["hospital-based or mobile IDTF"], refs := [⟨UsLaw.Cfr.T42.«s410.33», "g/15/i", some 54⟩, ⟨UsLaw.Cfr.T42.«s410.33», "g/15/ii", some 55⟩, ⟨UsLaw.Cfr.T42.«s410.33», "g/15/iii", some 56⟩], quote := "fixed-base IDTF is prohibited from the following" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.33», "g/15/i", some 54⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.33», "g/15/ii", some 55⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.33», "g/15/iii", some 56⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.33», "g/16", some 57⟩, rules := [{ kind := .duty, who := "IDTF", what := "enroll for all diagnostic testing services furnished to Medicare beneficiaries", quote := "Enrolls for any diagnostic testing services that it" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.33», "g/17", some 58⟩, rules := [{ kind := .duty, who := "IDTF", what := "bill for all mobile diagnostic services furnished to Medicare beneficiaries", exc := ["service provided under arrangement under section 1861(w)(1)"], quote := "Bills for all mobile diagnostic services that are" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.33», "h", some 59⟩, rules := [{ kind := .penalty, who := "CMS", what := "deny enrollment", cond := ["IDTF fails to meet enrollment standards"], refs := [⟨UsLaw.Cfr.T42.«s410.33», "g", some 20⟩], quote := "its enrollment will be denied" },
-        { kind := .penalty, who := "CMS", what := "revoke billing privileges", cond := ["IDTF fails to meet standards"], refs := [⟨UsLaw.Cfr.T42.«s410.33», "g", some 20⟩, ⟨UsLaw.Cfr.T42.«s410.33», "b/1", some 8⟩], quote := "CMS will revoke a supplier's billing privileges" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.33», "h/i", some 60⟩, rules := [{ kind := .definition, who := "filing date", what := "date contractor receives signed enrollment application processable to approval", quote := "filing date of the Medicare enrollment application is" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.33», "h/i/1", some 61⟩, rules := [{ kind := .effect, who := "effective date of billing privileges", what := "filing date if later than start of services", refs := [⟨UsLaw.Cfr.T42.«s410.33», "h/i", some 60⟩, ⟨UsLaw.Cfr.T42.«s410.33», "h/i/2", some 62⟩], quote := "filing date of the Medicare enrollment application that" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.33», "h/i/2", some 62⟩, rules := [{ kind := .effect, who := "effective date of billing privileges", what := "date IDTF first furnished services at location if later", refs := [⟨UsLaw.Cfr.T42.«s410.33», "h/i", some 60⟩, ⟨UsLaw.Cfr.T42.«s410.33», "h/i/1", some 61⟩], quote := "date the IDTF first started furnishing services" }] }],
-    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 11, some 12, some 13, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62] }
-
-noncomputable def c_s410_34 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s410.34»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s410.34», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.34», "a/1", some 1⟩, rules := [{ kind := .definition, who := "diagnostic mammography", what := "radiologic procedure furnished with breast disease symptoms or history", quote := "Diagnostic mammography means a radiologic procedure furnished" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.34», "a/2", some 2⟩, rules := [{ kind := .definition, who := "screening mammography", what := "radiologic procedure furnished without breast disease symptoms for early detection", quote := "Screening mammography means a radiologic procedure furnished" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.34», "a/3", some 3⟩, rules := [{ kind := .definition, who := "supplier of diagnostic mammography", what := "certified facility ensuring diagnostic mammography conditions for coverage are met", refs := [⟨UsLaw.Cfr.T42.«s410.34», "b", some 11⟩], quote := "Supplier of diagnostic mammography means a facility" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.34», "a/4", some 4⟩, rules := [{ kind := .definition, who := "supplier of screening mammography", what := "certified facility ensuring screening mammography conditions and limitations are met", refs := [⟨UsLaw.Cfr.T42.«s410.34», "c", some 14⟩, ⟨UsLaw.Cfr.T42.«s410.34», "d", some 15⟩], quote := "Supplier of screening mammography means a facility" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.34», "a/5", some 5⟩, rules := [{ kind := .definition, who := "certificate", what := "certificate described in 21 CFR 900.2(b)", refs := [⟨UsLaw.Cfr.T21.«s900.2», "b", some 1⟩], quote := "Certificate means the certificate described in 21 CFR" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.34», "a/6", some 6⟩, rules := [{ kind := .definition, who := "provisional certificate", what := "provisional certificate described in 21 CFR 900.2(m)", refs := [⟨UsLaw.Cfr.T21.«s900.2», "m", some 15⟩], quote := "Provisional certificate means the provisional certificate described" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.34», "a/7", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.34», "a/7/i", some 8⟩, rules := [{ kind := .duty, who := "mammography supplier", what := "maintain valid provisional certificate or certificate issued by FDA", quote := "Must have a valid provisional certificate, or a" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.34», "a/7/ii", some 9⟩, rules := [{ kind := .duty, who := "mammography supplier", what := "not have received FDA notification to cease mammography examinations", quote := "Has not been issued a written notification by" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.34», "a/7/iii", some 10⟩, rules := [{ kind := .prohibition, who := "mammography supplier", what := "employ physician notified by FDA of certification violation", refs := [⟨UsLaw.Cfr.T21.«s900.12», "a/1/i", some 2⟩], quote := "Must not employ for provision of the professional" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.34», "b", some 11⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "pays for diagnostic mammography services", cond := ["ordered by physician and supplier meets certification requirements"], refs := [⟨UsLaw.Cfr.T42.«s410.34», "b/1", some 12⟩, ⟨UsLaw.Cfr.T42.«s410.34», "b/2", some 13⟩], quote := "Medicare Part B pays for diagnostic mammography" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.34», "b/1", some 12⟩, rules := [{ kind := .duty, who := "diagnostic mammography service", what := "be ordered by doctor of medicine or osteopathy", quote := "ordered by a doctor of medicine or osteopathy" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.34», "b/2", some 13⟩, rules := [{ kind := .duty, who := "supplier of diagnostic mammography", what := "meet certification requirements of section 354 of PHS Act", quote := "furnished by a supplier of diagnostic mammography" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.34», "c", some 14⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "pays for screening mammography services", cond := ["furnished by certified screening mammography supplier"], quote := "Medicare Part B pays for screening mammography" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.34», "d", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.34», "d/1", some 16⟩, rules := [{ kind := .duty, who := "screening mammography service", what := "include at minimum two-view exposure of each breast", refs := [⟨UsLaw.Cfr.T42.«s410.34», "d", some 15⟩], quote := "service must be, at a minimum a" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.34», "d/2", some 17⟩, rules := [{ kind := .prohibition, who := "Medicare Part B", what := "pay for screening mammography for woman under age 35", refs := [⟨UsLaw.Cfr.T42.«s410.34», "d", some 15⟩], quote := "Payment may not be made for screening mammography" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.34», "d/3", some 18⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "pay for only 1 screening mammography for woman aged 35–39", amt := "1", refs := [⟨UsLaw.Cfr.T42.«s410.34», "d", some 15⟩], quote := "Payment may be made for only 1 screening" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s410.34», "d/4", some 19⟩, rules := [{ kind := .permission, who := "Medicare Part B", what := "pay for screening mammography for woman over 39", cond := ["at least 11 months passed since last screening mammography"], refs := [⟨UsLaw.Cfr.T42.«s410.34», "d", some 15⟩], quote := "payment may be made for a screening mammography" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s410_35 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s410.35»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s410.35», "", none⟩, rules := [{ kind := .effect, who := "Medicare Part B", what := "pays for X-ray therapy and radiation therapy services", quote := "Medicare Part B pays for X-ray therapy" }] }],
+      { loc := ⟨UsLaw.Cfr.T42.«s418.70», "", none⟩, rules := [{ kind := .duty, who := "hospice", what := "ensure described non-core services provided directly or under arrangement", refs := [⟨UsLaw.Cfr.T42.«s418.72», "", none⟩, ⟨UsLaw.Cfr.T42.«s418.78», "", none⟩, ⟨UsLaw.Cfr.T42.«s418.100», "", none⟩], quote := "ensure that the services described in § 418.72" }] }],
     worded := [none] }
 
-noncomputable def all : List Coverage := [c_s408_65, c_s408_68, c_s408_70, c_s408_71, c_s408_8, c_s408_80, c_s408_82, c_s408_84, c_s408_86, c_s408_88, c_s408_90, c_s408_92, c_s409_1, c_s409_10, c_s409_100, c_s409_102, c_s409_11, c_s409_12, c_s409_13, c_s409_14, c_s409_15, c_s409_16, c_s409_17, c_s409_18, c_s409_2, c_s409_20, c_s409_21, c_s409_22, c_s409_23, c_s409_24, c_s409_25, c_s409_26, c_s409_27, c_s409_3, c_s409_30, c_s409_31, c_s409_32, c_s409_33, c_s409_34, c_s409_35, c_s409_36, c_s409_40, c_s409_41, c_s409_42, c_s409_43, c_s409_44, c_s409_45, c_s409_46, c_s409_47, c_s409_48, c_s409_49, c_s409_5, c_s409_50, c_s409_60, c_s409_61, c_s409_62, c_s409_63, c_s409_64, c_s409_65, c_s409_66, c_s409_68, c_s409_80, c_s409_82, c_s409_83, c_s409_85, c_s409_87, c_s409_89, c_s410_1, c_s410_10, c_s410_100, c_s410_102, c_s410_105, c_s410_110, c_s410_111, c_s410_12, c_s410_130, c_s410_132, c_s410_134, c_s410_14, c_s410_140, c_s410_141, c_s410_142, c_s410_143, c_s410_144, c_s410_145, c_s410_146, c_s410_15, c_s410_150, c_s410_152, c_s410_155, c_s410_16, c_s410_160, c_s410_161, c_s410_163, c_s410_165, c_s410_17, c_s410_170, c_s410_172, c_s410_173, c_s410_175, c_s410_18, c_s410_19, c_s410_2, c_s410_20, c_s410_21, c_s410_22, c_s410_23, c_s410_24, c_s410_25, c_s410_26, c_s410_27, c_s410_28, c_s410_29, c_s410_3, c_s410_30, c_s410_31, c_s410_32, c_s410_33, c_s410_34, c_s410_35]
+noncomputable def c_s418_72 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s418.72»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s418.72», "", none⟩, rules := [{ kind := .duty, who := "hospice", what := "make physical, occupational, and speech-language therapy available", quote := "Physical therapy services, occupational therapy services" }] }],
+    worded := [none] }
+
+noncomputable def c_s418_74 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s418.74»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s418.74», "a", some 0⟩, rules := [{ kind := .permission, who := "hospice", what := "seek waiver of specified service requirements", cond := ["located in non-urbanized area"], quote := "may submit a written request" },
+        { kind := .duty, who := "hospice", what := "provide evidence of good faith effort", when := "before seeking a waiver", quote := "must provide evidence that it has" },
+        { kind := .power, who := "CMS", what := "approve waiver application on basis of criteria", quote := "CMS may approve a waiver application" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.74», "a/1", some 1⟩, rules := [{ kind := .other, who := "hospice", what := "be located in non-urbanized area", refs := [⟨UsLaw.Cfr.T42.«s418.74», "a", some 0⟩], quote := "is located in a non-urbanized area" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.74», "a/2", some 2⟩, rules := [{ kind := .other, who := "hospice", what := "provide evidence of good faith effort", refs := [⟨UsLaw.Cfr.T42.«s418.74», "a", some 0⟩], quote := "provides evidence that it had made" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.74», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "hospice", what := "include copies of local newspaper advertisements in evidence", refs := [⟨UsLaw.Cfr.T42.«s418.74», "a/2", some 2⟩], quote := "Copies of advertisements in local newspapers" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.74», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "hospice", what := "include specified job descriptions in evidence", refs := [⟨UsLaw.Cfr.T42.«s418.74», "a/2", some 2⟩], quote := "job descriptions" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.74», "a/2/iii", some 5⟩, rules := [{ kind := .duty, who := "hospice", what := "include evidence salary and benefits are competitive", refs := [⟨UsLaw.Cfr.T42.«s418.74», "a/2", some 2⟩], quote := "Evidence that salary and benefits are" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.74», "a/2/iv", some 6⟩, rules := [{ kind := .duty, who := "hospice", what := "include evidence of other recruiting activities", refs := [⟨UsLaw.Cfr.T42.«s418.74», "a/2", some 2⟩], quote := "Evidence of any other recruiting activities" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.74», "b", some 7⟩, rules := [{ kind := .effect, who := "waiver request", what := "deemed granted", exc := ["denied within 60 days after received"], quote := "deemed to be granted unless it" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.74», "c", some 8⟩, rules := [{ kind := .effect, who := "initial waiver", what := "remain effective for 1 year from request date", amt := "1 year", quote := "remain effective for 1 year" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.74», "d", some 9⟩, rules := [{ kind := .duty, who := "hospice", what := "submit extension request and certify conditions unchanged", cond := ["hospice wishes to receive 1-year extension"], when := "before expiration of waiver period", refs := [⟨UsLaw.Cfr.T42.«s418.74», "c", some 8⟩], quote := "must submit a request to CMS" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s418_76 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s418.76»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "", none⟩, rules := [{ kind := .duty, who := "hospice", what := "provide aide services using individuals meeting qualifications", refs := [⟨UsLaw.Cfr.T42.«s418.76», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s418.76», "a/2", some 6⟩], quote := "All hospice aide services must be" },
+        { kind := .duty, who := "hospice", what := "provide homemaker services using qualified individuals", refs := [⟨UsLaw.Cfr.T42.«s418.76», "j", some 83⟩], quote := "Homemaker services must be provided by" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "a/1", some 1⟩, rules := [{ kind := .definition, who := "qualified hospice aide", what := "person who completed training, competency, or licensure", refs := [⟨UsLaw.Cfr.T42.«s418.76», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T42.«s418.76», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T42.«s418.76», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T42.«s418.76», "a/1/iv", some 5⟩], quote := "qualified hospice aide is a person" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "a/1/i", some 2⟩, rules := [{ kind := .other, who := "person", what := "completed training and competency evaluation", refs := [⟨UsLaw.Cfr.T42.«s418.76», "b/1", some 8⟩, ⟨UsLaw.Cfr.T42.«s418.76», "c", some 31⟩], quote := "training program and competency evaluation" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "a/1/ii", some 3⟩, rules := [{ kind := .other, who := "person", what := "completed competency evaluation program", refs := [⟨UsLaw.Cfr.T42.«s418.76», "c", some 31⟩], quote := "competency evaluation program that meets" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "a/1/iii", some 4⟩, rules := [{ kind := .other, who := "person", what := "completed state-approved nurse aide training and listed", refs := [⟨UsLaw.Cfr.T42.«s483.151», "", none⟩, ⟨UsLaw.Cfr.T42.«s483.154», "", none⟩], quote := "nurse aide training and competency evaluation" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "a/1/iv", some 5⟩, rules := [{ kind := .other, who := "person", what := "completed State licensure program", quote := "A State licensure program." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "a/2", some 6⟩, rules := [{ kind := .effect, who := "hospice aide", what := "not considered to have completed program", cond := ["24 consecutive months without compensated services"], refs := [⟨UsLaw.Cfr.T42.«s409.40», "", none⟩, ⟨UsLaw.Cfr.T42.«s418.76», "a/1", some 1⟩], quote := "not considered to have completed a" },
+        { kind := .duty, who := "individual", what := "complete another program before providing services", cond := ["24-month lapse in furnishing services"], refs := [⟨UsLaw.Cfr.T42.«s418.76», "a/1", some 1⟩], quote := "must complete another program, as specified" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "b/1", some 8⟩, rules := [{ kind := .duty, who := "training program", what := "include classroom and supervised practical training", amt := "at least 75 hours", quote := "Hospice aide training must include classroom" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "b/2", some 9⟩, rules := [{ kind := .duty, who := "training program", what := "provide 16 hours classroom training preceding practical", amt := "at least 16 hours", refs := [⟨UsLaw.Cfr.T42.«s418.76», "b/1", some 8⟩], quote := "minimum of 16 hours of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "b/3", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "b/3/i", some 11⟩, rules := [{ kind := .duty, who := "training program", what := "address communication skills", refs := [⟨UsLaw.Cfr.T42.«s418.76», "b/1", some 8⟩], quote := "Communication skills, including the ability" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "b/3/ii", some 12⟩, rules := [{ kind := .duty, who := "training program", what := "address observation, reporting, and documentation", refs := [⟨UsLaw.Cfr.T42.«s418.76», "b/1", some 8⟩], quote := "Observation, reporting, and documentation of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "b/3/iii", some 13⟩, rules := [{ kind := .duty, who := "training program", what := "address reading and recording vital signs", refs := [⟨UsLaw.Cfr.T42.«s418.76», "b/1", some 8⟩], quote := "Reading and recording temperature, pulse, and" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "b/3/iv", some 14⟩, rules := [{ kind := .duty, who := "training program", what := "address basic infection control procedures", refs := [⟨UsLaw.Cfr.T42.«s418.76», "b/1", some 8⟩], quote := "Basic infection control procedures." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "b/3/v", some 15⟩, rules := [{ kind := .duty, who := "training program", what := "address basic elements of body functioning", refs := [⟨UsLaw.Cfr.T42.«s418.76», "b/1", some 8⟩], quote := "Basic elements of body functioning and" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "b/3/vi", some 16⟩, rules := [{ kind := .duty, who := "training program", what := "address maintenance of clean safe environment", refs := [⟨UsLaw.Cfr.T42.«s418.76», "b/1", some 8⟩], quote := "Maintenance of a clean, safe, and" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "b/3/vii", some 17⟩, rules := [{ kind := .duty, who := "training program", what := "address recognizing emergencies and emergency procedures", refs := [⟨UsLaw.Cfr.T42.«s418.76», "b/1", some 8⟩], quote := "Recognizing emergencies and the knowledge of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "b/3/viii", some 18⟩, rules := [{ kind := .duty, who := "training program", what := "address needs of populations served and respect", refs := [⟨UsLaw.Cfr.T42.«s418.76», "b/1", some 8⟩], quote := "physical, emotional, and developmental needs" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "b/3/ix", some 19⟩, rules := [{ kind := .duty, who := "training program", what := "address personal hygiene and grooming checklist", refs := [⟨UsLaw.Cfr.T42.«s418.76», "b/3/ix/A", some 20⟩, ⟨UsLaw.Cfr.T42.«s418.76», "b/3/ix/B", some 21⟩, ⟨UsLaw.Cfr.T42.«s418.76», "b/3/ix/C", some 22⟩, ⟨UsLaw.Cfr.T42.«s418.76», "b/3/ix/D", some 23⟩, ⟨UsLaw.Cfr.T42.«s418.76», "b/3/ix/E", some 24⟩, ⟨UsLaw.Cfr.T42.«s418.76», "b/3/ix/F", some 25⟩], quote := "Appropriate and safe techniques in performing" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "b/3/ix/A", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "b/3/ix/B", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "b/3/ix/C", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "b/3/ix/D", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "b/3/ix/E", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "b/3/ix/F", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "b/3/x", some 26⟩, rules := [{ kind := .duty, who := "training program", what := "address safe transfer techniques and ambulation", refs := [⟨UsLaw.Cfr.T42.«s418.76», "b/1", some 8⟩], quote := "Safe transfer techniques and ambulation." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "b/3/xi", some 27⟩, rules := [{ kind := .duty, who := "training program", what := "address normal range of motion and positioning", refs := [⟨UsLaw.Cfr.T42.«s418.76», "b/1", some 8⟩], quote := "Normal range of motion and positioning." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "b/3/xii", some 28⟩, rules := [{ kind := .duty, who := "training program", what := "address adequate nutrition and fluid intake", refs := [⟨UsLaw.Cfr.T42.«s418.76», "b/1", some 8⟩], quote := "Adequate nutrition and fluid intake." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "b/3/xiii", some 29⟩, rules := [{ kind := .duty, who := "hospice", what := "train aides for additional skills not on checklist", refs := [⟨UsLaw.Cfr.T42.«s418.76», "b/3/ix", some 19⟩], quote := "responsible for training hospice aides, as" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "b/4", some 30⟩, rules := [{ kind := .duty, who := "hospice", what := "maintain documentation demonstrating standard is met", refs := [⟨UsLaw.Cfr.T42.«s418.76», "b/1", some 8⟩, ⟨UsLaw.Cfr.T42.«s418.76», "b/2", some 9⟩, ⟨UsLaw.Cfr.T42.«s418.76», "b/3", some 10⟩], quote := "must maintain documentation that demonstrates that" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "c", some 31⟩, rules := [{ kind := .prohibition, who := "individual", what := "furnish hospice aide services", exc := ["successfully completed competency evaluation program"], refs := [⟨UsLaw.Cfr.T42.«s418.76», "c/1", some 32⟩], quote := "may furnish hospice aide services on" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "c/1", some 32⟩, rules := [{ kind := .duty, who := "competency evaluation program", what := "evaluate specified subjects by observation or exam", refs := [⟨UsLaw.Cfr.T42.«s418.76», "b/3", some 10⟩], quote := "competency evaluation must address each of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "c/2", some 33⟩, rules := [{ kind := .permission, who := "any organization", what := "offer hospice aide competency evaluation program", exc := ["described in paragraph (f)"], refs := [⟨UsLaw.Cfr.T42.«s418.76», "f", some 41⟩], quote := "may be offered by any organization" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "c/3", some 34⟩, rules := [{ kind := .duty, who := "registered nurse", what := "perform competency evaluation with skilled professionals", quote := "competency evaluation must be performed by" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "c/4", some 35⟩, rules := [{ kind := .effect, who := "hospice aide", what := "not considered competent in unsatisfactory task", quote := "not considered competent in any task" },
+        { kind := .prohibition, who := "aide", what := "perform unsatisfactory task without direct supervision", when := "until trained and successfully re-evaluated", refs := [⟨UsLaw.Cfr.T42.«s418.76», "c/3", some 34⟩], quote := "must not perform that task without" },
+        { kind := .effect, who := "hospice aide", what := "not considered to pass evaluation", cond := ["unsatisfactory rating in multiple areas"], quote := "not considered to have successfully completed" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "c/5", some 36⟩, rules := [{ kind := .duty, who := "hospice", what := "maintain documentation of competency evaluation standard", refs := [⟨UsLaw.Cfr.T42.«s418.76», "c", some 31⟩], quote := "maintain documentation that demonstrates the requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "d", some 37⟩, rules := [{ kind := .duty, who := "hospice aide", what := "receive at least 12 hours in-service training", when := "during each 12-month period", amt := "at least 12 hours", quote := "must receive at least 12 hours" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "d/1", some 38⟩, rules := [{ kind := .permission, who := "any organization", what := "offer in-service training", quote := "In-service training may be offered by" },
+        { kind := .duty, who := "registered nurse", what := "supervise in-service training", quote := "must be supervised by a registered" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "d/2", some 39⟩, rules := [{ kind := .duty, who := "hospice", what := "maintain documentation of in-service training", refs := [⟨UsLaw.Cfr.T42.«s418.76», "d", some 37⟩], quote := "maintain documentation that demonstrates the requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "e", some 40⟩, rules := [{ kind := .duty, who := "registered nurse or supervised individual", what := "perform classroom and supervised practical training", refs := [⟨UsLaw.Cfr.T42.«s418.76», "b/1", some 8⟩], quote := "Classroom and supervised practical training must" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "f", some 41⟩, rules := [{ kind := .prohibition, who := "home health agency", what := "offer competency evaluation program", cond := ["disqualified under specified 2-year history"], refs := [⟨UsLaw.Cfr.T42.«s418.76», "f/1", some 42⟩, ⟨UsLaw.Cfr.T42.«s418.76», "f/2", some 43⟩, ⟨UsLaw.Cfr.T42.«s418.76», "f/3", some 44⟩, ⟨UsLaw.Cfr.T42.«s418.76», "f/4", some 45⟩, ⟨UsLaw.Cfr.T42.«s418.76», "f/5", some 46⟩, ⟨UsLaw.Cfr.T42.«s418.76», "f/6", some 47⟩, ⟨UsLaw.Cfr.T42.«s418.76», "f/7", some 48⟩], quote := "except by a home health agency" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "f/1", some 42⟩, rules := [{ kind := .other, who := "home health agency", what := "out of compliance with 484.80", refs := [⟨UsLaw.Cfr.T42.«s484.80», "", none⟩, ⟨UsLaw.Cfr.T42.«s418.76», "f", some 41⟩], quote := "out of compliance with the requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "f/2", some 43⟩, rules := [{ kind := .other, who := "home health agency", what := "permitted unqualified individual to furnish aide services", refs := [⟨UsLaw.Cfr.T42.«s484.80», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s418.76», "f", some 41⟩], quote := "Permitted an individual that does not" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "f/3", some 44⟩, rules := [{ kind := .other, who := "home health agency", what := "subjected to extended or partial extended survey", refs := [⟨UsLaw.Cfr.T42.«s418.76», "f", some 41⟩], quote := "subjected to an extended (or partial" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "f/4", some 45⟩, rules := [{ kind := .other, who := "home health agency", what := "assessed civil monetary penalty of 5000 dollars", amt := "at least $5000", refs := [⟨UsLaw.Cfr.T42.«s418.76», "f", some 41⟩], quote := "assessed a civil monetary penalty of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "f/5", some 46⟩, rules := [{ kind := .other, who := "home health agency", what := "had compliance deficiencies and temporary management appointed", refs := [⟨UsLaw.Cfr.T42.«s418.76», "f", some 41⟩], quote := "compliance deficiencies that endangered the health" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "f/6", some 47⟩, rules := [{ kind := .other, who := "home health agency", what := "had all or part Medicare payments suspended", refs := [⟨UsLaw.Cfr.T42.«s418.76», "f", some 41⟩], quote := "all or part of its Medicare" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "f/7", some 48⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "f/7/i", some 49⟩, rules := [{ kind := .other, who := "home health agency", what := "had Medicare participation terminated", refs := [⟨UsLaw.Cfr.T42.«s418.76», "f/7", some 48⟩], quote := "participation in the Medicare program terminated." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "f/7/ii", some 50⟩, rules := [{ kind := .other, who := "home health agency", what := "assessed penalty of 5000 dollars or more", amt := "at least $5000", refs := [⟨UsLaw.Cfr.T42.«s418.76», "f/7", some 48⟩], quote := "assessed a penalty of $5,000" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "f/7/iii", some 51⟩, rules := [{ kind := .other, who := "home health agency", what := "subjected to suspension of Medicare payments", refs := [⟨UsLaw.Cfr.T42.«s418.76», "f/7", some 48⟩], quote := "subjected to a suspension of Medicare" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "f/7/iv", some 52⟩, rules := [{ kind := .other, who := "home health agency", what := "operated under temporary management", refs := [⟨UsLaw.Cfr.T42.«s418.76», "f/7", some 48⟩], quote := "Operated under temporary management that was" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "f/7/v", some 53⟩, rules := [{ kind := .other, who := "home health agency", what := "closed or had patients transferred by State", refs := [⟨UsLaw.Cfr.T42.«s418.76», "f/7", some 48⟩], quote := "closed by CMS or the State" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "g/1", some 55⟩, rules := [{ kind := .duty, who := "registered nurse", what := "assign hospice aide to specific patient", quote := "Hospice aides are assigned to a" },
+        { kind := .duty, who := "registered nurse", what := "prepare written patient care instructions for aide", refs := [⟨UsLaw.Cfr.T42.«s418.76», "h/1", some 68⟩], quote := "Written patient care instructions for a" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "g/2", some 56⟩, rules := [{ kind := .duty, who := "hospice aide", what := "provide services meeting specified conditions", refs := [⟨UsLaw.Cfr.T42.«s418.76», "g/2/i", some 57⟩, ⟨UsLaw.Cfr.T42.«s418.76», "g/2/ii", some 58⟩, ⟨UsLaw.Cfr.T42.«s418.76», "g/2/iii", some 59⟩, ⟨UsLaw.Cfr.T42.«s418.76», "g/2/iv", some 60⟩], quote := "provides services that are" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "g/2/i", some 57⟩, rules := [{ kind := .other, who := "services", what := "ordered by interdisciplinary group", refs := [⟨UsLaw.Cfr.T42.«s418.76», "g/2", some 56⟩], quote := "Ordered by the interdisciplinary group." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "g/2/ii", some 58⟩, rules := [{ kind := .other, who := "services", what := "included in plan of care", refs := [⟨UsLaw.Cfr.T42.«s418.76», "g/2", some 56⟩], quote := "Included in the plan of care." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "g/2/iii", some 59⟩, rules := [{ kind := .other, who := "services", what := "permitted under State law for hospice aide", refs := [⟨UsLaw.Cfr.T42.«s418.76», "g/2", some 56⟩], quote := "Permitted to be performed under State" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "g/2/iv", some 60⟩, rules := [{ kind := .other, who := "services", what := "consistent with hospice aide training", refs := [⟨UsLaw.Cfr.T42.«s418.76», "g/2", some 56⟩], quote := "Consistent with the hospice aide training." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "g/3", some 61⟩, rules := [{ kind := .other, who := "hospice aide", what := "perform duties including personal care and procedures", refs := [⟨UsLaw.Cfr.T42.«s418.76», "g/3/i", some 62⟩, ⟨UsLaw.Cfr.T42.«s418.76», "g/3/ii", some 63⟩, ⟨UsLaw.Cfr.T42.«s418.76», "g/3/iii", some 64⟩, ⟨UsLaw.Cfr.T42.«s418.76», "g/3/iv", some 65⟩], quote := "duties of a hospice aide include" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "g/3/i", some 62⟩, rules := [{ kind := .other, who := "duties", what := "provision of hands-on personal care", refs := [⟨UsLaw.Cfr.T42.«s418.76», "g/3", some 61⟩], quote := "provision of hands-on personal care." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "g/3/ii", some 63⟩, rules := [{ kind := .other, who := "duties", what := "simple procedures as extension of therapy/nursing", refs := [⟨UsLaw.Cfr.T42.«s418.76», "g/3", some 61⟩], quote := "performance of simple procedures as an" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "g/3/iii", some 64⟩, rules := [{ kind := .other, who := "duties", what := "assistance in ambulation or exercises", refs := [⟨UsLaw.Cfr.T42.«s418.76», "g/3", some 61⟩], quote := "Assistance in ambulation or exercises." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "g/3/iv", some 65⟩, rules := [{ kind := .other, who := "duties", what := "assistance in administering ordinarily self-administered medications", refs := [⟨UsLaw.Cfr.T42.«s418.76», "g/3", some 61⟩], quote := "Assistance in administering medications that are" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "g/4", some 66⟩, rules := [{ kind := .duty, who := "hospice aide", what := "report patient changes and complete records", quote := "Hospice aides must report changes in" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "h/1", some 68⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "h/1/i", some 69⟩, rules := [{ kind := .duty, who := "registered nurse", what := "make on-site visit to home every 14 days", when := "no less frequently than every 14 days", quote := "make an on-site visit to the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "h/1/ii", some 70⟩, rules := [{ kind := .duty, who := "hospice", what := "make on-site visit to assess aide performing care", cond := ["area of concern noted by supervising nurse"], quote := "hospice must make an on-site visit" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "h/1/iii", some 71⟩, rules := [{ kind := .duty, who := "hospice", what := "conduct competency evaluation of deficient and related skills", cond := ["area of concern verified during visit"], refs := [⟨UsLaw.Cfr.T42.«s418.76», "c", some 31⟩], quote := "hospice must conduct, and the hospice" },
+        { kind := .duty, who := "hospice aide", what := "complete competency evaluation of deficient and related skills", cond := ["area of concern verified during visit"], refs := [⟨UsLaw.Cfr.T42.«s418.76», "c", some 31⟩], quote := "hospice aide must complete, a competency" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "h/2", some 72⟩, rules := [{ kind := .duty, who := "registered nurse", what := "make annual on-site visit to observe each aide", when := "annually", quote := "make an annual on-site visit to" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "h/3", some 73⟩, rules := [{ kind := .duty, who := "supervising nurse", what := "assess aide ability against outcome criteria", refs := [⟨UsLaw.Cfr.T42.«s418.76», "h/3/i", some 74⟩, ⟨UsLaw.Cfr.T42.«s418.76», "h/3/ii", some 75⟩, ⟨UsLaw.Cfr.T42.«s418.76», "h/3/iii", some 76⟩, ⟨UsLaw.Cfr.T42.«s418.76», "h/3/iv", some 77⟩, ⟨UsLaw.Cfr.T42.«s418.76», "h/3/v", some 78⟩], quote := "supervising nurse must assess an aide's" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "h/3/i", some 74⟩, rules := [{ kind := .other, who := "criteria", what := "following patient plan of care", refs := [⟨UsLaw.Cfr.T42.«s418.76», "h/3", some 73⟩], quote := "Following the patient's plan of care" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "h/3/ii", some 75⟩, rules := [{ kind := .other, who := "criteria", what := "creating successful interpersonal relationships", refs := [⟨UsLaw.Cfr.T42.«s418.76», "h/3", some 73⟩], quote := "Creating successful interpersonal relationships with the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "h/3/iii", some 76⟩, rules := [{ kind := .other, who := "criteria", what := "demonstrating competency with assigned tasks", refs := [⟨UsLaw.Cfr.T42.«s418.76», "h/3", some 73⟩], quote := "Demonstrating competency with assigned tasks." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "h/3/iv", some 77⟩, rules := [{ kind := .other, who := "criteria", what := "complying with infection control policies", refs := [⟨UsLaw.Cfr.T42.«s418.76», "h/3", some 73⟩], quote := "Complying with infection control policies and" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "h/3/v", some 78⟩, rules := [{ kind := .other, who := "criteria", what := "reporting changes in patient condition", refs := [⟨UsLaw.Cfr.T42.«s418.76», "h/3", some 73⟩], quote := "Reporting changes in the patient's condition." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "i", some 79⟩, rules := [{ kind := .permission, who := "individual", what := "furnish personal care services for hospice agency", refs := [⟨UsLaw.Cfr.T42.«s440.167», "", none⟩], quote := "individual may furnish personal care services" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "i/1", some 80⟩, rules := [{ kind := .duty, who := "individual", what := "be found competent by State before furnishing services", cond := ["regulated by the State"], when := "before furnishing personal care services", refs := [⟨UsLaw.Cfr.T42.«s418.76», "i", some 79⟩], quote := "must be found competent by the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "i/2", some 81⟩, rules := [{ kind := .permission, who := "hospice", what := "use Medicaid personal care benefit to routine extent", quote := "Services under the Medicaid personal care" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "i/3", some 82⟩, rules := [{ kind := .duty, who := "hospice", what := "coordinate aide and homemaker services with Medicaid", refs := [⟨UsLaw.Cfr.T42.«s418.76», "i", some 79⟩], quote := "coordinate its hospice aide and homemaker" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "j", some 83⟩, rules := [{ kind := .definition, who := "qualified homemaker", what := "individual meeting specified orientation or hospice aide", refs := [⟨UsLaw.Cfr.T42.«s418.76», "j/1", some 84⟩, ⟨UsLaw.Cfr.T42.«s418.76», "j/2", some 85⟩], quote := "qualified homemaker is" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "j/1", some 84⟩, rules := [{ kind := .other, who := "individual", what := "meets 418.202(g) and completed hospice orientation", refs := [⟨UsLaw.Cfr.T42.«s418.202», "g", some 6⟩, ⟨UsLaw.Cfr.T42.«s418.76», "j", some 83⟩], quote := "meets the standards in § 418.202(g)" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "j/2", some 85⟩, rules := [{ kind := .other, who := "hospice aide", what := "hospice aide as described in 418.76", refs := [⟨UsLaw.Cfr.T42.«s418.76», "j", some 83⟩], quote := "hospice aide as described in § 418.76." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "k/1", some 87⟩, rules := [{ kind := .duty, who := "member of the interdisciplinary group", what := "coordinate and supervise homemaker services", quote := "Homemaker services must be coordinated and" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "k/2", some 88⟩, rules := [{ kind := .duty, who := "member of the interdisciplinary group", what := "prepare instructions for homemaker duties", quote := "Instructions for homemaker duties must be" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.76», "k/3", some 89⟩, rules := [{ kind := .duty, who := "homemakers", what := "report all patient or family concerns to coordinator", refs := [⟨UsLaw.Cfr.T42.«s418.76», "k/1", some 87⟩], quote := "Homemakers must report all concerns about" }] }],
+    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82, some 83, some 84, some 85, some 87, some 88, some 89] }
+
+noncomputable def c_s418_78 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s418.78»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s418.78», "", none⟩, rules := [{ kind := .duty, who := "hospice", what := "use volunteers under supervision of designated employee", refs := [⟨UsLaw.Cfr.T42.«s418.78», "e", some 7⟩], quote := "hospice must use volunteers to the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.78», "a", some 0⟩, rules := [{ kind := .duty, who := "hospice", what := "maintain, document, and provide volunteer orientation and training", quote := "hospice must maintain, document, and provide" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.78», "b", some 1⟩, rules := [{ kind := .duty, who := "hospice", what := "use volunteers in administrative or direct care roles", quote := "Volunteers must be used in day-to-day" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.78», "c", some 2⟩, rules := [{ kind := .duty, who := "hospice", what := "document and demonstrate efforts to recruit/retain volunteers", quote := "document and demonstrate viable and ongoing" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.78», "d", some 3⟩, rules := [{ kind := .duty, who := "hospice", what := "document cost savings achieved through volunteers", refs := [⟨UsLaw.Cfr.T42.«s418.78», "d/1", some 4⟩, ⟨UsLaw.Cfr.T42.«s418.78», "d/2", some 5⟩, ⟨UsLaw.Cfr.T42.«s418.78», "d/3", some 6⟩], quote := "hospice must document the cost savings" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.78», "d/1", some 4⟩, rules := [{ kind := .duty, who := "hospice", what := "identify each volunteer-occupied position in documentation", refs := [⟨UsLaw.Cfr.T42.«s418.78», "d", some 3⟩], quote := "identification of each position that is" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.78», "d/2", some 5⟩, rules := [{ kind := .duty, who := "hospice", what := "document work time spent by volunteers", refs := [⟨UsLaw.Cfr.T42.«s418.78», "d", some 3⟩], quote := "work time spent by volunteers occupying" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.78», "d/3", some 6⟩, rules := [{ kind := .duty, who := "hospice", what := "estimate dollar costs of paid employees", refs := [⟨UsLaw.Cfr.T42.«s418.78», "d/1", some 4⟩, ⟨UsLaw.Cfr.T42.«s418.78», "d/2", some 5⟩], quote := "Estimates of the dollar costs that" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.78», "e", some 7⟩, rules := [{ kind := .duty, who := "volunteers", what := "provide services equaling at least 5 percent paid hours", amt := "at least 5 percent", quote := "Volunteers must provide day-to-day administrative" },
+        { kind := .duty, who := "hospice", what := "maintain records on volunteer use, services, and time", quote := "hospice must maintain records on the" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s419_1 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s419.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s419.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "Secretary", what := "establish prospective payment system for hospital outpatient department services", when := "on or after July 1, 2000", scope := "hospital outpatient departments", quote := "This part implements section 1833(t) of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.1», "b", some 1⟩, rules := [{ kind := .purpose, who := "subpart", what := "describe basis of payment and outline structure of OPPS regulations", quote := "This subpart describes the basis of payment" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s419_2 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s419.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s419.2», "a", some 0⟩, rules := [{ kind := .effect, who := "outpatient hospital service", what := "predetermined rates paid based on HCPCS codes per subparts C and D", quote := "predetermined amounts are paid for designated services" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.2», "b", some 1⟩, rules := [{ kind := .effect, who := "national payment rate", what := "national payment rate packages integral, ancillary, supportive operating/capital costs", refs := [⟨UsLaw.Cfr.T42.«s419.2», "b/1", some 2⟩, ⟨UsLaw.Cfr.T42.«s419.2», "b/2", some 3⟩, ⟨UsLaw.Cfr.T42.«s419.2», "b/3", some 4⟩, ⟨UsLaw.Cfr.T42.«s419.2», "b/4", some 5⟩, ⟨UsLaw.Cfr.T42.«s419.2», "b/5", some 6⟩, ⟨UsLaw.Cfr.T42.«s419.2», "b/6", some 7⟩, ⟨UsLaw.Cfr.T42.«s419.2», "b/7", some 8⟩, ⟨UsLaw.Cfr.T42.«s419.2», "b/8", some 9⟩, ⟨UsLaw.Cfr.T42.«s419.2», "b/9", some 10⟩, ⟨UsLaw.Cfr.T42.«s419.2», "b/10", some 11⟩, ⟨UsLaw.Cfr.T42.«s419.2», "b/11", some 12⟩, ⟨UsLaw.Cfr.T42.«s419.2», "b/12", some 13⟩, ⟨UsLaw.Cfr.T42.«s419.2», "b/13", some 14⟩, ⟨UsLaw.Cfr.T42.«s419.2», "b/14", some 15⟩, ⟨UsLaw.Cfr.T42.«s419.2», "b/15", some 16⟩, ⟨UsLaw.Cfr.T42.«s419.2», "b/16", some 17⟩, ⟨UsLaw.Cfr.T42.«s419.2», "b/17", some 18⟩, ⟨UsLaw.Cfr.T42.«s419.2», "b/18", some 19⟩], quote := "payment for which are packaged or conditionally" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.2», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.2», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.2», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.2», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.2», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.2», "b/6", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.2», "b/7", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.2», "b/8", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.2», "b/9", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.2», "b/10", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.2», "b/11", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.2», "b/12", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.2», "b/13", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.2», "b/14", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.2», "b/15", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.2», "b/16", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.2», "b/17", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.2», "b/18", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.2», "c", some 20⟩, rules := [{ kind := .exemption, who := "excluded costs", what := "specified costs are excluded from hospital outpatient prospective payment system", refs := [⟨UsLaw.Cfr.T42.«s419.2», "c/1", some 21⟩, ⟨UsLaw.Cfr.T42.«s419.2», "c/2", some 22⟩, ⟨UsLaw.Cfr.T42.«s419.2», "c/3", some 23⟩, ⟨UsLaw.Cfr.T42.«s419.2», "c/4", some 24⟩, ⟨UsLaw.Cfr.T42.«s419.2», "c/5", some 25⟩, ⟨UsLaw.Cfr.T42.«s419.2», "c/6", some 26⟩, ⟨UsLaw.Cfr.T42.«s419.2», "c/7", some 27⟩, ⟨UsLaw.Cfr.T42.«s419.2», "c/8", some 28⟩], quote := "The following costs are excluded from the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.2», "c/1", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.2», "c/2", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.2», "c/3", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.2», "c/4", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.2», "c/5", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.2», "c/6", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.2», "c/7", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.2», "c/8", some 28⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28] }
+
+noncomputable def c_s419_20 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s419.20»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s419.20», "a", some 0⟩, rules := [{ kind := .effect, who := "hospital OPPS", what := "applies to Medicare hospitals", exc := ["specified in (b)"], when := "services furnished on or after August 1, 2000", refs := [⟨UsLaw.Cfr.T42.«s419.20», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.20», "b/1", some 2⟩, rules := [{ kind := .exemption, who := "Maryland hospital cost-containment services", what := "excluded from hospital OPPS", quote := "are excluded from the hospital outpatient" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.20», "b/2", some 3⟩, rules := [{ kind := .exemption, who := "critical access hospitals", what := "excluded from hospital OPPS", quote := "Critical access hospitals (CAHs) are excluded" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.20», "b/3", some 4⟩, rules := [{ kind := .exemption, who := "hospital outside 50 States, DC, PR", what := "excluded from hospital OPPS", quote := "A hospital located outside one of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.20», "b/4", some 5⟩, rules := [{ kind := .exemption, who := "Indian Health Service hospital", what := "excluded from hospital OPPS", quote := "A hospital of the Indian Health" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.20», "b/5", some 6⟩, rules := [{ kind := .exemption, who := "rural emergency hospital", what := "excluded from hospital OPPS", quote := "A rural emergency hospital (REH)" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s419_21 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s419.21»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s419.21», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.21», "a", some 0⟩, rules := [{ kind := .right, who := "Medicare beneficiary", what := "hospital OPPS payment for designated Part B outpatient services", exc := ["described in § 419.22"], when := "furnished on or after July 1, 2000", refs := [⟨UsLaw.Cfr.T42.«s419.22», "", none⟩], quote := "Medicare Part B services furnished to" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.21», "b", some 1⟩, rules := [{ kind := .right, who := "Medicare beneficiary", what := "OPPS payment for designated Part B inpatient services", exc := ["described in § 419.22"], when := "furnished on or after July 1, 2000", refs := [⟨UsLaw.Cfr.T42.«s419.22», "", none⟩], quote := "Services designated by the Secretary that" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.21», "c", some 2⟩, rules := [{ kind := .right, who := "CMHC", what := "OPPS payment for partial hospitalization and intensive outpatient services", exc := ["described in § 419.22"], when := "furnished on or after July 1, 2000", refs := [⟨UsLaw.Cfr.T42.«s419.22», "", none⟩], quote := "Partial hospitalization services and intensive outpatient" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.21», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.21», "d/1", some 4⟩, rules := [{ kind := .right, who := "HHA or hospice", what := "OPPS payment for antigens to non-plan patients", exc := ["described in § 419.22"], when := "furnished on or after July 1, 2000", refs := [⟨UsLaw.Cfr.T42.«s419.22», "", none⟩], quote := "Antigens." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.21», "d/2", some 5⟩, rules := [{ kind := .right, who := "HHA or hospice", what := "OPPS payment for splints and casts to non-plan patients", exc := ["described in § 419.22"], when := "furnished on or after July 1, 2000", refs := [⟨UsLaw.Cfr.T42.«s419.22», "", none⟩], quote := "Splints and casts." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.21», "d/3", some 6⟩, rules := [{ kind := .right, who := "HHA or hospice", what := "OPPS payment for hepatitis B vaccine to non-plan patients", exc := ["described in § 419.22"], when := "furnished on or after July 1, 2000", refs := [⟨UsLaw.Cfr.T42.«s419.22», "", none⟩], quote := "Hepatitis B vaccine." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.21», "e/1", some 8⟩, rules := [{ kind := .right, who := "individual", what := "OPPS payment for initial preventive physical examination", cond := ["performed <= 6 months after initial Part B"], exc := ["described in § 419.22"], when := "January 1, 2005 through December 31, 2008", refs := [⟨UsLaw.Cfr.T42.«s410.16», "", none⟩, ⟨UsLaw.Cfr.T42.«s419.22», "", none⟩], quote := "an initial preventive physical examination, as defined" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.21», "e/2", some 9⟩, rules := [{ kind := .right, who := "individual", what := "OPPS payment for initial preventive physical examination", cond := ["performed <= 12 months after Part B enrollment"], exc := ["described in § 419.22"], when := "effective January 1, 2009", refs := [⟨UsLaw.Cfr.T42.«s410.16», "", none⟩, ⟨UsLaw.Cfr.T42.«s419.22», "", none⟩], quote := "an initial preventive physical examination, as defined" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9] }
+
+noncomputable def c_s419_22 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s419.22»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s419.22», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.22», "a", some 0⟩, rules := [{ kind := .prohibition, who := "CMS", what := "paying under OPPS for fee schedule physician services", exc := ["packaged as part of bundled payment"], refs := [⟨UsLaw.Cfr.T42.«s415.102», "a", some 0⟩], quote := "Physician services that meet the requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.22», "b", some 1⟩, rules := [{ kind := .prohibition, who := "CMS", what := "paying under OPPS for nurse practitioner or specialist services", exc := ["packaged as part of bundled payment"], quote := "Nurse practitioner and clinical nurse specialist" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.22», "c", some 2⟩, rules := [{ kind := .prohibition, who := "CMS", what := "paying under OPPS for physician assistant services", exc := ["packaged as part of bundled payment"], quote := "Physician assistant services, as defined in" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.22», "d", some 3⟩, rules := [{ kind := .prohibition, who := "CMS", what := "paying under OPPS for certified nurse-midwife services", exc := ["packaged as part of bundled payment"], quote := "Certified nurse-midwife services, as defined in" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.22», "e", some 4⟩, rules := [{ kind := .prohibition, who := "CMS", what := "paying under OPPS for qualified psychologist services", exc := ["packaged as part of bundled payment"], quote := "Services of qualified psychologists, as defined" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.22», "f", some 5⟩, rules := [{ kind := .prohibition, who := "CMS", what := "paying under OPPS for anesthetist services", exc := ["packaged as part of bundled payment"], refs := [⟨UsLaw.Cfr.T42.«s410.69», "", none⟩], quote := "Services of an anesthetist as defined" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.22», "g", some 6⟩, rules := [{ kind := .prohibition, who := "CMS", what := "paying under OPPS for clinical social worker services", exc := ["packaged as part of bundled payment"], quote := "Clinical social worker services as defined" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.22», "h", some 7⟩, rules := [{ kind := .prohibition, who := "CMS", what := "paying under OPPS for physical, speech, occupational therapy", exc := ["packaged as part of bundled payment"], quote := "Physical therapy services, speech-language pathology services," }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.22», "i", some 8⟩, rules := [{ kind := .prohibition, who := "CMS", what := "paying under OPPS for ambulance services", exc := ["packaged as part of bundled payment"], quote := "Ambulance services, as described in section" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.22», "j", some 9⟩, rules := [{ kind := .prohibition, who := "CMS", what := "paying under OPPS for prosthetic and orthotic devices", exc := ["provided in § 419.2(b)(11)", "packaged bundled payment"], refs := [⟨UsLaw.Cfr.T42.«s419.2», "b/11", some 12⟩], quote := "Except as provided in § 419.2(b)(11)," }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.22», "k", some 10⟩, rules := [{ kind := .prohibition, who := "CMS", what := "paying under OPPS for take-home durable medical equipment", exc := ["provided in § 419.2(b)(10)", "packaged bundled payment"], refs := [⟨UsLaw.Cfr.T42.«s419.2», "b/10", some 11⟩], quote := "Except as provided in § 419.2(b)(10)," }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.22», "l", some 11⟩, rules := [{ kind := .prohibition, who := "CMS", what := "paying under OPPS for clinical diagnostic laboratory tests", exc := ["provided in § 419.2(b)(17)", "packaged bundled payment"], refs := [⟨UsLaw.Cfr.T42.«s419.2», "b/17", some 18⟩], quote := "Except as provided in § 419.2(b)(17)," }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.22», "m/1", some 13⟩, rules := [{ kind := .prohibition, who := "CMS", what := "paying under OPPS for specified ESRD services", exc := ["packaged as part of bundled payment"], when := "on or before December 31, 2010", quote := "Services provided on or before December" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.22», "m/2", some 14⟩, rules := [{ kind := .prohibition, who := "CMS", what := "paying under OPPS for ESRD renal dialysis services", exc := ["packaged as part of bundled payment"], when := "on or after January 1, 2011", quote := "Renal dialysis services provided on or" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.22», "n", some 15⟩, rules := [{ kind := .duty, who := "Secretary", what := "eliminate inpatient care list through 3-year transition", when := "beginning January 1, 2026 until January 1, 2029", quote := "the Secretary shall eliminate the list" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.22», "o", some 16⟩, rules := [{ kind := .prohibition, who := "CMS", what := "paying under OPPS for arranged SNF resident services", exc := ["packaged as part of bundled payment"], refs := [⟨UsLaw.Cfr.T42.«s411.15», "p", some 83⟩], quote := "Hospital outpatient services furnished to SNF" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.22», "p", some 17⟩, rules := [{ kind := .prohibition, who := "CMS", what := "paying under OPPS for statutory non-covered services", exc := ["packaged as part of bundled payment"], quote := "Services that are not covered by" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.22», "q", some 18⟩, rules := [{ kind := .prohibition, who := "CMS", what := "paying under OPPS for not reasonable/necessary services", exc := ["packaged as part of bundled payment"], quote := "Services that are not reasonable or" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.22», "r", some 19⟩, rules := [{ kind := .prohibition, who := "CMS", what := "paying OPPS for § 419.21(b) non-billing hospital services", exc := ["packaged as part of bundled payment"], refs := [⟨UsLaw.Cfr.T42.«s419.21», "b", some 1⟩], quote := "Services defined in § 419.21(b) that" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.22», "s", some 20⟩, rules := [{ kind := .prohibition, who := "CMS", what := "paying under OPPS for mammography services", exc := ["packaged as part of bundled payment"], when := "screening after 2003-12-07; diagnostic after 2004-12-31", quote := "Effective December 8, 2003, screening" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.22», "t", some 21⟩, rules := [{ kind := .prohibition, who := "CMS", what := "paying under OPPS for annual wellness visit", exc := ["packaged as part of bundled payment"], when := "effective January 1, 2011", refs := [⟨UsLaw.Cfr.T42.«s410.15», "", none⟩], quote := "Effective January 1, 2011, annual" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.22», "u", some 22⟩, rules := [{ kind := .prohibition, who := "CMS", what := "paying OPPS for outpatient diabetes self-management training", exc := ["packaged as part of bundled payment"], quote := "Outpatient diabetes self-management training." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.22», "v", some 23⟩, rules := [{ kind := .prohibition, who := "CMS", what := "paying under OPPS for non-excepted items/services", exc := ["packaged as part of bundled payment"], when := "effective January 1, 2017", refs := [⟨UsLaw.Cfr.T42.«s419.48», "a", some 0⟩], quote := "Effective January 1, 2017, items" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.22», "w", some 24⟩, rules := [{ kind := .prohibition, who := "CMS", what := "paying OPPS for marriage and family therapist services", exc := ["packaged as part of bundled payment"], quote := "Services of marriage and family therapists," }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.22», "x", some 25⟩, rules := [{ kind := .prohibition, who := "CMS", what := "paying under OPPS for mental health counselor services", exc := ["packaged as part of bundled payment"], quote := "Services of mental health counselors, as" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
+
+noncomputable def c_s419_23 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s419.23»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s419.23», "", none⟩, rules := [] }],
+    worded := [none] }
+
+noncomputable def c_s419_30 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s419.30»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s419.30», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.30», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "CMS", what := "include Trust Fund payable amounts in 1999 target", refs := [⟨UsLaw.Cfr.T42.«s419.30», "a", some 0⟩], quote := "CMS estimates the aggregate amount that" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.30», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "CMS", what := "include beneficiary coinsurance amounts in 1999 target", refs := [⟨UsLaw.Cfr.T42.«s419.30», "a", some 0⟩], quote := "The total amounts of coinsurance that" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.30», "b", some 3⟩, rules := [{ kind := .procedure, who := "CMS", what := "determine aggregate amount ignoring Part B deductible", refs := [⟨UsLaw.Cfr.T42.«s419.30», "a", some 0⟩], quote := "determined as though the deductible required" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s419_31 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s419.31»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s419.31», "a/1", some 1⟩, rules := [{ kind := .effect, who := "APC group", what := "items within group not comparable if max > 2*min", exc := ["specified in paragraph (a)(2)"], refs := [⟨UsLaw.Cfr.T42.«s419.31», "a/2", some 2⟩], quote := "items and services within a group" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.31», "a/2", some 2⟩, rules := [{ kind := .power, who := "CMS", what := "grant exceptions to 2 times cost rule", exc := ["orphan drug or biological under FFDCA 526"], refs := [⟨UsLaw.Cfr.T42.«s419.31», "a/1", some 1⟩], quote := "CMS may make exceptions to the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.31», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.31», "b/1", some 5⟩, rules := [{ kind := .procedure, who := "CMS", what := "determine geometric mean costs from 1996 claims", quote := "CMS determines the geometric mean costs" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.31», "b/2", some 6⟩, rules := [{ kind := .procedure, who := "CMS", what := "assign APC weighting factor reflecting relative geometric costs", quote := "CMS assigns to each APC group" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.31», "c/1", some 8⟩, rules := [{ kind := .definition, who := "labor-related portion", what := "portion of hospital outpatient costs determined labor-related", refs := [⟨UsLaw.Cfr.T42.«s419.31», "b/1", some 5⟩], quote := "“labor-related portion” of hospital outpatient" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.31», "c/2", some 9⟩, rules := [{ kind := .procedure, who := "CMS", what := "standardize geometric mean costs adjusting geographic labor", refs := [⟨UsLaw.Cfr.T42.«s419.31», "b/1", some 5⟩], quote := "CMS standardizes the geometric mean costs" }] }],
+    worded := [some 1, some 2, some 3, some 5, some 6, some 8, some 9] }
+
+noncomputable def c_s419_32 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s419.32»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s419.32», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.32», "a", some 0⟩, rules := [{ kind := .procedure, who := "CMS", what := "calculate 1999 conversion factor matching base expenditure", refs := [⟨UsLaw.Cfr.T42.«s419.30», "", none⟩, ⟨UsLaw.Cfr.T42.«s419.43», "d", some 6⟩, ⟨UsLaw.Cfr.T42.«s419.43», "e", some 32⟩], quote := "CMS calculates a conversion factor in" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.32», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.32», "b/1/i", some 3⟩, rules := [{ kind := .effect, who := "conversion factor", what := "adjusted by inpatient market basket minus 1 percentage point", when := "calendar year 2000", quote := "by the hospital inpatient market basket" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.32», "b/1/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.32», "b/1/ii/A", some 5⟩, rules := [{ kind := .effect, who := "conversion factor", what := "adjusted by market basket minus 1 percentage point", when := "January 1, 2001 to March 31, 2001", quote := "by the hospital inpatient market basket" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.32», "b/1/ii/B", some 6⟩, rules := [{ kind := .effect, who := "conversion factor", what := "adjusted by market basket plus 0.32 percent allowance", when := "April 1, 2001 to December 31, 2001", quote := "by the hospital inpatient market basket" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.32», "b/1/iii", some 7⟩, rules := [{ kind := .effect, who := "conversion factor", what := "adjusted by market basket minus 1 percentage point", when := "portion of CY 2002 affected", refs := [⟨UsLaw.Cfr.T42.«s419.32», "b/1/ii/B", some 6⟩], quote := "by the hospital inpatient market basket" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.32», "b/1/iv/A", some 9⟩, rules := [{ kind := .effect, who := "conversion factor", what := "adjusted by OPD fee schedule increase factor", when := "calendar year 2003 and subsequent years", refs := [⟨UsLaw.Cfr.T42.«s419.32», "b/1/iv/B", some 10⟩], quote := "by the OPD fee schedule increase" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.32», "b/1/iv/B", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.32», "b/1/iv/B/1", some 11⟩, rules := [{ kind := .effect, who := "increase factor", what := "reduced by 0.25 percentage point", when := "calendar year 2010", amt := "-0.0025", quote := "For calendar year 2010, 0.25" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.32», "b/1/iv/B/2", some 12⟩, rules := [{ kind := .effect, who := "increase factor", what := "reduced by 0.25 percentage point", when := "calendar year 2011", amt := "-0.0025", quote := "For calendar year 2011, 0.25" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.32», "b/1/iv/B/3", some 13⟩, rules := [{ kind := .effect, who := "increase factor", what := "reduced by MFP adjustment and 0.1 percentage point", when := "calendar year 2012", amt := "-0.001", quote := "a multifactor productivity adjustment (as determined" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.32», "b/1/iv/B/4", some 14⟩, rules := [{ kind := .effect, who := "increase factor", what := "reduced by MFP adjustment and 0.1 percentage point", when := "calendar year 2013", amt := "-0.001", quote := "a multifactor productivity adjustment (as determined" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.32», "b/1/iv/B/5", some 15⟩, rules := [{ kind := .effect, who := "increase factor", what := "reduced by MFP adjustment and 0.3 percentage point", when := "calendar year 2014", amt := "-0.003", quote := "a multifactor productivity adjustment (as determined" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.32», "b/1/iv/B/6", some 16⟩, rules := [{ kind := .effect, who := "increase factor", what := "reduced by MFP adjustment and 0.2 percentage point", when := "calendar year 2015", amt := "-0.002", quote := "a multifactor productivity adjustment (as determined" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.32», "b/1/iv/B/7", some 17⟩, rules := [{ kind := .effect, who := "increase factor", what := "reduced by MFP adjustment and 0.2 percentage point", when := "calendar year 2016", amt := "-0.002", quote := "a multifactor productivity adjustment (as determined" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.32», "b/1/iv/B/8", some 18⟩, rules := [{ kind := .effect, who := "increase factor", what := "reduced by MFP adjustment and 0.75 percentage point", when := "calendar year 2017", amt := "-0.0075", quote := "a multiproductivity adjustment (as determined by" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.32», "b/1/iv/B/9", some 19⟩, rules := [{ kind := .effect, who := "increase factor", what := "reduced by MFP adjustment and 0.75 percentage point", when := "calendar year 2018", amt := "-0.0075", quote := "a multiproductivity adjustment (as determined by" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.32», "b/1/iv/B/10", some 20⟩, rules := [{ kind := .effect, who := "increase factor", what := "reduced by MFP adjustment and 0.75 percentage point", when := "calendar year 2019", amt := "-0.0075", quote := "a multifactor productivity adjustment (as determined" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.32», "b/1/iv/B/11", some 21⟩, rules := [{ kind := .effect, who := "increase factor", what := "reduced by multifactor productivity adjustment", when := "calendar years 2020 through 2025", quote := "For calendar year 2020 through calendar" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.32», "b/1/iv/B/12", some 22⟩, rules := [{ kind := .effect, who := "increase factor", what := "reduced by MFP and 0.5 percentage point", exc := ["CCN effective Jan 2, 2018 or later"], when := "CY 2026 until reduction reaches $7.769B", amt := "-0.005", quote := "a multifactor productivity adjustment (as determined" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.32», "b/2", some 23⟩, rules := [{ kind := .power, who := "CMS", what := "substitute outpatient market basket percentage increase", when := "beginning in calendar year 2000", refs := [⟨UsLaw.Cfr.T42.«s419.32», "b", some 1⟩], quote := "CMS may substitute for the hospital" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.32», "c", some 24⟩, rules := [{ kind := .effect, who := "OPPS payment rate", what := "conversion factor * relative weight", refs := [⟨UsLaw.Cfr.T42.«s419.32», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s419.32», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s419.31», "b", some 4⟩], quote := "is the product of the conversion" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.32», "d/1", some 26⟩, rules := [{ kind := .procedure, who := "CMS", what := "adjust conversion factor to ensure budget neutrality", refs := [⟨UsLaw.Cfr.T42.«s419.50», "a", some 0⟩], quote := "CMS adjusts the conversion factor as" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.32», "d/2", some 27⟩, rules := [{ kind := .procedure, who := "CMS", what := "exclude MMA s.621 expenditures when determining adjustments", when := "2004 and 2005", quote := "CMS will not take into account" }] }],
+    worded := [none, some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 26, some 27] }
+
+noncomputable def c_s419_40 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s419.40»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s419.40», "a", some 0⟩, rules := [{ kind := .effect, who := "APC group", what := "predetermined copayment amount and program payment percentage apply", refs := [⟨UsLaw.Cfr.T42.«s419.32», "", none⟩, ⟨UsLaw.Cfr.T42.«s419.41», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s419.41», "b", some 4⟩], quote := "there is a predetermined beneficiary copayment" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.40», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.40», "b/1", some 2⟩, rules := [{ kind := .definition, who := "coinsurance percentage", what := "max(unadjusted copayment / annual APC rate, 0.20)", quote := "difference between the program payment percentage" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.40», "b/2", some 3⟩, rules := [{ kind := .definition, who := "program payment percentage", what := "min((APC rate - unadjusted copayment) / APC rate, 0.80)", quote := "program payment percentage is calculated as" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.40», "b/3", some 4⟩, rules := [{ kind := .definition, who := "unadjusted copayment amount", what := "20% of 1996 wage-adjusted median charges updated to 1999", amt := "20%", quote := "Unadjusted copayment amount is calculated as" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.40», "c", some 5⟩, rules := [{ kind := .effect, who := "copayment amount", what := "copayment <= inpatient hospital deductible for that year", quote := "cannot exceed the amount of the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s419_41 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s419.41»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s419.41», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.41», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.41», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "CMS", what := "standardize 1996 hospital charges for APC group services", quote := "Standardizes 1996 hospital charges for" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.41», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "CMS", what := "identify median wage-neutralized 1996 charges for each APC group", quote := "Identifies the median of the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.41», "a/3", some 3⟩, rules := [{ kind := .effect, who := "unadjusted beneficiary copayment amount", what := "= 20 percent of median charge times actuarial projection", quote := "The result is the unadjusted" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.41», "b", some 4⟩, rules := [{ kind := .procedure, who := "CMS", what := "calculate annually program payment percentage for every APC group", refs := [⟨UsLaw.Cfr.T42.«s419.32», "", none⟩], quote := "CMS calculates annually the program" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.41», "c", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.41», "c/1", some 6⟩, rules := [{ kind := .procedure, who := "CMS", what := "make wage index adjustment", refs := [⟨UsLaw.Cfr.T42.«s419.43», "", none⟩], quote := "Makes the wage index adjustment" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.41», "c/2", some 7⟩, rules := [{ kind := .procedure, who := "CMS", what := "subtract applicable Part B deductible", refs := [⟨UsLaw.Cfr.T42.«s410.160», "", none⟩], quote := "Subtracts the amount of the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.41», "c/3", some 8⟩, rules := [{ kind := .effect, who := "preliminary Medicare program payment amount", what := "= remainder times program payment percentage", quote := "Multiplies the remainder by the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.41», "c/4", some 9⟩, rules := [{ kind := .effect, who := "copayment amount", what := "= amount under (c)(2) minus program payment amount", refs := [⟨UsLaw.Cfr.T42.«s419.41», "c/2", some 7⟩], quote := "Subtracts the program payment amount" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.41», "c/4/i", some 10⟩, rules := [{ kind := .prohibition, who := "CMS", what := "allow APC copayment amount to exceed inpatient hospital deductible", refs := [⟨UsLaw.Cfr.T42.«s409.82», "", none⟩], quote := "cannot exceed the amount of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.41», "c/4/i/A", some 11⟩, rules := [{ kind := .effect, who := "single drug or biological copayment", what := "aggregate multiple APC copayments on same day as one", when := "on or after January 1, 2001", quote := "will be aggregated and treated" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.41», "c/4/i/B", some 12⟩, rules := [{ kind := .effect, who := "drug or biological copayment", what := "aggregate with administration APC copayment as one APC copayment", when := "on or after July 1, 2001", quote := "will be aggregated with the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.41», "c/4/ii", some 13⟩, rules := [{ kind := .prohibition, who := "CMS", what := "allow national unadjusted coinsurance rate to exceed 57 percent", when := "April 1, 2001 through December 31, 2001", quote := "cannot exceed 57 percent of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.41», "c/4/iii", some 14⟩, rules := [{ kind := .prohibition, who := "CMS", what := "allow national unadjusted coinsurance rate to exceed specified percentages", quote := "cannot exceed 55 percent in" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.41», "c/4/iv", some 15⟩, rules := [{ kind := .procedure, who := "CMS", what := "compute copayment amount excluding specified adjustments", refs := [⟨UsLaw.Cfr.T42.«s419.43», "d", some 6⟩, ⟨UsLaw.Cfr.T42.«s419.43», "e", some 32⟩, ⟨UsLaw.Cfr.T42.«s419.43», "f", some 33⟩, ⟨UsLaw.Cfr.T42.«s419.43», "h", some 48⟩], quote := "The copayment amount is computed" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.41», "c/5", some 16⟩, rules := [{ kind := .effect, who := "final Medicare program payment amount", what := "= preliminary payment plus excess copayment over inpatient deductible", refs := [⟨UsLaw.Cfr.T42.«s419.41», "c/3", some 8⟩], quote := "Adds the amount by which" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.41», "d", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.41», "d/1", some 18⟩, rules := [{ kind := .procedure, who := "CMS", what := "determine payment rate for unpackaged non-rebatable drug or biological", quote := "Determines the payment rate for" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.41», "d/2", some 19⟩, rules := [{ kind := .procedure, who := "CMS", what := "subtract applicable Part B deductible from payment rate", refs := [⟨UsLaw.Cfr.T42.«s410.160», "", none⟩, ⟨UsLaw.Cfr.T42.«s419.41», "d/1", some 18⟩], quote := "Subtracts from the amount determined" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.41», "d/3", some 20⟩, rules := [{ kind := .effect, who := "beneficiary's copayment amount", what := "= 20 percent of payment rate less deductible", refs := [⟨UsLaw.Cfr.T42.«s419.41», "d/1", some 18⟩, ⟨UsLaw.Cfr.T42.«s419.41», "d/2", some 19⟩], quote := "This is the beneficiary's copayment" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.41», "d/4", some 21⟩, rules := [{ kind := .effect, who := "preliminary program amount", what := "= payment rate less deductible minus copayment amount", refs := [⟨UsLaw.Cfr.T42.«s419.41», "d/1", some 18⟩, ⟨UsLaw.Cfr.T42.«s419.41», "d/2", some 19⟩, ⟨UsLaw.Cfr.T42.«s419.41», "d/3", some 20⟩], quote := "This amount is the preliminary" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.41», "d/5", some 22⟩, rules := [{ kind := .effect, who := "final Medicare program payment amount", what := "= preliminary program amount plus excess copayment over inpatient deductible", refs := [⟨UsLaw.Cfr.T42.«s419.41», "d/4", some 21⟩], quote := "This amount is the final" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.41», "e", some 23⟩, rules := [{ kind := .effect, who := "copayment and Medicare program payment amounts", what := "apply amounts determined under §§ 410.152(m) and 489.30(b)(6)", cond := ["rebatable unpackaged drug on or after April 1, 2023"], refs := [⟨UsLaw.Cfr.T42.«s410.152», "m", some 83⟩, ⟨UsLaw.Cfr.T42.«s489.30», "b/6", some 13⟩, ⟨UsLaw.Cfr.T42.«s419.41», "c/4/i", some 10⟩, ⟨UsLaw.Cfr.T42.«s419.41», "d", some 17⟩], quote := "the copayment and Medicare program" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.41», "f", some 24⟩, rules := [{ kind := .effect, who := "qualifying biosimilar payment amount", what := "= amount determined in § 414.904(j)(2)", refs := [⟨UsLaw.Cfr.T42.«s414.902», "", none⟩, ⟨UsLaw.Cfr.T42.«s414.904», "j/2", some 91⟩], quote := "the payment amount for such" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.41», "g", some 25⟩, rules := [{ kind := .effect, who := "biosimilar biological product payment amount", what := "= amount determined in § 414.904(e)(4)(ii)", when := "on or after July 1, 2024", refs := [⟨UsLaw.Cfr.T42.«s414.902», "", none⟩, ⟨UsLaw.Cfr.T42.«s414.904», "e/4/ii", some 58⟩], quote := "payment amount for a biosimilar" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.41», "h", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.41», "h/1", some 27⟩, rules := [{ kind := .procedure, who := "CMS", what := "determine ASP or mean unit cost for therapeutic radiopharmaceutical", quote := "Determines the average sales price" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.41», "h/2", some 28⟩, rules := [{ kind := .procedure, who := "CMS", what := "subtract applicable Part B deductible from amount under (h)(1)", refs := [⟨UsLaw.Cfr.T42.«s410.160», "", none⟩, ⟨UsLaw.Cfr.T42.«s419.41», "h/1", some 27⟩], quote := "Subtracts from the amount determined" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.41», "h/3", some 29⟩, rules := [{ kind := .effect, who := "beneficiary's copayment amount", what := "= 20 percent of amount under (h)(1) less deductible", refs := [⟨UsLaw.Cfr.T42.«s419.41», "h/1", some 27⟩, ⟨UsLaw.Cfr.T42.«s419.41», "h/2", some 28⟩], quote := "This is the beneficiary's copayment" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.41», "h/4", some 30⟩, rules := [{ kind := .effect, who := "preliminary program amount", what := "= amount under (h)(1) less deductible minus copayment amount", refs := [⟨UsLaw.Cfr.T42.«s419.41», "h/1", some 27⟩, ⟨UsLaw.Cfr.T42.«s419.41», "h/2", some 28⟩, ⟨UsLaw.Cfr.T42.«s419.41», "h/3", some 29⟩], quote := "This amount is the preliminary" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.41», "h/5", some 31⟩, rules := [{ kind := .effect, who := "final Medicare program payment amount", what := "= preliminary program amount plus excess copayment over inpatient deductible", refs := [⟨UsLaw.Cfr.T42.«s419.41», "h/4", some 30⟩], quote := "This amount is the final" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.41», "i", some 32⟩, rules := [{ kind := .procedure, who := "CMS", what := "calculate payment and copayment amounts for diagnostic radiopharmaceutical", refs := [⟨UsLaw.Cfr.T42.«s410.160», "", none⟩, ⟨UsLaw.Cfr.T42.«s419.64», "", none⟩], quote := "to calculate the program payment" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.41», "j", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.41», "j/1", some 39⟩, rules := [{ kind := .effect, who := "DCAPS payment amount", what := "determine using section 1847A and part 414 subpart K", cond := ["ASP data is available"], refs := [⟨UsLaw.Cfr.T42.«s410.64», "", none⟩], quote := "payment amount is determined using" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.41», "j/2", some 40⟩, rules := [{ kind := .effect, who := "DCAPS payment amount", what := "= lesser of median generic NADAC or lowest brand NADAC", cond := ["ASP data is not available"], refs := [⟨UsLaw.Cfr.T42.«s410.64», "", none⟩], quote := "payment amount is determined according" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.41», "j/3", some 41⟩, rules := [{ kind := .effect, who := "DCAPS payment amount", what := "= lesser of median generic FSS or lowest brand FSS", cond := ["ASP and NADAC prices not available"], quote := "payment amount is determined according" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.41», "j/4", some 42⟩, rules := [{ kind := .effect, who := "DCAPS payment amount", what := "= WAC plus statutory percentage, then invoice price", cond := ["ASP, NADAC, and FSS prices not available"], refs := [⟨UsLaw.Cfr.T42.«s410.64», "", none⟩], quote := "payment amount is WAC plus" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 38, some 39, some 40, some 41, some 42] }
+
+noncomputable def c_s419_42 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s419.42»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s419.42», "a", some 0⟩, rules := [{ kind := .permission, who := "hospital", what := "elect to reduce coinsurance for any or all APC groups", quote := "may elect to reduce coinsurance" },
+        { kind := .prohibition, who := "hospital", what := "reduce copayment amounts for only some services within same group", quote := "may not elect to reduce" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.42», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.42», "b/1", some 2⟩, rules := [{ kind := .duty, who := "hospital", what := "notify fiscal intermediary of reduced coinsurance election by June 1, 2000", when := "period July 1, 2000 through December 31, 2000", quote := "A hospital must notify its" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.42», "b/2", some 3⟩, rules := [{ kind := .duty, who := "hospital", what := "notify fiscal intermediary of election by December 1 preceding calendar year", quote := "December 1 preceding the beginning" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.42», "c", some 4⟩, rules := [{ kind := .duty, who := "hospital", what := "document election identifying APCs and selected copayment amounts", quote := "The hospital's election must be" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.42», "d", some 5⟩, rules := [{ kind := .effect, who := "reduced coinsurance election", what := "remains in effect unchanged during election year", quote := "The election of reduced coinsurance" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.42», "e", some 6⟩, rules := [{ kind := .permission, who := "hospital", what := "elect copayment amount subject to statutory minimum floors", refs := [⟨UsLaw.Cfr.T42.«s419.32», "", none⟩, ⟨UsLaw.Cfr.T42.«s419.43», "h", some 48⟩], quote := "may elect a copayment amount" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.42», "f", some 7⟩, rules := [{ kind := .permission, who := "hospital", what := "advertise and disseminate information concerning elected reduced coinsurance", quote := "may advertise and otherwise disseminate" },
+        { kind := .duty, who := "hospital", what := "include required restrictions and notices in all advertisements and information", quote := "All advertisements and information furnished" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s419_43 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s419.43»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s419.43», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.43», "a", some 0⟩, rules := [{ kind := .duty, who := "CMS", what := "adjust labor portion of APC payment and copayment", refs := [⟨UsLaw.Cfr.T42.«s419.31», "c/1", some 8⟩], quote := "CMS determines national prospective payment rates" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.43», "b", some 1⟩, rules := [{ kind := .duty, who := "CMS", what := "determine labor-related portion under § 419.31(c)(1)", refs := [⟨UsLaw.Cfr.T42.«s419.31», "c/1", some 8⟩], quote := "CMS determines the portion of hospital" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.43», "c/1", some 3⟩, rules := [{ kind := .duty, who := "CMS", what := "use Part 412 inpatient wage index", refs := [⟨UsLaw.Cfr.T42.«s419.43», "a", some 0⟩], quote := "CMS uses the hospital inpatient prospective" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.43», "c/2", some 4⟩, rules := [{ kind := .effect, who := "wage index factor", what := "not be less than 1.00", when := "beginning January 1, 2011", scope := "frontier State hospital outpatient department", refs := [⟨UsLaw.Cfr.T42.«s419.43», "c/1", some 3⟩, ⟨UsLaw.Cfr.T42.«s412.64», "m", some 117⟩], quote := "may not be less than 1.00" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.43», "c/3", some 5⟩, rules := [{ kind := .effect, who := "additional payments under paragraph (c)(2)", what := "not implemented in budget neutral manner", refs := [⟨UsLaw.Cfr.T42.«s419.43», "c/2", some 4⟩], quote := "are not implemented in a budget" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.43», "d", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.43», "d/1/i", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.43», "d/1/i/A", some 9⟩, rules := [{ kind := .effect, who := "charges threshold base", what := "include Medicare OPD payment under § 419.32(c)", refs := [⟨UsLaw.Cfr.T42.«s419.32», "c", some 24⟩], quote := "The applicable Medicare hospital outpatient payment" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.43», "d/1/i/B", some 10⟩, rules := [{ kind := .effect, who := "charges threshold base", what := "include transitional pass-through payment under § 419.66", refs := [⟨UsLaw.Cfr.T42.«s419.66», "", none⟩], quote := "Any transitional pass-through payment under" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.43», "d/1/ii", some 11⟩, rules := [{ kind := .power, who := "CMS", what := "provide outlier payment and specify fixed dollar amount", refs := [⟨UsLaw.Cfr.T42.«s419.32», "c", some 24⟩, ⟨UsLaw.Cfr.T42.«s419.66», "", none⟩], quote := "At the option of CMS, a" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.43», "d/3/ii", some 15⟩, rules := [{ kind := .definition, who := "applicable percentage", what := "percentage specified by CMS up to cap", refs := [⟨UsLaw.Cfr.T42.«s419.43», "d/1/ii", some 11⟩], quote := "the term “applicable percentage” means" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.43», "d/3/ii/A", some 16⟩, rules := [{ kind := .effect, who := "applicable percentage", what := "not exceed 2.5 percent", when := "before 2004", refs := [⟨UsLaw.Cfr.T42.«s419.43», "d/3/ii", some 15⟩], quote := "For a year (or portion of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.43», "d/3/ii/B", some 17⟩, rules := [{ kind := .power, who := "CMS", what := "apply encounter-level outlier billing or hospital CCR", when := "before January 1, 2002", refs := [⟨UsLaw.Cfr.T42.«s419.43», "d/1/ii", some 11⟩], quote := "In applying paragraph (d)(1) of this" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.43», "d/4/i", some 19⟩, rules := [{ kind := .power, who := "CMS", what := "apply outlier adjustment to encounter bill", when := "before January 1, 2002", refs := [⟨UsLaw.Cfr.T42.«s419.43», "d/1/ii", some 11⟩], quote := "Apply paragraph (d)(1) of this section" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.43», "d/4/ii", some 20⟩, rules := [{ kind := .power, who := "CMS", what := "use hospital or CMHC cost-to-charge ratio", when := "before January 1, 2002", refs := [⟨UsLaw.Cfr.T42.«s419.43», "d/1/ii", some 11⟩], quote := "Use an appropriate cost-to-charge ratio" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.43», "d/5/iii", some 24⟩, rules := [{ kind := .power, who := "Medicare contractor", what := "use statewide average cost-to-charge ratio", when := "on or after January 1, 2009", refs := [⟨UsLaw.Cfr.T42.«s489.18», "", none⟩, ⟨UsLaw.Cfr.T42.«s419.50», "a", some 0⟩], quote := "The Medicare contractor may use a" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.43», "d/5/iii/C", some 27⟩, rules := [{ kind := .procedure, who := "CMS", what := "reconcile outlier payments based on settled cost report", when := "periods beginning on or after January 1, 2009", quote := "Any reconciliation of outlier payments will" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.43», "d/6/i", some 29⟩, rules := [{ kind := .procedure, who := "CMS", what := "base reconciliation on overall ancillary CCR", when := "periods beginning on or after January 1, 2009", refs := [⟨UsLaw.Cfr.T42.«s419.43», "d/5/iii/C", some 27⟩], quote := "Any reconciliation of outlier payments will" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.43», "d/6/ii", some 30⟩, rules := [{ kind := .power, who := "CMS", what := "adjust outlier payments for time value", when := "periods beginning on or after January 1, 2009", refs := [⟨UsLaw.Cfr.T42.«s419.43», "d/6/i", some 29⟩], quote := "outlier payments may be adjusted to" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.43», "f/1", some 34⟩, rules := [{ kind := .exemption, who := "outlier adjustment", what := "exclude separately paid drugs and biologicals", refs := [⟨UsLaw.Cfr.T42.«s419.43», "d/1/ii", some 11⟩], quote := "Drugs and biologicals that are paid" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.43», "f/2", some 35⟩, rules := [{ kind := .power, who := "CMS", what := "provide rural adjustment for sole/EACH hospitals", when := "on or after January 1, 2006", refs := [⟨UsLaw.Cfr.T42.«s412.92», "", none⟩, ⟨UsLaw.Cfr.T42.«s412.109», "", none⟩, ⟨UsLaw.Cfr.T42.«s412.64», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s412.103», "", none⟩], quote := "CMS provides for additional payment for" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.43», "g/3", some 41⟩, rules := [{ kind := .duty, who := "CMS", what := "establish rural adjustment budget neutrally", refs := [⟨UsLaw.Cfr.T42.«s419.43», "f/2", some 35⟩], quote := "CMS establishes the payment adjustment under" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.43», "g/4", some 42⟩, rules := [{ kind := .exemption, who := "rural payment adjustment", what := "exclude drugs, devices, and cost-ratio items", refs := [⟨UsLaw.Cfr.T42.«s419.43», "f/2", some 35⟩, ⟨UsLaw.Cfr.T42.«s419.66», "", none⟩], quote := "The following services or groups are" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.43», "g/4/iii", some 45⟩, rules := [{ kind := .duty, who := "CMS", what := "reduce conversion factor update by 2.0 points", cond := ["hospital fails quality measure reporting"], when := "CY 2009 and subsequent calendar years", refs := [⟨UsLaw.Cfr.T42.«s419.32», "b/1/iv", some 8⟩], quote := "is reduced by 2.0 percentage" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.43», "k/2/iv", some 72⟩, rules := [{ kind := .effect, who := "non-opioid separate payment", what := "capped at 18 percent procedure average", when := "January 1, 2025, through December 31, 2027", quote := "The payment amounts in paragraph (k)(3)(i)" }] }],
+    worded := [none, some 0, some 1, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 15, some 16, some 17, some 19, some 20, some 24, some 27, some 29, some 30, some 34, some 35, some 41, some 42, some 45, some 72] }
+
+noncomputable def c_s419_44 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s419.44»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s419.44», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.44», "a/1", some 1⟩, rules := [{ kind := .effect, who := "program payment and copayment", what := "based on full amounts for highest APC rate", when := "multiple surgical procedures during single encounter", refs := [⟨UsLaw.Cfr.T42.«s419.44», "a", some 0⟩], quote := "The full amounts for the procedure" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.44», "a/2", some 2⟩, rules := [{ kind := .effect, who := "program payment and copayment", what := "based on one-half full amounts for others", when := "multiple surgical procedures during single encounter", refs := [⟨UsLaw.Cfr.T42.«s419.44», "a", some 0⟩], quote := "One-half of the full program and" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.44», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.44», "b/1/i", some 5⟩, rules := [{ kind := .effect, who := "program payment and copayment", what := "based on full amounts", cond := ["discontinued after anesthesia induction or start"], refs := [⟨UsLaw.Cfr.T42.«s419.44», "b", some 3⟩], quote := "The full program and beneficiary copayment" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.44», "b/1/ii", some 6⟩, rules := [{ kind := .effect, who := "program payment and copayment", what := "based on one-half full amounts", cond := ["discontinued before anesthesia induced"], refs := [⟨UsLaw.Cfr.T42.«s419.44», "b", some 3⟩], quote := "One-half the full program and the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.44», "b/1/iii", some 7⟩, rules := [{ kind := .effect, who := "program payment and copayment", what := "based on one-half full amounts", cond := ["discontinued without planned anesthesia"], refs := [⟨UsLaw.Cfr.T42.«s419.44», "b", some 3⟩], quote := "One-half of the full program and" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7] }
+
+noncomputable def c_s419_45 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s419.45»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s419.45», "a", some 0⟩, rules := [{ kind := .duty, who := "CMS", what := "reduce payment for replaced implanted device", cond := ["device replaced without cost or credit received"], refs := [⟨UsLaw.Cfr.T42.«s419.45», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s419.45», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s419.45», "a/3", some 3⟩, ⟨UsLaw.Cfr.T42.«s419.66», "", none⟩], quote := "CMS reduces the amount of payment" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.45», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.45», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.45», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.45», "b/1", some 5⟩, rules := [{ kind := .effect, who := "reduction to APC payment", what := "lesser of device offset or full credit", refs := [⟨UsLaw.Cfr.T42.«s419.45», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s419.45», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s419.66», "", none⟩], quote := "calculated as the lesser of the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.45», "b/2", some 6⟩, rules := [{ kind := .effect, who := "reduction to APC payment", what := "lesser of device offset or partial credit", refs := [⟨UsLaw.Cfr.T42.«s419.45», "a/3", some 3⟩, ⟨UsLaw.Cfr.T42.«s419.66», "", none⟩], quote := "calculated as the lesser of the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.45», "c", some 7⟩, rules := [{ kind := .effect, who := "beneficiary copayment", what := "calculated based on APC payment after reduction", refs := [⟨UsLaw.Cfr.T42.«s419.45», "b/1", some 5⟩, ⟨UsLaw.Cfr.T42.«s419.45», "b/2", some 6⟩], quote := "calculated based on the APC payment" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7] }
+
+noncomputable def c_s419_46 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s419.46»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s419.46», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.46», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "implement quality reporting program with 2 percentage point reduction", quote := "authorizes the Secretary to implement a" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.46», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.46», "b/1", some 2⟩, rules := [{ kind := .duty, who := "hospital", what := "register on CMS information system before reporting data", quote := "Register on the CMS-designated information system" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.46», "b/2", some 3⟩, rules := [{ kind := .duty, who := "hospital", what := "register CMS information system security official", refs := [⟨UsLaw.Cfr.T42.«s419.46», "b/1", some 2⟩], quote := "Identify and register a CMS-designated information" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.46», "b/3", some 4⟩, rules := [{ kind := .duty, who := "hospital", what := "submit at least one data element", quote := "Submit at least one data element." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.46», "c", some 5⟩, rules := [{ kind := .permission, who := "hospital", what := "withdraw from Hospital OQR Program by submitting form", when := "up to August 31 prior year", refs := [⟨UsLaw.Cfr.T42.«s419.46», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s419.46», "i", some 47⟩], quote := "hospital may withdraw from the Hospital" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.46», "d", some 6⟩, rules := [{ kind := .duty, who := "hospital", what := "submit data on selected measures to CMS", exc := ["e granted"], quote := "must submit to CMS data on" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.46», "d/3/ii", some 11⟩, rules := [{ kind := .power, who := "CMS", what := "grant extraordinary circumstance exception to hospital", quote := "CMS may grant an ECE with" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.46», "e/3/i", some 20⟩, rules := [{ kind := .power, who := "CMS", what := "grant unrequested ECE for CMS system systemic problem", quote := "A systemic problem with a CMS" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.46», "e/3/ii", some 21⟩, rules := [{ kind := .power, who := "CMS", what := "grant unrequested ECE when disaster affects entire region", quote := "An extraordinary circumstance has affected an" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.46», "f/1", some 23⟩, rules := [{ kind := .duty, who := "hospital", what := "submit requested supporting medical record documentation within 30 days", when := "within 30 days of request", quote := "a hospital must submit to CMS" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.46», "f/2", some 24⟩, rules := [{ kind := .effect, who := "hospital", what := "meets validation requirement by achieving 75-percent reliability score", quote := "meets the validation requirement with respect" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.46», "f/3", some 25⟩, rules := [{ kind := .duty, who := "CMS", what := "select 450 random hospitals and 50 criteria-based hospitals", quote := "CMS will select a random sample" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.46», "f/3/iii", some 28⟩, rules := [{ kind := .effect, who := "hospital", what := "eligible for validation selection if unselected previous 3 years", quote := "Any hospital that has not been" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.46», "f/3/iv", some 29⟩, rules := [{ kind := .effect, who := "hospital", what := "eligible for validation selection if interval included 75 percent", quote := "Any hospital that passed validation in" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.46», "f/3/v", some 30⟩, rules := [{ kind := .permission, who := "hospital", what := "request educational review within 30 calendar days", when := "within 30 days of results", refs := [⟨UsLaw.Cfr.T42.«s419.46», "d/2", some 8⟩, ⟨UsLaw.Cfr.T42.«s419.46», "e", some 14⟩], quote := "may request an educational review in" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.46», "g/2/vi", some 40⟩, rules := [{ kind := .duty, who := "hospital", what := "submit signature of hospital-designated personnel with reconsideration request", quote := "The hospital-designated personnel's signature;" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.46», "g/2/vii", some 41⟩, rules := [{ kind := .duty, who := "hospital", what := "submit copy of compliance materials with reconsideration request", quote := "A copy of all materials that" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.46», "g/2/viii", some 42⟩, rules := [{ kind := .duty, who := "hospital", what := "use approved OAS CAHPS survey vendor to submit data", quote := "Hospital outpatient departments must use an" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.46», "h/1", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.46», "h/2", some 46⟩, rules := [{ kind := .duty, who := "CMS", what := "immediately suspend quality measure raising patient safety concerns", quote := "CMS will immediately suspend the measure" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.46», "i/3", some 50⟩, rules := [{ kind := .duty, who := "CMS", what := "use regular rulemaking to remove, suspend, or replace measures", exc := ["measure raises specific safety concerns"], refs := [⟨UsLaw.Cfr.T42.«s419.46», "h/2", some 46⟩], quote := "CMS will use the regular rulemaking" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.46», "i/3/i/A", some 52⟩, rules := [{ kind := .other, who := "CMS", what := "consider topped-out measure performance in removal decision", quote := "Measure performance among hospitals is so" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.46», "i/3/i/B", some 53⟩, rules := [{ kind := .other, who := "CMS", what := "consider lack of better patient outcomes in removal decision", quote := "Performance or improvement on a measure" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.46», "i/3/i/C", some 54⟩, rules := [{ kind := .other, who := "CMS", what := "consider lack of alignment with guidelines in removal decision", quote := "A measure does not align with" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.46», "i/3/i/D", some 55⟩, rules := [{ kind := .other, who := "CMS", what := "consider availability of broader measure in removal decision", quote := "The availability of a more broadly" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.46», "i/3/i/E", some 56⟩, rules := [{ kind := .other, who := "CMS", what := "consider availability of more proximal measure in removal decision", quote := "The availability of a measure that" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.46», "i/3/i/F", some 57⟩, rules := [{ kind := .other, who := "CMS", what := "consider availability of stronger associated measure in removal decision", quote := "The availability of a measure that is" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.46», "i/3/i/G", some 58⟩, rules := [{ kind := .other, who := "CMS", what := "consider negative unintended consequences in removal decision", quote := "Collection or public reporting of a" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.46», "i/3/i/H", some 59⟩, rules := [{ kind := .duty, who := "hospital", what := "use certified EHR technology for all available eCQMs", refs := [⟨UsLaw.Cfr.T45.«s170.315», "", none⟩], quote := "Hospitals must utilize certified technology updated" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 11, some 20, some 21, some 23, some 24, some 25, some 28, some 29, some 30, some 40, some 41, some 42, some 45, some 46, some 50, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59] }
+
+noncomputable def c_s419_47 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s419.47»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s419.47», "a", some 0⟩, rules := [{ kind := .duty, who := "CMS", what := "create or revise HCPCS code for Category B study", cond := ["IDE criteria met", "needed for scientific validity"], refs := [⟨UsLaw.Cfr.T42.«s405.201», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.212», "", none⟩, ⟨UsLaw.Cfr.T42.«s419.47», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s419.47», "a/2", some 2⟩], quote := "CMS will create a new HCPCS" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.47», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.47», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.47», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.47», "b/1", some 4⟩, rules := [{ kind := .duty, who := "CMS", what := "make single packaged payment for the HCPCS code", refs := [⟨UsLaw.Cfr.T42.«s405.201», "", none⟩, ⟨UsLaw.Cfr.T42.«s419.47», "a", some 0⟩], quote := "Make a single packaged payment for" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.47», "b/2", some 5⟩, rules := [{ kind := .duty, who := "CMS", what := "calculate payment rate based on average utilized resources", refs := [⟨UsLaw.Cfr.T42.«s419.47», "a", some 0⟩], quote := "Calculate the single packaged payment rate" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s419_48 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s419.48»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s419.48», "a", some 0⟩, rules := [{ kind := .definition, who := "excepted items and services", what := "items or services furnished by dedicated ED or excepted off-campus PBD", when := "on or after January 1, 2017", refs := [⟨UsLaw.Cfr.T42.«s419.48», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s419.48», "a/2", some 2⟩], quote := "Excepted items and services are items" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.48», "a/1", some 1⟩, rules := [{ kind := .definition, who := "excepted items and services", what := "items or services furnished by dedicated emergency department", refs := [⟨UsLaw.Cfr.T42.«s489.24», "b", some 12⟩], quote := "By a dedicated emergency department (as" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.48», "a/2", some 2⟩, rules := [{ kind := .definition, who := "excepted items and services", what := "items or services furnished by excepted off-campus provider-based department", refs := [⟨UsLaw.Cfr.T42.«s419.48», "b", some 3⟩], quote := "By an excepted off-campus provider-based department" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.48», "b", some 3⟩, rules := [{ kind := .definition, who := "excepted off-campus provider-based department", what := "department of provider on campus or within specified distance", refs := [⟨UsLaw.Cfr.T42.«s413.65», "", none⟩, ⟨UsLaw.Cfr.T42.«s413.65», "a/2", some 16⟩], quote := "excepted off-campus provider-based department” means a" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.48», "c", some 4⟩, rules := [{ kind := .effect, who := "unexcepted items and services", what := "payment generally made under Medicare Physician Fee Schedule", when := "on or after January 1, 2017", refs := [⟨UsLaw.Cfr.T42.«s419.48», "a", some 0⟩], quote := "Payment for items and services that" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s419_49 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s419.49»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s419.49», "a", some 0⟩, rules := [{ kind := .duty, who := "CMS", what := "provide additional payment for Tc-99m dose domestically produced", cond := ["at least 50 percent Mo-99 irradiated and processed US"], refs := [⟨UsLaw.Cfr.T42.«s419.49», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s419.49», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s419.49», "a/3", some 3⟩], quote := "CMS provides for an additional payment" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.49», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Domestically produced Mo-99", what := "Mo-99 irradiated and processed in the United States", quote := "Domestically produced Mo-99 refers to Mo-99" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.49», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Irradiated", what := "bombarding uranium or molybdenum target with radiation to produce Mo-99", quote := "Irradiated refers to the process of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.49», "a/3", some 3⟩, rules := [{ kind := .definition, who := "Processed", what := "purification of Mo-99 from irradiated material", quote := "Processed refers to the purification of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.49», "b", some 4⟩, rules := [{ kind := .exemption, who := "dose of Tc-99m", what := "add-on payment does not apply", cond := ["over 50 percent Mo-99 irradiated or processed abroad"], refs := [⟨UsLaw.Cfr.T42.«s419.49», "a", some 0⟩], quote := "dose of Tc-99m does not qualify" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.49», "b/1", some 5⟩, rules := [{ kind := .definition, who := "Eluted", what := "chemical separation of Tc-99m from Mo-99 collected in vial", quote := "Eluted refers to the process by" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.49», "b/2", some 6⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s419_50 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s419.50»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s419.50», "a", some 0⟩, rules := [{ kind := .duty, who := "CMS", what := "review and update groups, weights, and adjustments annually", when := "not less often than annually", quote := "Not less often than annually, CMS" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.50», "b", some 1⟩, rules := [{ kind := .duty, who := "CMS", what := "consult with expert outside advisory panel on groups and weights", quote := "CMS will consult with an expert" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.50», "c", some 2⟩, rules := [{ kind := .duty, who := "CMS", what := "conduct first annual review in 2001 for 2002 payments", when := "in 2001 for 2002", refs := [⟨UsLaw.Cfr.T42.«s419.50», "a", some 0⟩], quote := "CMS conducts the first annual review" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s419_60 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s419.60»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s419.60», "", none⟩, rules := [{ kind := .prohibition, who := "any person", what := "obtain administrative or judicial review of specified OPPS determinations", refs := [⟨UsLaw.Cfr.T42.«s419.60», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s419.60», "b", some 5⟩, ⟨UsLaw.Cfr.T42.«s419.60», "c", some 6⟩, ⟨UsLaw.Cfr.T42.«s419.60», "d", some 7⟩, ⟨UsLaw.Cfr.T42.«s419.60», "e", some 8⟩], quote := "There can be no administrative or" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.60», "a", some 0⟩, rules := [{ kind := .prohibition, who := "any person", what := "obtain administrative or judicial review of APC system development", refs := [⟨UsLaw.Cfr.T42.«s419.60», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s419.60», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s419.60», "a/3", some 3⟩, ⟨UsLaw.Cfr.T42.«s419.60», "a/4", some 4⟩], quote := "The development of the APC system," }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.60», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.60», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.60», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.60», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.60», "b", some 5⟩, rules := [{ kind := .prohibition, who := "any person", what := "obtain administrative or judicial review of base amount calculations", quote := "The calculation of base amounts described" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.60», "c", some 6⟩, rules := [{ kind := .prohibition, who := "any person", what := "obtain administrative or judicial review of periodic adjustments", quote := "Periodic adjustments described in section 1833(t)(9)" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.60», "d", some 7⟩, rules := [{ kind := .prohibition, who := "any person", what := "obtain review of separate conversion factor for certain hospitals", quote := "The establishment of a separate conversion" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.60», "e", some 8⟩, rules := [{ kind := .prohibition, who := "any person", what := "obtain review of outliers, pass-through determinations, and pro rata reductions", refs := [⟨UsLaw.Cfr.T42.«s419.43», "d", some 6⟩, ⟨UsLaw.Cfr.T42.«s419.66», "", none⟩, ⟨UsLaw.Cfr.T42.«s419.62», "c", some 2⟩], quote := "The determination of the fixed multiple," }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s419_62 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s419.62»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s419.62», "a", some 0⟩, rules := [{ kind := .duty, who := "CMS", what := "provide additional pass-through payments for innovative items", refs := [⟨UsLaw.Cfr.T42.«s419.64», "", none⟩, ⟨UsLaw.Cfr.T42.«s419.66», "", none⟩], quote := "CMS provides for additional payments under" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.62», "b", some 1⟩, rules := [{ kind := .duty, who := "CMS", what := "establish additional pass-through payments in budget-neutral manner", refs := [⟨UsLaw.Cfr.T42.«s419.64», "", none⟩, ⟨UsLaw.Cfr.T42.«s419.66», "", none⟩], quote := "CMS establishes the additional payments under" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.62», "c/1", some 3⟩, rules := [{ kind := .duty, who := "CMS", what := "reduce pro rata additional payments if estimated to exceed cap", cond := ["estimated pass-through payments exceed applicable percentage"], refs := [⟨UsLaw.Cfr.T42.«s419.64», "", none⟩, ⟨UsLaw.Cfr.T42.«s419.66», "", none⟩, ⟨UsLaw.Cfr.T42.«s419.62», "c/2", some 4⟩], quote := "CMS will reduce, pro rata, the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.62», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.62», "c/2/i", some 5⟩, rules := [{ kind := .effect, who := "applicable percentage", what := "is 2.5 percent", when := "before CY 2004", amt := "2.5%", quote := "For a year before CY 2004," }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.62», "c/2/ii", some 6⟩, rules := [{ kind := .effect, who := "applicable percentage", what := "is specified by CMS up to 2.0 percent", when := "2004 and subsequent years", amt := "up to 2.0%", quote := "For 2004 and subsequent years," }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.62», "d", some 7⟩, rules := [{ kind := .effect, who := "CMS", what := "incorporated 75 percent of estimated pass-through costs into APCs", when := "portion of CY 2002", amt := "75%", quote := "CMS incorporated 75 percent of the" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s419_64 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s419.64»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s419.64», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.64», "a/1", some 1⟩, rules := [{ kind := .effect, who := "CMS", what := "make transitional pass-through payment for orphan drug", cond := ["payment was being made on August 1, 2000"], refs := [⟨UsLaw.Cfr.T42.«s419.64», "c/1", some 15⟩], quote := "CMS makes a transitional pass-through payment" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.64», "a/2", some 2⟩, rules := [{ kind := .effect, who := "CMS", what := "make transitional pass-through payment for cancer therapy", cond := ["payment was being made on August 1, 2000"], refs := [⟨UsLaw.Cfr.T42.«s419.64», "c/1", some 15⟩], quote := "CMS makes a transitional pass-through payment" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.64», "a/3", some 3⟩, rules := [{ kind := .effect, who := "CMS", what := "make transitional pass-through payment for radiopharmaceutical", cond := ["payment was being made on August 1, 2000"], refs := [⟨UsLaw.Cfr.T42.«s419.64», "c/1", some 15⟩], quote := "CMS makes a transitional pass-through payment" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.64», "a/4", some 4⟩, rules := [{ kind := .effect, who := "CMS", what := "make transitional pass-through payment for other drug", cond := ["first payable after December 31, 1996", "cost is not insignificant", "not surgically implanted or inserted"], refs := [⟨UsLaw.Cfr.T42.«s419.64», "b", some 8⟩, ⟨UsLaw.Cfr.T42.«s419.32», "c", some 24⟩], quote := "CMS makes a transitional pass-through payment" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.64», "a/4/i", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.64», "a/4/ii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.64», "a/4/iii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.64», "b", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.64», "b/1", some 9⟩, rules := [{ kind := .effect, who := "CMS", what := "determine drug cost not insignificant", cond := ["expected reasonable cost exceeds 10 percent APC"], when := "services furnished before January 1, 2003", quote := "cost of a drug or biological" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.64», "b/2", some 10⟩, rules := [{ kind := .effect, who := "CMS", what := "determine new drug cost not insignificant", cond := ["average cost meets all paragraph (b)(2) conditions"], when := "services furnished after December 31, 2002", refs := [⟨UsLaw.Cfr.T42.«s419.64», "b/2/i", some 11⟩, ⟨UsLaw.Cfr.T42.«s419.64», "b/2/ii", some 12⟩, ⟨UsLaw.Cfr.T42.«s419.64», "b/2/iii", some 13⟩], quote := "considers the average cost of a" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.64», "b/2/i", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.64», "b/2/ii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.64», "b/2/iii", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.64», "c", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.64», "c/1", some 15⟩, rules := [{ kind := .effect, who := "CMS", what := "limit pass-through payment period to 2-3 years", when := "beginning August 1, 2000", refs := [⟨UsLaw.Cfr.T42.«s419.64», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s419.64», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s419.64», "a/3", some 3⟩], quote := "limits the eligibility for a pass-through" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.64», "c/2", some 16⟩, rules := [{ kind := .effect, who := "CMS", what := "limit pass-through payment period to 2-3 years", when := "beginning date of first pass-through payment", refs := [⟨UsLaw.Cfr.T42.«s419.64», "a/4", some 4⟩], quote := "limits the eligibility for a pass-through" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.64», "d", some 17⟩, rules := [{ kind := .effect, who := "CMS", what := "calculate pass-through payment for drug or biological", amt := "section 1842(o) amount minus APC drug portion", refs := [⟨UsLaw.Cfr.T42.«s419.62», "b", some 1⟩], quote := "pass-through payment for a drug or" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s419_66 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s419.66»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s419.66», "a", some 0⟩, rules := [{ kind := .effect, who := "CMS", what := "make pass-through payment for medical device", cond := ["meets paragraph (b) requirements", "described by category established under paragraph (c)"], refs := [⟨UsLaw.Cfr.T42.«s419.66», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s419.66», "c", some 8⟩], quote := "CMS makes a pass-through payment for" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.66», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.66», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "applicant", what := "submit pass-through application within 3 years", exc := ["documented verifiable delay in US market availability"], refs := [⟨UsLaw.Cfr.T42.«s405.203», "", none⟩], quote := "pass-through payment application for a medical" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.66», "b/2", some 3⟩, rules := [{ kind := .effect, who := "medical device", what := "be determined reasonable and necessary", quote := "determined to be reasonable and necessary" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.66», "b/3", some 4⟩, rules := [{ kind := .effect, who := "medical device", what := "meet service, single-use, tissue, and implantation requirements", quote := "device is an integral part of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.66», "b/4", some 5⟩, rules := [{ kind := .prohibition, who := "medical device", what := "not be depreciable equipment or incident supply", refs := [⟨UsLaw.Cfr.T42.«s419.66», "b/4/i", some 6⟩, ⟨UsLaw.Cfr.T42.«s419.66», "b/4/ii", some 7⟩], quote := "device is not any of the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.66», "b/4/i", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.66», "b/4/ii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.66», "c", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.66», "c/1", some 9⟩, rules := [{ kind := .effect, who := "CMS", what := "require device not described by existing category", cond := ["not paid as outpatient on December 31, 1996"], quote := "determines that a device to be included" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.66», "c/2", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.66», "c/2/i", some 11⟩, rules := [{ kind := .effect, who := "CMS", what := "require device substantially improve diagnosis or treatment", quote := "substantially improve the diagnosis or treatment" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.66», "c/2/ii", some 12⟩, rules := [{ kind := .effect, who := "CMS", what := "require breakthrough device designation and marketing authorization", when := "pass-through began January 1, 2020 through 2029", quote := "Breakthrough Device designation as of September" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.66», "c/3", some 13⟩, rules := [{ kind := .effect, who := "CMS", what := "determine cost of device is not insignificant", exc := ["medical device identified in paragraph (e)"], refs := [⟨UsLaw.Cfr.T42.«s419.66», "d", some 14⟩, ⟨UsLaw.Cfr.T42.«s419.66», "e", some 18⟩], quote := "determines the cost of the device" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.66», "d", some 14⟩, rules := [{ kind := .effect, who := "CMS", what := "consider average category cost not insignificant", cond := ["meets criteria (d)(1), (d)(2), and (d)(3)"], refs := [⟨UsLaw.Cfr.T42.«s419.66», "d/1", some 15⟩, ⟨UsLaw.Cfr.T42.«s419.66», "d/2", some 16⟩, ⟨UsLaw.Cfr.T42.«s419.66», "d/3", some 17⟩], quote := "average cost of a category of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.66», "d/1", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.66», "d/2", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.66», "d/3", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.66», "e", some 18⟩, rules := [{ kind := .exemption, who := "medical device", what := "exempt from cost requirements in paragraph (d)", cond := ["payment was made on August 1, 2000"], refs := [⟨UsLaw.Cfr.T42.«s419.66», "d", some 14⟩, ⟨UsLaw.Cfr.T42.«s419.66», "e/1", some 19⟩, ⟨UsLaw.Cfr.T42.«s419.66», "e/2", some 20⟩], quote := "not subject to the cost requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.66», "e/1", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.66», "e/2", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.66», "f", some 21⟩, rules := [{ kind := .definition, who := "device described by a category", what := "device matching descriptor and conforming to CMS guidance", refs := [⟨UsLaw.Cfr.T42.«s419.66», "f/1", some 22⟩, ⟨UsLaw.Cfr.T42.«s419.66», "f/2", some 23⟩], quote := "device is described by a category" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.66», "f/1", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.66», "f/2", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.66», "g", some 24⟩, rules := [{ kind := .effect, who := "CMS", what := "limit pass-through payment to 2 to 3 years", when := "beginning date first pass-through payment made", quote := "limits the eligibility of a pass-through" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.66», "h", some 25⟩, rules := [{ kind := .effect, who := "CMS", what := "calculate pass-through payment for medical device", amt := "hospital charge adjusted to cost minus APC", refs := [⟨UsLaw.Cfr.T42.«s419.62», "b", some 1⟩], quote := "pass-through payment for a device is" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
+
+noncomputable def c_s419_70 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s419.70»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s419.70», "a", some 0⟩, rules := [{ kind := .effect, who := "CMS", what := "increase outpatient payments before 2002", exc := ["paragraph (d) applies"], when := "furnished before January 1, 2002", refs := [⟨UsLaw.Cfr.T42.«s419.70», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s419.70», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s419.70», "a/3", some 3⟩, ⟨UsLaw.Cfr.T42.«s419.70», "a/4", some 4⟩, ⟨UsLaw.Cfr.T42.«s419.70», "d", some 12⟩, ⟨UsLaw.Cfr.T42.«s419.70», "e", some 34⟩, ⟨UsLaw.Cfr.T42.«s419.70», "f", some 35⟩], quote := "amount of payment under this part" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.70», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.70», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.70», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.70», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.70», "b", some 5⟩, rules := [{ kind := .effect, who := "CMS", what := "increase outpatient payments for 2002", exc := ["paragraph (d) applies"], when := "furnished during 2002", refs := [⟨UsLaw.Cfr.T42.«s419.70», "b/1", some 6⟩, ⟨UsLaw.Cfr.T42.«s419.70», "b/2", some 7⟩, ⟨UsLaw.Cfr.T42.«s419.70», "b/3", some 8⟩, ⟨UsLaw.Cfr.T42.«s419.70», "d", some 12⟩, ⟨UsLaw.Cfr.T42.«s419.70», "e", some 34⟩, ⟨UsLaw.Cfr.T42.«s419.70», "f", some 35⟩], quote := "amount of payment under this part" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.70», "b/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.70», "b/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.70», "b/3", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.70», "c", some 9⟩, rules := [{ kind := .effect, who := "CMS", what := "increase outpatient payments for 2003", exc := ["paragraph (d) applies"], when := "furnished during 2003", refs := [⟨UsLaw.Cfr.T42.«s419.70», "c/1", some 10⟩, ⟨UsLaw.Cfr.T42.«s419.70», "c/2", some 11⟩, ⟨UsLaw.Cfr.T42.«s419.70», "d", some 12⟩, ⟨UsLaw.Cfr.T42.«s419.70», "e", some 34⟩, ⟨UsLaw.Cfr.T42.«s419.70», "f", some 35⟩], quote := "amount of payment under this part" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.70», "c/1", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.70», "c/2", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.70», "d", some 12⟩, rules := [{ kind := .effect, who := "CMS", what := "apply hold harmless payment adjustments", refs := [⟨UsLaw.Cfr.T42.«s419.70», "d/1/i", some 14⟩, ⟨UsLaw.Cfr.T42.«s419.70», "d/1/ii", some 15⟩, ⟨UsLaw.Cfr.T42.«s419.70», "d/2/i", some 17⟩, ⟨UsLaw.Cfr.T42.«s419.70», "d/2/ii", some 18⟩, ⟨UsLaw.Cfr.T42.«s419.70», "d/4/i", some 23⟩, ⟨UsLaw.Cfr.T42.«s419.70», "d/4/ii", some 24⟩, ⟨UsLaw.Cfr.T42.«s419.70», "d/7/i/A", some 31⟩, ⟨UsLaw.Cfr.T42.«s419.70», "d/7/i/B", some 32⟩, ⟨UsLaw.Cfr.T42.«s412.64», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s412.105», "b", some 9⟩, ⟨UsLaw.Cfr.T42.«s412.23», "d", some 6⟩], quote := "Hold harmless provisions" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.70», "d/1/i", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.70», "d/1/ii", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.70», "d/2/i", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.70», "d/2/ii", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.70», "d/4/i", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.70», "d/4/ii", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.70», "d/7/i/A", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.70», "d/7/i/B", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.70», "h/i/1", some 45⟩, rules := [{ kind := .effect, who := "additional payments", what := "not be considered adjustment under § 419.43(f)", refs := [⟨UsLaw.Cfr.T42.«s419.43», "f", some 33⟩], quote := "Are not considered an adjustment under" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.70», "h/i/2", some 46⟩, rules := [{ kind := .effect, who := "additional payments", what := "not be implemented in budget neutral manner", quote := "not implemented in a budget neutral" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 17, some 18, some 23, some 24, some 31, some 32, some 45, some 46] }
+
+noncomputable def c_s419_71 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s419.71»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s419.71», "a", some 0⟩, rules := [{ kind := .definition, who := "computed radiography technology", what := "cassette-based imaging utilizing imaging plate to create image", quote := "computed radiography technology” means cassette-based imaging" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.71», "b", some 1⟩, rules := [{ kind := .effect, who := "CMS", what := "reduce film X-ray imaging payment by 20 percent", when := "furnished during 2017 or subsequent year", amt := "20 percent", quote := "reduced by 20 percent." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.71», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.71», "c/1", some 3⟩, rules := [{ kind := .effect, who := "CMS", what := "reduce computed radiography payment by 7 percent", when := "furnished in CY 2018 through 2022", amt := "7 percent", refs := [⟨UsLaw.Cfr.T42.«s419.71», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.71», "c/2", some 4⟩, rules := [{ kind := .effect, who := "CMS", what := "reduce computed radiography payment by 10 percent", when := "furnished in CY 2023 or subsequent year", amt := "10 percent", refs := [⟨UsLaw.Cfr.T42.«s419.71», "a", some 0⟩], quote := "10 percent, for such services" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.71», "d", some 5⟩, rules := [{ kind := .effect, who := "CMS", what := "apply reductions without regard to budget neutrality", quote := "not implemented in a budget neutral" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s419_80 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s419.80»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s419.80», "a", some 0⟩, rules := [{ kind := .purpose, who := "Secretary", what := "provide basis under section 1833(t)(2)(F) of Act", quote := "Basis. The provisions in this subpart" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.80», "b", some 1⟩, rules := [{ kind := .purpose, who := "subpart", what := "specify process and requirements for prior authorization", quote := "Scope. This subpart specifies the process" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s419_81 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s419.81»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s419.81», "", none⟩, rules := [{ kind := .definition, who := "list of hospital outpatient department services requiring prior authorization", what := "services list described in § 419.83(a) requiring prior authorization", refs := [⟨UsLaw.Cfr.T42.«s419.83», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s419.83», "b", some 11⟩], quote := "List of hospital outpatient department services" },
+        { kind := .definition, who := "prior authorization", what := "process for requesting provisional affirmation of coverage", quote := "Prior authorization means the process through" },
+        { kind := .definition, who := "provisional affirmation", what := "preliminary finding future claim meets Medicare rules", quote := "Provisional affirmation means a preliminary finding" }] }],
+    worded := [none] }
+
+noncomputable def c_s419_82 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s419.82»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s419.82», "a", some 0⟩, rules := [{ kind := .duty, who := "provider", what := "submit prior authorization request under paragraph (c)", quote := "a provider must submit to CMS" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.82», "b/1", some 2⟩, rules := [{ kind := .duty, who := "CMS or its contractors", what := "deny claim lacking provisional affirmation", exc := ["provider is exempt under § 419.83(c)"], refs := [⟨UsLaw.Cfr.T42.«s419.83», "c", some 14⟩], quote := "will deny a claim for a" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.82», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.82», "b/2/i", some 4⟩, rules := [{ kind := .permission, who := "CMS or its contractor", what := "deny provisionally affirmed claim on technical requirements", refs := [⟨UsLaw.Cfr.T42.«s419.82», "b/2", some 3⟩], quote := "may deny a claim that has" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.82», "b/2/ii", some 5⟩, rules := [{ kind := .permission, who := "CMS or its contractor", what := "deny provisionally affirmed claim on new information", refs := [⟨UsLaw.Cfr.T42.«s419.82», "b/2", some 3⟩], quote := "Information not available at the time" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.82», "b/3", some 6⟩, rules := [{ kind := .permission, who := "CMS or its contractor", what := "deny claims for services related to denied services", quote := "may deny claims for services related" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.82», "c", some 7⟩, rules := [{ kind := .duty, who := "provider", what := "submit prior authorization request for listed service", quote := "A provider must submit to CMS" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.82», "c/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.82», "c/1/i", some 9⟩, rules := [{ kind := .duty, who := "provider", what := "include documentation showing compliance with coverage rules", refs := [⟨UsLaw.Cfr.T42.«s419.82», "c/1", some 8⟩], quote := "Include all documentation necessary to show" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.82», "c/1/ii", some 10⟩, rules := [{ kind := .duty, who := "provider", what := "submit request before service provided and claim submitted", refs := [⟨UsLaw.Cfr.T42.«s419.82», "c/1", some 8⟩], quote := "Be submitted before the service is" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.82», "c/2", some 11⟩, rules := [{ kind := .permission, who := "provider", what := "submit request for expedited review", quote := "A provider may submit a request" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.82», "d", some 12⟩, rules := [{ kind := .procedure, who := "CMS or its contractor", what := "review prior authorization request for compliance", quote := "will review the request for compliance" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.82», "d/1/i", some 14⟩, rules := [{ kind := .duty, who := "CMS or its contractor", what := "issue provisional affirmation if rules met", quote := "will issue a provisional affirmation to" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.82», "d/1/ii", some 15⟩, rules := [{ kind := .duty, who := "CMS or its contractor", what := "issue non-affirmation if rules not met", quote := "will issue a non-affirmation to the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.82», "d/1/iii", some 16⟩, rules := [{ kind := .duty, who := "CMS or its contractor", what := "issue decision within 7 calendar or 2 business days", quote := "The provisional affirmation or non-affirmation will" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.82», "e/1", some 19⟩, rules := [{ kind := .permission, who := "provider", what := "resubmit prior authorization request upon non-affirmation", refs := [⟨UsLaw.Cfr.T42.«s419.82», "c/1", some 8⟩], quote := "A provider may resubmit a prior" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.82», "e/2", some 20⟩, rules := [{ kind := .permission, who := "provider", what := "resubmit request for expedited review", refs := [⟨UsLaw.Cfr.T42.«s419.82», "c/1", some 8⟩], quote := "A provider may resubmit a request" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 19, some 20] }
+
+noncomputable def c_s419_83 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s419.83»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s419.83», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.83», "a/1", some 1⟩, rules := [{ kind := .effect, who := "hospital outpatient services", what := "require prior authorization on or after July 1, 2020", when := "on or after July 1, 2020", quote := "comprise the list of hospital outpatient" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.83», "a/1/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.83», "a/1/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.83», "a/1/iii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.83», "a/1/iv", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.83», "a/1/v", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.83», "a/2", some 7⟩, rules := [{ kind := .effect, who := "hospital outpatient services", what := "require prior authorization on or after July 1, 2021", when := "on or after July 1, 2021", quote := "comprise the list of hospital outpatient" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.83», "a/2/i", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.83», "a/2/ii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.83», "a/3", some 10⟩, rules := [{ kind := .effect, who := "Facet Joint Interventions", what := "require prior authorization on or after July 1, 2023", when := "on or after July 1, 2023", quote := "Facet Joint Interventions service category requires" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.83», "b/1", some 12⟩, rules := [{ kind := .duty, who := "CMS", what := "adopt list and updates through notice-and-comment rulemaking", quote := "CMS will adopt the list of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.83», "b/2", some 13⟩, rules := [{ kind := .duty, who := "CMS", what := "publish technical updates to list on CMS website", quote := "will be published on the CMS" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.83», "c", some 14⟩, rules := [{ kind := .power, who := "CMS", what := "exempt provider from prior authorization process", refs := [⟨UsLaw.Cfr.T42.«s419.82», "", none⟩], quote := "CMS may elect to exempt a" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.83», "c/1", some 15⟩, rules := [{ kind := .effect, who := "exemption", what := "remain in effect until CMS elects to withdraw", quote := "An exemption will remain in effect" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.83», "c/2", some 16⟩, rules := [{ kind := .duty, who := "CMS", what := "provide notice of exemption or withdrawal at least 60 days prior", quote := "Notice of an exemption or withdraw" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.83», "d", some 17⟩, rules := [{ kind := .power, who := "CMS", what := "suspend prior authorization process generally or by service", quote := "CMS may suspend the outpatient department" }] }],
+    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s419_90 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s419.90»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s419.90», "a", some 0⟩, rules := [{ kind := .purpose, who := "subpart", what := "implements sections 1861(kkk) and 1834(x) of the Act", quote := "This subpart implements sections 1861(kkk) and" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.90», "b", some 1⟩, rules := [{ kind := .purpose, who := "subpart", what := "describes methodologies to determine payment for REH services", quote := "This subpart describes the methodologies used" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s419_91 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s419.91»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s419.91», "", none⟩, rules := [{ kind := .definition, who := "Rural emergency hospital or REH", what := "entity defined in § 485.502 of chapter", refs := [⟨UsLaw.Cfr.T42.«s485.502», "", none⟩], quote := "Rural emergency hospital or REH means" },
+        { kind := .definition, who := "Rural emergency hospital (REH) services", what := "covered OPD services under OPPS furnished by REH", refs := [⟨UsLaw.Cfr.T42.«s485.510», "", none⟩, ⟨UsLaw.Cfr.T42.«s485.544», "", none⟩], quote := "Rural emergency hospital (REH) services means" }] }],
+    worded := [none] }
+
+noncomputable def c_s419_92 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s419.92»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s419.92», "a", some 0⟩, rules := [{ kind := .effect, who := "rural emergency hospital", what := "paid OPPS equivalent payment increased by 5 percent", when := "on or after January 1, 2023", quote := "is paid an amount equal to" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.92», "b", some 3⟩, rules := [{ kind := .effect, who := "REHs", what := "paid monthly facility payment of 1/12 annual amount", when := "Effective January 1, 2023", refs := [⟨UsLaw.Cfr.T42.«s419.92», "b/1", some 4⟩, ⟨UsLaw.Cfr.T42.«s419.92», "b/2", some 8⟩], quote := "REHs are paid a monthly facility" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.92», "b/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.92», "b/1/i", some 5⟩, rules := [{ kind := .effect, who := "annual additional facility payment for 2023", what := "calculated by 2019 CAH payments minus prospective estimates divided by CAHs", refs := [⟨UsLaw.Cfr.T42.«s419.92», "b/1/ii", some 6⟩, ⟨UsLaw.Cfr.T42.«s419.92», "b/1/iii", some 7⟩], quote := "The total amount that the Secretary" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.92», "b/1/ii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.92», "b/1/iii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.92», "b/2", some 8⟩, rules := [{ kind := .effect, who := "additional annual facility payment", what := "increased by hospital market basket percentage increase", when := "calendar year 2024 and each subsequent", quote := "is the amount of the preceding" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.92», "b/3", some 9⟩, rules := [{ kind := .duty, who := "rural emergency hospital", what := "maintain and report use of monthly facility payments", quote := "must maintain detailed information as specified" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.92», "c", some 10⟩, rules := [{ kind := .effect, who := "service furnished by REH", what := "paid under applicable payment system if requirements met", refs := [⟨UsLaw.Cfr.T42.«s419.22», "", none⟩, ⟨UsLaw.Cfr.T42.«s419.91», "", none⟩], quote := "is paid for under the payment" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.92», "c/1", some 11⟩, rules := [{ kind := .effect, who := "ambulance services furnished by REH", what := "paid under ambulance fee schedule under section 1834(l)", quote := "are paid under the ambulance fee" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.92», "c/2", some 12⟩, rules := [{ kind := .effect, who := "post-hospital extended care services", what := "paid under skilled nursing facility prospective payment system", quote := "are paid under the skilled nursing" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.92», "d/1", some 14⟩, rules := [{ kind := .permission, who := "REH", what := "receive direct graduate medical education payments", when := "on or after October 1, 2023", quote := "may receive direct graduate medical education" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.92», "d/2", some 15⟩, rules := [{ kind := .effect, who := "payment", what := "equals Medicare reasonable costs excluding specific principles", refs := [⟨UsLaw.Cfr.T42.«s419.92», "d/2/i", some 16⟩, ⟨UsLaw.Cfr.T42.«s419.92», "d/2/ii", some 17⟩], quote := "Payment is equal to the Medicare" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.92», "d/2/i", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.92», "d/2/ii", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.92», "d/3", some 18⟩, rules := [{ kind := .effect, who := "REH not incurring resident costs", what := "considered nonprovider setting for graduate medical education payments", refs := [⟨UsLaw.Cfr.T42.«s412.105», "f/1/ii/E", some 56⟩, ⟨UsLaw.Cfr.T42.«s413.78», "g", some 30⟩], quote := "is considered a nonprovider setting for" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.92», "d/4", some 19⟩, rules := [{ kind := .effect, who := "direct graduate medical education payments", what := "made from Federal Hospital Insurance Trust Fund", quote := "are made from the Federal Hospital" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.92», "e", some 20⟩, rules := [{ kind := .effect, who := "IHS or tribal REH", what := "paid under outpatient hospital All-Inclusive Rate", refs := [⟨UsLaw.Cfr.T42.«s419.92», "f", some 21⟩, ⟨UsLaw.Cfr.T42.«s419.92», "a", some 0⟩], quote := "will be paid under the outpatient" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.92», "f", some 21⟩, rules := [{ kind := .definition, who := "IHS or tribal REH", what := "REH operated by IHS, tribe, or tribal organization", refs := [⟨UsLaw.Cfr.T42.«s485.502», "", none⟩], quote := "An IHS or tribal REH is" }] }],
+    worded := [some 0, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
+
+noncomputable def c_s419_93 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s419.93»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s419.93», "a", some 0⟩, rules := [{ kind := .effect, who := "items and services", what := "not applicable items and services under statutory provisions", refs := [⟨UsLaw.Cfr.T42.«s419.93», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s419.93», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s419.93», "b", some 3⟩], quote := "are not applicable items and services" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.93», "a/1", some 1⟩, rules := [{ kind := .effect, who := "REH services", what := "paid as described in § 419.92(a)(1)", refs := [⟨UsLaw.Cfr.T42.«s419.92», "a/1", some 1⟩], quote := "are paid as described in §" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.93», "a/2", some 2⟩, rules := [{ kind := .effect, who := "non-REH services", what := "paid as described under § 419.92(c) or (e)", refs := [⟨UsLaw.Cfr.T42.«s419.91», "", none⟩, ⟨UsLaw.Cfr.T42.«s419.92», "c", some 10⟩, ⟨UsLaw.Cfr.T42.«s419.92», "e", some 20⟩], quote := "are paid as described under §" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.93», "b", some 3⟩, rules := [{ kind := .definition, who := "off-campus provider-based department of an REH", what := "department of a provider not located on campus", refs := [⟨UsLaw.Cfr.T42.«s413.65», "", none⟩, ⟨UsLaw.Cfr.T42.«s413.65», "a/2", some 16⟩], quote := "off-campus provider-based department of an REH" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s419_94 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s419.94»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s419.94», "", none⟩, rules := [{ kind := .prohibition, who := "any person", what := "obtain administrative or judicial review under this subpart", refs := [⟨UsLaw.Cfr.T42.«s419.94», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s419.94», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s419.94», "c", some 2⟩], quote := "There is no administrative or judicial" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.94», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.94», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.94», "c", some 2⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s419_95 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s419.95»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s419.95», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "implement quality reporting program requiring REHs submit data", quote := "authorizes the Secretary to implement a" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.95», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.95», "b/1", some 2⟩, rules := [{ kind := .duty, who := "REH", what := "register on CMS website before reporting data", refs := [⟨UsLaw.Cfr.T42.«s419.95», "b", some 1⟩], quote := "Register on a CMS website before" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.95», "b/2", some 3⟩, rules := [{ kind := .duty, who := "REH", what := "identify and register a security official during registration", refs := [⟨UsLaw.Cfr.T42.«s419.95», "b/1", some 2⟩], quote := "Identify and register a security official" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.95», "b/3", some 4⟩, rules := [{ kind := .duty, who := "REH", what := "submit data on all quality measures to CMS", refs := [⟨UsLaw.Cfr.T42.«s419.95», "c", some 5⟩], quote := "Submit data on all quality measures" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.95», "c", some 5⟩, rules := [{ kind := .duty, who := "REH", what := "submit data on selected measures in specified manner", quote := "must submit to CMS data on" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.95», "d/1", some 10⟩, rules := [{ kind := .duty, who := "CMS", what := "update specifications manual for measures at least annually", quote := "CMS will update the specifications manual" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.95», "d/2", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.95», "d/2/i", some 12⟩, rules := [{ kind := .duty, who := "CMS", what := "use rulemaking to adopt substantive updates to measures", quote := "CMS will use rulemaking to adopt" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.95», "d/2/ii", some 13⟩, rules := [{ kind := .procedure, who := "CMS", what := "revise specifications manual via sub-regulatory process for non-substantive changes", quote := "CMS will use a sub-regulatory process" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.95», "e", some 14⟩, rules := [{ kind := .procedure, who := "CMS", what := "retain, suspend, or remove measures according to standards", refs := [⟨UsLaw.Cfr.T42.«s419.95», "e/3/i", some 18⟩, ⟨UsLaw.Cfr.T42.«s419.95», "e/3/ii", some 27⟩, ⟨UsLaw.Cfr.T42.«s419.95», "e/3/iii", some 30⟩], quote := "Quality measures adopted for the REHQR" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.95», "e/3/i", some 18⟩, rules := [{ kind := .procedure, who := "CMS", what := "weigh enumerated factors when considering measure removal", refs := [⟨UsLaw.Cfr.T42.«s419.95», "e/3/i/A", some 19⟩, ⟨UsLaw.Cfr.T42.«s419.95», "e/3/i/B", some 20⟩, ⟨UsLaw.Cfr.T42.«s419.95», "e/3/i/C", some 21⟩, ⟨UsLaw.Cfr.T42.«s419.95», "e/3/i/D", some 22⟩, ⟨UsLaw.Cfr.T42.«s419.95», "e/3/i/E", some 23⟩, ⟨UsLaw.Cfr.T42.«s419.95», "e/3/i/F", some 24⟩, ⟨UsLaw.Cfr.T42.«s419.95», "e/3/i/G", some 25⟩, ⟨UsLaw.Cfr.T42.«s419.95», "e/3/i/H", some 26⟩], quote := "CMS will weigh whether to remove" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.95», "e/3/i/A", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.95», "e/3/i/B", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.95», "e/3/i/C", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.95», "e/3/i/D", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.95», "e/3/i/E", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.95», "e/3/i/F", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.95», "e/3/i/G", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.95», "e/3/i/H", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.95», "e/3/ii", some 27⟩, rules := [{ kind := .definition, who := "topped-out measure", what := "measure meeting indistinguishable performance and truncated coefficient criteria", refs := [⟨UsLaw.Cfr.T42.«s419.95», "e/3/ii/A", some 28⟩, ⟨UsLaw.Cfr.T42.«s419.95», "e/3/ii/B", some 29⟩, ⟨UsLaw.Cfr.T42.«s419.95», "e/3/i/A", some 19⟩], quote := "a measure is considered to be" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.95», "e/3/ii/A", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.95», "e/3/ii/B", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.95», "e/3/iii", some 30⟩, rules := [{ kind := .procedure, who := "CMS", what := "assess measure removal benefits on case-by-case basis", quote := "benefits of removing a measure from" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.95», "f", some 31⟩, rules := [{ kind := .duty, who := "CMS", what := "make submitted REH data publicly available on website", quote := "Data that an REH submits for" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.95», "g/1", some 33⟩, rules := [{ kind := .power, who := "CMS", what := "grant extraordinary circumstance exception regarding reporting requirements", quote := "CMS may grant an ECE with" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.95», "g/2/i", some 35⟩, rules := [{ kind := .permission, who := "REH", what := "request ECE within 60 calendar days of event", quote := "An REH may request an ECE" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.95», "g/2/ii", some 36⟩, rules := [{ kind := .duty, who := "CMS", what := "notify REH of ECE decision via email", quote := "CMS notifies the REH of its" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.95», "i", some 37⟩, rules := [{ kind := .power, who := "CMS", what := "grant ECE for CMS data collection system problems", refs := [⟨UsLaw.Cfr.T42.«s419.95», "g/2/ii", some 36⟩], quote := "A systemic problem with a CMS" },
+        { kind := .power, who := "CMS", what := "grant ECE for regional extraordinary circumstance", refs := [⟨UsLaw.Cfr.T42.«s419.95», "g/2/ii", some 36⟩], quote := "An extraordinary circumstance has affected an" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.95», "i/1", some 38⟩, rules := [{ kind := .duty, who := "REH", what := "utilize ONC-certified health IT for reporting eCQMs", cond := ["REH opts to report an eCQM"], refs := [⟨UsLaw.Cfr.T42.«s419.95», "i/4", some 41⟩, ⟨UsLaw.Cfr.T45.«s170.315», "", none⟩], quote := "REHs must utilize technology certified to" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.95», "i/2", some 39⟩, rules := [{ kind := .duty, who := "REH", what := "use health IT certified to all available eCQMs", cond := ["REH opts to report an eCQM"], refs := [⟨UsLaw.Cfr.T42.«s419.95», "i/4", some 41⟩], quote := "REHs must use health IT certified" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.95», "i/3", some 40⟩, rules := [{ kind := .duty, who := "REH", what := "use most recent electronic measure specifications version", cond := ["REH opts to report an eCQM"], refs := [⟨UsLaw.Cfr.T42.«s419.95», "i/4", some 41⟩], quote := "REHs must use the most recent" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.95», "i/4", some 41⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 10, some 11, some 12, some 13, some 14, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 33, some 35, some 36, some 37, some 38, some 39, some 40, some 41] }
+
+noncomputable def c_s420_1 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s420.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s420.1», "", none⟩, rules := [{ kind := .purpose, who := "part", what := "sets requirements for disclosure of ownership and control", quote := "This part sets forth requirements for" }] }],
+    worded := [none] }
+
+noncomputable def c_s420_200 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s420.200»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s420.200», "", none⟩, rules := [{ kind := .purpose, who := "CMS", what := "implement disclosure requirements for ownership, control, and managing employees", quote := "This subpart implements sections 1124" }] }],
+    worded := [none] }
+
+noncomputable def c_s420_201 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s420.201»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s420.201», "", none⟩, rules := [{ kind := .definition, who := "Agent", what := "any person delegated authority to obligate or act for provider", quote := "Agent means any person who has" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.201», "1", some 0⟩, rules := [{ kind := .definition, who := "Disclosing entity", what := "provider of services, lab, renal facility, RHC, FQHC, or HMO", refs := [⟨UsLaw.Cfr.T42.«s420.201», "2", some 1⟩, ⟨UsLaw.Cfr.T42.«s420.201», "3", some 2⟩], quote := "A provider of services, an independent" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.201», "2", some 1⟩, rules := [{ kind := .definition, who := "Disclosing entity", what := "carrier or agency acting for providers for Medicare part A and B", refs := [⟨UsLaw.Cfr.T42.«s420.201», "1", some 0⟩, ⟨UsLaw.Cfr.T42.«s420.201», "3", some 2⟩], quote := "A carrier or other agency or" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.201», "3", some 2⟩, rules := [{ kind := .definition, who := "Disclosing entity", what := "part B supplier as defined in § 400.202", refs := [⟨UsLaw.Cfr.T42.«s420.201», "1", some 0⟩, ⟨UsLaw.Cfr.T42.«s420.201», "2", some 1⟩, ⟨UsLaw.Cfr.T42.«s400.202», "", none⟩], quote := "A part B supplier, as defined" },
+        { kind := .definition, who := "Group of practitioners", what := "two or more health care practitioners practicing at common location", quote := "Group of practitioners means two or" },
+        { kind := .definition, who := "Indirect ownership interest", what := "ownership interest in entity owning interest in disclosing entity", quote := "Indirect ownership interest means any ownership" },
+        { kind := .definition, who := "Managing employee", what := "individual exercising operational control or conducting day-to-day operations", quote := "Managing employee means a general manager" },
+        { kind := .definition, who := "Other disclosing entity", what := "Medicare or title V, XIX, or XX disclosing entity", quote := "Other disclosing entity means any other" },
+        { kind := .definition, who := "Ownership interest", what := "possession of equity in capital, stock, or profits", quote := "Ownership interest means the possession of" },
+        { kind := .definition, who := "Person with an ownership or control interest", what := "person or corporation holding 5 percent direct or indirect ownership", refs := [⟨UsLaw.Cfr.T42.«s420.201», "4", some 3⟩, ⟨UsLaw.Cfr.T42.«s420.201», "5", some 4⟩, ⟨UsLaw.Cfr.T42.«s420.201», "6", some 5⟩], quote := "Person with an ownership or control" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.201», "4", some 3⟩, rules := [{ kind := .definition, who := "Person with an ownership or control interest", what := "person holding 5 percent interest in obligation secured by assets", refs := [⟨UsLaw.Cfr.T42.«s420.201», "3", some 2⟩, ⟨UsLaw.Cfr.T42.«s420.201», "5", some 4⟩, ⟨UsLaw.Cfr.T42.«s420.201», "6", some 5⟩], quote := "Owns an interest of 5 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.201», "5", some 4⟩, rules := [{ kind := .definition, who := "Person with an ownership or control interest", what := "officer or director of disclosing entity organized as corporation", refs := [⟨UsLaw.Cfr.T42.«s420.201», "3", some 2⟩, ⟨UsLaw.Cfr.T42.«s420.201», "4", some 3⟩, ⟨UsLaw.Cfr.T42.«s420.201», "6", some 5⟩], quote := "Is an officer or director of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.201», "6", some 5⟩, rules := [{ kind := .definition, who := "Person with an ownership or control interest", what := "partner in disclosing entity organized as partnership", refs := [⟨UsLaw.Cfr.T42.«s420.201», "3", some 2⟩, ⟨UsLaw.Cfr.T42.«s420.201», "4", some 3⟩, ⟨UsLaw.Cfr.T42.«s420.201», "5", some 4⟩], quote := "Is a partner in a disclosing" },
+        { kind := .definition, who := "Significant business transaction", what := "business transaction or series exceeding lesser of $25,000 or 5 percent operating expenses", amt := "$25,000", quote := "Significant business transaction means any business" },
+        { kind := .definition, who := "Subcontractor", what := "entity contracted for management or medical care responsibilities, or intermediary/carrier vendor", quote := "Subcontractor means— (1) An individual" },
+        { kind := .definition, who := "Wholly owned supplier", what := "supplier whose total ownership is held by provider or controlling person", quote := "Wholly owned supplier means a supplier" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s420_202 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s420.202»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s420.202», "a", some 0⟩, rules := [{ kind := .procedure, who := "disclosing entity", what := "multiply percentages of ownership in each entity to determine indirect interest", quote := "The amount of indirect ownership interest" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.202», "b", some 1⟩, rules := [{ kind := .procedure, who := "disclosing entity", what := "multiply percentage in obligation by percentage of assets securing obligation", quote := "In order to determine the percentage" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s420_203 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s420.203»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s420.203», "", none⟩, rules := [{ kind := .duty, who := "provider", what := "notify Secretary promptly upon hiring former fiscal intermediary or carrier employee", when := "promptly upon hiring", quote := "A provider must notify the Secretary" },
+        { kind := .definition, who := "Similar capacity", what := "performance of essentially same work functions as manager, accountant, auditor", quote := "Similar capacity means the performance of" }] }],
+    worded := [none] }
+
+noncomputable def c_s420_204 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s420.204»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s420.204», "a", some 0⟩, rules := [{ kind := .duty, who := "provider or part B supplier", what := "furnish CMS identity of specified persons with ownership, control, or convictions", when := "prior to agreement or billing number", refs := [⟨UsLaw.Cfr.T42.«s420.204», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s420.204», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s420.204», "a/3", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.204», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.204», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.204», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.204», "b", some 4⟩, rules := [{ kind := .power, who := "CMS", what := "refuse agreement or billing number if principal convicted or penalized", refs := [⟨UsLaw.Cfr.T42.«s420.204», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s420.204», "a/2", some 2⟩], quote := "CMS may refuse to enter into" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.204», "c", some 5⟩, rules := [{ kind := .duty, who := "CMS", what := "promptly notify Inspector General of applications identifying convicted or penalized persons", when := "promptly upon receipt", refs := [⟨UsLaw.Cfr.T42.«s420.204», "a/3", some 3⟩], quote := "CMS promptly notifies the Inspector General" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s420_205 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s420.205»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s420.205», "", none⟩, rules := [{ kind := .duty, who := "provider or part B supplier", what := "submit requested business transaction information within 35 days of request", when := "within 35 days after written request", refs := [⟨UsLaw.Cfr.T42.«s420.205», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s420.205», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s420.205», "c", some 2⟩, ⟨UsLaw.Cfr.T42.«s420.205», "d", some 3⟩, ⟨UsLaw.Cfr.T42.«s420.205», "e", some 4⟩], quote := "A provider or part B supplier" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.205», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.205», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.205», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.205», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.205», "e", some 4⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s420_206 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s420.206»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s420.206», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.206», "a/1", some 1⟩, rules := [{ kind := .duty, who := "disclosing entity", what := "submit name, address, and UPIN for each owner or controller", refs := [⟨UsLaw.Cfr.T42.«s420.206», "b", some 4⟩], quote := "The name and address of each" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.206», "a/2", some 2⟩, rules := [{ kind := .duty, who := "disclosing entity", what := "disclose whether named persons are related as spouse, parent, child, sibling", refs := [⟨UsLaw.Cfr.T42.«s420.206», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s420.206», "b", some 4⟩], quote := "Whether any of the persons named" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.206», "a/3", some 3⟩, rules := [{ kind := .duty, who := "disclosing entity", what := "disclose other disclosing entities involving principals, including criminal or civil sanctions", refs := [⟨UsLaw.Cfr.T42.«s420.206», "b", some 4⟩], quote := "The name of any other disclosing" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.206», "b/1", some 5⟩, rules := [{ kind := .procedure, who := "disclosing entity", what := "supply information to State survey agency at time of survey", cond := ["subject to periodic survey and certification"], when := "at the time it is surveyed", refs := [⟨UsLaw.Cfr.T42.«s420.206», "a", some 0⟩], quote := "Any disclosing entity that is subject" },
+        { kind := .duty, who := "State survey agency", what := "promptly furnish survey disclosure information to Secretary", when := "promptly after receipt", refs := [⟨UsLaw.Cfr.T42.«s420.206», "a", some 0⟩], quote := "The survey agency will promptly furnish" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.206», "b/2", some 6⟩, rules := [{ kind := .procedure, who := "disclosing entity", what := "supply information to CMS before agreement or issuance of billing number", exc := ["subject to periodic survey and certification"], when := "before entering contract or billing number", refs := [⟨UsLaw.Cfr.T42.«s420.206», "a", some 0⟩], quote := "Any disclosing entity that is not" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.206», "b/3", some 7⟩, rules := [{ kind := .duty, who := "disclosing entity", what := "furnish updated information to CMS within 35 days of request", when := "within 35 days of written request", refs := [⟨UsLaw.Cfr.T42.«s420.206», "a", some 0⟩], quote := "A disclosing entity must furnish updated" },
+        { kind := .duty, who := "part B supplier", what := "report changes in previously supplied information within 35 days", when := "within 35 days of change", refs := [⟨UsLaw.Cfr.T42.«s420.206», "a", some 0⟩], quote := "the supplier must report also within" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.206», "c/1", some 9⟩, rules := [{ kind := .prohibition, who := "CMS", what := "approve agreement or issue billing number if entity fails to disclose", cond := ["entity fails to comply with paragraph (b)"], refs := [⟨UsLaw.Cfr.T42.«s420.206», "b", some 4⟩], quote := "CMS does not approve an agreement" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.206», "c/2", some 10⟩, rules := [{ kind := .duty, who := "CMS", what := "terminate agreement or revoke billing number if entity fails to disclose", cond := ["entity fails to comply with paragraph (b)"], refs := [⟨UsLaw.Cfr.T42.«s420.206», "b", some 4⟩], quote := "CMS terminates any existing agreement or" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.206», "d", some 11⟩, rules := [{ kind := .effect, who := "information furnished to Secretary", what := "subject to public disclosure as specified in 20 CFR part 422", quote := "Information furnished to the Secretary under" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 9, some 10, some 11] }
+
+noncomputable def c_s420_3 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s420.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s420.3», "a", some 0⟩, rules := [{ kind := .other, who := "CMS", what := "cross-references part 498 appeals procedures for terminated providers", quote := "sets forth the appeals procedures available" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.3», "b", some 1⟩, rules := [{ kind := .other, who := "HHS", what := "cross-references part 1001 rules for exclusion, termination, suspension", quote := "sets forth the rules applicable to" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s420_300 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s420.300»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s420.300», "", none⟩, rules := [{ kind := .purpose, who := "HHS", what := "implement statutory access to books and records of provider subcontractors", quote := "This subpart implements section 1861(v)(1)(I) of" }] }],
+    worded := [none] }
+
+noncomputable def c_s420_301 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s420.301»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s420.301», "", none⟩, rules := [{ kind := .definition, who := "Books, documents, and records", what := "writings, recordings, transcriptions, and tapes verifying service costs", quote := "Books, documents, and records means all" },
+        { kind := .definition, who := "Common ownership", what := "individual possesses significant ownership or equity in subcontractor and providing entity", quote := "Common ownership means that an individual" },
+        { kind := .definition, who := "Contract for services", what := "contract obtaining performance of acts, including services of $10,000 or more", amt := "$10,000", quote := "Contract for services means a contract" },
+        { kind := .definition, who := "Control", what := "power directly or indirectly to influence or direct policies significantly", quote := "Control means that an individual or" },
+        { kind := .definition, who := "Provider", what := "hospital, SNF, HHA, hospice, CORF, or related organization", refs := [⟨UsLaw.Cfr.T42.«s413.17», "", none⟩], quote := "Provider means a hospital, skilled nursing" },
+        { kind := .definition, who := "Related to the subcontractor", what := "associated, affiliated with, owning, owned by, or controlling subcontractor", quote := "Related to the subcontractor means that" },
+        { kind := .definition, who := "Subcontractor", what := "entity contracting with provider or related subcontractor for $10,000 or more", amt := "$10,000", quote := "Subcontractor means any entity, including" }] }],
+    worded := [none] }
+
+noncomputable def c_s420_302 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s420.302»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s420.302», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.302», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.302», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.302», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.302», "b", some 4⟩, rules := [{ kind := .duty, who := "contracting parties", what := "include clause granting Comptroller General and HHS access to records", cond := ["contract meets conditions of paragraph (a)"], refs := [⟨UsLaw.Cfr.T42.«s420.302», "a", some 0⟩], quote := "Any contract meeting the conditions of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.302», "c", some 5⟩, rules := [{ kind := .prohibition, who := "CMS", what := "reimburse provider for services under contract lacking required access clause", cond := ["contract lacks clause required by paragraph (b)"], refs := [⟨UsLaw.Cfr.T42.«s420.302», "b", some 4⟩], quote := "CMS will not reimburse the provider" },
+        { kind := .duty, who := "CMS", what := "recoup previous payments made for services under nonconforming contract", cond := ["contract lacks clause required by paragraph (b)"], refs := [⟨UsLaw.Cfr.T42.«s420.302», "b", some 4⟩], quote := "and will recoup any payments previously" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s420_303 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s420.303»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s420.303», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.303», "a", some 0⟩, rules := [{ kind := .permission, who := "HHS", what := "request books and records if claimed service costs appear excessive", refs := [⟨UsLaw.Cfr.T42.«s420.303», "", none⟩], quote := "HHS has reason to believe that" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.303», "b", some 1⟩, rules := [{ kind := .permission, who := "HHS", what := "request books and records if information to judge appropriateness is insufficient", refs := [⟨UsLaw.Cfr.T42.«s420.303», "", none⟩], quote := "There is insufficient information to judge" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.303», "c", some 2⟩, rules := [{ kind := .permission, who := "HHS", what := "request books and records upon written accusation of kickbacks or bribes", refs := [⟨UsLaw.Cfr.T42.«s420.303», "", none⟩], quote := "There is a written accusation with" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.303», "d", some 3⟩, rules := [{ kind := .permission, who := "HHS", what := "request books and records upon evidence of undisclosed related organization", refs := [⟨UsLaw.Cfr.T42.«s420.303», "", none⟩], quote := "There is evidence of a possible" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s420_304 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s420.304»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s420.304», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.304», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.304», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.304», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.304», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.304», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.304», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.304», "a/7", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.304», "b/1", some 9⟩, rules := [{ kind := .duty, who := "subcontractor", what := "make books, documents, and records available within 30 days of request", when := "within 30 days from date of written request", quote := "The subcontractor will have 30 days" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.304», "b/2", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.304», "b/2/i", some 11⟩, rules := [{ kind := .duty, who := "subcontractor", what := "notify requesting organization within 20 days that request was improperly completed", when := "within 20 days of request date", refs := [⟨UsLaw.Cfr.T42.«s420.304», "a", some 0⟩], quote := "The subcontractor must notify the requesting" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.304», "b/2/ii", some 12⟩, rules := [{ kind := .duty, who := "subcontractor", what := "make records available within 20 days after requesting organization's response", when := "within 20 days after response date", quote := "The subcontractor must make the books" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.304», "b/3", some 13⟩, rules := [{ kind := .permission, who := "subcontractor", what := "request extension of time for good cause", refs := [⟨UsLaw.Cfr.T42.«s420.304», "b/1", some 9⟩], quote := "the subcontractor may request an extension" },
+        { kind := .power, who := "requesting organization", what := "grant extension request in whole or in part for good cause", quote := "The requesting organization may, at its" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.304», "b/4", some 14⟩, rules := [{ kind := .duty, who := "subcontractor", what := "make records available during regular business hours for inspection", quote := "The subcontractor must make the books" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.304», "b/5", some 15⟩, rules := [{ kind := .duty, who := "HHS", what := "pay reasonable cost of reproduction if HHS asks subcontractor to reproduce", cond := ["HHS asks subcontractor to reproduce records"], quote := "HHS will pay the reasonable cost" },
+        { kind := .duty, who := "subcontractor", what := "bear reproduction cost without reimbursement if reproducing to make records available", exc := ["HHS asked subcontractor to reproduce records"], quote := "the subcontractor must bear the cost" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.304», "b/6", some 16⟩, rules := [{ kind := .right, who := "HHS", what := "examine originals of requested contracts, books, documents, and records", quote := "HHS reserves the right to examine" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.304», "c", some 17⟩, rules := [{ kind := .power, who := "HHS", what := "initiate legal action against subcontractor refusing access to records", cond := ["records necessary for reimbursement determination and subcontractor refuses"], quote := "HHS may initiate legal action against" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s420_400 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s420.400»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s420.400», "", none⟩, rules := [{ kind := .purpose, who := "CMS", what := "implement reward programs for reporting fraud and submitting efficiency suggestions", quote := "This subpart implements sections 203(b) and" }] }],
+    worded := [none] }
+
+noncomputable def c_s420_405 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s420.405»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s420.405», "a", some 0⟩, rules := [{ kind := .duty, who := "CMS", what := "pay monetary reward for information leading to recovery", exc := ["reward is otherwise provided for by law"], amt := ">= $100", quote := "CMS pays a monetary reward" },
+        { kind := .power, who := "CMS", what := "determine reward eligibility and amount", quote := "is at the discretion of CMS" },
+        { kind := .duty, who := "CMS", what := "notify beneficiary as specified in paragraph (d)", when := "applying specified criteria", refs := [⟨UsLaw.Cfr.T42.«s420.405», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s420.405», "c", some 4⟩, ⟨UsLaw.Cfr.T42.«s420.405», "d", some 11⟩, ⟨UsLaw.Cfr.T42.«s420.405», "e", some 16⟩], quote := "it notifies the beneficiary" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.405», "b/1", some 2⟩, rules := [{ kind := .effect, who := "supplied information", what := "must relate to specific person and specify time period", quote := "the information he or she supplied" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.405», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "CMS", what := "must not give reward for information on targeted entity", cond := ["entity already subject of review or investigation"], quote := "CMS does not give a reward" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.405», "c", some 4⟩, rules := [{ kind := .right, who := "person", what := "is eligible to receive a reward", cond := ["submits information under paragraph (f)"], exc := ["excluded under paragraph (c)(2)"], refs := [⟨UsLaw.Cfr.T42.«s420.405», "c/2", some 6⟩, ⟨UsLaw.Cfr.T42.«s420.405», "f", some 23⟩], quote := "Any person (other than one excluded" },
+        { kind := .exemption, who := "specified agency officer, employee, or family member", what := "excluded from receiving reward under this section", when := "possessing or divulging information leading to recovery", quote := "is not eligible to receive a" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.405», "c/2/ii", some 8⟩, rules := [{ kind := .exemption, who := "Federal/State employee, contractor, or HHS grantee", what := "excluded from reward if information obtained in official duties", quote := "is not eligible for a reward" },
+        { kind := .exemption, who := "illegal information gatherer", what := "excluded from receiving reward under this section", quote := "illegally obtained the information he or" },
+        { kind := .exemption, who := "sanctionable offense participant", what := "excluded from receiving reward under this section", quote := "participated in the sanctionable offense" },
+        { kind := .duty, who := "CMS", what := "notify informant of eligibility by mail", when := "after all Medicare funds recovered and eligibility determined", quote := "it notifies the informant of his" },
+        { kind := .duty, who := "individual", what := "ensure reward program notified of personal information changes", quote := "It is the individual's responsibility" },
+        { kind := .right, who := "individual or legal representative", what := "may claim reward by contacting CMS within 1 year", when := "within 1 year from first notification attempt", quote := "may claim the reward by contacting" },
+        { kind := .effect, who := "individual or legal representative", what := "ineligible for reward", when := "> 1 year after first notification attempt", quote := "does not consider the individual or" },
+        { kind := .prohibition, who := "CMS", what := "must not pay interest on unclaimed rewards", quote := "CMS does not pay interest on" },
+        { kind := .right, who := "executor, administrator, or legal representative", what := "may claim reward on behalf of individual or estate", cond := ["individual incapacitated or died"], quote := "may claim the reward on behalf" },
+        { kind := .duty, who := "claimant", what := "submit certified copies showing authority", quote := "claimant must submit certified copies of" },
+        { kind := .procedure, who := "claimant", what := "file claim within 1 year of notice date", quote := "The claim must be filed within" },
+        { kind := .duty, who := "CMS", what := "consider all relevant factors in determining reward payment", refs := [⟨UsLaw.Cfr.T42.«s420.405», "e/1", some 17⟩], quote := "CMS takes into account all relevant" },
+        { kind := .effect, who := "reward amount", what := "represents adequate compensation not exceeding statutory cap", amt := "<= min(10% of overpayments, $1000)", quote := "not to exceed 10 percent of" },
+        { kind := .duty, who := "CMS", what := "allocate total reward amount among participants", cond := ["more than one person eligible"], amt := "<= min(10% of overpayments, $1000)", quote := "CMS allocates the total reward amount" },
+        { kind := .effect, who := "rewards", what := "base only on recovered Medicare payments, not penalties/fines", quote := "CMS bases rewards only on recovered" },
+        { kind := .duty, who := "CMS", what := "make payments promptly after collecting overpayments, fines, penalties", quote := "CMS makes payments as promptly as" },
+        { kind := .prohibition, who := "any person", what := "must not make offer/promise binding CMS/HHS regarding reward", quote := "No person may make any offer" },
+        { kind := .permission, who := "individual", what := "may submit Medicare fraud information to OIG/intermediary/carrier", quote := "An individual may submit information on" },
+        { kind := .duty, who := "participant", what := "provide name, address, phone number, and identifying information", quote := "A participant interested in receiving a" },
+        { kind := .prohibition, who := "CMS", what := "must not reveal participant's identity", exc := ["required by law"], quote := "CMS does not reveal a participant's" },
+        { kind := .effect, who := "Government", what := "not liable for reward", cond := ["awardee found ineligible after acceptance"], quote := "the Government is not liable for" },
+        { kind := .duty, who := "awardee", what := "refund all monies received", cond := ["found ineligible after reward accepted"], quote := "awardee must refund all monies received" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 8] }
+
+noncomputable def c_s420_410 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s420.410»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s420.410», "a", some 0⟩, rules := [{ kind := .definition, who := "Payment", what := "monetary award given for adopted suggestion improving efficiency", quote := "Payment means a monetary award given" },
+        { kind := .definition, who := "Savings", what := "monetary value of net benefits derived from suggestion", quote := "Savings means the monetary value of" },
+        { kind := .definition, who := "Suggester", what := "individual, group, or entity submitting suggestion under section", refs := [⟨UsLaw.Cfr.T42.«s420.410», "d", some 3⟩], quote := "Suggester means an individual, a group" },
+        { kind := .definition, who := "Suggestion", what := "original idea submitted in writing", quote := "Suggestion means an original idea submitted" },
+        { kind := .definition, who := "Suggestion program", what := "specific procedures and requirements established by CMS for suggestions", quote := "Suggestion program means the specific procedures" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.410», "b", some 1⟩, rules := [{ kind := .permission, who := "CMS", what := "may make payment for adopted efficiency-increasing suggestions", exc := ["reward otherwise provided by law"], quote := "CMS may make payment for adopted" },
+        { kind := .power, who := "CMS", what := "decide adoption, reward, and calculation method", quote := "are at the sole discretion of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.410», "c", some 2⟩, rules := [{ kind := .right, who := "individual, group, or legal entity", what := "eligible to submit suggestion and be considered for reward", cond := ["submitted in manner set forth in paragraph (e)"], exc := ["specified in paragraph (d)"], refs := [⟨UsLaw.Cfr.T42.«s420.410», "d", some 3⟩, ⟨UsLaw.Cfr.T42.«s420.410», "e", some 4⟩], quote := "eligible to submit a suggestion and" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.410», "d", some 3⟩, rules := [{ kind := .exemption, who := "Medicare contractors, federal workers, grantees, and families", what := "excluded from receiving payment under suggestion program", quote := "are excluded from receiving payment under" },
+        { kind := .effect, who := "CMS", what := "not liable for reward payment", cond := ["suggester determined ineligible after payment"], quote := "CMS is not liable for the" },
+        { kind := .duty, who := "suggester", what := "refund all monies received", cond := ["determined ineligible after receiving reward payment"], quote := "the suggester must refund all monies" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.410», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.410», "e/1/i", some 6⟩, rules := [{ kind := .procedure, who := "suggestion", what := "include description of existing problem or need", quote := "A description of an existing problem" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.410», "e/1/ii", some 7⟩, rules := [{ kind := .procedure, who := "suggestion", what := "include suggested method for solving problem or need", quote := "A suggested method for solving the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.410», "e/1/iii", some 8⟩, rules := [{ kind := .procedure, who := "suggestion", what := "include estimated savings potential if known", quote := "If known, an estimate of" },
+        { kind := .procedure, who := "suggester", what := "mail suggestion in writing to specified CMS address", quote := "Suggestions must be mailed to: Centers" },
+        { kind := .duty, who := "suggester", what := "provide required identifying information to CMS", quote := "Any suggesters interested in receiving a" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.410», "f", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.410», "f/1/i", some 13⟩, rules := [{ kind := .effect, who := "evaluation factor", what := "originality of suggestion", quote := "Originality of suggestion." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.410», "f/1/ii", some 14⟩, rules := [{ kind := .effect, who := "evaluation factor", what := "estimate of potential monetary savings", quote := "An estimate of potential monetary savings" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.410», "f/1/iii", some 15⟩, rules := [{ kind := .effect, who := "evaluation factor", what := "extent to which efficiency would be improved", quote := "The extent to which Medicare program" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.410», "f/1/iv", some 16⟩, rules := [{ kind := .effect, who := "evaluation factor", what := "accuracy of information reflected in suggestion", quote := "Accuracy of the information reflected in" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.410», "f/1/v", some 17⟩, rules := [{ kind := .effect, who := "evaluation factor", what := "feasibility of implementation", quote := "Feasibility of implementation." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.410», "f/1/vi", some 18⟩, rules := [{ kind := .effect, who := "evaluation factor", what := "nature and complexity of suggestion", quote := "Nature and complexity of the suggestion." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.410», "f/1/vii", some 19⟩, rules := [{ kind := .effect, who := "evaluation factor", what := "any other relevant factors", quote := "Any other factors that appear to" },
+        { kind := .duty, who := "CMS", what := "conclude evaluation process in reasonable time", when := "<= 2 years from receipt date", quote := "CMS concludes the evaluation process in" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.410», "g", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.410», "g/1/i", some 23⟩, rules := [{ kind := .effect, who := "reward basis", what := "actual first-year net savings to Medicare program", quote := "The actual first-year net savings" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.410», "g/1/ii", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.410», "g/1/ii/A", some 25⟩, rules := [{ kind := .effect, who := "reward basis", what := "average annual net savings realized over <= 3 years", cond := ["savings expected > 1 year and substantial costs"], quote := "expected to yield monetary savings for" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.410», "g/1/ii/B", some 26⟩, rules := [{ kind := .effect, who := "reward basis", what := "average annual net savings realized over <= 3 years", cond := ["savings negligible in year 1 but increase"], quote := "Monetary savings are negligible in the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.410», "g/2/i", some 28⟩, rules := [{ kind := .effect, who := "reward amount", what := "10 percent of net savings", cond := ["net savings from $1,000 to $10,000"], amt := "min $100", quote := "Net savings from $1,000 to" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.410», "g/2/ii", some 29⟩, rules := [{ kind := .effect, who := "reward amount", what := "$1,000 plus 3 percent over $10,000", cond := ["net savings of $10,001 to $100,000"], quote := "Net savings of $10,001 to" },
+        { kind := .effect, who := "reward amount", what := "$3,700 plus 0.5 percent over $100,000", cond := ["net savings > $100,000"], amt := "max $25,000", quote := "Net savings of more than $100,000" },
+        { kind := .power, who := "CMS", what := "decide whether to adopt suggestion", quote := "CMS decides whether to adopt a" },
+        { kind := .effect, who := "duplicate suggestions", what := "consider reward only for earliest identical or implementable suggestion", quote := "CMS will consider a reward only" },
+        { kind := .duty, who := "CMS", what := "mail payment to suggester or legal representative", when := "after suggestion in operation for 1 year", refs := [⟨UsLaw.Cfr.T42.«s420.410», "g", some 21⟩, ⟨UsLaw.Cfr.T42.«s420.410», "k", some 36⟩], quote := "CMS mails payment to the suggester" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.410», "i", some 34⟩, rules := [{ kind := .duty, who := "CMS", what := "pay equal share of reward to each group member", cond := ["suggestion submitted by group"], quote := "CMS pays an equal share of" },
+        { kind := .duty, who := "CMS", what := "make single reward payment to organization", cond := ["organization submits suggestion"], quote := "CMS makes a single reward payment" },
+        { kind := .duty, who := "suggester", what := "notify CMS of change of address or information", quote := "It is the suggester's responsibility" },
+        { kind := .procedure, who := "suggester", what := "contact CMS to claim returned reward within 1 year", when := "within 1 year from initial mailing date", quote := "suggester must claim the reward payment" },
+        { kind := .prohibition, who := "CMS", what := "must not pay interest on delayed or unclaimed rewards", quote := "CMS does not pay interest on" },
+        { kind := .right, who := "executor, administrator, or legal representative", what := "may claim reward on behalf of suggester or estate", cond := ["suggester incapacitated or deceased"], quote := "may claim the reward on behalf" },
+        { kind := .duty, who := "claimant", what := "submit certified copies proving authority to CMS", quote := "claimant must submit certified copies of" },
+        { kind := .procedure, who := "claimant", what := "file claim within 1 year from payment attempt", quote := "claim must be filed within 1" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s420.410», "l", some 37⟩, rules := [{ kind := .duty, who := "CMS", what := "retain suggestion program records under 36 CFR part 1228", quote := "CMS retains records related to the" },
+        { kind := .prohibition, who := "CMS", what := "must not disclose suggestion program information", exc := ["required by law"], quote := "CMS does not disclose information submitted" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 11, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 21, some 23, some 24, some 25, some 26, some 28, some 29, some 34, some 37] }
+
+noncomputable def c_s421_1 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s421.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s421.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "part 421", what := "based on sections 1124, 1816, 1842, and 1893 of Act", quote := "This part is based on the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.1», "b", some 1⟩, rules := [{ kind := .effect, who := "part 421", what := "applies to specified intermediaries, carriers, and MIP contractors", quote := "The provisions of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.1», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.1», "c/1", some 3⟩, rules := [{ kind := .purpose, who := "part 421 scope", what := "specifies CMS may perform functions directly or by contract", quote := "Specifies that CMS may perform certain" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.1», "c/2", some 4⟩, rules := [{ kind := .purpose, who := "part 421 scope", what := "specifies evaluation criteria and provider assignment standards", refs := [⟨UsLaw.Cfr.T42.«s421.120», "", none⟩, ⟨UsLaw.Cfr.T42.«s421.122», "", none⟩], quote := "Specifies criteria and standards CMS uses" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.1», "c/3", some 5⟩, rules := [{ kind := .purpose, who := "part 421 scope", what := "provides hearing opportunity for affected intermediaries and carriers", quote := "Provides the opportunity for a hearing" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.1», "c/4", some 6⟩, rules := [{ kind := .purpose, who := "part 421 scope", what := "provides judicial review opportunity for adversely affected intermediaries", quote := "Provides adversely affected fiscal intermediaries an" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.1», "c/5", some 7⟩, rules := [{ kind := .purpose, who := "part 421 scope", what := "sets requirements for contracts with MIP contractors", quote := "Sets forth requirements related to contracts" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s421_100 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s421.100»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s421.100», "", none⟩, rules := [{ kind := .duty, who := "CMS and intermediary", what := "specify intermediary functions in agreement", quote := "An agreement between CMS and an" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.100», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.100», "a/1", some 1⟩, rules := [{ kind := .duty, who := "intermediary", what := "determine payments to providers for covered Medicare services", quote := "Determining the amount of payments to" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.100», "a/2", some 2⟩, rules := [{ kind := .duty, who := "intermediary", what := "make payments to providers", quote := "Making the payments." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.100», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.100», "b/1", some 4⟩, rules := [{ kind := .permission, who := "intermediary", what := "perform program integrity functions under specified conditions", refs := [⟨UsLaw.Cfr.T42.«s421.304», "", none⟩], quote := "Any or all of the program" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.100», "b/2", some 5⟩, rules := [{ kind := .permission, who := "intermediary", what := "adjust incorrect payments and recover overpayments", quote := "Undertaking to adjust incorrect payments and" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.100», "b/3", some 6⟩, rules := [{ kind := .permission, who := "intermediary", what := "furnish timely information and reports requested by CMS", quote := "Furnishing to CMS timely information and" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.100», "b/4", some 7⟩, rules := [{ kind := .permission, who := "intermediary", what := "establish and maintain procedures for redetermination of payments", quote := "Establishing and maintaining procedures as approved" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.100», "b/5", some 8⟩, rules := [{ kind := .permission, who := "intermediary", what := "maintain records and make available to CMS", quote := "Maintaining records and making available to" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.100», "b/6", some 9⟩, rules := [{ kind := .permission, who := "intermediary", what := "assist individuals for matters pertaining to intermediary agreement", quote := "assisting individuals for matters pertaining to" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.100», "b/7", some 10⟩, rules := [{ kind := .permission, who := "intermediary", what := "serve as communication channel to and from CMS", quote := "Serving as a channel of communication" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.100», "b/8", some 11⟩, rules := [{ kind := .permission, who := "intermediary", what := "undertake other functions mutually agreed with CMS", quote := "Undertaking other functions as mutually agreed" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.100», "c", some 12⟩, rules := [{ kind := .duty, who := "designated regional intermediary", what := "process bills, determine coverage, and pay HHAs and hospices", quote := "designated regional intermediary will process bills" },
+        { kind := .duty, who := "intermediary or MIP contractor", what := "perform fiscal functions for parent provider", quote := "serving the parent provider will perform" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s421_103 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s421.103»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s421.103», "", none⟩, rules := [{ kind := .duty, who := "CMS", what := "assign providers to intermediaries in accordance with § 421.104", refs := [⟨UsLaw.Cfr.T42.«s421.104», "", none⟩], quote := "Providers are assigned to intermediaries in" },
+        { kind := .duty, who := "CMS", what := "reassign providers from intermediaries to MACs", refs := [⟨UsLaw.Cfr.T42.«s412.404», "", none⟩], quote := "providers are reassigned from intermediaries to" }] }],
+    worded := [none] }
+
+noncomputable def c_s421_104 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s421.104»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s421.104», "a", some 0⟩, rules := [{ kind := .duty, who := "CMS", what := "assign Part A providers to intermediaries supporting MAC transition", when := "beginning October 1, 2005", quote := "CMS assigns providers of services and" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.104», "b", some 1⟩, rules := [{ kind := .duty, who := "providers of services and entities", what := "continue billing prior intermediary", exc := ["an event in paragraphs (b)(1)-(3) occurs"], when := "beginning October 1, 2005", refs := [⟨UsLaw.Cfr.T42.«s421.104», "b/1", some 2⟩, ⟨UsLaw.Cfr.T42.«s421.104», "b/2", some 3⟩, ⟨UsLaw.Cfr.T42.«s421.104», "b/3", some 4⟩], quote := "must continue to bill the intermediary" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.104», "b/1", some 2⟩, rules := [{ kind := .effect, who := "billing transition event", what := "intermediary agreement ends and CMS directs billing another contractor", quote := "The intermediary's agreement with CMS ends" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.104», "b/2", some 3⟩, rules := [{ kind := .effect, who := "billing transition event", what := "provider assigned to MAC administering local claims", quote := "provider or entity is assigned to" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.104», "b/3", some 4⟩, rules := [{ kind := .effect, who := "billing transition event", what := "CMS directs billing another contractor to support MAC implementation", quote := "CMS directs the provider or entity" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.104», "c", some 5⟩, rules := [{ kind := .duty, who := "CMS", what := "assign new providers to locale intermediary if no MAC", quote := "New providers of services and new" },
+        { kind := .duty, who := "new providers and entities", what := "continue billing intermediary until paragraph (b) event occurs", refs := [⟨UsLaw.Cfr.T42.«s421.104», "b", some 1⟩], quote := "must continue to bill the intermediary" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.104», "d", some 6⟩, rules := [{ kind := .permission, who := "CMS", what := "grant exception to billing requirements", cond := ["deemed in compelling interest of Medicare"], refs := [⟨UsLaw.Cfr.T42.«s421.104», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s421.104», "c", some 5⟩], quote := "Providers or entities will only be" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.104», "e", some 7⟩, rules := [{ kind := .duty, who := "CMS", what := "notify provider, outgoing intermediary, and new intermediary of decisions", quote := "CMS will notify the provider or" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s421_110 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s421.110»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s421.110», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.110», "a", some 0⟩, rules := [{ kind := .duty, who := "CMS", what := "determine agreement consistency with Medicare administration", refs := [⟨UsLaw.Cfr.T42.«s421.110», "", none⟩], quote := "Determine that to do so" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.110», "b", some 1⟩, rules := [{ kind := .duty, who := "CMS", what := "review intermediary performance using criteria and standards", refs := [⟨UsLaw.Cfr.T42.«s421.110», "", none⟩, ⟨UsLaw.Cfr.T42.«s421.120», "", none⟩, ⟨UsLaw.Cfr.T42.«s421.122», "", none⟩], quote := "Review the performance of the intermediary" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.110», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.110», "c/1", some 3⟩, rules := [{ kind := .duty, who := "CMS", what := "determine intermediary willing and able to assist providers", refs := [⟨UsLaw.Cfr.T42.«s421.110», "", none⟩, ⟨UsLaw.Cfr.T42.«s421.110», "c", some 2⟩], quote := "Is willing and able to assist" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.110», "c/2", some 4⟩, rules := [{ kind := .duty, who := "CMS", what := "determine intermediary meets solvency and financial responsibility requirements", refs := [⟨UsLaw.Cfr.T42.«s421.110», "", none⟩, ⟨UsLaw.Cfr.T42.«s421.110», "c", some 2⟩], quote := "Meets all solvency and financial responsibility" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.110», "c/3", some 5⟩, rules := [{ kind := .duty, who := "CMS", what := "determine intermediary has resources, experience, and operational capacity", refs := [⟨UsLaw.Cfr.T42.«s421.110», "", none⟩, ⟨UsLaw.Cfr.T42.«s421.110», "c", some 2⟩], quote := "Has the overall resources and experience" },
+        { kind := .effect, who := "CMS", what := "presume intermediary meets capacity requirement", cond := ["intermediary has 5 years health reimbursement experience"], refs := [⟨UsLaw.Cfr.T42.«s421.110», "", none⟩, ⟨UsLaw.Cfr.T42.«s421.110», "c", some 2⟩], quote := "CMS will presume that an intermediary" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.110», "c/4", some 6⟩, rules := [{ kind := .duty, who := "CMS", what := "determine intermediary serves sufficient providers for efficient administration", refs := [⟨UsLaw.Cfr.T42.«s421.110», "", none⟩, ⟨UsLaw.Cfr.T42.«s421.110», "c", some 2⟩], quote := "Will serve a sufficient number of" },
+        { kind := .prohibition, who := "CMS", what := "find intermediary inefficient solely for serving single State", refs := [⟨UsLaw.Cfr.T42.«s421.110», "", none⟩, ⟨UsLaw.Cfr.T42.«s421.110», "c", some 2⟩], quote := "no intermediary or prospective intermediary shall" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.110», "c/5", some 7⟩, rules := [{ kind := .duty, who := "CMS", what := "determine intermediary acted in good faith cooperation", refs := [⟨UsLaw.Cfr.T42.«s421.110», "", none⟩, ⟨UsLaw.Cfr.T42.«s421.110», "c", some 2⟩], quote := "Has acted in good faith to" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.110», "c/6", some 8⟩, rules := [{ kind := .duty, who := "CMS", what := "determine intermediary established integrity and satisfactory public service", refs := [⟨UsLaw.Cfr.T42.«s421.110», "", none⟩, ⟨UsLaw.Cfr.T42.«s421.110», "c", some 2⟩], quote := "Has established a record of integrity" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.110», "c/7", some 9⟩, rules := [{ kind := .duty, who := "CMS", what := "determine intermediary has compliant affirmative equal employment opportunity", refs := [⟨UsLaw.Cfr.T42.«s421.110», "", none⟩, ⟨UsLaw.Cfr.T42.«s421.110», "c", some 2⟩], quote := "Has an affirmative equal employment opportunity" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s421_112 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s421.112»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s421.112», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "make determinations regarding intermediary agreement termination", quote := "Secretary may make determinations with respect" },
+        { kind := .power, who := "CMS", what := "make determinations regarding intermediary agreement renewal", refs := [⟨UsLaw.Cfr.T42.«s421.110», "", none⟩], quote := "CMS may make determinations with respect" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.112», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary or CMS", what := "consider intermediary performance using criteria and standards", when := "taking actions specified in paragraph (a)", refs := [⟨UsLaw.Cfr.T42.«s421.112», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s421.120», "", none⟩, ⟨UsLaw.Cfr.T42.«s421.122», "", none⟩], quote := "Secretary or CMS will consider the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.112», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.112», "c/1", some 3⟩, rules := [{ kind := .permission, who := "Secretary or CMS", what := "consider consistency in program policy administration", when := "taking actions listed in paragraph (a)", refs := [⟨UsLaw.Cfr.T42.«s421.112», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s421.112», "c", some 2⟩], quote := "Consistency in the administration of program" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.112», "c/2", some 4⟩, rules := [{ kind := .permission, who := "Secretary or CMS", what := "consider development of intermediary expertise", when := "taking actions listed in paragraph (a)", refs := [⟨UsLaw.Cfr.T42.«s421.112», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s421.112», "c", some 2⟩], quote := "Development of intermediary expertise in difficult" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.112», "c/3", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.112», "c/3/i", some 6⟩, rules := [{ kind := .permission, who := "Secretary or CMS", what := "consider capacity as affected by provider emphasis", when := "taking actions listed in paragraph (a)", refs := [⟨UsLaw.Cfr.T42.«s421.112», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s421.112», "c", some 2⟩, ⟨UsLaw.Cfr.T42.«s421.112», "c/3", some 5⟩], quote := "Program emphasis on the number or" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.112», "c/3/ii", some 7⟩, rules := [{ kind := .permission, who := "Secretary or CMS", what := "consider capacity as affected by tech changes", when := "taking actions listed in paragraph (a)", refs := [⟨UsLaw.Cfr.T42.«s421.112», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s421.112», "c", some 2⟩, ⟨UsLaw.Cfr.T42.«s421.112», "c/3", some 5⟩], quote := "Changes in data processing technology" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.112», "c/4", some 8⟩, rules := [{ kind := .permission, who := "Secretary or CMS", what := "consider overdependence on intermediary capacity risking service interruption", when := "taking actions listed in paragraph (a)", refs := [⟨UsLaw.Cfr.T42.«s421.112», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s421.112», "c", some 2⟩], quote := "Overdependence of the program on the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.112», "c/5", some 9⟩, rules := [{ kind := .permission, who := "Secretary or CMS", what := "consider economy in intermediary services delivery", when := "taking actions listed in paragraph (a)", refs := [⟨UsLaw.Cfr.T42.«s421.112», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s421.112», "c", some 2⟩], quote := "Economy in the delivery of intermediary" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.112», "c/6", some 10⟩, rules := [{ kind := .permission, who := "Secretary or CMS", what := "consider timeliness in intermediary services delivery", when := "taking actions listed in paragraph (a)", refs := [⟨UsLaw.Cfr.T42.«s421.112», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s421.112», "c", some 2⟩], quote := "Timeliness in the delivery of intermediary" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.112», "c/7", some 11⟩, rules := [{ kind := .permission, who := "Secretary or CMS", what := "consider duplication in intermediary availability", when := "taking actions listed in paragraph (a)", refs := [⟨UsLaw.Cfr.T42.«s421.112», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s421.112», "c", some 2⟩], quote := "Duplication in the availability of intermediaries" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.112», "c/8", some 12⟩, rules := [{ kind := .permission, who := "Secretary or CMS", what := "consider conflict of interest between intermediary and provider", when := "taking actions listed in paragraph (a)", refs := [⟨UsLaw.Cfr.T42.«s421.112», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s421.112», "c", some 2⟩], quote := "Conflict of interest between an intermediary" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.112», "c/9", some 13⟩, rules := [{ kind := .permission, who := "Secretary or CMS", what := "consider any additional pertinent factors", when := "taking actions listed in paragraph (a)", refs := [⟨UsLaw.Cfr.T42.«s421.112», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s421.112», "c", some 2⟩], quote := "Any additional pertinent factors." }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s421_114 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s421.114»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s421.114», "", none⟩, rules := [{ kind := .power, who := "CMS", what := "assign or reassign any provider to any intermediary", cond := ["CMS determines assignment in Medicare's best interests"], quote := "CMS may assign or reassign any" }] }],
+    worded := [none] }
+
+noncomputable def c_s421_120 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s421.120»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s421.120», "a", some 0⟩, rules := [{ kind := .procedure, who := "CMS", what := "periodically assess intermediary performance using performance criteria", refs := [⟨UsLaw.Cfr.T42.«s421.120», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s421.120», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s421.120», "a/3", some 3⟩], quote := "CMS periodically assesses the performance of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.120», "a/1", some 1⟩, rules := [{ kind := .other, who := "performance criteria", what := "measure and evaluate correct coverage and payment determinations", refs := [⟨UsLaw.Cfr.T42.«s421.120», "a", some 0⟩], quote := "Correct coverage and payment determinations;" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.120», "a/2", some 2⟩, rules := [{ kind := .other, who := "performance criteria", what := "measure and evaluate responsiveness to beneficiary concerns", refs := [⟨UsLaw.Cfr.T42.«s421.120», "a", some 0⟩], quote := "Responsiveness to beneficiary concerns; and" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.120», "a/3", some 3⟩, rules := [{ kind := .other, who := "performance criteria", what := "measure and evaluate proper management of administrative funds", refs := [⟨UsLaw.Cfr.T42.«s421.120», "a", some 0⟩], quote := "Proper management of administrative funds." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.120», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.120», "b/1", some 5⟩, rules := [{ kind := .duty, who := "CMS", what := "base performance criteria on nationwide intermediary experience", refs := [⟨UsLaw.Cfr.T42.«s421.120», "b", some 4⟩], quote := "Nationwide intermediary experience;" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.120», "b/2", some 6⟩, rules := [{ kind := .duty, who := "CMS", what := "base performance criteria on operations changes from fiscal constraints", refs := [⟨UsLaw.Cfr.T42.«s421.120», "b", some 4⟩], quote := "Changes in intermediary operations due to" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.120», "b/3", some 7⟩, rules := [{ kind := .duty, who := "CMS", what := "base performance criteria on agency objectives for better performance", refs := [⟨UsLaw.Cfr.T42.«s421.120», "b", some 4⟩], quote := "HFCA's objectives in achieving better performance." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.120», "c", some 8⟩, rules := [{ kind := .duty, who := "CMS", what := "publish performance criteria in Federal Register", when := "before beginning of each evaluation period", quote := "CMS will publish the performance criteria" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s421_122 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s421.122»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s421.122», "a", some 0⟩, rules := [{ kind := .procedure, who := "CMS", what := "develop detailed performance standards for evaluating intermediary performance", refs := [⟨UsLaw.Cfr.T42.«s421.120», "", none⟩], quote := "CMS develops detailed performance standards for" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.122», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.122», "b/1", some 2⟩, rules := [{ kind := .duty, who := "CMS", what := "study intermediary performance during base period", quote := "Study the performance of intermediaries during" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.122», "b/2", some 3⟩, rules := [{ kind := .duty, who := "CMS", what := "consider noncontrollable factors in developing performance standards", quote := "Consider the noncontrollable factors in developing" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.122», "c", some 4⟩, rules := [{ kind := .duty, who := "CMS", what := "publish performance standards in Federal Register notice", when := "before beginning of each evaluation period", refs := [⟨UsLaw.Cfr.T42.«s421.120», "c", some 8⟩], quote := "CMS publishes the performance standards as" },
+        { kind := .permission, who := "CMS", what := "omit publishing criteria and standards every year", quote := "CMS may not necessarily publish the" },
+        { kind := .effect, who := "phrase before the beginning of each evaluation period", what := "permits publication after fiscal year begins", cond := ["intermediary evaluation period begins after notice publication"], quote := "CMS interprets the statutory phrase “before" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s421_124 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s421.124»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s421.124», "a", some 0⟩, rules := [{ kind := .effect, who := "Secretary or CMS", what := "failure to meet criteria or standards constitutes adverse action grounds", refs := [⟨UsLaw.Cfr.T42.«s421.120», "", none⟩, ⟨UsLaw.Cfr.T42.«s421.122», "", none⟩], quote := "may be grounds for adverse action" },
+        { kind := .power, who := "CMS", what := "reassign provider or class of providers to another intermediary", cond := ["intermediary fails criteria for specific provider or class"], refs := [⟨UsLaw.Cfr.T42.«s421.114», "", none⟩], quote := "CMS may reassign that provider or" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.124», "b", some 1⟩, rules := [{ kind := .effect, who := "Secretary or CMS", what := "costs exceeding reasonable and adequate amount constitute adverse action grounds", quote := "high costs may also be grounds" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s421_126 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s421.126»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s421.126», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.126», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "intermediary", what := "terminate agreement by giving 180 days written notice", when := "at least 180 days before termination", refs := [⟨UsLaw.Cfr.T42.«s421.126», "a", some 0⟩], quote := "Giving written notice of its intention" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.126», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "intermediary", what := "terminate agreement by publishing public notice 60 days before", when := "at least 60 days before termination", refs := [⟨UsLaw.Cfr.T42.«s421.126», "a", some 0⟩], quote := "Giving public notice of its intention" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.126», "b/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.126», "b/1/i", some 5⟩, rules := [{ kind := .power, who := "Secretary", what := "terminate agreement", cond := ["intermediary fails to comply with subpart requirements"], refs := [⟨UsLaw.Cfr.T42.«s421.126», "b/1", some 4⟩], quote := "intermediary fails to comply with the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.126», "b/1/ii", some 6⟩, rules := [{ kind := .power, who := "Secretary", what := "terminate agreement", cond := ["intermediary fails criteria or standards"], refs := [⟨UsLaw.Cfr.T42.«s421.126», "b/1", some 4⟩, ⟨UsLaw.Cfr.T42.«s421.120», "", none⟩, ⟨UsLaw.Cfr.T42.«s421.122», "", none⟩], quote := "intermediary fails to meet the criteria" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.126», "b/1/iii", some 7⟩, rules := [{ kind := .power, who := "Secretary", what := "terminate agreement", cond := ["CMS reassigned all providers assigned to intermediary"], refs := [⟨UsLaw.Cfr.T42.«s421.126», "b/1", some 4⟩, ⟨UsLaw.Cfr.T42.«s421.114», "", none⟩], quote := "CMS has reassigned, under § 421.114" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.126», "b/2", some 8⟩, rules := [{ kind := .duty, who := "Secretary", what := "offer intermediary opportunity for hearing", cond := ["Secretary decides to terminate agreement"], refs := [⟨UsLaw.Cfr.T42.«s421.128», "", none⟩], quote := "he or she will offer the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.126», "b/3", some 9⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide reasonable termination notice to intermediary, providers, and public", cond := ["intermediary waives hearing or hearing affirms termination"], refs := [⟨UsLaw.Cfr.T42.«s421.126», "b/3/i", some 10⟩, ⟨UsLaw.Cfr.T42.«s421.126», "b/3/ii", some 11⟩, ⟨UsLaw.Cfr.T42.«s421.126», "b/3/iii", some 12⟩], quote := "Secretary will provide reasonable notice of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.126», "b/3/i", some 10⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide reasonable notice of agreement termination to intermediary", quote := "provide reasonable notice of the effective" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.126», "b/3/ii", some 11⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide reasonable notice of agreement termination to served providers", quote := "The providers served by the intermediary" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.126», "b/3/iii", some 12⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide reasonable notice of agreement termination to general public", quote := "The general public." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.126», "b/4", some 13⟩, rules := [{ kind := .right, who := "providers served by intermediary", what := "opportunity to nominate another intermediary", refs := [⟨UsLaw.Cfr.T42.«s421.104», "", none⟩], quote := "providers served by the intermediary will" }] }],
+    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s421_128 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s421.128»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s421.128», "a", some 0⟩, rules := [{ kind := .right, who := "adversely affected intermediary", what := "opportunity for a hearing", refs := [⟨UsLaw.Cfr.T42.«s421.128», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s421.128», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s421.128», "a/3", some 3⟩], quote := "shall be granted an opportunity for" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.128», "a/1", some 1⟩, rules := [{ kind := .other, who := "intermediary", what := "appeal basis: provider assignment or reassignment", refs := [⟨UsLaw.Cfr.T42.«s421.128», "a", some 0⟩], quote := "Assignment or reassignment of providers to" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.128», "a/2", some 2⟩, rules := [{ kind := .other, who := "intermediary", what := "appeal basis: designation of national or regional intermediary", refs := [⟨UsLaw.Cfr.T42.«s421.128», "a", some 0⟩], quote := "Designation of a national or regional" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.128», "a/3", some 3⟩, rules := [{ kind := .other, who := "intermediary", what := "appeal basis: agreement termination", refs := [⟨UsLaw.Cfr.T42.«s421.128», "a", some 0⟩], quote := "Termination of the agreement." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.128», "b", some 4⟩, rules := [{ kind := .procedure, who := "intermediary", what := "file hearing request with CMS within 20 days", when := "within 20 days from notice date", quote := "intermediary shall file the request with" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.128», "c", some 5⟩, rules := [{ kind := .duty, who := "hearing officer", what := "be representative of Secretary not party to initial decision", quote := "hearing officer shall be a representative" },
+        { kind := .right, who := "intermediary", what := "representation by counsel, evidence presentation, and witness examination", quote := "intermediary may be represented by counsel" },
+        { kind := .duty, who := "hearing officer", what := "make complete recording and transcript of proceedings", quote := "complete recording of the proceedings at" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.128», "d", some 6⟩, rules := [{ kind := .right, who := "intermediary", what := "judicial review of adverse decision under paragraph (a)(1) or (a)(2)", refs := [⟨UsLaw.Cfr.T42.«s421.128», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s421.128», "a/2", some 2⟩], quote := "is subject to judicial review in" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.128», "e", some 7⟩, rules := [{ kind := .exemption, who := "experimental contracts", what := "exempt from hearing and judicial review provisions", quote := "contracts awarded under the experimental authority" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.128», "f", some 8⟩, rules := [{ kind := .exemption, who := "intermediary adversely affected under § 421.117", what := "no right to hearing or judicial review", quote := "not entitled to a hearing or" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s421_200 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s421.200»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s421.200», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.200», "a", some 0⟩, rules := [{ kind := .permission, who := "CMS and carrier", what := "include program integrity functions in carrier contract", cond := ["carrier continues pre-August 21, 1996 functions", "functions do not duplicate MIP work"], refs := [⟨UsLaw.Cfr.T42.«s421.200», "", none⟩, ⟨UsLaw.Cfr.T42.«s421.200», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s421.200», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s421.304», "", none⟩], quote := "Any or all of the program" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.200», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.200», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.200», "b", some 3⟩, rules := [{ kind := .permission, who := "CMS and carrier", what := "include fund receiving, disbursing, and accounting in contract", refs := [⟨UsLaw.Cfr.T42.«s421.200», "", none⟩], quote := "Receiving, disbursing, and accounting for funds" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.200», "c", some 4⟩, rules := [{ kind := .permission, who := "CMS and carrier", what := "include payment amount determination in contract", refs := [⟨UsLaw.Cfr.T42.«s421.200», "", none⟩], quote := "Determining the amount of payment for" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.200», "d", some 5⟩, rules := [{ kind := .permission, who := "CMS and carrier", what := "include adjusting payments and recovering overpayments in contract", refs := [⟨UsLaw.Cfr.T42.«s421.200», "", none⟩], quote := "Undertaking to adjust incorrect payments and" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.200», "e", some 6⟩, rules := [{ kind := .permission, who := "CMS and carrier", what := "include furnishing timely information and reports in contract", refs := [⟨UsLaw.Cfr.T42.«s421.200», "", none⟩], quote := "Furnishing to CMS timely information and" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.200», "f", some 7⟩, rules := [{ kind := .permission, who := "CMS and carrier", what := "include maintaining and providing records in contract", refs := [⟨UsLaw.Cfr.T42.«s421.200», "", none⟩], quote := "Maintaining records and making available to" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.200», "g", some 8⟩, rules := [{ kind := .permission, who := "CMS and carrier", what := "include redetermination procedures in contract", refs := [⟨UsLaw.Cfr.T42.«s421.200», "", none⟩], quote := "Establishing and maintaining procedures under which" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.200», "h", some 9⟩, rules := [{ kind := .permission, who := "CMS and carrier", what := "include assisting individuals upon inquiry in contract", refs := [⟨UsLaw.Cfr.T42.«s421.200», "", none⟩], quote := "Upon inquiry, assisting individuals with matters" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.200», "i", some 10⟩, rules := [{ kind := .permission, who := "CMS and carrier", what := "include serving as communication channel in contract", refs := [⟨UsLaw.Cfr.T42.«s421.200», "", none⟩], quote := "Serving as a channel of communication" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.200», "j", some 11⟩, rules := [{ kind := .permission, who := "CMS and carrier", what := "include other mutually agreed functions in contract", refs := [⟨UsLaw.Cfr.T42.«s421.200», "", none⟩], quote := "Undertaking other functions as mutually agreed" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s421_201 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s421.201»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s421.201», "a", some 0⟩, rules := [{ kind := .procedure, who := "CMS", what := "periodically assess carrier performance using criteria and standards", refs := [⟨UsLaw.Cfr.T42.«s421.201», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s421.201», "a/2", some 5⟩], quote := "CMS periodically assesses the performance of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.201», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.201», "a/1/i", some 2⟩, rules := [{ kind := .other, who := "performance criteria", what := "measure and evaluate accurate and timely payment determinations", refs := [⟨UsLaw.Cfr.T42.«s421.201», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s421.201», "a/1", some 1⟩], quote := "Accurate and timely payment determinations;" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.201», "a/1/ii", some 3⟩, rules := [{ kind := .other, who := "performance criteria", what := "measure and evaluate responsiveness to concerns", refs := [⟨UsLaw.Cfr.T42.«s421.201», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s421.201», "a/1", some 1⟩], quote := "Responsiveness to beneficiary, physician, and" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.201», "a/1/iii", some 4⟩, rules := [{ kind := .other, who := "performance criteria", what := "measure and evaluate proper management of administrative funds", refs := [⟨UsLaw.Cfr.T42.«s421.201», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s421.201», "a/1", some 1⟩], quote := "Proper management of administrative funds." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.201», "a/2", some 5⟩, rules := [{ kind := .other, who := "performance standards", what := "evaluate specific requirements of each functional responsibility or criterion", refs := [⟨UsLaw.Cfr.T42.«s421.201», "a", some 0⟩], quote := "standards evaluate the specific requirements of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.201», "b", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.201», "b/1", some 7⟩, rules := [{ kind := .duty, who := "CMS", what := "base performance criteria and standards on nationwide carrier experience", refs := [⟨UsLaw.Cfr.T42.«s421.201», "b", some 6⟩], quote := "Nationwide carrier experience;" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.201», "b/2", some 8⟩, rules := [{ kind := .duty, who := "CMS", what := "base criteria and standards on carrier operational changes", refs := [⟨UsLaw.Cfr.T42.«s421.201», "b", some 6⟩], quote := "Changes in carrier operations due to" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.201», "b/3", some 9⟩, rules := [{ kind := .duty, who := "CMS", what := "base criteria and standards on CMS performance objectives", refs := [⟨UsLaw.Cfr.T42.«s421.201», "b", some 6⟩], quote := "CMS's objectives in achieving better performance." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.201», "c", some 10⟩, rules := [{ kind := .duty, who := "CMS", what := "publish performance criteria and standards in Federal Register", when := "before beginning of each evaluation period", quote := "CMS publishes the performance criteria and" },
+        { kind := .permission, who := "CMS", what := "omit publishing criteria and standards every year", quote := "CMS may not necessarily publish the" },
+        { kind := .effect, who := "phrase before the beginning of each evaluation period", what := "permits publication after fiscal year begins", cond := ["carrier evaluation period begins after notice publication"], quote := "CMS interprets the statutory phrase “before" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s421_202 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s421.202»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s421.202», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.202», "a", some 0⟩, rules := [{ kind := .duty, who := "CMS", what := "determine carrier capacity to perform effectively and efficiently", refs := [⟨UsLaw.Cfr.T42.«s421.202», "", none⟩], quote := "Has the capacity to perform its" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.202», "b", some 1⟩, rules := [{ kind := .duty, who := "CMS", what := "determine carrier has financial responsibility and legal authority", refs := [⟨UsLaw.Cfr.T42.«s421.202», "", none⟩], quote := "Has the financial responsibility and legal" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.202», "c", some 2⟩, rules := [{ kind := .duty, who := "CMS", what := "determine carrier meets pertinent requirements and DMEPOS special requirements", refs := [⟨UsLaw.Cfr.T42.«s421.202», "", none⟩, ⟨UsLaw.Cfr.T42.«s421.210», "", none⟩], quote := "Will be able to meet any" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s421_203 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s421.203»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s421.203», "a", some 0⟩, rules := [{ kind := .effect, who := "Secretary", what := "failure to meet criteria and standards constitutes adverse action grounds", refs := [⟨UsLaw.Cfr.T42.«s421.201», "", none⟩], quote := "may be grounds for adverse action" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.203», "b", some 1⟩, rules := [{ kind := .effect, who := "Secretary", what := "carrier costs exceeding reasonable amount constitute adverse action grounds", refs := [⟨UsLaw.Cfr.T42.«s421.201», "", none⟩], quote := "high costs may also be grounds" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s421_205 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s421.205»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s421.205», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "terminate carrier contract", cond := ["carrier failed substantially or performed inconsistently with Part B"], quote := "Secretary may terminate a contract with" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.205», "b", some 1⟩, rules := [{ kind := .right, who := "carrier", what := "request hearing within 20 days after termination notice date", when := "within 20 days after notice date", quote := "carrier may request a hearing within" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.205», "c", some 2⟩, rules := [{ kind := .procedure, who := "Secretary and carrier", what := "conduct hearing under § 421.128(c) procedures", refs := [⟨UsLaw.Cfr.T42.«s421.128», "c", some 5⟩], quote := "hearing procedures will be those specified" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s421_210 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s421.210»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s421.210», "a", some 0⟩, rules := [{ kind := .effect, who := "Secretary", what := "authority to designate regional DMEPOS carriers is delegated to CMS", quote := "This authority has been delegated to" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.210», "b", some 1⟩, rules := [{ kind := .duty, who := "designated carrier", what := "process claims for regional DMEPOS items", exc := ["items incident to physician service, rural clinic, or bundled"], refs := [⟨UsLaw.Cfr.T42.«s421.210», "b/1", some 2⟩, ⟨UsLaw.Cfr.T42.«s421.210», "b/2", some 3⟩, ⟨UsLaw.Cfr.T42.«s421.210», "b/3", some 4⟩, ⟨UsLaw.Cfr.T42.«s421.210», "b/4", some 5⟩, ⟨UsLaw.Cfr.T42.«s421.210», "b/5", some 6⟩, ⟨UsLaw.Cfr.T42.«s421.210», "b/6", some 7⟩, ⟨UsLaw.Cfr.T42.«s421.210», "b/7", some 8⟩, ⟨UsLaw.Cfr.T42.«s410.26», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.2413», "", none⟩], quote := "are processed by the designated carrier" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.210», "b/1", some 2⟩, rules := [{ kind := .other, who := "claims", what := "durable medical equipment and related supplies", refs := [⟨UsLaw.Cfr.T42.«s421.210», "b", some 1⟩], quote := "Durable medical equipment (and related supplies)" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.210», "b/2", some 3⟩, rules := [{ kind := .other, who := "claims", what := "prosthetic devices and related supplies", refs := [⟨UsLaw.Cfr.T42.«s421.210», "b", some 1⟩], quote := "Prosthetic devices (and related supplies)" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.210», "b/3", some 4⟩, rules := [{ kind := .other, who := "claims", what := "orthotics and prosthetics and related supplies", refs := [⟨UsLaw.Cfr.T42.«s421.210», "b", some 1⟩], quote := "Orthotics and prosthetics (and related" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.210», "b/4", some 5⟩, rules := [{ kind := .other, who := "claims", what := "home dialysis supplies and equipment", refs := [⟨UsLaw.Cfr.T42.«s421.210», "b", some 1⟩], quote := "Home dialysis supplies and equipment as" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.210», "b/5", some 6⟩, rules := [{ kind := .other, who := "claims", what := "surgical dressings and other devices", refs := [⟨UsLaw.Cfr.T42.«s421.210», "b", some 1⟩], quote := "Surgical dressings and other devices as" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.210», "b/6", some 7⟩, rules := [{ kind := .other, who := "claims", what := "immunosuppressive drugs", refs := [⟨UsLaw.Cfr.T42.«s421.210», "b", some 1⟩], quote := "Immunosuppressive drugs as described in" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.210», "b/7", some 8⟩, rules := [{ kind := .other, who := "claims", what := "other items or services designated by CMS", refs := [⟨UsLaw.Cfr.T42.«s421.210», "b", some 1⟩], quote := "Other items or services which are" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.210», "c/1", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.210», "c/1/i", some 11⟩, rules := [{ kind := .definition, who := "Region A", what := "Maine, NH, VT, MA, CT, RI, NY, NJ, PA, DE", refs := [⟨UsLaw.Cfr.T42.«s421.210», "c/1", some 10⟩], quote := "Region A: Maine, New Hampshire," }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.210», "c/1/ii", some 12⟩, rules := [{ kind := .definition, who := "Region B", what := "MD, DC, VA, WV, OH, MI, IN, IL, WI, MN", refs := [⟨UsLaw.Cfr.T42.«s421.210», "c/1", some 10⟩], quote := "Region B: Maryland, the District of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.210», "c/1/iii", some 13⟩, rules := [{ kind := .definition, who := "Region C", what := "NC, SC, KY, TN, GA, FL, AL, MS, LA, TX, AR, OK, NM, CO, PR, VI", refs := [⟨UsLaw.Cfr.T42.«s421.210», "c/1", some 10⟩], quote := "Region C: North Carolina, South" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.210», "c/1/iv", some 14⟩, rules := [{ kind := .definition, who := "Region D", what := "AK, HI, AS, GU, MP, CA, NV, AZ, WA, OR, MT, ID, UT, WY, ND, SD, NE, KS, IA, MO", refs := [⟨UsLaw.Cfr.T42.«s421.210», "c/1", some 10⟩], quote := "Region D: Alaska, Hawaii, American" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.210», "c/2", some 15⟩, rules := [{ kind := .power, who := "CMS", what := "modify number and boundaries of DMEPOS regions by Federal Register notice", refs := [⟨UsLaw.Cfr.T42.«s421.210», "c/1", some 10⟩], quote := "CMS has the option to modify" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.210», "d", some 16⟩, rules := [{ kind := .duty, who := "CMS", what := "consider criteria when awarding regional carrier contracts", refs := [⟨UsLaw.Cfr.T42.«s421.210», "d/1", some 17⟩, ⟨UsLaw.Cfr.T42.«s421.210», "d/2", some 18⟩, ⟨UsLaw.Cfr.T42.«s421.210», "d/3", some 19⟩, ⟨UsLaw.Cfr.T42.«s421.210», "d/4", some 20⟩, ⟨UsLaw.Cfr.T42.«s421.210», "d/5", some 21⟩], quote := "CMS will award regional carrier contracts" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.210», "d/1", some 17⟩, rules := [{ kind := .other, who := "criterion", what := "timeliness of claim processing", refs := [⟨UsLaw.Cfr.T42.«s421.210», "d", some 16⟩], quote := "Timeliness of claim processing;" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.210», "d/2", some 18⟩, rules := [{ kind := .other, who := "criterion", what := "cost per claim", refs := [⟨UsLaw.Cfr.T42.«s421.210», "d", some 16⟩], quote := "Cost per claim;" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.210», "d/3", some 19⟩, rules := [{ kind := .other, who := "criterion", what := "claim processing quality", refs := [⟨UsLaw.Cfr.T42.«s421.210», "d", some 16⟩], quote := "Claim processing quality;" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.210», "d/4", some 20⟩, rules := [{ kind := .other, who := "criterion", what := "experience in claim processing and local medical review policy", refs := [⟨UsLaw.Cfr.T42.«s421.210», "d", some 16⟩], quote := "Experience in claim processing, and in" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.210», "d/5", some 21⟩, rules := [{ kind := .other, who := "criterion", what := "other criteria CMS believes pertinent", refs := [⟨UsLaw.Cfr.T42.«s421.210», "d", some 16⟩], quote := "Other criteria that CMS believes to" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.210», "e/1", some 23⟩, rules := [{ kind := .duty, who := "regional carrier", what := "process paragraph (b) claims for beneficiaries residing in region", refs := [⟨UsLaw.Cfr.T42.«s421.210», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s421.210», "c", some 9⟩], quote := "Each carrier designated a regional carrier" },
+        { kind := .duty, who := "regional carrier", what := "use payment rates applicable for beneficiary residence State", quote := "carrier must use the payment rates" },
+        { kind := .definition, who := "permanent residence", what := "address where beneficiary intends to spend 6+ months of calendar year", quote := "beneficiary's permanent residence is the address" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.210», "e/2", some 24⟩, rules := [{ kind := .duty, who := "CMS", what := "notify affected beneficiaries and suppliers upon designating regional carrier", refs := [⟨UsLaw.Cfr.T42.«s421.210», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s421.210», "c", some 9⟩, ⟨UsLaw.Cfr.T42.«s421.210», "d", some 16⟩], quote := "CMS notifies affected Medicare beneficiaries and" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.210», "e/3", some 25⟩, rules := [{ kind := .power, who := "CMS", what := "contract for National Supplier Clearinghouse functions via contract amendment", refs := [⟨UsLaw.Cfr.T42.«s421.200», "", none⟩], quote := "CMS may contract for the performance" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.210», "e/4", some 26⟩, rules := [{ kind := .duty, who := "CMS", what := "periodically recompete DME regional carrier contracts and NSC function", quote := "CMS periodically recompetes the contracts for" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.210», "f", some 27⟩, rules := [{ kind := .duty, who := "regional carrier", what := "obtain ownership and control information and supplier standard certifications", refs := [⟨UsLaw.Cfr.T42.«s421.210», "b", some 1⟩], quote := "Carriers designated as regional claims processors" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 23, some 24, some 25, some 26, some 27] }
+
+noncomputable def c_s421_212 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s421.212»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s421.212», "", none⟩, rules := [{ kind := .duty, who := "Railroad Retirement Board", what := "contract with CMS-designated DMEPOS regional carriers for RR beneficiaries", refs := [⟨UsLaw.Cfr.T42.«s421.210», "e/2", some 24⟩], quote := "Railroad Retirement Board contracts with DMEPOS" }] }],
+    worded := [none] }
+
+noncomputable def c_s421_214 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s421.214»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s421.214», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.214», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "CMS", what := "specify requirements for advance payments and recoveries", refs := [⟨UsLaw.Cfr.T42.«s421.214», "", none⟩], quote := "Sets forth requirements and procedures" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.214», "a/2", some 2⟩, rules := [{ kind := .other, who := "CMS", what := "maintain right to recover unadjusted advance payments", refs := [⟨UsLaw.Cfr.T42.«s421.214», "", none⟩], quote := "Does not limit CMS's right" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.214», "a/3", some 3⟩, rules := [{ kind := .other, who := "suppliers", what := "preserve appeal rights under part 405 subpart H", quote := "Does not affect suppliers' appeal rights" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.214», "a/4", some 4⟩, rules := [{ kind := .exemption, who := "claims for Part B services", what := "exempt from advance payment provisions under this section", cond := ["supplier has provider agreement and paid by intermediary"], quote := "Does not apply to claims" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.214», "b", some 5⟩, rules := [{ kind := .definition, who := "advance payment", what := "conditional partial payment made for delayed claims", refs := [⟨UsLaw.Cfr.T42.«s421.214», "j", some 38⟩], quote := "advance payment means a conditional partial" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.214», "c", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.214», "c/1", some 7⟩, rules := [{ kind := .permission, who := "carrier", what := "issue advance payment to supplier", cond := ["carrier cannot process claim timely", "c/2", "c/3"], exc := ["qualified under paragraph (j)"], refs := [⟨UsLaw.Cfr.T42.«s421.214», "j", some 38⟩, ⟨UsLaw.Cfr.T42.«s421.214», "c/2", some 8⟩, ⟨UsLaw.Cfr.T42.«s421.214», "c/3", some 9⟩], quote := "an advance payment may be made" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.214», "c/2", some 8⟩, rules := [{ kind := .effect, who := "advance payment", what := "conditional on prompt payment interest being insufficient", quote := "CMS determines that the prompt payment" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.214», "c/3", some 9⟩, rules := [{ kind := .effect, who := "advance payment", what := "conditional on CMS written approval to carrier", quote := "CMS approves, in writing to the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.214», "d", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.214», "d/1", some 11⟩, rules := [{ kind := .prohibition, who := "carrier", what := "make advance payment to supplier", cond := ["supplier is delinquent repaying Medicare overpayment"], quote := "Advance payments are not made" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.214», "d/2", some 12⟩, rules := [{ kind := .prohibition, who := "carrier", what := "make advance payment to supplier", cond := ["supplier advised of active review or investigation"], quote := "Advance payments are not made" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.214», "d/3", some 13⟩, rules := [{ kind := .prohibition, who := "carrier", what := "make advance payment to supplier", cond := ["supplier has not submitted any claims"], quote := "Advance payments are not made" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.214», "d/4", some 14⟩, rules := [{ kind := .prohibition, who := "carrier", what := "make advance payment to supplier", cond := ["supplier unassigned within 180 days before malfunction"], quote := "Advance payments are not made" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.214», "d/5", some 15⟩, rules := [{ kind := .prohibition, who := "carrier", what := "make advance payment to supplier", cond := ["supplier is in bankruptcy"], quote := "Advance payments are not made" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.214», "e/1", some 17⟩, rules := [{ kind := .duty, who := "supplier", what := "request advance payment in writing to carrier", exc := ["exception provided in paragraph (g)(1)"], refs := [⟨UsLaw.Cfr.T42.«s421.214», "g/1", some 30⟩], quote := "a supplier must request, in writing" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.214», "e/2", some 18⟩, rules := [{ kind := .duty, who := "supplier", what := "accept advance payment as conditional payment", quote := "supplier must accept an advance payment" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.214», "f/1", some 20⟩, rules := [{ kind := .duty, who := "carrier", what := "notify supplier when payment delayed and offer advance", quote := "carrier must notify a supplier" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.214», "f/1/i", some 21⟩, rules := [{ kind := .duty, who := "contractor", what := "calculate advance payment up to 80 or 100 percent", refs := [⟨UsLaw.Cfr.T42.«s421.214», "j", some 38⟩, ⟨UsLaw.Cfr.T42.«s421.214», "f/1/ii", some 22⟩], quote := "contractor must calculate an advance payment" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.214», "f/1/ii", some 22⟩, rules := [{ kind := .definition, who := "Historical data", what := "representative 90-day assigned claims payment trend", quote := "“Historical data” are defined as" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.214», "f/1/iii", some 23⟩, rules := [{ kind := .duty, who := "carrier", what := "determine and issue advance payments", refs := [⟨UsLaw.Cfr.T42.«s421.214», "f/1/i", some 21⟩], quote := "carrier must determine and issue advance" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.214», "f/1/iv", some 24⟩, rules := [{ kind := .duty, who := "carrier", what := "issue advance payments under CMS-approved alternative methodology", cond := ["historical data unavailable or claims unidentifiable"], quote := "carrier must determine and issue advance" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.214», "f/1/v", some 25⟩, rules := [{ kind := .prohibition, who := "carrier", what := "make advance payments more than biweekly per supplier", amt := "<= 1 per 2 weeks", quote := "made no more frequently than once" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.214», "f/2", some 26⟩, rules := [{ kind := .other, who := "supplier", what := "receive advance payments restricted by 90-day daily average", quote := "supplier will not receive advance payments" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.214», "f/3", some 27⟩, rules := [{ kind := .duty, who := "carrier", what := "recover advance payment against claim and future payments", quote := "carrier must recover an advance payment" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.214», "f/4", some 28⟩, rules := [{ kind := .duty, who := "carrier", what := "maintain financial system tracking advances and recoupments", quote := "carrier must maintain a financial system" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.214», "g/1", some 30⟩, rules := [{ kind := .power, who := "CMS", what := "determine advance payments warranted and waive supplier request", refs := [⟨UsLaw.Cfr.T42.«s421.214», "e/1", some 17⟩], quote := "CMS may determine that circumstances warrant" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.214», "g/2", some 31⟩, rules := [{ kind := .power, who := "CMS", what := "authorize alternative recoupment methods including overpayment conversion", quote := "CMS may authorize the use" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.214», "h", some 32⟩, rules := [{ kind := .effect, who := "advance payment", what := "deemed payment for clean claims interest time limits", quote := "advance payment is a “payment” under" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.214», "i/1", some 34⟩, rules := [{ kind := .power, who := "CMS", what := "advance payments and set amounts without review/appeal", quote := "committed to CMS's discretion and are" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.214», "i/2", some 35⟩, rules := [{ kind := .duty, who := "carrier", what := "notify supplier of advance and recoupment amounts", quote := "carrier must notify the supplier receiving" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.214», "i/3", some 36⟩, rules := [{ kind := .right, who := "supplier", what := "request administrative review of advance reconciliation computation", quote := "supplier may request an administrative review" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.214», "i/4", some 37⟩, rules := [{ kind := .effect, who := "reconciliation explanation", what := "not an initial determination and not appealable", refs := [⟨UsLaw.Cfr.T42.«s405.803», "", none⟩], quote := "reconciliation of amounts advanced and recouped" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.214», "j", some 38⟩, rules := [{ kind := .power, who := "CMS", what := "approve advance payments during PHE or disaster", refs := [⟨UsLaw.Cfr.T42.«s400.200», "", none⟩, ⟨UsLaw.Cfr.T42.«s421.214», "j/1", some 39⟩, ⟨UsLaw.Cfr.T42.«s421.214», "j/2", some 40⟩], quote := "CMS may approve, in writing to" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.214», "j/1", some 39⟩, rules := [{ kind := .effect, who := "advance payment in emergency", what := "allowed if contractor processing is untimely or at risk", quote := "contractor is unable to process the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.214», "j/2", some 40⟩, rules := [{ kind := .effect, who := "advance payment in emergency", what := "allowed if supplier has temporary billing delay", quote := "supplier has experienced a temporary delay" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 17, some 18, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 30, some 31, some 32, some 34, some 35, some 36, some 37, some 38, some 39, some 40] }
+
+noncomputable def c_s421_3 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s421.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s421.3», "", none⟩, rules := [{ kind := .definition, who := "Intermediary", what := "entity contracting with CMS to determine and pay benefits", quote := "Intermediary means an entity that has" },
+        { kind := .definition, who := "intermediary", what := "includes Blue Cross plan subcontracted with BCBSA", scope := "/us/cfr/t42/s421.120, /us/cfr/t42/s421.122", refs := [⟨UsLaw.Cfr.T42.«s421.120», "", none⟩, ⟨UsLaw.Cfr.T42.«s421.122», "", none⟩], quote := "term “intermediary” also means a" }] }],
+    worded := [none] }
+
+noncomputable def c_s421_300 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s421.300»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s421.300», "a", some 0⟩, rules := [{ kind := .purpose, who := "CMS", what := "protect Medicare integrity by contracting with eligible entities", quote := "implements section 1893 of the Act" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.300», "b", some 1⟩, rules := [{ kind := .other, who := "entity competing for integrity contract", what := "subject to Medicare integrity program subpart", quote := "subpart applies to entities that seek" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.300», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.300», "c/1", some 3⟩, rules := [{ kind := .purpose, who := "CMS", what := "define entities eligible for integrity contracts", quote := "Defines the types of entities eligible" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.300», "c/2", some 4⟩, rules := [{ kind := .purpose, who := "CMS", what := "identify integrity contractor functions", quote := "Identifies the program integrity functions a" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.300», "c/3", some 5⟩, rules := [{ kind := .purpose, who := "CMS", what := "describe contract award and renewal procedures", quote := "Describes procedures for awarding and renewing" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.300», "c/4", some 6⟩, rules := [{ kind := .purpose, who := "CMS", what := "establish procedures for organizational conflicts of interest", quote := "Establishes procedures for identifying, evaluating," }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.300», "c/5", some 7⟩, rules := [{ kind := .purpose, who := "CMS", what := "prescribe integrity program responsibilities", quote := "Prescribes responsibilities." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.300», "c/6", some 8⟩, rules := [{ kind := .purpose, who := "CMS", what := "set limitations on integrity contractor liability", quote := "Sets forth limitations on contractor liability." }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s421_302 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s421.302»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s421.302», "a", some 0⟩, rules := [{ kind := .power, who := "CMS", what := "contract with entity meeting integrity program requirements", refs := [⟨UsLaw.Cfr.T42.«s421.304», "", none⟩, ⟨UsLaw.Cfr.T42.«s421.302», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s421.302», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s421.302», "a/3", some 3⟩, ⟨UsLaw.Cfr.T42.«s421.302», "a/4", some 4⟩, ⟨UsLaw.Cfr.T42.«s421.302», "a/5", some 5⟩], quote := "CMS may enter into a contract" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.302», "a/1", some 1⟩, rules := [{ kind := .effect, who := "section 1842 carrier", what := "deemed eligible to perform DME list function", refs := [⟨UsLaw.Cfr.T42.«s421.304», "e", some 4⟩], quote := "deemed to be eligible to enter" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.302», "a/2", some 2⟩, rules := [{ kind := .duty, who := "contractor", what := "agree to cooperate with law enforcement agencies", quote := "Agrees to cooperate with the OIG" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.302», "a/3", some 3⟩, rules := [{ kind := .duty, who := "contractor", what := "comply with FAR conflict provisions and not excluded", refs := [⟨UsLaw.Cfr.T42.«s421.310», "", none⟩], quote := "Complies with conflict of interest provisions" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.302», "a/4", some 4⟩, rules := [{ kind := .duty, who := "contractor", what := "maintain written code of conduct and compliance policies", quote := "Maintains an appropriate written code" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.302», "a/5", some 5⟩, rules := [{ kind := .duty, who := "contractor", what := "meet other requirements established by CMS", quote := "Meets other requirements that CMS establishes." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.302», "b", some 6⟩, rules := [{ kind := .permission, who := "MAC", what := "perform integrity functions non-duplicative of integrity contract", refs := [⟨UsLaw.Cfr.T42.«s421.304», "", none⟩], quote := "MAC as described in section 1874A" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.302», "c", some 7⟩, rules := [{ kind := .power, who := "CMS", what := "require MAC to comply with integrity eligibility requirements", refs := [⟨UsLaw.Cfr.T42.«s421.302», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s421.304», "", none⟩], quote := "CMS may require the MAC to" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s421_304 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s421.304»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s421.304», "", none⟩, rules := [{ kind := .effect, who := "integrity contract", what := "specify functions contractor performs", refs := [⟨UsLaw.Cfr.T42.«s421.304», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s421.304», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s421.304», "c", some 2⟩, ⟨UsLaw.Cfr.T42.«s421.304», "d", some 3⟩, ⟨UsLaw.Cfr.T42.«s421.304», "e", some 4⟩], quote := "contract between CMS and a Medicare" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.304», "a", some 0⟩, rules := [{ kind := .permission, who := "integrity contractor", what := "conduct medical, utilization, and fraud reviews", quote := "Conducting medical reviews, utilization reviews," }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.304», "b", some 1⟩, rules := [{ kind := .permission, who := "integrity contractor", what := "audit, settle, and determine cost report payments", quote := "Auditing, settling and determining cost report" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.304», "c", some 2⟩, rules := [{ kind := .permission, who := "integrity contractor", what := "determine authorized title XVIII payments and recover mistaken payments", quote := "Determining whether a payment is authorized" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.304», "d", some 3⟩, rules := [{ kind := .permission, who := "integrity contractor", what := "educate providers, suppliers, beneficiaries, and others", quote := "Educating providers, suppliers, beneficiaries, and" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s421.304», "e", some 4⟩, rules := [{ kind := .permission, who := "integrity contractor", what := "develop and update unnecessary utilization DME list", quote := "Developing, and periodically updating, a list" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def all : List Coverage := [c_s418_113, c_s418_114, c_s418_116, c_s418_2, c_s418_20, c_s418_200, c_s418_202, c_s418_204, c_s418_205, c_s418_21, c_s418_22, c_s418_24, c_s418_25, c_s418_26, c_s418_28, c_s418_3, c_s418_30, c_s418_301, c_s418_302, c_s418_304, c_s418_306, c_s418_307, c_s418_308, c_s418_309, c_s418_310, c_s418_311, c_s418_312, c_s418_400, c_s418_402, c_s418_405, c_s418_52, c_s418_54, c_s418_56, c_s418_58, c_s418_60, c_s418_62, c_s418_64, c_s418_66, c_s418_70, c_s418_72, c_s418_74, c_s418_76, c_s418_78, c_s419_1, c_s419_2, c_s419_20, c_s419_21, c_s419_22, c_s419_23, c_s419_30, c_s419_31, c_s419_32, c_s419_40, c_s419_41, c_s419_42, c_s419_43, c_s419_44, c_s419_45, c_s419_46, c_s419_47, c_s419_48, c_s419_49, c_s419_50, c_s419_60, c_s419_62, c_s419_64, c_s419_66, c_s419_70, c_s419_71, c_s419_80, c_s419_81, c_s419_82, c_s419_83, c_s419_90, c_s419_91, c_s419_92, c_s419_93, c_s419_94, c_s419_95, c_s420_1, c_s420_200, c_s420_201, c_s420_202, c_s420_203, c_s420_204, c_s420_205, c_s420_206, c_s420_3, c_s420_300, c_s420_301, c_s420_302, c_s420_303, c_s420_304, c_s420_400, c_s420_405, c_s420_410, c_s421_1, c_s421_100, c_s421_103, c_s421_104, c_s421_110, c_s421_112, c_s421_114, c_s421_120, c_s421_122, c_s421_124, c_s421_126, c_s421_128, c_s421_200, c_s421_201, c_s421_202, c_s421_203, c_s421_205, c_s421_210, c_s421_212, c_s421_214, c_s421_3, c_s421_300, c_s421_302, c_s421_304]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s408_65, c_s408_68, c_s408_70, c_s408_71, c_s408_8, c_s408_80, c_s408_82, c_s408_84, c_s408_86, c_s408_88, c_s408_90, c_s408_92, c_s409_1, c_s409_10, c_s409_100, c_s409_102, c_s409_11, c_s409_12, c_s409_13, c_s409_14, c_s409_15, c_s409_16, c_s409_17, c_s409_18, c_s409_2, c_s409_20, c_s409_21, c_s409_22, c_s409_23, c_s409_24, c_s409_25, c_s409_26, c_s409_27, c_s409_3, c_s409_30, c_s409_31, c_s409_32, c_s409_33, c_s409_34, c_s409_35, c_s409_36, c_s409_40, c_s409_41, c_s409_42, c_s409_43, c_s409_44].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s409_45, c_s409_46, c_s409_47, c_s409_48, c_s409_49, c_s409_5, c_s409_50, c_s409_60, c_s409_61, c_s409_62, c_s409_63, c_s409_64, c_s409_65, c_s409_66, c_s409_68, c_s409_80, c_s409_82, c_s409_83, c_s409_85, c_s409_87, c_s409_89, c_s410_1, c_s410_10, c_s410_100, c_s410_102, c_s410_105, c_s410_110, c_s410_111, c_s410_12, c_s410_130, c_s410_132, c_s410_134, c_s410_14, c_s410_140].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s410_141, c_s410_142, c_s410_143, c_s410_144, c_s410_145, c_s410_146, c_s410_15, c_s410_150, c_s410_152, c_s410_155, c_s410_16].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s410_160, c_s410_161, c_s410_163, c_s410_165, c_s410_17, c_s410_170, c_s410_172, c_s410_173, c_s410_175, c_s410_18, c_s410_19, c_s410_2, c_s410_20, c_s410_21, c_s410_22, c_s410_23, c_s410_24, c_s410_25, c_s410_26, c_s410_27, c_s410_28, c_s410_29, c_s410_3, c_s410_30, c_s410_31, c_s410_32, c_s410_33].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok4 : [c_s410_34, c_s410_35].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s418_113, c_s418_114, c_s418_116, c_s418_2, c_s418_20, c_s418_200, c_s418_202, c_s418_204, c_s418_205, c_s418_21, c_s418_22, c_s418_24, c_s418_25, c_s418_26].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s418_28, c_s418_3, c_s418_30, c_s418_301, c_s418_302, c_s418_304, c_s418_306, c_s418_307, c_s418_308, c_s418_309, c_s418_310, c_s418_311, c_s418_312, c_s418_400, c_s418_402, c_s418_405, c_s418_52, c_s418_54, c_s418_56, c_s418_58, c_s418_60, c_s418_62, c_s418_64, c_s418_66, c_s418_70, c_s418_72, c_s418_74, c_s418_76].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s418_78, c_s419_1, c_s419_2, c_s419_20, c_s419_21, c_s419_22, c_s419_23, c_s419_30, c_s419_31, c_s419_32, c_s419_40, c_s419_41, c_s419_42, c_s419_43, c_s419_44, c_s419_45, c_s419_46, c_s419_47, c_s419_48, c_s419_49, c_s419_50, c_s419_60, c_s419_62, c_s419_64].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s419_66, c_s419_70, c_s419_71, c_s419_80, c_s419_81, c_s419_82, c_s419_83, c_s419_90, c_s419_91, c_s419_92, c_s419_93, c_s419_94, c_s419_95, c_s420_1, c_s420_200, c_s420_201, c_s420_202, c_s420_203, c_s420_204, c_s420_205, c_s420_206, c_s420_3, c_s420_300, c_s420_301, c_s420_302, c_s420_303, c_s420_304, c_s420_400, c_s420_405, c_s420_410, c_s421_1, c_s421_100, c_s421_103, c_s421_104, c_s421_110, c_s421_112].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok4 : [c_s421_114, c_s421_120, c_s421_122, c_s421_124, c_s421_126, c_s421_128, c_s421_200, c_s421_201, c_s421_202, c_s421_203, c_s421_205, c_s421_210, c_s421_212, c_s421_214, c_s421_3, c_s421_300, c_s421_302, c_s421_304].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T42.N57

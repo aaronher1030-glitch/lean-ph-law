@@ -1,1559 +1,1791 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Cfr.T26.S11
-import UsLaw.Cfr.T29.S12
-import UsLaw.Cfr.T31.S17
-import UsLaw.Cfr.T31.S4
 import UsLaw.Cfr.T41.S5
-import UsLaw.Cfr.T41.S6
-import UsLaw.Cfr.T5.S4
-import UsLaw.Usc.T10.S6
-import UsLaw.Usc.T11.S0
+import UsLaw.Usc.T15.S2
 import UsLaw.Usc.T15.S4
-import UsLaw.Usc.T18.S0
-import UsLaw.Usc.T18.S1
-import UsLaw.Usc.T26.S0
-import UsLaw.Usc.T26.S5
-import UsLaw.Usc.T28.S1
-import UsLaw.Usc.T28.S2
+import UsLaw.Usc.T18.S4
+import UsLaw.Usc.T20.S3
 import UsLaw.Usc.T31.S0
-import UsLaw.Usc.T32.S0
-import UsLaw.Usc.T42.S5
+import UsLaw.Usc.T31.S1
+import UsLaw.Usc.T33.S0
+import UsLaw.Usc.T42.S28
 import UsLaw.Usc.T5.S0
 import UsLaw.Usc.T5.S1
+import UsLaw.Usc.T8.S0
 
 namespace UsLaw.Rules.Cfr.T41.N13
 open UsLaw
 
-noncomputable def c_s105_55_023 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-55.023»,
+noncomputable def c_s105_69_500 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-69.500»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-55.023», "", none⟩, rules := [{ kind := .power, who := "GSA", what := "refer uncertain compromise offer to DOJ", quote := "" },
-        { kind := .power, who := "DOJ", what := "act on referred offer or return with instructions", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s105_55_024 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-55.024»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-55.024», "", none⟩, rules := [{ kind := .power, who := "GSA", what := "consider tax consequences and require loss carryover waivers", refs := [⟨UsLaw.Cfr.T41.«s105-55.030», "", none⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s105_55_025 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-55.025»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-55.025», "", none⟩, rules := [{ kind := .power, who := "GSA", what := "implement compromise by mutual release", quote := "" },
-        { kind := .effect, who := "debtor", what := "deemed to waive claims against Government", exc := ["prohibited by law"], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s105_55_026 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-55.026»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-55.026», "a", some 0⟩, rules := [{ kind := .power, who := "GSA", what := "suspend or terminate collection on debts under $100,000", amt := "$100,000", refs := [⟨UsLaw.Usc.T31.«s3711», "", none⟩, ⟨UsLaw.Cfr.T41.«s105-55.027», "", none⟩, ⟨UsLaw.Cfr.T41.«s105-55.028», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-55.026», "b", some 1⟩, rules := [{ kind := .effect, who := "suspension and termination authority", what := "rests solely with DOJ over $100,000", amt := "$100,000", refs := [⟨UsLaw.Cfr.T41.«s105-55.027», "", none⟩, ⟨UsLaw.Cfr.T41.«s105-55.028», "", none⟩], quote := "" },
-        { kind := .duty, who := "GSA", what := "refer debt over $100,000 to DOJ", amt := "$100,000", quote := "" },
-        { kind := .power, who := "GSA", what := "terminate plainly erroneous debt without DOJ concurrence", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s105-69.500», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "may exempt covered action and must transmit exemption to Congress", quote := "Secretary of Defense may exempt" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-69.500», "b", some 1⟩, rules := [{ kind := .power, who := "Department of Defense", what := "may issue supplemental regulations", refs := [⟨UsLaw.Cfr.T41.«s105-69.500», "a", some 0⟩], quote := "Department of Defense may issue supplemental" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s105_55_027 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-55.027»,
+noncomputable def c_s105_69_600 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-69.600»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-55.027», "a", some 0⟩, rules := [{ kind := .power, who := "GSA", what := "suspend collection activity on a debt", refs := [⟨UsLaw.Cfr.T41.«s105-55.027», "a/1", some 1⟩, ⟨UsLaw.Cfr.T41.«s105-55.027», "a/2", some 2⟩, ⟨UsLaw.Cfr.T41.«s105-55.027», "a/3", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-55.027», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-55.027», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-55.027», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-55.027», "b", some 4⟩, rules := [{ kind := .power, who := "GSA", what := "suspend collection activity based on financial prospects", refs := [⟨UsLaw.Cfr.T41.«s105-55.027», "b/1", some 5⟩, ⟨UsLaw.Cfr.T41.«s105-55.027», "b/2", some 6⟩, ⟨UsLaw.Cfr.T41.«s105-55.027», "b/3", some 7⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-55.027», "b/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-55.027», "b/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-55.027», "b/3", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-55.027», "c/1", some 9⟩, rules := [{ kind := .duty, who := "GSA", what := "suspend collection if statute prohibits collection pending review", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-55.027», "c/2", some 10⟩, rules := [{ kind := .power, who := "GSA", what := "suspend collection case-by-case during waiver review", quote := "" },
-        { kind := .prohibition, who := "GSA", what := "suspend collection if review request is frivolous", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-55.027», "d", some 11⟩, rules := [{ kind := .effect, who := "collection activity", what := "be suspended upon bankruptcy petition filing", exc := ["automatic stay lifted or not in effect"], refs := [⟨UsLaw.Usc.T11.«s362», "", none⟩, ⟨UsLaw.Usc.T11.«s1201», "", none⟩, ⟨UsLaw.Usc.T11.«s1301», "", none⟩], quote := "" },
-        { kind := .duty, who := "GSA", what := "prevent payments to debtor until stay relief", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11] }
-
-noncomputable def c_s105_55_028 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-55.028»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-55.028», "a", some 0⟩, rules := [{ kind := .power, who := "GSA", what := "terminate collection activity on debt", refs := [⟨UsLaw.Cfr.T41.«s105-55.028», "a/1", some 1⟩, ⟨UsLaw.Cfr.T41.«s105-55.028», "a/2", some 2⟩, ⟨UsLaw.Cfr.T41.«s105-55.028», "a/3", some 3⟩, ⟨UsLaw.Cfr.T41.«s105-55.028», "a/4", some 4⟩, ⟨UsLaw.Cfr.T41.«s105-55.028», "a/5", some 5⟩, ⟨UsLaw.Cfr.T41.«s105-55.028», "a/6", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-55.028», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-55.028», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-55.028», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-55.028», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-55.028», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-55.028», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-55.028», "b", some 7⟩, rules := [{ kind := .duty, who := "GSA", what := "pursue collection means and determine debt uncollectible", quote := "" },
-        { kind := .effect, who := "termination of collection activity", what := "ceases active collection of the debt", quote := "" },
-        { kind := .power, who := "GSA", what := "retain record of account after termination", refs := [⟨UsLaw.Cfr.T41.«s105-55.028», "b/1", some 8⟩, ⟨UsLaw.Cfr.T41.«s105-55.028», "b/2", some 9⟩, ⟨UsLaw.Cfr.T41.«s105-55.028», "b/3", some 10⟩, ⟨UsLaw.Cfr.T41.«s105-55.028», "b/4", some 11⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-55.028», "b/1", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-55.028», "b/2", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-55.028», "b/3", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-55.028», "b/4", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-55.028», "c", some 12⟩, rules := [{ kind := .duty, who := "GSA", what := "terminate collection on debt discharged in bankruptcy", quote := "" },
-        { kind := .power, who := "GSA", what := "continue collection for reorganization plan payments", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s105_55_029 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-55.029»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-55.029», "", none⟩, rules := [{ kind := .power, who := "GSA", what := "refer debts for litigation despite termination grounds", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s105_55_030 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-55.030»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-55.030», "a", some 0⟩, rules := [{ kind := .duty, who := "GSA", what := "pursue collection steps prior to discharging debt", refs := [⟨UsLaw.Usc.T31.«s3711», "g", some 40⟩], quote := "" },
-        { kind := .effect, who := "debt discharge", what := "prohibits further collection action", quote := "" },
-        { kind := .duty, who := "GSA", what := "determine collection unwarranted before discharging debt", quote := "" },
-        { kind := .duty, who := "GSA", what := "terminate debt collection action before discharge", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-55.030», "b", some 1⟩, rules := [{ kind := .prohibition, who := "GSA", what := "discharge debt before 31 USC 3711(i) compliance", refs := [⟨UsLaw.Usc.T31.«s3711», "i", some 83⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-55.030», "c", some 2⟩, rules := [{ kind := .duty, who := "GSA", what := "report debt discharge exceeding $600 to IRS", amt := "$600", refs := [⟨UsLaw.Usc.T26.«s6050P», "", none⟩, ⟨UsLaw.Cfr.T26.«s1.6050P-1», "", none⟩], quote := "" },
-        { kind := .power, who := "GSA", what := "request Treasury to file discharge report to IRS", refs := [⟨UsLaw.Usc.T26.«s6050P», "", none⟩, ⟨UsLaw.Cfr.T26.«s1.6050P-1», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-55.030», "d", some 3⟩, rules := [{ kind := .duty, who := "GSA", what := "request General Counsel release of recorded liens", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s105_55_031 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-55.031»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-55.031», "a", some 0⟩, rules := [{ kind := .duty, who := "GSA", what := "promptly refer debts to DOJ for litigation", refs := [⟨UsLaw.Cfr.T41.«s105-55.009», "", none⟩, ⟨UsLaw.Cfr.T41.«s105-55.027», "", none⟩, ⟨UsLaw.Cfr.T41.«s105-55.028», "", none⟩], quote := "will promptly refer to the Department" },
-        { kind := .permission, who := "GSA", what := "refer debts from Agency activities or transferred", quote := "GSA may refer those debts arising" },
-        { kind := .duty, who := "GSA", what := "refer debt to Civil Division or litigating division", amt := "> $1,000,000", quote := "Debts for which the principal amount" },
-        { kind := .duty, who := "GSA", what := "refer debt to Nationwide Central Intake Facility", amt := "<= $1,000,000", quote := "Debts for which the principal amount is $1,000,000, or less" },
-        { kind := .duty, who := "GSA", what := "refer debts as early as possible", quote := "Debts will be referred as early" },
-        { kind := .duty, who := "GSA", what := "make every effort to refer within one year", when := "within one year of last delinquency", quote := "GSA will make every effort to refer delinquent" },
-        { kind := .duty, who := "GSA", what := "make every effort to refer within one year", when := "within one year from loan presentation", quote := "In the case of guaranteed or insured" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-55.031», "b", some 1⟩, rules := [{ kind := .effect, who := "DOJ", what := "have exclusive jurisdiction over referred debts", quote := "DOJ has exclusive jurisdiction over the debts" },
-        { kind := .duty, who := "GSA", what := "immediately terminate administrative collection activities", when := "at time of debt referral", quote := "will immediately terminate the use" },
-        { kind := .duty, who := "GSA", what := "advise DOJ of collection activities and result", quote := "GSA will advise DOJ of the collection" },
-        { kind := .duty, who := "GSA", what := "refrain from debtor contact and direct inquiries", exc := ["otherwise agreed between GSA and DOJ"], quote := "GSA will refrain from having any" },
-        { kind := .duty, who := "GSA", what := "immediately notify DOJ of credited payments", when := "after referral of debt", quote := "GSA will immediately notify DOJ of any" },
-        { kind := .duty, who := "DOJ", what := "notify GSA of payments received from debtor", quote := "DOJ will notify GSA of any payments" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s105_55_032 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-55.032»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-55.032», "a", some 0⟩, rules := [{ kind := .duty, who := "GSA", what := "complete CCLR accompanied by signed Certificate", exc := ["excepted by DOJ"], refs := [⟨UsLaw.Cfr.T41.«s105-55.019», "b", some 1⟩], quote := "" },
-        { kind := .duty, who := "GSA", what := "complete CCLR sections and furnish required information", quote := "GSA will complete all sections of the" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-55.032», "b", some 1⟩, rules := [{ kind := .duty, who := "GSA", what := "indicate clearly actions DOJ should take", quote := "GSA will indicate clearly on the CCLR" },
-        { kind := .power, who := "GSA", what := "indicate specific litigative activities on CCLR", quote := "The CCLR permits the Agency to indicate" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-55.032», "c", some 2⟩, rules := [{ kind := .duty, who := "GSA", what := "use CCLR to refer claims for approvals", quote := "GSA also will use the CCLR" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s105_55_033 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-55.033»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-55.033», "", none⟩, rules := [{ kind := .duty, who := "GSA", what := "preserve files and records needed by DOJ", quote := "" },
-        { kind := .duty, who := "GSA", what := "ordinarily include certified copies of claim documents", quote := "GSA ordinarily will include certified copies" },
-        { kind := .duty, who := "GSA", what := "provide originals of documents immediately upon request", quote := "GSA will provide originals of such documents" }] }],
-    worded := [none] }
-
-noncomputable def c_s105_55_034 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-55.034»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-55.034», "a", some 0⟩, rules := [{ kind := .prohibition, who := "GSA", what := "refer claims of less than $2,500", amt := "< $2,500", quote := "" },
-        { kind := .duty, who := "DOJ", what := "notify GSA if minimum amount changes", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-55.034», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-55.034», "b/1", some 2⟩, rules := [{ kind := .permission, who := "GSA", what := "refer smaller claims to ensure policy compliance", refs := [⟨UsLaw.Cfr.T41.«s105-55.034», "b", some 1⟩], quote := "Litigation to collect such smaller claims" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-55.034», "b/2", some 3⟩, rules := [{ kind := .permission, who := "GSA", what := "refer smaller claims solely to secure judgment lien", refs := [⟨UsLaw.Cfr.T41.«s105-55.034», "b", some 1⟩, ⟨UsLaw.Usc.T28.«s3201», "", none⟩], quote := "The claim is being referred solely" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-55.034», "b/3", some 4⟩, rules := [{ kind := .permission, who := "GSA", what := "refer smaller claims when debtor can pay", refs := [⟨UsLaw.Cfr.T41.«s105-55.034», "b", some 1⟩], quote := "The debtor has the clear ability" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-55.034», "c", some 5⟩, rules := [{ kind := .duty, who := "GSA", what := "consult Financial Litigation Staff prior to referral", when := "prior to referring claims < minimum", quote := "GSA will consult with the Financial" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s105_56_001 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-56.001»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.001», "a", some 0⟩, rules := [{ kind := .effect, who := "this subpart", what := "covers internal GSA collections under 5 USC 5514", refs := [⟨UsLaw.Usc.T5.«s5514», "", none⟩], quote := "This subpart covers internal GSA collections" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.001», "b", some 1⟩, rules := [{ kind := .duty, who := "GSA", what := "collect amounts under DCIA and FCCS standards", refs := [⟨UsLaw.Usc.T31.«s3701», "", none⟩], quote := "The collection of any amount under this" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s105_56_002 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-56.002»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.002», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.002», "a", some 0⟩, rules := [{ kind := .exemption, who := "this subpart", what := "does not apply to specified tax/tariff debts", refs := [⟨UsLaw.Usc.T26.«s1», "", none⟩, ⟨UsLaw.Usc.T42.«s301», "", none⟩], quote := "Debts or claims arising under the" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.002», "b", some 1⟩, rules := [{ kind := .exemption, who := "this subpart", what := "does not apply where salary offset explicitly addressed", refs := [⟨UsLaw.Cfr.T41.«s105-56.003», "h", some 7⟩], quote := "Any case where collection of a debt" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.002», "c", some 2⟩, rules := [{ kind := .exemption, who := "this subpart", what := "does not apply to benefit coverage adjustments", cond := ["accumulated over four pay periods or less"], refs := [⟨UsLaw.Cfr.T41.«s105-56.004», "", none⟩], quote := "An employee election of coverage or of" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.002», "d", some 3⟩, rules := [{ kind := .exemption, who := "this subpart", what := "does not apply to routine pay adjustments", cond := ["overpayment within preceding four pay periods", "written notice provided"], quote := "Routine adjustment in pay or allowances that" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.002», "e", some 4⟩, rules := [{ kind := .exemption, who := "this subpart", what := "does not apply to debt collections <= $50", cond := ["written notice and contact provided"], amt := "<= $50", quote := "Any adjustment to collect a debt amounting" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.002», "f", some 5⟩, rules := [{ kind := .exemption, who := "this subpart", what := "does not apply to unpaid HBI premium debts", quote := "Debts or claims arising from the accrual" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s105_56_003 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-56.003»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.003», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.003», "a", some 0⟩, rules := [{ kind := .definition, who := "Administrative offset", what := "withholding funds payable to satisfy a claim", refs := [⟨UsLaw.Usc.T31.«s3701», "a/1", some 1⟩], quote := "Administrative offset, as defined in 31" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.003», "b", some 1⟩, rules := [{ kind := .definition, who := "Agency", what := "department, agency, court, or instrumentality", quote := "Agency means a department, agency or" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.003», "c", some 2⟩, rules := [{ kind := .definition, who := "Business day", what := "Monday through Friday excluding Federal legal holidays", quote := "Business day means Monday through Friday" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.003», "d", some 3⟩, rules := [{ kind := .definition, who := "Creditor agency", what := "agency owed a debt including debt collection center", quote := "Creditor agency means any agency that" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.003», "e", some 4⟩, rules := [{ kind := .definition, who := "Cross-serviced agency", what := "reimbursable financial support arrangement between GSA and agency", quote := "Cross-serviced agency means an arrangement" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.003», "f", some 5⟩, rules := [{ kind := .definition, who := "Disposable pay", what := "employee Federal pay remaining after required deductions", quote := "Disposable pay means the amount that" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.003», "g", some 6⟩, rules := [{ kind := .definition, who := "Employee", what := "individual employed by GSA or cross-serviced agency", quote := "Employee means any individual employed by" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.003», "h", some 7⟩, rules := [{ kind := .definition, who := "FCCS", what := "Federal Claims Collection Standards at 31 CFR 900-904", quote := "FCCS means the Federal Claims Collection" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.003», "i", some 8⟩, rules := [{ kind := .definition, who := "Financial hardship", what := "inability to meet basic survival living expenses", quote := "Financial hardship means an inability to" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.003», "j", some 9⟩, rules := [{ kind := .definition, who := "Administrator", what := "Administrator of General Services or delegate", quote := "the term “Administrator” refers to the" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.003», "k", some 10⟩, rules := [{ kind := .definition, who := "claim and debt", what := "amount determined due United States from employee", refs := [⟨UsLaw.Usc.T31.«s3716», "", none⟩], quote := "the terms “claim” and “debt” are synonymous" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.003», "l", some 11⟩, rules := [{ kind := .definition, who := "GSA and Agency", what := "General Services Administration", quote := "the terms “GSA” and “Agency” are synonymous" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.003», "m", some 12⟩, rules := [{ kind := .definition, who := "Hearing official", what := "Board Judge of the Civilian Board of Contract Appeals", quote := "Hearing official means a Board Judge" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.003», "n", some 13⟩, rules := [{ kind := .definition, who := "Pay", what := "basic, special, incentive, retired, retainer, or authorized pay", quote := "Pay means basic pay, special pay" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.003», "o", some 14⟩, rules := [{ kind := .definition, who := "Pre-offset hearing", what := "review of documentary evidence concerning debt or repayment", quote := "Pre-offset hearing means a review of" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.003», "p", some 15⟩, rules := [{ kind := .definition, who := "Program official", what := "supervisor or management official of employee's office", quote := "Program official means a supervisor or" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.003», "q", some 16⟩, rules := [{ kind := .definition, who := "Reconsideration", what := "request by employee for secondary debt review", quote := "Reconsideration means a request by the" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.003», "r", some 17⟩, rules := [{ kind := .definition, who := "Salary offset", what := "administrative offset under 5 USC 5514", refs := [⟨UsLaw.Usc.T5.«s5514», "", none⟩], quote := "Salary offset means an administrative offset" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.003», "s", some 18⟩, rules := [{ kind := .definition, who := "Waiver", what := "cancellation, remission, forgiveness, or non-recovery of debt", quote := "Waiver means the cancellation, remission, forgiveness" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s105_56_004 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-56.004»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.004», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.004», "a", some 0⟩, rules := [{ kind := .duty, who := "program official", what := "give written notice of debt nature and amount", when := "at least 30 days before deduction", refs := [⟨UsLaw.Cfr.T41.«s105-56.004», "", none⟩], quote := "The nature, origin and amount of" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.004», "b", some 1⟩, rules := [{ kind := .duty, who := "program official", what := "give written notice of GSA collection intention", when := "at least 30 days before deduction", refs := [⟨UsLaw.Cfr.T41.«s105-56.004», "", none⟩], quote := "The intention of GSA to initiate" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.004», "c", some 2⟩, rules := [{ kind := .duty, who := "program official", what := "give written notice of deduction terms", when := "at least 30 days before deduction", amt := "<= 15% disposable pay", refs := [⟨UsLaw.Cfr.T41.«s105-56.004», "", none⟩], quote := "The amount (stated as a fixed" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.004», "d", some 3⟩, rules := [{ kind := .duty, who := "program official", what := "give written notice of interest policy and assessments", when := "at least 30 days before deduction", refs := [⟨UsLaw.Cfr.T41.«s105-56.004», "", none⟩, ⟨UsLaw.Cfr.T41.«s105-55.017», "", none⟩, ⟨UsLaw.Usc.T31.«s3717», "h", some 17⟩, ⟨UsLaw.Cfr.T31.«s901.9», "g", some 9⟩, ⟨UsLaw.Cfr.T31.«s901.9», "h", some 10⟩], quote := "GSA's policy concerning how interest" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.004», "e", some 4⟩, rules := [{ kind := .right, who := "employee", what := "inspect, copy, or receive records relating to debt", refs := [⟨UsLaw.Cfr.T41.«s105-56.004», "", none⟩], quote := "The employee's right to inspect and" },
-        { kind := .duty, who := "debtor", what := "give minimum three business days advance inspection notice", when := "minimum 3 business days before", refs := [⟨UsLaw.Cfr.T41.«s105-56.004», "", none⟩], quote := "The debtor must give a minimum" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.004», "f", some 5⟩, rules := [{ kind := .duty, who := "program official", what := "provide demand for repayment opportunity in notice", when := "at least 30 days before deduction", refs := [⟨UsLaw.Cfr.T41.«s105-56.004», "", none⟩], quote := "A demand for repayment providing for" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.004», "g", some 6⟩, rules := [{ kind := .duty, who := "program official", what := "give notice of right to request waiver", when := "at least 30 days before deduction", refs := [⟨UsLaw.Cfr.T41.«s105-56.004», "", none⟩, ⟨UsLaw.Cfr.T41.«s105-56.005», "b", some 1⟩], quote := "The employee's right to request a" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.004», "h", some 7⟩, rules := [{ kind := .duty, who := "program official", what := "give notice of right to request reconsideration", when := "at least 30 days before deduction", refs := [⟨UsLaw.Cfr.T41.«s105-56.004», "", none⟩], quote := "The employee's right to request reconsideration" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.004», "i", some 8⟩, rules := [{ kind := .right, who := "employee", what := "pre-offset hearing conducted by hearing official", cond := ["request filed per 105-56.006"], refs := [⟨UsLaw.Cfr.T41.«s105-56.004», "", none⟩, ⟨UsLaw.Cfr.T41.«s105-56.006», "", none⟩], quote := "The employee's right to a pre-offset" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.004», "j", some 9⟩, rules := [{ kind := .duty, who := "program official", what := "give notice of hearing method and stay effect", when := "at least 30 days before deduction", refs := [⟨UsLaw.Cfr.T41.«s105-56.004», "", none⟩], quote := "The method and time period for" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.004», "k", some 10⟩, rules := [{ kind := .duty, who := "hearing official", what := "issue final decision within 60 days", exc := ["employee requests and official grants delay"], when := "no later than 60 days", refs := [⟨UsLaw.Cfr.T41.«s105-56.004», "", none⟩], quote := "The issuance of a final decision" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.004», "l", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.004», "l/1", some 12⟩, rules := [{ kind := .penalty, who := "employee", what := "disciplinary procedures for false statements", refs := [⟨UsLaw.Cfr.T41.«s105-56.004», "", none⟩, ⟨UsLaw.Cfr.T41.«s105-56.004», "l", some 11⟩], quote := "Disciplinary procedures appropriate under 5 U.S.C." }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.004», "l/2", some 13⟩, rules := [{ kind := .penalty, who := "employee", what := "penalties under False Claims Act for false statements", refs := [⟨UsLaw.Cfr.T41.«s105-56.004», "", none⟩, ⟨UsLaw.Cfr.T41.«s105-56.004», "l", some 11⟩, ⟨UsLaw.Usc.T31.«s3729», "", none⟩], quote := "Penalties under the False Claims Act" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.004», "l/3", some 14⟩, rules := [{ kind := .penalty, who := "employee", what := "criminal penalties for false statements", refs := [⟨UsLaw.Cfr.T41.«s105-56.004», "", none⟩, ⟨UsLaw.Cfr.T41.«s105-56.004», "l", some 11⟩, ⟨UsLaw.Usc.T18.«s286», "", none⟩, ⟨UsLaw.Usc.T18.«s287», "", none⟩, ⟨UsLaw.Usc.T18.«s1001», "", none⟩, ⟨UsLaw.Usc.T18.«s1002», "", none⟩], quote := "Criminal penalties under 18 U.S.C." }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.004», "m", some 15⟩, rules := [{ kind := .duty, who := "program official", what := "give notice of other rights and remedies", when := "at least 30 days before deduction", refs := [⟨UsLaw.Cfr.T41.«s105-56.004», "", none⟩], quote := "Any other rights and remedies available" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.004», "n", some 16⟩, rules := [{ kind := .right, who := "employee", what := "prompt refund if amounts later waived or unowed", refs := [⟨UsLaw.Cfr.T41.«s105-56.004», "", none⟩, ⟨UsLaw.Cfr.T41.«s105-56.012», "", none⟩], quote := "The employee's right to a prompt" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.004», "o", some 17⟩, rules := [{ kind := .duty, who := "program official", what := "give notice of specific correspondence address", when := "at least 30 days before deduction", refs := [⟨UsLaw.Cfr.T41.«s105-56.004», "", none⟩], quote := "The specific address to which all" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s105_56_005 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-56.005»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.005», "a", some 0⟩, rules := [{ kind := .permission, who := "employee", what := "request written repayment agreement in lieu of offset", when := "within 7 days of notice receipt", refs := [⟨UsLaw.Cfr.T41.«s105-56.004», "", none⟩], quote := "An employee may submit a request" },
-        { kind := .duty, who := "employee", what := "execute written agreement signed by official and send copy", quote := "The agreement must be in writing" },
-        { kind := .power, who := "Agency", what := "accept voluntary repayment agreement in its discretion", quote := "Acceptance of such an agreement is discretionary" },
-        { kind := .permission, who := "employee", what := "seek waiver after entering voluntary repayment agreement", refs := [⟨UsLaw.Cfr.T41.«s105-56.005», "b", some 1⟩], quote := "An employee who enters into such" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.005», "b", some 1⟩, rules := [{ kind := .permission, who := "employee", what := "submit signed waiver request to NPC", refs := [⟨UsLaw.Usc.T5.«s5584», "", none⟩, ⟨UsLaw.Usc.T10.«s2774», "", none⟩, ⟨UsLaw.Usc.T32.«s716», "", none⟩], quote := "An employee may submit a signed" },
-        { kind := .power, who := "GSA", what := "suspend debt collection pending waiver decision", quote := "further collection on the debt may" },
-        { kind := .power, who := "GSA", what := "hold interest, penalties, and charges in abeyance", when := "during period of suspension", quote := "interest, penalties and administrative charges may" },
-        { kind := .prohibition, who := "GSA", what := "duplicate notices or procedures already provided debtor", quote := "GSA will not duplicate, for purposes" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.005», "c/1", some 3⟩, rules := [{ kind := .permission, who := "employee", what := "request reconsideration of debt existence or amount", when := "within 7 days of notice receipt", refs := [⟨UsLaw.Cfr.T41.«s105-56.004», "", none⟩], quote := "An employee may seek a reconsideration" },
-        { kind := .duty, who := "employee", what := "submit detailed statement with documentation", when := "within 20 days of notice receipt", quote := "Within 20 days of receipt of" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.005», "c/2", some 4⟩, rules := [{ kind := .permission, who := "employee", what := "request reconsideration of proposed offset schedule", when := "within 7 days of notice receipt", refs := [⟨UsLaw.Cfr.T41.«s105-56.004», "", none⟩], quote := "An employee may request a reconsideration" },
-        { kind := .duty, who := "employee", what := "submit alternative schedule with hardship documentation", when := "within 20 days of notice receipt", quote := "Within 20 days of receipt of" },
-        { kind := .power, who := "GSA", what := "accept alternative repayment schedule in its discretion", quote := "Acceptance of the request is at" },
-        { kind := .duty, who := "GSA", what := "notify employee in writing of deduction rate decision", quote := "GSA will notify the employee in" }] }],
-    worded := [some 0, some 1, some 3, some 4] }
-
-noncomputable def c_s105_56_006 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-56.006»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.006», "a", some 0⟩, rules := [{ kind := .permission, who := "employee", what := "request pre-offset hearing by written petition", when := "within 15 days of notice receipt", quote := "The employee may request a pre-offset" },
-        { kind := .duty, who := "employee", what := "state grounds and reasons for oral hearing in petition", quote := "The petition must state why the" },
-        { kind := .effect, who := "timely petition", what := "suspend commencement of collection proceedings", quote := "The timely filing of a petition" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.006», "b", some 1⟩, rules := [{ kind := .duty, who := "employee", what := "sign and date petition or statement", quote := "The employee's petition or statement must" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.006», "c", some 2⟩, rules := [{ kind := .power, who := "GSA", what := "accept late petition upon showing of excuse", quote := "Petitions for hearing made after the" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.006», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.006», "d/1", some 4⟩, rules := [{ kind := .duty, who := "program official", what := "promptly notify CBCA and arrange hearing official", refs := [⟨UsLaw.Cfr.T41.«s105-56.006», "d", some 3⟩, ⟨UsLaw.Cfr.T41.«s105-56.003», "m", some 12⟩], quote := "Promptly notify the CBCA and arrange" },
-        { kind := .duty, who := "hearing official", what := "notify employee whether hearing is oral or paper", refs := [⟨UsLaw.Cfr.T41.«s105-56.006», "d", some 3⟩, ⟨UsLaw.Cfr.T31.«s901.3», "e", some 44⟩], quote := "The hearing official will notify the" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.006», "d/2", some 5⟩, rules := [{ kind := .duty, who := "program official", what := "provide hearing official copies of debt records", refs := [⟨UsLaw.Cfr.T41.«s105-56.006», "d", some 3⟩], quote := "Provide the hearing official with a" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.006», "e", some 6⟩, rules := [{ kind := .duty, who := "hearing official", what := "notify official and employee of oral hearing details", quote := "the hearing official will notify the" },
-        { kind := .right, who := "debtor", what := "choose oral hearing location or telephone", quote := "The debtor may choose to have" },
-        { kind := .duty, who := "debtor", what := "bear personal expenses incurred to arrive at hearing", refs := [⟨UsLaw.Cfr.T41.«s105-56.007», "c", some 4⟩], quote := "The debtor and any witnesses are" },
-        { kind := .duty, who := "GSA", what := "bear all telephonic charges incurred during hearing", quote := "All telephonic charges incurred during a" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.006», "f", some 7⟩, rules := [{ kind := .duty, who := "employee", what := "notify officials of written-only hearing election", when := "at least 3 days before oral hearing", quote := "notification must be given to the" },
-        { kind := .power, who := "hearing official", what := "waive 3-day notification requirement for good cause", quote := "The hearing official may waive the" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.006», "g", some 8⟩, rules := [{ kind := .duty, who := "hearing official", what := "determine claim based on written position only", cond := ["party absent without good cause"], quote := "the hearing official will make a" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s105_56_007 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-56.007»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.007», "a", some 0⟩, rules := [{ kind := .duty, who := "parties", what := "explain case orally referencing submitted documentation", quote := "will explain their case in the" },
-        { kind := .right, who := "employee", what := "testify on own behalf subject to cross-examination", quote := "The employee may testify on his" },
-        { kind := .power, who := "hearing official", what := "call witnesses determining testimony relevant and nonredundant", quote := "Other witnesses may be called to" },
-        { kind := .duty, who := "witness", what := "testify under oath administered by hearing official", quote := "All witnesses will testify under oath" },
-        { kind := .duty, who := "hearing official", what := "keep written transcript and arrange its taking", quote := "A written transcript of the hearing" },
-        { kind := .duty, who := "GSA", what := "pay all charges associated with taking transcript", quote := "all charges associated with the taking" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.007», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.007», "b/1", some 2⟩, rules := [{ kind := .duty, who := "hearing official", what := "conduct a fair and impartial hearing", refs := [⟨UsLaw.Cfr.T41.«s105-56.007», "b", some 1⟩], quote := "Conduct a fair and impartial hearing" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.007», "b/2", some 3⟩, rules := [{ kind := .duty, who := "hearing official", what := "preside over hearing, maintain decorum, avoid delay", refs := [⟨UsLaw.Cfr.T41.«s105-56.007», "b", some 1⟩], quote := "Preside over the course of the" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.007», "c", some 4⟩, rules := [{ kind := .right, who := "employee", what := "represent self or be represented by chosen person", quote := "The employee may represent himself or" },
-        { kind := .prohibition, who := "GSA", what := "compensate employee for representation expenses", quote := "GSA will not compensate the employee" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.007», "d", some 5⟩, rules := [{ kind := .effect, who := "oral hearings", what := "are open to the public", quote := "Oral hearings are open to the" },
-        { kind := .power, who := "hearing official", what := "close hearing in best interests of employee/Agency", quote := "the hearing official may close all" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.007», "e", some 6⟩, rules := [{ kind := .permission, who := "employee", what := "request oral hearing be conducted by telephone", quote := "Oral hearings may be conducted by" },
-        { kind := .duty, who := "GSA", what := "bear telephonic charges incurred during hearing", quote := "All telephonic charges incurred during a" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.007», "f", some 7⟩, rules := [{ kind := .power, who := "hearing official", what := "request written submissions and documentation from parties", quote := "The hearing official may request written" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s105-69.600», "a", some 0⟩, rules := [{ kind := .duty, who := "agency head", what := "submit semi-annual compiled disclosure report", when := "May 31 and November 30", quote := "head of each agency shall collect" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-69.600», "b", some 1⟩, rules := [{ kind := .right, who := "public", what := "inspect report 30 days after receipt", when := "30 days after receipt", refs := [⟨UsLaw.Cfr.T41.«s105-69.600», "a", some 0⟩], quote := "report, including the compilation, shall be available" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-69.600», "c", some 2⟩, rules := [{ kind := .duty, who := "agency head", what := "report intelligence matters only to designated committees", quote := "Information that involves intelligence matters shall" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-69.600», "d", some 3⟩, rules := [{ kind := .duty, who := "agency head", what := "report classified information only to designated congressional committees", quote := "Information that is classified under Executive Order" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-69.600», "e", some 4⟩, rules := [{ kind := .duty, who := "agency head", what := "submit first semi-annual compilation", when := "May 31, 1990", quote := "first semi-annual compilation shall be submitted" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-69.600», "f", some 5⟩, rules := [{ kind := .duty, who := "major agency", what := "provide machine-readable compilations", when := "by May 31, 1991", quote := "Major agencies, designated by the Office" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-69.600», "g", some 6⟩, rules := [{ kind := .permission, who := "non-major agency", what := "requested to provide machine-readable compilations", quote := "Non-major agencies are requested to provide" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-69.600», "h", some 7⟩, rules := [{ kind := .duty, who := "agency", what := "keep originals of disclosure reports in official files", quote := "Agencies shall keep the originals of all" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
 
-noncomputable def c_s105_56_008 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-56.008»,
+noncomputable def c_s105_69_605 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-69.605»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.008», "", none⟩, rules := [{ kind := .duty, who := "hearing official", what := "issue decision based upon record and responses", cond := ["hearing held only upon written submissions"], refs := [⟨UsLaw.Cfr.T41.«s105-56.006», "", none⟩], quote := "hearing official will issue a decision" },
-        { kind := .duty, who := "hearing official", what := "determine claim without referencing requested submissions", cond := ["party fails to provide requested submissions", "party lacks good cause"], quote := "will make a determination on the claim" }] }],
-    worded := [none] }
-
-noncomputable def c_s105_56_009 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-56.009»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.009», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.009», "a/1", some 1⟩, rules := [{ kind := .duty, who := "hearing official", what := "issue written decision setting forth debt facts", when := "within 60 days of petition filing", quote := "issue a written decision setting forth" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.009», "a/2", some 2⟩, rules := [{ kind := .duty, who := "hearing official", what := "issue written decision setting forth analysis conclusions", when := "within 60 days of petition filing", quote := "analysis, findings and conclusions as to" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.009», "a/3", some 3⟩, rules := [{ kind := .duty, who := "hearing official", what := "issue written decision setting forth debt amount validity", when := "within 60 days of petition filing", quote := "amount and validity of the debt" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.009», "a/4", some 4⟩, rules := [{ kind := .duty, who := "hearing official", what := "issue written decision setting forth repayment schedule", cond := ["applicable"], when := "within 60 days of petition filing", quote := "repayment schedule, if applicable" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.009», "b", some 5⟩, rules := [{ kind := .effect, who := "hearing official decision", what := "constitutes final Agency action for judicial review", refs := [⟨UsLaw.Usc.T5.«s701», "", none⟩], quote := "will be the final Agency action" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s105_56_010 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-56.010»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.010», "a", some 0⟩, rules := [{ kind := .permission, who := "GSA", what := "begin deductions upon issuance of specified decisions", exc := ["sooner than thirty days from notice"], refs := [⟨UsLaw.Cfr.T41.«s105-56.005», "b", some 1⟩], quote := "Deductions may begin upon the issuance" },
-        { kind := .prohibition, who := "GSA", what := "begin deductions sooner than 30 days from notice", quote := "no event will deductions begin sooner" },
-        { kind := .duty, who := "GSA", what := "begin deductions after hearing and final written decision", cond := ["employee filed timely petition for hearing"], refs := [⟨UsLaw.Cfr.T41.«s105-56.006», "", none⟩], quote := "deductions will begin after the hearing" },
-        { kind := .duty, who := "appropriate program official", what := "coordinate with National Payroll Center to begin offset", quote := "coordinate with the National Payroll Center" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.010», "b", some 1⟩, rules := [{ kind := .duty, who := "GSA", what := "offset remaining indebtedness from subsequent payments", cond := ["employee retires resigns or is terminated"], quote := "remaining indebtedness will be offset from" },
-        { kind := .duty, who := "GSA", what := "collect debt pursuant to administrative offset procedures", cond := ["debt cannot be satisfied from subsequent payments"], refs := [⟨UsLaw.Cfr.T41.«s105-55.011», "", none⟩], quote := "will be collected according to the procedures" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.010», "c", some 2⟩, rules := [{ kind := .permission, who := "GSA", what := "collect debt in lump sum or installments", quote := "debt may be collected in one lump" },
-        { kind := .duty, who := "GSA", what := "collect debt by lump sum", exc := ["employee demonstrates financial inability to pay"], quote := "Collection will be by lump sum" },
-        { kind := .duty, who := "GSA", what := "collect debt by installment deductions", cond := ["employee demonstrates financial inability to pay"], quote := "collection will be by installment deductions" },
-        { kind := .prohibition, who := "GSA", what := "exceed 15 percent of disposable pay", amt := "max 15% disposable pay", quote := "deductions from pay may not exceed" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.010», "d", some 3⟩, rules := [{ kind := .duty, who := "GSA", what := "collect debt by deductions at established pay intervals", cond := ["debt cannot be collected in lump sum"], exc := ["alternative repayment schedule agreed in writing"], quote := "collected by deductions at officially established" },
-        { kind := .duty, who := "debtor and appropriate program official", what := "sign written alternative arrangement", cond := ["alternative repayment schedule agreed"], quote := "alternative arrangement must be in writing" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.010», "d/1", some 4⟩, rules := [{ kind := .duty, who := "GSA", what := "make installment deductions over shortest period possible", quote := "Installment deductions will be made over" },
-        { kind := .duty, who := "GSA", what := "relate installment size and frequency to debt ability", quote := "size and frequency of installment deductions" },
-        { kind := .prohibition, who := "GSA", what := "deduct more than 15 percent of disposable pay", exc := ["employee agreed in writing to greater deduction"], amt := "max 15% disposable pay", quote := "amount deducted for any period will not" },
-        { kind := .duty, who := "GSA", what := "make installments sufficient to liquidate debt within 3 years", exc := ["circumstances warrant longer period"], quote := "sufficient in size and frequency to liquidate" },
-        { kind := .prohibition, who := "GSA", what := "accept installment payments under $100 per pay period", exc := ["most unusual circumstances"], amt := "min $100 per pay period", quote := "less than $100 per pay period" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.010», "d/2", some 5⟩, rules := [{ kind := .prohibition, who := "GSA", what := "make salary deductions from unauthorized pay sources", quote := "salary deductions only from basic pay" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.010», "e", some 6⟩, rules := [{ kind := .effect, who := "salary offset collections", what := "do not preclude GSA pursuing other collection remedies", quote := "does not preclude GSA from pursuing" },
-        { kind := .duty, who := "GSA", what := "pursue other debt collection remedies when appropriate", quote := "GSA will pursue, when appropriate" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.010», "f", some 7⟩, rules := [{ kind := .duty, who := "GSA", what := "assess interest penalties and administrative costs", refs := [⟨UsLaw.Cfr.T41.«s105-55.016», "", none⟩], quote := "assessed according to the provisions of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s105_56_011 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-56.011»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.011», "", none⟩, rules := [{ kind := .effect, who := "employee involuntary debt payment", what := "does not waive rights under law or contract", exc := ["statutory or contractual provisions to contrary"], refs := [⟨UsLaw.Usc.T5.«s5514», "", none⟩], quote := "not be construed as a waiver" }] }],
-    worded := [none] }
-
-noncomputable def c_s105_56_012 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-56.012»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.012», "a", some 0⟩, rules := [{ kind := .duty, who := "GSA", what := "promptly refund amounts offset to employee", cond := ["debt waived or refund ordered"], exc := ["expressly prohibited by statute or regulation"], quote := "GSA will promptly refund to the" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.012», "b", some 1⟩, rules := [{ kind := .prohibition, who := "GSA", what := "include interest on refunds under this subpart", exc := ["required by Federal law or contract"], quote := "refunds under this subpart will not" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s105_56_013 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-56.013»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.013», "", none⟩, rules := [{ kind := .procedure, who := "GSA", what := "participate in Centralized Salary Offset program", quote := "GSA participates in the Centralized Salary" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.013», "a", some 0⟩, rules := [{ kind := .duty, who := "GSA", what := "provide paying agency written certification regarding debtor", cond := ["GSA owed debt by other agency employee"], quote := "provide the paying agency with a" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.013», "b/1", some 2⟩, rules := [{ kind := .power, who := "GSA", what := "use salary offset against indebted employees upon request", refs := [⟨UsLaw.Usc.T5.«s5514», "", none⟩], quote := "GSA may use salary offset against" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.013», "b/2", some 3⟩, rules := [{ kind := .duty, who := "creditor agency", what := "advise GSA of installments count amount beginning date", quote := "creditor agency must advise GSA of" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.013», "b/3", some 4⟩, rules := [{ kind := .duty, who := "GSA", what := "request creditor agency supply required information before offset", cond := ["request is improperly completed"], quote := "creditor agency will be requested to" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.013», "b/4", some 5⟩, rules := [{ kind := .duty, who := "GSA", what := "begin deductions on next established pay period", cond := ["claim procedures properly completed"], exc := ["creditor agency requests different period"], refs := [⟨UsLaw.Cfr.T41.«s105-56.013», "b/1", some 2⟩], quote := "deductions will begin on the next" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.013», "b/5", some 6⟩, rules := [{ kind := .prohibition, who := "GSA", what := "review merits of creditor agency determinations", quote := "GSA will not review the merits" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.013», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.013», "b/6/i", some 8⟩, rules := [{ kind := .duty, who := "GSA", what := "liquidate creditor agency debt from subsequent payments", cond := ["employee begins separation action"], refs := [⟨UsLaw.Cfr.T41.«s105-55.011», "", none⟩], quote := "balance owed the creditor agency will" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.013», "b/6/ii", some 9⟩, rules := [{ kind := .duty, who := "GSA", what := "certify total amount collected to creditor and employee", cond := ["total debt cannot be recovered"], quote := "certify the total amount collected to" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.013», "b/6/iii", some 10⟩, rules := [{ kind := .duty, who := "GSA", what := "provide retirement fund payment info to creditor agency", cond := ["GSA aware employee entitled to retirement payments"], quote := "such information will be provided to" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.013», "b/7", some 11⟩, rules := [{ kind := .duty, who := "GSA", what := "certify collected amount to creditor agency and employee", cond := ["employee transfers to another Federal agency"], quote := "GSA will certify the total amount" },
-        { kind := .duty, who := "creditor agency", what := "ensure collection action resumed by new employing agency", cond := ["employee transfers to another Federal agency"], quote := "responsibility of the creditor agency to" }] }],
-    worded := [none, some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s105_56_014 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-56.014»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.014», "a", some 0⟩, rules := [{ kind := .purpose, who := "subpart", what := "establish procedures for centralized salary offset", refs := [⟨UsLaw.Cfr.T5.«s550.1101», "", none⟩, ⟨UsLaw.Cfr.T5.«s550.1108», "", none⟩], quote := "This subpart establishes procedures for the" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.014», "b", some 1⟩, rules := [{ kind := .purpose, who := "subpart", what := "implement centralized salary offset computer matching requirement", refs := [⟨UsLaw.Usc.T5.«s5514», "a/1", some 1⟩], quote := "This subpart implements the requirement under" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.014», "c", some 2⟩, rules := [{ kind := .duty, who := "GSA", what := "include specified debt and employee records in match", refs := [⟨UsLaw.Usc.T31.«s3716», "c/6", some 30⟩, ⟨UsLaw.Usc.T5.«s5514», "a/1", some 1⟩], quote := "specifies the delinquent debt records and" },
-        { kind := .exemption, who := "GSA", what := "need not submit duplicate information for computer matching", refs := [⟨UsLaw.Usc.T31.«s3716», "c/6", some 30⟩, ⟨UsLaw.Usc.T5.«s5514», "a/1", some 1⟩], quote := "not required to submit duplicate information" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.014», "d", some 3⟩, rules := [{ kind := .establishment, who := "interagency consortium", what := "implement centralized salary offset computer matching Governmentwide", refs := [⟨UsLaw.Usc.T5.«s5514», "a/1", some 1⟩], quote := "interagency consortium was established to" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.014», "e", some 4⟩, rules := [{ kind := .effect, who := "salary offset collections", what := "do not preclude GSA pursuing other collection remedies", quote := "does not preclude GSA from pursuing" },
-        { kind := .duty, who := "GSA", what := "pursue other debt collection remedies when appropriate", quote := "GSA will pursue, when appropriate" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s105_56_015 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-56.015»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.015», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.015», "a", some 0⟩, rules := [{ kind := .definition, who := "Administrative offset", what := "withholding funds payable to or held for person", quote := "Administrative offset means withholding funds payable" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.015», "b", some 1⟩, rules := [{ kind := .definition, who := "Agency", what := "department agency sub-agency court or federal instrumentality", quote := "Agency means a department, agency or" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.015», "c", some 2⟩, rules := [{ kind := .definition, who := "Centralized salary offset computer matching", what := "computerized comparison of employee records with debt records", quote := "Centralized salary offset computer matching means" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.015», "d", some 3⟩, rules := [{ kind := .definition, who := "Consortium", what := "interagency group implementing centralized salary offset matching", quote := "Consortium means an interagency group established" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.015», "e", some 4⟩, rules := [{ kind := .definition, who := "Creditor agency", what := "any agency owed a debt including collection center", quote := "Creditor agency means any agency that" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.015», "f", some 5⟩, rules := [{ kind := .definition, who := "Debt", what := "money funds or property owed to United States", refs := [⟨UsLaw.Usc.T26.«s1», "", none⟩], quote := "Debt means any amount of money" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.015», "g", some 6⟩, rules := [{ kind := .definition, who := "Delinquent debt record", what := "information about past-due legally enforceable debt submitted", refs := [⟨UsLaw.Usc.T31.«s3716», "c/6", some 30⟩], quote := "Delinquent debt record means information about" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.015», "h", some 7⟩, rules := [{ kind := .definition, who := "Disbursing official", what := "officer or employee designated to disburse salary", quote := "Disbursing official means an officer or" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.015», "i", some 8⟩, rules := [{ kind := .definition, who := "Disposable pay", what := "amount remaining after legally required deductions", quote := "Disposable pay means the amount that" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.015», "j", some 9⟩, rules := [{ kind := .definition, who := "Federal employee", what := "current employee of agency including military personnel", quote := "Federal employee means a current employee" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.015», "k", some 10⟩, rules := [{ kind := .definition, who := "Federal employee records", what := "records of Federal salary payments certified to official", quote := "Federal employee records means records of" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.015», "l", some 11⟩, rules := [{ kind := .definition, who := "FMS", what := "Financial Management Service bureau of Department of Treasury", quote := "FMS means the Financial Management Service" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.015», "m", some 12⟩, rules := [{ kind := .definition, who := "Administrator", what := "Administrator of General Services or delegate", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.015», "n", some 13⟩, rules := [{ kind := .definition, who := "GSA", what := "synonymous and interchangeable with Agency", quote := "terms “GSA” and “Agency” are" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.015», "o", some 14⟩, rules := [{ kind := .definition, who := "Pay", what := "basic special incentive retired retainer or authorized pay", quote := "Pay means basic pay, special pay" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.015», "p", some 15⟩, rules := [{ kind := .definition, who := "Paying agency", what := "agency employing debtor and authorizing pay or payroll", quote := "Paying agency means the agency that" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.015», "q", some 16⟩, rules := [{ kind := .definition, who := "Salary offset", what := "administrative offset from current pay account of employee", quote := "Salary offset means administrative offset to" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.015», "r", some 17⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of the Treasury or delegate", quote := "Secretary means the Secretary of the" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.015», "s", some 18⟩, rules := [{ kind := .definition, who := "Taxpayer identifying number", what := "identifying number described under IRC section 6109", refs := [⟨UsLaw.Usc.T26.«s6109», "", none⟩], quote := "Taxpayer identifying number means the identifying" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s105_56_016 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-56.016»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.016», "a", some 0⟩, rules := [{ kind := .duty, who := "GSA", what := "participate at least annually in computer matching", refs := [⟨UsLaw.Usc.T5.«s5514», "a/1", some 1⟩], quote := "GSA must participate at least annually" },
-        { kind := .duty, who := "GSA", what := "notify FMS of debts delinquent over 180 days", refs := [⟨UsLaw.Usc.T31.«s3716», "c/6", some 30⟩], quote := "GSA will notify FMS of all" },
-        { kind := .permission, who := "GSA", what := "notify FMS of debts delinquent under 180 days", quote := "GSA may notify FMS of past-due" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.016», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.016», "b/1", some 2⟩, rules := [{ kind := .duty, who := "GSA", what := "certify debt is past-due legally enforceable and credited", when := "prior to submitting debt to FMS", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.016», "b/2", some 3⟩, rules := [{ kind := .duty, who := "GSA", what := "refer debt within ten years after right accrues", exc := ["judgment debt or otherwise allowed by law"], when := "prior to submitting debt to FMS", quote := "referred for offset within ten years" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.016», "b/3", some 4⟩, rules := [{ kind := .duty, who := "GSA", what := "certify compliance with administrative offset provisions", when := "prior to submitting debt to FMS", refs := [⟨UsLaw.Usc.T31.«s3716», "", none⟩], quote := "complied with the provisions of 31" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.016», "b/4", some 5⟩, rules := [{ kind := .duty, who := "GSA", what := "certify compliance with salary offset hearing notice provisions", when := "prior to submitting debt to FMS", refs := [⟨UsLaw.Usc.T5.«s5514», "", none⟩], quote := "complied with the provisions of 5" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.016», "c", some 6⟩, rules := [{ kind := .power, who := "FMS", what := "waive paragraph (b)(4) certification requirement", refs := [⟨UsLaw.Cfr.T41.«s105-56.016», "b/4", some 5⟩], quote := "FMS may waive the certification requirement" },
-        { kind := .duty, who := "GSA", what := "provide hearing notices and certify compliance to FMS", cond := ["FMS waives certification requirement"], when := "before offset occurs", refs := [⟨UsLaw.Usc.T5.«s5514», "", none⟩], quote := "provide the Federal employee with the" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.016», "d", some 7⟩, rules := [{ kind := .duty, who := "GSA", what := "notify FMS immediately of debtor payments credited", when := "after submission of debt to FMS", quote := "notify FMS immediately of any payments" },
-        { kind := .duty, who := "GSA", what := "notify FMS once debt is paid in full", quote := "notify FMS once the debt is" },
-        { kind := .duty, who := "GSA", what := "notify FMS immediately of change in debt legal enforceability", quote := "notify FMS immediately of any change" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s105_56_017 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-56.017»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.017», "a", some 0⟩, rules := [{ kind := .procedure, who := "members of consortium or paying agencies", what := "compare delinquent debt records with Federal employee records", refs := [⟨UsLaw.Usc.T31.«s3716», "c", some 8⟩], quote := "Delinquent debt records will be compared" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.017», "b", some 1⟩, rules := [{ kind := .effect, who := "FMS waiver", what := "waives specified Computer Matching and Privacy Act requirements", refs := [⟨UsLaw.Usc.T31.«s3716», "f", some 44⟩, ⟨UsLaw.Usc.T5.«s552a», "o", some 135⟩, ⟨UsLaw.Usc.T5.«s552a», "p", some 159⟩, ⟨UsLaw.Usc.T31.«s3716», "a", some 0⟩], quote := "waived certain requirements of the Computer" },
-        { kind := .duty, who := "GSA", what := "provide certification in accordance with paragraph (b)(3)", refs := [⟨UsLaw.Cfr.T41.«s105-56.016», "b/3", some 4⟩], quote := "GSA will provide certification in accordance" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s105_56_018 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-56.018»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.018», "", none⟩, rules := [{ kind := .duty, who := "disbursing official", what := "offset employee salary payment to satisfy debt", cond := ["match occurs", "offset requirements met"], refs := [⟨UsLaw.Usc.T31.«s3716», "c", some 8⟩], quote := "disbursing official will offset the Federal" },
-        { kind := .permission, who := "paying agency", what := "deduct offset amount before salary payment is certified", quote := "paying agency, on behalf of the" }] }],
-    worded := [none] }
-
-noncomputable def c_s105_56_019 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-56.019»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.019», "a", some 0⟩, rules := [{ kind := .effect, who := "offset referral", what := "minimum dollar amount referred for offset is $100", amt := "$100", quote := "minimum dollar amount referred for offset" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.019», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.019», "b/1", some 2⟩, rules := [{ kind := .effect, who := "salary offset", what := "amount is lesser of debt or 15% disposable pay", amt := "debt amount", quote := "The amount of the debt, including" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.019», "b/2", some 3⟩, rules := [{ kind := .effect, who := "salary offset", what := "amount is lesser of debt or 15% disposable pay", amt := "max 15% disposable pay", quote := "Up to 15 percent of the" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.019», "c", some 4⟩, rules := [{ kind := .effect, who := "salary offset", what := "amount may be agreed upon in writing", quote := "amount offset may be an amount" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.019», "d", some 5⟩, rules := [{ kind := .duty, who := "disbursing official", what := "continue offsets until debt is resolved or paid", quote := "Offsets will continue until the debt" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s105_56_020 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-56.020»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.020», "a", some 0⟩, rules := [{ kind := .effect, who := "IRC levy", what := "takes precedence over other deductions under subpart", refs := [⟨UsLaw.Usc.T26.«s1», "", none⟩], quote := "takes precedence over other deductions under" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.020», "b", some 1⟩, rules := [{ kind := .duty, who := "disbursing official", what := "satisfy child support debts before applying offset to debt", refs := [⟨UsLaw.Usc.T42.«s671», "a/17", some 45⟩], quote := "applied to a debt only after" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s105_56_021 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-56.021»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.021», "a", some 0⟩, rules := [{ kind := .duty, who := "disbursing official or paying agency", what := "notify employee in writing of deduction date and amount", when := "before offsetting salary payment", quote := "notify the Federal employee in writing" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.021», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.021», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "disbursing official or paying agency", what := "notify employee in writing of payment and offset amount", when := "offset occurs", quote := "description of the payment and the" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.021», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "disbursing official or paying agency", what := "notify employee in writing identifying GSA as creditor", exc := ["included in prior notice"], when := "offset occurs", refs := [⟨UsLaw.Cfr.T41.«s105-56.021», "b/2", some 6⟩], quote := "identity of GSA as the creditor" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.021», "b/1/iii", some 5⟩, rules := [{ kind := .duty, who := "disbursing official or paying agency", what := "notify employee in writing of GSA contact point", exc := ["included in prior notice"], when := "offset occurs", refs := [⟨UsLaw.Cfr.T41.«s105-56.021», "b/2", some 6⟩], quote := "contact point within GSA that will" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.021», "b/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.021», "c", some 7⟩, rules := [{ kind := .duty, who := "disbursing official", what := "advise GSA of debtor names addresses numbers amounts", quote := "advise GSA of the names, mailing" },
-        { kind := .prohibition, who := "disbursing official", what := "advise GSA of source of payment collected", quote := "disbursing official will not advise GSA" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s105_56_022 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-56.022»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.022», "", none⟩, rules := [{ kind := .permission, who := "agencies performing computer matching", what := "charge fee covering full cost of matching services", quote := "charge a fee sufficient to cover" },
-        { kind := .permission, who := "FMS or paying agency", what := "charge fee covering full administrative offset program cost", quote := "paying agency acting on behalf of" },
-        { kind := .permission, who := "FMS", what := "deduct fees from collections or bill GSA", quote := "FMS may deduct the fees from" },
-        { kind := .effect, who := "offset fees", what := "based on actual administrative offsets completed", quote := "Fees charged for offset will be" },
-        { kind := .permission, who := "GSA", what := "add offset fees to debt as administrative cost", quote := "may be added to the debt" }] }],
-    worded := [none] }
-
-noncomputable def c_s105_56_023 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-56.023»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.023», "a", some 0⟩, rules := [{ kind := .duty, who := "disbursing official", what := "transmit net debt collections to GSA", refs := [⟨UsLaw.Cfr.T41.«s105-56.022», "", none⟩], quote := "disbursing official conducting the offset will" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.023», "b", some 1⟩, rules := [{ kind := .duty, who := "disbursing official", what := "notify GSA that erroneous offset payment made", cond := ["erroneous offset payment made to GSA"], quote := "disbursing official will notify GSA" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.023», "b/1", some 2⟩, rules := [{ kind := .permission, who := "disbursing official", what := "deduct erroneous offset from future amounts payable to GSA", quote := "disbursing official may deduct the amount" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.023», "b/2", some 3⟩, rules := [{ kind := .duty, who := "GSA", what := "return erroneous payment to disbursing official or payee", cond := ["requested by disbursing official"], quote := "GSA will promptly return to the" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.023», "b/2/i", some 4⟩, rules := [{ kind := .duty, who := "disbursing official and GSA", what := "adjust debtor records appropriately", quote := "adjust the debtor records appropriately" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.023», "b/2/ii", some 5⟩, rules := [{ kind := .prohibition, who := "GSA", what := "pay interest on refunds under this subpart", exc := ["required by Federal law or contract"], quote := "refunds under this subpart will not" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s105_56_024 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-56.024»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.024», "a", some 0⟩, rules := [{ kind := .purpose, who := "GSA", what := "establish procedures for Federal salary payment offset", refs := [⟨UsLaw.Cfr.T5.«s550.1101», "", none⟩, ⟨UsLaw.Cfr.T5.«s550.1108», "", none⟩], quote := "This subpart establishes procedures for the offset" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.024», "b", some 1⟩, rules := [{ kind := .purpose, who := "Federal agencies", what := "implement centralized salary offset computer matching", refs := [⟨UsLaw.Usc.T5.«s5514», "a/1", some 1⟩], quote := "This subpart implements the requirement under 5" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.024», "c", some 2⟩, rules := [{ kind := .purpose, who := "GSA", what := "specify delinquent debt and employee records for matching", refs := [⟨UsLaw.Usc.T31.«s3716», "c/6", some 30⟩], quote := "This subpart specifies the delinquent debt records" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.024», "d", some 3⟩, rules := [{ kind := .establishment, who := "interagency consortium", what := "implement centralized salary offset computer matching Governmentwide", refs := [⟨UsLaw.Usc.T5.«s5514», "a/1", some 1⟩], quote := "An interagency consortium was established to implement" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s105-69.605», "a", some 0⟩, rules := [{ kind := .duty, who := "Inspector General", what := "submit annual compliance evaluation to Congress", when := "annually commencing 1991", refs := [⟨UsLaw.Cfr.T41.«s105-69.605», "b", some 1⟩], quote := "shall prepare and submit to Congress" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-69.605», "b", some 1⟩, rules := [{ kind := .duty, who := "comparable official or agency head", what := "prepare and submit report if no Inspector General", refs := [⟨UsLaw.Cfr.T41.«s105-69.605», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-69.605», "c", some 2⟩, rules := [{ kind := .procedure, who := "Inspector General", what := "submit report simultaneously with annual budget justifications", refs := [⟨UsLaw.Cfr.T41.«s105-69.605», "a", some 0⟩], quote := "annual report shall be submitted at" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-69.605», "d", some 3⟩, rules := [{ kind := .procedure, who := "Inspector General", what := "include alleged violations, agency actions, and penalty amounts", refs := [⟨UsLaw.Cfr.T41.«s105-69.605», "a", some 0⟩], quote := "annual report shall include the following" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s105_56_025 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-56.025»,
+noncomputable def c_s105_70_000 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-70.000»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.025», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.025», "a", some 0⟩, rules := [{ kind := .definition, who := "Administrative offset", what := "withholding funds payable by or held by US", quote := "Administrative offset means withholding funds payable" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.025», "b", some 1⟩, rules := [{ kind := .definition, who := "Agency", what := "department, agency, court, office, or Federal instrumentality", quote := "Agency means a department, agency or sub-agency" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.025», "c", some 2⟩, rules := [{ kind := .definition, who := "Centralized salary offset computer matching", what := "computerized comparison of employee records with debt records", quote := "Centralized salary offset computer matching means the" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.025», "d", some 3⟩, rules := [{ kind := .definition, who := "Consortium", what := "interagency group established to implement computer matching", quote := "Consortium means an interagency group established" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.025», "e", some 4⟩, rules := [{ kind := .definition, who := "Creditor agency", what := "any agency owed debt, including debt collection center", quote := "Creditor agency means any agency that is" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.025», "f", some 5⟩, rules := [{ kind := .definition, who := "Cross-serviced agency", what := "arrangement where GSA provides financial support services reimbursably", quote := "Cross-serviced agency means an arrangement between GSA" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.025», "g", some 6⟩, rules := [{ kind := .definition, who := "Debt", what := "amount determined owed to US by a person", exc := ["debts under Internal Revenue Code of 1986"], quote := "Debt means any amount of money" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.025», "h", some 7⟩, rules := [{ kind := .definition, who := "Delinquent debt record", what := "information about past-due legally enforceable debt submitted GSA", refs := [⟨UsLaw.Usc.T31.«s3716», "c/6", some 30⟩], quote := "Delinquent debt record means information about a" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.025», "i", some 8⟩, rules := [{ kind := .definition, who := "Disbursing official", what := "officer or employee designated to disburse salary payments", quote := "Disbursing official means an officer or employee" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.025», "j", some 9⟩, rules := [{ kind := .definition, who := "Disposable pay", what := "amount remaining from pay after required legal deductions", quote := "Disposable pay means the amount that remains" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.025», "k", some 10⟩, rules := [{ kind := .definition, who := "Employee", what := "individual employed by GSA or cross-serviced agency", quote := "Employee means any individual employed by GSA" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.025», "l", some 11⟩, rules := [{ kind := .definition, who := "Federal employee records", what := "records of salary payments certified for disbursement", quote := "Federal employee records means records of Federal" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.025», "m", some 12⟩, rules := [{ kind := .definition, who := "FMS", what := "Financial Management Service, Treasury Department bureau", quote := "FMS means the Financial Management Service" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.025», "n", some 13⟩, rules := [{ kind := .definition, who := "Pay", what := "basic, special, incentive, retired, retainer, or authorized pay", quote := "Pay means basic pay, special pay" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.025», "o", some 14⟩, rules := [{ kind := .definition, who := "Paying agency", what := "agency employing debtor and authorizing current pay disbursement", quote := "Paying agency means the agency that employs" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.025», "p", some 15⟩, rules := [{ kind := .definition, who := "Salary offset", what := "administrative offset to collect debt from employee pay", quote := "Salary offset means administrative offset to collect" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.025», "q", some 16⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of the Treasury or delegate", quote := "Secretary means the Secretary of the Treasury" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.025», "r", some 17⟩, rules := [{ kind := .definition, who := "Taxpayer identifying number", what := "identifying number described under IRC section 6109", refs := [⟨UsLaw.Usc.T26.«s6109», "", none⟩], quote := "Taxpayer identifying number means the identifying number" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s105_56_026 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-56.026»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.026», "a", some 0⟩, rules := [{ kind := .duty, who := "creditor agencies", what := "participate at least annually in centralized computer matching", refs := [⟨UsLaw.Usc.T5.«s5514», "a/1", some 1⟩, ⟨UsLaw.Usc.T31.«s3716», "c/6", some 30⟩], quote := "creditor agencies must participate at least annually" },
-        { kind := .permission, who := "creditor agencies", what := "notify FMS of debts delinquent under 180 days", refs := [⟨UsLaw.Usc.T31.«s3716», "c/6", some 30⟩], quote := "creditor agencies may notify FMS of past-due" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.026», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.026», "b/1", some 2⟩, rules := [{ kind := .duty, who := "creditor agencies", what := "certify debt past-due and legally enforceable", refs := [⟨UsLaw.Cfr.T41.«s105-56.026», "b", some 1⟩], quote := "The debt is past-due and legally enforceable" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.026», "b/2", some 3⟩, rules := [{ kind := .duty, who := "creditor agencies", what := "certify debt referred within ten years after accrual", exc := ["judgment debt", "otherwise allowed by law"], refs := [⟨UsLaw.Cfr.T41.«s105-56.026», "b", some 1⟩], quote := "the debt is referred for offset within" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.026», "b/3", some 4⟩, rules := [{ kind := .duty, who := "creditor agencies", what := "certify compliance with administrative offset notice review requirements", refs := [⟨UsLaw.Cfr.T41.«s105-56.026», "b", some 1⟩, ⟨UsLaw.Usc.T31.«s3716», "", none⟩], quote := "The creditor agency has complied with the provisions of 31 U.S.C. 3716" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.026», "b/4", some 5⟩, rules := [{ kind := .duty, who := "creditor agencies", what := "certify compliance with salary offset notice hearing requirements", refs := [⟨UsLaw.Cfr.T41.«s105-56.026», "b", some 1⟩, ⟨UsLaw.Usc.T5.«s5514», "", none⟩], quote := "The creditor agency has complied with the provisions of 5 U.S.C. 5514" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.026», "c", some 6⟩, rules := [{ kind := .power, who := "FMS", what := "waive certification requirement in paragraph (b)(4)", refs := [⟨UsLaw.Cfr.T41.«s105-56.026», "b/4", some 5⟩], quote := "FMS may waive the certification requirement set" },
-        { kind := .duty, who := "creditor agency", what := "provide notices, hearing opportunity, and certify to FMS", cond := ["FMS waives certification requirement under paragraph (b)(4)"], refs := [⟨UsLaw.Cfr.T41.«s105-56.026», "b/4", some 5⟩, ⟨UsLaw.Usc.T5.«s5514», "", none⟩], quote := "the creditor agency will provide the Federal" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.026», "d", some 7⟩, rules := [{ kind := .duty, who := "creditor agency", what := "notify FMS immediately of non-offset payments credited", when := "after submission of debt to FMS", quote := "The creditor agency will notify FMS immediately" },
-        { kind := .duty, who := "creditor agency", what := "notify FMS once debt is paid in full", when := "debt paid in its entirety", quote := "The creditor agency will notify FMS once" },
-        { kind := .duty, who := "creditor agency", what := "notify FMS immediately of debt legal enforceability changes", quote := "The creditor agency will also notify FMS" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s105_56_027 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-56.027»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.027», "a", some 0⟩, rules := [{ kind := .procedure, who := "members of the consortium or paying agencies", what := "compare delinquent debt records with Federal employee records", quote := "Delinquent debt records will be compared with" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.027», "b", some 1⟩, rules := [{ kind := .effect, who := "FMS", what := "waived Computer Matching and Privacy Protection Act requirements", cond := ["creditor agency provides written certification under 3716(a)"], refs := [⟨UsLaw.Usc.T31.«s3716», "a", some 0⟩, ⟨UsLaw.Usc.T31.«s3716», "f", some 44⟩, ⟨UsLaw.Usc.T5.«s552a», "", none⟩, ⟨UsLaw.Usc.T5.«s552a», "o", some 135⟩, ⟨UsLaw.Usc.T5.«s552a», "p", some 159⟩], quote := "FMS, under a delegation of authority from" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s105_56_028 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-56.028»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.028», "", none⟩, rules := [{ kind := .duty, who := "disbursing official", what := "offset employee salary payment to satisfy debt", cond := ["match occurs", "offset requirements met"], refs := [⟨UsLaw.Usc.T31.«s3716», "c", some 8⟩], quote := "the disbursing official will offset the GSA" },
-        { kind := .permission, who := "GSA National Payroll Center", what := "deduct offset amount from disposable pay before certification", cond := ["serving as paying agency for disbursing official"], refs := [⟨UsLaw.Usc.T31.«s3716», "c", some 8⟩], quote := "the GSA National Payroll Center, serving as" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.000», "", none⟩, rules := [{ kind := .purpose, who := "General Services Administration", what := "establishes procedures for civil penalties and hearing rights", quote := "This part (a) establishes administrative procedures" }] }],
     worded := [none] }
 
-noncomputable def c_s105_56_029 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-56.029»,
+noncomputable def c_s105_70_001 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-70.001»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.029», "a", some 0⟩, rules := [{ kind := .effect, who := "salary offset", what := "minimum dollar amount is $100", amt := "$100", quote := "The minimum dollar amount of salary offset" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.029», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.029», "b/1", some 2⟩, rules := [{ kind := .effect, who := "salary offset", what := "amount is lesser of debt or 15% disposable", refs := [⟨UsLaw.Cfr.T41.«s105-56.029», "b", some 1⟩, ⟨UsLaw.Cfr.T41.«s105-56.029», "b/2", some 3⟩], quote := "The amount of the debt, including any" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.029», "b/2", some 3⟩, rules := [{ kind := .effect, who := "salary offset", what := "maximum amount is 15 percent debtor disposable pay", amt := "15% disposable pay", refs := [⟨UsLaw.Cfr.T41.«s105-56.029», "b", some 1⟩, ⟨UsLaw.Cfr.T41.«s105-56.029», "b/1", some 2⟩], quote := "Up to 15 percent of the debtor's" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.029», "c", some 4⟩, rules := [{ kind := .permission, who := "debtor and creditor agency", what := "agree in writing to alternative offset amount", refs := [⟨UsLaw.Cfr.T41.«s105-56.029», "b", some 1⟩], quote := "the amount offset may be an amount" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.029», "d", some 5⟩, rules := [{ kind := .effect, who := "offsets", what := "continue until debt paid in full or resolved", quote := "Offsets will continue until the debt, including" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s105_56_030 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-56.030»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.030», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.030», "a", some 0⟩, rules := [{ kind := .effect, who := "Internal Revenue Code levy", what := "takes precedence over other deductions under this subpart", refs := [⟨UsLaw.Cfr.T41.«s105-56.030», "", none⟩], quote := "A levy pursuant to the Internal Revenue" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.030», "b", some 1⟩, rules := [{ kind := .effect, who := "amounts offset under subpart", what := "subordinate to past due child support assigned to State", refs := [⟨UsLaw.Cfr.T41.«s105-56.030», "", none⟩, ⟨UsLaw.Usc.T42.«s671», "a/17", some 45⟩], quote := "amounts offset under this subpart will be" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s105_56_031 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-56.031»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.031», "a", some 0⟩, rules := [{ kind := .duty, who := "disbursing official", what := "provide GSA debtor list and creditor agency contact", quote := "The disbursing official will provide GSA an" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.031», "b", some 1⟩, rules := [{ kind := .duty, who := "GSA National Payroll Center", what := "notify debtor in writing of deduction date and amount", when := "before offsetting salary payment", quote := "GSA National Payroll Center, acting as the" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.031», "c/1", some 3⟩, rules := [{ kind := .duty, who := "disbursing official, or GSA National Payroll Center", what := "notify debtor in writing with offset details", when := "offset occurs under this subpart", refs := [⟨UsLaw.Cfr.T41.«s105-56.031», "c/1/i", some 4⟩, ⟨UsLaw.Cfr.T41.«s105-56.031», "c/1/ii", some 5⟩, ⟨UsLaw.Cfr.T41.«s105-56.031», "c/1/iii", some 6⟩], quote := "will notify the debtor in writing that" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.031», "c/1/i", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.031», "c/1/ii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.031», "c/1/iii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.031», "c/2", some 7⟩, rules := [{ kind := .exemption, who := "disbursing official or GSA National Payroll Center", what := "omitting creditor agency identity and contact from post-offset notice", cond := ["information included in prior notice to debtor"], refs := [⟨UsLaw.Cfr.T41.«s105-56.031», "c/1/ii", some 5⟩, ⟨UsLaw.Cfr.T41.«s105-56.031», "c/1/iii", some 6⟩], quote := "does not need to be provided to" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s105_56_032 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-56.032»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.032», "", none⟩, rules := [{ kind := .permission, who := "GSA", what := "charge fee covering full cost of matching services", quote := "GSA, while performing centralized salary offset computer" },
-        { kind := .permission, who := "FMS, or GSA", what := "charge fee covering full cost of offset program", quote := "FMS, or GSA acting as the paying" },
-        { kind := .permission, who := "FMS", what := "deduct fees from offset collections or bill agency", quote := "FMS may deduct the fees from amounts" },
-        { kind := .effect, who := "fee charged for offset", what := "based on actual administrative offsets completed", quote := "Fees charged for offset will be based" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.001», "", none⟩, rules := [{ kind := .purpose, who := "General Services Administration", what := "implements Program Fraud Civil Remedies Act of 1986", quote := "This part implements the Program Fraud" }] }],
     worded := [none] }
 
-noncomputable def c_s105_56_033 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-56.033»,
+noncomputable def c_s105_70_002 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-70.002»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.033», "a", some 0⟩, rules := [{ kind := .duty, who := "disbursing official", what := "transmit collected amounts less fees to creditor agency", refs := [⟨UsLaw.Cfr.T41.«s105-56.032», "", none⟩], quote := "The disbursing official conducting the offset will" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.033», "b", some 1⟩, rules := [{ kind := .duty, who := "disbursing official", what := "notify creditor agency of erroneous offset payment", cond := ["erroneous offset payment made to creditor agency"], quote := "the disbursing official will notify the creditor" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.033», "b/1", some 2⟩, rules := [{ kind := .permission, who := "disbursing official", what := "deduct erroneous offset payment from future agency payable", cond := ["erroneous offset payment made"], refs := [⟨UsLaw.Cfr.T41.«s105-56.033», "b", some 1⟩], quote := "The disbursing official may deduct the amount" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-56.033», "b/2", some 3⟩, rules := [{ kind := .duty, who := "creditor agency", what := "promptly return erroneous payment upon disbursing official request", cond := ["disbursing official requests return"], refs := [⟨UsLaw.Cfr.T41.«s105-56.033», "b", some 1⟩], quote := "the creditor agency will promptly return to" },
-        { kind := .duty, who := "disbursing official and creditor agency", what := "adjust debtor records appropriately", cond := ["erroneous offset payment occurred"], refs := [⟨UsLaw.Cfr.T41.«s105-56.033», "b", some 1⟩], quote := "disbursing official and the creditor agency will" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.002», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.002», "a", some 0⟩, rules := [{ kind := .definition, who := "ALJ", what := "Administrative Law Judge appointed or detailed to Authority", refs := [⟨UsLaw.Usc.T5.«s3105», "", none⟩, ⟨UsLaw.Usc.T5.«s3344», "", none⟩], quote := "ALJ means an Administrative Law Judge" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.002», "b", some 1⟩, rules := [{ kind := .definition, who := "Authority", what := "General Services Administration", quote := "Authority means the General Services Administration" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.002», "c", some 2⟩, rules := [{ kind := .definition, who := "Authority Head", what := "Administrator or Deputy Administrator of General Services", quote := "Authority Head means the Administrator" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.002», "d", some 3⟩, rules := [{ kind := .definition, who := "Benefit", what := "anything of value in context of statements", quote := "Benefit means, in the context" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.002», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.002», "e/1", some 5⟩, rules := [{ kind := .definition, who := "Claim", what := "request or demand made to Authority", quote := "Made to the Authority for property" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.002», "e/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.002», "e/2/i", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.002», "e/2/i/A", some 8⟩, rules := [{ kind := .definition, who := "Claim", what := "request for property or services provided by US", quote := "Provided such property or services" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.002», "e/2/i/B", some 9⟩, rules := [{ kind := .definition, who := "Claim", what := "request for property or services funded by US", quote := "Provided any portion of the funds" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.002», "e/2/i/C", some 10⟩, rules := [{ kind := .definition, who := "Claim", what := "request for property or services reimbursed by US", quote := "Will reimburse such recipient or party" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.002», "e/2/ii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.002», "e/2/ii/A", some 12⟩, rules := [{ kind := .definition, who := "Claim", what := "request for money partially provided by US", quote := "Provided any portion of the money" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.002», "e/2/ii/B", some 13⟩, rules := [{ kind := .definition, who := "Claim", what := "request for money partially reimbursed by US", quote := "Will reimburse such recipient or party" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.002», "e/3", some 14⟩, rules := [{ kind := .definition, who := "Claim", what := "submission decreasing obligation to pay Authority", quote := "Made to the Authority which has" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.002», "f", some 15⟩, rules := [{ kind := .definition, who := "Complaint", what := "administrative complaint served on defendant under § 105-70.007", refs := [⟨UsLaw.Cfr.T41.«s105-70.007», "", none⟩], quote := "Complaint means the administrative complaint served" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.002», "g", some 16⟩, rules := [{ kind := .definition, who := "Defendant", what := "person alleged in complaint liable under § 105-70.003", refs := [⟨UsLaw.Cfr.T41.«s105-70.003», "", none⟩, ⟨UsLaw.Cfr.T41.«s105-70.007», "", none⟩], quote := "Defendant means any person alleged" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.002», "h", some 17⟩, rules := [{ kind := .definition, who := "Individual", what := "natural person", quote := "Individual means a natural person" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.002», "i", some 18⟩, rules := [{ kind := .definition, who := "Initial Decision", what := "written decision of ALJ under referenced sections", refs := [⟨UsLaw.Cfr.T41.«s105-70.010», "", none⟩, ⟨UsLaw.Cfr.T41.«s105-70.037», "", none⟩], quote := "Initial Decision means the written decision" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.002», "j", some 19⟩, rules := [{ kind := .definition, who := "Investigating Official", what := "Inspector General or designated GS-16 level employee", quote := "Investigating Official means the Inspector General" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.002», "k", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.002», "k/1", some 21⟩, rules := [{ kind := .definition, who := "Knows or has reason to know", what := "actual knowledge that claim or statement is false", quote := "Has actual knowledge that the claim" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.002», "k/2", some 22⟩, rules := [{ kind := .definition, who := "Knows or has reason to know", what := "acts in deliberate ignorance of truth", quote := "Acts in deliberate ignorance of the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.002», "k/3", some 23⟩, rules := [{ kind := .definition, who := "Knows or has reason to know", what := "acts in reckless disregard of truth", quote := "Acts in reckless disregard of the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.002», "l", some 24⟩, rules := [{ kind := .definition, who := "Makes", what := "includes presents, submits, and causes to be made", quote := "Makes, wherever it appears, shall" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.002», "m", some 25⟩, rules := [{ kind := .definition, who := "Person", what := "individual, partnership, corporation, association, or private organization", quote := "Person means any individual, partnership, corporation" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.002», "n", some 26⟩, rules := [{ kind := .definition, who := "Representative", what := "attorney in good standing, pro se individual, or business representative", quote := "Representative means an attorney who is" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.002», "o", some 27⟩, rules := [{ kind := .definition, who := "Reviewing Official", what := "General Counsel or designee meeting specified qualifications", quote := "Reviewing Official means the General Counsel" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.002», "o/1", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.002», "o/2", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.002», "o/3", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.002», "p", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.002», "p/1", some 32⟩, rules := [{ kind := .definition, who := "Statement", what := "representation made regarding claim approval or payment", quote := "With respect to a claim or" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.002», "p/2", some 33⟩, rules := [{ kind := .definition, who := "Statement", what := "representation regarding federally backed contract, grant, or benefit", quote := "With respect to (including relating to" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.002», "p/2/i", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.002», "p/2/ii", some 35⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35] }
 
-noncomputable def c_s105_57_001 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-57.001»,
+noncomputable def c_s105_70_003 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-70.003»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.001», "a", some 0⟩, rules := [{ kind := .purpose, who := "GSA", what := "provide standards for administrative wage garnishment collection", quote := "This part provides standards and procedures for" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.001», "b", some 1⟩, rules := [{ kind := .other, who := "GSA", what := "standards authorized under 31 U.S.C. 3720D and 31 CFR 285.11", refs := [⟨UsLaw.Usc.T31.«s3720D», "", none⟩, ⟨UsLaw.Cfr.T31.«s285.11», "", none⟩], quote := "These standards and procedures are authorized under" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.001», "c/1", some 3⟩, rules := [{ kind := .effect, who := "this part", what := "applies to GSA programs recovering delinquent non-tax debt", quote := "This part applies to any GSA program" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.001», "c/2", some 4⟩, rules := [{ kind := .effect, who := "this part", what := "applies notwithstanding any provision of State law", quote := "This part will apply notwithstanding any provision" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.001», "c/3", some 5⟩, rules := [{ kind := .effect, who := "this part", what := "does not preclude compromise, suspension, or termination", quote := "Nothing in this part precludes the compromise" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.001», "c/4", some 6⟩, rules := [{ kind := .permission, who := "GSA", what := "pursue other debt collection remedies separately or conjunctionally", quote := "GSA may pursue such debt collection remedies" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.001», "c/5", some 7⟩, rules := [{ kind := .exemption, who := "this part", what := "collection from wages of Federal employees from Federal employment", refs := [⟨UsLaw.Usc.T5.«s5514», "", none⟩], quote := "This part does not apply to the" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.001», "c/6", some 8⟩, rules := [{ kind := .exemption, who := "GSA", what := "duplicating notices or administrative proceedings required by other laws", quote := "Nothing in this part requires GSA to" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8] }
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.003», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.003», "a/1/i", some 2⟩, rules := [{ kind := .penalty, who := "person", what := "be subject to civil penalty", cond := ["person makes claim known false, fictitious, or fraudulent"], amt := "<= $13,700", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.003», "a/1/ii", some 3⟩, rules := [{ kind := .penalty, who := "person", what := "be subject to civil penalty", cond := ["claim includes or is supported by false written statement"], amt := "<= $13,700", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.003», "a/1/iii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.003», "a/1/iii/A", some 5⟩, rules := [{ kind := .penalty, who := "person", what := "be subject to civil penalty", cond := ["claim supported by statement omitting material fact"], amt := "<= $13,700", quote := "Omits a material fact;" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.003», "a/1/iii/B", some 6⟩, rules := [{ kind := .penalty, who := "person", what := "be subject to civil penalty", cond := ["statement is false as result of omission"], amt := "<= $13,700", quote := "Is false, fictitious, or fraudulent as" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.003», "a/1/iii/C", some 7⟩, rules := [{ kind := .penalty, who := "person", what := "be subject to civil penalty", cond := ["person has duty to include material fact"], amt := "<= $13,700", quote := "has a duty to include such" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.003», "a/1/iv", some 8⟩, rules := [{ kind := .penalty, who := "person", what := "be subject to civil penalty", cond := ["claim is for property/services not provided as claimed"], amt := "<= $13,700", quote := "civil penalty of not more than" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.003», "a/2", some 9⟩, rules := [{ kind := .definition, who := "separate claim", what := "each individual request or demand for property, services, or money", quote := "constitutes a separate claim." }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.003», "a/3", some 10⟩, rules := [{ kind := .effect, who := "claim", what := "is considered made to Authority, recipient, or party", cond := ["actually made to agent, fiscal intermediary, or entity"], quote := "considered made to the Authority, recipient," }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.003», "a/4", some 11⟩, rules := [{ kind := .effect, who := "claim", what := "is subject to civil penalty", cond := ["property, services, or money not delivered or paid"], quote := "regardless of whether such property, services," }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.003», "a/5", some 12⟩, rules := [{ kind := .penalty, who := "person", what := "be subject to assessment", cond := ["Government made payment on claim", "liable under paragraph (a)(1)"], amt := "<= twice amount of claim or violating portion", refs := [⟨UsLaw.Cfr.T41.«s105-70.003», "a/1", some 1⟩], quote := "assessment of not more than twice" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.003», "b/1", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.003», "b/1/i", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.003», "b/1/i/A", some 16⟩, rules := [{ kind := .penalty, who := "person", what := "be subject to civil penalty", cond := ["makes written statement known asserting false material fact", "accompanied by express certification of truthfulness"], amt := "<= $13,700", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.003», "b/1/i/B", some 17⟩, rules := [{ kind := .penalty, who := "person", what := "be subject to civil penalty", cond := ["statement known false due to omitted required material fact", "accompanied by express certification of truthfulness"], amt := "<= $13,700", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.003», "b/1/ii", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.003», "b/2", some 19⟩, rules := [{ kind := .definition, who := "separate statement", what := "each written representation, certification, or affirmation", quote := "constitutes a separate statement." }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.003», "b/3", some 20⟩, rules := [{ kind := .effect, who := "statement", what := "is considered made to the Authority", cond := ["actually made to agent, fiscal intermediary, or entity"], quote := "considered made to the Authority when" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.003», "c", some 21⟩, rules := [{ kind := .effect, who := "liability under this section", what := "does not require proof of specific intent to defraud", quote := "No proof of specific intent to" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.003», "d", some 22⟩, rules := [{ kind := .effect, who := "each liable person", what := "may be held liable for civil penalty under section", cond := ["more than one person is determined liable"], quote := "each such person may be held" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.003», "e", some 23⟩, rules := [{ kind := .power, who := "Authority", what := "impose assessment against any liable person or jointly and severally", cond := ["more than one person liable for claim paid"], quote := "assessment may be imposed against any" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.003», "f", some 24⟩, rules := [{ kind := .effect, who := "maximum penalty", what := "is larger of previous year amount or inflation-adjusted amount", when := "for violations on or after January 1, 2025", refs := [⟨UsLaw.Cfr.T41.«s105-70.003», "a/1/iv", some 8⟩, ⟨UsLaw.Cfr.T41.«s105-70.003», "b/1/ii", some 18⟩, ⟨UsLaw.Cfr.T41.«s105-70.003», "f/1", some 25⟩, ⟨UsLaw.Cfr.T41.«s105-70.003», "f/2", some 26⟩], quote := "is the larger of:" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.003», "f/1", some 25⟩, rules := [{ kind := .effect, who := "maximum penalty component", what := "amount for the previous calendar year", quote := "amount for the previous calendar year," }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.003», "f/2", some 26⟩, rules := [{ kind := .effect, who := "inflation-adjusted amount", what := "previous year amount adjusted by CPI-U percentage change and rounded", quote := "multiplying the amount for the previous" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.003», "g", some 27⟩, rules := [{ kind := .duty, who := "GSA", what := "publish annual maximum penalty notice in Federal Register", when := "on or before January 15 each year from 2026", refs := [⟨UsLaw.Cfr.T41.«s105-70.003», "a/1/iv", some 8⟩, ⟨UsLaw.Cfr.T41.«s105-70.003», "b/1/ii", some 18⟩], quote := "will be published by GSA in" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
 
-noncomputable def c_s105_57_002 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-57.002»,
+noncomputable def c_s105_70_004 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-70.004»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.002», "a", some 0⟩, rules := [{ kind := .definition, who := "Administrative offset", what := "withholding funds payable or held to satisfy a claim", refs := [⟨UsLaw.Usc.T31.«s3701», "a/1", some 1⟩], quote := "Administrative offset, as defined in 31 U.S.C." }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.002», "b", some 1⟩, rules := [{ kind := .definition, who := "Business day", what := "Monday through Friday, excluding Federal legal holidays", quote := "Business day means Monday through Friday" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.002», "c", some 2⟩, rules := [{ kind := .definition, who := "Day", what := "calendar day", quote := "Day means calendar day. For purposes" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.002», "d", some 3⟩, rules := [{ kind := .definition, who := "Debtor", what := "individual who owes delinquent non-tax debt to US", quote := "Debtor means an individual who owes a" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.002», "e", some 4⟩, rules := [{ kind := .definition, who := "Delinquent or past-due non-tax debt", what := "non-tax debt unpaid by specified written demand date", exc := ["satisfactory payment arrangements made"], quote := "“Delinquent” or “past-due” non-tax debt means" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.002», "f", some 5⟩, rules := [{ kind := .definition, who := "Disposable pay", what := "compensation remaining after health insurance and legally required withholdings", quote := "Disposable pay means that part of the" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.002», "g", some 6⟩, rules := [{ kind := .definition, who := "Employer", what := "person or entity employing others and paying wages", exc := ["agency of Federal Government under 31 CFR 285.11(c)"], refs := [⟨UsLaw.Cfr.T31.«s285.11», "c", some 8⟩], quote := "Employer means a person or entity that" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.002», "h", some 7⟩, rules := [{ kind := .definition, who := "Evidence of service", what := "retained information showing document nature, date, and recipient", quote := "Evidence of service means information retained by" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.002», "i", some 8⟩, rules := [{ kind := .definition, who := "Financial hardship", what := "inability to meet basic living expenses for survival", refs := [⟨UsLaw.Cfr.T41.«s105-57.010», "", none⟩], quote := "Financial hardship means an inability to meet" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.002», "j", some 9⟩, rules := [{ kind := .definition, who := "Administrator", what := "Administrator of General Services or delegate", quote := "the term “Administrator” refers to the" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.002», "k", some 10⟩, rules := [{ kind := .definition, who := "claim and debt", what := "amount determined by GSA due to United States", refs := [⟨UsLaw.Usc.T31.«s3716», "", none⟩], quote := "the terms “claim” and “debt” are" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.002», "l", some 11⟩, rules := [{ kind := .definition, who := "GSA and Agency", what := "General Services Administration", quote := "the terms “GSA” and “Agency” are" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.002», "m", some 12⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of the Treasury or delegate", quote := "“Secretary” means the Secretary of the" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.002», "n", some 13⟩, rules := [{ kind := .definition, who := "Garnishment", what := "process of withholding pay and paying GSA", quote := "Garnishment means the process of withholding" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.002», "o", some 14⟩, rules := [{ kind := .definition, who := "Hearing", what := "review of documentary evidence concerning debt existence or schedule", quote := "Hearing means a review of the documentary" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.002», "p", some 15⟩, rules := [{ kind := .definition, who := "Hearing official", what := "Board Judge of Civilian Board of Contract Appeals", quote := "Hearing official means a Board Judge of" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.002», "q", some 16⟩, rules := [{ kind := .definition, who := "Withholding order", what := "Wage Garnishment Order (SF 329B) issued by GSA", quote := "Withholding order means “Wage Garnishment Order" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.002», "r", some 17⟩, rules := [{ kind := .other, who := "this part", what := "rules for plural, singular, gender, and includes", quote := "words in the plural form shall include" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s105_57_003 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-57.003»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.003», "", none⟩, rules := [{ kind := .power, who := "GSA", what := "initiate administrative proceedings to garnish debtor wages", cond := ["GSA determines individual owes delinquent debt"], quote := "the Agency may initiate administrative proceedings" }] }],
-    worded := [none] }
-
-noncomputable def c_s105_57_004 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-57.004»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.004», "a", some 0⟩, rules := [{ kind := .duty, who := "GSA", what := "send written notice informing debtor of garnishment", when := "at least 30 days before garnishment proceedings", refs := [⟨UsLaw.Cfr.T41.«s105-57.004», "a/1", some 1⟩, ⟨UsLaw.Cfr.T41.«s105-57.004», "a/2", some 2⟩, ⟨UsLaw.Cfr.T41.«s105-57.004», "a/3", some 3⟩, ⟨UsLaw.Cfr.T41.«s105-57.004», "b", some 4⟩], quote := "GSA will send, by first class" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.004», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.004», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.004», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.004», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.004», "b/1", some 5⟩, rules := [{ kind := .right, who := "debtor", what := "inspect and copy Agency records related to debt", refs := [⟨UsLaw.Cfr.T41.«s105-57.004», "b", some 4⟩], quote := "To inspect and copy Agency records" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.004», "b/2", some 6⟩, rules := [{ kind := .right, who := "debtor", what := "enter written repayment agreement under agreeable terms", refs := [⟨UsLaw.Cfr.T41.«s105-57.004», "b", some 4⟩], quote := "To enter into a written repayment" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.004», "b/3", some 7⟩, rules := [{ kind := .right, who := "debtor", what := "request hearing on debt existence, amount, or schedule", exc := ["repayment terms established by written agreement under (b)(2)"], refs := [⟨UsLaw.Cfr.T41.«s105-57.004», "b", some 4⟩, ⟨UsLaw.Cfr.T41.«s105-57.004», "b/2", some 6⟩, ⟨UsLaw.Cfr.T41.«s105-57.005», "", none⟩], quote := "To request a hearing in accordance with" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.004», "c", some 8⟩, rules := [{ kind := .permission, who := "GSA", what := "include garnishment notice with demand letter under 105-55.010", refs := [⟨UsLaw.Cfr.T41.«s105-55.010», "", none⟩], quote := "The notice required by this section may" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.004», "d", some 9⟩, rules := [{ kind := .duty, who := "GSA", what := "retain evidence of service showing notice submission date", quote := "GSA will keep a copy of the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s105_57_005 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-57.005»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.005», "a", some 0⟩, rules := [{ kind := .duty, who := "GSA", what := "provide hearing", cond := ["debtor submits signed dated hearing request"], when := "within 15 business days of notice", refs := [⟨UsLaw.Cfr.T41.«s105-57.004», "b/2", some 6⟩], quote := "GSA will provide a hearing" },
-        { kind := .duty, who := "debtor", what := "send request copy to CBCA", refs := [⟨UsLaw.Cfr.T41.«s105-57.005», "a", some 0⟩], quote := "copy of the request for a hearing" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.005», "b/1", some 2⟩, rules := [{ kind := .duty, who := "hearing official", what := "provide reasonable opportunity for oral hearing", cond := ["dispute cannot be resolved by documentary review"], quote := "provide the debtor with a reasonable opportunity" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.005», "b/2", some 3⟩, rules := [{ kind := .duty, who := "hearing official", what := "establish time and location of oral hearing", cond := ["hearing official determines oral hearing appropriate"], quote := "establish the time and location" },
-        { kind := .right, who := "debtor", what := "conduct oral hearing in person or telephonically", quote := "debtor's option, be conducted either in-person" },
-        { kind := .duty, who := "debtor", what := "bear personal and travel expenses for hearing", quote := "debtor in connection with an in-person hearing" },
-        { kind := .duty, who := "GSA", what := "bear telephonic charges during hearing", quote := "telephonic charges incurred during a hearing" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.005», "b/3", some 4⟩, rules := [{ kind := .permission, who := "debtor", what := "represent self or be represented by another", quote := "debtor may represent himself or herself" },
-        { kind := .prohibition, who := "GSA", what := "compensate debtor for representation expenses", quote := "GSA will not compensate the debtor" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.005», "b/4", some 5⟩, rules := [{ kind := .duty, who := "hearing official", what := "conduct paper hearing", exc := ["oral hearing is required"], quote := "hearing official will nevertheless conduct" },
-        { kind := .duty, who := "hearing official", what := "establish deadline for submission of evidence", quote := "establish a reasonable deadline for the submission" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.005», "c", some 6⟩, rules := [{ kind := .prohibition, who := "GSA", what := "issue withholding order before hearing and decision", cond := ["request received within 15 business days"], refs := [⟨UsLaw.Cfr.T41.«s105-57.004», "a", some 0⟩, ⟨UsLaw.Cfr.T41.«s105-57.006», "", none⟩, ⟨UsLaw.Cfr.T41.«s105-57.005», "h", some 16⟩, ⟨UsLaw.Cfr.T41.«s105-57.005», "h/2/i", some 19⟩, ⟨UsLaw.Cfr.T41.«s105-57.005», "k", some 22⟩], quote := "Agency will not issue a withholding order" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.005», "d", some 7⟩, rules := [{ kind := .permission, who := "GSA", what := "consider untimely hearing request timely filed", cond := ["delay was beyond debtor's control"], refs := [⟨UsLaw.Cfr.T41.«s105-57.004», "a", some 0⟩], quote := "GSA may consider the request timely filed" },
-        { kind := .prohibition, who := "GSA", what := "delay issuance of withholding order", exc := ["delay beyond control or justified"], quote := "GSA will not delay issuance" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.005», "e", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.005», "e/1", some 9⟩, rules := [{ kind := .duty, who := "hearing official", what := "notify debtor of telephonic hearing details", when := "after debtor requests hearing", quote := "notify the debtor of" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.005», "e/2", some 10⟩, rules := [{ kind := .duty, who := "hearing official", what := "notify debtor of in-person hearing details", when := "after debtor requests hearing", quote := "notify the debtor of" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.005», "e/3", some 11⟩, rules := [{ kind := .duty, who := "hearing official", what := "notify debtor of written hearing deadline", when := "after debtor requests hearing", quote := "notify the debtor of" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.005», "f/1", some 13⟩, rules := [{ kind := .duty, who := "GSA", what := "establish existence and/or amount of debt", quote := "burden of establishing the existence and/or amount" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.005», "f/2", some 14⟩, rules := [{ kind := .duty, who := "debtor", what := "prove no debt or incorrect amount", cond := ["debtor disputes existence or amount"], quote := "debtor must prove by a preponderance" },
-        { kind := .permission, who := "debtor", what := "present evidence repayment terms unlawful or hardship", quote := "debtor may present evidence that the terms" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.005», "g", some 15⟩, rules := [{ kind := .duty, who := "hearing official", what := "arrange and maintain written hearing transcript", quote := "arrange and maintain a written transcript" },
-        { kind := .duty, who := "GSA", what := "make transcript available to either party", cond := ["appeal under APA"], refs := [⟨UsLaw.Usc.T5.«s701», "", none⟩, ⟨UsLaw.Usc.T5.«s706», "", none⟩], quote := "transcript will be made available to either" },
-        { kind := .duty, who := "GSA", what := "bear charges for taking transcript", quote := "associated with the taking of the transcript" },
-        { kind := .exemption, who := "GSA", what := "hearing need not be formal evidentiary-type", quote := "not required to be a formal evidentiary-type" },
-        { kind := .duty, who := "witness", what := "testify under oath or affirmation", scope := "oral hearings", quote := "testify in oral hearings will do so" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.005», "h", some 16⟩, rules := [{ kind := .duty, who := "hearing official", what := "issue written decision opinion", when := "within 60 days of hearing request", quote := "issue a written opinion stating his or" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.005», "h/1", some 17⟩, rules := [{ kind := .prohibition, who := "GSA", what := "issue withholding order", cond := ["decision not rendered within 60 days"], when := "until hearing held and decision rendered", quote := "GSA will not issue a withholding order" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.005», "h/2", some 18⟩, rules := [{ kind := .duty, who := "GSA", what := "suspend previously issued withholding order", cond := ["decision not rendered within 60 days"], when := "beginning 61st day after request receipt", quote := "Agency will suspend the withholding order" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.005», "h/2/i", some 19⟩, rules := [{ kind := .duty, who := "hearing official", what := "include facts findings and analysis in decision", quote := "written decision will include" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.005», "h/3", some 20⟩, rules := [{ kind := .duty, who := "hearing official", what := "include repayment schedule terms if applicable", quote := "terms of any repayment schedules, if applicable" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.005», "j", some 21⟩, rules := [{ kind := .effect, who := "hearing official's decision", what := "final Agency action for judicial review", refs := [⟨UsLaw.Usc.T5.«s701», "", none⟩], quote := "decision will be the final Agency action" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.005», "k", some 22⟩, rules := [{ kind := .effect, who := "debtor", what := "deemed to have waived right to appear", cond := ["debtor fails to appear without good cause"], refs := [⟨UsLaw.Cfr.T41.«s105-57.005», "e", some 8⟩], quote := "deemed to have waived his or her" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
-
-noncomputable def c_s105_57_006 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-57.006»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.006», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.006», "a/1", some 1⟩, rules := [{ kind := .duty, who := "GSA", what := "send garnishment forms to employer", exc := ["justified delay or cancellation"], when := "within 30 days after hearing deadline", refs := [⟨UsLaw.Cfr.T41.«s105-57.004», "a", some 0⟩], quote := "Agency will send, by first class mail" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.006», "a/2", some 2⟩, rules := [{ kind := .duty, who := "GSA", what := "send garnishment forms to employer", exc := ["justified delay or cancellation"], when := "within 30 days after final decision", quote := "Agency will send, by first class mail" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.006», "b", some 3⟩, rules := [{ kind := .duty, who := "GSA", what := "include Administrator signature and necessary info", quote := "order sent to the employer under paragraph" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.006», "c", some 4⟩, rules := [{ kind := .duty, who := "GSA", what := "retain copy of evidence of service", quote := "GSA will retain a copy of the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s105_57_007 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-57.007»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.007», "", none⟩, rules := [{ kind := .duty, who := "employer", what := "complete and return SF 329D to GSA", when := "within timeframe in form instructions", quote := "employer must complete and return the SF" }] }],
-    worded := [none] }
-
-noncomputable def c_s105_57_008 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-57.008»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.008», "a", some 0⟩, rules := [{ kind := .duty, who := "employer", what := "deduct garnishment amount each pay period", refs := [⟨UsLaw.Cfr.T41.«s105-57.008», "b", some 1⟩], quote := "employer shall deduct from all disposable pay" },
-        { kind := .permission, who := "employer", what := "use SF 329C to calculate deduction amount", quote := "employer may use the SF 329C" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.008», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.008», "b/1", some 2⟩, rules := [{ kind := .effect, who := "garnishment amount", what := "lesser of 15% disposable pay or b/2", amt := "up to 15 percent of disposable pay", refs := [⟨UsLaw.Cfr.T41.«s105-57.008», "b/2", some 3⟩, ⟨UsLaw.Cfr.T41.«s105-57.008», "c", some 4⟩, ⟨UsLaw.Cfr.T41.«s105-57.008», "d", some 10⟩], quote := "amount indicated on the garnishment order" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.008», "b/2", some 3⟩, rules := [{ kind := .effect, who := "garnishment amount", what := "lesser of b/1 or excess over thirty times minimum wage", refs := [⟨UsLaw.Cfr.T41.«s105-57.008», "b/1", some 2⟩, ⟨UsLaw.Usc.T15.«s1673», "a/2", some 2⟩, ⟨UsLaw.Cfr.T29.«s870.10», "", none⟩, ⟨UsLaw.Cfr.T41.«s105-57.008», "c", some 4⟩, ⟨UsLaw.Cfr.T41.«s105-57.008», "d", some 10⟩], quote := "amount set forth in 15 U.S.C." }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.008», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.008», "c/1", some 5⟩, rules := [{ kind := .effect, who := "withholding order under part", what := "priority over later-served orders", exc := ["otherwise provided by Federal law", "family support"], refs := [⟨UsLaw.Cfr.T41.«s105-57.008», "b", some 1⟩], quote := "have priority over other withholding orders" },
-        { kind := .effect, who := "family support withholding order", what := "priority over withholding orders under part", quote := "family support will have priority over withholding" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.008», "c/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.008», "c/2/i", some 7⟩, rules := [{ kind := .effect, who := "garnishment amount", what := "lesser of b or c/2/ii", cond := ["prior order or family support order served"], refs := [⟨UsLaw.Cfr.T41.«s105-57.008», "b", some 1⟩, ⟨UsLaw.Cfr.T41.«s105-57.008», "c/2/ii", some 8⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.008», "c/2/ii", some 8⟩, rules := [{ kind := .effect, who := "garnishment amount", what := "lesser of b or 25% disposable pay less priority amounts", cond := ["prior order or family support order served"], amt := "25 percent of disposable pay", refs := [⟨UsLaw.Cfr.T41.«s105-57.008», "b", some 1⟩, ⟨UsLaw.Cfr.T41.«s105-57.008», "c/2/i", some 7⟩], quote := "25 percent of the debtor's disposable" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.008», "c/3", some 9⟩, rules := [{ kind := .power, who := "GSA", what := "issue multiple withholding orders", cond := ["total does not exceed paragraph (b) limit"], refs := [⟨UsLaw.Cfr.T41.«s105-57.008», "b", some 1⟩], quote := "Agency may issue multiple withholding orders" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.008», "d", some 10⟩, rules := [{ kind := .permission, who := "employer", what := "withhold greater amount upon debtor written consent", refs := [⟨UsLaw.Cfr.T41.«s105-57.008», "b", some 1⟩, ⟨UsLaw.Cfr.T41.«s105-57.008», "c", some 4⟩], quote := "greater than that set forth in paragraphs" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.008», "e", some 11⟩, rules := [{ kind := .duty, who := "employer", what := "promptly pay withheld amounts to GSA", quote := "employer shall promptly pay to GSA all" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.008», "f", some 12⟩, rules := [{ kind := .exemption, who := "employer", what := "need not vary normal pay cycles", quote := "not be required to vary its normal" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.008», "g", some 13⟩, rules := [{ kind := .effect, who := "employee assignment or allotment", what := "void to extent interfering with order", exc := ["pursuant to family support order"], quote := "assignment or allotment by an employee of" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.008», "h", some 14⟩, rules := [{ kind := .duty, who := "employer", what := "withhold appropriate amount each pay period", when := "until notification from GSA to discontinue", quote := "employer will withhold the appropriate amount" },
-        { kind := .permission, who := "employer", what := "begin deductions on second payday", cond := ["first payday within 10 days of receipt"], quote := "employer may begin deductions on the second" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.008», "h/i", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.008», "h/i/1", some 16⟩, rules := [{ kind := .effect, who := "garnishment payment", what := "applied first to outstanding penalties", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.008», "h/i/2", some 17⟩, rules := [{ kind := .effect, who := "garnishment payment", what := "applied second to GSA administrative costs", quote := "To administrative costs incurred by GSA" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.008», "h/i/3", some 18⟩, rules := [{ kind := .effect, who := "garnishment payment", what := "applied third to accrued interest", quote := "To interest accrued on the debt" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.008», "h/i/4", some 19⟩, rules := [{ kind := .effect, who := "garnishment payment", what := "applied fourth to outstanding principal", quote := "To outstanding principal." }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s105_57_009 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-57.009»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.009», "", none⟩, rules := [{ kind := .prohibition, who := "GSA", what := "garnish wages of involuntarily separated debtor", when := "until reemployed continuously for 12 months", quote := "GSA will not garnish the wages" },
-        { kind := .duty, who := "debtor", what := "inform GSA of involuntary separation circumstances", quote := "debtor has the burden of informing GSA" }] }],
-    worded := [none] }
-
-noncomputable def c_s105_57_010 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-57.010»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.010», "a", some 0⟩, rules := [{ kind := .permission, who := "debtor", what := "request GSA review of garnished amount", when := "at any time", quote := "may, at any time, request a" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.010», "b", some 1⟩, rules := [{ kind := .duty, who := "debtor", what := "submit basis and documentation of financial hardship", refs := [⟨UsLaw.Cfr.T41.«s105-57.010», "a", some 0⟩], quote := "debtor requesting a review under paragraph (a)" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.010», "c", some 2⟩, rules := [{ kind := .duty, who := "GSA", what := "downwardly adjust garnished amount", cond := ["financial hardship is found"], quote := "GSA will downwardly adjust, by an" },
-        { kind := .duty, who := "GSA", what := "notify employer of withholding adjustments", quote := "GSA will notify the employer of any" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s105_57_011 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-57.011»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.011», "a", some 0⟩, rules := [{ kind := .duty, who := "GSA", what := "send employer notice to discontinue withholding", when := "once debt fully recovered", quote := "Agency will send the debtor's employer" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.011», "b", some 1⟩, rules := [{ kind := .duty, who := "GSA", what := "review debtors' accounts", when := "at least annually", quote := "least annually, GSA will review its" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s105_57_012 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-57.012»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.012», "", none⟩, rules := [{ kind := .prohibition, who := "employer", what := "discharge, refuse to employ, or discipline debtor", refs := [⟨UsLaw.Usc.T31.«s3720D», "e", some 18⟩], quote := "employer may not discharge, refuse to employ" }] }],
-    worded := [none] }
-
-noncomputable def c_s105_57_013 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-57.013»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.013», "a", some 0⟩, rules := [{ kind := .duty, who := "GSA", what := "promptly refund administrative garnishment collections", cond := ["hearing official determines debt not legally owing"], refs := [⟨UsLaw.Cfr.T41.«s105-57.005», "", none⟩], quote := "GSA will promptly refund any amount collected" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.013», "b", some 1⟩, rules := [{ kind := .effect, who := "refund under part", what := "non-interest bearing", exc := ["required by Federal law or contract"], quote := "refunds under this part will not bear" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s105_57_014 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-57.014»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.014», "", none⟩, rules := [{ kind := .power, who := "GSA", what := "sue employer for unwithheld amounts plus costs", refs := [⟨UsLaw.Cfr.T41.«s105-57.006», "", none⟩, ⟨UsLaw.Cfr.T41.«s105-57.008», "", none⟩], quote := "GSA may sue any employer for any" },
-        { kind := .prohibition, who := "GSA", what := "file suit before termination of collection action", exc := ["earlier filing necessary for statute of limitations"], quote := "suit may not be filed before the" },
-        { kind := .definition, who := "termination of the collection action", what := "GSA termination under FCCS or non-payment for 1 year", quote := "“termination of the collection action” occurs when" }] }],
-    worded := [none] }
-
-noncomputable def c_s105_60_000 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-60.000»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.000», "", none⟩, rules := [{ kind := .purpose, who := "GSA", what := "rules for processing FOIA requests", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩, ⟨UsLaw.Usc.T5.«s552a», "", none⟩], quote := "part contains the rules that the U.S." }] }],
-    worded := [none] }
-
-noncomputable def c_s105_60_100 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-60.100»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.100», "", none⟩, rules := [{ kind := .duty, who := "GSA", what := "determine, post, index, and review public records", refs := [⟨UsLaw.Usc.T5.«s552», "a/2", some 7⟩], quote := "GSA is responsible for determining which" },
-        { kind := .duty, who := "GSA", what := "maintain FOIA Requester Service Center and Public Liaison", quote := "GSA maintains a FOIA Requester Service" }] }],
-    worded := [none] }
-
-noncomputable def c_s105_60_1001 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-60.1001»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.1001», "a", some 0⟩, rules := [{ kind := .purpose, who := "GSA", what := "establishes instructions for responses to demands in proceedings", quote := "this subpart establishes instructions and procedures" },
-        { kind := .exemption, who := "GSA current or former employee", what := "instructions do not apply to congressional or grand jury demands", quote := "Nothing in these instructions applies to responses" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.1001», "b", some 1⟩, rules := [{ kind := .effect, who := "party against GSA", what := "creates no substantive or procedural right enforceable at law", quote := "not intended and does not, and may" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s105_60_1002 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-60.1002»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.1002», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.1002», "a", some 0⟩, rules := [{ kind := .definition, who := "Material", what := "document, record, file, data, or tangible item possessed by GSA", quote := "Material means any document, record, file" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.1002», "b", some 1⟩, rules := [{ kind := .definition, who := "Information", what := "knowledge or facts contained in material or acquired through official status", quote := "Information means any knowledge or facts" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.1002», "c", some 2⟩, rules := [{ kind := .definition, who := "Demand", what := "subpoena, order, or similar demand served on current or former employee", quote := "Demand means any subpoena, order, or" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.1002», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.1002», "d/1", some 4⟩, rules := [{ kind := .power, who := "Counsel to the Inspector General", what := "approve or deny demands for OIG material, information, or testimony", quote := "Counsel to the Inspector General for material" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.1002», "d/2", some 5⟩, rules := [{ kind := .power, who := "Counsel to the GSA Board of Contract Appeals", what := "approve or deny demands for BCA material, information, or testimony", quote := "Counsel to the GSA Board of Contract" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.1002», "d/3", some 6⟩, rules := [{ kind := .power, who := "GSA General Counsel, Associate General Counsel(s) or Regional Counsel", what := "approve or deny demands not covered by paragraphs (d)(1) and (2)", refs := [⟨UsLaw.Cfr.T41.«s105-60.1002», "d/1", some 4⟩, ⟨UsLaw.Cfr.T41.«s105-60.1002», "d/2", some 5⟩], quote := "GSA General Counsel, Associate General Counsel(s)" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s105_60_1003 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-60.1003»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.1003», "a", some 0⟩, rules := [{ kind := .power, who := "Administrator and specified GSA officials", what := "only personnel authorized to accept service of subpoena or demand", quote := "only GSA personnel authorized to accept service" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.1003», "b", some 1⟩, rules := [{ kind := .duty, who := "present or former GSA employee", what := "inform server of non-authorization and refer to authorized official", cond := ["not authorized to accept service"], refs := [⟨UsLaw.Cfr.T41.«s105-60.1003», "a", some 0⟩], quote := "shall respectfully inform the process server" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.1003», "c", some 2⟩, rules := [{ kind := .duty, who := "Regional Administrator or Regional Counsel", what := "notify General Counsel of demand raising policy concerns or multi-regional", quote := "shall notify the General Counsel of a" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s105_60_1004 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-60.1004»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.1004», "", none⟩, rules := [{ kind := .prohibition, who := "current or former GSA employee", what := "produce material or disclose information without prior approval of Appropriate Authority", quote := "No current or former GSA employee shall" }] }],
-    worded := [none] }
-
-noncomputable def c_s105_60_1005 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-60.1005»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.1005», "a", some 0⟩, rules := [{ kind := .duty, who := "current or former GSA employee", what := "immediately notify Appropriate Authority through supervisor or former office", when := "service of demand is attempted", quote := "employee or former employee shall immediately notify" },
-        { kind := .duty, who := "supervisor", what := "notify the Appropriate Authority upon attempted service of demand", quote := "supervisor shall notify the Appropriate Authority." },
-        { kind := .duty, who := "OIG regional employee or former employee", what := "notify Counsel to Inspector General through supervisor or field office", quote := "Counsel to the Inspector General shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.1005», "b", some 1⟩, rules := [{ kind := .duty, who := "Appropriate Authority", what := "require party seeking material or testimony provide affidavit, declaration, or plan", exc := ["Appropriate Authority waives requirement"], refs := [⟨UsLaw.Cfr.T41.«s105-60.1005», "c/1", some 3⟩, ⟨UsLaw.Cfr.T41.«s105-60.1005», "c/2", some 4⟩, ⟨UsLaw.Cfr.T41.«s105-60.1005», "c/3", some 5⟩], quote := "Appropriate Authority shall require that the party" },
-        { kind := .power, who := "Appropriate Authority", what := "waive affidavit or plan requirement for proceedings involving GSA or US", refs := [⟨UsLaw.Cfr.T41.«s105-60.1005», "c/1", some 3⟩, ⟨UsLaw.Cfr.T41.«s105-60.1005», "c/2", some 4⟩, ⟨UsLaw.Cfr.T41.«s105-60.1005», "c/3", some 5⟩], quote := "Appropriate Authority may waive this requirement" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.1005», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Appropriate Authority", what := "require detailed summary of testimony and relevance by affidavit or statement", cond := ["oral testimony is sought by demand"], quote := "Appropriate Authority shall require the party seeking" },
-        { kind := .effect, who := "current or former GSA employee", what := "testimony authorization limited to scope of demand summarized in statement", quote := "authorization for the testimony of a current" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.1005», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Appropriate Authority", what := "require detailed summary of information and relevance by affidavit or statement", cond := ["non-oral information is sought by demand"], quote := "Appropriate Authority shall require the party seeking" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.1005», "c/3", some 5⟩, rules := [{ kind := .power, who := "Appropriate Authority", what := "require plan or other information regarding all reasonably foreseeable demands", quote := "Appropriate Authority may require a plan or" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.1005», "d", some 6⟩, rules := [{ kind := .duty, who := "Appropriate Authority", what := "notify employee, supervisor, and others whether disclosure or production authorized", quote := "Appropriate Authority will notify the current or" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.1005», "e", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.1005», "e/1", some 8⟩, rules := [{ kind := .duty, who := "Appropriate Authority", what := "consider whether disclosure or production appropriate under proceeding's procedural rules", quote := "Whether disclosure or production is appropriate under" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.1005», "e/2", some 9⟩, rules := [{ kind := .duty, who := "Appropriate Authority", what := "consider relevance of testimony or documents to proceedings", quote := "relevance of the testimony or documents to" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.1005», "e/3", some 10⟩, rules := [{ kind := .duty, who := "Appropriate Authority", what := "consider impact of relevant substantive law concerning applicable privileges", quote := "impact of the relevant substantive law concerning" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.1005», "e/4", some 11⟩, rules := [{ kind := .duty, who := "Appropriate Authority", what := "consider information provided by issuer of demand pursuant to (b)-(c)", refs := [⟨UsLaw.Cfr.T41.«s105-60.1005», "b", some 1⟩, ⟨UsLaw.Cfr.T41.«s105-60.1005», "c/1", some 3⟩, ⟨UsLaw.Cfr.T41.«s105-60.1005», "c/2", some 4⟩, ⟨UsLaw.Cfr.T41.«s105-60.1005», "c/3", some 5⟩], quote := "information provided by the issuer of the" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.1005», "e/5", some 12⟩, rules := [{ kind := .duty, who := "Appropriate Authority", what := "consider steps taken by demand issuer to minimize GSA burden", quote := "steps taken by the issuer of the" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.1005», "e/6", some 13⟩, rules := [{ kind := .duty, who := "Appropriate Authority", what := "consider impact on pending or potential litigation involving GSA or US", quote := "impact on pending or potential litigation involving" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.1005», "e/7", some 14⟩, rules := [{ kind := .duty, who := "Appropriate Authority", what := "consider burden on GSA in consultation with affected component head", quote := "consultation with the head of the GSA" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.1005», "e/8", some 15⟩, rules := [{ kind := .duty, who := "Appropriate Authority", what := "consider additional factors unique to particular demand or proceeding", quote := "Any additional factors unique to a particular" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.1005», "f", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.1005», "f/1", some 17⟩, rules := [{ kind := .prohibition, who := "Appropriate Authority", what := "approve disclosure or production violating statute or regulation", quote := "shall not approve a disclosure or production" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.1005», "f/2", some 18⟩, rules := [{ kind := .prohibition, who := "Appropriate Authority", what := "approve disclosure of classified information", exc := ["appropriately declassified by originating agency"], quote := "Reveal classified information, unless appropriately declassified" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.1005», "f/3", some 19⟩, rules := [{ kind := .prohibition, who := "Appropriate Authority", what := "approve disclosure of confidential source or informant", exc := ["investigative agency and source consent"], quote := "Reveal a confidential source or informant, unless" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.1005», "f/4", some 20⟩, rules := [{ kind := .prohibition, who := "Appropriate Authority", what := "approve disclosure of law enforcement records interfering with proceedings", quote := "Reveal records or information compiled for law" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.1005», "f/5", some 21⟩, rules := [{ kind := .prohibition, who := "Appropriate Authority", what := "approve disclosure of trade secrets or confidential financial data without consultation", quote := "Reveal trade secrets or commercial or financial" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.1005», "f/6", some 22⟩, rules := [{ kind := .prohibition, who := "Appropriate Authority", what := "approve disclosure contrary to recognized privilege", quote := "Be contrary to a recognized privilege." }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.1005», "g", some 23⟩, rules := [{ kind := .duty, who := "Appropriate Authority", what := "communicate determination in writing to demand issuer and employees expeditiously", quote := "Appropriate Authority's determination, including any reasons" },
-        { kind := .duty, who := "Appropriate Authority", what := "coordinate determination with DOJ when GSA or US represented by DOJ", quote := "determination shall be coordinated with DOJ which" },
-        { kind := .power, who := "DOJ", what := "respond to issuer of subpoena or demand in lieu of Appropriate Authority", quote := "DOJ which may respond to the issuer" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
-
-noncomputable def c_s105_60_1006 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-60.1006»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.1006», "a", some 0⟩, rules := [{ kind := .duty, who := "designated GSA attorney", what := "appear with employee and furnish instructions to authority", when := "response required before Appropriate Authority decision", quote := "attorney designated by the Appropriate Authority for" },
-        { kind := .duty, who := "designated GSA attorney", what := "inform authority of prompt consideration referral and request stay", quote := "attorney shall inform the court or other" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.1006», "b", some 1⟩, rules := [{ kind := .duty, who := "designated GSA attorney", what := "coordinate GSA response with DOJ Civil Division or US Attorney", quote := "designated GSA attorney shall coordinate GSA's" },
-        { kind := .power, who := "designated GSA attorney", what := "request DOJ or Assistant US Attorney appear with employee", quote := "may request that a DOJ or Assistant" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.1006», "c", some 2⟩, rules := [{ kind := .duty, who := "employee or former employee", what := "request demanding authority for sufficient time to obtain counsel advice", when := "immediate demand precludes appearance of attorney", quote := "employee or former employee shall respectfully make" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s105_60_1007 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-60.1007»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.1007», "", none⟩, rules := [{ kind := .duty, who := "employee or former employee", what := "respectfully decline to comply citing instructions and Touhy decision", cond := ["authority declines stay or orders compliance irrespective of instructions"], refs := [⟨UsLaw.Cfr.T41.«s105-60.1006», "", none⟩], quote := "employee or former employee upon whom the" }] }],
-    worded := [none] }
-
-noncomputable def c_s105_60_1008 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-60.1008»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.1008», "a", some 0⟩, rules := [{ kind := .duty, who := "current employee witness", what := "ensure receipt of witness fees and expenses in consultation with Authority", quote := "employee who appears as a witness pursuant" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.1008», "b", some 1⟩, rules := [{ kind := .duty, who := "GSA employee", what := "dispose of witness fees and reimbursement per Federal employee rules", quote := "Witness fees and reimbursement for expenses received" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.1008», "c", some 2⟩, rules := [{ kind := .effect, who := "GSA", what := "reimbursement for material production determined by rules applicable to proceedings", quote := "Reimbursement to the GSA for costs associated" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s105_60_200 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-60.200»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.200», "a", some 0⟩, rules := [{ kind := .duty, who := "requester", what := "file request via FOIAonline", quote := "requester shall file their request to the" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.200», "b", some 1⟩, rules := [{ kind := .duty, who := "requester", what := "submit request via mail, fax, or email", cond := ["FOIAonline submission not reasonably possible"], quote := "requester shall submit their request via U.S." }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.200», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.200», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.200», "c/1/i", some 4⟩, rules := [{ kind := .duty, who := "requester", what := "provide full name with honorific", quote := "Full name with honorific" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.200», "c/1/ii", some 5⟩, rules := [{ kind := .duty, who := "requester", what := "provide complete mailing address", quote := "Complete mailing address; and" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.200», "c/1/iii", some 6⟩, rules := [{ kind := .duty, who := "requester", what := "provide telephone number", quote := "Telephone number." }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.200», "c/2", some 7⟩, rules := [{ kind := .effect, who := "contact info requirements", what := "apply to electronic and mail requests", refs := [⟨UsLaw.Cfr.T41.«s105-60.200», "c/1", some 3⟩], quote := "requirement is applicable to both FOIA requests" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.200», "c/3", some 8⟩, rules := [{ kind := .permission, who := "requester", what := "provide personal or business email address", quote := "recommends the requester provide a personal/business email" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.200», "d", some 9⟩, rules := [{ kind := .duty, who := "requester", what := "verify identity for requests about self", refs := [⟨UsLaw.Cfr.T41.«s105-60.200», "e", some 10⟩], quote := "comply with the verification of identity requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.200», "e", some 10⟩, rules := [{ kind := .permission, who := "requester", what := "access another's records via authorization or death proof", refs := [⟨UsLaw.Usc.T28.«s1746», "", none⟩], quote := "requester may receive access to the requested" },
-        { kind := .power, who := "GSA", what := "require additional identity or consent verification", quote := "GSA can require a requester to supply" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s105_60_201 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-60.201»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.201», "a", some 0⟩, rules := [{ kind := .duty, who := "requester", what := "describe sought records in sufficient detail", quote := "Requesters shall describe the records sought in" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.201», "b", some 1⟩, rules := [{ kind := .permission, who := "requester", what := "contact Service Center or Public Liaison for assistance", quote := "requesters may contact the GSA FOIA" },
-        { kind := .duty, who := "GSA", what := "inform requester of needed information or insufficiency", cond := ["request does not reasonably describe records"], quote := "GSA shall inform the requester what additional" },
-        { kind := .permission, who := "requester", what := "discuss request with GIS or Public Liaison", quote := "Requesters who are attempting to reformulate" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.201», "c", some 2⟩, rules := [{ kind := .power, who := "GSA", what := "close unperfected request", when := "10 business days after notification", refs := [⟨UsLaw.Usc.T5.«s552», "a/6/A", some 64⟩], quote := "GSA may close an unperfected request" },
-        { kind := .definition, who := "perfected FOIA request", what := "request adequately describing records satisfying regulations and fees", quote := "perfected FOIA request is a FOIA request" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.201», "d", some 3⟩, rules := [{ kind := .permission, who := "requester", what := "specify paper or electronic record format preference", quote := "Requesters may specify whether they prefer" },
-        { kind := .duty, who := "GSA", what := "accommodate requested form", cond := ["record is readily reproducible in that form"], quote := "GSA shall accommodate the request if the" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s105_60_300 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-60.300»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.300», "a", some 0⟩, rules := [{ kind := .duty, who := "GSA FOIA Requester Service Center", what := "manage all GSA records requests", quote := "FOIA Requester Service Center is responsible" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.300», "b", some 1⟩, rules := [{ kind := .duty, who := "GSA FOIA Requester Service Center", what := "determine whether requested records reside in GSA", quote := "Service Center shall determine whether the" },
-        { kind := .duty, who := "GSA FOIA Requester Service Center", what := "make good faith effort to redirect requester", cond := ["GSA does not own requested records"], quote := "make a good faith effort to redirect" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.300», "c", some 2⟩, rules := [{ kind := .duty, who := "GSA FOIA Requester Service Center", what := "coordinate with GSA components to fulfill request", cond := ["GSA possesses requested records"], refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "work in coordination with the appropriate GSA" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s105_60_301 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-60.301»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.301», "a", some 0⟩, rules := [{ kind := .duty, who := "GSA", what := "communicate electronically via FOIAonline and/or email", quote := "GSA shall communicate with requesters electronically" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.301», "b", some 1⟩, rules := [{ kind := .duty, who := "GSA", what := "send acknowledgment letter", when := "within 2 business days of receipt", quote := "send requesters an acknowledgement letter within 2" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.301», "c", some 2⟩, rules := [{ kind := .effect, who := "FOIAonline", what := "automatically generates tracking number", quote := "system automatically generates a tracking number" },
-        { kind := .duty, who := "GSA", what := "include tracking number in acknowledgement letter", quote := "tracking number shall be included in the" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.301», "d", some 3⟩, rules := [{ kind := .duty, who := "GSA FOIA Requester Service Center", what := "upload request into FOIAonline and communicate tracking number", when := "upon receiving non-FOIAonline request", quote := "FOIA Requester Service Center shall immediately" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s105_60_302 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-60.302»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.302», "a", some 0⟩, rules := [{ kind := .duty, who := "GSA", what := "provide an estimated date for response to requester", quote := "GSA shall provide an estimated date" },
-        { kind := .permission, who := "GSA", what := "provide an interim response on a rolling basis", cond := ["request involves voluminous material or multiple locations"], quote := "GSA may provide an interim response" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.302», "b", some 1⟩, rules := [{ kind := .duty, who := "GSA", what := "include only records possessed when perfected request received", exc := ["another date is used and informed"], quote := "the agency shall include only the records" },
-        { kind := .duty, who := "GSA", what := "inform requester accordingly", cond := ["any other date is used"], quote := "GSA shall inform the requester accordingly" },
-        { kind := .effect, who := "record excluded under 5 U.S.C. 552(c)", what := "not considered responsive to a request", refs := [⟨UsLaw.Usc.T5.«s552», "c", some 133⟩], quote := "is not considered responsive to a request" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.302», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.302», "c/1", some 3⟩, rules := [{ kind := .exemption, who := "GSA", what := "not required to answer questions or interrogatories", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "Answer questions or interrogatories posed as" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.302», "c/2", some 4⟩, rules := [{ kind := .exemption, who := "GSA", what := "not required to issue guidance or opinions", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "Issue guidance/or opinions" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.302», "c/3", some 5⟩, rules := [{ kind := .exemption, who := "GSA", what := "not required to analyze or interpret documents", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "Analyze and/or interpret documents for a" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.302», "c/4", some 6⟩, rules := [{ kind := .exemption, who := "GSA", what := "not required to create records", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "Create records" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.302», "c/5", some 7⟩, rules := [{ kind := .exemption, who := "GSA", what := "not required to conduct research", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "Conduct research" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.302», "c/6", some 8⟩, rules := [{ kind := .exemption, who := "GSA", what := "not required to initiate investigations", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "Initiate investigations" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.302», "d", some 9⟩, rules := [{ kind := .power, who := "GSA Administrator, Chief FOIA Officer, and delegates", what := "grant or deny requests for GSA records", quote := "are authorized to grant or deny" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s105_60_303 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-60.303»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.303», "a", some 0⟩, rules := [{ kind := .duty, who := "GSA", what := "handle consultations and referrals by other agency's receipt date", quote := "All consultations and referrals received by GSA" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.303», "b", some 1⟩, rules := [{ kind := .power, who := "GSA", what := "establish agreements with other agencies eliminating consultations referrals", quote := "GSA may establish agreements with other agencies" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.303», "c", some 2⟩, rules := [{ kind := .duty, who := "GSA", what := "determine if another agency better able to determine releasability", quote := "GSA shall determine whether another agency" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.303», "c/1", some 3⟩, rules := [{ kind := .duty, who := "GSA", what := "typically consult with originating agency prior to release determination", quote := "GSA should typically consult with that other" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.303», "c/2/i", some 5⟩, rules := [{ kind := .duty, who := "GSA", what := "refer response responsibility to agency having primary responsibility", exc := ["jointly agreed to handle as consultation"], quote := "GSA shall refer the responsibility for responding" },
-        { kind := .permission, who := "GSA", what := "handle responsive record as consultation", cond := ["GSA and originating agency jointly agree"], quote := "responsive record(s) may be handled as" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.303», "c/2/ii", some 6⟩, rules := [{ kind := .duty, who := "GSA", what := "maintain documentation of referral to other agency", cond := ["GSA refers any response responsibility"], quote := "GSA shall maintain documentation that the referral" },
-        { kind := .duty, who := "GSA", what := "notify requester of referral with agency contact info", cond := ["GSA refers any response responsibility"], quote := "shall notify the requester of the referral" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.303», "c/2/iii", some 7⟩, rules := [{ kind := .duty, who := "GSA", what := "treat records meeting harm criteria as consultation", cond := ["disclosure of receiving agency identity harms protected interest"], quote := "Records meeting these criteria shall be treated" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.303», "c/2/iv", some 8⟩, rules := [{ kind := .duty, who := "GSA", what := "coordinate with originating agency for its views", cond := ["disclosure of receiving agency identity harms protected interest"], quote := "GSA should coordinate with the originating agency" },
-        { kind := .duty, who := "GSA", what := "convey release determination for coordinated record to requester", quote := "determination for the record that is the" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.303», "c/4/i", some 10⟩, rules := [{ kind := .duty, who := "GSA", what := "determine whether classified information is currently and properly classified", when := "on receipt of request involving classified information", quote := "GSA shall determine whether the information is" },
-        { kind := .duty, who := "GSA", what := "refer request to agency that classified or should consider", cond := ["record contains information classified by another agency"], quote := "GSA shall refer request for records to" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.303», "c/4/ii", some 11⟩, rules := [{ kind := .duty, who := "GSA", what := "refer response responsibility to agency that classified information", cond := ["records contain derivatively classified information"], quote := "GSA shall refer the responsibility for responding" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 10, some 11] }
-
-noncomputable def c_s105_60_304 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-60.304»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.304», "a", some 0⟩, rules := [{ kind := .duty, who := "GSA FOIA Requester Service Center", what := "begin processing request for records", when := "upon receipt of perfected request", quote := "Service Center shall begin processing the request" },
-        { kind := .duty, who := "GSA", what := "inform requester of determination within 20 business days", exc := ["negotiated different timeframe based on scope and effort"], refs := [⟨UsLaw.Usc.T5.«s552», "a/6/A/i", some 65⟩], quote := "GSA has 20 business days (excluding" },
-        { kind := .right, who := "requester", what := "seek judicial review in U.S. District Court", cond := ["response not received within statutory timeframe"], quote := "requester may seek judicial review in the" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.304», "b", some 1⟩, rules := [{ kind := .duty, who := "GSA", what := "respond to FOIA requests by order of receipt", scope := "to greatest extent practicable", quote := "GSA shall to the greatest extent practicable" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.304», "c", some 2⟩, rules := [{ kind := .duty, who := "GSA", what := "designate specific track for expedited processing requests", refs := [⟨UsLaw.Cfr.T41.«s105-60.306», "", none⟩], quote := "GSA shall designate a specific track for" },
-        { kind := .power, who := "GSA", what := "designate additional processing tracks distinguishing simple and complex", quote := "GSA may also designate additional processing tracks" },
-        { kind := .duty, who := "GSA", what := "advise requesters of processing track upon request", quote := "GSA shall advise requesters of the track" },
-        { kind := .permission, who := "GSA", what := "offer requester opportunity to narrow or modify requests", quote := "when appropriate, offer the requester an opportunity" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.304», "d", some 3⟩, rules := [{ kind := .power, who := "GSA", what := "aggregate requests for same or similar information", cond := ["submitted by requester or group acting in concert"], quote := "GSA may aggregate requests in cases where" },
-        { kind := .prohibition, who := "GSA", what := "aggregate multiple requests for unrelated subject matters", quote := "GSA cannot aggregate multiple requests for unrelated" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s105_60_305 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-60.305»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.305», "", none⟩, rules := [{ kind := .duty, who := "GSA", what := "notify requester of unusual circumstances and estimated completion date", cond := ["GSA cannot meet statutory time limit", "unusual circumstances exist"], when := "before expiration of 20-day statutory time period", quote := "GSA shall, before expiration of the 20-day" },
-        { kind := .duty, who := "GSA", what := "provide opportunity to modify request or arrange alternative time", cond := ["extension of time anticipated to exceed 10 days"], quote := "GSA shall provide the requester with an" },
-        { kind := .duty, who := "GSA", what := "make available FOIA Public Liaison", cond := ["extension anticipated to exceed 10 business days"], quote := "GSA shall make available its FOIA Public" },
-        { kind := .duty, who := "GSA", what := "alert requesters to availability of OGIS dispute resolution services", quote := "GSA shall also alert requesters to the" }] }],
-    worded := [none] }
-
-noncomputable def c_s105_60_306 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-60.306»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.306», "a", some 0⟩, rules := [{ kind := .right, who := "requester", what := "make request for expedited processing at any time", quote := "expedited processing may be made at any" },
-        { kind := .duty, who := "requester", what := "reasonably describe records sought", quote := "the request shall reasonably describe the records" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.306», "b", some 1⟩, rules := [{ kind := .duty, who := "requester seeking expedited processing", what := "submit certified statement explaining basis under c/1 through c/4", refs := [⟨UsLaw.Cfr.T41.«s105-60.306», "c/1", some 3⟩, ⟨UsLaw.Cfr.T41.«s105-60.306», "c/2", some 4⟩, ⟨UsLaw.Cfr.T41.«s105-60.306», "c/3", some 5⟩, ⟨UsLaw.Cfr.T41.«s105-60.306», "c/4", some 6⟩], quote := "shall submit a statement with their FOIA" },
-        { kind := .power, who := "GSA", what := "waive formal certification requirement", quote := "GSA may waive the formal certification requirement" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.306», "c", some 2⟩, rules := [{ kind := .power, who := "GSA", what := "process requests and appeals on an expedited basis", cond := ["circumstances meet c/1, c/2, c/3, or c/4"], refs := [⟨UsLaw.Cfr.T41.«s105-60.306», "c/1", some 3⟩, ⟨UsLaw.Cfr.T41.«s105-60.306», "c/2", some 4⟩, ⟨UsLaw.Cfr.T41.«s105-60.306», "c/3", some 5⟩, ⟨UsLaw.Cfr.T41.«s105-60.306», "c/4", some 6⟩], quote := "GSA may process requests and appeals on" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.306», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.306», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.306», "c/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.306», "c/4", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.306», "d", some 7⟩, rules := [{ kind := .duty, who := "GSA", what := "notify requester of expedited processing decision", when := "within 10 calendar days of receipt", quote := "GSA shall notify the requester within 10" },
-        { kind := .duty, who := "GSA", what := "give priority, place in expedited track, process quickly", cond := ["expedited processing is granted"], quote := "request shall be given priority, placed in" },
-        { kind := .duty, who := "GSA", what := "act on appeal of denial within 3 business days", cond := ["request for expedited processing is denied"], quote := "GSA shall act on any appeal of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s105_60_400 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-60.400»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.400», "a", some 0⟩, rules := [{ kind := .exemption, who := "matters listed in a/1 through a/9", what := "exempt from FOIA disclosure requirements", refs := [⟨UsLaw.Usc.T5.«s552», "b/1", some 119⟩, ⟨UsLaw.Usc.T5.«s552», "b/9", some 132⟩, ⟨UsLaw.Cfr.T41.«s105-60.400», "a/1", some 1⟩, ⟨UsLaw.Cfr.T41.«s105-60.400», "a/2", some 2⟩, ⟨UsLaw.Cfr.T41.«s105-60.400», "a/3", some 3⟩, ⟨UsLaw.Cfr.T41.«s105-60.400», "a/4", some 6⟩, ⟨UsLaw.Cfr.T41.«s105-60.400», "a/5", some 7⟩, ⟨UsLaw.Cfr.T41.«s105-60.400», "a/6", some 8⟩, ⟨UsLaw.Cfr.T41.«s105-60.400», "a/7", some 9⟩, ⟨UsLaw.Cfr.T41.«s105-60.400», "a/8", some 16⟩, ⟨UsLaw.Cfr.T41.«s105-60.400», "a/9", some 17⟩], quote := "disclosure requirements of FOIA do not apply" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.400», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.400», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.400», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.400», "a/3/i", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.400», "a/3/ii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.400», "a/4", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.400», "a/5", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.400», "a/6", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.400», "a/7", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.400», "a/7/i", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.400», "a/7/ii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.400», "a/7/iii", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.400», "a/7/iv", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.400», "a/7/v", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.400», "a/7/vi", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.400», "a/8", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.400», "a/9", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.400», "b", some 18⟩, rules := [{ kind := .duty, who := "GSA", what := "provide reasonably segregable portion of record after redacting exempt", refs := [⟨UsLaw.Cfr.T41.«s105-60.400», "", none⟩], quote := "GSA will provide any reasonably segregable portion" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s105_60_500 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-60.500»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.500», "a", some 0⟩, rules := [{ kind := .duty, who := "GSA", what := "notify requester in writing of grant decision", when := "once GSA determines to grant in full/part", quote := "requester shall be notified of the decision" },
-        { kind := .duty, who := "GSA", what := "inform requester of fees charged under § 105-60.804", refs := [⟨UsLaw.Cfr.T41.«s105-60.804», "", none⟩], quote := "GSA shall also inform the requester of" },
-        { kind := .duty, who := "GSA", what := "disclose requested records promptly upon payment of fees", quote := "shall disclose the requested records to the" },
-        { kind := .duty, who := "GSA", what := "inform requester of availability of FOIA Public Liaison", quote := "The agency shall inform the requester of" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.500», "b", some 1⟩, rules := [{ kind := .duty, who := "GSA", what := "notify requester of adverse determination in writing", cond := ["GSA makes adverse determination on FOIA request"], refs := [⟨UsLaw.Cfr.T41.«s105-60.500», "b/1", some 2⟩, ⟨UsLaw.Cfr.T41.«s105-60.500», "b/2", some 3⟩, ⟨UsLaw.Cfr.T41.«s105-60.500», "b/3", some 4⟩, ⟨UsLaw.Cfr.T41.«s105-60.500», "b/4", some 5⟩, ⟨UsLaw.Cfr.T41.«s105-60.500», "b/5", some 6⟩], quote := "it shall notify the requester of that" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.500», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.500», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.500», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.500», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.500», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.500», "c", some 7⟩, rules := [{ kind := .duty, who := "GSA", what := "mark clearly exemption for redacted portions on disclosed records", exc := ["marking would harm interest protected by exemption"], quote := "Records disclosed in part in response to" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.500», "d", some 8⟩, rules := [{ kind := .definition, who := "adverse determinations", what := "includes fee waiver denials, expedited processing denials, nonpayment closures", refs := [⟨UsLaw.Cfr.T41.«s105-60.500», "b", some 1⟩], quote := "Adverse determinations also include denials involving fee" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.500», "e", some 9⟩, rules := [{ kind := .duty, who := "Chief FOIA Officer or designee", what := "sign adverse determination containing items e/1 through e/5", refs := [⟨UsLaw.Cfr.T41.«s105-60.500», "e/1", some 10⟩, ⟨UsLaw.Cfr.T41.«s105-60.500», "e/2", some 11⟩, ⟨UsLaw.Cfr.T41.«s105-60.500», "e/3", some 12⟩, ⟨UsLaw.Cfr.T41.«s105-60.500», "e/4", some 13⟩, ⟨UsLaw.Cfr.T41.«s105-60.500», "e/5", some 14⟩], quote := "Any adverse determination of a FOIA request" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.500», "e/1", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.500», "e/2", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.500», "e/3", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.500», "e/4", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.500», "e/5", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.500», "f", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.500», "f/1", some 16⟩, rules := [{ kind := .duty, who := "GSA", what := "confer with DOJ OIP to obtain approval for exclusion", cond := ["GSA identifies records subject to 552(c) exclusion"], refs := [⟨UsLaw.Usc.T5.«s552», "c", some 133⟩], quote := "GSA shall confer with Department of Justice" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.500», "f/2", some 17⟩, rules := [{ kind := .duty, who := "GSA", what := "maintain administrative record of invocation and approval of exclusion", cond := ["GSA invokes an exclusion"], refs := [⟨UsLaw.Usc.T5.«s552», "c", some 133⟩], quote := "it shall maintain an administrative record of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s105_60_600 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-60.600»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.600», "a", some 0⟩, rules := [{ kind := .definition, who := "confidential commercial information", what := "commercial or financial information obtained from submitter potentially protected", refs := [⟨UsLaw.Usc.T5.«s552», "b/4", some 127⟩], quote := "Confidential commercial information means commercial or financial" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.600», "b", some 1⟩, rules := [{ kind := .definition, who := "submitter", what := "person or entity providing confidential commercial information to Federal Government", quote := "Submitter means any person or entity, including" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.600», "c", some 2⟩, rules := [{ kind := .duty, who := "submitter of confidential commercial information", what := "use good faith efforts to designate or redact Exemption 4", refs := [⟨UsLaw.Usc.T5.«s552», "b/4", some 127⟩], quote := "shall use good faith efforts to designate" },
-        { kind := .effect, who := "designations under paragraph (c)", what := "expire 10 years after date of submission", exc := ["submitter requests and justifies longer period"], quote := "These designations expire 10 years after the" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.600», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.600», "d/1", some 4⟩, rules := [{ kind := .duty, who := "GSA", what := "promptly provide written notice to submitter", cond := ["records requested", "required disclosure", "d/1/i or d/1/ii met"], refs := [⟨UsLaw.Cfr.T41.«s105-60.600», "d/1/i", some 5⟩, ⟨UsLaw.Cfr.T41.«s105-60.600», "d/1/ii", some 6⟩], quote := "GSA shall promptly provide written notice to" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.600», "d/1/i", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.600», "d/1/ii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.600», "d/2", some 7⟩, rules := [{ kind := .duty, who := "GSA", what := "describe commercial information requested or include copy of records", scope := "submitter notice under d/1", quote := "The notice shall either describe the commercial" },
-        { kind := .power, who := "GSA", what := "post or publish notice reasonably likely to inform submitters", cond := ["cases involve voluminous number of submitters"], quote := "GSA may post or publish a notice" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.600», "e", some 8⟩, rules := [{ kind := .exemption, who := "GSA", what := "submitter notice requirements do not apply", cond := ["circumstances under e/1, e/2, e/3, or e/4 apply"], refs := [⟨UsLaw.Cfr.T41.«s105-60.600», "e/1", some 9⟩, ⟨UsLaw.Cfr.T41.«s105-60.600», "e/2", some 10⟩, ⟨UsLaw.Cfr.T41.«s105-60.600», "e/3", some 11⟩, ⟨UsLaw.Cfr.T41.«s105-60.600», "e/4", some 12⟩], quote := "The notice requirements of this section do" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.600», "e/1", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.600», "e/2", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.600», "e/3", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.600», "e/4", some 12⟩, rules := [{ kind := .duty, who := "GSA", what := "give submitter written notice of final disclosure decision", cond := ["submitter designation appears obviously frivolous"], when := "reasonable time prior to specified disclosure date", quote := "GSA shall give the submitter written notice" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s105_60_601 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-60.601»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.601», "a", some 0⟩, rules := [{ kind := .duty, who := "GSA", what := "provide submitter 10 business days to respond to notice", refs := [⟨UsLaw.Cfr.T41.«s105-60.600», "", none⟩], quote := "GSA shall provide a submitter with 10" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.601», "b", some 1⟩, rules := [{ kind := .duty, who := "submitter", what := "provide detailed written statement specifying withholding grounds", cond := ["submitter has objections to disclosure"], quote := "If a submitter has any objections to" },
-        { kind := .duty, who := "submitter", what := "explain trade secret or confidentiality and harm of release", cond := ["relying on Exemption 4 for nondisclosure"], refs := [⟨UsLaw.Usc.T5.«s552», "b/4", some 127⟩], quote := "In order to rely on Exemption 4" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.601», "c", some 2⟩, rules := [{ kind := .effect, who := "submitter failing to respond within specified notice period", what := "considered to have no objection to disclosure of information", quote := "considered to have no objection to disclosure" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.601», "d", some 3⟩, rules := [{ kind := .exemption, who := "GSA", what := "not required to consider information received after disclosure decision date", quote := "GSA is not required to consider any" },
-        { kind := .effect, who := "information provided by submitter under this subpart", what := "may itself be subject to disclosure under FOIA", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "may itself be subject to disclosure under" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.601», "e", some 4⟩, rules := [{ kind := .duty, who := "GSA", what := "consider submitter's objections and grounds in deciding disclosure", quote := "GSA shall consider a submitter's objections" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.601», "f", some 5⟩, rules := [{ kind := .duty, who := "GSA", what := "provide written notice to submitter containing f/1 through f/3", when := "GSA decides to disclose over submitter's objection", refs := [⟨UsLaw.Cfr.T41.«s105-60.601», "f/1", some 6⟩, ⟨UsLaw.Cfr.T41.«s105-60.601», "f/2", some 7⟩, ⟨UsLaw.Cfr.T41.«s105-60.601», "f/3", some 8⟩], quote := "the agency shall provide the submitter written" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.601», "f/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.601», "f/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.601», "f/3", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.601», "g", some 9⟩, rules := [{ kind := .duty, who := "GSA", what := "promptly notify submitter", when := "requester files lawsuit seeking to compel disclosure", quote := "GSA shall promptly notify the submitter" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.601», "h", some 10⟩, rules := [{ kind := .duty, who := "GSA", what := "notify requester", when := "notice/opportunity given, intent to disclose, or lawsuit filed", quote := "GSA shall notify the requester whenever it" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s105_60_700 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-60.700»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.700», "a", some 0⟩, rules := [{ kind := .right, who := "requester", what := "appeal adverse determination to GSA FOIA Requester Service Center", quote := "requester may appeal any adverse determination" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.700», "b", some 1⟩, rules := [{ kind := .duty, who := "requester", what := "include tracking number, basis for disagreement, reasons, and copies", refs := [⟨UsLaw.Cfr.T41.«s105-60.700», "b/1", some 2⟩, ⟨UsLaw.Cfr.T41.«s105-60.700», "b/2", some 3⟩, ⟨UsLaw.Cfr.T41.«s105-60.700», "b/3", some 4⟩], quote := "The appeal shall include" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.700», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.700», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.700», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.700», "c", some 5⟩, rules := [{ kind := .permission, who := "requester", what := "submit appeal electronically to GSA.FOIA@gsa.gov", quote := "requester may submit the appeal electronically to" },
-        { kind := .duty, who := "requester", what := "include specific phrase on appeal letter and envelope", cond := ["appeal is submitted via US mail"], quote := "appeal letter must include the words “Freedom" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.700», "d", some 6⟩, rules := [{ kind := .duty, who := "requester", what := "ensure GSA FOIA Officer receives appeal within 90 days", when := "no later than 90 days after adverse determination", quote := "Officer must receive the requester's appeal no" },
-        { kind := .duty, who := "GSA", what := "issue response to proper appeal within 20 business days", when := "within 20 business days after receipt", quote := "GSA has 20 business days after" },
-        { kind := .effect, who := "20-workday time limit", what := "shall not begin until GSA FOIA Officer receives appeal", quote := "The 20-workday time limit shall not" },
-        { kind := .power, who := "GSA FOIA Officer", what := "extend appeal response time limit in unusual circumstances", refs := [⟨UsLaw.Cfr.T41.«s105-60.305», "", none⟩], quote := "Officer may extend this time limit in" },
-        { kind := .duty, who := "GSA", what := "process appeals of expedited processing denials as soon as possible", quote := "GSA will process appeals of denials of" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.004», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.004», "a/1", some 1⟩, rules := [{ kind := .duty, who := "investigating official", what := "issue subpoena notifying recipient of authority and identifying documents sought", cond := ["subpoena pursuant to 31 U.S.C. 3804(a) is warranted"], quote := "notify the person to whom it" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.004», "a/2", some 2⟩, rules := [{ kind := .power, who := "investigating official", what := "designate person to receive documents sought", cond := ["subpoena pursuant to 31 U.S.C. 3804(a) is warranted"], quote := "designate a person to act on" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.004», "a/3", some 3⟩, rules := [{ kind := .duty, who := "subpoena recipient", what := "tender certification that documents are produced, unavailable, or privileged", cond := ["subpoena is received"], quote := "tender to the investigating official or" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.004», "b", some 4⟩, rules := [{ kind := .duty, who := "investigating official", what := "submit report of findings and conclusions to reviewing official", cond := ["action under Program Fraud Civil Remedies Act warranted"], quote := "submit a report containing the findings" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.004», "c", some 5⟩, rules := [{ kind := .permission, who := "investigating official", what := "refer allegations to Department of Justice or defer report to reviewing official", quote := "refer allegations directly to the Department" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.004», "d", some 6⟩, rules := [{ kind := .effect, who := "section", what := "does not modify responsibility to report criminal violations to Attorney General", quote := "Nothing in this section modifies any" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s105_60_701 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-60.701»,
+noncomputable def c_s105_70_005 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-70.005»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.701», "a", some 0⟩, rules := [{ kind := .duty, who := "GSA Chief FOIA Officer or designee", what := "act on behalf of GSA on all appeals", quote := "shall act on behalf of GSA" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.701», "b", some 1⟩, rules := [{ kind := .duty, who := "GSA", what := "administratively close appeal and provide notice in writing", cond := ["appeal subject becomes matter of litigation"], quote := "shall administratively close the appeal" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.701», "c", some 2⟩, rules := [{ kind := .duty, who := "GSA", what := "take action ensuring compliance with classification rules", when := "receipt of appeal involving classified information", quote := "shall take appropriate action" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.701», "d", some 3⟩, rules := [{ kind := .duty, who := "GSA", what := "provide review and decision on appeal in writing", quote := "shall provide its review and decision" },
-        { kind := .duty, who := "GSA", what := "identify reasons for affirmance including applied exemptions", cond := ["decision upholds original determination"], quote := "shall contain a statement that identifies" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.701», "e", some 4⟩, rules := [{ kind := .duty, who := "GSA", what := "notify requester of remand or modification in writing", cond := ["decision remanded or modified on appeal"], quote := "shall notify the requester of that" },
-        { kind := .duty, who := "GSA", what := "process request per appeal determination and respond directly", cond := ["decision remanded or modified on appeal"], quote := "shall then further process the request" },
-        { kind := .duty, who := "GSA", what := "inform requester in writing if original decision affirmed", cond := ["original decision affirmed on appeal"], quote := "shall inform the requester via writing" },
-        { kind := .duty, who := "GSA", what := "inform requester of judicial review right and forums", cond := ["original decision affirmed on appeal"], quote := "shall inform the requester of their" },
-        { kind := .duty, who := "GSA", what := "inform requester of OGIS mediation services", cond := ["original decision affirmed on appeal"], refs := [⟨UsLaw.Cfr.T41.«s105-60.701», "e", some 4⟩], quote := "shall also inform the requester of" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.701», "f", some 5⟩, rules := [{ kind := .duty, who := "GSA", what := "actively engage as partner to resolve dispute", cond := ["GSA agrees to participate in OGIS mediation"], quote := "will actively engage as a partner" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s105_60_702 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-60.702»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.702», "", none⟩, rules := [{ kind := .duty, who := "GSA", what := "preserve request correspondence and requested records | until: disposition authorized under Title 44 or GRS 4.2", quote := "shall preserve all correspondence pertaining to" },
-        { kind := .prohibition, who := "GSA", what := "dispose of or destroy records | while: subject of pending request appeal or lawsuit", quote := "shall not dispose of or destroy" }] }],
-    worded := [none] }
-
-noncomputable def c_s105_60_800 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-60.800»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.800», "a", some 0⟩, rules := [{ kind := .duty, who := "GSA", what := "charge for processing requests under FOIA", refs := [⟨UsLaw.Cfr.T41.«s105-60.800», "", none⟩], quote := "shall charge for processing requests under" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.800», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.800», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.800», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.800», "b", some 4⟩, rules := [{ kind := .duty, who := "GSA", what := "assess fees per requester category", refs := [⟨UsLaw.Cfr.T41.«s105-60.800», "b", some 4⟩], quote := "Fees are assessed depending on the" },
-        { kind := .permission, who := "requesters", what := "seek a fee waiver", quote := "Requesters may seek a fee waiver." },
-        { kind := .duty, who := "GSA", what := "consider requests for fee waiver per § 105-60.807", refs := [⟨UsLaw.Cfr.T41.«s105-60.807», "", none⟩], quote := "shall consider requests for fee waiver" },
-        { kind := .permission, who := "GSA", what := "contact requester for additional information", quote := "may contact a requester for additional" },
-        { kind := .duty, who := "GSA", what := "ensure efficient and least expensive search review duplication", quote := "shall ensure that searches, review, and" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.800», "c", some 5⟩, rules := [{ kind := .duty, who := "GSA", what := "collect applicable fees before sending copies of records", quote := "shall collect all applicable fees before" },
-        { kind := .procedure, who := "requesters", what := "pay fees by check credit card money order etc", quote := "pay fees by check, credit card," }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s105_60_801 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-60.801»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.801», "a", some 0⟩, rules := [{ kind := .definition, who := "commercial use request", what := "request asking information furthering commercial trade profit interest", quote := "commercial use request is a request" },
-        { kind := .duty, who := "GSA", what := "notify requesters of commercial use category placement", quote := "shall notify requesters of their placement" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.801», "b", some 1⟩, rules := [{ kind := .definition, who := "direct costs", what := "expenses GSA incurs searching duplicating and reviewing records", quote := "Direct costs are those expenses that" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.801», "c", some 2⟩, rules := [{ kind := .definition, who := "duplication", what := "reproducing a record to respond to FOIA request", quote := "Duplication is reproducing a record to" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.801», "d", some 3⟩, rules := [{ kind := .definition, who := "educational institution", what := "any school operating program of scholarly research", quote := "educational institution is any school that" },
-        { kind := .duty, who := "requester", what := "show request is connected with educational institution role", quote := "shall show that the request is" },
-        { kind := .permission, who := "agencies", what := "seek verification request furthers scholarly research", quote := "Agencies may seek verification from the" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.801», "e", some 4⟩, rules := [{ kind := .definition, who := "noncommercial scientific institution", what := "institution not operated on commercial basis solely scientific", quote := "noncommercial scientific institution is an institution" },
-        { kind := .duty, who := "requester", what := "show request authorized by institution and not commercial", quote := "shall show that the request is" },
-        { kind := .duty, who := "GSA", what := "advise requesters of scientific institution category placement", quote := "shall advise requesters of their placement" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.801», "f", some 5⟩, rules := [{ kind := .definition, who := "representative of the news media", what := "person or entity gathering and distributing news", quote := "Representative of the news media is" },
-        { kind := .definition, who := "news", what := "information about current events or current public interest", quote := "news” means information that is about" },
-        { kind := .effect, who := "request supporting news-dissemination", what := "not considered to be for commercial use", quote := "shall not be considered to be" },
-        { kind := .effect, who := "freelance journalists", what := "considered representative of the news media", cond := ["solid basis expecting publication demonstrated"], quote := "shall be considered as a representative" },
-        { kind := .duty, who := "GSA", what := "advise requesters of news media category placement", quote := "shall advise requesters of their placement" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.801», "g", some 6⟩, rules := [{ kind := .definition, who := "review", what := "examination of record located determining exemption applicability", quote := "Review is the examination of a" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.801», "h", some 7⟩, rules := [{ kind := .definition, who := "search", what := "process of looking for and retrieving responsive records", quote := "Search is the process of looking" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.005», "a", some 0⟩, rules := [{ kind := .duty, who := "reviewing official", what := "transmit notice of intention to issue complaint to Attorney General", cond := ["adequate evidence person is liable under § 105-70.003"], refs := [⟨UsLaw.Cfr.T41.«s105-70.003», "", none⟩, ⟨UsLaw.Cfr.T41.«s105-70.004», "b", some 4⟩, ⟨UsLaw.Cfr.T41.«s105-70.007», "", none⟩], quote := "transmit to the Attorney General a" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.005», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.005», "b/1", some 2⟩, rules := [{ kind := .duty, who := "reviewing official", what := "include statement of reasons for issuing complaint in notice", refs := [⟨UsLaw.Cfr.T41.«s105-70.005», "a", some 0⟩], quote := "statement of the reviewing official's reasons" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.005», "b/2", some 3⟩, rules := [{ kind := .duty, who := "reviewing official", what := "include statement specifying evidence supporting liability allegations in notice", refs := [⟨UsLaw.Cfr.T41.«s105-70.005», "a", some 0⟩], quote := "specifying the evidence that supports the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.005», "b/3", some 4⟩, rules := [{ kind := .duty, who := "reviewing official", what := "include description of claims or statements supporting liability in notice", refs := [⟨UsLaw.Cfr.T41.«s105-70.005», "a", some 0⟩], quote := "description of the claims or statements" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.005», "b/4", some 5⟩, rules := [{ kind := .duty, who := "reviewing official", what := "include estimate of money or value requested in violation in notice", refs := [⟨UsLaw.Cfr.T41.«s105-70.005», "a", some 0⟩, ⟨UsLaw.Cfr.T41.«s105-70.003», "", none⟩], quote := "estimate of the amount of money" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.005», "b/5", some 6⟩, rules := [{ kind := .duty, who := "reviewing official", what := "include statement of known exculpatory or mitigating circumstances in notice", refs := [⟨UsLaw.Cfr.T41.«s105-70.005», "a", some 0⟩], quote := "statement of any exculpatory or" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.005», "b/6", some 7⟩, rules := [{ kind := .duty, who := "reviewing official", what := "include statement of reasonable prospect of collecting penalties and assessments", refs := [⟨UsLaw.Cfr.T41.«s105-70.005», "a", some 0⟩], quote := "reasonable prospect of collecting an appropriate" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
 
-noncomputable def c_s105_60_802 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-60.802»,
+noncomputable def c_s105_70_006 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-70.006»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.802», "", none⟩, rules := [{ kind := .duty, who := "GSA", what := "charge specified fees", exc := ["waiver or reduction granted under § 105-60.807"], refs := [⟨UsLaw.Cfr.T41.«s105-60.807», "", none⟩], quote := "shall charge the following fees unless" },
-        { kind := .prohibition, who := "GSA", what := "add additional costs to calculated charges", refs := [⟨UsLaw.Cfr.T41.«s105-60.802», "", none⟩], quote := "shall not add any additional costs" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.802», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "educational scientific and news media requesters", what := "exempt from search fees", quote := "are not subject to search fees." },
-        { kind := .duty, who := "GSA", what := "charge search fees for all other requesters", quote := "shall charge search fees for all" },
-        { kind := .permission, who := "GSA", what := "charge search time if no records located exempt", quote := "may properly charge for time spent" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.802», "a/2", some 2⟩, rules := [{ kind := .effect, who := "search fee", what := "$24.50 fee per half hour spent searching", amt := "$24.50 per 30 minutes", refs := [⟨UsLaw.Cfr.T41.«s105-60.804», "", none⟩], quote := "a $24.50 fee shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.802», "a/3", some 3⟩, rules := [{ kind := .duty, who := "GSA", what := "charge direct costs for new computer program search", quote := "shall charge the direct costs associated" },
-        { kind := .duty, who := "GSA", what := "notify requester of new program search costs", quote := "shall notify the requester of the" },
-        { kind := .duty, who := "requester", what := "agree to pay costs before costs incurred", quote := "requester shall agree to pay the" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.802», "a/4", some 4⟩, rules := [{ kind := .duty, who := "GSA", what := "charge additional costs per NARA billing schedule", cond := ["request requires retrieval from NARA records center"], quote := "shall charge additional costs in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.802», "b/1", some 6⟩, rules := [{ kind := .duty, who := "GSA", what := "charge duplication fees to all requesters", refs := [⟨UsLaw.Cfr.T41.«s105-60.803», "", none⟩], quote := "shall charge duplication fees to all" },
-        { kind := .duty, who := "GSA", what := "honor requester preference for form or format", cond := ["agency can readily reproduce in that format"], quote := "shall honor a requester's preference for" },
-        { kind := .duty, who := "GSA", what := "charge $0.10 per photocopy and direct media costs", amt := "$0.10 per copy", quote := "cost of $0.10 per copy." }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.802», "b/2", some 7⟩, rules := [{ kind := .duty, who := "requester", what := "pay direct costs associated with scanning paper documents", cond := ["scanning required to provide electronic format"], quote := "requester shall also pay the direct" },
-        { kind := .duty, who := "GSA", what := "charge direct costs for other duplication forms", quote := "shall charge the direct costs." }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.802», "b/3", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.802», "b/3/i", some 9⟩, rules := [{ kind := .effect, who := "standard photocopy duplication fee", what := "$0.10 per page not larger than 8.5x14", amt := "$0.10 per page", quote := "U.S. $0.10." }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.802», "b/3/ii", some 10⟩, rules := [{ kind := .effect, who := "other method duplication fee", what := "actual direct cost of production", quote := "actual direct cost of production." }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.802», "c", some 11⟩, rules := [{ kind := .duty, who := "GSA", what := "charge review fees to commercial use requesters", quote := "shall charge review fees to requesters" },
-        { kind := .prohibition, who := "GSA", what := "charge for appeal review of initial exemptions", quote := "No charge shall be made for" },
-        { kind := .permission, who := "GSA", what := "charge secondary review costs if exemption no longer applies", quote := "may be assessed as review fees." }] }],
-    worded := [none, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11] }
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.006», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.006», "a/1", some 1⟩, rules := [{ kind := .power, who := "reviewing official", what := "issue complaint under § 105-70.007", cond := ["Department of Justice approves issuance in written statement"], refs := [⟨UsLaw.Cfr.T41.«s105-70.007», "", none⟩], quote := "Department of Justice approves the issuance" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.006», "a/2", some 2⟩, rules := [{ kind := .power, who := "reviewing official", what := "issue complaint under § 105-70.007 for claim", cond := ["Department of Justice approves", "demanded amount does not exceed $150,000"], amt := "<= $150,000", refs := [⟨UsLaw.Cfr.T41.«s105-70.006», "a/1", some 1⟩, ⟨UsLaw.Cfr.T41.«s105-70.003», "a", some 0⟩, ⟨UsLaw.Cfr.T41.«s105-70.007», "", none⟩, ⟨UsLaw.Cfr.T41.«s105-70.006», "b", some 3⟩], quote := "does not exceed $150,000." }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.006», "b", some 3⟩, rules := [{ kind := .definition, who := "related group of claims submitted at the same time", what := "claims from same transaction submitted simultaneously in single submission", quote := "include only those claims arising from" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.006», "c", some 4⟩, rules := [{ kind := .power, who := "reviewing official", what := "join unrelated or non-simultaneous claims against person in single complaint", quote := "authority to join in a single" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s105_60_803 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-60.803»,
+noncomputable def c_s105_70_007 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-70.007»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.803», "a", some 0⟩, rules := [{ kind := .prohibition, who := "GSA", what := "charge search fees", cond := ["educational scientific news media requester noncommercial"], quote := "shall not charge search fees." }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.803», "b", some 1⟩, rules := [{ kind := .prohibition, who := "GSA", what := "charge search fees or certain duplication fees", cond := ["GSA fails to comply with time limits"], exc := ["paragraphs (b)(1) through (3) apply"], refs := [⟨UsLaw.Cfr.T41.«s105-60.803», "b/1", some 2⟩, ⟨UsLaw.Cfr.T41.«s105-60.803», "b/2", some 3⟩, ⟨UsLaw.Cfr.T41.«s105-60.803», "b/3", some 4⟩], quote := "it will not charge search fees," }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.803», "b/1", some 2⟩, rules := [{ kind := .effect, who := "time limit failure", what := "excused for additional 10 business days", cond := ["unusual circumstances apply and timely notice provided"], amt := "10 business days", quote := "shall be excused for an additional" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.803», "b/2", some 3⟩, rules := [{ kind := .permission, who := "GSA", what := "charge search or duplication fees", cond := ["unusual circumstances apply and over 5000 pages", "notice provided and limits discussed"], refs := [⟨UsLaw.Usc.T5.«s552», "a/6/B/ii", some 76⟩], quote := "may charge search fees, or, in" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.803», "b/3", some 4⟩, rules := [{ kind := .effect, who := "time limit failure", what := "excused for length provided by court order", cond := ["court determines exceptional circumstances exist"], quote := "shall be excused for the length" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.803», "c", some 5⟩, rules := [{ kind := .prohibition, who := "GSA", what := "charge search or review fees for half-hour", exc := ["more than half period required"], quote := "No search or review fees shall" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.803», "d", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.803», "d/1", some 7⟩, rules := [{ kind := .duty, who := "GSA", what := "provide first 100 duplication pages without charge", exc := ["commercial use request"], amt := "100 pages", quote := "first 100 pages of duplication" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.803», "d/2", some 8⟩, rules := [{ kind := .duty, who := "GSA", what := "provide first 2 hours search time without charge", exc := ["commercial use request"], amt := "2 hours", quote := "first 2 hours of search time." }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.803», "e", some 9⟩, rules := [{ kind := .exemption, who := "requester", what := "no fee charged", cond := ["total fee after deductions is $49.00 or less"], amt := "$49.00", refs := [⟨UsLaw.Cfr.T41.«s105-60.803», "d", some 6⟩], quote := "No fee shall be charged when" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s105_60_804 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-60.804»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.804», "", none⟩, rules := [{ kind := .effect, who := "fee schedule table", what := "outlines requester categories and applicable fee rates", quote := "Table 1 to § 105-60.804 outlines" }] }],
-    worded := [none] }
-
-noncomputable def c_s105_60_805 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-60.805»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.805», "a", some 0⟩, rules := [{ kind := .duty, who := "GSA", what := "notify requester of breakdown of estimated fees", cond := ["fees determined or estimated to exceed $49.00"], exc := ["requester committed in writing to higher fees"], amt := "$49.00", refs := [⟨UsLaw.Cfr.T41.«s105-60.805», "", none⟩], quote := "agency shall notify the requester of" },
-        { kind := .duty, who := "GSA", what := "advise requester if only portion of fee readily estimated", quote := "GSA shall advise the requester accordingly." },
-        { kind := .duty, who := "GSA", what := "specify statutory entitlements and whether provided in notice", cond := ["request is for noncommercial use"], quote := "notice shall specify that the requester" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.805», "b", some 1⟩, rules := [{ kind := .effect, who := "FOIA request", what := "not received and work stopped until payment commitment", cond := ["notified fees exceed $49.00"], amt := "$49.00", refs := [⟨UsLaw.Cfr.T41.«s105-60.805», "a", some 0⟩], quote := "request shall not be considered received" },
-        { kind := .duty, who := "requester", what := "provide written commitment or exact dollar amount willing", quote := "requester shall provide the commitment/or designate" },
-        { kind := .exemption, who := "GSA", what := "not required to accept payments in installments", quote := "not required to accept payments in" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.805», "c", some 2⟩, rules := [{ kind := .duty, who := "GSA", what := "toll processing and inquire about revising fees or request", cond := ["estimated fee exceeds requester designated willingness amount"], quote := "GSA shall toll the processing of" },
-        { kind := .effect, who := "response time", what := "resumes from notification date upon requester submission", quote := "time to respond shall resume from" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.805», "d", some 3⟩, rules := [{ kind := .right, who := "requester", what := "GSA FOIA Public Liaison assistance to reformulate request", quote := "FOIA Public Liaison and other FOIA" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.805», "e", some 4⟩, rules := [{ kind := .duty, who := "GSA", what := "charge direct costs of special services provided", quote := "direct costs of providing the service" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.805», "f", some 5⟩, rules := [{ kind := .permission, who := "GSA", what := "charge interest on unpaid bill starting on 31st day", when := "starting 31st day following first billing date", refs := [⟨UsLaw.Usc.T31.«s3717», "", none⟩], quote := "may charge interest on any unpaid" },
-        { kind := .duty, who := "GSA", what := "follow Debt Collection Act provisions and procedures", quote := "shall follow the provisions of the" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.805», "g", some 6⟩, rules := [{ kind := .permission, who := "GSA", what := "aggregate multiple requests and charge accordingly", cond := ["reasonably believed divided to avoid fees"], quote := "may aggregate those requests and charge" },
-        { kind := .effect, who := "multiple requests", what := "presumed made to avoid fees", cond := ["requests made within 30-day period"], amt := "30 days", quote := "may presume that multiple requests of" },
-        { kind := .prohibition, who := "GSA", what := "aggregate multiple requests involving unrelated matters", quote := "Multiple requests involving unrelated matters cannot" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.007», "a", some 0⟩, rules := [{ kind := .power, who := "reviewing official", what := "serve complaint on defendant as provided in § 105-70.008", when := "on or after Department of Justice approves complaint", refs := [⟨UsLaw.Cfr.T41.«s105-70.008», "", none⟩], quote := "may serve a complaint on the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.007», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.007», "b/1", some 2⟩, rules := [{ kind := .duty, who := "reviewing official", what := "state allegations of liability, statutory basis, claims/statements, and reasons", quote := "allegations of liability against the defendant," }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.007», "b/2", some 3⟩, rules := [{ kind := .duty, who := "reviewing official", what := "state maximum amount of penalties and assessments in complaint", quote := "maximum amount of penalties and assessments" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.007», "b/3", some 4⟩, rules := [{ kind := .duty, who := "reviewing official", what := "state instructions for filing answer, right to hearing, and representative", quote := "Instructions for filing an answer including" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.007», "b/4", some 5⟩, rules := [{ kind := .duty, who := "reviewing official", what := "state that failure to answer within 30 days results in default", refs := [⟨UsLaw.Cfr.T41.«s105-70.010», "", none⟩], quote := "failure to file an answer within" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.007», "c", some 6⟩, rules := [{ kind := .duty, who := "reviewing official", what := "serve defendant with copy of regulations when serving complaint", quote := "serve the defendant with a copy" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s105_60_806 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-60.806»,
+noncomputable def c_s105_70_008 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-70.008»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.806», "a", some 0⟩, rules := [{ kind := .prohibition, who := "GSA", what := "require advance payment before work commences or continues", exc := ["described in this subpart"], refs := [⟨UsLaw.Cfr.T41.«s105-60.806», "", none⟩], quote := "cannot require the requester to make" },
-        { kind := .effect, who := "payment for completed work", what := "not an advance payment", quote := "is not an advance payment." }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.806», "b", some 1⟩, rules := [{ kind := .permission, who := "GSA", what := "require advance payment up to full anticipated fee", cond := ["total fee estimated to exceed $250.00"], amt := "$250.00", quote := "may require that the requester make" },
-        { kind := .permission, who := "GSA", what := "process request prior to collecting advance payment", cond := ["satisfactory assurance of prompt paying requester received"], quote := "may elect to process the request" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.806», "c", some 2⟩, rules := [{ kind := .permission, who := "GSA", what := "require delinquent payment interest and full advance payment", cond := ["requester failed to pay fee within 30 days"], amt := "30 days", quote := "may require that the delinquent requester" },
-        { kind := .permission, who := "GSA", what := "require proof of identity", cond := ["reasonable basis to believe identity misrepresented"], quote := "may require that the requester provide" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.806», "d", some 3⟩, rules := [{ kind := .effect, who := "FOIA request", what := "not received and work stopped until payment received", cond := ["GSA requires advance payment"], quote := "request shall not be considered received" },
-        { kind := .duty, who := "GSA", what := "close request", cond := ["advance payment not paid within 10 business days"], amt := "10 business days", quote := "the request shall be closed." }] }],
-    worded := [some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.008», "a", some 0⟩, rules := [{ kind := .procedure, who := "reviewing official", what := "serve complaint by certified mail, registered mail, or FRCP 4(d) delivery", quote := "Service of a complaint must be" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.008», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.008», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "reviewing official", what := "prove service by affidavit of individual serving complaint by delivery", quote := "Affidavit of the individual serving the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.008», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "reviewing official", what := "prove service by USPS return receipt card acknowledging receipt", quote := "Postal Service return receipt card acknowledging" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.008», "b/3", some 4⟩, rules := [{ kind := .procedure, who := "reviewing official", what := "prove service by written acknowledgment of receipt by defendant or representative", quote := "Written acknowledgment of receipt by the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s105_60_807 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-60.807»,
+noncomputable def c_s105_70_009 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-70.009»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.807», "a", some 0⟩, rules := [{ kind := .procedure, who := "FOIA requester", what := "request fee waiver when FOIA request is first submitted", quote := "Requests for a fee waiver shall be made" },
-        { kind := .permission, who := "FOIA requester", what := "submit fee waiver request while underlying request is pending or appealed", cond := ["record request is pending or being reviewed"], quote := "requester may submit a fee waiver request" },
-        { kind := .duty, who := "FOIA requester", what := "pay incurred costs up to receipt date of waiver request", cond := ["committed to pay fees", "waiver request is denied"], quote := "requester shall pay any costs incurred" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.807», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.807», "b/1", some 2⟩, rules := [{ kind := .permission, who := "FOIA requester", what := "seek fee waiver by submitting written rationale regarding public interest", quote := "Requesters may seek a waiver of fees" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.807», "b/2", some 3⟩, rules := [{ kind := .duty, who := "GSA", what := "furnish responsive records without charge or at reduced rate", cond := ["factors in paragraphs (b)(2)(i) through (iii) are satisfied"], refs := [⟨UsLaw.Cfr.T41.«s105-60.807», "b/2/i", some 4⟩, ⟨UsLaw.Cfr.T41.«s105-60.807», "b/2/ii", some 5⟩, ⟨UsLaw.Cfr.T41.«s105-60.807», "b/2/iii", some 8⟩], quote := "GSA shall furnish records responsive" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.807», "b/2/i", some 4⟩, rules := [{ kind := .duty, who := "FOIA requester", what := "concern identifiable Federal Government operations directly and clearly", quote := "subject of the request shall concern identifiable" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.807», "b/2/ii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.807», "b/2/ii/A", some 6⟩, rules := [{ kind := .duty, who := "FOIA requester", what := "ensure disclosure of requested records is meaningfully informative", quote := "Disclosure of the requested records shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.807», "b/2/ii/B", some 7⟩, rules := [{ kind := .duty, who := "GSA", what := "consider requester's expertise and ability and intention to convey information", quote := "requester's expertise in the subject area as" },
-        { kind := .effect, who := "news media representative", what := "presumed to satisfy broad audience consideration", quote := "GSA shall presume that a representative" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.807», "b/2/iii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.807», "b/2/iii/A", some 9⟩, rules := [{ kind := .duty, who := "GSA", what := "identify whether requester has commercial interest furthered by disclosure", quote := "GSA shall identify whether the requester has" },
-        { kind := .right, who := "FOIA requester", what := "opportunity to provide explanatory information regarding commercial interest", quote := "Requesters shall be given an opportunity" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.807», "b/2/iii/B", some 10⟩, rules := [{ kind := .duty, who := "GSA", what := "determine whether identified commercial interest is primary interest furthered", cond := ["there is an identified commercial interest"], quote := "GSA shall determine whether that is the" },
-        { kind := .effect, who := "news media requester", what := "presumed request not primarily in commercial interest", cond := ["factors in (b)(1) and (b)(2) satisfied"], refs := [⟨UsLaw.Cfr.T41.«s105-60.807», "b/1", some 2⟩, ⟨UsLaw.Cfr.T41.«s105-60.807», "b/2", some 3⟩], quote := "GSA ordinarily shall presume that, when" },
-        { kind := .effect, who := "data broker", what := "not presumed to primarily serve public interest", quote := "shall not be presumed to primarily serve" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.807», "c", some 11⟩, rules := [{ kind := .duty, who := "GSA", what := "grant waiver for records that satisfy requirements", cond := ["only some records satisfy fee waiver requirements"], quote := "waiver shall be granted for those records" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.009», "a", some 0⟩, rules := [{ kind := .right, who := "defendant", what := "request hearing by filing answer with reviewing official", when := "within 30 days of service of complaint", quote := "request a hearing by filing an" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.009», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.009», "b/1", some 2⟩, rules := [{ kind := .duty, who := "defendant", what := "admit or deny each allegation of liability in answer", quote := "admit or deny each of the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.009», "b/2", some 3⟩, rules := [{ kind := .duty, who := "defendant", what := "state any defense intended to be relied upon in answer", quote := "state any defense on which the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.009», "b/3", some 4⟩, rules := [{ kind := .permission, who := "defendant", what := "state reasons penalties and assessments should be less than maximum", quote := "state any reasons why the defendant" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.009», "b/4", some 5⟩, rules := [{ kind := .duty, who := "defendant", what := "state name, address, and telephone number of authorized representative", quote := "state the name, address, and telephone" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.009», "c", some 6⟩, rules := [{ kind := .procedure, who := "defendant", what := "file general answer denying liability and request extension of time", cond := ["unable to file answer meeting requirements"], when := "before expiration of 30 days from service", refs := [⟨UsLaw.Cfr.T41.«s105-70.009», "b", some 1⟩, ⟨UsLaw.Cfr.T41.«s105-70.011», "", none⟩], quote := "file with the reviewing official a" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s105_70_010 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-70.010»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.010», "a", some 0⟩, rules := [{ kind := .power, who := "reviewing official", what := "refer complaint to ALJ", cond := ["defendant does not file timely answer"], refs := [⟨UsLaw.Cfr.T41.«s105-70.009», "a", some 0⟩], quote := "refer the complaint to the ALJ." }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.010», "b", some 1⟩, rules := [{ kind := .duty, who := "ALJ", what := "promptly serve notice on defendant that initial decision will issue", when := "upon referral of complaint", refs := [⟨UsLaw.Cfr.T41.«s105-70.008», "", none⟩], quote := "promptly serve on the defendant in" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.010», "c", some 2⟩, rules := [{ kind := .duty, who := "ALJ", what := "assume alleged facts true and issue initial decision imposing maximum penalties", cond := ["facts establish liability under § 105-70.003"], refs := [⟨UsLaw.Cfr.T41.«s105-70.003», "", none⟩], quote := "assume the facts alleged in the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.010», "d", some 3⟩, rules := [{ kind := .effect, who := "defendant", what := "waives right to further review of default penalties and assessments", exc := ["defendant moves to reopen under this section"], when := "initial decision becomes final 30 days after issuance", refs := [⟨UsLaw.Cfr.T41.«s105-70.010», "c", some 2⟩, ⟨UsLaw.Cfr.T41.«s105-70.010», "e", some 4⟩], quote := "waives any right to further review" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.010», "e", some 4⟩, rules := [{ kind := .effect, who := "initial decision", what := "is stayed pending ALJ decision on motion to reopen", cond := ["defendant files motion alleging extraordinary circumstances before decision final"], quote := "initial decision shall be stayed pending" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.010», "f", some 5⟩, rules := [{ kind := .duty, who := "ALJ", what := "withdraw initial decision and grant defendant opportunity to answer", cond := ["defendant demonstrates extraordinary circumstances excusing failure to answer"], refs := [⟨UsLaw.Cfr.T41.«s105-70.010», "c", some 2⟩], quote := "withdraw the initial decision in paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.010», "g", some 6⟩, rules := [{ kind := .effect, who := "ALJ decision", what := "is not subject to reconsideration under § 105-70.038", cond := ["decision denies defendant's motion to reopen"], refs := [⟨UsLaw.Cfr.T41.«s105-70.010», "e", some 4⟩, ⟨UsLaw.Cfr.T41.«s105-70.038», "", none⟩], quote := "not subject to reconsideration under §" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.010», "h", some 7⟩, rules := [{ kind := .right, who := "defendant", what := "appeal decision denying motion to reopen to Authority Head", when := "within 15 days after ALJ denies motion", quote := "appeal to the Authority Head the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.010», "i", some 8⟩, rules := [{ kind := .duty, who := "ALJ", what := "forward record of proceeding to Authority Head", cond := ["defendant files timely notice of appeal"], refs := [⟨UsLaw.Cfr.T41.«s105-70.010», "h", some 7⟩], quote := "forward the record of the proceeding" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.010», "j", some 9⟩, rules := [{ kind := .duty, who := "Authority Head", what := "decide expeditiously whether extraordinary circumstances excuse failure to answer", scope := "based solely on record before ALJ", quote := "decide expeditiously whether extraordinary circumstances excuse" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.010», "k", some 10⟩, rules := [{ kind := .duty, who := "Authority Head", what := "remand case to ALJ with instructions to grant opportunity to answer", cond := ["Authority Head decides extraordinary circumstances excused failure"], quote := "remand the case to the ALJ" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.010», "l", some 11⟩, rules := [{ kind := .duty, who := "Authority Head", what := "reinstate initial decision of ALJ becoming final 30 days later", cond := ["Authority Head decides failure to answer is not excused"], quote := "reinstate the initial decision of the" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
-noncomputable def c_s105_60_900 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-60.900»,
+noncomputable def c_s105_70_011 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-70.011»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-60.900», "", none⟩, rules := [{ kind := .effect, who := "any person", what := "not entitled to service or disclosure not granted under FOIA", quote := "Nothing in this subpart shall be construed" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.011», "", none⟩, rules := [{ kind := .duty, who := "reviewing official", what := "file complaint and answer with ALJ", when := "upon receipt of answer", quote := "file the complaint and answer with" }] }],
     worded := [none] }
 
-noncomputable def c_s105_62_000 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-62.000»,
+noncomputable def c_s105_70_012 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-70.012»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-62.000», "", none⟩, rules := [{ kind := .purpose, who := "GSA", what := "prescribes procedures for safeguarding national security information and material within GSA", quote := "This part prescribes procedures for safeguarding" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.012», "a", some 0⟩, rules := [{ kind := .duty, who := "ALJ", what := "promptly serve notice of hearing on defendant and Government representative", when := "upon receipt of complaint and answer", refs := [⟨UsLaw.Cfr.T41.«s105-70.008», "", none⟩], quote := "promptly serve a notice of hearing" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.012», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.012», "b/1", some 2⟩, rules := [{ kind := .duty, who := "ALJ", what := "include tentative time, place, and nature of hearing in notice", quote := "tentative time and place, and the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.012», "b/2", some 3⟩, rules := [{ kind := .duty, who := "ALJ", what := "include legal authority and jurisdiction in notice of hearing", quote := "legal authority and jurisdiction under which" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.012», "b/3", some 4⟩, rules := [{ kind := .duty, who := "ALJ", what := "include matters of fact and law asserted in notice of hearing", quote := "matters of fact and law to" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.012», "b/4", some 5⟩, rules := [{ kind := .duty, who := "ALJ", what := "include description of hearing procedures in notice of hearing", quote := "description of the procedures for the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.012», "b/5", some 6⟩, rules := [{ kind := .duty, who := "ALJ", what := "include contact information of Government and defendant representatives in notice", quote := "name, address, and telephone number of" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.012», "b/6", some 7⟩, rules := [{ kind := .permission, who := "ALJ", what := "include other matters deemed appropriate in notice of hearing", quote := "other matters as the ALJ deems" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
 
-noncomputable def c_s105_62_101 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-62.101»,
+noncomputable def c_s105_70_013 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-70.013»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-62.101», "", none⟩, rules := [{ kind := .prohibition, who := "GSA", what := "use non-statutory categories other than Top Secret, Secret, or Confidential", quote := "No other categories shall be used to" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-62.101», "a", some 0⟩, rules := [{ kind := .definition, who := "Top Secret", what := "national security information whose disclosure reasonably could cause exceptionally grave damage", quote := "Top Secret refers to that national security" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-62.101», "b", some 1⟩, rules := [{ kind := .definition, who := "Secret", what := "national security information whose disclosure reasonably could cause serious damage", quote := "Secret refers to that national security" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-62.101», "c", some 2⟩, rules := [{ kind := .definition, who := "Confidential", what := "national security information whose disclosure reasonably could cause identifiable damage", quote := "Confidential refers to other national security" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s105_62_102 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-62.102»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-62.102», "a", some 0⟩, rules := [{ kind := .power, who := "Administrator of General Services", what := "originally classify information as Top Secret, Secret, or Confidential", quote := "authority to originally classify information as Top" },
-        { kind := .power, who := "Administrator of General Services", what := "delegate original classification authority only to Director, ISOO", quote := "delegable only to the Director, Information" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-62.102», "b", some 1⟩, rules := [{ kind := .duty, who := "Administrator of General Services", what := "limit classification authority delegations to minimum number absolutely required", quote := "Delegations of original classification authority are limited" },
-        { kind := .prohibition, who := "Director, Information Security Oversight Office", what := "redelegate delegated original classification authority", quote := "Delegated original classification authority may not be" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.013», "a", some 0⟩, rules := [{ kind := .definition, who := "parties to the hearing", what := "defendant and Authority", quote := "defendant and the Authority." }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.013», "b", some 1⟩, rules := [{ kind := .right, who := "private plaintiff under False Claims Act", what := "participate in proceedings pursuant to 31 U.S.C. 3730(c)(5)", quote := "participate in these proceedings to the" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s105_62_103 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-62.103»,
+noncomputable def c_s105_70_014 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-70.014»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-62.103», "", none⟩, rules := [{ kind := .prohibition, who := "GSA", what := "disseminate classified info outside executive branch without GSA Security Officer permission", exc := ["otherwise provided in section"], refs := [⟨UsLaw.Cfr.T41.«s105-62.103», "a", some 0⟩, ⟨UsLaw.Cfr.T41.«s105-62.103», "b", some 6⟩, ⟨UsLaw.Cfr.T41.«s105-62.103», "c", some 10⟩, ⟨UsLaw.Cfr.T41.«s105-62.103», "d", some 11⟩, ⟨UsLaw.Cfr.T41.«s105-62.103», "e", some 12⟩], quote := "Classified information shall not be disseminated outside" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-62.103», "a", some 0⟩, rules := [{ kind := .permission, who := "historical researcher", what := "authorized access to classified info under specified conditions", cond := ["conditions in paragraphs (a)(1) through (a)(4) met"], refs := [⟨UsLaw.Cfr.T41.«s105-62.103», "a/1", some 1⟩, ⟨UsLaw.Cfr.T41.«s105-62.103», "a/2", some 2⟩, ⟨UsLaw.Cfr.T41.«s105-62.103», "a/3", some 3⟩, ⟨UsLaw.Cfr.T41.«s105-62.103», "a/4", some 4⟩], quote := "Persons outside the executive branch who are" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-62.103», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-62.103», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-62.103», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-62.103», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-62.103», "a/5", some 5⟩, rules := [{ kind := .effect, who := "historical research access authorization", what := "valid for 2 years from issuance and renewable", amt := "2 years", refs := [⟨UsLaw.Cfr.T41.«s105-62.103», "a", some 0⟩], quote := "authorization for access shall be valid for" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-62.103», "b", some 6⟩, rules := [{ kind := .prohibition, who := "former Presidential appointee", what := "remove classified info or material upon departure from office", quote := "may not remove classified information or material" },
-        { kind := .permission, who := "former Presidential appointee", what := "authorized access to official classified info upon written determination and agreements", cond := ["written determination made", "approved by Security Officer", "agreements signed"], refs := [⟨UsLaw.Cfr.T41.«s105-62.103», "b/1", some 7⟩, ⟨UsLaw.Cfr.T41.«s105-62.103», "b/2", some 8⟩, ⟨UsLaw.Cfr.T41.«s105-62.103», "b/3", some 9⟩], quote := "Such persons may be authorized access to" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-62.103», "b/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-62.103», "b/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-62.103», "b/3", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-62.103», "c", some 10⟩, rules := [{ kind := .prohibition, who := "GSA", what := "release classified information in civilian judicial proceeding", exc := ["special circumstances and court order or subpoena"], refs := [⟨UsLaw.Cfr.T41.«s105-62.103», "c", some 10⟩], quote := "Classified information will not normally be released" },
-        { kind := .power, who := "Administrator of General Services", what := "authorize limited release of classified information in civilian judicial proceeding", cond := ["court order or subpoena", "interests of justice cannot otherwise be served"], quote := "Administrator may authorize the limited release of" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-62.103», "d", some 11⟩, rules := [{ kind := .power, who := "Archivist of the United States", what := "prepare procedures governing access to materials transferred to NARS custody", quote := "Archivist of the United States prepares procedures" },
-        { kind := .power, who := "Administrator of General Services", what := "issue access procedures in 41 CFR part 105-61", quote := "procedures are issued by the Administrator of" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-62.103», "e", some 12⟩, rules := [{ kind := .permission, who := "GSA", what := "release classified information to GAO and congressional committees", cond := ["specifically authorized by GSA Security Officer"], quote := "Classified information may be released to the" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.014», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.014», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "Authority investigative/prosecutorial personnel", what := "participate in hearing as ALJ", scope := "in particular case or factually related case", quote := "Participate in the hearing as the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.014», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "Authority investigative/prosecutorial personnel", what := "participate or advise in initial decision or review by Authority Head", exc := ["as witness or representative in public proceedings"], scope := "in particular case or factually related case", quote := "Participate or advise in the initial" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.014», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "Authority investigative/prosecutorial personnel", what := "make collection of penalties and assessments under 31 U.S.C. 3806", scope := "in particular case or factually related case", quote := "Make the collection of penalties and" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.014», "b", some 4⟩, rules := [{ kind := .prohibition, who := "ALJ", what := "be responsible to or supervised or directed by investigating/reviewing official", quote := "not be responsible to, or subject" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.014», "c", some 5⟩, rules := [{ kind := .permission, who := "representative for the Government", what := "be employed anywhere in Authority including investigating or reviewing offices", exc := ["prohibited under paragraph (a) of this section"], refs := [⟨UsLaw.Cfr.T41.«s105-70.014», "a", some 0⟩], quote := "employed anywhere in the Authority, including" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s105_62_201 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-62.201»,
+noncomputable def c_s105_70_015 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-70.015»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-62.201», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-62.201», "a/1", some 1⟩, rules := [{ kind := .power, who := "GSA official authorizing original classification, successor, supervisory official, or Information Security Oversight Committee", what := "downgrade or declassify information or material", quote := "Information or material may be downgraded" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-62.201», "a/2", some 2⟩, rules := [{ kind := .power, who := "official specifically authorized by the Administrator", what := "exercise downgrading and declassification authority", quote := "Downgrading and declassification authority may" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-62.201», "a/3", some 3⟩, rules := [{ kind := .effect, who := "GSA", what := "deemed originating agency for downgrading and declassification", cond := ["transferred to GSA under statute or order"], refs := [⟨UsLaw.Cfr.T41.«s105-62.201», "a/3", some 3⟩], quote := "GSA shall be deemed the originating" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-62.201», "a/4", some 4⟩, rules := [{ kind := .effect, who := "GSA", what := "deemed originating agency", cond := ["originated in agency that ceased to exist"], refs := [⟨UsLaw.Cfr.T41.«s105-62.201», "a/3", some 3⟩], quote := "GSA is deemed the originating agency" },
-        { kind := .power, who := "GSA", what := "downgrade and declassify information or material", when := "30 days after consulting interested agencies", quote := "may be downgraded and declassified 30" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-62.201», "a/5", some 5⟩, rules := [{ kind := .power, who := "Archivist of the United States", what := "downgrade and declassify transferred classified material", cond := ["transferred to NARS for accession"], quote := "may be downgraded and declassified by" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-62.201», "a/6", some 6⟩, rules := [{ kind := .effect, who := "classified information", what := "presumed to require continued protection", cond := ["continues to meet classification requirements"], quote := "presumed that information which continues to" },
-        { kind := .procedure, who := "GSA", what := "refer public interest declassification question to Administrator or ISOO Director", refs := [⟨UsLaw.Cfr.T41.«s105-62.202», "b", some 1⟩], quote := "they shall be referred to the" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-62.201», "b", some 7⟩, rules := [{ kind := .duty, who := "GSA", what := "declassify information as early as national security permits", exc := ["declassification authority determines requirements met"], refs := [⟨UsLaw.Cfr.T41.«s105-62.202», "", none⟩], quote := "shall be declassified unless the declassification" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-62.201», "c", some 8⟩, rules := [{ kind := .effect, who := "classified information marked for automatic downgrading", what := "downgraded without notification to holders", quote := "downgraded accordingly without notification to holders" },
-        { kind := .power, who := "originator or authorized official", what := "assign lower classification designation to information", cond := ["not marked for automatic downgrading"], quote := "may be assigned a lower classification" },
-        { kind := .duty, who := "GSA", what := "provide notice of downgrading to known holders", quote := "Notice of downgrading shall be provided" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.015», "", none⟩, rules := [{ kind := .prohibition, who := "party or person", what := "communicate with ALJ on matter at issue", exc := ["employees of ALJ's office", "on notice and opportunity for all parties"], quote := "communicate in any way with the" }] }],
+    worded := [none] }
+
+noncomputable def c_s105_70_016 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-70.016»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.016», "a", some 0⟩, rules := [{ kind := .permission, who := "reviewing official or ALJ", what := "disqualify himself or herself at any time", quote := "disqualify himself or herself at any" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.016», "b", some 1⟩, rules := [{ kind := .right, who := "party", what := "file motion for disqualification with affidavit with ALJ", quote := "file with the ALJ a motion" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.016», "c", some 2⟩, rules := [{ kind := .duty, who := "party", what := "file disqualification motion promptly upon discovery of reasons", quote := "filed promptly upon the party's discovery" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.016», "d", some 3⟩, rules := [{ kind := .duty, who := "party", what := "state specific facts supporting bias in affidavit with good-faith certificate", quote := "state specific facts that support the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.016», "e", some 4⟩, rules := [{ kind := .duty, who := "ALJ", what := "proceed no further until disqualification matter is resolved", when := "upon filing of disqualification motion and affidavit", refs := [⟨UsLaw.Cfr.T41.«s105-70.016», "f/1", some 6⟩, ⟨UsLaw.Cfr.T41.«s105-70.016», "f/2", some 7⟩, ⟨UsLaw.Cfr.T41.«s105-70.016», "f/3", some 8⟩], quote := "proceed not further in the case" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.016», "f/1", some 6⟩, rules := [{ kind := .duty, who := "ALJ", what := "dismiss complaint without prejudice", cond := ["ALJ determines reviewing official is disqualified"], quote := "dismiss the complaint without prejudice." }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.016», "f/2", some 7⟩, rules := [{ kind := .duty, who := "Authority", what := "reassign case promptly to another ALJ", cond := ["ALJ disqualifies himself or herself"], quote := "reassigned promptly to another ALJ." }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.016», "f/3", some 8⟩, rules := [{ kind := .power, who := "Authority Head", what := "determine denial of disqualification motion only on review of initial decision", cond := ["ALJ denies motion to disqualify"], quote := "determine the matter only as part" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8] }
+
+noncomputable def c_s105_70_017 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-70.017»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.017», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.017», "a", some 0⟩, rules := [{ kind := .right, who := "party", what := "be accompanied, represented, and advised by representative", quote := "accompanied, represented, and advised by a" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.017», "b", some 1⟩, rules := [{ kind := .right, who := "party", what := "participate in any conference held by ALJ", quote := "Participate in any conference held by" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.017», "c", some 2⟩, rules := [{ kind := .right, who := "party", what := "conduct discovery", quote := "Conduct discovery;" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.017», "d", some 3⟩, rules := [{ kind := .right, who := "party", what := "agree to stipulations of fact or law", quote := "Agree to stipulations of fact or" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.017», "e", some 4⟩, rules := [{ kind := .right, who := "party", what := "present evidence relevant to issues at hearing", quote := "Present evidence relevant to the issues" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.017», "f", some 5⟩, rules := [{ kind := .right, who := "party", what := "present and cross-examine witnesses", quote := "Present and cross-examine witnesses;" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.017», "g", some 6⟩, rules := [{ kind := .right, who := "party", what := "present oral argument at hearing as permitted by ALJ", quote := "Present oral argument at the hearing" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.017», "h", some 7⟩, rules := [{ kind := .right, who := "party", what := "submit written briefs, proposed findings, and conclusions after hearing", quote := "Submit written briefs and proposed findings" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s105_70_018 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-70.018»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.018», "a", some 0⟩, rules := [{ kind := .duty, who := "ALJ", what := "conduct fair hearing, avoid delay, maintain order, ensure record made", quote := "conduct a fair and impartial hearing," }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.018», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.018», "b/1", some 2⟩, rules := [{ kind := .power, who := "ALJ", what := "set and change date, time, and place of hearing", quote := "Set and change the date, time," }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.018», "b/2", some 3⟩, rules := [{ kind := .power, who := "ALJ", what := "continue or recess hearing in whole or part", quote := "Continue or recess the hearing in" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.018», "b/3", some 4⟩, rules := [{ kind := .power, who := "ALJ", what := "hold conferences to identify, simplify issues or aid expeditious disposition", quote := "Hold conferences to identify or simplify" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.018», "b/4", some 5⟩, rules := [{ kind := .power, who := "ALJ", what := "administer oaths and affirmations", quote := "Administer oaths and affirmations;" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.018», "b/5", some 6⟩, rules := [{ kind := .power, who := "ALJ", what := "issue subpoenas for witness attendance and document production", quote := "Issue subpoenas requiring the attendance of" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.018», "b/6", some 7⟩, rules := [{ kind := .power, who := "ALJ", what := "rule on motions and procedural matters", quote := "Rule on motions and other procedural" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.018», "b/7", some 8⟩, rules := [{ kind := .power, who := "ALJ", what := "regulate scope and timing of discovery", quote := "Regulate the scope and timing of" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.018», "b/8", some 9⟩, rules := [{ kind := .power, who := "ALJ", what := "regulate course of hearing and conduct of representatives and parties", quote := "Regulate the course of the hearing" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.018», "b/9", some 10⟩, rules := [{ kind := .power, who := "ALJ", what := "examine witnesses", quote := "Examine witnesses;" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.018», "b/10", some 11⟩, rules := [{ kind := .power, who := "ALJ", what := "receive, rule on, exclude, or limit evidence", quote := "Receive, rule on, exclude, or" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.018», "b/11", some 12⟩, rules := [{ kind := .power, who := "ALJ", what := "take official notice of facts upon party motion", quote := "take official notice of facts;" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.018», "b/12", some 13⟩, rules := [{ kind := .power, who := "ALJ", what := "decide cases in whole or part by summary judgment", cond := ["party moves", "no disputed issue of material fact"], quote := "decide cases, in whole or in" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.018», "b/13", some 14⟩, rules := [{ kind := .power, who := "ALJ", what := "conduct conference, argument, or hearing in person or by telephone", quote := "Conduct any conference, argument, or" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.018», "b/14", some 15⟩, rules := [{ kind := .power, who := "ALJ", what := "exercise authority necessary to carry out responsibilities", quote := "Exercise such other authority as is" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.018», "c", some 16⟩, rules := [{ kind := .prohibition, who := "ALJ", what := "find Federal statutes or regulations invalid", quote := "not have the authority to find" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s105_70_019 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-70.019»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.019», "a", some 0⟩, rules := [{ kind := .power, who := "ALJ", what := "schedule prehearing conferences as appropriate", quote := "schedule prehearing conferences as appropriate." }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.019», "b", some 1⟩, rules := [{ kind := .duty, who := "ALJ", what := "schedule at least one prehearing conference at reasonable advance time", cond := ["party moves"], quote := "schedule at least one prehearing conference" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.019», "c", some 2⟩, rules := [{ kind := .permission, who := "ALJ", what := "use prehearing conferences to discuss procedural and substantive matters", refs := [⟨UsLaw.Cfr.T41.«s105-70.019», "c/1", some 3⟩, ⟨UsLaw.Cfr.T41.«s105-70.019», "c/2", some 4⟩, ⟨UsLaw.Cfr.T41.«s105-70.019», "c/3", some 5⟩, ⟨UsLaw.Cfr.T41.«s105-70.019», "c/4", some 6⟩, ⟨UsLaw.Cfr.T41.«s105-70.019», "c/5", some 7⟩, ⟨UsLaw.Cfr.T41.«s105-70.019», "c/6", some 8⟩, ⟨UsLaw.Cfr.T41.«s105-70.019», "c/7", some 9⟩, ⟨UsLaw.Cfr.T41.«s105-70.019», "c/8", some 10⟩, ⟨UsLaw.Cfr.T41.«s105-70.019», "c/9", some 11⟩, ⟨UsLaw.Cfr.T41.«s105-70.019», "c/10", some 12⟩], quote := "use prehearing conferences to discuss the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.019», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.019», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.019», "c/3", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.019», "c/4", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.019», "c/5", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.019», "c/6", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.019», "c/7", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.019», "c/8", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.019», "c/9", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.019», "c/10", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.019», "d", some 13⟩, rules := [{ kind := .power, who := "ALJ", what := "issue order containing matters agreed upon or ordered at prehearing conference", quote := "issue an order containing all matters" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s105_70_020 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-70.020»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.020», "a", some 0⟩, rules := [{ kind := .right, who := "defendant", what := "review and obtain copies of relevant unprivileged materials", cond := ["written request made to reviewing official", "fees paid"], refs := [⟨UsLaw.Cfr.T41.«s105-70.004», "b", some 4⟩], quote := "review any relevant and material documents," }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.020», "b", some 1⟩, rules := [{ kind := .right, who := "defendant", what := "obtain copy of all exculpatory information relating to complaint allegations", cond := ["written request made to reviewing official"], quote := "obtain a copy of all exculpatory" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.020», "c", some 2⟩, rules := [{ kind := .exemption, who := "notice sent to Attorney General under § 105-70.005", what := "is not discoverable under any circumstances", refs := [⟨UsLaw.Cfr.T41.«s105-70.005», "", none⟩], quote := "not discoverable under any circumstances." }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.020», "d", some 3⟩, rules := [{ kind := .procedure, who := "defendant", what := "file motion to compel disclosure of documents with ALJ", when := "following filing of answer under § 105-70.009", refs := [⟨UsLaw.Cfr.T41.«s105-70.009», "", none⟩], quote := "file a motion to compel disclosure" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s105_70_021 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-70.021»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.021», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.021», "a/1", some 1⟩, rules := [{ kind := .right, who := "party", what := "request production of documents for inspection and copying", quote := "Requests for production of documents" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.021», "a/2", some 2⟩, rules := [{ kind := .right, who := "party", what := "request admissions of authenticity or truth", quote := "Requests for admissions of the authenticity" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.021», "a/3", some 3⟩, rules := [{ kind := .right, who := "party", what := "serve written interrogatories", quote := "Written interrogatories; and" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.021», "a/4", some 4⟩, rules := [{ kind := .right, who := "party", what := "conduct depositions", quote := "Depositions." }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.021», "b", some 5⟩, rules := [{ kind := .definition, who := "documents", what := "includes information, documents, reports, answers, records, accounts, papers, and data", refs := [⟨UsLaw.Cfr.T41.«s105-70.022», "", none⟩, ⟨UsLaw.Cfr.T41.«s105-70.023», "", none⟩], quote := "the term “documents” includes information" },
+        { kind := .effect, who := "person", what := "no interpretation requiring creation of a document", quote := "Nothing contained herein shall be interpreted" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.021», "c", some 6⟩, rules := [{ kind := .effect, who := "party", what := "discovery available only as ordered by the ALJ", exc := ["mutually agreed to by the parties"], quote := "discovery is available only as ordered" },
+        { kind := .duty, who := "ALJ", what := "regulate timing of discovery", quote := "ALJ shall regulate the timing" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.021», "d/1", some 8⟩, rules := [{ kind := .permission, who := "party seeking discovery", what := "file motion for discovery with ALJ accompanied by discovery or summary", quote := "party seeking discovery may file a motion" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.021», "d/2", some 9⟩, rules := [{ kind := .permission, who := "party", what := "file opposition or motion for protective order", when := "within ten days of service", refs := [⟨UsLaw.Cfr.T41.«s105-70.024», "", none⟩], quote := "party may file an opposition" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.021», "d/3", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.021», "d/3/i", some 11⟩, rules := [{ kind := .power, who := "ALJ", what := "grant discovery motion only if necessary for expeditious fair reasonable consideration", refs := [⟨UsLaw.Cfr.T41.«s105-70.021», "d/3", some 10⟩], quote := "necessary for the expeditious, fair" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.021», "d/3/ii", some 12⟩, rules := [{ kind := .power, who := "ALJ", what := "grant discovery motion only if not unduly costly or burdensome", refs := [⟨UsLaw.Cfr.T41.«s105-70.021», "d/3", some 10⟩], quote := "not unduly costly or burdensome;" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.021», "d/3/iii", some 13⟩, rules := [{ kind := .power, who := "ALJ", what := "grant discovery motion only if not unduly delaying proceeding", refs := [⟨UsLaw.Cfr.T41.«s105-70.021», "d/3", some 10⟩], quote := "Will not unduly delay the proceeding;" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.021», "d/3/iv", some 14⟩, rules := [{ kind := .power, who := "ALJ", what := "grant discovery motion only if not seeking privileged information", refs := [⟨UsLaw.Cfr.T41.«s105-70.021», "d/3", some 10⟩], quote := "Does not seek privileged information." }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.021», "d/4", some 15⟩, rules := [{ kind := .duty, who := "party seeking discovery", what := "bear burden of showing discovery should be allowed", quote := "burden of showing that discovery should" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.021», "d/5", some 16⟩, rules := [{ kind := .power, who := "ALJ", what := "grant discovery subject to protective order", refs := [⟨UsLaw.Cfr.T41.«s105-70.024», "", none⟩], quote := "ALJ may grant discovery subject to" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.021», "e/1", some 18⟩, rules := [{ kind := .duty, who := "ALJ", what := "issue deposition subpoena specifying time and place and document production", cond := ["motion for deposition is granted"], quote := "ALJ shall issue a subpoena" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.021», "e/2", some 19⟩, rules := [{ kind := .duty, who := "party seeking to depose", what := "serve subpoena in manner prescribed in referenced section", refs := [⟨UsLaw.Cfr.T41.«s105-70.008», "", none⟩], quote := "party seeking to depose shall serve" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.021», "e/3", some 20⟩, rules := [{ kind := .permission, who := "deponent", what := "file motion to quash or motion for protective order", when := "within ten days of service", quote := "deponent may file with the ALJ" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.021», "e/4", some 21⟩, rules := [{ kind := .duty, who := "party seeking to depose", what := "provide for verbatim transcript and make available for inspection copying", quote := "party seeking to depose shall provide" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.021», "f", some 22⟩, rules := [{ kind := .duty, who := "party", what := "bear own costs of discovery", quote := "Each party shall bear its own" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 18, some 19, some 20, some 21, some 22] }
+
+noncomputable def c_s105_70_022 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-70.022»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.022», "a", some 0⟩, rules := [{ kind := .duty, who := "parties", what := "exchange witness lists, prior statements, and proposed hearing exhibits", when := "at least 15 days before hearing", refs := [⟨UsLaw.Cfr.T41.«s105-70.033», "b", some 1⟩], quote := "parties shall exchange witness lists, copies" },
+        { kind := .duty, who := "party relying on deposition transcript", what := "provide each party copy of specific pages intended for evidence", when := "at time documents are exchanged", quote := "provide each party with a copy" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.022», "b", some 1⟩, rules := [{ kind := .prohibition, who := "ALJ", what := "admit testimony of unlisted witness or unprovided exhibit", cond := ["party objects"], exc := ["good cause found", "no prejudice to objecting party"], quote := "ALJ shall not admit into evidence" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.022», "c", some 2⟩, rules := [{ kind := .effect, who := "documents exchanged under (a)", what := "deemed authentic for admissibility at hearing", exc := ["another party objects within set time"], refs := [⟨UsLaw.Cfr.T41.«s105-70.022», "a", some 0⟩], quote := "deemed to be authentic for the purpose" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s105_70_023 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-70.023»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.023», "a", some 0⟩, rules := [{ kind := .permission, who := "party", what := "request ALJ issue subpoena for appearance and testimony at hearing", quote := "party wishing to procure the appearance" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.023», "b", some 1⟩, rules := [{ kind := .effect, who := "subpoena", what := "may require individual to produce documents at hearing", quote := "subpoena requiring the attendance and testimony" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.023», "c", some 2⟩, rules := [{ kind := .duty, who := "party seeking a subpoena", what := "file written request specifying documents and designating witnesses with particularity", exc := ["allowed by ALJ for good cause"], when := "not less than 15 days before hearing", quote := "party seeking a subpoena shall file" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.023», "d", some 3⟩, rules := [{ kind := .duty, who := "subpoena", what := "specify time, place to appear, and documents to produce", quote := "subpoena shall specify the time and" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.023», "e", some 4⟩, rules := [{ kind := .duty, who := "party seeking subpoena", what := "serve subpoena in manner prescribed in referenced section", refs := [⟨UsLaw.Cfr.T41.«s105-70.008», "", none⟩], quote := "party seeking the subpoena shall serve" },
+        { kind := .permission, who := "party seeking subpoena", what := "serve subpoena on party or controlled individual by first class mail", quote := "may be served by first class" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.023», "f", some 5⟩, rules := [{ kind := .permission, who := "party or subpoenaed individual", what := "file motion to quash subpoena with ALJ", when := "within ten days after service or compliance time", quote := "file with the ALJ a motion" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s105_70_024 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-70.024»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.024», "a", some 0⟩, rules := [{ kind := .permission, who := "party, prospective witness, or deponent", what := "file motion for protective order to limit evidence availability or disclosure", quote := "file a motion for a protective" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.024», "b", some 1⟩, rules := [{ kind := .power, who := "ALJ", what := "make protective order required by justice against annoyance, oppression, or undue burden", refs := [⟨UsLaw.Cfr.T41.«s105-70.024», "b/1", some 2⟩, ⟨UsLaw.Cfr.T41.«s105-70.024», "b/2", some 3⟩, ⟨UsLaw.Cfr.T41.«s105-70.024», "b/3", some 4⟩, ⟨UsLaw.Cfr.T41.«s105-70.024», "b/4", some 5⟩, ⟨UsLaw.Cfr.T41.«s105-70.024», "b/5", some 6⟩, ⟨UsLaw.Cfr.T41.«s105-70.024», "b/6", some 7⟩, ⟨UsLaw.Cfr.T41.«s105-70.024», "b/7", some 8⟩, ⟨UsLaw.Cfr.T41.«s105-70.024», "b/8", some 9⟩, ⟨UsLaw.Cfr.T41.«s105-70.024», "b/9", some 10⟩], quote := "ALJ may make any order which" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.024», "b/1", some 2⟩, rules := [{ kind := .power, who := "ALJ", what := "order that discovery not be had", quote := "That the discovery not be had;" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.024», "b/2", some 3⟩, rules := [{ kind := .power, who := "ALJ", what := "order discovery only on specified terms and conditions", quote := "discovery may be had only on" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.024», "b/3", some 4⟩, rules := [{ kind := .power, who := "ALJ", what := "order discovery only through method other than requested", quote := "had only through a method of" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.024», "b/4", some 5⟩, rules := [{ kind := .power, who := "ALJ", what := "order certain matters not inquired into or discovery scope limited", quote := "That certain matters not be inquired" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.024», "b/5", some 6⟩, rules := [{ kind := .power, who := "ALJ", what := "order discovery conducted with only designated persons present", quote := "conducted with no one present except" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.024», "b/6", some 7⟩, rules := [{ kind := .power, who := "ALJ", what := "order contents of discovery or evidence be sealed", quote := "That the contents of discovery or" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.024», "b/7", some 8⟩, rules := [{ kind := .power, who := "ALJ", what := "order sealed deposition opened only by ALJ order", quote := "deposition after being sealed be opened" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.024», "b/8", some 9⟩, rules := [{ kind := .power, who := "ALJ", what := "order trade secret or confidential information not disclosed or disclosed designatedly", quote := "trade secret or other confidential research" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.024», "b/9", some 10⟩, rules := [{ kind := .power, who := "ALJ", what := "order simultaneous filing of specified documents in sealed envelopes", quote := "simultaneously file specified documents or information" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s105_70_025 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-70.025»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.025», "", none⟩, rules := [{ kind := .duty, who := "party requesting a subpoena", what := "pay witness fees and mileage costs matching US District Court amounts", quote := "party requesting a subpoena shall pay" },
+        { kind := .duty, who := "party requesting a subpoena", what := "accompany subpoena with check for witness fees and mileage", exc := ["subpoena is issued on behalf of Authority"], quote := "check for witness fees and mileage" }] }],
+    worded := [none] }
+
+noncomputable def c_s105_70_026 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-70.026»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.026», "a/1", some 1⟩, rules := [{ kind := .duty, who := "filer", what := "include original and two copies of documents filed with ALJ", quote := "Documents filed with the ALJ shall" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.026», "a/2", some 2⟩, rules := [{ kind := .duty, who := "filer", what := "include caption with action title, case number, and paper designation", quote := "Every pleading and paper filed in" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.026», "a/3", some 3⟩, rules := [{ kind := .duty, who := "filer", what := "sign pleading or paper and include address and telephone number", quote := "Every pleading and paper shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.026», "a/4", some 4⟩, rules := [{ kind := .effect, who := "papers", what := "considered filed when mailed", quote := "Papers are considered filed when they" },
+        { kind := .effect, who := "date of mailing", what := "established by certificate or proof of certified or registered mail", quote := "Date of mailing may be established" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.026», "b", some 5⟩, rules := [{ kind := .duty, who := "party filing a document", what := "serve copy on every other party at time of filing", quote := "party filing a document with the" },
+        { kind := .procedure, who := "party", what := "serve documents by delivery or prepaid US mail to last address", exc := ["required to be served under referenced section"], refs := [⟨UsLaw.Cfr.T41.«s105-70.008», "", none⟩], quote := "Service upon any party of any" },
+        { kind := .duty, who := "party", what := "serve representative in lieu of actual party if represented", quote := "service shall be made upon such" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.026», "c", some 6⟩, rules := [{ kind := .effect, who := "certificate of individual serving document", what := "constitutes proof of service", quote := "setting forth the manner of service" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s105_70_027 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-70.027»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.027», "a", some 0⟩, rules := [{ kind := .procedure, who := "person computing time", what := "begin with day following event and include last day", exc := ["last day is weekend or federal legal holiday"], quote := "time begins with the day following" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.027», "b", some 1⟩, rules := [{ kind := .procedure, who := "person computing time", what := "exclude intermediate weekends and federal holidays when period is under 7 days", quote := "intermediate Saturdays, Sundays, and legal holidays" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.027», "c", some 2⟩, rules := [{ kind := .effect, who := "party responding to mailed document", what := "receive additional five days to respond", quote := "additional five days will be added" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s105_70_028 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-70.028»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.028», "a", some 0⟩, rules := [{ kind := .procedure, who := "applicant", what := "apply for ALJ order or ruling by motion stating relief, authority, facts", quote := "Any application to the ALJ for" },
+        { kind := .duty, who := "applicant", what := "file motion with ALJ and serve on all other parties", quote := "shall be filed with the ALJ" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.028», "b", some 1⟩, rules := [{ kind := .duty, who := "moving party", what := "submit all motions in writing", exc := ["made during prehearing conference or at hearing"], quote := "all motions shall be in writing." },
+        { kind := .power, who := "ALJ", what := "require oral motions be reduced to writing", quote := "ALJ may require that oral motions" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.028», "c", some 2⟩, rules := [{ kind := .permission, who := "party", what := "file response to written motion", when := "within 15 days after service", quote := "any party may file a response" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.028», "d", some 3⟩, rules := [{ kind := .prohibition, who := "ALJ", what := "grant written motion before response time expires", exc := ["consent of parties", "following hearing on motion"], quote := "ALJ may not grant a written" },
+        { kind := .power, who := "ALJ", what := "overrule or deny written motion without awaiting response", quote := "overrule or deny such motion without" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.028», "e", some 4⟩, rules := [{ kind := .duty, who := "ALJ", what := "make reasonable effort to dispose of outstanding motions before hearing", quote := "ALJ shall make a reasonable effort" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s105_70_029 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-70.029»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.029», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.029», "a/1", some 1⟩, rules := [{ kind := .power, who := "ALJ", what := "sanction person for failing to comply with order, rule, or procedure", refs := [⟨UsLaw.Cfr.T41.«s105-70.029», "a", some 0⟩], quote := "Failing to comply with an order" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.029», "a/2", some 2⟩, rules := [{ kind := .power, who := "ALJ", what := "sanction person for failing to prosecute or defend action", refs := [⟨UsLaw.Cfr.T41.«s105-70.029», "a", some 0⟩], quote := "Failing to prosecute or defend an" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.029», "a/3", some 3⟩, rules := [{ kind := .power, who := "ALJ", what := "sanction person for misconduct interfering with speedy, orderly, or fair hearing", refs := [⟨UsLaw.Cfr.T41.«s105-70.029», "a", some 0⟩], quote := "Engaging in other misconduct that interferes" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.029», "b", some 4⟩, rules := [{ kind := .duty, who := "ALJ", what := "ensure sanction reasonably relates to severity and nature of misconduct", refs := [⟨UsLaw.Cfr.T41.«s105-70.029», "c", some 5⟩, ⟨UsLaw.Cfr.T41.«s105-70.029», "d", some 10⟩, ⟨UsLaw.Cfr.T41.«s105-70.029», "e", some 11⟩], quote := "sanction, including but not limited to" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.029», "c", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.029», "c/1", some 6⟩, rules := [{ kind := .power, who := "ALJ", what := "draw adverse inference regarding sought information", cond := ["party fails to comply with discovery order"], refs := [⟨UsLaw.Cfr.T41.«s105-70.029», "c", some 5⟩], quote := "Draw an inference in favor of" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.029», "c/2", some 7⟩, rules := [{ kind := .power, who := "ALJ", what := "deem requested matter admitted", cond := ["party fails to comply with request for admission"], refs := [⟨UsLaw.Cfr.T41.«s105-70.029», "c", some 5⟩], quote := "deem each matter of which an" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.029», "c/3", some 8⟩, rules := [{ kind := .power, who := "ALJ", what := "prohibit party failing to comply from introducing or relying on evidence", cond := ["party fails to comply with order"], refs := [⟨UsLaw.Cfr.T41.«s105-70.029», "c", some 5⟩], quote := "Prohibit the party failing to comply" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.029», "c/4", some 9⟩, rules := [{ kind := .power, who := "ALJ", what := "strike part of pleadings or submissions of non-complying party", cond := ["party fails to comply with request"], refs := [⟨UsLaw.Cfr.T41.«s105-70.029», "c", some 5⟩], quote := "Strike any part of the pleadings" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.029», "d", some 10⟩, rules := [{ kind := .power, who := "ALJ", what := "dismiss action or issue initial decision imposing penalties and assessments", cond := ["party fails to prosecute or defend action"], quote := "ALJ may dismiss the action or" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.029», "e", some 11⟩, rules := [{ kind := .power, who := "ALJ", what := "refuse to consider untimely motion, request, response, brief, or document", quote := "ALJ may refuse to consider any" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s105_70_030 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-70.030»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.030», "a", some 0⟩, rules := [{ kind := .duty, who := "ALJ", what := "conduct hearing on record to determine liability, civil penalty, and assessment", refs := [⟨UsLaw.Cfr.T41.«s105-70.003», "", none⟩], quote := "ALJ shall conduct a hearing on" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.030», "b", some 1⟩, rules := [{ kind := .duty, who := "authority", what := "prove defendant's liability and aggravating factors by preponderance of evidence", quote := "authority shall prove defendant's liability and" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.030», "c", some 2⟩, rules := [{ kind := .duty, who := "defendant", what := "prove affirmative defenses and mitigating factors by preponderance of evidence", quote := "defendant shall prove any affirmative defenses" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.030», "d", some 3⟩, rules := [{ kind := .effect, who := "hearing", what := "open to public", exc := ["otherwise ordered by ALJ for good cause"], quote := "hearing shall be open to the" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s105_70_031 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-70.031»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.031», "", none⟩, rules := [{ kind := .procedure, who := "ALJ and Authority Head", what := "evaluate mitigating or aggravating circumstances and articulate supporting reasons", quote := "evaluate any circumstances presented that mitigate" }] }],
+    worded := [none] }
+
+noncomputable def c_s105_70_032 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-70.032»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.032», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.032», "a/1", some 1⟩, rules := [{ kind := .permission, who := "ALJ", what := "hold hearing in district where defendant resides or transacts business", refs := [⟨UsLaw.Cfr.T41.«s105-70.032», "a", some 0⟩], quote := "defendant resides or transacts business;" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.032», "a/2", some 2⟩, rules := [{ kind := .permission, who := "ALJ", what := "hold hearing in district where claim or statement was made", refs := [⟨UsLaw.Cfr.T41.«s105-70.032», "a", some 0⟩], quote := "claim or statement in issue was" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.032», "a/3", some 3⟩, rules := [{ kind := .permission, who := "ALJ", what := "hold hearing in other place agreed upon by defendant and ALJ", refs := [⟨UsLaw.Cfr.T41.«s105-70.032», "a", some 0⟩], quote := "other place as may be agreed" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.032», "b", some 4⟩, rules := [{ kind := .right, who := "party", what := "present arguments regarding location of hearing", quote := "Each party shall have the opportunity" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.032», "c", some 5⟩, rules := [{ kind := .duty, who := "ALJ", what := "order place and time at which hearing shall be held", quote := "hearing shall be held at the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s105_70_033 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-70.033»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.033», "a", some 0⟩, rules := [{ kind := .duty, who := "witness", what := "give testimony orally under oath or affirmation at hearing", exc := ["provided in paragraph (b)"], refs := [⟨UsLaw.Cfr.T41.«s105-70.033», "b", some 1⟩], quote := "testimony at the hearing shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.033», "b", some 1⟩, rules := [{ kind := .power, who := "ALJ", what := "admit testimony as written statement or deposition", quote := "testimony may be admitted in the" },
+        { kind := .duty, who := "proponent of written statement", what := "provide statement and witness address to other parties with sufficient time", quote := "written statement must be provided to" },
+        { kind := .duty, who := "parties", what := "exchange prior written witness statements and deposition transcripts under referenced section", refs := [⟨UsLaw.Cfr.T41.«s105-70.022», "a", some 0⟩], quote := "deposition transcripts shall be exchanged as" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.033», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.033», "c/1", some 3⟩, rules := [{ kind := .duty, who := "ALJ", what := "exercise control over interrogation and evidence to ascertain truth", refs := [⟨UsLaw.Cfr.T41.«s105-70.033», "c", some 2⟩], quote := "Make the interrogation and presentation effective" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.033», "c/2", some 4⟩, rules := [{ kind := .duty, who := "ALJ", what := "exercise control over interrogation and evidence to avoid needless time consumption", refs := [⟨UsLaw.Cfr.T41.«s105-70.033», "c", some 2⟩], quote := "Avoid needless consumption of time, and" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.033», "c/3", some 5⟩, rules := [{ kind := .duty, who := "ALJ", what := "exercise control over interrogation and evidence to protect witnesses from harassment", refs := [⟨UsLaw.Cfr.T41.«s105-70.033», "c", some 2⟩], quote := "Protect witnesses from harassment or undue" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.033», "d", some 6⟩, rules := [{ kind := .duty, who := "ALJ", what := "permit cross-examination required for full and true disclosure of facts", quote := "ALJ shall permit the parties to" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.033», "e", some 7⟩, rules := [{ kind := .procedure, who := "cross-examiner", what := "conduct outside-scope cross-examination as direct examination with limited leading questions", quote := "cross-examination on matters outside the scope" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.033», "f", some 8⟩, rules := [{ kind := .duty, who := "ALJ", what := "order witnesses excluded upon motion of any party", exc := ["individual excluded by f/1, f/2, f/3"], refs := [⟨UsLaw.Cfr.T41.«s105-70.033», "f/1", some 9⟩, ⟨UsLaw.Cfr.T41.«s105-70.033», "f/2", some 10⟩, ⟨UsLaw.Cfr.T41.«s105-70.033», "f/3", some 11⟩], quote := "ALJ shall order witnesses excluded so" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.033», "f/1", some 9⟩, rules := [{ kind := .exemption, who := "party who is an individual", what := "exclusion from hearing witness sequestration", refs := [⟨UsLaw.Cfr.T41.«s105-70.033», "f", some 8⟩], quote := "party who is an individual;" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.033», "f/2", some 10⟩, rules := [{ kind := .exemption, who := "officer or employee appearing pro se or designated by entity", what := "exclusion from hearing witness sequestration", refs := [⟨UsLaw.Cfr.T41.«s105-70.033», "f", some 8⟩], quote := "appearing for the entity pro se" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.033», "f/3", some 11⟩, rules := [{ kind := .exemption, who := "essential individual or assisting Government employee", what := "exclusion from hearing witness sequestration", refs := [⟨UsLaw.Cfr.T41.«s105-70.033», "f", some 8⟩], quote := "essential to the presentation of its" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s105_70_034 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-70.034»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.034», "a", some 0⟩, rules := [{ kind := .power, who := "ALJ", what := "determine admissibility of evidence", quote := "ALJ shall determine the admissibility of" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.034», "b", some 1⟩, rules := [{ kind := .exemption, who := "ALJ", what := "bound by Federal Rules of Evidence", exc := ["provided in this part"], quote := "ALJ shall not be bound by" },
+        { kind := .power, who := "ALJ", what := "apply Federal Rules of Evidence where appropriate", quote := "ALJ may apply the Federal Rules" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.034», "c", some 2⟩, rules := [{ kind := .duty, who := "ALJ", what := "exclude irrelevant and immaterial evidence", quote := "ALJ shall exclude irrelevant and immaterial" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.034», "d", some 3⟩, rules := [{ kind := .power, who := "ALJ", what := "exclude relevant evidence if probative value outweighed by prejudice or delay", quote := "evidence may be excluded if its" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.034», "e", some 4⟩, rules := [{ kind := .power, who := "ALJ", what := "exclude privileged evidence under Federal law", quote := "evidence may be excluded if it" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.034», "f", some 5⟩, rules := [{ kind := .prohibition, who := "ALJ", what := "admit evidence of compromise or settlement beyond FRE 408", quote := "settlement shall be inadmissible to the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.034», "g", some 6⟩, rules := [{ kind := .duty, who := "ALJ", what := "permit parties to introduce rebuttal witnesses and evidence", quote := "ALJ shall permit the parties to" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.034», "h", some 7⟩, rules := [{ kind := .right, who := "party", what := "examine all documents and evidence taken for record", exc := ["ordered otherwise pursuant to referenced section"], refs := [⟨UsLaw.Cfr.T41.«s105-70.024», "", none⟩], quote := "open to examination by all parties" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s105_70_035 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-70.035»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.035», "a", some 0⟩, rules := [{ kind := .procedure, who := "ALJ", what := "record and transcribe hearing", quote := "hearing will be recorded and transcribed." },
+        { kind := .right, who := "person", what := "obtain transcripts from ALJ at actual duplication cost", quote := "Transcripts may be obtained following the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.035», "b", some 1⟩, rules := [{ kind := .definition, who := "record", what := "transcript, evidence, papers, and requests filed in proceeding", quote := "constitute the record for the decision" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.035», "c", some 2⟩, rules := [{ kind := .right, who := "anyone", what := "inspect and copy record upon paying reasonable fee", exc := ["ordered otherwise by ALJ pursuant to referenced section"], refs := [⟨UsLaw.Cfr.T41.«s105-70.024», "", none⟩], quote := "record may be inspected and copied" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s105_70_036 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-70.036»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.036», "", none⟩, rules := [{ kind := .power, who := "ALJ", what := "require parties to file post-hearing briefs", quote := "ALJ may require the parties to" },
+        { kind := .right, who := "party", what := "file post-hearing brief with optional proposed findings and conclusions", quote := "any party may file a post-hearing" },
+        { kind := .duty, who := "ALJ", what := "fix post-hearing brief filing time not exceeding 60 days", amt := "60 days", quote := "ALJ shall fix the time for" },
+        { kind := .power, who := "ALJ", what := "permit parties to file reply briefs", quote := "ALJ may permit the parties to" }] }],
+    worded := [none] }
+
+noncomputable def c_s105_70_037 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-70.037»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.037», "a", some 0⟩, rules := [{ kind := .duty, who := "ALJ", what := "issue initial decision based only on record containing findings and conclusions", quote := "ALJ shall issue an initial decision" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.037», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.037», "b/1", some 2⟩, rules := [{ kind := .duty, who := "ALJ", what := "include finding whether claims or statements violate referenced section", refs := [⟨UsLaw.Cfr.T41.«s105-70.003», "", none⟩, ⟨UsLaw.Cfr.T41.«s105-70.037», "b", some 1⟩], quote := "claims or statements identified in the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.037», "b/2", some 3⟩, rules := [{ kind := .duty, who := "ALJ", what := "include finding on penalty or assessment amount considering mitigating/aggravating factors", refs := [⟨UsLaw.Cfr.T41.«s105-70.037», "b", some 1⟩], quote := "appropriate amount of any such penalties" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.037», "c", some 4⟩, rules := [{ kind := .duty, who := "ALJ", what := "serve initial decision and appeal rights statement within 90 days", when := "within 90 days after briefs expire", quote := "ALJ shall promptly serve the initial" },
+        { kind := .duty, who := "ALJ", what := "notify parties of delay reason and set new deadline", cond := ["ALJ fails to meet 90-day deadline"], quote := "notify the parties of the reason" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.037», "d", some 5⟩, rules := [{ kind := .effect, who := "initial decision of ALJ", what := "constitutes final binding decision of Authority Head 30 days after issuance", exc := ["timely appealed", "motion for reconsideration timely filed"], when := "30 days after issuance", quote := "constitute the final decision of the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s105_70_038 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-70.038»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.038», "a", some 0⟩, rules := [{ kind := .right, who := "party", what := "file motion for reconsideration of initial decision", exc := ["provided in paragraph (d)"], when := "within 20 days of receipt", refs := [⟨UsLaw.Cfr.T41.«s105-70.038», "d", some 3⟩], quote := "party may file a motion for" },
+        { kind := .effect, who := "receipt", what := "presumed five days from mailing date if served by mail", exc := ["contrary proof"], quote := "presumed to be five days from" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.038», "b", some 1⟩, rules := [{ kind := .duty, who := "moving party", what := "state claimed errors, nature of errors, and accompany supporting brief", quote := "motion must set forth the matters" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.038», "c", some 2⟩, rules := [{ kind := .effect, who := "response to motion for reconsideration", what := "allowed only upon request of ALJ", quote := "allowed only upon request of the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.038», "d", some 3⟩, rules := [{ kind := .prohibition, who := "party", what := "file motion for reconsideration of initial decision revised upon previous reconsideration", quote := "No party may file a motion" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.038», "e", some 4⟩, rules := [{ kind := .power, who := "ALJ", what := "dispose of reconsideration motion by denying it or issuing revised decision", quote := "ALJ may dispose of a motion" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.038», "f", some 5⟩, rules := [{ kind := .effect, who := "initial decision", what := "constitutes final binding decision 30 days after motion denial", exc := ["timely appealed to Authority Head under § 105-70.039"], when := "30 days after denial", refs := [⟨UsLaw.Cfr.T41.«s105-70.039», "", none⟩], quote := "initial decision shall constitute the final" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.038», "g", some 6⟩, rules := [{ kind := .effect, who := "revised initial decision", what := "constitutes final binding decision 30 days after issuance", exc := ["timely appealed to Authority Head under § 105-70.039"], when := "30 days after issuance", refs := [⟨UsLaw.Cfr.T41.«s105-70.039», "", none⟩], quote := "decision shall constitute the final decision" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s105_70_039 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-70.039»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.039», "a", some 0⟩, rules := [{ kind := .right, who := "defendant determined liable", what := "appeal initial decision to Authority Head by filing notice of appeal", cond := ["defendant filed timely answer"], quote := "defendant who has filed a timely" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.039», "b/1", some 2⟩, rules := [{ kind := .permission, who := "defendant", what := "file notice of appeal within 30 days after initial decision", when := "within 30 days after issuance", quote := "notice of appeal may be filed" },
+        { kind := .effect, who := "appeal consideration", what := "stayed automatically pending resolution of motion for reconsideration", cond := ["another party files reconsideration motion"], refs := [⟨UsLaw.Cfr.T41.«s105-70.038», "", none⟩], quote := "stayed automatically pending resolution of the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.039», "b/2", some 3⟩, rules := [{ kind := .permission, who := "defendant", what := "file notice of appeal within 30 days after reconsideration decision", cond := ["reconsideration motion timely filed"], when := "within 30 days after denial or revision", quote := "notice of appeal may be filed" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.039», "b/3", some 4⟩, rules := [{ kind := .power, who := "Authority Head", what := "extend appeal filing period for an additional 30 days", cond := ["defendant requests within initial period and shows good cause"], amt := "30 days", quote := "Authority Head may extend the initial" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.039», "c", some 5⟩, rules := [{ kind := .duty, who := "ALJ", what := "forward record to Authority Head", cond := ["timely appeal filed and reconsideration deadline expired"], refs := [⟨UsLaw.Cfr.T41.«s105-70.038», "", none⟩], quote := "ALJ shall forward the record of" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.039», "d", some 6⟩, rules := [{ kind := .duty, who := "appellant", what := "accompany notice of appeal with written brief specifying exceptions and reasons", quote := "notice of appeal shall be accompanied" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.039», "e", some 7⟩, rules := [{ kind := .permission, who := "Authority representative", what := "file brief in opposition to exceptions within 30 days", when := "within 30 days of receipt", quote := "representative for the Authority may file" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.039», "f", some 8⟩, rules := [{ kind := .effect, who := "person", what := "no right to appear personally before Authority Head", quote := "no right to appear personally before" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.039», "g", some 9⟩, rules := [{ kind := .effect, who := "person", what := "no right to appeal interlocutory ruling by ALJ", quote := "no right to appeal any interlocutory" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.039», "h", some 10⟩, rules := [{ kind := .prohibition, who := "Authority Head", what := "consider objection not raised before ALJ", exc := ["extraordinary circumstances demonstrated"], quote := "Authority Head shall not consider any" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.039», "i", some 11⟩, rules := [{ kind := .duty, who := "Authority Head", what := "remand matter to ALJ for consideration of additional evidence", cond := ["party demonstrates evidence is material and reasonable grounds for omission"], quote := "Authority Head shall remand the matter" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.039», "j", some 12⟩, rules := [{ kind := .power, who := "Authority Head", what := "affirm, reduce, reverse, compromise, remand, or settle penalty or assessment", quote := "Authority Head may affirm, reduce" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.039», "k", some 13⟩, rules := [{ kind := .duty, who := "Authority Head", what := "promptly serve decision copy and statement of judicial review rights", quote := "Authority Head shall promptly serve" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.039», "l", some 14⟩, rules := [{ kind := .effect, who := "liability determination under referenced section", what := "final and not subject to judicial review", exc := ["petition for review filed under 31 USC 3805 within 60 days"], when := "60 days after service", refs := [⟨UsLaw.Usc.T31.«s3805», "", none⟩, ⟨UsLaw.Cfr.T41.«s105-70.003», "", none⟩], quote := "final and is not subject to" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s105_70_040 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-70.040»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.040», "", none⟩, rules := [{ kind := .duty, who := "Authority Head", what := "stay administrative process immediately", cond := ["DOJ written finding transmitted that process may adversely affect action"], quote := "Authority Head shall stay the process" },
+        { kind := .power, who := "Authority Head", what := "resume process only upon receipt of written authorization of AG", quote := "order the process resumed only upon" }] }],
+    worded := [none] }
+
+noncomputable def c_s105_70_041 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-70.041»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.041», "a", some 0⟩, rules := [{ kind := .effect, who := "initial decision", what := "stayed automatically pending disposition of reconsideration motion or appeal", quote := "initial decision is stayed automatically pending" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.041», "b", some 1⟩, rules := [{ kind := .effect, who := "person", what := "no administrative stay available following final decision of Authority Head", quote := "No administrative stay is available following" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s105_70_042 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-70.042»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.042», "", none⟩, rules := [{ kind := .other, who := "United States District Court", what := "authorize judicial review of final decision imposing penalties or assessments", refs := [⟨UsLaw.Usc.T31.«s3805», "", none⟩], quote := "authorizes judicial review by an appropriate United" }] }],
+    worded := [none] }
+
+noncomputable def c_s105_70_043 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-70.043»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.043», "", none⟩, rules := [{ kind := .other, who := "Authority Head", what := "authorize action for collection of civil penalties and assessments", refs := [⟨UsLaw.Usc.T31.«s3806», "", none⟩, ⟨UsLaw.Usc.T31.«s3808», "b", some 3⟩], quote := "authorize action for collection of civil" }] }],
+    worded := [none] }
+
+noncomputable def c_s105_70_044 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-70.044»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.044», "", none⟩, rules := [{ kind := .permission, who := "Authority Head", what := "collect penalty, assessment, or settlement amount by administrative offset", exc := ["offset against refund of overpayment of Federal taxes"], refs := [⟨UsLaw.Cfr.T41.«s105-70.042», "", none⟩, ⟨UsLaw.Cfr.T41.«s105-70.043», "", none⟩, ⟨UsLaw.Cfr.T41.«s105-70.046», "", none⟩], quote := "may be collected by administrative offset" }] }],
+    worded := [none] }
+
+noncomputable def c_s105_70_045 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-70.045»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.045», "", none⟩, rules := [{ kind := .duty, who := "Authority Head", what := "deposit collected amounts as miscellaneous receipts in Treasury", exc := ["provided in 31 U.S.C. 3806(g)"], refs := [⟨UsLaw.Usc.T31.«s3806», "g", some 6⟩], quote := "shall be deposited as miscellaneous receipts" }] }],
+    worded := [none] }
+
+noncomputable def c_s105_70_046 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-70.046»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.046», "a", some 0⟩, rules := [{ kind := .permission, who := "Parties", what := "make offers of compromise or settlement at any time", quote := "may make offers of compromise or" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.046», "b", some 1⟩, rules := [{ kind := .power, who := "reviewing official", what := "have exclusive authority to compromise or settle a case", when := "after complaint permitted and before initial decision", quote := "exclusive authority to compromise or settle" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.046», "c", some 2⟩, rules := [{ kind := .power, who := "Authority Head", what := "have exclusive authority to compromise or settle a case", exc := ["during review under § 105-70.042", "during collection action under § 105-70.043"], when := "after ALJ issues initial decision", refs := [⟨UsLaw.Cfr.T41.«s105-70.042», "", none⟩, ⟨UsLaw.Cfr.T41.«s105-70.043», "", none⟩], quote := "exclusive authority to compromise or settle" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.046», "d", some 3⟩, rules := [{ kind := .power, who := "Attorney General", what := "have exclusive authority to compromise or settle a case", when := "during pendency of review or recovery action", refs := [⟨UsLaw.Cfr.T41.«s105-70.042», "", none⟩, ⟨UsLaw.Usc.T31.«s3806», "", none⟩], quote := "exclusive authority to compromise or settle" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.046», "e", some 4⟩, rules := [{ kind := .permission, who := "investigating official", what := "recommend settlement terms to appropriate official", quote := "may recommend settlement terms to the" },
+        { kind := .permission, who := "reviewing official", what := "recommend settlement terms to Authority Head or Attorney General", quote := "may recommend settlement terms to the Authority" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.046», "f", some 5⟩, rules := [{ kind := .duty, who := "Parties", what := "reduce any compromise or settlement to writing", quote := "must be in writing" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s105_70_047 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-70.047»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.047», "a", some 0⟩, rules := [{ kind := .duty, who := "Authority Head", what := "serve notice of hearing within 6 years after claim or statement", when := "within 6 years after claim or statement", refs := [⟨UsLaw.Cfr.T41.«s105-70.012», "", none⟩, ⟨UsLaw.Usc.T31.«s3803», "d/2/B", some 50⟩, ⟨UsLaw.Usc.T31.«s3808», "a", some 0⟩], quote := "shall be served within 6 years" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-70.047», "b", some 1⟩, rules := [{ kind := .effect, who := "notice under § 105-70.010(b)", what := "deemed a notice of hearing for purposes of this section", cond := ["defendant fails to file timely answer"], refs := [⟨UsLaw.Cfr.T41.«s105-70.010», "b", some 1⟩], quote := "deemed a notice of hearing for purposes" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s105_71_100 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-71.100»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.100», "", none⟩, rules := [{ kind := .purpose, who := "General Services Administration", what := "establish uniform administrative rules for grants and cooperative agreements", scope := "/us/cfr/t41/pt105-71", quote := "establishes uniform administrative rules for Federal" }] }],
+    worded := [none] }
+
+noncomputable def c_s105_71_101 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-71.101»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.101», "", none⟩, rules := [{ kind := .purpose, who := "General Services Administration", what := "set general rules and procedures for exceptions", scope := "/us/cfr/t41/pt105-71", refs := [⟨UsLaw.Cfr.T41.«s105-71.100», "", none⟩, ⟨UsLaw.Cfr.T41.«s105-71.105», "", none⟩], quote := "contains general rules pertaining to this part" }] }],
+    worded := [none] }
+
+noncomputable def c_s105_71_102 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-71.102»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.102», "", none⟩, rules := [{ kind := .definition, who := "Accrued expenditures", what := "charges incurred by grantee during period requiring provision of funds", scope := "/us/cfr/t41/pt105-71", quote := "Accrued expenditures mean the charges incurred" },
+        { kind := .definition, who := "Accrued income", what := "sum of period earnings from delivered goods/services and owed amounts", scope := "/us/cfr/t41/pt105-71", quote := "Accrued income means the sum of" },
+        { kind := .definition, who := "Acquisition cost", what := "net invoice unit price of purchased equipment including necessary modifications", scope := "/us/cfr/t41/pt105-71", quote := "Acquisition cost of an item of" },
+        { kind := .definition, who := "Administrative requirements", what := "matters common to grants in general distinguished from programmatic requirements", scope := "/us/cfr/t41/pt105-71", quote := "Administrative requirements mean those matters common" },
+        { kind := .definition, who := "Awarding agency", what := "Federal agency for grant, or party awarding subgrant", scope := "/us/cfr/t41/pt105-71", quote := "Awarding agency means (1) with respect" },
+        { kind := .definition, who := "Cash contributions", what := "grantee's cash outlay including money contributed by third parties", scope := "/us/cfr/t41/pt105-71", quote := "Cash contributions means the grantee's cash" },
+        { kind := .definition, who := "Contract", what := "procurement contract under grant or subgrant, or procurement subcontract", scope := "/us/cfr/t41/pt105-71", quote := "Contract means (except as used in" },
+        { kind := .definition, who := "Cost sharing or matching", what := "value of third party in-kind contributions and non-Federal project costs", scope := "/us/cfr/t41/pt105-71", quote := "Cost sharing or matching means the" },
+        { kind := .definition, who := "Cost-type contract", what := "contract or subcontract under grant paying contractor based on incurred costs", scope := "/us/cfr/t41/pt105-71", quote := "Cost-type contract means a contract or" },
+        { kind := .definition, who := "Equipment", what := "tangible nonexpendable personal property useful life over year costing at least $5,000", amt := "$5000", scope := "/us/cfr/t41/pt105-71", quote := "Equipment means tangible, nonexpendable, personal" },
+        { kind := .definition, who := "Expenditure report", what := "SF-269 for non-construction grants or SF-271 for construction grants", scope := "/us/cfr/t41/pt105-71", quote := "Expenditure report means: (1) For non-construction" },
+        { kind := .definition, who := "Federally recognized Indian tribal government", what := "governing body of Indian entity certified by Secretary of the Interior", scope := "/us/cfr/t41/pt105-71", quote := "Federally recognized Indian tribal government means" },
+        { kind := .definition, who := "Government", what := "State or local government or federally recognized Indian tribal government", scope := "/us/cfr/t41/pt105-71", quote := "Government means a State or local" },
+        { kind := .definition, who := "Grant", what := "award of financial assistance by Federal Government to eligible grantee", scope := "/us/cfr/t41/pt105-71", quote := "Grant means an award of financial" },
+        { kind := .definition, who := "Grantee", what := "government to which grant is awarded and accountable for funds", scope := "/us/cfr/t41/pt105-71", quote := "Grantee means the government to which" },
+        { kind := .definition, who := "Local government", what := "county, municipality, city, town, school district, public housing agency, or instrumentality", scope := "/us/cfr/t41/pt105-71", quote := "Local government means a county, municipality" },
+        { kind := .definition, who := "Obligations", what := "amounts of orders, contracts, received items requiring payment by grantee", scope := "/us/cfr/t41/pt105-71", quote := "Obligations means the amounts of orders" },
+        { kind := .definition, who := "OMB", what := "United States Office of Management and Budget", scope := "/us/cfr/t41/pt105-71", quote := "OMB means the United States Office" },
+        { kind := .definition, who := "Outlays (expenditures)", what := "charges made to project or program on cash or accrual basis", scope := "/us/cfr/t41/pt105-71", quote := "Outlays (expenditures) mean charges made to" },
+        { kind := .definition, who := "Percentage of completion method", what := "system paying for construction work according to percentage of completion", scope := "/us/cfr/t41/pt105-71", quote := "Percentage of completion method refers to" },
+        { kind := .definition, who := "Prior approval", what := "documentation evidencing consent prior to incurring specific cost", scope := "/us/cfr/t41/pt105-71", quote := "Prior approval means documentation evidencing consent" },
+        { kind := .definition, who := "Real property", what := "land, improvements, structures, and appurtenances, excluding movable machinery and equipment", scope := "/us/cfr/t41/pt105-71", quote := "Real property means land, including land" },
+        { kind := .definition, who := "Share", what := "awarding agency's portion percentage of acquiring party's total grant costs", scope := "/us/cfr/t41/pt105-71", quote := "Share, when referring to the awarding" },
+        { kind := .definition, who := "State", what := "any State, DC, Puerto Rico, territory, possession, or agency thereof", scope := "/us/cfr/t41/pt105-71", quote := "State means any of the several" },
+        { kind := .definition, who := "Subgrant", what := "award of financial assistance under grant by grantee to subgrantee", scope := "/us/cfr/t41/pt105-71", quote := "Subgrant means an award of financial" },
+        { kind := .definition, who := "Subgrantee", what := "entity to which subgrant is awarded and accountable for funds", scope := "/us/cfr/t41/pt105-71", quote := "Subgrantee means the government or other" },
+        { kind := .definition, who := "Supplies", what := "all tangible personal property other than equipment", scope := "/us/cfr/t41/pt105-71", quote := "Supplies means all tangible personal property" },
+        { kind := .definition, who := "Suspension", what := "temporary withdrawal of authority to obligate funds, or debarment exclusion", scope := "/us/cfr/t41/pt105-71", quote := "Suspension means depending on the context" },
+        { kind := .definition, who := "Termination", what := "permanent withdrawal or voluntary relinquishment of authority to obligate funds", scope := "/us/cfr/t41/pt105-71", quote := "Termination means permanent withdrawal of the" },
+        { kind := .definition, who := "Terms of a grant or subgrant", what := "all requirements of grant or subgrant in statute, regulation, award", scope := "/us/cfr/t41/pt105-71", quote := "Terms of a grant or subgrant" },
+        { kind := .definition, who := "Third party in-kind contributions", what := "property or services contributed by non-Federal third parties without charge", scope := "/us/cfr/t41/pt105-71", quote := "Third party in-kind contributions mean property" },
+        { kind := .definition, who := "Unliquidated obligations", what := "unpaid incurred obligations or obligations lacking recorded outlay", scope := "/us/cfr/t41/pt105-71", quote := "Unliquidated obligations for reports prepared on" },
+        { kind := .definition, who := "Unobligated balance", what := "portion of authorized funds that has not been obligated", scope := "/us/cfr/t41/pt105-71", quote := "Unobligated balance means the portion of" }] }],
+    worded := [none] }
+
+noncomputable def c_s105_71_103 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-71.103»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.103», "a", some 0⟩, rules := [{ kind := .effect, who := "§§ 105-71.100 through 105-71.152", what := "apply to all grants and subgrants to governments", exc := ["inconsistent with statutes or regulations", "excluded under (a)(1) through (a)(10)"], refs := [⟨UsLaw.Cfr.T41.«s105-71.100», "", none⟩, ⟨UsLaw.Cfr.T41.«s105-71.105», "", none⟩, ⟨UsLaw.Cfr.T41.«s105-71.152», "", none⟩], quote := "apply to all grants and subgrants" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.103», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "grants and subgrants to State and local higher education or hospitals", what := "exempt from §§ 105-71.100 through 105-71.152", refs := [⟨UsLaw.Cfr.T41.«s105-71.103», "a", some 0⟩], quote := "Grants and subgrants to State and" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.103», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "specified block grants", what := "exempt from §§ 105-71.100 through 105-71.152", refs := [⟨UsLaw.Cfr.T41.«s105-71.103», "a", some 0⟩], quote := "The block grants authorized by the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.103», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.103», "a/3/i", some 4⟩, rules := [{ kind := .exemption, who := "Aid to Needy Families with Dependent Children grants", what := "exempt from §§ 105-71.100 through 105-71.152", exc := ["HHS grants for WIN"], refs := [⟨UsLaw.Cfr.T41.«s105-71.103», "a", some 0⟩], quote := "Aid to Needy Families with Dependent" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.103», "a/3/ii", some 5⟩, rules := [{ kind := .exemption, who := "Child Support Enforcement grants", what := "exempt from §§ 105-71.100 through 105-71.152", refs := [⟨UsLaw.Cfr.T41.«s105-71.103», "a", some 0⟩], quote := "Child Support Enforcement and Establishment of" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.103», "a/3/iii", some 6⟩, rules := [{ kind := .exemption, who := "Foster Care and Adoption Assistance grants", what := "exempt from §§ 105-71.100 through 105-71.152", refs := [⟨UsLaw.Cfr.T41.«s105-71.103», "a", some 0⟩], quote := "Foster Care and Adoption Assistance (Title" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.103», "a/3/iv", some 7⟩, rules := [{ kind := .exemption, who := "Aid to Aged, Blind, Disabled grants", what := "exempt from §§ 105-71.100 through 105-71.152", refs := [⟨UsLaw.Cfr.T41.«s105-71.103», "a", some 0⟩], quote := "Aid to the Aged, Blind, Disabled" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.103», "a/3/v", some 8⟩, rules := [{ kind := .exemption, who := "Medicaid entitlement grants", what := "exempt from §§ 105-71.100 through 105-71.152", exc := ["State Medical Fraud Control program"], refs := [⟨UsLaw.Cfr.T41.«s105-71.103», "a", some 0⟩], quote := "Medical Assistance (Medicaid) (Title XIX" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.103», "a/4", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.103», "a/4/i", some 10⟩, rules := [{ kind := .exemption, who := "School Lunch entitlement grants", what := "exempt from §§ 105-71.100 through 105-71.152", refs := [⟨UsLaw.Cfr.T41.«s105-71.103», "a", some 0⟩], quote := "School Lunch (section 4 of the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.103», "a/4/ii", some 11⟩, rules := [{ kind := .exemption, who := "Commodity Assistance entitlement grants", what := "exempt from §§ 105-71.100 through 105-71.152", refs := [⟨UsLaw.Cfr.T41.«s105-71.103», "a", some 0⟩], quote := "Commodity Assistance (section 6 of the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.103», "a/4/iii", some 12⟩, rules := [{ kind := .exemption, who := "Special Meal Assistance entitlement grants", what := "exempt from §§ 105-71.100 through 105-71.152", refs := [⟨UsLaw.Cfr.T41.«s105-71.103», "a", some 0⟩], quote := "Special Meal Assistance (section 11 of" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.103», "a/4/iv", some 13⟩, rules := [{ kind := .exemption, who := "Summer Food Service for Children entitlement grants", what := "exempt from §§ 105-71.100 through 105-71.152", refs := [⟨UsLaw.Cfr.T41.«s105-71.103», "a", some 0⟩], quote := "Summer Food Service for Children (section" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.103», "a/4/v", some 14⟩, rules := [{ kind := .exemption, who := "Child Care Food Program entitlement grants", what := "exempt from §§ 105-71.100 through 105-71.152", refs := [⟨UsLaw.Cfr.T41.«s105-71.103», "a", some 0⟩], quote := "Child Care Food Program (section 17" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.103», "a/5", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.103», "a/5/i", some 16⟩, rules := [{ kind := .exemption, who := "Special Milk entitlement grants", what := "exempt from §§ 105-71.100 through 105-71.152", refs := [⟨UsLaw.Cfr.T41.«s105-71.103», "a", some 0⟩], quote := "Special Milk (section 3 of the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.103», "a/5/ii", some 17⟩, rules := [{ kind := .exemption, who := "School Breakfast entitlement grants", what := "exempt from §§ 105-71.100 through 105-71.152", refs := [⟨UsLaw.Cfr.T41.«s105-71.103», "a", some 0⟩], quote := "School Breakfast (section 4 of the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.103», "a/6", some 18⟩, rules := [{ kind := .exemption, who := "Food Stamp Act State administrative expense entitlement grants", what := "exempt from §§ 105-71.100 through 105-71.152", refs := [⟨UsLaw.Cfr.T41.«s105-71.103», "a", some 0⟩], quote := "Entitlement grants for State Administrative expenses" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.103», "a/7", some 19⟩, rules := [{ kind := .exemption, who := "experimental, pilot, or demonstration grants supported by (a)(3) grants", what := "exempt from §§ 105-71.100 through 105-71.152", refs := [⟨UsLaw.Cfr.T41.«s105-71.103», "a", some 0⟩, ⟨UsLaw.Cfr.T41.«s105-71.103», "a/3", some 3⟩], quote := "A grant for an experimental, pilot" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.103», "a/8", some 20⟩, rules := [{ kind := .exemption, who := "INA and Refugee Education Assistance Act grants for refugees/entrants", what := "exempt from §§ 105-71.100 through 105-71.152", refs := [⟨UsLaw.Cfr.T41.«s105-71.103», "a", some 0⟩, ⟨UsLaw.Usc.T8.«s1522», "e", some 104⟩], quote := "Grant funds awarded under subsection 412(e)" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.103», "a/9", some 21⟩, rules := [{ kind := .exemption, who := "Impact Aid local education agency grants", what := "exempt from §§ 105-71.100 through 105-71.152", exc := ["20 U.S.C. 238(d)(2)(c) and 240(f)"], refs := [⟨UsLaw.Cfr.T41.«s105-71.103», "a", some 0⟩, ⟨UsLaw.Usc.T20.«s236», "", none⟩], quote := "Grants to local education agencies under" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.103», "a/10", some 22⟩, rules := [{ kind := .exemption, who := "Veterans Administration State Home Per Diem Program payments", what := "exempt from §§ 105-71.100 through 105-71.152", refs := [⟨UsLaw.Cfr.T41.«s105-71.103», "a", some 0⟩], quote := "Payments under the Veterans Administration's State" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.103», "b", some 23⟩, rules := [{ kind := .effect, who := "Entitlement programs in (a)(3) through (8)", what := "subject to Subpart—Entitlement", refs := [⟨UsLaw.Cfr.T41.«s105-71.103», "a/3", some 3⟩, ⟨UsLaw.Cfr.T41.«s105-71.103», "a/4", some 9⟩, ⟨UsLaw.Cfr.T41.«s105-71.103», "a/5", some 15⟩, ⟨UsLaw.Cfr.T41.«s105-71.103», "a/6", some 18⟩, ⟨UsLaw.Cfr.T41.«s105-71.103», "a/7", some 19⟩, ⟨UsLaw.Cfr.T41.«s105-71.103», "a/8", some 20⟩], quote := "Entitlement programs enumerated above in § 105-71.103(a)(3)" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
+
+noncomputable def c_s105_71_104 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-71.104»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.104», "", none⟩, rules := [{ kind := .effect, who := "inconsistent grants administration provisions of manuals and regulations", what := "superseded", exc := ["required by statute or authorized under § 105-71.105"], refs := [⟨UsLaw.Cfr.T41.«s105-71.105», "", none⟩], quote := "materials which are inconsistent with this" }] }],
+    worded := [none] }
+
+noncomputable def c_s105_71_105 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-71.105»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.105», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Federal agencies", what := "impose additional administrative requirements on covered grants or grantees", exc := ["in codified regulations published in Federal Register"], quote := "may not impose additional administrative requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.105», "b", some 1⟩, rules := [{ kind := .power, who := "OMB", what := "authorize exceptions for classes of grants or grantees", quote := "Exceptions for classes of grants or" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.105», "c", some 2⟩, rules := [{ kind := .power, who := "Federal agencies", what := "authorize exceptions on case-by-case basis and for subgrantees", quote := "Exceptions on a case-by-case basis" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s105_71_110 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-71.110»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.110», "a/1", some 1⟩, rules := [{ kind := .effect, who := "this section", what := "prescribe forms and instructions for governmental grant applicants", exc := ["hospitals, higher education, or formula grant programs"], quote := "prescribes forms and instructions to be" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.110», "a/2", some 2⟩, rules := [{ kind := .effect, who := "this section", what := "apply only to applications to Federal agencies for grants", quote := "applies only to applications to Federal" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.110», "b/1", some 4⟩, rules := [{ kind := .duty, who := "applicants", what := "use standard application forms or forms prescribed with OMB approval", quote := "applicants shall only use standard application" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.110», "b/2", some 5⟩, rules := [{ kind := .exemption, who := "applicants", what := "not required to submit more than original and two copies", quote := "not required to submit more than" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.110», "b/3", some 6⟩, rules := [{ kind := .duty, who := "applicants", what := "follow all applicable instructions bearing OMB clearance numbers", quote := "Applicants must follow all applicable instructions" },
+        { kind := .power, who := "Federal agencies", what := "specify programs, functions, or activities to plan, budget, evaluate", quote := "Federal agencies may specify and describe" },
+        { kind := .power, who := "Federal agencies", what := "shade out or instruct applicant to disregard unneeded items", exc := ["SF-424 facesheet"], quote := "Federal agencies may shade out or" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.110», "b/4", some 7⟩, rules := [{ kind := .exemption, who := "grantee", what := "need submit only affected pages when applying for additional funding", quote := "only the affected pages need be" }] }],
+    worded := [some 1, some 2, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s105_71_111 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-71.111»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.111», "a", some 0⟩, rules := [{ kind := .effect, who := "this section", what := "contain additional provisions for plans subject to EO 12372", quote := "This section contains additional provisions for" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.111», "b", some 1⟩, rules := [{ kind := .duty, who := "State", what := "meet only administrative or programmatic plan requirements in statutes/regulations", quote := "need meet only Federal administrative or" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.111», "c", some 2⟩, rules := [{ kind := .duty, who := "State", what := "include assurance of compliance with Federal statutes and regulations", quote := "the State will include an assurance" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.111», "c/1", some 3⟩, rules := [{ kind := .permission, who := "State", what := "cite statutory or regulatory provisions requiring assurances and affirm", refs := [⟨UsLaw.Cfr.T41.«s105-71.111», "c", some 2⟩], quote := "Cite by number the statutory or" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.111», "c/2", some 4⟩, rules := [{ kind := .permission, who := "State", what := "repeat assurance language in statutes or regulations", refs := [⟨UsLaw.Cfr.T41.«s105-71.111», "c", some 2⟩], quote := "Repeat the assurance language in the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.111», "c/3", some 5⟩, rules := [{ kind := .permission, who := "State", what := "develop own assurance language to extent permitted by law", refs := [⟨UsLaw.Cfr.T41.«s105-71.111», "c", some 2⟩], quote := "Develop its own language to the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.111», "d", some 6⟩, rules := [{ kind := .duty, who := "State", what := "amend plan whenever necessary to reflect statutory or State changes", refs := [⟨UsLaw.Cfr.T41.«s105-71.111», "d/1", some 7⟩, ⟨UsLaw.Cfr.T41.«s105-71.111», "d/2", some 8⟩], quote := "State will amend a plan whenever" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.111», "d/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.111», "d/2", some 8⟩, rules := [{ kind := .duty, who := "State", what := "obtain approval for plan amendment and effective date", quote := "State will obtain approval for the" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
-noncomputable def c_s105_62_202 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-62.202»,
+noncomputable def c_s105_71_112 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-71.112»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-62.202», "a", some 0⟩, rules := [{ kind := .duty, who := "GSA", what := "systematically review classified records for declassification", exc := ["foreign government information"], when := "records become 20 years old", quote := "shall be reviewed for declassification as" },
-        { kind := .duty, who := "GSA", what := "review foreign government information for declassification", when := "information becomes 30 years old", quote := "Foreign government information shall be reviewed" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-62.202», "b", some 1⟩, rules := [{ kind := .duty, who := "responsible GSA element", what := "review classified information requested for declassification", refs := [⟨UsLaw.Cfr.T41.«s105-62.202», "c", some 2⟩, ⟨UsLaw.Cfr.T41.«s105-62.202», "d", some 5⟩, ⟨UsLaw.Cfr.T41.«s105-62.202», "e", some 9⟩, ⟨UsLaw.Cfr.T41.«s105-62.202», "f", some 13⟩, ⟨UsLaw.Cfr.T41.«s105-62.202», "g", some 14⟩], quote := "shall be reviewed by the responsible" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-62.202», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-62.202», "c/1", some 3⟩, rules := [{ kind := .procedure, who := "requester", what := "submit GSA internal requests directly to originating office", quote := "Requests originating within GSA shall in" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-62.202», "c/2", some 4⟩, rules := [{ kind := .procedure, who := "requester", what := "submit external request to originating office or Security Officer", quote := "requests from other governmental agencies or" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-62.202», "d", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-62.202», "d/1", some 6⟩, rules := [{ kind := .procedure, who := "requester", what := "submit written request describing information with particularity", quote := "request is in writing and reasonably" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-62.202», "d/2", some 7⟩, rules := [{ kind := .duty, who := "GSA element", what := "ask requester to correct non-compliant request", refs := [⟨UsLaw.Cfr.T41.«s105-62.202», "d/1", some 6⟩], quote := "requester shall be asked to correct" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-62.202», "d/3", some 8⟩, rules := [{ kind := .duty, who := "receiving element", what := "notify requester of reason for no action", when := "requester fails to correct within 30 days", quote := "element that received the request shall" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-62.202», "e", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-62.202», "e/1", some 10⟩, rules := [{ kind := .duty, who := "GSA", what := "complete action upon initial request within 60 days", amt := "60 days", quote := "action upon the initial request shall" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-62.202», "e/2", some 11⟩, rules := [{ kind := .duty, who := "GSA", what := "acknowledge receipt of request within 7 days", amt := "7 days", quote := "Receipt of the request shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-62.202», "e/3", some 12⟩, rules := [{ kind := .duty, who := "designated service or staff office", what := "determine declassification and release information or issue denial notice", exc := ["withholding is otherwise warranted under law"], amt := "60 days", quote := "designated service or staff office shall" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-62.202», "f", some 13⟩, rules := [{ kind := .procedure, who := "GSA", what := "process foreign government information requests", refs := [⟨UsLaw.Cfr.T41.«s105-62.202», "c", some 2⟩, ⟨UsLaw.Cfr.T41.«s105-62.202», "d", some 5⟩, ⟨UsLaw.Cfr.T41.«s105-62.202», "e", some 9⟩], quote := "requests for mandatory review for the" },
-        { kind := .duty, who := "designated service or staff office", what := "determine foreign government information declassification or refer request", quote := "shall be designated by the GSA" },
-        { kind := .permission, who := "GSA", what := "consult foreign originator through GSA Security Officer", cond := ["agency policy or guidelines do not apply"], quote := "consultation with the foreign originator, through" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-62.202», "g", some 14⟩, rules := [{ kind := .duty, who := "service or staff office", what := "refer request and document to classifying agency and notify requester", exc := ["classifying agency objects to protect association"], quote := "service or staff office shall refer" },
-        { kind := .duty, who := "GSA service or staff office", what := "process referred request and notify referring agency if requested", quote := "shall process the request in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-62.202», "h", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-62.202», "h/1", some 16⟩, rules := [{ kind := .duty, who := "Deputy Administrator", what := "convene ISOC meeting within 15 days of appeal", amt := "15 days", quote := "Deputy Administrator shall, within 15" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-62.202», "h/2", some 17⟩, rules := [{ kind := .procedure, who := "ISOC", what := "learn from official reasons for denial and classified parts", quote := "ISOC shall learn from the official" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-62.202», "h/3", some 18⟩, rules := [{ kind := .procedure, who := "ISOC", what := "decide appeal by unanimous opinion or refer to Administrator", quote := "decision to uphold or deny the" },
-        { kind := .power, who := "Administrator", what := "make final decision on appeal", when := "ISOC unanimity cannot be attained", quote := "whose decision shall be final" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-62.202», "h/4", some 19⟩, rules := [{ kind := .duty, who := "GSA", what := "send reply to appellant and copies to specified officials", quote := "Based upon the outcome of the" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-62.202», "h/5", some 20⟩, rules := [{ kind := .duty, who := "GSA", what := "complete final action on appeals within 30 days", amt := "30 days", quote := "Final action on appeals shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-62.202», "i", some 21⟩, rules := [{ kind := .prohibition, who := "service or staff office", what := "refuse to confirm existence of classified document", exc := ["fact of existence is classifiable"], quote := "No service of staff office in" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-62.202», "j", some 22⟩, rules := [{ kind := .exemption, who := "presidential information less than 10 years old", what := "mandatory review for declassification", quote := "is exempted from mandatory review for" },
-        { kind := .procedure, who := "GSA", what := "subject presidential information 10 years or older to mandatory review", quote := "Such information 10 years old or" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.112», "a", some 0⟩, rules := [{ kind := .power, who := "awarding agency", what := "consider grantee or subgrantee high risk", refs := [⟨UsLaw.Cfr.T41.«s105-71.112», "a/1", some 1⟩, ⟨UsLaw.Cfr.T41.«s105-71.112», "a/2", some 2⟩, ⟨UsLaw.Cfr.T41.«s105-71.112», "a/3", some 3⟩, ⟨UsLaw.Cfr.T41.«s105-71.112», "a/4", some 4⟩, ⟨UsLaw.Cfr.T41.«s105-71.112», "a/5", some 5⟩], quote := "may be considered “high risk” if" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.112», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.112», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.112», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.112», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.112», "a/5", some 5⟩, rules := [{ kind := .duty, who := "awarding agency", what := "include special conditions corresponding to high risk condition in award", cond := ["awarding agency determines award will be made"], quote := "special conditions and/or restrictions shall correspond" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.112», "b", some 6⟩, rules := [{ kind := .permission, who := "awarding agency", what := "include specified special conditions or restrictions", refs := [⟨UsLaw.Cfr.T41.«s105-71.112», "b/1", some 7⟩, ⟨UsLaw.Cfr.T41.«s105-71.112», "b/2", some 8⟩, ⟨UsLaw.Cfr.T41.«s105-71.112», "b/3", some 9⟩, ⟨UsLaw.Cfr.T41.«s105-71.112», "b/4", some 10⟩, ⟨UsLaw.Cfr.T41.«s105-71.112», "b/5", some 11⟩, ⟨UsLaw.Cfr.T41.«s105-71.112», "b/6", some 12⟩], quote := "Special conditions or restrictions may include" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.112», "b/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.112», "b/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.112», "b/3", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.112», "b/4", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.112», "b/5", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.112», "b/6", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.112», "c", some 13⟩, rules := [{ kind := .duty, who := "awarding official", what := "notify grantee or subgrantee in writing of conditions", cond := ["awarding agency decides to impose conditions"], refs := [⟨UsLaw.Cfr.T41.«s105-71.112», "c/1", some 14⟩, ⟨UsLaw.Cfr.T41.«s105-71.112», "c/2", some 15⟩, ⟨UsLaw.Cfr.T41.«s105-71.112», "c/3", some 16⟩, ⟨UsLaw.Cfr.T41.«s105-71.112», "c/4", some 17⟩], quote := "awarding official will notify the grantee" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.112», "c/1", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.112», "c/2", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.112», "c/3", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.112», "c/4", some 17⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
 
-noncomputable def c_s105_64_000 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-64.000»,
+noncomputable def c_s105_71_120 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-71.120»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-64.000», "", none⟩, rules := [{ kind := .purpose, who := "GSA", what := "implement Privacy Act rules for GSA systems of records", refs := [⟨UsLaw.Usc.T5.«s552a», "", none⟩], quote := "This part implements the General Services" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.120», "a", some 0⟩, rules := [{ kind := .duty, who := "State", what := "expend and account for grant funds under State laws", quote := "A State must expand and account" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.120», "a/1", some 1⟩, rules := [{ kind := .duty, who := "State, subgrantees, and cost-type contractors", what := "maintain fiscal control sufficient to permit required reports", refs := [⟨UsLaw.Cfr.T41.«s105-71.120», "a", some 0⟩], quote := "Permit preparation of reports required" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.120», "a/2", some 2⟩, rules := [{ kind := .duty, who := "State, subgrantees, and cost-type contractors", what := "maintain fiscal control sufficient to permit tracing funds", refs := [⟨UsLaw.Cfr.T41.«s105-71.120», "a", some 0⟩], quote := "Permit the tracing of funds" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.120», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.120», "b/1", some 4⟩, rules := [{ kind := .duty, who := "other grantees and subgrantees", what := "make accurate, current, complete disclosure of financial results", quote := "Accurate, current, and complete disclosure" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.120», "b/2", some 5⟩, rules := [{ kind := .duty, who := "other grantees and subgrantees", what := "maintain records identifying source and application of funds", quote := "Grantees and subgrantees must maintain records" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.120», "b/3", some 6⟩, rules := [{ kind := .duty, who := "other grantees and subgrantees", what := "maintain effective control and adequately safeguard all assets", quote := "Effective control and accountability must be maintained" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.120», "b/4", some 7⟩, rules := [{ kind := .duty, who := "other grantees and subgrantees", what := "compare actual expenditures with budgeted amounts for each grant", quote := "Actual expenditures or outlays must be compared" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.120», "b/5", some 8⟩, rules := [{ kind := .duty, who := "other grantees and subgrantees", what := "follow applicable OMB cost principles and regulations for costs", quote := "Applicable OMB cost principles, agency program regulations" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.120», "b/6", some 9⟩, rules := [{ kind := .duty, who := "other grantees and subgrantees", what := "support accounting records with source documentation", quote := "Accounting records must be supported by such" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.120», "b/7", some 10⟩, rules := [{ kind := .duty, who := "other grantees and subgrantees", what := "follow cash management procedures minimizing time between transfer and disbursement", quote := "Procedures for minimizing the time elapsing" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.120», "c", some 11⟩, rules := [{ kind := .power, who := "awarding agency", what := "review adequacy of applicant financial management system", quote := "An awarding agency may review the adequacy" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
-noncomputable def c_s105_64_001 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-64.001»,
+noncomputable def c_s105_71_121 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-71.121»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-64.001», "", none⟩, rules := [{ kind := .definition, who := "Agency", what := "organization covered by Privacy Act under 5 U.S.C. 551(1)", refs := [⟨UsLaw.Usc.T5.«s551», "1", some 0⟩, ⟨UsLaw.Usc.T5.«s552a», "a/1", some 1⟩], quote := "Agency means any organization covered by" },
-        { kind := .definition, who := "Computer matching program", what := "computerized comparison of personnel, payroll, or eligibility records", quote := "Computer matching program means the computerized" },
-        { kind := .definition, who := "Disclosure of information", what := "providing record or information to someone other than subject", quote := "Disclosure of information means providing a" },
-        { kind := .definition, who := "Exempt records", what := "records exempted from access under Privacy Act subsections", refs := [⟨UsLaw.Usc.T5.«s552a», "j/1", some 117⟩, ⟨UsLaw.Usc.T5.«s552a», "j/2", some 118⟩, ⟨UsLaw.Usc.T5.«s552a», "k/1", some 120⟩, ⟨UsLaw.Usc.T5.«s552a», "k/2", some 121⟩, ⟨UsLaw.Usc.T5.«s552a», "k/3", some 122⟩, ⟨UsLaw.Usc.T5.«s552a», "k/4", some 123⟩, ⟨UsLaw.Usc.T5.«s552a», "k/5", some 124⟩, ⟨UsLaw.Usc.T5.«s552a», "k/6", some 125⟩, ⟨UsLaw.Usc.T5.«s552a», "k/7", some 126⟩], quote := "Exempt records means records exempted from" },
-        { kind := .definition, who := "Individual", what := "US citizen or legal resident alien with GSA records", quote := "Individual means a citizen of the" },
-        { kind := .definition, who := "Personally Identifiable Information (PII)", what := "information containing unique identifier determining a person's identity", quote := "Personally Identifiable Information (PII) means information" },
-        { kind := .definition, who := "Record", what := "grouping of information containing individual identifier within records system", quote := "Record means any item, collection, or" },
-        { kind := .definition, who := "Request for access", what := "request by individual to obtain or review record", quote := "Request for access means a request" },
-        { kind := .definition, who := "Routine use", what := "disclosure of record outside GSA for intended purpose", quote := "Routine use means disclosure of a" },
-        { kind := .definition, who := "Solicitation", what := "request by GSA personnel for individual to provide information", quote := "Solicitation means a request by an" },
-        { kind := .definition, who := "System of records", what := "group of records retrieved by individual name or identifier", quote := "System of records means a group" },
-        { kind := .definition, who := "System manager", what := "GSA associate responsible for system of records", quote := "System manager means the GSA associate" },
-        { kind := .definition, who := "Un-redacted SSN Mailed Documents Listing (USMDL)", what := "agency-approved list of documents requiring SSN when mailed", quote := "Un-redacted SSN Mailed Documents Listing" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.121», "a", some 0⟩, rules := [{ kind := .purpose, who := "Federal agency and grantees", what := "prescribe basic standard and payment methods", quote := "This section prescribes the basic standard" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.121», "b", some 1⟩, rules := [{ kind := .duty, who := "Federal agency and grantees", what := "minimize time between fund transfer and disbursement under 31 CFR 205", quote := "Methods and procedures for payment shall minimize" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.121», "c", some 2⟩, rules := [{ kind := .right, who := "grantees and subgrantees", what := "be paid in advance if maintaining fund disbursement timing procedures", quote := "Grantees and subgrantees shall be paid in advance" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.121», "d", some 3⟩, rules := [{ kind := .procedure, who := "Federal agency", what := "reimburse when advance requirements are not met or for construction", refs := [⟨UsLaw.Cfr.T41.«s105-71.121», "c", some 2⟩], quote := "Reimbursement shall be the preferred method" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.121», "e", some 4⟩, rules := [{ kind := .power, who := "awarding agency", what := "provide cash on working capital advance basis", refs := [⟨UsLaw.Cfr.T41.«s105-71.121», "c", some 2⟩], quote := "awarding agency may provide cash or a" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.121», "f/1", some 6⟩, rules := [{ kind := .duty, who := "grantees and subgrantees", what := "disburse revolving fund repayments and interest before requesting cash", quote := "Grantees and subgrantees shall disburse repayments" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.121», "f/2", some 7⟩, rules := [{ kind := .duty, who := "grantees and subgrantees", what := "disburse program income, refunds, and interest before requesting cash", exc := ["f/1 applies"], refs := [⟨UsLaw.Cfr.T41.«s105-71.121», "f/1", some 6⟩], quote := "Except as provided in paragraph (f)(1)" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.121», "g/1", some 9⟩, rules := [{ kind := .prohibition, who := "awarding agencies", what := "withhold payments for proper charges", exc := ["g/1/i", "g/1/ii"], quote := "awarding agencies shall not withhold payments" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.121», "g/1/i", some 10⟩, rules := [{ kind := .other, who := "grantee or subgrantee", what := "failing to comply with grant award conditions allows withholding", refs := [⟨UsLaw.Cfr.T41.«s105-71.121», "g/1", some 9⟩], quote := "The grantee or subgrantee has failed" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.121», "g/1/ii", some 11⟩, rules := [{ kind := .other, who := "grantee or subgrantee", what := "indebtedness to the United States allows withholding", refs := [⟨UsLaw.Cfr.T41.«s105-71.121», "g/1", some 9⟩], quote := "The grantee or subgrantee is indebted" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.121», "g/2", some 12⟩, rules := [{ kind := .duty, who := "awarding agencies", what := "release withheld cash to grantee upon subsequent compliance", refs := [⟨UsLaw.Cfr.T41.«s105-71.143», "c", some 7⟩], quote := "Cash withheld for failure to comply" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.121», "g/3", some 13⟩, rules := [{ kind := .prohibition, who := "Federal agency", what := "pay grantees amounts withheld from contractors until disbursed", quote := "A Federal agency shall not make payment" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.121», "h/1", some 15⟩, rules := [{ kind := .permission, who := "grantees and subgrantees", what := "use minority banks", quote := "grantees and subgrantees are encouraged to use" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.121», "h/2", some 16⟩, rules := [{ kind := .duty, who := "grantee or subgrantee", what := "maintain separate bank account only when required by Federal-State agreement", quote := "A grantee or subgrantee shall maintain a separate" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.121», "h/2/i", some 17⟩, rules := [{ kind := .duty, who := "grantees and subgrantees", what := "remit interest earned on advances promptly at least quarterly", exc := ["funds exempt under 31 USC 6501 et seq or 25 USC 450"], amt := "up to $100 per year kept", refs := [⟨UsLaw.Usc.T31.«s6501», "", none⟩], quote := "grantees and subgrantees shall promptly, but at least" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17] }
 
-noncomputable def c_s105_64_101 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-64.101»,
+noncomputable def c_s105_71_122 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-71.122»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-64.101», "", none⟩, rules := [{ kind := .duty, who := "GSA Heads of Services, Staff Offices, and Regional Administrators", what := "ensure systems of records meet Privacy Act provisions", quote := "Regional Administrators are responsible for ensuring" },
-        { kind := .duty, who := "System managers", what := "manage assigned systems of records", quote := "System managers are responsible for the" },
-        { kind := .duty, who := "GSA Privacy Act Officer", what := "oversee GSA Privacy Program and establish policy", quote := "GSA Privacy Act Officer oversees the" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.122», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.122», "a/1", some 1⟩, rules := [{ kind := .permission, who := "grantee, subgrantee, cost-type contractor", what := "use grant funds for allowable costs", refs := [⟨UsLaw.Cfr.T41.«s105-71.122», "a", some 0⟩], quote := "The allowable costs of the grantees" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.122», "a/2", some 2⟩, rules := [{ kind := .permission, who := "cost-type contractors", what := "receive reasonable fees or profit from grant funds", exc := ["fee or profit to grantee or subgrantee"], refs := [⟨UsLaw.Cfr.T41.«s105-71.122», "a", some 0⟩], quote := "Reasonable fees or profit to cost-type" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.122», "b", some 3⟩, rules := [{ kind := .duty, who := "Federal agency", what := "determine allowable costs using organization-specific federal cost principles", quote := "Allowable costs will be determined in accordance" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s105_64_102 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-64.102»,
+noncomputable def c_s105_71_123 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-71.123»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-64.102», "", none⟩, rules := [{ kind := .prohibition, who := "GSA", what := "disclose Privacy Act records to third parties without consent", exc := ["conditions cited in 105-64.501 apply"], refs := [⟨UsLaw.Cfr.T41.«s105-64.501», "", none⟩], quote := "No information contained in a Privacy" }] }],
-    worded := [none] }
-
-noncomputable def c_s105_64_103 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-64.103»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-64.103», "", none⟩, rules := [{ kind := .duty, who := "System managers", what := "collect program information directly from individual and use as intended", quote := "System managers must collect information that" }] }],
-    worded := [none] }
-
-noncomputable def c_s105_64_104 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-64.104»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-64.104», "", none⟩, rules := [{ kind := .duty, who := "System managers", what := "provide required statutory disclosures when soliciting personal information", quote := "system managers must: Cite the authority" }] }],
-    worded := [none] }
-
-noncomputable def c_s105_64_105 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-64.105»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-64.105», "a", some 0⟩, rules := [{ kind := .duty, who := "GSA", what := "maintain statutory or regulatory authority to collect SSNs", quote := "Statutory or regulatory authority must exist" },
-        { kind := .prohibition, who := "GSA", what := "collect SSNs in post-1975 systems lacking legal authority", when := "implemented after January 1, 1975", quote := "Systems without statutory or regulatory authority" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-64.105», "b", some 1⟩, rules := [{ kind := .duty, who := "GSA", what := "limit SSN collection and storage to unavailable identifier systems", quote := "collection and storage of SSN will" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.123», "a", some 0⟩, rules := [{ kind := .permission, who := "grantee", what := "charge award only costs resulting from obligations of funding period", exc := ["carryover balances permitted"], quote := "a grantee may charge to the award" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.123», "b", some 1⟩, rules := [{ kind := .duty, who := "grantee", what := "liquidate award obligations within 90 days after funding period end", when := "within 90 days after funding period end", quote := "A grantee must liquidate all obligations incurred" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s105_64_106 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-64.106»,
+noncomputable def c_s105_71_124 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-71.124»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-64.106», "", none⟩, rules := [{ kind := .duty, who := "System managers", what := "ensure Privacy Act records are accurate, relevant, necessary, timely", quote := "System managers will ensure that all" },
-        { kind := .duty, who := "GSA", what := "review all GSA record systems annually", quote := "All GSA systems are reviewed annually" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.124», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.124», "a/1", some 1⟩, rules := [{ kind := .permission, who := "grantee, subgrantee, cost-type contractor", what := "satisfy matching requirement with allowable costs incurred under agreement", refs := [⟨UsLaw.Cfr.T41.«s105-71.124», "b", some 3⟩], quote := "Allowable costs incurred by the grantee" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.124», "a/2", some 2⟩, rules := [{ kind := .permission, who := "grantee or subgrantee", what := "satisfy matching requirement with third-party in-kind contributions", refs := [⟨UsLaw.Cfr.T41.«s105-71.124», "b", some 3⟩], quote := "The value of third party in-kind" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.124», "b", some 3⟩, rules := [{ kind := .prohibition, who := "grantee or subgrantee", what := "meet matching requirement with costs borne by another Federal grant", exc := ["provided by Federal statute", "contract income"], refs := [⟨UsLaw.Usc.T31.«s6702», "", none⟩, ⟨UsLaw.Cfr.T41.«s105-71.125», "", none⟩], quote := "a cost sharing or matching requirement may" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.124», "b/7/ii", some 12⟩, rules := [{ kind := .duty, who := "grantee, subgrantee, or contractor", what := "establish special rate to receive indirect-cost in-kind matching credit", refs := [⟨UsLaw.Cfr.T41.«s105-71.124», "b/7/iii/A", some 14⟩, ⟨UsLaw.Cfr.T41.«s105-71.124», "b/7/iii/B", some 15⟩], quote := "Costs sharing or matching credit for such" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.124», "b/7/iii/A", some 14⟩, rules := [{ kind := .permission, who := "grantee or subgrantee", what := "count in-kind contribution resulting in increased contract services or property", refs := [⟨UsLaw.Cfr.T41.«s105-71.124», "b/7/ii", some 12⟩], quote := "An increase in the services or property" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.124», "b/7/iii/B", some 15⟩, rules := [{ kind := .permission, who := "grantee or subgrantee", what := "count in-kind contribution resulting in cost savings", refs := [⟨UsLaw.Cfr.T41.«s105-71.124», "b/7/ii", some 12⟩], quote := "A cost savings to the grantee or" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.124», "e/1", some 24⟩, rules := [{ kind := .permission, who := "grantee or subgrantee", what := "count donation market value towards capital expenditure award matching", quote := "the market value of that property at" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.124», "e/2", some 25⟩, rules := [{ kind := .procedure, who := "grantee or subgrantee", what := "apply valuation rules when acquisition is not grant purpose", refs := [⟨UsLaw.Cfr.T41.«s105-71.124», "e/2/i", some 26⟩, ⟨UsLaw.Cfr.T41.«s105-71.124», "e/2/ii", some 27⟩], quote := "If assisting in the acquisition of property" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.124», "e/2/i", some 26⟩, rules := [{ kind := .permission, who := "grantee or subgrantee", what := "count equipment/building market value or land fair rental with agency approval", quote := "If approval is obtained from the awarding" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.124», "e/2/ii", some 27⟩, rules := [{ kind := .prohibition, who := "grantee or subgrantee", what := "count land without approval; may count only depreciation for equipment/buildings", exc := ["approval obtained under paragraph (e)(2)(i)"], refs := [⟨UsLaw.Cfr.T41.«s105-71.124», "e/2/i", some 26⟩, ⟨UsLaw.Cfr.T41.«s105-71.122», "", none⟩], quote := "no amount may be counted for donated" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 12, some 14, some 15, some 24, some 25, some 26, some 27] }
 
-noncomputable def c_s105_64_107 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-64.107»,
+noncomputable def c_s105_71_125 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-71.125»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-64.107», "a", some 0⟩, rules := [{ kind := .duty, who := "employees designing, developing, operating, or maintaining records", what := "protect security, avoid disclosure, and adhere to conduct standards", quote := "Employees who design, develop, operate, or" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-64.107», "b", some 1⟩, rules := [{ kind := .duty, who := "employees with access to Privacy Act records", what := "avoid unauthorized disclosure, meet training, and follow agency orders", quote := "Employees who have access to privacy" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-64.107», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-64.107», "c/1/i", some 4⟩, rules := [{ kind := .duty, who := "agency", what := "require legal authorization to include full or truncated SSN", refs := [⟨UsLaw.Cfr.T41.«s105-64.107», "c/1", some 3⟩], quote := "inclusion of the full SSN or" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-64.107», "c/1/ii", some 5⟩, rules := [{ kind := .duty, who := "agency", what := "list document on USMDL before mailing with SSN", refs := [⟨UsLaw.Cfr.T41.«s105-64.107», "c/1", some 3⟩], quote := "document must be listed on the" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-64.107», "c/2", some 6⟩, rules := [{ kind := .duty, who := "employees", what := "redact SSNs in mailed documents where feasible", quote := "employees shall redact SSNs in all" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-64.107», "c/3", some 7⟩, rules := [{ kind := .prohibition, who := "employees", what := "allow complete or partial SSN to be visible through mail", quote := "In no case shall any complete" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7] }
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.125», "a", some 0⟩, rules := [{ kind := .permission, who := "grantees", what := "earn income to defray program costs", quote := "Grantees are encouraged to earn income" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.125», "b", some 1⟩, rules := [{ kind := .definition, who := "program income", what := "gross income directly generated by grant activity during grant period", quote := "Program income means gross income received" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.125», "c", some 2⟩, rules := [{ kind := .permission, who := "grantee or subgrantee", what := "deduct costs of generating program income from gross income", cond := ["authorized by Federal regulations or grant agreement"], quote := "costs incident to the generation of program" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.125», "d", some 3⟩, rules := [{ kind := .effect, who := "taxes, special assessments, levies, fines raised", what := "not program income unless specifically identified", quote := "Taxes, special assessments, levies, fines, and" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.125», "e", some 4⟩, rules := [{ kind := .effect, who := "royalties and license fees", what := "program income only if specifically identified", refs := [⟨UsLaw.Cfr.T41.«s105-71.134», "", none⟩], quote := "program income only if the revenues are" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.125», "f", some 5⟩, rules := [{ kind := .procedure, who := "grantee or subgrantee", what := "handle proceeds from real property or equipment under designated sections", refs := [⟨UsLaw.Cfr.T41.«s105-71.131», "", none⟩, ⟨UsLaw.Cfr.T41.«s105-71.132», "", none⟩], quote := "Proceeds from the sale of real property" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.125», "g", some 6⟩, rules := [{ kind := .duty, who := "grantee and Federal agency", what := "deduct program income from outlays unless alternative specified", refs := [⟨UsLaw.Cfr.T41.«s105-71.125», "g/1", some 7⟩, ⟨UsLaw.Cfr.T41.«s105-71.125», "g/2", some 8⟩, ⟨UsLaw.Cfr.T41.«s105-71.125», "g/3", some 9⟩], quote := "Program income shall be deducted from" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.125», "g/1", some 7⟩, rules := [{ kind := .duty, who := "grantee and Federal agency", what := "deduct program income from total allowable costs", quote := "Ordinarily program income shall be deducted from" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.125», "g/2", some 8⟩, rules := [{ kind := .permission, who := "grantee and Federal agency", what := "add program income to committed grant agreement funds when authorized", quote := "program income may be added to the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.125», "g/3", some 9⟩, rules := [{ kind := .permission, who := "grantee and Federal agency", what := "use program income to meet cost sharing or matching requirement", quote := "program income may be used to meet" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.125», "h", some 10⟩, rules := [{ kind := .effect, who := "program income earned after award period", what := "subject to no Federal disposition requirements unless agreement provides otherwise", quote := "There are no Federal requirements governing the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
-noncomputable def c_s105_64_108 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-64.108»,
+noncomputable def c_s105_71_126 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-71.126»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-64.108», "a", some 0⟩, rules := [{ kind := .duty, who := "System managers", what := "establish safeguards to ensure security and confidentiality of records", quote := "System managers will establish administrative, technical," },
-        { kind := .duty, who := "GSA", what := "incorporate security controls into automated systems", quote := "Automated systems will incorporate security controls" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-64.108», "b", some 1⟩, rules := [{ kind := .duty, who := "System managers", what := "ensure employees and contractors have background investigation and training", quote := "System managers will ensure that employees" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.126», "a", some 0⟩, rules := [{ kind := .duty, who := "Grantees and subgrantees", what := "obtain audits under Single Audit Act and revised Circular A-133", quote := "are responsible for obtaining audits" },
+        { kind := .duty, who := "independent auditor", what := "conduct audits under generally accepted government auditing standards", quote := "The audits shall be made by" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.126», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.126», "b/1", some 2⟩, rules := [{ kind := .duty, who := "State or local governments providing Federal awards", what := "determine whether subgrantees met Single Audit Act requirements", quote := "Determine whether State or local subgrantees" },
+        { kind := .exemption, who := "Commercial contractors", what := "need not have a single audit performed", quote := "are not required to have a" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.126», "b/2", some 3⟩, rules := [{ kind := .duty, who := "State or local governments providing Federal awards", what := "determine whether subgrantee spent Federal assistance funds lawfully", quote := "Determine whether the subgrantee spent Federal" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.126», "b/3", some 4⟩, rules := [{ kind := .duty, who := "State or local governments providing Federal awards", what := "ensure appropriate corrective action is taken within six months", when := "within six months after audit receipt", quote := "Ensure the appropriate corrective action is" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.126», "b/4", some 5⟩, rules := [{ kind := .duty, who := "State or local governments providing Federal awards", what := "consider whether subgrantee audits necessitate adjustment of records", quote := "Consider whether subgrantee audits necessitate" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.126», "b/5", some 6⟩, rules := [{ kind := .duty, who := "State or local governments providing Federal awards", what := "require each subgrantee to permit auditor access", quote := "Require each subgrantee to permit independent" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.126», "c", some 7⟩, rules := [{ kind := .duty, who := "grantee or subgrantee", what := "follow § 105-71.136 in arranging for audit services", refs := [⟨UsLaw.Cfr.T41.«s105-71.136», "", none⟩], quote := "In arranging for audit services, § 105-71.136" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s105_71_130 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-71.130»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.130», "a", some 0⟩, rules := [{ kind := .permission, who := "Grantees and subgrantees", what := "rebudget within approved direct cost budget", quote := "are permitted to rebudget within the" },
+        { kind := .permission, who := "Grantees and subgrantees", what := "make limited program changes to approved project", quote := "may make limited program changes to" },
+        { kind := .duty, who := "Grantees and subgrantees", what := "obtain prior written approval for certain post-award changes", exc := ["waived by awarding agency"], quote := "shall require the prior written approval" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.130», "b", some 1⟩, rules := [{ kind := .effect, who := "cost principle prior approval requirements", what := "apply to all grants and subgrants", exc := ["waived"], refs := [⟨UsLaw.Cfr.T41.«s105-71.122», "", none⟩, ⟨UsLaw.Cfr.T41.«s105-71.130», "c", some 2⟩, ⟨UsLaw.Cfr.T41.«s105-71.130», "d", some 9⟩, ⟨UsLaw.Cfr.T41.«s105-71.130», "e", some 14⟩, ⟨UsLaw.Cfr.T41.«s105-71.130», "f/1", some 16⟩, ⟨UsLaw.Cfr.T41.«s105-71.130», "f/2", some 17⟩, ⟨UsLaw.Cfr.T41.«s105-71.130», "f/3", some 18⟩], quote := "those requirements apply to all grants" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.130», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.130», "c/1/i", some 4⟩, rules := [{ kind := .duty, who := "grantees or subgrantees", what := "obtain prior approval for revision needing additional funding", scope := "under non-construction award", refs := [⟨UsLaw.Cfr.T41.«s105-71.130», "c", some 2⟩], quote := "Any revision which would result in" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.130», "c/1/ii", some 5⟩, rules := [{ kind := .duty, who := "grantees or subgrantees", what := "obtain prior approval for transfers exceeding ten percent of budget", cond := ["awarding agency's share exceeds $100,000"], exc := ["waived by awarding agency"], scope := "under non-construction award", refs := [⟨UsLaw.Cfr.T41.«s105-71.130», "c", some 2⟩], quote := "cumulative transfers among direct cost categories" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.130», "c/1/iii", some 6⟩, rules := [{ kind := .duty, who := "grantees or subgrantees", what := "obtain prior approval for transfer of training allowance funds", scope := "under non-construction award", refs := [⟨UsLaw.Cfr.T41.«s105-71.130», "c", some 2⟩], quote := "Transfer of funds allotted for training" },
+        { kind := .duty, who := "Grantees and subgrantees", what := "obtain prior written approval for construction budget revisions", scope := "construction projects", quote := "obtain prior written approval for any" },
+        { kind := .duty, who := "grantee or subgrantee", what := "obtain prior written approval before transferring funds between project types", scope := "combined construction and non-construction projects", quote := "must obtain prior written approval from" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.130», "d", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.130», "d/1", some 10⟩, rules := [{ kind := .duty, who := "Grantees or subgrantees", what := "obtain prior approval for scope or objective revisions", refs := [⟨UsLaw.Cfr.T41.«s105-71.130», "d", some 9⟩], quote := "Any revision of the scope or" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.130», "d/2", some 11⟩, rules := [{ kind := .duty, who := "Grantees or subgrantees", what := "obtain prior approval to extend period of fund availability", refs := [⟨UsLaw.Cfr.T41.«s105-71.130», "d", some 9⟩], quote := "Need to extend the period of" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.130», "d/3", some 12⟩, rules := [{ kind := .duty, who := "Grantees or subgrantees", what := "obtain prior approval for key person changes specified in award", refs := [⟨UsLaw.Cfr.T41.«s105-71.130», "d", some 9⟩], quote := "Changes in key persons in cases" },
+        { kind := .duty, who := "Grantees or subgrantees", what := "obtain prior approval for project director or PI change", exc := ["waived by awarding agency"], scope := "research projects", refs := [⟨UsLaw.Cfr.T41.«s105-71.130», "d", some 9⟩], quote := "change in the project director or" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.130», "d/4", some 13⟩, rules := [{ kind := .duty, who := "Grantees or subgrantees", what := "obtain prior approval for third-party central activity contracting", scope := "non-construction projects", refs := [⟨UsLaw.Cfr.T41.«s105-71.136», "", none⟩, ⟨UsLaw.Cfr.T41.«s105-71.130», "d", some 9⟩], quote := "contracting out, subgranting (if authorized" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.130», "e", some 14⟩, rules := [{ kind := .prohibition, who := "awarding agency", what := "not require prior approval for unlisted budget revisions", refs := [⟨UsLaw.Cfr.T41.«s105-71.130», "c", some 2⟩], quote := "may not require prior approval for" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.130», "f/1", some 16⟩, rules := [{ kind := .duty, who := "grantee", what := "submit budget revision request in application budget format with narrative", quote := "A request for prior approval of" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.130», "f/2", some 17⟩, rules := [{ kind := .permission, who := "grantee or subgrantee", what := "make cost principle prior approval request by letter", refs := [⟨UsLaw.Cfr.T41.«s105-71.122», "", none⟩], quote := "may be made by letter." }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.130», "f/3", some 18⟩, rules := [{ kind := .duty, who := "subgrantee", what := "address prior approval request in writing to grantee", quote := "will be addressed in writing to" },
+        { kind := .duty, who := "grantee", what := "review promptly and approve or disapprove subgrantee request in writing", quote := "will promptly review such request and" },
+        { kind := .prohibition, who := "grantee", what := "not approve revision inconsistent with terms of Federal grant", quote := "will not approve any budget or" },
+        { kind := .duty, who := "grantee", what := "obtain Federal agency approval before approving qualifying subgrantee request", quote := "will obtain the Federal agency's approval" }] }],
+    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 9, some 10, some 11, some 12, some 13, some 14, some 16, some 17, some 18] }
+
+noncomputable def c_s105_71_131 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-71.131»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.131», "a", some 0⟩, rules := [{ kind := .effect, who := "title to real property", what := "vest upon acquisition in grantee or subgrantee respectively", refs := [⟨UsLaw.Cfr.T41.«s105-71.131», "", none⟩], quote := "title to real property acquired under" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.131», "b", some 1⟩, rules := [{ kind := .duty, who := "grantee or subgrantee", what := "use real property for originally authorized purposes", exc := ["otherwise provided by Federal statutes"], when := "as long as needed for purpose", quote := "real property will be used for" },
+        { kind := .prohibition, who := "grantee or subgrantee", what := "not dispose of or encumber title or interests", exc := ["otherwise provided by Federal statutes"], quote := "shall not dispose of or encumber" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.131», "c", some 2⟩, rules := [{ kind := .duty, who := "grantee or subgrantee", what := "request disposition instructions from awarding agency", when := "property no longer needed for purpose", refs := [⟨UsLaw.Cfr.T41.«s105-71.131», "c/1", some 3⟩, ⟨UsLaw.Cfr.T41.«s105-71.131», "c/2", some 4⟩, ⟨UsLaw.Cfr.T41.«s105-71.131», "c/3", some 5⟩], quote := "will request disposition instructions from the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.131», "c/1", some 3⟩, rules := [{ kind := .permission, who := "grantee or subgrantee", what := "retain title after compensating awarding agency", quote := "Retain title after compensating the awarding" },
+        { kind := .permission, who := "grantee or subgrantee", what := "use net proceeds as offset against replacement property", cond := ["acquiring replacement property under same program"], quote := "net proceeds from the disposition may" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.131», "c/2", some 4⟩, rules := [{ kind := .permission, who := "grantee or subgrantee", what := "sell property and compensate awarding agency", quote := "Sell the property and compensate the" },
+        { kind := .permission, who := "grantee or subgrantee", what := "offset net sale proceeds against original property cost", cond := ["grant is still active"], quote := "net proceeds from the sale may" },
+        { kind := .duty, who := "grantee or subgrantee", what := "follow competitive sales procedures yielding highest possible return", when := "directed to sell property", quote := "sales procedures shall be followed that" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.131», "c/3", some 5⟩, rules := [{ kind := .duty, who := "grantee or subgrantee", what := "transfer title to awarding agency or designated third-party", quote := "Transfer title to the awarding agency" },
+        { kind := .right, who := "grantee or subgrantee", what := "payment calculated by participation percentage applied to fair market value", when := "title is transferred", quote := "shall be paid an amount calculated" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s105_71_132 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-71.132»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.132», "a", some 0⟩, rules := [{ kind := .effect, who := "title to equipment", what := "vest upon acquisition in grantee or subgrantee respectively", refs := [⟨UsLaw.Cfr.T41.«s105-71.132», "", none⟩], quote := "title to equipment acquired under a" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.132», "b", some 1⟩, rules := [{ kind := .duty, who := "State", what := "use, manage, and dispose of equipment under State laws", quote := "A State will use, manage, and" },
+        { kind := .duty, who := "non-State grantees and subgrantees", what := "follow paragraphs (c) through (e)", refs := [⟨UsLaw.Cfr.T41.«s105-71.132», "c/1", some 3⟩, ⟨UsLaw.Cfr.T41.«s105-71.132», "c/2", some 4⟩, ⟨UsLaw.Cfr.T41.«s105-71.132», "c/3", some 5⟩, ⟨UsLaw.Cfr.T41.«s105-71.132», "c/4", some 6⟩, ⟨UsLaw.Cfr.T41.«s105-71.132», "d", some 7⟩, ⟨UsLaw.Cfr.T41.«s105-71.132», "d/1", some 8⟩, ⟨UsLaw.Cfr.T41.«s105-71.132», "d/2", some 9⟩, ⟨UsLaw.Cfr.T41.«s105-71.132», "d/3", some 10⟩, ⟨UsLaw.Cfr.T41.«s105-71.132», "d/4", some 11⟩, ⟨UsLaw.Cfr.T41.«s105-71.132», "d/5", some 12⟩, ⟨UsLaw.Cfr.T41.«s105-71.132», "e", some 13⟩, ⟨UsLaw.Cfr.T41.«s105-71.132», "e/1", some 14⟩, ⟨UsLaw.Cfr.T41.«s105-71.132», "e/2", some 15⟩, ⟨UsLaw.Cfr.T41.«s105-71.132», "e/3", some 16⟩], quote := "Other grantees and subgrantees will follow" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.132», "c/1", some 3⟩, rules := [{ kind := .duty, who := "grantee or subgrantee", what := "use equipment in acquired program as long as needed", when := "as long as needed", quote := "Equipment shall be used by the" },
+        { kind := .permission, who := "grantee or subgrantee", what := "use equipment in other federally supported activities", when := "no longer needed for original project", quote := "may be used in other activities" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.132», "c/2", some 4⟩, rules := [{ kind := .duty, who := "grantee or subgrantee", what := "make equipment available for other federally supported projects", cond := ["use will not interfere with original project"], quote := "shall also make equipment available for" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.132», "c/3", some 5⟩, rules := [{ kind := .prohibition, who := "grantee or subgrantee", what := "not use grant equipment to provide fee-based unfairly competitive services", exc := ["specifically permitted by Federal statute"], refs := [⟨UsLaw.Cfr.T41.«s105-71.125», "a", some 0⟩], quote := "must not use equipment acquired with" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.132», "c/4", some 6⟩, rules := [{ kind := .permission, who := "grantee or subgrantee", what := "trade in or sell equipment to offset replacement equipment cost", cond := ["approved by awarding agency"], quote := "may use the equipment to be" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.132», "d", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.132», "d/1", some 8⟩, rules := [{ kind := .duty, who := "grantee or subgrantee", what := "maintain property records with required details", refs := [⟨UsLaw.Cfr.T41.«s105-71.132», "d", some 7⟩], quote := "Property records must be maintained that" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.132», "d/2", some 9⟩, rules := [{ kind := .duty, who := "grantee or subgrantee", what := "take physical inventory and reconcile records every two years", when := "at least once every two years", refs := [⟨UsLaw.Cfr.T41.«s105-71.132», "d", some 7⟩], quote := "A physical inventory of the property" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.132», "d/3", some 10⟩, rules := [{ kind := .duty, who := "grantee or subgrantee", what := "develop control system and investigate loss, damage, or theft", refs := [⟨UsLaw.Cfr.T41.«s105-71.132», "d", some 7⟩], quote := "A control system must be developed" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.132», "d/4", some 11⟩, rules := [{ kind := .duty, who := "grantee or subgrantee", what := "develop adequate maintenance procedures", refs := [⟨UsLaw.Cfr.T41.«s105-71.132», "d", some 7⟩], quote := "Adequate maintenance procedures must be developed" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.132», "d/5", some 12⟩, rules := [{ kind := .duty, who := "grantee or subgrantee", what := "establish sales procedures ensuring highest possible return", cond := ["authorized or required to sell property"], refs := [⟨UsLaw.Cfr.T41.«s105-71.132», "d", some 7⟩], quote := "proper sales procedures must be established" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.132», "e", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.132», "e/1", some 14⟩, rules := [{ kind := .permission, who := "grantee or subgrantee", what := "retain, sell, or dispose of equipment without further obligation", cond := ["current per-unit fair market value under $5,000"], refs := [⟨UsLaw.Cfr.T41.«s105-71.132», "e", some 13⟩], quote := "may be retained, sold or otherwise" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.132», "e/2", some 15⟩, rules := [{ kind := .permission, who := "grantee or subgrantee", what := "retain or sell equipment over $5,000", refs := [⟨UsLaw.Cfr.T41.«s105-71.132», "e", some 13⟩], quote := "Items of equipment with a current" },
+        { kind := .right, who := "awarding agency", what := "share of market value or proceeds from sale", cond := ["current per-unit fair market value exceeds $5,000"], refs := [⟨UsLaw.Cfr.T41.«s105-71.132», "e", some 13⟩], quote := "awarding agency shall have a right" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.132», "e/3", some 16⟩, rules := [{ kind := .power, who := "awarding agency", what := "direct grantee or subgrantee to take disposition actions", cond := ["grantee fails to take disposition actions"], refs := [⟨UsLaw.Cfr.T41.«s105-71.132», "e", some 13⟩], quote := "may direct the grantee or subgrantee" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.132», "f", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.132», "f/1", some 18⟩, rules := [{ kind := .effect, who := "title to federally-owned equipment", what := "remain vested in Federal Government", refs := [⟨UsLaw.Cfr.T41.«s105-71.132», "f", some 17⟩], quote := "Title will remain vested in the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.132», "f/2", some 19⟩, rules := [{ kind := .duty, who := "Grantees or subgrantees", what := "manage Federal equipment under Federal rules and submit annual inventory", refs := [⟨UsLaw.Cfr.T41.«s105-71.132», "f", some 17⟩], quote := "will manage the equipment in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.132», "f/3", some 20⟩, rules := [{ kind := .duty, who := "grantee or subgrantee", what := "request disposition instructions from Federal agency", when := "equipment is no longer needed", refs := [⟨UsLaw.Cfr.T41.«s105-71.132», "f", some 17⟩], quote := "will request disposition instructions from the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.132», "g", some 21⟩, rules := [{ kind := .power, who := "Federal awarding agency", what := "reserve right to transfer title to Government or third party", refs := [⟨UsLaw.Cfr.T41.«s105-71.132», "g/1", some 22⟩, ⟨UsLaw.Cfr.T41.«s105-71.132», "g/2", some 23⟩, ⟨UsLaw.Cfr.T41.«s105-71.132», "g/3", some 24⟩], quote := "reserve the right to transfer title" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.132», "g/1", some 22⟩, rules := [{ kind := .duty, who := "Federal awarding agency", what := "identify property in grant or written notice", refs := [⟨UsLaw.Cfr.T41.«s105-71.132», "g", some 21⟩], quote := "The property shall be identified in" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.132», "g/2", some 23⟩, rules := [{ kind := .duty, who := "Federal awarding agency", what := "issue disposition instructions within 120 calendar days", when := "within 120 calendar days after support ends", refs := [⟨UsLaw.Cfr.T41.«s105-71.132», "g", some 21⟩], quote := "shall issue disposition instruction within 120" },
+        { kind := .duty, who := "grantee", what := "follow § 105-71.132(e)", cond := ["agency fails to issue instructions within 120 days"], refs := [⟨UsLaw.Cfr.T41.«s105-71.132», "e", some 13⟩], quote := "the grantee shall follow § 105-71.132(e)" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.132», "g/3", some 24⟩, rules := [{ kind := .right, who := "grantee", what := "payment based on participation percentage times fair market value", when := "title to equipment is transferred", refs := [⟨UsLaw.Cfr.T41.«s105-71.132», "g", some 21⟩], quote := "grantee shall be paid an amount" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
+
+noncomputable def c_s105_71_133 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-71.133»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.133», "a", some 0⟩, rules := [{ kind := .effect, who := "title to supplies", what := "vest upon acquisition in grantee or subgrantee respectively", quote := "Title to supplies acquired under a" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.133», "b", some 1⟩, rules := [{ kind := .duty, who := "grantee or subgrantee", what := "compensate awarding agency for its share of residual supplies", cond := ["unused supplies exceed $5,000", "not needed for other federal programs"], when := "upon termination or completion of award", amt := "exceeding $5,000", quote := "shall compensate the awarding agency for" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s105_64_109 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-64.109»,
+noncomputable def c_s105_71_134 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-71.134»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-64.109», "", none⟩, rules := [{ kind := .duty, who := "System managers", what := "coordinate with custodian agencies on release of other agencies' records", quote := "system managers will coordinate with those" },
-        { kind := .effect, who := "OPM records in GSA custody", what := "subject to OPM Privacy Act rules", quote := "records that are in GSA's custody" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.134», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.134», "a", some 0⟩, rules := [{ kind := .right, who := "Federal awarding agency", what := "royalty-free nonexclusive irrevocable license in grant-developed copyrighted works", refs := [⟨UsLaw.Cfr.T41.«s105-71.134», "", none⟩], quote := "The Federal awarding agency reserves a" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.134», "b", some 1⟩, rules := [{ kind := .right, who := "Federal awarding agency", what := "royalty-free nonexclusive irrevocable license in grant-purchased copyrighted works", refs := [⟨UsLaw.Cfr.T41.«s105-71.134», "", none⟩], quote := "Any rights of copyright to which" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s105_71_135 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-71.135»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.135», "", none⟩, rules := [{ kind := .prohibition, who := "Grantees and subgrantees", what := "not make or permit awards to debarred or suspended parties", quote := "must not make any award or" }] }],
     worded := [none] }
 
-noncomputable def c_s105_64_110 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-64.110»,
+noncomputable def c_s105_71_136 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-71.136»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-64.110», "a", some 0⟩, rules := [{ kind := .duty, who := "System managers", what := "establish matching programs or agreements", exc := ["with consent and direction of Board"], quote := "System managers will establish computer matching" },
-        { kind := .establishment, who := "GSA", what := "Data Integrity Board", when := "matching programs are used at GSA", quote := "Data Integrity Board that will be established" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-64.110», "b", some 1⟩, rules := [{ kind := .duty, who := "GSA", what := "designate which positions comprise the Board", quote := "GSA will designate which positions comprise" },
-        { kind := .duty, who := "GSA", what := "develop policy defining roles of designated positions", quote := "develop a policy that defines the roles" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "a", some 0⟩, rules := [{ kind := .duty, who := "State", what := "follow own non-Federal procurement policies and procedures", when := "procuring under a grant", quote := "will allow the same policies and procedures" },
+        { kind := .duty, who := "State", what := "include required Federal clauses in every contract", when := "procuring under a grant", quote := "ensure that every purchase order or other contract" },
+        { kind := .duty, who := "other grantees and subgrantees", what := "follow paragraphs (b) through (i) in this section", refs := [⟨UsLaw.Cfr.T41.«s105-71.136», "b/1", some 2⟩, ⟨UsLaw.Cfr.T41.«s105-71.136», "d", some 36⟩, ⟨UsLaw.Cfr.T41.«s105-71.136», "d/4/iii", some 62⟩, ⟨UsLaw.Cfr.T41.«s105-71.136», "h/3", some 91⟩], quote := "follow paragraphs (b) through (i) in this section" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Grantees and subgrantees", what := "use procurement procedures reflecting State and local laws", quote := "use their own procurement procedures which reflect" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Grantees and subgrantees", what := "maintain contract administration system ensuring contractor compliance", quote := "maintain a contract administration system which ensures" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Grantees and subgrantees", what := "maintain written code of conduct for procurement employees", quote := "maintain a written code of standards of conduct" },
+        { kind := .prohibition, who := "employee, officer or agent of grantee or subgrantee", what := "participate in procurement if conflict of interest exists", quote := "No employee, officer or agent of the grantee" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "b/3/i", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "b/3/ii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "b/3/iii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "b/3/iv", some 8⟩, rules := [{ kind := .effect, who := "conflict of interest", what := "arise when party has interest in selected firm", refs := [⟨UsLaw.Cfr.T41.«s105-71.136», "b/3/i", some 5⟩, ⟨UsLaw.Cfr.T41.«s105-71.136», "b/3/ii", some 6⟩, ⟨UsLaw.Cfr.T41.«s105-71.136», "b/3/iii", some 7⟩, ⟨UsLaw.Cfr.T41.«s105-71.136», "b/3/iv", some 8⟩], quote := "has a financial or other interest in the firm" },
+        { kind := .prohibition, who := "officers, employees or agents of grantee or subgrantee", what := "solicit or accept gratuities or favors from contractors", quote := "neither solicit nor accept gratuities, favors or anything" },
+        { kind := .permission, who := "Grantees and subgrantees", what := "set minimum rules for insubstantial interests or nominal gifts", quote := "may set minimum rules where the financial interest" },
+        { kind := .duty, who := "Grantees and subgrantees", what := "provide penalties or disciplinary actions in standards of conduct", quote := "such standards of conduct will provide for penalties" },
+        { kind := .power, who := "awarding agency", what := "provide additional conflict of interest prohibitions by regulation", quote := "awarding agency may in regulation provide additional" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "b/4", some 9⟩, rules := [{ kind := .duty, who := "Grantees and subgrantees", what := "provide review avoiding unnecessary or duplicative procurement items", quote := "procedures will provide for a review of proposed" },
+        { kind := .duty, who := "Grantees and subgrantees", what := "analyze lease versus purchase alternatives where appropriate", quote := "an analysis will be made of lease versus" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "b/5", some 10⟩, rules := [{ kind := .purpose, who := "grantees and subgrantees", what := "enter into intergovernmental agreements for common goods", quote := "encouraged to enter into State and local intergovernmental" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "b/6", some 11⟩, rules := [{ kind := .purpose, who := "grantees and subgrantees", what := "use Federal excess and surplus property when feasible", quote := "encouraged to use Federal excess and surplus property" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "b/7", some 12⟩, rules := [{ kind := .purpose, who := "grantees and subgrantees", what := "use value engineering clauses in construction contracts", quote := "encouraged to use value engineering clauses in contracts" },
+        { kind := .definition, who := "Value engineering", what := "systematic creative analysis providing essential function at lower cost", quote := "Value engineering is a systematic and creative analysis" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "b/8", some 13⟩, rules := [{ kind := .duty, who := "Grantees and subgrantees", what := "make awards only to responsible contractors", quote := "make awards only to responsible contractors possessing" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "b/9", some 14⟩, rules := [{ kind := .duty, who := "Grantees and subgrantees", what := "maintain records detailing significant procurement history", quote := "maintain records sufficient to detail the significant history" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "b/10", some 15⟩, rules := [{ kind := .duty, who := "Grantees and subgrantees", what := "use time and material contracts only under specified conditions", refs := [⟨UsLaw.Cfr.T41.«s105-71.136», "b/10/i", some 16⟩, ⟨UsLaw.Cfr.T41.«s105-71.136», "b/10/ii", some 17⟩], quote := "use time and material type contracts only" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "b/10/i", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "b/10/ii", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "b/11", some 18⟩, rules := [{ kind := .duty, who := "Grantees and subgrantees", what := "be responsible for settlement of contractual and administrative issues", quote := "alone will be responsible, in accordance with good" },
+        { kind := .prohibition, who := "Federal agencies", what := "substitute judgment for grantee's unless primarily Federal concern", quote := "Federal agencies will not substitute their judgment" },
+        { kind := .duty, who := "Grantees and subgrantees", what := "refer legal violations to proper authorities", quote := "Violations of law will be referred to" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "b/12", some 19⟩, rules := [{ kind := .duty, who := "Grantees and subgrantees", what := "maintain protest procedures and disclose protest information to agency", quote := "have protest procedures to handle and resolve disputes" },
+        { kind := .duty, who := "protestor", what := "exhaust all grantee administrative remedies before Federal agency protest", quote := "protestor must exhaust all administrative remedies" },
+        { kind := .effect, who := "Federal agency review of protests", what := "be limited to Federal violations and protest procedure failures", refs := [⟨UsLaw.Cfr.T41.«s105-71.136», "b/12/i", some 20⟩, ⟨UsLaw.Cfr.T41.«s105-71.136», "b/12/ii", some 21⟩], quote := "Reviews of protests by the Federal agency" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "b/12/i", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "b/12/ii", some 21⟩, rules := [{ kind := .duty, who := "Federal agency", what := "refer other protests to grantee or subgrantee", quote := "Protests received by the Federal agency other than" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "c/1", some 23⟩, rules := [{ kind := .duty, who := "Grantees and subgrantees", what := "conduct all procurement providing full and open competition", refs := [⟨UsLaw.Cfr.T41.«s105-71.136», "", none⟩], quote := "All procurement transactions will be conducted" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "c/1/i", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "c/1/ii", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "c/1/iii", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "c/1/iv", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "c/1/v", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "c/1/vi", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "c/1/vii", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "c/2", some 31⟩, rules := [{ kind := .prohibition, who := "Grantees and subgrantees", what := "use in-State or local geographical preferences in evaluation", exc := ["Federal statutes expressly mandate or encourage preference"], quote := "prohibits the use of statutorily or administratively" },
+        { kind := .permission, who := "Grantees and subgrantees", what := "use geographic location as selection criteria for A/E services", cond := ["leaves appropriate number of qualified firms"], quote := "geographic location may be a selection criteria" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "c/3", some 32⟩, rules := [{ kind := .duty, who := "Grantees", what := "maintain written selection procedures for procurement transactions", quote := "Grantees will have written selection procedures" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "c/3/i", some 33⟩, rules := [{ kind := .duty, who := "Grantees", what := "incorporate clear technical requirements without unduly restrictive features", quote := "Incorporate a clear and accurate description of the" },
+        { kind := .permission, who := "Grantees", what := "use brand name or equal description when impractical otherwise", quote := "brand name or equal” description may be used" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "c/3/ii", some 34⟩, rules := [{ kind := .duty, who := "Grantees", what := "identify all requirements and evaluation factors in solicitations", quote := "Identify all requirements which the offerors must fulfill" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "c/4", some 35⟩, rules := [{ kind := .duty, who := "Grantees and subgrantees", what := "ensure prequalified lists are current and include sufficient sources", quote := "ensure that all prequalified lists of persons" },
+        { kind := .prohibition, who := "Grantees and subgrantees", what := "preclude potential bidders from qualifying during solicitation period", quote := "not preclude potential bidders from qualifying during" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "d", some 36⟩, rules := [{ kind := .definition, who := "Small purchase procedures", what := "informal procurement methods costing not more than statutory threshold", quote := "Small purchase procedures are those relatively simple" },
+        { kind := .duty, who := "Grantees and subgrantees", what := "obtain price quotations from adequate qualified sources", cond := ["small purchase procedures are used"], quote := "price or rate quotations shall be obtained" },
+        { kind := .procedure, who := "Grantees and subgrantees", what := "publicly solicit bids and award firm-fixed-price to lowest bidder", cond := ["sealed bidding method is used"], quote := "Bids are publicly solicited and a firm-fixed-price" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "d/2/i", some 39⟩, rules := [{ kind := .effect, who := "sealed bidding feasibility", what := "require adequate specifications, multiple bidders, and firm fixed price", refs := [⟨UsLaw.Cfr.T41.«s105-71.136», "d/2/i/A", some 40⟩, ⟨UsLaw.Cfr.T41.«s105-71.136», "d/2/i/B", some 41⟩, ⟨UsLaw.Cfr.T41.«s105-71.136», "d/2/i/C", some 42⟩], quote := "In order for sealed bidding to be feasible" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "d/2/i/A", some 40⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "d/2/i/B", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "d/2/i/C", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "d/2/ii", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "d/2/ii/A", some 44⟩, rules := [{ kind := .duty, who := "Grantees and subgrantees", what := "publicly advertise invitation for bids with sufficient response time", cond := ["sealed bids are used"], quote := "invitation for bids will be publicly advertised" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "d/2/ii/B", some 45⟩, rules := [{ kind := .duty, who := "Grantees and subgrantees", what := "define items or services in invitation for bids", cond := ["sealed bids are used"], quote := "invitation for bids, which will include any" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "d/2/ii/C", some 46⟩, rules := [{ kind := .duty, who := "Grantees and subgrantees", what := "publicly open all bids at prescribed time and place", cond := ["sealed bids are used"], quote := "All bids will be publicly opened at the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "d/2/ii/D", some 47⟩, rules := [{ kind := .duty, who := "Grantees and subgrantees", what := "award firm fixed-price contract to lowest responsible bidder", cond := ["sealed bids are used"], quote := "firm fixed-price contract award will be made" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "d/2/ii/E", some 48⟩, rules := [{ kind := .permission, who := "Grantees and subgrantees", what := "reject any or all bids for sound documented reason", cond := ["sealed bids are used"], quote := "Any or all bids may be rejected if" },
+        { kind := .procedure, who := "Grantees and subgrantees", what := "award fixed-price or cost-reimbursement contract under competitive proposals", when := "sealed bids are not appropriate", quote := "technique of competitive proposals is normally conducted" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "d/3/i", some 50⟩, rules := [{ kind := .duty, who := "Grantees and subgrantees", what := "publicize requests for proposals and identify all evaluation factors", cond := ["competitive proposals are used"], quote := "Requests for proposals will be publicized and identify" },
+        { kind := .duty, who := "Grantees and subgrantees", what := "honor responses to publicized requests for proposals to maximum extent", cond := ["competitive proposals are used"], quote := "Any response to publicized requests for proposals" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "d/3/ii", some 51⟩, rules := [{ kind := .duty, who := "Grantees and subgrantees", what := "solicit proposals from adequate number of qualified sources", cond := ["competitive proposals are used"], quote := "Proposals will be solicited from an adequate number" },
+        { kind := .duty, who := "Grantees and subgrantees", what := "maintain method for technical evaluations and awardee selection", cond := ["competitive proposals are used"], quote := "have a method for conducting technical evaluations" },
+        { kind := .duty, who := "Grantees and subgrantees", what := "make award to responsible firm with most advantageous proposal", cond := ["competitive proposals are used"], quote := "Awards will be made to the responsible firm" },
+        { kind := .permission, who := "Grantees and subgrantees", what := "use qualifications-based procurement for A/E professional services", quote := "may use competitive proposal procedures for qualifications-based" },
+        { kind := .prohibition, who := "Grantees and subgrantees", what := "use qualification-based non-price method for non-A/E services", quote := "cannot be used to purchase other types of" },
+        { kind := .definition, who := "Procurement by noncompetitive proposals", what := "procurement through solicitation of proposal from only one source", quote := "Procurement by noncompetitive proposals is procurement through" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "d/4/i", some 56⟩, rules := [{ kind := .permission, who := "Grantees and subgrantees", what := "use noncompetitive proposals", cond := ["other methods infeasible and specified circumstance applies"], refs := [⟨UsLaw.Cfr.T41.«s105-71.136», "d/4/i/A", some 57⟩, ⟨UsLaw.Cfr.T41.«s105-71.136», "d/4/i/B", some 58⟩, ⟨UsLaw.Cfr.T41.«s105-71.136», "d/4/i/C", some 59⟩, ⟨UsLaw.Cfr.T41.«s105-71.136», "d/4/i/D", some 60⟩], quote := "may be used only when the award of" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "d/4/i/A", some 57⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "d/4/i/B", some 58⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "d/4/i/C", some 59⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "d/4/i/D", some 60⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "d/4/ii", some 61⟩, rules := [{ kind := .duty, who := "Grantees and subgrantees", what := "perform cost analysis", when := "noncompetitive proposals are used", quote := "Cost analysis, i.e., verifying the proposed" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "d/4/iii", some 62⟩, rules := [{ kind := .duty, who := "Grantees and subgrantees", what := "submit procurement to awarding agency for pre-award review", cond := ["required by awarding agency"], refs := [⟨UsLaw.Cfr.T41.«s105-71.136», "e/2/vi", some 71⟩], quote := "may be required to submit the proposed" },
+        { kind := .duty, who := "grantee and subgrantee", what := "take affirmative steps assuring use of specified enterprise firms", quote := "take all necessary affirmative steps to assure that" },
+        { kind := .duty, who := "grantee and subgrantee", what := "place qualified small, minority, and women's businesses on lists", quote := "Placing qualified small and minority businesses and" },
+        { kind := .duty, who := "grantee and subgrantee", what := "solicit small, minority, and women's businesses when potential sources", quote := "Assuring that small and minority businesses, and" },
+        { kind := .duty, who := "grantee and subgrantee", what := "divide requirements into smaller tasks when economically feasible", quote := "Dividing total requirements, when economically feasible" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "e/2/iv", some 69⟩, rules := [{ kind := .duty, who := "grantee and subgrantee", what := "establish delivery schedules encouraging small, minority, women's business participation", quote := "Establishing delivery schedules, where the requirement permits" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "e/2/v", some 70⟩, rules := [{ kind := .duty, who := "grantee and subgrantee", what := "use services of SBA and MBDA", quote := "Using the services and assistance of the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "e/2/vi", some 71⟩, rules := [{ kind := .duty, who := "grantee and subgrantee", what := "require prime contractor to take specified affirmative steps", refs := [⟨UsLaw.Cfr.T41.«s105-71.136», "d/4/iii", some 62⟩, ⟨UsLaw.Cfr.T41.«s105-71.136», "e/2/iv", some 69⟩, ⟨UsLaw.Cfr.T41.«s105-71.136», "e/2/v", some 70⟩], quote := "Requiring the prime contractor, if subcontracts are" },
+        { kind := .duty, who := "Grantees and subgrantees", what := "perform cost or price analysis for every procurement action", quote := "must perform a cost or price analysis in" },
+        { kind := .duty, who := "Grantees", what := "make independent estimates before receiving bids or proposals", quote := "grantees must make independent estimates before receiving" },
+        { kind := .duty, who := "Grantees and subgrantees", what := "perform cost analysis", when := "offeror must submit estimated cost elements", quote := "cost analysis must be performed when the" },
+        { kind := .duty, who := "Grantees and subgrantees", what := "perform cost analysis", exc := ["catalog price or legal price establishes reasonableness"], when := "adequate price competition is lacking or sole source", quote := "cost analysis will be necessary when adequate" },
+        { kind := .duty, who := "Grantees and subgrantees", what := "use price analysis to determine reasonableness", when := "cost analysis not required", quote := "price analysis will be used in all other" },
+        { kind := .duty, who := "Grantees and subgrantees", what := "negotiate profit as separate price element", when := "no price competition or cost analysis performed", quote := "negotiate profit as a separate element of the" },
+        { kind := .effect, who := "negotiated contract costs or prices", what := "be allowable only consistent with Federal cost principles", refs := [⟨UsLaw.Cfr.T41.«s105-71.122», "", none⟩], quote := "allowable only to the extent that costs" },
+        { kind := .prohibition, who := "Grantees and subgrantees", what := "use cost plus percentage of cost or construction cost", quote := "cost plus a percentage of cost and" },
+        { kind := .duty, who := "Grantees and subgrantees", what := "provide technical specifications upon awarding agency request", quote := "make available, upon request of the awarding" },
+        { kind := .duty, who := "Grantees and subgrantees", what := "make procurement documents available for agency pre-award review", cond := ["agency requests and specified condition applies"], quote := "must on request make available for awarding" },
+        { kind := .exemption, who := "grantee or subgrantee", what := "pre-award review under paragraph (g)(2)", cond := ["awarding agency determines procurement systems comply"], quote := "exempt from the pre-award review in paragraph" },
+        { kind := .permission, who := "grantee or subgrantee", what := "request procurement system certification review by awarding agency", quote := "may request that its procurement system be" },
+        { kind := .permission, who := "grantee or subgrantee", what := "self-certify its procurement system", quote := "may self-certify its procurement system" },
+        { kind := .permission, who := "awarding agency", what := "accept grantee bonding policy for contracts exceeding threshold", cond := ["awarding agency interest adequately protected"], amt := "> simplified acquisition threshold", quote := "awarding agency may accept the bonding policy" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "h/1", some 89⟩, rules := [{ kind := .duty, who := "bidder", what := "provide bid guarantee of five percent of bid price", exc := ["agency accepted grantee bonding policy"], amt := "5% of bid price", quote := "bid guarantee from each bidder equivalent to" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "h/2", some 90⟩, rules := [{ kind := .duty, who := "contractor", what := "execute performance bond for 100 percent of contract price", exc := ["agency accepted grantee bonding policy"], amt := "100% of contract price", quote := "performance bond on the part of the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "h/3", some 91⟩, rules := [{ kind := .duty, who := "contractor", what := "execute payment bond for 100 percent of contract price", exc := ["agency accepted grantee bonding policy"], amt := "100% of contract price", quote := "payment bond on the part of the" },
+        { kind := .duty, who := "grantee and subgrantee", what := "include required provisions in contracts", refs := [⟨UsLaw.Cfr.T41.«s105-71.136», "h/3", some 91⟩, ⟨UsLaw.Cfr.T41.«s105-71.136», "i/4", some 96⟩, ⟨UsLaw.Cfr.T41.«s105-71.136», "i/5", some 97⟩, ⟨UsLaw.Cfr.T41.«s105-71.136», "i/6", some 98⟩, ⟨UsLaw.Cfr.T41.«s105-71.136», "i/7", some 99⟩, ⟨UsLaw.Cfr.T41.«s105-71.136», "i/8", some 100⟩, ⟨UsLaw.Cfr.T41.«s105-71.136», "i/9", some 101⟩, ⟨UsLaw.Cfr.T41.«s105-71.136», "i/10", some 102⟩, ⟨UsLaw.Cfr.T41.«s105-71.136», "i/11", some 103⟩, ⟨UsLaw.Cfr.T41.«s105-71.136», "i/12", some 104⟩, ⟨UsLaw.Cfr.T41.«s105-71.136», "i/13", some 105⟩], quote := "contracts must contain provisions in paragraph (i)" },
+        { kind := .permission, who := "Federal agencies", what := "require additional approved contract clauses", quote := "Federal agencies are permitted to require changes" },
+        { kind := .duty, who := "grantee and subgrantee", what := "include administrative, contractual, or legal remedies in contracts", amt := "> simplified acquisition threshold", quote := "Administrative, contractual, or legal remedies in instances" },
+        { kind := .duty, who := "grantee and subgrantee", what := "include termination for cause and convenience clauses in contracts", amt := "> $10,000", quote := "Termination for cause and for convenience by" },
+        { kind := .duty, who := "grantee and subgrantee", what := "include EO 11246 equal employment opportunity clause", amt := "> $10,000", quote := "Compliance with Executive Order 11246 of" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "i/4", some 96⟩, rules := [{ kind := .duty, who := "grantee and subgrantee", what := "include Copeland Anti-Kickback Act compliance clause", scope := "construction or repair contracts and subgrants", refs := [⟨UsLaw.Usc.T18.«s874», "", none⟩], quote := "Compliance with the Copeland “Anti-Kickback” Act" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "i/5", some 97⟩, rules := [{ kind := .duty, who := "grantee and subgrantee", what := "include Davis-Bacon Act compliance clause", cond := ["required by Federal grant program legislation"], amt := "> $2000", quote := "Compliance with the Davis-Bacon Act (40" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "i/6", some 98⟩, rules := [{ kind := .duty, who := "grantee and subgrantee", what := "include Contract Work Hours and Safety Standards Act clause", amt := "> $2000 construction; > $2500 other", quote := "Compliance with sections 103 and 107" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "i/7", some 99⟩, rules := [{ kind := .duty, who := "grantee and subgrantee", what := "include notice of awarding agency reporting requirements in contracts", quote := "Notice of awarding agency requirements and regulations" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "i/8", some 100⟩, rules := [{ kind := .duty, who := "grantee and subgrantee", what := "include notice of agency patent rights requirements in contracts", quote := "Notice of awarding agency requirements and regulations" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "i/9", some 101⟩, rules := [{ kind := .duty, who := "grantee and subgrantee", what := "include awarding agency requirements pertaining to copyrights and data", quote := "Awarding agency requirements and regulations pertaining to" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "i/10", some 102⟩, rules := [{ kind := .duty, who := "grantee and subgrantee", what := "include access to contractor records clause for audits", quote := "Access by the grantee, the subgrantee" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "i/11", some 103⟩, rules := [{ kind := .duty, who := "grantee and subgrantee", what := "include clause requiring record retention for three years", quote := "Retention of all required records for three" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "i/12", some 104⟩, rules := [{ kind := .duty, who := "grantee and subgrantee", what := "include Clean Air Act and Clean Water Act compliance clause", amt := "> $100,000", refs := [⟨UsLaw.Usc.T33.«s1368», "", none⟩], quote := "Compliance with all applicable standards, orders," }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.136», "i/13", some 105⟩, rules := [{ kind := .duty, who := "grantee and subgrantee", what := "include energy efficiency standards and policies clause", quote := "Mandatory standards and policies relating to energy" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 50, some 51, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 69, some 70, some 71, some 89, some 90, some 91, some 96, some 97, some 98, some 99, some 100, some 101, some 102, some 103, some 104, some 105] }
+
+noncomputable def c_s105_71_137 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-71.137»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.137», "a", some 0⟩, rules := [{ kind := .duty, who := "States", what := "follow State law and procedures awarding and administering subgrants", scope := "to local and Indian tribal governments", quote := "States shall follow State law and" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.137», "a/1", some 1⟩, rules := [{ kind := .duty, who := "States", what := "ensure subgrants include required Federal clauses", quote := "Ensure that every subgrant includes any" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.137», "a/2", some 2⟩, rules := [{ kind := .duty, who := "States", what := "ensure subgrantees are aware of Federal requirements", quote := "Ensure that subgrantees are aware of" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.137», "a/3", some 3⟩, rules := [{ kind := .duty, who := "States", what := "ensure cost reimbursement subgrants include § 105-71.142 compliance provision", refs := [⟨UsLaw.Cfr.T41.«s105-71.142», "", none⟩], quote := "Ensure that a provision for compliance" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.137», "a/4", some 4⟩, rules := [{ kind := .duty, who := "States", what := "conform subgrantee fund advances substantially to Federal cash standards", quote := "Conform any advances of grant funds" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.137», "b", some 5⟩, rules := [{ kind := .duty, who := "all other grantees", what := "follow part provisions applicable to awarding agencies", scope := "to local and Indian tribal governments", quote := "All other grantees shall follow the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.137», "b/1", some 6⟩, rules := [{ kind := .duty, who := "grantees", what := "ensure subgrants include compliance provision with this part", quote := "Ensure that every subgrant includes a" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.137», "b/2", some 7⟩, rules := [{ kind := .duty, who := "grantees", what := "ensure subgrants include clauses required by Federal statutes and orders", quote := "Ensure that every subgrant includes any" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.137», "b/3", some 8⟩, rules := [{ kind := .duty, who := "grantees", what := "ensure subgrantees are aware of Federal statutory and regulatory requirements", quote := "Ensure that subgrantees are aware of" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.137», "c", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.137», "c/1", some 10⟩, rules := [{ kind := .exemption, who := "Section 105-71.110", what := "does not apply to award and administration of subgrants", refs := [⟨UsLaw.Cfr.T41.«s105-71.110», "", none⟩], quote := "Section 105-71.110" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.137», "c/2", some 11⟩, rules := [{ kind := .exemption, who := "Section 105-71.111", what := "does not apply to award and administration of subgrants", refs := [⟨UsLaw.Cfr.T41.«s105-71.111», "", none⟩], quote := "Section 105-71.111" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.137», "c/3", some 12⟩, rules := [{ kind := .exemption, who := "Treasury letter-of-credit procedures", what := "do not apply to award and administration of subgrants", refs := [⟨UsLaw.Cfr.T41.«s105-71.121», "", none⟩], quote := "The letter-of-credit procedures specified in" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.137», "c/4", some 13⟩, rules := [{ kind := .exemption, who := "Section 105-71.150", what := "does not apply to award and administration of subgrants", refs := [⟨UsLaw.Cfr.T41.«s105-71.150», "", none⟩], quote := "Section 105-71.150" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s105_71_140 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-71.140»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.140», "a", some 0⟩, rules := [{ kind := .duty, who := "grantees", what := "manage and monitor grant and subgrant supported activities", quote := "Grantees are responsible for managing the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.140», "b", some 1⟩, rules := [{ kind := .power, who := "Federal agency", what := "require performance report only upon expiration or termination", quote := "The Federal agency may, if it" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.140», "b/1", some 2⟩, rules := [{ kind := .duty, who := "grantees", what := "submit annual performance reports", exc := ["awarding agency requires quarterly or semiannual reports"], quote := "Grantees shall submit annual performance reports" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.140», "b/2", some 3⟩, rules := [{ kind := .duty, who := "grantees", what := "include specified information in performance reports", quote := "Performance reports will contain, for each" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.140», "b/2/i", some 4⟩, rules := [{ kind := .duty, who := "grantees", what := "compare actual accomplishments to period objectives", quote := "A comparison of actual accomplishments to" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.140», "b/2/ii", some 5⟩, rules := [{ kind := .duty, who := "grantees", what := "include reasons for slippage if objectives not met", quote := "The reasons for slippage if established" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.140», "b/2/iii", some 6⟩, rules := [{ kind := .duty, who := "grantees", what := "include additional pertinent information and cost analyses", quote := "Additional pertinent information including, when appropriate" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.140», "b/3", some 7⟩, rules := [{ kind := .exemption, who := "grantees", what := "not required to submit more than original and two copies", amt := "3 copies", quote := "Grantees will not be required to" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.140», "b/4", some 8⟩, rules := [{ kind := .duty, who := "grantees", what := "adhere to section standards when prescribing subgrantee reporting", quote := "Grantees will adhere to the standards" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.140», "c", some 9⟩, rules := [{ kind := .power, who := "Federal agency", what := "require additional formal construction performance reports", quote := "The Federal agency will require additional" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.140», "d", some 10⟩, rules := [{ kind := .duty, who := "grantee", what := "inform Federal agency promptly when significant conditions become known", quote := "the grantee must inform the Federal" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.140», "d/1", some 11⟩, rules := [{ kind := .duty, who := "grantee", what := "disclose problems, delays, or adverse conditions impairing objectives", quote := "Problems, delays, or adverse conditions which" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.140», "d/2", some 12⟩, rules := [{ kind := .duty, who := "grantee", what := "disclose favorable developments meeting schedules sooner or better", quote := "Favorable developments which enable meeting time" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.140», "e", some 13⟩, rules := [{ kind := .permission, who := "Federal agencies", what := "make site visits as warranted by program needs", quote := "Federal agencies may make site visits" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.140», "f/1", some 15⟩, rules := [{ kind := .power, who := "Federal agencies", what := "waive any performance report required by this part", quote := "Federal agencies may waive any performance" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.140», "f/2", some 16⟩, rules := [{ kind := .power, who := "grantee", what := "waive or extend subgrantee performance report due dates", quote := "The grantee may waive any performance" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16] }
+
+noncomputable def c_s105_71_141 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-71.141»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.141», "a/1", some 1⟩, rules := [{ kind := .duty, who := "grantees", what := "use only specified forms for financial reports or requests", exc := ["provided in paragraphs (a)(2) and (5)", "OMB authorizes other forms"], refs := [⟨UsLaw.Cfr.T41.«s105-71.141», "a/2", some 4⟩, ⟨UsLaw.Cfr.T41.«s105-71.141», "a/5", some 7⟩, ⟨UsLaw.Cfr.T41.«s105-71.141», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T41.«s105-71.141», "a/1/ii", some 3⟩], quote := "grantees will use only the forms" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.141», "a/1/i", some 2⟩, rules := [{ kind := .other, who := "grantees", what := "report finances using prescribed forms", quote := "Submitting financial reports to Federal agencies" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.141», "a/1/ii", some 3⟩, rules := [{ kind := .other, who := "grantees", what := "request advances or reimbursements using prescribed forms", quote := "Requesting advances or reimbursements when letters" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.141», "a/2", some 4⟩, rules := [{ kind := .exemption, who := "grantees", what := "need not apply prescribed forms in dealing with subgrantees", quote := "Grantees need not apply the forms" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.141», "a/3", some 5⟩, rules := [{ kind := .duty, who := "grantees", what := "follow standard and supplemental Federal instructions approved by OMB", quote := "Grantees shall follow all applicable standard" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.141», "a/4", some 6⟩, rules := [{ kind := .exemption, who := "grantees", what := "not required to submit more than original and two copies", amt := "3 copies", quote := "Grantees will not be required to" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.141», "a/5", some 7⟩, rules := [{ kind := .permission, who := "Federal agencies", what := "provide computer outputs or accept machine usable format", quote := "Federal agencies may provide computer outputs" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.141», "a/6", some 8⟩, rules := [{ kind := .power, who := "Federal agencies", what := "waive any report required by this section if not needed", quote := "Federal agencies may waive any report" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.141», "a/7", some 9⟩, rules := [{ kind := .power, who := "Federal agencies", what := "extend due date on financial report upon justified request", quote := "Federal agencies may extend the due" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.141», "b", some 10⟩, rules := [{ kind := .duty, who := "grantees", what := "submit Financial Status Report using SF-269 or SF-269A", refs := [⟨UsLaw.Cfr.T41.«s105-71.141», "e/2/iii", some 33⟩], quote := "Grantees will use Standard Form 269" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.141», "c", some 15⟩, rules := [{ kind := .duty, who := "grantee", what := "submit SF-272 Federal Cash Transactions Report", exc := ["award terms exempt the grantee"], quote := "grantee will submit the Standard Form" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.141», "c/1/ii", some 18⟩, rules := [{ kind := .duty, who := "grantees", what := "submit cash reports and request advances on prescribed forms", quote := "Grantees must submit the report no" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.141», "e/1/i", some 28⟩, rules := [{ kind := .duty, who := "grantees", what := "submit construction reimbursement requests on SF-271", exc := ["Federal agency prescribes SF-270"], refs := [⟨UsLaw.Cfr.T41.«s105-71.141», "c/1/ii", some 18⟩], quote := "Requests for reimbursement under construction grants" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.141», "e/1/ii", some 29⟩, rules := [{ kind := .duty, who := "grantees", what := "report construction outlays using SF-271 or SF-270", refs := [⟨UsLaw.Cfr.T41.«s105-71.141», "b", some 10⟩, ⟨UsLaw.Cfr.T41.«s105-71.141», "c/1/ii", some 18⟩], quote := "When a construction grant is paid" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.141», "e/2/iii", some 33⟩, rules := [{ kind := .power, who := "Federal agency", what := "substitute Financial Status Report for construction reimbursement form", refs := [⟨UsLaw.Cfr.T41.«s105-71.141», "b", some 10⟩], quote := "The Federal agency may substitute the" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 15, some 18, some 28, some 29, some 33] }
+
+noncomputable def c_s105_71_142 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-71.142»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.142», "a/1", some 1⟩, rules := [{ kind := .effect, who := "this section", what := "applies to financial, programmatic, and supporting records", refs := [⟨UsLaw.Cfr.T41.«s105-71.142», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T41.«s105-71.142», "a/1/ii", some 3⟩], quote := "This section applies to all financial" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.142», "a/1/i", some 2⟩, rules := [{ kind := .other, who := "records", what := "maintained by terms of this part or agreement", quote := "Required to be maintained by the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.142», "a/1/ii", some 3⟩, rules := [{ kind := .other, who := "records", what := "reasonably considered pertinent to regulations or agreement", quote := "Otherwise reasonably considered as pertinent to" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.142», "a/2", some 4⟩, rules := [{ kind := .exemption, who := "contractor records", what := "exempt from this section", refs := [⟨UsLaw.Cfr.T41.«s105-71.136», "i/10", some 102⟩], quote := "This section does not apply to" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.142», "b/1", some 6⟩, rules := [{ kind := .duty, who := "grantees and subgrantees", what := "retain records for three years from starting date", exc := ["otherwise provided"], when := "three years", refs := [⟨UsLaw.Cfr.T41.«s105-71.142», "c", some 9⟩], quote := "records must be retained for three" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.142», "b/2", some 7⟩, rules := [{ kind := .duty, who := "grantees and subgrantees", what := "retain records until action completion or three years ends", when := "whichever is later", quote := "the records must be retained until" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.142», "b/3", some 8⟩, rules := [{ kind := .power, who := "awarding agencies", what := "make special arrangements and request transfer of records", quote := "awarding agencies may make special arrangements" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.142», "c", some 9⟩, rules := [{ kind := .effect, who := "retention period", what := "starts on day single or last expenditure report submitted", refs := [⟨UsLaw.Cfr.T41.«s105-71.142», "c/4/i", some 14⟩, ⟨UsLaw.Cfr.T41.«s105-71.142», "c/4/ii", some 15⟩], quote := "retention period for the records of" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.142», "c/4/i", some 14⟩, rules := [{ kind := .effect, who := "retention period starting date", what := "starts from date proposal or plan submitted for negotiation", when := "from date of submission", quote := "starts from the date of such" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.142», "c/4/ii", some 15⟩, rules := [{ kind := .effect, who := "retention period starting date", what := "starts from end of fiscal year covered when not submitted", when := "from end of fiscal year", quote := "starts from end of the fiscal" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.142», "d", some 16⟩, rules := [{ kind := .permission, who := "grantees and subgrantees", what := "substitute microfilm or photocopies for original records", quote := "Copies made by microfilming, photocopying, or" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.142», "e", some 17⟩, rules := [{ kind := .right, who := "awarding agency and Comptroller General", what := "access pertinent records of grantees and subgrantees", quote := "shall have the right of access" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.142», "f", some 20⟩, rules := [{ kind := .exemption, who := "grantee and subgrantee records", what := "exempt from Freedom of Information Act", exc := ["required by Federal, State, or local law"], refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "The Federal Freedom of Information Act" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 14, some 15, some 16, some 17, some 20] }
+
+noncomputable def c_s105_71_143 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-71.143»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.143», "a", some 0⟩, rules := [{ kind := .power, who := "awarding agency", what := "take enforcement actions for material failure to comply", refs := [⟨UsLaw.Cfr.T41.«s105-71.143», "a/1", some 1⟩, ⟨UsLaw.Cfr.T41.«s105-71.143», "a/2", some 2⟩, ⟨UsLaw.Cfr.T41.«s105-71.143», "a/3", some 3⟩, ⟨UsLaw.Cfr.T41.«s105-71.143», "a/4", some 4⟩, ⟨UsLaw.Cfr.T41.«s105-71.143», "a/5", some 5⟩], quote := "awarding agency may take one or" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.143», "a/1", some 1⟩, rules := [{ kind := .power, who := "awarding agency", what := "temporarily withhold cash payments pending correction", quote := "Temporary withhold cash payments pending correction" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.143», "a/2", some 2⟩, rules := [{ kind := .power, who := "awarding agency", what := "disallow cost of activity not in compliance", quote := "Disallow (that is, deny both use" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.143», "a/3", some 3⟩, rules := [{ kind := .power, who := "awarding agency", what := "wholly or partly suspend or terminate award", quote := "Wholly or partly suspend or terminate" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.143», "a/4", some 4⟩, rules := [{ kind := .power, who := "awarding agency", what := "withhold further awards for the program", quote := "Without further awards for the program" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.143», "a/5", some 5⟩, rules := [{ kind := .power, who := "awarding agency", what := "take other remedies legally available", quote := "Take other remedies that may be" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.143», "b", some 6⟩, rules := [{ kind := .duty, who := "awarding agency", what := "provide opportunity for hearing or appeal to grantee", quote := "awarding agency will provide the grantee" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.143», "c", some 7⟩, rules := [{ kind := .effect, who := "post-suspension and post-termination costs", what := "unallowable unless expressly authorized or meeting conditions", refs := [⟨UsLaw.Cfr.T41.«s105-71.143», "c/1", some 8⟩, ⟨UsLaw.Cfr.T41.«s105-71.143», "c/2", some 9⟩], quote := "Costs of grantee or subgrantee resulting" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.143», "c/1", some 8⟩, rules := [{ kind := .effect, who := "pre-action obligations", what := "allowable if incurred before effective date and noncancellable", quote := "The costs result from obligations which" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.143», "c/2", some 9⟩, rules := [{ kind := .effect, who := "costs", what := "allowable if they would be allowable absent suspension/termination", quote := "The cost would be allowable if" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.143», "d", some 10⟩, rules := [{ kind := .effect, who := "enforcement remedies", what := "do not preclude debarment and suspension under EO 12549", refs := [⟨UsLaw.Cfr.T41.«s105-71.135», "", none⟩], quote := "enforcement remedies identified in this section" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s105_71_144 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-71.144»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.144», "", none⟩, rules := [{ kind := .effect, who := "award termination", what := "awards may be terminated only as specified", exc := ["provided in § 105-71.143"], refs := [⟨UsLaw.Cfr.T41.«s105-71.143», "", none⟩, ⟨UsLaw.Cfr.T41.«s105-71.144», "a", some 0⟩, ⟨UsLaw.Cfr.T41.«s105-71.144», "b", some 1⟩], quote := "awards may be terminated in whole" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.144», "a", some 0⟩, rules := [{ kind := .permission, who := "awarding agency", what := "terminate award with consent of grantee or subgrantee", quote := "By the awarding agency with the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.144», "b", some 1⟩, rules := [{ kind := .permission, who := "grantee or subgrantee", what := "terminate award upon written notification to awarding agency", refs := [⟨UsLaw.Cfr.T41.«s105-71.143», "", none⟩, ⟨UsLaw.Cfr.T41.«s105-71.144», "a", some 0⟩], quote := "By the grantee or subgrantee" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s105_71_150 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-71.150»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.150», "a", some 0⟩, rules := [{ kind := .duty, who := "Federal agency", what := "close out award when work and actions completed", quote := "Federal agency will close out the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.150», "b", some 1⟩, rules := [{ kind := .duty, who := "grantee", what := "submit all required reports", when := "within 90 days after expiration", refs := [⟨UsLaw.Cfr.T41.«s105-71.150», "b/1", some 2⟩, ⟨UsLaw.Cfr.T41.«s105-71.150», "b/2", some 3⟩, ⟨UsLaw.Cfr.T41.«s105-71.150», "b/3", some 4⟩, ⟨UsLaw.Cfr.T41.«s105-71.150», "b/4", some 5⟩, ⟨UsLaw.Cfr.T41.«s105-71.150», "b/5", some 6⟩], quote := "Within 90 days after the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.150», "b/1", some 2⟩, rules := [{ kind := .other, who := "grantee", what := "submit final performance or progress report", quote := "Final performance or progress report" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.150», "b/2", some 3⟩, rules := [{ kind := .other, who := "grantee", what := "submit SF-269 or SF-271", quote := "Financial Status Report (SF 269)" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.150», "b/3", some 4⟩, rules := [{ kind := .other, who := "grantee", what := "submit final SF-270 payment request if applicable", quote := "Final request for payment (SF-270)" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.150», "b/4", some 5⟩, rules := [{ kind := .other, who := "grantee", what := "submit invention disclosure if applicable", quote := "Invention disclosure (if applicable)" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.150», "b/5", some 6⟩, rules := [{ kind := .duty, who := "grantee", what := "submit federally owned property inventory and request disposition", refs := [⟨UsLaw.Cfr.T41.«s105-71.132», "f", some 17⟩], quote := "grantee must submit an inventory of" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.150», "c", some 7⟩, rules := [{ kind := .duty, who := "Federal agency", what := "adjust allowable costs upward or downward", when := "within 90 days after reports", refs := [⟨UsLaw.Cfr.T41.«s105-71.150», "b", some 1⟩], quote := "Federal agency will, within 90" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.150», "d/1", some 9⟩, rules := [{ kind := .duty, who := "Federal agency", what := "make prompt payment for allowable reimbursable costs", quote := "Federal agency will make prompt payment" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.150», "d/2", some 10⟩, rules := [{ kind := .duty, who := "grantee", what := "refund unobligated cash advance balances immediately", quote := "grantee must immediately refund to the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10] }
+
+noncomputable def c_s105_71_151 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-71.151»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.151», "", none⟩, rules := [{ kind := .effect, who := "grant closeout", what := "does not affect specified rights and obligations", refs := [⟨UsLaw.Cfr.T41.«s105-71.151», "a", some 0⟩, ⟨UsLaw.Cfr.T41.«s105-71.151», "b", some 1⟩, ⟨UsLaw.Cfr.T41.«s105-71.151», "c", some 2⟩, ⟨UsLaw.Cfr.T41.«s105-71.151», "d", some 3⟩, ⟨UsLaw.Cfr.T41.«s105-71.151», "e", some 4⟩], quote := "The closeout of a grant does" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.151», "a", some 0⟩, rules := [{ kind := .right, who := "Federal agency", what := "disallow costs and recover funds after closeout", quote := "The Federal agency's right to disallow" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.151», "b", some 1⟩, rules := [{ kind := .duty, who := "grantee", what := "return funds due from later refunds or transactions", quote := "The grantee's obligation to return any" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.151», "c", some 2⟩, rules := [{ kind := .duty, who := "grantee", what := "comply with records retention requirements in § 105-71.142", refs := [⟨UsLaw.Cfr.T41.«s105-71.142», "", none⟩], quote := "Records retention as required in §" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.151», "d", some 3⟩, rules := [{ kind := .duty, who := "grantee", what := "comply with property management requirements", refs := [⟨UsLaw.Cfr.T41.«s105-71.131», "", none⟩, ⟨UsLaw.Cfr.T41.«s105-71.132», "", none⟩], quote := "Property management requirements in §§ 105-71.131" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.151», "e", some 4⟩, rules := [{ kind := .duty, who := "grantee", what := "comply with audit requirements in § 105-71.126", refs := [⟨UsLaw.Cfr.T41.«s105-71.126», "", none⟩], quote := "Audit requirements in § 105-71.126" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s105_71_152 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-71.152»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.152», "a", some 0⟩, rules := [{ kind := .effect, who := "excess funds paid to grantee", what := "constitute a debt to the Federal Government", refs := [⟨UsLaw.Cfr.T41.«s105-71.152», "a/1", some 1⟩, ⟨UsLaw.Cfr.T41.«s105-71.152», "a/2", some 2⟩, ⟨UsLaw.Cfr.T41.«s105-71.152», "a/3", some 3⟩], quote := "constitute a debt to the Federal" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.152», "a/1", some 1⟩, rules := [{ kind := .power, who := "Federal agency", what := "reduce debt by administrative offset against reimbursements", cond := ["not paid within reasonable period"], quote := "Making an administrative offset against other" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.152», "a/2", some 2⟩, rules := [{ kind := .power, who := "Federal agency", what := "reduce debt by withholding advance payments", cond := ["not paid within reasonable period"], quote := "Withholding advance payments otherwise due to" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.152», "a/3", some 3⟩, rules := [{ kind := .power, who := "Federal agency", what := "reduce debt by other legal action", cond := ["not paid within reasonable period"], quote := "Other action permitted by law" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-71.152», "b", some 4⟩, rules := [{ kind := .duty, who := "Federal agency", what := "charge interest on overdue debts under Federal Claims Collection Standards", exc := ["otherwise provided by statutes or regulations"], quote := "Federal agency will charge interest on" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s105_72_100 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-72.100»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.100», "", none⟩, rules := [{ kind := .purpose, who := "this part", what := "establish uniform administrative requirements for Federal grants and agreements", quote := "establishes uniform administrative requirements for Federal" },
+        { kind := .prohibition, who := "Federal awarding agencies", what := "impose additional or inconsistent requirements", exc := ["provided in 105-72.103 or 105-72.204", "required by Federal statute or executive order"], refs := [⟨UsLaw.Cfr.T41.«s105-72.103», "", none⟩, ⟨UsLaw.Cfr.T41.«s105-72.204», "", none⟩], quote := "shall not impose additional or inconsistent" },
+        { kind := .duty, who := "Non-profit organizations", what := "comply with State requirements when implementing Federal programs for States", quote := "also subject to State requirements" }] }],
+    worded := [none] }
+
+noncomputable def c_s105_72_101 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-72.101»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.101», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.101», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Accrued expenditures", what := "charges incurred for goods and other tangible property received", quote := "charges incurred by the recipient during" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.101», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Accrued expenditures", what := "charges incurred for services performed by employees, contractors, and payees", quote := "Services performed by employees, contractors, subrecipients" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.101», "a/3", some 3⟩, rules := [{ kind := .definition, who := "Accrued expenditures", what := "other amounts owed under programs without current services or performance", quote := "Other amounts becoming owed under programs" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.101», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.101», "b/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.101», "b/1/i", some 6⟩, rules := [{ kind := .definition, who := "Accrued income", what := "earnings from services performed by the recipient", quote := "Services performed by the recipient" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.101», "b/1/ii", some 7⟩, rules := [{ kind := .definition, who := "Accrued income", what := "earnings from goods and tangible property delivered to purchasers", quote := "Goods and other tangible property delivered" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.101», "b/2", some 8⟩, rules := [{ kind := .definition, who := "Accrued income", what := "amounts owed recipient without required current services or performance", quote := "Amounts becoming owed to the recipient" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.101», "c", some 9⟩, rules := [{ kind := .definition, who := "Acquisition cost of equipment", what := "net invoice price plus necessary modifications, attachments, accessories, or apparatus", quote := "net invoice price of the equipment" },
+        { kind := .duty, who := "recipient", what := "include or exclude other equipment charges per regular accounting practices", quote := "shall be included or excluded from" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.101», "d", some 10⟩, rules := [{ kind := .definition, who := "Advance", what := "payment to recipient upon request before outlays or per schedules", quote := "payment made by Treasury check or" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.101», "e", some 11⟩, rules := [{ kind := .definition, who := "Award", what := "financial assistance providing support or stimulation for a public purpose", quote := "financial assistance that provides support or" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.101», "f", some 12⟩, rules := [{ kind := .definition, who := "Cash contributions", what := "recipient's cash outlay including third party money contributed", quote := "recipient's cash outlay, including the outlay" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.101», "g", some 13⟩, rules := [{ kind := .definition, who := "Closeout", what := "process determining all administrative actions and work are completed", quote := "process by which a Federal awarding" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.101», "h", some 14⟩, rules := [{ kind := .definition, who := "Contract", what := "procurement contract under award or subaward or recipient subcontract", quote := "procurement contract under an award or" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.101», "i", some 15⟩, rules := [{ kind := .definition, who := "Cost sharing or matching", what := "portion of project or program costs not borne by Federal Government", quote := "portion of project or program costs" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.101», "j", some 16⟩, rules := [{ kind := .definition, who := "Date of completion", what := "date all work completed or date Federal sponsorship ends", quote := "date on which all work under" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.101», "k", some 17⟩, rules := [{ kind := .definition, who := "Disallowed costs", what := "charges determined unallowable under Federal cost principles or award terms", quote := "charges to an award that the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.101», "l", some 18⟩, rules := [{ kind := .definition, who := "Equipment", what := "tangible nonexpendable personal property with life over 1 year and cost $5000+", amt := "$5000", quote := "tangible nonexpendable personal property including" },
+        { kind := .permission, who := "recipient", what := "establish lower equipment acquisition cost limits consistent with recipient policy", quote := "lower limits may be established" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.101», "m", some 19⟩, rules := [{ kind := .definition, who := "Excess property", what := "property under agency control no longer required for its needs", quote := "property under the control of any" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.101», "n", some 20⟩, rules := [{ kind := .definition, who := "Exempt property", what := "tangible personal property acquired federally with title vested without further obligation", quote := "tangible personal property acquired in whole" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.101», "o", some 21⟩, rules := [{ kind := .definition, who := "Federal awarding agency", what := "Federal agency that provides an award to the recipient", quote := "Federal agency that provides an award" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.101», "p", some 22⟩, rules := [{ kind := .definition, who := "Federal funds authorized", what := "total amount of Federal funds obligated for recipient use", quote := "total amount of Federal funds obligated" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.101», "q", some 23⟩, rules := [{ kind := .definition, who := "Federal share of real property, equipment, or supplies", what := "percentage of acquisition costs and improvement expenditures paid federally", quote := "percentage of the property's acquisition costs" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.101», "r", some 24⟩, rules := [{ kind := .definition, who := "Funding period", what := "period when Federal funding is available for obligation by recipient", quote := "period of time when Federal funding" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.101», "s", some 25⟩, rules := [{ kind := .definition, who := "Intangible property and debt instruments", what := "trademarks, copyrights, patents, loans, notes, debt instruments, leases, and stock", quote := "trademarks, copyrights, patents and patent applications" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.101», "t", some 26⟩, rules := [{ kind := .definition, who := "Obligations", what := "amounts of orders, contracts, grants, and services requiring recipient payment", quote := "amounts of orders placed, contracts and" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.101», "u", some 27⟩, rules := [{ kind := .definition, who := "Outlays or expenditures", what := "charges made to project or program on cash or accrual basis", quote := "charges made to the project or" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.101», "v", some 28⟩, rules := [{ kind := .definition, who := "Personal property", what := "property of any kind except real property", quote := "property of any kind except real" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.101», "w", some 29⟩, rules := [{ kind := .definition, who := "Prior approval", what := "written approval by authorized official evidencing prior consent", quote := "written approval by an authorized official" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.101», "x", some 30⟩, rules := [{ kind := .definition, who := "Program income", what := "gross income earned by recipient directly generated by supported activity", refs := [⟨UsLaw.Cfr.T41.«s105-72.304», "e", some 7⟩, ⟨UsLaw.Cfr.T41.«s105-72.304», "h", some 10⟩], quote := "gross income earned by the recipient" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.101», "y", some 31⟩, rules := [{ kind := .definition, who := "Project costs", what := "allowable costs incurred and third party contributions during project period", quote := "all allowable costs, as set forth" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.101», "z", some 32⟩, rules := [{ kind := .definition, who := "Project period", what := "period established in award document during which Federal sponsorship exists", quote := "period established in the award document" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.101», "aa", some 33⟩, rules := [{ kind := .definition, who := "Property", what := "real property, equipment, intangible property and debt instruments", exc := ["otherwise stated"], quote := "real property, equipment, intangible property and" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.101», "bb", some 34⟩, rules := [{ kind := .definition, who := "Real property", what := "land, improvements, structures, and appurtenances, excluding movable machinery and equipment", quote := "land, including land improvements, structures and" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.101», "cc", some 35⟩, rules := [{ kind := .definition, who := "Recipient", what := "organization receiving financial assistance directly from Federal awarding agencies", quote := "organization receiving financial assistance directly from" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.101», "dd", some 36⟩, rules := [{ kind := .definition, who := "Research and development", what := "all basic and applied research activities and development activities supported", quote := "all research activities, both basic and" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.101», "ee", some 37⟩, rules := [{ kind := .definition, who := "Small awards", what := "grant or cooperative agreement not exceeding the small purchase threshold", quote := "grant or cooperative agreement not exceeding" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.101», "ff", some 38⟩, rules := [{ kind := .definition, who := "Subaward", what := "financial assistance under award made to subrecipient or lower tier", refs := [⟨UsLaw.Cfr.T41.«s105-72.101», "e", some 11⟩], quote := "award of financial assistance in the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.101», "gg", some 39⟩, rules := [{ kind := .definition, who := "Subrecipient", what := "legal entity to which a subaward is made", quote := "legal entity to which a subaward" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.101», "hh", some 40⟩, rules := [{ kind := .definition, who := "Supplies", what := "personal property excluding equipment, intangible property, debt instruments, and subject inventions", quote := "all personal property excluding equipment, intangible" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.101», "ii", some 41⟩, rules := [{ kind := .definition, who := "Suspension", what := "agency action temporarily withdrawing Federal sponsorship under award pending action", quote := "action by a Federal awarding agency" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.101», "jj", some 42⟩, rules := [{ kind := .definition, who := "Termination", what := "cancellation of Federal sponsorship under agreement prior to completion date", quote := "cancellation of Federal sponsorship, in whole" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.101», "kk", some 43⟩, rules := [{ kind := .definition, who := "Third party in-kind contributions", what := "value of noncash contributions provided by non-Federal third parties", quote := "value of noncash contributions provided by" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.101», "ll", some 44⟩, rules := [{ kind := .definition, who := "Unliquidated obligations", what := "unpaid obligations or accrued obligations without recorded outlay", quote := "amount of obligations incurred by the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.101», "mm", some 45⟩, rules := [{ kind := .definition, who := "Unobligated balance", what := "authorized funds not obligated, calculated by deducting obligations from funds", quote := "portion of the funds authorized by" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.101», "nn", some 46⟩, rules := [{ kind := .definition, who := "Unrecovered indirect cost", what := "difference between amount awarded and possible award under indirect rate", quote := "difference between the amount awarded and" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.101», "oo", some 47⟩, rules := [{ kind := .definition, who := "Working capital advance", what := "procedure advancing funds to cover estimated disbursement needs for period", quote := "procedure where by funds are advanced" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47] }
+
+noncomputable def c_s105_72_102 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-72.102»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.102», "", none⟩, rules := [{ kind := .effect, who := "inconsistent administrative requirements in program regulations or nonregulatory materials", what := "superseded for awards subject to this regulation", exc := ["required by statute", "authorized per 105-72.103"], refs := [⟨UsLaw.Cfr.T41.«s105-72.103», "", none⟩], quote := "shall be superseded, except to the" }] }],
+    worded := [none] }
+
+noncomputable def c_s105_72_103 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-72.103»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.103», "", none⟩, rules := [{ kind := .power, who := "OMB", what := "grant exceptions for classes of grants or recipients", exc := ["prohibited by statute"], quote := "may grant exceptions for classes of" },
+        { kind := .power, who := "Federal awarding agencies", what := "apply more restrictive requirements to a recipient class with OMB approval", quote := "may apply more restrictive requirements to" },
+        { kind := .power, who := "Federal awarding agencies", what := "apply less restrictive requirements when awarding small awards", exc := ["statutory requirements"], quote := "may apply less restrictive requirements when" },
+        { kind := .power, who := "Federal awarding agencies", what := "make exceptions on a case-by-case basis", quote := "on a case-by-case basis may also" }] }],
+    worded := [none] }
+
+noncomputable def c_s105_72_104 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-72.104»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.104», "", none⟩, rules := [{ kind := .duty, who := "subrecipients", what := "comply with this regulation when performing work under awards", cond := ["subrecipient is higher education, hospital, or non-profit"], exc := ["sections specifically exclude subrecipients"], quote := "shall be applied to subrecipients performing" },
+        { kind := .duty, who := "State and local government subrecipients", what := "comply with grants management common rule regulations", quote := "subject to the provisions of regulations" }] }],
+    worded := [none] }
+
+noncomputable def c_s105_72_200 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-72.200»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.200», "", none⟩, rules := [{ kind := .purpose, who := "105-72.201 through 105-72.207", what := "prescribe forms, instructions, and pre-award application matters", refs := [⟨UsLaw.Cfr.T41.«s105-72.201», "", none⟩, ⟨UsLaw.Cfr.T41.«s105-72.207», "", none⟩], quote := "prescribes forms and instructions and other" }] }],
+    worded := [none] }
+
+noncomputable def c_s105_72_201 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-72.201»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.201», "a", some 0⟩, rules := [{ kind := .duty, who := "Federal awarding agency", what := "decide on the appropriate award instrument in each instance", quote := "shall decide on the appropriate award" },
+        { kind := .duty, who := "Federal awarding agency", what := "use grant or cooperative agreement only to accomplish statutory public purpose", quote := "shall be used only when the" },
+        { kind := .duty, who := "Federal awarding agency", what := "use contracts when principal purpose is direct benefit or use", quote := "Contracts shall be used when the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.201», "b", some 1⟩, rules := [{ kind := .duty, who := "Federal awarding agencies", what := "notify public of intended discretionary grant program funding priorities", exc := ["funding priorities are established by statute"], quote := "shall notify the public of its" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s105_64_111 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-64.111»,
+noncomputable def c_s105_72_202 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-72.202»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-64.111», "", none⟩, rules := [{ kind := .effect, who := "rules in this part", what := "take precedence over conflicting GSA directives", quote := "These rules take precedence over any" },
-        { kind := .duty, who := "GSA officials", what := "ensure no conflict exists in directives", quote := "GSA officials will ensure that no" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.202», "a", some 0⟩, rules := [{ kind := .duty, who := "Federal awarding agencies", what := "comply with 5 CFR part 1320 report clearance requirements", quote := "shall comply with the applicable report" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.202», "b", some 1⟩, rules := [{ kind := .duty, who := "Applicants", what := "use SF-424 series or agency prescribed forms and instructions", quote := "Applicants shall use the SF-424 series" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.202», "c", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "complete SF-424 sections indicating SPOC review status", cond := ["program covered by EO 12372"], quote := "shall complete the appropriate sections of" },
+        { kind := .duty, who := "SPOC", what := "advise applicant whether program was selected for State review", quote := "SPOC shall advise the applicant whether" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.202», "d", some 3⟩, rules := [{ kind := .permission, who := "Federal awarding agencies not using SF-424", what := "indicate whether application is subject to State review under EO 12372", quote := "should indicate whether the application is" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s105_72_203 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-72.203»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.203», "", none⟩, rules := [{ kind := .duty, who := "Federal awarding agencies and recipients", what := "comply with nonprocurement debarment and suspension common rule", quote := "shall comply with the nonprocurement debarment" }] }],
     worded := [none] }
 
-noncomputable def c_s105_64_201 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-64.201»,
+noncomputable def c_s105_72_204 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-72.204»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-64.201», "", none⟩, rules := [{ kind := .right, who := "individual", what := "request access to record in person or by writing", quote := "You may request access to your" },
-        { kind := .right, who := "parents or guardians", what := "obtain access to records of minors or incompetent individuals", quote := "Parents or guardians may obtain access" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.204», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.204», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.204», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.204», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.204», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.204», "e", some 4⟩, rules := [{ kind := .power, who := "Federal awarding agencies", what := "impose additional requirements on applicant or recipient with written notice", cond := ["poor performance, unstable, deficient management, nonconforming, or irresponsible"], refs := [⟨UsLaw.Cfr.T41.«s105-72.204», "a", some 0⟩, ⟨UsLaw.Cfr.T41.«s105-72.204», "b", some 1⟩, ⟨UsLaw.Cfr.T41.«s105-72.204», "c", some 2⟩, ⟨UsLaw.Cfr.T41.«s105-72.204», "d", some 3⟩], quote := "may impose additional requirements as needed" },
+        { kind := .duty, who := "Federal awarding agencies", what := "promptly remove special conditions once prompting conditions have been corrected", quote := "Any special conditions shall be promptly" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s105_72_205 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-72.205»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.205», "", none⟩, rules := [{ kind := .duty, who := "Federal agency", what := "establish dates in consultation with Secretary of Commerce for metric use", refs := [⟨UsLaw.Usc.T15.«s205», "", none⟩], quote := "requires each Federal agency to establish" },
+        { kind := .duty, who := "Federal awarding agencies", what := "follow provisions of E.O. 12770", quote := "shall follow the provisions of E.O." }] }],
     worded := [none] }
 
-noncomputable def c_s105_64_202 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-64.202»,
+noncomputable def c_s105_72_206 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-72.206»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-64.202», "", none⟩, rules := [{ kind := .duty, who := "requester appearing in person", what := "present photographic identification", quote := "you must properly identify yourself through" },
-        { kind := .right, who := "requester appearing in person", what := "examine record and receive copy during business hours", quote := "You may examine the record and" },
-        { kind := .duty, who := "requester accompanied by another", what := "sign written disclosure authorization statement", quote := "you must first sign a statement" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.206», "", none⟩, rules := [{ kind := .duty, who := "State agency or political subdivision agency using appropriated Federal funds", what := "comply with section 6002 of RCRA", refs := [⟨UsLaw.Usc.T42.«s6962», "", none⟩], quote := "must comply with section 6002" },
+        { kind := .duty, who := "State and local higher education, hospitals, and non-profits", what := "give preference to purchase of recycled products under EPA guidelines", quote := "shall give preference in their procurement" }] }],
     worded := [none] }
 
-noncomputable def c_s105_64_203 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-64.203»,
+noncomputable def c_s105_72_207 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-72.207»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-64.203», "", none⟩, rules := [{ kind := .procedure, who := "requester", what := "submit written request marked and containing required information", quote := "mark both the envelope and the" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.207», "", none⟩, rules := [{ kind := .power, who := "Federal awarding agency", what := "allow recipients with ongoing relationships to submit certifications annually", exc := ["prohibited by statute or codified regulation"], quote := "authorized and encouraged to allow recipients" },
+        { kind := .duty, who := "responsible officials with authority", what := "sign annual certifications and representations", quote := "Annual certifications and representations shall be" }] }],
     worded := [none] }
 
-noncomputable def c_s105_64_204 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-64.204»,
+noncomputable def c_s105_72_300 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-72.300»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-64.204», "", none⟩, rules := [{ kind := .duty, who := "parent or guardian requesting access", what := "provide individual details, personal identification, and proof of legal authority", quote := "you must provide full information about" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.300», "", none⟩, rules := [{ kind := .purpose, who := "105-72.301 through 105-72.308", what := "prescribe financial management standards, payment methods, and program management rules", refs := [⟨UsLaw.Cfr.T41.«s105-72.301», "", none⟩, ⟨UsLaw.Cfr.T41.«s105-72.308», "", none⟩], quote := "Sections 105-72.301 through 105-72.308 prescribe standards" }] }],
     worded := [none] }
 
-noncomputable def c_s105_64_205 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-64.205»,
+noncomputable def c_s105_72_301 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-72.301»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-64.205», "", none⟩, rules := [{ kind := .duty, who := "system manager", what := "make record available upon request", exc := ["special conditions apply"], quote := "system manager will make a record" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.301», "a", some 0⟩, rules := [{ kind := .duty, who := "Federal awarding agencies", what := "require recipients to relate financial data to performance data", quote := "Federal awarding agencies shall require recipients" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.301», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.301», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Recipients' financial management systems", what := "provide accurate, current, complete financial disclosure", refs := [⟨UsLaw.Cfr.T41.«s105-72.602», "", none⟩], quote := "Accurate, current and complete disclosure" },
+        { kind := .exemption, who := "recipient", what := "not required to establish accrual accounting system", cond := ["agency requires accrual reporting", "records maintained on other basis"], quote := "the recipient shall not be required" },
+        { kind := .permission, who := "recipients", what := "develop accrual data based on documentation on hand", quote := "These recipients may develop such accrual" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.301», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Recipients' financial management systems", what := "identify adequately source and application of funds", quote := "Records that identify adequately the source" },
+        { kind := .duty, who := "recipient records", what := "contain information on awards, obligations, assets, outlays, income", quote := "These records shall contain information pertaining" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.301», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Recipients' financial management systems", what := "provide effective control and accountability for assets", quote := "Effective control over and accountability for" },
+        { kind := .duty, who := "Recipients", what := "safeguard all assets and assure authorized use", quote := "Recipients shall adequately safeguard all such" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.301», "b/4", some 5⟩, rules := [{ kind := .duty, who := "Recipients' financial management systems", what := "compare outlays with budget amounts for award", quote := "Comparison of outlays with budget amounts" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.301», "b/5", some 6⟩, rules := [{ kind := .duty, who := "Recipients' financial management systems", what := "provide written procedures minimizing cash transfer elapsing time", quote := "Written procedures to minimize the time" },
+        { kind := .duty, who := "State agencies, instrumentalities, and fiscal agents", what := "follow CMIA agreements or 31 CFR part 205", cond := ["CMIA provisions govern"], quote := "payment methods of State agencies, instrumentalities" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.301», "b/6", some 7⟩, rules := [{ kind := .duty, who := "Recipients' financial management systems", what := "provide written procedures determining cost reasonableness, allocability, allowability", quote := "Written procedures for determining the reasonableness" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.301», "b/7", some 8⟩, rules := [{ kind := .duty, who := "Recipients' financial management systems", what := "provide accounting records supported by source documentation", quote := "Accounting records including cost accounting records" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.301», "c", some 9⟩, rules := [{ kind := .power, who := "Federal awarding agency", what := "require adequate bonding and insurance", cond := ["Federal Government guarantees/insures borrowed money", "recipient bonding deemed inadequate"], quote := "Federal awarding agency, at its discretion" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.301», "d", some 10⟩, rules := [{ kind := .power, who := "Federal awarding agency", what := "require adequate fidelity bond coverage", cond := ["recipient lacks sufficient coverage"], quote := "The Federal awarding agency may require" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.301», "e", some 11⟩, rules := [{ kind := .duty, who := "recipient", what := "obtain required bonds from certified acceptable sureties", quote := "the bonds shall be obtained from" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s105_72_302 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-72.302»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.302», "a", some 0⟩, rules := [{ kind := .duty, who := "payment methods", what := "minimize elapsing time between Treasury transfer and disbursement", quote := "Payment methods shall minimize the time" },
+        { kind := .duty, who := "State agencies or instrumentalities", what := "maintain payment methods consistent with CMIA or part 205", quote := "Payment methods of State agencies or" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.302», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Federal awarding agency", what := "pay recipients in advance", cond := ["recipient maintains written procedures and proper financial systems"], refs := [⟨UsLaw.Cfr.T41.«s105-72.301», "", none⟩, ⟨UsLaw.Cfr.T41.«s105-72.302», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T41.«s105-72.302», "b/1/ii", some 4⟩], quote := "Recipients are to be paid in" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.302», "b/1/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.302», "b/1/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.302», "b/2", some 5⟩, rules := [{ kind := .duty, who := "cash advances to recipient", what := "be limited to minimum amounts needed for immediate requirements", quote := "Cash advances to a recipient organization" },
+        { kind := .duty, who := "cash advances timing and amount", what := "be as close as feasible to actual disbursements", quote := "The timing and amount of cash" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.302», "c", some 6⟩, rules := [{ kind := .duty, who := "Federal awarding agency", what := "consolidate advances for all awards whenever possible", quote := "advances shall be consolidated to cover anticipated" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.302», "c/1", some 7⟩, rules := [{ kind := .effect, who := "advance payment mechanisms", what := "include Treasury check and electronic funds transfer", quote := "Advance payment mechanisms include, but are" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.302», "c/2", some 8⟩, rules := [{ kind := .effect, who := "advance payment mechanisms", what := "are subject to 31 CFR part 205", quote := "Advance payment mechanisms are subject to" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.302», "c/3", some 9⟩, rules := [{ kind := .right, who := "Recipients", what := "submit requests for advances and reimbursements at least monthly", when := "electronic fund transfers are not used", quote := "Recipients shall be authorized to submit" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.302», "d", some 10⟩, rules := [{ kind := .duty, who := "recipient", what := "submit Treasury check advance requests on SF-270 or OMB form", exc := ["payments automatic by predetermined schedule", "precluded by agency EFT instructions"], quote := "Requests for Treasury check advance payment" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.302», "e", some 11⟩, rules := [{ kind := .effect, who := "reimbursement", what := "is preferred method when paragraph b requirements cannot be met", refs := [⟨UsLaw.Cfr.T41.«s105-72.302», "b", some 1⟩], quote := "Reimbursement is the preferred method when" },
+        { kind := .permission, who := "Federal awarding agencies", what := "use reimbursement method on construction agreements or specified financing", quote := "Federal awarding agencies may also use" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.302», "e/1", some 12⟩, rules := [{ kind := .duty, who := "Federal awarding agency", what := "make payment within 30 days after billing receipt", exc := ["the billing is improper"], quote := "Federal awarding agency shall make payment" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.302», "e/2", some 13⟩, rules := [{ kind := .right, who := "Recipients", what := "submit request for reimbursement at least monthly", when := "electronic funds transfers are not used", quote := "Recipients shall be authorized to submit request" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.302», "f", some 14⟩, rules := [{ kind := .power, who := "Federal awarding agency", what := "provide cash on working capital advance basis", cond := ["advance criteria unmet", "reimbursement infeasible for lack of capital"], quote := "Federal awarding agency may provide cash" },
+        { kind := .duty, who := "Federal awarding agency", what := "advance cash for estimated initial needs then reimburse", cond := ["working capital advance basis used"], quote := "the Federal awarding agency shall advance" },
+        { kind := .prohibition, who := "Federal awarding agency", what := "use working capital advance method", cond := ["recipient unwilling or unable to advance subrecipient"], quote := "working capital advance method of payment" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.302», "g", some 15⟩, rules := [{ kind := .duty, who := "recipients", what := "disburse program income and available refunds before requesting advances", quote := "recipients shall disburse funds available from" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.302», "h", some 16⟩, rules := [{ kind := .prohibition, who := "Federal awarding agencies", what := "withhold payments for proper charges during project period", exc := ["h/1 or h/2 applies"], refs := [⟨UsLaw.Cfr.T41.«s105-72.302», "h/1", some 17⟩, ⟨UsLaw.Cfr.T41.«s105-72.302», "h/2", some 18⟩], quote := "Federal awarding agencies shall not withhold" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.302», "h/1", some 17⟩, rules := [{ kind := .effect, who := "exception to prohibition", what := "applies when recipient failed to comply with objectives/terms/reporting", refs := [⟨UsLaw.Cfr.T41.«s105-72.302», "h", some 16⟩], quote := "recipient has failed to comply with" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.302», "h/2", some 18⟩, rules := [{ kind := .effect, who := "exception to prohibition", what := "applies when recipient or subrecipient is delinquent in federal debt", refs := [⟨UsLaw.Cfr.T41.«s105-72.302», "h", some 16⟩], quote := "recipient or subrecipient is delinquent in" },
+        { kind := .power, who := "Federal awarding agency", what := "inform recipient that payments will not be made", cond := ["recipient is delinquent in federal debt"], quote := "Federal awarding agency may, upon reasonable" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.302», "i", some 19⟩, rules := [{ kind := .prohibition, who := "Federal awarding agencies", what := "require separate depository accounts or establish depository eligibility requirements", exc := ["paragraph i/2 situations apply"], quote := "Federal awarding agencies shall not require" },
+        { kind := .duty, who := "recipients", what := "be able to account for receipt, obligation, expenditure", quote := "recipients must be able to account for" },
+        { kind := .duty, who := "recipient", what := "deposit and maintain advances in insured accounts whenever possible", quote := "Advances of Federal funds shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.302», "j", some 22⟩, rules := [{ kind := .duty, who := "Federal awarding agencies", what := "encourage recipients to use women-owned and minority-owned banks", quote := "recipients shall be encouraged to use" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.302», "k", some 23⟩, rules := [{ kind := .duty, who := "Recipients", what := "maintain advances in interest bearing accounts", exc := ["k/1, k/2, or k/3 applies"], refs := [⟨UsLaw.Cfr.T41.«s105-72.302», "k/1", some 24⟩, ⟨UsLaw.Cfr.T41.«s105-72.302», "k/2", some 25⟩, ⟨UsLaw.Cfr.T41.«s105-72.302», "k/3", some 26⟩], quote := "Recipients shall maintain advances of Federal" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.302», "k/1", some 24⟩, rules := [{ kind := .exemption, who := "recipient", what := "exempt from interest bearing account requirement", cond := ["receives less than $120,000 per year"], amt := "$120,000", refs := [⟨UsLaw.Cfr.T41.«s105-72.302», "k", some 23⟩], quote := "recipient receives less than $120,000 in" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.302», "k/2", some 25⟩, rules := [{ kind := .exemption, who := "recipient", what := "exempt from interest bearing account requirement", cond := ["expected interest does not exceed $250 annually"], amt := "$250", refs := [⟨UsLaw.Cfr.T41.«s105-72.302», "k", some 23⟩], quote := "would not be expected to earn" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.302», "k/3", some 26⟩, rules := [{ kind := .exemption, who := "recipient", what := "exempt from interest bearing account requirement", cond := ["depository requires infeasible average or minimum balance"], refs := [⟨UsLaw.Cfr.T41.«s105-72.302», "k", some 23⟩], quote := "depository would require an average or" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.302», "l", some 27⟩, rules := [{ kind := .duty, who := "non-CMIA entities", what := "remit interest earned on advances annually to HHS PMS", refs := [⟨UsLaw.Cfr.T41.«s105-72.302», "k", some 23⟩], quote := "interest earned on Federal advances deposited" },
+        { kind := .right, who := "recipient", what := "retain interest amounts up to $250 annually for expenses", amt := "$250", quote := "Interest amounts up to $250 per" },
+        { kind := .duty, who := "State universities and hospitals", what := "comply with CMIA as it pertains to interest", quote := "State universities and hospitals shall comply" },
+        { kind := .effect, who := "entity subject to CMIA", what := "waives right to recover interest under CMIA", cond := ["uses own funds for pre-award costs without approval"], quote := "waives its right to recover the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.302», "m", some 28⟩, rules := [{ kind := .prohibition, who := "Federal agencies", what := "require more than an original and two copies of forms", quote := "Federal agencies shall not require more" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.302», "m/1", some 29⟩, rules := [{ kind := .duty, who := "Federal awarding agency", what := "adopt SF-270 for nonconstruction programs without EFT/predetermined advances", quote := "Each Federal awarding agency shall adopt" },
+        { kind := .permission, who := "Federal awarding agencies", what := "use SF-270 for construction programs instead of SF-271", refs := [⟨UsLaw.Cfr.T41.«s105-72.302», "m/2", some 30⟩], quote := "Federal awarding agencies, however, have" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.302», "m/2", some 30⟩, rules := [{ kind := .duty, who := "Federal awarding agency", what := "adopt SF-271 for construction program reimbursements", quote := "Each Federal awarding agency shall adopt the SF-271" },
+        { kind := .permission, who := "Federal awarding agency", what := "substitute SF-270 for construction reimbursements", cond := ["agency determines SF-270 provides adequate information"], quote := "Federal awarding agency may substitute the" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30] }
+
+noncomputable def c_s105_72_303 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-72.303»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.303», "a", some 0⟩, rules := [{ kind := .duty, who := "Federal awarding agency", what := "accept all contributions meeting criteria toward cost sharing or matching", refs := [⟨UsLaw.Cfr.T41.«s105-72.303», "a/1", some 1⟩, ⟨UsLaw.Cfr.T41.«s105-72.303», "a/2", some 2⟩, ⟨UsLaw.Cfr.T41.«s105-72.303», "a/3", some 3⟩, ⟨UsLaw.Cfr.T41.«s105-72.303», "a/4", some 4⟩, ⟨UsLaw.Cfr.T41.«s105-72.303», "a/5", some 5⟩, ⟨UsLaw.Cfr.T41.«s105-72.303», "a/6", some 6⟩, ⟨UsLaw.Cfr.T41.«s105-72.303», "a/7", some 7⟩], quote := "All contributions, including cash and third" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.303», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.303», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.303», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.303», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.303», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.303», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.303», "a/7", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.303», "b", some 8⟩, rules := [{ kind := .permission, who := "recipient", what := "include unrecovered indirect costs as cost sharing", cond := ["prior approval of Federal awarding agency obtained"], quote := "Unrecovered indirect costs may be included" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.303», "c", some 9⟩, rules := [{ kind := .duty, who := "recipient and agency", what := "establish values for donated services and property per cost principles", quote := "Values for recipient contributions of services" },
+        { kind := .effect, who := "value of donated property", what := "is the lesser of remaining certified value or FMV", cond := ["agency authorizes donation of buildings/land for projects"], refs := [⟨UsLaw.Cfr.T41.«s105-72.303», "c/1", some 10⟩, ⟨UsLaw.Cfr.T41.«s105-72.303», "c/2", some 11⟩], quote := "value of the donated property for" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.303», "c/1", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.303», "c/2", some 11⟩, rules := [{ kind := .power, who := "Federal awarding agency", what := "approve current fair market value exceeding certified value", cond := ["sufficient justification exists"], quote := "Federal awarding agency may approve the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.303», "d", some 12⟩, rules := [{ kind := .permission, who := "recipient", what := "count volunteer services as cost sharing or matching", cond := ["service is integral and necessary part of project"], quote := "Volunteer services furnished by professional and" },
+        { kind := .duty, who := "recipient", what := "set volunteer service rates consistent with organization or market rates", quote := "Rates for volunteer services shall be" },
+        { kind := .permission, who := "recipient", what := "include reasonable, allowable, allocable paid fringe benefits in valuation", quote := "paid fringe benefits that are reasonable" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.303», "e", some 13⟩, rules := [{ kind := .duty, who := "recipient", what := "value third-party employer employee services at regular pay plus fringe", cond := ["services are in employee normal skill"], quote := "these services shall be valued at" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.303», "f", some 14⟩, rules := [{ kind := .duty, who := "recipient", what := "assess reasonable value for donated supplies not exceeding fair market", quote := "Value assessed to donated supplies included" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.303», "g", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.303», "g/1", some 16⟩, rules := [{ kind := .permission, who := "recipient", what := "claim total value of donated property as cost sharing", cond := ["award purpose is assisting acquisition"], refs := [⟨UsLaw.Cfr.T41.«s105-72.303», "g", some 15⟩], quote := "total value of the donated property" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.303», "g/2", some 17⟩, rules := [{ kind := .effect, who := "allowable cost sharing for use-support awards", what := "normally limited to depreciation or use charges", refs := [⟨UsLaw.Cfr.T41.«s105-72.303», "g", some 15⟩], quote := "normally only depreciation or use charges" },
+        { kind := .permission, who := "Federal awarding agency", what := "approve full value of equipment or fair land rent", refs := [⟨UsLaw.Cfr.T41.«s105-72.303», "g", some 15⟩], quote := "full value of equipment or other" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.303», "h", some 18⟩, rules := [{ kind := .duty, who := "recipient", what := "determine value of donated property under usual accounting policies", refs := [⟨UsLaw.Cfr.T41.«s105-72.303», "h/1", some 19⟩, ⟨UsLaw.Cfr.T41.«s105-72.303», "h/2", some 20⟩, ⟨UsLaw.Cfr.T41.«s105-72.303», "h/3", some 21⟩, ⟨UsLaw.Cfr.T41.«s105-72.303», "h/4", some 22⟩], quote := "value of donated property shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.303», "h/1", some 19⟩, rules := [{ kind := .prohibition, who := "recipient", what := "value donated land and buildings in excess of appraised FMV", quote := "value of donated land and buildings" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.303», "h/2", some 20⟩, rules := [{ kind := .prohibition, who := "recipient", what := "value donated equipment in excess of fair market value", quote := "value of donated equipment shall not" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.303», "h/3", some 21⟩, rules := [{ kind := .prohibition, who := "recipient", what := "value donated space in excess of appraised fair rental value", quote := "value of donated space shall not" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.303», "h/4", some 22⟩, rules := [{ kind := .prohibition, who := "recipient", what := "value loaned equipment in excess of its fair rental value", quote := "value of loaned equipment shall not" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.303», "h/5", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.303», "h/5/i", some 24⟩, rules := [{ kind := .duty, who := "recipient", what := "document volunteer services by same methods as own employees", quote := "Volunteer services shall be documented and" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.303», "h/5/ii", some 25⟩, rules := [{ kind := .duty, who := "recipient", what := "document basis for valuation of services, materials, equipment, property", quote := "The basis for determining the valuation" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
+
+noncomputable def c_s105_72_304 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-72.304»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.304», "a", some 0⟩, rules := [{ kind := .duty, who := "Federal awarding agencies", what := "apply section standards for recipient accounting of program income", quote := "Federal awarding agencies shall apply the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.304», "b", some 1⟩, rules := [{ kind := .duty, who := "recipient", what := "retain and use program income earned during project period", exc := ["paragraph h applies"], refs := [⟨UsLaw.Cfr.T41.«s105-72.304», "b/1", some 2⟩, ⟨UsLaw.Cfr.T41.«s105-72.304», "b/2", some 3⟩, ⟨UsLaw.Cfr.T41.«s105-72.304», "b/3", some 4⟩, ⟨UsLaw.Cfr.T41.«s105-72.304», "h", some 10⟩], quote := "program income earned during the project" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.304», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.304», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.304», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.304», "c", some 5⟩, rules := [{ kind := .duty, who := "recipient", what := "use excess program income by deduction under paragraph b/3", cond := ["agency authorized addition or matching", "income exceeds limits"], refs := [⟨UsLaw.Cfr.T41.«s105-72.304», "b/1", some 2⟩, ⟨UsLaw.Cfr.T41.«s105-72.304», "b/2", some 3⟩, ⟨UsLaw.Cfr.T41.«s105-72.304», "b/3", some 4⟩], quote := "program income in excess of any" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.304», "d", some 6⟩, rules := [{ kind := .effect, who := "paragraph b/3", what := "applies automatically to non-research projects when unspecified", refs := [⟨UsLaw.Cfr.T41.«s105-72.304», "b/3", some 4⟩], quote := "paragraph (b)(3) shall apply automatically" },
+        { kind := .effect, who := "paragraph b/1", what := "applies automatically to research awards when unspecified", exc := ["terms specify alternative", "special award conditions apply"], refs := [⟨UsLaw.Cfr.T41.«s105-72.304», "b/1", some 2⟩, ⟨UsLaw.Cfr.T41.«s105-72.204», "", none⟩], quote := "paragraph (b)(1) shall apply automatically" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.304», "e", some 7⟩, rules := [{ kind := .exemption, who := "recipients", what := "no obligation regarding program income earned after project period", exc := ["regulations or award terms provide otherwise"], quote := "recipients shall have no obligation to" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.304», "f", some 8⟩, rules := [{ kind := .permission, who := "recipient", what := "deduct costs incident to generating program income from gross income", cond := ["authorized by regulations/award terms", "costs not charged to award"], quote := "costs incident to the generation of" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.304», "g", some 9⟩, rules := [{ kind := .duty, who := "recipient and agency", what := "handle property sale proceeds in accordance with Property Standards", refs := [⟨UsLaw.Cfr.T41.«s105-72.400», "", none⟩, ⟨UsLaw.Cfr.T41.«s105-72.407», "", none⟩], quote := "Proceeds from the sale of property" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.304», "h", some 10⟩, rules := [{ kind := .exemption, who := "recipients", what := "no obligation regarding royalties and fees for IP produced", exc := ["regulations or award terms provide otherwise"], quote := "" },
+        { kind := .effect, who := "35 U.S.C. chapter 18", what := "applies to inventions under experimental, developmental, or research awards", quote := "Patent and Trademark Amendments (35 U.S.C." }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s105_72_305 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-72.305»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.305», "a", some 0⟩, rules := [{ kind := .definition, who := "budget plan", what := "financial expression of project as approved during award process", quote := "" },
+        { kind := .permission, who := "Federal awarding agency", what := "include either Federal and non-Federal share or only Federal share", quote := "" },
+        { kind := .duty, who := "Federal awarding agency", what := "relate budget plan to performance for program evaluation purposes", when := "\"whenever appropriate\"", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.305», "b", some 1⟩, rules := [{ kind := .duty, who := "recipient", what := "report deviations from budget and program plans", refs := [⟨UsLaw.Cfr.T41.«s105-72.305», "", none⟩], quote := "" },
+        { kind := .duty, who := "recipient", what := "request prior approvals for budget and program plan revisions", refs := [⟨UsLaw.Cfr.T41.«s105-72.305», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.305», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.305», "c/1", some 3⟩, rules := [{ kind := .duty, who := "recipient", what := "request prior approval for change in scope or objective", scope := "\"nonconstruction awards\"", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.305», "c/2", some 4⟩, rules := [{ kind := .duty, who := "recipient", what := "request prior approval for change in key person specified", scope := "\"nonconstruction awards\"", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.305», "c/3", some 5⟩, rules := [{ kind := .duty, who := "recipient", what := "request prior approval for approved director absence or time reduction", scope := "\"nonconstruction awards\"", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.305», "c/4", some 6⟩, rules := [{ kind := .duty, who := "recipient", what := "request prior approval for need for additional Federal funding", scope := "\"nonconstruction awards\"", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.305», "c/5", some 7⟩, rules := [{ kind := .duty, who := "recipient", what := "request prior approval for indirect/direct cost transfers", cond := ["\"approval is required by the Federal awarding agency\""], scope := "\"nonconstruction awards\"", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.305», "c/6", some 8⟩, rules := [{ kind := .duty, who := "recipient", what := "request prior approval for costs requiring prior approval under principles", exc := ["\"waived by the Federal awarding agency\""], scope := "\"nonconstruction awards\"", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.305», "c/7", some 9⟩, rules := [{ kind := .duty, who := "recipient", what := "request prior approval for transfer of training allowance funds", scope := "\"nonconstruction awards\"", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.305», "c/8", some 10⟩, rules := [{ kind := .duty, who := "recipient", what := "request prior approval for subaward, transfer or contracting of work", exc := ["\"described in the application and funded\""], scope := "\"nonconstruction awards\"", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.305», "d", some 11⟩, rules := [{ kind := .prohibition, who := "Federal awarding agency", what := "impose other prior approval requirements for specific items", exc := ["\"deviation has been approved by OMB\""], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.305», "e", some 12⟩, rules := [{ kind := .power, who := "Federal awarding agency", what := "waive cost-related and administrative prior written approvals", refs := [⟨UsLaw.Cfr.T41.«s105-72.305», "c/1", some 3⟩, ⟨UsLaw.Cfr.T41.«s105-72.305», "c/4", some 6⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.305», "e/1", some 13⟩, rules := [{ kind := .permission, who := "recipient", what := "incur pre-award costs 90 calendar days prior to award", quote := "" },
+        { kind := .effect, who := "pre-award costs", what := "pre-award costs are incurred at recipient's risk", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.305», "e/2", some 14⟩, rules := [{ kind := .permission, who := "recipient", what := "initiate one-time extension of expiration date up to 12 months", exc := ["\"terms and conditions of award prohibit\"", "\"extension requires additional Federal funds\"", "\"extension involves any change in the\""], quote := "" },
+        { kind := .duty, who := "recipient", what := "notify agency in writing with reasons and revised date", when := "\"at least 10 days before expiration\"", quote := "" },
+        { kind := .prohibition, who := "recipient", what := "exercise one-time extension merely to use unobligated balances", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.305», "e/2/i", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.305», "e/2/ii", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.305», "e/2/iii", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.305», "e/3", some 18⟩, rules := [{ kind := .permission, who := "recipient", what := "carry forward unobligated balances to subsequent funding periods", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.305», "e/4", some 19⟩, rules := [{ kind := .effect, who := "recipient", what := "prior approval requirements in (e) automatically waived for research awards", exc := ["\"agency provides otherwise\"", "\"one of the conditions included in paragraph (e)(2) applies\""], scope := "\"awards that support research\"", refs := [⟨UsLaw.Cfr.T41.«s105-72.305», "e", some 12⟩, ⟨UsLaw.Cfr.T41.«s105-72.305», "e/2", some 14⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.305», "f", some 20⟩, rules := [{ kind := .power, who := "Federal awarding agency", what := "restrict transfer of funds among direct cost categories", cond := ["\"Federal share of the project exceeds $100,000\"", "\"cumulative amount of transfers exceeds 10 percent\""], amt := "$100,000", quote := "" },
+        { kind := .prohibition, who := "Federal awarding agency", what := "permit transfer causing appropriation use inconsistent with original intent", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.305», "g", some 21⟩, rules := [{ kind := .exemption, who := "recipient", what := "prior approval requirement for other changes to nonconstruction budgets", exc := ["\"changes described in paragraph (j)\""], refs := [⟨UsLaw.Cfr.T41.«s105-72.305», "j", some 27⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.305», "h", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.305», "h/1", some 23⟩, rules := [{ kind := .duty, who := "recipient", what := "request prior written approval promptly for scope or objective change", scope := "\"construction awards\"", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.305», "h/2", some 24⟩, rules := [{ kind := .duty, who := "recipient", what := "request prior written approval promptly for additional Federal funds", scope := "\"construction awards\"", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.305», "h/3", some 25⟩, rules := [{ kind := .duty, who := "recipient", what := "request prior written approval promptly for specific costs revision", scope := "\"construction awards\"", refs := [⟨UsLaw.Cfr.T41.«s105-72.307», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.305», "i", some 26⟩, rules := [{ kind := .prohibition, who := "Federal awarding agency", what := "impose other prior approval requirements for specific items", exc := ["\"deviation has been approved by OMB\""], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.305», "j", some 27⟩, rules := [{ kind := .power, who := "Federal awarding agency", what := "require prior approval before fund transfers between work types", scope := "\"awards supporting both construction and nonconstruction\"", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.305», "k", some 28⟩, rules := [{ kind := .duty, who := "Federal awarding agency", what := "require recipients to notify agency in writing promptly of excess funds", exc := ["\"application for additional funding is submitted\""], amt := "$5,000", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.305», "l", some 29⟩, rules := [{ kind := .duty, who := "recipient", what := "use application budget forms when requesting approval for revisions", exc := ["\"agency indicates a letter of request suffices\""], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.305», "m", some 30⟩, rules := [{ kind := .duty, who := "Federal awarding agency", what := "review request and notify recipient whether revisions approved", when := "\"Within 30 calendar days from receipt\"", quote := "" },
+        { kind := .duty, who := "Federal awarding agency", what := "inform recipient in writing of expected decision date", cond := ["\"revision is still under consideration at 30 days\""], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30] }
+
+noncomputable def c_s105_72_306 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-72.306»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.306», "a", some 0⟩, rules := [{ kind := .duty, who := "recipient and subrecipient", what := "comply with audit requirements in Single Audit Act and Circular A-133", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.306», "b", some 1⟩, rules := [{ kind := .duty, who := "State and local government", what := "comply with audit requirements in Single Audit Act and Circular A-133", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.306», "c", some 2⟩, rules := [{ kind := .duty, who := "for-profit hospital", what := "comply with audit requirements of Federal awarding agencies", cond := ["\"not covered by revised OMB Circular A-133\""], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.306», "d", some 3⟩, rules := [{ kind := .duty, who := "commercial organization", what := "comply with audit requirements of agency or prime recipient", quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s105_72_307 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-72.307»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.307», "", none⟩, rules := [{ kind := .procedure, who := "Federal awarding agency", what := "determine cost allowability in accordance with applicable cost principles", quote := "" }] }],
     worded := [none] }
 
-noncomputable def c_s105_64_206 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-64.206»,
+noncomputable def c_s105_72_308 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-72.308»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-64.206», "", none⟩, rules := [{ kind := .duty, who := "system manager", what := "make record available", when := "within 10 workdays after receipt", quote := "make a record available within 10 workdays" },
-        { kind := .duty, who := "system manager", what := "notify requester in writing of delay", cond := ["delay over 10 workdays expected"], quote := "notify you in writing of the reason" },
-        { kind := .permission, who := "system manager", what := "ask requester for additional clarifying information", quote := "ask you for additional information to clarify" },
-        { kind := .duty, who := "system manager", what := "provide record or provide another acknowledgment letter", when := "within 10 workdays after new info", quote := "have an additional 10 workdays after receipt" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.308», "", none⟩, rules := [{ kind := .permission, who := "recipient", what := "charge allowable costs from obligations in funding period and pre-award", cond := ["\"funding period is specified\""], quote := "" }] }],
     worded := [none] }
 
-noncomputable def c_s105_64_207 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s105-64.207»,
+noncomputable def c_s105_72_400 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-72.400»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-64.207», "", none⟩, rules := [{ kind := .exemption, who := "system manager", what := "charge no fees for records", cond := ["total fee is under $25"], amt := "$25", quote := "No fees are charged for records when" },
-        { kind := .power, who := "system manager", what := "waive fee above $25", cond := ["customary or in public interest"], amt := "$25", quote := "waive the fee above this amount" },
-        { kind := .effect, who := "fee for paper copy", what := "10 cents per page", cond := ["cost exceeds $25"], amt := "$0.10/page", quote := "fee for a paper copy is 10 cents" },
-        { kind := .effect, who := "fee for materials other than paper", what := "actual cost of reproduction", cond := ["cost exceeds $25"], quote := "fee for materials other than paper copies" },
-        { kind := .duty, who := "requester", what := "make advance payment", cond := ["fees exceed $250"], amt := "$250", quote := "For fees above $250, advance payment" },
-        { kind := .procedure, who := "requester", what := "pay by check or money order to GSA", quote := "pay by check or money order made" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.400», "", none⟩, rules := [{ kind := .duty, who := "Federal awarding agency", what := "require recipients to observe uniform property standards without additions", exc := ["\"specifically required by Federal statute\""], refs := [⟨UsLaw.Cfr.T41.«s105-72.401», "", none⟩, ⟨UsLaw.Cfr.T41.«s105-72.407», "", none⟩], quote := "" },
+        { kind := .permission, who := "recipient", what := "use own property management standards and procedures", cond := ["\"it observes the provisions of § 105-72.401 through § 105-72.407\""], refs := [⟨UsLaw.Cfr.T41.«s105-72.401», "", none⟩, ⟨UsLaw.Cfr.T41.«s105-72.407», "", none⟩], quote := "" }] }],
     worded := [none] }
 
-noncomputable def all : List Coverage := [c_s105_55_023, c_s105_55_024, c_s105_55_025, c_s105_55_026, c_s105_55_027, c_s105_55_028, c_s105_55_029, c_s105_55_030, c_s105_55_031, c_s105_55_032, c_s105_55_033, c_s105_55_034, c_s105_56_001, c_s105_56_002, c_s105_56_003, c_s105_56_004, c_s105_56_005, c_s105_56_006, c_s105_56_007, c_s105_56_008, c_s105_56_009, c_s105_56_010, c_s105_56_011, c_s105_56_012, c_s105_56_013, c_s105_56_014, c_s105_56_015, c_s105_56_016, c_s105_56_017, c_s105_56_018, c_s105_56_019, c_s105_56_020, c_s105_56_021, c_s105_56_022, c_s105_56_023, c_s105_56_024, c_s105_56_025, c_s105_56_026, c_s105_56_027, c_s105_56_028, c_s105_56_029, c_s105_56_030, c_s105_56_031, c_s105_56_032, c_s105_56_033, c_s105_57_001, c_s105_57_002, c_s105_57_003, c_s105_57_004, c_s105_57_005, c_s105_57_006, c_s105_57_007, c_s105_57_008, c_s105_57_009, c_s105_57_010, c_s105_57_011, c_s105_57_012, c_s105_57_013, c_s105_57_014, c_s105_60_000, c_s105_60_100, c_s105_60_1001, c_s105_60_1002, c_s105_60_1003, c_s105_60_1004, c_s105_60_1005, c_s105_60_1006, c_s105_60_1007, c_s105_60_1008, c_s105_60_200, c_s105_60_201, c_s105_60_300, c_s105_60_301, c_s105_60_302, c_s105_60_303, c_s105_60_304, c_s105_60_305, c_s105_60_306, c_s105_60_400, c_s105_60_500, c_s105_60_600, c_s105_60_601, c_s105_60_700, c_s105_60_701, c_s105_60_702, c_s105_60_800, c_s105_60_801, c_s105_60_802, c_s105_60_803, c_s105_60_804, c_s105_60_805, c_s105_60_806, c_s105_60_807, c_s105_60_900, c_s105_62_000, c_s105_62_101, c_s105_62_102, c_s105_62_103, c_s105_62_201, c_s105_62_202, c_s105_64_000, c_s105_64_001, c_s105_64_101, c_s105_64_102, c_s105_64_103, c_s105_64_104, c_s105_64_105, c_s105_64_106, c_s105_64_107, c_s105_64_108, c_s105_64_109, c_s105_64_110, c_s105_64_111, c_s105_64_201, c_s105_64_202, c_s105_64_203, c_s105_64_204, c_s105_64_205, c_s105_64_206, c_s105_64_207]
+noncomputable def c_s105_72_401 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-72.401»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.401», "", none⟩, rules := [{ kind := .duty, who := "recipient", what := "provide equivalent insurance coverage for property acquired with Federal funds", quote := "" },
+        { kind := .exemption, who := "recipient", what := "federally-owned property insurance requirement", exc := ["\"required by the terms and conditions\""], quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s105_72_402 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-72.402»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.402», "", none⟩, rules := [{ kind := .duty, who := "Federal awarding agency", what := "prescribe requirements concerning use and disposition of real property", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.402», "a", some 0⟩, rules := [{ kind := .effect, who := "recipient", what := "title to real property vests subject to project use condition", quote := "" },
+        { kind := .prohibition, who := "recipient", what := "encumber real property without approval of Federal awarding agency", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.402», "b", some 1⟩, rules := [{ kind := .duty, who := "recipient", what := "obtain written approval for use in other federally-sponsored projects", when := "\"no longer needed for original project\"", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.402», "c", some 2⟩, rules := [{ kind := .duty, who := "recipient", what := "request disposition instructions from Federal awarding agency", when := "\"real property is no longer needed\"", refs := [⟨UsLaw.Cfr.T41.«s105-72.402», "a", some 0⟩, ⟨UsLaw.Cfr.T41.«s105-72.402», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.402», "c/1", some 3⟩, rules := [{ kind := .permission, who := "recipient", what := "retain title without obligation after compensating Federal Government share", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.402», "c/2", some 4⟩, rules := [{ kind := .duty, who := "recipient", what := "sell property under guidelines and pay Federal Government share", cond := ["\"directed to sell the property\""], quote := "" },
+        { kind := .duty, who := "recipient", what := "establish proper sales procedures providing competition to practicable extent", when := "\"authorized or required to sell the property\"", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.402», "c/3", some 5⟩, rules := [{ kind := .right, who := "recipient", what := "compensation for attributable percentage of fair market value", cond := ["\"directed to transfer title to the property\""], quote := "" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s105_72_403 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-72.403»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.403», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Federal Government", what := "title to federally-owned property remains vested in Federal Government", quote := "" },
+        { kind := .duty, who := "recipient", what := "submit annually inventory listing of federally-owned property in custody", quote := "" },
+        { kind := .duty, who := "recipient", what := "report federally-owned property to agency for further utilization", when := "\"Upon completion or when no longer needed\"", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.403», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Federal awarding agency", what := "declare property excess and report to GSA", cond := ["\"Federal awarding agency has no further need\""], exc := ["\"statutory authority to dispose by alternative methods\""], refs := [⟨UsLaw.Usc.T15.«s3710», "", none⟩], quote := "" },
+        { kind := .duty, who := "Federal awarding agency", what := "issue appropriate instructions to recipient", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.403», "b", some 3⟩, rules := [{ kind := .definition, who := "exempt property", what := "property vested in recipient without further obligation under statutory authority", quote := "" },
+        { kind := .power, who := "Federal awarding agency", what := "vest title to property acquired with Federal funds in recipient", cond := ["\"statutory authority exists\""], quote := "" },
+        { kind := .effect, who := "recipient", what := "title to exempt property vests without further Federal obligation", cond := ["\"Federal awarding agency does not establish conditions\""], quote := "" }] }],
+    worded := [some 1, some 2, some 3] }
+
+noncomputable def c_s105_72_404 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-72.404»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.404», "a", some 0⟩, rules := [{ kind := .effect, who := "recipient", what := "title to equipment acquired with Federal funds vests in recipient", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.404», "b", some 1⟩, rules := [{ kind := .prohibition, who := "recipient", what := "use equipment to provide services for fee below private rates", exc := ["\"specifically authorized by Federal statute\""], when := "\"Federal Government retains an interest\"", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.404», "c", some 2⟩, rules := [{ kind := .duty, who := "recipient", what := "use equipment in project for which acquired as long needed", quote := "" },
+        { kind := .prohibition, who := "recipient", what := "encumber equipment without approval of Federal awarding agency", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.404», "c/1", some 3⟩, rules := [{ kind := .duty, who := "recipient", what := "use equipment in activities sponsored by funding agency first", when := "\"no longer needed for original project\"", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.404», "c/2", some 4⟩, rules := [{ kind := .duty, who := "recipient", what := "use equipment in activities sponsored by other Federal agencies second", when := "\"no longer needed for original project\"", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.404», "d", some 5⟩, rules := [{ kind := .duty, who := "recipient", what := "make equipment available for other projects if no interference", when := "\"during time equipment is used on project\"", quote := "" },
+        { kind := .permission, who := "recipient", what := "use federally-owned equipment on activities not federally sponsored", cond := ["\"authorized by the Federal awarding agency\""], quote := "" },
+        { kind := .effect, who := "user charges", what := "user charges shall be treated as program income", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.404», "e", some 6⟩, rules := [{ kind := .permission, who := "recipient", what := "use replaced equipment as trade-in or sell to offset costs", cond := ["\"approved by Federal awarding agency\""], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.404», "f", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.404», "f/1", some 8⟩, rules := [{ kind := .duty, who := "recipient", what := "maintain equipment records accurately containing specified information", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.404», "f/1/i", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.404», "f/1/ii", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.404», "f/1/iii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.404», "f/1/iv", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.404», "f/1/v", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.404», "f/1/vi", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.404», "f/1/vii", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.404», "f/1/viii", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.404», "f/1/ix", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.404», "f/2", some 18⟩, rules := [{ kind := .duty, who := "recipient", what := "identify equipment owned by Federal Government to indicate Federal ownership", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.404», "f/3", some 19⟩, rules := [{ kind := .duty, who := "recipient", what := "take physical inventory and reconcile with records every two years", quote := "" },
+        { kind := .duty, who := "recipient", what := "investigate differences between physical inspection and accounting records", quote := "" },
+        { kind := .duty, who := "recipient", what := "verify existence, utilization, and continued need for equipment", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.404», "f/4", some 20⟩, rules := [{ kind := .duty, who := "recipient", what := "maintain control system with adequate safeguards against loss or theft", quote := "" },
+        { kind := .duty, who := "recipient", what := "investigate and document loss, damage, or theft of equipment", quote := "" },
+        { kind := .duty, who := "recipient", what := "promptly notify Federal awarding agency of federally-owned equipment loss", cond := ["\"equipment was owned by the Federal Government\""], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.404», "f/5", some 21⟩, rules := [{ kind := .duty, who := "recipient", what := "implement adequate maintenance procedures to keep equipment in good condition", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.404», "f/6", some 22⟩, rules := [{ kind := .duty, who := "recipient", what := "establish proper sales procedures providing competition and highest return", when := "\"authorized or required to sell the equipment\"", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.404», "g", some 23⟩, rules := [{ kind := .permission, who := "recipient", what := "retain equipment of $5000 or more for other uses", cond := ["\"compensation is made to original agency\""], amt := "$5,000", quote := "" },
+        { kind := .duty, who := "recipient", what := "request disposition instructions if recipient has no need for equipment", quote := "" },
+        { kind := .duty, who := "Federal awarding agency", what := "determine whether equipment meets agency requirements or report to GSA", quote := "" },
+        { kind := .duty, who := "Federal awarding agency", what := "issue disposition instructions no later than 120 calendar days", when := "\"no later than 120 calendar days\"", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.404», "g/1", some 24⟩, rules := [{ kind := .duty, who := "recipient", what := "sell equipment and reimburse Federal awarding agency", cond := ["\"instructed or if instructions not issued in 120 days\""], quote := "" },
+        { kind := .permission, who := "recipient", what := "deduct and retain lesser of $500 or 10 percent of proceeds", amt := "$500", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.404», "g/2", some 25⟩, rules := [{ kind := .right, who := "recipient", what := "reimbursement from Federal Government for attributable value and shipping", cond := ["\"instructed to ship the equipment elsewhere\""], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.404», "g/3", some 26⟩, rules := [{ kind := .right, who := "recipient", what := "reimbursement from Federal awarding agency for disposition costs incurred", cond := ["\"instructed to otherwise dispose of equipment\""], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.404», "g/4", some 27⟩, rules := [{ kind := .power, who := "Federal awarding agency", what := "reserve right to transfer title to Federal Government or third party", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.404», "g/4/i", some 28⟩, rules := [{ kind := .duty, who := "Federal awarding agency", what := "identify equipment in award or notify recipient in writing", when := "\"transferring title\"", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.404», "g/4/ii", some 29⟩, rules := [{ kind := .duty, who := "Federal awarding agency", what := "issue disposition instructions within 120 days of final inventory", quote := "" },
+        { kind := .duty, who := "recipient", what := "apply section standards if agency fails to issue instructions in 120 days", refs := [⟨UsLaw.Cfr.T41.«s105-72.404», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.404», "g/4/iii", some 30⟩, rules := [{ kind := .effect, who := "equipment", what := "equipment subject to provisions for federally-owned equipment upon taking title", when := "\"agency exercises right to take title\"", refs := [⟨UsLaw.Cfr.T41.«s105-72.403», "", none⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30] }
+
+noncomputable def c_s105_72_405 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-72.405»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.405», "a", some 0⟩, rules := [{ kind := .effect, who := "recipient", what := "title to supplies and other expendable property vests upon acquisition", quote := "" },
+        { kind := .duty, who := "recipient", what := "retain for non-Federal use or sell and compensate Federal Government", cond := ["\"residual unused supplies exceed $5000\"", "\"supplies not needed for other federally-sponsored project\""], amt := "$5,000", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.405», "b", some 1⟩, rules := [{ kind := .prohibition, who := "recipient", what := "use supplies to provide services for fee below private rates", exc := ["\"specifically authorized by Federal statute\""], when := "\"Federal Government retains an interest\"", quote := "" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s105_72_406 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-72.406»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.406», "a", some 0⟩, rules := [{ kind := .permission, who := "recipient", what := "copyright any eligible work developed or purchased under award", quote := "recipient may copyright any work" },
+        { kind := .right, who := "Federal awarding agency", what := "reproduce, publish, or use work for Federal purposes", quote := "reserve a royalty-free, nonexclusive and irrevocable right" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.406», "b", some 1⟩, rules := [{ kind := .duty, who := "Recipients", what := "comply with applicable regulations governing patents and inventions", quote := "Recipients are subject to applicable regulations" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.406», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.406», "c/1", some 3⟩, rules := [{ kind := .right, who := "Federal Government", what := "obtain, reproduce, publish or use data produced under award", exc := ["waived by Federal awarding agency"], refs := [⟨UsLaw.Cfr.T41.«s105-72.406», "c", some 2⟩], quote := "right to paragraph (c)(1) and (2)" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.406», "c/2", some 4⟩, rules := [{ kind := .right, who := "Federal Government", what := "authorize others to use such data for Federal purposes", exc := ["waived by Federal awarding agency"], refs := [⟨UsLaw.Cfr.T41.«s105-72.406», "c", some 2⟩], quote := "Authorize others to receive, reproduce, publish" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.406», "d", some 5⟩, rules := [{ kind := .effect, who := "recipient", what := "title to intangible property and debt instruments vests upon acquisition", quote := "Title to intangible property and debt instruments" },
+        { kind := .duty, who := "recipient", what := "use property for originally-authorized purpose", refs := [⟨UsLaw.Cfr.T41.«s105-72.404», "g", some 23⟩], quote := "recipient shall use that property" },
+        { kind := .prohibition, who := "recipient", what := "encumber property without awarding agency approval", quote := "recipient shall not encumber the property" },
+        { kind := .procedure, who := "recipient", what := "dispose of property pursuant to § 105-72.404(g)", when := "no longer needed for authorized purpose", refs := [⟨UsLaw.Cfr.T41.«s105-72.404», "g", some 23⟩], quote := "disposition of the intangible property shall occur" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s105_72_407 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-72.407»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.407», "", none⟩, rules := [{ kind := .duty, who := "recipient", what := "hold specified property in trust for project beneficiaries", quote := "shall be held in trust by the recipient" },
+        { kind := .power, who := "Agencies", what := "require recipients to record liens or notices of record", quote := "Agencies may require recipients to record liens" }] }],
+    worded := [none] }
+
+noncomputable def c_s105_72_500 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-72.500»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.500», "", none⟩, rules := [{ kind := .purpose, who := "recipient", what := "standards set for establishing procurement procedures using Federal funds", refs := [⟨UsLaw.Cfr.T41.«s105-72.501», "", none⟩, ⟨UsLaw.Cfr.T41.«s105-72.508», "", none⟩], quote := "set forth standards for use by recipients" },
+        { kind := .prohibition, who := "Federal awarding agencies", what := "impose additional procurement standards on recipients", exc := ["required by statute, executive order, or OMB"], refs := [⟨UsLaw.Cfr.T41.«s105-72.501», "", none⟩, ⟨UsLaw.Cfr.T41.«s105-72.508», "", none⟩], quote := "No additional procurement standards or requirements shall" }] }],
+    worded := [none] }
+
+noncomputable def c_s105_72_501 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-72.501»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.501», "", none⟩, rules := [{ kind := .effect, who := "recipient", what := "standards do not relieve contractual responsibilities arising under contracts", quote := "do not relieve the recipient of the contractual" },
+        { kind := .duty, who := "recipient", what := "act as responsible authority for contractual and administrative issues", quote := "recipient is the responsible authority, without recourse" },
+        { kind := .procedure, who := "recipient", what := "refer matters concerning violation of statute to proper authority", quote := "Matters concerning violation of statute are to be" }] }],
+    worded := [none] }
+
+noncomputable def c_s105_72_502 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-72.502»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.502», "", none⟩, rules := [{ kind := .duty, who := "recipient", what := "maintain written standards of conduct for procurement employees", quote := "recipient shall maintain written standards of conduct" },
+        { kind := .prohibition, who := "employee, officer, or agent", what := "participate in contract selection or administration with conflict of interest", quote := "No employee, officer, or agent shall participate" },
+        { kind := .prohibition, who := "officers, employees, and agents of recipient", what := "solicit or accept gratuities or favors from contractors", exc := ["permitted by recipient standards for nominal value"], quote := "shall neither solicit nor accept gratuities" },
+        { kind := .permission, who := "recipients", what := "set standards for nonsubstantial interest or nominal gifts", quote := "recipients may set standards for situations" },
+        { kind := .duty, who := "recipient", what := "provide disciplinary actions for standards of conduct violations", quote := "standards of conduct shall provide for disciplinary" }] }],
+    worded := [none] }
+
+noncomputable def c_s105_72_503 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-72.503»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.503», "", none⟩, rules := [{ kind := .duty, who := "recipient", what := "conduct all procurement transactions to provide open and free competition", quote := "All procurement transactions shall be conducted" },
+        { kind := .duty, who := "recipient", what := "be alert to organizational conflicts of interest and noncompetitive practices", quote := "recipient shall be alert to organizational conflicts" },
+        { kind := .duty, who := "recipient", what := "exclude contractors drafting specifications or solicitations from competing", quote := "contractors that develop or draft specifications" },
+        { kind := .duty, who := "recipient", what := "award to responsive bidder most advantageous to recipient", quote := "Awards shall be made to the bidder" },
+        { kind := .duty, who := "recipient", what := "clearly set forth all requirements in solicitations", quote := "Solicitations shall clearly set forth all requirements" },
+        { kind := .permission, who := "recipient", what := "reject any and all bids or offers", cond := ["in recipient's interest"], quote := "Any and all bids or offers may be rejected" }] }],
+    worded := [none] }
+
+noncomputable def c_s105_72_504 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-72.504»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.504», "a", some 0⟩, rules := [{ kind := .duty, who := "All recipients", what := "establish written procurement procedures containing specified minimum terms", refs := [⟨UsLaw.Cfr.T41.«s105-72.504», "a/1", some 1⟩, ⟨UsLaw.Cfr.T41.«s105-72.504», "a/2", some 2⟩, ⟨UsLaw.Cfr.T41.«s105-72.504», "a/3", some 3⟩], quote := "All recipients shall establish written procurement procedures" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.504», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Recipients", what := "avoid purchasing unnecessary items", refs := [⟨UsLaw.Cfr.T41.«s105-72.504», "a", some 0⟩], quote := "Recipients avoid purchasing unnecessary items" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.504», "a/2", some 2⟩, rules := [{ kind := .duty, who := "recipient", what := "analyze lease and purchase alternatives where appropriate", refs := [⟨UsLaw.Cfr.T41.«s105-72.504», "a", some 0⟩], quote := "analysis is made of lease and purchase" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.504», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.504», "a/3/i", some 4⟩, rules := [{ kind := .duty, who := "recipient", what := "include clear technical descriptions without unduly restricting competition", refs := [⟨UsLaw.Cfr.T41.«s105-72.504», "a", some 0⟩, ⟨UsLaw.Cfr.T41.«s105-72.504», "a/3", some 3⟩], quote := "A clear and accurate description of the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.504», "a/3/ii", some 5⟩, rules := [{ kind := .duty, who := "recipient", what := "include fulfillable requirements and evaluation factors in solicitations", refs := [⟨UsLaw.Cfr.T41.«s105-72.504», "a", some 0⟩, ⟨UsLaw.Cfr.T41.«s105-72.504», "a/3", some 3⟩], quote := "Requirements which the bidder/offeror must fulfill" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.504», "a/3/iii", some 6⟩, rules := [{ kind := .duty, who := "recipient", what := "describe technical requirements by functions or performance when practicable", refs := [⟨UsLaw.Cfr.T41.«s105-72.504», "a", some 0⟩, ⟨UsLaw.Cfr.T41.«s105-72.504», "a/3", some 3⟩], quote := "A description, whenever practicable, of technical" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.504», "a/3/iv", some 7⟩, rules := [{ kind := .duty, who := "recipient", what := "specify required features of brand name or equal descriptions", refs := [⟨UsLaw.Cfr.T41.«s105-72.504», "a", some 0⟩, ⟨UsLaw.Cfr.T41.«s105-72.504», "a/3", some 3⟩], quote := "The specific features of “brand name or" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.504», "a/3/v", some 8⟩, rules := [{ kind := .duty, who := "recipient", what := "accept metric dimensioned products and services where practicable and feasible", refs := [⟨UsLaw.Cfr.T41.«s105-72.504», "a", some 0⟩, ⟨UsLaw.Cfr.T41.«s105-72.504», "a/3", some 3⟩], quote := "The acceptance, to the extent practicable" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.504», "a/3/vi", some 9⟩, rules := [{ kind := .duty, who := "recipient", what := "prefer environmentally protective and energy efficient products where feasible", refs := [⟨UsLaw.Cfr.T41.«s105-72.504», "a", some 0⟩, ⟨UsLaw.Cfr.T41.«s105-72.504», "a/3", some 3⟩], quote := "Preference, to the extent practicable and economically" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.504», "b", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.504», "b/1", some 11⟩, rules := [{ kind := .duty, who := "Recipients of Federal awards", what := "ensure small, minority-owned, and women's business enterprises are utilized", refs := [⟨UsLaw.Cfr.T41.«s105-72.504», "b", some 10⟩], quote := "Ensure that small businesses, minority-owned firms" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.504», "b/2", some 12⟩, rules := [{ kind := .duty, who := "Recipients of Federal awards", what := "make opportunities information available and arrange timeframes for participation", refs := [⟨UsLaw.Cfr.T41.«s105-72.504», "b", some 10⟩], quote := "Make information on forthcoming opportunities available" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.504», "b/3", some 13⟩, rules := [{ kind := .duty, who := "Recipients of Federal awards", what := "consider whether large contract competitors intend to subcontract appropriately", refs := [⟨UsLaw.Cfr.T41.«s105-72.504», "b", some 10⟩], quote := "Consider in the contract process whether firms" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.504», "b/4", some 14⟩, rules := [{ kind := .duty, who := "Recipients of Federal awards", what := "encourage contracting with consortiums of targeted small firms", refs := [⟨UsLaw.Cfr.T41.«s105-72.504», "b", some 10⟩], quote := "Encourage contracting with consortiums of small" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.504», "b/5", some 15⟩, rules := [{ kind := .duty, who := "Recipients of Federal awards", what := "use SBA and MBDA services and assistance as appropriate", refs := [⟨UsLaw.Cfr.T41.«s105-72.504», "b", some 10⟩], quote := "Use the services and assistance, as appropriate" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.504», "c", some 16⟩, rules := [{ kind := .duty, who := "recipient", what := "determine appropriate procuring instruments for program's best interest", quote := "type of procuring instruments used (e.g., fixed" },
+        { kind := .prohibition, who := "recipient", what := "use cost-plus-a-percentage-of-cost or percentage-of-construction-cost contracting", quote := "“cost-plus-a-percentage-of-cost” or “percentage of construction cost”" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.504», "d", some 17⟩, rules := [{ kind := .duty, who := "recipient", what := "contract only with responsible contractors possessing potential performance ability", quote := "Contracts shall be made only with responsible" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.504», "e", some 18⟩, rules := [{ kind := .duty, who := "Recipients", what := "make procurement documents available for pre-award review upon request", cond := ["any condition in (e)(1)-(5) applies"], refs := [⟨UsLaw.Cfr.T41.«s105-72.504», "e/1", some 19⟩, ⟨UsLaw.Cfr.T41.«s105-72.504», "e/2", some 20⟩, ⟨UsLaw.Cfr.T41.«s105-72.504», "e/3", some 21⟩, ⟨UsLaw.Cfr.T41.«s105-72.504», "e/4", some 22⟩, ⟨UsLaw.Cfr.T41.«s105-72.504», "e/5", some 23⟩], quote := "Recipients shall, on request, make available" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.504», "e/1", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.504», "e/2", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.504», "e/3", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.504», "e/4", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.504», "e/5", some 23⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
+
+noncomputable def c_s105_72_505 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-72.505»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.505», "", none⟩, rules := [{ kind := .duty, who := "recipient", what := "make and document cost or price analysis for every procurement", quote := "Some form of cost or price analysis" }] }],
+    worded := [none] }
+
+noncomputable def c_s105_72_506 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s105-72.506»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.506», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.506», "a", some 0⟩, rules := [{ kind := .duty, who := "recipient", what := "include basis for contractor selection in procurement records", cond := ["purchase exceeds small purchase threshold"], refs := [⟨UsLaw.Cfr.T41.«s105-72.506», "", none⟩], quote := "Basis for contractor selection" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.506», "b", some 1⟩, rules := [{ kind := .duty, who := "recipient", what := "include justification for lack of competition in procurement records", cond := ["purchase exceeds small purchase threshold", "competitive bids not obtained"], refs := [⟨UsLaw.Cfr.T41.«s105-72.506», "", none⟩], quote := "Justification for lack of competition when competitive" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-72.506», "c", some 2⟩, rules := [{ kind := .duty, who := "recipient", what := "include basis for award cost or price in procurement records", cond := ["purchase exceeds small purchase threshold"], refs := [⟨UsLaw.Cfr.T41.«s105-72.506», "", none⟩], quote := "Basis for award cost or price" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def all : List Coverage := [c_s105_69_500, c_s105_69_600, c_s105_69_605, c_s105_70_000, c_s105_70_001, c_s105_70_002, c_s105_70_003, c_s105_70_004, c_s105_70_005, c_s105_70_006, c_s105_70_007, c_s105_70_008, c_s105_70_009, c_s105_70_010, c_s105_70_011, c_s105_70_012, c_s105_70_013, c_s105_70_014, c_s105_70_015, c_s105_70_016, c_s105_70_017, c_s105_70_018, c_s105_70_019, c_s105_70_020, c_s105_70_021, c_s105_70_022, c_s105_70_023, c_s105_70_024, c_s105_70_025, c_s105_70_026, c_s105_70_027, c_s105_70_028, c_s105_70_029, c_s105_70_030, c_s105_70_031, c_s105_70_032, c_s105_70_033, c_s105_70_034, c_s105_70_035, c_s105_70_036, c_s105_70_037, c_s105_70_038, c_s105_70_039, c_s105_70_040, c_s105_70_041, c_s105_70_042, c_s105_70_043, c_s105_70_044, c_s105_70_045, c_s105_70_046, c_s105_70_047, c_s105_71_100, c_s105_71_101, c_s105_71_102, c_s105_71_103, c_s105_71_104, c_s105_71_105, c_s105_71_110, c_s105_71_111, c_s105_71_112, c_s105_71_120, c_s105_71_121, c_s105_71_122, c_s105_71_123, c_s105_71_124, c_s105_71_125, c_s105_71_126, c_s105_71_130, c_s105_71_131, c_s105_71_132, c_s105_71_133, c_s105_71_134, c_s105_71_135, c_s105_71_136, c_s105_71_137, c_s105_71_140, c_s105_71_141, c_s105_71_142, c_s105_71_143, c_s105_71_144, c_s105_71_150, c_s105_71_151, c_s105_71_152, c_s105_72_100, c_s105_72_101, c_s105_72_102, c_s105_72_103, c_s105_72_104, c_s105_72_200, c_s105_72_201, c_s105_72_202, c_s105_72_203, c_s105_72_204, c_s105_72_205, c_s105_72_206, c_s105_72_207, c_s105_72_300, c_s105_72_301, c_s105_72_302, c_s105_72_303, c_s105_72_304, c_s105_72_305, c_s105_72_306, c_s105_72_307, c_s105_72_308, c_s105_72_400, c_s105_72_401, c_s105_72_402, c_s105_72_403, c_s105_72_404, c_s105_72_405, c_s105_72_406, c_s105_72_407, c_s105_72_500, c_s105_72_501, c_s105_72_502, c_s105_72_503, c_s105_72_504, c_s105_72_505, c_s105_72_506]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s105_55_023, c_s105_55_024, c_s105_55_025, c_s105_55_026, c_s105_55_027, c_s105_55_028, c_s105_55_029, c_s105_55_030, c_s105_55_031, c_s105_55_032, c_s105_55_033, c_s105_55_034, c_s105_56_001, c_s105_56_002, c_s105_56_003, c_s105_56_004, c_s105_56_005, c_s105_56_006, c_s105_56_007, c_s105_56_008, c_s105_56_009, c_s105_56_010, c_s105_56_011, c_s105_56_012, c_s105_56_013, c_s105_56_014, c_s105_56_015, c_s105_56_016, c_s105_56_017, c_s105_56_018, c_s105_56_019, c_s105_56_020, c_s105_56_021, c_s105_56_022, c_s105_56_023, c_s105_56_024, c_s105_56_025, c_s105_56_026, c_s105_56_027, c_s105_56_028, c_s105_56_029, c_s105_56_030, c_s105_56_031, c_s105_56_032, c_s105_56_033, c_s105_57_001, c_s105_57_002, c_s105_57_003, c_s105_57_004, c_s105_57_005].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s105_57_006, c_s105_57_007, c_s105_57_008, c_s105_57_009, c_s105_57_010, c_s105_57_011, c_s105_57_012, c_s105_57_013, c_s105_57_014, c_s105_60_000, c_s105_60_100, c_s105_60_1001, c_s105_60_1002, c_s105_60_1003, c_s105_60_1004, c_s105_60_1005, c_s105_60_1006, c_s105_60_1007, c_s105_60_1008, c_s105_60_200, c_s105_60_201, c_s105_60_300, c_s105_60_301, c_s105_60_302, c_s105_60_303, c_s105_60_304, c_s105_60_305, c_s105_60_306, c_s105_60_400, c_s105_60_500, c_s105_60_600, c_s105_60_601, c_s105_60_700, c_s105_60_701, c_s105_60_702, c_s105_60_800, c_s105_60_801, c_s105_60_802, c_s105_60_803, c_s105_60_804, c_s105_60_805, c_s105_60_806, c_s105_60_807, c_s105_60_900, c_s105_62_000, c_s105_62_101, c_s105_62_102, c_s105_62_103, c_s105_62_201].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s105_62_202, c_s105_64_000, c_s105_64_001, c_s105_64_101, c_s105_64_102, c_s105_64_103, c_s105_64_104, c_s105_64_105, c_s105_64_106, c_s105_64_107, c_s105_64_108, c_s105_64_109, c_s105_64_110, c_s105_64_111, c_s105_64_201, c_s105_64_202, c_s105_64_203, c_s105_64_204, c_s105_64_205, c_s105_64_206, c_s105_64_207].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s105_69_500, c_s105_69_600, c_s105_69_605, c_s105_70_000, c_s105_70_001, c_s105_70_002, c_s105_70_003, c_s105_70_004, c_s105_70_005, c_s105_70_006, c_s105_70_007, c_s105_70_008, c_s105_70_009, c_s105_70_010, c_s105_70_011, c_s105_70_012, c_s105_70_013, c_s105_70_014, c_s105_70_015, c_s105_70_016, c_s105_70_017, c_s105_70_018, c_s105_70_019, c_s105_70_020, c_s105_70_021, c_s105_70_022, c_s105_70_023, c_s105_70_024, c_s105_70_025, c_s105_70_026, c_s105_70_027, c_s105_70_028, c_s105_70_029, c_s105_70_030, c_s105_70_031, c_s105_70_032, c_s105_70_033, c_s105_70_034, c_s105_70_035].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s105_70_036, c_s105_70_037, c_s105_70_038, c_s105_70_039, c_s105_70_040, c_s105_70_041, c_s105_70_042, c_s105_70_043, c_s105_70_044, c_s105_70_045, c_s105_70_046, c_s105_70_047, c_s105_71_100, c_s105_71_101, c_s105_71_102, c_s105_71_103, c_s105_71_104, c_s105_71_105, c_s105_71_110, c_s105_71_111, c_s105_71_112, c_s105_71_120, c_s105_71_121, c_s105_71_122, c_s105_71_123, c_s105_71_124, c_s105_71_125, c_s105_71_126, c_s105_71_130, c_s105_71_131, c_s105_71_132, c_s105_71_133, c_s105_71_134, c_s105_71_135, c_s105_71_136, c_s105_71_137].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s105_71_140, c_s105_71_141, c_s105_71_142, c_s105_71_143, c_s105_71_144, c_s105_71_150, c_s105_71_151, c_s105_71_152, c_s105_72_100, c_s105_72_101, c_s105_72_102, c_s105_72_103, c_s105_72_104, c_s105_72_200, c_s105_72_201, c_s105_72_202, c_s105_72_203, c_s105_72_204, c_s105_72_205, c_s105_72_206, c_s105_72_207, c_s105_72_300, c_s105_72_301, c_s105_72_302, c_s105_72_303, c_s105_72_304, c_s105_72_305, c_s105_72_306, c_s105_72_307, c_s105_72_308, c_s105_72_400, c_s105_72_401, c_s105_72_402, c_s105_72_403, c_s105_72_404].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s105_72_405, c_s105_72_406, c_s105_72_407, c_s105_72_500, c_s105_72_501, c_s105_72_502, c_s105_72_503, c_s105_72_504, c_s105_72_505, c_s105_72_506].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T41.N13

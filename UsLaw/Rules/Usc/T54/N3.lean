@@ -1,5 +1,5 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Usc.T18.S2
+import UsLaw.Usc.T18.S1
 import UsLaw.Usc.T54.S1
 
 namespace UsLaw.Rules.Usc.T54.N3

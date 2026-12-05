@@ -1,23 +1,11 @@
 import UsLaw.Kernel.Basic
+import UsLaw.Kernel.Index
 
 namespace UsLaw.Usc.T4
 open UsLaw
 
 noncomputable def «s1» : Sec := ⟨"/us/usc/t4/s1", .inForce, []⟩
-noncomputable def «s2» : Sec := ⟨"/us/usc/t4/s2", .inForce, []⟩
-noncomputable def «s3» : Sec := ⟨"/us/usc/t4/s3", .inForce, []⟩
-noncomputable def «s4» : Sec := ⟨"/us/usc/t4/s4", .inForce, []⟩
-noncomputable def «s5» : Sec := ⟨"/us/usc/t4/s5", .inForce, []⟩
-noncomputable def «s6» : Sec := ⟨"/us/usc/t4/s6", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce), ("f", .inForce), ("g", .inForce)]⟩
-noncomputable def «s7» : Sec := ⟨"/us/usc/t4/s7", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce), ("f", .inForce), ("g", .inForce), ("h", .inForce), ("i", .inForce), ("j", .inForce), ("k", .inForce), ("l", .inForce), ("m", .inForce), ("m/1", .inForce), ("m/2", .inForce), ("m/3", .inForce), ("m/4", .inForce), ("n", .inForce), ("o", .inForce)]⟩
-noncomputable def «s8» : Sec := ⟨"/us/usc/t4/s8", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce), ("f", .inForce), ("g", .inForce), ("h", .inForce), ("i", .inForce), ("j", .inForce), ("k", .inForce)]⟩
-noncomputable def «s9» : Sec := ⟨"/us/usc/t4/s9", .inForce, []⟩
 noncomputable def «s10» : Sec := ⟨"/us/usc/t4/s10", .inForce, []⟩
-noncomputable def «s41» : Sec := ⟨"/us/usc/t4/s41", .inForce, []⟩
-noncomputable def «s42» : Sec := ⟨"/us/usc/t4/s42", .inForce, []⟩
-noncomputable def «s71» : Sec := ⟨"/us/usc/t4/s71", .inForce, []⟩
-noncomputable def «s72» : Sec := ⟨"/us/usc/t4/s72", .inForce, []⟩
-noncomputable def «s73» : Sec := ⟨"/us/usc/t4/s73", .inForce, []⟩
 noncomputable def «s101» : Sec := ⟨"/us/usc/t4/s101", .inForce, []⟩
 noncomputable def «s102» : Sec := ⟨"/us/usc/t4/s102", .inForce, []⟩
 noncomputable def «s103» : Sec := ⟨"/us/usc/t4/s103", .inForce, []⟩
@@ -50,5 +38,26 @@ noncomputable def «s143» : Sec := ⟨"/us/usc/t4/s143", .inForce, [("a", .inFo
 noncomputable def «s144» : Sec := ⟨"/us/usc/t4/s144", .inForce, []⟩
 noncomputable def «s145» : Sec := ⟨"/us/usc/t4/s145", .inForce, [("a", .inForce), ("a/1", .inForce), ("a/2", .inForce), ("a/3", .inForce), ("b", .inForce)]⟩
 noncomputable def «s146» : Sec := ⟨"/us/usc/t4/s146", .inForce, []⟩
+noncomputable def «s2» : Sec := ⟨"/us/usc/t4/s2", .inForce, []⟩
+noncomputable def «s3» : Sec := ⟨"/us/usc/t4/s3", .inForce, []⟩
+noncomputable def «s4» : Sec := ⟨"/us/usc/t4/s4", .inForce, []⟩
+noncomputable def «s41» : Sec := ⟨"/us/usc/t4/s41", .inForce, []⟩
+noncomputable def «s42» : Sec := ⟨"/us/usc/t4/s42", .inForce, []⟩
+noncomputable def «s5» : Sec := ⟨"/us/usc/t4/s5", .inForce, []⟩
+noncomputable def «s6» : Sec := ⟨"/us/usc/t4/s6", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce), ("f", .inForce), ("g", .inForce)]⟩
+noncomputable def «s7» : Sec := ⟨"/us/usc/t4/s7", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce), ("f", .inForce), ("g", .inForce), ("h", .inForce), ("i", .inForce), ("j", .inForce), ("k", .inForce), ("l", .inForce), ("m", .inForce), ("m/1", .inForce), ("m/2", .inForce), ("m/3", .inForce), ("m/4", .inForce), ("n", .inForce), ("o", .inForce)]⟩
+noncomputable def «s71» : Sec := ⟨"/us/usc/t4/s71", .inForce, []⟩
+noncomputable def «s72» : Sec := ⟨"/us/usc/t4/s72", .inForce, []⟩
+noncomputable def «s73» : Sec := ⟨"/us/usc/t4/s73", .inForce, []⟩
+noncomputable def «s8» : Sec := ⟨"/us/usc/t4/s8", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce), ("f", .inForce), ("g", .inForce), ("h", .inForce), ("i", .inForce), ("j", .inForce), ("k", .inForce)]⟩
+noncomputable def «s9» : Sec := ⟨"/us/usc/t4/s9", .inForce, []⟩
+
+namespace S0
+/-- The sections of this file, in the order of the title's index. -/
+noncomputable def secs : List Sec := [«s1», «s10», «s101», «s102», «s103», «s104», «s105», «s106», «s107», «s108», «s109», «s110», «s111», «s112», «s113», «s114», «s115», «s116», «s117», «s118», «s119», «s120», «s121», «s122», «s123», «s124», «s125», «s126», «s141», «s142», «s143», «s144», «s145», «s146», «s2», «s3», «s4», «s41», «s42», «s5», «s6», «s7», «s71», «s72», «s73», «s8», «s9»]
+/-- This file's part of the title's index: checked against `secs` when the file is built. -/
+noncomputable def index : IndexPart := ⟨false, "/us/usc/t4/s", "", "", secs,
+  [⟨"1", ["1"]⟩, ⟨"10", ["10"]⟩, ⟨"101", ["101"]⟩, ⟨"102", ["102"]⟩, ⟨"103", ["103"]⟩, ⟨"104", ["104"]⟩, ⟨"105", ["105"]⟩, ⟨"106", ["106"]⟩, ⟨"107", ["107"]⟩, ⟨"108", ["108"]⟩, ⟨"109", ["109"]⟩, ⟨"110", ["110"]⟩, ⟨"111", ["111"]⟩, ⟨"112", ["112"]⟩, ⟨"113", ["113"]⟩, ⟨"114", ["114"]⟩, ⟨"115", ["115"]⟩, ⟨"116", ["116"]⟩, ⟨"117", ["117"]⟩, ⟨"118", ["118"]⟩, ⟨"119", ["119"]⟩, ⟨"120", ["120"]⟩, ⟨"121", ["121"]⟩, ⟨"122", ["122"]⟩, ⟨"123", ["123"]⟩, ⟨"124", ["124"]⟩, ⟨"125", ["125"]⟩, ⟨"126", ["126"]⟩, ⟨"141", ["141"]⟩, ⟨"142", ["142"]⟩, ⟨"143", ["143"]⟩, ⟨"144", ["144"]⟩, ⟨"145", ["145"]⟩, ⟨"146", ["146"]⟩, ⟨"2", ["2"]⟩, ⟨"3", ["3"]⟩, ⟨"4", ["4"]⟩, ⟨"41", ["41"]⟩, ⟨"42", ["42"]⟩, ⟨"5", ["5"]⟩, ⟨"6", ["6"]⟩, ⟨"7", ["7"]⟩, ⟨"71", ["71"]⟩, ⟨"72", ["72"]⟩, ⟨"73", ["73"]⟩, ⟨"8", ["8"]⟩, ⟨"9", ["9"]⟩], by decide +kernel⟩
+end S0
 
 end UsLaw.Usc.T4

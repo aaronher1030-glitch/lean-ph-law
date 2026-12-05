@@ -4,1133 +4,1122 @@ import UsLaw.Usc.T36.S3
 namespace UsLaw.Rules.Usc.T36.N8
 open UsLaw
 
-noncomputable def c_s170308 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s170308»,
+noncomputable def c_s30907 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s30907»,
     items := [
-      { loc := ⟨UsLaw.Usc.T36.«s170308», "a", some 0⟩, rules := [{ kind := .prohibition, who := "the corporation", what := "issue stock or declare or pay a dividend", quote := "The corporation may not issue stock or" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s170308», "b", some 1⟩, rules := [{ kind := .prohibition, who := "the corporation, director, or officer", what := "contribute to, support, participate in political activity or influence legislation", quote := "may not contribute to, support, or participate" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s170308», "c", some 2⟩, rules := [{ kind := .prohibition, who := "the corporation", what := "distribute income or assets to director, officer, or member", exc := ["compensation to officer or reimbursement for approved actual necessary expenses"], quote := "may not inure to the benefit of" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s170308», "d", some 3⟩, rules := [{ kind := .prohibition, who := "the corporation", what := "make a loan to a director, officer, or employee", quote := "The corporation may not make a loan" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s170308», "e", some 4⟩, rules := [{ kind := .prohibition, who := "the corporation", what := "claim congressional approval or federal government authority for activities", quote := "may not claim congressional approval or the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s170309 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s170309»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s170309», "", none⟩, rules := [{ kind := .duty, who := "the corporation", what := "maintain tax-exempt status under Internal Revenue Code of 1986", quote := "The corporation shall maintain its status as" }] }],
-    worded := [none] }
-
-noncomputable def c_s170310 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s170310»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s170310», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s170310», "a/1", some 1⟩, rules := [{ kind := .duty, who := "the corporation", what := "keep correct and complete records of account", quote := "correct and complete records of account" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s170310», "a/2", some 2⟩, rules := [{ kind := .duty, who := "the corporation", what := "keep minutes of proceedings of members, board, and authorized committees", quote := "minutes of the proceedings of its members" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s170310», "a/3", some 3⟩, rules := [{ kind := .duty, who := "the corporation", what := "keep record of names and addresses of voting members at principal office", quote := "at its principal office, a record of" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s170310», "b", some 4⟩, rules := [{ kind := .right, who := "member entitled to vote", what := "inspect corporate records for proper purpose at reasonable time", quote := "may inspect the records of the corporation" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s170311 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s170311»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s170311», "", none⟩, rules := [{ kind := .duty, who := "the corporation", what := "comply with state service of process law where incorporated or active", quote := "The corporation shall comply with the law" }] }],
-    worded := [none] }
-
-noncomputable def c_s170312 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s170312»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s170312», "", none⟩, rules := [{ kind := .effect, who := "the corporation", what := "liable for acts of officers and agents acting within scope of authority", quote := "The corporation is liable for the acts" }] }],
-    worded := [none] }
-
-noncomputable def c_s170313 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s170313»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s170313», "", none⟩, rules := [{ kind := .duty, who := "the corporation", what := "submit annual report to Congress on activities of prior fiscal year", when := "same time as audit report required by referenced statute", quote := "The corporation shall submit an annual report" },
-        { kind := .prohibition, who := "anyone", what := "print annual report as a public document", quote := "The report may not be printed as" }] }],
-    worded := [none] }
-
-noncomputable def c_s170501 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s170501»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s170501», "", none⟩, rules := [{ kind := .definition, who := "State", what := "includes District of Columbia and territories and possessions of the United States", quote := "“State” includes the District of Columbia" }] }],
-    worded := [none] }
-
-noncomputable def c_s170502 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s170502»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s170502», "a", some 0⟩, rules := [{ kind := .establishment, who := "Polish Legion of American Veterans, U.S.A.", what := "federally chartered nonprofit corporation incorporated in Illinois", quote := "is a federally chartered corporation" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s170502», "b", some 1⟩, rules := [{ kind := .effect, who := "the charter", what := "charter expires upon noncompliance with any provision of this chapter", cond := ["corporation does not comply with this chapter"], quote := "the charter granted by this chapter expires" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s170503 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s170503»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s170503», "", none⟩, rules := [{ kind := .purpose, who := "the corporation", what := "purposes provided in articles of incorporation, functioning as veterans' and patriotic organization", quote := "The purposes of the corporation are as" }] }],
-    worded := [none] }
-
-noncomputable def c_s170504 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s170504»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s170504», "a", some 0⟩, rules := [{ kind := .other, who := "the corporation", what := "membership eligibility, rights, and privileges are as provided in constitution and bylaws", exc := ["as provided in this chapter"], quote := "eligibility for membership in the corporation and" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s170504», "b", some 1⟩, rules := [{ kind := .prohibition, who := "the corporation", what := "discriminate in membership terms based on race, color, religion, or national origin", quote := "terms of membership may not discriminate" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s170505 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s170505»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s170505», "a", some 0⟩, rules := [{ kind := .other, who := "the corporation", what := "board of directors and responsibilities are provided in articles of incorporation", quote := "The board of directors and the responsibilities" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s170505», "b", some 1⟩, rules := [{ kind := .other, who := "the corporation", what := "officers and election of officers are provided in articles of incorporation", quote := "The officers and the election of officers" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s170505», "c", some 2⟩, rules := [{ kind := .prohibition, who := "the corporation", what := "discriminate in officeholding requirements on race, color, religion, or national origin", quote := "requirements for holding office in the corporation" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s170506 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s170506»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s170506», "", none⟩, rules := [{ kind := .power, who := "the corporation", what := "exercise only powers provided in bylaws and articles of incorporation", quote := "has only the powers provided in its" }] }],
-    worded := [none] }
-
-noncomputable def c_s170507 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s170507»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s170507», "a", some 0⟩, rules := [{ kind := .prohibition, who := "corporation", what := "issue stock or declare or pay a dividend", quote := "may not issue stock or declare" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s170507», "b", some 1⟩, rules := [{ kind := .prohibition, who := "corporation, director, or officer", what := "participate in political activity or attempt to influence legislation", quote := "may not contribute to, support, or" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s170507», "c", some 2⟩, rules := [{ kind := .prohibition, who := "corporation", what := "distribute income or assets to director, officer, or member", exc := ["reasonable compensation or reimbursement approved by board"], quote := "may not inure to the benefit of" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s170507», "d", some 3⟩, rules := [{ kind := .prohibition, who := "corporation", what := "make a loan to director, officer, or employee", quote := "may not make a loan to" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s170507», "e", some 4⟩, rules := [{ kind := .prohibition, who := "corporation", what := "claim congressional approval or United States Government authority", quote := "may not claim congressional approval or the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s170508 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s170508»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s170508», "", none⟩, rules := [{ kind := .duty, who := "corporation", what := "maintain tax-exempt status under Internal Revenue Code of 1986", quote := "shall maintain its status as an organization" }] }],
-    worded := [none] }
-
-noncomputable def c_s170509 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s170509»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s170509», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s170509», "a/1", some 1⟩, rules := [{ kind := .duty, who := "corporation", what := "keep correct and complete records of account", quote := "correct and complete records of account" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s170509», "a/2", some 2⟩, rules := [{ kind := .duty, who := "corporation", what := "keep minutes of proceedings of members, directors, and committees", quote := "minutes of the proceedings of its members" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s170509», "a/3", some 3⟩, rules := [{ kind := .duty, who := "corporation", what := "keep record of names and addresses of voting members", scope := "principal office", quote := "record of the names and addresses" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s170509», "b", some 4⟩, rules := [{ kind := .permission, who := "member entitled to vote", what := "inspect records of the corporation for proper purpose", when := "reasonable time", quote := "may inspect the records of the corporation" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s170510 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s170510»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s170510», "", none⟩, rules := [{ kind := .duty, who := "corporation", what := "comply with State laws on service of process", scope := "each State incorporated or active", quote := "shall comply with the law on service" }] }],
-    worded := [none] }
-
-noncomputable def c_s170511 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s170511»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s170511», "", none⟩, rules := [{ kind := .effect, who := "corporation", what := "liable for acts of officers and agents within authority", quote := "liable for the acts of its officers" }] }],
-    worded := [none] }
-
-noncomputable def c_s170512 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s170512»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s170512», "", none⟩, rules := [{ kind := .duty, who := "corporation", what := "submit annual report to Congress on prior fiscal year activities", when := "same time as required audit report", quote := "shall submit an annual report to Congress" },
-        { kind := .prohibition, who := "corporation", what := "print report as a public document", quote := "may not be printed as a public" }] }],
-    worded := [none] }
-
-noncomputable def c_s190101 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s190101»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s190101», "a", some 0⟩, rules := [{ kind := .establishment, who := "Reserve Officers Association of the United States", what := "federally chartered corporation", quote := "is a federally chartered corporation" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s190101», "b", some 1⟩, rules := [{ kind := .effect, who := "corporation", what := "has perpetual existence", exc := ["otherwise provided"], quote := "has perpetual existence" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s190102 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s190102»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s190102», "", none⟩, rules := [{ kind := .purpose, who := "corporation", what := "support and promote United States military policy providing adequate security", quote := "support and promote the development and execution" }] }],
-    worded := [none] }
-
-noncomputable def c_s190103 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s190103»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s190103», "a", some 0⟩, rules := [{ kind := .effect, who := "eligibility for membership", what := "provided in constitution and bylaws of corporation", quote := "Eligibility for membership in the corporation is" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s190103», "b", some 1⟩, rules := [{ kind := .right, who := "active member of department or chapter", what := "one vote in conduct of official business", quote := "has one vote in the conduct of" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s190104 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s190104»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s190104», "a", some 0⟩, rules := [{ kind := .duty, who := "corporation", what := "hold annual national convention composed of elected delegates", quote := "shall hold an annual national convention" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s190104», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s190104», "b/1", some 2⟩, rules := [{ kind := .effect, who := "national executive committee", what := "governing body of the corporation", quote := "is the governing body of the corporation" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s190104», "b/2", some 3⟩, rules := [{ kind := .effect, who := "national executive committee", what := "consists of specified officers and members", quote := "consists of the president, the president elect" },
-        { kind := .right, who := "national executive committee members", what := "one vote on each matter decided", exc := ["president elect", "executive director"], quote := "has one vote on each matter decided" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s190104», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s190104», "c/1", some 5⟩, rules := [{ kind := .effect, who := "officers of corporation", what := "specified officers and others specified in constitution", quote := "The officers of the corporation are a" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s190104», "c/2", some 6⟩, rules := [{ kind := .procedure, who := "national officers of corporation", what := "elected at annual convention; appointed officers appointed by committee", quote := "shall be elected and take office at" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s190104», "c/3", some 7⟩, rules := [{ kind := .effect, who := "elected officers", what := "hold office for one year or until successor qualified", quote := "hold office for one year or until" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s190104», "d", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s190104», "d/1", some 9⟩, rules := [{ kind := .procedure, who := "national executive committee", what := "fill committee vacancy by existing members until next convention", exc := ["president", "president elect", "last past president"], quote := "vacancy on the national executive committee shall" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s190104», "d/2", some 10⟩, rules := [{ kind := .duty, who := "national vice president of same service", what := "act as president", cond := ["president absent or office vacant"], quote := "shall act as president" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s190105 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s190105»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s190105», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s190105», "1", some 0⟩, rules := [{ kind := .permission, who := "corporation", what := "adopt and amend a constitution and bylaws", quote := "adopt and amend a constitution and bylaws" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s190105», "2", some 1⟩, rules := [{ kind := .permission, who := "corporation", what := "adopt and alter a corporate seal", quote := "adopt and alter a corporate seal" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s190105», "3", some 2⟩, rules := [{ kind := .permission, who := "corporation", what := "adopt and alter emblems and badges", quote := "adopt and alter emblems and badges" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s190105», "4", some 3⟩, rules := [{ kind := .permission, who := "corporation", what := "acquire, own, lease, encumber, and transfer property", quote := "acquire, own, lease, encumber, and transfer" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s190105», "5", some 4⟩, rules := [{ kind := .permission, who := "corporation", what := "publish magazine, newspaper, and other publications", quote := "publish a magazine, newspaper, and other" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s190105», "6", some 5⟩, rules := [{ kind := .permission, who := "corporation", what := "establish, regulate, and discontinue subordinate subdivisions and local chapters", quote := "establish, regulate, and discontinue subordinate departmental" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s190105», "7", some 6⟩, rules := [{ kind := .permission, who := "corporation", what := "sue and be sued", quote := "sue and be sued" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s190105», "8", some 7⟩, rules := [{ kind := .permission, who := "corporation", what := "do any other act necessary and proper for purposes", quote := "do any other act necessary and proper" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s190106 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s190106»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s190106», "", none⟩, rules := [{ kind := .right, who := "corporation and subordinate subdivisions", what := "exclusive right to name, seals, emblems, and badges", quote := "exclusive right to use the name" }] }],
-    worded := [none] }
-
-noncomputable def c_s190107 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s190107»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s190107», "a", some 0⟩, rules := [{ kind := .prohibition, who := "corporation", what := "engage in business for profit", quote := "may not engage in business for profit" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s190107», "b", some 1⟩, rules := [{ kind := .prohibition, who := "corporation", what := "issue stock", quote := "may not issue stock" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s190107», "c", some 2⟩, rules := [{ kind := .prohibition, who := "corporation, officer, or member", what := "contribute to, support, or assist political party or candidate", quote := "may not contribute to, support, or" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s190107», "d", some 3⟩, rules := [{ kind := .prohibition, who := "corporation", what := "distribute income or assets to officer or member", exc := ["dissolution or final liquidation"], quote := "may not inure to the benefit of" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s190107», "e", some 4⟩, rules := [{ kind := .prohibition, who := "corporation", what := "make loan or advance to officer or committee member", quote := "may not make a loan or advance" },
-        { kind := .penalty, who := "committee members assenting or officers participating", what := "jointly and severally liable for loan or advance until repaid", quote := "jointly and severally liable to the corporation" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s190108 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s190108»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s190108», "", none⟩, rules := [{ kind := .duty, who := "corporation", what := "maintain headquarters in District of Columbia", quote := "headquarters of the corporation shall be in" }] }],
-    worded := [none] }
-
-noncomputable def c_s190109 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s190109»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s190109», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s190109», "a/1", some 1⟩, rules := [{ kind := .duty, who := "corporation", what := "keep correct and complete records of account", quote := "correct and complete records of account" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s190109», "a/2", some 2⟩, rules := [{ kind := .duty, who := "corporation", what := "keep minutes of proceedings of national conventions, committee, and entities", quote := "minutes of the proceedings of its national" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s190109», "a/3", some 3⟩, rules := [{ kind := .duty, who := "corporation", what := "keep record of names and addresses of voting members", scope := "principal office", quote := "record of the names and addresses" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s190109», "b", some 4⟩, rules := [{ kind := .permission, who := "member entitled to vote", what := "inspect records of corporation for proper purpose", when := "reasonable time", quote := "may inspect the records of the corporation" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s190110 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s190110»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s190110», "a", some 0⟩, rules := [{ kind := .duty, who := "corporation", what := "have designated agent in District of Columbia for process", quote := "shall have a designated agent in the" },
-        { kind := .effect, who := "notice to or service on agent", what := "notice to or service on the corporation", quote := "Notice to or service on the agent" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s190110», "b", some 1⟩, rules := [{ kind := .duty, who := "corporation", what := "file name and address of agent in State, territory, possession", scope := "where department or chapter is organized", quote := "shall file, with the secretary of" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s190111 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s190111»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s190111», "", none⟩, rules := [{ kind := .effect, who := "corporation", what := "liable for acts of officers and agents within authority", quote := "liable for the acts of its officers" }] }],
-    worded := [none] }
-
-noncomputable def c_s190112 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s190112»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s190112», "", none⟩, rules := [{ kind := .duty, who := "corporation", what := "divide remaining assets equally among active officers and members", when := "on dissolution or final liquidation", quote := "shall be divided equally among the then" }] }],
-    worded := [none] }
-
-noncomputable def c_s190301 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s190301»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s190301», "", none⟩, rules := [{ kind := .definition, who := "State", what := "includes District of Columbia and territories and possessions", quote := "“State” includes the District of Columbia" }] }],
-    worded := [none] }
-
-noncomputable def c_s190302 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s190302»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s190302», "a", some 0⟩, rules := [{ kind := .establishment, who := "Retired Enlisted Association, Incorporated", what := "federally chartered corporation", quote := "is a federally chartered corporation" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s190302», "b", some 1⟩, rules := [{ kind := .effect, who := "charter granted by chapter", what := "expires if corporation does not comply with chapter", quote := "charter granted by this chapter expires" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s190303 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s190303»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s190303», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s190303», "1", some 0⟩, rules := [{ kind := .purpose, who := "corporation", what := "uphold and defend Constitution of the United States", quote := "upholding and defending the Constitution of the" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s190303», "2", some 1⟩, rules := [{ kind := .purpose, who := "corporation", what := "promote health, prosperity, scholarship among members, dependents, survivors", quote := "promoting health, prosperity, and scholarship among" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s190303», "3", some 2⟩, rules := [{ kind := .purpose, who := "corporation", what := "assist veterans, dependents, and survivors through service program", quote := "assisting veterans and their dependents and survivors" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s190303», "4", some 3⟩, rules := [{ kind := .purpose, who := "corporation", what := "improve conditions for retired enlisted service members, veterans, dependents", quote := "improving conditions for retired enlisted service" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s190303», "5", some 4⟩, rules := [{ kind := .purpose, who := "corporation", what := "foster fraternal and social activities among members", quote := "fostering fraternal and social activities among" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s190304 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s190304»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s190304», "a", some 0⟩, rules := [{ kind := .effect, who := "membership eligibility, rights, privileges", what := "provided in articles of incorporation and bylaws", exc := ["provided in chapter"], quote := "eligibility for membership in the corporation and" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s190304», "b", some 1⟩, rules := [{ kind := .prohibition, who := "corporation", what := "discriminate terms of membership on protected bases", quote := "may not discriminate on the basis of" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s190305 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s190305»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s190305», "a", some 0⟩, rules := [{ kind := .effect, who := "board of directors and responsibilities", what := "as provided in articles of incorporation", quote := "board of directors and the responsibilities" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s190305», "b", some 1⟩, rules := [{ kind := .effect, who := "officers and election of officers", what := "as provided in articles of incorporation", quote := "officers and the election of officers" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s190305», "c", some 2⟩, rules := [{ kind := .prohibition, who := "corporation", what := "discriminate requirements for director or officer on protected bases", quote := "may not discriminate on the basis of" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s190306 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s190306»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s190306», "", none⟩, rules := [{ kind := .power, who := "corporation", what := "powers provided in bylaws and articles of incorporation", quote := "has only the powers provided in" }] }],
-    worded := [none] }
-
-noncomputable def c_s190307 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s190307»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s190307», "", none⟩, rules := [{ kind := .right, who := "corporation", what := "exclusive right to specified names, seals, emblems, and badges", quote := "exclusive right to use the names" },
-        { kind := .effect, who := "section", what := "does not affect vested rights", quote := "does not affect any vested rights" }] }],
-    worded := [none] }
-
-noncomputable def c_s190308 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s190308»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s190308», "a", some 0⟩, rules := [{ kind := .prohibition, who := "corporation", what := "issue stock or declare or pay a dividend", quote := "may not issue stock or declare" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s190308», "b", some 1⟩, rules := [{ kind := .prohibition, who := "corporation", what := "distribute income or assets to director, officer, or member", exc := ["reasonable compensation or reimbursement approved by board"], quote := "may not inure to the benefit of" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s190308», "c", some 2⟩, rules := [{ kind := .prohibition, who := "corporation", what := "make loan to director, officer, or employee", quote := "may not make a loan to" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s190308», "d", some 3⟩, rules := [{ kind := .prohibition, who := "corporation", what := "claim congressional approval or United States Government authority", quote := "may not claim congressional approval or the" }] }],
+      { loc := ⟨UsLaw.Usc.T36.«s30907», "a", some 0⟩, rules := [{ kind := .duty, who := "the corporation", what := "hold annual meeting as provided in bylaws", quote := "shall hold an annual meeting at" },
+        { kind := .duty, who := "the corporation", what := "present annual reports and elect board members", when := "at annual meeting", quote := "annual reports of the officers and" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s30907», "b", some 1⟩, rules := [{ kind := .permission, who := "the corporation", what := "call special meetings on notice provided in bylaws", quote := "Special meetings of the corporation may" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s30907», "c", some 2⟩, rules := [{ kind := .duty, who := "the corporation", what := "prescribe meeting quorum in bylaws", quote := "shall be prescribed in the bylaws" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s30907», "d", some 3⟩, rules := [{ kind := .permission, who := "members and executive board", what := "hold meetings and keep records anywhere", quote := "may hold meetings and keep the" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s190309 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s190309»,
+noncomputable def c_s30908 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s30908»,
     items := [
-      { loc := ⟨UsLaw.Usc.T36.«s190309», "", none⟩, rules := [{ kind := .duty, who := "corporation", what := "maintain tax-exempt status under Internal Revenue Code of 1986", quote := "shall maintain its status as an organization" }] }],
+      { loc := ⟨UsLaw.Usc.T36.«s30908», "", none⟩, rules := [{ kind := .duty, who := "the corporation", what := "submit annual activity report to Congress", when := "not later than April 1 each year", quote := "shall submit a report to Congress" }] }],
     worded := [none] }
 
-noncomputable def c_s190310 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s190310»,
+noncomputable def c_s31101 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s31101»,
     items := [
-      { loc := ⟨UsLaw.Usc.T36.«s190310», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s190310», "a/1", some 1⟩, rules := [{ kind := .duty, who := "corporation", what := "keep correct and complete records of account", quote := "correct and complete records of account" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s190310», "a/2", some 2⟩, rules := [{ kind := .duty, who := "corporation", what := "keep minutes of proceedings of members, directors, and committees", quote := "minutes of the proceedings of its members" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s190310», "a/3", some 3⟩, rules := [{ kind := .duty, who := "corporation", what := "keep record of names and addresses of voting members", scope := "principal office", quote := "record of the names and addresses" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s190310», "b", some 4⟩, rules := [{ kind := .permission, who := "member entitled to vote", what := "inspect records of corporation for proper purpose", when := "reasonable time", quote := "may inspect the records of the corporation" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s190311 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s190311»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s190311», "", none⟩, rules := [{ kind := .duty, who := "corporation", what := "comply with State laws on service of process", scope := "each State incorporated or active", quote := "shall comply with the law on service" }] }],
-    worded := [none] }
-
-noncomputable def c_s190312 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s190312»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s190312», "", none⟩, rules := [{ kind := .effect, who := "corporation", what := "liable for acts of officers and agents within authority", quote := "liable for the acts of its officers" }] }],
-    worded := [none] }
-
-noncomputable def c_s190313 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s190313»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s190313», "", none⟩, rules := [{ kind := .duty, who := "corporation", what := "submit annual report to Congress on prior fiscal year activities", when := "same time as required audit report", quote := "shall submit an annual report to Congress" },
-        { kind := .prohibition, who := "corporation", what := "print report as a public document", quote := "may not be printed as a public" }] }],
-    worded := [none] }
-
-noncomputable def c_s200101 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s200101»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s200101», "", none⟩, rules := [{ kind := .establishment, who := "Society of American Florists and Ornamental Horticulturists", what := "body corporate and politic in District of Columbia", quote := "is a body corporate and politic" }] }],
-    worded := [none] }
-
-noncomputable def c_s200102 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s200102»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s200102», "", none⟩, rules := [{ kind := .purpose, who := "corporation", what := "educate florist industry and public, and promote floriculture and horticulture", quote := "educate members of the florist industry" }] }],
-    worded := [none] }
-
-noncomputable def c_s200103 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s200103»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s200103», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s200103», "1", some 0⟩, rules := [{ kind := .permission, who := "corporation", what := "adopt constitution and bylaws for management and affairs", quote := "adopt a constitution and bylaws for" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s200103», "2/A", some 2⟩, rules := [{ kind := .permission, who := "corporation", what := "hold property necessary for corporate purposes", amt := "<= $1,000,000", scope := "District of Columbia or elsewhere", quote := "hold property, in the District of" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s200103», "2/B", some 3⟩, rules := [{ kind := .permission, who := "corporation", what := "hold other property donated or bequeathed", scope := "any State or territory", quote := "hold other property donated or bequeathed" }] }],
-    worded := [none, some 0, some 2, some 3] }
-
-noncomputable def c_s200104 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s200104»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s200104», "a", some 0⟩, rules := [{ kind := .prohibition, who := "corporation", what := "operate for profit", quote := "may not operate for profit" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s200104», "b", some 1⟩, rules := [{ kind := .duty, who := "corporation", what := "use earnings only for purposes provided in section 200102", quote := "used only for the purposes provided" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s200104», "c", some 2⟩, rules := [{ kind := .duty, who := "corporation", what := "use property and proceeds only for purposes in section 200102", quote := "used only for the purposes provided" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s200104», "d", some 3⟩, rules := [{ kind := .prohibition, who := "corporation", what := "occupy any park in the District of Columbia", scope := "District of Columbia", quote := "may not occupy any park in" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s200105 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s200105»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s200105», "", none⟩, rules := [{ kind := .duty, who := "corporation", what := "locate principal office in District of Columbia", scope := "District of Columbia", quote := "principal office of the corporation shall" },
-        { kind := .permission, who := "corporation", what := "hold annual meetings wherever decided", quote := "annual meetings may be held wherever" }] }],
-    worded := [none] }
-
-noncomputable def c_s200106 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s200106»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s200106», "", none⟩, rules := [{ kind := .exemption, who := "corporation", what := "audit requirements do not apply", quote := "audit requirements of [ref] do not apply" }] }],
-    worded := [none] }
-
-noncomputable def c_s200301 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s200301»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s200301», "a", some 0⟩, rules := [{ kind := .establishment, who := "Sons of Union Veterans of the Civil War", what := "federally chartered corporation", quote := "is a federally chartered corporation" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s200301», "b", some 1⟩, rules := [{ kind := .effect, who := "corporation", what := "incorporated and domiciled in District of Columbia", quote := "declared to be incorporated and domiciled" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s200301», "c", some 2⟩, rules := [{ kind := .effect, who := "corporation", what := "has perpetual existence", exc := ["otherwise provided"], quote := "has perpetual existence" }] }],
+      { loc := ⟨UsLaw.Usc.T36.«s31101», "a", some 0⟩, rules := [{ kind := .establishment, who := "Boys & Girls Clubs of America", what := "federally chartered corporation", quote := "is a federally chartered corporation" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s31101», "b", some 1⟩, rules := [{ kind := .effect, who := "the corporation", what := "incorporated and domiciled in District of Columbia", quote := "incorporated and domiciled in the District" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s31101», "c", some 2⟩, rules := [{ kind := .effect, who := "the corporation", what := "has perpetual existence", exc := ["otherwise provided"], quote := "corporation has perpetual existence" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s200302 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s200302»,
+noncomputable def c_s31102 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s31102»,
     items := [
-      { loc := ⟨UsLaw.Usc.T36.«s200302», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s200302», "1", some 0⟩, rules := [{ kind := .purpose, who := "corporation", what := "perpetuate memory of Grand Army of Republic and Union saviors", quote := "perpetuate the memory of the Grand" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s200302», "2", some 1⟩, rules := [{ kind := .purpose, who := "corporation", what := "assist in preserving Grand Army of the Republic documents", quote := "assist in every practicable way in" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s200302», "3", some 2⟩, rules := [{ kind := .purpose, who := "corporation", what := "cooperate in honoring patriotic service in any war", quote := "cooperate in honoring all those who" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s200302», "4", some 3⟩, rules := [{ kind := .purpose, who := "corporation", what := "teach patriotism, citizenship duties, true history, honor of flag", quote := "teach patriotism, the duties of citizenship" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s200302», "5", some 4⟩, rules := [{ kind := .purpose, who := "corporation", what := "oppose tendencies weakening loyalty to or impairing constitutional Union", quote := "oppose every tendency or movement that" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s200302», "6", some 5⟩, rules := [{ kind := .purpose, who := "corporation", what := "inculcate and sustain representative government, equal rights, impartial justice", quote := "inculcate and broadly sustain the American" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s200303 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s200303»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s200303», "a", some 0⟩, rules := [{ kind := .effect, who := "membership eligibility, rights, privileges", what := "provided in constitution and bylaws", exc := ["provided in chapter"], quote := "eligibility for membership in the corporation and" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s200303», "b", some 1⟩, rules := [{ kind := .effect, who := "eligible members", what := "limited to male blood relatives of specified qualifying service members", refs := [⟨UsLaw.Usc.T36.«s200303», "b/1", some 2⟩, ⟨UsLaw.Usc.T36.«s200303», "b/2", some 5⟩], quote := "Eligibility for membership in the corporation is" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s200303», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s200303», "b/1/A", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s200303», "b/1/B", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s200303», "b/2", some 5⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s200304 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s200304»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s200304», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s200304», "a/1", some 1⟩, rules := [{ kind := .effect, who := "national encampment", what := "supreme governing authority of corporation", quote := "supreme governing authority of the corporation" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s200304», "a/2", some 2⟩, rules := [{ kind := .effect, who := "national encampment", what := "composed of officers and elected representatives", quote := "composed of officers and elected representatives" },
-        { kind := .prohibition, who := "corporation", what := "permit concentration of control in self-perpetuating or unrepresentative group", quote := "may not permit concentration of control" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s200304», "a/3", some 3⟩, rules := [{ kind := .permission, who := "national encampment", what := "hold meetings in District of Columbia, State, territory, or possession", quote := "meetings of the national encampment may" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s200304», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s200304», "b/1", some 5⟩, rules := [{ kind := .effect, who := "council of administration", what := "governing board between encampments responsible for policies and programs", quote := "is the governing board of the" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s200304», "b/2", some 6⟩, rules := [{ kind := .effect, who := "council of administration", what := "consists of at least seven members elected per bylaws", amt := ">= 7 members", quote := "consist of at least seven members" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s200304», "c", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s200304», "c/1", some 8⟩, rules := [{ kind := .effect, who := "officers of corporation", what := "specified officers and others provided in constitution and bylaws", quote := "The officers of the corporation are" },
-        { kind := .permission, who := "individual", what := "hold offices of secretary and treasurer simultaneously", quote := "One individual may hold the offices" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s200304», "c/2", some 9⟩, rules := [{ kind := .effect, who := "officers of corporation", what := "selection, term, and duties as provided in constitution and bylaws", quote := "manner of selection, term of office" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s200305 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s200305»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s200305», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s200305», "1", some 0⟩, rules := [{ kind := .permission, who := "corporation", what := "adopt and amend constitution and bylaws", quote := "adopt and amend a constitution and" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s200305», "2", some 1⟩, rules := [{ kind := .permission, who := "corporation", what := "adopt and alter corporate seal", quote := "adopt and alter a corporate seal" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s200305», "3", some 2⟩, rules := [{ kind := .permission, who := "corporation", what := "choose officers, managers, agents, and employees", quote := "choose officers, managers, agents, and" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s200305», "4", some 3⟩, rules := [{ kind := .permission, who := "corporation", what := "make contracts", quote := "make contracts" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s200305», "5", some 4⟩, rules := [{ kind := .permission, who := "corporation", what := "acquire, own, lease, encumber, and transfer property", quote := "acquire, own, lease, encumber, and" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s200305», "6", some 5⟩, rules := [{ kind := .permission, who := "corporation", what := "borrow money, issue debt instruments, and secure obligations", quote := "borrow money, issue instruments of indebtedness" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s200305», "7", some 6⟩, rules := [{ kind := .permission, who := "corporation", what := "sue and be sued", quote := "sue and be sued" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s200305», "8", some 7⟩, rules := [{ kind := .permission, who := "corporation", what := "do other acts necessary and proper for purposes", quote := "do any other act necessary and" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s200306 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s200306»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s200306», "", none⟩, rules := [{ kind := .right, who := "corporation and subordinate divisions", what := "exclusive right to name Sons of Union Veterans of Civil War", quote := "exclusive right to use the name" },
-        { kind := .right, who := "corporation", what := "exclusive right to use and allow others to use seals, emblems", quote := "exclusive right to use and to" }] }],
-    worded := [none] }
-
-noncomputable def c_s200307 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s200307»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s200307», "a", some 0⟩, rules := [{ kind := .prohibition, who := "corporation", what := "issue stock or declare or pay a dividend", quote := "may not issue stock or declare" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s200307», "b", some 1⟩, rules := [{ kind := .prohibition, who := "corporation, officer, or agent", what := "contribute to, support, or assist political party or candidate", quote := "may not contribute to, support, or" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s200307», "c", some 2⟩, rules := [{ kind := .prohibition, who := "corporation", what := "distribute income or assets to officer or member", exc := ["compensation or reimbursement approved by council"], quote := "may not inure to the benefit of" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s200307», "d", some 3⟩, rules := [{ kind := .prohibition, who := "corporation", what := "make loan or advance to officer or employee", quote := "may not make a loan or" },
-        { kind := .penalty, who := "council members assenting or officers participating", what := "jointly and severally liable for loan or advance until repaid", quote := "jointly and severally liable to the corporation" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s200308 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s200308»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s200308», "", none⟩, rules := [{ kind := .duty, who := "corporation", what := "locate principal office in Trenton, NJ or council-determined place", quote := "principal office of the corporation shall" },
-        { kind := .permission, who := "corporation", what := "conduct activities throughout States, territories, possessions, and DC", quote := "activities of the corporation are not" }] }],
-    worded := [none] }
-
-noncomputable def c_s200309 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s200309»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s200309», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s200309», "a/1", some 1⟩, rules := [{ kind := .duty, who := "corporation", what := "keep correct and complete records of account", quote := "correct and complete records of account" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s200309», "a/2", some 2⟩, rules := [{ kind := .duty, who := "corporation", what := "keep minutes of proceedings of national encampments and council", quote := "minutes of the proceedings of its national" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s200309», "b", some 3⟩, rules := [{ kind := .permission, who := "member", what := "inspect records of corporation for proper purpose", when := "reasonable time", quote := "may inspect the records of the corporation" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s200310 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s200310»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s200310», "", none⟩, rules := [{ kind := .duty, who := "corporation", what := "have designated agent in District of Columbia for process", quote := "shall have a designated agent in the" },
-        { kind := .effect, who := "notice or service on agent", what := "constitutes notice to or service on corporation", quote := "Notice to or service on the agent" }] }],
-    worded := [none] }
-
-noncomputable def c_s200311 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s200311»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s200311», "", none⟩, rules := [{ kind := .effect, who := "corporation", what := "liable for acts of officers and agents within authority", quote := "liable for the acts of its officers" }] }],
-    worded := [none] }
-
-noncomputable def c_s200312 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s200312»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s200312», "", none⟩, rules := [{ kind := .duty, who := "corporation", what := "submit report to Congress on prior fiscal year activities", when := "not later than March 1 each year", quote := "shall submit a report to Congress" },
-        { kind := .permission, who := "corporation", what := "include report on proceedings of national encampment", quote := "report may consist of a report" },
-        { kind := .prohibition, who := "corporation", what := "print report as a public document", quote := "may not be printed as a public" }] }],
-    worded := [none] }
-
-noncomputable def c_s200313 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s200313»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s200313», "", none⟩, rules := [{ kind := .duty, who := "council of administration", what := "distribute remaining assets per constitution and bylaws upon dissolution", when := "on dissolution or final liquidation", quote := "shall be distributed as provided by" }] }],
-    worded := [none] }
-
-noncomputable def c_s210101 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s210101»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s210101», "a", some 0⟩, rules := [{ kind := .establishment, who := "Theodore Roosevelt Association", what := "body corporate and politic in District of Columbia", quote := "is a body corporate and politic" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s210101», "b", some 1⟩, rules := [{ kind := .effect, who := "corporation", what := "has perpetual existence", exc := ["otherwise provided"], quote := "has perpetual existence" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s210102 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s210102»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s210102», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s210102», "1", some 0⟩, rules := [{ kind := .purpose, who := "corporation", what := "perpetuate memory of Theodore Roosevelt", quote := "perpetuate the memory of Theodore Roosevelt" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s210102», "2", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s210102», "2/A", some 2⟩, rules := [{ kind := .purpose, who := "corporation", what := "erect and maintain memorial in DC to Theodore Roosevelt", quote := "erection and maintenance of a suitable" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s210102», "2/B", some 3⟩, rules := [{ kind := .purpose, who := "corporation", what := "acquire, develop, and maintain public park in Oyster Bay, NY", quote := "acquisition, development, and maintenance of" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s210102», "2/C", some 4⟩, rules := [{ kind := .purpose, who := "corporation", what := "establish and maintain endowment fund promoting Theodore Roosevelt policies", quote := "establishment and maintenance of an endowment" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s210102», "2/D", some 5⟩, rules := [{ kind := .purpose, who := "corporation", what := "donate property or endowment fund to public agency", quote := "donation of real and personal property" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s210103 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s210103»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s210103», "", none⟩, rules := [{ kind := .effect, who := "eligibility for membership", what := "provided in regulations adopted by board of trustees", quote := "Eligibility for membership in the corporation is" }] }],
-    worded := [none] }
-
-noncomputable def c_s210104 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s210104»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s210104», "a", some 0⟩, rules := [{ kind := .duty, who := "board of trustees", what := "manage and direct property and affairs of corporation", quote := "self-perpetuating board of trustees shall" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s210104», "b", some 1⟩, rules := [{ kind := .power, who := "board of trustees", what := "adopt and amend constitution, bylaws, and regulations", refs := [⟨UsLaw.Usc.T36.«s210104», "b/1", some 2⟩, ⟨UsLaw.Usc.T36.«s210104», "b/2", some 3⟩, ⟨UsLaw.Usc.T36.«s210104», "b/3", some 4⟩, ⟨UsLaw.Usc.T36.«s210104», "b/4", some 5⟩], quote := "may adopt and amend a constitution" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s210104», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s210104», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s210104», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s210104», "b/4", some 5⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s210105 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s210105»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s210105», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s210105», "1", some 0⟩, rules := [{ kind := .permission, who := "corporation", what := "adopt constitution, bylaws, and regulations", quote := "adopt a constitution, bylaws, and regulations" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s210105», "2", some 1⟩, rules := [{ kind := .permission, who := "corporation", what := "adopt and alter corporate seal", quote := "adopt and alter a corporate seal" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s210105», "3", some 2⟩, rules := [{ kind := .permission, who := "corporation", what := "acquire and own property necessary for purposes", quote := "acquire and own property necessary to" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s210105», "4", some 3⟩, rules := [{ kind := .permission, who := "corporation", what := "give and dedicate property to public agencies and purposes", quote := "give and dedicate its property to" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s210105», "5", some 4⟩, rules := [{ kind := .permission, who := "corporation", what := "maintain offices, hold meetings, and conduct affairs", scope := "DC, States, territories, possessions", quote := "maintain offices, hold meetings, and conduct" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s210105», "6", some 5⟩, rules := [{ kind := .permission, who := "corporation", what := "sue and be sued", scope := "within jurisdiction of United States", quote := "sue and be sued within the" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s210105», "7", some 6⟩, rules := [{ kind := .permission, who := "corporation", what := "do other acts necessary and proper for purposes", quote := "do any other act necessary and" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s210106 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s210106»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s210106», "a", some 0⟩, rules := [{ kind := .duty, who := "corporation", what := "operate exclusively for educational purposes", quote := "shall be operated exclusively for educational" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s210106», "b", some 1⟩, rules := [{ kind := .prohibition, who := "corporation", what := "issue stock or declare or pay a dividend", quote := "may not issue stock or declare" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s210106», "c", some 2⟩, rules := [{ kind := .prohibition, who := "corporation", what := "inure income or assets to benefit of member or individual", quote := "may not inure to the benefit of" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s210107 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s210107»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s210107», "", none⟩, rules := [{ kind := .exemption, who := "corporation", what := "audit requirements do not apply", quote := "audit requirements of [ref] do not apply" }] }],
-    worded := [none] }
-
-noncomputable def c_s210301 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s210301»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s210301», "", none⟩, rules := [{ kind := .definition, who := "State", what := "includes District of Columbia and territories and possessions", quote := "“State” includes the District of Columbia" }] }],
-    worded := [none] }
-
-noncomputable def c_s210302 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s210302»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s210302», "a", some 0⟩, rules := [{ kind := .establishment, who := "369th Veterans’ Association", what := "federally chartered corporation", quote := "is a federally chartered corporation" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s210302», "b", some 1⟩, rules := [{ kind := .effect, who := "charter granted by this chapter", what := "charter expires", cond := ["corporation does not comply with this chapter"], refs := [⟨UsLaw.Usc.T36.«s210302», "b", some 1⟩], quote := "the charter granted by this chapter expires" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s210303 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s210303»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s210303», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s210303», "1", some 0⟩, rules := [{ kind := .purpose, who := "corporation", what := "promote friendship and good will among members", quote := "promoting the principles of friendship" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s210303», "2", some 1⟩, rules := [{ kind := .purpose, who := "corporation", what := "engage in social and civic activities enhancing member welfare", quote := "engaging in social and civic activities" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s210303», "3", some 2⟩, rules := [{ kind := .purpose, who := "corporation", what := "memorialize patriotic services of members in Armed Forces", quote := "memorializing, individually and collectively, the patriotic" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s210304 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s210304»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s210304», "a", some 0⟩, rules := [{ kind := .effect, who := "corporation members", what := "membership eligibility and rights governed by constitution and bylaws", exc := ["provided in this chapter"], quote := "eligibility for membership in the corporation" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s210304», "b", some 1⟩, rules := [{ kind := .prohibition, who := "corporation", what := "terms of membership must not discriminate", quote := "terms of membership may not discriminate" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s210305 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s210305»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s210305», "a", some 0⟩, rules := [{ kind := .effect, who := "board of directors", what := "board and responsibilities as provided in articles of incorporation", quote := "board of directors and the responsibilities" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s210305», "b", some 1⟩, rules := [{ kind := .effect, who := "officers", what := "officers and election as provided in articles of incorporation", quote := "officers and the election of officers" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s210305», "c", some 2⟩, rules := [{ kind := .prohibition, who := "corporation", what := "requirements for holding office must not discriminate", quote := "" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s210306 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s210306»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s210306», "", none⟩, rules := [{ kind := .effect, who := "corporation", what := "corporation has only powers provided in bylaws and articles", quote := "corporation has only the powers provided" }] }],
-    worded := [none] }
-
-noncomputable def c_s210307 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s210307»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s210307», "", none⟩, rules := [{ kind := .right, who := "corporation", what := "exclusive right to use name, seals, emblems, and badges", exc := ["any vested rights"], quote := "corporation has the exclusive right to use" }] }],
-    worded := [none] }
-
-noncomputable def c_s210308 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s210308»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s210308», "a", some 0⟩, rules := [{ kind := .prohibition, who := "corporation", what := "not issue stock or declare or pay dividend", quote := "may not issue stock or declare" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s210308», "b", some 1⟩, rules := [{ kind := .prohibition, who := "corporation, director, or officer", what := "not participate in political activity or influence legislation", quote := "may not contribute to, support, or" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s210308», "c", some 2⟩, rules := [{ kind := .prohibition, who := "corporation", what := "income or assets may not inure to director, officer, member", exc := ["reasonable compensation or reimbursement approved by board"], quote := "income or assets of the corporation" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s210308», "d", some 3⟩, rules := [{ kind := .prohibition, who := "corporation", what := "not make loan to director, officer, or employee", quote := "may not make a loan to" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s210308», "e", some 4⟩, rules := [{ kind := .prohibition, who := "corporation", what := "not claim congressional approval or federal government authority", quote := "may not claim congressional approval or" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s210309 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s210309»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s210309», "", none⟩, rules := [{ kind := .duty, who := "corporation", what := "maintain status as tax-exempt organization under IRC", quote := "shall maintain its status as an" }] }],
-    worded := [none] }
-
-noncomputable def c_s210310 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s210310»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s210310», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s210310», "a/1", some 1⟩, rules := [{ kind := .duty, who := "corporation", what := "keep correct and complete records of account", quote := "correct and complete records of account" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s210310», "a/2", some 2⟩, rules := [{ kind := .duty, who := "corporation", what := "keep minutes of proceedings of members, board, and committees", quote := "minutes of the proceedings of its" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s210310», "a/3", some 3⟩, rules := [{ kind := .duty, who := "corporation", what := "keep at principal office voting members' names and addresses", quote := "at its principal office, a record" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s210310», "b", some 4⟩, rules := [{ kind := .permission, who := "voting member, agent, or attorney", what := "inspect corporation records for proper purpose at reasonable time", quote := "may inspect the records of the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s210311 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s210311»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s210311», "", none⟩, rules := [{ kind := .duty, who := "corporation", what := "comply with state service of process laws", quote := "shall comply with the law on" }] }],
-    worded := [none] }
-
-noncomputable def c_s210312 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s210312»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s210312», "", none⟩, rules := [{ kind := .effect, who := "corporation", what := "liable for acts of authorized officers and agents", quote := "liable for the acts of its" }] }],
-    worded := [none] }
-
-noncomputable def c_s210313 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s210313»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s210313», "", none⟩, rules := [{ kind := .duty, who := "corporation", what := "submit annual report on activities to Congress", quote := "shall submit an annual report to" }] }],
-    worded := [none] }
-
-noncomputable def c_s220101 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s220101»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s220101», "a", some 0⟩, rules := [{ kind := .establishment, who := "United Service Organizations, Incorporated", what := "federally chartered corporation", quote := "is a federally chartered corporation" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220101», "b", some 1⟩, rules := [{ kind := .effect, who := "corporation", what := "corporation has perpetual existence", exc := ["otherwise provided"], quote := "corporation has perpetual existence" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s220102 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s220102»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s220102», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220102», "1", some 0⟩, rules := [{ kind := .purpose, who := "corporation", what := "provide voluntary civilian agency serving Armed Forces needs", quote := "provide a voluntary civilian agency through" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220102», "2", some 1⟩, rules := [{ kind := .purpose, who := "corporation", what := "contribute to maintenance of Armed Forces morale", quote := "contribute to the maintenance of morale" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220102», "3", some 2⟩, rules := [{ kind := .purpose, who := "corporation", what := "solicit funds to maintain organization and accomplish responsibility", quote := "solicit funds to maintain the organization" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220102», "4", some 3⟩, rules := [{ kind := .purpose, who := "corporation", what := "accept cooperation of and provide means for civilian agencies", quote := "accept the cooperation of, and provide" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220102», "5", some 4⟩, rules := [{ kind := .purpose, who := "corporation", what := "coordinate civilian agency programs", quote := "to coordinate their programs" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220102», "6", some 5⟩, rules := [{ kind := .purpose, who := "corporation", what := "accomplish other consonant purposes", quote := "other consonant purposes" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s220103 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s220103»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s220103», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220103», "1", some 0⟩, rules := [{ kind := .effect, who := "membership of the corporation", what := "includes nine individuals designated by the President", quote := "nine individuals designated by the President" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220103», "2", some 1⟩, rules := [{ kind := .effect, who := "membership of the corporation", what := "includes representatives of designated civilian organizations and public", quote := "representatives of the civilian organizations listed" }] }],
+      { loc := ⟨UsLaw.Usc.T36.«s31102», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s31102», "1", some 0⟩, rules := [{ kind := .purpose, who := "the corporation", what := "promote youth development throughout US", quote := "promote the health, social, educational" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s31102», "2", some 1⟩, rules := [{ kind := .purpose, who := "the corporation", what := "receive, invest, disburse funds and hold property", quote := "receive, invest, and disburse funds" }] }],
     worded := [none, some 0, some 1] }
 
-noncomputable def c_s220104 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s220104»,
+noncomputable def c_s31103 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s31103»,
     items := [
-      { loc := ⟨UsLaw.Usc.T36.«s220104», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220104», "a/1", some 1⟩, rules := [{ kind := .effect, who := "board of governors", what := "governing body responsible for policies, program, affairs, and property", quote := "board of governors is the governing" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220104», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220104», "a/2/A", some 3⟩, rules := [{ kind := .effect, who := "board of governors", what := "includes six members appointed by the President", quote := "six members appointed by the President" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220104», "a/2/B", some 4⟩, rules := [{ kind := .effect, who := "board of governors", what := "includes Secretary of Defense or designee", quote := "Secretary of Defense or the Secretary’s" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220104», "a/2/C", some 5⟩, rules := [{ kind := .effect, who := "board of governors", what := "includes representatives of civilian organizations and public", quote := "representatives of the civilian organizations listed" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220104», "a/3", some 6⟩, rules := [{ kind := .permission, who := "corporation", what := "have other governing bodies or committees in bylaws", quote := "may have other governing bodies or" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220104», "b", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220104», "b/1", some 8⟩, rules := [{ kind := .procedure, who := "corporation", what := "offer office of honorary chairman to President", quote := "office of honorary chairman of the" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220104», "b/2", some 9⟩, rules := [{ kind := .permission, who := "corporation", what := "have other officers as provided in bylaws", quote := "may have other officers as provided" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+      { loc := ⟨UsLaw.Usc.T36.«s31103», "a", some 0⟩, rules := [{ kind := .effect, who := "member", what := "eligibility, rights, privileges, and classes provided in constitution, bylaws", exc := ["provided in this chapter"], quote := "eligibility for membership in the corporation" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s31103», "b", some 1⟩, rules := [{ kind := .right, who := "member", what := "one vote on each matter at meeting", quote := "Each member has one vote on" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s31103», "c", some 2⟩, rules := [{ kind := .right, who := "member organization", what := "entitled to benefits of incorporation under chapter", quote := "entitled to all the benefits of" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s31103», "c/1", some 3⟩, rules := [{ kind := .effect, who := "member organization", what := "lose benefits immediately upon resignation", when := "on resignation from corporation", quote := "benefits cease immediately on termination of" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s31103», "c/2", some 4⟩, rules := [{ kind := .effect, who := "member organization", what := "lose benefits immediately upon board termination", when := "on termination of membership by board", quote := "termination of its membership by the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s220105 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s220105»,
+noncomputable def c_s31104 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s31104»,
     items := [
-      { loc := ⟨UsLaw.Usc.T36.«s220105», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220105», "1", some 0⟩, rules := [{ kind := .power, who := "corporation", what := "adopt and amend bylaws and regulations", quote := "adopt and amend bylaws and regulations" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220105», "2", some 1⟩, rules := [{ kind := .power, who := "corporation", what := "adopt and alter a corporate seal", quote := "adopt and alter a corporate seal" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220105», "3", some 2⟩, rules := [{ kind := .power, who := "corporation", what := "adopt and alter emblems and marks", quote := "adopt and alter emblems and marks" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220105», "4", some 3⟩, rules := [{ kind := .power, who := "corporation", what := "establish and maintain offices", quote := "establish and maintain offices to conduct" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220105», "5", some 4⟩, rules := [{ kind := .power, who := "corporation", what := "choose officers, representatives, and agents", quote := "choose officers, representatives, and agents as" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220105», "6", some 5⟩, rules := [{ kind := .power, who := "corporation", what := "make contracts", quote := "to make contracts" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220105», "7", some 6⟩, rules := [{ kind := .power, who := "corporation", what := "acquire, own, lease, encumber, and transfer property", quote := "acquire, own, lease, encumber, and" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220105», "8", some 7⟩, rules := [{ kind := .power, who := "corporation", what := "borrow money, issue indebtedness instruments, and secure obligations", quote := "borrow money, issue instruments of indebtedness" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220105», "9", some 8⟩, rules := [{ kind := .power, who := "corporation", what := "publish magazine, newspaper, and other publications", quote := "publish a magazine, newspaper, and other" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220105», "10", some 9⟩, rules := [{ kind := .power, who := "corporation", what := "establish, regulate, and terminate councils, chapters, or affiliates", quote := "establish, regulate, and terminate councils, organizations" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220105», "11", some 10⟩, rules := [{ kind := .power, who := "corporation", what := "solicit funds", quote := "to solicit funds" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220105», "12", some 11⟩, rules := [{ kind := .power, who := "corporation", what := "sue and be sued", quote := "to sue and be sued" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220105», "13", some 12⟩, rules := [{ kind := .power, who := "corporation", what := "do any other act necessary and proper", quote := "do any other act necessary and" }] }],
+      { loc := ⟨UsLaw.Usc.T36.«s31104», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s31104», "a/1", some 1⟩, rules := [{ kind := .establishment, who := "board of directors", what := "governing body with constitution and bylaw powers", quote := "board of directors is the governing" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s31104», "a/2", some 2⟩, rules := [{ kind := .effect, who := "directors", what := "number, selection, vacancy filling, term in constitution, bylaws", quote := "number of directors is as provided" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s31104», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s31104», "b/1", some 4⟩, rules := [{ kind := .establishment, who := "officers", what := "specified corporate officers provided in constitution and bylaws", quote := "officers of the corporation are a" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s31104», "b/2", some 5⟩, rules := [{ kind := .effect, who := "officers", what := "election, term, and duties provided in constitution, bylaws", quote := "manner of election, term of office" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s31105 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s31105»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s31105», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s31105», "1", some 0⟩, rules := [{ kind := .power, who := "the corporation", what := "adopt and amend constitution and bylaws", quote := "adopt and amend a constitution and" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s31105», "2", some 1⟩, rules := [{ kind := .power, who := "the corporation", what := "adopt and alter corporate seal", quote := "adopt and alter a corporate seal" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s31105», "3", some 2⟩, rules := [{ kind := .power, who := "the corporation", what := "choose officers, managers, agents, and employees", quote := "choose officers, managers, agents, and" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s31105», "4", some 3⟩, rules := [{ kind := .power, who := "the corporation", what := "make contracts", quote := "make contracts" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s31105», "5", some 4⟩, rules := [{ kind := .power, who := "the corporation", what := "acquire, own, lease, encumber, and transfer property", quote := "acquire, own, lease, encumber, and" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s31105», "6", some 5⟩, rules := [{ kind := .power, who := "the corporation", what := "borrow money, issue indebtedness, grant security interests", quote := "borrow money, issue instruments of indebtedness" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s31105», "7", some 6⟩, rules := [{ kind := .power, who := "the corporation", what := "sue and be sued", quote := "sue and be sued" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s31106 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s31106»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s31106», "a", some 0⟩, rules := [{ kind := .prohibition, who := "the corporation", what := "issue stock or declare or pay dividend", quote := "may not issue stock or declare" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s31106», "b", some 1⟩, rules := [{ kind := .prohibition, who := "corporation, director, or officer", what := "contribute to or assist political party or candidate", quote := "may not contribute to, support, or" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s31106», "c", some 2⟩, rules := [{ kind := .prohibition, who := "the corporation", what := "distribute income or assets to director, officer, member", exc := ["officer compensation approved by board"], quote := "income or assets of the corporation" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s31106», "d", some 3⟩, rules := [{ kind := .prohibition, who := "the corporation", what := "make loan or advance to director, officer, employee", quote := "may not make a loan or" },
+        { kind := .penalty, who := "participating directors and officers", what := "jointly and severally liable for loan or advance", cond := ["voting for, assenting, or participating"], quote := "jointly and severally liable to the" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s31107 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s31107»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s31107», "", none⟩, rules := [{ kind := .duty, who := "the corporation", what := "maintain principal office in NY or board-designated place", quote := "principal office of the corporation shall" },
+        { kind := .permission, who := "the corporation", what := "conduct activities throughout States, territories, and possessions", quote := "may be conducted throughout the States" }] }],
+    worded := [none] }
+
+noncomputable def c_s31108 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s31108»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s31108», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s31108», "a/1", some 1⟩, rules := [{ kind := .duty, who := "the corporation", what := "keep correct and complete records of account", quote := "correct and complete records of account" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s31108», "a/2", some 2⟩, rules := [{ kind := .duty, who := "the corporation", what := "keep minutes of member, board, and committee proceedings", quote := "minutes of the proceedings of its" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s31108», "a/3", some 3⟩, rules := [{ kind := .duty, who := "the corporation", what := "keep voting members record at principal office", quote := "record of the names and addresses" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s31108», "b", some 4⟩, rules := [{ kind := .right, who := "voting member, agent, or attorney", what := "inspect corporate records for proper purpose", when := "at any reasonable time", quote := "may inspect the records of the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s31109 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s31109»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s31109», "", none⟩, rules := [{ kind := .duty, who := "the corporation", what := "maintain designated agent in DC for service", quote := "shall have a designated agent in" },
+        { kind := .effect, who := "notice to or service on agent", what := "notice to or service on corporation", quote := "Notice to or service on the" }] }],
+    worded := [none] }
+
+noncomputable def c_s31110 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s31110»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s31110», "", none⟩, rules := [{ kind := .effect, who := "the corporation", what := "liable for acts of authorized officers and agents", quote := "liable for the acts of its" }] }],
+    worded := [none] }
+
+noncomputable def c_s31111 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s31111»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s31111», "", none⟩, rules := [{ kind := .duty, who := "board of directors", what := "distribute remaining assets compliant with constitution, bylaws", when := "on dissolution or final liquidation", quote := "shall be distributed as provided by" }] }],
+    worded := [none] }
+
+noncomputable def c_s40101 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s40101»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s40101», "", none⟩, rules := [{ kind := .definition, who := "State", what := "includes DC and US territories and possessions", scope := "/us/usc/t36/ch401", quote := "“State” includes the District of Columbia" }] }],
+    worded := [none] }
+
+noncomputable def c_s40102 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s40102»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s40102», "a", some 0⟩, rules := [{ kind := .establishment, who := "Catholic War Veterans of the United States of America, Incorporated", what := "federally chartered corporation", quote := "is a federally chartered corporation" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40102», "b", some 1⟩, rules := [{ kind := .effect, who := "charter", what := "expires if corporation fails to comply with chapter", cond := ["corporation does not comply with chapter"], quote := "charter granted by this chapter expires" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s40103 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s40103»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s40103», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40103», "1", some 0⟩, rules := [{ kind := .purpose, who := "the corporation", what := "preserve, protect, and defend Constitution and State laws", quote := "preserve, protect, and defend the" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40103», "2", some 1⟩, rules := [{ kind := .purpose, who := "the corporation", what := "commemorate US wars, campaigns, and military actions", quote := "commemorate the wars, campaigns, and" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40103», "3", some 2⟩, rules := [{ kind := .purpose, who := "the corporation", what := "stimulate interest in problems of veterans and families", quote := "stimulate to the highest degree possible" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40103», "4", some 3⟩, rules := [{ kind := .purpose, who := "the corporation", what := "cooperate with all veterans' organizations on common projects", quote := "cooperate to the fullest extent and" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40103», "5", some 4⟩, rules := [{ kind := .purpose, who := "the corporation", what := "collate, preserve, and encourage study of military history", quote := "collate, preserve, and encourage the" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40103», "6", some 5⟩, rules := [{ kind := .purpose, who := "the corporation", what := "inculcate love of country, patriotism, and Americanism", quote := "inculcate an enduring love of country" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40103», "7", some 6⟩, rules := [{ kind := .purpose, who := "the corporation", what := "encourage youth respect for flag, anthem, and traditions", quote := "encourage, among the youth of our" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40103», "8", some 7⟩, rules := [{ kind := .purpose, who := "the corporation", what := "preserve freedoms, peace, prosperity, free institutions, defense", quote := "preserve the freedoms of all the" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40103», "9", some 8⟩, rules := [{ kind := .purpose, who := "the corporation", what := "foster association of Catholic veterans of US Armed Forces", quote := "foster the association of veterans of" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40103», "10", some 9⟩, rules := [{ kind := .purpose, who := "the corporation", what := "encourage morality in government, labor, and society", quote := "encourage morality in government, labor" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40103», "11", some 10⟩, rules := [{ kind := .purpose, who := "the corporation", what := "promote realization that family is basic unit of society", quote := "promote the realization that the family" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40103», "12", some 11⟩, rules := [{ kind := .purpose, who := "the corporation", what := "increase love, honor, and service to God and humanity", quote := "increase our love, honor, and" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40103», "13", some 12⟩, rules := [{ kind := .purpose, who := "the corporation", what := "function as veterans and patriotic organization under State laws", quote := "function as a veterans’ and patriotic" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
-noncomputable def c_s220106 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s220106»,
+noncomputable def c_s40104 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s40104»,
     items := [
-      { loc := ⟨UsLaw.Usc.T36.«s220106», "", none⟩, rules := [{ kind := .right, who := "corporation and its entities", what := "exclusive right to use named titles, seals, and insignia", quote := "exclusive right to use the names" }] }],
+      { loc := ⟨UsLaw.Usc.T36.«s40104», "", none⟩, rules := [{ kind := .effect, who := "member", what := "eligibility, rights, and privileges provided in bylaws", quote := "rights and privileges of members are" }] }],
     worded := [none] }
 
-noncomputable def c_s220107 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s220107»,
+noncomputable def c_s40105 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s40105»,
     items := [
-      { loc := ⟨UsLaw.Usc.T36.«s220107», "", none⟩, rules := [{ kind := .permission, who := "Secretary of Defense", what := "make Department of Defense resources available to corporation", quote := "may make the resources of the" }] }],
-    worded := [none] }
-
-noncomputable def c_s220108 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s220108»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s220108», "a", some 0⟩, rules := [{ kind := .prohibition, who := "corporation", what := "not engage in business for profit", exc := ["substantially related to corporate purposes or fundraising"], refs := [⟨UsLaw.Usc.T36.«s220108», "a/1", some 1⟩, ⟨UsLaw.Usc.T36.«s220108», "a/2", some 2⟩], quote := "may not engage in business activity" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220108», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220108», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220108», "b", some 3⟩, rules := [{ kind := .prohibition, who := "corporation", what := "not issue stock or declare or pay dividend", quote := "may not issue stock or declare" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220108», "c", some 4⟩, rules := [{ kind := .prohibition, who := "corporation", what := "nonpolitical and not assist political candidates or influence legislation", quote := "shall be nonpolitical and may not" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220108», "d", some 5⟩, rules := [{ kind := .prohibition, who := "corporation", what := "income or assets may not inure to governors, officers, employees", exc := ["reasonable compensation or reimbursement approved by board"], quote := "income or assets of the corporation" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220108», "e", some 6⟩, rules := [{ kind := .prohibition, who := "corporation", what := "not make loan to governor, officer, member, employee", quote := "may not make a loan to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s220109 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s220109»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s220109», "", none⟩, rules := [{ kind := .duty, who := "corporation", what := "maintain incorporation under laws of NY, State, or DC", quote := "shall maintain its status as a" }] }],
-    worded := [none] }
-
-noncomputable def c_s220110 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s220110»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s220110», "", none⟩, rules := [{ kind := .effect, who := "principal office", what := "in New York or place decided by board of governors", quote := "principal office of the corporation shall" }] }],
-    worded := [none] }
-
-noncomputable def c_s220111 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s220111»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s220111», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220111», "a/1", some 1⟩, rules := [{ kind := .duty, who := "corporation", what := "keep correct and complete records of account", quote := "correct and complete records of account" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220111», "a/2", some 2⟩, rules := [{ kind := .duty, who := "corporation", what := "keep minutes of proceedings of members, board, and committees", quote := "minutes of the proceedings of its" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220111», "a/3", some 3⟩, rules := [{ kind := .duty, who := "corporation", what := "keep at principal office voting members' names and addresses", quote := "at its principal office, a record" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220111», "b", some 4⟩, rules := [{ kind := .permission, who := "member, agent, or attorney", what := "inspect corporation records for proper purpose at reasonable time", quote := "may inspect the records of the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s220112 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s220112»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s220112», "a", some 0⟩, rules := [{ kind := .duty, who := "corporation", what := "maintain designated agent in DC for service of process", quote := "shall have a designated agent in" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220112», "b", some 1⟩, rules := [{ kind := .duty, who := "corporation", what := "file agent's name and address with each state official", quote := "shall file, with the secretary of" }] }],
+      { loc := ⟨UsLaw.Usc.T36.«s40105», "a", some 0⟩, rules := [{ kind := .establishment, who := "board of directors", what := "board and responsibilities provided in articles of incorporation", quote := "board of directors and the responsibilities" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40105», "b", some 1⟩, rules := [{ kind := .establishment, who := "officers", what := "officers and election provided in articles of incorporation", quote := "officers and the election of officers" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s220113 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s220113»,
+noncomputable def c_s40106 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s40106»,
     items := [
-      { loc := ⟨UsLaw.Usc.T36.«s220113», "", none⟩, rules := [{ kind := .duty, who := "corporation", what := "make public annual report on activities for prior calendar year", quote := "shall make public an annual report" }] }],
+      { loc := ⟨UsLaw.Usc.T36.«s40106», "", none⟩, rules := [{ kind := .power, who := "the corporation", what := "only powers provided in bylaws and articles", quote := "only the powers provided in its" }] }],
     worded := [none] }
 
-noncomputable def c_s220114 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s220114»,
+noncomputable def c_s40107 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s40107»,
     items := [
-      { loc := ⟨UsLaw.Usc.T36.«s220114», "", none⟩, rules := [{ kind := .effect, who := "remaining assets on dissolution", what := "distributed by board dedicated irrevocably to charitable purposes", quote := "remaining after the discharge of all" }] }],
+      { loc := ⟨UsLaw.Usc.T36.«s40107», "a", some 0⟩, rules := [{ kind := .prohibition, who := "the corporation", what := "issue stock or declare or pay dividend", quote := "may not issue stock or declare" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40107», "b", some 1⟩, rules := [{ kind := .prohibition, who := "the corporation", what := "distribute income or assets to director, officer, member", exc := ["reasonable compensation approved by board"], quote := "income or assets of the corporation" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40107», "c", some 2⟩, rules := [{ kind := .prohibition, who := "the corporation", what := "make loan to director, officer, or employee", quote := "may not make a loan to" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40107», "d", some 3⟩, rules := [{ kind := .prohibition, who := "the corporation", what := "claim congressional approval or federal government authority", quote := "may not claim congressional approval or" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s40108 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s40108»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s40108», "", none⟩, rules := [{ kind := .duty, who := "the corporation", what := "maintain tax-exempt status under Internal Revenue Code", quote := "shall maintain its status as an" }] }],
     worded := [none] }
 
-noncomputable def c_s220301 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s220301»,
+noncomputable def c_s40109 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s40109»,
     items := [
-      { loc := ⟨UsLaw.Usc.T36.«s220301», "a", some 0⟩, rules := [{ kind := .establishment, who := "United States Capitol Historical Society", what := "federally chartered corporation", quote := "is a federally chartered corporation" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220301», "b", some 1⟩, rules := [{ kind := .effect, who := "corporation", what := "declared to be incorporated in the District of Columbia", quote := "declared to be incorporated in the" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220301», "c", some 2⟩, rules := [{ kind := .effect, who := "corporation", what := "corporation has perpetual existence", exc := ["otherwise provided"], quote := "corporation has perpetual existence" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s220302 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s220302»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s220302», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220302», "1", some 0⟩, rules := [{ kind := .purpose, who := "corporation", what := "encourage understanding of Capitol as symbol of representative government", quote := "encourage in the most comprehensive and" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220302», "2", some 1⟩, rules := [{ kind := .purpose, who := "corporation", what := "undertake research into history of Congress and Capitol", quote := "undertake research into the history of" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220302», "3", some 2⟩, rules := [{ kind := .purpose, who := "corporation", what := "foster informed patriotism among citizens", quote := "foster and increase an informed patriotism" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220302», "4", some 3⟩, rules := [{ kind := .purpose, who := "corporation", what := "cooperate with congressional committees, Library, Architect, and executive agencies", quote := "cooperate with the standing committees of" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s220303 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s220303»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s220303», "", none⟩, rules := [{ kind := .effect, who := "corporation members", what := "membership eligibility, rights, and privileges governed by constitution and bylaws", exc := ["provided in this chapter"], quote := "eligibility for membership in the corporation" }] }],
-    worded := [none] }
-
-noncomputable def c_s220304 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s220304»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s220304», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220304», "a/1", some 1⟩, rules := [{ kind := .effect, who := "board of trustees", what := "governing body responsible for control of funds and affairs", quote := "board of trustees is the governing" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220304», "a/2", some 2⟩, rules := [{ kind := .effect, who := "board of trustees", what := "consists of 12 to 40 elected trustees serving 4-year terms", quote := "board shall consist of at least" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220304», "a/3", some 3⟩, rules := [{ kind := .effect, who := "officers", what := "ex officio board members with rights, privileges, and voting", quote := "officers of the corporation are ex" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220304», "a/4", some 4⟩, rules := [{ kind := .duty, who := "board of trustees", what := "meet at least once annually in the Capitol", quote := "board shall meet at least once" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220304», "b", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220304», "b/1", some 6⟩, rules := [{ kind := .effect, who := "officers", what := "president, 5 vice presidents, treasurer, and secretary", quote := "officers of the corporation are a" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220304», "b/2", some 7⟩, rules := [{ kind := .procedure, who := "board of trustees", what := "elect officers annually to serve at board pleasure", quote := "officers shall be elected annually by" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220304», "b/3", some 8⟩, rules := [{ kind := .effect, who := "officers", what := "duties are usual office duties and delegated board duties", quote := "duties of the officers are the" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220304», "b/4", some 9⟩, rules := [{ kind := .permission, who := "board of trustees", what := "compensate officers and reimburse actual expenses", quote := "Officers may be compensated for their" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220304», "c", some 10⟩, rules := [{ kind := .power, who := "board of trustees", what := "employ executive secretary and personnel, and prescribe compensation", quote := "board of trustees may employ an" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s220305 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s220305»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s220305», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220305», "1", some 0⟩, rules := [{ kind := .power, who := "corporation", what := "adopt and amend constitution and bylaws", quote := "adopt and amend a constitution and" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220305», "2", some 1⟩, rules := [{ kind := .power, who := "corporation", what := "adopt and alter corporate seal", quote := "adopt and alter a corporate seal" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220305», "3", some 2⟩, rules := [{ kind := .power, who := "corporation", what := "choose officers, managers, and agents", quote := "choose officers, managers, and agents as" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220305», "4", some 3⟩, rules := [{ kind := .power, who := "corporation", what := "make contracts", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220305», "5", some 4⟩, rules := [{ kind := .power, who := "corporation", what := "acquire, own, lease, encumber, and transfer property", quote := "acquire, own, lease, encumber, and" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220305», "6", some 5⟩, rules := [{ kind := .power, who := "corporation", what := "borrow money, issue indebtedness instruments, and secure obligations", quote := "borrow money, issue instruments of indebtedness" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220305», "7", some 6⟩, rules := [{ kind := .power, who := "corporation", what := "produce, buy, and market medals, souvenirs, and publications", quote := "produce, buy, and market commemorative" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220305», "8", some 7⟩, rules := [{ kind := .power, who := "corporation", what := "charge and collect membership dues", quote := "charge and collect membership dues" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220305», "9", some 8⟩, rules := [{ kind := .power, who := "corporation", what := "conduct fund raising campaigns and accept contributions", quote := "conduct fund raising campaigns and accept" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220305», "10", some 9⟩, rules := [{ kind := .power, who := "corporation", what := "sue and be sued", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220305», "11", some 10⟩, rules := [{ kind := .power, who := "corporation", what := "do other acts necessary and proper", quote := "do any other act necessary and" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s220306 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s220306»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s220306», "", none⟩, rules := [{ kind := .right, who := "corporation", what := "exclusive right to use name, seals, emblems, and insignia", exc := ["any vested rights"], quote := "exclusive right to use the name" }] }],
-    worded := [none] }
-
-noncomputable def c_s220307 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s220307»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s220307», "", none⟩, rules := [{ kind := .exemption, who := "corporation", what := "exempt from specified taxes on activities within Capitol Building", quote := "not required to pay, collect, or" }] }],
-    worded := [none] }
-
-noncomputable def c_s220308 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s220308»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s220308», "a", some 0⟩, rules := [{ kind := .prohibition, who := "corporation", what := "not issue stock or declare or pay dividend", quote := "may not issue stock or declare" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220308», "b", some 1⟩, rules := [{ kind := .prohibition, who := "corporation", what := "income or assets may not inure to trustee, officer, member", exc := ["reasonable compensation or reimbursement approved by board"], quote := "income or assets of the corporation" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220308», "c", some 2⟩, rules := [{ kind := .prohibition, who := "corporation", what := "not make loan or advance to trustee, officer, employee", quote := "may not make a loan or" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s220309 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s220309»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s220309», "", none⟩, rules := [{ kind := .duty, who := "corporation", what := "maintain incorporation under laws of DC or a State", quote := "shall maintain its status as a" }] }],
-    worded := [none] }
-
-noncomputable def c_s220310 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s220310»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s220310», "", none⟩, rules := [{ kind := .effect, who := "principal office", what := "in District of Columbia or place decided by trustees", quote := "principal office of the corporation shall" }] }],
-    worded := [none] }
-
-noncomputable def c_s220311 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s220311»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T36.«s220311», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220311», "a/1", some 1⟩, rules := [{ kind := .duty, who := "corporation", what := "keep correct and complete records of account", quote := "correct and complete records of account" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220311», "a/2", some 2⟩, rules := [{ kind := .duty, who := "corporation", what := "keep minutes of proceedings of members, trustees, and committees", quote := "minutes of the proceedings of its" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220311», "a/3", some 3⟩, rules := [{ kind := .duty, who := "corporation", what := "keep at principal office voting members' names and addresses", quote := "at its principal office, a record" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220311», "b", some 4⟩, rules := [{ kind := .permission, who := "voting member, agent, or attorney", what := "inspect corporation records for proper purpose at reasonable time", quote := "may inspect the records of the" }] }],
+      { loc := ⟨UsLaw.Usc.T36.«s40109», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40109», "a/1", some 1⟩, rules := [{ kind := .duty, who := "the corporation", what := "keep correct and complete records of account", quote := "correct and complete records of account" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40109», "a/2", some 2⟩, rules := [{ kind := .duty, who := "the corporation", what := "keep minutes of member, board, and committee proceedings", quote := "minutes of the proceedings of its" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40109», "a/3", some 3⟩, rules := [{ kind := .duty, who := "the corporation", what := "keep voting members record at principal office", quote := "record of the names and addresses" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40109», "b", some 4⟩, rules := [{ kind := .right, who := "voting member, agent, or attorney", what := "inspect corporate records for proper purpose", when := "at any reasonable time", quote := "may inspect the records of the" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s220312 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s220312»,
+noncomputable def c_s40110 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s40110»,
     items := [
-      { loc := ⟨UsLaw.Usc.T36.«s220312», "", none⟩, rules := [{ kind := .duty, who := "corporation", what := "designate agent in DC to receive service of process", quote := "shall have a designated agent in" }] }],
+      { loc := ⟨UsLaw.Usc.T36.«s40110», "", none⟩, rules := [{ kind := .duty, who := "the corporation", what := "comply with state service of process laws", quote := "shall comply with the law on" }] }],
     worded := [none] }
 
-noncomputable def c_s220313 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s220313»,
+noncomputable def c_s40111 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s40111»,
     items := [
-      { loc := ⟨UsLaw.Usc.T36.«s220313», "", none⟩, rules := [{ kind := .effect, who := "corporation", what := "liable for acts of authorized officers and agents", quote := "liable for the acts of its" }] }],
+      { loc := ⟨UsLaw.Usc.T36.«s40111», "", none⟩, rules := [{ kind := .effect, who := "the corporation", what := "liable for acts of authorized officers and agents", quote := "liable for the acts of its" }] }],
     worded := [none] }
 
-noncomputable def c_s220314 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s220314»,
+noncomputable def c_s40112 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s40112»,
     items := [
-      { loc := ⟨UsLaw.Usc.T36.«s220314», "a", some 0⟩, rules := [{ kind := .duty, who := "corporation", what := "submit annual report to each House of Congress", quote := "shall submit an annual report to" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220314», "b", some 1⟩, rules := [{ kind := .duty, who := "corporation", what := "comply with specified audit requirements", quote := "corporation shall comply with" }] }],
+      { loc := ⟨UsLaw.Usc.T36.«s40112», "", none⟩, rules := [{ kind := .duty, who := "the corporation", what := "submit annual report to Congress", when := "at same time as required audit report", quote := "shall submit an annual report to" },
+        { kind := .prohibition, who := "Congress", what := "print annual report as public document", quote := "report may not be printed as" }] }],
+    worded := [none] }
+
+noncomputable def c_s40301 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s40301»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s40301», "a", some 0⟩, rules := [{ kind := .establishment, who := "Civil Air Patrol", what := "federally chartered corporation", quote := "is a federally chartered corporation" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40301», "b", some 1⟩, rules := [{ kind := .effect, who := "the corporation", what := "has perpetual existence", exc := ["otherwise provided"], quote := "corporation has perpetual existence" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s220315 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s220315»,
+noncomputable def c_s40302 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s40302»,
     items := [
-      { loc := ⟨UsLaw.Usc.T36.«s220315», "", none⟩, rules := [{ kind := .effect, who := "remaining assets on dissolution", what := "distributed by board in compliance with constitution and bylaws", quote := "remaining after the discharge of all" }] }],
+      { loc := ⟨UsLaw.Usc.T36.«s40302», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40302», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40302», "1/A", some 1⟩, rules := [{ kind := .purpose, who := "the corporation", what := "encourage and aid citizens in developing aviation", quote := "encourage and aid citizens of the" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40302», "1/B", some 2⟩, rules := [{ kind := .purpose, who := "the corporation", what := "encourage voluntary contributions of private citizens", quote := "encourage and develop by example the" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40302», "2", some 3⟩, rules := [{ kind := .purpose, who := "the corporation", what := "provide aviation education and training", quote := "provide aviation education and training especially" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40302», "3", some 4⟩, rules := [{ kind := .purpose, who := "the corporation", what := "encourage and foster civil aviation locally", quote := "encourage and foster civil aviation in" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40302», "4", some 5⟩, rules := [{ kind := .purpose, who := "the corporation", what := "provide citizen organization to assist in emergencies", quote := "provide an organization of private citizens" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40302», "5", some 6⟩, rules := [{ kind := .purpose, who := "the corporation", what := "assist Air Force in noncombat programs and missions", quote := "assist the Department of the Air" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s40303 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s40303»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s40303», "a", some 0⟩, rules := [{ kind := .effect, who := "member", what := "eligibility, rights, and privileges provided in constitution, bylaws", quote := "eligibility for membership in the corporation" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40303», "b", some 1⟩, rules := [{ kind := .establishment, who := "Board of Governors", what := "governing body of Civil Air Patrol", quote := "Civil Air Patrol has a Board" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s40304 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s40304»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s40304», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40304», "1", some 0⟩, rules := [{ kind := .power, who := "the corporation", what := "adopt and amend constitution, bylaws, and regulations", quote := "adopt and amend a constitution, bylaws" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40304», "2", some 1⟩, rules := [{ kind := .power, who := "the corporation", what := "adopt and alter corporate seal", quote := "adopt and alter a corporate seal" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40304», "3", some 2⟩, rules := [{ kind := .power, who := "the corporation", what := "establish and maintain offices to conduct affairs", quote := "establish and maintain offices in the" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40304», "4", some 3⟩, rules := [{ kind := .power, who := "the corporation", what := "acquire, own, lease, encumber, and transfer property", quote := "acquire, own, lease, encumber, and" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40304», "5", some 4⟩, rules := [{ kind := .power, who := "the corporation", what := "sue and be sued", quote := "sue and be sued" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40304», "6", some 5⟩, rules := [{ kind := .power, who := "the corporation", what := "do other acts necessary and proper", quote := "do any other act necessary and" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s40305 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s40305»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s40305», "", none⟩, rules := [{ kind := .prohibition, who := "the corporation", what := "engage in business for profit or issue stock", quote := "may not engage in business for" }] }],
     worded := [none] }
 
-noncomputable def c_s220501 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s220501»,
+noncomputable def c_s40306 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s40306»,
     items := [
-      { loc := ⟨UsLaw.Usc.T36.«s220501», "a", some 0⟩, rules := [{ kind := .other, who := "Ted Stevens Olympic and Amateur Sports Act", what := "citation title for chapter", quote := "cited as the “Ted Stevens Olympic" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220501», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220501», "b/1", some 2⟩, rules := [{ kind := .definition, who := "amateur athlete", what := "athlete meeting eligibility standards of governing body or sports organization", quote := "“amateur athlete” means an athlete who" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220501», "b/2", some 3⟩, rules := [{ kind := .definition, who := "amateur athletic competition", what := "contest, game, match, tournament, regatta, or event with amateur athletes", quote := "“amateur athletic competition” means a contest" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220501», "b/3", some 4⟩, rules := [{ kind := .definition, who := "amateur sports organization", what := "US not-for-profit group sponsoring or arranging amateur competition", quote := "“amateur sports organization” means a not-for-profit" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220501», "b/4", some 5⟩, rules := [{ kind := .definition, who := "Athletes’ Advisory Council", what := "entity established and maintained under section 220504(b)(2)(A)", refs := [⟨UsLaw.Usc.T36.«s220504», "b/2/A", some 4⟩], quote := "“Athletes’ Advisory Council” means the entity" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220501», "b/4/A", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220501», "b/4/B", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220501», "b/5", some 8⟩, rules := [{ kind := .definition, who := "Center", what := "United States Center for SafeSport designated under section 220541", refs := [⟨UsLaw.Usc.T36.«s220541», "", none⟩], quote := "“Center” means the United States Center" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220501», "b/6", some 9⟩, rules := [{ kind := .definition, who := "child abuse", what := "term defined in Victims of Child Abuse Act of 1990", quote := "“child abuse” has the meaning given" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220501», "b/7", some 10⟩, rules := [{ kind := .definition, who := "corporation", what := "United States Olympic and Paralympic Committee", quote := "“corporation” means the United States Olympic" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220501», "b/8", some 11⟩, rules := [{ kind := .definition, who := "international amateur athletic competition", what := "competition between US-representing athletes and foreign country athletes", quote := "“international amateur athletic competition” means an" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220501», "b/9", some 12⟩, rules := [{ kind := .definition, who := "national governing body", what := "organization certified by corporation under section 220521", refs := [⟨UsLaw.Usc.T36.«s220521», "", none⟩], quote := "“national governing body” means an amateur" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220501», "b/10", some 13⟩, rules := [{ kind := .definition, who := "protected individual", what := "athlete, coach, trainer, manager, administrator, or official with corporation/body", quote := "“protected individual” means any amateur athlete" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220501», "b/11", some 14⟩, rules := [{ kind := .definition, who := "retaliation", what := "adverse action or threat against protected individual reporting abuse", refs := [⟨UsLaw.Usc.T36.«s220501», "b/11/A", some 15⟩, ⟨UsLaw.Usc.T36.«s220501», "b/11/B", some 16⟩, ⟨UsLaw.Usc.T36.«s220501», "b/11/C", some 17⟩, ⟨UsLaw.Usc.T36.«s220501», "b/11/D", some 18⟩, ⟨UsLaw.Usc.T36.«s220501», "b/11/E", some 19⟩, ⟨UsLaw.Usc.T36.«s220501», "b/11/F", some 20⟩], quote := "“retaliation” means any adverse or discriminatory" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220501», "b/11/A", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220501», "b/11/B", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220501», "b/11/C", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220501», "b/11/D", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220501», "b/11/E", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220501», "b/11/F", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220501», "b/12", some 21⟩, rules := [{ kind := .definition, who := "sanction", what := "certificate of approval issued by national governing body", quote := "“sanction” means a certificate of approval" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
+      { loc := ⟨UsLaw.Usc.T36.«s40306», "", none⟩, rules := [{ kind := .right, who := "the corporation", what := "exclusive right to name, insignia, copyrights, emblems, marks", exc := ["vested rights affected"], quote := "exclusive right to use the name" }] }],
+    worded := [none] }
 
-noncomputable def c_s220502 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s220502»,
+noncomputable def c_s40307 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s40307»,
     items := [
-      { loc := ⟨UsLaw.Usc.T36.«s220502», "a", some 0⟩, rules := [{ kind := .establishment, who := "corporation", what := "federally chartered corporation", quote := "corporation is a federally chartered corporation" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220502», "b", some 1⟩, rules := [{ kind := .effect, who := "corporation", what := "corporation has perpetual existence", exc := ["otherwise provided"], quote := "corporation has perpetual existence" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220502», "c", some 2⟩, rules := [{ kind := .effect, who := "corporation reference", what := "references to former Olympic entities deemed to refer to corporation", quote := "deemed to refer to the United" }] }],
+      { loc := ⟨UsLaw.Usc.T36.«s40307», "", none⟩, rules := [{ kind := .duty, who := "the corporation", what := "submit annual report to Congress", when := "after prior fiscal year", quote := "shall submit an annual report to" }] }],
+    worded := [none] }
+
+noncomputable def c_s40501 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s40501»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s40501», "a", some 0⟩, rules := [{ kind := .establishment, who := "Congressional Medal of Honor Society of the United States of America", what := "federally chartered corporation", quote := "is a federally chartered corporation" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40501», "b", some 1⟩, rules := [{ kind := .effect, who := "the corporation", what := "incorporated and domiciled in District of Columbia", quote := "incorporated and domiciled in the District" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40501», "c", some 2⟩, rules := [{ kind := .effect, who := "the corporation", what := "has perpetual existence", exc := ["otherwise provided"], quote := "corporation has perpetual existence" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s220503 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s220503»,
+noncomputable def c_s40502 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s40502»,
     items := [
-      { loc := ⟨UsLaw.Usc.T36.«s220503», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220503», "1", some 0⟩, rules := [{ kind := .purpose, who := "the corporation", what := "establish national goals for amateur athletic activities and encourage attainment", quote := "to establish national goals for amateur" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220503», "2", some 1⟩, rules := [{ kind := .purpose, who := "the corporation", what := "coordinate and develop amateur athletic activity in the United States", quote := "to coordinate and develop amateur athletic" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220503», "3", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220503», "3/A", some 3⟩, rules := [{ kind := .purpose, who := "the corporation", what := "exercise exclusive jurisdiction over US participation in specified Games", refs := [⟨UsLaw.Usc.T36.«s220503», "3", some 2⟩], quote := "all matters pertaining to United States" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220503», "3/B", some 4⟩, rules := [{ kind := .purpose, who := "the corporation", what := "exercise exclusive jurisdiction over organization of specified Games in US", refs := [⟨UsLaw.Usc.T36.«s220503», "3", some 2⟩], quote := "the organization of the Olympic Games" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220503», "4", some 5⟩, rules := [{ kind := .purpose, who := "the corporation", what := "obtain most competent amateur representation possible in specified Games", quote := "to obtain for the United States" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220503», "5", some 6⟩, rules := [{ kind := .purpose, who := "the corporation", what := "promote and support amateur athletic activities involving foreign nations", quote := "to promote and support amateur athletic" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220503», "6", some 7⟩, rules := [{ kind := .purpose, who := "the corporation", what := "promote and encourage physical fitness and public participation", quote := "to promote and encourage physical fitness" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220503», "7", some 8⟩, rules := [{ kind := .purpose, who := "the corporation", what := "assist sports organizations and persons in developing amateur athletic programs", quote := "to assist organizations and persons concerned" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220503», "8", some 9⟩, rules := [{ kind := .purpose, who := "the corporation", what := "provide swift resolution of disputes and protect participation opportunity", quote := "to provide swift resolution of conflicts" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220503», "9", some 10⟩, rules := [{ kind := .purpose, who := "the corporation", what := "foster development of and access to amateur athletic facilities", quote := "to foster the development of and" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220503», "10", some 11⟩, rules := [{ kind := .purpose, who := "the corporation", what := "provide and coordinate technical information on sports training and performance", quote := "to provide and coordinate technical information" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220503», "11", some 12⟩, rules := [{ kind := .purpose, who := "the corporation", what := "encourage and support research and information on sports medicine", quote := "to encourage and support research, development" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220503», "12", some 13⟩, rules := [{ kind := .purpose, who := "the corporation", what := "encourage and provide assistance to amateur athletic activities for women", quote := "to encourage and provide assistance to" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220503», "13", some 14⟩, rules := [{ kind := .purpose, who := "the corporation", what := "encourage and assist amateur athletic programs for athletes with disabilities", quote := "to encourage and provide assistance to" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220503», "14", some 15⟩, rules := [{ kind := .purpose, who := "the corporation", what := "encourage and assist minority amateur athletes to elicit participation", quote := "to encourage and provide assistance to" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220503», "15", some 16⟩, rules := [{ kind := .purpose, who := "the corporation", what := "promote a safe environment in sports free from abuse", quote := "to promote a safe environment in" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220503», "16", some 17⟩, rules := [{ kind := .purpose, who := "the corporation", what := "oversee national governing bodies regarding compliance with corporation policies", refs := [⟨UsLaw.Usc.T36.«s220503», "15", some 16⟩], quote := "to effectively oversee the national governing" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+      { loc := ⟨UsLaw.Usc.T36.«s40502», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40502», "1", some 0⟩, rules := [{ kind := .purpose, who := "the corporation", what := "form bond among Medal of Honor holders", quote := "form a bond of friendship and" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40502», "2", some 1⟩, rules := [{ kind := .purpose, who := "the corporation", what := "protect, uphold, and preserve medal dignity and honor", quote := "protect, uphold, and preserve the" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40502», "3", some 2⟩, rules := [{ kind := .purpose, who := "the corporation", what := "protect name and holders of medal from exploitation", quote := "protect the name of the medal" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40502», "4", some 3⟩, rules := [{ kind := .purpose, who := "the corporation", what := "provide aid to recipients, widows, or children", quote := "provide appropriate aid to all persons" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40502», "5", some 4⟩, rules := [{ kind := .purpose, who := "the corporation", what := "serve country in peace and war", quote := "serve our country in peace as" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40502», "6", some 5⟩, rules := [{ kind := .purpose, who := "the corporation", what := "inspire and stimulate youth to become worthy citizens", quote := "inspire and stimulate our youth to" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40502», "7", some 6⟩, rules := [{ kind := .purpose, who := "the corporation", what := "foster and perpetuate Americanism", quote := "foster and perpetuate Americanism" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s220504 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s220504»,
+noncomputable def c_s40503 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s40503»,
     items := [
-      { loc := ⟨UsLaw.Usc.T36.«s220504», "a", some 0⟩, rules := [{ kind := .effect, who := "membership in the corporation", what := "be available only to national governing bodies as provided", quote := "membership shall be available only to" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220504», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220504», "b/1", some 2⟩, rules := [{ kind := .duty, who := "the corporation", what := "maintain provisions for reasonable representation of national governing bodies", refs := [⟨UsLaw.Usc.T36.«s220504», "b", some 1⟩], quote := "national governing bodies, including through provisions" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220504», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220504», "b/2/A", some 4⟩, rules := [{ kind := .duty, who := "the corporation", what := "establish and maintain an Athletes' Advisory Council", refs := [⟨UsLaw.Usc.T36.«s220504», "b", some 1⟩, ⟨UsLaw.Usc.T36.«s220504», "b/2", some 3⟩], quote := "establish and maintain an Athletes’ Advisory" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220504», "b/2/B", some 5⟩, rules := [{ kind := .duty, who := "the corporation", what := "ensure Athletes' Advisory Council chair or designee holds voting power", refs := [⟨UsLaw.Usc.T36.«s220504», "b", some 1⟩, ⟨UsLaw.Usc.T36.«s220504», "b/2", some 3⟩], quote := "ensure that the chair of the" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220504», "b/2/C", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220504», "b/2/C/i", some 7⟩, rules := [{ kind := .duty, who := "the corporation", what := "require at least 1/3 of board be amateur athletes", amt := ">= 1/3", refs := [⟨UsLaw.Usc.T36.«s220504», "b", some 1⟩, ⟨UsLaw.Usc.T36.«s220504», "b/2", some 3⟩], quote := "not less than ⅓ of the" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220504», "b/2/C/ii", some 8⟩, rules := [{ kind := .duty, who := "the corporation", what := "require at least 20 percent of board be qualifying athletes", amt := ">= 20%", refs := [⟨UsLaw.Usc.T36.«s220504», "b", some 1⟩, ⟨UsLaw.Usc.T36.«s220504», "b/2", some 3⟩, ⟨UsLaw.Usc.T36.«s220504», "b/2/C/ii/I", some 9⟩, ⟨UsLaw.Usc.T36.«s220504», "b/2/C/ii/II", some 10⟩], quote := "not less than 20 percent of" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220504», "b/2/C/ii/I", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220504», "b/2/C/ii/II", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220504», "b/2/D", some 11⟩, rules := [{ kind := .duty, who := "the corporation", what := "ensure athlete membership and voting power is at least 1/3", amt := ">= 1/3", refs := [⟨UsLaw.Usc.T36.«s220504», "b", some 1⟩, ⟨UsLaw.Usc.T36.«s220504», "b/2", some 3⟩], quote := "ensure that the membership and voting" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220504», "b/3", some 12⟩, rules := [{ kind := .duty, who := "the corporation", what := "maintain provisions for representation of qualifying amateur sports organizations", refs := [⟨UsLaw.Usc.T36.«s220504», "b", some 1⟩], quote := "amateur sports organizations that conduct a" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220504», "b/4", some 13⟩, rules := [{ kind := .duty, who := "the corporation", what := "maintain provisions for representation of non-affiliated public interest individuals", refs := [⟨UsLaw.Usc.T36.«s220504», "b", some 1⟩], quote := "individuals not affiliated or associated with" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220504», "c", some 14⟩, rules := [{ kind := .prohibition, who := "athlete representing athletes", what := "not be employed by or exercise decision-making for Center", when := "2 years after representation ceases", refs := [⟨UsLaw.Usc.T36.«s220504», "b/2", some 3⟩], quote := "shall not be employed by the" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220504», "d", some 15⟩, rules := [{ kind := .duty, who := "the corporation", what := "include in bylaws description of membership certification requirements", quote := "The bylaws of the corporation shall" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+      { loc := ⟨UsLaw.Usc.T36.«s40503», "a", some 0⟩, rules := [{ kind := .right, who := "Medal of Honor recipient", what := "eligible for membership in corporation", quote := "awarded the Medal of Honor as" },
+        { kind := .prohibition, who := "the corporation", what := "grant honorary membership", quote := "honorary membership may not be granted" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40503», "b", some 1⟩, rules := [{ kind := .right, who := "member", what := "one vote in person or by proxy", quote := "Each member has one vote on" }] }],
+    worded := [some 0, some 1] }
 
-noncomputable def c_s220505 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s220505»,
+noncomputable def c_s40504 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s40504»,
     items := [
-      { loc := ⟨UsLaw.Usc.T36.«s220505», "a", some 0⟩, rules := [{ kind := .duty, who := "the corporation", what := "adopt a constitution and bylaws", quote := "The corporation shall adopt a constitution" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220505», "a/1", some 1⟩, rules := [{ kind := .duty, who := "the corporation", what := "publish notice of proposed constitutional amendment with required contents", refs := [⟨UsLaw.Usc.T36.«s220505», "a", some 0⟩, ⟨UsLaw.Usc.T36.«s220505», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T36.«s220505», "a/1/B", some 3⟩, ⟨UsLaw.Usc.T36.«s220505», "a/1/C", some 4⟩, ⟨UsLaw.Usc.T36.«s220505», "a/2", some 5⟩], quote := "publishes, in its principal publication, a" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220505», "a/1/A", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220505», "a/1/B", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220505», "a/1/C", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220505», "a/2", some 5⟩, rules := [{ kind := .duty, who := "the corporation", what := "give opportunity to submit written comments for at least 60 days", amt := ">= 60 days", refs := [⟨UsLaw.Usc.T36.«s220505», "a", some 0⟩], quote := "gives all interested persons an opportunity" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220505», "b", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220505», "b/1", some 7⟩, rules := [{ kind := .power, who := "the corporation", what := "adopt and alter a corporate seal", refs := [⟨UsLaw.Usc.T36.«s220505», "b", some 6⟩], quote := "adopt and alter a corporate seal" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220505», "b/2", some 8⟩, rules := [{ kind := .power, who := "the corporation", what := "establish and maintain offices", refs := [⟨UsLaw.Usc.T36.«s220505», "b", some 6⟩], quote := "establish and maintain offices to conduct" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220505», "b/3", some 9⟩, rules := [{ kind := .power, who := "the corporation", what := "make contracts", refs := [⟨UsLaw.Usc.T36.«s220505», "b", some 6⟩], quote := "make contracts" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220505», "b/4", some 10⟩, rules := [{ kind := .power, who := "the corporation", what := "accept gifts, legacies, and devises", refs := [⟨UsLaw.Usc.T36.«s220505», "b", some 6⟩], quote := "accept gifts, legacies, and devises" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220505», "b/5", some 11⟩, rules := [{ kind := .power, who := "the corporation", what := "acquire, own, lease, encumber, and transfer property", refs := [⟨UsLaw.Usc.T36.«s220505», "b", some 6⟩], quote := "acquire, own, lease, encumber, and" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220505», "b/6", some 12⟩, rules := [{ kind := .power, who := "the corporation", what := "borrow money, issue debt instruments, and grant security interests", refs := [⟨UsLaw.Usc.T36.«s220505», "b", some 6⟩], quote := "borrow money, issue instruments of indebtedness" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220505», "b/7", some 13⟩, rules := [{ kind := .power, who := "the corporation", what := "publish a magazine, newspaper, and other publications", refs := [⟨UsLaw.Usc.T36.«s220505», "b", some 6⟩], quote := "publish a magazine, newspaper, and other" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220505», "b/8", some 14⟩, rules := [{ kind := .power, who := "the corporation", what := "approve and revoke membership in the corporation", refs := [⟨UsLaw.Usc.T36.«s220505», "b", some 6⟩], quote := "approve and revoke membership in the" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220505», "b/9", some 15⟩, rules := [{ kind := .power, who := "the corporation", what := "sue and be sued and remove qualifying actions to federal court", refs := [⟨UsLaw.Usc.T36.«s220505», "b", some 6⟩], quote := "sue and be sued, except that" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220505», "b/10", some 16⟩, rules := [{ kind := .power, who := "the corporation", what := "do any other act necessary and proper for corporate purposes", refs := [⟨UsLaw.Usc.T36.«s220505», "b", some 6⟩], quote := "do any other act necessary and" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220505», "c", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220505», "c/1", some 18⟩, rules := [{ kind := .power, who := "the corporation", what := "serve as coordinating body for international amateur athletic activity", refs := [⟨UsLaw.Usc.T36.«s220505», "c", some 17⟩], quote := "serve as the coordinating body for" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220505», "c/2", some 19⟩, rules := [{ kind := .power, who := "the corporation", what := "represent the United States in relations with international committees", refs := [⟨UsLaw.Usc.T36.«s220505», "c", some 17⟩], quote := "represent the United States as its" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220505», "c/3", some 20⟩, rules := [{ kind := .power, who := "the corporation", what := "organize, finance, and control US representation in specified Games", refs := [⟨UsLaw.Usc.T36.«s220505», "c", some 17⟩], quote := "organize, finance, and control the representation" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220505», "c/4", some 21⟩, rules := [{ kind := .power, who := "the corporation", what := "certify national governing bodies for sports in specified Games", refs := [⟨UsLaw.Usc.T36.«s220505», "c", some 17⟩], quote := "certify national governing bodies for any" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220505», "c/5", some 22⟩, rules := [{ kind := .power, who := "the corporation", what := "facilitate resolution of conflicts or disputes involving members and participants", refs := [⟨UsLaw.Usc.T36.«s220505», "c", some 17⟩], quote := "facilitate, through orderly and effective administrative" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220505», "c/6", some 23⟩, rules := [{ kind := .power, who := "the corporation", what := "provide financial assistance to non-profit organizations or associations", refs := [⟨UsLaw.Usc.T36.«s220505», "c", some 17⟩], quote := "provide financial assistance to any organization" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220505», "d", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220505», "d/1", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220505», "d/1/A", some 26⟩, rules := [{ kind := .duty, who := "the corporation", what := "adopt and enforce procedures to immediately report minor child abuse", refs := [⟨UsLaw.Usc.T36.«s220505», "d/1", some 25⟩], quote := "to immediately report to law enforcement" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220505», "d/1/B", some 27⟩, rules := [{ kind := .duty, who := "the corporation", what := "ensure each national governing body has immediate child abuse reporting", refs := [⟨UsLaw.Usc.T36.«s220505», "d/1", some 25⟩, ⟨UsLaw.Usc.T36.«s220505», "d/1/B/i", some 28⟩, ⟨UsLaw.Usc.T36.«s220505», "d/1/B/ii", some 29⟩, ⟨UsLaw.Usc.T36.«s220541», "a/1/C", some 4⟩, ⟨UsLaw.Usc.T36.«s220542», "a/2/A", some 3⟩], quote := "to ensure that each national governing" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220505», "d/1/B/i", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220505», "d/1/B/ii", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220505», "d/1/C", some 30⟩, rules := [{ kind := .duty, who := "the corporation", what := "ensure enforcement of temporary measures and sanctions issued by Center", refs := [⟨UsLaw.Usc.T36.«s220505», "d/1", some 25⟩], quote := "to ensure that each national governing" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220505», "d/1/D", some 31⟩, rules := [{ kind := .duty, who := "the corporation", what := "ensure equivalent and nondiscriminatory compensation and benefits for athletes", refs := [⟨UsLaw.Usc.T36.«s220505», "d/1", some 25⟩, ⟨UsLaw.Usc.T36.«s220505», "d/1/D/i", some 32⟩, ⟨UsLaw.Usc.T36.«s220505», "d/1/D/ii", some 33⟩], quote := "equivalent and nondiscriminatory compensation, wages, benefits" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220505», "d/1/D/i", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220505», "d/1/D/ii", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220505», "d/2", some 34⟩, rules := [{ kind := .duty, who := "the corporation", what := "advocate to international sports bodies to equalize support for athletes", refs := [⟨UsLaw.Usc.T36.«s220505», "d", some 24⟩], quote := "The corporation shall take all reasonable" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220505», "d/3", some 35⟩, rules := [{ kind := .effect, who := "subsection (d)", what := "not preempt or abrogate corporation's duty of care under law", refs := [⟨UsLaw.Usc.T36.«s220505», "d", some 24⟩], quote := "Nothing in this subsection shall be" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35] }
+      { loc := ⟨UsLaw.Usc.T36.«s40504», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40504», "a/1", some 1⟩, rules := [{ kind := .establishment, who := "board of directors", what := "governing body exercising corporate powers", quote := "board of directors is the governing" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40504», "a/2", some 2⟩, rules := [{ kind := .effect, who := "directors", what := "number, election, and term in bylaws", amt := "at least 9 directors", quote := "board shall have at least 9" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40504», "a/3", some 3⟩, rules := [{ kind := .duty, who := "board of directors", what := "meet at least annually", quote := "board shall meet at least annually" },
+        { kind := .right, who := "director", what := "one vote on board decisions", quote := "Each director has one vote on" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40504», "a/4", some 4⟩, rules := [{ kind := .effect, who := "president of the corporation", what := "chairman of the board", quote := "president of the corporation is the" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40504», "b", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40504», "b/1", some 6⟩, rules := [{ kind := .establishment, who := "officers", what := "specified officers provided in bylaws", quote := "officers of the corporation are a" },
+        { kind := .permission, who := "secretary and treasurer", what := "offices may be combined and held by one person", quote := "offices of secretary and treasurer may" },
+        { kind := .effect, who := "combined secretary and treasurer", what := "has only one vote as director", quote := "combined offices has only one vote" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40504», "b/2", some 7⟩, rules := [{ kind := .effect, who := "officers", what := "election, term, duties, and powers in bylaws", quote := "manner of election, term of office" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
 
-noncomputable def c_s220506 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s220506»,
+noncomputable def c_s40505 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s40505»,
     items := [
-      { loc := ⟨UsLaw.Usc.T36.«s220506», "a", some 0⟩, rules := [{ kind := .right, who := "the corporation", what := "have exclusive right to use specified names, symbols, and words", exc := ["d"], refs := [⟨UsLaw.Usc.T36.«s220506», "a/1", some 1⟩, ⟨UsLaw.Usc.T36.«s220506», "a/2", some 2⟩, ⟨UsLaw.Usc.T36.«s220506», "a/3", some 3⟩, ⟨UsLaw.Usc.T36.«s220506», "a/4", some 4⟩], quote := "the corporation has the exclusive right" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220506», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220506», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220506», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220506», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220506», "b", some 5⟩, rules := [{ kind := .power, who := "the corporation", what := "authorize contributors and suppliers to use trade name, trademark, or symbols", quote := "The corporation may authorize contributors and" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220506», "c", some 6⟩, rules := [{ kind := .power, who := "the corporation", what := "file civil action for trademark remedies for unauthorized uses", exc := ["d"], refs := [⟨UsLaw.Usc.T36.«s220506», "c/1", some 7⟩, ⟨UsLaw.Usc.T36.«s220506», "c/2", some 8⟩, ⟨UsLaw.Usc.T36.«s220506», "c/3", some 9⟩, ⟨UsLaw.Usc.T36.«s220506», "c/4", some 10⟩], quote := "the corporation may file a civil" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220506», "c/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220506», "c/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220506», "c/3", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220506», "c/4", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220506», "d", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220506», "d/1", some 12⟩, rules := [{ kind := .exemption, who := "person using emblem or words", what := "continue lawful use for same purpose, goods, or services", cond := ["used for lawful purpose before September 21, 1950"], refs := [⟨UsLaw.Usc.T36.«s220506», "a/3", some 3⟩, ⟨UsLaw.Usc.T36.«s220506», "a/4", some 4⟩], quote := "is not prohibited by this section" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220506», "d/2", some 13⟩, rules := [{ kind := .exemption, who := "person using words, trademark, or sign", what := "continue lawful use for same purpose, goods, or services", cond := ["used by person or assignor before September 21, 1950"], refs := [⟨UsLaw.Usc.T36.«s220506», "a/4", some 4⟩, ⟨UsLaw.Usc.T36.«s220506», "c/4", some 10⟩], quote := "is not prohibited by this section" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220506», "d/3", some 14⟩, rules := [{ kind := .permission, who := "person", what := "use word Olympic to identify business, goods, or services", cond := ["d/3/A", "d/3/B", "d/3/C"], refs := [⟨UsLaw.Usc.T36.«s220506», "d/3/A", some 15⟩, ⟨UsLaw.Usc.T36.«s220506», "d/3/B", some 16⟩, ⟨UsLaw.Usc.T36.«s220506», "d/3/C", some 17⟩], quote := "Use of the word “Olympic” to" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220506», "d/3/A", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220506», "d/3/B", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220506», "d/3/C", some 17⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+      { loc := ⟨UsLaw.Usc.T36.«s40505», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40505», "1", some 0⟩, rules := [{ kind := .power, who := "the corporation", what := "adopt and amend constitution and bylaws", quote := "adopt and amend a constitution and" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40505», "2", some 1⟩, rules := [{ kind := .power, who := "the corporation", what := "adopt and alter corporate seal", quote := "adopt and alter a corporate seal" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40505», "3", some 2⟩, rules := [{ kind := .power, who := "the corporation", what := "choose officers, managers, and agents", quote := "choose officers, managers, and agents as" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40505», "4", some 3⟩, rules := [{ kind := .power, who := "the corporation", what := "charge and collect membership dues", quote := "charge and collect membership dues" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40505», "5", some 4⟩, rules := [{ kind := .power, who := "the corporation", what := "make contracts", quote := "make contracts" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40505», "6", some 5⟩, rules := [{ kind := .power, who := "the corporation", what := "acquire, own, lease, encumber, and transfer property", quote := "acquire, own, lease, encumber, and" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40505», "7", some 6⟩, rules := [{ kind := .power, who := "the corporation", what := "borrow money, issue indebtedness, grant security interests", quote := "borrow money, issue instruments of" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40505», "8", some 7⟩, rules := [{ kind := .power, who := "the corporation", what := "sue and be sued", quote := "sue and be sued" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40505», "9", some 8⟩, rules := [{ kind := .power, who := "the corporation", what := "do other acts necessary and proper", quote := "do any other act necessary and" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
-noncomputable def c_s220507 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s220507»,
+noncomputable def c_s40506 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s40506»,
     items := [
-      { loc := ⟨UsLaw.Usc.T36.«s220507», "a", some 0⟩, rules := [{ kind := .prohibition, who := "the corporation", what := "not engage in business for profit or issue stock", quote := "The corporation may not engage in" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220507», "b", some 1⟩, rules := [{ kind := .duty, who := "the corporation", what := "be nonpolitical and not promote any candidate for public office", quote := "The corporation shall be nonpolitical and" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220507», "c", some 2⟩, rules := [{ kind := .duty, who := "the corporation", what := "develop policies prohibiting assisting sexual misconduct offenders in job search", quote := "The corporation shall develop 1 or" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220507», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220507», "d/1", some 4⟩, rules := [{ kind := .duty, who := "the corporation", what := "establish policy not to disperse withheld pay until cleared", refs := [⟨UsLaw.Usc.T36.«s220507», "d", some 3⟩], quote := "not to disperse bonus or severance" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220507», "d/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220507», "d/2/A", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220507», "d/2/A/i", some 7⟩, rules := [{ kind := .effect, who := "individual violating corporation policies", what := "lose entitlement to withheld bonus or severance pay", refs := [⟨UsLaw.Usc.T36.«s220507», "d", some 3⟩, ⟨UsLaw.Usc.T36.«s220507», "d/2", some 5⟩, ⟨UsLaw.Usc.T36.«s220507», "d/2/A", some 6⟩], quote := "the individual is no longer entitled" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220507», "d/2/A/ii", some 8⟩, rules := [{ kind := .power, who := "compensation committee of the corporation", what := "reduce or cancel withheld bonus or severance pay", refs := [⟨UsLaw.Usc.T36.«s220507», "d", some 3⟩, ⟨UsLaw.Usc.T36.«s220507», "d/2", some 5⟩, ⟨UsLaw.Usc.T36.«s220507», "d/2/A", some 6⟩], quote := "the compensation committee of the corporation" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220507», "d/2/B", some 9⟩, rules := [{ kind := .duty, who := "ethics committee", what := "investigate individual who is subject of criminal investigation", refs := [⟨UsLaw.Usc.T36.«s220507», "d", some 3⟩, ⟨UsLaw.Usc.T36.«s220507», "d/2", some 5⟩], quote := "the ethics committee shall investigate the" }] }],
+      { loc := ⟨UsLaw.Usc.T36.«s40506», "a", some 0⟩, rules := [{ kind := .prohibition, who := "the corporation", what := "issue stock or declare or pay dividend", quote := "may not issue stock or declare" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40506», "b", some 1⟩, rules := [{ kind := .prohibition, who := "corporation, director, or officer", what := "contribute to political activity or influence legislation", quote := "contribute to, support, or participate in" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40506», "c", some 2⟩, rules := [{ kind := .prohibition, who := "the corporation", what := "distribute income or assets to director, officer, member", exc := ["expenses approved by board", "aid to recipients, widows, children"], refs := [⟨UsLaw.Usc.T36.«s40506», "c/1", some 3⟩, ⟨UsLaw.Usc.T36.«s40506», "c/2", some 4⟩], quote := "income or assets of the corporation" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40506», "c/1", some 3⟩, rules := [{ kind := .exemption, who := "corporation", what := "may pay approved expenses of officers", refs := [⟨UsLaw.Usc.T36.«s40506», "c", some 2⟩], quote := "expenses of officers of the corporation" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40506», "c/2", some 4⟩, rules := [{ kind := .exemption, who := "corporation", what := "may pay aid to Medal of Honor recipients, widows, or children", refs := [⟨UsLaw.Usc.T36.«s40506», "c", some 2⟩], quote := "appropriate aid to individuals to whom" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40506», "d", some 5⟩, rules := [{ kind := .prohibition, who := "the corporation", what := "make loan to director, officer, or employee", quote := "may not make a loan to" },
+        { kind := .penalty, who := "participating directors and officers", what := "jointly and severally liable for loan", cond := ["voting for, assenting, or participating"], quote := "jointly and severally liable to the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s40507 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s40507»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s40507», "", none⟩, rules := [{ kind := .duty, who := "the corporation", what := "maintain principal office in DC or board-decided place", quote := "principal office of the corporation shall" },
+        { kind := .permission, who := "the corporation", what := "conduct activities throughout States, territories, and possessions", quote := "may be conducted throughout the States" }] }],
+    worded := [none] }
+
+noncomputable def c_s40508 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s40508»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s40508», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40508», "a/1", some 1⟩, rules := [{ kind := .duty, who := "the corporation", what := "keep correct and complete records of account", quote := "correct and complete records of account" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40508», "a/2", some 2⟩, rules := [{ kind := .duty, who := "the corporation", what := "keep minutes of member, board, and committee proceedings", quote := "minutes of the proceedings of its" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40508», "a/3", some 3⟩, rules := [{ kind := .duty, who := "the corporation", what := "keep voting members record at principal office", quote := "record of the names and addresses" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40508», "b", some 4⟩, rules := [{ kind := .right, who := "voting member, agent, or attorney", what := "inspect corporate records for proper purpose", when := "at any reasonable time", quote := "may inspect the records of the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s40509 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s40509»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s40509», "", none⟩, rules := [{ kind := .duty, who := "the corporation", what := "maintain designated agent in DC for service", quote := "shall have a designated agent in" },
+        { kind := .effect, who := "notice to or service on agent", what := "notice to or service on corporation", quote := "Notice to or service on the" }] }],
+    worded := [none] }
+
+noncomputable def c_s40510 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s40510»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s40510», "a", some 0⟩, rules := [{ kind := .effect, who := "the corporation", what := "liable for acts of authorized officers and agents", quote := "liable for the acts of its" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40510», "b", some 1⟩, rules := [{ kind := .exemption, who := "member or private individual", what := "not liable for corporate obligations", quote := "not liable for the obligations of" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s40511 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s40511»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s40511», "", none⟩, rules := [{ kind := .duty, who := "board of directors", what := "distribute remaining assets compliant with bylaws", when := "on dissolution or final liquidation", quote := "shall be distributed as provided by" }] }],
+    worded := [none] }
+
+noncomputable def c_s40701 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s40701»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s40701», "a", some 0⟩, rules := [{ kind := .establishment, who := "Corporation for the Promotion of Rifle Practice and Firearms Safety", what := "federally chartered corporation", quote := "is a federally chartered corporation" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40701», "b", some 1⟩, rules := [{ kind := .effect, who := "the corporation", what := "private corporation and not US Government instrumentality", quote := "private corporation, not a department, agency" },
+        { kind := .effect, who := "corporate officer or employee", what := "not an officer or employee of US Government", quote := "not an officer or employee of" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s40702 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s40702»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s40702», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40702», "a/1", some 1⟩, rules := [{ kind := .effect, who := "board of directors", what := "is the governing body of the corporation", quote := "is the governing body of" },
+        { kind := .power, who := "board of directors", what := "may adopt bylaws, policies, and procedures", quote := "may adopt bylaws, policies, and procedures" },
+        { kind := .power, who := "board of directors", what := "may take actions necessary for management and operation", quote := "may take any other action that" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40702», "a/2", some 2⟩, rules := [{ kind := .duty, who := "the board", what := "must have at least 9 directors", quote := "shall have at least 9 directors" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40702», "a/3", some 3⟩, rules := [{ kind := .effect, who := "director", what := "term of office is 2 years", quote := "term of office of a director" },
+        { kind := .permission, who := "director", what := "may be reappointed", quote := "may be reappointed" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40702», "a/4", some 4⟩, rules := [{ kind := .procedure, who := "remaining directors", what := "vacancy shall be filled by majority vote", quote := "shall be filled by a majority" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40702», "b", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40702», "b/1", some 6⟩, rules := [{ kind := .duty, who := "board of directors", what := "shall appoint the Director of Civilian Marksmanship", quote := "shall appoint the Director of Civilian" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40702», "b/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40702», "b/2/A", some 8⟩, rules := [{ kind := .duty, who := "Director of Civilian Marksmanship", what := "is responsible for daily operation of the corporation", refs := [⟨UsLaw.Usc.T36.«s40702», "b/2", some 7⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40702», "b/2/B", some 9⟩, rules := [{ kind := .duty, who := "Director of Civilian Marksmanship", what := "is responsible for duties under subchapter II", refs := [⟨UsLaw.Usc.T36.«s40702», "b/2", some 7⟩], quote := "the duties of the corporation under" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
 
-noncomputable def c_s220508 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s220508»,
+noncomputable def c_s40703 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s40703»,
     items := [
-      { loc := ⟨UsLaw.Usc.T36.«s220508», "", none⟩, rules := [{ kind := .duty, who := "the corporation", what := "maintain principal office and national headquarters in place decided by it", quote := "The corporation shall maintain its principal" },
-        { kind := .permission, who := "the corporation", what := "hold annual and special meetings in places decided by it", quote := "The corporation may hold its annual" }] }],
+      { loc := ⟨UsLaw.Usc.T36.«s40703», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40703», "1", some 0⟩, rules := [{ kind := .permission, who := "corporation", what := "may adopt, use, and alter corporate seal", quote := "adopt, use, and alter a corporate" },
+        { kind := .effect, who := "corporate seal", what := "shall be judicially noticed", quote := "which shall be judicially noticed" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40703», "2", some 1⟩, rules := [{ kind := .permission, who := "corporation", what := "may make contracts", quote := "make contracts" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40703», "3", some 2⟩, rules := [{ kind := .permission, who := "corporation", what := "may acquire, own, lease, encumber, and transfer property", quote := "acquire, own, lease, encumber, and" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40703», "4", some 3⟩, rules := [{ kind := .permission, who := "corporation", what := "may incur and pay obligations", quote := "incur and pay obligations" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40703», "5", some 4⟩, rules := [{ kind := .permission, who := "corporation", what := "may charge fees to cover Program costs", quote := "charge fees to cover the corporation’s" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40703», "6", some 5⟩, rules := [{ kind := .permission, who := "corporation", what := "may do other necessary and proper acts", quote := "do any other act necessary and" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s40704 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s40704»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s40704», "a", some 0⟩, rules := [{ kind := .prohibition, who := "corporation", what := "may not operate for profit", quote := "may not operate for profit" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40704», "b", some 1⟩, rules := [{ kind := .prohibition, who := "corporation", what := "amounts collected under specified provisions only support Program", refs := [⟨UsLaw.Usc.T36.«s40703», "3", some 2⟩, ⟨UsLaw.Usc.T36.«s40703», "5", some 4⟩], quote := "may be used only to support" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s40705 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s40705»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s40705», "", none⟩, rules := [{ kind := .duty, who := "corporation", what := "must operate to qualify for section 501(c)(3) tax exemption", quote := "shall be operated in a manner" }] }],
     worded := [none] }
 
-noncomputable def c_s220509 : Coverage :=
-  { sec := UsLaw.Usc.T36.«s220509»,
+noncomputable def c_s40706 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s40706»,
     items := [
-      { loc := ⟨UsLaw.Usc.T36.«s220509», "a", some 0⟩, rules := [{ kind := .duty, who := "the corporation", what := "maintain dispute resolution provisions in its constitution and bylaws", quote := "shall establish and maintain provisions" },
-        { kind := .prohibition, who := "a court", what := "grant injunctive relief against the corporation", cond := ["within 21 days before games", "dispute involves athlete participation opportunity", "corporation provides timely sworn statement of inability"], quote := "a court shall not grant injunctive relief" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220509», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220509», "b/1", some 2⟩, rules := [{ kind := .duty, who := "the corporation", what := "hire and fund athlete ombudsman and support staff", quote := "corporation shall hire and provide salary" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220509», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220509», "b/2/A", some 4⟩, rules := [{ kind := .duty, who := "Office of the Athlete Ombuds", what := "provide free independent advice to athletes on specified rules", refs := [⟨UsLaw.Usc.T36.«s220509», "b/2", some 3⟩], quote := "provide independent advice to athletes at no cost" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220509», "b/2/B", some 5⟩, rules := [{ kind := .duty, who := "Office of the Athlete Ombuds", what := "assist in the resolution of athlete concerns", refs := [⟨UsLaw.Usc.T36.«s220509», "b/2", some 3⟩], quote := "assist in the resolution of athlete concerns" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220509», "b/2/C", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220509», "b/2/C/i", some 7⟩, rules := [{ kind := .duty, who := "Office of the Athlete Ombuds", what := "provide independent advice to athletes regarding the Center", refs := [⟨UsLaw.Usc.T36.«s220509», "b/2", some 3⟩, ⟨UsLaw.Usc.T36.«s220509», "b/2/C", some 6⟩], quote := "the role, responsibility, authority, and jurisdiction" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220509», "b/2/C/ii", some 8⟩, rules := [{ kind := .duty, who := "Office of the Athlete Ombuds", what := "provide independent advice to athletes regarding engaging legal counsel", refs := [⟨UsLaw.Usc.T36.«s220509», "b/2", some 3⟩, ⟨UsLaw.Usc.T36.«s220509», "b/2/C", some 6⟩], quote := "the relative value of engaging legal counsel" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220509», "b/2/D", some 9⟩, rules := [{ kind := .duty, who := "Office of the Athlete Ombuds", what := "report regularly to the Athletes’ Advisory Council", refs := [⟨UsLaw.Usc.T36.«s220509», "b/2", some 3⟩], quote := "report to the Athletes’ Advisory Council" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220509», "b/3", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220509», "b/3/A", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220509», "b/3/A/i", some 12⟩, rules := [{ kind := .duty, who := "Athletes’ Advisory Council", what := "provide executive director 1 qualified name for athlete ombudsman", refs := [⟨UsLaw.Usc.T36.«s220509», "b/3/A", some 11⟩], quote := "shall provide the corporation’s executive director" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220509», "b/3/A/ii", some 13⟩, rules := [{ kind := .duty, who := "corporation executive director", what := "immediately transmit recommended ombudsman nominee to executive committee", refs := [⟨UsLaw.Usc.T36.«s220509», "b/3/A", some 11⟩], quote := "shall immediately transmit the name" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220509», "b/3/A/iii", some 14⟩, rules := [{ kind := .power, who := "corporation executive committee", what := "hire or not hire ombudsman nominee after considering advice", refs := [⟨UsLaw.Usc.T36.«s220509», "b/3/A", some 11⟩], quote := "shall hire or not hire such person" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220509», "b/3/B", some 15⟩, rules := [{ kind := .procedure, who := "the corporation", what := "follow nomination and hiring procedures timely upon ombudsman vacancy", refs := [⟨UsLaw.Usc.T36.«s220509», "b/3", some 10⟩], quote := "procedure set forth in this paragraph shall" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220509», "b/3/C", some 16⟩, rules := [{ kind := .permission, who := "the corporation", what := "terminate ombudsman employment", cond := ["complies with policies", "recommended by director or Council", "considers Council advice"], refs := [⟨UsLaw.Usc.T36.«s220509», "b/3/C/i", some 17⟩, ⟨UsLaw.Usc.T36.«s220509», "b/3/C/ii", some 18⟩, ⟨UsLaw.Usc.T36.«s220509», "b/3/C/iii", some 19⟩], quote := "may terminate the employment of an individual" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220509», "b/3/C/i", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220509», "b/3/C/ii", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220509», "b/3/C/iii", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220509», "b/4", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220509», "b/4/A", some 21⟩, rules := [{ kind := .duty, who := "Office of the Athlete Ombuds", what := "maintain official confidential communications in confidence", exc := ["/us/usc/t36/s220509/b/4/B", "/us/usc/t36/s220509/b/4/D"], quote := "shall maintain as confidential any information" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220509», "b/4/B", some 22⟩, rules := [{ kind := .permission, who := "Office of the Athlete Ombuds", what := "disclose confidential information to resolve dispute with party permission", refs := [⟨UsLaw.Usc.T36.«s220509», "b/4/A", some 21⟩], quote := "may disclose information described in subparagraph (A)" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220509», "b/4/C", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220509», "b/4/C/i", some 24⟩, rules := [{ kind := .exemption, who := "ombudsman and Office staff", what := "not be compelled to testify or produce evidence", quote := "shall not be compelled to testify" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220509», "b/4/C/ii", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220509», "b/4/C/ii/I", some 26⟩, rules := [{ kind := .effect, who := "Office work product", what := "is confidential", exc := ["/us/usc/t36/s220509/b/4/D"], refs := [⟨UsLaw.Usc.T36.«s220509», "b/4/C/ii", some 25⟩], quote := "shall be confidential" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220509», "b/4/C/ii/II", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220509», "b/4/C/ii/II/aa", some 28⟩, rules := [{ kind := .effect, who := "Office work product", what := "not subject to legal compulsion", exc := ["/us/usc/t36/s220509/b/4/D"], refs := [⟨UsLaw.Usc.T36.«s220509», "b/4/C/ii", some 25⟩], quote := "subject to discovery, subpoena, or any other" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220509», "b/4/C/ii/II/bb", some 29⟩, rules := [{ kind := .effect, who := "Office work product", what := "inadmissible as evidence in judicial or administrative proceeding", exc := ["/us/usc/t36/s220509/b/4/D"], refs := [⟨UsLaw.Usc.T36.«s220509», "b/4/C/ii", some 25⟩], quote := "admissible as evidence in a judicial" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220509», "b/4/D", some 30⟩, rules := [{ kind := .exemption, who := "confidential information", what := "confidentiality requirements do not apply to specified situations", refs := [⟨UsLaw.Usc.T36.«s220509», "b/4/D/i", some 31⟩, ⟨UsLaw.Usc.T36.«s220509», "b/4/D/ii", some 32⟩, ⟨UsLaw.Usc.T36.«s220509», "b/4/D/iii", some 33⟩, ⟨UsLaw.Usc.T36.«s220509», "b/4/D/iv", some 34⟩], quote := "confidentiality requirements under this paragraph shall not" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220509», "b/4/D/i", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220509», "b/4/D/ii", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220509», "b/4/D/iii", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220509», "b/4/D/iv", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220509», "b/4/E", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220509», "b/4/E/i", some 36⟩, rules := [{ kind := .duty, who := "Office of the Athlete Ombuds", what := "publish confidentiality policy in Federal Register", when := "within 180 days of enactment", quote := "shall develop and publish in the Federal" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220509», "b/4/E/ii", some 37⟩, rules := [{ kind := .duty, who := "Office of the Athlete Ombuds", what := "distribute confidentiality policy to employees of NGBs and corporation", refs := [⟨UsLaw.Usc.T36.«s220509», "b/4/E/i", some 36⟩, ⟨UsLaw.Usc.T36.«s220509», "b/4/E/ii/I", some 38⟩, ⟨UsLaw.Usc.T36.«s220509», "b/4/E/ii/II", some 39⟩], quote := "shall distribute a copy of the policy" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220509», "b/4/E/ii/I", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220509», "b/4/E/ii/II", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220509», "b/4/E/iii", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220509», "b/4/E/iii/I", some 41⟩, rules := [{ kind := .duty, who := "each national governing body", what := "publish confidentiality policy on its website", refs := [⟨UsLaw.Usc.T36.«s220509», "b/4/E/i", some 36⟩], quote := "publish the policy developed under clause (i)" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220509», "b/4/E/iii/II", some 42⟩, rules := [{ kind := .duty, who := "each national governing body", what := "communicate availability of confidentiality policy to amateur athletes", refs := [⟨UsLaw.Usc.T36.«s220509», "b/4/E/i", some 36⟩], quote := "communicate to amateur athletes the availability" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220509», "b/5", some 43⟩, rules := [{ kind := .prohibition, who := "corporation personnel", what := "retaliate against athlete for contacting Office of Athlete Ombuds", quote := "No employee, contractor, agent, volunteer, or" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220509», "b/6", some 44⟩, rules := [{ kind := .prohibition, who := "corporation personnel", what := "prevent Office of Athlete Ombuds from carrying out duties", quote := "shall not prevent or prohibit the Office" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220509», "c", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220509», "c/1", some 46⟩, rules := [{ kind := .prohibition, who := "corporation and national governing bodies", what := "retaliate against protected individual for abuse or harassment communication", quote := "may not retaliate against any protected individual" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220509», "c/2", some 47⟩, rules := [{ kind := .duty, who := "corporation or national governing body", what := "terminate or suspend without pay employee found to have retaliated", cond := ["corporation finds employee retaliated"], quote := "shall immediately terminate the employment of, or" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220509», "c/3", some 48⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s220509», "c/3/A", some 49⟩, rules := [{ kind := .power, who := "the corporation", what := "award damages and attorney fees to retaliated-against protected individual", quote := "corporation may award damages, including damages" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s220509», "c/3/B", some 50⟩, rules := [{ kind := .power, who := "the corporation", what := "demand reimbursement from retaliating national governing body for damages paid", refs := [⟨UsLaw.Usc.T36.«s220509», "c/3/A", some 49⟩], quote := "corporation may demand reimbursement from the national" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50] }
+      { loc := ⟨UsLaw.Usc.T36.«s40706», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40706», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Secretary of the Army", what := "title and right to possess Anniston firearms vest on dissolution", when := "on dissolution of the corporation", refs := [⟨UsLaw.Usc.T36.«s40706», "a", some 0⟩], quote := "title to the following items" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40706», "a/2", some 2⟩, rules := [{ kind := .effect, who := "Secretary of the Army", what := "title and right to possess corporate M-16 rifles vest", when := "on dissolution of the corporation", refs := [⟨UsLaw.Usc.T36.«s40706», "a", some 0⟩], quote := "M–16 rifles under control of" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40706», "a/3", some 3⟩, rules := [{ kind := .effect, who := "Secretary of the Army", what := "title and right to possess received trophies vests", when := "on dissolution of the corporation", refs := [⟨UsLaw.Usc.T36.«s40706», "a", some 0⟩], quote := "Trophies received from the National Board" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40706», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40706», "b/1", some 5⟩, rules := [{ kind := .permission, who := "corporation", what := "may distribute other assets to qualifying tax-exempt organizations", when := "on dissolution of the corporation", refs := [⟨UsLaw.Usc.T36.«s40706», "b/1/A", some 6⟩, ⟨UsLaw.Usc.T36.«s40706», "b/1/B", some 7⟩], quote := "may be distributed to an organization" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40706», "b/1/A", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40706», "b/1/B", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40706», "b/2", some 8⟩, rules := [{ kind := .prohibition, who := "corporation", what := "may not distribute assets under this subsection to individuals", refs := [⟨UsLaw.Usc.T36.«s40706», "b/1", some 5⟩], quote := "may not be distributed to an" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40706», "c", some 9⟩, rules := [{ kind := .procedure, who := "corporation", what := "undistributed assets must be sold and proceeds deposited in Treasury", when := "on dissolution of the corporation", refs := [⟨UsLaw.Usc.T36.«s40706», "a", some 0⟩, ⟨UsLaw.Usc.T36.«s40706», "b", some 4⟩], quote := "shall be sold and the proceeds" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
 
-noncomputable def all : List Coverage := [c_s170308, c_s170309, c_s170310, c_s170311, c_s170312, c_s170313, c_s170501, c_s170502, c_s170503, c_s170504, c_s170505, c_s170506, c_s170507, c_s170508, c_s170509, c_s170510, c_s170511, c_s170512, c_s190101, c_s190102, c_s190103, c_s190104, c_s190105, c_s190106, c_s190107, c_s190108, c_s190109, c_s190110, c_s190111, c_s190112, c_s190301, c_s190302, c_s190303, c_s190304, c_s190305, c_s190306, c_s190307, c_s190308, c_s190309, c_s190310, c_s190311, c_s190312, c_s190313, c_s200101, c_s200102, c_s200103, c_s200104, c_s200105, c_s200106, c_s200301, c_s200302, c_s200303, c_s200304, c_s200305, c_s200306, c_s200307, c_s200308, c_s200309, c_s200310, c_s200311, c_s200312, c_s200313, c_s210101, c_s210102, c_s210103, c_s210104, c_s210105, c_s210106, c_s210107, c_s210301, c_s210302, c_s210303, c_s210304, c_s210305, c_s210306, c_s210307, c_s210308, c_s210309, c_s210310, c_s210311, c_s210312, c_s210313, c_s220101, c_s220102, c_s220103, c_s220104, c_s220105, c_s220106, c_s220107, c_s220108, c_s220109, c_s220110, c_s220111, c_s220112, c_s220113, c_s220114, c_s220301, c_s220302, c_s220303, c_s220304, c_s220305, c_s220306, c_s220307, c_s220308, c_s220309, c_s220310, c_s220311, c_s220312, c_s220313, c_s220314, c_s220315, c_s220501, c_s220502, c_s220503, c_s220504, c_s220505, c_s220506, c_s220507, c_s220508, c_s220509]
+noncomputable def c_s40707 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s40707»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s40707», "", none⟩, rules := [{ kind := .exemption, who := "corporation", what := "audit requirements of referenced section do not apply", quote := "do not apply to the corporation" }] }],
+    worded := [none] }
+
+noncomputable def c_s40721 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s40721»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s40721», "", none⟩, rules := [{ kind := .duty, who := "corporation", what := "shall supervise and control Civilian Marksmanship Program", quote := "shall supervise and control the Civilian" }] }],
+    worded := [none] }
+
+noncomputable def c_s40722 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s40722»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s40722», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40722», "1", some 0⟩, rules := [{ kind := .purpose, who := "Civilian Marksmanship Program", what := "instruct citizens of the United States in marksmanship", quote := "to instruct citizens of the United" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40722», "2", some 1⟩, rules := [{ kind := .purpose, who := "Civilian Marksmanship Program", what := "promote practice and safety in firearms use", quote := "promote practice and safety in the" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40722», "3", some 2⟩, rules := [{ kind := .purpose, who := "Civilian Marksmanship Program", what := "conduct competitions and award trophies, prizes, and insignia", quote := "conduct competitions in the use of" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40722», "4", some 3⟩, rules := [{ kind := .purpose, who := "Civilian Marksmanship Program", what := "secure and account for corporate firearms, ammunition, and equipment", quote := "secure and account for firearms, ammunition" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40722», "5", some 4⟩, rules := [{ kind := .purpose, who := "Civilian Marksmanship Program", what := "issue, loan, or sell firearms, ammunition, and supplies", refs := [⟨UsLaw.Usc.T36.«s40731», "", none⟩, ⟨UsLaw.Usc.T36.«s40732», "", none⟩], quote := "issue, loan, or sell firearms" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40722», "6", some 5⟩, rules := [{ kind := .purpose, who := "Civilian Marksmanship Program", what := "procure necessary supplies and services to carry out Program", quote := "procure necessary supplies and services to" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s40723 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s40723»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s40723», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40723», "a/1", some 1⟩, rules := [{ kind := .duty, who := "individual", what := "must certify non-felony, non-violation, and non-advocacy by affidavit", when := "before participating in corporate-sponsored activity", refs := [⟨UsLaw.Usc.T36.«s40723», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T36.«s40723», "a/1/B", some 3⟩, ⟨UsLaw.Usc.T36.«s40723», "a/1/C", some 4⟩], quote := "shall certify by affidavit, before" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40723», "a/1/A", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40723», "a/1/B", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40723», "a/1/C", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40723», "a/2", some 5⟩, rules := [{ kind := .power, who := "Director of Civilian Marksmanship", what := "may require law enforcement certification of non-conviction", quote := "may require an individual to provide" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40723», "b", some 6⟩, rules := [{ kind := .prohibition, who := "individual", what := "may not participate if convicted of felony or specified violation", refs := [⟨UsLaw.Usc.T36.«s40723», "b/1", some 7⟩, ⟨UsLaw.Usc.T36.«s40723», "b/2", some 8⟩], quote := "may not participate in an activity" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40723», "b/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40723», "b/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40723», "c", some 9⟩, rules := [{ kind := .power, who := "Director of Civilian Marksmanship", what := "may limit program participation for safety, security, or instruction quality", refs := [⟨UsLaw.Usc.T36.«s40723», "c/1", some 10⟩, ⟨UsLaw.Usc.T36.«s40723», "c/2", some 11⟩, ⟨UsLaw.Usc.T36.«s40723», "c/3", some 12⟩], quote := "may limit participation in the program" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40723», "c/1", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40723», "c/2", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40723», "c/3", some 12⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s40724 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s40724»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s40724», "", none⟩, rules := [{ kind := .duty, who := "corporation", what := "shall prioritize youth safety, training, and competition activities", quote := "shall give priority to activities that" }] }],
+    worded := [none] }
+
+noncomputable def c_s40725 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s40725»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s40725», "a", some 0⟩, rules := [{ kind := .procedure, who := "Secretary of the Army", what := "annual National Matches competition shall be held as prescribed", quote := "shall be held as prescribed by" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40725», "b", some 1⟩, rules := [{ kind := .effect, who := "National Matches", what := "are open to specified military, student, and civilian participants", quote := "The National Matches are open to" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40725», "c", some 2⟩, rules := [{ kind := .procedure, who := "Secretary of the Army", what := "small-arms firing school shall be held with National Matches", quote := "shall be held in connection with" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40725», "d", some 3⟩, rules := [{ kind := .procedure, who := "Secretary of the Army", what := "NRA trophy competitions shall be held with National Matches", quote := "shall be held in connection with" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s40726 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s40726»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s40726», "a", some 0⟩, rules := [{ kind := .definition, who := "junior competitor", what := "competitor at specified matches who meets age or student criteria", refs := [⟨UsLaw.Usc.T36.«s40726», "a/1", some 1⟩, ⟨UsLaw.Usc.T36.«s40726», "a/2", some 2⟩], quote := "In this section, a “junior competitor”" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40726», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40726», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40726», "b", some 3⟩, rules := [{ kind := .permission, who := "junior competitor", what := "may be paid subsistence allowance prescribed by Secretary", quote := "may be paid a subsistence allowance" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40726», "c", some 4⟩, rules := [{ kind := .permission, who := "junior competitor", what := "may be paid travel allowance prescribed by Secretary", quote := "may be paid a travel allowance" },
+        { kind := .permission, who := "junior competitor", what := "return trip travel allowance may be paid in advance", quote := "may be paid in advance" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s40727 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s40727»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s40727», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of the Army", what := "shall provide logistical support to Program", quote := "shall provide logistical support to the" },
+        { kind := .duty, who := "corporation", what := "shall reimburse Secretary for incremental direct logistical support costs", quote := "corporation shall reimburse the Secretary for" },
+        { kind := .procedure, who := "Department of the Army", what := "reimbursements credited to logistical support appropriations account", quote := "reimbursements shall be credited to the" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40727», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40727», "b/1", some 2⟩, rules := [{ kind := .permission, who := "corporation", what := "National Matches may be held at pre-1996 DOD facilities", quote := "National Matches may be held at" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40727», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Secretary of the Army", what := "shall provide National Guard and Army Reserve personnel without cost", quote := "The Secretary shall provide, without cost" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40727», "c", some 4⟩, rules := [{ kind := .power, who := "Secretary of the Army", what := "shall prescribe regulations to carry out this section", quote := "Secretary shall prescribe regulations to carry" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s40728 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s40728»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s40728», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of the Army", what := "shall transfer specified firearms and ammunition to corporation", refs := [⟨UsLaw.Usc.T36.«s40728», "b", some 4⟩, ⟨UsLaw.Usc.T36.«s40728», "a/1", some 1⟩, ⟨UsLaw.Usc.T36.«s40728», "a/2", some 2⟩, ⟨UsLaw.Usc.T36.«s40728», "a/3", some 3⟩], quote := "shall transfer to the corporation all" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40728», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40728», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40728», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40728», "b", some 4⟩, rules := [{ kind := .duty, who := "Secretary of the Army", what := "shall transfer firearms and ammunition as needed for transactions", refs := [⟨UsLaw.Usc.T36.«s40728», "a", some 0⟩, ⟨UsLaw.Usc.T36.«s40728», "b/1", some 5⟩, ⟨UsLaw.Usc.T36.«s40728», "b/2", some 6⟩], quote := "shall transfer firearms and ammunition under" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40728», "b/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40728», "b/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40728», "c", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40728», "c/1", some 8⟩, rules := [{ kind := .effect, who := "corporation", what := "title vests on issuance to eligible recipient", refs := [⟨UsLaw.Usc.T36.«s40728», "c", some 7⟩], quote := "on the issuance of the item" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40728», "c/2", some 9⟩, rules := [{ kind := .effect, who := "corporation", what := "title vests immediately before delivery under sale contract", refs := [⟨UsLaw.Usc.T36.«s40728», "c", some 7⟩], quote := "immediately before the corporation delivers the" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40728», "d", some 10⟩, rules := [{ kind := .effect, who := "firearms stored at Anniston", what := "shall remain in designated storage facility without corporate cost", quote := "shall remain at that facility or" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40728», "e", some 11⟩, rules := [{ kind := .power, who := "Secretary of the Army", what := "may transfer parts from rifles designated for demilitarization", quote := "may transfer from the inventory of" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40728», "f", some 12⟩, rules := [{ kind := .prohibition, who := "Secretary of the Army", what := "may not demilitarize M-1 Garands unless DLA finds unserviceable", when := "after February 10, 1996", quote := "may not demilitarize an M–1" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40728», "g", some 13⟩, rules := [{ kind := .effect, who := "firearms, ammunition, or parts transfer", what := "made without cost except corporation assumes prep and transport costs", quote := "shall be made without cost to" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40728», "h", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40728», "h/1", some 15⟩, rules := [{ kind := .power, who := "Secretary of the Army", what := "may transfer surplus caliber .45 pistols and accessories", refs := [⟨UsLaw.Usc.T36.«s40728», "h/2", some 16⟩], quote := "may transfer to the corporation, in" },
+        { kind := .duty, who := "Secretary of the Army", what := "shall determine reasonable transfer schedule for surplus pistols", quote := "shall determine a reasonable schedule for" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40728», "h/2", some 16⟩, rules := [{ kind := .prohibition, who := "Secretary of the Army", what := "may not transfer over 10,000 pistols annually", amt := "10,000 pistols per year", refs := [⟨UsLaw.Usc.T36.«s40728», "h/1", some 15⟩], quote := "may not transfer more than 10,000" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40728», "h/3", some 17⟩, rules := [{ kind := .power, who := "Secretary of the Army", what := "may conduct one-time transfer of surplus pump action shotguns", refs := [⟨UsLaw.Usc.T36.«s40728», "h/3/A", some 18⟩, ⟨UsLaw.Usc.T36.«s40728», "h/3/B", some 19⟩, ⟨UsLaw.Usc.T36.«s40728», "k", some 35⟩], quote := "may conduct a one-time transfer" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40728», "h/3/A", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40728», "h/3/B", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40728», "h/4", some 20⟩, rules := [{ kind := .prohibition, who := "Secretary of the Army", what := "may not transfer modular shotgun attachments or short-barreled shotguns", refs := [⟨UsLaw.Usc.T36.«s40728», "h/3", some 17⟩], quote := "may not transfer pursuant to paragraph" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40728», "i", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40728», "i/1", some 22⟩, rules := [{ kind := .power, who := "Secretary of the Navy", what := "may transfer specified M-1 Garand and .22 rifles", quote := "Secretary of the Navy may transfer" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40728», "i/2", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40728», "i/2/A", some 24⟩, rules := [{ kind := .duty, who := "corporation", what := "transferred items must be competition awards and not resold", refs := [⟨UsLaw.Usc.T36.«s40728», "i/1", some 22⟩], quote := "shall be used as awards for" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40728», "i/2/B", some 25⟩, rules := [{ kind := .duty, who := "corporation", what := "transferred items must be rendered inoperable prior to award", refs := [⟨UsLaw.Usc.T36.«s40728», "i/1", some 22⟩], quote := "shall be rendered inoperable prior to" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40728», "i/3", some 26⟩, rules := [{ kind := .power, who := "Secretary of the Navy", what := "may conduct one-time transfer of surplus pump action shotguns", refs := [⟨UsLaw.Usc.T36.«s40728», "i/3/A", some 27⟩, ⟨UsLaw.Usc.T36.«s40728», "i/3/B", some 28⟩, ⟨UsLaw.Usc.T36.«s40728», "k", some 35⟩], quote := "may conduct a one-time transfer to" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40728», "i/3/A", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40728», "i/3/B", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40728», "i/4", some 29⟩, rules := [{ kind := .prohibition, who := "Secretary of the Navy", what := "may not transfer modular shotgun attachments or short-barreled shotguns", refs := [⟨UsLaw.Usc.T36.«s40728», "i/3", some 26⟩], quote := "may not transfer pursuant to paragraph" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40728», "j", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40728», "j/1", some 31⟩, rules := [{ kind := .power, who := "Secretary of the Air Force", what := "may conduct one-time transfer of surplus pump action shotguns", refs := [⟨UsLaw.Usc.T36.«s40728», "j/1/A", some 32⟩, ⟨UsLaw.Usc.T36.«s40728», "j/1/B", some 33⟩, ⟨UsLaw.Usc.T36.«s40728», "k", some 35⟩], quote := "may conduct a one-time transfer to" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40728», "j/1/A", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40728», "j/1/B", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40728», "j/2", some 34⟩, rules := [{ kind := .prohibition, who := "Secretary of the Air Force", what := "may not transfer modular shotgun attachments or short-barreled shotguns", refs := [⟨UsLaw.Usc.T36.«s40728», "j/1", some 31⟩], quote := "may not transfer pursuant to paragraph" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40728», "k", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40728», "k/1", some 36⟩, rules := [{ kind := .duty, who := "Secretary concerned", what := "shall submit report on surplus shotguns to Armed Services Committees", refs := [⟨UsLaw.Usc.T36.«s40728», "k/1/A", some 37⟩, ⟨UsLaw.Usc.T36.«s40728», "k/1/B", some 38⟩], quote := "shall submit to the Committees on" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40728», "k/1/A", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40728», "k/1/B", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40728», "k/2", some 39⟩, rules := [{ kind := .definition, who := "Secretary concerned", what := "term defined as in referenced title 10 provision", quote := "term “Secretary concerned” has the meaning" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40728», "l", some 40⟩, rules := [{ kind := .prohibition, who := "Secretary concerned", what := "may not transfer surplus shotguns until 60 days post-report", refs := [⟨UsLaw.Usc.T36.«s40728», "h", some 14⟩, ⟨UsLaw.Usc.T36.«s40728», "i", some 21⟩, ⟨UsLaw.Usc.T36.«s40728», "j", some 30⟩, ⟨UsLaw.Usc.T36.«s40728», "k", some 35⟩], quote := "may not transfer surplus shotguns described" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40728», "m", some 41⟩, rules := [{ kind := .duty, who := "Secretary of the Army", what := "shall provide briefing on ATF and Army CID investigation results", when := "after investigation has concluded", quote := "shall provide to the Committees on" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41] }
+
+noncomputable def c_s40728A : Coverage :=
+  { sec := UsLaw.Usc.T36.«s40728A»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s40728A», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of the Army", what := "may recover excess grant surplus firearms, ammunition, and parts", quote := "may recover from any country to" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40728A», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40728A», "b/1", some 2⟩, rules := [{ kind := .effect, who := "cost of recovery", what := "treated as incremental direct logistical support costs requiring reimbursement", exc := ["/us/usc/t36/s40728A/b/2"], refs := [⟨UsLaw.Usc.T36.«s40728A», "a", some 0⟩], quote := "shall be treated as incremental direct" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40728A», "b/2", some 3⟩, rules := [{ kind := .power, who := "Secretary of the Army", what := "may require corporation to pay recovery costs in advance", quote := "may require the corporation to pay" },
+        { kind := .effect, who := "advance payments", what := "administered in accordance with referenced law", quote := "but shall be administered in accordance" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40728A», "c", some 4⟩, rules := [{ kind := .effect, who := "recovered items", what := "available for transfer to corporation under prescribed conditions", refs := [⟨UsLaw.Usc.T36.«s40728A», "a", some 0⟩], quote := "shall be available for transfer to" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s40728B : Coverage :=
+  { sec := UsLaw.Usc.T36.«s40728B»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s40728B», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40728B», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary of the Army", what := "may acquire excess grant rifles, ammunition, or supplies", exc := ["/us/usc/t36/s40728B/a/2", "/us/usc/t36/s40728B/b"], refs := [⟨UsLaw.Usc.T36.«s40728B», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T36.«s40728B», "a/1/B", some 3⟩], quote := "may acquire from any person any" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40728B», "a/1/A", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40728B», "a/1/B", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40728B», "a/2", some 4⟩, rules := [{ kind := .prohibition, who := "Secretary of the Army", what := "may only acquire items for transfer under subsection (c)", refs := [⟨UsLaw.Usc.T36.«s40728B», "a/1", some 1⟩, ⟨UsLaw.Usc.T36.«s40728B», "c", some 7⟩], quote := "may not acquire anything under paragraph" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40728B», "a/3", some 5⟩, rules := [{ kind := .permission, who := "Secretary of the Army", what := "may accept items notwithstanding referenced provision", refs := [⟨UsLaw.Usc.T36.«s40728B», "a/1", some 1⟩], quote := "may accept rifles, ammunition, repair parts" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40728B», "b", some 6⟩, rules := [{ kind := .prohibition, who := "Secretary of the Army", what := "may not acquire items if United States incurs cost", refs := [⟨UsLaw.Usc.T36.«s40728B», "a", some 0⟩], quote := "may not acquire anything under subsection" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40728B», "c", some 7⟩, rules := [{ kind := .effect, who := "acquired items", what := "available for transfer to acquiring person if qualified", refs := [⟨UsLaw.Usc.T36.«s40728B», "a", some 0⟩, ⟨UsLaw.Usc.T36.«s40728B», "c/1", some 8⟩, ⟨UsLaw.Usc.T36.«s40728B», "c/2", some 9⟩], quote := "shall be available for transfer in" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40728B», "c/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40728B», "c/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40728B», "d", some 10⟩, rules := [{ kind := .prohibition, who := "Secretary of the Army", what := "may only transfer item if fair market value received", refs := [⟨UsLaw.Usc.T36.«s40728B», "c", some 7⟩], quote := "may only transfer an item under" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40728B», "e", some 11⟩, rules := [{ kind := .power, who := "Secretary of the Army", what := "may enter into sole source contracts or agreements", quote := "may enter into such contracts or" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40728B», "f", some 12⟩, rules := [{ kind := .prohibition, who := "Secretary of the Army", what := "transfers must comply with Arms Export Control Act", quote := "may only be made in accordance" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40728B», "g", some 13⟩, rules := [{ kind := .definition, who := "rifle", what := "term defined as in referenced section", quote := "In this section, the term “rifle”" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s40729 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s40729»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s40729», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40729», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary of the Army", what := "shall reserve specified firearms for the corporation", refs := [⟨UsLaw.Usc.T36.«s40729», "a", some 0⟩], quote := "firearms described in subsections (a) and" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40729», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Secretary of the Army", what := "shall reserve ammunition for specified firearms", refs := [⟨UsLaw.Usc.T36.«s40729», "a", some 0⟩], quote := "ammunition for firearms described in subsections" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40729», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Secretary of the Army", what := "shall reserve specified small-arms firing school M-16 rifles", refs := [⟨UsLaw.Usc.T36.«s40729», "a", some 0⟩], quote := "M–16 rifles held by the Department" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40729», "a/4", some 4⟩, rules := [{ kind := .duty, who := "Secretary of the Army", what := "shall reserve parts and supplies for specified firearms", refs := [⟨UsLaw.Usc.T36.«s40729», "a", some 0⟩], quote := "parts from, and other supplies for" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40729», "b", some 5⟩, rules := [{ kind := .exemption, who := "authority in NDAA FY 1990/1991", what := "section does not supersede referenced defense transfer authority", quote := "does not supersede the authority provided" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s40730 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s40730»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s40730», "", none⟩, rules := [{ kind := .permission, who := "corporation", what := "may obtain surplus property from DRMS for Program", quote := "may obtain surplus property from the" },
+        { kind := .effect, who := "surplus property transfer", what := "transfer to corporation made without cost", quote := "shall be made without cost to" }] }],
+    worded := [none] }
+
+noncomputable def c_s40731 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s40731»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s40731», "a", some 0⟩, rules := [{ kind := .permission, who := "corporation", what := "may issue or loan specified rifles, ammunition, and supplies", refs := [⟨UsLaw.Usc.T36.«s40731», "a/1", some 1⟩, ⟨UsLaw.Usc.T36.«s40731», "a/2", some 2⟩, ⟨UsLaw.Usc.T36.«s40731», "a/3", some 3⟩, ⟨UsLaw.Usc.T36.«s40731», "a/4", some 4⟩, ⟨UsLaw.Usc.T36.«s40731», "a/5", some 5⟩], quote := "may issue or loan, with or" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40731», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40731», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40731», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40731», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40731», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40731», "b", some 6⟩, rules := [{ kind := .duty, who := "corporation", what := "shall ensure oversight and accountability for issued or loaned firearms", quote := "shall ensure adequate oversight and accountability" },
+        { kind := .power, who := "corporation", what := "shall prescribe security procedures for issued or loaned firearms", quote := "shall prescribe procedures for the security" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s40732 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s40732»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s40732», "a", some 0⟩, rules := [{ kind := .permission, who := "corporation", what := "may sell specified firearms, ammunition, and supplies to affiliated organizations", quote := "may sell, at fair market value" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40732», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40732», "b/1", some 2⟩, rules := [{ kind := .permission, who := "corporation", what := "may sell specified firearms, ammunition, and supplies to affiliated club members", quote := "may sell, at fair market value, surplus caliber .22" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40732», "b/2", some 3⟩, rules := [{ kind := .effect, who := "sales to club members", what := "subject to applicable law", quote := "sales under this subsection are subject" },
+        { kind := .duty, who := "corporation", what := "shall establish procedures for law enforcement criminal records check", quote := "shall establish procedures to obtain a" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40732», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40732», "c/1", some 5⟩, rules := [{ kind := .prohibition, who := "person acquiring firearm", what := "may not sell part to convert firearm to automatic", quote := "may sell a repair part designed" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40732», "c/2", some 6⟩, rules := [{ kind := .prohibition, who := "corporation", what := "may not sell any item to convicted felon or violator", refs := [⟨UsLaw.Usc.T36.«s40732», "c/2/A", some 7⟩, ⟨UsLaw.Usc.T36.«s40732», "c/2/B", some 8⟩], quote := "may not sell any item to" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40732», "c/2/A", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40732», "c/2/B", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s40732», "d", some 9⟩, rules := [{ kind := .permission, who := "person receiving rifle or supplies", what := "may sell acquired items at fair market value", refs := [⟨UsLaw.Usc.T36.«s40728B», "c", some 7⟩], quote := "may sell, at fair market value" },
+        { kind := .duty, who := "seller", what := "must obtain dealer license and follow requirements for other rifles", exc := ["caliber .22 or .30 rifles"], quote := "seller shall obtain a license as" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s40733 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s40733»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s40733», "a", some 0⟩, rules := [{ kind := .exemption, who := "corporation", what := "specified 18 U.S.C. 922 provisions do not apply", exc := ["/us/usc/t36/s40733/b"], quote := "does not apply to the shipment" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40733», "b", some 1⟩, rules := [{ kind := .duty, who := "corporation", what := "must obtain dealer license and follow requirements for other firearms", exc := ["caliber .22 or .30 rifles"], quote := "shall obtain a license as a" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s501 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s501»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s501», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s501», "1", some 0⟩, rules := [{ kind := .definition, who := "Inaugural Committee", what := "committee appointed by President-elect for inaugural ceremony", quote := "“Inaugural Committee” means the committee appointed" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s501», "2", some 1⟩, rules := [{ kind := .definition, who := "inaugural period", what := "ceremony day plus 5 preceding and 4 following days", quote := "“inaugural period” means the period that" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s50101 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s50101»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s50101», "", none⟩, rules := [{ kind := .definition, who := "State", what := "includes District of Columbia and US territories and possessions", quote := "“State” includes the District of Columbia" }] }],
+    worded := [none] }
+
+noncomputable def c_s50102 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s50102»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s50102», "a", some 0⟩, rules := [{ kind := .establishment, who := "Daughters of Union Veterans", what := "is a federally chartered corporation", quote := "is a federally chartered corporation" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s50102», "b", some 1⟩, rules := [{ kind := .effect, who := "charter", what := "expires if corporation fails to comply with chapter", quote := "charter granted by this chapter expires" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s50103 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s50103»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s50103», "a", some 0⟩, rules := [{ kind := .purpose, who := "corporation", what := "have purposes provided in articles of incorporation", quote := "as provided in the articles of incorporation" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s50103», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s50103», "b/1", some 2⟩, rules := [{ kind := .purpose, who := "corporation", what := "encourage preservation of historic sites and Civil War monuments", quote := "encouraging the preservation of historic sites" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s50103», "b/2", some 3⟩, rules := [{ kind := .purpose, who := "corporation", what := "build and maintain Museum of Civil War History in Springfield", quote := "building and maintaining a Museum of Civil" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s50103», "b/3", some 4⟩, rules := [{ kind := .purpose, who := "corporation", what := "maintain public library containing Civil War records and relics", quote := "maintaining a library in connection with the" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s50103», "b/4", some 5⟩, rules := [{ kind := .purpose, who := "corporation", what := "promulgate and teach American history through scholarships, flags, contests", quote := "promulgating and teaching American history, particularly" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s50103», "b/5", some 6⟩, rules := [{ kind := .purpose, who := "corporation", what := "care for veterans through volunteer programs in VA and homes", quote := "caring for veterans of all wars through" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s50103», "b/6", some 7⟩, rules := [{ kind := .purpose, who := "corporation", what := "participate in programs with other history, veterans, community societies", quote := "participating, in a spirit of cooperation and" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s50103», "c", some 8⟩, rules := [{ kind := .duty, who := "corporation", what := "function as veterans' and patriotic organization under State laws", quote := "function as a veterans’ and patriotic organization" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s50104 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s50104»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s50104», "", none⟩, rules := [{ kind := .effect, who := "corporation", what := "eligibility and member rights are as provided in constitution, bylaws", quote := "Eligibility for membership in the corporation and" }] }],
+    worded := [none] }
+
+noncomputable def c_s50105 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s50105»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s50105», "a", some 0⟩, rules := [{ kind := .effect, who := "corporation", what := "board of directors and responsibilities are as provided in articles", quote := "board of directors and the responsibilities of" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s50105», "b", some 1⟩, rules := [{ kind := .effect, who := "corporation", what := "officers and election are as provided in articles of incorporation", quote := "officers and the election of officers are" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s50106 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s50106»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s50106», "", none⟩, rules := [{ kind := .power, who := "corporation", what := "exercise only powers provided in bylaws and State-filed articles", quote := "has only the powers provided in its" }] }],
+    worded := [none] }
+
+noncomputable def c_s50107 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s50107»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s50107», "a", some 0⟩, rules := [{ kind := .prohibition, who := "corporation", what := "not issue stock or declare or pay dividend", quote := "may not issue stock or declare or" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s50107», "b", some 1⟩, rules := [{ kind := .prohibition, who := "corporation, director, officer", what := "not participate in political activity or attempt to influence legislation", quote := "contribute to, support, or participate in" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s50107», "c", some 2⟩, rules := [{ kind := .prohibition, who := "corporation", what := "not distribute income or assets to director, officer, or member", exc := ["reasonable compensation or reimbursement of necessary expenses"], quote := "may not inure to the benefit of" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s50107», "d", some 3⟩, rules := [{ kind := .prohibition, who := "corporation", what := "not make loan to director, officer, or employee", quote := "may not make a loan to a" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s50107», "e", some 4⟩, rules := [{ kind := .prohibition, who := "corporation", what := "not claim congressional approval or federal authority for activities", quote := "may not claim congressional approval or the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s50108 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s50108»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s50108», "", none⟩, rules := [{ kind := .duty, who := "corporation", what := "maintain tax-exempt status under Internal Revenue Code of 1986", quote := "shall maintain its status as an organization" },
+        { kind := .effect, who := "corporation charter", what := "expires if corporation fails to maintain tax-exempt status", cond := ["corporation does not maintain tax-exempt status"], quote := "the charter granted by this chapter expires" }] }],
+    worded := [none] }
+
+noncomputable def c_s50109 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s50109»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s50109», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s50109», "a/1", some 1⟩, rules := [{ kind := .duty, who := "corporation", what := "keep correct and complete records of account", quote := "correct and complete records of account" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s50109», "a/2", some 2⟩, rules := [{ kind := .duty, who := "corporation", what := "keep minutes of proceedings of members, board, and authorized committees", quote := "minutes of the proceedings of its members" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s50109», "a/3", some 3⟩, rules := [{ kind := .duty, who := "corporation", what := "keep record of voting members at principal office", quote := "record of the names and addresses of" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s50109», "b", some 4⟩, rules := [{ kind := .right, who := "member entitled to vote", what := "inspect corporate records for proper purpose at reasonable time", quote := "inspect the records of the corporation for" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s50110 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s50110»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s50110», "", none⟩, rules := [{ kind := .duty, who := "corporation", what := "comply with service of process laws of incorporating/operating States", quote := "comply with the law on service of" }] }],
+    worded := [none] }
+
+noncomputable def c_s50111 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s50111»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s50111», "", none⟩, rules := [{ kind := .effect, who := "corporation", what := "liable for acts of officers and agents within authority", quote := "liable for the acts of its officers" }] }],
+    worded := [none] }
+
+noncomputable def c_s50112 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s50112»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s50112», "", none⟩, rules := [{ kind := .duty, who := "corporation", what := "submit annual report to Congress on prior fiscal year activities", when := "at same time as required audit report", quote := "submit an annual report to Congress on" },
+        { kind := .prohibition, who := "corporation", what := "report may not be printed as a public document", quote := "may not be printed as a public" }] }],
+    worded := [none] }
+
+noncomputable def c_s502 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s502»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s502», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s502», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Council of District of Columbia", what := "prescribe regulations to preserve order, protect life, health, property", when := "for each inaugural period", quote := "prescribe reasonable regulations necessary to preserve" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s502», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Council of District of Columbia", what := "prescribe special regulations related to vehicles", when := "for each inaugural period", quote := "prescribe special regulations related to the" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s502», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Council of District of Columbia", what := "grant special licenses to peddlers and vendors", when := "for each inaugural period", quote := "grant special licenses to peddlers and" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s502», "b", some 4⟩, rules := [{ kind := .power, who := "Mayor of District of Columbia", what := "issue special registration tags celebrating inauguration", amt := "max 90 days validity", quote := "Mayor of the District of Columbia may" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s503 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s503»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s503», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of the Interior", what := "grant permit to Inaugural Committee for federal reservations", quote := "Secretary of the Interior may grant" },
+        { kind := .power, who := "Mayor of District of Columbia", what := "grant permit to Inaugural Committee for public space", quote := "Mayor of the District of Columbia may" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s503», "b", some 1⟩, rules := [{ kind := .prohibition, who := "any person", what := "build reviewing stand or commercial structure without approvals", exc := ["approved by Inaugural Committee and Secretary or Mayor"], scope := "public grounds in District of Columbia", quote := "may be built on public grounds" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s503», "c", some 2⟩, rules := [{ kind := .duty, who := "Inaugural Committee", what := "restore occupied reservation, ground, or public space promptly", when := "after inaugural period", quote := "shall be restored promptly to its" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s503», "d", some 3⟩, rules := [{ kind := .duty, who := "Inaugural Committee", what := "indemnify DC and US against loss, damage, or liability", quote := "Inaugural Committee shall indemnify and save" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s50301 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s50301»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s50301», "a", some 0⟩, rules := [{ kind := .establishment, who := "Disabled American Veterans", what := "federally chartered corporation", quote := "is a federally chartered corporation" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s50301», "b", some 1⟩, rules := [{ kind := .effect, who := "corporation", what := "has perpetual existence", exc := ["otherwise provided"], quote := "corporation has perpetual existence" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s50302 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s50302»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s50302», "", none⟩, rules := [{ kind := .purpose, who := "corporation", what := "organized exclusively for charitable and educational purposes", quote := "organized exclusively for charitable and educational purposes" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s50302», "1", some 0⟩, rules := [{ kind := .purpose, who := "corporation", what := "uphold and maintain Constitution and laws of United States", quote := "uphold and maintain the Constitution and laws" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s50302», "2", some 1⟩, rules := [{ kind := .purpose, who := "corporation", what := "realize true American ideals and aims for which members fought", quote := "realize the true American ideals and aims" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s50302», "3", some 2⟩, rules := [{ kind := .purpose, who := "corporation", what := "advance interests and betterment of wounded, injured, disabled veterans", quote := "advance the interests, and work for the" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s50302», "4", some 3⟩, rules := [{ kind := .purpose, who := "corporation", what := "cooperate with Department of Veterans Affairs and public/private agencies", quote := "cooperate with the Department of Veterans Affairs" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s50302», "5", some 4⟩, rules := [{ kind := .purpose, who := "corporation", what := "stimulate mutual devotion, helpfulness, and comradeship among disabled veterans", quote := "stimulate a feeling of mutual devotion, helpfulness" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s50302», "6", some 5⟩, rules := [{ kind := .purpose, who := "corporation", what := "serve comrades, communities, and country", quote := "serve our comrades, our communities, and our" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s50302», "7", some 6⟩, rules := [{ kind := .purpose, who := "corporation", what := "educate public about sacrifices and needs of disabled veterans", quote := "educate the public about the sacrifices and" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s50302», "8", some 7⟩, rules := [{ kind := .purpose, who := "corporation", what := "educate disabled veterans about benefits and available resources", quote := "educate disabled veterans about the benefits and" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s50302», "9", some 8⟩, rules := [{ kind := .purpose, who := "corporation", what := "encourage understanding guarding against future wars", quote := "encourage in all people that spirit of" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s50303 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s50303»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s50303», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s50303», "a/1/A", some 2⟩, rules := [{ kind := .right, who := "individual", what := "eligible for membership", cond := ["disabled in line of duty during wartime US military service", "honorably discharged, separated, or active in Armed Forces"], refs := [⟨UsLaw.Usc.T36.«s50303», "a/1/B", some 3⟩], quote := "wounded, gassed, injured, or disabled in" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s50303», "a/1/B", some 3⟩, rules := [{ kind := .effect, who := "individual", what := "meets discharge or service status condition for membership", refs := [⟨UsLaw.Usc.T36.«s50303», "a/1/A", some 2⟩], quote := "honorably discharged or separated from that service" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s50303», "a/2/A", some 5⟩, rules := [{ kind := .right, who := "individual", what := "eligible for membership", cond := ["disabled with allied Armed Forces", "US citizen", "honorably discharged"], refs := [⟨UsLaw.Usc.T36.«s50303», "a/2/B", some 6⟩, ⟨UsLaw.Usc.T36.«s50303», "a/2/C", some 7⟩], quote := "disabled while serving with any of the" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s50303», "a/2/B", some 6⟩, rules := [{ kind := .effect, who := "individual", what := "meets citizenship condition for allied-service membership", refs := [⟨UsLaw.Usc.T36.«s50303», "a/2/A", some 5⟩, ⟨UsLaw.Usc.T36.«s50303», "a/2/C", some 7⟩], quote := "is a citizen of the United States" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s50303», "a/2/C", some 7⟩, rules := [{ kind := .effect, who := "individual", what := "meets discharge condition for allied-service membership", refs := [⟨UsLaw.Usc.T36.«s50303», "a/2/A", some 5⟩, ⟨UsLaw.Usc.T36.«s50303», "a/2/B", some 6⟩], quote := "was honorably discharged" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s50303», "b", some 8⟩, rules := [{ kind := .prohibition, who := "corporation", what := "not grant honorary membership", quote := "honorary membership may not be granted" }] }],
+    worded := [some 0, some 2, some 3, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s50304 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s50304»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s50304», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s50304», "1", some 0⟩, rules := [{ kind := .power, who := "corporation", what := "adopt constitution, bylaws, and regulations", quote := "adopt a constitution, bylaws, and regulations" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s50304», "2", some 1⟩, rules := [{ kind := .power, who := "corporation", what := "adopt and alter corporate seal", quote := "adopt and alter a corporate seal" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s50304», "3", some 2⟩, rules := [{ kind := .power, who := "corporation", what := "adopt emblems and badges", quote := "adopt emblems and badges" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s50304», "4", some 3⟩, rules := [{ kind := .power, who := "corporation", what := "establish and maintain offices", quote := "establish and maintain offices to conduct" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s50304», "5", some 4⟩, rules := [{ kind := .power, who := "corporation", what := "establish State, territorial, and local chapter/post organizations", quote := "establish State and territorial organizations and local" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s50304», "6", some 5⟩, rules := [{ kind := .power, who := "corporation", what := "acquire, own, lease, encumber, and transfer property", quote := "acquire, own, lease, encumber, and transfer" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s50304», "7", some 6⟩, rules := [{ kind := .power, who := "corporation", what := "publish newspaper and publications devoted to corporate purposes", quote := "publish a newspaper and other publications devoted" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s50304», "8", some 7⟩, rules := [{ kind := .power, who := "corporation", what := "sue and be sued", quote := "sue and be sued" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s50304», "9", some 8⟩, rules := [{ kind := .power, who := "corporation", what := "do any other act necessary or proper for purposes", quote := "do any other act necessary or proper" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s50305 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s50305»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s50305», "", none⟩, rules := [{ kind := .right, who := "corporation, State and local subdivisions", what := "exclusive right to use name \"Disabled American Veterans\"", quote := "exclusive right to use the name “Disabled" }] }],
+    worded := [none] }
+
+noncomputable def c_s50306 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s50306»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s50306», "", none⟩, rules := [{ kind := .duty, who := "corporation", what := "be nonpolitical and nonsectarian", quote := "corporation shall be nonpolitical and nonsectarian" },
+        { kind := .prohibition, who := "corporation", what := "not promote candidacy of individual seeking public office", quote := "may not promote the candidacy of" }] }],
+    worded := [none] }
+
+noncomputable def c_s50307 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s50307»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s50307», "", none⟩, rules := [{ kind := .duty, who := "corporation", what := "file name and address of State process agent", cond := ["chapter organized in that State"], quote := "file, with the secretary of state" }] }],
+    worded := [none] }
+
+noncomputable def c_s50308 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s50308»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s50308», "", none⟩, rules := [{ kind := .duty, who := "corporation", what := "submit report to Congress on prior fiscal year activities", when := "not later than January 1 yearly", quote := "submit a report to Congress on the" }] }],
+    worded := [none] }
+
+noncomputable def c_s50309 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s50309»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s50309», "", none⟩, rules := [{ kind := .duty, who := "corporation", what := "transfer remaining assets to Secretary of Veterans Affairs", when := "on dissolution or final liquidation", quote := "transferred to the Secretary of Veterans Affairs" }] }],
+    worded := [none] }
+
+noncomputable def c_s504 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s504»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s504», "a", some 0⟩, rules := [{ kind := .power, who := "Mayor of District of Columbia", what := "allow Inaugural Committee to install electrical facilities", quote := "Mayor of the District of Columbia may" },
+        { kind := .duty, who := "official in charge of park or reservation", what := "supervise placing and removal of wires", quote := "shall supervise the placing and removal" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s504», "b", some 1⟩, rules := [{ kind := .duty, who := "Inaugural Committee", what := "remove conductors and supports", when := "max 5 days after inaugural period", quote := "conductors and supports shall be removed" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s504», "c", some 2⟩, rules := [{ kind := .prohibition, who := "US Government and District of Columbia", what := "incur expense or damage from temporary electrical facility", quote := "may not incur any expense or" },
+        { kind := .duty, who := "Inaugural Committee", what := "indemnify DC and Government against loss, damage, or liability", quote := "Inaugural Committee shall indemnify and hold" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s505 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s505»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s505», "", none⟩, rules := [{ kind := .power, who := "Mayor, Secretary, and Inaugural Committee", what := "allow communications companies to extend overhead wires", quote := "may allow communications companies to extend" },
+        { kind := .duty, who := "communications companies", what := "remove wires", when := "max 10 days after inaugural period", quote := "wires shall be removed not later" }] }],
+    worded := [none] }
+
+noncomputable def c_s506 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s506»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s506», "", none⟩, rules := [{ kind := .effect, who := "regulations and licenses", what := "effective only during inaugural period", quote := "effective only during the inaugural period." },
+        { kind := .duty, who := "Council of District of Columbia", what := "publish regulations in at least one daily DC newspaper", quote := "regulations shall be published in at" },
+        { kind := .prohibition, who := "District of Columbia", what := "enforce penalty until 5 days after publication", quote := "penalty prescribed for violating such a" }] }],
+    worded := [none] }
+
+noncomputable def c_s507 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s507»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s507», "", none⟩, rules := [{ kind := .exemption, who := "Capitol Buildings or Grounds and Congressional property", what := "chapter does not apply", quote := "This chapter does not apply to" },
+        { kind := .right, who := "Capitol Buildings or Grounds", what := "service or facility available upon joint committee request", quote := "service or facility authorized by or" }] }],
+    worded := [none] }
+
+noncomputable def c_s508 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s508»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s508», "", none⟩, rules := [{ kind := .duty, who := "Mayor of District of Columbia or official", what := "enforce chapter, protect public, ensure pavement restored", quote := "shall enforce this chapter, take necessary" }] }],
+    worded := [none] }
+
+noncomputable def c_s509 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s509»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s509», "", none⟩, rules := [{ kind := .penalty, who := "person violating regulation", what := "fined under title 18 or imprisoned", amt := "max 30 days imprisonment", quote := "fined under title 18 or imprisoned" },
+        { kind := .effect, who := "violation", what := "each day violation continues is a separate violation", quote := "separate violation occurs under this section" }] }],
+    worded := [none] }
+
+noncomputable def c_s510 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s510»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s510», "a", some 0⟩, rules := [{ kind := .effect, who := "committee", what := "not considered Inaugural Committee unless agreeing to and meeting requirements", refs := [⟨UsLaw.Usc.T36.«s510», "b", some 1⟩, ⟨UsLaw.Usc.T36.«s510», "c", some 7⟩], quote := "committee shall not be considered to" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s510», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s510», "b/1", some 2⟩, rules := [{ kind := .duty, who := "committee", what := "file report with FEC disclosing donations of $200 or more", when := "max 90 days after inaugural ceremony", amt := ">= $200", quote := "committee shall file a report with" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s510», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s510», "b/2/A", some 4⟩, rules := [{ kind := .duty, who := "committee", what := "report amount of donation", refs := [⟨UsLaw.Usc.T36.«s510», "b/1", some 2⟩], quote := "amount of the donation;" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s510», "b/2/B", some 5⟩, rules := [{ kind := .duty, who := "committee", what := "report date donation received", refs := [⟨UsLaw.Usc.T36.«s510», "b/1", some 2⟩], quote := "date the donation is received;" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s510», "b/2/C", some 6⟩, rules := [{ kind := .duty, who := "committee", what := "report name and address of donor", refs := [⟨UsLaw.Usc.T36.«s510», "b/1", some 2⟩], quote := "name and address of the person" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s510», "c", some 7⟩, rules := [{ kind := .prohibition, who := "committee", what := "accept donation from foreign national", quote := "committee shall not accept any donation" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s511 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s511»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s511», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s511», "a/1", some 1⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorizes necessary amounts for DC Mayor for municipal services", quote := "Necessary amounts are authorized to be" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s511», "a/1/A", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s511», "a/1/B", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s511», "a/1/C", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s511», "a/1/D", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s511», "a/1/E", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s511», "a/1/F", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s511», "a/2", some 8⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorizes necessary amounts for Secretary of Interior for police meals", quote := "enable the Secretary of the Interior" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s511», "b", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s511», "b/1", some 10⟩, rules := [{ kind := .procedure, who := "District of Columbia", what := "payable as other DC appropriations", refs := [⟨UsLaw.Usc.T36.«s511», "a/1", some 1⟩], quote := "payable in the same way as" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s511», "b/2", some 11⟩, rules := [{ kind := .procedure, who := "Department of the Interior", what := "payable as other Interior appropriations", refs := [⟨UsLaw.Usc.T36.«s511», "a/2", some 8⟩], quote := "payable in the same way as other appropriations for the expenses of the Department" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s60101 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s60101»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s60101», "", none⟩, rules := [{ kind := .definition, who := "State", what := "includes District of Columbia, territories, and possessions of US", quote := "“State” includes the District of Columbia" }] }],
+    worded := [none] }
+
+noncomputable def c_s60102 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s60102»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s60102», "a", some 0⟩, rules := [{ kind := .establishment, who := "82nd Airborne Division Association, Incorporated", what := "federally chartered corporation", quote := "is a federally chartered corporation" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s60102», "b", some 1⟩, rules := [{ kind := .effect, who := "charter", what := "expires if corporation fails to comply with chapter", cond := ["corporation does not comply with chapter"], quote := "charter granted by this chapter expires" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s60103 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s60103»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s60103», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s60103», "1", some 0⟩, rules := [{ kind := .purpose, who := "corporation", what := "perpetuate memory of 82nd Airborne Division members", quote := "perpetuating the memory of members of" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s60103», "2", some 1⟩, rules := [{ kind := .purpose, who := "corporation", what := "further common bond between retired and active members", quote := "furthering the common bond between retired" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s60103», "3", some 2⟩, rules := [{ kind := .purpose, who := "corporation", what := "provide educational scholarships and grants to qualified children", quote := "providing educational assistance in the form" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s60103», "4", some 3⟩, rules := [{ kind := .purpose, who := "corporation", what := "promote civic and patriotic activities", quote := "promoting civic and patriotic activities" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s60103», "5", some 4⟩, rules := [{ kind := .purpose, who := "corporation", what := "promote indispensable role of airborne defense to national security", quote := "promoting the indispensable role of airborne" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s60104 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s60104»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s60104», "a", some 0⟩, rules := [{ kind := .effect, who := "corporation", what := "membership eligibility and rights are as provided in constitution/bylaws", exc := ["as provided in this chapter"], quote := "eligibility for membership in the corporation" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s60104», "b", some 1⟩, rules := [{ kind := .prohibition, who := "corporation", what := "membership terms must not discriminate on protected bases", quote := "terms of membership may not discriminate" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s60105 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s60105»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s60105», "a", some 0⟩, rules := [{ kind := .effect, who := "corporation", what := "board of directors and responsibilities are as provided in articles", quote := "board of directors and the responsibilities of" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s60105», "b", some 1⟩, rules := [{ kind := .effect, who := "corporation", what := "officers and election are as provided in articles of incorporation", quote := "officers and the election of officers are" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s60105», "c", some 2⟩, rules := [{ kind := .prohibition, who := "corporation", what := "office-holding requirements must not discriminate on protected bases", quote := "requirements for holding office in the" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s60106 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s60106»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s60106», "", none⟩, rules := [{ kind := .power, who := "corporation", what := "exercise only powers provided in bylaws and State-filed articles", quote := "has only the powers provided in its" }] }],
+    worded := [none] }
+
+noncomputable def c_s60107 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s60107»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s60107», "a", some 0⟩, rules := [{ kind := .prohibition, who := "corporation", what := "not issue stock or declare or pay dividend", quote := "may not issue stock or declare or" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s60107», "b", some 1⟩, rules := [{ kind := .prohibition, who := "corporation, director, officer", what := "not participate in political activity or attempt to influence legislation", quote := "contribute to, support, or participate in" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s60107», "c", some 2⟩, rules := [{ kind := .prohibition, who := "corporation", what := "not distribute income or assets to director, officer, or member", exc := ["reasonable compensation or reimbursement of necessary expenses"], quote := "may not inure to the benefit of" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s60107», "d", some 3⟩, rules := [{ kind := .prohibition, who := "corporation", what := "not make loan to director, officer, or employee", quote := "may not make a loan to a" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s60107», "e", some 4⟩, rules := [{ kind := .prohibition, who := "corporation", what := "not claim congressional approval or federal authority for activities", quote := "may not claim congressional approval or the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s60108 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s60108»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s60108», "", none⟩, rules := [{ kind := .duty, who := "corporation", what := "maintain tax-exempt status under Internal Revenue Code of 1986", quote := "shall maintain its status as an organization" }] }],
+    worded := [none] }
+
+noncomputable def c_s60109 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s60109»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s60109», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s60109», "a/1", some 1⟩, rules := [{ kind := .duty, who := "corporation", what := "keep correct and complete records of account", quote := "correct and complete records of account" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s60109», "a/2", some 2⟩, rules := [{ kind := .duty, who := "corporation", what := "keep minutes of proceedings of members, board, and authorized committees", quote := "minutes of the proceedings of its members" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s60109», "a/3", some 3⟩, rules := [{ kind := .duty, who := "corporation", what := "keep record of voting members at principal office", quote := "record of the names and addresses of" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s60109», "b", some 4⟩, rules := [{ kind := .right, who := "member entitled to vote", what := "inspect corporate records for proper purpose at reasonable time", quote := "inspect the records of the corporation for" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s60110 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s60110»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s60110», "", none⟩, rules := [{ kind := .duty, who := "corporation", what := "comply with service of process laws of incorporating/operating States", quote := "comply with the law on service of" }] }],
+    worded := [none] }
+
+noncomputable def c_s60111 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s60111»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s60111», "", none⟩, rules := [{ kind := .effect, who := "corporation", what := "liable for acts of officers and agents within authority", quote := "liable for the acts of its officers" }] }],
+    worded := [none] }
+
+noncomputable def c_s60112 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s60112»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s60112», "", none⟩, rules := [{ kind := .duty, who := "corporation", what := "submit annual report to Congress on prior fiscal year activities", when := "at same time as required audit report", quote := "submit an annual report to Congress on" },
+        { kind := .prohibition, who := "corporation", what := "report may not be printed as a public document", quote := "may not be printed as a public" }] }],
+    worded := [none] }
+
+noncomputable def c_s701 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s701»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s701», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s701», "1", some 0⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds federal lands provide recreational opportunities for millions", quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s701», "2", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds federal lands contain valuable resources vulnerable to litter", quote := "Federal lands administered by Federal land" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s701», "3", some 2⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds preserving federal lands is in US best interest", quote := "in the best interest of the" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s701», "4", some 3⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds land management agencies are caretakers of federal lands", quote := "agencies have been designated as the" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s701», "5", some 4⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds value in volunteer involvement preserving federal lands", quote := "great value in volunteer involvement in" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s701», "6", some 5⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds agencies should promote citizen pride and ownership", quote := "agencies should be concerned with promoting" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s701», "7", some 6⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds volunteers promote goals and thoughtful land use", quote := "use of citizen volunteers in a" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s701», "8", some 7⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds annual cleanup events have proven positive impact", quote := "positive impact of annual cleanup events" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s701», "9", some 8⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds volunteer cleanup program saves millions in tax dollars", quote := "program for cleaning and maintaining Federal" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s70101 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s70101»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s70101», "", none⟩, rules := [{ kind := .definition, who := "State", what := "includes District of Columbia, territories, and possessions of US", quote := "“State” includes the District of Columbia" }] }],
+    worded := [none] }
+
+noncomputable def c_s70102 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s70102»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s70102», "a", some 0⟩, rules := [{ kind := .establishment, who := "Fleet Reserve Association", what := "federally chartered corporation", quote := "is a federally chartered corporation" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s70102», "b", some 1⟩, rules := [{ kind := .effect, who := "charter", what := "expires if corporation fails to comply with chapter", cond := ["corporation does not comply with chapter"], quote := "charter granted by this chapter expires" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s70103 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s70103»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s70103», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s70103», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "corporation", what := "uphold and defend Constitution of United States", quote := "upholding and defending the Constitution of" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s70103», "a/2", some 2⟩, rules := [{ kind := .purpose, who := "corporation", what := "aid and maintain adequate naval defense for United States", quote := "aiding and maintaining an adequate naval defense" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s70103», "a/3", some 3⟩, rules := [{ kind := .purpose, who := "corporation", what := "assist recruitment of best personnel for Navy, Marines, Coast Guard", quote := "assisting the recruitment of the best personnel" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s70103», "a/4", some 4⟩, rules := [{ kind := .purpose, who := "corporation", what := "provide for welfare of Navy, Marine, and Coast Guard personnel", quote := "providing for the welfare of the personnel" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s70103», "a/5", some 5⟩, rules := [{ kind := .purpose, who := "corporation", what := "continue to loyally serve Navy, Marine Corps, Coast Guard", quote := "continuing to loyally serve the United" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s70103», "a/6", some 6⟩, rules := [{ kind := .purpose, who := "corporation", what := "preserve spirit of shipmanship by assisting shipmates and families", quote := "preserving the spirit of shipmanship by providing" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s70103», "a/7", some 7⟩, rules := [{ kind := .purpose, who := "corporation", what := "instill love of US and promote soundness of mind and body", quote := "instilling love of the United States and" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s70103», "b", some 8⟩, rules := [{ kind := .duty, who := "corporation", what := "function as educational, patriotic, civic, historical, and research organization", scope := "under the laws of Delaware", quote := "function as an educational, patriotic, civic" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s70104 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s70104»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s70104», "a", some 0⟩, rules := [{ kind := .effect, who := "corporation", what := "membership eligibility and rights are as provided in articles/bylaws", exc := ["as provided in this chapter"], quote := "eligibility for membership in the corporation" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s70104», "b", some 1⟩, rules := [{ kind := .prohibition, who := "corporation", what := "membership terms must not discriminate on protected bases", quote := "terms of membership may not discriminate" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s70105 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s70105»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s70105», "a", some 0⟩, rules := [{ kind := .effect, who := "corporation", what := "board of directors and responsibilities are as provided in bylaws/articles", quote := "board of directors and the responsibilities of" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s70105», "b", some 1⟩, rules := [{ kind := .effect, who := "corporation", what := "officers and election are as provided in bylaws and articles", quote := "officers and the election of officers are" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s70105», "c", some 2⟩, rules := [{ kind := .prohibition, who := "corporation", what := "requirements for serving as director/officer must not discriminate on protected bases", quote := "requirements for serving as a director" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s70106 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s70106»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s70106», "", none⟩, rules := [{ kind := .power, who := "corporation", what := "exercise only powers provided in bylaws and State-filed articles", quote := "has only the powers provided in its" }] }],
+    worded := [none] }
+
+noncomputable def c_s70107 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s70107»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s70107», "a", some 0⟩, rules := [{ kind := .prohibition, who := "corporation", what := "not issue stock or declare or pay dividend", quote := "may not issue stock or declare or" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s70107», "b", some 1⟩, rules := [{ kind := .prohibition, who := "corporation", what := "not distribute income or assets to director, officer, or member", exc := ["reasonable compensation or reimbursement of necessary expenses"], quote := "may not inure to the benefit of" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s70107», "c", some 2⟩, rules := [{ kind := .prohibition, who := "corporation", what := "not make loan to director, officer, employee, or member", quote := "may not make a loan to a" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s70107», "d", some 3⟩, rules := [{ kind := .prohibition, who := "corporation", what := "not claim congressional approval or federal authority for activities", quote := "may not claim congressional approval or the" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s70108 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s70108»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s70108», "a", some 0⟩, rules := [{ kind := .duty, who := "corporation", what := "maintain corporate status under laws of Pennsylvania", quote := "maintain its status as a corporation" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s70108», "b", some 1⟩, rules := [{ kind := .duty, who := "corporation", what := "maintain tax-exempt status under Internal Revenue Code of 1986", quote := "maintain its status as an organization" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s70109 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s70109»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s70109», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s70109», "a/1", some 1⟩, rules := [{ kind := .duty, who := "corporation", what := "keep correct and complete records of account", quote := "correct and complete records of account" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s70109», "a/2", some 2⟩, rules := [{ kind := .duty, who := "corporation", what := "keep minutes of proceedings of members, board, and authorized committees", quote := "minutes of the proceedings of its members" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s70109», "a/3", some 3⟩, rules := [{ kind := .duty, who := "corporation", what := "keep record of voting members at principal office", quote := "record of the names and addresses of" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s70109», "b", some 4⟩, rules := [{ kind := .right, who := "member entitled to vote", what := "inspect corporate records for proper purpose at reasonable time", quote := "inspect the records of the corporation for" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s70110 : Coverage :=
+  { sec := UsLaw.Usc.T36.«s70110»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T36.«s70110», "", none⟩, rules := [{ kind := .duty, who := "corporation", what := "comply with service of process laws of incorporating/operating States", quote := "comply with the law on service of" }] }],
+    worded := [none] }
+
+noncomputable def all : List Coverage := [c_s30907, c_s30908, c_s31101, c_s31102, c_s31103, c_s31104, c_s31105, c_s31106, c_s31107, c_s31108, c_s31109, c_s31110, c_s31111, c_s40101, c_s40102, c_s40103, c_s40104, c_s40105, c_s40106, c_s40107, c_s40108, c_s40109, c_s40110, c_s40111, c_s40112, c_s40301, c_s40302, c_s40303, c_s40304, c_s40305, c_s40306, c_s40307, c_s40501, c_s40502, c_s40503, c_s40504, c_s40505, c_s40506, c_s40507, c_s40508, c_s40509, c_s40510, c_s40511, c_s40701, c_s40702, c_s40703, c_s40704, c_s40705, c_s40706, c_s40707, c_s40721, c_s40722, c_s40723, c_s40724, c_s40725, c_s40726, c_s40727, c_s40728, c_s40728A, c_s40728B, c_s40729, c_s40730, c_s40731, c_s40732, c_s40733, c_s501, c_s50101, c_s50102, c_s50103, c_s50104, c_s50105, c_s50106, c_s50107, c_s50108, c_s50109, c_s50110, c_s50111, c_s50112, c_s502, c_s503, c_s50301, c_s50302, c_s50303, c_s50304, c_s50305, c_s50306, c_s50307, c_s50308, c_s50309, c_s504, c_s505, c_s506, c_s507, c_s508, c_s509, c_s510, c_s511, c_s60101, c_s60102, c_s60103, c_s60104, c_s60105, c_s60106, c_s60107, c_s60108, c_s60109, c_s60110, c_s60111, c_s60112, c_s701, c_s70101, c_s70102, c_s70103, c_s70104, c_s70105, c_s70106, c_s70107, c_s70108, c_s70109, c_s70110]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s170308, c_s170309, c_s170310, c_s170311, c_s170312, c_s170313, c_s170501, c_s170502, c_s170503, c_s170504, c_s170505, c_s170506, c_s170507, c_s170508, c_s170509, c_s170510, c_s170511, c_s170512, c_s190101, c_s190102, c_s190103, c_s190104, c_s190105, c_s190106, c_s190107, c_s190108, c_s190109, c_s190110, c_s190111, c_s190112, c_s190301, c_s190302, c_s190303, c_s190304, c_s190305, c_s190306, c_s190307, c_s190308, c_s190309, c_s190310, c_s190311, c_s190312, c_s190313, c_s200101, c_s200102, c_s200103, c_s200104, c_s200105, c_s200106, c_s200301, c_s200302, c_s200303, c_s200304, c_s200305, c_s200306, c_s200307, c_s200308, c_s200309, c_s200310, c_s200311, c_s200312, c_s200313, c_s210101, c_s210102, c_s210103, c_s210104, c_s210105, c_s210106, c_s210107, c_s210301, c_s210302, c_s210303, c_s210304, c_s210305, c_s210306, c_s210307, c_s210308, c_s210309, c_s210310, c_s210311, c_s210312, c_s210313, c_s220101, c_s220102, c_s220103, c_s220104, c_s220105, c_s220106, c_s220107, c_s220108, c_s220109, c_s220110, c_s220111, c_s220112, c_s220113, c_s220114, c_s220301, c_s220302, c_s220303, c_s220304].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s220305, c_s220306, c_s220307, c_s220308, c_s220309, c_s220310, c_s220311, c_s220312, c_s220313, c_s220314, c_s220315, c_s220501, c_s220502, c_s220503, c_s220504, c_s220505, c_s220506, c_s220507, c_s220508, c_s220509].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s30907, c_s30908, c_s31101, c_s31102, c_s31103, c_s31104, c_s31105, c_s31106, c_s31107, c_s31108, c_s31109, c_s31110, c_s31111, c_s40101, c_s40102, c_s40103, c_s40104, c_s40105, c_s40106, c_s40107, c_s40108, c_s40109, c_s40110, c_s40111, c_s40112, c_s40301, c_s40302, c_s40303, c_s40304, c_s40305, c_s40306, c_s40307, c_s40501, c_s40502, c_s40503, c_s40504, c_s40505, c_s40506, c_s40507, c_s40508, c_s40509, c_s40510, c_s40511, c_s40701, c_s40702, c_s40703, c_s40704, c_s40705, c_s40706, c_s40707, c_s40721, c_s40722, c_s40723, c_s40724, c_s40725, c_s40726, c_s40727, c_s40728, c_s40728A, c_s40728B, c_s40729, c_s40730, c_s40731, c_s40732].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s40733, c_s501, c_s50101, c_s50102, c_s50103, c_s50104, c_s50105, c_s50106, c_s50107, c_s50108, c_s50109, c_s50110, c_s50111, c_s50112, c_s502, c_s503, c_s50301, c_s50302, c_s50303, c_s50304, c_s50305, c_s50306, c_s50307, c_s50308, c_s50309, c_s504, c_s505, c_s506, c_s507, c_s508, c_s509, c_s510, c_s511, c_s60101, c_s60102, c_s60103, c_s60104, c_s60105, c_s60106, c_s60107, c_s60108, c_s60109, c_s60110, c_s60111, c_s60112, c_s701, c_s70101, c_s70102, c_s70103, c_s70104, c_s70105, c_s70106, c_s70107, c_s70108, c_s70109, c_s70110].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T36.N8

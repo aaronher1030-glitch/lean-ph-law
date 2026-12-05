@@ -57,6 +57,7 @@ import UsLaw.Usc.T15
 import UsLaw.Usc.T16
 import UsLaw.Usc.T17
 import UsLaw.Usc.T18
+import UsLaw.Usc.T18a
 import UsLaw.Usc.T19
 import UsLaw.Usc.T2
 import UsLaw.Usc.T20

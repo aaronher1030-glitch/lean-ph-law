@@ -1,1468 +1,2488 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Usc.T15.S0
-import UsLaw.Usc.T22.S11
-import UsLaw.Usc.T22.S2
-import UsLaw.Usc.T22.S4
-import UsLaw.Usc.T22.S5
-import UsLaw.Usc.T5.S0
-import UsLaw.Usc.T5.S1
+import UsLaw.Cfr.T31.S15
+import UsLaw.Usc.T22.S13
+import UsLaw.Usc.T50.S5
 
 namespace UsLaw.Rules.Usc.T22.N8
 open UsLaw
 
-noncomputable def c_s9687 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s9687»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s9687», "", none⟩, rules := [{ kind := .effect, who := "Executive Schedule level II through V offices", what := "terminate upon transfer of all agency functions", exc := ["otherwise provided in chapter"], quote := "each position and office the incumbent of" }] }],
-    worded := [none] }
-
-noncomputable def c_s9688 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s9688»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s9688», "", none⟩, rules := [{ kind := .power, who := "OMB Director", what := "make incidental dispositions of personnel, assets, liabilities transferred", quote := "authorized and directed to make such additional" }] }],
-    worded := [none] }
-
-noncomputable def c_s9689 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s9689»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s9689», "", none⟩, rules := [{ kind := .effect, who := "reference to agency or officer whose functions transferred", what := "deemed to refer to Corporation or official", when := "on or after October 5, 2018", quote := "reference in any other Federal law to" }] }],
-    worded := [none] }
-
-noncomputable def c_s9701 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s9701»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s9701», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9701», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds May 20, 2018 Venezuelan electoral event had widespread fraud", quote := "Venezuela’s electoral event on May 20" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9701», "a/2", some 2⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds Nicolas Maduro's presidential tenure ended January 10, 2019", quote := "Nicolás Maduro’s tenure as President of" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9701», "a/3", some 3⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds Venezuelan National Assembly terminated Nicolas Maduro's presidential authority", quote := "The National Assembly of Venezuela approved a" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9701», "a/4", some 4⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds National Assembly President sworn in as Interim President", quote := "the President of the National Assembly of" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9701», "b", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9701», "b/1", some 6⟩, rules := [{ kind := .purpose, who := "Congress", what := "supports recognition of Juan Guaido as Interim President of Venezuela", quote := "to support the decisions by the United" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9701», "b/2", some 7⟩, rules := [{ kind := .purpose, who := "Congress", what := "encourages Interim President to advance efforts for democratic presidential elections", quote := "to encourage the Interim President of Venezuela" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9701», "b/3", some 8⟩, rules := [{ kind := .purpose, who := "Congress", what := "OAS and partner governments should support new Venezuelan presidential election", quote := "that the Organization of American States, with" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s9702 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s9702»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s9702», "a", some 0⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds National Assembly convened following December 6, 2015 elections", quote := "Congress finds that Venezuela’s unicameral National" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9702», "b", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "National Assembly is only national level democratic institution remaining", quote := "It is the sense of Congress that" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9702», "c", some 2⟩, rules := [{ kind := .purpose, who := "United States", what := "policy to recognize National Assembly as only legitimate national legislature", quote := "It is the policy of the United" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9702», "d", some 3⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "prioritize technical assistance to support Venezuela's National Assembly", quote := "The Secretary of State, in coordination with" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s9703 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s9703»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s9703», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9703», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9703», "a/1/A", some 2⟩, rules := [{ kind := .purpose, who := "Congress", what := "negotiations led by Interim President and National Assembly are supported", quote := "are supported by stakeholders in the international" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9703», "a/1/B", some 3⟩, rules := [{ kind := .purpose, who := "Congress", what := "negotiations include input and interests of Venezuelan civil society", quote := "include the input and interests of Venezuelan" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9703», "a/1/C", some 4⟩, rules := [{ kind := .purpose, who := "Congress", what := "negotiations represent best opportunity to reach solution to crisis", refs := [⟨UsLaw.Usc.T22.«s9703», "a/1/C/i", some 5⟩, ⟨UsLaw.Usc.T22.«s9703», "a/1/C/ii", some 6⟩, ⟨UsLaw.Usc.T22.«s9703», "a/1/C/iii", some 7⟩, ⟨UsLaw.Usc.T22.«s9703», "a/1/C/iv", some 8⟩, ⟨UsLaw.Usc.T22.«s9703», "a/1/C/v", some 9⟩], quote := "represent the best opportunity to reach a" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9703», "a/1/C/i", some 5⟩, rules := [{ kind := .purpose, who := "Congress", what := "solution includes holding free, fair, transparent presidential election", quote := "holding a new presidential election that complies" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9703», "a/1/C/ii", some 6⟩, rules := [{ kind := .purpose, who := "Congress", what := "solution includes ending Nicolas Maduro's usurpation of authorities", quote := "ending Nicolás Maduro’s usurpation of presidential" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9703», "a/1/C/iii", some 7⟩, rules := [{ kind := .purpose, who := "Congress", what := "solution includes restoring democracy and rule of law", quote := "restoring democracy and the rule of law" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9703», "a/1/C/iv", some 8⟩, rules := [{ kind := .purpose, who := "Congress", what := "solution includes freeing political prisoners", quote := "freeing political prisoners; and" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9703», "a/1/C/v", some 9⟩, rules := [{ kind := .purpose, who := "Congress", what := "solution includes facilitating delivery of humanitarian aid", quote := "facilitating the delivery of humanitarian aid" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9703», "a/2", some 10⟩, rules := [{ kind := .purpose, who := "Congress", what := "2017 dialogue failed because Maduro regime failed to participate credibly", quote := "dialogue between the Maduro regime and representatives" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9703», "a/3", some 11⟩, rules := [{ kind := .purpose, who := "Congress", what := "2016 negotiations failed because Maduro regime failed to participate credibly", quote := "negotiations between the Maduro regime and representatives" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9703», "b", some 12⟩, rules := [{ kind := .purpose, who := "United States", what := "policy to support diplomatic engagement for negotiated solution", refs := [⟨UsLaw.Usc.T22.«s9703», "a/1", some 1⟩], quote := "It is the policy of the United" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s9711 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s9711»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s9711», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9711», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "United States should expand peaceful humanitarian crisis efforts", quote := "the United States Government should expand efforts" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9711», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9711», "a/2/A", some 3⟩, rules := [{ kind := .purpose, who := "Congress", what := "humanitarian assistance should target needy through principled partners", quote := "should be targeted toward those most in" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9711», "a/2/B", some 4⟩, rules := [{ kind := .purpose, who := "Congress", what := "humanitarian assistance should bypass Maduro regime control or distribution", quote := "should not be passed through the control" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9711», "b", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9711», "b/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9711», "b/1/A", some 7⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "provide humanitarian assistance to individuals and communities in Venezuela", refs := [⟨UsLaw.Usc.T22.«s9711», "b/1/A/i", some 8⟩, ⟨UsLaw.Usc.T22.«s9711», "b/1/A/ii", some 9⟩, ⟨UsLaw.Usc.T22.«s9711», "b/1/A/iii", some 10⟩], quote := "The Secretary of State, in coordination with" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9711», "b/1/A/i", some 8⟩, rules := [{ kind := .other, who := "Secretary of State", what := "include public health commodities, services, medicines, medical supplies", quote := "public health commodities and services, including medicines" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9711», "b/1/A/ii", some 9⟩, rules := [{ kind := .other, who := "Secretary of State", what := "include basic food commodities and nutritional supplements", quote := "basic food commodities and nutritional supplements needed" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9711», "b/1/A/iii", some 10⟩, rules := [{ kind := .other, who := "Secretary of State", what := "include technical assistance for health and food commodity distribution", quote := "technical assistance to ensure that health and" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9711», "b/1/B", some 11⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "provide Venezuelans and hosting communities in neighboring countries aid", refs := [⟨UsLaw.Usc.T22.«s9711», "b/1/B/i", some 12⟩, ⟨UsLaw.Usc.T22.«s9711», "b/1/B/ii", some 13⟩, ⟨UsLaw.Usc.T22.«s9711», "b/1/B/iii", some 14⟩, ⟨UsLaw.Usc.T22.«s9711», "b/2", some 15⟩], quote := "Venezuelans and hosting communities, as appropriate" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9711», "b/1/B/i", some 12⟩, rules := [{ kind := .other, who := "Secretary of State", what := "include urgently needed health and nutritional assistance", quote := "urgently needed health and nutritional assistance, including" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9711», "b/1/B/ii", some 13⟩, rules := [{ kind := .other, who := "Secretary of State", what := "include food assistance for vulnerable individuals", quote := "food assistance for vulnerable individuals, including assistance" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9711», "b/1/B/iii", some 14⟩, rules := [{ kind := .other, who := "Secretary of State", what := "include hygiene supplies and sanitation services", quote := "hygiene supplies and sanitation services." }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9711», "b/2", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9711», "b/2/A", some 16⟩, rules := [{ kind := .permission, who := "Secretary of State", what := "may provide aid directly to Venezuelans or via communities", refs := [⟨UsLaw.Usc.T22.«s9711», "b/1/B", some 11⟩], quote := "may be provided—" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9711», "b/2/A/i", some 17⟩, rules := [{ kind := .permission, who := "aid administrator", what := "provide aid directly to Venezuelans in neighboring countries", refs := [⟨UsLaw.Usc.T22.«s9711», "b/1/B", some 11⟩], quote := "directly to Venezuelans in neighboring countries," }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9711», "b/2/A/ii", some 18⟩, rules := [{ kind := .permission, who := "aid administrator", what := "provide aid indirectly through communities where Venezuelans reside", refs := [⟨UsLaw.Usc.T22.«s9711», "b/1/B", some 11⟩], quote := "indirectly through the communities in which" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9711», "b/2/B", some 19⟩, rules := [{ kind := .purpose, who := "Secretary of State", what := "aid should focus on most vulnerable Venezuelans in neighboring countries", refs := [⟨UsLaw.Usc.T22.«s9711», "b/1/B", some 11⟩], quote := "should focus on the most vulnerable Venezuelans" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9711», "c", some 20⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "submit updated 2-year Venezuela humanitarian assistance strategy", when := "not later than 180 days after December 20, 2019", refs := [⟨UsLaw.Usc.T22.«s9711», "c/1", some 21⟩, ⟨UsLaw.Usc.T22.«s9711», "c/2", some 22⟩, ⟨UsLaw.Usc.T22.«s9711», "c/3", some 23⟩, ⟨UsLaw.Usc.T22.«s9711», "c/4", some 24⟩, ⟨UsLaw.Usc.T22.«s9711», "f", some 27⟩], quote := "the Secretary of State, in coordination with" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9711», "c/1", some 21⟩, rules := [{ kind := .other, who := "Secretary of State", what := "include description of United States humanitarian assistance provided", quote := "a description of the United States humanitarian" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9711», "c/2", some 22⟩, rules := [{ kind := .other, who := "Secretary of State", what := "include description of United States diplomatic efforts for international donor support", quote := "a description of United States diplomatic efforts" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9711», "c/3", some 23⟩, rules := [{ kind := .other, who := "Secretary of State", what := "include identification and description of willing assisting governments", quote := "the identification of governments that are willing" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9711», "c/4", some 24⟩, rules := [{ kind := .other, who := "Secretary of State", what := "include identification and description of multilateral institution assistance", quote := "the identification of the financial and technical" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9711», "d", some 25⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "work with foreign governments and multilateral organizations on summit and diplomacy", refs := [⟨UsLaw.Usc.T22.«s9711», "c", some 20⟩], quote := "The Secretary of State, in consultation with" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9711», "e", some 26⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize $400,000,000 for fiscal year 2020", when := "fiscal year 2020", amt := "$400,000,000", refs := [⟨UsLaw.Usc.T22.«s9711», "b", some 5⟩], quote := "There is authorized to be appropriated $400,000,000" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9711», "f", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9711», "f/1", some 28⟩, rules := [{ kind := .definition, who := "appropriate congressional committees", what := "Committee on Foreign Relations of Senate", scope := "/us/usc/t22/s9711", quote := "the Committee on Foreign Relations of the" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9711», "f/2", some 29⟩, rules := [{ kind := .definition, who := "appropriate congressional committees", what := "Committee on Appropriations of Senate", scope := "/us/usc/t22/s9711", quote := "the Committee on Appropriations of the Senate" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9711», "f/3", some 30⟩, rules := [{ kind := .definition, who := "appropriate congressional committees", what := "Committee on Foreign Affairs of House of Representatives", scope := "/us/usc/t22/s9711", quote := "the Committee on Foreign Affairs of the" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9711», "f/4", some 31⟩, rules := [{ kind := .definition, who := "appropriate congressional committees", what := "Committee on Appropriations of House of Representatives", scope := "/us/usc/t22/s9711", quote := "the Committee on Appropriations of the House" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31] }
-
-noncomputable def c_s9712 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s9712»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s9712», "a", some 0⟩, rules := [{ kind := .purpose, who := "Congress", what := "UN humanitarian agencies should conduct and publish independent assessments", refs := [⟨UsLaw.Usc.T22.«s9712», "a/1", some 1⟩, ⟨UsLaw.Usc.T22.«s9712», "a/2", some 2⟩, ⟨UsLaw.Usc.T22.«s9712», "a/3", some 3⟩], quote := "It is the sense of Congress that" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9712», "a/1", some 1⟩, rules := [{ kind := .other, who := "assessment", what := "includes extent and impact of food, medicine, and supply shortages", quote := "the extent and impact of the shortages" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9712», "a/2", some 2⟩, rules := [{ kind := .other, who := "assessment", what := "includes basic health indicators in Venezuela", quote := "basic health indicators in Venezuela, such as" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9712», "a/3", some 3⟩, rules := [{ kind := .other, who := "assessment", what := "includes efforts needed to resolve shortages and improve health indicators", refs := [⟨UsLaw.Usc.T22.«s9712», "a/1", some 1⟩, ⟨UsLaw.Usc.T22.«s9712», "a/2", some 2⟩], quote := "the efforts needed to resolve the shortages" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9712», "b", some 4⟩, rules := [{ kind := .purpose, who := "President", what := "should instruct Permanent Representative to support Resident Coordinator", refs := [⟨UsLaw.Usc.T22.«s9712», "b/1", some 5⟩, ⟨UsLaw.Usc.T22.«s9712», "b/2", some 6⟩], quote := "The President should instruct the Permanent Representative" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9712», "b/1", some 5⟩, rules := [{ kind := .other, who := "support", what := "contributes to Venezuela's long-term recovery", quote := "contributes to Venezuela’s long-term recovery; and" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9712», "b/2", some 6⟩, rules := [{ kind := .other, who := "support", what := "advances humanitarian efforts in Venezuela and neighboring countries", quote := "advances humanitarian efforts in Venezuela and for" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s9721 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s9721»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s9721», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "impose subsection (c) visa restrictions on certain foreign persons", refs := [⟨UsLaw.Usc.T22.«s9721», "c", some 12⟩, ⟨UsLaw.Usc.T22.«s9721», "a/1", some 1⟩, ⟨UsLaw.Usc.T22.«s9721», "a/2", some 4⟩, ⟨UsLaw.Usc.T22.«s9721», "a/3", some 5⟩], quote := "shall impose the visa restrictions described" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9721», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9721», "a/1/A", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9721», "a/1/B", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9721», "a/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9721», "a/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9721», "a/3/A", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9721», "a/3/B", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9721», "a/3/C", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9721», "b", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9721», "b/1", some 10⟩, rules := [{ kind := .effect, who := "person and family members", what := "no longer subject to visa restrictions", cond := ["person recognizes and pledges support for Interim President", "person was subject under (a)(1) or (a)(2)"], refs := [⟨UsLaw.Usc.T22.«s9721», "a/1", some 1⟩, ⟨UsLaw.Usc.T22.«s9721», "a/2", some 4⟩], quote := "shall no longer be subject" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9721», "b/2", some 11⟩, rules := [{ kind := .effect, who := "family members", what := "no longer subject to visa restrictions", cond := ["sanctioned person recognizes and pledges support", "family members subject under (a)(3)"], refs := [⟨UsLaw.Usc.T22.«s9721», "a/3", some 5⟩], quote := "shall no longer be subject" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9721», "c", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9721», "c/1", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9721», "c/1/A", some 14⟩, rules := [{ kind := .effect, who := "alien described in subsection (a)", what := "inadmissible to the United States", exc := ["c/3 applies"], refs := [⟨UsLaw.Usc.T22.«s9721», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s9721», "c/3", some 22⟩], quote := "inadmissible to the United States" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9721», "c/1/B", some 15⟩, rules := [{ kind := .effect, who := "alien described in subsection (a)", what := "ineligible to receive a visa or documentation", exc := ["c/3 applies"], refs := [⟨UsLaw.Usc.T22.«s9721», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s9721», "c/3", some 22⟩], quote := "ineligible to receive a visa" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9721», "c/1/C", some 16⟩, rules := [{ kind := .effect, who := "alien described in subsection (a)", what := "ineligible for admission, parole, or INA benefit", exc := ["c/3 applies"], refs := [⟨UsLaw.Usc.T22.«s9721», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s9721», "c/3", some 22⟩], quote := "otherwise ineligible to be admitted" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9721», "c/2", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9721», "c/2/A", some 18⟩, rules := [{ kind := .effect, who := "alien described in subsection (a)", what := "subject to revocation of visa or entry documentation", exc := ["c/3 applies"], refs := [⟨UsLaw.Usc.T22.«s9721», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s9721», "c/3", some 22⟩], quote := "subject to revocation of any visa" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9721», "c/2/B", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9721», "c/2/B/i", some 20⟩, rules := [{ kind := .procedure, who := "Secretary of State", what := "revocation takes effect immediately", refs := [⟨UsLaw.Usc.T22.«s9721», "c/2/A", some 18⟩], quote := "take effect immediately" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9721», "c/2/B/ii", some 21⟩, rules := [{ kind := .effect, who := "alien", what := "other valid visa or entry documentation automatically cancelled", refs := [⟨UsLaw.Usc.T22.«s9721», "c/2/A", some 18⟩], quote := "automatically cancel any other valid visa" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9721», "c/3", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9721», "c/3/A", some 23⟩, rules := [{ kind := .exemption, who := "alien", what := "visa sanctions not applicable", cond := ["necessary to comply with UN Headquarters Agreement"], refs := [⟨UsLaw.Usc.T22.«s9721», "c/1", some 13⟩, ⟨UsLaw.Usc.T22.«s9721», "c/2", some 17⟩], quote := "shall not apply with respect to" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9721», "c/3/B", some 24⟩, rules := [{ kind := .exemption, who := "alien", what := "visa sanctions not applicable", cond := ["necessary for law enforcement activity in United States"], refs := [⟨UsLaw.Usc.T22.«s9721», "c/1", some 13⟩, ⟨UsLaw.Usc.T22.«s9721», "c/2", some 17⟩], quote := "shall not apply with respect to" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9721», "d", some 25⟩, rules := [{ kind := .power, who := "President", what := "issue regulations, licenses, and orders to carry out section", quote := "shall issue such regulations, licenses" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
-
-noncomputable def c_s9722 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s9722»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s9722», "a", some 0⟩, rules := [{ kind := .effect, who := "sanctioned person", what := "no longer subject to subsection (b) sanctions", cond := ["recognizes and pledges support for Interim President"], refs := [⟨UsLaw.Usc.T22.«s9722», "b", some 1⟩], quote := "shall no longer be subject" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9722», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9722», "b/1/A", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9722», "b/1/B", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9722», "b/2/A", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9722», "b/2/B", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9722», "b/3/A", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9722», "b/3/B", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9722», "c", some 11⟩, rules := [{ kind := .power, who := "President", what := "issue regulations, licenses, and orders to carry out section", quote := "shall issue such regulations, licenses" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 6, some 7, some 9, some 10, some 11] }
-
-noncomputable def c_s9731 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s9731»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s9731», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9731», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "work with OAS to ensure credible international election observation", quote := "shall work with the Organization of" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9731», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9731», "a/2/A", some 3⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "work with NGOs to strengthen democratic governance and institutions", quote := "shall work with nongovernmental organizations" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9731», "a/2/B", some 4⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "work with NGOs to defend internationally recognized human rights", quote := "shall work with nongovernmental organizations" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9731», "a/2/C", some 5⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "work with NGOs to support independent media outlets", quote := "shall work with nongovernmental organizations" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9731», "a/2/D", some 6⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "work with NGOs to combat corruption and improve transparency", quote := "shall work with nongovernmental organizations" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9731», "b", some 7⟩, rules := [{ kind := .purpose, who := "Secretary of State", what := "should build diplomatic support for OAS election observation mission", quote := "should advocate and build diplomatic support" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9731», "c", some 8⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "provide briefing on strategy to specified congressional committees", when := "not later than 180 days after December 20, 2019", refs := [⟨UsLaw.Usc.T22.«s9731», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s9731», "c/1", some 9⟩, ⟨UsLaw.Usc.T22.«s9731», "c/2", some 10⟩, ⟨UsLaw.Usc.T22.«s9731», "c/3", some 11⟩, ⟨UsLaw.Usc.T22.«s9731», "c/4", some 12⟩], quote := "shall provide a briefing on the" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9731», "c/1", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9731», "c/2", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9731», "c/3", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9731», "c/4", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9731», "d", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9731», "d/1", some 14⟩, rules := [{ kind := .appropriation, who := "Secretary of State", what := "authorized appropriations to carry out subsection (a) activities", when := "fiscal year 2020", amt := "$17,500,000", refs := [⟨UsLaw.Usc.T22.«s9731», "a", some 0⟩], quote := "There are authorized to be appropriated" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9731», "d/2", some 15⟩, rules := [{ kind := .procedure, who := "Secretary of State", what := "notify Congress regarding expenditures from specified funds", refs := [⟨UsLaw.Usc.T22.«s9731», "d/1", some 14⟩], quote := "subject to the notification requirements applicable" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s9741 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s9741»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s9741», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9741», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9741», "a/1/A", some 2⟩, rules := [{ kind := .duty, who := "President", what := "advance coordinated international effort to share financial investigations intelligence", quote := "shall advance a coordinated international effort" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9741», "a/1/B", some 3⟩, rules := [{ kind := .duty, who := "President", what := "advance coordinated international effort to block identified assets", refs := [⟨UsLaw.Usc.T22.«s9741», "a/2", some 5⟩], quote := "shall advance a coordinated international effort" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9741», "a/1/C", some 4⟩, rules := [{ kind := .duty, who := "President", what := "advance coordinated international effort providing technical assistance for forfeitures", quote := "shall advance a coordinated international effort" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9741», "a/2", some 5⟩, rules := [{ kind := .duty, who := "President", what := "advance effort to carry out special financial investigations", quote := "shall advance a coordinated international effort" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9741», "b", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9741», "b/1", some 7⟩, rules := [{ kind := .duty, who := "President", what := "submit strategy for carrying out subsection (a) activities", when := "not later than 180 days after December 20, 2019", refs := [⟨UsLaw.Usc.T22.«s9741», "a", some 0⟩], quote := "shall submit a strategy for carrying" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9741», "b/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9741», "b/2/A", some 9⟩, rules := [{ kind := .duty, who := "President", what := "assess whether to establish managed fund for identified assets", refs := [⟨UsLaw.Usc.T22.«s9741», "a/2", some 5⟩, ⟨UsLaw.Usc.T22.«s9741», "b/1", some 7⟩], quote := "assess whether the United States or" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9741», "b/2/B", some 10⟩, rules := [{ kind := .duty, who := "President", what := "include recommendations for actions needed to manage fund", refs := [⟨UsLaw.Usc.T22.«s9741», "b/1", some 7⟩, ⟨UsLaw.Usc.T22.«s9741», "b/2/A", some 9⟩], quote := "include such recommendations as the President" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s9751 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s9751»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s9751», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "offer technical assistance to partner governments for targeted sanctions", refs := [⟨UsLaw.Usc.T22.«s9751», "a/1", some 1⟩, ⟨UsLaw.Usc.T22.«s9751», "a/2", some 2⟩, ⟨UsLaw.Usc.T22.«s9751», "a/3", some 3⟩], quote := "shall offer to provide technical assistance" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9751», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9751», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9751», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9751», "b", some 4⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "engage in diplomatic efforts with partners to impose sanctions", refs := [⟨UsLaw.Usc.T22.«s9751», "a", some 0⟩], quote := "shall engage in diplomatic efforts with" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9751», "c", some 5⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "submit strategy for subsection (a) activities to committees", when := "not later than 90 days after December 20, 2019", refs := [⟨UsLaw.Usc.T22.«s9751», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s9751», "c/1", some 6⟩, ⟨UsLaw.Usc.T22.«s9751», "c/2", some 7⟩, ⟨UsLaw.Usc.T22.«s9751», "c/3", some 8⟩, ⟨UsLaw.Usc.T22.«s9751», "c/4", some 9⟩, ⟨UsLaw.Usc.T22.«s9751», "c/5", some 10⟩, ⟨UsLaw.Usc.T22.«s9751», "c/6", some 11⟩], quote := "shall submit a strategy for carrying" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9751», "c/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9751», "c/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9751», "c/3", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9751», "c/4", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9751», "c/5", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9751», "c/6", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9751», "d", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9751», "d/1", some 13⟩, rules := [{ kind := .appropriation, who := "Secretary of State", what := "authorized appropriations to carry out subsection (a) activities", when := "fiscal year 2020", amt := "$3,000,000", refs := [⟨UsLaw.Usc.T22.«s9751», "a", some 0⟩], quote := "There is authorized to be appropriated" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9751», "d/2", some 14⟩, rules := [{ kind := .procedure, who := "Secretary of State", what := "subject expenditures to specified notification requirements", refs := [⟨UsLaw.Usc.T22.«s9751», "d/1", some 13⟩], quote := "subject to the notification requirements applicable" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s9752 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s9752»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s9752», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9752», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "findings regarding Rosneft loan and CITGO collateral", quote := "In late 2016, Venezuelan state-owned" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9752», "a/2", some 2⟩, rules := [{ kind := .purpose, who := "Congress", what := "findings regarding CITGO operations and United States infrastructure", quote := "CITGO, a wholly owned subsidiary of" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9752», "a/3", some 3⟩, rules := [{ kind := .purpose, who := "Congress", what := "findings regarding United States sanctions on Rosneft", quote := "The Department of the Treasury imposed" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9752», "a/4", some 4⟩, rules := [{ kind := .purpose, who := "Congress", what := "findings regarding designation of energy sector as critical infrastructure", quote := "The Department of Homeland Security has" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9752», "a/5", some 5⟩, rules := [{ kind := .purpose, who := "Congress", what := "findings regarding risk of default and Russian control", quote := "The growing economic crisis in Venezuela" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9752», "b", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9752», "b/1", some 7⟩, rules := [{ kind := .purpose, who := "Congress", what := "sense of Congress regarding national security risk of Rosneft control", quote := "control of critical United States energy" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9752», "b/2", some 8⟩, rules := [{ kind := .purpose, who := "Congress", what := "sense of Congress regarding CFIUS consideration of CITGO default", quote := "a default by PDVSA on its" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9752», "c", some 9⟩, rules := [{ kind := .duty, who := "President", what := "prevent Rosneft from gaining control of critical US energy infrastructure", quote := "shall take all necessary steps to" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9752», "d", some 10⟩, rules := [{ kind := .duty, who := "President", what := "submit report assessing national security risks of Russian acquisition", when := "not later than 90 days after December 20, 2019", refs := [⟨UsLaw.Usc.T22.«s9752», "d/1", some 11⟩, ⟨UsLaw.Usc.T22.«s9752», "d/2", some 12⟩, ⟨UsLaw.Usc.T22.«s9752», "d/3", some 13⟩, ⟨UsLaw.Usc.T22.«s9752», "d/4", some 14⟩, ⟨UsLaw.Usc.T22.«s9752», "d/5", some 15⟩, ⟨UsLaw.Usc.T22.«s9752», "d/6", some 16⟩], quote := "shall submit a report assessing the" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9752», "d/1", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9752», "d/2", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9752», "d/3", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9752», "d/4", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9752», "d/5", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9752», "d/6", some 16⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s9753 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s9753»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s9753», "a", some 0⟩, rules := [{ kind := .other, who := "section", what := "cited as Russian-Venezuelan Threat Mitigation Act", quote := "may be cited as the “Russian-Venezuelan" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9753», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9753», "b/1", some 2⟩, rules := [{ kind := .definition, who := "appropriate congressional committees", what := "Committee on Foreign Relations and Committee on Foreign Affairs", refs := [⟨UsLaw.Usc.T22.«s9753», "b/1/A", some 3⟩, ⟨UsLaw.Usc.T22.«s9753», "b/1/B", some 4⟩], quote := "“appropriate congressional committees” means" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9753», "b/1/A", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9753», "b/1/B", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9753», "b/2", some 5⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "submit threat assessment report to appropriate congressional committees", when := "not later than 120 days after December 20, 2019", refs := [⟨UsLaw.Usc.T22.«s9753», "b/1", some 2⟩, ⟨UsLaw.Usc.T22.«s9753», "b/2/A", some 6⟩, ⟨UsLaw.Usc.T22.«s9753», "b/2/B", some 7⟩, ⟨UsLaw.Usc.T22.«s9753», "b/2/C", some 8⟩], quote := "shall submit a report to the" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9753», "b/2/A", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9753», "b/2/B", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9753», "b/2/C", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9753», "c", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9753», "c/1", some 10⟩, rules := [{ kind := .definition, who := "alien described in this paragraph", what := "alien acting on behalf of Russia supporting Maduro forces", quote := "is an alien who the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9753», "c/2", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9753», "c/2/A", some 12⟩, rules := [{ kind := .effect, who := "alien described in paragraph (1)", what := "inadmissible to the United States", exc := ["c/4 applies", "c/5 applies"], refs := [⟨UsLaw.Usc.T22.«s9753», "c/1", some 10⟩, ⟨UsLaw.Usc.T22.«s9753», "c/4", some 20⟩, ⟨UsLaw.Usc.T22.«s9753», "c/5", some 23⟩], quote := "inadmissible to the United States" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9753», "c/2/B", some 13⟩, rules := [{ kind := .effect, who := "alien described in paragraph (1)", what := "ineligible to receive visa or entry documentation", exc := ["c/4 applies", "c/5 applies"], refs := [⟨UsLaw.Usc.T22.«s9753», "c/1", some 10⟩, ⟨UsLaw.Usc.T22.«s9753», "c/4", some 20⟩, ⟨UsLaw.Usc.T22.«s9753», "c/5", some 23⟩], quote := "ineligible to receive a visa" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9753», "c/2/C", some 14⟩, rules := [{ kind := .effect, who := "alien described in paragraph (1)", what := "ineligible for admission, parole, or INA benefit", exc := ["c/4 applies", "c/5 applies"], refs := [⟨UsLaw.Usc.T22.«s9753», "c/1", some 10⟩, ⟨UsLaw.Usc.T22.«s9753», "c/4", some 20⟩, ⟨UsLaw.Usc.T22.«s9753», "c/5", some 23⟩], quote := "otherwise ineligible to be admitted" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9753», "c/3", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9753», "c/3/A", some 16⟩, rules := [{ kind := .effect, who := "alien described in paragraph (1)", what := "subject to revocation of visa or entry documentation", exc := ["c/4 applies", "c/5 applies"], refs := [⟨UsLaw.Usc.T22.«s9753», "c/1", some 10⟩, ⟨UsLaw.Usc.T22.«s9753», "c/4", some 20⟩, ⟨UsLaw.Usc.T22.«s9753», "c/5", some 23⟩], quote := "subject to revocation of any visa" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9753», "c/3/B", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9753», "c/3/B/i", some 18⟩, rules := [{ kind := .procedure, who := "Secretary of State", what := "revocation takes effect immediately", refs := [⟨UsLaw.Usc.T22.«s9753», "c/3/A", some 16⟩], quote := "take effect immediately" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9753», "c/3/B/ii", some 19⟩, rules := [{ kind := .effect, who := "alien", what := "other valid visa or entry documentation automatically cancelled", refs := [⟨UsLaw.Usc.T22.«s9753», "c/3/A", some 16⟩], quote := "automatically cancel any other valid visa" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9753», "c/4", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9753», "c/4/A", some 21⟩, rules := [{ kind := .exemption, who := "alien", what := "sanctions inapplicable", cond := ["necessary to comply with UN Headquarters Agreement"], refs := [⟨UsLaw.Usc.T22.«s9753», "c/2", some 11⟩, ⟨UsLaw.Usc.T22.«s9753», "c/3", some 15⟩], quote := "shall not apply with respect to" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9753», "c/4/B", some 22⟩, rules := [{ kind := .exemption, who := "alien", what := "sanctions inapplicable", cond := ["necessary to assist US law enforcement activity"], refs := [⟨UsLaw.Usc.T22.«s9753», "c/2", some 11⟩, ⟨UsLaw.Usc.T22.«s9753», "c/3", some 15⟩], quote := "shall not apply with respect to" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9753», "c/5", some 23⟩, rules := [{ kind := .power, who := "President", what := "waive application of subsection", cond := ["in national interest", "notice submitted to congressional committees"], refs := [⟨UsLaw.Usc.T22.«s9753», "b/1", some 2⟩, ⟨UsLaw.Usc.T22.«s9753», "c/5/A", some 24⟩, ⟨UsLaw.Usc.T22.«s9753», "c/5/B", some 25⟩], quote := "may waive the application of this" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9753», "c/5/A", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9753», "c/5/B", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9753», "c/6", some 26⟩, rules := [{ kind := .effect, who := "subsection (c)", what := "terminates 1 year after December 20, 2019", when := "December 20, 2020", quote := "This subsection shall terminate on the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26] }
-
-noncomputable def c_s9754 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s9754»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s9754», "a", some 0⟩, rules := [{ kind := .other, who := "section", what := "cited as Venezuela Arms Restriction Act", quote := "may be cited as the “Venezuela" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9754», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9754», "b/1", some 2⟩, rules := [{ kind := .definition, who := "appropriate congressional committees", what := "specified congressional committees", refs := [⟨UsLaw.Usc.T22.«s9754», "b/1/A", some 3⟩, ⟨UsLaw.Usc.T22.«s9754», "b/1/B", some 4⟩, ⟨UsLaw.Usc.T22.«s9754», "b/1/C", some 5⟩, ⟨UsLaw.Usc.T22.«s9754», "b/1/D", some 6⟩], quote := "“appropriate congressional committees” means" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9754», "b/1/A", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9754», "b/1/B", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9754», "b/1/C", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9754», "b/1/D", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9754», "b/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9754», "b/2/A", some 8⟩, rules := [{ kind := .definition, who := "covered article or service", what := "defense article, service, or specified crime control article", scope := "subsection (c)", refs := [⟨UsLaw.Usc.T22.«s9754», "c", some 24⟩, ⟨UsLaw.Usc.T22.«s9754», "b/2/A/i", some 9⟩, ⟨UsLaw.Usc.T22.«s9754», "b/2/A/ii", some 10⟩], quote := "for purposes of subsection (c), means" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9754», "b/2/A/i", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9754», "b/2/A/ii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9754», "b/2/B", some 11⟩, rules := [{ kind := .definition, who := "covered article or service", what := "defense article, service, or crime control article", scope := "subsection (d)", refs := [⟨UsLaw.Usc.T22.«s9754», "d", some 29⟩, ⟨UsLaw.Usc.T22.«s9754», "b/2/B/i", some 12⟩, ⟨UsLaw.Usc.T22.«s9754», "b/2/B/ii", some 13⟩], quote := "for purposes of subsection (d), means" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9754», "b/2/B/i", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9754», "b/2/B/ii", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9754», "b/3", some 14⟩, rules := [{ kind := .definition, who := "foreign person", what := "person that is not a United States person", refs := [⟨UsLaw.Usc.T22.«s9754», "b/6", some 21⟩], quote := "means a person that is not" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9754», "b/4", some 15⟩, rules := [{ kind := .definition, who := "person", what := "individual or entity", quote := "means an individual or entity" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9754», "b/5", some 16⟩, rules := [{ kind := .definition, who := "security forces of Venezuela", what := "specified Venezuelan military, intelligence, police, and investigative forces", refs := [⟨UsLaw.Usc.T22.«s9754», "b/5/A", some 17⟩, ⟨UsLaw.Usc.T22.«s9754», "b/5/B", some 18⟩, ⟨UsLaw.Usc.T22.«s9754», "b/5/C", some 19⟩, ⟨UsLaw.Usc.T22.«s9754», "b/5/D", some 20⟩], quote := "“security forces of Venezuela” includes" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9754», "b/5/A", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9754», "b/5/B", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9754», "b/5/C", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9754», "b/5/D", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9754», "b/6", some 21⟩, rules := [{ kind := .definition, who := "United States person", what := "citizen, permanent resident, or domestic entity", refs := [⟨UsLaw.Usc.T22.«s9754», "b/6/A", some 22⟩, ⟨UsLaw.Usc.T22.«s9754», "b/6/B", some 23⟩], quote := "“United States person” means" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9754», "b/6/A", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9754», "b/6/B", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9754», "c", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9754», "c/1", some 25⟩, rules := [{ kind := .prohibition, who := "person", what := "must not export covered articles or services to Maduro security forces", refs := [⟨UsLaw.Usc.T22.«s9754», "b/2/A", some 8⟩, ⟨UsLaw.Usc.T22.«s9754», "b/5", some 16⟩], quote := "may not be exported from the" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9754», "c/2", some 26⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "determine unauthorized transfers of covered articles and report to committees", when := "not later than 180 days after December 20, 2019", refs := [⟨UsLaw.Usc.T22.«s9754», "b/1", some 2⟩, ⟨UsLaw.Usc.T22.«s9754», "b/2/A", some 8⟩, ⟨UsLaw.Usc.T22.«s9754», "b/5", some 16⟩, ⟨UsLaw.Usc.T22.«s9754», "c/2/A", some 27⟩, ⟨UsLaw.Usc.T22.«s9754», "c/2/B", some 28⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9754», "c/2/A", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9754», "c/2/B", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9754», "d", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9754», "d/1", some 30⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "submit report to committees regarding foreign transfers of covered articles", when := "not later than 180 days after December 20, 2019", refs := [⟨UsLaw.Usc.T22.«s9754», "b/1", some 2⟩, ⟨UsLaw.Usc.T22.«s9754», "b/2/B", some 11⟩, ⟨UsLaw.Usc.T22.«s9754», "b/5", some 16⟩, ⟨UsLaw.Usc.T22.«s9754», "d/2", some 31⟩], quote := "shall submit a report to the" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9754», "d/2", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9754», "d/2/A", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9754», "d/2/B", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9754», "d/2/C", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9754», "e", some 35⟩, rules := [{ kind := .effect, who := "section", what := "terminates on earlier of 3 years or presidential certification", when := "earlier of December 20, 2022 or democratic certification", refs := [⟨UsLaw.Usc.T22.«s9754», "e/1", some 36⟩, ⟨UsLaw.Usc.T22.«s9754», "e/2", some 37⟩], quote := "This section shall terminate on the" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9754», "e/1", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9754», "e/2", some 37⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37] }
-
-noncomputable def c_s9761 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s9761»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s9761», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9761», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9761», "a/1/A", some 2⟩, rules := [{ kind := .duty, who := "Secretary of State and Administrator of USAID", what := "provide briefing to requested congressional committee", when := "within 15 days of request", refs := [⟨UsLaw.Usc.T22.«s9761», "a/2", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9761», "a/1/B", some 3⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "provide briefing to requested congressional committee", when := "within 15 days of request", refs := [⟨UsLaw.Usc.T22.«s9761», "a/2", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9761», "a/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9761», "a/2/A", some 5⟩, rules := [{ kind := .definition, who := "congressional committees listed in this paragraph", what := "Committee on Foreign Relations of the Senate", scope := "a/1", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9761», "a/2/B", some 6⟩, rules := [{ kind := .definition, who := "congressional committees listed in this paragraph", what := "Committee on Appropriations of the Senate", scope := "a/1", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9761», "a/2/C", some 7⟩, rules := [{ kind := .definition, who := "congressional committees listed in this paragraph", what := "Committee on Foreign Affairs of House", scope := "a/1", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9761», "a/2/D", some 8⟩, rules := [{ kind := .definition, who := "congressional committees listed in this paragraph", what := "Committee on Appropriations of House", scope := "a/1", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9761», "b", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9761», "b/1", some 10⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "provide briefing to requested congressional committee", when := "within 15 days of request", refs := [⟨UsLaw.Usc.T22.«s9761», "b/2", some 11⟩, ⟨UsLaw.Usc.T22.«s9712», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9761», "b/2", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9761», "b/2/A", some 12⟩, rules := [{ kind := .definition, who := "congressional committees listed in this paragraph", what := "Committee on Foreign Relations of the Senate", scope := "b/1", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9761», "b/2/B", some 13⟩, rules := [{ kind := .definition, who := "congressional committees listed in this paragraph", what := "Committee on Foreign Affairs of House", scope := "b/1", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9761», "c", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9761», "c/1", some 15⟩, rules := [{ kind := .duty, who := "Secretary of State and Director of National Intelligence", what := "provide briefing to requested congressional committee", when := "within 15 days of request", refs := [⟨UsLaw.Usc.T22.«s9761», "c/2", some 16⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9761», "c/2", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9761», "c/2/A", some 17⟩, rules := [{ kind := .definition, who := "congressional committees listed in this paragraph", what := "Committee on Foreign Relations of the Senate", scope := "c/1", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9761», "c/2/B", some 18⟩, rules := [{ kind := .definition, who := "congressional committees listed in this paragraph", what := "Select Committee on Intelligence of the Senate", scope := "c/1", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9761», "c/2/C", some 19⟩, rules := [{ kind := .definition, who := "congressional committees listed in this paragraph", what := "Committee on Foreign Affairs of House", scope := "c/1", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9761», "c/2/D", some 20⟩, rules := [{ kind := .definition, who := "congressional committees listed in this paragraph", what := "Permanent Select Committee on Intelligence of House", scope := "c/1", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9761», "d", some 21⟩, rules := [{ kind := .duty, who := "Secretary of State and Administrator of USAID", what := "provide briefing to requested congressional committee", when := "within 15 days of request", refs := [⟨UsLaw.Usc.T22.«s9761», "a/2", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9761», "e", some 22⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "provide briefing to requested congressional committee", when := "within 15 days of request", refs := [⟨UsLaw.Usc.T22.«s9761», "b/2", some 11⟩, ⟨UsLaw.Usc.T22.«s9721», "", none⟩, ⟨UsLaw.Usc.T22.«s9722», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9761», "f", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9761», "f/1", some 24⟩, rules := [{ kind := .duty, who := "Secretary of State, Secretary of Treasury, Attorney General", what := "provide briefing to requested congressional committee", when := "within 15 days of request", refs := [⟨UsLaw.Usc.T22.«s9761», "f/2", some 25⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9761», "f/2", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9761», "f/2/A", some 26⟩, rules := [{ kind := .definition, who := "congressional committees listed in this paragraph", what := "Committee on Foreign Relations of the Senate", scope := "f/1", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9761», "f/2/B", some 27⟩, rules := [{ kind := .definition, who := "congressional committees listed in this paragraph", what := "Committee on Banking, Housing, and Urban Affairs", scope := "f/1", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9761», "f/2/C", some 28⟩, rules := [{ kind := .definition, who := "congressional committees listed in this paragraph", what := "Committee on the Judiciary of the Senate", scope := "f/1", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9761», "f/2/D", some 29⟩, rules := [{ kind := .definition, who := "congressional committees listed in this paragraph", what := "Committee on Foreign Affairs of House", scope := "f/1", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9761», "f/2/E", some 30⟩, rules := [{ kind := .definition, who := "congressional committees listed in this paragraph", what := "Committee on Financial Services of House", scope := "f/1", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9761», "f/2/F", some 31⟩, rules := [{ kind := .definition, who := "congressional committees listed in this paragraph", what := "Committee on the Judiciary of House", scope := "f/1", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9761», "g", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9761», "g/1", some 33⟩, rules := [{ kind := .duty, who := "Secretary of State, Secretary of Treasury, Homeland Security", what := "provide briefing to requested congressional committee", when := "within 15 days of request", refs := [⟨UsLaw.Usc.T22.«s9761», "g/2", some 34⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9761», "g/2", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9761», "g/2/A", some 35⟩, rules := [{ kind := .definition, who := "congressional committees listed in this paragraph", what := "Committee on Foreign Relations of the Senate", scope := "g/1", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9761», "g/2/B", some 36⟩, rules := [{ kind := .definition, who := "congressional committees listed in this paragraph", what := "Committee on Homeland Security and Governmental Affairs", scope := "g/1", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9761», "g/2/C", some 37⟩, rules := [{ kind := .definition, who := "congressional committees listed in this paragraph", what := "Committee on Foreign Affairs of House", scope := "g/1", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9761», "g/2/D", some 38⟩, rules := [{ kind := .definition, who := "congressional committees listed in this paragraph", what := "Committee on Homeland Security of House", scope := "g/1", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38] }
-
-noncomputable def c_s9762 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s9762»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s9762», "", none⟩, rules := [{ kind := .effect, who := "court or officer", what := "chapter is not authorization for use of military force", quote := "Nothing in this chapter may be construed" }] }],
-    worded := [none] }
-
-noncomputable def c_s9763 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s9763»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s9763», "", none⟩, rules := [{ kind := .effect, who := "requirement to impose sanctions", what := "sanctions requirement terminates on December 31, 2023", when := "December 31, 2023", quote := "The requirement to impose sanctions under this" }] }],
-    worded := [none] }
-
-noncomputable def c_s9801 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s9801»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s9801», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9801», "1", some 0⟩, rules := [{ kind := .definition, who := "appropriate congressional committees", what := "Senate Foreign Relations and Appropriations, House Foreign Affairs and Appropriations", scope := "/us/usc/t22/s9801", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9801», "1/A", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9801», "1/B", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9801», "2", some 3⟩, rules := [{ kind := .definition, who := "relevant Federal department or agency", what := "State, USAID, Defense, Treasury, and other Presidentially determined agencies", scope := "/us/usc/t22/s9801", quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s9802 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s9802»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s9802», "", none⟩, rules := [{ kind := .purpose, who := "United States", what := "policy to stabilize conflict-affected areas and prevent global fragility", quote := "It is the policy of the United" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9802», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9802», "2", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9802», "3", some 2⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s9803 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s9803»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s9803», "a", some 0⟩, rules := [{ kind := .duty, who := "President", what := "establish ten-year Global Fragility Strategy", refs := [⟨UsLaw.Usc.T22.«s9803», "a/1", some 1⟩, ⟨UsLaw.Usc.T22.«s9803», "a/2", some 2⟩, ⟨UsLaw.Usc.T22.«s9803», "a/3", some 3⟩, ⟨UsLaw.Usc.T22.«s9803», "a/4", some 4⟩, ⟨UsLaw.Usc.T22.«s9803», "a/5", some 5⟩, ⟨UsLaw.Usc.T22.«s9803», "a/6", some 6⟩, ⟨UsLaw.Usc.T22.«s9803», "a/7", some 11⟩, ⟨UsLaw.Usc.T22.«s9803», "a/8", some 12⟩, ⟨UsLaw.Usc.T22.«s9803», "a/9", some 13⟩, ⟨UsLaw.Usc.T22.«s9803», "a/10", some 14⟩, ⟨UsLaw.Usc.T22.«s9803», "a/11", some 15⟩, ⟨UsLaw.Usc.T22.«s9803», "a/12", some 16⟩], quote := "The President, in coordination with the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9803», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9803», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9803», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9803», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9803», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9803», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9803», "a/6/A", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9803», "a/6/B", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9803», "a/6/C", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9803», "a/6/D", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9803», "a/7", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9803», "a/8", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9803», "a/9", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9803», "a/10", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9803», "a/11", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9803», "a/12", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9803», "b", some 17⟩, rules := [{ kind := .procedure, who := "President", what := "develop Global Fragility Strategy in consultation with listed stakeholders", refs := [⟨UsLaw.Usc.T22.«s9803», "a", some 0⟩], quote := "The Global Fragility Strategy required under this" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9803», "c", some 18⟩, rules := [{ kind := .duty, who := "President", what := "submit Global Fragility Strategy report to appropriate congressional committees", when := "within 270 days after December 20, 2019", refs := [⟨UsLaw.Usc.T22.«s9803», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s9803», "c/1", some 19⟩, ⟨UsLaw.Usc.T22.«s9803», "c/2", some 20⟩, ⟨UsLaw.Usc.T22.«s9803», "c/3", some 21⟩, ⟨UsLaw.Usc.T22.«s9803», "c/4", some 22⟩, ⟨UsLaw.Usc.T22.«s9803», "c/5", some 23⟩, ⟨UsLaw.Usc.T22.«s9803», "c/6", some 24⟩, ⟨UsLaw.Usc.T22.«s9803», "c/7", some 25⟩], quote := "Not later than 270 days after" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9803», "c/1", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9803», "c/2", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9803», "c/3", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9803», "c/4", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9803», "c/5", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9803», "c/6", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9803», "c/7", some 25⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
-
-noncomputable def c_s9804 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s9804»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s9804», "a", some 0⟩, rules := [{ kind := .power, who := "President", what := "select priority countries and priority regions for Global Fragility Strategy", refs := [⟨UsLaw.Usc.T22.«s9804», "a/1", some 1⟩, ⟨UsLaw.Usc.T22.«s9804», "a/2", some 13⟩, ⟨UsLaw.Usc.T22.«s9804», "b", some 14⟩], quote := "The President, in coordination with the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9804», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9804», "a/1/A", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9804», "a/1/B", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9804», "a/1/B/i", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9804», "a/1/B/ii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9804», "a/1/B/iii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9804», "a/1/B/iv", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9804», "a/1/C", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9804», "a/1/C/i", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9804», "a/1/C/i/I", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9804», "a/1/C/i/II", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9804», "a/1/C/ii", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9804», "a/2", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9804», "b", some 14⟩, rules := [{ kind := .duty, who := "State, USAID, Defense, other agencies", what := "brief appropriate congressional committees and consider congressional input", when := "prior to finalization of selection", refs := [⟨UsLaw.Usc.T22.«s9804», "a", some 0⟩], quote := "Prior to finalization of the selection of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s9805 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s9805»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s9805», "", none⟩, rules := [{ kind := .duty, who := "President", what := "submit ten-year priority country and regional plans to committees", when := "not later than one year after December 20, 2019", refs := [⟨UsLaw.Usc.T22.«s9805», "1", some 0⟩, ⟨UsLaw.Usc.T22.«s9805», "2", some 1⟩, ⟨UsLaw.Usc.T22.«s9805», "3", some 2⟩, ⟨UsLaw.Usc.T22.«s9805», "4", some 3⟩, ⟨UsLaw.Usc.T22.«s9805», "5", some 4⟩, ⟨UsLaw.Usc.T22.«s9805», "6", some 5⟩, ⟨UsLaw.Usc.T22.«s9805», "7", some 6⟩, ⟨UsLaw.Usc.T22.«s9805», "8", some 7⟩, ⟨UsLaw.Usc.T22.«s9805», "9", some 8⟩, ⟨UsLaw.Usc.T22.«s9805», "10", some 14⟩, ⟨UsLaw.Usc.T22.«s9805», "11", some 15⟩], quote := "Not later than one year after December" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9805», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9805», "2", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9805», "3", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9805», "4", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9805», "5", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9805», "6", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9805», "7", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9805», "8", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9805», "9", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9805», "9/A", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9805», "9/B", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9805», "9/C", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9805», "9/D", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9805», "9/E", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9805», "10", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9805», "11", some 15⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s9806 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s9806»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s9806», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9806», "1", some 0⟩, rules := [{ kind := .duty, who := "President", what := "ensure Global Fragility Strategy and country plans are implemented, updated, coordinated", quote := "the Global Fragility Strategy required under" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9806», "2", some 1⟩, rules := [{ kind := .duty, who := "President", what := "ensure strategy guides senior policy and is incorporated across government", quote := "the strategy is used to guide United" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s9807 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s9807»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s9807», "a", some 0⟩, rules := [{ kind := .duty, who := "President, State, USAID, Defense, heads of agencies", what := "submit unclassified biennial progress report to appropriate congressional committees", when := "two years after plans submitted, then every two years", refs := [⟨UsLaw.Usc.T22.«s9807», "a/1", some 1⟩, ⟨UsLaw.Usc.T22.«s9807», "a/2", some 2⟩, ⟨UsLaw.Usc.T22.«s9807», "a/3", some 3⟩, ⟨UsLaw.Usc.T22.«s9807», "a/4", some 4⟩], quote := "Not later than two years after the" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9807», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9807», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9807», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9807», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9807», "b", some 5⟩, rules := [{ kind := .duty, who := "Secretary of State, Administrator of USAID, Secretary of Defense", what := "provide briefings on implementation of chapter to appropriate congressional committees", when := "upon request of any such committee", quote := "The Secretary of State, the Administrator of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s9808 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s9808»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s9808», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9808», "a/1", some 1⟩, rules := [{ kind := .establishment, who := "Treasury of the United States", what := "establish Prevention and Stabilization Fund to support stabilization", quote := "There is established in the Treasury" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9808», "a/2", some 2⟩, rules := [{ kind := .appropriation, who := "Fund", what := "authorize appropriations of $200,000,000 for fiscal years 2020 through 2024", amt := "$200,000,000", quote := "There is authorized to be appropriated" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9808», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9808», "a/3/A", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9808», "a/3/A/i", some 5⟩, rules := [{ kind := .duty, who := "Department of State and USAID", what := "use appropriated amounts to support stabilization and prevent global fragility", quote := "Amounts authorized to be appropriated" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9808», "a/3/A/ii", some 6⟩, rules := [{ kind := .duty, who := "Department of State and USAID", what := "use appropriated amounts to provide assistance to designated liberated areas", quote := "to provide assistance to areas liberated" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9808», "a/3/B", some 7⟩, rules := [{ kind := .effect, who := "amounts authorized to be appropriated", what := "are in addition to other funds for paragraph (1) purposes", refs := [⟨UsLaw.Usc.T22.«s9808», "a/1", some 1⟩], quote := "are in addition to any funds" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9808», "a/4", some 8⟩, rules := [{ kind := .prohibition, who := "Department of State and USAID", what := "not obligate funds without 15 days advance congressional notification", exc := ["notified of amount and nature"], refs := [⟨UsLaw.Usc.T22.«s2394–1», "", none⟩], quote := "Funds may not be obligated under" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9808», "b", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9808», "b/1", some 10⟩, rules := [{ kind := .establishment, who := "Treasury of the United States", what := "establish Complex Crises Fund administered by USAID", quote := "There is established in the Treasury" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9808», "b/2", some 11⟩, rules := [{ kind := .appropriation, who := "Fund", what := "authorize appropriations of $30,000,000 for fiscal years 2020 through 2024", amt := "$30,000,000", quote := "There is authorized to be appropriated" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9808», "b/3", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9808», "b/3/A", some 13⟩, rules := [{ kind := .permission, who := "USAID", what := "use Fund amounts to carry out Foreign Assistance Act provisions", exc := ["section 620M of Foreign Assistance Act"], refs := [⟨UsLaw.Usc.T22.«s2378d», "", none⟩, ⟨UsLaw.Usc.T22.«s2151», "", none⟩], quote := "amounts in the Fund may be" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9808», "b/3/B", some 14⟩, rules := [{ kind := .effect, who := "amounts authorized to be appropriated", what := "are in addition to other amounts for subparagraph (A) purposes", refs := [⟨UsLaw.Usc.T22.«s9808», "b/3/A", some 13⟩], quote := "are in addition to any amounts" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9808», "b/4", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9808», "b/4/A", some 16⟩, rules := [{ kind := .prohibition, who := "USAID", what := "not expend Fund amounts for lethal assistance or natural disasters", quote := "Amounts in the Fund may not" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9808», "b/4/B", some 17⟩, rules := [{ kind := .prohibition, who := "USAID", what := "not use more than five percent of Fund for administration", amt := "<= 5%", quote := "Not more than five percent of" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9808», "b/5", some 18⟩, rules := [{ kind := .duty, who := "USAID", what := "notify appropriate congressional committees 5 days prior to obligating amounts", quote := "notify the appropriate congressional committees not" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9808», "b/6", some 19⟩, rules := [{ kind := .permission, who := "USAID", what := "waive paragraph (5) notification requirement", cond := ["prior notice poses substantial risk", "notice given within three days", "explanation provided"], refs := [⟨UsLaw.Usc.T22.«s9808», "b/5", some 18⟩, ⟨UsLaw.Usc.T22.«s9808», "b/6/A", some 20⟩, ⟨UsLaw.Usc.T22.«s9808», "b/6/B", some 21⟩], quote := "notification requirement under paragraph (5) may" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9808», "b/6/A", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9808», "b/6/B", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9808», "b/6/B/i", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9808», "b/6/B/ii", some 23⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
-
-noncomputable def c_s9809 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s9809»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s9809», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9809», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "relevant agency heads should develop adaptive planning under Strategy", quote := "It is the sense of Congress" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9809», "a/2", some 2⟩, rules := [{ kind := .purpose, who := "Congress", what := "relevant agency heads should integrate strategy into other policy areas", quote := "better integrate the strategy and other" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9809», "a/3", some 3⟩, rules := [{ kind := .purpose, who := "Congress", what := "relevant agency heads should support multilateral funds and initiatives", quote := "support transparent and accountable multilateral funds" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9809», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9809», "b/1", some 5⟩, rules := [{ kind := .permission, who := "Global Fragility Strategy", what := "be supported with other funds after consulting appropriate congressional committees", quote := "may, after consultation with the appropriate" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9809», "b/2", some 6⟩, rules := [{ kind := .duty, who := "Global Fragility Strategy", what := "seek to leverage non-United States Government funds", quote := "shall seek to leverage funds from" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9809», "c", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9809», "c/1", some 8⟩, rules := [{ kind := .power, who := "Secretary of State", what := "establish funding mechanisms including Global Fragility Fund", refs := [⟨UsLaw.Usc.T22.«s2357», "", none⟩, ⟨UsLaw.Usc.T22.«s2392», "", none⟩, ⟨UsLaw.Usc.T22.«s9809», "b", some 4⟩], quote := "Secretary of State is authorized to" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9809», "c/2", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9809», "c/2/A", some 10⟩, rules := [{ kind := .purpose, who := "funding mechanism", what := "should include input and participation by key donors and partners", refs := [⟨UsLaw.Usc.T22.«s9809», "c/1", some 8⟩], quote := "include input from and participation by" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9809», "c/2/B", some 11⟩, rules := [{ kind := .purpose, who := "funding mechanism", what := "should enhance donor coordination and cooperation", refs := [⟨UsLaw.Usc.T22.«s9809», "c/1", some 8⟩], quote := "enhance donor coordination and cooperation" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9809», "c/2/C", some 12⟩, rules := [{ kind := .purpose, who := "funding mechanism", what := "should advance clearly defined goals, objectives, and metrics", refs := [⟨UsLaw.Usc.T22.«s9809», "c/1", some 8⟩], quote := "advance clearly defined goals, objectives, and" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9809», "c/2/D", some 13⟩, rules := [{ kind := .purpose, who := "funding mechanism", what := "should focus on strengthening governance and conflict resolution capacity", refs := [⟨UsLaw.Usc.T22.«s9809», "c/1", some 8⟩], quote := "focus on strengthening national and local" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9809», "c/3", some 14⟩, rules := [{ kind := .prohibition, who := "Secretary of State", what := "not obligate funds except after consultation and 15 days advance notice", quote := "Funds may not be obligated under" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s9810 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s9810»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s9810», "", none⟩, rules := [{ kind := .effect, who := "chapter", what := "does not declare war or authorize use of military force", quote := "Nothing in this chapter shall be" }] }],
-    worded := [none] }
-
-noncomputable def c_s9901 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s9901»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s9901», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9901», "1", some 0⟩, rules := [{ kind := .purpose, who := "Congress", what := "findings regarding 2017 National Security Strategy", quote := "Congress makes the following findings" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9901», "2", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "findings regarding November 7, 2018 diplomatic cable", quote := "A November 7, 2018, cable" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9901», "3", some 2⟩, rules := [{ kind := .purpose, who := "Congress", what := "findings regarding January–February 2019 Foreign Service Journal", quote := "In the January–February 2019 issue" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s9902 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s9902»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s9902», "a", some 0⟩, rules := [{ kind := .duty, who := "chief of mission and Director of American Institute in Taiwan", what := "submit annual mission plans to Secretary of State", when := "annually after December 20, 2020", refs := [⟨UsLaw.Usc.T22.«s9902», "a/1", some 1⟩, ⟨UsLaw.Usc.T22.«s9902», "a/2", some 2⟩], quote := "shall submit to the Secretary of" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9902», "a/1", some 1⟩, rules := [{ kind := .duty, who := "chief of mission and Director of American Institute in Taiwan", what := "include commercial relations actions taken during previous year in mission plan", quote := "Data and other information regarding actions" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9902», "a/2", some 2⟩, rules := [{ kind := .duty, who := "chief of mission and Director of American Institute in Taiwan", what := "include anticipated economic and commercial priorities for coming year", quote := "anticipated economic and commercial priorities for" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9902», "b", some 3⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "submit annual report on commercial relations to congressional committees", quote := "Secretary of State, after receiving the" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s9903 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s9903»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s9903», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of State and Secretary of Commerce", what := "jointly produce and publish annual report on commercial relations abroad", quote := "shall jointly produce and make publicly" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9903», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary of State and Secretary of Commerce", what := "include specified items in report for each covered country or region", refs := [⟨UsLaw.Usc.T22.«s9903», "b/1", some 2⟩, ⟨UsLaw.Usc.T22.«s9903», "b/2", some 3⟩, ⟨UsLaw.Usc.T22.«s9903», "b/3", some 4⟩, ⟨UsLaw.Usc.T22.«s9903», "b/4", some 5⟩, ⟨UsLaw.Usc.T22.«s9903», "b/5", some 6⟩, ⟨UsLaw.Usc.T22.«s9903», "b/6", some 9⟩, ⟨UsLaw.Usc.T22.«s9903», "b/7", some 18⟩, ⟨UsLaw.Usc.T22.«s9903», "b/8", some 22⟩, ⟨UsLaw.Usc.T22.«s9903», "b/9", some 23⟩, ⟨UsLaw.Usc.T22.«s9903», "b/10", some 24⟩, ⟨UsLaw.Usc.T22.«s9903», "b/11", some 25⟩], quote := "Each report required under subsection (a)" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9903», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9903», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9903», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9903», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9903», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9903», "b/5/A", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9903», "b/5/B", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9903», "b/6", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9903», "b/6/A", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9903», "b/6/B", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9903», "b/6/C", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9903», "b/6/D", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9903», "b/6/E", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9903», "b/6/F", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9903», "b/6/G", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9903», "b/6/H", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9903», "b/7", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9903», "b/7/A", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9903», "b/7/B", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9903», "b/7/C", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9903», "b/8", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9903», "b/9", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9903», "b/10", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9903», "b/11", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9903», "c", some 26⟩, rules := [{ kind := .effect, who := "section", what := "does not require duplication of existing reports", quote := "Nothing in this section may be" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26] }
-
-noncomputable def c_s9904 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s9904»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s9904», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "coordinate whole-of-government effort supporting United States economic interests abroad", quote := "shall have primary responsibility for coordinating" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9904», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9904», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "chair the interagency coordinating committee established under subsection (c)", refs := [⟨UsLaw.Usc.T22.«s9904», "c", some 8⟩], quote := "chair the interagency coordinating committee established" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9904», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "develop and implement joint strategic plan under subsection (c)(4)", refs := [⟨UsLaw.Usc.T22.«s9904», "c/4", some 12⟩], quote := "develop and implement the joint strategic" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9904», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "advise designated Federal departments and agencies supporting trade relations", quote := "advise the Federal departments and agencies" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9904», "b/4", some 5⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "consult with private sector and establish State Department lead office", quote := "consult with the private sector in" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9904», "b/5", some 6⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "consult with Office of Management and Budget on resources", quote := "consult with the Office of Management" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9904», "b/6", some 7⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "brief Congress and make recommendations on trade capacity building", quote := "brief Congress on trade capacity building" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9904», "c", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9904», "c/1", some 9⟩, rules := [{ kind := .duty, who := "President", what := "establish Economic Diplomacy Action Group", quote := "President shall establish an interagency coordinating" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9904», "c/2", some 10⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "chair the Economic Diplomacy Action Group with specified vice-chairs", quote := "Group shall be chaired by the" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9904», "c/3", some 11⟩, rules := [{ kind := .power, who := "President", what := "appoint specified senior officials to Economic Diplomacy Action Group", quote := "President may appoint to the Group" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9904», "c/4", some 12⟩, rules := [{ kind := .duty, who := "Economic Diplomacy Action Group", what := "develop joint strategic plan for capacity building and technical assistance", quote := "Group shall develop a joint strategic" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9904», "d", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9904», "d/1", some 14⟩, rules := [{ kind := .duty, who := "Chair and Vice-Chairs of the Economic Diplomacy Action Group", what := "establish trade expansion advisory committee", quote := "Chair and Vice-Chairs of the" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9904», "d/2", some 15⟩, rules := [{ kind := .duty, who := "trade expansion advisory committee", what := "convene at least twice annually", quote := "advisory committee shall convene at least" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9904», "d/3", some 16⟩, rules := [{ kind := .duty, who := "trade expansion advisory committee", what := "advise Chair and Vice-Chairs on embassy support to private sector", refs := [⟨UsLaw.Usc.T22.«s9904», "d/3/A", some 17⟩, ⟨UsLaw.Usc.T22.«s9904», "d/3/B", some 18⟩, ⟨UsLaw.Usc.T22.«s9904», "d/3/C", some 19⟩], quote := "advisory committee shall advise the Chair" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9904», "d/3/A", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9904», "d/3/B", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9904», "d/3/C", some 19⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s9905 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s9905»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s9905», "a", some 0⟩, rules := [{ kind := .duty, who := "embassy mission teams", what := "convene local private sector representatives to consult on trade issues", quote := "embassy mission teams shall convene local" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9905», "b", some 1⟩, rules := [{ kind := .duty, who := "chief of mission", what := "include private-sector comments in mission plans submitted to Secretary", quote := "Written comments from local United States" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9905», "c", some 2⟩, rules := [{ kind := .duty, who := "chief of mission", what := "designate embassy point of contact for private sector consultation", quote := "chief of mission shall designate an" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9905», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s9905», "d/1", some 4⟩, rules := [{ kind := .duty, who := "Secretary of State, Secretary of Commerce, USTR, and agency heads", what := "protect proprietary marked business confidential information from disclosure", exc := ["notice given at submission", "party consents"], quote := "shall protect from disclosure any proprietary" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s9905», "d/2", some 5⟩, rules := [{ kind := .effect, who := "proprietary information", what := "considered trade secrets exempt from disclosure without express approval", refs := [⟨UsLaw.Usc.T5.«s552», "b/4", some 127⟩], quote := "considered to be a matter falling" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s9906 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s9906»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s9906», "", none⟩, rules := [{ kind := .duty, who := "Secretary of State and Secretary of Commerce", what := "take actions improving business awareness of Government tools abroad", quote := "Secretary of State and the Secretary" }] }],
-    worded := [none] }
-
-noncomputable def c_s290b : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290b»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290b», "", none⟩, rules := [{ kind := .appropriation, who := "Department of State", what := "contribution to working capital fund of Organization", amt := "$560,000", quote := "working capital fund of the" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290b», "a", some 0⟩, rules := [{ kind := .appropriation, who := "Department of State", what := "annual sums necessary for US share of expenses of Organization", quote := "such sums as may be" },
-        { kind := .effect, who := "US payments for fiscal year after 1958", what := "not exceed 33 1/3 per centum of total active member assessments", when := "fiscal year of Organization after 1958", amt := "<= 33 1/3%", quote := "not exceed 33⅓ per centum" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290b», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s290b», "b/1", some 2⟩, rules := [{ kind := .appropriation, who := "Department of State", what := "sums for salaries of representative, alternate, and staff and allowances", when := "fiscal year beginning July 1, 1947", amt := "<= $83,000", quote := "salaries of the representative and" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290b», "b/2", some 3⟩, rules := [{ kind := .appropriation, who := "Department of State", what := "sums for other participation expenses deemed necessary by Secretary of State", when := "fiscal year beginning July 1, 1947", amt := "<= $83,000", quote := "such other expenses as the" },
-        { kind := .effect, who := "expenses incurred under paragraph", what := "provisions and regulations of ref applicable to expenses incurred", refs := [⟨UsLaw.Usc.T22.«s290b», "b/2", some 3⟩], quote := "applicable to any expenses incurred" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s290c : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290c»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290c», "", none⟩, rules := [{ kind := .right, who := "United States", what := "withdraw from World Health Organization on one-year notice", cond := ["financial obligations met in full for current fiscal year"], quote := "reserves its right to withdraw" }] }],
-    worded := [none] }
-
-noncomputable def c_s290d : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290d»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290d», "", none⟩, rules := [{ kind := .effect, who := "Constitution of the World Health Organization", what := "not commit US to enact any specific legislative program", quote := "nothing in the Constitution of" }] }],
-    worded := [none] }
-
-noncomputable def c_s290e : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290e»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290e», "", none⟩, rules := [{ kind := .purpose, who := "Congress", what := "continue and strengthen mutual research efforts against diseases like heart disease and cancer", quote := "declares it to be the" },
-        { kind := .permission, who := "Congress", what := "invite World Health Organization to initiate research strengthening studies", quote := "Congress invites the World Health" }] }],
-    worded := [none] }
-
-noncomputable def c_s290e_1 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290e–1»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290e–1», "", none⟩, rules := [{ kind := .appropriation, who := "United States", what := "sums necessary for annual payment of expenses of Cancer Research Agency", quote := "authorized to be appropriated such" },
-        { kind := .effect, who := "annual payment to International Agency for Research on Cancer", what := "not exceed 16 per centum of assessed contributions", amt := "<= 16%", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s290f : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290f»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290f», "a", some 0⟩, rules := [{ kind := .establishment, who := "Inter-American Foundation", what := "creates corporate body as agency of United States", quote := "There is created as an" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290f», "b", some 1⟩, rules := [{ kind := .purpose, who := "Inter-American Foundation", what := "support developmental activities and achieve dignity, potential, and peace in Western Hemisphere", quote := "purpose of this section to" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290f», "b/1", some 2⟩, rules := [{ kind := .purpose, who := "Inter-American Foundation", what := "strengthen bonds of friendship and understanding in hemisphere", quote := "strengthen the bonds of friendship" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290f», "b/2", some 3⟩, rules := [{ kind := .purpose, who := "Inter-American Foundation", what := "support self-help efforts for individual development", quote := "support self-help efforts designed" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290f», "b/3", some 4⟩, rules := [{ kind := .purpose, who := "Inter-American Foundation", what := "stimulate and assist popular participation in development process", quote := "stimulate and assist effective and" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290f», "b/4", some 5⟩, rules := [{ kind := .purpose, who := "Inter-American Foundation", what := "encourage establishment and growth of democratic institutions", quote := "encourage the establishment and growth" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290f», "c", some 6⟩, rules := [{ kind := .duty, who := "Foundation", what := "carry out purposes primarily through private, individual, and international organizations", refs := [⟨UsLaw.Usc.T22.«s290f», "b", some 1⟩], quote := "Foundation shall carry out the" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290f», "d", some 7⟩, rules := [{ kind := .duty, who := "Foundation", what := "coordinate undertakings with developmental activities in Western Hemisphere to maximum extent", quote := "coordinate its undertakings with the" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290f», "e", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s290f», "e/1", some 9⟩, rules := [{ kind := .effect, who := "Foundation", what := "have perpetual succession unless dissolved by Act of Congress", quote := "shall have perpetual succession unless" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290f», "e/2", some 10⟩, rules := [{ kind := .power, who := "Foundation", what := "adopt, alter, and use judicially noticed corporate seal", quote := "adopt, alter, and use" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290f», "e/3", some 11⟩, rules := [{ kind := .power, who := "Foundation", what := "make and perform contracts with domestic or foreign persons and governments", quote := "make and perform contracts and" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290f», "e/4", some 12⟩, rules := [{ kind := .power, who := "Foundation", what := "determine and prescribe manner of incurring obligations and paying representation expenses", amt := "<= $10,000 per fiscal year", quote := "determine and prescribe the manner" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290f», "e/5", some 13⟩, rules := [{ kind := .power, who := "Foundation", what := "employ and fix compensation of up to 100 persons", amt := "<= 100 persons", quote := "employ and fix the compensation" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290f», "e/6", some 14⟩, rules := [{ kind := .power, who := "Foundation", what := "acquire, hold, improve, and dispose of real and personal property", quote := "acquire by purchase, devise, bequest" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290f», "e/7", some 15⟩, rules := [{ kind := .right, who := "Foundation", what := "use United States mails on same conditions as executive departments", quote := "entitled to the use of" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290f», "e/8", some 16⟩, rules := [{ kind := .power, who := "Foundation", what := "use information, services, and personnel of Government entities with their consent", quote := "avail itself of the use" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290f», "e/9", some 17⟩, rules := [{ kind := .power, who := "Foundation", what := "accept money, property, services, and make advances, grants, and loans", quote := "accept money, funds, property" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290f», "e/10", some 18⟩, rules := [{ kind := .power, who := "Foundation", what := "sue and be sued in corporate name in competent court", quote := "sue and be sued, complain" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290f», "e/11", some 19⟩, rules := [{ kind := .power, who := "Foundation", what := "exercise powers necessary and incident to carrying out duties", quote := "have such other powers as" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290f», "f", some 20⟩, rules := [{ kind := .duty, who := "Foundation", what := "liquidate assets and transfer them to US Treasury upon corporate termination", exc := ["otherwise provided by Congress"], when := "termination of corporate life", quote := "all of its assets shall" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290f», "g", some 21⟩, rules := [{ kind := .power, who := "Board of Directors", what := "manage Inter-American Foundation", quote := "management of the Foundation shall" },
-        { kind := .duty, who := "President", what := "appoint nine Board members with Senate advice and consent", quote := "appointed by the President, by" },
-        { kind := .duty, who := "President", what := "designate Chairman and Vice Chairman of Board", quote := "designate to serve as Chairman" },
-        { kind := .procedure, who := "President", what := "appoint six Board members from private life", quote := "Six members of the Board" },
-        { kind := .procedure, who := "President", what := "appoint three Board members from specified US or Inter-American Bank officials", quote := "Three members of the Board" },
-        { kind := .effect, who := "Board members", what := "serve six-year staggered terms and until successors qualify", amt := "6 years", quote := "appointed for terms of six" },
-        { kind := .prohibition, who := "Board of Directors", what := "have more than five members of any one political party", amt := "<= 5 members", quote := "No more than 5 members" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290f», "h", some 22⟩, rules := [{ kind := .right, who := "members of Board", what := "serve without compensation but receive reimbursed travel expenses under ref", refs := [⟨UsLaw.Usc.T22.«s290f», "h", some 22⟩], quote := "serve without additional compensation, but" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290f», "i", some 23⟩, rules := [{ kind := .duty, who := "Board of Directors", what := "direct exercise of all powers of Foundation", quote := "Board shall direct the exercise" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290f», "j", some 24⟩, rules := [{ kind := .power, who := "Board of Directors", what := "prescribe, amend, and repeal bylaws, rules, and regulations", quote := "Board may prescribe, amend, and" },
-        { kind := .procedure, who := "Board of Directors", what := "require majority of Board as quorum", quote := "majority of the Board shall" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290f», "k", some 25⟩, rules := [{ kind := .power, who := "Board of Directors", what := "appoint committees of two or more members with Board management powers", quote := "Board may appoint such committees" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290f», "l", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s290f», "l/1", some 27⟩, rules := [{ kind := .establishment, who := "President of Foundation", what := "chief executive officer appointed by Board of Directors", quote := "chief executive officer of the" },
-        { kind := .right, who := "President of Foundation", what := "receive compensation at Executive Schedule level IV rate", refs := [⟨UsLaw.Usc.T5.«s5315», "", none⟩], quote := "receive compensation at the rate" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290f», "l/2", some 28⟩, rules := [{ kind := .permission, who := "Foundation", what := "employ experts, consultants, or organizations under ref", refs := [⟨UsLaw.Usc.T22.«s290f», "l/2", some 28⟩], quote := "Experts and consultants, or organizations" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290f», "m", some 29⟩, rules := [{ kind := .establishment, who := "Council", what := "advisory body selected by Board from developmental experts", quote := "there shall be established a" },
-        { kind := .duty, who := "Board of Directors", what := "consult with Council from time to time", quote := "Board shall, from time to" },
-        { kind := .right, who := "members of Council", what := "receive reimbursed travel and other expenses under ref without compensation", refs := [⟨UsLaw.Usc.T22.«s290f», "m", some 29⟩], quote := "entitled to reimbursement in accordance" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290f», "n", some 30⟩, rules := [{ kind := .effect, who := "Foundation", what := "be nonprofit corporation without capital stock", quote := "Foundation shall be a nonprofit" },
-        { kind := .prohibition, who := "Foundation", what := "inure revenue, earnings, or property to directors, officers, or employees", quote := "No part of its revenue" },
-        { kind := .prohibition, who := "director, officer, or employee", what := "participate in deliberations or determinations affecting personal or business interests", quote := "participate in the deliberation upon" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290f», "o", some 31⟩, rules := [{ kind := .permission, who := "officers and employees of Foundation", what := "accept and hold uncompensated offices with foreign governments upon Foundation approval", quote := "accept and hold offices or" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290f», "p", some 32⟩, rules := [{ kind := .power, who := "Secretary of State", what := "detail jurisdiction employees to Foundation", quote := "authority to detail employees of" },
-        { kind := .effect, who := "detailed employee", what := "not lose privileges, rights, or seniority by virtue of detail", quote := "shall not lose any privileges" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290f», "q", some 33⟩, rules := [{ kind := .duty, who := "Foundation", what := "maintain principal office in metropolitan Washington, D.C., area", quote := "maintain its principal office in" },
-        { kind := .permission, who := "Foundation", what := "establish agencies or branch offices outside United States", quote := "establish agencies, branch offices, or" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290f», "r", some 34⟩, rules := [{ kind := .exemption, who := "Foundation", what := "exempt from taxation by US, territories, States, and local authorities", quote := "exempt from taxation now or" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290f», "s", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s290f», "s/1", some 36⟩, rules := [{ kind := .appropriation, who := "Foundation", what := "aggregate funds from Foreign Assistance Act for fiscal years 1970 and 1971", when := "fiscal years 1970 and 1971", amt := "<= $50,000,000", quote := "aggregate amount of $50,000,000 of" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290f», "s/2", some 37⟩, rules := [{ kind := .appropriation, who := "Foundation", what := "funds to carry out section for fiscal years 1992 and 1993", when := "fiscal year 1992", amt := "$28,800,000", quote := "appropriated $28,800,000 for fiscal" },
-        { kind := .appropriation, who := "Foundation", what := "funds to carry out section for fiscal years 1992 and 1993", when := "fiscal year 1993", amt := "$31,000,000", quote := "$31,000,000 for fiscal year 1993" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290f», "t", some 38⟩, rules := [{ kind := .effect, who := "Foundation", what := "subject to provisions of chapter 91 of title 31", quote := "subject to the provisions of" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290f», "u", some 39⟩, rules := [{ kind := .exemption, who := "grantee of Foundation", what := "not required to deposit grant interest in Treasury if used for grant", quote := "resulting interest is not required" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290f», "v", some 40⟩, rules := [{ kind := .permission, who := "Foundation", what := "use available funds for travel and meeting expenses described in ref", refs := [⟨UsLaw.Usc.T22.«s290f», "v", some 40⟩], quote := "used for the expenses described" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290f», "w", some 41⟩, rules := [{ kind := .permission, who := "Foundation", what := "use available funds for printing and binding without regard to ref", refs := [⟨UsLaw.Usc.T22.«s290f», "w", some 41⟩], quote := "used for printing and binding" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41] }
-
-noncomputable def c_s290g : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290g»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290g», "", none⟩, rules := [{ kind := .power, who := "President", what := "accept participation for United States in African Development Fund", quote := "authorized to accept participation for" }] }],
-    worded := [none] }
-
-noncomputable def c_s290g_1 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290g–1»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290g–1», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s290g–1», "a/1", some 1⟩, rules := [{ kind := .power, who := "President", what := "appoint Governor and Alternate Governor of the Fund", quote := "by and with the advice and consent" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290g–1», "a/2", some 2⟩, rules := [{ kind := .power, who := "President", what := "appoint Governor and Alternate Governor from Senate-confirmed officials", quote := "from among individuals serving as officials" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290g–1», "b", some 3⟩, rules := [{ kind := .duty, who := "Governor or Alternate Governor", what := "cast US votes for Director on Presidential instructions", quote := "shall cast the votes of the United" },
-        { kind := .permission, who := "Director representing US and Alternate", what := "receive compensation and allowances not exceeding chief of mission", cond := ["citizens of the United States"], quote := "may, in the discretion of the President" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s290g_10 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290g–10»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290g–10», "a", some 0⟩, rules := [{ kind := .power, who := "United States Governor", what := "contribute $50,000,000 to first replenishment of Fund", cond := ["necessary appropriations are obtained"], amt := "$50,000,000", quote := "authorized to contribute on behalf of" },
-        { kind := .duty, who := "Secretary of the Treasury", what := "begin discussions with donor nations on amounts and voting structure", quote := "directed to begin discussions with other" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290g–10», "b", some 1⟩, rules := [{ kind := .appropriation, who := "Secretary of the Treasury", what := "US contribution to African Development Fund", amt := "$50,000,000", quote := "authorized to be appropriated without fiscal" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s290g_11 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290g–11»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290g–11», "a", some 0⟩, rules := [{ kind := .power, who := "United States Governor", what := "contribute $125,000,000 to second replenishment of Fund", cond := ["necessary appropriations are obtained"], amt := "$125,000,000", quote := "authorized to contribute on behalf of" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290g–11», "b", some 1⟩, rules := [{ kind := .appropriation, who := "Secretary of the Treasury", what := "payment of US contribution to Fund", amt := "$125,000,000", quote := "authorized to be appropriated, without fiscal" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290g–11», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s290g–11», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "pay contribution by letter of credit in three annual installments", refs := [⟨UsLaw.Usc.T22.«s290g–11», "a", some 0⟩], quote := "shall pay the United States contribution" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290g–11», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "obtain certification from Fund regarding undisbursed balances on letters of credit", quote := "shall take the steps necessary to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s290g_12 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290g–12»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290g–12», "a/1", some 1⟩, rules := [{ kind := .power, who := "United States Governor", what := "contribute $150,000,000 to third replenishment of Fund", amt := "$150,000,000", quote := "authorized to contribute on behalf of" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290g–12», "a/2", some 2⟩, rules := [{ kind := .effect, who := "contribution commitment under a/1", what := "subject to obtaining necessary appropriations", refs := [⟨UsLaw.Usc.T22.«s290g–12», "a/1", some 1⟩], quote := "made subject to obtaining the necessary" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290g–12», "b", some 3⟩, rules := [{ kind := .appropriation, who := "Secretary of the Treasury", what := "payment of US contribution to Fund", amt := "$150,000,000", quote := "authorized to be appropriated, without fiscal" }] }],
-    worded := [some 1, some 2, some 3] }
-
-noncomputable def c_s290g_13 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290g–13»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290g–13», "a/1", some 1⟩, rules := [{ kind := .power, who := "United States Governor", what := "contribute $225,000,000 to fourth replenishment of Fund", amt := "$225,000,000", quote := "authorized to contribute $225,000,000 to" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290g–13», "a/2", some 2⟩, rules := [{ kind := .effect, who := "contribution commitment under a/1", what := "subject to obtaining necessary appropriations", refs := [⟨UsLaw.Usc.T22.«s290g–13», "a/1", some 1⟩], quote := "made subject to obtaining the necessary" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290g–13», "b", some 3⟩, rules := [{ kind := .appropriation, who := "Secretary of the Treasury", what := "payment of US contribution to Fund", amt := "$225,000,000", quote := "authorized to be appropriated, without fiscal" }] }],
-    worded := [some 1, some 2, some 3] }
-
-noncomputable def c_s290g_14 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290g–14»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290g–14», "a", some 0⟩, rules := [{ kind := .power, who := "United States Governor", what := "contribute $315,000,000 to fifth replenishment of Fund", cond := ["provided in advance in appropriations Acts"], amt := "$315,000,000", quote := "authorized to contribute $315,000,000 to" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290g–14», "b", some 1⟩, rules := [{ kind := .appropriation, who := "Secretary of the Treasury", what := "payment of US contribution to Fund", amt := "$315,000,000", quote := "authorized to be appropriated, without fiscal" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s290g_15 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290g–15»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290g–15», "a", some 0⟩, rules := [{ kind := .power, who := "United States Governor", what := "contribute $405,000,000 to sixth replenishment of Fund", cond := ["provided in advance in appropriations Acts"], amt := "$405,000,000", quote := "authorized to contribute $405,000,000 to" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290g–15», "b", some 1⟩, rules := [{ kind := .appropriation, who := "Secretary of the Treasury", what := "payment of US contribution to Fund", amt := "$135,000,000", quote := "authorized to be appropriated, without fiscal" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s290g_16 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290g–16»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290g–16», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s290g–16», "a/1", some 1⟩, rules := [{ kind := .power, who := "United States Governor", what := "contribute amount appropriated under subsection (b) to ninth replenishment", refs := [⟨UsLaw.Usc.T22.«s290g–16», "b", some 3⟩], quote := "may contribute on behalf of the" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290g–16», "a/2", some 2⟩, rules := [{ kind := .effect, who := "contribution commitment under a/1", what := "effective only as provided in advance in appropriations Acts", refs := [⟨UsLaw.Usc.T22.«s290g–16», "a/1", some 1⟩], quote := "effective only to such extent or" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290g–16», "b", some 3⟩, rules := [{ kind := .appropriation, who := "Secretary of the Treasury", what := "payment of contribution authorized by subsection (a)", refs := [⟨UsLaw.Usc.T22.«s290g–16», "a", some 0⟩], quote := "authorized to be appropriated such sums" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s290g_17 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290g–17»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290g–17», "a", some 0⟩, rules := [{ kind := .power, who := "United States Governor", what := "contribute $407,000,000 to tenth replenishment of Fund", cond := ["necessary appropriations are obtained"], amt := "$407,000,000", quote := "authorized to contribute on behalf of" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290g–17», "b", some 1⟩, rules := [{ kind := .appropriation, who := "Secretary of the Treasury", what := "payment of US contribution provided in subsection (a)", amt := "$407,000,000", refs := [⟨UsLaw.Usc.T22.«s290g–17», "a", some 0⟩], quote := "authorized to be appropriated, without fiscal" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s290g_18 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290g–18»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290g–18», "a", some 0⟩, rules := [{ kind := .power, who := "United States Governor", what := "contribute $468,165,000 to eleventh replenishment of Fund", cond := ["necessary appropriations are obtained"], amt := "$468,165,000", quote := "authorized to contribute on behalf of" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290g–18», "b", some 1⟩, rules := [{ kind := .appropriation, who := "Secretary of the Treasury", what := "payment of US contribution provided in subsection (a)", amt := "$468,165,000", refs := [⟨UsLaw.Usc.T22.«s290g–18», "a", some 0⟩], quote := "authorized to be appropriated, without fiscal" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s290g_19 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290g–19»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290g–19», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of the Treasury", what := "contribute up to $26,000,000 for Multilateral Debt Relief Initiative", cond := ["necessary appropriations are obtained"], amt := "$26,000,000", quote := "authorized to contribute, on behalf of" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290g–19», "b", some 1⟩, rules := [{ kind := .appropriation, who := "Secretary of the Treasury", what := "payment of US contribution provided in subsection (a)", amt := "$26,000,000", refs := [⟨UsLaw.Usc.T22.«s290g–19», "a", some 0⟩], quote := "authorized to be appropriated, without fiscal" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s290g_2 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290g–2»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290g–2», "", none⟩, rules := [{ kind := .effect, who := "[ref]", what := "apply to Fund to same extent as IBRD and IMF", quote := "shall apply with respect to the" }] }],
-    worded := [none] }
-
-noncomputable def c_s290g_20 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290g–20»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290g–20», "a", some 0⟩, rules := [{ kind := .power, who := "United States Governor", what := "contribute $585,000,000 to twelfth replenishment of Fund", cond := ["necessary appropriations are obtained"], amt := "$585,000,000", quote := "authorized to contribute on behalf of" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290g–20», "b", some 1⟩, rules := [{ kind := .appropriation, who := "Secretary of the Treasury", what := "payment of US contribution provided in subsection (a)", amt := "$585,000,000", refs := [⟨UsLaw.Usc.T22.«s290g–20», "a", some 0⟩], quote := "authorized to be appropriated, without fiscal" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s290g_21 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290g–21»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290g–21», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of the Treasury", what := "contribute up to $60,000,000 for Multilateral Debt Relief Initiative", cond := ["necessary appropriations are obtained"], amt := "$60,000,000", quote := "authorized to contribute, on behalf of" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290g–21», "b", some 1⟩, rules := [{ kind := .appropriation, who := "Secretary of the Treasury", what := "payment of US contribution provided in subsection (a)", amt := "$60,000,000", refs := [⟨UsLaw.Usc.T22.«s290g–21», "a", some 0⟩], quote := "authorized to be appropriated, without fiscal" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290g–21», "c", some 2⟩, rules := [{ kind := .definition, who := "Multilateral Debt Relief Initiative", what := "proposal set out in G8 Communiqué and reaffirmed at Gleneagles", quote := "means the proposal set out in" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s290g_22 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290g–22»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290g–22», "a", some 0⟩, rules := [{ kind := .power, who := "United States Governor", what := "contribute $585,000,000 to thirteenth replenishment of Fund", cond := ["necessary appropriations are obtained"], amt := "$585,000,000", quote := "authorized to contribute on behalf of" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290g–22», "b", some 1⟩, rules := [{ kind := .appropriation, who := "Secretary of the Treasury", what := "payment of US contribution provided in subsection (a)", amt := "$585,000,000", refs := [⟨UsLaw.Usc.T22.«s290g–22», "a", some 0⟩], quote := "authorized to be appropriated, without fiscal" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s290g_23 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290g–23»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290g–23», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of the Treasury", what := "contribute up to $54,620,000 for Multilateral Debt Relief Initiative", cond := ["necessary appropriations are obtained"], amt := "$54,620,000", quote := "authorized to contribute, on behalf of" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290g–23», "b", some 1⟩, rules := [{ kind := .appropriation, who := "Secretary of the Treasury", what := "payment of US contribution provided in subsection (a)", amt := "$54,620,000", refs := [⟨UsLaw.Usc.T22.«s290g–23», "a", some 0⟩], quote := "authorized to be appropriated, without fiscal" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290g–23», "c", some 2⟩, rules := [{ kind := .definition, who := "Multilateral Debt Relief Initiative", what := "proposal set out in G8 Communiqué and reaffirmed at Gleneagles", quote := "means the proposal set out in" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s290g_24 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290g–24»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290g–24», "a", some 0⟩, rules := [{ kind := .power, who := "United States Governor", what := "contribute $513,900,000 to fourteenth replenishment of Fund", cond := ["necessary appropriations are obtained"], amt := "$513,900,000", quote := "authorized to contribute on behalf of" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290g–24», "b", some 1⟩, rules := [{ kind := .appropriation, who := "Secretary of the Treasury", what := "payment of US contribution provided in subsection (a)", amt := "$513,900,000", refs := [⟨UsLaw.Usc.T22.«s290g–24», "a", some 0⟩], quote := "authorized to be appropriated, without fiscal" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s290g_25 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290g–25»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290g–25», "a", some 0⟩, rules := [{ kind := .power, who := "United States Governor", what := "contribute $513,900,000 to fifteenth replenishment of Fund", cond := ["necessary appropriations are obtained"], amt := "$513,900,000", quote := "authorized to contribute on behalf of" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290g–25», "b", some 1⟩, rules := [{ kind := .appropriation, who := "Secretary of the Treasury", what := "payment of US contribution provided in subsection (a)", amt := "$513,900,000", refs := [⟨UsLaw.Usc.T22.«s290g–25», "a", some 0⟩], quote := "authorized to be appropriated, without fiscal" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s290g_26 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290g–26»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290g–26», "a", some 0⟩, rules := [{ kind := .power, who := "United States Governor", what := "contribute $591,000,000 to sixteenth replenishment of Fund", cond := ["necessary appropriations are obtained"], amt := "$591,000,000", quote := "authorized to contribute on behalf of" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290g–26», "b", some 1⟩, rules := [{ kind := .appropriation, who := "Secretary of the Treasury", what := "payment of US contribution provided in subsection (a)", amt := "$591,000,000", refs := [⟨UsLaw.Usc.T22.«s290g–26», "a", some 0⟩], quote := "authorized to be appropriated, without fiscal" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s290g_3 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290g–3»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290g–3», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s290g–3», "a", some 0⟩, rules := [{ kind := .prohibition, who := "President, person, or agency", what := "agree to increase US subscription to Fund", exc := ["Congress by law authorizes such action"], quote := "agree to an increase in the" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290g–3», "b", some 1⟩, rules := [{ kind := .prohibition, who := "President, person, or agency", what := "vote for or agree to certain Fund agreement amendments", exc := ["Congress by law authorizes such action"], quote := "vote for or agree to any" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290g–3», "c", some 2⟩, rules := [{ kind := .prohibition, who := "President, person, or agency", what := "make loan or provide financing to Fund", exc := ["Congress by law authorizes", "technical assistance funds provided by authorized agency"], quote := "make a loan or provide other financing" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s290g_4 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290g–4»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290g–4», "a", some 0⟩, rules := [{ kind := .appropriation, who := "Congress", what := "US subscription to Fund", amt := "$25,000,000", quote := "authorized to be appropriated without fiscal" },
-        { kind := .duty, who := "Secretary of the Treasury", what := "pay $25,000,000 subscription in three specified installments", amt := "$25,000,000", quote := "to be paid by the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290g–4», "b", some 1⟩, rules := [{ kind := .effect, who := "repayment or distribution from Fund", what := "covered into Treasury as miscellaneous receipt", quote := "covered into the Treasury as a" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s290g_5 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290g–5»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290g–5», "", none⟩, rules := [{ kind := .duty, who := "Federal Reserve bank", what := "act as depository for Fund", cond := ["requested to do so by President"], quote := "shall act as a depository for" },
-        { kind := .duty, who := "Board of Governors of Federal Reserve System", what := "supervise and direct depository functions by Federal Reserve banks", quote := "shall supervise and direct the carrying" }] }],
-    worded := [none] }
-
-noncomputable def c_s290g_6 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290g–6»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290g–6», "", none⟩, rules := [{ kind := .effect, who := "Fund", what := "deemed inhabitant of district where principal office or agent located", scope := "civil actions by or against Fund", quote := "deemed to be an inhabitant of" },
-        { kind := .effect, who := "action to which Fund is party", what := "deemed to arise under laws of United States", scope := "civil actions by or against Fund", quote := "deemed to arise under the laws" },
-        { kind := .effect, who := "district courts of United States", what := "have original jurisdiction of civil actions involving Fund", scope := "civil actions by or against Fund", quote := "shall have original jurisdiction of any" },
-        { kind := .right, who := "Fund", what := "remove State court action into federal district court", when := "before the trial thereof", quote := "remove such action into the district" }] }],
-    worded := [none] }
-
-noncomputable def c_s290g_7 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290g–7»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290g–7», "", none⟩, rules := [{ kind := .effect, who := "agreement", what := "have full force and effect", when := "US participation accepted and Fund enters force", scope := "US, its territories, possessions, Puerto Rico", quote := "shall have full force and effect" },
-        { kind := .duty, who := "President", what := "deposit declaration reserving US and state right to tax salaries", when := "deposit of instrument of acceptance", quote := "shall also deposit a declaration that" },
-        { kind := .permission, who := "President", what := "deposit declaration providing reservations under article 58", when := "deposit of instrument of acceptance", quote := "may deposit a declaration providing for" }] }],
-    worded := [none] }
-
-noncomputable def c_s290g_8 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290g–8»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290g–8», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s290g–8», "1", some 0⟩, rules := [{ kind := .duty, who := "President", what := "instruct Governor to vote against loans to property-expropriating countries", exc := ["compensation arranged", "submitted to arbitration", "good-faith negotiations in progress"], refs := [⟨UsLaw.Usc.T22.«s290g–8», "", none⟩], quote := "instruct the United States Governor of" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290g–8», "2", some 1⟩, rules := [{ kind := .duty, who := "President", what := "instruct Governor to vote against loans to contract-repudiating countries", exc := ["compensation arranged", "submitted to arbitration", "good-faith negotiations in progress"], refs := [⟨UsLaw.Usc.T22.«s290g–8», "", none⟩], quote := "instruct the United States Governor of" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290g–8», "3", some 2⟩, rules := [{ kind := .duty, who := "President", what := "instruct Governor to vote against loans to countries imposing discriminatory exactions", exc := ["compensation arranged", "submitted to arbitration", "good-faith negotiations in progress"], refs := [⟨UsLaw.Usc.T22.«s290g–8», "", none⟩], quote := "instruct the United States Governor of" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s290h : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290h»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290h», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s290h», "1", some 0⟩, rules := [{ kind := .purpose, who := "Congress", what := "social and economic development depends on active participation and opportunity enhancement", quote := "social and economic development ultimately depends" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290h», "2", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "development in Africa benefits from community-based self-help support", quote := "development of individuals and institutions in" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290h», "3", some 2⟩, rules := [{ kind := .purpose, who := "Congress", what := "Congress sought to enable poor to participate in development", quote := "sought to enable the poor to" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290h», "4", some 3⟩, rules := [{ kind := .purpose, who := "Congress", what := "Inter-American Foundation has demonstrated successful approach to development", quote := "Inter-American Foundation, established by Congress" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290h», "5", some 4⟩, rules := [{ kind := .purpose, who := "Congress", what := "African Development Foundation can complement US development programs in Africa", quote := "African Development Foundation similar in structure" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s290h_1 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290h–1»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290h–1», "a", some 0⟩, rules := [{ kind := .establishment, who := "Congress", what := "United States African Development Foundation", quote := "established a body corporate to be" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290h–1», "b", some 1⟩, rules := [{ kind := .duty, who := "Foundation", what := "establish principal office in United States", quote := "shall establish a principal office in" },
-        { kind := .permission, who := "Foundation", what := "establish branch offices in Africa", quote := "may establish such branch offices in" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s290h_2 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290h–2»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290h–2», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s290h–2», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "Foundation", what := "strengthen bonds of friendship and understanding between Africa and US", quote := "strengthen the bonds of friendship and" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290h–2», "a/2", some 2⟩, rules := [{ kind := .purpose, who := "Foundation", what := "support local self-help activities for community development", quote := "support self-help activities at the" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290h–2», "a/3", some 3⟩, rules := [{ kind := .purpose, who := "Foundation", what := "stimulate and assist participation of Africans in development process", quote := "stimulate and assist effective and expanding" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290h–2», "a/4", some 4⟩, rules := [{ kind := .purpose, who := "Foundation", what := "encourage establishment and growth of indigenous development institutions", quote := "encourage the establishment and growth of" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290h–2», "b", some 5⟩, rules := [{ kind := .duty, who := "Foundation", what := "carry out purposes cooperatively with African organizations and coordinate assistance", refs := [⟨UsLaw.Usc.T22.«s290h–2», "a", some 0⟩], quote := "shall carry out the purposes specified" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s290h_3 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290h–3»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290h–3», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s290h–3», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s290h–3», "a/1/A", some 2⟩, rules := [{ kind := .power, who := "Foundation", what := "make grants, loans, guarantees for fostering local development institutions", quote := "make grants, loans, and loan" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290h–3», "a/1/B", some 3⟩, rules := [{ kind := .power, who := "Foundation", what := "make grants, loans, guarantees for participant self-evaluation techniques", quote := "development of self-evaluation techniques by" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290h–3», "a/1/C", some 4⟩, rules := [{ kind := .power, who := "Foundation", what := "make grants, loans, guarantees for African development research and transfer", quote := "development research by Africans and the" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290h–3», "a/1/D", some 5⟩, rules := [{ kind := .power, who := "Foundation", what := "make grants, loans, guarantees for recipient-selected technical assistance", quote := "procurement of such technical or other" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290h–3», "a/1/E", some 6⟩, rules := [{ kind := .power, who := "Foundation", what := "make grants, loans, guarantees for other projects furthering statutory purposes", quote := "other projects that would carry out" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290h–3», "a/2", some 7⟩, rules := [{ kind := .prohibition, who := "Foundation", what := "provide more than $250,000 for single project", amt := "$250,000", quote := "may not exceed $250,000" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290h–3», "a/3", some 8⟩, rules := [{ kind := .permission, who := "Foundation", what := "disseminate African development project insights to public and institutions", quote := "may disseminate to the American public" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290h–3», "b", some 9⟩, rules := [{ kind := .duty, who := "Foundation", what := "give priority to projects with maximum feasible poor participation", refs := [⟨UsLaw.Usc.T22.«s290h–3», "a", some 0⟩], quote := "shall give priority to projects which" },
-        { kind := .permission, who := "Foundation", what := "make grants, loans, and loan guarantees to representative African entities", refs := [⟨UsLaw.Usc.T22.«s290h–3», "a", some 0⟩], quote := "may make such grants, loans," }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s290h_4 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290h–4»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290h–4», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s290h–4», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Foundation", what := "have perpetual succession", exc := ["dissolved by an Act of Congress"], quote := "shall have perpetual succession unless" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290h–4», "a/2", some 2⟩, rules := [{ kind := .power, who := "Foundation", what := "sue and be sued in its corporate name", scope := "in any court of competent jurisdiction", quote := "may sue and be sued, complain" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290h–4», "a/3", some 3⟩, rules := [{ kind := .power, who := "Foundation", what := "adopt, alter, and use a seal", quote := "may adopt, alter, and use" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290h–4», "a/4", some 4⟩, rules := [{ kind := .power, who := "Foundation", what := "prescribe, amend, and repeal rules and regulations", quote := "may prescribe, amend, and repeal" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290h–4», "a/5", some 5⟩, rules := [{ kind := .power, who := "Foundation", what := "make and perform contracts and other agreements", quote := "may make and perform such contracts" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290h–4», "a/6", some 6⟩, rules := [{ kind := .power, who := "Foundation", what := "determine manner obligations are incurred and expenses paid", amt := "<= $10,000 in fiscal year representation", quote := "may determine and prescribe the manner" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290h–4», "a/7", some 7⟩, rules := [{ kind := .power, who := "Foundation", what := "employ and fix compensation of personnel", amt := "<= 25 in FY1981, 50 in FY1982, 75 thereafter", quote := "employ and fix the compensation of" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290h–4», "a/8", some 8⟩, rules := [{ kind := .power, who := "Foundation", what := "deal in real, personal, or mixed property", quote := "may lease, purchase, or otherwise acquire" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290h–4», "a/9", some 9⟩, rules := [{ kind := .power, who := "Foundation", what := "accept gifts or donations of services or property", quote := "may accept gifts or donations of" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290h–4», "a/10", some 10⟩, rules := [{ kind := .permission, who := "Foundation", what := "use United States mails on same conditions as executive departments", quote := "may use the United States mails" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290h–4», "a/11", some 11⟩, rules := [{ kind := .power, who := "Foundation", what := "use information, services, facilities, and personnel of US agencies", cond := ["with consent of agency"], quote := "may, with the consent of any" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290h–4», "a/12", some 12⟩, rules := [{ kind := .power, who := "Foundation", what := "exercise other powers necessary and incident to this subchapter", quote := "shall have such other powers as" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290h–4», "b", some 13⟩, rules := [{ kind := .duty, who := "Foundation", what := "be a nonprofit corporation with no capital stock", quote := "shall be a nonprofit corporation and" },
-        { kind := .prohibition, who := "Foundation", what := "allow revenue or property to inure to private benefit", quote := "No part of its revenue, earnings" },
-        { kind := .prohibition, who := "director, officer, or employee of the corporation", what := "participate in deliberations affecting personal or interested organization's interests", quote := "No director, officer, or employee" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290h–4», "c", some 14⟩, rules := [{ kind := .exemption, who := "Foundation", what := "be exempt from taxation imposed by US, territories, or local authorities", quote := "shall be exempt from taxation now" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290h–4», "d", some 15⟩, rules := [{ kind := .procedure, who := "Foundation", what := "liquidate assets and transfer to US Treasury upon termination", exc := ["otherwise provided by Congress"], when := "upon termination of corporate life", quote := "its assets shall be liquidated and" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s290h_5 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290h–5»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290h–5», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s290h–5», "a/1", some 1⟩, rules := [{ kind := .establishment, who := "board of directors", what := "manage Foundation, composed of seven President-appointed Senate-confirmed members", quote := "management of the Foundation shall be" },
-        { kind := .duty, who := "President", what := "designate one Chairperson and one Vice Chairperson of the Board", quote := "President shall designate one member of" },
-        { kind := .duty, who := "President", what := "appoint five members from private life and two from US agencies", quote := "Five members of the Board shall" },
-        { kind := .duty, who := "President", what := "appoint at most four members from any one political party", quote := "no more than four members of" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290h–5», "a/2", some 2⟩, rules := [{ kind := .effect, who := "member of the Board", what := "hold office for term of six years", quote := "shall be appointed for terms of" },
-        { kind := .effect, who := "member of the Board", what := "serve only remainder of predecessor's term if filling vacancy", quote := "appointed only for the remainder of" },
-        { kind := .duty, who := "member of the Board", what := "continue serving until successor is appointed and qualified", when := "upon expiration of term", quote := "shall continue to serve until a" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290h–5», "b", some 3⟩, rules := [{ kind := .duty, who := "member of the Board", what := "serve without additional compensation", quote := "shall serve without additional compensation" },
-        { kind := .permission, who := "member of the Board", what := "be reimbursed for expenses while engaged in duties", amt := "<= $100 per day plus transportation", quote := "may be reimbursed for actual and" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290h–5», "c", some 4⟩, rules := [{ kind := .effect, who := "Board", what := "majority constitutes a quorum", quote := "A majority of the Board shall" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290h–5», "d", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s290h–5», "d/1", some 6⟩, rules := [{ kind := .power, who := "Board of Directors", what := "appoint a president of the Foundation", quote := "shall appoint a president of the" },
-        { kind := .effect, who := "president of the Foundation", what := "receive compensation not exceeding level IV of Executive Schedule", quote := "receive compensation at a rate not" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290h–5», "d/2", some 7⟩, rules := [{ kind := .power, who := "Board", what := "employ experts and consultants", quote := "Experts and consultants may be employed" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290h–5», "e", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s290h–5», "e/1", some 9⟩, rules := [{ kind := .duty, who := "Board", what := "establish an advisory council knowledgeable about development in Africa", quote := "Board shall establish an advisory council" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290h–5», "e/2", some 10⟩, rules := [{ kind := .duty, who := "Board", what := "consult advisory council concerning objectives and activities at least yearly", quote := "Board shall, at least once each" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290h–5», "e/3", some 11⟩, rules := [{ kind := .prohibition, who := "member of the advisory council", what := "receive compensation for services", quote := "shall receive no compensation for their" },
-        { kind := .permission, who := "member of the advisory council", what := "receive travel and other expenses", quote := "may be allowed travel and other" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s290h_6 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290h–6»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290h–6», "", none⟩, rules := [{ kind := .effect, who := "Foundation", what := "be subject to chapter 91 of title 31 for wholly owned corporations", quote := "shall be subject to the provisions" }] }],
-    worded := [none] }
-
-noncomputable def c_s290h_7 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290h–7»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290h–7», "", none⟩, rules := [{ kind := .effect, who := "authority involving expenditure of funds", what := "be effective only as provided in advance in appropriation Acts", exc := ["funds made available pursuant to referenced provision"], quote := "effective for a fiscal year only" }] }],
-    worded := [none] }
-
-noncomputable def c_s290h_8 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290h–8»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290h–8», "", none⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize appropriations to carry out subchapter remaining available until expended", amt := "$3,872,000 for FY1986 and $3,872,000 for FY1987", quote := "authorized to be appropriated to carry" }] }],
-    worded := [none] }
-
-noncomputable def c_s290i : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290i»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290i», "", none⟩, rules := [{ kind := .power, who := "President", what := "accept membership for United States in African Development Bank", quote := "authorized to accept membership for the" }] }],
-    worded := [none] }
-
-noncomputable def c_s290i_1 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290i–1»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290i–1», "a", some 0⟩, rules := [{ kind := .duty, who := "President", what := "appoint a Governor and an Alternate Governor of Bank", refs := [⟨UsLaw.Usc.T22.«s290i–1», "a/1", some 1⟩, ⟨UsLaw.Usc.T22.«s290i–1», "a/2", some 2⟩], quote := "President shall appoint a Governor and" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290i–1», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s290i–1», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s290i–1», "b", some 3⟩, rules := [{ kind := .effect, who := "Governor and Alternate Governor", what := "serve five-year term subject to termination or reappointment", quote := "term of office for the Governor" },
-        { kind := .duty, who := "Governor and Alternate Governor", what := "remain in office until successor is appointed", quote := "shall remain in office until a" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290i–1», "c", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "receive salary or compensation from US for Governor services", exc := ["reasonable expenses to attend Board of Governors meetings"], quote := "No person shall be entitled to" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290i–1», "d", some 5⟩, rules := [{ kind := .duty, who := "Governor or Alternate Governor", what := "cast US votes for Bank Director on instructions of President", quote := "shall cast the votes of the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s290i_10 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290i–10»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290i–10», "a", some 0⟩, rules := [{ kind := .power, who := "United States Governor of the Bank", what := "agree to subscribe to 59,632 shares of Bank capital stock", cond := ["effective only as provided in advance in appropriations Acts"], amt := "59,632 shares", quote := "authorized to agree to subscribe on" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290i–10», "b", some 1⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize appropriations without fiscal year limitation for subscription payment", amt := "$719,370,633", refs := [⟨UsLaw.Usc.T22.«s290i–10», "a", some 0⟩], quote := "authorized to be appropriated, without fiscal" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s290i_11 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290i–11»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290i–11», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s290i–11», "a/1", some 1⟩, rules := [{ kind := .power, who := "United States Governor of the Bank", what := "subscribe on behalf of US to 289,391 additional Bank shares", amt := "289,391 shares", quote := "may subscribe on behalf of the" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290i–11», "a/2", some 2⟩, rules := [{ kind := .effect, who := "subscription to capital stock", what := "effective only as provided in advance in appropriations Acts", quote := "effective only to such extent and" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290i–11», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s290i–11», "b/1", some 4⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize appropriations without fiscal year limitation for subscription increase", amt := "$4,322,228,221", refs := [⟨UsLaw.Usc.T22.«s290i–11», "a", some 0⟩], quote := "authorized to be appropriated, without fiscal" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290i–11», "b/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s290i–11», "b/2/A", some 6⟩, rules := [{ kind := .appropriation, who := "Congress", what := "allocate $259,341,759 for paid-in shares of Bank", amt := "$259,341,759", refs := [⟨UsLaw.Usc.T22.«s290i–11», "b/1", some 4⟩], quote := "$259,341,759 shall be for paid" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290i–11», "b/2/B", some 7⟩, rules := [{ kind := .appropriation, who := "Congress", what := "allocate $4,062,886,462 for callable shares of Bank", amt := "$4,062,886,462", refs := [⟨UsLaw.Usc.T22.«s290i–11», "b/1", some 4⟩], quote := "$4,062,886,462 shall be for callable" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s290i_12 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290i–12»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290i–12», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s290i–12», "a/1", some 1⟩, rules := [{ kind := .power, who := "United States Governor of the Bank", what := "subscribe on behalf of US to 532,023 additional Bank shares", amt := "532,023 shares", quote := "may subscribe on behalf of the" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290i–12», "a/2", some 2⟩, rules := [{ kind := .effect, who := "subscription to capital stock", what := "effective only as provided in advance in appropriations Acts", quote := "effective only to such extent and" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290i–12», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s290i–12», "b/1", some 4⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize appropriations without fiscal year limitation for subscription increase", amt := "$7,286,587,008", refs := [⟨UsLaw.Usc.T22.«s290i–12», "a", some 0⟩], quote := "authorized to be appropriated, without fiscal" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290i–12», "b/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s290i–12», "b/2/A", some 6⟩, rules := [{ kind := .appropriation, who := "Congress", what := "allocate $437,190,016 for paid-in shares of Bank", amt := "$437,190,016", refs := [⟨UsLaw.Usc.T22.«s290i–12», "b/1", some 4⟩], quote := "$437,190,016 shall be for paid" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290i–12», "b/2/B", some 7⟩, rules := [{ kind := .appropriation, who := "Congress", what := "allocate $6,849,396,992 for callable shares of Bank", amt := "$6,849,396,992", refs := [⟨UsLaw.Usc.T22.«s290i–12», "b/1", some 4⟩], quote := "$6,849,396,992 shall be for callable" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s290i_13 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290i–13»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290i–13», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s290i–13», "a/1", some 1⟩, rules := [{ kind := .power, who := "United States Governor of the Bank", what := "subscribe on behalf of US to 800,000 additional Bank shares", amt := "800,000 shares", quote := "may subscribe on behalf of the" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290i–13», "a/2", some 2⟩, rules := [{ kind := .effect, who := "subscription to capital stock", what := "effective only as provided in advance in appropriations Acts", quote := "effective only to such extent and" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290i–13», "b", some 3⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize appropriations for subscription increase for callable shares", amt := "$7,800,000,000", refs := [⟨UsLaw.Usc.T22.«s290i–13», "a", some 0⟩], quote := "authorized to be appropriated, without fiscal" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s290i_2 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290i–2»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290i–2», "a", some 0⟩, rules := [{ kind := .duty, who := "President", what := "appoint Director of Bank with advice and consent of Senate", quote := "President, by and with the advice" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290i–2», "b", some 1⟩, rules := [{ kind := .permission, who := "Director or Alternate Director", what := "receive compensation, allowances, and benefits within chief of mission limits", cond := ["citizens of United States"], quote := "may, in the discretion of the" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s290i_3 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290i–3»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290i–3», "", none⟩, rules := [{ kind := .effect, who := "section 4 of Bretton Woods Agreements Act", what := "apply to Bank as to IBRD and IMF", quote := "shall apply with respect to the" }] }],
-    worded := [none] }
-
-noncomputable def c_s290i_4 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290i–4»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290i–4», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s290i–4», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "President, person, or agency", what := "subscribe to additional Bank stock on behalf of US", exc := ["authorized by law"], quote := "subscribe to additional shares of stock" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290i–4», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "President, person, or agency", what := "vote for or agree to certain agreement amendments", exc := ["authorized by law"], quote := "vote for or agree to any" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290i–4», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "President, person, or agency", what := "make loan or provide financing to Bank", exc := ["authorized by law", "technical assistance funds from authorized US agency"], quote := "make a loan or provide other" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s290i_5 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290i–5»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290i–5», "", none⟩, rules := [{ kind := .duty, who := "Federal Reserve bank", what := "act as depository or fiscal agent if requested by Bank", quote := "shall act as its depository or" },
-        { kind := .duty, who := "Board of Governors of the Federal Reserve System", what := "supervise and direct carrying out of functions by Federal Reserve banks", quote := "Board of Governors of the Federal" }] }],
-    worded := [none] }
-
-noncomputable def c_s290i_6 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290i–6»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290i–6», "a", some 0⟩, rules := [{ kind := .power, who := "President", what := "agree to subscribe to 29,820 shares of Bank capital stock", cond := ["effective only as provided in advance in appropriations Acts"], amt := "29,820 shares", quote := "authorized to agree to subscribe on" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290i–6», "b", some 1⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize appropriations for initial US subscription to 29,820 shares", amt := "$359,733,570 total, <= $17,986,679 paid-in per FY1982-1984", quote := "authorized to be appropriated, without fiscal" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290i–6», "c", some 2⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "cover payments or distributions from Bank into Treasury as miscellaneous receipt", quote := "covered into the Treasury as a" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s290i_7 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290i–7»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290i–7», "", none⟩, rules := [{ kind := .effect, who := "Bank", what := "deemed inhabitant of district where principal US office or agent located", scope := "civil actions brought by or against Bank", quote := "Bank shall be deemed to be" },
-        { kind := .effect, who := "civil actions involving Bank", what := "deemed to arise under US laws with original district court jurisdiction", quote := "deemed to arise under the laws" },
-        { kind := .permission, who := "Bank", what := "remove State court action into US district court before trial", quote := "remove the action into the appropriate" }] }],
-    worded := [none] }
-
-noncomputable def c_s290i_8 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290i–8»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290i–8», "", none⟩, rules := [{ kind := .effect, who := "specified agreement provisions", what := "have full force and effect in US upon membership acceptance", quote := "shall have full force and effect" },
-        { kind := .duty, who := "President", what := "deposit declaration reserving US right to tax Bank salaries", when := "at time of deposit of acceptance instrument", quote := "President, at the time of deposit" }] }],
-    worded := [none] }
-
-noncomputable def c_s290i_9 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290i–9»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290i–9», "a", some 0⟩, rules := [{ kind := .effect, who := "securities issued or guaranteed by Bank", what := "deemed exempted securities under title 15", refs := [⟨UsLaw.Usc.T15.«s77c», "a/2", some 2⟩, ⟨UsLaw.Usc.T15.«s78c», "a/12", some 94⟩], quote := "deemed to be exempted securities within" },
-        { kind := .duty, who := "Bank", what := "file annual and other reports with SEC", quote := "Bank shall file with the Securities" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290i–9», "b", some 1⟩, rules := [{ kind := .power, who := "Securities and Exchange Commission", what := "suspend subsection (a) provisions as to Bank securities", quote := "authorized to suspend the provisions of" },
-        { kind := .duty, who := "Securities and Exchange Commission", what := "include information on operations and effect in annual reports to Congress", quote := "Commission shall include in its annual" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s290j : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290j»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290j», "a", some 0⟩, rules := [{ kind := .power, who := "President", what := "enter into agreement with India to establish cultural and scientific Fund", quote := "authorized to enter into an agreement" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290j», "b", some 1⟩, rules := [{ kind := .duty, who := "President", what := "designate US representatives on Fund entity predominantly from US agencies", quote := "representatives on any board or other" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290j», "c", some 2⟩, rules := [{ kind := .permission, who := "United States Government agencies", what := "receive amounts directly from Fund to carry out programs", refs := [⟨UsLaw.Usc.T22.«s290j», "a", some 0⟩], quote := "may receive amounts directly from the" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s290j_1 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290j–1»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290j–1», "a", some 0⟩, rules := [{ kind := .power, who := "President", what := "make available to Fund up to $200,000,000 equivalent in US-owned rupees", amt := "<= $200,000,000 equivalent", quote := "may make available to the Fund" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290j–1», "b", some 1⟩, rules := [{ kind := .effect, who := "sums made available for investment", what := "be available for statutory purposes", quote := "shall be available for the purposes" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s290k : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290k»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290k», "", none⟩, rules := [{ kind := .power, who := "President", what := "accept membership for United States in MIGA", quote := "authorized to accept membership for the" }] }],
-    worded := [none] }
-
-noncomputable def c_s290k_1 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290k–1»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290k–1», "", none⟩, rules := [{ kind := .duty, who := "Governor and Alternate Governor of the Bank", what := "serve as Governor and Alternate Governor of Agency", quote := "shall serve as Governor and Alternate" }] }],
-    worded := [none] }
-
-noncomputable def c_s290k_10 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290k–10»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290k–10», "", none⟩, rules := [{ kind := .effect, who := "Articles 43 through 48 of Convention", what := "have full force and effect in United States and territories", when := "entry into force of Convention for United States", scope := "United States, territories, possessions, Puerto Rico", quote := "shall have full force and effect in" }] }],
-    worded := [none] }
-
-noncomputable def c_s290k_11 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290k–11»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290k–11», "a", some 0⟩, rules := [{ kind := .effect, who := "arbitral award resolving dispute under Article 57 or 58", what := "create right arising under treaty of United States", quote := "shall create a right arising under a" },
-        { kind := .effect, who := "pecuniary obligations imposed by arbitral award", what := "enforced and given full faith and credit as state court judgment", quote := "shall be enforced and shall be given" },
-        { kind := .exemption, who := "enforcement of awards rendered pursuant to Convention", what := "Federal Arbitration Act does not apply", quote := "shall not apply to enforcement of awards" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290k–11», "b", some 1⟩, rules := [{ kind := .effect, who := "district courts of the United States", what := "have exclusive jurisdiction over actions and proceedings under subsection (a)", refs := [⟨UsLaw.Usc.T22.«s290k–11», "a", some 0⟩], quote := "shall have exclusive jurisdiction over actions" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s290k_2 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290k–2»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290k–2», "", none⟩, rules := [{ kind := .duty, who := "United States Director of the Agency", what := "propose and seek adoption of policies barring specified guarantees", when := "immediately after taking office and before first guarantee", refs := [⟨UsLaw.Usc.T22.«s290k–2», "1", some 0⟩, ⟨UsLaw.Usc.T22.«s290k–2», "2", some 1⟩, ⟨UsLaw.Usc.T22.«s290k–2», "3", some 4⟩], quote := "shall propose and actively seek the" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290k–2», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s290k–2», "2", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s290k–2», "2/A", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s290k–2», "2/B", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s290k–2», "3", some 4⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s290k_3 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290k–3»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290k–3», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s290k–3», "1", some 0⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "instruct US Director to oppose specified guarantees or investment promotions", refs := [⟨UsLaw.Usc.T22.«s290k–3», "1/A", some 1⟩, ⟨UsLaw.Usc.T22.«s290k–3», "1/B", some 2⟩, ⟨UsLaw.Usc.T22.«s290k–3», "1/C", some 5⟩], quote := "instruct the United States Director to" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290k–3», "1/A", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s290k–3», "1/B", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s290k–3», "1/B/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s290k–3», "1/B/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s290k–3», "1/C", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s290k–3», "2", some 6⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "conduct independent evaluation of guaranteed US investments", when := "within 12 months after membership and next 3 years", refs := [⟨UsLaw.Usc.T22.«s290k–3», "2/A", some 7⟩, ⟨UsLaw.Usc.T22.«s290k–3», "2/B", some 8⟩], quote := "conduct an independent evaluation of the" },
-        { kind := .duty, who := "Secretary of the Treasury", what := "solicit labor organization views and furnish evaluation copy to Congress", quote := "Secretary shall furnish a copy of" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290k–3», "2/A", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s290k–3», "2/B", some 8⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s290k_4 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290k–4»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290k–4», "", none⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "ensure consultations with private sector and labor representatives on Agency", quote := "Secretary of the Treasury shall ensure" }] }],
-    worded := [none] }
-
-noncomputable def c_s290k_5 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290k–5»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290k–5», "", none⟩, rules := [{ kind := .effect, who := "provisions of section 4 of Bretton Woods Agreements Act", what := "apply to Agency as to Bank and IMF", quote := "shall apply with respect to the" }] }],
-    worded := [none] }
-
-noncomputable def c_s290k_6 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290k–6»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290k–6», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s290k–6», "1", some 0⟩, rules := [{ kind := .prohibition, who := "President or person or agency", what := "subscribe to additional shares of stock of the Agency", exc := ["authorized by law"], quote := "subscribe to additional shares of stock" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290k–6», "2", some 1⟩, rules := [{ kind := .prohibition, who := "President or person or agency", what := "vote for or agree to certain amendments of Convention", exc := ["authorized by law"], quote := "vote for or agree to any amendment" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290k–6», "3", some 2⟩, rules := [{ kind := .prohibition, who := "President or person or agency", what := "make loan or provide other financing to Agency", exc := ["authorized by law"], quote := "make a loan or provide other financing" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s290k_7 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290k–7»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290k–7», "", none⟩, rules := [{ kind := .duty, who := "Federal Reserve bank", what := "act as Agency depository or fiscal agent upon request", quote := "shall act as its depository or as" },
-        { kind := .duty, who := "Board of Governors of the Federal Reserve System", what := "supervise and direct carrying out of depository and fiscal functions", quote := "shall supervise and direct the carrying out" }] }],
-    worded := [none] }
-
-noncomputable def c_s290k_8 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290k–8»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290k–8», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of the Treasury", what := "subscribe to 20,519 shares of capital stock of Agency", cond := ["provided in advance in appropriations Acts"], amt := "20,519 shares", quote := "is authorized to subscribe on behalf of" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290k–8», "b", some 1⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize appropriations for United States subscription to Agency stock", amt := "$222,015,580", refs := [⟨UsLaw.Usc.T22.«s290k–8», "a", some 0⟩], quote := "there are authorized to be appropriated, without" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290k–8», "c", some 2⟩, rules := [{ kind := .duty, who := "United States", what := "deposit dividend payments from Agency into Treasury as miscellaneous receipt", quote := "shall be deposited into the Treasury as" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s290k_9 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290k–9»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290k–9», "", none⟩, rules := [{ kind := .effect, who := "Agency", what := "deemed inhabitant of judicial district of principal office or service agent", scope := "civil actions by or against Agency", quote := "shall be deemed to be an inhabitant" },
-        { kind := .effect, who := "civil action by or against Agency", what := "deemed to arise under laws of United States", scope := "civil actions by or against Agency", quote := "shall be deemed to arise under the" },
-        { kind := .effect, who := "district courts of the United States", what := "have original jurisdiction of civil actions by or against Agency", quote := "shall have original jurisdiction of any such" },
-        { kind := .permission, who := "Agency", what := "remove action in State court to appropriate federal district court", when := "before trial", quote := "may at any time before the trial" }] }],
-    worded := [none] }
-
-noncomputable def c_s290l : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290l»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290l», "", none⟩, rules := [{ kind := .power, who := "President", what := "accept membership for United States in European Bank for Reconstruction and Development", quote := "is hereby authorized to accept membership" }] }],
-    worded := [none] }
-
-noncomputable def c_s290l_1 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290l–1»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290l–1», "a", some 0⟩, rules := [{ kind := .duty, who := "President", what := "appoint Governor, alternate for Governor, and Director of Bank", quote := "shall appoint a Governor of the Bank" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290l–1», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Governor or alternate for Governor", what := "receive salary or other compensation from United States for service", quote := "may not receive any salary or other" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s290l_10 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290l–10»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290l–10», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s290l–10», "a/1", some 1⟩, rules := [{ kind := .power, who := "United States Governor of the Bank", what := "subscribe up to 40,000 additional shares of paid-in capital stock", amt := "40,000 shares", quote := "may subscribe on behalf of the United" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290l–10», "a/2", some 2⟩, rules := [{ kind := .effect, who := "subscription to additional paid-in capital stock", what := "effective only to extent provided in advance in appropriations Acts", quote := "shall be effective only to such extent" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290l–10», "b", some 3⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize appropriations for increase in United States subscription to Bank", amt := "$437,457,804", refs := [⟨UsLaw.Usc.T22.«s290l–10», "a/1", some 1⟩], quote := "there are authorized to be appropriated, without" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s290l_2 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290l–2»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290l–2», "", none⟩, rules := [{ kind := .effect, who := "designated section of Bretton Woods Agreements Act", what := "apply to Bank as it applies to IBRD and IMF", quote := "shall apply to the Bank in the" }] }],
-    worded := [none] }
-
-noncomputable def c_s290l_3 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290l–3»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290l–3», "", none⟩, rules := [{ kind := .permission, who := "Federal Reserve bank", what := "act as depository or fiscal agent for Bank upon request", quote := "may act as its depository, or as" },
-        { kind := .duty, who := "Board of Governors of the Federal Reserve System", what := "exercise general supervision over carrying out of depository functions", quote := "shall exercise general supervision over the carrying" }] }],
-    worded := [none] }
-
-noncomputable def c_s290l_4 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290l–4»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290l–4», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s290l–4», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary of the Treasury", what := "subscribe on behalf of United States to 100,000 shares of Bank", amt := "100,000 shares", quote := "may subscribe on behalf of the United" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290l–4», "a/2", some 2⟩, rules := [{ kind := .effect, who := "subscription commitment", what := "effective only to extent or amounts provided in advance in appropriations", quote := "shall be effective only to such extent" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290l–4», "b", some 3⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize appropriations for subscription of United States for Bank shares", amt := "$1,167,010,000", refs := [⟨UsLaw.Usc.T22.«s290l–4», "a", some 0⟩], quote := "there are authorized to be appropriated $1,167,010,000" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290l–4», "c", some 4⟩, rules := [{ kind := .duty, who := "United States", what := "cover net income distributions by Bank into Treasury as miscellaneous receipt", quote := "shall be covered into the Treasury as" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s290l_5 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290l–5»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290l–5», "a", some 0⟩, rules := [{ kind := .effect, who := "United States district courts", what := "have original and exclusive jurisdiction of civil actions involving Bank", quote := "shall have original and exclusive jurisdiction" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290l–5», "b", some 1⟩, rules := [{ kind := .effect, who := "Bank", what := "deemed resident of judicial district of principal office or service agent", quote := "shall be deemed to be a resident" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s290l_6 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290l–6»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290l–6», "", none⟩, rules := [{ kind := .effect, who := "Agreement", what := "have full force and effect in United States and territories", when := "acceptance of membership and entry into force", scope := "United States, territories, possessions, Puerto Rico", quote := "shall have full force and effect in" }] }],
-    worded := [none] }
-
-noncomputable def c_s290l_7 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290l–7»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290l–7», "a", some 0⟩, rules := [{ kind := .effect, who := "designated securities issued or guaranteed by Bank", what := "deemed exempted securities under securities laws", quote := "shall be deemed to be exempted securities" },
-        { kind := .duty, who := "Bank", what := "file annual and other reports with SEC regarding exempt securities", quote := "The Bank shall file with the Securities" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290l–7», "b", some 1⟩, rules := [{ kind := .power, who := "Securities and Exchange Commission", what := "suspend exemption of Bank securities at any time", quote := "may suspend the provisions of subsection (a)" },
-        { kind := .duty, who := "Securities and Exchange Commission", what := "include information regarding section in annual reports to Congress", quote := "The Commission shall include in its annual" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s290l_8 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290l–8»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290l–8», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s290l–8», "A", some 0⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "consult regularly with specified congressional committees during negotiations", when := "negotiations on establishment of operational guidelines", quote := "consult on a regular and timely basis" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290l–8», "B", some 1⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "seek establishment of Bank procedures assessing environmental and human rights impact", when := "negotiations on establishment of operational guidelines", quote := "seek to ensure that procedures and mechanisms" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290l–8», "C", some 2⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "report progress on procedures to specified committees within 90 days", when := "within 90 days after November 5, 1990", refs := [⟨UsLaw.Usc.T22.«s290l–8», "A", some 0⟩], quote := "report, through consultation within 90 days" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s290l_9 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290l–9»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290l–9», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s290l–9», "a/1", some 1⟩, rules := [{ kind := .power, who := "United States Governor of the Bank", what := "subscribe up to 90,044 additional callable shares of Bank", amt := "90,044 shares", quote := "may subscribe on behalf of the United" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290l–9», "a/2", some 2⟩, rules := [{ kind := .effect, who := "subscription to additional capital stock", what := "effective only to extent provided in advance in appropriations Acts", quote := "shall be effective only to such extent" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290l–9», "b", some 3⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize appropriations for increase in United States subscription to Bank", amt := "$1,252,331,952", refs := [⟨UsLaw.Usc.T22.«s290l–9», "a", some 0⟩], quote := "there are authorized to be appropriated, without" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s290m : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290m»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290m», "a", some 0⟩, rules := [{ kind := .power, who := "President", what := "accept membership for United States in North American Development Bank", quote := "is hereby authorized to accept membership" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290m», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s290m», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s290m», "b/1/A", some 3⟩, rules := [{ kind := .power, who := "Secretary of the Treasury", what := "subscribe on behalf of United States up to 150,000 Bank shares", amt := "150,000 shares", quote := "may subscribe on behalf of the United" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290m», "b/1/B", some 4⟩, rules := [{ kind := .effect, who := "subscription to Bank stock", what := "effective only to extent provided in advance in appropriations Acts", exc := ["as provided in paragraph (3)"], refs := [⟨UsLaw.Usc.T22.«s290m», "b/3", some 6⟩], quote := "shall be effective only to such extent" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290m», "b/2", some 5⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize appropriations for United States subscription for Bank shares", amt := "$1,500,000,000", refs := [⟨UsLaw.Usc.T22.«s290m», "b/1", some 2⟩], quote := "there are authorized to be appropriated $1,500,000,000" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290m», "b/3", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s290m», "b/3/A", some 7⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "pay $56,250,000 to Bank for paid-in capital stock", when := "fiscal year 1995", amt := "$56,250,000", quote := "shall pay to the Bank out of" },
-        { kind := .permission, who := "Bank", what := "transfer 10 percent of payment to President for loan costs", amt := "10%", quote := "may be transferred by the Bank to" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290m», "b/3/B", some 8⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "subscribe to callable capital portion in amount not exceeding $318,750,000", when := "fiscal year 1995", amt := "$318,750,000", quote := "shall subscribe to the callable capital portion" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290m», "b/4", some 9⟩, rules := [{ kind := .duty, who := "United States", what := "cover net income distributions by Bank into Treasury as miscellaneous receipt", quote := "shall be covered into the Treasury as" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290m», "c", some 10⟩, rules := [{ kind := .prohibition, who := "Board member", what := "receive salary or compensation from Bank or US for service", quote := "No person shall be entitled to receive" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290m», "d", some 11⟩, rules := [{ kind := .effect, who := "section 4 of Bretton Woods Agreements Act", what := "apply with respect to Bank as to IBRD and IMF", quote := "shall apply with respect to the Bank" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290m», "e", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s290m», "e/1", some 13⟩, rules := [{ kind := .prohibition, who := "President or person or agency", what := "subscribe to additional shares of stock of Bank", exc := ["authorized by law"], quote := "subscribe to additional shares of stock of" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290m», "e/2", some 14⟩, rules := [{ kind := .prohibition, who := "President or person or agency", what := "vote for or agree to certain amendments of Cooperation Agreement", exc := ["authorized by law"], quote := "vote for or agree to any amendment" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290m», "e/3", some 15⟩, rules := [{ kind := .prohibition, who := "President or person or agency", what := "make loan or provide other financing to Bank", exc := ["authorized by law"], quote := "make a loan or provide other financing" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290m», "f", some 16⟩, rules := [{ kind := .duty, who := "Federal Reserve bank", what := "act as depository or fiscal agent for Bank upon request", quote := "shall act as its depository or as" },
-        { kind := .duty, who := "Board of Governors of the Federal Reserve System", what := "supervise and direct carrying out of functions by Federal Reserve banks", quote := "shall supervise and direct the carrying out" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290m», "g", some 17⟩, rules := [{ kind := .effect, who := "Bank", what := "deemed inhabitant of judicial district of principal office or agency", scope := "civil actions by or against Bank", quote := "shall be deemed to be an inhabitant" },
-        { kind := .effect, who := "civil action by or against Bank", what := "deemed to arise under laws of United States", scope := "civil actions by or against Bank", quote := "shall be deemed to arise under the" },
-        { kind := .effect, who := "district courts of the United States", what := "have original jurisdiction of civil actions involving Bank", quote := "shall have original jurisdiction of any such" },
-        { kind := .permission, who := "Bank", what := "remove State court action into appropriate federal district court", when := "before trial", quote := "may at any time before trial remove" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290m», "h", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s290m», "h/1", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s290m», "h/2", some 20⟩, rules := [{ kind := .effect, who := "designated securities issued or guaranteed by Bank", what := "deemed exempted securities under securities laws", quote := "shall be deemed to be exempted securities" },
-        { kind := .duty, who := "Bank", what := "file annual and other reports with SEC regarding exempt securities", quote := "The Bank shall file with the Securities" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290m», "h/3", some 21⟩, rules := [{ kind := .power, who := "Securities and Exchange Commission", what := "suspend exemption of Bank securities at any time", quote := "is authorized to suspend the provisions of" },
-        { kind := .duty, who := "Securities and Exchange Commission", what := "include information on subsection in annual reports to Congress", quote := "The Commission shall include in its annual" }] }],
+noncomputable def c_s8907 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s8907»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s8907», "a", some 0⟩, rules := [{ kind := .duty, who := "President", what := "impose subsection (b) sanctions on persons meeting paragraphs (1)-(4) criteria", refs := [⟨UsLaw.Usc.T22.«s8907», "a/1", some 1⟩, ⟨UsLaw.Usc.T22.«s8907», "a/2", some 2⟩, ⟨UsLaw.Usc.T22.«s8907», "a/3", some 3⟩, ⟨UsLaw.Usc.T22.«s8907», "a/4", some 4⟩, ⟨UsLaw.Usc.T22.«s8907», "b", some 5⟩], quote := "President shall impose the sanctions" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8907», "a/1", some 1⟩, rules := [{ kind := .definition, who := "covered person", what := "person directing significant violence or gross human rights abuses in Ukraine", refs := [⟨UsLaw.Usc.T22.«s8907», "a", some 0⟩], quote := "perpetrated, or is responsible for" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8907», "a/2", some 2⟩, rules := [{ kind := .definition, who := "covered person", what := "person directing acts undermining Ukrainian peace, security, sovereignty, or integrity", refs := [⟨UsLaw.Usc.T22.«s8907», "a", some 0⟩], quote := "acts that are intended to" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8907», "a/3", some 3⟩, rules := [{ kind := .definition, who := "covered person", what := "Russian official or associate directing significant corruption in Ukraine", refs := [⟨UsLaw.Usc.T22.«s8907», "a", some 0⟩], quote := "acts of significant corruption in" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8907», "a/4", some 4⟩, rules := [{ kind := .definition, who := "covered person", what := "person materially supporting acts described in paragraph (1), (2), or (3)", refs := [⟨UsLaw.Usc.T22.«s8907», "a/1", some 1⟩, ⟨UsLaw.Usc.T22.«s8907», "a/2", some 2⟩, ⟨UsLaw.Usc.T22.«s8907», "a/3", some 3⟩], quote := "materially assisted, sponsored, or provided" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8907», "b", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8907», "b/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8907», "b/1/A", some 7⟩, rules := [{ kind := .power, who := "President", what := "block and prohibit transactions in property within US jurisdiction", refs := [⟨UsLaw.Usc.T22.«s8907», "a", some 0⟩], quote := "exercise of all powers granted" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8907», "b/1/B", some 8⟩, rules := [{ kind := .duty, who := "President", what := "deny visa, exclude from US, and revoke visa documentation", refs := [⟨UsLaw.Usc.T22.«s8907», "a", some 0⟩], quote := "denial of a visa to" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8907», "b/2", some 9⟩, rules := [{ kind := .penalty, who := "violator", what := "subject to penalties under IEEPA section 206(b) and (c)", refs := [⟨UsLaw.Usc.T22.«s8907», "b/1/A", some 7⟩], quote := "subject to the penalties set" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8907», "b/3", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8907», "b/3/A", some 11⟩, rules := [{ kind := .exemption, who := "property", what := "blocking authority does not include sanctions on importation of goods", refs := [⟨UsLaw.Usc.T22.«s8907», "b/1/A", some 7⟩], quote := "shall not include the authority" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8907», "b/3/B", some 12⟩, rules := [{ kind := .definition, who := "good", what := "has meaning given in 50 USC 4618", refs := [⟨UsLaw.Usc.T22.«s8907», "b/3/A", some 11⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8907», "b/4", some 13⟩, rules := [{ kind := .exemption, who := "alien", what := "sanctions under paragraph (1)(B) inapplicable if necessary for UN Headquarters Agreement", refs := [⟨UsLaw.Usc.T22.«s8907», "b/1/B", some 8⟩], quote := "Sanctions under paragraph (1)(B) shall" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8907», "c", some 14⟩, rules := [{ kind := .power, who := "President", what := "waive sanctions with respect to a person", cond := ["c/1", "c/2"], refs := [⟨UsLaw.Usc.T22.«s8907», "b", some 5⟩, ⟨UsLaw.Usc.T22.«s8907», "c/1", some 15⟩, ⟨UsLaw.Usc.T22.«s8907», "c/2", some 16⟩], quote := "President may waive the application" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8907», "c/1", some 15⟩, rules := [{ kind := .effect, who := "waiver condition", what := "waiver is in US national security interests", refs := [⟨UsLaw.Usc.T22.«s8907», "c", some 14⟩], quote := "waiver is in the national" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8907», "c/2", some 16⟩, rules := [{ kind := .procedure, who := "President", what := "submit notice and justification to specified committees", when := "on or before waiver takes effect", refs := [⟨UsLaw.Usc.T22.«s8907», "c", some 14⟩], quote := "submits to the Committee on" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8907», "d", some 17⟩, rules := [{ kind := .power, who := "President", what := "terminate sanctions upon submitting notice fulfilling paragraphs (1) and (2)", refs := [⟨UsLaw.Usc.T22.«s8907», "b", some 5⟩, ⟨UsLaw.Usc.T22.«s8907», "d/1", some 18⟩, ⟨UsLaw.Usc.T22.«s8907», "d/2", some 19⟩], quote := "President may terminate the application" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8907», "d/1", some 18⟩, rules := [{ kind := .effect, who := "termination condition", what := "person ceased sanctionable activity or took significant verifiable steps", refs := [⟨UsLaw.Usc.T22.«s8907», "d", some 17⟩], quote := "not engaging in the activity" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8907», "d/2", some 19⟩, rules := [{ kind := .effect, who := "termination condition", what := "President received reliable assurances person will not knowingly reengage", refs := [⟨UsLaw.Usc.T22.«s8907», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s8907», "d", some 17⟩], quote := "received reliable assurances that the" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8907», "e", some 20⟩, rules := [{ kind := .power, who := "President", what := "issue regulations, licenses, and orders necessary to carry out section", quote := "President shall issue such regulations" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
+
+noncomputable def c_s8908 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s8908»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s8908», "a", some 0⟩, rules := [{ kind := .duty, who := "President", what := "impose subsection (b) sanctions on persons described in paragraphs (1)-(2)", refs := [⟨UsLaw.Usc.T22.«s8908», "a/1", some 1⟩, ⟨UsLaw.Usc.T22.«s8908», "a/2", some 2⟩, ⟨UsLaw.Usc.T22.«s8908», "b", some 3⟩], quote := "President shall impose the sanctions" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8908», "a/1", some 1⟩, rules := [{ kind := .definition, who := "covered person", what := "Russian official or associate directing significant corruption anywhere", refs := [⟨UsLaw.Usc.T22.«s8908», "a", some 0⟩], quote := "acts of significant corruption in" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8908», "a/2", some 2⟩, rules := [{ kind := .definition, who := "covered person", what := "individual materially assisting or supporting acts in paragraph (1)", refs := [⟨UsLaw.Usc.T22.«s8908», "a/1", some 1⟩], quote := "materially assisted, sponsored, or provided" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8908», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8908», "b/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8908», "b/1/A", some 5⟩, rules := [{ kind := .power, who := "President", what := "block and prohibit transactions in property within US jurisdiction", refs := [⟨UsLaw.Usc.T22.«s8908», "a", some 0⟩], quote := "exercise of all powers granted" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8908», "b/1/B", some 6⟩, rules := [{ kind := .duty, who := "President", what := "deny visa, exclude from US, and revoke visa documentation", refs := [⟨UsLaw.Usc.T22.«s8908», "a", some 0⟩], quote := "denial of a visa to" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8908», "b/2", some 7⟩, rules := [{ kind := .penalty, who := "violator", what := "subject to penalties under IEEPA section 206(b) and (c)", refs := [⟨UsLaw.Usc.T22.«s8908», "b/1/A", some 5⟩], quote := "subject to the penalties set" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8908», "b/3", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8908», "b/3/A", some 9⟩, rules := [{ kind := .exemption, who := "property", what := "blocking authority does not include sanctions on importation of goods", refs := [⟨UsLaw.Usc.T22.«s8908», "b/1/A", some 5⟩], quote := "shall not include the authority" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8908», "b/3/B", some 10⟩, rules := [{ kind := .definition, who := "good", what := "has meaning given in 50 USC 4618", refs := [⟨UsLaw.Usc.T22.«s8908», "b/3/A", some 9⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8908», "b/4", some 11⟩, rules := [{ kind := .exemption, who := "alien", what := "paragraph (1)(B) sanctions inapplicable if necessary for UN Headquarters Agreement", refs := [⟨UsLaw.Usc.T22.«s8908», "b/1/B", some 6⟩], quote := "Sanctions under paragraph (1)(B) shall" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8908», "c", some 12⟩, rules := [{ kind := .power, who := "President", what := "waive sanctions with respect to a person", cond := ["c/1", "c/2"], exc := ["d"], refs := [⟨UsLaw.Usc.T22.«s8908», "b", some 3⟩, ⟨UsLaw.Usc.T22.«s8908», "c/1", some 13⟩, ⟨UsLaw.Usc.T22.«s8908», "c/2", some 14⟩, ⟨UsLaw.Usc.T22.«s8908», "d", some 15⟩], quote := "President may waive the application" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8908», "c/1", some 13⟩, rules := [{ kind := .effect, who := "waiver condition", what := "waiver is in US national security interests", refs := [⟨UsLaw.Usc.T22.«s8908», "c", some 12⟩], quote := "waiver is in the national" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8908», "c/2", some 14⟩, rules := [{ kind := .procedure, who := "President", what := "submit notice and justification to specified committees", when := "on or before waiver takes effect", refs := [⟨UsLaw.Usc.T22.«s8908», "c", some 12⟩], quote := "submits to the Committee on" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8908», "d", some 15⟩, rules := [{ kind := .power, who := "President", what := "terminate sanctions upon submitting notice meeting paragraphs (1) and (2)", refs := [⟨UsLaw.Usc.T22.«s8908», "b", some 3⟩, ⟨UsLaw.Usc.T22.«s8908», "d/1", some 16⟩, ⟨UsLaw.Usc.T22.«s8908», "d/2", some 17⟩], quote := "President may terminate the application" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8908», "d/1", some 16⟩, rules := [{ kind := .effect, who := "termination condition", what := "person ceased sanctionable activity or took significant verifiable steps", refs := [⟨UsLaw.Usc.T22.«s8908», "d", some 15⟩], quote := "not engaging in the activity" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8908», "d/2", some 17⟩, rules := [{ kind := .effect, who := "termination condition", what := "President received reliable assurances person will not knowingly reengage", refs := [⟨UsLaw.Usc.T22.«s8908», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s8908», "d", some 15⟩], quote := "received reliable assurances that the" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8908», "e", some 18⟩, rules := [{ kind := .power, who := "President", what := "waive initial application of sanctions if submitting determination and certification", cond := ["e/1", "e/2"], refs := [⟨UsLaw.Usc.T22.«s8908», "b", some 3⟩, ⟨UsLaw.Usc.T22.«s8908», "e/1", some 19⟩, ⟨UsLaw.Usc.T22.«s8908», "e/2", some 22⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8908», "e/1", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8908», "e/1/A", some 20⟩, rules := [{ kind := .effect, who := "waiver condition", what := "determination that waiver is in US vital national security interests", refs := [⟨UsLaw.Usc.T22.«s8908», "e", some 18⟩], quote := "vital national security interests of" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8908», "e/1/B", some 21⟩, rules := [{ kind := .effect, who := "waiver condition", what := "determination that waiver will further enforcement of this chapter", refs := [⟨UsLaw.Usc.T22.«s8908», "e", some 18⟩], quote := "will further the enforcement of" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8908», "e/2", some 22⟩, rules := [{ kind := .effect, who := "waiver condition", what := "certification that Russia is taking steps to implement Minsk agreements", refs := [⟨UsLaw.Usc.T22.«s8908», "e", some 18⟩], quote := "certification that the Government of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
+
+noncomputable def c_s8909 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s8909»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s8909», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8909», "a/1", some 1⟩, rules := [{ kind := .duty, who := "President", what := "impose sanctions in subsection (b) on foreign person", cond := ["President determines person knowingly violates covered order"], when := "on or after August 2, 2017", refs := [⟨UsLaw.Usc.T22.«s8909», "b", some 5⟩, ⟨UsLaw.Usc.T22.«s8909», "f/1", some 21⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8909», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8909», "a/2/A", some 3⟩, rules := [{ kind := .duty, who := "President", what := "impose sanctions in subsection (b) on foreign person", cond := ["facilitates significant transaction for Russia-sanctioned person"], when := "on or after August 2, 2017", refs := [⟨UsLaw.Usc.T22.«s8909», "b", some 5⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8909», "a/2/B", some 4⟩, rules := [{ kind := .duty, who := "President", what := "impose sanctions in subsection (b) on foreign person", cond := ["facilitates transaction for family of Russia-sanctioned person"], when := "on or after August 2, 2017", refs := [⟨UsLaw.Usc.T22.«s8909», "b", some 5⟩, ⟨UsLaw.Usc.T22.«s8909», "a/2/A", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8909», "b", some 5⟩, rules := [{ kind := .effect, who := "President", what := "sanctions block and prohibit property and property interest transactions", cond := ["property in US or in US person possession"], refs := [⟨UsLaw.Usc.T22.«s8909», "a", some 0⟩], quote := "to block and prohibit all transactions" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8909», "c", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8909», "c/1", some 7⟩, rules := [{ kind := .power, who := "President", what := "exercise authorities under IEEPA sections 203 and 205", refs := [⟨UsLaw.Usc.T22.«s8909», "b", some 5⟩], quote := "exercise all authorities provided to the President" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8909», "c/2", some 8⟩, rules := [{ kind := .penalty, who := "violator", what := "subject to penalties under IEEPA section 206", refs := [⟨UsLaw.Usc.T22.«s8909», "b", some 5⟩], quote := "shall be subject to the penalties" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8909», "d", some 9⟩, rules := [{ kind := .power, who := "President", what := "waive initial application of sanctions under subsection (b)", cond := ["submits determination and required certification to committees"], refs := [⟨UsLaw.Usc.T22.«s8909», "b", some 5⟩, ⟨UsLaw.Usc.T22.«s8909», "d/1", some 10⟩, ⟨UsLaw.Usc.T22.«s8909», "d/2", some 13⟩, ⟨UsLaw.Usc.T22.«s8909», "d/3", some 14⟩], quote := "may waive the initial application of" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8909», "d/1", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8909», "d/1/A", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8909», "d/1/B", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8909», "d/2", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8909», "d/3", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8909», "e", some 15⟩, rules := [{ kind := .power, who := "President", what := "terminate application of sanctions under subsection (b)", cond := ["submits notice, justification, and specified activity/assurance notices"], refs := [⟨UsLaw.Usc.T22.«s8909», "b", some 5⟩, ⟨UsLaw.Usc.T22.«s8909», "e/1", some 16⟩, ⟨UsLaw.Usc.T22.«s8909», "e/2", some 17⟩], quote := "may terminate the application of sanctions" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8909», "e/1", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8909», "e/2", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8909», "e/2/A", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8909», "e/2/B", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8909», "f", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8909», "f/1", some 21⟩, rules := [{ kind := .definition, who := "covered Executive order", what := "any order listed in subparagraphs (A) through (F)", refs := [⟨UsLaw.Usc.T22.«s8909», "f/1/A", some 22⟩, ⟨UsLaw.Usc.T22.«s8909», "f/1/B", some 23⟩, ⟨UsLaw.Usc.T22.«s8909», "f/1/C", some 24⟩, ⟨UsLaw.Usc.T22.«s8909», "f/1/D", some 25⟩, ⟨UsLaw.Usc.T22.«s8909», "f/1/E", some 26⟩, ⟨UsLaw.Usc.T22.«s8909», "f/1/F", some 27⟩], quote := "The term “covered Executive order” means" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8909», "f/1/A", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8909», "f/1/B", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8909», "f/1/C", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8909», "f/1/D", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8909», "f/1/E", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8909», "f/1/F", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8909», "f/2", some 28⟩, rules := [{ kind := .definition, who := "foreign person", what := "meaning given in 31 CFR 595.304 on August 2, 2017", quote := "The term “foreign person” has the" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8909», "f/3", some 29⟩, rules := [{ kind := .definition, who := "structured", what := "meaning given structure in 31 CFR 1010.100(xx)", quote := "The term “structured”, with respect to a" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29] }
+
+noncomputable def c_s8910 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s8910»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s8910», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8910», "a/1", some 1⟩, rules := [{ kind := .duty, who := "President", what := "impose sanctions in subsection (b) on foreign person", cond := ["responsible for serious human rights abuses in occupied territory"], when := "on or after August 2, 2017", refs := [⟨UsLaw.Usc.T22.«s8910», "b", some 4⟩], quote := "The President shall impose the sanctions" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8910», "a/2", some 2⟩, rules := [{ kind := .duty, who := "President", what := "impose sanctions in subsection (b) on foreign person", cond := ["materially assists or supports person described in paragraph (1)"], when := "on or after August 2, 2017", refs := [⟨UsLaw.Usc.T22.«s8910», "b", some 4⟩, ⟨UsLaw.Usc.T22.«s8910», "a/1", some 1⟩], quote := "materially assists, sponsors, or provides financial" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8910», "a/3", some 3⟩, rules := [{ kind := .duty, who := "President", what := "impose sanctions in subsection (b) on foreign person", cond := ["owned, controlled, or acting for person in paragraph (1)"], when := "on or after August 2, 2017", refs := [⟨UsLaw.Usc.T22.«s8910», "b", some 4⟩, ⟨UsLaw.Usc.T22.«s8910», "a/1", some 1⟩], quote := "owned or controlled by, or acts" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8910», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8910», "b/1", some 5⟩, rules := [{ kind := .effect, who := "President", what := "sanctions block and prohibit property and property interest transactions", cond := ["property in US or in US person possession"], refs := [⟨UsLaw.Usc.T22.«s8910», "a", some 0⟩], quote := "to block and prohibit all transactions" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8910», "b/2", some 6⟩, rules := [{ kind := .effect, who := "alien subject to subsection (a)", what := "denial of visa, exclusion from US, and document revocation", refs := [⟨UsLaw.Usc.T22.«s8910», "a", some 0⟩], quote := "denial of a visa to, and exclusion" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8910», "c", some 7⟩, rules := [{ kind := .power, who := "President", what := "waive initial application of sanctions under subsection (b)", cond := ["submits determination and certification to committees"], refs := [⟨UsLaw.Usc.T22.«s8910», "b", some 4⟩, ⟨UsLaw.Usc.T22.«s8910», "c/1", some 8⟩, ⟨UsLaw.Usc.T22.«s8910», "c/2", some 11⟩], quote := "may waive the initial application of" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8910», "c/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8910», "c/1/A", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8910», "c/1/B", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8910», "c/2", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8910», "d", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8910», "d/1", some 13⟩, rules := [{ kind := .power, who := "President", what := "exercise authorities under IEEPA sections 203 and 205", refs := [⟨UsLaw.Usc.T22.«s8910», "b/1", some 5⟩], quote := "exercise all authorities provided to the President" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8910», "d/2", some 14⟩, rules := [{ kind := .penalty, who := "violator", what := "subject to penalties under IEEPA section 206", refs := [⟨UsLaw.Usc.T22.«s8910», "b/1", some 5⟩], quote := "shall be subject to the penalties" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8910», "e", some 15⟩, rules := [{ kind := .power, who := "President", what := "terminate application of sanctions under subsection (b)", cond := ["submits notice and justification plus required assurance or determination"], refs := [⟨UsLaw.Usc.T22.«s8910», "b", some 4⟩, ⟨UsLaw.Usc.T22.«s8910», "e/1", some 16⟩, ⟨UsLaw.Usc.T22.«s8910», "e/2", some 17⟩], quote := "may terminate the application of sanctions" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8910», "e/1", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8910», "e/2", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8910», "e/2/A", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8910», "e/2/A/i", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8910», "e/2/A/ii", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8910», "e/2/B", some 21⟩, rules := [] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
 
-noncomputable def c_s290m_1 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290m–1»,
+noncomputable def c_s8921 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s8921»,
     items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290m–1», "", none⟩, rules := [{ kind := .effect, who := "Article VIII of Chapter II of Cooperation Agreement", what := "have full force and effect upon entry into force", scope := "United States, territories, possessions, Puerto Rico", quote := "shall have full force and effect in" }] }],
+      { loc := ⟨UsLaw.Usc.T22.«s8921», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8921», "1", some 0⟩, rules := [{ kind := .definition, who := "account; correspondent account; payable-through account", what := "meanings given those terms in linked reference", quote := "have the meanings given those terms" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8921», "2", some 1⟩, rules := [{ kind := .definition, who := "appropriate congressional committees", what := "Senate Foreign Relations, Senate Banking, House Foreign Affairs, House Financial Services", refs := [⟨UsLaw.Usc.T22.«s8921», "2/A", some 2⟩, ⟨UsLaw.Usc.T22.«s8921», "2/B", some 3⟩], quote := "The term “appropriate congressional committees” means" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8921», "2/A", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8921», "2/B", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8921», "3", some 4⟩, rules := [{ kind := .definition, who := "defense article; defense service; training", what := "meanings given those terms in linked reference", quote := "have the meanings given those terms" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8921», "4", some 5⟩, rules := [{ kind := .definition, who := "financial institution", what := "financial institution specified in listed subparagraphs of linked reference", quote := "The term “financial institution” means" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8921», "5", some 6⟩, rules := [{ kind := .definition, who := "foreign financial institution", what := "meaning given in 31 CFR 561.308 or corresponding regulation", quote := "The term “foreign financial institution” has" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8921», "6", some 7⟩, rules := [{ kind := .definition, who := "foreign person", what := "individual or entity not US citizen, permanent resident, or US entity", quote := "The term “foreign person” means any" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8921», "7", some 8⟩, rules := [{ kind := .definition, who := "knowingly", what := "person has actual knowledge or should have known", quote := "means that a person has actual knowledge" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8921», "8", some 9⟩, rules := [{ kind := .definition, who := "Russian person", what := "citizen, national, or entity organized under laws of Russian Federation", refs := [⟨UsLaw.Usc.T22.«s8921», "8/A", some 10⟩, ⟨UsLaw.Usc.T22.«s8921», "8/B", some 11⟩], quote := "The term “Russian person” means" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8921», "8/A", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8921», "8/B", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8921», "9", some 12⟩, rules := [{ kind := .definition, who := "special Russian crude oil project", what := "project intended to extract crude oil from specified Russian areas", refs := [⟨UsLaw.Usc.T22.«s8921», "9/A", some 13⟩, ⟨UsLaw.Usc.T22.«s8921», "9/B", some 14⟩, ⟨UsLaw.Usc.T22.«s8921», "9/C", some 15⟩], quote := "The term “special Russian crude oil" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8921», "9/A", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8921», "9/B", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8921», "9/C", some 15⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s8922 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s8922»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s8922», "", none⟩, rules := [{ kind := .purpose, who := "United States", what := "assist Ukraine in restoring sovereignty and deter Russian Federation destabilization", quote := "It is the policy of the United" }] }],
     worded := [none] }
 
-noncomputable def c_s290m_2 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290m–2»,
+noncomputable def c_s8923 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s8923»,
     items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290m–2», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s290m–2», "a/1", some 1⟩, rules := [{ kind := .power, who := "President", what := "enter agreement with Bank to facilitate community adjustment and investment program", quote := "may enter into an agreement with the" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290m–2», "a/2", some 2⟩, rules := [{ kind := .power, who := "President", what := "receive from Bank 10 percent of paid-in capital paid by US", amt := "10%", quote := "may receive from the Bank 10" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290m–2», "a/3", some 3⟩, rules := [{ kind := .power, who := "President", what := "select Federal agencies and transfer received funds to carry out program", quote := "may select one or more Federal agencies" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290m–2», "a/4/A", some 5⟩, rules := [{ kind := .duty, who := "selected Federal agency", what := "use transferred funds to pay costs of direct and guaranteed loans", quote := "shall use the funds transferred to it" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290m–2», "a/4/B", some 6⟩, rules := [{ kind := .effect, who := "transferred funds", what := "be in addition to funds authorized in appropriations Act for program", quote := "shall be in addition to the amount" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290m–2», "a/5", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s290m–2», "a/5/A", some 8⟩, rules := [{ kind := .duty, who := "President", what := "establish guidelines for loans and loan guarantees under program", quote := "establish guidelines for the loans and loan" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290m–2», "a/5/B", some 9⟩, rules := [{ kind := .duty, who := "President", what := "endorse grants made by Bank for program", quote := "endorse the grants made by the Bank" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290m–2», "a/5/C", some 10⟩, rules := [{ kind := .duty, who := "President", what := "endorse loans or guarantees made by Bank for program", quote := "endorse any loans or guarantees made by" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290m–2», "b", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s290m–2», "b/1", some 12⟩, rules := [{ kind := .establishment, who := "Community Adjustment and Investment Program Advisory Committee", what := "advisory committee established by President under chapter 10 of title 5", quote := "The President shall establish an advisory committee" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290m–2», "b/2", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s290m–2», "b/2/A", some 14⟩, rules := [{ kind := .duty, who := "President", what := "appoint 9 public members collectively representing specified categories", amt := "9 members", quote := "shall consist of 9 members of the" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290m–2», "b/2/A/i", some 15⟩, rules := [{ kind := .effect, who := "President", what := "appoint Advisory Committee members representing low-income community groups", refs := [⟨UsLaw.Usc.T22.«s290m–2», "b/2/A/ii", some 16⟩, ⟨UsLaw.Usc.T22.«s290m–2», "b/2/A/iii", some 17⟩, ⟨UsLaw.Usc.T22.«s290m–2», "b/2/A/iv", some 18⟩], quote := "community groups whose constituencies include low-income" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290m–2», "b/2/A/ii", some 16⟩, rules := [{ kind := .effect, who := "President", what := "appoint Advisory Committee members representing nongovernmental organizations", refs := [⟨UsLaw.Usc.T22.«s290m–2», "b/2/A/i", some 15⟩, ⟨UsLaw.Usc.T22.«s290m–2», "b/2/A/iii", some 17⟩, ⟨UsLaw.Usc.T22.«s290m–2», "b/2/A/iv", some 18⟩], quote := "any scientific, professional, business, nonprofit" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290m–2», "b/2/A/iii", some 17⟩, rules := [{ kind := .effect, who := "President", what := "appoint Advisory Committee members representing for-profit business interests", refs := [⟨UsLaw.Usc.T22.«s290m–2», "b/2/A/i", some 15⟩, ⟨UsLaw.Usc.T22.«s290m–2», "b/2/A/ii", some 16⟩, ⟨UsLaw.Usc.T22.«s290m–2», "b/2/A/iv", some 18⟩], quote := "for-profit business interests; and" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290m–2», "b/2/A/iv", some 18⟩, rules := [{ kind := .effect, who := "President", what := "appoint Advisory Committee members representing other relevant entities", refs := [⟨UsLaw.Usc.T22.«s290m–2», "b/2/A/i", some 15⟩, ⟨UsLaw.Usc.T22.«s290m–2», "b/2/A/ii", some 16⟩, ⟨UsLaw.Usc.T22.«s290m–2», "b/2/A/iii", some 17⟩], quote := "other appropriate entities with relevant expertise" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290m–2», "b/2/B", some 19⟩, rules := [{ kind := .duty, who := "President", what := "represent each category by no fewer than 1 and no more than 3 members", amt := "1 to 3 members", quote := "shall be represented by no fewer than" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290m–2», "b/3", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s290m–2», "b/3/A", some 21⟩, rules := [{ kind := .duty, who := "Advisory Committee", what := "provide advice to President regarding implementation of program", quote := "to provide advice to the President regarding" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290m–2», "b/3/B", some 22⟩, rules := [{ kind := .duty, who := "Advisory Committee", what := "review operation of program regularly and provide conclusions to President", quote := "to review on a regular basis the" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290m–2», "b/4", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s290m–2», "b/4/A", some 24⟩, rules := [{ kind := .effect, who := "member of Advisory Committee", what := "serve at pleasure of President", quote := "shall serve at the pleasure of the" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290m–2», "b/4/B", some 25⟩, rules := [{ kind := .duty, who := "President", what := "appoint chairperson from members of Advisory Committee", quote := "The President shall appoint a chairperson from" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290m–2», "b/4/C", some 26⟩, rules := [{ kind := .procedure, who := "Advisory Committee", what := "meet at least annually and at request of President or chair", quote := "shall meet at least annually and at" },
-        { kind := .effect, who := "majority of members of Advisory Committee", what := "constitute quorum", quote := "A majority of the members of the" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290m–2», "b/4/D", some 27⟩, rules := [{ kind := .permission, who := "member of Advisory Committee", what := "receive reimbursement for travel, per diem, and expenses", quote := "may receive reimbursement for travel, per diem" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290m–2», "b/4/E", some 28⟩, rules := [{ kind := .permission, who := "Advisory Committee", what := "utilize facilities and services of employees of any Federal agency", quote := "may utilize the facilities and services of" },
-        { kind := .power, who := "Federal agency", what := "provide requested services to Advisory Committee without cost", quote := "is authorized to provide services as requested" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290m–2», "c", some 29⟩, rules := [{ kind := .duty, who := "President", what := "appoint ombudsman to provide public opportunity to participate in program", quote := "The President shall appoint an ombudsman" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290m–2», "c/1", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s290m–2», "c/1/A", some 31⟩, rules := [{ kind := .duty, who := "ombudsman", what := "establish procedures for, receive, and summarize public comments for President", quote := "to establish procedures for receiving comments from" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290m–2», "c/1/B", some 32⟩, rules := [{ kind := .duty, who := "ombudsman", what := "perform independent inspection and programmatic audit and report conclusions to President", quote := "to perform an independent inspection and programmatic" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290m–2», "c/2", some 33⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize appropriations for costs of ombudsman", when := "fiscal year 1995 and thereafter", amt := "$25,000 annually", quote := "authorized to be appropriated to the President" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290m–2», "d", some 34⟩, rules := [{ kind := .duty, who := "President", what := "submit annual report on community adjustment and investment program to Congress", quote := "The President shall submit to the appropriate" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34] }
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "a/1", some 1⟩, rules := [{ kind := .duty, who := "President", what := "impose 3 or more subsection (c) sanctions on Rosoboronexport", exc := ["/us/usc/t22/s8923/d"], when := "within 30 days after Dec 18, 2014", refs := [⟨UsLaw.Usc.T22.«s8923», "c", some 21⟩, ⟨UsLaw.Usc.T22.«s8923», "d", some 38⟩], quote := "the President shall impose 3 or more" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "a/2/A", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "a/2/A/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "a/2/A/ii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "a/2/A/ii/I", some 6⟩, rules := [{ kind := .duty, who := "President", what := "impose 3 or more subsection (c) sanctions", cond := ["entity owned or controlled by Russia or nationals", "knowingly manufactures or sells defense articles into Syria/specified country"], exc := ["/us/usc/t22/s8923/d"], when := "on and after 45 days after Dec 18, 2014", refs := [⟨UsLaw.Usc.T22.«s8923», "c", some 21⟩, ⟨UsLaw.Usc.T22.«s8923», "d", some 38⟩], quote := "the President shall impose 3 or more" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "a/2/A/ii/II", some 7⟩, rules := [{ kind := .duty, who := "President", what := "impose 3 or more subsection (c) sanctions", cond := ["entity owned or controlled by Russia or nationals", "transfers defense articles into Syria or specified country"], exc := ["/us/usc/t22/s8923/d"], when := "on and after 45 days after Dec 18, 2014", refs := [⟨UsLaw.Usc.T22.«s8923», "c", some 21⟩, ⟨UsLaw.Usc.T22.«s8923», "d", some 38⟩], quote := "the President shall impose 3 or more" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "a/2/A/ii/III", some 8⟩, rules := [{ kind := .duty, who := "President", what := "impose 3 or more subsection (c) sanctions", cond := ["entity owned or controlled by Russia or nationals", "brokers or assists transfer of defense articles into Syria/specified country"], exc := ["/us/usc/t22/s8923/d"], when := "on and after 45 days after Dec 18, 2014", refs := [⟨UsLaw.Usc.T22.«s8923», "c", some 21⟩, ⟨UsLaw.Usc.T22.«s8923», "d", some 38⟩], quote := "the President shall impose 3 or more" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "a/2/B", some 9⟩, rules := [{ kind := .duty, who := "President", what := "impose 3 or more subsection (c) sanctions", cond := ["knowingly assists, sponsors, or supports entity described in (A)"], exc := ["/us/usc/t22/s8923/d"], when := "on or after Dec 18, 2014", refs := [⟨UsLaw.Usc.T22.«s8923», "c", some 21⟩, ⟨UsLaw.Usc.T22.«s8923», "d", some 38⟩], quote := "the President shall impose 3 or more" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "a/3", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "a/3/A", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "a/3/A/i", some 12⟩, rules := [{ kind := .definition, who := "specified country", what := "Ukraine, Georgia, and Moldova", scope := "/us/usc/t22/s8923/a", quote := "the term “specified country” means" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "a/3/A/ii", some 13⟩, rules := [{ kind := .definition, who := "specified country", what := "country designated by President as of significant concern", scope := "/us/usc/t22/s8923/a", quote := "any other country designated by the President" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "a/3/B", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "a/3/B/i", some 15⟩, rules := [{ kind := .duty, who := "President", what := "notify appropriate congressional committees in writing", when := "at least 15 days before designating country", refs := [⟨UsLaw.Usc.T22.«s8923», "a/3/A/ii", some 13⟩], quote := "notify the appropriate congressional committees in writing" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "a/3/B/ii", some 16⟩, rules := [{ kind := .duty, who := "President", what := "notify appropriate congressional committees in writing", when := "at least 15 days before terminating designation", refs := [⟨UsLaw.Usc.T22.«s8923», "a/3/A/ii", some 13⟩, ⟨UsLaw.Usc.T22.«s8923», "i", some 80⟩], quote := "notify the appropriate congressional committees in writing" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "b", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "b/1", some 18⟩, rules := [{ kind := .duty, who := "President", what := "impose 3 or more subsection (c) sanctions", cond := ["foreign person knowingly makes significant investment in special crude project"], exc := ["/us/usc/t22/s8923/d", "not in US national interest"], when := "on and after 30 days after Aug 2, 2017", refs := [⟨UsLaw.Usc.T22.«s8923», "c", some 21⟩, ⟨UsLaw.Usc.T22.«s8923», "d", some 38⟩], quote := "the President shall impose, unless the President" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "b/2", some 19⟩, rules := [{ kind := .power, who := "President", what := "impose licensing requirements or restrictions on energy sector exports", refs := [⟨UsLaw.Usc.T22.«s8923», "b", some 17⟩], quote := "may impose additional licensing requirements for" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "b/3", some 20⟩, rules := [{ kind := .duty, who := "President", what := "impose subsection (c)(7) sanction and at least one other", cond := ["Gazprom withholds significant natural gas supplies"], when := "within 45 days after determination", refs := [⟨UsLaw.Usc.T22.«s8923», "c", some 21⟩, ⟨UsLaw.Usc.T22.«s8923», "c/7", some 31⟩], quote := "the President shall, not later than 45" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "c", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "c/1", some 22⟩, rules := [{ kind := .power, who := "President", what := "direct Export-Import Bank not to approve credit assistance", refs := [⟨UsLaw.Usc.T22.«s8923», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s8923», "b", some 17⟩], quote := "direct the Export-Import Bank of the United" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "c/2", some 23⟩, rules := [{ kind := .power, who := "President", what := "prohibit procurement contract with foreign person", refs := [⟨UsLaw.Usc.T22.«s8923», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s8923», "b", some 17⟩], quote := "prohibit the head of any executive agency" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "c/3", some 24⟩, rules := [{ kind := .power, who := "President", what := "prohibit arms exportation or licensing to foreign person", refs := [⟨UsLaw.Usc.T22.«s8923», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s8923», "b", some 17⟩], quote := "prohibit the exportation or provision by sale" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "c/4", some 25⟩, rules := [{ kind := .power, who := "President", what := "prohibit or suspend dual-use export license to foreign person", refs := [⟨UsLaw.Usc.T22.«s8923», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s8923», "b", some 17⟩], quote := "prohibit the issuance of any license and" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "c/5", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "c/5/A", some 27⟩, rules := [{ kind := .power, who := "President", what := "prohibit acquiring, holding, using, or exporting property of foreign person", refs := [⟨UsLaw.Usc.T22.«s8923», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s8923», "b", some 17⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "c/5/B", some 28⟩, rules := [{ kind := .power, who := "President", what := "prohibit dealing in or exercising rights in property", refs := [⟨UsLaw.Usc.T22.«s8923», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s8923», "b", some 17⟩], quote := "dealing in or exercising any right" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "c/5/C", some 29⟩, rules := [{ kind := .power, who := "President", what := "prohibit conducting transactions involving such property", refs := [⟨UsLaw.Usc.T22.«s8923», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s8923», "b", some 17⟩], quote := "conducting any transaction involving such property" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "c/6", some 30⟩, rules := [{ kind := .power, who := "President", what := "prohibit credit transfers or payments involving interest of foreign person", refs := [⟨UsLaw.Usc.T22.«s8923», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s8923», "b", some 17⟩], quote := "prohibit any transfers of credit or payments" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "c/7", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "c/7/A", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "c/7/A/i", some 33⟩, rules := [{ kind := .power, who := "President", what := "prohibit dealing in debt exceeding 30 or 90 days maturity", refs := [⟨UsLaw.Usc.T22.«s8923», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s8923», "b", some 17⟩], quote := "prohibit any United States person from transacting" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "c/7/A/ii", some 34⟩, rules := [{ kind := .power, who := "President", what := "prohibit dealing in debt issued on or after sanction date", refs := [⟨UsLaw.Usc.T22.«s8923», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s8923», "b", some 17⟩], quote := "issued on or after the date on" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "c/7/B", some 35⟩, rules := [{ kind := .power, who := "President", what := "prohibit dealing in equity issued on or after sanction date", refs := [⟨UsLaw.Usc.T22.«s8923», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s8923», "b", some 17⟩], quote := "equity of the foreign person issued on" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "c/8", some 36⟩, rules := [{ kind := .power, who := "President", what := "direct denial of visa and exclusion from United States", cond := ["foreign person is an individual"], refs := [⟨UsLaw.Usc.T22.«s8923», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s8923», "b", some 17⟩], quote := "direct the Secretary of State to deny" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "c/9", some 37⟩, rules := [{ kind := .power, who := "President", what := "impose individual sanctions on principal executive officers", cond := ["foreign person is an entity"], refs := [⟨UsLaw.Usc.T22.«s8923», "c", some 21⟩], quote := "impose on the principal executive officer or" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "d", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "d/1", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "d/1/A", some 40⟩, rules := [{ kind := .other, who := "President", what := "authority to block property excludes sanctions on importation of goods", refs := [⟨UsLaw.Usc.T22.«s8923», "c/5", some 26⟩], quote := "shall not include the authority to impose" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "d/1/B", some 41⟩, rules := [{ kind := .definition, who := "good", what := "meaning given in section 16 of Export Administration Act", scope := "/us/usc/t22/s8923/d/1", quote := "the term “good” has the meaning given" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "d/2", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "d/2/A", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "d/2/A/i", some 44⟩, rules := [{ kind := .exemption, who := "President", what := "not required to apply sanctions to defense procurement under existing contracts", cond := ["sole source, essential, no alternatives, adverse national interest"], refs := [⟨UsLaw.Usc.T22.«s8923», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s8923», "b", some 17⟩], quote := "shall not be required to apply or" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "d/2/A/i/I", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "d/2/A/i/II", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "d/2/A/i/III", some 47⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "d/2/A/i/IV", some 48⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "d/2/A/ii", some 49⟩, rules := [{ kind := .exemption, who := "President", what := "not required to apply sanctions under defense coproduction agreements", cond := ["essential to national security and adverse national interest"], refs := [⟨UsLaw.Usc.T22.«s8923», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s8923», "b", some 17⟩], quote := "shall not be required to apply or" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "d/2/A/ii/I", some 50⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "d/2/A/ii/II", some 51⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "d/2/B", some 52⟩, rules := [{ kind := .exemption, who := "President", what := "not required to apply sanctions to eligible procurement products", refs := [⟨UsLaw.Usc.T22.«s8923», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s8923», "b", some 17⟩], quote := "shall not be required to apply or" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "d/2/C", some 53⟩, rules := [{ kind := .exemption, who := "President", what := "not required to apply sanctions under contracts entered before publication", refs := [⟨UsLaw.Usc.T22.«s8923», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s8923», "b", some 17⟩], quote := "entered into before the date on which" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "d/2/D", some 54⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "d/2/D/i", some 55⟩, rules := [{ kind := .exemption, who := "President", what := "not required to apply sanctions to essential spare parts", refs := [⟨UsLaw.Usc.T22.«s8923», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s8923», "b", some 17⟩], quote := "spare parts that are essential to United" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "d/2/D/ii", some 56⟩, rules := [{ kind := .exemption, who := "President", what := "not required to apply sanctions to essential component parts", refs := [⟨UsLaw.Usc.T22.«s8923», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s8923», "b", some 17⟩], quote := "component parts, but not finished products" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "d/2/D/iii", some 57⟩, rules := [{ kind := .exemption, who := "President", what := "not required to apply sanctions to routine servicing and maintenance", refs := [⟨UsLaw.Usc.T22.«s8923», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s8923», "b", some 17⟩], quote := "routine servicing and maintenance of United States" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "d/2/E", some 58⟩, rules := [{ kind := .exemption, who := "President", what := "not required to apply sanctions to essential info and technology", refs := [⟨UsLaw.Usc.T22.«s8923», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s8923», "b", some 17⟩], quote := "information and technology essential to United States" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "d/2/F", some 59⟩, rules := [{ kind := .exemption, who := "President", what := "not required to apply sanctions to food, medicine, or agricultural commodities", refs := [⟨UsLaw.Usc.T22.«s8923», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s8923», "b", some 17⟩], quote := "food, medicine, medical devices, or agricultural" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "e", some 60⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "e/1", some 61⟩, rules := [{ kind := .power, who := "President", what := "waive application of subsection (a) or (b) sanctions", cond := ["determination in national security interest and report submitted"], refs := [⟨UsLaw.Usc.T22.«s8923», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s8923», "b", some 17⟩], quote := "may waive the application of sanctions under" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "e/1/A", some 62⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "e/1/B", some 63⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "e/2", some 64⟩, rules := [{ kind := .procedure, who := "President", what := "submit report in unclassified form with optional classified annex", refs := [⟨UsLaw.Usc.T22.«s8923», "e/1/B", some 63⟩], quote := "shall be submitted in unclassified form, but" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "f", some 65⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "f/1", some 66⟩, rules := [{ kind := .power, who := "President", what := "waive application of sanctions with respect to specific transaction", cond := ["in national security interest and detailed report submitted"], refs := [⟨UsLaw.Usc.T22.«s8923», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s8923», "b", some 17⟩], quote := "may waive the application of sanctions under" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "f/1/A", some 67⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "f/1/B", some 68⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "f/2", some 69⟩, rules := [{ kind := .procedure, who := "President", what := "submit transaction waiver report in unclassified form with classified annex", refs := [⟨UsLaw.Usc.T22.«s8923», "f/1/B", some 68⟩], quote := "shall be submitted in unclassified form, but" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "g", some 70⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "g/1", some 71⟩, rules := [{ kind := .duty, who := "President", what := "notify congressional committees in writing within 15 days of sanctions", refs := [⟨UsLaw.Usc.T22.«s8923», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s8923», "b", some 17⟩], quote := "notify the appropriate congressional committees in writing" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "g/2", some 72⟩, rules := [{ kind := .power, who := "President", what := "terminate imposition of sanctions under subsection (a)(2)", cond := ["required notices and assurances submitted to congressional committees"], refs := [⟨UsLaw.Usc.T22.«s8923», "a/2", some 2⟩], quote := "may terminate the imposition of sanctions under" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "g/2/A", some 73⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "g/2/B", some 74⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "g/2/B/i", some 75⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "g/2/B/ii", some 76⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "h", some 77⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "h/1", some 78⟩, rules := [{ kind := .power, who := "President", what := "exercise IEEPA authorities to carry out section purposes", refs := [⟨UsLaw.Usc.T22.«s8923», "", none⟩], quote := "may exercise all authorities provided under sections" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "h/2", some 79⟩, rules := [{ kind := .penalty, who := "violator", what := "subject to IEEPA section 206(b) and (c) penalties", refs := [⟨UsLaw.Usc.T22.«s8923», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s8923», "b", some 17⟩], quote := "penalties provided for in subsections (b) and" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "i", some 80⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "i/1", some 81⟩, rules := [{ kind := .effect, who := "section and sanctions", what := "terminate upon presidential certification regarding Russian cessation of acts", exc := ["/us/usc/t22/s8923/i/2"], refs := [⟨UsLaw.Usc.T22.«s8923», "i/2", some 82⟩], quote := "shall terminate on the date on which" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8923», "i/2", some 82⟩, rules := [{ kind := .other, who := "section termination", what := "does not apply to subsection (a) Syria provisions or sanctions", refs := [⟨UsLaw.Usc.T22.«s8923», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s8923», "i/1", some 81⟩], quote := "termination date under paragraph (1) shall not" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82] }
 
-noncomputable def c_s290m_3 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290m–3»,
+noncomputable def c_s8924 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s8924»,
     items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290m–3», "", none⟩, rules := [{ kind := .definition, who := "Border Environment Cooperation Agreement", what := "November 1993 US-Mexico agreement establishing BECC and NADBank", quote := "means the November 1993 Agreement Between" }] }],
+      { loc := ⟨UsLaw.Usc.T22.«s8924», "a", some 0⟩, rules := [{ kind := .duty, who := "President", what := "impose subsection (c) sanction on foreign financial institution", cond := ["knowingly engages in defense- or energy-related transactions"], exc := ["not in US national interest"], when := "on or after Aug 2, 2017", refs := [⟨UsLaw.Usc.T22.«s8924», "c", some 5⟩], quote := "The President shall impose, unless the President" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8924», "b", some 1⟩, rules := [{ kind := .duty, who := "President", what := "impose subsection (c) sanction on foreign financial institution", cond := ["knowingly facilitates significant transaction for Russian SDN"], exc := ["not in US national interest"], when := "on or after 30 days after Aug 2, 2017", refs := [⟨UsLaw.Usc.T22.«s8924», "c", some 5⟩], quote := "The President shall impose, unless the President" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8924», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8924», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8924», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8924», "c", some 5⟩, rules := [{ kind := .definition, who := "sanction", what := "prohibition or strict conditions on US correspondent or payable-through accounts", scope := "/us/usc/t22/s8924", quote := "The sanction described in this subsection is" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8924», "d", some 6⟩, rules := [{ kind := .power, who := "President", what := "waive application of sanctions with respect to institution", cond := ["determination in national security interest and report submitted"], refs := [⟨UsLaw.Usc.T22.«s8924», "d/1", some 7⟩, ⟨UsLaw.Usc.T22.«s8924», "d/2", some 8⟩], quote := "may waive the application of sanctions under" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8924», "d/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8924», "d/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8924», "e", some 9⟩, rules := [{ kind := .duty, who := "President", what := "notify congressional committees within 15 days of sanctions", refs := [⟨UsLaw.Usc.T22.«s8924», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s8924», "b", some 1⟩], quote := "notify the appropriate congressional committees in writing" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8924», "f", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8924», "f/1", some 11⟩, rules := [{ kind := .power, who := "President", what := "exercise 50 U.S.C. 1702 and 1704 authorities", refs := [⟨UsLaw.Usc.T22.«s8924», "", none⟩], quote := "may exercise all authorities provided under sections" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8924», "f/2", some 12⟩, rules := [{ kind := .penalty, who := "violator", what := "subject to IEEPA section 206(b) and (c) penalties", refs := [⟨UsLaw.Usc.T22.«s8924», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s8924», "b", some 1⟩], quote := "penalties provided for in subsections (b) and" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8924», "g", some 13⟩, rules := [{ kind := .effect, who := "section and sanctions", what := "terminate upon certification under 22 U.S.C. 8923(i)", refs := [⟨UsLaw.Usc.T22.«s8923», "i", some 80⟩], quote := "shall terminate on the date on which" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s8925 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s8925»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s8925», "a", some 0⟩, rules := [{ kind := .power, who := "President", what := "provide defense articles, defense services, and training to Ukraine", refs := [⟨UsLaw.Usc.T22.«s8925», "", none⟩], quote := "is authorized to provide defense articles, defense" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8925», "b", some 1⟩, rules := [{ kind := .duty, who := "President", what := "submit report on anticipated assistance and timeline to committees", when := "not later than 60 days after Dec 18, 2014", refs := [⟨UsLaw.Usc.T22.«s8925», "b/1", some 2⟩, ⟨UsLaw.Usc.T22.«s8925», "b/2", some 3⟩], quote := "shall submit a report detailing the anticipated" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8925», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8925», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8925», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8925», "c/1", some 5⟩, rules := [{ kind := .appropriation, who := "Secretary of State", what := "authorized appropriations to carry out section activities", amt := "$100,000,000 for FY15; $125,000,000 for FY16; $125,000,000 for FY17", refs := [⟨UsLaw.Usc.T22.«s8925», "", none⟩], quote := "authorized to be appropriated to the Secretary" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8925», "c/2", some 6⟩, rules := [{ kind := .effect, who := "authorized amounts", what := "remain available for obligation and expenditure through FY2018", refs := [⟨UsLaw.Usc.T22.«s8925», "c/1", some 5⟩], quote := "shall remain available for obligation and expenditure" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8925», "d", some 7⟩, rules := [{ kind := .power, who := "Secretary of State", what := "procure articles, services, and training from US or other sources", refs := [⟨UsLaw.Usc.T22.«s8925», "c", some 4⟩], quote := "may be used to procure such articles" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8925», "e", some 8⟩, rules := [{ kind := .purpose, who := "Government of Ukraine", what := "should take all appropriate steps to protect civilians", quote := "sense of Congress that the Government of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s8925a : Coverage :=
+  { sec := UsLaw.Usc.T22.«s8925a»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s8925a», "", none⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "accept and retain contributions from foreign governments and entities", quote := "may, in this fiscal year and each" },
+        { kind := .power, who := "Secretary of Defense", what := "use contributions to provide assistance, replace inventory, recover equipment", cond := ["concurrence of Secretary of State"], refs := [⟨UsLaw.Usc.T22.«s8925a», "", none⟩], quote := "shall be available to the Secretary of" },
+        { kind := .duty, who := "Secretary of Defense", what := "consult with congressional defense committees in advance of support", quote := "shall consult with the congressional defense committees" },
+        { kind := .duty, who := "Secretary of Defense", what := "notify congressional defense committees in writing upon receipt and obligation", quote := "shall notify the congressional defense committees in" },
+        { kind := .procedure, who := "Secretary of Defense", what := "specify estimated delivery timeline and identify enhanced end-use monitoring", refs := [⟨UsLaw.Usc.T22.«s8925a», "", none⟩], quote := "notification of obligation of funds received in" },
+        { kind := .power, who := "Secretary of Defense", what := "credit money contributions to Operation and Maintenance account", quote := "may be credited to the Operation and" },
+        { kind := .duty, who := "Secretary of Defense", what := "provide quarterly reports to congressional defense committees", refs := [⟨UsLaw.Usc.T22.«s8925a», "", none⟩], quote := "shall provide quarterly reports to the congressional" }] }],
     worded := [none] }
 
-noncomputable def c_s290m_4 : Coverage :=
-  { sec := UsLaw.Usc.T22.«s290m–4»,
+noncomputable def c_s8926 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s8926»,
     items := [
-      { loc := ⟨UsLaw.Usc.T22.«s290m–4», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s290m–4», "1", some 0⟩, rules := [{ kind := .power, who := "President", what := "agree to amendments enabling Bank grants and nonmarket rate loans", quote := "enable the Bank to make grants and" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s290m–4», "2", some 1⟩, rules := [{ kind := .power, who := "President", what := "agree to amendments expanding definition of border region", quote := "amend the definition of “border region” to" }] }],
+      { loc := ⟨UsLaw.Usc.T22.«s8926», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "submit plan for assistance for internally displaced persons", refs := [⟨UsLaw.Usc.T22.«s8926», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T22.«s8926», "a/1/B", some 3⟩], quote := "Secretary of State shall submit a plan" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926», "a/1/A", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926», "a/1/B", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926», "a/2", some 4⟩, rules := [{ kind := .purpose, who := "Secretary of State", what := "plan elements for displaced persons assistance", refs := [⟨UsLaw.Usc.T22.«s8926», "a/1", some 1⟩, ⟨UsLaw.Usc.T22.«s8926», "a/2/A", some 5⟩, ⟨UsLaw.Usc.T22.«s8926», "a/2/B", some 6⟩, ⟨UsLaw.Usc.T22.«s8926», "a/2/C", some 7⟩], quote := "plan required by paragraph (1) should include" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926», "a/2/A", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926», "a/2/B", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926», "a/2/C", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926», "a/2/C/i", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926», "a/2/C/ii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926», "a/3", some 10⟩, rules := [{ kind := .duty, who := "President", what := "instruct representative to support assistance for displaced persons", quote := "President shall instruct the United States permanent" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926», "b", some 11⟩, rules := [{ kind := .purpose, who := "Secretary of State and Secretary of Defense", what := "assist defense entities to reorient exports away from Russia", quote := "should assist entities in the defense sector" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926», "c", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926», "c/1", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926», "c/1/A", some 14⟩, rules := [{ kind := .duty, who := "Secretary of State and Secretary of Energy", what := "develop short-term emergency energy assistance plan", quote := "shall work with officials of the Government" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926», "c/1/B", some 15⟩, rules := [{ kind := .purpose, who := "Secretary of State and Secretary of Energy", what := "emergency energy plan elements", refs := [⟨UsLaw.Usc.T22.«s8926», "c/1/A", some 14⟩, ⟨UsLaw.Usc.T22.«s8926», "c/1/B/i", some 16⟩, ⟨UsLaw.Usc.T22.«s8926», "c/1/B/ii", some 17⟩, ⟨UsLaw.Usc.T22.«s8926», "c/1/B/iii", some 18⟩, ⟨UsLaw.Usc.T22.«s8926», "c/1/B/iv", some 19⟩, ⟨UsLaw.Usc.T22.«s8926», "c/1/B/v", some 20⟩, ⟨UsLaw.Usc.T22.«s8926», "c/1/B/vi", some 21⟩], quote := "plan required by subparagraph (A) should include" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926», "c/1/B/i", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926», "c/1/B/ii", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926», "c/1/B/iii", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926», "c/1/B/iv", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926», "c/1/B/v", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926», "c/1/B/vi", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926», "c/1/C", some 22⟩, rules := [{ kind := .power, who := "Secretary of State, Secretary of Energy, and USAID Administrator", what := "provide assistance and invest in short-term energy solutions", when := "during 2014 and 2015", refs := [⟨UsLaw.Usc.T22.«s8926», "c/1/C/i", some 23⟩, ⟨UsLaw.Usc.T22.«s8926», "c/1/C/ii", some 24⟩, ⟨UsLaw.Usc.T22.«s8926», "c/1/C/iii", some 25⟩, ⟨UsLaw.Usc.T22.«s8926», "c/1/C/iv", some 26⟩, ⟨UsLaw.Usc.T22.«s8926», "c/1/C/v", some 27⟩, ⟨UsLaw.Usc.T22.«s8926», "c/1/C/vi", some 28⟩, ⟨UsLaw.Usc.T22.«s8926», "c/1/C/vii", some 29⟩, ⟨UsLaw.Usc.T22.«s8926», "c/1/C/viii", some 30⟩], quote := "are authorized to provide assistance in support" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926», "c/1/C/i", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926», "c/1/C/ii", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926», "c/1/C/iii", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926», "c/1/C/iv", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926», "c/1/C/v", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926», "c/1/C/vi", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926», "c/1/C/vii", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926», "c/1/C/viii", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926», "c/2", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926», "c/2/A", some 32⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "develop medium- and long-term energy plans", quote := "shall work with officials of the Government" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926», "c/2/B", some 33⟩, rules := [{ kind := .purpose, who := "Secretary of State", what := "medium- and long-term energy plan strategies", refs := [⟨UsLaw.Usc.T22.«s8926», "c/2/A", some 32⟩, ⟨UsLaw.Usc.T22.«s8926», "c/2/B/i", some 34⟩, ⟨UsLaw.Usc.T22.«s8926», "c/2/B/ii", some 35⟩, ⟨UsLaw.Usc.T22.«s8926», "c/2/B/iii", some 36⟩, ⟨UsLaw.Usc.T22.«s8926», "c/2/B/iv", some 37⟩, ⟨UsLaw.Usc.T22.«s8926», "c/2/B/v", some 38⟩], quote := "plans required by subparagraph (A) should include" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926», "c/2/B/i", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926», "c/2/B/ii", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926», "c/2/B/iii", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926», "c/2/B/iv", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926», "c/2/B/v", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926», "c/2/C", some 39⟩, rules := [{ kind := .purpose, who := "Secretary of State, USAID Administrator, and Secretary of Energy", what := "work with donors to prioritize assistance reducing energy imports", when := "fiscal years 2015 through 2018", quote := "should, during fiscal years 2015 through" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926», "c/2/D", some 40⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize appropriations for energy import reduction activities", when := "fiscal years 2016 through 2018", amt := "$50,000,000", refs := [⟨UsLaw.Usc.T22.«s8926», "c/2", some 31⟩], quote := "authorized to be appropriated $50,000,000" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926», "c/3", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926», "c/3/A", some 42⟩, rules := [{ kind := .duty, who := "United States International Development Finance Corporation", what := "prioritize support for energy investments in Ukraine", quote := "prioritize, to the extent practicable, support" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926», "c/3/B", some 43⟩, rules := [{ kind := .duty, who := "United States International Development Finance Corporation", what := "implement procedures for expedited review and approval of applications", quote := "implement procedures for expedited review and" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926», "c/4", some 44⟩, rules := [{ kind := .duty, who := "President", what := "direct Executive Directors to encourage energy investments in Ukraine", refs := [⟨UsLaw.Usc.T22.«s8926», "c/4/A", some 45⟩, ⟨UsLaw.Usc.T22.«s8926», "c/4/B", some 46⟩], quote := "President shall, to the extent practicable" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926», "c/4/A", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926», "c/4/B", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926», "d", some 47⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926», "d/1", some 48⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926», "d/1/A", some 49⟩, rules := [{ kind := .duty, who := "Secretary of State and USAID Administrator", what := "strengthen organizational capacity of democratic civil society in Ukraine", quote := "strengthen the organizational and operational capacity" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926», "d/1/B", some 50⟩, rules := [{ kind := .duty, who := "Secretary of State and USAID Administrator", what := "support independent media outlets across Ukraine", quote := "support the efforts of independent media" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926», "d/1/C", some 51⟩, rules := [{ kind := .duty, who := "Secretary of State and USAID Administrator", what := "counter corruption and improve institutional transparency in Ukraine", quote := "counter corruption and improve transparency and" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926», "d/1/D", some 52⟩, rules := [{ kind := .duty, who := "Secretary of State and USAID Administrator", what := "provide support for democratic organizing and election monitoring", quote := "provide support for democratic organizing and" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926», "d/2", some 53⟩, rules := [{ kind := .duty, who := "President", what := "submit strategy to carry out civil society activities", refs := [⟨UsLaw.Usc.T22.«s8926», "d/1", some 48⟩, ⟨UsLaw.Usc.T22.«s8926», "d/2/A", some 54⟩, ⟨UsLaw.Usc.T22.«s8926», "d/2/B", some 55⟩], quote := "President shall submit a strategy to" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926», "d/2/A", some 54⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926», "d/2/B", some 55⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926», "d/3", some 56⟩, rules := [{ kind := .appropriation, who := "Secretary of State", what := "authorize appropriations for assistance to civil society in Ukraine", when := "fiscal year 2016", amt := "$20,000,000", refs := [⟨UsLaw.Usc.T22.«s8926», "d", some 47⟩], quote := "authorized to be appropriated to the Secretary" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926», "d/4", some 57⟩, rules := [{ kind := .duty, who := "President", what := "conduct assistance transparently and provide requested briefing", refs := [⟨UsLaw.Usc.T22.«s8926», "d/2", some 53⟩], quote := "President shall provide a briefing on" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57] }
+
+noncomputable def c_s8926a : Coverage :=
+  { sec := UsLaw.Usc.T22.«s8926a»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s8926a», "a", some 0⟩, rules := [{ kind := .other, who := "this section", what := "short title", quote := "This section may be cited as" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926a», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926a», "b/1", some 2⟩, rules := [{ kind := .purpose, who := "Congress", what := "finding regarding White House press release on abducted children", quote := "Congress finds the following" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926a», "b/2", some 3⟩, rules := [{ kind := .purpose, who := "Congress", what := "finding regarding required policy approach to assist Ukraine", refs := [⟨UsLaw.Usc.T22.«s8926a», "b/1", some 2⟩, ⟨UsLaw.Usc.T22.«s8926a», "b/2/A", some 4⟩, ⟨UsLaw.Usc.T22.«s8926a», "b/2/B", some 5⟩, ⟨UsLaw.Usc.T22.«s8926a», "b/2/C", some 6⟩], quote := "United States Government requires an organized" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926a», "b/2/A", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926a», "b/2/B", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926a», "b/2/C", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926a», "c", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926a», "c/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926a», "c/1/A", some 9⟩, rules := [{ kind := .power, who := "Department of Justice and Department of State", what := "provide law enforcement and intelligence technical assistance to Ukraine", refs := [⟨UsLaw.Usc.T22.«s8926a», "b/1", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926a», "c/1/B", some 10⟩, rules := [{ kind := .power, who := "Department of Justice and Department of State", what := "advance abducted children objectives", refs := [⟨UsLaw.Usc.T22.«s8926a», "b/2", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926a», "c/2", some 11⟩, rules := [{ kind := .permission, who := "Department of Justice and Department of State", what := "include specified training and assistance categories", refs := [⟨UsLaw.Usc.T22.«s8926a», "c/1/A", some 9⟩, ⟨UsLaw.Usc.T22.«s8926a», "c/2/A", some 12⟩, ⟨UsLaw.Usc.T22.«s8926a», "c/2/B", some 13⟩, ⟨UsLaw.Usc.T22.«s8926a», "c/2/C", some 14⟩, ⟨UsLaw.Usc.T22.«s8926a», "c/2/D", some 15⟩], quote := "assistance authorized under paragraph (1)(A) may include" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926a», "c/2/A", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926a», "c/2/B", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926a», "c/2/C", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926a», "c/2/D", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926a», "c/3", some 16⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "brief congressional committees on assistance determinations", refs := [⟨UsLaw.Usc.T22.«s8926a», "c/3/A", some 17⟩, ⟨UsLaw.Usc.T22.«s8926a», "c/3/B", some 18⟩, ⟨UsLaw.Usc.T22.«s8926a», "c/3/C", some 19⟩], quote := "Secretary of State shall brief the" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926a», "c/3/A", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926a», "c/3/B", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926a», "c/3/C", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926a», "d", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926a», "d/1", some 21⟩, rules := [{ kind := .permission, who := "Department of Justice and Department of State", what := "coordinate with nongovernmental organizations", refs := [⟨UsLaw.Usc.T22.«s8926a», "c", some 7⟩], quote := "may coordinate with nongovernmental organizations" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926a», "d/2", some 22⟩, rules := [{ kind := .permission, who := "National Security Council", what := "coordinate with Federal agencies and intelligence community", refs := [⟨UsLaw.Usc.T22.«s8926a», "c", some 7⟩], quote := "National Security Council may coordinate with" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926a», "e", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926a», "e/1", some 24⟩, rules := [{ kind := .power, who := "Secretary of State", what := "provide support for rehabilitation and reintegration of abducted children", refs := [⟨UsLaw.Usc.T22.«s8926a», "e/1/A", some 25⟩, ⟨UsLaw.Usc.T22.«s8926a», "e/1/B", some 26⟩, ⟨UsLaw.Usc.T22.«s8926a», "e/1/C", some 27⟩], quote := "Secretary of State is authorized to provide" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926a», "e/1/A", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926a», "e/1/B", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926a», "e/1/C", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926a», "e/2", some 28⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "submit report describing assistance programs", refs := [⟨UsLaw.Usc.T22.«s8926a», "e/1", some 24⟩], quote := "Secretary of State shall submit a report" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926a», "f", some 29⟩, rules := [{ kind := .power, who := "Department of State", what := "support Atrocity Crimes Advisory Group for Ukraine", quote := "Department of State is authorized to support" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926a», "g", some 30⟩, rules := [{ kind := .power, who := "Department of Justice", what := "provide technical assistance through Office of Overseas Prosecutorial Development", quote := "Department of Justice is authorized to provide" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926a», "h", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926a», "h/1", some 32⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "submit report on atrocity crimes prosecution support", refs := [⟨UsLaw.Usc.T22.«s8926a», "h", some 31⟩], quote := "Secretary of State, in coordination with the" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926a», "h/2", some 33⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "submit report on sanctions discrepancies and alignment", refs := [⟨UsLaw.Usc.T22.«s8926a», "h", some 31⟩, ⟨UsLaw.Usc.T22.«s8926a», "h/2/A", some 34⟩, ⟨UsLaw.Usc.T22.«s8926a», "h/2/B", some 35⟩], quote := "Secretary of State, in coordination with the" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926a», "h/2/A", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8926a», "h/2/B", some 35⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35] }
+
+noncomputable def c_s8927 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s8927»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s8927», "a", some 0⟩, rules := [{ kind := .duty, who := "Chairman of Broadcasting Board of Governors", what := "submit plan to increase Russian-language broadcasting", quote := "Chairman of the Broadcasting Board of Governors" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8927», "b", some 1⟩, rules := [{ kind := .duty, who := "Broadcasting Board of Governors", what := "prioritize broadcasting into Ukraine, Georgia, and Moldova", refs := [⟨UsLaw.Usc.T22.«s8927», "a", some 0⟩], quote := "plan required by subsection (a) shall" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8927», "c", some 2⟩, rules := [{ kind := .duty, who := "Chairman of Broadcasting Board of Governors", what := "consider near-term increases and other critical languages", refs := [⟨UsLaw.Usc.T22.«s8927», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s8927», "c/1", some 3⟩, ⟨UsLaw.Usc.T22.«s8927», "c/2", some 4⟩], quote := "Chairman shall consider" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8927», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8927», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8927», "d", some 5⟩, rules := [{ kind := .definition, who := "broadcasting", what := "distribution of media content via radio, television, and Internet", quote := "term “broadcasting” means the distribution" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8927», "e", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8927», "e/1", some 7⟩, rules := [{ kind := .appropriation, who := "Broadcasting Board of Governors", what := "authorize appropriations for broadcasting activities", when := "each of fiscal years 2016 through 2018", amt := "$10,000,000 annually", refs := [⟨UsLaw.Usc.T22.«s8927», "", none⟩], quote := "authorized to be appropriated to the Broadcasting" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8927», "e/2", some 8⟩, rules := [{ kind := .effect, who := "appropriated amounts", what := "supplement and not supplant other funds", refs := [⟨UsLaw.Usc.T22.«s8927», "e/1", some 7⟩], quote := "shall supplement and not supplant other amounts" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s8928 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s8928»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s8928», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8928», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "improve democratic governance and anti-corruption in Russia", quote := "improve democratic governance, transparency, accountability, rule" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8928», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "strengthen democratic institutions and civil society in Russia", quote := "strengthen democratic institutions and political and civil" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8928», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "expand uncensored Internet access in Russia", quote := "expand uncensored Internet access in the Russian" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8928», "a/4", some 4⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "expand access to independent media and protect journalists", quote := "expand free and unfettered access to independent" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8928», "b", some 5⟩, rules := [{ kind := .appropriation, who := "Secretary of State", what := "authorize appropriations for Russian democracy and civil society", when := "each of fiscal years 2016 through 2018", amt := "$20,000,000 annually", refs := [⟨UsLaw.Usc.T22.«s8928», "a", some 0⟩], quote := "authorized to be appropriated to the Secretary" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8928», "c", some 6⟩, rules := [{ kind := .duty, who := "President", what := "submit strategy for Russian democracy activities", refs := [⟨UsLaw.Usc.T22.«s8928», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s8928», "c/1", some 7⟩, ⟨UsLaw.Usc.T22.«s8928», "c/2", some 8⟩], quote := "President shall submit a strategy to carry" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8928», "c/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8928», "c/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8928», "d", some 9⟩, rules := [{ kind := .duty, who := "President", what := "conduct assistance transparently and provide requested briefing", refs := [⟨UsLaw.Usc.T22.«s8928», "c", some 6⟩], quote := "President shall provide a briefing on" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s8929 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s8929»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s8929», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8929», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "finding that Russian Federation is in violation of INF Treaty", quote := "Russian Federation is in violation of its" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8929», "a/2", some 2⟩, rules := [{ kind := .purpose, who := "Congress", what := "finding that INF Treaty violations pose a threat", quote := "behavior poses a threat to the United" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8929», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8929», "b/1", some 4⟩, rules := [{ kind := .purpose, who := "Congress", what := "sense that President should hold Russia accountable", quote := "President should hold the Russian Federation accountable" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8929», "b/2", some 5⟩, rules := [{ kind := .purpose, who := "Congress", what := "sense that President should demand elimination of violating systems", quote := "President should demand the Russian Federation completely" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8929», "c", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8929», "c/1", some 7⟩, rules := [{ kind := .duty, who := "President", what := "submit recurring report on INF Treaty non-compliance", when := "not later than 90 days after December 18, 2014, and every 90 days thereafter", refs := [⟨UsLaw.Usc.T22.«s8929», "c/1/A", some 8⟩, ⟨UsLaw.Usc.T22.«s8929», "c/1/B", some 9⟩, ⟨UsLaw.Usc.T22.«s8929», "c/1/C", some 10⟩, ⟨UsLaw.Usc.T22.«s8929», "c/1/D", some 11⟩, ⟨UsLaw.Usc.T22.«s8929», "d", some 14⟩], quote := "President shall submit to the committees" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8929», "c/1/A", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8929», "c/1/B", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8929», "c/1/C", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8929», "c/1/D", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8929», "c/2", some 12⟩, rules := [{ kind := .procedure, who := "President", what := "submit report in unclassified form with optional classified annex", refs := [⟨UsLaw.Usc.T22.«s8929», "c/1", some 7⟩], quote := "submitted in unclassified form but may contain" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8929», "c/3", some 13⟩, rules := [{ kind := .effect, who := "c/1", what := "reporting requirement remains in effect while INF Treaty in force", refs := [⟨UsLaw.Usc.T22.«s8929», "c/1", some 7⟩], quote := "reporting requirement under paragraph (1) shall" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8929», "d", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8929», "d/1", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s8929», "d/2", some 16⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s8930 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s8930»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s8930», "", none⟩, rules := [{ kind := .effect, who := "this chapter", what := "not an authorization for the use of military force", quote := "Nothing in this chapter shall be construed" }] }],
+    worded := [none] }
+
+noncomputable def c_s9001 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9001»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9001», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9001», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "findings on harm of international child abduction", quote := "international abduction or wrongful retention" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9001», "a/2", some 2⟩, rules := [{ kind := .purpose, who := "Congress", what := "wrongful removal not basis for custody", quote := "Persons should not be permitted" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9001», "a/3", some 3⟩, rules := [{ kind := .purpose, who := "Congress", what := "findings on need for international agreement", quote := "concerted cooperation pursuant to an" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9001», "a/4", some 4⟩, rules := [{ kind := .purpose, who := "Congress", what := "findings on Convention framework and return", quote := "establishes legal rights and procedures" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9001», "b", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9001», "b/1", some 6⟩, rules := [{ kind := .purpose, who := "Congress", what := "establish procedures to implement Convention", quote := "purpose of this chapter to" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9001», "b/2", some 7⟩, rules := [{ kind := .effect, who := "Congress", what := "chapter provisions supplement Convention provisions", quote := "in addition to and not" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9001», "b/3", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9001», "b/3/A", some 9⟩, rules := [{ kind := .purpose, who := "Congress", what := "recognizes international character of Convention", quote := "international character of the Convention" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9001», "b/3/B", some 10⟩, rules := [{ kind := .purpose, who := "Congress", what := "recognizes need for uniform interpretation", quote := "uniform international interpretation of the" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9001», "b/4", some 11⟩, rules := [{ kind := .power, who := "courts in the United States", what := "determine only rights under Convention, not custody merits", quote := "determine only rights under the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s9002 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9002»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9002», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9002», "1", some 0⟩, rules := [{ kind := .definition, who := "applicant", what := "person filing application with Central Authority under Convention", refs := [⟨UsLaw.Usc.T22.«s9002», "9", some 8⟩], quote := "any person who, pursuant to" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9002», "2", some 1⟩, rules := [{ kind := .definition, who := "Convention", what := "Convention on Civil Aspects of International Child Abduction", quote := "Convention on the Civil Aspects" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9002», "3", some 2⟩, rules := [{ kind := .definition, who := "Parent Locator Service", what := "service established by HHS Secretary under referenced law", quote := "service established by the Secretary" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9002», "4", some 3⟩, rules := [{ kind := .definition, who := "petitioner", what := "person filing petition seeking Convention relief", quote := "files a petition in court" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9002», "5", some 4⟩, rules := [{ kind := .definition, who := "person", what := "individual, institution, or other legal entity", quote := "individual, institution, or other legal" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9002», "6", some 5⟩, rules := [{ kind := .definition, who := "respondent", what := "person against whose interests petition is filed", quote := "person against whose interests a" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9002», "7", some 6⟩, rules := [{ kind := .definition, who := "rights of access", what := "visitation rights", quote := "visitation rights" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9002», "8", some 7⟩, rules := [{ kind := .definition, who := "State", what := "any State, DC, and any US possession", quote := "several States, the District of" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9002», "9", some 8⟩, rules := [{ kind := .definition, who := "United States Central Authority", what := "Federal agency designated by President under referenced law", quote := "agency of the Federal Government" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s9003 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9003»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9003», "a", some 0⟩, rules := [{ kind := .power, who := "State courts and US district courts", what := "have concurrent original jurisdiction of Convention actions", quote := "concurrent original jurisdiction of actions" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9003», "b", some 1⟩, rules := [{ kind := .procedure, who := "person", what := "initiate judicial proceedings by filing civil petition", quote := "commencing a civil action by" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9003», "c", some 2⟩, rules := [{ kind := .procedure, who := "petitioner", what := "give notice per interstate child custody law", refs := [⟨UsLaw.Usc.T22.«s9003», "b", some 1⟩], quote := "Notice of an action brought" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9003», "d", some 3⟩, rules := [{ kind := .duty, who := "court", what := "decide case in accordance with Convention", refs := [⟨UsLaw.Usc.T22.«s9003», "b", some 1⟩], quote := "decide the case in accordance" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9003», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9003», "e/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9003», "e/1/A", some 6⟩, rules := [{ kind := .duty, who := "petitioner", what := "establish wrongful removal or retention by preponderance", refs := [⟨UsLaw.Usc.T22.«s9003», "b", some 1⟩], quote := "wrongfully removed or retained within" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9003», "e/1/B", some 7⟩, rules := [{ kind := .duty, who := "petitioner", what := "establish rights of access by preponderance", refs := [⟨UsLaw.Usc.T22.«s9003», "b", some 1⟩], quote := "petitioner has such rights" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9003», "e/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9003», "e/2/A", some 9⟩, rules := [{ kind := .duty, who := "respondent", what := "establish article 13b or 20 exception by clear and convincing evidence", refs := [⟨UsLaw.Usc.T22.«s9003», "b", some 1⟩], quote := "clear and convincing evidence that" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9003», "e/2/B", some 10⟩, rules := [{ kind := .duty, who := "respondent", what := "establish article 12 or 13 exception by preponderance", refs := [⟨UsLaw.Usc.T22.«s9003», "b", some 1⟩], quote := "preponderance of the evidence that" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9003», "f", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9003», "f/1", some 12⟩, rules := [{ kind := .definition, who := "authorities", what := "courts and appropriate government agencies", quote := "includes courts and appropriate government" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9003», "f/2", some 13⟩, rules := [{ kind := .definition, who := "wrongful removal or retention", what := "removal or retention before custody order entry", quote := "include a removal or retention" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9003», "f/3", some 14⟩, rules := [{ kind := .definition, who := "commencement of proceedings", what := "filing of petition under subsection (b)", refs := [⟨UsLaw.Usc.T22.«s9003», "b", some 1⟩], quote := "filing of a petition in" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9003», "g", some 15⟩, rules := [{ kind := .duty, who := "courts of States and US", what := "accord full faith and credit to return judgments", quote := "Full faith and credit shall" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9003», "h", some 16⟩, rules := [{ kind := .effect, who := "person", what := "Convention and chapter remedies are nonexclusive", quote := "remedies established by the Convention" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s9004 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9004»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9004», "a", some 0⟩, rules := [{ kind := .power, who := "court", what := "take measures to protect child or prevent removal", refs := [⟨UsLaw.Usc.T22.«s9004», "b", some 1⟩], quote := "take or cause to be" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9004», "b", some 1⟩, rules := [{ kind := .prohibition, who := "court", what := "order child removed from physical custodian", exc := ["applicable State law requirements satisfied"], refs := [⟨UsLaw.Usc.T22.«s9004», "a", some 0⟩], quote := "order a child removed from" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s9005 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9005»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9005», "", none⟩, rules := [{ kind := .effect, who := "court", what := "no authentication required for admissibility of covered documents", quote := "no authentication of such application," }] }],
+    worded := [none] }
+
+noncomputable def c_s9006 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9006»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9006», "a", some 0⟩, rules := [{ kind := .duty, who := "President", what := "designate Federal agency as US Central Authority", quote := "designate a Federal agency to" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9006», "b", some 1⟩, rules := [{ kind := .duty, who := "United States Central Authority", what := "perform functions ascribed by Convention and chapter", refs := [⟨UsLaw.Usc.T22.«s9006», "a", some 0⟩], quote := "functions of the United States" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9006», "c", some 2⟩, rules := [{ kind := .power, who := "United States Central Authority", what := "issue regulations necessary to carry out functions", refs := [⟨UsLaw.Usc.T22.«s9006», "a", some 0⟩], quote := "issue such regulations as may" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9006», "d", some 3⟩, rules := [{ kind := .permission, who := "United States Central Authority", what := "obtain information from Parent Locator Service", refs := [⟨UsLaw.Usc.T22.«s9006», "a", some 0⟩], quote := "obtain information from the Parent" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9006», "e", some 4⟩, rules := [{ kind := .power, who := "United States Central Authority", what := "make grants, enter contracts or agreements", refs := [⟨UsLaw.Usc.T22.«s9006», "a", some 0⟩], quote := "make grants to, or enter" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9006», "f", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9006», "f/1", some 6⟩, rules := [{ kind := .exemption, who := "private entity or agent", what := "not liable in tort for covered performance", exc := ["f/2", "f/3"], refs := [⟨UsLaw.Usc.T22.«s9006», "c", some 2⟩, ⟨UsLaw.Usc.T22.«s9006», "e", some 4⟩, ⟨UsLaw.Usc.T22.«s9006», "f/2", some 7⟩, ⟨UsLaw.Usc.T22.«s9006», "f/3", some 8⟩], quote := "shall not be liable in" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9006», "f/2", some 7⟩, rules := [{ kind := .effect, who := "private entity or agent", what := "tort liability applies for intentional misconduct or malice", refs := [⟨UsLaw.Usc.T22.«s9006», "f/1", some 6⟩], quote := "limitation on liability under paragraph" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9006», "f/3", some 8⟩, rules := [{ kind := .effect, who := "private entity or agent", what := "tort liability applies for ordinary business activities", refs := [⟨UsLaw.Usc.T22.«s9006», "f/1", some 6⟩], quote := "alleged act or omission related" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s9007 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9007»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9007», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Federal, State, or local government", what := "impose fee on applicant for application processing", quote := "No department, agency, or instrumentality" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9007», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9007», "b/1", some 2⟩, rules := [{ kind := .effect, who := "petitioner", what := "bear counsel, court, and travel costs", exc := ["b/2", "b/3"], refs := [⟨UsLaw.Usc.T22.«s9007», "b/2", some 3⟩, ⟨UsLaw.Usc.T22.«s9007», "b/3", some 4⟩], quote := "required to bear the costs" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9007», "b/2", some 3⟩, rules := [{ kind := .duty, who := "petitioner", what := "bear legal fees and court costs", exc := ["covered by legal assistance", "b/3"], refs := [⟨UsLaw.Usc.T22.«s9007», "b/3", some 4⟩], quote := "legal fees or court costs" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9007», "b/3", some 4⟩, rules := [{ kind := .duty, who := "court", what := "order respondent to pay petitioner necessary expenses", exc := ["respondent establishes order clearly inappropriate"], quote := "order the respondent to pay" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s9008 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9008»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9008», "a", some 0⟩, rules := [{ kind := .permission, who := "United States Central Authority", what := "receive and transmit information to implement Convention", exc := ["a/1", "c"], refs := [⟨UsLaw.Usc.T22.«s9008», "a/1", some 1⟩, ⟨UsLaw.Usc.T22.«s9008», "a/2", some 2⟩, ⟨UsLaw.Usc.T22.«s9008», "c", some 4⟩], quote := "receive from or transmit to" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9008», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "United States Central Authority", what := "receive info from government entity except pursuant to statute", refs := [⟨UsLaw.Usc.T22.«s9008», "a", some 0⟩], quote := "may receive such information from" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9008», "a/2", some 2⟩, rules := [{ kind := .permission, who := "United States Central Authority", what := "transmit received information notwithstanding other law", refs := [⟨UsLaw.Usc.T22.«s9008», "a", some 0⟩], quote := "transmit any information received under" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9008», "b", some 3⟩, rules := [{ kind := .power, who := "United States Central Authority", what := "prescribe manner, form, and documentation for requests", quote := "prescribe by regulation and shall" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9008», "c", some 4⟩, rules := [{ kind := .duty, who := "Federal or State entity head", what := "search files and transmit requested info to Central Authority", exc := ["c/1", "c/2"], refs := [⟨UsLaw.Usc.T22.«s9008», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s9008», "c/1", some 5⟩, ⟨UsLaw.Usc.T22.«s9008», "c/2", some 6⟩], quote := "promptly cause a search to" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9008», "c/1", some 5⟩, rules := [{ kind := .prohibition, who := "Federal or State entity head", what := "transmit info harming national security or law enforcement", refs := [⟨UsLaw.Usc.T22.«s9008», "c", some 4⟩], quote := "adversely affect the national security" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9008», "c/2", some 6⟩, rules := [{ kind := .prohibition, who := "Federal or State entity head", what := "transmit info prohibited by referenced law", refs := [⟨UsLaw.Usc.T22.«s9008», "c", some 4⟩], quote := "prohibited by" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9008», "d", some 7⟩, rules := [{ kind := .duty, who := "United States Central Authority", what := "seek info from Parent Locator Service first", refs := [⟨UsLaw.Usc.T22.«s9008», "c", some 4⟩], quote := "first seek to obtain such" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9008», "e", some 8⟩, rules := [{ kind := .duty, who := "United States Central Authority", what := "maintain appropriate records of activities and cases", quote := "maintain appropriate records concerning its" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s9009 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9009»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9009», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "fill Director of Office with qualified senior individual", quote := "fill the position of Director" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9009», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "assign sufficient case officers so caseload <= 75", when := "Effective April 1, 2000", amt := "max 75 per officer", quote := "ensure that the average caseload" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9009», "c", some 2⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "designate diplomatic mission employee as abduction contact", quote := "designate in each United States" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9009», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9009», "d/1", some 4⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "report status to parents of abducted child semiannually", exc := ["d/2"], when := "every 6 months", refs := [⟨UsLaw.Usc.T22.«s9009», "d/2", some 5⟩], quote := "report to each parent who" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9009», "d/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9009», "d/2/A", some 6⟩, rules := [{ kind := .exemption, who := "Secretary of State", what := "reporting duty inapplicable if case closed and reported", refs := [⟨UsLaw.Usc.T22.«s9009», "d/1", some 4⟩], quote := "case has been closed and" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9009», "d/2/B", some 7⟩, rules := [{ kind := .exemption, who := "Secretary of State", what := "reporting duty inapplicable if parent requests no reports", refs := [⟨UsLaw.Usc.T22.«s9009», "d/1", some 4⟩], quote := "parent seeking assistance requests that" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s9010 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9010»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9010», "", none⟩, rules := [{ kind := .duty, who := "Secretary of State, HHS Secretary, and Attorney General", what := "designate employees and optionally citizens to coordinating group", quote := "designate Federal employees and may" },
+        { kind := .power, who := "agency housing United States Central Authority", what := "reimburse private citizens for travel expenses", amt := "max title 5 chapter 57 rates", refs := [⟨UsLaw.Usc.T22.«s9006», "a", some 0⟩], quote := "authorized to reimburse such private" }] }],
+    worded := [none] }
+
+noncomputable def c_s9011 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9011»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9011», "", none⟩, rules := [{ kind := .appropriation, who := "Congress", what := "such sums as necessary for Convention and chapter", quote := "authorized to be appropriated for" }] }],
+    worded := [none] }
+
+noncomputable def c_s9101 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9101»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "1", some 0⟩, rules := [{ kind := .definition, who := "abducted child", what := "child victim of international child abduction", quote := "means a child who is the" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "2", some 1⟩, rules := [{ kind := .definition, who := "abduction", what := "alleged wrongful removal or retention violating custodial rights", quote := "means the alleged wrongful removal of" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "3", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "3/A", some 3⟩, rules := [{ kind := .definition, who := "abduction case", what := "reported case meeting international child abduction criteria", quote := "has been reported to the Central" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "3/A/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "3/A/ii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "3/B", some 6⟩, rules := [{ kind := .definition, who := "abduction case", what := "case involving filed application seeking access or return", refs := [⟨UsLaw.Usc.T22.«s9101», "3/A", some 3⟩], quote := "includes any case reported involving an" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "4", some 7⟩, rules := [{ kind := .definition, who := "access case", what := "case involving filed application seeking rights of access", quote := "means a case involving an application" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "5", some 8⟩, rules := [{ kind := .definition, who := "Annual Report", what := "Annual Report on International Child Abduction required under ref", quote := "means the Annual Report on International" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "6", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "6/A", some 10⟩, rules := [{ kind := .definition, who := "application", what := "application required pursuant to article 8 of Convention", scope := "Convention country", quote := "in the case of a Convention" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "6/B", some 11⟩, rules := [{ kind := .definition, who := "application", what := "formal document required to request child return or access", scope := "bilateral procedures country", quote := "in the case of a bilateral" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "6/C", some 12⟩, rules := [{ kind := .definition, who := "application", what := "formal request by US Central Authority to foreign Central Authority", scope := "non-Convention country", quote := "in the case of a non-Convention" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "7", some 13⟩, rules := [{ kind := .definition, who := "appropriate congressional committees", what := "Senate Foreign Relations and House Foreign Affairs committees", quote := "means the Committee on Foreign Relations" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "8", some 14⟩, rules := [{ kind := .definition, who := "bilateral procedures", what := "procedures established under bilateral arrangement to resolve cases", quote := "means any procedures established by, or" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "9", some 15⟩, rules := [{ kind := .definition, who := "bilateral procedures country", what := "country having entered into child abduction bilateral procedures", quote := "means a country with which the" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "10", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "10/A", some 17⟩, rules := [{ kind := .definition, who := "Central Authority", what := "meaning given in article 6 of Hague Abduction Convention", scope := "Convention country", quote := "in the case of a Convention" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "10/B", some 18⟩, rules := [{ kind := .definition, who := "Central Authority", what := "official entity designated to discharge bilateral duties", scope := "bilateral procedures country", quote := "official entity designated by the government" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "10/C", some 19⟩, rules := [{ kind := .definition, who := "Central Authority", what := "foreign ministry or other appropriate authority of country", scope := "non-Convention country", quote := "foreign ministry or other appropriate authority" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "11", some 20⟩, rules := [{ kind := .definition, who := "child", what := "individual who has not attained 18 years of age", quote := "means an individual who has not" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "12", some 21⟩, rules := [{ kind := .definition, who := "Convention country", what := "country where Hague Abduction Convention entered into force", quote := "means a country for which the" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "13", some 22⟩, rules := [{ kind := .definition, who := "Hague Abduction Convention", what := "Convention on Civil Aspects of International Child Abduction", quote := "means the Convention on the Civil" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "14", some 23⟩, rules := [{ kind := .definition, who := "interim contact", what := "left-behind parent's ability to communicate with or visit child", quote := "means the ability of a left-behind" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "15", some 24⟩, rules := [{ kind := .definition, who := "left-behind parent", what := "individual alleging abduction breaching attributed custodial rights", quote := "means an individual or legal custodian" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "16", some 25⟩, rules := [{ kind := .definition, who := "non-Convention country", what := "country where Hague Abduction Convention has not entered into force", quote := "means a country in which the" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "17", some 26⟩, rules := [{ kind := .definition, who := "overseas military dependent child", what := "child whose habitual residence is US residing abroad with military", quote := "means a child whose habitual residence" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "18", some 27⟩, rules := [{ kind := .definition, who := "overseas military parent", what := "individual with child custodial rights serving abroad in Armed Forces", quote := "means an individual who—" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "18/A", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "18/B", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "19", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "19/A", some 31⟩, rules := [{ kind := .definition, who := "pattern of noncompliance", what := "persistent failure to implement Convention, bilateral procedures, or cooperate", quote := "means the persistent failure—" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "19/A/i", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "19/A/ii", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "19/A/iii", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "19/B", some 35⟩, rules := [{ kind := .effect, who := "persistent failure", what := "evidenced by presence of one or more specified criteria", refs := [⟨UsLaw.Usc.T22.«s9101», "19/A", some 31⟩], quote := "may be evidenced in a given" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "19/B/i", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "19/B/ii", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "19/B/ii/I", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "19/B/ii/II", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "19/B/iii", some 40⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "19/B/iv", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "20", some 42⟩, rules := [{ kind := .definition, who := "rights of access", what := "establishment of contact rights between child and parent seeking access", scope := "Convention countries", quote := "means the establishment of rights of" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "20/A", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "20/B", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "20/C", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "21", some 46⟩, rules := [{ kind := .definition, who := "rights of custody", what := "child care and custody rights under habitual residence laws", quote := "means rights of care and custody" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "21/A", some 47⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "21/B", some 48⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "21/B/i", some 49⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "21/B/ii", some 50⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "21/B/iii", some 51⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "22", some 52⟩, rules := [{ kind := .definition, who := "rights of interim contact", what := "provisional contact rights between child and left-behind parent", quote := "means the rights of contact between" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "22/A", some 53⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "22/B", some 54⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "22/C", some 55⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "23", some 56⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "23/A", some 57⟩, rules := [{ kind := .definition, who := "unresolved abduction case", what := "case unresolved over 12 months after completed application submission", exc := ["23/B"], quote := "means an abduction case that remains" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "23/B", some 58⟩, rules := [{ kind := .effect, who := "unresolved abduction case", what := "abduction case is deemed resolved upon occurrence of listed conditions", refs := [⟨UsLaw.Usc.T22.«s9101», "23/A", some 57⟩], quote := "shall be considered to be resolved" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "23/B/i", some 59⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "23/B/ii", some 60⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "23/B/iii", some 61⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "23/B/iv", some 62⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "23/B/v", some 63⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9101», "23/B/vi", some 64⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64] }
+
+noncomputable def c_s9111 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9111»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9111», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "submit Annual Report to committees and post on website", when := "not later than April 30 annually", quote := "Not later than April 30 of" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9111», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9111», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "include list and description of countries with abduction cases", refs := [⟨UsLaw.Usc.T22.«s9111», "b", some 1⟩], quote := "a list of all countries in" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9111», "b/1/A", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9111», "b/1/B", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9111», "b/1/C", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9111», "b/1/D", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9111», "b/2", some 7⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "include detailed statistics for countries with 5+ pending abduction cases", refs := [⟨UsLaw.Usc.T22.«s9111», "b", some 1⟩], quote := "for each country with respect to" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9111», "b/2/A", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9111», "b/2/B", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9111», "b/2/B/i", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9111», "b/2/B/ii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9111», "b/2/C", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9111», "b/2/D", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9111», "b/2/E", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9111», "b/2/E/i", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9111», "b/2/E/ii", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9111», "b/2/E/iii", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9111», "b/2/F", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9111», "b/2/G", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9111», "b/2/H", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9111», "b/3", some 21⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "include number of abducted children returned to United States", refs := [⟨UsLaw.Usc.T22.«s9111», "b", some 1⟩], quote := "the number of abducted children whose" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9111», "b/3/A", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9111», "b/3/B", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9111», "b/3/C", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9111», "b/3/D", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9111», "b/4", some 26⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "include list of countries failing Hague or bilateral obligations", refs := [⟨UsLaw.Usc.T22.«s9111», "b", some 1⟩], quote := "a list of Convention countries and" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9111», "b/5", some 27⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "include list of noncompliant countries and determination criteria", refs := [⟨UsLaw.Usc.T22.«s9111», "b", some 1⟩], quote := "a list of countries demonstrating a" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9111», "b/6", some 28⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "include information on efforts to encourage non-Convention countries", refs := [⟨UsLaw.Usc.T22.«s9111», "b", some 1⟩], quote := "information on efforts by the Secretary" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9111», "b/6/A", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9111», "b/6/B", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9111», "b/6/C", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9111», "b/7", some 32⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "include cases resolved without child returned and children involved", refs := [⟨UsLaw.Usc.T22.«s9111», "b", some 1⟩], quote := "the number of cases resolved without" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9111», "b/8", some 33⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "include list of new Convention countries during preceding year", refs := [⟨UsLaw.Usc.T22.«s9111», "b", some 1⟩], quote := "a list of countries that became" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9111», "b/9", some 34⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "include efforts on pre-Convention abduction cases", refs := [⟨UsLaw.Usc.T22.«s9111», "b", some 1⟩], quote := "information about efforts to seek resolution" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9111», "b/10", some 35⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "include assigned pending cases and children counts per country", refs := [⟨UsLaw.Usc.T22.«s9111», "b", some 1⟩], quote := "the total number of pending cases" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9111», "c", some 36⟩, rules := [{ kind := .prohibition, who := "Annual Report", what := "must not include personally identifiable information", exc := ["parent provides written permission"], quote := "may not include any personally identifiable" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9111», "d", some 37⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "include specified military, airline, and training information sections", refs := [⟨UsLaw.Usc.T22.«s9111», "a", some 0⟩], quote := "Each Annual Report shall also include—" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9111», "d/1", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9111», "d/2", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9111», "d/3", some 40⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9111», "d/4", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9111», "d/5", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9111», "d/5/A", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9111», "d/5/B", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9111», "d/5/C", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9111», "e", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9111», "f", some 47⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9111», "f/1", some 48⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "include determination of countries in pattern of noncompliance", refs := [⟨UsLaw.Usc.T22.«s9111», "a", some 0⟩], quote := "The Secretary of State shall include," }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9111», "f/2", some 49⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "include identified actions, determination basis, and policy options exhaustion", refs := [⟨UsLaw.Usc.T22.«s9111», "f/1", some 48⟩], quote := "The section described in paragraph (1)—" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9111», "f/2/A", some 50⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9111», "f/2/B", some 51⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9111», "f/2/C", some 52⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52] }
+
+noncomputable def c_s9112 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9112»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9112», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9112», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9112», "1/A", some 1⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "ensure diplomatic and consular missions maintain consistent reporting standard", refs := [⟨UsLaw.Usc.T22.«s9112», "", none⟩], quote := "maintain a consistent reporting standard with" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9112», "1/B", some 2⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "ensure missions designate senior official assisting left-behind parents", refs := [⟨UsLaw.Usc.T22.«s9112», "", none⟩], quote := "designate at least 1 senior official" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9112», "1/C", some 3⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "ensure missions monitor developments in abduction and access cases", refs := [⟨UsLaw.Usc.T22.«s9112», "", none⟩], quote := "monitor developments in abduction and access" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9112», "2", some 4⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "develop and implement strategic plans for countries with 5+ cases", refs := [⟨UsLaw.Usc.T22.«s9112», "", none⟩], quote := "develop and implement written strategic plans" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s9113 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9113»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9113», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9113», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "initiate process to develop bilateral procedures with specified countries", when := "not later than 180 days after August 8, 2014", quote := "Not later than 180 days after" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9113», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "give priority to countries with significant abduction cases", refs := [⟨UsLaw.Usc.T22.«s9113», "a/1", some 1⟩], quote := "shall give priority to countries with" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9113», "b", some 3⟩, rules := [{ kind := .other, who := "bilateral procedures", what := "should include specified provisions regarding authorities, protocols, and visits", refs := [⟨UsLaw.Usc.T22.«s9113», "a", some 0⟩], quote := "The bilateral procedures described in subsection" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9113», "b/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9113», "b/1/A", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9113», "b/1/B", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9113», "b/1/C", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9113», "b/1/D", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9113», "b/1/D/i", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9113», "b/1/D/ii", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9113», "b/1/D/iii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9113», "b/2", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9113», "b/3", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9113», "b/4", some 14⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s9114 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9114»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9114», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "submit written notification to parent's congressional representatives", cond := ["parent reports abduction and consents"], quote := "shall submit written notification to the" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9114», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9114», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9114», "b", some 3⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "provide notification as soon as practicable upon parent's request", refs := [⟨UsLaw.Usc.T22.«s9114», "a", some 0⟩], quote := "shall be provided as soon as" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s9121 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9121»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9121», "a", some 0⟩, rules := [{ kind := .purpose, who := "United States", what := "promote child interests, timely resolution, and interagency coordination", quote := "It is the policy of the" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9121», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9121», "a/1/A", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9121», "a/1/B", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9121», "a/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9121», "a/3", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9121», "b", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9121», "b/1", some 7⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "determine if foreign government failed to resolve pending case", when := "12 months after case submission", quote := "shall determine whether the government of" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9121», "b/1/A", some 8⟩, rules := [{ kind := .other, who := "Secretary of State", what := "should expeditiously take specified actions upon finding governmental failure", refs := [⟨UsLaw.Usc.T22.«s9121», "b/1", some 7⟩], quote := "take 1 or more of the" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9121», "b/1/B", some 9⟩, rules := [{ kind := .other, who := "Secretary of State", what := "should direct Chief of Mission to address case with foreign officials", refs := [⟨UsLaw.Usc.T22.«s9121», "b/1", some 7⟩], quote := "direct the Chief of Mission in" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9121», "b/2", some 10⟩, rules := [{ kind := .power, who := "Secretary of State", what := "delay action up to 1 year if assisting case resolution", amt := "<= 1 year", refs := [⟨UsLaw.Usc.T22.«s9121», "b/1", some 7⟩], quote := "may delay any action described in" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9121», "b/3", some 11⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "provide report detailing reasons for delay or inaction to committees", when := "not later than 15 days after delay or decision", refs := [⟨UsLaw.Usc.T22.«s9121», "b/2", some 10⟩], quote := "not later than 15 days after" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9121», "b/4", some 12⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "provide detailed briefing or report on actions taken or delay", when := "at request of committees", quote := "shall provide a detailed briefing, including" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9121», "c", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9121», "c/1", some 14⟩, rules := [{ kind := .other, who := "Secretary of State", what := "should take appropriate proportional actions and narrow targeting", refs := [⟨UsLaw.Usc.T22.«s9121», "b", some 6⟩], quote := "In carrying out subsection (b), the" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9121», "c/1/A", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9121», "c/1/B", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9121», "c/1/B/i", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9121», "c/1/B/ii", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9121», "c/1/B/ii/I", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9121», "c/1/B/ii/II", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9121», "c/2", some 21⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "seek to minimize adverse impacts on population, humanitarian activities, security", refs := [⟨UsLaw.Usc.T22.«s9121», "c/1", some 14⟩], quote := "shall seek to minimize any adverse" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9121», "c/2/A", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9121», "c/2/B", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9121», "c/2/C", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9121», "d", some 25⟩, rules := [{ kind := .duty, who := "consular officer", what := "annually attempt contact and provide information to individual reaching 16", exc := ["parent or adult individual requests cessation"], when := "individual attains 16 years of age", quote := "shall, until either the left-behind parent" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
+
+noncomputable def c_s9122 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9122»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9122», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9122», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "United States", what := "oppose foreign governments' systemic failures under Hague Convention or bilateral procedures", quote := "oppose institutional or other systemic failures" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9122», "a/2", some 2⟩, rules := [{ kind := .purpose, who := "United States", what := "promote reciprocity pursuant to Hague Abduction Convention or bilateral procedures", quote := "promote reciprocity pursuant to, and in" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9122», "a/3", some 3⟩, rules := [{ kind := .purpose, who := "United States", what := "directly engage with senior foreign officials addressing noncompliance patterns", quote := "directly engage with senior foreign government" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9122», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9122», "b/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9122», "b/1/A", some 6⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "review status of cases annually to determine pattern of noncompliance", when := "not later than April 30 annually", refs := [⟨UsLaw.Usc.T22.«s9122», "b/1", some 5⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9122», "b/1/B", some 7⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "report determination of pattern of noncompliance pursuant to law", when := "not later than April 30 annually", refs := [⟨UsLaw.Usc.T22.«s9122», "b/1", some 5⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9122», "b/2", some 8⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "seek to determine responsible foreign government agencies for noncompliance pattern", refs := [⟨UsLaw.Usc.T22.«s9122», "b/1/A", some 6⟩, ⟨UsLaw.Usc.T22.«s9122», "b/2/A", some 9⟩, ⟨UsLaw.Usc.T22.«s9122», "b/2/B", some 10⟩], quote := "seek to determine the agencies or" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9122», "b/2/A", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9122», "b/2/B", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9122», "c", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9122», "c/1", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9122», "c/1/A", some 13⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "take one or more actions described in subsection (d)", exc := ["c/2, c/3"], when := "not later than 90 days", refs := [⟨UsLaw.Usc.T22.«s9122», "b/1/A", some 6⟩, ⟨UsLaw.Usc.T22.«s9122», "c/1", some 12⟩, ⟨UsLaw.Usc.T22.«s9122», "d", some 27⟩], quote := "take 1 or more of the" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9122», "c/1/B", some 14⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "direct Chief of Mission to directly address systemic problems", exc := ["c/2, c/3"], when := "not later than 90 days", refs := [⟨UsLaw.Usc.T22.«s9122», "b/1/A", some 6⟩, ⟨UsLaw.Usc.T22.«s9122», "c/1", some 12⟩], quote := "direct the Chief of Mission in" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9122», "c/1/C", some 15⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "inform senior foreign government officials of potential repercussions", exc := ["c/2, c/3"], when := "not later than 90 days", refs := [⟨UsLaw.Usc.T22.«s9122», "b/1/A", some 6⟩, ⟨UsLaw.Usc.T22.«s9122», "c/1", some 12⟩], quote := "inform senior officials in the foreign" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9122», "c/2", some 16⟩, rules := [{ kind := .permission, who := "Secretary of State", what := "delay action under paragraph (1) up to 90 days upon certification", cond := ["c/2/A", "c/2/B", "c/2/C"], amt := "up to 90 days", refs := [⟨UsLaw.Usc.T22.«s9122», "c/1", some 12⟩], quote := "not be required to take action" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9122», "c/2/A", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9122», "c/2/B", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9122», "c/2/C", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9122», "c/3", some 20⟩, rules := [{ kind := .exemption, who := "Secretary of State", what := "exempt from taking additional action under paragraph (1)", cond := ["c/3/A", "c/3/B", "c/3/C"], refs := [⟨UsLaw.Usc.T22.«s9122», "c/1", some 12⟩], quote := "not be required to take additional" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9122», "c/3/A", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9122», "c/3/B", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9122», "c/3/C", some 23⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "submit report to appropriate congressional committees describing multiple sanctions", cond := ["c/3/C/i", "c/3/C/ii"], refs := [⟨UsLaw.Usc.T22.«s9122», "c/3", some 20⟩], quote := "submits a report to the appropriate" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9122», "c/3/C/i", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9122», "c/3/C/ii", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9122», "c/4", some 26⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "submit report to Congress on specific actions taken against noncompliant countries", when := "not later than 90 days", quote := "submit a report to Congress on" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9122», "d", some 27⟩, rules := [{ kind := .effect, who := "Secretary of State", what := "specifies authorized actions in response to noncompliant countries", exc := ["f"], refs := [⟨UsLaw.Usc.T22.«s9122», "d/1", some 28⟩, ⟨UsLaw.Usc.T22.«s9122», "d/2", some 29⟩, ⟨UsLaw.Usc.T22.«s9122», "d/3", some 30⟩, ⟨UsLaw.Usc.T22.«s9122», "d/4", some 31⟩, ⟨UsLaw.Usc.T22.«s9122», "d/5", some 32⟩, ⟨UsLaw.Usc.T22.«s9122», "d/6", some 33⟩, ⟨UsLaw.Usc.T22.«s9122», "d/7", some 34⟩, ⟨UsLaw.Usc.T22.«s9122», "d/8", some 35⟩], quote := "actions by the Secretary of State" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9122», "d/1", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9122», "d/2", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9122», "d/3", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9122», "d/4", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9122», "d/5", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9122», "d/6", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9122», "d/7", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9122», "d/8", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9122», "e", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9122», "e/1", some 37⟩, rules := [{ kind := .permission, who := "Secretary of State", what := "substitute any commensurate authorized action for actions described in subsection (d)", cond := ["e/1/A", "e/1/B"], exc := ["f"], refs := [⟨UsLaw.Usc.T22.«s9122», "d", some 27⟩], quote := "may substitute any other action authorized" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9122», "e/1/A", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9122», "e/1/B", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9122», "e/2", some 40⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "submit report to congressional committees on commensurate action taken", cond := ["commensurate action taken"], refs := [⟨UsLaw.Usc.T22.«s9122», "e/1", some 37⟩, ⟨UsLaw.Usc.T22.«s9122», "e/2/A", some 41⟩, ⟨UsLaw.Usc.T22.«s9122», "e/2/B", some 42⟩, ⟨UsLaw.Usc.T22.«s9122», "e/2/C", some 43⟩], quote := "submit a report to the appropriate" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9122», "e/2/A", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9122», "e/2/B", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9122», "e/2/C", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9122», "e/2/C/i", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9122», "e/2/C/ii", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9122», "f", some 46⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "seek to take all lawful actions to resolve cases or end noncompliance", quote := "seek to take all appropriate actions" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9122», "g", some 47⟩, rules := [{ kind := .prohibition, who := "Secretary of State", what := "not prohibit or restrict life-saving humanitarian assistance in actions taken", refs := [⟨UsLaw.Usc.T22.«s9122», "d", some 27⟩, ⟨UsLaw.Usc.T22.«s9122», "e", some 36⟩], quote := "may not prohibit or restrict the" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9122», "h", some 48⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9122», "h/1", some 49⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "seek agreement to study impact of international parental child abduction", when := "not later than 1 year after December 23, 2024", refs := [⟨UsLaw.Usc.T22.«s9122», "h/2", some 50⟩], quote := "seek to enter into an agreement" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9122», "h/2", some 50⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "consult with appropriate congressional committees on study goals", refs := [⟨UsLaw.Usc.T22.«s9122», "h/1", some 49⟩], quote := "consult with the appropriate congressional committees" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9122», "h/3", some 51⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorizes appropriations for international child abduction study", when := "fiscal years 2025 and 2026", amt := "$1,000,000", refs := [⟨UsLaw.Usc.T22.«s9122», "h/1", some 49⟩], quote := "authorized to be appropriated $1,000,000 for" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51] }
+
+noncomputable def c_s9123 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9123»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9123», "", none⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "request consultations with foreign government regarding noncompliance or unresolved cases", when := "as soon as practicable", quote := "request consultations with the government of" }] }],
+    worded := [none] }
+
+noncomputable def c_s9124 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9124»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9124», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of State", what := "waive actions described in subsections (d) and (e) of s9122", cond := ["a/1", "a/2"], exc := ["b"], refs := [⟨UsLaw.Usc.T22.«s9122», "d", some 27⟩, ⟨UsLaw.Usc.T22.«s9122», "e", some 36⟩], quote := "may waive the application of any" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9124», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9124», "a/1/A", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9124», "a/1/B", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9124», "a/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9124», "b", some 5⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "notify and provide detailed justification for waiver to congressional committees", when := "not later than date waiver exercised", refs := [⟨UsLaw.Usc.T22.«s9124», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s9124», "b/1", some 6⟩, ⟨UsLaw.Usc.T22.«s9124», "b/2", some 7⟩], quote := "notify the appropriate congressional committees of" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9124», "b/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9124», "b/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9124», "b/2/A", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9124», "b/2/B", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9124», "c", some 10⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "ensure publication of waiver determination in Federal Register or website", exc := ["d"], refs := [⟨UsLaw.Usc.T22.«s9124», "c/1", some 11⟩, ⟨UsLaw.Usc.T22.«s9124», "c/2", some 12⟩], quote := "ensure that each waiver determination under" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9124», "c/1", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9124», "c/2", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9124», "d", some 13⟩, rules := [{ kind := .permission, who := "Secretary of State", what := "limit publication of waiver information harmful to national security", refs := [⟨UsLaw.Usc.T22.«s9124», "c", some 10⟩], quote := "may limit the publication of information" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s9125 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9125»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9125», "", none⟩, rules := [{ kind := .effect, who := "specific action", what := "terminates upon Secretary of State submitting written certification to Congress", cond := ["1", "2"], quote := "shall terminate on the date on" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9125», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9125», "2", some 1⟩, rules := [] }],
     worded := [none, some 0, some 1] }
 
-noncomputable def all : List Coverage := [c_s9687, c_s9688, c_s9689, c_s9701, c_s9702, c_s9703, c_s9711, c_s9712, c_s9721, c_s9722, c_s9731, c_s9741, c_s9751, c_s9752, c_s9753, c_s9754, c_s9761, c_s9762, c_s9763, c_s9801, c_s9802, c_s9803, c_s9804, c_s9805, c_s9806, c_s9807, c_s9808, c_s9809, c_s9810, c_s9901, c_s9902, c_s9903, c_s9904, c_s9905, c_s9906, c_s290b, c_s290c, c_s290d, c_s290e, c_s290e_1, c_s290f, c_s290g, c_s290g_1, c_s290g_10, c_s290g_11, c_s290g_12, c_s290g_13, c_s290g_14, c_s290g_15, c_s290g_16, c_s290g_17, c_s290g_18, c_s290g_19, c_s290g_2, c_s290g_20, c_s290g_21, c_s290g_22, c_s290g_23, c_s290g_24, c_s290g_25, c_s290g_26, c_s290g_3, c_s290g_4, c_s290g_5, c_s290g_6, c_s290g_7, c_s290g_8, c_s290h, c_s290h_1, c_s290h_2, c_s290h_3, c_s290h_4, c_s290h_5, c_s290h_6, c_s290h_7, c_s290h_8, c_s290i, c_s290i_1, c_s290i_10, c_s290i_11, c_s290i_12, c_s290i_13, c_s290i_2, c_s290i_3, c_s290i_4, c_s290i_5, c_s290i_6, c_s290i_7, c_s290i_8, c_s290i_9, c_s290j, c_s290j_1, c_s290k, c_s290k_1, c_s290k_10, c_s290k_11, c_s290k_2, c_s290k_3, c_s290k_4, c_s290k_5, c_s290k_6, c_s290k_7, c_s290k_8, c_s290k_9, c_s290l, c_s290l_1, c_s290l_10, c_s290l_2, c_s290l_3, c_s290l_4, c_s290l_5, c_s290l_6, c_s290l_7, c_s290l_8, c_s290l_9, c_s290m, c_s290m_1, c_s290m_2, c_s290m_3, c_s290m_4]
+noncomputable def c_s9141 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9141»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9141», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "seek to provide training on handling parental abduction cases", cond := ["a/1", "a/2"], quote := "seek to provide training, directly or" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9141», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9141», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9141», "b", some 3⟩, rules := [{ kind := .duty, who := "President", what := "submit strategy to specified congressional committees to carry out training activities", when := "not later than 180 days after August 8, 2014", refs := [⟨UsLaw.Usc.T22.«s9141», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s9141», "b/1", some 4⟩, ⟨UsLaw.Usc.T22.«s9141», "b/2", some 5⟩, ⟨UsLaw.Usc.T22.«s9141», "b/3", some 6⟩, ⟨UsLaw.Usc.T22.«s9141», "b/4", some 7⟩], quote := "submit a strategy to carry out" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9141», "b/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9141», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9141», "b/3", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9141», "b/4", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9141», "c", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9141», "c/1", some 9⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorizes appropriations to Secretary of State for judicial training", when := "fiscal years 2015 and 2016", amt := "$1,000,000", refs := [⟨UsLaw.Usc.T22.«s9141», "a", some 0⟩], quote := "authorized to be appropriated to the" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9141», "c/2", some 10⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "use appropriated funds pursuant to section authorization and requirements", refs := [⟨UsLaw.Usc.T22.«s9141», "a", some 0⟩], quote := "shall be used pursuant to the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s9201 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9201»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9201», "a", some 0⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds regarding North Korea illicit activities and security threats", quote := "Congress finds the following:" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9201», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9201», "a/1/A", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9201», "a/1/B", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9201», "a/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9201», "a/3", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9201», "a/3/A", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9201», "a/3/B", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9201», "a/3/C", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9201», "a/3/D", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9201», "a/3/E", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9201», "a/4", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9201», "a/4/A", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9201», "a/4/B", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9201», "a/4/B/i", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9201», "a/4/B/ii", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9201», "a/4/B/iii", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9201», "a/4/B/iv", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9201», "a/5", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9201», "a/5/A", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9201», "a/5/B", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9201», "a/6", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9201», "a/6/A", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9201», "a/6/B", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9201», "a/7", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9201», "a/7/A", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9201», "a/7/B", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9201», "a/8", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9201», "a/9", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9201», "a/9/A", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9201», "a/9/B", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9201», "a/9/C", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9201», "a/9/D", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9201», "a/9/E", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9201», "a/9/F", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9201», "a/10", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9201», "a/10/A", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9201», "a/10/B", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9201», "b", some 38⟩, rules := [{ kind := .purpose, who := "United States", what := "states nonmilitary, diplomatic, and humanitarian purposes of chapter", refs := [⟨UsLaw.Usc.T22.«s9201», "b/1", some 39⟩, ⟨UsLaw.Usc.T22.«s9201», "b/2", some 40⟩, ⟨UsLaw.Usc.T22.«s9201», "b/3", some 41⟩, ⟨UsLaw.Usc.T22.«s9201», "b/4", some 42⟩], quote := "The purposes of this chapter are" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9201», "b/1", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9201», "b/2", some 40⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9201», "b/3", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9201», "b/4", some 42⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42] }
+
+noncomputable def c_s9202 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9202»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9202», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9202», "1", some 0⟩, rules := [{ kind := .definition, who := "applicable Executive order", what := "specified Executive orders relating to sanctions and North Korea", refs := [⟨UsLaw.Usc.T22.«s9202», "1/A", some 1⟩, ⟨UsLaw.Usc.T22.«s9202», "1/B", some 5⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9202», "1/A", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9202», "1/A/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9202», "1/A/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9202», "1/A/iii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9202», "1/B", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9202», "1/B/i", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9202», "1/B/ii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9202», "1/B/iii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9202», "2", some 9⟩, rules := [{ kind := .definition, who := "applicable United Nations Security Council resolution", what := "specified UN resolutions and subsequent North Korea sanctions resolutions", refs := [⟨UsLaw.Usc.T22.«s9202», "2/A", some 10⟩, ⟨UsLaw.Usc.T22.«s9202», "2/B", some 11⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9202», "2/A", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9202», "2/B", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9202», "2/B/i", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9202», "2/B/ii", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9202», "2/B/iii", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9202», "3", some 15⟩, rules := [{ kind := .definition, who := "appropriate congressional committees", what := "specified Senate and House committees", refs := [⟨UsLaw.Usc.T22.«s9202», "3/A", some 16⟩, ⟨UsLaw.Usc.T22.«s9202», "3/B", some 17⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9202», "3/A", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9202», "3/B", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9202», "4", some 18⟩, rules := [{ kind := .definition, who := "designated person", what := "person designated under specified sections for sanctions application", quote := "means a person designated under subsection" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9202», "5", some 19⟩, rules := [{ kind := .definition, who := "foreign person", what := "individual non-citizen/non-permanent resident alien, or entity not a US person", refs := [⟨UsLaw.Usc.T22.«s9202», "5/A", some 20⟩, ⟨UsLaw.Usc.T22.«s9202», "5/B", some 21⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9202», "5/A", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9202», "5/B", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9202», "6", some 22⟩, rules := [{ kind := .definition, who := "Government of North Korea", what := "Government of North Korea and its agencies, instrumentalities, and controlled entities", quote := "means the Government of North Korea" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9202», "7", some 23⟩, rules := [{ kind := .definition, who := "humanitarian assistance", what := "assistance to meet humanitarian needs", quote := "means assistance to meet humanitarian needs" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9202», "8", some 24⟩, rules := [{ kind := .definition, who := "intelligence community", what := "has meaning given in cited reference", quote := "has the meaning given such term" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9202», "9", some 25⟩, rules := [{ kind := .definition, who := "luxury goods", what := "specified goods under regulations and UN resolutions", refs := [⟨UsLaw.Usc.T22.«s9202», "9/A", some 26⟩, ⟨UsLaw.Usc.T22.«s9202», "9/B", some 27⟩, ⟨UsLaw.Usc.T22.«s9202», "9/C", some 28⟩], quote := "has the meaning given such term" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9202», "9/A", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9202», "9/B", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9202», "9/C", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9202», "10", some 29⟩, rules := [{ kind := .definition, who := "monetary instruments", what := "has meaning given in cited reference", quote := "has the meaning given such term" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9202», "11", some 30⟩, rules := [{ kind := .definition, who := "North Korea", what := "the Democratic People’s Republic of Korea", quote := "means the Democratic People’s Republic of" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9202», "12", some 31⟩, rules := [{ kind := .definition, who := "North Korean financial institution", what := "financial institution organized in, located in, or controlled by North Korea", refs := [⟨UsLaw.Usc.T22.«s9202», "12/A", some 32⟩, ⟨UsLaw.Usc.T22.«s9202», "12/B", some 33⟩, ⟨UsLaw.Usc.T22.«s9202», "12/C", some 34⟩, ⟨UsLaw.Usc.T22.«s9202», "12/D", some 35⟩], quote := "means any financial institution that" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9202», "12/A", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9202», "12/B", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9202», "12/C", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9202», "12/D", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9202», "13", some 36⟩, rules := [{ kind := .definition, who := "North Korean person", what := "North Korean citizen, national, or controlled entity", refs := [⟨UsLaw.Usc.T22.«s9202», "13/A", some 37⟩, ⟨UsLaw.Usc.T22.«s9202», "13/B", some 38⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9202», "13/A", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9202», "13/B", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9202», "14", some 39⟩, rules := [{ kind := .definition, who := "significant activities undermining cybersecurity", what := "specified cyber actions including unauthorized exfiltration, disruption, malware, or DoS", refs := [⟨UsLaw.Usc.T22.«s9202», "14/A", some 40⟩, ⟨UsLaw.Usc.T22.«s9202», "14/B", some 43⟩, ⟨UsLaw.Usc.T22.«s9202», "14/C", some 44⟩, ⟨UsLaw.Usc.T22.«s9202», "14/D", some 45⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9202», "14/A", some 40⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9202», "14/A/i", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9202», "14/A/ii", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9202», "14/B", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9202», "14/C", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9202», "14/D", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9202», "15", some 46⟩, rules := [{ kind := .definition, who := "South Korea", what := "the Republic of Korea", quote := "means the Republic of Korea." }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9202», "16", some 47⟩, rules := [{ kind := .definition, who := "United States person", what := "US citizen, lawful permanent resident alien, or US-organized entity", refs := [⟨UsLaw.Usc.T22.«s9202», "16/A", some 48⟩, ⟨UsLaw.Usc.T22.«s9202», "16/B", some 49⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9202», "16/A", some 48⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9202», "16/B", some 49⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49] }
+
+noncomputable def c_s9203 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9203»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9203», "a", some 0⟩, rules := [{ kind := .duty, who := "President", what := "submit strategy report on North Korea to Congress", when := "not later than 90 days after December 12, 2017", quote := "the President shall submit to Congress" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9203», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9203», "b/1", some 2⟩, rules := [{ kind := .duty, who := "President", what := "include primary threats description and assessment in strategy report", refs := [⟨UsLaw.Usc.T22.«s9203», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9203», "b/2", some 3⟩, rules := [{ kind := .duty, who := "President", what := "include description of known UN sanctions violations and secondary sanctions parameters", refs := [⟨UsLaw.Usc.T22.«s9203», "a", some 0⟩], quote := "A description of known foreign nation" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9203», "b/3", some 4⟩, rules := [{ kind := .duty, who := "President", what := "include description of China and Russia relationships with North Korea", refs := [⟨UsLaw.Usc.T22.«s9203», "a", some 0⟩], quote := "A description of the diplomatic, economic" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9203», "b/4", some 5⟩, rules := [{ kind := .duty, who := "President", what := "identify diplomatic, economic, and security objectives and desired end state", refs := [⟨UsLaw.Usc.T22.«s9203», "a", some 0⟩], quote := "An identification of the diplomatic, economic" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9203», "b/5", some 6⟩, rules := [{ kind := .duty, who := "President", what := "include detailed roadmap to reach objectives and end state", refs := [⟨UsLaw.Usc.T22.«s9203», "b/4", some 5⟩], quote := "A detailed roadmap to reach the objectives" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9203», "b/6", some 7⟩, rules := [{ kind := .duty, who := "President", what := "describe unilateral and multilateral options and cost assessment", refs := [⟨UsLaw.Usc.T22.«s9203», "a", some 0⟩], quote := "A description of the unilateral and multilateral" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9203», "b/7", some 8⟩, rules := [{ kind := .duty, who := "President", what := "describe resources and authorities necessary for roadmap", refs := [⟨UsLaw.Usc.T22.«s9203», "b/5", some 6⟩], quote := "A description of the resources and authorities" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9203», "b/8", some 9⟩, rules := [{ kind := .duty, who := "President", what := "describe operational plans and military requirements", refs := [⟨UsLaw.Usc.T22.«s9203», "a", some 0⟩], quote := "A description of operational plans and associated" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9203», "b/9", some 10⟩, rules := [{ kind := .duty, who := "President", what := "identify capability or resource gaps and mitigation plan", refs := [⟨UsLaw.Usc.T22.«s9203», "a", some 0⟩], quote := "An identification of any capability or resource" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9203», "b/10", some 11⟩, rules := [{ kind := .duty, who := "President", what := "include partner contributions assessment and cooperation plan", refs := [⟨UsLaw.Usc.T22.«s9203», "a", some 0⟩], quote := "An assessment of current and desired partner" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9203», "b/11", some 12⟩, rules := [{ kind := .duty, who := "President", what := "include other matters President considers appropriate", refs := [⟨UsLaw.Usc.T22.«s9203», "a", some 0⟩], quote := "Any other matters the President considers appropriate." }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9203», "c", some 13⟩, rules := [{ kind := .duty, who := "President", what := "submit annual report assessing progress implementing strategy to Congress", refs := [⟨UsLaw.Usc.T22.«s9203», "a", some 0⟩], quote := "The President shall submit to Congress" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9203», "d", some 14⟩, rules := [{ kind := .procedure, who := "President", what := "submit reports unclassified with optional classified annex", refs := [⟨UsLaw.Usc.T22.«s9203», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s9203», "c", some 13⟩], quote := "shall be submitted in unclassified form" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s9211 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9211»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9211», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9211», "1", some 0⟩, rules := [{ kind := .purpose, who := "Congress", what := "encourage UN member states to implement UNSCR 2094", quote := "to encourage all member states of the" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9211», "2", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "sanction persons facilitating illicit North Korean activities", quote := "to sanction the persons, including financial" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9211», "3", some 2⟩, rules := [{ kind := .purpose, who := "Congress", what := "authorize President to sanction persons failing due diligence", quote := "to authorize the President to sanction persons" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9211», "4", some 3⟩, rules := [{ kind := .purpose, who := "Congress", what := "deny North Korea access to illicit weapons funds", quote := "to deny the Government of North Korea" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9211», "5", some 4⟩, rules := [{ kind := .purpose, who := "Congress", what := "enforce sanctions without hindering legitimate humanitarian assistance", quote := "to enforce sanctions in a manner that" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s9212 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9212»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9212», "a", some 0⟩, rules := [{ kind := .duty, who := "President", what := "initiate investigation upon credible info of qualifying conduct", refs := [⟨UsLaw.Usc.T22.«s9214», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s9214», "g", some 53⟩], quote := "The President shall initiate an investigation" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9212», "b", some 1⟩, rules := [{ kind := .power, who := "President", what := "direct department and agency heads to assign personnel", refs := [⟨UsLaw.Usc.T22.«s9212», "b/1", some 2⟩, ⟨UsLaw.Usc.T22.«s9212», "b/2", some 3⟩], quote := "The President may direct the Secretary" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9212», "b/1", some 2⟩, rules := [{ kind := .purpose, who := "President", what := "investigate conduct described in designated subsections", refs := [⟨UsLaw.Usc.T22.«s9214», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s9214», "b", some 16⟩, ⟨UsLaw.Usc.T22.«s9214», "g", some 53⟩], quote := "to investigate the conduct described in" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9212», "b/2", some 3⟩, rules := [{ kind := .purpose, who := "President", what := "coordinate and ensure effective chapter enforcement", quote := "to coordinate and ensure the effective enforcement" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s9213 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9213»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9213», "a", some 0⟩, rules := [{ kind := .duty, who := "President", what := "provide briefing on implementation efforts to congressional committees", when := "not later than 180 days after February 18, 2016, and periodically thereafter", quote := "the President shall provide a briefing" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9213», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "submit comprehensive report on North Korea policy to Congress", when := "not later than 180 days after February 18, 2016", refs := [⟨UsLaw.Usc.T22.«s9213», "b/1", some 2⟩, ⟨UsLaw.Usc.T22.«s9213», "b/2", some 3⟩], quote := "the Secretary of State shall conduct" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9213», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9213», "b/2", some 3⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s9214 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9214»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "a", some 0⟩, rules := [{ kind := .duty, who := "President", what := "designate person determined to engage in specified conduct", refs := [⟨UsLaw.Usc.T22.«s9214», "a/1", some 1⟩, ⟨UsLaw.Usc.T22.«s9214», "a/2", some 2⟩, ⟨UsLaw.Usc.T22.«s9214», "a/3", some 3⟩, ⟨UsLaw.Usc.T22.«s9214», "a/4", some 4⟩, ⟨UsLaw.Usc.T22.«s9214», "a/5", some 5⟩, ⟨UsLaw.Usc.T22.«s9214», "a/6", some 6⟩, ⟨UsLaw.Usc.T22.«s9214», "a/7", some 7⟩, ⟨UsLaw.Usc.T22.«s9214», "a/8", some 8⟩, ⟨UsLaw.Usc.T22.«s9214», "a/9", some 9⟩, ⟨UsLaw.Usc.T22.«s9214», "a/10", some 10⟩, ⟨UsLaw.Usc.T22.«s9214», "a/11", some 11⟩, ⟨UsLaw.Usc.T22.«s9214», "a/12", some 12⟩, ⟨UsLaw.Usc.T22.«s9214», "a/13", some 13⟩, ⟨UsLaw.Usc.T22.«s9214», "a/14", some 14⟩, ⟨UsLaw.Usc.T22.«s9214», "a/15", some 15⟩], quote := "the President shall designate under this subsection" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "a/1", some 1⟩, rules := [{ kind := .effect, who := "President", what := "triggers mandatory designation for importing or exporting WMD-controlled items", quote := "materially contributes to the use, development, production" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "a/2", some 2⟩, rules := [{ kind := .effect, who := "President", what := "triggers mandatory designation for services or transactions regarding WMDs", quote := "relating to the manufacture, maintenance, or use" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "a/3", some 3⟩, rules := [{ kind := .effect, who := "President", what := "triggers mandatory designation for luxury goods transactions with North Korea", quote := "imports, exports, or reexports luxury goods" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "a/4", some 4⟩, rules := [{ kind := .effect, who := "President", what := "triggers mandatory designation for North Korean censorship", quote := "facilitates censorship by the Government of North" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "a/5", some 5⟩, rules := [{ kind := .effect, who := "President", what := "triggers mandatory designation for North Korean human rights abuses", quote := "facilitates serious human rights abuses by the" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "a/6", some 6⟩, rules := [{ kind := .effect, who := "President", what := "triggers mandatory designation for illicit financial activity supporting North Korea", quote := "engages in money laundering, the counterfeiting" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "a/7", some 7⟩, rules := [{ kind := .effect, who := "President", what := "triggers mandatory designation for cyber-undermining activities on behalf of North Korea", quote := "engages in significant activities undermining cybersecurity" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "a/8", some 8⟩, rules := [{ kind := .effect, who := "President", what := "triggers mandatory designation for transferring metals, minerals, or software", quote := "sells, supplies, or transfers to or" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "a/9", some 9⟩, rules := [{ kind := .effect, who := "President", what := "triggers mandatory designation for arms transactions with North Korea", quote := "imports, exports, or reexports to, into" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "a/10", some 10⟩, rules := [{ kind := .effect, who := "President", what := "triggers mandatory designation for acquiring specified ores or rare earth minerals", quote := "purchases or otherwise acquires from North Korea" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "a/11", some 11⟩, rules := [{ kind := .effect, who := "President", what := "triggers mandatory designation for transferring rocket, aviation, or jet fuel", exc := ["civilian passenger aircraft fuel outside North Korea"], quote := "sells or transfers to North Korea any" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "a/12", some 12⟩, rules := [{ kind := .effect, who := "President", what := "triggers mandatory designation for fueling or servicing designated vessels or aircraft", quote := "provides significant amounts of fuel or supplies" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "a/13", some 13⟩, rules := [{ kind := .effect, who := "President", what := "triggers mandatory designation for insuring or registering North Korean vessels", exc := ["specifically approved by UN Security Council"], quote := "insures, registers, facilitates the registration of" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "a/14", some 14⟩, rules := [{ kind := .effect, who := "President", what := "triggers mandatory designation for maintaining correspondent account with North Korean bank", exc := ["specifically approved by UN Security Council"], quote := "maintains a correspondent account (as defined in" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "a/15", some 15⟩, rules := [{ kind := .effect, who := "President", what := "triggers mandatory designation for attempting conduct in paragraphs (1) through (14)", refs := [⟨UsLaw.Usc.T22.«s9214», "a/1", some 1⟩, ⟨UsLaw.Usc.T22.«s9214», "a/2", some 2⟩, ⟨UsLaw.Usc.T22.«s9214», "a/3", some 3⟩, ⟨UsLaw.Usc.T22.«s9214», "a/4", some 4⟩, ⟨UsLaw.Usc.T22.«s9214», "a/5", some 5⟩, ⟨UsLaw.Usc.T22.«s9214», "a/6", some 6⟩, ⟨UsLaw.Usc.T22.«s9214», "a/7", some 7⟩, ⟨UsLaw.Usc.T22.«s9214», "a/8", some 8⟩, ⟨UsLaw.Usc.T22.«s9214», "a/9", some 9⟩, ⟨UsLaw.Usc.T22.«s9214», "a/10", some 10⟩, ⟨UsLaw.Usc.T22.«s9214», "a/11", some 11⟩, ⟨UsLaw.Usc.T22.«s9214», "a/12", some 12⟩, ⟨UsLaw.Usc.T22.«s9214», "a/13", some 13⟩, ⟨UsLaw.Usc.T22.«s9214», "a/14", some 14⟩], quote := "knowingly attempts to engage in any of" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "b", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "b/1", some 17⟩, rules := [{ kind := .power, who := "President", what := "designate person determined to engage in specified discretionary conduct", refs := [⟨UsLaw.Usc.T22.«s9214», "b/1/A", some 18⟩, ⟨UsLaw.Usc.T22.«s9214», "b/1/B", some 22⟩, ⟨UsLaw.Usc.T22.«s9214», "b/1/C", some 26⟩, ⟨UsLaw.Usc.T22.«s9214», "b/1/D", some 27⟩, ⟨UsLaw.Usc.T22.«s9214», "b/1/E", some 28⟩, ⟨UsLaw.Usc.T22.«s9214», "b/1/F", some 29⟩, ⟨UsLaw.Usc.T22.«s9214», "b/1/G", some 30⟩, ⟨UsLaw.Usc.T22.«s9214», "b/1/H", some 31⟩, ⟨UsLaw.Usc.T22.«s9214», "b/1/I", some 32⟩, ⟨UsLaw.Usc.T22.«s9214», "b/1/J", some 33⟩, ⟨UsLaw.Usc.T22.«s9214», "b/1/K", some 34⟩, ⟨UsLaw.Usc.T22.«s9214», "b/1/L", some 35⟩, ⟨UsLaw.Usc.T22.«s9214», "b/1/M", some 36⟩, ⟨UsLaw.Usc.T22.«s9214», "b/1/N", some 37⟩], quote := "the President may designate under this subsection" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "b/1/A", some 18⟩, rules := [{ kind := .effect, who := "President", what := "triggers discretionary designation for supporting designated persons", refs := [⟨UsLaw.Usc.T22.«s9214», "b/1/A/i", some 19⟩, ⟨UsLaw.Usc.T22.«s9214», "b/1/A/ii", some 20⟩, ⟨UsLaw.Usc.T22.«s9214», "b/1/A/iii", some 21⟩], quote := "provides financial, material or technological support" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "b/1/A/i", some 19⟩, rules := [{ kind := .effect, who := "President", what := "covers persons designated pursuant to UN Security Council resolution", quote := "an applicable United Nations Security Council resolution;" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "b/1/A/ii", some 20⟩, rules := [{ kind := .effect, who := "President", what := "covers persons designated pursuant to regulations under IEEPA", quote := "any regulation promulgated under" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "b/1/A/iii", some 21⟩, rules := [{ kind := .effect, who := "President", what := "covers persons designated pursuant to applicable Executive order", quote := "any applicable Executive order;" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "b/1/B", some 22⟩, rules := [{ kind := .effect, who := "President", what := "triggers discretionary designation for bribery, theft, or using proceeds", refs := [⟨UsLaw.Usc.T22.«s9214», "b/1/B/i", some 23⟩, ⟨UsLaw.Usc.T22.«s9214», "b/1/B/ii", some 24⟩, ⟨UsLaw.Usc.T22.«s9214», "b/1/B/iii", some 25⟩], quote := "knowingly contributed to—" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "b/1/B/i", some 23⟩, rules := [{ kind := .effect, who := "President", what := "covers bribery of official of North Korean Government", quote := "the bribery of an official of the" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "b/1/B/ii", some 24⟩, rules := [{ kind := .effect, who := "President", what := "covers misappropriation, theft, or embezzlement of public funds", quote := "the misappropriation, theft, or embezzlement of public" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "b/1/B/iii", some 25⟩, rules := [{ kind := .effect, who := "President", what := "covers use of proceeds of described bribery or embezzlement", refs := [⟨UsLaw.Usc.T22.«s9214», "b/1/B/i", some 23⟩, ⟨UsLaw.Usc.T22.«s9214», "b/1/B/ii", some 24⟩], quote := "the use of any proceeds of any" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "b/1/C", some 26⟩, rules := [{ kind := .effect, who := "President", what := "triggers discretionary designation for assisting activities in subparagraph (A) or (B)", refs := [⟨UsLaw.Usc.T22.«s9214», "b/1/A", some 18⟩, ⟨UsLaw.Usc.T22.«s9214», "b/1/B", some 22⟩], quote := "knowingly and materially assisted, sponsored, or" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "b/1/D", some 27⟩, rules := [{ kind := .effect, who := "President", what := "triggers discretionary designation for acquiring coal or iron exceeding UN limits", quote := "significant quantities of coal, iron, or iron" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "b/1/E", some 28⟩, rules := [{ kind := .effect, who := "President", what := "triggers discretionary designation for acquiring textiles from North Korea", quote := "significant types or amounts of textiles from" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "b/1/F", some 29⟩, rules := [{ kind := .effect, who := "President", what := "triggers discretionary designation for facilitating funds transfer violating UN resolutions", quote := "knowingly facilitated a significant transfer of funds" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "b/1/G", some 30⟩, rules := [{ kind := .effect, who := "President", what := "triggers discretionary designation for transferring bulk cash or precious metals", refs := [⟨UsLaw.Usc.T22.«s9214», "a/10", some 10⟩], quote := "bulk cash, precious metals, gemstones, or" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "b/1/H", some 31⟩, rules := [{ kind := .effect, who := "President", what := "triggers discretionary designation for providing petroleum products or natural gas", exc := ["heavy fuel oil, gasoline, diesel for humanitarian use", "excepted under subsection (a)(11)"], refs := [⟨UsLaw.Usc.T22.«s9214», "a/11", some 11⟩], quote := "sold, transferred, or otherwise provided significant" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "b/1/I", some 32⟩, rules := [{ kind := .effect, who := "President", what := "triggers discretionary designation for North Korean online commercial activities", quote := "online commercial activities of the Government of" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "b/1/J", some 33⟩, rules := [{ kind := .effect, who := "President", what := "triggers discretionary designation for acquiring fishing rights from North Korea", quote := "purchased or otherwise acquired fishing rights from" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "b/1/K", some 34⟩, rules := [{ kind := .effect, who := "President", what := "triggers discretionary designation for acquiring food or agricultural products", quote := "significant types or amounts of food or" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "b/1/L", some 35⟩, rules := [{ kind := .effect, who := "President", what := "triggers discretionary designation for revenue-generating exportation of North Korean workers", quote := "exportation of workers from North Korea in" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "b/1/M", some 36⟩, rules := [{ kind := .effect, who := "President", what := "triggers discretionary designation for transactions in transportation, mining, energy, or finance", quote := "North Korea’s transportation, mining, energy, or" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "b/1/N", some 37⟩, rules := [{ kind := .effect, who := "President", what := "triggers discretionary designation for facilitating North Korean bank branch operations", exc := ["specifically approved by UN Security Council", "through correspondent account under subsection (a)(14)"], refs := [⟨UsLaw.Usc.T22.«s9214», "a/14", some 14⟩], quote := "facilitated the operation of any branch, subsidiary" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "b/2", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "b/2/A", some 39⟩, rules := [{ kind := .power, who := "President", what := "apply sanctions under sections 9224, 9225(c), or 9226", refs := [⟨UsLaw.Usc.T22.«s9214», "b/1", some 17⟩, ⟨UsLaw.Usc.T22.«s9214», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s9224», "", none⟩, ⟨UsLaw.Usc.T22.«s9225», "c", some 16⟩, ⟨UsLaw.Usc.T22.«s9226», "", none⟩], quote := "apply the sanctions described in section 9224" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "b/2/B", some 40⟩, rules := [{ kind := .power, who := "President", what := "apply applicable special measures", refs := [⟨UsLaw.Usc.T22.«s9214», "b/1", some 17⟩], quote := "apply any applicable special measures described in" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "b/2/C", some 41⟩, rules := [{ kind := .power, who := "President", what := "prohibit foreign exchange transactions involving designated person's interest", cond := ["subject to US jurisdiction", "person has an interest"], refs := [⟨UsLaw.Usc.T22.«s9214», "b/1", some 17⟩, ⟨UsLaw.Usc.T22.«s9214», "b/2/C/i", some 42⟩, ⟨UsLaw.Usc.T22.«s9214», "b/2/C/ii", some 43⟩], quote := "prohibit any transactions in foreign exchange" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "b/2/C/i", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "b/2/C/ii", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "b/2/D", some 44⟩, rules := [{ kind := .power, who := "President", what := "prohibit financial institution transfers or payments involving designated person", cond := ["subject to US jurisdiction", "involves person's interest"], refs := [⟨UsLaw.Usc.T22.«s9214», "b/1", some 17⟩, ⟨UsLaw.Usc.T22.«s9214», "b/2/D/i", some 45⟩, ⟨UsLaw.Usc.T22.«s9214», "b/2/D/ii", some 46⟩], quote := "prohibit any transfers of credit or payments" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "b/2/D/i", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "b/2/D/ii", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "c", some 47⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "c/1", some 48⟩, rules := [{ kind := .duty, who := "President", what := "block property and transactions of designated persons, Government, or Party", cond := ["property is in US or in possession of US person"], refs := [⟨UsLaw.Usc.T22.«s9214», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s9214», "g", some 53⟩], quote := "The President shall exercise all of the" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "c/2", some 49⟩, rules := [{ kind := .power, who := "President", what := "block property and transactions of persons designated under subsection (b)", refs := [⟨UsLaw.Usc.T22.«s9214», "b", some 16⟩, ⟨UsLaw.Usc.T22.«s9214», "c/1", some 48⟩], quote := "The President may also exercise such powers" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "d", some 50⟩, rules := [{ kind := .effect, who := "person owned or controlled by blocked person", what := "designation and asset blocking apply to subsidiaries and agents", refs := [⟨UsLaw.Usc.T22.«s9214», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s9214», "b", some 16⟩, ⟨UsLaw.Usc.T22.«s9214», "c", some 47⟩, ⟨UsLaw.Usc.T22.«s9214», "g", some 53⟩], quote := "shall apply with respect to a person" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "e", some 51⟩, rules := [{ kind := .duty, who := "President", what := "deny or revoke transaction licenses lacking sufficient financial controls", refs := [⟨UsLaw.Usc.T22.«s9214», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s9214», "b", some 16⟩, ⟨UsLaw.Usc.T22.«s9214», "g", some 53⟩], quote := "The President shall deny or revoke any" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "f", some 52⟩, rules := [{ kind := .penalty, who := "person violating prohibition or order", what := "subject to IEEPA section 206 penalties", quote := "The penalties provided for in subsections (b)" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "g", some 53⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "g/1", some 54⟩, rules := [{ kind := .duty, who := "President", what := "designate person determined to engage in specified mandatory conduct", refs := [⟨UsLaw.Usc.T22.«s9214», "g/1/A", some 55⟩, ⟨UsLaw.Usc.T22.«s9214», "g/1/B", some 60⟩, ⟨UsLaw.Usc.T22.«s9214», "g/1/C", some 61⟩, ⟨UsLaw.Usc.T22.«s9214», "g/1/D", some 62⟩, ⟨UsLaw.Usc.T22.«s9214», "g/1/E", some 63⟩, ⟨UsLaw.Usc.T22.«s9214», "g/1/F", some 64⟩], quote := "the President shall designate under this subsection" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "g/1/A", some 55⟩, rules := [{ kind := .effect, who := "President", what := "triggers mandatory designation for trade in specified commodities or technology", refs := [⟨UsLaw.Usc.T22.«s9214», "g/1/A/i/I", some 57⟩, ⟨UsLaw.Usc.T22.«s9214», "g/1/A/i/II", some 58⟩, ⟨UsLaw.Usc.T22.«s9214», "g/1/A/ii", some 59⟩], quote := "knowingly, directly or indirectly, engages in the" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "g/1/A/i/I", some 57⟩, rules := [{ kind := .effect, who := "President", what := "covers trade in coal, textiles, seafood, iron, or iron ore", quote := "coal, textiles, seafood, iron, or iron" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "g/1/A/i/II", some 58⟩, rules := [{ kind := .effect, who := "President", what := "covers refined petroleum or crude oil above UN Security Council limits", quote := "refined petroleum products or crude oil above" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "g/1/A/ii", some 59⟩, rules := [{ kind := .effect, who := "President", what := "covers services or technology related to specified goods", refs := [⟨UsLaw.Usc.T22.«s9214», "g/1/A/i/I", some 57⟩, ⟨UsLaw.Usc.T22.«s9214», "g/1/A/i/II", some 58⟩], quote := "services or technology related to goods specified" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "g/1/B", some 60⟩, rules := [{ kind := .effect, who := "President", what := "triggers mandatory designation for transferring funds violating UN resolutions", quote := "knowingly facilitates a significant transfer of funds" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "g/1/C", some 61⟩, rules := [{ kind := .effect, who := "President", what := "triggers mandatory designation for exporting or employing North Korean workers", quote := "exportation of workers from North Korea, or" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "g/1/D", some 62⟩, rules := [{ kind := .effect, who := "President", what := "triggers mandatory designation for selling or transferring vessels to North Korea", exc := ["specifically approved by UN Security Council"], quote := "sells or transfers a significant number of" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "g/1/E", some 63⟩, rules := [{ kind := .effect, who := "President", what := "triggers mandatory designation for chartering, insuring, or registering North Korean vessels", quote := "charter, insure, register, facilitate the registration" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "g/1/F", some 64⟩, rules := [{ kind := .effect, who := "President", what := "triggers mandatory designation for significant bribery or embezzlement regarding North Korea", refs := [⟨UsLaw.Usc.T22.«s9214», "g/1/F/i", some 65⟩, ⟨UsLaw.Usc.T22.«s9214», "g/1/F/ii", some 66⟩, ⟨UsLaw.Usc.T22.«s9214», "g/1/F/iii", some 67⟩], quote := "knowingly contributes to and participates in—" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "g/1/F/i", some 65⟩, rules := [{ kind := .effect, who := "President", what := "covers significant bribery of North Korean official", quote := "a significant act of bribery of an" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "g/1/F/ii", some 66⟩, rules := [{ kind := .effect, who := "President", what := "covers significant misappropriation, theft, or embezzlement of public funds", quote := "the misappropriation, theft, or embezzlement of" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9214», "g/1/F/iii", some 67⟩, rules := [{ kind := .effect, who := "President", what := "covers use of proceeds of described bribery or embezzlement", refs := [⟨UsLaw.Usc.T22.«s9214», "g/1/F/i", some 65⟩, ⟨UsLaw.Usc.T22.«s9214», "g/1/F/ii", some 66⟩], quote := "the use of any proceeds of any" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67] }
+
+noncomputable def c_s9221 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9221»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9221», "a", some 0⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds North Korea illicit financial activities and international countermeasures", quote := "Congress makes the following findings" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221», "a/1/A", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221», "a/1/A/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221», "a/1/A/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221», "a/1/B", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221», "a/1/B/i", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221», "a/1/B/ii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221», "a/1/C", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221», "a/1/C/i", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221», "a/1/C/ii", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221», "a/2", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221», "a/2/A", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221», "a/2/B", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221», "a/2/C", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221», "a/2/D", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221», "a/2/E", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221», "a/2/E/i", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221», "a/2/E/ii", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221», "a/3", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221», "a/3/A", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221», "a/3/A/i", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221», "a/3/A/ii", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221», "a/3/B", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221», "a/3/C", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221», "a/3/C/i", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221», "a/3/C/ii", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221», "b", some 27⟩, rules := [{ kind := .purpose, who := "Congress", what := "urges President to designate North Korea for primary money laundering concern", quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221», "b/1", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221», "b/2", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221», "b/2/A", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221», "b/2/B", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221», "b/3", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221», "b/3/A", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221», "b/3/B", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221», "c", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221», "c/1", some 36⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "determine whether North Korea is of primary money laundering concern", when := "not later than 180 days after February 18, 2016", quote := "shall determine whether reasonable grounds exist" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221», "c/2", some 37⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "impose special measures with respect to North Korea", cond := ["Secretary determines grounds exist under paragraph (1)"], refs := [⟨UsLaw.Usc.T22.«s9221», "c/1", some 36⟩], quote := "shall impose 1 or more" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221», "c/3", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221», "c/3/A", some 39⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "submit report containing reasons for determination under paragraph (1)", when := "not later than 90 days after determination", refs := [⟨UsLaw.Usc.T22.«s9221», "c/1", some 36⟩], quote := "shall submit to the appropriate congressional" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221», "c/3/B", some 40⟩, rules := [{ kind := .procedure, who := "Secretary of the Treasury", what := "submit report in unclassified form with optional classified annex", refs := [⟨UsLaw.Usc.T22.«s9221», "c/3/A", some 39⟩], quote := "shall be submitted in unclassified form" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40] }
+
+noncomputable def c_s9221a : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9221a»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9221a», "a", some 0⟩, rules := [{ kind := .duty, who := "United States financial institution", what := "ensure correspondent account no longer provides indirect services to designated person", exc := ["as provided in subsection (b)"], refs := [⟨UsLaw.Usc.T22.«s9221a», "b", some 1⟩], quote := "shall ensure that such correspondent account" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221a», "b", some 1⟩, rules := [{ kind := .permission, who := "United States financial institution", what := "process transfers of funds to, from, or benefiting designated persons", cond := ["incident to authorized underlying transaction", "does not debit/credit North Korean account"], refs := [⟨UsLaw.Usc.T22.«s9221a», "b/1", some 2⟩, ⟨UsLaw.Usc.T22.«s9221a», "b/2", some 3⟩], quote := "is authorized to process transfers of" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221a», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221a», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221a», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221a», "c/1", some 5⟩, rules := [{ kind := .definition, who := "correspondent account", what := "term defined in linked citation", quote := "has the meaning given that term" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221a», "c/2", some 6⟩, rules := [{ kind := .definition, who := "United States financial institution", what := "term defined in 31 CFR 510.310 on August 2, 2017", quote := "has the meaning given that term in section 510.310" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221a», "c/3", some 7⟩, rules := [{ kind := .definition, who := "foreign financial institution", what := "term defined in 31 CFR 1010.605 on August 2, 2017", quote := "has the meaning given that term in section 1010.605" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s9221b : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9221b»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9221b», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "impose sanctions in subsection (b) on knowing foreign financial institution", refs := [⟨UsLaw.Usc.T22.«s9221b», "a/1", some 1⟩, ⟨UsLaw.Usc.T22.«s9221b», "a/2", some 2⟩, ⟨UsLaw.Usc.T22.«s9221b», "a/3", some 3⟩, ⟨UsLaw.Usc.T22.«s9221b», "b", some 4⟩], quote := "shall impose one or more of" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221b», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221b», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221b», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221b», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221b», "b/1", some 5⟩, rules := [{ kind := .power, who := "Secretary of the Treasury", what := "block and prohibit transactions in property of foreign financial institution", refs := [⟨UsLaw.Usc.T22.«s9221b», "a", some 0⟩], quote := "may block and prohibit, pursuant to" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221b», "b/2", some 6⟩, rules := [{ kind := .power, who := "Secretary of the Treasury", what := "restrict correspondent and payable-through accounts for foreign financial institution", refs := [⟨UsLaw.Usc.T22.«s9221b», "a", some 0⟩], quote := "may prohibit, or impose strict conditions" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221b», "c", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221b», "c/1", some 8⟩, rules := [{ kind := .power, who := "President", what := "exercise IEEPA sections 203 and 205 authorities", quote := "may exercise all authorities provided under" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221b», "c/2", some 9⟩, rules := [{ kind := .penalty, who := "violator", what := "subject to penalties under IEEPA section 206(b) and (c)", quote := "shall be subject to the penalties" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221b», "d", some 10⟩, rules := [{ kind := .duty, who := "President", what := "prescribe regulations to carry out this section", when := "not later than 120 days after December 20, 2019", quote := "shall, as appropriate, prescribe regulations" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221b», "e", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221b», "e/1", some 12⟩, rules := [{ kind := .exemption, who := "Secretary of the Treasury", what := "sanctions authorities exclude authority to impose sanctions on importation of goods", quote := "shall not include the authority or" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221b», "e/2", some 13⟩, rules := [{ kind := .definition, who := "good", what := "any article, substance, material, supply or product, excluding technical data", scope := "e", quote := "means any article, natural or manmade" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221b», "f", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221b», "f/1", some 15⟩, rules := [{ kind := .definition, who := "account; correspondent account; payable-through account", what := "terms defined in linked reference", quote := "have the meanings given those terms" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221b», "f/2", some 16⟩, rules := [{ kind := .definition, who := "foreign financial institution", what := "term defined in 31 CFR 510.309", quote := "has the meaning given that term in section 510.309" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221b», "f/3", some 17⟩, rules := [{ kind := .definition, who := "knowingly", what := "person has actual knowledge or should have known", quote := "means that a person has actual" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s9221c : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9221c»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9221c», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "prohibit foreign subsidiary of US financial institution from designated transactions", when := "not later than 180 days after December 20, 2019", refs := [⟨UsLaw.Usc.T22.«s9221c», "a/1", some 1⟩, ⟨UsLaw.Usc.T22.«s9221c», "a/2", some 2⟩, ⟨UsLaw.Usc.T22.«s9221c», "a/3", some 3⟩, ⟨UsLaw.Usc.T22.«s9221c», "b", some 4⟩], quote := "shall prohibit an entity owned or" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221c», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221c», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221c», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221c», "b", some 4⟩, rules := [{ kind := .definition, who := "transaction described in this subsection", what := "transaction prohibited by IEEPA order or regulation if in US", quote := "is a transaction that would be" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221c», "c", some 5⟩, rules := [{ kind := .penalty, who := "United States financial institution", what := "subject to IEEPA section 206(b) penalty for violations by foreign entity", refs := [⟨UsLaw.Usc.T22.«s9221c», "a", some 0⟩], quote := "shall apply to a United States" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9221c», "d", some 6⟩, rules := [{ kind := .definition, who := "United States financial institution", what := "term defined in 31 CFR 510.328", quote := "has the meaning given the term" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s9222 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9222»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9222», "a", some 0⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds consistent enforcement of UNSC North Korea sanctions is essential", quote := "Congress makes the following findings" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9222», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9222», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9222», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9222», "a/3/A", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9222», "a/3/B", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9222», "a/4", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9222», "a/5", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9222», "a/6", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9222», "a/6/A", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9222», "a/6/B", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9222», "a/7", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9222», "a/8", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9222», "a/9", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9222», "a/10", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9222», "a/11", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9222», "a/12", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9222», "b", some 17⟩, rules := [{ kind := .purpose, who := "Congress", what := "expresses sense that President should intensify multilateral diplomatic efforts", quote := "It is the sense of Congress" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9222», "b/1", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9222», "b/2", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9222», "b/3", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9222», "b/4", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9222», "b/5", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9222», "b/6", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9222», "c", some 24⟩, rules := [{ kind := .duty, who := "President", what := "direct Secretary of State to develop enforcement strategy for UNSC sanctions", refs := [⟨UsLaw.Usc.T22.«s9222», "c/1", some 25⟩, ⟨UsLaw.Usc.T22.«s9222», "c/2", some 26⟩, ⟨UsLaw.Usc.T22.«s9222», "c/3", some 27⟩, ⟨UsLaw.Usc.T22.«s9222», "c/4", some 28⟩, ⟨UsLaw.Usc.T22.«s9222», "c/5", some 29⟩, ⟨UsLaw.Usc.T22.«s9222», "c/6", some 30⟩], quote := "shall direct the Secretary of State" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9222», "c/1", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9222», "c/2", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9222», "c/3", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9222», "c/4", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9222», "c/5", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9222», "c/6", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9222», "d", some 31⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "submit annual report describing actions implementing strategy under subsection (c)", when := "not later than 90 days after February 18, 2016, and annually thereafter", refs := [⟨UsLaw.Usc.T22.«s9222», "c", some 24⟩], quote := "shall submit to the appropriate congressional" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31] }
+
+noncomputable def c_s9223 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9223»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9223», "a", some 0⟩, rules := [{ kind := .duty, who := "exporter", what := "obtain validated license for export of covered goods; no defense exports", quote := "validated license shall be required for" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9223», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9223», "b/1", some 2⟩, rules := [{ kind := .duty, who := "President", what := "withhold Foreign Assistance Act assistance to country providing/receiving defense items to/from North Korea", quote := "shall withhold assistance under the Foreign" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9223», "b/2", some 3⟩, rules := [{ kind := .effect, who := "prohibition under paragraph (1)", what := "terminates 5 years after date applied to government", refs := [⟨UsLaw.Usc.T22.«s9223», "b/1", some 2⟩], quote := "shall terminate on the date that" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9223», "c", some 4⟩, rules := [{ kind := .power, who := "Secretary of State", what := "waive prohibitions under section with respect to a country", cond := ["waiver in US national interest", "submits report to congressional committees"], refs := [⟨UsLaw.Usc.T22.«s9223», "c/1", some 5⟩, ⟨UsLaw.Usc.T22.«s9223», "c/2", some 6⟩, ⟨UsLaw.Usc.T22.«s9223», "c/2/A", some 7⟩, ⟨UsLaw.Usc.T22.«s9223», "c/2/B", some 8⟩], quote := "may waive the prohibitions under this" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9223», "c/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9223», "c/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9223», "c/2/A", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9223», "c/2/B", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9223», "d", some 9⟩, rules := [{ kind := .exemption, who := "assistance", what := "prohibitions do not apply to human rights, health, or humanitarian aid", quote := "shall not apply to the provision" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9223», "e", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9223», "e/1", some 11⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "submit annual report on foreign compliance curtailing defense trade with North Korea", when := "annually for 5 years after 180 days after August 2, 2017", refs := [⟨UsLaw.Usc.T22.«s9223», "b/1", some 2⟩], quote := "shall submit to the appropriate congressional" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9223», "e/2", some 12⟩, rules := [{ kind := .procedure, who := "Secretary of State", what := "submit report in unclassified form with optional classified annex", refs := [⟨UsLaw.Usc.T22.«s9223», "e/1", some 11⟩], quote := "shall be submitted in unclassified form" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s9224 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9224»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9224», "a", some 0⟩, rules := [{ kind := .prohibition, who := "head of an executive agency", what := "procure goods or services from designated persons", exc := ["provided in this section"], refs := [⟨UsLaw.Usc.T22.«s9214», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s9214», "g", some 53⟩], quote := "may not procure, or enter into" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9224», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9224», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Federal Acquisition Regulation", what := "require certification from prospective contractors regarding section 9214 activities", refs := [⟨UsLaw.Usc.T22.«s9214», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s9214», "g", some 53⟩], quote := "shall be revised to require" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9224», "b/2", some 3⟩, rules := [{ kind := .effect, who := "revision under paragraph (1)", what := "apply to solicitations issued 90 days after Feb 18 2016", refs := [⟨UsLaw.Usc.T22.«s9224», "b/1", some 2⟩], quote := "shall apply with respect to contracts" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9224», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9224», "c/1", some 5⟩, rules := [{ kind := .duty, who := "Administrator of General Services", what := "include on excluded parties list persons determined false certifiers", refs := [⟨UsLaw.Usc.T22.«s9224», "b", some 1⟩], quote := "shall include, on the List" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9224», "c/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9224», "c/2/A", some 7⟩, rules := [{ kind := .duty, who := "head of an executive agency", what := "terminate any contract with false certifier", cond := ["person submitted false certification under subsection (b)"], refs := [⟨UsLaw.Usc.T22.«s9224», "b", some 1⟩], quote := "terminate any contract with such person" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9224», "c/2/B", some 8⟩, rules := [{ kind := .duty, who := "head of an executive agency", what := "debar or suspend false certifier for up to 2 years", cond := ["person submitted false certification under subsection (b)"], amt := "<= 2 years", refs := [⟨UsLaw.Usc.T22.«s9224», "b", some 1⟩], quote := "debar or suspend such person" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9224», "c/3", some 9⟩, rules := [{ kind := .procedure, who := "head of an executive agency", what := "follow FAR subpart 9.4 procedures for debarment or suspension", refs := [⟨UsLaw.Usc.T22.«s9224», "c/2/B", some 8⟩], quote := "shall be subject to the procedures" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9224», "d", some 10⟩, rules := [{ kind := .exemption, who := "eligible products", what := "remedies in subsection (c) do not apply", refs := [⟨UsLaw.Usc.T22.«s9224», "c", some 4⟩], quote := "shall not apply with respect to" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9224», "e", some 11⟩, rules := [{ kind := .effect, who := "subsection (b) false certification determination", what := "not limit other remedies available to executive agency head", refs := [⟨UsLaw.Usc.T22.«s9224», "b", some 1⟩], quote := "Nothing in this subsection may be" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9224», "f", some 12⟩, rules := [{ kind := .definition, who := "executive agency", what := "has meaning given in referenced law", quote := "term “executive agency” has the meaning" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s9225 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9225»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9225», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9225», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9225», "a/1/A", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9225», "a/1/A/i", some 3⟩, rules := [{ kind := .duty, who := "President", what := "submit report identifying port operators failing to inspect NK cargo", when := "<= 180 days after Aug 2 2017 and annually for 5 years", quote := "submit to the appropriate congressional committees" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9225», "a/1/A/ii", some 4⟩, rules := [{ kind := .duty, who := "President", what := "submit report identifying port operators facilitating UNSC designated transfers", when := "<= 180 days after Aug 2 2017 and annually for 5 years", quote := "submit to the appropriate congressional committees" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9225», "a/1/A/iii", some 5⟩, rules := [{ kind := .duty, who := "President", what := "submit report identifying port operators facilitating referenced activities", when := "<= 180 days after Aug 2 2017 and annually for 5 years", quote := "submit to the appropriate congressional committees" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9225», "a/1/B", some 6⟩, rules := [{ kind := .duty, who := "President", what := "submit report describing foreign implementation of NK vessel deregistration", when := "<= 180 days after Aug 2 2017 and annually for 5 years", quote := "submit to the appropriate congressional committees" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9225», "a/1/C", some 7⟩, rules := [{ kind := .duty, who := "President", what := "submit report describing Iran compliance with UNSC sanctions", when := "<= 180 days after Aug 2 2017 and annually for 5 years", quote := "submit to the appropriate congressional committees" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9225», "a/1/D", some 8⟩, rules := [{ kind := .duty, who := "President", what := "submit report identifying conveyances of Reconnaissance General Bureau", when := "<= 180 days after Aug 2 2017 and annually for 5 years", quote := "submit to the appropriate congressional committees" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9225», "a/1/E", some 9⟩, rules := [{ kind := .duty, who := "President", what := "submit report describing diplomatic and enforcement efforts", when := "<= 180 days after Aug 2 2017 and annually for 5 years", refs := [⟨UsLaw.Usc.T22.«s9225», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T22.«s9225», "a/1/B", some 6⟩, ⟨UsLaw.Usc.T22.«s9225», "a/1/C", some 7⟩], quote := "submit to the appropriate congressional committees" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9225», "a/2", some 10⟩, rules := [{ kind := .procedure, who := "President", what := "submit report unclassified with optional classified annex", refs := [⟨UsLaw.Usc.T22.«s9225», "a/1", some 1⟩], quote := "shall be submitted in unclassified form" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9225», "b", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9225», "b/1", some 12⟩, rules := [{ kind := .duty, who := "President", what := "include specific findings for Dandong, Dalian, and other China ports", refs := [⟨UsLaw.Usc.T22.«s9225», "a", some 0⟩], quote := "shall include specific findings with respect" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9225», "b/2", some 13⟩, rules := [{ kind := .duty, who := "President", what := "include specific findings for listed Iran ports and airport", refs := [⟨UsLaw.Usc.T22.«s9225», "a", some 0⟩], quote := "shall include specific findings with respect" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9225», "b/3", some 14⟩, rules := [{ kind := .duty, who := "President", what := "include specific findings for listed Russian Federation ports", refs := [⟨UsLaw.Usc.T22.«s9225», "a", some 0⟩], quote := "shall include specific findings with respect" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9225», "b/4", some 15⟩, rules := [{ kind := .duty, who := "President", what := "include specific findings for listed Syrian Arab Republic ports and airport", refs := [⟨UsLaw.Usc.T22.«s9225», "a", some 0⟩], quote := "shall include specific findings with respect" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9225», "c", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9225», "c/1", some 17⟩, rules := [{ kind := .power, who := "Secretary of Homeland Security", what := "require enhanced screening of US bound or landed cargo", exc := ["provided in paragraph (2)"], refs := [⟨UsLaw.Usc.T22.«s9225», "c/1/A", some 18⟩, ⟨UsLaw.Usc.T22.«s9225», "c/1/B", some 19⟩, ⟨UsLaw.Usc.T22.«s9225», "c/1/C", some 20⟩, ⟨UsLaw.Usc.T22.«s9225», "c/2", some 21⟩], quote := "may, using a layered approach, require" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9225», "c/1/A", some 18⟩, rules := [{ kind := .power, who := "Secretary of Homeland Security", what := "require enhanced cargo screening procedures", cond := ["transported through noncompliant sea port or airport"], exc := ["paragraph (2) applies"], refs := [⟨UsLaw.Usc.T22.«s9225», "a/1", some 1⟩, ⟨UsLaw.Usc.T22.«s9225», "c/2", some 21⟩], quote := "has been transported through a sea" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9225», "c/1/B", some 19⟩, rules := [{ kind := .power, who := "Secretary of Homeland Security", what := "require enhanced cargo screening procedures", cond := ["aboard conveyance entering North Korea in 365 days"], exc := ["paragraph (2) applies"], refs := [⟨UsLaw.Usc.T22.«s9225», "c/2", some 21⟩], quote := "is aboard a vessel or aircraft," }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9225», "c/1/C", some 20⟩, rules := [{ kind := .power, who := "Secretary of Homeland Security", what := "require enhanced cargo screening procedures", cond := ["registered by country identified as deficient"], exc := ["paragraph (2) applies"], refs := [⟨UsLaw.Usc.T22.«s9225», "a/2", some 10⟩, ⟨UsLaw.Usc.T22.«s9225», "c/2", some 21⟩], quote := "is registered by a country or" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9225», "c/2", some 21⟩, rules := [{ kind := .exemption, who := "humanitarian shipments", what := "paragraph (1) enhanced screening does not apply", refs := [⟨UsLaw.Usc.T22.«s9225», "c/1", some 17⟩], quote := "Paragraph (1) shall not apply" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9225», "d", some 22⟩, rules := [{ kind := .penalty, who := "United States", what := "conveyances used to facilitate referenced activities subject to forfeiture", refs := [⟨UsLaw.Usc.T22.«s9225», "d/1", some 23⟩, ⟨UsLaw.Usc.T22.«s9225», "d/2", some 24⟩], quote := "may be seized and forfeited" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9225», "d/1", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9225», "d/2", some 24⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
+
+noncomputable def c_s9226 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9226»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9226», "", none⟩, rules := [{ kind := .permission, who := "Secretary of State", what := "deny visa to designated person, officer, or controlling shareholder", refs := [⟨UsLaw.Usc.T22.«s9226», "1", some 0⟩, ⟨UsLaw.Usc.T22.«s9226», "2", some 1⟩, ⟨UsLaw.Usc.T22.«s9226», "3", some 2⟩], quote := "may deny a visa to" },
+        { kind := .permission, who := "Secretary of Homeland Security", what := "deny entry to designated person, officer, or controlling shareholder", refs := [⟨UsLaw.Usc.T22.«s9226», "1", some 0⟩, ⟨UsLaw.Usc.T22.«s9226», "2", some 1⟩, ⟨UsLaw.Usc.T22.«s9226», "3", some 2⟩], quote := "may deny entry into the United" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9226», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9226», "2", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9226», "3", some 2⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s9227 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9227»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9227», "", none⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "expand scope and frequency of North Korea travel warnings", refs := [⟨UsLaw.Usc.T22.«s9227», "1", some 0⟩, ⟨UsLaw.Usc.T22.«s9227», "2", some 1⟩, ⟨UsLaw.Usc.T22.«s9227», "3", some 2⟩, ⟨UsLaw.Usc.T22.«s9227», "4", some 3⟩], quote := "shall expand the scope and frequency" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9227», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9227», "2", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9227», "3", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9227», "4", some 3⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s9228 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9228»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9228», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9228», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "intelligence activities", what := "exempt from specified North Korea sanctions", refs := [⟨UsLaw.Usc.T22.«s9228», "a", some 0⟩], quote := "shall be exempt from sanctions" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9228», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "international agreement transactions", what := "exempt from specified North Korea sanctions", refs := [⟨UsLaw.Usc.T22.«s9228», "a", some 0⟩], quote := "shall be exempt from sanctions" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9228», "a/3", some 3⟩, rules := [{ kind := .exemption, who := "POW/MIA accounting activities", what := "exempt from specified North Korea sanctions", refs := [⟨UsLaw.Usc.T22.«s9228», "a", some 0⟩], quote := "shall be exempt from sanctions" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9228», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9228», "b/1", some 5⟩, rules := [{ kind := .power, who := "President", what := "waive specified sanctions for humanitarian purposes", cond := ["submits written determination to congressional committees"], amt := "30 days to 1 year", refs := [⟨UsLaw.Usc.T22.«s9214», "", none⟩, ⟨UsLaw.Usc.T22.«s9221a», "", none⟩, ⟨UsLaw.Usc.T22.«s9221b», "", none⟩, ⟨UsLaw.Usc.T22.«s9221c», "", none⟩, ⟨UsLaw.Usc.T22.«s9224», "", none⟩, ⟨UsLaw.Usc.T22.«s9225», "", none⟩, ⟨UsLaw.Usc.T22.«s9226», "", none⟩, ⟨UsLaw.Usc.T22.«s9229», "b", some 10⟩, ⟨UsLaw.Usc.T22.«s9241a», "", none⟩, ⟨UsLaw.Usc.T22.«s9241b», "", none⟩, ⟨UsLaw.Usc.T22.«s9243», "b", some 11⟩], quote := "may waive, for renewable periods" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9228», "b/2", some 6⟩, rules := [{ kind := .procedure, who := "President", what := "include controls description in humanitarian waiver determination", refs := [⟨UsLaw.Usc.T22.«s9228», "b/1", some 5⟩], quote := "shall include a description of all" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9228», "b/3", some 7⟩, rules := [{ kind := .exemption, who := "humanitarian organization", what := "exempt from specified sanctions for permitted activities under waiver", refs := [⟨UsLaw.Usc.T22.«s9228», "b/1", some 5⟩, ⟨UsLaw.Usc.T22.«s9228», "b/3/A", some 8⟩, ⟨UsLaw.Usc.T22.«s9228», "b/3/B", some 9⟩, ⟨UsLaw.Usc.T22.«s9228», "b/3/C", some 10⟩], quote := "shall not be subject to sanctions" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9228», "b/3/A", some 8⟩, rules := [{ kind := .exemption, who := "recognized humanitarian organization", what := "exempt from sanctions for humanitarian financial transactions under waiver", refs := [⟨UsLaw.Usc.T22.«s9228», "b/1", some 5⟩], quote := "engaging in a financial transaction relating" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9228», "b/3/B", some 9⟩, rules := [{ kind := .exemption, who := "recognized humanitarian organization", what := "exempt from sanctions for transporting humanitarian goods or services", refs := [⟨UsLaw.Usc.T22.«s9228», "b/1", some 5⟩], quote := "transporting goods or services that are" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9228», "b/3/C", some 10⟩, rules := [{ kind := .exemption, who := "recognized humanitarian organization", what := "exempt from sanctions for incidental contact with sanctioned persons", refs := [⟨UsLaw.Usc.T22.«s9228», "b/1", some 5⟩], quote := "having merely incidental contact, in the" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9228», "c", some 11⟩, rules := [{ kind := .power, who := "President", what := "waive specified sanctions on case-by-case basis", cond := ["submits written determination under paragraph (1) or (2)"], amt := "30 days to 1 year", refs := [⟨UsLaw.Usc.T22.«s9214», "", none⟩, ⟨UsLaw.Usc.T22.«s9221a», "", none⟩, ⟨UsLaw.Usc.T22.«s9221b», "", none⟩, ⟨UsLaw.Usc.T22.«s9221c», "", none⟩, ⟨UsLaw.Usc.T22.«s9224», "", none⟩, ⟨UsLaw.Usc.T22.«s9225», "", none⟩, ⟨UsLaw.Usc.T22.«s9226», "", none⟩, ⟨UsLaw.Usc.T22.«s9229», "b", some 10⟩, ⟨UsLaw.Usc.T22.«s9241a», "", none⟩, ⟨UsLaw.Usc.T22.«s9241b», "", none⟩, ⟨UsLaw.Usc.T22.«s9243», "b", some 11⟩, ⟨UsLaw.Usc.T22.«s9228», "c/1", some 12⟩, ⟨UsLaw.Usc.T22.«s9228», "c/2", some 13⟩], quote := "may waive, on a case-by-case basis" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9228», "c/1", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9228», "c/2", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9228», "d", some 14⟩, rules := [{ kind := .power, who := "President", what := "promulgate regulations to facilitate foreign financial services for exempt activities", refs := [⟨UsLaw.Usc.T22.«s9228», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s9228», "b", some 4⟩, ⟨UsLaw.Usc.T22.«s9228», "c", some 11⟩], quote := "may promulgate such regulations, rules, and" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s9229 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9229»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9229», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9229», "a/1", some 1⟩, rules := [{ kind := .duty, who := "President", what := "submit report on North Korea cybersecurity undermining activities", refs := [⟨UsLaw.Usc.T22.«s9229», "a/2", some 2⟩, ⟨UsLaw.Usc.T22.«s9229», "a/3", some 7⟩], quote := "shall submit to the appropriate congressional" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9229», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "President", what := "include identities, conduct, support assessment, and strategy in report", refs := [⟨UsLaw.Usc.T22.«s9229», "a/1", some 1⟩, ⟨UsLaw.Usc.T22.«s9229», "a/2/A", some 3⟩, ⟨UsLaw.Usc.T22.«s9229», "a/2/B", some 4⟩, ⟨UsLaw.Usc.T22.«s9229», "a/2/C", some 5⟩, ⟨UsLaw.Usc.T22.«s9229», "a/2/D", some 6⟩], quote := "shall include" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9229», "a/2/A", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9229», "a/2/B", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9229», "a/2/C", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9229», "a/2/D", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9229», "a/3", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9229», "a/3/A", some 8⟩, rules := [{ kind := .duty, who := "President", what := "submit report within 90 days after Oct 25 2018 then semiannually", when := "<= 90 days after Oct 25 2018 and every 180 days for 5 years", refs := [⟨UsLaw.Usc.T22.«s9229», "a/1", some 1⟩], quote := "shall be submitted not later than" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9229», "a/3/B", some 9⟩, rules := [{ kind := .procedure, who := "President", what := "submit report unclassified with optional classified annex", refs := [⟨UsLaw.Usc.T22.«s9229», "a/1", some 1⟩], quote := "shall be submitted in an unclassified" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9229», "b", some 10⟩, rules := [{ kind := .duty, who := "President", what := "designate person identified in report knowingly engaging in cybersecurity undermining", refs := [⟨UsLaw.Usc.T22.«s9229», "a/1", some 1⟩], quote := "shall designate under section 9214(a) of this title any person" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s9230 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9230»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9230», "a", some 0⟩, rules := [{ kind := .effect, who := "cybersecurity sanctions under EO 13687 and 13694", what := "remain in effect until 30 days after Presidential non-engagement certification", quote := "shall remain in effect until the" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9230», "b", some 1⟩, rules := [{ kind := .effect, who := "President", what := "authority under IEEPA not limited by this section", quote := "Nothing in this section shall be" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s9231 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9231»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9231», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9231», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "President", what := "should strengthen trilateral mechanisms with South Korea and Japan", quote := "should seek to strengthen high-level" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9231», "a/2", some 2⟩, rules := [{ kind := .purpose, who := "President", what := "should address weapons, human rights, and cyber threats in mechanisms", quote := "should ensure that the mechanisms specifically" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9231», "a/3", some 3⟩, rules := [{ kind := .purpose, who := "President", what := "should ensure regular trilateral meetings with counterpart agencies", quote := "should ensure that representatives of the" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9231», "a/4", some 4⟩, rules := [{ kind := .purpose, who := "President", what := "should continue to brief relevant committees regularly", refs := [⟨UsLaw.Usc.T22.«s9231», "b", some 5⟩], quote := "should continue to brief the relevant" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9231», "b", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9231», "b/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9231», "b/2", some 7⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s9241 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9241»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9241», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "submit report on strategy to enhance awareness of NK human rights", when := "<= 120 days after Oct 25 2018 and periodically thereafter", refs := [⟨UsLaw.Usc.T22.«s9241», "b", some 1⟩, ⟨UsLaw.Usc.T22.«s9241», "c", some 5⟩], quote := "shall submit to the Committee on" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9241», "b", some 1⟩, rules := [{ kind := .purpose, who := "Secretary of State", what := "should include lists of countries and employers in human rights report", refs := [⟨UsLaw.Usc.T22.«s9241», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s9241», "b/1", some 2⟩, ⟨UsLaw.Usc.T22.«s9241», "b/2", some 3⟩, ⟨UsLaw.Usc.T22.«s9241», "b/3", some 4⟩], quote := "report required under subsection (a) should" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9241», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9241», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9241», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9241», "c", some 5⟩, rules := [{ kind := .purpose, who := "Secretary of State", what := "should include outreach, public diplomacy, and defector assistance in strategy", refs := [⟨UsLaw.Usc.T22.«s9241», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s9241», "c/1", some 6⟩, ⟨UsLaw.Usc.T22.«s9241», "c/2", some 7⟩, ⟨UsLaw.Usc.T22.«s9241», "c/3", some 8⟩], quote := "report required under subsection (a) should" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9241», "c/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9241», "c/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9241», "c/3", some 8⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s9241a : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9241a»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9241a», "a", some 0⟩, rules := [{ kind := .effect, who := "goods made with North Korean labor", what := "deemed prohibited and denied entry at US ports", exc := ["provided in subsection (b)"], refs := [⟨UsLaw.Usc.T22.«s9241a», "b", some 1⟩], quote := "shall be deemed to be prohibited" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9241a», "b", some 1⟩, rules := [{ kind := .exemption, who := "North Korean labor goods", what := "prohibition does not apply if CBP finds no forced labor", refs := [⟨UsLaw.Usc.T22.«s9241a», "a", some 0⟩], quote := "shall not apply if the Commissioner" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s9241b : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9241b»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9241b», "a", some 0⟩, rules := [{ kind := .duty, who := "President", what := "designate identified persons employing North Korean labor", exc := ["provided in subsection (c)"], refs := [⟨UsLaw.Usc.T22.«s9241b», "b", some 1⟩, ⟨UsLaw.Usc.T22.«s9241b», "c", some 4⟩], quote := "shall designate any person identified" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9241b», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9241b», "b/1", some 2⟩, rules := [{ kind := .duty, who := "President", what := "impose property blocking sanctions on persons designated under subsection (a)", refs := [⟨UsLaw.Usc.T22.«s9241b», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s9241b», "b/2", some 3⟩], quote := "shall impose the sanctions described" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9241b», "b/2", some 3⟩, rules := [{ kind := .effect, who := "property of designated person", what := "blocked under IEEPA if within US or US person control", refs := [⟨UsLaw.Usc.T22.«s9241b», "a", some 0⟩], quote := "block and prohibit all transactions in" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9241b», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9241b», "c/1", some 5⟩, rules := [{ kind := .prohibition, who := "President", what := "designate person if certified that wages and conditions meet standards", refs := [⟨UsLaw.Usc.T22.«s9241b», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s9241b», "c/1/A", some 6⟩, ⟨UsLaw.Usc.T22.«s9241b», "c/1/B", some 7⟩, ⟨UsLaw.Usc.T22.«s9241b», "c/1/C", some 8⟩], quote := "A person may not be designated" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9241b», "c/1/A", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9241b», "c/1/B", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9241b», "c/1/C", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9241b», "c/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9241b», "c/2/A", some 10⟩, rules := [{ kind := .duty, who := "President", what := "transmit recertification stating conditions continue to be met", when := "<= 180 days after initial certification and every 180 days thereafter", refs := [⟨UsLaw.Usc.T22.«s9241b», "c/1", some 5⟩], quote := "transmit a recertification stating that the" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9241b», "c/2/B", some 11⟩, rules := [{ kind := .duty, who := "President", what := "impose sanctions under subsection (b) if recertification cannot be transmitted", refs := [⟨UsLaw.Usc.T22.«s9241b», "b", some 1⟩, ⟨UsLaw.Usc.T22.«s9241b», "c/1", some 5⟩], quote := "impose the sanctions described in subsection" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s9242 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9242»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9242», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "submit report describing each political prison camp in North Korea", refs := [⟨UsLaw.Usc.T22.«s9242», "a/1", some 1⟩, ⟨UsLaw.Usc.T22.«s9242», "a/2", some 2⟩, ⟨UsLaw.Usc.T22.«s9242», "a/3", some 3⟩, ⟨UsLaw.Usc.T22.«s9242», "a/4", some 4⟩, ⟨UsLaw.Usc.T22.«s9242», "a/5", some 5⟩, ⟨UsLaw.Usc.T22.«s9242», "a/6", some 6⟩, ⟨UsLaw.Usc.T22.«s9242», "a/7", some 7⟩], quote := "shall submit to the appropriate congressional" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9242», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9242», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9242», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9242», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9242», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9242», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9242», "a/7", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9242», "b", some 8⟩, rules := [{ kind := .permission, who := "Secretary of State", what := "include prison camps report in first post-enactment human rights report", refs := [⟨UsLaw.Usc.T22.«s9242», "a", some 0⟩], quote := "may be included in the first" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s9243 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9243»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9243», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9243», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9243», "a/1/A", some 2⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "submit report identifying persons responsible for human rights abuses", refs := [⟨UsLaw.Usc.T22.«s9243», "a/1", some 1⟩], quote := "identifies each person the Secretary determines" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9243», "a/1/B", some 3⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "submit report describing human rights abuses or censorship", refs := [⟨UsLaw.Usc.T22.«s9243», "a/1", some 1⟩], quote := "describes serious human rights abuses or censorship" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9243», "a/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9243», "a/2/A", some 5⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "give due consideration to UN Commission of Inquiry findings", refs := [⟨UsLaw.Usc.T22.«s9243», "a/1", some 1⟩], quote := "give due consideration to the findings" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9243», "a/2/B", some 6⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "make specific findings regarding responsibility of Kim Jong Un", refs := [⟨UsLaw.Usc.T22.«s9243», "a/1", some 1⟩], quote := "make specific findings with respect to" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9243», "a/3", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9243», "a/3/A", some 8⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "submit report within 120 days and every 180 days", when := "not later than 120 days after February 18, 2016", refs := [⟨UsLaw.Usc.T22.«s9243», "a/1", some 1⟩], quote := "The report required under paragraph (1) shall" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9243», "a/3/B", some 9⟩, rules := [{ kind := .procedure, who := "Secretary of State", what := "submit report in unclassified form with classified annex permitted", refs := [⟨UsLaw.Usc.T22.«s9243», "a/1", some 1⟩], quote := "The report required under paragraph (1) shall" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9243», "a/3/C", some 10⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "publish unclassified part of report on State Department website", refs := [⟨UsLaw.Usc.T22.«s9243», "a/1", some 1⟩], quote := "publish the unclassified part of the report" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9243», "b", some 11⟩, rules := [{ kind := .duty, who := "President", what := "designate listed persons responsible for censorship or human rights abuses", refs := [⟨UsLaw.Usc.T22.«s9243», "a/1", some 1⟩, ⟨UsLaw.Usc.T22.«s9243», "b/1", some 12⟩, ⟨UsLaw.Usc.T22.«s9243», "b/2", some 13⟩], quote := "The President shall designate under" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9243», "b/1", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9243», "b/2", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9243», "c", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9243», "c/1", some 15⟩, rules := [{ kind := .purpose, who := "President", what := "seek prompt UN Security Council resolution blocking assets", quote := "seek the prompt adoption by the United" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9243», "c/2", some 16⟩, rules := [{ kind := .purpose, who := "President", what := "cooperate with prosecution before international tribunal", refs := [⟨UsLaw.Usc.T22.«s9243», "a/1", some 1⟩], quote := "fully cooperate with the prosecution of any" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s9251 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9251»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9251», "a", some 0⟩, rules := [{ kind := .power, who := "President", what := "suspend sanctions required under subchapters I, II, or III", cond := ["President certifies North Korea made progress toward conditions"], amt := "up to 1 year", refs := [⟨UsLaw.Usc.T22.«s9251», "a/1", some 1⟩, ⟨UsLaw.Usc.T22.«s9251», "a/2", some 2⟩, ⟨UsLaw.Usc.T22.«s9251», "a/3", some 3⟩, ⟨UsLaw.Usc.T22.«s9251», "a/4", some 4⟩, ⟨UsLaw.Usc.T22.«s9251», "a/5", some 7⟩, ⟨UsLaw.Usc.T22.«s9251», "a/6", some 8⟩], quote := "may be suspended for up to 1" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9251», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9251», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9251», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9251», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9251», "a/4/A", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9251», "a/4/B", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9251», "a/5", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9251», "a/6", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9251», "b", some 9⟩, rules := [{ kind := .power, who := "President", what := "renew suspension for additional consecutive 180-day periods", cond := ["President certifies continued compliance during previous year"], amt := "180-day periods", refs := [⟨UsLaw.Usc.T22.«s9251», "a", some 0⟩], quote := "The suspension described in subsection (a) may" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s9252 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9252»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9252», "", none⟩, rules := [{ kind := .effect, who := "sanctions or other measures required under subchapter I, II, or III", what := "terminate upon President determining and certifying North Korea fulfilled requirements", refs := [⟨UsLaw.Usc.T22.«s9252», "1", some 0⟩, ⟨UsLaw.Usc.T22.«s9252», "2", some 1⟩], quote := "shall terminate on the date on which" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9252», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9252», "2", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9252», "2/A", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9252», "2/B", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9252», "2/C", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9252», "2/D", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9252», "2/E", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9252», "2/E/i", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9252», "2/E/ii", some 8⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s9254 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9254»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9254», "a", some 0⟩, rules := [{ kind := .power, who := "President", what := "promulgate rules and regulations necessary to carry out chapter", quote := "authorized to promulgate such rules and regulations" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9254», "b", some 1⟩, rules := [{ kind := .other, who := "President", what := "authority to designate or sanction persons under IEEPA not limited", quote := "Nothing in this chapter, or in any" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s9255 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9255»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9255», "", none⟩, rules := [{ kind := .permission, who := "any reporting entity", what := "consolidate required reports with same submission unit into single report", quote := "may be consolidated into a single report" }] }],
+    worded := [none] }
+
+noncomputable def c_s9261 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9261»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9261», "", none⟩, rules := [{ kind := .definition, who := "applicable Executive order, applicable United Nations Security Council resolution, appropriate congressional committees, Government of North Korea, North Korea, North Korean financial institution, North Korean person", what := "meanings given those terms in referenced law", scope := "this subtitle", quote := "have the meanings given those terms in" }] }],
+    worded := [none] }
+
+noncomputable def c_s9265 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9265»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9265», "", none⟩, rules := [{ kind := .duty, who := "President", what := "notify appropriate congressional committees of intent to terminate or suspend", when := "Before taking any action to terminate or suspend", scope := "this subtitle", quote := "the President shall notify the appropriate congressional" }] }],
+    worded := [none] }
+
+noncomputable def c_s9265a : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9265a»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9265a», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9265a», "a/1", some 1⟩, rules := [{ kind := .duty, who := "President", what := "submit report on licensing system for covered regulatory provisions", when := "not later than 180 days after December 20, 2019, and every 180 days thereafter", refs := [⟨UsLaw.Usc.T22.«s9265a», "a/2", some 4⟩, ⟨UsLaw.Usc.T22.«s9265a», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T22.«s9265a», "a/1/B", some 3⟩], quote := "the President shall submit to the committees" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9265a», "a/1/A", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9265a», "a/1/B", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9265a», "a/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9265a», "a/2/A", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9265a», "a/2/B", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9265a», "b", some 7⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "expeditiously provide copy of identified license upon request", cond := ["appropriate Member of Congress requests within 30 days"], when := "not later than 30 days after submission", refs := [⟨UsLaw.Usc.T22.«s9265a», "a/1", some 1⟩, ⟨UsLaw.Usc.T22.«s9265a», "d/1", some 10⟩], quote := "The Secretary of the Treasury shall expeditiously" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9265a», "c", some 8⟩, rules := [{ kind := .procedure, who := "President, Secretary of the Treasury", what := "submit reports and license copies unclassified with classified annex permitted", refs := [⟨UsLaw.Usc.T22.«s9265a», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s9265a», "b", some 7⟩], quote := "Each report required by subsection (a), and" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9265a», "d", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9265a», "d/1", some 10⟩, rules := [{ kind := .definition, who := "appropriate Member of Congress", what := "chairman or ranking member of specified congressional committees", refs := [⟨UsLaw.Usc.T22.«s9265a», "d/1/A", some 11⟩, ⟨UsLaw.Usc.T22.«s9265a», "d/1/B", some 12⟩], quote := "The term “appropriate Member of Congress” means" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9265a», "d/1/A", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9265a», "d/1/B", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9265a», "d/2", some 13⟩, rules := [{ kind := .definition, who := "covered regulatory provision", what := "specified CFR provisions as in effect on December 19, 2019", refs := [⟨UsLaw.Usc.T22.«s9265a», "d/2/A", some 14⟩, ⟨UsLaw.Usc.T22.«s9265a», "d/2/B", some 15⟩, ⟨UsLaw.Usc.T22.«s9265a», "d/2/C", some 16⟩], quote := "The term “covered regulatory provision” means any" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9265a», "d/2/A", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9265a», "d/2/B", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9265a», "d/2/C", some 16⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s9269 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9269»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9269», "", none⟩, rules := [{ kind := .duty, who := "President", what := "prescribe rules and regulations necessary to carry out subtitle", scope := "this subtitle", quote := "The President shall prescribe such rules and" }] }],
+    worded := [none] }
+
+noncomputable def c_s9269a : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9269a»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9269a», "a", some 0⟩, rules := [{ kind := .permission, who := "any reporting entity", what := "consolidate reports with same unit of time into single report", scope := "this subtitle", refs := [⟨UsLaw.Usc.T22.«s9269a», "b", some 1⟩], quote := "may be consolidated into a single report" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9269a», "b", some 1⟩, rules := [{ kind := .duty, who := "any reporting entity", what := "include all required information in consolidated reports", scope := "this subtitle", refs := [⟨UsLaw.Usc.T22.«s9269a», "a", some 0⟩], quote := "Any reports consolidated under subsection (a) shall" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s9269b : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9269b»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9269b», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9269b», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9269b», "b/1", some 2⟩, rules := [{ kind := .power, who := "President", what := "suspend application of subtitle provisions for renewable 180-day periods", cond := ["President submits required certification before suspension takes effect"], amt := "not more than 180 days each", scope := "this subtitle", refs := [⟨UsLaw.Usc.T22.«s9269b», "b/1/A", some 3⟩, ⟨UsLaw.Usc.T22.«s9269b», "b/1/B", some 8⟩], quote := "the President may suspend the application of" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9269b», "b/1/A", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9269b», "b/1/A/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9269b», "b/1/A/i/I", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9269b», "b/1/A/i/II", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9269b», "b/1/A/ii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9269b», "b/1/B", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9269b», "b/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9269b», "c", some 10⟩, rules := [{ kind := .effect, who := "sanctions under this subtitle", what := "terminate on date President makes specified certification", scope := "this subtitle", quote := "shall terminate on the date on which" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s9269c : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9269c»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9269c», "a", some 0⟩, rules := [{ kind := .permission, who := "Secretary of the Treasury", what := "submit classified or protected information to court ex parte and in camera", cond := ["court reviews finding, prohibition, condition, or penalty"], scope := "this subtitle", quote := "may submit such information to the court" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9269c», "b", some 1⟩, rules := [{ kind := .other, who := "any person", what := "judicial review of finding, prohibition, condition, or penalty not conferred", scope := "this subtitle", quote := "Nothing in this section shall be construed" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s9269d : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9269d»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9269d», "a", some 0⟩, rules := [{ kind := .exemption, who := "sanctions authorities and requirements under subtitle", what := "exclude authority or requirement to impose sanctions on importing goods", scope := "this subtitle", refs := [⟨UsLaw.Usc.T22.«s9269d», "b", some 1⟩], quote := "shall not include the authority or requirement" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9269d», "b", some 1⟩, rules := [{ kind := .definition, who := "good", what := "any article, substance, material, supply, or product excluding technical data", quote := "the term “good” means any article" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s9301 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9301»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9301», "", none⟩, rules := [{ kind := .purpose, who := "Congress", what := "comprehensive food security approach should respond to emergencies and address malnutrition", quote := "Congress finds that a comprehensive approach to" }] }],
+    worded := [none] }
+
+noncomputable def c_s9302 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9302»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9302», "a", some 0⟩, rules := [{ kind := .purpose, who := "United States", what := "promote global food security, resilience, and nutrition", refs := [⟨UsLaw.Usc.T22.«s9302», "a/1", some 1⟩, ⟨UsLaw.Usc.T22.«s9302», "a/2", some 2⟩, ⟨UsLaw.Usc.T22.«s9302», "a/3", some 3⟩, ⟨UsLaw.Usc.T22.«s9302», "a/4", some 8⟩, ⟨UsLaw.Usc.T22.«s9302», "a/5", some 9⟩, ⟨UsLaw.Usc.T22.«s9302», "a/6", some 10⟩, ⟨UsLaw.Usc.T22.«s9302», "a/7", some 11⟩, ⟨UsLaw.Usc.T22.«s9302», "a/8", some 12⟩, ⟨UsLaw.Usc.T22.«s9302», "a/9", some 13⟩], quote := "It is in the national interest of" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9302», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9302», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9302», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9302», "a/3/A", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9302», "a/3/B", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9302», "a/3/C", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9302», "a/3/D", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9302», "a/4", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9302», "a/5", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9302», "a/6", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9302», "a/7", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9302», "a/8", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9302», "a/9", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9302», "b", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9302», "b/1", some 15⟩, rules := [{ kind := .purpose, who := "President", what := "coordinate efforts of relevant departments and agencies", quote := "coordinate, through a whole-of-government approach, the" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9302», "b/2", some 16⟩, rules := [{ kind := .purpose, who := "President", what := "utilize unique capabilities of departments and agencies and leverage stakeholders", quote := "seek to fully utilize the unique capabilities" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9302», "b/3", some 17⟩, rules := [{ kind := .purpose, who := "President", what := "utilize open and streamlined solicitations for implementing partners", quote := "utilize open and streamlined solicitations to allow" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s9303 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9303»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9303», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9303», "1", some 0⟩, rules := [{ kind := .definition, who := "appropriate congressional committees", what := "specified committees of Senate and House of Representatives", refs := [⟨UsLaw.Usc.T22.«s9303», "1/A", some 1⟩, ⟨UsLaw.Usc.T22.«s9303», "1/B", some 2⟩, ⟨UsLaw.Usc.T22.«s9303», "1/C", some 3⟩, ⟨UsLaw.Usc.T22.«s9303», "1/D", some 4⟩, ⟨UsLaw.Usc.T22.«s9303», "1/E", some 5⟩, ⟨UsLaw.Usc.T22.«s9303», "1/F", some 6⟩], quote := "The term “appropriate congressional committees” means" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9303», "1/A", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9303», "1/B", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9303», "1/C", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9303», "1/D", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9303», "1/E", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9303», "1/F", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9303», "2", some 7⟩, rules := [{ kind := .definition, who := "Feed the Future Innovation Labs", what := "university-led research partnerships advancing solutions to hunger, poverty, and malnutrition", quote := "The term “Feed the Future Innovation" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9303», "3", some 8⟩, rules := [{ kind := .definition, who := "food and nutrition security", what := "access to, availability, utilization, and stability of sufficient food", quote := "The term “food and nutrition security”" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9303», "4", some 9⟩, rules := [{ kind := .definition, who := "food system", what := "interrelated components of people, behaviors, relationships, and goods interacting across food", quote := "The term “food system” means the" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9303», "5", some 10⟩, rules := [{ kind := .definition, who := "Global Food Security Strategy", what := "strategy developed and implemented pursuant to referenced law", quote := "The term “Global Food Security Strategy”" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9303», "6", some 11⟩, rules := [{ kind := .definition, who := "key stakeholders", what := "actors engaged in advancing global food security programs and objectives", refs := [⟨UsLaw.Usc.T22.«s9303», "6/A", some 12⟩, ⟨UsLaw.Usc.T22.«s9303», "6/B", some 13⟩, ⟨UsLaw.Usc.T22.«s9303», "6/C", some 14⟩, ⟨UsLaw.Usc.T22.«s9303», "6/D", some 15⟩, ⟨UsLaw.Usc.T22.«s9303», "6/E", some 16⟩, ⟨UsLaw.Usc.T22.«s9303», "6/F", some 17⟩, ⟨UsLaw.Usc.T22.«s9303», "6/G", some 18⟩, ⟨UsLaw.Usc.T22.«s9303», "6/H", some 19⟩, ⟨UsLaw.Usc.T22.«s9303», "6/I", some 20⟩], quote := "The term “key stakeholders” means actors" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9303», "6/A", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9303», "6/B", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9303», "6/C", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9303», "6/D", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9303», "6/E", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9303», "6/F", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9303», "6/G", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9303», "6/H", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9303», "6/I", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9303», "7", some 21⟩, rules := [{ kind := .definition, who := "malnutrition", what := "poor nutritional status caused by nutritional deficiency or excess", quote := "The term “malnutrition” means poor nutritional" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9303», "8", some 22⟩, rules := [{ kind := .definition, who := "relevant Federal departments and agencies", what := "specified Federal departments, agencies, corporations, foundations, and Presidentially specified entities", quote := "The term “relevant Federal departments and" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9303», "9", some 23⟩, rules := [{ kind := .definition, who := "resilience", what := "ability of people, communities, and systems to mitigate shocks and stresses", quote := "The term “resilience” means the ability" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9303», "10", some 24⟩, rules := [{ kind := .definition, who := "small-scale producer", what := "farmers, pastoralists, foresters, and artisanal fishers with low asset base", quote := "The term “small-scale producer” means farmers" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9303», "11", some 25⟩, rules := [{ kind := .definition, who := "stunting", what := "condition measured by height-to-age ratio more than 2 standard deviations below median", refs := [⟨UsLaw.Usc.T22.«s9303», "11/A", some 26⟩, ⟨UsLaw.Usc.T22.«s9303», "11/B", some 27⟩, ⟨UsLaw.Usc.T22.«s9303», "11/C", some 28⟩, ⟨UsLaw.Usc.T22.«s9303», "11/D", some 29⟩, ⟨UsLaw.Usc.T22.«s9303», "11/E", some 30⟩], quote := "The term “stunting” refers to a" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9303», "11/A", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9303», "11/B", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9303», "11/C", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9303», "11/D", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9303», "11/E", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9303», "12", some 31⟩, rules := [{ kind := .definition, who := "sustainable", what := "ability of beneficiary to maintain programs and outcomes over time", quote := "The term “sustainable” means the ability" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9303», "13", some 32⟩, rules := [{ kind := .definition, who := "target country", what := "developing country selected to participate in food and nutrition security programs", quote := "The term “target country” means a" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9303», "14", some 33⟩, rules := [{ kind := .definition, who := "wasting", what := "life-threatening condition from poor nutrient intake or disease causing rapid deterioration", refs := [⟨UsLaw.Usc.T22.«s9303», "14/A", some 34⟩, ⟨UsLaw.Usc.T22.«s9303», "14/B", some 35⟩], quote := "The term “wasting” means—" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9303», "14/A", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9303», "14/B", some 35⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35] }
+
+noncomputable def c_s9304 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9304»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9304», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9304», "a/1", some 1⟩, rules := [{ kind := .duty, who := "President", what := "set specific goals and plans reflecting international best practices", refs := [⟨UsLaw.Usc.T22.«s9304», "a", some 0⟩], quote := "set specific and measurable goals, benchmarks" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9304», "a/2", some 2⟩, rules := [{ kind := .duty, who := "President", what := "establish clear selection criteria for target beneficiaries", refs := [⟨UsLaw.Usc.T22.«s9304», "a", some 0⟩], quote := "establish clear and transparent selection criteria" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9304», "a/3", some 3⟩, rules := [{ kind := .duty, who := "President", what := "describe methodology and criteria for selecting target countries", refs := [⟨UsLaw.Usc.T22.«s9304», "a", some 0⟩], quote := "describe the methodology and criteria" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9304», "a/4", some 4⟩, rules := [{ kind := .duty, who := "President", what := "support and align with partner country-led food security plans", refs := [⟨UsLaw.Usc.T22.«s9304», "a", some 0⟩], quote := "support and be aligned with partner" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9304», "a/5", some 5⟩, rules := [{ kind := .duty, who := "President", what := "support locally-led inclusive agricultural and food systems development", refs := [⟨UsLaw.Usc.T22.«s9304», "a", some 0⟩], quote := "support the locally-led and inclusive development" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9304», "a/6", some 6⟩, rules := [{ kind := .duty, who := "President", what := "support improvement of nutritional status of women and children", refs := [⟨UsLaw.Usc.T22.«s9304», "a", some 0⟩], quote := "support improvement of the nutritional status" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9304», "a/7", some 7⟩, rules := [{ kind := .duty, who := "President", what := "facilitate communication and collaboration among local stakeholders", refs := [⟨UsLaw.Usc.T22.«s9304», "a", some 0⟩], quote := "facilitate communication and collaboration, as appropriate" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9304», "a/8", some 8⟩, rules := [{ kind := .duty, who := "President", what := "support long-term impact by building local organizational capacity", refs := [⟨UsLaw.Usc.T22.«s9304», "a", some 0⟩], quote := "support long-term impact by building the" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9304», "a/9", some 9⟩, rules := [{ kind := .duty, who := "President", what := "coordinate with strategies ensuring vulnerable populations can adapt", refs := [⟨UsLaw.Usc.T22.«s9304», "a", some 0⟩], quote := "coordinate with and complement relevant strategies" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9304», "a/10", some 10⟩, rules := [{ kind := .duty, who := "President", what := "develop community resilience and adaptation strategies to disasters", refs := [⟨UsLaw.Usc.T22.«s9304», "a", some 0⟩], quote := "develop community and producer resilience and" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9304», "a/11", some 11⟩, rules := [{ kind := .duty, who := "President", what := "harness science, technology, and innovation in food security strategy", refs := [⟨UsLaw.Usc.T22.«s9304», "a", some 0⟩], quote := "harness science, technology, and innovation" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9304», "a/12", some 12⟩, rules := [{ kind := .duty, who := "President", what := "use evidence-based best practices to identify and mitigate risks", refs := [⟨UsLaw.Usc.T22.«s9304», "a", some 0⟩], quote := "use evidenced-based best practices, including scientific" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9304», "a/13", some 13⟩, rules := [{ kind := .duty, who := "President", what := "ensure scientific forecasting data is accessible to affected communities", refs := [⟨UsLaw.Usc.T22.«s9304», "a", some 0⟩], quote := "ensure scientific and forecasting data is" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9304», "a/14", some 14⟩, rules := [{ kind := .duty, who := "President", what := "integrate agricultural activities near parks into wildlife conservation efforts", refs := [⟨UsLaw.Usc.T22.«s9304», "a", some 0⟩], quote := "integrate agricultural development activities among food" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9304», "a/15", some 15⟩, rules := [{ kind := .duty, who := "President", what := "leverage resources and expertise through partnerships", refs := [⟨UsLaw.Usc.T22.«s9304», "a", some 0⟩], quote := "leverage resources and expertise through partnerships" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9304», "a/16", some 16⟩, rules := [{ kind := .duty, who := "President", what := "strengthen collaboration between US universities and target country institutions", refs := [⟨UsLaw.Usc.T22.«s9304», "a", some 0⟩], quote := "strengthen and expand collaboration and coordination" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9304», "a/17", some 17⟩, rules := [{ kind := .duty, who := "President", what := "seek to ensure target countries respect local land tenure", refs := [⟨UsLaw.Usc.T22.«s9304», "a", some 0⟩], quote := "seek to ensure that target countries" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9304», "a/18", some 18⟩, rules := [{ kind := .duty, who := "President", what := "include criteria and methodologies for graduating target countries", refs := [⟨UsLaw.Usc.T22.«s9304», "a", some 0⟩], quote := "include criteria and methodologies for graduating" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9304», "a/19", some 19⟩, rules := [{ kind := .duty, who := "President", what := "improve efficiency and resilience of agricultural production", refs := [⟨UsLaw.Usc.T22.«s9304», "a", some 0⟩], quote := "improve the efficiency and resilience of" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9304», "a/20", some 20⟩, rules := [{ kind := .duty, who := "President", what := "ensure food security investments integrate natural resource management", refs := [⟨UsLaw.Usc.T22.«s9304», "a", some 0⟩], quote := "ensure investments in food and nutrition" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9304», "a/21", some 21⟩, rules := [{ kind := .duty, who := "President", what := "periodically update strategy reflecting learning and best practices", refs := [⟨UsLaw.Usc.T22.«s9304», "a", some 0⟩], quote := "be periodically updated in a manner" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9304», "a/22", some 22⟩, rules := [{ kind := .duty, who := "President", what := "demonstrably support US national security and economic interests", refs := [⟨UsLaw.Usc.T22.«s9304», "a", some 0⟩], quote := "demonstrably support the United States national" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9304», "b", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9304», "b/1", some 24⟩, rules := [{ kind := .duty, who := "President", what := "establish monitoring, coherence, and coordination across relevant agencies", refs := [⟨UsLaw.Usc.T22.«s9304», "b", some 23⟩], quote := "establishing monitoring and evaluation systems, coherence" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9304», "b/2", some 25⟩, rules := [{ kind := .duty, who := "President", what := "establish linkages with other relevant federal initiatives and strategies", refs := [⟨UsLaw.Usc.T22.«s9304», "b", some 23⟩], quote := "establishing linkages with other initiatives and" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9304», "b/3", some 26⟩, rules := [{ kind := .duty, who := "President", what := "establish platforms for consultation with stakeholders and congressional committees", refs := [⟨UsLaw.Usc.T22.«s9304», "b", some 23⟩], quote := "establishing platforms for regular consultation and" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9304», "c", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9304», "c/1", some 28⟩, rules := [{ kind := .duty, who := "President", what := "submit Global Food Security Strategy to congressional committees", when := "by October 1, 2016", refs := [⟨UsLaw.Usc.T22.«s9304», "c/2", some 29⟩], quote := "submit to the appropriate congressional committees" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9304», "c/2", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9304», "c/2/A", some 30⟩, rules := [{ kind := .duty, who := "relevant Federal department and agency", what := "include anticipated contributions to implement Global Food Security Strategy", refs := [⟨UsLaw.Usc.T22.«s9304», "c/2", some 29⟩], quote := "the anticipated contributions of the department" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9304», "c/2/B", some 31⟩, rules := [{ kind := .duty, who := "relevant Federal department and agency", what := "include efforts ensuring activities achieve maximum long-term impact", refs := [⟨UsLaw.Usc.T22.«s9304», "c/2", some 29⟩], quote := "the efforts of the department or" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9304», "d", some 32⟩, rules := [{ kind := .duty, who := "President", what := "submit updates to strategy and agency plans to committees", when := "quinquennially through fiscal year 2030", refs := [⟨UsLaw.Usc.T22.«s9304», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s9304», "c/2", some 29⟩], quote := "submit to the appropriate congressional committees" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32] }
+
+noncomputable def c_s9305 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9305»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9305», "a", some 0⟩, rules := [{ kind := .power, who := "President", what := "carry out specified foreign assistance activities to address food shortages", quote := "authorized to carry out activities pursuant" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9305», "b", some 1⟩, rules := [{ kind := .appropriation, who := "Secretary of State and USAID Administrator", what := "Global Food Security Strategy portions for State and USAID", when := "fiscal years 2024 through 2028", amt := "$1,200,000,000 annually", quote := "authorized to be appropriated to the" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9305», "c", some 2⟩, rules := [{ kind := .duty, who := "President", what := "seek to ensure assistance is provided under accountability system", quote := "seek to ensure that assistance to implement" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s9306 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9306»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9306», "", none⟩, rules := [{ kind := .purpose, who := "United States", what := "leverage humanitarian resources to mitigate disaster effects through innovative aid", quote := "It shall be the policy of" }] }],
+    worded := [none] }
+
+noncomputable def c_s9307 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9307»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9307», "a", some 0⟩, rules := [{ kind := .duty, who := "President", what := "submit annual Global Food Security Strategy implementation report", when := "annually for fiscal years through 2028", refs := [⟨UsLaw.Usc.T22.«s9307», "a/1", some 1⟩, ⟨UsLaw.Usc.T22.«s9307», "a/2", some 2⟩, ⟨UsLaw.Usc.T22.«s9307», "a/3", some 3⟩, ⟨UsLaw.Usc.T22.«s9307», "a/4", some 4⟩, ⟨UsLaw.Usc.T22.«s9307», "a/5", some 5⟩, ⟨UsLaw.Usc.T22.«s9307», "a/6", some 6⟩, ⟨UsLaw.Usc.T22.«s9307», "a/7", some 7⟩, ⟨UsLaw.Usc.T22.«s9307», "a/8", some 8⟩, ⟨UsLaw.Usc.T22.«s9307», "a/9", some 9⟩, ⟨UsLaw.Usc.T22.«s9307», "a/10", some 10⟩, ⟨UsLaw.Usc.T22.«s9307», "a/11", some 11⟩, ⟨UsLaw.Usc.T22.«s9307», "a/12", some 12⟩, ⟨UsLaw.Usc.T22.«s9307», "a/13", some 13⟩, ⟨UsLaw.Usc.T22.«s9307», "a/14", some 14⟩, ⟨UsLaw.Usc.T22.«s9307», "a/15", some 15⟩, ⟨UsLaw.Usc.T22.«s9307», "a/16", some 16⟩, ⟨UsLaw.Usc.T22.«s9307», "a/17", some 17⟩, ⟨UsLaw.Usc.T22.«s9307», "a/18", some 18⟩], quote := "submit to the appropriate congressional committees" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9307», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9307», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9307», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9307», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9307», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9307», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9307», "a/7", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9307», "a/8", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9307», "a/9", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9307», "a/10", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9307», "a/11", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9307», "a/12", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9307», "a/13", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9307», "a/14", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9307», "a/15", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9307», "a/16", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9307», "a/17", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9307», "a/18", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9307», "b", some 19⟩, rules := [{ kind := .duty, who := "Director of the Office of Management and Budget", what := "submit global food security crosscut report to congressional committees", when := "within 120 days after budget submission", refs := [⟨UsLaw.Usc.T22.«s9307», "b/1", some 20⟩, ⟨UsLaw.Usc.T22.«s9307», "b/2", some 23⟩, ⟨UsLaw.Usc.T22.«s9307», "b/3", some 24⟩], quote := "submit to the appropriate congressional committees" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9307», "b/1", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9307», "b/1/A", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9307», "b/1/B", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9307», "b/2", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9307», "b/3", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9307», "c", some 25⟩, rules := [{ kind := .duty, who := "United States Agency for International Development", what := "make reports available on public website in machine-readable format", refs := [⟨UsLaw.Usc.T22.«s9307», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s9307», "b", some 19⟩], quote := "shall be made available on the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
+
+noncomputable def c_s9308 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9308»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9308», "a", some 0⟩, rules := [{ kind := .effect, who := "relevant Federal departments and agencies", what := "authority to carry out specified programs is not superseded", refs := [⟨UsLaw.Usc.T22.«s9308», "b", some 1⟩], quote := "Nothing in the Global Food Security" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9308», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9308», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9308», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9308», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9308», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9308», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9308», "b/6", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9308», "b/7", some 8⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s9401 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9401»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9401», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9401», "1", some 0⟩, rules := [{ kind := .definition, who := "act of international terrorism", what := "meaning given in section 14 of Iran Sanctions Act", quote := "has the meaning given that term" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9401», "2", some 1⟩, rules := [{ kind := .definition, who := "appropriate congressional committees", what := "meaning given in section 14 of Iran Sanctions Act", quote := "has the meaning given that term" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9401», "3", some 2⟩, rules := [{ kind := .definition, who := "foreign person", what := "person that is not a United States person", refs := [⟨UsLaw.Usc.T22.«s9401», "7", some 8⟩], quote := "means a person that is not" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9401», "4", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9401», "4/A", some 4⟩, rules := [{ kind := .definition, who := "Iranian person", what := "citizen or national of Iran", quote := "an individual who is a citizen" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9401», "4/B", some 5⟩, rules := [{ kind := .definition, who := "Iranian person", what := "entity organized under Iranian law or subject to Iranian jurisdiction", quote := "an entity organized under the laws" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9401», "5", some 6⟩, rules := [{ kind := .definition, who := "IRGC", what := "Iran’s Islamic Revolutionary Guard Corps", quote := "means Iran’s Islamic Revolutionary Guard Corps" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9401», "6", some 7⟩, rules := [{ kind := .definition, who := "knowingly", what := "meaning given in section 14 of Iran Sanctions Act", quote := "has the meaning given that term" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9401», "7", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9401», "7/A", some 9⟩, rules := [{ kind := .definition, who := "United States person", what := "citizen or alien lawfully admitted for permanent residence", quote := "a United States citizen or an" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9401», "7/B", some 10⟩, rules := [{ kind := .definition, who := "United States person", what := "entity organized under laws of United States or US jurisdiction", quote := "an entity organized under the laws" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s9402 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9402»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9402», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of State, Secretary of Defense, Secretary of the Treasury, and DNI", what := "develop and submit strategy deterring conventional and asymmetric Iranian threats", when := "within 180 days of August 2, 2017, and biennially thereafter", refs := [⟨UsLaw.Usc.T22.«s9402», "b", some 1⟩, ⟨UsLaw.Usc.T22.«s9402», "c", some 18⟩, ⟨UsLaw.Usc.T22.«s9402», "d", some 19⟩], quote := "jointly develop and submit to the" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9402», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9402», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9402», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9402», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9402», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9402», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9402», "b/5/A", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9402», "b/5/B", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9402», "b/5/C", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9402», "b/5/D", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9402», "b/6", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9402», "b/6/A", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9402», "b/6/B", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9402», "b/6/C", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9402», "b/6/D", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9402», "b/6/D/i", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9402», "b/6/D/ii", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9402», "c", some 18⟩, rules := [{ kind := .permission, who := "Secretary of State, Secretary of Defense, Secretary of the Treasury, and DNI", what := "include a classified annex in the strategy", refs := [⟨UsLaw.Usc.T22.«s9402», "a", some 0⟩], quote := "may include a classified annex" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9402», "d", some 19⟩, rules := [{ kind := .definition, who := "appropriate congressional committees and leadership", what := "specified Senate and House committees and congressional leadership", refs := [⟨UsLaw.Usc.T22.«s9402», "d/1", some 20⟩, ⟨UsLaw.Usc.T22.«s9402», "d/2", some 21⟩], quote := "means—" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9402», "d/1", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9402», "d/2", some 21⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
+
+noncomputable def c_s9403 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9403»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9403», "a", some 0⟩, rules := [{ kind := .purpose, who := "Congress", what := "Secretaries should continue to implement Executive Order 13382", quote := "sense of Congress that the Secretary" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9403», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9403», "b/1", some 2⟩, rules := [{ kind := .duty, who := "President", what := "impose sanctions on person contributing to Iran ballistic missile program", when := "on or after August 2, 2017", refs := [⟨UsLaw.Usc.T22.«s9403», "c", some 8⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9403», "b/2", some 3⟩, rules := [{ kind := .duty, who := "President", what := "impose sanctions on successor entity", when := "on or after August 2, 2017", refs := [⟨UsLaw.Usc.T22.«s9403», "b/1", some 2⟩, ⟨UsLaw.Usc.T22.«s9403», "c", some 8⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9403», "b/3", some 4⟩, rules := [{ kind := .duty, who := "President", what := "impose sanctions on controlling or owned entity", when := "on or after August 2, 2017", refs := [⟨UsLaw.Usc.T22.«s9403», "b/1", some 2⟩, ⟨UsLaw.Usc.T22.«s9403», "c", some 8⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9403», "b/4", some 5⟩, rules := [{ kind := .duty, who := "President", what := "impose sanctions on entity evading paragraph 3 sanctions", when := "on or after August 2, 2017", refs := [⟨UsLaw.Usc.T22.«s9403», "b/3", some 4⟩, ⟨UsLaw.Usc.T22.«s9403», "c", some 8⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9403», "b/5", some 6⟩, rules := [{ kind := .duty, who := "President", what := "impose sanctions on person acting for specified persons", when := "on or after August 2, 2017", refs := [⟨UsLaw.Usc.T22.«s9403», "b/1", some 2⟩, ⟨UsLaw.Usc.T22.«s9403», "b/2", some 3⟩, ⟨UsLaw.Usc.T22.«s9403», "b/3", some 4⟩, ⟨UsLaw.Usc.T22.«s9403», "b/4", some 5⟩, ⟨UsLaw.Usc.T22.«s9403», "c", some 8⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9403», "b/6", some 7⟩, rules := [{ kind := .duty, who := "President", what := "impose sanctions on person supporting specified persons", when := "on or after August 2, 2017", refs := [⟨UsLaw.Usc.T22.«s9403», "b/1", some 2⟩, ⟨UsLaw.Usc.T22.«s9403», "b/2", some 3⟩, ⟨UsLaw.Usc.T22.«s9403», "b/3", some 4⟩, ⟨UsLaw.Usc.T22.«s9403», "b/4", some 5⟩, ⟨UsLaw.Usc.T22.«s9403», "b/5", some 6⟩, ⟨UsLaw.Usc.T22.«s9403», "c", some 8⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9403», "c", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9403», "c/1", some 9⟩, rules := [{ kind := .duty, who := "President", what := "block all property transactions of subject person", cond := ["property is or comes within US control"], refs := [⟨UsLaw.Usc.T22.«s9403», "b", some 1⟩], quote := "President shall block, in accordance with" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9403», "c/2", some 10⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "deny visa to alien subject person", refs := [⟨UsLaw.Usc.T22.«s9403», "b", some 1⟩], quote := "Secretary of State shall deny a visa" },
+        { kind := .duty, who := "Secretary of Homeland Security", what := "exclude alien subject person from United States", refs := [⟨UsLaw.Usc.T22.«s9403», "b", some 1⟩], quote := "Secretary of Homeland Security shall exclude" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9403», "d", some 11⟩, rules := [{ kind := .penalty, who := "violator", what := "subject to penalties under IEEPA section 206", refs := [⟨UsLaw.Usc.T22.«s9403», "c/1", some 9⟩], quote := "subject to the penalties set forth" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9403», "e", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9403», "e/1", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9403», "e/1/A", some 14⟩, rules := [{ kind := .duty, who := "President", what := "submit report on person contributing to Iran missile program", when := "within 180 days after August 2, 2017, and every 180 days", refs := [⟨UsLaw.Usc.T22.«s9403», "e/2", some 20⟩], quote := "President shall submit to the appropriate" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9403», "e/1/B", some 15⟩, rules := [{ kind := .duty, who := "President", what := "report on successor entity to reported person", when := "every 180 days", refs := [⟨UsLaw.Usc.T22.«s9403», "e/1/A", some 14⟩, ⟨UsLaw.Usc.T22.«s9403», "e/2", some 20⟩], quote := "is a successor entity to a person" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9403», "e/1/C", some 16⟩, rules := [{ kind := .duty, who := "President", what := "report on controlling or owned entity", when := "every 180 days", refs := [⟨UsLaw.Usc.T22.«s9403», "e/1/A", some 14⟩, ⟨UsLaw.Usc.T22.«s9403», "e/2", some 20⟩], quote := "owns or controls or is owned or controlled" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9403», "e/1/D", some 17⟩, rules := [{ kind := .duty, who := "President", what := "report on entity formed to evade sanctions", when := "every 180 days", refs := [⟨UsLaw.Usc.T22.«s9403», "e/1/C", some 16⟩, ⟨UsLaw.Usc.T22.«s9403», "e/2", some 20⟩], quote := "forms an entity with the purpose" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9403», "e/1/E", some 18⟩, rules := [{ kind := .duty, who := "President", what := "report on person acting for specified persons", when := "every 180 days", refs := [⟨UsLaw.Usc.T22.«s9403», "e/1/A", some 14⟩, ⟨UsLaw.Usc.T22.«s9403», "e/1/B", some 15⟩, ⟨UsLaw.Usc.T22.«s9403», "e/1/C", some 16⟩, ⟨UsLaw.Usc.T22.«s9403», "e/1/D", some 17⟩, ⟨UsLaw.Usc.T22.«s9403», "e/2", some 20⟩], quote := "is acting for or on behalf" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9403», "e/1/F", some 19⟩, rules := [{ kind := .duty, who := "President", what := "report on person supporting material contribution", when := "every 180 days", refs := [⟨UsLaw.Usc.T22.«s9403», "e/1/A", some 14⟩, ⟨UsLaw.Usc.T22.«s9403», "e/1/B", some 15⟩, ⟨UsLaw.Usc.T22.«s9403», "e/1/C", some 16⟩, ⟨UsLaw.Usc.T22.«s9403», "e/1/D", some 17⟩, ⟨UsLaw.Usc.T22.«s9403», "e/1/E", some 18⟩, ⟨UsLaw.Usc.T22.«s9403», "e/2", some 20⟩], quote := "is known or believed to have provided" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9403», "e/2", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9403», "e/2/A", some 21⟩, rules := [{ kind := .definition, who := "period specified", what := "period from January 1, 2016 until submission date", scope := "first report under paragraph (1)", refs := [⟨UsLaw.Usc.T22.«s9403», "e/1", some 13⟩], quote := "period beginning January 1, 2016" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9403», "e/2/B", some 22⟩, rules := [{ kind := .definition, who := "period specified", what := "180-day period preceding report submission", scope := "subsequent reports", refs := [⟨UsLaw.Usc.T22.«s9403», "e/1", some 13⟩], quote := "180-day period preceding the submission" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9403», "e/3", some 23⟩, rules := [{ kind := .procedure, who := "President", what := "submit report unclassified with optional classified annex", refs := [⟨UsLaw.Usc.T22.«s9403», "e/1", some 13⟩], quote := "submitted in unclassified form but may" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
+
+noncomputable def c_s9404 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9404»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9404», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9404», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "findings regarding IRGC sanctions under prior orders and laws", quote := "IRGC is subject to sanctions pursuant" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9404», "a/2", some 2⟩, rules := [{ kind := .purpose, who := "Congress", what := "findings regarding IRGC-QF role in terrorism and designation", quote := "Iranian Revolutionary Guard Corps–Quds Force" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9404», "a/3", some 3⟩, rules := [{ kind := .purpose, who := "Congress", what := "findings regarding IRGC role in destabilization and terrorism", quote := "IRGC, not just the IRGC–QF" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9404», "b", some 4⟩, rules := [{ kind := .duty, who := "President", what := "impose subsection (c) sanctions on IRGC and foreign affiliates", when := "beginning 90 days after August 2, 2017", refs := [⟨UsLaw.Usc.T22.«s9404», "c", some 5⟩], quote := "President shall impose the sanctions described" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9404», "c", some 5⟩, rules := [{ kind := .effect, who := "IRGC and foreign affiliates", what := "subject to Executive Order 13224 sanctions", quote := "sanctions applicable with respect to a foreign" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s9405 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9405»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9405», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9405», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9405», "a/1/A", some 2⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "submit list of persons responsible for human rights violations", when := "within 90 days after August 2, 2017, and annually", quote := "Secretary of State shall submit to the" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9405», "a/1/B", some 3⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "submit list of persons violating rights of human rights advocates", when := "within 90 days after August 2, 2017, and annually", quote := "to obtain, exercise, defend, or promote" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9405», "a/2", some 4⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "submit list of agents of foreign persons committing violations", when := "within 90 days after August 2, 2017, and annually", refs := [⟨UsLaw.Usc.T22.«s9405», "a/1", some 1⟩], quote := "acts as an agent of or on" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9405», "b", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9405», "b/1", some 6⟩, rules := [{ kind := .power, who := "President", what := "block property transactions of person on human rights list", cond := ["property is within US jurisdiction or control"], refs := [⟨UsLaw.Usc.T22.«s9405», "a", some 0⟩], quote := "President may, in accordance with the" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9405», "b/2", some 7⟩, rules := [{ kind := .penalty, who := "violator", what := "subject to penalties under IEEPA section 206", refs := [⟨UsLaw.Usc.T22.«s9405», "b/1", some 6⟩], quote := "subject to the penalties set forth" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s9406 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9406»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9406», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9406», "a/1", some 1⟩, rules := [{ kind := .duty, who := "President", what := "impose sanctions on person transferring arms to or from Iran", exc := ["certified under subsection (d)"], refs := [⟨UsLaw.Usc.T22.«s9406», "b", some 3⟩, ⟨UsLaw.Usc.T22.«s9406», "d", some 7⟩], quote := "President shall impose the sanctions described" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9406», "a/2", some 2⟩, rules := [{ kind := .duty, who := "President", what := "impose sanctions on person providing arms-related training or services", exc := ["certified under subsection (d)"], refs := [⟨UsLaw.Usc.T22.«s9406», "a/1", some 1⟩, ⟨UsLaw.Usc.T22.«s9406», "b", some 3⟩, ⟨UsLaw.Usc.T22.«s9406», "d", some 7⟩], quote := "knowingly provides to Iran any technical" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9406», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9406», "b/1", some 4⟩, rules := [{ kind := .duty, who := "President", what := "block all property transactions of subject person", cond := ["property is or comes within US jurisdiction"], refs := [⟨UsLaw.Usc.T22.«s9406», "a", some 0⟩], quote := "President shall block, in accordance with" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9406», "b/2", some 5⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "deny visa to alien subject person", refs := [⟨UsLaw.Usc.T22.«s9406», "a", some 0⟩], quote := "Secretary of State shall deny a visa" },
+        { kind := .duty, who := "Secretary of Homeland Security", what := "exclude alien subject person from United States", refs := [⟨UsLaw.Usc.T22.«s9406», "a", some 0⟩], quote := "Secretary of Homeland Security shall exclude" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9406», "c", some 6⟩, rules := [{ kind := .penalty, who := "violator", what := "subject to penalties under IEEPA section 206", refs := [⟨UsLaw.Usc.T22.«s9406», "b/1", some 4⟩], quote := "subject to the penalties set forth" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9406», "d", some 7⟩, rules := [{ kind := .exemption, who := "President", what := "need not impose sanctions upon required certifications", refs := [⟨UsLaw.Usc.T22.«s9406», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s9406», "d/1", some 8⟩, ⟨UsLaw.Usc.T22.«s9406», "d/2", some 9⟩, ⟨UsLaw.Usc.T22.«s9406», "d/3", some 10⟩], quote := "President is not required to impose" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9406», "d/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9406», "d/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9406», "d/3", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9406», "e", some 11⟩, rules := [{ kind := .definition, who := "state sponsor of terrorism", what := "country determined by Secretary of State as supporting terrorism", refs := [⟨UsLaw.Usc.T22.«s9406», "e/1", some 12⟩, ⟨UsLaw.Usc.T22.«s9406», "e/2", some 13⟩, ⟨UsLaw.Usc.T22.«s9406», "e/3", some 14⟩, ⟨UsLaw.Usc.T22.«s9406», "e/4", some 15⟩], quote := "country the government of which the" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9406», "e/1", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9406», "e/2", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9406», "e/3", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9406», "e/4", some 15⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s9407 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9407»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9407», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9407», "a/1", some 1⟩, rules := [{ kind := .duty, who := "President", what := "assess specified persons on SDN list regarding Iran activities", when := "not later than 5 years after August 2, 2017", refs := [⟨UsLaw.Usc.T22.«s9407», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T22.«s9407», "a/1/B", some 3⟩], quote := "President shall conduct a review of" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9407», "a/1/A", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9407», "a/1/B", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9407», "a/2", some 4⟩, rules := [{ kind := .duty, who := "President", what := "determine applicability of Executive Order sanctions to reviewed persons", when := "not later than 5 years after August 2, 2017", refs := [⟨UsLaw.Usc.T22.«s9407», "a/2/A", some 5⟩, ⟨UsLaw.Usc.T22.«s9407», "a/2/B", some 6⟩], quote := "determine the applicability of sanctions with" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9407», "a/2/A", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9407», "a/2/B", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9407», "b", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9407», "b/1", some 8⟩, rules := [{ kind := .duty, who := "President", what := "impose sanctions pursuant to applicable Executive order", cond := ["President determines sanctions applicable under subsection (a)"], exc := ["waiver exercised"], refs := [⟨UsLaw.Usc.T22.«s9407», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s9407», "b/2", some 9⟩], quote := "impose sanctions with respect to that" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9407», "b/2", some 9⟩, rules := [{ kind := .permission, who := "President", what := "exercise waiver authority provided under referenced law", cond := ["President determines sanctions applicable under subsection (a)"], refs := [⟨UsLaw.Usc.T22.«s9407», "a", some 0⟩], quote := "exercise the waiver authority provided under" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s9408 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9408»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9408», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9408», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9408», "a/1/A", some 2⟩, rules := [{ kind := .duty, who := "President", what := "report instances of US sanctions without EU sanctions", when := "within 180 days after August 2, 2017, and every 180 days", refs := [⟨UsLaw.Usc.T22.«s9408», "b", some 5⟩], quote := "President shall submit to the appropriate" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9408», "a/1/B", some 3⟩, rules := [{ kind := .duty, who := "President", what := "report instances of EU sanctions without US sanctions", when := "within 180 days after August 2, 2017, and every 180 days", refs := [⟨UsLaw.Usc.T22.«s9408», "b", some 5⟩], quote := "European Union has imposed sanctions" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9408», "a/2", some 4⟩, rules := [{ kind := .duty, who := "President", what := "explain reasons for discrepancies between US and EU sanctions", when := "within 180 days after August 2, 2017, and every 180 days", refs := [⟨UsLaw.Usc.T22.«s9408», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T22.«s9408», "a/1/B", some 3⟩], quote := "explanation for the reason for each" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9408», "b", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9408», "b/1", some 6⟩, rules := [{ kind := .definition, who := "period specified", what := "period beginning August 2, 2017 and ending upon submission", scope := "first report under subsection (a)", refs := [⟨UsLaw.Usc.T22.«s9408», "a", some 0⟩], quote := "period beginning on August 2, 2017" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9408», "b/2", some 7⟩, rules := [{ kind := .definition, who := "period specified", what := "180-day period preceding submission of report", scope := "subsequent reports", refs := [⟨UsLaw.Usc.T22.«s9408», "a", some 0⟩], quote := "180-day period preceding the submission" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9408», "c", some 8⟩, rules := [{ kind := .procedure, who := "President", what := "submit report unclassified with optional classified annex", refs := [⟨UsLaw.Usc.T22.«s9408», "a", some 0⟩], quote := "submitted in unclassified form but may" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s9409 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9409»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9409», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9409», "a/1", some 1⟩, rules := [{ kind := .duty, who := "President", what := "report on US citizens detained by Iran including involved officials", when := "within 90 days after August 2, 2017, and every 180 days", quote := "President shall submit to the appropriate" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9409», "a/2", some 2⟩, rules := [{ kind := .duty, who := "President", what := "summarize US efforts to secure release of detained citizens", when := "within 90 days after August 2, 2017, and every 180 days", quote := "summary of efforts the United States" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9409», "b", some 3⟩, rules := [{ kind := .procedure, who := "President", what := "submit report unclassified with optional classified annex", refs := [⟨UsLaw.Usc.T22.«s9409», "a", some 0⟩], quote := "submitted in unclassified form, but may" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9409», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9409», "c/1", some 5⟩, rules := [{ kind := .definition, who := "appropriate congressional committees and leadership", what := "specified Senate committees and leaders", scope := "section 9409", quote := "Committee on Finance, the Committee on" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9409», "c/2", some 6⟩, rules := [{ kind := .definition, who := "appropriate congressional committees and leadership", what := "specified House committees and leaders", scope := "section 9409", quote := "Committee on Ways and Means, the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s9410 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9410»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9410», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9410», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "intelligence activity", what := "exempt from specified sanctions", refs := [⟨UsLaw.Usc.T22.«s9403», "", none⟩, ⟨UsLaw.Usc.T22.«s9404», "", none⟩, ⟨UsLaw.Usc.T22.«s9405», "", none⟩, ⟨UsLaw.Usc.T22.«s9406», "", none⟩], quote := "Any activity subject to the reporting" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9410», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "alien admission", what := "exempt from sanctions to comply with international obligations", refs := [⟨UsLaw.Usc.T22.«s9403», "", none⟩, ⟨UsLaw.Usc.T22.«s9404», "", none⟩, ⟨UsLaw.Usc.T22.«s9405», "", none⟩, ⟨UsLaw.Usc.T22.«s9406», "", none⟩], quote := "admission of an alien to the" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9410», "a/3", some 3⟩, rules := [{ kind := .exemption, who := "humanitarian transaction", what := "sale of food, medicine, or humanitarian aid exempt", refs := [⟨UsLaw.Usc.T22.«s9403», "", none⟩, ⟨UsLaw.Usc.T22.«s9404», "", none⟩, ⟨UsLaw.Usc.T22.«s9405», "", none⟩, ⟨UsLaw.Usc.T22.«s9406», "", none⟩], quote := "conduct or facilitation of a transaction" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9410», "b", some 4⟩, rules := [{ kind := .power, who := "President", what := "exercise IEEPA sections 203 and 205 authorities", quote := "President may exercise all authorities provided" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9410», "c", some 5⟩, rules := [{ kind := .effect, who := "this chapter", what := "does not limit President authority under IEEPA", quote := "Nothing in this chapter shall be" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9410», "d", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9410», "d/1", some 7⟩, rules := [{ kind := .definition, who := "agricultural commodity", what := "meaning given that term in referenced section", quote := "agricultural commodity” has the meaning given" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9410», "d/2", some 8⟩, rules := [{ kind := .definition, who := "good", what := "meaning given that term in 50 U.S.C. 4618", quote := "good” has the meaning given that" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9410», "d/3", some 9⟩, rules := [{ kind := .definition, who := "medical device", what := "meaning given device in referenced provision", quote := "medical device” has the meaning given" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9410», "d/4", some 10⟩, rules := [{ kind := .definition, who := "medicine", what := "meaning given drug in referenced provision", quote := "medicine” has the meaning given the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s9411 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9411»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9411», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9411», "a/1", some 1⟩, rules := [{ kind := .power, who := "President", what := "waive sanctions for up to 180 days", when := "at least 30 days after determination and report", amt := "up to 180 days", refs := [⟨UsLaw.Usc.T22.«s9403», "", none⟩, ⟨UsLaw.Usc.T22.«s9404», "", none⟩, ⟨UsLaw.Usc.T22.«s9405», "", none⟩, ⟨UsLaw.Usc.T22.«s9406», "", none⟩, ⟨UsLaw.Usc.T22.«s9407», "", none⟩], quote := "President may waive, on a case-by-case" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9411», "a/2", some 2⟩, rules := [{ kind := .power, who := "President", what := "renew waiver for up to 180 days", when := "not later than 15 days before expiration", amt := "up to 180 days", refs := [⟨UsLaw.Usc.T22.«s9411», "a/1", some 1⟩], quote := "renew a waiver under paragraph (1)" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9411», "a/3", some 3⟩, rules := [{ kind := .power, who := "President", what := "successively renew waiver", amt := "up to 180 days each", refs := [⟨UsLaw.Usc.T22.«s9411», "a/1", some 1⟩, ⟨UsLaw.Usc.T22.«s9411», "a/2", some 2⟩], quote := "exercised for additional successive periods" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9411», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9411», "b/1", some 5⟩, rules := [{ kind := .procedure, who := "President", what := "include in waiver report rationale for vital national security interest", refs := [⟨UsLaw.Usc.T22.«s9411», "a", some 0⟩], quote := "specific and detailed rationale for the" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9411», "b/2", some 6⟩, rules := [{ kind := .procedure, who := "President", what := "include in waiver report description of sanctions-triggering activity", refs := [⟨UsLaw.Usc.T22.«s9411», "a", some 0⟩], quote := "description of the activity that resulted" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9411», "b/3", some 7⟩, rules := [{ kind := .procedure, who := "President", what := "include in waiver report explanation of foreign cooperation efforts", refs := [⟨UsLaw.Usc.T22.«s9411», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s9411», "b/2", some 6⟩], quote := "explanation of any efforts made by" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9411», "b/4", some 8⟩, rules := [{ kind := .procedure, who := "President", what := "include in waiver report assessment of activity's significance", refs := [⟨UsLaw.Usc.T22.«s9411», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s9411», "b/2", some 6⟩], quote := "assessment of the significance of the" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9411», "c", some 9⟩, rules := [{ kind := .effect, who := "President", what := "not required to impose sanctions during 30-day reporting period", refs := [⟨UsLaw.Usc.T22.«s9411», "a/1", some 1⟩, ⟨UsLaw.Usc.T22.«s9403», "", none⟩, ⟨UsLaw.Usc.T22.«s9404», "", none⟩, ⟨UsLaw.Usc.T22.«s9405», "", none⟩, ⟨UsLaw.Usc.T22.«s9406», "", none⟩, ⟨UsLaw.Usc.T22.«s9407», "", none⟩], quote := "not be required to impose or" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s9412 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9412»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9412», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9412», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9412», "a/1/A", some 2⟩, rules := [{ kind := .duty, who := "Director of National Intelligence", what := "report IRGC foreign military and terror expenditures", when := "not later than 90 days after December 20, 2019", refs := [⟨UsLaw.Usc.T22.«s9412», "a/1/A/i", some 3⟩, ⟨UsLaw.Usc.T22.«s9412», "a/1/A/ii", some 4⟩, ⟨UsLaw.Usc.T22.«s9412», "a/1/A/iii", some 5⟩, ⟨UsLaw.Usc.T22.«s9412», "a/1/A/iv", some 6⟩, ⟨UsLaw.Usc.T22.«s9412», "a/1/A/v", some 7⟩], quote := "Director of National Intelligence shall submit" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9412», "a/1/A/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9412», "a/1/A/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9412», "a/1/A/iii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9412», "a/1/A/iv", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9412», "a/1/A/v", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9412», "a/1/B", some 8⟩, rules := [{ kind := .duty, who := "Director of National Intelligence", what := "report expenditures on ballistic missile research and destabilizing activities", when := "not later than 90 days after December 20, 2019", quote := "amount spent in such calendar year" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9412», "a/2", some 9⟩, rules := [{ kind := .procedure, who := "Director of National Intelligence", what := "submit report unclassified with optional classified annex", refs := [⟨UsLaw.Usc.T22.«s9412», "a/1", some 1⟩], quote := "submitted in unclassified form, but may" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s9421 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9421»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9421», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9421», "1", some 0⟩, rules := [{ kind := .purpose, who := "Congress", what := "findings on UNSCR 2231 Annex B missile transfer restrictions", quote := "Annex B to United Nations Security" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9421», "2", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "findings on Iranian drone transfers violating UNSCR 2231", quote := "Iran has transferred Shahed and Mohajer" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9421», "3", some 2⟩, rules := [{ kind := .purpose, who := "Congress", what := "findings on expiration of certain UNSCR 2231 restrictions", quote := "Certain missile-related restrictions in Annex B" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s9422 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9422»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9422», "", none⟩, rules := [{ kind := .purpose, who := "United States", what := "seek missile-related restrictions extension, constrain Iran, and enforce sanctions", quote := "policy of the United States" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9422», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9422», "2", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9422», "3", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9422», "4", some 3⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s9423 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9423»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9423», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9423», "a/1", some 1⟩, rules := [{ kind := .effect, who := "foreign person", what := "subject to subsection (b) sanctions", cond := ["President determines conduct occurred", "knowingly engages to acquire or deploy covered technology"], when := "on or after April 24, 2024", refs := [⟨UsLaw.Usc.T22.«s9423», "b", some 7⟩, ⟨UsLaw.Usc.T22.«s9424», "6", some 15⟩], quote := "sanctions described in subsection (b) shall apply" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9423», "a/2", some 2⟩, rules := [{ kind := .effect, who := "foreign person", what := "subject to subsection (b) sanctions", cond := ["President determines conduct occurred", "knowingly provides goods contributing to covered technology"], when := "on or after April 24, 2024", refs := [⟨UsLaw.Usc.T22.«s9423», "b", some 7⟩, ⟨UsLaw.Usc.T22.«s9424», "6", some 15⟩], quote := "sanctions described in subsection (b) shall apply" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9423», "a/3", some 3⟩, rules := [{ kind := .effect, who := "foreign person", what := "subject to subsection (b) sanctions", cond := ["President determines conduct occurred", "knowingly participates in joint missile or drone development"], when := "on or after April 24, 2024", refs := [⟨UsLaw.Usc.T22.«s9423», "b", some 7⟩, ⟨UsLaw.Usc.T22.«s9424», "6", some 15⟩], quote := "sanctions described in subsection (b) shall apply" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9423», "a/4", some 4⟩, rules := [{ kind := .effect, who := "foreign person", what := "subject to subsection (b) sanctions", cond := ["President determines conduct occurred", "knowingly trades prohibited arms involving Iran"], when := "on or after April 24, 2024", refs := [⟨UsLaw.Usc.T22.«s9423», "b", some 7⟩], quote := "sanctions described in subsection (b) shall apply" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9423», "a/5", some 5⟩, rules := [{ kind := .effect, who := "foreign person", what := "subject to subsection (b) sanctions", cond := ["President determines conduct occurred", "knowingly supports or transacts with sanctioned person"], when := "on or after April 24, 2024", refs := [⟨UsLaw.Usc.T22.«s9423», "b", some 7⟩, ⟨UsLaw.Usc.T22.«s9423», "a/1", some 1⟩, ⟨UsLaw.Usc.T22.«s9423», "a/2", some 2⟩, ⟨UsLaw.Usc.T22.«s9423», "a/3", some 3⟩, ⟨UsLaw.Usc.T22.«s9423», "a/4", some 4⟩], quote := "sanctions described in subsection (b) shall apply" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9423», "a/6", some 6⟩, rules := [{ kind := .effect, who := "foreign person", what := "subject to subsection (b) sanctions", cond := ["President determines person is adult family member of sanctioned person"], when := "on or after April 24, 2024", refs := [⟨UsLaw.Usc.T22.«s9423», "b", some 7⟩, ⟨UsLaw.Usc.T22.«s9423», "a/1", some 1⟩, ⟨UsLaw.Usc.T22.«s9423», "a/2", some 2⟩, ⟨UsLaw.Usc.T22.«s9423», "a/3", some 3⟩, ⟨UsLaw.Usc.T22.«s9423», "a/4", some 4⟩, ⟨UsLaw.Usc.T22.«s9424», "7", some 18⟩], quote := "sanctions described in subsection (b) shall apply" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9423», "b", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9423», "b/1", some 8⟩, rules := [{ kind := .duty, who := "President", what := "exercise IEEPA authorities to block property and property interests", refs := [⟨UsLaw.Usc.T22.«s9423», "a", some 0⟩], quote := "President shall exercise all authorities granted under" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9423», "b/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9423», "b/2/A", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9423», "b/2/A/i", some 11⟩, rules := [{ kind := .effect, who := "alien described in subsection (a)", what := "inadmissible to the United States", refs := [⟨UsLaw.Usc.T22.«s9423», "a", some 0⟩], quote := "An alien described in subsection (a) shall be" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9423», "b/2/A/ii", some 12⟩, rules := [{ kind := .effect, who := "alien described in subsection (a)", what := "ineligible to receive a visa or entry documentation", refs := [⟨UsLaw.Usc.T22.«s9423», "a", some 0⟩], quote := "ineligible to receive a visa or other" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9423», "b/2/A/iii", some 13⟩, rules := [{ kind := .effect, who := "alien described in subsection (a)", what := "ineligible for admission, parole, or INA benefits", refs := [⟨UsLaw.Usc.T22.«s9423», "a", some 0⟩], quote := "otherwise ineligible to be admitted or paroled" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9423», "b/2/B", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9423», "b/2/B/i", some 15⟩, rules := [{ kind := .effect, who := "visa or entry documentation", what := "subject to revocation regardless of issue date", refs := [⟨UsLaw.Usc.T22.«s9423», "a", some 0⟩], quote := "subject to revocation regardless of the issue" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9423», "b/2/B/ii", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9423», "b/2/B/ii/I", some 17⟩, rules := [{ kind := .effect, who := "visa revocation", what := "takes effect immediately", refs := [⟨UsLaw.Usc.T22.«s9423», "b/2/B/i", some 15⟩], quote := "take effect immediately; and" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9423», "b/2/B/ii/II", some 18⟩, rules := [{ kind := .effect, who := "visa revocation", what := "cancels any other valid entry documentation held", refs := [⟨UsLaw.Usc.T22.«s9423», "b/2/B/i", some 15⟩], quote := "cancel any other valid visa or entry" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9423», "c", some 19⟩, rules := [{ kind := .penalty, who := "person violating subsection (b)", what := "subject to penalties under section 206 of IEEPA", refs := [⟨UsLaw.Usc.T22.«s9423», "b", some 7⟩], quote := "subject to the penalties set forth in" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9423», "d", some 20⟩, rules := [{ kind := .power, who := "President", what := "waive application of sanctions for foreign person", cond := ["submits determination and justification within 15 days of effective date"], amt := "not to exceed 180 days", quote := "President may waive the application of sanctions" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9423», "e", some 21⟩, rules := [{ kind := .power, who := "President", what := "exercise IEEPA sections 203 and 205 authorities", quote := "President may exercise all authorities provided under" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9423», "f", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9423», "f/1", some 23⟩, rules := [{ kind := .duty, who := "President", what := "promulgate regulations for implementation of division and amendments", when := "not later than 120 days after April 24, 2024", quote := "President shall, not later than 120 days" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9423», "f/2", some 24⟩, rules := [{ kind := .duty, who := "President", what := "notify congressional committees of proposed regulations", when := "not less than 10 days before promulgation", refs := [⟨UsLaw.Usc.T22.«s9423», "f/1", some 23⟩], quote := "President shall notify the appropriate congressional committees" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9423», "g", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9423», "g/1", some 26⟩, rules := [{ kind := .exemption, who := "intelligence activity", what := "sanctions under this section do not apply", quote := "Sanctions under this section shall not apply" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9423», "g/2", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9423», "g/2/A", some 28⟩, rules := [{ kind := .exemption, who := "alien", what := "sanctions under this section do not apply", cond := ["necessary to comply with UN Headquarters Agreement or obligations"], quote := "Sanctions under this section shall not apply with respect" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9423», "g/2/B", some 29⟩, rules := [{ kind := .exemption, who := "alien", what := "sanctions under this section do not apply", cond := ["necessary to carry out or assist authorized law enforcement"], quote := "to carry out or assist authorized law enforcement" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9423», "h", some 30⟩, rules := [{ kind := .effect, who := "section", what := "ceases to be effective 30 days after presidential certification", cond := ["President certifies terrorism support ceased and weapons dismantled"], refs := [⟨UsLaw.Usc.T22.«s9423», "h/1", some 31⟩, ⟨UsLaw.Usc.T22.«s9423», "h/2", some 36⟩], quote := "section shall cease to be effective beginning on" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9423», "h/1", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9423», "h/1/A", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9423», "h/1/B", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9423», "h/1/C", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9423», "h/1/D", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9423», "h/2", some 36⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36] }
+
+noncomputable def c_s9424 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9424»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9424», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9424», "1", some 0⟩, rules := [{ kind := .definition, who := "appropriate congressional committees", what := "specified congressional committees of House and Senate", quote := "term “appropriate congressional committees” means" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9424», "1/A", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9424», "1/B", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9424», "2", some 3⟩, rules := [{ kind := .definition, who := "foreign person", what := "individual or entity not a US person, including a foreign state", quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9424», "2/A", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9424», "2/B", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9424», "3", some 6⟩, rules := [{ kind := .definition, who := "Government of Iran", what := "meaning in 31 CFR 560.304 in effect on January 1, 2021", quote := "term “Government of Iran” has the meaning" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9424», "4", some 7⟩, rules := [{ kind := .definition, who := "United States person", what := "citizen, permanent resident, US-organized entity, or person in US", quote := "terms “United States person” means" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9424», "4/A", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9424», "4/B", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9424», "4/C", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9424», "4/D", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9424», "5", some 12⟩, rules := [{ kind := .definition, who := "Iran-aligned entity", what := "foreign person controlled or influenced and supported by Government of Iran", quote := "term “Iran-aligned entity” means a foreign person" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9424», "5/A", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9424», "5/B", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9424», "6", some 15⟩, rules := [{ kind := .definition, who := "covered technology", what := "MTCR Annex specified material on or after April 23, 2024", quote := "term “covered technology” means" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9424», "6/A", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9424», "6/B", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9424», "7", some 18⟩, rules := [{ kind := .definition, who := "family member", what := "child, grandchild, parent, grandparent, sibling, spouse, or in-law", quote := "term “family member” means" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9424», "7/A", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9424», "7/B", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9424», "8", some 21⟩, rules := [{ kind := .definition, who := "knowingly", what := "meaning given in section 14 of Iran Sanctions Act of 1996", quote := "term “knowingly” has the meaning given" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9424», "9", some 22⟩, rules := [{ kind := .definition, who := "Missile Technology Control Regime", what := "policy statement announced on April 16, 1987, and amendments", quote := "term “Missile Technology Control Regime” means" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9424», "10", some 23⟩, rules := [{ kind := .definition, who := "Missile Technology Control Regime Annex", what := "Guidelines and Equipment and Technology Annex and updates", quote := "term “Missile Technology Control Regime Annex” means" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
+
+noncomputable def c_s9501 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9501»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9501», "", none⟩, rules := [{ kind := .purpose, who := "Congress", what := "findings on Russian sanctions, cyber activities, and election interference", quote := "Congress makes the following findings" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9501», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9501», "2", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9501», "3", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9501», "4", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9501», "5", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9501», "5/A", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9501», "5/B", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9501», "5/C", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9501», "5/D", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9501», "5/E", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9501», "5/F", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9501», "5/G", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9501», "5/H", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9501», "5/I", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9501», "6", some 14⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s9502 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9502»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9502», "", none⟩, rules := [{ kind := .purpose, who := "Congress", what := "sense of Congress regarding Russian sanctions and enforcement", quote := "sense of Congress that the President" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9502», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9502», "2", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9502», "3", some 2⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s9511 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9511»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "a/1", some 1⟩, rules := [{ kind := .duty, who := "President", what := "submit report on proposed action and reasons", refs := [⟨UsLaw.Usc.T22.«s9511», "a/2", some 2⟩, ⟨UsLaw.Usc.T22.«s9511», "d", some 70⟩], quote := "the President shall submit to the appropriate" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "a/2/A", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "a/2/A/i", some 4⟩, rules := [{ kind := .effect, who := "action described in paragraph (2)", what := "termination of application of described sanctions", refs := [⟨UsLaw.Usc.T22.«s9511», "a/2/B", some 7⟩], quote := "an action to terminate the application" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "a/2/A/ii", some 5⟩, rules := [{ kind := .effect, who := "action described in paragraph (2)", what := "waiver of sanctions described in subparagraph (B)", refs := [⟨UsLaw.Usc.T22.«s9511», "a/2/B", some 7⟩], quote := "an action to waive the application" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "a/2/A/iii", some 6⟩, rules := [{ kind := .effect, who := "action described in paragraph (2)", what := "licensing action significantly altering foreign policy", quote := "a licensing action that significantly alters" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "a/2/B", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "a/2/B/i", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "a/2/B/i/I", some 9⟩, rules := [{ kind := .effect, who := "sanctions described", what := "sanctions provided under this chapter or amended law", quote := "this chapter or any provision of law" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "a/2/B/i/II", some 10⟩, rules := [{ kind := .effect, who := "sanctions described", what := "sanctions provided under 2014 Ukraine Act", refs := [⟨UsLaw.Usc.T22.«s8901», "", none⟩], quote := "the Support for the Sovereignty, Integrity," }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "a/2/B/i/III", some 11⟩, rules := [{ kind := .effect, who := "sanctions described", what := "sanctions under Ukraine Freedom Support Act", refs := [⟨UsLaw.Usc.T22.«s8921», "", none⟩], quote := "the Ukraine Freedom Support Act of" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "a/2/B/ii", some 12⟩, rules := [{ kind := .effect, who := "sanctions described", what := "prohibition on access to specified Russian properties", quote := "the prohibition on access to the properties" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "a/3", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "a/3/A", some 14⟩, rules := [{ kind := .duty, who := "President", what := "describe if action not intended to alter policy", refs := [⟨UsLaw.Usc.T22.«s9511», "a/1", some 1⟩, ⟨UsLaw.Usc.T22.«s9511», "a/2", some 2⟩], quote := "is not intended to significantly alter" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "a/3/B", some 15⟩, rules := [{ kind := .duty, who := "President", what := "describe if action intended to alter policy", refs := [⟨UsLaw.Usc.T22.«s9511», "a/1", some 1⟩, ⟨UsLaw.Usc.T22.«s9511», "a/2", some 2⟩], quote := "is intended to significantly alter United" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "a/4", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "a/4/A", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "a/4/A/i", some 18⟩, rules := [{ kind := .duty, who := "President", what := "describe significant alteration to foreign policy", cond := ["action intended to alter foreign policy"], refs := [⟨UsLaw.Usc.T22.«s9511», "a/1", some 1⟩], quote := "the significant alteration to United States" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "a/4/A/ii", some 19⟩, rules := [{ kind := .duty, who := "President", what := "describe anticipated effect on national security", cond := ["action intended to alter foreign policy"], refs := [⟨UsLaw.Usc.T22.«s9511», "a/1", some 1⟩], quote := "the anticipated effect of the action" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "a/4/A/iii", some 20⟩, rules := [{ kind := .duty, who := "President", what := "describe policy objectives for affected sanctions", cond := ["action intended to alter foreign policy"], refs := [⟨UsLaw.Usc.T22.«s9511», "a/1", some 1⟩], quote := "the policy objectives for which the" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "a/4/B", some 21⟩, rules := [{ kind := .power, who := "specified congressional committees", what := "request submission of national security matter", refs := [⟨UsLaw.Usc.T22.«s9511», "a/1", some 1⟩, ⟨UsLaw.Usc.T22.«s9511», "a/4/A/ii", some 19⟩, ⟨UsLaw.Usc.T22.«s9511», "a/4/A/iii", some 20⟩], quote := "may request the submission to the" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "a/5", some 22⟩, rules := [{ kind := .prohibition, who := "President", what := "include identifiable proprietary information", exc := ["assurances of confidentiality", "person consents in writing"], refs := [⟨UsLaw.Usc.T22.«s9511», "a/1", some 1⟩, ⟨UsLaw.Usc.T22.«s9511», "a/2", some 2⟩, ⟨UsLaw.Usc.T22.«s9511», "d", some 70⟩], quote := "Proprietary information that can be associated" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "a/6", some 23⟩, rules := [{ kind := .effect, who := "paragraph (2)(A)(iii)", what := "does not require report for routine licensing", refs := [⟨UsLaw.Usc.T22.«s9511», "a/1", some 1⟩, ⟨UsLaw.Usc.T22.«s9511», "a/2/A/iii", some 6⟩], quote := "shall not be construed to require" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "b", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "b/1", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "b/1/A", some 26⟩, rules := [{ kind := .purpose, who := "specified committees", what := "should hold hearings on non-policy-altering action", when := "within 30 calendar days of report", refs := [⟨UsLaw.Usc.T22.«s9511», "a/1", some 1⟩], quote := "should, as appropriate, hold hearings and" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "b/1/B", some 27⟩, rules := [{ kind := .purpose, who := "specified committees", what := "should hold hearings on policy-altering action", when := "within 30 calendar days of report", refs := [⟨UsLaw.Usc.T22.«s9511», "a/1", some 1⟩], quote := "should, as appropriate, hold hearings and" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "b/2", some 28⟩, rules := [{ kind := .effect, who := "period for congressional review", what := "shall be 60 calendar days", cond := ["report submitted July 10 through September 7"], amt := "60 calendar days", refs := [⟨UsLaw.Usc.T22.«s9511», "a/1", some 1⟩, ⟨UsLaw.Usc.T22.«s9511», "b/1", some 25⟩], quote := "shall be 60 calendar days if" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "b/3", some 29⟩, rules := [{ kind := .prohibition, who := "President", what := "take proposed action during review period", exc := ["joint resolution of approval enacted"], refs := [⟨UsLaw.Usc.T22.«s9511», "a/1", some 1⟩, ⟨UsLaw.Usc.T22.«s9511», "a/2", some 2⟩, ⟨UsLaw.Usc.T22.«s9511», "b/1", some 25⟩, ⟨UsLaw.Usc.T22.«s9511», "b/2", some 28⟩, ⟨UsLaw.Usc.T22.«s9511», "c", some 33⟩], quote := "the President may not take that action" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "b/4", some 30⟩, rules := [{ kind := .prohibition, who := "President", what := "take proposed action during 12-day period", cond := ["joint resolution of disapproval passes both Houses"], when := "for 12 days after passage", amt := "12 calendar days", refs := [⟨UsLaw.Usc.T22.«s9511», "a/1", some 1⟩, ⟨UsLaw.Usc.T22.«s9511», "a/2", some 2⟩, ⟨UsLaw.Usc.T22.«s9511», "c", some 33⟩], quote := "the President may not take that action" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "b/5", some 31⟩, rules := [{ kind := .prohibition, who := "President", what := "take proposed action during 10-day period", cond := ["President vetoes joint resolution of disapproval"], when := "for 10 days after veto", amt := "10 calendar days", refs := [⟨UsLaw.Usc.T22.«s9511», "a/1", some 1⟩, ⟨UsLaw.Usc.T22.«s9511», "a/2", some 2⟩, ⟨UsLaw.Usc.T22.«s9511», "c", some 33⟩], quote := "the President may not take that action" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "b/6", some 32⟩, rules := [{ kind := .prohibition, who := "President", what := "take proposed action", cond := ["joint resolution of disapproval is enacted"], refs := [⟨UsLaw.Usc.T22.«s9511», "a/1", some 1⟩, ⟨UsLaw.Usc.T22.«s9511», "a/2", some 2⟩, ⟨UsLaw.Usc.T22.«s9511», "c", some 33⟩], quote := "the President may not take that action" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "c", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "c/1", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "c/1/A", some 35⟩, rules := [{ kind := .definition, who := "joint resolution of approval", what := "resolution titled approving proposal to take action", quote := "“joint resolution of approval” means only" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "c/1/B", some 36⟩, rules := [{ kind := .definition, who := "joint resolution of approval", what := "resolution with specified resolving text", quote := "the sole matter after the resolving clause" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "c/2", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "c/2/A", some 38⟩, rules := [{ kind := .definition, who := "joint resolution of disapproval", what := "resolution titled disapproving proposal to take action", quote := "“joint resolution of disapproval” means only" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "c/2/B", some 39⟩, rules := [{ kind := .definition, who := "joint resolution of disapproval", what := "resolution with specified resolving text", quote := "the sole matter after the resolving clause" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "c/3", some 40⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "c/3/A", some 41⟩, rules := [{ kind := .permission, who := "House majority or minority leader", what := "introduce approval or disapproval joint resolution", when := "within review period", refs := [⟨UsLaw.Usc.T22.«s9511», "b/1", some 25⟩, ⟨UsLaw.Usc.T22.«s9511», "b/2", some 28⟩], quote := "in the House of Representatives, by" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "c/3/B", some 42⟩, rules := [{ kind := .permission, who := "Senate leaders or designees", what := "introduce approval or disapproval joint resolution", when := "within review period", refs := [⟨UsLaw.Usc.T22.«s9511», "b/1", some 25⟩, ⟨UsLaw.Usc.T22.«s9511», "b/2", some 28⟩], quote := "in the Senate, by the majority" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "c/4", some 43⟩, rules := [{ kind := .procedure, who := "committee of House of Representatives", what := "discharged if not reported within 10 days", when := "within 10 days after referral", amt := "10 calendar days", quote := "that committee shall be discharged from further" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "c/5", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "c/5/A", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "c/5/A/i", some 46⟩, rules := [{ kind := .procedure, who := "Senate", what := "refer joint resolution to Banking Committee", cond := ["report relates to non-policy-altering action"], refs := [⟨UsLaw.Usc.T22.«s9511», "a/3/A", some 14⟩], quote := "referred to the Committee on Banking, Housing," }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "c/5/A/ii", some 47⟩, rules := [{ kind := .procedure, who := "Senate", what := "refer joint resolution to Foreign Relations Committee", cond := ["report relates to policy-altering action"], refs := [⟨UsLaw.Usc.T22.«s9511», "a/3/B", some 15⟩], quote := "referred to the Committee on Foreign Relations" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "c/5/B", some 48⟩, rules := [{ kind := .procedure, who := "Senate committee", what := "discharged if not reported within 10 days", when := "within 10 days of referral", amt := "10 calendar days", quote := "that committee shall be discharged from further" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "c/5/C", some 49⟩, rules := [{ kind := .procedure, who := "Senate", what := "motion to proceed in order after report/discharge", quote := "it is in order at any time" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "c/5/D", some 50⟩, rules := [{ kind := .procedure, who := "Senate", what := "decide chair appeals without debate", quote := "Appeals from the decisions of the Chair" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "c/5/E", some 51⟩, rules := [{ kind := .procedure, who := "Senate", what := "debate on veto message limited to 10 hours", amt := "10 hours", quote := "Debate in the Senate of any veto" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "c/6", some 52⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "c/6/A", some 53⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "c/6/A/i", some 54⟩, rules := [{ kind := .procedure, who := "House of Representatives", what := "refer received Senate joint resolution to committees", exc := ["House already passed joint resolution"], quote := "The joint resolution shall be referred to" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "c/6/A/ii", some 55⟩, rules := [{ kind := .procedure, who := "House committee", what := "discharged if not reported within 2 days", when := "within 2 days of referral", amt := "2 calendar days", quote := "that committee shall be discharged from further" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "c/6/A/iii", some 56⟩, rules := [{ kind := .procedure, who := "House of Representatives", what := "motion to proceed in order on third day", when := "beginning third legislative day", quote := "Beginning on the third legislative day after" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "c/6/A/iv", some 57⟩, rules := [{ kind := .procedure, who := "House of Representatives", what := "joint resolution considered read with 2 hours debate", amt := "2 hours", quote := "The joint resolution shall be considered as" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "c/6/B", some 58⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "c/6/B/i", some 59⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "c/6/B/i/I", some 60⟩, rules := [{ kind := .procedure, who := "Senate", what := "House joint resolution not referred to committee", cond := ["identical joint resolution received before passage"], quote := "That joint resolution shall not be referred" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "c/6/B/i/II", some 61⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "c/6/B/i/II/aa", some 62⟩, rules := [{ kind := .procedure, who := "Senate", what := "follow Senate procedure as if none received", cond := ["identical joint resolution received before passage"], quote := "the procedure in the Senate shall be" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "c/6/B/i/II/bb", some 63⟩, rules := [{ kind := .procedure, who := "Senate", what := "vote on passage on House joint resolution", cond := ["identical joint resolution received before passage"], quote := "the vote on passage shall be on" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "c/6/B/ii", some 64⟩, rules := [{ kind := .procedure, who := "Senate", what := "place received identical House resolution on calendar", cond := ["received following Senate passage"], quote := "that joint resolution shall be placed on" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "c/6/B/iii", some 65⟩, rules := [{ kind := .procedure, who := "Senate", what := "apply Senate procedures to House resolution", cond := ["no companion resolution introduced in Senate"], quote := "the Senate procedures under this subsection shall" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "c/6/C", some 66⟩, rules := [{ kind := .exemption, who := "joint resolution of approval or disapproval", what := "paragraph does not apply to revenue measures", scope := "House of Representatives", refs := [⟨UsLaw.Usc.T22.«s9511», "c/6", some 52⟩], quote := "The provisions of this paragraph shall not" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "c/7", some 67⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "c/7/A", some 68⟩, rules := [{ kind := .effect, who := "Congress", what := "enact subsection as exercise of rulemaking power", refs := [⟨UsLaw.Usc.T22.«s9511», "c", some 33⟩], quote := "as an exercise of the rulemaking power" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "c/7/B", some 69⟩, rules := [{ kind := .effect, who := "House of Representatives and Senate", what := "retain constitutional right to change rules", quote := "with full recognition of the constitutional right" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "d", some 70⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "d/1", some 71⟩, rules := [{ kind := .definition, who := "appropriate congressional committees and leadership", what := "specified Senate committees and leaders", scope := "Senate", quote := "the Committee on Banking, Housing, and Urban" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9511», "d/2", some 72⟩, rules := [{ kind := .definition, who := "appropriate congressional committees and leadership", what := "specified House committees and leaders", scope := "House of Representatives", quote := "the Committee on Financial Services, the Committee" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72] }
+
+noncomputable def c_s9521 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9521»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9521», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9521», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9521», "1/A", some 1⟩, rules := [{ kind := .definition, who := "appropriate congressional committees", what := "specified Senate committees", scope := "Senate", quote := "the Committee on Banking, Housing, and Urban" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9521», "1/B", some 2⟩, rules := [{ kind := .definition, who := "appropriate congressional committees", what := "specified House of Representatives committees", scope := "House of Representatives", quote := "the Committee on Foreign Affairs, the Committee" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9521», "2", some 3⟩, rules := [{ kind := .definition, who := "good", what := "meaning given in 50 U.S.C. 4618", refs := [⟨UsLaw.Usc.T50.«s4618», "", none⟩], quote := "The term “good” has the meaning" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9521», "3", some 4⟩, rules := [{ kind := .definition, who := "international financial institution", what := "meaning given that term in specified citation", quote := "The term “international financial institution” has the" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9521», "4", some 5⟩, rules := [{ kind := .definition, who := "knowingly", what := "actual knowledge or reason to know", quote := "The term “knowingly”, with respect to" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9521», "5", some 6⟩, rules := [{ kind := .definition, who := "person", what := "individual or entity", quote := "The term “person” means an individual" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9521», "6", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9521», "6/A", some 8⟩, rules := [{ kind := .definition, who := "United States person", what := "citizen or lawful permanent resident alien", quote := "a United States citizen or an alien" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9521», "6/B", some 9⟩, rules := [{ kind := .definition, who := "United States person", what := "entity organized under United States laws", quote := "an entity organized under the laws of" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s9522 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9522»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9522», "a", some 0⟩, rules := [{ kind := .effect, who := "United States sanctions", what := "specified Russian sanctions remain in effect", exc := ["terminated under subsection (b)"], refs := [⟨UsLaw.Usc.T22.«s9522», "b", some 1⟩], quote := "shall remain in effect except as provided" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9522», "b", some 1⟩, rules := [{ kind := .power, who := "President", what := "terminate application of sanctions on a person", cond := ["notice person stopped and reliable assurances"], refs := [⟨UsLaw.Usc.T22.«s9511», "", none⟩, ⟨UsLaw.Usc.T22.«s9522», "b/1", some 2⟩, ⟨UsLaw.Usc.T22.«s9522», "b/2", some 3⟩], quote := "the President may terminate the application" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9522», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9522», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9522», "c", some 4⟩, rules := [{ kind := .power, who := "President", what := "waive initial application of cyber sanctions", cond := ["written determination and Russian certification"], refs := [⟨UsLaw.Usc.T22.«s9522», "c/1", some 5⟩, ⟨UsLaw.Usc.T22.«s9522», "c/2", some 8⟩], quote := "The President may waive the initial" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9522», "c/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9522», "c/1/A", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9522», "c/1/B", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9522», "c/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9522», "d", some 9⟩, rules := [{ kind := .power, who := "President", what := "waive initial application of Ukraine-related sanctions", cond := ["written determination and Minsk Agreement certification"], refs := [⟨UsLaw.Usc.T22.«s9522», "d/1", some 10⟩, ⟨UsLaw.Usc.T22.«s9522», "d/2", some 13⟩], quote := "The President may waive the initial" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9522», "d/1", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9522», "d/1/A", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9522», "d/1/B", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9522», "d/2", some 13⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s9523 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9523»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9523», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of the Treasury", what := "determine person meets criteria of section 1(a) of EO 13662", cond := ["person is Russian state-owned railway or mining entity"], quote := "may determine that a person meets" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9523», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "modify Directive 1 to prohibit specified debt and equity transactions", when := "not later than 60 days after August 2, 2017", quote := "shall modify Directive 1" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9523», "c", some 2⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "modify Directive 2 to prohibit specified debt transactions", when := "not later than 60 days after August 2, 2017", quote := "shall modify Directive 2" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9523», "d", some 3⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "modify Directive 4 to prohibit specified goods, services, technology", cond := ["projects meet d/1 and d/2"], when := "not later than 90 days after August 2, 2017", refs := [⟨UsLaw.Usc.T22.«s9523», "d/1", some 4⟩, ⟨UsLaw.Usc.T22.«s9523», "d/2", some 5⟩], quote := "shall modify Directive 4" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9523», "d/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9523», "d/2", some 5⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s9524 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9524»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9524», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9524», "a/1", some 1⟩, rules := [{ kind := .duty, who := "President", what := "impose sanctions described in subsection (b)", when := "on and after 60 days after August 2, 2017", refs := [⟨UsLaw.Usc.T22.«s9524», "b", some 6⟩, ⟨UsLaw.Usc.T22.«s9524», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T22.«s9524», "a/1/B", some 3⟩], quote := "impose the sanctions described in subsection (b)" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9524», "a/1/A", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9524», "a/1/B", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9524», "a/2", some 4⟩, rules := [{ kind := .duty, who := "President", what := "impose five or more sanctions described in [ref]", when := "on and after 60 days after August 2, 2017", refs := [⟨UsLaw.Usc.T22.«s9524», "a/1/A", some 2⟩], quote := "impose five or more of the sanctions" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9524», "a/3", some 5⟩, rules := [{ kind := .duty, who := "President", what := "impose three or more sanctions described in [ref]", when := "on and after 60 days after August 2, 2017", refs := [⟨UsLaw.Usc.T22.«s9524», "a/1/A", some 2⟩], quote := "impose three or more of the sanctions" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9524», "b", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9524», "b/1", some 7⟩, rules := [{ kind := .effect, who := "President", what := "exercise IEEPA powers to block property of designated person", refs := [⟨UsLaw.Usc.T22.«s9524», "a/1", some 1⟩], quote := "The exercise of all powers granted" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9524», "b/2", some 8⟩, rules := [{ kind := .effect, who := "President", what := "deny visa, exclude from US, and revoke documentation of alien", refs := [⟨UsLaw.Usc.T22.«s9524», "a/1", some 1⟩], quote := "denial of a visa to, and exclusion" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9524», "c", some 9⟩, rules := [{ kind := .power, who := "President", what := "waive initial application under subsection (a) of sanctions", cond := ["submits written determination under c/1 and certification under c/2"], refs := [⟨UsLaw.Usc.T22.«s9524», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s9524», "c/1", some 10⟩, ⟨UsLaw.Usc.T22.«s9524», "c/2", some 13⟩], quote := "may waive the initial application under subsection (a)" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9524», "c/1", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9524», "c/1/A", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9524», "c/1/B", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9524», "c/2", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9524», "d", some 14⟩, rules := [{ kind := .definition, who := "significant activities undermining cybersecurity", what := "includes activities described in paragraphs (1) through (3)", refs := [⟨UsLaw.Usc.T22.«s9524», "d/1", some 15⟩, ⟨UsLaw.Usc.T22.«s9524», "d/2", some 20⟩, ⟨UsLaw.Usc.T22.«s9524», "d/3", some 21⟩], quote := "the term “significant activities undermining cybersecurity” includes" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9524», "d/1", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9524», "d/1/A", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9524», "d/1/B", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9524», "d/1/B/i", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9524», "d/1/B/ii", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9524», "d/2", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9524», "d/3", some 21⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
+
+noncomputable def c_s9525 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9525»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9525», "a", some 0⟩, rules := [{ kind := .duty, who := "President", what := "impose five or more sanctions described in [ref]", when := "on and after 180 days after August 2, 2017", quote := "President shall impose five or more" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9525», "b", some 1⟩, rules := [{ kind := .power, who := "President", what := "waive initial application of sanctions under subsection (a)", cond := ["submits written determination under b/1 and certification under b/2"], refs := [⟨UsLaw.Usc.T22.«s9525», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s9525», "b/1", some 2⟩, ⟨UsLaw.Usc.T22.«s9525», "b/2", some 5⟩], quote := "may waive the initial application of sanctions" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9525», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9525», "b/1/A", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9525», "b/1/B", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9525», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9525», "c", some 6⟩, rules := [{ kind := .power, who := "President", what := "delay imposition of sanctions under subsection (a)", cond := ["certifies person is substantially reducing significant transactions every 180 days"], refs := [⟨UsLaw.Usc.T22.«s9525», "a", some 0⟩], quote := "may delay the imposition of sanctions" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9525», "d", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9525», "d/1", some 8⟩, rules := [{ kind := .power, who := "President", what := "use waiver authority under [ref] without regard to [ref]", cond := ["certifies written conditions in subparagraphs (A), (B), and (C)"], when := "not later than 30 days prior to waiver", refs := [⟨UsLaw.Usc.T22.«s9525», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s9525», "d/1/A", some 9⟩, ⟨UsLaw.Usc.T22.«s9525», "d/1/B", some 10⟩, ⟨UsLaw.Usc.T22.«s9525», "d/1/C", some 26⟩], quote := "may use the authority under" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9525», "d/1/A", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9525», "d/1/B", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9525», "d/1/B/i", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9525», "d/1/B/i/I", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9525», "d/1/B/i/II", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9525», "d/1/B/i/III", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9525», "d/1/B/i/IV", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9525», "d/1/B/i/V", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9525», "d/1/B/i/VI", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9525», "d/1/B/i/VII", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9525», "d/1/B/i/VII/aa", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9525», "d/1/B/i/VII/bb", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9525», "d/1/B/ii", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9525», "d/1/B/ii/I", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9525», "d/1/B/ii/II", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9525», "d/1/B/ii/III", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9525», "d/1/B/ii/IV", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9525», "d/1/C", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9525», "d/1/C/i", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9525», "d/1/C/ii", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9525», "d/2", some 29⟩, rules := [{ kind := .procedure, who := "President", what := "transmit certification in unclassified form with optional classified annex", refs := [⟨UsLaw.Usc.T22.«s9525», "d/1", some 8⟩], quote := "certification described in paragraph (1) shall be transmitted" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9525», "d/3", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9525», "d/3/A", some 31⟩, rules := [{ kind := .duty, who := "Secretary of State and Secretary of Defense", what := "jointly submit report on waiver", when := "within 120 days of certification, and annually for 2 years", refs := [⟨UsLaw.Usc.T22.«s9525», "d/1", some 8⟩], quote := "shall jointly submit to the appropriate congressional committees" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9525», "d/3/B", some 32⟩, rules := [{ kind := .procedure, who := "Secretary of State and Secretary of Defense", what := "include specified compromise and enforcement matters in waiver report", refs := [⟨UsLaw.Usc.T22.«s9525», "d/3/A", some 31⟩], quote := "report required by subparagraph (A) shall include" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9525», "d/3/B/i", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9525», "d/3/B/ii", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9525», "e", some 35⟩, rules := [{ kind := .duty, who := "President", what := "issue regulations or guidance specifying defense and intelligence sector persons", when := "not later than 60 days after August 2, 2017", quote := "President shall issue regulations or other guidance" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9525», "f", some 36⟩, rules := [{ kind := .penalty, who := "violator", what := "subject to penalties set forth in subsections (b) and (c) of [ref]", refs := [⟨UsLaw.Usc.T22.«s9525», "a", some 0⟩], quote := "shall be subject to the penalties" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36] }
+
+noncomputable def c_s9526 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9526»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9526», "a", some 0⟩, rules := [{ kind := .power, who := "President", what := "impose five or more sanctions described in [ref]", cond := ["investment or goods/services meet threshold in a/1 or a/2"], amt := "fair market value >= $1,000,000, or aggregate >= $5,000,000", refs := [⟨UsLaw.Usc.T22.«s9526», "a/1", some 1⟩, ⟨UsLaw.Usc.T22.«s9526», "a/2", some 2⟩, ⟨UsLaw.Usc.T22.«s9526», "b", some 3⟩, ⟨UsLaw.Usc.T22.«s9526», "c", some 4⟩], quote := "may impose five or more of the sanctions" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9526», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9526», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9526», "b", some 3⟩, rules := [{ kind := .definition, who := "investment described", what := "investment directly and significantly contributing to Russian energy export pipeline construction", quote := "An investment described in this subsection is" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9526», "c", some 4⟩, rules := [{ kind := .definition, who := "goods, services, technology, information, or support described", what := "items directly and significantly facilitating energy export pipeline construction, modernization, or repair", quote := "Goods, services, technology, information, or support described" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s9527 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9527»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9527», "a", some 0⟩, rules := [{ kind := .duty, who := "President", what := "impose five or more sanctions described in [ref]", cond := ["person knowingly invests or facilitates investment under subsection conditions"], amt := ">= $10,000,000, or aggregate >= $10,000,000 in 12 months", refs := [⟨UsLaw.Usc.T22.«s9527», "a/1", some 1⟩, ⟨UsLaw.Usc.T22.«s9527», "a/2", some 2⟩], quote := "President shall impose five or more of the sanctions" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9527», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9527», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9527», "b", some 3⟩, rules := [{ kind := .power, who := "President", what := "waive initial application of sanctions under subsection (a)", cond := ["submits written determination under b/1 and certification under b/2"], refs := [⟨UsLaw.Usc.T22.«s9527», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s9527», "b/1", some 4⟩, ⟨UsLaw.Usc.T22.«s9527», "b/2", some 7⟩], quote := "may waive the initial application of sanctions" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9527», "b/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9527», "b/1/A", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9527», "b/1/B", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9527», "b/2", some 7⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s9528 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9528»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9528», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9528», "a/1", some 1⟩, rules := [{ kind := .duty, who := "President", what := "impose sanctions described in subsection (b) on foreign person", refs := [⟨UsLaw.Usc.T22.«s9528», "b", some 10⟩, ⟨UsLaw.Usc.T22.«s9528», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T22.«s9528», "a/1/B", some 3⟩, ⟨UsLaw.Usc.T22.«s9528», "a/1/C", some 4⟩, ⟨UsLaw.Usc.T22.«s9528», "a/1/D", some 5⟩, ⟨UsLaw.Usc.T22.«s9528», "a/1/E", some 6⟩], quote := "President shall impose on a foreign person" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9528», "a/1/A", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9528», "a/1/B", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9528», "a/1/C", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9528», "a/1/D", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9528», "a/1/E", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9528», "a/2", some 7⟩, rules := [{ kind := .duty, who := "President", what := "impose sanctions described in subsection (b) on related foreign person", refs := [⟨UsLaw.Usc.T22.«s9528», "b", some 10⟩, ⟨UsLaw.Usc.T22.«s9528», "a/1", some 1⟩, ⟨UsLaw.Usc.T22.«s9528», "a/2/A", some 8⟩, ⟨UsLaw.Usc.T22.«s9528», "a/2/B", some 9⟩], quote := "shall also be imposed on any foreign person" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9528», "a/2/A", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9528», "a/2/B", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9528», "b", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9528», "b/1", some 11⟩, rules := [{ kind := .duty, who := "President", what := "exercise IEEPA powers to block property of foreign person", refs := [⟨UsLaw.Usc.T22.«s9528», "a", some 0⟩], quote := "President shall exercise all powers granted" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9528», "b/2", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9528», "b/2/A", some 13⟩, rules := [{ kind := .duty, who := "Secretary of State and Secretary of Homeland Security", what := "deny visa and exclude foreign person if individual", refs := [⟨UsLaw.Usc.T22.«s9528», "a", some 0⟩], quote := "Secretary of State shall deny a visa" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9528», "b/2/B", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9528», "b/2/B/i", some 15⟩, rules := [{ kind := .duty, who := "issuing consular officer, Secretary of State, or Secretary of Homeland Security", what := "revoke any visa or entry documentation issued to foreign person", refs := [⟨UsLaw.Usc.T22.«s9528», "a", some 0⟩], quote := "shall revoke any visa or other entry documentation" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9528», "b/2/B/ii", some 16⟩, rules := [{ kind := .effect, who := "foreign person", what := "revocation takes effect immediately and cancels other visas or documentation", refs := [⟨UsLaw.Usc.T22.«s9528», "b/2/B/i", some 15⟩], quote := "revocation under clause (i) shall take effect" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9528», "c", some 17⟩, rules := [{ kind := .power, who := "President", what := "waive application of sanctions under subsection (b)", cond := ["President determines waiver is in national security interest"], refs := [⟨UsLaw.Usc.T22.«s9528», "b", some 10⟩], quote := "may waive the application of sanctions under subsection (b)" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9528», "d", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9528», "d/1", some 19⟩, rules := [{ kind := .definition, who := "financial, material, or technological support", what := "meaning given in 31 CFR 542.304", quote := "“financial, material, or technological support” has the meaning" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9528», "d/2", some 20⟩, rules := [{ kind := .definition, who := "foreign person", what := "meaning given in 31 CFR 594.304", refs := [⟨UsLaw.Cfr.T31.«s594.304», "", none⟩], quote := "term “foreign person” has the meaning" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9528», "d/3", some 21⟩, rules := [{ kind := .definition, who := "Syria", what := "meaning given in 31 CFR 542.316", quote := "term “Syria” has the meaning given" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
+
+noncomputable def c_s9529 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9529»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9529», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9529», "a/1", some 1⟩, rules := [{ kind := .power, who := "President", what := "direct Ex-Im Bank not to approve credit assistance", refs := [⟨UsLaw.Usc.T22.«s9529», "a", some 0⟩], quote := "direct the Export-Import Bank of the" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9529», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9529», "a/2/A", some 3⟩, rules := [{ kind := .power, who := "President", what := "order Government to deny export permissions under EAA", refs := [⟨UsLaw.Usc.T22.«s9529», "a", some 0⟩], quote := "order the United States Government not" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9529», "a/2/B", some 4⟩, rules := [{ kind := .power, who := "President", what := "order Government to deny export permissions under AECA", refs := [⟨UsLaw.Usc.T22.«s9529», "a", some 0⟩], quote := "order the United States Government not" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9529», "a/2/C", some 5⟩, rules := [{ kind := .power, who := "President", what := "order Government to deny export permissions under AEA", refs := [⟨UsLaw.Usc.T22.«s9529», "a", some 0⟩], quote := "order the United States Government not" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9529», "a/2/D", some 6⟩, rules := [{ kind := .power, who := "President", what := "order Government to deny export permissions under other statutes", refs := [⟨UsLaw.Usc.T22.«s9529», "a", some 0⟩], quote := "order the United States Government not" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9529», "a/3", some 7⟩, rules := [{ kind := .power, who := "President", what := "prohibit US financial institutions from extending qualifying credit", exc := ["person relieves human suffering and credit provided therefor"], amt := "$10,000,000", refs := [⟨UsLaw.Usc.T22.«s9529», "a", some 0⟩], quote := "prohibit any United States financial institution" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9529», "a/4", some 8⟩, rules := [{ kind := .power, who := "President", what := "direct US executive director to oppose international loans", refs := [⟨UsLaw.Usc.T22.«s9529», "a", some 0⟩], quote := "direct the United States executive director" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9529», "a/5", some 9⟩, rules := [{ kind := .effect, who := "sanctioned person", what := "imposition of a/5/A or a/5/B treated as one or two sanctions", refs := [⟨UsLaw.Usc.T22.«s9529», "a/5/A", some 10⟩, ⟨UsLaw.Usc.T22.«s9529», "a/5/B", some 11⟩, ⟨UsLaw.Usc.T22.«s9529», "b", some 22⟩], quote := "shall be treated as one sanction" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9529», "a/5/A", some 10⟩, rules := [{ kind := .prohibition, who := "Board of Governors or FRBNY", what := "designate financial institution as primary dealer", refs := [⟨UsLaw.Usc.T22.«s9529», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s9529», "a/5", some 9⟩], quote := "Neither the Board of Governors of" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9529», "a/5/B", some 11⟩, rules := [{ kind := .prohibition, who := "financial institution", what := "serve as agent or repository of US Government funds", refs := [⟨UsLaw.Usc.T22.«s9529», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s9529», "a/5", some 9⟩], quote := "may not serve as agent of" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9529», "a/6", some 12⟩, rules := [{ kind := .prohibition, who := "United States Government", what := "procure goods or services from sanctioned person", refs := [⟨UsLaw.Usc.T22.«s9529», "a", some 0⟩], quote := "United States Government may not procure" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9529», "a/7", some 13⟩, rules := [{ kind := .power, who := "President", what := "prohibit foreign exchange transactions involving sanctioned person", refs := [⟨UsLaw.Usc.T22.«s9529», "a", some 0⟩], quote := "prohibit any transactions in foreign exchange" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9529», "a/8", some 14⟩, rules := [{ kind := .power, who := "President", what := "prohibit banking transfers involving interest of sanctioned person", refs := [⟨UsLaw.Usc.T22.«s9529», "a", some 0⟩], quote := "prohibit any transfers of credit or" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9529», "a/9", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9529», "a/9/A", some 16⟩, rules := [{ kind := .power, who := "President", what := "prohibit acquiring, holding, transferring, or exporting property", refs := [⟨UsLaw.Usc.T22.«s9529», "a", some 0⟩], quote := "acquiring, holding, withholding, using, transferring" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9529», "a/9/B", some 17⟩, rules := [{ kind := .power, who := "President", what := "prohibit dealing in or exercising rights in property", refs := [⟨UsLaw.Usc.T22.«s9529», "a", some 0⟩], quote := "dealing in or exercising any right" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9529», "a/9/C", some 18⟩, rules := [{ kind := .power, who := "President", what := "prohibit conducting transactions involving such property", refs := [⟨UsLaw.Usc.T22.«s9529», "a", some 0⟩], quote := "conducting any transaction involving such property" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9529», "a/10", some 19⟩, rules := [{ kind := .power, who := "President", what := "prohibit US persons from investing in sanctioned person", refs := [⟨UsLaw.Usc.T22.«s9529», "a", some 0⟩], quote := "prohibit any United States person from" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9529», "a/11", some 20⟩, rules := [{ kind := .power, who := "President", what := "direct visa denial and exclusion of corporate officers", refs := [⟨UsLaw.Usc.T22.«s9529», "a", some 0⟩], quote := "direct the Secretary of State to" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9529», "a/12", some 21⟩, rules := [{ kind := .power, who := "President", what := "impose subsection sanctions on principal executive officers", refs := [⟨UsLaw.Usc.T22.«s9529», "a", some 0⟩], quote := "impose on the principal executive officer" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9529», "b", some 22⟩, rules := [{ kind := .definition, who := "sanctioned person", what := "person subject to sanctions under specified sections", refs := [⟨UsLaw.Usc.T22.«s9524», "a/2", some 4⟩, ⟨UsLaw.Usc.T22.«s9525», "b", some 1⟩, ⟨UsLaw.Usc.T22.«s9526», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s9527», "a", some 0⟩], quote := "“sanctioned person” means a person subject" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
+
+noncomputable def c_s9530 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9530»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9530», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9530», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "intelligence activities", what := "part does not apply to certain intelligence activities", quote := "shall not apply with respect to" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9530», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "alien admission", what := "part does not apply to admissions required by international agreements", quote := "shall not apply with respect to" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9530», "b", some 3⟩, rules := [{ kind := .power, who := "President", what := "waive application of imposed sanctions", cond := ["waiver is in national security interest"], refs := [⟨UsLaw.Usc.T22.«s9511», "", none⟩], quote := "may waive the application of those" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9530», "c", some 4⟩, rules := [{ kind := .power, who := "President", what := "terminate application of sanctions upon notice and justification", cond := ["person stops activity and assures future compliance"], refs := [⟨UsLaw.Usc.T22.«s9511», "", none⟩, ⟨UsLaw.Usc.T22.«s9524», "", none⟩, ⟨UsLaw.Usc.T22.«s9525», "", none⟩, ⟨UsLaw.Usc.T22.«s9526», "", none⟩, ⟨UsLaw.Usc.T22.«s9527», "", none⟩, ⟨UsLaw.Usc.T22.«s9528», "", none⟩], quote := "may terminate the application of sanctions" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9530», "c/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9530», "c/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9530», "c/2/A", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9530», "c/2/B", some 8⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s9531 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9531»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9531», "a", some 0⟩, rules := [{ kind := .exemption, who := "activities of NASA", what := "chapter does not apply to NASA activities", quote := "shall not apply with respect to" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9531», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9531», "b/1", some 2⟩, rules := [{ kind := .effect, who := "NASA space launch", what := "chapter does not authorize sanctions impeding Russian supplies", refs := [⟨UsLaw.Usc.T22.«s9531», "b", some 1⟩], quote := "Nothing in this chapter or the" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9531», "b/2", some 3⟩, rules := [{ kind := .effect, who := "non-DoD customer launch", what := "chapter does not authorize sanctions impeding Russian supplies", refs := [⟨UsLaw.Usc.T22.«s9531», "b", some 1⟩], quote := "Nothing in this chapter or the" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s9532 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9532»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9532», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9532», "1", some 0⟩, rules := [{ kind := .effect, who := "rocket engine limitations", what := "part does not supersede NDAA rocket engine limitations", quote := "Nothing in this part or the" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9532», "2", some 1⟩, rules := [{ kind := .effect, who := "DoD contractors", what := "part does not prohibit DoD contractors acquiring components", quote := "Nothing in this part or the" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s9541 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9541»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9541», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9541», "1", some 0⟩, rules := [{ kind := .purpose, who := "Congress", what := "findings on Russian malign influence and corruption", quote := "Congress makes the following findings" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9541», "2", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "findings on Russian independent media curtailment and disinformation", quote := "Congress makes the following findings" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9541», "3", some 2⟩, rules := [{ kind := .purpose, who := "Congress", what := "findings on Russian violations of Budapest and Helsinki commitments", quote := "Congress makes the following findings" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9541», "4", some 3⟩, rules := [{ kind := .purpose, who := "Congress", what := "findings on Russian noncompliance with Georgia ceasefire terms", quote := "Congress makes the following findings" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9541», "5", some 4⟩, rules := [{ kind := .purpose, who := "Congress", what := "findings on Russian noncompliance with Minsk agreements", quote := "Congress makes the following findings" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9541», "6", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9541», "6/A", some 6⟩, rules := [{ kind := .purpose, who := "Congress", what := "findings on Russian violation of INF Treaty", quote := "in violation of the Treaty between" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9541», "6/B", some 7⟩, rules := [{ kind := .purpose, who := "Congress", what := "findings on Russian noncompliance with Open Skies Treaty", quote := "failing to meet its obligations under" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s9542 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9542»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9542», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9542», "1", some 0⟩, rules := [{ kind := .purpose, who := "Congress", what := "sense of Congress on Russian responsibility for Ukraine violence", quote := "It is the sense of Congress" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9542», "2", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9542», "2/A", some 2⟩, rules := [{ kind := .purpose, who := "Congress", what := "sense of Congress that President demand Russian withdrawal", quote := "It is the sense of Congress" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9542», "2/B", some 3⟩, rules := [{ kind := .purpose, who := "Congress", what := "sense of Congress that President demand border control return", quote := "It is the sense of Congress" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9542», "2/C", some 4⟩, rules := [{ kind := .purpose, who := "Congress", what := "sense of Congress that President demand Russia cease subversion", quote := "It is the sense of Congress" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9542», "3", some 5⟩, rules := [{ kind := .purpose, who := "Congress", what := "sense of Congress on Russian threats to Georgia and Ukraine", quote := "It is the sense of Congress" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9542», "4", some 6⟩, rules := [{ kind := .purpose, who := "Congress", what := "sense of Congress on European and Eurasian resilience", quote := "It is the sense of Congress" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9542», "5", some 7⟩, rules := [{ kind := .purpose, who := "Congress", what := "sense of Congress supporting NATO and European Union", quote := "It is the sense of Congress" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9542», "6", some 8⟩, rules := [{ kind := .purpose, who := "Congress", what := "sense of Congress on NATO importance to security", quote := "It is the sense of Congress" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9542», "7", some 9⟩, rules := [{ kind := .purpose, who := "Congress", what := "sense of Congress on cooperating with European Union", quote := "It is the sense of Congress" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9542», "8", some 10⟩, rules := [{ kind := .purpose, who := "Congress", what := "sense of Congress on Council of Europe media freedom commission", quote := "It is the sense of Congress" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9542», "9", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9542», "9/A", some 12⟩, rules := [{ kind := .purpose, who := "Congress", what := "sense of Congress on identifying Eurasian vulnerabilities to aggression", quote := "It is the sense of Congress" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9542», "9/B", some 13⟩, rules := [{ kind := .purpose, who := "Congress", what := "sense of Congress on establishing plans for vulnerabilities", quote := "It is the sense of Congress" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9542», "9/C", some 14⟩, rules := [{ kind := .purpose, who := "Congress", what := "sense of Congress on preventing illicit Russian financing", quote := "It is the sense of Congress" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9542», "9/D", some 15⟩, rules := [{ kind := .purpose, who := "Congress", what := "sense of Congress on prosecuting Russian corruption", quote := "It is the sense of Congress" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9542», "9/E", some 16⟩, rules := [{ kind := .purpose, who := "Congress", what := "sense of Congress on complying with OECD Anti-Bribery Convention", quote := "It is the sense of Congress" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9542», "10", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9542», "10/A", some 18⟩, rules := [{ kind := .purpose, who := "Congress", what := "sense of Congress on imposing Sergei Magnitsky Act sanctions", quote := "It is the sense of Congress" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9542», "10/B", some 19⟩, rules := [{ kind := .purpose, who := "Congress", what := "sense of Congress on imposing Global Magnitsky Act sanctions", quote := "It is the sense of Congress" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
+
+noncomputable def c_s9543 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9543»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9543», "a", some 0⟩, rules := [{ kind := .appropriation, who := "Countering Russian Influence Fund", what := "authorizes appropriations for fiscal years 2020 through 2023", amt := "$250,000,000", quote := "authorized to be appropriated for the" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9543», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9543», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9543», "b/1/A", some 3⟩, rules := [{ kind := .duty, who := "Countering Russian Influence Fund", what := "assist NATO or EU members vulnerable and lacking capacity", refs := [⟨UsLaw.Usc.T22.«s9543», "b", some 1⟩], quote := "assist in protecting critical infrastructure" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9543», "b/1/A/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9543», "b/1/A/ii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9543», "b/1/B", some 6⟩, rules := [{ kind := .duty, who := "Countering Russian Influence Fund", what := "assist countries participating in NATO or EU enlargement", refs := [⟨UsLaw.Usc.T22.«s9543», "b", some 1⟩], quote := "Countries that are participating in the" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9543», "b/2", some 7⟩, rules := [{ kind := .duty, who := "Countering Russian Influence Fund", what := "combat corruption and strengthen judiciaries in specified countries", refs := [⟨UsLaw.Usc.T22.«s9543», "b/1", some 2⟩], quote := "combat corruption, improve the rule of" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9543», "b/3", some 8⟩, rules := [{ kind := .duty, who := "Countering Russian Influence Fund", what := "respond to humanitarian crises from Russian invasions", refs := [⟨UsLaw.Usc.T22.«s9543», "b", some 1⟩], quote := "respond to the humanitarian crises and" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9543», "b/4", some 9⟩, rules := [{ kind := .duty, who := "Countering Russian Influence Fund", what := "improve legislative processes and political transparency", refs := [⟨UsLaw.Usc.T22.«s9543», "b/1", some 2⟩], quote := "improve participatory legislative processes and legal" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9543», "b/5", some 10⟩, rules := [{ kind := .duty, who := "Countering Russian Influence Fund", what := "build civil society and media capacity countering Russia", refs := [⟨UsLaw.Usc.T22.«s9543», "b/1", some 2⟩], quote := "build the capacity of civil society" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9543», "b/6", some 11⟩, rules := [{ kind := .duty, who := "Countering Russian Influence Fund", what := "assist Secretary of State in countering propaganda", refs := [⟨UsLaw.Usc.T22.«s9543», "b", some 1⟩], quote := "assist the Secretary of State in" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9543», "b/7", some 12⟩, rules := [{ kind := .duty, who := "Countering Russian Influence Fund", what := "assist US foreign policy agencies providing assistance", refs := [⟨UsLaw.Usc.T22.«s9543», "b", some 1⟩], quote := "assist United States agencies that operate" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9543», "c", some 13⟩, rules := [{ kind := .power, who := "Secretary of State", what := "modify subsection (b) goals after 15 days notice", refs := [⟨UsLaw.Usc.T22.«s9543», "b", some 1⟩], quote := "Secretary of State may modify the" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9543», "d", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9543», "d/1", some 15⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "coordinate and carry out activities to achieve goals", refs := [⟨UsLaw.Usc.T22.«s9543», "b", some 1⟩, ⟨UsLaw.Usc.T22.«s9543», "d/2", some 16⟩], quote := "Secretary of State shall, acting through" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9543», "d/2", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9543», "d/2/A", some 17⟩, rules := [{ kind := .power, who := "Secretary of State", what := "carry out goal activities through US Government initiatives", refs := [⟨UsLaw.Usc.T22.«s9543», "d/1", some 15⟩], quote := "initiatives of the United States Government" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9543», "d/2/B", some 18⟩, rules := [{ kind := .power, who := "Secretary of State", what := "carry out goal activities through Federal grant programs", refs := [⟨UsLaw.Usc.T22.«s9543», "d/1", some 15⟩], quote := "Federal grant programs such as the" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9543», "d/2/C", some 19⟩, rules := [{ kind := .power, who := "Secretary of State", what := "carry out goal activities through nongovernmental organizations", refs := [⟨UsLaw.Usc.T22.«s9543», "d/1", some 15⟩], quote := "nongovernmental or international organizations, such as" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9543», "d/3", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9543», "d/3/A", some 21⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "submit annual report on goal implementation activities", when := "annually by April 1", refs := [⟨UsLaw.Usc.T22.«s9543», "b", some 1⟩, ⟨UsLaw.Usc.T22.«s9543», "d/3/B", some 22⟩], quote := "submit to the appropriate congressional committees" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9543», "d/3/B", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9543», "d/3/B/i", some 23⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "report funding amount for each program or activity", refs := [⟨UsLaw.Usc.T22.«s9543», "d/3/A", some 21⟩], quote := "amount of funding for the program" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9543», "d/3/B/ii", some 24⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "report relevant goal for each program or activity", refs := [⟨UsLaw.Usc.T22.«s9543», "d/3/A", some 21⟩], quote := "goal described in subsection (b) to" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9543», "d/3/B/iii", some 25⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "report assessment of whether goal was met", refs := [⟨UsLaw.Usc.T22.«s9543», "d/3/A", some 21⟩], quote := "assessment of whether or not the" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9543», "e", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9543», "e/1", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9543», "e/1/A", some 28⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "ensure coordination with EU and its institutions", refs := [⟨UsLaw.Usc.T22.«s9543», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9543», "e/1/B", some 29⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "ensure coordination with NATO or EU member governments", refs := [⟨UsLaw.Usc.T22.«s9543», "b", some 1⟩], quote := "governments of countries that are members" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9543», "e/1/C", some 30⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "ensure coordination with relevant international and funding entities", refs := [⟨UsLaw.Usc.T22.«s9543», "b", some 1⟩], quote := "international organizations and quasi-governmental funding" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9543», "e/2", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9543», "e/2/A", some 32⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "submit annual report on foreign partner goal funding", when := "annually by April 1", refs := [⟨UsLaw.Usc.T22.«s9543», "b", some 1⟩, ⟨UsLaw.Usc.T22.«s9543», "e/2/B", some 36⟩], quote := "submit to the appropriate congressional committees" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9543», "e/2/A/i", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9543», "e/2/A/ii", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9543», "e/2/A/iii", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9543», "e/2/B", some 36⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "assess whether foreign funding is commensurate with US funding", refs := [⟨UsLaw.Usc.T22.«s9543», "e/2/A", some 32⟩], quote := "assessment of whether the funding described" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9543», "f", some 37⟩, rules := [{ kind := .effect, who := "United States foreign assistance", what := "section does not limit assistance outside Fund", quote := "Nothing in this section shall be" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9543», "g", some 38⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "establish pilot program for Foreign Service governance positions", refs := [⟨UsLaw.Usc.T22.«s9543», "b/1", some 2⟩], quote := "Secretary of State shall establish a" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38] }
+
+noncomputable def c_s9544 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9544»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9544», "a", some 0⟩, rules := [{ kind := .duty, who := "President", what := "submit annual report on Russian government-controlled media organizations", when := "annually after 90 days from August 2, 2017", refs := [⟨UsLaw.Usc.T22.«s9544», "b", some 1⟩], quote := "President shall submit to the appropriate" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9544», "b", some 1⟩, rules := [{ kind := .permission, who := "President", what := "submit classified annex to media report", refs := [⟨UsLaw.Usc.T22.«s9544», "a", some 0⟩], quote := "report required by subsection (a) shall" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s9545 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s9545»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s9545», "a", some 0⟩, rules := [{ kind := .duty, who := "President", what := "submit report on Russian election influence funds", when := "annually, starting within 90 days of August 2, 2017", refs := [⟨UsLaw.Usc.T22.«s9545», "c/1", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9545», "b", some 1⟩, rules := [{ kind := .procedure, who := "President", what := "submit report unclassified with optional classified annex", refs := [⟨UsLaw.Usc.T22.«s9545», "a", some 0⟩], quote := "Each report required by subsection (a)" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9545», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9545», "c/1", some 3⟩, rules := [{ kind := .definition, who := "appropriate congressional committees and leadership", what := "committees and leadership named in subparagraphs (A) and (B)", refs := [⟨UsLaw.Usc.T22.«s9545», "c/1/A", some 4⟩, ⟨UsLaw.Usc.T22.«s9545», "c/1/B", some 5⟩], quote := "The term “appropriate congressional committees and leadership”" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9545», "c/1/A", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9545», "c/1/B", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9545», "c/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s9545», "c/2/A", some 7⟩, rules := [{ kind := .definition, who := "Russian person", what := "citizen or national of the Russian Federation", quote := "an individual who is a citizen" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s9545», "c/2/B", some 8⟩, rules := [{ kind := .definition, who := "Russian person", what := "entity organized under or subject to Russian laws", quote := "an entity organized under the laws" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def all : List Coverage := [c_s8907, c_s8908, c_s8909, c_s8910, c_s8921, c_s8922, c_s8923, c_s8924, c_s8925, c_s8925a, c_s8926, c_s8926a, c_s8927, c_s8928, c_s8929, c_s8930, c_s9001, c_s9002, c_s9003, c_s9004, c_s9005, c_s9006, c_s9007, c_s9008, c_s9009, c_s9010, c_s9011, c_s9101, c_s9111, c_s9112, c_s9113, c_s9114, c_s9121, c_s9122, c_s9123, c_s9124, c_s9125, c_s9141, c_s9201, c_s9202, c_s9203, c_s9211, c_s9212, c_s9213, c_s9214, c_s9221, c_s9221a, c_s9221b, c_s9221c, c_s9222, c_s9223, c_s9224, c_s9225, c_s9226, c_s9227, c_s9228, c_s9229, c_s9230, c_s9231, c_s9241, c_s9241a, c_s9241b, c_s9242, c_s9243, c_s9251, c_s9252, c_s9254, c_s9255, c_s9261, c_s9265, c_s9265a, c_s9269, c_s9269a, c_s9269b, c_s9269c, c_s9269d, c_s9301, c_s9302, c_s9303, c_s9304, c_s9305, c_s9306, c_s9307, c_s9308, c_s9401, c_s9402, c_s9403, c_s9404, c_s9405, c_s9406, c_s9407, c_s9408, c_s9409, c_s9410, c_s9411, c_s9412, c_s9421, c_s9422, c_s9423, c_s9424, c_s9501, c_s9502, c_s9511, c_s9521, c_s9522, c_s9523, c_s9524, c_s9525, c_s9526, c_s9527, c_s9528, c_s9529, c_s9530, c_s9531, c_s9532, c_s9541, c_s9542, c_s9543, c_s9544, c_s9545]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s9687, c_s9688, c_s9689, c_s9701, c_s9702, c_s9703, c_s9711, c_s9712, c_s9721, c_s9722, c_s9731, c_s9741, c_s9751, c_s9752, c_s9753, c_s9754, c_s9761, c_s9762, c_s9763, c_s9801, c_s9802, c_s9803].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s9804, c_s9805, c_s9806, c_s9807, c_s9808, c_s9809, c_s9810, c_s9901, c_s9902, c_s9903, c_s9904, c_s9905, c_s9906, c_s290b, c_s290c, c_s290d, c_s290e, c_s290e_1, c_s290f, c_s290g, c_s290g_1, c_s290g_10, c_s290g_11, c_s290g_12, c_s290g_13, c_s290g_14, c_s290g_15, c_s290g_16, c_s290g_17, c_s290g_18, c_s290g_19, c_s290g_2, c_s290g_20, c_s290g_21, c_s290g_22, c_s290g_23, c_s290g_24, c_s290g_25, c_s290g_26, c_s290g_3, c_s290g_4, c_s290g_5, c_s290g_6, c_s290g_7, c_s290g_8, c_s290h, c_s290h_1, c_s290h_2, c_s290h_3, c_s290h_4, c_s290h_5].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s290h_6, c_s290h_7, c_s290h_8, c_s290i, c_s290i_1, c_s290i_10, c_s290i_11, c_s290i_12, c_s290i_13, c_s290i_2, c_s290i_3, c_s290i_4, c_s290i_5, c_s290i_6, c_s290i_7, c_s290i_8, c_s290i_9, c_s290j, c_s290j_1, c_s290k, c_s290k_1, c_s290k_10, c_s290k_11, c_s290k_2, c_s290k_3, c_s290k_4, c_s290k_5, c_s290k_6, c_s290k_7, c_s290k_8, c_s290k_9, c_s290l, c_s290l_1, c_s290l_10, c_s290l_2, c_s290l_3, c_s290l_4, c_s290l_5, c_s290l_6, c_s290l_7, c_s290l_8, c_s290l_9, c_s290m, c_s290m_1, c_s290m_2, c_s290m_3, c_s290m_4].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s8907, c_s8908, c_s8909, c_s8910, c_s8921, c_s8922, c_s8923, c_s8924, c_s8925, c_s8925a, c_s8926, c_s8926a].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s8927, c_s8928, c_s8929, c_s8930, c_s9001, c_s9002, c_s9003, c_s9004, c_s9005, c_s9006, c_s9007, c_s9008, c_s9009, c_s9010, c_s9011, c_s9101, c_s9111, c_s9112, c_s9113, c_s9114, c_s9121, c_s9122].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s9123, c_s9124, c_s9125, c_s9141, c_s9201, c_s9202, c_s9203, c_s9211, c_s9212, c_s9213, c_s9214, c_s9221, c_s9221a, c_s9221b, c_s9221c, c_s9222].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s9223, c_s9224, c_s9225, c_s9226, c_s9227, c_s9228, c_s9229, c_s9230, c_s9231, c_s9241, c_s9241a, c_s9241b, c_s9242, c_s9243, c_s9251, c_s9252, c_s9254, c_s9255, c_s9261, c_s9265, c_s9265a, c_s9269, c_s9269a, c_s9269b, c_s9269c, c_s9269d, c_s9301, c_s9302, c_s9303, c_s9304, c_s9305, c_s9306, c_s9307].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok4 : [c_s9308, c_s9401, c_s9402, c_s9403, c_s9404, c_s9405, c_s9406, c_s9407, c_s9408, c_s9409, c_s9410, c_s9411, c_s9412, c_s9421, c_s9422, c_s9423, c_s9424, c_s9501, c_s9502, c_s9511].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok5 : [c_s9521, c_s9522, c_s9523, c_s9524, c_s9525, c_s9526, c_s9527, c_s9528, c_s9529, c_s9530, c_s9531, c_s9532, c_s9541, c_s9542, c_s9543, c_s9544, c_s9545].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T22.N8

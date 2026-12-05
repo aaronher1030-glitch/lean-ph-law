@@ -1,2664 +1,1260 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Cfr.T43.S0
-import UsLaw.Cfr.T43.S12
-import UsLaw.Cfr.T43.S13
+import UsLaw.Cfr.T25.S3
+import UsLaw.Cfr.T43.S14
 import UsLaw.Cfr.T43.S4
 import UsLaw.Cfr.T43.S5
-import UsLaw.Usc.T16.S14
+import UsLaw.Usc.T16.S11
+import UsLaw.Usc.T16.S15
+import UsLaw.Usc.T18.S3
+import UsLaw.Usc.T25.S2
+import UsLaw.Usc.T25.S3
 import UsLaw.Usc.T25.S4
+import UsLaw.Usc.T25.S5
+import UsLaw.Usc.T42.S24
+import UsLaw.Usc.T43.S1
+import UsLaw.Usc.T44.S0
 import UsLaw.Usc.T5.S0
-import UsLaw.Usc.T5.S1
 
 namespace UsLaw.Rules.Cfr.T43.N31
 open UsLaw
 
-noncomputable def c_s49_805 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s49.805»,
+noncomputable def c_s2916_2_1 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2916.2-1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s49.805», "a", some 0⟩, rules := [{ kind := .permission, who := "person", what := "casually collect common invertebrate or plant paleontological resources", exc := ["BLM land is closed to casual collecting"], scope := "BLM-administered land", quote := "Casual collecting of common invertebrate or" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s49.805», "b", some 1⟩, rules := [{ kind := .permission, who := "person", what := "casually collect common invertebrate or plant paleontological resources", scope := "Reclamation special use areas", quote := "allowed on lands administered by Reclamation" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s49.805», "c", some 2⟩, rules := [{ kind := .duty, who := "person", what := "learn managing bureau, casual collecting status, and procedures", quote := "responsible for learning which bureau manages" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T43.«s2916.2-1», "a", some 0⟩, rules := [{ kind := .right, who := "eligible citizen, group, or authorized corporation", what := "file an application for fur farming lease", quote := "may file an application." }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2916.2-1», "b", some 1⟩, rules := [{ kind := .procedure, who := "applicant", what := "file application in duplicate in proper office with specified contents", quote := "application should contain or be" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2916.2-1», "b/1", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "provide name, address, business nature, and principal place", quote := "Applicant's full name, post office" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2916.2-1», "b/2/i", some 4⟩, rules := [{ kind := .duty, who := "individual, partner, or association applicant", what := "state age and citizenship status and file articles", quote := "statement of the age and" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2916.2-1», "b/2/ii", some 5⟩, rules := [{ kind := .duty, who := "corporation applicant", what := "file certified articles, authority, and authorizing corporate resolutions", quote := "corporation shall file a certified" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2916.2-1», "b/3", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "describe land by subdivision or metes and bounds", quote := "Description of the land for" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2916.2-1», "b/4", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "state experience in and knowledge of fur farming", quote := "statement as to the applicant's" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2916.2-1», "b/5", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "state animal kind, proposed counts, stocking method, and license compliance", quote := "statement as to the kind" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2916.2-1», "b/6", some 9⟩, rules := [{ kind := .duty, who := "applicant", what := "provide detailed statement of need for island area exceeding 640 acres", quote := "detailed statement of the reasons" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2916.2-1», "b/7", some 10⟩, rules := [{ kind := .duty, who := "applicant", what := "state investigation results on land and climate suitability", quote := "statement of the nature and" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2916.2-1», "b/8", some 11⟩, rules := [{ kind := .duty, who := "applicant", what := "state occupancy or claims by Alaska natives or others", quote := "statement as to whether the" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2916.2-1», "b/9", some 12⟩, rules := [{ kind := .duty, who := "applicant", what := "state presence of beaver colonies or salmon streams if raising beavers", quote := "statement as to whether a" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2916.2-1», "b/10", some 13⟩, rules := [{ kind := .duty, who := "applicant", what := "state applicant acts solely on own account", quote := "acting solely on his own" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2916.2-1», "b/11", some 14⟩, rules := [{ kind := .duty, who := "applicant", what := "provide serial numbers of all other applications or leases under Act", quote := "serial numbers of all other" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2916.2-1», "b/12", some 15⟩, rules := [{ kind := .duty, who := "applicant", what := "make showing as to hot or medicinal springs", quote := "showing as to hot or" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2916.2-1», "b/13", some 16⟩, rules := [{ kind := .duty, who := "applicant", what := "accompany application with non-returnable $10 service fee", amt := "$10", quote := "accompanied by an application service" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2916.2-1», "c/1", some 18⟩, rules := [{ kind := .duty, who := "authorized officer", what := "issue leases on form approved by Director", quote := "issued on a form approved" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2916.2-1», "c/2", some 19⟩, rules := [{ kind := .duty, who := "lessee", what := "pay advance rental according to acreage tier", when := "prior to issuance and annually", amt := "$5 to $50", quote := "lessee shall pay an advance" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2916.2-1», "c/3", some 20⟩, rules := [{ kind := .duty, who := "lessee", what := "file annual operations report in duplicate with land office", when := "within 60 days after year", quote := "file with the land office" },
+        { kind := .duty, who := "lessee", what := "pay 1 percent royalty on gross receipts less advance rental", when := "at time of filing", amt := "1% gross receipts", quote := "pay, at the time of" }] }],
+    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 18, some 19, some 20] }
 
-noncomputable def c_s49_810 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s49.810»,
+noncomputable def c_s2916_2_2 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2916.2-2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s49.810», "a", some 0⟩, rules := [{ kind := .definition, who := "casual collecting", what := "collecting reasonable amount of common non-vertebrates for personal use", refs := [⟨UsLaw.Cfr.T43.«s49.810», "a/1", some 1⟩, ⟨UsLaw.Cfr.T43.«s49.810», "a/2", some 2⟩, ⟨UsLaw.Cfr.T43.«s49.810», "a/3", some 3⟩, ⟨UsLaw.Cfr.T43.«s49.810», "a/4", some 4⟩, ⟨UsLaw.Cfr.T43.«s49.810», "a/5", some 5⟩], quote := "Casual collecting means the collecting without" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s49.810», "a/1", some 1⟩, rules := [{ kind := .definition, who := "common non-vertebrate paleontological resources", what := "common invertebrate or plant paleontological resources", refs := [⟨UsLaw.Cfr.T43.«s49.810», "a", some 0⟩], quote := "common invertebrate or plant paleontological resources" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s49.810», "a/2", some 2⟩, rules := [{ kind := .definition, who := "reasonable amount", what := "maximum of 25 pounds per day per person", amt := "25 lbs/day/person", refs := [⟨UsLaw.Cfr.T43.«s49.810», "a", some 0⟩], quote := "maximum of 25 pounds of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s49.810», "a/3", some 3⟩, rules := [{ kind := .definition, who := "negligible disturbance", what := "little or no change to surface and minimal effect", refs := [⟨UsLaw.Cfr.T43.«s49.810», "a", some 0⟩], quote := "little or no change to the" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s49.810», "a/4", some 4⟩, rules := [{ kind := .definition, who := "non-commercial personal use", what := "use other than purchase, sale, financial gain, or research", refs := [⟨UsLaw.Cfr.T43.«s49.810», "a", some 0⟩], quote := "use other than for purchase, sale" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s49.810», "a/5", some 5⟩, rules := [{ kind := .definition, who := "non-powered hand tools", what := "tools not operated by motor and hand-carried by person", refs := [⟨UsLaw.Cfr.T43.«s49.810», "a", some 0⟩], quote := "tools that do not use or" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s49.810», "b", some 6⟩, rules := [{ kind := .power, who := "Federal land manager", what := "establish area-specific limits on casual collecting", quote := "may establish area-specific limits on casual" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s49.810», "c", some 7⟩, rules := [{ kind := .duty, who := "Federal land manager", what := "determine which non-vertebrate paleontological resources are not common", quote := "determine which non-vertebrate paleontological resources" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s49.810», "d", some 8⟩, rules := [{ kind := .prohibition, who := "person", what := "collecting common non-vertebrate paleontological resources inconsistent with subpart", quote := "Collecting common non-vertebrate paleontological resources" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+      { loc := ⟨UsLaw.Cfr.T43.«s2916.2-2», "", none⟩, rules := [{ kind := .duty, who := "assignor or sublessor", what := "file proposed assignment or sublease in duplicate within 90 days", when := "within 90 days from execution", quote := "must be filed in duplicate" },
+        { kind := .duty, who := "assignee or sublessee", what := "submit required statements and agree to lease provisions", refs := [⟨UsLaw.Cfr.T43.«s2916.2-1», "b/1", some 2⟩, ⟨UsLaw.Cfr.T43.«s2916.2-1», "b/2", some 3⟩, ⟨UsLaw.Cfr.T43.«s2916.2-1», "b/4", some 7⟩, ⟨UsLaw.Cfr.T43.«s2916.2-1», "b/5", some 8⟩, ⟨UsLaw.Cfr.T43.«s2916.2-1», "b/10", some 13⟩, ⟨UsLaw.Cfr.T43.«s2916.2-1», "b/11", some 14⟩], quote := "assignee or sublessee must submit" },
+        { kind := .effect, who := "assignment or sublease", what := "not recognized unless and until approved by authorizing officer", quote := "No assignment or sublease will" }] }],
+    worded := [none] }
 
-noncomputable def c_s50_1 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s50.1»,
+noncomputable def c_s2916_2_3 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2916.2-3»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s50.1», "", none⟩, rules := [{ kind := .purpose, who := "Department of the Interior", what := "establish procedure and criteria for reestablishing government-to-government relationship", refs := [⟨UsLaw.Cfr.T43.«s50.1», "a", some 0⟩, ⟨UsLaw.Cfr.T43.«s50.1», "b", some 1⟩], quote := "sets forth the Department's administrative" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.1», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.1», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.1», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.1», "b/2", some 3⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s2916.2-3», "", none⟩, rules := [{ kind := .duty, who := "authorized officer", what := "offer renewal lease up to 10 years if renewal approved", when := "within 90 days preceding expiration", quote := "lessee will be offered such" },
+        { kind := .effect, who := "filing of renewal application", what := "does not confer preference right to renewal", quote := "does not confer on the" },
+        { kind := .effect, who := "timely filing of renewal application", what := "authorizes exclusive fur-farming use pending final action", quote := "authorize the exclusive fur-farming use" }] }],
+    worded := [none] }
+
+noncomputable def c_s2916_2_4 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2916.2-4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s2916.2-4», "a/1", some 1⟩, rules := [{ kind := .power, who := "authorized officer", what := "terminate lease at request of lessee", cond := ["satisfactory showing made", "all charges paid"], quote := "authorized officer may terminate a lease" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2916.2-4», "a/2", some 2⟩, rules := [{ kind := .power, who := "authorized officer", what := "cancel lease for noncompliance or improper use", cond := ["default continues 60 days after notice"], quote := "lease may be canceled" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2916.2-4», "b/1", some 4⟩, rules := [{ kind := .prohibition, who := "lessee", what := "remove improvements or personal property from lands", exc := ["all moneys paid", "fur-bearing animals disposed in business"], refs := [⟨UsLaw.Cfr.T43.«s2916.2-4», "b/2", some 5⟩], quote := "may not be removed from the lands" },
+        { kind := .right, who := "lessee", what := "ninety days from expiration or termination to remove property", quote := "shall be allowed 90 days from" },
+        { kind := .effect, who := "property", what := "become property of the United States", when := "not removed within 90 days", quote := "shall become the property of" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2916.2-4», "b/2", some 5⟩, rules := [{ kind := .power, who := "authorizing officer", what := "require subsequent applicant to compensate lessee for improvements", cond := ["written petition within 30 days"], quote := "require the subsequent lease applicant" },
+        { kind := .power, who := "authorizing officer", what := "fix amount of compensation", cond := ["interested parties cannot agree"], quote := "amount shall be fixed by" },
+        { kind := .effect, who := "agreement", what := "ineffective without authorizing officer approval", quote := "must be approved by the authorizing" },
+        { kind := .effect, who := "subsequent lessee failure to pay", what := "constitutes just cause for lease cancellation", quote := "will be just cause for cancellation" }] }],
+    worded := [some 1, some 2, some 4, some 5] }
+
+noncomputable def c_s2920_0_1 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2920.0-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.0-1», "", none⟩, rules := [{ kind := .purpose, who := "regulations in this part", what := "establish procedures for processing non-Federal land use proposals", quote := "purpose of the regulations in this" }] }],
+    worded := [none] }
+
+noncomputable def c_s2920_0_3 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2920.0-3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.0-3», "", none⟩, rules := [{ kind := .other, who := "Secretary of the Interior", what := "authorized to issue regulations for public lands", refs := [⟨UsLaw.Usc.T43.«s1732», "", none⟩, ⟨UsLaw.Usc.T43.«s1733», "", none⟩, ⟨UsLaw.Usc.T43.«s1740», "", none⟩], quote := "authorize the Secretary of the Interior" }] }],
+    worded := [none] }
+
+noncomputable def c_s2920_0_5 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2920.0-5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.0-5», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.0-5», "a", some 0⟩, rules := [{ kind := .definition, who := "applicant", what := "person submitting land use authorization application", quote := "Applicant means any person who submits" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.0-5», "b", some 1⟩, rules := [{ kind := .definition, who := "authorized officer", what := "employee of BLM delegated authority", quote := "Authorized officer means any employee of" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.0-5», "c", some 2⟩, rules := [{ kind := .definition, who := "casual use", what := "short-term non-commercial activity causing no appreciable damage", quote := "Casual use means any short-term non-commercial" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.0-5», "d", some 3⟩, rules := [{ kind := .definition, who := "cost recovery", what := "fee charged to reimburse processing and monitoring costs", quote := "Cost recovery is a fee charged" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.0-5», "e", some 4⟩, rules := [{ kind := .definition, who := "easement", what := "non-possessory non-exclusive land interest authorization", quote := "Easement means an authorization for a" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.0-5», "f", some 5⟩, rules := [{ kind := .definition, who := "knowing and willful", what := "voluntary or conscious prohibited act or failure", quote := "Knowing and willful means that a" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.0-5», "g", some 6⟩, rules := [{ kind := .definition, who := "land use authorization", what := "authorization to use public lands issued under part", quote := "Land use authorization means any authorization" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.0-5», "h", some 7⟩, rules := [{ kind := .definition, who := "land use proposal", what := "informal written statement requesting land use consideration", quote := "Land use proposal means an informal" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.0-5», "i", some 8⟩, rules := [{ kind := .definition, who := "land use plan", what := "BLM resource management or management framework plan", quote := "Land use plan means resource management" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.0-5», "j", some 9⟩, rules := [{ kind := .definition, who := "lease", what := "authorization to possess and use public lands", quote := "Lease means an authorization to possess" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.0-5», "k", some 10⟩, rules := [{ kind := .definition, who := "permit", what := "short-term revocable public land use authorization", quote := "Permit means a short-term revocable authorization" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.0-5», "l", some 11⟩, rules := [{ kind := .definition, who := "person", what := "person or entity legally capable of holding lands", quote := "Person means any person or entity" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.0-5», "m", some 12⟩, rules := [{ kind := .definition, who := "proponent", what := "person submitting a land use proposal", quote := "Proponent means any person who submits" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.0-5», "n", some 13⟩, rules := [{ kind := .definition, who := "public lands", what := "lands administered by BLM excluding OCS and Indian", quote := "Public lands means lands or interests" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s2920_0_6 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2920.0-6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.0-6», "a", some 0⟩, rules := [{ kind := .duty, who := "authorized officer", what := "issue authorizations only at fair market value and conforming", quote := "Land use authorizations shall be issued" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.0-6», "b", some 1⟩, rules := [{ kind := .duty, who := "authorized officer", what := "consider duration impact and investment in setting requirements", quote := "authorized officer will consider the duration" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s2920_0_9 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2920.0-9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.0-9», "a", some 0⟩, rules := [{ kind := .duty, who := "person", what := "respond to information collection to obtain benefit", refs := [⟨UsLaw.Usc.T44.«s3501», "", none⟩, ⟨UsLaw.Usc.T43.«s1732», "", none⟩], quote := "You must respond to obtain a" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.0-9», "b", some 1⟩, rules := [{ kind := .procedure, who := "commenter", what := "send burden estimate comments to BLM and OMB", quote := "Send comments regarding this burden estimate" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s2920_1_1 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2920.1-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.1-1», "", none⟩, rules := [{ kind := .permission, who := "Bureau of Land Management", what := "authorize uses not specifically authorized or forbidden", quote := "may be authorized under this part" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.1-1», "a", some 0⟩, rules := [{ kind := .duty, who := "authorized officer", what := "use leases for substantial construction development or capital", refs := [⟨UsLaw.Cfr.T43.«s2920.9-3», "", none⟩], quote := "Leases shall be used to authorize" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.1-1», "b", some 1⟩, rules := [{ kind := .duty, who := "authorized officer", what := "use permits for uses up to three years", amt := "max 3 years", refs := [⟨UsLaw.Cfr.T43.«s2920.9-3», "", none⟩], quote := "Permits shall be used to authorize" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.1-1», "c", some 2⟩, rules := [{ kind := .power, who := "authorized officer", what := "use easements to assure compatibility with nearby uses", quote := "Easements may be used to assure" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.1-1», "d", some 3⟩, rules := [{ kind := .exemption, who := "casual use", what := "exempt from land use authorization requirements", quote := "No land use authorization is required" }] }],
     worded := [none, some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s50_10 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s50.10»,
+noncomputable def c_s2920_1_2 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2920.1-2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s50.10», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.10», "a", some 0⟩, rules := [{ kind := .duty, who := "requester", what := "include narrative with documentation describing governing document drafting", refs := [⟨UsLaw.Cfr.T43.«s50.11», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.10», "b", some 1⟩, rules := [{ kind := .duty, who := "requester", what := "include narrative with documentation describing ratification participant determination", refs := [⟨UsLaw.Cfr.T43.«s50.12», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.10», "c", some 2⟩, rules := [{ kind := .duty, who := "requester", what := "include duly ratified governing document", refs := [⟨UsLaw.Cfr.T43.«s50.13», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.10», "d", some 3⟩, rules := [{ kind := .duty, who := "requester", what := "include narrative describing governing document adoption in referendum", refs := [⟨UsLaw.Cfr.T43.«s50.14», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.10», "e", some 4⟩, rules := [{ kind := .duty, who := "requester", what := "include narrative describing elections conducted for government offices", refs := [⟨UsLaw.Cfr.T43.«s50.15», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.10», "f", some 5⟩, rules := [{ kind := .duty, who := "requester", what := "include duly enacted resolution authorizing officer to submit request", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.10», "g", some 6⟩, rules := [{ kind := .duty, who := "requester", what := "include certification signed and dated by authorized officer", quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s50_11 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s50.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s50.11», "", none⟩, rules := [{ kind := .duty, who := "requester", what := "describe how process ensured input and reflects community will", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s50_12 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s50.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s50.12», "", none⟩, rules := [{ kind := .duty, who := "requester", what := "explain voter list preparation and verification processes", refs := [⟨UsLaw.Cfr.T43.«s50.12», "a", some 0⟩, ⟨UsLaw.Cfr.T43.«s50.12», "b", some 12⟩, ⟨UsLaw.Cfr.T43.«s50.12», "c", some 23⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.12», "a", some 0⟩, rules := [{ kind := .duty, who := "Native Hawaiian community", what := "prepare list of Native Hawaiians eligible to vote", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.12», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.12», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "Native Hawaiian community", what := "base referendum voter list on reliable proof of descent", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.12», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "Native Hawaiian community", what := "make referendum voter list available for public inspection", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.12», "a/1/iii", some 4⟩, rules := [{ kind := .duty, who := "Native Hawaiian community", what := "allow individuals to contest voter list exclusion or inclusion", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.12», "a/1/iv", some 5⟩, rules := [{ kind := .duty, who := "Native Hawaiian community", what := "include adults demonstrating they are Native Hawaiians", refs := [⟨UsLaw.Cfr.T43.«s50.12», "b", some 12⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.12», "a/1/v", some 6⟩, rules := [{ kind := .duty, who := "Native Hawaiian community", what := "include adults demonstrating they are HHCA Native Hawaiians", refs := [⟨UsLaw.Cfr.T43.«s50.12», "c", some 23⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.12», "a/1/vi", some 7⟩, rules := [{ kind := .duty, who := "Native Hawaiian community", what := "identify voters who are HHCA Native Hawaiians", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.12», "a/1/vii", some 8⟩, rules := [{ kind := .prohibition, who := "Native Hawaiian community", what := "must not include persons younger than 18 years", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.12», "a/1/viii", some 9⟩, rules := [{ kind := .prohibition, who := "Native Hawaiian community", what := "must not include persons requesting removal from list", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.12», "a/2", some 10⟩, rules := [{ kind := .duty, who := "Native Hawaiian community", what := "make reasonable and prudent efforts ensuring list integrity", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.12», "a/3", some 11⟩, rules := [{ kind := .permission, who := "Native Hawaiian community", what := "may rely on State-prepared Native Hawaiian roll", refs := [⟨UsLaw.Cfr.T43.«s50.12», "a/1", some 1⟩, ⟨UsLaw.Cfr.T43.«s50.12», "a/2", some 10⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.12», "b", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.12», "b/1", some 13⟩, rules := [{ kind := .effect, who := "potential voter", what := "meets Native Hawaiian definition by State roll enumeration", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.12», "b/2", some 14⟩, rules := [{ kind := .effect, who := "potential voter", what := "meets Native Hawaiian definition by satisfying paragraph (c)", refs := [⟨UsLaw.Cfr.T43.«s50.12», "c", some 23⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.12», "b/3", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.12», "b/3/i", some 16⟩, rules := [{ kind := .effect, who := "potential voter", what := "meets Native Hawaiian definition by sworn statement of enumeration", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.12», "b/3/ii", some 17⟩, rules := [{ kind := .effect, who := "potential voter", what := "meets Native Hawaiian definition by sworn birth certificate statement", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.12», "b/3/iii", some 18⟩, rules := [{ kind := .effect, who := "potential voter", what := "meets Native Hawaiian definition by sworn court order statement", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.12», "b/3/iv", some 19⟩, rules := [{ kind := .effect, who := "potential voter", what := "meets Native Hawaiian definition by sworn enrollment records statement", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.12», "b/3/v", some 20⟩, rules := [{ kind := .effect, who := "potential voter", what := "meets Native Hawaiian definition by sworn descent records statement", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.12», "b/4", some 21⟩, rules := [{ kind := .effect, who := "potential voter", what := "meets Native Hawaiian definition by eligible sponsor's statement", refs := [⟨UsLaw.Cfr.T43.«s50.12», "b/1", some 13⟩, ⟨UsLaw.Cfr.T43.«s50.12», "b/2", some 14⟩, ⟨UsLaw.Cfr.T43.«s50.12», "b/3", some 15⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.12», "b/5", some 22⟩, rules := [{ kind := .effect, who := "potential voter", what := "meets Native Hawaiian definition by other reliable descent proof", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.12», "c", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.12», "c/1", some 24⟩, rules := [{ kind := .effect, who := "potential voter", what := "meets HHCA Native Hawaiian definition by DHHL records", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.12», "c/2", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.12», "c/2/i", some 26⟩, rules := [{ kind := .effect, who := "potential voter", what := "meets HHCA definition by sworn statement of DHHL enumeration", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.12», "c/2/ii", some 27⟩, rules := [{ kind := .effect, who := "potential voter", what := "meets HHCA definition by sworn statement of specified records", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.12», "c/2/iii", some 28⟩, rules := [{ kind := .effect, who := "potential voter", what := "meets HHCA definition by sworn statement of court order", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.12», "c/2/iv", some 29⟩, rules := [{ kind := .effect, who := "potential voter", what := "meets HHCA definition by sworn statement of descent records", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.12», "c/3", some 30⟩, rules := [{ kind := .effect, who := "potential voter", what := "meets HHCA definition by eligible sponsor's sworn statement", refs := [⟨UsLaw.Cfr.T43.«s50.12», "c/1", some 24⟩, ⟨UsLaw.Cfr.T43.«s50.12», "c/2", some 25⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.12», "c/4", some 31⟩, rules := [{ kind := .effect, who := "potential voter", what := "meets HHCA definition by other reliable eligibility means", quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31] }
-
-noncomputable def c_s50_13 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s50.13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s50.13», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.13», "a", some 0⟩, rules := [{ kind := .duty, who := "governing document", what := "state the government's official name", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.13», "b", some 1⟩, rules := [{ kind := .duty, who := "governing document", what := "prescribe manner government exercises sovereign powers", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.13», "c", some 2⟩, rules := [{ kind := .duty, who := "governing document", what := "establish institutions and structure of government and subdivisions", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.13», "d", some 3⟩, rules := [{ kind := .duty, who := "governing document", what := "authorize government to negotiate with federal, state, and private entities", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.13», "e", some 4⟩, rules := [{ kind := .duty, who := "governing document", what := "provide for periodic elections for government offices", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.13», "f", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.13», "f/1", some 6⟩, rules := [{ kind := .duty, who := "governing document", what := "permit HHCA Native Hawaiians to enroll", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.13», "f/2", some 7⟩, rules := [{ kind := .permission, who := "governing document", what := "may permit enrollment of non-HHCA Native Hawaiians", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.13», "f/3", some 8⟩, rules := [{ kind := .prohibition, who := "governing document", what := "must exclude persons who are not Native Hawaiians", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.13», "f/4", some 9⟩, rules := [{ kind := .duty, who := "governing document", what := "establish voluntary membership and voluntary relinquishment", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.13», "f/5", some 10⟩, rules := [{ kind := .prohibition, who := "governing document", what := "must exclude persons who voluntarily relinquished membership", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.13», "g", some 11⟩, rules := [{ kind := .duty, who := "governing document", what := "protect and preserve Native Hawaiians' HHCA and HHLRA rights", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.13», "h", some 12⟩, rules := [{ kind := .duty, who := "governing document", what := "protect and preserve liberties, rights, and privileges of affected persons", refs := [⟨UsLaw.Usc.T25.«s1301», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.13», "i", some 13⟩, rules := [{ kind := .duty, who := "governing document", what := "describe procedures for proposing and ratifying amendments", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.13», "j", some 14⟩, rules := [{ kind := .prohibition, who := "governing document", what := "must not contain provisions contrary to Federal law", quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s50_14 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s50.14»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s50.14», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.14», "a", some 0⟩, rules := [{ kind := .duty, who := "requester", what := "include referendum results certification with specified voter counts", refs := [⟨UsLaw.Cfr.T43.«s50.14», "a/1", some 1⟩, ⟨UsLaw.Cfr.T43.«s50.14», "a/2", some 2⟩, ⟨UsLaw.Cfr.T43.«s50.14», "a/3", some 3⟩, ⟨UsLaw.Cfr.T43.«s50.14», "a/4", some 4⟩, ⟨UsLaw.Cfr.T43.«s50.14», "a/5", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.14», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.14», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.14», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.14», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.14», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.14», "b", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.14», "b/1", some 7⟩, rules := [{ kind := .duty, who := "requester", what := "describe how and when proposed document text was available", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.14», "b/2", some 8⟩, rules := [{ kind := .duty, who := "requester", what := "describe how and when referendum notice was given", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.14», "b/3", some 9⟩, rules := [{ kind := .duty, who := "requester", what := "describe how reasonable opportunity to vote was accorded", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.14», "b/4", some 10⟩, rules := [{ kind := .duty, who := "requester", what := "describe how multi-ballot casting was prevented", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.14», "b/5", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.14», "b/5/i", some 12⟩, rules := [{ kind := .duty, who := "requester", what := "demonstrate referendum was free and fair", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.14», "b/5/ii", some 13⟩, rules := [{ kind := .duty, who := "requester", what := "demonstrate referendum was held by secret ballot or equivalent", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.14», "b/5/iii", some 14⟩, rules := [{ kind := .duty, who := "requester", what := "demonstrate referendum was open to verified adult Native Hawaiians", refs := [⟨UsLaw.Cfr.T43.«s50.12», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.14», "b/5/iv", some 15⟩, rules := [{ kind := .duty, who := "requester", what := "demonstrate referendum vote tallies excluded non-Native Hawaiian votes", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.14», "b/5/v", some 16⟩, rules := [{ kind := .duty, who := "requester", what := "demonstrate HHCA tallies excluded non-HHCA Native Hawaiian votes", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.14», "c", some 17⟩, rules := [{ kind := .duty, who := "requester", what := "describe verification of Native Hawaiian and HHCA status", refs := [⟨UsLaw.Cfr.T43.«s50.12», "", none⟩], quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s50_15 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s50.15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s50.15», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.15», "a", some 0⟩, rules := [{ kind := .duty, who := "requester", what := "show elections for government offices were free and fair", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.15», "b", some 1⟩, rules := [{ kind := .duty, who := "requester", what := "show elections were held by secret ballot or equivalent", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.15», "c", some 2⟩, rules := [{ kind := .duty, who := "requester", what := "show elections were open to all eligible Native Hawaiian members", quote := "" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s50_16 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s50.16»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s50.16», "", none⟩, rules := [{ kind := .duty, who := "Secretary", what := "grant request", cond := ["all eight criteria met"], refs := [⟨UsLaw.Cfr.T43.«s50.16», "a", some 0⟩, ⟨UsLaw.Cfr.T43.«s50.16», "b", some 1⟩, ⟨UsLaw.Cfr.T43.«s50.16», "c", some 2⟩, ⟨UsLaw.Cfr.T43.«s50.16», "d", some 3⟩, ⟨UsLaw.Cfr.T43.«s50.16», "e", some 4⟩, ⟨UsLaw.Cfr.T43.«s50.16», "f", some 5⟩, ⟨UsLaw.Cfr.T43.«s50.16», "g", some 6⟩, ⟨UsLaw.Cfr.T43.«s50.16», "h", some 7⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.16», "a", some 0⟩, rules := [{ kind := .effect, who := "requester", what := "criterion satisfied if request includes seven elements", refs := [⟨UsLaw.Cfr.T43.«s50.10», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.16», "b", some 1⟩, rules := [{ kind := .effect, who := "requester", what := "criterion satisfied if drafting process met requirements", refs := [⟨UsLaw.Cfr.T43.«s50.11», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.16», "c", some 2⟩, rules := [{ kind := .effect, who := "requester", what := "criterion satisfied if voter determination process met requirements", refs := [⟨UsLaw.Cfr.T43.«s50.12», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.16», "d", some 3⟩, rules := [{ kind := .effect, who := "requester", what := "criterion satisfied if ratified document meets requirements", refs := [⟨UsLaw.Cfr.T43.«s50.13», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.16», "e", some 4⟩, rules := [{ kind := .effect, who := "requester", what := "criterion satisfied if referendum met requirements and law", refs := [⟨UsLaw.Cfr.T43.«s50.14», "b", some 6⟩, ⟨UsLaw.Cfr.T43.«s50.14», "c", some 17⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.16», "f", some 5⟩, rules := [{ kind := .effect, who := "requester", what := "criterion satisfied if officer elections were consistent with law", refs := [⟨UsLaw.Cfr.T43.«s50.15», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.16», "g", some 6⟩, rules := [{ kind := .effect, who := "requester", what := "criterion satisfied if Native Hawaiian favorable votes exceed half", amt := "> 50% favorable; >= 30,000", quote := "" },
-        { kind := .duty, who := "Secretary", what := "presume general approval criterion satisfied", cond := ["> 50,000 votes in favor"], amt := "> 50,000 votes", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.16», "h", some 7⟩, rules := [{ kind := .effect, who := "requester", what := "criterion satisfied if HHCA favorable votes exceed half", amt := "> 50% favorable; >= 9,000", quote := "" },
-        { kind := .duty, who := "Secretary", what := "presume HHCA approval criterion satisfied", cond := ["> 15,000 votes in favor"], amt := "> 15,000 votes", quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s50_2 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s50.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s50.2», "", none⟩, rules := [{ kind := .procedure, who := "Native Hawaiian government", what := "submit request to Secretary to reestablish government-to-government relationship", refs := [⟨UsLaw.Cfr.T43.«s50.10», "", none⟩, ⟨UsLaw.Cfr.T43.«s50.40», "", none⟩, ⟨UsLaw.Cfr.T43.«s50.43», "", none⟩], quote := "must submit to the Secretary a" }] }],
-    worded := [none] }
-
-noncomputable def c_s50_20 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s50.20»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s50.20», "", none⟩, rules := [{ kind := .procedure, who := "requester", what := "submit request to Secretary at Department address", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s50_21 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s50.21»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s50.21», "", none⟩, rules := [{ kind := .permission, who := "Department", what := "may provide technical assistance upon request", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s50_3 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s50.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s50.3», "", none⟩, rules := [{ kind := .procedure, who := "Secretary of the Interior", what := "reestablish formal government-to-government relationship with only one government", quote := "reestablish a formal government-to-government relationship" }] }],
-    worded := [none] }
-
-noncomputable def c_s50_30 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s50.30»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s50.30», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.30», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Department", what := "publish notice of request receipt and 60-day comment period", when := "within 20 days after receipt", refs := [⟨UsLaw.Cfr.T43.«s50.10», "", none⟩, ⟨UsLaw.Cfr.T43.«s50.16», "g", some 6⟩, ⟨UsLaw.Cfr.T43.«s50.16», "h", some 7⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.30», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Department", what := "post request details and notice on Department website", when := "within 20 days after receipt", refs := [⟨UsLaw.Cfr.T43.«s50.30», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T43.«s50.30», "a/2/ii", some 4⟩, ⟨UsLaw.Cfr.T43.«s50.30», "a/2/iii", some 5⟩, ⟨UsLaw.Cfr.T43.«s50.30», "a/2/iv", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.30», "a/2/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.30», "a/2/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.30», "a/2/iii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.30», "a/2/iv", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.30», "b", some 7⟩, rules := [{ kind := .duty, who := "Department", what := "post timely comments or evidence on website", when := "within 20 days after close", refs := [⟨UsLaw.Cfr.T43.«s50.30», "a/1", some 1⟩, ⟨UsLaw.Cfr.T43.«s50.30», "a/2/iv", some 6⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s50_31 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s50.31»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s50.31», "", none⟩, rules := [{ kind := .right, who := "requester", what := "respond within 60 days to timely comments or evidence", refs := [⟨UsLaw.Cfr.T43.«s50.30», "a/1", some 1⟩, ⟨UsLaw.Cfr.T43.«s50.30», "a/2/iv", some 6⟩, ⟨UsLaw.Cfr.T43.«s50.30», "b", some 7⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s50_32 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s50.32»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s50.32», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "extend deadlines upon finding good cause and post explanation", cond := ["request is in writing with good cause"], amt := "maximum 90 days", refs := [⟨UsLaw.Cfr.T43.«s50.30», "", none⟩, ⟨UsLaw.Cfr.T43.«s50.31», "", none⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s50_4 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s50.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s50.4», "", none⟩, rules := [{ kind := .definition, who := "Continental United States", what := "contiguous 48 states and Alaska", quote := "" },
-        { kind := .definition, who := "Department", what := "Department of the Interior", quote := "" },
-        { kind := .definition, who := "DHHL", what := "Department of Hawaiian Home Lands or administering agency", quote := "" },
-        { kind := .definition, who := "Federal Indian programs, services, and benefits", what := "federally funded or authorized special Indian programs", quote := "" },
-        { kind := .definition, who := "Federal Native Hawaiian programs, services, and benefits", what := "federally funded or authorized special Native Hawaiian programs", quote := "" },
-        { kind := .definition, who := "Governing document", what := "written document embodying fundamental and organic law", quote := "" },
-        { kind := .definition, who := "Hawaiian home lands", what := "lands given Hawaiian home lands status or acquired", quote := "" },
-        { kind := .definition, who := "HHCA", what := "Hawaiian Homes Commission Act, 1920, as amended", quote := "" },
-        { kind := .definition, who := "HHCA Native Hawaiian", what := "individual meeting native Hawaiian definition in HHCA sec. 201(a)(7)", quote := "" },
-        { kind := .definition, who := "HHLRA", what := "Hawaiian Home Lands Recovery Act, as amended", quote := "" },
-        { kind := .definition, who := "Native Hawaiian", what := "individual descendant of pre-1778 sovereign Hawaiian aboriginal people", quote := "" },
-        { kind := .definition, who := "Native Hawaiian community", what := "recognized distinct Native Hawaiian indigenous political community", quote := "" },
-        { kind := .definition, who := "Native Hawaiian Governing Entity", what := "community's representative sovereign government reestablishing relationship", quote := "" },
-        { kind := .definition, who := "Request", what := "express written submission asking for recognition as Entity", quote := "" },
-        { kind := .definition, who := "Requester", what := "government submitting request seeking recognition as Entity", quote := "" },
-        { kind := .definition, who := "Secretary", what := "Secretary of the Interior or authorized representative", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.4», "1", some 0⟩, rules := [{ kind := .definition, who := "Sponsor", what := "individual swearing another is Native Hawaiian and specified relative", refs := [⟨UsLaw.Cfr.T43.«s50.4», "2", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.4», "2", some 1⟩, rules := [{ kind := .definition, who := "State", what := "State of Hawaii, including departments and agencies", quote := "" },
-        { kind := .definition, who := "Sworn statement", what := "personal knowledge statement under oath punishable if false", quote := "" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s50_40 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s50.40»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s50.40», "", none⟩, rules := [{ kind := .duty, who := "Secretary", what := "endeavor to decide request within 120 days of completeness", refs := [⟨UsLaw.Cfr.T43.«s50.16», "", none⟩, ⟨UsLaw.Cfr.T43.«s50.30», "", none⟩, ⟨UsLaw.Cfr.T43.«s50.31», "", none⟩], quote := "" },
-        { kind := .power, who := "Secretary", what := "request additional documentation and explanation from requester or public", quote := "" },
-        { kind := .duty, who := "Secretary", what := "provide notice explaining delay if unable to act timely", when := "unable within 120 days", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s50_41 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s50.41»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s50.41», "", none⟩, rules := [{ kind := .duty, who := "Secretary", what := "respond to comments and summarize reasoning in decision", refs := [⟨UsLaw.Cfr.T43.«s50.16», "", none⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s50_42 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s50.42»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s50.42», "", none⟩, rules := [{ kind := .effect, who := "Secretary's decision", what := "takes effect 30 days after Federal Register notice publication", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s50_43 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s50.43»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s50.43», "", none⟩, rules := [{ kind := .effect, who := "requester", what := "identified as Entity and formal government relationship reestablished", when := "decision granting takes effect", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s50_44 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s50.44»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s50.44», "a", some 0⟩, rules := [{ kind := .right, who := "Native Hawaiian Governing Entity", what := "same government-to-government relationship and sovereign powers as continental tribe", exc := ["limited by paragraph (d)"], refs := [⟨UsLaw.Cfr.T43.«s50.44», "d", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.44», "b", some 1⟩, rules := [{ kind := .effect, who := "Native Hawaiian Governing Entity", what := "subject to plenary authority of Congress like continental tribes", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.44», "c", some 2⟩, rules := [{ kind := .right, who := "members of Entity", what := "presumptively eligible for current Federal Native Hawaiian programs", exc := ["Federal law provides to contrary"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.44», "d", some 3⟩, rules := [{ kind := .exemption, who := "Entity, subdivisions, and members", what := "not eligible for Federal Indian programs", exc := ["Congress expressly declares eligible"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.44», "e", some 4⟩, rules := [{ kind := .prohibition, who := "Native Hawaiian Governing Entity", what := "must not encumber Hawaiian home lands or diminish rights", refs := [⟨UsLaw.Cfr.T43.«s50.44», "e/1", some 5⟩, ⟨UsLaw.Cfr.T43.«s50.44», "e/2", some 6⟩, ⟨UsLaw.Cfr.T43.«s50.44», "e/3", some 7⟩, ⟨UsLaw.Cfr.T43.«s50.44», "e/4", some 8⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.44», "e/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.44», "e/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.44», "e/3", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.44», "e/4", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.44», "f", some 9⟩, rules := [{ kind := .effect, who := "United States", what := "title, jurisdiction, or status of Federal lands unaffected", scope := "Hawaii", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s50.44», "g", some 10⟩, rules := [{ kind := .effect, who := "federally-recognized tribe in continental US", what := "law affecting tribe powers, rights, or jurisdiction not impliedly amended", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s51_1 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s51.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s51.1», "", none⟩, rules := [{ kind := .purpose, who := "regulations in part 51", what := "implement Federal Subsistence Management Program on Alaska public lands", scope := "Alaska", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s51_10 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s51.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s51.10», "a", some 0⟩, rules := [{ kind := .establishment, who := "Secretaries of the Interior and Agriculture", what := "establish a Federal Subsistence Board", quote := "establish a Federal Subsistence Board" },
-        { kind := .power, who := "Federal Subsistence Board", what := "administer subsistence taking and uses on public lands", quote := "authority for administering the subsistence taking" },
-        { kind := .power, who := "Secretaries of the Interior and Agriculture", what := "restrict non-public land activities interfering with subsistence", cond := ["activities interfere with subsistence priority"], quote := "authority to restrict or eliminate hunting" },
-        { kind := .duty, who := "Secretaries of the Interior and Agriculture", what := "maintain ultimate responsibility for Title VIII compliance", quote := "retain the ultimate responsibility for compliance" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.10», "b/1", some 2⟩, rules := [{ kind := .definition, who := "voting members of the Board", what := "Chair, five public members, and five agency directors", quote := "The voting members of the Board" },
-        { kind := .permission, who := "Federal agency member of the Board", what := "appoint a designee", quote := "may appoint a designee" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.10», "b/2", some 3⟩, rules := [{ kind := .effect, who := "public Board members", what := "serve at the will of the Secretaries", quote := "serve at the will of the" },
-        { kind := .power, who := "Secretaries", what := "replace Federal agency members, public members, or designees", quote := "maintain their authorities for replacement of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.10», "c", some 4⟩, rules := [{ kind := .definition, who := "Liaisons to the Board", what := "a State liaison and each Regional Council Chairman", quote := "Liaisons to the Board are" },
-        { kind := .permission, who := "State liaison and Regional Council Chairmen", what := "attend public Board meetings and consult", quote := "may attend public sessions of all" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.10», "d/1", some 6⟩, rules := [{ kind := .duty, who := "Board", what := "meet at least twice per year", amt := "2 per year", quote := "meet at least twice per year" },
-        { kind := .procedure, who := "Board", what := "meet at call of Chair or upon member request", quote := "occur at the call of the" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.10», "d/2", some 7⟩, rules := [{ kind := .effect, who := "Board quorum", what := "five members if total is nine or fewer; six otherwise", quote := "A quorum consists of five members" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.10», "d/3", some 8⟩, rules := [{ kind := .prohibition, who := "Board", what := "take action unless majority of voting members agree", quote := "No action may be taken unless" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.10», "d/4", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.10», "d/4/i", some 10⟩, rules := [{ kind := .power, who := "Board", what := "issue regulations for subsistence taking and uses", refs := [⟨UsLaw.Cfr.T43.«s51.10», "d/4", some 9⟩], quote := "Issue regulations for the management of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.10», "d/4/ii", some 11⟩, rules := [{ kind := .power, who := "Board", what := "determine whether communities or areas are rural", refs := [⟨UsLaw.Cfr.T43.«s51.10», "d/4", some 9⟩], quote := "Determine which communities or areas of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.10», "d/4/iii", some 12⟩, rules := [{ kind := .power, who := "Board", what := "determine customary and traditional subsistence uses", refs := [⟨UsLaw.Cfr.T43.«s51.10», "d/4", some 9⟩], quote := "Determine which rural Alaska areas or" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.10», "d/4/iv", some 13⟩, rules := [{ kind := .power, who := "Board", what := "allocate subsistence uses on public lands", refs := [⟨UsLaw.Cfr.T43.«s51.10», "d/4", some 9⟩], quote := "Allocate subsistence uses of fish and" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.10», "d/4/v", some 14⟩, rules := [{ kind := .duty, who := "Board", what := "ensure priority for nonwasteful subsistence uses", refs := [⟨UsLaw.Cfr.T43.«s51.10», "d/4", some 9⟩], quote := "Ensure that the taking on public" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.10», "d/4/vi", some 15⟩, rules := [{ kind := .power, who := "Board", what := "restrict or close nonsubsistence takes and reopen lands", refs := [⟨UsLaw.Cfr.T43.«s51.10», "d/4", some 9⟩], quote := "Restrict the taking of fish and" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.10», "d/4/vii", some 16⟩, rules := [{ kind := .power, who := "Board", what := "restrict, close, or modify subsistence takes and reopen", refs := [⟨UsLaw.Cfr.T43.«s51.10», "d/4", some 9⟩], quote := "Restrict the taking of a particular" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.10», "d/4/viii", some 17⟩, rules := [{ kind := .power, who := "Board", what := "establish subsistence taking priorities among rural residents", refs := [⟨UsLaw.Cfr.T43.«s51.10», "d/4", some 9⟩], quote := "Establish priorities for the subsistence taking" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.10», "d/4/ix", some 18⟩, rules := [{ kind := .power, who := "Board", what := "restrict or eliminate taking on public lands", refs := [⟨UsLaw.Cfr.T43.«s51.10», "d/4", some 9⟩], quote := "Restrict or eliminate taking of fish" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.10», "d/4/x", some 19⟩, rules := [{ kind := .power, who := "Board", what := "determine allowable customary trade of fish and wildlife", refs := [⟨UsLaw.Cfr.T43.«s51.10», "d/4", some 9⟩], quote := "Determine what types and forms of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.10», "d/4/xi", some 20⟩, rules := [{ kind := .power, who := "Board", what := "authorize Regional Councils to convene", refs := [⟨UsLaw.Cfr.T43.«s51.10», "d/4", some 9⟩], quote := "Authorize the Regional Councils to convene" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.10», "d/4/xii", some 21⟩, rules := [{ kind := .power, who := "Board", what := "establish Regional Councils and recommend appointees", refs := [⟨UsLaw.Cfr.T43.«s51.10», "d/4", some 9⟩], quote := "Establish a Regional Council in each" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.10», "d/4/xiii", some 22⟩, rules := [{ kind := .power, who := "Board", what := "establish advisory committees and recommend appointed members", refs := [⟨UsLaw.Cfr.T43.«s51.10», "d/4", some 9⟩], quote := "Establish Federal Advisory Committees within the" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.10», "d/4/xiv", some 23⟩, rules := [{ kind := .power, who := "Board", what := "establish rules and procedures for Board and Councils", refs := [⟨UsLaw.Cfr.T43.«s51.10», "d/4", some 9⟩], quote := "Establish rules and procedures for the" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.10», "d/4/xv", some 24⟩, rules := [{ kind := .duty, who := "Board", what := "review and respond to subsistence proposals and matters", refs := [⟨UsLaw.Cfr.T43.«s51.10», "d/4", some 9⟩], quote := "Review and respond to proposals for" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.10», "d/4/xvi", some 25⟩, rules := [{ kind := .power, who := "Board", what := "enter cooperative agreements or cooperate with entities", refs := [⟨UsLaw.Cfr.T43.«s51.10», "d/4", some 9⟩], quote := "Enter into cooperative agreements or otherwise" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.10», "d/4/xvii", some 26⟩, rules := [{ kind := .power, who := "Board", what := "develop alternative permitting processes and recommend on interference", refs := [⟨UsLaw.Cfr.T43.«s51.10», "d/4", some 9⟩], quote := "Develop alternative permitting processes relating to" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.10», "d/4/xix", some 27⟩, rules := [{ kind := .power, who := "Board", what := "identify Federal interests and recommend inclusion in program", refs := [⟨UsLaw.Cfr.T43.«s51.10», "d/4", some 9⟩], quote := "Identify, in appropriate specific instances, whether" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.10», "d/4/xx", some 28⟩, rules := [{ kind := .power, who := "Board", what := "take other actions authorized by Secretaries", refs := [⟨UsLaw.Cfr.T43.«s51.10», "d/4", some 9⟩], quote := "Take other actions authorized by the" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.10», "d/5", some 29⟩, rules := [{ kind := .power, who := "Board", what := "implement harvest and harvest reporting or permit systems", refs := [⟨UsLaw.Cfr.T43.«s51.10», "d/5/i", some 30⟩, ⟨UsLaw.Cfr.T43.«s51.10», "d/5/ii", some 31⟩, ⟨UsLaw.Cfr.T43.«s51.10», "d/5/iii", some 32⟩, ⟨UsLaw.Cfr.T43.«s51.10», "d/5/iv", some 33⟩], quote := "implement one or more of the" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.10», "d/5/i", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.10», "d/5/ii", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.10», "d/5/iii", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.10», "d/5/iv", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.10», "d/6", some 34⟩, rules := [{ kind := .power, who := "Board", what := "delegate specific harvest and season authorities to field officials", quote := "delegate to agency field officials the" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.10», "d/7", some 35⟩, rules := [{ kind := .duty, who := "Board", what := "establish an Interagency Staff Committee", quote := "establish a Staff Committee for analytical" },
-        { kind := .duty, who := "Office of Subsistence Management representative", what := "serve as Chair of Interagency Staff Committee", quote := "serve as Chair of the Interagency" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.10», "d/8", some 36⟩, rules := [{ kind := .power, who := "Board", what := "establish and dissolve additional committees", quote := "establish and dissolve additional committees as" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.10», "d/9", some 37⟩, rules := [{ kind := .duty, who := "Office of Subsistence Management and Staff Committee", what := "provide administrative support for the Board", quote := "provide appropriate administrative support for the" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.10», "d/10", some 38⟩, rules := [{ kind := .duty, who := "Board", what := "authorize at least two meetings annually per Council", amt := "2 per year", quote := "authorize at least two meetings per" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.10», "d/11", some 39⟩, rules := [{ kind := .power, who := "Secretary of the Interior or Agriculture", what := "stay, modify, or disapprove any Board action", quote := "authority to (at any time) stay" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.10», "d/12", some 40⟩, rules := [{ kind := .effect, who := "emergency or temporary special action of Board", what := "deemed automatically ratified after specified period without Secretarial action", when := "10 days", quote := "deemed automatically ratified for purposes of" },
-        { kind := .power, who := "Secretaries", what := "revisit express or automatic ratification at any time", quote := "revisit a prior ratification (express or" },
-        { kind := .power, who := "Secretaries", what := "modify or disapprove regular adoption actions before publication", quote := "authority to modify or disapprove actions" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.10», "d/13", some 41⟩, rules := [{ kind := .power, who := "Secretaries", what := "modify or disapprove cyclic revisions and determinations before publication", quote := "modify or disapprove the actions prior" },
-        { kind := .effect, who := "special actions by the Board", what := "are valid upon decision by Board", quote := "are valid upon decision by the" },
-        { kind := .power, who := "Secretaries", what := "rescind, modify, disapprove, or stay special action", quote := "rescind, modify, disapprove, or stay" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.10», "d/14", some 42⟩, rules := [{ kind := .power, who := "Secretaries", what := "establish term limits for Board members", quote := "establish term limits for service of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.10», "e/1", some 44⟩, rules := [{ kind := .duty, who := "Board", what := "consider Regional Council reports and recommendations", quote := "consider the reports and recommendations of" },
-        { kind := .duty, who := "Board", what := "state factual basis and reasons in writing", cond := ["recommendation is not adopted"], quote := "set forth the factual basis and" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.10», "e/2", some 45⟩, rules := [{ kind := .duty, who := "Board", what := "provide technical assistance to Regional Councils", quote := "provide available and appropriate technical assistance" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 44, some 45] }
-
-noncomputable def c_s51_11 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s51.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s51.11», "a", some 0⟩, rules := [{ kind := .duty, who := "Board", what := "establish a Regional Council for each subsistence region", quote := "establish a Regional Council for each" },
-        { kind := .duty, who := "Regional Councils", what := "provide forum for opinions and public participation", quote := "provide a regional forum for the" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.11», "b/1", some 2⟩, rules := [{ kind := .power, who := "Secretaries", what := "establish number of members for each Regional Council", quote := "establish the number of members for" },
-        { kind := .duty, who := "Board", what := "strive for 70 percent subsistence and 30 percent commercial-sport", amt := "70%, 30%", quote := "strive to ensure that 70 percent" },
-        { kind := .duty, who := "Regional Council member", what := "reside in region and be knowledgeable", quote := "must be a resident of the" },
-        { kind := .duty, who := "Board", what := "accept nominations and recommend membership to Secretaries", quote := "accept nominations and make recommendations to" },
-        { kind := .power, who := "Secretary of the Interior", what := "appoint Regional Council members with concurrence of Agriculture", quote := "will make the appointments to the" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.11», "b/2", some 3⟩, rules := [{ kind := .effect, who := "Regional Council members", what := "serve 3-year staggered terms and may be reappointed", amt := "3 years", quote := "serve 3-year terms and may" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.11», "b/3", some 4⟩, rules := [{ kind := .effect, who := "Regional Council Chair", what := "elected by Council for 1-year term", amt := "1 year", quote := "elected by the applicable Regional Council" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.11», "c/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.11», "c/1/i", some 7⟩, rules := [{ kind := .power, who := "Regional Councils", what := "hold public meetings after approval", refs := [⟨UsLaw.Cfr.T43.«s51.11», "c/1", some 6⟩], quote := "Hold public meetings related to subsistence" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.11», "c/1/ii", some 8⟩, rules := [{ kind := .power, who := "Regional Councils", what := "elect officers", refs := [⟨UsLaw.Cfr.T43.«s51.11», "c/1", some 6⟩], quote := "Elect officers" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.11», "c/1/iii", some 9⟩, rules := [{ kind := .power, who := "Regional Councils", what := "review, evaluate, and make recommendations to Board", refs := [⟨UsLaw.Cfr.T43.«s51.11», "c/1", some 6⟩], quote := "Review, evaluate, and make recommendations" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.11», "c/1/iv", some 10⟩, rules := [{ kind := .power, who := "Regional Councils", what := "provide forum for opinions and recommendations", refs := [⟨UsLaw.Cfr.T43.«s51.11», "c/1", some 6⟩], quote := "Provide a forum for the expression" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.11», "c/1/v", some 11⟩, rules := [{ kind := .power, who := "Regional Councils", what := "encourage local and regional participation", refs := [⟨UsLaw.Cfr.T43.«s51.11», "c/1", some 6⟩], quote := "Encourage local and regional participation" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.11», "c/1/vi", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.11», "c/1/vi/A", some 13⟩, rules := [{ kind := .duty, who := "Regional Councils", what := "report current and anticipated subsistence uses", refs := [⟨UsLaw.Cfr.T43.«s51.11», "c/1/vi", some 12⟩, ⟨UsLaw.Cfr.T43.«s51.11», "c/1", some 6⟩], quote := "An identification of current and anticipated" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.11», "c/1/vi/B", some 14⟩, rules := [{ kind := .duty, who := "Regional Councils", what := "evaluate subsistence needs from public lands", refs := [⟨UsLaw.Cfr.T43.«s51.11», "c/1/vi", some 12⟩, ⟨UsLaw.Cfr.T43.«s51.11», "c/1", some 6⟩], quote := "An evaluation of current and anticipated" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.11», "c/1/vi/C", some 15⟩, rules := [{ kind := .duty, who := "Regional Councils", what := "recommend regional wildlife management strategy", refs := [⟨UsLaw.Cfr.T43.«s51.11», "c/1/vi", some 12⟩, ⟨UsLaw.Cfr.T43.«s51.11», "c/1", some 6⟩], quote := "A recommended strategy for the management" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.11», "c/1/vi/D", some 16⟩, rules := [{ kind := .duty, who := "Regional Councils", what := "recommend policies, standards, guidelines, and regulations", refs := [⟨UsLaw.Cfr.T43.«s51.11», "c/1/vi", some 12⟩, ⟨UsLaw.Cfr.T43.«s51.11», "c/1", some 6⟩], quote := "Recommendations concerning policies, standards, guidelines" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.11», "c/1/vii", some 17⟩, rules := [{ kind := .power, who := "Regional Councils", what := "appoint members to Subsistence Resource Commissions", refs := [⟨UsLaw.Cfr.T43.«s51.11», "c/1", some 6⟩], quote := "Appoint members to each Subsistence Resource" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.11», "c/1/viii", some 18⟩, rules := [{ kind := .power, who := "Regional Councils", what := "recommend customary and traditional use determinations", refs := [⟨UsLaw.Cfr.T43.«s51.11», "c/1", some 6⟩], quote := "Make recommendations on determinations of customary" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.11», "c/1/ix", some 19⟩, rules := [{ kind := .power, who := "Regional Councils", what := "recommend rural status determinations", refs := [⟨UsLaw.Cfr.T43.«s51.11», "c/1", some 6⟩], quote := "Make recommendations on determinations of rural" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.11», "c/1/x", some 20⟩, rules := [{ kind := .power, who := "Regional Councils", what := "recommend allocation of subsistence uses", refs := [⟨UsLaw.Cfr.T43.«s51.11», "c/1", some 6⟩, ⟨UsLaw.Cfr.T43.«s51.17», "", none⟩], quote := "Make recommendations regarding the allocation of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.11», "c/1/xi", some 21⟩, rules := [{ kind := .power, who := "Regional Councils", what := "develop, review, and evaluate subsistence proposals", refs := [⟨UsLaw.Cfr.T43.«s51.11», "c/1", some 6⟩], quote := "Develop proposals pertaining to the subsistence" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.11», "c/1/xii", some 22⟩, rules := [{ kind := .power, who := "Regional Councils", what := "provide recommendations on Federal Advisory Committees", refs := [⟨UsLaw.Cfr.T43.«s51.11», "c/1", some 6⟩], quote := "Provide recommendations on the establishment and" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.11», "c/2", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.11», "c/2/i", some 24⟩, rules := [{ kind := .duty, who := "Regional Councils", what := "operate under FACA and Board rules", refs := [⟨UsLaw.Cfr.T43.«s51.11», "c/2", some 23⟩], quote := "Operate in conformance with the provisions" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.11», "c/2/ii", some 25⟩, rules := [{ kind := .duty, who := "Regional Councils", what := "perform other duties specified by Board", refs := [⟨UsLaw.Cfr.T43.«s51.11», "c/2", some 23⟩], quote := "Perform other duties specified by the" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.11», "c/3", some 26⟩, rules := [{ kind := .duty, who := "Regional Councils", what := "support recommendations by substantial evidence", quote := "recommendations to the Board should be" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26] }
-
-noncomputable def c_s51_12 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s51.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s51.12», "a", some 0⟩, rules := [{ kind := .duty, who := "Board", what := "establish local Federal Advisory Committees", cond := ["existing State committees do not adequately advise"], refs := [⟨UsLaw.Cfr.T43.«s51.11», "", none⟩], quote := "establish such local Federal Advisory Committees" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.12», "b", some 1⟩, rules := [{ kind := .duty, who := "Local Federal Advisory Committees", what := "operate under FACA and comply with Board rules", quote := "operate in conformance with the provisions" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s51_13 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s51.13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s51.13», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Board", what := "consider statutory requirements and public lands management policies", quote := "consider and ensure compliance with specific" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.13», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Board", what := "issue regulations for subsistence taking on public lands", quote := "issue regulations for subsistence taking of" },
-        { kind := .effect, who := "Board", what := "final administrative authority on subparts C and D", quote := "final administrative authority on the promulgation" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.13», "a/3", some 3⟩, rules := [{ kind := .effect, who := "this part", what := "does not alter land management agency authority", quote := "Nothing in the regulations in this" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.13», "b", some 4⟩, rules := [{ kind := .effect, who := "this part", what := "does not affect Subsistence Resource Commission authorities", quote := "Nothing in the regulations in this" }] }],
-    worded := [some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s51_14 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s51.14»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s51.14», "a", some 0⟩, rules := [{ kind := .effect, who := "State fish and game regulations", what := "apply and are adopted unless inconsistent or superseded", quote := "State fish and game regulations apply" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.14», "b", some 1⟩, rules := [{ kind := .power, who := "Board", what := "close lands or restrict takes", quote := "close public lands to hunting, trapping" },
-        { kind := .power, who := "Board", what := "review and adopt State openings, closures, or restrictions", quote := "review and adopt State openings, closures" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.14», "c", some 2⟩, rules := [{ kind := .power, who := "Board", what := "enter agreements with State to coordinate management", quote := "enter into agreements with the State" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.14», "d", some 3⟩, rules := [{ kind := .right, who := "State of Alaska", what := "petition Secretaries to repeal subsistence regulations", cond := ["State enacts complying subsistence laws"], refs := [⟨UsLaw.Cfr.T43.«s51.14», "d/i", some 4⟩, ⟨UsLaw.Cfr.T43.«s51.14», "d/ii", some 5⟩], quote := "petition the Secretaries for repeal of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.14», "d/i", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.14», "d/ii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.14», "i", some 6⟩, rules := [{ kind := .procedure, who := "State of Alaska", what := "submit petition to Secretaries of Interior and Agriculture", refs := [⟨UsLaw.Cfr.T43.«s51.14», "d", some 3⟩], quote := "submitted to the Secretary of the" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.14», "ii", some 7⟩, rules := [{ kind := .procedure, who := "State of Alaska", what := "include State legislation text and supporting arguments", refs := [⟨UsLaw.Cfr.T43.«s51.14», "d", some 3⟩], quote := "Include the entire text of applicable" },
-        { kind := .duty, who := "Secretaries", what := "initiate rulemaking if petition justified or deny with explanation", refs := [⟨UsLaw.Cfr.T43.«s51.14», "d", some 3⟩], quote := "rulemaking proceeding for repeal of the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s51_15 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s51.15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s51.15», "a", some 0⟩, rules := [{ kind := .power, who := "Board", what := "determine nonrural areas or communities in Alaska", refs := [⟨UsLaw.Cfr.T43.«s51.23», "", none⟩], quote := "determines which areas or communities in" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.15», "b", some 1⟩, rules := [{ kind := .effect, who := "undesignated communities and areas", what := "rural", quote := "All other communities and areas are" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s51_16 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s51.16»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s51.16», "a", some 0⟩, rules := [{ kind := .duty, who := "Board", what := "determine customary and traditional subsistence fish and wildlife uses", quote := "determine which fish stocks and wildlife" },
-        { kind := .permission, who := "Board", what := "make customary and traditional determinations on individual basis", scope := "National Park Service areas", quote := "determinations may be made on an" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.16», "b", some 1⟩, rules := [{ kind := .duty, who := "Board", what := "determine customary and traditional use based on listed factors", refs := [⟨UsLaw.Cfr.T43.«s51.16», "b/1", some 2⟩, ⟨UsLaw.Cfr.T43.«s51.16», "b/2", some 3⟩, ⟨UsLaw.Cfr.T43.«s51.16», "b/3", some 4⟩, ⟨UsLaw.Cfr.T43.«s51.16», "b/4", some 5⟩, ⟨UsLaw.Cfr.T43.«s51.16», "b/5", some 6⟩, ⟨UsLaw.Cfr.T43.«s51.16», "b/6", some 7⟩, ⟨UsLaw.Cfr.T43.«s51.16», "b/7", some 8⟩, ⟨UsLaw.Cfr.T43.«s51.16», "b/8", some 9⟩], quote := "make customary and traditional use determinations" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.16», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.16», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.16», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.16», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.16», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.16», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.16», "b/7", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.16», "b/8", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.16», "c", some 10⟩, rules := [{ kind := .duty, who := "Board", what := "consider Regional Council reports and recommendations on use", quote := "take into consideration the reports and" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.16», "d", some 11⟩, rules := [{ kind := .effect, who := "§ 51.24", what := "lists current customary and traditional use determinations", refs := [⟨UsLaw.Cfr.T43.«s51.24», "", none⟩], quote := "Current determinations are listed in §" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s51_17 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s51.17»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s51.17», "a", some 0⟩, rules := [{ kind := .duty, who := "Board", what := "establish priority among rural Alaska residents", cond := ["necessary to restrict taking to protect viability"], refs := [⟨UsLaw.Cfr.T43.«s51.17», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.17», "b", some 1⟩, rules := [{ kind := .duty, who := "Board", what := "implement priority through appropriate limitations based on criteria", refs := [⟨UsLaw.Cfr.T43.«s51.17», "b/1", some 2⟩, ⟨UsLaw.Cfr.T43.«s51.17», "b/2", some 3⟩, ⟨UsLaw.Cfr.T43.«s51.17», "b/3", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.17», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.17», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.17», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.17», "c", some 5⟩, rules := [{ kind := .duty, who := "Board", what := "allocate subsistence opportunity on an individual basis", cond := ["allocation on area or community basis unachievable"], refs := [⟨UsLaw.Cfr.T43.«s51.17», "b/1", some 2⟩, ⟨UsLaw.Cfr.T43.«s51.17», "b/2", some 3⟩, ⟨UsLaw.Cfr.T43.«s51.17», "b/3", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.17», "d", some 6⟩, rules := [{ kind := .duty, who := "Board", what := "solicit recommendations from affected Regional Council", cond := ["prioritized allocation becomes necessary"], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s51_18 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s51.18»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s51.18», "a", some 0⟩, rules := [{ kind := .procedure, who := "Board", what := "accept proposals for regulatory changes according to published schedule", exc := ["proposals for emergency and temporary special actions"], refs := [⟨UsLaw.Cfr.T43.«s51.19», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.18», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "Board", what := "make proposals available for at least 30-day review", amt := "at least 30 days", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.18», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Board", what := "publish notice throughout Alaska of proposals received", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.18», "a/3", some 3⟩, rules := [{ kind := .right, who := "public", what := "review and comment on proposals", amt := "at least 30 days", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.18», "a/4", some 4⟩, rules := [{ kind := .duty, who := "Board", what := "meet to receive public testimony and consider proposals", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.18», "a/5", some 5⟩, rules := [{ kind := .duty, who := "Board", what := "publish final regulations in Federal Register", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.18», "b", some 6⟩, rules := [{ kind := .procedure, who := "Secretary of the Interior", what := "accept proposals for changes in accordance with 43 CFR 14", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s51_19 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s51.19»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s51.19», "a", some 0⟩, rules := [{ kind := .power, who := "Board", what := "immediately take emergency actions regarding take of fish and wildlife", cond := ["necessary in an emergency situation"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.19», "a/1", some 1⟩, rules := [{ kind := .power, who := "Board", what := "seek Regional Council recommendations on proposed emergency action", refs := [⟨UsLaw.Cfr.T43.«s51.18», "a/4", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.19», "a/2", some 2⟩, rules := [{ kind := .effect, who := "emergency action", what := "effective when directed and limited to 60 days", exc := ["procedures for temporary special action followed"], amt := "60 days", refs := [⟨UsLaw.Cfr.T43.«s51.19», "b", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.19», "b", some 3⟩, rules := [{ kind := .power, who := "Board", what := "temporarily open, close, or modify take of fish and wildlife", when := "after adequate notice and public hearing", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.19», "b/1", some 4⟩, rules := [{ kind := .power, who := "Board", what := "make temporary changes or reopen lands to nonsubsistence uses", cond := ["statutory criteria satisfied"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.19», "b/1/i", some 5⟩, rules := [{ kind := .duty, who := "Board", what := "consult with Alaska and Regional Council Chairs", when := "prior to implementing temporary special action", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.19», "b/1/ii", some 6⟩, rules := [{ kind := .duty, who := "Board", what := "seek Council recommendations on proposed temporary action", cond := ["timing of regularly scheduled meeting permits"], refs := [⟨UsLaw.Cfr.T43.«s51.18», "a/4", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.19», "b/2", some 7⟩, rules := [{ kind := .effect, who := "temporary action", what := "confined to minimum necessary time and regulatory cycle", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.19», "c", some 8⟩, rules := [{ kind := .power, who := "Board", what := "reject or defer special action request", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.19», "d", some 9⟩, rules := [{ kind := .duty, who := "Board", what := "provide notice of regulatory changes adopted via special action", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.19», "e", some 10⟩, rules := [{ kind := .effect, who := "Board decision", what := "constitutes final administrative action", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.19», "f", some 11⟩, rules := [{ kind := .effect, who := "agency closure regulations", what := "remain unaffected by regulations in this part", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.19», "g", some 12⟩, rules := [{ kind := .prohibition, who := "any person", what := "take fish and wildlife in violation of authorized restriction", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.1-2», "a", some 0⟩, rules := [{ kind := .effect, who := "unauthorized land use", what := "constitutes trespass unless casual use", refs := [⟨UsLaw.Cfr.T43.«s2920.0-5», "k", some 10⟩, ⟨UsLaw.Cfr.T43.«s2920.1-1», "", none⟩], quote := "shall be considered a trespass" },
+        { kind := .duty, who := "authorized officer", what := "notify trespasser on public lands", quote := "shall be notified of such trespass" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.1-2», "a/1", some 1⟩, rules := [{ kind := .effect, who := "trespasser", what := "liable for administrative costs incurred by United States", quote := "The administrative costs incurred by" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.1-2», "a/2", some 2⟩, rules := [{ kind := .effect, who := "trespasser", what := "liable for fair market value rental of lands", quote := "The fair market value rental of" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.1-2», "a/3", some 3⟩, rules := [{ kind := .duty, who := "trespasser", what := "rehabilitate and stabilize lands or pay US costs", quote := "Rehabilitating and stabilizing the lands" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.1-2», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.1-2», "b/1", some 5⟩, rules := [{ kind := .power, who := "authorized officer", what := "assess twice fair market rental value for nonwillful", amt := "max 6 years", quote := "twice the fair market rental value" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.1-2», "b/2", some 6⟩, rules := [{ kind := .power, who := "authorized officer", what := "assess three times fair market rental for willful", amt := "max 6 years", quote := "three times the fair market rental" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.1-2», "c", some 7⟩, rules := [{ kind := .power, who := "authorized officer", what := "terminate revoke or cancel authorization of trespasser", refs := [⟨UsLaw.Cfr.T43.«s2920.9-3», "", none⟩], quote := "may take action under § 2920.9-3" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.1-2», "d", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.1-2», "d/1", some 9⟩, rules := [{ kind := .effect, who := "unsatisfied trespass liability", what := "may result in denial of use authorization", quote := "A use authorization under this part" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.1-2», "d/2", some 10⟩, rules := [{ kind := .effect, who := "unsatisfied trespass liability", what := "may result in denial of purchase or exchange", quote := "A request to purchase or exchange" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.1-2», "e", some 11⟩, rules := [{ kind := .penalty, who := "knowing and willful trespasser", what := "fine up to $1,000 or imprisonment up to 12 months", amt := "max $1000, max 12 months", quote := "fine of not more than $1,000" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.1-2», "f", some 12⟩, rules := [{ kind := .right, who := "adversely affected person", what := "appeal decision under part 4", quote := "may appeal that decision under the" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
-noncomputable def c_s51_2 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s51.2»,
+noncomputable def c_s2920_2_1 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2920.2-1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s51.2», "", none⟩, rules := [{ kind := .power, who := "Secretary of the Interior and Secretary of Agriculture", what := "issue part 51 regulations under ANILCA Title VIII", refs := [⟨UsLaw.Usc.T16.«s3101», "", none⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s51_20 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s51.20»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s51.20», "a", some 0⟩, rules := [{ kind := .effect, who := "regulations in subparts C and D", what := "subject to requests for reconsideration", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.20», "b", some 1⟩, rules := [{ kind := .right, who := "aggrieved person", what := "file request for reconsideration with Board", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.20», "c", some 2⟩, rules := [{ kind := .procedure, who := "requester", what := "notify Board in writing", when := "within 60 days", amt := "60 days", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.20», "d", some 3⟩, rules := [{ kind := .procedure, who := "requester", what := "provide evidence, argument, and required contents", refs := [⟨UsLaw.Cfr.T43.«s51.20», "d/1", some 4⟩, ⟨UsLaw.Cfr.T43.«s51.20», "d/2", some 5⟩, ⟨UsLaw.Cfr.T43.«s51.20», "d/3", some 6⟩, ⟨UsLaw.Cfr.T43.«s51.20», "d/4", some 7⟩, ⟨UsLaw.Cfr.T43.«s51.20», "d/5", some 8⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.20», "d/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.20», "d/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.20», "d/3", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.20», "d/4", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.20», "d/5", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.20», "e", some 9⟩, rules := [{ kind := .duty, who := "Board", what := "transmit copy of request to Regional Council and ADFG", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.20», "f", some 10⟩, rules := [{ kind := .duty, who := "Board", what := "implement final decision after compliance with APA", cond := ["request is justified"], refs := [⟨UsLaw.Usc.T5.«s551», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.20», "g", some 11⟩, rules := [{ kind := .effect, who := "denial of request", what := "represents final administrative action", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s51_22 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s51.22»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s51.22», "a", some 0⟩, rules := [{ kind := .establishment, who := "Board", what := "designate subsistence resource regions", refs := [⟨UsLaw.Cfr.T43.«s51.22», "a/1", some 1⟩, ⟨UsLaw.Cfr.T43.«s51.22», "a/2", some 2⟩, ⟨UsLaw.Cfr.T43.«s51.22», "a/3", some 3⟩, ⟨UsLaw.Cfr.T43.«s51.22», "a/4", some 4⟩, ⟨UsLaw.Cfr.T43.«s51.22», "a/5", some 5⟩, ⟨UsLaw.Cfr.T43.«s51.22», "a/6", some 6⟩, ⟨UsLaw.Cfr.T43.«s51.22», "a/7", some 7⟩, ⟨UsLaw.Cfr.T43.«s51.22», "a/8", some 8⟩, ⟨UsLaw.Cfr.T43.«s51.22», "a/9", some 9⟩, ⟨UsLaw.Cfr.T43.«s51.22», "a/10", some 10⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.22», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.22», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.22», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.22», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.22», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.22», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.22», "a/7", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.22», "a/8", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.22», "a/9", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.22», "a/10", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.22», "b", some 11⟩, rules := [{ kind := .permission, who := "any person", what := "obtain boundary maps from Office or online", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s51_23 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s51.23»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s51.23», "a", some 0⟩, rules := [{ kind := .effect, who := "Board", what := "determine all communities rural except specified nonrural areas", refs := [⟨UsLaw.Cfr.T43.«s51.15», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.23», "b", some 1⟩, rules := [{ kind := .permission, who := "any person", what := "obtain nonrural boundary maps from Office or online", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.2-1», "a", some 0⟩, rules := [{ kind := .permission, who := "person seeking land use", what := "contact BLM office to discuss land use proposal", quote := "Any person who seeks to use" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.2-1», "b", some 1⟩, rules := [{ kind := .duty, who := "authorized officer", what := "discuss proposal conformity, requirements, and investigations with proponent", quote := "authorized officer will discuss with the" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s51_24 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s51.24»,
+noncomputable def c_s2920_2_2 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2920.2-2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s51.24», "a", some 0⟩, rules := [{ kind := .effect, who := "rural Alaska residents", what := "have customary and traditional use of specified species on public lands", quote := "" },
-        { kind := .duty, who := "Federal Subsistence Board", what := "notify in writing persons granted individual customary and traditional use determinations", quote := "" },
-        { kind := .duty, who := "Fish & Wildlife Service and local NPS Superintendent", what := "maintain list of individuals having customary and traditional use", scope := "\"National Parks and Monuments\"", quote := "" },
-        { kind := .right, who := "any person", what := "obtain copy of individual customary and traditional use list", quote := "" },
-        { kind := .effect, who := "unlisted communities", what := "have no Federal subsistence priority for species in Unit", cond := ["determination exists for specific communities or areas"], scope := "\"in that Unit\"", quote := "" },
-        { kind := .right, who := "all rural Alaska residents", what := "harvest fish or wildlife under this part", cond := ["no determination made for species in Unit"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.24», "a/1", some 1⟩, rules := [{ kind := .effect, who := "rural Alaska residents", what := "have customary and traditional wildlife uses specified in Table 1", scope := "\"on Federal public lands within the listed areas\"", refs := [⟨UsLaw.Cfr.T43.«s51.24», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.24», "a/2", some 2⟩, rules := [{ kind := .effect, who := "listed communities and areas", what := "have positive customary and traditional fish use determinations per Table 2", refs := [⟨UsLaw.Cfr.T43.«s51.24», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.24», "a/3", some 3⟩, rules := [{ kind := .effect, who := "listed communities and areas", what := "have positive customary and traditional shellfish use determinations per Table 3", refs := [⟨UsLaw.Cfr.T43.«s51.24», "a", some 0⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s51_25 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s51.25»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s51.25», "a", some 0⟩, rules := [{ kind := .definition, who := "Abalone iron", what := "flat device used taking abalone meeting specified dimensions", quote := "Abalone iron means a flat device" },
-        { kind := .definition, who := "ADF&G", what := "Alaska Department of Fish and Game", quote := "ADF&G means the Alaska Department of" },
-        { kind := .definition, who := "Airborne", what := "transported by aircraft", quote := "Airborne means transported by aircraft." },
-        { kind := .definition, who := "Aircraft", what := "airplane, glider, or air device excluding helicopters", quote := "Aircraft means any kind of airplane, glider," },
-        { kind := .definition, who := "Airport", what := "airport listed in specified FAA Guide and supplement", quote := "Airport means an airport listed in the" },
-        { kind := .definition, who := "Anchor", what := "device holding fishing vessel or net fixed relative beach", quote := "Anchor means a device used to hold" },
-        { kind := .definition, who := "Animal", what := "species with a vertebral column (backbone)", quote := "Animal means those species with a vertebral" },
-        { kind := .definition, who := "Antler", what := "solid horn-like appendages protruding from specified cervid heads", quote := "Antler means one or more solid, horn-like" },
-        { kind := .definition, who := "Antlered", what := "caribou, deer, elk, or moose with visible antler", quote := "Antlered means any caribou, deer, elk," },
-        { kind := .definition, who := "Antlerless", what := "caribou, deer, elk, or moose lacking visible antlers", quote := "Antlerless means any caribou, deer, elk," },
-        { kind := .definition, who := "Bait", what := "material attracting animal by smell or taste excluding scent", quote := "Bait means any material excluding a scent" },
-        { kind := .definition, who := "Beach seine", what := "floating net designed to surround fish hauled to beach", quote := "Beach seine means a floating net which" },
-        { kind := .definition, who := "Bear", what := "black bear, or brown or grizzly bear", quote := "Bear means black bear, or brown or" },
-        { kind := .definition, who := "Big game", what := "specified big game mammals", quote := "Big game means black bear, brown bear," },
-        { kind := .definition, who := "Bow", what := "longbow, recurve, or compound bow excluding crossbow or lock", quote := "Bow means a longbow, recurve bow," },
-        { kind := .definition, who := "Broadhead", what := "unbarbed arrowhead with steel edges meeting cutting diameter", quote := "Broadhead means an arrowhead that is not" },
-        { kind := .definition, who := "Brow tine", what := "tine on front portion of moose antler", quote := "Brow tine means a tine on the" },
-        { kind := .definition, who := "Buck", what := "any male deer", quote := "Buck means any male deer." },
-        { kind := .definition, who := "Bull", what := "any male moose, caribou, elk, or musk oxen", quote := "Bull means any male moose, caribou, elk," },
-        { kind := .definition, who := "Calf", what := "moose, caribou, elk, musk ox, bison under 12 months", quote := "Calf means a moose, caribou, elk," },
-        { kind := .definition, who := "Cast net", what := "circular weighted net closing at bottom when retrieved", quote := "Cast net means a circular net with" },
-        { kind := .definition, who := "Char", what := "specified char and trout species", quote := "Char means the following species: Arctic char" },
-        { kind := .definition, who := "Closed season", what := "time when fish, wildlife, shellfish may not be taken", quote := "Closed season means the time when fish," },
-        { kind := .definition, who := "Crab", what := "specified crab species", quote := "Crab means the following species: Red king" },
-        { kind := .definition, who := "Cub bear", what := "brown/grizzly bear in years 1-2, or black year 1", quote := "Cub bear means a brown or grizzly" },
-        { kind := .definition, who := "Depth of net", what := "perpendicular distance between cork line and lead line", quote := "Depth of net means the perpendicular distance" },
-        { kind := .definition, who := "Designated hunter or fisherman", what := "Federally qualified user taking another's harvest limit under Board approval", quote := "Designated hunter or fisherman means a Federally" },
-        { kind := .definition, who := "Dip net", what := "bag net on rigid frame meeting size and webbing specs", quote := "Dip net means a bag-shaped net supported" },
-        { kind := .definition, who := "Diving gear", what := "hard hat or skin diving equipment including SCUBA, umbilical, snorkel", quote := "Diving gear means any type of hard" },
-        { kind := .definition, who := "Drainage", what := "lands and waters comprising a watershed", quote := "Drainage means all of the lands and" },
-        { kind := .definition, who := "Drawing permit", what := "permit issued to limited qualified users by random drawing", quote := "Drawing permit means a permit issued to" },
-        { kind := .definition, who := "Drift gillnet", what := "drifting gillnet not intentionally staked, anchored, or fixed", quote := "Drift gillnet means a drifting gillnet that" },
-        { kind := .definition, who := "Edible meat", what := "specified consumable parts of ptarmigan, grouse, ungulates, bears", quote := "Edible meat means the breast meat of" },
-        { kind := .definition, who := "Federally qualified subsistence user", what := "rural Alaska resident qualified to harvest on Federal public lands", quote := "Federally qualified subsistence user means a rural" },
-        { kind := .definition, who := "Field", what := "area outside established year-round dwellings, businesses, or developments", quote := "Field means an area outside of established" },
-        { kind := .definition, who := "Fifty-inch (50-inch) moose", what := "bull moose with antler spread of 50 inches or more", quote := "Fifty-inch (50-inch) moose means a bull moose" },
-        { kind := .definition, who := "Fish wheel", what := "fixed rotating device catching fish driven by current or other", quote := "Fish wheel means a fixed, rotating device," },
-        { kind := .definition, who := "Fresh water of streams and rivers", what := "dividing line from salt water drawn headland to headland", quote := "Fresh water of streams and rivers means" },
-        { kind := .definition, who := "Full curl horn", what := "Dall sheep horn curled 360 degrees, broken, or 8+", quote := "Full curl horn means the horn of" },
-        { kind := .definition, who := "Furbearer", what := "beaver, coyote, foxes, lynx, marten, mink, weasel, otter, squirrels, marmot, wolf, wolverine", quote := "Furbearer means a beaver, coyote, arctic fox," },
-        { kind := .definition, who := "Fyke net", what := "fixed funneling device used to entrap fish", quote := "Fyke net means a fixed, funneling (fyke)" },
-        { kind := .definition, who := "Gear", what := "any type of fishing apparatus", quote := "Gear means any type of fishing apparatus." },
-        { kind := .definition, who := "Gillnet", what := "net designed to entangle fish suspended between cork and lead", quote := "Gillnet means a net primarily designed to" },
-        { kind := .definition, who := "Grappling hook", what := "hooked device with flukes operated by hand", quote := "Grappling hook means a hooked device with" },
-        { kind := .definition, who := "Groundfish or bottomfish", what := "marine fish except halibut, osmerids, herring, and salmonids", quote := "Groundfish or bottomfish means any marine fish" },
-        { kind := .definition, who := "Grouse", what := "all grouse species found in Alaska", quote := "Grouse collectively refers to all species found" },
-        { kind := .definition, who := "Hand purse seine", what := "floating net pursed at bottom by hand power without rings", quote := "Hand purse seine means a floating net" },
-        { kind := .definition, who := "Handicraft", what := "finished product made by rural Alaskan from nonedible animal byproducts", quote := "Handicraft means a finished product made by" },
-        { kind := .definition, who := "Handline", what := "hand-held and operated line with attached hooks", quote := "Handline means a hand-held and operated" },
-        { kind := .definition, who := "Hare or hares", what := "all species of hares in Alaska", quote := "Hare or hares collectively refers to all" },
-        { kind := .definition, who := "Harvest limit", what := "number of species permitted taken per person or group", quote := "Harvest limit means the number of any" },
-        { kind := .definition, who := "Herring pound", what := "enclosure used primarily to contain live herring", quote := "Herring pound means an enclosure used primarily" },
-        { kind := .definition, who := "Highway", what := "drivable surface of any constructed road", quote := "Highway means the drivable surface of any" },
-        { kind := .definition, who := "Hook", what := "single shanked fishhook with single eye and points", quote := "Hook means a single shanked fishhook with" },
-        { kind := .definition, who := "Household", what := "group of people residing in the same residence", quote := "Household means that group of people residing" },
-        { kind := .definition, who := "Hung measure", what := "maximum length of cork line measured with traction", quote := "Hung measure means the maximum length of" },
-        { kind := .definition, who := "Hunting", what := "taking wildlife within seasons with archery or firearms under license", quote := "Hunting means the taking of wildlife within" },
-        { kind := .definition, who := "Hydraulic clam digger", what := "device using water or air and water harvesting clams", quote := "Hydraulic clam digger means a device using" },
-        { kind := .definition, who := "Jigging gear", what := "hand-drawn line with hooks operated through ice or shore", quote := "Jigging gear means a line or lines" },
-        { kind := .definition, who := "Lead", what := "net or fencing guiding fish into fishing gear", quote := "Lead means either a length of net" },
-        { kind := .definition, who := "Legal limit of fishing gear", what := "maximum aggregate fishing gear permitted per individual or boat", quote := "Legal limit of fishing gear means the" },
-        { kind := .definition, who := "Long line", what := "stationary or floating line with lures or baited hooks", quote := "Long line means either a stationary, buoyed," },
-        { kind := .definition, who := "Marmot", what := "all species of marmot occurring in Alaska", quote := "Marmot collectively refers to all species of" },
-        { kind := .definition, who := "Mechanical clam digger", what := "mechanical device used or capable for taking clams", quote := "Mechanical clam digger means a mechanical device" },
-        { kind := .definition, who := "Mechanical jigging machine", what := "mechanical device jigging for halibut/bottomfish excluding hand gurdies/rods", quote := "Mechanical jigging machine means a mechanical device" },
-        { kind := .definition, who := "Mile", what := "nautical mile for marine waters, statute mile for freshwater", quote := "Mile means a nautical mile when used" },
-        { kind := .definition, who := "Motorized vehicle", what := "motor-driven land, air, or water conveyance", quote := "Motorized vehicle means a motor-driven land," },
-        { kind := .definition, who := "Open season", what := "time when wildlife may be taken by hunting/trapping", quote := "Open season means the time when wildlife" },
-        { kind := .definition, who := "Otter", what := "river or land otter only, excluding sea otter", quote := "Otter means river or land otter only," },
-        { kind := .definition, who := "Permit hunt", what := "hunt for which State or Federal permits are issued", quote := "Permit hunt means a hunt for which" },
-        { kind := .definition, who := "Poison", what := "substance toxic or poisonous upon contact or ingestion", quote := "Poison means any substance that is toxic" },
-        { kind := .definition, who := "Possession", what := "direct physical control or power and intention to control wildlife", quote := "Possession means having direct physical control of" },
-        { kind := .definition, who := "Possession limit", what := "maximum unpreserved fish, grouse, ptarmigan possessed after 15 days", quote := "Possession limit means the maximum number of" },
-        { kind := .definition, who := "Pot", what := "portable structure designed to capture and retain live aquatic species", quote := "Pot means a portable structure designed and" },
-        { kind := .definition, who := "Ptarmigan", what := "all ptarmigan species found in Alaska", quote := "Ptarmigan collectively refers to all species found" },
-        { kind := .definition, who := "Purse seine", what := "floating net closed at bottom by free-running line", quote := "Purse seine means a floating net which" },
-        { kind := .definition, who := "Ram", what := "male Dall sheep", quote := "Ram means a male Dall sheep." },
-        { kind := .definition, who := "Registration permit", what := "hunting permit issued to person agreeing to specified conditions", quote := "Registration permit means a permit that authorizes" },
-        { kind := .definition, who := "Regulatory year", what := "July 1-June 30; April 1-March 31 for fish/shellfish", quote := "Regulatory year means July 1-June 30," },
-        { kind := .definition, who := "Ring net", what := "nonrigid collapsible net suspended between no more than two frames", quote := "Ring net means a bag-shaped net" },
-        { kind := .definition, who := "Rockfish", what := "all species of the genus Sebastes", quote := "Rockfish means all species of the genus" },
-        { kind := .definition, who := "Rod and reel", what := "line stored on spool/pole deployed with tackle excluding snagging", quote := "Rod and reel means either a device upon" },
-        { kind := .definition, who := "Salmon", what := "specified Pacific salmon species", quote := "Salmon means the following species: pink salmon" },
-        { kind := .definition, who := "Salmon stream", what := "stream used by salmon for spawning, rearing, or travel", quote := "Salmon stream means any stream used by salmon" },
-        { kind := .definition, who := "Salvage", what := "transport edible meat, skull, or hide preventing waste", quote := "Salvage means to transport the edible meat," },
-        { kind := .definition, who := "Scallop dredge", what := "dredge-like device towed along ocean floor taking scallops", quote := "Scallop dredge means a dredge-like device" },
-        { kind := .definition, who := "Scent lure", what := "biodegradable material infused with biodegradable scent for bear baiting", quote := "Scent lure (in reference to bear baiting)" },
-        { kind := .definition, who := "Sea urchin rake", what := "hand-held implement no longer than 4 feet gathering urchins", quote := "Sea urchin rake means a hand-held implement," },
-        { kind := .definition, who := "Sealing", what := "marking or tagging harvested animal specimen by ADF&G", quote := "Sealing means placing a mark or tag" },
-        { kind := .definition, who := "Set gillnet", what := "gillnet intentionally set, staked, anchored, or otherwise fixed", quote := "Set gillnet means a gillnet that has" },
-        { kind := .definition, who := "Seven-eighths curl horn", what := "male Dall sheep horn grown 315 degrees or broken", quote := "Seven-eighths curl horn means the horn of" },
-        { kind := .definition, who := "Shovel", what := "hand-operated implement for digging clams", quote := "Shovel means a hand-operated implement for" },
-        { kind := .definition, who := "Skin, hide, pelt, or fur", what := "animal body covering; bear covering includes claws", quote := "Skin, hide, pelt, or fur means" },
-        { kind := .definition, who := "Snagging", what := "hooking fish elsewhere than in the mouth", quote := "Snagging means hooking or attempting to hook" },
-        { kind := .definition, who := "Spear", what := "sharp pointed hand-operated shaft used to impale fish", quote := "Spear means a shaft with a sharp point" },
-        { kind := .definition, who := "Spike-fork moose", what := "bull moose with one or two tines on antler", quote := "Spike-fork moose means a bull moose with" },
-        { kind := .definition, who := "Stretched measure", what := "average length of 10 consecutive wet meshes under weight", quote := "Stretched measure means the average length of" },
-        { kind := .definition, who := "Subsistence fishing permit", what := "subsistence harvest permit issued by ADF&G or Board", quote := "Subsistence fishing permit means a subsistence harvest" },
-        { kind := .definition, who := "Take or Taking", what := "fish, pursue, hunt, trap, net, capture, kill, harm, attempt", quote := "Take or Taking means to fish, pursue," },
-        { kind := .definition, who := "Tine or antler point", what := "antler point longer than width and at least 1 inch", quote := "Tine or antler point refers to any" },
-        { kind := .definition, who := "To operate fishing gear", what := "deploy, remove, or possess gillnet containing fish during season", quote := "To operate fishing gear means any of the" },
-        { kind := .definition, who := "Transportation", what := "ship, convey, carry, transport, deliver, or receive for transport", quote := "Transportation means to ship, convey, carry," },
-        { kind := .definition, who := "Trapping", what := "taking furbearers within seasons with required license", quote := "Trapping means the taking of furbearers within" },
-        { kind := .definition, who := "Trawl", what := "towed bag-shaped net capturing fish or shellfish", quote := "Trawl means a bag-shaped net towed through" },
-        { kind := .definition, who := "Troll gear", what := "power gurdy, hand troll, or dinglebar troll gear", quote := "Troll gear means a power gurdy troll" },
-        { kind := .definition, who := "Trophy", what := "mount of big game animal or European mount", quote := "Trophy means a mount of a big" },
-        { kind := .definition, who := "Trout", what := "Cutthroat trout and rainbow/steelhead trout", quote := "Trout means the following species: Cutthroat trout" },
-        { kind := .definition, who := "Unclassified wildlife or unclassified species", what := "animal species not otherwise classified or federally regulated", quote := "Unclassified wildlife or unclassified species means all" },
-        { kind := .definition, who := "Ungulate", what := "any species of hoofed mammal", quote := "Ungulate means any species of hoofed mammal," },
-        { kind := .definition, who := "Unit and Subunit", what := "geographical Game Management Unit defined in Title 5 AAC", quote := "Unit and Subunit means one of the" },
-        { kind := .definition, who := "Wildlife", what := "specified animals or parts, eggs, offspring, or carcasses", quote := "Wildlife means any hare, ptarmigan, grouse," }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.25», "b", some 1⟩, rules := [{ kind := .prohibition, who := "any person", what := "not take subsistence fish, wildlife, or shellfish by prohibited method", quote := "Taking fish, wildlife, or shellfish for subsistence" },
-        { kind := .effect, who := "seasons", what := "closed", exc := ["opened by Federal regulation"], quote := "Seasons are closed unless opened by Federal" },
-        { kind := .prohibition, who := "any person", what := "not hunt, trap, or fish in closed season/area", quote := "Hunting, trapping, or fishing during a closed" },
-        { kind := .prohibition, who := "any person", what := "not take subsistence fish, wildlife, shellfish outside seasons or harvest limits", exc := ["otherwise provided for by the Board"], quote := "You may not take for subsistence fish," },
-        { kind := .permission, who := "any person", what := "take fish, wildlife, shellfish under State regulations on public lands", exc := ["otherwise restricted at §§ 51.26 through 51.28"], refs := [⟨UsLaw.Cfr.T43.«s51.26», "", none⟩, ⟨UsLaw.Cfr.T43.«s51.27», "", none⟩, ⟨UsLaw.Cfr.T43.«s51.28», "", none⟩], quote := "You may take fish, wildlife, or shellfish" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.25», "c/1", some 3⟩, rules := [{ kind := .prohibition, who := "any person", what := "not accumulate section harvest limits with State limits", exc := ["specified otherwise in § 51.26, 51.27, 51.28"], refs := [⟨UsLaw.Cfr.T43.«s51.26», "", none⟩, ⟨UsLaw.Cfr.T43.«s51.27», "", none⟩, ⟨UsLaw.Cfr.T43.«s51.28», "", none⟩], quote := "Harvest limits authorized by this section and" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.25», "c/2", some 4⟩, rules := [{ kind := .effect, who := "fish, wildlife, shellfish taken by designated individual", what := "counts toward individual harvest limit of beneficiary", refs := [⟨UsLaw.Cfr.T43.«s51.10», "d/5/ii", some 31⟩], quote := "Fish, wildlife, or shellfish taken by a" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.25», "c/3", some 5⟩, rules := [{ kind := .effect, who := "harvest limit", what := "may apply daily, seasonally, per regulatory year, or possession", quote := "A harvest limit may apply to the" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.25», "c/4", some 6⟩, rules := [{ kind := .duty, who := "transferor or recipient of fish, wildlife, shellfish", what := "furnish signed statement describing transfer upon request", exc := ["designated subsistence user permit furnished instead"], refs := [⟨UsLaw.Cfr.T43.«s51.10», "d/5/ii", some 31⟩], quote := "any person who gives or receives fish," }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.25», "c/5", some 7⟩, rules := [{ kind := .effect, who := "take by community harvest system participant", what := "counts toward community limit and participants' limits", quote := "Fish, wildlife, or shellfish taken by a participant" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.25», "c/5/i", some 8⟩, rules := [{ kind := .effect, who := "take by community harvest non-participant", what := "does not count toward community harvest limit or quota", quote := "Fish, wildlife, or shellfish taken by someone" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.25», "c/5/ii", some 9⟩, rules := [{ kind := .effect, who := "community residents", what := "deemed participants in community harvest", exc := ["Board-approved framework requires registration prerequisite"], quote := "all residents of the community are deemed" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.25», "d/1", some 11⟩, rules := [{ kind := .permission, who := "any person", what := "take any subsistence fish species under designated harvest permit", quote := "Any species of fish that may be" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.25», "d/2", some 12⟩, rules := [{ kind := .permission, who := "Federally qualified subsistence user", what := "designate another Federally qualified user to take fish", quote := "you (beneficiary) may designate another Federally" },
-        { kind := .duty, who := "designated fisherman", what := "obtain designated harvest permit prior to harvest attempt", quote := "designated fisherman must obtain a designated harvest" },
-        { kind := .duty, who := "designated fisherman", what := "return completed harvest report", quote := "and must return a completed harvest report." },
-        { kind := .permission, who := "designated fisherman", what := "fish for any number of beneficiaries", quote := "designated fisherman may fish for any number" },
-        { kind := .prohibition, who := "designated fisherman", what := "not possess more than two harvest limits at once", amt := "2 harvest limits", quote := "may have no more than two harvest" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.25», "d/3", some 13⟩, rules := [{ kind := .duty, who := "designated fisherman", what := "possess valid designated permit when fishing or transporting for beneficiary", quote := "designated fisherman must have in possession a" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.25», "d/4", some 14⟩, rules := [{ kind := .prohibition, who := "designated fisherman", what := "not fish with more than one legal limit of gear", amt := "1 legal limit of gear", quote := "designated fisherman may not fish with more" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.25», "d/5", some 15⟩, rules := [{ kind := .prohibition, who := "beneficiary", what := "not designate more than one person to fish simultaneously", amt := "1 person", quote := "You may not designate more than one" },
-        { kind := .prohibition, who := "beneficiary", what := "not take fish while designated fisherman takes fish for you", quote := "You may not personally take or attempt" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.25», "e", some 16⟩, rules := [{ kind := .permission, who := "federally qualified subsistence user", what := "designate another qualified user to take deer, moose, caribou, goats", exc := ["unit-specific regulations in § 51.26 preclude or modify"], refs := [⟨UsLaw.Cfr.T43.«s51.26», "", none⟩], quote := "you may designate another federally qualified subsistence" },
-        { kind := .duty, who := "designated hunter", what := "obtain designated hunter permit and return completed harvest report", quote := "designated hunter must obtain a designated hunter" },
-        { kind := .permission, who := "designated hunter", what := "hunt for any number of recipients", quote := "designated hunter may hunt for any number" },
-        { kind := .prohibition, who := "designated hunter", what := "not possess more than two limits (one for goats) simultaneously", exc := ["otherwise specified in unit-specific regulations"], amt := "2 harvest limits", refs := [⟨UsLaw.Cfr.T43.«s51.26», "", none⟩], quote := "may have no more than two harvest limits" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.25», "f", some 17⟩, rules := [{ kind := .duty, who := "designated rural Alaska resident", what := "promptly deliver harvest to recipient", refs := [⟨UsLaw.Cfr.T43.«s51.10», "d/5/ii", some 31⟩], quote := "must promptly deliver the fish, wildlife, or" },
-        { kind := .prohibition, who := "designated rural Alaska resident", what := "not charge recipient for harvest services or claim any harvest parts", refs := [⟨UsLaw.Cfr.T43.«s51.10», "d/5/ii", some 31⟩], quote := "may not charge the recipient for his/her" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.25», "g/1", some 19⟩, rules := [{ kind := .duty, who := "cultural/educational program", what := "include instructors, enrolled students, attendance requirements, and completion standards", quote := "A qualifying program must have instructors, enrolled" },
-        { kind := .procedure, who := "permit applicant", what := "submit permit application to Board through OSM 60 days prior", quote := "Applications must be submitted to the Federal" },
-        { kind := .duty, who := "permit holder", what := "report harvest", quote := "Harvest must be reported, and any animals" },
-        { kind := .effect, who := "animal harvested under program", what := "counts against established Federal harvest quota for harvest area", quote := "any animals harvested will count against any" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.25», "g/2", some 20⟩, rules := [{ kind := .procedure, who := "permit holder", what := "submit followup permit request to manager 60 days prior", quote := "Requests for followup permits must be submitted" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.25», "h", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.25», "h/1", some 22⟩, rules := [{ kind := .prohibition, who := "subsistence permit holder", what := "not take more than limits set out in permit", quote := "You may not take more fish, wildlife," }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.25», "h/2", some 23⟩, rules := [{ kind := .duty, who := "subsistence user", what := "obtain permit prior to fishing or hunting", quote := "You must obtain the permit prior to" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.25», "h/3", some 24⟩, rules := [{ kind := .duty, who := "subsistence permit holder", what := "possess permit readily available for inspection while fishing, hunting, transporting", quote := "You must have the permit in your" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.25», "h/4", some 25⟩, rules := [{ kind := .duty, who := "subsistence permit holder", what := "keep accurate daily records of harvest if specified on permit", cond := ["specified on the permit"], quote := "you must keep accurate daily records of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.25», "h/5", some 26⟩, rules := [{ kind := .effect, who := "violator of permit harvest return requirement", what := "ineligible for subsistence permit for activity following regulatory year", exc := ["failure due to mail loss, sickness, unavoidable circumstances"], quote := "you are ineligible to receive a subsistence" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.25», "i", some 27⟩, rules := [{ kind := .prohibition, who := "any person", what := "not possess, transport, give, receive, or barter unlawful harvest", quote := "You may not possess, transport, give," }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.25», "j/1", some 29⟩, rules := [{ kind := .prohibition, who := "any person", what := "not use wildlife as food for dog/furbearer or bait", exc := ["allowed in §§ 51.26-51.28 or paragraphs (j)(1)(i)-(iv)"], refs := [⟨UsLaw.Cfr.T43.«s51.26», "", none⟩, ⟨UsLaw.Cfr.T43.«s51.27», "", none⟩, ⟨UsLaw.Cfr.T43.«s51.28», "", none⟩, ⟨UsLaw.Cfr.T43.«s51.25», "j/1/i", some 30⟩, ⟨UsLaw.Cfr.T43.«s51.25», "j/1/ii", some 31⟩, ⟨UsLaw.Cfr.T43.«s51.25», "j/1/iii", some 32⟩, ⟨UsLaw.Cfr.T43.«s51.25», "j/1/iv", some 33⟩], quote := "You may not use wildlife as food" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.25», "j/1/i", some 30⟩, rules := [{ kind := .exemption, who := "hide, skin, viscera, head, or bones", what := "exempt from wildlife food or bait prohibition", refs := [⟨UsLaw.Cfr.T43.«s51.25», "j/1", some 29⟩], quote := "The hide, skin, viscera, head, or" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.25», "j/1/ii", some 31⟩, rules := [{ kind := .exemption, who := "skinned carcass of a furbearer", what := "exempt from wildlife food or bait prohibition", refs := [⟨UsLaw.Cfr.T43.«s51.25», "j/1", some 29⟩], quote := "The skinned carcass of a furbearer;" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.25», "j/1/iii", some 32⟩, rules := [{ kind := .exemption, who := "squirrels, hares, grouse, ptarmigan", what := "exempt from wildlife food or bait prohibition", refs := [⟨UsLaw.Cfr.T43.«s51.25», "j/1", some 29⟩], quote := "Squirrels, hares (rabbits), grouse, or ptarmigan;" },
-        { kind := .prohibition, who := "any person", what := "not use breast meat of grouse or ptarmigan for food/bait", quote := "you may not use the breast meat" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.25», "j/1/iv", some 33⟩, rules := [{ kind := .exemption, who := "unclassified wildlife", what := "exempt from wildlife food or bait prohibition", refs := [⟨UsLaw.Cfr.T43.«s51.25», "j/1", some 29⟩], quote := "Unclassified wildlife." }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.25», "j/2", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.25», "j/2/i", some 35⟩, rules := [{ kind := .duty, who := "subsistence wildlife harvester", what := "salvage hide of wolf, wolverine, coyote, fox, lynx, marten, otter", quote := "The hide of a wolf, wolverine, coyote," }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.25», "j/2/ii", some 36⟩, rules := [{ kind := .duty, who := "subsistence wildlife harvester", what := "salvage hide and edible meat of brown bear", exc := ["brown bear hide taken in specified units"], quote := "The hide and edible meat of a" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.25», "j/2/iii", some 37⟩, rules := [{ kind := .duty, who := "subsistence wildlife harvester", what := "salvage hide and edible meat of black bear", quote := "The hide and edible meat of a black" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.25», "j/2/iv", some 38⟩, rules := [{ kind := .duty, who := "subsistence wildlife harvester", what := "salvage hide or meat of squirrels, hares, marmots, beavers, muskrats", quote := "The hide or meat of squirrels, hares," }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.25», "j/3", some 39⟩, rules := [{ kind := .duty, who := "subsistence harvester", what := "salvage edible meat of ungulates, bear, grouse, and ptarmigan", quote := "You must salvage the edible meat of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.25», "j/4", some 40⟩, rules := [{ kind := .prohibition, who := "any person", what := "not intentionally waste or destroy subsistence fish or shellfish", quote := "You may not intentionally waste or destroy" },
-        { kind := .permission, who := "any person", what := "use specified fish species and offal for bait or other", quote := "you may use for bait or other" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.25», "j/5", some 41⟩, rules := [{ kind := .exemption, who := "harvester unable to salvage", what := "failure to salvage not violation if caused by uncontrollable circumstances", quote := "Failure to salvage the edible meat may" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.25», "j/6", some 42⟩, rules := [{ kind := .permission, who := "Federally qualified subsistence user", what := "sell handicrafts from skin, hide, pelt, fur, claws of black bear", quote := "you may sell handicraft articles made from" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.25», "j/6/i", some 43⟩, rules := [{ kind := .permission, who := "Federally qualified subsistence user", what := "sell handicrafts from black bear parts taken from specified units", scope := "Units 1, 2, 3, 4, 5, 20E, 25A, 25B", quote := "In Units 1, 2, 3, 4," }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.25», "j/6/ii", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.25», "j/7", some 45⟩, rules := [{ kind := .permission, who := "federally qualified subsistence user", what := "sell handicrafts from brown bear skin, fur, claws taken from specified units", quote := "you may sell handicraft articles made from" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.25», "j/7/i", some 46⟩, rules := [{ kind := .permission, who := "federally qualified subsistence user", what := "sell handicrafts from brown bear parts taken from specified units", scope := "Units 1, 2, 3, 4, 5, 8", quote := "In Units 1, 2, 3, 4," }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.25», "j/7/ii", some 47⟩, rules := [{ kind := .duty, who := "handicraft seller", what := "seal brown bear claws prior to sale", quote := "Prior to selling a handicraft incorporating a" },
-        { kind := .duty, who := "handicraft seller", what := "accompany sale of brown bear claw handicraft with sealing certificate", quote := "copy of the Alaska Department of Fish" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.25», "j/8", some 48⟩, rules := [{ kind := .permission, who := "Federally qualified subsistence user", what := "sell raw fur or tanned pelt from legally harvested furbearers", quote := "you may sell the raw fur or" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.25», "j/9", some 49⟩, rules := [{ kind := .permission, who := "Federally qualified subsistence user", what := "sell handicrafts made from nonedible byproducts of subsistence fish/shellfish", quote := "you may sell handicraft articles made from" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.25», "j/10", some 50⟩, rules := [{ kind := .permission, who := "Federally qualified subsistence user", what := "sell handicrafts from nonedible wildlife byproducts except skulls or trophies", quote := "you may sell handicraft articles made from" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.25», "j/11", some 51⟩, rules := [{ kind := .prohibition, who := "seller of wildlife handicrafts", what := "not constitute a significant commercial enterprise", quote := "when authorized in this part, may not" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.25», "j/12", some 52⟩, rules := [{ kind := .permission, who := "any person", what := "sell horns/antlers detached from skull of legally harvested ungulates", exc := ["caribou harvested in Unit 23"], quote := "You may sell the horns and antlers" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.25», "j/13", some 53⟩, rules := [{ kind := .permission, who := "any person", what := "sell raw or tanned hide/cape from legally harvested ungulates", quote := "You may sell the raw/untanned and tanned" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.25», "j/14", some 54⟩, rules := [{ kind := .permission, who := "brown bear harvester", what := "request Customary Trade Permit to sell brown bear hide", cond := ["purchased within US for personal use without resale"], quote := "You may request a Customary Trade Permit" },
-        { kind := .duty, who := "customary trade seller", what := "record sales immediately on permit and return permit timely", quote := "These customary trade sales must be immediately" },
-        { kind := .duty, who := "customary trade seller", what := "ensure hide sealed, seal remains, and number included in ad", quote := "The hide must be sealed, the seal" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.25», "k", some 55⟩, rules := [{ kind := .exemption, who := "Fur Seal, ESA, MMPA, MBTA regulated subsistence takings", what := "exempt from part regulations; conform to governing acts", quote := "The regulations found in this part do" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.25», "l", some 56⟩, rules := [{ kind := .permission, who := "nonprohibited rural, nonrural, and nonresidents", what := "fish, hunt, or trap on public lands under State regulations", quote := "may fish, hunt, or trap on public" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56] }
-
-noncomputable def c_s51_26 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s51.26»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "a", some 0⟩, rules := [{ kind := .permission, who := "person", what := "take wildlife for subsistence uses by any method", exc := ["prohibited in this section", "prohibited by other Federal statute"], quote := "may take wildlife for subsistence uses" },
-        { kind := .effect, who := "prohibited method taking of wildlife", what := "violation of this part", quote := "Taking wildlife for subsistence uses by" },
-        { kind := .effect, who := "seasons", what := "closed", exc := ["opened by Federal regulation"], quote := "Seasons are closed unless opened" },
-        { kind := .prohibition, who := "person", what := "hunt or trap during closed season or in closed area", quote := "Hunting or trapping during a closed" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "take wildlife for subsistence by shooting from, on, or across highway", exc := ["special provisions at paragraphs (n)(1) through (26)"], refs := [⟨UsLaw.Cfr.T43.«s51.26», "n/1", some 82⟩, ⟨UsLaw.Cfr.T43.«s51.26», "n/26", some 411⟩], quote := "Shooting from, on, or across a" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "take wildlife for subsistence using any poison", exc := ["special provisions at paragraphs (n)(1) through (26)"], refs := [⟨UsLaw.Cfr.T43.«s51.26», "n/1", some 82⟩, ⟨UsLaw.Cfr.T43.«s51.26», "n/26", some 411⟩], quote := "Using any poison." }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "b/3", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "use helicopter in any manner for taking wildlife", exc := ["emergency rescue operation in life-threatening situation"], quote := "Using a helicopter in any manner" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "b/4", some 5⟩, rules := [{ kind := .prohibition, who := "person", what := "take wildlife from moving motorized land or air vehicle", exc := ["special provisions at paragraphs (n)(1) through (26)"], refs := [⟨UsLaw.Cfr.T43.«s51.26», "n/1", some 82⟩, ⟨UsLaw.Cfr.T43.«s51.26», "n/26", some 411⟩], quote := "Taking wildlife from a motorized land" },
-        { kind := .prohibition, who := "person", what := "take wildlife from motorboat when progress has not ceased", exc := ["special provisions at paragraphs (n)(1) through (26)"], refs := [⟨UsLaw.Cfr.T43.«s51.26», "n/1", some 82⟩, ⟨UsLaw.Cfr.T43.«s51.26», "n/26", some 411⟩], quote := "from a motor-driven boat when the" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "b/5", some 6⟩, rules := [{ kind := .prohibition, who := "person", what := "use motorized vehicle to drive, herd, or molest wildlife", exc := ["special provisions at paragraphs (n)(1) through (26)"], refs := [⟨UsLaw.Cfr.T43.«s51.26», "n/1", some 82⟩, ⟨UsLaw.Cfr.T43.«s51.26», "n/26", some 411⟩], quote := "Using a motorized vehicle to drive" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "b/6", some 7⟩, rules := [{ kind := .prohibition, who := "person", what := "use or be aided by machine gun, set gun, or oversized shotgun", exc := ["special provisions at paragraphs (n)(1) through (26)"], refs := [⟨UsLaw.Cfr.T43.«s51.26», "n/1", some 82⟩, ⟨UsLaw.Cfr.T43.«s51.26», "n/26", some 411⟩], quote := "Using or being aided by use of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "b/7", some 8⟩, rules := [{ kind := .prohibition, who := "person", what := "use firearm other than shotgun, muzzle-loaded rifle, rifle, or centerfire pistol | for: ungulates, bear, wolves, or wolverine", exc := ["trapping licensee takes wolves/wolverine with rimfire", "muzzle-loading rifle requirements met"], refs := [⟨UsLaw.Cfr.T43.«s51.26», "b/7/i", some 9⟩, ⟨UsLaw.Cfr.T43.«s51.26», "b/7/ii", some 10⟩], quote := "Using a firearm other than a" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "b/7/i", some 9⟩, rules := [{ kind := .permission, who := "trapping licensee", what := "use firearm shooting rimfire cartridges to take wolves and wolverine", quote := "An individual in possession of a" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "b/7/ii", some 10⟩, rules := [{ kind := .prohibition, who := "person", what := "use muzzle-loading rifle to take designated big game", exc := [".54-caliber or larger", ".45-caliber with 250-grain elongated slug"], quote := "Only a muzzle-loading rifle of .54-caliber" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "b/8", some 11⟩, rules := [{ kind := .prohibition, who := "person", what := "use or be aided by prohibited devices or oversized traps", exc := ["special provisions at paragraphs (n)(1) through (26)"], refs := [⟨UsLaw.Cfr.T43.«s51.26», "n/1", some 82⟩, ⟨UsLaw.Cfr.T43.«s51.26», "n/26", some 411⟩], quote := "Using or being aided by use of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "b/9", some 12⟩, rules := [{ kind := .prohibition, who := "person", what := "use snare to take wildlife", exc := ["hunting licensee takes unclassified/ptarmigan/grouse/hares", "trapping licensee takes furbearers"], quote := "Using a snare, except that an" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "b/10", some 13⟩, rules := [{ kind := .prohibition, who := "person", what := "use trap to take ungulates or bear", exc := ["special provisions at paragraphs (n)(1) through (26)"], refs := [⟨UsLaw.Cfr.T43.«s51.26», "n/1", some 82⟩, ⟨UsLaw.Cfr.T43.«s51.26», "n/26", some 411⟩], quote := "Using a trap to take ungulates" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "b/11", some 14⟩, rules := [{ kind := .prohibition, who := "person", what := "use hooks to physically snag, impale, or take wildlife", exc := ["hooks used as trap drag"], quote := "Using hooks to physically snag, impale" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "b/12", some 15⟩, rules := [{ kind := .prohibition, who := "person", what := "use crossbow to take ungulates, bear, wolf, or wolverine", scope := "area restricted to bow and arrow hunting", quote := "Using a crossbow to take ungulates" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "b/13", some 16⟩, rules := [{ kind := .prohibition, who := "person", what := "take ungulates, bear, wolf, or wolverine with bow", exc := ["bow casts broadhead arrow 175 yards", "arrow weighs 1 ounce"], amt := "175 yards, 1 ounce", quote := "Taking of ungulates, bear, wolf, or" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "b/14", some 17⟩, rules := [{ kind := .prohibition, who := "person", what := "use bait for taking ungulates, bear, wolf, or wolverine", exc := ["trapping licensee baiting wolf/wolverine", "bear baiting under unit regulations"], refs := [⟨UsLaw.Cfr.T43.«s51.26», "b/14/i", some 18⟩, ⟨UsLaw.Cfr.T43.«s51.26», "b/14/viii", some 25⟩, ⟨UsLaw.Cfr.T43.«s51.26», "n/1", some 82⟩, ⟨UsLaw.Cfr.T43.«s51.26», "n/26", some 411⟩], quote := "Using bait for taking ungulates, bear" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "b/14/i", some 18⟩, rules := [{ kind := .duty, who := "person", what := "register bait station site with ADF&G before establishing", quote := "Before establishing a bear bait station" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "b/14/ii", some 19⟩, rules := [{ kind := .duty, who := "person", what := "mark bait site with specified sign and license numbers", when := "using bait", quote := "When using bait, you must clearly" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "b/14/iii", some 20⟩, rules := [{ kind := .duty, who := "person", what := "use only biodegradable materials for bear bait", exc := ["Units 7 and 15 fish prohibition"], scope := "bait stations", quote := "You may use only biodegradable materials" },
-        { kind := .prohibition, who := "person", what := "use fish or fish parts as bait", scope := "Units 7 and 15", quote := "Units 7 and 15, fish" },
-        { kind := .permission, who := "person", what := "use scent lures at registered bait stations", quote := "Scent lures may be used at" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "b/14/iv", some 21⟩, rules := [{ kind := .prohibition, who := "person", what := "use bait within 1/4 mile of public road or trail", amt := "0.25 mile", quote := "You may not use bait within" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "b/14/v", some 22⟩, rules := [{ kind := .prohibition, who := "person", what := "use bait within 1 mile of dwelling, campground, or recreation facility", amt := "1 mile", quote := "You may not use bait within 1" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "b/14/vi", some 23⟩, rules := [{ kind := .duty, who := "person", what := "remove litter and equipment from bait station when done", when := "done hunting", quote := "When using bait, you must remove" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "b/14/vii", some 24⟩, rules := [{ kind := .prohibition, who := "person", what := "give or receive payment for use of bait station", quote := "You may not give or receive" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "b/14/viii", some 25⟩, rules := [{ kind := .prohibition, who := "person", what := "have more than two bait stations with bait present", amt := "2 stations", quote := "You may not have more than" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "b/15", some 26⟩, rules := [{ kind := .prohibition, who := "person", what := "take swimming ungulates, bears, wolves, or wolverine", exc := ["special provisions at paragraphs (n)(1) through (26)"], refs := [⟨UsLaw.Cfr.T43.«s51.26», "n/1", some 82⟩, ⟨UsLaw.Cfr.T43.«s51.26», "n/26", some 411⟩], quote := "Taking swimming ungulates, bears, wolves, or" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "b/16", some 27⟩, rules := [{ kind := .prohibition, who := "person", what := "take ungulates, bear, wolves, wolverine, furbearers before 3 a.m. post-flight", exc := ["commercial flight", "specified deer/caribou exception", "traps or snares"], amt := "300 feet", quote := "before 3 a.m. following the" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "b/17", some 28⟩, rules := [{ kind := .prohibition, who := "person", what := "take bear cub or sow accompanied by cub", exc := ["special provisions at paragraphs (n)(1) through (26)"], refs := [⟨UsLaw.Cfr.T43.«s51.26», "n/1", some 82⟩, ⟨UsLaw.Cfr.T43.«s51.26», "n/26", some 411⟩], quote := "Taking a bear cub or a" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "c", some 29⟩, rules := [{ kind := .effect, who := "wildlife taken in defense of life or property", what := "not a subsistence use and subject to State regulations", quote := "Wildlife taken in defense of life" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "d", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "d/1", some 31⟩, rules := [{ kind := .prohibition, who := "trapper", what := "disturb or destroy den", exc := ["muskrat pushup or feeding house"], quote := "Disturbing or destroying a den, except" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "d/2", some 32⟩, rules := [{ kind := .prohibition, who := "trapper", what := "disturb or destroy beaver house", exc := ["Unit 18"], quote := "Disturbing or destroying any beaver house" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "d/3", some 33⟩, rules := [{ kind := .duty, who := "trapper", what := "keep bear skin and skull together until sealed by ADF&G", exc := ["brown bears in designated units not removed from Unit"], quote := "You must keep a bear skin and" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "d/3/i", some 34⟩, rules := [{ kind := .prohibition, who := "person", what := "possess or transport bear hide without attached sex organs", scope := "areas where sealing is required", quote := "you may not possess or transport" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "d/3/ii", some 35⟩, rules := [{ kind := .duty, who := "person", what := "have bear skin/skull sealed at Bethel, Dillingham, or McGrath", cond := ["bear taken in specified units removed from area"], quote := "first have it sealed by an ADF&G representative in Bethel" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "d/3/iii", some 36⟩, rules := [{ kind := .duty, who := "person", what := "have bear skin/skull sealed at Barrow, Galena, Nome, Kotzebue", cond := ["bear taken in specified units removed or tanned"], quote := "sealed by an ADF&G representative in Barrow" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "d/3/iv", some 37⟩, rules := [{ kind := .duty, who := "person", what := "have bear skin/skull sealed at Yakutat", cond := ["bear taken in Unit 5 removed from area"], quote := "first have it sealed by an ADF&G representative in Yakutat" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "d/3/v", some 38⟩, rules := [{ kind := .duty, who := "person", what := "have bear skin/skull sealed by authorized representative", cond := ["bear taken in Unit 9E removed from Unit 9"], quote := "first have it sealed by an authorized sealing representative" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "d/4", some 39⟩, rules := [{ kind := .prohibition, who := "trapper", what := "take otter with steel trap jaw spread under 5 7/8 inches", when := "closed mink and marten season in same Unit", amt := "5.875 inches", quote := "Taking otter with a steel trap" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "d/5", some 40⟩, rules := [{ kind := .prohibition, who := "trapper", what := "use net or fish trap", exc := ["blackfish or fyke trap"], quote := "Using a net or fish trap" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "d/6", some 41⟩, rules := [{ kind := .prohibition, who := "person", what := "take furbearers by firearm before 3:00 a.m. post-airborne travel", exc := ["dispatching furbearers caught in trap or snare"], quote := "before 3:00 a.m. on the day" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "e", some 42⟩, rules := [{ kind := .prohibition, who := "person", what := "take wildlife species in Unit if cumulative take equals harvest limit", exc := ["specified in paragraph (f)(1)"], refs := [⟨UsLaw.Cfr.T43.«s51.26», "f/1", some 44⟩], quote := "you may not take a species" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "f/1", some 44⟩, rules := [{ kind := .effect, who := "trapping and hunting harvest limits", what := "separate and distinct for same species", quote := "harvest limit specified for a trapping" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "f/2", some 45⟩, rules := [{ kind := .effect, who := "brown/grizzly bear take under one-per-year limit", what := "counts against one every four regulatory years limit in other units", quote := "counts against a “one brown/grizzly bear" },
-        { kind := .prohibition, who := "person", what := "take more than one brown/grizzly bear in regulatory year", amt := "1 bear", quote := "You may not take more than" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "g/1", some 47⟩, rules := [{ kind := .prohibition, who := "person", what := "possess or transport harvested Dall sheep without horns", cond := ["subsistence take restricted to ram"], quote := "may not possess or transport a harvested sheep unless both horns" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "g/2", some 48⟩, rules := [{ kind := .prohibition, who := "person", what := "possess or transport ungulate carcass without external sex organs", cond := ["take restricted to one sex"], exc := ["Units 1-5 deer antlers attached", "Units 11, 13, 19, 21, 24 moose", "butchered carcass"], quote := "may not possess or transport the carcass of an animal" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "g/3", some 49⟩, rules := [{ kind := .prohibition, who := "person", what := "possess or transport moose carcass or parts without antlers", cond := ["moose limit requires antler restriction"], exc := ["butchered and stored for consumption"], quote := "may not possess or transport the moose carcass" },
-        { kind := .duty, who := "person", what := "leave antlers attached to unbroken skull plate", cond := ["antler set has less than required brow tines"], quote := "must leave the antlers naturally attached" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "h/1", some 51⟩, rules := [{ kind := .duty, who := "hunter", what := "leave edible meat on bones of quarters of caribou and moose", when := "harvested before October 1 until removed or processed", scope := "Units 9, 17, 18, 19B", quote := "You must leave all edible meat on the bones of the front quarters and hind quarters of caribou and moose harvested in Units 9, 17, 18, and 19B" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "h/2", some 52⟩, rules := [{ kind := .duty, who := "hunter", what := "leave edible meat on bones of quarters and ribs of moose", when := "harvested before October 1 until removed or processed", scope := "Unit 21", quote := "You must leave all edible meat on the bones of the front quarters, hind quarters, and ribs of moose harvested in Unit 21" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "h/3", some 53⟩, rules := [{ kind := .duty, who := "hunter", what := "leave edible meat on bones of caribou and moose", when := "harvested before October 1 until removed or processed", scope := "Unit 24", quote := "You must leave all edible meat on the bones of the front quarters, hind quarters, and ribs of caribou and moose harvested in Unit 24" },
-        { kind := .prohibition, who := "hunter", what := "remove meat from bones for transport out of field", scope := "Unit 24", quote := "meat may not be removed from" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "h/4", some 54⟩, rules := [{ kind := .duty, who := "hunter", what := "leave edible meat on bones of caribou and moose", when := "until removed from field or processed", scope := "Unit 25", quote := "You must leave all edible meat on the bones of the front quarters, hind quarters, and ribs of caribou and moose harvested in Unit 25" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "i", some 55⟩, rules := [{ kind := .duty, who := "hunter", what := "notify ADF&G or identified agency when taking marked animal", quote := "must, within a reasonable time, notify" },
-        { kind := .duty, who := "hunter", what := "retain study identification with hide until sealed and return it", quote := "You also must retain any ear" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "j/1", some 57⟩, rules := [{ kind := .effect, who := "brown bear sealing requirements", what := "apply in all Units except as specified in paragraph (j)", refs := [⟨UsLaw.Cfr.T43.«s51.26», "j/2", some 58⟩, ⟨UsLaw.Cfr.T43.«s51.26», "j/3", some 59⟩], quote := "Sealing requirements for brown bear taken" },
-        { kind := .effect, who := "black bear sealing requirements", what := "apply in Units 1-7, 13-17, and 20", quote := "Sealing requirements for black bears of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "j/2", some 58⟩, rules := [{ kind := .prohibition, who := "person", what := "possess or transport from Alaska untanned bear skin or skull", exc := ["sealed by ADF&G", "designated Unit brown bear exemption"], quote := "may not possess or transport from Alaska the untanned skin" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "j/3", some 59⟩, rules := [{ kind := .duty, who := "person", what := "keep bear skin and skull together until sealed and tooth removed", exc := ["designated unit brown bears not removed from Unit"], quote := "must keep a bear skin and skull together until a representative" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "j/3/i", some 60⟩, rules := [{ kind := .prohibition, who := "person", what := "possess or transport bear hide without attached sex organs", scope := "areas where sealing is required", quote := "possess or transport the hide of a bear that does not have" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "j/3/ii", some 61⟩, rules := [{ kind := .duty, who := "person", what := "have bear skin/skull sealed at Bethel, Dillingham, or McGrath", cond := ["bear taken in specified units removed from area"], quote := "first have it sealed by an ADF&G representative in Bethel, Dillingham" },
-        { kind := .duty, who := "ADF&G representative", what := "remove and retain skull skin and front claws of bear", when := "sealing bear taken in specified units", quote := "representative must remove and retain the" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "j/3/iii", some 62⟩, rules := [{ kind := .duty, who := "person", what := "have bear skin/skull sealed at Barrow, Galena, Nome, Kotzebue", cond := ["bear taken in specified units removed or tanned"], quote := "first have it sealed by an ADF&G representative in Barrow, Galena" },
-        { kind := .duty, who := "ADF&G representative", what := "remove and retain skull skin and front claws of bear", when := "sealing bear taken in specified units", quote := "representative must remove and retain the skin of the skull" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "j/3/iv", some 63⟩, rules := [{ kind := .duty, who := "person", what := "have bear skin/skull sealed at Yakutat", cond := ["bear taken in Unit 5 removed from area"], quote := "first have it sealed by an ADF&G representative in Yakutat." }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "j/3/v", some 64⟩, rules := [{ kind := .duty, who := "person", what := "have bear skin/skull sealed by authorized sealing representative", cond := ["bear taken in Unit 9E removed from Unit 9"], quote := "first have it sealed by an authorized sealing representative." },
-        { kind := .duty, who := "authorized sealing representative", what := "remove and retain skull skin and front claws of bear", when := "sealing bear taken in Unit 9E", quote := "representative must remove and retain the skin of the skull and front" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "j/4", some 65⟩, rules := [{ kind := .prohibition, who := "person", what := "falsify information on bear sealing certificate or temporary form", quote := "You may not falsify any information" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "k", some 66⟩, rules := [{ kind := .prohibition, who := "person", what := "possess or transport from Alaska untanned designated furbearer skins", exc := ["sealed by authorized representative under regulations"], quote := "may not possess or transport from Alaska the untanned skin of a marten" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "k/1", some 67⟩, rules := [{ kind := .duty, who := "person", what := "obtain ADF&G seal for beaver skins", cond := ["beaver skins sold or commercially tanned"], scope := "Unit 18", quote := "In Unit 18, you must" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "k/2", some 68⟩, rules := [{ kind := .duty, who := "hunter or trapper", what := "seal wolf taken on or before 14th day post-take", amt := "14 days", scope := "Unit 2", quote := "In Unit 2, you must" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "l", some 69⟩, rules := [{ kind := .duty, who := "hunter or trapper", what := "complete temporary sealing form and present with skin for sealing", cond := ["unable to present skin in person"], refs := [⟨UsLaw.Cfr.T43.«s51.26», "k", some 66⟩], quote := "complete and sign a temporary sealing" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "m", some 70⟩, rules := [{ kind := .permission, who := "federally qualified subsistence user", what := "take wildlife outside established season or harvest limits for traditional ceremony", refs := [⟨UsLaw.Cfr.T43.«s51.26», "m/1", some 71⟩, ⟨UsLaw.Cfr.T43.«s51.26», "m/4/iii", some 80⟩], quote := "You may take wildlife, outside of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "m/1", some 71⟩, rules := [{ kind := .prohibition, who := "person", what := "harvest wildlife violating conservation principles or using unapproved methods", scope := "ceremonial harvest", refs := [⟨UsLaw.Cfr.T43.«s51.26», "n", some 81⟩], quote := "harvest does not violate recognized principles" },
-        { kind := .power, who := "Federal land manager", what := "establish ceremonial harvest limits, species, sex, or location", quote := "appropriate Federal land manager will establish" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "m/2", some 72⟩, rules := [{ kind := .exemption, who := "ceremonial harvester", what := "permit or harvest ticket requirement", quote := "No permit or harvest ticket is" },
-        { kind := .duty, who := "ceremonial harvester", what := "be federally qualified subsistence user with customary/traditional use", quote := "harvester must be a federally qualified" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "m/3", some 73⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "m/3/i", some 74⟩, rules := [{ kind := .duty, who := "tribal chief, council president, designee, or subsistence user", what := "notify nearest Federal land manager before ceremonial wildlife harvest", scope := "Units 1-26 (except Koyukon/Gwich'in potlatches)", quote := "must notify the nearest Federal land" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "m/3/ii", some 75⟩, rules := [{ kind := .duty, who := "tribal chief, council president, designee, or subsistence user", what := "create and maintain successful hunter list with decedent's name", when := "immediately after wildlife is taken", scope := "Units 1-26 (except Koyukon/Gwich'in potlatches)", quote := "Immediately after the wildlife is taken, the tribal chief, village or tribal council president" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "m/3/iii", some 76⟩, rules := [{ kind := .duty, who := "tribal chief, council president, designee, or subsistence user", what := "report ceremonial harvest details to Federal land manager within 15 days", amt := "15 days", scope := "Units 1-26 (except Koyukon/Gwich'in potlatches)", quote := "report to the Federal land manager" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "m/4", some 77⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "m/4/i", some 78⟩, rules := [{ kind := .permission, who := "federally qualified subsistence user", what := "take wildlife outside season and limits for Koyukon/Gwich'in Potlatch", scope := "Units 20F, 21, 24, 25", quote := "Taking wildlife outside of established season" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "m/4/ii", some 79⟩, rules := [{ kind := .duty, who := "tribal chief, council president, or designee", what := "create and maintain successful hunter records for Koyukon/Gwich'in potlatch", when := "immediately after harvest", scope := "Units 20F, 21, 24, 25", quote := "Immediately after the wildlife is taken, the tribal chief, village or tribal council president, or the chief's" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "m/4/iii", some 80⟩, rules := [{ kind := .duty, who := "tribal chief, council president, or designee", what := "notify Federal land manager of harvest details within 15 days", amt := "15 days", scope := "Units 20F, 21, 24, 25", quote := "notify the Federal land manager about" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n", some 81⟩, rules := [{ kind := .permission, who := "subsistence user", what := "take unclassified wildlife, squirrels, and marmots without limit", when := "July 1 to June 30", scope := "all Units", refs := [⟨UsLaw.Cfr.T43.«s51.26», "n/1", some 82⟩, ⟨UsLaw.Cfr.T43.«s51.26», "n/26", some 411⟩], quote := "take for subsistence unclassified wildlife, all" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/1", some 82⟩, rules := [{ kind := .definition, who := "Unit 1", what := "all mainland drainages from Dixon Entrance to Cape Fairweather", quote := "Unit 1 consists of all mainland drainages" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/1/i", some 83⟩, rules := [{ kind := .definition, who := "Unit 1A", what := "all drainages south of Lemesurier Point latitude", quote := "Unit 1A consists of all drainages" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/1/ii", some 84⟩, rules := [{ kind := .definition, who := "Unit 1B", what := "drainages between Lemesurier Point and Cape Fanshaw", quote := "Unit 1B consists of all drainages between" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/1/iii", some 85⟩, rules := [{ kind := .definition, who := "Unit 1C", what := "Unit 1 draining into Stephens Passage and Lynn Canal", quote := "Unit 1C consists of that portion" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/1/iv", some 86⟩, rules := [{ kind := .definition, who := "Unit 1D", what := "Unit 1 north of Eldred Rock latitude", quote := "Unit 1D consists of that portion" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/1/v", some 87⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/1/v/A", some 88⟩, rules := [{ kind := .prohibition, who := "person", what := "take wildlife for subsistence uses", scope := "Glacier Bay National Park public lands", quote := "closed to all taking of wildlife" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/1/v/B", some 89⟩, rules := [{ kind := .prohibition, who := "person", what := "take bear", scope := "Unit 1A Hyder Salmon River drainage", quote := "closed to the taking of bear" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/1/v/C", some 90⟩, rules := [{ kind := .prohibition, who := "person", what := "take bear", scope := "Unit 1B Anan Creek drainage", quote := "closed to the taking of bear" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/1/v/D", some 91⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/1/v/D/1", some 92⟩, rules := [{ kind := .prohibition, who := "person", what := "hunt", scope := "Mendenhall Lake and Visitor Center area", quote := "You may not hunt within one-fourth" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/1/v/D/2", some 93⟩, rules := [{ kind := .prohibition, who := "person", what := "take mountain goat", scope := "Mt. Bullard area described", quote := "You may not take mountain goat" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/1/vi", some 94⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/1/vi/A", some 95⟩, rules := [{ kind := .prohibition, who := "person", what := "trap furbearers for subsistence uses", scope := "Unit 1C Thane Road to Echo Cove", quote := "You may not trap furbearers" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/1/vi/B", some 96⟩, rules := [{ kind := .prohibition, who := "person", what := "trap furbearers for subsistence uses", scope := "Unit 1C Mendenhall Valley area described", quote := "You may not trap furbearers" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/1/vi/C", some 97⟩, rules := [{ kind := .prohibition, who := "person", what := "trap furbearers for subsistence uses", scope := "Unit 1C Mendenhall Glacier Recreation Area", quote := "You may not trap furbearers" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/1/vi/D", some 98⟩, rules := [{ kind := .prohibition, who := "person", what := "trap furbearers for subsistence uses", scope := "Unit 1C specified USGS trails strip", quote := "You may not trap furbearers" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/1/vii", some 99⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/1/vii/A", some 100⟩, rules := [{ kind := .permission, who := "person", what := "hunt black bear with bait", when := "April 15 to June 15", scope := "Units 1A, 1B, and 1D", quote := "You may hunt black bear with bait" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/1/vii/B", some 101⟩, rules := [{ kind := .prohibition, who := "person", what := "shoot ungulates, bear, wolves, or wolverine from boat", exc := ["certified as disabled"], quote := "You may not shoot ungulates, bear" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/1/vii/C", some 102⟩, rules := [{ kind := .permission, who := "person", what := "retain coyotes taken incidentally with trap or snare", cond := ["taken during open Federal trapping season"], refs := [⟨UsLaw.Cfr.T43.«s51.26», "n/1/vii/D", some 103⟩], quote := "may be legally retained" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/1/vii/D", some 103⟩, rules := [{ kind := .permission, who := "person", what := "use firearm to take beaver under trapping license", cond := ["during open beaver season"], exc := ["on National Park Service lands"], quote := "firearm may be used to take beaver" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/2", some 104⟩, rules := [{ kind := .definition, who := "Unit 2", what := "Prince of Wales Island and specified western islands", quote := "Unit 2 consists of Prince of Wales" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/2/i", some 105⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/2/i/A", some 106⟩, rules := [{ kind := .permission, who := "person", what := "use bait to hunt black bear", when := "April 15 to June 15", scope := "Unit 2", quote := "You may use bait to hunt" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/2/i/B", some 107⟩, rules := [{ kind := .prohibition, who := "person", what := "shoot ungulates, bear, wolves, or wolverine from boat", exc := ["certified as disabled"], scope := "Unit 2", quote := "You may not shoot ungulates, bear" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/2/i/C", some 108⟩, rules := [{ kind := .permission, who := "person", what := "retain coyotes taken incidentally with trap or snare", cond := ["taken during open Federal trapping season"], scope := "Unit 2", refs := [⟨UsLaw.Cfr.T43.«s51.26», "n/2/ii", some 110⟩], quote := "may be legally retained" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/2/i/D", some 109⟩, rules := [{ kind := .permission, who := "person", what := "use firearm to take beaver under trapping license", cond := ["during open beaver season"], exc := ["on National Park Service lands"], scope := "Unit 2", quote := "firearm may be used to take beaver" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/2/ii", some 110⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/3/i", some 112⟩, rules := [{ kind := .definition, who := "Unit 3", what := "specified islands west of 1B and north of 2", quote := "Unit 3 consists of all islands" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/3/ii", some 113⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/3/ii/A", some 114⟩, rules := [{ kind := .prohibition, who := "person", what := "take ungulates, bear, wolves, and wolverine", scope := "Mitkof Highway strip Milepost 0 to campground", quote := "you may not take ungulates, bear" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/3/ii/B", some 115⟩, rules := [{ kind := .prohibition, who := "person", what := "take black bears", scope := "Petersburg Creek drainage on Kupreanof Island", quote := "You may not take black bears" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/3/ii/C", some 116⟩, rules := [{ kind := .prohibition, who := "person", what := "hunt", scope := "Blind Slough and adjacent one-fourth-mile strip", quote := "You may not hunt in the Blind" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/3/iii", some 117⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/3/iii/A", some 118⟩, rules := [{ kind := .permission, who := "person", what := "use bait to hunt black bear", when := "April 15 to June 15", scope := "Unit 3", quote := "You may use bait to hunt" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/3/iii/B", some 119⟩, rules := [{ kind := .prohibition, who := "person", what := "shoot ungulates, bear, wolves, or wolverine from boat", exc := ["certified as disabled"], scope := "Unit 3", quote := "You may not shoot ungulates, bear" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/3/iii/C", some 120⟩, rules := [{ kind := .permission, who := "person", what := "retain coyotes taken incidentally with trap or snare", cond := ["taken during open Federal trapping season"], scope := "Unit 3", refs := [⟨UsLaw.Cfr.T43.«s51.26», "n/3/iii/D", some 121⟩], quote := "may be legally retained" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/3/iii/D", some 121⟩, rules := [{ kind := .permission, who := "person", what := "use firearm to take beaver under trapping license", cond := ["during open beaver season"], exc := ["on National Park Service lands"], scope := "Unit 3", quote := "firearm may be used to take beaver" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/4/i", some 123⟩, rules := [{ kind := .definition, who := "Unit 4", what := "specified islands south and west of Unit 1C", quote := "Unit 4 consists of all islands" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/4/ii", some 124⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/4/ii/A", some 125⟩, rules := [{ kind := .prohibition, who := "person", what := "take brown bears", scope := "Seymour Canal Closed Area", quote := "You may not take brown bears" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/4/ii/B", some 126⟩, rules := [{ kind := .prohibition, who := "person", what := "take brown bears", scope := "Salt Lake Closed Area", quote := "You may not take brown bears" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/4/ii/C", some 127⟩, rules := [{ kind := .prohibition, who := "person", what := "take brown bears", scope := "Port Althorp Closed Area", quote := "You may not take brown bears" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/4/ii/D", some 128⟩, rules := [{ kind := .prohibition, who := "person", what := "use motorized land vehicle for brown bear hunting", scope := "Northeast Chichagof Controlled Use Area", quote := "You may not use any motorized" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/4/iii", some 129⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/4/iii/A", some 130⟩, rules := [{ kind := .permission, who := "person", what := "shoot ungulates from a boat", scope := "Unit 4", quote := "You may shoot ungulates from a" },
-        { kind := .prohibition, who := "person", what := "shoot bear, wolves, or wolverine from a boat", exc := ["certified as disabled"], scope := "Unit 4", quote := "You may not shoot bear, wolves" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/4/iii/B", some 131⟩, rules := [{ kind := .duty, who := "Sitka or Hoonah District Ranger", what := "issue five Federal registration permits for taking brown bear", amt := "5 permits", quote := "Five Federal registration permits will be issued" },
-        { kind := .effect, who := "bear taken under an educational permit", what := "not counted in individual's limit of one bear every 4 regulatory years", quote := "Any bear taken under an educational permit does" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/4/iii/C", some 132⟩, rules := [{ kind := .permission, who := "hunter or trapper", what := "legally retain coyotes taken incidentally with trap or snare", when := "open Federal trapping season for wolf, wolverine, beaver", quote := "Coyotes taken incidentally with a trap or snare" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/4/iii/D", some 133⟩, rules := [{ kind := .permission, who := "person under a trapping license", what := "use firearm to take beaver during open beaver season", exc := ["on National Park Service lands"], quote := "A firearm may be used to take beaver" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/5/i", some 135⟩, rules := [{ kind := .definition, who := "Unit 5", what := "Gulf of Alaska drainages and islands between Cape Fairweather and Icy Bay centerline", quote := "Unit 5 consists of all Gulf of Alaska" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/5/i/A", some 136⟩, rules := [{ kind := .definition, who := "Unit 5A", what := "drainages east of Yakutat Bay, Disenchantment Bay, and Hubbard Glacier edge", quote := "Unit 5A consists of all drainages east" },
-        { kind := .definition, who := "Nunatak Bench", what := "area east of Hubbard Glacier, north of Nunatak fiord, to Canadian border", scope := "Unit 5A", quote := "Nunatak Bench is defined as that area" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/5/i/B", some 137⟩, rules := [{ kind := .definition, who := "Unit 5B", what := "remainder of Unit 5", quote := "Unit 5B consists of the remainder of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/5/ii", some 138⟩, rules := [{ kind := .prohibition, who := "person", what := "take wildlife for subsistence uses on public lands", scope := "Glacier Bay National Park", quote := "You may not take wildlife for subsistence" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/5/iii", some 139⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/5/iii/A", some 140⟩, rules := [{ kind := .permission, who := "hunter", what := "use bait to hunt black bear", when := "April 15 through June 15", quote := "You may use bait to hunt black bear" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/5/iii/B", some 141⟩, rules := [{ kind := .prohibition, who := "hunter", what := "shoot ungulates, bear, wolves, or wolverine from a boat", exc := ["certified as disabled"], quote := "You may not shoot ungulates, bear, wolves" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/5/iii/C", some 142⟩, rules := [{ kind := .permission, who := "hunter", what := "hunt brown bear with Federal registration permit in lieu of metal locking tag", cond := ["obtained Federal registration permit prior to hunting"], scope := "Unit 5", quote := "You may hunt brown bear in Unit" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/5/iii/D", some 143⟩, rules := [{ kind := .permission, who := "hunter or trapper", what := "legally retain coyotes taken incidentally with trap or snare", when := "open Federal trapping season for wolf, wolverine, beaver", quote := "Coyotes taken incidentally with a trap or snare" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/5/iii/E", some 144⟩, rules := [{ kind := .permission, who := "person under a trapping license", what := "use firearm to take beaver during open beaver season", exc := ["on National Park Service lands"], quote := "A firearm may be used to take beaver" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/6/i", some 146⟩, rules := [{ kind := .definition, who := "Unit 6", what := "Gulf of Alaska and Prince William Sound drainages between Icy Bay and Cape Fairfield", quote := "Unit 6 consists of all Gulf of Alaska" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/6/i/A", some 147⟩, rules := [{ kind := .definition, who := "Unit 6A", what := "Gulf of Alaska drainages east of Palm Point including Kanak, Wingham, Kayak Islands", quote := "Unit 6A consists of Gulf of Alaska drainages east" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/6/i/B", some 148⟩, rules := [{ kind := .definition, who := "Unit 6B", what := "drainages west of Palm Point, east of Copper River west bank", quote := "Unit 6B consists of Gulf of Alaska and" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/6/i/C", some 149⟩, rules := [{ kind := .definition, who := "Unit 6C", what := "drainages west of Copper River west bank, east of Rude River east bank", quote := "Unit 6C consists of drainages west of the" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/6/i/D", some 150⟩, rules := [{ kind := .definition, who := "Unit 6D", what := "remainder of Unit 6", quote := "Unit 6D consists of the remainder of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/6/ii", some 151⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/6/ii/A", some 152⟩, rules := [{ kind := .permission, who := "hunter", what := "use bait to hunt black bear", when := "April 15 through June 15", quote := "You may use bait to hunt black bear" },
-        { kind := .permission, who := "hunter", what := "use bait to hunt black bear", when := "June 16 through June 30", scope := "Unit 6D", quote := "you may use bait in Unit 6D" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/6/ii/B", some 153⟩, rules := [{ kind := .permission, who := "hunter", what := "take coyotes with aid of artificial lights", scope := "Units 6B and 6C", quote := "You may take coyotes in Units 6B" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/6/ii/C", some 154⟩, rules := [{ kind := .duty, who := "Cordova District Ranger", what := "issue one permit to Native Village of Eyak to take one moose", amt := "1 moose", scope := "Federal lands in Unit 6B or 6C", quote := "One permit will be issued by the Cordova" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/6/ii/D", some 155⟩, rules := [{ kind := .permission, who := "eligible subsistence user", what := "designate another federally qualified subsistence user to hunt on their behalf", cond := ["blind, 65 or older, 70% disabled, or temporarily disabled"], scope := "Unit 6 and Unit 6D", quote := "A federally qualified subsistence user (recipient) who" },
-        { kind := .duty, who := "designated hunter", what := "obtain designated hunter permit and return completed harvest report", quote := "The designated hunter must obtain a designated hunter" },
-        { kind := .prohibition, who := "designated hunter", what := "possess more than one harvest limit at any one time", amt := "1 harvest limit", quote := "may have no more than one harvest limit" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/6/ii/E", some 156⟩, rules := [{ kind := .prohibition, who := "issuing authority", what := "issue Federal subsistence permit to harvest specified game to hunter under 10", when := "hunter younger than 10 years old at start", quote := "A hunter younger than 10 years old" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/6/ii/F", some 157⟩, rules := [{ kind := .permission, who := "hunter under 10 years old", what := "harvest specified game under direct immediate supervision of licensed adult", cond := ["licensed adult is at least 18 years old"], quote := "A hunter younger than 10 years old" },
-        { kind := .effect, who := "animal taken by hunter under 10", what := "counted against the supervising adult's harvest limit", quote := "The animal taken is counted against the adult's" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/6/ii/G", some 158⟩, rules := [{ kind := .duty, who := "Cordova District Ranger", what := "issue up to five permits to Native Village of Chenega annually", amt := "up to 5 permits", scope := "Federal public lands in Unit 6D", quote := "Up to five permits will be issued" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/6/ii/H", some 159⟩, rules := [{ kind := .duty, who := "Cordova District Ranger", what := "issue up to five permits to Tatitlek IRA Council annually", amt := "up to 5 permits", scope := "Federal public lands in Unit 6D", quote := "Up to five permits will be issued by the Cordova District Ranger to the Tatitlek" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/7/i", some 161⟩, rules := [{ kind := .definition, who := "Unit 7", what := "Gulf of Alaska drainages between Gore Point and Cape Fairfield", quote := "Unit 7 consists of Gulf of Alaska drainages" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/7/ii", some 162⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/7/ii/A", some 163⟩, rules := [{ kind := .prohibition, who := "person", what := "take wildlife for subsistence uses", scope := "Kenai Fjords National Park", quote := "You may not take wildlife for subsistence uses" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/7/ii/B", some 164⟩, rules := [{ kind := .prohibition, who := "hunter", what := "hunt in Portage Glacier Closed Area", exc := ["hunting grouse, ptarmigan, hares, squirrels with shotguns after Sep. 1"], scope := "Unit 7", quote := "You may not hunt in the Portage Glacier" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/7/ii/C", some 165⟩, rules := [{ kind := .prohibition, who := "person", what := "hunt, trap, or take wildlife within quarter mile of wildlife crossing structures", scope := "along Sterling Highway", quote := "You may not hunt, trap, or take" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/7/ii/D", some 166⟩, rules := [{ kind := .prohibition, who := "trapper", what := "trap within 50 yards of designated campgrounds", exc := ["traps elevated 3 feet, enclosed, underwater, or under ice"], scope := "Quartz Creek, Crescent Creek, Russian River campgrounds", quote := "Those portions within 50 yards of the" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/7/iii", some 167⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/7/iii/A", some 168⟩, rules := [{ kind := .permission, who := "hunter", what := "use bait to hunt black bear", exc := ["in drainages of Resurrection Creek and its tributaries"], when := "April 15 through June 15", quote := "You may use bait to hunt black bear" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/7/iii/B", some 169⟩, rules := [{ kind := .effect, who := "Table 7 to Paragraph (n)(7)", what := "specifies hunting and trapping harvest limits and open seasons", scope := "Unit 7", quote := "Table 7 to Paragraph (n)(7) Harvest limits" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/8", some 170⟩, rules := [{ kind := .definition, who := "Unit 8", what := "islands southeast of Shelikof Strait centerline including Kodiak and others", quote := "Unit 8 consists of all islands southeast" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/8/i", some 171⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/8/i/A", some 172⟩, rules := [{ kind := .permission, who := "trapper", what := "take beaver with firearm", cond := ["person has a trapping license"], when := "Nov. 10 through Apr. 30", scope := "Unit 8", quote := "you may take beaver with a firearm" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/8/i/B", some 173⟩, rules := [{ kind := .permission, who := "hunter", what := "hunt brown bear with Federal registration permit instead of State tag", cond := ["Federal registration permit obtained prior to hunting"], scope := "Unit 8", quote := "hunt brown bear in Unit 8 with" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/8/ii", some 174⟩, rules := [{ kind := .effect, who := "Table 8 to Paragraph (n)(8)", what := "specifies hunting and trapping harvest limits and open seasons", scope := "Unit 8", quote := "Table 8 to Paragraph (n)(8) Harvest limits" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/9/i", some 176⟩, rules := [{ kind := .definition, who := "Unit 9", what := "Alaska Peninsula and adjacent islands described in subdivisions", quote := "Unit 9 consists of the Alaska Peninsula" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/9/i/A", some 177⟩, rules := [{ kind := .definition, who := "Unit 9A", what := "portion of Unit 9 draining into Shelikof Strait and Cook Inlet", scope := "Unit 9", quote := "Unit 9A consists of that portion" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/9/i/B", some 178⟩, rules := [{ kind := .definition, who := "Unit 9B", what := "Kvichak River drainage except specified lands", scope := "Unit 9", quote := "Unit 9B consists of the Kvichak River" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/9/i/C", some 179⟩, rules := [{ kind := .definition, who := "Unit 9C", what := "Alagnak drainage, Naknek drainage, specified Kvichak lands, and Katmai Park", scope := "Unit 9", quote := "Unit 9C consists of the Alagnak" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/9/i/D", some 180⟩, rules := [{ kind := .definition, who := "Unit 9D", what := "Alaska Peninsula drainages west of specified line and adjacent islands", scope := "Unit 9", quote := "Unit 9D consists of all Alaska Peninsula" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/9/i/E", some 181⟩, rules := [{ kind := .definition, who := "Unit 9E", what := "remainder of Unit 9", scope := "Unit 9", quote := "Unit 9E consists of the remainder" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/9/ii", some 182⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/9/ii/A", some 183⟩, rules := [{ kind := .prohibition, who := "person", what := "take wildlife for subsistence uses", scope := "Katmai National Park", quote := "may not take wildlife for subsistence uses" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/9/ii/B", some 184⟩, rules := [{ kind := .prohibition, who := "person", what := "use motorized vehicles except aircraft, boats, or snowmobiles for hunting/transport", exc := ["on specified roads, trails, or frozen waters"], when := "Aug. 1 through Nov. 30", scope := "Naknek Controlled Use Area", quote := "may not use motorized vehicles, except aircraft" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/9/iii", some 185⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/9/iii/A", some 186⟩, rules := [{ kind := .permission, who := "trapper", what := "use firearm to take beaver", cond := ["person has a trapping license"], scope := "Unit 9", quote := "use a firearm to take beaver in" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/9/iii/B", some 187⟩, rules := [{ kind := .permission, who := "hunter", what := "hunt brown bear by State registration permit instead of resident tag", cond := ["State registration permit obtained prior to hunting"], scope := "Unit 9B except Lake Clark", quote := "hunt brown bear by State registration permit" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/9/iii/C", some 188⟩, rules := [{ kind := .permission, who := "specified residents", what := "hunt brown bear by Federal registration permit instead of resident tag", scope := "Unit 9B, Lake Clark Park", quote := "may hunt brown bear by Federal registration" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/9/iii/D", some 189⟩, rules := [{ kind := .permission, who := "specified residents", what := "take up to 10 bull moose for ceremonial purposes", when := "July 1 through June 30", amt := "10 bull moose", scope := "Unit 9B", quote := "take up to a total of 10" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/9/iii/E", some 190⟩, rules := [{ kind := .permission, who := "subsistence user", what := "designate another subsistence user to take bull caribou on behalf", scope := "Units 9C and 9E", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/9/iii/F", some 191⟩, rules := [{ kind := .permission, who := "subsistence user", what := "designate another subsistence user to take caribou on behalf", scope := "Unit 9D", quote := "designate another federally qualified subsistence user to" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/9/iii/G", some 192⟩, rules := [{ kind := .permission, who := "specified communities", what := "take annually one brown bear for ceremonial purposes", when := "Oct. 1-Dec. 31 or May 10-May 25", amt := "1 brown bear each", scope := "Unit 9D or Unit 10 (Unimak)", quote := "annually may each take, from October 1-December" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/9/iii/H", some 193⟩, rules := [{ kind := .permission, who := "hunter", what := "hunt brown bear with Federal registration permit instead of State tag", cond := ["Federal registration permit obtained prior to hunting"], scope := "Unit 9E", quote := "hunt brown bear in Unit 9E with" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/9/iii/I", some 194⟩, rules := [{ kind := .permission, who := "person", what := "use snowmachine to approach and pursue wolf or wolverine", cond := ["snowmachine does not contact live animal"], scope := "Units 9B and 9C", quote := "snowmachine may be used to approach and" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/10/i", some 196⟩, rules := [{ kind := .definition, who := "Unit 10", what := "Aleutian Islands, Unimak Island, and Pribilof Islands", quote := "Unit 10 consists of the Aleutian Islands" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/10/ii", some 197⟩, rules := [{ kind := .prohibition, who := "person", what := "take any wildlife species for subsistence uses", scope := "Otter Island in Pribilof Islands", quote := "may not take any wildlife species for" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/10/iii", some 198⟩, rules := [{ kind := .permission, who := "subsistence user", what := "designate another subsistence user to take caribou on behalf", scope := "Unit 10, Unimak Island", quote := "designate another federally qualified subsistence user to" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/10/iv", some 199⟩, rules := [{ kind := .permission, who := "communities of False Pass, King Cove, Cold Bay, Sand Point, and Nelson Lagoon", what := "each take one brown bear for ceremonial purposes", when := "Oct 1-Dec 31 or May 10-25", amt := "1 brown bear annually per community", scope := "Unit 9D or Unit 10 (Unimak Island)", quote := "annually may each take, from October 1" },
-        { kind := .procedure, who := "Federal authority", what := "issue permit to individual only at request of local organization", quote := "permit will be issued to an individual only" },
-        { kind := .permission, who := "qualified hunters", what := "hunt and trap wildlife pursuant to Table 10 limits and seasons", scope := "Unit 10", quote := "Table 10 to Paragraph (n)(10) Harvest" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/11", some 200⟩, rules := [{ kind := .definition, who := "Unit 11", what := "area draining into headwaters of Copper River and specified tributaries", quote := "Unit 11 consists of that area draining" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/11/i", some 201⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/11/i/A", some 202⟩, rules := [{ kind := .permission, who := "hunters", what := "use bait to hunt black and brown bear", when := "April 15 through June 15", scope := "Unit 11", quote := "may use bait to hunt black and brown" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/11/i/B", some 203⟩, rules := [{ kind := .permission, who := "designated hunters", what := "take one moose without calf for Batzulnetas Culture Camp", when := "June 20 through July 31", amt := "1 moose", scope := "Wrangell-St. Elias NP and Preserve, Unit 11 or 12", quote := "One moose without calf may be taken" },
-        { kind := .power, who := "Mt. Sanford Tribal Consortium", what := "designate two hunters from Chistochina or Mentasta Village for permit", quote := "Two hunters from either Chistochina or Mentasta" },
-        { kind := .procedure, who := "designated hunters", what := "obtain permit from Wrangell-St. Elias National Park and Preserve office", quote := "permit may be obtained from a Wrangell-St." }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/11/i/C", some 204⟩, rules := [{ kind := .power, who := "Federal Subsistence Board", what := "authorize community harvest system for moose on Federal public lands", scope := "Unit 11", quote := "community harvest system for moose is authorized" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/11/i/C/1", some 205⟩, rules := [{ kind := .definition, who := "boundaries of the communities", what := "most recent Census Designated Places defined by U.S. Census Bureau", quote := "boundaries of the communities are the most" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/11/i/C/2", some 206⟩, rules := [{ kind := .prohibition, who := "participants in community harvest system", what := "designate another individual to harvest registered species on their behalf", refs := [⟨UsLaw.Cfr.T43.«s51.25», "e", some 16⟩], quote := "may not designate another individual to harvest" },
-        { kind := .permission, who := "participants in community harvest system", what := "serve as designated hunter pursuant to section 51.25(e)", refs := [⟨UsLaw.Cfr.T43.«s51.25», "e", some 16⟩], quote := "may serve as a designated hunter, pursuant" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/11/i/C/3", some 207⟩, rules := [{ kind := .effect, who := "community harvest limit", what := "sum of individual harvest limits of participants in system", quote := "Community harvest limit for the species authorized" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/11/i/C/4", some 208⟩, rules := [{ kind := .procedure, who := "Ahtna Intertribal Resource Commission", what := "collect and submit reports to land managers and OSM", quote := "reports collected from hunters by the Ahtna" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/11/ii", some 209⟩, rules := [{ kind := .power, who := "Federal authority", what := "issue joint permit to minor and elder pair to hunt sheep", when := "Aug 1-Oct 20", scope := "Unit 11", quote := "joint permit may be issued to a" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/11/ii/A", some 210⟩, rules := [{ kind := .duty, who := "permittees", what := "be a minor aged 8-15 and an adult aged 60 or older", quote := "permittees must be a minor aged 8" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/11/ii/B", some 211⟩, rules := [{ kind := .duty, who := "elder and minor permittees", what := "be federally qualified subsistence users with positive customary use determination", quote := "Both the elder and the minor must" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/11/ii/C", some 212⟩, rules := [{ kind := .duty, who := "minor permittee", what := "hunt under direct immediate supervision of accompanying adult", quote := "minor must hunt under the direct immediate" },
-        { kind := .duty, who := "accompanying adult permittee", what := "ensure all legal requirements are met", quote := "who is responsible for ensuring that all" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/11/ii/D", some 213⟩, rules := [{ kind := .duty, who := "permittees", what := "take no more than one animal under permit", amt := "1 sheep", quote := "Only one animal may be harvested with" },
-        { kind := .effect, who := "harvested sheep", what := "counts against harvest limits of both minor and accompanying adult", quote := "sheep harvested will count against the harvest" },
-        { kind := .permission, who := "qualified hunters", what := "hunt and trap wildlife pursuant to Table 11 limits and seasons", scope := "Unit 11", quote := "Table 11 to Paragraph (n)(11) Harvest" },
-        { kind := .power, who := "Wrangell-St. Elias NP Superintendent", what := "announce season dates, quotas, permit numbers, areas, and goat closures", scope := "Unit 11", quote := "Wrangell-St. Elias National Park and Preserve Superintendent," }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/12", some 214⟩, rules := [{ kind := .definition, who := "Unit 12", what := "Tanana River drainage upstream from Robertson River and White River drainage", quote := "Unit 12 consists of the Tanana River" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/12/i", some 215⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/12/i/A", some 216⟩, rules := [{ kind := .permission, who := "hunters", what := "use bait to hunt black and brown bear", when := "April 15 through June 30", scope := "Unit 12", quote := "may use bait to hunt black and" },
-        { kind := .permission, who := "hunters", what := "use bait to hunt wolves", scope := "Unit 12, FWS and BLM lands", quote := "may use bait to hunt wolves on" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/12/i/B", some 217⟩, rules := [{ kind := .prohibition, who := "trappers", what := "use steel trap or snare cable smaller than 3/32-inch", when := "April and October", scope := "Unit 12", quote := "may not use a steel trap, or" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/12/i/C", some 218⟩, rules := [{ kind := .permission, who := "designated hunters", what := "take one moose without calf for Batzulnetas Culture Camp", when := "June 20 through July 31", amt := "1 moose", scope := "Wrangell-St. Elias NP and Preserve, Unit 11 or 12", quote := "One moose without calf may be taken" },
-        { kind := .power, who := "Mt. Sanford Tribal Consortium", what := "designate two hunters from Chistochina or Mentasta Village for permit", quote := "Two hunters from either Chistochina or Mentasta" },
-        { kind := .procedure, who := "designated hunters", what := "obtain permit from Wrangell-St. Elias National Park and Preserve office", quote := "permit may be obtained from a Wrangell-St." }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/12/i/D", some 219⟩, rules := [{ kind := .power, who := "Federal Subsistence Board", what := "authorize community harvest system for caribou and moose on Federal lands", scope := "Unit 12 specified areas", quote := "community harvest system for caribou and moose" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/12/i/D/1", some 220⟩, rules := [{ kind := .definition, who := "boundaries of the communities", what := "most recent Census Designated Places defined by U.S. Census Bureau", quote := "boundaries of the communities are the most" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/12/i/D/2", some 221⟩, rules := [{ kind := .prohibition, who := "participants in community harvest system", what := "designate another individual to harvest registered species on their behalf", refs := [⟨UsLaw.Cfr.T43.«s51.25», "e", some 16⟩], quote := "may not designate another individual to harvest" },
-        { kind := .permission, who := "participants in community harvest system", what := "serve as designated hunter pursuant to section 51.25(e)", refs := [⟨UsLaw.Cfr.T43.«s51.25», "e", some 16⟩], quote := "may serve as a designated hunter, pursuant" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/12/i/D/3", some 222⟩, rules := [{ kind := .effect, who := "community harvest limit", what := "sum of individual harvest limits of participants in system", quote := "community harvest limit for the species authorized" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/12/i/D/4", some 223⟩, rules := [{ kind := .procedure, who := "Ahtna Intertribal Resource Commission", what := "collect and submit reports to land managers and OSM", quote := "reports collected from hunters by the Ahtna" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/12/i/D/5", some 224⟩, rules := [{ kind := .duty, who := "participants", what := "abide by customary and traditional use determinations", quote := "Participants must abide by customary and traditional" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/12/ii", some 225⟩, rules := [{ kind := .power, who := "Federal authority", what := "issue joint permit to minor and elder pair to hunt sheep", when := "Aug 1-Oct 20", scope := "Unit 12", quote := "joint permit may be issued to a" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/12/ii/A", some 226⟩, rules := [{ kind := .duty, who := "permittees", what := "be a minor aged 8-15 and an adult aged 60 or older", quote := "permittees must be a minor aged 8" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/12/ii/B", some 227⟩, rules := [{ kind := .duty, who := "elder and minor permittees", what := "be federally qualified subsistence users with positive customary use determination", quote := "Both the elder and the minor must" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/12/ii/C", some 228⟩, rules := [{ kind := .duty, who := "minor permittee", what := "hunt under direct immediate supervision of accompanying adult", quote := "minor must hunt under the direct immediate" },
-        { kind := .duty, who := "accompanying adult permittee", what := "ensure all legal requirements are met", quote := "who is responsible for ensuring that all" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/12/ii/D", some 229⟩, rules := [{ kind := .duty, who := "permittees", what := "take no more than one animal under permit", amt := "1 sheep", quote := "Only one animal may be harvested with" },
-        { kind := .effect, who := "harvested sheep", what := "counts against harvest limits of both minor and accompanying adult", quote := "sheep harvested will count against the harvest" },
-        { kind := .permission, who := "qualified hunters", what := "hunt and trap wildlife pursuant to Table 12 limits and seasons", scope := "Unit 12", quote := "Table 12 to Paragraph (n)(12) Harvest" },
-        { kind := .power, who := "Tetlin National Wildlife Refuge Manager", what := "announce caribou seasons, quotas, and sex restrictions", scope := "Unit 12 remainder", quote := "Tetlin National Wildlife Refuge Manager, in consultation" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/13/i", some 231⟩, rules := [{ kind := .definition, who := "Unit 13", what := "area westerly of east bank of Copper River with specified drainages", quote := "Unit 13 consists of that area westerly" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/13/i/A", some 232⟩, rules := [{ kind := .definition, who := "Unit 13A", what := "portion of Unit 13 bounded by described line", quote := "Unit 13A consists of that portion" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/13/i/B", some 233⟩, rules := [{ kind := .definition, who := "Unit 13B", what := "portion of Unit 13 bounded by described line", quote := "Unit 13B consists of that portion" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/13/i/C", some 234⟩, rules := [{ kind := .definition, who := "Unit 13C", what := "portion of Unit 13 east of Gakona River and Glacier", quote := "Unit 13C consists of that portion" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/13/i/D", some 235⟩, rules := [{ kind := .definition, who := "Unit 13D", what := "portion of Unit 13 south of Unit 13A", quote := "Unit 13D consists of that portion" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/13/i/E", some 236⟩, rules := [{ kind := .definition, who := "Unit 13E", what := "remainder of Unit 13", quote := "Unit 13E consists of the remainder" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/13/ii", some 237⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/13/ii/A", some 238⟩, rules := [{ kind := .prohibition, who := "person", what := "take wildlife for subsistence uses", scope := "pre-1980 Mount McKinley National Park", refs := [⟨UsLaw.Cfr.T43.«s51.26», "n/13/ii/A", some 238⟩], quote := "You may not take wildlife for subsistence" },
-        { kind := .permission, who := "person", what := "subsistence uses authorized by paragraph (n)(13)", scope := "Denali National Preserve and added park lands", refs := [⟨UsLaw.Cfr.T43.«s51.26», "n/13", some 230⟩], quote := "Subsistence uses as authorized by this" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/13/ii/B", some 239⟩, rules := [{ kind := .prohibition, who := "person", what := "use motorized vehicles or pack animals for hunting", when := "Aug. 5-25", scope := "Delta Controlled Use Area", quote := "You may not use motorized vehicles" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/13/ii/C", some 240⟩, rules := [{ kind := .prohibition, who := "person", what := "use motorized vehicles for subsistence hunting", exc := ["access/transport on designated trails"], scope := "Sourdough Controlled Use Area", quote := "you may not use motorized vehicles" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/13/ii/D", some 241⟩, rules := [{ kind := .prohibition, who := "person", what := "use motorized vehicle or pack animal for hunting", when := "July 26 through September 30", scope := "Tonsina Controlled Use Area", quote := "You may not use any motorized" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/13/iii", some 242⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/13/iii/A", some 243⟩, rules := [{ kind := .permission, who := "person", what := "use bait to hunt black bear", when := "between April 15 and June 15", quote := "You may use bait to hunt" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/13/iii/B", some 244⟩, rules := [{ kind := .permission, who := "designated federally qualified hunter", what := "take 2 caribou by permit for Hudson Lake Treatment Camp", cond := ["written request by Camp Director"], when := "Aug. 10-Sep. 30 or Oct. 21-Mar. 31", amt := "2 caribou", refs := [⟨UsLaw.Cfr.T43.«s51.26», "n/13/iii/B", some 244⟩], quote := "2 caribou, sex to be determined" },
-        { kind := .power, who := "Glennallen Field Office Manager", what := "determine sex of Hudson Lake caribou", refs := [⟨UsLaw.Cfr.T43.«s51.26», "n/13/iii/B", some 244⟩], quote := "sex to be determined by the Glennallen" },
-        { kind := .permission, who := "designated federally qualified hunter", what := "take 1 bull moose for Hudson Lake Treatment Camp", when := "Aug. 1 through Sep. 20", amt := "1 bull moose", refs := [⟨UsLaw.Cfr.T43.«s51.26», "n/13/iii/B", some 244⟩], quote := "1 bull moose may be taken" },
-        { kind := .duty, who := "designated hunter", what := "possess permit and designated hunter permit while hunting", when := "all periods that are being hunted", refs := [⟨UsLaw.Cfr.T43.«s51.26», "n/13/iii/B", some 244⟩], quote := "The hunter must have in his/her" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/13/iii/C", some 245⟩, rules := [{ kind := .establishment, who := "community harvest system", what := "community harvest system for caribou and moose", scope := "Federal public lands within Unit 13", refs := [⟨UsLaw.Cfr.T43.«s51.26», "n/13/iii/C", some 245⟩], quote := "A community harvest system for caribou" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/13/iii/C/1", some 246⟩, rules := [{ kind := .definition, who := "community boundaries", what := "most recent Census Designated Places defined by Census Bureau", refs := [⟨UsLaw.Cfr.T43.«s51.26», "n/13/iii/C", some 245⟩], quote := "The boundaries of the communities are" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/13/iii/C/2", some 247⟩, rules := [{ kind := .prohibition, who := "community harvest system participant", what := "designate another individual to harvest registered species", refs := [⟨UsLaw.Cfr.T43.«s51.25», "e", some 16⟩], quote := "Participants in the community harvest system" },
-        { kind := .permission, who := "community harvest system participant", what := "serve as a designated hunter", refs := [⟨UsLaw.Cfr.T43.«s51.25», "e", some 16⟩], quote := "may serve as a designated hunter" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/13/iii/C/3", some 248⟩, rules := [{ kind := .effect, who := "community harvest limit", what := "sum of individual harvest limits of system participants", refs := [⟨UsLaw.Cfr.T43.«s51.26», "n/13/iii/C", some 245⟩], quote := "The community harvest limit for the" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/13/iii/C/4", some 249⟩, rules := [{ kind := .procedure, who := "Ahtna Intertribal Resource Commission", what := "collect and submit harvest reports directly to managers and OSM", refs := [⟨UsLaw.Cfr.T43.«s51.26», "n/13/iii/C", some 245⟩], quote := "Harvest reporting will take the form" },
-        { kind := .effect, who := "person", what := "subsistence harvest limits, open seasons, and conditions apply", scope := "Unit 13", refs := [⟨UsLaw.Cfr.T43.«s51.26», "n/13", some 230⟩], quote := "Table 13 to Paragraph (n)(13)" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/14/i", some 251⟩, rules := [{ kind := .definition, who := "Unit 14", what := "drainages specified surrounding Turnagain Arm, Knik Arm, Cook Inlet", quote := "Unit 14 consists of drainages into" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/14/i/A", some 252⟩, rules := [{ kind := .definition, who := "Unit 14A", what := "drainages in Unit 14 bounded by described perimeter", quote := "Unit 14A consists of drainages in" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/14/i/B", some 253⟩, rules := [{ kind := .definition, who := "Unit 14B", what := "portion of Unit 14 north of Unit 14A", quote := "Unit 14B consists of that portion" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/14/i/C", some 254⟩, rules := [{ kind := .definition, who := "Unit 14C", what := "portion of Unit 14 south of Unit 14A", quote := "Unit 14C consists of that portion" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/14/ii", some 255⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/14/ii/A", some 256⟩, rules := [{ kind := .prohibition, who := "person", what := "take wildlife for subsistence uses", scope := "Fort Richardson and Elmendorf Management Areas", quote := "You may not take wildlife for subsistence uses in the Fort" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/14/ii/B", some 257⟩, rules := [{ kind := .prohibition, who := "person", what := "take wildlife for subsistence uses", scope := "Anchorage Management Area", quote := "You may not take wildlife for subsistence uses in the Anchorage" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/14/iii", some 258⟩, rules := [{ kind := .effect, who := "person", what := "subsistence harvest limits and open seasons apply", scope := "Unit 14", refs := [⟨UsLaw.Cfr.T43.«s51.26», "n/14", some 250⟩], quote := "Table 14 to Paragraph (n)(14)" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/15/i", some 260⟩, rules := [{ kind := .definition, who := "Unit 15", what := "Kenai Peninsula and islands draining into Gulf of Alaska", quote := "Unit 15 consists of that portion" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/15/i/A", some 261⟩, rules := [{ kind := .definition, who := "Unit 15A", what := "portion of Unit 15 north of Kenai River and Skilak Lake", quote := "Unit 15A consists of that portion" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/15/i/B", some 262⟩, rules := [{ kind := .definition, who := "Unit 15B", what := "portion of Unit 15 between Kenai River and Kasilof River", quote := "Unit 15B consists of that portion" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/15/i/C", some 263⟩, rules := [{ kind := .definition, who := "Unit 15C", what := "remainder of Unit 15", quote := "Unit 15C consists of the remainder" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/15/ii", some 264⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/15/ii/A", some 265⟩, rules := [{ kind := .prohibition, who := "anyone", what := "not take wildlife in Skilak Loop Management Area", exc := ["taking grouse ptarmigan hares by bow Oct 1-Mar 1"], scope := "Skilak Loop Management Area", quote := "You may not take wildlife, except" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/15/ii/B", some 266⟩, rules := [{ kind := .prohibition, who := "anyone", what := "not hunt, trap, or take wildlife within quarter mile", scope := "wildlife crossing structures along Sterling Highway", quote := "You may not hunt, trap, or" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/15/iii", some 267⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/15/iii/A", some 268⟩, rules := [{ kind := .permission, who := "anyone", what := "use bait to hunt black bear", when := "April 15 through June 15", scope := "Unit 15", quote := "You may use bait to hunt" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/15/iii/B", some 269⟩, rules := [{ kind := .prohibition, who := "anyone", what := "not trap furbearers for subsistence", scope := "Skilak Loop Wildlife Management Area", quote := "You may not trap furbearers for" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/15/iii/C", some 270⟩, rules := [{ kind := .prohibition, who := "anyone", what := "not trap marten", scope := "Unit 15B east of Kenai River", quote := "You may not trap marten in" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/15/iii/D", some 271⟩, rules := [{ kind := .prohibition, who := "anyone", what := "not take red fox other than steel trap or snare", scope := "Unit 15", quote := "You may not take red fox" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/16/i", some 273⟩, rules := [{ kind := .definition, who := "Unit 16", what := "drainages into Cook Inlet between Redoubt Creek and Susitna", quote := "Unit 16 consists of the drainages" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/16/i/A", some 274⟩, rules := [{ kind := .definition, who := "Unit 16A", what := "portion east of Yentna River, Kahiltna River, Kahiltna Glacier", quote := "Unit 16A consists of that portion" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/16/i/B", some 275⟩, rules := [{ kind := .definition, who := "Unit 16B", what := "remainder of Unit 16", quote := "Unit 16B consists of the remainder" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/16/ii", some 276⟩, rules := [{ kind := .prohibition, who := "anyone", what := "not take wildlife for subsistence uses", scope := "pre-1980 Mount McKinley National Park", quote := "You may not take wildlife for subsistence" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/16/iii", some 277⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/16/iii/A", some 278⟩, rules := [{ kind := .permission, who := "anyone", what := "use bait to hunt black bear", when := "April 15 through June 15", scope := "Unit 16", quote := "You may use bait to hunt" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/16/iii/B", some 279⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/17/i", some 281⟩, rules := [{ kind := .definition, who := "Unit 17", what := "drainages into Bristol Bay and Bering Sea and islands", quote := "Unit 17 consists of drainages into" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/17/i/A", some 282⟩, rules := [{ kind := .definition, who := "Unit 17A", what := "drainages between Cape Newenham and Cape Constantine, and islands", quote := "Unit 17A consists of the drainages" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/17/i/B", some 283⟩, rules := [{ kind := .definition, who := "Unit 17B", what := "Nushagak River upstream and Wood River upstream Lake Beverley", quote := "Unit 17B consists of the Nushagak" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/17/i/C", some 284⟩, rules := [{ kind := .definition, who := "Unit 17C", what := "remainder of Unit 17", quote := "Unit 17C consists of the remainder" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/17/ii", some 285⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/17/ii/A", some 286⟩, rules := [{ kind := .prohibition, who := "anyone", what := "not use motorized vehicle for hunting or transporting specified animals", exc := ["aircraft and boats and in legal hunting camps"], when := "Aug 1 through Nov 1", scope := "Upper Mulchatna Controlled Use Area", quote := "you may not use any motorized" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/17/ii/B", some 287⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/17/iii", some 288⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/17/iii/A", some 289⟩, rules := [{ kind := .permission, who := "anyone", what := "use bait to hunt black bear", when := "April 15 through June 15", scope := "Unit 17", quote := "You may use bait to hunt" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/17/iii/B", some 290⟩, rules := [{ kind := .permission, who := "hunter", what := "hunt brown bear by State registration permit without resident tag", cond := ["obtained State registration permit prior to hunting"], scope := "Unit 17", quote := "You may hunt brown bear by" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/17/iii/C", some 291⟩, rules := [{ kind := .permission, who := "licensee", what := "use firearm to take beaver", cond := ["holder has trapping license"], exc := ["on National Park Service lands"], scope := "Unit 17", quote := "you may use a firearm to" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/17/iii/D", some 292⟩, rules := [{ kind := .permission, who := "anyone", what := "use snowmachine to assist taking caribou and shoot from stationary", scope := "Unit 17", quote := "a snowmachine may be used to" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/17/iii/E", some 293⟩, rules := [{ kind := .permission, who := "anyone", what := "use snowmachine to approach and pursue wolf or wolverine", exc := ["snowmachine contacts live animal"], scope := "Unit 17", quote := "a snowmachine may be used to" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/18/i", some 295⟩, rules := [{ kind := .definition, who := "Unit 18", what := "specified area draining into Yukon, Kuskokwim, and Bering Sea", quote := "Unit 18 consists of that area" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/18/ii", some 296⟩, rules := [{ kind := .prohibition, who := "anyone", what := "not use aircraft for hunting or transporting specified animals", exc := ["aircraft between publicly owned airports"], scope := "Kalskag Controlled Use Area", quote := "you are not allowed to use" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/18/iii", some 297⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/18/iii/A", some 298⟩, rules := [{ kind := .permission, who := "licensee", what := "use firearm to take beaver", cond := ["holder has trapping license"], when := "April 1 through June 10", scope := "Unit 18", quote := "you may use a firearm to" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/18/iii/B", some 299⟩, rules := [{ kind := .permission, who := "hunter", what := "hunt brown bear by State registration permit without resident tag", cond := ["obtained State registration permit prior to hunting"], scope := "Unit 18", quote := "You may hunt brown bear by" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/18/iii/C", some 300⟩, rules := [{ kind := .permission, who := "hunter", what := "take caribou from moving boat under power", scope := "Unit 18", quote := "take caribou from a boat moving" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/18/iii/D", some 301⟩, rules := [{ kind := .permission, who := "hunter", what := "take moose from moving boat under power", scope := "Unit 18 portion west of designated line", quote := "take moose from a boat moving" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/18/iii/E", some 302⟩, rules := [{ kind := .prohibition, who := "hunter", what := "take wildlife possessing lead shot size T or smaller", scope := "Unit 18", quote := "while in possession of lead shot" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/18/iii/F", some 303⟩, rules := [{ kind := .prohibition, who := "hunter", what := "pursue ungulate near full gallop with motorized vehicle", quote := "pursue with a motorized vehicle an ungulate" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/18/iii/G", some 304⟩, rules := [{ kind := .permission, who := "hunter", what := "use artificial light taking bear at den site", quote := "use artificial light when taking a bear" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/19/i", some 306⟩, rules := [{ kind := .definition, who := "Unit 19", what := "designated Kuskokwim River drainage upstream excluding Arhymot Lake drainages", quote := "Unit 19 consists of the Kuskokwim" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/19/i/A", some 307⟩, rules := [{ kind := .definition, who := "Unit 19A", what := "designated Kuskokwim River drainage downstream from George River", quote := "Unit 19A consists of the Kuskokwim" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/19/i/B", some 308⟩, rules := [{ kind := .definition, who := "Unit 19B", what := "designated Aniak, Holitna, Hoholitna, and Stony River drainages", quote := "Unit 19B consists of the Aniak" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/19/i/C", some 309⟩, rules := [{ kind := .definition, who := "Unit 19C", what := "designated portion of Unit 19 south and east of line", quote := "Unit 19C consists of that portion" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/19/i/D", some 310⟩, rules := [{ kind := .definition, who := "Unit 19D", what := "portion of Kuskokwim River drainage upstream of Swift River excluding 19C", quote := "Unit 19D consists of that portion" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/19/i/E", some 311⟩, rules := [{ kind := .definition, who := "Unit 19E", what := "remainder of Unit 19", quote := "Unit 19E consists of the remainder" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/19/ii", some 312⟩, rules := [{ kind := .prohibition, who := "hunter", what := "take wildlife for subsistence on pre-1980 Mount McKinley lands", exc := ["in Denali Preserve or added lands"], quote := "may not take wildlife for subsistence" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/19/iii", some 313⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/19/iii/A", some 314⟩, rules := [{ kind := .permission, who := "hunter", what := "use bait to hunt black bear", when := "between April 15 and June 30", quote := "use bait to hunt black bear" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/19/iii/B", some 315⟩, rules := [{ kind := .permission, who := "hunter", what := "hunt brown bear by State registration permit without resident tag", cond := ["State registration permit obtained prior to hunting"], scope := "Units 19A and 19B downstream of Aniak", quote := "hunt brown bear by State registration" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/19/iii/C", some 316⟩, rules := [{ kind := .permission, who := "residents of Nikolai", what := "harvest sheep without counting against community limit", when := "Aug. 10 to Sep. 20", scope := "Unit 19C", quote := "harvest sheep during the Aug. 10" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/20/i", some 318⟩, rules := [{ kind := .definition, who := "Unit 20", what := "designated Yukon, Ladue, Fortymile, and Tanana River drainages", quote := "Unit 20 consists of the Yukon" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/20/i/A", some 319⟩, rules := [{ kind := .definition, who := "Unit 20A", what := "designated portion of Unit 20 bounded by Delta, Tanana, Nenana Rivers", quote := "Unit 20A consists of that portion" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/20/i/B", some 320⟩, rules := [{ kind := .definition, who := "Unit 20B", what := "drainages into northern bank of Tanana from Hot Springs to Banner", quote := "Unit 20B consists of drainages into" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/20/i/C", some 321⟩, rules := [{ kind := .definition, who := "Unit 20C", what := "portion of Unit 20 bounded by Nenana and Tanana Rivers", quote := "Unit 20C consists of that portion" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/20/i/D", some 322⟩, rules := [{ kind := .definition, who := "Unit 20D", what := "portion bounded by Robertson and Delta Rivers, and northern Tanana drainages", quote := "Unit 20D consists of that portion" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/20/i/E", some 323⟩, rules := [{ kind := .definition, who := "Unit 20E", what := "drainages into south bank of Yukon from Charley, and Ladue", quote := "Unit 20E consists of drainages into" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/20/i/F", some 324⟩, rules := [{ kind := .definition, who := "Unit 20F", what := "remainder of Unit 20", quote := "Unit 20F consists of the remainder" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/20/ii", some 325⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/20/ii/A", some 326⟩, rules := [{ kind := .prohibition, who := "hunter", what := "take wildlife for subsistence on pre-1980 Mount McKinley lands", exc := ["in Denali Preserve or added lands"], quote := "may not take wildlife for subsistence" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/20/ii/B", some 327⟩, rules := [{ kind := .prohibition, who := "hunter", what := "use motorized vehicles or pack animals for hunting", when := "Aug. 5-25", scope := "Delta Controlled Use Area", quote := "not use motorized vehicles or pack animals" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/20/ii/C", some 328⟩, rules := [{ kind := .prohibition, who := "hunter", what := "use firearms, snowmobiles, licensed highway vehicles or motorized vehicles", exc := ["aircraft, boats, or corridor exception applies"], scope := "Dalton Highway Corridor Management Area", quote := "may not use firearms, snowmobiles, licensed" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/20/ii/D", some 329⟩, rules := [{ kind := .prohibition, who := "person", what := "use motorized vehicle for hunting", exc := ["Taylor Highway or airport"], when := "August 5-September 20", scope := "Glacier Mountain Controlled Use Area", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/20/ii/E", some 330⟩, rules := [{ kind := .permission, who := "person", what := "hunt moose by permit", scope := "Minto Flats Management Area", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/20/ii/F", some 331⟩, rules := [{ kind := .permission, who := "person", what := "hunt moose only by bow and arrow", scope := "Fairbanks Management Area", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/20/iii", some 332⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/20/iii/A", some 333⟩, rules := [{ kind := .permission, who := "person", what := "use bait to hunt black bear", when := "April 15-June 30", quote := "" },
-        { kind := .permission, who := "person", what := "use bait to hunt wolves", scope := "FWS and BLM lands", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/20/iii/B", some 334⟩, rules := [{ kind := .prohibition, who := "person", what := "use steel trap or small snare cable", when := "April and October", scope := "Unit 20E", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/20/iii/C", some 335⟩, rules := [{ kind := .permission, who := "residents of Units 20 and 21", what := "take up to three moose per regulatory year", amt := "3 moose", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/21/i", some 337⟩, rules := [{ kind := .definition, who := "Unit 21", what := "drainages into Yukon River and Arhymot Lake", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/21/i/A", some 338⟩, rules := [{ kind := .definition, who := "Unit 21A", what := "Innoko River drainage upstream from Iditarod River", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/21/i/B", some 339⟩, rules := [{ kind := .definition, who := "Unit 21B", what := "Yukon River drainage upstream from Ruby", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/21/i/C", some 340⟩, rules := [{ kind := .definition, who := "Unit 21C", what := "Melozitna River and Dulbi River drainages", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/21/i/D", some 341⟩, rules := [{ kind := .definition, who := "Unit 21D", what := "Yukon River drainage from Blackburn Creek to Ruby", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/21/i/E", some 342⟩, rules := [{ kind := .definition, who := "Unit 21E", what := "portion of Unit 21 in specified drainages", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/21/ii", some 343⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/21/ii/A", some 344⟩, rules := [{ kind := .prohibition, who := "person", what := "use aircraft for hunting moose", exc := ["transportation between publicly owned airports"], when := "during moose hunting seasons", scope := "Koyukuk Controlled Use Area", quote := "" },
-        { kind := .duty, who := "hunters on Koyukuk River", what := "stop and report to ADF&G personnel", scope := "Ella's Cabin check station", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/21/ii/B", some 345⟩, rules := [{ kind := .prohibition, who := "person", what := "use aircraft for hunting moose", exc := ["transportation between publicly owned airports"], when := "during moose hunting seasons", scope := "Paradise Controlled Use Area", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/21/iii", some 346⟩, rules := [{ kind := .permission, who := "person", what := "hunt brown bear by State registration permit", cond := ["obtained State registration permit prior to hunting"], scope := "Unit 21D", quote := "" },
-        { kind := .prohibition, who := "person", what := "use aircraft for brown bear hunting", exc := ["scheduled flights or publicly owned airports"], scope := "Unit 21D", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/21/iv", some 347⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/21/iv/A", some 348⟩, rules := [{ kind := .permission, who := "person", what := "use bait to hunt black bear", when := "April 15-June 30", quote := "" },
-        { kind := .permission, who := "person", what := "use bait to hunt black bear", when := "September 1-September 25", scope := "Koyukuk Controlled Use Area", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/21/iv/B", some 349⟩, rules := [{ kind := .permission, who := "person with trapping license", what := "use firearm to take beaver", when := "Nov. 1 through June 10", scope := "Unit 21(E)", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/21/iv/C", some 350⟩, rules := [{ kind := .permission, who := "residents of Units 20 and 21", what := "take up to three moose per regulatory year", amt := "3 moose", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/21/iv/D", some 351⟩, rules := [{ kind := .permission, who := "residents of Unit 21", what := "take up to 3 moose per regulatory year", amt := "3 moose", scope := "Unit 21", quote := "residents of Unit 21 may take" },
-        { kind := .effect, who := "individual", what := "permits issued only at request of specified Native Village", quote := "Permits will be issued to individuals only" },
-        { kind := .effect, who := "harvest limit", what := "three-moose limit not cumulative with state limit", quote := "limit is not cumulative with that permitted" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/22/i", some 353⟩, rules := [{ kind := .definition, who := "Unit 22", what := "Bering Sea Norton Sound Chukchi Kotzebue drainages excluding specified", quote := "Unit 22 consists of Bering Sea" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/22/i/A", some 354⟩, rules := [{ kind := .definition, who := "Unit 22A", what := "Norton Sound drainages from Pastolik to Ungalik and islands", quote := "Unit 22A consists of Norton Sound" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/22/i/B", some 355⟩, rules := [{ kind := .definition, who := "Unit 22B", what := "Norton Sound drainages from Ungalik to Topkok Creek", quote := "Unit 22B consists of Norton Sound" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/22/i/C", some 356⟩, rules := [{ kind := .definition, who := "Unit 22C", what := "Norton Sound Bering Sea drainages Topkok to Tisuk", quote := "Unit 22C consists of Norton Sound" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/22/i/D", some 357⟩, rules := [{ kind := .definition, who := "Unit 22D", what := "Unit 22 draining north of Tisuk to Cape York", quote := "Unit 22D consists of that portion" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/22/i/E", some 358⟩, rules := [{ kind := .definition, who := "Unit 22E", what := "drainages Cape York to Goodhope River and islands", quote := "Unit 22E consists of Bering Sea" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/22/ii", some 359⟩, rules := [{ kind := .permission, who := "hunter", what := "hunt brown bear by State registration permit", cond := ["obtained State registration permit prior to hunting"], quote := "hunt brown bear by State registration permit" },
-        { kind := .prohibition, who := "anyone", what := "use aircraft in any manner for brown bear hunting", exc := ["regular scheduled flights", "aircraft transport between public airports"], quote := "Aircraft may not be used in any" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/22/iii", some 360⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/22/iii/A", some 361⟩, rules := [{ kind := .permission, who := "trapping licensee", what := "use firearm to take beaver in Unit 22", when := "during established seasons", scope := "Unit 22", quote := "may use a firearm to take beaver" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/22/iii/B", some 362⟩, rules := [{ kind := .permission, who := "anyone", what := "use incidentally taken coyote for subsistence purposes", cond := ["incidentally taken with trap or snare"], quote := "incidentally taken with a trap or snare" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/22/iii/C", some 363⟩, rules := [{ kind := .permission, who := "hunter", what := "use snowmachine to position hunter to select caribou", exc := ["animals shot from moving snowmachine"], quote := "snowmachine may be used to position" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/22/iii/D", some 364⟩, rules := [{ kind := .permission, who := "community of Wales", what := "take one bull moose and up to three musk oxen", amt := "1 bull moose, 3 musk oxen", scope := "Unit 22E", quote := "taking of one bull moose and up" },
-        { kind := .effect, who := "individual", what := "permits issued only at request of Native Village Wales", quote := "Permits will be issued to individuals only" },
-        { kind := .effect, who := "harvest", what := "harvest counts against established quota for area", scope := "Unit 22E", quote := "harvest will count against any established" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/22/iii/E", some 365⟩, rules := [{ kind := .permission, who := "federally qualified subsistence user", what := "designate another federally qualified subsistence user to take musk oxen", quote := "designate another federally qualified subsistence user" },
-        { kind := .duty, who := "designated hunter", what := "get designated hunter permit and return completed harvest report", quote := "designated hunter must get a designated hunter" },
-        { kind := .permission, who := "designated hunter", what := "hunt for any number of recipients in season", quote := "designated hunter may hunt for any number" },
-        { kind := .prohibition, who := "designated hunter", what := "possess more than two harvest limits at one time", exc := ["in Unit 22E resident of Wales/Shishmaref"], amt := "2 harvest limits", quote := "have no more than two harvest limits" },
-        { kind := .prohibition, who := "resident of Wales or Shishmaref acting as designated hunter", what := "possess more than four harvest limits at one time", amt := "4 harvest limits", scope := "Unit 22E", quote := "have no more than four harvest limits" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/23/i", some 367⟩, rules := [{ kind := .definition, who := "Unit 23", what := "drainages from Goodhope River drainage to Cape Lisburne", quote := "Unit 23 consists of Kotzebue Sound" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/23/ii", some 368⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/23/ii/A", some 369⟩, rules := [{ kind := .prohibition, who := "person", what := "not use aircraft for ungulate, bear, wolf, wolverine hunting", exc := ["scheduled flights to communities"], when := "Aug. 15-Sep. 30", scope := "Noatak Controlled Use Area", quote := "You may not use aircraft in any manner" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/23/ii/B", some 370⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/23/iii", some 371⟩, rules := [{ kind := .prohibition, who := "person", what := "not use aircraft for brown bear hunting", exc := ["scheduled flights", "between publicly owned airports"], quote := "You may not use aircraft in any manner for" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/23/iv", some 372⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/23/iv/A", some 373⟩, rules := [{ kind := .permission, who := "person", what := "take caribou from moving boat under power", scope := "Unit 23", quote := "You may take caribou while hunting from a" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/23/iv/B", some 374⟩, rules := [{ kind := .permission, who := "person", what := "take swimming caribou with firearm using rimfire cartridges", quote := "you may also take swimming caribou with a" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/23/iv/C", some 375⟩, rules := [{ kind := .permission, who := "person", what := "take beaver with firearm", cond := ["person has a trapping license"], when := "Nov. 1 through June 10", scope := "Unit 23", quote := "you may take beaver with a firearm in" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/23/iv/D", some 376⟩, rules := [{ kind := .permission, who := "federally qualified subsistence user", what := "designate another federally qualified subsistence user to take sheep", scope := "Baird and DeLong Mountain sheep hunts", quote := "a federally qualified subsistence user (recipient) may designate" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/23/iv/E", some 377⟩, rules := [{ kind := .permission, who := "person", what := "use snowmachine to position hunter to select caribou", exc := ["animals are shot from moving snowmachine"], quote := "A snowmachine may be used to position a" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/23/iv/F", some 378⟩, rules := [{ kind := .permission, who := "federally qualified subsistence user", what := "designate another federally qualified subsistence user to take musk oxen", quote := "A federally qualified subsistence user (recipient) may designate" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/24/i", some 380⟩, rules := [{ kind := .definition, who := "Unit 24", what := "Koyukuk River drainage upstream excluding Dulbi River drainage", refs := [⟨UsLaw.Cfr.T43.«s51.26», "n/24/i/A", some 381⟩, ⟨UsLaw.Cfr.T43.«s51.26», "n/24/i/B", some 382⟩, ⟨UsLaw.Cfr.T43.«s51.26», "n/24/i/C", some 383⟩, ⟨UsLaw.Cfr.T43.«s51.26», "n/24/i/D", some 384⟩], quote := "Unit 24 consists of the Koyukuk River drainage" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/24/i/A", some 381⟩, rules := [{ kind := .definition, who := "Unit 24A", what := "specified portion of Koyukuk River drainage", quote := "Unit 24A consists of the Middle Fork of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/24/i/B", some 382⟩, rules := [{ kind := .definition, who := "Unit 24B", what := "Koyukuk River Drainage upstream Dog Island to Subunit 24A", quote := "Unit 24B consists of the Koyukuk River Drainage" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/24/i/C", some 383⟩, rules := [{ kind := .definition, who := "Unit 24C", what := "Hogatza River Drainage and specified Koyukuk River portions", quote := "Unit 24C consists of the Hogatza River Drainage," }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/24/i/D", some 384⟩, rules := [{ kind := .definition, who := "Unit 24D", what := "remainder of Unit 24", quote := "Unit 24D consists of the remainder of Unit" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/24/ii", some 385⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/24/ii/A", some 386⟩, rules := [{ kind := .prohibition, who := "person", what := "not use firearms, snowmobiles, or motorized vehicles", exc := ["residents' snowmobiles", "highway vehicles on designated roads", "specified residents' firearms"], scope := "Dalton Highway Corridor Management Area", quote := "You may not use firearms, snowmobiles, licensed highway" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/24/ii/B", some 387⟩, rules := [{ kind := .prohibition, who := "person", what := "not use aircraft for hunting moose", exc := ["flights between publicly owned airports"], scope := "Kanuti Controlled Use Area", quote := "You may not use aircraft for hunting moose," }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/24/ii/C", some 388⟩, rules := [{ kind := .prohibition, who := "person", what := "not use aircraft for hunting moose", exc := ["flights between publicly owned airports"], scope := "Koyukuk Controlled Use Area", quote := "You may not use aircraft for hunting moose, including" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/24/iii", some 389⟩, rules := [{ kind := .permission, who := "person", what := "hunt brown bear by State registration permit", cond := ["obtained State registration permit prior to hunting"], quote := "You may hunt brown bear by State registration" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/24/iv", some 390⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/24/iv/A", some 391⟩, rules := [{ kind := .permission, who := "person", what := "use bait to hunt black bear", when := "April 15-June 30; Sep. 1-25 in Koyukuk CUA", quote := "You may use bait to hunt black bear" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/24/iv/B", some 392⟩, rules := [{ kind := .permission, who := "person", what := "use incidentally trapped Arctic fox for subsistence purposes", quote := "Arctic fox, incidentally taken with a trap or" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/24/iv/C", some 393⟩, rules := [{ kind := .permission, who := "resident of Units 24A, 24B, or 24C", what := "use artificial light taking black bear at den site", when := "Oct. 15-Apr. 30", scope := "Units 24A, 24B, or 24C", quote := "you may use an artificial light" },
-        { kind := .permission, who := "person", what := "take wildlife for subsistence according to Table 24", scope := "Unit 24", quote := "Table 24 to Paragraph (n)(24)" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/25/i", some 395⟩, rules := [{ kind := .definition, who := "Unit 25", what := "Yukon River drainage described upstream from Hamlin Creek", quote := "Unit 25 consists of the Yukon" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/25/i/A", some 396⟩, rules := [{ kind := .definition, who := "Unit 25A", what := "Hodzana, Chandalar, Christian, Sheenjek, Coleen, Old Crow drainages", quote := "Unit 25A consists of the Hodzana" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/25/i/B", some 397⟩, rules := [{ kind := .definition, who := "Unit 25B", what := "Little Black, Black, Porcupine, and north bank drainages", quote := "Unit 25B consists of the Little" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/25/i/C", some 398⟩, rules := [{ kind := .definition, who := "Unit 25C", what := "south bank drainages, Birch Creek, Preacher and Beaver", quote := "Unit 25C consists of drainages into" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/25/i/D", some 399⟩, rules := [{ kind := .definition, who := "Unit 25D", what := "the remainder of Unit 25", quote := "Unit 25D consists of the remainder" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/25/ii", some 400⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/25/ii/A", some 401⟩, rules := [{ kind := .prohibition, who := "person", what := "use firearms, snowmobiles, or motorized vehicles on public land", exc := ["using aircraft or boats"], scope := "Dalton Highway Corridor Management Area", quote := "You may not use firearms, snowmobiles" },
-        { kind := .permission, who := "resident within Dalton Highway Corridor Management Area", what := "use snowmobiles only for subsistence taking of wildlife", scope := "Dalton Highway Corridor Management Area", quote := "may use snowmobiles only for the" },
-        { kind := .permission, who := "person", what := "use licensed highway vehicles only on designated roads", scope := "Dalton Highway Corridor Management Area", quote := "You may use licensed highway vehicles" },
-        { kind := .permission, who := "specified residents and Corridor residents", what := "use firearms within Corridor only for subsistence taking", scope := "Dalton Highway Corridor Management Area", quote := "may use firearms within the Corridor" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/25/ii/B", some 402⟩, rules := [{ kind := .definition, who := "Arctic Village Sheep Management Area", what := "portion of Unit 25A described north and west", scope := "Unit 25A", quote := "Arctic Village Sheep Management Area consists" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/25/iii", some 403⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/25/iii/A", some 404⟩, rules := [{ kind := .permission, who := "hunter", what := "use bait to hunt black bear", when := "April 15-June 30; August 1-September 25", scope := "Unit 25", quote := "you may use bait to hunt" },
-        { kind := .permission, who := "hunter", what := "use bait to hunt brown bear", when := "April 15-June 30; August 1-September 25", scope := "Unit 25D", quote := "you may use bait to hunt" },
-        { kind := .permission, who := "hunter", what := "use bait to hunt wolves", scope := "FWS and BLM lands in Unit 25", quote := "you may use bait to hunt" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/25/iii/B", some 405⟩, rules := [{ kind := .permission, who := "hunter", what := "take caribou and moose from boat moving under power", scope := "Unit 25", quote := "You may take caribou and moose" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/25/iii/C", some 406⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/25/iii/C/1", some 407⟩, rules := [{ kind := .duty, who := "person organizing ceremony or event", what := "contact Refuge Manager and provide required event details", when := "prior to taking bull moose", refs := [⟨UsLaw.Cfr.T43.«s51.26», "n/25/iii/C", some 406⟩], quote := "contacts the Refuge Manager, Yukon Flats" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/25/iii/C/2", some 408⟩, rules := [{ kind := .duty, who := "harvester", what := "submit written report to Refuge Manager", when := "not more than 15 days post-harvest", refs := [⟨UsLaw.Cfr.T43.«s51.26», "n/25/iii/C", some 406⟩], quote := "must submit a written report to" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/25/iii/C/3", some 409⟩, rules := [{ kind := .exemption, who := "Alaska rural resident with Unit 25D west customary use", what := "taking bull moose without permit or harvest ticket", refs := [⟨UsLaw.Cfr.T43.«s51.26», "n/25/iii/C", some 406⟩], quote := "No permit or harvest ticket is" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/25/iii/C/4", some 410⟩, rules := [{ kind := .effect, who := "moose taken under this provision", what := "count against annual quota of 60 bulls", quote := "Any moose taken under this provision" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/26/i", some 412⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/26/i/A", some 413⟩, rules := [{ kind := .definition, who := "Unit 26A", what := "Arctic Ocean drainages west of Itkillik River", quote := "Unit 26A consists of that portion" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/26/i/B", some 414⟩, rules := [{ kind := .definition, who := "Unit 26B", what := "Arctic Ocean drainages between Unit 26A and Canning", quote := "Unit 26B consists of that portion" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/26/i/C", some 415⟩, rules := [{ kind := .definition, who := "Unit 26C", what := "remainder of Unit 26", quote := "Unit 26C consists of the remainder" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/26/ii", some 416⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/26/ii/A", some 417⟩, rules := [{ kind := .prohibition, who := "person", what := "use aircraft for moose hunting", exc := ["between publicly owned airports"], when := "July 1-Sep. 14 and Jan. 1-Mar. 31", scope := "Unit 26A", quote := "You may not use aircraft in any" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/26/ii/B", some 418⟩, rules := [{ kind := .prohibition, who := "person", what := "use firearms, snowmobiles, or motorized vehicles", exc := ["aircraft and boats", "designated corridor exceptions"], scope := "Dalton Highway Corridor Management Area", quote := "You may not use firearms, snowmobiles" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/26/iii", some 419⟩, rules := [{ kind := .prohibition, who := "person", what := "use aircraft for brown bear hunting", exc := ["scheduled flights or between publicly owned airports"], quote := "You may not use aircraft in any" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/26/iv", some 420⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/26/iv/A", some 421⟩, rules := [{ kind := .permission, who := "person", what := "take caribou from boat moving under power", scope := "Unit 26", quote := "You may take caribou from a" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/26/iv/B", some 422⟩, rules := [{ kind := .permission, who := "person", what := "take swimming caribou with firearm using rimfire cartridges", scope := "Unit 26", quote := "take swimming caribou with a firearm" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/26/iv/C", some 423⟩, rules := [{ kind := .permission, who := "federally qualified subsistence user in Kaktovik", what := "designate another user to take sheep or musk ox", quote := "federally qualified subsistence user (recipient) may" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.26», "n/26/iv/D", some 424⟩, rules := [{ kind := .permission, who := "federally qualified subsistence user", what := "designate another user to take sheep", scope := "DeLong Mountain sheep hunts", quote := "federally qualified subsistence user (recipient) may" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 44, some 45, some 47, some 48, some 49, some 51, some 52, some 53, some 54, some 55, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82, some 83, some 84, some 85, some 86, some 87, some 88, some 89, some 90, some 91, some 92, some 93, some 94, some 95, some 96, some 97, some 98, some 99, some 100, some 101, some 102, some 103, some 104, some 105, some 106, some 107, some 108, some 109, some 110, some 112, some 113, some 114, some 115, some 116, some 117, some 118, some 119, some 120, some 121, some 123, some 124, some 125, some 126, some 127, some 128, some 129, some 130, some 131, some 132, some 133, some 135, some 136, some 137, some 138, some 139, some 140, some 141, some 142, some 143, some 144, some 146, some 147, some 148, some 149, some 150, some 151, some 152, some 153, some 154, some 155, some 156, some 157, some 158, some 159, some 161, some 162, some 163, some 164, some 165, some 166, some 167, some 168, some 169, some 170, some 171, some 172, some 173, some 174, some 176, some 177, some 178, some 179, some 180, some 181, some 182, some 183, some 184, some 185, some 186, some 187, some 188, some 189, some 190, some 191, some 192, some 193, some 194, some 196, some 197, some 198, some 199, some 200, some 201, some 202, some 203, some 204, some 205, some 206, some 207, some 208, some 209, some 210, some 211, some 212, some 213, some 214, some 215, some 216, some 217, some 218, some 219, some 220, some 221, some 222, some 223, some 224, some 225, some 226, some 227, some 228, some 229, some 231, some 232, some 233, some 234, some 235, some 236, some 237, some 238, some 239, some 240, some 241, some 242, some 243, some 244, some 245, some 246, some 247, some 248, some 249, some 251, some 252, some 253, some 254, some 255, some 256, some 257, some 258, some 260, some 261, some 262, some 263, some 264, some 265, some 266, some 267, some 268, some 269, some 270, some 271, some 273, some 274, some 275, some 276, some 277, some 278, some 279, some 281, some 282, some 283, some 284, some 285, some 286, some 287, some 288, some 289, some 290, some 291, some 292, some 293, some 295, some 296, some 297, some 298, some 299, some 300, some 301, some 302, some 303, some 304, some 306, some 307, some 308, some 309, some 310, some 311, some 312, some 313, some 314, some 315, some 316, some 318, some 319, some 320, some 321, some 322, some 323, some 324, some 325, some 326, some 327, some 328, some 329, some 330, some 331, some 332, some 333, some 334, some 335, some 337, some 338, some 339, some 340, some 341, some 342, some 343, some 344, some 345, some 346, some 347, some 348, some 349, some 350, some 351, some 353, some 354, some 355, some 356, some 357, some 358, some 359, some 360, some 361, some 362, some 363, some 364, some 365, some 367, some 368, some 369, some 370, some 371, some 372, some 373, some 374, some 375, some 376, some 377, some 378, some 380, some 381, some 382, some 383, some 384, some 385, some 386, some 387, some 388, some 389, some 390, some 391, some 392, some 393, some 395, some 396, some 397, some 398, some 399, some 400, some 401, some 402, some 403, some 404, some 405, some 406, some 407, some 408, some 409, some 410, some 412, some 413, some 414, some 415, some 416, some 417, some 418, some 419, some 420, some 421, some 422, some 423, some 424] }
-
-noncomputable def c_s51_27__part1 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s51.27»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Regulations", what := "apply to taking fish or parts for subsistence", quote := "Regulations in this section apply to" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "a/2", some 2⟩, rules := [{ kind := .permission, who := "person", what := "take fish for subsistence uses at any time", exc := ["restricted by subsistence fishing regulations"], quote := "You may take fish for subsistence" },
-        { kind := .prohibition, who := "person", what := "not take additional fish under State season", cond := ["taken harvest limit under subsistence season"], refs := [⟨UsLaw.Cfr.T43.«s51.27», "e", some 73⟩], quote := "you may not, after that," }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "not possess, transport, give, receive, or barter fish", cond := ["taken contrary to Federal/State law"], exc := ["superseded by regulations in this part"], quote := "You may not possess, transport, give," }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "b/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "b/1/i", some 6⟩, rules := [{ kind := .permission, who := "person", what := "use set gillnet for subsistence fishing", exc := ["otherwise specified or under permit terms"], refs := [⟨UsLaw.Cfr.T43.«s51.27», "b/1", some 5⟩], quote := "A set gillnet;" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "b/1/ii", some 7⟩, rules := [{ kind := .permission, who := "person", what := "use drift gillnet for subsistence fishing", exc := ["otherwise specified or under permit terms"], refs := [⟨UsLaw.Cfr.T43.«s51.27», "b/1", some 5⟩], quote := "A drift gillnet;" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "b/1/iii", some 8⟩, rules := [{ kind := .permission, who := "person", what := "use purse seine for subsistence fishing", exc := ["otherwise specified or under permit terms"], refs := [⟨UsLaw.Cfr.T43.«s51.27», "b/1", some 5⟩], quote := "A purse seine;" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "b/1/iv", some 9⟩, rules := [{ kind := .permission, who := "person", what := "use hand purse seine for subsistence fishing", exc := ["otherwise specified or under permit terms"], refs := [⟨UsLaw.Cfr.T43.«s51.27», "b/1", some 5⟩], quote := "A hand purse seine;" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "b/1/v", some 10⟩, rules := [{ kind := .permission, who := "person", what := "use beach seine for subsistence fishing", exc := ["otherwise specified or under permit terms"], refs := [⟨UsLaw.Cfr.T43.«s51.27», "b/1", some 5⟩], quote := "A beach seine;" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "b/1/vi", some 11⟩, rules := [{ kind := .permission, who := "person", what := "use troll gear for subsistence fishing", exc := ["otherwise specified or under permit terms"], refs := [⟨UsLaw.Cfr.T43.«s51.27», "b/1", some 5⟩], quote := "Troll gear;" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "b/1/vii", some 12⟩, rules := [{ kind := .permission, who := "person", what := "use fish wheel for subsistence fishing", exc := ["otherwise specified or under permit terms"], refs := [⟨UsLaw.Cfr.T43.«s51.27», "b/1", some 5⟩], quote := "A fish wheel;" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "b/1/viii", some 13⟩, rules := [{ kind := .permission, who := "person", what := "use trawl for subsistence fishing", exc := ["otherwise specified or under permit terms"], refs := [⟨UsLaw.Cfr.T43.«s51.27», "b/1", some 5⟩], quote := "A trawl;" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "b/1/ix", some 14⟩, rules := [{ kind := .permission, who := "person", what := "use pot for subsistence fishing", exc := ["otherwise specified or under permit terms"], refs := [⟨UsLaw.Cfr.T43.«s51.27», "b/1", some 5⟩], quote := "A pot;" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "b/1/x", some 15⟩, rules := [{ kind := .permission, who := "person", what := "use longline for subsistence fishing", exc := ["otherwise specified or under permit terms"], refs := [⟨UsLaw.Cfr.T43.«s51.27», "b/1", some 5⟩], quote := "A longline;" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "b/1/xi", some 16⟩, rules := [{ kind := .permission, who := "person", what := "use fyke net for subsistence fishing", exc := ["otherwise specified or under permit terms"], refs := [⟨UsLaw.Cfr.T43.«s51.27», "b/1", some 5⟩], quote := "A fyke net;" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "b/1/xii", some 17⟩, rules := [{ kind := .permission, who := "person", what := "use lead for subsistence fishing", exc := ["otherwise specified or under permit terms"], refs := [⟨UsLaw.Cfr.T43.«s51.27», "b/1", some 5⟩], quote := "A lead;" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "b/1/xiii", some 18⟩, rules := [{ kind := .permission, who := "person", what := "use herring pound for subsistence fishing", exc := ["otherwise specified or under permit terms"], refs := [⟨UsLaw.Cfr.T43.«s51.27», "b/1", some 5⟩], quote := "A herring pound;" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "b/1/xiv", some 19⟩, rules := [{ kind := .permission, who := "person", what := "use dip net for subsistence fishing", exc := ["otherwise specified or under permit terms"], refs := [⟨UsLaw.Cfr.T43.«s51.27», "b/1", some 5⟩], quote := "A dip net;" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "b/1/xv", some 20⟩, rules := [{ kind := .permission, who := "person", what := "use jigging gear for subsistence fishing", exc := ["otherwise specified or under permit terms"], refs := [⟨UsLaw.Cfr.T43.«s51.27», "b/1", some 5⟩], quote := "Jigging gear;" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "b/1/xvi", some 21⟩, rules := [{ kind := .permission, who := "person", what := "use mechanical jigging machine for subsistence fishing", exc := ["otherwise specified or under permit terms"], refs := [⟨UsLaw.Cfr.T43.«s51.27», "b/1", some 5⟩], quote := "A mechanical jigging machine;" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "b/1/xvii", some 22⟩, rules := [{ kind := .permission, who := "person", what := "use handline or cast net for subsistence fishing", exc := ["otherwise specified or under permit terms"], refs := [⟨UsLaw.Cfr.T43.«s51.27», "b/1", some 5⟩], quote := "A handline; (xviii) A cast" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "b/1/xix", some 23⟩, rules := [{ kind := .permission, who := "person", what := "use rod and reel for subsistence fishing", exc := ["otherwise specified or under permit terms"], refs := [⟨UsLaw.Cfr.T43.«s51.27», "b/1", some 5⟩], quote := "A rod and reel; and" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "b/1/xx", some 24⟩, rules := [{ kind := .permission, who := "person", what := "use spear for subsistence fishing", exc := ["otherwise specified or under permit terms"], refs := [⟨UsLaw.Cfr.T43.«s51.27», "b/1", some 5⟩], quote := "A spear." }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "b/2", some 25⟩, rules := [{ kind := .duty, who := "person", what := "include escape mechanism on pots taking fish/shellfish", quote := "You must include an escape mechanism" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "b/2/i", some 26⟩, rules := [{ kind := .duty, who := "pot user", what := "maintain specified escape opening with cotton twine", exc := ["complying with alternative mechanism"], refs := [⟨UsLaw.Cfr.T43.«s51.27», "b/2/ii", some 27⟩], quote := "A sidewall, which may include the" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "b/2/ii", some 27⟩, rules := [{ kind := .permission, who := "pot user", what := "use galvanic timed-release device alternative on pots", refs := [⟨UsLaw.Cfr.T43.«s51.27», "b/2/i", some 26⟩], quote := "All king crab, Tanner crab, shrimp," }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "b/3", some 28⟩, rules := [{ kind := .prohibition, who := "person", what := "not use gillnet exceeding 50 fathoms", exc := ["otherwise specified in section"], scope := "subsistence fishing for salmon", refs := [⟨UsLaw.Cfr.T43.«s51.27», "b/3", some 28⟩], quote := "you may not use a gillnet" },
-        { kind := .duty, who := "person", what := "use salmon gillnet web with required filaments", scope := "subsistence fishing for salmon", quote := "The gillnet web must contain at" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "b/4", some 29⟩, rules := [{ kind := .prohibition, who := "person", what := "not obstruct more than half width of stream", exc := ["otherwise provided for in section"], quote := "you may not obstruct more than" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "b/5", some 30⟩, rules := [{ kind := .prohibition, who := "person", what := "not use live nonindigenous fish as bait", quote := "You may not use live nonindigenous" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "b/6", some 31⟩, rules := [{ kind := .duty, who := "person", what := "inscribe initial, name, address on fish wheel", quote := "You must have your first initial," }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "b/7", some 32⟩, rules := [{ kind := .permission, who := "person", what := "use kegs or buoys of color except red", scope := "Kotzebue, Norton Sound-Port Clarence Areas", refs := [⟨UsLaw.Cfr.T43.«s51.27», "b/7/i", some 33⟩, ⟨UsLaw.Cfr.T43.«s51.27», "b/7/ii", some 34⟩], quote := "You may use kegs or buoys" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "b/7/i", some 33⟩, rules := [{ kind := .permission, who := "fisher", what := "use kegs or buoys of non-red color on permitted gear", scope := "Kotzebue Area", refs := [⟨UsLaw.Cfr.T43.«s51.27», "b/7", some 32⟩], quote := "Kotzebue Area; and" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "b/7/ii", some 34⟩, rules := [{ kind := .permission, who := "fisher", what := "use kegs or buoys of non-red color on permitted gear", scope := "Norton Sound-Port Clarence Area", refs := [⟨UsLaw.Cfr.T43.«s51.27», "b/7", some 32⟩], quote := "Norton Sound-Port Clarence Area." }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "b/8", some 35⟩, rules := [{ kind := .duty, who := "person", what := "inscribe initial, name, address on gear markings", quote := "You must have your first initial, last name, and address plainly" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "b/9", some 36⟩, rules := [{ kind := .prohibition, who := "person", what := "not use explosives or chemicals to take fish", quote := "You may not use explosives or" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "b/10", some 37⟩, rules := [{ kind := .prohibition, who := "person", what := "not take subsistence fish within 300 feet obstruction", exc := ["otherwise indicated"], amt := "300 feet", quote := "You may not take fish for" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "b/11", some 38⟩, rules := [{ kind := .permission, who := "rural resident", what := "exchange legally taken fish for cash with residents", quote := "Rural residents may exchange in customary" },
-        { kind := .power, who := "Board", what := "regulate customary trade differently for separate regions", quote := "The Board may recognize regional differences" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "b/11/i", some 39⟩, rules := [{ kind := .prohibition, who := "household", what := "not exceed 500 dollars annual customary salmon trade", amt := "$500.00", scope := "Bristol Bay Fishery Management Area", quote := "may not exceed $500.00 annually." }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "b/11/ii", some 40⟩, rules := [{ kind := .prohibition, who := "household", what := "not exceed 50 percent annual harvest in trade", amt := "50%", scope := "Upper Copper River District", refs := [⟨UsLaw.Cfr.T43.«s51.27», "b/11", some 38⟩, ⟨UsLaw.Cfr.T43.«s51.27», "b/12", some 42⟩], quote := "may not exceed 50 percent" },
-        { kind := .duty, who := "seller", what := "immediately record sales and ensure household limit", scope := "Upper Copper River District", quote := "These customary trade sales must be" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "b/11/iii", some 41⟩, rules := [{ kind := .prohibition, who := "person", what := "not trade Yukon Chinook salmon unless qualified rural", scope := "Yukon River", quote := "Customary trade of Yukon River Chinook" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "b/12", some 42⟩, rules := [{ kind := .permission, who := "rural resident", what := "exchange legally taken fish for cash with others", cond := ["purchaser uses for personal/family consumption"], quote := "In customary trade, a rural resident" },
-        { kind := .prohibition, who := "non-rural resident", what := "not sell fish, parts, or eggs", quote := "If you are not a rural" },
-        { kind := .power, who := "Board", what := "regulate customary trade differently for separate regions", quote := "The Board may recognize regional differences and regulates" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "b/12/i", some 43⟩, rules := [{ kind := .prohibition, who := "household", what := "not exceed 400 dollars annual non-resident salmon trade", amt := "$400.00", scope := "Bristol Bay Fishery Management Area", quote := "may not exceed $400.00 annually." },
-        { kind := .duty, who := "seller", what := "immediately record sales and ensure household limit", scope := "Bristol Bay Fishery Management Area", quote := "These customary trade sales must be immediately" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "b/12/ii", some 44⟩, rules := [{ kind := .prohibition, who := "household", what := "not exceed 500 dollars annual non-resident salmon trade", amt := "$500.00", scope := "Upper Copper River District", refs := [⟨UsLaw.Cfr.T43.«s51.27», "b/11", some 38⟩, ⟨UsLaw.Cfr.T43.«s51.27», "b/12", some 42⟩], quote := "may not exceed $500.00 annually. No" },
-        { kind := .duty, who := "seller", what := "immediately record sales and ensure household limit", scope := "Upper Copper River District", quote := "The recording requirement and the responsibility" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "b/12/iii", some 45⟩, rules := [{ kind := .prohibition, who := "person", what := "not trade Yukon Chinook salmon unless qualified rural", scope := "Yukon River", quote := "Customary trade of Yukon River Chinook salmon may only occur" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "b/13/i", some 47⟩, rules := [{ kind := .prohibition, who := "person", what := "not sell fish to fisheries business or commercial business", quote := "You may not sell fish, their" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "b/13/ii", some 48⟩, rules := [{ kind := .prohibition, who := "business", what := "not purchase, receive, or sell subsistence fish", quote := "you may not purchase, receive, or" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "b/14", some 49⟩, rules := [{ kind := .prohibition, who := "person", what := "not take rainbow or steelhead trout", exc := ["provided elsewhere in section"], quote := "you may not take rainbow/steelhead trout." }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "b/15", some 50⟩, rules := [{ kind := .prohibition, who := "person", what := "not use subsistence fish as bait for commercial/sport", quote := "You may not use fish taken" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "b/16", some 51⟩, rules := [{ kind := .permission, who := "person", what := "use rod and reel without permit", exc := ["specified otherwise in section"], quote := "you may use a rod and" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "b/16/i", some 52⟩, rules := [{ kind := .duty, who := "person", what := "obtain subsistence fishing permit for rod and reel", cond := ["permit required for area"], quote := "that permit is required to take" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "b/16/ii", some 53⟩, rules := [{ kind := .effect, who := "rod and reel harvest limit", what := "match State subsistence or sport fishing regulations", cond := ["permit not required for area"], quote := "harvest and possession limits for taking" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "b/17", some 54⟩, rules := [{ kind := .permission, who := "person", what := "take fish for subsistence uses at any time", exc := ["restricted in section or by permit"], quote := "you may take fish for subsistence uses at any time." }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "b/18", some 55⟩, rules := [{ kind := .exemption, who := "Federal subsistence users", what := "ADF&G permit provisions more restrictive or conflicting", quote := "do not apply to Federal subsistence" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "b/19", some 56⟩, rules := [{ kind := .prohibition, who := "person", what := "not intentionally waste or destroy fish or shellfish", exc := ["whitefish, herring, offal, unlisted species"], quote := "You may not intentionally waste or" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "b/20", some 57⟩, rules := [{ kind := .permission, who := "person", what := "take fish outside seasons/limits for funerary/mortuary food", cond := ["conditions met"], refs := [⟨UsLaw.Cfr.T43.«s51.27», "b/20/i", some 58⟩, ⟨UsLaw.Cfr.T43.«s51.27», "b/20/ii", some 59⟩, ⟨UsLaw.Cfr.T43.«s51.27», "b/20/iii", some 60⟩, ⟨UsLaw.Cfr.T43.«s51.27», "b/20/iv", some 61⟩], quote := "The taking of fish from waters" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "b/20/i", some 58⟩, rules := [{ kind := .duty, who := "ceremony organizer", what := "contact Federal fisheries manager prior to harvest attempt", refs := [⟨UsLaw.Cfr.T43.«s51.27», "b/20", some 57⟩], quote := "contacts the appropriate Federal fisheries manager" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "b/20/ii", some 59⟩, rules := [{ kind := .duty, who := "harvester", what := "comply with conservation principles and allowable gear methods", refs := [⟨UsLaw.Cfr.T43.«s51.27», "b/20", some 57⟩], quote := "The taking does not violate recognized" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "b/20/iii", some 60⟩, rules := [{ kind := .duty, who := "harvester", what := "submit written report to manager within 15 days", when := "within 15 days after harvest", refs := [⟨UsLaw.Cfr.T43.«s51.27», "b/20", some 57⟩], quote := "submit a written report to the" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "b/20/iv", some 61⟩, rules := [{ kind := .exemption, who := "harvester", what := "permit not required for funerary taking", cond := ["eligible to harvest under Federal regulations"], refs := [⟨UsLaw.Cfr.T43.«s51.27», "b/20", some 57⟩], quote := "No permit is required for taking" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "c/1", some 63⟩, rules := [{ kind := .prohibition, who := "person", what := "not take salmon without subsistence fishing permit", exc := ["area exception applies", "commercial catch retained"], refs := [⟨UsLaw.Cfr.T43.«s51.27», "d", some 70⟩], quote := "You may take salmon only under" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "c/2", some 64⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "c/2/i", some 65⟩, rules := [{ kind := .prohibition, who := "permit holder", what := "not exceed limits set out in permit", refs := [⟨UsLaw.Cfr.T43.«s51.27», "c/2", some 64⟩], quote := "You may not take more fish" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "c/2/ii", some 66⟩, rules := [{ kind := .duty, who := "permit holder", what := "obtain permit prior to fishing", refs := [⟨UsLaw.Cfr.T43.«s51.27», "c/2", some 64⟩], quote := "You must obtain the permit prior" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "c/2/iii", some 67⟩, rules := [{ kind := .duty, who := "permit holder", what := "have permit in possession and inspection-ready while fishing", refs := [⟨UsLaw.Cfr.T43.«s51.27», "c/2", some 64⟩], quote := "You must have the permit in" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "c/2/iv", some 68⟩, rules := [{ kind := .duty, who := "permit holder", what := "record daily catch prior to leaving site", cond := ["specified on permit"], refs := [⟨UsLaw.Cfr.T43.«s51.27», "c/2", some 64⟩], quote := "you must record, prior to leaving" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "c/2/v", some 69⟩, rules := [{ kind := .effect, who := "noncompliant permittee", what := "ineligible to receive subsistence permit following calendar year", exc := ["failure due to unavoidable circumstances"], refs := [⟨UsLaw.Cfr.T43.«s51.27», "c/2", some 64⟩], quote := "you are ineligible to receive a" },
-        { kind := .duty, who := "permittee", what := "return attached management tags or transmitters", refs := [⟨UsLaw.Cfr.T43.«s51.27», "c/2", some 64⟩], quote := "You must also return any tags" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "d/1", some 71⟩, rules := [{ kind := .permission, who := "Federally qualified user", what := "retain subsistence fish from lawful commercial catch", quote := "you may retain fish for subsistence" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "d/2", some 72⟩, rules := [{ kind := .prohibition, who := "commercial user", what := "not use combined gear exceeding commercial limits", cond := ["participating commercial and subsistence simultaneously"], quote := "you may not use an amount" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/1", some 74⟩, rules := [{ kind := .definition, who := "Kotzebue Area", what := "specified waters between Point Hope and Cape Prince Wales", quote := "The Kotzebue Area includes all waters" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/1/i", some 75⟩, rules := [{ kind := .permission, who := "person", what := "take fish for subsistence without permit", scope := "Kotzebue Area", quote := "You may take fish for subsistence purposes without a permit." }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/1/ii", some 76⟩, rules := [{ kind := .prohibition, who := "person", what := "not take salmon except by gillnets, seines, rod", scope := "Kotzebue Area", quote := "You may take salmon only by" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/1/iii", some 77⟩, rules := [{ kind := .permission, who := "person", what := "take sheefish with gillnets meeting specified dimensions", scope := "Kotzebue District", quote := "you may take sheefish with gillnets" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/1/iv", some 78⟩, rules := [{ kind := .prohibition, who := "person", what := "not obstruct over half stream width with gear", exc := ["taking whitefish/pike Kobuk/Selawik drainages specified dates"], scope := "Kotzebue Area", quote := "You may not obstruct more than" },
-        { kind := .duty, who := "person", what := "check net at least once every 24 hours", scope := "Kobuk and Selawik River drainages", quote := "You must check your net at" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/2", some 79⟩, rules := [{ kind := .definition, who := "Norton Sound-Port Clarence Area", what := "specified waters between Cape Prince Wales and Point Romanof", quote := "The Norton Sound-Port Clarence Area includes" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/2/i", some 80⟩, rules := [{ kind := .permission, who := "person", what := "take fish at any time in Port Clarence", exc := ["otherwise restricted in section"], scope := "Port Clarence District", quote := "you may take fish at any" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/2/ii", some 81⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/2/ii/A", some 82⟩, rules := [{ kind := .prohibition, who := "commercial fishermen", what := "not fish subsistence during weekly closures of salmon season", exc := ["Unalakleet/Shaktoolik July 15-August 1 exception"], scope := "Norton Sound District Subdistricts 2-6", quote := "you may not fish for subsistence" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/2/ii/B", some 83⟩, rules := [{ kind := .permission, who := "person", what := "take salmon only Monday 8am to Saturday 8pm", when := "June 1 through July 15", scope := "Unalakleet River", quote := "you may take salmon only from" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/2/ii/C", some 84⟩, rules := [{ kind := .prohibition, who := "all users", what := "not take Chinook salmon upstream of Chirosky mouth", when := "July 1 to July 31", scope := "Unalakleet River", quote := "closed to the taking of Chinook" },
-        { kind := .power, who := "BLM field manager", what := "open closed area when run strength warrants", scope := "Unalakleet River", quote := "BLM field manager is authorized to" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/2/iii", some 85⟩, rules := [{ kind := .prohibition, who := "person", what := "not take salmon except gillnets, seines, wheel, rod", scope := "Norton Sound-Port Clarence Area", quote := "You may take salmon only by" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/2/iv", some 86⟩, rules := [{ kind := .permission, who := "person", what := "take non-salmon fish by specified legal gear", scope := "Norton Sound-Port Clarence Area", quote := "You may take fish other than" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/2/v", some 87⟩, rules := [{ kind := .prohibition, who := "person", what := "not operate over 25 fathoms or unanchored gillnet", when := "June 1 through July 15", amt := "25 fathoms", scope := "Unalakleet River", quote := "you may not operate more than" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/3", some 88⟩, rules := [{ kind := .definition, who := "Yukon-Northern Area", what := "specified waters between Point Romanof and Naskonat Peninsula", quote := "The Yukon-Northern Area includes all" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/3/i", some 89⟩, rules := [{ kind := .permission, who := "person", what := "take fish at any time in Yukon-Northern Area", exc := ["otherwise restricted in section"], scope := "Yukon-Northern Area", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/3", some 88⟩], quote := "you may take fish in the" },
-        { kind := .effect, who := "household", what := "limited to one subsistence fishing permit per year", scope := "Yukon-Northern Area", quote := "only one subsistence fishing permit will" },
-        { kind := .permission, who := "person", what := "subsistence fish for salmon with rod/reel continuously", exc := ["rod and reel specifically restricted"], scope := "Yukon River drainage", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/3", some 88⟩], quote := "You may subsistence fish for salmon" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/3/ii", some 90⟩, rules := [{ kind := .effect, who := "Federal subsistence schedules", what := "match Alaska statutory schedules unless superseded by special action", scope := "Yukon River drainage", quote := "Federal subsistence fishing schedules, openings, closings," }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/3/iii", some 91⟩, rules := [{ kind := .permission, who := "person", what := "take salmon during open State commercial periods", scope := "Yukon-Northern Area specified locations", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/3/iii/A", some 92⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/3/iii/B", some 93⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/3/iii/C", some 94⟩], quote := "you may take salmon during the" },
-        { kind := .prohibition, who := "person", what := "not take salmon 24 hours before commercial opening", scope := "Yukon-Northern Area specified locations", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/3/iii/A", some 92⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/3/iii/B", some 93⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/3/iii/C", some 94⟩], quote := "may not take them for 24" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/3/iii/A", some 92⟩, rules := [{ kind := .permission, who := "fisher", what := "take salmon during State commercial salmon weekly open periods", exc := ["within 24 hours before season opening"], scope := "District 4 excluding Koyukuk River drainage", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/3/iii", some 91⟩], quote := "In District 4, excluding the Koyukuk River" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/3/iii/B", some 93⟩, rules := [{ kind := .permission, who := "fisher", what := "take salmon", when := "June 15 through September 30; specified times", scope := "Subdistricts 4B and 4C", quote := "In Subdistricts 4B and 4C from" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/3/iii/C", some 94⟩, rules := [{ kind := .permission, who := "fisher", what := "take salmon", when := "6 p.m. Friday until 6 p.m. Wednesday", scope := "District 6 excluding Kantishna River drainage", quote := "In District 6, excluding the Kantishna River" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/3/iv", some 95⟩, rules := [{ kind := .prohibition, who := "person", what := "not take salmon during specified closure periods", cond := ["State commercial closure exceeds 5 days"], scope := "Districts 4 and 5", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/3/iv/A", some 96⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/3/iv/B", some 97⟩], quote := "you may not take salmon during" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/3/iv/A", some 96⟩, rules := [{ kind := .prohibition, who := "fisher", what := "take salmon", cond := ["commercial salmon closure exceeds 5 days"], when := "6 p.m. Friday until 6 p.m. Sunday", scope := "District 4 excluding Koyukuk River drainage", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/3/iv", some 95⟩], quote := "In District 4, excluding the Koyukuk River" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/3/iv/B", some 97⟩, rules := [{ kind := .prohibition, who := "fisher", what := "take salmon", cond := ["commercial salmon closure exceeds 5 days"], when := "6 p.m. Sunday until 6 p.m. Tuesday", scope := "District 5 excluding Tozitna River and 5D", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/3/iv", some 95⟩], quote := "In District 5, excluding the Tozitna River" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/3/v", some 98⟩, rules := [{ kind := .permission, who := "person", what := "take non-salmon fish at any time", exc := ["provided in section or by permit"], scope := "Yukon-Northern Area", quote := "you may take fish other than" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/3/vi", some 99⟩, rules := [{ kind := .prohibition, who := "person", what := "not take subsistence salmon 24 hours before commercial", scope := "Districts 1, 2, 3, Subdistrict 4A", quote := "you may not take salmon for" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/3/vii", some 100⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/3/vii/A", some 101⟩, rules := [{ kind := .prohibition, who := "person", what := "not take subsistence salmon during specified buffer hours", when := "opening through July 15", scope := "Districts 1, 2, and 3", quote := "you may not take salmon for" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/3/vii/B", some 102⟩, rules := [{ kind := .prohibition, who := "person", what := "not take subsistence salmon 12 hours before/after periods", when := "after July 15", scope := "Districts 1, 2, and 3", quote := "you may not take salmon for" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/3/viii", some 103⟩, rules := [{ kind := .prohibition, who := "person", what := "not take subsistence salmon 12 hours before/after periods", scope := "Subdistrict 4A", quote := "you may not take salmon for subsistence for 12 hours" },
-        { kind := .permission, who := "person", what := "take Chinook with drift gillnet during commercial season", scope := "Subdistrict 4A", quote := "you may take Chinook salmon during" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/3/ix", some 104⟩, rules := [{ kind := .prohibition, who := "person", what := "not subsistence fish for salmon in specified drainages", scope := "specified Yukon River northern drainages", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/3/ix/A", some 105⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/3/ix/B", some 106⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/3/ix/C", some 107⟩], quote := "You may not subsistence fish for" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/3/ix/A", some 105⟩, rules := [{ kind := .prohibition, who := "fisher", what := "subsistence fish for salmon", scope := "Kanuti River upstream of highway-5-miles", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/3/ix", some 104⟩], quote := "Kanuti River upstream from a point" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/3/ix/B", some 106⟩, rules := [{ kind := .prohibition, who := "fisher", what := "subsistence fish for salmon", scope := "Bonanza Creek", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/3/ix", some 104⟩], quote := "Bonanza Creek;" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/3/ix/C", some 107⟩, rules := [{ kind := .prohibition, who := "fisher", what := "subsistence fish for salmon", scope := "Jim River including Prospect and Douglas Creeks", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/3/ix", some 104⟩], quote := "Jim River including Prospect and Douglas Creeks." }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/3/x", some 108⟩, rules := [{ kind := .permission, who := "person", what := "use 3-inch stretch gillnet June 15-September 15", scope := "Beaver Creek downstream Moose Creek", quote := "a gillnet with mesh size not" },
-        { kind := .prohibition, who := "person", what := "not target salmon in Beaver Creek June 15-September 15", scope := "Beaver Creek downstream Moose Creek", quote := "but may not target salmon during" },
-        { kind := .duty, who := "person", what := "use only rod and reel for specified Beaver Creek reach", scope := "mouth Nome Creek to Moose Creek", quote := "only rod and reel may be" },
-        { kind := .effect, who := "grayling limit", what := "daily harvest/possession limits of 5 or 10 grayling", amt := "5 or 10 grayling", scope := "specified Beaver Creek reaches", quote := "the daily harvest and possession limit" },
-        { kind := .prohibition, who := "person", what := "not subsistence fish for grayling in Nome Creek", scope := "Nome Creek drainage", quote := "Nome Creek drainage of Beaver Creek" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/3/xi", some 109⟩, rules := [{ kind := .prohibition, who := "person", what := "not take salmon except gillnet, seine, dip, wheel, rod", scope := "Yukon-Northern Area", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/3/xi/A", some 110⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/3/xi/B", some 111⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/3/xi/C", some 112⟩], quote := "You may take salmon only by" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/3/xi/A", some 110⟩, rules := [{ kind := .prohibition, who := "person", what := "not take salmon with gillnets over 7.5-inch mesh", amt := "7.5 inches", scope := "Yukon River drainage", quote := "larger than 7.5 inches." }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/3/xi/B", some 111⟩, rules := [{ kind := .permission, who := "person", what := "take salmon once escapement and allowable catch projected", scope := "Subdistrict 5D", quote := "you may take salmon once the" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/3/xi/C", some 112⟩, rules := [{ kind := .permission, who := "person", what := "harvest salmon by dip net at any time", exc := ["in-season manager announces conservation restrictions"], quote := "Salmon may be harvested by dip" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/3/xii", some 113⟩, rules := [{ kind := .prohibition, who := "commercial fisherman", what := "not take salmon with gillnets over 6-inch mesh", when := "after emergency order July 10-31", scope := "District 4", quote := "you may not take salmon for" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/3/xiii", some 114⟩, rules := [{ kind := .prohibition, who := "person", what := "not take subsistence salmon by drift gillnets", scope := "Districts 5 and 6", quote := "you may not take salmon for" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/3/xiv", some 115⟩, rules := [{ kind := .permission, who := "person", what := "take salmon by drift gillnet under 150 feet", exc := ["restricted by special action or section"], amt := "150 feet", scope := "District 4", quote := "salmon may be taken by drift" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/3/xv", some 116⟩, rules := [{ kind := .permission, who := "person", what := "take non-salmon fish by specified legal gear", exc := ["otherwise specified in section"], scope := "Yukon-Northern Area", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/3/xv/A", some 117⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/3/xv/B", some 118⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/3/xv/C", some 119⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/3/xv/D", some 120⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/3/xv/E", some 121⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/3/xv/F", some 122⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/3/xv/G", some 123⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/3/xv/H", some 124⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/3/xv/I", some 125⟩], quote := "you may take fish other than" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/3/xv/A", some 117⟩, rules := [{ kind := .prohibition, who := "commercial fisherman", what := "not operate multiple gear types simultaneously during weekly periods", scope := "Yukon-Northern Area", quote := "you may not operate more than" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/3/xv/B", some 118⟩, rules := [{ kind := .prohibition, who := "person", what := "not exceed 150 fathoms set or 50 drift gillnet", amt := "150 fathoms set / 50 drift", scope := "Yukon-Northern Area", quote := "You may not use an aggregate" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/3/xv/C", some 119⟩, rules := [{ kind := .prohibition, who := "person", what := "not set gear within 200 feet of other gear", exc := ["Ruby Slide or Anvik exemptions apply"], amt := "200 feet", scope := "Districts 4, 5, and 6", quote := "you may not set subsistence fishing" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/3/xv/D", some 120⟩, rules := [{ kind := .prohibition, who := "person", what := "not use drift gillnets/wheels except open subsistence periods", scope := "Yukon/Tanana River below Wood River", quote := "you may use drift gillnets and" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/3/xv/E", some 121⟩, rules := [{ kind := .prohibition, who := "person", what := "not exceed 3 inches gillnet mesh stretch-measure", when := "June 15 through September 15", amt := "3 inches", scope := "Birch Creek", quote := "gillnet mesh size may not exceed" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/3/xv/F", some 122⟩, rules := [{ kind := .prohibition, who := "person", what := "not place net end within 20 feet opposite bank", exc := ["slough width 40 feet or less"], amt := "20 feet", scope := "Racetrack Slough / Huslia River", quote := "the offshore end of the set" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/3/xv/G", some 123⟩, rules := [{ kind := .duty, who := "person", what := "harvest non-salmon with rod/reel only; 10 grayling limit", amt := "10 per day", scope := "Jim River drainage", quote := "you may harvest fish other than" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/3/xv/H", some 124⟩, rules := [{ kind := .duty, who := "person", what := "harvest non-salmon with rod/reel only; 10 grayling limit", amt := "10 per day", scope := "Bonanza Creek / Kanuti River", quote := "you may harvest fish other than salmon with rod and reel only;" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/3/xv/I", some 125⟩, rules := [{ kind := .duty, who := "person", what := "harvest fish with rod and reel only", scope := "Delta River drainage", quote := "you may harvest fish with rod" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/3/xvi", some 126⟩, rules := [{ kind := .permission, who := "person", what := "use jigging gear from shore ice", when := "September 21 through May 15", scope := "District 4", quote := "you may use jigging gear from" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/3/xvii", some 127⟩, rules := [{ kind := .duty, who := "person", what := "possess subsistence fishing permit for specified locations", scope := "specified Yukon River / Tanana River drainages", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/3/xvii/A", some 128⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/3/xvii/B", some 129⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/3/xvii/C", some 130⟩], quote := "You must possess a subsistence fishing" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/3/xvii/A", some 128⟩, rules := [{ kind := .duty, who := "fisher", what := "possess a subsistence fishing permit", scope := "Yukon River from Hess Creek to Dall River", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/3/xvii", some 127⟩], quote := "For the Yukon River drainage from the mouth" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/3/xvii/B", some 129⟩, rules := [{ kind := .duty, who := "fisher", what := "possess a subsistence fishing permit", scope := "Yukon River upstream mouth 22-Mile Slough to border", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/3/xvii", some 127⟩], quote := "For the Yukon River drainage from the upstream" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/3/xvii/C", some 130⟩, rules := [{ kind := .effect, who := "household", what := "limited to one subsistence fishing permit per year", scope := "Tanana River drainage above Wood River", quote := "Only one subsistence fishing permit will" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/3/xix", some 131⟩, rules := [{ kind := .duty, who := "person", what := "remove tail fin lobes before concealing/transferring Chinook", when := "June 1 through July 15", scope := "Districts 1, 2, and 3", quote := "you may not possess Chinook salmon" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/3/xx", some 132⟩, rules := [{ kind := .duty, who := "person", what := "use Chinook primarily for humans; not dog food", exc := ["unfit, scraps, under 16 inches, incidental chum"], scope := "Yukon River drainage", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/3/xx/A", some 133⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/3/xx/B", some 134⟩], quote := "Chinook salmon must be used primarily" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/3/xx/A", some 133⟩, rules := [{ kind := .permission, who := "fisher", what := "feed incidentally caught whole Chinook salmon to dogs", when := "after July 10", scope := "Koyukuk River drainage", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/3/xx", some 132⟩], quote := "After July 10 in the Koyukuk River" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/3/xx/B", some 134⟩, rules := [{ kind := .permission, who := "fisher", what := "feed incidentally caught whole Chinook salmon to dogs", when := "after August 10", scope := "Subdistrict 5D upstream of Circle City", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/3/xx", some 132⟩], quote := "After August 10, in Subdistrict 5D, upstream" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/4", some 135⟩, rules := [{ kind := .definition, who := "Kuskokwim Area", what := "specified waters between Naskonat Peninsula and Cape Newenham", quote := "The Kuskokwim Area consists of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/4/i", some 136⟩, rules := [{ kind := .permission, who := "person", what := "take fish at any time without permit", exc := ["otherwise restricted in section"], scope := "Kuskokwim Area", quote := "you may take fish in the" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/4/ii", some 137⟩, rules := [{ kind := .effect, who := "Federal subsistence schedules", what := "match Alaska statutes; 6-inch gillnet allowed before June 1", scope := "Kuskokwim Area", quote := "Federal subsistence fishing schedules, openings, closings," }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/4/iii", some 138⟩, rules := [{ kind := .prohibition, who := "person", what := "not take salmon 16 hours before/during or 6 after", when := "June 1 through September 8", scope := "Districts 4 and 5", quote := "you may not take salmon for" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/4/iv", some 139⟩, rules := [{ kind := .permission, who := "person", what := "fish for salmon with rod and reel continuously", exc := ["specifically restricted by paragraph"], scope := "District 2 and tributaries", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/4", some 135⟩], quote := "you may subsistence fish for salmon" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/4/v", some 140⟩, rules := [{ kind := .prohibition, who := "person", what := "not take fish by nets during commercial buffer hours", scope := "Goodnews River east of regulatory line", quote := "You may not take subsistence fish" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/4/vi", some 141⟩, rules := [{ kind := .prohibition, who := "person", what := "not take fish by nets during commercial buffer hours", scope := "Kanektok River upstream of mouth markers", quote := "You may not take subsistence fish by nets in the Kanektok" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/4/vii", some 142⟩, rules := [{ kind := .prohibition, who := "person", what := "not take fish by nets during commercial buffer hours", scope := "Arolik River upstream of mouth markers", quote := "You may not take subsistence fish by nets in the Arolik" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/4/viii", some 143⟩, rules := [{ kind := .prohibition, who := "person", what := "not take salmon except gillnet, seine, wheel, dip, rod", exc := ["spear in Kanektok, Arolik, Goodnews drainages"], scope := "Kuskokwim Area", quote := "You may only take salmon by" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/4/ix", some 144⟩, rules := [{ kind := .prohibition, who := "person", what := "not exceed 50 fathoms aggregate gillnet for salmon", amt := "50 fathoms", scope := "Kuskokwim Area", quote := "not use an aggregate length of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/4/x", some 145⟩, rules := [{ kind := .permission, who := "person", what := "take non-salmon fish by specified legal gear", scope := "Kuskokwim Area", quote := "You may take fish other than" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/4/xi", some 146⟩, rules := [{ kind := .duty, who := "person", what := "attach set gillnet to bank and fish perpendicular", scope := "Kuskokwim River tributaries", quote := "You must attach to the bank" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/4/xii", some 147⟩, rules := [{ kind := .prohibition, who := "person", what := "not operate set gillnet within 150 feet another", amt := "150 feet", scope := "Kuskokwim River Eek Island to Kolmakoff", quote := "you may not set or operate" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/4/xiii", some 148⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/4/xiii/A", some 149⟩, rules := [{ kind := .prohibition, who := "person", what := "not exceed 45 meshes depth on 6-inch/smaller gillnet", amt := "45 meshes", scope := "Kuskokwim Area", quote := "not be more than 45 meshes" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/4/xiii/B", some 150⟩, rules := [{ kind := .prohibition, who := "person", what := "not exceed 35 meshes depth on over 6-inch gillnet", amt := "35 meshes", scope := "Kuskokwim Area", quote := "not be more than 35 meshes" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/4/xiv", some 151⟩, rules := [{ kind := .prohibition, who := "person", what := "not exceed 15 fathoms or operate multiple gillnets", amt := "15 fathoms", scope := "Whitefish Lake (Ophir Creek drainage)", quote := "You may not use subsistence set" },
-        { kind := .duty, who := "person", what := "check net at least once every 24 hours", scope := "Whitefish Lake (Ophir Creek drainage)", quote := "You must check the net at" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/4/xv", some 152⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/4/xv/A", some 153⟩, rules := [{ kind := .prohibition, who := "person", what := "not take rainbow trout except by specified gear", scope := "Kuskokwim Area", quote := "You may take rainbow trout only" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/4/xv/B", some 154⟩, rules := [{ kind := .prohibition, who := "person", what := "not use gillnets, dip/fyke nets for rainbow trout", when := "March 15 through June 15", scope := "Kuskokwim Area", quote := "You may not use gillnets, dip" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/4/xv/C", some 155⟩, rules := [{ kind := .permission, who := "person", what := "retain incidental rainbow trout in net/ice fisheries", scope := "Kuskokwim Area", quote := "you may retain them for subsistence" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/4/xv/D", some 156⟩, rules := [{ kind := .effect, who := "harvest limits", what := "no harvest limits with handline, spear, rod, jigging", scope := "Kuskokwim Area rainbow trout", quote := "There are no harvest limits with" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/4/xvi", some 157⟩, rules := [{ kind := .permission, who := "person", what := "use gillnets over 100 yards upstream confluence", exc := ["closed by special action or section"], amt := "100 yards", scope := "Kuskokwim River tributaries", quote := "remain open to the use of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/5", some 158⟩, rules := [{ kind := .definition, who := "Bristol Bay Area", what := "all waters of Bristol Bay inside Newenham-Menshikof line", quote := "The Bristol Bay Area includes all" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/5/i", some 159⟩, rules := [{ kind := .permission, who := "person", what := "take fish at any time in Bristol Bay", exc := ["restricted in section or by permit"], scope := "Bristol Bay Area", quote := "you may take fish at any" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/5/ii", some 160⟩, rules := [{ kind := .prohibition, who := "person", what := "not take salmon within 300 feet stream mouth", amt := "300 feet", scope := "Bristol Bay Area", quote := "You may not take salmon from" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/5/iii", some 161⟩, rules := [{ kind := .prohibition, who := "person", what := "not subsistence fish with nets in Tazimina River", when := "September 1 through June 14", amt := "1/4 mile", scope := "Tazimina River", quote := "You may not subsistence fish with" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/5/iv", some 162⟩, rules := [{ kind := .permission, who := "person", what := "take salmon by set gillnet, beach seine, dip", scope := "Bristol Bay Area", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/5/iv/A", some 163⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/5/iv/B", some 164⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/5/iv/C", some 165⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/5/iv/D", some 166⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/5/iv/E", some 167⟩], quote := "you may take salmon by set" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/5/iv/A", some 163⟩, rules := [{ kind := .permission, who := "person", what := "take salmon by snagging, cast net, spear, bow, hand", scope := "Togiak National Wildlife Refuge", quote := "You may take salmon by snagging" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/5/iv/B", some 164⟩, rules := [{ kind := .permission, who := "person", what := "use drift gillnets up to 10 fathoms", amt := "10 fathoms; 2 river miles", scope := "lower Togiak River", quote := "use drift gillnets not greater than" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/5/iv/C", some 165⟩, rules := [{ kind := .permission, who := "person", what := "take salmon without permit by specified gear", scope := "Sixmile Lake and Lake Clark tributaries", quote := "You may also take salmon without" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/5/iv/D", some 166⟩, rules := [{ kind := .permission, who := "person", what := "take salmon by beach seine or drift net", amt := "25 fathoms", scope := "Lake Clark and Sixmile Lake", quote := "take salmon by beach seines not" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/5/iv/E", some 167⟩, rules := [{ kind := .permission, who := "person", what := "take fish except rainbow with fyke and lead", scope := "Lake Clark and Sixmile Lake tributaries", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/5/iv/E/1", some 168⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/5/iv/E/2", some 169⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/5/iv/E/3", some 170⟩], quote := "You may also take fish (except" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/5/iv/E/1", some 168⟩, rules := [{ kind := .duty, who := "person", what := "obtain Federal permit for fyke net and lead", scope := "Lake Clark / Sixmile Lake tributaries", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/5/iv/E", some 167⟩], quote := "You may use a fyke net" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/5/iv/E/2", some 169⟩, rules := [{ kind := .duty, who := "person", what := "attend fyke net and lead at all times", scope := "Lake Clark / Sixmile Lake tributaries", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/5/iv/E", some 167⟩], quote := "All fyke nets and leads must" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/5/iv/E/3", some 170⟩, rules := [{ kind := .duty, who := "person", what := "construct net/lead of wood and remove after use", scope := "Lake Clark / Sixmile Lake tributaries", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/5/iv/E", some 167⟩], quote := "All materials used to construct the" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/5/v", some 171⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/5/v/A", some 172⟩, rules := [{ kind := .prohibition, who := "person", what := "not use set gillnets exceeding 10 fathoms", amt := "10 fathoms", scope := "Egegik River", quote := "set gillnets exceeding 10 fathoms" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/5/v/B", some 173⟩, rules := [{ kind := .prohibition, who := "person", what := "not use set gillnets exceeding 25 fathoms", amt := "25 fathoms", scope := "Bristol Bay Area remaining waters", quote := "set gillnets exceeding 25 fathoms" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/5/vi", some 174⟩, rules := [{ kind := .prohibition, who := "person", what := "not operate set gillnet within 300 feet another", amt := "300 feet", scope := "Bristol Bay Area", quote := "You may not operate any part" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/5/vii", some 175⟩, rules := [{ kind := .duty, who := "person", what := "stake and buoy net or inscribe sign at net", scope := "Bristol Bay Area", quote := "You must stake and buoy each" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/5/viii", some 176⟩, rules := [{ kind := .prohibition, who := "person", what := "not operate subsistence and commercial net gear simultaneously", scope := "Bristol Bay Area", quote := "You may not operate or assist" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/5/ix", some 177⟩, rules := [{ kind := .permission, who := "person", what := "take non-salmon/herring/capelin fish by authorized gear", exc := ["restricted under subsistence permit terms"], scope := "Bristol Bay Area", quote := "You may take fish other than" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/5/x", some 178⟩, rules := [{ kind := .duty, who := "person", what := "obtain State permit to take salmon", exc := ["using Federal fyke net and lead permit"], scope := "Bristol Bay Area", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/5/iv/E", some 167⟩], quote := "You may take salmon only under" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/5/xi", some 179⟩, rules := [{ kind := .effect, who := "household", what := "limited to one State salmon and one fyke permit", scope := "Bristol Bay Area", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/5/iv/E", some 167⟩], quote := "Only one State subsistence fishing permit" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/5/xii", some 180⟩, rules := [{ kind := .duty, who := "person", what := "take rainbow trout only by rod/reel or jigging", amt := "2 or 5 per day", scope := "Bristol Bay Area", quote := "You may take rainbow trout only" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/5/xiii", some 181⟩, rules := [{ kind := .permission, who := "person", what := "retain incidental rainbow trout in net/ice fisheries", scope := "Bristol Bay Area", quote := "you may retain them for subsistence" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/6", some 182⟩, rules := [{ kind := .definition, who := "Aleutian Islands Area", what := "specified waters west Cape Sarichef, south 54°36′ N", quote := "The Aleutian Islands Area includes all" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/6/i", some 183⟩, rules := [{ kind := .permission, who := "person", what := "take non-salmon/trout fish; retain incidental trout", scope := "Aleutian Islands Area", quote := "You may take fish other than" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/6/ii", some 184⟩, rules := [{ kind := .permission, who := "person", what := "take salmon from 6 a.m. until 9 p.m.", when := "January 1 through December 31", scope := "Unalaska District", quote := "you may take salmon for subsistence" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/6/iii", some 185⟩, rules := [{ kind := .permission, who := "person", what := "take salmon at any time", scope := "Adak, Akutan, Atka-Amlia, Umnak Districts", quote := "you may take salmon at any time." }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/6/iv", some 186⟩, rules := [{ kind := .prohibition, who := "person", what := "not subsistence fish for salmon in specified waters", scope := "specified Aleutian waters and lakes", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/6/iv/A", some 187⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/6/iv/B", some 188⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/6/iv/C", some 189⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/6/iv/D", some 190⟩], quote := "You may not subsistence fish for" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/6/iv/A", some 187⟩, rules := [{ kind := .prohibition, who := "fisher", what := "subsistence fish for salmon", scope := "Unalaska Lake, tributaries, and outlet stream", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/6/iv", some 186⟩], quote := "The waters of Unalaska Lake, its tributaries," }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/6/iv/B", some 188⟩, rules := [{ kind := .prohibition, who := "fisher", what := "subsistence fish for salmon", scope := "Summers and Morris Lakes, tributaries, outlet streams", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/6/iv", some 186⟩], quote := "The waters of Summers and Morris Lakes" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/6/iv/C", some 189⟩, rules := [{ kind := .prohibition, who := "fisher", what := "subsistence fish for salmon", scope := "specified streams flowing into Unalaska Bay", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/6/iv", some 186⟩], quote := "All streams supporting anadromous fish runs" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/6/iv/D", some 190⟩, rules := [{ kind := .prohibition, who := "fisher", what := "subsistence fish for salmon", scope := "McLees Lake, tributaries, and outlet stream", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/6/iv", some 186⟩], quote := "Waters of McLees Lake and its tributaries" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/6/v", some 191⟩, rules := [{ kind := .prohibition, who := "person", what := "not take fish by net in freshwaters", scope := "Adak and Kagalaska islands", quote := "You may not take fish by" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/6/vi", some 192⟩, rules := [{ kind := .duty, who := "person", what := "be physically present at net at all times", scope := "Unalaska District", quote := "you must be physically present at" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/6/vii", some 193⟩, rules := [{ kind := .duty, who := "person", what := "possess subsistence fishing permit for salmon, trout, char", exc := ["Akutan, Umnak, Atka-Amlia Districts"], scope := "Aleutian Islands Area", quote := "A subsistence fishing permit is necessary" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/6/viii", some 194⟩, rules := [{ kind := .effect, who := "salmon harvest limit", what := "250 salmon, or 25 plus 25 per member", amt := "250 salmon; 25 per member", scope := "Aleutian Islands Area", quote := "You may take no more than" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/7", some 195⟩, rules := [{ kind := .definition, who := "Alaska Peninsula Area", what := "specified waters around the Alaska Peninsula", quote := "The Alaska Peninsula Area includes all" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/7/i", some 196⟩, rules := [{ kind := .permission, who := "person", what := "take non-trout fish; retain incidental trout", scope := "Alaska Peninsula Area", quote := "You may take fish, other than" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/7/ii", some 197⟩, rules := [{ kind := .duty, who := "person", what := "possess permit to take salmon, trout, char", exc := ["salmon by snagging, spear, bow, hand"], scope := "Alaska Peninsula Area", quote := "A subsistence fishing permit is required" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/7/iii", some 198⟩, rules := [{ kind := .prohibition, who := "person", what := "not take fish by net in freshwaters", scope := "Russell Creek and Trout Creek drainages", quote := "You may not take fish by net in freshwaters of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/7/iv", some 199⟩, rules := [{ kind := .effect, who := "salmon harvest limit", what := "250 salmon annually; specified daily limits in creeks", amt := "250 annually; daily limits", scope := "Alaska Peninsula Area", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/7/iv/A", some 200⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/7/iv/B", some 203⟩], quote := "You may take no more than 250 salmon annually" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/7/iv/A", some 200⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/7/iv/A/1", some 201⟩, rules := [{ kind := .prohibition, who := "fisher", what := "take over 2 king salmon daily per household member", amt := "2 fish daily", scope := "Russell Creek or Trout Creek drainages", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/7/iv", some 199⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/7/iv/A", some 200⟩], quote := "20 inches or greater in length—2 fish daily;" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/7/iv/A/2", some 202⟩, rules := [{ kind := .prohibition, who := "fisher", what := "take over 10 king salmon daily per household member", amt := "10 fish daily", scope := "Russell Creek or Trout Creek drainages", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/7/iv", some 199⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/7/iv/A", some 200⟩], quote := "Less than 20 inches in length—10 fish" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/7/iv/B", some 203⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/7/iv/B/1", some 204⟩, rules := [{ kind := .prohibition, who := "fisher", what := "take over 5 non-king salmon daily per household member", amt := "5 fish daily", scope := "Russell Creek or Trout Creek drainages", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/7/iv", some 199⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/7/iv/B", some 203⟩], quote := "20 inches or greater in length—5 fish daily;" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/7/iv/B/2", some 205⟩, rules := [{ kind := .prohibition, who := "fisher", what := "take over 10 non-king salmon daily per household member", amt := "10 fish daily", scope := "Russell Creek or Trout Creek drainages", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/7/iv", some 199⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/7/iv/B", some 203⟩], quote := "Less than 20 inches in length—10 fish" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/8", some 206⟩, rules := [{ kind := .definition, who := "Chignik Area", what := "specified south Alaska Peninsula waters", quote := "The Chignik Area includes all waters" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/8/i", some 207⟩, rules := [{ kind := .permission, who := "person", what := "take non-salmon/trout/char fish; retain incidental trout", scope := "Chignik Area", quote := "You may take fish other than salmon, rainbow/steelhead trout," }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/8/ii", some 208⟩, rules := [{ kind := .permission, who := "person", what := "take salmon in Chignik River and tributaries", scope := "Chignik River, Lake, Clark River, Home", quote := "You may take salmon in the" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/8/iii", some 209⟩, rules := [{ kind := .duty, who := "person", what := "possess subsistence permit to take salmon, trout, char", exc := ["otherwise indicated in section or permit"], scope := "Chignik Area", quote := "You may take salmon, trout, and" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/8/iv", some 210⟩, rules := [{ kind := .duty, who := "permit holder", what := "record catch immediately and return permit by due date", scope := "Chignik Area", quote := "You must keep a record on" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/8/v", some 211⟩, rules := [{ kind := .duty, who := "commercial licensee", what := "subsistence fish for salmon only as specified on permit", scope := "Chignik Area", quote := "you may only subsistence fish for" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/8/vi", some 212⟩, rules := [{ kind := .permission, who := "person", what := "take salmon by specified gear types", scope := "Chignik Area", quote := "You may take salmon by seines," },
-        { kind := .prohibition, who := "person", what := "not use purse seines in Chignik Lake", scope := "Chignik Lake", quote := "in Chignik Lake, you may not" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/8/vii", some 213⟩, rules := [{ kind := .permission, who := "person", what := "take non-salmon fish by gear listed in part", exc := ["restricted under permit terms"], scope := "Chignik Area", quote := "You may take fish other than salmon by gear" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/8/viii", some 214⟩, rules := [{ kind := .effect, who := "salmon harvest limit", what := "250 salmon unless otherwise specified on permit", amt := "250 salmon", scope := "Chignik Area", quote := "You may take no more than 250 salmon" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/9", some 215⟩, rules := [{ kind := .definition, who := "Kodiak Area", what := "specified waters south of Cape Douglas", quote := "The Kodiak Area includes all waters of Alaska south" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/9/i", some 216⟩, rules := [{ kind := .permission, who := "person", what := "take unlisted fish; retain incidental rainbow/steelhead trout", exc := ["restricted by subsistence permit"], scope := "Kodiak Area", quote := "You may take fish other than salmon, rainbow/steelhead trout, char," }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/9/ii", some 217⟩, rules := [{ kind := .permission, who := "person", what := "take salmon continuously from January 1 through December 31", exc := ["seine vessel restrictions apply June 1-September 15"], scope := "Kodiak Area", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/9/ii/A", some 218⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/9/ii/B", some 219⟩], quote := "You may take salmon for subsistence" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/9/ii/A", some 218⟩, rules := [{ kind := .prohibition, who := "person", what := "not use salmon seine vessels during commercial buffer periods", when := "June 1 through September 15", scope := "Kodiak Area", quote := "you may not use salmon seine" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/9/ii/B", some 219⟩, rules := [{ kind := .duty, who := "person", what := "use purse seine vessels only with gillnets", when := "June 1 through September 15", scope := "Kodiak Area", quote := "you may use purse seine vessels" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/9/iii", some 220⟩, rules := [{ kind := .duty, who := "person", what := "fish for salmon with rod and reel only", scope := "Womens Bay, Buskin River, Afognak Bay", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/9/iii/A", some 221⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/9/iii/B", some 227⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/9/iii/C", some 228⟩], quote := "You may subsistence fish for salmon" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/9/iii/A", some 221⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/9/iii/A/1", some 222⟩, rules := [{ kind := .effect, who := "king salmon bag limit", what := "2 fish bag and possession; no size limit", amt := "2 fish", scope := "Womens Bay", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/9/iii/A", some 221⟩], quote := "bag and possession limit of two" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/9/iii/A/2", some 223⟩, rules := [{ kind := .effect, who := "non-king salmon bag limit", what := "5 or 10 fish bag and possession", amt := "5 or 10 fish", scope := "Womens Bay", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/9/iii/A", some 221⟩], quote := "Salmon, other than king salmon, that" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/9/iii/A/2/i", some 224⟩, rules := [{ kind := .effect, who := "bag and possession limit", what := "5 fish with at most 2 coho and 2 sockeye", amt := "5 fish", scope := "Womens Bay", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/9/iii", some 220⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/9/iii/A", some 221⟩], quote := "20 inches or greater in length; bag" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/9/iii/A/2/ii", some 225⟩, rules := [{ kind := .effect, who := "bag and possession limit", what := "10 fish", amt := "10 fish", scope := "Womens Bay", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/9/iii", some 220⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/9/iii/A", some 221⟩], quote := "Less than 20 inches in length; bag" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/9/iii/A/2/iii", some 226⟩, rules := [{ kind := .effect, who := "bag and possession limit", what := "1 coho salmon 20 inches or greater", when := "September 16 through December 31", amt := "1 fish", scope := "Womens Bay", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/9/iii", some 220⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/9/iii/A", some 221⟩], quote := "From September 16 through December 31, the" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/9/iii/B", some 227⟩, rules := [{ kind := .permission, who := "fisher", what := "subsistence fish for salmon with rod and reel only", scope := "Buskin River marine waters", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/9/iii", some 220⟩], quote := "Buskin River marine waters—All waters inside of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/9/iii/C", some 228⟩, rules := [{ kind := .permission, who := "fisher", what := "subsistence fish for salmon with rod and reel only", scope := "Afognak Bay north and west of specified line", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/9/iii", some 220⟩], quote := "In Afognak Bay north and west of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/9/iv", some 229⟩, rules := [{ kind := .duty, who := "person", what := "obtain permit for salmon, trout, char, herring, bottomfish", scope := "Kodiak Area", quote := "You must have a subsistence fishing" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/9/v", some 230⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/9/v/A", some 231⟩, rules := [{ kind := .effect, who := "salmon annual limit", what := "25 salmon plus 25 per household member", amt := "25 salmon + 25 per member", scope := "Kodiak Island road-accessible Zone", quote := "25 salmon for the permit holder" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/9/v/B", some 232⟩, rules := [{ kind := .effect, who := "salmon annual limit", what := "no annual harvest limit for permit holder", scope := "Kodiak Area remainder", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/9/iii/A", some 221⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/9/v/A", some 231⟩], quote := "there is no annual harvest limit" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/9/vi", some 233⟩, rules := [{ kind := .duty, who := "permit holder", what := "record catch prior to leaving site and return permit", scope := "Kodiak Area", quote := "You must record on your subsistence" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/9/vii", some 234⟩, rules := [{ kind := .permission, who := "person", what := "take non-salmon fish by gear listed in part", exc := ["restricted under subsistence permit terms"], scope := "Kodiak Area", quote := "You may take fish other than salmon by gear listed" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/9/viii", some 235⟩, rules := [{ kind := .prohibition, who := "person", what := "not take salmon except gillnet, rod, or seine", scope := "Kodiak Area", quote := "You may take salmon only by" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/9/ix", some 236⟩, rules := [{ kind := .duty, who := "person", what := "be physically present at net when fished", scope := "Kodiak Area", quote := "You must be physically present at" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10", some 237⟩, rules := [{ kind := .definition, who := "Cook Inlet Area", what := "specified waters Cape Douglas to Cape Fairfield", quote := "The Cook Inlet Area includes all" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/i/A", some 239⟩, rules := [{ kind := .permission, who := "person", what := "take fish at any time in Cook Inlet", exc := ["restricted by section or permit terms"], scope := "Cook Inlet Area", quote := "you may take fish at any" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/i/B", some 240⟩, rules := [{ kind := .permission, who := "person", what := "retain incidental rainbow/steelhead trout in net fisheries", scope := "Cook Inlet Area", quote := "you may retain them for subsistence" },
-        { kind := .effect, who := "trout annual limit", what := "2 rainbow or steelhead 20 inches or longer", amt := "2 trout; 20 inches or longer", scope := "Kenai Peninsula fresh waters", quote := "there is an annual limit of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/i/C", some 241⟩, rules := [{ kind := .permission, who := "permit holder", what := "take only salmon, trout, Dolly Varden, char", scope := "Cook Inlet Area", quote := "you may take only salmon, trout," }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/i/D", some 242⟩, rules := [{ kind := .duty, who := "permit holder", what := "mark and record fish prior to leaving site", scope := "Cook Inlet Area", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/10/i/D/1", some 243⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/10/i/D/2", some 244⟩], quote := "All fish taken under the authority" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/i/D/1", some 243⟩, rules := [{ kind := .definition, who := "fishing site", what := "particular Federal public waters and/or adjacent shoreline where harvested", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/10/i/D", some 242⟩], quote := "The fishing site includes the particular Federal public" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/i/D/2", some 244⟩, rules := [{ kind := .definition, who := "Marking", what := "removing the dorsal fin", scope := "Cook Inlet Area", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/10/i/D", some 242⟩], quote := "Marking means removing the dorsal fin." }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/i/E", some 245⟩, rules := [{ kind := .prohibition, who := "person", what := "not take grayling or burbot for subsistence", scope := "Cook Inlet Area", quote := "You may not take grayling or" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/i/F", some 246⟩, rules := [{ kind := .permission, who := "person", what := "take smelt with dip nets April 1-June 15", when := "April 1 through June 15", scope := "Cook Inlet fresh water", quote := "You may take smelt with dip" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/i/G", some 247⟩, rules := [{ kind := .permission, who := "person", what := "take whitefish using gillnets", scope := "Tyone River drainage", quote := "You may take whitefish in the" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/i/H", some 248⟩, rules := [{ kind := .permission, who := "person", what := "take fish by gear listed in section", exc := ["restricted by regulations or permit"], scope := "Cook Inlet Area", quote := "You may take fish by gear" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/i/I", some 249⟩, rules := [{ kind := .effect, who := "seasons and limits", what := "match Alaska sport regulations unless modified", scope := "Cook Inlet Area", quote := "Seasons, harvest and possession limits, and" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/i/J", some 250⟩, rules := [{ kind := .effect, who := "Cook Inlet harvest provisions", what := "govern location, gear, and permit types", scope := "Cook Inlet Area", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/10/i/J/1", some 251⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/10/i/J/2", some 252⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/10/i/J/3", some 253⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/10/i/J/4", some 254⟩], quote := "Applicable harvest provisions are as follows:" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/i/J/1", some 251⟩, rules := [{ kind := .prohibition, who := "person", what := "not accumulate harvest limits", scope := "Cook Inlet Area", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/10/i/J", some 250⟩], quote := "Harvest limits may not be accumulated." }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/i/J/2", some 252⟩, rules := [{ kind := .permission, who := "household", what := "harvest annual salmon limits in one or more days", scope := "Cook Inlet Area", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/10/i/J", some 250⟩], quote := "Each household may harvest its annual" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/i/J/3", some 253⟩, rules := [{ kind := .duty, who := "household", what := "report harvested salmon to manager within 72 hours", when := "within 72 hours of leaving site", scope := "Cook Inlet Area", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/10/i/J", some 250⟩], quote := "All salmon harvested as part of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/i/J/4", some 254⟩, rules := [{ kind := .effect, who := "Ninilchik resident limit", what := "combine Kasilof and late-run Kenai Chinook limits", scope := "Kasilof and Kenai Rivers", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/10/i/J", some 250⟩], quote := "For Ninilchik residents, the household annual" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii", some 255⟩, rules := [{ kind := .effect, who := "Kasilof salmon limits", what := "household annual limits per permit holder and member", scope := "Kasilof River fisheries", quote := "Household annual limits for salmon in" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/A/1", some 257⟩, rules := [{ kind := .permission, who := "Ninilchik resident", what := "take salmon by dip net or rod/reel", scope := "upper mainstem Kasilof River", quote := "Residents of Ninilchik may take sockeye," }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/A/2", some 258⟩, rules := [{ kind := .permission, who := "resident", what := "fish with up to two baited hooks", scope := "upper mainstem Kasilof River", quote := "fish with up to two baited" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/A/3", some 259⟩, rules := [{ kind := .permission, who := "resident", what := "retain incidental catch, including 200 rainbow/steelhead trout", when := "through August 15", amt := "200 rainbow/steelhead", scope := "upper mainstem Kasilof River", quote := "including up to 200 rainbow/steelhead" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/A/4", some 260⟩, rules := [{ kind := .effect, who := "harvest seasons", what := "specified seasons for sockeye, Chinook, coho, pink", scope := "Kasilof River dip net/rod", quote := "Harvest seasons are as follows:" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/B/1", some 262⟩, rules := [{ kind := .permission, who := "Ninilchik resident", what := "harvest salmon through fish wheel", scope := "upper mainstem Kasilof River", quote := "Residents of Ninilchik may harvest sockeye," }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/B/2", some 263⟩, rules := [{ kind := .duty, who := "Ninilchik resident", what := "release incidental rainbow or steelhead trout unharmed", scope := "Kasilof River fish wheel", quote := "except for rainbow or steelhead trout," }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/B/3", some 264⟩, rules := [{ kind := .duty, who := "fish wheel operator", what := "comply with live box, monitoring, refuge rules", scope := "Kasilof River", quote := "The fish wheel must: Have a" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/B/4", some 265⟩, rules := [{ kind := .power, who := "Federal fishery manager", what := "award one registration permit based on operational plan", scope := "Kasilof River", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/B/4/i", some 266⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/B/4/ii", some 267⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/B/4/iii", some 268⟩], quote := "One registration permit will be available" },
-        { kind := .prohibition, who := "fish wheel owner", what := "not rent or lease fish wheel for personal gain", scope := "Kasilof River", quote := "The owner may not rent or" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/B/4/i", some 266⟩, rules := [{ kind := .duty, who := "organization", what := "provide written operational plan prior to season", scope := "Kasilof River", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/B/4", some 265⟩], quote := "Provide a written operational plan to" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/B/4/ii", some 267⟩, rules := [{ kind := .duty, who := "organization", what := "mark fish wheel with specified plate during season", scope := "Kasilof River", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/B/4", some 265⟩], quote := "Mark the fish wheel with a" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/B/4/iii", some 268⟩, rules := [{ kind := .duty, who := "organization", what := "provide post-season evaluation information to manager", scope := "Kasilof River", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/B/4", some 265⟩], quote := "Provide written documentation of required evaluation" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/B/5", some 269⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/B/5/i", some 270⟩, rules := [{ kind := .duty, who := "fish wheel operator", what := "possess permit and monitor/empty wheel at least hourly", scope := "Kasilof River", quote := "Have in possession a valid Federal" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/B/5/ii", some 271⟩, rules := [{ kind := .duty, who := "non-owner operator", what := "attach additional plate with permit number and name", scope := "Kasilof River", quote := "attach to the fish wheel an" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/B/6", some 272⟩, rules := [{ kind := .permission, who := "fish wheel owner", what := "operate wheel for Ninilchik residents under permit", scope := "Kasilof River", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/B/6/i", some 273⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/B/6/ii", some 274⟩], quote := "The organization owning the fish wheel" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/B/6/i", some 273⟩, rules := [{ kind := .duty, who := "organization", what := "identify in permit request person responsible for operating fish wheel", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/B/6", some 272⟩], quote := "Identifies a person who will be responsible for" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/B/6/ii", some 274⟩, rules := [{ kind := .duty, who := "organization", what := "include permit provisions for recording daily catches and required information", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/B/6", some 272⟩], quote := "Includes provisions for recording daily catches, the" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/B/7", some 275⟩, rules := [{ kind := .permission, who := "person", what := "fish wheel fish June 16 through October 31", exc := ["closed or restricted by special action"], when := "June 16 through October 31", scope := "Kasilof River", quote := "Fishing is allowed from June 16" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/C/1", some 277⟩, rules := [{ kind := .permission, who := "Ninilchik resident", what := "harvest salmon with single gillnet June 16-August 15", when := "June 16 through August 15", scope := "upper mainstem Kasilof River", quote := "Residents of Ninilchik may harvest sockeye, Chinook, coho, and pink salmon in the Federal" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/C/2", some 278⟩, rules := [{ kind := .prohibition, who := "person", what := "not operate over one gillnet; exceed dimensions/limits", amt := "10 fathoms; 5.25-inch mesh", scope := "Kasilof River", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/C/2/i", some 279⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/C/2/ii", some 280⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/C/2/iii", some 281⟩], quote := "Only one community gillnet may be" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/C/2/i", some 279⟩, rules := [{ kind := .prohibition, who := "fisher", what := "exceed 10 fathoms, 5.25-inch mesh, or obstruct over half river", scope := "Kasilof River", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/C/2", some 278⟩], quote := "The gillnet may not: Be over 10" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/C/2/ii", some 280⟩, rules := [{ kind := .prohibition, who := "fisher", what := "set subsistence stationary gillnet within 200 feet of other gear", scope := "Kasilof River", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/C/2", some 278⟩], quote := "Subsistence stationary gillnet gear may not be" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/C/2/iii", some 281⟩, rules := [{ kind := .permission, who := "fisher", what := "operate gillnet as set net, drifted pole-net, or boat drift-net", scope := "Kasilof River", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/C/2", some 278⟩], quote := "The gillnet may be operated as a set" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/C/3", some 282⟩, rules := [{ kind := .power, who := "Federal fishery manager", what := "issue community gillnet registration permit to Council", scope := "Kasilof River", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/C/3/i", some 283⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/C/3/ii", some 284⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/C/3/iii", some 285⟩], quote := "One registration permit will be available and will be issued" },
-        { kind := .duty, who := "Ninilchik Traditional Council", what := "provide post-season written evaluation documentation to manager", scope := "Kasilof River", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/C/3/i", some 283⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/C/3/ii", some 284⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/C/3/iii", some 285⟩], quote := "provide written documentation of required evaluation" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/C/3/i", some 283⟩, rules := [{ kind := .duty, who := "Ninilchik Traditional Council", what := "report persons or households operating gear in post-season written documentation", scope := "Kasilof River", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/C/3", some 282⟩], quote := "Persons or households operating the gear;" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/C/3/ii", some 284⟩, rules := [{ kind := .duty, who := "Ninilchik Traditional Council", what := "report hours of operation in post-season written documentation", scope := "Kasilof River", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/C/3", some 282⟩], quote := "Hours of operation; and" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/C/3/iii", some 285⟩, rules := [{ kind := .duty, who := "Ninilchik Traditional Council", what := "report species caught and retained or released in written documentation", scope := "Kasilof River", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/C/3", some 282⟩], quote := "Number of each species caught and retained or" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/C/4", some 286⟩, rules := [{ kind := .duty, who := "net operator", what := "comply with Kenai National Wildlife Refuge regulations", scope := "Kasilof River", quote := "The community gillnet is subject to" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/C/5", some 287⟩, rules := [{ kind := .permission, who := "Ninilchik Traditional Council", what := "operate net for Ninilchik residents under permit", scope := "Kasilof River", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/C/5/i", some 288⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/C/5/ii", some 289⟩], quote := "Ninilchik Traditional Council may operate the" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/C/5/i", some 288⟩, rules := [{ kind := .duty, who := "Ninilchik Traditional Council", what := "identify in permit request person responsible for fishing gillnet", scope := "Kasilof River", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/C/5", some 287⟩], quote := "Identifies a person who will be responsible for" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/C/5/ii", some 289⟩, rules := [{ kind := .duty, who := "Ninilchik Traditional Council", what := "include permit provisions for recording daily catches within 72 hours", scope := "Kasilof River", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/C/5", some 287⟩], quote := "Includes provisions for recording daily catches within 72" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/C/6", some 290⟩, rules := [{ kind := .permission, who := "Ninilchik resident", what := "retain incidental catch; fishery closes on trout restriction", scope := "Kasilof River community gillnet", quote := "Residents of Ninilchik may retain other" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/D/1", some 292⟩, rules := [{ kind := .permission, who := "Ninilchik resident", what := "take coho and pink salmon in Tustumena Lake", scope := "Tustumena Lake", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/A/1", some 257⟩], quote := "In addition to the dip net" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/D/2", some 293⟩, rules := [{ kind := .effect, who := "salmon limits", what := "4 coho and 6 pink salmon per day/possession", amt := "4 coho / 6 pink", scope := "Tustumena Lake", quote := "except for the following harvest and" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/E", some 294⟩, rules := [{ kind := .effect, who := "resident species limits", what := "specified daily and possession limits for Kasilof drainage", scope := "Kasilof River drainage", quote := "Resident fish species including lake trout," }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/F/1", some 296⟩, rules := [{ kind := .permission, who := "person", what := "fish under ice with gillnet or jigging gear", amt := "10 fathoms", scope := "Tustumena Lake", quote := "You may fish in Tustumena Lake" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/F/2", some 297⟩, rules := [{ kind := .effect, who := "under-ice limits", what := "30 fish household jigging limit; gillnet quotas", scope := "Tustumena Lake", quote := "Harvest limits are as follows: Table" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/F/3", some 298⟩, rules := [{ kind := .prohibition, who := "person", what := "not use gillnets within 1/4 mile tributary/outlet", amt := "1/4 mile", scope := "Tustumena Lake", quote := "Gillnets are not allowed within a" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/F/4", some 299⟩, rules := [{ kind := .duty, who := "person", what := "obtain permit for Tustumena Lake under-ice fishing", scope := "Tustumena Lake", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/F/4/i", some 300⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/F/4/ii", some 301⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/F/4/iii", some 302⟩], quote := "A permit is required. The permit" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/F/4/i", some 300⟩, rules := [{ kind := .duty, who := "permittee", what := "report catch, gear specifications, site, hours fished", scope := "Tustumena Lake", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/F/4", some 299⟩], quote := "The permittee must report the following" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/F/4/ii", some 301⟩, rules := [{ kind := .duty, who := "permittee", what := "check gillnet at least once every 48 hours", scope := "Tustumena Lake", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/F/4", some 299⟩], quote := "The gillnet must be checked at" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/F/4/iii", some 302⟩, rules := [{ kind := .duty, who := "permittee", what := "inscribe name and address on stake for unattended gear", scope := "Tustumena Lake", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/F/4", some 299⟩], quote := "the permittee's name and address must" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/F/5", some 303⟩, rules := [{ kind := .permission, who := "person", what := "retain incidental fish and record before transport", scope := "Tustumena Lake", quote := "Incidentally caught fish may be retained" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/ii/F/6", some 304⟩, rules := [{ kind := .penalty, who := "noncompliant permittee", what := "violation notice or permit denial for late return", when := "after May 31", scope := "Tustumena Lake", quote := "Failure to return the completed harvest" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii", some 305⟩, rules := [{ kind := .effect, who := "Kenai River salmon limits", what := "specified household annual limits per permit holder/member", scope := "Kenai River fisheries", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/B", some 315⟩], quote := "Household annual limits for salmon in Kenai" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/A/1", some 307⟩, rules := [{ kind := .prohibition, who := "person", what := "not take salmon other than sockeye", scope := "Russian River specified site", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/A/1/i", some 308⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/A/1/ii", some 309⟩], quote := "You may take only sockeye salmon" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/A/1/i", some 308⟩, rules := [{ kind := .duty, who := "person", what := "release incidentally caught Chinook, coho, rainbow, Dolly", scope := "Russian River specified site", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/A/1", some 307⟩], quote := "except for Chinook salmon, coho salmon," }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/A/1/ii", some 309⟩, rules := [{ kind := .permission, who := "person", what := "dip net in specified Russian River area", scope := "Russian River Falls site", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/A/1", some 307⟩], quote := "dip netting is allowed from a" },
-        { kind := .prohibition, who := "person", what := "not fish with bait using rod and reel", scope := "Russian River Falls site", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/A/1", some 307⟩], quote := "may not fish with bait at" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/A/2", some 310⟩, rules := [{ kind := .permission, who := "person", what := "take salmon through dip net or rod/reel", scope := "Kenai River below Skilak Lake", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/A/2/i", some 311⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/A/2/ii", some 312⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/A/2/iii", some 313⟩], quote := "You may take sockeye, Chinook, coho," }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/A/2/i", some 311⟩, rules := [{ kind := .duty, who := "person", what := "release early Chinook, large trout, large Dolly", scope := "Kenai River below Skilak Lake", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/A/2", some 310⟩], quote := "except for Chinook salmon prior to" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/A/2/ii", some 312⟩, rules := [{ kind := .permission, who := "person", what := "dip net from boat or fish rod/reel", when := "June 15 through August 31", scope := "Kenai River Moose Range Meadows", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/A/2", some 310⟩], quote := "dip netting is allowed only from" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/A/2/iii", some 313⟩, rules := [{ kind := .permission, who := "person", what := "dip net standing/boat or fish rod/reel", when := "June 15 through August 31", scope := "Kenai River mile 48 site", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/A/2", some 310⟩], quote := "dip netting is allowed while either" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/A/3", some 314⟩, rules := [{ kind := .effect, who := "Kenai salmon seasons", what := "specified seasons for sockeye, Chinook, pink, coho", scope := "Kenai River dip net/rod sites", quote := "Fishing seasons are as follows: Table" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/B/1", some 316⟩, rules := [{ kind := .permission, who := "Ninilchik resident", what := "harvest salmon in Moose Range Meadows with gillnet", scope := "Kenai River Moose Range Meadows", quote := "Residents of Ninilchik may harvest sockeye, Chinook, coho, and pink salmon in the Moose Range Meadows" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/B/2", some 317⟩, rules := [{ kind := .permission, who := "person", what := "fish July 1-August 15 and September 10-30", exc := ["closed or restricted by special action"], when := "July 1-Aug 15; Sept 10-30", scope := "Kenai River community gillnet", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/B/2/i", some 318⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/B/2/iii", some 319⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/B/2/iv", some 320⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/B/2/v", some 321⟩], quote := "Fishing will be allowed July 1" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/B/2/i", some 318⟩, rules := [{ kind := .duty, who := "Ninilchik Traditional Council", what := "report harvested fish within 72 hours of leaving", when := "within 72 hours of leaving", scope := "Kenai River community gillnet", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/B/2", some 317⟩], quote := "Ninilchik Traditional Council will report all" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/B/2/iii", some 319⟩, rules := [{ kind := .effect, who := "harvest restrictions", what := "specified limits and closures for community gillnet fishery", scope := "Kenai River community gillnet", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/B/2", some 317⟩], quote := "Additional harvest restrictions for this fishery" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/B/2/iv", some 320⟩, rules := [{ kind := .permission, who := "person", what := "retain Chinook salmon under 20 inches", amt := "20 inches", scope := "Kenai River community gillnet", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/B/2", some 317⟩], quote := "Chinook salmon less than 20 inches" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/B/2/v", some 321⟩, rules := [{ kind := .permission, who := "person", what := "retain incidental catch; all mortalities count to total", scope := "Kenai River community gillnet", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/B/2", some 317⟩], quote := "Other incidentally caught species may be" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/B/3", some 322⟩, rules := [{ kind := .prohibition, who := "person", what := "not operate over one gillnet; exceed dimensions/limits", amt := "10 fathoms; 5.25-inch mesh", scope := "Kenai River", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/B/3/i", some 323⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/B/3/ii", some 324⟩], quote := "Only one community gillnet may be operated" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/B/3/i", some 323⟩, rules := [{ kind := .prohibition, who := "fisher", what := "exceed 10 fathoms, 5.25-inch mesh, or obstruct over half river", scope := "Kenai River", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/B/3", some 322⟩], quote := "The gillnet may not: Be over 10" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/B/3/ii", some 324⟩, rules := [{ kind := .prohibition, who := "fisher", what := "set subsistence stationary gillnet within 200 feet of other gear", scope := "Kenai River", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/B/3", some 322⟩], quote := "Subsistence stationary gillnet gear may not be" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/B/4", some 325⟩, rules := [{ kind := .power, who := "Federal in-season manager", what := "issue registration permit to Ninilchik Traditional Council", scope := "Kenai River", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/B/4/i", some 326⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/B/4/ii", some 327⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/B/4/iii", some 328⟩], quote := "One registration permit will be available and will be issued by the Federal" },
-        { kind := .duty, who := "Ninilchik Traditional Council", what := "provide post-season evaluation information to manager", scope := "Kenai River", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/B/4/i", some 326⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/B/4/ii", some 327⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/B/4/iii", some 328⟩], quote := "provide post-season written documentation of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/B/4/i", some 326⟩, rules := [{ kind := .duty, who := "Ninilchik Traditional Council", what := "report persons or households operating gear in post-season documentation", scope := "Kenai River", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/B/4", some 325⟩], quote := "Persons or households operating the gear;" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/B/4/ii", some 327⟩, rules := [{ kind := .duty, who := "Ninilchik Traditional Council", what := "report hours of operation in post-season documentation", scope := "Kenai River", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/B/4", some 325⟩], quote := "Hours of operation; and" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/B/4/iii", some 328⟩, rules := [{ kind := .duty, who := "Ninilchik Traditional Council", what := "report species caught and retained or released in post-season documentation", scope := "Kenai River", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/B/4", some 325⟩], quote := "Number of each species caught and retained or" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/B/5", some 329⟩, rules := [{ kind := .permission, who := "Ninilchik Traditional Council", what := "operate net for Ninilchik residents under permit", scope := "Kenai River", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/B/5/i", some 330⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/B/5/ii", some 331⟩], quote := "Ninilchik Traditional Council may operate the net" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/B/5/i", some 330⟩, rules := [{ kind := .duty, who := "Ninilchik Traditional Council", what := "identify in permit request person responsible for fishing gillnet", scope := "Kenai River", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/B/5", some 329⟩], quote := "Identifies a person who will be responsible for" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/B/5/ii", some 331⟩, rules := [{ kind := .duty, who := "Ninilchik Traditional Council", what := "include permit provisions for recording daily catches and required information", scope := "Kenai River", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/B/5", some 329⟩], quote := "Includes provisions for recording daily catches, the" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/C/1", some 333⟩, rules := [{ kind := .permission, who := "person", what := "take salmon with rod and reel only", scope := "Kenai River drainage", quote := "you may take sockeye, Chinook," }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/C/2", some 334⟩, rules := [{ kind := .effect, who := "salmon limits", what := "specified size, daily, and possession limits", scope := "Kenai River rod and reel", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/C/2/i", some 335⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/C/2/ii", some 336⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/C/2/iii", some 337⟩], quote := "except for the following harvest and possession limits: Table 10" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/C/2/i", some 335⟩, rules := [{ kind := .permission, who := "person", what := "fish with up to two baited hooks", when := "June 15 through August 31", scope := "Kenai River below Skilak Lake", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/C/2", some 334⟩], quote := "fishing is allowed with up to" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/C/2/ii", some 336⟩, rules := [{ kind := .effect, who := "Chinook annual limit", what := "four Chinook salmon per permit holder", amt := "4 Chinook salmon", scope := "Kenai River rod and reel", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/C/2", some 334⟩], quote := "Annual harvest limits for any combination" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/C/2/iii", some 337⟩, rules := [{ kind := .effect, who := "incidental catch", what := "non-salmon species subject to resident species rules", scope := "Kenai River rod and reel", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/D", some 338⟩], quote := "Incidentally caught fish, other than salmon," }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/D/1", some 339⟩, rules := [{ kind := .effect, who := "lower Kenai resident limits", what := "specified daily/possession limits below Skilak Lake", scope := "Kenai River below Skilak Lake", quote := "except for the following harvest and possession limits: Table 11" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/10/iii/D/2", some 340⟩, rules := [{ kind := .effect, who := "upper Kenai resident limits", what := "specified daily/possession limits above Skilak Lake", scope := "Kenai River above Skilak Lake", quote := "except for the following harvest and possession limits: Table 12" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11", some 341⟩, rules := [{ kind := .definition, who := "Prince William Sound Area", what := "specified waters Cape Fairfield to Cape Suckling", quote := "The Prince William Sound Area includes" },
-        { kind := .definition, who := "Lower Copper River Area", what := "specified portion of the Copper River Highway", quote := "The Lower Copper River Area includes" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/i", some 342⟩, rules := [{ kind := .duty, who := "person", what := "possess subsistence permit to take non-trout fish", exc := ["taking eulachon"], scope := "Prince William Sound Area", quote := "only under authority of a subsistence" },
-        { kind := .prohibition, who := "person", what := "not take rainbow/steelhead trout", exc := ["otherwise provided in paragraph"], scope := "Prince William Sound Area", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/11", some 341⟩], quote := "You make not take rainbow/steelhead" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/i/A", some 343⟩, rules := [{ kind := .permission, who := "person", what := "accumulate Federal subsistence limits with State sport limits", exc := ["accumulation occurs during same day"], scope := "Chugach Forest / Lower Copper", quote := "you may accumulate Federal subsistence fishing" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/i/B", some 344⟩, rules := [{ kind := .permission, who := "person", what := "accumulate salmon subsistence limits with State sport limits", scope := "Copper River upstream of Haley", quote := "You may accumulate harvest limits of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/ii", some 345⟩, rules := [{ kind := .permission, who := "person", what := "take fish by gear listed in paragraph (b)(1)", exc := ["restricted in section or by permit"], scope := "Prince William Sound Area", refs := [⟨UsLaw.Cfr.T43.«s51.27», "b/1", some 5⟩], quote := "You may take fish by gear" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/iii", some 346⟩, rules := [{ kind := .permission, who := "person", what := "retain incidental rainbow/steelhead trout in net fisheries", exc := ["restricted in section"], scope := "Prince William Sound Area", quote := "you may retain them for subsistence purposes, unless restricted" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/iv", some 347⟩, rules := [{ kind := .prohibition, who := "person", what := "not take salmon except Upper, Lower, Batzulnetas", scope := "Copper River drainage", quote := "you may take salmon only in" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/v", some 348⟩, rules := [{ kind := .duty, who := "person", what := "take salmon only by specified gear types", scope := "Upper / Lower Copper River", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/11/v/A", some 349⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/11/v/B", some 350⟩], quote := "In the Upper Copper River District," },
-        { kind := .duty, who := "person", what := "report Lower Copper salmon within 48 hours", when := "within 48 hours of harvest", scope := "Lower Copper River Area", quote := "All salmon retained from the Lower" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/v/A", some 349⟩, rules := [{ kind := .prohibition, who := "person", what := "not dip net from a boat", scope := "Lower Copper River Area", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/11/v", some 348⟩], quote := "you may not dip net from" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/v/B", some 350⟩, rules := [{ kind := .effect, who := "salmon season", what := "opens June 1 and closes September 30", when := "June 1 through September 30", scope := "Lower Copper River Area", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/11/v", some 348⟩], quote := "salmon fishery opens on June 1" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/vi", some 351⟩, rules := [{ kind := .permission, who := "person", what := "retain incidental rainbow/steelhead trout from fish wheel", scope := "Upper Copper River District", quote := "Rainbow/steelhead trout and other freshwater fish" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/vii", some 352⟩, rules := [{ kind := .permission, who := "person", what := "retain incidental freshwater fish other than trout", scope := "Upper Copper River District", quote := "Freshwater fish other than rainbow/steelhead trout" },
-        { kind := .duty, who := "person", what := "release incidental rainbow/steelhead trout unharmed to water", scope := "Upper Copper River District dip net", quote := "Rainbow/steelhead trout caught incidentally to salmon" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/viii", some 353⟩, rules := [{ kind := .prohibition, who := "person", what := "not possess salmon/trout unless anal fin removed", scope := "Upper Copper River District", quote := "You may not possess salmon taken" },
-        { kind := .duty, who := "person", what := "immediately record retained fish on permit", scope := "Upper Copper River District", quote := "You must immediately record all retained" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/ix", some 354⟩, rules := [{ kind := .permission, who := "person", what := "take salmon May 15 through September 30 only", when := "May 15 through September 30", scope := "Upper Copper River District", quote := "You may take salmon in the" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/x", some 355⟩, rules := [{ kind := .effect, who := "salmon harvest limits", what := "combined annual limits for Glennallen/Chitina Subdistricts", scope := "Glennallen and Chitina Subdistricts", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/11/x/A", some 356⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/11/x/B", some 357⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/11/x/C", some 358⟩], quote := "The total annual harvest limit for" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/x/A", some 356⟩, rules := [{ kind := .effect, who := "annual harvest limit", what := "30 salmon, max 5 Chinook dip net, max 5 rod/reel", amt := "30 salmon", scope := "Glennallen and Chitina Subdistricts combined", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/11/x", some 355⟩], quote := "For a household with 1 person, 30" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/x/B", some 357⟩, rules := [{ kind := .effect, who := "annual harvest limit", what := "60 salmon plus 10 per additional person over 2", amt := "60 salmon", scope := "Glennallen and Chitina Subdistricts combined", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/11/x", some 355⟩], quote := "For a household with 2 persons, 60" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/x/C", some 358⟩, rules := [{ kind := .effect, who := "additional permit salmon limit", what := "max 200 (1 person) or 500 (2+ persons) salmon", amt := "200 salmon; 500 salmon", scope := "Glennallen and Chitina Subdistricts combined", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/11/x", some 355⟩], quote := "Upon request, permits for additional salmon will" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xi", some 359⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xi/A", some 360⟩, rules := [{ kind := .effect, who := "household", what := "limited to one permit per subdistrict annually", scope := "Upper Copper River District", quote := "Only one subsistence fishing permit per" },
-        { kind := .duty, who := "household", what := "possess both permits if issued for both subdistricts", scope := "Upper Copper River District", quote := "both permits must be in your" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xi/B", some 361⟩, rules := [{ kind := .prohibition, who := "person", what := "not operate more than one gear unit simultaneously", scope := "Upper Copper River District", quote := "only one unit of gear per" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xi/C", some 362⟩, rules := [{ kind := .duty, who := "permit holder", what := "return permit no later than October 31", when := "no later than October 31", scope := "Upper Copper River District", quote := "You must return your permit no" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xi/D", some 363⟩, rules := [{ kind := .prohibition, who := "person", what := "not operate fish wheel by multiple permittees simultaneously", scope := "Upper Copper River District", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/11/xii/B", some 370⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xiii/E", some 379⟩], quote := "A fish wheel may be operated" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xi/E", some 364⟩, rules := [{ kind := .prohibition, who := "person", what := "not take salmon unless permit holder/listed member", scope := "Upper Copper River District", quote := "Only the permit holder and the" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xi/F", some 365⟩, rules := [{ kind := .duty, who := "person", what := "personally operate fish wheel or dip net", scope := "Upper Copper River District", quote := "You must personally operate your fish" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xi/G", some 366⟩, rules := [{ kind := .prohibition, who := "person", what := "not loan or transfer fish wheel/dip permit", exc := ["permitted"], scope := "Upper Copper River District", quote := "You may not loan or transfer" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xi/H", some 367⟩, rules := [{ kind := .prohibition, who := "person", what := "not use bathymetry/fish locating devices from boat", scope := "Upper Copper River District", quote := "you may not use any device" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xii", some 368⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xii/A", some 369⟩, rules := [{ kind := .duty, who := "fish wheel owner", what := "register fish wheel with ADF&G or Board", scope := "Upper Copper River District", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/11/xii", some 368⟩], quote := "You must register your fish wheel" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xii/B", some 370⟩, rules := [{ kind := .duty, who := "fish wheel owner", what := "affix plate with registration and identification details", scope := "Upper Copper River District", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/11/xii", some 368⟩], quote := "registration number and a wood, metal," }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xii/C", some 371⟩, rules := [{ kind := .duty, who := "fish wheel owner", what := "affix current registration and remove other numbers", scope := "Upper Copper River District", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/11/xii", some 368⟩], quote := "Only the current year's registration number" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xii/D", some 372⟩, rules := [{ kind := .duty, who := "fish wheel owner", what := "remove fish wheel at end of permit period", scope := "Upper Copper River District", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/11/xii", some 368⟩], quote := "you must remove the fish wheel" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xii/E", some 373⟩, rules := [{ kind := .prohibition, who := "fish wheel owner", what := "not rent, lease, or use fish wheel for gain", scope := "Upper Copper River District", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/11/xii", some 368⟩], quote := "You may not rent, lease, or" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xiii", some 374⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xiii/A", some 375⟩, rules := [{ kind := .prohibition, who := "fish wheel operator", what := "not operate more than one fish wheel simultaneously", scope := "Upper Copper River District", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/11/xiii", some 374⟩], quote := "You may operate only one fish" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xiii/B", some 376⟩, rules := [{ kind := .prohibition, who := "fish wheel operator", what := "not set or operate wheel within 75 feet", amt := "75 feet", scope := "Upper Copper River District", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/11/xiii", some 374⟩], quote := "not set or operate a fish" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xiii/C", some 377⟩, rules := [{ kind := .duty, who := "fish wheel operator", what := "check wheel and remove fish every 10 hours", amt := "10 hours", scope := "Upper Copper River District", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/11/xiii", some 374⟩], quote := "check your fish wheel at least" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xiii/D", some 378⟩, rules := [{ kind := .prohibition, who := "fish wheel operator", what := "not use fish wheel with over two baskets", amt := "2 baskets", scope := "Upper Copper River District", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/11/xiii", some 374⟩], quote := "No fish wheel may have more" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xiii/E", some 379⟩, rules := [{ kind := .duty, who := "non-owner operator", what := "attach additional identification plate to fish wheel", scope := "Upper Copper River District", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/11/xiii", some 374⟩], quote := "attach an additional wood, metal, or" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xiv", some 380⟩, rules := [{ kind := .permission, who := "village council", what := "operate fish wheels on behalf of members", scope := "Upper Copper River District", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/11/xiv/A", some 381⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xiv/B", some 382⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xiv/C", some 383⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xiv/D", some 384⟩], quote := "A subsistence fishing permit may be" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xiv/A", some 381⟩, rules := [{ kind := .duty, who := "village council or qualified organization", what := "list all households and identify responsible person on permit", scope := "Upper Copper River District", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/11/xiv", some 380⟩], quote := "The permit will list all households and" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xiv/B", some 382⟩, rules := [{ kind := .prohibition, who := "village council or qualified organization", what := "exceed combined seasonal limits for households listed on permit", scope := "Upper Copper River District", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/11/xiv", some 380⟩], quote := "The allowable harvest may not exceed the" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xiv/C", some 383⟩, rules := [{ kind := .effect, who := "household member", what := "ineligible for separate permit if listed on village permit", scope := "Upper Copper River District", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/11/xiv", some 380⟩], quote := "are not eligible for a separate" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xiv/D", some 384⟩, rules := [{ kind := .duty, who := "village council or qualified organization", what := "include daily catch recording and responsible individual provisions on permit", scope := "Upper Copper River District", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/11/xiv", some 380⟩], quote := "The permit will include provisions for recording" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xv", some 385⟩, rules := [{ kind := .permission, who := "person", what := "take salmon in Batzulnetas vicinity under permit", scope := "Batzulnetas vicinity", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/11/xv/A", some 386⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xv/B", some 387⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xv/C", some 388⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xv/D", some 389⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xv/E", some 390⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xv/F", some 391⟩], quote := "You may take salmon in the" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xv/A", some 386⟩, rules := [{ kind := .permission, who := "fisher", what := "take salmon only in specified Copper River and Tanada Creek waters", scope := "Batzulnetas vicinity", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/11/xv", some 385⟩], quote := "You may take salmon only in those" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xv/B", some 387⟩, rules := [{ kind := .duty, who := "fisher", what := "use only specified gear in Copper River and Tanada Creek", scope := "Batzulnetas vicinity", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/11/xv", some 385⟩], quote := "You may use only fish wheels, dip" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xv/C", some 388⟩, rules := [{ kind := .permission, who := "fisher", what := "take salmon from May 15 through September 30", exc := ["closed by special action"], when := "May 15 through September 30", scope := "Batzulnetas vicinity", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/11/xv", some 385⟩], quote := "You may take salmon only from May 15" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xv/D", some 389⟩, rules := [{ kind := .permission, who := "person", what := "retain Chinook from wheel; release from Tanada Creek", scope := "Batzulnetas vicinity", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/11/xv", some 385⟩], quote := "You may retain Chinook salmon taken" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xv/E", some 390⟩, rules := [{ kind := .duty, who := "permit holder", what := "return permit to NPS no later than October 15", when := "no later than October 15", scope := "Batzulnetas vicinity", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/11/xv", some 385⟩], quote := "You must return the permit to" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xv/F", some 391⟩, rules := [{ kind := .duty, who := "person", what := "consult manager, attend fyke net, respect limit", amt := "1,000 sockeye salmon", scope := "Tanada Creek", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/11/xv", some 385⟩], quote := "You may only use a fyke" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xvi", some 392⟩, rules := [{ kind := .permission, who := "person", what := "take pink salmon with dip net May 15-September 30", when := "May 15 through September 30", scope := "Prince William Sound specified areas", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/11/xvi/A", some 393⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xvi/B", some 394⟩], quote := "You may take pink salmon for" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xvi/A", some 393⟩, rules := [{ kind := .permission, who := "fisher", what := "dip-net pink salmon daily in fresh water without limits", when := "May 15 through September 30", scope := "Green, Knight, Chenega, adjacent islands, and mainland", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/11/xvi", some 392⟩], quote := "Green Island, Knight Island, Chenega Island, Bainbridge" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xvi/B", some 394⟩, rules := [{ kind := .permission, who := "fisher", what := "dip-net pink salmon daily in fresh water without limits", when := "May 15 through September 30", scope := "waters between Porcupine-Granite line and Lowe-Tongue line", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/11/xvi", some 392⟩], quote := "Waters north of a line from Porcupine" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xvii", some 395⟩, rules := [{ kind := .duty, who := "person", what := "possess permit to take salmon, trout, specified species", scope := "Chugach Forest / Lower Copper", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/11/xvii/A", some 396⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xvii/B", some 397⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xvii/C", some 398⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xvii/D", some 399⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xvii/E", some 400⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xvii/F", some 401⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xvii/G", some 402⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xvii/H", some 403⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xvii/I", some 404⟩], quote := "you must possess a Federal subsistence" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xvii/A", some 396⟩, rules := [{ kind := .prohibition, who := "person", what := "not harvest salmon in Eyak Lake/River or outside Lower Copper", scope := "specified Prince William waters", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/11/xvii", some 395⟩], quote := "Salmon harvest is not allowed in" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xvii/B", some 397⟩, rules := [{ kind := .duty, who := "permit holder", what := "record catch prior to leaving site and return permit", scope := "Chugach Forest / Lower Copper", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/11/xvii", some 395⟩], quote := "You must record on your subsistence permit" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xvii/C", some 398⟩, rules := [{ kind := .duty, who := "person", what := "remove tail fin lobes before leaving fishing site", scope := "Chugach Forest / Lower Copper", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/11/xvii", some 395⟩], quote := "You must remove both lobes of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xvii/D", some 399⟩, rules := [{ kind := .permission, who := "person", what := "take salmon by rod, dip, spear, gaff year-round", exc := ["prohibited under paragraph (e)(11)(xvii)(A)"], scope := "Chugach Forest / Lower Copper", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/11/xvii/A", some 396⟩], quote := "you may take salmon by rod" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xvii/E", some 400⟩, rules := [{ kind := .effect, who := "household limits", what := "specified salmon and cutthroat limits for 1-person household", amt := "15 salmon; 5 trout", scope := "Chugach Forest / Lower Copper", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/11/xvii", some 395⟩], quote := "For a household with 1 person," }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xvii/F", some 401⟩, rules := [{ kind := .effect, who := "household limits", what := "specified salmon and cutthroat limits for multi-person household", amt := "30 salmon; 5 trout", scope := "Chugach Forest / Lower Copper", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/11/xvii", some 395⟩], quote := "For a household with 2 persons," }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xvii/G", some 402⟩, rules := [{ kind := .permission, who := "person", what := "take Dolly, char, whitefish, grayling by specified gear", amt := "10 trout", scope := "Chugach Forest / Lower Copper", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/11/xvii", some 395⟩], quote := "You may take Dolly Varden, Arctic" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xvii/H", some 403⟩, rules := [{ kind := .permission, who := "person", what := "take cutthroat trout with gear during specified seasons", scope := "Chugach Forest / Lower Copper", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/11/xvii", some 395⟩], quote := "You may take cutthroat trout with" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/11/xvii/I", some 404⟩, rules := [{ kind := .prohibition, who := "person", what := "not retain rainbow/steelhead trout unless incidental in gillnet", scope := "Chugach Forest / Lower Copper", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/11/xvii", some 395⟩], quote := "You may not retain rainbow/steelhead trout" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/12", some 405⟩, rules := [{ kind := .definition, who := "Yakutat Area", what := "specified waters Cape Suckling to Cape Fairweather", quote := "The Yakutat Area includes all waters" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/12/i", some 406⟩, rules := [{ kind := .permission, who := "person", what := "take fish at any time in Yakutat Area", exc := ["restricted in section or by permit"], scope := "Yakutat Area", quote := "you may take fish at any" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/12/ii", some 407⟩, rules := [{ kind := .duty, who := "person", what := "obtain permit for salmon, trout, char, steelhead", scope := "Yakutat Area", quote := "You may take salmon, trout (other" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/12/iii", some 408⟩, rules := [{ kind := .permission, who := "person", what := "retain incidental salmon, trout, char and report", scope := "Yakutat Area", quote := "you may retain them for subsistence" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/12/iv", some 409⟩, rules := [{ kind := .permission, who := "person", what := "take fish by authorized gear; use artificials/bait", scope := "Yakutat Area", quote := "You may take fish by gear" },
-        { kind := .prohibition, who := "person", what := "not fish with bait after harvesting steelhead limit", scope := "Yakutat Area", quote := "you may no longer fish with" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/12/v", some 410⟩, rules := [{ kind := .duty, who := "permit holder", what := "attend gillnet at all times when fishing", scope := "Situk River", quote := "each subsistence salmon fishing permit holder" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/12/vi", some 411⟩, rules := [{ kind := .permission, who := "person", what := "block up to two-thirds stream with net/seine", scope := "Yakutat Area", quote := "You may block up to two-thirds" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/12/vii", some 412⟩, rules := [{ kind := .duty, who := "person", what := "remove tail fin lobes immediately from salmon", scope := "Yakutat Area", quote := "You must immediately remove both lobes" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/12/viii", some 413⟩, rules := [{ kind := .prohibition, who := "person", what := "not possess subsistence and sport salmon same day", scope := "Yakutat Area", quote := "You may not possess subsistence-taken and" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/12/ix", some 414⟩, rules := [{ kind := .duty, who := "person", what := "possess permit to take Dolly Varden; 10 daily", amt := "10 Dolly Varden", scope := "Yakutat Area", quote := "You must possess a subsistence fishing permit to take Dolly" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/13", some 415⟩, rules := [{ kind := .definition, who := "Southeastern Alaska Area", what := "specified waters Cape Fairweather to Dixon Entrance", quote := "The Southeastern Alaska Area includes all" }] }],
-    worded := [some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 71, some 72, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82, some 83, some 84, some 85, some 86, some 87, some 88, some 89, some 90, some 91, some 92, some 93, some 94, some 95, some 96, some 97, some 98, some 99, some 100, some 101, some 102, some 103, some 104, some 105, some 106, some 107, some 108, some 109, some 110, some 111, some 112, some 113, some 114, some 115, some 116, some 117, some 118, some 119, some 120, some 121, some 122, some 123, some 124, some 125, some 126, some 127, some 128, some 129, some 130, some 131, some 132, some 133, some 134, some 135, some 136, some 137, some 138, some 139, some 140, some 141, some 142, some 143, some 144, some 145, some 146, some 147, some 148, some 149, some 150, some 151, some 152, some 153, some 154, some 155, some 156, some 157, some 158, some 159, some 160, some 161, some 162, some 163, some 164, some 165, some 166, some 167, some 168, some 169, some 170, some 171, some 172, some 173, some 174, some 175, some 176, some 177, some 178, some 179, some 180, some 181, some 182, some 183, some 184, some 185, some 186, some 187, some 188, some 189, some 190, some 191, some 192, some 193, some 194, some 195, some 196, some 197, some 198, some 199, some 200, some 201, some 202, some 203, some 204, some 205, some 206, some 207, some 208, some 209, some 210, some 211, some 212, some 213, some 214, some 215, some 216, some 217, some 218, some 219, some 220, some 221, some 222, some 223, some 224, some 225, some 226, some 227, some 228, some 229, some 230, some 231, some 232, some 233, some 234, some 235, some 236, some 237, some 239, some 240, some 241, some 242, some 243, some 244, some 245, some 246, some 247, some 248, some 249, some 250, some 251, some 252, some 253, some 254, some 255, some 257, some 258, some 259, some 260, some 262, some 263, some 264, some 265, some 266, some 267, some 268, some 269, some 270, some 271, some 272, some 273, some 274, some 275, some 277, some 278, some 279, some 280, some 281, some 282, some 283, some 284, some 285, some 286, some 287, some 288, some 289, some 290, some 292, some 293, some 294, some 296, some 297, some 298, some 299, some 300, some 301, some 302, some 303, some 304, some 305, some 307, some 308, some 309, some 310, some 311, some 312, some 313, some 314, some 316, some 317, some 318, some 319, some 320, some 321, some 322, some 323, some 324, some 325, some 326, some 327, some 328, some 329, some 330, some 331, some 333, some 334, some 335, some 336, some 337, some 339, some 340, some 341, some 342, some 343, some 344, some 345, some 346, some 347, some 348, some 349, some 350, some 351, some 352, some 353, some 354, some 355, some 356, some 357, some 358, some 359, some 360, some 361, some 362, some 363, some 364, some 365, some 366, some 367, some 368, some 369, some 370, some 371, some 372, some 373, some 374, some 375, some 376, some 377, some 378, some 379, some 380, some 381, some 382, some 383, some 384, some 385, some 386, some 387, some 388, some 389, some 390, some 391, some 392, some 393, some 394, some 395, some 396, some 397, some 398, some 399, some 400, some 401, some 402, some 403, some 404, some 405, some 406, some 407, some 408, some 409, some 410, some 411, some 412, some 413, some 414, some 415] }
-
-noncomputable def c_s51_27__part2 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s51.27»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/13/i", some 416⟩, rules := [{ kind := .permission, who := "person", what := "take non-salmon/trout/grayling/char fish at any time", exc := ["restricted in section or by permit"], scope := "Southeastern Alaska Area", quote := "you may take fish other than" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/13/ii", some 417⟩, rules := [{ kind := .duty, who := "person", what := "possess permit for salmon, trout, grayling, char, eulachon", scope := "Southeastern Alaska Area", quote := "You must possess a subsistence fishing permit to take salmon," }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/13/iii", some 418⟩, rules := [{ kind := .definition, who := "rainbow trout", what := "Oncorhyncus mykiss less than 22 inches length", scope := "Southeastern Alaska Area", quote := "a rainbow trout is defined as" },
-        { kind := .definition, who := "steelhead", what := "rainbow trout with length 22 inches or larger", scope := "Southeastern Alaska Area", quote := "A steelhead is defined as a" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/13/iv", some 419⟩, rules := [{ kind := .permission, who := "person", what := "use artificial fly, lure, or bait with rod", scope := "Southeastern Alaska Area", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/13/iv/A", some 420⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/13/iv/B", some 421⟩], quote := "you may use an artificial fly," }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/13/iv/A", some 420⟩, rules := [{ kind := .prohibition, who := "person", what := "not fish with bait after harvesting steelhead limit", scope := "Southeastern Alaska Area", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/13/iv", some 419⟩], quote := "you may no longer fish with" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/13/iv/B", some 421⟩, rules := [{ kind := .prohibition, who := "person", what := "not use gear for salmon/steelhead except listed", scope := "Southeastern Alaska Area", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/13/iv", some 419⟩], quote := "allowable gear for salmon or steelhead" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/13/v", some 422⟩, rules := [{ kind := .permission, who := "person", what := "use handline for snagging salmon or steelhead", scope := "Southeastern Alaska Area", quote := "you may use a handline for" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/13/vi", some 423⟩, rules := [{ kind := .permission, who := "person", what := "fish with rod and reel within 300 feet ladder", exc := ["posted by USDA Forest Service"], amt := "300 feet", scope := "Southeastern Alaska Area", quote := "You may fish with a rod" },
-        { kind := .prohibition, who := "person", what := "not fish from, on, or in fish ladder", scope := "Southeastern Alaska Area", quote := "You may not fish from, on," }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/13/vii", some 424⟩, rules := [{ kind := .prohibition, who := "person", what := "not accumulate Federal subsistence limits with State limits", exc := ["annual/seasonal accumulation not during same day"], scope := "Southeastern Alaska Area", quote := "You may not accumulate Federal subsistence" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/13/viii", some 425⟩, rules := [{ kind := .permission, who := "person", what := "retain incidental salmon, trout, char and report", scope := "Southeastern Alaska Area", quote := "they may be kept for subsistence" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/13/ix", some 426⟩, rules := [{ kind := .prohibition, who := "person", what := "not use nets in road-connected streams on specified islands", scope := "Wrangell, Mitkof, Sitka streams", quote := "Nets are prohibited in streams flowing" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/13/x", some 427⟩, rules := [{ kind := .prohibition, who := "person", what := "not possess subsistence and sport fish same day", scope := "Southeastern Alaska Area", quote := "You may not possess subsistence-taken and" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/13/xi", some 428⟩, rules := [{ kind := .effect, who := "sockeye harvest limits", what := "match adjacent State fisheries, or 10 possession/20 annual", amt := "10 possession; 20 annual", scope := "Southeastern Alaska Area", quote := "harvest limit for sockeye salmon is" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/13/xii", some 429⟩, rules := [{ kind := .prohibition, who := "all users", what := "not use nets in Sarkar River above bridge", scope := "Sarkar River above bridge", quote := "Sarkar River system above the bridge" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/13/xiii", some 430⟩, rules := [{ kind := .duty, who := "person", what := "possess household permit to take salmon; gear specifications", scope := "Stikine River mainstem", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/13/xiii/A", some 431⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/13/xiii/B", some 432⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/13/xiii/C", some 433⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/13/xiii/D", some 434⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/13/xiii/E", some 435⟩], quote := "You may take Chinook, sockeye, and" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/13/xiii/A", some 431⟩, rules := [{ kind := .effect, who := "Chinook season and limit", what := "May 15-June 20; 5 Chinook per household", when := "May 15 through June 20", amt := "5 Chinook", scope := "Stikine River", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/13/xiii", some 430⟩], quote := "You may take Chinook salmon from" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/13/xiii/B", some 432⟩, rules := [{ kind := .effect, who := "sockeye season and limit", what := "June 21-July 31; 40 sockeye per household", when := "June 21 through July 31", amt := "40 sockeye", scope := "Stikine River", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/13/xiii", some 430⟩], quote := "You may take sockeye salmon from" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/13/xiii/C", some 433⟩, rules := [{ kind := .effect, who := "coho season and limit", what := "August 1-October 1; 20 coho per household", when := "August 1 through October 1", amt := "20 coho", scope := "Stikine River", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/13/xiii", some 430⟩], quote := "You may take coho salmon from" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/13/xiii/D", some 434⟩, rules := [{ kind := .permission, who := "person", what := "retain and report incidental salmon taken under permit", scope := "Stikine River", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/13/xiii", some 430⟩], quote := "You may retain other salmon taken" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/13/xiii/E", some 435⟩, rules := [{ kind := .duty, who := "net user", what := "check fishing nets at least twice each day", scope := "Stikine River", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/13/xiii", some 430⟩], quote := "Fishing nets must be checked at" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/13/xiv", some 436⟩, rules := [{ kind := .effect, who := "coho salmon rules", what := "no closed season; 20 coho limit; specified gear", amt := "20 coho daily", scope := "Southeastern Alaska Area", quote := "You may take coho salmon with" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/13/xv", some 437⟩, rules := [{ kind := .effect, who := "pink/chum limits", what := "no harvest limits unless noted on harvest permit", scope := "Southeastern Alaska Area", quote := "there are no harvest limits for" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/13/xvi", some 438⟩, rules := [{ kind := .effect, who := "steelhead rules", what := "January 1-May 31; household limits 1 daily/2 annual", when := "January 1 through May 31", amt := "1 daily / 2 annual", scope := "Southeastern Alaska Area", quote := "Unless otherwise specified in this paragraph" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/13/xvii", some 439⟩, rules := [{ kind := .duty, who := "person", what := "obtain separate winter and spring permits for steelhead", scope := "Prince of Wales and Kosciusko", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/13/xvii/A", some 440⟩, ⟨UsLaw.Cfr.T43.«s51.27», "e/13/xvii/B", some 441⟩], quote := "You may take steelhead trout on" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/13/xvii/A", some 440⟩, rules := [{ kind := .effect, who := "winter steelhead season", what := "Dec 1-Feb 28/29; 2 fish household limit", when := "December 1 through last day of February", amt := "2 fish", scope := "Prince of Wales and Kosciusko", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/13/xvii", some 439⟩], quote := "The winter season is December 1" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/13/xvii/B", some 441⟩, rules := [{ kind := .effect, who := "spring steelhead season", what := "March 1-May 31; 5 fish household limit", when := "March 1 through May 31", amt := "5 fish", scope := "Prince of Wales and Kosciusko", refs := [⟨UsLaw.Cfr.T43.«s51.27», "e/13/xvii", some 439⟩], quote := "The spring season is March 1" },
-        { kind := .effect, who := "resident species limits", what := "20 Dolly/brook/grayling daily; 6 cutthroat/rainbow", amt := "20 daily; 6 cutthroat/rainbow", scope := "Southeastern Alaska Area", quote := "In addition to the requirement for" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/13/xvii/C", some 442⟩, rules := [{ kind := .effect, who := "grayling limit", what := "daily household harvest and possession limit 20 grayling", amt := "20 grayling", scope := "Southeastern Alaska Area", quote := "daily household harvest and possession limit" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/13/xvii/D", some 443⟩, rules := [{ kind := .effect, who := "trout limits", what := "household limit 6 daily and 12 possession", amt := "6 daily / 12 possession", scope := "Southeastern Alaska Area", quote := "daily household harvest limit is 6" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/13/xvii/E", some 444⟩, rules := [{ kind := .duty, who := "person", what := "use only a rod and reel", scope := "Southeastern Alaska Area resident species", quote := "You may use only a rod" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/13/xvii/F", some 445⟩, rules := [{ kind := .power, who := "Federal fisheries manager", what := "determine permit conditions and special protection systems", scope := "Southeastern Alaska Area resident species", quote := "The permit conditions and systems to" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/13/xix", some 446⟩, rules := [{ kind := .prohibition, who := "person", what := "not use seines or gillnets during July/August", when := "July and August", scope := "Klawock River drainage", quote := "Klawock River drainage is closed to" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/13/xx", some 447⟩, rules := [{ kind := .prohibition, who := "non-qualified users", what := "not harvest herring and herring spawn", scope := "Makhnati Island area Federal public waters", quote := "closed to the harvest of herring" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/13/xxi", some 448⟩, rules := [{ kind := .prohibition, who := "non-qualified users", what := "not harvest sockeye salmon", scope := "Neva Lake, Neva Creek, South Creek", quote := "Only federally qualified subsistence users may" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.27», "e/13/xxii", some 449⟩, rules := [{ kind := .prohibition, who := "non-qualified users", what := "not fish July 1 to July 31", when := "July 1 to July 31", scope := "Kah Sheets Creek Federal public waters", quote := "Kah Sheets Creek are closed from" }] }],
-    worded := [some 416, some 417, some 418, some 419, some 420, some 421, some 422, some 423, some 424, some 425, some 426, some 427, some 428, some 429, some 430, some 431, some 432, some 433, some 434, some 435, some 436, some 437, some 438, some 439, some 440, some 441, some 442, some 443, some 444, some 445, some 446, some 447, some 448, some 449] }
-
-noncomputable def c_s51_28 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s51.28»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "a", some 0⟩, rules := [{ kind := .effect, who := "shellfish regulations", what := "apply to subsistence taking of shellfish and parts", refs := [⟨UsLaw.Cfr.T43.«s51.28», "", none⟩], quote := "Regulations in this section apply to subsistence" },
-        { kind := .permission, who := "person", what := "take shellfish for subsistence uses", exc := ["restricted by this section"], quote := "You may take shellfish for subsistence uses" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "b/1", some 2⟩, rules := [{ kind := .effect, who := "harvest limit", what := "subsistence season limit and State limit not cumulative", quote := "are not cumulative. This means that if" },
-        { kind := .prohibition, who := "person", what := "take additional shellfish under State limit", cond := ["taken harvest limit under subsistence season"], quote := "you may not, after that, take any" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "b/2/i", some 4⟩, rules := [{ kind := .permission, who := "person", what := "use abalone iron to take shellfish", exc := ["otherwise provided in section or required permit"], quote := "may use the following legal types" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "b/2/ii", some 5⟩, rules := [{ kind := .permission, who := "person", what := "use diving gear to take shellfish", exc := ["otherwise provided in section or required permit"], quote := "may use the following legal types" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "b/2/iii", some 6⟩, rules := [{ kind := .permission, who := "person", what := "use grappling hook to take shellfish", exc := ["otherwise provided in section or required permit"], quote := "may use the following legal types" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "b/2/iv", some 7⟩, rules := [{ kind := .permission, who := "person", what := "use handline to take shellfish", exc := ["otherwise provided in section or required permit"], quote := "may use the following legal types" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "b/2/v", some 8⟩, rules := [{ kind := .permission, who := "person", what := "use hydraulic clam digger to take shellfish", exc := ["otherwise provided in section or required permit"], quote := "may use the following legal types" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "b/2/vi", some 9⟩, rules := [{ kind := .permission, who := "person", what := "use mechanical clam digger to take shellfish", exc := ["otherwise provided in section or required permit"], quote := "may use the following legal types" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "b/2/vii", some 10⟩, rules := [{ kind := .permission, who := "person", what := "use pot to take shellfish", exc := ["otherwise provided in section or required permit"], quote := "may use the following legal types" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "b/2/viii", some 11⟩, rules := [{ kind := .permission, who := "person", what := "use ring net to take shellfish", exc := ["otherwise provided in section or required permit"], quote := "may use the following legal types" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "b/2/ix", some 12⟩, rules := [{ kind := .permission, who := "person", what := "use scallop dredge to take shellfish", exc := ["otherwise provided in section or required permit"], quote := "may use the following legal types" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "b/2/x", some 13⟩, rules := [{ kind := .permission, who := "person", what := "use sea urchin rake to take shellfish", exc := ["otherwise provided in section or required permit"], quote := "may use the following legal types" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "b/2/xi", some 14⟩, rules := [{ kind := .permission, who := "person", what := "use shovel to take shellfish", exc := ["otherwise provided in section or required permit"], quote := "may use the following legal types" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "b/2/xii", some 15⟩, rules := [{ kind := .permission, who := "person", what := "use trawl to take shellfish", exc := ["otherwise provided in section or required permit"], quote := "may use the following legal types" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "b/3", some 16⟩, rules := [{ kind := .prohibition, who := "person", what := "buy or sell subsistence-taken shellfish, parts, or eggs", exc := ["otherwise specified"], quote := "prohibited from buying or selling subsistence-taken shellfish" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "b/4", some 17⟩, rules := [{ kind := .prohibition, who := "person", what := "use explosives and chemicals", exc := ["using chemical baits or lures"], quote := "You may not use explosives and chemicals" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "b/5", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "b/5/i", some 19⟩, rules := [{ kind := .duty, who := "person", what := "plainly and legibly inscribe initial, name, and address", exc := ["fishing through ice with inscribed stake substituted"], quote := "You must plainly and legibly inscribe your" },
-        { kind := .prohibition, who := "subsistence fishing gear", what := "display permanent ADF&G vessel license number", quote := "subsistence fishing gear may not display" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "b/5/ii", some 20⟩, rules := [{ kind := .duty, who := "person", what := "inscribe kegs or buoys with vessel name or USCG number", quote := "Kegs or buoys attached to subsistence crab" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "b/6", some 21⟩, rules := [{ kind := .duty, who := "pot owner or user", what := "comply with escape mechanism requirements", refs := [⟨UsLaw.Cfr.T43.«s51.27», "b/2", some 25⟩], quote := "Pots used for subsistence fishing must comply" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "b/7", some 22⟩, rules := [{ kind := .prohibition, who := "person", what := "mutilate or disfigure crab preventing size determination | until: processed or prepared for consumption", quote := "You may not mutilate or otherwise disfigure" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "c/1", some 24⟩, rules := [{ kind := .permission, who := "person", what := "take subsistence shellfish species under designated harvest permit", quote := "may be taken under a designated harvest" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "c/2", some 25⟩, rules := [{ kind := .permission, who := "Federally-qualified subsistence user", what := "designate another Federally-qualified user to take shellfish", quote := "you may designate another Federally-qualified subsistence" },
-        { kind := .duty, who := "designated fisherman", what := "obtain designated permit prior to harvesting shellfish", quote := "designated fisherman must obtain a designated harvest" },
-        { kind := .duty, who := "designated fisherman", what := "return completed harvest report", quote := "must return a completed harvest report" },
-        { kind := .permission, who := "designated fisherman", what := "harvest for any number of beneficiaries", amt := "max 2 harvest limits", quote := "designated fisherman may harvest for any number" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "c/3", some 26⟩, rules := [{ kind := .duty, who := "designated fisherman", what := "have valid designated harvest permit in possession", when := "taking, attempting to take, or transporting", quote := "The designated fisherman must have in possession" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "c/4", some 27⟩, rules := [{ kind := .prohibition, who := "person", what := "fish with more than one legal gear limit", quote := "You may not fish with more than" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "c/5", some 28⟩, rules := [{ kind := .prohibition, who := "person", what := "designate more than one person at one time", quote := "You may not designate more than one" },
-        { kind := .prohibition, who := "person", what := "personally take shellfish when designated fisherman is taking", quote := "You may not personally take or attempt" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "d", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "d/1", some 30⟩, rules := [{ kind := .prohibition, who := "person", what := "take shellfish in excess of permit limits", cond := ["subsistence shellfish permit required"], exc := ["different limit specified in this section"], quote := "You may not take shellfish for subsistence" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "d/2", some 31⟩, rules := [{ kind := .duty, who := "person", what := "obtain permit prior to subsistence fishing", cond := ["subsistence shellfish permit required"], quote := "You must obtain a permit prior to" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "d/3", some 32⟩, rules := [{ kind := .duty, who := "person", what := "have permit in possession and available for inspection", cond := ["subsistence shellfish permit required"], when := "taking or transporting species", quote := "You must have the permit in your" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "d/4", some 33⟩, rules := [{ kind := .power, who := "permit issuing authority", what := "designate species, numbers, time, area, and gear", cond := ["subsistence shellfish permit required"], quote := "The permit may designate the species and" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "d/5", some 34⟩, rules := [{ kind := .duty, who := "permit holder", what := "keep accurate daily records of catch", cond := ["specified on permit"], quote := "you must keep accurate daily records of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "d/6", some 35⟩, rules := [{ kind := .duty, who := "person", what := "complete and submit subsistence fishing reports", cond := ["subsistence shellfish permit required"], quote := "You must complete and submit subsistence fishing" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "d/7", some 36⟩, rules := [{ kind := .penalty, who := "permit holder", what := "ineligible for subsistence permit during following calendar year", cond := ["failed to comply with reporting requirements"], exc := ["failure due to loss, accident, sickness, unavoidable"], quote := "you are ineligible to receive a subsistence" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "e", some 37⟩, rules := [{ kind := .prohibition, who := "commercially licensed fishing vessel", what := "be used for subsistence take", when := "14 days before through 14 days after season", quote := "No fishing vessel which is commercially licensed" },
-        { kind := .permission, who := "commercial fisherman", what := "retain shellfish for own use from lawful catch", quote := "you may retain shellfish for your own" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "f", some 38⟩, rules := [{ kind := .prohibition, who := "person", what := "take or possess shellfish smaller than minimum size", quote := "You may not take or possess shellfish" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "g", some 39⟩, rules := [{ kind := .prohibition, who := "person", what := "possess, transport, give, receive, or barter shellfish", cond := ["taken in violation of Federal or State regulations"], quote := "You may not possess, transport, give," }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "h/1", some 41⟩, rules := [{ kind := .prohibition, who := "lodge, charter, or enterprise owner, operator, or employee", what := "furnish to client or guest subsistence shellfish", exc := ["taken with client gear, marked, consumed properly"], quote := "may not furnish to a client or" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "h/1/i", some 42⟩, rules := [{ kind := .other, who := "lodge, charter, or enterprise owner, operator, or employee", what := "gear deployed and retrieved by qualified client or guest", quote := "The shellfish has been taken with gear" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "h/1/ii", some 43⟩, rules := [{ kind := .other, who := "lodge, charter, or enterprise owner, operator, or employee", what := "gear marked with client's or guest's name and address", quote := "The gear has been marked with the" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "h/1/iii", some 44⟩, rules := [{ kind := .other, who := "lodge, charter, or enterprise owner, operator, or employee", what := "shellfish consumed by or in presence of client", quote := "The shellfish is to be consumed by" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "h/2", some 45⟩, rules := [{ kind := .prohibition, who := "charter vessel captain and crewmember", what := "deploy, set, or retrieve own gear", when := "vessel is being chartered", quote := "The captain and crewmembers of a charter" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "h/2/i", some 46⟩, rules := [{ kind := .effect, who := "marine waters", what := "no marine waters under Federal jurisdiction except Makhnati vicinity", scope := "Southeastern Alaska—Yakutat Area", refs := [⟨UsLaw.Cfr.T43.«s51.3», "b/5", some 11⟩], quote := "No marine waters are currently identified under" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "h/3/i", some 48⟩, rules := [{ kind := .permission, who := "person", what := "take shellfish for subsistence only as allowed", scope := "Cook Inlet Area", refs := [⟨UsLaw.Cfr.T43.«s51.28», "h/3/i", some 48⟩], quote := "You may take shellfish for subsistence purposes" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "h/3/ii", some 49⟩, rules := [{ kind := .prohibition, who := "person", what := "take king crab, Dungeness crab, or shrimp", scope := "Cook Inlet Area", quote := "You may not take king crab, Dungeness" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "h/3/iii", some 50⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "h/3/iii/A", some 51⟩, rules := [{ kind := .permission, who := "person", what := "take male Tanner crab", when := "July 15 through March 15", scope := "Cook Inlet Area", quote := "Male Tanner crab may be taken only" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "h/3/iii/B", some 52⟩, rules := [{ kind := .effect, who := "Tanner crab limit", what := "daily harvest and possession limit 5 male Tanner crabs", amt := "5 male crabs", scope := "Cook Inlet Area", quote := "daily harvest and possession limit is 5" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "h/3/iii/C", some 53⟩, rules := [{ kind := .prohibition, who := "person", what := "take or possess male Tanner crab under 5.5 inches", amt := "min 5.5 inches shell width", scope := "Cook Inlet Area", quote := "Only male Tanner crabs 5 1/2;" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "h/3/iii/D", some 54⟩, rules := [{ kind := .prohibition, who := "person", what := "use more than two pots per person or vessel", amt := "max 2 pots", scope := "Cook Inlet Area", quote := "No more than two pots per person" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "h/3/iv", some 55⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "h/3/iv/A", some 56⟩, rules := [{ kind := .effect, who := "littleneck clam limit", what := "daily limit 1,000, minimum size 1.5 inches length", amt := "1000 clams, min 1.5 inches", scope := "Cook Inlet Area", quote := "daily harvest and possession limit for littleneck" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "h/3/iv/B", some 57⟩, rules := [{ kind := .effect, who := "butter clam limit", what := "daily limit 700, minimum size 2.5 inches length", amt := "700 clams, min 2.5 inches", scope := "Cook Inlet Area", quote := "daily harvest and possession limit for butter" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "h/3/v", some 58⟩, rules := [{ kind := .effect, who := "other shellfish limit", what := "no harvest, possession, or size limits; open year-round", exc := ["otherwise specified in section"], scope := "Cook Inlet Area", quote := "no harvest, possession, or size limits" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "h/4/i", some 60⟩, rules := [{ kind := .prohibition, who := "person", what := "take crab for subsistence without ADF&G permit", scope := "Kodiak Area", quote := "take crab for subsistence purposes only under" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "h/4/ii", some 61⟩, rules := [{ kind := .duty, who := "commercial shrimp vessel operator", what := "obtain subsistence permit from ADF&G before shrimp fishing", cond := ["during closed season or within closed area"], scope := "Kodiak Area", quote := "operator of a commercially licensed and registered" },
-        { kind := .duty, who := "commercial shrimp vessel permit", what := "specify area and date vessel operator intends to fish", scope := "Kodiak Area", quote := "The permit must specify the area and" },
-        { kind := .prohibition, who := "commercial shrimp vessel operator", what := "possess over 500 pounds of shrimp aboard vessel", amt := "max 500 pounds", scope := "Kodiak Area", quote := "No more than 500 pounds (227" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "h/4/iii", some 62⟩, rules := [{ kind := .effect, who := "Dungeness crab limit", what := "daily limit 12 male crabs, min 6.5 inches", amt := "12 male crabs, min 6.5 inches", scope := "Kodiak Area", quote := "daily harvest and possession limit is 12" },
-        { kind := .prohibition, who := "person", what := "take Dungeness crab at 25 fathoms or more", when := "14 days before State commercial crab opening", scope := "Kodiak Area", quote := "Taking of Dungeness crab is prohibited in" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "h/4/iv", some 63⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "h/4/iv/A", some 64⟩, rules := [{ kind := .effect, who := "king crab limit", what := "annual limit 3 male crabs, min 7 inches", amt := "3 crabs, min 7 inches", scope := "Kodiak Area", quote := "annual limit is three crabs per household" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "h/4/iv/B", some 65⟩, rules := [{ kind := .duty, who := "person", what := "remove bait and secure doors open on unattended pots", cond := ["left unattended longer than 2 weeks"], scope := "Kodiak Area", quote := "All crab pots used for subsistence fishing" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "h/4/iv/C", some 66⟩, rules := [{ kind := .prohibition, who := "person", what := "use more than one crab pot for king crab", amt := "1 pot", scope := "Kodiak Area", quote := "You may only use one crab pot" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "h/4/iv/D", some 67⟩, rules := [{ kind := .permission, who := "person", what := "take king crab", when := "June 1 through January 31", scope := "Kodiak Area", quote := "You may take king crab only from" },
-        { kind := .prohibition, who := "person", what := "take king crab at 25 fathoms or deeper", when := "14 days before and after State commercial season", scope := "Kodiak Area", quote := "subsistence taking of king crab is prohibited" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "h/4/iv/E", some 68⟩, rules := [{ kind := .effect, who := "designated waters", what := "closed to king crab harvest except by qualified users", scope := "Kodiak Area", quote := "closed to the harvest of king crab except" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "h/4/v", some 69⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "h/4/v/A", some 70⟩, rules := [{ kind := .prohibition, who := "person", what := "use more than five crab pots for Tanner crab", amt := "max 5 pots", scope := "Kodiak Area", quote := "You may not use more than five" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "h/4/v/B", some 71⟩, rules := [{ kind := .prohibition, who := "person", what := "take Tanner crab at 25 fathoms or deeper", when := "14 days before State commercial crab opening", scope := "Kodiak Area", quote := "may not take Tanner crab in waters" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "h/4/v/C", some 72⟩, rules := [{ kind := .effect, who := "Tanner crab limit", what := "daily limit 12 male crabs, min 5.5 inches", amt := "12 male crabs, min 5.5 inches", scope := "Kodiak Area", quote := "daily harvest and possession limit per person" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "h/5/i", some 74⟩, rules := [{ kind := .duty, who := "commercial shrimp vessel operator", what := "obtain permit from ADF&G before subsistence shrimp fishing", cond := ["during closed commercial season or closed area"], scope := "Alaska Peninsula—Aleutian Islands Area", quote := "operator of a commercially licensed and registered" },
-        { kind := .duty, who := "commercial shrimp vessel permit", what := "specify area and date vessel operator intends to fish", scope := "Alaska Peninsula—Aleutian Islands Area", quote := "permit must specify the area and the" },
-        { kind := .prohibition, who := "commercial shrimp vessel operator", what := "possess over 500 pounds of shrimp aboard vessel", amt := "max 500 pounds", scope := "Alaska Peninsula—Aleutian Islands Area", quote := "no more than 500 pounds (227" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "h/5/ii", some 75⟩, rules := [{ kind := .effect, who := "Dungeness crab limit", what := "daily limit 12 male crabs, min 5.5 inches", amt := "12 male crabs, min 5.5 inches", scope := "Alaska Peninsula—Aleutian Islands Area", quote := "daily harvest and possession limit is 12" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "h/5/iii", some 76⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "h/5/iii/A", some 77⟩, rules := [{ kind := .effect, who := "king crab limit", what := "daily limit 6 male crabs, min 6.5 inches", amt := "6 male crabs, min 6.5 inches", scope := "Alaska Peninsula—Aleutian Islands Area", quote := "daily harvest and possession limit is six" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "h/5/iii/B", some 78⟩, rules := [{ kind := .duty, who := "person", what := "remove bait and secure doors open on unattended pots", cond := ["left unattended longer than 2 weeks"], scope := "Alaska Peninsula—Aleutian Islands Area", quote := "All crab pots used for subsistence fishing" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "h/5/iii/C", some 79⟩, rules := [{ kind := .permission, who := "person", what := "take king crabs", when := "June 1 through January 31", scope := "Alaska Peninsula—Aleutian Islands Area", quote := "You may take crabs only from June" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "h/5/iv", some 80⟩, rules := [{ kind := .effect, who := "Tanner crab limit", what := "daily limit 12 male crabs, min 5.5 inches", amt := "12 male crabs, min 5.5 inches", scope := "Alaska Peninsula—Aleutian Islands Area", quote := "daily harvest and possession limit is 12" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "h/6/i", some 82⟩, rules := [{ kind := .prohibition, who := "person", what := "take shellfish other than by shovel, jigging, pots, net", scope := "Bering Sea Area north of Cape Newenham", quote := "shellfish may only be taken by shovel" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "h/6/ii", some 83⟩, rules := [{ kind := .duty, who := "commercial shrimp vessel operator", what := "obtain permit from ADF&G prior to subsistence shrimp fishing", cond := ["during closed commercial season or closed area"], scope := "Bering Sea Area", quote := "operator of a commercially licensed and registered" },
-        { kind := .duty, who := "commercial shrimp vessel permit", what := "specify area and date vessel operator intends to fish", scope := "Bering Sea Area", quote := "permit must specify the area and the" },
-        { kind := .prohibition, who := "commercial shrimp vessel operator", what := "possess over 500 pounds of shrimp aboard vessel", amt := "max 500 pounds", scope := "Bering Sea Area", quote := "no more than 500 pounds (227" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "h/6/iii", some 84⟩, rules := [{ kind := .effect, who := "Dungeness crab limit", what := "daily limit 12 male Dungeness crabs per person", amt := "12 male crabs", scope := "Bering Sea Area south of 60° N", quote := "daily harvest and possession limit is 12" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "h/6/iv", some 85⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "h/6/iv/A", some 86⟩, rules := [{ kind := .effect, who := "king crab limit", what := "daily limit 6 male king crabs per person", amt := "6 male crabs", scope := "Bering Sea Area south of 60° N", quote := "daily harvest and possession limit is six" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "h/6/iv/B", some 87⟩, rules := [{ kind := .duty, who := "person", what := "remove bait and secure doors open on unattended pots", cond := ["left unattended longer than 2 weeks"], scope := "Bering Sea Area", quote := "All crab pots used for subsistence fishing" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "h/6/iv/C", some 88⟩, rules := [{ kind := .permission, who := "person", what := "take king crab", when := "June 1 through January 31", scope := "Bering Sea Area south of 60° N", quote := "you may take crab only from June" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "h/6/iv/D", some 89⟩, rules := [{ kind := .duty, who := "person", what := "have a subsistence permit", scope := "Norton Sound Section of Northern District", quote := "you must have a subsistence permit" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.28», "h/6/v", some 90⟩, rules := [{ kind := .effect, who := "Tanner crab limit", what := "daily harvest and possession limit 12 male Tanner crabs", amt := "12 male crabs", scope := "Bering Sea Area south of 60° N", quote := "daily harvest and possession limit is 12" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 41, some 42, some 43, some 44, some 45, some 46, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 82, some 83, some 84, some 85, some 86, some 87, some 88, some 89, some 90] }
-
-noncomputable def c_s51_3 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s51.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s51.3», "a", some 0⟩, rules := [{ kind := .purpose, who := "regulations in this part", what := "implement Title VIII of ANILCA for fish and wildlife taking", scope := "Alaska public land", quote := "implement the provisions of Title VIII" },
-        { kind := .prohibition, who := "anyone", what := "not engage in subsistence uses under these regulations", scope := "specified national parks", quote := "do not permit subsistence uses" },
-        { kind := .effect, who := "regulations in this part", what := "do not supersede agency-specific regulations", quote := "do not supersede agency-specific regulations" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.3», "b", some 1⟩, rules := [{ kind := .effect, who := "regulations in this part", what := "apply on specified public lands, inland waters, and marine waters", quote := "apply on all public lands" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.3», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.3», "b/1/i", some 3⟩, rules := [{ kind := .effect, who := "Karluk Subunit submerged land and water", what := "included in Alaska Maritime National Wildlife Refuge applicability", quote := "All of the submerged land and" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.3», "b/1/ii", some 4⟩, rules := [{ kind := .effect, who := "Womens Bay Subunit submerged land and water", what := "included in Alaska Maritime National Wildlife Refuge applicability", quote := "All of the submerged land and" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.3», "b/1/iii", some 5⟩, rules := [{ kind := .effect, who := "Afognak Island Subunit submerged lands and waters", what := "included in Alaska Maritime National Wildlife Refuge applicability", quote := "All submerged lands and waters" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.3», "b/1/iv", some 6⟩, rules := [{ kind := .effect, who := "Simeonof Subunit submerged land and adjacent waters", what := "included in Alaska Maritime National Wildlife Refuge applicability", quote := "All of the submerged land and" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.3», "b/1/v", some 7⟩, rules := [{ kind := .effect, who := "Semidi Subunit submerged land and adjacent waters", what := "included in Alaska Maritime National Wildlife Refuge applicability", quote := "All of the submerged land and" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.3», "b/2", some 8⟩, rules := [{ kind := .effect, who := "specified waters shoreward of extreme low water", what := "included in Arctic National Wildlife Refuge applicability", quote := "including those waters shoreward of the" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.3», "b/3", some 9⟩, rules := [{ kind := .effect, who := "specified waters shoreward of Colville River line", what := "included in National Petroleum Reserve in Alaska applicability", quote := "including those waters shoreward of a" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.3», "b/4", some 10⟩, rules := [{ kind := .effect, who := "Nunivak Island submerged land and adjacent waters", what := "included in Yukon Delta National Wildlife Refuge applicability", quote := "including Nunivak Island: the submerged" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.3», "b/5", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.3», "b/5/i", some 12⟩, rules := [{ kind := .effect, who := "Makhnati Island Area land and waters", what := "included in Southeastern Alaska applicability", quote := "Land and waters beginning at the" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.3», "b/5/ii", some 13⟩, rules := [{ kind := .effect, who := "Tongass National Forest areas in Table 1", what := "included in Southeastern Alaska applicability", quote := "Tongass National Forest: Table 1" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.3», "c", some 14⟩, rules := [{ kind := .effect, who := "regulations in this part", what := "apply on specified public and inland waters", scope := "specified Alaska conservation units", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.3», "d", some 15⟩, rules := [{ kind := .effect, who := "regulations in this part", what := "apply on all other public lands and non-navigable waters", exc := ["closed military, Coast Guard, or FAA lands"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.3», "e", some 16⟩, rules := [{ kind := .other, who := "public lands described in paragraphs (b) and (c)", what := "remain subject to change through rulemaking pending title review", refs := [⟨UsLaw.Cfr.T43.«s51.3», "c", some 14⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s51_4 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s51.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s51.4», "", none⟩, rules := [{ kind := .definition, who := "Agency", what := "subunit of a cabinet-level Department with public land management authority", quote := "" },
-        { kind := .definition, who := "ANILCA", what := "Alaska National Interest Lands Conservation Act, Public Law 96-487", quote := "" },
-        { kind := .definition, who := "Area, District, Subdistrict, and Section", what := "geographical area defined in Title 5 of Alaska Administrative Code", quote := "" },
-        { kind := .definition, who := "Barter", what := "exchange of subsistence-taken fish or wildlife for other items", cond := ["exchange is limited and noncommercial"], quote := "" },
-        { kind := .definition, who := "Board", what := "Federal Subsistence Board described in § 51.10", refs := [⟨UsLaw.Cfr.T43.«s51.10», "", none⟩], quote := "" },
-        { kind := .definition, who := "Commissions", what := "Subsistence Resource Commissions established under section 808 of ANILCA", quote := "" },
-        { kind := .definition, who := "Conservation of healthy populations of fish and wildlife", what := "maintenance of fish and wildlife resources assuring stable populations", quote := "" },
-        { kind := .definition, who := "Customary trade", what := "exchange for cash of regulated fish and wildlife resources", exc := ["trade constitutes significant commercial enterprise"], quote := "" },
-        { kind := .definition, who := "Customary and traditional use", what := "long-established, consistent pattern of use transmitted across generations", quote := "" },
-        { kind := .definition, who := "FACA", what := "Federal Advisory Committee Act, Public Law 92-463", quote := "" },
-        { kind := .definition, who := "Family", what := "persons related by blood, marriage, adoption, or permanent household members", quote := "" },
-        { kind := .definition, who := "Federal Advisory Committees or Federal Advisory Committee", what := "Federal Local Advisory Committees described in § 51.12", refs := [⟨UsLaw.Cfr.T43.«s51.12», "", none⟩], quote := "" },
-        { kind := .definition, who := "Federal lands", what := "lands, waters, and interests titled in the United States", quote := "" },
-        { kind := .definition, who := "Fish and wildlife", what := "any member of the animal kingdom and parts thereof", quote := "" },
-        { kind := .definition, who := "Game Management Unit or GMU", what := "one of 26 areas listed in Alaska hunting regulations", quote := "" },
-        { kind := .definition, who := "Inland Waters", what := "waters landward of mean high tide or upstream across river mouths", quote := "" },
-        { kind := .definition, who := "Marine Waters", what := "waters seaward of mean high tide or seaward across river mouths", quote := "" },
-        { kind := .definition, who := "Person", what := "individual, excluding corporations, companies, partnerships, and other entities", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.4», "1", some 0⟩, rules := [{ kind := .definition, who := "Public lands or public land", what := "Federal lands in Alaska", exc := ["1/i", "1/ii", "1/iii"], refs := [⟨UsLaw.Cfr.T43.«s51.4», "1/i", some 1⟩, ⟨UsLaw.Cfr.T43.«s51.4», "1/ii", some 2⟩, ⟨UsLaw.Cfr.T43.«s51.4», "1/iii", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.4», "1/i", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.4», "1/ii", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.4», "1/iii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.4», "2", some 4⟩, rules := [{ kind := .effect, who := "Federal lands within boundaries of specified conservation units", what := "treated as public lands until conveyed or interim conveyed", refs := [⟨UsLaw.Cfr.T43.«s51.4», "1/i", some 1⟩, ⟨UsLaw.Cfr.T43.«s51.4», "1/ii", some 2⟩, ⟨UsLaw.Cfr.T43.«s51.4», "1/iii", some 3⟩], quote := "" },
-        { kind := .definition, who := "Regional Councils or Regional Council", what := "Regional Advisory Councils described in § 51.11", refs := [⟨UsLaw.Cfr.T43.«s51.11», "", none⟩], quote := "" },
-        { kind := .definition, who := "Reserved water right(s)", what := "Federal right to use unappropriated appurtenant water for reservation purposes", quote := "" },
-        { kind := .definition, who := "Resident", what := "person whose primary, permanent home for previous 12 months was Alaska", quote := "" },
-        { kind := .definition, who := "Rural", what := "community or area determined by Board under § 51.15", refs := [⟨UsLaw.Cfr.T43.«s51.15», "", none⟩], quote := "" },
-        { kind := .definition, who := "Secretary", what := "Secretary of the Interior, or Secretary of Agriculture for National Forests", quote := "" },
-        { kind := .definition, who := "State", what := "State of Alaska", quote := "" },
-        { kind := .definition, who := "Subsistence uses", what := "customary and traditional uses by rural Alaska residents of renewable resources", quote := "" },
-        { kind := .definition, who := "Take or taking", what := "to pursue, hunt, shoot, trap, net, capture, collect, or kill", quote := "" },
-        { kind := .definition, who := "Year", what := "calendar year unless another year is specified", quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s51_5 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s51.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s51.5», "a", some 0⟩, rules := [{ kind := .permission, who := "person", what := "take fish and wildlife on public lands for subsistence uses", cond := ["Alaska resident of rural area or community"], refs := [⟨UsLaw.Cfr.T43.«s51.23», "", none⟩], quote := "" },
-        { kind := .prohibition, who := "non-Alaska resident or non-rural resident", what := "take fish or wildlife on public lands for subsistence uses", refs := [⟨UsLaw.Cfr.T43.«s51.23», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.5», "b", some 1⟩, rules := [{ kind := .permission, who := "rural resident designated by Board", what := "take determined stock or population on public lands for subsistence", refs := [⟨UsLaw.Cfr.T43.«s51.24», "", none⟩], quote := "" },
-        { kind := .prohibition, who := "person not living in designated area", what := "take fish or wildlife from determined population or stock", refs := [⟨UsLaw.Cfr.T43.«s51.24», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.5», "c", some 2⟩, rules := [{ kind := .permission, who := "rural Alaska resident", what := "harvest from stock or population with no customary and traditional determination", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.5», "d", some 3⟩, rules := [{ kind := .power, who := "National Park Service", what := "regulate eligibility of individuals for subsistence uses on Park Service lands", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s51_6 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s51.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s51.6», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.6», "a/1", some 1⟩, rules := [{ kind := .duty, who := "subsistence taker of fish and wildlife", what := "possess valid Alaska resident hunting and trapping licenses", exc := ["Federal licenses required", "provided in subpart D"], refs := [⟨UsLaw.Cfr.T43.«s51.6», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.6», "a/2", some 2⟩, rules := [{ kind := .duty, who := "subsistence taker of fish and wildlife", what := "possess and comply with pertinent required Federal permits", refs := [⟨UsLaw.Cfr.T43.«s51.6», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.6», "a/3", some 3⟩, rules := [{ kind := .duty, who := "subsistence taker of fish and wildlife", what := "possess and comply with required State permits, harvest tickets, or tags", exc := ["superseded by subpart D"], refs := [⟨UsLaw.Cfr.T43.«s51.6», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.6», "b", some 4⟩, rules := [{ kind := .right, who := "person old enough to reasonably harvest species", what := "receive permit or designate someone under Federal Designated Harvester Permit", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.6», "c", some 5⟩, rules := [{ kind := .duty, who := "permit holder taking fish and wildlife", what := "possess permit during taking and comply with permit and regulatory requirements", quote := "" },
-        { kind := .duty, who := "permit holder", what := "produce required licenses, permits, tickets, tags, or documents upon request", quote := "" },
-        { kind := .duty, who := "person taking fish and wildlife under this part", what := "allow law enforcement agents to inspect apparatus or fish and wildlife", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.6», "d", some 6⟩, rules := [{ kind := .duty, who := "harvester", what := "validate required harvest documents before removing kill from harvest site", quote := "" },
-        { kind := .duty, who := "harvester", what := "comply with all reporting provisions in subpart D of this part", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.6», "e", some 7⟩, rules := [{ kind := .duty, who := "person taking under community harvest system", what := "report harvest activity per subpart D and applicable permit conditions", quote := "" },
-        { kind := .other, who := "community harvests", what := "reviewed annually under regulations in subpart D of this part", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.6», "f", some 8⟩, rules := [{ kind := .prohibition, who := "person", what := "make fraudulent application for licenses, permits, tickets, tags, or falsify reports", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s51_7 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s51.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s51.7», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "use fish or wildlife or parts taken under this part", exc := ["provided for in this part"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.7», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "exchange in customary trade or sell taken fish, wildlife, or parts", exc := ["provided for in this part"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s51.7», "c", some 2⟩, rules := [{ kind := .permission, who := "person", what := "barter fish or wildlife or parts taken under this part", exc := ["restricted under § 51.25, § 51.26, § 51.27, or § 51.28"], refs := [⟨UsLaw.Cfr.T43.«s51.25», "", none⟩, ⟨UsLaw.Cfr.T43.«s51.26», "", none⟩, ⟨UsLaw.Cfr.T43.«s51.27», "", none⟩, ⟨UsLaw.Cfr.T43.«s51.28», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s51_8 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s51.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s51.8», "", none⟩, rules := [{ kind := .penalty, who := "person convicted of violating this part or 36 CFR part 242", what := "fine or imprisonment under penalty provisions of applicable public land", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s51_9 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s51.9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s51.9», "", none⟩, rules := [{ kind := .prohibition, who := "Federal agency", what := "conduct or sponsor information collection lacking valid OMB control number", quote := "" },
-        { kind := .exemption, who := "person", what := "need not respond to information collection lacking valid OMB control number", quote := "" },
-        { kind := .procedure, who := "commenter", what := "direct burden estimate comments to Departmental Information Collection Clearance Officer", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s1601_0_1 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s1601.0-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s1601.0-1», "", none⟩, rules := [{ kind := .purpose, who := "BLM", what := "establish process for resource management plans for public lands", quote := "The purpose of this subpart is" }] }],
-    worded := [none] }
-
-noncomputable def c_s1601_0_2 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s1601.0-2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s1601.0-2», "", none⟩, rules := [{ kind := .purpose, who := "BLM", what := "maximize resource values through multiple use management", quote := "The objective of resource management planning" }] }],
-    worded := [none] }
-
-noncomputable def c_s1601_0_3 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s1601.0-3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s1601.0-3», "", none⟩, rules := [{ kind := .other, who := "BLM", what := "identify statutory authorities for planning regulations", quote := "These regulations are issued under the authority" }] }],
-    worded := [none] }
-
-noncomputable def c_s1601_0_4 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s1601.0-4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s1601.0-4», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary and Director", what := "provide national level planning policy and procedural guidance", quote := "National level policy and procedure guidance" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1601.0-4», "b", some 1⟩, rules := [{ kind := .duty, who := "State Directors", what := "provide quality control, plan approval, guidance, and filings", quote := "State Directors will provide quality control" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1601.0-4», "c", some 2⟩, rules := [{ kind := .duty, who := "Field Managers", what := "prepare resource management plans, amendments, revisions, and EISs", quote := "Field Managers will prepare resource management" },
-        { kind := .duty, who := "State Directors", what := "approve resource management plans, amendments, revisions, and EISs", quote := "State Directors must approve these documents." }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s1601_0_5 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s1601.0-5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s1601.0-5», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1601.0-5», "a", some 0⟩, rules := [{ kind := .definition, who := "Areas of Critical Environmental Concern or ACEC", what := "public land areas requiring special management attention", quote := "Areas of Critical Environmental Concern or ACEC" },
-        { kind := .effect, who := "identification of potential ACEC", what := "not change management or use of public lands", quote := "identification of a potential ACEC shall not" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1601.0-5», "b", some 1⟩, rules := [{ kind := .definition, who := "Conformity or conformance", what := "action provided for in or consistent with plan", quote := "Conformity or conformance means that a" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1601.0-5», "c", some 2⟩, rules := [{ kind := .definition, who := "Consistent", what := "adhering to terms and decisions of approved plans", quote := "Consistent means that the Bureau of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1601.0-5», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1601.0-5», "d/1", some 4⟩, rules := [{ kind := .definition, who := "Eligible cooperating agency", what := "qualified Federal agency other than a lead agency", refs := [⟨UsLaw.Cfr.T43.«s1601.0-5», "d", some 3⟩], quote := "A Federal agency other than a" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1601.0-5», "d/2", some 5⟩, rules := [{ kind := .definition, who := "Eligible cooperating agency", what := "qualified Indian tribe, state agency, or local government", refs := [⟨UsLaw.Cfr.T43.«s1601.0-5», "d", some 3⟩], quote := "A federally recognized Indian tribe, a" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1601.0-5», "e", some 6⟩, rules := [{ kind := .definition, who := "Cooperating agency", what := "eligible governmental entity with written BLM agreement", quote := "Cooperating agency means an eligible governmental" },
-        { kind := .duty, who := "BLM and cooperating agency", what := "work together under terms of written agreement", quote := "BLM and the cooperating agency will" },
-        { kind := .permission, who := "cooperating agencies", what := "participate in BLM planning process as feasible", quote := "Cooperating agencies will participate in the" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1601.0-5», "f", some 7⟩, rules := [{ kind := .definition, who := "Field Manager", what := "BLM employee titled Field Manager or District Manager", quote := "Field Manager means a BLM employee" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1601.0-5», "g", some 8⟩, rules := [{ kind := .definition, who := "Guidance", what := "written communication transmitting objectives or direction for plan preparation", quote := "Guidance means any type of written" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1601.0-5», "h", some 9⟩, rules := [{ kind := .definition, who := "Local government", what := "political subdivision or general purpose unit with authority", quote := "Local government means any political subdivision" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1601.0-5», "i", some 10⟩, rules := [{ kind := .definition, who := "Multiple use", what := "managing public land resources for balanced, sustained uses", quote := "Multiple use means the management of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1601.0-5», "j", some 11⟩, rules := [{ kind := .definition, who := "Officially approved and adopted resource related plans", what := "plans approved under legal authority having State effect", quote := "Officially approved and adopted resource related" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1601.0-5», "k", some 12⟩, rules := [{ kind := .definition, who := "Public", what := "affected or interested individuals, entities, and government officials", quote := "Public means affected or interested individuals" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1601.0-5», "l", some 13⟩, rules := [{ kind := .definition, who := "Public lands", what := "United States land administered by BLM, with exceptions", quote := "Public lands means any lands or" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1601.0-5», "m", some 14⟩, rules := [{ kind := .definition, who := "Resource area or field office", what := "geographic portion of BLM district for planning", quote := "Resource area or field office means" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1601.0-5», "n", some 15⟩, rules := [{ kind := .definition, who := "Resource management plan", what := "land use plan establishing resource allocations and decisions", refs := [⟨UsLaw.Cfr.T43.«s1601.0-5», "n/1", some 16⟩, ⟨UsLaw.Cfr.T43.«s1601.0-5», "n/2", some 17⟩, ⟨UsLaw.Cfr.T43.«s1601.0-5», "n/3", some 18⟩, ⟨UsLaw.Cfr.T43.«s1601.0-5», "n/4", some 19⟩, ⟨UsLaw.Cfr.T43.«s1601.0-5», "n/5", some 20⟩, ⟨UsLaw.Cfr.T43.«s1601.0-5», "n/6", some 21⟩, ⟨UsLaw.Cfr.T43.«s1601.0-5», "n/7", some 22⟩, ⟨UsLaw.Cfr.T43.«s1601.0-5», "n/8", some 23⟩], quote := "Resource management plan means a land" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1601.0-5», "n/1", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1601.0-5», "n/2", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1601.0-5», "n/3", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1601.0-5», "n/4", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1601.0-5», "n/5", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1601.0-5», "n/6", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1601.0-5», "n/7", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1601.0-5», "n/8", some 23⟩, rules := [{ kind := .effect, who := "Resource management plan", what := "not constitute final implementation decision requiring further actions", refs := [⟨UsLaw.Cfr.T43.«s1601.0-5», "n", some 15⟩], quote := "It is not a final implementation" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
-
-noncomputable def c_s1601_0_6 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s1601.0-6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s1601.0-6», "", none⟩, rules := [{ kind := .effect, who := "plan approval", what := "be considered major Federal action significantly affecting environment", quote := "Approval of a resource management plan" },
-        { kind := .duty, who := "BLM", what := "accomplish environmental analysis as part of planning process", quote := "environmental analysis of alternatives and the" },
-        { kind := .duty, who := "BLM", what := "publish proposed plan and EIS in single document", cond := ["possible"], quote := "wherever possible, the proposed plan and" }] }],
-    worded := [none] }
-
-noncomputable def c_s1601_0_7 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s1601.0-7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s1601.0-7», "a", some 0⟩, rules := [{ kind := .effect, who := "regulations", what := "apply to all public lands", quote := "These regulations apply to all public" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1601.0-7», "b", some 1⟩, rules := [{ kind := .effect, who := "regulations", what := "govern resource management plans for mineral-only public lands", quote := "These regulations also govern the preparation" }] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.2-2», "a", some 0⟩, rules := [{ kind := .power, who := "authorized officer", what := "issue minimum impact permit without notice of realty action", quote := "authorized officer may, without publication" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.2-2», "b", some 1⟩, rules := [{ kind := .effect, who := "permit decision", what := "takes effect immediately upon execution", quote := "take effect immediately upon execution" },
+        { kind := .right, who := "adversely affected person", what := "appeal permit decision to Board of Land Appeals", quote := "may appeal to the Board of" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s1601_0_8 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s1601.0-8»,
+noncomputable def c_s2920_2_3 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2920.2-3»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s1601.0-8», "", none⟩, rules := [{ kind := .duty, who := "BLM", what := "provide for public involvement in plan development", quote := "resource management plans will provide for" },
-        { kind := .duty, who := "BLM", what := "follow section 202 principles of FLPMA", quote := "shall be consistent with the principles" },
-        { kind := .duty, who := "BLM", what := "consider impacts on local economies and nearby lands", quote := "Additionally, the impact on local economies" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.2-3», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "submit land use authorization proposal in writing", refs := [⟨UsLaw.Cfr.T43.«s2920.2-2», "", none⟩], quote := "shall be submitted in writing to" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.2-3», "b", some 1⟩, rules := [{ kind := .effect, who := "proposal submission", what := "conveys no right to use public lands", quote := "gives no right to use the" }] }],
+    worded := [some 0, some 1] }
 
-noncomputable def c_s1610_1 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s1610.1»,
+noncomputable def c_s2920_2_4 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2920.2-4»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.1», "a", some 0⟩, rules := [{ kind := .permission, who := "Director and State Director", what := "provide guidance for resource management plans", quote := "Guidance for preparation and amendment of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.1», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.1», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.1», "a/3", some 3⟩, rules := [{ kind := .duty, who := "State Director", what := "reconsider guidance if found inappropriate during planning", quote := "Such guidance shall be reconsidered by" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.1», "b", some 4⟩, rules := [{ kind := .duty, who := "BLM", what := "prepare and maintain plan on field office basis", exc := ["State Director authorizes more appropriate area"], quote := "resource management plan shall be prepared" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.1», "c", some 5⟩, rules := [{ kind := .duty, who := "BLM", what := "use interdisciplinary approach in resource management planning", quote := "An interdisciplinary approach shall be used" },
-        { kind := .power, who := "Field Manager", what := "use BLM staff, consultants, contractors, or advisors", quote := "Field Manager may use any necessary" }] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.2-4», "a", some 0⟩, rules := [{ kind := .duty, who := "proponent", what := "include project description in land use proposal", quote := "Proposals for a land use authorization" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.2-4», "a/1", some 1⟩, rules := [{ kind := .duty, who := "proponent", what := "include details of proposed uses and activities", quote := "Details of the proposed uses and" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.2-4», "a/2", some 2⟩, rules := [{ kind := .duty, who := "proponent", what := "describe facilities, access needs, and special easements", quote := "description of all facilities for which" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.2-4», "a/3", some 3⟩, rules := [{ kind := .duty, who := "proponent", what := "include map and legal description of project locations", quote := "map of sufficient scale to allow" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.2-4», "a/4", some 4⟩, rules := [{ kind := .duty, who := "proponent", what := "include construction schedule for facilities", quote := "schedule for construction of any facilities" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.2-4», "b", some 5⟩, rules := [{ kind := .duty, who := "proponent", what := "include name, legal mailing address, and telephone number", quote := "proposal shall include the name, legal" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s1610_2 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s1610.2»,
+noncomputable def c_s2920_2_5 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2920.2-5»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.2», "a", some 0⟩, rules := [{ kind := .duty, who := "BLM", what := "provide public participation and notice of planning activities", quote := "public shall be provided opportunities to meaningfully" },
-        { kind := .duty, who := "BLM", what := "conform public involvement to NEPA requirements", quote := "shall conform to the requirements of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.2», "b", some 1⟩, rules := [{ kind := .duty, who := "Director", what := "publish planning schedule early in each fiscal year", when := "early in each fiscal year", quote := "Director shall, early in each fiscal" },
-        { kind := .duty, who := "Director", what := "call for comments on projected new planning starts", quote := "notice shall call for public comments" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.2», "c", some 2⟩, rules := [{ kind := .duty, who := "BLM", what := "publish notice in Federal Register and local media", when := "starting to prepare, amend, or revise", quote := "will begin the process by publishing" },
-        { kind := .power, who := "Field Manager", what := "decide whether to publish notice in adjoining States", quote := "Field Manager may also decide if" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.2», "c/1", some 3⟩, rules := [{ kind := .duty, who := "BLM", what := "include description of proposed planning action in notice", refs := [⟨UsLaw.Cfr.T43.«s1610.2», "c", some 2⟩], quote := "Description of the proposed planning action" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.2», "c/2", some 4⟩, rules := [{ kind := .duty, who := "BLM", what := "include identification of geographic area in notice", refs := [⟨UsLaw.Cfr.T43.«s1610.2», "c", some 2⟩], quote := "Identification of the geographic area for" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.2», "c/3", some 5⟩, rules := [{ kind := .duty, who := "BLM", what := "include general types of issues anticipated in notice", refs := [⟨UsLaw.Cfr.T43.«s1610.2», "c", some 2⟩], quote := "general types of issues anticipated" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.2», "c/4", some 6⟩, rules := [{ kind := .duty, who := "BLM", what := "include disciplines to be represented in notice", refs := [⟨UsLaw.Cfr.T43.«s1610.2», "c", some 2⟩], quote := "disciplines to be represented and used" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.2», "c/5", some 7⟩, rules := [{ kind := .duty, who := "BLM", what := "include kind and extent of public participation in notice", refs := [⟨UsLaw.Cfr.T43.«s1610.2», "c", some 2⟩], quote := "kind and extent of public participation" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.2», "c/6", some 8⟩, rules := [{ kind := .duty, who := "BLM", what := "include scheduled or anticipated gatherings in notice", refs := [⟨UsLaw.Cfr.T43.«s1610.2», "c", some 2⟩], quote := "times, dates and locations scheduled or" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.2», "c/7", some 9⟩, rules := [{ kind := .duty, who := "BLM", what := "include contact info of BLM official in notice", refs := [⟨UsLaw.Cfr.T43.«s1610.2», "c", some 2⟩], quote := "name, title, address and telephone number" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.2», "c/8", some 10⟩, rules := [{ kind := .duty, who := "BLM", what := "include location and availability of documents in notice", refs := [⟨UsLaw.Cfr.T43.«s1610.2», "c", some 2⟩], quote := "location and availability of documents relevant" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.2», "d", some 11⟩, rules := [{ kind := .duty, who := "Field Manager", what := "maintain list of interested or affected persons and notify", quote := "shall be maintained by the Field" },
-        { kind := .right, who := "individuals or groups", what := "ask to be placed on notification list", quote := "Individuals or groups may ask to" },
-        { kind := .duty, who := "BLM", what := "document public participation activities with record or summary", quote := "shall be documented by a record" },
-        { kind := .duty, who := "BLM", what := "make documentation and attendee list available for 30 days", amt := "30 days", quote := "open for 30 days to any" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.2», "e", some 12⟩, rules := [{ kind := .duty, who := "BLM", what := "provide at least 15 days notice for public activities", amt := "15 days", quote := "At least 15 days' public notice" },
-        { kind := .duty, who := "BLM", what := "provide at least 30 days for response to comments", amt := "30 calendar days", quote := "provide for at least 30 calendar" },
-        { kind := .duty, who := "BLM", what := "provide 90 days for review of draft plan and EIS", when := "EPA publishes notice in Federal Register", amt := "90 days", quote := "Ninety days shall be provided for" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.2», "f", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.2», "f/1", some 14⟩, rules := [{ kind := .duty, who := "BLM", what := "provide general notice at outset inviting participation", refs := [⟨UsLaw.Cfr.T43.«s1610.2», "c", some 2⟩, ⟨UsLaw.Cfr.T43.«s1610.4-1», "", none⟩], quote := "General notice at the outset of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.2», "f/2", some 15⟩, rules := [{ kind := .duty, who := "BLM", what := "provide opportunity for review of proposed planning criteria", refs := [⟨UsLaw.Cfr.T43.«s1610.4-2», "", none⟩], quote := "Review of the proposed planning criteria" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.2», "f/3", some 16⟩, rules := [{ kind := .duty, who := "BLM", what := "publish draft resource management plan and draft EIS", refs := [⟨UsLaw.Cfr.T43.«s1610.4-7», "", none⟩], quote := "Publication of the draft resource management" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.2», "f/4", some 17⟩, rules := [{ kind := .duty, who := "BLM", what := "publish proposed plan and final EIS triggering protest", refs := [⟨UsLaw.Cfr.T43.«s1610.4-8», "", none⟩, ⟨UsLaw.Cfr.T43.«s1610.5-1», "b", some 1⟩], quote := "Publication of the proposed resource management" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.2», "f/5", some 18⟩, rules := [{ kind := .duty, who := "BLM", what := "provide notice and comment on significant changes after protest", refs := [⟨UsLaw.Cfr.T43.«s1610.5-1», "b", some 1⟩], quote := "Public notice and comment on any" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.2», "g", some 19⟩, rules := [{ kind := .duty, who := "BLM", what := "make copies of approved plan reasonably available", quote := "BLM will make copies of an" },
-        { kind := .duty, who := "BLM", what := "make single copies available to public during participation", quote := "will make single copies available to" },
-        { kind := .permission, who := "BLM", what := "charge fee for additional copies after plan approval", when := "after BLM approves plan", quote := "may charge a fee for additional" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.2», "g/1", some 20⟩, rules := [{ kind := .duty, who := "BLM", what := "make copies available at relevant State Office", refs := [⟨UsLaw.Cfr.T43.«s1610.2», "g", some 19⟩], quote := "State Office that has jurisdiction over" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.2», "g/2", some 21⟩, rules := [{ kind := .duty, who := "BLM", what := "make copies available at relevant Field Office", refs := [⟨UsLaw.Cfr.T43.«s1610.2», "g", some 19⟩], quote := "Field Office that prepared the plan" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.2», "g/3", some 22⟩, rules := [{ kind := .duty, who := "BLM", what := "make copies available at relevant District Office", refs := [⟨UsLaw.Cfr.T43.«s1610.2», "g", some 19⟩], quote := "District Office, if any, having jurisdiction" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.2», "h", some 23⟩, rules := [{ kind := .duty, who := "BLM", what := "make supporting documents available at preparing office", quote := "Supporting documents to a resource management" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.2», "i", some 24⟩, rules := [{ kind := .permission, who := "BLM", what := "charge reproduction fees according to DOI FOIA schedule", quote := "Fees for reproducing requested documents beyond" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.2», "j", some 25⟩, rules := [{ kind := .duty, who := "BLM", what := "consult with private surface owners meeting specified criteria", cond := ["non-underground coal mining involved", "surface privately owned"], refs := [⟨UsLaw.Cfr.T43.«s3400.0-5», "", none⟩], quote := "Bureau of Land Management shall consult" },
-        { kind := .permission, who := "Field Manager", what := "make contact by mail or in person", quote := "contact may be made by mail" },
-        { kind := .duty, who := "BLM", what := "provide at least 30 days for surface owner preference", amt := "30 days", quote := "period of at least 30 days" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.2», "k", some 26⟩, rules := [{ kind := .duty, who := "BLM", what := "provide public hearing prior to plan approval", cond := ["coal leasing potential involved", "requested by adversely affected person"], refs := [⟨UsLaw.Cfr.T43.«s3420.1-5», "", none⟩], quote := "public hearing shall be provided prior" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.2», "k/1", some 27⟩, rules := [{ kind := .duty, who := "authorized officer", what := "publish hearing notice weekly for 2 consecutive weeks", amt := "2 consecutive weeks", refs := [⟨UsLaw.Cfr.T43.«s1610.2», "k", some 26⟩], quote := "Publish a notice of the hearing" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.2», "k/2", some 28⟩, rules := [{ kind := .duty, who := "authorized officer", what := "provide opportunity for testimony by anyone", refs := [⟨UsLaw.Cfr.T43.«s1610.2», "k", some 26⟩], quote := "Provide an opportunity for testimony by" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.2», "k/3", some 29⟩, rules := [{ kind := .duty, who := "authorized officer", what := "prepare record of hearing proceedings", refs := [⟨UsLaw.Cfr.T43.«s1610.2», "k", some 26⟩], quote := "Prepare a record of the proceedings" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29] }
-
-noncomputable def c_s1610_3_1 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s1610.3-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.3-1», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.3-1», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "State Directors and Field Managers", what := "keep apprised of non-BLM plans", refs := [⟨UsLaw.Cfr.T43.«s1610.3-1», "a", some 0⟩], quote := "Keep apprised of non-Bureau of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.3-1», "a/2", some 2⟩, rules := [{ kind := .purpose, who := "State Directors and Field Managers", what := "assure BLM considers germane non-BLM plans", refs := [⟨UsLaw.Cfr.T43.«s1610.3-1», "a", some 0⟩], quote := "Assure that BLM considers those plans" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.3-1», "a/3", some 3⟩, rules := [{ kind := .purpose, who := "State Directors and Field Managers", what := "assist in resolving inconsistencies between plans", refs := [⟨UsLaw.Cfr.T43.«s1610.3-1», "a", some 0⟩], quote := "Assist in resolving, to the extent" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.3-1», "a/4", some 4⟩, rules := [{ kind := .purpose, who := "State Directors and Field Managers", what := "provide for meaningful public involvement of governmental entities", refs := [⟨UsLaw.Cfr.T43.«s1610.3-1», "a", some 0⟩], quote := "Provide for meaningful public involvement of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.3-1», "a/5", some 5⟩, rules := [{ kind := .purpose, who := "State Directors and Field Managers", what := "develop resource management plans collaboratively where possible", refs := [⟨UsLaw.Cfr.T43.«s1610.3-1», "a", some 0⟩], quote := "Where possible and appropriate, develop resource" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.3-1», "b", some 6⟩, rules := [{ kind := .duty, who := "State Directors and Field Managers", what := "invite eligible entities to participate as cooperating agencies", when := "developing, revising, or amending through EIS", quote := "will invite eligible Federal agencies, state" },
-        { kind := .duty, who := "State Directors and Field Managers", what := "consider requests for cooperating agency status", quote := "will consider any requests of other" },
-        { kind := .duty, who := "Field Manager", what := "inform State Director of denial of cooperating agency status", when := "denying cooperating agency status request", quote := "Field Managers who deny such requests" },
-        { kind := .duty, who := "State Director", what := "determine if denial of cooperating agency status is appropriate", quote := "State Director will determine if the" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.3-1», "c", some 7⟩, rules := [{ kind := .duty, who := "State Directors and Field Managers", what := "provide governmental entities opportunity for review, advice, and suggestion", quote := "shall provide other Federal agencies, State" },
-        { kind := .permission, who := "State Director", what := "seek written agreements with Governors on coordination topics", quote := "State Directors may seek written agreements" },
-        { kind := .duty, who := "State Director", what := "provide opportunity for Governor and agency review", cond := ["written agreement is not reached"], quote := "If an agreement is not reached," }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.3-1», "d", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.3-1», "d/1", some 9⟩, rules := [{ kind := .duty, who := "State Director", what := "ensure guidance is consistent with officially adopted plans", refs := [⟨UsLaw.Cfr.T43.«s1610.3-2», "", none⟩], quote := "Ensure that it is as consistent" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.3-1», "d/2", some 10⟩, rules := [{ kind := .duty, who := "State Director", what := "identify inconsistencies in proposed guidance and provide reasons", quote := "Identify areas where the proposed guidance" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.3-1», "d/3", some 11⟩, rules := [{ kind := .duty, who := "State Director", what := "notify affected governmental entities and indicate resolution methods", quote := "Notify the other Federal agencies, State" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.3-1», "e", some 12⟩, rules := [{ kind := .duty, who := "BLM", what := "submit notice of intent for circulation among State agencies", quote := "notice of intent to prepare, amend," },
-        { kind := .duty, who := "BLM", what := "submit notice to Federal agencies, county boards, and tribes", cond := ["requested or line manager believes concerned"], quote := "notice shall also be submitted to" },
-        { kind := .duty, who := "BLM", what := "issue notices simultaneously with public notices under 1610.2(b)", refs := [⟨UsLaw.Cfr.T43.«s1610.2», "b", some 1⟩], quote := "issued simultaneously with the public notices" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.3-1», "f", some 13⟩, rules := [{ kind := .right, who := "governmental entities", what := "have time period under 1610.2 for review and comment", refs := [⟨UsLaw.Cfr.T43.«s1610.2», "", none⟩], quote := "shall have the time period prescribed" },
-        { kind := .duty, who := "BLM", what := "show in plan documentation how written inconsistencies were addressed", cond := ["notified in writing of specific inconsistencies"], quote := "resource management plan documentation shall show" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.3-1», "g", some 14⟩, rules := [{ kind := .duty, who := "BLM", what := "inform advisory council, seek views, and consider them", cond := ["advisory council formed under FLPMA section 309"], quote := "BLM will inform that council, seek" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s1610_3_2 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s1610.3-2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.3-2», "a", some 0⟩, rules := [{ kind := .duty, who := "BLM", what := "ensure plans and guidance are consistent with officially approved plans", cond := ["consistent with applicable Federal laws and regulations"], quote := "Guidance and resource management plans and" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.3-2», "b", some 1⟩, rules := [{ kind := .duty, who := "BLM", what := "ensure plans and guidance are consistent with officially adopted policies", cond := ["absence of officially approved plans", "consistent with Federal law"], quote := "guidance and resource management plans shall," }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.3-2», "c", some 2⟩, rules := [{ kind := .duty, who := "State Directors and Field Managers", what := "keep apprised of non-BLM policies, plans, and programs", quote := "shall, to the extent practicable, keep" },
-        { kind := .exemption, who := "State Directors and Field Managers", what := "accountability for consistency without written notification of inconsistency", exc := ["notified in writing of apparent inconsistency"], quote := "shall not be accountable for ensuring" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.3-2», "d", some 3⟩, rules := [{ kind := .effect, who := "higher authority", what := "policies, plans, and programs of higher authority normally govern", cond := ["State and local policies differ"], quote := "those of the higher authority will" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.3-2», "e", some 4⟩, rules := [{ kind := .duty, who := "State Director", what := "submit proposed plan and known inconsistencies to Governor", when := "prior to plan approval", quote := "State Director shall submit to the" },
-        { kind := .right, who := "Governor", what := "have 60 days to identify inconsistencies and recommend", amt := "60 days", quote := "Governor(s) shall have 60 days" },
-        { kind := .effect, who := "proposed plan", what := "deemed consistent if Governor does not respond within 60 days", when := "Governor does not respond in 60 days", amt := "60 days", quote := "plan or amendment shall be presumed" },
-        { kind := .duty, who := "State Director", what := "provide public opportunity to comment on new Governor recommendations", cond := ["Governor recommendations raise changes not previously raised"], quote := "State Director shall provide the public" },
-        { kind := .duty, who := "State Director", what := "notify Governor if recommendations are rejected", when := "State Director does not accept recommendations", quote := "If the State Director does not" },
-        { kind := .right, who := "Governor", what := "have 30 days to submit written appeal to BLM Director", when := "State Director rejects recommendations", amt := "30 days", quote := "Governor(s) shall have 30 days" },
-        { kind := .duty, who := "Director", what := "accept Governor recommendations if reasonable balance is provided", cond := ["Director determines reasonable balance provided"], quote := "Director shall accept the recommendations of" },
-        { kind := .duty, who := "Director", what := "communicate determination in writing to Governor and publish in FR", quote := "Director shall communicate to the Governor(s)" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s1610_4_1 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s1610.4-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.4-1», "", none⟩, rules := [{ kind := .duty, who := "BLM", what := "provide opportunity for entities to suggest planning concerns", when := "at outset of planning process", quote := "public, other Federal agencies, State and" },
-        { kind := .duty, who := "Field Manager", what := "analyze suggestions and data and select planning issues", quote := "Field Manager, in collaboration with any" },
-        { kind := .permission, who := "BLM", what := "modify issues during planning process for new information", quote := "Issues may be modified during the" },
-        { kind := .duty, who := "BLM", what := "comply with NEPA scoping process in identifying issues", quote := "identification of issues shall also comply" }] }],
-    worded := [none] }
-
-noncomputable def c_s1610_4_2 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s1610.4-2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.4-2», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.4-2», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Field Manager", what := "prepare criteria tailored to previously identified issues", refs := [⟨UsLaw.Cfr.T43.«s1610.4-2», "a", some 0⟩], quote := "tailored to the issues previously identified" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.4-2», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Field Manager", what := "prepare criteria ensuring BLM avoids unnecessary data collection", refs := [⟨UsLaw.Cfr.T43.«s1610.4-2», "a", some 0⟩], quote := "avoids unnecessary data collection and analyses" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.4-2», "b", some 3⟩, rules := [{ kind := .procedure, who := "Field Manager", what := "base planning criteria on applicable law, guidance, and coordination", quote := "Planning criteria will generally be based" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.4-2», "c", some 4⟩, rules := [{ kind := .duty, who := "BLM", what := "make proposed planning criteria available for public comment", when := "prior to approval by Field Manager", quote := "BLM will make proposed planning criteria," }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.4-2», "d", some 5⟩, rules := [{ kind := .permission, who := "BLM", what := "change planning criteria as planning proceeds", cond := ["public suggestions or assessment make desirable"], quote := "BLM may change planning criteria as" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s1610_4_3 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s1610.4-3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.4-3», "", none⟩, rules := [{ kind := .duty, who := "Field Manager", what := "arrange for collection or assembly of data and information", quote := "Field Manager, in collaboration with any" },
-        { kind := .duty, who := "Field Manager", what := "emphasize significant issues in new data collection", quote := "New information and inventory data collection" },
-        { kind := .duty, who := "Field Manager", what := "collect inventory data to aid planning and monitoring", quote := "collected in a manner that aids" }] }],
-    worded := [none] }
-
-noncomputable def c_s1610_4_4 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s1610.4-4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.4-4», "", none⟩, rules := [{ kind := .duty, who := "Field Manager", what := "analyze inventory data to determine resource area capability", quote := "Field Manager, in collaboration with any" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.4-4», "a", some 0⟩, rules := [{ kind := .permission, who := "Field Manager", what := "consider resource use and protection authorized by FLPMA", refs := [⟨UsLaw.Cfr.T43.«s1610.4-4», "", none⟩], quote := "types of resource use and protection" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.4-4», "b", some 1⟩, rules := [{ kind := .permission, who := "Field Manager", what := "consider opportunities to meet national and State guidance goals", refs := [⟨UsLaw.Cfr.T43.«s1610.4-4», "", none⟩], quote := "Opportunities to meet goals and objectives" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.4-4», "c", some 2⟩, rules := [{ kind := .permission, who := "Field Manager", what := "consider resource demand forecasts and analyses", refs := [⟨UsLaw.Cfr.T43.«s1610.4-4», "", none⟩], quote := "Resource demand forecasts and analyses relevant" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.4-4», "d", some 3⟩, rules := [{ kind := .permission, who := "Field Manager", what := "consider estimated sustained levels of goods and services", refs := [⟨UsLaw.Cfr.T43.«s1610.4-4», "", none⟩], quote := "estimated sustained levels of the various" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.4-4», "e", some 4⟩, rules := [{ kind := .permission, who := "Field Manager", what := "consider requirements to achieve consistency with other entities", refs := [⟨UsLaw.Cfr.T43.«s1610.4-4», "", none⟩], quote := "Specific requirements and constraints to achieve" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.4-4», "f", some 5⟩, rules := [{ kind := .permission, who := "Field Manager", what := "consider opportunities to resolve public issues and concerns", refs := [⟨UsLaw.Cfr.T43.«s1610.4-4», "", none⟩], quote := "Opportunities to resolve public issues and" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.4-4», "g", some 6⟩, rules := [{ kind := .permission, who := "Field Manager", what := "consider degree of local dependence on public land resources", refs := [⟨UsLaw.Cfr.T43.«s1610.4-4», "", none⟩], quote := "Degree of local dependence on resources" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.4-4», "h", some 7⟩, rules := [{ kind := .permission, who := "Field Manager", what := "consider extent of coal lands under section 3420.2-3(a)", refs := [⟨UsLaw.Cfr.T43.«s1610.4-4», "", none⟩], quote := "extent of coal lands which may" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.4-4», "h/i", some 8⟩, rules := [{ kind := .permission, who := "Field Manager", what := "consider critical threshold levels in formulating alternatives", refs := [⟨UsLaw.Cfr.T43.«s1610.4-4», "", none⟩], quote := "Critical threshold levels which should be" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s1610_4_5 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s1610.4-5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.4-5», "", none⟩, rules := [{ kind := .duty, who := "BLM", what := "consider reasonable alternatives and develop complete alternatives", quote := "BLM will consider all reasonable resource" },
-        { kind := .power, who := "BLM", what := "designate alternatives for further development and analysis", quote := "decision to designate alternatives for further" },
-        { kind := .duty, who := "BLM", what := "reflect variety of issues and guidance in alternatives", quote := "alternatives developed shall reflect the variety" },
-        { kind := .procedure, who := "BLM", what := "treat reasonable variations as sub-alternatives", quote := "reasonable variations shall be treated as" },
-        { kind := .duty, who := "BLM", what := "include a no action alternative continuing present systems", quote := "One alternative shall be for no" },
-        { kind := .duty, who := "BLM", what := "note eliminated alternatives and briefly discuss reasons", quote := "plan shall note any alternatives identified" }] }],
-    worded := [none] }
-
-noncomputable def c_s1610_4_6 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s1610.4-6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.4-6», "", none⟩, rules := [{ kind := .duty, who := "Field Manager", what := "estimate and display effects of alternatives considered", quote := "Field Manager, in collaboration with any" },
-        { kind := .duty, who := "Field Manager", what := "guide effect estimation by planning criteria and NEPA", quote := "estimation of effects shall be guided" },
-        { kind := .permission, who := "Field Manager", what := "state estimates in terms of probable ranges", cond := ["effects cannot be precisely determined"], quote := "estimate may be stated in terms" }] }],
-    worded := [none] }
-
-noncomputable def c_s1610_4_7 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s1610.4-7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.4-7», "", none⟩, rules := [{ kind := .duty, who := "Field Manager", what := "evaluate alternatives and identify preferred alternative", quote := "evaluate the alternatives, estimate their effects" },
-        { kind := .power, who := "BLM", what := "select a preferred alternative", quote := "decision to select a preferred alternative" },
-        { kind := .duty, who := "Field Manager", what := "forward draft plan and draft EIS to State Director", quote := "draft resource management plan and draft" },
-        { kind := .duty, who := "State Director", what := "provide draft plan and draft EIS for official comment", refs := [⟨UsLaw.Cfr.T43.«s3420.1-7», "", none⟩], quote := "draft plan and environmental impact statement" }] }],
-    worded := [none] }
-
-noncomputable def c_s1610_4_8 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s1610.4-8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.4-8», "", none⟩, rules := [{ kind := .duty, who := "Field Manager", what := "evaluate comments and recommend proposed plan and final EIS", when := "after publication of draft plan", quote := "Field Manager shall evaluate the comments" },
-        { kind := .duty, who := "State Director", what := "publish proposed plan and file final EIS", when := "after supervisory review of proposed plan", quote := "State Director shall publish the plan" }] }],
-    worded := [none] }
-
-noncomputable def c_s1610_4_9 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s1610.4-9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.4-9», "", none⟩, rules := [{ kind := .duty, who := "BLM", what := "establish monitoring intervals and standards in proposed plan", quote := "proposed plan shall establish intervals and" },
-        { kind := .procedure, who := "BLM", what := "base monitoring intervals and standards on resource sensitivity", quote := "intervals and standards shall be based" },
-        { kind := .duty, who := "Field Manager", what := "monitor and evaluate plan per established intervals and standards", quote := "Field Manager shall be responsible for" }] }],
-    worded := [none] }
-
-noncomputable def c_s1610_5_1 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s1610.5-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.5-1», "a", some 0⟩, rules := [{ kind := .duty, who := "Field Manager", what := "submit proposed plan or revision for supervisory review", quote := "proposed resource management plan or revision" },
-        { kind := .duty, who := "State Director", what := "publish plan and file EIS or return with objections", when := "supervisory review is completed", quote := "State Director shall either publish the" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.5-1», "b", some 1⟩, rules := [{ kind := .duty, who := "State Director", what := "approve plan after 30 days of EPA notice", when := "at least 30 days after EPA notice", amt := "30 days", quote := "State Director shall approve the plan" },
-        { kind := .prohibition, who := "State Director", what := "approve protested portions of plan until protest action completed", when := "portion of plan is being protested", quote := "Approval shall be withheld on any" },
-        { kind := .duty, who := "BLM", what := "provide public notice and comment on significant plan changes", when := "before approval of significant change", quote := "there shall be public notice and" },
-        { kind := .duty, who := "State Director", what := "document approval in concise public record of decision", quote := "approval shall be documented in a" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1610_5_2 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s1610.5-2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.5-2», "a", some 0⟩, rules := [{ kind := .permission, who := "person participating in planning process with adverse interest", what := "protest approval or amendment of resource management plan", quote := "may protest such approval or amendment" },
-        { kind := .prohibition, who := "protesting party", what := "raise issues not submitted for record during planning process", quote := "may raise only those issues" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.5-2», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "protesting party", what := "file protest in writing with Director", when := "within 30 days of notice", quote := "shall be in writing and shall" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.5-2», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.5-2», "a/2/i", some 3⟩, rules := [{ kind := .procedure, who := "protesting party", what := "include name mailing address telephone number and interest in protest", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.5-2», "a/2/ii", some 4⟩, rules := [{ kind := .procedure, who := "protesting party", what := "include statement of protested issues in protest", quote := "A statement of the issue" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.5-2», "a/2/iii", some 5⟩, rules := [{ kind := .procedure, who := "protesting party", what := "include statement of protested plan or amendment parts in protest", quote := "A statement of the part" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.5-2», "a/2/iv", some 6⟩, rules := [{ kind := .procedure, who := "protesting party", what := "include relevant documents or discussion dates in protest", quote := "A copy of all documents" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.5-2», "a/2/v", some 7⟩, rules := [{ kind := .procedure, who := "protesting party", what := "include concise statement explaining why State Director decision is wrong", quote := "A concise statement explaining why" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.5-2», "a/3", some 8⟩, rules := [{ kind := .duty, who := "Director", what := "promptly render written decision with reasons sent by certified mail", quote := "The Director shall promptly render" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.5-2», "b", some 9⟩, rules := [{ kind := .effect, who := "decision of the Director", what := "is final decision of Department of the Interior", quote := "shall be the final decision" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s1610_5_3 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s1610.5-3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.5-3», "a", some 0⟩, rules := [{ kind := .duty, who := "Bureau of Land Management and Department", what := "ensure future authorizations actions proposals and planning conform to plan", quote := "shall conform to the approved plan" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.5-3», "b", some 1⟩, rules := [{ kind := .duty, who := "Field Manager", what := "make existing operations and activities conform to approved plan", cond := ["authorized by instrument of occupancy and use"], quote := "the Field Manager shall take" },
-        { kind := .permission, who := "person adversely affected by proposed implementation action", what := "appeal action pursuant to 43 CFR 4.400", when := "at time action proposed for implementation", refs := [⟨UsLaw.Cfr.T43.«s4.400», "", none⟩], quote := "may appeal such action pursuant" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.5-3», "c", some 2⟩, rules := [{ kind := .duty, who := "Bureau of Land Management", what := "consider non-conforming proposed action through plan amendment under § 1610.5-5", cond := ["action warrants consideration before revision"], refs := [⟨UsLaw.Cfr.T43.«s1610.5-5», "", none⟩], quote := "such consideration shall be through" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.5-3», "d", some 3⟩, rules := [{ kind := .duty, who := "Bureau of Land Management", what := "prepare coal oil shale and tar sand plans conforming to part", quote := "More detailed and site specific" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s1610_5_4 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s1610.5-4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.5-4», "", none⟩, rules := [{ kind := .duty, who := "Bureau of Land Management", what := "maintain resource management plans to reflect minor data changes", quote := "shall be maintained as necessary" },
-        { kind := .prohibition, who := "Bureau of Land Management", what := "expand scope of uses or restrictions or alter decisions via maintenance", quote := "Maintenance shall not result in" },
-        { kind := .exemption, who := "Bureau of Land Management", what := "formal public involvement interagency coordination and environmental review for maintenance", refs := [⟨UsLaw.Cfr.T43.«s1610.2», "", none⟩, ⟨UsLaw.Cfr.T43.«s1610.3», "", none⟩], quote := "shall not require the formal" },
-        { kind := .duty, who := "Bureau of Land Management", what := "document maintenance in plans and supporting records", quote := "Maintenance shall be documented in" }] }],
-    worded := [none] }
-
-noncomputable def c_s1610_5_5 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s1610.5-5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.5-5», "", none⟩, rules := [{ kind := .permission, who := "Bureau of Land Management", what := "change resource management plan through amendment", quote := "plan may be changed through" },
-        { kind := .duty, who := "Bureau of Land Management", what := "initiate and conduct amendment through required environmental review and coordination", refs := [⟨UsLaw.Cfr.T43.«s1610.2», "", none⟩, ⟨UsLaw.Cfr.T43.«s1610.3», "", none⟩], quote := "An amendment shall be initiated" },
-        { kind := .permission, who := "Bureau of Land Management", what := "conduct proposal analysis and amendment analysis simultaneously", cond := ["considered in response to specific proposal"], quote := "may occur simultaneously" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.5-5», "a", some 0⟩, rules := [{ kind := .power, who := "Field Manager", what := "make finding of no significant impact", cond := ["assessment discloses no significant impact"], quote := "a finding of no significant" },
-        { kind := .duty, who := "Field Manager", what := "make amendment recommendation to State Director and issue public notice", quote := "Field Manager shall then make" },
-        { kind := .permission, who := "Bureau of Land Management", what := "implement approved amendment", when := "30 days after public notice", quote := "may be implemented 30 days" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.5-5», "b", some 1⟩, rules := [{ kind := .procedure, who := "Bureau of Land Management", what := "follow plan preparation and approval procedures for amendment EIS", cond := ["decision made to prepare EIS"], quote := "amending process shall follow the" },
-        { kind := .permission, who := "Bureau of Land Management", what := "prepare single environmental impact statement covering several simultaneous plan amendments", cond := ["several plans amended simultaneously"], quote := "single environmental impact statement may" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s1610_5_6 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s1610.5-6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.5-6», "", none⟩, rules := [{ kind := .duty, who := "Bureau of Land Management", what := "revise resource management plan as necessary complying with original plan requirements", refs := [⟨UsLaw.Cfr.T43.«s1610.4-9», "", none⟩], quote := "shall be revised as necessary" }] }],
-    worded := [none] }
-
-noncomputable def c_s1610_5_7 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s1610.5-7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.5-7», "", none⟩, rules := [{ kind := .power, who := "Field Manager", what := "use other agency plans or land use analysis for split/shared estates", quote := "Field Manager may use the" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.5-7», "a", some 0⟩, rules := [{ kind := .permission, who := "Bureau of Land Management", what := "use another agency plan as basis for action", cond := ["plan is comprehensive and comparably considered public interest"], quote := "may be used as a" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.5-7», "b", some 1⟩, rules := [{ kind := .power, who := "Bureau of Land Management", what := "adopt another agency plan as resource management plan", cond := ["agreement reached providing for maintenance and amendment"], quote := "may adopt another agency's plan" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.5-7», "c", some 2⟩, rules := [{ kind := .permission, who := "Bureau of Land Management", what := "use land use analysis to consider coal lease", cond := ["no Federal surface ownership or insufficient coal resources"], refs := [⟨UsLaw.Cfr.T43.«s1610.2», "", none⟩, ⟨UsLaw.Cfr.T43.«s1610.3», "", none⟩, ⟨UsLaw.Cfr.T43.«s1610.5-2», "", none⟩], quote := "land use analysis may be" },
-        { kind := .power, who := "authorized Departmental official", what := "make decision to approve land use analysis and lease coal", quote := "The decision to approve the" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s1610_6 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s1610.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.6», "", none⟩, rules := [{ kind := .duty, who := "Secretary", what := "report to Congress decision eliminating major uses of 100,000+ acres for 2+ years", when := "before implementation as first action step", amt := ">= 100000 acres, >= 2 years", quote := "shall be reported by the" }] }],
-    worded := [none] }
-
-noncomputable def c_s1610_7_1 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s1610.7-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.7-1», "a/1", some 1⟩, rules := [{ kind := .effect, who := "planning process", what := "is chief process to assess unsuitability for surface coal mining", refs := [⟨UsLaw.Cfr.T43.«s3461.1», "", none⟩], quote := "is the chief process by" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.7-1», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Bureau of Land Management", what := "use plan or amendment as basis for review of SMCRA 522(c) petitions", quote := "shall be the basis for" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.7-1», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Field Manager", what := "take necessary steps to implement coal mining unsuitability review", when := "after approval of plan assessing lands unsuitable", quote := "Field Manager shall take all" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.7-1», "b/1", some 5⟩, rules := [{ kind := .effect, who := "resource management planning process", what := "is chief process to review unsuitability for non-coal minerals", quote := "is the chief process by" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.7-1», "b/2", some 6⟩, rules := [{ kind := .duty, who := "Bureau of Land Management", what := "use plan as basis for determinations on SMCRA 601 petitions", quote := "shall be the basis for" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.7-1», "b/3", some 7⟩, rules := [{ kind := .duty, who := "Field Manager", what := "take necessary steps to implement non-coal unsuitability review", when := "after approval of plan designating lands unsuitable", quote := "Field Manager shall take all" }] }],
-    worded := [some 1, some 2, some 3, some 5, some 6, some 7] }
-
-noncomputable def c_s1610_7_2 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s1610.7-2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.7-2», "", none⟩, rules := [{ kind := .duty, who := "Bureau of Land Management", what := "identify and consider potential ACEC designation throughout planning process", refs := [⟨UsLaw.Cfr.T43.«s1610.4-1», "", none⟩], quote := "shall be identified and considered" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.7-2», "a", some 0⟩, rules := [{ kind := .duty, who := "Bureau of Land Management", what := "analyze inventory data to determine potential ACECs meeting relevance and importance", quote := "inventory data shall be analyzed" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.7-2», "a/1", some 1⟩, rules := [{ kind := .definition, who := "relevance", what := "significant historic cultural scenic value fish wildlife hazard or natural system", quote := "There shall be present a" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.7-2», "a/2", some 2⟩, rules := [{ kind := .definition, who := "importance", what := "substantial significance and values of more than local significance or threat", quote := "shall have substantial significance and" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.7-2», "b", some 3⟩, rules := [{ kind := .duty, who := "State Director", what := "publish Federal Register notice listing proposed ACEC providing 60-day comment period", when := "upon approval of draft plan", amt := "60 days", quote := "State Director, upon approval of" },
-        { kind := .effect, who := "approval of plan revision or amendment", what := "constitutes formal designation of any ACEC involved", quote := "constitutes formal designation of any" },
-        { kind := .duty, who := "Bureau of Land Management", what := "include protective management practices and uses in approved plan", quote := "approved plan shall include the" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s1610_8 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s1610.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.8», "a", some 0⟩, rules := [{ kind := .permission, who := "Bureau of Land Management", what := "use management framework plans as basis for proposed actions", when := "until superseded by resource management plans", quote := "may be the basis for" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.8», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Bureau of Land Management", what := "ensure management framework plan complies with multiple use sustained yield and participation", refs := [⟨UsLaw.Cfr.T43.«s1610.2», "", none⟩, ⟨UsLaw.Cfr.T43.«s1610.3», "", none⟩], quote := "management framework plan shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.8», "a/2", some 2⟩, rules := [{ kind := .permission, who := "Bureau of Land Management", what := "initiate proposed actions without further subpart analysis", when := ">= 30 days after court-ordered EIS notice", amt := ">= 30 days", quote := "proposed actions may be initiated" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.8», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Field Manager", what := "determine in writing whether proposed action conforms to management framework plan", quote := "determination shall be made by" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.8», "a/3/i", some 4⟩, rules := [{ kind := .permission, who := "Bureau of Land Management", what := "further consider proposed action conforming to management framework plan", quote := "may be further considered for" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.8», "a/3/ii", some 5⟩, rules := [{ kind := .procedure, who := "Bureau of Land Management", what := "consider non-conforming proposed action through management framework plan amendment", refs := [⟨UsLaw.Cfr.T43.«s1610.5-5», "", none⟩], quote := "such consideration shall be through" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.8», "b/1", some 7⟩, rules := [{ kind := .duty, who := "Bureau of Land Management", what := "use EA or EIS and data to assess proposals on uncovered lands", quote := "shall be used to assess" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.8», "b/2", some 8⟩, rules := [{ kind := .permission, who := "Bureau of Land Management", what := "consider land disposal action through planning analysis under § 1610.5-5", refs := [⟨UsLaw.Cfr.T43.«s1610.5-5», "", none⟩], quote := "may be considered before a" }] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.2-5», "a", some 0⟩, rules := [{ kind := .duty, who := "authorized officer", what := "review land use proposal upon submission", quote := "proposal shall, upon submission, be reviewed" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.2-5», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.2-5», "b/1", some 2⟩, rules := [{ kind := .power, who := "authorized officer", what := "determine proposal conforms to plan and can be approved", quote := "conformance with the appropriate land use" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.2-5», "b/2", some 3⟩, rules := [{ kind := .duty, who := "authorized officer", what := "address proposal under part 1600 if unaddressed", quote := "addressed in accordance with the procedure" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.2-5», "b/3", some 4⟩, rules := [{ kind := .duty, who := "authorized officer", what := "process proposal under § 1601.8 if area uncovered", quote := "processed in accordance with the procedure" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.2-5», "b/4", some 5⟩, rules := [{ kind := .right, who := "proponent", what := "appeal nonconformance determination under 43 CFR 4.400", refs := [⟨UsLaw.Cfr.T43.«s4.400», "", none⟩], quote := "determination may be appealed under 43" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.2-5», "c/1", some 7⟩, rules := [{ kind := .duty, who := "authorized officer", what := "advise proponent in writing with explanation if nonconforming", quote := "authorized officer shall so advise the" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.2-5», "c/2", some 8⟩, rules := [{ kind := .power, who := "authorized officer", what := "consider nonconforming proposal as application to amend plan", quote := "consider the proposal for land use" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8] }
 
-noncomputable def c_s1784_0_1 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s1784.0-1»,
+noncomputable def c_s2920_3 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2920.3»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s1784.0-1», "", none⟩, rules := [{ kind := .purpose, who := "subpart 1784", what := "standards and procedures for advisory committees advising Secretary and BLM", quote := "contains standards and procedures for" }] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.3», "", none⟩, rules := [{ kind := .power, who := "authorized officer", what := "identify land use and notify public for proposals", quote := "authorized officer may identify a use" }] }],
     worded := [none] }
 
-noncomputable def c_s1784_0_2 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s1784.0-2»,
+noncomputable def c_s2920_4 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2920.4»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s1784.0-2», "", none⟩, rules := [{ kind := .purpose, who := "advisory committees established under regulations", what := "provide expert counsel on BLM guidelines plans programs and environment", quote := "objective of advisory committees established" }] }],
-    worded := [none] }
-
-noncomputable def c_s1784_0_3 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s1784.0-3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s1784.0-3», "a", some 0⟩, rules := [{ kind := .other, who := "Federal Advisory Committee Act", what := "requires system governing executive branch advisory committees", quote := "requires establishment of a system" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1784.0-3», "b", some 1⟩, rules := [{ kind := .other, who := "Federal Land Policy and Management Act", what := "requires advisory councils representative of major citizen interests", quote := "requires establishment of advisory councils" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1784.0-3», "c", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "authorize performance of Departmental functions by other officers agencies or employees", quote := "authorizes the Secretary of the" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s1784_0_5 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s1784.0-5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s1784.0-5», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1784.0-5», "a", some 0⟩, rules := [{ kind := .definition, who := "Advisory committee", what := "committee council or board established or utilized for advice or recommendations", quote := "means any committee, council, or" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1784.0-5», "b", some 1⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of the Interior", quote := "means Secretary of the Interior" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1784.0-5», "c", some 2⟩, rules := [{ kind := .definition, who := "Director", what := "Director of the Bureau of Land Management", quote := "means the Director of the" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1784.0-5», "d", some 3⟩, rules := [{ kind := .definition, who := "Designated Federal officer", what := "Federal officer or employee designated by charter approving agendas and attending", quote := "means the Federal officer or" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1784.0-5», "e", some 4⟩, rules := [{ kind := .definition, who := "Public lands", what := "United States lands administered through BLM excluding OCS and Indian trust lands", quote := "means any lands and interest" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1784.0-5», "e/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1784.0-5», "e/2", some 6⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s1784_0_6 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s1784.0-6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s1784.0-6», "", none⟩, rules := [{ kind := .purpose, who := "Secretary", what := "policy to establish representative advisory committees optimally employed and limited", quote := "policy of the Secretary to" }] }],
-    worded := [none] }
-
-noncomputable def c_s1784_1_1 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s1784.1-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s1784.1-1», "a", some 0⟩, rules := [{ kind := .effect, who := "statutory advisory committee", what := "established or renewed upon filing signed charter with named congressional committees", quote := "is established or renewed upon" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1784.1-1», "b", some 1⟩, rules := [{ kind := .procedure, who := "Secretary", what := "establish non-statutory committee only by determination consultation filing charter and FR notice", quote := "shall be established only when" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1784.1-1», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1784.1-1», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1784.1-1», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1784.1-1», "c", some 5⟩, rules := [{ kind := .prohibition, who := "advisory committee", what := "meet or act before charter signed and filed with committees and Library", quote := "shall not meet or take" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s1784_1_2 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s1784.1-2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s1784.1-2», "a", some 0⟩, rules := [{ kind := .effect, who := "non-mandated advisory committee", what := "terminates within 2 years after establishment unless rechartered for up to 2 years", amt := "<= 2 years", quote := "shall terminate not later than" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1784.1-2», "b", some 1⟩, rules := [{ kind := .effect, who := "statutory advisory committee", what := "terminates within 2 years unless otherwise provided and requires renewal charter every 2 years", amt := "<= 2 years", quote := "shall terminate not later than" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1784_2_1 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s1784.2-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s1784.2-1», "a", some 0⟩, rules := [{ kind := .duty, who := "Department of the Interior", what := "structure each advisory committee for fair membership balance without discrimination", quote := "Each advisory committee shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1784.2-1», "b", some 1⟩, rules := [{ kind := .procedure, who := "individuals", what := "qualify for advisory committee via education experience geographic knowledge and collaborative commitment", quote := "Individuals shall qualify to serve" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1784_2_2 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s1784.2-2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s1784.2-2», "a", some 0⟩, rules := [{ kind := .prohibition, who := "holders or employees of holders of BLM leases permits contracts", what := "serve on advisory committees", exc := ["grazing permittees", "only candidates", "special knowledge needed"], quote := "normally shall not serve on" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1784.2-2», "a/1", some 1⟩, rules := [{ kind := .permission, who := "holders of grazing permits and leases", what := "serve on advisory committees including RACs and subgroups", quote := "may serve on advisory committees" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1784.2-2», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1784.2-2», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1784.2-2», "b", some 4⟩, rules := [{ kind := .prohibition, who := "advisory committee or subgroup members", what := "participate in any matter in which members have direct interest", quote := "shall participate in any matter" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1784.2-2», "c", some 5⟩, rules := [{ kind := .duty, who := "advisory committee members", what := "disclose direct or indirect interests in BLM instruments and related litigation", quote := "shall be required to disclose" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s1784_3 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s1784.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s1784.3», "a", some 0⟩, rules := [{ kind := .effect, who := "committee member", what := "appointments shall be for 2-year terms", exc := ["charter or appointing document specifies otherwise"], amt := "2 years", quote := "Appointments to advisory committees shall be" },
-        { kind := .permission, who := "authorized appointing official", what := "appoint members to additional terms", quote := "Members may be appointed to additional" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1784.3», "a/1", some 1⟩, rules := [{ kind := .effect, who := "council member", what := "term ends upon departure from elective office", cond := ["appointed as elected official of general purpose government"], quote := "term of the member of a council" },
-        { kind := .power, who := "Secretary", what := "permit member to complete term in another vacant council position", quote := "Secretary, in his discretion, may permit" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1784.3», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "authorized appointing official", what := "fill vacancy for balance of term using original appointment method", quote := "vacancy occurring by reason of removal" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1784.3», "b", some 3⟩, rules := [{ kind := .duty, who := "committee members", what := "advise and report only to officials specified in charter", quote := "Committee members advise and report only" },
-        { kind := .right, who := "committee member", what := "exercise rights acting as private citizen or organizational member", quote := "Service as an advisor, however, does" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1784.3», "c", some 4⟩, rules := [{ kind := .power, who := "Secretary or designated Federal officer", what := "terminate service of advisor after written notice", cond := ["in public interest or conditions in c/1-c/3 met"], refs := [⟨UsLaw.Cfr.T43.«s1784.3», "c/1", some 5⟩, ⟨UsLaw.Cfr.T43.«s1784.3», "c/2", some 6⟩, ⟨UsLaw.Cfr.T43.«s1784.3», "c/3", some 7⟩], quote := "terminate the service of an advisor" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1784.3», "c/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1784.3», "c/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1784.3», "c/3", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1784.3», "d", some 8⟩, rules := [{ kind := .right, who := "members of advisory committees", what := "receive reimbursement for travel and per diem expenses", when := "on advisory committee business", refs := [⟨UsLaw.Usc.T5.«s5703», "", none⟩], quote := "reimbursed for travel and per diem" },
-        { kind := .prohibition, who := "designated Federal officer", what := "reimburse expenses incurred by members of subgroups", exc := ["subgroup members are also parent committee members"], quote := "No reimbursement shall be made for" },
-        { kind := .permission, who := "designated Federal officer", what := "reimburse travel and per diem to subgroup members on parent committee", quote := "designated Federal officer may reimburse travel" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s1784_4_1 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s1784.4-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s1784.4-1», "", none⟩, rules := [{ kind := .procedure, who := "Bureau of Land Management", what := "seek advisory committee candidates through public calls for nominations", exc := ["otherwise provided"], quote := "candidates for appointment to advisory committees" },
-        { kind := .duty, who := "Bureau of Land Management", what := "publish calls for nominations in the Federal Register", quote := "Such calls shall be published in" }] }],
-    worded := [none] }
-
-noncomputable def c_s1784_4_2 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s1784.4-2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s1784.4-2», "a", some 0⟩, rules := [{ kind := .duty, who := "Bureau of Land Management", what := "publish and distribute meeting notices 30 days in advance", exc := ["urgent matters arise"], amt := "30 days", quote := "Notices of meetings of advisory committees" },
-        { kind := .duty, who := "Bureau of Land Management", what := "publish and distribute meeting notices at least 15 days advance", cond := ["urgent matters arise"], amt := "15 days", quote := "published in the Federal Register and distributed to the media at least 15" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1784.4-2», "b", some 1⟩, rules := [{ kind := .duty, who := "Bureau of Land Management", what := "set forth locations, topics, and public hearing times in notices", quote := "Notices shall set forth meeting locations" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1784_4_3 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s1784.4-3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s1784.4-3», "a", some 0⟩, rules := [{ kind := .duty, who := "advisory committee and subcommittee", what := "keep meetings and associated field examinations open to public and media", quote := "All advisory committee and subcommittee meetings" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1784.4-3», "b", some 1⟩, rules := [{ kind := .right, who := "anyone", what := "appear before or file statement with committee regarding agenda matters", quote := "Anyone may appear before or file" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1784.4-3», "c", some 2⟩, rules := [{ kind := .duty, who := "Bureau of Land Management", what := "schedule meetings and prepare agendas to encourage public participation", quote := "scheduling of meetings and the preparation" },
-        { kind := .permission, who := "authorized representative", what := "extend time scheduled for public presentations and meeting times", quote := "meeting times may be extended when" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s1784_5_1 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s1784.5-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s1784.5-1», "", none⟩, rules := [{ kind := .duty, who := "advisory committee", what := "make recommendations only to authorized representative specified in charter", quote := "function of an advisory committee is" },
-        { kind := .power, who := "Secretary or designated Federal officer", what := "make determinations of actions on reports and recommendations", quote := "Determinations of actions to be taken" }] }],
-    worded := [none] }
-
-noncomputable def c_s404_31 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s404.31»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s404.31», "", none⟩, rules := [{ kind := .permission, who := "applicant", what := "provide non-Federal cost-share via money or allowed in-kind services", quote := "non-Federal cost-share for an appraisal investigation" }] }],
-    worded := [none] }
-
-noncomputable def c_s404_32 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s404.32»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s404.32», "", none⟩, rules := [{ kind := .power, who := "Reclamation", what := "reduce non-Federal appraisal cost-share below 50 percent", cond := ["overwhelming Federal interest", "hardship", "partner Federal agencies consulted"], amt := "below 50% exceeding $200,000", refs := [⟨UsLaw.Cfr.T43.«s404.32», "a", some 0⟩, ⟨UsLaw.Cfr.T43.«s404.32», "b", some 1⟩], quote := "Reclamation may reduce the non-Federal cost-share" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.32», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.32», "b", some 1⟩, rules := [] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s404_33 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s404.33»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s404.33», "", none⟩, rules := [{ kind := .effect, who := "Reclamation", what := "fund 50 percent of feasibility study costs", amt := "50%", refs := [⟨UsLaw.Cfr.T43.«s404.11», "a", some 0⟩, ⟨UsLaw.Cfr.T43.«s404.11», "b", some 1⟩], quote := "Reclamation will be responsible for 50" }] }],
-    worded := [none] }
-
-noncomputable def c_s404_34 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s404.34»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s404.34», "", none⟩, rules := [{ kind := .power, who := "Reclamation", what := "reduce non-Federal feasibility study cost-share below 50 percent", cond := ["overwhelming Federal interest", "hardship", "partner Federal agencies consulted"], amt := "less than 50%", refs := [⟨UsLaw.Cfr.T43.«s404.34», "a", some 0⟩, ⟨UsLaw.Cfr.T43.«s404.34», "b", some 1⟩], quote := "Reclamation may reduce the non-Federal cost-share" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.34», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.34», "b", some 1⟩, rules := [] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s404_35 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s404.35»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s404.35», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "pay over 50 percent of feasibility study costs", cond := ["system serves community exceeding 50,000 inhabitants"], refs := [⟨UsLaw.Cfr.T43.«s404.8», "", none⟩, ⟨UsLaw.Cfr.T43.«s404.39», "", none⟩], quote := "you may be required to pay more" }] }],
-    worded := [none] }
-
-noncomputable def c_s404_36 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s404.36»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s404.36», "", none⟩, rules := [{ kind := .prohibition, who := "Reclamation", what := "reimburse or provide funding for studies completed without assistance", refs := [⟨UsLaw.Cfr.T43.«s404.11», "a", some 0⟩, ⟨UsLaw.Cfr.T43.«s404.11», "b", some 1⟩], quote := "Reclamation will not reimburse you or provide" }] }],
-    worded := [none] }
-
-noncomputable def c_s404_37 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s404.37»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s404.37», "", none⟩, rules := [{ kind := .duty, who := "Reclamation", what := "determine non-Federal construction cost share in feasibility report", amt := "at least 25%", refs := [⟨UsLaw.Cfr.T43.«s404.37», "a", some 0⟩, ⟨UsLaw.Cfr.T43.«s404.37», "b", some 1⟩, ⟨UsLaw.Cfr.T43.«s404.39», "", none⟩], quote := "Reclamation will determine the appropriate non-Federal share" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.37», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.37», "b", some 1⟩, rules := [] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s404_38 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s404.38»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s404.38», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.38», "a", some 0⟩, rules := [{ kind := .duty, who := "Reclamation", what := "base tribal construction cost share on capability to pay", amt := "at least 25%", refs := [⟨UsLaw.Cfr.T43.«s404.39», "", none⟩], quote := "Consideration of an Indian tribe's capability to" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.38», "b", some 1⟩, rules := [{ kind := .power, who := "Reclamation", what := "recommend deferring collection of tribal non-Federal construction costs", cond := ["tribe incapable of paying at least 25%"], refs := [⟨UsLaw.Cfr.T43.«s404.38», "a", some 0⟩, ⟨UsLaw.Cfr.T43.«s404.38», "a", some 0⟩], quote := "Reclamation may recommend in its feasibility report" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s404_39 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s404.39»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s404.39», "", none⟩, rules := [{ kind := .duty, who := "Reclamation", what := "consider specified factors in evaluating construction cost-share capability", refs := [⟨UsLaw.Cfr.T43.«s404.39», "a", some 0⟩, ⟨UsLaw.Cfr.T43.«s404.39», "b", some 4⟩, ⟨UsLaw.Cfr.T43.«s404.39», "c", some 5⟩, ⟨UsLaw.Cfr.T43.«s404.39», "d", some 18⟩, ⟨UsLaw.Cfr.T43.«s404.39», "e", some 19⟩, ⟨UsLaw.Cfr.T43.«s404.39», "f", some 20⟩, ⟨UsLaw.Cfr.T43.«s404.39», "g", some 21⟩, ⟨UsLaw.Cfr.T43.«s404.39», "h", some 22⟩, ⟨UsLaw.Cfr.T43.«s404.39», "h/i", some 23⟩], quote := "Reclamation will consider the following factors:" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.39», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.39», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.39», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.39», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.39», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.39», "c", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.39», "c/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.39», "c/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.39», "c/3", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.39», "c/4", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.39», "c/5", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.39», "c/6", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.39», "c/7", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.39», "c/8", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.39», "c/9", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.39», "c/10", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.39», "c/11", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.39», "c/12", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.39», "d", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.39», "e", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.39», "f", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.39», "g", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.39», "h", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.39», "h/i", some 23⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
-
-noncomputable def c_s404_40 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s404.40»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s404.40», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "pay 100 percent of operation, maintenance, and replacement costs", amt := "100%", quote := "You are required to pay 100" }] }],
-    worded := [none] }
-
-noncomputable def c_s404_41 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s404.41»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s404.41», "", none⟩, rules := [{ kind := .procedure, who := "applicant", what := "conduct appraisal investigations under Reclamation-approved standards", quote := "Appraisal investigations will be conducted in accordance" }] }],
-    worded := [none] }
-
-noncomputable def c_s404_42 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s404.42»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s404.42», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "schedule appraisal investigation completion within 2 years of initiation", exc := ["Reclamation agrees otherwise in writing"], quote := "An appraisal investigation must be scheduled for" }] }],
-    worded := [none] }
-
-noncomputable def c_s404_43 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s404.43»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s404.43», "a", some 0⟩, rules := [{ kind := .duty, who := "Reclamation", what := "evaluate appraisal readiness and notify applicant within 90 business days", quote := "Reclamation will notify you in writing of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.43», "b", some 1⟩, rules := [{ kind := .right, who := "applicant", what := "receive written reasons and re-submit corrected appraisal investigation", quote := "you will have an opportunity to make" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.43», "c", some 2⟩, rules := [{ kind := .duty, who := "Reclamation", what := "review completed appraisal investigation and document findings in report", refs := [⟨UsLaw.Cfr.T43.«s404.44», "", none⟩, ⟨UsLaw.Cfr.T43.«s404.45», "", none⟩], quote := "Reclamation will document its findings in an" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.43», "d", some 3⟩, rules := [{ kind := .duty, who := "Reclamation", what := "complete review within 180 business days from receipt", amt := "180 business days", quote := "review of an appraisal investigation will take" }] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.4», "a", some 0⟩, rules := [{ kind := .duty, who := "authorized officer", what := "issue and send notice of realty action", quote := "notice of realty action indicating the" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.4», "b", some 1⟩, rules := [{ kind := .duty, who := "authorized officer", what := "specify proposed use and form of negotiation", quote := "notice shall include the use proposed" },
+        { kind := .effect, who := "notice of realty action", what := "not a specific action implementing management plan", quote := "notice of realty action is not" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.4», "c", some 2⟩, rules := [{ kind := .duty, who := "authorized officer", what := "publish notice in Federal Register and local newspaper", quote := "notice of realty action shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.4», "d", some 3⟩, rules := [{ kind := .prohibition, who := "authorized officer", what := "process application submitted before notice of realty action", quote := "shall not be processed and shall" },
+        { kind := .effect, who := "application return", what := "not subject to appeal or protest", quote := "Return of an application shall not" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s404_44 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s404.44»,
+noncomputable def c_s2920_5_1 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2920.5-1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s404.44», "", none⟩, rules := [{ kind := .duty, who := "Reclamation", what := "apply specified criteria to determine feasibility study recommendation", scope := "appraisal investigation review", refs := [⟨UsLaw.Cfr.T43.«s404.44», "a", some 0⟩, ⟨UsLaw.Cfr.T43.«s404.44», "b", some 1⟩, ⟨UsLaw.Cfr.T43.«s404.44», "c", some 2⟩], quote := "Reclamation will apply the following criteria" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.44», "a", some 0⟩, rules := [{ kind := .duty, who := "Reclamation", what := "evaluate whether reasonable range of alternatives formulated", scope := "appraisal investigation review", quote := "Whether a reasonable range of alternatives" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.44», "b", some 1⟩, rules := [{ kind := .duty, who := "Reclamation", what := "determine whether recommendation is supported by appraisal analysis", scope := "appraisal investigation review", quote := "Whether the recommendation for further study" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.44», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.44», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Reclamation", what := "determine whether alternative identifies viable sufficient water supplies", scope := "appraisal investigation review", quote := "Identifies viable water supplies and water" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.44», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Reclamation", what := "determine whether alternative positively affects public health and safety", scope := "appraisal investigation review", quote := "Has a positive effect on public" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.44», "c/3", some 5⟩, rules := [{ kind := .duty, who := "Reclamation", what := "determine whether alternative will meet water demand", scope := "appraisal investigation review", quote := "Will meet water demand, including projected" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.44», "c/4", some 6⟩, rules := [{ kind := .duty, who := "Reclamation", what := "determine whether alternative provides environmental benefits", scope := "appraisal investigation review", quote := "Provides environmental benefits, including source water" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.44», "c/5", some 7⟩, rules := [{ kind := .duty, who := "Reclamation", what := "determine whether alternative applies regional perspective and promotes benefits", scope := "appraisal investigation review", quote := "Applies a regional or watershed perspective" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.44», "c/6", some 8⟩, rules := [{ kind := .duty, who := "Reclamation", what := "determine whether alternative implements integrated water management approach", scope := "appraisal investigation review", quote := "Implements an integrated water resources management" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.44», "c/7", some 9⟩, rules := [{ kind := .duty, who := "Reclamation", what := "determine whether alternative enhances water management flexibility", scope := "appraisal investigation review", quote := "Enhances water management flexibility, including providing" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.44», "c/8", some 10⟩, rules := [{ kind := .duty, who := "Reclamation", what := "determine whether alternative promotes long-term water protection", scope := "appraisal investigation review", quote := "Promotes long-term protection of water" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.44», "c/9", some 11⟩, rules := [{ kind := .duty, who := "Reclamation", what := "determine whether alternative includes reasonable supported cost estimates", scope := "appraisal investigation review", quote := "Includes preliminary cost estimates that are" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.44», "c/10", some 12⟩, rules := [{ kind := .duty, who := "Reclamation", what := "determine whether alternative is cost-effective under Principles and Guidelines", scope := "appraisal investigation review", refs := [⟨UsLaw.Cfr.T43.«s404.4», "", none⟩], quote := "Is cost-effective and generates national" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.44», "c/11", some 13⟩, rules := [{ kind := .duty, who := "Reclamation", what := "determine whether sponsor can pay 100 percent OM&R costs", amt := "100%", scope := "feasibility study evaluation", quote := "project sponsor has the capability to" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.44», "c/12", some 14⟩, rules := [{ kind := .duty, who := "Reclamation", what := "consider other factors Reclamation deems appropriate", scope := "appraisal investigation review", quote := "Other factors that Reclamation deems appropriate." }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.5-1», "a", some 0⟩, rules := [{ kind := .prohibition, who := "applicant", what := "file application before notice of realty action publication", quote := "Only after publication of a notice" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.5-1», "b", some 1⟩, rules := [{ kind := .effect, who := "application filing", what := "gives no right to use public lands", quote := "gives no right to use the" }] }],
+    worded := [some 0, some 1] }
 
-noncomputable def c_s404_45 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s404.45»,
+noncomputable def c_s2920_5_2 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2920.5-2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s404.45», "", none⟩, rules := [{ kind := .duty, who := "Reclamation", what := "include feasibility study appropriateness finding and supporting reasons", scope := "appraisal report", refs := [⟨UsLaw.Cfr.T43.«s404.44», "", none⟩], quote := "The appraisal report prepared by Reclamation" }] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.5-2», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "include notice reference and land use description", quote := "Applications for land use authorizations shall" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.5-2», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "include details of proposed uses and activities", quote := "Details of the proposed uses and" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.5-2», "a/2", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "describe facilities, access needs, and special easements", quote := "description of all facilities for which" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.5-2», "a/3", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "include map and legal description of locations", quote := "map of sufficient scale to allow" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.5-2», "a/4", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "include construction schedule for facilities", quote := "schedule for construction of any facilities" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.5-2», "b", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.5-2», "b/1", some 6⟩, rules := [{ kind := .power, who := "authorized officer", what := "require applicant to fund studies or environmental data", refs := [⟨UsLaw.Usc.T42.«s4321», "", none⟩, ⟨UsLaw.Usc.T16.«s470», "", none⟩, ⟨UsLaw.Usc.T16.«s469», "", none⟩], quote := "may require the applicant(s) to fund" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.5-2», "b/2", some 7⟩, rules := [{ kind := .power, who := "authorized officer", what := "require applicant furnish licenses, permits, or approval documents", quote := "may require the applicant to furnish" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.5-2», "b/3", some 8⟩, rules := [{ kind := .power, who := "authorized officer", what := "require evidence of technical and financial capability", quote := "may require evidence that the applicant" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.5-2», "c", some 9⟩, rules := [{ kind := .duty, who := "applicant", what := "include name and legal mailing address", quote := "application shall include the name and" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.5-2», "d", some 10⟩, rules := [{ kind := .duty, who := "non-individual applicant", what := "include name and address of authorized agent", cond := ["applicant is other than individual"], quote := "application shall include the name and" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.5-2», "e", some 11⟩, rules := [{ kind := .effect, who := "Federal departments and agencies", what := "unqualified to hold land use authorizations", quote := "not qualified to hold land use" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.5-2», "f", some 12⟩, rules := [{ kind := .permission, who := "applicant", what := "cross-reference information previously submitted in land use proposal", refs := [⟨UsLaw.Cfr.T43.«s2920.2», "", none⟩], quote := "need only refer to that proposal" },
+        { kind := .duty, who := "applicant", what := "certify no changes in referenced proposal information", quote := "applicant shall certify that there have" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s2920_5_3 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2920.5-3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.5-3», "", none⟩, rules := [{ kind := .duty, who := "authorized officer", what := "review application for conformance with notice", quote := "Every application shall be reviewed to" },
+        { kind := .power, who := "authorized officer", what := "deny noncompliant application with written explanation", quote := "application may be denied, and the" }] }],
     worded := [none] }
 
-noncomputable def c_s404_46 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s404.46»,
+noncomputable def c_s2920_5_4 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2920.5-4»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s404.46», "", none⟩, rules := [{ kind := .duty, who := "Reclamation", what := "provide appraisal report to sponsor, publish notice, provide public copy", quote := "A copy of the appraisal report" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.5-4», "a", some 0⟩, rules := [{ kind := .power, who := "authorized officer", what := "offer land use authorizations competitively", quote := "authorizations may be offered on a competitive basis" },
+        { kind := .procedure, who := "authorized officer", what := "award authorizations based on public benefit capability and bid", quote := "authorizations shall be awarded on the basis" },
+        { kind := .prohibition, who := "authorized officer", what := "consider bid at less than fair market value", quote := "less than fair market value shall not" },
+        { kind := .duty, who := "bidder", what := "submit information required by realty action notice", quote := "bidder shall submit information required" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.5-4», "b", some 1⟩, rules := [{ kind := .power, who := "authorized officer", what := "offer authorizations on negotiated non-competitive basis", quote := "authorizations may be offered on a negotiated" },
+        { kind := .prohibition, who := "bidder", what := "submit non-competitive bid below fair market value", quote := "non-competitive bid shall not be for less" }] }],
+    worded := [some 0, some 1] }
 
-noncomputable def c_s404_47 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s404.47»,
+noncomputable def c_s2920_5_5 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2920.5-5»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s404.47», "", none⟩, rules := [{ kind := .duty, who := "Reclamation", what := "conduct feasibility studies in accordance with governing standards", refs := [⟨UsLaw.Cfr.T43.«s404.4», "", none⟩], quote := "Feasibility studies will be conducted in" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.5-5», "a", some 0⟩, rules := [{ kind := .duty, who := "authorized officer", what := "select one application for further processing", quote := "authorized officer shall select one application" },
+        { kind := .duty, who := "authorized officer", what := "provide public notice and notify selected applicant", quote := "authorized officer shall provide public notice" },
+        { kind := .duty, who := "authorized officer", what := "reject and return all other applications", quote := "other applications shall be rejected and returned" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.5-5», "b", some 1⟩, rules := [{ kind := .duty, who := "selected applicant", what := "submit additional information authorized officer considers necessary", quote := "applicant shall submit any additional information" }] }],
+    worded := [some 0, some 1] }
 
-noncomputable def c_s404_48 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s404.48»,
+noncomputable def c_s2920_6 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2920.6»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s404.48», "a", some 0⟩, rules := [{ kind := .duty, who := "Reclamation", what := "evaluate feasibility study completeness and give written notice", when := "within 90 business days of receipt", quote := "Reclamation will evaluate whether the feasibility" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.48», "b", some 1⟩, rules := [{ kind := .duty, who := "Reclamation", what := "notify in writing of deficiencies with opportunity to correct", cond := ["study lacks required information"], quote := "If the feasibility study does not" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.48», "c", some 2⟩, rules := [{ kind := .duty, who := "Reclamation", what := "review study under criteria to determine congressional recommendation", cond := ["study includes required information"], refs := [⟨UsLaw.Cfr.T43.«s404.49», "", none⟩], quote := "Once Reclamation determines that the feasibility" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.48», "d", some 3⟩, rules := [{ kind := .duty, who := "Reclamation", what := "complete review of feasibility study", when := "within 180 business days from readiness", quote := "Reclamation's review of the feasibility study" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.48», "e", some 4⟩, rules := [{ kind := .duty, who := "Reclamation", what := "document findings in feasibility report", refs := [⟨UsLaw.Cfr.T43.«s404.50», "", none⟩], quote := "Reclamation will document its findings in" }] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.6», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "pay identifiable processing costs or equal share of unidentifiable costs", quote := "each applicant shall be liable for the" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.6», "b", some 1⟩, rules := [{ kind := .duty, who := "selected applicant", what := "pay cost recovery fees for reasonable costs incurred", refs := [⟨UsLaw.Cfr.T43.«s2804.14», "", none⟩, ⟨UsLaw.Cfr.T43.«s2805.16», "", none⟩], quote := "selected land use applicant shall pay cost" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.6», "c", some 2⟩, rules := [{ kind := .power, who := "authorized officer", what := "require advance payment for estimated processing costs", quote := "authorized officer may, before beginning any" },
+        { kind := .duty, who := "authorized officer", what := "assess and collect actual processing costs before granting authorization", refs := [⟨UsLaw.Cfr.T43.«s2804.14», "", none⟩, ⟨UsLaw.Cfr.T43.«s2805.16», "", none⟩], quote := "authorized officer shall assess and collect" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.6», "d", some 3⟩, rules := [{ kind := .duty, who := "selected applicant", what := "pay reasonable processing and termination costs upon withdrawal", when := "within 30 days of notice", quote := "responsible for all reasonable costs incurred" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.6», "e", some 4⟩, rules := [{ kind := .duty, who := "holder", what := "make advance payments for monitoring operations and maintenance", refs := [⟨UsLaw.Cfr.T43.«s2920.8», "a", some 0⟩], quote := "Advance payments based on a schedule" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.6», "f", some 5⟩, rules := [{ kind := .duty, who := "selected applicant", what := "submit payment for monitoring rehabilitation or restoration", when := "before authorization is issued", quote := "selected applicant shall, before a land" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.6», "g", some 6⟩, rules := [{ kind := .power, who := "authorized officer", what := "refund overpayment or adjust next billing", refs := [⟨UsLaw.Usc.T43.«s1734», "", none⟩, ⟨UsLaw.Cfr.T43.«s2920.6», "b", some 1⟩, ⟨UsLaw.Cfr.T43.«s2920.6», "d", some 3⟩, ⟨UsLaw.Cfr.T43.«s2920.6», "e", some 4⟩], quote := "refund may be made by the authorized" },
+        { kind := .prohibition, who := "applicant or holder", what := "set off claimed debt without prior written approval", quote := "Neither an applicant nor a holder of" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.6», "h", some 7⟩, rules := [{ kind := .duty, who := "authorized officer", what := "provide cost estimate to selected applicant upon request", quote := "authorized officer shall, on request, give" },
+        { kind := .effect, who := "cost recovery fee", what := "not limited to projected estimate if actual costs exceed", quote := "payment of cost recovery fees shall not" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.6», "i", some 8⟩, rules := [{ kind := .duty, who := "joint applicants", what := "jointly and severally liable for costs under this section", quote := "each such party shall be jointly and" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.6», "j", some 9⟩, rules := [{ kind := .effect, who := "authorization modification request", what := "treated as new application for cost recovery purposes", quote := "treated as a new application for cost" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s2920_7 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2920.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.7», "a", some 0⟩, rules := [{ kind := .right, who := "United States", what := "reserve right to use public lands compatibly", quote := "United States reserves the right to use" },
+        { kind := .right, who := "government personnel", what := "enter premises on official business at all times", quote := "personnel shall at all times have the" },
+        { kind := .prohibition, who := "holder", what := "close or obstruct roads or trails in public use", quote := "Holders shall not close or otherwise obstruct" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.7», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.7», "b/1", some 2⟩, rules := [{ kind := .duty, who := "authorized officer", what := "include terms carrying out applicable law and regulations", quote := "Carry out the purposes of applicable law" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.7», "b/2", some 3⟩, rules := [{ kind := .duty, who := "authorized officer", what := "include terms minimizing damage to scenic resources and environment", quote := "Minimize damage to scenic, cultural and aesthetic" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.7», "b/3", some 4⟩, rules := [{ kind := .duty, who := "authorized officer", what := "include terms requiring compliance with air and water standards", quote := "Require compliance with air and water quality" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.7», "b/4", some 5⟩, rules := [{ kind := .duty, who := "authorized officer", what := "include terms requiring compliance with more stringent State standards", quote := "Require compliance with State standards for public" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.7», "c", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.7», "c/1", some 7⟩, rules := [{ kind := .power, who := "authorized officer", what := "include terms protecting Federal property and economic interests", quote := "Protect Federal property and economic interests" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.7», "c/2", some 8⟩, rules := [{ kind := .power, who := "authorized officer", what := "include terms managing public lands efficiently", quote := "Manage efficiently the public lands which are" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.7», "c/3", some 9⟩, rules := [{ kind := .power, who := "authorized officer", what := "include terms protecting lives and property", quote := "Protect lives and property" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.7», "c/4", some 10⟩, rules := [{ kind := .power, who := "authorized officer", what := "include terms protecting subsistence resource interests of local individuals", quote := "Protect the interests of individuals living in" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.7», "c/5", some 11⟩, rules := [{ kind := .power, who := "authorized officer", what := "include terms requiring location causing least environmental damage", quote := "Require the use to be located in" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.7», "c/6", some 12⟩, rules := [{ kind := .power, who := "authorized officer", what := "include terms otherwise protecting public interest", quote := "Otherwise protect the public interest" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.7», "d", some 13⟩, rules := [{ kind := .duty, who := "holder", what := "pay in advance fair market value of materials cut or removed", quote := "pay in advance the fair market value" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.7», "e", some 14⟩, rules := [{ kind := .prohibition, who := "holder", what := "use public lands for unauthorized purposes without approval", quote := "not use the public lands for any" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.7», "f", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.7», "f/1", some 16⟩, rules := [{ kind := .duty, who := "holder", what := "pay United States full value for damage caused", quote := "pay the United States the full value" },
+        { kind := .effect, who := "holder", what := "held to strict liability upon Secretary's hazard determination", exc := ["damages result from war or United States negligence"], quote := "held to standards of strict liability where" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.7», "f/2", some 17⟩, rules := [{ kind := .duty, who := "holder", what := "pay third parties full value of all injuries or damage", quote := "pay third parties the full value of" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.7», "f/3", some 18⟩, rules := [{ kind := .duty, who := "holder", what := "indemnify or hold harmless United States against damages liability", quote := "indemnify or hold harmless the United States" },
+        { kind := .duty, who := "State or local government holder", what := "repair all damages in lieu of liability assumption", cond := ["government has no legal power to assume liability"], quote := "required to repair all damages" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.7», "g", some 19⟩, rules := [{ kind := .power, who := "authorized officer", what := "require bond or other security", quote := "authorized officer may require a bond or" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.7», "h", some 20⟩, rules := [{ kind := .exemption, who := "existing authorization", what := "not affected and administered under issuance statutory authority", quote := "existing on the effective date of this" },
+        { kind := .effect, who := "renewal proposal filing", what := "deemed agreement to convert to current statutory authority", quote := "considered to have agreed to convert the" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.7», "i", some 21⟩, rules := [{ kind := .right, who := "compliant holder", what := "preferred user for new authorization upon renewal request", cond := ["lands not needed for another use"], quote := "preferred user for a new land use" },
+        { kind := .effect, who := "permit renewal", what := "subject to new terms and conditions", quote := "Renewal, if granted, shall be subject to" },
+        { kind := .effect, who := "permit", what := "automatically renewable upon rental payment if terms so specify", exc := ["notified of nonrenewal within 60 days of expiration"], quote := "permit may be automatically renewable upon payment" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.7», "j", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.7», "j/1", some 23⟩, rules := [{ kind := .duty, who := "transferee", what := "comply with provisions of section 2920.2-3", refs := [⟨UsLaw.Cfr.T43.«s2920.2-3», "", none⟩], quote := "transferee shall comply with the provisions" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.7», "j/2", some 24⟩, rules := [{ kind := .power, who := "authorized officer", what := "modify terms upon transfer", quote := "authorized officer may modify the terms and" },
+        { kind := .duty, who := "transferee", what := "agree in writing to comply with modified terms", quote := "transferee shall agree, in writing, to" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.7», "j/3", some 25⟩, rules := [{ kind := .effect, who := "transfer", what := "ineffective until approved by authorized officer", quote := "Transfers shall not take effect until approved" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.7», "k", some 26⟩, rules := [{ kind := .effect, who := "public lands conveyance", what := "subject to lease or easement", cond := ["included in lease or easement"], quote := "conveyance shall be made subject to the" },
+        { kind := .duty, who := "authorized officer", what := "revoke permits prior to disposal of public lands", quote := "Permits shall be revoked prior to disposal" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26] }
+
+noncomputable def c_s2920_8 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2920.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.8», "a/1", some 1⟩, rules := [{ kind := .duty, who := "holder", what := "pay rental in advance based on fair market value", quote := "Holders of a land use authorization shall" },
+        { kind := .prohibition, who := "authorized officer", what := "set rental less than fair market value", quote := "no case shall the rental be less" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.8», "a/2", some 2⟩, rules := [{ kind := .power, who := "authorized officer", what := "adjust lease and easement rental fees every 5 years or earlier", quote := "Rental fees for leases and easements may" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.8», "a/3", some 3⟩, rules := [{ kind := .penalty, who := "delinquent holder", what := "late charge of 1 percent or 15 dollars monthly", amt := "max(0.01 * unpaid, $15/month)", quote := "late charge of 1 percent per month" },
+        { kind := .effect, who := "untimely rental payment", what := "cause for termination of authorization", quote := "Failure to pay the rental fee in" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.8», "b", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "accompany renewal transfer or assignment request with cost recovery fees", refs := [⟨UsLaw.Cfr.T43.«s2804.14», "", none⟩, ⟨UsLaw.Cfr.T43.«s2805.16», "", none⟩], quote := "must be accompanied by non-refundable cost" }] }],
+    worded := [some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s2920_9_1 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2920.9-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.9-1», "a", some 0⟩, rules := [{ kind := .permission, who := "selected applicant", what := "proceed with construction immediately upon receipt and acceptance", exc := ["otherwise stated in authorization"], quote := "construction may proceed immediately upon receipt" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.9-1», "b", some 1⟩, rules := [{ kind := .prohibition, who := "holder", what := "construct prior to issuance of Notice to Proceed", cond := ["authorization requires specific permission"], quote := "no construction shall occur until an appropriate" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.9-1», "c", some 2⟩, rules := [{ kind := .duty, who := "authorized officer", what := "inspect and monitor construction", quote := "authorized officer shall inspect and monitor" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.9-1», "d", some 3⟩, rules := [{ kind := .power, who := "authorized officer", what := "require holder to designate field representative", quote := "may be required to designate a field" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.9-1», "e", some 4⟩, rules := [{ kind := .power, who := "authorized officer", what := "require holder to provide proof of construction compliance", quote := "may be required to provide proof of" },
+        { kind := .permission, who := "holder", what := "begin facility operation after providing proof", quote := "operation of the authorized facilities may begin" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s404_49 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s404.49»,
+noncomputable def c_s2920_9_2 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2920.9-2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s404.49», "", none⟩, rules := [{ kind := .duty, who := "Reclamation", what := "ensure Presidential consistency and apply construction recommendation criteria", scope := "feasibility study review", refs := [⟨UsLaw.Cfr.T43.«s404.49», "a", some 0⟩, ⟨UsLaw.Cfr.T43.«s404.49», "b", some 1⟩, ⟨UsLaw.Cfr.T43.«s404.49», "c", some 2⟩, ⟨UsLaw.Cfr.T43.«s404.49», "d", some 5⟩], quote := "In reviewing a feasibility study, Reclamation" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.49», "a", some 0⟩, rules := [{ kind := .duty, who := "Reclamation", what := "evaluate degree project meets prioritization criteria", scope := "feasibility study review", refs := [⟨UsLaw.Cfr.T43.«s404.13», "", none⟩], quote := "The degree to which the project" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.49», "b", some 1⟩, rules := [{ kind := .duty, who := "Reclamation", what := "evaluate outcome of environmental analysis", scope := "feasibility study review", quote := "The outcome of the environmental analysis;" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.49», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.49», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Reclamation", what := "determine whether clearly defined Federal nexus exists", scope := "feasibility study review", quote := "A clearly defined Federal nexus to" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.49», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Reclamation", what := "evaluate Federal project cost relative to likely available Federal resources", scope := "feasibility study review", quote := "The Federal cost of the project" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.49», "d", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.49», "d/1", some 6⟩, rules := [{ kind := .duty, who := "Reclamation", what := "evaluate whether alternative addresses water demand", scope := "feasibility study review", quote := "Addresses near and long-term water demand;" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.49», "d/2", some 7⟩, rules := [{ kind := .duty, who := "Reclamation", what := "evaluate whether alternative advances public health, safety, and benefits", scope := "feasibility study review", quote := "Advances public health and safety and" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.49», "d/3", some 8⟩, rules := [{ kind := .duty, who := "Reclamation", what := "evaluate whether alternative addresses environmental quality and source protection", scope := "feasibility study review", quote := "Addresses environmental quality and source water" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.49», "d/4", some 9⟩, rules := [{ kind := .duty, who := "Reclamation", what := "evaluate whether alternative addresses innovative low-quality water treatment", scope := "feasibility study review", quote := "Addresses opportunities to treat and use" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.49», "d/5", some 10⟩, rules := [{ kind := .duty, who := "Reclamation", what := "evaluate whether alternative addresses water conservation opportunities", scope := "feasibility study review", quote := "Addresses opportunities for water conservation through" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.49», "d/6", some 11⟩, rules := [{ kind := .duty, who := "Reclamation", what := "evaluate whether alternative uses economic incentives and market mechanisms", scope := "feasibility study review", quote := "Addresses opportunities to take advantage of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.49», "d/7", some 12⟩, rules := [{ kind := .duty, who := "Reclamation", what := "evaluate whether cost estimates are reasonable and supported", scope := "feasibility study review", quote := "Includes a reasonable and supported estimate" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.49», "d/8", some 13⟩, rules := [{ kind := .duty, who := "Reclamation", what := "evaluate whether alternative is consistent with Principles and Guidelines", scope := "feasibility study review", refs := [⟨UsLaw.Cfr.T43.«s404.4», "", none⟩], quote := "Is consistent with the Principles and" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.49», "d/9", some 14⟩, rules := [{ kind := .duty, who := "Reclamation", what := "evaluate OM&R plan, rate schedule, and cost allocation", scope := "feasibility study review", quote := "Includes a reasonable and supported operation," }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.49», "d/10", some 15⟩, rules := [{ kind := .duty, who := "Reclamation", what := "evaluate capability to pay required construction and OM&R costs", amt := "at least 25% design/construction; 100% OM&R", scope := "feasibility study review", quote := "Demonstrates your financial capability to pay" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.49», "d/11", some 16⟩, rules := [{ kind := .duty, who := "Reclamation", what := "evaluate whether project is eligible for guaranteed loans", scope := "feasibility study review", quote := "Is eligible for guaranteed loans;" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.49», "d/12", some 17⟩, rules := [{ kind := .duty, who := "Reclamation", what := "evaluate administrative and financial project controls", scope := "feasibility study review", quote := "Includes adequate administrative and financial controls" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.49», "d/13", some 18⟩, rules := [{ kind := .duty, who := "Reclamation", what := "evaluate eligibility under other Federal assistance authorities", scope := "feasibility study review", quote := "Is eligible for assistance under other" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.49», "d/14", some 19⟩, rules := [{ kind := .duty, who := "Reclamation", what := "evaluate technical feasibility within industry standards", scope := "feasibility study review", quote := "Is technically feasible and can be" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.49», "d/15", some 20⟩, rules := [{ kind := .duty, who := "Reclamation", what := "evaluate partnerships with governmental or Federal entities", scope := "feasibility study review", quote := "Involves partnerships with other state, local," }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.49», "d/16", some 21⟩, rules := [{ kind := .duty, who := "Reclamation", what := "evaluate tribal economic self-sufficiency goal attainment", scope := "Indian tribes and tribal organizations", quote := "In the case of Indian tribes" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.49», "d/17", some 22⟩, rules := [{ kind := .duty, who := "Reclamation", what := "evaluate project schedule, budget, management, and deliverables", scope := "feasibility study review", quote := "The degree to which the proposed" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.49», "d/18", some 23⟩, rules := [{ kind := .duty, who := "Reclamation", what := "evaluate other appropriate factors and criteria", scope := "feasibility study review", quote := "Other factors and criteria that Reclamation" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
-
-noncomputable def c_s404_50 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s404.50»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s404.50», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.50», "a", some 0⟩, rules := [{ kind := .duty, who := "Reclamation", what := "include feasibility finding and supporting reasons in feasibility report", refs := [⟨UsLaw.Cfr.T43.«s404.50», "", none⟩], quote := "Reclamation's finding as to whether the" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.50», "b", some 1⟩, rules := [{ kind := .duty, who := "Reclamation", what := "include construction authorization recommendation to Congress and supporting reasons", refs := [⟨UsLaw.Cfr.T43.«s404.50», "", none⟩, ⟨UsLaw.Cfr.T43.«s404.49», "", none⟩], quote := "A recommendation to Congress regarding whether" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.50», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.50», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Reclamation", what := "include capital construction cost shares and allocations in report", cond := ["recommended for construction"], refs := [⟨UsLaw.Cfr.T43.«s404.50», "", none⟩], quote := "The appropriate Federal and non-Federal share" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.50», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Reclamation", what := "include grant and loan guarantee amounts forming Federal share", cond := ["recommended for construction"], refs := [⟨UsLaw.Cfr.T43.«s404.50», "", none⟩], quote := "What amount of grants, loan guarantees," }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.50», "c/3", some 5⟩, rules := [{ kind := .duty, who := "Reclamation", what := "include annual OM&R costs and allocations in report", cond := ["recommended for construction"], refs := [⟨UsLaw.Cfr.T43.«s404.50», "", none⟩], quote := "The annual operation, maintenance, and replacement" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.50», "c/4", some 6⟩, rules := [{ kind := .duty, who := "Reclamation", what := "include financial capability assessment of each project sponsor", cond := ["recommended for construction"], refs := [⟨UsLaw.Cfr.T43.«s404.50», "", none⟩], quote := "An assessment of the financial capability" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s404_51 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s404.51»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s404.51», "", none⟩, rules := [{ kind := .duty, who := "Administration", what := "review all proposed funding projects before feasibility report finalization", quote := "The Administration will review all projects" }] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.9-2», "", none⟩, rules := [{ kind := .duty, who := "authorized officer", what := "inspect and monitor operation and maintenance", quote := "authorized officer shall inspect and monitor the" },
+        { kind := .duty, who := "holder", what := "take corrective action required by authorized officer", quote := "holder of the land use authorization shall" }] }],
     worded := [none] }
 
-noncomputable def c_s404_52 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s404.52»,
+noncomputable def c_s2920_9_3 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2920.9-3»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s404.52», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.52», "a", some 0⟩, rules := [{ kind := .duty, who := "Reclamation", what := "provide feasibility report to sponsor", when := "upon completion", quote := "Provide the feasibility report to you;" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.52», "b", some 1⟩, rules := [{ kind := .duty, who := "Reclamation", what := "submit feasibility report to designated Senate and House committees", when := "upon completion", quote := "Submit the feasibility report to the" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.52», "c", some 2⟩, rules := [{ kind := .duty, who := "Reclamation", what := "make report and associated study documents publicly available", when := "upon completion", quote := "Make the report publicly available, along" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.52», "d", some 3⟩, rules := [{ kind := .duty, who := "Reclamation", what := "publish notice of results availability in Federal Register", when := "upon completion", quote := "Publish in the Federal Register a" }] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.9-3», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.9-3», "a/1", some 1⟩, rules := [{ kind := .effect, who := "authorization", what := "automatically terminates upon occurrence of fixed or agreed event", quote := "automatically terminate by operation of law upon" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.9-3», "a/2", some 2⟩, rules := [{ kind := .power, who := "authorized officer", what := "terminate authorization for noncompliance with law or terms", quote := "Noncompliance with applicable law, regulations or terms" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.9-3», "a/3", some 3⟩, rules := [{ kind := .effect, who := "continuous two-year nonuse or non-construction", what := "presumption of abandonment and termination", quote := "continuous 2-year period shall constitute a presumption" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.9-3», "a/4", some 4⟩, rules := [{ kind := .power, who := "authorized officer", what := "terminate authorization by mutual agreement", quote := "Mutual agreement that the land use authorization" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.9-3», "a/5", some 5⟩, rules := [{ kind := .power, who := "authorized officer", what := "terminate authorization for nonpayment of rent for 2 consecutive months", quote := "Nonpayment of rent for 2 consecutive" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.9-3», "a/6", some 6⟩, rules := [{ kind := .power, who := "authorized officer", what := "terminate permit to dispose of lands or use for other purpose", quote := "permit can be disposed of or used" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.9-3», "b/1", some 8⟩, rules := [{ kind := .duty, who := "authorized officer", what := "issue immediate temporary suspension upon noncompliance endangering health safety environment", quote := "authorized officer shall issue an immediate temporary" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.9-3», "b/2", some 9⟩, rules := [{ kind := .power, who := "authorized officer", what := "issue temporary suspension order orally or in writing at site", quote := "give an immediate temporary susension order orally" },
+        { kind := .duty, who := "holder", what := "cease suspended activity immediately upon receipt of order", quote := "suspended activity shall cease at that time" },
+        { kind := .duty, who := "authorized officer", what := "confirm suspension order by written notice as soon as practicable", quote := "confirm the order by a written notice" },
+        { kind := .power, who := "authorized officer", what := "require correction of defects prior to administrative proceeding", quote := "take such action considered necessary to require" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.9-3», "b/3", some 10⟩, rules := [{ kind := .power, who := "authorized officer", what := "order immediate temporary suspension regardless of other agency action", quote := "order immediate temporary suspension of an activity" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.9-3», "b/4", some 11⟩, rules := [{ kind := .effect, who := "temporary suspension order", what := "remains effective until resumption order is issued", quote := "order of temporary suspension of activities shall" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.9-3», "b/5", some 12⟩, rules := [{ kind := .right, who := "holder", what := "file written request for resumption with supporting facts", quote := "holder may file with the authorized officer" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.9-3», "b/6", some 13⟩, rules := [{ kind := .power, who := "authorized officer", what := "grant or deny resumption request within 5 working days", quote := "render an order to either grant or" },
+        { kind := .effect, who := "resumption request", what := "deemed denied if no order within 5 working days", quote := "considered denied, the holder shall have the" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.9-3», "c", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.9-3», "c/1", some 15⟩, rules := [{ kind := .duty, who := "authorized officer", what := "give written notice of grounds and reasonable time to correct", when := "prior to proceeding to suspend or terminate", quote := "authorized officer shall give written notice to" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.9-3», "c/2", some 16⟩, rules := [{ kind := .duty, who := "authorized officer", what := "give written notice and refer matter to Office of Hearings and Appeals", quote := "refer the matter to the Office of" },
+        { kind := .duty, who := "authorized officer", what := "suspend or revoke authorization if Administrative Law Judge justifies", quote := "suspend or revoke the land use authorization" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.9-3», "c/3", some 17⟩, rules := [{ kind := .duty, who := "authorized officer", what := "terminate suspension order upon determining violation is rectified", quote := "authorized officer shall terminate a suspension order" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2920.9-3», "d", some 18⟩, rules := [{ kind := .duty, who := "holder", what := "remove improvements and restore site within 60 days of termination", exc := ["otherwise agreed in writing or authorization"], quote := "holder shall remove all structures and improvements" },
+        { kind := .effect, who := "unremoved structures", what := "become United States property without relieving holder of removal liability", quote := "become the property of the United States" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
+
+noncomputable def c_s2931_1 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2931.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s2931.1», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2931.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "BLM", what := "state when recreational permit is needed", quote := "State when you need a permit to" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2931.1», "b", some 1⟩, rules := [{ kind := .purpose, who := "BLM", what := "tell how to obtain permit", quote := "Tell you how to obtain the permit" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2931.1», "c", some 2⟩, rules := [{ kind := .purpose, who := "BLM", what := "state fees required to obtain permit", quote := "State the fees you must pay to" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2931.1», "d", some 3⟩, rules := [{ kind := .establishment, who := "BLM", what := "framework for administration of permits", quote := "Establish the framework for BLM's administration" }] }],
     worded := [none, some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s404_53 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s404.53»,
+noncomputable def c_s2931_2 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2931.2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s404.53», "", none⟩, rules := [{ kind := .effect, who := "pre-existing facilities", what := "transfer between Federal and private ownership not authorized by rule", quote := "This rule does not authorize the" }] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s2931.2», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2931.2», "a", some 0⟩, rules := [{ kind := .establishment, who := "BLM", what := "permit and fee systems for Special Recreation Permits", quote := "Special Recreation Permits for commercial use, organized" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2931.2», "b", some 1⟩, rules := [{ kind := .establishment, who := "BLM", what := "permit and fee systems for recreation use permits", quote := "Recreation use permits for use of fee" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s2931_3 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2931.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s2931.3», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2931.3», "a", some 0⟩, rules := [{ kind := .purpose, who := "Congress", what := "recite FLPMA authorities for outdoor recreation regulation", refs := [⟨UsLaw.Usc.T43.«s1701», "a/8", some 8⟩, ⟨UsLaw.Usc.T43.«s1732», "b", some 1⟩, ⟨UsLaw.Usc.T43.«s1733», "", none⟩], quote := "Federal Land Policy and Management Act (FLPMA)" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2931.3», "b", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "recite REA authorities for recreation fees and special permits", refs := [⟨UsLaw.Usc.T16.«s6802», "f", some 38⟩, ⟨UsLaw.Usc.T16.«s6802», "g/2", some 55⟩, ⟨UsLaw.Usc.T16.«s6802», "h", some 82⟩], quote := "Federal Land Recreation Enhancement Act (REA) authorizes" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2931.3», "c", some 2⟩, rules := [{ kind := .purpose, who := "Congress", what := "recite criminal code sentencing authorities", refs := [⟨UsLaw.Usc.T18.«s3571», "", none⟩, ⟨UsLaw.Usc.T18.«s3581», "", none⟩], quote := "18 U.S.C. 3571 and 3581 et seq." }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s2931_8 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2931.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s2931.8», "a", some 0⟩, rules := [{ kind := .right, who := "person adversely affected", what := "appeal decision under parts 4 and 1840", quote := "adversely affected by a decision under this" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2931.8», "b", some 1⟩, rules := [{ kind := .effect, who := "BLM decision", what := "effective immediately and pending appeal unless stay granted", refs := [⟨UsLaw.Cfr.T43.«s4.21», "b", some 1⟩], quote := "go into effect immediately and will remain" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s2931_9 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2931.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s2931.9», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "respond to requests for information to obtain benefit", refs := [⟨UsLaw.Usc.T44.«s3501», "", none⟩], quote := "You must respond to requests for information" }] }],
     worded := [none] }
 
-noncomputable def c_s404_54 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s404.54»,
+noncomputable def c_s2932_11 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2932.11»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s404.54», "", none⟩, rules := [{ kind := .right, who := "non-Federal project sponsor", what := "hold title to rural water project recommended under program", quote := "Title to any rural water project" }] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.11», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.11», "a/1", some 1⟩, rules := [{ kind := .duty, who := "user", what := "obtain Special Recreation Permit for commercial use including vending", exc := ["waived under § 2932.12"], refs := [⟨UsLaw.Cfr.T43.«s2932.12», "", none⟩], quote := "must obtain a Special Recreation Permit" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.11», "a/2", some 2⟩, rules := [{ kind := .duty, who := "user", what := "obtain Special Recreation Permit for competitive use", exc := ["waived under § 2932.12"], refs := [⟨UsLaw.Cfr.T43.«s2932.12», "", none⟩], quote := "must obtain a Special Recreation Permit" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.11», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.11», "b/1", some 4⟩, rules := [{ kind := .power, who := "BLM", what := "require Special Recreation Permit for recreational use of special areas", cond := ["necessary based on planning, resources, conflicts, safety"], quote := "may require you to obtain a" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.11», "b/2", some 5⟩, rules := [{ kind := .power, who := "BLM", what := "require permit for noncommercial noncompetitive organized group activities", cond := ["necessary based on planning, resources, conflicts, safety"], quote := "may require you to obtain a" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.11», "b/3", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.11», "b/3/i", some 7⟩, rules := [{ kind := .power, who := "BLM", what := "require permit for academic uses involving recreation-associated access", cond := ["necessary based on planning, resources, conflicts, safety"], quote := "may require you to obtain a" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.11», "b/3/ii", some 8⟩, rules := [{ kind := .power, who := "BLM", what := "require permit for academic uses involving recreation allocated areas", cond := ["necessary based on planning, resources, conflicts, safety"], quote := "may require you to obtain a" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.11», "b/3/iii", some 9⟩, rules := [{ kind := .power, who := "BLM", what := "require permit for academic uses involving special areas", cond := ["necessary based on planning, resources, conflicts, safety"], quote := "may require you to obtain a" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s2932_12 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2932.12»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.12», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.12», "a", some 0⟩, rules := [{ kind := .power, who := "BLM", what := "waive permit requirement", cond := ["begins/ends non-public, traverses under 1 mile, no appreciable damage"], quote := "We may waive the requirement to" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.12», "b", some 1⟩, rules := [{ kind := .power, who := "BLM", what := "waive permit requirement", cond := ["BLM sponsors or co-sponsors the use"], quote := "BLM sponsors or co-sponsors the use" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.12», "c", some 2⟩, rules := [{ kind := .power, who := "BLM", what := "waive permit requirement", cond := ["competitive event meeting all criteria in (c)(1) through (c)(5)"], refs := [⟨UsLaw.Cfr.T43.«s2932.12», "c/1", some 3⟩, ⟨UsLaw.Cfr.T43.«s2932.12», "c/2", some 4⟩, ⟨UsLaw.Cfr.T43.«s2932.12», "c/3", some 5⟩, ⟨UsLaw.Cfr.T43.«s2932.12», "c/4", some 6⟩, ⟨UsLaw.Cfr.T43.«s2932.12», "c/5", some 7⟩], quote := "We may waive the requirement to" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.12», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.12», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.12», "c/3", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.12», "c/4", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.12», "c/5", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.12», "d", some 8⟩, rules := [{ kind := .power, who := "BLM", what := "waive permit requirement", cond := ["organized group activity meeting criteria in (d)(1) through (d)(4)"], refs := [⟨UsLaw.Cfr.T43.«s2932.12», "d/1", some 9⟩, ⟨UsLaw.Cfr.T43.«s2932.12», "d/2", some 10⟩, ⟨UsLaw.Cfr.T43.«s2932.12», "d/3", some 11⟩, ⟨UsLaw.Cfr.T43.«s2932.12», "d/4", some 12⟩], quote := "We may waive the requirement to" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.12», "d/1", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.12», "d/2", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.12», "d/3", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.12», "d/4", some 12⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s2932_13 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2932.13»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.13», "", none⟩, rules := [{ kind := .duty, who := "BLM", what := "publish notification of special area permit requirement in media and locations", quote := "BLM will publish notification of the" }] }],
     worded := [none] }
 
-noncomputable def all : List Coverage := [c_s49_805, c_s49_810, c_s50_1, c_s50_10, c_s50_11, c_s50_12, c_s50_13, c_s50_14, c_s50_15, c_s50_16, c_s50_2, c_s50_20, c_s50_21, c_s50_3, c_s50_30, c_s50_31, c_s50_32, c_s50_4, c_s50_40, c_s50_41, c_s50_42, c_s50_43, c_s50_44, c_s51_1, c_s51_10, c_s51_11, c_s51_12, c_s51_13, c_s51_14, c_s51_15, c_s51_16, c_s51_17, c_s51_18, c_s51_19, c_s51_2, c_s51_20, c_s51_22, c_s51_23, c_s51_24, c_s51_25, c_s51_26, c_s51_27__part1, c_s51_27__part2, c_s51_28, c_s51_3, c_s51_4, c_s51_5, c_s51_6, c_s51_7, c_s51_8, c_s51_9, c_s1601_0_1, c_s1601_0_2, c_s1601_0_3, c_s1601_0_4, c_s1601_0_5, c_s1601_0_6, c_s1601_0_7, c_s1601_0_8, c_s1610_1, c_s1610_2, c_s1610_3_1, c_s1610_3_2, c_s1610_4_1, c_s1610_4_2, c_s1610_4_3, c_s1610_4_4, c_s1610_4_5, c_s1610_4_6, c_s1610_4_7, c_s1610_4_8, c_s1610_4_9, c_s1610_5_1, c_s1610_5_2, c_s1610_5_3, c_s1610_5_4, c_s1610_5_5, c_s1610_5_6, c_s1610_5_7, c_s1610_6, c_s1610_7_1, c_s1610_7_2, c_s1610_8, c_s1784_0_1, c_s1784_0_2, c_s1784_0_3, c_s1784_0_5, c_s1784_0_6, c_s1784_1_1, c_s1784_1_2, c_s1784_2_1, c_s1784_2_2, c_s1784_3, c_s1784_4_1, c_s1784_4_2, c_s1784_4_3, c_s1784_5_1, c_s404_31, c_s404_32, c_s404_33, c_s404_34, c_s404_35, c_s404_36, c_s404_37, c_s404_38, c_s404_39, c_s404_40, c_s404_41, c_s404_42, c_s404_43, c_s404_44, c_s404_45, c_s404_46, c_s404_47, c_s404_48, c_s404_49, c_s404_50, c_s404_51, c_s404_52, c_s404_53, c_s404_54]
+noncomputable def c_s2932_14 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2932.14»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.14», "a", some 0⟩, rules := [{ kind := .exemption, who := "holder of valid State license", what := "exempt from Special Recreation Permit to hunt, trap, or fish", exc := ["BLM requires permit for special area"], quote := "you do not need a Special" },
+        { kind := .duty, who := "hunter, trapper, or angler", what := "comply with State license requirements", quote := "You must comply with State license" },
+        { kind := .duty, who := "hunter, trapper, or angler", what := "obtain Special Recreation Permit for special area if required", cond := ["BLM requires one for special area"], quote := "you must have a Special Recreation" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.14», "b", some 1⟩, rules := [{ kind := .duty, who := "outfitters and guides", what := "obtain Special Recreation Permits from BLM", quote := "Outfitters and guides providing services to" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s2932_21 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2932.21»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.21», "", none⟩, rules := [{ kind := .other, who := "applicant", what := "strongly urged to contact BLM office before submitting application", refs := [⟨UsLaw.Cfr.T43.«s2932.22», "a", some 0⟩], quote := "strongly urge you to contact the" }] }],
+    worded := [none] }
+
+noncomputable def c_s2932_22 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2932.22»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.22», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "apply to local BLM office at least 180 days before use", exc := ["private noncommercial use of special areas"], when := "at least 180 days before", refs := [⟨UsLaw.Cfr.T43.«s2932.22», "b", some 1⟩], quote := "you must apply to the local" },
+        { kind := .power, who := "BLM office", what := "require applications more than 180 days before intended use", quote := "may require applications for specific types" },
+        { kind := .power, who := "BLM office", what := "authorize shorter application times for activities without extensive documentation", quote := "may also authorize shorter application times" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.22», "b", some 1⟩, rules := [{ kind := .duty, who := "BLM field offices", what := "establish permit application procedures for private noncommercial special area use", quote := "BLM field offices will establish Special" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s2932_23 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2932.23»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.23», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "apply to local BLM office with jurisdiction over land", quote := "You must apply to the local" }] }],
+    worded := [none] }
+
+noncomputable def c_s2932_24 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2932.24»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.24», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.24», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "submit completed BLM Special Recreation Application and Permit form", exc := ["individual or noncommercial group special area use"], quote := "completed BLM Special Recreation Application and" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.24», "a/2", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "submit sufficient map of proposed use area", exc := ["waived by BLM", "individual/noncommercial special area use"], quote := "map or maps of sufficient scale" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.24», "a/3", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "submit other requested information to evaluate activity nature and impacts", exc := ["individual or noncommercial group special area use"], quote := "Other information that BLM requests, in" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.24», "b", some 4⟩, rules := [{ kind := .procedure, who := "individual or noncommercial group", what := "contact local office with jurisdiction for special area requirements", quote := "contact the local office with jurisdiction" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s2932_25 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2932.25»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.25», "", none⟩, rules := [{ kind := .duty, who := "BLM", what := "inform applicant within 30 days if decision must be delayed", when := "within 30 days after filing", quote := "BLM will inform you within 30" }] }],
+    worded := [none] }
+
+noncomputable def c_s2932_26 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2932.26»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.26», "", none⟩, rules := [{ kind := .power, who := "BLM", what := "issue or deny Special Recreation Permit based on relevant factors", refs := [⟨UsLaw.Cfr.T43.«s2932.26», "a", some 0⟩, ⟨UsLaw.Cfr.T43.«s2932.26», "b", some 1⟩, ⟨UsLaw.Cfr.T43.«s2932.26», "c", some 2⟩, ⟨UsLaw.Cfr.T43.«s2932.26», "d", some 3⟩, ⟨UsLaw.Cfr.T43.«s2932.26», "e", some 4⟩, ⟨UsLaw.Cfr.T43.«s2932.26», "f", some 5⟩, ⟨UsLaw.Cfr.T43.«s2932.26», "g", some 6⟩], quote := "BLM has discretion over whether to" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.26», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.26», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.26», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.26», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.26», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.26», "f", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.26», "g", some 6⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s2932_31 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2932.31»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.31», "a", some 0⟩, rules := [{ kind := .power, who := "BLM Director", what := "establish fees including minimum annual fees for specified permits", quote := "The BLM Director establishes fees, including" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.31», "b", some 1⟩, rules := [{ kind := .power, who := "BLM Director", what := "adjust fees using specified cost, service, and market data", refs := [⟨UsLaw.Cfr.T43.«s2932.31», "b/1", some 2⟩, ⟨UsLaw.Cfr.T43.«s2932.31», "b/2", some 3⟩, ⟨UsLaw.Cfr.T43.«s2932.31», "b/3", some 4⟩], quote := "The BLM Director may adjust the" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.31», "b/1", some 2⟩, rules := [{ kind := .power, who := "BLM Director", what := "adjust SRP fees based on government costs", refs := [⟨UsLaw.Cfr.T43.«s2932.31», "b", some 1⟩], quote := "BLM Director may adjust the fees" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.31», "b/2", some 3⟩, rules := [{ kind := .power, who := "BLM Director", what := "adjust SRP fees based on services or facilities", refs := [⟨UsLaw.Cfr.T43.«s2932.31», "b", some 1⟩], quote := "BLM Director may adjust the fees" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.31», "b/3", some 4⟩, rules := [{ kind := .power, who := "BLM Director", what := "adjust SRP fees based on comparable recreation fees", refs := [⟨UsLaw.Cfr.T43.«s2932.31», "b", some 1⟩], quote := "BLM Director may adjust the fees" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.31», "c", some 5⟩, rules := [{ kind := .duty, who := "BLM Director", what := "publish fees and adjusted fees in Federal Register", quote := "BLM Director will publish fees and" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.31», "d", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.31», "d/1", some 7⟩, rules := [{ kind := .duty, who := "State Director with jurisdiction", what := "set fees for other Special Recreation Permits including Special Areas", quote := "Will set fees for other Special" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.31», "d/2", some 8⟩, rules := [{ kind := .power, who := "State Director with jurisdiction", what := "adjust fees when found necessary", quote := "May adjust the fees when he" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.31», "d/3", some 9⟩, rules := [{ kind := .duty, who := "State Director with jurisdiction", what := "provide fee information in field offices", quote := "Will provide fee information in field" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.31», "d/4", some 10⟩, rules := [{ kind := .duty, who := "State Director with jurisdiction", what := "provide newspaper or other appropriate public notice", quote := "Will provide newspaper or other appropriate" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.31», "e/1", some 12⟩, rules := [{ kind := .power, who := "BLM", what := "charge fee for recovery of commercial permit processing costs", cond := ["BLM needs over 50 staff hours"], amt := "processing costs", quote := "we may charge a fee for" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.31», "e/2", some 13⟩, rules := [{ kind := .power, who := "BLM", what := "charge cost recovery fee instead of schedule fee", cond := ["over 50 staff hours and schedule fees under costs"], refs := [⟨UsLaw.Cfr.T43.«s2932.31», "e/2/i", some 14⟩, ⟨UsLaw.Cfr.T43.«s2932.31», "e/2/ii", some 15⟩], quote := "BLM may charge a fee for" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.31», "e/2/i", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.31», "e/2/ii", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.31», "e/3", some 16⟩, rules := [{ kind := .effect, who := "cost recovery charges", what := "limited to costs of issuing permit, monitoring, and enforcement", quote := "Cost recovery charges will be limited" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.31», "f", some 17⟩, rules := [{ kind := .duty, who := "BLM", what := "notify applicant in writing if actual costs must be paid", when := "before processing application", quote := "We will notify you in writing" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s2932_32 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2932.32»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.32», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "pay required fees before use authorization and by established deadlines", quote := "You must pay the required fees" },
+        { kind := .power, who := "BLM", what := "allow periodic fee payments for commercial use", quote := "We may allow you to make" },
+        { kind := .duty, who := "BLM", what := "refuse processing application until required fees or installments are paid", quote := "We will not process or continue" }] }],
+    worded := [none] }
+
+noncomputable def c_s2932_33 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2932.33»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.33», "a", some 0⟩, rules := [{ kind := .duty, who := "BLM", what := "credit multi-year commercial overpayments to following year or season", cond := ["actual fees due are less than advance"], quote := "BLM will credit overpayments to the" },
+        { kind := .duty, who := "BLM", what := "give permittees option of refund or credit less processing costs", exc := ["multi-year commercial permits"], quote := "BLM will give you the option" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.33», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "BLM", what := "make refunds for allocated use when actual use is less", exc := ["sufficient time to authorize use by others"], refs := [⟨UsLaw.Cfr.T43.«s2932.33», "b/2", some 3⟩], quote := "we will not make refunds for" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.33», "b/2", some 3⟩, rules := [{ kind := .power, who := "BLM", what := "consider refund if sufficient time to authorize use by others", quote := "We may consider a refund if" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.33», "c", some 4⟩, rules := [{ kind := .effect, who := "application fees and minimum annual commercial fees", what := "not refundable", quote := "Application fees and minimum annual commercial" }] }],
+    worded := [some 0, some 2, some 3, some 4] }
+
+noncomputable def c_s2932_34 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2932.34»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.34», "", none⟩, rules := [{ kind := .power, who := "BLM", what := "waive permit fees on case-by-case basis for eligible institutions", quote := "BLM may waive Special Recreation Permit" }] }],
+    worded := [none] }
+
+noncomputable def c_s2932_41 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2932.41»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.41», "", none⟩, rules := [{ kind := .duty, who := "permittee", what := "follow all stipulations in approved Special Recreation Permit", quote := "You must follow all stipulations in" },
+        { kind := .power, who := "BLM", what := "impose permit stipulations to meet management goals and protect resources", quote := "BLM may impose stipulations and conditions" }] }],
+    worded := [none] }
+
+noncomputable def c_s2932_42 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2932.42»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.42», "", none⟩, rules := [{ kind := .permission, who := "applicant", what := "request permit up to maximum of 10 years", amt := "up to 10 years", quote := "You may request a permit for" },
+        { kind := .power, who := "BLM", what := "determine appropriate permit term on case-by-case basis", quote := "BLM will determine the appropriate term" }] }],
+    worded := [none] }
+
+noncomputable def c_s2932_43 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2932.43»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.43», "a", some 0⟩, rules := [{ kind := .duty, who := "commercial and competitive permit applicants", what := "obtain property damage, personal injury, and public liability insurance", exc := ["vendors"], quote := "All commercial and competitive applicants for" },
+        { kind := .duty, who := "insured applicant", what := "name US Government as additionally insured and stipulate 30-day notice", quote := "Your policy must name the U.S." }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.43», "b", some 1⟩, rules := [{ kind := .power, who := "BLM", what := "require vendors and organized groups to obtain insurance", quote := "We may also require vendors and" },
+        { kind := .power, who := "BLM", what := "waive insurance requirement if no appreciable degradation or risk", quote := "BLM may waive the insurance requirement" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s2932_44 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2932.44»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.44», "", none⟩, rules := [{ kind := .power, who := "BLM", what := "require payment bond, deposit, or financial guarantee", quote := "BLM may require you to submit" },
+        { kind := .duty, who := "BLM", what := "return bonds and financial guarantees upon compliance with stipulations", quote := "We will return the bonds and" },
+        { kind := .power, who := "BLM", what := "waive bonding requirement if no appreciable degradation or risk", quote := "BLM may waive the bonding requirement" }] }],
+    worded := [none] }
+
+noncomputable def c_s2932_5 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2932.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.5», "", none⟩, rules := [{ kind := .definition, who := "Actual expenses", what := "money spent directly on the permitted activity", quote := "Actual expenses means money spent directly" },
+        { kind := .definition, who := "Commercial use", what := "recreational use of public lands for business or financial gain", quote := "Commercial use means recreational use" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.5», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.5», "1/i", some 1⟩, rules := [{ kind := .definition, who := "commercial", what := "activity where person seeks profit, money, or compensation from participants", quote := "Any person, group, or organization makes" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.5», "1/ii", some 2⟩, rules := [{ kind := .definition, who := "commercial", what := "activity where anyone collects fee not strictly sharing actual expenses", quote := "Anyone collects a fee or receives" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.5», "1/iii", some 3⟩, rules := [{ kind := .definition, who := "commercial", what := "activity where paid public advertising seeks participants", quote := "There is paid public advertising to" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.5», "1/iv", some 4⟩, rules := [{ kind := .definition, who := "commercial", what := "activity where participants pay for duty of care or safety", quote := "Participants pay for a duty of" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.5», "2", some 5⟩, rules := [{ kind := .effect, who := "Profit-making organizations", what := "automatically classified as commercial for permit purposes", quote := "automatically classified as commercial, even if" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.5», "3", some 6⟩, rules := [{ kind := .effect, who := "scientific, educational, and therapeutic institutions", what := "commercial use if meeting criteria in paragraphs (1) or (2)", refs := [⟨UsLaw.Cfr.T43.«s2932.5», "1", some 0⟩, ⟨UsLaw.Cfr.T43.«s2932.5», "2", some 5⟩], quote := "commercial and subject to a permit" },
+        { kind := .definition, who := "Competitive use", what := "organized activity with 2 or more contestants competing meeting criteria", quote := "Competitive use means— (1) Any organized" },
+        { kind := .definition, who := "Organized group activity", what := "structured noncommercial and noncompetitive recreational event on public lands", quote := "Organized group activity means a structured" },
+        { kind := .definition, who := "Special area", what := "area designated by statute, order, resource need, or joint agreement", quote := "Special area means: (1) An area" },
+        { kind := .definition, who := "Vending", what := "non-permanent sale of goods or services associated with recreation", quote := "Vending means the sale of goods" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.5», "3/i", some 7⟩, rules := [{ kind := .effect, who := "Competitive use", what := "applies if participants register, enter, or complete application", quote := "Participants register, enter, or complete" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.5», "3/ii", some 8⟩, rules := [{ kind := .effect, who := "Competitive use", what := "applies if predetermined course is designated or contesting established record", quote := "A predetermined course or area is" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s2932_51 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2932.51»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.51», "", none⟩, rules := [{ kind := .duty, who := "BLM", what := "renew Special Recreation Permit at term end", cond := ["permit in good standing, consistent with plans, satisfactory record"], refs := [⟨UsLaw.Cfr.T43.«s2932.51», "a", some 0⟩, ⟨UsLaw.Cfr.T43.«s2932.51», "b", some 1⟩, ⟨UsLaw.Cfr.T43.«s2932.51», "c", some 2⟩], quote := "We will renew your Special Recreation" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.51», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.51», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.51», "c", some 2⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s2932_52 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2932.52»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.52», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "apply for renewal on same form as new permit", quote := "You must apply for renewal on" },
+        { kind := .duty, who := "applicant", what := "include changed information or state no change with reference", quote := "You must include information that has" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.52», "b", some 1⟩, rules := [{ kind := .duty, who := "BLM", what := "establish deadlines in permit for submitting renewal applications", quote := "BLM will establish deadlines in your" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s2932_53 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2932.53»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.53», "", none⟩, rules := [{ kind := .effect, who := "renewals", what := "generally for same term as previous permit", quote := "Renewals will generally be for the" }] }],
+    worded := [none] }
+
+noncomputable def c_s2932_54 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2932.54»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.54», "a", some 0⟩, rules := [{ kind := .power, who := "BLM", what := "transfer commercial Special Recreation Permit only upon actual business sale", refs := [⟨UsLaw.Cfr.T43.«s2932.26», "", none⟩], quote := "BLM may transfer a commercial Special" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.54», "b", some 1⟩, rules := [{ kind := .duty, who := "approved transferee", what := "complete standard permit application process", refs := [⟨UsLaw.Cfr.T43.«s2932.20», "", none⟩, ⟨UsLaw.Cfr.T43.«s2932.24», "", none⟩], quote := "approved transferee must complete the standard" },
+        { kind := .duty, who := "BLM", what := "issue Special Recreation Permit to transferee meeting all requirements", cond := ["transfer approved and requirements met"], quote := "BLM will issue a Special Recreation" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s2932_55 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2932.55»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.55», "a", some 0⟩, rules := [{ kind := .duty, who := "permittee", what := "make permit records available upon BLM request", quote := "You must make your permit records" },
+        { kind := .prohibition, who := "BLM", what := "request inspection of permit records later than 3 years post-expiration", when := "after 3 years post-expiration", quote := "will not ask to inspect any" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.55», "b", some 1⟩, rules := [{ kind := .power, who := "BLM", what := "examine books, documents, papers, or records pertaining to permit", quote := "BLM may examine any books, documents" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s2932_56 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2932.56»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.56», "a", some 0⟩, rules := [{ kind := .power, who := "BLM", what := "amend, suspend, or cancel Special Recreation Permit", cond := ["necessary to protect health, safety, or environment"], quote := "BLM may amend, suspend, or cancel" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.56», "b", some 1⟩, rules := [{ kind := .power, who := "BLM", what := "suspend or cancel permit", cond := ["violation of stipulations or conviction of conservation law"], refs := [⟨UsLaw.Cfr.T43.«s2932.56», "b/1", some 2⟩, ⟨UsLaw.Cfr.T43.«s2932.56», "b/2", some 3⟩], quote := "BLM may suspend or cancel your" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.56», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.56», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.56», "c", some 4⟩, rules := [{ kind := .duty, who := "permittee", what := "continue all responsibilities under permit during suspension", cond := ["BLM suspends permit"], quote := "all of your responsibilities under the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s2932_57 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2932.57»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.57», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.57», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "fail to obtain Special Recreation Permit and pay required fees", quote := "Fail to obtain a Special Recreation" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.57», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "violate stipulations or conditions of issued permit", quote := "Violate the stipulations or conditions of" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.57», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "knowingly participate in unpermitted activity requiring permit", quote := "Knowingly participate in an event or" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.57», "a/4", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "fail to post copy of commercial or competitive permit", quote := "Fail to post a copy of" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.57», "a/5", some 5⟩, rules := [{ kind := .prohibition, who := "person", what := "fail to show permit copy upon request by employee or participant", quote := "Fail to show a copy of" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.57», "a/6", some 6⟩, rules := [{ kind := .prohibition, who := "person", what := "obstruct traffic or harass visitors with physical contact", quote := "Obstruct or impede pedestrians or vehicles" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.57», "a/7", some 7⟩, rules := [{ kind := .prohibition, who := "person", what := "refuse to leave or disperse when directed by law enforcement", quote := "Refuse to leave or disperse, when" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.57», "b/1", some 9⟩, rules := [{ kind := .penalty, who := "person convicted", what := "fine or imprisonment for Class A misdemeanor", cond := ["convicted under (a)(1) through (a)(7)"], refs := [⟨UsLaw.Cfr.T43.«s2932.57», "a/1", some 1⟩, ⟨UsLaw.Cfr.T43.«s2932.57», "a/2", some 2⟩, ⟨UsLaw.Cfr.T43.«s2932.57», "a/3", some 3⟩, ⟨UsLaw.Cfr.T43.«s2932.57», "a/4", some 4⟩, ⟨UsLaw.Cfr.T43.«s2932.57», "a/5", some 5⟩, ⟨UsLaw.Cfr.T43.«s2932.57», "a/6", some 6⟩, ⟨UsLaw.Cfr.T43.«s2932.57», "a/7", some 7⟩], quote := "fine or imprisonment or both for" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.57», "b/2", some 10⟩, rules := [{ kind := .penalty, who := "person convicted", what := "fine up to $100 for first offense, Class A or B misdemeanor subsequently", cond := ["convicted of failing to pay fee"], amt := "up to $100", refs := [⟨UsLaw.Cfr.T43.«s2932.57», "a/1", some 1⟩], quote := "fine not to exceed $100 for" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2932.57», "b/3", some 11⟩, rules := [{ kind := .penalty, who := "person", what := "civil action for unauthorized use or permit violations", quote := "subject to civil action for unauthorized" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11] }
+
+noncomputable def c_s2933_11 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2933.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s2933.11», "", none⟩, rules := [{ kind := .duty, who := "visitor", what := "obtain Recreation Use Permit for use of fee areas", quote := "You must obtain a Recreation Use" },
+        { kind := .permission, who := "visitor", what := "visit fee areas for uses and time periods specified", quote := "You may visit these areas for" },
+        { kind := .duty, who := "BLM", what := "post uses and limits at entrance and provide info in office", quote := "We will post these uses and" }] }],
+    worded := [none] }
+
+noncomputable def c_s2933_12 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2933.12»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s2933.12», "", none⟩, rules := [{ kind := .permission, who := "visitor", what := "obtain permit at self-service pay stations, personnel, or specified locations", quote := "You may obtain a permit at" }] }],
+    worded := [none] }
+
+noncomputable def c_s2933_13 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2933.13»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s2933.13», "", none⟩, rules := [{ kind := .effect, who := "fee sites", what := "mostly available on first come/first serve basis", quote := "Most sites are available on a" },
+        { kind := .duty, who := "visitor", what := "obtain reservation when required for fee site", quote := "you may need a reservation to" }] }],
+    worded := [none] }
+
+noncomputable def c_s2933_14 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2933.14»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s2933.14», "", none⟩, rules := [{ kind := .permission, who := "visitor", what := "obtain permit for day, season, year, or appropriate period", quote := "You may obtain a permit for" },
+        { kind := .duty, who := "BLM", what := "post permit duration on site or make available at local office", quote := "We will post this information on" }] }],
+    worded := [none] }
+
+noncomputable def c_s2933_21 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2933.21»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s2933.21», "", none⟩, rules := [{ kind := .duty, who := "visitor", what := "pay fee for recreational use if area is posted", cond := ["area is posted to that effect"], quote := "You must pay a fee for" }] }],
+    worded := [none] }
+
+noncomputable def c_s2933_22 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2933.22»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s2933.22», "", none⟩, rules := [{ kind := .power, who := "BLM", what := "set and adjust recreation use fees using specified data", refs := [⟨UsLaw.Cfr.T43.«s2933.22», "a", some 0⟩, ⟨UsLaw.Cfr.T43.«s2933.22», "b", some 1⟩, ⟨UsLaw.Cfr.T43.«s2933.22», "c", some 2⟩], quote := "BLM sets recreation use fees and" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2933.22», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2933.22», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2933.22», "c", some 2⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s2933_23 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2933.23»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s2933.23», "", none⟩, rules := [{ kind := .duty, who := "visitor", what := "pay required fees upon occupancy, receiving services, or per reservation", quote := "You must pay the required fees" }] }],
+    worded := [none] }
+
+noncomputable def c_s2933_24 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2933.24»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s2933.24», "", none⟩, rules := [{ kind := .duty, who := "BLM", what := "refund unused portion of permit fee upon request", cond := ["site closed for administrative or emergency reasons"], quote := "we will refund the unused portion" }] }],
+    worded := [none] }
+
+noncomputable def c_s2933_31 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2933.31»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s2933.31», "", none⟩, rules := [{ kind := .duty, who := "visitor", what := "comply with all rules posted by BLM in fee area", quote := "You must comply with all rules" }] }],
+    worded := [none] }
+
+noncomputable def c_s2933_32 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2933.32»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s2933.32», "a", some 0⟩, rules := [{ kind := .power, who := "BLM", what := "suspend permit", cond := ["to protect public health, safety, environment, or permittee"], quote := "We may suspend your permit to" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2933.32», "b", some 1⟩, rules := [{ kind := .power, who := "BLM", what := "revoke permit", cond := ["prohibited act committed or stipulations/posted rules violated"], quote := "We may revoke your permit if" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s2933_33 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s2933.33»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s2933.33», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2933.33», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "fail to obtain permit or pay fees required", quote := "Fail to obtain a use permit" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2933.33», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "violate stipulations or conditions of issued permit", quote := "Violate the stipulations or conditions" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2933.33», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "fail to pay fees within time specified", quote := "Fail to pay any fees within" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2933.33», "a/4", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "fail to display required fee payment proof", quote := "Fail to display any required proof" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2933.33», "a/5", some 5⟩, rules := [{ kind := .prohibition, who := "person", what := "possess, use, publish, or sell forged payment proof", quote := "Willfully and knowingly possess, use, publish" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2933.33», "a/6", some 6⟩, rules := [{ kind := .prohibition, who := "person", what := "use fee proof document BLM issued to another", quote := "Willfully and knowingly use any document" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2933.33», "a/7", some 7⟩, rules := [{ kind := .prohibition, who := "person", what := "falsely represent self as person issued fee proof", quote := "Falsely represent yourself to be a" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2933.33», "b", some 8⟩, rules := [{ kind := .effect, who := "BLM", what := "consider missing display as prima facie nonpayment", cond := ["unattended vehicle parked in fee area"], quote := "consider failure to display proof of" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2933.33», "c", some 9⟩, rules := [{ kind := .effect, who := "registered vehicle owner", what := "share joint responsibility with driver for penalty", exc := ["vehicle used without permission"], quote := "you and the driver are jointly" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2933.33», "d", some 10⟩, rules := [{ kind := .penalty, who := "convicted person", what := "fines or penalties under FLPMA or FLREA", refs := [⟨UsLaw.Cfr.T43.«s2933.33», "a/1", some 1⟩, ⟨UsLaw.Cfr.T43.«s2933.33», "a/3", some 3⟩, ⟨UsLaw.Cfr.T43.«s2933.33», "a/4", some 4⟩, ⟨UsLaw.Cfr.T43.«s2933.33», "a/5", some 5⟩, ⟨UsLaw.Cfr.T43.«s2933.33», "a/6", some 6⟩, ⟨UsLaw.Usc.T18.«s3571», "", none⟩, ⟨UsLaw.Usc.T18.«s3581», "", none⟩, ⟨UsLaw.Usc.T43.«s1733», "a", some 0⟩, ⟨UsLaw.Usc.T16.«s6811», "", none⟩], quote := "subject to the following fines or" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s3_1 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3.1», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3.1», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "exercise jurisdiction over antiquities on lands within forest reserves", refs := [⟨UsLaw.Cfr.T43.«s3.1», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3.1», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary of the Army", what := "exercise jurisdiction over antiquities on lands within military reservations", refs := [⟨UsLaw.Cfr.T43.«s3.1», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3.1», "c", some 2⟩, rules := [{ kind := .power, who := "Secretary of the Interior", what := "exercise jurisdiction over antiquities on other US-owned or controlled lands", refs := [⟨UsLaw.Cfr.T43.«s3.1», "", none⟩], quote := "" },
+        { kind := .permission, who := "Secretaries of the Army and Agriculture", what := "cooperate with Secretary of the Interior by agreement near reservations", quote := "" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s3_10 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3.10», "", none⟩, rules := [{ kind := .duty, who := "permittee", what := "report in duplicate and prepare collection and photograph catalogue", when := "at close of each season's field work", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s3_11 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3.11», "", none⟩, rules := [{ kind := .duty, who := "institutions and persons receiving excavation permits", what := "restore worked lands to customary condition to field officer satisfaction", when := "after completion of the work", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s3_12 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3.12»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3.12», "", none⟩, rules := [{ kind := .power, who := "Secretary having jurisdiction", what := "terminate permit at discretion", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s3_13 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3.13»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3.13», "", none⟩, rules := [{ kind := .duty, who := "field officer in charge", what := "inquire and report on ruins, sites, monuments, and antiquities", when := "from time to time", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s3_14 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3.14»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3.14», "", none⟩, rules := [{ kind := .power, who := "field officer in charge", what := "examine permit and fully examine all work done under permit", when := "at all times", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s3_15 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3.15»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3.15», "", none⟩, rules := [{ kind := .power, who := "authorized persons", what := "apprehend or cause arrest of persons damaging antiquities on covered lands", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s3_16 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3.16»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3.16», "", none⟩, rules := [{ kind := .power, who := "field officer or authorized person", what := "seize antiquity or collection taken without permit or contrary to terms", quote := "" },
+        { kind := .power, who := "Secretary having jurisdiction", what := "determine disposal of seized antiquity or collection", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s3_17 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3.17»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3.17», "", none⟩, rules := [{ kind := .duty, who := "holder of collection", what := "preserve collection in designated public museum accessible to public", quote := "" },
+        { kind := .prohibition, who := "anyone", what := "remove collection from public museum", exc := ["written authority of Secretary of Smithsonian Institution", "removed to public museum"], quote := "" },
+        { kind := .effect, who := "collection", what := "revert to national collections and depository upon museum ceasing to exist", cond := ["public museum depository ceases to exist"], quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s3_2 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3.2», "", none⟩, rules := [{ kind := .prohibition, who := "Secretary having jurisdiction", what := "grant removal permit for ancient monument or structure preservable in situ", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s3_3 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3.3», "", none⟩, rules := [{ kind := .power, who := "Secretaries having jurisdiction", what := "grant examination, excavation, and gathering permits to qualified institutions or agents", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s3_4 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3.4», "", none⟩, rules := [{ kind := .prohibition, who := "Secretary having jurisdiction", what := "grant exclusive permit for larger area than applicant can reasonably explore", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s3_5 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3.5», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "submit permit application with outline, statement, depository museum, and sketch", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s3_6 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3.6», "", none⟩, rules := [{ kind := .prohibition, who := "Secretary having jurisdiction", what := "grant permit for period of more than 3 years", quote := "" },
+        { kind := .power, who := "Secretary having jurisdiction", what := "extend permit time for proper cause upon application", cond := ["work has been diligently prosecuted"], quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s3_7 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3.7», "", none⟩, rules := [{ kind := .effect, who := "permit", what := "become void without order if work not begun or diligently prosecuted", cond := ["failure to begin work within 6 months", "failure to diligently prosecute work"], quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s3_8 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3.8», "", none⟩, rules := [{ kind := .duty, who := "Secretary having jurisdiction", what := "refer permit applications to Smithsonian Institution for recommendation", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s3_9 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3.9», "", none⟩, rules := [{ kind := .duty, who := "Secretary having jurisdiction", what := "issue permit in writing and transmit copies to Smithsonian and field officer", quote := "" },
+        { kind := .duty, who := "Secretary having jurisdiction", what := "furnish permittee with copy of regulations in this part", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s30_100 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s30.100»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s30.100», "a", some 0⟩, rules := [{ kind := .other, who := "interested person", what := "consult specified sections for listed probate subjects", quote := "(a) The following table is a guide" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.100», "b", some 1⟩, rules := [{ kind := .effect, who := "Part 4 regulations", what := "apply to these proceedings except as limited by this part", quote := "regulations in part 4, subparts A" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.100», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.100», "c/1", some 3⟩, rules := [{ kind := .exemption, who := "§ 30.151", what := "does not apply to Alaska property interests", refs := [⟨UsLaw.Cfr.T43.«s30.151», "", none⟩], quote := "The following provisions do not apply" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.100», "c/2", some 4⟩, rules := [{ kind := .exemption, who := "§§ 30.400 through 30.424", what := "do not apply to Alaska property interests", refs := [⟨UsLaw.Cfr.T43.«s30.400», "", none⟩, ⟨UsLaw.Cfr.T43.«s30.424», "", none⟩], quote := "§§ 30.400 through 30.424 (purchases at" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.100», "c/3", some 5⟩, rules := [{ kind := .exemption, who := "§§ 30.183 through 30.189", what := "do not apply to Alaska property interests", exc := ["interest under §§ 30.186(a), (b)(2), (c), 30.187"], refs := [⟨UsLaw.Cfr.T43.«s30.183», "", none⟩, ⟨UsLaw.Cfr.T43.«s30.189», "", none⟩, ⟨UsLaw.Cfr.T43.«s30.186», "a", some 0⟩, ⟨UsLaw.Cfr.T43.«s30.186», "b/2", some 3⟩, ⟨UsLaw.Cfr.T43.«s30.186», "c", some 4⟩, ⟨UsLaw.Cfr.T43.«s30.187», "", none⟩], quote := "§§ 30.183 through 30.189, except for" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.100», "c/4", some 6⟩, rules := [{ kind := .exemption, who := "§ 30.213", what := "does not apply to Alaska property interests", refs := [⟨UsLaw.Cfr.T43.«s30.213», "", none⟩], quote := "(4) § 30.213; and" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.100», "c/5", some 7⟩, rules := [{ kind := .exemption, who := "§ 30.214(f) and (g)", what := "do not apply to Alaska property interests", refs := [⟨UsLaw.Cfr.T43.«s30.214», "f", some 5⟩, ⟨UsLaw.Cfr.T43.«s30.214», "g", some 6⟩], quote := "(5) § 30.214(f) and (g)." }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s30_101 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s30.101»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s30.101», "", none⟩, rules := [{ kind := .definition, who := "Act", what := "Indian Land Consolidation Act and amendments including AIPRA", refs := [⟨UsLaw.Usc.T25.«s2201», "", none⟩], quote := "Act means the Indian Land Consolidation" },
+        { kind := .definition, who := "Administrative law judge (ALJ)", what := "administrative law judge with OHA appointed under 5 U.S.C. 3105", refs := [⟨UsLaw.Usc.T5.«s3105», "", none⟩], quote := "Administrative law judge (ALJ) means an" },
+        { kind := .definition, who := "Affidavit", what := "signed written declaration of facts sworn under penalty of perjury", quote := "Affidavit means a written declaration of" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.101», "1", some 0⟩, rules := [{ kind := .definition, who := "Agency", what := "BIA agency or designated office with jurisdiction over trust property", quote := "(1) The Bureau of Indian Affairs" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.101», "2", some 1⟩, rules := [{ kind := .definition, who := "Agency", what := "tribal office contracted or compacted to fulfill probate function", refs := [⟨UsLaw.Usc.T25.«s450f», "", none⟩, ⟨UsLaw.Usc.T25.«s458cc», "", none⟩], quote := "(2) Any office of a tribe" },
+        { kind := .definition, who := "Attorney decision maker (ADM)", what := "attorney with OHA who conducts summary probate proceedings", quote := "Attorney decision maker (ADM) means an" },
+        { kind := .definition, who := "BIA", what := "Bureau of Indian Affairs within the Department", quote := "BIA means the Bureau of Indian" },
+        { kind := .definition, who := "Board", what := "Interior Board of Indian Appeals within OHA", quote := "Board means the Interior Board of" },
+        { kind := .definition, who := "Chief ALJ", what := "Chief Administrative Law Judge, Probate Hearings Division, OHA", quote := "Chief ALJ means the Chief Administrative" },
+        { kind := .definition, who := "Child", what := "natural or adopted child", quote := "Child means a natural or adopted" },
+        { kind := .definition, who := "Codicil", what := "testamentary supplement or addition executed with formalities of will", quote := "Codicil means a supplement or addition" },
+        { kind := .definition, who := "Consolidation agreement", what := "approved written agreement consolidating trust or restricted land interests", refs := [⟨UsLaw.Usc.T25.«s2206», "e", some 102⟩, ⟨UsLaw.Usc.T25.«s2206», "j/9", some 224⟩], quote := "Consolidation agreement means a written agreement" },
+        { kind := .definition, who := "Co-owner", what := "person owning undivided trust/restricted interest in same parcel", quote := "Co-owner means any person who owns" },
+        { kind := .definition, who := "Covered permanent improvement", what := "permanent improvement owned by decedent attached to decedent's parcel", quote := "Covered permanent improvement means a permanent" },
+        { kind := .definition, who := "Creditor", what := "individual or entity having claim for payment from estate", quote := "Creditor means any individual or entity" },
+        { kind := .definition, who := "Day", what := "calendar day", quote := "Day means a calendar day." },
+        { kind := .definition, who := "Decedent", what := "person who is deceased", quote := "Decedent means a person who is" },
+        { kind := .definition, who := "Decision", what := "written document by judge or ADM determining probate matters", quote := "Decision means a written document issued" },
+        { kind := .definition, who := "Department", what := "Department of the Interior", quote := "Department means the Department of the" },
+        { kind := .definition, who := "Deposition", what := "proceeding taking witness testimony during discovery", quote := "Deposition means a proceeding in which" },
+        { kind := .definition, who := "Devise", what := "gift of property by will, or to give by will", quote := "Devise means a gift of property" },
+        { kind := .definition, who := "Devisee", what := "person or entity that receives property under a will", quote := "Devisee means a person or entity" },
+        { kind := .definition, who := "Discovery", what := "process through which probate party obtains information from another", quote := "Discovery means a process through which" },
+        { kind := .definition, who := "Distribution order", what := "OHA order distributing additional property added under § 30.251", refs := [⟨UsLaw.Cfr.T43.«s30.251», "", none⟩], quote := "Distribution order means the OHA order" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.101», "3", some 2⟩, rules := [{ kind := .definition, who := "Eligible heir", what := "specified blood relatives or parents who meet listed criteria", refs := [⟨UsLaw.Usc.T25.«s2201», "", none⟩], quote := "" },
+        { kind := .definition, who := "Estate", what := "trust or restricted land and personalty owned at death", quote := "Estate means the trust or restricted" },
+        { kind := .definition, who := "Formal probate proceeding", what := "proceeding conducted by judge obtaining witness testimony and documents", quote := "Formal probate proceeding means a proceeding," },
+        { kind := .definition, who := "Heir", what := "person eligible to receive property in an intestate proceeding", quote := "Heir means any individual or entity" },
+        { kind := .definition, who := "Home agency", what := "agency serving decedent's Tribe or originating decedent's IIM account", quote := "Home agency means the agency that" },
+        { kind := .definition, who := "Indian", what := "member, eligible person, owner, or person under 25 USC 479", refs := [⟨UsLaw.Usc.T25.«s479», "", none⟩, ⟨UsLaw.Usc.T25.«s2206», "", none⟩], quote := "Indian means, for the purposes of" },
+        { kind := .definition, who := "Indian probate judge (IPJ)", what := "attorney with OHA delegated authority under 25 U.S.C. 372-2", refs := [⟨UsLaw.Usc.T25.«s372–2», "", none⟩], quote := "Indian probate judge (IPJ) means an" },
+        { kind := .definition, who := "Interested party", what := "potential or actual heir, devisee, or creditor", quote := "Interested party means: (1) Any potential" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.101», "4", some 3⟩, rules := [{ kind := .definition, who := "Interested party", what := "tribe having statutory option to purchase decedent's interest", quote := "(4) Any tribe having a statutory" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.101», "5", some 4⟩, rules := [{ kind := .definition, who := "Interested party", what := "co-owner exercising a purchase option", quote := "(5) Any co-owner exercising a purchase" },
+        { kind := .definition, who := "Individual Indian Money (IIM) account", what := "interest-bearing trust fund account held by Secretary for individual", quote := "Individual Indian Money (IIM) account means" },
+        { kind := .definition, who := "Interrogatories", what := "written questions submitted to another party during discovery", quote := "Interrogatories means written questions submitted to" },
+        { kind := .definition, who := "Intestate", what := "decedent died without valid will determined in probate proceeding", quote := "Intestate means that the decedent died" },
+        { kind := .definition, who := "Joint tenancy", what := "co-ownership with equal undivided shares and right of survivorship", quote := "Joint tenancy means ownership by two" },
+        { kind := .definition, who := "Judge", what := "ALJ or IPJ", quote := "Judge means an ALJ or IPJ." },
+        { kind := .definition, who := "Lineal descendant", what := "blood relative of person in direct line of descent", quote := "Lineal descendant means a blood relative" },
+        { kind := .definition, who := "Lockbox", what := "centralized OST system receiving and depositing BIA trust remittances", quote := "Lockbox means a centralized system within" },
+        { kind := .definition, who := "LTRO", what := "Land Titles and Records Office within BIA", quote := "LTRO means the Land Titles and" },
+        { kind := .definition, who := "Master", what := "person specially appointed by judge to assist probate proceedings", quote := "Master means a person who has" },
+        { kind := .definition, who := "Minor", what := "individual not reaching age of majority under applicable law", quote := "Minor means an individual who has" },
+        { kind := .definition, who := "OHA", what := "Office of Hearings and Appeals within the Department", quote := "OHA means the Office of Hearings" },
+        { kind := .definition, who := "Order", what := "written direction or determination issued by judge other than decision", quote := "Order means any written direction or" },
+        { kind := .definition, who := "OST", what := "Office of the Special Trustee for American Indians", quote := "OST means the Office of the" },
+        { kind := .definition, who := "Per stirpes", what := "division into equal shares by right of representation", quote := "Per stirpes means by right of" },
+        { kind := .definition, who := "Petition to Complete Purchase at Probate", what := "petition BIA files with appraisal/valuation requesting OHA completion", quote := "Petition to Complete Purchase at Probate means" },
+        { kind := .definition, who := "Probate", what := "legal process applying law to distribute decedent's estate", quote := "Probate means the legal process by" },
+        { kind := .definition, who := "Purchase option at probate", what := "process allowing eligible purchasers to buy decedent's interest", quote := "Purchase option at probate means the" },
+        { kind := .definition, who := "Restricted property", what := "Indian-owned real property restricted against alienation without Secretary consent", quote := "Restricted property means real property whose" },
+        { kind := .definition, who := "Secretary", what := "Secretary of the Interior or authorized representative", quote := "Secretary means the Secretary of the" },
+        { kind := .definition, who := "Summary probate proceeding", what := "consideration of probate file without a hearing", quote := "Summary probate proceeding means the consideration" },
+        { kind := .power, who := "OHA", what := "conduct summary probate proceeding", cond := ["estate only involves IIM account <= $300 at death"], amt := "$300", quote := "summary probate proceeding may be conducted" },
+        { kind := .definition, who := "Superintendent", what := "BIA Superintendent or official holding equivalent authority", quote := "Superintendent means a BIA Superintendent or" },
+        { kind := .definition, who := "Tenants in common", what := "co-owners sharing divisible ownership rights without survivorship", quote := "Tenants in common means two or" },
+        { kind := .definition, who := "Testate", what := "decedent executed valid will determined in probate proceeding", quote := "Testate means that the decedent executed" },
+        { kind := .definition, who := "Testator", what := "person who executed valid will determined in probate proceeding", quote := "Testator means a person who has" },
+        { kind := .definition, who := "Trust personalty", what := "tangible personal property, funds, and securities held in trust", quote := "Trust personalty means all tangible personal" },
+        { kind := .definition, who := "Trust property", what := "real or personal property held in trust by United States", quote := "Trust property means real or personal" },
+        { kind := .definition, who := "We or us", what := "Secretary or authorized representative", quote := "We or us means the Secretary" },
+        { kind := .definition, who := "Will", what := "executed written testamentary document attested by two disinterested witnesses", quote := "Will means a written testamentary document" },
+        { kind := .definition, who := "You or I", what := "interested party with interest in decedent's estate", quote := "You or I means an interested" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s30_102 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s30.102»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s30.102», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "probate only trust/restricted land or trust personalty owned at death", quote := "We will probate only the trust" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.102», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.102», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "probate non-trust non-restricted property owned by decedent", quote := "(1) Real or personal property other" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.102», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "probate restricted land from Five Civilized Tribes allotments in Oklahoma", quote := "(2) Restricted land derived from allotments" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.102», "b/3", some 4⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "probate restricted Osage allotment interests and Osage headright interests", quote := "(3) Restricted interests derived from allotments" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.102», "c", some 5⟩, rules := [{ kind := .duty, who := "Secretary", what := "probate trust or non-Five/Osage restricted land of member", refs := [⟨UsLaw.Cfr.T43.«s30.102», "b", some 1⟩], quote := "We will probate that part of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s30_110 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s30.110»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s30.110», "", none⟩, rules := [{ kind := .effect, who := "OHA", what := "commences probate when receiving probate file from agency", quote := "OHA commences probate of an estate" }] }],
+    worded := [none] }
+
+noncomputable def c_s30_111 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s30.111»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s30.111», "", none⟩, rules := [{ kind := .procedure, who := "OHA", what := "commence case by confirming number, assigning judge/ADM, designating proceeding", quote := "OHA commences a probate case by" }] }],
+    worded := [none] }
+
+noncomputable def c_s30_112 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s30.112»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s30.112», "", none⟩, rules := [{ kind := .duty, who := "BIA", what := "include documents under 25 CFR 15.202 in probate file", refs := [⟨UsLaw.Cfr.T25.«s15.202», "", none⟩], quote := "probate file must contain the documents" }] }],
+    worded := [none] }
+
+noncomputable def c_s30_113 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s30.113»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s30.113», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.113», "a", some 0⟩, rules := [{ kind := .power, who := "OHA", what := "request missing information from agency", cond := ["probate file is incomplete or lacks certification"], refs := [⟨UsLaw.Cfr.T25.«s15.204», "", none⟩], quote := "(a) Request the missing information from" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.113», "b", some 1⟩, rules := [{ kind := .power, who := "OHA", what := "dismiss case and return probate file to agency", cond := ["probate file is incomplete or lacks certification"], refs := [⟨UsLaw.Cfr.T25.«s15.204», "", none⟩], quote := "(b) Dismiss the case and return" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.113», "c", some 2⟩, rules := [{ kind := .power, who := "OHA", what := "issue subpoena, interrogatories, or discovery requests for missing information", cond := ["probate file is incomplete or lacks certification"], refs := [⟨UsLaw.Cfr.T25.«s15.204», "", none⟩], quote := "(c) Issue a subpoena, interrogatories, or" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.113», "d", some 3⟩, rules := [{ kind := .power, who := "OHA", what := "proceed with hearing in case", cond := ["probate file is incomplete or lacks certification"], refs := [⟨UsLaw.Cfr.T25.«s15.204», "", none⟩], quote := "(d) Proceed with a hearing in" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s30_114 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s30.114»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s30.114», "", none⟩, rules := [{ kind := .duty, who := "OHA", what := "send hearing notice to potential heirs, devises, creditors, others", cond := ["case is designated as formal probate proceeding"], quote := "OHA will send a notice of" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.114», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.114», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.114», "c", some 2⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s30_115 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s30.115»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s30.115», "", none⟩, rules := [{ kind := .right, who := "interested party", what := "examine probate record during business hours and make copies", when := "after OHA receives case", refs := [⟨UsLaw.Usc.T25.«s2216», "e", some 15⟩], quote := "you may examine the probate record" }] }],
+    worded := [none] }
+
+noncomputable def c_s30_120 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s30.120»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s30.120», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.120», "a", some 0⟩, rules := [{ kind := .power, who := "judge", what := "determine manner, location, time of hearing and administer cases", quote := "(a) Determine the manner, location, and" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.120», "b", some 1⟩, rules := [{ kind := .power, who := "judge", what := "determine whether individual is deemed deceased by unexplained absence", quote := "(b) Determine whether an individual is" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.120», "c", some 2⟩, rules := [{ kind := .power, who := "judge", what := "determine intestate heirs of Indian or eligible heir", quote := "(c) Determine the heirs of any" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.120», "d", some 3⟩, rules := [{ kind := .power, who := "judge", what := "approve or disapprove will disposing of trust/restricted property", quote := "(d) Approve or disapprove a will" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.120», "e", some 4⟩, rules := [{ kind := .power, who := "judge", what := "accept or reject renunciation of interest", quote := "(e) Accept or reject any full" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.120», "f", some 5⟩, rules := [{ kind := .power, who := "judge", what := "approve or disapprove consolidation agreement", quote := "(f) Approve or disapprove any consolidation" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.120», "g", some 6⟩, rules := [{ kind := .power, who := "judge", what := "conduct sales at probate and provide for distribution", quote := "(g) Conduct sales at probate and" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.120», "h", some 7⟩, rules := [{ kind := .power, who := "judge", what := "allow or disallow claims by creditors", quote := "(h) Allow or disallow claims by" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.120», "i", some 8⟩, rules := [{ kind := .power, who := "judge", what := "order trust property distribution and reserve shares for missing persons", quote := "(i) Order the distribution of trust" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.120», "j", some 9⟩, rules := [{ kind := .power, who := "judge", what := "determine tribal jurisdiction and tribal right to receive property", refs := [⟨UsLaw.Usc.T25.«s2206», "a/2/B/v", some 17⟩, ⟨UsLaw.Usc.T25.«s2206», "a/2/D/iii/IV", some 28⟩], quote := "(j) Determine whether a tribe has" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.120», "k", some 10⟩, rules := [{ kind := .power, who := "judge", what := "issue subpoenas under 25 U.S.C. 374", refs := [⟨UsLaw.Usc.T25.«s374», "", none⟩], quote := "(k) Issue subpoenas for the appearance" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.120», "l", some 11⟩, rules := [{ kind := .power, who := "judge", what := "administer oaths and affirmations", quote := "(l) Administer oaths and affirmations;" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.120», "m", some 12⟩, rules := [{ kind := .power, who := "judge", what := "order depositions and determine scope and use of testimony", quote := "(m) Order the taking of depositions" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.120», "n", some 13⟩, rules := [{ kind := .power, who := "judge", what := "order production of documents and determine scope and use", quote := "(n) Order the production of documents" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.120», "o", some 14⟩, rules := [{ kind := .power, who := "judge", what := "rule on interrogatories and discovery requests", quote := "(o) Rule on matters involving interrogatories" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.120», "p", some 15⟩, rules := [{ kind := .power, who := "judge", what := "grant or deny stays, waivers, and extensions", quote := "(p) Grant or deny stays, waivers," }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.120», "q", some 16⟩, rules := [{ kind := .power, who := "judge", what := "rule on motions, requests, and objections", quote := "(q) Rule on motions, requests, and" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.120», "r", some 17⟩, rules := [{ kind := .power, who := "judge", what := "rule on admissibility of evidence", quote := "(r) Rule on the admissibility of" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.120», "s", some 18⟩, rules := [{ kind := .power, who := "judge", what := "permit cross-examination of witnesses", quote := "(s) Permit the cross-examination of witnesses;" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.120», "t", some 19⟩, rules := [{ kind := .power, who := "judge", what := "appoint guardian ad litem for minor or incompetent party", quote := "(t) Appoint a guardian ad litem" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.120», "u", some 20⟩, rules := [{ kind := .power, who := "judge", what := "regulate course of hearing and conduct of attendees", quote := "(u) Regulate the course of any" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.120», "v", some 21⟩, rules := [{ kind := .power, who := "judge", what := "determine and impose sanctions and penalties allowed by law", quote := "(v) Determine and impose sanctions and" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.120», "w", some 22⟩, rules := [{ kind := .power, who := "judge", what := "take any action necessary to preserve trust assets", quote := "(w) Take any action necessary to" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
+
+noncomputable def c_s30_121 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s30.121»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s30.121», "a", some 0⟩, rules := [{ kind := .power, who := "judge", what := "appoint master to conduct hearings, report, and propose decision", quote := "judge may appoint a master to" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.121», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.121», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.121», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.121», "b", some 4⟩, rules := [{ kind := .duty, who := "master", what := "mail copy of report and recommended decision to parties", when := "master files report", quote := "master must also mail a copy" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s30_122 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s30.122»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s30.122», "", none⟩, rules := [{ kind := .effect, who := "judge", what := "is not required to accept master's recommended decision", quote := "judge is not required to accept" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.122», "a", some 0⟩, rules := [{ kind := .permission, who := "interested party", what := "file objections to master's report within 30 days of mailing", refs := [⟨UsLaw.Cfr.T43.«s30.121», "b", some 4⟩], quote := "interested party may file objections to" },
+        { kind := .duty, who := "interested party", what := "simultaneously mail or deliver objections to all other interested parties", when := "filing objections under paragraph (a)", quote := "objecting party must simultaneously mail or" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.122», "b", some 1⟩, rules := [{ kind := .permission, who := "interested party", what := "file responses within 15 days of objections mailing/delivery", refs := [⟨UsLaw.Cfr.T43.«s30.122», "a", some 0⟩], quote := "interested party may file responses to" },
+        { kind := .duty, who := "interested party", what := "simultaneously mail or deliver responses to objecting party", when := "filing responses under paragraph (b)", quote := "responding party must simultaneously mail or" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.122», "c", some 2⟩, rules := [{ kind := .duty, who := "judge", what := "review master record and determine whether findings supported by evidence", refs := [⟨UsLaw.Cfr.T43.«s30.122», "a", some 0⟩, ⟨UsLaw.Cfr.T43.«s30.122», "b", some 1⟩], quote := "judge will review the record of" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.122», "c/1", some 3⟩, rules := [{ kind := .duty, who := "judge", what := "enter order adopting recommended decision", cond := ["report and decision supported by record and consistent with law"], refs := [⟨UsLaw.Cfr.T43.«s30.122», "c", some 2⟩], quote := "judge will enter an order adopting" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.122», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.122», "c/2/i", some 5⟩, rules := [{ kind := .power, who := "judge", what := "remand case to master for further proceedings", cond := ["report and recommended decision not supported by record"], refs := [⟨UsLaw.Cfr.T43.«s30.122», "c", some 2⟩], quote := "(i) Remand the case to the" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.122», "c/2/ii", some 6⟩, rules := [{ kind := .power, who := "judge", what := "make new findings, conclusions, and enter decision", cond := ["report and recommended decision not supported by record"], refs := [⟨UsLaw.Cfr.T43.«s30.122», "c", some 2⟩], quote := "(ii) Make new findings of fact" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.122», "c/2/iii", some 7⟩, rules := [{ kind := .power, who := "judge", what := "hear case de novo, make findings, and enter decision", cond := ["report and recommended decision not supported by record"], refs := [⟨UsLaw.Cfr.T43.«s30.122», "c", some 2⟩], quote := "(iii) Hear the case de novo," }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.122», "c/3", some 8⟩, rules := [{ kind := .power, who := "judge", what := "adopt findings, make legal conclusions, and enter decision", cond := ["findings supported but conclusions or decision inconsistent with law"], refs := [⟨UsLaw.Cfr.T43.«s30.122», "c", some 2⟩], quote := "(3) The judge may find that" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s30_123 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s30.123»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s30.123», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.123», "a/1", some 1⟩, rules := [{ kind := .duty, who := "judge", what := "determine status of eligible heirs or devisees as Indians", when := "relevant", quote := "(1) If relevant, the status of" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.123», "a/2", some 2⟩, rules := [{ kind := .duty, who := "judge", what := "determine nationality or citizenship of eligible heirs or devisees", when := "relevant", quote := "(2) If relevant, the nationality or" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.123», "a/3", some 3⟩, rules := [{ kind := .duty, who := "judge", what := "determine whether supervision/trusteeship over US Indian heir terminated", quote := "(3) Whether any of the Indian" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.123», "b", some 4⟩, rules := [{ kind := .power, who := "judge", what := "make determinations in current proceeding or completed reopened case", quote := "judge may make determinations under this" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s30_124 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s30.124»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s30.124», "a", some 0⟩, rules := [{ kind := .power, who := "judge", what := "presume person died at certain time based on submitted evidence", when := "death cannot be proven but evidence is needed", refs := [⟨UsLaw.Cfr.T43.«s30.124», "a/1", some 1⟩, ⟨UsLaw.Cfr.T43.«s30.124», "a/2", some 2⟩, ⟨UsLaw.Cfr.T43.«s30.124», "a/3", some 3⟩, ⟨UsLaw.Cfr.T43.«s30.124», "a/4", some 4⟩, ⟨UsLaw.Cfr.T43.«s30.124», "a/5", some 5⟩], quote := "judge may presume that an heir," }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.124», "a/1", some 1⟩, rules := [{ kind := .effect, who := "date of death", what := "is official finding date, or disappearance date if unstated", exc := ["other evidence shows actual date"], when := "official report/finding submitted", refs := [⟨UsLaw.Cfr.T43.«s30.124», "a", some 0⟩], quote := "judge will use the date of" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.124», "a/2", some 2⟩, rules := [{ kind := .effect, who := "date of death", what := "is court finding date, or disappearance date if unstated", exc := ["other evidence shows actual date"], when := "certified court order submitted", refs := [⟨UsLaw.Cfr.T43.«s30.124», "a", some 0⟩], quote := "judge will use the date on" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.124», "a/3", some 3⟩, rules := [{ kind := .effect, who := "date of death", what := "is date of disappearance or last contact", when := "unlocated after unexplained 6-year absence without evidence living", refs := [⟨UsLaw.Cfr.T43.«s30.124», "a", some 0⟩], quote := "judge will use the date the" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.124», "a/4", some 4⟩, rules := [{ kind := .effect, who := "date of death", what := "is date of identified incident", when := "missing under 6 years from fatal incident without evidence living", refs := [⟨UsLaw.Cfr.T43.«s30.124», "a", some 0⟩], quote := "judge will use the date of" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.124», "a/5", some 5⟩, rules := [{ kind := .effect, who := "date of death", what := "is date 100 years after birth", when := "unlocated person born >= 100 years ago without evidence living", refs := [⟨UsLaw.Cfr.T43.«s30.124», "a", some 0⟩], quote := "judge will use the date that" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.124», "b", some 6⟩, rules := [{ kind := .effect, who := "presumption of death", what := "rebutted by evidence person lives or explaining absence", refs := [⟨UsLaw.Cfr.T43.«s30.124», "a", some 0⟩], quote := "presumption of death made based on" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s30_125 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s30.125»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s30.125», "a", some 0⟩, rules := [{ kind := .power, who := "judge", what := "order property interest to be partitioned", cond := ["will divides allotment, sole ownership, trust status, portions ascertainable"], quote := "judge may order a property interest" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.125», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.125», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.125», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.125», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.125», "b", some 5⟩, rules := [{ kind := .power, who := "judge", what := "find devise of portion of undivided allotment fails", cond := ["partition requirements under paragraph (a) not met"], refs := [⟨UsLaw.Cfr.T43.«s30.125», "a", some 0⟩], quote := "judge may find that a devise" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s30_128 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s30.128»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s30.128», "", none⟩, rules := [{ kind := .effect, who := "interested party", what := "section applies to alleged inventory inaccuracies", when := "during probate proceeding", quote := "This section applies when, during" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.128», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.128», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Alleged inaccuracies", what := "includes trust property omitted due to unapproved gift deed", quote := "Trust property should be removed" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.128», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Alleged inaccuracies", what := "includes trust property subject to invalid deed", quote := "Trust property should be removed from" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.128», "a/3", some 3⟩, rules := [{ kind := .definition, who := "Alleged inaccuracies", what := "includes omitted trust property", quote := "Trust property should be added" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.128», "a/4", some 4⟩, rules := [{ kind := .definition, who := "Alleged inaccuracies", what := "includes improperly described trust property excluding mere acreage error", quote := "Trust property included in the inventory" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.128», "b", some 5⟩, rules := [{ kind := .duty, who := "OHA deciding official", what := "refer inventory error to BIA for resolution", quote := "the OHA deciding official will refer" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.128», "b/1", some 6⟩, rules := [{ kind := .effect, who := "probate decision", what := "reflect BIA inventory determination", cond := ["BIA resolves challenge before probate decision"], quote := "probate decision will reflect the inventory" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.128», "b/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.128», "b/2/i", some 8⟩, rules := [{ kind := .duty, who := "judge", what := "include reference to pending inventory challenge in decision", cond := ["BIA does not resolve challenge before decision"], quote := "Include a reference to the pending" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.128», "b/2/ii", some 9⟩, rules := [{ kind := .duty, who := "judge", what := "note probate decision is subject to administrative modification", cond := ["BIA does not resolve challenge before decision"], quote := "Note that the probate decision is" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s30_129 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s30.129»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s30.129», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.129», "a/1", some 1⟩, rules := [{ kind := .power, who := "judge", what := "reopen probate case to determine identity of allottee, heir, devisee", quote := "Determine the correct identity of the" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.129», "a/2", some 2⟩, rules := [{ kind := .power, who := "judge", what := "reopen probate case to determine if multiple persons received allotment", quote := "Determine whether different persons received the" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.129», "a/3", some 3⟩, rules := [{ kind := .power, who := "judge", what := "reopen probate case to decide validity of trust patents", quote := "Decide whether trust patents covering allotments" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.129», "a/4", some 4⟩, rules := [{ kind := .power, who := "judge", what := "reopen probate case to determine multiple allotments to same person", quote := "Determine whether more than one allotment" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.129», "b", some 5⟩, rules := [{ kind := .duty, who := "judge", what := "notify interested parties and conduct appropriate proceedings", cond := ["probate case is reopened"], quote := "judge will notify interested parties if" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s30_130 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s30.130»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s30.130», "", none⟩, rules := [{ kind := .duty, who := "judge or ADM", what := "file certificate of recusal and notify specified entities", cond := ["required to recuse under 43 CFR 4.27(c)"], refs := [⟨UsLaw.Cfr.T43.«s4.27», "c", some 11⟩], quote := "judge or ADM must immediately file" }] }],
+    worded := [none] }
+
+noncomputable def c_s30_131 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s30.131»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s30.131», "", none⟩, rules := [{ kind := .duty, who := "Chief ALJ", what := "appoint another judge or ADM and notify parties", when := "within 30 days of certificate filing", refs := [⟨UsLaw.Cfr.T43.«s30.130», "", none⟩], quote := "Chief ALJ will appoint another judge" }] }],
+    worded := [none] }
+
+noncomputable def c_s30_132 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s30.132»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s30.132», "a", some 0⟩, rules := [{ kind := .right, who := "claimant", what := "seek immediate review of disqualification denial from Chief ALJ", cond := ["disqualification motion was denied"], refs := [⟨UsLaw.Cfr.T43.«s4.27», "c/2", some 13⟩], quote := "you may seek immediate review of" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.132», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "seek review of recusal", cond := ["judge or ADM recused himself"], quote := "you may not seek review of" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s30_140 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s30.140»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s30.140», "", none⟩, rules := [{ kind := .permission, who := "claimant", what := "file claim against Indian estate with BIA or OHA", quote := "You may file a claim against" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.140», "a", some 0⟩, rules := [{ kind := .duty, who := "claimant", what := "file claim before conclusion of first hearing", scope := "formal probate proceeding", quote := "you must file your claim before" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.140», "b", some 1⟩, rules := [{ kind := .duty, who := "devisee or eligible heir", what := "file claim with OHA within 30 days of notice", when := "within 30 days after notice mailing", scope := "summary probate proceeding", quote := "you must file your claim with" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s30_141 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s30.141»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s30.141», "", none⟩, rules := [{ kind := .duty, who := "claimant", what := "file claim under 25 CFR 15.302 through 15.305", refs := [⟨UsLaw.Cfr.T25.«s15.302», "", none⟩, ⟨UsLaw.Cfr.T25.«s15.303», "", none⟩, ⟨UsLaw.Cfr.T25.«s15.304», "", none⟩, ⟨UsLaw.Cfr.T25.«s15.305», "", none⟩], quote := "You must file your claim under" }] }],
+    worded := [none] }
+
+noncomputable def c_s30_142 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s30.142»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s30.142», "", none⟩, rules := [{ kind := .prohibition, who := "judge", what := "authorize payment of claim from estate", cond := ["non-trust property was or is available"], exc := ["claim secured by trust/restricted property"], quote := "The judge will not authorize payment" }] }],
+    worded := [none] }
+
+noncomputable def c_s30_143 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s30.143»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s30.143», "a", some 0⟩, rules := [{ kind := .prohibition, who := "judge", what := "allow claims for care", exc := ["proven by clear and convincing evidence"], quote := "Claims for care will not be" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.143», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.143», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "judge", what := "allow claim barred by statute of limitations at death", quote := "barred by the applicable statute of" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.143», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "judge", what := "allow tort claim not reduced to court judgment", quote := "tort claim that has not been" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.143», "b/3", some 4⟩, rules := [{ kind := .prohibition, who := "judge", what := "allow unliquidated claim", quote := "Is unliquidated; or" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.143», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.143», "b/4/i", some 6⟩, rules := [{ kind := .prohibition, who := "judge", what := "allow government claim for welfare or assistance payments", quote := "General assistance, welfare, unemployment compensation" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.143», "b/4/ii", some 7⟩, rules := [{ kind := .prohibition, who := "judge", what := "allow government claim for SSI or Social Security benefits", quote := "Social Security Administration supplemental security income" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s30_144 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s30.144»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s30.144», "", none⟩, rules := [{ kind := .power, who := "judge", what := "authorize payment of estate administration costs", quote := "judge may authorize payment of the" }] }],
+    worded := [none] }
+
+noncomputable def c_s30_145 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s30.145»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s30.145», "", none⟩, rules := [{ kind := .power, who := "judge", what := "reduce unreasonable claim or disallow entirely", quote := "judge has discretion to decide whether" }] }],
+    worded := [none] }
+
+noncomputable def c_s30_146 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s30.146»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s30.146», "", none⟩, rules := [{ kind := .effect, who := "intangible trust personalty", what := "may be used for payment of claims", exc := ["prohibited by law"], quote := "all intangible trust personalty of a" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.146», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.146», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.146», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.146», "d", some 3⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s30_147 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s30.147»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s30.147», "", none⟩, rules := [{ kind := .power, who := "judge", what := "order allowed claims paid pro rata", cond := ["trust personalty insufficient at death"], quote := "judge may order them paid on" }] }],
+    worded := [none] }
+
+noncomputable def c_s30_148 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s30.148»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s30.148», "", none⟩, rules := [{ kind := .prohibition, who := "judge", what := "pay interest or penalties charged after date of death", quote := "Interest or penalties charged against claims" }] }],
+    worded := [none] }
+
+noncomputable def c_s30_150 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s30.150»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s30.150», "a", some 0⟩, rules := [{ kind := .power, who := "judge", what := "approve settlement agreement among interested parties", cond := ["parties advised, understand rights, settlement in best interest"], quote := "judge may approve a settlement agreement" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.150», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.150», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.150», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.150», "b", some 4⟩, rules := [{ kind := .permission, who := "judge", what := "consider evidence of property values and encumbrances", quote := "judge may consider evidence of the" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.150», "c", some 5⟩, rules := [{ kind := .duty, who := "judge", what := "issue order approving settlement and distributing estate", cond := ["settlement agreement approved under paragraph (a)"], refs := [⟨UsLaw.Cfr.T43.«s30.150», "a", some 0⟩], quote := "judge will issue an order approving" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s30_151 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s30.151»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s30.151», "", none⟩, rules := [{ kind := .permission, who := "devisees or eligible heirs", what := "consolidate interests in trust property", quote := "devisees or eligible heirs may consolidate" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.151», "a", some 0⟩, rules := [{ kind := .power, who := "judge", what := "approve written consolidation agreement among devisees or heirs", quote := "judge may approve a written agreement" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.151», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.151», "a/1/i", some 2⟩, rules := [{ kind := .permission, who := "devisees or eligible heirs", what := "include decedent trust inventory land conveyances in consolidation agreement", quote := "Interests in trust or restricted land" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.151», "a/1/ii", some 3⟩, rules := [{ kind := .permission, who := "devisees or eligible heirs", what := "include non-inventory trust land conveyances in consolidation agreement", quote := "Interests of the devisees or eligible" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.151», "a/1/iii", some 4⟩, rules := [{ kind := .permission, who := "devisees or eligible heirs", what := "include attached covered permanent improvements conveyances in consolidation agreement", quote := "Interests of the decedent, the devisees" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.151», "a/2", some 5⟩, rules := [{ kind := .duty, who := "parties", what := "offer sufficient evidence of percentage of ownership", quote := "parties must offer evidence sufficient to" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.151», "a/3", some 6⟩, rules := [{ kind := .exemption, who := "parties", what := "conveyance deed rules and requirements of Secretary", cond := ["devisees or heirs enter agreement"], quote := "parties to the agreement are not" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.151», "b", some 7⟩, rules := [{ kind := .duty, who := "judge", what := "issue order distributing estate in accordance with agreement", cond := ["judge approves agreement"], quote := "judge will issue an order distributing" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.151», "c", some 8⟩, rules := [{ kind := .duty, who := "judge", what := "find voluntariness, material knowledge, comprehension, and consolidation", cond := ["judge approves agreement"], quote := "judge must find that" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.151», "c/1", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.151», "c/2", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.151», "c/3", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.151», "c/4", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.151», "d", some 13⟩, rules := [{ kind := .prohibition, who := "person", what := "purchase interest in approved agreement at probate without consent", quote := "interest included in an approved agreement" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s30_152 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s30.152»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s30.152», "", none⟩, rules := [{ kind := .permission, who := "parties to agreement", what := "waive valuation of trust property", quote := "parties to a settlement agreement or" }] }],
+    worded := [none] }
+
+noncomputable def all : List Coverage := [c_s2916_2_1, c_s2916_2_2, c_s2916_2_3, c_s2916_2_4, c_s2920_0_1, c_s2920_0_3, c_s2920_0_5, c_s2920_0_6, c_s2920_0_9, c_s2920_1_1, c_s2920_1_2, c_s2920_2_1, c_s2920_2_2, c_s2920_2_3, c_s2920_2_4, c_s2920_2_5, c_s2920_3, c_s2920_4, c_s2920_5_1, c_s2920_5_2, c_s2920_5_3, c_s2920_5_4, c_s2920_5_5, c_s2920_6, c_s2920_7, c_s2920_8, c_s2920_9_1, c_s2920_9_2, c_s2920_9_3, c_s2931_1, c_s2931_2, c_s2931_3, c_s2931_8, c_s2931_9, c_s2932_11, c_s2932_12, c_s2932_13, c_s2932_14, c_s2932_21, c_s2932_22, c_s2932_23, c_s2932_24, c_s2932_25, c_s2932_26, c_s2932_31, c_s2932_32, c_s2932_33, c_s2932_34, c_s2932_41, c_s2932_42, c_s2932_43, c_s2932_44, c_s2932_5, c_s2932_51, c_s2932_52, c_s2932_53, c_s2932_54, c_s2932_55, c_s2932_56, c_s2932_57, c_s2933_11, c_s2933_12, c_s2933_13, c_s2933_14, c_s2933_21, c_s2933_22, c_s2933_23, c_s2933_24, c_s2933_31, c_s2933_32, c_s2933_33, c_s3_1, c_s3_10, c_s3_11, c_s3_12, c_s3_13, c_s3_14, c_s3_15, c_s3_16, c_s3_17, c_s3_2, c_s3_3, c_s3_4, c_s3_5, c_s3_6, c_s3_7, c_s3_8, c_s3_9, c_s30_100, c_s30_101, c_s30_102, c_s30_110, c_s30_111, c_s30_112, c_s30_113, c_s30_114, c_s30_115, c_s30_120, c_s30_121, c_s30_122, c_s30_123, c_s30_124, c_s30_125, c_s30_128, c_s30_129, c_s30_130, c_s30_131, c_s30_132, c_s30_140, c_s30_141, c_s30_142, c_s30_143, c_s30_144, c_s30_145, c_s30_146, c_s30_147, c_s30_148, c_s30_150, c_s30_151, c_s30_152]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s49_805, c_s49_810, c_s50_1, c_s50_10, c_s50_11, c_s50_12, c_s50_13, c_s50_14, c_s50_15, c_s50_16, c_s50_2, c_s50_20, c_s50_21, c_s50_3, c_s50_30, c_s50_31, c_s50_32, c_s50_4, c_s50_40, c_s50_41, c_s50_42, c_s50_43, c_s50_44, c_s51_1, c_s51_10, c_s51_11, c_s51_12, c_s51_13, c_s51_14, c_s51_15, c_s51_16, c_s51_17, c_s51_18, c_s51_19, c_s51_2, c_s51_20, c_s51_22, c_s51_23, c_s51_24, c_s51_25].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s51_26].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s51_27__part1].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s51_27__part2, c_s51_28, c_s51_3, c_s51_4, c_s51_5, c_s51_6, c_s51_7, c_s51_8, c_s51_9, c_s1601_0_1, c_s1601_0_2, c_s1601_0_3, c_s1601_0_4, c_s1601_0_5, c_s1601_0_6, c_s1601_0_7, c_s1601_0_8, c_s1610_1, c_s1610_2, c_s1610_3_1, c_s1610_3_2, c_s1610_4_1, c_s1610_4_2, c_s1610_4_3, c_s1610_4_4, c_s1610_4_5, c_s1610_4_6, c_s1610_4_7, c_s1610_4_8, c_s1610_4_9, c_s1610_5_1, c_s1610_5_2, c_s1610_5_3, c_s1610_5_4, c_s1610_5_5, c_s1610_5_6, c_s1610_5_7, c_s1610_6, c_s1610_7_1].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok4 : [c_s1610_7_2, c_s1610_8, c_s1784_0_1, c_s1784_0_2, c_s1784_0_3, c_s1784_0_5, c_s1784_0_6, c_s1784_1_1, c_s1784_1_2, c_s1784_2_1, c_s1784_2_2, c_s1784_3, c_s1784_4_1, c_s1784_4_2, c_s1784_4_3, c_s1784_5_1, c_s404_31, c_s404_32, c_s404_33, c_s404_34, c_s404_35, c_s404_36, c_s404_37, c_s404_38, c_s404_39, c_s404_40, c_s404_41, c_s404_42, c_s404_43, c_s404_44, c_s404_45, c_s404_46, c_s404_47, c_s404_48, c_s404_49, c_s404_50, c_s404_51, c_s404_52, c_s404_53, c_s404_54].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s2916_2_1, c_s2916_2_2, c_s2916_2_3, c_s2916_2_4, c_s2920_0_1, c_s2920_0_3, c_s2920_0_5, c_s2920_0_6, c_s2920_0_9, c_s2920_1_1, c_s2920_1_2, c_s2920_2_1, c_s2920_2_2, c_s2920_2_3, c_s2920_2_4, c_s2920_2_5, c_s2920_3, c_s2920_4, c_s2920_5_1, c_s2920_5_2, c_s2920_5_3, c_s2920_5_4, c_s2920_5_5, c_s2920_6, c_s2920_7, c_s2920_8, c_s2920_9_1, c_s2920_9_2, c_s2920_9_3, c_s2931_1, c_s2931_2, c_s2931_3, c_s2931_8, c_s2931_9, c_s2932_11, c_s2932_12, c_s2932_13, c_s2932_14, c_s2932_21, c_s2932_22, c_s2932_23, c_s2932_24, c_s2932_25, c_s2932_26, c_s2932_31, c_s2932_32, c_s2932_33, c_s2932_34, c_s2932_41, c_s2932_42, c_s2932_43, c_s2932_44, c_s2932_5, c_s2932_51, c_s2932_52, c_s2932_53, c_s2932_54, c_s2932_55, c_s2932_56, c_s2932_57, c_s2933_11].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s2933_12, c_s2933_13, c_s2933_14, c_s2933_21, c_s2933_22, c_s2933_23, c_s2933_24, c_s2933_31, c_s2933_32, c_s2933_33, c_s3_1, c_s3_10, c_s3_11, c_s3_12, c_s3_13, c_s3_14, c_s3_15, c_s3_16, c_s3_17, c_s3_2, c_s3_3, c_s3_4, c_s3_5, c_s3_6, c_s3_7, c_s3_8, c_s3_9, c_s30_100, c_s30_101, c_s30_102, c_s30_110, c_s30_111, c_s30_112, c_s30_113, c_s30_114, c_s30_115, c_s30_120, c_s30_121, c_s30_122, c_s30_123, c_s30_124, c_s30_125, c_s30_128, c_s30_129, c_s30_130, c_s30_131, c_s30_132, c_s30_140, c_s30_141, c_s30_142, c_s30_143, c_s30_144, c_s30_145, c_s30_146, c_s30_147, c_s30_148, c_s30_150, c_s30_151, c_s30_152].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T43.N31

@@ -1,25 +1,23 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Cfr.T48.S0
-import UsLaw.Cfr.T48.S1
 import UsLaw.Cfr.T48.S10
-import UsLaw.Cfr.T48.S12
+import UsLaw.Cfr.T48.S11
+import UsLaw.Cfr.T48.S13
 import UsLaw.Cfr.T48.S14
 import UsLaw.Cfr.T48.S15
 import UsLaw.Cfr.T48.S16
 import UsLaw.Cfr.T48.S17
 import UsLaw.Cfr.T48.S18
+import UsLaw.Cfr.T48.S19
+import UsLaw.Cfr.T48.S2
 import UsLaw.Cfr.T48.S20
 import UsLaw.Cfr.T48.S21
 import UsLaw.Cfr.T48.S22
 import UsLaw.Cfr.T48.S23
 import UsLaw.Cfr.T48.S24
-import UsLaw.Cfr.T48.S25
 import UsLaw.Cfr.T48.S26
 import UsLaw.Cfr.T48.S28
-import UsLaw.Cfr.T48.S29
 import UsLaw.Cfr.T48.S3
 import UsLaw.Cfr.T48.S30
-import UsLaw.Cfr.T48.S31
 import UsLaw.Cfr.T48.S32
 import UsLaw.Cfr.T48.S33
 import UsLaw.Cfr.T48.S34
@@ -27,19 +25,15 @@ import UsLaw.Cfr.T48.S35
 import UsLaw.Cfr.T48.S36
 import UsLaw.Cfr.T48.S37
 import UsLaw.Cfr.T48.S38
-import UsLaw.Cfr.T48.S4
 import UsLaw.Cfr.T48.S5
+import UsLaw.Cfr.T48.S6
 import UsLaw.Cfr.T48.S7
 import UsLaw.Cfr.T48.S8
+import UsLaw.Cfr.T48.S9
+import UsLaw.Cfr.T49.A0
 import UsLaw.Cfr.T49.S0
-import UsLaw.Cfr.T49.S13
-import UsLaw.Cfr.T49.S18
-import UsLaw.Cfr.T49.S20
-import UsLaw.Cfr.T49.S22
-import UsLaw.Cfr.T49.S27
-import UsLaw.Cfr.T49.S28
-import UsLaw.Cfr.T49.S29
-import UsLaw.Cfr.T49.S30
+import UsLaw.Cfr.T49.S2
+import UsLaw.Cfr.T49.S3
 
 namespace UsLaw.Faults.Cfr.WrongReference.F33
 open UsLaw
@@ -184,10 +178,10 @@ noncomputable def f_164b57589ac3 : Fault := { id := "164b57589ac3", kind := .wro
 noncomputable def f_883807010970 : Fault := { id := "883807010970", kind := .wrongReference, site := ⟨UsLaw.Cfr.T48.«s926.570-3», "b/2", some 3⟩, words := "clause at 970.5223-4, Workplace Substance", evidence := .reading "clause at 970.5223-4, Workplace Substance" "Paragraph (a) cites '970.5226-5' for the same clause title that paragraph (b)(2) cites as '970.5223-4'.", note := "Paragraph (a) cites '970.5226-5' for the same clause title that paragraph (b)(2) cites as '970.5223-4'." }
 /-- /us/cfr/t48/s970.4402-3/c: 48 CFR 31.225-10 does not exist; cost of money is at 48 CFR 31.205-10, as correctly cited in paragraph (c)(1)(ii). -/
 noncomputable def f_bbc9a174a6b5 : Fault := { id := "bbc9a174a6b5", kind := .wrongReference, site := ⟨UsLaw.Cfr.T48.«s970.4402-3», "c", some 8⟩, words := "prescribed at 48 CFR 31.225-10", evidence := .reading "prescribed at 48 CFR 31.225-10" "48 CFR 31.225-10 does not exist; cost of money is at 48 CFR 31.205-10, as correctly cited in paragraph (c)(1)(ii).", note := "48 CFR 31.225-10 does not exist; cost of money is at 48 CFR 31.205-10, as correctly cited in paragraph (c)(1)(ii)." }
-/-- /us/cfr/t48/s970.5217-2/ii/C: Paragraph (b)(4)(ii)(B) only covers an OCI addendum; Package submission is required under (b)(4)(ii) and (b)(4)(ii)(A). -/
-noncomputable def f_fee30d47b49e : Fault := { id := "fee30d47b49e", kind := .wrongReference, site := ⟨UsLaw.Cfr.T48.«s970.5217-2», "ii/C", some 8⟩, words := "under paragraph (b)(4)(ii)(B) of this clause", evidence := .reading "under paragraph (b)(4)(ii)(B) of this clause" "Paragraph (b)(4)(ii)(B) only covers an OCI addendum; Package submission is required under (b)(4)(ii) and (b)(4)(ii)(A).", note := "Paragraph (b)(4)(ii)(B) only covers an OCI addendum; Package submission is required under (b)(4)(ii) and (b)(4)(ii)(A)." }
-/-- /us/cfr/t48/s970.5227-12/ii: 37 CFR part 40 does not exist; the Bayh-Dole regulations implementing 35 U.S.C. 205 are at 37 CFR part 401. -/
-noncomputable def f_3315775bd61d : Fault := { id := "3315775bd61d", kind := .wrongReference, site := ⟨UsLaw.Cfr.T48.«s970.5227-12», "ii", some 28⟩, words := "37 CFR part 40", evidence := .reading "37 CFR part 40" "37 CFR part 40 does not exist; the Bayh-Dole regulations implementing 35 U.S.C. 205 are at 37 CFR part 401.", note := "37 CFR part 40 does not exist; the Bayh-Dole regulations implementing 35 U.S.C. 205 are at 37 CFR part 401." }
+/-- /us/cfr/t48/s970.5217-2/v/C: Paragraph (b)(4)(ii)(B) only covers an OCI addendum; Package submission is required under (b)(4)(ii) and (b)(4)(ii)(A). -/
+noncomputable def f_fee30d47b49e : Fault := { id := "fee30d47b49e", kind := .wrongReference, site := ⟨UsLaw.Cfr.T48.«s970.5217-2», "v/C", some 8⟩, words := "under paragraph (b)(4)(ii)(B) of this clause", evidence := .reading "under paragraph (b)(4)(ii)(B) of this clause" "Paragraph (b)(4)(ii)(B) only covers an OCI addendum; Package submission is required under (b)(4)(ii) and (b)(4)(ii)(A).", note := "Paragraph (b)(4)(ii)(B) only covers an OCI addendum; Package submission is required under (b)(4)(ii) and (b)(4)(ii)(A)." }
+/-- /us/cfr/t48/s970.5227-12/c/5/ii: 37 CFR part 40 does not exist; the Bayh-Dole regulations implementing 35 U.S.C. 205 are at 37 CFR part 401. -/
+noncomputable def f_3315775bd61d : Fault := { id := "3315775bd61d", kind := .wrongReference, site := ⟨UsLaw.Cfr.T48.«s970.5227-12», "c/5/ii", some 42⟩, words := "37 CFR part 40", evidence := .reading "37 CFR part 40" "37 CFR part 40 does not exist; the Bayh-Dole regulations implementing 35 U.S.C. 205 are at 37 CFR part 401.", note := "37 CFR part 40 does not exist; the Bayh-Dole regulations implementing 35 U.S.C. 205 are at 37 CFR part 401." }
 /-- /us/cfr/t48/s970.5227-2/a: Paragraph (a) cites paragraph (h) for the Restricted Rights Notice, which is actually in paragraph (i); paragraph (h) contains the Limited Rights Notice. -/
 noncomputable def f_fdaa87b56f0a : Fault := { id := "fdaa87b56f0a", kind := .wrongReference, site := ⟨UsLaw.Cfr.T48.«s970.5227-2», "a", some 0⟩, words := "Restricted Rights Notice of paragraph (h) of this clause", evidence := .reading "Restricted Rights Notice of paragraph (h) of this clause" "Paragraph (a) cites paragraph (h) for the Restricted Rights Notice, which is actually in paragraph (i); paragraph (h) contains the Limited Rights Notice.", note := "Paragraph (a) cites paragraph (h) for the Restricted Rights Notice, which is actually in paragraph (i); paragraph (h) contains the Limited Rights Notice." }
 /-- /us/cfr/t48/s970.5227-3/n/2/ii: Paragraph (f)(1)(ii) has no subparagraphs (C) or (D); the referenced sources appear in (f)(2)(ii)(B). -/
@@ -236,8 +230,8 @@ noncomputable def f_833cc2a2daa6 : Fault := { id := "833cc2a2daa6", kind := .wro
 noncomputable def f_39d890dcc4e2 : Fault := { id := "39d890dcc4e2", kind := .wrongReference, site := ⟨UsLaw.Cfr.T49.«s1180.4», "g/3/ii", some 97⟩, words := "pursuant to § 1180.4(g)(4)(i) of this section", evidence := .reading "pursuant to § 1180.4(g)(4)(i) of this section" "Paragraph (g)(4) does not exist; the confidential documents are filed under paragraph (g)(3)(i).", note := "Paragraph (g)(4) does not exist; the confidential documents are filed under paragraph (g)(3)(i)." }
 /-- /us/cfr/t49/s1182.8/c: Paragraph (c) refers to itself for service requirements instead of paragraph (b). -/
 noncomputable def f_7b5fcbed84b3 : Fault := { id := "7b5fcbed84b3", kind := .wrongReference, site := ⟨UsLaw.Cfr.T49.«s1182.8», "c", some 2⟩, words := "in accordance with paragraph (c) of this section", evidence := .reading "in accordance with paragraph (c) of this section" "Paragraph (c) refers to itself for service requirements instead of paragraph (b).", note := "Paragraph (c) refers to itself for service requirements instead of paragraph (b)." }
-/-- /us/cfr/t49/s1244.9/ii/d/2: Cites '49 CFR 1224.9' for filing objections instead of this section, 49 CFR 1244.9. -/
-noncomputable def f_5d1388dbd07e : Fault := { id := "5d1388dbd07e", kind := .wrongReference, site := ⟨UsLaw.Cfr.T49.«s1244.9», "ii/d/2", some 44⟩, words := "refer to 49 CFR 1224.9", evidence := .reading "refer to 49 CFR 1224.9" "Cites '49 CFR 1224.9' for filing objections instead of this section, 49 CFR 1244.9.", note := "Cites '49 CFR 1224.9' for filing objections instead of this section, 49 CFR 1244.9." }
+/-- /us/cfr/t49/s1244.9/d/2: Cites '49 CFR 1224.9' for filing objections instead of this section, 49 CFR 1244.9. -/
+noncomputable def f_5d1388dbd07e : Fault := { id := "5d1388dbd07e", kind := .wrongReference, site := ⟨UsLaw.Cfr.T49.«s1244.9», "d/2", some 53⟩, words := "refer to 49 CFR 1224.9", evidence := .reading "refer to 49 CFR 1224.9" "Cites '49 CFR 1224.9' for filing objections instead of this section, 49 CFR 1244.9.", note := "Cites '49 CFR 1224.9' for filing objections instead of this section, 49 CFR 1244.9." }
 /-- /us/cfr/t49/s1250.3/a/2/ii: Cites § 1250.2(b)(1) for Chicago terminal yards and data instead of § 1250.3(a)(1). -/
 noncomputable def f_5c3cee1850e7 : Fault := { id := "5c3cee1850e7", kind := .wrongReference, site := ⟨UsLaw.Cfr.T49.«s1250.3», "a/2/ii", some 4⟩, words := "§ 1250.2(b)(1)", evidence := .reading "§ 1250.2(b)(1)" "Cites § 1250.2(b)(1) for Chicago terminal yards and data instead of § 1250.3(a)(1).", note := "Cites § 1250.2(b)(1) for Chicago terminal yards and data instead of § 1250.3(a)(1)." }
 /-- /us/cfr/t49/s1313.6/a/6/i: Refers to 'paragraph (a)(6)(A)' and '(a)(6)(B)' instead of '(a)(6)(i)(A)' and '(a)(6)(i)(B)'. -/

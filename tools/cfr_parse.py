@@ -6,6 +6,12 @@ Writes c<N>.json: every element (title down to paragraph) with identifier, paren
 text, references (to CFR sections and paragraphs, CFR parts, US Code sections) and, for parts and sections, the
 statutory authority they cite. Identifiers: /us/cfr/t<N>/p<part>, /us/cfr/t<N>/s<section>[/<para>/<para>...];
 containers /us/cfr/t<N>/<kind><num>. Nothing here judges a reference; the checker does that.
+
+Paragraphs are placed by their designations on a stack of levels, (a) (1) (i) (A) (<I>1</I>) (<I>i</I>) (<I>a</I>);
+where a designation fits more than one level ('(i)' after '(h)'), the reading under which more of the designations that
+follow fall into place wins. A designation printed twice in a row is placed twice (the checker reports it); a reserved
+range ('(f)-(g) [Reserved]', '§§ 1777.16 through 1777.29 [Reserved]') stands for each designation or section in it.
+48 CFR and 41 CFR cite their own sections by bare number ('see 15.201'); those are read as references too.
 """
 import json, re, sys
 from pathlib import Path
@@ -16,8 +22,17 @@ DIVKIND = {"TITLE": "title", "SUBTITLE": "subtitle", "CHAPTER": "chapter", "SUBC
 SKIPTEXT = {"CITA", "AUTH", "SOURCE", "EDNOTE", "EFFDNOT", "CROSSREF", "FTNT", "SECAUTH", "PARAUTH", "APPRO", "NOTE", "HEAD"}
 ROMAN = re.compile(r"^(?=[ivxlcdm]+$)m{0,3}(cm|cd|d?c{0,3})(xc|xl|l?x{0,3})(ix|iv|v?i{0,3})$")
 UROMAN = re.compile(r"^(?=[IVXLCDM]+$)M{0,3}(CM|CD|D?C{0,3})(XC|XL|L?X{0,3})(IX|IV|V?I{0,3})$")
-ORDER = ["L", "N", "R", "U", "IN", "IR"]  # (a) (1) (i) (A) (<I>1</I>) (<I>i</I>)
-FIRST = {"L": "a", "N": "1", "R": "i", "U": "A", "IN": "1", "IR": "i"}
+ORDER = ["L", "N", "R", "U", "IN", "IR", "IL"]  # (a) (1) (i) (A) (<I>1</I>) (<I>i</I>) (<I>a</I>)
+FIRST = {"L": "a", "N": "1", "R": "i", "U": "A", "IN": "1", "IR": "i", "IL": "a"}
+AHEAD = 40      # designations looked at ahead of each one placed
+# '(f)-(g) [Reserved]', '(c) through (e) [Reserved]': one paragraph standing for several reserved designations
+RANGE = re.compile(r"^\s*\((?:<I>)?[0-9a-zA-Z]{1,4}(?:</I>)?\)\s*(?:-|–|—|through|to)\s*\((?:<I>)?([0-9a-zA-Z]{1,4})(?:</I>)?\)\s*\[(?:Reserved|Removed)\]", re.I)
+
+
+def reserved_range(raw):
+    """The last designation of a reserved range that opens the paragraph, or None."""
+    m = RANGE.match(raw)
+    return m.group(1) if m else None
 
 
 def text_of(el, skip=SKIPTEXT):
@@ -54,7 +69,7 @@ def succ(typ, val):
             while n >= k:
                 out += r; n -= k
         return out
-    if typ == "L":
+    if typ in ("L", "IL"):
         if re.fullmatch(r"[a-y]", val):
             return chr(ord(val) + 1)
         if val == "z":
@@ -78,7 +93,7 @@ def ordinal(typ, val):
         return int(m.group(1)) if m else -1
     if typ in ("R", "IR"):
         return roman_val(val) if ROMAN.match(val.lower()) else -1
-    if typ in ("L", "U"):
+    if typ in ("L", "U", "IL"):
         v = val.lower()
         if re.fullmatch(r"[a-z]", v):
             return ord(v) - 96
@@ -92,8 +107,11 @@ def cands(tok, italic):
         return ["IN"] if italic else ["N"]
     if re.fullmatch(r"[a-z]{1,4}", tok):
         out = []
-        if italic and ROMAN.match(tok):
-            return ["IR"]
+        if italic:     # an italic numeral, or an italic letter (a level below the italic numerals; italics are not
+            # always printed consistently, so a plain letter too)
+            if ROMAN.match(tok):
+                return ["IR", "IL"] if re.fullmatch(r"[a-z]|([a-z])\1", tok) else ["IR"]
+            return ["IL", "L"] if re.fullmatch(r"[a-z]|([a-z])\1", tok) else []
         if ROMAN.match(tok):
             out.append("R")
         if re.fullmatch(r"[a-z]|([a-z])\1", tok):
@@ -105,12 +123,16 @@ def cands(tok, italic):
 
 
 LEAD = re.compile(r"^\s*\((<I>)?([0-9]{1,3}[a-z]?|[a-z]{1,4}|[A-Z]{1,2})(</I>)?\)")
+HEADCHILD = re.compile(
+    r"^\s*<I>(?:[^<]{1,250}?(?:[—–]|--)\s*(?=\()"                    # '<I>Who may issue—(1) ...': child inside the italics
+    r"|[^<]{1,250}?</I>(?:\s*\((?![0-9a-zA-Z]{1,4}\)|<I>[0-9a-zA-Z]{1,4}</I>\))(?:<I>)?[^()<]{1,60}(?:</I>)?\))?"    # '<I>Heading</I>', '<I>Heading</I> (<I>Form I-17</I>)'
+    r"\s*[.:]?\s*(?:[—–]|--)?\s*(?=\())")                            # then '.', '—' or nothing, and the child
 
 
 def leading(raw):
     """Designations that open a paragraph: '(a)(1)(i) text', '(a) <I>Heading.</I> (1) text' -> [(tok, italic), ...]."""
     out = []
-    s = raw
+    s = raw.replace("(</I>", "</I>(")   # '—(</I>1) <I>Entry': the parenthesis slipped inside the italics
     while True:
         m = LEAD.match(s)
         if not m:
@@ -118,7 +140,9 @@ def leading(raw):
         out.append((m.group(2), bool(m.group(1))))
         s = s[m.end():]
         if out and len(out) < 6:
-            h = re.match(r"^\s*<I>[^<]{1,200}?[.—:]\s*</I>\s*(?=\((<I>)?[0-9a-zA-Z]{1,4}(</I>)?\))", s)  # italic heading, then a child
+            # an italic heading, then the first child: '(a) <I>Heading.</I> (1)', '(a) <I>Heading</I>—(1)',
+            # '(a) <I>Heading—(1) Subheading.</I>' (the child's designation inside the italics)
+            h = HEADCHILD.match(s)
             if h:
                 nxt = LEAD.match(s[h.end():])
                 if nxt and nxt.group(2) in ("1", "i", "A"):
@@ -135,11 +159,46 @@ class Stack:
     def __init__(self):
         self.st = []
         self.gap = False
+        self.fresh = True       # nothing has come between the last designation placed and this one
 
-    def place(self, tok, italic, nxt):
+    def plain(self):
+        """A paragraph with no designation of its own (a definition, a note): a list after it starts afresh."""
+        self.fresh = False
+
+    @staticmethod
+    def options(st, tok, italic):
+        """Every stack that placing `tok` without a skip can give: a level continued, or a new level opened."""
+        cs = cands(tok, italic)
+        out = [st[:i] + [(st[i][0], tok)] for i in range(len(st) - 1, -1, -1) if st[i][0] in cs and succ(st[i][0], st[i][1]) == tok]
+        types = [t for t, _ in st]
+        out += [st + [(c, tok)] for c in cs if tok == FIRST[c] and c not in types]
+        if not st and cs and not out:
+            out.append([(cs[0], tok)])
+        return out
+
+    def reach(self, last):
+        """A reserved range '(f)-(g)' just placed: the level now stands at its last designation."""
+        if self.st and last and cands(last, False) and ordinal(self.st[-1][0], last) > ordinal(self.st[-1][0], self.st[-1][1]) >= 0:
+            self.st[-1] = (self.st[-1][0], last)
+
+    @classmethod
+    def run(cls, st, ahead, depth=5):
+        """How many of the designations ahead can be placed in turn, without a skip, from stack `st`."""
+        if not ahead or depth == 0:
+            return 0
+        return max([1 + cls.run(o, ahead[1:], depth - 1) for o in cls.options(st, *ahead[0])] or [0])
+
+    def place(self, tok, italic, ahead):
+        """Place `tok`; `ahead` lists the designations that follow it in the section, [(tok, italic), ...]."""
+        path = self._place(tok, italic, ahead)
+        self.fresh = path is not None
+        return path
+
+    def _place(self, tok, italic, ahead):
         cs = cands(tok, italic)
         if not cs:
             return None
+        nxt = ahead[0] if ahead else None
         # 1. continue a level already open (deepest first)
         conts = [i for i in range(len(self.st) - 1, -1, -1) if self.st[i][0] in cs and succ(self.st[i][0], self.st[i][1]) == tok]
         # 2. open a new level below the deepest
@@ -150,13 +209,24 @@ class Stack:
                     opens.append(c)
         choice = None
         if conts and opens:
-            # 'i' after (h) at the letter level, or a first roman item: decide by the next designation
+            # 'i' after (h) at the letter level, or a first roman item: the reading under which more of the
+            # designations that follow fall into place; on a tie, the next designation decides
             c_typ = self.st[conts[0]][0]
             o_typ = opens[0]
-            if nxt and nxt[0] == succ(o_typ, tok) and o_typ in cands(nxt[0], nxt[1]):
+            rc = self.run(self.st[:conts[0]] + [(c_typ, tok)], ahead)
+            ro = self.run(self.st + [(o_typ, tok)], ahead)
+            # the first designation ahead that only one reading expects: the next at the continued level ('(j)'
+            # after a letter (i)) or the next at the opened level ('(ii)' after a roman (i))
+            first = next((d for d in ahead if (d[0] == succ(c_typ, tok) and c_typ in cands(*d))
+                          or (d[0] == succ(o_typ, tok) and o_typ in cands(*d))), None)
+            if rc != ro:
+                choice = ("cont", conts[0]) if rc > ro else ("open", o_typ)
+            elif nxt and nxt[0] == succ(o_typ, tok) and o_typ in cands(nxt[0], nxt[1]):
                 choice = ("open", o_typ)
             elif nxt and nxt[0] == succ(c_typ, tok):
                 choice = ("cont", conts[0])
+            elif first is not None:
+                choice = ("open", o_typ) if first[0] == succ(o_typ, tok) and o_typ in cands(*first) else ("cont", conts[0])
             else:
                 choice = ("cont", conts[0]) if c_typ == "L" and tok != "i" else ("open", o_typ)
         elif conts:
@@ -166,7 +236,15 @@ class Stack:
         elif not self.st:
             choice = ("open", cs[0])
         else:
-            jumps = [i for i in range(len(self.st) - 1, -1, -1) if self.st[i][0] in cs and ordinal(self.st[i][0], tok) > ordinal(self.st[i][0], self.st[i][1]) >= 0]
+            # a skipped designation; a doubled letter ('(ii)' read as the letter after '(hh)') only after (x), (y) or (z)
+            jumps = [i for i in range(len(self.st) - 1, -1, -1) if self.st[i][0] in cs and ordinal(self.st[i][0], tok) > ordinal(self.st[i][0], self.st[i][1]) >= 0
+                     and not (self.st[i][0] in ("L", "U", "IL") and len(tok) == 2 and ordinal(self.st[i][0], self.st[i][1]) < 24)]
+            # or the designation printed twice ('(i) ... ; or (i) ...' for (ii)): the same place again, which the
+            # checks report as a duplicate designation; whichever lets more of what follows fall into place
+            dups = [i for i in range(len(self.st) - 1, -1, -1) if self.st[i][0] in cs and self.st[i][1] == tok] if self.fresh else []
+            if dups and (not jumps or self.run(self.st[:dups[0] + 1], ahead) >= self.run(self.st[:jumps[0]] + [(self.st[jumps[0]][0], tok)], ahead)):
+                self.st = self.st[:dups[0] + 1]
+                return [v for _, v in self.st]
             if not jumps:
                 return None
             choice = ("cont", jumps[0])
@@ -180,15 +258,19 @@ class Stack:
 
 
 # ---- references ----
-SECNUM = r"\d+[A-Za-z]?(?:\.\d+[A-Za-z0-9]*(?:\([a-z0-9]+\))?(?:-[0-9A-Za-z]+)*)?"
+SECNUM = r"\d+[A-Za-z]?(?:-\d+(?=\.\d))?(?:\.\d+[A-Za-z0-9]*(?:\([a-z0-9]+\))?(?:-[0-9A-Za-z]+)*)?"
 PARA = r"(?:\((?:[a-z]{1,4}|\d{1,3}[a-z]?|[A-Z]{1,2})\))*"
-SECREF = re.compile(r"§§?\s*(?P<list>" + SECNUM + PARA + r"(?:(?:\s*,\s*|\s*,?\s+(?:and|or|through|to)\s+)(?:§\s*)?" + SECNUM + PARA + r")*)"
+SECREF = re.compile(r"§§?\s*(?P<list>" + SECNUM + PARA + r"(?:(?:\s*,\s*|\s*,?\s+(?:and|or|through|to)\s+)(?:§\s*)?" + SECNUM + PARA + r"(?!\w|\.\d|-\w)(?!\s+(?:CFR|U\.\s?S\.\s?C)))*)"
                     r"(?P<of>\s+of\s+(?:this\s+(?:chapter|title|part|subchapter|subpart|section)|title\s+(?P<t>\d+)(?:\s+of\s+the\s+Code\s+of\s+Federal\s+Regulations|,?\s+Code\s+of\s+Federal\s+Regulations|\s+CFR)?|chapter\s+[IVXLC]+\s+of\s+(?:this\s+title|title\s+(?P<t2>\d+))))?")
 CFRCITE = re.compile(r"\b(?P<t>\d{1,2})\s+CFR\s+(?:(?P<part>parts?)\s+)?(?P<sec>" + SECNUM + r")(?P<para>" + PARA + r")")
 PARAREF = re.compile(r"\b[Pp]aragraphs?\s+(?P<list>(?:\((?:[a-z]{1,4}|\d{1,3}[a-z]?|[A-Z]{1,2})\))+(?:(?:\s*,\s*|\s*,?\s+(?:and|or|through|to)\s+)(?:\((?:[a-z]{1,4}|\d{1,3}[a-z]?|[A-Z]{1,2})\))+)*)"
                      r"(?P<of>\s+of\s+(?:this\s+section|§\s*(?P<sec>" + SECNUM + r")(?:\s+of\s+this\s+(?:chapter|title|part|subchapter|subpart))?|(?:this|that|such|the)\s+(?:definition|paragraph|section|appendix|part)\b))?")
 PARTREF = re.compile(r"\b[Pp]arts?\s+(?P<list>\d+[A-Za-z]?(?:(?:\s*,\s*|\s*,?\s+(?:and|or|through|to)\s+)\d+[A-Za-z]?)*)\s+of\s+(?:this\s+(?:chapter|title|subchapter)|title\s+(?P<t>\d+))")
-USCREF = re.compile(r"\b(?P<t>\d{1,2}[A-Za-z]?)\s+U\.\s?S\.\s?C\.(?:A\.)?\s+(?:[Ss]ec(?:tion|s?\.)?\s+|§§?\s*)?(?P<list>[0-9][0-9A-Za-z\-–]*" + PARA + r"(?:(?:\s*,\s*|\s*,?\s+(?:and|or|through|to)\s+)[0-9][0-9A-Za-z\-–]*" + PARA + r"(?!\s*(?:U\.\s?S\.\s?C|CFR|[0-9])))*)")
+SPARA = r"(?:\s?\((?:[a-z]{1,4}|\d{1,3}[a-z]?|[A-Z]{1,2})\)(?![\w-]))?" + PARA
+USCREF = re.compile(r"\b(?P<t>\d{1,2}[A-Za-z]?)\s+U\.\s?S\.\s?C\.(?:A\.)?\s+(?:[Ss]ec(?:tion|s?\.)?\s+|§§?\s*)?(?P<list>[0-9][0-9A-Za-z\-–]*" + SPARA + r"(?:(?:\s*,\s*|\s*,?\s+(?:and|or|through|to)\s+)[0-9][0-9A-Za-z\-–]*" + SPARA + r"(?!\s*(?:U\.\s?S\.\s?C|CFR|[0-9])))*)")
+# 48 CFR (and 41 CFR) cite their own sections by bare number: "see 10.002 and 15.201", "102-34.80(b)"
+BARE = {"48": re.compile(r"(?<![\w.§$/-])(?P<sec>\d{1,4}\.\d{3,4}(?:-\d{1,3}[A-Za-z]?)?)(?P<para>" + PARA + r")(?![\w%]|\.\d|\s*percent)"),
+        "41": re.compile(r"(?<![\w.§$/-])(?P<sec>\d{2,3}-\d{1,3}\.\d{1,4})(?P<para>" + PARA + r")(?![\w%]|\.\d|\s*percent)")}
 SECTIONOFTITLE = re.compile(r"\b[Ss]ections?\s+(?P<sec>[0-9][0-9A-Za-z\-–]*)(?P<para>" + PARA + r")\s+of\s+title\s+(?P<t>\d{1,2}[A-Za-z]?),?\s+(?:of\s+the\s+)?United\s+States\s+Code")
 IRCREF = re.compile(r"\b[Ss]ections?\s+(?P<sec>[0-9]{1,4}[A-Z]?(?:-[0-9]+)?)(?P<para>" + PARA + r")(?P<of>\s+of\s+the\s+(?:Internal\s+Revenue\s+)?Code\b)?")
 
@@ -226,17 +308,24 @@ def parse(xml_path, out_dir, date):
         gaps = sec_node.setdefault("gaps", [])
         children = [c for c in el if c.tag not in ("HEAD",)]
         # designations of every paragraph first, for look-ahead
-        raws = []
+        raws, raw_of = [], {}
         for c in children:
             if c.tag in ("P", "FP", "P1", "P2", "FRP"):
                 raw = ET.tostring(c, encoding="unicode")
                 raw = re.sub(r"^<[^>]+>", "", raw)
+                raw_of[len(raws)] = raw
                 raws.append((c, leading(raw)))
             else:
                 raws.append((c, None))
         current = sec_node
         own = []
         flat_text = []
+        # every designation of the section in order, for look-ahead
+        flat, at = [], {}
+        for k, (c, lead) in enumerate(raws):
+            for j, d in enumerate(lead or []):
+                at[(k, j)] = len(flat)
+                flat.append(d)
         for k, (c, lead) in enumerate(raws):
             if c.tag in SKIPTEXT:
                 continue
@@ -245,14 +334,9 @@ def parse(xml_path, out_dir, date):
                 continue
             flat_text.append(txt)
             if lead:
-                nxt = None
-                for c2, l2 in raws[k + 1:]:
-                    if l2:
-                        nxt = l2[0]; break
                 path = None
                 for j, (tok, it) in enumerate(lead):
-                    n2 = lead[j + 1] if j + 1 < len(lead) else nxt
-                    path = stack.place(tok, it, n2)
+                    path = stack.place(tok, it, flat[at[(k, j)] + 1:at[(k, j)] + 1 + AHEAD])
                     if path is None:
                         break
                     if j + 1 < len(lead):  # '(a) Heading. (1) text': (a) is a paragraph of its own
@@ -263,10 +347,22 @@ def parse(xml_path, out_dir, date):
                     pid = sid + "/" + "/".join(path)
                     if stack.gap:
                         gaps.append(pid); stack.gap = False
+                    last = reserved_range(raw_of[k]) if len(lead) == 1 else None
                     current = add({"id": pid, "kind": "paragraph", "parent": sid + ("/" + "/".join(path[:-1]) if len(path) > 1 else ""),
-                                   "num": path[-1], "heading": "", "text": txt, "level": len(path)})
+                                   "num": path[-1], "heading": "", "text": txt, "level": len(path), **({"reserved": True} if last else {})})
+                    if last:    # the designations the range stands for, each reserved
+                        typ, v = stack.st[-1]
+                        while v != last and ordinal(typ, v) < ordinal(typ, last):
+                            v = succ(typ, v)
+                            if v is None:
+                                break
+                            add({"id": sid + "/" + "/".join(path[:-1] + [v]), "kind": "paragraph", "parent": sid + ("/" + "/".join(path[:-1]) if len(path) > 1 else ""),
+                                 "num": v, "heading": "", "text": "[Reserved]", "level": len(path), "reserved": True})
+                        stack.reach(last)
                     continue
             # flush text, tables, examples: part of the paragraph being read
+            if not lead:
+                stack.plain()
             current["text"] = (current.get("text", "") + " " + txt).strip()
         return " ".join(flat_text)
 
@@ -302,6 +398,17 @@ def parse(xml_path, out_dir, date):
                 if kind in ("section", "appendix"):
                     node["full"] = section_body(c, pid, node)
                     node["part"] = part_num
+                    # '§§ 1777.16 through 1777.29 [Reserved]': one heading for several reserved sections, each its own
+                    ends = re.split(r"\s+(?:through|to)\s+(?:§\s*)?|\s*–\s*(?:§\s*)?|\s+-\s+(?:§\s*)?|-§\s*", num) if kind == "section" and reserved else []
+                    if len(ends) == 2:
+                        a, b = re.fullmatch(r"(.*?)(\d+)", ends[0]), re.fullmatch(r"(.*?)(\d+)", ends[1])
+                        if a and b and a.group(1) == b.group(1) and 0 < int(b.group(2)) - int(a.group(2)) < 500 and provs[-1] is node:
+                            provs.remove(node)
+                            secnums.discard(num)
+                            for k in range(int(a.group(2)), int(b.group(2)) + 1):
+                                m_ = f"{a.group(1)}{k}"
+                                add({**node, "id": f"{TP}/s{m_}", "num": m_, "range": num})
+                                secnums.add(m_)
                 else:
                     walk(c, chain + [node], num if kind == "part" else part_num)
             elif tag.startswith("DIV"):
@@ -385,8 +492,19 @@ def refs_of(p, T, secnums):
         t = m.group("t") or T
         for item, rng in split_list(m.group("list")):
             out.append({"k": "cfrpart", "phrase": m.group(0)[:120], "target": f"/us/cfr/t{t}/p{item}", "pos": m.start()})
+    if T in BARE:
+        taken = [(m.start(), m.end()) for R in (SECREF, CFRCITE, PARAREF, PARTREF, USCREF) for m in R.finditer(txt)]
+        parts = {n.rsplit(".", 1)[0] for n in secnums}
+        for m in BARE[T].finditer(txt):
+            if any(a < m.end() and m.start() < b for a, b in taken) or m.group("sec").rsplit(".", 1)[0] not in parts:
+                continue
+            s, path = sec_split(m.group("sec") + m.group("para"), secnums)
+            if s:
+                out.append({"k": "cfr", "phrase": m.group(0)[:120], "target": f"/us/cfr/t{T}/s{s}" + ("/" + "/".join(path) if path else ""),
+                            "pos": m.start(), "bare": True})
     for m in USCREF.finditer(txt):
         for item, rng in split_list(m.group("list")):
+            item = re.sub(r"\s+\(", "(", item)
             mm = re.match(r"([0-9][0-9A-Za-z\-–]*?)(" + PARA + r")$", item)
             if mm:
                 out.append({"k": "usc", "phrase": m.group(0)[:120], "target": f"/us/usc/t{m.group('t').lower()}/s{mm.group(1).replace('–', '-')}" + ("/" + "/".join(para_path(mm.group(2))) if mm.group(2) else ""), "pos": m.start(), "range_end": rng})
@@ -400,6 +518,7 @@ def refs_of(p, T, secnums):
     for a in p.get("auth", []):
         for m in USCREF.finditer(a):
             for item, rng in split_list(m.group("list")):
+                item = re.sub(r"\s+\(", "(", item)
                 mm = re.match(r"([0-9][0-9A-Za-z\-–]*?)(" + PARA + r")$", item)
                 if mm:
                     note = bool(re.match(r"\s*note", a[m.end():m.end() + 8]))

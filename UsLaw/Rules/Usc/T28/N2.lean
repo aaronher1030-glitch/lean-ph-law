@@ -1,1291 +1,1332 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Usc.T10.S2
 import UsLaw.Usc.T11.S0
-import UsLaw.Usc.T15.S3
-import UsLaw.Usc.T15.S6
-import UsLaw.Usc.T18.S3
-import UsLaw.Usc.T18.S4
-import UsLaw.Usc.T19.S0
+import UsLaw.Usc.T26.S5
+import UsLaw.Usc.T26.S6
 import UsLaw.Usc.T28.S0
 import UsLaw.Usc.T28.S1
 import UsLaw.Usc.T28.S2
-import UsLaw.Usc.T35.S0
-import UsLaw.Usc.T40.S0
-import UsLaw.Usc.T41.S0
-import UsLaw.Usc.T42.S16
-import UsLaw.Usc.T49.S1
 import UsLaw.Usc.T5.S1
-import UsLaw.Usc.T5.S2
-import UsLaw.Usc.T5.S3
-import UsLaw.Usc.T7.S5
+import UsLaw.Usc.T7.S3
+import UsLaw.Usc.T7.S4
+import UsLaw.Usc.T7.S7
 
 namespace UsLaw.Rules.Usc.T28.N2
 open UsLaw
 
-noncomputable def c_s601 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s601»,
+noncomputable def c_s1863 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s1863»,
     items := [
-      { loc := ⟨UsLaw.Usc.T28.«s601», "", none⟩, rules := [{ kind := .establishment, who := "seat of government", what := "Administrative Office of the United States Courts", quote := "The Administrative Office of the United" },
-        { kind := .power, who := "Chief Justice of the United States", what := "appoint and remove Director and Deputy Director", quote := "appointed and subject to removal by" },
-        { kind := .effect, who := "Director and Deputy Director", what := "deemed officers for purposes of title 5", quote := "deemed to be officers for purposes" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Usc.T28.«s1863», "a", some 0⟩, rules := [{ kind := .duty, who := "United States district court", what := "devise and place into operation written plan for random jury selection", refs := [⟨UsLaw.Usc.T28.«s1861», "", none⟩, ⟨UsLaw.Usc.T28.«s1862», "", none⟩], quote := "Each United States district court shall devise" },
+        { kind := .procedure, who := "reviewing panel", what := "examine plan and approve or direct alternative plan remedying defects", quote := "The panel shall examine the plan" },
+        { kind := .permission, who := "United States district court", what := "adopt separate plans for each division or combination of divisions", quote := "Separate plans may be adopted for each division" },
+        { kind := .permission, who := "United States district court", what := "modify plan at any time", quote := "The district court may modify a plan" },
+        { kind := .duty, who := "United States district court", what := "modify plan when so directed by reviewing panel", quote := "it shall modify the plan when so directed" },
+        { kind := .duty, who := "United States district court", what := "promptly notify panel, AO, and Attorney General of adoption and modifications", quote := "The district court shall promptly notify the panel" },
+        { kind := .effect, who := "district court modification", what := "become effective after approval by the panel", quote := "Modifications of the plan made at the instance" },
+        { kind := .duty, who := "United States district court", what := "submit report on jury selection process to Administrative Office", quote := "Each district court shall submit a report" },
+        { kind := .power, who := "Judicial Conference of the United States", what := "adopt rules and regulations governing provisions and operation of plans", quote := "The Judicial Conference of the United States may" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1863», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T28.«s1863», "b/1", some 2⟩, rules := [{ kind := .duty, who := "United States district court", what := "establish jury commission or authorize clerk to manage jury selection", quote := "either establish a jury commission, or authorize" },
+        { kind := .duty, who := "United States district court", what := "appoint one citizen to serve with clerk on jury commission", cond := ["plan establishes a jury commission"], exc := ["plan for District of Columbia establishes three-citizen commission"], quote := "the district court shall appoint one citizen" },
+        { kind := .permission, who := "District of Columbia district court", what := "establish jury commission consisting of three citizens", scope := "District of Columbia", quote := "Provided, however, That the plan for the" },
+        { kind := .prohibition, who := "citizen jury commissioner", what := "belong to same political party as clerk serving with him", quote := "The citizen jury commissioner shall not belong" },
+        { kind := .duty, who := "clerk or jury commission", what := "act under supervision and control of designated district judge", quote := "The clerk or the jury commission, as the" },
+        { kind := .duty, who := "jury commissioner", what := "reside in judicial district or division during tenure in office", quote := "Each jury commissioner shall, during his tenure" },
+        { kind := .right, who := "citizen jury commissioner", what := "receive compensation and reimbursement for necessary expenses", amt := "<= $50 per day", quote := "Each citizen jury commissioner shall receive compensation" },
+        { kind := .power, who := "Judicial Conference of the United States", what := "establish standards for allowance of expenses incurred by jury commissioners", quote := "The Judicial Conference of the United States may" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1863», "b/2", some 3⟩, rules := [{ kind := .duty, who := "United States district court", what := "specify source of prospective juror names and prescribe additional sources", refs := [⟨UsLaw.Usc.T28.«s1861», "", none⟩, ⟨UsLaw.Usc.T28.«s1862», "", none⟩], quote := "specify whether the names of prospective jurors" },
+        { kind := .permission, who := "District of Columbia district court", what := "require names of prospective jurors selected from city directory", scope := "District of Columbia", quote := "The plan for the District of Columbia" },
+        { kind := .permission, who := "Puerto Rico or Canal Zone district court", what := "prescribe other sources of prospective juror names in lieu of voter lists", scope := "Puerto Rico or Canal Zone", refs := [⟨UsLaw.Usc.T28.«s1861», "", none⟩, ⟨UsLaw.Usc.T28.«s1862», "", none⟩], quote := "The plans for the districts of Puerto Rico" },
+        { kind := .permission, who := "Massachusetts district court", what := "require names of prospective jurors selected from resident list", scope := "Massachusetts", quote := "The plan for the district of Massachusetts" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1863», "b/3", some 4⟩, rules := [{ kind := .duty, who := "United States district court", what := "specify detailed procedures ensuring random selection and proportional representation", refs := [⟨UsLaw.Usc.T28.«s1863», "b/2", some 3⟩], quote := "specify detailed procedures to be followed" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1863», "b/4", some 5⟩, rules := [{ kind := .duty, who := "United States district court", what := "provide master jury wheel with minimum names and periodic refilling", amt := ">= 1000 names, <= 4 years interval", quote := "provide for a master jury wheel" },
+        { kind := .power, who := "chief judge or designated judge", what := "order additional names placed in master jury wheel as necessary", quote := "The chief judge of the district court" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1863», "b/5/A", some 7⟩, rules := [{ kind := .duty, who := "United States district court", what := "specify groups or occupational classes excused on individual request", exc := ["volunteer safety personnel"], refs := [⟨UsLaw.Usc.T28.«s1863», "b/5/B", some 8⟩, ⟨UsLaw.Usc.T28.«s1861», "", none⟩, ⟨UsLaw.Usc.T28.«s1862», "", none⟩], quote := "specify those groups of persons or occupational" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1863», "b/5/B", some 8⟩, rules := [{ kind := .duty, who := "United States district court", what := "specify volunteer safety personnel shall be excused on individual request", quote := "specify that volunteer safety personnel, upon individual" },
+        { kind := .definition, who := "volunteer safety personnel", what := "individuals serving public agency without compensation as firefighters or rescue personnel", quote := "the term “volunteer safety personnel” means individuals" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1863», "b/6", some 9⟩, rules := [{ kind := .duty, who := "United States district court", what := "specify active armed forces, fire or police, and public officers exempt", quote := "specify that the following persons are barred from" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1863», "b/7", some 10⟩, rules := [{ kind := .duty, who := "United States district court", what := "fix time when names drawn from qualified wheel are disclosed", quote := "fix the time when the names drawn" },
+        { kind := .permission, who := "chief judge or designated judge", what := "keep qualified wheel names confidential where interests of justice require", quote := "permit the chief judge of the district court" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1863», "b/8", some 11⟩, rules := [{ kind := .duty, who := "United States district court", what := "specify procedures for assigning drawn names to jury panels", quote := "specify the procedures to be followed by the" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1863», "c", some 12⟩, rules := [{ kind := .duty, who := "United States district court", what := "devise and transmit initial plan to reviewing panel", when := "within 120 days of Jury Selection Act", refs := [⟨UsLaw.Usc.T28.«s1863», "a", some 0⟩], quote := "The initial plan shall be devised by" },
+        { kind := .duty, who := "reviewing panel", what := "approve or direct modification of submitted plan within sixty days", when := "within 60 days of submission", quote := "The panel shall approve or direct the" },
+        { kind := .effect, who := "plan or modification", what := "become effective as panel directs up to ninety days after approval", amt := "<= 90 days", refs := [⟨UsLaw.Usc.T28.«s1863», "a", some 0⟩], quote := "Each plan or modification made at the" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1863», "d", some 13⟩, rules := [{ kind := .duty, who := "State, local, and Federal officials", what := "make voter lists and records available for inspection and copying", quote := "State, local, and Federal officials having custody" },
+        { kind := .power, who := "district court", what := "compel compliance with subsection d upon application by Attorney General", refs := [⟨UsLaw.Usc.T28.«s1863», "d", some 13⟩], quote := "The district courts shall have jurisdiction upon" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 
-noncomputable def c_s602 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s602»,
+noncomputable def c_s1864 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s1864»,
     items := [
-      { loc := ⟨UsLaw.Usc.T28.«s602», "a", some 0⟩, rules := [{ kind := .duty, who := "Director", what := "appoint and fix compensation of necessary employees", quote := "shall appoint and fix the compensation" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s602», "b", some 1⟩, rules := [{ kind := .power, who := "Director", what := "appoint certified interpreters", quote := "may appoint certified interpreters in accordance" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s602», "c", some 2⟩, rules := [{ kind := .power, who := "Director", what := "obtain personal services", quote := "may obtain personal services as authorized" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s602», "d", some 3⟩, rules := [{ kind := .effect, who := "functions of officers and units", what := "vested in the Director", quote := "are vested in the Director" },
-        { kind := .power, who := "Director", what := "delegate functions, powers, duties, and authority", exc := ["authority to promulgate rules and regulations"], quote := "may delegate any of the Director’s" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Usc.T28.«s1864», "a", some 0⟩, rules := [{ kind := .duty, who := "clerk or district judge", what := "draw at random from master jury wheel names for jury service", quote := "the clerk or a district judge shall draw" },
+        { kind := .duty, who := "clerk or jury commission", what := "post general notice on website and in office explaining drawing process", quote := "The clerk or jury commission shall post" },
+        { kind := .permission, who := "clerk or jury commission", what := "prepare alphabetical list of drawn names upon court order", quote := "The clerk or jury commission may, upon" },
+        { kind := .prohibition, who := "any person", what := "disclose alphabetical list of drawn names", exc := ["pursuant to court plan or section 1867 or 1868"], refs := [⟨UsLaw.Usc.T28.«s1867», "", none⟩, ⟨UsLaw.Usc.T28.«s1868», "", none⟩], quote := "Any list so prepared shall not be" },
+        { kind := .duty, who := "clerk or jury commission", what := "mail juror qualification form with instructions to drawn person", quote := "The clerk or jury commission shall mail" },
+        { kind := .duty, who := "drawn person", what := "return completed juror qualification form within ten days", when := "within 10 days of mailing", quote := "return the form, duly signed and sworn" },
+        { kind := .duty, who := "another person", what := "fill out form for unable person and indicate reason therefor", cond := ["person is unable to fill out form"], quote := "another shall do it for him, and" },
+        { kind := .duty, who := "clerk or jury commission", what := "return ambiguous or erroneous form with instructions to correct within ten days", quote := "the clerk or jury commission shall return" },
+        { kind := .power, who := "clerk or jury commission", what := "summon person who fails to return form to appear forthwith", quote := "may be summoned by the clerk or" },
+        { kind := .right, who := "summoned person", what := "receive juror fees and travel allowances for personal appearance", exc := ["prior failure to execute and mail form was willful"], quote := "be entitled to receive for such appearance" },
+        { kind := .duty, who := "appearing person", what := "fill out another qualification form and answer questions if required", quote := "any person may be required to fill" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1864», "b", some 1⟩, rules := [{ kind := .duty, who := "district court", what := "order person failing to appear on summons to show cause forthwith", refs := [⟨UsLaw.Usc.T28.«s1864», "a", some 0⟩], quote := "Any person summoned pursuant to subsection (a)" },
+        { kind := .penalty, who := "person failing to appear or show cause", what := "fine, imprisonment up to three days, community service, or combination", amt := "fine <= $1,000, prison <= 3 days", quote := "Any person who fails to appear pursuant" },
+        { kind := .penalty, who := "person willfully misrepresenting material fact on form", what := "fine, imprisonment up to three days, community service, or combination", amt := "fine <= $1,000, prison <= 3 days", quote := "Any person who willfully misrepresents a material" }] }],
+    worded := [some 0, some 1] }
 
-noncomputable def c_s603 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s603»,
+noncomputable def c_s1865 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s1865»,
     items := [
-      { loc := ⟨UsLaw.Usc.T28.«s603», "", none⟩, rules := [{ kind := .effect, who := "Director", what := "salary equals that of a district judge", quote := "salary of the Director shall be" },
-        { kind := .exemption, who := "Director", what := "not deemed employee for title 5 leave", quote := "not be deemed to be an" },
-        { kind := .effect, who := "Deputy Director", what := "salary is 92 percent of Director's salary", amt := "92% of Director's salary", quote := "salary of the Deputy Director shall" },
-        { kind := .power, who := "Director", what := "fix salaries of six additional positions", amt := "<= Level IV Executive Schedule", quote := "salaries of six additional positions shall" }] }],
-    worded := [none] }
-
-noncomputable def c_s604 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s604»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s604», "a", some 0⟩, rules := [{ kind := .establishment, who := "Director", what := "be administrative officer of the courts", quote := "Director shall be the administrative officer" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Director", what := "supervise administrative matters of court clerks and administrative personnel", quote := "Supervise all administrative matters relating to" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Director", what := "examine court dockets, secure information, and transmit semiannual reports", quote := "Examine the state of the dockets" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Director", what := "submit annual report, data, and recommendations to Judicial Conference", when := "at least two weeks prior thereto", refs := [⟨UsLaw.Usc.T28.«s604», "a/2", some 2⟩], quote := "Submit to the annual meeting of" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "a/4", some 4⟩, rules := [{ kind := .duty, who := "Director", what := "submit copies of report, data, and recommendations to Congress and AG", refs := [⟨UsLaw.Usc.T28.«s604», "a/3", some 3⟩], quote := "Submit to Congress and the Attorney" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "a/5", some 5⟩, rules := [{ kind := .duty, who := "Director", what := "fix compensation of court employees and pay FEGLI cost increases", quote := "Fix the compensation of clerks of" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "a/6", some 6⟩, rules := [{ kind := .duty, who := "Director", what := "determine and pay necessary office expenses and magistrate fees", quote := "Determine and pay necessary office expenses" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "a/7", some 7⟩, rules := [{ kind := .duty, who := "Director", what := "regulate and pay annuities and necessary travel and subsistence expenses", quote := "Regulate and pay annuities to widows" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "a/8", some 8⟩, rules := [{ kind := .duty, who := "Director", what := "disburse appropriations and other funds for courts", quote := "Disburse appropriations and other funds for" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "a/9", some 9⟩, rules := [{ kind := .duty, who := "Director", what := "establish pretrial services pursuant to title 18", quote := "Establish pretrial services pursuant to" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "a/10/A", some 11⟩, rules := [{ kind := .duty, who := "Director", what := "manage court personal property, provide equipment, and enter contracts", quote := "Purchase, exchange, transfer, distribute, and" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "a/11", some 12⟩, rules := [{ kind := .duty, who := "Director", what := "audit vouchers and accounts of courts and related offices", quote := "Audit vouchers and accounts of the" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "a/12", some 13⟩, rules := [{ kind := .duty, who := "Director", what := "provide accommodations for courts, Center, and pretrial services offices", quote := "Provide accommodations for the courts, the" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "a/13", some 14⟩, rules := [{ kind := .duty, who := "Director", what := "lay annual bankruptcy court statistical tables and data before Congress", when := "annually", quote := "Lay before Congress, annually, statistical tables" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "a/14", some 15⟩, rules := [{ kind := .duty, who := "Director", what := "establish program for certification and utilization of interpreters", quote := "establish a program for the certification" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "a/15", some 16⟩, rules := [{ kind := .duty, who := "Director", what := "establish program for provision of special interpretation services", quote := "establish a program for the provision" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "a/16/A", some 18⟩, rules := [{ kind := .power, who := "Director", what := "authorize or appoint certified interpreters and pay interpretation costs", quote := "authorize the full-time or part-time" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "a/17", some 19⟩, rules := [{ kind := .power, who := "Director", what := "accept gratuitous services and accept gifts of personal property", quote := "In the Director’s discretion, (A) accept" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "a/18", some 20⟩, rules := [{ kind := .duty, who := "Director", what := "establish procedures and mechanisms for processing fines, restitution, and forfeitures", quote := "Establish procedures and mechanisms within the" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "a/19", some 21⟩, rules := [{ kind := .duty, who := "Director", what := "regulate and pay annuities to bankruptcy and magistrate judges", quote := "Regulate and pay annuities to bankruptcy" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "a/20", some 22⟩, rules := [{ kind := .duty, who := "Director", what := "periodically compile prescribed rules and publicly available orders", quote := "Periodically compile— so as to provide" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "a/20/A", some 23⟩, rules := [{ kind := .effect, who := "Director", what := "compile rules prescribed under section 2071 by non-Supreme courts", refs := [⟨UsLaw.Usc.T28.«s604», "a/20", some 22⟩], quote := "the rules which are prescribed under" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "a/20/B", some 24⟩, rules := [{ kind := .effect, who := "Director", what := "compile rules prescribed under section 372(c)(11)", refs := [⟨UsLaw.Usc.T28.«s604», "a/20", some 22⟩], quote := "the rules which are prescribed under" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "a/20/C", some 25⟩, rules := [{ kind := .effect, who := "Director", what := "compile orders required to be publicly available under section 372(c)(15)", refs := [⟨UsLaw.Usc.T28.«s604», "a/20", some 22⟩], quote := "the orders which are required to" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "a/21", some 26⟩, rules := [{ kind := .duty, who := "Director", what := "establish incentive award program for judicial branch employees", quote := "Establish a program of incentive awards" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "a/22", some 27⟩, rules := [{ kind := .power, who := "Director", what := "receive and expend appropriated funds for security and protective services", quote := "Receive and expend, either directly or" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "a/23", some 28⟩, rules := [{ kind := .duty, who := "Director", what := "regulate and pay annuities to Court of Federal Claims judges", quote := "Regulate and pay annuities to judges" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "a/24", some 29⟩, rules := [{ kind := .duty, who := "Director", what := "establish and administer judicial branch vulnerability management program", quote := "Establish and administer a vulnerability management" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "a/25", some 30⟩, rules := [{ kind := .duty, who := "Director", what := "perform other duties assigned by Supreme Court or Judicial Conference", quote := "Perform such other duties as may" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "b", some 31⟩, rules := [{ kind := .duty, who := "clerical and administrative personnel", what := "comply with Director requests for docket information and statistical data", quote := "clerical and administrative personnel of the" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "c", some 32⟩, rules := [{ kind := .permission, who := "Director", what := "inspect court dockets outside continental US through resident US officials", scope := "outside continental United States", quote := "Inspection of court dockets outside the" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "d", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "d/1", some 34⟩, rules := [{ kind := .duty, who := "Director", what := "supervise administrative matters relating to US magistrate judges", quote := "supervise all administrative matters relating to" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "d/2", some 35⟩, rules := [{ kind := .duty, who := "Director", what := "gather, compile, and evaluate magistrate judge information", quote := "gather, compile, and evaluate all statistical" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "d/3", some 36⟩, rules := [{ kind := .duty, who := "Director", what := "lay magistrate judge statistical tables and information before Congress", when := "annually", quote := "lay before Congress annually statistical tables" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "d/4", some 37⟩, rules := [{ kind := .duty, who := "Director", what := "prepare and distribute a manual for magistrate judges", quote := "prepare and distribute a manual, with" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "e", some 38⟩, rules := [{ kind := .power, who := "Director", what := "promulgate rules and regulations approved by Judicial Conference", quote := "Director may promulgate appropriate rules and" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "f", some 39⟩, rules := [{ kind := .power, who := "Director", what := "make, issue, and amend rules, regulations, and Federal Register notices", quote := "Director may make, promulgate, issue," }] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "g/1", some 41⟩, rules := [{ kind := .power, who := "Director", what := "exchange or sell personal property to acquire similar items", cond := ["authorized to exchange personal property"], quote := "Director may exchange or sell similar" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "g/2", some 42⟩, rules := [{ kind := .power, who := "Director", what := "enter into public utility service and equipment contracts up to 10 years", amt := "up to 10 years", quote := "authorized to enter into contracts for" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "g/3/A", some 44⟩, rules := [{ kind := .power, who := "Director", what := "sell or dispose of recyclable scrap materials and office supplies", quote := "Director may provide for the sale" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "g/3/B", some 45⟩, rules := [{ kind := .procedure, who := "Director", what := "conduct sale or disposal consistent with surplus property procedures", refs := [⟨UsLaw.Usc.T28.«s604», "g/3/A", some 44⟩], quote := "sale or disposal of recyclable materials" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "g/3/C", some 46⟩, rules := [{ kind := .effect, who := "proceeds", what := "be deposited into judiciary automation fund and remain available", refs := [⟨UsLaw.Usc.T28.«s604», "g/3/A", some 44⟩], quote := "Proceeds from the sale of recyclable" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "g/4", some 47⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "g/4/A", some 48⟩, rules := [{ kind := .power, who := "Director", what := "enter into severable service contracts spanning two fiscal years", quote := "enter into contracts for the acquisition" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "g/4/B", some 49⟩, rules := [{ kind := .power, who := "Director", what := "enter into multiyear contracts for property and services", quote := "enter into contracts for multiple years" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "g/4/C", some 50⟩, rules := [{ kind := .power, who := "Director", what := "make advance, partial, progress, or other contract payments", quote := "make advance, partial, progress or other" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "h/1", some 52⟩, rules := [{ kind := .duty, who := "Director", what := "provide facilities and pay circuit judicial council and Conference expenses", quote := "Director shall, out of funds appropriated" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "h/2", some 53⟩, rules := [{ kind := .duty, who := "Director", what := "include summary of chapter 16 complaints in annual report", quote := "include in his annual report filed" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "i", some 54⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "i/1", some 55⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "i/1/A", some 56⟩, rules := [{ kind := .definition, who := "agency and criminal history record information", what := "have meanings given in section 9201 of title 5", quote := "terms “agency” and “criminal history" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "i/1/B", some 57⟩, rules := [{ kind := .definition, who := "covered employee", what := "employee of the judicial branch other than excepted judges", exc := ["i/1/B/i", "i/1/B/ii", "i/1/B/iii"], quote := "term “covered employee” means an employee" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "i/1/B/i", some 58⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "i/1/B/ii", some 59⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "i/1/B/iii", some 60⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "i/1/C", some 61⟩, rules := [{ kind := .definition, who := "employing office", what := "judicial branch entity that employs covered employees", quote := "term “employing office” means any office" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "i/2", some 62⟩, rules := [{ kind := .prohibition, who := "covered employee", what := "request that applicant for covered employment disclose criminal history record information", quote := "covered employee may not request that" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "i/3", some 63⟩, rules := [{ kind := .duty, who := "employing office", what := "comply with sections 9203 and 9206 of title 5", refs := [⟨UsLaw.Usc.T5.«s9203», "", none⟩, ⟨UsLaw.Usc.T5.«s9206», "", none⟩], quote := "provisions of sections 9203 and" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "i/4", some 64⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "i/4/A", some 65⟩, rules := [{ kind := .power, who := "Director", what := "take adverse action against covered employee violating paragraph (2)", refs := [⟨UsLaw.Usc.T28.«s604», "i/2", some 62⟩], quote := "Director may take such adverse action" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "i/4/B", some 66⟩, rules := [{ kind := .duty, who := "Director", what := "establish appeal procedures for adverse action within 30 days", when := "within 30 days after action", refs := [⟨UsLaw.Usc.T28.«s604», "i/4/A", some 65⟩], quote := "Director shall by rule establish procedures" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "i/4/C", some 67⟩, rules := [{ kind := .exemption, who := "adverse action", what := "be exempt from other appeal or judicial review", exc := ["i/4/B"], refs := [⟨UsLaw.Usc.T28.«s604», "i/4/A", some 65⟩, ⟨UsLaw.Usc.T28.«s604», "i/4/B", some 66⟩], quote := "adverse action taken under subparagraph (A)" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "i/5", some 68⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "i/5/A", some 69⟩, rules := [{ kind := .duty, who := "Director", what := "issue regulations to implement subsection", when := "within 18 months of enactment", quote := "Director shall issue regulations to implement" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "i/5/B", some 70⟩, rules := [{ kind := .procedure, who := "Director", what := "issue regulations substantively parallel to OPM regulations", refs := [⟨UsLaw.Usc.T28.«s604», "i/5/A", some 69⟩], quote := "regulations issued under subparagraph (A) shall" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s604», "i/6", some 71⟩, rules := [{ kind := .effect, who := "paragraphs (1) through (4)", what := "take effect when section 9202 of title 5 applies", refs := [⟨UsLaw.Usc.T28.«s604», "i/1/A", some 56⟩, ⟨UsLaw.Usc.T28.«s604», "i/1/B", some 57⟩, ⟨UsLaw.Usc.T28.«s604», "i/1/C", some 61⟩, ⟨UsLaw.Usc.T28.«s604», "i/2", some 62⟩, ⟨UsLaw.Usc.T28.«s604», "i/3", some 63⟩, ⟨UsLaw.Usc.T28.«s604», "i/4/A", some 65⟩, ⟨UsLaw.Usc.T28.«s604», "i/4/B", some 66⟩, ⟨UsLaw.Usc.T28.«s604», "i/4/C", some 67⟩], quote := "Paragraphs (1) through (4) shall take" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 15, some 16, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 41, some 42, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71] }
-
-noncomputable def c_s605 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s605»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s605», "", none⟩, rules := [{ kind := .duty, who := "Director", what := "submit approved budget estimates to OMB and conduct actuary examinations", quote := "Director, under the supervision of the" }] }],
-    worded := [none] }
-
-noncomputable def c_s606 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s606»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s606», "", none⟩, rules := [{ kind := .duty, who := "Deputy Director", what := "perform assigned duties and act as Director during absence or vacancy", quote := "Deputy Director shall perform the duties" }] }],
-    worded := [none] }
-
-noncomputable def c_s607 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s607»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s607», "", none⟩, rules := [{ kind := .prohibition, who := "officer or employee of Administrative Office", what := "engage directly or indirectly in practice of law in federal courts", quote := "officer or employee of the Administrative" }] }],
-    worded := [none] }
-
-noncomputable def c_s608 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s608»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s608», "", none⟩, rules := [{ kind := .duty, who := "Director", what := "use Supreme Court-approved seal", quote := "Director shall use a seal approved" }] }],
-    worded := [none] }
-
-noncomputable def c_s609 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s609»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s609», "", none⟩, rules := [{ kind := .effect, who := "courts' appointive authority", what := "not be limited by chapter 41 provisions", quote := "authority of the courts to appoint" }] }],
-    worded := [none] }
-
-noncomputable def c_s610 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s610»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s610», "", none⟩, rules := [{ kind := .definition, who := "courts", what := "specified courts of appeals, district courts, and special courts", quote := "word “courts” includes the courts of" }] }],
-    worded := [none] }
-
-noncomputable def c_s611 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s611»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s611», "a", some 0⟩, rules := [{ kind := .permission, who := "Director", what := "waive CSRS or FERS coverage and elect section coverage", when := "within 6 months after taking office", quote := "Director may, by written election filed" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s611», "b", some 1⟩, rules := [{ kind := .right, who := "Director", what := "receive retirement annuity for life based on years of service", quote := "pay him an annuity for life" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s611», "c", some 2⟩, rules := [{ kind := .right, who := "disabled Director", what := "receive disability retirement annuity for life", quote := "becomes permanently disabled to perform the" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s611», "d", some 3⟩, rules := [{ kind := .definition, who := "service", what := "continuous or noncontinuous service as Director plus up to five other years", amt := "up to 5 years", quote := "“service” means service, whether or not" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s611», "e", some 4⟩, rules := [{ kind := .effect, who := "annuity under section", what := "be increased identically to chapter 83 annuities", quote := "annuity payable under this section shall" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s612 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s612»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s612», "a", some 0⟩, rules := [{ kind := .establishment, who := "Judiciary Information Technology Fund", what := "special fund established in the Treasury", quote := "There is hereby established in the Treasury" },
-        { kind := .effect, who := "moneys in the Fund", what := "available to the Director without fiscal year limitation for procurement", quote := "Moneys in the Fund shall be available" },
-        { kind := .effect, who := "the Fund", what := "available for expenses including personal services and support personnel", quote := "The Fund shall also be available" },
-        { kind := .permission, who := "agencies of the judiciary", what := "may make deposits into the Fund for information technology needs", refs := [⟨UsLaw.Usc.T28.«s612», "b", some 1⟩, ⟨UsLaw.Usc.T28.«s612», "c/2", some 9⟩], quote := "may make deposits into the Fund" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s612», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s612», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Director", what := "develop and annually revise long range plan with Judicial Conference approval", refs := [⟨UsLaw.Usc.T28.«s612», "a", some 0⟩], quote := "The Director shall develop and annually revise" },
-        { kind := .duty, who := "Director", what := "submit plan and revisions to Congress", quote := "Such plan and revisions shall be submitted" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s612», "b/2", some 3⟩, rules := [{ kind := .permission, who := "Director", what := "use amounts in the Fund to procure information technology resources", cond := ["in accordance with plan developed under paragraph (1)"], refs := [⟨UsLaw.Usc.T28.«s612», "b/1", some 2⟩, ⟨UsLaw.Usc.T28.«s612», "a", some 0⟩], quote := "may use amounts in the Fund" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s612», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s612», "c/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s612», "c/1/A", some 6⟩, rules := [{ kind := .duty, who := "Director", what := "deposit into Fund proceeds and certain fees from section (a) activities", refs := [⟨UsLaw.Usc.T28.«s612», "a", some 0⟩], quote := "all proceeds resulting from activities conducted" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s612», "c/1/B", some 7⟩, rules := [{ kind := .duty, who := "Director", what := "deposit into Fund amounts available from funds appropriated to judiciary", refs := [⟨UsLaw.Usc.T28.«s612», "a", some 0⟩], quote := "amounts available for activities described" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s612», "c/1/C", some 8⟩, rules := [{ kind := .duty, who := "Director", what := "deposit into Fund advances and reimbursements required by paragraph (2)", refs := [⟨UsLaw.Usc.T28.«s612», "c/2", some 9⟩], quote := "any advances and reimbursements required by" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s612», "c/2", some 9⟩, rules := [{ kind := .duty, who := "entity in judicial branch", what := "advance or reimburse the Fund for costs of resources", cond := ["Director procures resources for entity other than courts or AO"], quote := "that entity shall advance or reimburse" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s612», "d", some 10⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorized to be appropriated sums required to supplement subsection (c) deposits", refs := [⟨UsLaw.Usc.T28.«s612», "c", some 4⟩, ⟨UsLaw.Usc.T28.«s612», "a", some 0⟩], quote := "There are authorized to be appropriated" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s612», "e", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s612», "e/1", some 12⟩, rules := [{ kind := .power, who := "Director", what := "enter into contracts exceeding available funds up to estimated collections", when := "In fiscal year 1990, and in each succeeding fiscal year", refs := [⟨UsLaw.Usc.T28.«s612», "c", some 4⟩], quote := "may enter into contracts for the procurement" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s612», "e/2", some 13⟩, rules := [{ kind := .power, who := "Director", what := "enter into multiyear contracts for not more than five years", cond := ["funds available for year one", "meets 604(g)", "required determinations made"], refs := [⟨UsLaw.Usc.T28.«s612», "e/2/A", some 14⟩, ⟨UsLaw.Usc.T28.«s612», "e/2/B", some 15⟩, ⟨UsLaw.Usc.T28.«s612», "e/2/C", some 16⟩, ⟨UsLaw.Usc.T28.«s612», "a", some 0⟩], quote := "authorized to enter into multiyear contracts" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s612», "e/2/A", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s612», "e/2/B", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s612», "e/2/C", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s612», "e/2/C/i", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s612», "e/2/C/ii", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s612», "e/3", some 19⟩, rules := [{ kind := .duty, who := "Director", what := "pay cancellation costs from currently available amounts in the Fund", refs := [⟨UsLaw.Usc.T28.«s612», "e/2", some 13⟩], quote := "Any cancellation costs incurred with respect" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s612», "f", some 20⟩, rules := [{ kind := .effect, who := "sections 501–505 of title 40", what := "authority of Administrator of General Services not limited by this section", refs := [⟨UsLaw.Usc.T40.«s501», "", none⟩], quote := "Nothing in this section shall be construed" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s612», "g", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s612», "g/1", some 22⟩, rules := [{ kind := .duty, who := "Director", what := "submit to Congress annual report on operation of the Fund", refs := [⟨UsLaw.Usc.T28.«s612», "b", some 1⟩, ⟨UsLaw.Usc.T28.«s612», "c", some 4⟩], quote := "The Director shall submit to the Congress" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s612», "g/2", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s612», "g/2/A", some 24⟩, rules := [{ kind := .duty, who := "Director", what := "include in report actions taken and progress under plans", refs := [⟨UsLaw.Usc.T28.«s612», "b", some 1⟩, ⟨UsLaw.Usc.T28.«s612», "j", some 28⟩], quote := "the specific actions taken and the progress" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s612», "g/2/B", some 25⟩, rules := [{ kind := .duty, who := "Director", what := "include in report comparison of planned and actual expenditures and delays", quote := "a comparison of planned Fund expenditures and" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s612», "h", some 26⟩, rules := [{ kind := .power, who := "Director of the Administrative Office", what := "transfer up to $1,000,000 from Fund to original appropriation account", quote := "may transfer amounts up to $1,000,000 from" },
-        { kind := .duty, who := "Director of the Administrative Office", what := "follow reprogramming procedures for transfers exceeding $1,000,000 per fiscal year", quote := "may only be transferred by following reprogramming" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s612», "i", some 27⟩, rules := [{ kind := .effect, who := "amount deposited under (c)(1)(B)", what := "equals requested amount if judiciary budget request is appropriated in full", refs := [⟨UsLaw.Usc.T28.«s612», "c/1/B", some 7⟩, ⟨UsLaw.Usc.T28.«s612», "a", some 0⟩], quote := "will be the same as the amount" },
-        { kind := .effect, who := "amount deposited under (c)(1)(B)", what := "set by Judicial Conference priorities if not fully appropriated or specified", refs := [⟨UsLaw.Usc.T28.«s612», "c/1/B", some 7⟩], quote := "will be set by the spending priorities" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s612», "j", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s612», "j/1", some 29⟩, rules := [{ kind := .duty, who := "Director of the Administrative Office", what := "develop overall strategic business plan identifying missions, goals, objectives", quote := "develop an overall strategic business plan which" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s612», "j/2", some 30⟩, rules := [{ kind := .duty, who := "Director of the Administrative Office", what := "develop long range automation plan based on strategic plan and assessments", quote := "develop a long range automation plan based" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s612», "j/3", some 31⟩, rules := [{ kind := .duty, who := "Director of the Administrative Office", what := "establish effective Administrative Office oversight of court automation efforts", quote := "establish effective Administrative Office oversight of" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s612», "j/4", some 32⟩, rules := [{ kind := .duty, who := "Director of the Administrative Office", what := "expedite efforts to complete life cycle management standards", quote := "expedite efforts to complete the development" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s612», "j/5", some 33⟩, rules := [{ kind := .duty, who := "Director of the Administrative Office", what := "utilize standards in developing next generation case management and financial systems", quote := "utilize the standards in developing the next" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s612», "j/6", some 34⟩, rules := [{ kind := .duty, who := "Director of the Administrative Office", what := "assess current utilization and future requirements of data communications network", quote := "assess the current utilization and future user" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34] }
-
-noncomputable def c_s613 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s613»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s613», "a", some 0⟩, rules := [{ kind := .power, who := "Director", what := "designate judicial branch officers and employees as disbursing officers", refs := [⟨UsLaw.Usc.T28.«s610», "", none⟩], quote := "The Director may designate in writing officers" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s613», "a/1", some 1⟩, rules := [{ kind := .duty, who := "disbursing officers", what := "disburse appropriated and other funds only under certified payment requests", refs := [⟨UsLaw.Usc.T28.«s613», "b", some 4⟩], quote := "disburse moneys appropriated to the judicial branch" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s613», "a/2", some 2⟩, rules := [{ kind := .duty, who := "disbursing officers", what := "examine payment requests for proper form, certification, and approval", quote := "examine payment requests as necessary to ascertain" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s613», "a/3", some 3⟩, rules := [{ kind := .duty, who := "disbursing officers", what := "be held accountable for actions as provided by law", exc := ["illegal payment resulted from false certificate responsible under (b)"], refs := [⟨UsLaw.Usc.T28.«s613», "b", some 4⟩], quote := "be held accountable for their actions as" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s613», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s613», "b/1", some 5⟩, rules := [{ kind := .power, who := "Director", what := "designate judicial branch officers and employees to certify payment requests", refs := [⟨UsLaw.Usc.T28.«s610», "", none⟩], quote := "The Director may designate in writing officers" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s613», "b/1/A", some 6⟩, rules := [{ kind := .duty, who := "certifying officers", what := "be responsible for existence and correctness of recited facts", quote := "the existence and correctness of the facts" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s613», "b/1/B", some 7⟩, rules := [{ kind := .duty, who := "certifying officers", what := "be responsible for legality of proposed payment under appropriation or fund", quote := "the legality of the proposed payment under" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s613», "b/1/C", some 8⟩, rules := [{ kind := .duty, who := "certifying officers", what := "be responsible for correctness of computations of certified payment requests", quote := "the correctness of the computations of certified" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s613», "b/2", some 9⟩, rules := [{ kind := .effect, who := "liability of certifying officer", what := "enforced as provided by law for disbursing and accountable officers", quote := "The liability of a certifying officer shall" },
-        { kind := .duty, who := "certifying officer", what := "make restitution for illegal, improper, incorrect, prohibited, or unauthorized payments", quote := "shall be required to make restitution to" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s613», "c", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s613», "c/1", some 11⟩, rules := [{ kind := .right, who := "certifying or disbursing officer", what := "apply for and obtain Comptroller General decision on legal questions", quote := "has the right to apply for and" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s613», "c/2", some 12⟩, rules := [{ kind := .right, who := "certifying or disbursing officer", what := "relief from liability arising under this section in accordance with title 31", quote := "is entitled to relief from liability arising" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s613», "d", some 13⟩, rules := [{ kind := .effect, who := "courts", what := "authority with respect to moneys deposited under chapter 129 unaffected", quote := "Nothing in this section affects the authority" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s620 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s620»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s620», "a", some 0⟩, rules := [{ kind := .establishment, who := "Federal Judicial Center", what := "established within the judicial branch of Government", quote := "There is established within the judicial branch" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s620», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s620», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Federal Judicial Center", what := "conduct and stimulate research and study of court operations", quote := "to conduct research and study of the" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s620», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Federal Judicial Center", what := "develop and present recommendations for court administration to Judicial Conference", quote := "to develop and present for consideration by" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s620», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Federal Judicial Center", what := "conduct programs of continuing education and training for judicial personnel", quote := "to stimulate, create, develop, and conduct" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s620», "b/4", some 5⟩, rules := [{ kind := .duty, who := "Federal Judicial Center", what := "provide staff, research, and planning assistance to Judicial Conference", quote := "to provide staff, research, and planning" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s620», "b/5", some 6⟩, rules := [{ kind := .duty, who := "Federal Judicial Center", what := "cooperate with State Justice Institute in research and programs", quote := "to cooperate with the State Justice Institute" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s620», "b/6", some 7⟩, rules := [{ kind := .duty, who := "Federal Judicial Center", what := "cooperate with agencies and organizations regarding foreign judicial administration", quote := "to cooperate with and assist agencies of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s621 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s621»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s621», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s621», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Chief Justice of the United States", what := "permanent Chairman of the Board", quote := "who shall be the permanent Chairman of" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s621», "a/2", some 2⟩, rules := [{ kind := .effect, who := "seven elected judges", what := "elected by Judicial Conference to Board; cannot be Conference members", quote := "elected by vote of the members of" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s621», "a/3", some 3⟩, rules := [{ kind := .effect, who := "Director of the Administrative Office", what := "permanent member of the Board", quote := "who shall be a permanent member of" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s621», "b", some 4⟩, rules := [{ kind := .effect, who := "elected member of the Board", what := "term of office is four years", quote := "The term of office of each elected" },
-        { kind := .effect, who := "member elected for unexpired term", what := "elected only for such unexpired term", refs := [⟨UsLaw.Usc.T28.«s371», "a", some 0⟩], quote := "shall be elected only for such unexpired" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s621», "c", some 5⟩, rules := [{ kind := .prohibition, who := "member elected for four-year term", what := "must not be reelected to the Board", quote := "No member elected for a four-year term" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s621», "d", some 6⟩, rules := [{ kind := .duty, who := "members of the Board", what := "serve without additional compensation", quote := "Members of the Board shall serve without" },
-        { kind := .right, who := "members of the Board", what := "reimbursement for actual and necessary official expenses", quote := "shall be reimbursed for actual and necessary" }] }],
+      { loc := ⟨UsLaw.Usc.T28.«s1865», "a", some 0⟩, rules := [{ kind := .power, who := "chief judge, designated judge, or authorized clerk", what := "determine whether person is unqualified, exempt, or to be excused", quote := "shall determine solely on the basis of" },
+        { kind := .duty, who := "clerk", what := "enter qualification determination on form and alphabetical list", quote := "The clerk shall enter such determination in" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1865», "b", some 1⟩, rules := [{ kind := .duty, who := "chief judge, designated judge, or authorized clerk", what := "deem person qualified to serve on grand and petit juries", exc := ["person meets disqualification criteria in paragraphs (1) through (5)"], refs := [⟨UsLaw.Usc.T28.«s1865», "b/1", some 2⟩, ⟨UsLaw.Usc.T28.«s1865», "b/2", some 3⟩, ⟨UsLaw.Usc.T28.«s1865», "b/3", some 4⟩, ⟨UsLaw.Usc.T28.«s1865», "b/4", some 5⟩, ⟨UsLaw.Usc.T28.«s1865», "b/5", some 6⟩], quote := "shall deem any person qualified to serve" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1865», "b/1", some 2⟩, rules := [{ kind := .effect, who := "person", what := "disqualified if not 18-year-old US citizen residing one year in district", quote := "is not a citizen of the United" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1865», "b/2", some 3⟩, rules := [{ kind := .effect, who := "person", what := "disqualified if unable to read, write, and understand English sufficiently", quote := "is unable to read, write, and" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1865», "b/3", some 4⟩, rules := [{ kind := .effect, who := "person", what := "disqualified if unable to speak the English language", quote := "is unable to speak the English language" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1865», "b/4", some 5⟩, rules := [{ kind := .effect, who := "person", what := "disqualified if incapable by mental or physical infirmity to render service", quote := "is incapable, by reason of mental or" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1865», "b/5", some 6⟩, rules := [{ kind := .effect, who := "person", what := "disqualified if charged or convicted of felony and civil rights not restored", quote := "has a charge pending against him for" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s622 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s622»,
+noncomputable def c_s1866 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s1866»,
     items := [
-      { loc := ⟨UsLaw.Usc.T28.«s622», "a", some 0⟩, rules := [{ kind := .procedure, who := "Board", what := "regular meetings held quarterly; special meetings called by Chairman or petition", quote := "Regular meetings of the Board shall be" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s622», "b", some 1⟩, rules := [{ kind := .right, who := "member of the Board", what := "entitled to one vote", quote := "Each member of the Board shall be" },
-        { kind := .effect, who := "Board", what := "simple majority of membership constitutes quorum; acts by majority present", quote := "A simple majority of the membership shall" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Usc.T28.«s1866», "a", some 0⟩, rules := [{ kind := .duty, who := "jury commission or clerk", what := "maintain qualified jury wheel and place qualified, non-exempt persons therein", quote := "The jury commission, or in the absence" },
+        { kind := .duty, who := "jury commission or clerk", what := "draw at random from qualified wheel names required for jury panels", quote := "the jury commission or the clerk shall" },
+        { kind := .duty, who := "clerk or jury commission", what := "post notice in office and on website explaining random drawing process", quote := "The clerk or jury commission shall post" },
+        { kind := .duty, who := "jury commission or clerk", what := "prepare separate list of persons assigned to each jury panel", quote := "The jury commission or the clerk shall" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1866», "b", some 1⟩, rules := [{ kind := .duty, who := "clerk, jury commission, or designated deputy", what := "issue summonses for required number of jurors when ordered", quote := "the clerk or jury commission or their" },
+        { kind := .permission, who := "clerk or jury commission", what := "serve summons personally or by registered, certified, or first-class mail", quote := "Each person drawn for jury service may" },
+        { kind := .duty, who := "marshal", what := "serve summons personally upon delivery by clerk or jury commission", cond := ["service is made personally"], quote := "the marshal who shall make such service" },
+        { kind := .duty, who := "marshal, clerk, jury commission, or deputy", what := "make affidavit of service and attach receipt if served by mail", cond := ["service is made by mail"], quote := "who shall make affidavit of service and" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1866», "c", some 2⟩, rules := [{ kind := .prohibition, who := "court or official", what := "disqualify, exclude, excuse, or exempt person from service", exc := ["permitted by section 1865, plan provisions, or specified exceptions"], refs := [⟨UsLaw.Usc.T28.«s1865», "", none⟩, ⟨UsLaw.Usc.T28.«s1863», "b/5", some 6⟩, ⟨UsLaw.Usc.T28.«s1863», "b/6", some 9⟩], quote := "no person or class of persons shall" },
+        { kind := .permission, who := "court or authorized clerk", what := "excuse summoned person for undue hardship or extreme inconvenience", quote := "excused by the court, or by the" },
+        { kind := .permission, who := "court", what := "exclude person unable to be impartial or likely to disrupt proceedings", quote := "excluded by the court on the ground" },
+        { kind := .permission, who := "party", what := "exclude person upon peremptory challenge as provided by law", quote := "excluded upon peremptory challenge as provided by" },
+        { kind := .permission, who := "party", what := "exclude person upon challenge for good cause shown", quote := "excluded pursuant to the procedure specified by" },
+        { kind := .permission, who := "court", what := "exclude person if service would threaten secrecy or integrity of deliberations", amt := "<= 1% of returned forms", refs := [⟨UsLaw.Usc.T28.«s1861», "", none⟩, ⟨UsLaw.Usc.T28.«s1862», "", none⟩], quote := "excluded upon determination by the court that" },
+        { kind := .duty, who := "district court", what := "immediately forward names and explanations of clause (5) exclusions to council", refs := [⟨UsLaw.Usc.T28.«s1866», "c", some 2⟩], quote := "The names of persons excluded under clause" },
+        { kind := .power, who := "judicial council of the circuit", what := "make appropriate order redressing misapplication of clause (5) exclusions", refs := [⟨UsLaw.Usc.T28.«s1866», "c", some 2⟩], quote := "which shall have the power to make" },
+        { kind := .right, who := "person excluded under clauses (2), (3), or (4)", what := "be eligible to sit on another jury if basis irrelevant", refs := [⟨UsLaw.Usc.T28.«s1866», "c", some 2⟩], quote := "Any person excluded from a particular jury" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1866», "d", some 3⟩, rules := [{ kind := .duty, who := "jury commission or clerk", what := "note specific reason on qualification form or card when person disqualified", quote := "Whenever a person is disqualified, excused, exempt" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1866», "e", some 4⟩, rules := [{ kind := .prohibition, who := "court or official", what := "require person to serve beyond specified days or on multiple juries", when := "in any two-year period", amt := "<= 30 days petit service", quote := "In any two-year period, no person" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1866», "f", some 5⟩, rules := [{ kind := .power, who := "court", what := "require marshal to summon petit jurors from voter lists during shortage", refs := [⟨UsLaw.Usc.T28.«s1861», "", none⟩, ⟨UsLaw.Usc.T28.«s1862», "", none⟩], quote := "the court may require the marshal to" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1866», "g", some 6⟩, rules := [{ kind := .power, who := "district court", what := "order summoned person who fails to appear to show cause forthwith", quote := "may be ordered by the district court" },
+        { kind := .penalty, who := "person failing to show good cause for noncompliance", what := "fine, imprisonment up to three days, community service, or combination", amt := "fine <= $1,000, prison <= 3 days", quote := "Any person who fails to show good" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s623 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s623»,
+noncomputable def c_s1867 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s1867»,
     items := [
-      { loc := ⟨UsLaw.Usc.T28.«s623», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s623», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Board", what := "establish policies and develop programs for Federal Judicial Center", quote := "establish such policies and develop such programs" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s623», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Board", what := "formulate recommendations for court administration, training, and resource management", quote := "formulate recommendations for improvements in the administration" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s623», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Board", what := "submit annual report and recommendations to Judicial Conference one month prior", quote := "submit to the Judicial Conference of the" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s623», "a/4", some 4⟩, rules := [{ kind := .duty, who := "Board", what := "present recommendations to other government departments, agencies, and instrumentalities", quote := "present to other government departments agencies, and" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s623», "a/5", some 5⟩, rules := [{ kind := .duty, who := "Board", what := "study automatic data processing and systems procedures and report results", refs := [⟨UsLaw.Usc.T28.«s623», "a/3", some 3⟩], quote := "study and determine ways in which automatic" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s623», "a/6", some 6⟩, rules := [{ kind := .duty, who := "Board", what := "consider and recommend court operation aspects worthy of special study", quote := "consider and recommend to both public and" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s623», "a/7", some 7⟩, rules := [{ kind := .duty, who := "Board", what := "conduct, coordinate, and encourage judicial branch history programs", quote := "conduct, coordinate, and encourage programs relating" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s623», "b", some 8⟩, rules := [{ kind := .duty, who := "Board", what := "transmit copies of reports and recommendations to Congress and Attorney General", quote := "The Board shall transmit to Congress and" },
-        { kind := .duty, who := "Board", what := "keep House and Senate Judiciary Committees fully and currently informed", quote := "The Board shall also keep the Committees" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+      { loc := ⟨UsLaw.Usc.T28.«s1867», "a", some 0⟩, rules := [{ kind := .permission, who := "defendant", what := "move to dismiss indictment or stay proceedings", cond := ["criminal case"], when := "before voir dire or within 7 days", quote := "defendant may move to dismiss the indictment" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1867», "b", some 1⟩, rules := [{ kind := .permission, who := "Attorney General", what := "move to dismiss indictment or stay proceedings", cond := ["criminal case"], when := "before voir dire or within 7 days", quote := "Attorney General may move to dismiss" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1867», "c", some 2⟩, rules := [{ kind := .permission, who := "any party", what := "move to stay proceedings", cond := ["civil case"], when := "before voir dire or within 7 days", quote := "any party may move to stay" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1867», "d", some 3⟩, rules := [{ kind := .right, who := "moving party", what := "present testimony records and evidence in support", refs := [⟨UsLaw.Usc.T28.«s1867», "a", some 0⟩, ⟨UsLaw.Usc.T28.«s1867», "b", some 1⟩, ⟨UsLaw.Usc.T28.«s1867», "c", some 2⟩], quote := "moving party shall be entitled to present" },
+        { kind := .duty, who := "court", what := "stay proceedings or dismiss indictment", cond := ["substantial failure selecting grand jury"], refs := [⟨UsLaw.Usc.T28.«s1867», "a", some 0⟩, ⟨UsLaw.Usc.T28.«s1867», "b", some 1⟩, ⟨UsLaw.Usc.T28.«s1867», "c", some 2⟩], quote := "court shall stay the proceedings pending" },
+        { kind := .duty, who := "court", what := "stay proceedings pending proper petit jury selection", cond := ["substantial failure selecting petit jury"], refs := [⟨UsLaw.Usc.T28.«s1867», "a", some 0⟩, ⟨UsLaw.Usc.T28.«s1867», "b", some 1⟩, ⟨UsLaw.Usc.T28.«s1867», "c", some 2⟩], quote := "court shall stay the proceedings pending the selection" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1867», "e", some 4⟩, rules := [{ kind := .effect, who := "procedures", what := "be exclusive means to challenge jury selection", quote := "procedures prescribed by this section shall be the exclusive" },
+        { kind := .exemption, who := "any person or United States", what := "pursue any other remedy against discrimination", quote := "Nothing in this section shall preclude" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1867», "f", some 5⟩, rules := [{ kind := .prohibition, who := "any person", what := "disclose contents of jury records or papers", exc := ["pursuant to plan or preparing motion"], refs := [⟨UsLaw.Usc.T28.«s1867», "a", some 0⟩, ⟨UsLaw.Usc.T28.«s1867», "b", some 1⟩, ⟨UsLaw.Usc.T28.«s1867», "c", some 2⟩], quote := "shall not be disclosed, except pursuant" },
+        { kind := .right, who := "parties in a case", what := "inspect reproduce and copy records or papers", when := "during preparation and pendency of motion", refs := [⟨UsLaw.Usc.T28.«s1867», "a", some 0⟩, ⟨UsLaw.Usc.T28.«s1867», "b", some 1⟩, ⟨UsLaw.Usc.T28.«s1867», "c", some 2⟩], quote := "parties in a case shall be allowed to inspect" },
+        { kind := .penalty, who := "violator", what := "fine not more than $1,000 or imprisoned up to 1 year", amt := "<=$1,000, <=1 year", quote := "fined not more than $1,000 or imprisoned" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s624 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s624»,
+noncomputable def c_s1868 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s1868»,
     items := [
-      { loc := ⟨UsLaw.Usc.T28.«s624», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s624», "1", some 0⟩, rules := [{ kind := .power, who := "Board", what := "appoint and fix duties of Director and Deputy Director", quote := "to appoint and fix the duties of" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s624», "2", some 1⟩, rules := [{ kind := .power, who := "Board", what := "request necessary information from any government department, agency, or instrumentality", quote := "to request from any department, agency," },
-        { kind := .duty, who := "department, agency, or instrumentality", what := "cooperate and furnish information to Center upon authorized request", quote := "each such department, agency, or instrumentality" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s624», "3", some 2⟩, rules := [{ kind := .power, who := "Board", what := "contract for research projects and delegate contract authority to Director", refs := [⟨UsLaw.Usc.T41.«s6101», "b", some 3⟩], quote := "to contract with and compensate government and" }] }],
-    worded := [none, some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Usc.T28.«s1868», "", none⟩, rules := [{ kind := .duty, who := "clerk", what := "preserve records and papers for public inspection", when := "4 years or longer ordered by court", quote := "shall be preserved in the custody of" }] }],
+    worded := [none] }
 
-noncomputable def c_s625 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s625»,
+noncomputable def c_s1869 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s1869»,
     items := [
-      { loc := ⟨UsLaw.Usc.T28.«s625», "a", some 0⟩, rules := [{ kind := .duty, who := "Director", what := "supervise persons employed by Center and perform duties assigned by Board", quote := "The Director shall supervise the activities" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s625», "b", some 1⟩, rules := [{ kind := .power, who := "Director", what := "appoint and fix compensation of professional personnel, up to Level V", refs := [⟨UsLaw.Usc.T5.«s5316», "", none⟩], quote := "The Director shall appoint and fix the" },
-        { kind := .duty, who := "Director", what := "adjust salary of reemployed annuitant pursuant to section 8344 of title 5", refs := [⟨UsLaw.Usc.T5.«s8344», "", none⟩], quote := "salary of a reemployed annuitant under" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s625», "c", some 2⟩, rules := [{ kind := .power, who := "Director", what := "appoint and fix compensation of secretarial and clerical personnel", quote := "The Director shall appoint and fix the" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s625», "d", some 3⟩, rules := [{ kind := .power, who := "Director", what := "procure personal services at rates not exceeding GS maximum daily rate", refs := [⟨UsLaw.Usc.T5.«s5332», "", none⟩], quote := "The Director may procure personal services" },
-        { kind := .power, who := "Director", what := "incur necessary travel and miscellaneous expenses for Center operation", quote := "The Director is authorized to incur necessary" }] }],
+      { loc := ⟨UsLaw.Usc.T28.«s1869», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T28.«s1869», "a", some 0⟩, rules := [{ kind := .definition, who := "“clerk” and “clerk of the court”", what := "clerk of district court, deputy, or authorized assistant", quote := "“clerk” and “clerk of the court” shall mean" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1869», "b", some 1⟩, rules := [{ kind := .definition, who := "“chief judge”", what := "chief judge of any US district court", quote := "“chief judge” shall mean the chief judge" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1869», "c", some 2⟩, rules := [{ kind := .definition, who := "“voter registration lists”", what := "official records of registered voters or qualified persons", quote := "“voter registration lists” shall mean" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1869», "d", some 3⟩, rules := [{ kind := .definition, who := "“lists of actual voters”", what := "official lists of persons actually voting in election", quote := "“lists of actual voters” shall mean" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1869», "e", some 4⟩, rules := [{ kind := .definition, who := "“division”", what := "statutory divisions or designated surrounding political subdivisions", quote := "“division” shall mean: (1) one or more statutory" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1869», "f", some 5⟩, rules := [{ kind := .definition, who := "“district court of the United States”, “district court”, and “court”", what := "chapter 5 district court or territorial equivalent", quote := "“district court of the United States”, “district court”, and “court” shall mean" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1869», "g", some 6⟩, rules := [{ kind := .definition, who := "“jury wheel”", what := "device or system similar in purpose or function", quote := "“jury wheel” shall include any device" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1869», "h", some 7⟩, rules := [{ kind := .definition, who := "“juror qualification form”", what := "AOUSC prescribed form eliciting specified qualification information", quote := "“juror qualification form” shall mean a form" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1869», "i", some 8⟩, rules := [{ kind := .definition, who := "“public officer”", what := "person elected to public office or directly appointed", quote := "“public officer” shall mean a person" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1869», "j", some 9⟩, rules := [{ kind := .definition, who := "“undue hardship or extreme inconvenience”", what := "great distance, grave illness, emergency, or economic hardship", quote := "“undue hardship or extreme inconvenience”, as a basis" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1869», "k", some 10⟩, rules := [{ kind := .definition, who := "“jury summons”", what := "summons issued by clerk or commission with seal", quote := "“jury summons” shall mean a summons" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s1870 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s1870»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s1870», "", none⟩, rules := [{ kind := .right, who := "each party", what := "three peremptory challenges", cond := ["civil cases"], quote := "each party shall be entitled to three" },
+        { kind := .power, who := "court", what := "consider multiple parties single or allow additional challenges", cond := ["civil cases"], quote := "court may allow additional peremptory challenges" },
+        { kind := .duty, who := "court", what := "determine all challenges for cause or favor", quote := "All challenges for cause or favor, whether" }] }],
+    worded := [none] }
+
+noncomputable def c_s1871 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s1871»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s1871», "a", some 0⟩, rules := [{ kind := .right, who := "grand and petit jurors", what := "paid fees and allowances provided by section", quote := "shall be paid the fees and allowances" },
+        { kind := .procedure, who := "clerk of court", what := "disburse fees and allowances on clerk certificate", refs := [⟨UsLaw.Usc.T28.«s1871», "b", some 1⟩], quote := "disbursed on the certificate of the clerk" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1871», "b/1", some 2⟩, rules := [{ kind := .right, who := "juror", what := "attendance fee of $50 per day", amt := "$50/day", quote := "juror shall be paid an attendance fee" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1871», "b/2", some 3⟩, rules := [{ kind := .permission, who := "trial judge", what := "pay petit juror additional fee up to $10", cond := ["attendance exceeds ten days in hearing"], amt := "<=$10/day", quote := "may be paid, in the discretion" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1871», "b/3", some 4⟩, rules := [{ kind := .permission, who := "district judge", what := "pay grand juror additional fee up to $10", cond := ["attendance exceeds 45 days actual service"], amt := "<=$10/day", quote := "may be paid, in the discretion of the district judge" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1871», "b/4", some 5⟩, rules := [{ kind := .permission, who := "judge", what := "pay appropriate fees every ten days of service", cond := ["attendance exceeds ten days actual service"], quote := "may be paid, in the discretion of the judge" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1871», "b/5", some 6⟩, rules := [{ kind := .power, who := "judge", what := "order certification effective commencing first day extended service", quote := "Certification of additional attendance fees may be ordered" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1871», "c/1", some 8⟩, rules := [{ kind := .right, who := "each juror", what := "travel allowance not exceeding prescribed maximum rate", quote := "travel allowance not to exceed the maximum" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1871», "c/2", some 9⟩, rules := [{ kind := .power, who := "Director", what := "promulgate rules regulating interim travel allowances to jurors", quote := "Director shall promulgate rules regulating interim" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1871», "c/3", some 10⟩, rules := [{ kind := .right, who := "juror", what := "toll charges paid in full", quote := "Toll charges for toll roads, bridges, tunnels" },
+        { kind := .permission, who := "court", what := "pay reasonable parking fees upon valid receipt", quote := "reasonable parking fees may be paid" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1871», "c/4", some 11⟩, rules := [{ kind := .right, who := "juror outside contiguous 48 States", what := "travel expenses or actual reasonable transportation expenses", scope := "outside contiguous 48 States", quote := "shall be paid the travel expenses provided" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1871», "c/5", some 12⟩, rules := [{ kind := .permission, who := "court", what := "pay grand juror actual reasonable aircraft travel costs", cond := ["other means infeasible", "certified by chief judge"], quote := "may be paid the travel expenses provided" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1871», "d/1", some 14⟩, rules := [{ kind := .power, who := "Director", what := "establish subsistence allowance covering meals and lodging", quote := "subsistence allowance covering meals and lodging" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1871», "d/2", some 15⟩, rules := [{ kind := .right, who := "juror", what := "subsistence allowance when overnight stay required", quote := "subsistence allowance shall be paid to a juror" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1871», "d/3", some 16⟩, rules := [{ kind := .right, who := "juror outside contiguous 48 States", what := "subsistence allowance at increased per diem rate", scope := "outside contiguous 48 States", quote := "subsistence allowance for jurors serving in district courts" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1871», "e", some 17⟩, rules := [{ kind := .right, who := "jurors ordered sequestered", what := "actual cost of subsistence upon court order", cond := ["jury ordered kept together"], refs := [⟨UsLaw.Usc.T28.«s1871», "d", some 13⟩], quote := "actual cost of subsistence shall be paid" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1871», "f", some 18⟩, rules := [{ kind := .permission, who := "court", what := "pay juror actual reasonable expense of public transportation", cond := ["mileage allowance does not meet cost"], refs := [⟨UsLaw.Usc.T28.«s1871», "c", some 7⟩], quote := "may be paid, in the discretion of the court" },
+        { kind := .power, who := "clerk", what := "direct transportation of jurors after normal closing hours", quote := "transported to their homes, or to temporary lodgings" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1871», "g", some 19⟩, rules := [{ kind := .power, who := "Director", what := "promulgate regulations necessary to carry out authority", quote := "Director of the Administrative Office of the United States Courts shall promulgate" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 17, some 18, some 19] }
+
+noncomputable def c_s1872 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s1872»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s1872», "", none⟩, rules := [{ kind := .effect, who := "issues of fact", what := "tried by jury in Supreme Court original actions", scope := "Supreme Court original actions", quote := "issues of fact shall be tried by" }] }],
+    worded := [none] }
+
+noncomputable def c_s1873 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s1873»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s1873», "", none⟩, rules := [{ kind := .effect, who := "issues of fact", what := "tried by jury if either party demands it", cond := ["admiralty case meeting specified vessel criteria"], quote := "trial of all issues of fact shall be by jury" }] }],
+    worded := [none] }
+
+noncomputable def c_s1874 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s1874»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s1874», "", none⟩, rules := [{ kind := .duty, who := "court", what := "render judgment for plaintiff for amount due", cond := ["forfeiture breach or nonperformance appears"], quote := "court shall render judgment for the plaintiff" },
+        { kind := .right, who := "either party", what := "have uncertain sum assessed by jury", quote := "assessed by a jury" }] }],
+    worded := [none] }
+
+noncomputable def c_s1875 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s1875»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s1875», "a", some 0⟩, rules := [{ kind := .prohibition, who := "employer", what := "discharge threaten intimidate or coerce employee for jury service", quote := "No employer shall discharge, threaten to discharge" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1875», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T28.«s1875», "b/1", some 2⟩, rules := [{ kind := .effect, who := "employer", what := "liable for lost wages or other benefits", refs := [⟨UsLaw.Usc.T28.«s1875», "a", some 0⟩], quote := "shall be liable for damages for" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1875», "b/2", some 3⟩, rules := [{ kind := .power, who := "court", what := "enjoin violations and order reinstatement or other relief", refs := [⟨UsLaw.Usc.T28.«s1875», "a", some 0⟩], quote := "may be enjoined from further violations" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1875», "b/3", some 4⟩, rules := [{ kind := .penalty, who := "employer", what := "civil penalty up to $5,000 per violation", amt := "<=$5,000", refs := [⟨UsLaw.Usc.T28.«s1875», "a", some 0⟩], quote := "subject to a civil penalty of not more" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1875», "c", some 5⟩, rules := [{ kind := .right, who := "reinstated individual", what := "reinstated without seniority loss and participate in benefits", quote := "reinstated to his position of employment without" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1875», "d/1", some 7⟩, rules := [{ kind := .duty, who := "district court", what := "appoint counsel upon finding probable merit in claim", refs := [⟨UsLaw.Usc.T28.«s1875», "a", some 0⟩], quote := "court shall, upon finding probable merit" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1875», "d/2", some 8⟩, rules := [{ kind := .power, who := "court", what := "award prevailing employee reasonable attorney’s fee", quote := "court may award a prevailing employee" },
+        { kind := .power, who := "court", what := "tax attorney fees and expenses against defendant employer", refs := [⟨UsLaw.Usc.T28.«s1875», "d/1", some 7⟩], quote := "court may tax a defendant employer" },
+        { kind := .power, who := "court", what := "award prevailing employer attorney’s fee", cond := ["action frivolous, vexatious, or bad faith"], quote := "award a prevailing employer a reasonable attorney’s" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8] }
+
+noncomputable def c_s1876 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s1876»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s1876», "a", some 0⟩, rules := [{ kind := .duty, who := "Court of International Trade", what := "select jury under chapter and district court plan", cond := ["jury civil action in Court of International Trade"], quote := "jury shall be selected in accordance with" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1876», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T28.«s1876», "b/1", some 2⟩, rules := [{ kind := .duty, who := "district court clerk", what := "act as clerk of Court of International Trade", quote := "shall act as clerk of the Court" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1876», "b/2", some 3⟩, rules := [{ kind := .effect, who := "juror qualifications", what := "be same as established for district court jurors", quote := "qualifications for jurors shall be the same" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1876», "b/3", some 4⟩, rules := [{ kind := .right, who := "each party", what := "challenge jurors in accordance with section 1870", refs := [⟨UsLaw.Usc.T28.«s1870», "", none⟩], quote := "entitled to challenge jurors in accordance" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1876», "b/4", some 5⟩, rules := [{ kind := .right, who := "jurors", what := "compensated in accordance with section 1871", refs := [⟨UsLaw.Usc.T28.«s1871», "", none⟩], quote := "jurors shall be compensated in accordance" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s1877 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s1877»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s1877», "a", some 0⟩, rules := [{ kind := .effect, who := "5 USC ch 81 subch 1", what := "applies to Federal grand or petit jurors", quote := "subchapter 1 of chapter 81, title 5" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1877», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T28.«s1877», "b/1", some 2⟩, rules := [{ kind := .effect, who := "juror", what := "deemed to receive monthly pay at GS-2 minimum", quote := "deemed to receive monthly pay at the" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1877», "b/2", some 3⟩, rules := [{ kind := .definition, who := "performance of duty", what := "attendance, deliberation, sequestration, or court-ordered view", quote := "performance of duty as a juror includes" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s626 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s626»,
+noncomputable def c_s1878 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s1878»,
     items := [
-      { loc := ⟨UsLaw.Usc.T28.«s626», "", none⟩, rules := [{ kind := .effect, who := "Director of the Federal Judicial Center", what := "compensation same as Director of Administrative Office of US Courts", exc := ["Director is justice or judge in active or retired status"], quote := "The compensation of the Director of the" },
-        { kind := .effect, who := "Deputy Director of the Federal Judicial Center", what := "compensation same as Deputy Director of Administrative Office", quote := "The compensation of the Deputy Director of" }] }],
+      { loc := ⟨UsLaw.Usc.T28.«s1878», "a", some 0⟩, rules := [{ kind := .permission, who := "district court", what := "summon and qualify jurors in single procedure", cond := ["court jury selection plan authorizes"], quote := "jurors may be summoned and qualified in" },
+        { kind := .duty, who := "courts", what := "ensure one-step procedure does not violate statutory policies", refs := [⟨UsLaw.Usc.T28.«s1861», "", none⟩, ⟨UsLaw.Usc.T28.«s1862», "", none⟩], quote := "Courts shall ensure that a one-step" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1878», "b", some 1⟩, rules := [{ kind := .effect, who := "jury selection", what := "subject to challenge under section 1867", refs := [⟨UsLaw.Usc.T28.«s1867», "", none⟩], quote := "subject to challenge under section 1867 of this title for substantial" },
+        { kind := .prohibition, who := "any person", what := "challenge selection solely on basis of one-step procedure", refs := [⟨UsLaw.Usc.T28.«s1867», "", none⟩], quote := "no challenge under section 1867 of this title shall lie solely" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s1911 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s1911»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s1911», "", none⟩, rules := [{ kind := .power, who := "Supreme Court", what := "fix fees to be charged by its clerk", quote := "Supreme Court may fix the fees" },
+        { kind := .power, who := "Supreme Court", what := "tax fees and costs against litigants as directed", quote := "may be taxed against the litigants as" }] }],
     worded := [none] }
 
-noncomputable def c_s627 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s627»,
+noncomputable def c_s1912 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s1912»,
     items := [
-      { loc := ⟨UsLaw.Usc.T28.«s627», "a", some 0⟩, rules := [{ kind := .effect, who := "Center officers and employees", what := "deemed judicial branch employees for civil service retirement, insurance, health benefits", quote := "shall be deemed to be officers and" },
-        { kind := .power, who := "Director", what := "waive CSRS or FERS and elect section coverage within 6 months", when := "within 6 months after taking office", quote := "may waive coverage under chapter 83 of" },
-        { kind := .effect, who := "Director electing section coverage", what := "deemed employee for Thrift Savings Plan purposes", quote := "deemed an “employee” for purposes of" },
-        { kind := .right, who := "nonretiring Director", what := "secure retirement credit under chapter 83 or 84 by deposit", quote := "secure retirement credit under chapter 83" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s627», "b", some 1⟩, rules := [{ kind := .duty, who := "Director of the Administrative Office", what := "pay life annuity equal to 80 percent of salary", cond := ["Director elected coverage, has 15 years service, age 65"], quote := "pay him an annuity for life equal" },
-        { kind := .duty, who := "Administrative Office", what := "pay proportional reduced life annuity", cond := ["Director elected coverage, has 10 years service, under 65"], quote := "pay him an annuity for life equal" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s627», "c", some 2⟩, rules := [{ kind := .duty, who := "Administrative Office", what := "retire permanently disabled Director and pay annuity", cond := ["Director elected coverage under this section"], amt := "50% to 80% of salary", quote := "permanently disabled to perform the duties" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s627», "d", some 3⟩, rules := [{ kind := .definition, who := "service", what := "service as Director plus up to five years in specified offices", quote := "“service” means service, whether or not" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s627», "e", some 4⟩, rules := [{ kind := .effect, who := "annuity under this section", what := "increased by same percentage and date as chapter 83 annuities", quote := "Each annuity payable under this section shall" }] }],
+      { loc := ⟨UsLaw.Usc.T28.«s1912», "", none⟩, rules := [{ kind := .power, who := "court", what := "adjudge just damages for delay and costs", cond := ["judgment affirmed"], quote := "court in its discretion may adjudge" }] }],
+    worded := [none] }
+
+noncomputable def c_s1913 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s1913»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s1913», "", none⟩, rules := [{ kind := .power, who := "Judicial Conference", what := "prescribe fees and costs in courts of appeals", quote := "prescribed from time to time by the Judicial Conference" }] }],
+    worded := [none] }
+
+noncomputable def c_s1914 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s1914»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s1914», "a", some 0⟩, rules := [{ kind := .duty, who := "clerk of each district court", what := "require parties pay filing fee", amt := "$350, habeas $5", quote := "clerk of each district court shall require" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1914», "b", some 1⟩, rules := [{ kind := .duty, who := "clerk", what := "collect additional fees only as prescribed by Judicial Conference", quote := "clerk shall collect from the parties such" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1914», "c", some 2⟩, rules := [{ kind := .power, who := "district court", what := "require advance payment of fees by rule or order", quote := "Each district court by rule or standing" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s1915 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s1915»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s1915», "a/1", some 1⟩, rules := [{ kind := .power, who := "any court of the United States", what := "authorize proceeding without prepayment of fees or security", quote := "may authorize the commencement, prosecution" },
+        { kind := .procedure, who := "applicant", what := "submit affidavit of assets, inability to pay, and redress", quote := "submits an affidavit that includes" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1915», "a/2", some 2⟩, rules := [{ kind := .duty, who := "prisoner", what := "submit certified copy of trust fund account statement", when := "bringing civil action or appeal without prepayment", refs := [⟨UsLaw.Usc.T28.«s1915», "a/1", some 1⟩], quote := "shall submit a certified copy of" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1915», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "appellant", what := "take appeal in forma pauperis", cond := ["trial court certifies appeal not in good faith"], quote := "An appeal may not be taken" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1915», "b/1", some 5⟩, rules := [{ kind := .duty, who := "prisoner", what := "pay full amount of filing fee", cond := ["bringing civil action or filing appeal in forma pauperis"], refs := [⟨UsLaw.Usc.T28.«s1915», "a", some 0⟩], quote := "prisoner shall be required to pay" },
+        { kind := .duty, who := "court", what := "assess and collect initial partial filing fee", when := "funds exist", refs := [⟨UsLaw.Usc.T28.«s1915», "b/1/A", some 6⟩, ⟨UsLaw.Usc.T28.«s1915», "b/1/B", some 7⟩], quote := "The court shall assess and, when" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1915», "b/1/A", some 6⟩, rules := [{ kind := .effect, who := "initial partial filing fee", what := "20 percent of average monthly deposits to account", quote := "average monthly deposits to the prisoner’s" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1915», "b/1/B", some 7⟩, rules := [{ kind := .effect, who := "initial partial filing fee", what := "20 percent of average monthly 6-month balance", quote := "average monthly balance in the prisoner’s" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1915», "b/2", some 8⟩, rules := [{ kind := .duty, who := "prisoner", what := "make monthly payments of 20 percent preceding month's income", when := "after initial partial filing fee paid", quote := "shall be required to make monthly" },
+        { kind := .duty, who := "agency having custody", what := "forward monthly payments to clerk of court", when := "account balance exceeds $10", amt := "$10", quote := "agency having custody of the prisoner" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1915», "b/3", some 9⟩, rules := [{ kind := .prohibition, who := "court", what := "collect filing fees exceeding statutory permitted amount", quote := "In no event shall the filing" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1915», "b/4", some 10⟩, rules := [{ kind := .prohibition, who := "court", what := "prohibit action or appeal because prisoner lacks assets", quote := "In no event shall a prisoner" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1915», "c", some 11⟩, rules := [{ kind := .power, who := "court", what := "direct United States payment of specified printing and transcript expenses", when := "affidavit filed and partial fee prepaid", refs := [⟨UsLaw.Usc.T28.«s1915», "a", some 0⟩, ⟨UsLaw.Usc.T28.«s1915», "b", some 4⟩], quote := "court may direct payment by the" },
+        { kind := .duty, who := "Director of the Administrative Office of the United States Courts", what := "authorize payment of expenses", quote := "Such expenses shall be paid when" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1915», "d", some 12⟩, rules := [{ kind := .duty, who := "officers of the court", what := "issue and serve process and perform duties", quote := "officers of the court shall issue" },
+        { kind := .duty, who := "witnesses", what := "attend as in other cases", quote := "Witnesses shall attend as in other" },
+        { kind := .right, who := "parties", what := "same remedies available as provided in other cases", quote := "same remedies shall be available as" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1915», "e/1", some 14⟩, rules := [{ kind := .power, who := "court", what := "request attorney to represent person unable to afford counsel", quote := "court may request an attorney to" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1915», "e/2", some 15⟩, rules := [{ kind := .duty, who := "court", what := "dismiss case at any time", cond := ["allegation untrue or action frivolous, nonviable, or immune"], refs := [⟨UsLaw.Usc.T28.«s1915», "e/2/A", some 16⟩, ⟨UsLaw.Usc.T28.«s1915», "e/2/B", some 17⟩], quote := "court shall dismiss the case at" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1915», "e/2/A", some 16⟩, rules := [{ kind := .effect, who := "dismissal condition", what := "allegation of poverty is untrue", refs := [⟨UsLaw.Usc.T28.«s1915», "e/2", some 15⟩], quote := "the allegation of poverty is untrue" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1915», "e/2/B", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T28.«s1915», "e/2/B/i", some 18⟩, rules := [{ kind := .effect, who := "dismissal condition", what := "action or appeal is frivolous or malicious", refs := [⟨UsLaw.Usc.T28.«s1915», "e/2", some 15⟩], quote := "is frivolous or malicious" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1915», "e/2/B/ii", some 19⟩, rules := [{ kind := .effect, who := "dismissal condition", what := "fails to state claim on which relief may be granted", refs := [⟨UsLaw.Usc.T28.«s1915», "e/2", some 15⟩], quote := "fails to state a claim on" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1915», "e/2/B/iii", some 20⟩, rules := [{ kind := .effect, who := "dismissal condition", what := "seeks monetary relief against defendant immune from relief", refs := [⟨UsLaw.Usc.T28.«s1915», "e/2", some 15⟩], quote := "seeks monetary relief against a defendant" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1915», "f/1", some 22⟩, rules := [{ kind := .power, who := "court", what := "render judgment for costs as in other proceedings", quote := "Judgment may be rendered for costs" },
+        { kind := .exemption, who := "United States", what := "not liable for costs incurred", quote := "United States shall not be liable" },
+        { kind := .duty, who := "court", what := "tax transcript or record costs for prevailing party", cond := ["United States paid costs"], quote := "same shall be taxed in favor" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1915», "f/2/A", some 24⟩, rules := [{ kind := .duty, who := "prisoner", what := "pay full amount of costs ordered in judgment", refs := [⟨UsLaw.Usc.T28.«s1915», "f", some 21⟩], quote := "prisoner shall be required to pay" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1915», "f/2/B", some 25⟩, rules := [{ kind := .duty, who := "prisoner", what := "make payments for costs in manner of filing fees", refs := [⟨UsLaw.Usc.T28.«s1915», "a/2", some 2⟩], quote := "make payments for costs under this" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1915», "f/2/C", some 26⟩, rules := [{ kind := .prohibition, who := "court", what := "collect costs exceeding amount ordered", quote := "In no event shall the costs" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1915», "g", some 27⟩, rules := [{ kind := .prohibition, who := "prisoner", what := "bring civil action or appeal under this section", cond := ["3 or more prior federal actions dismissed as frivolous"], exc := ["under imminent danger of serious physical injury"], quote := "In no event shall a prisoner" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1915», "h", some 28⟩, rules := [{ kind := .definition, who := "prisoner", what := "person incarcerated or detained accused of, convicted of, or sentenced for violations", quote := "term “prisoner” means any person incarcerated" }] }],
+    worded := [some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 22, some 24, some 25, some 26, some 27, some 28] }
+
+noncomputable def c_s1915A : Coverage :=
+  { sec := UsLaw.Usc.T28.«s1915A»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s1915A», "a", some 0⟩, rules := [{ kind := .duty, who := "court", what := "review complaint by prisoner against governmental entity or employee", when := "before docketing if feasible or as soon as practicable", quote := "court shall review, before docketing, if" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1915A», "b", some 1⟩, rules := [{ kind := .duty, who := "court", what := "identify cognizable claims or dismiss complaint", refs := [⟨UsLaw.Usc.T28.«s1915A», "b/1", some 2⟩, ⟨UsLaw.Usc.T28.«s1915A», "b/2", some 3⟩], quote := "identify cognizable claims or dismiss the" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1915A», "b/1", some 2⟩, rules := [{ kind := .effect, who := "ground for dismissal", what := "complaint frivolous, malicious, or failing to state claim", refs := [⟨UsLaw.Usc.T28.«s1915A», "b", some 1⟩], quote := "is frivolous, malicious, or fails" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1915A», "b/2", some 3⟩, rules := [{ kind := .effect, who := "ground for dismissal", what := "complaint seeks monetary relief from immune defendant", refs := [⟨UsLaw.Usc.T28.«s1915A», "b", some 1⟩], quote := "seeks monetary relief from a defendant" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1915A», "c", some 4⟩, rules := [{ kind := .definition, who := "prisoner", what := "person incarcerated or detained accused of, convicted of, or sentenced for violations", quote := "term “prisoner” means any person incarcerated" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s628 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s628»,
+noncomputable def c_s1916 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s1916»,
     items := [
-      { loc := ⟨UsLaw.Usc.T28.«s628», "", none⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize sums necessary to carry out chapter", quote := "authorized to be appropriated such sums" },
-        { kind := .duty, who := "Administrative Office of the United States Courts", what := "provide accounting disbursing auditing fiscal services for Center", quote := "shall provide accounting, disbursing, auditing" }] }],
+      { loc := ⟨UsLaw.Usc.T28.«s1916», "", none⟩, rules := [{ kind := .permission, who := "seamen", what := "institute and prosecute wage, salvage, health, or safety suits without prepaying fees", quote := "seamen may institute and prosecute suits" }] }],
     worded := [none] }
 
-noncomputable def c_s629 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s629»,
+noncomputable def c_s1917 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s1917»,
     items := [
-      { loc := ⟨UsLaw.Usc.T28.«s629», "a", some 0⟩, rules := [{ kind := .establishment, who := "Federal Judicial Center Foundation", what := "establish private nonprofit corporation in District of Columbia", quote := "established a private nonprofit corporation which" },
-        { kind := .purpose, who := "Foundation", what := "sole authority to accept gifts facilitating Center work", quote := "purpose of the Foundation shall be" },
-        { kind := .prohibition, who := "Foundation", what := "not accept conditional or restricted gifts", exc := ["designated for Center Board approved projects"], quote := "shall not accept conditional or otherwise" },
-        { kind := .prohibition, who := "Foundation", what := "not administer or determine use of accepted gifts", quote := "shall have no authority to administer" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s629», "b", some 1⟩, rules := [{ kind := .duty, who := "Board", what := "conduct business with seven members including chairman", quote := "business of the Foundation shall be" },
-        { kind := .power, who := "Chief Justice, President Pro Tempore, Speaker", what := "appoint members of the Board", quote := "Three members, including the chairman, shall" },
-        { kind := .effect, who := "Board members", what := "term of office is 5 years", quote := "term of office of each member" },
-        { kind := .right, who := "Board members", what := "reimbursement for actual necessary official expenses", cond := ["authorized by Director of the Center"], quote := "reimbursed by the Federal Judicial Center" },
-        { kind := .prohibition, who := "Federal or State judge", what := "not eligible for membership on Board", cond := ["in regular active service or eligible"], quote := "No person who is a Federal" },
-        { kind := .duty, who := "Center", what := "provide administrative support and facilities for Board", quote := "Center shall provide all administrative support" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s629», "c", some 2⟩, rules := [{ kind := .power, who := "Federal Judicial Center", what := "administer and use gifts received under section", quote := "authorized to administer and use gifts" },
-        { kind := .duty, who := "Federal Judicial Center", what := "use gifts to further Center goals", quote := "gifts shall be used to further" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s629», "d", some 3⟩, rules := [{ kind := .procedure, who := "Treasury", what := "deposit gifts in separate fund and disburse", quote := "deposited in a separate fund in" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s629», "e", some 4⟩, rules := [{ kind := .duty, who := "Board of the Foundation", what := "submit annual gift report to Judiciary Committees", when := "not later than October 1 each year", quote := "submit to the Committees on the" },
-        { kind := .duty, who := "Center", what := "include gift purpose descriptions in annual report", refs := [⟨UsLaw.Usc.T28.«s623», "a/3", some 3⟩], quote := "include in its annual report of" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s629», "f", some 5⟩, rules := [{ kind := .effect, who := "accepted property", what := "considered gift or bequest to United States", scope := "Federal income, estate, gift taxes", quote := "considered as a gift or bequest" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s631 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s631»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s631», "a", some 0⟩, rules := [{ kind := .power, who := "district court judges", what := "appoint magistrate judges determined by Judicial Conference", quote := "shall appoint United States magistrate judges" },
-        { kind := .effect, who := "magistrate judge appointed by territorial district court", what := "apply chapter as if court were district court", quote := "chapter shall apply as though the" },
-        { kind := .procedure, who := "district court judges", what := "appoint by majority concurrence or by chief judge", quote := "concurrence of a majority of all" },
-        { kind := .power, who := "majority of judges of involved district courts", what := "designate magistrate judge in adjoining districts", cond := ["conference deems it desirable"], quote := "designation shall be made by the" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s631», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s631», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "appointing authority", what := "not appoint individual without 5 years bar membership", exc := ["part-time magistrate judge when no qualified member"], refs := [⟨UsLaw.Usc.T28.«s631», "b", some 1⟩], quote := "at least five years a member" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s631», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "appointing authority", what := "not appoint individual not determined competent", refs := [⟨UsLaw.Usc.T28.«s631», "b", some 1⟩], quote := "determined by the appointing district court" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s631», "b/3", some 4⟩, rules := [{ kind := .prohibition, who := "appointing authority", what := "not appoint non-resident to national park position", refs := [⟨UsLaw.Usc.T28.«s631», "b", some 1⟩], quote := "resides within the exterior boundaries of" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s631», "b/4", some 5⟩, rules := [{ kind := .prohibition, who := "appointing authority", what := "not appoint person related to judge", refs := [⟨UsLaw.Usc.T28.«s631», "b", some 1⟩], quote := "not related by blood or marriage" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s631», "b/5", some 6⟩, rules := [{ kind := .prohibition, who := "appointing authority", what := "not appoint individual not selected under Conference standards", refs := [⟨UsLaw.Usc.T28.«s631», "b", some 1⟩], quote := "selected pursuant to standards and procedures" },
-        { kind := .duty, who := "Judicial Conference of the United States", what := "promulgate vacancy notice and merit panel standards", quote := "standards and procedures shall contain provision" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s631», "c", some 7⟩, rules := [{ kind := .prohibition, who := "magistrate judge", what := "hold no other federal civil or military office", exc := ["permitted part-time referee clerk or military retiree"], quote := "hold no other civil or military" },
-        { kind := .power, who := "conference", what := "fix aggregate compensation for part-time dual service", quote := "conference shall fix the aggregate amount" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s631», "d", some 8⟩, rules := [{ kind := .prohibition, who := "individual", what := "not serve after age seventy", exc := ["majority vote on 70th birthday and anniversaries"], refs := [⟨UsLaw.Usc.T28.«s375», "", none⟩, ⟨UsLaw.Usc.T28.«s636», "h", some 36⟩], quote := "after having attained the age of" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s631», "e", some 9⟩, rules := [{ kind := .effect, who := "magistrate judge", what := "full-time term is eight years, part-time four", refs := [⟨UsLaw.Usc.T28.«s631», "e/1", some 10⟩, ⟨UsLaw.Usc.T28.«s631», "e/2", some 11⟩, ⟨UsLaw.Usc.T28.«s631», "e/3", some 12⟩, ⟨UsLaw.Usc.T28.«s631», "e/4", some 13⟩, ⟨UsLaw.Usc.T28.«s631», "e/5", some 14⟩, ⟨UsLaw.Usc.T28.«s631», "j", some 19⟩], quote := "full-time magistrate judge shall be for" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s631», "e/1", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s631», "e/2", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s631», "e/3", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s631», "e/4", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s631», "e/5", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s631», "f", some 15⟩, rules := [{ kind := .permission, who := "magistrate judge", what := "continue duties until successor appointed or 180 days", cond := ["majority vote of judges and council approval"], quote := "continue to perform the duties of" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s631», "g", some 16⟩, rules := [{ kind := .duty, who := "magistrate judge", what := "take oath or affirmation before performing duties", quote := "take the oath or affirmation prescribed" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s631», "h", some 17⟩, rules := [{ kind := .duty, who := "clerk of district court", what := "record appointment and give notice to Director", quote := "entered of record in such court" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s631», "i", some 18⟩, rules := [{ kind := .prohibition, who := "district court judges", what := "not remove magistrate judge except specified grounds", quote := "Removal of a magistrate judge during" },
-        { kind := .effect, who := "magistrate judge office", what := "terminated if conference determines services unneeded", quote := "office shall be terminated if the" },
-        { kind := .procedure, who := "district court or council", what := "remove magistrate judge by majority vote", quote := "removal shall not occur unless a" },
-        { kind := .duty, who := "removing court or council", what := "furnish charges and accord opportunity to be heard", quote := "full specification of the charges shall" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s631», "j", some 19⟩, rules := [{ kind := .power, who := "district court", what := "appoint temporary magistrate judge during military leave", refs := [⟨UsLaw.Usc.T28.«s631», "a", some 0⟩, ⟨UsLaw.Usc.T28.«s631», "b", some 1⟩, ⟨UsLaw.Usc.T28.«s631», "c", some 7⟩, ⟨UsLaw.Usc.T28.«s631», "d", some 8⟩, ⟨UsLaw.Usc.T28.«s631», "e", some 9⟩], quote := "appoint, in the manner specified in" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s631», "k", some 20⟩, rules := [{ kind := .exemption, who := "United States magistrate judge", what := "exempt from title 5 chapter 63 subchapter I", quote := "exempt from the provisions of subchapter" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
-
-noncomputable def c_s632 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s632»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s632», "a", some 0⟩, rules := [{ kind := .prohibition, who := "full-time United States magistrate judges", what := "not engage in law practice or inconsistent business", quote := "may not engage in the practice" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s632», "b", some 1⟩, rules := [{ kind := .duty, who := "part-time United States magistrate judges", what := "render required service as judicial officers", quote := "render such service as judicial officers" },
-        { kind := .prohibition, who := "part-time United States magistrate judges", what := "not serve as counsel in federal criminal action", quote := "may not serve as counsel in" },
-        { kind := .permission, who := "part-time United States magistrate judges", what := "engage in law practice and consistent other business", quote := "may engage in the practice of" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s633 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s633»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s633», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s633», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Director", what := "make surveys of conditions in judicial districts", when := "from time to time as conference deems expedient", quote := "make such surveys, general or local" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s633», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Director", what := "consider local conditions and suggestions during surveys", refs := [⟨UsLaw.Usc.T28.«s636», "b", some 6⟩], quote := "take into account local conditions in" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s633», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Director", what := "recommend part-time magistrate judges where full-time infeasible", quote := "recommend the appointment of part-time United" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s633», "b", some 4⟩, rules := [{ kind := .duty, who := "Director, district courts, councils", what := "report survey recommendations sequentially", quote := "report to the district courts, the" },
-        { kind := .power, who := "conference", what := "determine number, locations, and salaries of magistrate judges", quote := "conference shall determine, in the light" },
-        { kind := .effect, who := "conference determinations", what := "take effect as determined up to one year", quote := "take effect in each judicial district" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s633», "c", some 5⟩, rules := [{ kind := .power, who := "conference", what := "change number, locations, and salaries of magistrate judges", quote := "change the number, locations, and" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s634 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s634»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s634», "a", some 0⟩, rules := [{ kind := .right, who := "magistrate judges", what := "receive salaries fixed by conference", amt := "full-time up to 92% district judge; part-time $100 to 50% full-time", refs := [⟨UsLaw.Usc.T28.«s135», "", none⟩, ⟨UsLaw.Usc.T28.«s633», "", none⟩], quote := "receive, as full compensation for their" },
-        { kind := .duty, who := "Director", what := "disburse salaries", quote := "Disbursement of salaries shall be made" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s634», "b", some 1⟩, rules := [{ kind := .prohibition, who := "conference", what := "not reduce full-time magistrate judge salary during term", exc := ["reemployed annuitant reduction or office terminated"], refs := [⟨UsLaw.Usc.T5.«s8344», "", none⟩], quote := "salary of a full-time United" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s634», "c", some 2⟩, rules := [{ kind := .effect, who := "magistrate judges and assistants", what := "deemed judicial branch officers and employees", scope := "title 5 ch. 83 subch. III, ch. 87, ch. 89", quote := "deemed to be officers and employees" },
-        { kind := .prohibition, who := "administering authority", what := "not exclude part-time magistrate judges solely for tour", quote := "not be excluded from coverage under" },
-        { kind := .exemption, who := "legal assistant", what := "exempt from title 5 chapter 63 subchapter I", exc := ["specifically included by judge or local rule"], quote := "exempt from the provisions of subchapter" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s635 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s635»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s635», "a", some 0⟩, rules := [{ kind := .right, who := "full-time United States magistrate judges", what := "actual and necessary expenses and assistants compensation", quote := "allowed their actual and necessary expenses" },
-        { kind := .duty, who := "Director", what := "determine and pay expenses and compensation", quote := "determined and paid by the Director" },
-        { kind := .duty, who := "Administrator of General Services", what := "provide courtrooms, office space, furniture, and facilities", quote := "Administrator of General Services shall provide" },
-        { kind := .duty, who := "Administrator of General Services", what := "procure and pay for outside space upon approved request", quote := "procure and pay for suitable courtroom" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s635», "b", some 1⟩, rules := [{ kind := .duty, who := "Director", what := "reimburse part-time magistrate judges for actual expenses", quote := "reimburse part-time magistrate judges for" },
-        { kind := .prohibition, who := "Director", what := "no reimbursement for part-time magistrate office space", quote := "no reimbursement shall be made for" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s636 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s636»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s636», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s636», "a/1", some 1⟩, rules := [{ kind := .power, who := "United States magistrate judge", what := "exercise powers and duties of commissioners", scope := "within district", quote := "all powers and duties conferred" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s636», "a/2", some 2⟩, rules := [{ kind := .power, who := "United States magistrate judge", what := "administer oaths, issue release orders, take depositions", scope := "within district", quote := "power to administer oaths and affirmations" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s636», "a/3", some 3⟩, rules := [{ kind := .power, who := "United States magistrate judge", what := "conduct trials under section 3401", scope := "within district", refs := [⟨UsLaw.Usc.T18.«s3401», "", none⟩], quote := "conduct trials under section 3401" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s636», "a/4", some 4⟩, rules := [{ kind := .power, who := "United States magistrate judge", what := "enter sentence for petty offense", scope := "within district", quote := "enter a sentence for a petty" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s636», "a/5", some 5⟩, rules := [{ kind := .power, who := "United States magistrate judge", what := "enter sentence for class A misdemeanor", cond := ["parties consented"], scope := "within district", quote := "enter a sentence for a class" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s636», "b/1", some 7⟩, rules := [{ kind := .right, who := "any party", what := "serve and file written objections", when := "within fourteen days after service", refs := [⟨UsLaw.Usc.T28.«s636», "b/1/C", some 10⟩], quote := "any party may serve and file" },
-        { kind := .duty, who := "judge of the court", what := "make de novo determination of objected portions", refs := [⟨UsLaw.Usc.T28.«s636», "b/1", some 7⟩], quote := "shall make a de novo determination" },
-        { kind := .power, who := "judge of the court", what := "accept, reject, or modify magistrate findings", refs := [⟨UsLaw.Usc.T28.«s636», "b/1", some 7⟩], quote := "accept, reject, or modify, in whole" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s636», "b/1/A", some 8⟩, rules := [{ kind := .power, who := "judge of the court", what := "designate magistrate to hear pretrial matters", exc := ["motion listed in subparagraph (A)"], refs := [⟨UsLaw.Usc.T28.«s636», "b/1/A", some 8⟩], quote := "designate a magistrate judge to hear" },
-        { kind := .power, who := "judge of the court", what := "reconsider pretrial matter", cond := ["magistrate order clearly erroneous or contrary"], refs := [⟨UsLaw.Usc.T28.«s636», "b/1/A", some 8⟩], quote := "reconsider any pretrial matter under this" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s636», "b/1/B", some 9⟩, rules := [{ kind := .power, who := "judge of the court", what := "designate magistrate for hearings and proposed findings", refs := [⟨UsLaw.Usc.T28.«s636», "b/1/A", some 8⟩], quote := "conduct hearings, including evidentiary hearings" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s636», "b/1/C", some 10⟩, rules := [{ kind := .duty, who := "magistrate judge", what := "file proposed findings and mail to parties", refs := [⟨UsLaw.Usc.T28.«s636», "b/1/B", some 9⟩], quote := "file his proposed findings and recommendations" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s636», "b/2", some 11⟩, rules := [{ kind := .power, who := "judge of the court", what := "designate magistrate judge as special master", refs := [⟨UsLaw.Usc.T28.«s636», "b/2", some 11⟩], quote := "designate a magistrate judge to serve" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s636», "b/3", some 12⟩, rules := [{ kind := .power, who := "district court", what := "assign magistrate additional duties", cond := ["not inconsistent with federal law"], quote := "assigned such additional duties as are" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s636», "b/4", some 13⟩, rules := [{ kind := .duty, who := "each district court", what := "establish rules for magistrate duties", refs := [⟨UsLaw.Usc.T28.«s636», "b/4", some 13⟩], quote := "establish rules pursuant to which the" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s636», "c", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s636», "c/1", some 15⟩, rules := [{ kind := .power, who := "full-time United States magistrate judge", what := "conduct civil proceedings and enter judgment", cond := ["parties consent", "specially designated"], refs := [⟨UsLaw.Usc.T28.«s636», "c/1", some 15⟩], quote := "conduct any or all proceedings in" },
-        { kind := .power, who := "part-time magistrate judge", what := "conduct civil proceedings and enter judgment", cond := ["parties request", "qualifications met", "full-time unavailable"], refs := [⟨UsLaw.Usc.T28.«s636», "c/1", some 15⟩, ⟨UsLaw.Usc.T28.«s631», "b/1", some 2⟩], quote := "exercise such jurisdiction, if such magistrate" },
-        { kind := .procedure, who := "district court", what := "make designation by majority or chief judge", refs := [⟨UsLaw.Usc.T28.«s636», "c/1", some 15⟩], quote := "designation under this paragraph shall be" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s636», "c/2", some 16⟩, rules := [{ kind := .duty, who := "clerk of court", what := "notify parties of magistrate availability", when := "at time action is filed", refs := [⟨UsLaw.Usc.T28.«s636», "c/1", some 15⟩], quote := "notify the parties of the availability" },
-        { kind := .permission, who := "district court judge or magistrate judge", what := "advise parties of magistrate availability", refs := [⟨UsLaw.Usc.T28.«s636», "c/1", some 15⟩], quote := "again advise the parties of the" },
-        { kind := .duty, who := "district court", what := "include procedures protecting voluntariness of consent", refs := [⟨UsLaw.Usc.T28.«s636», "c/2", some 16⟩], quote := "Rules of court for the reference" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s636», "c/3", some 17⟩, rules := [{ kind := .right, who := "aggrieved party", what := "appeal magistrate judgment to court of appeals", refs := [⟨UsLaw.Usc.T28.«s636», "c/1", some 15⟩], quote := "appeal directly to the appropriate United" },
-        { kind := .power, who := "magistrate judge", what := "direct entry of district court judgment", cond := ["parties consent"], refs := [⟨UsLaw.Usc.T28.«s636», "c/1", some 15⟩], quote := "direct the entry of a judgment" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s636», "c/4", some 18⟩, rules := [{ kind := .power, who := "court", what := "vacate reference of civil matter", cond := ["good cause or extraordinary circumstances"], refs := [⟨UsLaw.Usc.T28.«s636», "c", some 14⟩], quote := "vacate a reference of a civil" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s636», "c/5", some 19⟩, rules := [{ kind := .power, who := "magistrate judge", what := "determine means of taking record", refs := [⟨UsLaw.Usc.T28.«s636», "c", some 14⟩], quote := "determine whether the record taken pursuant" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s636», "d", some 20⟩, rules := [{ kind := .procedure, who := "court", what := "conform trial practice to Supreme Court rules", refs := [⟨UsLaw.Usc.T28.«s636», "d", some 20⟩], quote := "conform to rules promulgated by the" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s636», "e", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s636», "e/1", some 22⟩, rules := [{ kind := .power, who := "United States magistrate judge", what := "exercise contempt authority", scope := "territorial jurisdiction", refs := [⟨UsLaw.Usc.T28.«s636», "e", some 21⟩], quote := "power to exercise contempt authority as" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s636», "e/2", some 23⟩, rules := [{ kind := .power, who := "magistrate judge", what := "punish misbehavior in presence summarily", refs := [⟨UsLaw.Usc.T28.«s636», "e/2", some 23⟩], quote := "punish summarily by fine or imprisonment" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s636», "e/3", some 24⟩, rules := [{ kind := .power, who := "magistrate judge", what := "punish disobedience to lawful orders", cond := ["civil consent or misdemeanor case"], refs := [⟨UsLaw.Usc.T28.«s636», "c", some 14⟩, ⟨UsLaw.Usc.T28.«s636», "e/3", some 24⟩], quote := "punish, by fine or imprisonment, or" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s636», "e/4", some 25⟩, rules := [{ kind := .power, who := "magistrate judge", what := "exercise civil contempt authority", cond := ["civil consent or misdemeanor case"], refs := [⟨UsLaw.Usc.T28.«s636», "c", some 14⟩, ⟨UsLaw.Usc.T28.«s636», "e/4", some 25⟩], quote := "exercise the civil contempt authority of" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s636», "e/5", some 26⟩, rules := [{ kind := .effect, who := "magistrate judge criminal contempt sentence", what := "limited to Class C misdemeanor penalties", refs := [⟨UsLaw.Usc.T28.«s636», "e/2", some 23⟩, ⟨UsLaw.Usc.T28.«s636», "e/3", some 24⟩, ⟨UsLaw.Usc.T18.«s3581», "b/8", some 9⟩, ⟨UsLaw.Usc.T18.«s3571», "b/6", some 7⟩], quote := "shall not exceed the penalties for" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s636», "e/6", some 27⟩, rules := [{ kind := .duty, who := "magistrate judge", what := "certify facts and order appearance before judge", cond := ["serious contempt or outside presence"], refs := [⟨UsLaw.Usc.T28.«s636», "e/6/A", some 28⟩, ⟨UsLaw.Usc.T28.«s636», "e/6/B", some 29⟩], quote := "certify the facts to a district" },
-        { kind := .power, who := "district judge", what := "hear evidence and punish certified contempt", refs := [⟨UsLaw.Usc.T28.«s636», "e/6", some 27⟩], quote := "punish such person in the same" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s636», "e/6/A", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s636», "e/6/B", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s636», "e/6/B/i", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s636», "e/6/B/ii", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s636», "e/6/B/iii", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s636», "e/7", some 33⟩, rules := [{ kind := .procedure, who := "party", what := "appeal contempt order to court of appeals", cond := ["proceeding under subsection (c)"], refs := [⟨UsLaw.Usc.T28.«s636», "c", some 14⟩, ⟨UsLaw.Usc.T28.«s636», "e/7", some 33⟩], quote := "appeal of an order of contempt" },
-        { kind := .procedure, who := "party", what := "appeal contempt order to district court", exc := ["proceeding under subsection (c)"], refs := [⟨UsLaw.Usc.T28.«s636», "c", some 14⟩, ⟨UsLaw.Usc.T28.«s636», "e/7", some 33⟩], quote := "appeal of any other order of" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s636», "f", some 34⟩, rules := [{ kind := .power, who := "chief judges of districts involved", what := "temporarily assign magistrate to other district", cond := ["emergency and concurrence"], refs := [⟨UsLaw.Usc.T28.«s636», "a", some 0⟩, ⟨UsLaw.Usc.T28.«s636», "b", some 6⟩, ⟨UsLaw.Usc.T28.«s636», "c", some 14⟩, ⟨UsLaw.Usc.T28.«s636», "f", some 34⟩], quote := "temporarily assigned to perform any of" },
-        { kind := .prohibition, who := "magistrate judge", what := "perform duties in assigned district", exc := ["chief judge issues transfer order"], refs := [⟨UsLaw.Usc.T28.«s636», "f", some 34⟩], quote := "No magistrate judge shall perform any" },
-        { kind := .right, who := "magistrate judge", what := "receive reimbursement for actual expenses", refs := [⟨UsLaw.Usc.T28.«s636», "f", some 34⟩, ⟨UsLaw.Usc.T28.«s635», "", none⟩], quote := "reimbursed for actual and necessary expenses" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s636», "g", some 35⟩, rules := [{ kind := .power, who := "United States magistrate judge", what := "perform prisoner transfer verification function", refs := [⟨UsLaw.Usc.T28.«s636», "g", some 35⟩], quote := "perform the verification function required by" },
-        { kind := .power, who := "United States magistrate judge", what := "perform verification and appoint counsel abroad", scope := "foreign country", refs := [⟨UsLaw.Usc.T28.«s636», "g", some 35⟩], quote := "perform such functions beyond the territorial" },
-        { kind := .prohibition, who := "magistrate judge", what := "perform other functions within foreign country", scope := "foreign country", refs := [⟨UsLaw.Usc.T28.«s636», "g", some 35⟩], quote := "no authority to perform any other" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s636», "h", some 36⟩, rules := [{ kind := .power, who := "judicial council of the circuit", what := "recall retired magistrate judge", cond := ["consent of chief judge"], refs := [⟨UsLaw.Usc.T28.«s636», "h", some 36⟩], quote := "recalled to serve as a magistrate" },
-        { kind := .right, who := "retired magistrate judge", what := "receive salary upon recall", refs := [⟨UsLaw.Usc.T28.«s636», "h", some 36⟩], quote := "receive a salary for such service" },
-        { kind := .exemption, who := "retired magistrate judge", what := "exempt from certain appointment requirements", refs := [⟨UsLaw.Usc.T28.«s636», "h", some 36⟩, ⟨UsLaw.Usc.T28.«s631», "", none⟩], quote := "shall not apply to the recall" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36] }
-
-noncomputable def c_s637 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s637»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s637», "", none⟩, rules := [{ kind := .duty, who := "Federal Judicial Center", what := "conduct periodic training for magistrate judges", when := "introductory training within one year", quote := "conduct periodic training programs and seminars" }] }],
+      { loc := ⟨UsLaw.Usc.T28.«s1917», "", none⟩, rules := [{ kind := .duty, who := "appellant or petitioner", what := "pay $5 to clerk of district court", when := "filing notice of appeal or upon notice of allowance", amt := "$5", quote := "$5 shall be paid to the" }] }],
     worded := [none] }
 
-noncomputable def c_s638 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s638»,
+noncomputable def c_s1918 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s1918»,
     items := [
-      { loc := ⟨UsLaw.Usc.T28.«s638», "a", some 0⟩, rules := [{ kind := .duty, who := "Director", what := "furnish docket books, forms, and Code", quote := "Director shall furnish to United States" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s638», "b", some 1⟩, rules := [{ kind := .effect, who := "property furnished to officer", what := "remains property of United States", quote := "All property furnished to any such" },
-        { kind := .duty, who := "officer", what := "transmit property to successor or dispose", when := "upon termination of office", refs := [⟨UsLaw.Usc.T28.«s638», "b", some 1⟩], quote := "transmitted to his successor in office" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s638», "c", some 2⟩, rules := [{ kind := .duty, who := "Director", what := "furnish official impression seal", quote := "furnish to each United States magistrate" },
-        { kind := .duty, who := "officer", what := "affix seal to jurat or certificate", quote := "affix his seal to every jurat" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Usc.T28.«s1918», "a", some 0⟩, rules := [{ kind := .duty, who := "court", what := "include costs in judgment for violation providing civil fine or forfeiture", quote := "Costs shall be included in any" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1918», "b", some 1⟩, rules := [{ kind := .power, who := "district court", what := "order noncapital convicted defendant to pay prosecution costs", quote := "court may order that the defendant" }] }],
+    worded := [some 0, some 1] }
 
-noncomputable def c_s639 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s639»,
+noncomputable def c_s1919 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s1919»,
     items := [
-      { loc := ⟨UsLaw.Usc.T28.«s639», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s639», "1", some 0⟩, rules := [{ kind := .definition, who := "Conference", what := "Judicial Conference of the United States", quote := "“Conference” shall mean the Judicial Conference" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s639», "2", some 1⟩, rules := [{ kind := .definition, who := "Council", what := "Judicial Council of the Circuit", quote := "“Council” shall mean the Judicial Council" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s639», "3", some 2⟩, rules := [{ kind := .definition, who := "Director", what := "Director of the Administrative Office", quote := "“Director” shall mean the Director of" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s639», "4", some 3⟩, rules := [{ kind := .definition, who := "Full-time magistrate judge", what := "full-time United States magistrate judge", quote := "“Full-time magistrate judge” shall mean a" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s639», "5", some 4⟩, rules := [{ kind := .definition, who := "Part-time magistrate judge", what := "part-time United States magistrate judge", quote := "“Part-time magistrate judge” shall mean a" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s639», "6", some 5⟩, rules := [{ kind := .definition, who := "United States magistrate judge", what := "both full-time and part-time magistrate judges", quote := "“United States magistrate judge” and “magistrate" }] }],
+      { loc := ⟨UsLaw.Usc.T28.«s1919», "", none⟩, rules := [{ kind := .power, who := "district court, Court of International Trade, or Court of Federal Claims", what := "order payment of just costs upon dismissal for want of jurisdiction", quote := "court may order the payment of" }] }],
+    worded := [none] }
+
+noncomputable def c_s1920 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s1920»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s1920», "", none⟩, rules := [{ kind := .power, who := "judge or clerk", what := "tax specified fees and costs", refs := [⟨UsLaw.Usc.T28.«s1920», "1", some 0⟩, ⟨UsLaw.Usc.T28.«s1920», "2", some 1⟩, ⟨UsLaw.Usc.T28.«s1920», "3", some 2⟩, ⟨UsLaw.Usc.T28.«s1920», "4", some 3⟩, ⟨UsLaw.Usc.T28.«s1920», "5", some 4⟩, ⟨UsLaw.Usc.T28.«s1920», "6", some 5⟩], quote := "may tax as costs the following" },
+        { kind := .procedure, who := "claimant", what := "file bill of costs in case for inclusion in judgment", quote := "A bill of costs shall be" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1920», "1", some 0⟩, rules := [{ kind := .effect, who := "taxable costs", what := "fees of clerk and marshal", refs := [⟨UsLaw.Usc.T28.«s1920», "", none⟩], quote := "Fees of the clerk and marshal" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1920», "2", some 1⟩, rules := [{ kind := .effect, who := "taxable costs", what := "fees for transcripts necessarily obtained for case", refs := [⟨UsLaw.Usc.T28.«s1920», "", none⟩], quote := "Fees for printed or electronically recorded" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1920», "3", some 2⟩, rules := [{ kind := .effect, who := "taxable costs", what := "fees and disbursements for printing and witnesses", refs := [⟨UsLaw.Usc.T28.«s1920», "", none⟩], quote := "Fees and disbursements for printing and" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1920», "4", some 3⟩, rules := [{ kind := .effect, who := "taxable costs", what := "fees for exemplification and necessary copies of materials", refs := [⟨UsLaw.Usc.T28.«s1920», "", none⟩], quote := "Fees for exemplification and the costs" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1920», "5", some 4⟩, rules := [{ kind := .effect, who := "taxable costs", what := "docket fees under referenced section", refs := [⟨UsLaw.Usc.T28.«s1920», "", none⟩], quote := "Docket fees under" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1920», "6", some 5⟩, rules := [{ kind := .effect, who := "taxable costs", what := "compensation of experts, interpreters, and special interpretation costs", refs := [⟨UsLaw.Usc.T28.«s1920», "", none⟩], quote := "Compensation of court appointed experts, compensation" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s81 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s81»,
+noncomputable def c_s1921 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s1921»,
     items := [
-      { loc := ⟨UsLaw.Usc.T28.«s81», "", none⟩, rules := [{ kind := .establishment, who := "United States", what := "divide Alabama into Northern, Middle, and Southern judicial districts", quote := "Alabama is divided into three judicial districts" }] }],
+      { loc := ⟨UsLaw.Usc.T28.«s1921», "a/1", some 1⟩, rules := [{ kind := .duty, who := "United States marshals or deputy marshals", what := "routinely collect specified fees", refs := [⟨UsLaw.Usc.T28.«s1921», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T28.«s1921», "a/1/B", some 3⟩, ⟨UsLaw.Usc.T28.«s1921», "a/1/C", some 4⟩, ⟨UsLaw.Usc.T28.«s1921», "a/1/D", some 5⟩, ⟨UsLaw.Usc.T28.«s1921», "a/1/E", some 6⟩, ⟨UsLaw.Usc.T28.«s1921», "a/1/F", some 7⟩, ⟨UsLaw.Usc.T28.«s1921», "a/1/G", some 8⟩, ⟨UsLaw.Usc.T28.«s1921», "a/1/H", some 9⟩], quote := "marshals or deputy marshals shall routinely" },
+        { kind := .power, who := "court", what := "tax marshals' fees as costs", refs := [⟨UsLaw.Usc.T28.«s1921», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T28.«s1921», "a/1/B", some 3⟩, ⟨UsLaw.Usc.T28.«s1921», "a/1/C", some 4⟩, ⟨UsLaw.Usc.T28.«s1921», "a/1/D", some 5⟩, ⟨UsLaw.Usc.T28.«s1921», "a/1/E", some 6⟩, ⟨UsLaw.Usc.T28.«s1921», "a/1/F", some 7⟩, ⟨UsLaw.Usc.T28.«s1921», "a/1/G", some 8⟩, ⟨UsLaw.Usc.T28.«s1921», "a/1/H", some 9⟩], quote := "a court may tax as costs" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1921», "a/1/A", some 2⟩, rules := [{ kind := .effect, who := "marshals' fees", what := "fees for serving writs, warrants, attachments, summons, complaints, or process", refs := [⟨UsLaw.Usc.T28.«s1921», "a/1", some 1⟩], quote := "Serving a writ of possession, partition" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1921», "a/1/B", some 3⟩, rules := [{ kind := .effect, who := "marshals' fees", what := "fees for serving subpoena or summons for witness or appraiser", refs := [⟨UsLaw.Usc.T28.«s1921», "a/1", some 1⟩], quote := "Serving a subpoena or summons for" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1921», "a/1/C", some 4⟩, rules := [{ kind := .effect, who := "marshals' fees", what := "fees for forwarding writ, order, or process to another district", refs := [⟨UsLaw.Usc.T28.«s1921», "a/1", some 1⟩], quote := "Forwarding any writ, order, or" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1921», "a/1/D", some 5⟩, rules := [{ kind := .effect, who := "marshals' fees", what := "fees for preparing notice of sale, proclamation, or bill of sale", refs := [⟨UsLaw.Usc.T28.«s1921», "a/1", some 1⟩], quote := "preparation of any notice of sale" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1921», "a/1/E", some 6⟩, rules := [{ kind := .effect, who := "marshals' fees", what := "actual expenses and hourly rates for keeping attached property", refs := [⟨UsLaw.Usc.T28.«s1921», "a/1", some 1⟩], quote := "keeping of attached property (including boats" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1921», "a/1/F", some 7⟩, rules := [{ kind := .effect, who := "marshals' fees", what := "fees for copies of writs or papers furnished to party", refs := [⟨UsLaw.Usc.T28.«s1921», "a/1", some 1⟩], quote := "Copies of writs or other papers" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1921», "a/1/G", some 8⟩, rules := [{ kind := .effect, who := "marshals' fees", what := "fees for necessary travel in serving or endeavoring to serve process", scope := "outside District of Columbia", refs := [⟨UsLaw.Usc.T28.«s1921», "a/1", some 1⟩], quote := "Necessary travel in serving or endeavoring" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1921», "a/1/H", some 9⟩, rules := [{ kind := .effect, who := "marshals' fees", what := "overtime expenses incurred in serving or executing civil process", refs := [⟨UsLaw.Usc.T28.«s1921», "a/1", some 1⟩], quote := "Overtime expenses incurred by deputy" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1921», "a/2", some 10⟩, rules := [{ kind := .duty, who := "marshals", what := "collect advance deposit for special service expenses", refs := [⟨UsLaw.Usc.T28.«s1921», "a/1/E", some 6⟩], quote := "marshals shall collect, in advance, a" },
+        { kind := .effect, who := "advance deposit requirement", what := "applies to all private litigants including seamen", refs := [⟨UsLaw.Usc.T28.«s1921», "a/2", some 10⟩], quote := "applies to all private litigants, including" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1921», "a/3", some 11⟩, rules := [{ kind := .procedure, who := "marshals", what := "compute mileage for multiple services to most remote place plus additions", refs := [⟨UsLaw.Usc.T28.«s1921», "a/1/G", some 8⟩], quote := "mileage shall be computed to the" },
+        { kind := .procedure, who := "marshals", what := "collect mileage on only one writ for simultaneous service", refs := [⟨UsLaw.Usc.T28.«s1921», "a/1/G", some 8⟩], quote := "mileage on only one such writ" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1921», "b", some 12⟩, rules := [{ kind := .duty, who := "Attorney General", what := "prescribe regulations for fees to be taxed and collected", quote := "Attorney General shall from time to" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1921», "c/1", some 14⟩, rules := [{ kind := .duty, who := "United States Marshals Service", what := "collect statutory commission on property seizure, disposition, and money collection", amt := "3% first $1000, 1.5% excess", quote := "Marshals Service shall collect a commission" },
+        { kind := .power, who := "court", what := "determine commission within Attorney General's range if no marshal's sale", quote := "commission shall be in such amount" },
+        { kind := .effect, who := "commission amount", what := "reduced by amount paid to auctioneer or third-party seller", quote := "commission authorized under this subsection shall" },
+        { kind := .exemption, who := "Comprehensive Forfeiture Act dispositions", what := "commission provisions do not apply", quote := "subsection shall not apply to any" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1921», "c/2", some 15⟩, rules := [{ kind := .duty, who := "Attorney General", what := "prescribe regulations establishing minimum and maximum commission amounts", refs := [⟨UsLaw.Usc.T28.«s1921», "c/1", some 14⟩], quote := "Attorney General shall prescribe from time" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1921», "d", some 16⟩, rules := [{ kind := .power, who := "United States marshals", what := "require deposit to cover prescribed fees and expenses", quote := "marshals may require a deposit to" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1921», "e", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T28.«s1921», "e/1", some 18⟩, rules := [{ kind := .power, who := "United States Marshals Service", what := "credit collected fees, commissions, and expenses to appropriation", when := "provided in advance in appropriations Acts", refs := [⟨UsLaw.Usc.T28.«s1921», "e/1/A", some 19⟩, ⟨UsLaw.Usc.T28.«s1921», "e/1/B", some 20⟩], quote := "to credit to such Service’s appropriation" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1921», "e/1/A", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T28.«s1921», "e/1/B", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T28.«s1921», "e/2", some 21⟩, rules := [{ kind := .power, who := "United States Marshals Service", what := "use credited amounts to carry out specified activities", when := "provided in advance in appropriations Acts", refs := [⟨UsLaw.Usc.T28.«s1921», "e/1", some 18⟩], quote := "use such credited amounts for the" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
+
+noncomputable def c_s1922 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s1922»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s1922», "", none⟩, rules := [{ kind := .prohibition, who := "court", what := "tax fees of more than four witnesses against United States", exc := ["materiality certified by United States attorney"], quote := "fees of more than four witnesses" }] }],
     worded := [none] }
 
-noncomputable def c_s81A : Coverage :=
-  { sec := UsLaw.Usc.T28.«s81A»,
+noncomputable def c_s1923 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s1923»,
     items := [
-      { loc := ⟨UsLaw.Usc.T28.«s81A», "", none⟩, rules := [{ kind := .establishment, who := "United States", what := "constitute Alaska as one judicial district holding court at listed places", quote := "Alaska constitutes one judicial district." }] }],
+      { loc := ⟨UsLaw.Usc.T28.«s1923», "a", some 0⟩, rules := [{ kind := .power, who := "court", what := "tax specified docket fees as costs", quote := "Attorney’s and proctor’s docket fees in" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1923», "b", some 1⟩, rules := [{ kind := .duty, who := "United States attorneys and United States trustees", what := "pay docket fees to clerk of court", quote := "docket fees of United States attorneys" },
+        { kind := .duty, who := "clerk of court", what := "pay collected docket fees into Treasury", refs := [⟨UsLaw.Usc.T28.«s1923», "b", some 1⟩], quote := "by him paid into the Treasury" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1923», "c", some 2⟩, rules := [{ kind := .power, who := "court", what := "allow successful party brief printing costs up to statutory limits", scope := "admiralty appeals", quote := "court may allow as costs for" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s1924 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s1924»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s1924», "", none⟩, rules := [{ kind := .procedure, who := "claimant", what := "attach affidavit verifying correctness and necessity before taxation of costs", quote := "party claiming any item of cost" }] }],
     worded := [none] }
 
-noncomputable def c_s82 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s82»,
+noncomputable def c_s1925 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s1925»,
     items := [
-      { loc := ⟨UsLaw.Usc.T28.«s82», "", none⟩, rules := [{ kind := .establishment, who := "United States", what := "constitute Arizona as one judicial district holding court at listed places", quote := "Arizona constitutes one judicial district." }] }],
+      { loc := ⟨UsLaw.Usc.T28.«s1925», "", none⟩, rules := [{ kind := .power, who := "Supreme Court", what := "promulgate rules prescribing allowance and taxation of admiralty costs", exc := ["otherwise provided by Act of Congress"], quote := "allowance and taxation of costs in" }] }],
     worded := [none] }
 
-noncomputable def c_s83 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s83»,
+noncomputable def c_s1926 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s1926»,
     items := [
-      { loc := ⟨UsLaw.Usc.T28.«s83», "", none⟩, rules := [{ kind := .establishment, who := "United States", what := "divide Arkansas into Eastern and Western judicial districts", quote := "Arkansas is divided into two judicial districts" }] }],
-    worded := [none] }
-
-noncomputable def c_s84 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s84»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s84», "", none⟩, rules := [{ kind := .establishment, who := "United States", what := "divide California into Northern, Eastern, Central, and Southern judicial districts", quote := "California is divided into four judicial districts" }] }],
-    worded := [none] }
-
-noncomputable def c_s85 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s85»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s85», "", none⟩, rules := [{ kind := .establishment, who := "United States", what := "constitute Colorado as one judicial district holding court at listed places", quote := "Colorado constitutes one judicial district." }] }],
-    worded := [none] }
-
-noncomputable def c_s86 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s86»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s86», "", none⟩, rules := [{ kind := .establishment, who := "United States", what := "constitute Connecticut as one judicial district holding court at listed places", quote := "Connecticut constitutes one judicial district." }] }],
-    worded := [none] }
-
-noncomputable def c_s87 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s87»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s87», "", none⟩, rules := [{ kind := .establishment, who := "United States", what := "constitute Delaware as one judicial district holding court at Wilmington", quote := "Delaware constitutes one judicial district." }] }],
-    worded := [none] }
-
-noncomputable def c_s88 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s88»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s88», "", none⟩, rules := [{ kind := .establishment, who := "United States", what := "constitute District of Columbia as one judicial district holding court at Washington", quote := "District of Columbia constitutes one judicial district." }] }],
-    worded := [none] }
-
-noncomputable def c_s89 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s89»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s89», "", none⟩, rules := [{ kind := .establishment, who := "United States", what := "divide Florida into Northern, Middle, and Southern judicial districts", quote := "Florida is divided into three judicial districts" }] }],
-    worded := [none] }
-
-noncomputable def c_s90 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s90»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s90», "", none⟩, rules := [{ kind := .establishment, who := "United States", what := "divide Georgia into Northern, Middle, and Southern judicial districts", quote := "Georgia is divided into three judicial districts" }] }],
-    worded := [none] }
-
-noncomputable def c_s91 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s91»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s91», "", none⟩, rules := [{ kind := .establishment, who := "United States", what := "constitute Hawaii and listed islands as one judicial district", quote := "Hawaii constitutes one judicial district which" }] }],
-    worded := [none] }
-
-noncomputable def c_s92 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s92»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s92», "", none⟩, rules := [{ kind := .establishment, who := "United States", what := "constitute Idaho exclusive of Yellowstone National Park as one judicial district", quote := "exclusive of Yellowstone National Park, constitutes" }] }],
-    worded := [none] }
-
-noncomputable def c_s93 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s93»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s93», "", none⟩, rules := [{ kind := .establishment, who := "United States", what := "divide Illinois into Northern, Central, and Southern judicial districts", quote := "Illinois is divided into three judicial districts" }] }],
-    worded := [none] }
-
-noncomputable def c_s94 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s94»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s94», "", none⟩, rules := [{ kind := .establishment, who := "United States", what := "divide Indiana into Northern and Southern judicial districts", quote := "Indiana is divided into two judicial districts" }] }],
-    worded := [none] }
-
-noncomputable def c_s95 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s95»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s95», "", none⟩, rules := [{ kind := .establishment, who := "United States", what := "divide Iowa into Northern and Southern judicial districts", quote := "Iowa is divided into two judicial districts" }] }],
-    worded := [none] }
-
-noncomputable def c_s96 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s96»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s96», "", none⟩, rules := [{ kind := .establishment, who := "United States", what := "constitute Kansas as one judicial district holding court at listed places", quote := "Kansas constitutes one judicial district." }] }],
-    worded := [none] }
-
-noncomputable def c_s97 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s97»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s97», "", none⟩, rules := [{ kind := .effect, who := "Kentucky", what := "divided into Eastern and Western Districts", quote := "Kentucky is divided into two judicial districts" }] }],
-    worded := [none] }
-
-noncomputable def c_s98 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s98»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s98», "", none⟩, rules := [{ kind := .effect, who := "Louisiana", what := "divided into Eastern, Middle, and Western Districts", quote := "Louisiana is divided into three judicial districts" }] }],
-    worded := [none] }
-
-noncomputable def c_s99 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s99»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s99», "", none⟩, rules := [{ kind := .effect, who := "Maine", what := "constitutes one judicial district", quote := "Maine constitutes one judicial district." }] }],
-    worded := [none] }
-
-noncomputable def c_s1251 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1251»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1251», "a", some 0⟩, rules := [{ kind := .effect, who := "Supreme Court", what := "original and exclusive jurisdiction of controversies between States", quote := "original and exclusive jurisdiction of all" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1251», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s1251», "b/1", some 2⟩, rules := [{ kind := .effect, who := "Supreme Court", what := "original non-exclusive jurisdiction where foreign diplomats are parties", quote := "original but not exclusive jurisdiction of" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1251», "b/2", some 3⟩, rules := [{ kind := .effect, who := "Supreme Court", what := "original non-exclusive jurisdiction of controversies between US and State", quote := "All controversies between the United States" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1251», "b/3", some 4⟩, rules := [{ kind := .effect, who := "Supreme Court", what := "original non-exclusive jurisdiction of actions by State against others", quote := "All actions or proceedings by a" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s1253 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1253»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1253», "", none⟩, rules := [{ kind := .right, who := "any party", what := "appeal three-judge court injunction order to Supreme Court", exc := ["otherwise provided by law"], quote := "any party may appeal to the" }] }],
-    worded := [none] }
-
-noncomputable def c_s1254 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1254»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1254», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s1254», "1", some 0⟩, rules := [{ kind := .power, who := "Supreme Court", what := "review court of appeals cases by writ of certiorari", quote := "By writ of certiorari granted upon" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1254», "2", some 1⟩, rules := [{ kind := .power, who := "Supreme Court", what := "give instructions or require record upon certified question", quote := "give binding instructions or require the" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s1257 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1257»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1257», "a", some 0⟩, rules := [{ kind := .power, who := "Supreme Court", what := "review highest State court final decisions by certiorari", cond := ["federal question or validity drawn in question"], quote := "reviewed by the Supreme Court by" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1257», "b", some 1⟩, rules := [{ kind := .definition, who := "highest court of a State", what := "includes District of Columbia Court of Appeals", quote := "includes the District of Columbia Court" }] }],
+      { loc := ⟨UsLaw.Usc.T28.«s1926», "a", some 0⟩, rules := [{ kind := .duty, who := "Judicial Conference of the United States", what := "prescribe fees and costs charged in Court of Federal Claims", quote := "Judicial Conference of the United States" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1926», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Court of Federal Claims and officers", what := "collect fees and costs other than prescribed by Judicial Conference", refs := [⟨UsLaw.Usc.T28.«s1926», "a", some 0⟩], quote := "court and its officers shall collect" },
+        { kind := .power, who := "Court of Federal Claims", what := "require advance payment of fees by rule", quote := "court may require advance payment of" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s1258 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1258»,
+noncomputable def c_s1927 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s1927»,
     items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1258», "", none⟩, rules := [{ kind := .power, who := "Supreme Court", what := "review Puerto Rico Supreme Court final decisions by certiorari", cond := ["federal question or validity drawn in question"], quote := "reviewed by the Supreme Court by" }] }],
+      { loc := ⟨UsLaw.Usc.T28.«s1927», "", none⟩, rules := [{ kind := .penalty, who := "attorney or representative", what := "pay excess costs, expenses, and attorney fees personally", cond := ["unreasonably and vexatiously multiplies proceedings"], quote := "satisfy personally the excess costs, expenses" }] }],
     worded := [none] }
 
-noncomputable def c_s1259 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1259»,
+noncomputable def c_s1928 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s1928»,
     items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1259», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s1259», "1", some 0⟩, rules := [{ kind := .power, who := "Supreme Court", what := "review Court of Appeals for Armed Forces decisions", refs := [⟨UsLaw.Usc.T10.«s867», "a/1", some 1⟩], quote := "reviewed by the Supreme Court by" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1259», "2", some 1⟩, rules := [{ kind := .power, who := "Supreme Court", what := "review cases certified by Judge Advocate General", refs := [⟨UsLaw.Usc.T10.«s867», "a/2", some 2⟩], quote := "Cases certified to the Court of" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1259», "3", some 2⟩, rules := [{ kind := .power, who := "Supreme Court", what := "review cases where petition for review granted or refused", refs := [⟨UsLaw.Usc.T10.«s867», "a/3", some 3⟩], quote := "granted or refused to grant a" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1259», "4", some 3⟩, rules := [{ kind := .power, who := "Supreme Court", what := "review other cases where relief granted or refused", exc := ["cases described in paragraphs (1), (2), (3)"], refs := [⟨UsLaw.Usc.T28.«s1259», "1", some 0⟩, ⟨UsLaw.Usc.T28.«s1259», "2", some 1⟩, ⟨UsLaw.Usc.T28.«s1259», "3", some 2⟩], quote := "Cases, other than those described in" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s1260 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1260»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1260», "", none⟩, rules := [{ kind := .power, who := "Supreme Court", what := "review Virgin Islands Supreme Court final decisions by certiorari", cond := ["federal question or validity drawn in question"], quote := "reviewed by the Supreme Court by" }] }],
+      { loc := ⟨UsLaw.Usc.T28.«s1928», "", none⟩, rules := [{ kind := .prohibition, who := "court", what := "include costs in patent infringement judgment", cond := ["specifications overclaimed inventor status and proper disclaimer not filed"], quote := "no costs shall be included in" }] }],
     worded := [none] }
 
-noncomputable def c_s1291 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1291»,
+noncomputable def c_s1929 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s1929»,
     items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1291», "", none⟩, rules := [{ kind := .effect, who := "courts of appeals", what := "jurisdiction of appeals from final decisions of specified courts", exc := ["direct review in Supreme Court", "Federal Circuit"], refs := [⟨UsLaw.Usc.T28.«s1292», "c", some 5⟩, ⟨UsLaw.Usc.T28.«s1292», "d", some 8⟩, ⟨UsLaw.Usc.T28.«s1295», "", none⟩], quote := "jurisdiction of appeals from all final" }] }],
+      { loc := ⟨UsLaw.Usc.T28.«s1929», "", none⟩, rules := [{ kind := .power, who := "Attorney General", what := "allow payment of extraordinary expenses incurred by ministerial officers", quote := "Attorney General may allow the payment" }] }],
     worded := [none] }
 
-noncomputable def c_s1292 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1292»,
+noncomputable def c_s1930 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s1930»,
     items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1292», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s1292», "a/1", some 1⟩, rules := [{ kind := .effect, who := "courts of appeals", what := "jurisdiction of appeals from interlocutory injunction orders", exc := ["direct review may be had in Supreme Court"], refs := [⟨UsLaw.Usc.T28.«s1292», "c", some 5⟩, ⟨UsLaw.Usc.T28.«s1292», "d", some 8⟩], quote := "granting, continuing, modifying, refusing or" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1292», "a/2", some 2⟩, rules := [{ kind := .effect, who := "courts of appeals", what := "jurisdiction of appeals from interlocutory receivership orders", refs := [⟨UsLaw.Usc.T28.«s1292», "c", some 5⟩, ⟨UsLaw.Usc.T28.«s1292», "d", some 8⟩], quote := "Interlocutory orders appointing receivers, or" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1292», "a/3", some 3⟩, rules := [{ kind := .effect, who := "courts of appeals", what := "jurisdiction of appeals from interlocutory admiralty decrees", refs := [⟨UsLaw.Usc.T28.«s1292», "c", some 5⟩, ⟨UsLaw.Usc.T28.«s1292», "d", some 8⟩], quote := "determining the rights and liabilities of" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1292», "b", some 4⟩, rules := [{ kind := .duty, who := "district judge", what := "state controlling question of law in writing in order", cond := ["substantial ground for difference of opinion"], quote := "he shall so state in writing" },
-        { kind := .power, who := "Court of Appeals", what := "permit appeal from non-appealable order within ten days", cond := ["application made within ten days after entry"], quote := "permit an appeal to be taken" },
-        { kind := .effect, who := "district court proceedings", what := "application for appeal does not stay proceedings", exc := ["stay ordered by judge or court"], quote := "shall not stay proceedings in the" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1292», "c", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s1292», "c/1", some 6⟩, rules := [{ kind := .effect, who := "Court of Appeals for the Federal Circuit", what := "exclusive jurisdiction of interlocutory orders appealable under section 1295", refs := [⟨UsLaw.Usc.T28.«s1292», "a", some 0⟩, ⟨UsLaw.Usc.T28.«s1292», "b", some 4⟩, ⟨UsLaw.Usc.T28.«s1295», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1292», "c/2", some 7⟩, rules := [{ kind := .effect, who := "Court of Appeals for the Federal Circuit", what := "exclusive jurisdiction of patent infringement judgments final except accounting", quote := "final except for an accounting" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1292», "d/1", some 9⟩, rules := [{ kind := .power, who := "Court of Appeals for the Federal Circuit", what := "permit appeal from Court of International Trade interlocutory order", cond := ["application made within ten days after entry"], refs := [⟨UsLaw.Usc.T28.«s256», "b", some 1⟩], quote := "permit an appeal to be taken" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1292», "d/2", some 10⟩, rules := [{ kind := .power, who := "Court of Appeals for the Federal Circuit", what := "permit appeal from Court of Federal Claims interlocutory order", cond := ["application made within ten days after entry"], refs := [⟨UsLaw.Usc.T28.«s798», "b", some 1⟩], quote := "permit an appeal to be taken" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1292», "d/3", some 11⟩, rules := [{ kind := .effect, who := "proceedings in trial court", what := "application or appeal under subsection (d) does not stay", exc := ["stay ordered by trial or appellate judge"], quote := "Neither the application for nor the" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1292», "d/4/A", some 13⟩, rules := [{ kind := .effect, who := "Court of Appeals for the Federal Circuit", what := "exclusive jurisdiction of appeal from motion to transfer order", refs := [⟨UsLaw.Usc.T28.«s1631», "", none⟩], quote := "exclusive jurisdiction of an appeal from" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1292», "d/4/B", some 14⟩, rules := [{ kind := .procedure, who := "district court", what := "stay proceedings until 60 days post-ruling or appeal decision", exc := ["preliminary or injunctive relief", "transfer cannot occur"], quote := "no further proceedings shall be taken" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1292», "e", some 15⟩, rules := [{ kind := .power, who := "Supreme Court", what := "prescribe rules for interlocutory appeals to courts of appeals", refs := [⟨UsLaw.Usc.T28.«s2072», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 13, some 14, some 15] }
+      { loc := ⟨UsLaw.Usc.T28.«s1930», "a", some 0⟩, rules := [{ kind := .duty, who := "parties commencing title 11 case", what := "pay filing fees to clerk", refs := [⟨UsLaw.Usc.T28.«s1930», "a/1", some 1⟩, ⟨UsLaw.Usc.T28.«s1930», "a/2", some 4⟩, ⟨UsLaw.Usc.T28.«s1930», "a/3", some 5⟩, ⟨UsLaw.Usc.T28.«s1930», "a/4", some 6⟩, ⟨UsLaw.Usc.T28.«s1930», "a/5", some 7⟩, ⟨UsLaw.Usc.T28.«s1930», "a/6/A", some 9⟩, ⟨UsLaw.Usc.T28.«s1930», "a/6/B/i", some 11⟩], quote := "parties commencing a case under title" },
+        { kind := .permission, who := "individual", what := "pay filing fee in installments", cond := ["commencing voluntary or joint case"], quote := "commencing a voluntary case or a" },
+        { kind := .duty, who := "debtor", what := "pay difference between chapter 11 and chapter 7 or 13 fees", when := "converting chapter 7 or 13 case to chapter 11", refs := [⟨UsLaw.Usc.T28.«s1930», "a/1", some 1⟩, ⟨UsLaw.Usc.T28.«s1930», "a/3", some 5⟩], quote := "debtor shall pay to the clerk" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1930», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T28.«s1930», "a/1/A", some 2⟩, rules := [{ kind := .effect, who := "bankruptcy filing fee", what := "$245 for chapter 7 case", amt := "$245", quote := "chapter 7 of title 11, $245" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1930», "a/1/B", some 3⟩, rules := [{ kind := .effect, who := "bankruptcy filing fee", what := "$235 for chapter 13 case", amt := "$235", quote := "chapter 13 of title 11, $235" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1930», "a/2", some 4⟩, rules := [{ kind := .effect, who := "bankruptcy filing fee", what := "fee for chapter 9 case equals chapter 11 fee", refs := [⟨UsLaw.Usc.T28.«s1930», "a/3", some 5⟩], quote := "equal to the fee specified in" },
+        { kind := .duty, who := "clerk", what := "deposit excess over $300 in specified fund", amt := "excess over $300", quote := "amount by which the fee payable" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1930», "a/3", some 5⟩, rules := [{ kind := .effect, who := "bankruptcy filing fee", what := "$1,167 for nonrailroad chapter 11 case", amt := "$1,167", quote := "does not concern a railroad, as" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1930», "a/4", some 6⟩, rules := [{ kind := .effect, who := "bankruptcy filing fee", what := "$1,000 for chapter 11 case concerning railroad", amt := "$1,000", quote := "concerning a railroad, as so defined" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1930», "a/5", some 7⟩, rules := [{ kind := .effect, who := "bankruptcy filing fee", what := "$200 for chapter 12 case", amt := "$200", quote := "chapter 12 of title 11, $200" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1930», "a/6/A", some 9⟩, rules := [{ kind := .duty, who := "chapter 11 debtor", what := "pay quarterly fee to United States trustee based on disbursements", exc := ["under subchapter V or provided in subparagraph (B)"], when := "last day of month following quarter", refs := [⟨UsLaw.Usc.T28.«s1930», "a/6/B/i", some 11⟩], quote := "quarterly fee shall be paid to" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1930», "a/6/B/i", some 11⟩, rules := [{ kind := .duty, who := "chapter 11 debtor", what := "pay quarterly fee to United States trustee", exc := ["under subchapter V"], when := "10-year period beginning January 1, 2021", refs := [⟨UsLaw.Usc.T28.«s1930», "a/6/B/ii", some 12⟩], quote := "During the 10-year period beginning" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1930», "a/6/B/ii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T28.«s1930», "a/6/B/ii/I", some 13⟩, rules := [{ kind := .effect, who := "quarterly fee", what := "greater of 0.4% disbursements or $250", when := "disbursements total less than $1,000,000", amt := "min $250; 0.4%", quote := "greater of 0.4 percent of" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1930», "a/6/B/ii/II", some 14⟩, rules := [{ kind := .effect, who := "quarterly fee", what := "0.9% disbursements up to $250,000", when := "disbursements total at least $1,000,000", amt := "max $250,000; 0.9%", quote := "0.9 percent of disbursements but" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1930», "a/6/B/iii", some 15⟩, rules := [{ kind := .procedure, who := "chapter 11 debtor", what := "pay fee on last day of month following quarter", refs := [⟨UsLaw.Usc.T28.«s1930», "a/6/B/i", some 11⟩], quote := "payable on the last day of" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1930», "a/7", some 16⟩, rules := [{ kind := .duty, who := "Judicial Conference of the United States", what := "require chapter 11 debtor to pay fees equal to paragraph (6)", scope := "non-trustee districts", refs := [⟨UsLaw.Usc.T28.«s1930», "a/6/A", some 9⟩, ⟨UsLaw.Usc.T28.«s1930», "a/6/B/i", some 11⟩], quote := "require the debtor in a case" },
+        { kind := .appropriation, who := "fees collected", what := "deposited as offsetting receipts to fund, available until expended", quote := "deposited as offsetting receipts to the" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1930», "b", some 17⟩, rules := [{ kind := .power, who := "Judicial Conference of the United States", what := "prescribe additional fees in cases under title 11", quote := "Judicial Conference of the United States may prescribe" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1930», "c", some 18⟩, rules := [{ kind := .duty, who := "appellant or petitioner", what := "pay $5 to clerk of court", when := "filing appeal or upon receipt of order", amt := "$5", quote := "$5 shall be paid to the" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1930», "d", some 19⟩, rules := [{ kind := .power, who := "bankruptcy court", what := "order payment of just costs upon dismissal for want of jurisdiction", quote := "court may order the payment of" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1930», "e", some 20⟩, rules := [{ kind := .prohibition, who := "clerk of the court", what := "collect fees not prescribed under this section", quote := "clerk of the court may collect" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1930», "f/1", some 22⟩, rules := [{ kind := .power, who := "district court or bankruptcy court", what := "waive chapter 7 filing fee for qualifying low-income individual", quote := "court may waive the filing fee" },
+        { kind := .definition, who := "filing fee", what := "filing fee under subsection (a) or Judicial Conference prescribed fees", refs := [⟨UsLaw.Usc.T28.«s1930», "a", some 0⟩, ⟨UsLaw.Usc.T28.«s1930», "b", some 17⟩, ⟨UsLaw.Usc.T28.«s1930», "c", some 18⟩], quote := "term “filing fee” means the" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1930», "f/2", some 23⟩, rules := [{ kind := .power, who := "district court or bankruptcy court", what := "waive other prescribed fees for debtors whose fee was waived", refs := [⟨UsLaw.Usc.T28.«s1930», "b", some 17⟩, ⟨UsLaw.Usc.T28.«s1930», "c", some 18⟩, ⟨UsLaw.Usc.T28.«s1930», "f/1", some 22⟩], quote := "waive for such debtors other" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1930», "f/3", some 24⟩, rules := [{ kind := .right, who := "district court or bankruptcy court", what := "waive prescribed fees for other debtors and creditors under policy", quote := "does not restrict the district court" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 22, some 23, some 24] }
 
-noncomputable def c_s1294 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1294»,
+noncomputable def c_s1931 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s1931»,
     items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1294», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s1294», "1", some 0⟩, rules := [{ kind := .procedure, who := "appellant", what := "take appeal from district court to circuit embracing district", exc := ["sections 1292(c), 1292(d), or 1295 apply"], refs := [⟨UsLaw.Usc.T28.«s1292», "c", some 5⟩, ⟨UsLaw.Usc.T28.«s1292», "d", some 8⟩, ⟨UsLaw.Usc.T28.«s1295», "", none⟩], quote := "to the court of appeals for" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1294», "2", some 1⟩, rules := [{ kind := .procedure, who := "appellant", what := "take appeal from Canal Zone District Court to Fifth Circuit", exc := ["sections 1292(c), 1292(d), or 1295 apply"], refs := [⟨UsLaw.Usc.T28.«s1292», "c", some 5⟩, ⟨UsLaw.Usc.T28.«s1292», "d", some 8⟩, ⟨UsLaw.Usc.T28.«s1295», "", none⟩], quote := "to the Court of Appeals for" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1294», "3", some 2⟩, rules := [{ kind := .procedure, who := "appellant", what := "take appeal from Virgin Islands District Court to Third Circuit", exc := ["sections 1292(c), 1292(d), or 1295 apply"], refs := [⟨UsLaw.Usc.T28.«s1292», "c", some 5⟩, ⟨UsLaw.Usc.T28.«s1292», "d", some 8⟩, ⟨UsLaw.Usc.T28.«s1295», "", none⟩], quote := "to the Court of Appeals for" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1294», "4", some 3⟩, rules := [{ kind := .procedure, who := "appellant", what := "take appeal from Guam District Court to Ninth Circuit", exc := ["sections 1292(c), 1292(d), or 1295 apply"], refs := [⟨UsLaw.Usc.T28.«s1292», "c", some 5⟩, ⟨UsLaw.Usc.T28.«s1292», "d", some 8⟩, ⟨UsLaw.Usc.T28.«s1295», "", none⟩], quote := "to the Court of Appeals for" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s1295 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1295»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1295», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s1295», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Court of Appeals for the Federal Circuit", what := "exclusive jurisdiction of final decisions in patent and plant variety", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1295», "a/2", some 2⟩, rules := [{ kind := .effect, who := "Court of Appeals for the Federal Circuit", what := "exclusive jurisdiction of final decisions under section 1346", exc := ["tax, tort, or other specified non-Federal-Circuit claims"], refs := [⟨UsLaw.Usc.T28.«s1346», "", none⟩, ⟨UsLaw.Usc.T28.«s1291», "", none⟩, ⟨UsLaw.Usc.T28.«s1292», "", none⟩, ⟨UsLaw.Usc.T28.«s1294», "", none⟩], quote := "jurisdiction of that court was based" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1295», "a/3", some 3⟩, rules := [{ kind := .effect, who := "Court of Appeals for the Federal Circuit", what := "exclusive jurisdiction of final decisions of Court of Federal Claims", quote := "final decision of the United States" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1295», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s1295», "a/4/A", some 5⟩, rules := [{ kind := .effect, who := "Court of Appeals for the Federal Circuit", what := "exclusive jurisdiction of PTAB decisions under title 35", refs := [⟨UsLaw.Usc.T35.«s145», "", none⟩, ⟨UsLaw.Usc.T35.«s146», "", none⟩], quote := "Patent Trial and Appeal Board of" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1295», "a/4/B", some 6⟩, rules := [{ kind := .effect, who := "Court of Appeals for the Federal Circuit", what := "exclusive jurisdiction of trademark registration decisions and proceedings", refs := [⟨UsLaw.Usc.T15.«s1071», "", none⟩], quote := "Under Secretary of Commerce for Intellectual" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1295», "a/4/C", some 7⟩, rules := [{ kind := .effect, who := "Court of Appeals for the Federal Circuit", what := "exclusive jurisdiction of district court decisions under patent statutes", refs := [⟨UsLaw.Usc.T35.«s145», "", none⟩, ⟨UsLaw.Usc.T35.«s146», "", none⟩, ⟨UsLaw.Usc.T35.«s154», "b", some 5⟩], quote := "a district court to which a" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1295», "a/5", some 8⟩, rules := [{ kind := .effect, who := "Court of Appeals for the Federal Circuit", what := "exclusive jurisdiction of final decisions of Court of International Trade", quote := "final decision of the United States" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1295», "a/6", some 9⟩, rules := [{ kind := .power, who := "Court of Appeals for the Federal Circuit", what := "review final determinations of ITC relating to unfair trade", refs := [⟨UsLaw.Usc.T19.«s1337», "", none⟩], quote := "review the final determinations of the" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1295», "a/7", some 10⟩, rules := [{ kind := .power, who := "Court of Appeals for the Federal Circuit", what := "review on law questions findings of Secretary of Commerce", quote := "review, by appeal on questions of" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1295», "a/8", some 11⟩, rules := [{ kind := .effect, who := "Court of Appeals for the Federal Circuit", what := "exclusive jurisdiction of appeals under Plant Variety Protection Act", refs := [⟨UsLaw.Usc.T7.«s2461», "", none⟩], quote := "appeal under section 71 of the" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1295», "a/9", some 12⟩, rules := [{ kind := .effect, who := "Court of Appeals for the Federal Circuit", what := "exclusive jurisdiction of final MSPB decisions and orders", refs := [⟨UsLaw.Usc.T5.«s7703», "b/1", some 4⟩, ⟨UsLaw.Usc.T5.«s7703», "d", some 12⟩], quote := "final order or final decision of" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1295», "a/10", some 13⟩, rules := [{ kind := .effect, who := "Court of Appeals for the Federal Circuit", what := "exclusive jurisdiction of final decisions of agency boards of contract", refs := [⟨UsLaw.Usc.T41.«s7107», "a/1", some 1⟩], quote := "final decision of an agency board" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1295», "a/11", some 14⟩, rules := [{ kind := .effect, who := "Court of Appeals for the Federal Circuit", what := "exclusive jurisdiction of appeals under Economic Stabilization Act", quote := "appeal under section 211 of the" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1295», "a/12", some 15⟩, rules := [{ kind := .effect, who := "Court of Appeals for the Federal Circuit", what := "exclusive jurisdiction of appeals under Emergency Petroleum Allocation Act", quote := "appeal under section 5 of the" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1295», "a/13", some 16⟩, rules := [{ kind := .effect, who := "Court of Appeals for the Federal Circuit", what := "exclusive jurisdiction of appeals under Natural Gas Policy Act", refs := [⟨UsLaw.Usc.T15.«s3416», "c", some 9⟩], quote := "appeal under section 506(c) of" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1295», "a/14", some 17⟩, rules := [{ kind := .effect, who := "Court of Appeals for the Federal Circuit", what := "exclusive jurisdiction of appeals under Energy Policy and Conservation Act", refs := [⟨UsLaw.Usc.T42.«s6393», "", none⟩], quote := "appeal under section 523 of the" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1295», "b", some 18⟩, rules := [{ kind := .power, who := "agency head", what := "refer final board of contract appeals decision for review", cond := ["approved by Attorney General"], refs := [⟨UsLaw.Usc.T41.«s7107», "b", some 8⟩], quote := "refer to the Court of Appeals" },
-        { kind := .procedure, who := "agency head", what := "make referral within 120 days after receiving decision", quote := "within one hundred and twenty days" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1295», "c", some 19⟩, rules := [{ kind := .duty, who := "Court of Appeals for the Federal Circuit", what := "review referred matter under statutory standards on board record", refs := [⟨UsLaw.Usc.T41.«s7107», "b", some 8⟩], quote := "review the matter referred in accordance" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s1296 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1296»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1296», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s1296», "a/1", some 1⟩, rules := [{ kind := .power, who := "United States Court of Appeals for the Federal Circuit", what := "review final decision under chapter 5 of title 3 of appropriate agency", scope := "/us/usc/t3/c5", quote := "shall have jurisdiction over a petition" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1296», "a/2", some 2⟩, rules := [{ kind := .power, who := "United States Court of Appeals for the Federal Circuit", what := "review final decision of Federal Labor Relations Authority under part D", scope := "/us/usc/t3/c5/scII/pD", quote := "shall have jurisdiction over a petition" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1296», "a/3", some 3⟩, rules := [{ kind := .power, who := "United States Court of Appeals for the Federal Circuit", what := "review final decision of Secretary of Labor or OSHRC under part C", scope := "/us/usc/t3/c5/scII/pC", quote := "shall have jurisdiction over a petition" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1296», "b", some 4⟩, rules := [{ kind := .procedure, who := "petitioner", what := "file petition for review within 30 days of notice of final decision", when := "within 30 days after notice", quote := "must be filed within 30 days" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s1330 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1330»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1330», "a", some 0⟩, rules := [{ kind := .power, who := "district courts", what := "exercise original jurisdiction over nonjury civil action against foreign state", exc := ["foreign state entitled to immunity"], refs := [⟨UsLaw.Usc.T28.«s1605», "", none⟩, ⟨UsLaw.Usc.T28.«s1606», "", none⟩, ⟨UsLaw.Usc.T28.«s1607», "", none⟩], quote := "shall have original jurisdiction without regard" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1330», "b", some 1⟩, rules := [{ kind := .power, who := "district courts", what := "exercise personal jurisdiction over foreign state as to jurisdiction claims", cond := ["service made under referenced statute"], refs := [⟨UsLaw.Usc.T28.«s1330», "a", some 0⟩], quote := "Personal jurisdiction over a foreign state" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1330», "c", some 2⟩, rules := [{ kind := .effect, who := "foreign state appearance", what := "does not confer personal jurisdiction for claims not arising from enumerated transactions", refs := [⟨UsLaw.Usc.T28.«s1330», "b", some 1⟩, ⟨UsLaw.Usc.T28.«s1605», "", none⟩, ⟨UsLaw.Usc.T28.«s1606», "", none⟩, ⟨UsLaw.Usc.T28.«s1607», "", none⟩], quote := "does not confer personal jurisdiction with" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s1331 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1331»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1331», "", none⟩, rules := [{ kind := .power, who := "district courts", what := "exercise original jurisdiction of civil actions arising under Federal law", quote := "shall have original jurisdiction of all" }] }],
-    worded := [none] }
-
-noncomputable def c_s1332 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1332»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1332», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s1332», "a/1", some 1⟩, rules := [{ kind := .power, who := "district courts", what := "exercise original jurisdiction over civil actions between citizens of different States", cond := ["matter exceeds $75,000"], amt := "> $75,000", quote := "shall have original jurisdiction of all" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1332», "a/2", some 2⟩, rules := [{ kind := .power, who := "district courts", what := "exercise original jurisdiction between State citizens and foreign citizens", cond := ["matter exceeds $75,000"], exc := ["foreign citizen permanently resident and domiciled in same State"], amt := "> $75,000", quote := "citizens of a State and citizens" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1332», "a/3", some 3⟩, rules := [{ kind := .power, who := "district courts", what := "exercise original jurisdiction between different State citizens with foreign additional parties", cond := ["matter exceeds $75,000"], amt := "> $75,000", quote := "citizens of different States and in" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1332», "a/4", some 4⟩, rules := [{ kind := .power, who := "district courts", what := "exercise original jurisdiction between foreign state plaintiff and State citizens", cond := ["matter exceeds $75,000"], amt := "> $75,000", quote := "a foreign state, defined in" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1332», "b", some 5⟩, rules := [{ kind := .power, who := "district court", what := "deny costs to plaintiff or impose costs on plaintiff", cond := ["plaintiff recovers less than $75,000"], exc := ["express statutory provision otherwise"], amt := "< $75,000", quote := "may deny costs to the plaintiff" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1332», "c", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s1332», "c/1", some 7⟩, rules := [{ kind := .effect, who := "corporation", what := "deemed citizen of every State and foreign state of incorporation and principal place", quote := "deemed to be a citizen of" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1332», "c/1/A", some 8⟩, rules := [{ kind := .effect, who := "insurer", what := "deemed citizen of every State and foreign state of insured's citizenship", cond := ["direct action where insured not joined"], quote := "of which the insured is a" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1332», "c/1/B", some 9⟩, rules := [{ kind := .effect, who := "insurer", what := "deemed citizen of every State and foreign state of insurer's incorporation", cond := ["direct action where insured not joined"], quote := "by which the insurer has been" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1332», "c/1/C", some 10⟩, rules := [{ kind := .effect, who := "insurer", what := "deemed citizen of State or foreign state of insurer's principal place", cond := ["direct action where insured not joined"], quote := "where the insurer has its principal" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1332», "c/2", some 11⟩, rules := [{ kind := .effect, who := "legal representative", what := "deemed citizen of same State as decedent, infant, or incompetent", quote := "deemed to be a citizen only" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1332», "d/1", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s1332», "d/1/A", some 14⟩, rules := [{ kind := .definition, who := "class", what := "all of the class members in a class action", quote := "the term “class” means all" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1332», "d/1/B", some 15⟩, rules := [{ kind := .definition, who := "class action", what := "civil action filed under FRCP 23 or similar State class statute", quote := "the term “class action” means" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1332», "d/1/C", some 16⟩, rules := [{ kind := .definition, who := "class certification order", what := "order issued by court approving treatment of action as class action", quote := "the term “class certification order” means" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1332», "d/1/D", some 17⟩, rules := [{ kind := .definition, who := "class members", what := "persons who fall within definition of proposed or certified class", quote := "the term “class members” means" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1332», "d/2", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s1332», "d/2/A", some 19⟩, rules := [{ kind := .power, who := "district courts", what := "exercise original jurisdiction over class action with minimal diverse State citizen", cond := ["matter exceeds $5,000,000"], amt := "> $5,000,000", quote := "shall have original jurisdiction of any" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1332», "d/2/B", some 20⟩, rules := [{ kind := .power, who := "district courts", what := "exercise original jurisdiction over class action with foreign plaintiff and State defendant", cond := ["matter exceeds $5,000,000"], amt := "> $5,000,000", quote := "shall have original jurisdiction of any" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1332», "d/2/C", some 21⟩, rules := [{ kind := .power, who := "district courts", what := "exercise original jurisdiction over class action with State plaintiff and foreign defendant", cond := ["matter exceeds $5,000,000"], amt := "> $5,000,000", quote := "shall have original jurisdiction of any" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1332», "d/3", some 22⟩, rules := [{ kind := .power, who := "district court", what := "decline jurisdiction under paragraph (2) over certain class actions", cond := ["one-third to two-thirds plaintiffs and primary defendants are forum citizens"], refs := [⟨UsLaw.Usc.T28.«s1332», "d/2", some 18⟩, ⟨UsLaw.Usc.T28.«s1332», "d/3/A", some 23⟩, ⟨UsLaw.Usc.T28.«s1332», "d/3/B", some 24⟩, ⟨UsLaw.Usc.T28.«s1332», "d/3/C", some 25⟩, ⟨UsLaw.Usc.T28.«s1332», "d/3/D", some 26⟩, ⟨UsLaw.Usc.T28.«s1332», "d/3/E", some 27⟩, ⟨UsLaw.Usc.T28.«s1332», "d/3/F", some 28⟩], quote := "decline to exercise jurisdiction under paragraph" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1332», "d/3/A", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s1332», "d/3/B", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s1332», "d/3/C", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s1332», "d/3/D", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s1332», "d/3/E", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s1332», "d/3/F", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s1332», "d/4", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s1332», "d/4/A/i", some 31⟩, rules := [{ kind := .duty, who := "district court", what := "decline jurisdiction if over two-thirds plaintiffs and local defendant meet criteria", refs := [⟨UsLaw.Usc.T28.«s1332», "d/2", some 18⟩, ⟨UsLaw.Usc.T28.«s1332», "d/4/A/i/I", some 32⟩, ⟨UsLaw.Usc.T28.«s1332», "d/4/A/i/II", some 33⟩, ⟨UsLaw.Usc.T28.«s1332», "d/4/A/i/III", some 37⟩, ⟨UsLaw.Usc.T28.«s1332», "d/4/A/ii", some 38⟩], quote := "shall decline to exercise jurisdiction under" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1332», "d/4/A/i/I", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s1332», "d/4/A/i/II", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s1332», "d/4/A/i/II/aa", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s1332», "d/4/A/i/II/bb", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s1332», "d/4/A/i/II/cc", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s1332», "d/4/A/i/III", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s1332», "d/4/A/ii", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s1332», "d/4/B", some 39⟩, rules := [{ kind := .duty, who := "district court", what := "decline jurisdiction if two-thirds plaintiffs and primary defendants are forum citizens", refs := [⟨UsLaw.Usc.T28.«s1332», "d/2", some 18⟩], quote := "shall decline to exercise jurisdiction under" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1332», "d/5", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s1332», "d/5/A", some 41⟩, rules := [{ kind := .exemption, who := "class action with State primary defendants", what := "exempt from paragraphs (2) through (4)", refs := [⟨UsLaw.Usc.T28.«s1332», "d/2", some 18⟩, ⟨UsLaw.Usc.T28.«s1332», "d/3", some 22⟩, ⟨UsLaw.Usc.T28.«s1332», "d/4", some 29⟩], quote := "shall not apply to any class" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1332», "d/5/B", some 42⟩, rules := [{ kind := .exemption, who := "class action with fewer than 100 members", what := "exempt from paragraphs (2) through (4)", refs := [⟨UsLaw.Usc.T28.«s1332», "d/2", some 18⟩, ⟨UsLaw.Usc.T28.«s1332», "d/3", some 22⟩, ⟨UsLaw.Usc.T28.«s1332», "d/4", some 29⟩], quote := "shall not apply to any class" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1332», "d/6", some 43⟩, rules := [{ kind := .effect, who := "class member claims", what := "aggregated to determine whether matter in controversy exceeds $5,000,000", amt := "> $5,000,000", quote := "claims of the individual class members" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1332», "d/7", some 44⟩, rules := [{ kind := .procedure, who := "district court", what := "determine citizenship of proposed plaintiff classes as of specified filing or service date", refs := [⟨UsLaw.Usc.T28.«s1332», "d/2", some 18⟩, ⟨UsLaw.Usc.T28.«s1332», "d/3", some 22⟩, ⟨UsLaw.Usc.T28.«s1332», "d/4", some 29⟩, ⟨UsLaw.Usc.T28.«s1332», "d/5", some 40⟩, ⟨UsLaw.Usc.T28.«s1332», "d/6", some 43⟩], quote := "shall be determined for purposes of" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1332», "d/8", some 45⟩, rules := [{ kind := .effect, who := "subsection (d)", what := "applies to class action before or after class certification order", quote := "shall apply to any class action" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1332», "d/9", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s1332», "d/9/A", some 47⟩, rules := [{ kind := .exemption, who := "class action solely involving covered security claim", what := "exempt from paragraph (2)", refs := [⟨UsLaw.Usc.T28.«s1332», "d/2", some 18⟩], quote := "Paragraph (2) shall not apply" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1332», "d/9/B", some 48⟩, rules := [{ kind := .exemption, who := "class action solely involving internal affairs or governance claim", what := "exempt from paragraph (2)", refs := [⟨UsLaw.Usc.T28.«s1332», "d/2", some 18⟩], quote := "Paragraph (2) shall not apply" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1332», "d/9/C", some 49⟩, rules := [{ kind := .exemption, who := "class action solely involving security rights, duties, or obligations claim", what := "exempt from paragraph (2)", refs := [⟨UsLaw.Usc.T28.«s1332», "d/2", some 18⟩], quote := "Paragraph (2) shall not apply" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1332», "d/10", some 50⟩, rules := [{ kind := .effect, who := "unincorporated association", what := "deemed citizen of principal place of business and organization State", refs := [⟨UsLaw.Usc.T28.«s1453», "", none⟩], quote := "shall be deemed to be a" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1332», "d/11/A", some 52⟩, rules := [{ kind := .effect, who := "mass action", what := "deemed class action removable under paragraphs (2) through (10)", refs := [⟨UsLaw.Usc.T28.«s1332», "d/2", some 18⟩, ⟨UsLaw.Usc.T28.«s1332», "d/3", some 22⟩, ⟨UsLaw.Usc.T28.«s1332», "d/4", some 29⟩, ⟨UsLaw.Usc.T28.«s1332», "d/5", some 40⟩, ⟨UsLaw.Usc.T28.«s1332», "d/6", some 43⟩, ⟨UsLaw.Usc.T28.«s1332», "d/7", some 44⟩, ⟨UsLaw.Usc.T28.«s1332», "d/8", some 45⟩, ⟨UsLaw.Usc.T28.«s1332», "d/9", some 46⟩, ⟨UsLaw.Usc.T28.«s1332», "d/10", some 50⟩, ⟨UsLaw.Usc.T28.«s1453», "", none⟩], quote := "deemed to be a class action" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1332», "d/11/B/i", some 54⟩, rules := [{ kind := .definition, who := "mass action", what := "civil action where monetary relief claims of 100+ persons tried jointly", refs := [⟨UsLaw.Usc.T28.«s1332», "a", some 0⟩], quote := "the term “mass action” means" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1332», "d/11/B/ii", some 55⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s1332», "d/11/B/ii/I", some 56⟩, rules := [{ kind := .exemption, who := "single-event local occurrence action", what := "excluded from definition of mass action", refs := [⟨UsLaw.Usc.T28.«s1332», "d/11/B/i", some 54⟩], quote := "shall not include any civil" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1332», "d/11/B/ii/II", some 57⟩, rules := [{ kind := .exemption, who := "action with claims joined on defendant motion", what := "excluded from definition of mass action", refs := [⟨UsLaw.Usc.T28.«s1332», "d/11/B/i", some 54⟩], quote := "shall not include any civil" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1332», "d/11/B/ii/III", some 58⟩, rules := [{ kind := .exemption, who := "public-claim action pursuant to State statute", what := "excluded from definition of mass action", refs := [⟨UsLaw.Usc.T28.«s1332», "d/11/B/i", some 54⟩], quote := "shall not include any civil" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1332», "d/11/B/ii/IV", some 59⟩, rules := [{ kind := .exemption, who := "action consolidated solely for pretrial proceedings", what := "excluded from definition of mass action", refs := [⟨UsLaw.Usc.T28.«s1332», "d/11/B/i", some 54⟩], quote := "shall not include any civil" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1332», "d/11/C/i", some 61⟩, rules := [{ kind := .prohibition, who := "court", what := "must not transfer removed action under section 1407 without majority request", exc := ["majority of plaintiffs request transfer"], refs := [⟨UsLaw.Usc.T28.«s1407», "", none⟩], quote := "shall not thereafter be transferred" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1332», "d/11/C/ii", some 62⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s1332», "d/11/C/ii/I", some 63⟩, rules := [{ kind := .exemption, who := "FRCP 23 certified case", what := "exempt from transfer limitation", refs := [⟨UsLaw.Usc.T28.«s1332», "d/11/C/i", some 61⟩], quote := "This subparagraph will not apply" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1332», "d/11/C/ii/II", some 64⟩, rules := [{ kind := .exemption, who := "action proposed to proceed under FRCP 23", what := "exempt from transfer limitation", refs := [⟨UsLaw.Usc.T28.«s1332», "d/11/C/i", some 61⟩], quote := "This subparagraph will not apply" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1332», "d/11/D", some 65⟩, rules := [{ kind := .effect, who := "limitations period on removed mass action claims", what := "deemed tolled while action is pending in Federal court", quote := "shall be deemed tolled during" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1332», "e", some 66⟩, rules := [{ kind := .definition, who := "States", what := "includes the Territories, District of Columbia, and Commonwealth of Puerto Rico", quote := "The word “States”, as used" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 52, some 54, some 55, some 56, some 57, some 58, some 59, some 61, some 62, some 63, some 64, some 65, some 66] }
-
-noncomputable def c_s1333 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1333»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1333», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s1333», "1", some 0⟩, rules := [{ kind := .power, who := "district courts", what := "exercise original, exclusive jurisdiction of civil admiralty or maritime cases", quote := "shall have original jurisdiction, exclusive" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1333», "2", some 1⟩, rules := [{ kind := .power, who := "district courts", what := "exercise original, exclusive jurisdiction of prize and prize condemnation proceedings", quote := "shall have original jurisdiction, exclusive" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s1334 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1334»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1334», "a", some 0⟩, rules := [{ kind := .power, who := "district courts", what := "exercise original and exclusive jurisdiction of all cases under title 11", exc := ["provided in subsection (b)"], refs := [⟨UsLaw.Usc.T28.«s1334», "b", some 1⟩], quote := "shall have original and exclusive" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1334», "b", some 1⟩, rules := [{ kind := .power, who := "district courts", what := "exercise original nonexclusive jurisdiction of civil proceedings under title 11", exc := ["provided in subsection (e)(2)"], refs := [⟨UsLaw.Usc.T28.«s1334», "e/2", some 8⟩], quote := "shall have original but not" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1334», "c/1", some 3⟩, rules := [{ kind := .permission, who := "district court", what := "abstain from hearing particular proceeding under or related to title 11", exc := ["case under chapter 15 of title 11"], quote := "nothing in this section prevents" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1334», "c/2", some 4⟩, rules := [{ kind := .duty, who := "district court", what := "abstain from hearing state law proceeding on timely party motion", cond := ["action can be timely adjudicated in State forum"], quote := "the district court shall abstain" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1334», "d", some 5⟩, rules := [{ kind := .effect, who := "decision to abstain or not abstain under subsection (c)", what := "not reviewable by appeal or otherwise", exc := ["decision not to abstain under subsection (c)(2)"], refs := [⟨UsLaw.Usc.T28.«s1334», "c", some 2⟩, ⟨UsLaw.Usc.T28.«s1334», "c/2", some 4⟩, ⟨UsLaw.Usc.T28.«s158», "d", some 22⟩, ⟨UsLaw.Usc.T28.«s1291», "", none⟩, ⟨UsLaw.Usc.T28.«s1292», "", none⟩], quote := "is not reviewable by appeal" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1334», "e", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s1334», "e/1", some 7⟩, rules := [{ kind := .power, who := "district court", what := "exercise exclusive jurisdiction of property of debtor and of estate", quote := "shall have exclusive jurisdiction" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1334», "e/2", some 8⟩, rules := [{ kind := .power, who := "district court", what := "exercise exclusive jurisdiction over claims involving construction of referenced disclosure provisions", refs := [⟨UsLaw.Usc.T11.«s327», "", none⟩], quote := "shall have exclusive jurisdiction" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s1335 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1335»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1335», "a", some 0⟩, rules := [{ kind := .power, who := "district courts", what := "exercise original jurisdiction of interpleader action", cond := ["property value exceeds $500", "conditions of paragraphs (1) and (2) met"], amt := ">= $500", refs := [⟨UsLaw.Usc.T28.«s1335», "a/1", some 1⟩, ⟨UsLaw.Usc.T28.«s1332», "a", some 0⟩, ⟨UsLaw.Usc.T28.«s1332», "d", some 12⟩], quote := "shall have original jurisdiction of any" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1335», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s1335», "b", some 2⟩, rules := [{ kind := .permission, who := "district courts", what := "entertain interpleader action where claims lack common origin or identity", quote := "Such an action may be entertained" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s1336 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1336»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1336», "a", some 0⟩, rules := [{ kind := .power, who := "district courts", what := "exercise jurisdiction to enforce, enjoin, or suspend STB orders", exc := ["otherwise provided by Act of Congress"], quote := "the district courts shall have" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1336», "b", some 1⟩, rules := [{ kind := .power, who := "referring court", what := "exercise exclusive jurisdiction over action concerning STB order arising from referral", quote := "shall have exclusive jurisdiction of" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1336», "c", some 2⟩, rules := [{ kind := .procedure, who := "plaintiff", what := "file action under subsection (b) within 90 days of STB order", when := "within 90 days from order final", refs := [⟨UsLaw.Usc.T28.«s1336», "b", some 1⟩], quote := "shall be filed within 90" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s1337 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1337»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1337», "a", some 0⟩, rules := [{ kind := .power, who := "district courts", what := "exercise original jurisdiction of civil action under commerce or antitrust statutes", cond := ["matter exceeds $10,000 for each receipt under referenced sections"], amt := "> $10,000", refs := [⟨UsLaw.Usc.T49.«s11706», "", none⟩, ⟨UsLaw.Usc.T49.«s14706», "", none⟩], quote := "shall have original jurisdiction of any" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1337», "b", some 1⟩, rules := [{ kind := .power, who := "district court", what := "deny or impose costs on plaintiff recovering less than $10,000", cond := ["plaintiff recovers less than $10,000"], exc := ["express statutory provision otherwise"], amt := "< $10,000", refs := [⟨UsLaw.Usc.T49.«s11706», "", none⟩, ⟨UsLaw.Usc.T49.«s14706», "", none⟩], quote := "may deny costs to the plaintiff" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1337», "c", some 2⟩, rules := [{ kind := .prohibition, who := "district courts", what := "must not exercise jurisdiction under this section within CIT exclusive jurisdiction", quote := "shall not have jurisdiction under" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s1338 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1338»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1338», "a", some 0⟩, rules := [{ kind := .power, who := "district courts", what := "exercise original jurisdiction of actions relating to patents, PVP, copyrights, trademarks", quote := "shall have original jurisdiction of any" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1338», "b", some 1⟩, rules := [{ kind := .power, who := "district courts", what := "exercise original jurisdiction of unfair competition claim joined with IP claim", quote := "shall have original jurisdiction of any" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1338», "c", some 2⟩, rules := [{ kind := .effect, who := "subsections (a) and (b)", what := "apply to mask works and designs as they apply to copyrights", refs := [⟨UsLaw.Usc.T28.«s1338», "a", some 0⟩, ⟨UsLaw.Usc.T28.«s1338», "b", some 1⟩], quote := "Subsections (a) and (b) apply" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s1339 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1339»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1339», "", none⟩, rules := [{ kind := .power, who := "district courts", what := "exercise original jurisdiction of actions relating to the postal service", quote := "shall have original jurisdiction of any" }] }],
-    worded := [none] }
-
-noncomputable def c_s1340 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1340»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1340», "", none⟩, rules := [{ kind := .power, who := "district courts", what := "exercise original jurisdiction of actions under internal revenue or customs laws", exc := ["matter within jurisdiction of Court of International Trade"], quote := "shall have original jurisdiction of any" }] }],
-    worded := [none] }
-
-noncomputable def c_s1341 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1341»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1341», "", none⟩, rules := [{ kind := .prohibition, who := "district courts", what := "must not enjoin, suspend or restrain State tax assessment, levy or collection", cond := ["plain, speedy and efficient remedy in State courts"], quote := "shall not enjoin, suspend or" }] }],
-    worded := [none] }
-
-noncomputable def c_s1342 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1342»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1342», "", none⟩, rules := [{ kind := .prohibition, who := "district courts", what := "must not enjoin, suspend or restrain public utility rate orders", cond := ["conditions in paragraphs (1) through (4) are met"], refs := [⟨UsLaw.Usc.T28.«s1342», "1", some 0⟩, ⟨UsLaw.Usc.T28.«s1342», "2", some 1⟩, ⟨UsLaw.Usc.T28.«s1342», "3", some 2⟩, ⟨UsLaw.Usc.T28.«s1342», "4", some 3⟩], quote := "shall not enjoin, suspend or" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1342», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s1342», "2", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s1342», "3", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s1342», "4", some 3⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s1343 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1343»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1343», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s1343», "a/1", some 1⟩, rules := [{ kind := .power, who := "district courts", what := "exercise original jurisdiction of action to recover damages for conspiracy injury", quote := "shall have original jurisdiction of any" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1343», "a/2", some 2⟩, rules := [{ kind := .power, who := "district courts", what := "exercise original jurisdiction of action to recover damages for failure to prevent", quote := "shall have original jurisdiction of any" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1343», "a/3", some 3⟩, rules := [{ kind := .power, who := "district courts", what := "exercise original jurisdiction of action to redress deprivation of civil rights", quote := "shall have original jurisdiction of any" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1343», "a/4", some 4⟩, rules := [{ kind := .power, who := "district courts", what := "exercise original jurisdiction of action to recover damages or secure civil rights", quote := "shall have original jurisdiction of any" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1343», "b", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s1343», "b/1", some 6⟩, rules := [{ kind := .effect, who := "District of Columbia", what := "considered to be a State for purposes of this section", quote := "shall be considered to be a" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1343», "b/2", some 7⟩, rules := [{ kind := .effect, who := "Act of Congress exclusively for DC", what := "considered to be a statute of the District of Columbia", quote := "shall be considered to be a" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s1344 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1344»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1344», "", none⟩, rules := [{ kind := .power, who := "district courts", what := "exercise original jurisdiction of action to recover possession of office", exc := ["elector, Senator, Representative, delegate, or state legislator"], quote := "shall have original jurisdiction of any" }] }],
-    worded := [none] }
-
-noncomputable def c_s1345 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1345»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1345», "", none⟩, rules := [{ kind := .power, who := "district courts", what := "exercise original jurisdiction of civil actions commenced by United States", exc := ["otherwise provided by Act of Congress"], quote := "shall have original jurisdiction of all" }] }],
-    worded := [none] }
-
-noncomputable def c_s1346 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1346»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1346», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s1346», "a/1", some 1⟩, rules := [{ kind := .power, who := "district courts", what := "hear actions against United States for recovery of internal-revenue tax", quote := "shall have original jurisdiction, concurrent with" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1346», "a/2", some 2⟩, rules := [{ kind := .power, who := "district courts", what := "hear non-tort claims against United States not exceeding $10,000", exc := ["subject to 41 USC 7104b1 and 7107a1"], amt := "<= $10,000", quote := "Any other civil action or claim" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1346», "b/1", some 4⟩, rules := [{ kind := .power, who := "district courts", what := "hear tort claims for money damages against United States", when := "accruing on and after January 1, 1945", quote := "shall have exclusive jurisdiction of civil" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1346», "b/2", some 5⟩, rules := [{ kind := .prohibition, who := "person convicted of a felony", what := "bring civil action for mental/emotional injury without physical injury", cond := ["incarcerated while awaiting sentencing or serving sentence"], quote := "No person convicted of a felony" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1346», "c", some 6⟩, rules := [{ kind := .effect, who := "jurisdiction conferred by this section", what := "includes jurisdiction of set-offs and counterclaims by United States", quote := "jurisdiction conferred by this section includes" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1346», "d", some 7⟩, rules := [{ kind := .prohibition, who := "district courts", what := "exercise jurisdiction under this section of pension claims", quote := "shall not have jurisdiction under this" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1346», "e", some 8⟩, rules := [{ kind := .power, who := "district courts", what := "hear specified tax actions against United States", quote := "shall have original jurisdiction of any" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1346», "f", some 9⟩, rules := [{ kind := .power, who := "district courts", what := "hear quiet title actions against United States under section 2409a", refs := [⟨UsLaw.Usc.T28.«s2409a», "", none⟩], quote := "shall have exclusive original jurisdiction of" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1346», "g", some 10⟩, rules := [{ kind := .power, who := "district courts of the United States", what := "hear civil actions by covered employee under 3 USC ch 5", quote := "shall have exclusive jurisdiction over any" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s1347 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1347»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1347», "", none⟩, rules := [{ kind := .power, who := "district courts", what := "hear partition action where United States is tenant in common", quote := "shall have original jurisdiction of any" }] }],
-    worded := [none] }
-
-noncomputable def c_s1348 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1348»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1348», "", none⟩, rules := [{ kind := .power, who := "district courts", what := "hear actions involving national banking associations and comptroller injunctions", quote := "shall have original jurisdiction of any" }] }],
-    worded := [none] }
-
-noncomputable def c_s1349 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1349»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1349», "", none⟩, rules := [{ kind := .prohibition, who := "district courts", what := "hear actions against federally-chartered corporation based solely on incorporation", exc := ["United States owns more than half capital stock"], quote := "shall not have jurisdiction of any" }] }],
-    worded := [none] }
-
-noncomputable def c_s1350 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1350»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1350», "", none⟩, rules := [{ kind := .power, who := "district courts", what := "hear tort actions by aliens violating international law or treaties", quote := "shall have original jurisdiction of any" }] }],
-    worded := [none] }
-
-noncomputable def c_s1351 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1351»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1351», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s1351», "1", some 0⟩, rules := [{ kind := .power, who := "district courts", what := "hear civil actions against consuls or vice consuls of foreign states", scope := "exclusive of State courts", quote := "original jurisdiction, exclusive of the courts" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1351», "2", some 1⟩, rules := [{ kind := .power, who := "district courts", what := "hear civil actions against mission members or their families", scope := "exclusive of State courts", quote := "original jurisdiction, exclusive of the courts" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s1352 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1352»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1352», "", none⟩, rules := [{ kind := .power, who := "district courts", what := "hear actions on bonds executed under federal law", exc := ["within jurisdiction of Court of International Trade"], quote := "shall have original jurisdiction, concurrent with" }] }],
-    worded := [none] }
-
-noncomputable def c_s1353 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1353»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1353», "", none⟩, rules := [{ kind := .power, who := "district courts", what := "hear actions involving Indian allotment of land under federal law", exc := ["lands held on or before December 21, 1911"], quote := "shall have original jurisdiction of any" }] }],
-    worded := [none] }
-
-noncomputable def c_s1354 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1354»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1354», "", none⟩, rules := [{ kind := .power, who := "district courts", what := "hear land grant actions between citizens of same state", quote := "shall have original jurisdiction of actions" }] }],
-    worded := [none] }
-
-noncomputable def c_s1355 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1355»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1355», "a", some 0⟩, rules := [{ kind := .power, who := "district courts", what := "hear actions for recovery/enforcement of federal fine, penalty, or forfeiture", exc := ["within jurisdiction of Court of International Trade"], scope := "exclusive of State courts", quote := "shall have original jurisdiction, exclusive of" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1355», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s1355», "b/1/A", some 3⟩, rules := [{ kind := .permission, who := "plaintiff", what := "bring forfeiture action where acts or omissions occurred", quote := "district in which any of the acts" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1355», "b/1/B", some 4⟩, rules := [{ kind := .permission, who := "plaintiff", what := "bring forfeiture action in district where venue is specifically provided", quote := "any other district where venue for" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1355», "b/2", some 5⟩, rules := [{ kind := .permission, who := "plaintiff", what := "bring foreign forfeiture action under paragraph 1 or in D.C.", cond := ["property is located in or seized by foreign country"], quote := "action or proceeding for forfeiture may" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1355», "c", some 6⟩, rules := [{ kind := .effect, who := "court", what := "retains jurisdiction on appeal despite removal of forfeited property", quote := "removal of the property by the prevailing" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1355», "d", some 7⟩, rules := [{ kind := .power, who := "court", what := "issue extraterritorial process to bring forfeiture property before court", quote := "may issue and cause to be served" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s1356 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1356»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1356», "", none⟩, rules := [{ kind := .power, who := "district courts", what := "hear non-admiralty federal seizures on land or waters", exc := ["within jurisdiction of Court of International Trade"], scope := "exclusive of State courts", quote := "shall have original jurisdiction, exclusive of" }] }],
-    worded := [none] }
-
-noncomputable def c_s1357 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1357»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1357», "", none⟩, rules := [{ kind := .power, who := "district courts", what := "hear revenue officer protection and voting rights damages suits", quote := "shall have original jurisdiction of any" }] }],
-    worded := [none] }
-
-noncomputable def c_s1358 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1358»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1358», "", none⟩, rules := [{ kind := .power, who := "district courts", what := "hear proceedings to condemn real estate for United States use", quote := "shall have original jurisdiction of all" }] }],
-    worded := [none] }
-
-noncomputable def c_s1359 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1359»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1359», "", none⟩, rules := [{ kind := .prohibition, who := "district court", what := "exercise jurisdiction where party improperly or collusively made or joined", quote := "shall not have jurisdiction of a" }] }],
-    worded := [none] }
-
-noncomputable def c_s1360 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1360»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1360», "a", some 0⟩, rules := [{ kind := .power, who := "listed States", what := "exercise jurisdiction over civil causes of action involving Indians", quote := "shall have jurisdiction over civil causes" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1360», "b", some 1⟩, rules := [{ kind := .prohibition, who := "listed States", what := "alienate, encumber, tax, or probate trust property under this section", quote := "Nothing in this section shall authorize" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1360», "c", some 2⟩, rules := [{ kind := .effect, who := "tribal ordinance or custom", what := "given full force and effect in civil actions", cond := ["not inconsistent with applicable State civil law"], quote := "be given full force and effect" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s1361 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1361»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1361», "", none⟩, rules := [{ kind := .power, who := "district courts", what := "hear mandamus action compelling federal officer or employee duty", quote := "shall have original jurisdiction of any" }] }],
-    worded := [none] }
-
-noncomputable def c_s1362 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1362»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1362», "", none⟩, rules := [{ kind := .power, who := "district courts", what := "hear federal question actions brought by recognized Indian tribes", quote := "shall have original jurisdiction of all" }] }],
-    worded := [none] }
-
-noncomputable def c_s1363 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1363»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1363», "", none⟩, rules := [{ kind := .power, who := "district courts", what := "hear actions brought for protection of jurors' employment", quote := "shall have original jurisdiction of any" }] }],
-    worded := [none] }
-
-noncomputable def c_s1364 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1364»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1364», "a", some 0⟩, rules := [{ kind := .power, who := "district courts", what := "hear direct actions against insurers of diplomatic mission members", scope := "exclusive jurisdiction", quote := "shall have original and exclusive jurisdiction" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1364», "b", some 1⟩, rules := [{ kind := .procedure, who := "district court", what := "try direct action without jury subject to specified defense restrictions", quote := "shall be tried without a jury" }] }],
+      { loc := ⟨UsLaw.Usc.T28.«s1931», "a", some 0⟩, rules := [{ kind := .duty, who := "clerk of court", what := "deposit $190 of fee or judgment costs into special fund", amt := "$190", quote := "$190 shall be deposited into" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1931», "b", some 1⟩, rules := [{ kind := .duty, who := "clerk of court", what := "deposit fee or costs under $250 up to $190 into fund", cond := ["court authorizes fee or costs under $250"], amt := "up to $190", quote := "entire fee or amount, up to" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s1365 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1365»,
+noncomputable def c_s1932 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s1932»,
     items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1365», "a", some 0⟩, rules := [{ kind := .power, who := "United States District Court for the District of Columbia", what := "hear Senate civil actions to enforce subpenas or orders", exc := ["issued to federal executive branch officer in official capacity"], quote := "shall have original jurisdiction, without regard" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1365», "b", some 1⟩, rules := [{ kind := .duty, who := "district court", what := "issue compliance order upon application by Senate or authorized committee", quote := "the district court shall issue an" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1365», "d", some 3⟩, rules := [{ kind := .permission, who := "Senate", what := "be represented in action by designated attorneys", quote := "may be represented in such action" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1365», "e", some 4⟩, rules := [{ kind := .prohibition, who := "Senate", what := "authorize civil action pursuant to 1928 Standing Order", quote := "may not be authorized pursuant to" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1365», "f", some 5⟩, rules := [{ kind := .definition, who := "committee", what := "standing, select, or special committees of Senate", quote := "the term “committee” includes standing" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5] }
+      { loc := ⟨UsLaw.Usc.T28.«s1932», "", none⟩, rules := [{ kind := .duty, who := "Judicial Conference of the United States", what := "prescribe fees and costs charged by Judicial Panel on Multidistrict Litigation", quote := "Judicial Conference of the United States" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1932», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T28.«s1932», "2", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T28.«s1932», "3", some 2⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2] }
 
-noncomputable def c_s1366 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1366»,
+noncomputable def c_s1961 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s1961»,
     items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1366», "", none⟩, rules := [{ kind := .definition, who := "references to laws of the United States or Acts of Congress", what := "excludes laws applicable exclusively to District of Columbia", scope := "this chapter", quote := "do not include laws applicable exclusively" }] }],
+      { loc := ⟨UsLaw.Usc.T28.«s1961», "a", some 0⟩, rules := [{ kind := .right, who := "judgment creditor", what := "interest allowed on money judgment in civil case", scope := "district court", quote := "Interest shall be allowed on any" },
+        { kind := .permission, who := "marshal", what := "levy execution for interest", cond := ["State law permits execution for interest"], scope := "district court", quote := "Execution therefor may be levied by" },
+        { kind := .effect, who := "judgment creditor", what := "interest calculated from judgment date at 1-year Treasury yield", scope := "district court", quote := "Such interest shall be calculated from" },
+        { kind := .duty, who := "Director of the Administrative Office of the United States Courts", what := "distribute notice of interest rate and changes to Federal judges", quote := "The Director of the Administrative Office" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1961», "b", some 1⟩, rules := [{ kind := .effect, who := "judgment creditor", what := "interest computed daily to payment and compounded annually", refs := [⟨UsLaw.Usc.T28.«s1961», "a", some 0⟩], quote := "Interest shall be computed daily to" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1961», "c/1", some 3⟩, rules := [{ kind := .exemption, who := "internal revenue tax case judgment", what := "this section does not apply", quote := "This section shall not apply in" },
+        { kind := .effect, who := "internal revenue tax case judgment", what := "interest allowed at Internal Revenue Code section 6621 rate", refs := [⟨UsLaw.Usc.T26.«s6621», "", none⟩], quote := "Interest shall be allowed in such" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1961», "c/2", some 4⟩, rules := [{ kind := .right, who := "judgment creditor", what := "interest allowed against US at subsections (a) and (b) rate", exc := ["paragraph (1) applies"], scope := "Court of Appeals for Federal Circuit", refs := [⟨UsLaw.Usc.T28.«s1961», "a", some 0⟩, ⟨UsLaw.Usc.T28.«s1961», "b", some 1⟩, ⟨UsLaw.Usc.T28.«s1961», "c/1", some 3⟩], quote := "interest shall be allowed on all" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1961», "c/3", some 5⟩, rules := [{ kind := .effect, who := "judgment creditor", what := "interest on Court of Federal Claims judgments allowed only by law", refs := [⟨UsLaw.Usc.T28.«s1961», "c/1", some 3⟩], quote := "Interest shall be allowed, computed, and" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s1961», "c/4", some 6⟩, rules := [{ kind := .effect, who := "judgment creditor", what := "interest on unspecified courts unaffected", quote := "This section shall not be construed" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s1962 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s1962»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s1962», "", none⟩, rules := [{ kind := .effect, who := "district court judgment", what := "lien on State property same as State court judgment", exc := ["judgment entered in favor of United States"], quote := "Every judgment rendered by a district" },
+        { kind := .effect, who := "State law recording requirement", what := "applies to US court judgment only if State law conforms", exc := ["judgment entered in favor of United States"], quote := "such requirements shall apply only if" }] }],
     worded := [none] }
 
-noncomputable def c_s1367 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1367»,
+noncomputable def c_s1963 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s1963»,
     items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1367», "a", some 0⟩, rules := [{ kind := .power, who := "district courts", what := "exercise supplemental jurisdiction over related claims forming same controversy", exc := ["provided in subsections b and c or federal statute"], quote := "shall have supplemental jurisdiction over all" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1367», "b", some 1⟩, rules := [{ kind := .prohibition, who := "district courts", what := "exercise supplemental jurisdiction over specified non-diverse party claims", cond := ["original jurisdiction founded solely on section 1332", "inconsistent with section 1332"], refs := [⟨UsLaw.Usc.T28.«s1332», "", none⟩], quote := "shall not have supplemental jurisdiction under" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1367», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s1367», "c/1", some 3⟩, rules := [{ kind := .power, who := "district courts", what := "decline supplemental jurisdiction", cond := ["claim raises novel or complex State law issue"], quote := "decline to exercise supplemental jurisdiction" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1367», "c/2", some 4⟩, rules := [{ kind := .power, who := "district courts", what := "decline supplemental jurisdiction", cond := ["claim substantially predominates over original jurisdiction claims"], quote := "claim substantially predominates over the claim" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1367», "c/3", some 5⟩, rules := [{ kind := .power, who := "district courts", what := "decline supplemental jurisdiction", cond := ["district court dismissed all original jurisdiction claims"], quote := "has dismissed all claims over which" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1367», "c/4", some 6⟩, rules := [{ kind := .power, who := "district courts", what := "decline supplemental jurisdiction", cond := ["other compelling reasons exist in exceptional circumstances"], quote := "exceptional circumstances, there are other compelling" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1367», "d", some 7⟩, rules := [{ kind := .effect, who := "period of limitations", what := "tolled during pendency and for 30 days after dismissal", exc := ["State law provides longer tolling period"], quote := "shall be tolled while the claim" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1367», "e", some 8⟩, rules := [{ kind := .definition, who := "State", what := "District of Columbia, Puerto Rico, and any US territory/possession", scope := "this section", quote := "the term “State” includes the" }] }],
+      { loc := ⟨UsLaw.Usc.T28.«s1963», "", none⟩, rules := [{ kind := .permission, who := "judgment creditor", what := "register judgment in other district by filing certified copy", cond := ["judgment final or ordered for good cause"], quote := "may be registered by filing a" },
+        { kind := .permission, who := "United States", what := "register judgment anytime after entry", cond := ["judgment entered in favor of United States"], quote := "entered in favor of the United" },
+        { kind := .effect, who := "registered judgment", what := "same effect as judgment of district court where registered", quote := "A judgment so registered shall have" },
+        { kind := .permission, who := "judgment creditor", what := "register certified copy of satisfaction where judgment is lien", quote := "A certified copy of the satisfaction" },
+        { kind := .effect, who := "registration procedure", what := "procedure is in addition to other legal enforcement procedures", quote := "The procedure prescribed under this section" }] }],
+    worded := [none] }
+
+noncomputable def c_s1964 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s1964»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s1964», "", none⟩, rules := [{ kind := .duty, who := "litigant", what := "comply with State notice rules for constructive real property notice", cond := ["State law conforms for US district court actions"], scope := "United States district court", quote := "those requirements of the State law" }] }],
+    worded := [none] }
+
+noncomputable def c_s2 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2», "", none⟩, rules := [{ kind := .duty, who := "Supreme Court", what := "hold term commencing first Monday in October", when := "first Monday in October", scope := "seat of government", quote := "hold at the seat of" }] }],
+    worded := [none] }
+
+noncomputable def c_s2001 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2001»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2001», "a", some 0⟩, rules := [{ kind := .procedure, who := "court of the United States", what := "sell realty at public sale as court directs", exc := ["court orders otherwise under this section"], quote := "Any realty or interest therein sold" },
+        { kind := .procedure, who := "receiver appointed by district court", what := "sell property at public sale where receiver first appointed", exc := ["court orders sale in ancillary district"], quote := "Property in the possession of a" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2001», "b", some 1⟩, rules := [{ kind := .power, who := "court", what := "order private sale of realty after hearing and appraisal", cond := ["best interests of estate will be conserved"], quote := "the court may order the sale" },
+        { kind := .duty, who := "court", what := "appoint three disinterested appraisers before confirming private sale", quote := "the court shall appoint three disinterested" },
+        { kind := .prohibition, who := "court", what := "confirm private sale at under two-thirds appraised value", amt := ">= 2/3 appraised value", quote := "No private sale shall be confirmed" },
+        { kind := .duty, who := "court", what := "publish private sale terms at least ten days before confirmation", when := ">= 10 days before confirmation", quote := "the terms thereof shall be published" },
+        { kind := .prohibition, who := "court", what := "confirm private sale if guaranteed offer is 10 percent higher", amt := ">= 10 percent increase", quote := "The private sale shall not be" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2001», "c", some 2⟩, rules := [{ kind := .exemption, who := "bank receivership and Title 11 sales", what := "section does not apply", quote := "This section shall not apply to" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s2002 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2002»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2002», "", none⟩, rules := [{ kind := .prohibition, who := "court of the United States", what := "sell realty publicly without published four weeks' notice", exc := ["Title 11 sale or bank receivership"], when := ">= 4 weeks prior to sale", quote := "A public sale of realty or" },
+        { kind := .power, who := "court", what := "direct notice publication in specified counties, states, or newspapers", quote := "as the court directs. The notice" }] }],
+    worded := [none] }
+
+noncomputable def c_s2003 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2003»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2003», "", none⟩, rules := [{ kind := .procedure, who := "succeeding marshal", what := "receive like process and proceed after prior marshal incapacity", cond := ["marshal dies, removed, or commission expires"], quote := "like process shall issue to the" },
+        { kind := .power, who := "court", what := "order succeeding marshal to execute deed upon payment", cond := ["marshal incapacitated after sale and before deed"], quote := "order the succeeding marshal to perfect" }] }],
+    worded := [none] }
+
+noncomputable def c_s2004 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2004»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2004», "", none⟩, rules := [{ kind := .procedure, who := "court of the United States", what := "sell personalty in accordance with section 2001", exc := ["court orders otherwise", "Title 11 or bank receivership"], refs := [⟨UsLaw.Usc.T28.«s2001», "", none⟩], quote := "Any personalty sold under any order" }] }],
+    worded := [none] }
+
+noncomputable def c_s2005 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2005»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2005», "", none⟩, rules := [{ kind := .procedure, who := "United States marshal", what := "summon appraisers for execution goods if State law requires", quote := "goods taken under execution issued from" },
+        { kind := .permission, who := "United States marshal", what := "sell goods without appraisal if appraisers fail to attend", quote := "the marshal may sell the goods" },
+        { kind := .right, who := "appraiser", what := "receive appraisal fees allowed under State law", quote := "Appraisers attending and performing their duties" }] }],
+    worded := [none] }
+
+noncomputable def c_s2006 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2006»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2006», "", none⟩, rules := [{ kind := .prohibition, who := "judgment creditor", what := "issue execution against revenue officer if court certifies", refs := [⟨UsLaw.Usc.T28.«s2006», "1", some 0⟩, ⟨UsLaw.Usc.T28.«s2006», "2", some 1⟩], quote := "Execution shall not issue against a" },
+        { kind := .duty, who := "Treasury", what := "pay judgment against revenue officer upon certification from proper appropriation", refs := [⟨UsLaw.Usc.T28.«s2006», "1", some 0⟩, ⟨UsLaw.Usc.T28.«s2006», "2", some 1⟩], quote := "When such certificate has been issued" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2006», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T28.«s2006», "2", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s2007 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2007»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2007», "a", some 0⟩, rules := [{ kind := .prohibition, who := "court of the United States", what := "imprison person for debt if State abolished imprisonment", quote := "A person shall not be imprisoned" },
+        { kind := .effect, who := "writ of execution", what := "State debt imprisonment restrictions apply to US court process", quote := "All modifications, conditions, and restrictions upon" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2007», "b", some 1⟩, rules := [{ kind := .right, who := "person imprisoned in civil action", what := "same jail privileges and discharge rules as State prisoners", quote := "Any person arrested or imprisoned in" },
+        { kind := .procedure, who := "United States magistrate judge", what := "conduct civil debt discharge proceedings", quote := "Any proceedings for discharge shall be" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s2041 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2041»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2041», "", none⟩, rules := [{ kind := .duty, who := "court of the United States officer", what := "deposit moneys with Treasurer of US or designated depositary", quote := "All moneys paid into any court" },
+        { kind := .permission, who := "court of the United States", what := "deliver money to rightful owners upon agreed security", quote := "This section shall not prevent the" }] }],
+    worded := [none] }
+
+noncomputable def c_s2042 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2042»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2042», "", none⟩, rules := [{ kind := .prohibition, who := "court", what := "withdraw deposited money except by court order", refs := [⟨UsLaw.Usc.T28.«s2041», "", none⟩], quote := "" },
+        { kind := .duty, who := "court", what := "deposit unclaimed money into Treasury after five years", cond := ["right adjudicated or undisputed", "unclaimed >= 5 years"], refs := [⟨UsLaw.Usc.T28.«s2041», "", none⟩], quote := "such court shall cause such money" },
+        { kind := .right, who := "claimant", what := "obtain order directing payment of deposited money upon petition", quote := "Any claimant entitled to any such" }] }],
+    worded := [none] }
+
+noncomputable def c_s2043 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2043»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2043», "", none⟩, rules := [{ kind := .duty, who := "clerk of the United States courts", what := "deposit collected public moneys into Treasury checking account", exc := ["public moneys deposited under section 2041"], refs := [⟨UsLaw.Usc.T28.«s2041», "", none⟩], quote := "each clerk of the United States" },
+        { kind := .duty, who := "clerk of the United States courts", what := "deposit earned public moneys in Treasury at period end", quote := "At the end of each accounting" }] }],
+    worded := [none] }
+
+noncomputable def c_s2044 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2044»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2044», "", none⟩, rules := [{ kind := .duty, who := "court", what := "order appearance bail bond money applied to defendant's penalties", cond := ["motion of United States attorney"], exc := ["third party surety"], quote := "the court shall order any money" },
+        { kind := .prohibition, who := "court", what := "release bond money after guilt determination before sentencing", exc := ["penalty inapplicable or undue hardship shown", "third party surety"], quote := "The court shall not release any" }] }],
+    worded := [none] }
+
+noncomputable def c_s2045 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2045»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2045», "a", some 0⟩, rules := [{ kind := .power, who := "Director of the Administrative Office of the United States Courts", what := "request Secretary of the Treasury invest section 2041 funds", refs := [⟨UsLaw.Usc.T28.«s2041», "", none⟩, ⟨UsLaw.Usc.T28.«s2045», "b", some 1⟩], quote := "may request the Secretary of the" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2045», "b", some 1⟩, rules := [{ kind := .power, who := "Director of the Administrative Office of the United States Courts", what := "designate court clerk to exercise subsection (a) authority", refs := [⟨UsLaw.Usc.T28.«s610», "", none⟩, ⟨UsLaw.Usc.T28.«s2045», "a", some 0⟩], quote := "The Director may designate the clerk" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s2071 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2071»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2071», "a", some 0⟩, rules := [{ kind := .power, who := "Supreme Court and federal courts", what := "prescribe rules for conduct of business", refs := [⟨UsLaw.Usc.T28.«s2072», "", none⟩], quote := "may from time to time prescribe" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2071», "b", some 1⟩, rules := [{ kind := .procedure, who := "federal court other than Supreme Court", what := "give public notice and comment opportunity before prescribing rules", refs := [⟨UsLaw.Usc.T28.«s2071», "a", some 0⟩], quote := "shall be prescribed only after giving" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2071», "c/1", some 3⟩, rules := [{ kind := .effect, who := "district court rule", what := "remains in effect unless modified by circuit judicial council", refs := [⟨UsLaw.Usc.T28.«s2071», "a", some 0⟩], quote := "shall remain in effect unless modified" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2071», "c/2", some 4⟩, rules := [{ kind := .effect, who := "non-district court rule", what := "remains in effect unless modified by Judicial Conference", refs := [⟨UsLaw.Usc.T28.«s2071», "a", some 0⟩], quote := "shall remain in effect unless modified or abrogated by the Judicial Conference" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2071», "d", some 5⟩, rules := [{ kind := .duty, who := "district court", what := "furnish copies of prescribed rules to judicial council", refs := [⟨UsLaw.Usc.T28.«s2071», "a", some 0⟩], quote := "Copies of rules prescribed under subsection" },
+        { kind := .duty, who := "federal court other than Supreme Court", what := "furnish copies of rules to Director and public", refs := [⟨UsLaw.Usc.T28.«s2071», "a", some 0⟩], quote := "copies of all rules prescribed by" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2071», "e", some 6⟩, rules := [{ kind := .power, who := "prescribing court", what := "proceed without prior notice if immediate need, then promptly notice", quote := "If the prescribing court determines that" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2071», "f", some 7⟩, rules := [{ kind := .prohibition, who := "district court", what := "prescribe rules other than under this section", quote := "No rule may be prescribed by" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s2072 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2072»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2072», "a", some 0⟩, rules := [{ kind := .power, who := "Supreme Court", what := "prescribe rules of practice, procedure, and evidence", scope := "district courts and courts of appeals", quote := "The Supreme Court shall have the" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2072», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Supreme Court", what := "prescribe rules abridging, enlarging, or modifying substantive rights", quote := "Such rules shall not abridge, enlarge" },
+        { kind := .effect, who := "conflicting law", what := "of no force or effect after rules take effect", quote := "All laws in conflict with such" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2072», "c", some 2⟩, rules := [{ kind := .power, who := "Supreme Court", what := "define when district court ruling is final for appeal", refs := [⟨UsLaw.Usc.T28.«s1291», "", none⟩], quote := "Such rules may define when a" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s2073 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2073»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2073», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Judicial Conference", what := "prescribe and publish procedures for proposing rules under section", quote := "The Judicial Conference shall prescribe and" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2073», "a/2", some 2⟩, rules := [{ kind := .power, who := "Judicial Conference", what := "authorize committees to recommend rules under sections 2072 and 2075", refs := [⟨UsLaw.Usc.T28.«s2072», "", none⟩, ⟨UsLaw.Usc.T28.«s2075», "", none⟩], quote := "The Judicial Conference may authorize the" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2073», "b", some 3⟩, rules := [{ kind := .duty, who := "Judicial Conference", what := "authorize standing committee on rules of practice and procedure", refs := [⟨UsLaw.Usc.T28.«s2073», "a", some 0⟩, ⟨UsLaw.Usc.T28.«s2073», "a/2", some 2⟩], quote := "The Judicial Conference shall authorize the appointment" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2073», "c/1", some 5⟩, rules := [{ kind := .duty, who := "rule committee", what := "hold open meetings and maintain public minutes", exc := ["closed session determined in public interest"], quote := "Each meeting for the transaction of" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2073», "c/2", some 6⟩, rules := [{ kind := .duty, who := "rule committee", what := "precede meetings by sufficient public notice", quote := "shall be preceded by sufficient notice" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2073», "d", some 7⟩, rules := [{ kind := .duty, who := "recommending body", what := "provide proposed rule, explanatory note, and written report", refs := [⟨UsLaw.Usc.T28.«s2072», "", none⟩, ⟨UsLaw.Usc.T28.«s2075», "", none⟩], quote := "the body making that recommendation shall" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2073», "e", some 8⟩, rules := [{ kind := .effect, who := "prescribed rule", what := "not invalidated by failure to comply with section", refs := [⟨UsLaw.Usc.T28.«s2072», "", none⟩, ⟨UsLaw.Usc.T28.«s2075», "", none⟩], quote := "Failure to comply with this section" }] }],
+    worded := [some 1, some 2, some 3, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s2074 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2074»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2074», "a", some 0⟩, rules := [{ kind := .duty, who := "Supreme Court", what := "transmit proposed rule to Congress by May 1", when := "<= May 1 of effective year", refs := [⟨UsLaw.Usc.T28.«s2072», "", none⟩], quote := "The Supreme Court shall transmit to" },
+        { kind := .effect, who := "proposed rule", what := "takes effect no earlier than December 1 of year", when := ">= December 1 of transmission year", quote := "Such rule shall take effect no" },
+        { kind := .power, who := "Supreme Court", what := "fix extent rule applies to pending proceedings", exc := ["pending court finds infeasible or unjust"], quote := "The Supreme Court may fix the" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2074», "b", some 1⟩, rules := [{ kind := .effect, who := "privilege rule", what := "no effect unless approved by Act of Congress", quote := "Any such rule creating, abolishing," }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s2075 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2075»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2075», "", none⟩, rules := [{ kind := .power, who := "Supreme Court", what := "prescribe bankruptcy practice and procedure rules by general rules", scope := "Title 11 cases", quote := "The Supreme Court shall have the" },
+        { kind := .prohibition, who := "Supreme Court", what := "abridge, enlarge, or modify substantive rights by bankruptcy rules", quote := "Such rules shall not abridge, enlarge," },
+        { kind := .duty, who := "Supreme Court", what := "transmit proposed bankruptcy rule to Congress by May 1", when := "<= May 1 of effective year", quote := "The Supreme Court shall transmit to Congress" },
+        { kind := .effect, who := "bankruptcy rule", what := "takes effect no earlier than December 1 of transmission", when := ">= December 1 of transmission year", quote := "The rule shall take effect no" },
+        { kind := .duty, who := "Supreme Court", what := "prescribe form for statement required under section 707(b)(2)(C)", refs := [⟨UsLaw.Usc.T11.«s707», "b/2/C", some 30⟩], quote := "The bankruptcy rules promulgated under this" }] }],
+    worded := [none] }
+
+noncomputable def c_s2077 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2077»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2077», "a", some 0⟩, rules := [{ kind := .duty, who := "court of appeals", what := "publish and print necessary copies of court business rules", quote := "The rules for the conduct of" },
+        { kind := .duty, who := "Judicial Conference", what := "prescribe fees for sales of rule copies", refs := [⟨UsLaw.Usc.T28.«s1913», "", none⟩], quote := "The Judicial Conference shall prescribe the" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2077», "b", some 1⟩, rules := [{ kind := .duty, who := "court prescribing rules", what := "appoint advisory committee on rules and internal procedures", refs := [⟨UsLaw.Usc.T28.«s2071», "", none⟩], quote := "Each court, except the Supreme Court" },
+        { kind := .duty, who := "advisory committee", what := "make recommendations to court concerning rules and procedures", quote := "The advisory committee shall make recommendations" },
+        { kind := .permission, who := "Director of the Administrative Office of the United States Courts", what := "pay travel and transportation expenses of advisory committee members", refs := [⟨UsLaw.Usc.T5.«s5703», "", none⟩], quote := "the Director may pay travel and" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s2101 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2101»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2101», "a", some 0⟩, rules := [{ kind := .procedure, who := "appellant", what := "take direct appeal within thirty days after order", when := "<= 30 days after order", refs := [⟨UsLaw.Usc.T28.«s1253», "", none⟩], quote := "shall be taken within thirty days" },
+        { kind := .procedure, who := "appellant", what := "docket case within sixty days from appeal", when := "<= 60 days from appeal", quote := "The record shall be made up" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2101», "b", some 1⟩, rules := [{ kind := .procedure, who := "appellant", what := "take authorized direct appeal in 30 or 60 days", when := "<= 30 days if interlocutory; <= 60 days if final", scope := "civil actions", quote := "Any other direct appeal to the" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2101», "c", some 2⟩, rules := [{ kind := .procedure, who := "petitioner", what := "apply for certiorari in civil action within ninety days", when := "<= 90 days after entry", quote := "Any other appeal or any writ" },
+        { kind := .power, who := "justice of the Supreme Court", what := "extend time for certiorari application up to sixty days", amt := "<= 60 days", quote := "A justice of the Supreme Court," }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2101», "d", some 3⟩, rules := [{ kind := .effect, who := "certiorari applicant", what := "criminal State court review time prescribed by Supreme Court", quote := "The time for appeal or application" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2101», "e", some 4⟩, rules := [{ kind := .permission, who := "petitioner", what := "apply for certiorari before court of appeals renders judgment", when := "anytime before judgment", scope := "court of appeals", quote := "An application to the Supreme Court" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2101», "f", some 5⟩, rules := [{ kind := .power, who := "judge or justice", what := "stay execution of judgment pending petition for certiorari", quote := "the execution and enforcement of such" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2101», "g", some 6⟩, rules := [{ kind := .effect, who := "certiorari applicant", what := "armed forces review application time prescribed by Supreme Court", quote := "The time for application for a" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s2102 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2102»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2102», "", none⟩, rules := [{ kind := .effect, who := "State court criminal case", what := "priority on Supreme Court docket", exc := ["US is party or case of public importance"], scope := "Supreme Court docket", quote := "Criminal cases on review from State" }] }],
+    worded := [none] }
+
+noncomputable def c_s2104 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2104»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2104», "", none⟩, rules := [{ kind := .procedure, who := "Supreme Court", what := "review State court decisions as if rendered in federal court", quote := "A review by the Supreme Court" }] }],
+    worded := [none] }
+
+noncomputable def c_s2105 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2105»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2105», "", none⟩, rules := [{ kind := .prohibition, who := "Supreme Court and courts of appeals", what := "not reverse for error in ruling upon nonjurisdictional abatement matters", quote := "There shall be no reversal in" }] }],
+    worded := [none] }
+
+noncomputable def c_s2106 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2106»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2106», "", none⟩, rules := [{ kind := .power, who := "appellate court", what := "affirm, modify, vacate, reverse, remand, direct entry of judgment", quote := "The Supreme Court or any other" }] }],
+    worded := [none] }
+
+noncomputable def c_s2107 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2107»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2107», "a", some 0⟩, rules := [{ kind := .procedure, who := "appellant", what := "file notice of appeal within 30 days after judgment entry", exc := ["otherwise provided in this section"], quote := "no appeal shall bring any judgment" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2107», "b", some 1⟩, rules := [{ kind := .procedure, who := "party", what := "file notice of appeal within 60 days from entry", cond := ["United States or agency or officer is party"], refs := [⟨UsLaw.Usc.T28.«s2107», "b/1", some 2⟩, ⟨UsLaw.Usc.T28.«s2107», "b/2", some 3⟩, ⟨UsLaw.Usc.T28.«s2107», "b/3", some 4⟩, ⟨UsLaw.Usc.T28.«s2107», "b/4", some 5⟩], quote := "the time as to all parties" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2107», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T28.«s2107», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T28.«s2107», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T28.«s2107», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T28.«s2107», "c", some 6⟩, rules := [{ kind := .power, who := "district court", what := "extend time for appeal upon motion for excusable neglect", when := "motion filed within 30 days after time expired", quote := "extend the time for appeal upon" },
+        { kind := .power, who := "district court", what := "reopen time for appeal for 14 days", cond := ["party lacked notice within 21 days", "no party prejudiced"], when := "motion filed within 180 days or 14 days", refs := [⟨UsLaw.Usc.T28.«s2107», "c/1", some 7⟩, ⟨UsLaw.Usc.T28.«s2107», "c/2", some 8⟩], quote := "reopen the time for appeal for" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2107», "c/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T28.«s2107», "c/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T28.«s2107», "d", some 9⟩, rules := [{ kind := .exemption, who := "bankruptcy matter", what := "exempt from this section", quote := "This section shall not apply to" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s2108 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2108»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2108», "", none⟩, rules := [{ kind := .procedure, who := "party", what := "show amount in controversy by oath or other competent evidence", cond := ["amount not otherwise satisfactorily disclosed upon record"], quote := "may be shown and ascertained by" }] }],
+    worded := [none] }
+
+noncomputable def c_s2109 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2109»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2109», "", none⟩, rules := [{ kind := .power, who := "Chief Justice of the United States", what := "remit direct appeal to court of appeals absent Supreme Court quorum", quote := "may order it remitted to the" },
+        { kind := .duty, who := "Supreme Court", what := "affirm judgment if quorum absent and hearing impossible next term", cond := ["majority of qualified justices so determine"], quote := "the court shall enter its order" }] }],
+    worded := [none] }
+
+noncomputable def c_s2111 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2111»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2111», "", none⟩, rules := [{ kind := .duty, who := "appellate court", what := "give judgment without regard to harmless errors or defects", quote := "court shall give judgment after an" }] }],
+    worded := [none] }
+
+noncomputable def c_s2112 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2112»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2112», "a", some 0⟩, rules := [{ kind := .power, who := "rules prescriber", what := "regulate record filing for agency reviews and authorize certified lists", quote := "The rules prescribed under the authority" },
+        { kind := .duty, who := "agency, board, commission, or officer", what := "certify and file record within prescribed time", quote := "The record in such proceedings shall" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2112», "a/1", some 1⟩, rules := [{ kind := .duty, who := "agency, board, commission, or officer", what := "proceed under paragraph 3 if multiple petitions received in 10 days", when := "within 10 days after order issuance", refs := [⟨UsLaw.Usc.T28.«s2112», "a/3", some 3⟩], quote := "shall proceed in accordance with paragraph" },
+        { kind := .duty, who := "agency, board, commission, or officer", what := "file record in sole court receiving petition within 10 days", when := "within 10 days after order issuance", quote := "shall file the record in that" },
+        { kind := .duty, who := "agency, board, commission, or officer", what := "file record in court where proceedings were first instituted", cond := ["other cases with proceedings in multiple courts"], quote := "shall file the record in the" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2112», "a/2", some 2⟩, rules := [{ kind := .definition, who := "petition for review", what := "stamped copy of petition or pleading instituting proceedings in court", quote := "constitute the petition for review" },
+        { kind := .duty, who := "agency, board, commission, or officer", what := "designate by rule office and officer to receive petitions", refs := [⟨UsLaw.Usc.T28.«s2112», "a/1", some 1⟩], quote := "designate by rule the office and" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2112», "a/3", some 3⟩, rules := [{ kind := .duty, who := "agency, board, commission, or officer", what := "notify judicial panel on multidistrict litigation after 10 days", when := "promptly after expiration of 10-day period", refs := [⟨UsLaw.Usc.T28.«s2112», "a/1", some 1⟩], quote := "so notify the judicial panel on" },
+        { kind := .power, who := "judicial panel on multidistrict litigation", what := "randomly designate court of appeals and consolidate petitions", refs := [⟨UsLaw.Usc.T28.«s2112», "a/1", some 1⟩], quote := "designate one court of appeals, from" },
+        { kind := .power, who := "judicial panel on multidistrict litigation", what := "prescribe rules for consolidating proceedings after public notice", quote := "prescribe rules with respect to the" },
+        { kind := .duty, who := "agency, board, commission, or officer", what := "file record in designated court of appeals", quote := "file the record in the court" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2112», "a/4", some 4⟩, rules := [{ kind := .power, who := "court of appeals", what := "stay effective date of agency order", quote := "stay the effective date of the" },
+        { kind := .power, who := "court of appeals", what := "modify, revoke, or extend stay of agency order", refs := [⟨UsLaw.Usc.T28.«s2112», "a/3", some 3⟩], quote := "may thereafter be modified, revoked, or" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2112», "a/5", some 5⟩, rules := [{ kind := .duty, who := "court of appeals", what := "transfer proceedings to court in which record is filed", quote := "shall transfer those proceedings to the" },
+        { kind := .power, who := "court of appeals", what := "transfer proceedings to any other court of appeals", quote := "transfer all the proceedings with respect" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2112», "b", some 6⟩, rules := [{ kind := .procedure, who := "agency, board, commission, or officer", what := "file record consisting of specified documents or designated portions", quote := "record to be filed in the" },
+        { kind := .duty, who := "agency, board, commission, or officer", what := "include all evidence in record when factual finding questioned", exc := ["parties agree by written stipulation to omit"], quote := "all of the evidence before the" },
+        { kind := .power, who := "court of appeals", what := "direct filing of additional portion as supplement to record", quote := "direct that such additional portion of" },
+        { kind := .permission, who := "agency, board, commission, or officer", what := "file entire unabreviated record at option", quote := "file in the court the entire" },
+        { kind := .duty, who := "agency, board, commission, or officer", what := "file entire unabreviated record if requested by petitioner or respondent", quote := "if so requested by the petitioner" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2112», "c", some 7⟩, rules := [{ kind := .permission, who := "agency, board, commission, or officer", what := "transmit original papers or certified true copies to court", quote := "may transmit to the court of" },
+        { kind := .duty, who := "court of appeals", what := "return transmitted original papers upon final determination", quote := "Any original papers thus transmitted to" },
+        { kind := .permission, who := "court of appeals", what := "return papers temporarily to agency custody if needed", quote := "returned by the court temporarily to" },
+        { kind := .permission, who := "court of appeals", what := "return certified copies upon final determination", quote := "Certified copies of any papers included" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2112», "d", some 8⟩, rules := [{ kind := .exemption, who := "Tax Court review and district court review proceedings", what := "exempt from provisions of this section", quote := "The provisions of this section are" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
-noncomputable def c_s1368 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1368»,
+noncomputable def c_s2113 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2113»,
     items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1368», "", none⟩, rules := [{ kind := .power, who := "district courts", what := "hear civil action based on Tariff Act section 337c counterclaim", quote := "shall have original jurisdiction of any" }] }],
+      { loc := ⟨UsLaw.Usc.T28.«s2113», "", none⟩, rules := [{ kind := .definition, who := "State court, State courts, and highest court of a State", what := "includes the District of Columbia Court of Appeals", scope := "/us/usc/t28/c133", quote := "terms “State court”, “State courts”, and" }] }],
     worded := [none] }
 
-noncomputable def c_s1369 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1369»,
+noncomputable def c_s2201 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2201»,
     items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1369», "a", some 0⟩, rules := [{ kind := .power, who := "district courts", what := "hear minimal diversity actions arising from single accident killing >=75", quote := "shall have original jurisdiction of any" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1369», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s1369», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s1369», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s1369», "b", some 4⟩, rules := [{ kind := .duty, who := "district court", what := "abstain from hearing civil action described in subsection (a)", cond := ["substantial majority of plaintiffs and primary defendants share State citizenship", "claims governed primarily by that State's laws"], quote := "The district court shall abstain from" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1369», "b/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s1369», "b/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s1369», "c", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s1369», "c/1", some 8⟩, rules := [{ kind := .definition, who := "minimal diversity", what := "any party diverse from any adverse party", scope := "this section", quote := "minimal diversity exists between adverse parties" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1369», "c/2", some 9⟩, rules := [{ kind := .effect, who := "corporation", what := "deemed citizen where incorporated/principal place of business; resident where doing business", scope := "this section", quote := "a corporation is deemed to be" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1369», "c/3", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s1369», "c/3/A", some 11⟩, rules := [{ kind := .definition, who := "injury", what := "physical harm to a natural person", scope := "this section", quote := "physical harm to a natural person" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1369», "c/3/B", some 12⟩, rules := [{ kind := .definition, who := "injury", what := "physical damage/destruction of tangible property if physical harm exists", scope := "this section", quote := "physical damage to or destruction of" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1369», "c/4", some 13⟩, rules := [{ kind := .definition, who := "accident", what := "sudden accident or natural event killing >=75 at discrete location", scope := "this section", quote := "the term “accident” means a" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1369», "c/5", some 14⟩, rules := [{ kind := .definition, who := "State", what := "District of Columbia, Puerto Rico, and US territories or possessions", scope := "this section", quote := "the term “State” includes the" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1369», "d", some 15⟩, rules := [{ kind := .right, who := "any person with claim arising from accident", what := "intervene as party plaintiff in action", quote := "shall be permitted to intervene as" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1369», "e", some 16⟩, rules := [{ kind := .duty, who := "district court", what := "promptly notify judicial panel on multidistrict litigation of action", quote := "shall promptly notify the judicial panel" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+      { loc := ⟨UsLaw.Usc.T28.«s2201», "a", some 0⟩, rules := [{ kind := .power, who := "federal court", what := "declare rights and legal relations of interested party", exc := ["Federal taxes", "title 11 sections", "certain antidumping"], refs := [⟨UsLaw.Usc.T11.«s505», "", none⟩, ⟨UsLaw.Usc.T11.«s1146», "", none⟩, ⟨UsLaw.Usc.T26.«s7428», "", none⟩], quote := "may declare the rights and other" },
+        { kind := .effect, who := "declaratory judgment", what := "has force and effect of final judgment and is reviewable", quote := "force and effect of a final" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2201», "b", some 1⟩, rules := [{ kind := .other, who := "patent litigant", what := "see referenced acts for drug patent action limitations", quote := "For limitations on actions brought with" }] }],
+    worded := [some 0, some 1] }
 
-noncomputable def c_s1390 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1390»,
+noncomputable def c_s2202 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2202»,
     items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1390», "a", some 0⟩, rules := [{ kind := .definition, who := "venue", what := "geographic specification of proper court for civil action litigation", scope := "this chapter", quote := "the term “venue” refers to" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1390», "b", some 1⟩, rules := [{ kind := .effect, who := "this chapter", what := "does not govern venue of admiralty/maritime jurisdiction civil actions", exc := ["transfer between district courts as provided herein"], refs := [⟨UsLaw.Usc.T28.«s1333», "", none⟩], quote := "shall not govern the venue of" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1390», "c", some 2⟩, rules := [{ kind := .effect, who := "this chapter", what := "governs transfer between districts/divisions but not initial removal court", quote := "shall not determine the district court" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s1391 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1391»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1391», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s1391», "a/1", some 1⟩, rules := [{ kind := .effect, who := "this section", what := "venue of civil actions in federal district courts", exc := ["otherwise provided by law"], quote := "this section shall govern the venue" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1391», "a/2", some 2⟩, rules := [{ kind := .effect, who := "the court", what := "determine venue without regard to local or transitory nature", exc := ["otherwise provided by law"], quote := "determined without regard to whether the action" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1391», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s1391», "b/1", some 4⟩, rules := [{ kind := .permission, who := "a plaintiff", what := "bring civil action where any defendant resides", cond := ["all defendants reside in that State"], quote := "a judicial district in which any defendant" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1391», "b/2", some 5⟩, rules := [{ kind := .permission, who := "a plaintiff", what := "bring civil action where events occurred or property is situated", quote := "judicial district in which a substantial part" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1391», "b/3", some 6⟩, rules := [{ kind := .permission, who := "a plaintiff", what := "bring action where any defendant has personal jurisdiction", cond := ["no other district available under this section"], quote := "any judicial district in which any defendant" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1391», "c", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s1391», "c/1", some 8⟩, rules := [{ kind := .effect, who := "natural person", what := "deemed to reside in judicial district of domicile", quote := "deemed to reside in the judicial district" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1391», "c/2", some 9⟩, rules := [{ kind := .effect, who := "entity", what := "deemed resident where subject to jurisdiction or principal place", quote := "an entity with the capacity to sue" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1391», "c/3", some 10⟩, rules := [{ kind := .effect, who := "nonresident defendant", what := "suable in any judicial district and joinder disregarded", quote := "defendant not resident in the United States" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1391», "d", some 11⟩, rules := [{ kind := .effect, who := "defendant corporation", what := "deemed resident in state districts based on contacts", cond := ["State has multiple districts", "subject to jurisdiction in State"], refs := [⟨UsLaw.Usc.T28.«s1391», "c/2", some 9⟩], quote := "deemed to reside in any district" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1391», "e", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s1391», "e/1", some 13⟩, rules := [{ kind := .permission, who := "a plaintiff", what := "bring action against US officer or agency in specified districts", exc := ["otherwise provided by law"], quote := "may, except as otherwise provided by" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1391», "e/2", some 14⟩, rules := [{ kind := .procedure, who := "a plaintiff", what := "serve summons and complaint by certified mail beyond district", refs := [⟨UsLaw.Usc.T28.«s1391», "e/1", some 13⟩], quote := "may be made by certified mail beyond" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1391», "f", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s1391», "f/1", some 16⟩, rules := [{ kind := .permission, who := "a plaintiff", what := "bring action against foreign state where events or property located", quote := "in any judicial district in which" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1391», "f/2", some 17⟩, rules := [{ kind := .permission, who := "a plaintiff", what := "bring action against foreign state where vessel or cargo situated", cond := ["claim asserted under maritime lien provisions"], quote := "vessel or cargo of a foreign state" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1391», "f/3", some 18⟩, rules := [{ kind := .permission, who := "a plaintiff", what := "bring action against agency of foreign state where doing business", cond := ["action against foreign state agency or instrumentality"], quote := "agency or instrumentality is licensed to do" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1391», "f/4", some 19⟩, rules := [{ kind := .permission, who := "a plaintiff", what := "bring action against foreign state in District of Columbia", cond := ["action against foreign state or political subdivision"], quote := "District Court for the District of" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1391», "g", some 20⟩, rules := [{ kind := .permission, who := "a plaintiff", what := "bring multiparty action where defendant resides or accident occurred", quote := "may be brought in any district in" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
-
-noncomputable def c_s1394 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1394»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1394», "", none⟩, rules := [{ kind := .permission, who := "national banking association", what := "prosecute action against Comptroller of Currency where association located", quote := "may be prosecuted in the judicial district" }] }],
+      { loc := ⟨UsLaw.Usc.T28.«s2202», "", none⟩, rules := [{ kind := .power, who := "federal court", what := "grant further necessary or proper relief based on declaratory judgment", when := "after reasonable notice and hearing", quote := "Further necessary or proper relief based" }] }],
     worded := [none] }
 
-noncomputable def c_s1395 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1395»,
+noncomputable def c_s2241 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2241»,
     items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1395», "a", some 0⟩, rules := [{ kind := .permission, who := "a plaintiff", what := "prosecute fine, penalty or forfeiture where it accrues or defendant found", quote := "may be prosecuted in the district where" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1395», "b", some 1⟩, rules := [{ kind := .permission, who := "a plaintiff", what := "prosecute civil forfeiture of property where property is found", quote := "may be prosecuted in any district where" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1395», "c", some 2⟩, rules := [{ kind := .permission, who := "a plaintiff", what := "prosecute forfeiture of seized property where property is brought", cond := ["property seized outside any judicial district"], quote := "prosecuted in any district into which" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1395», "d", some 3⟩, rules := [{ kind := .permission, who := "a plaintiff", what := "bring admiralty proceeding against vessel where arrested", quote := "brought in any district in which the" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1395», "e", some 4⟩, rules := [{ kind := .permission, who := "a plaintiff", what := "prosecute forfeiture proceeding where property taken and proceeding instituted", quote := "prosecuted in any district into which the" }] }],
+      { loc := ⟨UsLaw.Usc.T28.«s2241», "a", some 0⟩, rules := [{ kind := .power, who := "Supreme Court, justices, district courts, circuit judges", what := "grant writs of habeas corpus within respective jurisdictions", quote := "Writs of habeas corpus may be" },
+        { kind := .duty, who := "district court clerk", what := "enter order of circuit judge in district where restraint occurs", quote := "order of a circuit judge shall" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2241», "b", some 1⟩, rules := [{ kind := .power, who := "Supreme Court, justices, circuit judges", what := "decline habeas application and transfer to appropriate district court", quote := "decline to entertain an application for" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2241», "c", some 2⟩, rules := [{ kind := .power, who := "federal court", what := "grant habeas writ to prisoner meeting statutory conditions", refs := [⟨UsLaw.Usc.T28.«s2241», "c/1", some 3⟩, ⟨UsLaw.Usc.T28.«s2241», "c/2", some 4⟩, ⟨UsLaw.Usc.T28.«s2241», "c/3", some 5⟩, ⟨UsLaw.Usc.T28.«s2241», "c/4", some 6⟩, ⟨UsLaw.Usc.T28.«s2241», "c/5", some 7⟩], quote := "writ of habeas corpus shall not" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2241», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T28.«s2241», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T28.«s2241», "c/3", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T28.«s2241», "c/4", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T28.«s2241», "c/5", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T28.«s2241», "d", some 8⟩, rules := [{ kind := .procedure, who := "state prisoner", what := "file habeas application in district of custody or sentencing", cond := ["State contains two or more judicial districts"], quote := "application may be filed in the" },
+        { kind := .power, who := "district court", what := "transfer habeas application to other concurrent district court", quote := "transfer the application to the other" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2241», "e/1", some 10⟩, rules := [{ kind := .prohibition, who := "court, justice, or judge", what := "not hear alien enemy combatant habeas application", quote := "No court, justice, or judge shall" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2241», "e/2", some 11⟩, rules := [{ kind := .prohibition, who := "court, justice, or judge", what := "not hear non-habeas action relating to detention of alien enemy combatant", exc := ["Detainee Treatment Act exception applies"], quote := "no court, justice, or judge shall" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11] }
+
+noncomputable def c_s2242 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2242»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2242», "", none⟩, rules := [{ kind := .procedure, who := "applicant", what := "file signed, verified habeas application alleging commitment facts and custody", quote := "Application for a writ of habeas" },
+        { kind := .permission, who := "applicant", what := "amend or supplement habeas application per civil rules", quote := "It may be amended or supplemented" },
+        { kind := .procedure, who := "applicant", what := "state reasons for bypassing district court if applying to higher judge", quote := "If addressed to the Supreme Court" }] }],
+    worded := [none] }
+
+noncomputable def c_s2243 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2243»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2243», "", none⟩, rules := [{ kind := .duty, who := "court, justice, or judge", what := "award habeas writ or show cause order forthwith", exc := ["application shows person not entitled"], quote := "shall forthwith award the writ or" },
+        { kind := .duty, who := "custodian", what := "return writ or show cause order within three days", exc := ["extension up to 20 days allowed"], quote := "It shall be returned within three" },
+        { kind := .duty, who := "custodian", what := "certify true cause of detention in return", quote := "make a return certifying the true" },
+        { kind := .duty, who := "court, justice, or judge", what := "set hearing date within 5 days after return", exc := ["good cause extension allowed"], quote := "day shall be set for hearing" },
+        { kind := .duty, who := "custodian", what := "produce body of detained person at hearing", exc := ["application and return present only law issues"], quote := "produce at the hearing the body" },
+        { kind := .right, who := "applicant or detained person", what := "deny return facts or allege other material facts under oath", quote := "under oath, deny any of the" },
+        { kind := .permission, who := "parties", what := "amend return and suggestions by leave of court", quote := "return and all suggestions made against" },
+        { kind := .duty, who := "court", what := "summarily hear and determine facts and dispose of matter", quote := "court shall summarily hear and determine" }] }],
+    worded := [none] }
+
+noncomputable def c_s2244 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2244»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2244», "a", some 0⟩, rules := [{ kind := .exemption, who := "circuit or district judge", what := "need not entertain habeas application after prior legality determination", exc := ["provided in section 2255"], refs := [⟨UsLaw.Usc.T28.«s2255», "", none⟩], quote := "No circuit or district judge shall" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2244», "b/1", some 2⟩, rules := [{ kind := .duty, who := "court", what := "dismiss second or successive section 2254 claim presented previously", refs := [⟨UsLaw.Usc.T28.«s2254», "", none⟩], quote := "claim presented in a second or" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2244», "b/2", some 3⟩, rules := [{ kind := .duty, who := "court", what := "dismiss new claim in second or successive application", exc := ["new retroactive constitutional rule", "undiscoverable factual predicate"], refs := [⟨UsLaw.Usc.T28.«s2254», "", none⟩, ⟨UsLaw.Usc.T28.«s2244», "b/2/A", some 4⟩, ⟨UsLaw.Usc.T28.«s2244», "b/2/B/i", some 6⟩, ⟨UsLaw.Usc.T28.«s2244», "b/2/B/ii", some 7⟩], quote := "shall be dismissed unless—" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2244», "b/2/A", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T28.«s2244», "b/2/B/i", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T28.«s2244», "b/2/B/ii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T28.«s2244», "b/3/A", some 9⟩, rules := [{ kind := .procedure, who := "applicant", what := "move in court of appeals before filing successive application", quote := "applicant shall move in the appropriate" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2244», "b/3/B", some 10⟩, rules := [{ kind := .duty, who := "three-judge panel of court of appeals", what := "determine motion for authorization to consider successive application", quote := "determined by a three-judge panel of" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2244», "b/3/C", some 11⟩, rules := [{ kind := .power, who := "court of appeals", what := "authorize successive filing only upon prima facie showing", quote := "may authorize the filing of a" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2244», "b/3/D", some 12⟩, rules := [{ kind := .duty, who := "court of appeals", what := "grant or deny authorization within 30 days of motion", quote := "grant or deny the authorization to" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2244», "b/3/E", some 13⟩, rules := [{ kind := .prohibition, who := "applicant", what := "not appeal or seek rehearing or certiorari on authorization", quote := "shall not be appealable and shall" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2244», "b/4", some 14⟩, rules := [{ kind := .duty, who := "district court", what := "dismiss authorized successive claim failing section requirements", quote := "district court shall dismiss any claim" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2244», "c", some 15⟩, rules := [{ kind := .effect, who := "Supreme Court prior judgment", what := "conclusive on federal rights adjudicated regarding state court custody", exc := ["applicant proves undiscoverable material fact"], quote := "shall be conclusive as to all" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2244», "d/1", some 17⟩, rules := [{ kind := .procedure, who := "state prisoner", what := "file habeas application within 1-year limitation period", amt := "1 year", refs := [⟨UsLaw.Usc.T28.«s2244», "d/1/A", some 18⟩, ⟨UsLaw.Usc.T28.«s2244», "d/1/B", some 19⟩, ⟨UsLaw.Usc.T28.«s2244», "d/1/C", some 20⟩, ⟨UsLaw.Usc.T28.«s2244», "d/1/D", some 21⟩], quote := "1-year period of limitation shall apply" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2244», "d/1/A", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T28.«s2244», "d/1/B", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T28.«s2244», "d/1/C", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T28.«s2244», "d/1/D", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T28.«s2244», "d/2", some 22⟩, rules := [{ kind := .effect, who := "period of limitation", what := "toll during pending properly filed state collateral review", refs := [⟨UsLaw.Usc.T28.«s2244», "d/1", some 17⟩], quote := "shall not be counted toward any" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 17, some 18, some 19, some 20, some 21, some 22] }
+
+noncomputable def c_s2245 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2245»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2245», "", none⟩, rules := [{ kind := .effect, who := "trial judge certificate", what := "be admissible in evidence", quote := "shall be admissible in evidence" },
+        { kind := .procedure, who := "court", what := "file copies of trial judge certificate", quote := "Copies of the certificate shall be filed" }] }],
+    worded := [none] }
+
+noncomputable def c_s2246 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2246»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2246», "", none⟩, rules := [{ kind := .power, who := "judge", what := "take evidence orally, by deposition, or affidavit", quote := "evidence may be taken orally or" },
+        { kind := .right, who := "party", what := "propound written interrogatories or file answering affidavits", cond := ["affidavits are admitted"], quote := "any party shall have the right" }] }],
+    worded := [none] }
+
+noncomputable def c_s2247 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2247»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2247», "", none⟩, rules := [{ kind := .effect, who := "documentary evidence", what := "be admissible in evidence", quote := "shall be admissible in evidence" }] }],
+    worded := [none] }
+
+noncomputable def c_s2248 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2248»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2248», "", none⟩, rules := [{ kind := .effect, who := "allegations of return or answer", what := "be accepted as true", exc := ["judge finds evidence they are not true"], quote := "shall be accepted as true except" }] }],
+    worded := [none] }
+
+noncomputable def c_s2249 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2249»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2249», "", none⟩, rules := [{ kind := .duty, who := "respondent", what := "promptly file certified copies of indictment, plea, judgment", cond := ["petitioner fails to attach them"], quote := "respondent shall promptly file with the" }] }],
+    worded := [none] }
+
+noncomputable def c_s2250 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2250»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2250», "", none⟩, rules := [{ kind := .duty, who := "clerk of US court", what := "furnish petitioner without cost certified copies of record", cond := ["petitioner permitted in forma pauperis"], quote := "clerk of any court of the" }] }],
+    worded := [none] }
+
+noncomputable def c_s2251 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2251»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2251», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T28.«s2251», "a/1", some 1⟩, rules := [{ kind := .power, who := "justice or judge of the United States", what := "stay proceeding against person detained in State court", cond := ["habeas corpus proceeding is pending"], refs := [⟨UsLaw.Usc.T28.«s2251», "a/2", some 2⟩], quote := "may, before final judgment or after" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2251», "a/2", some 2⟩, rules := [{ kind := .definition, who := "habeas corpus proceeding is not pending", what := "proceeding not pending until application is filed", quote := "proceeding is not pending until the" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2251», "a/3", some 3⟩, rules := [{ kind := .power, who := "court", what := "stay execution of death sentence", cond := ["capital prisoner applies for counsel"], amt := "at most 90 days", quote := "that court may stay execution of" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2251», "b", some 4⟩, rules := [{ kind := .effect, who := "State court proceeding", what := "be void after stay granted", cond := ["stay granted"], quote := "shall be void" },
+        { kind := .effect, who := "State court proceeding", what := "be valid as if no habeas pending", cond := ["no stay is granted"], quote := "shall be as valid as if" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s1396 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1396»,
+noncomputable def c_s2252 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2252»,
     items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1396», "", none⟩, rules := [{ kind := .permission, who := "the United States", what := "bring tax collection action where liability accrues, residence, or return filed", quote := "may be brought in the district where" }] }],
+      { loc := ⟨UsLaw.Usc.T28.«s2252», "", none⟩, rules := [{ kind := .duty, who := "server", what := "serve notice on State attorney general or officer", when := "prior to hearing", quote := "notice shall be served on the" }] }],
     worded := [none] }
 
-noncomputable def c_s1397 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1397»,
+noncomputable def c_s2253 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2253»,
     items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1397», "", none⟩, rules := [{ kind := .permission, who := "a plaintiff", what := "bring interpleader civil action where one or more claimants reside", quote := "may be brought in the judicial district" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Usc.T28.«s2253», "a", some 0⟩, rules := [{ kind := .effect, who := "final order of district judge", what := "be subject to review on appeal by circuit", refs := [⟨UsLaw.Usc.T28.«s2255», "", none⟩], quote := "final order shall be subject to" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2253», "b", some 1⟩, rules := [{ kind := .prohibition, who := "appellant", what := "appeal final order in removal proceeding", quote := "There shall be no right of" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2253», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T28.«s2253», "c/1/A", some 4⟩, rules := [{ kind := .prohibition, who := "appellant", what := "appeal habeas order without certificate of appealability", refs := [⟨UsLaw.Usc.T28.«s2253», "c/2", some 6⟩, ⟨UsLaw.Usc.T28.«s2253», "c/3", some 7⟩], quote := "appeal may not be taken to" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2253», "c/1/B", some 5⟩, rules := [{ kind := .prohibition, who := "appellant", what := "appeal section 2255 order without certificate of appealability", refs := [⟨UsLaw.Usc.T28.«s2253», "c/2", some 6⟩, ⟨UsLaw.Usc.T28.«s2253», "c/3", some 7⟩, ⟨UsLaw.Usc.T28.«s2255», "", none⟩], quote := "appeal may not be taken to" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2253», "c/2", some 6⟩, rules := [{ kind := .power, who := "circuit justice or judge", what := "issue certificate of appealability", cond := ["applicant made substantial showing of constitutional denial"], refs := [⟨UsLaw.Usc.T28.«s2253», "c/1", some 3⟩], quote := "may issue under paragraph (1) only" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2253», "c/3", some 7⟩, rules := [{ kind := .duty, who := "certificate of appealability", what := "indicate specific issues satisfying constitutional showing", refs := [⟨UsLaw.Usc.T28.«s2253», "c/1", some 3⟩, ⟨UsLaw.Usc.T28.«s2253», "c/2", some 6⟩], quote := "shall indicate which specific issue or" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7] }
 
-noncomputable def c_s1398 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1398»,
+noncomputable def c_s2254 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2254»,
     items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1398», "a", some 0⟩, rules := [{ kind := .prohibition, who := "a plaintiff", what := "bring action except where party resides or has principal office", exc := ["otherwise provided by law"], quote := "shall be brought only in a judicial" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1398», "b", some 1⟩, rules := [{ kind := .prohibition, who := "a plaintiff", what := "bring action to review ICC referral order except in referring court", quote := "shall be brought only in the court" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Usc.T28.«s2254», "a", some 0⟩, rules := [{ kind := .duty, who := "federal court or judge", what := "entertain habeas application only for federal violation", quote := "shall entertain an application for a" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2254», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T28.«s2254», "b/1/A", some 3⟩, rules := [{ kind := .prohibition, who := "court", what := "grant habeas application", exc := ["applicant exhausted State court remedies"], quote := "shall not be granted unless it" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2254», "b/1/B/i", some 5⟩, rules := [{ kind := .prohibition, who := "court", what := "grant habeas application", exc := ["State corrective process is absent"], quote := "shall not be granted unless it" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2254», "b/1/B/ii", some 6⟩, rules := [{ kind := .prohibition, who := "court", what := "grant habeas application", exc := ["State process is ineffective to protect rights"], quote := "shall not be granted unless it" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2254», "b/2", some 7⟩, rules := [{ kind := .permission, who := "court", what := "deny application on merits despite unexhausted remedies", quote := "may be denied on the merits" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2254», "b/3", some 8⟩, rules := [{ kind := .effect, who := "State", what := "not be deemed to waive exhaustion requirement", exc := ["State expressly waives requirement through counsel"], quote := "State shall not be deemed to" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2254», "c", some 9⟩, rules := [{ kind := .effect, who := "applicant", what := "not be deemed to have exhausted State remedies", cond := ["applicant has right to raise question presented"], quote := "applicant shall not be deemed to" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2254», "d", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T28.«s2254», "d/1", some 11⟩, rules := [{ kind := .prohibition, who := "court", what := "grant habeas application for merits-adjudicated claim", exc := ["State decision contrary to clearly established law"], quote := "shall not be granted with respect" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2254», "d/2", some 12⟩, rules := [{ kind := .prohibition, who := "court", what := "grant habeas application for merits-adjudicated claim", exc := ["State decision based on unreasonable fact determination"], quote := "shall not be granted with respect" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2254», "e/1", some 14⟩, rules := [{ kind := .effect, who := "State court factual determination", what := "be presumed correct rebuttable by clear and convincing", quote := "determination of a factual issue made" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2254», "e/2", some 15⟩, rules := [{ kind := .prohibition, who := "court", what := "hold evidentiary hearing on factual basis", cond := ["applicant failed to develop factual basis"], exc := ["e/2/A and e/2/B satisfied"], refs := [⟨UsLaw.Usc.T28.«s2254», "e/2/A/i", some 17⟩, ⟨UsLaw.Usc.T28.«s2254», "e/2/A/ii", some 18⟩, ⟨UsLaw.Usc.T28.«s2254», "e/2/B", some 19⟩], quote := "court shall not hold an evidentiary" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2254», "e/2/A", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T28.«s2254», "e/2/A/i", some 17⟩, rules := [{ kind := .effect, who := "claim", what := "rely on new retroactive constitutional rule", refs := [⟨UsLaw.Usc.T28.«s2254», "e/2", some 15⟩], quote := "new rule of constitutional law, made" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2254», "e/2/A/ii", some 18⟩, rules := [{ kind := .effect, who := "claim", what := "rely on previously undiscoverable factual predicate", refs := [⟨UsLaw.Usc.T28.«s2254», "e/2", some 15⟩], quote := "factual predicate that could not have" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2254», "e/2/B", some 19⟩, rules := [{ kind := .effect, who := "facts", what := "establish that but for error no factfinder convicts", refs := [⟨UsLaw.Usc.T28.«s2254», "e/2", some 15⟩], quote := "sufficient to establish by clear and" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2254», "f", some 20⟩, rules := [{ kind := .duty, who := "applicant", what := "produce pertinent record on factual sufficiency challenge", cond := ["applicant is able"], quote := "applicant, if able, shall produce" },
+        { kind := .duty, who := "State", what := "produce pertinent record", cond := ["applicant unable due to indigency or reason"], quote := "State shall produce such part of" },
+        { kind := .power, who := "Federal court", what := "determine weight given to State factual determination", cond := ["State cannot provide record"], quote := "court shall determine under the existing" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2254», "g", some 21⟩, rules := [{ kind := .effect, who := "certified State court record copy", what := "be admissible in Federal court proceeding", quote := "shall be admissible in the Federal" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2254», "h", some 22⟩, rules := [{ kind := .power, who := "court", what := "appoint counsel for financially unable applicant", quote := "court may appoint counsel for an" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2254», "i", some 23⟩, rules := [{ kind := .effect, who := "ineffectiveness of post-conviction counsel", what := "not be ground for habeas relief", refs := [⟨UsLaw.Usc.T28.«s2254», "", none⟩], quote := "shall not be a ground for" }] }],
+    worded := [some 0, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
 
-noncomputable def c_s1399 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1399»,
+noncomputable def c_s2255 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2255»,
     items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1399», "", none⟩, rules := [{ kind := .prohibition, who := "tenant in common or joint tenant", what := "partition land involving US except where land located", quote := "may be brought only in the judicial" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Usc.T28.«s2255», "a", some 0⟩, rules := [{ kind := .right, who := "federal prisoner", what := "move sentencing court to vacate, set aside, correct", quote := "may move the court which imposed" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2255», "b", some 1⟩, rules := [{ kind := .duty, who := "court", what := "cause notice served, grant hearing, determine issues", exc := ["files conclusively show no relief"], quote := "court shall cause notice thereof to" },
+        { kind := .duty, who := "court", what := "vacate judgment and discharge, resentence, or grant trial", cond := ["judgment lacks jurisdiction, unauthorized, or unconstitutional"], quote := "court shall vacate and set the" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2255», "c", some 2⟩, rules := [{ kind := .permission, who := "court", what := "determine motion without requiring prisoner production", quote := "court may entertain and determine such" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2255», "d", some 3⟩, rules := [{ kind := .right, who := "party", what := "appeal order entered on motion", quote := "appeal may be taken to the" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2255», "e", some 4⟩, rules := [{ kind := .prohibition, who := "court", what := "entertain habeas application for authorized prisoner", exc := ["remedy by motion inadequate or ineffective"], refs := [⟨UsLaw.Usc.T28.«s2255», "", none⟩], quote := "shall not be entertained if it" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2255», "f", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T28.«s2255», "f/1", some 6⟩, rules := [{ kind := .effect, who := "1-year limitation period", what := "run from finality of conviction judgment", amt := "1 year", refs := [⟨UsLaw.Usc.T28.«s2255», "f", some 5⟩], quote := "date on which the judgment of" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2255», "f/2", some 7⟩, rules := [{ kind := .effect, who := "1-year limitation period", what := "run from removal of unlawful governmental impediment", amt := "1 year", refs := [⟨UsLaw.Usc.T28.«s2255», "f", some 5⟩], quote := "date on which the impediment to" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2255», "f/3", some 8⟩, rules := [{ kind := .effect, who := "1-year limitation period", what := "run from initial recognition of retroactive right", amt := "1 year", refs := [⟨UsLaw.Usc.T28.«s2255», "f", some 5⟩], quote := "date on which the right asserted" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2255», "f/4", some 9⟩, rules := [{ kind := .effect, who := "1-year limitation period", what := "run from date facts could be discovered", amt := "1 year", refs := [⟨UsLaw.Usc.T28.«s2255», "f", some 5⟩], quote := "date on which the facts supporting" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2255», "g", some 10⟩, rules := [{ kind := .power, who := "court", what := "appoint counsel for proceedings under section 2255", refs := [⟨UsLaw.Usc.T28.«s2255», "", none⟩], quote := "court may appoint counsel, except as" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2255», "h", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T28.«s2255», "h/1", some 12⟩, rules := [{ kind := .duty, who := "court of appeals panel", what := "certify second motion contains newly discovered evidence", refs := [⟨UsLaw.Usc.T28.«s2255», "h", some 11⟩], quote := "second or successive motion must be" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2255», "h/2", some 13⟩, rules := [{ kind := .duty, who := "court of appeals panel", what := "certify second motion contains new constitutional rule", refs := [⟨UsLaw.Usc.T28.«s2255», "h", some 11⟩], quote := "second or successive motion must be" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 
-noncomputable def c_s1400 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1400»,
+noncomputable def c_s2261 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2261»,
     items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1400», "a", some 0⟩, rules := [{ kind := .permission, who := "a plaintiff", what := "institute copyright, mask work, or design action where defendant found", quote := "may be instituted in the district in" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1400», "b", some 1⟩, rules := [{ kind := .permission, who := "a plaintiff", what := "bring patent action where defendant resides or infringed and has business", quote := "may be brought in the judicial district" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Usc.T28.«s2261», "a", some 0⟩, rules := [{ kind := .effect, who := "chapter 154", what := "apply to capital section 2254 cases", cond := ["subsections (b) and (c) satisfied"], refs := [⟨UsLaw.Usc.T28.«s2254», "", none⟩, ⟨UsLaw.Usc.T28.«s2261», "b", some 1⟩, ⟨UsLaw.Usc.T28.«s2261», "c", some 4⟩], quote := "This chapter shall apply to cases" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2261», "b", some 1⟩, rules := [{ kind := .effect, who := "chapter 154", what := "apply when AG certifies and counsel condition met", refs := [⟨UsLaw.Usc.T28.«s2261», "b/1", some 2⟩, ⟨UsLaw.Usc.T28.«s2261», "b/2", some 3⟩, ⟨UsLaw.Usc.T28.«s2265», "", none⟩], quote := "This chapter is applicable if" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2261», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T28.«s2261», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T28.«s2261», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T28.«s2261», "c/1", some 5⟩, rules := [{ kind := .duty, who := "counsel mechanism", what := "offer counsel and provide order appointing counsel", cond := ["prisoner indigent and accepted or incompetent"], refs := [⟨UsLaw.Usc.T28.«s2261», "b", some 1⟩], quote := "must offer counsel to all State" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2261», "c/2", some 6⟩, rules := [{ kind := .duty, who := "counsel mechanism", what := "offer counsel and provide order finding rejection", cond := ["prisoner rejected offer with understanding"], refs := [⟨UsLaw.Usc.T28.«s2261», "b", some 1⟩], quote := "must offer counsel to all State" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2261», "c/3", some 7⟩, rules := [{ kind := .duty, who := "counsel mechanism", what := "offer counsel and provide order denying appointment", cond := ["prisoner is not indigent"], refs := [⟨UsLaw.Usc.T28.«s2261», "b", some 1⟩], quote := "must offer counsel to all State" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2261», "d", some 8⟩, rules := [{ kind := .prohibition, who := "appointed counsel", what := "have previously represented prisoner at trial", exc := ["prisoner and counsel expressly request continued"], refs := [⟨UsLaw.Usc.T28.«s2261», "b", some 1⟩, ⟨UsLaw.Usc.T28.«s2261», "c", some 4⟩], quote := "No counsel appointed pursuant to subsections" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2261», "e", some 9⟩, rules := [{ kind := .effect, who := "post-conviction counsel ineffectiveness", what := "not be ground for section 2254 relief", refs := [⟨UsLaw.Usc.T28.«s2254», "", none⟩], quote := "shall not be a ground for" },
+        { kind := .permission, who := "court", what := "appoint different counsel on own motion or request", quote := "shall not preclude the appointment of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
 
-noncomputable def c_s1401 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1401»,
+noncomputable def c_s2262 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2262»,
     items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1401», "", none⟩, rules := [{ kind := .permission, who := "a stockholder", what := "prosecute derivative action where corporation might have sued defendants", quote := "may be prosecuted in any judicial district" }] }],
-    worded := [none] }
-
-noncomputable def c_s1402 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1402»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1402», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T28.«s1402», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "a plaintiff", what := "prosecute 1346(a) action except in district of residence", exc := ["corporate plaintiff under paragraph (2)"], quote := "Except as provided in paragraph (2)," }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1402», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "a corporate plaintiff", what := "prosecute 1346(a)(1) action except at principal office, return, or DC", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1402», "b", some 3⟩, rules := [{ kind := .prohibition, who := "a tort plaintiff", what := "prosecute FTCA action except where plaintiff resides or act occurred", quote := "may be prosecuted only in the judicial" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1402», "c", some 4⟩, rules := [{ kind := .prohibition, who := "a plaintiff", what := "prosecute 1346(e) action except where property situated or event occurred", quote := "may be prosecuted only in the judicial" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1402», "d", some 5⟩, rules := [{ kind := .prohibition, who := "a plaintiff", what := "bring quiet title action against US except where property located", refs := [⟨UsLaw.Usc.T28.«s2409a», "", none⟩], quote := "shall be brought in the district court" }] }],
+      { loc := ⟨UsLaw.Usc.T28.«s2262», "a", some 0⟩, rules := [{ kind := .effect, who := "execution warrant or order", what := "be stayed upon application to habeas court", refs := [⟨UsLaw.Usc.T28.«s2254», "", none⟩, ⟨UsLaw.Usc.T28.«s2261», "c", some 4⟩], quote := "warrant or order setting an execution" },
+        { kind := .duty, who := "applicant", what := "recite invocation of chapter and subject to stay", refs := [⟨UsLaw.Usc.T28.«s2262», "a", some 0⟩], quote := "application shall recite that the State" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2262», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T28.«s2262», "b/1", some 2⟩, rules := [{ kind := .effect, who := "stay of execution", what := "expire if prisoner fails to file timely", refs := [⟨UsLaw.Usc.T28.«s2254», "", none⟩, ⟨UsLaw.Usc.T28.«s2262», "a", some 0⟩, ⟨UsLaw.Usc.T28.«s2263», "", none⟩], quote := "stay of execution granted pursuant to" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2262», "b/2", some 3⟩, rules := [{ kind := .effect, who := "stay of execution", what := "expire if capital prisoner waives habeas review", refs := [⟨UsLaw.Usc.T28.«s2254», "", none⟩, ⟨UsLaw.Usc.T28.«s2262», "a", some 0⟩], quote := "stay of execution granted pursuant to" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2262», "b/3", some 4⟩, rules := [{ kind := .effect, who := "stay of execution", what := "expire if prisoner fails federal showing or denied", refs := [⟨UsLaw.Usc.T28.«s2254», "", none⟩, ⟨UsLaw.Usc.T28.«s2262», "a", some 0⟩, ⟨UsLaw.Usc.T28.«s2263», "", none⟩], quote := "stay of execution granted pursuant to" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2262», "c", some 5⟩, rules := [{ kind := .prohibition, who := "Federal court", what := "enter stay of execution after expiration condition", exc := ["court of appeals approves successive application"], refs := [⟨UsLaw.Usc.T28.«s2244», "b", some 1⟩, ⟨UsLaw.Usc.T28.«s2262», "b", some 1⟩], quote := "no Federal court thereafter shall have" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s1403 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1403»,
+noncomputable def c_s2263 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2263»,
     items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1403», "", none⟩, rules := [{ kind := .prohibition, who := "the United States", what := "bring eminent domain proceedings except where land located", quote := "shall be brought in the district court" }] }],
+      { loc := ⟨UsLaw.Usc.T28.«s2263», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "file section 2254 application within 180 days", amt := "180 days", refs := [⟨UsLaw.Usc.T28.«s2254», "", none⟩], quote := "must be filed in the appropriate" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2263», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T28.«s2263», "b/1", some 2⟩, rules := [{ kind := .effect, who := "180-day filing deadline", what := "be tolled during Supreme Court certiorari petition", refs := [⟨UsLaw.Usc.T28.«s2263», "a", some 0⟩], quote := "time requirements established by subsection (a)" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2263», "b/2", some 3⟩, rules := [{ kind := .effect, who := "180-day filing deadline", what := "be tolled from first collateral petition until disposition", refs := [⟨UsLaw.Usc.T28.«s2263», "a", some 0⟩], quote := "time requirements established by subsection (a)" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2263», "b/3", some 4⟩, rules := [{ kind := .effect, who := "180-day filing deadline", what := "be tolled up to 30 days", cond := ["motion filed and good cause shown"], amt := "at most 30 days", refs := [⟨UsLaw.Usc.T28.«s2254», "", none⟩, ⟨UsLaw.Usc.T28.«s2263», "a", some 0⟩, ⟨UsLaw.Usc.T28.«s2263», "b/3/A", some 5⟩, ⟨UsLaw.Usc.T28.«s2263», "b/3/B", some 6⟩], quote := "during an additional period not to" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2263», "b/3/A", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T28.«s2263», "b/3/B", some 6⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s2264 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2264»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2264», "a", some 0⟩, rules := [{ kind := .prohibition, who := "district court", what := "consider claims not raised and decided in State", exc := ["a/1, a/2, or a/3 applies"], refs := [⟨UsLaw.Usc.T28.«s2264», "a/1", some 1⟩, ⟨UsLaw.Usc.T28.«s2264», "a/2", some 2⟩, ⟨UsLaw.Usc.T28.«s2264», "a/3", some 3⟩], quote := "district court shall only consider a" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2264», "a/1", some 1⟩, rules := [{ kind := .effect, who := "failure to raise claim", what := "excused by unlawful State action", refs := [⟨UsLaw.Usc.T28.«s2264», "a", some 0⟩], quote := "result of State action in violation" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2264», "a/2", some 2⟩, rules := [{ kind := .effect, who := "failure to raise claim", what := "excused by new retroactive Supreme Court right", refs := [⟨UsLaw.Usc.T28.«s2264», "a", some 0⟩], quote := "result of the Supreme Court’s recognition" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2264», "a/3", some 3⟩, rules := [{ kind := .effect, who := "failure to raise claim", what := "excused by previously undiscoverable factual predicate", refs := [⟨UsLaw.Usc.T28.«s2264», "a", some 0⟩], quote := "based on a factual predicate that" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2264», "b", some 4⟩, rules := [{ kind := .duty, who := "court", what := "rule on claims properly before it", refs := [⟨UsLaw.Usc.T28.«s2254», "a", some 0⟩, ⟨UsLaw.Usc.T28.«s2254», "d", some 10⟩, ⟨UsLaw.Usc.T28.«s2254», "e", some 13⟩], quote := "court shall rule on the claims" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s2265 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2265»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2265», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T28.«s2265», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T28.«s2265», "a/1/A", some 2⟩, rules := [{ kind := .duty, who := "Attorney General", what := "determine whether State established counsel mechanism", cond := ["requested by appropriate State official"], refs := [⟨UsLaw.Usc.T28.«s2265», "a/1", some 1⟩], quote := "Attorney General of the United States" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2265», "a/1/B", some 3⟩, rules := [{ kind := .duty, who := "Attorney General", what := "determine date mechanism established", cond := ["requested by appropriate State official"], refs := [⟨UsLaw.Usc.T28.«s2265», "a/1", some 1⟩, ⟨UsLaw.Usc.T28.«s2265», "a/1/A", some 2⟩], quote := "Attorney General of the United States" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2265», "a/1/C", some 4⟩, rules := [{ kind := .duty, who := "Attorney General", what := "determine whether State provides counsel competency standards", cond := ["requested by appropriate State official"], refs := [⟨UsLaw.Usc.T28.«s2265», "a/1", some 1⟩, ⟨UsLaw.Usc.T28.«s2265», "a/1/A", some 2⟩], quote := "Attorney General of the United States" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2265», "a/2", some 5⟩, rules := [{ kind := .effect, who := "certification effective date", what := "be date counsel mechanism established", refs := [⟨UsLaw.Usc.T28.«s2265», "a/1/A", some 2⟩], quote := "shall be the effective date of" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2265», "a/3", some 6⟩, rules := [{ kind := .effect, who := "certification requirements", what := "be limited to those expressly stated in chapter", quote := "There are no requirements for certification" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2265», "b", some 7⟩, rules := [{ kind := .duty, who := "Attorney General", what := "promulgate regulations implementing certification procedure", refs := [⟨UsLaw.Usc.T28.«s2265», "a", some 0⟩], quote := "Attorney General shall promulgate regulations to" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2265», "c", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T28.«s2265», "c/1", some 9⟩, rules := [{ kind := .effect, who := "AG certification determination", what := "be reviewable exclusively under chapter 158", quote := "subject to review exclusively as provided" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2265», "c/2", some 10⟩, rules := [{ kind := .power, who := "Court of Appeals for DC Circuit", what := "have exclusive jurisdiction over certification review", refs := [⟨UsLaw.Usc.T28.«s2265», "c/1", some 9⟩], quote := "Court of Appeals for the District" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2265», "c/3", some 11⟩, rules := [{ kind := .effect, who := "AG certification determination", what := "be subject to de novo review", quote := "shall be subject to de novo" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s2266 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2266»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2266», "a", some 0⟩, rules := [{ kind := .duty, who := "district court and court of appeals", what := "prioritize specified habeas applications and motions over noncapital matters", refs := [⟨UsLaw.Usc.T28.«s2254», "", none⟩, ⟨UsLaw.Usc.T28.«s2255», "", none⟩], quote := "shall be given priority by the district" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2266», "b/1/A", some 3⟩, rules := [{ kind := .duty, who := "district court", what := "render final determination on capital habeas application", when := "earlier of 450 days after filing, 60 days after submission", quote := "shall render a final determination and enter" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2266», "b/1/B", some 4⟩, rules := [{ kind := .duty, who := "district court", what := "afford parties at least 120 days prior to submission", quote := "shall afford the parties at least 120" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2266», "b/1/C/i", some 6⟩, rules := [{ kind := .power, who := "district court", what := "delay determination for not more than one 30-day period", cond := ["written order finds ends of justice outweigh speedy disposition"], refs := [⟨UsLaw.Usc.T28.«s2266», "b/1/A", some 3⟩], quote := "may delay for not more than one" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2266», "b/1/C/ii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T28.«s2266», "b/1/C/ii/I", some 8⟩, rules := [{ kind := .procedure, who := "district court", what := "consider whether failure to allow delay risks miscarriage of justice", refs := [⟨UsLaw.Usc.T28.«s2266», "b/1/C/i", some 6⟩], quote := "failure to allow the delay would be" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2266», "b/1/C/ii/II", some 9⟩, rules := [{ kind := .procedure, who := "district court", what := "consider whether case complexity makes briefing deadline unreasonable", refs := [⟨UsLaw.Usc.T28.«s2266», "b/1/A", some 3⟩], quote := "case is so unusual or so complex" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2266», "b/1/C/ii/III", some 10⟩, rules := [{ kind := .procedure, who := "district court", what := "consider whether denying delay denies reasonable preparation or counsel continuity", refs := [⟨UsLaw.Usc.T28.«s2266», "b/1/C/ii/II", some 9⟩], quote := "deny the applicant reasonable time to obtain" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2266», "b/1/C/iii", some 11⟩, rules := [{ kind := .prohibition, who := "district court", what := "not permit delay because of general court calendar congestion", quote := "No delay in disposition shall be permissible" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2266», "b/1/C/iv", some 12⟩, rules := [{ kind := .duty, who := "district court", what := "transmit copy of delay order to Director of AO", refs := [⟨UsLaw.Usc.T28.«s2266», "b/1/C/i", some 6⟩, ⟨UsLaw.Usc.T28.«s2266», "b/5", some 23⟩], quote := "shall transmit a copy of any order" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2266», "b/2", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T28.«s2266», "b/2/A", some 14⟩, rules := [{ kind := .effect, who := "initial habeas application", what := "time limitations under paragraph (1) apply", refs := [⟨UsLaw.Usc.T28.«s2266», "b/1", some 2⟩], quote := "time limitations under paragraph (1) shall" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2266», "b/2/B", some 15⟩, rules := [{ kind := .effect, who := "second or successive habeas application", what := "time limitations under paragraph (1) apply", refs := [⟨UsLaw.Usc.T28.«s2266», "b/1", some 2⟩], quote := "any second or successive application for" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2266», "b/2/C", some 16⟩, rules := [{ kind := .effect, who := "remanded habeas application", what := "time limitations under paragraph (1) apply running from remand date", refs := [⟨UsLaw.Usc.T28.«s2266», "b/1", some 2⟩], quote := "limitation period shall run from the" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2266», "b/3/A", some 18⟩, rules := [{ kind := .effect, who := "applicant", what := "time limitations do not entitle applicant to stay of execution", quote := "shall not be construed to entitle an" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2266», "b/3/B", some 19⟩, rules := [{ kind := .prohibition, who := "applicant", what := "not amend habeas application after answer except under section 2244(b)", refs := [⟨UsLaw.Usc.T28.«s2244», "b", some 1⟩], quote := "No amendment to an application for a" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2266», "b/4/A", some 21⟩, rules := [{ kind := .effect, who := "court", what := "failure to comply with time limitation is not grounds for relief", quote := "shall not be a ground for granting" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2266», "b/4/B", some 22⟩, rules := [{ kind := .power, who := "State", what := "enforce time limitation by petitioning court of appeals for mandamus", quote := "State may enforce a time limitation under" },
+        { kind := .duty, who := "court of appeals", what := "act on mandamus petition not later than 30 days after filing", quote := "shall act on the petition for a" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2266», "b/5/A", some 24⟩, rules := [{ kind := .duty, who := "Administrative Office of the United States Courts", what := "submit annual report to Congress on district court compliance", quote := "shall submit to Congress an annual report" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2266», "b/5/B", some 25⟩, rules := [{ kind := .procedure, who := "Administrative Office of the United States Courts", what := "include copies of district court delay orders in report", refs := [⟨UsLaw.Usc.T28.«s2266», "b/1/C/iv", some 12⟩, ⟨UsLaw.Usc.T28.«s2266», "b/5/A", some 24⟩], quote := "shall include copies of the orders submitted" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2266», "c/1/A", some 28⟩, rules := [{ kind := .duty, who := "court of appeals", what := "render final determination of capital appeal within 120 days", when := "120 days after reply brief or answering brief", quote := "shall hear and render a final determination" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2266», "c/1/B/i", some 30⟩, rules := [{ kind := .duty, who := "court of appeals", what := "decide rehearing or rehearing en banc petition within 30 days", when := "30 days after petition or responsive pleading", quote := "shall decide whether to grant a petition" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2266», "c/1/B/ii", some 31⟩, rules := [{ kind := .duty, who := "court of appeals", what := "render final determination within 120 days after granting rehearing", when := "120 days after order granting rehearing entered", quote := "shall hear and render a final determination" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2266», "c/2", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T28.«s2266», "c/2/A", some 33⟩, rules := [{ kind := .effect, who := "initial habeas appeal", what := "time limitations under paragraph (1) apply", refs := [⟨UsLaw.Usc.T28.«s2266», "c/1", some 27⟩], quote := "time limitations under paragraph (1) shall" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2266», "c/2/B", some 34⟩, rules := [{ kind := .effect, who := "second or successive habeas appeal", what := "time limitations under paragraph (1) apply", refs := [⟨UsLaw.Usc.T28.«s2266», "c/1", some 27⟩], quote := "any second or successive application for" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2266», "c/2/C", some 35⟩, rules := [{ kind := .effect, who := "remanded habeas application or appeal", what := "time limitations under paragraph (1) apply running from remand date", refs := [⟨UsLaw.Usc.T28.«s2266», "c/1", some 27⟩], quote := "limitation period shall run from the" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2266», "c/3", some 36⟩, rules := [{ kind := .effect, who := "applicant", what := "time limitations do not entitle applicant to stay of execution", quote := "shall not be construed to entitle an" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2266», "c/4/A", some 38⟩, rules := [{ kind := .effect, who := "court", what := "failure to comply with time limitation is not grounds for relief", quote := "shall not be a ground for granting" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2266», "c/4/B", some 39⟩, rules := [{ kind := .power, who := "State", what := "enforce time limitation by applying for mandamus to Supreme Court", quote := "State may enforce a time limitation under" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2266», "c/5", some 40⟩, rules := [{ kind := .duty, who := "Administrative Office of the United States Courts", what := "submit annual report to Congress on court of appeals compliance", quote := "shall submit to Congress an annual report" }] }],
+    worded := [some 0, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 18, some 19, some 21, some 22, some 24, some 25, some 28, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 38, some 39, some 40] }
+
+noncomputable def c_s2283 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2283»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2283», "", none⟩, rules := [{ kind := .prohibition, who := "court of the United States", what := "not grant injunction to stay State court proceedings", exc := ["authorized by Congress", "in aid of jurisdiction", "to protect judgments"], quote := "may not grant an injunction to stay" }] }],
     worded := [none] }
 
-noncomputable def c_s1404 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1404»,
+noncomputable def c_s2284 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2284»,
     items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1404», "a", some 0⟩, rules := [{ kind := .power, who := "a district court", what := "transfer civil action to another district or division", quote := "a district court may transfer any civil" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1404», "b", some 1⟩, rules := [{ kind := .power, who := "the court", what := "transfer civil action or motion to another division in district", cond := ["motion, consent or stipulation of parties"], quote := "may be transferred, in the discretion" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1404», "c", some 2⟩, rules := [{ kind := .power, who := "a district court", what := "order civil action tried anywhere within division", quote := "order any civil action to be tried" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1404», "d", some 3⟩, rules := [{ kind := .prohibition, who := "a district court", what := "transfer action to Guam, Northern Mariana Islands, or Virgin Islands", quote := "shall not be permitted under this section" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Usc.T28.«s2284», "a", some 0⟩, rules := [{ kind := .duty, who := "district court", what := "convene three-judge district court", cond := ["required by Congress", "challenging apportionment of districts or statewide body"], quote := "A district court of three judges shall" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2284», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T28.«s2284», "b/1", some 2⟩, rules := [{ kind := .duty, who := "judge", what := "immediately notify chief judge of circuit upon request for three judges", exc := ["judge determines three judges are not required"], quote := "shall, unless he determines that three judges" },
+        { kind := .duty, who := "chief judge of the circuit", what := "designate two judges, at least one being circuit judge", refs := [⟨UsLaw.Usc.T28.«s2284», "b/1", some 2⟩], quote := "shall designate two other judges, at least" },
+        { kind := .duty, who := "three-judge court", what := "serve as members of court to hear and determine action", refs := [⟨UsLaw.Usc.T28.«s2284», "b/1", some 2⟩], quote := "shall serve as members of the court" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2284», "b/2", some 3⟩, rules := [{ kind := .duty, who := "party", what := "give at least 5 days notice of hearing by mail", cond := ["action is against State or officer or agency thereof"], quote := "at least five days’ notice of hearing" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2284», "b/3", some 4⟩, rules := [{ kind := .power, who := "single judge", what := "conduct proceedings except trial and enter orders permitted by rules", quote := "may conduct all proceedings except the trial" },
+        { kind := .power, who := "single judge", what := "grant temporary restraining order on finding specified irreparable damage", quote := "may grant a temporary restraining order on" },
+        { kind := .effect, who := "temporary restraining order", what := "remain in force only until determination of preliminary injunction application", exc := ["previously revoked by district judge"], quote := "shall remain in force only until the" },
+        { kind := .prohibition, who := "single judge", what := "not appoint master, order reference, decide injunction, or enter judgment", quote := "A single judge shall not appoint a" },
+        { kind := .power, who := "full court", what := "review any action of single judge before final judgment", refs := [⟨UsLaw.Usc.T28.«s2284», "b/3", some 4⟩], quote := "may be reviewed by the full court" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s1405 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1405»,
+noncomputable def c_s2321 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2321»,
     items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1405», "", none⟩, rules := [{ kind := .permission, who := "the court", what := "try action in former or new district or division", cond := ["creation or alteration of district pending action"], quote := "may be tried in the district or" }] }],
-    worded := [none] }
-
-noncomputable def c_s1406 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1406»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1406», "a", some 0⟩, rules := [{ kind := .duty, who := "the district court", what := "dismiss or transfer case filed in wrong division or district", quote := "shall dismiss, or if it be in" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1406», "b", some 1⟩, rules := [{ kind := .effect, who := "a district court", what := "jurisdiction not impaired if venue objection not timely made", quote := "Nothing in this chapter shall impair the" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1406», "c", some 2⟩, rules := [{ kind := .definition, who := "district court", what := "includes District Courts of Guam, NMI, and Virgin Islands", quote := "the term “district court” includes the" }] }],
+      { loc := ⟨UsLaw.Usc.T28.«s2321», "a", some 0⟩, rules := [{ kind := .procedure, who := "person", what := "bring proceeding to enjoin or suspend STB order in court of appeals", exc := ["otherwise provided by Act of Congress"], quote := "shall be brought in the court of" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2321», "b", some 1⟩, rules := [{ kind := .procedure, who := "district court", what := "follow chapter procedures in actions to enforce non-money STB orders", quote := "procedure in the district courts in actions" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2321», "c", some 2⟩, rules := [{ kind := .effect, who := "district court orders, writs, and process", what := "run, be served, and be returnable anywhere in United States", scope := "subsection (b) cases; subtitle IV of title 49 enforcement actions", refs := [⟨UsLaw.Usc.T28.«s2321», "b", some 1⟩], quote := "may, in the cases specified in subsection" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s1407 : Coverage :=
-  { sec := UsLaw.Usc.T28.«s1407»,
+noncomputable def c_s2322 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2322»,
     items := [
-      { loc := ⟨UsLaw.Usc.T28.«s1407», "a", some 0⟩, rules := [{ kind := .power, who := "judicial panel on multidistrict litigation", what := "transfer civil actions with common facts for coordinated pretrial proceedings", quote := "actions may be transferred to any district" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1407», "b", some 1⟩, rules := [{ kind := .power, who := "assigned judge", what := "conduct pretrial proceedings and exercise district judge powers for depositions", quote := "may exercise the powers of a district" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1407», "c", some 2⟩, rules := [{ kind := .procedure, who := "judicial panel on multidistrict litigation", what := "give notice, conduct hearing, and file orders for transfers", quote := "The panel shall give notice to the" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1407», "c/i", some 3⟩, rules := [{ kind := .power, who := "judicial panel on multidistrict litigation", what := "initiate transfer proceedings on own initiative", quote := "the judicial panel on multidistrict litigation" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1407», "c/ii", some 4⟩, rules := [{ kind := .right, who := "a party", what := "file motion with panel to initiate transfer proceedings", quote := "motion filed with the panel by a" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1407», "d", some 5⟩, rules := [{ kind := .establishment, who := "judicial panel on multidistrict litigation", what := "consists of seven judges designated by Chief Justice", quote := "shall consist of seven circuit and" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1407», "e", some 6⟩, rules := [{ kind := .right, who := "an aggrieved party", what := "seek review of panel order only by extraordinary writ", refs := [⟨UsLaw.Usc.T28.«s1651», "", none⟩], quote := "No proceedings for review of any order" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1407», "f", some 7⟩, rules := [{ kind := .power, who := "judicial panel on multidistrict litigation", what := "prescribe rules for conduct of business", quote := "The panel may prescribe rules for the" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s1407», "g", some 8⟩, rules := [{ kind := .exemption, who := "antitrust complainant action", what := "MDL transfer rules do not apply", cond := ["US or State is complainant"], quote := "Nothing in this section shall apply to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+      { loc := ⟨UsLaw.Usc.T28.«s2322», "", none⟩, rules := [{ kind := .procedure, who := "plaintiff", what := "bring specified actions by or against the United States", quote := "All actions specified in section 2321 of this title shall" }] }],
+    worded := [none] }
 
-noncomputable def all : List Coverage := [c_s601, c_s602, c_s603, c_s604, c_s605, c_s606, c_s607, c_s608, c_s609, c_s610, c_s611, c_s612, c_s613, c_s620, c_s621, c_s622, c_s623, c_s624, c_s625, c_s626, c_s627, c_s628, c_s629, c_s631, c_s632, c_s633, c_s634, c_s635, c_s636, c_s637, c_s638, c_s639, c_s81, c_s81A, c_s82, c_s83, c_s84, c_s85, c_s86, c_s87, c_s88, c_s89, c_s90, c_s91, c_s92, c_s93, c_s94, c_s95, c_s96, c_s97, c_s98, c_s99, c_s1251, c_s1253, c_s1254, c_s1257, c_s1258, c_s1259, c_s1260, c_s1291, c_s1292, c_s1294, c_s1295, c_s1296, c_s1330, c_s1331, c_s1332, c_s1333, c_s1334, c_s1335, c_s1336, c_s1337, c_s1338, c_s1339, c_s1340, c_s1341, c_s1342, c_s1343, c_s1344, c_s1345, c_s1346, c_s1347, c_s1348, c_s1349, c_s1350, c_s1351, c_s1352, c_s1353, c_s1354, c_s1355, c_s1356, c_s1357, c_s1358, c_s1359, c_s1360, c_s1361, c_s1362, c_s1363, c_s1364, c_s1365, c_s1366, c_s1367, c_s1368, c_s1369, c_s1390, c_s1391, c_s1394, c_s1395, c_s1396, c_s1397, c_s1398, c_s1399, c_s1400, c_s1401, c_s1402, c_s1403, c_s1404, c_s1405, c_s1406, c_s1407]
+noncomputable def c_s2323 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2323»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2323», "", none⟩, rules := [{ kind := .duty, who := "Attorney General", what := "represent Government in specified actions and civil penalty collection actions", quote := "Attorney General shall represent the Government in" },
+        { kind := .right, who := "Surface Transportation Board and parties", what := "appear as parties of own motion and right with counsel", quote := "may appear as parties of their own" },
+        { kind := .right, who := "interested entities and individuals", what := "intervene in action at any time after commencement", quote := "may intervene in said action at any" },
+        { kind := .prohibition, who := "Attorney General", what := "not dispose of or discontinue action over objection of party or intervenor", quote := "Attorney General shall not dispose of or" },
+        { kind := .right, who := "party or intervenor", what := "prosecute, defend, or continue action unaffected by Attorney General", quote := "who may prosecute, defend, or continue" }] }],
+    worded := [none] }
+
+noncomputable def c_s2341 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2341»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2341», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T28.«s2341», "1", some 0⟩, rules := [{ kind := .definition, who := "clerk", what := "clerk of court in which petition for review is filed", scope := "/us/usc/t28/ch158", quote := "“clerk” means the clerk of the" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2341», "2", some 1⟩, rules := [{ kind := .definition, who := "petitioner", what := "party or parties filing petition to review reviewable order", scope := "/us/usc/t28/ch158", quote := "“petitioner” means the party or parties" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2341», "3", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T28.«s2341», "3/A", some 3⟩, rules := [{ kind := .definition, who := "agency", what := "Commission, when order entered by FCC, FMC, or AEC", scope := "/us/usc/t28/ch158", quote := "the Commission, when the order sought to" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2341», "3/B", some 4⟩, rules := [{ kind := .definition, who := "agency", what := "Secretary, when order entered by Secretary of Agriculture or Transportation", scope := "/us/usc/t28/ch158", quote := "the Secretary, when the order was entered" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2341», "3/C", some 5⟩, rules := [{ kind := .definition, who := "agency", what := "Administration, when order entered by Maritime Administration", scope := "/us/usc/t28/ch158", quote := "the Administration, when the order was entered" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2341», "3/D", some 6⟩, rules := [{ kind := .definition, who := "agency", what := "Secretary, when order is under section 812 of Fair Housing Act", scope := "/us/usc/t28/ch158", quote := "the Secretary, when the order is under" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2341», "3/E", some 7⟩, rules := [{ kind := .definition, who := "agency", what := "Board, when order entered by Surface Transportation Board", scope := "/us/usc/t28/ch158", quote := "the Board, when the order was entered" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s2342 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2342»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2342», "", none⟩, rules := [{ kind := .power, who := "court of appeals", what := "exclusive jurisdiction to enjoin, suspend, or determine validity of orders", scope := "excluding Court of Appeals for Federal Circuit", quote := "exclusive jurisdiction to enjoin, set aside, suspend" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2342», "1", some 0⟩, rules := [{ kind := .effect, who := "court of appeals", what := "exclusive jurisdiction over final FCC orders reviewable under specified provision", refs := [⟨UsLaw.Usc.T28.«s2342», "", none⟩], quote := "all final orders of the Federal Communication" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2342», "2", some 1⟩, rules := [{ kind := .effect, who := "court of appeals", what := "exclusive jurisdiction over final Secretary of Agriculture orders under chapters 9 and 20A", exc := ["orders issued under sections 210(e), 217a, 499g(a) of title 7"], refs := [⟨UsLaw.Usc.T28.«s2342», "", none⟩, ⟨UsLaw.Usc.T7.«s210», "e", some 4⟩, ⟨UsLaw.Usc.T7.«s217a», "", none⟩, ⟨UsLaw.Usc.T7.«s499g», "a", some 0⟩], quote := "all final orders of the Secretary of" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2342», "3", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T28.«s2342», "3/A", some 3⟩, rules := [{ kind := .effect, who := "court of appeals", what := "exclusive jurisdiction over rules, regulations, or orders of Secretary of Transportation", refs := [⟨UsLaw.Usc.T28.«s2342», "", none⟩], quote := "all rules, regulations, or final orders" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2342», "3/B", some 4⟩, rules := [{ kind := .effect, who := "court of appeals", what := "exclusive jurisdiction over rules, regulations, or orders of FMC", refs := [⟨UsLaw.Usc.T28.«s2342», "", none⟩], quote := "all rules, regulations, or final orders" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2342», "4", some 5⟩, rules := [{ kind := .effect, who := "court of appeals", what := "exclusive jurisdiction over final AEC orders made reviewable", refs := [⟨UsLaw.Usc.T28.«s2342», "", none⟩], quote := "all final orders of the Atomic Energy" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2342», "5", some 6⟩, rules := [{ kind := .effect, who := "court of appeals", what := "exclusive jurisdiction over rules, regulations, or orders of STB", refs := [⟨UsLaw.Usc.T28.«s2342», "", none⟩], quote := "all rules, regulations, or final orders" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2342», "6", some 7⟩, rules := [{ kind := .effect, who := "court of appeals", what := "exclusive jurisdiction over final orders under section 812 of Fair Housing Act", refs := [⟨UsLaw.Usc.T28.«s2342», "", none⟩], quote := "all final orders under section 812" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2342», "7", some 8⟩, rules := [{ kind := .effect, who := "court of appeals", what := "exclusive jurisdiction over specified final agency actions", refs := [⟨UsLaw.Usc.T28.«s2342», "", none⟩], quote := "all final agency actions described in" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s2343 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2343»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2343», "", none⟩, rules := [{ kind := .procedure, who := "petitioner", what := "bring proceeding in circuit of residence, principal office, or DC Circuit", quote := "venue of a proceeding under this chapter" }] }],
+    worded := [none] }
+
+noncomputable def c_s2344 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2344»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2344», "", none⟩, rules := [{ kind := .duty, who := "agency", what := "promptly give notice of final reviewable order by service or publication", quote := "agency shall promptly give notice thereof by" },
+        { kind := .right, who := "aggrieved party", what := "file petition to review order within 60 days after entry", when := "within 60 days after entry", quote := "may, within 60 days after its" },
+        { kind := .procedure, who := "petitioner", what := "name United States as defendant in action", quote := "action shall be against the United States" },
+        { kind := .procedure, who := "petitioner", what := "include statement of proceedings, venue facts, relief grounds, and prayer", refs := [⟨UsLaw.Usc.T28.«s2344», "1", some 0⟩, ⟨UsLaw.Usc.T28.«s2344», "2", some 1⟩, ⟨UsLaw.Usc.T28.«s2344», "3", some 2⟩, ⟨UsLaw.Usc.T28.«s2344», "4", some 3⟩], quote := "petition shall contain a concise statement of" },
+        { kind := .duty, who := "petitioner", what := "attach copies of order, report, or decision to petition", quote := "petitioner shall attach to the petition, as" },
+        { kind := .duty, who := "clerk", what := "serve copy of petition on agency and AG by registered mail", quote := "clerk shall serve a true copy of" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2344», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T28.«s2344», "2", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T28.«s2344», "3", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T28.«s2344», "4", some 3⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s2345 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2345»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2345», "", none⟩, rules := [{ kind := .power, who := "court of appeals", what := "hold prehearing conference or direct judge to hold conference", quote := "may hold a prehearing conference or direct" }] }],
+    worded := [none] }
+
+noncomputable def c_s2346 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2346»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2346», "", none⟩, rules := [{ kind := .duty, who := "agency", what := "file record on review in clerk's office", exc := ["proceeding terminated on motion to dismiss"], quote := "agency shall file in the office of" }] }],
+    worded := [none] }
+
+noncomputable def c_s2347 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2347»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2347», "a", some 0⟩, rules := [{ kind := .procedure, who := "court of appeals", what := "hear petition on agency record when agency held hearing", exc := ["determined on motion to dismiss"], quote := "heard in the court of appeals on" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2347», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T28.«s2347», "b/1", some 2⟩, rules := [{ kind := .duty, who := "court of appeals", what := "remand proceedings to agency when hearing required by law", cond := ["agency held no hearing"], refs := [⟨UsLaw.Usc.T28.«s2347», "b", some 1⟩], quote := "remand the proceedings to the agency to" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2347», "b/2", some 3⟩, rules := [{ kind := .duty, who := "court of appeals", what := "pass on issues presented when no hearing required and no factual issue", cond := ["agency held no hearing"], refs := [⟨UsLaw.Usc.T28.«s2347», "b", some 1⟩], quote := "pass on the issues presented, when a" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2347», "b/3", some 4⟩, rules := [{ kind := .duty, who := "court of appeals", what := "transfer proceedings to district court when factual issue presented without hearing requirement", cond := ["agency held no hearing"], refs := [⟨UsLaw.Usc.T28.«s2347», "b", some 1⟩], quote := "transfer the proceedings to a district court" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2347», "c", some 5⟩, rules := [{ kind := .power, who := "court of appeals", what := "order agency to take additional evidence and counterevidence", cond := ["additional evidence is material", "reasonable grounds for failure to adduce"], refs := [⟨UsLaw.Usc.T28.«s2347», "c/1", some 6⟩, ⟨UsLaw.Usc.T28.«s2347», "c/2", some 7⟩], quote := "court may order the additional evidence" },
+        { kind := .power, who := "agency", what := "modify findings of fact or order based on additional evidence", refs := [⟨UsLaw.Usc.T28.«s2347», "c", some 5⟩], quote := "agency may modify its findings of fact" },
+        { kind := .duty, who := "agency", what := "file additional evidence, findings, and modified order in court", refs := [⟨UsLaw.Usc.T28.«s2347», "c", some 5⟩], quote := "shall file in the court the additional" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2347», "c/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T28.«s2347», "c/2", some 7⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s2348 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2348»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2348», "", none⟩, rules := [{ kind := .duty, who := "Attorney General", what := "represent and control interests of Government in court proceedings", scope := "/us/usc/t28/ch158", quote := "Attorney General is responsible for and has" },
+        { kind := .right, who := "agency and parties in interest", what := "appear as parties and be represented by counsel", quote := "may appear as parties thereto of their" },
+        { kind := .right, who := "affected entities and individuals", what := "intervene in proceeding to review order", quote := "may intervene in any proceeding to review" },
+        { kind := .prohibition, who := "Attorney General", what := "not dispose of or discontinue review proceeding over objection", quote := "Attorney General may not dispose of or" },
+        { kind := .right, who := "intervenor", what := "prosecute, defend, or continue proceeding unaffected by Attorney General", quote := "intervenor may prosecute, defend, or continue" }] }],
+    worded := [none] }
+
+noncomputable def c_s2349 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2349»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2349», "a", some 0⟩, rules := [{ kind := .effect, who := "court of appeals", what := "acquires jurisdiction of proceeding on filing and service of petition", quote := "court of appeals has jurisdiction of the" },
+        { kind := .power, who := "court of appeals", what := "vacate previously granted stay orders or interlocutory injunctions upon record filing", quote := "has jurisdiction to vacate stay orders or" },
+        { kind := .power, who := "court of appeals", what := "exclusive jurisdiction to determine validity and enjoin, set aside, or suspend order", quote := "exclusive jurisdiction to make and enter, on" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2349», "b", some 1⟩, rules := [{ kind := .effect, who := "petition to review", what := "filing does not of itself stay or suspend agency order", quote := "filing of the petition to review does" },
+        { kind := .power, who := "court of appeals", what := "restrain or suspend operation of agency order pending determination", quote := "in its discretion may restrain or suspend" },
+        { kind := .duty, who := "petitioner", what := "give at least 5 days notice of hearing on interlocutory injunction", quote := "at least 5 days’ notice of" },
+        { kind := .power, who := "court of appeals", what := "grant temporary stay up to 60 days on irreparable damage finding", amt := "max 60 days", quote := "order a temporary stay or suspension, in" },
+        { kind := .power, who := "court of appeals", what := "continue temporary stay until decision on interlocutory injunction application", quote := "continue the temporary stay or suspension, in" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s2350 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2350»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2350», "a", some 0⟩, rules := [{ kind := .effect, who := "interlocutory injunction order or final judgment", what := "subject to Supreme Court review on writ of certiorari", quote := "subject to review by the Supreme Court" },
+        { kind := .procedure, who := "person", what := "apply for certiorari within 45 days of interlocutory order, 90 of judgment", when := "within 45 days of order; within 90 days of judgment", quote := "Application for the writ shall be made" },
+        { kind := .right, who := "United States, agency, or aggrieved party", what := "file petition for writ of certiorari", quote := "United States, the agency, or an" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2350», "b", some 1⟩, rules := [{ kind := .effect, who := "proceedings under chapter", what := "certification and stay provisions apply to proceedings under chapter", scope := "/us/usc/t28/ch158", quote := "certification, and of section 2101(f) of this title, regarding stays" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s2351 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2351»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2351», "", none⟩, rules := [{ kind := .power, who := "district court", what := "enforce and enjoin violations of orders issued under specified provision", quote := "several district courts have jurisdiction specifically to" }] }],
+    worded := [none] }
+
+noncomputable def c_s2361 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2361»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2361», "", none⟩, rules := [{ kind := .power, who := "district court", what := "issue process and restrain proceedings affecting involved property or obligation", quote := "district court may issue its process for" },
+        { kind := .procedure, who := "district court", what := "direct return time and marshal service for interpleader process", quote := "process and order shall be returnable at" },
+        { kind := .power, who := "district court", what := "hear case, discharge plaintiff, make injunction permanent, and enforce judgment", quote := "Such district court shall hear and determine" }] }],
+    worded := [none] }
+
+noncomputable def c_s2401 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2401»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2401», "a", some 0⟩, rules := [{ kind := .prohibition, who := "plaintiff", what := "not commence civil action against United States after six years", exc := ["chapter 71 of title 41 applies"], when := "within 6 years after action accrues", quote := "barred unless the complaint is filed within" },
+        { kind := .right, who := "person under disability or beyond seas", what := "commence action within three years after disability ceases", when := "within 3 years after disability ceases", quote := "may be commenced within three years after" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2401», "b", some 1⟩, rules := [{ kind := .prohibition, who := "claimant", what := "not assert tort claim against United States unless timely presented and filed", when := "presented within 2 years; action within 6 months of denial", quote := "tort claim against the United States shall" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s2402 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2402»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2402», "", none⟩, rules := [{ kind := .procedure, who := "court", what := "try action against United States without jury", exc := ["chapter 179 applies", "action under 1346(a)(1) requested with jury"], refs := [⟨UsLaw.Usc.T28.«s1346», "", none⟩, ⟨UsLaw.Usc.T28.«s1346», "a/1", some 1⟩], quote := "any action against the United States under" }] }],
+    worded := [none] }
+
+noncomputable def c_s2403 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2403»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2403», "a", some 0⟩, rules := [{ kind := .duty, who := "court of the United States", what := "certify Act of Congress constitutionality question to AG and permit intervention", quote := "court shall certify such fact to the" },
+        { kind := .right, who := "United States", what := "have party rights and court cost liabilities regarding constitutionality question", quote := "United States shall, subject to the applicable" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s2403», "b", some 1⟩, rules := [{ kind := .duty, who := "court of the United States", what := "certify State statute constitutionality question to state AG and permit intervention", quote := "court shall certify such fact to the" },
+        { kind := .right, who := "State", what := "have party rights and court cost liabilities regarding constitutionality question", quote := "State shall, subject to the applicable" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s2404 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2404»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2404», "", none⟩, rules := [{ kind := .effect, who := "civil action for damages", what := "does not abate on defendant's death but survives against estate", quote := "shall not abate on the death of" }] }],
+    worded := [none] }
+
+noncomputable def c_s2405 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2405»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2405», "", none⟩, rules := [{ kind := .permission, who := "United States", what := "summon debtors of corporation as garnishees", scope := "actions against corporation for money recovery", quote := "debtors of the corporation may be summoned" },
+        { kind := .duty, who := "person summoned", what := "appear in open court and depose in writing", quote := "Any person so summoned shall appear" },
+        { kind := .power, who := "court", what := "enter judgment for United States for admitted sum", quote := "judgment may be entered in favor" },
+        { kind := .prohibition, who := "court", what := "enter judgment against garnishee", exc := ["judgment rendered against corporation", "sum is actually due"], quote := "judgment shall not be entered against" },
+        { kind := .permission, who := "United States", what := "tender an issue upon garnishee deposition", when := "garnishee deposes he is not indebted", quote := "an issue may be tendered by" },
+        { kind := .duty, who := "court", what := "enter judgment for United States with costs", when := "verdict rendered against garnishee", quote := "judgment shall be entered in favor" },
+        { kind := .penalty, who := "garnishee", what := "attachment for contempt", cond := ["garnishee fails to appear at summoned term"], quote := "shall be subject to attachment for" }] }],
+    worded := [none] }
+
+noncomputable def c_s2406 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2406»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2406», "", none⟩, rules := [{ kind := .prohibition, who := "court", what := "admit evidence supporting defendant's claim for credit", exc := ["claim disallowed by GAO", "or newly obtained vouchers prevented presentation"], scope := "action by US against individual", refs := [⟨UsLaw.Usc.T28.«s2406», "", none⟩], quote := "evidence supporting the defendant’s claim for" }] }],
+    worded := [none] }
+
+noncomputable def c_s2407 : Coverage :=
+  { sec := UsLaw.Usc.T28.«s2407»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T28.«s2407», "", none⟩, rules := [{ kind := .duty, who := "court", what := "grant judgment upon motion", exc := ["continuance is granted under this section"], scope := "action against person accountable for public money", quote := "court shall grant judgment upon motion" },
+        { kind := .permission, who := "court", what := "grant continuance", cond := ["defendant states under oath equitable entitlement to disallowed credits"], quote := "A continuance may be granted if" },
+        { kind := .permission, who := "court", what := "grant continuance", cond := ["action commenced on sealed instrument and original required"], quote := "continuance may also be granted if" }] }],
+    worded := [none] }
+
+noncomputable def all : List Coverage := [c_s1863, c_s1864, c_s1865, c_s1866, c_s1867, c_s1868, c_s1869, c_s1870, c_s1871, c_s1872, c_s1873, c_s1874, c_s1875, c_s1876, c_s1877, c_s1878, c_s1911, c_s1912, c_s1913, c_s1914, c_s1915, c_s1915A, c_s1916, c_s1917, c_s1918, c_s1919, c_s1920, c_s1921, c_s1922, c_s1923, c_s1924, c_s1925, c_s1926, c_s1927, c_s1928, c_s1929, c_s1930, c_s1931, c_s1932, c_s1961, c_s1962, c_s1963, c_s1964, c_s2, c_s2001, c_s2002, c_s2003, c_s2004, c_s2005, c_s2006, c_s2007, c_s2041, c_s2042, c_s2043, c_s2044, c_s2045, c_s2071, c_s2072, c_s2073, c_s2074, c_s2075, c_s2077, c_s2101, c_s2102, c_s2104, c_s2105, c_s2106, c_s2107, c_s2108, c_s2109, c_s2111, c_s2112, c_s2113, c_s2201, c_s2202, c_s2241, c_s2242, c_s2243, c_s2244, c_s2245, c_s2246, c_s2247, c_s2248, c_s2249, c_s2250, c_s2251, c_s2252, c_s2253, c_s2254, c_s2255, c_s2261, c_s2262, c_s2263, c_s2264, c_s2265, c_s2266, c_s2283, c_s2284, c_s2321, c_s2322, c_s2323, c_s2341, c_s2342, c_s2343, c_s2344, c_s2345, c_s2346, c_s2347, c_s2348, c_s2349, c_s2350, c_s2351, c_s2361, c_s2401, c_s2402, c_s2403, c_s2404, c_s2405, c_s2406, c_s2407]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s601, c_s602, c_s603, c_s604, c_s605, c_s606, c_s607, c_s608, c_s609, c_s610, c_s611, c_s612, c_s613, c_s620, c_s621, c_s622, c_s623, c_s624, c_s625, c_s626, c_s627, c_s628, c_s629, c_s631, c_s632, c_s633, c_s634, c_s635, c_s636, c_s637, c_s638, c_s639, c_s81, c_s81A, c_s82, c_s83, c_s84, c_s85, c_s86, c_s87, c_s88, c_s89, c_s90, c_s91, c_s92, c_s93, c_s94, c_s95, c_s96, c_s97, c_s98, c_s99, c_s1251, c_s1253, c_s1254, c_s1257, c_s1258, c_s1259, c_s1260, c_s1291].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s1292, c_s1294, c_s1295, c_s1296, c_s1330, c_s1331, c_s1332, c_s1333, c_s1334, c_s1335, c_s1336, c_s1337, c_s1338, c_s1339, c_s1340, c_s1341, c_s1342, c_s1343, c_s1344, c_s1345, c_s1346, c_s1347, c_s1348, c_s1349, c_s1350, c_s1351, c_s1352, c_s1353, c_s1354, c_s1355, c_s1356, c_s1357, c_s1358, c_s1359, c_s1360, c_s1361, c_s1362, c_s1363, c_s1364, c_s1365, c_s1366, c_s1367, c_s1368, c_s1369, c_s1390, c_s1391, c_s1394, c_s1395, c_s1396, c_s1397, c_s1398, c_s1399, c_s1400, c_s1401, c_s1402, c_s1403, c_s1404, c_s1405, c_s1406, c_s1407].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s1863, c_s1864, c_s1865, c_s1866, c_s1867, c_s1868, c_s1869, c_s1870, c_s1871, c_s1872, c_s1873, c_s1874, c_s1875, c_s1876, c_s1877, c_s1878, c_s1911, c_s1912, c_s1913, c_s1914, c_s1915, c_s1915A, c_s1916, c_s1917, c_s1918, c_s1919, c_s1920, c_s1921, c_s1922, c_s1923, c_s1924, c_s1925, c_s1926, c_s1927, c_s1928, c_s1929, c_s1930, c_s1931, c_s1932, c_s1961, c_s1962, c_s1963, c_s1964, c_s2, c_s2001, c_s2002, c_s2003, c_s2004, c_s2005, c_s2006, c_s2007, c_s2041, c_s2042, c_s2043, c_s2044, c_s2045, c_s2071, c_s2072, c_s2073, c_s2074, c_s2075, c_s2077, c_s2101, c_s2102, c_s2104, c_s2105, c_s2106, c_s2107, c_s2108, c_s2109, c_s2111, c_s2112, c_s2113, c_s2201, c_s2202, c_s2241, c_s2242, c_s2243, c_s2244].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s2245, c_s2246, c_s2247, c_s2248, c_s2249, c_s2250, c_s2251, c_s2252, c_s2253, c_s2254, c_s2255, c_s2261, c_s2262, c_s2263, c_s2264, c_s2265, c_s2266, c_s2283, c_s2284, c_s2321, c_s2322, c_s2323, c_s2341, c_s2342, c_s2343, c_s2344, c_s2345, c_s2346, c_s2347, c_s2348, c_s2349, c_s2350, c_s2351, c_s2361, c_s2401, c_s2402, c_s2403, c_s2404, c_s2405, c_s2406, c_s2407].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T28.N2

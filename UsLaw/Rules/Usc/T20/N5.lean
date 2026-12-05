@@ -1,2098 +1,35 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Usc.T18.S2
+import UsLaw.Usc.T17.S0
+import UsLaw.Usc.T20.S1
+import UsLaw.Usc.T20.S10
 import UsLaw.Usc.T20.S2
-import UsLaw.Usc.T20.S3
+import UsLaw.Usc.T20.S7
+import UsLaw.Usc.T42.S12
+import UsLaw.Usc.T5.S3
 
 namespace UsLaw.Rules.Usc.T20.N5
 open UsLaw
 
-noncomputable def c_s1161aa_1 : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1161aa–1»,
+noncomputable def c_s9905 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s9905»,
     items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1161aa–1», "", none⟩, rules := [{ kind := .appropriation, who := "Congress", what := "appropriate $11,500,000 for fiscal years 2009-2014", when := "fiscal years 2009-2014", amt := "$11500000", quote := "authorized to be appropriated, and there are" }] }],
+      { loc := ⟨UsLaw.Usc.T20.«s9905», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s9905», "1", some 0⟩, rules := [{ kind := .definition, who := "field-based course", what := "course requiring students teach minimum 3 lessons", quote := "“field-based course” means a course" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s9905», "2", some 1⟩, rules := [{ kind := .definition, who := "institution of higher education", what := "meaning given that term by cited reference", quote := "“institution of higher education” has the" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s9905», "3", some 2⟩, rules := [{ kind := .definition, who := "master teacher", what := "individual meeting advanced degree, coursework, and teaching requirements", refs := [⟨UsLaw.Usc.T20.«s9905», "3/A", some 3⟩, ⟨UsLaw.Usc.T20.«s9905», "3/B", some 4⟩, ⟨UsLaw.Usc.T20.«s9905», "3/C", some 5⟩, ⟨UsLaw.Usc.T20.«s9905», "3/D", some 6⟩], quote := "“master teacher” means an individual" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s9905», "3/A", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s9905», "3/B", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s9905», "3/C", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s9905», "3/D", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s9905», "4", some 7⟩, rules := [{ kind := .definition, who := "mentor teacher", what := "K-12 teacher assisting training in field-based course", refs := [⟨UsLaw.Usc.T20.«s9905», "1", some 0⟩], quote := "“mentor teacher” means an elementary" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s9905», "5", some 8⟩, rules := [{ kind := .definition, who := "Director", what := "Director of the National Science Foundation", quote := "“Director” means the Director of the" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s9906 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s9906»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s9906», "", none⟩, rules := [{ kind := .appropriation, who := "Director", what := "funds to carry out chapter", when := "fiscal years 2011 through 2013", amt := "$10,000,000 for each fiscal year", quote := "authorized to be appropriated to the" }] }],
     worded := [none] }
-
-noncomputable def c_s1161b : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1161b»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1161b», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "award competitive grants to States for STEM study", refs := [⟨UsLaw.Usc.T20.«s1161b», "f", some 30⟩], quote := "Secretary is authorized to award grants" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161b», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161b», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "State", what := "submit grant application to Secretary", refs := [⟨UsLaw.Usc.T20.«s1161b», "c", some 7⟩, ⟨UsLaw.Usc.T20.«s1161b», "d", some 18⟩], quote := "shall submit an application to the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161b», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161b», "b/2/A", some 4⟩, rules := [{ kind := .procedure, who := "State", what := "describe program applying for in application", refs := [⟨UsLaw.Usc.T20.«s1161b», "b/1", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161b», "b/2/B", some 5⟩, rules := [{ kind := .procedure, who := "State", what := "describe priority set by Governor in application", cond := ["applicable"], refs := [⟨UsLaw.Usc.T20.«s1161b», "b/1", some 2⟩, ⟨UsLaw.Usc.T20.«s1161b», "c/4", some 14⟩, ⟨UsLaw.Usc.T20.«s1161b», "d/3", some 25⟩], quote := "priority set by the Governor" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161b», "b/2/C", some 6⟩, rules := [{ kind := .procedure, who := "State", what := "describe how State will meet matching requirements", refs := [⟨UsLaw.Usc.T20.«s1161b», "b/1", some 2⟩, ⟨UsLaw.Usc.T20.«s1161b», "e", some 29⟩], quote := "how the State will meet" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161b», "c", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161b», "c/1", some 8⟩, rules := [{ kind := .duty, who := "Secretary", what := "award grants providing scholarship support", refs := [⟨UsLaw.Usc.T20.«s1161b», "c/2", some 9⟩], quote := "Secretary shall award grants under this" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161b», "c/2", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161b», "c/2/A", some 10⟩, rules := [{ kind := .right, who := "student", what := "be eligible for scholarship under subsection c", cond := ["meets requirements of ref"], refs := [⟨UsLaw.Usc.T20.«s1161b», "c/1", some 8⟩], quote := "meets the requirements of" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161b», "c/2/B", some 11⟩, rules := [{ kind := .right, who := "student", what := "be eligible for scholarship under subsection c", cond := ["is first-year full-time undergraduate"], refs := [⟨UsLaw.Usc.T20.«s1161b», "c/1", some 8⟩], quote := "full-time student in the student’s first year" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161b», "c/2/C", some 12⟩, rules := [{ kind := .right, who := "student", what := "be eligible for scholarship under subsection c", cond := ["completed rigorous math and science curriculum"], refs := [⟨UsLaw.Usc.T20.«s1161b», "c/1", some 8⟩, ⟨UsLaw.Usc.T20.«s1161b», "c/3", some 13⟩], quote := "completed a rigorous secondary school curriculum" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161b», "c/3", some 13⟩, rules := [{ kind := .duty, who := "participating State", what := "determine requirements for rigorous secondary school curriculum", refs := [⟨UsLaw.Usc.T20.«s1161b», "c/2/C", some 12⟩], quote := "Each participating State shall determine" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161b», "c/4", some 14⟩, rules := [{ kind := .power, who := "Governor of a State", what := "set priority for awarding scholarships under subsection c", refs := [⟨UsLaw.Usc.T20.«s1161b», "c/1", some 8⟩], quote := "Governor of a State may set" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161b», "c/5", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161b», "c/5/A", some 16⟩, rules := [{ kind := .duty, who := "Secretary", what := "award scholarships not exceeding $5000 per student", amt := "<= $5000", refs := [⟨UsLaw.Usc.T20.«s1161b», "c/1", some 8⟩], quote := "amount that does not exceed $5,000" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161b», "c/5/B", some 17⟩, rules := [{ kind := .duty, who := "Secretary", what := "award scholarships for at most one year", amt := "<= 1 year", refs := [⟨UsLaw.Usc.T20.«s1161b», "c/1", some 8⟩], quote := "not more than one year" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161b», "d", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161b», "d/1", some 19⟩, rules := [{ kind := .duty, who := "Secretary", what := "award grants providing scholarship support", refs := [⟨UsLaw.Usc.T20.«s1161b», "d/2", some 20⟩], quote := "Secretary shall award grants under this" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161b», "d/2", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161b», "d/2/A", some 21⟩, rules := [{ kind := .right, who := "student", what := "be eligible for scholarship under subsection d", cond := ["meets requirements of ref"], refs := [⟨UsLaw.Usc.T20.«s1161b», "d/1", some 19⟩], quote := "meets the requirements of" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161b», "d/2/B", some 22⟩, rules := [{ kind := .right, who := "student", what := "be eligible for scholarship under subsection d", cond := ["completed at least first year full-time"], refs := [⟨UsLaw.Usc.T20.«s1161b», "d/1", some 19⟩], quote := "full-time student who has completed" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161b», "d/2/C", some 23⟩, rules := [{ kind := .right, who := "student", what := "be eligible for scholarship under subsection d", cond := ["enrolled in bachelor's STEM or health field"], refs := [⟨UsLaw.Usc.T20.«s1161b», "d/1", some 19⟩], quote := "enrolled in a program of undergraduate" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161b», "d/2/D", some 24⟩, rules := [{ kind := .right, who := "student", what := "be eligible for scholarship under subsection d", cond := ["obtained cumulative GPA of at least 3.0"], refs := [⟨UsLaw.Usc.T20.«s1161b», "d/1", some 19⟩], quote := "cumulative grade point average of at least" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161b», "d/3", some 25⟩, rules := [{ kind := .power, who := "Governor of a State", what := "set priority for awarding scholarships under subsection d", refs := [⟨UsLaw.Usc.T20.«s1161b», "d/1", some 19⟩], quote := "Governor of a State may set" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161b», "d/4", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161b», "d/4/A", some 27⟩, rules := [{ kind := .duty, who := "Secretary", what := "award scholarships not exceeding $5000 per academic year", amt := "<= $5000", refs := [⟨UsLaw.Usc.T20.«s1161b», "d/1", some 19⟩], quote := "does not exceed $5,000 per student" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161b», "d/4/B", some 28⟩, rules := [{ kind := .duty, who := "Secretary", what := "award scholarships not exceeding $20000 aggregate per student", amt := "<= $20000", refs := [⟨UsLaw.Usc.T20.«s1161b», "d/1", some 19⟩], quote := "does not exceed $20,000 per student" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161b», "e", some 29⟩, rules := [{ kind := .duty, who := "State", what := "provide matching funds equal to 50 percent received", amt := "50%", quote := "State shall provide matching funds" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161b», "f", some 30⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize appropriations for fiscal years 2009 through 2014", quote := "authorized to be appropriated to carry out" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161b», "g", some 31⟩, rules := [{ kind := .definition, who := "Governor", what := "chief executive officer of a State", quote := "“Governor” means the chief executive officer" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31] }
-
-noncomputable def c_s1161c : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1161c»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1161c», "a", some 0⟩, rules := [{ kind := .purpose, who := "Congress", what := "provide grants for high-growth job skill training", refs := [⟨UsLaw.Usc.T20.«s1161c», "a/1", some 1⟩, ⟨UsLaw.Usc.T20.«s1161c», "a/2", some 2⟩], quote := "purpose of this section is to provide" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161c», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161c», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161c», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161c», "b/1", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "award competitive grants to eligible partnerships", refs := [⟨UsLaw.Usc.T20.«s1161c», "a", some 0⟩, ⟨UsLaw.Usc.T20.«s1161c», "k", some 49⟩, ⟨UsLaw.Usc.T20.«s1161c», "j/1", some 33⟩], quote := "Secretary shall award grants, on a competitive" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161c», "b/2", some 5⟩, rules := [{ kind := .duty, who := "Secretary", what := "award grants for 36 to 60 months", amt := ">= 36 months, <= 60 months", quote := "period of not less than 36 months" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161c», "b/3", some 6⟩, rules := [{ kind := .duty, who := "eligible partnership", what := "use funds to supplement and not supplant other funds", refs := [⟨UsLaw.Usc.T20.«s1161c», "c", some 7⟩], quote := "used to supplement, and not supplant" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161c», "c", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161c», "c/1", some 8⟩, rules := [{ kind := .permission, who := "eligible partnership", what := "use grant funds to expand or create for-credit programs", refs := [⟨UsLaw.Usc.T20.«s1161c», "b/1", some 4⟩], quote := "grant funds provided under this section may" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161c», "c/2", some 9⟩, rules := [{ kind := .permission, who := "eligible partnership", what := "use grant funds to adapt college offerings to schedules", refs := [⟨UsLaw.Usc.T20.«s1161c», "b/1", some 4⟩], quote := "grant funds provided under this section may" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161c», "c/3", some 10⟩, rules := [{ kind := .permission, who := "eligible partnership", what := "use grant funds to purchase equipment", refs := [⟨UsLaw.Usc.T20.«s1161c», "b/1", some 4⟩], quote := "grant funds provided under this section may" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161c», "c/4", some 11⟩, rules := [{ kind := .permission, who := "eligible partnership", what := "use grant funds to strengthen student outreach efforts", refs := [⟨UsLaw.Usc.T20.«s1161c», "b/1", some 4⟩], quote := "grant funds provided under this section may" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161c», "c/5", some 12⟩, rules := [{ kind := .permission, who := "eligible partnership", what := "use grant funds to expand worksite learning and training", refs := [⟨UsLaw.Usc.T20.«s1161c», "b/1", some 4⟩], quote := "grant funds provided under this section may" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161c», "c/6", some 13⟩, rules := [{ kind := .permission, who := "eligible partnership", what := "use grant funds for other Secretary-determined consistent activities", refs := [⟨UsLaw.Usc.T20.«s1161c», "b/1", some 4⟩], quote := "grant funds provided under this section may" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161c», "d", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161c», "d/1", some 15⟩, rules := [{ kind := .procedure, who := "eligible partnership", what := "submit grant application to Secretary", quote := "shall submit an application to the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161c», "d/2", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161c», "d/2/A", some 17⟩, rules := [{ kind := .procedure, who := "eligible partnership", what := "describe training provision for high-growth occupations in application", refs := [⟨UsLaw.Usc.T20.«s1161c», "d/1", some 15⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161c», "d/2/B", some 18⟩, rules := [{ kind := .procedure, who := "eligible partnership", what := "describe employer and labor consultation in application", refs := [⟨UsLaw.Usc.T20.«s1161c», "d/1", some 15⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161c», "e", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161c», "e/1", some 20⟩, rules := [{ kind := .duty, who := "Secretary", what := "give priority to applications serving nontraditional students", refs := [⟨UsLaw.Usc.T20.«s1161c», "j/2", some 40⟩], quote := "give priority to applications focused on serving" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161c», "e/2", some 21⟩, rules := [{ kind := .duty, who := "Secretary", what := "ensure equitable grant distribution among urban and rural areas", quote := "ensure an equitable distribution of grant funds" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161c», "e/3", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161c», "e/3/A", some 23⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider institution's capability to offer instruction programs", quote := "take into consideration the capability of an" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161c», "e/3/B", some 24⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider institution's capability to involve business and place graduates", quote := "take into consideration the capability of an" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161c», "e/3/C", some 25⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider institution's capability to serve adult or displaced workers", quote := "take into consideration the capability of an" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161c», "f", some 26⟩, rules := [{ kind := .permission, who := "grantee", what := "use up to five percent of grant for administration", amt := "<= 5%", quote := "use not more than five percent of" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161c», "g", some 27⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide technical assistance to grantees throughout grant period", quote := "Secretary shall provide technical assistance to grantees" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161c», "h", some 28⟩, rules := [{ kind := .duty, who := "Secretary", what := "evaluate program effectiveness and disseminate findings to public", quote := "Secretary shall conduct an evaluation of the" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161c», "i", some 29⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "report legislative recommendations to authorizing committees", when := "within 36 months after first grant", refs := [⟨UsLaw.Usc.T20.«s1161c», "i/1", some 30⟩, ⟨UsLaw.Usc.T20.«s1161c», "i/2", some 31⟩], quote := "Comptroller General shall report to the authorizing" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161c», "i/1", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161c», "i/2", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161c», "j", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161c», "j/1", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161c», "j/1/A", some 34⟩, rules := [{ kind := .definition, who := "eligible partnership", what := "partnership including institution, employer/board/intermediary, and optional labor union", refs := [⟨UsLaw.Usc.T20.«s1161c», "j/1/A/i", some 35⟩, ⟨UsLaw.Usc.T20.«s1161c», "j/1/A/ii", some 36⟩, ⟨UsLaw.Usc.T20.«s1161c», "j/1/A/iii", some 37⟩, ⟨UsLaw.Usc.T20.«s1161c», "j/1/B", some 38⟩], quote := "“eligible partnership” means a partnership that includes" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161c», "j/1/A/i", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161c», "j/1/A/ii", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161c», "j/1/A/iii", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161c», "j/1/B", some 38⟩, rules := [{ kind := .permission, who := "eligible partnership", what := "include State board if State lacks local boards", refs := [⟨UsLaw.Usc.T20.«s1161c», "j/1/A", some 34⟩], quote := "eligible partnership may include a State board" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161c», "j/1/C", some 39⟩, rules := [{ kind := .effect, who := "eligible partnership", what := "existing partnership on August 14, 2008 may apply", quote := "Nothing in this subsection shall be construed" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161c», "j/2", some 40⟩, rules := [{ kind := .definition, who := "nontraditional student", what := "independent, non-traditional attendee who enrolled late or works full-time", refs := [⟨UsLaw.Usc.T20.«s1161c», "j/2/A", some 41⟩, ⟨UsLaw.Usc.T20.«s1161c», "j/2/B", some 42⟩, ⟨UsLaw.Usc.T20.«s1161c», "j/2/C", some 46⟩], quote := "“nontraditional student” means a student" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161c», "j/2/A", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161c», "j/2/B", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161c», "j/2/B/i", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161c», "j/2/B/ii", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161c», "j/2/B/iii", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161c», "j/2/C", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161c», "j/2/C/i", some 47⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161c», "j/2/C/ii", some 48⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161c», "k", some 49⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize appropriations for fiscal years 2009 through 2014", quote := "authorized to be appropriated to carry out" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49] }
-
-noncomputable def c_s1161d : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1161d»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1161d», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161d», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "award grants to expand registered nursing faculty and facilities", refs := [⟨UsLaw.Usc.T20.«s1161d», "f", some 44⟩], quote := "Secretary shall award grants to institutions of" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161d», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "award grants to accommodate graduate nursing or nurse teacher students", refs := [⟨UsLaw.Usc.T20.«s1161d», "f", some 44⟩], quote := "Secretary shall award grants to institutions of" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161d», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161d», "b/1", some 4⟩, rules := [{ kind := .duty, who := "institution of higher education", what := "determine four-year average matriculated nursing students", quote := "Each institution of higher education that offers" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161d», "b/2", some 5⟩, rules := [{ kind := .procedure, who := "institution of higher education", what := "submit application including average matriculated student number", refs := [⟨UsLaw.Usc.T20.«s1161d», "b/1", some 4⟩], quote := "submit an application to the Secretary at" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161d», "b/3", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161d», "b/3/A", some 7⟩, rules := [{ kind := .duty, who := "institution of higher education", what := "assure enrolled nurses pursue graduate degree under facility contract", refs := [⟨UsLaw.Usc.T20.«s1161d», "c/2/B", some 24⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161d», "b/3/A/i", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161d», "b/3/A/ii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161d», "b/3/B", some 10⟩, rules := [{ kind := .duty, who := "institution of higher education", what := "assure partner hospital or facility serves as clinical site", cond := ["program requires clinical site"], refs := [⟨UsLaw.Usc.T20.«s1161d», "c/2/B", some 24⟩], quote := "hospital or health facility of employment will" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161d», "b/3/C", some 11⟩, rules := [{ kind := .duty, who := "institution of higher education", what := "assure enrolled individuals maintain part-time employment and income", refs := [⟨UsLaw.Usc.T20.«s1161d», "c/2/B", some 24⟩], quote := "maintain their employment on at least a" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161d», "b/3/C/i", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161d», "b/3/C/ii", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161d», "b/3/D", some 14⟩, rules := [{ kind := .duty, who := "institution of higher education", what := "assure scholarship recipients required to teach two years per year supported", refs := [⟨UsLaw.Usc.T20.«s1161d», "c/2/B/ii/III", some 31⟩], quote := "required to teach for two years in" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161d», "c", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161d», "c/1", some 16⟩, rules := [{ kind := .power, who := "Secretary", what := "provide $3000 per excess matriculated nursing student", when := "each academic year after 2009-2010", amt := "$3000 * (c/1/A - c/1/B)", refs := [⟨UsLaw.Usc.T20.«s1161d», "c/1/A", some 17⟩, ⟨UsLaw.Usc.T20.«s1161d», "c/1/B", some 18⟩, ⟨UsLaw.Usc.T20.«s1161d», "b/1", some 4⟩], quote := "Secretary is authorized to provide to each" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161d», "c/1/A", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161d», "c/1/B", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161d», "c/2", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161d», "c/2/A", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161d», "c/2/A/i", some 21⟩, rules := [{ kind := .duty, who := "Secretary", what := "use 20 percent of funds for graduate-level nursing grants", amt := "20%", refs := [⟨UsLaw.Usc.T20.«s1161d», "c/2/D", some 36⟩], quote := "use 20 percent of such funds" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161d», "c/2/A/ii", some 22⟩, rules := [{ kind := .duty, who := "Secretary", what := "use 40 percent of funds for baccalaureate nursing grants", amt := "40%", refs := [⟨UsLaw.Usc.T20.«s1161d», "c/2/D", some 36⟩], quote := "use 40 percent of such funds" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161d», "c/2/A/iii", some 23⟩, rules := [{ kind := .duty, who := "Secretary", what := "use 40 percent of funds for associate nursing grants", amt := "40%", refs := [⟨UsLaw.Usc.T20.«s1161d», "c/2/D", some 36⟩], quote := "use 40 percent of such funds" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161d», "c/2/B", some 24⟩, rules := [{ kind := .permission, who := "institution of higher education", what := "use grants for hospital partnerships to improve nursing education", refs := [⟨UsLaw.Usc.T20.«s1161d», "c/2/B/i", some 25⟩, ⟨UsLaw.Usc.T20.«s1161d», "c/2/B/ii", some 28⟩], quote := "Grants awarded under this section may be" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161d», "c/2/B/i", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161d», "c/2/B/i/I", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161d», "c/2/B/i/II", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161d», "c/2/B/ii", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161d», "c/2/B/ii/I", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161d», "c/2/B/ii/II", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161d», "c/2/B/ii/III", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161d», "c/2/C", some 32⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider geographic distribution, urban/rural areas, and range of institutions", refs := [⟨UsLaw.Usc.T20.«s1161d», "c/2/C/i", some 33⟩, ⟨UsLaw.Usc.T20.«s1161d», "c/2/C/ii", some 34⟩, ⟨UsLaw.Usc.T20.«s1161d», "c/2/C/iii", some 35⟩], quote := "In awarding grants under this section, the" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161d», "c/2/C/i", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161d», "c/2/C/ii", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161d», "c/2/C/iii", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161d», "c/2/D", some 36⟩, rules := [{ kind := .duty, who := "Secretary", what := "use remaining category funds equally for other nursing program categories", cond := ["funds remain after awarding all category applicants"], refs := [⟨UsLaw.Usc.T20.«s1161d», "c/2/A", some 20⟩], quote := "Secretary shall use equal amounts of the" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161d», "c/2/E", some 37⟩, rules := [{ kind := .power, who := "Secretary", what := "award at most 10 percent of appropriation for optional purposes", amt := "<= 10%", refs := [⟨UsLaw.Usc.T20.«s1161d», "c/2/B", some 24⟩], quote := "Secretary may award not more than ten" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161d», "d", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161d», "d/1", some 39⟩, rules := [{ kind := .definition, who := "health facility", what := "specified health centers, hospitals, clinics, homes, agencies, or departments", quote := "“health facility” means an Indian health service" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161d», "d/2", some 40⟩, rules := [{ kind := .definition, who := "accredited", what := "meaning given in section 801 of Public Health Service Act", quote := "“accredited” and “school of nursing” have" },
-        { kind := .definition, who := "school of nursing", what := "meaning given in section 801 of Public Health Service Act", quote := "“accredited” and “school of nursing” have" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161d», "e", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161d», "e/1", some 42⟩, rules := [{ kind := .prohibition, who := "grantee", what := "use grant funds for construction of new facilities", quote := "Funds provided under this section may not" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161d», "e/2", some 43⟩, rules := [{ kind := .effect, who := "grantee", what := "funds may be used for repair or renovation of facilities", refs := [⟨UsLaw.Usc.T20.«s1161d», "e/1", some 42⟩], quote := "Nothing in paragraph (1) shall be" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161d», "f", some 44⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize appropriations for fiscal years 2009 through 2014", quote := "authorized to be appropriated to carry out" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44] }
-
-noncomputable def c_s1161e : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1161e»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1161e», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "award three-year competitive grants to eligible institutions", refs := [⟨UsLaw.Usc.T20.«s1161e», "f", some 42⟩, ⟨UsLaw.Usc.T20.«s1161e», "a/1", some 1⟩, ⟨UsLaw.Usc.T20.«s1161e», "a/2", some 2⟩, ⟨UsLaw.Usc.T20.«s1161e», "a/3", some 3⟩], quote := "Secretary is authorized to award three-year grants" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161e», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161e», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161e», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161e», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161e», "b/1", some 5⟩, rules := [{ kind := .definition, who := "eligible institution", what := "institution of higher education as defined in referenced section", quote := "“eligible institution” means an institution of higher education" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161e», "b/2", some 6⟩, rules := [{ kind := .definition, who := "free institution", what := "institution that emerged out of Western civilization", quote := "“free institution” means an institution that emerged" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161e», "b/3", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161e», "b/3/A", some 8⟩, rules := [{ kind := .definition, who := "traditional American history", what := "significant trends and issues shaping American history course", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161e», "b/3/B", some 9⟩, rules := [{ kind := .definition, who := "traditional American history", what := "key episodes, turning points, and leading figures involved", quote := "key episodes, turning points, and leading figures" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161e», "c", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161e», "c/1", some 11⟩, rules := [{ kind := .procedure, who := "eligible institution", what := "submit application to Secretary as reasonably required", quote := "shall submit an application to the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161e», "c/2", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161e», "c/2/A", some 13⟩, rules := [{ kind := .procedure, who := "eligible institution", what := "describe in application fund use for subsection (e) activities", refs := [⟨UsLaw.Usc.T20.«s1161e», "e", some 22⟩], quote := "Each application submitted under paragraph (1) shall include" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161e», "c/2/B", some 14⟩, rules := [{ kind := .procedure, who := "eligible institution", what := "describe in application wide dissemination of information", refs := [⟨UsLaw.Usc.T20.«s1161e», "e/1/B", some 31⟩], quote := "how the eligible institution will ensure" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161e», "c/2/C", some 15⟩, rules := [{ kind := .procedure, who := "eligible institution", what := "describe activities under subsection (e)(2)(A) including entities", refs := [⟨UsLaw.Usc.T20.«s1161e», "e/2/A", some 38⟩], quote := "any activities to be undertaken pursuant" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161e», "c/2/D", some 16⟩, rules := [{ kind := .procedure, who := "eligible institution", what := "describe how funds will supplement not supplant non-Federal funds", refs := [⟨UsLaw.Usc.T20.«s1161e», "e", some 22⟩], quote := "how funds made available under this section" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161e», "c/2/E", some 17⟩, rules := [{ kind := .procedure, who := "eligible institution", what := "describe fiscal controls and accounting procedures for proper disbursement", quote := "such fiscal controls and accounting procedures" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161e», "d", some 18⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider capability of eligible institution in awarding grants", refs := [⟨UsLaw.Usc.T20.«s1161e», "d/1", some 19⟩, ⟨UsLaw.Usc.T20.«s1161e», "d/2", some 20⟩, ⟨UsLaw.Usc.T20.«s1161e», "d/3", some 21⟩], quote := "the Secretary shall take into consideration the capability" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161e», "d/1", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161e», "d/2", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161e», "d/3", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161e», "e", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161e», "e/1", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161e», "e/1/A", some 24⟩, rules := [{ kind := .duty, who := "eligible institution", what := "establish or strengthen academic programs or centers", refs := [⟨UsLaw.Usc.T20.«s1161e», "e/1/A/i", some 25⟩, ⟨UsLaw.Usc.T20.«s1161e», "e/1/A/ii", some 26⟩, ⟨UsLaw.Usc.T20.«s1161e», "e/1/A/iii", some 27⟩, ⟨UsLaw.Usc.T20.«s1161e», "e/1/A/iv", some 28⟩, ⟨UsLaw.Usc.T20.«s1161e», "e/1/A/v", some 29⟩, ⟨UsLaw.Usc.T20.«s1161e», "e/1/A/vi", some 30⟩], quote := "establish or strengthen academic programs or centers" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161e», "e/1/A/i", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161e», "e/1/A/ii", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161e», "e/1/A/iii", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161e», "e/1/A/iv", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161e», "e/1/A/v", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161e», "e/1/A/vi", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161e», "e/1/B", some 31⟩, rules := [{ kind := .duty, who := "eligible institution", what := "conduct outreach activities to ensure wide dissemination", refs := [⟨UsLaw.Usc.T20.«s1161e», "e/1/B/i", some 32⟩, ⟨UsLaw.Usc.T20.«s1161e», "e/1/B/ii", some 33⟩, ⟨UsLaw.Usc.T20.«s1161e», "e/1/B/iii", some 34⟩, ⟨UsLaw.Usc.T20.«s1161e», "e/1/B/iv", some 35⟩, ⟨UsLaw.Usc.T20.«s1161e», "e/1/B/v", some 36⟩], quote := "conduct outreach activities to ensure that information" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161e», "e/1/B/i", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161e», "e/1/B/ii", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161e», "e/1/B/iii", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161e», "e/1/B/iv", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161e», "e/1/B/v", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161e», "e/2", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161e», "e/2/A", some 38⟩, rules := [{ kind := .permission, who := "eligible institution", what := "use funds to support collaboration with entities", refs := [⟨UsLaw.Usc.T20.«s1161e», "e/2/A/i", some 39⟩, ⟨UsLaw.Usc.T20.«s1161e», "e/2/A/ii", some 40⟩], quote := "collaboration with entities such as" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161e», "e/2/A/i", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161e», "e/2/A/ii", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161e», "e/2/B", some 41⟩, rules := [{ kind := .permission, who := "eligible institution", what := "use funds to support other activities meeting section purposes", quote := "other activities that meet the purposes" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161e», "f", some 42⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize necessary sums for FY 2009 through 2014", quote := "authorized to be appropriated such sums as may" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42] }
-
-noncomputable def c_s1161f : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1161f»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1161f», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161f», "a/1", some 1⟩, rules := [{ kind := .definition, who := "grantee", what := "Teach For America, Inc.", quote := "“grantee” means Teach For America, Inc." }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161f», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161f», "a/3", some 3⟩, rules := [{ kind := .definition, who := "high-need local educational agency", what := "meaning given such term in referenced section", quote := "“high-need local educational agency” has the meaning" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161f», "b", some 4⟩, rules := [{ kind := .power, who := "Secretary", what := "award five-year grant to Teach For America, Inc.", refs := [⟨UsLaw.Usc.T20.«s1161f», "f", some 33⟩], quote := "Secretary is authorized to award a five-year grant" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161f», "c", some 5⟩, rules := [{ kind := .duty, who := "Secretary", what := "enter into agreement with grantee regarding fund uses", refs := [⟨UsLaw.Usc.T20.«s1161f», "c/1", some 6⟩, ⟨UsLaw.Usc.T20.«s1161f», "c/2", some 7⟩, ⟨UsLaw.Usc.T20.«s1161f», "c/3", some 8⟩], quote := "Secretary shall enter into an agreement with the grantee" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161f», "c/1", some 6⟩, rules := [{ kind := .duty, who := "grantee", what := "provide qualified teachers to high-need local educational agencies", quote := "provide teachers who meet the applicable State certification" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161f», "c/2", some 7⟩, rules := [{ kind := .duty, who := "grantee", what := "pay costs of recruiting, selecting, training, supporting new teachers", quote := "pay the costs of recruiting, selecting, training" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161f», "c/3", some 8⟩, rules := [{ kind := .duty, who := "grantee", what := "serve substantial number and percentage of underserved students", quote := "serve a substantial number and percentage of underserved" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161f», "d", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161f», "d/1", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161f», "d/1/A", some 11⟩, rules := [{ kind := .duty, who := "grantee", what := "recruit and select teachers through selective national process", quote := "Recruiting and selecting teachers through a highly selective" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161f», "d/1/B", some 12⟩, rules := [{ kind := .duty, who := "grantee", what := "provide preservice training through summer institute", quote := "Providing preservice training to such teachers through" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161f», "d/1/C", some 13⟩, rules := [{ kind := .duty, who := "grantee", what := "place teachers in high-need placements serving underserved students", quote := "Placing such teachers in schools and positions designated" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161f», "d/1/D", some 14⟩, rules := [{ kind := .duty, who := "grantee", what := "provide ongoing professional development for first two years", quote := "Providing ongoing professional development activities for such" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161f», "d/2", some 15⟩, rules := [{ kind := .duty, who := "grantee", what := "use all funds for teacher recruitment, selection, training, support", exc := ["f/2"], refs := [⟨UsLaw.Usc.T20.«s1161f», "b", some 4⟩, ⟨UsLaw.Usc.T20.«s1161f», "f/2", some 38⟩], quote := "grantee shall use all grant funds received under" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161f», "e", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161f», "e/1", some 17⟩, rules := [{ kind := .duty, who := "grantee", what := "provide annual report with specified teacher data to Secretary", refs := [⟨UsLaw.Usc.T20.«s1161f», "e/1/A", some 18⟩, ⟨UsLaw.Usc.T20.«s1161f», "e/1/B", some 19⟩, ⟨UsLaw.Usc.T20.«s1161f», "e/1/C", some 20⟩], quote := "grantee shall provide to the Secretary an annual report" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161f», "e/1/A", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161f», "e/1/B", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161f», "e/1/C", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161f», "e/2", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161f», "e/2/A", some 22⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide for study examining student achievement levels", refs := [⟨UsLaw.Usc.T20.«s1161f», "f", some 33⟩], quote := "Secretary shall provide for a study that examines" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161f», "e/2/B", some 23⟩, rules := [{ kind := .duty, who := "Secretary", what := "compare within same schools achievement gains between teacher groups", quote := "study shall compare, within the same schools" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161f», "e/2/C", some 24⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide study at least once every three years", quote := "Secretary shall provide for such a study not" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161f», "e/2/D", some 25⟩, rules := [{ kind := .duty, who := "Secretary", what := "ensure study meets education research peer review standards", quote := "Each such study shall meet the peer review" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161f», "e/3", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161f», "e/3/A", some 27⟩, rules := [{ kind := .duty, who := "grantee", what := "contract with independent auditor for comprehensive review", refs := [⟨UsLaw.Usc.T20.«s1161f», "e/3/A/i", some 28⟩, ⟨UsLaw.Usc.T20.«s1161f», "e/3/A/ii", some 29⟩, ⟨UsLaw.Usc.T20.«s1161f», "e/3/A/iii", some 30⟩], quote := "grantee shall contract with an independent auditor to conduct" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161f», "e/3/A/i", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161f», "e/3/A/ii", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161f», "e/3/A/iii", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161f», "e/3/B", some 31⟩, rules := [{ kind := .duty, who := "other", what := "complete audit review within 90 days of initial funding", when := "within 90 days after receiving first post-August 14, 2008 funds", quote := "independent auditor shall complete the review required" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161f», "e/3/C", some 32⟩, rules := [{ kind := .duty, who := "other", what := "submit audit report to authorizing committees and Secretary", when := "within 120 days after receiving first post-August 14, 2008 funds", quote := "independent auditor shall submit a report to the authorizing" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161f», "f", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161f», "f/1", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161f», "f/1/A", some 35⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize up to $20,000,000 for fiscal year 2009", amt := "$20,000,000", quote := "$20,000,000 for fiscal year 2009" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161f», "f/1/B", some 36⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize up to $25,000,000 for fiscal year 2010", amt := "$25,000,000", quote := "$25,000,000 for fiscal year 2010" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161f», "f/1/C", some 37⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize necessary sums for four succeeding fiscal years", quote := "such sums as may be necessary for each of" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161f», "f/2", some 38⟩, rules := [{ kind := .prohibition, who := "grantee", what := "use more than 5 percent of funds for non-programmatic costs", amt := "<= 5%", quote := "grantee shall not use more than 5 percent" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38] }
-
-noncomputable def c_s1161g : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1161g»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1161g», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161g», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "provide fellowship awards to assist underrepresented minorities and women", quote := "purpose of this section to provide, through eligible institutions" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161g», "a/2", some 2⟩, rules := [{ kind := .effect, who := "fellowship recipient", what := "designated as a Patsy T. Mink Graduate Fellow", quote := "shall be known as a “Patsy T. Mink Graduate Fellow”" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161g», "b", some 3⟩, rules := [{ kind := .definition, who := "eligible institution", what := "institution of higher education offering postbaccalaureate graduate degree program", quote := "“eligible institution” means an institution of higher education" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161g», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161g», "c/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161g», "c/1/A", some 6⟩, rules := [{ kind := .duty, who := "Secretary", what := "award grants to eligible institutions for fellowship awards", refs := [⟨UsLaw.Usc.T20.«s1161g», "f", some 56⟩], quote := "Secretary shall award grants to eligible institutions" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161g», "c/1/B", some 7⟩, rules := [{ kind := .duty, who := "Secretary", what := "prioritize eligible institutions producing minority and female degree holders", quote := "shall give priority consideration in making grants" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161g», "c/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161g», "c/2/A", some 9⟩, rules := [{ kind := .procedure, who := "eligible institution", what := "submit application to Secretary as required", quote := "shall submit an application to the Secretary at such" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161g», "c/2/B", some 10⟩, rules := [{ kind := .permission, who := "eligible institution", what := "submit application through specified entities on institution's behalf", refs := [⟨UsLaw.Usc.T20.«s1161g», "c/2/B/i", some 11⟩, ⟨UsLaw.Usc.T20.«s1161g», "c/2/B/ii", some 12⟩, ⟨UsLaw.Usc.T20.«s1161g», "c/2/B/iii", some 13⟩], quote := "The following entities may submit an application on behalf" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161g», "c/2/B/i", some 11⟩, rules := [{ kind := .permission, who := "graduate school or department", what := "submit an application on behalf of an eligible institution", quote := "A graduate school or department" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161g», "c/2/B/ii", some 12⟩, rules := [{ kind := .permission, who := "graduate school or department", what := "submit an application in collaboration with undergraduate unit", quote := "in collaboration with an undergraduate college" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161g», "c/2/B/iii", some 13⟩, rules := [{ kind := .permission, who := "organizational unit", what := "submit an application on behalf of eligible institution", quote := "An organizational unit within such institution" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161g», "c/2/C", some 14⟩, rules := [{ kind := .permission, who := "eligible institution", what := "partner with qualified nonprofit organization for grant activities", quote := "eligible institution may partner with a nonprofit organization" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161g», "c/3", some 15⟩, rules := [{ kind := .duty, who := "Secretary", what := "take into account professoriate needs when awarding grants", refs := [⟨UsLaw.Usc.T20.«s1161g», "c/3/A", some 16⟩, ⟨UsLaw.Usc.T20.«s1161g», "c/3/B", some 20⟩, ⟨UsLaw.Usc.T20.«s1161g», "c/1", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161g», "c/3/A", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161g», "c/3/A/i", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161g», "c/3/A/ii", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161g», "c/3/A/iii", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161g», "c/3/B", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161g», "c/4", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161g», "c/4/A", some 22⟩, rules := [{ kind := .duty, who := "Secretary", what := "ensure equitable geographic and public-private distribution of awards", quote := "Secretary shall, to the maximum extent feasible, ensure" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161g», "c/4/B", some 23⟩, rules := [{ kind := .duty, who := "Secretary", what := "use at least 30 percent for title III or V institutions", amt := ">= 30%", refs := [⟨UsLaw.Usc.T20.«s1161g», "f", some 56⟩], quote := "Secretary shall use not less than 30 percent" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161g», "c/4/C", some 24⟩, rules := [{ kind := .duty, who := "Secretary", what := "allocate appropriate funds to institutions committed to purpose", quote := "Secretary shall allocate appropriate funds to those eligible institutions" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161g», "c/4/D", some 25⟩, rules := [{ kind := .duty, who := "eligible institution", what := "make not less than ten fellowship awards", exc := ["c/4/E"], amt := ">= 10", quote := "eligible institution that receives a grant under this section shall make not less than ten" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161g», "c/4/E", some 26⟩, rules := [{ kind := .power, who := "Secretary", what := "award grants requiring fewer than ten fellowships if funds insufficient", refs := [⟨UsLaw.Usc.T20.«s1161g», "c/4/D", some 25⟩], quote := "Secretary may, after awarding as many grants to support" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161g», "c/5", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161g», "c/5/A", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161g», "c/5/A/i", some 29⟩, rules := [{ kind := .duty, who := "Secretary", what := "pay institutional allowance to eligible institution for each fellow", quote := "Secretary shall pay to each eligible institution awarded a grant" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161g», "c/5/A/ii", some 30⟩, rules := [{ kind := .effect, who := "institutional allowance", what := "equal allowance under referenced section", exc := ["c/5/C"], when := "academic year 2009-2010 and succeeding years", quote := "institutional allowance under this paragraph shall be in an amount" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161g», "c/5/B", some 31⟩, rules := [{ kind := .permission, who := "eligible institution", what := "expend allowance for academic support and career transition services", exc := ["c/5/D"], quote := "Institutional allowances may be expended at the discretion" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161g», "c/5/C", some 32⟩, rules := [{ kind := .effect, who := "institutional allowance", what := "reduced by tuition and expenses charged to fellow", refs := [⟨UsLaw.Usc.T20.«s1161g», "c/5/A", some 28⟩], quote := "institutional allowance paid under subparagraph (A) shall be reduced" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161g», "c/5/D", some 33⟩, rules := [{ kind := .prohibition, who := "eligible institution", what := "use funds for general operational overhead", quote := "Funds made available under this section may not be used" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161g», "d", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161g», "d/1", some 35⟩, rules := [{ kind := .duty, who := "eligible institution", what := "award fellowships to qualifying minorities and women", refs := [⟨UsLaw.Usc.T20.«s1161g», "d/1/A", some 36⟩, ⟨UsLaw.Usc.T20.«s1161g», "d/1/B", some 40⟩], quote := "eligible institution that receives a grant under this section shall use the grant funds" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161g», "d/1/A", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161g», "d/1/A/i", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161g», "d/1/A/ii", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161g», "d/1/A/iii", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161g», "d/1/B", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161g», "d/1/B/i", some 41⟩, rules := [{ kind := .duty, who := "fellowship recipient", what := "begin employment at eligible institution within three years of degree", exc := ["extended by Secretary"], quote := "to begin employment at an institution described" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161g», "d/1/B/ii", some 42⟩, rules := [{ kind := .duty, who := "fellowship recipient", what := "work one year for each year of assistance received", quote := "to be employed by such institution for one year" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161g», "d/2", some 43⟩, rules := [{ kind := .penalty, who := "fellowship recipient", what := "treat fellowship as Federal Direct Unsubsidized Stafford Loan", cond := ["recipient fails or refuses to comply with agreement"], refs := [⟨UsLaw.Usc.T20.«s1161g», "d/1/B", some 40⟩], quote := "treated as a Federal Direct Unsubsidized Stafford Loan" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161g», "d/3", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161g», "d/3/A", some 45⟩, rules := [{ kind := .duty, who := "Secretary", what := "promulgate regulations setting criteria for service requirement waivers", refs := [⟨UsLaw.Usc.T20.«s1161g», "d/1/B", some 40⟩, ⟨UsLaw.Usc.T20.«s1161g», "d/3/B", some 46⟩], quote := "Secretary shall promulgate regulations setting forth criteria" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161g», "d/3/B", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161g», "d/3/B/i", some 47⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161g», "d/3/B/ii", some 48⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161g», "d/4", some 49⟩, rules := [{ kind := .effect, who := "fellowship award", what := "equal NSF fellowship stipend adjusted by tuition or need", quote := "Fellowship awards under this section shall consist of a stipend" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161g», "d/5", some 50⟩, rules := [{ kind := .prohibition, who := "eligible institution", what := "award fellowship to student not progressing or gainfully employed", refs := [⟨UsLaw.Usc.T20.«s1161g», "d/5/A", some 51⟩, ⟨UsLaw.Usc.T20.«s1161g», "d/5/B", some 52⟩], quote := "individual student shall not be eligible to receive a fellowship award" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161g», "d/5/A", some 51⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161g», "d/5/B", some 52⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161g», "e", some 53⟩, rules := [{ kind := .effect, who := "eligible institution", what := "not required to prefer, treat differently, or hire fellow", refs := [⟨UsLaw.Usc.T20.«s1161g», "e/1", some 54⟩, ⟨UsLaw.Usc.T20.«s1161g», "e/2", some 55⟩], quote := "Nothing in this section shall be construed to require" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161g», "e/1", some 54⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161g», "e/2", some 55⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161g», "f", some 56⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize necessary sums for FY 2009 through 2014", quote := "authorized to be appropriated to carry out this section" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56] }
-
-noncomputable def c_s1161h : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1161h»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1161h», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161h», "a/1", some 1⟩, rules := [{ kind := .duty, who := "grantee nonprofit organization", what := "publish year-to-year postsecondary enrollment rate trends by secondary school", refs := [⟨UsLaw.Usc.T20.«s1161h», "b", some 12⟩], quote := "make publicly available the year-to-year" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161h», "a/2", some 2⟩, rules := [{ kind := .duty, who := "grantee nonprofit organization", what := "identify agencies and States and assess factors improving enrollment", refs := [⟨UsLaw.Usc.T20.«s1161h», "b", some 12⟩], quote := "identify not less than 50 urban" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161h», "a/2/A", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161h», "a/2/B", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161h», "a/2/C", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161h», "a/2/D", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161h», "a/2/E", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161h», "a/2/F", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161h», "a/3", some 9⟩, rules := [{ kind := .duty, who := "grantee nonprofit organization", what := "provide comprehensive services improving enrollment rates to agencies and States", refs := [⟨UsLaw.Usc.T20.«s1161h», "b", some 12⟩], quote := "provide comprehensive services to improve" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161h», "a/3/A", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161h», "a/3/B", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161h», "b", some 12⟩, rules := [{ kind := .definition, who := "recipient of the grant", what := "nonprofit organization with demonstrated expertise in enrollment and data", refs := [⟨UsLaw.Usc.T20.«s1161h», "a", some 0⟩], quote := "recipient of the grant awarded under" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161h», "b/1", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161h», "b/2", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161h», "c", some 15⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize appropriations for fiscal year 2009 and five succeeding years", when := "fiscal year 2009 and five succeeding years", amt := "such sums as may be necessary", quote := "authorized to be appropriated to carry" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s1161i : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1161i»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1161i», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i», "1", some 0⟩, rules := [{ kind := .purpose, who := "Congress", what := "improve early childhood education workforce quality via statewide task force", quote := "improve the quality of the early" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i», "2", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i», "2/A", some 2⟩, rules := [{ kind := .purpose, who := "Congress", what := "create coherent system of competencies qualifications and compensation", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i», "2/B", some 3⟩, rules := [{ kind := .purpose, who := "Congress", what := "create articulation agreements enabling transitions among degrees", quote := "articulation agreements that enable early childhood" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i», "2/C", some 4⟩, rules := [{ kind := .purpose, who := "Congress", what := "create compensation initiatives reflecting credentials degrees and experience", quote := "compensation initiatives for individuals working in" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s1161i_1 : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1161i–1»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–1», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–1», "1", some 0⟩, rules := [{ kind := .definition, who := "early childhood education program", what := "Head Start or Early Head Start program", quote := "Head Start program or an Early" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–1», "2", some 1⟩, rules := [{ kind := .definition, who := "early childhood education program", what := "State licensed or regulated child care program", quote := "State licensed or regulated child care" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–1», "3", some 2⟩, rules := [{ kind := .definition, who := "early childhood education program", what := "State prekindergarten or IDEA program serving children through age six", quote := "State prekindergarten program or a program" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s1161i_2 : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1161i–2»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–2», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–2», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "award grants to States to establish State Task Force", quote := "award grants to States in accordance" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–2», "a/2", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "award grants to States to support State Task Force activities", quote := "support activities of the State Task" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–2», "b", some 3⟩, rules := [{ kind := .procedure, who := "Secretary", what := "award grants under this part competitively", quote := "awarded on a competitive basis." }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–2», "c", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider providing equitable geographic distribution in awarding grants", quote := "take into consideration providing an equitable" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–2», "d", some 5⟩, rules := [{ kind := .effect, who := "grant under this part", what := "awarded for five years", quote := "awarded for a period of five" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s1161i_3 : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1161i–3»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–3», "a", some 0⟩, rules := [{ kind := .duty, who := "Governor of grantee State", what := "establish or designate State Task Force", quote := "establish, or designate an existing entity" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–3», "b", some 1⟩, rules := [{ kind := .duty, who := "State Task Force", what := "include specified representatives and any Governor-determined entity", quote := "include a representative of a State" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1161i_4 : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1161i–4»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–4», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–4», "a/1", some 1⟩, rules := [{ kind := .duty, who := "State Task Force", what := "coordinate and communicate regularly with State Advisory Council", quote := "coordinate and communicate regularly with the" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–4», "a/1/A", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–4», "a/1/B", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–4», "a/2", some 4⟩, rules := [{ kind := .duty, who := "State Task Force", what := "review opportunities and barriers to professional development and conduct survey", quote := "conduct a review of opportunities for" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–4», "a/2/A", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–4», "a/2/B", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–4», "a/2/C", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–4», "a/2/D", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–4», "a/2/E", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–4», "a/2/F", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–4», "a/2/F/i", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–4», "a/2/F/ii", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–4», "a/2/F/iii", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–4», "a/2/F/iv", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–4», "a/2/F/v", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–4», "a/2/G", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–4», "a/3", some 17⟩, rules := [{ kind := .duty, who := "State Task Force", what := "develop plan for comprehensive statewide professional development and career system", quote := "develop a plan for a comprehensive" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–4», "a/3/A", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–4», "a/3/B", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–4», "a/3/C", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–4», "a/3/D", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–4», "a/3/D/i", some 22⟩, rules := [{ kind := .prohibition, who := "State Task Force", what := "provide degree assistance to unqualified individuals", quote := "shall only be provided to an" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–4», "a/3/D/i/I", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–4», "a/3/D/i/II", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–4», "a/3/D/ii", some 25⟩, rules := [{ kind := .duty, who := "State Task Force", what := "limit individual degree assistance amount to $17,500", amt := "$17500", quote := "amount that does not exceed $17,500" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–4», "a/3/E", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–4», "a/3/F", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–4», "a/3/G", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–4», "a/3/H", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–4», "a/3/H/i", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–4», "a/3/H/ii", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–4», "a/3/H/iii", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–4», "a/3/I", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–4», "a/3/J", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–4», "a/3/K", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–4», "b", some 36⟩, rules := [{ kind := .duty, who := "State Task Force", what := "hold public hearings and provide opportunity for public comment", refs := [⟨UsLaw.Usc.T20.«s1161i–4», "a/3", some 17⟩], quote := "hold public hearings and provide an" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–4», "c", some 37⟩, rules := [{ kind := .duty, who := "State Task Force", what := "meet periodically to review plan implementation and recommend changes", quote := "meet periodically to review implementation of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37] }
-
-noncomputable def c_s1161i_5 : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1161i–5»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–5», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant State", what := "submit application to Secretary containing required information and descriptions", quote := "submit an application to the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–5», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–5», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–5», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–5», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–5», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–5», "b", some 6⟩, rules := [{ kind := .duty, who := "grantee State", what := "submit report to Secretary within two years of receiving grant", when := "not later than two years after receiving grant", quote := "submit a report to the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–5», "b/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–5», "b/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–5», "b/3", some 9⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s1161i_6 : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1161i–6»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–6», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–6», "a/1", some 1⟩, rules := [{ kind := .duty, who := "grantee State", what := "evaluate activities assisted under this part", quote := "evaluate the activities that are assisted" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–6», "a/1/A", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–6», "a/1/B", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–6», "a/1/C", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–6», "a/1/D", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–6», "a/1/E", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–6», "a/1/F", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–6», "a/2", some 8⟩, rules := [{ kind := .duty, who := "grantee State", what := "submit evaluation report to Secretary at grant end", when := "at the end of the grant period", refs := [⟨UsLaw.Usc.T20.«s1161i–6», "a/1", some 1⟩], quote := "submit a report at the end" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–6», "b", some 9⟩, rules := [{ kind := .duty, who := "Secretary", what := "submit evaluation of State reports to authorizing committees", when := "not later than September 30, 2013", refs := [⟨UsLaw.Usc.T20.«s1161i–6», "a/2", some 8⟩], quote := "prepare and submit to the authorizing" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s1161i_7 : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1161i–7»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1161i–7», "", none⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize appropriations for fiscal year 2009 and five succeeding years", when := "fiscal year 2009 and five succeeding years", amt := "such sums as may be necessary", quote := "authorized to be appropriated to carry" }] }],
-    worded := [none] }
-
-noncomputable def c_s1161j : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1161j»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1161j», "a", some 0⟩, rules := [{ kind := .purpose, who := "Congress", what := "develop professionals in STEM and meet Native educational and cultural needs", quote := "The purposes of this section are—" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161j», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161j», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161j», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161j», "b/1", some 4⟩, rules := [{ kind := .definition, who := "Alaska Native", what := "defined by cross-reference", quote := "term “Alaska Native” has the meaning" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161j», "b/2", some 5⟩, rules := [{ kind := .definition, who := "eligible partnership", what := "partnership including engineering, science or mathematics, two-year institutions, and private entities", quote := "term “eligible partnership” means a partnership" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161j», "b/2/A", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161j», "b/2/B", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161j», "b/2/C", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161j», "b/2/D", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161j», "b/2/D/i", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161j», "b/2/D/ii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161j», "b/2/D/iii", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161j», "b/2/D/iv", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161j», "b/3", some 14⟩, rules := [{ kind := .definition, who := "institution of higher education", what := "defined by cross-reference", quote := "“institution of higher education” has the" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161j», "b/4", some 15⟩, rules := [{ kind := .definition, who := "Native Hawaiian", what := "defined by cross-reference", quote := "term “Native Hawaiian” has the meaning" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161j», "c", some 16⟩, rules := [{ kind := .power, who := "Secretary", what := "award grant to eligible partnership to expand STEM programs", refs := [⟨UsLaw.Usc.T20.«s1161j», "b/2", some 5⟩, ⟨UsLaw.Usc.T20.«s1161j», "i", some 26⟩], quote := "authorized to award a grant to" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161j», "d", some 17⟩, rules := [{ kind := .duty, who := "grantee eligible partnership", what := "use grant funds for authorized STEM transition, support, or internship programs", quote := "Grant funds under this section shall" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161j», "d/1", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161j», "d/2", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161j», "d/3", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161j», "d/4", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161j», "e", some 22⟩, rules := [{ kind := .duty, who := "applicant eligible partnership", what := "submit application to Secretary as required", quote := "submit an application to the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161j», "f", some 23⟩, rules := [{ kind := .duty, who := "Secretary", what := "give priority to partnerships with at least 30 percent Native participants", quote := "give priority to an eligible partnership" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161j», "g", some 24⟩, rules := [{ kind := .effect, who := "grant under this section", what := "awarded for five years", quote := "awarded for a period of five" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161j», "h", some 25⟩, rules := [{ kind := .duty, who := "grantee eligible partnership", what := "conduct evaluation and report to Secretary within six months of grant end", when := "not later than six months after end of grant period", quote := "conduct an evaluation to determine the" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161j», "i", some 26⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize appropriations for fiscal year 2009 and five succeeding years", when := "fiscal year 2009 and five succeeding years", amt := "such sums as may be necessary", quote := "authorized to be appropriated to carry" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26] }
-
-noncomputable def c_s1161k : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1161k»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "award college persistence and success grants", refs := [⟨UsLaw.Usc.T20.«s1161k», "i", some 78⟩], quote := "Secretary is authorized to award grants" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "eligible institution", what := "submit grant application to Secretary", refs := [⟨UsLaw.Usc.T20.«s1161k», "c", some 5⟩, ⟨UsLaw.Usc.T20.«s1161k», "d", some 41⟩], quote := "shall submit an application to the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "b/2", some 3⟩, rules := [{ kind := .duty, who := "eligible institution", what := "agree to participate in evaluation", refs := [⟨UsLaw.Usc.T20.«s1161k», "f", some 63⟩], quote := "shall agree to participate in the evaluation" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "prioritize evidence-based replication applications", refs := [⟨UsLaw.Usc.T20.«s1161k», "d", some 41⟩], quote := "Secretary shall give priority to applications" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "c", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "c/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "c/1/A", some 7⟩, rules := [{ kind := .definition, who := "eligible institution", what := "institution providing one- or two-year degree or certificate program", quote := "“eligible institution” means an institution of higher" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "c/1/B", some 8⟩, rules := [{ kind := .definition, who := "eligible student", what := "student meeting statutory low-income parent criteria", quote := "“eligible student” means a student who" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "c/1/B/i", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "c/1/B/ii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "c/1/B/iii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "c/1/B/iv", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "c/1/B/v", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "c/1/B/vi", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "c/2", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "c/2/A", some 16⟩, rules := [{ kind := .duty, who := "Secretary", what := "award community college persistence grants", quote := "Secretary shall award grants under this subsection" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "c/2/B", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "c/2/B/i", some 18⟩, rules := [{ kind := .duty, who := "eligible institution", what := "provide scholarships with grant funds", refs := [⟨UsLaw.Usc.T20.«s1161k», "c/3", some 23⟩], quote := "to provide scholarships in accordance with paragraph" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "c/2/B/ii", some 19⟩, rules := [{ kind := .duty, who := "eligible institution", what := "provide counseling services with grant funds", refs := [⟨UsLaw.Usc.T20.«s1161k», "c/4", some 34⟩], quote := "to provide counseling services in accordance with" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "c/2/C", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "c/2/C/i", some 21⟩, rules := [{ kind := .permission, who := "eligible institution", what := "use grant funds for student outreach", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "c/2/C/ii", some 22⟩, rules := [{ kind := .permission, who := "eligible institution", what := "provide applicant incentives of $20 or less", amt := "<= $20", quote := "provide incentives of $20 or less" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "c/3", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "c/3/A", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "c/3/A/i", some 25⟩, rules := [{ kind := .duty, who := "eligible institution", what := "award scholarship for one academic year", amt := "1 academic year", quote := "be awarded for one academic year" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "c/3/A/ii", some 26⟩, rules := [{ kind := .duty, who := "eligible student", what := "maintain half-time enrollment and 2.0 GPA", quote := "require the student to maintain, during the" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "c/3/A/iii", some 27⟩, rules := [{ kind := .effect, who := "eligible student", what := "scholarship amount is $1,000 per semester or $2,000 yearly", amt := "$2,000 yearly", quote := "be awarded in the amount of $1,000" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "c/3/A/iv", some 28⟩, rules := [{ kind := .prohibition, who := "eligible institution", what := "not exceed student cost of attendance", refs := [⟨UsLaw.Usc.T20.«s1087ll», "", none⟩], quote := "not exceed the student’s cost of attendance" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "c/3/A/v", some 29⟩, rules := [{ kind := .duty, who := "eligible institution", what := "pay scholarship in three semester increments", amt := "$250, $250, $500", refs := [⟨UsLaw.Usc.T20.«s1161k», "c/3/A/v/I", some 30⟩, ⟨UsLaw.Usc.T20.«s1161k», "c/3/A/v/II", some 31⟩, ⟨UsLaw.Usc.T20.«s1161k», "c/3/A/v/III", some 32⟩], quote := "be paid, for each of the two" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "c/3/A/v/I", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "c/3/A/v/II", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "c/3/A/v/III", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "c/3/B", some 33⟩, rules := [{ kind := .permission, who := "eligible institution", what := "award eligible student at most two scholarships", amt := "<= 2 scholarships", quote := "award an eligible student not more than" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "c/4", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "c/4/A", some 35⟩, rules := [{ kind := .duty, who := "eligible institution", what := "provide dedicated counseling staff with caseload under 125", amt := "< 125 students", refs := [⟨UsLaw.Usc.T20.«s1161k», "c/4/A/i", some 36⟩, ⟨UsLaw.Usc.T20.«s1161k», "c/4/A/ii", some 37⟩, ⟨UsLaw.Usc.T20.«s1161k», "c/4/A/iii", some 38⟩, ⟨UsLaw.Usc.T20.«s1161k», "c/4/A/iv", some 39⟩], quote := "dedicated to students participating in the program" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "c/4/A/i", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "c/4/A/ii", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "c/4/A/iii", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "c/4/A/iv", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "c/4/B", some 40⟩, rules := [{ kind := .duty, who := "eligible institution", what := "make counseling available during daytime and evening hours", quote := "counseling services provided under this subsection shall" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "d", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "d/1", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "d/1/A", some 43⟩, rules := [{ kind := .definition, who := "eligible institution", what := "institution where >= 50% entering students need developmental courses", amt := ">= 50%", quote := "“eligible institution” means an institution of higher" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "d/1/B", some 44⟩, rules := [{ kind := .definition, who := "eligible student", what := "first-year student assessed as needing developmental education", quote := "“eligible student” means a student who" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "d/1/B/i", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "d/1/B/ii", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "d/1/B/iii", some 47⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "d/1/B/iv", some 48⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "d/2", some 49⟩, rules := [{ kind := .duty, who := "Secretary", what := "award $1,500 per selected student up to 200", amt := "$1,500 * students, <= 200", quote := "Secretary shall award grants under this subsection" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "d/3", some 50⟩, rules := [{ kind := .duty, who := "eligible institution", what := "assign coach meeting statutory limits to each participant", refs := [⟨UsLaw.Usc.T20.«s1161k», "d/3/A", some 51⟩, ⟨UsLaw.Usc.T20.«s1161k», "d/3/B", some 52⟩, ⟨UsLaw.Usc.T20.«s1161k», "d/3/C", some 53⟩], quote := "assign a student success coach to each" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "d/3/A", some 51⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "d/3/B", some 52⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "d/3/C", some 53⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "d/4", some 54⟩, rules := [{ kind := .permission, who := "eligible institution", what := "use grant funds for authorized success innovations", refs := [⟨UsLaw.Usc.T20.«s1161k», "d/4/A", some 55⟩, ⟨UsLaw.Usc.T20.«s1161k», "d/4/B", some 56⟩, ⟨UsLaw.Usc.T20.«s1161k», "d/4/C", some 57⟩, ⟨UsLaw.Usc.T20.«s1161k», "d/4/D", some 58⟩, ⟨UsLaw.Usc.T20.«s1161k», "d/4/E", some 59⟩, ⟨UsLaw.Usc.T20.«s1161k», "d/4/F", some 60⟩], quote := "may use the grant funds to provide" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "d/4/A", some 55⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "d/4/B", some 56⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "d/4/C", some 57⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "d/4/D", some 58⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "d/4/E", some 59⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "d/4/F", some 60⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "d/5", some 61⟩, rules := [{ kind := .duty, who := "eligible institution", what := "provide 25 percent non-Federal matching share", amt := "25%", quote := "provide a non-Federal share of 25 percent" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "e", some 62⟩, rules := [{ kind := .permission, who := "Secretary", what := "award grant for five-year period", amt := "5 years", refs := [⟨UsLaw.Usc.T20.«s1161k», "c", some 5⟩, ⟨UsLaw.Usc.T20.«s1161k», "d", some 41⟩], quote := "Secretary may award a grant under subsection" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "f", some 63⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "f/1", some 64⟩, rules := [{ kind := .duty, who := "Secretary", what := "contract with nonprofit entities for assistance and evaluations", refs := [⟨UsLaw.Usc.T20.«s1161k», "f/3", some 66⟩], quote := "Secretary shall enter into a contract with" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "f/2", some 65⟩, rules := [{ kind := .duty, who := "contractor", what := "conduct independent impact evaluations", refs := [⟨UsLaw.Usc.T20.«s1161k», "f/3", some 66⟩], quote := "evaluations required under paragraph (3) shall be" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "f/3", some 66⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "f/3/A", some 67⟩, rules := [{ kind := .duty, who := "Secretary", what := "conduct community college evaluation via random assignment", refs := [⟨UsLaw.Usc.T20.«s1161k», "c", some 5⟩, ⟨UsLaw.Usc.T20.«s1161k», "f/3/A/i", some 68⟩, ⟨UsLaw.Usc.T20.«s1161k», "f/3/A/ii", some 69⟩, ⟨UsLaw.Usc.T20.«s1161k», "f/3/A/iii", some 70⟩], quote := "evaluation of the program under subsection (c)" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "f/3/A/i", some 68⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "f/3/A/ii", some 69⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "f/3/A/iii", some 70⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "f/3/A/iii/I", some 71⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "f/3/A/iii/II", some 72⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "f/3/B", some 73⟩, rules := [{ kind := .duty, who := "eligible institution", what := "track and analyze developmental student outcomes with evaluator", refs := [⟨UsLaw.Usc.T20.«s1161k», "d", some 41⟩], quote := "shall work with the evaluator to track" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "g", some 74⟩, rules := [{ kind := .duty, who := "Secretary", what := "report evaluation to committees and post publicly", refs := [⟨UsLaw.Usc.T20.«s1161k», "g/1", some 75⟩, ⟨UsLaw.Usc.T20.«s1161k», "g/2", some 76⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "g/1", some 75⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "g/2", some 76⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "h", some 77⟩, rules := [{ kind := .duty, who := "eligible institution", what := "supplement and not supplant other funds with grants", refs := [⟨UsLaw.Usc.T20.«s1161k», "c", some 5⟩, ⟨UsLaw.Usc.T20.«s1161k», "d", some 41⟩], quote := "Funds made available under this section shall" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161k», "i", some 78⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorized appropriations for fiscal years 2009 through 2014", when := "fiscal years 2009-2014", refs := [⟨UsLaw.Usc.T20.«s1161k», "f", some 63⟩], quote := "authorized to be appropriated to carry out" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78] }
-
-noncomputable def c_s1161l : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1161l»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1161l», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "award campus emergency management grants", refs := [⟨UsLaw.Usc.T20.«s1161l», "c", some 8⟩, ⟨UsLaw.Usc.T20.«s1161l», "f", some 21⟩], quote := "Secretary is authorized to award grants, on" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "consult Attorney General and Homeland Security Secretary", quote := "Secretary shall award grants under this section" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "award each grant for two-year period", amt := "2 years", quote := "Secretary shall award each grant under this" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l», "a/4", some 4⟩, rules := [{ kind := .prohibition, who := "institution of higher education", what := "receive more than one grant", amt := "1 grant", quote := "shall be eligible for only one grant" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l», "b", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l», "b/1", some 6⟩, rules := [{ kind := .effect, who := "Federal Government", what := "Federal share is 50 percent", amt := "50%", refs := [⟨UsLaw.Usc.T20.«s1161l», "c", some 8⟩], quote := "Federal share of the activities described in" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l», "b/2", some 7⟩, rules := [{ kind := .duty, who := "institution of higher education", what := "provide 50 percent non-Federal share", quote := "shall provide the non-Federal share, which may" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l», "c", some 8⟩, rules := [{ kind := .permission, who := "institution of higher education", what := "use grant funds for authorized campus safety activities", refs := [⟨UsLaw.Usc.T20.«s1161l», "c/1", some 9⟩, ⟨UsLaw.Usc.T20.«s1161l», "c/2", some 12⟩, ⟨UsLaw.Usc.T20.«s1161l», "c/3", some 18⟩], quote := "may use the grant funds to carry" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l», "c/1", some 9⟩, rules := [{ kind := .duty, who := "institution of higher education", what := "develop campus emergency procedures in coordination with authorities", refs := [⟨UsLaw.Usc.T20.«s1161l», "c/1/A", some 10⟩, ⟨UsLaw.Usc.T20.«s1161l», "c/1/B", some 11⟩], quote := "shall also, in coordination with the appropriate" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l», "c/1/A", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l», "c/1/B", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l», "c/2", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l», "c/2/A", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l», "c/2/B", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l», "c/2/C", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l», "c/2/D", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l», "c/2/E", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l», "c/3", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l», "d", some 19⟩, rules := [{ kind := .procedure, who := "institution of higher education", what := "submit grant application to Secretary", quote := "shall submit an application to the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l», "e", some 20⟩, rules := [{ kind := .duty, who := "Secretary", what := "coordinate emergency management technical assistance for applicants", quote := "Secretary shall coordinate technical assistance provided by" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l», "f", some 21⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorized appropriations for fiscal years 2009 through 2014", when := "fiscal years 2009-2014", quote := "authorized to be appropriated to carry out" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
-
-noncomputable def c_s1161l_1 : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1161l–1»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–1», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–1», "1", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "advise institutions on model emergency response practices", quote := "advise institutions of higher education on model" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–1», "2", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "disseminate emergency response information", quote := "disseminate information concerning those policies, procedures, and" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s1161l_2 : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1161l–2»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–2», "", none⟩, rules := [{ kind := .duty, who := "Secretary", what := "develop and maintain disaster preparedness and recovery procedures", refs := [⟨UsLaw.Usc.T20.«s1161l–3», "", none⟩], quote := "Secretary shall continue to coordinate with the" }] }],
-    worded := [none] }
-
-noncomputable def c_s1161l_3 : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1161l–3»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–3», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "establish Education Disaster and Emergency Relief Loan Program", quote := "Secretary, in consultation with the Secretary of" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–3», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide disaster relief loans to impacted institutions", cond := ["appropriations available"], quote := "Secretary shall, subject to the availability of" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–3», "c", some 2⟩, rules := [{ kind := .duty, who := "institution of higher education", what := "satisfy loan application and insurance requirements", refs := [⟨UsLaw.Usc.T20.«s1161l–3», "c/1", some 3⟩, ⟨UsLaw.Usc.T20.«s1161l–3», "c/2", some 4⟩, ⟨UsLaw.Usc.T20.«s1161l–3», "c/3", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–3», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–3», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–3», "c/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–3», "d", some 6⟩, rules := [{ kind := .power, who := "Secretary", what := "audit financial statements submitted by loan applicants", refs := [⟨UsLaw.Usc.T20.«s1161l–3», "c", some 2⟩], quote := "Secretary may audit a financial statement submitted" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–3», "e", some 7⟩, rules := [{ kind := .duty, who := "Secretary", what := "reduce loan amounts by collateral source compensation received", refs := [⟨UsLaw.Usc.T20.«s1161l–3», "c", some 2⟩], quote := "calculate the monetary amount of losses incurred" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–3», "f", some 8⟩, rules := [{ kind := .duty, who := "Secretary", what := "prescribe loan program regulations before disbursing loans", refs := [⟨UsLaw.Usc.T20.«s1161l–3», "f/1", some 9⟩, ⟨UsLaw.Usc.T20.«s1161l–3», "f/2", some 10⟩, ⟨UsLaw.Usc.T20.«s1161l–3», "f/3", some 11⟩, ⟨UsLaw.Usc.T20.«s1161l–3», "f/4", some 15⟩], quote := "Secretary shall prescribe regulations that establish the" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–3», "f/1", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–3», "f/2", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–3», "f/3", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–3», "f/3/A", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–3», "f/3/B", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–3», "f/3/C", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–3», "f/4", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–3», "g", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–3», "g/1", some 17⟩, rules := [{ kind := .definition, who := "institution affected by a Gulf hurricane disaster", what := "institution damaged by Gulf hurricane unable to reopen fully", refs := [⟨UsLaw.Usc.T20.«s1161l–3», "g/1/A", some 18⟩, ⟨UsLaw.Usc.T20.«s1161l–3», "g/1/B", some 19⟩], quote := "“institution affected by a Gulf hurricane disaster”" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–3», "g/1/A", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–3», "g/1/B", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–3», "g/1/B/i", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–3», "g/1/B/ii", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–3», "g/2", some 22⟩, rules := [{ kind := .definition, who := "area affected by a Gulf hurricane disaster; Gulf hurricane disaster", what := "terms defined in section 209 of cited Act", quote := "“area affected by a Gulf hurricane disaster”" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–3», "g/3", some 23⟩, rules := [{ kind := .definition, who := "emergency", what := "term defined in cited reference", quote := "“emergency” has the meaning given such term" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–3», "g/4", some 24⟩, rules := [{ kind := .definition, who := "institution of higher education", what := "term defined in cited reference", quote := "“institution of higher education” has the meaning" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–3», "g/5", some 25⟩, rules := [{ kind := .definition, who := "major disaster", what := "term defined in cited reference", quote := "“major disaster” has the meaning given the" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–3», "h", some 26⟩, rules := [{ kind := .effect, who := "loan availability", what := "available only for post-August 14, 2008 disasters except Gulf hurricanes", when := "declared after August 14, 2008", refs := [⟨UsLaw.Usc.T20.«s1161l–3», "g/1", some 17⟩], quote := "available only with respect to major disasters" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–3», "i", some 27⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorized appropriations for fiscal years 2009 through 2014", when := "fiscal years 2009-2014", quote := "authorized to be appropriated to carry out" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
-
-noncomputable def c_s1161l_4 : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1161l–4»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–4», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide guidance on student mental health disclosures and nonliability", quote := "Secretary shall continue to provide guidance that" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–4», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide update to authorizing committees within 180 days", when := "within 180 days after August 14, 2008", refs := [⟨UsLaw.Usc.T20.«s1161l–4», "a", some 0⟩], quote := "provide an update to the authorizing committees" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1161l_5 : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1161l–5»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–5», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–5», "1", some 0⟩, rules := [{ kind := .effect, who := "this part", what := "creates no private right of action to enforce this section", quote := "to provide a private right of action" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–5», "2", some 1⟩, rules := [{ kind := .effect, who := "this part", what := "creates no cause of action against higher education institutions", quote := "to create a cause of action against" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–5», "3", some 2⟩, rules := [{ kind := .effect, who := "this part", what := "does not affect FERPA or HIPAA section 264 regulations", refs := [⟨UsLaw.Usc.T20.«s1161l–5», "3", some 2⟩], quote := "to affect [ref] (commonly known as" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s1161l_6 : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1161l–6»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–6», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Education", what := "make available online survey tool on postsecondary student violence", quote := "shall develop, design, and make available" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–6», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–6», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Secretary of Education", what := "use best practices measuring violence and harassment in survey tool", refs := [⟨UsLaw.Usc.T20.«s1161l–6», "a", some 0⟩], quote := "use best practices from peer-reviewed research" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–6», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Secretary of Education", what := "consult stakeholders regarding survey tool development, design, and methodology", refs := [⟨UsLaw.Usc.T20.«s1161l–6», "a", some 0⟩], quote := "consult with the higher education community" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–6», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Secretary of Education", what := "ensure survey tool is accessible to individuals with disabilities", refs := [⟨UsLaw.Usc.T20.«s1161l–6», "a", some 0⟩], quote := "ensure that the survey tool is readily" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–6», "c", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–6», "c/1", some 6⟩, rules := [{ kind := .duty, who := "Secretary of Education", what := "ensure survey tool meets scientific standards and provides publication notice", quote := "shall be fair and unbiased" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–6», "c/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–6», "c/2/A", some 8⟩, rules := [{ kind := .duty, who := "Secretary of Education", what := "design questions gathering information on student violence experiences", quote := "be designed to gather information on student" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–6», "c/2/B", some 9⟩, rules := [{ kind := .duty, who := "Secretary of Education", what := "use trauma-informed language in survey questions", quote := "use trauma-informed language to prevent" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–6», "c/2/C", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–6», "c/2/C/i", some 11⟩, rules := [{ kind := .duty, who := "Secretary of Education", what := "include optional demographic reporting questions in survey tool", quote := "questions that give students the option" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–6», "c/2/C/ii", some 12⟩, rules := [{ kind := .duty, who := "Secretary of Education", what := "include questions determining incidence and prevalence of violence", quote := "questions designed to determine the incidence" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–6», "c/2/C/iii", some 13⟩, rules := [{ kind := .duty, who := "Secretary of Education", what := "include questions regarding knowledge of institutional violence policies", quote := "questions regarding whether students know about" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–6», "c/2/C/iv", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–6», "c/2/C/iv/I", some 15⟩, rules := [{ kind := .duty, who := "Secretary of Education", what := "include questions regarding incident reporting recipients and response", quote := "to whom the incident was reported" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–6», "c/2/C/iv/II", some 16⟩, rules := [{ kind := .duty, who := "Secretary of Education", what := "include questions regarding resource information or referrals received", quote := "whether the victim was informed of" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–6», "c/2/C/iv/III", some 17⟩, rules := [{ kind := .duty, who := "Secretary of Education", what := "include questions regarding investigation conduct, duration, and final resolution", quote := "whether the entity to whom the victim" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–6», "c/2/C/v", some 18⟩, rules := [{ kind := .duty, who := "Secretary of Education", what := "include questions regarding contextual factors like force or coercion", quote := "questions regarding contextual factors, such as" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–6», "c/2/C/vi", some 19⟩, rules := [{ kind := .duty, who := "Secretary of Education", what := "include questions determining if accused was student at institution", quote := "questions to determine whether an accused" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–6», "c/2/C/vii", some 20⟩, rules := [{ kind := .duty, who := "Secretary of Education", what := "include questions determining if incident reported to law enforcement", quote := "questions to determine whether a victim reported" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–6», "c/2/C/viii", some 21⟩, rules := [{ kind := .duty, who := "Secretary of Education", what := "include questions determining reasons for reporting or not reporting", quote := "questions to determine why the victim chose" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–6», "c/2/C/ix", some 22⟩, rules := [{ kind := .duty, who := "Secretary of Education", what := "include questions determining impact of violence on victim's education", quote := "questions to determine the impact of domestic" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–6», "c/2/C/x", some 23⟩, rules := [{ kind := .duty, who := "Secretary of Education", what := "include questions determining impact of prevention programs and complaints", quote := "questions to determine the impact and effectiveness" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–6», "c/2/C/xi", some 24⟩, rules := [{ kind := .duty, who := "Secretary of Education", what := "include questions determining attitudes toward sexual violence and harassment", quote := "questions to determine attitudes toward sexual violence" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–6», "c/2/C/xii", some 25⟩, rules := [{ kind := .duty, who := "Secretary of Education", what := "include other questions as determined by Secretary", quote := "other questions, as determined by the" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–6», "c/3", some 26⟩, rules := [{ kind := .permission, who := "institution of higher education", what := "request additional school climate information from students", cond := ["approved by Secretary of Education"], refs := [⟨UsLaw.Usc.T20.«s1161l–6», "c/2", some 7⟩], quote := "may request additional information from students" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–6», "c/4", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–6», "c/4/A", some 28⟩, rules := [{ kind := .duty, who := "institution of higher education", what := "submit survey responses confidentially", refs := [⟨UsLaw.Usc.T20.«s1161l–6», "c/2", some 7⟩], quote := "be submitted confidentially" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–6», "c/4/B", some 29⟩, rules := [{ kind := .prohibition, who := "institution of higher education", what := "include survey responses in crime statistics", refs := [⟨UsLaw.Usc.T20.«s1161l–6», "c/2", some 7⟩], quote := "not be included in crime statistics" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–6», "c/4/C", some 30⟩, rules := [{ kind := .prohibition, who := "institution of higher education", what := "include personally identifiable information in reports containing responses", refs := [⟨UsLaw.Usc.T20.«s1161l–6», "c/2", some 7⟩], quote := "not include personally identifiable information" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–6», "d", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–6», "d/1", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–6», "d/1/A", some 33⟩, rules := [{ kind := .duty, who := "Secretary of Education", what := "develop mechanism for institutions to administer survey tool", refs := [⟨UsLaw.Usc.T20.«s1161l–6», "a", some 0⟩], quote := "develop a mechanism by which institutions" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–6», "d/1/B", some 34⟩, rules := [{ kind := .duty, who := "Secretary of Education", what := "develop mechanism for institutions to modify survey tool", cond := ["approved by Secretary of Education"], refs := [⟨UsLaw.Usc.T20.«s1161l–6», "a", some 0⟩], quote := "modify such survey tool to include" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–6», "d/2", some 35⟩, rules := [{ kind := .prohibition, who := "Secretary of Education", what := "require institution of higher education to pay for modifying tool", refs := [⟨UsLaw.Usc.T20.«s1161l–6», "d/1/B", some 34⟩], quote := "may not require an institution of" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–6», "d/3", some 36⟩, rules := [{ kind := .duty, who := "Secretary of Education", what := "ensure survey tool administration is accessible to disabled individuals", quote := "ensure that the survey tool is administered" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–6», "d/4", some 37⟩, rules := [{ kind := .duty, who := "institution of higher education", what := "administer campus safety survey tool", cond := ["receiving Federal educational assistance"], when := "within 1 year of mechanism, biennially", refs := [⟨UsLaw.Usc.T20.«s1161l–6», "d/1", some 32⟩], quote := "each institution of higher education that receives" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–6», "e", some 38⟩, rules := [{ kind := .duty, who := "Secretary of Education", what := "require institutions to ensure adequate sample completes survey", quote := "The Secretary of Education shall require" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–6», "f", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–6», "f/1", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–6», "f/1/A", some 41⟩, rules := [{ kind := .duty, who := "Secretary of Education", what := "prepare and publish biennial report on standardized survey elements", when := "beginning 2 years after March 15, 2022", quote := "prepare a biennial report on the information" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–6», "f/1/B", some 42⟩, rules := [{ kind := .duty, who := "Secretary of Education", what := "submit biennial survey report to Congress", when := "beginning 2 years after March 15, 2022", quote := "submit such report to Congress" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–6», "f/2", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–6», "f/2/A", some 44⟩, rules := [{ kind := .duty, who := "Secretary of Education", what := "include comparative institutional campus-level data in survey report", refs := [⟨UsLaw.Usc.T20.«s1161l–6», "f/1", some 40⟩], quote := "shall include campus-level data for each" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–6», "f/2/B", some 45⟩, rules := [{ kind := .prohibition, who := "Secretary of Education", what := "publish individual survey responses in biennial report", refs := [⟨UsLaw.Usc.T20.«s1161l–6», "f/1", some 40⟩], quote := "shall not publish any individual survey responses" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–6», "g", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–6», "g/1", some 47⟩, rules := [{ kind := .duty, who := "institution of higher education", what := "publish standardized survey results on website and in report", refs := [⟨UsLaw.Usc.T20.«s1161l–6», "f", some 39⟩], quote := "publish, in a manner that is readily" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161l–6», "g/2", some 48⟩, rules := [{ kind := .duty, who := "institution of higher education", what := "publish results of additional survey elements on institution website", quote := "the campus-level results of the additional" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48] }
-
-noncomputable def c_s1161m : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1161m»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1161m», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161m», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161m», "a/1/A", some 2⟩, rules := [{ kind := .duty, who := "Secretary of Education", what := "award grants to institutions in lowest 20 percent tuition increase", refs := [⟨UsLaw.Usc.T20.«s1161m», "b", some 6⟩, ⟨UsLaw.Usc.T20.«s1161m», "e", some 33⟩], quote := "shall award grants to institutions of" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161m», "a/1/B", some 3⟩, rules := [{ kind := .duty, who := "Secretary of Education", what := "award grants to public institutions in lowest tuition quartile", refs := [⟨UsLaw.Usc.T20.«s1161m», "b/1", some 7⟩, ⟨UsLaw.Usc.T20.«s1161m», "b/4", some 10⟩, ⟨UsLaw.Usc.T20.«s1161m», "b/7", some 13⟩, ⟨UsLaw.Usc.T20.«s1161m», "e", some 33⟩], quote := "are public institutions of higher education that" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161m», "a/1/C", some 4⟩, rules := [{ kind := .duty, who := "Secretary of Education", what := "award grants to public institutions with tuition increase under $600", amt := "< $600", refs := [⟨UsLaw.Usc.T20.«s1161m», "e", some 33⟩], quote := "are public institutions of higher education that" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161m», "a/2", some 5⟩, rules := [{ kind := .duty, who := "institution of higher education", what := "distribute low-tuition grant funds as need-based Pell aid", exc := ["aid exceeds cost of attendance"], refs := [⟨UsLaw.Usc.T20.«s1161m», "a/1", some 1⟩], quote := "shall be distributed by the institution in" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161m», "b", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161m», "b/1", some 7⟩, rules := [{ kind := .definition, who := "category of institution", what := "four-year public institutions of higher education", refs := [⟨UsLaw.Usc.T20.«s1161m», "a", some 0⟩], quote := "four-year public institutions of higher education" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161m», "b/2", some 8⟩, rules := [{ kind := .definition, who := "category of institution", what := "four-year private, nonprofit institutions of higher education", refs := [⟨UsLaw.Usc.T20.«s1161m», "a", some 0⟩], quote := "four-year private, nonprofit institutions of higher" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161m», "b/3", some 9⟩, rules := [{ kind := .definition, who := "category of institution", what := "four-year private, for-profit institutions of higher education", refs := [⟨UsLaw.Usc.T20.«s1161m», "a", some 0⟩], quote := "four-year private, for-profit institutions of higher" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161m», "b/4", some 10⟩, rules := [{ kind := .definition, who := "category of institution", what := "two-year public institutions of higher education", refs := [⟨UsLaw.Usc.T20.«s1161m», "a", some 0⟩], quote := "two-year public institutions of higher education" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161m», "b/5", some 11⟩, rules := [{ kind := .definition, who := "category of institution", what := "two-year private, nonprofit institutions of higher education", refs := [⟨UsLaw.Usc.T20.«s1161m», "a", some 0⟩], quote := "two-year private, nonprofit institutions of higher" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161m», "b/6", some 12⟩, rules := [{ kind := .definition, who := "category of institution", what := "two-year private, for-profit institutions of higher education", refs := [⟨UsLaw.Usc.T20.«s1161m», "a", some 0⟩], quote := "two-year private, for-profit institutions of higher" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161m», "b/7", some 13⟩, rules := [{ kind := .definition, who := "category of institution", what := "less than two-year public institutions of higher education", refs := [⟨UsLaw.Usc.T20.«s1161m», "a", some 0⟩], quote := "less than two-year public institutions of" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161m», "b/8", some 14⟩, rules := [{ kind := .definition, who := "category of institution", what := "less than two-year private, nonprofit institutions of higher education", refs := [⟨UsLaw.Usc.T20.«s1161m», "a", some 0⟩], quote := "less than two-year private, nonprofit institutions" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161m», "b/9", some 15⟩, rules := [{ kind := .definition, who := "category of institution", what := "less than two-year private, for-profit institutions of higher education", refs := [⟨UsLaw.Usc.T20.«s1161m», "a", some 0⟩], quote := "less than two-year private, for-profit institutions" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161m», "c", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161m», "c/1", some 17⟩, rules := [{ kind := .duty, who := "Secretary of Education", what := "provide bonus amount to qualifying low or guaranteed tuition institution", refs := [⟨UsLaw.Usc.T20.«s1161m», "c/2", some 18⟩, ⟨UsLaw.Usc.T20.«s1161m», "c/3", some 25⟩], quote := "the Secretary shall provide to such" },
-        { kind := .duty, who := "institution of higher education", what := "award bonus amount as need-based aid prioritising eligible attendees", refs := [⟨UsLaw.Usc.T20.«s1161m», "c/1", some 17⟩], quote := "Such institution shall award the bonus amount" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161m», "c/2", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161m», "c/2/A", some 19⟩, rules := [{ kind := .effect, who := "institution of higher education", what := "complies with requirements if public tuition in lowest category quartile", refs := [⟨UsLaw.Usc.T20.«s1161m», "b", some 6⟩], quote := "complies with the requirements of this paragraph" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161m», "c/2/B", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161m», "c/2/B/i", some 21⟩, rules := [{ kind := .effect, who := "institution of higher education", what := "complies if 4-year tuition guarantee does not exceed $600 per year", amt := "<= $600/year", quote := "charged to an undergraduate student will not" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161m», "c/2/B/ii", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161m», "c/2/B/ii/I", some 23⟩, rules := [{ kind := .effect, who := "institution of higher education", what := "base amount charged undergraduate when first enrolled under guarantee", quote := "the amount that the student was charged" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161m», "c/2/B/ii/II", some 24⟩, rules := [{ kind := .effect, who := "institution of higher education", what := "additional guaranteed amount equals base multiplied by 3-year percentage change", refs := [⟨UsLaw.Usc.T20.«s1161m», "c/2/B/ii/I", some 23⟩], quote := "the percentage change in tuition and fees" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161m», "c/3", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161m», "c/3/A", some 26⟩, rules := [{ kind := .effect, who := "institution of higher education", what := "complies with requirements if public tuition in lowest category quartile", refs := [⟨UsLaw.Usc.T20.«s1161m», "b", some 6⟩], quote := "complies with the requirements of this paragraph" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161m», "c/3/B", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161m», "c/3/B/i", some 28⟩, rules := [{ kind := .effect, who := "institution of higher education", what := "complies if 1.5-year tuition guarantee does not exceed $600 per year", amt := "<= $600/year", quote := "charged to an undergraduate student will not" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161m», "c/3/B/ii", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161m», "c/3/B/ii/I", some 30⟩, rules := [{ kind := .effect, who := "institution of higher education", what := "base amount charged undergraduate when first enrolled under guarantee", quote := "the amount that the student was charged" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161m», "c/3/B/ii/II", some 31⟩, rules := [{ kind := .effect, who := "institution of higher education", what := "additional guaranteed amount equals base multiplied by 3-year percentage change", refs := [⟨UsLaw.Usc.T20.«s1161m», "c/3/B/ii/I", some 30⟩], quote := "the percentage change in tuition and fees" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161m», "d", some 32⟩, rules := [{ kind := .definition, who := "tuition and fees", what := "meaning given in [ref]", refs := [⟨UsLaw.Usc.T20.«s1161m», "d", some 32⟩], quote := "the terms “tuition and fees” and" },
-        { kind := .definition, who := "net price", what := "meaning given in [ref]", refs := [⟨UsLaw.Usc.T20.«s1161m», "d", some 32⟩], quote := "and “net price” have the meaning" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161m», "e", some 33⟩, rules := [{ kind := .appropriation, who := "Congress", what := "such sums as necessary for low tuition incentives", when := "FY 2009 through FY 2014", quote := "authorized to be appropriated to carry out" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33] }
-
-noncomputable def c_s1161n : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1161n»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1161n», "a", some 0⟩, rules := [{ kind := .purpose, who := "Congress", what := "award grants to institutions for student career work experience", quote := "It is the purpose of this part" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n», "b", some 1⟩, rules := [{ kind := .definition, who := "cooperative education", what := "alternating or parallel periods of academic study and employment", quote := "the term “cooperative education” means the" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1161n_1 : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1161n–1»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–1», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–1», "a/1", some 1⟩, rules := [{ kind := .effect, who := "appropriated funds", what := "= 50% available for grants under [ref]", amt := ">= 50%", refs := [⟨UsLaw.Usc.T20.«s1161n–1», "a", some 0⟩], quote := "not less than 50 percent shall" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–1», "a/2", some 2⟩, rules := [{ kind := .effect, who := "appropriated funds", what := "= 25% available for grants under [ref]", amt := ">= 25%", refs := [⟨UsLaw.Usc.T20.«s1161n–1», "a", some 0⟩], quote := "not less than 25 percent shall" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–1», "a/3", some 3⟩, rules := [{ kind := .effect, who := "appropriated funds", what := "= 11% available for demonstration projects", amt := "<= 11%", refs := [⟨UsLaw.Usc.T20.«s1161n–1», "a", some 0⟩], quote := "not to exceed 11 percent shall" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–1», "a/4", some 4⟩, rules := [{ kind := .effect, who := "appropriated funds", what := "= 11% available for training and resource centers", amt := "<= 11%", refs := [⟨UsLaw.Usc.T20.«s1161n–1», "a", some 0⟩], quote := "not to exceed 11 percent shall" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–1», "a/5", some 5⟩, rules := [{ kind := .effect, who := "appropriated funds", what := "= 3% available for research under [ref]", amt := "<= 3%", refs := [⟨UsLaw.Usc.T20.«s1161n–1», "a", some 0⟩], quote := "not to exceed 3 percent shall" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–1», "b", some 6⟩, rules := [{ kind := .prohibition, who := "recipient", what := "use appropriations to pay student compensation for program employment", quote := "Amounts appropriated under this part shall not" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s1161n_2 : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1161n–2»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–2», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–2», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–2», "a/1/A", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "award grants to eligible institutions or consortia for cooperative education", quote := "to award grants to institutions" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–2», "a/1/B", some 3⟩, rules := [{ kind := .power, who := "Secretary", what := "award grants to institutions operating existing cooperative education programs", quote := "to award grants to institutions" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–2», "a/2", some 4⟩, rules := [{ kind := .duty, who := "assisted cooperative education programs", what := "provide alternating or parallel academic study and employment periods", quote := "Cooperative education programs assisted under" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–2», "a/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–2», "a/3/A", some 6⟩, rules := [{ kind := .effect, who := "grant awarded under a/1/A", what := "not exceed $500,000 in any fiscal year", amt := "<= $500,000", refs := [⟨UsLaw.Usc.T20.«s1161n–2», "a/1/A", some 2⟩], quote := "shall not exceed $500,000" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–2», "a/3/B/i", some 8⟩, rules := [{ kind := .duty, who := "Secretary", what := "award grants under formula based on unduplicated students placed", exc := ["a/3/B/ii", "a/3/B/iii"], refs := [⟨UsLaw.Usc.T20.«s1161n–2», "a/1/B", some 3⟩, ⟨UsLaw.Usc.T20.«s1161n–2», "b", some 16⟩], quote := "the Secretary shall award grants" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–2», "a/3/B/ii", some 9⟩, rules := [{ kind := .prohibition, who := "institution of higher education", what := "receive grant exceeding 25 percent of cooperative education budget", amt := "<= 25%", refs := [⟨UsLaw.Usc.T20.«s1161n–2», "a/1/B", some 3⟩], quote := "No institution of higher education shall" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–2», "a/3/B/iii", some 10⟩, rules := [{ kind := .effect, who := "grant under a/1/B", what := "be between $1,000 and $75,000 annually", amt := "$1,000 to $75,000", refs := [⟨UsLaw.Usc.T20.«s1161n–2», "a/1/B", some 3⟩], quote := "minimum annual grant amount that an" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–2», "a/4", some 11⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "award grants under both subparagraphs to same entity in fiscal year", refs := [⟨UsLaw.Usc.T20.«s1161n–2», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T20.«s1161n–2», "a/1/B", some 3⟩], quote := "The Secretary shall not award" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–2», "a/5", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–2», "a/5/A", some 13⟩, rules := [{ kind := .duty, who := "grant recipient under a/1/B", what := "use grant exclusively to expand quality and participation", refs := [⟨UsLaw.Usc.T20.«s1161n–2», "a/1/B", some 3⟩], quote := "to expand the quality of" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–2», "a/5/B", some 14⟩, rules := [{ kind := .duty, who := "grant recipient under a/1/B", what := "use grant exclusively for outreach in new curricular areas", refs := [⟨UsLaw.Usc.T20.«s1161n–2», "a/1/B", some 3⟩], quote := "for outreach to potential participants in" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–2», "a/5/C", some 15⟩, rules := [{ kind := .duty, who := "grant recipient under a/1/B", what := "use grant exclusively for outreach to underrepresented populations", refs := [⟨UsLaw.Usc.T20.«s1161n–2», "a/1/B", some 3⟩], quote := "for outreach to potential participants including" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–2», "b", some 16⟩, rules := [{ kind := .procedure, who := "applicant institution or consortium", what := "submit application to Secretary as prescribed", quote := "shall submit an application to" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–2», "b/1", some 17⟩, rules := [{ kind := .duty, who := "application", what := "set forth program or activities authorized under section", quote := "set forth the program or" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–2», "b/2", some 18⟩, rules := [{ kind := .duty, who := "application", what := "specify portions performed by other nonprofits and fund amounts", quote := "specify each portion of such" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–2», "b/3", some 19⟩, rules := [{ kind := .duty, who := "application", what := "commit applicant to maintain previous fiscal year expenditure level", quote := "provide that the applicant will" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–2», "b/4", some 20⟩, rules := [{ kind := .duty, who := "application", what := "describe plans and contain formal commitment to continue program", refs := [⟨UsLaw.Usc.T20.«s1161n–2», "c/1", some 37⟩], quote := "describe the plans which the" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–2», "b/5", some 21⟩, rules := [{ kind := .duty, who := "application of two-year institution", what := "provide cooperative education to qualifying associate or certificate students", cond := ["provides credit toward bachelor's degree"], quote := "provide that, in the case" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–2», "b/6", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–2», "b/6/A", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–2», "b/6/A/i", some 24⟩, rules := [{ kind := .duty, who := "applicant report", what := "include number of unduplicated student applicants", quote := "the number of unduplicated student" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–2», "b/6/A/ii", some 25⟩, rules := [{ kind := .duty, who := "applicant report", what := "include number of unduplicated students placed in jobs", quote := "the number of unduplicated students" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–2», "b/6/A/iii", some 26⟩, rules := [{ kind := .duty, who := "applicant report", what := "include number of employers hiring cooperative education students", quote := "the number of employers who" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–2», "b/6/A/iv", some 27⟩, rules := [{ kind := .duty, who := "applicant report", what := "include student income derived from cooperative education jobs", quote := "the income for students derived" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–2», "b/6/A/v", some 28⟩, rules := [{ kind := .duty, who := "applicant report", what := "include change in unduplicated students placed compared to prior year", quote := "the increase or decrease in" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–2», "b/6/B", some 29⟩, rules := [{ kind := .duty, who := "applicant", what := "keep records ensuring compliance including transcript notation", quote := "keep such records as may" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–2», "b/7", some 30⟩, rules := [{ kind := .duty, who := "application", what := "describe extent disciplines met public and private sector needs", quote := "describe the extent to which" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–2», "b/8", some 31⟩, rules := [{ kind := .duty, who := "application", what := "describe extent of commitment to extending cooperative education institution-wide", quote := "describe the extent to which" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–2», "b/9", some 32⟩, rules := [{ kind := .duty, who := "application", what := "describe plans to evaluate cooperative education program", quote := "describe the plans that the" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–2», "b/10", some 33⟩, rules := [{ kind := .duty, who := "application", what := "provide fiscal control and fund accounting procedures", quote := "provide for such fiscal control" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–2», "b/11", some 34⟩, rules := [{ kind := .duty, who := "application", what := "demonstrate commitment to serving underserved populations at institution", quote := "demonstrate a commitment to serving" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–2», "b/12", some 35⟩, rules := [{ kind := .duty, who := "application", what := "include other information necessary to carry out part", quote := "include such other information as" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–2», "c", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–2», "c/1", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–2», "c/1/A", some 38⟩, rules := [{ kind := .prohibition, who := "institution of higher education", what := "receive subsection a/1/A grant for more than five fiscal years", refs := [⟨UsLaw.Usc.T20.«s1161n–2», "a/1/A", some 2⟩], quote := "a grant pursuant to subsection" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–2», "c/1/B", some 39⟩, rules := [{ kind := .prohibition, who := "institution of higher education", what := "receive subsection a/1/B grant for more than five fiscal years", refs := [⟨UsLaw.Usc.T20.«s1161n–2», "a/1/B", some 3⟩], quote := "a grant pursuant to subsection" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–2», "c/2", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–2», "c/2/A", some 41⟩, rules := [{ kind := .effect, who := "Federal share", what := "not exceed 85 percent of cost in first grant year", amt := "<= 85%", refs := [⟨UsLaw.Usc.T20.«s1161n–2», "a/1/A", some 2⟩], quote := "85 percent of the cost" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–2», "c/2/B", some 42⟩, rules := [{ kind := .effect, who := "Federal share", what := "not exceed 70 percent of cost in second grant year", amt := "<= 70%", refs := [⟨UsLaw.Usc.T20.«s1161n–2», "a/1/A", some 2⟩], quote := "70 percent of such cost" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–2», "c/2/C", some 43⟩, rules := [{ kind := .effect, who := "Federal share", what := "not exceed 55 percent of cost in third grant year", amt := "<= 55%", refs := [⟨UsLaw.Usc.T20.«s1161n–2», "a/1/A", some 2⟩], quote := "55 percent of such cost" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–2», "c/2/D", some 44⟩, rules := [{ kind := .effect, who := "Federal share", what := "not exceed 40 percent of cost in fourth grant year", amt := "<= 40%", refs := [⟨UsLaw.Usc.T20.«s1161n–2», "a/1/A", some 2⟩], quote := "40 percent of such cost" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–2», "c/2/E", some 45⟩, rules := [{ kind := .effect, who := "Federal share", what := "not exceed 25 percent of cost in fifth grant year", amt := "<= 25%", refs := [⟨UsLaw.Usc.T20.«s1161n–2», "a/1/A", some 2⟩], quote := "25 percent of such cost" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–2», "c/3", some 46⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "waive provisions of paragraphs (1) and (2)", refs := [⟨UsLaw.Usc.T20.«s1161n–2», "c/1", some 37⟩, ⟨UsLaw.Usc.T20.«s1161n–2», "c/2", some 40⟩], quote := "the Secretary may not waive" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–2», "d", some 47⟩, rules := [{ kind := .power, who := "Secretary", what := "elect not to make grant payments if maintenance of effort fails", refs := [⟨UsLaw.Usc.T20.«s1161n–2», "b/3", some 19⟩], quote := "the Secretary may elect not" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–2», "e", some 48⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–2», "e/1", some 49⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–2», "e/1/A", some 50⟩, rules := [{ kind := .duty, who := "Secretary", what := "give special consideration based on meeting sector employer needs", quote := "the extent to which programs" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–2», "e/1/B", some 51⟩, rules := [{ kind := .duty, who := "Secretary", what := "give special consideration based on commitment to continue program", quote := "the strength of the commitment" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–2», "e/1/C", some 52⟩, rules := [{ kind := .duty, who := "Secretary", what := "give special consideration based on commitment to extend cooperative education", quote := "the extent to which the" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–2», "e/1/D", some 53⟩, rules := [{ kind := .duty, who := "Secretary", what := "give special consideration based on other factors consistent with part", quote := "such other factors as are" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–2», "e/2", some 54⟩, rules := [{ kind := .duty, who := "Secretary", what := "give special consideration to applications demonstrating commitment to underserved populations", quote := "The Secretary shall also give" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54] }
-
-noncomputable def c_s1161n_3 : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1161n–3»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–3», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–3», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "make grants and contracts for innovative demonstration projects", quote := "for the conduct of demonstration" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–3», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–3», "a/2/A", some 3⟩, rules := [{ kind := .power, who := "Secretary", what := "make grants and contracts for centers training personnel", quote := "train personnel in the field" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–3», "a/2/B", some 4⟩, rules := [{ kind := .power, who := "Secretary", what := "make grants and contracts for centers improving cooperative education materials", cond := ["conducted with other paragraph activities"], quote := "improve materials used in cooperative" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–3», "a/2/C", some 5⟩, rules := [{ kind := .power, who := "Secretary", what := "make grants and contracts for centers providing technical assistance", quote := "provide technical assistance to institutions" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–3», "a/2/D", some 6⟩, rules := [{ kind := .power, who := "Secretary", what := "make grants and contracts for centers encouraging model programs in national need", quote := "encourage model cooperative education programs" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–3», "a/2/E", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–3», "a/2/E/i", some 8⟩, rules := [{ kind := .power, who := "Secretary", what := "make grants and contracts for partnerships assisting development of existing programs", quote := "assist the institution that is" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–3», "a/2/E/ii", some 9⟩, rules := [{ kind := .power, who := "Secretary", what := "make grants and contracts for partnerships establishing and expanding comprehensive programs", quote := "establish and improve or expand" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–3», "a/2/F", some 10⟩, rules := [{ kind := .power, who := "Secretary", what := "make grants and contracts for model science and math programs", quote := "encourage model cooperative education programs" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–3», "a/3", some 11⟩, rules := [{ kind := .power, who := "Secretary", what := "make grants and contracts for research relating to cooperative education", quote := "for the conduct of research" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–3», "b", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–3», "b/1", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–3», "b/1/A", some 14⟩, rules := [{ kind := .power, who := "Secretary", what := "make grants to or contracts with institutions or consortia", quote := "make grants to or contracts" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–3», "b/1/B", some 15⟩, rules := [{ kind := .power, who := "Secretary", what := "make grants to or contracts with other nonprofit agencies or organizations", cond := ["grants or contracts contribute to objectives"], quote := "make grants to or contracts" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–3», "b/2", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–3», "b/2/A", some 17⟩, rules := [{ kind := .effect, who := "contract funds with higher education institutions", what := "not exceed three percent of annual appropriated amount", amt := "<= 3%", refs := [⟨UsLaw.Usc.T20.«s1161n–3», "b/1/A", some 14⟩], quote := "not more than three percent" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–3», "b/2/B", some 18⟩, rules := [{ kind := .effect, who := "contract funds with other agencies or organizations", what := "not exceed three percent of annual appropriated amount", amt := "<= 3%", refs := [⟨UsLaw.Usc.T20.«s1161n–3», "b/1/B", some 15⟩], quote := "not more than three percent" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–3», "c", some 19⟩, rules := [{ kind := .prohibition, who := "grant or contract recipient", what := "supplant non-Federal funds with grant or contract funds", quote := "in no case to supplant" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s1161n_4 : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1161n–4»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1161n–4», "", none⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize appropriations to carry out part for fiscal years 2009-2014", when := "fiscal years 2009 through 2014", quote := "There are authorized to be" }] }],
-    worded := [none] }
-
-noncomputable def c_s1161o : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1161o»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1161o», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "award articulation agreement grants to eligible partnerships", quote := "the Secretary shall award grants" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161o», "b", some 1⟩, rules := [{ kind := .definition, who := "eligible partnership", what := "partnership of at least two higher education institutions or system", quote := "an eligible partnership shall include" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161o», "b/1", some 2⟩, rules := [{ kind := .permission, who := "eligible partnership", what := "include a consortia of institutions of higher education", refs := [⟨UsLaw.Usc.T20.«s1161o», "b", some 1⟩], quote := "A consortia of institutions of" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161o», "b/2", some 3⟩, rules := [{ kind := .permission, who := "eligible partnership", what := "include a State higher education agency", refs := [⟨UsLaw.Usc.T20.«s1161o», "b", some 1⟩], quote := "A State higher education agency" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161o», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161o», "c/1", some 5⟩, rules := [{ kind := .duty, who := "Secretary", what := "give priority to eligible partnerships in States employing specific strategies", quote := "are located in a State" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161o», "c/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161o», "c/2/A", some 7⟩, rules := [{ kind := .duty, who := "Secretary", what := "give priority to eligible partnerships including junior or community colleges", quote := "one or more junior or" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161o», "c/2/B", some 8⟩, rules := [{ kind := .duty, who := "Secretary", what := "give priority to eligible partnerships including partner institutions offering baccalaureate degrees", refs := [⟨UsLaw.Usc.T20.«s1161o», "c/2/A", some 7⟩], quote := "one or more institutions of" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161o», "d", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161o», "d/1", some 10⟩, rules := [{ kind := .duty, who := "grant recipient", what := "use funds to develop policies expanding bachelor's degree opportunities", quote := "the development of policies and" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161o», "d/2", some 11⟩, rules := [{ kind := .duty, who := "grant recipient", what := "use funds for academic program enhancements", quote := "academic program enhancements; and" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161o», "d/3", some 12⟩, rules := [{ kind := .duty, who := "grant recipient", what := "use funds for programs identifying and removing student transfer barriers", quote := "programs to identify and remove" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161o», "e", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161o», "e/1", some 14⟩, rules := [{ kind := .permission, who := "grant recipient", what := "use funds for support services to participating students", quote := "support services to students participating" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161o», "e/2", some 15⟩, rules := [{ kind := .permission, who := "grant recipient", what := "use funds for services facilitating student transition between partner institutions", quote := "any service that facilitates the" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161o», "f", some 16⟩, rules := [{ kind := .prohibition, who := "grant recipient", what := "compensate institution for entering articulation agreement or accepting transfers", quote := "No funds provided under this" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161o», "g", some 17⟩, rules := [{ kind := .procedure, who := "eligible partnership", what := "submit application to Secretary as required", quote := "shall submit to the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161o», "h", some 18⟩, rules := [{ kind := .definition, who := "articulation agreement", what := "agreement specifying acceptability of transfer courses toward specific degree requirements", quote := "“articulation agreement” means an agreement" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161o», "i", some 19⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize appropriations for fiscal year 2009 and five succeeding fiscal years", when := "fiscal years 2009 through 2014", quote := "There are authorized to be" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s1161p : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1161p»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1161p», "a", some 0⟩, rules := [{ kind := .purpose, who := "Congress", what := "provide competitive grants to improve developmental education", quote := "The purpose of this section" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161p», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "award competitive grants to create workforce bridge programs", quote := "the Secretary shall award grants" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161p», "b/1", some 2⟩, rules := [{ kind := .duty, who := "workforce bridge programs", what := "focus on customizing developmental education to student career goals", quote := "improving developmental education, including English" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161p», "b/2", some 3⟩, rules := [{ kind := .duty, who := "workforce bridge programs", what := "focus on rapidly moving students from developmental coursework into occupational courses", quote := "helping students move rapidly from" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161p», "c", some 4⟩, rules := [{ kind := .procedure, who := "institution of higher education", what := "submit application to Secretary as reasonably required", quote := "shall submit an application to" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161p», "d", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161p», "d/1", some 6⟩, rules := [{ kind := .duty, who := "Secretary", what := "give priority to institutions where >= 50% entering students need developmental courses", amt := ">= 50%", quote := "in which not less than" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161p», "d/2", some 7⟩, rules := [{ kind := .duty, who := "Secretary", what := "give priority to applications proposing effective adult practices or collaborations", quote := "propose to replicate practices that" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161p», "e", some 8⟩, rules := [{ kind := .duty, who := "grant recipient", what := "use funds to create workforce bridge programs integrating curricula", quote := "shall use the grant funds" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161p», "f", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161p», "f/1", some 10⟩, rules := [{ kind := .permission, who := "grant recipient", what := "use funds to design and implement retention and completion innovations", quote := "Designing and implementing innovative ways" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161p», "f/2", some 11⟩, rules := [{ kind := .permission, who := "grant recipient", what := "use funds to reconfigure courses for alternative schedules or distance learning", quote := "reconfiguring courses offered on-site during" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161p», "f/3", some 12⟩, rules := [{ kind := .permission, who := "grant recipient", what := "use funds to develop counseling strategies for remedial education students", quote := "Developing counseling strategies that address" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161p», "f/4", some 13⟩, rules := [{ kind := .permission, who := "grant recipient", what := "use funds to improve remedial course teaching quality through professional development", quote := "Improving the quality of teaching" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161p», "f/5", some 14⟩, rules := [{ kind := .permission, who := "grant recipient", what := "use funds for other activities promoting retention and completion", quote := "Any other activities the institution" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161p», "g", some 15⟩, rules := [{ kind := .effect, who := "grant period", what := "be between three and five years", amt := "3 to 5 years", quote := "shall be for a period" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161p», "h", some 16⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide technical assistance to recipients and applicants", quote := "The Secretary shall provide technical" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161p», "i", some 17⟩, rules := [{ kind := .duty, who := "grant recipient", what := "report to Secretary on program effectiveness", quote := "report to the Secretary on" },
-        { kind := .duty, who := "Secretary", what := "summarize reports, identify best practices, and disseminate to public", quote := "The Secretary shall summarize the" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161p», "j", some 18⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize appropriations for fiscal year 2009 and five succeeding fiscal years", when := "fiscal years 2009 through 2014", quote := "There are authorized to be" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s1161q : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1161q»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1161q», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161q», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "increase enrollment and graduation rates of rural students", quote := "to increase enrollment and graduation rates" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161q», "a/2", some 2⟩, rules := [{ kind := .purpose, who := "Congress", what := "promote economic growth through partnership grants", quote := "to promote economic growth and development" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161q», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161q», "b/1", some 4⟩, rules := [{ kind := .definition, who := "rural-serving institution of higher education", what := "institution of higher education that primarily serves rural areas", quote := "means an institution of higher education" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161q», "b/2", some 5⟩, rules := [{ kind := .definition, who := "rural area", what := "area recognized as rural by a State governmental agency", quote := "means an area that is defined" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161q», "b/3", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161q», "b/3/A", some 7⟩, rules := [{ kind := .definition, who := "nontraditional student", what := "individual delaying postsecondary enrollment by 3+ years after high school", quote := "delays enrollment in an institution of" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161q», "b/3/B", some 8⟩, rules := [{ kind := .definition, who := "nontraditional student", what := "individual attending an institution of higher education part-time", quote := "attends an institution of higher education" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161q», "b/3/C", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161q», "b/3/C/i", some 10⟩, rules := [{ kind := .definition, who := "nontraditional student", what := "individual attending higher education and working full-time", quote := "works full-time" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161q», "b/3/C/ii", some 11⟩, rules := [{ kind := .definition, who := "nontraditional student", what := "individual attending higher education who is an independent student", quote := "is an independent student, as defined" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161q», "b/3/C/iii", some 12⟩, rules := [{ kind := .definition, who := "nontraditional student", what := "individual attending higher education with dependent other than spouse", quote := "has one or more dependents other" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161q», "b/3/C/iv", some 13⟩, rules := [{ kind := .definition, who := "nontraditional student", what := "individual attending higher education who is a single parent", quote := "is a single parent" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161q», "b/3/C/v", some 14⟩, rules := [{ kind := .definition, who := "nontraditional student", what := "individual attending higher education lacking secondary diploma or equivalent", quote := "does not have a secondary school" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161q», "b/4", some 15⟩, rules := [{ kind := .definition, who := "regional employer", what := "employer within a rural area", quote := "means an employer within a rural" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161q», "c", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161q», "c/1", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161q», "c/1/A", some 18⟩, rules := [{ kind := .duty, who := "rural-serving institution of higher education", what := "carry out grant activities with local educational agencies", refs := [⟨UsLaw.Usc.T20.«s1161q», "c/1", some 17⟩], quote := "one or more local educational agencies" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161q», "c/1/B", some 19⟩, rules := [{ kind := .duty, who := "rural-serving institution of higher education", what := "carry out grant activities with regional employers or local boards", refs := [⟨UsLaw.Usc.T20.«s1161q», "c/1", some 17⟩], quote := "one or more regional employers or" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161q», "c/2", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161q», "c/2/A", some 21⟩, rules := [{ kind := .permission, who := "rural-serving institution of higher education", what := "partner with an educational service agency", refs := [⟨UsLaw.Usc.T20.«s1161q», "c/2", some 20⟩], quote := "an educational service agency (as defined" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161q», "c/2/B", some 22⟩, rules := [{ kind := .permission, who := "rural-serving institution of higher education", what := "partner with nonprofit with rural education expertise", refs := [⟨UsLaw.Usc.T20.«s1161q», "c/2", some 20⟩], quote := "a nonprofit organization with demonstrated expertise" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161q», "d", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161q», "d/1", some 24⟩, rules := [{ kind := .power, who := "Secretary", what := "award competitive grants to rural-serving institutions", refs := [⟨UsLaw.Usc.T20.«s1161q», "d/1", some 24⟩, ⟨UsLaw.Usc.T20.«s1161q», "f", some 33⟩, ⟨UsLaw.Usc.T20.«s1161q», "g", some 44⟩], quote := "Secretary is authorized to award grants" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161q», "d/2", some 25⟩, rules := [{ kind := .effect, who := "grant under this section", what := "lasts for a period not to exceed three years", quote := "awarded for a period not to" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161q», "d/3", some 26⟩, rules := [{ kind := .effect, who := "grant under this section", what := "minimum amount is $200,000", amt := "$200,000", quote := "No grant awarded under this section" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161q», "d/4", some 27⟩, rules := [{ kind := .duty, who := "Secretary", what := "give special consideration to applications with innovative approaches", refs := [⟨UsLaw.Usc.T20.«s1161q», "d/4/A", some 28⟩, ⟨UsLaw.Usc.T20.«s1161q», "d/4/B", some 29⟩, ⟨UsLaw.Usc.T20.«s1161q», "d/4/C", some 30⟩], quote := "Secretary shall give special consideration to" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161q», "d/4/A", some 28⟩, rules := [{ kind := .duty, who := "Secretary", what := "give special consideration to applications increasing rural graduate attendance", quote := "increasing the percentage of graduates of" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161q», "d/4/B", some 29⟩, rules := [{ kind := .duty, who := "Secretary", what := "give special consideration to applications meeting regional employment needs", quote := "meeting the employment needs of regional" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161q», "d/4/C", some 30⟩, rules := [{ kind := .duty, who := "Secretary", what := "give special consideration to applications improving regional economy", quote := "improving the health of the regional" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161q», "d/5", some 31⟩, rules := [{ kind := .prohibition, who := "rural-serving institution of higher education", what := "receive more than one grant under this section", quote := "shall not receive more than one" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161q», "e", some 32⟩, rules := [{ kind := .procedure, who := "rural-serving institution of higher education", what := "submit grant application to Secretary as required", quote := "submit to the Secretary an application" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161q», "f", some 33⟩, rules := [{ kind := .duty, who := "rural-serving institution of higher education", what := "use grant funds for at least three specified purposes", refs := [⟨UsLaw.Usc.T20.«s1161q», "f/1", some 34⟩, ⟨UsLaw.Usc.T20.«s1161q», "f/2", some 38⟩, ⟨UsLaw.Usc.T20.«s1161q», "f/3", some 42⟩, ⟨UsLaw.Usc.T20.«s1161q», "f/4", some 43⟩], quote := "shall use grant funds for at" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161q», "f/1", some 34⟩, rules := [{ kind := .purpose, who := "rural-serving institution of higher education", what := "improve postsecondary enrollment rates for rural secondary students", refs := [⟨UsLaw.Usc.T20.«s1161q», "f/1/A", some 35⟩, ⟨UsLaw.Usc.T20.«s1161q», "f/1/B", some 36⟩, ⟨UsLaw.Usc.T20.«s1161q», "f/1/C", some 37⟩], quote := "To improve postsecondary enrollment rates for" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161q», "f/1/A", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161q», "f/1/B", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161q», "f/1/C", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161q», "f/2", some 38⟩, rules := [{ kind := .purpose, who := "rural-serving institution of higher education", what := "increase enrollment rates of nontraditional students in degree programs", refs := [⟨UsLaw.Usc.T20.«s1161q», "f/2/A", some 39⟩, ⟨UsLaw.Usc.T20.«s1161q», "f/2/B", some 40⟩, ⟨UsLaw.Usc.T20.«s1161q», "f/2/C", some 41⟩], quote := "To increase enrollment rates of nontraditional" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161q», "f/2/A", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161q», "f/2/B", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161q», "f/2/C", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161q», "f/3", some 42⟩, rules := [{ kind := .purpose, who := "rural-serving institution of higher education", what := "create or strengthen academic programs for high-need occupations", quote := "To create or strengthen academic programs" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161q», "f/4", some 43⟩, rules := [{ kind := .purpose, who := "rural-serving institution of higher education", what := "provide additional career training relevant to regional economy", quote := "To provide additional career training to" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161q», "g", some 44⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize appropriations for fiscal year 2009 and five succeeding years", when := "FY 2009-2014", quote := "authorized to be appropriated to carry" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44] }
-
-noncomputable def c_s1161r : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1161r»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1161r», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "make grants and enter contracts for digital theft prevention", refs := [⟨UsLaw.Usc.T20.«s1161r», "d", some 3⟩], quote := "Secretary may make grants to institutions" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161r», "b", some 1⟩, rules := [{ kind := .procedure, who := "Secretary", what := "award grants and contracts on a competitive basis", quote := "awarded under this section on a" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161r», "c", some 2⟩, rules := [{ kind := .procedure, who := "institution of higher education", what := "submit application for grant or contract as required", quote := "submit an application to the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161r», "d", some 3⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize appropriations for fiscal year 2009 and five succeeding years", when := "FY 2009-2014", quote := "authorized to be appropriated to carry" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s1161s : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1161s»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1161s», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161s», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "award competitive grants to promote realtime writer training and placement", refs := [⟨UsLaw.Usc.T20.«s1161s», "a/2", some 2⟩], quote := "Secretary shall award grants, on a" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161s», "a/2", some 2⟩, rules := [{ kind := .definition, who := "eligible entity", what := "court reporting program meeting accreditation, curriculum, and financial aid requirements", refs := [⟨UsLaw.Usc.T20.«s1161s», "a/2/A", some 3⟩, ⟨UsLaw.Usc.T20.«s1161s», "a/2/B", some 4⟩, ⟨UsLaw.Usc.T20.«s1161s», "a/2/C", some 5⟩], quote := "eligible entity is a court reporting" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161s», "a/2/A", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161s», "a/2/B", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161s», "a/2/C", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161s», "a/3", some 6⟩, rules := [{ kind := .duty, who := "Secretary", what := "give grant priority to entities meeting specified capabilities", refs := [⟨UsLaw.Usc.T20.«s1161s», "a/3/A", some 7⟩, ⟨UsLaw.Usc.T20.«s1161s», "a/3/B", some 8⟩, ⟨UsLaw.Usc.T20.«s1161s», "a/3/C", some 9⟩], quote := "Secretary shall give a priority to" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161s», "a/3/A", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161s», "a/3/B", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161s», "a/3/C", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161s», "a/4", some 10⟩, rules := [{ kind := .effect, who := "grant under this section", what := "period of up to five years", quote := "shall be for a period of" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161s», "a/5", some 11⟩, rules := [{ kind := .effect, who := "grant under this subsection", what := "maximum amount may not exceed $1,500,000", amt := "$1,500,000", quote := "may not exceed $1,500,000 for" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161s», "b", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161s», "b/1", some 13⟩, rules := [{ kind := .procedure, who := "eligible entity", what := "submit grant application containing required information", refs := [⟨UsLaw.Usc.T20.«s1161s», "b/2", some 14⟩], quote := "shall submit an application to the" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161s», "b/2", some 14⟩, rules := [{ kind := .duty, who := "eligible entity", what := "include descriptions of training, performance, scholarships, and coordination in application", refs := [⟨UsLaw.Usc.T20.«s1161s», "b/2/A", some 15⟩, ⟨UsLaw.Usc.T20.«s1161s», "b/2/B", some 16⟩, ⟨UsLaw.Usc.T20.«s1161s», "b/2/C", some 17⟩, ⟨UsLaw.Usc.T20.«s1161s», "b/2/D", some 18⟩, ⟨UsLaw.Usc.T20.«s1161s», "b/2/E", some 19⟩, ⟨UsLaw.Usc.T20.«s1161s», "b/2/F", some 20⟩, ⟨UsLaw.Usc.T20.«s1161s», "b/2/G", some 21⟩], quote := "Information in the application of an" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161s», "b/2/A", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161s», "b/2/B", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161s», "b/2/C", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161s», "b/2/D", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161s», "b/2/E", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161s», "b/2/F", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161s», "b/2/G", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161s», "c", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161s», "c/1", some 23⟩, rules := [{ kind := .duty, who := "eligible entity", what := "use grant for recruitment, training, assistance, and placement", refs := [⟨UsLaw.Usc.T20.«s1161s», "c/1/A", some 24⟩, ⟨UsLaw.Usc.T20.«s1161s», "c/1/B", some 25⟩, ⟨UsLaw.Usc.T20.«s1161s», "c/1/C", some 26⟩, ⟨UsLaw.Usc.T20.«s1161s», "c/1/D", some 27⟩, ⟨UsLaw.Usc.T20.«s1161s», "c/1/E", some 28⟩, ⟨UsLaw.Usc.T20.«s1161s», "c/1/F", some 29⟩, ⟨UsLaw.Usc.T20.«s1161s», "c/1/G", some 30⟩], quote := "shall use the grant amount for" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161s», "c/1/A", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161s», "c/1/B", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161s», "c/1/C", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161s», "c/1/D", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161s», "c/1/E", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161s», "c/1/F", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161s», "c/1/G", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161s», "c/2", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161s», "c/2/A", some 32⟩, rules := [{ kind := .effect, who := "scholarship under paragraph (1)(B)", what := "based on financial need under part F of subchapter IV", quote := "shall be based on the amount" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161s», "c/2/B", some 33⟩, rules := [{ kind := .duty, who := "scholarship recipient", what := "enter agreement to provide realtime writing services", refs := [⟨UsLaw.Usc.T20.«s1161s», "a/1", some 1⟩], quote := "shall enter into an agreement with" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161s», "c/2/C", some 34⟩, rules := [{ kind := .power, who := "Secretary", what := "establish coursework, employment, and repayment rules, and waive repayment", quote := "Secretary shall establish requirements for coursework" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161s», "c/3", some 35⟩, rules := [{ kind := .duty, who := "grant recipient", what := "use not more than five percent of grant for administrative costs", amt := "<= 5%", quote := "may not use more than five" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161s», "c/4", some 36⟩, rules := [{ kind := .duty, who := "grant recipient", what := "supplement and not supplant other funds with grant amounts", quote := "shall supplement and not supplant other" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161s», "d", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161s», "d/1", some 38⟩, rules := [{ kind := .duty, who := "eligible entity", what := "submit end-of-period report on use of grant amounts", quote := "shall submit to the Secretary, at" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161s», "d/2", some 39⟩, rules := [{ kind := .duty, who := "eligible entity", what := "include effectiveness assessment and best practices in report", refs := [⟨UsLaw.Usc.T20.«s1161s», "b/2", some 14⟩, ⟨UsLaw.Usc.T20.«s1161s», "d/2/A", some 40⟩, ⟨UsLaw.Usc.T20.«s1161s», "d/2/B", some 41⟩], quote := "Each report of an eligible entity" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161s», "d/2/A", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161s», "d/2/B", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161s», "d/3", some 42⟩, rules := [{ kind := .duty, who := "Secretary", what := "summarize submitted reports and publish summary on Department website", refs := [⟨UsLaw.Usc.T20.«s1161s», "d/1", some 38⟩], quote := "Secretary shall summarize the reports submitted" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161s», "e", some 43⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize appropriations for fiscal year 2009 and five succeeding years", when := "FY 2009-2014", quote := "authorized to be appropriated to carry" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43] }
-
-noncomputable def c_s1161t : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1161t»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1161t», "a", some 0⟩, rules := [{ kind := .purpose, who := "Congress", what := "encourage model programs to support veteran student success", quote := "purpose of this section to encourage" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161t», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161t», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "award grants to develop veteran student success model programs", refs := [⟨UsLaw.Usc.T20.«s1161t», "f", some 32⟩], quote := "Secretary shall award grants to institutions" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161t», "b/2", some 3⟩, rules := [{ kind := .effect, who := "grant awarded under this section", what := "awarded for a period of three years", quote := "awarded for a period of three" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161t», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161t», "c/1", some 5⟩, rules := [{ kind := .duty, who := "institution of higher education", what := "carry out model program with specified required components", refs := [⟨UsLaw.Usc.T20.«s1161t», "c/1/A", some 6⟩, ⟨UsLaw.Usc.T20.«s1161t», "c/1/B", some 7⟩, ⟨UsLaw.Usc.T20.«s1161t», "c/1/C", some 8⟩, ⟨UsLaw.Usc.T20.«s1161t», "c/1/D", some 9⟩, ⟨UsLaw.Usc.T20.«s1161t», "c/1/E", some 10⟩], quote := "shall use such grant to carry" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161t», "c/1/A", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161t», "c/1/B", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161t», "c/1/C", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161t», "c/1/D", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161t», "c/1/E", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161t», "c/2", some 11⟩, rules := [{ kind := .permission, who := "institution of higher education", what := "use grant for specified authorized veteran student activities", refs := [⟨UsLaw.Usc.T20.«s1161t», "c/2/A", some 12⟩, ⟨UsLaw.Usc.T20.«s1161t», "c/2/B", some 13⟩, ⟨UsLaw.Usc.T20.«s1161t», "c/2/C", some 17⟩, ⟨UsLaw.Usc.T20.«s1161t», "c/2/D", some 18⟩, ⟨UsLaw.Usc.T20.«s1161t», "c/2/E", some 19⟩, ⟨UsLaw.Usc.T20.«s1161t», "c/2/F", some 20⟩, ⟨UsLaw.Usc.T20.«s1161t», "c/2/G", some 21⟩, ⟨UsLaw.Usc.T20.«s1161t», "c/2/H", some 22⟩], quote := "may use such grant to carry" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161t», "c/2/A", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161t», "c/2/B", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161t», "c/2/B/i", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161t», "c/2/B/ii", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161t», "c/2/B/iii", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161t», "c/2/C", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161t», "c/2/D", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161t», "c/2/E", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161t», "c/2/F", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161t», "c/2/G", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161t», "c/2/H", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161t», "d", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161t», "d/1", some 24⟩, rules := [{ kind := .procedure, who := "institution of higher education", what := "submit grant application to Secretary as required", quote := "shall submit to the Secretary an" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161t», "d/2", some 25⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider veteran student enrollment and model program needs", refs := [⟨UsLaw.Usc.T20.«s1161t», "d/2/A", some 26⟩, ⟨UsLaw.Usc.T20.«s1161t», "d/2/B", some 27⟩], quote := "Secretary shall consider—" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161t», "d/2/A", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161t», "d/2/B", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161t», "d/2/B/i", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161t», "d/2/B/ii", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161t», "d/2/B/iii", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161t», "e", some 31⟩, rules := [{ kind := .duty, who := "Secretary", what := "develop evaluation and accountability plan for funded model programs", quote := "Secretary shall develop an evaluation and" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161t», "f", some 32⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize appropriations for fiscal year 2009 and five succeeding years", when := "FY 2009-2014", quote := "authorized to be appropriated to carry" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32] }
-
-noncomputable def c_s1161u : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1161u»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1161u», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161u», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "make sustainability planning grants to eligible entities", quote := "shall make grants to eligible entities" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161u», "a/2", some 2⟩, rules := [{ kind := .effect, who := "grant payments", what := "extend over not more than four fiscal years", quote := "shall extend over a period of" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161u», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161u», "a/3/A", some 4⟩, rules := [{ kind := .definition, who := "eligible entity", what := "institution of higher education", refs := [⟨UsLaw.Usc.T20.«s1161u», "a/3", some 3⟩], quote := "an institution of higher education" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161u», "a/3/B", some 5⟩, rules := [{ kind := .definition, who := "eligible entity", what := "nonprofit consortium or partnership operating with institutions receiving sustainability funds", refs := [⟨UsLaw.Usc.T20.«s1161u», "a/3", some 3⟩], quote := "a nonprofit consortium, association, alliance" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161u», "b", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161u», "b/1", some 7⟩, rules := [{ kind := .procedure, who := "eligible entity", what := "submit grant application to Secretary as required", refs := [⟨UsLaw.Usc.T20.«s1161u», "a/1", some 1⟩], quote := "shall submit an application to the" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161u», "b/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161u», "b/2/A", some 9⟩, rules := [{ kind := .duty, who := "eligible entity", what := "assure plan developed including evaluation component", refs := [⟨UsLaw.Usc.T20.«s1161u», "b/2", some 8⟩, ⟨UsLaw.Usc.T20.«s1161u», "c", some 13⟩], quote := "has developed a plan, including an" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161u», "b/2/B", some 10⟩, rules := [{ kind := .duty, who := "eligible entity", what := "assure grant funds supplement not supplant non-Federal funds", refs := [⟨UsLaw.Usc.T20.«s1161u», "b/2", some 8⟩, ⟨UsLaw.Usc.T20.«s1161u», "a", some 0⟩], quote := "shall use Federal funds received from" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161u», "b/2/C", some 11⟩, rules := [{ kind := .duty, who := "eligible entity", what := "provide 20 percent non-Federal matching funds or in-kind contribution", amt := "20%", refs := [⟨UsLaw.Usc.T20.«s1161u», "b/2", some 8⟩, ⟨UsLaw.Usc.T20.«s1161u», "a/1", some 1⟩, ⟨UsLaw.Usc.T20.«s1161u», "c", some 13⟩], quote := "shall provide, with respect to any" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161u», "b/2/D", some 12⟩, rules := [{ kind := .duty, who := "eligible entity", what := "collaborate with business, government, and nonprofit sectors", refs := [⟨UsLaw.Usc.T20.«s1161u», "b/2", some 8⟩], quote := "shall collaborate with business, government, and" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161u», "c", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161u», "c/1", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161u», "c/1/A", some 15⟩, rules := [{ kind := .permission, who := "individual institution of higher education", what := "develop and implement sustainability administrative and operations practices", refs := [⟨UsLaw.Usc.T20.«s1161u», "a", some 0⟩], quote := "To develop and implement administrative and" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161u», "c/1/B", some 16⟩, rules := [{ kind := .permission, who := "individual institution of higher education", what := "establish multidisciplinary sustainability education, research, and outreach programs", refs := [⟨UsLaw.Usc.T20.«s1161u», "a", some 0⟩], quote := "To establish multidisciplinary education, research, and" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161u», "c/1/C", some 17⟩, rules := [{ kind := .permission, who := "individual institution of higher education", what := "support multidisciplinary environmental, economic, and social research and teaching", refs := [⟨UsLaw.Usc.T20.«s1161u», "a", some 0⟩], quote := "To support research and teaching initiatives" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161u», "c/1/D", some 18⟩, rules := [{ kind := .permission, who := "individual institution of higher education", what := "establish initiatives in energy, emissions, building, waste, purchasing, toxics, transportation", refs := [⟨UsLaw.Usc.T20.«s1161u», "a", some 0⟩], quote := "To establish initiatives in the areas" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161u», "c/1/E", some 19⟩, rules := [{ kind := .permission, who := "individual institution of higher education", what := "support student, faculty, and staff sustainable practices work", refs := [⟨UsLaw.Usc.T20.«s1161u», "a", some 0⟩], quote := "To support student, faculty, and staff" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161u», "c/1/F", some 20⟩, rules := [{ kind := .permission, who := "individual institution of higher education", what := "expand sustainability literacy on campus", refs := [⟨UsLaw.Usc.T20.«s1161u», "a", some 0⟩], quote := "To expand sustainability literacy on campus." }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161u», "c/1/G", some 21⟩, rules := [{ kind := .permission, who := "individual institution of higher education", what := "integrate sustainability curricula across all instructional programs", refs := [⟨UsLaw.Usc.T20.«s1161u», "a", some 0⟩], quote := "To integrate sustainability curricula in all" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161u», "c/2", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161u», "c/2/A", some 23⟩, rules := [{ kind := .permission, who := "nonprofit consortium or partnership", what := "conduct sustainability and institutional change training", refs := [⟨UsLaw.Usc.T20.«s1161u», "a", some 0⟩], quote := "To conduct faculty, staff and administrator" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161u», "c/2/B", some 24⟩, rules := [{ kind := .permission, who := "nonprofit consortium or partnership", what := "compile, evaluate, and disseminate sustainability best practices, guidelines, standards", refs := [⟨UsLaw.Usc.T20.«s1161u», "a", some 0⟩], quote := "To compile, evaluate, and disseminate best" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161u», "c/2/C", some 25⟩, rules := [{ kind := .permission, who := "nonprofit consortium or partnership", what := "engage external stakeholders to build sustainability support", refs := [⟨UsLaw.Usc.T20.«s1161u», "a", some 0⟩], quote := "To conduct efforts to engage external" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161u», "c/2/D", some 26⟩, rules := [{ kind := .permission, who := "nonprofit consortium or partnership", what := "conduct professional development for faculty to incorporate sustainability content", refs := [⟨UsLaw.Usc.T20.«s1161u», "a", some 0⟩], quote := "To conduct professional development programs for" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161u», "c/2/E", some 27⟩, rules := [{ kind := .permission, who := "nonprofit consortium or partnership", what := "create analytical tools for institutions to measure sustainability progress", refs := [⟨UsLaw.Usc.T20.«s1161u», "a", some 0⟩], quote := "To create the analytical tools necessary" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161u», "c/2/F", some 28⟩, rules := [{ kind := .permission, who := "nonprofit consortium or partnership", what := "develop educational benchmarks for academic sustainability programs", refs := [⟨UsLaw.Usc.T20.«s1161u», "a", some 0⟩], quote := "To develop educational benchmarks for institutions" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161u», "d", some 29⟩, rules := [{ kind := .duty, who := "eligible entity", what := "submit annual report on work, findings, savings, and evaluation", refs := [⟨UsLaw.Usc.T20.«s1161u», "a", some 0⟩, ⟨UsLaw.Usc.T20.«s1161u», "c", some 13⟩], quote := "shall submit to the Secretary, for" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161u», "e", some 30⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "make total grants to an eligible entity outside specified range", amt := "$250,000 to $2,000,000", refs := [⟨UsLaw.Usc.T20.«s1161u», "a", some 0⟩], quote := "may not make grants under subsection" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161u», "f", some 31⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize appropriations for fiscal year 2009 and five succeeding years", when := "FY 2009-2014", quote := "authorized to be appropriated to carry" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31] }
-
-noncomputable def c_s1161v : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1161v»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1161v», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161v», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "promote modeling and simulation study at institutions of higher education", quote := "The purpose of this section is" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161v», "a/1/A", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161v», "a/1/B", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161v», "a/1/C", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161v», "a/2", some 5⟩, rules := [{ kind := .definition, who := "modeling and simulation", what := "field of study applying computer science and mathematics to systems", quote := "the term “modeling and simulation” means" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161v», "b", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161v», "b/1", some 7⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish Department task force to study modeling and simulation", cond := ["appropriations available"], quote := "shall establish a task force within" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161v», "b/1/A", some 8⟩, rules := [{ kind := .duty, who := "task force", what := "help define modeling and simulation study", refs := [⟨UsLaw.Usc.T20.«s1161v», "b/1", some 7⟩], quote := "helping to define the study of" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161v», "b/1/B", some 9⟩, rules := [{ kind := .duty, who := "task force", what := "identify best practices for modeling and simulation study", refs := [⟨UsLaw.Usc.T20.«s1161v», "b/1", some 7⟩], quote := "identifying best practices for such study;" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161v», "b/1/C", some 10⟩, rules := [{ kind := .duty, who := "task force", what := "identify core knowledge and skills for program participants", refs := [⟨UsLaw.Usc.T20.«s1161v», "b/1", some 7⟩], quote := "identifying core knowledge and skills that" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161v», "b/1/D", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161v», "b/1/D/i", some 12⟩, rules := [{ kind := .duty, who := "task force", what := "recommend definition, best practices, and core skills to Secretary", refs := [⟨UsLaw.Usc.T20.«s1161v», "b/1", some 7⟩, ⟨UsLaw.Usc.T20.«s1161v», "b/1/A", some 8⟩, ⟨UsLaw.Usc.T20.«s1161v», "b/1/B", some 9⟩, ⟨UsLaw.Usc.T20.«s1161v», "b/1/C", some 10⟩], quote := "providing recommendations to the Secretary with" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161v», "b/1/D/ii", some 13⟩, rules := [{ kind := .duty, who := "task force", what := "recommend grant distribution system to Secretary", refs := [⟨UsLaw.Usc.T20.«s1161v», "b/1", some 7⟩], quote := "a system by which grants under" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161v», "b/2", some 14⟩, rules := [{ kind := .establishment, who := "task force", what := "compose membership of representatives from designated higher education, government, and industry entities", refs := [⟨UsLaw.Usc.T20.«s1161v», "b/1", some 7⟩], quote := "The membership of the task force" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161v», "b/2/A", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161v», "b/2/B", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161v», "b/2/C", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161v», "b/2/D", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161v», "b/2/E", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161v», "b/2/F", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161v», "c", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161v», "c/1", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161v», "c/1/A", some 23⟩, rules := [{ kind := .power, who := "Secretary", what := "award competitive grants to eligible institutions to enhance programs", refs := [⟨UsLaw.Usc.T20.«s1161v», "c/2", some 27⟩], quote := "is authorized to award grants, on" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161v», "c/1/B", some 24⟩, rules := [{ kind := .effect, who := "enhancement grant", what := "last three years with up to two-year extension", quote := "shall be awarded for a three-year" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161v», "c/1/C", some 25⟩, rules := [{ kind := .effect, who := "enhancement grant", what := "be not less than $750,000", cond := ["appropriations available"], amt := ">= $750,000", quote := "shall not be less than $750,000." }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161v», "c/1/D", some 26⟩, rules := [{ kind := .duty, who := "eligible institution", what := "provide 25 percent non-Federal matching share unless waived", exc := ["Secretary waives based on financial ability"], amt := "25%", quote := "shall provide, from non-Federal sources," }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161v», "c/2", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161v», "c/2/A", some 28⟩, rules := [{ kind := .definition, who := "eligible institution", what := "institution with established modeling and simulation degree, major, minor, or career-track program", refs := [⟨UsLaw.Usc.T20.«s1161v», "c/2", some 27⟩], quote := "has an established modeling and simulation degree" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161v», "c/2/B", some 29⟩, rules := [{ kind := .definition, who := "eligible institution", what := "institution with established modeling and simulation certificate or concentration program", refs := [⟨UsLaw.Usc.T20.«s1161v», "c/2", some 27⟩], quote := "has an established modeling and simulation certificate" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161v», "c/3", some 30⟩, rules := [{ kind := .procedure, who := "eligible institution", what := "submit application including commitment letter, faculty identification, and detailed plan", refs := [⟨UsLaw.Usc.T20.«s1161v», "c/3/A", some 31⟩, ⟨UsLaw.Usc.T20.«s1161v», "c/3/B", some 32⟩, ⟨UsLaw.Usc.T20.«s1161v», "c/3/C", some 33⟩], quote := "shall submit to the Secretary an" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161v», "c/3/A", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161v», "c/3/B", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161v», "c/3/C", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161v», "c/4", some 34⟩, rules := [{ kind := .permission, who := "eligible institution", what := "use enhancement grant funds for plan and specified enhancement activities", refs := [⟨UsLaw.Usc.T20.«s1161v», "c/3/C", some 33⟩, ⟨UsLaw.Usc.T20.«s1161v», "c/4/A", some 35⟩, ⟨UsLaw.Usc.T20.«s1161v», "c/4/B", some 36⟩, ⟨UsLaw.Usc.T20.«s1161v», "c/4/C", some 37⟩, ⟨UsLaw.Usc.T20.«s1161v», "c/4/D", some 38⟩, ⟨UsLaw.Usc.T20.«s1161v», "c/4/E", some 39⟩, ⟨UsLaw.Usc.T20.«s1161v», "c/4/F", some 40⟩], quote := "shall be used by an eligible" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161v», "c/4/A", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161v», "c/4/B", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161v», "c/4/C", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161v», "c/4/D", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161v», "c/4/E", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161v», "c/4/F", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161v», "d", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161v», "d/1", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161v», "d/1/A", some 43⟩, rules := [{ kind := .power, who := "Secretary", what := "award grants to institutions of higher education to establish programs", quote := "is authorized to award grants to" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161v», "d/1/B", some 44⟩, rules := [{ kind := .effect, who := "establishment grant", what := "last three years with up to two-year extension", quote := "shall be awarded for a three-year period," }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161v», "d/1/C", some 45⟩, rules := [{ kind := .effect, who := "establishment grant", what := "be not less than $750,000", cond := ["appropriations available"], amt := ">= $750,000", quote := "shall not be less than $750,000." }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161v», "d/1/D", some 46⟩, rules := [{ kind := .duty, who := "eligible institution", what := "provide 25 percent non-Federal matching share unless waived", exc := ["Secretary waives based on financial ability"], amt := "25%", quote := "shall provide, from non-Federal sources, in" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161v», "d/2", some 47⟩, rules := [{ kind := .procedure, who := "eligible institution", what := "submit application including commitment letter, detailed plan, and program fit description", refs := [⟨UsLaw.Usc.T20.«s1161v», "d/2/A", some 48⟩, ⟨UsLaw.Usc.T20.«s1161v», "d/2/B", some 49⟩, ⟨UsLaw.Usc.T20.«s1161v», "d/2/C", some 50⟩], quote := "shall submit to the Secretary an application" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161v», "d/2/A", some 48⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161v», "d/2/B", some 49⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161v», "d/2/C", some 50⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161v», "d/3", some 51⟩, rules := [{ kind := .permission, who := "eligible institution", what := "use establishment grant funds for program establishment, staffing, and equipment", refs := [⟨UsLaw.Usc.T20.«s1161v», "d/3/A", some 52⟩, ⟨UsLaw.Usc.T20.«s1161v», "d/3/B", some 53⟩, ⟨UsLaw.Usc.T20.«s1161v», "d/3/C", some 54⟩], quote := "may be used by an eligible" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161v», "d/3/A", some 52⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161v», "d/3/B", some 53⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161v», "d/3/C", some 54⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161v», "e", some 55⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize appropriations for fiscal year 2009 and five succeeding years", when := "FY 2009-2014", quote := "authorized to be appropriated to carry out" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161v», "e/1", some 56⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize $1,000,000 per fiscal year for task force", amt := "$1,000,000", refs := [⟨UsLaw.Usc.T20.«s1161v», "b", some 6⟩], quote := "$1,000,000 is authorized to carry" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161v», "e/2", some 57⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161v», "e/2/A", some 58⟩, rules := [{ kind := .appropriation, who := "Congress", what := "allocate 50 percent of remaining funds for enhancement grants", amt := "50%", refs := [⟨UsLaw.Usc.T20.«s1161v», "c", some 21⟩, ⟨UsLaw.Usc.T20.«s1161v», "e/1", some 56⟩], quote := "50 percent is authorized to carry" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161v», "e/2/B", some 59⟩, rules := [{ kind := .appropriation, who := "Congress", what := "allocate 50 percent of remaining funds for establishment grants", amt := "50%", refs := [⟨UsLaw.Usc.T20.«s1161v», "d", some 41⟩, ⟨UsLaw.Usc.T20.«s1161v», "e/1", some 56⟩], quote := "50 percent is authorized to carry out" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59] }
-
-noncomputable def c_s1161w : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1161w»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1161w», "a", some 0⟩, rules := [{ kind := .purpose, who := "Congress", what := "encourage community supported programs for at-risk young adults", quote := "purpose of this section is to encourage" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161w», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161w», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161w», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161w», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161w», "b", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161w», "b/1", some 6⟩, rules := [{ kind := .power, who := "Secretary", what := "award grants to community colleges for reentry education partnerships", refs := [⟨UsLaw.Usc.T20.«s1161w», "b/1/A", some 7⟩, ⟨UsLaw.Usc.T20.«s1161w», "b/1/B", some 8⟩, ⟨UsLaw.Usc.T20.«s1161w», "g", some 56⟩], quote := "Secretary is authorized to award grants" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161w», "b/1/A", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161w», "b/1/B", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161w», "b/2", some 9⟩, rules := [{ kind := .effect, who := "grant", what := "lasts one four-year period and may be renewed", quote := "shall be for one four-year period" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161w», "b/3", some 10⟩, rules := [{ kind := .procedure, who := "community college", what := "submit application to Secretary containing required information", refs := [⟨UsLaw.Usc.T20.«s1161w», "b/3/A", some 11⟩, ⟨UsLaw.Usc.T20.«s1161w», "b/3/B", some 12⟩, ⟨UsLaw.Usc.T20.«s1161w», "b/3/C", some 13⟩], quote := "shall submit an application to the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161w», "b/3/A", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161w», "b/3/B", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161w», "b/3/C", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161w», "b/4", some 14⟩, rules := [{ kind := .duty, who := "Secretary", what := "give priority based on priority individuals served and purpose attainment", refs := [⟨UsLaw.Usc.T20.«s1161w», "b/3", some 10⟩], quote := "Secretary shall give priority to community colleges" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161w», "c", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161w», "c/1", some 16⟩, rules := [{ kind := .permission, who := "community college", what := "pay for tuition and transportation costs of eligible individuals", quote := "may use such grant to" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161w», "c/2", some 17⟩, rules := [{ kind := .permission, who := "community college", what := "establish and carry out qualifying education program", refs := [⟨UsLaw.Usc.T20.«s1161w», "c/2/A", some 18⟩, ⟨UsLaw.Usc.T20.«s1161w», "c/2/B", some 19⟩, ⟨UsLaw.Usc.T20.«s1161w», "c/2/C", some 20⟩, ⟨UsLaw.Usc.T20.«s1161w», "c/2/D", some 21⟩, ⟨UsLaw.Usc.T20.«s1161w», "d", some 28⟩], quote := "establish and carry out an education program" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161w», "c/2/A", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161w», "c/2/B", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161w», "c/2/C", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161w», "c/2/D", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161w», "c/3", some 22⟩, rules := [{ kind := .permission, who := "community college", what := "create and carry out specified mentoring program", refs := [⟨UsLaw.Usc.T20.«s1161w», "c/3/A", some 23⟩, ⟨UsLaw.Usc.T20.«s1161w», "c/3/B", some 24⟩, ⟨UsLaw.Usc.T20.«s1161w», "c/3/C", some 25⟩], quote := "create and carry out a mentoring program" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161w», "c/3/A", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161w», "c/3/B", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161w», "c/3/C", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161w», "c/4", some 26⟩, rules := [{ kind := .permission, who := "community college", what := "facilitate employment opportunities via partnerships", quote := "facilitate employment opportunities for eligible individuals" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161w», "c/5", some 27⟩, rules := [{ kind := .permission, who := "community college", what := "provide violence deterrence training for eligible individuals", quote := "provide training for eligible individuals participating" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161w», "d", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161w», "d/1", some 29⟩, rules := [{ kind := .duty, who := "education program", what := "include classes required for completion of specified credential", refs := [⟨UsLaw.Usc.T20.«s1161w», "b/1/A", some 7⟩, ⟨UsLaw.Usc.T20.«s1161w», "b/1/B", some 8⟩], quote := "include classes that are required for completion" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161w», "d/2", some 30⟩, rules := [{ kind := .duty, who := "education program", what := "provide a variety of academic programs accommodating diverse needs", quote := "provide a variety of academic programs" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161w», "d/3", some 31⟩, rules := [{ kind := .duty, who := "education program", what := "offer flexible academic programs to improve achievement and retention", quote := "offer flexible academic programs that are designed" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161w», "d/4", some 32⟩, rules := [{ kind := .duty, who := "education program", what := "provide uniquely designed education plan requiring completion credential", refs := [⟨UsLaw.Usc.T20.«s1161w», "b/1/A", some 7⟩, ⟨UsLaw.Usc.T20.«s1161w», "b/1/B", some 8⟩], quote := "provide for a uniquely designed education plan" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161w», "e", some 33⟩, rules := [{ kind := .duty, who := "community college", what := "submit report documenting results and evaluating effectiveness", refs := [⟨UsLaw.Usc.T20.«s1161w», "e/1", some 34⟩, ⟨UsLaw.Usc.T20.«s1161w», "e/2", some 35⟩], quote := "shall submit to the Secretary a report" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161w», "e/1", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161w», "e/2", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161w», "f", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161w», "f/1", some 37⟩, rules := [{ kind := .definition, who := "community college", what := "junior or community college as defined in cited reference", quote := "“community college” has the meaning given" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161w», "f/2", some 38⟩, rules := [{ kind := .definition, who := "eligible individual", what := "individual aged 16 to 25 convicted and detained or released", refs := [⟨UsLaw.Usc.T20.«s1161w», "f/2/A", some 39⟩, ⟨UsLaw.Usc.T20.«s1161w», "f/2/B/i", some 41⟩, ⟨UsLaw.Usc.T20.«s1161w», "f/2/B/ii", some 42⟩], quote := "“eligible individual” means an individual who" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161w», "f/2/A", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161w», "f/2/B/i", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161w», "f/2/B/ii", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161w», "f/3", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161w», "f/3/A", some 44⟩, rules := [{ kind := .definition, who := "gang-related offense", what := "specified felony, violent crime, or conspiracy under specified circumstances", refs := [⟨UsLaw.Usc.T20.«s1161w», "f/3/A/i", some 45⟩, ⟨UsLaw.Usc.T20.«s1161w», "f/3/A/ii", some 46⟩, ⟨UsLaw.Usc.T20.«s1161w», "f/3/A/iii", some 47⟩, ⟨UsLaw.Usc.T20.«s1161w», "f/3/B", some 48⟩], quote := "“gang-related offense” means an offense" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161w», "f/3/A/i", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161w», "f/3/A/ii", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161w», "f/3/A/iii", some 47⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161w», "f/3/B", some 48⟩, rules := [{ kind := .definition, who := "circumstances", what := "gang participation with knowledge and intent to promote felonious activities", refs := [⟨UsLaw.Usc.T20.«s1161w», "f/3/B/i", some 49⟩, ⟨UsLaw.Usc.T20.«s1161w», "f/3/B/ii", some 50⟩], quote := "circumstances described in this subparagraph are" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161w», "f/3/B/i", some 49⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161w», "f/3/B/ii", some 50⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161w», "f/4", some 51⟩, rules := [{ kind := .definition, who := "priority individual", what := "eligible individual convicted and detained for gang-related offense", refs := [⟨UsLaw.Usc.T20.«s1161w», "f/4/A", some 52⟩, ⟨UsLaw.Usc.T20.«s1161w», "f/4/B", some 53⟩, ⟨UsLaw.Usc.T20.«s1161w», "f/4/C", some 54⟩], quote := "“priority individual” means an individual who" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161w», "f/4/A", some 52⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161w», "f/4/B", some 53⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161w», "f/4/C", some 54⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161w», "f/5", some 55⟩, rules := [{ kind := .definition, who := "guidance counselor", what := "individual who works one-on-one with at-risk youth", quote := "“guidance counselor” means an individual who" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161w», "g", some 56⟩, rules := [{ kind := .appropriation, who := "Congress", what := "such sums as necessary for fiscal years 2009 through 2014", when := "FY 2009 through FY 2014", amt := "such sums as necessary", quote := "authorized to be appropriated to carry out" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56] }
-
-noncomputable def c_s1161x : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1161x»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1161x», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Health and Human Services", what := "award competitive grants to eligible entities to improve workforce", refs := [⟨UsLaw.Usc.T20.«s1161x», "g", some 16⟩], quote := "Secretary of Health and Human Services shall award" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161x», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161x», "b/1", some 2⟩, rules := [{ kind := .effect, who := "entity", what := "eligible if meeting school, department, or training program requirements", refs := [⟨UsLaw.Usc.T20.«s1161x», "b/1/A", some 3⟩, ⟨UsLaw.Usc.T20.«s1161x», "b/1/B", some 4⟩, ⟨UsLaw.Usc.T20.«s1161x», "b/1/C", some 5⟩], quote := "To be eligible to receive a grant" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161x», "b/1/A", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161x», "b/1/B", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161x», "b/1/C", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161x», "b/1/C/i", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161x», "b/1/C/ii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161x», "b/2", some 8⟩, rules := [{ kind := .procedure, who := "eligible entity", what := "prepare and submit application required by Secretary", quote := "prepare and submit to the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161x», "c", some 9⟩, rules := [{ kind := .duty, who := "Secretary of Health and Human Services", what := "establish rigorous review procedures and competitively award grants", refs := [⟨UsLaw.Usc.T20.«s1161x», "b/2", some 8⟩, ⟨UsLaw.Usc.T20.«s1161x», "c/1", some 10⟩, ⟨UsLaw.Usc.T20.«s1161x», "c/2", some 11⟩, ⟨UsLaw.Usc.T20.«s1161x», "c/3", some 12⟩], quote := "Secretary of Health and Human Services shall establish" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161x», "c/1", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161x», "c/2", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161x», "c/3", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161x», "d", some 13⟩, rules := [{ kind := .duty, who := "Secretary of Health and Human Services", what := "give preference to applicants demonstrating specified comprehensive approach", refs := [⟨UsLaw.Usc.T20.«s1161x», "a", some 0⟩], quote := "shall give preference to applicants that demonstrate" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161x», "e", some 14⟩, rules := [{ kind := .duty, who := "grantee", what := "use funds to increase veterinary workforce through program expansion costs", quote := "shall be used by a grantee to" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161x», "f", some 15⟩, rules := [{ kind := .definition, who := "public health practice area", what := "includes bioterrorism, environmental health, food safety, regulatory and diagnostic medicine", quote := "“public health practice area” includes the areas" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161x», "g", some 16⟩, rules := [{ kind := .appropriation, who := "Congress", what := "such sums as necessary for FY 2009-2014, available until expended", when := "FY 2009 through FY 2014", amt := "such sums as necessary", quote := "authorized to be appropriated to carry out" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s1161y : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1161y»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "a/1/A", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "award grants to four State educational agencies", refs := [⟨UsLaw.Usc.T20.«s1161y», "a/2", some 4⟩, ⟨UsLaw.Usc.T20.«s1161y», "b", some 7⟩], quote := "awards grants to four State educational agencies" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "a/1/B", some 3⟩, rules := [{ kind := .power, who := "Secretary", what := "award Federal Pell Grants to participating students", refs := [⟨UsLaw.Usc.T20.«s1161y», "b", some 7⟩], quote := "awards Federal Pell Grants to participating students" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "a/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "a/2/A", some 5⟩, rules := [{ kind := .power, who := "Secretary", what := "award administrative expense grants to four SEAs", refs := [⟨UsLaw.Usc.T20.«s1161y», "b/1/B", some 12⟩, ⟨UsLaw.Usc.T20.«s1161y», "h", some 82⟩], quote := "authorized to award grants to four State" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "a/2/B", some 6⟩, rules := [{ kind := .duty, who := "Secretary", what := "award grants in equal amounts to participating SEAs", quote := "award grants under this section in equal" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "b", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "b/1", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "b/1/A", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "b/1/A/i", some 10⟩, rules := [{ kind := .duty, who := "State educational agency", what := "make participation available to first cohort", quote := "one cohort of eighth grade students who" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "b/1/A/ii", some 11⟩, rules := [{ kind := .duty, who := "State educational agency", what := "make participation available to second cohort", refs := [⟨UsLaw.Usc.T20.«s1161y», "b/1/A/i", some 10⟩], quote := "one cohort of eighth grade students who" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "b/1/B", some 12⟩, rules := [{ kind := .effect, who := "each cohort", what := "consist of not more than 10,000 qualifying students", amt := "<= 10000", quote := "consist of not more than 10,000" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "b/2", some 13⟩, rules := [{ kind := .duty, who := "State educational agency", what := "ensure student data is available for evaluation", quote := "ensure that student data from local educational" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "b/3", some 14⟩, rules := [{ kind := .right, who := "participating student", what := "receive Federal Pell Grant commitment from Secretary", cond := ["student applies for Federal financial aid"], quote := "receives a commitment from the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "b/4", some 15⟩, rules := [{ kind := .duty, who := "State educational agency", what := "establish LEA selection application process", refs := [⟨UsLaw.Usc.T20.«s1161y», "d/2", some 33⟩], quote := "establish an application process to select" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "b/5", some 16⟩, rules := [{ kind := .effect, who := "local educational agency", what := "eligible to participate in demonstration project", cond := [">= 50 percent eligible for lunch aid"], quote := "shall be eligible to participate in the" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "c", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "c/1", some 18⟩, rules := [{ kind := .procedure, who := "State educational agency", what := "submit application to Secretary", quote := "submit an application to the Secretary at" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "c/2", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "c/2/A", some 20⟩, rules := [{ kind := .duty, who := "State educational agency", what := "include campaign description and plan in application", refs := [⟨UsLaw.Usc.T20.«s1161y», "f/2", some 59⟩], quote := "description of the proposed targeted information campaign" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "c/2/B", some 21⟩, rules := [{ kind := .duty, who := "State educational agency", what := "include student population description in application", quote := "description of the student population that will" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "c/2/C", some 22⟩, rules := [{ kind := .duty, who := "State educational agency", what := "include evaluation cooperation assurance in application", quote := "assurance that the State educational agency will" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "c/2/D", some 23⟩, rules := [{ kind := .duty, who := "State educational agency", what := "include other information required by Secretary", quote := "such other information as the Secretary may" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "d", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "d/1", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "d/1/A", some 26⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider number and quality of SEA applications", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "d/1/B", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "d/1/B/i", some 28⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider SEA financial responsibility", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "d/1/B/ii", some 29⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider SEA administrative capability", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "d/1/B/iii", some 30⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider SEA commitment to focusing resources", quote := "commitment to focusing resources, in addition" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "d/1/B/iv", some 31⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider SEA information campaign ability and plans", quote := "ability and plans to run an effective" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "d/1/B/v", some 32⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider SEA ability to ensure diverse participation", quote := "ability to ensure the participation in the" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "d/2", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "d/2/A", some 34⟩, rules := [{ kind := .duty, who := "State educational agency", what := "consider number and quality of LEA applications", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "d/2/B", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "d/2/B/i", some 36⟩, rules := [{ kind := .duty, who := "State educational agency", what := "consider LEA financial responsibility", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "d/2/B/ii", some 37⟩, rules := [{ kind := .duty, who := "State educational agency", what := "consider LEA administrative capability", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "d/2/B/iii", some 38⟩, rules := [{ kind := .duty, who := "State educational agency", what := "consider LEA commitment to focusing resources", quote := "commitment to focusing resources on students who" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "d/2/B/iv", some 39⟩, rules := [{ kind := .duty, who := "State educational agency", what := "consider LEA information campaign ability and plans", quote := "ability and plans to run an effective" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "d/2/B/v", some 40⟩, rules := [{ kind := .duty, who := "State educational agency", what := "consider LEA ability to ensure diverse participation", quote := "ability to ensure the participation in the" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "e", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "e/1", some 42⟩, rules := [{ kind := .duty, who := "Secretary", what := "reserve funds for outside evaluation grant or contract", amt := "<= $1000000", refs := [⟨UsLaw.Usc.T20.«s1161y», "h", some 82⟩], quote := "reserve not more than $1,000,000 to" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "e/2", some 43⟩, rules := [{ kind := .procedure, who := "Secretary", what := "award evaluation grant or contract competitively", quote := "awarded on a competitive basis" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "e/3", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "e/3/A", some 45⟩, rules := [{ kind := .duty, who := "evaluator", what := "determine students encouraged to pursue higher education", quote := "determine the number of students who were" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "e/3/B", some 46⟩, rules := [{ kind := .duty, who := "evaluator", what := "identify barriers to demonstration program effectiveness", quote := "identify the barriers to the effectiveness of" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "e/3/C", some 47⟩, rules := [{ kind := .duty, who := "evaluator", what := "assess cost-effectiveness of demonstration program", quote := "assess the cost-effectiveness of the demonstration program" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "e/3/D", some 48⟩, rules := [{ kind := .duty, who := "evaluator", what := "identify reasons participants received or not grants", quote := "identify the reasons why participants in the" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "e/3/E", some 49⟩, rules := [{ kind := .duty, who := "evaluator", what := "identify postsecondary education intermediate outcomes", quote := "identify intermediate outcomes related to postsecondary education" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "e/3/E/i", some 50⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "e/3/E/ii", some 51⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "e/3/E/iii", some 52⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "e/3/F", some 53⟩, rules := [{ kind := .duty, who := "evaluator", what := "identify number of participants pursuing degrees", quote := "identify the number of students participating in" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "e/3/G", some 54⟩, rules := [{ kind := .duty, who := "evaluator", what := "compare participant findings to comparison groups", quote := "compare the findings of the demonstration program" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "e/3/H", some 55⟩, rules := [{ kind := .duty, who := "evaluator", what := "identify program impact on parents of students", quote := "identify the impact of the demonstration program" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "e/4", some 56⟩, rules := [{ kind := .duty, who := "Secretary", what := "widely disseminate evaluation findings to the public", quote := "widely disseminate the findings to the public" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "f", some 57⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "f/1", some 58⟩, rules := [{ kind := .duty, who := "State educational agency", what := "develop targeted information campaign for project", quote := "develop a targeted information campaign for the" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "f/2", some 59⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "f/2/A", some 60⟩, rules := [{ kind := .duty, who := "State educational agency", what := "include student and family outreach description", quote := "description of the outreach to students and" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "f/2/B", some 61⟩, rules := [{ kind := .duty, who := "State educational agency", what := "include distribution plan description in written plan", refs := [⟨UsLaw.Usc.T20.«s1161y», "f/2/A", some 60⟩, ⟨UsLaw.Usc.T20.«s1161y», "f/2/C", some 62⟩], quote := "description of how the State educational agency" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "f/2/C", some 62⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "f/2/C/i", some 63⟩, rules := [{ kind := .duty, who := "State educational agency", what := "provide annual estimated average attendance cost information", quote := "annual provision by the State educational agency" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "f/2/C/i/I", some 64⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "f/2/C/i/I/aa", some 65⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "f/2/C/i/I/bb", some 66⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "f/2/C/i/I/cc", some 67⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "f/2/C/i/II", some 68⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "f/2/C/i/II/aa", some 69⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "f/2/C/i/II/bb", some 70⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "f/2/C/ii", some 71⟩, rules := [{ kind := .duty, who := "State educational agency", what := "provide annual Federal Pell Grant information", quote := "Federal Pell Grants, including—" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "f/2/C/ii/I", some 72⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "f/2/C/ii/II", some 73⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "f/2/C/ii/III", some 74⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "f/2/C/iii", some 75⟩, rules := [{ kind := .duty, who := "State educational agency", what := "provide annual state postsecondary savings programs info", quote := "State-specific postsecondary education savings programs" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "f/2/C/iv", some 76⟩, rules := [{ kind := .duty, who := "State educational agency", what := "provide annual State merit-based financial aid info", quote := "State merit-based financial aid" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "f/2/C/v", some 77⟩, rules := [{ kind := .duty, who := "State educational agency", what := "provide annual State need-based financial aid info", quote := "State need-based financial aid" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "f/2/C/vi", some 78⟩, rules := [{ kind := .duty, who := "State educational agency", what := "provide annual Federal financial aid information", quote := "Federal financial aid available to students, including" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "f/3", some 79⟩, rules := [{ kind := .duty, who := "State educational agency", what := "provide information annually to both student cohorts", refs := [⟨UsLaw.Usc.T20.«s1161y», "b/1/A", some 9⟩, ⟨UsLaw.Usc.T20.«s1161y», "f/2/C", some 62⟩], quote := "provided annually to the two successive cohorts" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "f/4", some 80⟩, rules := [{ kind := .duty, who := "State educational agency", what := "reserve funds for targeted information campaign", amt := "<= 15%", quote := "reserve not more than 15 percent" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "g", some 81⟩, rules := [{ kind := .duty, who := "State educational agency", what := "supplement and not supplant non-Federal funds", quote := "only to supplement the funds that would" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161y», "h", some 82⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize appropriations for fiscal years 2009-2014", when := "fiscal years 2009-2014", quote := "authorized to be appropriated to carry out" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82] }
-
-noncomputable def c_s1161z : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1161z»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1161z», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "award grant for archives establishment and modernization", refs := [⟨UsLaw.Usc.T20.«s1161z», "c", some 14⟩], quote := "authorized to award a grant to the" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161z», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161z», "b/1", some 2⟩, rules := [{ kind := .purpose, who := "Henry Kuualoha Giugni Kupuna Memorial Archives", what := "facilitate acquisition of historical data repository", quote := "facilitate the acquisition of a secure web-accessible" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161z», "b/2", some 3⟩, rules := [{ kind := .purpose, who := "Henry Kuualoha Giugni Kupuna Memorial Archives", what := "award scholarships for postsecondary education access", quote := "award scholarships to facilitate access to postsecondary" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161z», "b/3", some 4⟩, rules := [{ kind := .purpose, who := "Henry Kuualoha Giugni Kupuna Memorial Archives", what := "support web-based media project programmatic efforts", quote := "support programmatic efforts associated with the web-based" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161z», "b/4", some 5⟩, rules := [{ kind := .purpose, who := "Henry Kuualoha Giugni Kupuna Memorial Archives", what := "create educational materials for indigenous students", quote := "create educational materials, from the contents of" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161z», "b/5", some 6⟩, rules := [{ kind := .purpose, who := "Henry Kuualoha Giugni Kupuna Memorial Archives", what := "develop outreach initiatives for elementary and secondary schools", quote := "develop outreach initiatives that introduce the archival" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161z», "b/6", some 7⟩, rules := [{ kind := .purpose, who := "Henry Kuualoha Giugni Kupuna Memorial Archives", what := "develop supplemental web-based resources defining terms", quote := "develop supplemental web-based resources that define" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161z», "b/7", some 8⟩, rules := [{ kind := .purpose, who := "Henry Kuualoha Giugni Kupuna Memorial Archives", what := "lease purchase maintain or repair archival facilities", quote := "rent, lease, purchase, maintain, or repair" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161z», "b/8", some 9⟩, rules := [{ kind := .purpose, who := "Henry Kuualoha Giugni Kupuna Memorial Archives", what := "lease purchase maintain or repair computer equipment", quote := "rent, lease, purchase, maintain, or repair computer" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161z», "b/9", some 10⟩, rules := [{ kind := .purpose, who := "Henry Kuualoha Giugni Kupuna Memorial Archives", what := "provide indigenous-relevant teacher training for K-12", quote := "provide preservice and in-service teacher training" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161z», "b/9/A", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161z», "b/9/B", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161z», "b/10", some 13⟩, rules := [{ kind := .purpose, who := "Henry Kuualoha Giugni Kupuna Memorial Archives", what := "increase economic and financial literacy of students", quote := "increase the economic and financial literacy of" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1161z», "c", some 14⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize appropriations for fiscal years 2009-2014", when := "fiscal years 2009-2014", quote := "authorized to be appropriated to carry out" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s1221 : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1221»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1221», "a", some 0⟩, rules := [{ kind := .effect, who := "Congress", what := "cite chapter as General Education Provisions Act", quote := "cited as the “General Education Provisions" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1221», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1221», "b/1", some 2⟩, rules := [{ kind := .effect, who := "chapter", what := "apply to each applicable program of Department", exc := ["b/2"], quote := "applies to each applicable program of the" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1221», "b/2", some 3⟩, rules := [{ kind := .exemption, who := "Department contracts", what := "exempt contracts made by Department from chapter", exc := ["otherwise provided"], quote := "does not apply to any contract made" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1221», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1221», "c/1", some 5⟩, rules := [{ kind := .definition, who := "applicable program", what := "program for which Secretary or Department has responsibility", quote := "“applicable program” means any program for which" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1221», "c/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1221», "c/2/A", some 7⟩, rules := [{ kind := .definition, who := "applicable statute", what := "statutory provision authorizing appropriation for program", quote := "authorizes the appropriation for an applicable program" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1221», "c/2/B", some 8⟩, rules := [{ kind := .definition, who := "applicable statute", what := "this chapter", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1221», "c/2/C", some 9⟩, rules := [{ kind := .definition, who := "applicable statute", what := "statute expressly controlling applicable program administration", quote := "expressly controls the administration of an applicable" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1221», "c/3", some 10⟩, rules := [{ kind := .definition, who := "Department", what := "Department of Education", quote := "“Department” means the Department of Education" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1221», "c/4", some 11⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of Education", quote := "“Secretary” means the Secretary of Education" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1221», "d", some 12⟩, rules := [{ kind := .effect, who := "chapter", what := "preserve applicability of civil rights statutes", quote := "affect the applicability of title VI of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s1221_1 : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1221–1»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1221–1», "", none⟩, rules := [{ kind := .purpose, who := "Congress", what := "declare policy of entitlement to education potential", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s1221_2 : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1221–2»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1221–2», "", none⟩, rules := [{ kind := .purpose, who := "Congress", what := "sense that museums be considered educational institutions", quote := "sense of the Congress that museums be" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1221–2», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1221–2», "2", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1221–2», "3", some 2⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s1221e_1d : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1221e–1d»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1221e–1d», "", none⟩, rules := [{ kind := .prohibition, who := "advisory councils and members", what := "not use council staff facilities supplies privileges", cond := ["activities unrelated to council purposes"], quote := "may not use any staff, facilities, equipment" }] }],
-    worded := [none] }
-
-noncomputable def c_s1221e_3 : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1221e–3»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1221e–3», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "issue rules governing departmental operation and programs", quote := "authorized to make, promulgate, issue, rescind" }] }],
-    worded := [none] }
-
-noncomputable def c_s1221e_4 : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1221e–4»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1221e–4», "", none⟩, rules := [{ kind := .prohibition, who := "agency", what := "enforce HEI-affecting regulation without published assessment", when := "promulgated on or after October 3, 1980", quote := "no regulation affecting any institution of higher" }] }],
-    worded := [none] }
-
-noncomputable def c_s1221j : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1221j»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1221j», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of Education", what := "make television program assistance grants and contracts", quote := "authorized to make grants to and contracts" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1221j», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary of Education", what := "administer section and conduct surveys and studies", quote := "responsible for the administration of this section" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1223 : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1223»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1223», "a", some 0⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize forward funding appropriations for applicable programs", quote := "authorized to be included in the appropriations" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1223», "b", some 1⟩, rules := [{ kind := .effect, who := "Congress", what := "authorize consecutive fiscal year appropriations in one", refs := [⟨UsLaw.Usc.T20.«s1223», "a", some 0⟩], quote := "result in the enactment, in a fiscal" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1225 : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1225»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1225», "a", some 0⟩, rules := [{ kind := .permission, who := "recipient", what := "obligate funds on academic or school-year basis", quote := "made available for obligation by the recipient" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1225», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1225», "b/1", some 2⟩, rules := [{ kind := .effect, who := "unexpended funds", what := "remain available for obligation during succeeding year", quote := "remain available for obligation and expenditure by" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1225», "b/2", some 3⟩, rules := [{ kind := .duty, who := "educational agency or institution", what := "obligate and expend funds per succeeding-year requirements", refs := [⟨UsLaw.Usc.T20.«s1225», "b/1", some 2⟩], quote := "obligated and expended in accordance with—" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1225», "b/2/A", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1225», "b/2/B", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1225», "c", some 6⟩, rules := [{ kind := .effect, who := "impounded funds", what := "remain available until end of post-proceeding fiscal year", quote := "available for obligation and expenditure until the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s1226a : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1226a»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1226a», "a", some 0⟩, rules := [{ kind := .effect, who := "applicable program", what := "automatically extend authorization for one fiscal year", exc := ["Congress passes law extending or repealing"], quote := "automatically extended for one additional fiscal year" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1226a», "b", some 1⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize terminal fiscal year amount during extension", refs := [⟨UsLaw.Usc.T20.«s1226a», "a", some 0⟩], quote := "amount authorized to be appropriated for the" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1226a», "c", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "carry out continuation acts during automatic extension", refs := [⟨UsLaw.Usc.T20.«s1226a», "a", some 0⟩], quote := "required to be carried out or made" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1226a», "d", some 3⟩, rules := [{ kind := .exemption, who := "commission, council, or committee", what := "exempt entities required by law to terminate", quote := "shall not apply to the authorization of" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s1226a_1 : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1226a–1»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1226a–1», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "pay in installments, advance or reimbursement, with adjustments", quote := "may be made in installments" }] }],
-    worded := [none] }
-
-noncomputable def c_s1226b : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1226b»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1226b», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1226b», "a/1", some 1⟩, rules := [{ kind := .duty, who := "State educational agency", what := "report uses of Federal funds under applicable programs", when := "on or before March 15 of every second year", quote := "shall submit to the Secretary a report" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1226b», "a/2", some 2⟩, rules := [{ kind := .duty, who := "State educational agency", what := "report uses of Federal funds under State-administered programs", when := "on or before March 15 of every second year", quote := "shall submit to the Secretary a report" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1226b», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1226b», "b/1", some 4⟩, rules := [{ kind := .duty, who := "State educational agency", what := "list in report all grants and contracts", refs := [⟨UsLaw.Usc.T20.«s1226b», "a", some 0⟩], quote := "list, with respect to each program" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1226b», "b/2", some 5⟩, rules := [{ kind := .duty, who := "State educational agency", what := "analyze reported information by local agency and program", refs := [⟨UsLaw.Usc.T20.«s1226b», "a", some 0⟩], quote := "analyze the information included in the report" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1226b», "b/3", some 6⟩, rules := [{ kind := .duty, who := "State educational agency", what := "include total amount of funds available by program", refs := [⟨UsLaw.Usc.T20.«s1226b», "a", some 0⟩], quote := "include the total amount of funds" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1226b», "b/4", some 7⟩, rules := [{ kind := .duty, who := "State educational agency", what := "make report readily available to agencies and public", refs := [⟨UsLaw.Usc.T20.«s1226b», "a", some 0⟩], quote := "be made readily available by the State" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1226b», "c", some 8⟩, rules := [{ kind := .duty, who := "Secretary", what := "take reasonable measures to obtain delinquent or incomplete information", cond := ["Secretary receives incomplete report or misses deadline"], when := "not later than 30 days after deadline", refs := [⟨UsLaw.Usc.T20.«s1226b», "a", some 0⟩], quote := "shall take all reasonable measures to obtain" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1226b», "d", some 9⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide report to NCES and make available to requester", refs := [⟨UsLaw.Usc.T20.«s1226b», "a", some 0⟩], quote := "shall provide such information to the National" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1226b», "e", some 10⟩, rules := [{ kind := .duty, who := "Secretary", what := "consult congressional leaders regarding telecommunications network availability", refs := [⟨UsLaw.Usc.T20.«s1226b», "a", some 0⟩], quote := "The Secretary shall consult with the Speaker" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1226b», "f", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1226b», "f/1", some 12⟩, rules := [{ kind := .duty, who := "Secretary", what := "submit report analyzing content and data quality", when := "on or before August 15 of submission years", refs := [⟨UsLaw.Usc.T20.«s1226b», "a", some 0⟩], quote := "shall submit a report to the Committee" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1226b», "f/2", some 13⟩, rules := [{ kind := .duty, who := "Secretary", what := "submit report compiling statistical data", when := "on or before August 15 of submission years", refs := [⟨UsLaw.Usc.T20.«s1226b», "a", some 0⟩], quote := "shall submit a report to the Committee" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1226b», "f/3", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1226b», "f/3/A", some 15⟩, rules := [{ kind := .duty, who := "Secretary", what := "report direct Federal grants to local educational agencies", when := "on or before August 15 of submission years", refs := [⟨UsLaw.Usc.T20.«s1226b», "a", some 0⟩], quote := "information obtained by the Secretary with respect" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1226b», "f/3/B", some 16⟩, rules := [{ kind := .duty, who := "Secretary", what := "report Federal contracts with local educational agencies", when := "on or before August 15 of submission years", refs := [⟨UsLaw.Usc.T20.«s1226b», "a", some 0⟩], quote := "contracts entered into between such agencies" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s1226c : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1226c»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1226c», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1226c», "1", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "transmit biennial evaluation report containing program profiles", when := "biennially by March 31", quote := "contain program profiles that include legislative citations" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1226c», "2", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "transmit report containing recent progress, indicators, costs and benefits", when := "biennially by March 31", quote := "contain recent information on the progress" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1226c», "3", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "transmit report addressing significant program activities", when := "biennially by March 31", quote := "address significant program activities" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1226c», "4", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "transmit report listing principal analyses and supporting studies", when := "biennially by March 31", quote := "list the principal analyses and studies" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1226c», "5", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "prepare concise summary report with data and demographic appendixes", when := "biennially by March 31", quote := "be prepared in concise summary form" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1226c», "6", some 5⟩, rules := [{ kind := .duty, who := "Secretary", what := "include evaluation results conducted under reference", when := "biennially by March 31", quote := "include the results of the program evaluations" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s1226c_1 : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1226c–1»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1226c–1», "", none⟩, rules := [{ kind := .duty, who := "Secretary", what := "make requested evaluation report or data available within 4 days", quote := "shall be made available, upon request" }] }],
-    worded := [none] }
-
-noncomputable def c_s1228a : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1228a»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1228a», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228a», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "Department", what := "ensure equal participation opportunities in applicable programs", quote := "The purpose of this section is" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228a», "a/2", some 2⟩, rules := [{ kind := .purpose, who := "Department", what := "promote ability of beneficiaries to meet high standards", quote := "promoting the ability of such students" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228a», "b", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "require applicants to describe steps ensuring equitable access and participation", quote := "The Secretary shall require each applicant" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228a», "c", some 4⟩, rules := [{ kind := .power, who := "Secretary", what := "establish criteria and provide technical assistance", quote := "The Secretary may establish criteria and provide" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228a», "d", some 5⟩, rules := [{ kind := .effect, who := "Congress", what := "not alter rights or responsibilities under cited laws", quote := "Nothing in this section shall be construed" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s1228b : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1228b»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1228b», "", none⟩, rules := [{ kind := .duty, who := "National Assessment Governing Board and specified entities", what := "coordinate and interact to avoid duplicating educational reform activities", quote := "shall coordinate and interact with one another" }] }],
-    worded := [none] }
-
-noncomputable def c_s1228c : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1228c»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "a/1/A", some 2⟩, rules := [{ kind := .duty, who := "educational organization", what := "disclose origin of mailing lists used for solicitation", when := "prior to enrolling minor or accepting funds", quote := "shall disclose the following information in written" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "a/1/B", some 3⟩, rules := [{ kind := .duty, who := "educational organization", what := "disclose recruitment through local school personnel and compensation offered", when := "prior to enrolling minor or accepting funds", quote := "any recruitment through a local school official" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "a/1/C", some 4⟩, rules := [{ kind := .duty, who := "educational organization", what := "disclose open enrollment activity and method of outreach", when := "prior to enrolling minor or accepting funds", quote := "any open enrollment activity, including the method" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "a/1/D", some 5⟩, rules := [{ kind := .duty, who := "educational organization", what := "disclose membership organization cooperation or sponsorship details", when := "prior to enrolling minor or accepting funds", quote := "any cooperation with, or sponsorship by" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "a/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "a/2/A", some 7⟩, rules := [{ kind := .duty, who := "educational organization", what := "disclose amounts and percentages of program feature costs", when := "prior to enrolling minor or accepting funds", quote := "the amount paid for, and the percentage" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "a/2/A/i", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "a/2/A/ii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "a/2/A/iii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "a/2/A/iv", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "a/2/A/v", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "a/2/A/vi", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "a/2/A/vii", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "a/2/A/vii/I", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "a/2/A/vii/II", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "a/2/A/vii/III", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "a/2/A/vii/IV", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "a/2/B", some 19⟩, rules := [{ kind := .duty, who := "educational organization", what := "disclose identity of provider for each program feature", when := "prior to enrolling minor or accepting funds", refs := [⟨UsLaw.Usc.T20.«s1228c», "a/2/A", some 7⟩], quote := "the identity of the organization or business" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "a/2/C", some 20⟩, rules := [{ kind := .duty, who := "educational organization", what := "disclose relationships and compensation between personnel and feature providers", when := "prior to enrolling minor or accepting funds", refs := [⟨UsLaw.Usc.T20.«s1228c», "a/2/B", some 19⟩], quote := "the nature of any relationship of any" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "b", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "b/1", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "b/1/A", some 23⟩, rules := [{ kind := .duty, who := "educational organization", what := "include verifiable nondiscrimination statement regarding employment in materials", quote := "shall include a verifiable statement in all" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "b/1/B", some 24⟩, rules := [{ kind := .duty, who := "educational organization", what := "include verifiable nondiscrimination statement regarding student participation in materials", quote := "exclude any student from participation in an" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "b/2", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "b/2/A", some 26⟩, rules := [{ kind := .effect, who := "Congress", what := "not entitle student to participate in educational program", refs := [⟨UsLaw.Usc.T20.«s1228c», "b", some 21⟩], quote := "Nothing in this subsection shall be construed" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "b/2/B", some 27⟩, rules := [{ kind := .effect, who := "Congress", what := "not entitle student to fee waiver", refs := [⟨UsLaw.Usc.T20.«s1228c», "b", some 21⟩], quote := "a waiver of any fee charged for" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "c", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "c/1/A", some 30⟩, rules := [{ kind := .duty, who := "Secretary", what := "widely disseminate information about requirements to officials and parents", quote := "widely disseminate information about the requirements of" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "c/1/B", some 31⟩, rules := [{ kind := .duty, who := "Secretary", what := "require educational organizations to submit compliance information or assurances", quote := "require educational organizations to submit appropriate information" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "c/2", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "c/2/A", some 33⟩, rules := [{ kind := .power, who := "Secretary", what := "promulgate regulations to enforce section", quote := "promulgating regulations" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "c/2/B", some 34⟩, rules := [{ kind := .power, who := "Secretary", what := "establish complaint process to enforce section", quote := "establishing a complaint process" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "c/2/C", some 35⟩, rules := [{ kind := .power, who := "Secretary", what := "refer complaints to relevant authorities for appropriate action", quote := "referring complaints to the relevant Federal" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "c/2/D", some 36⟩, rules := [{ kind := .power, who := "Secretary", what := "alert educational agencies, schools, and parents to violating organizations", quote := "alerting educational agencies, schools, and parents" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "c/2/E", some 37⟩, rules := [{ kind := .penalty, who := "Secretary", what := "impose civil fines up to $1,000 per knowing violation", amt := "up to $1,000 per violation", quote := "imposing civil fines (not to exceed $1,000" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "d", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "d/1", some 39⟩, rules := [{ kind := .definition, who := "disability", what := "term defined as in cited reference", quote := "The term “disability” has the same" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "d/2", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "d/2/A", some 41⟩, rules := [{ kind := .definition, who := "educational organization", what := "organization providing educational program for fee and recruiting students", exc := ["d/2/B", "d/2/C"], quote := "the term “educational organization” means any organization" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "d/2/A/i", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "d/2/A/ii", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "d/2/B", some 44⟩, rules := [{ kind := .exemption, who := "educational agency, elementary or secondary school, or higher education institution", what := "not an educational organization", refs := [⟨UsLaw.Usc.T20.«s1228c», "d/2/A", some 41⟩], quote := "The definition in subparagraph (A) shall not" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "d/2/B/i", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "d/2/B/ii", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "d/2/B/iii", some 47⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "d/2/C", some 48⟩, rules := [{ kind := .exemption, who := "organization recruiting solely through school official without recruitment benefit", what := "not an educational organization for subsection (a)", scope := "subsection (a)", refs := [⟨UsLaw.Usc.T20.«s1228c», "d/2/A", some 41⟩, ⟨UsLaw.Usc.T20.«s1228c», "a", some 0⟩], quote := "For the purpose of subsection (a) only" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "d/2/C/i", some 49⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "d/2/C/ii", some 50⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "d/3", some 51⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "d/3/A", some 52⟩, rules := [{ kind := .definition, who := "educational program", what := "specified educational experience directed to minors away from regular school", exc := ["d/3/B"], quote := "the term “educational program” means a special" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "d/3/A/i", some 53⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "d/3/A/ii", some 54⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "d/3/A/iii", some 55⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "d/3/A/iv", some 56⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "d/3/A/v", some 57⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "d/3/B", some 58⟩, rules := [{ kind := .exemption, who := "recreational program, social activity, or religious activity", what := "not an educational program", refs := [⟨UsLaw.Usc.T20.«s1228c», "d/3/A", some 52⟩], quote := "Such term does not include a recreational" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "d/4", some 59⟩, rules := [{ kind := .definition, who := "local school official", what := "highest school district administrative official or designee", quote := "The term “local school official” means the" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "d/5", some 60⟩, rules := [{ kind := .definition, who := "minor", what := "individual who has not attained 18 years of age", quote := "The term “minor” means an individual who" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "d/6", some 61⟩, rules := [{ kind := .definition, who := "membership organization", what := "organization maintaining membership list or collecting dues", quote := "The term “membership organization” includes any organization" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "d/7", some 62⟩, rules := [{ kind := .definition, who := "recreational organization", what := "organization whose primary function is pleasure, amusement, or sports", quote := "The term “recreational organization” includes any organization" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1228c», "d/8", some 63⟩, rules := [{ kind := .definition, who := "recreational program", what := "activity or service intended as an entertainment pastime", quote := "The term “recreational program” includes any activity" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63] }
-
-noncomputable def c_s1231 : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1231»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1231», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1231», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "arrange joint projects, transfer funds, and receive funds", quote := "The Secretary is authorized to enter into" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1231», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Federal agencies", what := "use funds per authorizing statutes and award only to eligible recipients", refs := [⟨UsLaw.Usc.T20.«s1231», "a/1", some 1⟩], quote := "Funds transferred or received pursuant to paragraph" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1231», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "administering agency", what := "use own procedures unless agreement specifies other agency procedures", refs := [⟨UsLaw.Usc.T20.«s1231», "a/1", some 1⟩], quote := "the agency administering the project shall use" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1231», "a/4", some 4⟩, rules := [{ kind := .power, who := "Secretary and participating agency heads", what := "develop single criteria and require single application", cond := ["joint funding is necessary to address special need"], refs := [⟨UsLaw.Usc.T20.«s1231», "a/1", some 1⟩], quote := "may develop a single set of criteria" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1231», "b", some 5⟩, rules := [{ kind := .power, who := "Secretary", what := "develop criteria, require joint applications, and review separately", cond := ["necessary to address special need"], quote := "The Secretary may develop the criteria for" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1231», "c", some 6⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "construe section to supersede statutory joint funding limitations", quote := "The Secretary may not construe the provisions" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1231», "d", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1231», "d/1", some 8⟩, rules := [{ kind := .duty, who := "Secretary", what := "notify congressional committees within 60 days of joint funding agreement", when := "not later than 60 days after", quote := "The Secretary shall provide notice to the" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1231», "d/2", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1231», "d/2/A", some 10⟩, rules := [{ kind := .duty, who := "Secretary", what := "include purpose and objectives in congressional notice", refs := [⟨UsLaw.Usc.T20.«s1231», "d/1", some 8⟩], quote := "a description of the purpose and objectives" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1231», "d/2/B", some 11⟩, rules := [{ kind := .duty, who := "Secretary", what := "include amounts and sources of funds in congressional notice", refs := [⟨UsLaw.Usc.T20.«s1231», "d/1", some 8⟩], quote := "the amounts and sources, by program" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1231», "d/2/C", some 12⟩, rules := [{ kind := .duty, who := "Secretary", what := "include award criteria in congressional notice", refs := [⟨UsLaw.Usc.T20.«s1231», "d/1", some 8⟩], quote := "the criteria developed to govern the award" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s1231a : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1231a»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1231a», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1231a», "1", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "disseminate applicable program information and cooperate with other officials", quote := "prepare and disseminate to State and local" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1231a», "2", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "inform public regarding federally supported education programs", quote := "inform the public regarding federally supported education" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1231a», "3", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "collect data and information to measure program effectiveness", quote := "collect data and information on applicable programs" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s1231b_2 : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1231b–2»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1231b–2», "a", some 0⟩, rules := [{ kind := .right, who := "aggrieved applicant or recipient", what := "request hearing within 30 days of final action", when := "within thirty days", quote := "may within thirty days request a hearing" },
-        { kind := .duty, who := "State educational agency", what := "hold hearing within 30 days and issue ruling within 10 days", when := "within thirty days after it receives", quote := "the State educational agency shall hold a" },
-        { kind := .duty, who := "State educational agency", what := "rescind final action if contrary to law or guidelines", quote := "it shall rescind such final action" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1231b–2», "b", some 1⟩, rules := [{ kind := .right, who := "aggrieved applicant or recipient", what := "appeal failure to rescind to Secretary within 20 days", when := "within twenty days after the applicant", refs := [⟨UsLaw.Usc.T20.«s1231b–2», "a", some 0⟩], quote := "may appeal such action to the Secretary" },
-        { kind := .power, who := "Secretary", what := "issue order prescribing action or interim orders pending review", cond := ["final action was contrary to law"], refs := [⟨UsLaw.Usc.T20.«s1231b–2», "a", some 0⟩], quote := "he shall issue an order to the" },
-        { kind := .effect, who := "State educational agency findings of fact", what := "final on appeal if supported by substantial evidence", quote := "findings of fact of the State educational" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1231b–2», "c", some 2⟩, rules := [{ kind := .duty, who := "State educational agency", what := "make review and appeal records available to applicant or recipient", quote := "Each State educational agency shall make available" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1231b–2», "d", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "terminate assistance or issue compliance orders upon State agency noncompliance", refs := [⟨UsLaw.Usc.T20.«s1231b–2», "b", some 1⟩], quote := "the Secretary shall forthwith terminate all assistance" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s1231c : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1231c»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1231c», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1231c», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "provide technical assistance determining benefits under Federal law", refs := [⟨UsLaw.Usc.T20.«s1231c», "a", some 0⟩], quote := "to provide advice, counsel, and technical assistance" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1231c», "a/2", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "provide technical assistance preparing applications and meeting requirements", refs := [⟨UsLaw.Usc.T20.«s1231c», "a", some 0⟩], quote := "to provide advice, counsel, and technical assistance" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1231c», "a/3", some 3⟩, rules := [{ kind := .power, who := "Secretary", what := "provide technical assistance enhancing quality and broadening scope", refs := [⟨UsLaw.Usc.T20.«s1231c», "a", some 0⟩], quote := "to provide advice, counsel, and technical assistance" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1231c», "a/4", some 4⟩, rules := [{ kind := .power, who := "Secretary", what := "provide technical assistance encouraging simplification of administrative procedures", refs := [⟨UsLaw.Usc.T20.«s1231c», "a", some 0⟩], quote := "to provide advice, counsel, and technical assistance" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1231c», "b", some 5⟩, rules := [{ kind := .duty, who := "Secretary", what := "permit local educational agencies organized cost approaches", cond := ["approaches do not lessen program effectiveness", "agency will insure adequate evaluation", "approaches consistent with Comptroller General criteria"], refs := [⟨UsLaw.Usc.T20.«s1231c», "b", some 5⟩], quote := "The Secretary shall permit local educational agencies" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1231c», "c", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1231c», "c/1", some 7⟩, rules := [{ kind := .duty, who := "Secretary and Director of the National Institute of Education", what := "encourage applicants to assure development conducive to dissemination", refs := [⟨UsLaw.Usc.T20.«s1231c», "c", some 6⟩], quote := "encourage applicants to assure that such curricula" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1231c», "c/2", some 8⟩, rules := [{ kind := .duty, who := "Secretary and Director of the National Institute of Education", what := "permit applicants reasonable consultation fees or planning costs", refs := [⟨UsLaw.Usc.T20.«s1231c», "c", some 6⟩], quote := "permit applicants to include provision for reasonable" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1231c», "c/3", some 9⟩, rules := [{ kind := .duty, who := "Secretary and Director of the National Institute of Education", what := "ensure dissemination grants and contracts are awarded competitively", refs := [⟨UsLaw.Usc.T20.«s1231c», "c", some 6⟩], quote := "insure that grants to public agencies" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1231c», "d", some 10⟩, rules := [{ kind := .duty, who := "Secretary", what := "include statement of activities under section in annual report", quote := "The Secretary’s annual report shall contain" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s1231d : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1231d»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1231d», "", none⟩, rules := [{ kind := .duty, who := "Secretary", what := "promulgate regulations setting criteria encouraging parental participation", cond := ["parental participation would increase program effectiveness"], refs := [⟨UsLaw.Usc.T20.«s1231d», "", none⟩], quote := "Secretary shall promulgate regulations with respect to" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1231d», "1", some 0⟩, rules := [{ kind := .duty, who := "local educational agency applicants", what := "set forth policies ensuring parental consultation and involvement", cond := ["Secretary determined parental participation increases effectiveness", "program provides payments to local educational agencies"], refs := [⟨UsLaw.Usc.T20.«s1231d», "", none⟩], quote := "set forth such policies and procedures as" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1231d», "2", some 1⟩, rules := [{ kind := .duty, who := "local educational agency applicants", what := "submit assurance that parents had opportunity to present views", cond := ["Secretary determined parental participation increases effectiveness", "program provides payments to local educational agencies"], refs := [⟨UsLaw.Usc.T20.«s1231d», "", none⟩], quote := "be submitted with assurance that such parents" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1231d», "3", some 2⟩, rules := [{ kind := .duty, who := "local educational agency applicants", what := "set forth policies for adequate dissemination to parents", cond := ["Secretary determined parental participation increases effectiveness", "program provides payments to local educational agencies"], refs := [⟨UsLaw.Usc.T20.«s1231d», "", none⟩], quote := "set forth policies and procedures for adequate" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s1231e : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1231e»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1231e», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "reduce allotment or reallotment excluding ineligible local educational agencies", when := "Secretary makes allotment or reallotment", quote := "Secretary shall reduce such allotment or reallotment" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1231e», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1231e», "b/1", some 2⟩, rules := [{ kind := .permission, who := "Secretary", what := "use withheld funds to increase allotments under governing law", refs := [⟨UsLaw.Usc.T20.«s1231e», "a", some 0⟩], quote := "to increase the allotments or reallotments" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1231e», "b/2", some 3⟩, rules := [{ kind := .permission, who := "Secretary", what := "use withheld funds for equity grants or discrimination redress", refs := [⟨UsLaw.Usc.T20.«s1231e», "a", some 0⟩], quote := "for grants to local educational agencies of" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s1231g : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1231g»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1231g», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "provide for multi-year applications with essential amendments", quote := "Secretary is authorized to provide for the" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1231g», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish uniform application submission and approval dates", quote := "Secretary shall, insofar as is practicable, establish" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1231g», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1231g», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "develop and require common application for formula-distributed grants", quote := "a common application for grants to local" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1231g», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "develop and require common application for discretionary grants", quote := "a common application for grants to local" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1231g», "c/3", some 5⟩, rules := [{ kind := .duty, who := "Secretary", what := "develop and require common application for directly administered grants", quote := "a common application for grants to local" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s1232 : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1232»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1232», "a", some 0⟩, rules := [{ kind := .definition, who := "regulation", what := "generally applicable rule, guideline, interpretation, or requirement", refs := [⟨UsLaw.Usc.T20.«s1232», "a/1", some 1⟩, ⟨UsLaw.Usc.T20.«s1232», "a/2", some 2⟩], quote := "the term “regulation” means any generally applicable" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232», "b", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "include citations to legal authority immediately following substantive provisions", quote := "Regulations shall contain, immediately following each substantive" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232», "c", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "uniformly apply and enforce regulations throughout 50 States", scope := "50 States", quote := "All regulations shall be uniformly applied and" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232», "d", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232», "d/1", some 6⟩, rules := [{ kind := .effect, who := "5 U.S.C. 553 exemption", what := "apply only to first grant competition regulations", quote := "The exemption for public property, loans, grants" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232», "d/2", some 7⟩, rules := [{ kind := .effect, who := "5 U.S.C. 553 exemption", what := "apply where requirements cause extreme hardship to beneficiaries", quote := "where the Secretary determines that the requirements" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232», "e", some 8⟩, rules := [{ kind := .duty, who := "Secretary", what := "submit regulations promulgation schedule within 60 days of enactment", when := "not later than 60 days after enactment", quote := "Secretary shall submit to the Committee on" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232», "f", some 9⟩, rules := [{ kind := .duty, who := "Secretary", what := "transmit final regulations copy to Speaker and President pro tempore", when := "concurrently with publication of final regulations", quote := "Secretary shall transmit a copy of such" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s1232a : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1232a»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1232a», "", none⟩, rules := [{ kind := .prohibition, who := "department, agency, officer, or employee of United States", what := "exercise direction, supervision, or control over educational curriculum or personnel", quote := "No provision of any applicable program shall" }] }],
-    worded := [none] }
-
-noncomputable def c_s1232b : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1232b»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1232b», "", none⟩, rules := [{ kind := .duty, who := "contractors and subcontractors", what := "pay laborers and mechanics prevailing wages on assisted projects", quote := "All laborers and mechanics employed by contractors" },
-        { kind := .power, who := "Secretary of Labor", what := "exercise authority and functions under Reorganization Plan 14", refs := [⟨UsLaw.Usc.T20.«s1232b», "", none⟩], quote := "Secretary of Labor shall have, with respect" }] }],
-    worded := [none] }
-
-noncomputable def c_s1232c : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1232c»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1232c», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232c», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "require State plan provide periodic monitoring visits", refs := [⟨UsLaw.Usc.T20.«s1232c», "a", some 0⟩], quote := "for periodic visits by State personnel of" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232c», "a/2", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "require State plan provide periodic independent audits", refs := [⟨UsLaw.Usc.T20.«s1232c», "a", some 0⟩], quote := "for periodic audits of expenditures under such" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232c», "a/3", some 3⟩, rules := [{ kind := .power, who := "Secretary", what := "require State plan provide investigation and resolution of complaints", refs := [⟨UsLaw.Usc.T20.«s1232c», "a", some 0⟩], quote := "that the State investigate and resolve all" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232c», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232c», "b/1", some 5⟩, rules := [{ kind := .power, who := "State", what := "withhold application approval until requirements met", exc := ["hearing officer determines substantial compliance failure"], refs := [⟨UsLaw.Usc.T20.«s1232c», "b", some 4⟩], quote := "withhold approval, in whole or in part" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232c», "b/2", some 6⟩, rules := [{ kind := .power, who := "State", what := "suspend payments to local agency for up to 60 days", cond := ["reason to believe agency failed substantially to comply"], refs := [⟨UsLaw.Usc.T20.«s1232c», "b", some 4⟩, ⟨UsLaw.Usc.T20.«s1232c», "b/3", some 7⟩], quote := "suspend payments to any local agency, in" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232c», "b/3", some 7⟩, rules := [{ kind := .power, who := "State", what := "withhold payments after notice and impartial hearing", cond := ["local agency failed substantially to comply"], refs := [⟨UsLaw.Usc.T20.«s1232c», "b", some 4⟩], quote := "withhold payments, in whole or in part" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232c», "c", some 8⟩, rules := [{ kind := .effect, who := "withholding of payments under subsection (b)(3)", what := "continue until State satisfied failure to comply ceased", refs := [⟨UsLaw.Usc.T20.«s1232c», "b/3", some 7⟩], quote := "continue until the State is satisfied that" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s1232d : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1232d»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1232d», "a", some 0⟩, rules := [{ kind := .duty, who := "State", what := "submit general application containing subsection (b) assurances", cond := ["State applies, contracts, or submits plan for participation"], refs := [⟨UsLaw.Usc.T20.«s1232d», "b", some 1⟩], quote := "such State shall submit (subject to the" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232d», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232d», "b/1", some 2⟩, rules := [{ kind := .duty, who := "State", what := "assure program administration under applicable statutes and regulations", refs := [⟨UsLaw.Usc.T20.«s1232d», "a", some 0⟩], quote := "each program will be administered in accordance" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232d», "b/2", some 3⟩, rules := [{ kind := .duty, who := "State", what := "assure public or nonprofit control and administration of funds", refs := [⟨UsLaw.Usc.T20.«s1232d», "a", some 0⟩], quote := "control of funds provided under each program" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232d», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232d», "b/3/A", some 5⟩, rules := [{ kind := .duty, who := "State", what := "assure proper administration through monitoring and enforcement", refs := [⟨UsLaw.Usc.T20.«s1232d», "a", some 0⟩, ⟨UsLaw.Usc.T20.«s1232d», "b/3", some 4⟩], quote := "monitoring of agencies, institutions, and organizations" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232d», "b/3/B", some 6⟩, rules := [{ kind := .duty, who := "State", what := "assure proper administration through technical assistance", refs := [⟨UsLaw.Usc.T20.«s1232d», "a", some 0⟩, ⟨UsLaw.Usc.T20.«s1232d», "b/3", some 4⟩], quote := "providing technical assistance, where necessary, to" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232d», "b/3/C", some 7⟩, rules := [{ kind := .duty, who := "State", what := "assure encouraging adoption of innovative educational techniques", refs := [⟨UsLaw.Usc.T20.«s1232d», "a", some 0⟩, ⟨UsLaw.Usc.T20.«s1232d», "b/3", some 4⟩], quote := "encouraging the adoption of promising or innovative" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232d», "b/3/D", some 8⟩, rules := [{ kind := .duty, who := "State", what := "assure statewide dissemination of requirements and successful practices", refs := [⟨UsLaw.Usc.T20.«s1232d», "a", some 0⟩, ⟨UsLaw.Usc.T20.«s1232d», "b/3", some 4⟩], quote := "dissemination throughout the State of information on" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232d», "b/3/E", some 9⟩, rules := [{ kind := .duty, who := "State", what := "assure correction of deficiencies identified through monitoring", refs := [⟨UsLaw.Usc.T20.«s1232d», "a", some 0⟩, ⟨UsLaw.Usc.T20.«s1232d», "b/3", some 4⟩], quote := "correction of deficiencies in program operations that" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232d», "b/4", some 10⟩, rules := [{ kind := .duty, who := "State", what := "assure periodic evaluations and cooperation with Federal officials", refs := [⟨UsLaw.Usc.T20.«s1232d», "a", some 0⟩], quote := "State will evaluate the effectiveness of covered" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232d», "b/5", some 11⟩, rules := [{ kind := .duty, who := "State", what := "assure fiscal control and fund accounting procedures", refs := [⟨UsLaw.Usc.T20.«s1232d», "a", some 0⟩], quote := "State will use fiscal control and fund" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232d», "b/6", some 12⟩, rules := [{ kind := .duty, who := "State", what := "assure reporting to Secretary and maintaining records", refs := [⟨UsLaw.Usc.T20.«s1232d», "a", some 0⟩], quote := "State will make reports to the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232d», "b/7", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232d», "b/7/A", some 14⟩, rules := [{ kind := .duty, who := "State", what := "assure consultation with advisory committees and professionals", refs := [⟨UsLaw.Usc.T20.«s1232d», "a", some 0⟩, ⟨UsLaw.Usc.T20.«s1232d», "b/7", some 13⟩], quote := "State will consult with relevant advisory committees" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232d», "b/7/B", some 15⟩, rules := [{ kind := .duty, who := "State", what := "assure 60-day plan publication and 30-day public comment", refs := [⟨UsLaw.Usc.T20.«s1232d», "a", some 0⟩, ⟨UsLaw.Usc.T20.«s1232d», "b/7", some 13⟩], quote := "State will publish each proposed plan, in" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232d», "b/7/C", some 16⟩, rules := [{ kind := .duty, who := "State", what := "assure holding public hearings if required by regulation", refs := [⟨UsLaw.Usc.T20.«s1232d», "a", some 0⟩, ⟨UsLaw.Usc.T20.«s1232d», "b/7", some 13⟩], quote := "State will hold public hearings on the" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232d», "b/7/D", some 17⟩, rules := [{ kind := .duty, who := "State", what := "assure opportunity to suggest improvements and allege noncompliance", refs := [⟨UsLaw.Usc.T20.«s1232d», "a", some 0⟩, ⟨UsLaw.Usc.T20.«s1232d», "b/7", some 13⟩], quote := "State will provide an opportunity for interested" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232d», "b/8", some 18⟩, rules := [{ kind := .duty, who := "State", what := "assure funds not used for equipment benefiting employee organizations", refs := [⟨UsLaw.Usc.T20.«s1232d», "a", some 0⟩], quote := "none of the funds expended under any" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232d», "c", some 19⟩, rules := [{ kind := .effect, who := "general application", what := "remain in effect for duration of covered programs", refs := [⟨UsLaw.Usc.T20.«s1232d», "a", some 0⟩], quote := "Each general application submitted under this section" },
-        { kind := .prohibition, who := "Secretary", what := "require resubmission or amendment of application", exc := ["required by law changes or significant circumstance changes"], refs := [⟨UsLaw.Usc.T20.«s1232d», "a", some 0⟩], quote := "Secretary shall not require the resubmission" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s1232e : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1232e»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1232e», "a", some 0⟩, rules := [{ kind := .duty, who := "local educational agency", what := "submit general application with subsection (b) assurances", cond := ["participates in applicable program through State agency"], refs := [⟨UsLaw.Usc.T20.«s1232e», "b", some 1⟩], quote := "submit to such agency or board a" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232e», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232e», "b/1", some 2⟩, rules := [{ kind := .duty, who := "local educational agency", what := "assure administration under applicable statutes and regulations", refs := [⟨UsLaw.Usc.T20.«s1232e», "a", some 0⟩], quote := "local educational agency will administer each program" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232e», "b/2", some 3⟩, rules := [{ kind := .duty, who := "local educational agency", what := "assure public agency control and administration of funds", refs := [⟨UsLaw.Usc.T20.«s1232e», "a", some 0⟩], quote := "control of funds provided to the local" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232e», "b/3", some 4⟩, rules := [{ kind := .duty, who := "local educational agency", what := "assure fiscal control and proper fund accounting procedures", refs := [⟨UsLaw.Usc.T20.«s1232e», "a", some 0⟩], quote := "local educational agency will use fiscal control" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232e», "b/4", some 5⟩, rules := [{ kind := .duty, who := "local educational agency", what := "assure reporting to State and Secretary and recordkeeping", refs := [⟨UsLaw.Usc.T20.«s1232e», "a", some 0⟩], quote := "local educational agency will make reports to" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232e», "b/5", some 6⟩, rules := [{ kind := .duty, who := "local educational agency", what := "assure participation opportunities for teachers, parents, and public", refs := [⟨UsLaw.Usc.T20.«s1232e», "a", some 0⟩], quote := "provide reasonable opportunities for the participation by" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232e», "b/6", some 7⟩, rules := [{ kind := .duty, who := "local educational agency", what := "assure making applications, evaluations, plans, and reports public", refs := [⟨UsLaw.Usc.T20.«s1232e», "a", some 0⟩], quote := "will be made readily available to parents" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232e», "b/7", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232e», "b/7/A", some 9⟩, rules := [{ kind := .duty, who := "local educational agency", what := "assure construction project consistency with overall State plans", refs := [⟨UsLaw.Usc.T20.«s1232e», "a", some 0⟩, ⟨UsLaw.Usc.T20.«s1232e», "b/7", some 8⟩], quote := "project is not inconsistent with overall State" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232e», "b/7/B", some 10⟩, rules := [{ kind := .duty, who := "local educational agency", what := "assure architectural excellence and disability accessibility standards", refs := [⟨UsLaw.Usc.T20.«s1232e», "a", some 0⟩, ⟨UsLaw.Usc.T20.«s1232e», "b/7", some 8⟩], quote := "due consideration will be given to excellence" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232e», "b/8", some 11⟩, rules := [{ kind := .duty, who := "local educational agency", what := "assure procedures for acquiring and disseminating educational research", refs := [⟨UsLaw.Usc.T20.«s1232e», "a", some 0⟩], quote := "adopted effective procedures for acquiring and disseminating" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232e», "b/9", some 12⟩, rules := [{ kind := .duty, who := "local educational agency", what := "assure funds not used for equipment benefiting employee organizations", refs := [⟨UsLaw.Usc.T20.«s1232e», "a", some 0⟩], quote := "none of the funds expended under any" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232e», "c", some 13⟩, rules := [{ kind := .effect, who := "general application", what := "remain in effect for duration of covered programs", refs := [⟨UsLaw.Usc.T20.«s1232e», "a", some 0⟩], quote := "general application submitted under this section shall" },
-        { kind := .prohibition, who := "State agencies or boards", what := "require submission or amendment of application", exc := ["required by law changes or significant circumstance changes"], refs := [⟨UsLaw.Usc.T20.«s1232e», "a", some 0⟩], quote := "State agencies or boards administering the programs" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s1232f : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1232f»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1232f», "a", some 0⟩, rules := [{ kind := .duty, who := "recipient of Federal funds", what := "keep full disclosure financial and programmatic records", quote := "Each recipient of Federal funds under any" },
-        { kind := .duty, who := "recipient of Federal funds", what := "maintain records for three years after activity completion", amt := "3 years", quote := "recipient shall maintain such rec­ords for" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232f», "b", some 1⟩, rules := [{ kind := .right, who := "Secretary and Comptroller General", what := "have access to recipient records for audit examination", refs := [⟨UsLaw.Usc.T20.«s1232f», "a", some 0⟩], quote := "Comptroller General of the United States, or" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1232g : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1232g»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "a/1/A", some 2⟩, rules := [{ kind := .right, who := "parents of students", what := "inspect and review education records of their children", quote := "right to inspect and review the education" },
-        { kind := .right, who := "parents of one student", what := "inspect only part of material relating to that student", cond := ["record includes information on multiple students"], quote := "right to inspect and review only such part" },
-        { kind := .duty, who := "educational agency or institution", what := "establish procedures for access within reasonable period", amt := "at most 45 days", quote := "establish appropriate procedures for the granting" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "a/1/B", some 3⟩, rules := [{ kind := .prohibition, who := "Federal Government", what := "make funds available to State educational agency denying access", cond := ["agency denies parents right to inspect records"], quote := "No funds under any applicable program shall" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "a/1/C", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "a/1/C/i", some 5⟩, rules := [{ kind := .exemption, who := "educational agency or institution", what := "need not disclose parents' financial records to postsecondary students", scope := "institutions of postsecondary education", refs := [⟨UsLaw.Usc.T20.«s1232g», "a/1/A", some 2⟩], quote := "financial records of the parents of the" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "a/1/C/ii", some 6⟩, rules := [{ kind := .exemption, who := "educational agency or institution", what := "need not disclose pre-1975 confidential recommendations", cond := ["not used for other purposes"], scope := "institutions of postsecondary education", refs := [⟨UsLaw.Usc.T20.«s1232g», "a/1/A", some 2⟩], quote := "confidential letters and statements of recommendation, which" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "a/1/C/iii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "a/1/C/iii/I", some 8⟩, rules := [{ kind := .exemption, who := "educational agency or institution", what := "need not disclose waived admission recommendations", cond := ["student signed waiver under subparagraph (D)"], scope := "institutions of postsecondary education", refs := [⟨UsLaw.Usc.T20.«s1232g», "a/1/C/iii", some 7⟩, ⟨UsLaw.Usc.T20.«s1232g», "a/1/D", some 11⟩], quote := "respecting admission to any educational agency or" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "a/1/C/iii/II", some 9⟩, rules := [{ kind := .exemption, who := "educational agency or institution", what := "need not disclose waived employment recommendations", cond := ["student signed waiver under subparagraph (D)"], scope := "institutions of postsecondary education", refs := [⟨UsLaw.Usc.T20.«s1232g», "a/1/C/iii", some 7⟩, ⟨UsLaw.Usc.T20.«s1232g», "a/1/D", some 11⟩], quote := "respecting an application for employment" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "a/1/C/iii/III", some 10⟩, rules := [{ kind := .exemption, who := "educational agency or institution", what := "need not disclose waived honor recommendations", cond := ["student signed waiver under subparagraph (D)"], scope := "institutions of postsecondary education", refs := [⟨UsLaw.Usc.T20.«s1232g», "a/1/C/iii", some 7⟩, ⟨UsLaw.Usc.T20.«s1232g», "a/1/D", some 11⟩], quote := "respecting the receipt of an honor or" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "a/1/D", some 11⟩, rules := [{ kind := .permission, who := "student or applicant", what := "waive right of access to confidential statements", refs := [⟨UsLaw.Usc.T20.«s1232g», "a/1/C/iii", some 7⟩], quote := "waive his right of access to confidential" },
-        { kind := .prohibition, who := "educational agency or institution", what := "require waiver as condition for admission, aid, or services", quote := "waivers may not be required as a" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "a/2", some 12⟩, rules := [{ kind := .duty, who := "educational agency or institution", what := "provide hearing to challenge education records content", quote := "provided an opportunity for a hearing by" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "a/3", some 13⟩, rules := [{ kind := .definition, who := "educational agency or institution", what := "public or private recipient of applicable program funds", quote := "any public or private agency or institution" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "a/4/A", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "a/4/A/i", some 16⟩, rules := [{ kind := .definition, who := "education records", what := "materials containing information directly related to a student", refs := [⟨UsLaw.Usc.T20.«s1232g», "a/4/A", some 15⟩], quote := "contain information directly related to a student" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "a/4/A/ii", some 17⟩, rules := [{ kind := .definition, who := "education records", what := "materials maintained by educational agency or institution or agent", refs := [⟨UsLaw.Usc.T20.«s1232g», "a/4/A", some 15⟩], quote := "maintained by an educational agency or institution" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "a/4/B", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "a/4/B/i", some 19⟩, rules := [{ kind := .exemption, who := "education records", what := "excludes sole possession instructional, supervisory, administrative records", refs := [⟨UsLaw.Usc.T20.«s1232g», "a/4/A", some 15⟩], quote := "sole possession of the maker thereof" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "a/4/B/ii", some 20⟩, rules := [{ kind := .exemption, who := "education records", what := "excludes law enforcement unit records created for law enforcement", refs := [⟨UsLaw.Usc.T20.«s1232g», "a/4/A", some 15⟩], quote := "created by that law enforcement unit for" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "a/4/B/iii", some 21⟩, rules := [{ kind := .exemption, who := "education records", what := "excludes normal course employee records of non-student employees", refs := [⟨UsLaw.Usc.T20.«s1232g», "a/4/A", some 15⟩], quote := "relate exclusively to such person in that" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "a/4/B/iv", some 22⟩, rules := [{ kind := .exemption, who := "education records", what := "excludes adult postsecondary student treatment records by professionals", refs := [⟨UsLaw.Usc.T20.«s1232g», "a/4/A", some 15⟩], quote := "made, maintained, or used only in" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "a/5/A", some 24⟩, rules := [{ kind := .definition, who := "directory information", what := "listed student contact, athletic, and attendance details", quote := "student’s name, address, telephone listing" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "a/5/B", some 25⟩, rules := [{ kind := .duty, who := "educational agency or institution", what := "give public notice of designated directory information categories", quote := "give public notice of the categories of" },
-        { kind := .duty, who := "educational agency or institution", what := "allow reasonable time for parent to refuse release", quote := "allow a reasonable period of time after" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "a/6", some 26⟩, rules := [{ kind := .definition, who := "student", what := "person with education records who has attended institution", quote := "includes any person with respect to whom" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "b", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "b/1", some 28⟩, rules := [{ kind := .prohibition, who := "Federal Government", what := "make funds available if records released without consent", refs := [⟨UsLaw.Usc.T20.«s1232g», "a/5", some 23⟩, ⟨UsLaw.Usc.T20.«s1232g», "b/1/A", some 29⟩, ⟨UsLaw.Usc.T20.«s1232g», "b/1/B", some 30⟩, ⟨UsLaw.Usc.T20.«s1232g», "b/1/C/i", some 32⟩, ⟨UsLaw.Usc.T20.«s1232g», "b/1/D", some 33⟩, ⟨UsLaw.Usc.T20.«s1232g», "b/1/E", some 34⟩, ⟨UsLaw.Usc.T20.«s1232g», "b/1/F", some 39⟩, ⟨UsLaw.Usc.T20.«s1232g», "b/1/G", some 40⟩, ⟨UsLaw.Usc.T20.«s1232g», "b/1/H", some 41⟩, ⟨UsLaw.Usc.T20.«s1232g», "b/1/I", some 42⟩, ⟨UsLaw.Usc.T20.«s1232g», "b/1/J/i", some 44⟩, ⟨UsLaw.Usc.T20.«s1232g», "b/1/J/ii", some 45⟩, ⟨UsLaw.Usc.T20.«s1232g», "b/1/K", some 46⟩, ⟨UsLaw.Usc.T20.«s1232g», "b/1/L", some 49⟩], quote := "No funds shall be made available under" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "b/1/A", some 29⟩, rules := [{ kind := .exemption, who := "educational agency or institution", what := "may release records to officials with legitimate educational interests", refs := [⟨UsLaw.Usc.T20.«s1232g», "b/1", some 28⟩], quote := "other school officials, including teachers within the" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "b/1/B", some 30⟩, rules := [{ kind := .exemption, who := "educational agency or institution", what := "may release records to schools student seeks to enroll in", refs := [⟨UsLaw.Usc.T20.«s1232g», "b/1", some 28⟩], quote := "officials of other schools or school systems" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "b/1/C/i", some 32⟩, rules := [{ kind := .exemption, who := "educational agency or institution", what := "may release records to Comptroller General, Secretary, State authorities", refs := [⟨UsLaw.Usc.T20.«s1232g», "b/1", some 28⟩, ⟨UsLaw.Usc.T20.«s1232g», "b/3", some 53⟩], quote := "authorized representatives of (I) the Comptroller" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "b/1/D", some 33⟩, rules := [{ kind := .exemption, who := "educational agency or institution", what := "may release records regarding financial aid application or receipt", refs := [⟨UsLaw.Usc.T20.«s1232g», "b/1", some 28⟩], quote := "in connection with a student’s application for" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "b/1/E", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "b/1/E/i", some 35⟩, rules := [{ kind := .exemption, who := "educational agency or institution", what := "may release records under pre-11/19/1974 juvenile justice statute", refs := [⟨UsLaw.Usc.T20.«s1232g», "b/1", some 28⟩], quote := "before November 19, 1974, if" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "b/1/E/ii", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "b/1/E/ii/I", some 37⟩, rules := [{ kind := .exemption, who := "educational agency or institution", what := "may release records under post-1974 juvenile justice statute", cond := ["concerns serving student prior to adjudication", "certification made"], refs := [⟨UsLaw.Usc.T20.«s1232g», "b/1", some 28⟩, ⟨UsLaw.Usc.T20.«s1232g», "b/1/E/ii/II", some 38⟩], quote := "effectively serve, prior to adjudication, the" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "b/1/E/ii/II", some 38⟩, rules := [{ kind := .duty, who := "State and local officials", what := "certify in writing that information will not be redisclosed", refs := [⟨UsLaw.Usc.T20.«s1232g», "b/1/E/ii", some 36⟩], quote := "certify in writing to the educational agency" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "b/1/F", some 39⟩, rules := [{ kind := .exemption, who := "educational agency or institution", what := "may release records to organizations conducting predictive or instructional studies", cond := ["non-identifying and destroyed when completed"], refs := [⟨UsLaw.Usc.T20.«s1232g», "b/1", some 28⟩], quote := "organizations conducting studies for, or on behalf" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "b/1/G", some 40⟩, rules := [{ kind := .exemption, who := "educational agency or institution", what := "may release records to accrediting organizations for their functions", refs := [⟨UsLaw.Usc.T20.«s1232g», "b/1", some 28⟩], quote := "accrediting organizations in order to carry out" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "b/1/H", some 41⟩, rules := [{ kind := .exemption, who := "educational agency or institution", what := "may release records to parents of dependent student", refs := [⟨UsLaw.Usc.T20.«s1232g», "b/1", some 28⟩], quote := "parents of a dependent student of such" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "b/1/I", some 42⟩, rules := [{ kind := .exemption, who := "educational agency or institution", what := "may release records in emergency to protect health or safety", refs := [⟨UsLaw.Usc.T20.«s1232g», "b/1", some 28⟩], quote := "necessary to protect the health or safety" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "b/1/J/i", some 44⟩, rules := [{ kind := .exemption, who := "educational agency or institution", what := "may release records pursuant to Federal grand jury subpoena", refs := [⟨UsLaw.Usc.T20.«s1232g», "b/1", some 28⟩], quote := "entity or persons designated in a Federal" },
-        { kind := .duty, who := "court", what := "order nondisclosure of grand jury subpoena upon good cause", quote := "court shall order, for good cause shown" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "b/1/J/ii", some 45⟩, rules := [{ kind := .exemption, who := "educational agency or institution", what := "may release records pursuant to law enforcement subpoena", refs := [⟨UsLaw.Usc.T20.«s1232g», "b/1", some 28⟩], quote := "entity or persons designated in any other" },
-        { kind := .power, who := "court or issuing agency", what := "order nondisclosure of law enforcement subpoena for good cause", quote := "issuing agency may order, for good cause" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "b/1/K", some 46⟩, rules := [{ kind := .exemption, who := "educational agency or institution", what := "may release records to Agriculture Secretary for nutrition monitoring", cond := ["aggregate reporting", "protected and destroyed when done"], refs := [⟨UsLaw.Usc.T20.«s1232g», "b/1", some 28⟩, ⟨UsLaw.Usc.T20.«s1232g», "b/1/K/i", some 47⟩, ⟨UsLaw.Usc.T20.«s1232g», "b/1/K/ii", some 48⟩], quote := "Secretary of Agriculture, or authorized representative from" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "b/1/K/i", some 47⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "protect collected data from unauthorized personal identification", refs := [⟨UsLaw.Usc.T20.«s1232g», "b/1/K", some 46⟩], quote := "protected in a manner that will not" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "b/1/K/ii", some 48⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "destroy personally identifiable data when no longer needed", refs := [⟨UsLaw.Usc.T20.«s1232g», "b/1/K", some 46⟩], quote := "personally identifiable data shall be destroyed when" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "b/1/L", some 49⟩, rules := [{ kind := .exemption, who := "educational agency or institution", what := "may release records to child welfare agency or tribal organization", cond := ["legally responsible for care and protection of student"], refs := [⟨UsLaw.Usc.T20.«s1232g», "b/1", some 28⟩], quote := "caseworker or other representative of a State" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "b/2", some 50⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "b/2/A", some 51⟩, rules := [{ kind := .exemption, who := "educational agency or institution", what := "may release personally identifiable information with written parental consent", refs := [⟨UsLaw.Usc.T20.«s1232g», "b/2", some 50⟩], quote := "written consent from the student’s parents specifying" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "b/2/B", some 52⟩, rules := [{ kind := .exemption, who := "educational agency or institution", what := "may release records under judicial order or subpoena", cond := ["parents and students notified in advance"], exc := ["parent is party to abuse/neglect proceeding"], refs := [⟨UsLaw.Usc.T20.«s1232g», "b/1/J", some 43⟩, ⟨UsLaw.Usc.T20.«s1232g», "b/2", some 50⟩], quote := "furnished in compliance with judicial order, or" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "b/3", some 53⟩, rules := [{ kind := .permission, who := "authorized representatives", what := "inspect records necessary for audit/evaluation of education programs", refs := [⟨UsLaw.Usc.T20.«s1232g», "b/1/C/i", some 32⟩], quote := "having access to student or other records" },
-        { kind := .duty, who := "authorized representatives", what := "protect and destroy personally identifiable data when no longer needed", exc := ["collection specifically authorized by Federal law"], refs := [⟨UsLaw.Usc.T20.«s1232g», "b/3", some 53⟩], quote := "personally identifiable data shall be destroyed when" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "b/4/A", some 55⟩, rules := [{ kind := .duty, who := "educational agency or institution", what := "maintain record of all requests and access to education records", refs := [⟨UsLaw.Usc.T20.«s1232g», "b/1/A", some 29⟩], quote := "maintain a record, kept with the education" },
-        { kind := .right, who := "parents, custodians, authorized auditors", what := "inspect record of access requests", refs := [⟨UsLaw.Usc.T20.«s1232g», "b/1/A", some 29⟩, ⟨UsLaw.Usc.T20.«s1232g», "b/1/C/i", some 32⟩], quote := "record of access shall be available only" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "b/4/B", some 56⟩, rules := [{ kind := .prohibition, who := "recipient third party", what := "permit access to personal information without written parental consent", quote := "personal information shall only be transferred to" },
-        { kind := .duty, who := "educational agency or institution", what := "prohibit third party access for at least five years", cond := ["third party improperly permits access or fails destruction"], amt := "at least 5 years", refs := [⟨UsLaw.Usc.T20.«s1232g», "b/1/F", some 39⟩, ⟨UsLaw.Usc.T20.«s1232g», "b/2/A", some 51⟩], quote := "prohibited from permitting access to information from" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "b/5", some 57⟩, rules := [{ kind := .permission, who := "State and local educational officials", what := "access records for audit and evaluation of education programs", refs := [⟨UsLaw.Usc.T20.«s1232g», "b/3", some 53⟩], quote := "State and local educational officials from having" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "b/6/A", some 59⟩, rules := [{ kind := .permission, who := "institution of postsecondary education", what := "disclose final results of disciplinary proceeding to crime victim", refs := [⟨UsLaw.Usc.T20.«s1232g», "b/6/C", some 61⟩], quote := "disclosing, to an alleged victim of any" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "b/6/B", some 60⟩, rules := [{ kind := .permission, who := "institution of postsecondary education", what := "disclose final disciplinary results if student committed crime violation", refs := [⟨UsLaw.Usc.T20.«s1232g», "b/6/C", some 61⟩], quote := "disclosing the final results of any disciplinary" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "b/6/C", some 61⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "b/6/C/i", some 62⟩, rules := [{ kind := .effect, who := "final results of disciplinary proceeding", what := "includes only student name, violation committed, and sanction imposed", scope := "disciplinary disclosure", refs := [⟨UsLaw.Usc.T20.«s1232g», "b/6/A", some 59⟩, ⟨UsLaw.Usc.T20.«s1232g», "b/6/B", some 60⟩], quote := "shall include only the name of the" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "b/6/C/ii", some 63⟩, rules := [{ kind := .permission, who := "institution of postsecondary education", what := "include other student's name in results only with consent", refs := [⟨UsLaw.Usc.T20.«s1232g», "b/6/A", some 59⟩, ⟨UsLaw.Usc.T20.«s1232g», "b/6/B", some 60⟩], quote := "may include the name of any other" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "b/7/A", some 65⟩, rules := [{ kind := .permission, who := "educational institution", what := "disclose registered sex offender information", quote := "disclosing information provided to the institution under" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "b/7/B", some 66⟩, rules := [{ kind := .duty, who := "Secretary", what := "notify educational institutions that sex offender disclosure is permitted", refs := [⟨UsLaw.Usc.T20.«s1232g», "b/7/A", some 65⟩], quote := "take appropriate steps to notify educational institutions" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "c", some 67⟩, rules := [{ kind := .duty, who := "Secretary", what := "adopt regulations protecting student and family privacy in surveys", when := "by June 17, 1995", quote := "adopt appropriate regulations or procedures, or identify" },
-        { kind := .prohibition, who := "Secretary or administrative head", what := "conduct survey or data-gathering unless authorized by law", quote := "No survey or data-gathering activities shall" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "d", some 68⟩, rules := [{ kind := .effect, who := "student", what := "parent consent and rights transfer solely to student", when := "age 18 or attending postsecondary institution", quote := "only be required of and accorded to" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "e", some 69⟩, rules := [{ kind := .duty, who := "educational agency or institution", what := "inform parents or adult/postsecondary students of rights", quote := "effectively informs the parents of students, or" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "f", some 70⟩, rules := [{ kind := .duty, who := "Secretary", what := "enforce section and address violations", quote := "take appropriate actions to enforce this section" },
-        { kind := .power, who := "Secretary", what := "terminate assistance", cond := ["compliance failure found", "cannot secure voluntary compliance"], quote := "action to terminate assistance may be taken" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "g", some 71⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish or designate office and review board for violations", quote := "establish or designate an office and review" },
-        { kind := .prohibition, who := "Secretary", what := "perform functions in regional offices, except conducting hearings", quote := "none of the functions of the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "h", some 72⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "h/1", some 73⟩, rules := [{ kind := .permission, who := "educational agency or institution", what := "include disciplinary action for safety risk in student records", quote := "including appropriate information in the education record" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "h/2", some 74⟩, rules := [{ kind := .permission, who := "educational agency or institution", what := "disclose disciplinary information to officials with legitimate educational interests", refs := [⟨UsLaw.Usc.T20.«s1232g», "h/1", some 73⟩], quote := "disclosing such information to teachers and school" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "i", some 75⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "i/1", some 76⟩, rules := [{ kind := .permission, who := "institution of higher education", what := "disclose drug or alcohol violations to parent or guardian", cond := ["student under age 21", "committed disciplinary violation"], refs := [⟨UsLaw.Usc.T20.«s1232g», "i/1/A", some 77⟩, ⟨UsLaw.Usc.T20.«s1232g», "i/1/B", some 78⟩], quote := "disclosing, to a parent or legal guardian" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "i/1/A", some 77⟩, rules := [{ kind := .permission, who := "institution of higher education", what := "disclose alcohol or controlled substance violation info to parent", cond := ["student is under age 21", "institution determines student committed disciplinary violation"], refs := [⟨UsLaw.Usc.T20.«s1232g», "i/1/B", some 78⟩], quote := "the student is under the age" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "i/1/B", some 78⟩, rules := [{ kind := .permission, who := "institution of higher education", what := "disclose alcohol or controlled substance violation info to parent", cond := ["student is under age 21", "institution determines student committed disciplinary violation"], refs := [⟨UsLaw.Usc.T20.«s1232g», "i/1/A", some 77⟩], quote := "the institution determines that the student" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "i/2", some 79⟩, rules := [{ kind := .effect, who := "State law prohibiting disclosure", what := "not superseded by paragraph (1)", refs := [⟨UsLaw.Usc.T20.«s1232g», "i/1", some 76⟩], quote := "Nothing in paragraph (1) shall be" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "j", some 80⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "j/1", some 81⟩, rules := [{ kind := .power, who := "Attorney General", what := "apply for ex parte order to collect education records", refs := [⟨UsLaw.Usc.T20.«s1232g», "j/1/A", some 82⟩, ⟨UsLaw.Usc.T20.«s1232g», "j/1/B", some 83⟩], quote := "submit a written application to a court" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "j/1/A", some 82⟩, rules := [{ kind := .power, who := "Attorney General", what := "apply for ex parte order to collect terrorism-related education records", refs := [⟨UsLaw.Usc.T18.«s2331», "", none⟩], quote := "collect education records in the possession" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "j/1/B", some 83⟩, rules := [{ kind := .power, who := "Attorney General", what := "retain, disseminate, and use collected education records for official purposes", refs := [⟨UsLaw.Usc.T20.«s1232g», "j/1/A", some 82⟩], quote := "retain, disseminate, and use" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "j/2", some 84⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "j/2/A", some 85⟩, rules := [{ kind := .duty, who := "applicant", what := "certify articulable facts showing records likely contain terrorism information", refs := [⟨UsLaw.Usc.T20.«s1232g», "j/1", some 81⟩], quote := "certify that there are specific and articulable" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "j/2/B", some 86⟩, rules := [{ kind := .duty, who := "court", what := "issue ex parte order if application includes required certification", refs := [⟨UsLaw.Usc.T20.«s1232g», "j/1", some 81⟩, ⟨UsLaw.Usc.T20.«s1232g», "j/2/A", some 85⟩], quote := "court shall issue an order described in" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "j/3", some 87⟩, rules := [{ kind := .exemption, who := "educational agency or institution", what := "immune from liability for producing records under order in good faith", refs := [⟨UsLaw.Usc.T20.«s1232g», "j/1", some 81⟩], quote := "shall not be liable to any person" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232g», "j/4", some 88⟩, rules := [{ kind := .exemption, who := "educational agency or institution", what := "exempt from recordkeeping for records subject to court order", refs := [⟨UsLaw.Usc.T20.«s1232g», "b/4", some 54⟩], quote := "Subsection (b)(4) does not apply to" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 55, some 56, some 57, some 59, some 60, some 61, some 62, some 63, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82, some 83, some 84, some 85, some 86, some 87, some 88] }
-
-noncomputable def c_s1232h : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1232h»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "a", some 0⟩, rules := [{ kind := .duty, who := "local educational agency", what := "make instructional materials available for inspection by parents", refs := [⟨UsLaw.Usc.T20.«s1232h», "c/6/D", some 67⟩], quote := "All instructional materials, including teacher’s manuals" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "b", some 1⟩, rules := [{ kind := .prohibition, who := "any person", what := "require student to submit to covered survey", exc := ["prior consent of student or parent"], refs := [⟨UsLaw.Usc.T20.«s1232h», "b/1", some 2⟩, ⟨UsLaw.Usc.T20.«s1232h», "b/2", some 3⟩, ⟨UsLaw.Usc.T20.«s1232h», "b/3", some 4⟩, ⟨UsLaw.Usc.T20.«s1232h», "b/4", some 5⟩, ⟨UsLaw.Usc.T20.«s1232h», "b/5", some 6⟩, ⟨UsLaw.Usc.T20.«s1232h», "b/6", some 7⟩, ⟨UsLaw.Usc.T20.«s1232h», "b/7", some 8⟩, ⟨UsLaw.Usc.T20.«s1232h», "b/8", some 9⟩], quote := "No student shall be required, as part" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "b/7", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "b/8", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "c", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "c/1", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "c/1/A/i", some 13⟩, rules := [{ kind := .right, who := "parent of a student", what := "inspect third-party survey before administration or distribution", refs := [⟨UsLaw.Usc.T20.«s1232h», "c/1", some 11⟩], quote := "The right of a parent of a" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "c/1/A/ii", some 14⟩, rules := [{ kind := .duty, who := "local educational agency", what := "adopt procedures for reasonable access to survey", refs := [⟨UsLaw.Usc.T20.«s1232h», "c/1", some 11⟩], quote := "any applicable procedures for granting a request" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "c/1/B", some 15⟩, rules := [{ kind := .duty, who := "local educational agency", what := "adopt arrangements to protect student privacy regarding surveys", refs := [⟨UsLaw.Usc.T20.«s1232h», "c/1", some 11⟩, ⟨UsLaw.Usc.T20.«s1232h», "c/1/B/i", some 16⟩, ⟨UsLaw.Usc.T20.«s1232h», "c/1/B/ii", some 17⟩, ⟨UsLaw.Usc.T20.«s1232h», "c/1/B/iii", some 18⟩, ⟨UsLaw.Usc.T20.«s1232h», "c/1/B/iv", some 19⟩, ⟨UsLaw.Usc.T20.«s1232h», "c/1/B/v", some 20⟩, ⟨UsLaw.Usc.T20.«s1232h», "c/1/B/vi", some 21⟩, ⟨UsLaw.Usc.T20.«s1232h», "c/1/B/vii", some 22⟩, ⟨UsLaw.Usc.T20.«s1232h», "c/1/B/viii", some 23⟩], quote := "Arrangements to protect student privacy that are" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "c/1/B/i", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "c/1/B/ii", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "c/1/B/iii", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "c/1/B/iv", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "c/1/B/v", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "c/1/B/vi", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "c/1/B/vii", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "c/1/B/viii", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "c/1/C/i", some 25⟩, rules := [{ kind := .right, who := "parent of a student", what := "inspect instructional material used in curriculum", refs := [⟨UsLaw.Usc.T20.«s1232h», "c/1", some 11⟩], quote := "The right of a parent of a" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "c/1/C/ii", some 26⟩, rules := [{ kind := .duty, who := "local educational agency", what := "adopt procedures for reasonable access to instructional material", refs := [⟨UsLaw.Usc.T20.«s1232h», "c/1", some 11⟩], quote := "any applicable procedures for granting a request" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "c/1/D", some 27⟩, rules := [{ kind := .duty, who := "local educational agency", what := "adopt policies on administration of physical examinations", refs := [⟨UsLaw.Usc.T20.«s1232h», "c/1", some 11⟩], quote := "The administration of physical examinations or screenings" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "c/1/E", some 28⟩, rules := [{ kind := .duty, who := "local educational agency", what := "adopt policies and privacy arrangements for commercial collection", refs := [⟨UsLaw.Usc.T20.«s1232h», "c/1", some 11⟩], quote := "The collection, disclosure, or use of" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "c/1/F/i", some 30⟩, rules := [{ kind := .right, who := "parent of a student", what := "inspect commercial personal information collection instrument", refs := [⟨UsLaw.Usc.T20.«s1232h», "c/1", some 11⟩, ⟨UsLaw.Usc.T20.«s1232h», "c/1/E", some 28⟩], quote := "The right of a parent of a" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "c/1/F/ii", some 31⟩, rules := [{ kind := .duty, who := "local educational agency", what := "adopt procedures for reasonable access to collection instrument", refs := [⟨UsLaw.Usc.T20.«s1232h», "c/1", some 11⟩, ⟨UsLaw.Usc.T20.«s1232h», "c/1/E", some 28⟩], quote := "any applicable procedures for granting a request" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "c/2", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "c/2/A", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "c/2/A/i", some 34⟩, rules := [{ kind := .duty, who := "local educational agency", what := "provide annual notice and update notice of policies", refs := [⟨UsLaw.Usc.T20.«s1232h», "c/1", some 11⟩, ⟨UsLaw.Usc.T20.«s1232h», "c/2/A", some 33⟩], quote := "provide such notice at least annually, at" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "c/2/A/ii", some 35⟩, rules := [{ kind := .duty, who := "local educational agency", what := "offer opportunity to opt out of covered activities", refs := [⟨UsLaw.Usc.T20.«s1232h», "c/2/A", some 33⟩, ⟨UsLaw.Usc.T20.«s1232h», "c/2/C", some 37⟩], quote := "offer an opportunity for the parent" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "c/2/B", some 36⟩, rules := [{ kind := .duty, who := "local educational agency", what := "directly notify parent annually of scheduled covered activities", refs := [⟨UsLaw.Usc.T20.«s1232h», "c/2/C", some 37⟩], quote := "directly notify the parent of a student" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "c/2/C", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "c/2/C/i", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "c/2/C/ii", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "c/2/C/iii", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "c/2/C/iii/I", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "c/2/C/iii/II", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "c/2/C/iii/III", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "c/3", some 44⟩, rules := [{ kind := .exemption, who := "local educational agency", what := "need not adopt new policies", cond := ["existing policies on January 8, 2002"], refs := [⟨UsLaw.Usc.T20.«s1232h», "c/1", some 11⟩, ⟨UsLaw.Usc.T20.«s1232h», "c/2", some 32⟩], quote := "need not develop and adopt new policies" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "c/4", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "c/4/A", some 46⟩, rules := [{ kind := .exemption, who := "local educational agency", what := "paragraph (1)(E) does not apply", cond := ["exclusive purpose of developing educational products"], refs := [⟨UsLaw.Usc.T20.«s1232h», "c/1/E", some 28⟩, ⟨UsLaw.Usc.T20.«s1232h», "c/4/A/i", some 47⟩, ⟨UsLaw.Usc.T20.«s1232h», "c/4/A/ii", some 48⟩, ⟨UsLaw.Usc.T20.«s1232h», "c/4/A/iii", some 49⟩, ⟨UsLaw.Usc.T20.«s1232h», "c/4/A/iv", some 50⟩, ⟨UsLaw.Usc.T20.«s1232h», "c/4/A/v", some 51⟩, ⟨UsLaw.Usc.T20.«s1232h», "c/4/A/vi", some 52⟩], quote := "Paragraph (1)(E) does not apply to" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "c/4/A/i", some 47⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "c/4/A/ii", some 48⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "c/4/A/iii", some 49⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "c/4/A/iv", some 50⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "c/4/A/v", some 51⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "c/4/A/vi", some 52⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "c/4/B", some 53⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "c/4/B/i", some 54⟩, rules := [{ kind := .effect, who := "subsection (c)", what := "shall not preempt state parental notification laws", scope := "/us/usc/t20/s1232h/c", quote := "shall not be construed to preempt applicable" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "c/4/B/ii", some 55⟩, rules := [{ kind := .exemption, who := "physical examination or screening", what := "subsection (c) does not apply", cond := ["permitted or required by applicable State law"], scope := "/us/usc/t20/s1232h/c", quote := "do not apply to any physical examination" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "c/5", some 56⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "c/5/A", some 57⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "c/5/A/i", some 58⟩, rules := [{ kind := .effect, who := "section 1232h", what := "does not supersede section 1232g", refs := [⟨UsLaw.Usc.T20.«s1232g», "", none⟩], quote := "This section does not supersede" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "c/5/A/ii", some 59⟩, rules := [{ kind := .exemption, who := "survey under IDEA", what := "paragraph (1)(D) does not apply", refs := [⟨UsLaw.Usc.T20.«s1232h», "c/1/D", some 27⟩], quote := "Paragraph (1)(D) does not apply to" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "c/5/B", some 60⟩, rules := [{ kind := .effect, who := "parental rights under section", what := "transfer to student at 18 or upon emancipation", when := "student turns 18 or is emancipated", quote := "rights provided to parents under this section" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "c/5/C", some 61⟩, rules := [{ kind := .duty, who := "Secretary", what := "annually inform State and local agencies of obligations", refs := [⟨UsLaw.Usc.T20.«s1232g», "", none⟩], quote := "The Secretary shall annually inform each State" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "c/5/D", some 62⟩, rules := [{ kind := .permission, who := "State or local educational agency", what := "use funds under title IV-A to enhance privacy", quote := "may use funds provided under part A" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "c/6", some 63⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "c/6/A", some 64⟩, rules := [{ kind := .definition, who := "instructional material", what := "instructional content provided to a student excluding tests", scope := "/us/usc/t20/s1232h/c", quote := "The term “instructional material” means instructional" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "c/6/B", some 65⟩, rules := [{ kind := .definition, who := "invasive physical examination", what := "medical examination exposing private parts or penetrating body", scope := "/us/usc/t20/s1232h/c", quote := "The term “invasive physical examination” means any" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "c/6/C", some 66⟩, rules := [{ kind := .definition, who := "local educational agency", what := "recipient school, district, or board excluding postsecondary", scope := "/us/usc/t20/s1232h/c", quote := "The term “local educational agency” means an" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "c/6/D", some 67⟩, rules := [{ kind := .definition, who := "parent", what := "legal guardian or person in loco parentis", scope := "/us/usc/t20/s1232h/c", quote := "The term “parent” includes a legal guardian" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "c/6/E", some 68⟩, rules := [{ kind := .definition, who := "personal information", what := "individually identifiable information including specified identifiers", scope := "/us/usc/t20/s1232h/c", refs := [⟨UsLaw.Usc.T20.«s1232h», "c/6/E/i", some 69⟩, ⟨UsLaw.Usc.T20.«s1232h», "c/6/E/ii", some 70⟩, ⟨UsLaw.Usc.T20.«s1232h», "c/6/E/iii", some 71⟩, ⟨UsLaw.Usc.T20.«s1232h», "c/6/E/iv", some 72⟩], quote := "The term “personal information” means individually" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "c/6/E/i", some 69⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "c/6/E/ii", some 70⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "c/6/E/iii", some 71⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "c/6/E/iv", some 72⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "c/6/F", some 73⟩, rules := [{ kind := .definition, who := "student", what := "any elementary school or secondary school student", scope := "/us/usc/t20/s1232h/c", quote := "The term “student” means any elementary school" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "c/6/G", some 74⟩, rules := [{ kind := .definition, who := "survey", what := "includes an evaluation", scope := "/us/usc/t20/s1232h/c", quote := "The term “survey” includes an evaluation." }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "d", some 75⟩, rules := [{ kind := .duty, who := "educational agencies and institutions", what := "give parents and students notice of rights", quote := "Educational agencies and institutions shall give parents" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "e", some 76⟩, rules := [{ kind := .power, who := "Secretary", what := "take appropriate action to enforce this section", refs := [⟨UsLaw.Usc.T20.«s1232h», "e/1", some 77⟩, ⟨UsLaw.Usc.T20.«s1232h», "e/2", some 78⟩], quote := "The Secretary shall take such action as" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "e/1", some 77⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "e/2", some 78⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232h», "f", some 79⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish or designate office and review board", quote := "The Secretary shall establish or designate an" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 25, some 26, some 27, some 28, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79] }
-
-noncomputable def c_s1232i : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1232i»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1232i», "a", some 0⟩, rules := [{ kind := .effect, who := "refusal to provide data on privacy grounds", what := "not sufficient ground to suspend or terminate assistance", refs := [⟨UsLaw.Usc.T20.«s1232g», "", none⟩], quote := "refusal of a State or local educational" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232i», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "limit, defer, or terminate assistance for noncompliance", exc := ["agency is accorded due process of law"], refs := [⟨UsLaw.Usc.T20.«s1232i», "b/1", some 2⟩, ⟨UsLaw.Usc.T20.«s1232i», "b/2", some 3⟩, ⟨UsLaw.Usc.T20.«s1232i», "b/3", some 4⟩, ⟨UsLaw.Usc.T20.«s1232i», "b/4", some 5⟩, ⟨UsLaw.Usc.T20.«s1232i», "b/5", some 6⟩], quote := "The extension of Federal financial assistance to" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232i», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232i», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232i», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232i», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232i», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232i», "c", some 7⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "defer or limit assistance based on quotas failure", quote := "It shall be unlawful for the Secretary" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s1232j : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1232j»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1232j», "a", some 0⟩, rules := [{ kind := .prohibition, who := "any person", what := "use funds for unauthorized federally sponsored national test", exc := ["subsection (b) applies"], refs := [⟨UsLaw.Usc.T20.«s1232j», "b", some 1⟩], quote := "no funds provided to the Department of" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1232j», "b", some 1⟩, rules := [{ kind := .exemption, who := "specified assessments", what := "subsection (a) does not apply", refs := [⟨UsLaw.Usc.T20.«s1232j», "a", some 0⟩], quote := "Subsection (a) shall not apply to" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1234 : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1234»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1234», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish Office of Administrative Law Judges", refs := [⟨UsLaw.Usc.T20.«s1234», "a/1", some 1⟩, ⟨UsLaw.Usc.T20.«s1234», "a/2", some 2⟩, ⟨UsLaw.Usc.T20.«s1234», "a/3", some 3⟩, ⟨UsLaw.Usc.T20.«s1234», "a/4", some 4⟩], quote := "The Secretary shall establish in the Department" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234», "b", some 5⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint administrative law judges of Office", quote := "The administrative law judges (hereinafter “judges”) of" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234», "c", some 6⟩, rules := [{ kind := .duty, who := "administrative law judges", what := "be Department officers or employees meeting statutory requirements", quote := "The judges shall be officers or employees" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234», "d", some 7⟩, rules := [{ kind := .duty, who := "chief judge", what := "assign a judge to each case or class", quote := "the chief judge shall assign a judge" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234», "e", some 8⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "review preliminary departmental determination", quote := "The judge shall review and may require" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234», "f", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234», "f/1", some 10⟩, rules := [{ kind := .duty, who := "Secretary", what := "prescribe procedural regulations conforming to APA hearing rules", quote := "according to such rules as the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234», "f/2", some 11⟩, rules := [{ kind := .effect, who := "5 U.S.C. 504", what := "applies to proceedings before the Department", quote := "The provisions of title 5, section 504," }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234», "g", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234», "g/1", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234», "g/1/A", some 14⟩, rules := [{ kind := .power, who := "administrative law judge", what := "order a party to produce relevant documents", quote := "produce relevant documents;" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234», "g/1/B", some 15⟩, rules := [{ kind := .power, who := "administrative law judge", what := "order party to answer written interrogatories", quote := "answer written interrogatories that inquire into relevant" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234», "g/1/C", some 16⟩, rules := [{ kind := .power, who := "administrative law judge", what := "order depositions taken", quote := "have depositions taken." }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234», "g/2", some 17⟩, rules := [{ kind := .power, who := "administrative law judge", what := "issue subpoenas and apply to court for enforcement", refs := [⟨UsLaw.Usc.T20.«s1234», "f/1", some 10⟩, ⟨UsLaw.Usc.T20.«s1234», "g/1", some 13⟩], quote := "the judge is authorized to issue subpoenas" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234», "h", some 18⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish process for voluntary mediation of pending disputes", quote := "The Secretary shall establish a process for" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234», "i", some 19⟩, rules := [{ kind := .duty, who := "Secretary", what := "employ, assign, or transfer sufficient professional personnel", quote := "The Secretary shall employ, assign, or transfer" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s1234a : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1234a»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1234a», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234a», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "give written notice of preliminary departmental decision and rights", when := "determining recipient must return funds", quote := "the Secretary shall give the recipient written notice" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234a», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish prima facie case for recovery", refs := [⟨UsLaw.Usc.T20.«s1234a», "a/2", some 2⟩], quote := "the Secretary shall have the burden of establishing" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234a», "a/3", some 3⟩, rules := [{ kind := .effect, who := "failure to maintain or give access to records", what := "constitute prima facie case for recovery", refs := [⟨UsLaw.Usc.T20.«s1234a», "a/2", some 2⟩], quote := "shall constitute a prima facie case" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234a», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234a», "b/1", some 5⟩, rules := [{ kind := .procedure, who := "recipient", what := "submit application for review to Office", when := "within 60 days after notice", refs := [⟨UsLaw.Usc.T20.«s1234a», "a/2", some 2⟩], quote := "shall submit to the Office an application for review" },
-        { kind := .duty, who := "Office", what := "return inadequate preliminary departmental decision to Secretary", refs := [⟨UsLaw.Usc.T20.«s1234a», "a/2", some 2⟩], quote := "the Office shall return to the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234a», "b/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234a», "b/2/A", some 7⟩, rules := [{ kind := .prohibition, who := "State recipient", what := "recover funds from affected local educational agency", exc := ["transmitted copy within 10 days of notice", "consulted with affected subrecipient"], refs := [⟨UsLaw.Usc.T20.«s1234a», "b/2/B", some 8⟩, ⟨UsLaw.Usc.T20.«s1234a», "b/1", some 5⟩], quote := "State recipient may not recover funds" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234a», "b/2/B", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234a», "b/3", some 9⟩, rules := [{ kind := .duty, who := "recipient", what := "demonstrate return of funds should not be required", scope := "proceeding before Office", refs := [⟨UsLaw.Usc.T20.«s1234a», "a", some 0⟩], quote := "the burden shall be upon the recipient to demonstrate" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234a», "c", some 10⟩, rules := [{ kind := .procedure, who := "Office", what := "set hearing 90 days after review request", exc := ["judge waives 90-day requirement for good cause"], quote := "A hearing shall be set 90 days" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234a», "d", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234a», "d/1", some 12⟩, rules := [{ kind := .effect, who := "findings of fact by Office", what := "conclusive if supported by substantial evidence", scope := "review of Office decision by Secretary", quote := "shall be conclusive" },
-        { kind := .power, who := "Secretary", what := "remand case to Office for further evidence", when := "good cause shown", quote := "may remand the case to the Office" },
-        { kind := .effect, who := "new or modified findings of fact", what := "conclusive if supported by substantial evidence", scope := "review of Office decision by Secretary", quote := "likewise be conclusive if supported by substantial" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234a», "d/2", some 13⟩, rules := [{ kind := .prohibition, who := "Secretary and individuals representing Department or recipient", what := "engage in ex parte contact", when := "during review", quote := "there shall not be any ex parte contact" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234a», "e", some 14⟩, rules := [{ kind := .right, who := "parties to proceeding", what := "file petition for review with Office of Secretary", when := "within 30 days of ALJ decision", quote := "Parties to the proceeding shall have 30 days" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234a», "f", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234a», "f/1", some 16⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "take collection action", when := "timely application submitted; until Office decision becomes final", refs := [⟨UsLaw.Usc.T20.«s1234a», "g", some 19⟩], quote := "the Secretary shall take no collection action until" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234a», "f/2", some 17⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "take collection action", when := "timely petition filed; until judicial review completed", quote := "the Secretary shall take no collection action until judicial" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234a», "f/3", some 18⟩, rules := [{ kind := .effect, who := "filing application or petition for judicial review", what := "not affect Secretary authority for other adverse action", refs := [⟨UsLaw.Usc.T20.«s1234a», "f/1", some 16⟩, ⟨UsLaw.Usc.T20.«s1234a», "f/2", some 17⟩], quote := "shall not affect the authority of the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234a», "g", some 19⟩, rules := [{ kind := .effect, who := "Office decision regarding preliminary departmental decision", what := "become final agency action 60 days after notice", exc := ["Secretary modifies, sets aside, or remands"], refs := [⟨UsLaw.Usc.T20.«s1234a», "g/1", some 20⟩, ⟨UsLaw.Usc.T20.«s1234a», "g/2", some 21⟩], quote := "become final agency action 60 days after" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234a», "g/1", some 20⟩, rules := [{ kind := .effect, who := "modified or set-aside decision of Secretary", what := "become final agency action upon notice to recipient", quote := "become final agency action when the recipient receives" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234a», "g/2", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234a», "h", some 22⟩, rules := [{ kind := .duty, who := "Secretary", what := "publish final agency actions", when := "within 60 days of becoming final", refs := [⟨UsLaw.Usc.T20.«s1234a», "g", some 19⟩], quote := "The Secretary shall publish decisions that have become" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234a», "i", some 23⟩, rules := [{ kind := .power, who := "Secretary", what := "collect unreviewed or sustained recovery amounts", refs := [⟨UsLaw.Usc.T20.«s1234a», "a", some 0⟩, ⟨UsLaw.Usc.T20.«s1234a», "b", some 4⟩, ⟨UsLaw.Usc.T20.«s1234a», "g", some 19⟩], quote := "may be collected by the Secretary in accordance" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234a», "j", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234a», "j/1", some 25⟩, rules := [{ kind := .power, who := "Secretary", what := "compromise preliminary departmental decision exceeding agreed amount by $200,000", when := "practical, public interest, corrected, non-recurring", amt := "<= $200,000", refs := [⟨UsLaw.Usc.T20.«s1234a», "j/2", some 26⟩], quote := "Secretary may, subject to the notice requirements" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234a», "j/2", some 26⟩, rules := [{ kind := .duty, who := "Secretary", what := "publish notice of intent to compromise", when := ">= 45 days before compromise authority exercise", refs := [⟨UsLaw.Usc.T20.«s1234a», "j/1", some 25⟩], quote := "the Secretary shall publish in the Federal Register" },
-        { kind := .right, who := "interested persons", what := "opportunity to comment on proposed compromise", refs := [⟨UsLaw.Usc.T20.«s1234a», "j/1", some 25⟩], quote := "notice shall provide interested persons an opportunity" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234a», "k", some 27⟩, rules := [{ kind := .exemption, who := "recipient", what := "liability to return unauthorized funds expended over 5 years earlier", when := "expended > 5 years before notice", quote := "No recipient under an applicable program shall be" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234a», "l", some 28⟩, rules := [{ kind := .prohibition, who := "Department", what := "charge interest on claim during administrative review", scope := "preliminary departmental decision review", quote := "No interest shall be charged arising from a claim" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28] }
-
-noncomputable def c_s1234b : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1234b»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1234b», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234b», "a/1", some 1⟩, rules := [{ kind := .duty, who := "recipient", what := "return funds proportionate to harm to Federal interest", quote := "shall be required to return funds in an" },
-        { kind := .effect, who := "amount to return", what := "reduced proportionate to extent mitigating circumstances caused violation", quote := "Such amount shall be reduced in whole or" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234b», "a/2", some 2⟩, rules := [{ kind := .definition, who := "identifiable Federal interest", what := "serving eligible beneficiaries, authorized services, conditions, integrity, accountability", refs := [⟨UsLaw.Usc.T20.«s1234b», "a/1", some 1⟩], quote := "an identifiable Federal interest includes, but is" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234b», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234b», "b/1", some 4⟩, rules := [{ kind := .duty, who := "judge", what := "reduce recovery amount proportionate to mitigating circumstances", when := "mitigating circumstances exist", refs := [⟨UsLaw.Usc.T20.«s1234b», "b/2", some 5⟩], quote := "the judge shall reduce such amount by an" },
-        { kind := .power, who := "judge", what := "determine no recovery justified when mitigating circumstances warrant", quote := "judge is authorized to determine that no recovery" },
-        { kind := .duty, who := "State or local educational agency", what := "demonstrate existence of mitigating circumstances", quote := "The burden of demonstrating the existence of mitigating" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234b», "b/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234b», "b/2/A", some 6⟩, rules := [{ kind := .definition, who := "mitigating circumstances", what := "unjust to compel recovery where agency relied on erroneous guidance", refs := [⟨UsLaw.Usc.T20.«s1234b», "b/1", some 4⟩], quote := "mitigating circumstances exist only when it would" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234b», "b/2/B", some 7⟩, rules := [{ kind := .definition, who := "mitigating circumstances", what := "unjust to compel recovery where timely guidance not provided", refs := [⟨UsLaw.Usc.T20.«s1234b», "b/1", some 4⟩, ⟨UsLaw.Usc.T20.«s1234b», "b/2/B/i", some 8⟩, ⟨UsLaw.Usc.T20.«s1234b», "b/2/B/ii", some 9⟩], quote := "made an expenditure or engaged in a practice" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234b», "b/2/B/i", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234b», "b/2/B/ii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234b», "b/2/C", some 10⟩, rules := [{ kind := .definition, who := "mitigating circumstances", what := "unjust to compel recovery where agency relied on judicial decree", refs := [⟨UsLaw.Usc.T20.«s1234b», "b/1", some 4⟩], quote := "actually and reasonably relied upon a judicial decree" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234b», "b/3", some 11⟩, rules := [{ kind := .effect, who := "written request for guidance sent by certified mail", what := "conclusive proof of receipt by Department", refs := [⟨UsLaw.Usc.T20.«s1234b», "b/2", some 5⟩], quote := "shall be conclusive proof of receipt by the" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234b», "b/4", some 12⟩, rules := [{ kind := .duty, who := "State or local educational agency", what := "comply with tardy guidance at earliest practicable time", when := "Secretary responds after 90 days", refs := [⟨UsLaw.Usc.T20.«s1234b», "b/2/B", some 7⟩], quote := "shall comply with the guidance received at the" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234b», "b/5", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234b», "b/5/A", some 14⟩, rules := [{ kind := .duty, who := "State or local educational agency", what := "accurately describe expenditure and include facts in request", scope := "demonstrating mitigating circumstances", refs := [⟨UsLaw.Usc.T20.«s1234b», "b/2/B", some 7⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234b», "b/5/B", some 15⟩, rules := [{ kind := .duty, who := "State or local educational agency", what := "include SEA chief legal officer certification in request", scope := "demonstrating mitigating circumstances", refs := [⟨UsLaw.Usc.T20.«s1234b», "b/2/B", some 7⟩], quote := "written request for guidance contained a certification" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234b», "b/5/C", some 16⟩, rules := [{ kind := .duty, who := "State or local educational agency", what := "demonstrate reasonable belief expenditure was permissible", scope := "demonstrating mitigating circumstances", refs := [⟨UsLaw.Usc.T20.«s1234b», "b/2/B", some 7⟩], quote := "reasonably believed that the proposed expenditure or practice" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234b», "b/6", some 17⟩, rules := [{ kind := .duty, who := "Secretary", what := "disseminate significant guidance responses to SEAs", refs := [⟨UsLaw.Usc.T20.«s1234b», "b/5", some 13⟩], quote := "The Secretary shall disseminate to State educational agencies" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234b», "c", some 18⟩, rules := [{ kind := .duty, who := "Secretary", what := "periodically review written guidance requests", quote := "The Secretary shall periodically review the written requests" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s1234c : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1234c»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1234c», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234c», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "withhold further program payments", when := "belief recipient fails to comply substantially", quote := "withhold further payments under that program, as authorized" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234c», "a/2", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "issue complaint to compel compliance through Office", when := "belief recipient fails to comply substantially", quote := "issue a complaint to compel compliance through a" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234c», "a/3", some 3⟩, rules := [{ kind := .power, who := "Secretary", what := "enter into compliance agreement with recipient", when := "belief recipient fails to comply substantially", quote := "enter into a compliance agreement with a recipient" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234c», "a/4", some 4⟩, rules := [{ kind := .power, who := "Secretary", what := "take any other authorized action with respect to recipient", when := "belief recipient fails to comply substantially", quote := "take any other action authorized by law with" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234c», "b", some 5⟩, rules := [{ kind := .effect, who := "action or inaction under section", what := "not preclude Secretary from seeking recovery of funds", quote := "shall not preclude the Secretary from seeking a" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s1234d : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1234d»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1234d», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "withhold further payments in whole or in part", quote := "Secretary may withhold from a recipient, in whole" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234d», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234d», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "notify recipient in writing of intent to withhold", when := "before withholding payments", refs := [⟨UsLaw.Usc.T20.«s1234d», "b/2", some 3⟩, ⟨UsLaw.Usc.T20.«s1234d», "b/3", some 4⟩], quote := "the Secretary shall notify the recipient, in writing," }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234d», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234d», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234d», "c", some 5⟩, rules := [{ kind := .procedure, who := "Office", what := "conduct hearing pursuant to specified rules", quote := "The hearing shall be held before the Office" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234d», "d", some 6⟩, rules := [{ kind := .power, who := "Secretary", what := "suspend payments or obligating authority pending hearing", when := "reasonable notice and show-cause opportunity given", quote := "Secretary may suspend payments to a recipient, suspend" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234d», "e", some 7⟩, rules := [{ kind := .effect, who := "findings of fact by Office", what := "conclusive if supported by substantial evidence", scope := "review of Office decision by Secretary", quote := "shall be conclusive" },
-        { kind := .power, who := "Secretary", what := "remand case to Office to take further evidence", when := "good cause shown", quote := "may remand the case to the Office" },
-        { kind := .effect, who := "new or modified findings of fact", what := "conclusive if supported by substantial evidence", scope := "review of Office decision by Secretary", quote := "likewise be conclusive if supported by substantial evidence" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234d», "f", some 8⟩, rules := [{ kind := .effect, who := "decision of Office", what := "become final agency action 60 days after notice", exc := ["Secretary modifies, sets aside, or remands"], refs := [⟨UsLaw.Usc.T20.«s1234d», "f/1", some 9⟩, ⟨UsLaw.Usc.T20.«s1234d», "f/2", some 10⟩], quote := "shall become final agency action 60 days" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234d», "f/1", some 9⟩, rules := [{ kind := .effect, who := "modified or set-aside decision of Secretary", what := "become final agency action upon notice to recipient", quote := "become final agency action when the recipient receives" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234d», "f/2", some 10⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s1234e : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1234e»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1234e», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "issue complaint describing legal/factual basis and hearing notice", when := "recipient failing to comply substantially", refs := [⟨UsLaw.Usc.T20.«s1234e», "a/1", some 1⟩, ⟨UsLaw.Usc.T20.«s1234e», "a/2", some 2⟩], quote := "Secretary may issue to a recipient under an" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234e», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234e», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234e», "b", some 3⟩, rules := [{ kind := .right, who := "recipient", what := "appear before Office and show cause against order", quote := "recipient upon which a complaint has been served" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234e», "c", some 4⟩, rules := [{ kind := .procedure, who := "Office", what := "reduce hearing testimony to writing and file it", quote := "The testimony in any hearing held under this" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234e», "c/1", some 5⟩, rules := [{ kind := .duty, who := "Office", what := "make written report stating findings of fact", when := "Office finds violation of law charged", refs := [⟨UsLaw.Usc.T20.«s1234e», "c/2", some 6⟩], quote := "make a report in writing stating its findings" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234e», "c/2", some 6⟩, rules := [{ kind := .duty, who := "Office", what := "issue cease and desist order to recipient", when := "Office finds violation of law charged", refs := [⟨UsLaw.Usc.T20.«s1234e», "c/1", some 5⟩], quote := "issue to the recipient an order requiring the" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234e», "d", some 7⟩, rules := [{ kind := .effect, who := "report and order of Office", what := "become final agency action upon receipt by recipient", quote := "shall become the final agency action when the" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234e», "e", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234e», "e/1", some 9⟩, rules := [{ kind := .power, who := "Secretary", what := "enforce final order by withholding payable amounts", quote := "withholding from the recipient any portion of the" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234e», "e/2", some 10⟩, rules := [{ kind := .power, who := "Secretary", what := "enforce final order by certifying facts to AG", quote := "certifying the facts to the Attorney General who" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s1234f : Coverage :=
-  { sec := UsLaw.Usc.T20.«s1234f»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T20.«s1234f», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "enter into compliance agreement with recipient", quote := "Secretary may enter into a compliance agreement with" },
-        { kind := .purpose, who := "compliance agreement", what := "bring recipient into full compliance as soon as feasible", quote := "The purpose of any compliance agreement under this" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234f», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234f», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "hold hearing inviting recipient, parents, and interested parties", when := "before entering into compliance agreement", refs := [⟨UsLaw.Usc.T20.«s1234f», "a", some 0⟩], quote := "the Secretary shall hold a hearing at which" },
-        { kind := .duty, who := "recipient", what := "persuade Secretary that full compliance is not presently feasible", scope := "compliance agreement hearing", refs := [⟨UsLaw.Usc.T20.«s1234f», "a", some 0⟩], quote := "recipient shall have the burden of persuading the" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234f», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "make written findings and publish them in Federal Register", when := "finding full compliance genuinely not feasible currently", refs := [⟨UsLaw.Usc.T20.«s1234f», "a", some 0⟩], quote := "Secretary shall make written findings to that effect" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234f», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234f», "c/1", some 5⟩, rules := [{ kind := .duty, who := "Secretary and recipient", what := "specify expiration date <= 3 years from written findings", scope := "compliance agreement", refs := [⟨UsLaw.Usc.T20.«s1234f», "b/2", some 3⟩], quote := "expiration date not later than 3 years" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234f», "c/2", some 6⟩, rules := [{ kind := .duty, who := "recipient", what := "comply with agreement terms until in full compliance", scope := "compliance agreement", refs := [⟨UsLaw.Usc.T20.«s1234f», "a", some 0⟩], quote := "terms and conditions with which the recipient must" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1234f», "d", some 7⟩, rules := [{ kind := .power, who := "Secretary", what := "consider agreement void and take authorized action", when := "recipient fails to comply with agreement terms", refs := [⟨UsLaw.Usc.T20.«s1234f», "a", some 0⟩], quote := "Secretary may consider that compliance agreement to be" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
 
 noncomputable def c_s1234g : Coverage :=
   { sec := UsLaw.Usc.T20.«s1234g»,
@@ -2133,6 +70,132 @@ noncomputable def c_s1234i : Coverage :=
       { loc := ⟨UsLaw.Usc.T20.«s1234i», "1", some 0⟩, rules := [{ kind := .definition, who := "recipient", what := "recipient of a grant or cooperative agreement", scope := "this subchapter", quote := "“recipient” means a recipient of a grant" }] },
       { loc := ⟨UsLaw.Usc.T20.«s1234i», "2", some 1⟩, rules := [{ kind := .definition, who := "applicable program", what := "excludes programs authorized by named Acts", scope := "this subchapter", quote := "“applicable program” excludes programs authorized" }] }],
     worded := [none, some 0, some 1] }
+
+noncomputable def c_s124 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s124»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s124», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Health, Education, and Welfare", what := "transfer Freedmen's Hospital to Howard University pursuant to agreement", scope := "District of Columbia", refs := [⟨UsLaw.Usc.T20.«s124», "a", some 0⟩], quote := "Secretary of Health, Education, and Welfare shall," }] },
+      { loc := ⟨UsLaw.Usc.T20.«s124», "b", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "declare intent for Freedmen's Hospital transfer", refs := [⟨UsLaw.Usc.T20.«s124», "a", some 0⟩], quote := "intent of Congress (1) that the transfer" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s124», "c", some 2⟩, rules := [{ kind := .duty, who := "Secretary of Health, Education, and Welfare", what := "report terms of transfer agreement to Congress", refs := [⟨UsLaw.Usc.T20.«s124», "a", some 0⟩], quote := "Secretary of Health, Education, and Welfare shall report" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s125 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s125»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s125», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s125», "a/1", some 1⟩, rules := [{ kind := .duty, who := "transfer agreement parties", what := "offer Howard University transfer to eligible hospital employees", refs := [⟨UsLaw.Usc.T20.«s124», "", none⟩], quote := "offered an opportunity to transfer to Howard" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s125», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s125», "a/2/A", some 3⟩, rules := [{ kind := .duty, who := "Howard University", what := "maintain salary levels for transferring employees", quote := "will not reduce the salary levels for" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s125», "a/2/B", some 4⟩, rules := [{ kind := .duty, who := "Howard University", what := "deposit retirement and disability and life insurance contributions", refs := [⟨UsLaw.Usc.T5.«s8331», "", none⟩, ⟨UsLaw.Usc.T5.«s8701», "", none⟩], quote := "will deposit currently (i) in the" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s125», "a/2/C", some 5⟩, rules := [{ kind := .duty, who := "Howard University", what := "provide equivalent benefits to transferring employees", quote := "will provide other benefits for such employees" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s125», "a/2/D", some 6⟩, rules := [{ kind := .duty, who := "Howard University", what := "credit prior Freedmen's Hospital service for seniority rights", quote := "will credit service with Freedmen’s Hospital" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s125», "a/3", some 7⟩, rules := [{ kind := .duty, who := "transfer agreement parties", what := "make transfer effective by specified construction commencement deadline", refs := [⟨UsLaw.Usc.T20.«s126», "", none⟩], quote := "transfer will become effective not later than" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s125», "b", some 8⟩, rules := [{ kind := .duty, who := "Department of Health, Education, and Welfare", what := "make reasonable effort to place non-transferring employees", when := "on September 21, 1961", quote := "make every reasonable effort to place in" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s125», "c", some 9⟩, rules := [{ kind := .effect, who := "transferring employee", what := "regarded as continuing in Federal employ for chapters 83 and 87", when := "continuously in employ of Howard University", refs := [⟨UsLaw.Usc.T5.«s8331», "", none⟩, ⟨UsLaw.Usc.T5.«s8701», "", none⟩], quote := "regarded as continuing in the employ of" },
+        { kind := .effect, who := "Howard University employment", what := "regarded as Federal service for specified statutory provisions", refs := [⟨UsLaw.Usc.T20.«s125», "c", some 9⟩], quote := "service performed by such individual during the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s126 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s126»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s126», "", none⟩, rules := [{ kind := .appropriation, who := "Congress", what := "sums necessary for hospital construction and remodeling up to 500 beds", amt := "up to 500 beds", refs := [⟨UsLaw.Usc.T20.«s124», "", none⟩], quote := "authorized to be appropriated such sums as" }] }],
+    worded := [none] }
+
+noncomputable def c_s127 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s127»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s127», "", none⟩, rules := [{ kind := .right, who := "United States", what := "recover facility value upon transfer or cessation of teaching operation", cond := ["transfer or cessation within twenty years after construction"], refs := [⟨UsLaw.Usc.T20.«s124», "", none⟩, ⟨UsLaw.Usc.T20.«s126», "", none⟩], quote := "United States shall be entitled to recover" }] }],
+    worded := [none] }
+
+noncomputable def c_s128 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s128»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s128», "", none⟩, rules := [{ kind := .appropriation, who := "Congress", what := "annual sums for partial support of hospital operation", refs := [⟨UsLaw.Usc.T20.«s125», "", none⟩, ⟨UsLaw.Usc.T20.«s124», "", none⟩], quote := "authorized to be appropriated annually to the" },
+        { kind := .duty, who := "Howard University", what := "separately identify and account for hospital operating costs and income", refs := [⟨UsLaw.Usc.T20.«s128», "", none⟩], quote := "cost of operating such facilities, the appropriations" }] }],
+    worded := [none] }
+
+noncomputable def c_s129 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s129»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s129», "", none⟩, rules := [{ kind := .purpose, who := "Congress", what := "policy that hospital facilities become progressively self-supporting", quote := "declared to be the policy of the" },
+        { kind := .duty, who := "President", what := "submit report to Congress with recommendations on reducing Federal participation", refs := [⟨UsLaw.Usc.T20.«s126», "", none⟩], quote := "President shall submit to the Congress a" }] }],
+    worded := [none] }
+
+noncomputable def c_s130 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s130»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s130», "", none⟩, rules := [{ kind := .power, who := "Howard University", what := "make purchases through General Services Administration", when := "on and after September 8 1978", quote := "Howard University is authorized to make purchases" }] }],
+    worded := [none] }
+
+noncomputable def c_s130a : Coverage :=
+  { sec := UsLaw.Usc.T20.«s130a»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s130a», "", none⟩, rules := [{ kind := .power, who := "Secretary of Education", what := "conduct financial and program audits of Howard University appropriations", quote := "subject to financial and program audit by" },
+        { kind := .power, who := "Secretary of Education", what := "withhold appropriations if institution fails to cooperate fully", quote := "Secretary may withhold all or any portion" }] }],
+    worded := [none] }
+
+noncomputable def c_s130aa : Coverage :=
+  { sec := UsLaw.Usc.T20.«s130aa»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s130aa», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s130aa», "1", some 0⟩, rules := [{ kind := .definition, who := "endowment fund", what := "fund or tax exempt foundation generating support income excluding realty", quote := "“endowment fund” means a fund, or" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s130aa», "2", some 1⟩, rules := [{ kind := .definition, who := "endowment fund corpus", what := "amount equal to grants awarded plus University matching funds", quote := "“endowment fund corpus” means an amount" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s130aa», "3", some 2⟩, rules := [{ kind := .definition, who := "endowment fund income", what := "total endowment fund value minus endowment fund corpus; formula: total value - corpus", quote := "“endowment fund income” means an amount" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s130aa», "4", some 3⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of Education", quote := "“Secretary” means the Secretary of Education" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s130aa», "5", some 4⟩, rules := [{ kind := .definition, who := "University", what := "Howard University established by Act of March 2 1867", quote := "“University” means the Howard University established" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s130aa_1 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s130aa–1»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s130aa–1», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "establish an endowment program for Howard University", quote := "authorized to establish an endowment program" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s130aa–1», "b/1", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "make grants to Howard University and enter agreements", quote := "authorized to make grants to Howard University" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s130aa–1», "b/2", some 3⟩, rules := [{ kind := .right, who := "University", what := "receive grant under this section", cond := ["deposited matching amount", "adequately assured Secretary fund administered properly"], quote := "receive a grant under this section only if" },
+        { kind := .prohibition, who := "University", what := "include Federal funds or existing endowment in match", quote := "shall not include Federal funds" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s130aa–1», "b/3", some 4⟩, rules := [{ kind := .effect, who := "any grant under this section", what := "period of grant shall not exceed twenty years", amt := "<= 20 years", quote := "shall not exceed twenty years" },
+        { kind := .prohibition, who := "University", what := "withdraw or expend any endowment fund corpus", when := "during grant period", quote := "shall not withdraw or expend any" },
+        { kind := .permission, who := "University", what := "use endowment corpus plus income for educational purposes", when := "upon expiration of grant period", quote := "may use the endowment fund corpus" }] }],
+    worded := [some 0, some 2, some 3, some 4] }
+
+noncomputable def c_s130aa_2 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s130aa–2»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s130aa–2», "a", some 0⟩, rules := [{ kind := .duty, who := "University", what := "invest endowment corpus and income in low-risk instruments", quote := "shall invest its endowment fund corpus" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s130aa–2», "b", some 1⟩, rules := [{ kind := .duty, who := "University", what := "exercise prudent person judgment and care in investments", quote := "shall exercise the judgment and care" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s130aa_3 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s130aa–3»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s130aa–3», "a", some 0⟩, rules := [{ kind := .permission, who := "University", what := "withdraw and expend endowment income for necessary expenses", quote := "may withdraw and expend its endowment" },
+        { kind := .prohibition, who := "University", what := "use corpus or income for executive officers or commerce", quote := "No endowment fund income or corpus" },
+        { kind := .prohibition, who := "University", what := "withdraw or expend over 50 percent of income", exc := ["provided in subsection (b)"], amt := "<= 50%", refs := [⟨UsLaw.Usc.T20.«s130aa–3», "b", some 1⟩], quote := "shall not, in the aggregate, withdraw" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s130aa–3», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "permit University to withdraw or expend over 50%", cond := ["University demonstrates necessity"], refs := [⟨UsLaw.Usc.T20.«s130aa–3», "b/A", some 2⟩, ⟨UsLaw.Usc.T20.«s130aa–3», "b/B", some 3⟩, ⟨UsLaw.Usc.T20.«s130aa–3», "b/C", some 4⟩], quote := "authorized to permit the University to" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s130aa–3», "b/A", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s130aa–3», "b/B", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s130aa–3», "b/C", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s130aa–3», "c", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s130aa–3», "c/1", some 6⟩, rules := [{ kind := .duty, who := "University", what := "repay 50 percent of improperly expended income", cond := ["withdraws or expends unauthorized endowment income"], amt := "50%", quote := "shall repay the Secretary an amount" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s130aa–3», "c/2", some 7⟩, rules := [{ kind := .prohibition, who := "University", what := "withdraw or expend any endowment fund corpus", quote := "shall not withdraw or expend any" },
+        { kind := .duty, who := "University", what := "repay 50 percent of corpus withdrawn plus income", cond := ["University withdraws or expends endowment corpus"], amt := "50%", quote := "shall repay the Secretary an amount" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s130aa_4 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s130aa–4»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s130aa–4», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "terminate and recover grant awarded under this subchapter", when := "after notice and opportunity for hearing", refs := [⟨UsLaw.Usc.T20.«s130aa–4», "a/1", some 1⟩, ⟨UsLaw.Usc.T20.«s130aa–4», "a/2", some 2⟩, ⟨UsLaw.Usc.T20.«s130aa–4», "a/3", some 3⟩], quote := "authorized to terminate and recover any grant" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s130aa–4», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s130aa–4», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s130aa–4», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s130aa–4», "b", some 4⟩, rules := [{ kind := .duty, who := "University", what := "return sum of grants plus income to Treasury", cond := ["Secretary terminates grant under subsection (a)"], refs := [⟨UsLaw.Usc.T20.«s130aa–4», "a", some 0⟩], quote := "shall return to the Treasury of the" },
+        { kind := .power, who := "Secretary", what := "direct University to take appropriate remedial measures", quote := "may direct the University to take" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s130aa_5 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s130aa–5»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s130aa–5», "", none⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize appropriations of $2,000,000 for subchapter", amt := "$2,000,000", quote := "authorized to be appropriated $2,000,000" }] }],
+    worded := [none] }
 
 noncomputable def c_s1400 : Coverage :=
   { sec := UsLaw.Usc.T20.«s1400»,
@@ -3705,7 +1768,7 @@ noncomputable def c_s1435 : Coverage :=
       { loc := ⟨UsLaw.Usc.T20.«s1435», "c/2/C", some 43⟩, rules := [{ kind := .duty, who := "statewide system", what := "ensure policy will not affect right to free appropriate public education", cond := ["system includes policy under paragraph (1)"], refs := [⟨UsLaw.Usc.T20.«s1435», "c/1", some 34⟩], quote := "the State policy will not affect" }] },
       { loc := ⟨UsLaw.Usc.T20.«s1435», "c/2/D", some 44⟩, rules := [{ kind := .duty, who := "statewide system", what := "continue all early intervention services in individualized plan pending eligibility determination", cond := ["system includes policy under paragraph (1)"], refs := [⟨UsLaw.Usc.T20.«s1435», "c/1", some 34⟩], quote := "all early intervention services outlined in" }] },
       { loc := ⟨UsLaw.Usc.T20.«s1435», "c/2/E", some 45⟩, rules := [{ kind := .duty, who := "statewide system", what := "obtain informed written parental consent before child reaches 3 years old", cond := ["system includes policy under paragraph (1)"], refs := [⟨UsLaw.Usc.T20.«s1435», "c/1", some 34⟩], quote := "the parents of infants or toddlers" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s1435», "c/2/F", some 46⟩, rules := [{ kind := .effect, who := "requirements under ref", what := "do not apply until 90 days to 9 months before services end", cond := ["system includes policy under paragraph (1)"], refs := [⟨UsLaw.Usc.T20.«s1435», "c/1", some 34⟩], quote := "the requirements under [ref] shall not" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1435», "c/2/F", some 46⟩, rules := [{ kind := .effect, who := "requirements under ref", what := "do not apply until 90 days to 9 months before services end", cond := ["system includes policy under paragraph (1)"], refs := [⟨UsLaw.Usc.T20.«s1435», "c/1", some 34⟩], quote := "the requirements under section 1437(a)(9) of this title shall not" }] },
       { loc := ⟨UsLaw.Usc.T20.«s1435», "c/2/G", some 47⟩, rules := [{ kind := .duty, who := "statewide system", what := "refer for early intervention evaluation children experiencing substantiated family violence trauma", cond := ["system includes policy under paragraph (1)"], refs := [⟨UsLaw.Usc.T20.«s1435», "c/1", some 34⟩], quote := "there will be a referral for" }] },
       { loc := ⟨UsLaw.Usc.T20.«s1435», "c/3", some 48⟩, rules := [{ kind := .duty, who := "State", what := "report number and percentage of eligible children continuing early intervention services", cond := ["system includes policy under paragraph (1)"], refs := [⟨UsLaw.Usc.T20.«s1435», "c/1", some 34⟩], quote := "the State shall submit to the" }] },
       { loc := ⟨UsLaw.Usc.T20.«s1435», "c/4", some 49⟩, rules := [{ kind := .duty, who := "State", what := "describe funds used to ensure continuation option is available", cond := ["system includes policy under paragraph (1)"], refs := [⟨UsLaw.Usc.T20.«s1435», "c/1", some 34⟩, ⟨UsLaw.Usc.T20.«s1435», "c/2/E", some 45⟩], quote := "the policy shall describe the funds" }] },
@@ -3923,17 +1986,1157 @@ noncomputable def c_s1443 : Coverage :=
         { kind := .duty, who := "Secretary", what := "use returned amounts to make grants to States under section", refs := [⟨UsLaw.Usc.T20.«s1443», "e/1", some 23⟩], quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29] }
 
-noncomputable def all : List Coverage := [c_s1161aa_1, c_s1161b, c_s1161c, c_s1161d, c_s1161e, c_s1161f, c_s1161g, c_s1161h, c_s1161i, c_s1161i_1, c_s1161i_2, c_s1161i_3, c_s1161i_4, c_s1161i_5, c_s1161i_6, c_s1161i_7, c_s1161j, c_s1161k, c_s1161l, c_s1161l_1, c_s1161l_2, c_s1161l_3, c_s1161l_4, c_s1161l_5, c_s1161l_6, c_s1161m, c_s1161n, c_s1161n_1, c_s1161n_2, c_s1161n_3, c_s1161n_4, c_s1161o, c_s1161p, c_s1161q, c_s1161r, c_s1161s, c_s1161t, c_s1161u, c_s1161v, c_s1161w, c_s1161x, c_s1161y, c_s1161z, c_s1221, c_s1221_1, c_s1221_2, c_s1221e_1d, c_s1221e_3, c_s1221e_4, c_s1221j, c_s1223, c_s1225, c_s1226a, c_s1226a_1, c_s1226b, c_s1226c, c_s1226c_1, c_s1228a, c_s1228b, c_s1228c, c_s1231, c_s1231a, c_s1231b_2, c_s1231c, c_s1231d, c_s1231e, c_s1231g, c_s1232, c_s1232a, c_s1232b, c_s1232c, c_s1232d, c_s1232e, c_s1232f, c_s1232g, c_s1232h, c_s1232i, c_s1232j, c_s1234, c_s1234a, c_s1234b, c_s1234c, c_s1234d, c_s1234e, c_s1234f, c_s1234g, c_s1234h, c_s1234i, c_s1400, c_s1401, c_s1402, c_s1403, c_s1404, c_s1405, c_s1406, c_s1407, c_s1408, c_s1409, c_s1411, c_s1412, c_s1413, c_s1414, c_s1415, c_s1416, c_s1417, c_s1418, c_s1419, c_s1431, c_s1432, c_s1433, c_s1434, c_s1435, c_s1436, c_s1437, c_s1438, c_s1439, c_s1440, c_s1441, c_s1442, c_s1443]
+noncomputable def c_s1444 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s1444»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s1444», "", none⟩, rules := [{ kind := .appropriation, who := "Congress", what := "such sums as necessary for carrying out subchapter", when := "fiscal years 2005 through 2010", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s1450 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s1450»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s1450», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1450», "1", some 0⟩, rules := [{ kind := .purpose, who := "Congress", what := "federal government has ongoing obligation to support disability activities", quote := "Federal Government has an ongoing obligation" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1450», "2", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "systemic change requires involvement of States, LEAs, and stakeholders", quote := "Systemic change benefiting all students, including" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1450», "3", some 2⟩, rules := [{ kind := .purpose, who := "Congress", what := "SEAs and partners best positioned to improve disability education", quote := "State educational agencies, in partnership with" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1450», "4", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1450», "4/A", some 4⟩, rules := [{ kind := .purpose, who := "Congress", what := "effective system should maintain high standards and clear goals", quote := "maintain high academic achievement standards and" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1450», "4/B", some 5⟩, rules := [{ kind := .purpose, who := "Congress", what := "effective system should define results in objective measurable terms", quote := "clearly define, in objective, measurable terms," }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1450», "4/C", some 6⟩, rules := [{ kind := .purpose, who := "Congress", what := "effective system should promote transition services and coordinate services", quote := "promote transition services and coordinate State" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1450», "5", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1450», "5/A", some 8⟩, rules := [{ kind := .purpose, who := "Congress", what := "adequate qualified personnel is critical to serve children effectively", quote := "to serve effectively children with disabilities;" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1450», "5/B", some 9⟩, rules := [{ kind := .purpose, who := "Congress", what := "adequate qualified personnel critical for administration and direct services", quote := "to assume leadership positions in administration" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1450», "5/C", some 10⟩, rules := [{ kind := .purpose, who := "Congress", what := "adequate qualified personnel critical to provide teacher training", quote := "to provide teacher training; and" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1450», "5/D", some 11⟩, rules := [{ kind := .purpose, who := "Congress", what := "adequate qualified personnel critical to conduct research", quote := "to conduct high quality research to" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1450», "6", some 12⟩, rules := [{ kind := .purpose, who := "Congress", what := "comprehensive professional development programs are essential", quote := "High quality, comprehensive professional development programs" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1450», "7", some 13⟩, rules := [{ kind := .purpose, who := "Congress", what := "professional development models should be scientifically based", quote := "Models of professional development should be" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1450», "8", some 14⟩, rules := [{ kind := .purpose, who := "Congress", what := "continued research support is essential for teaching practices", quote := "Continued support is essential for the" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1450», "9", some 15⟩, rules := [{ kind := .purpose, who := "Congress", what := "training, technical assistance, and dissemination activities are necessary", quote := "Training, technical assistance, support, and dissemination" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1450», "10", some 16⟩, rules := [{ kind := .purpose, who := "Congress", what := "stakeholders need technical assistance and information timely and accessibly", quote := "Parents, teachers, administrators, and related services" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1450», "11", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1450», "11/A", some 18⟩, rules := [{ kind := .purpose, who := "Congress", what := "parent training creates and preserves constructive relationships with schools", quote := "playing a vital role in creating" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1450», "11/B", some 19⟩, rules := [{ kind := .purpose, who := "Congress", what := "parent training ensures parent involvement in planning and decisions", quote := "ensuring the involvement of parents in" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1450», "11/C", some 20⟩, rules := [{ kind := .purpose, who := "Congress", what := "parent training achieves high quality results for children", quote := "achieving high quality early intervention, educational," }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1450», "11/D", some 21⟩, rules := [{ kind := .purpose, who := "Congress", what := "parent training provides parents information on rights and protections", quote := "providing such parents information on their" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1450», "11/E", some 22⟩, rules := [{ kind := .purpose, who := "Congress", what := "parent training assists parents in developing participation skills", quote := "assisting such parents in the development" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1450», "11/F", some 23⟩, rules := [{ kind := .purpose, who := "Congress", what := "parent training supports parents as participants within partnerships", quote := "supporting the roles of such parents" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1450», "11/G", some 24⟩, rules := [{ kind := .purpose, who := "Congress", what := "parent training supports parents facing economic, cultural, linguistic barriers", quote := "supporting such parents who may have" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1450», "12", some 25⟩, rules := [{ kind := .purpose, who := "Congress", what := "support needed to improve and integrate technological resources", quote := "Support is needed to improve technological" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
+
+noncomputable def c_s1451 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s1451»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s1451», "a", some 0⟩, rules := [{ kind := .purpose, who := "Congress", what := "assist SEAs in reforming personnel preparation and professional development systems", quote := "The purpose of this part is" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1451», "b", some 1⟩, rules := [{ kind := .definition, who := "personnel", what := "special and regular teachers, principals, administrators, paraprofessionals, related/early personnel", exc := ["particular category of personnel is identified"], quote := "the term “personnel” means special education" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1451», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1451», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "award competitive grants to SEAs to carry out State plans", cond := ["remaining appropriation under [ref] is less than $100,000,000"], exc := ["subsection (d) applies"], refs := [⟨UsLaw.Usc.T20.«s1451», "c/1", some 3⟩, ⟨UsLaw.Usc.T20.«s1451», "c/1", some 3⟩, ⟨UsLaw.Usc.T20.«s1451», "d", some 18⟩, ⟨UsLaw.Usc.T20.«s1451», "e", some 27⟩], quote := "the Secretary shall award grants, on" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1451», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1451», "c/2/A", some 5⟩, rules := [{ kind := .power, who := "Secretary", what := "give priority to SEAs in States with greatest personnel shortages", refs := [⟨UsLaw.Usc.T20.«s1451», "c/1", some 3⟩], quote := "are in States with the greatest" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1451», "c/2/B", some 6⟩, rules := [{ kind := .power, who := "Secretary", what := "give priority to SEAs demonstrating greatest difficulty meeting requirements", refs := [⟨UsLaw.Usc.T20.«s1451», "c/1", some 3⟩], quote := "demonstrate the greatest difficulty meeting the" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1451», "c/3", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1451», "c/3/A", some 8⟩, rules := [{ kind := .duty, who := "Secretary", what := "award competitive grant between $500,000 and $4,000,000 per fiscal year", amt := "$500,000 to $4,000,000", scope := "50 States, DC, Puerto Rico", refs := [⟨UsLaw.Usc.T20.«s1451», "c/1", some 3⟩], quote := "not less than $500,000, nor" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1451», "c/3/B", some 9⟩, rules := [{ kind := .duty, who := "Secretary", what := "award competitive grant of not less than $80,000 per year", amt := ">= $80,000", scope := "outlying area", refs := [⟨UsLaw.Usc.T20.«s1451», "c/1", some 3⟩], quote := "not less than $80,000 in" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1451», "c/4", some 10⟩, rules := [{ kind := .power, who := "Secretary", what := "increase grant amounts under paragraph (3) to account for inflation", refs := [⟨UsLaw.Usc.T20.«s1451», "c/3", some 7⟩], quote := "may increase the amounts of grants" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1451», "c/5", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1451», "c/5/A", some 12⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider available funds amount when determining grant amount", refs := [⟨UsLaw.Usc.T20.«s1451», "c/1", some 3⟩], quote := "the amount of funds available for" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1451», "c/5/B", some 13⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider relative population when determining grant amount", refs := [⟨UsLaw.Usc.T20.«s1451», "c/1", some 3⟩], quote := "the relative population of the State" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1451», "c/5/C", some 14⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider proposed activity types when determining grant amount", refs := [⟨UsLaw.Usc.T20.«s1451», "c/1", some 3⟩], quote := "the types of activities proposed by" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1451», "c/5/D", some 15⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider proposed activities alignment with [ref] when determining amount", refs := [⟨UsLaw.Usc.T20.«s1451», "c/1", some 3⟩], quote := "the alignment of proposed activities with" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1451», "c/5/E", some 16⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider proposed activities alignment with specified ESEA plans and applications", refs := [⟨UsLaw.Usc.T20.«s1451», "c/1", some 3⟩, ⟨UsLaw.Usc.T20.«s6311», "", none⟩, ⟨UsLaw.Usc.T20.«s6611», "d", some 78⟩], quote := "the alignment of proposed activities with the" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1451», "c/5/F", some 17⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider use of scientifically based research activities when determining amount", refs := [⟨UsLaw.Usc.T20.«s1451», "c/1", some 3⟩], quote := "the use, as appropriate, of scientifically" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1451», "d", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1451», "d/1", some 19⟩, rules := [{ kind := .duty, who := "Secretary", what := "allot formula grant to each eligible SEA proportional to [ref] funds", exc := ["paragraph (2) or (3) applies"], when := "remaining appropriation under [ref] >= $100,000,000", refs := [⟨UsLaw.Usc.T20.«s1451», "d/2", some 20⟩, ⟨UsLaw.Usc.T20.«s1451», "d/3", some 23⟩, ⟨UsLaw.Usc.T20.«s1451», "e", some 27⟩], quote := "the Secretary shall allot to each" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1451», "d/2", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1451», "d/2/A", some 21⟩, rules := [{ kind := .duty, who := "Secretary", what := "allot to competitive multi-year grantee not less than award document amount", cond := ["multi-year grant period has not expired"], refs := [⟨UsLaw.Usc.T20.«s1451», "c", some 2⟩, ⟨UsLaw.Usc.T20.«s1451», "d", some 18⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1451», "d/2/B", some 22⟩, rules := [{ kind := .duty, who := "State educational agency", what := "use minimum amount for competitive award document activities", exc := ["Secretary approves request to spend on other activities"], refs := [⟨UsLaw.Usc.T20.«s1451», "d/2/A", some 21⟩], quote := "shall use the minimum amount described" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1451», "d/3", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1451», "d/3/A", some 24⟩, rules := [{ kind := .effect, who := "allotment under subsection (d)", what := "minimum is greater of $500,000 or 0.5 percent of funds", scope := "50 States, DC, Puerto Rico", refs := [⟨UsLaw.Usc.T20.«s1451», "d", some 18⟩], quote := "the greater of $500,000 or" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1451», "d/3/B", some 25⟩, rules := [{ kind := .effect, who := "allotment under subsection (d)", what := "minimum is $80,000", amt := "$80,000", scope := "outlying area", refs := [⟨UsLaw.Usc.T20.«s1451», "d", some 18⟩], quote := "$80,000, in the case of" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1451», "d/4", some 26⟩, rules := [{ kind := .duty, who := "State educational agency", what := "undertake activities directly benefiting local educational agencies", refs := [⟨UsLaw.Usc.T20.«s1451», "d/1", some 19⟩], quote := "shall, through grants, contracts, or cooperative" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1451», "e", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1451», "e/1", some 28⟩, rules := [{ kind := .duty, who := "Secretary", what := "reserve necessary funds to make continuation awards to requesting SEAs", quote := "the Secretary shall reserve the amount" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1451», "e/2", some 29⟩, rules := [{ kind := .prohibition, who := "State educational agency receiving continuation award", what := "receive any other award under this part for that fiscal year", refs := [⟨UsLaw.Usc.T20.«s1451», "e/1", some 28⟩], quote := "may not receive any other award" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29] }
+
+noncomputable def c_s1452 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s1452»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s1452», "a", some 0⟩, rules := [{ kind := .permission, who := "State educational agency", what := "apply for grant under this part for 1 to 5 years", quote := "may apply for a grant under" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1452», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1452», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1452», "b/1/A", some 3⟩, rules := [{ kind := .duty, who := "State educational agency", what := "establish partnership including not less than 1 institution of higher education", quote := "not less than 1 institution of" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1452», "b/1/B", some 4⟩, rules := [{ kind := .duty, who := "State educational agency", what := "establish partnership including State agencies for subchapter III, early/child/vocational programs", quote := "the State agencies responsible for administering" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1452», "b/2", some 5⟩, rules := [{ kind := .permission, who := "State educational agency", what := "partner with listed persons and organizations concerned with disability education", refs := [⟨UsLaw.Usc.T20.«s1452», "b/2/A", some 6⟩, ⟨UsLaw.Usc.T20.«s1452», "b/2/B", some 7⟩, ⟨UsLaw.Usc.T20.«s1452», "b/2/C", some 8⟩, ⟨UsLaw.Usc.T20.«s1452», "b/2/D", some 9⟩, ⟨UsLaw.Usc.T20.«s1452», "b/2/E", some 10⟩, ⟨UsLaw.Usc.T20.«s1452», "b/2/F", some 11⟩, ⟨UsLaw.Usc.T20.«s1452», "b/2/G", some 12⟩, ⟨UsLaw.Usc.T20.«s1452», "b/2/H", some 13⟩, ⟨UsLaw.Usc.T20.«s1452», "b/2/I", some 14⟩, ⟨UsLaw.Usc.T20.«s1452», "b/2/J", some 15⟩, ⟨UsLaw.Usc.T20.«s1452», "b/2/K", some 16⟩, ⟨UsLaw.Usc.T20.«s1452», "b/2/L", some 17⟩, ⟨UsLaw.Usc.T20.«s1452», "b/2/M", some 18⟩, ⟨UsLaw.Usc.T20.«s1452», "b/2/N", some 19⟩], quote := "shall work in partnership with other" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1452», "b/2/A", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1452», "b/2/B", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1452», "b/2/C", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1452», "b/2/D", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1452», "b/2/E", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1452», "b/2/F", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1452», "b/2/G", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1452», "b/2/H", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1452», "b/2/I", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1452», "b/2/J", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1452», "b/2/K", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1452», "b/2/L", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1452», "b/2/M", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1452», "b/2/N", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1452», "b/3", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1452», "b/3/A", some 21⟩, rules := [{ kind := .duty, who := "State educational agency", what := "include teacher preparation and certification authority as partner", cond := ["State law assigns teacher preparation/certification elsewhere"], refs := [⟨UsLaw.Usc.T20.«s1452», "b", some 1⟩], quote := "include that individual, entity, or agency" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1452», "b/3/B", some 22⟩, rules := [{ kind := .duty, who := "State educational agency", what := "ensure partner carries out assigned activities within partner's jurisdiction", cond := ["State law assigns teacher preparation/certification elsewhere"], refs := [⟨UsLaw.Usc.T20.«s1452», "b/3/A", some 21⟩], quote := "ensure that any activities the State" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
+
+noncomputable def c_s1453 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s1453»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s1453», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1453», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "State educational agency", what := "submit application as required by Secretary", quote := "shall submit to the Secretary an" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1453», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1453», "a/2/A", some 3⟩, rules := [{ kind := .duty, who := "State educational agency", what := "include plan designed to meet specified statutory requirements", refs := [⟨UsLaw.Usc.T20.«s1435», "a/8", some 8⟩, ⟨UsLaw.Usc.T20.«s1435», "a/9", some 16⟩], quote := "is designed to enable the State" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1453», "a/2/B", some 4⟩, rules := [{ kind := .duty, who := "State educational agency", what := "include plan based on needs assessment identifying critical personnel improvement areas", refs := [⟨UsLaw.Usc.T20.«s1453», "a/2/B/i", some 5⟩, ⟨UsLaw.Usc.T20.«s1453», "a/2/B/ii", some 6⟩], quote := "is based on an assessment of" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1453», "a/2/B/i", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1453», "a/2/B/ii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1453», "a/2/C", some 7⟩, rules := [{ kind := .duty, who := "State educational agency", what := "include plan integrated and aligned with ESEA, Rehabilitation, and HEA plans", quote := "is integrated and aligned, to the" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1453», "a/3", some 8⟩, rules := [{ kind := .duty, who := "State educational agency", what := "include assurance to carry out strategies described in subsection (b)(4)", refs := [⟨UsLaw.Usc.T20.«s1453», "b/4", some 15⟩], quote := "contain an assurance that the State" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1453», "b", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1453», "b/1", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1453», "b/1/A", some 11⟩, rules := [{ kind := .duty, who := "State educational agency", what := "describe partnership agreement specifying nature, extent, and member roles", quote := "the nature and extent of the" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1453», "b/1/B", some 12⟩, rules := [{ kind := .duty, who := "State educational agency", what := "describe how agency will work with other persons and organizations", quote := "how the State educational agency will" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1453», "b/2", some 13⟩, rules := [{ kind := .duty, who := "State educational agency", what := "describe coordination of strategies with other public and private resources", refs := [⟨UsLaw.Usc.T20.«s1453», "b/4", some 15⟩], quote := "describe how the strategies and activities" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1453», "b/3", some 14⟩, rules := [{ kind := .duty, who := "State educational agency", what := "describe alignment with ESEA sections 1111 and 2101(d) plans and applications", refs := [⟨UsLaw.Usc.T20.«s6611», "d", some 78⟩], quote := "describe how the State educational agency" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1453», "b/4", some 15⟩, rules := [{ kind := .duty, who := "State educational agency", what := "describe strategies to address identified professional development and personnel needs", refs := [⟨UsLaw.Usc.T20.«s1453», "a/2", some 2⟩, ⟨UsLaw.Usc.T20.«s1453», "b/4/A", some 16⟩, ⟨UsLaw.Usc.T20.«s1453», "b/4/B", some 17⟩], quote := "describe those strategies the State educational" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1453», "b/4/A", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1453», "b/4/B", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1453», "b/5", some 18⟩, rules := [{ kind := .duty, who := "State educational agency", what := "provide assurance of technical assistance to local educational agencies", quote := "provide an assurance that the State educational agency will provide technical assistance to local" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1453», "b/6", some 19⟩, rules := [{ kind := .duty, who := "State educational agency", what := "provide assurance of technical assistance to infant and toddler service entities", quote := "provide an assurance that the State educational agency will provide technical assistance to entities" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1453», "b/7", some 20⟩, rules := [{ kind := .duty, who := "State educational agency", what := "describe recruitment and retention of qualified teachers and personnel in need areas", quote := "describe how the State educational agency will recruit and retain" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1453», "b/8", some 21⟩, rules := [{ kind := .duty, who := "State educational agency", what := "describe steps ensuring poor and minority children not taught by unqualified teachers", quote := "describe the steps the State educational" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1453», "b/9", some 22⟩, rules := [{ kind := .duty, who := "State educational agency", what := "describe regular assessment of strategy effectiveness in meeting performance goals", quote := "describe how the State educational agency will assess, on a regular" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1453», "c", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1453», "c/1", some 24⟩, rules := [{ kind := .duty, who := "Secretary", what := "use expert panel to evaluate grant applications under [ref]", quote := "The Secretary shall use a panel" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1453», "c/2", some 25⟩, rules := [{ kind := .duty, who := "Secretary", what := "compose panel with majority non-Federal employees", refs := [⟨UsLaw.Usc.T20.«s1453», "c/1", some 24⟩], quote := "A majority of a panel described" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1453», "c/3", some 26⟩, rules := [{ kind := .power, who := "Secretary", what := "pay fees and expenses of non-Federal panel members from available funds", refs := [⟨UsLaw.Usc.T20.«s1453», "c/1", some 24⟩], quote := "The Secretary may use available funds" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1453», "d", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1453», "d/1", some 28⟩, rules := [{ kind := .duty, who := "State educational agency", what := "submit annual report describing progress in implementing plan", refs := [⟨UsLaw.Usc.T20.«s1453», "d", some 27⟩], quote := "describe the progress of the State" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1453», "d/2", some 29⟩, rules := [{ kind := .duty, who := "State educational agency", what := "submit annual report analyzing effectiveness of activities and strategies", refs := [⟨UsLaw.Usc.T20.«s1453», "d", some 27⟩], quote := "analyze the effectiveness of the State" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1453», "d/3", some 30⟩, rules := [{ kind := .duty, who := "State educational agency", what := "submit annual report identifying changes in strategies to improve performance", refs := [⟨UsLaw.Usc.T20.«s1453», "b/4", some 15⟩, ⟨UsLaw.Usc.T20.«s1453», "d", some 27⟩], quote := "identify changes in the strategies used" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30] }
+
+noncomputable def c_s1454 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s1454»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s1454», "a", some 0⟩, rules := [{ kind := .duty, who := "State educational agency receiving grant", what := "use grant funds for professional development activities under State plan", refs := [⟨UsLaw.Usc.T20.«s1454», "a/1", some 1⟩, ⟨UsLaw.Usc.T20.«s1454», "a/2", some 5⟩, ⟨UsLaw.Usc.T20.«s1454», "a/3", some 9⟩, ⟨UsLaw.Usc.T20.«s1454», "a/4", some 28⟩, ⟨UsLaw.Usc.T20.«s1454», "a/5", some 32⟩, ⟨UsLaw.Usc.T20.«s1454», "a/6", some 35⟩], quote := "shall use the grant funds to support" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1454», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1454», "a/1/A", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1454», "a/1/B", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1454», "a/1/C", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1454», "a/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1454», "a/2/A", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1454», "a/2/B", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1454», "a/2/C", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1454», "a/3", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1454», "a/3/A", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1454», "a/3/A/i", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1454», "a/3/A/ii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1454», "a/3/B", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1454», "a/3/B/i", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1454», "a/3/B/ii", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1454», "a/3/B/iii", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1454», "a/3/B/iii/I", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1454», "a/3/B/iii/II", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1454», "a/3/B/iii/III", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1454», "a/3/B/iii/IV", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1454», "a/3/B/iii/V", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1454», "a/3/B/iii/VI", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1454», "a/3/B/iv", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1454», "a/3/B/v", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1454», "a/3/B/vi", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1454», "a/3/C", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1454», "a/3/D", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1454», "a/4", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1454», "a/4/A", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1454», "a/4/B", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1454», "a/4/C", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1454», "a/5", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1454», "a/5/A", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1454», "a/5/B", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1454», "a/6", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1454», "a/6/A", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1454», "a/6/B", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1454», "a/6/C", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1454», "b", some 39⟩, rules := [{ kind := .duty, who := "State educational agency receiving grant", what := "use grant funds for other activities under State plan", refs := [⟨UsLaw.Usc.T20.«s1454», "b/1", some 40⟩, ⟨UsLaw.Usc.T20.«s1454», "b/2", some 46⟩, ⟨UsLaw.Usc.T20.«s1454», "b/3", some 47⟩, ⟨UsLaw.Usc.T20.«s1454», "b/4", some 48⟩, ⟨UsLaw.Usc.T20.«s1454», "b/5", some 49⟩, ⟨UsLaw.Usc.T20.«s1454», "b/6", some 50⟩, ⟨UsLaw.Usc.T20.«s1454», "b/7", some 51⟩, ⟨UsLaw.Usc.T20.«s1454», "b/8", some 52⟩, ⟨UsLaw.Usc.T20.«s1454», "b/9", some 53⟩, ⟨UsLaw.Usc.T20.«s1454», "b/10", some 54⟩], quote := "shall use the grant funds to support" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1454», "b/1", some 40⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1454», "b/1/A", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1454», "b/1/A/i", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1454», "b/1/A/ii", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1454», "b/1/B", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1454», "b/1/C", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1454», "b/2", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1454», "b/3", some 47⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1454», "b/4", some 48⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1454», "b/5", some 49⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1454», "b/6", some 50⟩, rules := [{ kind := .prohibition, who := "person developing reciprocity agreement", what := "agree to weaken State teaching certification or licensing requirements", quote := "no reciprocity agreement developed under this" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1454», "b/7", some 51⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1454», "b/8", some 52⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1454», "b/9", some 53⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1454», "b/10", some 54⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1454», "c", some 55⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1454», "c/1", some 56⟩, rules := [{ kind := .duty, who := "State educational agency receiving grant", what := "award contracts or subgrants to specified entities to execute plan", quote := "shall award contracts or subgrants to" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1454», "c/2", some 57⟩, rules := [{ kind := .permission, who := "State educational agency receiving grant", what := "award contracts and subgrants to other entities to execute plan", quote := "may award contracts and subgrants to" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1454», "d", some 58⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1454», "d/1", some 59⟩, rules := [{ kind := .duty, who := "State educational agency receiving grant", what := "use at least 90 percent of grant funds under subsection (a)", amt := ">= 90%", refs := [⟨UsLaw.Usc.T20.«s1454», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1454», "d/2", some 60⟩, rules := [{ kind := .duty, who := "State educational agency receiving grant", what := "use at most 10 percent of grant funds under subsection (b)", amt := "<= 10%", refs := [⟨UsLaw.Usc.T20.«s1454», "b", some 39⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1454», "e", some 61⟩, rules := [{ kind := .exemption, who := "funds received under this part", what := "exempt from grant consolidation provisions for outlying areas", quote := "shall not apply to funds received" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61] }
+
+noncomputable def c_s1455 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s1455»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s1455», "", none⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize appropriations to carry out this part", when := "fiscal years 2005 through 2010", quote := "authorized to be appropriated to carry" }] }],
+    worded := [none] }
+
+noncomputable def c_s1461 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s1461»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s1461», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1461», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "provide Federal funding to improve results for children with disabilities", quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1461», "a/2", some 2⟩, rules := [{ kind := .purpose, who := "Congress", what := "assist State and local educational agencies in improving education systems", quote := "assist State educational agencies and local" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1461», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1461», "b/1", some 4⟩, rules := [{ kind := .definition, who := "eligible entity", what := "specified public, private, tribal, or designated for-profit entity", refs := [⟨UsLaw.Usc.T20.«s1461», "b/1/A", some 5⟩, ⟨UsLaw.Usc.T20.«s1461», "b/1/B", some 6⟩, ⟨UsLaw.Usc.T20.«s1461», "b/1/C", some 7⟩, ⟨UsLaw.Usc.T20.«s1461», "b/1/D", some 8⟩, ⟨UsLaw.Usc.T20.«s1461», "b/1/E", some 9⟩, ⟨UsLaw.Usc.T20.«s1461», "b/1/F", some 10⟩, ⟨UsLaw.Usc.T20.«s1461», "b/1/G", some 11⟩, ⟨UsLaw.Usc.T20.«s1461», "b/1/H", some 12⟩, ⟨UsLaw.Usc.T20.«s1461», "b/1/I", some 13⟩], quote := "the term “eligible entity” means" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1461», "b/1/A", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1461», "b/1/B", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1461», "b/1/C", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1461», "b/1/D", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1461», "b/1/E", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1461», "b/1/F", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1461», "b/1/G", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1461», "b/1/H", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1461», "b/1/I", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1461», "b/2", some 14⟩, rules := [{ kind := .power, who := "Secretary", what := "limit eligible entities to 1 or more specified categories", refs := [⟨UsLaw.Usc.T20.«s1461», "b/1", some 4⟩], quote := "Secretary may limit which eligible entities" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s1462 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s1462»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "award grants, contracts, or cooperative agreements to eligible entities", refs := [⟨UsLaw.Usc.T20.«s1462», "a/1", some 1⟩, ⟨UsLaw.Usc.T20.«s1462», "a/2", some 2⟩, ⟨UsLaw.Usc.T20.«s1462», "a/3", some 3⟩, ⟨UsLaw.Usc.T20.«s1462», "a/4", some 4⟩, ⟨UsLaw.Usc.T20.«s1462», "a/5", some 5⟩, ⟨UsLaw.Usc.T20.«s1462», "a/6", some 6⟩, ⟨UsLaw.Usc.T20.«s1462», "a/7", some 11⟩], quote := "shall award grants to, or enter into" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "a/6/A", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "a/6/B", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "a/6/C", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "a/6/D", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "a/7", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "a/7/A", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "a/7/B", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "a/7/C", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "a/7/D", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "a/7/E", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "a/7/F", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "a/7/G", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "b", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "b/1", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "b/1/A", some 21⟩, rules := [{ kind := .duty, who := "Secretary", what := "support personnel development activities", refs := [⟨UsLaw.Usc.T20.«s1462», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "b/1/B", some 22⟩, rules := [{ kind := .duty, who := "Secretary", what := "support enhanced support activities for beginning special educators", refs := [⟨UsLaw.Usc.T20.«s1462», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "b/2", some 23⟩, rules := [{ kind := .duty, who := "Secretary", what := "support at least 1 specified personnel development activity", refs := [⟨UsLaw.Usc.T20.«s1462», "b/1/A", some 21⟩, ⟨UsLaw.Usc.T20.«s1462», "b/2/A", some 24⟩, ⟨UsLaw.Usc.T20.«s1462», "b/2/B", some 33⟩, ⟨UsLaw.Usc.T20.«s1462», "b/2/C", some 34⟩, ⟨UsLaw.Usc.T20.«s1462», "b/2/D", some 35⟩, ⟨UsLaw.Usc.T20.«s1462», "b/2/E", some 36⟩, ⟨UsLaw.Usc.T20.«s1462», "b/2/F", some 37⟩, ⟨UsLaw.Usc.T20.«s1462», "b/2/G", some 38⟩, ⟨UsLaw.Usc.T20.«s1462», "b/2/H", some 39⟩], quote := "shall support not less than 1" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "b/2/A", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "b/2/A/i", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "b/2/A/ii", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "b/2/A/iii", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "b/2/A/iv", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "b/2/A/v", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "b/2/A/vi", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "b/2/A/vii", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "b/2/A/viii", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "b/2/B", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "b/2/C", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "b/2/D", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "b/2/E", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "b/2/F", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "b/2/G", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "b/2/H", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "b/3", some 40⟩, rules := [{ kind := .duty, who := "Secretary", what := "support at least 1 specified beginning educator activity", refs := [⟨UsLaw.Usc.T20.«s1462», "b/1/B", some 22⟩, ⟨UsLaw.Usc.T20.«s1462», "b/3/A", some 41⟩, ⟨UsLaw.Usc.T20.«s1462», "b/3/B", some 42⟩], quote := "shall support not less than 1" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "b/3/A", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "b/3/B", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "b/3/B/i", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "b/3/B/i/I", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "b/3/B/i/II", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "b/3/B/i/III", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "b/3/B/ii", some 47⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "b/3/B/iii", some 48⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "b/3/B/iii/I", some 49⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "b/3/B/iii/II", some 50⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "c", some 51⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "c/1", some 52⟩, rules := [{ kind := .duty, who := "Secretary", what := "support activities that benefit children with low incidence disabilities", refs := [⟨UsLaw.Usc.T20.«s1462», "a", some 0⟩], quote := "shall support activities, consistent with the" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "c/2", some 53⟩, rules := [{ kind := .permission, who := "eligible entity", what := "carry out authorized low incidence disability activities", refs := [⟨UsLaw.Usc.T20.«s1462», "c/2/A", some 54⟩, ⟨UsLaw.Usc.T20.«s1462», "c/2/B", some 57⟩, ⟨UsLaw.Usc.T20.«s1462», "c/2/C", some 58⟩, ⟨UsLaw.Usc.T20.«s1462», "c/2/D", some 61⟩, ⟨UsLaw.Usc.T20.«s1462», "c/2/E", some 62⟩, ⟨UsLaw.Usc.T20.«s1462», "c/2/F", some 63⟩, ⟨UsLaw.Usc.T20.«s1462», "c/2/G", some 64⟩], quote := "Activities that may be carried out" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "c/2/A", some 54⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "c/2/A/i", some 55⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "c/2/A/ii", some 56⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "c/2/B", some 57⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "c/2/C", some 58⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "c/2/C/i", some 59⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "c/2/C/ii", some 60⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "c/2/D", some 61⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "c/2/E", some 62⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "c/2/F", some 63⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "c/2/G", some 64⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "c/3", some 65⟩, rules := [{ kind := .definition, who := "low incidence disability", what := "visual, hearing, or significant cognitive impairment, or specialized-personnel impairment", refs := [⟨UsLaw.Usc.T20.«s1462», "c/3/A", some 66⟩, ⟨UsLaw.Usc.T20.«s1462», "c/3/B", some 67⟩, ⟨UsLaw.Usc.T20.«s1462», "c/3/C", some 68⟩], quote := "the term “low incidence disability” means" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "c/3/A", some 66⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "c/3/B", some 67⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "c/3/C", some 68⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "c/4", some 69⟩, rules := [{ kind := .power, who := "Secretary", what := "give preference to specified eligible entities", refs := [⟨UsLaw.Usc.T20.«s1462», "c/4/A", some 70⟩, ⟨UsLaw.Usc.T20.«s1462», "c/4/B", some 71⟩], quote := "may give preference to eligible entities" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "c/4/A", some 70⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "c/4/B", some 71⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "c/5", some 72⟩, rules := [{ kind := .duty, who := "Secretary", what := "ensure recipients prepare individuals to provide services in Braille", quote := "shall ensure that all recipients of" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "d", some 73⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "d/1", some 74⟩, rules := [{ kind := .duty, who := "Secretary", what := "support leadership preparation activities consistent with subsection (a)", refs := [⟨UsLaw.Usc.T20.«s1462», "a", some 0⟩], quote := "shall support leadership preparation activities that" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "d/2", some 75⟩, rules := [{ kind := .permission, who := "eligible entity", what := "carry out authorized leadership preparation activities", refs := [⟨UsLaw.Usc.T20.«s1462», "d/2/A", some 76⟩, ⟨UsLaw.Usc.T20.«s1462», "d/2/B", some 77⟩], quote := "Activities that may be carried out" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "d/2/A", some 76⟩, rules := [{ kind := .permission, who := "recipient", what := "prepare leadership personnel at graduate through postdoctoral levels", scope := "/us/usc/t20/s1462/d", quote := "Preparing personnel at the graduate, doctoral" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "d/2/B", some 77⟩, rules := [{ kind := .permission, who := "recipient", what := "provide interdisciplinary training for various leadership personnel", scope := "/us/usc/t20/s1462/d", quote := "Providing interdisciplinary training for various types" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "e", some 78⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "e/1", some 79⟩, rules := [{ kind := .procedure, who := "eligible entity", what := "submit application to Secretary at required time and manner", quote := "shall submit an application to the Secretary" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "e/2", some 80⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "e/2/A", some 81⟩, rules := [{ kind := .duty, who := "applicant", what := "include information demonstrating activities address identified State needs", refs := [⟨UsLaw.Usc.T20.«s1462», "b", some 19⟩, ⟨UsLaw.Usc.T20.«s1462», "c", some 51⟩, ⟨UsLaw.Usc.T20.«s1462», "d", some 73⟩], quote := "shall include information demonstrating to the" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "e/2/B", some 82⟩, rules := [{ kind := .duty, who := "applicant", what := "include information demonstrating cooperation with SEAs or LEAs", exc := ["applicant is an LEA or SEA"], quote := "shall include in the eligible entity’s" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "e/3", some 83⟩, rules := [{ kind := .power, who := "Secretary", what := "require applications to provide assurances of State acceptance", quote := "may require eligible entities to provide" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "f", some 84⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "f/1", some 85⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider impact of proposed project in meeting identified personnel need", quote := "shall consider the impact of the" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "f/2", some 86⟩, rules := [{ kind := .duty, who := "Secretary", what := "make awards only to entities meeting State and professional qualifications", cond := ["purpose is assisting personnel in obtaining degrees"], quote := "shall make grants and enter into contracts" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "f/3", some 87⟩, rules := [{ kind := .power, who := "Secretary", what := "give preference to specified institutions of higher education", refs := [⟨UsLaw.Usc.T20.«s1462», "f/3/A", some 88⟩, ⟨UsLaw.Usc.T20.«s1462», "f/3/B", some 89⟩, ⟨UsLaw.Usc.T20.«s1462», "f/3/C", some 90⟩], quote := "may give preference to eligible entities" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "f/3/A", some 88⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "f/3/B", some 89⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "f/3/C", some 90⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "g", some 91⟩, rules := [{ kind := .power, who := "Secretary", what := "include funds for scholarships, stipends, and allowances", refs := [⟨UsLaw.Usc.T20.«s1462», "b", some 19⟩, ⟨UsLaw.Usc.T20.«s1462», "c", some 51⟩, ⟨UsLaw.Usc.T20.«s1462», "d", some 73⟩], quote := "may include funds for scholarships, with" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "h", some 92⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "h/1", some 93⟩, rules := [{ kind := .duty, who := "applicant", what := "include assurance that scholarship recipients agree to service or repayment", refs := [⟨UsLaw.Usc.T20.«s1462», "b", some 19⟩, ⟨UsLaw.Usc.T20.«s1462», "c", some 51⟩, ⟨UsLaw.Usc.T20.«s1462», "d", some 73⟩], quote := "Each application for assistance under subsections" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "h/2", some 94⟩, rules := [{ kind := .power, who := "Secretary", what := "reduce or waive service obligation requirement", cond := ["service obligation is deterrent to recruitment"], refs := [⟨UsLaw.Usc.T20.«s1462», "h/1", some 93⟩], quote := "may reduce or waive the service" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "h/3", some 95⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "h/3/A", some 96⟩, rules := [{ kind := .duty, who := "Secretary", what := "ensure individuals comply with service obligation requirements", refs := [⟨UsLaw.Usc.T20.«s1462», "h/1", some 93⟩], quote := "shall ensure that individuals described in" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "h/3/B", some 97⟩, rules := [{ kind := .power, who := "Secretary", what := "use up to 0.5 percent of appropriated funds", amt := "<= 0.5%", refs := [⟨UsLaw.Usc.T20.«s1462», "h/3/A", some 96⟩, ⟨UsLaw.Usc.T20.«s1462», "i", some 98⟩], quote := "may use not more than 0.5" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1462», "i", some 98⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize appropriations for fiscal years 2005 through 2010", when := "FY 2005 through 2010", quote := "There are authorized to be appropriated" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82, some 83, some 84, some 85, some 86, some 87, some 88, some 89, some 90, some 91, some 92, some 93, some 94, some 95, some 96, some 97, some 98] }
+
+noncomputable def c_s1463 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s1463»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s1463», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "make competitive grants, contracts, or cooperative agreements to eligible entities", quote := "The Secretary shall make competitive" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1463», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1463», "b/1", some 2⟩, rules := [{ kind := .duty, who := "recipient", what := "use funds to implement effective strategies for inappropriate student behavior", refs := [⟨UsLaw.Usc.T20.«s1463», "b", some 1⟩], quote := "Funds received under this section shall" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1463», "b/2", some 3⟩, rules := [{ kind := .duty, who := "recipient", what := "use funds to improve assessment alignment, compatibility, and development", refs := [⟨UsLaw.Usc.T20.«s1463», "b", some 1⟩], quote := "Funds received under this section shall" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1463», "b/3", some 4⟩, rules := [{ kind := .duty, who := "recipient", what := "use funds to provide training for regular and special education teachers", refs := [⟨UsLaw.Usc.T20.«s1463», "b", some 1⟩], quote := "Funds received under this section shall" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1463», "b/4", some 5⟩, rules := [{ kind := .duty, who := "recipient", what := "use funds to disseminate curricula and instructional designs and opportunities", refs := [⟨UsLaw.Usc.T20.«s1463», "b", some 1⟩, ⟨UsLaw.Usc.T20.«s1463», "b/4/A", some 6⟩, ⟨UsLaw.Usc.T20.«s1463», "b/4/B", some 7⟩], quote := "Funds received under this section shall" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1463», "b/4/A", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1463», "b/4/B", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1463», "b/5", some 8⟩, rules := [{ kind := .duty, who := "recipient", what := "use funds to apply scientific findings to facilitate systemic changes", refs := [⟨UsLaw.Usc.T20.«s1463», "b", some 1⟩], quote := "Funds received under this section shall" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1463», "c", some 9⟩, rules := [{ kind := .permission, who := "recipient", what := "carry out authorized activities to improve services and academic achievement", refs := [⟨UsLaw.Usc.T20.«s1463», "c/1", some 10⟩, ⟨UsLaw.Usc.T20.«s1463», "c/2", some 11⟩, ⟨UsLaw.Usc.T20.«s1463», "c/3", some 12⟩, ⟨UsLaw.Usc.T20.«s1463», "c/4", some 13⟩, ⟨UsLaw.Usc.T20.«s1463», "c/5", some 14⟩, ⟨UsLaw.Usc.T20.«s1463», "c/6", some 15⟩, ⟨UsLaw.Usc.T20.«s1463», "c/7", some 16⟩, ⟨UsLaw.Usc.T20.«s1463», "c/8", some 17⟩, ⟨UsLaw.Usc.T20.«s1463», "c/9", some 22⟩, ⟨UsLaw.Usc.T20.«s1463», "c/10", some 23⟩], quote := "Activities that may be carried out" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1463», "c/1", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1463», "c/2", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1463», "c/3", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1463», "c/4", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1463», "c/5", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1463», "c/6", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1463», "c/7", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1463», "c/8", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1463», "c/8/A", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1463», "c/8/B", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1463», "c/8/C", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1463», "c/8/D", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1463», "c/9", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1463», "c/10", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1463», "d", some 24⟩, rules := [{ kind := .duty, who := "Secretary", what := "ensure appropriate balance across all age ranges of children with disabilities", quote := "the Secretary shall ensure that there" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1463», "e", some 25⟩, rules := [{ kind := .duty, who := "Secretary", what := "support projects linking States to technical assistance resources and information", quote := "the Secretary shall support projects that" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1463», "f", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1463», "f/1", some 27⟩, rules := [{ kind := .duty, who := "eligible entity", what := "submit application to Secretary to receive grant, contract, or agreement", quote := "shall submit an application to the" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1463», "f/2", some 28⟩, rules := [{ kind := .duty, who := "eligible entity", what := "demonstrate project is supported by scientifically valid research", quote := "each eligible entity shall demonstrate that" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1463», "f/3", some 29⟩, rules := [{ kind := .duty, who := "Secretary", what := "give priority to applications proposing direct service in school environment", quote := "the Secretary shall give priority to" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29] }
+
+noncomputable def c_s1464 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s1464»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s1464», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1464», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "delegate responsibility to carry out section to Director of IES", refs := [⟨UsLaw.Usc.T20.«s1464», "d", some 34⟩, ⟨UsLaw.Usc.T20.«s1464», "f", some 54⟩], quote := "The Secretary shall delegate to the" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1464», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "assess implementation progress and effectiveness of State and local efforts", refs := [⟨UsLaw.Usc.T20.«s1464», "a/2/A", some 3⟩, ⟨UsLaw.Usc.T20.«s1464», "a/2/B", some 4⟩], quote := "The Secretary shall, directly or through" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1464», "a/2/A", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1464», "a/2/B", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1464», "b", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1464», "b/1", some 6⟩, rules := [{ kind := .duty, who := "Secretary", what := "carry out national assessment of federally funded activities under this chapter", refs := [⟨UsLaw.Usc.T20.«s1464», "b/1/A", some 7⟩, ⟨UsLaw.Usc.T20.«s1464», "b/1/B", some 8⟩, ⟨UsLaw.Usc.T20.«s1464», "b/1/C", some 9⟩, ⟨UsLaw.Usc.T20.«s1464», "b/2", some 10⟩], quote := "The Secretary shall carry out a" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1464», "b/1/A", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1464», "b/1/B", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1464», "b/1/C", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1464», "b/2", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1464», "b/2/A", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1464», "b/2/B", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1464», "b/2/C", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1464», "b/2/D", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1464», "b/2/D/i", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1464», "b/2/D/ii", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1464», "b/2/D/iii", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1464», "b/2/D/iv", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1464», "b/2/D/v", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1464», "b/2/D/vi", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1464», "b/2/D/vii", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1464», "b/2/D/viii", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1464», "b/2/D/ix", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1464», "b/3", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1464», "b/3/A", some 25⟩, rules := [{ kind := .duty, who := "Secretary", what := "submit interim report on assessment to President and Congress", when := "not later than 3 years after December 3, 2004", quote := "an interim report that summarizes the" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1464», "b/3/B", some 26⟩, rules := [{ kind := .duty, who := "Secretary", what := "submit final report of assessment findings to President and Congress", when := "not later than 5 years after December 3, 2004", quote := "a final report of the findings" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1464», "c", some 27⟩, rules := [{ kind := .duty, who := "Secretary", what := "carry out national studies on alternative achievement standards accountability", refs := [⟨UsLaw.Usc.T20.«s1464», "c/1", some 28⟩, ⟨UsLaw.Usc.T20.«s1464», "c/2", some 31⟩, ⟨UsLaw.Usc.T20.«s1464», "c/3", some 32⟩, ⟨UsLaw.Usc.T20.«s1464», "c/4", some 33⟩], quote := "The Secretary shall carry out a" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1464», "c/1", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1464», "c/1/A", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1464», "c/1/B", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1464», "c/2", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1464», "c/3", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1464», "c/4", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1464», "d", some 34⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide annual report to Congress", refs := [⟨UsLaw.Usc.T20.«s1464», "d/1", some 35⟩, ⟨UsLaw.Usc.T20.«s1464», "d/2", some 36⟩, ⟨UsLaw.Usc.T20.«s1464», "d/3", some 37⟩, ⟨UsLaw.Usc.T20.«s1464», "d/4", some 38⟩, ⟨UsLaw.Usc.T20.«s1464», "d/5", some 39⟩], quote := "The Secretary shall provide an annual" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1464», "d/1", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1464», "d/2", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1464», "d/3", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1464», "d/4", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1464», "d/5", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1464», "e", some 40⟩, rules := [{ kind := .power, who := "Secretary", what := "support objective studies, evaluations, and assessments", refs := [⟨UsLaw.Usc.T20.«s1464», "e/1", some 41⟩, ⟨UsLaw.Usc.T20.«s1464», "e/2", some 42⟩, ⟨UsLaw.Usc.T20.«s1464», "e/3", some 43⟩, ⟨UsLaw.Usc.T20.«s1464», "e/4", some 50⟩, ⟨UsLaw.Usc.T20.«s1464», "e/5", some 53⟩], quote := "the Secretary may support objective studies" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1464», "e/1", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1464», "e/2", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1464», "e/3", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1464», "e/3/A", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1464», "e/3/A/i", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1464», "e/3/A/ii", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1464», "e/3/A/iii", some 47⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1464», "e/3/A/iv", some 48⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1464», "e/3/B", some 49⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1464», "e/4", some 50⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1464», "e/4/A", some 51⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1464», "e/4/B", some 52⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1464», "e/5", some 53⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1464», "f", some 54⟩, rules := [{ kind := .duty, who := "Secretary", what := "study and report to Congress regarding State policies adoption and effects", quote := "The Secretary shall study, and report" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54] }
+
+noncomputable def c_s1465 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s1465»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s1465», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "award grants, contracts, and cooperative agreements supporting safe learning environments", refs := [⟨UsLaw.Usc.T20.«s1465», "a/1", some 1⟩, ⟨UsLaw.Usc.T20.«s1465», "a/2", some 2⟩], quote := "The Secretary may award grants, and" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1465», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1465», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1465», "b", some 3⟩, rules := [{ kind := .power, who := "Secretary", what := "support activities expanding behavioral supports and improving alternative settings", refs := [⟨UsLaw.Usc.T20.«s1465», "b/1", some 4⟩, ⟨UsLaw.Usc.T20.«s1465», "b/2", some 11⟩], quote := "the Secretary may support activities to" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1465», "b/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1465», "b/1/A", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1465», "b/1/B", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1465», "b/1/C", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1465», "b/1/D", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1465», "b/1/E", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1465», "b/1/F", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1465», "b/2", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1465», "b/2/A", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1465», "b/2/B", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1465», "b/2/C", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1465», "b/2/D", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1465», "b/2/E", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1465», "b/2/F", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1465», "b/2/G", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1465», "b/2/H", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1465», "b/2/I", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1465», "c", some 21⟩, rules := [{ kind := .definition, who := "eligible entity", what := "local educational agency or specified consortium including local educational agency", refs := [⟨UsLaw.Usc.T20.«s1465», "c/1", some 22⟩, ⟨UsLaw.Usc.T20.«s1465», "c/2", some 23⟩], quote := "the term “eligible entity” means" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1465», "c/1", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1465», "c/2", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1465», "c/2/A", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1465», "c/2/B", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1465», "c/2/C", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1465», "c/2/D", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1465», "c/2/E", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1465», "d", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1465», "d/1", some 30⟩, rules := [{ kind := .duty, who := "eligible entity", what := "submit application to Secretary", quote := "submit an application to the Secretary" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1465», "d/2", some 31⟩, rules := [{ kind := .duty, who := "eligible entity", what := "involve parents of participating students in design and implementation of activities", quote := "involve parents of participating students in" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1465», "e", some 32⟩, rules := [{ kind := .duty, who := "eligible entity", what := "submit annual report to Secretary on outcomes of assisted activities", quote := "Each eligible entity receiving a grant" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32] }
+
+noncomputable def c_s1466 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s1466»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s1466», "a", some 0⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize appropriations to carry out part", when := "fiscal years 2005 through 2010", quote := "There are authorized to be appropriated" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1466», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "reserve $1,000,000 from fiscal year 2005 appropriations for study", when := "fiscal year 2005", amt := "$1,000,000", quote := "the Secretary shall reserve $1,000,000 to" },
+        { kind := .power, who := "Secretary", what := "reserve additional amount from succeeding fiscal year appropriations for study", when := "succeeding fiscal year", quote := "the Secretary may reserve an additional" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s1470 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s1470»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s1470», "", none⟩, rules := [{ kind := .purpose, who := "Congress", what := "ensure training, information, technical assistance, technology, and media support", refs := [⟨UsLaw.Usc.T20.«s1470», "1", some 0⟩, ⟨UsLaw.Usc.T20.«s1470», "2", some 1⟩, ⟨UsLaw.Usc.T20.«s1470», "3", some 2⟩, ⟨UsLaw.Usc.T20.«s1470», "4", some 3⟩], quote := "The purposes of this part are" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1470», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1470», "2", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1470», "3", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1470», "4", some 3⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s1471 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s1471»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s1471», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1471», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "award grants, contracts, or agreements to parent organizations", quote := "Secretary may award grants to" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1471», "a/2", some 2⟩, rules := [{ kind := .definition, who := "parent organization", what := "private nonprofit organization satisfying board and mission criteria", quote := "term “parent organization” means" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1471», "a/2/A", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1471», "a/2/A/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1471», "a/2/A/ii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1471», "a/2/A/ii/I", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1471», "a/2/A/ii/II", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1471», "a/2/A/iii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1471», "a/2/B", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1471», "a/2/B/i", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1471», "a/2/B/ii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1471», "b", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1471», "b/1", some 13⟩, rules := [{ kind := .duty, who := "parent training and information center", what := "provide training and information meeting parent needs", quote := "provide training and information that meets" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1471», "b/1/A", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1471», "b/1/B", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1471», "b/2", some 16⟩, rules := [{ kind := .duty, who := "parent training and information center", what := "serve parents of children with full range of disabilities", refs := [⟨UsLaw.Usc.T20.«s1401», "", none⟩], quote := "serve the parents of infants, toddlers" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1471», "b/3", some 17⟩, rules := [{ kind := .duty, who := "parent training and information center", what := "ensure training meets needs of low-income and limited English parents", quote := "ensure that the training and information" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1471», "b/4", some 18⟩, rules := [{ kind := .duty, who := "parent training and information center", what := "assist parents with needs, collaboration, IEPs, IFSPs, and information", quote := "assist parents to" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1471», "b/4/A", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1471», "b/4/B", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1471», "b/4/C", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1471», "b/4/D", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1471», "b/4/D/i", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1471», "b/4/D/ii", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1471», "b/4/E", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1471», "b/4/F", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1471», "b/4/G", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1471», "b/5", some 28⟩, rules := [{ kind := .duty, who := "parent training and information center", what := "contract with State educational agencies to explain mediation", cond := ["State elects to contract with center"], quote := "contract with State educational agencies" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1471», "b/6", some 29⟩, rules := [{ kind := .duty, who := "parent training and information center", what := "assist parents in resolving disputes expeditiously and effectively", quote := "assist parents in resolving disputes" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1471», "b/7", some 30⟩, rules := [{ kind := .duty, who := "parent training and information center", what := "assist parents and students to understand rights and responsibilities", quote := "assist parents and students with disabilities" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1471», "b/8", some 31⟩, rules := [{ kind := .duty, who := "parent training and information center", what := "assist parents to understand and use procedural safeguards", quote := "assist parents to understand the availability" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1471», "b/9", some 32⟩, rules := [{ kind := .duty, who := "parent training and information center", what := "assist parents in understanding, preparing for, and participating in process", quote := "assist parents in understanding, preparing" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1471», "b/10", some 33⟩, rules := [{ kind := .duty, who := "parent training and information center", what := "establish cooperative partnerships with community parent resource centers", refs := [⟨UsLaw.Usc.T20.«s1472», "", none⟩], quote := "establish cooperative partnerships with community" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1471», "b/11", some 34⟩, rules := [{ kind := .duty, who := "parent training and information center", what := "network with clearinghouses, Institute of Education Sciences, and organizations", quote := "network with appropriate clearinghouses, including" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1471», "b/12", some 35⟩, rules := [{ kind := .duty, who := "parent training and information center", what := "annually report parent numbers, demographics, effectiveness, and dispute outcomes", quote := "annually report to the Secretary on" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1471», "b/12/A", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1471», "b/12/B", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1471», "b/12/C", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1471», "c", some 39⟩, rules := [{ kind := .permission, who := "parent training and information center", what := "provide information to teachers and other professionals", quote := "may provide information to teachers" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1471», "d", some 40⟩, rules := [{ kind := .duty, who := "applicant", what := "identify special efforts to meet needs and work with community", quote := "Each application for assistance under this" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1471», "d/1", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1471», "d/2", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1471», "e", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1471», "e/1", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1471», "e/1/A", some 45⟩, rules := [{ kind := .duty, who := "Secretary", what := "make not less than 1 award per State", exc := ["Secretary awards under e/1/B"], amt := ">= 1 award", quote := "make not less than 1 award" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1471», "e/1/B", some 46⟩, rules := [{ kind := .power, who := "Secretary", what := "make awards to multiple centers in a large State", cond := ["centers demonstrate coordinated services and supports"], quote := "make awards to multiple parent training" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1471», "e/2", some 47⟩, rules := [{ kind := .duty, who := "Secretary", what := "select applications ensuring most effective assistance in the State", quote := "Secretary shall select among applications" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1471», "f", some 48⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1471», "f/1", some 49⟩, rules := [{ kind := .duty, who := "board of directors", what := "meet not less than once in each calendar quarter", amt := ">= 1 meeting per quarter", quote := "meet not less than once in" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1471», "f/2", some 50⟩, rules := [{ kind := .duty, who := "board of directors", what := "submit written review of program for preceding fiscal year", when := "requesting a continuation award", quote := "shall submit to the Secretary a" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50] }
+
+noncomputable def c_s1472 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s1472»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s1472», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1472», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "award grants, contracts, or agreements for community parent resource centers", quote := "Secretary may award grants to" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1472», "a/1/A", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1472», "a/1/B", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1472», "a/2", some 4⟩, rules := [{ kind := .definition, who := "local parent organization", what := "parent organization with majority local parent board and serving disabled children", refs := [⟨UsLaw.Usc.T20.«s1471», "a/2", some 2⟩], quote := "term “local parent organization” means" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1472», "a/2/A", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1472», "a/2/B", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1472», "a/2/B/i", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1472», "a/2/B/ii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1472», "b", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1472», "b/1", some 10⟩, rules := [{ kind := .duty, who := "community parent resource center", what := "provide training and information meeting needs of parents served", quote := "provide training and information that meets" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1472», "b/2", some 11⟩, rules := [{ kind := .duty, who := "community parent resource center", what := "carry out activities required under paragraphs (2) through (9)", refs := [⟨UsLaw.Usc.T20.«s1471», "b/2", some 16⟩, ⟨UsLaw.Usc.T20.«s1471», "b/9", some 32⟩], quote := "carry out the activities required of" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1472», "b/3", some 12⟩, rules := [{ kind := .duty, who := "community parent resource center", what := "establish cooperative partnerships with parent training and information centers", refs := [⟨UsLaw.Usc.T20.«s1471», "", none⟩], quote := "establish cooperative partnerships with the parent" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1472», "b/4", some 13⟩, rules := [{ kind := .duty, who := "community parent resource center", what := "be designed to meet specific needs of isolated families", quote := "be designed to meet the specific" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s1473 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s1473»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s1473», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1473», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "provide technical assistance for parent training and information programs", refs := [⟨UsLaw.Usc.T20.«s1471», "", none⟩, ⟨UsLaw.Usc.T20.«s1472», "", none⟩], quote := "Secretary may, directly or through awards" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1473», "a/2", some 2⟩, rules := [{ kind := .definition, who := "eligible entity", what := "term defined in cited section", refs := [⟨UsLaw.Usc.T20.«s1461», "b", some 3⟩], quote := "term “eligible entity” has the" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1473», "b", some 3⟩, rules := [{ kind := .power, who := "Secretary", what := "provide technical assistance in listed areas", quote := "Secretary may provide technical assistance to" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1473», "b/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1473», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1473», "b/3", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1473», "b/4", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1473», "b/5", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1473», "b/6", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1473», "b/6/A", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1473», "b/6/B", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1473», "b/6/C", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1473», "b/6/D", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1473», "b/7", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1473», "c", some 15⟩, rules := [{ kind := .duty, who := "eligible entity", what := "develop collaborative agreements with regional resource center and laboratory", refs := [⟨UsLaw.Usc.T20.«s1473», "a", some 0⟩], quote := "shall develop collaborative agreements with the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s1474 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s1474»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s1474», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1474», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "award grants, contracts, and cooperative agreements on competitive basis", refs := [⟨UsLaw.Usc.T20.«s1474», "b", some 3⟩, ⟨UsLaw.Usc.T20.«s1474», "c", some 10⟩], quote := "Secretary, on a competitive basis, shall" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1474», "a/2", some 2⟩, rules := [{ kind := .definition, who := "eligible entity", what := "term defined in cited section", refs := [⟨UsLaw.Usc.T20.«s1461», "b", some 3⟩], quote := "term “eligible entity” has the" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1474», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1474», "b/1", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "support activities promoting development, demonstration, and use of technology", quote := "Secretary shall support activities to promote" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1474», "b/2", some 5⟩, rules := [{ kind := .permission, who := "eligible entity", what := "carry out authorized technology development, demonstration, and use activities", quote := "following activities may be carried out" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1474», "b/2/A", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1474», "b/2/B", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1474», "b/2/C", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1474», "b/2/D", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1474», "c", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1474», "c/1", some 11⟩, rules := [{ kind := .duty, who := "Secretary", what := "support educational media activities, accessible media, captioning, and distribution", quote := "Secretary shall support—" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1474», "c/1/A", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1474», "c/1/B", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1474», "c/1/B/i", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1474», "c/1/B/ii", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1474», "c/1/B/iii", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1474», "c/1/B/iv", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1474», "c/1/C", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1474», "c/1/D", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1474», "c/2", some 20⟩, rules := [{ kind := .prohibition, who := "eligible entity", what := "provide video description or captioning previously provided or fully funded", quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1474», "d", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1474», "d/1", some 22⟩, rules := [{ kind := .duty, who := "applicant", what := "submit application required by Secretary", refs := [⟨UsLaw.Usc.T20.«s1474», "b", some 3⟩, ⟨UsLaw.Usc.T20.«s1474», "c", some 10⟩], quote := "shall submit an application to the" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1474», "d/2", some 23⟩, rules := [{ kind := .duty, who := "applicant", what := "meet track record, production capacity, and fund leveraging criteria", cond := ["applying for subsection (c)(1)(D) award"], refs := [⟨UsLaw.Usc.T20.«s1474», "c/1/D", some 19⟩], quote := "such eligible entity shall—" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1474», "d/2/A", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1474», "d/2/B", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1474», "d/2/C", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1474», "e", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1474», "e/1", some 28⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish and support National Instructional Materials Access Center", when := "not later than 1 year after December 3, 2004", quote := "Secretary shall establish and support, through" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1474», "e/2", some 29⟩, rules := [{ kind := .duty, who := "National Instructional Materials Access Center", what := "catalog materials, provide access, and publish copyright procedures", refs := [⟨UsLaw.Usc.T20.«s1412», "a/23", some 172⟩, ⟨UsLaw.Usc.T20.«s1413», "a/6", some 37⟩], quote := "duties of the National Instructional Materials" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1474», "e/2/A", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1474», "e/2/B", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1474», "e/2/C", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1474», "e/3", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1474», "e/3/A", some 34⟩, rules := [{ kind := .definition, who := "blind or other persons with print disabilities", what := "children served under chapter qualifying for specialized format books", quote := "term “blind or other persons with" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1474», "e/3/B", some 35⟩, rules := [{ kind := .definition, who := "National Instructional Materials Accessibility Standard", what := "standard established by Secretary for electronic conversion into specialized formats", quote := "term “National Instructional Materials Accessibility" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1474», "e/3/C", some 36⟩, rules := [{ kind := .definition, who := "print instructional materials", what := "printed textbooks and core materials required for classroom instruction", quote := "term “print instructional materials” means" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1474», "e/3/D", some 37⟩, rules := [{ kind := .definition, who := "specialized formats", what := "term defined in cited section", refs := [⟨UsLaw.Usc.T17.«s121», "d", some 11⟩], quote := "term “specialized formats” has the" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1474», "e/4", some 38⟩, rules := [{ kind := .effect, who := "subsection (e)", what := "applies to print instructional materials published after final rule publication", scope := "/us/usc/t20/s1474/e", quote := "subsection shall apply to print instructional" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1474», "e/5", some 39⟩, rules := [{ kind := .effect, who := "subsection (e)", what := "creates no private right of action against Secretary or Center", scope := "/us/usc/t20/s1474/e", quote := "Nothing in this subsection shall be" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1474», "e/6", some 40⟩, rules := [{ kind := .exemption, who := "subsection (e)", what := "subsections (a) through (d) do not apply", scope := "/us/usc/t20/s1474/e", refs := [⟨UsLaw.Usc.T20.«s1474», "a", some 0⟩, ⟨UsLaw.Usc.T20.«s1474», "b", some 3⟩, ⟨UsLaw.Usc.T20.«s1474», "c", some 10⟩, ⟨UsLaw.Usc.T20.«s1474», "d", some 21⟩], quote := "Subsections (a) through (d) shall" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40] }
+
+noncomputable def c_s1475 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s1475»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s1475», "", none⟩, rules := [{ kind := .appropriation, who := "Congress", what := "such sums as necessary for each of fiscal years 2005 through 2010", when := "fiscal years 2005 through 2010", quote := "authorized to be appropriated to carry" }] }],
+    worded := [none] }
+
+noncomputable def c_s1481 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s1481»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s1481», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1481», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "develop and implement comprehensive plan for parts B and C", quote := "Secretary shall develop and implement a" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1481», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide public comment period of not less than 45 days", amt := ">= 45 days", quote := "Secretary shall provide a public comment" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1481», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "ensure funds benefit children with full range of disabilities and ages", quote := "Secretary shall, to the extent appropriate" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1481», "a/4", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "annually report to Congress on activities under parts B and C", quote := "Secretary shall annually report to Congress" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1481», "b", some 5⟩, rules := [{ kind := .power, who := "Secretary", what := "award grants, contracts, or agreements to eligible entities", refs := [⟨UsLaw.Usc.T20.«s1481», "a", some 0⟩], quote := "Secretary is authorized to award grants" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1481», "c", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1481», "c/1", some 7⟩, rules := [{ kind := .duty, who := "Secretary", what := "require eligible entity to demonstrate addressing minority children's needs", quote := "Secretary shall, as appropriate, require an" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1481», "c/2", some 8⟩, rules := [{ kind := .duty, who := "Secretary", what := "reserve not less than 2 percent of appropriations for outreach", amt := ">= 2 percent", quote := "Secretary shall reserve not less than" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1481», "c/2/A", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1481», "c/2/B", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1481», "d", some 11⟩, rules := [{ kind := .power, who := "Secretary", what := "limit competitions or give priority to specified projects without rulemaking", quote := "Secretary, in making an award of" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1481», "d/1", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1481», "d/1/A", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1481», "d/1/B", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1481», "d/1/C", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1481», "d/1/D", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1481», "d/1/E", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1481», "d/1/F", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1481», "d/1/G", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1481», "d/2", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1481», "d/3", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1481», "d/3/A", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1481», "d/3/B", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1481», "d/3/C", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1481», "d/3/D", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1481», "d/3/E", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1481», "d/3/F", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1481», "d/3/G", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1481», "d/3/H", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1481», "d/3/I", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1481», "d/3/J", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1481», "d/3/K", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1481», "d/4", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1481», "d/5", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1481», "d/6", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1481», "d/7", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1481», "e", some 37⟩, rules := [{ kind := .prohibition, who := "State or local educational agency or public institution", what := "receive financial assistance relating exclusively to children aged 3 through 5", exc := ["State is eligible under cited section"], refs := [⟨UsLaw.Usc.T20.«s1419», "", none⟩], quote := "No State or local educational agency" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37] }
+
+noncomputable def c_s1482 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s1482»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s1482», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1482», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1482», "a/1/A", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "require applicants and recipients involve individuals with disabilities or parents", quote := "require that an applicant for, and" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1482», "a/1/B", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "require determining whether project has potential for replication and adoption", quote := "determine whether the project has any" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1482», "a/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1482», "a/2/A", some 5⟩, rules := [{ kind := .power, who := "Secretary", what := "require recipient to share in project cost", quote := "share in the cost of the" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1482», "a/2/B", some 6⟩, rules := [{ kind := .power, who := "Secretary", what := "require recipient to prepare findings and products in useful formats", quote := "prepare any findings and products from" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1482», "a/2/C", some 7⟩, rules := [{ kind := .power, who := "Secretary", what := "require recipient to disseminate findings and products", quote := "disseminate such findings and products;" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1482», "a/2/D", some 8⟩, rules := [{ kind := .power, who := "Secretary", what := "require recipient to collaborate with other recipients", refs := [⟨UsLaw.Usc.T20.«s1482», "a/2/B", some 6⟩, ⟨UsLaw.Usc.T20.«s1482», "a/2/C", some 7⟩], quote := "collaborate with other such recipients in" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1482», "b", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1482», "b/1", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1482», "b/1/A", some 11⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish and use standing panel to evaluate applications", cond := ["application requests more than $75000 per year"], amt := "> $75000/year", quote := "establish and use a standing panel" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1482», "b/1/B", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1482», "b/1/B/i", some 13⟩, rules := [{ kind := .duty, who := "standing panel", what := "include representatives of higher education personnel preparation programs", quote := "representatives of institutions of higher education" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1482», "b/1/B/ii", some 14⟩, rules := [{ kind := .duty, who := "standing panel", what := "include individuals who design and carry out special education research", quote := "design and carry out scientifically based" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1482», "b/1/B/iii", some 15⟩, rules := [{ kind := .duty, who := "standing panel", what := "include individuals with experience integrating research to improve results", quote := "recognized experience and knowledge necessary to" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1482», "b/1/B/iv", some 16⟩, rules := [{ kind := .duty, who := "standing panel", what := "include individuals administering State or local programs for disabled children", quote := "administer programs at the State or" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1482», "b/1/B/v", some 17⟩, rules := [{ kind := .duty, who := "standing panel", what := "include individuals preparing parents to participate in education decisions", quote := "prepare parents of children with disabilities" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1482», "b/1/B/vi", some 18⟩, rules := [{ kind := .duty, who := "standing panel", what := "include individuals establishing policies affecting service delivery to disabled children", quote := "establish policies that affect the delivery" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1482», "b/1/B/vii", some 19⟩, rules := [{ kind := .duty, who := "standing panel", what := "include parents of disabled children benefiting from programs", quote := "parents of children with disabilities ages" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1482», "b/1/B/viii", some 20⟩, rules := [{ kind := .duty, who := "standing panel", what := "include individuals with disabilities", quote := "individuals with disabilities." }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1482», "b/1/C", some 21⟩, rules := [{ kind := .prohibition, who := "individual", what := "serve on standing panel for more than 3 consecutive years", quote := "No individual shall serve on the" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1482», "b/2", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1482», "b/2/A", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1482», "b/2/A/i", some 24⟩, rules := [{ kind := .duty, who := "Secretary", what := "ensure application subpanel includes individuals with issue-specific expertise", quote := "individuals with knowledge and expertise on" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1482», "b/2/A/ii", some 25⟩, rules := [{ kind := .duty, who := "Secretary", what := "ensure subpanel includes parents, disabled individuals, and diverse persons", cond := ["practicable"], quote := "to the extent practicable, parents of" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1482», "b/2/B", some 26⟩, rules := [{ kind := .duty, who := "subpanel", what := "consist of a majority of non-Federal employees", quote := "A majority of the individuals on" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1482», "b/3", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1482», "b/3/A", some 28⟩, rules := [{ kind := .permission, who := "Secretary", what := "pay non-Federal panel members expenses and fees", quote := "pay the expenses and fees of" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1482», "b/3/B", some 29⟩, rules := [{ kind := .permission, who := "Secretary", what := "pay non-Federal entities for application management support", amt := "<= 1% of appropriated funds", quote := "pay non-Federal entities for administrative" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1482», "c", some 30⟩, rules := [{ kind := .power, who := "Secretary", what := "use part B or C funds for evaluations", quote := "Secretary may use funds made available" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1482», "d", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1482», "d/1", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1482», "d/1/A", some 33⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide not less than $12,832,000 for deaf-blindness needs", exc := ["ratably reduced under paragraph 2"], amt := ">= $12,832,000", refs := [⟨UsLaw.Usc.T20.«s1482», "d/2", some 36⟩], quote := "$12,832,000 to address the educational," }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1482», "d/1/B", some 34⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide not less than $4,000,000 for deafness needs", exc := ["ratably reduced under paragraph 2"], amt := ">= $4,000,000", refs := [⟨UsLaw.Usc.T20.«s1482», "d/2", some 36⟩], quote := "$4,000,000 to address the postsecondary," }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1482», "d/1/C", some 35⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide not less than $4,000,000 for emotional disturbance needs", exc := ["ratably reduced under paragraph 2"], amt := ">= $4,000,000", refs := [⟨UsLaw.Usc.T20.«s1482», "d/2", some 36⟩], quote := "$4,000,000 to address the educational," }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1482», "d/2", some 36⟩, rules := [{ kind := .effect, who := "funding amounts", what := "ratably reduce paragraph 1 amounts", cond := ["appropriated sum is less than $130,000,000"], amt := "< $130,000,000", refs := [⟨UsLaw.Usc.T20.«s1482», "d/1", some 32⟩], quote := "shall be ratably reduced for the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36] }
+
+noncomputable def c_s1651 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s1651»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s1651», "", none⟩, rules := [{ kind := .effect, who := "this Act", what := "not require assigning or transporting students or teachers for racial balance", quote := "No provision of this Act shall" }] }],
+    worded := [none] }
+
+noncomputable def c_s1654 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s1654»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s1654», "", none⟩, rules := [{ kind := .right, who := "parent or guardian", what := "seek to reopen or intervene in court order implementation", cond := ["travel time or distance risks health or impinges education"], quote := "may seek to reopen or intervene" }] }],
+    worded := [none] }
+
+noncomputable def c_s1655 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s1655»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s1655», "", none⟩, rules := [{ kind := .effect, who := "rules of evidence", what := "be uniform nationwide to prove racial discrimination in student assignment", scope := "United States", quote := "shall be uniform throughout the United" }] }],
+    worded := [none] }
+
+noncomputable def c_s1656 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s1656»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s1656», "", none⟩, rules := [{ kind := .effect, who := "Civil Rights Act proviso", what := "apply nationwide to all public school pupils, systems, and boards", scope := "United States", quote := "shall apply to all public school" }] }],
+    worded := [none] }
+
+noncomputable def c_s1681 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s1681»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s1681», "a", some 0⟩, rules := [{ kind := .prohibition, who := "education program or activity", what := "discriminate on the basis of sex", scope := "United States", refs := [⟨UsLaw.Usc.T20.«s1681», "a/1", some 1⟩, ⟨UsLaw.Usc.T20.«s1681», "a/2", some 2⟩, ⟨UsLaw.Usc.T20.«s1681», "a/3", some 3⟩, ⟨UsLaw.Usc.T20.«s1681», "a/4", some 4⟩, ⟨UsLaw.Usc.T20.«s1681», "a/5", some 5⟩, ⟨UsLaw.Usc.T20.«s1681», "a/6", some 6⟩, ⟨UsLaw.Usc.T20.«s1681», "a/7", some 9⟩, ⟨UsLaw.Usc.T20.«s1681», "a/8", some 14⟩, ⟨UsLaw.Usc.T20.«s1681», "a/9", some 15⟩], quote := "No person in the United States" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1681», "a/1", some 1⟩, rules := [{ kind := .effect, who := "this section", what := "apply regarding admissions only to specified higher and vocational institutions", refs := [⟨UsLaw.Usc.T20.«s1681», "", none⟩], quote := "this section shall apply only to" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1681», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "educational institution", what := "sex discrimination prohibition regarding admissions during approved transition period", refs := [⟨UsLaw.Usc.T20.«s1681», "", none⟩], quote := "this section shall not apply (A)" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1681», "a/3", some 3⟩, rules := [{ kind := .exemption, who := "educational institution", what := "sex discrimination prohibition if contrary to religious organization tenets", refs := [⟨UsLaw.Usc.T20.«s1681», "", none⟩], quote := "this section shall not apply to" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1681», "a/4", some 4⟩, rules := [{ kind := .exemption, who := "educational institution", what := "sex discrimination prohibition for military or merchant marine training", refs := [⟨UsLaw.Usc.T20.«s1681», "", none⟩], quote := "this section shall not apply to" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1681», "a/5", some 5⟩, rules := [{ kind := .exemption, who := "public undergraduate institution", what := "sex discrimination prohibition regarding admissions if traditionally single-sex", refs := [⟨UsLaw.Usc.T20.«s1681», "", none⟩], quote := "in regard to admissions this section" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1681», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1681», "a/6/A", some 7⟩, rules := [{ kind := .exemption, who := "tax-exempt social fraternity or sorority", what := "sex discrimination prohibition regarding membership practices", quote := "of a social fraternity or social" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1681», "a/6/B", some 8⟩, rules := [{ kind := .exemption, who := "specified youth service organizations", what := "sex discrimination prohibition regarding single-sex youth membership practices", quote := "of the Young Men’s Christian Association," }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1681», "a/7", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1681», "a/7/A", some 10⟩, rules := [{ kind := .exemption, who := "American Legion", what := "sex discrimination prohibition for Boys or Girls State or Nation conferences", quote := "any program or activity of the" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1681», "a/7/B", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1681», "a/7/B/i", some 12⟩, rules := [{ kind := .exemption, who := "secondary school or educational institution", what := "sex discrimination prohibition for promoting Boys or Girls conferences", quote := "the promotion of any Boys State" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1681», "a/7/B/ii", some 13⟩, rules := [{ kind := .exemption, who := "secondary school or educational institution", what := "sex discrimination prohibition for selecting students for Boys or Girls conferences", quote := "the selection of students to attend" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1681», "a/8", some 14⟩, rules := [{ kind := .permission, who := "educational institution", what := "provide father-son or mother-daughter activities", cond := ["reasonably comparable activities provided for other sex"], quote := "this section shall not preclude father-son" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1681», "a/9", some 15⟩, rules := [{ kind := .exemption, who := "institution of higher education", what := "sex discrimination prohibition for single-sex beauty pageant scholarships", cond := ["pageant complies with other nondiscrimination laws"], quote := "this section shall not apply with" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1681», "b", some 16⟩, rules := [{ kind := .effect, who := "educational institution", what := "not required to grant preferential or disparate treatment for imbalance", refs := [⟨UsLaw.Usc.T20.«s1681», "a", some 0⟩], quote := "Nothing contained in subsection (a) of" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1681», "c", some 17⟩, rules := [{ kind := .definition, who := "educational institution", what := "preschool, elementary, secondary, vocational, professional, or higher education school or unit", scope := "this chapter", quote := "an educational institution means any public" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s1682 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s1682»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s1682», "", none⟩, rules := [{ kind := .duty, who := "Federal department and agency", what := "effectuate section 1681 by issuing rules, regulations, or orders", refs := [⟨UsLaw.Usc.T20.«s1681», "", none⟩], quote := "authorized and directed to effectuate the" },
+        { kind := .effect, who := "rule, regulation, or order", what := "not effective until approved by the President", quote := "No such rule, regulation, or order" },
+        { kind := .power, who := "Federal department and agency", what := "enforce compliance by terminating or refusing assistance or other means", refs := [⟨UsLaw.Usc.T20.«s1681», "", none⟩], quote := "Compliance with any requirement adopted pursuant" },
+        { kind := .duty, who := "head of Federal department or agency", what := "file full written report with congressional committees before terminating assistance", quote := "file with the committees of the" },
+        { kind := .effect, who := "termination or refusal of assistance", what := "not effective until 30 days after filing report", quote := "No such action shall become effective" }] }],
+    worded := [none] }
+
+noncomputable def c_s1683 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s1683»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s1683», "", none⟩, rules := [{ kind := .right, who := "person aggrieved", what := "obtain judicial review of department or agency action terminating assistance", refs := [⟨UsLaw.Usc.T20.«s1682», "", none⟩], quote := "may obtain judicial review of such" }] }],
+    worded := [none] }
+
+noncomputable def c_s1684 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s1684»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s1684», "", none⟩, rules := [{ kind := .prohibition, who := "recipient of Federal financial assistance", what := "deny admission to course of study based on blindness or impaired vision", scope := "United States", quote := "No person in the United States" },
+        { kind := .effect, who := "recipient of Federal financial assistance", what := "not required to provide special services for blindness or visual impairment", quote := "nothing herein shall be construed to" }] }],
+    worded := [none] }
+
+noncomputable def c_s1685 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s1685»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s1685», "", none⟩, rules := [{ kind := .effect, who := "this chapter", what := "not affect authority regarding insurance or guaranty contracts", scope := "this chapter", quote := "Nothing in this chapter shall add" }] }],
+    worded := [none] }
+
+noncomputable def c_s1686 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s1686»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s1686», "", none⟩, rules := [{ kind := .permission, who := "educational institution", what := "maintain separate living facilities for different sexes", scope := "this chapter", quote := "maintaining separate living facilities for the" }] }],
+    worded := [none] }
+
+noncomputable def c_s1687 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s1687»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s1687», "", none⟩, rules := [{ kind := .definition, who := "program or activity", what := "all operations of specified entities, excluding religious operations with contrary tenets", scope := "this chapter", refs := [⟨UsLaw.Usc.T20.«s1681», "", none⟩], quote := "the term “program or activity” and" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1687», "1/A", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1687», "1/B", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1687», "2/A", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1687», "2/B", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1687», "3/A", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1687», "3/A/i", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1687», "3/A/ii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1687», "3/B", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1687», "4", some 11⟩, rules := [] }],
+    worded := [none, some 1, some 2, some 4, some 5, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s1688 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s1688»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s1688», "", none⟩, rules := [{ kind := .effect, who := "this chapter", what := "not require or prohibit providing or paying for abortion-related services", scope := "this chapter", quote := "Nothing in this chapter shall be" },
+        { kind := .prohibition, who := "anyone", what := "impose penalty on individual for seeking or receiving legal abortion services", refs := [⟨UsLaw.Usc.T20.«s1688», "", none⟩], quote := "Nothing in this section shall be" }] }],
+    worded := [none] }
+
+noncomputable def c_s1689 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s1689»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s1689», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Education, Secretary of Health and Human Services, Attorney General", what := "establish joint interagency Task Force on Sexual Violence in Education", when := "not later than September 1, 2022", quote := "shall establish a joint interagency task" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1689», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Task Force on Sexual Violence in Education", what := "provide pertinent information regarding campus sexual violence prevention, investigations, and responses", quote := "provide pertinent information to the Secretary" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1689», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Task Force on Sexual Violence in Education", what := "provide recommendations to educational institutions for establishing prevention and response teams", quote := "provide recommendations to educational institutions for" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1689», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Task Force on Sexual Violence in Education", what := "develop recommendations for educational institutions on providing survivor resources", quote := "develop recommendations for educational institutions on" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1689», "a/4", some 4⟩, rules := [{ kind := .duty, who := "Task Force on Sexual Violence in Education", what := "develop recommendations with student groups for responses to sexual violence", quote := "develop recommendations in conjunction with student" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1689», "a/5", some 5⟩, rules := [{ kind := .duty, who := "Task Force on Sexual Violence in Education", what := "develop recommendations for institutions on sex education, training, and discipline", quote := "develop recommendations for educational institutions on" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1689», "a/6", some 6⟩, rules := [{ kind := .duty, who := "Task Force on Sexual Violence in Education", what := "develop recommendations on culturally responsive and inclusive approaches to supporting survivors", quote := "develop recommendations on culturally responsive and" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1689», "a/7", some 7⟩, rules := [{ kind := .duty, who := "Task Force on Sexual Violence in Education", what := "solicit periodic input from survivors, specialists, advocates, institutions, and stakeholders", quote := "solicit periodic input from a diverse" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1689», "a/8", some 8⟩, rules := [{ kind := .duty, who := "Task Force on Sexual Violence in Education", what := "assess Department of Education's ability to levy intermediate fines under Title IX", quote := "assess the Department of Education’s ability" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1689», "a/9", some 9⟩, rules := [{ kind := .duty, who := "Task Force on Sexual Violence in Education", what := "create plan described in subsection (c)", refs := [⟨UsLaw.Usc.T20.«s1689», "c", some 15⟩], quote := "create a plan described in subsection" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1689», "b", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1689», "b/1", some 11⟩, rules := [{ kind := .permission, who := "head of component of Federal agency authorized under VAWA", what := "detail officer or employee to Task Force or Secretary of Education", refs := [⟨UsLaw.Usc.T20.«s1689», "a", some 0⟩], quote := "may detail an officer or employee" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1689», "b/2", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1689», "b/2/A", some 13⟩, rules := [{ kind := .effect, who := "personnel detail", what := "period of detail is not more than 3 years", refs := [⟨UsLaw.Usc.T20.«s1689», "b/1", some 11⟩], quote := "for a period of not more" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1689», "b/2/B", some 14⟩, rules := [{ kind := .effect, who := "personnel detail", what := "detail may be on reimbursable or nonreimbursable basis", refs := [⟨UsLaw.Usc.T20.«s1689», "b/1", some 11⟩], quote := "on a reimbursable or nonreimbursable" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1689», "c", some 15⟩, rules := [{ kind := .duty, who := "Task Force on Sexual Violence in Education", what := "submit to Congress recommendations for recruiting, retaining, and training investigative workforce", when := "not later than 90 days after established", refs := [⟨UsLaw.Usc.T20.«s1689», "a", some 0⟩], quote := "shall submit to Congress recommendations for" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1689», "c/1", some 16⟩, rules := [{ kind := .effect, who := "plan recommendations", what := "include assessment to identify gaps or challenges in investigation and enforcement", refs := [⟨UsLaw.Usc.T20.«s1689», "c", some 15⟩], quote := "an assessment to identify gaps or" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1689», "c/2", some 17⟩, rules := [{ kind := .effect, who := "plan recommendations", what := "include examination of recruiting, retention, and professional development of investigative workforce", refs := [⟨UsLaw.Usc.T20.«s1689», "c", some 15⟩], quote := "an examination of issues of recruiting" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1689», "c/3", some 18⟩, rules := [{ kind := .effect, who := "plan recommendations", what := "include assessment of benefits of outreach and training with agencies and institutions", refs := [⟨UsLaw.Usc.T20.«s1689», "c", some 15⟩], quote := "an assessment of the benefits of" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1689», "c/4", some 19⟩, rules := [{ kind := .effect, who := "plan recommendations", what := "include examination of best practices for awareness and identifying needed research areas", refs := [⟨UsLaw.Usc.T20.«s1689», "c", some 15⟩], quote := "an examination of best practices for" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1689», "c/5", some 20⟩, rules := [{ kind := .effect, who := "plan recommendations", what := "include strategies for addressing other matters considered necessary by Secretary", refs := [⟨UsLaw.Usc.T20.«s1689», "c", some 15⟩], quote := "strategies for addressing such other matters" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1689», "d", some 21⟩, rules := [{ kind := .duty, who := "Task Force on Sexual Violence in Education", what := "submit to Congress and make public annual report of activities and updates", refs := [⟨UsLaw.Usc.T20.«s1689», "c", some 15⟩], quote := "shall submit to Congress, and make" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1689», "d/1", some 22⟩, rules := [{ kind := .effect, who := "annual report", what := "include number of complaints received regarding sexual violence at institutions", refs := [⟨UsLaw.Usc.T20.«s1689», "d", some 21⟩], quote := "the number of complaints received regarding" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1689», "d/2", some 23⟩, rules := [{ kind := .effect, who := "annual report", what := "include number of open investigations of sexual violence at institutions", refs := [⟨UsLaw.Usc.T20.«s1689», "d", some 21⟩], quote := "the number of open investigations of" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1689», "d/3", some 24⟩, rules := [{ kind := .effect, who := "annual report", what := "include number of complaints that continued to resolution", refs := [⟨UsLaw.Usc.T20.«s1689», "d", some 21⟩], quote := "the number of such complaints that" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1689», "d/4", some 25⟩, rules := [{ kind := .effect, who := "annual report", what := "include number of complaints resolved using informal resolution", refs := [⟨UsLaw.Usc.T20.«s1689», "d", some 21⟩], quote := "the number of such complaints resolved" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1689», "d/5", some 26⟩, rules := [{ kind := .effect, who := "annual report", what := "include average time to complete such investigation", refs := [⟨UsLaw.Usc.T20.«s1689», "d", some 21⟩], quote := "the average time to complete such" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1689», "d/6", some 27⟩, rules := [{ kind := .effect, who := "annual report", what := "include number of investigations initiated based on complaints", refs := [⟨UsLaw.Usc.T20.«s1689», "d", some 21⟩], quote := "the number of such investigations initiated" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1689», "d/7", some 28⟩, rules := [{ kind := .effect, who := "annual report", what := "include number of investigations initiated by Department of Education", refs := [⟨UsLaw.Usc.T20.«s1689», "d", some 21⟩], quote := "the number of such investigations initiated" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1689», "e", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1689», "e/1", some 30⟩, rules := [{ kind := .definition, who := "educational institution", what := "includes institution of higher education, elementary school, or secondary school", quote := "The term “educational institution” includes an" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1689», "e/2", some 31⟩, rules := [{ kind := .definition, who := "elementary school; secondary school", what := "meanings given terms in [ref]", quote := "have the meanings given the terms" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1689», "e/3", some 32⟩, rules := [{ kind := .definition, who := "institution of higher education", what := "meaning given term in [ref]", quote := "has the meaning given the term" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32] }
+
+noncomputable def c_s1701 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s1701»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s1701», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1701», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "policy that public school children are entitled to equal educational opportunity", quote := "all children enrolled in public schools" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1701», "a/2", some 2⟩, rules := [{ kind := .purpose, who := "Congress", what := "policy that neighborhood is appropriate basis for school assignments", quote := "the neighborhood is the appropriate basis" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1701», "b", some 3⟩, rules := [{ kind := .purpose, who := "Congress", what := "specify appropriate remedies for removing vestiges of dual school system", quote := "purpose of this subchapter to specify" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s1702 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s1702»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s1702», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1702», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "maintenance of dual school systems denies equal protection of the laws", quote := "the maintenance of dual school systems" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1702», "a/2", some 2⟩, rules := [{ kind := .purpose, who := "Congress", what := "agencies have engaged in reorganization, reassignment, and extensive student transportation", quote := "many local educational agencies have been" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1702», "a/3", some 3⟩, rules := [{ kind := .purpose, who := "Congress", what := "desegregation plans with extensive transportation deplete financial resources", quote := "has, in many cases, required local" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1702», "a/4", some 4⟩, rules := [{ kind := .purpose, who := "Congress", what := "student transportation creating health or safety risks or disrupting education is excessive", quote := "transportation of students which creates serious" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1702», "a/5", some 5⟩, rules := [{ kind := .purpose, who := "Congress", what := "risks and harms from excessive transportation are particularly great for grades 1-6", quote := "risks and harms created by excessive" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1702», "a/6", some 6⟩, rules := [{ kind := .purpose, who := "Congress", what := "court guidelines for dismantling dual systems have been incomplete and imperfect", quote := "the guidelines provided by the courts" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1702», "b", some 7⟩, rules := [{ kind := .purpose, who := "Congress", what := "specify appropriate remedies for eliminating vestiges of dual school systems", quote := "specify appropriate remedies for the elimination" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s1703 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s1703»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s1703», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1703», "a", some 0⟩, rules := [{ kind := .prohibition, who := "State", what := "deny equal educational opportunity by deliberate student segregation by agency", quote := "the deliberate segregation by an educational" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1703», "b", some 1⟩, rules := [{ kind := .prohibition, who := "State", what := "deny equal opportunity by failure to remove dual system vestiges", quote := "the failure of an educational agency" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1703», "c", some 2⟩, rules := [{ kind := .prohibition, who := "State", what := "deny equal opportunity by assignment resulting in greater segregation than closest school", quote := "the assignment by an educational agency" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1703», "d", some 3⟩, rules := [{ kind := .prohibition, who := "State", what := "deny equal opportunity by discrimination in faculty or staff employment or assignment", exc := ["to fulfill purposes of subsection (f)"], refs := [⟨UsLaw.Usc.T20.«s1703», "f", some 5⟩], quote := "discrimination by an educational agency on" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1703», "e", some 4⟩, rules := [{ kind := .prohibition, who := "State", what := "deny equal opportunity by transferring student with purpose and effect of increasing segregation", quote := "the transfer by an educational agency" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1703», "f", some 5⟩, rules := [{ kind := .prohibition, who := "State", what := "deny equal opportunity by failure to overcome language barriers impeding participation", quote := "the failure by an educational agency" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s1704 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s1704»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s1704», "", none⟩, rules := [{ kind := .effect, who := "educational agency", what := "failure to attain student balance is not denial of equal opportunity", quote := "shall not constitute a denial of" }] }],
+    worded := [none] }
+
+noncomputable def c_s1705 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s1705»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s1705», "", none⟩, rules := [{ kind := .effect, who := "assignment of student", what := "assignment to nearest school is not denial of equal opportunity", exc := ["assignment or school location purpose is segregating students"], quote := "is not a denial of equal" }] }],
+    worded := [none] }
+
+noncomputable def c_s1706 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s1706»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s1706», "", none⟩, rules := [{ kind := .right, who := "individual denied equal educational opportunity", what := "institute civil action in appropriate district court", quote := "may institute a civil action in" },
+        { kind := .permission, who := "Attorney General", what := "institute civil action in district court on behalf of individual", quote := "may also institute such a civil" }] }],
+    worded := [none] }
+
+noncomputable def c_s1707 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s1707»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s1707», "", none⟩, rules := [{ kind := .effect, who := "residential shifts in population", what := "school population changes do not constitute cause for new desegregation action", when := "court determines system is desegregated or unitary", quote := "shall not, per se, constitute" }] }],
+    worded := [none] }
+
+noncomputable def c_s1708 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s1708»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s1708», "", none⟩, rules := [{ kind := .power, who := "appropriate district court of the United States", what := "have and exercise jurisdiction of proceedings instituted under [ref]", quote := "shall have and exercise jurisdiction of" }] }],
+    worded := [none] }
+
+noncomputable def c_s1709 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s1709»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s1709», "", none⟩, rules := [{ kind := .permission, who := "Attorney General", what := "intervene in civil action instituted by individual upon timely application", quote := "may intervene in such action upon" }] }],
+    worded := [none] }
+
+noncomputable def c_s1710 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s1710»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s1710», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1710», "a", some 0⟩, rules := [{ kind := .procedure, who := "Attorney General", what := "give appropriate educational agency notice of condition violating part 2", when := "before instituting civil action under [ref]", quote := "gives to the appropriate educational agency" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1710», "b", some 1⟩, rules := [{ kind := .procedure, who := "Attorney General", what := "certify to district court that agency failed to take remedial action", when := "before instituting civil action under [ref]", quote := "certifies to the appropriate district court" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s1712 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s1712»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s1712», "", none⟩, rules := [{ kind := .duty, who := "court, department, or agency of the United States", what := "seek or impose only remedies essential to correct particular denials", quote := "shall seek or impose only such" }] }],
+    worded := [none] }
+
+noncomputable def c_s1713 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s1713»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s1713», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1713», "a", some 0⟩, rules := [{ kind := .duty, who := "court, department, or agency of the United States", what := "consider assigning students to closest schools considering capacities and barriers", quote := "assigning students to the schools closest" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1713», "b", some 1⟩, rules := [{ kind := .duty, who := "court, department, or agency of the United States", what := "consider assigning students to closest schools taking into account only capacities", quote := "assigning students to the schools closest" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1713», "c", some 2⟩, rules := [{ kind := .duty, who := "court, department, or agency of the United States", what := "consider permitting student transfers from majority to minority race schools", quote := "permitting students to transfer from a" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1713», "d", some 3⟩, rules := [{ kind := .duty, who := "court, department, or agency of the United States", what := "consider creating or revising attendance zones or grade structures without transportation", quote := "the creation or revision of attendance" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1713», "e", some 4⟩, rules := [{ kind := .duty, who := "court, department, or agency of the United States", what := "consider constructing new schools or closing inferior schools", quote := "the construction of new schools or" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1713», "f", some 5⟩, rules := [{ kind := .duty, who := "court, department, or agency of the United States", what := "consider constructing or establishing magnet schools", quote := "the construction or establishment of magnet" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1713», "g", some 6⟩, rules := [{ kind := .duty, who := "court, department, or agency of the United States", what := "consider developing any other educationally sound and feasible plan", refs := [⟨UsLaw.Usc.T20.«s1714», "", none⟩, ⟨UsLaw.Usc.T20.«s1715», "", none⟩], quote := "the development and implementation of any" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s1714 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s1714»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s1714», "a", some 0⟩, rules := [{ kind := .prohibition, who := "court, department, or agency of the United States", what := "order transportation of student to school beyond closest or next closest", quote := "No court, department, or agency" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1714», "b", some 1⟩, rules := [{ kind := .prohibition, who := "court, department, or agency of the United States", what := "require transportation posing health risk or significantly impinging on education", quote := "No court, department, or agency" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1714», "c", some 2⟩, rules := [{ kind := .prohibition, who := "court, department, or agency of the United States", what := "require agency to implement plan requiring transportation for residential shifts", when := "court determines system desegregated or unitary", quote := "no educational agency because of such" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s1715 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s1715»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s1715», "", none⟩, rules := [{ kind := .prohibition, who := "court, department, or agency of the United States", what := "ignore or alter State school district lines in formulating remedies", exc := ["lines drawn to segregate on race, color, sex, national origin"], refs := [⟨UsLaw.Usc.T20.«s1712», "", none⟩, ⟨UsLaw.Usc.T20.«s1713», "", none⟩], quote := "shall not be ignored or altered" }] }],
+    worded := [none] }
+
+noncomputable def c_s1716 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s1716»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s1716», "", none⟩, rules := [{ kind := .exemption, who := "educational agency", what := "proposing, adopting, or implementing voluntary lawful desegregation plan is not prohibited", quote := "Nothing in this subchapter prohibits an" },
+        { kind := .exemption, who := "court, department, or agency of the United States", what := "approving implementation of voluntarily proposed agency plan is not prohibited", quote := "nor shall any court, department" }] }],
+    worded := [none] }
+
+noncomputable def c_s1717 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s1717»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s1717», "", none⟩, rules := [{ kind := .right, who := "parent, guardian, or educational agency", what := "seek to reopen or intervene in implementation of court order", cond := ["travel time or distance risks health or impinges education"], quote := "may seek to reopen or intervene" }] }],
+    worded := [none] }
+
+noncomputable def c_s1718 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s1718»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s1718», "", none⟩, rules := [{ kind := .power, who := "court of the United States", what := "terminate transportation order if agency satisfies constitutional requirements", quote := "may, to the extent of such" },
+        { kind := .duty, who := "court of initial jurisdiction", what := "state in order basis for decision to terminate order", quote := "The court of initial jurisdiction shall" },
+        { kind := .effect, who := "termination of order", what := "termination stayed pending final appeal or expiration of appeal time", quote := "shall be stayed pending a final" },
+        { kind := .prohibition, who := "court of the United States", what := "enter additional transportation order unless agency fails fifth or fourteenth amendments", quote := "No additional order requiring such educational" }] }],
+    worded := [none] }
+
+noncomputable def c_s1720 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s1720»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s1720», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1720», "a", some 0⟩, rules := [{ kind := .definition, who := "educational agency", what := "local educational agency or State educational agency defined by ESEA", quote := "The term “educational agency” means" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1720», "b", some 1⟩, rules := [{ kind := .definition, who := "local educational agency", what := "local educational agency as defined by section 801(f) of ESEA", quote := "The term “local educational agency”" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1720», "c", some 2⟩, rules := [{ kind := .definition, who := "segregation", what := "operation of school system with students separated on prohibited basis", quote := "The term “segregation” means the" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1720», "d", some 3⟩, rules := [{ kind := .definition, who := "desegregation", what := "desegregation as defined by [ref]", quote := "The term “desegregation” means desegregation" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1720», "e", some 4⟩, rules := [{ kind := .effect, who := "educational agency", what := "deemed to transport student if paying any part of transportation cost", quote := "shall be deemed to transport a" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s1721 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s1721»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s1721», "", none⟩, rules := [{ kind := .effect, who := "provision of subchapter", what := "remainder of subchapter unaffected if any provision held invalid", quote := "the remainder of the provisions of" }] }],
+    worded := [none] }
+
+noncomputable def c_s1751 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s1751»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s1751», "", none⟩, rules := [{ kind := .effect, who := "Act", what := "no provision requires student or teacher assignment or transportation for imbalance", quote := "No provision of this Act shall" }] }],
+    worded := [none] }
+
+noncomputable def c_s1752 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s1752»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s1752», "", none⟩, rules := [{ kind := .duty, who := "United States district court", what := "postpone effectiveness of student transfer or transportation order pending appeals", when := "until appeals exhausted or time expired", quote := "the effectiveness of such order shall" }] }],
+    worded := [none] }
+
+noncomputable def c_s1753 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s1753»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s1753», "", none⟩, rules := [{ kind := .duty, who := "State or local authorities", what := "rules of evidence proving racial discrimination in student assignment are uniform", scope := "throughout the United States", quote := "The rules of evidence required to" }] }],
+    worded := [none] }
+
+noncomputable def c_s1754 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s1754»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s1754», "", none⟩, rules := [{ kind := .effect, who := "proviso of section 407(a) of Civil Rights Act of 1964", what := "applies to all public school pupils and systems under all conditions", scope := "nationwide", refs := [⟨UsLaw.Usc.T42.«s2000c–6», "a", some 0⟩], quote := "shall apply to all public school" }] }],
+    worded := [none] }
+
+noncomputable def c_s1755 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s1755»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s1755», "", none⟩, rules := [{ kind := .prohibition, who := "court of the United States", what := "order desegregation plan involving student transportation unless alternative remedies inadequate", when := "after June 30, 1974", quote := "no court of the United States" }] }],
+    worded := [none] }
+
+noncomputable def c_s1756 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s1756»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s1756», "", none⟩, rules := [{ kind := .prohibition, who := "court, department, or agency of the United States", what := "ignore or alter State school district lines in formulating remedies", exc := ["lines drawn, maintained, or crossed with segregative purpose and effect"], quote := "shall not be ignored or altered" }] }],
+    worded := [none] }
+
+noncomputable def c_s1757 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s1757»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s1757», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s1757», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "recognize forced transportation for desegregation is controversial", quote := "forced transportation of elementary and secondary" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1757», "a/2", some 2⟩, rules := [{ kind := .purpose, who := "Congress", what := "recognize forced transportation after school year start is unsound", quote := "after the commencement of an academic" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1757», "b", some 3⟩, rules := [{ kind := .prohibition, who := "court, department, or agency of the United States", what := "make student desegregation transportation order effective before academic school year", quote := "shall be effective until the beginning" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1757», "c", some 4⟩, rules := [{ kind := .definition, who := "“academic school year”", what := "customary beginning of classes pursuant to regulations", refs := [⟨UsLaw.Usc.T20.«s1757», "b", some 3⟩], quote := "“academic school year” means, pursuant to" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s1757», "d", some 5⟩, rules := [{ kind := .effect, who := "/us/usc/t20/s1757", what := "apply to orders not implemented at 1974–1975 academic year beginning", quote := "apply to any order which was not" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s1758 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s1758»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s1758», "", none⟩, rules := [{ kind := .prohibition, who := "court or officer of the United States", what := "enter plan enforcement order before LEA has notice and opportunity", quote := "no court or officer of the United" }] }],
+    worded := [none] }
+
+noncomputable def c_s191 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s191»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s191», "", none⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "establish and maintain national arboretum", quote := "authorized and directed to establish and maintain" },
+        { kind := .power, who := "President", what := "transfer Anacostia River land to Secretary of Agriculture", quote := "authorized to transfer to the jurisdiction" },
+        { kind := .power, who := "Secretary of Agriculture", what := "acquire land within or adjacent to DC", quote := "authorized in his discretion to acquire" },
+        { kind := .effect, who := "purchase price of acquired land", what := "price capped at assessed value plus 25 percent", amt := "<= 125% of assessment", quote := "shall not exceed the full value assessment" }] }],
+    worded := [none] }
+
+noncomputable def c_s193 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s193»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s193», "", none⟩, rules := [{ kind := .effect, who := "national arboretum", what := "be under competent scientific direction", quote := "shall be under competent scientific direction" },
+        { kind := .duty, who := "Secretary of Agriculture", what := "administer arboretum separately but correlated with stations", quote := "shall be administered by the Secretary" }] }],
+    worded := [none] }
+
+noncomputable def c_s194 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s194»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s194», "", none⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "create advisory council for national arboretum", quote := "authorized to create an advisory council" }] }],
+    worded := [none] }
+
+noncomputable def c_s195 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s195»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s195», "", none⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "solicit, accept, hold, and administer gifts for arboretum", quote := "authorized to solicit, accept, receive" },
+        { kind := .effect, who := "property accepted under section", what := "considered gift, bequest, or devise to United States", quote := "considered as a gift, bequest, or devise" },
+        { kind := .duty, who := "Secretary of Agriculture", what := "deposit money and proceeds in separate Treasury fund", quote := "shall be deposited in the Treasury" },
+        { kind := .power, who := "Secretary of Agriculture", what := "order disbursements from separate Treasury gift fund", quote := "disbursed upon order of the Secretary" }] }],
+    worded := [none] }
+
+noncomputable def c_s196 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s196»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s196», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s196», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "negotiate concessions and agreements with complementary nonprofits", refs := [⟨UsLaw.Usc.T20.«s196», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T20.«s196», "a/1/B", some 3⟩], quote := "negotiate concessions and agreements for the" },
+        { kind := .duty, who := "organizations with concessions", what := "use net proceeds exclusively for arboretum purposes", refs := [⟨UsLaw.Usc.T20.«s196», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T20.«s196», "a/1/B", some 3⟩], quote := "shall be used exclusively for" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s196», "a/1/A", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s196», "a/1/B", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s196», "a/2", some 4⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "provide commercial concessions for food, drink, and nursery", cond := ["proposal negotiated after reasonable public notice"], quote := "provide by concession, on such terms" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s196», "a/3", some 5⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "dispose of excess property to maximize revenue", exc := ["free dissemination of seeds under law"], quote := "dispose of excess property, including excess" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s196», "a/4", some 6⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "charge reasonable fees for temporary use of facilities", quote := "charge such fees as the Secretary" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s196», "a/5", some 7⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "charge reasonable fees for commercial photography or cinematography", quote := "charge such fees as the Secretary" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s196», "a/6", some 8⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "publish informational materials concerning Arboretum", quote := "publish, in print and electronically" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s196», "a/7", some 9⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "license National Arboretum name and logo", quote := "license use of the National Arboretum" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s196», "b", some 10⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "retain activity funds in special Treasury fund", quote := "shall be retained in a special fund" },
+        { kind := .effect, who := "amounts in special fund", what := "available to Secretary without appropriation for Arboretum", quote := "available to the Secretary of Agriculture, without" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s196», "c", some 11⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "accept voluntary services for benefit of Arboretum", quote := "may accept the voluntary services" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s196», "d", some 12⟩, rules := [{ kind := .permission, who := "nonprofit organization", what := "recognize donors with advance approval of Secretary", refs := [⟨UsLaw.Usc.T20.«s196», "a/1", some 1⟩], quote := "may recognize donors if that recognition" },
+        { kind := .duty, who := "Secretary of Agriculture", what := "broadly exercise discretion to fullest extent allowed", quote := "shall broadly exercise the discretion" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s197 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s197»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s197», "", none⟩, rules := [{ kind := .permission, who := "Secretary of Agriculture", what := "construct Chinese Garden at National Arboretum", refs := [⟨UsLaw.Usc.T20.«s197», "1", some 0⟩, ⟨UsLaw.Usc.T20.«s197», "2", some 1⟩, ⟨UsLaw.Usc.T20.«s197», "3", some 2⟩], quote := "A Chinese Garden may be constructed" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s197», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s197», "2", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s197», "3", some 2⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s2001 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s2001»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s2001», "", none⟩, rules := [{ kind := .purpose, who := "Congress", what := "honor President Truman through perpetual education scholarship program", quote := "honor former President Harry S Truman through" }] }],
+    worded := [none] }
+
+noncomputable def c_s2002 : Coverage :=
+  { sec := UsLaw.Usc.T20.«s2002»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T20.«s2002», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s2002», "1", some 0⟩, rules := [{ kind := .definition, who := "“Board”", what := "Board of Trustees of Harry S Truman Scholarship Foundation", quote := "“Board” means the Board of Trustees" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s2002», "2", some 1⟩, rules := [{ kind := .definition, who := "“Foundation”", what := "Harry S Truman Scholarship Foundation", quote := "“Foundation” means the Harry S Truman" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s2002», "3", some 2⟩, rules := [{ kind := .definition, who := "“fund”", what := "Harry S Truman Memorial Scholarship Fund", quote := "“fund” means the Harry S Truman" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s2002», "4", some 3⟩, rules := [{ kind := .definition, who := "“institution of higher education”", what := "institution as defined by referenced provision", quote := "“institution of higher education” means any" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s2002», "5", some 4⟩, rules := [{ kind := .definition, who := "“State”", what := "several States, DC, Puerto Rico, Guam, Virgin Islands, American Samoa, Trust Territory", quote := "“State” means each of the several" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s2002», "6", some 5⟩, rules := [{ kind := .definition, who := "“Secretary”", what := "Secretary of the Treasury", quote := "“Secretary” means the Secretary of the" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def all : List Coverage := [c_s9905, c_s9906, c_s1234g, c_s1234h, c_s1234i, c_s124, c_s125, c_s126, c_s127, c_s128, c_s129, c_s130, c_s130a, c_s130aa, c_s130aa_1, c_s130aa_2, c_s130aa_3, c_s130aa_4, c_s130aa_5, c_s1400, c_s1401, c_s1402, c_s1403, c_s1404, c_s1405, c_s1406, c_s1407, c_s1408, c_s1409, c_s1411, c_s1412, c_s1413, c_s1414, c_s1415, c_s1416, c_s1417, c_s1418, c_s1419, c_s1431, c_s1432, c_s1433, c_s1434, c_s1435, c_s1436, c_s1437, c_s1438, c_s1439, c_s1440, c_s1441, c_s1442, c_s1443, c_s1444, c_s1450, c_s1451, c_s1452, c_s1453, c_s1454, c_s1455, c_s1461, c_s1462, c_s1463, c_s1464, c_s1465, c_s1466, c_s1470, c_s1471, c_s1472, c_s1473, c_s1474, c_s1475, c_s1481, c_s1482, c_s1651, c_s1654, c_s1655, c_s1656, c_s1681, c_s1682, c_s1683, c_s1684, c_s1685, c_s1686, c_s1687, c_s1688, c_s1689, c_s1701, c_s1702, c_s1703, c_s1704, c_s1705, c_s1706, c_s1707, c_s1708, c_s1709, c_s1710, c_s1712, c_s1713, c_s1714, c_s1715, c_s1716, c_s1717, c_s1718, c_s1720, c_s1721, c_s1751, c_s1752, c_s1753, c_s1754, c_s1755, c_s1756, c_s1757, c_s1758, c_s191, c_s193, c_s194, c_s195, c_s196, c_s197, c_s2001, c_s2002]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s1161aa_1, c_s1161b, c_s1161c, c_s1161d, c_s1161e, c_s1161f, c_s1161g, c_s1161h, c_s1161i, c_s1161i_1, c_s1161i_2, c_s1161i_3].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s1161i_4, c_s1161i_5, c_s1161i_6, c_s1161i_7, c_s1161j, c_s1161k, c_s1161l, c_s1161l_1, c_s1161l_2, c_s1161l_3, c_s1161l_4, c_s1161l_5, c_s1161l_6, c_s1161m].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s1161n, c_s1161n_1, c_s1161n_2, c_s1161n_3, c_s1161n_4, c_s1161o, c_s1161p, c_s1161q, c_s1161r, c_s1161s, c_s1161t, c_s1161u, c_s1161v].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s1161w, c_s1161x, c_s1161y, c_s1161z, c_s1221, c_s1221_1, c_s1221_2, c_s1221e_1d, c_s1221e_3, c_s1221e_4, c_s1221j, c_s1223, c_s1225, c_s1226a, c_s1226a_1, c_s1226b, c_s1226c, c_s1226c_1, c_s1228a, c_s1228b, c_s1228c].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok4 : [c_s1231, c_s1231a, c_s1231b_2, c_s1231c, c_s1231d, c_s1231e, c_s1231g, c_s1232, c_s1232a, c_s1232b, c_s1232c, c_s1232d, c_s1232e, c_s1232f, c_s1232g, c_s1232h, c_s1232i, c_s1232j, c_s1234, c_s1234a].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok5 : [c_s1234b, c_s1234c, c_s1234d, c_s1234e, c_s1234f, c_s1234g, c_s1234h, c_s1234i, c_s1400, c_s1401, c_s1402, c_s1403, c_s1404, c_s1405, c_s1406, c_s1407, c_s1408, c_s1409, c_s1411].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok6 : [c_s1412, c_s1413].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok7 : [c_s1414, c_s1415].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok8 : [c_s1416, c_s1417, c_s1418, c_s1419, c_s1431, c_s1432, c_s1433, c_s1434, c_s1435].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok9 : [c_s1436, c_s1437, c_s1438, c_s1439, c_s1440, c_s1441, c_s1442, c_s1443].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s9905, c_s9906, c_s1234g, c_s1234h, c_s1234i, c_s124, c_s125, c_s126, c_s127, c_s128, c_s129, c_s130, c_s130a, c_s130aa, c_s130aa_1, c_s130aa_2, c_s130aa_3, c_s130aa_4, c_s130aa_5, c_s1400, c_s1401, c_s1402, c_s1403, c_s1404, c_s1405, c_s1406, c_s1407, c_s1408, c_s1409, c_s1411].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s1412, c_s1413].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s1414, c_s1415].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s1416, c_s1417, c_s1418, c_s1419, c_s1431, c_s1432, c_s1433, c_s1434, c_s1435].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok4 : [c_s1436, c_s1437, c_s1438, c_s1439, c_s1440, c_s1441, c_s1442, c_s1443, c_s1444, c_s1450, c_s1451, c_s1452, c_s1453, c_s1454].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok5 : [c_s1455, c_s1461, c_s1462, c_s1463, c_s1464, c_s1465, c_s1466, c_s1470, c_s1471, c_s1472].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok6 : [c_s1473, c_s1474, c_s1475, c_s1481, c_s1482, c_s1651, c_s1654, c_s1655, c_s1656, c_s1681, c_s1682, c_s1683, c_s1684, c_s1685, c_s1686, c_s1687, c_s1688, c_s1689, c_s1701, c_s1702, c_s1703, c_s1704, c_s1705, c_s1706, c_s1707, c_s1708, c_s1709, c_s1710, c_s1712, c_s1713, c_s1714, c_s1715, c_s1716, c_s1717, c_s1718, c_s1720, c_s1721, c_s1751, c_s1752, c_s1753, c_s1754, c_s1755, c_s1756, c_s1757, c_s1758, c_s191, c_s193, c_s194, c_s195, c_s196, c_s197, c_s2001, c_s2002].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T20.N5

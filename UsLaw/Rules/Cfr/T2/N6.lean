@@ -1,1279 +1,1252 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Cfr.T2.S0
+import UsLaw.Cfr.T2.A0
 import UsLaw.Cfr.T2.S1
 import UsLaw.Cfr.T2.S2
-import UsLaw.Cfr.T32.S0
-import UsLaw.Cfr.T48.S4
-import UsLaw.Cfr.T5.S12
-import UsLaw.Usc.T18.S0
-import UsLaw.Usc.T18.S1
-import UsLaw.Usc.T26.S1
-import UsLaw.Usc.T28.S1
-import UsLaw.Usc.T35.S0
-import UsLaw.Usc.T42.S23
+import UsLaw.Cfr.T2.S3
+import UsLaw.Cfr.T21.S4
+import UsLaw.Cfr.T48.S27
+import UsLaw.Cfr.T5.S1
+import UsLaw.Usc.T15.S4
+import UsLaw.Usc.T20.S0
+import UsLaw.Usc.T21.S2
+import UsLaw.Usc.T25.S6
+import UsLaw.Usc.T29.S3
+import UsLaw.Usc.T31.S0
+import UsLaw.Usc.T31.S1
+import UsLaw.Usc.T41.S0
+import UsLaw.Usc.T42.S25
+import UsLaw.Usc.T5.S1
+import UsLaw.Usc.T51.S0
 
 namespace UsLaw.Rules.Cfr.T2.N6
 open UsLaw
 
-noncomputable def c_s1120_610 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s1120.610»,
+noncomputable def c_s180_875 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s180.875»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s1120.610», "", none⟩, rules := [{ kind := .effect, who := "source of national policy requirements", what := "2 CFR part 1122 for grant or cooperative agreement", quote := "The source of national policy requirements" }] }],
+      { loc := ⟨UsLaw.Cfr.T2.«s180.875», "", none⟩, rules := [{ kind := .right, who := "debarred person", what := "request reconsideration or reduction of debarment in writing", quote := "you may ask the debarring official" },
+        { kind := .duty, who := "debarred person", what := "submit reconsideration request in writing with documentation", quote := "must submit your request in writing" }] }],
     worded := [none] }
 
-noncomputable def c_s1120_615 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s1120.615»,
+noncomputable def c_s180_880 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s180.880»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s1120.615», "", none⟩, rules := [{ kind := .other, who := "DoD Components", what := "are strongly encouraged to incorporate national policy standard wording by reference", refs := [⟨UsLaw.Cfr.T2.«s1120.515», "b", some 3⟩], quote := "DoD Components are strongly encouraged to" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1120.615», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1120.615», "b", some 1⟩, rules := [] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s1120_700 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s1120.700»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s1120.700», "", none⟩, rules := [{ kind := .other, who := "requirement", what := "is appropriately included in programmatic requirements if meeting specified criteria", refs := [⟨UsLaw.Cfr.T2.«s1120.500», "", none⟩, ⟨UsLaw.Cfr.T2.«s1120.600», "", none⟩], quote := "A requirement is most appropriately included" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1120.700», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1120.700», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1120.700», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1120.700», "d", some 3⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s1120_705 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s1120.705»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s1120.705», "", none⟩, rules := [{ kind := .effect, who := "standard award format", what := "include programmatic requirements as Subdivision D of general terms", refs := [⟨UsLaw.Cfr.T2.«s1120.4», "b", some 8⟩], quote := "includes programmatic requirements as Subdivision D" }] }],
-    worded := [none] }
-
-noncomputable def c_s1120_710 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s1120.710»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s1120.710», "", none⟩, rules := [{ kind := .other, who := "Subdivision D programmatic requirements", what := "may include acknowledgment, security disclosure alerts, and non-Federal personnel reservation", refs := [⟨UsLaw.Cfr.T2.«s1120.710», "a", some 0⟩, ⟨UsLaw.Cfr.T2.«s1120.710», "b", some 1⟩, ⟨UsLaw.Cfr.T2.«s1120.710», "c", some 2⟩], quote := "Examples of provisions appropriately included as" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1120.710», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1120.710», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1120.710», "c", some 2⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s1122_1 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s1122.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s1122.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "2 CFR part 1122", what := "specify standard format and wording for national policy requirements", quote := "This part specifies a standard format" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1122.1», "b", some 1⟩, rules := [{ kind := .purpose, who := "2 CFR part 1122", what := "implement OMB guidance and national policy requirements", refs := [⟨UsLaw.Cfr.T2.«s200.300», "", none⟩], quote := "It thereby implements" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1122.1», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1122.1», "b/2", some 3⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s1122_100 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s1122.100»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s1122.100», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1122.100», "a", some 0⟩, rules := [{ kind := .purpose, who := "subpart A of 2 CFR part 1122", what := "provide direction to DoD Components on constructing national policy articles", quote := "Direction to DoD Components on how" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1122.100», "b", some 1⟩, rules := [{ kind := .purpose, who := "subpart A of 2 CFR part 1122", what := "provide standard wording for commonly applicable national policy requirements", quote := "Standard wording for national policy requirements" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s1122_105 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s1122.105»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s1122.105», "a", some 0⟩, rules := [{ kind := .other, who := "Appendices A through D to part 1122", what := "provide standard wording of terms and conditions for four articles", refs := [⟨UsLaw.Cfr.T2.«p1122/app-Appendix-A-to-Part-1122», "", none⟩, ⟨UsLaw.Cfr.T2.«p1122/app-Appendix-B-to-Part-1122», "", none⟩], quote := "Appendices A through D of this" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1122.105», "b", some 1⟩, rules := [{ kind := .other, who := "2 CFR part 1122", what := "allocate national policy subjects to NP Articles I through IV", quote := "The following table shows which national" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1122_110 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s1122.110»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s1122.110», "", none⟩, rules := [{ kind := .effect, who := "NP Articles I through IV", what := "include Section A for cross-cutting and Section B for program-specific", refs := [⟨UsLaw.Cfr.T2.«s1122.110», "a", some 0⟩, ⟨UsLaw.Cfr.T2.«s1122.110», "b", some 1⟩], quote := "Each of NP Articles I through" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1122.110», "a", some 0⟩, rules := [{ kind := .effect, who := "Section A of each article", what := "include cross-cutting national policy requirements with standard wording", quote := "Section A of each article includes" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1122.110», "b", some 1⟩, rules := [{ kind := .effect, who := "Section B of each article", what := "be reserved for program-specific national policy requirements", quote := "Section B of each article is" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s1122_115 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s1122.115»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s1122.115», "a", some 0⟩, rules := [{ kind := .duty, who := "DoD Component", what := "include standard wording for applicable cross-cutting requirements in Section A", refs := [⟨UsLaw.Cfr.T2.«p1122/app-Appendix-A-to-Part-1122», "", none⟩, ⟨UsLaw.Cfr.T2.«p1122/app-Appendix-B-to-Part-1122», "", none⟩], quote := "must include the standard wording provided" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1122.115», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1122.115», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1122.115», "b", some 3⟩, rules := [{ kind := .permission, who := "DoD Component", what := "reserve or omit inapplicable Section A paragraphs", cond := ["requirement will not apply to awards or subawards"], quote := "may reserve or omit any paragraph" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1122.115», "c/1", some 5⟩, rules := [{ kind := .permission, who := "DoD Component", what := "use different wording if authorized or required by statute or regulation", quote := "may use different wording for a" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1122.115», "c/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1122.115», "c/2/i", some 7⟩, rules := [{ kind := .duty, who := "DoD Component", what := "include required alternate wording in Section B of appropriate article", cond := ["different wording is authorized or required"], refs := [⟨UsLaw.Cfr.T2.«s1122.115», "c/1", some 5⟩], quote := "Must include the wording required by" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1122.115», "c/2/ii", some 8⟩, rules := [{ kind := .permission, who := "DoD Component", what := "reserve Section A paragraph or cross-reference to Section B", cond := ["different wording is included in Section B"], refs := [⟨UsLaw.Cfr.T2.«s1122.115», "c/2/i", some 7⟩], quote := "May either reserve the paragraph of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s1122_120 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s1122.120»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s1122.120», "", none⟩, rules := [{ kind := .duty, who := "DoD Component", what := "include applicable unaddressed national policy requirement in Section B", cond := ["subject to national policy requirement not in standard wording"], quote := "the DoD Component must include the" }] }],
-    worded := [none] }
-
-noncomputable def c_s1122_2 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s1122.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s1122.2», "", none⟩, rules := [{ kind := .definition, who := "national policy requirement", what := "requirement prescribed by legal authority outside administrative requirements during performance", refs := [⟨UsLaw.Cfr.T2.«s1122.2», "a", some 0⟩, ⟨UsLaw.Cfr.T2.«s1122.2», "b", some 1⟩, ⟨UsLaw.Cfr.T2.«s1122.2», "c", some 2⟩], quote := "national policy requirement is a requirement" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1122.2», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1122.2», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1122.2», "c", some 2⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s1122_3 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s1122.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s1122.3», "", none⟩, rules := [{ kind := .effect, who := "source definition", what := "take precedence over definition in 2 CFR part B", quote := "takes precedence over the definition in" }] }],
-    worded := [none] }
-
-noncomputable def c_s1125_10 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s1125.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s1125.10», "", none⟩, rules := [{ kind := .effect, who := "DoD", what := "adopts OMB guidance in 2 CFR part 180", quote := "This part adopts the Office" }] }],
-    worded := [none] }
-
-noncomputable def c_s1125_1010 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s1125.1010»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s1125.1010», "", none⟩, rules := [{ kind := .definition, who := "DoD Components' suspending officials", what := "officials identified in 48 CFR part 209 subpart 209.4", quote := "suspending officials for nonprocurement transactions" }] }],
-    worded := [none] }
-
-noncomputable def c_s1125_137 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s1125.137»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s1125.137», "", none⟩, rules := [{ kind := .power, who := "specified DoD officials", what := "grant exception for excluded person to participate", refs := [⟨UsLaw.Cfr.T2.«s180.135», "", none⟩], quote := "have the authority to grant an exception" }] }],
-    worded := [none] }
-
-noncomputable def c_s1125_20 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s1125.20»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s1125.20», "", none⟩, rules := [{ kind := .effect, who := "2 CFR part 180 guidelines", what := "apply to DoD nonprocurement except section 845 transactions", quote := "implements the OMB guidelines in 2 CFR" }] }],
-    worded := [none] }
-
-noncomputable def c_s1125_220 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s1125.220»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s1125.220», "", none⟩, rules := [{ kind := .effect, who := "DoD nonprocurement debarment coverage", what := "does not extend beyond first-tier procurement contracts", refs := [⟨UsLaw.Cfr.T2.«s180.220», "c", some 7⟩], quote := "does not extend coverage of nonprocurement" }] }],
-    worded := [none] }
-
-noncomputable def c_s1125_30 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s1125.30»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s1125.30», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1125.30», "a", some 0⟩, rules := [{ kind := .effect, who := "this part and 2 CFR part 180", what := "apply to participant or principal in covered transaction", exc := ["section 845 transaction"], refs := [⟨UsLaw.Cfr.T2.«s1125.20», "", none⟩, ⟨UsLaw.Cfr.T2.«s180.970», "", none⟩], quote := "apply to you if you are" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1125.30», "b", some 1⟩, rules := [{ kind := .effect, who := "this part and 2 CFR part 180", what := "apply to respondent in suspension or debarment action", quote := "apply to you if you are" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1125.30», "c", some 2⟩, rules := [{ kind := .effect, who := "this part and 2 CFR part 180", what := "apply to DoD debarment or suspension official", quote := "apply to you if you are" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1125.30», "d", some 3⟩, rules := [{ kind := .effect, who := "this part and 2 CFR part 180", what := "apply to DoD official authorized to enter covered transaction", quote := "apply to you if you are" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s1125_332 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s1125.332»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s1125.332», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1125.332», "a", some 0⟩, rules := [{ kind := .duty, who := "participant in covered transaction", what := "require lower-tier participant to comply with 2 CFR 180 subpart C", quote := "must include a term or condition" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1125.332», "b", some 1⟩, rules := [{ kind := .duty, who := "participant in covered transaction", what := "require lower-tier participant to pass requirement down", refs := [⟨UsLaw.Cfr.T2.«s1125.332», "a", some 0⟩], quote := "include a similar term or condition" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s1125_40 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s1125.40»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s1125.40», "a", some 0⟩, rules := [{ kind := .duty, who := "you", what := "follow OMB guidance in 2 CFR 180", quote := "You must follow the policies" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1125.40», "b", some 1⟩, rules := [{ kind := .duty, who := "you", what := "follow supplemented OMB policies and procedures", refs := [⟨UsLaw.Cfr.T2.«s1125.137», "", none⟩, ⟨UsLaw.Cfr.T2.«s1125.220», "", none⟩, ⟨UsLaw.Cfr.T2.«s1125.332», "", none⟩, ⟨UsLaw.Cfr.T2.«s1125.425», "", none⟩, ⟨UsLaw.Cfr.T2.«s1125.437», "", none⟩, ⟨UsLaw.Cfr.T2.«s1125.930», "", none⟩, ⟨UsLaw.Cfr.T2.«s1125.1010», "", none⟩], quote := "you must follow the policies and procedures" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1125.40», "c", some 2⟩, rules := [{ kind := .effect, who := "DoD policies and procedures", what := "match unsupplemented OMB guidance in 2 CFR 180", refs := [⟨UsLaw.Cfr.T2.«s1125.40», "b", some 1⟩], quote := "DoD policies and procedures are the same" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s1125_425 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s1125.425»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s1125.425», "", none⟩, rules := [{ kind := .duty, who := "DoD Component official", what := "check if person is excluded before obligating additional funding", when := "obligating additional funding for pre-existing grant", refs := [⟨UsLaw.Cfr.T2.«s180.425», "", none⟩, ⟨UsLaw.Cfr.T32.«s22.520», "e/5", some 19⟩], quote := "you as a DoD Component official must check" }] }],
-    worded := [none] }
-
-noncomputable def c_s1125_437 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s1125.437»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s1125.437», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1125.437», "a", some 0⟩, rules := [{ kind := .duty, who := "DoD Component official", what := "require participant compliance with 2 CFR 180 and this part", quote := "must include a term or condition" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1125.437», "b", some 1⟩, rules := [{ kind := .duty, who := "DoD Component official", what := "require participant to include term in lower-tier covered transactions", refs := [⟨UsLaw.Cfr.T2.«s1125.437», "a", some 0⟩], quote := "Include a similar term or condition" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s1125_930 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s1125.930»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s1125.930», "", none⟩, rules := [{ kind := .definition, who := "DoD Components' debarring officials", what := "officials identified in 48 CFR part 209 subpart 209.4", quote := "debarring officials for nonprocurement transactions" }] }],
-    worded := [none] }
-
-noncomputable def c_s1125_937 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s1125.937»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s1125.937», "", none⟩, rules := [{ kind := .definition, who := "DoD Component", what := "specified DoD entities authorized to award nonprocurement transactions", quote := "DoD Component means the Office" }] }],
-    worded := [none] }
-
-noncomputable def c_s1126_1 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s1126.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s1126.1», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1126.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "this subchapter", what := "addresses general terms and conditions governing administrative requirements", refs := [⟨UsLaw.Cfr.T2.«s1126.1», "a/1", some 1⟩, ⟨UsLaw.Cfr.T2.«s1126.1», "a/2", some 2⟩, ⟨UsLaw.Cfr.T2.«s1126.1», "a/3", some 3⟩], quote := "Addresses general terms and conditions" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1126.1», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1126.1», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1126.1», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1126.1», "b", some 4⟩, rules := [{ kind := .effect, who := "this subchapter", what := "implements OMB guidance in 2 CFR part 200", quote := "implements OMB guidance in 2 CFR" }] }],
+      { loc := ⟨UsLaw.Cfr.T2.«s180.880», "", none⟩, rules := [{ kind := .power, who := "debarring official", what := "reduce or terminate debarment based on enumerated reasons", refs := [⟨UsLaw.Cfr.T2.«s180.880», "a", some 0⟩, ⟨UsLaw.Cfr.T2.«s180.880», "b", some 1⟩, ⟨UsLaw.Cfr.T2.«s180.880», "c", some 2⟩, ⟨UsLaw.Cfr.T2.«s180.880», "d", some 3⟩, ⟨UsLaw.Cfr.T2.«s180.880», "e", some 4⟩], quote := "may reduce or terminate your debarment" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s180.880», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s180.880», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s180.880», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s180.880», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s180.880», "e", some 4⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s1126_2 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s1126.2»,
+noncomputable def c_s180_885 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s180.885»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s1126.2», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1126.2», "a/1", some 1⟩, rules := [{ kind := .effect, who := "this subchapter", what := "applies to DoD Components awarding specified cost-type awards", quote := "Applies to DoD Components that award" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1126.2», "a/2", some 2⟩, rules := [{ kind := .effect, who := "this subchapter", what := "imposes requirements on recipients indirectly through award terms", refs := [⟨UsLaw.Cfr.T2.«s1126.2», "a/1", some 1⟩], quote := "Does not directly impose requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1126.2», "b", some 3⟩, rules := [{ kind := .effect, who := "this subchapter", what := "applies to cost-type awards except Technology Investment Agreements", exc := ["Technology Investment Agreements under 32 CFR 37"], refs := [⟨UsLaw.Cfr.T2.«s1126.2», "a/1", some 1⟩], quote := "applies to DoD Components' cost-type grants" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s1126_3 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s1126.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s1126.3», "a", some 0⟩, rules := [{ kind := .prohibition, who := "DoD Component", what := "grant any exception to requirements in this subchapter", cond := ["exception is prohibited or inconsistent"], refs := [⟨UsLaw.Cfr.T2.«s1126.3», "a/1", some 1⟩, ⟨UsLaw.Cfr.T2.«s1126.3», "a/2", some 2⟩], quote := "may not grant any exception" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1126.3», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1126.3», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1126.3», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1126.3», "b/1", some 4⟩, rules := [{ kind := .permission, who := "DoD Component", what := "incorporate requirement inconsistent with subchapter in terms and conditions", cond := ["specifically authorized or required by statute or regulation"], quote := "may incorporate a requirement" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1126.3», "b/2", some 5⟩, rules := [{ kind := .power, who := "Head of the DoD Component or designee", what := "approve individual exception affecting only one award", refs := [⟨UsLaw.Cfr.T32.«s21.340», "", none⟩], quote := "may approve an individual exception" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1126.3», "b/3", some 6⟩, rules := [{ kind := .permission, who := "DoD Component", what := "apply less restrictive requirements for small awards", quote := "may apply less restrictive requirements" },
-        { kind := .definition, who := "small award", what := "award with obligated funding not expected to exceed threshold", quote := "small award is an award" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1126.3», "b/4", some 7⟩, rules := [{ kind := .power, who := "Assistant Secretary of Defense for Research and Engineering or designee", what := "approve class exception affecting multiple awards other than small awards", cond := ["OMB concurs when inconsistent with 2 CFR 200"], refs := [⟨UsLaw.Cfr.T32.«s21.340», "", none⟩], quote := "may approve any class exception" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s1126_4 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s1126.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s1126.4», "", none⟩, rules := [{ kind := .purpose, who := "administrative requirements in this subchapter", what := "complement specified provisions for for-profit entities and TIAs", refs := [⟨UsLaw.Cfr.T2.«s1126.4», "a", some 0⟩, ⟨UsLaw.Cfr.T2.«s1126.4», "b", some 1⟩], quote := "administrative requirements specified in this subchapter" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1126.4», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1126.4», "b", some 1⟩, rules := [] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s1126_5 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s1126.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s1126.5», "", none⟩, rules := [{ kind := .purpose, who := "this subchapter", what := "organized into six parts in addition to overview part", quote := "organized into six parts in addition" }] }],
-    worded := [none] }
-
-noncomputable def c_s1126_6 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s1126.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s1126.6», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1126.6», "a/1", some 1⟩, rules := [{ kind := .effect, who := "each appendix", what := "provides standard wording of general terms and conditions", quote := "Each appendix provides the standard wording" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1126.6», "a/2", some 2⟩, rules := [{ kind := .effect, who := "each subpart", what := "provides prescription for DoD Components' use of standard wording", quote := "provides the prescription for DoD Components'" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1126.6», "b", some 3⟩, rules := [{ kind := .purpose, who := "2 CFR part 1128", what := "provides standard wording and prescriptions for FMS Articles", refs := [⟨UsLaw.Cfr.T2.«s1126.5», "", none⟩], quote := "provides the standard wording of general" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1126.6», "b/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1126.6», "b/2", some 5⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s1128_1 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s1128.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "this part", what := "specifies standard wording concerning financial and program management", quote := "specifies standard wording of general terms" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.1», "b", some 1⟩, rules := [{ kind := .purpose, who := "this part", what := "implements specified OMB guidance in 2 CFR part 200", refs := [⟨UsLaw.Cfr.T2.«s1128.1», "b/1", some 2⟩, ⟨UsLaw.Cfr.T2.«s1128.1», "b/2", some 3⟩, ⟨UsLaw.Cfr.T2.«s1128.1», "b/3", some 4⟩], quote := "implements OMB guidance in the following" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.1», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.1», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.1», "b/3", some 4⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s1128_100 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s1128.100»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.100», "", none⟩, rules := [{ kind := .purpose, who := "FMS Article I", what := "specifies standards for recipients' financial management systems", refs := [⟨UsLaw.Cfr.T2.«s1128.100», "a", some 0⟩, ⟨UsLaw.Cfr.T2.«s1128.100», "b", some 1⟩, ⟨UsLaw.Cfr.T2.«s200.301», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.302», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.303», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.328», "", none⟩], quote := "specifies standards for recipients' financial management" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.100», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.100», "b", some 1⟩, rules := [] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s1128_105 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s1128.105»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.105», "a", some 0⟩, rules := [{ kind := .duty, who := "DoD Component", what := "address requirements for recipients' financial management systems in general terms", quote := "general terms and conditions must address" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.105», "b", some 1⟩, rules := [{ kind := .duty, who := "DoD Component", what := "include wording appendix A provides for FMS Article I", exc := ["reserved under paragraph (b)(2)"], refs := [⟨UsLaw.Cfr.T2.«s1128.105», "b/i", some 2⟩, ⟨UsLaw.Cfr.T2.«s1128.105», "b/ii", some 5⟩], quote := "must include the wording appendix A" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.105», "b/i", some 2⟩, rules := [{ kind := .permission, who := "DoD Component", what := "reserve Section A of FMS Article I", cond := ["not possible any States receive awards or subawards"], refs := [⟨UsLaw.Cfr.T2.«s1128.105», "b/i/A", some 3⟩, ⟨UsLaw.Cfr.T2.«s1128.105», "b/i/B", some 4⟩], quote := "Reserve Section A of FMS Article" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.105», "b/i/A", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.105», "b/i/B", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.105», "b/ii", some 5⟩, rules := [{ kind := .permission, who := "DoD Component", what := "reserve paragraph B.6 of FMS Article I", cond := ["Component will not require relating financial data to performance"], quote := "Reserve paragraph B.6 of FMS" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s1128_2 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s1128.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.2», "", none⟩, rules := [{ kind := .purpose, who := "this part and other parts in this subchapter", what := "apply to awards and entities described at 2 CFR 1126.2", refs := [⟨UsLaw.Cfr.T2.«s1126.2», "", none⟩], quote := "types of awards and entities to which" }] }],
-    worded := [none] }
-
-noncomputable def c_s1128_200 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s1128.200»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.200», "", none⟩, rules := [{ kind := .purpose, who := "FMS Article II", what := "contains requirements related to payments under an award", refs := [⟨UsLaw.Cfr.T2.«s200.305», "", none⟩], quote := "contains requirements related to payments under" }] }],
-    worded := [none] }
-
-noncomputable def c_s1128_205 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s1128.205»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.205», "a", some 0⟩, rules := [{ kind := .duty, who := "DoD Component", what := "address payment method, timing, amounts, frequency, and depositories", quote := "general terms and conditions must address" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.205», "b", some 1⟩, rules := [{ kind := .duty, who := "DoD Component", what := "include wording appendix B provides for FMS Article II", refs := [⟨UsLaw.Cfr.T2.«s1128.210», "", none⟩, ⟨UsLaw.Cfr.T2.«s1128.215», "", none⟩, ⟨UsLaw.Cfr.T2.«s1128.220», "", none⟩], quote := "must include the wording appendix B" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1128_210 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s1128.210»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.210», "a", some 0⟩, rules := [{ kind := .effect, who := "payments to States", what := "subject to 31 CFR part 205 regulations", refs := [⟨UsLaw.Cfr.T2.«s1128.210», "a/1", some 1⟩, ⟨UsLaw.Cfr.T2.«s1128.210», "a/2", some 2⟩], quote := "Payments to States are subject to" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.210», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.210», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.210», "b", some 3⟩, rules := [{ kind := .duty, who := "DoD Component", what := "include appendix B wording for Section A of FMS Article II", cond := ["no award made to State under major program"], refs := [⟨UsLaw.Cfr.T2.«s1128.210», "b/i", some 4⟩, ⟨UsLaw.Cfr.T2.«s1128.210», "b/ii", some 5⟩], quote := "must include this wording for Section" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.210», "b/i", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.210», "b/ii", some 5⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s1128_215 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s1128.215»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.215», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.215», "a/1", some 1⟩, rules := [{ kind := .duty, who := "DoD Component", what := "authorize recipient to request advance payments", cond := ["recipient maintains written procedures and compliant financial management systems"], exc := ["construction awards under paragraph (a)(2)"], refs := [⟨UsLaw.Cfr.T2.«s1128.215», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T2.«s1128.215», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T2.«s1128.215», "a/2", some 4⟩], quote := "must authorize each recipient to request" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.215», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.215», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.215», "a/2", some 4⟩, rules := [{ kind := .permission, who := "DoD Component", what := "specify reimbursement method if awards support construction projects", quote := "may specify the reimbursement method" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.215», "b", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.215», "b/i", some 6⟩, rules := [{ kind := .duty, who := "DoD Component", what := "use appendix B wording for Section B of FMS Article II", scope := "non-construction awards", quote := "Must use in general terms and" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.215», "b/ii", some 7⟩, rules := [{ kind := .permission, who := "DoD Component", what := "use appendix B wording for Section B of FMS Article II", scope := "construction awards", quote := "May use in general terms and" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.215», "i", some 8⟩, rules := [{ kind := .effect, who := "alternative terms and conditions", what := "replace appendix B wording for B.1 with reimbursement method", quote := "Would replace appendix B's wording" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.215», "ii", some 9⟩, rules := [{ kind := .duty, who := "DoD Component", what := "include appendix B wording for paragraphs B.2.b and c, B.4, B.5", scope := "alternative terms and conditions", quote := "Must include appendix B's wording" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s1128_220 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s1128.220»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.220», "a", some 0⟩, rules := [{ kind := .duty, who := "DoD Component", what := "specify that payments will be made by electronic funds transfer", exc := ["recipient excepted under 31 CFR part 208"], quote := "must specify that payments will be" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.220», "b", some 1⟩, rules := [{ kind := .duty, who := "DoD Component", what := "use appendix B Section C wording to specify payment by EFT", cond := ["awards not excepted from requirement"], quote := "must use to specify payment by" },
-        { kind := .permission, who := "DoD Component", what := "insert paragraphs in general terms and conditions in lieu of C.2", quote := "may insert one or more paragraphs" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1128_3 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s1128.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.3», "", none⟩, rules := [{ kind := .exemption, who := "administrative requirements in this part", what := "permitted only as described at 2 CFR 1126.3", refs := [⟨UsLaw.Cfr.T2.«s1126.3», "", none⟩], quote := "Exceptions are permitted from the administrative" }] }],
-    worded := [none] }
-
-noncomputable def c_s1128_300 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s1128.300»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.300», "", none⟩, rules := [{ kind := .purpose, who := "FMS Article III", what := "specifies what costs are allowable and restrictions on fee or profit", refs := [⟨UsLaw.Cfr.T2.«s200.201», "b/1", some 2⟩, ⟨UsLaw.Cfr.T2.«s200.209», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.309», "", none⟩], quote := "specifies what costs are allowable as" }] }],
-    worded := [none] }
-
-noncomputable def c_s1128_305 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s1128.305»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.305», "a", some 0⟩, rules := [{ kind := .duty, who := "DoD Component", what := "address allowability of costs and permissibility of fee or profit", quote := "general terms and conditions must address" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.305», "b", some 1⟩, rules := [{ kind := .duty, who := "DoD Component", what := "include wording appendix C provides for FMS Article III", refs := [⟨UsLaw.Cfr.T2.«s1128.310», "", none⟩, ⟨UsLaw.Cfr.T2.«s1128.315», "", none⟩, ⟨UsLaw.Cfr.T2.«s1128.320», "", none⟩, ⟨UsLaw.Cfr.T2.«s1128.325», "", none⟩], quote := "must include the wording appendix C" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1128_310 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s1128.310»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.310», "a", some 0⟩, rules := [{ kind := .effect, who := "Governmentwide cost principles", what := "govern allowability of costs charged or considered in establishing amounts", refs := [⟨UsLaw.Cfr.T2.«s1128.310», "a/1", some 1⟩, ⟨UsLaw.Cfr.T2.«s1128.310», "a/2", some 5⟩], quote := "governs the allowability of costs that" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.310», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.310», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.310», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.310», "a/1/iii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.310», "a/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.310», "a/2/i", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.310», "a/2/ii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.310», "b", some 8⟩, rules := [{ kind := .permission, who := "DoD Component", what := "reserve any paragraph of appendix C Section A of FMS Article III", cond := ["certain no entities of applicable type could be recipients"], quote := "may reserve any paragraph of appendix" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s1128_315 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s1128.315»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.315», "a", some 0⟩, rules := [{ kind := .duty, who := "DoD Component", what := "clarify publication costs must be charged consistently as direct or indirect", quote := "must clarify that a recipient must" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.315», "b", some 1⟩, rules := [{ kind := .duty, who := "DoD Component", what := "include wording appendix C provides for Section B of FMS Article III", exc := ["Component determines no publication costs under any awards"], quote := "must include the wording appendix C" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1128_320 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s1128.320»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.320», "a", some 0⟩, rules := [{ kind := .duty, who := "DoD Component", what := "specify period Federal funds are available for obligation by recipients", quote := "general terms and conditions must specify" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.320», "b", some 1⟩, rules := [{ kind := .duty, who := "DoD Component", what := "include wording appendix C provides for Section C of FMS Article III", quote := "must include the wording appendix C" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1128_325 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s1128.325»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.325», "a", some 0⟩, rules := [{ kind := .duty, who := "DoD Component", what := "specify recipients may neither receive nor pay fee or profit", quote := "general terms and conditions must specify" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.325», "b", some 1⟩, rules := [{ kind := .duty, who := "DoD Component", what := "use wording appendix C provides for Section D of FMS Article III", quote := "must use the wording appendix C" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1128_4 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s1128.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.4», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.4», "a/1", some 1⟩, rules := [{ kind := .effect, who := "each subpart", what := "provides direction on constructing one article of terms and conditions", quote := "provides direction to DoD Components" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.4», "a/2", some 2⟩, rules := [{ kind := .effect, who := "corresponding appendix", what := "provides standard wording for terms and conditions of addressed article", quote := "corresponding appendix with standard wording" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.4», "b", some 3⟩, rules := [{ kind := .duty, who := "DoD Component", what := "use wording provided in each appendix per direction in corresponding subpart", quote := "must use the wording provided" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.4», "c", some 4⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s1128_400 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s1128.400»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.400», "", none⟩, rules := [{ kind := .purpose, who := "FMS Article IV", what := "specifies requirements related to changes in budget and program plans", refs := [⟨UsLaw.Cfr.T2.«s200.209», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.308», "", none⟩], quote := "specifies requirements related to changes in" }] }],
-    worded := [none] }
-
-noncomputable def c_s1128_405 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s1128.405»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.405», "a", some 0⟩, rules := [{ kind := .duty, who := "DoD Component", what := "specify budget/program plan changes requiring prior approval and submission procedures", quote := "general terms and conditions must specify" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.405», "b", some 1⟩, rules := [{ kind := .duty, who := "DoD Component", what := "include wording appendix D provides as FMS Article IV", refs := [⟨UsLaw.Cfr.T2.«s1128.410», "", none⟩, ⟨UsLaw.Cfr.T2.«s1128.430», "", none⟩], quote := "must include as FMS Article IV" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1128_410 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s1128.410»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.410», "a", some 0⟩, rules := [{ kind := .purpose, who := "approved budget", what := "may include both Federal and non-Federal shares or only Federal share", refs := [⟨UsLaw.Cfr.T2.«s200.308», "a", some 0⟩], quote := "approved budget for a grant or" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.410», "b", some 1⟩, rules := [{ kind := .definition, who := "approved budget", what := "Federal share and any required cost sharing or matching under award", scope := "DoD grants and cooperative agreements", quote := "approved budget includes the Federal share" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.410», "c", some 2⟩, rules := [{ kind := .duty, who := "DoD Component", what := "include wording appendix D provides for Section A of FMS Article IV", quote := "must include the wording appendix D" }] }],
+      { loc := ⟨UsLaw.Cfr.T2.«s180.885», "a", some 0⟩, rules := [{ kind := .power, who := "debarring official", what := "extend debarment to protect public interest", quote := "may extend a debarment for an" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s180.885», "b", some 1⟩, rules := [{ kind := .prohibition, who := "debarring official", what := "not extend solely on facts of initial debarment", quote := "may not extend a debarment solely" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s180.885», "c", some 2⟩, rules := [{ kind := .duty, who := "debarring official", what := "follow applicable procedures in subparts H and F", cond := ["extending debarment"], quote := "must follow the applicable procedures in" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s1128_415 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s1128.415»,
+noncomputable def c_s180_900 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s180.900»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.415», "a", some 0⟩, rules := [{ kind := .effect, who := "OMB guidance", what := "addresses prior approval for non-construction budget revisions", refs := [⟨UsLaw.Cfr.T2.«s200.308», "c", some 2⟩, ⟨UsLaw.Cfr.T2.«s200.308», "d", some 3⟩, ⟨UsLaw.Cfr.T2.«s200.308», "e", some 4⟩], quote := "addresses prior approval requirements for revisions" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.415», "b", some 1⟩, rules := [{ kind := .power, who := "DoD Component", what := "require additional prior approvals for budget and program revisions", cond := ["in accordance with 2 CFR 1126.3"], refs := [⟨UsLaw.Cfr.T2.«s1126.3», "", none⟩], quote := "may require additional prior approvals" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.415», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.415», "c/1", some 3⟩, rules := [{ kind := .duty, who := "recipient", what := "obtain DoD Component prior approval for scope change", quote := "must require that a recipient obtain" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.415», "c/2", some 4⟩, rules := [{ kind := .duty, who := "recipient", what := "obtain DoD Component prior approval for cost sharing changes", quote := "must require that a recipient obtain" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.415», "c/3", some 5⟩, rules := [{ kind := .duty, who := "recipient", what := "obtain DoD Component prior approval for additional Federal funds", quote := "must require that a recipient obtain" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.415», "d", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.415», "d/1", some 7⟩, rules := [{ kind := .duty, who := "DoD Component", what := "include key person change approval in research awards", quote := "must include the following prior approval" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.415», "d/2", some 8⟩, rules := [{ kind := .duty, who := "DoD Component", what := "include PI or director disengagement approval in research awards", quote := "must include the following prior approval" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.415», "e", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.415», "e/1", some 10⟩, rules := [{ kind := .procedure, who := "DoD Component", what := "address indirect cost prior approval waiver in award-specific terms", quote := "is appropriately addressed in award-specific terms" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.415», "e/2", some 11⟩, rules := [{ kind := .power, who := "DoD Component", what := "waive cost principles requirements for direct charging prior approval", quote := "may waive requirements in the cost" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.415», "e/2/i", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.415», "e/2/ii", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.415», "f", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.415», "f/1", some 15⟩, rules := [{ kind := .permission, who := "DoD Component", what := "include prior approval requirement for participant support costs transfers", quote := "may include prior approval requirements for" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.415», "f/2", some 16⟩, rules := [{ kind := .permission, who := "DoD Component", what := "include prior approval requirement for subawarding work", quote := "may include prior approval requirements for" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.415», "f/3", some 17⟩, rules := [{ kind := .duty, who := "DoD Component", what := "clarify direct cost transfer prior approval requires exceeding SAT", refs := [⟨UsLaw.Cfr.T2.«s200.308», "e", some 4⟩], quote := "wording in the general terms and" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.415», "g/1", some 19⟩, rules := [{ kind := .duty, who := "DoD Component", what := "authorize pre-award costs up to 90 days in research", exc := ["exceptional circumstances provide basis for overriding"], quote := "must use this policy in general" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.415», "g/2", some 20⟩, rules := [{ kind := .procedure, who := "DoD Component", what := "should authorize recipients to carry forward unobligated balances", exc := ["compelling reasons not to do so"], quote := "should authorize recipients to carry forward" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.415», "g/3", some 21⟩, rules := [{ kind := .power, who := "DoD Component", what := "authorize recipients one-time no-cost extensions up to 12 months", cond := ["no-cost extensions will not violate DoD funding policies"], quote := "may authorize recipients to initiate one-time" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.415», "h", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.415», "h/1", some 23⟩, rules := [{ kind := .duty, who := "DoD Component", what := "include appendix D paragraphs B.1.a, B.1.i, B.1.g in conditions", refs := [⟨UsLaw.Cfr.T2.«s1128.415», "c", some 2⟩], quote := "must include the wording that appendix" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.415», "h/2", some 24⟩, rules := [{ kind := .duty, who := "DoD Component", what := "include appendix D paragraphs B.1.b and B.1.c for research", refs := [⟨UsLaw.Cfr.T2.«s1128.415», "d", some 6⟩], quote := "must include the wording that appendix" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.415», "h/3", some 25⟩, rules := [{ kind := .duty, who := "DoD Component", what := "include paragraph B.1.d unless waiving direct charge approvals", refs := [⟨UsLaw.Cfr.T2.«s1128.415», "e", some 9⟩], quote := "must include the wording that appendix" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.415», "h/4", some 26⟩, rules := [{ kind := .permission, who := "DoD Component", what := "include paragraphs B.1.e, B.1.f, B.1.h, Section C from appendix D", refs := [⟨UsLaw.Cfr.T2.«s1128.415», "f", some 14⟩, ⟨UsLaw.Cfr.T2.«s1128.415», "g/1", some 19⟩, ⟨UsLaw.Cfr.T2.«s1128.415», "g/2", some 20⟩, ⟨UsLaw.Cfr.T2.«s1128.415», "g/3", some 21⟩], quote := "may include the wording that appendix" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.415», "h/5", some 27⟩, rules := [{ kind := .permission, who := "DoD Component", what := "reserve section B.1 of FMS Article IV", cond := ["no awards support non-construction activities"], quote := "may reserve section B.1 of the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
-
-noncomputable def c_s1128_420 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s1128.420»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.420», "a", some 0⟩, rules := [{ kind := .effect, who := "OMB guidance", what := "addresses prior approvals for construction budget revisions", refs := [⟨UsLaw.Cfr.T2.«s200.308», "g/1", some 17⟩], quote := "addresses prior approval requirements for revisions" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.420», "b", some 1⟩, rules := [{ kind := .power, who := "DoD Component", what := "require additional prior approvals for construction budget revisions", cond := ["in accordance with 2 CFR 1126.3"], refs := [⟨UsLaw.Cfr.T2.«s1126.3», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.308», "g/1", some 17⟩], quote := "may require additional prior approvals" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.420», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.420», "c/1", some 3⟩, rules := [{ kind := .duty, who := "DoD Component", what := "include appendix D wording for paragraph B.2", quote := "Must include the wording that appendix" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.420», "c/2", some 4⟩, rules := [{ kind := .permission, who := "DoD Component", what := "reserve or remove appendix D paragraph B.1 and Section C", exc := ["some awards will support non-construction activities"], quote := "May reserve or remove the wording" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s1128_425 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s1128.425»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.425», "a", some 0⟩, rules := [{ kind := .effect, who := "OMB guidance", what := "contains prior approval guidance for mixed activity awards", quote := "Guidance on an additional prior approval" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.425», "b", some 1⟩, rules := [{ kind := .effect, who := "DoD", what := "implements guidance in 2 CFR 200.308(g)(5) via award terms", quote := "DoD implements the guidance in 2" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.425», "c", some 2⟩, rules := [{ kind := .permission, who := "DoD Component", what := "add prior approval for transfers between construction and non-construction", quote := "may add the prior approval requirement" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s1128_430 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s1128.430»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.430», "a", some 0⟩, rules := [{ kind := .effect, who := "OMB guidance", what := "contains guidance on recipient prior approval request procedures", refs := [⟨UsLaw.Cfr.T2.«s200.308», "h", some 23⟩], quote := "Guidance on procedures related to recipient" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.430», "b", some 1⟩, rules := [{ kind := .effect, who := "DoD", what := "implements prior approval request guidance through award terms", refs := [⟨UsLaw.Cfr.T2.«s200.308», "h", some 23⟩], quote := "DoD implements the guidance in 2" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.430», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.430», "c/1", some 3⟩, rules := [{ kind := .duty, who := "DoD Component", what := "include appendix D wording for paragraph D.1", quote := "Include the wording appendix D to" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.430», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.430», "c/2/i", some 5⟩, rules := [{ kind := .duty, who := "DoD Component", what := "specify format recipient must use for budget revision requests", refs := [⟨UsLaw.Cfr.T2.«s200.308», "h", some 23⟩], quote := "The format the recipient must use" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.430», "c/2/ii", some 6⟩, rules := [{ kind := .duty, who := "DoD Component", what := "specify other procedural instructions common to the awards", quote := "Any other procedural instructions related to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s782_500 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s782.500»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s782.500», "", none⟩, rules := [{ kind := .power, who := "Director of the Office of Acquisition and Assistance", what := "make non-individual recipient violation determination under 2 CFR 182.500", refs := [⟨UsLaw.Cfr.T2.«s182.500», "", none⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T2.«s180.900», "", none⟩, rules := [{ kind := .definition, who := "Adequate evidence", what := "information sufficient to support reasonable belief act occurred", quote := "Adequate evidence means information sufficient to" }] }],
     worded := [none] }
 
-noncomputable def c_s782_505 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s782.505»,
+noncomputable def c_s180_905 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s180.905»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s782.505», "", none⟩, rules := [{ kind := .power, who := "Director of the Office of Acquisition and Assistance", what := "make individual recipient violation determination under 2 CFR 182.505", refs := [⟨UsLaw.Cfr.T2.«s182.505», "", none⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T2.«s180.905», "", none⟩, rules := [{ kind := .definition, who := "Affiliate", what := "persons where one controls or third party controls both", refs := [⟨UsLaw.Cfr.T2.«s180.905», "a", some 0⟩, ⟨UsLaw.Cfr.T2.«s180.905», "b", some 1⟩, ⟨UsLaw.Cfr.T2.«s180.905», "c", some 2⟩, ⟨UsLaw.Cfr.T2.«s180.905», "d", some 3⟩, ⟨UsLaw.Cfr.T2.«s180.905», "e", some 4⟩], quote := "Persons are affiliates of each other" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s180.905», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s180.905», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s180.905», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s180.905», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s180.905», "e", some 4⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s180_910 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s180.910»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s180.910», "", none⟩, rules := [{ kind := .definition, who := "Agent or representative", what := "person acting for or authorized to commit participant", quote := "Agent or representative means any person" }] }],
     worded := [none] }
 
-noncomputable def c_s782_605 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s782.605»,
+noncomputable def c_s180_915 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s180.915»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s782.605», "", none⟩, rules := [{ kind := .definition, who := "\"Award\"", what := "award of financial assistance by USAID or other Federal agency", refs := [⟨UsLaw.Cfr.T2.«s182.605», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s782.605», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s782.605», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Federal grant or cooperative agreement", what := "included in award", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s782.605», "a/2", some 2⟩, rules := [{ kind := .effect, who := "block grant or entitlement grant", what := "included in award", refs := [⟨UsLaw.Cfr.T5.«s1310.3», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s782.605», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s782.605», "b/1", some 4⟩, rules := [{ kind := .effect, who := "technical assistance providing services", what := "excluded from award", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s782.605», "b/2", some 5⟩, rules := [{ kind := .effect, who := "loans", what := "excluded from award", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s782.605», "b/3", some 6⟩, rules := [{ kind := .effect, who := "loan guarantees", what := "excluded from award", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s782.605», "b/4", some 7⟩, rules := [{ kind := .effect, who := "interest subsidies", what := "excluded from award", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s782.605», "b/5", some 8⟩, rules := [{ kind := .effect, who := "insurance", what := "excluded from award", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s782.605», "b/6", some 9⟩, rules := [{ kind := .effect, who := "direct appropriations", what := "excluded from award", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s782.605», "b/7", some 10⟩, rules := [{ kind := .effect, who := "veterans' benefits to individuals", what := "excluded from award", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s782.605», "c", some 11⟩, rules := [{ kind := .exemption, who := "AID", what := "paragraph (a)(2) of this section not applicable", refs := [⟨UsLaw.Cfr.T2.«s782.605», "a/2", some 2⟩], quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s801_10 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s801.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s801.10», "", none⟩, rules := [{ kind := .effect, who := "OMB guidance in 2 CFR part 180 subparts A through I", what := "adopted as VA policies and procedures for nonprocurement debarment and suspension", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T2.«s180.915», "", none⟩, rules := [{ kind := .definition, who := "Civil judgment", what := "court civil disposition creating liability or PFCRA determination", quote := "Civil judgment means the disposition of" }] }],
     worded := [none] }
 
-noncomputable def c_s801_1010 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s801.1010»,
+noncomputable def c_s180_920 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s180.920»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s801.1010», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s801.1010», "a", some 0⟩, rules := [{ kind := .definition, who := "\"suspending official\" for Veterans Health Administration", what := "Under Secretary for Health", refs := [⟨UsLaw.Cfr.T2.«s180.1010», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s801.1010», "b", some 1⟩, rules := [{ kind := .definition, who := "\"suspending official\" for Veterans Benefits Administration", what := "Under Secretary for Benefits", refs := [⟨UsLaw.Cfr.T2.«s180.1010», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s801.1010», "c", some 2⟩, rules := [{ kind := .definition, who := "\"suspending official\" for National Cemetery Administration", what := "Under Secretary for Memorial Affairs", refs := [⟨UsLaw.Cfr.T2.«s180.1010», "", none⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T2.«s180.920», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s180.920», "a", some 0⟩, rules := [{ kind := .definition, who := "Conviction", what := "judicial determination of guilt of criminal offense", refs := [⟨UsLaw.Cfr.T2.«s180.920», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s180.920», "b", some 1⟩, rules := [{ kind := .definition, who := "Conviction", what := "functional equivalent of criminal judgment", refs := [⟨UsLaw.Cfr.T2.«s180.920», "", none⟩], quote := "Any other resolution that is the" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s180_925 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s180.925»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s180.925», "", none⟩, rules := [{ kind := .definition, who := "Debarment", what := "action under subpart H excluding person from covered transactions", quote := "Debarment means an action taken by" }] }],
+    worded := [none] }
+
+noncomputable def c_s180_930 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s180.930»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s180.930», "", none⟩, rules := [{ kind := .definition, who := "Debarring official", what := "Federal agency official authorized to impose debarment", refs := [⟨UsLaw.Cfr.T2.«s180.930», "a", some 0⟩, ⟨UsLaw.Cfr.T2.«s180.930», "b", some 1⟩], quote := "Debarring official means a Federal agency" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s180.930», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s180.930», "b", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s180_935 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s180.935»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s180.935», "", none⟩, rules := [{ kind := .definition, who := "Disqualified", what := "prohibited from transactions under statute, order, or other authority", refs := [⟨UsLaw.Cfr.T2.«s180.935», "a", some 0⟩, ⟨UsLaw.Cfr.T2.«s180.935», "b", some 1⟩, ⟨UsLaw.Cfr.T2.«s180.935», "c", some 2⟩], quote := "Disqualified means that a person is" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s180.935», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s180.935», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s180.935», "c", some 2⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2] }
 
-noncomputable def c_s801_1100 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s801.1100»,
+noncomputable def c_s180_940 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s180.940»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s801.1100», "", none⟩, rules := [{ kind := .power, who := "Field facility directors", what := "order limited denial of participation affecting participants or contractors", exc := ["\"lenders and manufactured home manufacturers\""], quote := "" },
-        { kind := .effect, who := "decision to order limited denial of participation", what := "discretionary and in best interests of Government", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T2.«s180.940», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s180.940», "a", some 0⟩, rules := [{ kind := .definition, who := "Excluded or exclusion", what := "prohibition of person/commodity from participating in covered transactions", refs := [⟨UsLaw.Cfr.T2.«s180.940», "", none⟩], quote := "That a person or commodity is" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s180.940», "b", some 1⟩, rules := [{ kind := .definition, who := "Excluded or exclusion", what := "act of excluding a person", refs := [⟨UsLaw.Cfr.T2.«s180.940», "", none⟩], quote := "The act of excluding a person" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s180_945 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s180.945»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s180.945», "", none⟩, rules := [{ kind := .definition, who := "System for Award Management (SAM.gov) Exclusions", what := "list of ineligible persons maintained by GSA", quote := "System for Award Management (SAM.gov) Exclusions" }] }],
     worded := [none] }
 
-noncomputable def c_s801_1105 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s801.1105»,
+noncomputable def c_s180_950 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s180.950»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s801.1105», "a", some 0⟩, rules := [{ kind := .duty, who := "VA", what := "base limited denial of participation upon adequate evidence", quote := "shall be based upon adequate evidence" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s801.1105», "a/1", some 1⟩, rules := [{ kind := .effect, who := "VA", what := "performance irregularities in loan guaranty program constitute cause", quote := "Irregularities in a participant's or" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s801.1105», "a/2", some 2⟩, rules := [{ kind := .effect, who := "VA", what := "denial of participation by HUD or RHS constitutes cause", quote := "Denial of participation in programs administered" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s801.1105», "a/3", some 3⟩, rules := [{ kind := .effect, who := "VA", what := "contractual failure or noncompliance constitutes cause", quote := "Failure to satisfy contractual obligations" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s801.1105», "a/4", some 4⟩, rules := [{ kind := .effect, who := "VA", what := "failure to comply with VA requirements constitutes cause", quote := "Failure to proceed in accordance with" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s801.1105», "a/5", some 5⟩, rules := [{ kind := .effect, who := "VA", what := "construction deficiencies deemed participant's responsibility constitute cause", quote := "Construction deficiencies deemed by VA" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s801.1105», "a/6", some 6⟩, rules := [{ kind := .effect, who := "VA", what := "false certification connected with VA program constitutes cause", quote := "Falsely certifying in connection with" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s801.1105», "a/7", some 7⟩, rules := [{ kind := .effect, who := "VA", what := "offense or cause listed in § 180.800 constitutes cause", refs := [⟨UsLaw.Cfr.T2.«s180.800», "", none⟩], quote := "Commission of an offense or other" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s801.1105», "a/8", some 8⟩, rules := [{ kind := .effect, who := "VA", what := "violation of guaranty law, regulation, or procedure constitutes cause", quote := "Violation of any law, regulation," }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s801.1105», "a/9", some 9⟩, rules := [{ kind := .effect, who := "VA", what := "making false statement to influence Department constitutes cause", quote := "Making or procuring to be made" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s801.1105», "a/10", some 10⟩, rules := [{ kind := .effect, who := "VA", what := "limited denial of participation by other field facility constitutes cause", quote := "Imposition of a limited denial of" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s801.1105», "b", some 11⟩, rules := [{ kind := .effect, who := "VA", what := "indictment or information constitutes adequate evidence for denial", quote := "indictment or information shall constitute adequate" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s801.1105», "c", some 12⟩, rules := [{ kind := .power, who := "VA field facility", what := "impose concurrent limited denial without additional conference or hearing", cond := ["other facility imposed limited denial"], quote := "Imposition of a limited denial of" }] }],
+      { loc := ⟨UsLaw.Cfr.T2.«s180.950», "", none⟩, rules := [{ kind := .definition, who := "Federal agency", what := "executive department, military department, defense or executive agency", quote := "Federal agency means any United States" }] }],
+    worded := [none] }
+
+noncomputable def c_s180_955 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s180.955»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s180.955», "", none⟩, rules := [{ kind := .definition, who := "Indictment", what := "indictment, presentment, information, or filing charging criminal offense", quote := "Indictment means an indictment for a" }] }],
+    worded := [none] }
+
+noncomputable def c_s180_960 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s180.960»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s180.960», "", none⟩, rules := [{ kind := .definition, who := "Ineligible or ineligibility", what := "prohibited from covered transactions due to exclusion or disqualification", quote := "Ineligible or ineligibility means that a" }] }],
+    worded := [none] }
+
+noncomputable def c_s180_965 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s180.965»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s180.965», "", none⟩, rules := [{ kind := .definition, who := "Legal proceedings", what := "criminal or civil proceeding involving government party, including appeals", quote := "Legal proceeding means any criminal proceeding" }] }],
+    worded := [none] }
+
+noncomputable def c_s180_970 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s180.970»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s180.970», "a", some 0⟩, rules := [{ kind := .definition, who := "Nonprocurement transaction", what := "any non-procurement contract transaction", refs := [⟨UsLaw.Cfr.T2.«s180.970», "a/1", some 1⟩, ⟨UsLaw.Cfr.T2.«s180.970», "a/2", some 2⟩, ⟨UsLaw.Cfr.T2.«s180.970», "a/3", some 3⟩, ⟨UsLaw.Cfr.T2.«s180.970», "a/4", some 4⟩, ⟨UsLaw.Cfr.T2.«s180.970», "a/5", some 5⟩, ⟨UsLaw.Cfr.T2.«s180.970», "a/6", some 6⟩, ⟨UsLaw.Cfr.T2.«s180.970», "a/7", some 7⟩, ⟨UsLaw.Cfr.T2.«s180.970», "a/8", some 8⟩, ⟨UsLaw.Cfr.T2.«s180.970», "a/9", some 9⟩, ⟨UsLaw.Cfr.T2.«s180.970», "a/10", some 10⟩, ⟨UsLaw.Cfr.T2.«s180.970», "a/11", some 11⟩], quote := "Nonprocurement transaction means any transaction" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s180.970», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s180.970», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s180.970», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s180.970», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s180.970», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s180.970», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s180.970», "a/7", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s180.970», "a/8", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s180.970», "a/9", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s180.970», "a/10", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s180.970», "a/11", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s180.970», "b", some 12⟩, rules := [{ kind := .effect, who := "nonprocurement transaction", what := "does not require transfer of Federal funds", quote := "does not require the transfer of" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
-noncomputable def c_s801_1110 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s801.1110»,
+noncomputable def c_s180_975 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s180.975»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s801.1110», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s801.1110», "a/1", some 1⟩, rules := [{ kind := .effect, who := "limited denial of participation", what := "extends only to VA Loan Guaranty Program within facility jurisdiction", quote := "extends only to participation in the" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s801.1110», "a/2", some 2⟩, rules := [{ kind := .power, who := "VA", what := "impose sanction up to 12 months or until deficiency resolved", quote := "sanction may be imposed for a" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s801.1110», "b", some 3⟩, rules := [{ kind := .effect, who := "limited denial of participation", what := "effective immediately upon issuance for prescribed period", quote := "effective immediately upon issuance and shall" },
-        { kind := .power, who := "official who imposed sanction", what := "terminate sanction if cause resolved before expiration", quote := "official who imposed the sanction may" },
-        { kind := .right, who := "Department", what := "suspend or debar person under this part", quote := "shall not affect the right of" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s801.1110», "c", some 4⟩, rules := [{ kind := .power, who := "VA", what := "include affiliate solely on basis of affiliation", quote := "An affiliate or organizational element may" },
-        { kind := .duty, who := "affiliate or organizational element", what := "bear burden of proving capability, responsibility, and non-control", quote := "burden of proving that a particular" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s801_1111 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s801.1111»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s801.1111», "a", some 0⟩, rules := [{ kind := .procedure, who := "VA official", what := "initiate limited denial by certified mail with return receipt", refs := [⟨UsLaw.Cfr.T2.«s801.1111», "a/1", some 1⟩, ⟨UsLaw.Cfr.T2.«s801.1111», "a/2", some 2⟩, ⟨UsLaw.Cfr.T2.«s801.1111», "a/3", some 3⟩, ⟨UsLaw.Cfr.T2.«s801.1111», "a/4", some 4⟩, ⟨UsLaw.Cfr.T2.«s801.1111», "a/5", some 5⟩], quote := "initiated by advising a participant or" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s801.1111», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "VA official", what := "advise sanction is effective as of notice date", quote := "sanction is effective as of the" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s801.1111», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "VA official", what := "advise of reasons put on notice of conduct", quote := "reasons for the sanction in terms" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s801.1111», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "VA official", what := "advise of causes relied upon under § 801.1105", refs := [⟨UsLaw.Cfr.T2.«s801.1105», "", none⟩], quote := "cause(s) relied upon under § 801.1105" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s801.1111», "a/4", some 4⟩, rules := [{ kind := .procedure, who := "VA official", what := "advise of right to request conference within 30 days", quote := "right to request in writing, within" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s801.1111», "a/5", some 5⟩, rules := [{ kind := .procedure, who := "VA official", what := "advise of potential effect and impact on Departmental participation", quote := "potential effect of the sanction and" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s801.1111», "b", some 6⟩, rules := [{ kind := .duty, who := "official imposing sanction", what := "notify VA Central Office if no conference requested within 30 days", when := "after 30 days", quote := "official imposing the limited denial of" },
-        { kind := .duty, who := "official imposing sanction", what := "notify VA Central Office if decision affirms exclusion period", when := "decision to affirm issued", quote := "VA Central Office need not be" },
-        { kind := .duty, who := "VA Central Office", what := "notify all VA field offices of effective sanctions", quote := "VA Central Office will notify all" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s801_1112 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s801.1112»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s801.1112», "", none⟩, rules := [{ kind := .duty, who := "official imposing sanction", what := "arrange conference upon receipt of request", quote := "official imposing the sanction shall arrange" },
-        { kind := .power, who := "official imposing sanction", what := "designate another official to conduct conference", quote := "may designate another official to conduct" },
-        { kind := .right, who := "participant", what := "be heard within 10 business days of request", when := "within 10 business days of request", quote := "opportunity to be heard within 10" },
-        { kind := .permission, who := "participant or contractor", what := "be represented by counsel and present relevant materials", quote := "participant or contractor may be represented" },
-        { kind := .duty, who := "official", what := "advise participant in writing of decision within 20 days", when := "no later than 20 days after conference", refs := [⟨UsLaw.Cfr.T2.«s801.1113», "", none⟩], quote := "official shall, in writing, advise the" },
-        { kind := .duty, who := "official", what := "advise participant of right to request formal hearing within 30 days", cond := ["decision affirms exclusion period"], quote := "participant shall be advised of the" }] }],
+      { loc := ⟨UsLaw.Cfr.T2.«s180.975», "", none⟩, rules := [{ kind := .definition, who := "Notice", what := "written communication served in person, certified mail, or electronically", refs := [⟨UsLaw.Cfr.T2.«s180.615», "", none⟩], quote := "Notice means a written communication served" }] }],
     worded := [none] }
 
-noncomputable def c_s801_1113 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s801.1113»,
+noncomputable def c_s180_980 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s180.980»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s801.1113», "", none⟩, rules := [{ kind := .procedure, who := "participant", what := "file written request for hearing within 30 days", when := "within 30 days of receipt", quote := "participant desiring an appeal shall file" },
-        { kind := .effect, who := "limited denial of participation", what := "superseded by subsequent suspension or debarment", quote := "limited denial of participation shall be" }] }],
+      { loc := ⟨UsLaw.Cfr.T2.«s180.980», "", none⟩, rules := [{ kind := .definition, who := "Participant", what := "person submitting proposal or entering covered transaction", quote := "Participant means any person who submits" }] }],
     worded := [none] }
 
-noncomputable def c_s801_137 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s801.137»,
+noncomputable def c_s180_985 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s180.985»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s801.137», "", none⟩, rules := [{ kind := .power, who := "Secretary of Veterans Affairs and Under Secretaries", what := "grant exception allowing excluded person to participate in covered transaction", refs := [⟨UsLaw.Cfr.T2.«s180.135», "", none⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T2.«s180.985», "", none⟩, rules := [{ kind := .definition, who := "Person", what := "individual, corporation, partnership, association, unit of government, entity", quote := "Person means any individual, corporation, partnership" }] }],
     worded := [none] }
 
-noncomputable def c_s801_20 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s801.20»,
+noncomputable def c_s180_990 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s180.990»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s801.20», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s801.20», "a", some 0⟩, rules := [{ kind := .effect, who := "covered person", what := "part 801 and 2 CFR part 180 subparts A-I apply", refs := [⟨UsLaw.Cfr.T2.«s180.970», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s801.20», "b", some 1⟩, rules := [{ kind := .effect, who := "respondent", what := "part 801 and 2 CFR part 180 subparts A-I apply", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s801.20», "c", some 2⟩, rules := [{ kind := .effect, who := "VA debarment or suspension official", what := "part 801 and 2 CFR part 180 subparts A-I apply", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s801.20», "d", some 3⟩, rules := [{ kind := .effect, who := "VA authorized official", what := "part 801 and 2 CFR part 180 subparts A-I apply", quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s801_220 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s801.220»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s801.220», "", none⟩, rules := [{ kind := .exemption, who := "nonprocurement suspension and debarment requirements", what := "VA does not extend beyond first-tier procurement contracts", refs := [⟨UsLaw.Cfr.T2.«s180.220», "c", some 7⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T2.«s180.990», "", none⟩, rules := [{ kind := .definition, who := "Preponderance of the evidence", what := "proof showing fact is more probably true than not", quote := "Preponderance of the evidence means proof" }] }],
     worded := [none] }
 
-noncomputable def c_s801_30 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s801.30»,
+noncomputable def c_s180_995 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s180.995»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s801.30», "", none⟩, rules := [{ kind := .effect, who := "OMB guidance in 2 CFR part 180 without corresponding section", what := "VA policies and procedures are those in OMB guidance", quote := "" },
-        { kind := .duty, who := "covered person", what := "follow policies in OMB guidance as supplemented by corresponding section", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T2.«s180.995», "", none⟩, rules := [{ kind := .definition, who := "Principal", what := "officer, director, owner, partner, investigator, or influential consultant", refs := [⟨UsLaw.Cfr.T2.«s180.995», "a", some 0⟩, ⟨UsLaw.Cfr.T2.«s180.995», "b", some 1⟩, ⟨UsLaw.Cfr.T2.«s180.995», "b/1", some 2⟩, ⟨UsLaw.Cfr.T2.«s180.995», "b/2", some 3⟩, ⟨UsLaw.Cfr.T2.«s180.995», "b/3", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s180.995», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s180.995», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s180.995», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s180.995», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s180.995», "b/3", some 4⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s1800_1 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s1800.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s1800.1», "", none⟩, rules := [{ kind := .other, who := "NASA", what := "awards grants and cooperative agreements under cited statutory authority", refs := [⟨UsLaw.Usc.T51.«s20113», "e", some 11⟩, ⟨UsLaw.Usc.T31.«s6301», "", none⟩], quote := "awards grants and cooperative agreements under" }] }],
     worded := [none] }
 
-noncomputable def c_s801_332 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s801.332»,
+noncomputable def c_s1800_10 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s1800.10»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s801.332», "", none⟩, rules := [{ kind := .duty, who := "participant", what := "include term requiring lower-tier participants to comply with 2 CFR 180 subpart C", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T2.«s1800.10», "", none⟩, rules := [{ kind := .definition, who := "NASA and NFS", what := "National Aeronautics and Space Administration and NASA FAR Supplement", refs := [⟨UsLaw.Cfr.T2.«s200.0», "", none⟩], quote := "The following acronyms supplement the acronyms" }] }],
     worded := [none] }
 
-noncomputable def c_s801_437 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s801.437»,
+noncomputable def c_s1800_2 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s1800.2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s801.437», "", none⟩, rules := [{ kind := .duty, who := "participant", what := "include term requiring compliance with 2 CFR 180 subpart C and lower-tier flowdown", refs := [⟨UsLaw.Cfr.T2.«s180.435», "", none⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T2.«s1800.2», "", none⟩, rules := [{ kind := .effect, who := "OMB guidance", what := "adopted as NASA policies and procedures for Federal awards", quote := "gives regulatory effect for NASA to" }] }],
     worded := [none] }
 
-noncomputable def c_s801_930 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s801.930»,
+noncomputable def c_s1800_210 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s1800.210»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s801.930», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s801.930», "a", some 0⟩, rules := [{ kind := .definition, who := "\"debarring official\" for Veterans Health Administration", what := "Under Secretary for Health", refs := [⟨UsLaw.Cfr.T2.«s180.930», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s801.930», "b", some 1⟩, rules := [{ kind := .definition, who := "\"debarring official\" for Veterans Benefits Administration", what := "Under Secretary for Benefits", refs := [⟨UsLaw.Cfr.T2.«s180.930», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s801.930», "c", some 2⟩, rules := [{ kind := .definition, who := "\"debarring official\" for National Cemetery Administration", what := "Under Secretary for Memorial Affairs", refs := [⟨UsLaw.Cfr.T2.«s180.930», "", none⟩], quote := "" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s801_995 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s801.995»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s801.995», "", none⟩, rules := [{ kind := .definition, who := "\"principals\"", what := "includes listed roles for VA loan guaranty program", refs := [⟨UsLaw.Cfr.T2.«s180.995», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s801.995», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s801.995», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s801.995», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s801.995», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s801.995», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s801.995», "f", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s801.995», "g", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s801.995», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s801.995», "i", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s801.995», "j", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s801.995», "k", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s801.995», "l", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s801.995», "m", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s801.995», "n", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s801.995», "o", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s801.995», "p", some 15⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s802_101 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s802.101»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s802.101», "", none⟩, rules := [{ kind := .effect, who := "2 CFR part 200", what := "apply to Department of Veterans Affairs", quote := "2 CFR part 200 shall" }] }],
+      { loc := ⟨UsLaw.Cfr.T2.«s1800.210», "", none⟩, rules := [{ kind := .exemption, who := "NASA", what := "waives approval requirement for pre-award costs of 90 days or less", refs := [⟨UsLaw.Cfr.T2.«s200.308», "", none⟩], quote := "NASA waives the approval requirement for" }] }],
     worded := [none] }
 
-noncomputable def c_s901_10 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s901.10»,
+noncomputable def c_s1800_211 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s1800.211»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s901.10», "", none⟩, rules := [{ kind := .effect, who := "OMB guidance in 2 CFR part 180", what := "adopted as DOE nonprocurement debarment and suspension policies", quote := "adopts the Office of Management and" }] }],
+      { loc := ⟨UsLaw.Cfr.T2.«s1800.211», "", none⟩, rules := [{ kind := .exemption, who := "NASA", what := "waives indirect cost rate inclusion requirement for for-profit notices of award", quote := "NASA waives the requirement for the" }] }],
     worded := [none] }
 
-noncomputable def c_s901_1010 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s901.1010»,
+noncomputable def c_s1800_3 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s1800.3»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s901.1010», "", none⟩, rules := [{ kind := .definition, who := "Suspending official", what := "Director, OPAM for DOE; Director, OASM for NNSA", refs := [⟨UsLaw.Cfr.T2.«s180.1010», "", none⟩], quote := "suspending official for the Department of" }] }],
+      { loc := ⟨UsLaw.Cfr.T2.«s1800.3», "a", some 0⟩, rules := [{ kind := .effect, who := "this part", what := "establishes policies and procedures for grants and cooperative agreements", refs := [⟨UsLaw.Cfr.T2.«s200.101», "", none⟩], quote := "This part establishes policies and procedures" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s1800.3», "a/1", some 1⟩, rules := [{ kind := .duty, who := "non-Federal entities", what := "follow policies in 2 CFR 200 subparts A-F and appendices", quote := "Non-Federal entities must follow the policies" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s1800.3», "a/2", some 2⟩, rules := [{ kind := .duty, who := "foreign organizations and public entities", what := "follow policies in 2 CFR 200 subparts A-E and appendices", quote := "Foreign organizations and foreign public entities" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s1800.3», "a/3", some 3⟩, rules := [{ kind := .duty, who := "U.S. and foreign for-profit organizations", what := "follow 2 CFR 200 subparts A-D, FAR parts 30 and 31", quote := "U.S. and foreign for-profit organizations must" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s1800.3», "b", some 4⟩, rules := [{ kind := .definition, who := "award", what := "both grant and cooperative agreement unless otherwise indicated", quote := "the term “award” refers to" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s1800.3», "c/1", some 6⟩, rules := [{ kind := .other, who := "NASA", what := "conducts research with foreign entities generally on no-exchange-of-funds basis", quote := "research with foreign organizations and foreign" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s1800.3», "c/2", some 7⟩, rules := [{ kind := .procedure, who := "NASA", what := "awards to foreign entities require specified prior approvals and coordination", quote := "Awards require the prior approval of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7] }
+
+noncomputable def c_s1800_306 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s1800.306»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s1800.306», "", none⟩, rules := [{ kind := .duty, who := "recipients", what := "secure and document matching funds when cost sharing or matching is required", cond := ["cost sharing or matching is required"], quote := "recipients must secure and document matching" }] }],
     worded := [none] }
 
-noncomputable def c_s901_137 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s901.137»,
+noncomputable def c_s1800_312 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s1800.312»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s901.137», "", none⟩, rules := [{ kind := .power, who := "Director, Office of Procurement and Assistance Management, DOE", what := "grant exception letting excluded person participate in covered transaction", scope := "DOE actions", quote := "may grant an exception permitting an" },
-        { kind := .power, who := "Director, Office of Acquisition and Supply Management, NNSA", what := "grant exception letting excluded person participate in covered transaction", scope := "NNSA actions", quote := "may grant an exception permitting an" },
-        { kind := .duty, who := "exception-granting official", what := "issue exception in writing stating reasons for deviating", cond := ["exception is granted"], quote := "exception must be in writing and" }] }],
+      { loc := ⟨UsLaw.Cfr.T2.«s1800.312», "", none⟩, rules := [{ kind := .effect, who := "title to tangible personal property", what := "vests in specified nonprofit research institutions without further obligation", refs := [⟨UsLaw.Usc.T31.«s6301», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.312», "", none⟩], quote := "NASA has decided to vest title" }] }],
     worded := [none] }
 
-noncomputable def c_s901_20 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s901.20»,
+noncomputable def c_s1800_315 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s1800.315»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s901.20», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s901.20», "a", some 0⟩, rules := [{ kind := .effect, who := "2 CFR part 180", what := "applies to participant or principal in covered transaction", refs := [⟨UsLaw.Cfr.T2.«s180.100», "b", some 1⟩, ⟨UsLaw.Cfr.T2.«s180.970», "", none⟩], quote := "Participant or principal in a “covered" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s901.20», "b", some 1⟩, rules := [{ kind := .effect, who := "2 CFR part 180", what := "applies to respondent in DOE suspension or debarment", refs := [⟨UsLaw.Cfr.T2.«s180.100», "b", some 1⟩], quote := "Respondent in a DOE suspension or" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s901.20», "c", some 2⟩, rules := [{ kind := .effect, who := "2 CFR part 180", what := "applies to DOE debarment or suspension official", refs := [⟨UsLaw.Cfr.T2.«s180.100», "b", some 1⟩], quote := "DOE debarment or suspension official; and" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s901.20», "d", some 3⟩, rules := [{ kind := .effect, who := "2 CFR part 180", what := "applies to DOE official authorized to enter nonprocurement transactions", refs := [⟨UsLaw.Cfr.T2.«s180.100», "b", some 1⟩], quote := "DOE grants officer, agreements officer, or" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s901_220 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s901.220»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s901.220», "", none⟩, rules := [{ kind := .effect, who := "DOE", what := "does not extend nonprocurement debarment coverage beyond first-tier contracts", refs := [⟨UsLaw.Cfr.T2.«s180.220», "c", some 7⟩], quote := "DOE does not extend coverage of" }] }],
+      { loc := ⟨UsLaw.Cfr.T2.«s1800.315», "", none⟩, rules := [{ kind := .effect, who := "title to intellectual property", what := "initially vests with creating party or parties under cooperative agreement", quote := "Title to intellectual property created under" }] }],
     worded := [none] }
 
-noncomputable def c_s901_30 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s901.30»,
+noncomputable def c_s1800_4 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s1800.4»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s901.30», "", none⟩, rules := [{ kind := .duty, who := "covered person", what := "follow OMB guidance in 2 CFR part 180 and supplemental policies", quote := "policies and procedures that you must" }] }],
+      { loc := ⟨UsLaw.Cfr.T2.«s1800.4», "", none⟩, rules := [{ kind := .procedure, who := "NASA", what := "amend this part by publication of final rules in Federal Register", quote := "This part will be amended by" }] }],
     worded := [none] }
 
-noncomputable def c_s901_332 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s901.332»,
+noncomputable def c_s1800_5 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s1800.5»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s901.332», "", none⟩, rules := [{ kind := .duty, who := "participant", what := "require lower-tier participants to comply with 2 CFR part 180 subpart C", quote := "You, as a participant, must include" }] }],
+      { loc := ⟨UsLaw.Cfr.T2.«s1800.5», "", none⟩, rules := [{ kind := .other, who := "NASA", what := "specifies official website for grant and cooperative agreement policies", quote := "The official site for accessing the" }] }],
     worded := [none] }
 
-noncomputable def c_s901_437 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s901.437»,
+noncomputable def c_s182_10 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s182.10»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s901.437», "", none⟩, rules := [{ kind := .duty, who := "awarding official", what := "require transaction participant to comply with subpart C and flow down", refs := [⟨UsLaw.Cfr.T2.«s180.435», "", none⟩], quote := "you must include a term or" }] }],
-    worded := [none] }
-
-noncomputable def c_s901_930 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s901.930»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s901.930», "", none⟩, rules := [{ kind := .definition, who := "Debarring Official", what := "Director, OPAM for DOE; Director, OASM for NNSA", refs := [⟨UsLaw.Cfr.T2.«s180.930», "", none⟩], quote := "Debarring Official for the Department of" }] }],
-    worded := [none] }
-
-noncomputable def c_s901_950 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s901.950»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s901.950», "", none⟩, rules := [{ kind := .definition, who := "DOE", what := "U.S. Department of Energy, including NNSA", refs := [⟨UsLaw.Cfr.T2.«s180.950», "", none⟩], quote := "DOE means the U.S. Department" },
-        { kind := .definition, who := "NNSA", what := "National Nuclear Security Administration", refs := [⟨UsLaw.Cfr.T2.«s180.950», "", none⟩], quote := "NNSA means the National Nuclear Security" }] }],
-    worded := [none] }
-
-noncomputable def c_s902_10 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s902.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s902.10», "", none⟩, rules := [{ kind := .duty, who := "DOE", what := "award and administer grants and cooperative agreements under OMB drug-free guidance", quote := "requires that the award and administration" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s902.10», "a", some 0⟩, rules := [{ kind := .effect, who := "OMB guidance in 2 CFR part 182", what := "given regulatory effect for DOE grants and cooperative agreements", quote := "regulatory effect to the OMB guidance" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s902.10», "b", some 1⟩, rules := [{ kind := .establishment, who := "DOE", what := "policies and procedures for Drug-Free Workplace Act compliance", quote := "Establishes DOE policies and procedures for" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s902_20 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s902.20»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s902.20», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s902.20», "a", some 0⟩, rules := [{ kind := .effect, who := "2 CFR part 182", what := "applies to recipient of DOE grant or cooperative agreement", refs := [⟨UsLaw.Cfr.T2.«s182.115», "b", some 3⟩], quote := "Recipient of a DOE grant or" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s902.20», "b", some 1⟩, rules := [{ kind := .effect, who := "2 CFR part 182", what := "applies to DOE awarding official", refs := [⟨UsLaw.Cfr.T2.«s182.115», "b", some 3⟩], quote := "DOE awarding official." }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s902_225 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s902.225»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s902.225», "", none⟩, rules := [{ kind := .duty, who := "recipient other than individual", what := "notify each awarding DOE office about employee's criminal drug conviction", refs := [⟨UsLaw.Cfr.T2.«s182.225», "a", some 0⟩], quote := "must notify each DOE office from" }] }],
-    worded := [none] }
-
-noncomputable def c_s902_30 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s902.30»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s902.30», "a", some 0⟩, rules := [{ kind := .duty, who := "covered person", what := "follow OMB guidance in 2 CFR part 182 as implemented", quote := "You must follow the policies and" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s902.30», "b", some 1⟩, rules := [{ kind := .duty, who := "covered person", what := "follow supplemented guidance for specified sections in table", refs := [⟨UsLaw.Cfr.T2.«s902.225», "", none⟩, ⟨UsLaw.Cfr.T2.«s902.300», "", none⟩, ⟨UsLaw.Cfr.T2.«s902.500», "", none⟩, ⟨UsLaw.Cfr.T2.«s902.505», "", none⟩, ⟨UsLaw.Cfr.T2.«s902.605», "", none⟩, ⟨UsLaw.Cfr.T2.«s902.645», "", none⟩], quote := "you must follow the policies and" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s902.30», "c", some 2⟩, rules := [{ kind := .effect, who := "DOE", what := "applies unsupplemented OMB guidance for remaining sections of part 182", quote := "DOE policies and procedures are the" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s902_300 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s902.300»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s902.300», "", none⟩, rules := [{ kind := .duty, who := "individual recipient", what := "notify each awarding DOE office about conviction for criminal drug offense", refs := [⟨UsLaw.Cfr.T2.«s182.300», "b", some 1⟩], quote := "must notify each DOE office from" }] }],
-    worded := [none] }
-
-noncomputable def c_s902_400 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s902.400»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s902.400», "", none⟩, rules := [{ kind := .duty, who := "agency awarding official", what := "include mandatory drug-free workplace term or condition in award", quote := "you must include the following term" }] }],
-    worded := [none] }
-
-noncomputable def c_s902_500 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s902.500»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s902.500», "", none⟩, rules := [{ kind := .power, who := "Secretary of Energy and designees", what := "make determinations under 2 CFR 182.500 for DOE and NNSA", refs := [⟨UsLaw.Cfr.T2.«s182.500», "", none⟩], quote := "Secretary of the Department of Energy" }] }],
-    worded := [none] }
-
-noncomputable def c_s902_505 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s902.505»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s902.505», "", none⟩, rules := [{ kind := .power, who := "Secretary of Energy and designees", what := "make determinations under 2 CFR 182.505 for DOE and NNSA", refs := [⟨UsLaw.Cfr.T2.«s182.500», "", none⟩], quote := "Secretary of the Department of Energy" }] }],
-    worded := [none] }
-
-noncomputable def c_s902_605 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s902.605»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s902.605», "", none⟩, rules := [{ kind := .definition, who := "award", what := "includes Technology Investment Agreements", refs := [⟨UsLaw.Cfr.T2.«s182.605», "", none⟩], quote := "term award also includes Technology Investment" },
-        { kind := .definition, who := "TIA", what := "special assistance instrument to increase commercial firm involvement", quote := "A TIA is a special type" }] }],
-    worded := [none] }
-
-noncomputable def c_s902_645 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s902.645»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s902.645», "", none⟩, rules := [{ kind := .definition, who := "Department of Energy", what := "U.S. Department of Energy, including NNSA", refs := [⟨UsLaw.Cfr.T2.«s182.645», "", none⟩], quote := "Department of Energy means the U.S." }] }],
-    worded := [none] }
-
-noncomputable def c_s910_120 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s910.120»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s910.120», "a", some 0⟩, rules := [{ kind := .effect, who := "DOE", what := "adopts OMB guidance in 2 CFR part 200 with additions", quote := "Department of Energy adopts the Office" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.120», "b", some 1⟩, rules := [{ kind := .effect, who := "DOE", what := "specifies additions expanding non-Federal entity definition and restoring rules", quote := "additions include: Expanding the definition" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s910_122 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s910.122»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s910.122», "a", some 0⟩, rules := [{ kind := .definition, who := "Non-Federal entity", what := "includes for-profit organizations in addition to entities in 2 CFR 200.1", refs := [⟨UsLaw.Cfr.T2.«s200.1», "", none⟩], quote := "Non-Federal entity found in 2 CFR" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.122», "b", some 1⟩, rules := [{ kind := .definition, who := "for-profit organization", what := "organization distributing non-reinvested profit as profit or dividends", quote := "for-profit organization is defined as one" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s910_124 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s910.124»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s910.124», "a", some 0⟩, rules := [{ kind := .purpose, who := "DOE", what := "implement 42 U.S.C. 13525 pre-award eligibility determinations", refs := [⟨UsLaw.Usc.T42.«s13525», "", none⟩], quote := "This section implements section 2306" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.124», "b", some 1⟩, rules := [{ kind := .definition, who := "Act", what := "Energy Policy Act of 1992", quote := "Act means the Energy Policy Act" },
-        { kind := .definition, who := "Company", what := "business entity other than 26 U.S.C. 501(c)(3) organization", refs := [⟨UsLaw.Usc.T26.«s501», "c/3", some 9⟩], quote := "Company means any business entity other" },
-        { kind := .definition, who := "Covered program", what := "program under Titles XX through XXIII of the Act", quote := "Covered program means a program under" },
-        { kind := .definition, who := "Parent company", what := "company exercising ultimate ownership control not owned by another company", refs := [⟨UsLaw.Cfr.T2.«s910.124», "b/1", some 2⟩, ⟨UsLaw.Cfr.T2.«s910.124», "b/2", some 3⟩], quote := "Parent company means a company that" },
-        { kind := .definition, who := "United States", what := "several States, District of Columbia, commonwealths, territories, possessions", quote := "United States means the several States," },
-        { kind := .definition, who := "United States-owned company", what := "company majority owned by citizens or state-organized with state parent", quote := "United States-owned company means: (1)" },
-        { kind := .definition, who := "Voting security", what := "meaning given in Public Utility Holding Company Act", quote := "Voting security has the meaning given" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.124», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.124», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.124», "c", some 4⟩, rules := [{ kind := .effect, who := "company", what := "eligible for covered financial assistance only upon required DOE findings", refs := [⟨UsLaw.Cfr.T2.«s910.124», "c/1", some 5⟩, ⟨UsLaw.Cfr.T2.«s910.124», "c/2", some 6⟩], quote := "eligible to receive an award of" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.124», "c/1", some 5⟩, rules := [{ kind := .effect, who := "company", what := "participation must be in economic interest of United States", refs := [⟨UsLaw.Cfr.T2.«s910.124», "d", some 12⟩], quote := "participation in a covered program would" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.124», "c/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.124», "c/2/i", some 7⟩, rules := [{ kind := .effect, who := "company", what := "eligible if a United States-owned company", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.124», "c/2/ii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.124», "c/2/ii/A", some 9⟩, rules := [{ kind := .effect, who := "company", what := "foreign parent country must afford comparable joint venture opportunities", quote := "Affords to the United States-owned companies" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.124», "c/2/ii/B", some 10⟩, rules := [{ kind := .effect, who := "company", what := "foreign parent country must afford comparable local investment opportunities", quote := "Affords to United States-owned companies local" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.124», "c/2/ii/C", some 11⟩, rules := [{ kind := .effect, who := "company", what := "foreign parent country must afford adequate intellectual property protection", quote := "Affords adequate and effective protection for" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.124», "d", some 12⟩, rules := [{ kind := .power, who := "DOE", what := "consider economic interest evidence in making section 910.124(c)(1) determination", refs := [⟨UsLaw.Cfr.T2.«s910.124», "c/1", some 5⟩, ⟨UsLaw.Cfr.T2.«s910.124», "d/1", some 13⟩, ⟨UsLaw.Cfr.T2.«s910.124», "d/2", some 14⟩, ⟨UsLaw.Cfr.T2.«s910.124», "d/3", some 15⟩], quote := "DOE may consider any evidence showing" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.124», "d/1", some 13⟩, rules := [{ kind := .effect, who := "DOE", what := "may consider US R&D and manufacturing investments", quote := "Investments by the applicant company and" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.124», "d/2", some 14⟩, rules := [{ kind := .effect, who := "DOE", what := "may consider significant contributions to employment in US", quote := "Significant contributions to employment in the" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.124», "d/3", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.124», "d/3/i", some 16⟩, rules := [{ kind := .effect, who := "DOE", what := "may consider agreement to promote US manufacturing of products", quote := "promote the manufacture within the United" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.124», "d/3/ii", some 17⟩, rules := [{ kind := .effect, who := "DOE", what := "may consider agreement to procure parts from competitive suppliers", quote := "procure parts and materials from competitive" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.124», "e", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.124», "e/1", some 19⟩, rules := [{ kind := .duty, who := "applicant", what := "submit evidence for determinations required under § 910.124(c) with application", refs := [⟨UsLaw.Cfr.T2.«s910.124», "c/1", some 5⟩, ⟨UsLaw.Cfr.T2.«s910.124», "c/2", some 6⟩], quote := "Any applicant for Federal financial assistance" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.124», "e/2", some 20⟩, rules := [{ kind := .duty, who := "applicant", what := "submit representation affirming acceptance of undertakings and describing manufacturing plans", cond := ["submitting evidence relating to future undertakings"], refs := [⟨UsLaw.Cfr.T2.«s910.124», "d/3", some 15⟩], quote := "applicant shall submit a representation affirming" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.124», "e/3", some 21⟩, rules := [{ kind := .duty, who := "applicant", what := "submit representation affirming status as United States-owned company", cond := ["claiming to be United States-owned"], refs := [⟨UsLaw.Cfr.T2.«s910.124», "b", some 1⟩], quote := "applicant must submit a representation affirming" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.124», "e/4", some 22⟩, rules := [{ kind := .power, who := "DOE", what := "require submission of additional information for eligibility determinations", refs := [⟨UsLaw.Cfr.T2.«s910.124», "b", some 1⟩], quote := "DOE may require submission of additional" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.124», "f", some 23⟩, rules := [{ kind := .power, who := "DOE", what := "consider foreign law, practices, agency advice, and public information", refs := [⟨UsLaw.Cfr.T2.«s910.124», "c/2/ii", some 8⟩, ⟨UsLaw.Cfr.T2.«s910.124», "f/1", some 24⟩, ⟨UsLaw.Cfr.T2.«s910.124», "f/2", some 25⟩, ⟨UsLaw.Cfr.T2.«s910.124», "f/3", some 29⟩, ⟨UsLaw.Cfr.T2.«s910.124», "f/4", some 30⟩], quote := "In making the determination under §" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.124», "f/1", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.124», "f/2", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.124», "f/2/i", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.124», "f/2/ii", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.124», "f/2/iii", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.124», "f/3", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.124», "f/4", some 30⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30] }
-
-noncomputable def c_s910_126 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s910.126»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s910.126», "a", some 0⟩, rules := [{ kind := .duty, who := "DOE", what := "solicit applications providing maximum feasible competition", quote := "solicit applications for Federal financial assistance" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.126», "b", some 1⟩, rules := [{ kind := .duty, who := "DOE", what := "explain restricted eligibility in funding opportunity notice", cond := ["DOE restricts eligibility"], quote := "an explanation of why the restriction" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.126», "b/1", some 2⟩, rules := [{ kind := .duty, who := "program office", what := "initiate written determination supporting restricted eligibility", cond := ["DOE restricts eligibility"], refs := [⟨UsLaw.Cfr.T2.«s910.126», "b", some 1⟩], quote := "Supported by a written determination initiated" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.126», "b/2", some 3⟩, rules := [{ kind := .duty, who := "legal counsel and Contracting Officer", what := "concur in restricted eligibility determination", cond := ["DOE restricts eligibility"], refs := [⟨UsLaw.Cfr.T2.«s910.126», "b", some 1⟩], quote := "Concurred in by legal counsel" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.126», "b/3", some 4⟩, rules := [{ kind := .duty, who := "higher-level approver", what := "approve restriction prior to award", cond := ["DOE restricts eligibility"], when := "prior to award", refs := [⟨UsLaw.Cfr.T2.«s910.126», "b", some 1⟩], quote := "Approved, prior to award, by" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.126», "c", some 5⟩, rules := [{ kind := .power, who := "DOE", what := "award assistance noncompetitively", cond := ["application satisfies selection criteria"], refs := [⟨UsLaw.Cfr.T2.«s910.126», "c/1", some 6⟩, ⟨UsLaw.Cfr.T2.«s910.126», "c/2", some 7⟩, ⟨UsLaw.Cfr.T2.«s910.126», "c/3", some 8⟩, ⟨UsLaw.Cfr.T2.«s910.126», "c/4", some 9⟩, ⟨UsLaw.Cfr.T2.«s910.126», "c/5", some 10⟩, ⟨UsLaw.Cfr.T2.«s910.126», "c/6", some 11⟩, ⟨UsLaw.Cfr.T2.«s910.126», "c/7", some 12⟩, ⟨UsLaw.Cfr.T2.«s910.126», "c/8", some 13⟩], quote := "may award a grant or cooperative" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.126», "c/1", some 6⟩, rules := [{ kind := .other, who := "DOE", what := "select noncompetitive award for continuity or completion", refs := [⟨UsLaw.Cfr.T2.«s910.126», "c", some 5⟩], quote := "necessary to the satisfactory completion" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.126», "c/2", some 7⟩, rules := [{ kind := .other, who := "DOE", what := "select noncompetitive award for unique resource enhancement", refs := [⟨UsLaw.Cfr.T2.«s910.126», "c", some 5⟩], quote := "being or would be conducted" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.126», "c/3", some 8⟩, rules := [{ kind := .other, who := "DOE", what := "select noncompetitive award for governmental function", refs := [⟨UsLaw.Cfr.T2.«s910.126», "c", some 5⟩], quote := "related to performance of a governmental" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.126», "c/4", some 9⟩, rules := [{ kind := .other, who := "DOE", what := "select noncompetitive award for exclusive domestic capability", refs := [⟨UsLaw.Cfr.T2.«s910.126», "c", some 5⟩], quote := "exclusive domestic capability to perform" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.126», "c/5", some 10⟩, rules := [{ kind := .other, who := "DOE", what := "select noncompetitive award implementing government agreement", refs := [⟨UsLaw.Cfr.T2.«s910.126», "c", some 5⟩], quote := "implements an agreement between the United" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.126», "c/6", some 11⟩, rules := [{ kind := .other, who := "DOE", what := "select noncompetitive award under urgent time constraints", refs := [⟨UsLaw.Cfr.T2.«s910.126», "c", some 5⟩], quote := "Time constraints associated with a public" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.126», "c/7", some 12⟩, rules := [{ kind := .other, who := "DOE", what := "select noncompetitive award for unsolicited innovative proposal", refs := [⟨UsLaw.Cfr.T2.«s910.126», "c", some 5⟩], quote := "submitted as an unsolicited proposal" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.126», "c/8", some 13⟩, rules := [{ kind := .power, who := "authorized official", what := "determine noncompetitive award is in public interest", refs := [⟨UsLaw.Cfr.T2.«s910.126», "c", some 5⟩], quote := "has determined that making the award" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.126», "d", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.126», "d/1", some 15⟩, rules := [{ kind := .duty, who := "DOE", what := "document noncompetitive award determination in writing", refs := [⟨UsLaw.Cfr.T2.«s910.126», "c", some 5⟩], quote := "Documented in writing" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.126», "d/2", some 16⟩, rules := [{ kind := .duty, who := "program official and legal counsel", what := "concur in noncompetitive award determination", refs := [⟨UsLaw.Cfr.T2.«s910.126», "c", some 5⟩], quote := "Concurred in by the responsible program" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.126», "d/3", some 17⟩, rules := [{ kind := .duty, who := "Contracting Officer and higher approver", what := "approve noncompetitive award prior to award", when := "prior to award", refs := [⟨UsLaw.Cfr.T2.«s910.126», "c", some 5⟩], quote := "Approved, prior to award, by" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.126», "e", some 18⟩, rules := [{ kind := .definition, who := "Continuation Award", what := "financial assistance award authorizing subsequent budget period", refs := [⟨UsLaw.Cfr.T2.«s910.126», "e", some 18⟩], quote := "Continuation Award—A financial assistance award authorizing" },
-        { kind := .definition, who := "Renewal Award", what := "financial assistance award authorizing first extended period", refs := [⟨UsLaw.Cfr.T2.«s910.126», "e", some 18⟩], quote := "Renewal Award—A financial assistance award authorizing" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s910_127 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s910.127»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s910.127», "a", some 0⟩, rules := [{ kind := .effect, who := "DOE financial assistance award", what := "valid only if written and signed by CO", quote := "valid only if it is in" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.127», "b", some 1⟩, rules := [{ kind := .right, who := "recipient", what := "accept or reject award freely", quote := "free to accept or reject the" },
-        { kind := .effect, who := "drawdown request", what := "constitutes recipient acceptance of award terms", quote := "request to draw down DOE funds" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s910_128 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s910.128»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s910.128», "a", some 0⟩, rules := [{ kind := .duty, who := "DOE", what := "attempt informal dispute resolution whenever practicable", quote := "attempt to resolve informally any dispute" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.128», "b", some 1⟩, rules := [{ kind := .duty, who := "Contracting Officer", what := "suggest voluntary consensual dispute resolution methods", when := "before issuing final determination", quote := "suggest that the other party consider" },
-        { kind := .permission, who := "disputing parties", what := "use alternative dispute resolution at any stage", quote := "ADR may be used at any" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.128», "c", some 2⟩, rules := [{ kind := .duty, who := "DOE", what := "mail written final determination signed by CO", cond := ["dispute not resolved informally or ADR"], quote := "mail (by certified mail) a brief" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.128», "c/1", some 3⟩, rules := [{ kind := .duty, who := "DOE", what := "include dispute summary in final determination", refs := [⟨UsLaw.Cfr.T2.«s910.128», "c", some 2⟩], quote := "summary of the dispute, including a" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.128», "c/2", some 4⟩, rules := [{ kind := .duty, who := "DOE", what := "include factual and legal reasons in determination", refs := [⟨UsLaw.Cfr.T2.«s910.128», "c", some 2⟩], quote := "factual, legal and, if appropriate," }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.128», "d", some 5⟩, rules := [{ kind := .right, who := "party", what := "appeal final determination to cognizant SPE", exc := ["preaward or excluded dispute"], when := "within 90 days of receipt", refs := [⟨UsLaw.Cfr.T2.«s910.128», "c", some 2⟩, ⟨UsLaw.Cfr.T2.«s910.128», "f/1", some 8⟩], quote := "may be appealed to the cognizant" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.128», "e", some 6⟩, rules := [{ kind := .effect, who := "appeal filing", what := "does not stay determination or action taken", refs := [⟨UsLaw.Cfr.T2.«s910.128», "d", some 5⟩], quote := "shall not stay any determination or" },
-        { kind := .power, who := "DOE", what := "take authorized actions to preserve status quo", refs := [⟨UsLaw.Cfr.T2.«s910.128», "d", some 5⟩], quote := "take such authorized actions as may" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.128», "f/1", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.128», "f/1/i", some 9⟩, rules := [{ kind := .prohibition, who := "SPE", what := "review preaward dispute", exc := ["continuation award decision dispute"], refs := [⟨UsLaw.Cfr.T2.«s910.128», "f/2/ii", some 16⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.128», "f/1/ii", some 10⟩, rules := [{ kind := .prohibition, who := "SPE", what := "review DOE denial of exception request", quote := "denial of a request for an" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.128», "f/1/iii", some 11⟩, rules := [{ kind := .prohibition, who := "SPE", what := "review denial of budget revision or project change", quote := "denial of a request for a" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.128», "f/1/iv", some 12⟩, rules := [{ kind := .prohibition, who := "SPE", what := "review remedies for noncompliance action", quote := "Any DOE action authorized under 2" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.128», "f/1/v", some 13⟩, rules := [{ kind := .prohibition, who := "SPE", what := "review decision requiring prior approval", quote := "Any DOE decision about an action" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.128», "f/2", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.128», "f/2/i", some 15⟩, rules := [{ kind := .power, who := "SPE", what := "review noncompliance determination", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.128», "f/2/ii", some 16⟩, rules := [{ kind := .power, who := "SPE", what := "review decision not to make continuation award", refs := [⟨UsLaw.Cfr.T2.«s910.128», "f/2/i", some 15⟩], quote := "decision not to make a continuation" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.128», "f/2/iii", some 17⟩, rules := [{ kind := .power, who := "SPE", what := "review termination of award in whole or part", quote := "Termination of an award, in whole" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.128», "f/2/iv", some 18⟩, rules := [{ kind := .power, who := "SPE", what := "review determination that award is void or invalid", quote := "determination that an award is void" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.128», "f/2/v", some 19⟩, rules := [{ kind := .power, who := "SPE", what := "review application of indirect cost rate", quote := "application by DOE of an indirect" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.128», "f/2/vi", some 20⟩, rules := [{ kind := .power, who := "SPE", what := "review disallowance of costs", quote := "DOE disallowance of costs" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.128», "f/3", some 21⟩, rules := [{ kind := .duty, who := "SPE", what := "follow applicable law, rules, and award terms", refs := [⟨UsLaw.Cfr.T2.«s910.128», "f/2", some 14⟩], quote := "bound by the applicable law, statutes" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.128», "f/4", some 22⟩, rules := [{ kind := .effect, who := "decision of SPE", what := "final decision of DOE", refs := [⟨UsLaw.Cfr.T2.«s910.128», "d", some 5⟩], quote := "shall be the final decision of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
-
-noncomputable def c_s910_130 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s910.130»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s910.130», "", none⟩, rules := [{ kind := .duty, who := "recipient", what := "comply with research and development cost sharing requirements", refs := [⟨UsLaw.Cfr.T2.«s200.306», "", none⟩], quote := "following requirements apply to research, development" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.130», "a", some 0⟩, rules := [{ kind := .duty, who := "recipient", what := "provide cost sharing for research and development activities", exc := ["SBIR or STTR", "statutory cost share rules"], when := "initiated after August 8, 2005", refs := [⟨UsLaw.Cfr.T2.«s910.130», "a/1", some 1⟩, ⟨UsLaw.Cfr.T2.«s910.130», "a/2", some 2⟩], quote := "Cost sharing is required for most" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.130», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.130», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.130», "b", some 3⟩, rules := [{ kind := .duty, who := "recipient", what := "provide cost share of at least 20 percent", exc := ["fundamental research excluded", "Secretary reduces applied research share"], amt := ">= 20%", refs := [⟨UsLaw.Cfr.T2.«s910.130», "b/1", some 4⟩, ⟨UsLaw.Cfr.T2.«s910.130», "b/2", some 5⟩], quote := "cost share of at least 20" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.130», "b/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.130», "b/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.130», "c", some 6⟩, rules := [{ kind := .duty, who := "recipient", what := "provide cost share of at least 50 percent", exc := ["Secretary reduces requirements for technological risk"], amt := ">= 50%", quote := "cost share of at least 50" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.130», "d", some 7⟩, rules := [{ kind := .duty, who := "recipient", what := "provide cost share from non-Federal funds", exc := ["otherwise authorized by statute"], quote := "Cost share shall be provided by" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.130», "d/1", some 8⟩, rules := [{ kind := .duty, who := "recipient", what := "base non-Federal contribution on total project costs", refs := [⟨UsLaw.Cfr.T2.«s910.130», "d", some 7⟩], quote := "Base the non-Federal contribution on total" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.130», "d/2", some 9⟩, rules := [{ kind := .duty, who := "recipient", what := "include specified allowable costs in non-Federal contribution", refs := [⟨UsLaw.Cfr.T2.«s910.130», "d", some 7⟩, ⟨UsLaw.Cfr.T2.«s910.130», "d/2/i", some 10⟩, ⟨UsLaw.Cfr.T2.«s910.130», "d/2/ii", some 11⟩, ⟨UsLaw.Cfr.T2.«s910.130», "d/2/iii", some 12⟩, ⟨UsLaw.Cfr.T2.«s910.130», "d/2/iv", some 13⟩, ⟨UsLaw.Cfr.T2.«s910.130», "d/2/v", some 14⟩], quote := "Include the following costs as allowable" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.130», "d/2/i", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.130», "d/2/ii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.130», "d/2/iii", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.130», "d/2/iv", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.130», "d/2/v", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.130», "d/3", some 15⟩, rules := [{ kind := .duty, who := "recipient", what := "exclude specified prospective revenues and Federal funds", refs := [⟨UsLaw.Cfr.T2.«s910.130», "d", some 7⟩, ⟨UsLaw.Cfr.T2.«s910.130», "d/3/i", some 16⟩, ⟨UsLaw.Cfr.T2.«s910.130», "d/3/ii", some 17⟩, ⟨UsLaw.Cfr.T2.«s910.130», "d/3/iii", some 18⟩], quote := "Exclude the following costs:" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.130», "d/3/i", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.130», "d/3/ii", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.130», "d/3/iii", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.130», "d/3/iv", some 19⟩, rules := [{ kind := .prohibition, who := "DOE", what := "condition award on repayment of Federal share", quote := "shall not be a condition of" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.130», "e", some 20⟩, rules := [{ kind := .definition, who := "Demonstration", what := "project determining technical feasibility and economic potential", refs := [⟨UsLaw.Cfr.T2.«s910.130», "e", some 20⟩], quote := "Demonstration means a project designed to" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
-
-noncomputable def c_s910_132 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s910.132»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s910.132», "a", some 0⟩, rules := [{ kind := .duty, who := "recipient", what := "maintain research integrity and remediate research misconduct", quote := "responsible for maintaining the integrity of" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.132», "b", some 1⟩, rules := [{ kind := .definition, who := "Adjudication", what := "formal review of misconduct investigation record", refs := [⟨UsLaw.Cfr.T2.«s910.132», "b", some 1⟩], quote := "Adjudication means a formal review of" },
-        { kind := .definition, who := "Fabrication", what := "making up data or results and reporting them", refs := [⟨UsLaw.Cfr.T2.«s910.132», "b", some 1⟩], quote := "Fabrication means making up data or" },
-        { kind := .definition, who := "Falsification", what := "manipulating materials or altering data inaccurately", refs := [⟨UsLaw.Cfr.T2.«s910.132», "b", some 1⟩], quote := "Falsification means manipulating research materials" },
-        { kind := .definition, who := "Finding of Research Misconduct", what := "determination by preponderance that misconduct occurred intentionally", refs := [⟨UsLaw.Cfr.T2.«s910.132», "b", some 1⟩], quote := "Finding of Research Misconduct means a" },
-        { kind := .definition, who := "Inquiry", what := "gathering information to determine if investigation warranted", refs := [⟨UsLaw.Cfr.T2.«s910.132», "b", some 1⟩], quote := "Inquiry means information gathering and initial" },
-        { kind := .definition, who := "Investigation", what := "formal examination and evaluation of relevant facts", refs := [⟨UsLaw.Cfr.T2.«s910.132», "b", some 1⟩], quote := "Investigation means the formal examination and" },
-        { kind := .definition, who := "Plagiarism", what := "appropriating another person's ideas or words without credit", refs := [⟨UsLaw.Cfr.T2.«s910.132», "b", some 1⟩], quote := "Plagiarism means the appropriation of another" },
-        { kind := .definition, who := "Research misconduct", what := "fabrication, falsification, or plagiarism in research", refs := [⟨UsLaw.Cfr.T2.«s910.132», "b", some 1⟩], quote := "Research misconduct means fabrication, falsification, or" },
-        { kind := .definition, who := "Research record", what := "record of data embodying facts from inquiries", refs := [⟨UsLaw.Cfr.T2.«s910.132», "b", some 1⟩], quote := "Research record means the record of" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.132», "c", some 2⟩, rules := [{ kind := .duty, who := "recipient", what := "conduct initial inquiry into research misconduct allegation", exc := ["instructed otherwise by Contracting Officer"], refs := [⟨UsLaw.Cfr.T2.«s910.132», "b", some 1⟩], quote := "recipient must conduct an initial inquiry" },
-        { kind := .duty, who := "recipient", what := "notify Contracting Officer if inquiry warrants investigation", cond := ["sufficient evidence to proceed"], refs := [⟨UsLaw.Cfr.T2.«s910.132», "c/1", some 3⟩, ⟨UsLaw.Cfr.T2.«s910.132», "c/2", some 4⟩, ⟨UsLaw.Cfr.T2.«s910.132», "c/3", some 5⟩], quote := "notify the Contracting Officer and, unless" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.132», "c/1", some 3⟩, rules := [{ kind := .duty, who := "recipient", what := "conduct investigation to develop complete factual record", refs := [⟨UsLaw.Cfr.T2.«s910.132», "c", some 2⟩], quote := "Conduct an investigation to develop a" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.132», "c/2", some 4⟩, rules := [{ kind := .duty, who := "recipient", what := "forward complete investigation record and decisions to CO", when := "investigation is complete", refs := [⟨UsLaw.Cfr.T2.«s910.132», "c", some 2⟩], quote := "forward to the Contracting Officer a" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.132», "c/3", some 5⟩, rules := [{ kind := .duty, who := "recipient", what := "conduct independent adjudication upon finding research misconduct", cond := ["investigation finds research misconduct"], refs := [⟨UsLaw.Cfr.T2.«s910.132», "c", some 2⟩], quote := "conduct an adjudication by a responsible" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.132», "d", some 6⟩, rules := [{ kind := .power, who := "DOE", what := "conduct inquiry or investigation in lieu of recipient", cond := ["recipient unprepared, small, or criminal involved"], refs := [⟨UsLaw.Cfr.T2.«s910.132», "d/1", some 7⟩, ⟨UsLaw.Cfr.T2.«s910.132», "d/2", some 8⟩, ⟨UsLaw.Cfr.T2.«s910.132», "d/3", some 9⟩, ⟨UsLaw.Cfr.T2.«s910.132», "d/4", some 10⟩], quote := "elect to act in lieu of" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.132», "d/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.132», "d/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.132», "d/3", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.132», "d/4", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.132», "e", some 11⟩, rules := [{ kind := .power, who := "DOE", what := "pursue appropriate remedies and actions for misconduct", quote := "pursue such remedies and other actions" },
-        { kind := .duty, who := "DOE", what := "consider recipient good faith administration as mitigating factor", refs := [⟨UsLaw.Cfr.T2.«s910.132», "e", some 11⟩], quote := "taken into account as mitigating factors" },
-        { kind := .duty, who := "DOE", what := "inform subject of outcome and appeal procedures", cond := ["DOE pursues action"], refs := [⟨UsLaw.Cfr.T2.«s910.132», "e", some 11⟩], quote := "inform the subject of the action" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.132», "f", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.132», "f/1", some 13⟩, rules := [{ kind := .duty, who := "recipient", what := "provide safeguards against retribution and protect subject rights", refs := [⟨UsLaw.Cfr.T2.«s910.132», "c", some 2⟩, ⟨UsLaw.Cfr.T2.«s910.132», "d", some 6⟩], quote := "provide safeguards to ensure that individuals" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.132», "f/2", some 14⟩, rules := [{ kind := .duty, who := "recipient", what := "select individuals with expertise and no conflict", refs := [⟨UsLaw.Cfr.T2.«s910.132», "c", some 2⟩, ⟨UsLaw.Cfr.T2.«s910.132», "d", some 6⟩], quote := "select individual(s) to inquire, investigate" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.132», "f/3", some 15⟩, rules := [{ kind := .duty, who := "recipient", what := "coordinate, inquire, investigate, and adjudicate misconduct promptly", refs := [⟨UsLaw.Cfr.T2.«s910.132», "c", some 2⟩, ⟨UsLaw.Cfr.T2.«s910.132», "d", some 6⟩], quote := "coordinate, inquire, investigate and adjudicate" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.132», "f/4", some 16⟩, rules := [{ kind := .duty, who := "recipient", what := "limit knowledge of identities to need-to-know basis", refs := [⟨UsLaw.Cfr.T2.«s910.132», "c", some 2⟩, ⟨UsLaw.Cfr.T2.«s910.132», "d", some 6⟩], quote := "knowledge about the identity of the" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.132», "f/5", some 17⟩, rules := [{ kind := .duty, who := "recipient", what := "take corrective actions and coordinate with CO", cond := ["research misconduct occurred"], refs := [⟨UsLaw.Cfr.T2.«s910.132», "c", some 2⟩, ⟨UsLaw.Cfr.T2.«s910.132», "d", some 6⟩], quote := "assess the seriousness of the misconduct" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.132», "g", some 18⟩, rules := [{ kind := .duty, who := "recipient", what := "assure administrative process and compliance with 10 CFR 733", quote := "recipient provides its assurance that it" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.132», "h", some 19⟩, rules := [{ kind := .duty, who := "recipient", what := "flow down research misconduct requirements to subawards", scope := "subawards involving research", refs := [⟨UsLaw.Cfr.T2.«s910.132», "a", some 0⟩, ⟨UsLaw.Cfr.T2.«s910.132», "b", some 1⟩, ⟨UsLaw.Cfr.T2.«s910.132», "c", some 2⟩, ⟨UsLaw.Cfr.T2.«s910.132», "d", some 6⟩, ⟨UsLaw.Cfr.T2.«s910.132», "e", some 11⟩, ⟨UsLaw.Cfr.T2.«s910.132», "f", some 12⟩, ⟨UsLaw.Cfr.T2.«s910.132», "g", some 18⟩], quote := "insert or have inserted the substance" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s910_133 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s910.133»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s910.133», "a/1", some 1⟩, rules := [{ kind := .definition, who := "deviation", what := "variance from or waiver of part 910 requirement", exc := ["authorized or precluded by Federal statute"], quote := "deviation is the use of any" },
-        { kind := .exemption, who := "awards to foreign entities", what := "not subject to deviation section", refs := [⟨UsLaw.Cfr.T2.«s910.133», "a/1", some 1⟩], quote := "Awards to foreign entities are not" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.133», "a/2", some 2⟩, rules := [{ kind := .definition, who := "single-case deviation", what := "deviation applying to one transaction and one entity", refs := [⟨UsLaw.Cfr.T2.«s910.133», "a/1", some 1⟩], quote := "single-case deviation is a deviation which" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.133», "a/3", some 3⟩, rules := [{ kind := .definition, who := "class deviation", what := "deviation applying to multiple transactions or entities", refs := [⟨UsLaw.Cfr.T2.«s910.133», "a/1", some 1⟩], quote := "class deviation is a deviation which" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.133», "b", some 4⟩, rules := [{ kind := .power, who := "DOE/NNSA official", what := "authorize deviation upon written determination", refs := [⟨UsLaw.Cfr.T2.«s910.133», "b/1", some 5⟩, ⟨UsLaw.Cfr.T2.«s910.133», "b/2", some 6⟩, ⟨UsLaw.Cfr.T2.«s910.133», "b/3", some 7⟩, ⟨UsLaw.Cfr.T2.«s910.133», "b/4", some 8⟩, ⟨UsLaw.Cfr.T2.«s910.133», "c", some 9⟩], quote := "may authorize a deviation only upon" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.133», "b/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.133», "b/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.133», "b/3", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.133», "b/4", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.133», "c/1", some 10⟩, rules := [{ kind := .duty, who := "applicant or recipient", what := "submit written deviation request to Contracting Officer", quote := "deviation request must be in writing" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.133», "c/2", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.133», "c/2/i", some 12⟩, rules := [{ kind := .power, who := "responsible HCA", what := "authorize single-case deviation", exc := ["outside approval required"], refs := [⟨UsLaw.Cfr.T2.«s910.133», "a/2", some 2⟩, ⟨UsLaw.Cfr.T2.«s910.133», "c/3", some 14⟩], quote := "single-case deviation may be authorized" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.133», "c/2/ii", some 13⟩, rules := [{ kind := .power, who := "designated official", what := "authorize class deviation", exc := ["outside approval required"], refs := [⟨UsLaw.Cfr.T2.«s910.133», "a/3", some 3⟩, ⟨UsLaw.Cfr.T2.«s910.133», "c/3", some 14⟩], quote := "class deviation may be authorized by" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.133», "c/3", some 14⟩, rules := [{ kind := .duty, who := "applicant or official", what := "submit proposed deviation for concurrence before authorizing official", cond := ["outside approval required"], refs := [⟨UsLaw.Cfr.T2.«s910.133», "c/2", some 11⟩], quote := "proposed deviation must be submitted to" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.133», "d", some 15⟩, rules := [{ kind := .duty, who := "DOE/NNSA", what := "identify approved class deviation in affected funding notices", cond := ["class deviation approved"], refs := [⟨UsLaw.Cfr.T2.«s910.133», "a/3", some 3⟩], quote := "identify this class deviation (as applicable)" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.133», "e", some 16⟩, rules := [{ kind := .prohibition, who := "recipient", what := "use deviation in subaward without CO written approval", quote := "use a deviation in a subaward" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s910_200 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s910.200»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s910.200», "", none⟩, rules := [{ kind := .definition, who := "Conflict of commitment (COC)", what := "situation with conflicting obligations between or among multiple employers or entities", quote := "Conflict of commitment (COC) means a situation" },
-        { kind := .definition, who := "Conflict of interest (COI)", what := "situation with significant financial interest affecting project design, conduct, reporting, funding", quote := "Conflict of interest (COI) means a situation" },
-        { kind := .definition, who := "Covered individual", what := "individual who contributes substantively and is designated by DOE", refs := [⟨UsLaw.Cfr.T2.«s910.200», "1", some 0⟩, ⟨UsLaw.Cfr.T2.«s910.200», "2", some 1⟩], quote := "Covered individual means any individual, regardless" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.200», "1", some 0⟩, rules := [{ kind := .other, who := "Covered individual", what := "individual contributing substantively to development or execution of DOE project", quote := "Contributes in a substantive, meaningful way" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.200», "2", some 1⟩, rules := [{ kind := .other, who := "Covered individual", what := "individual designated as a covered individual by DOE", quote := "Is designated as a covered individual by DOE." }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.200», "3", some 2⟩, rules := [{ kind := .effect, who := "DOE", what := "deems specified project roles, NOFO designees, and disclosed persons covered individuals", quote := "DOE designates as covered individuals any" },
-        { kind := .definition, who := "DOE", what := "U.S. Department of Energy and National Nuclear Security Administration", quote := "DOE means the U.S. Department of Energy" },
-        { kind := .definition, who := "Financial interest", what := "anything of monetary value, whether or not readily ascertainable", quote := "Financial interest means anything of monetary value" },
-        { kind := .definition, who := "Other support", what := "all resources made available in support of professional research efforts", quote := "Other support means all resources made available" },
-        { kind := .definition, who := "Principal investigator (PI)", what := "individual identified to direct a project by applicant or recipient", quote := "Principal investigator (PI) means an individual identified" },
-        { kind := .definition, who := "Project", what := "interdependent activities funded wholly or partly under DOE award", quote := "Project means the interdependent activities funded wholly" },
-        { kind := .definition, who := "Significant financial interest", what := "qualifying related financial interests, travel, excluding certain salary and investments", refs := [⟨UsLaw.Cfr.T2.«s910.200», "3/i", some 3⟩, ⟨UsLaw.Cfr.T2.«s910.200», "3/ii", some 4⟩, ⟨UsLaw.Cfr.T2.«s910.200», "3/iii", some 5⟩], quote := "Significant financial interest means: (1) A financial interest" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.200», "3/i", some 3⟩, rules := [{ kind := .definition, who := "significant financial interest", what := "publicly traded entity remuneration and equity exceeding $5,000", amt := "$5,000", quote := "With regard to any foreign or domestic" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.200», "3/ii", some 4⟩, rules := [{ kind := .definition, who := "significant financial interest", what := "non-public remuneration exceeding $5,000 or any equity interest held", amt := "$5,000", quote := "With regard to any foreign or domestic non-publicly" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.200», "3/iii", some 5⟩, rules := [{ kind := .definition, who := "significant financial interest", what := "IP income and reimbursed travel, excluding government/university travel and standard remuneration", quote := "Intellectual property rights and interests (e.g., patents" }] }],
+      { loc := ⟨UsLaw.Cfr.T2.«s182.10», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.10», "a", some 0⟩, rules := [{ kind := .purpose, who := "Federal agencies", what := "guide general policy for uniform policies and procedures", refs := [⟨UsLaw.Cfr.T2.«s182.5», "", none⟩, ⟨UsLaw.Cfr.T2.«s182.40», "", none⟩], quote := "contain general policy direction for Federal" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.10», "b", some 1⟩, rules := [{ kind := .purpose, who := "Federal agencies", what := "specify uniform government-wide policies and procedures for drug-free workplace", refs := [⟨UsLaw.Cfr.T2.«s182.10», "b/1", some 2⟩, ⟨UsLaw.Cfr.T2.«s182.10», "b/2", some 3⟩, ⟨UsLaw.Cfr.T2.«s182.10», "b/3", some 4⟩, ⟨UsLaw.Cfr.T2.«s182.10», "b/4", some 5⟩], quote := "contain uniform government-wide policies and procedures" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.10», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.10», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.10», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.10», "b/4", some 5⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s910_210 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s910.210»,
+noncomputable def c_s182_100 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s182.100»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s910.210», "a", some 0⟩, rules := [{ kind := .effect, who := "this subpart", what := "applies to non-Federal entities, covered individuals, and subrecipients", exc := ["a/1", "a/2"], when := "on or after August 17, 2026", refs := [⟨UsLaw.Cfr.T2.«s910.210», "a/1", some 1⟩, ⟨UsLaw.Cfr.T2.«s910.210», "a/2", some 2⟩], quote := "This subpart applies to any non-Federal entity" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.210», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "Office of Indian Energy applications and awards", what := "exempt from this subpart", quote := "This subpart does not apply to DOE Office" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.210», "a/2", some 2⟩, rules := [{ kind := .power, who := "applicable DOE program office", what := "tailor subpart requirements for individual applicant or recipient", quote := "requirements of this subpart may be tailored" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.210», "b", some 3⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s910_230 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s910.230»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s910.230», "a", some 0⟩, rules := [{ kind := .duty, who := "non-Federal entity", what := "maintain written and enforced policy addressing actual, apparent, potential COI and COC", quote := "must maintain a written and enforced policy" },
-        { kind := .duty, who := "non-Federal entity", what := "make written COI and COC policy available within five business days", when := "within five business days following any request", quote := "must make its written policy available within" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.230», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.230», "b/1", some 2⟩, rules := [{ kind := .duty, who := "policy", what := "designate official to solicit and review COI and COC disclosures", quote := "Designate a non-Federal entity official(s) to solicit" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.230», "b/2", some 3⟩, rules := [{ kind := .duty, who := "policy", what := "require review of disclosures and determine actions to eliminate or manage conflicts", refs := [⟨UsLaw.Cfr.T2.«s910.230», "b/2/i", some 4⟩, ⟨UsLaw.Cfr.T2.«s910.230», "b/2/ii", some 5⟩, ⟨UsLaw.Cfr.T2.«s910.230», "b/2/iii", some 6⟩, ⟨UsLaw.Cfr.T2.«s910.230», "b/2/iv", some 7⟩, ⟨UsLaw.Cfr.T2.«s910.230», "b/2/v", some 8⟩, ⟨UsLaw.Cfr.T2.«s910.230», "b/2/vi", some 9⟩, ⟨UsLaw.Cfr.T2.«s910.230», "b/2/vii", some 10⟩], quote := "Require review by the designated official(s) of all" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.230», "b/2/i", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.230», "b/2/ii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.230», "b/2/iii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.230», "b/2/iv", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.230», "b/2/v", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.230», "b/2/vi", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.230», "b/2/vii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.230», "b/3", some 11⟩, rules := [{ kind := .duty, who := "policy", what := "ensure covered individuals provide required disclosures no later than application submission", quote := "Ensure that covered individuals have provided all required disclosures" },
-        { kind := .duty, who := "non-Federal entity", what := "require added covered individual make disclosures prior to project participation", when := "prior to participating in a project", quote := "non-Federal entity must require the covered individual" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.230», "b/4", some 12⟩, rules := [{ kind := .duty, who := "policy", what := "require covered individuals update disclosures annually and within 15 days of changes", when := "within 15 days after any new conflict", quote := "Require each covered individual who is participating" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.230», "b/5", some 13⟩, rules := [{ kind := .duty, who := "policy", what := "require each disclosure be signed, dated, and contain Appendix A certification", quote := "Require each disclosure be signed and dated by" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.230», "b/6", some 14⟩, rules := [{ kind := .duty, who := "policy", what := "require covered individuals complete COI and COC training before participating and biennially", refs := [⟨UsLaw.Cfr.T2.«s910.230», "b/6/i", some 15⟩, ⟨UsLaw.Cfr.T2.«s910.230», "b/6/ii", some 16⟩, ⟨UsLaw.Cfr.T2.«s910.230», "b/6/iii", some 17⟩], quote := "Require each covered individual to complete COI and COC training" },
-        { kind := .duty, who := "non-Federal entity", what := "require covered individual complete training within 30 days of specified events", when := "within 30 days of any specified circumstances", refs := [⟨UsLaw.Cfr.T2.«s910.230», "b/6/i", some 15⟩, ⟨UsLaw.Cfr.T2.«s910.230», "b/6/ii", some 16⟩, ⟨UsLaw.Cfr.T2.«s910.230», "b/6/iii", some 17⟩], quote := "non-Federal entity must require covered individual to complete" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.230», "b/6/i", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.230», "b/6/ii", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.230», "b/6/iii", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.230», "b/7", some 18⟩, rules := [{ kind := .duty, who := "non-Federal entity COI and COC policy", what := "require reporting trip purpose, sponsor identity, destination, and duration", quote := "non-Federal entity's COI and COC policy must require" },
-        { kind := .duty, who := "non-Federal entity official", what := "determine if further travel info is needed to evaluate conflict", quote := "non-Federal entity official(s) will determine if further" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.230», "b/8", some 19⟩, rules := [{ kind := .duty, who := "policy", what := "include adequate enforcement mechanisms and provide for sanctions where appropriate", quote := "Include adequate enforcement mechanisms and provide for" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.230», "c", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.230», "c/1", some 21⟩, rules := [{ kind := .duty, who := "recipient non-Federal entity", what := "incorporate terms establishing recipient or subrecipient COI/COC policy applies", quote := "Incorporating as part of a written agreement" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.230», "c/2", some 22⟩, rules := [{ kind := .duty, who := "subrecipient", what := "certify in agreement that its COI/COC policy complies with this subpart", cond := ["subrecipient covered individuals must comply with subrecipient policy"], exc := ["agreement subjects subrecipient to recipient policy"], refs := [⟨UsLaw.Cfr.T2.«s910.230», "c/1", some 21⟩], quote := "subrecipient shall certify as part of the agreement" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.230», "c/3", some 23⟩, rules := [{ kind := .duty, who := "agreement", what := "specify time periods for subrecipient to report financial COI and COC", cond := ["subrecipient covered individuals must comply with subrecipient policy"], refs := [⟨UsLaw.Cfr.T2.«s910.230», "c/1", some 21⟩], quote := "agreement referenced in paragraph (c)(1) of this section shall specify" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.230», "c/4", some 24⟩, rules := [{ kind := .duty, who := "agreement", what := "specify time periods for subrecipient to submit covered individuals' disclosures", cond := ["subrecipient covered individuals must comply with recipient policy"], refs := [⟨UsLaw.Cfr.T2.«s910.230», "c/1", some 21⟩], quote := "agreement referenced in paragraph (c)(1) of this section shall specify" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
-
-noncomputable def c_s910_240 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s910.240»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s910.240», "a", some 0⟩, rules := [{ kind := .duty, who := "non-Federal entity", what := "disclose in writing unmanaged conflicts and foreign government-related conflicts to DOE", refs := [⟨UsLaw.Cfr.T2.«s200.112», "", none⟩], quote := "must disclose to DOE in writing any actual" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.240», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.240», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "non-Federal entity applicant", what := "clearly and explicitly disclose required conflicts in funding application", quote := "must clearly and explicitly disclose such conflict(s)" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.240», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "non-Federal entity", what := "disclose conflict in writing to DOE prior to added individual's participation", when := "prior to the individual participating", quote := "must clearly and explicitly disclose such conflict(s) in writing" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.240», "a/2", some 4⟩, rules := [{ kind := .power, who := "DOE program office", what := "require non-Federal entity disclose all covered individuals' COIs and COCs", cond := ["specified in funding opportunity announcement or award terms"], quote := "DOE program office may require the non-Federal" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.240», "b", some 5⟩, rules := [{ kind := .power, who := "DOE", what := "require disclosures, supporting management documentation, and conflict information from non-Federal entity", quote := "DOE may require the non-Federal entity to" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.240», "c", some 6⟩, rules := [{ kind := .duty, who := "non-Federal entity", what := "submit annual COI/COC report on status of previously reported conflicts", quote := "non-Federal entity must provide DOE with an" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.240», "d", some 7⟩, rules := [{ kind := .power, who := "DOE", what := "require non-Federal entity submit all or some covered individuals' disclosures", refs := [⟨UsLaw.Cfr.T2.«s910.240», "d/1", some 8⟩, ⟨UsLaw.Cfr.T2.«s910.240», "d/2", some 9⟩, ⟨UsLaw.Cfr.T2.«s910.240», "d/3", some 10⟩, ⟨UsLaw.Cfr.T2.«s910.240», "d/4", some 11⟩, ⟨UsLaw.Cfr.T2.«s910.240», "d/5", some 12⟩], quote := "DOE may require a non-Federal entity to" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.240», "d/1", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.240», "d/2", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.240», "d/3", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.240», "d/4", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.240», "d/5", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.240», "e", some 13⟩, rules := [{ kind := .duty, who := "non-Federal entity", what := "promptly notify DOE in writing of covered individual noncompliance and corrective actions", when := "promptly upon becoming aware of noncompliance", quote := "non-Federal entity must promptly notify DOE in" },
-        { kind := .power, who := "DOE", what := "evaluate noncompliance and take referral, mitigation, or award termination action", quote := "DOE will evaluate the situation and, as necessary" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s910_250 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s910.250»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s910.250», "a", some 0⟩, rules := [{ kind := .duty, who := "non-Federal entity", what := "maintain written standards of conduct covering organizational conflicts of interest", cond := ["entity has parent, affiliate, or non-governmental subsidiary"], refs := [⟨UsLaw.Cfr.T2.«s200.318», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.318», "c/2", some 4⟩], quote := "must maintain written standards of conduct covering" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.250», "b", some 1⟩, rules := [{ kind := .prohibition, who := "non-Federal entity", what := "must not use DOE or cost share funds for unmitigated OCI transactions", cond := ["effects of potential or actual OCI cannot be avoided"], quote := "must not be made using DOE or cost" }] }],
+      { loc := ⟨UsLaw.Cfr.T2.«s182.100», "a", some 0⟩, rules := [{ kind := .procedure, who := "reader", what := "read section headings and text together in plain language format", quote := "section headings and text must be read" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.100», "b", some 1⟩, rules := [{ kind := .other, who := "OMB", what := "change pronouns used from subpart to subpart depending on audience", quote := "change from subpart to subpart depending" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s910_260 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s910.260»,
+noncomputable def c_s182_105 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s182.105»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s910.260», "", none⟩, rules := [{ kind := .duty, who := "non-Federal entity", what := "disclose potential or actual OCI in writing to DOE", when := "within 15 business days of learning", quote := "must disclose in writing any potential or actual" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.260», "a", some 0⟩, rules := [{ kind := .duty, who := "non-Federal entity", what := "provide OCI disclosure in application and prior to qualifying transaction", when := "prior to engaging in a procurement or transaction", quote := "must provide the disclosure to DOE in an" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.260», "b", some 1⟩, rules := [{ kind := .duty, who := "disclosure", what := "include minimum required entity details, relationship, transaction nature, determination, and mitigation", refs := [⟨UsLaw.Cfr.T2.«s910.260», "b/1", some 2⟩, ⟨UsLaw.Cfr.T2.«s910.260», "b/2", some 3⟩, ⟨UsLaw.Cfr.T2.«s910.260», "b/3", some 4⟩, ⟨UsLaw.Cfr.T2.«s910.260», "b/4", some 5⟩, ⟨UsLaw.Cfr.T2.«s910.260», "b/5", some 6⟩], quote := "disclosure must include, at a minimum, the" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.260», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.260», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.260», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.260», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.260», "b/5", some 6⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+      { loc := ⟨UsLaw.Cfr.T2.«s182.105», "", none⟩, rules := [{ kind := .other, who := "reader", what := "define special terms in subpart F", quote := "Those terms are defined in subpart" }] }],
+    worded := [none] }
 
-noncomputable def c_s910_270 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s910.270»,
+noncomputable def c_s182_110 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s182.110»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s910.270», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.270», "a/1/i", some 2⟩, rules := [{ kind := .power, who := "DOE", what := "require conflict elimination or mitigation, or terminate award", cond := ["entity fails to disclose or mitigate COI or COC"], refs := [⟨UsLaw.Cfr.T2.«s910.270», "a/1", some 1⟩], quote := "Require the non-Federal entity take action" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.270», "a/1/ii", some 3⟩, rules := [{ kind := .power, who := "DOE", what := "disqualify entity or individual from financial assistance award", cond := ["entity fails to disclose or mitigate COI or COC"], refs := [⟨UsLaw.Cfr.T2.«s910.270», "a/1", some 1⟩], quote := "Determine the circumstances disqualify an entity" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.270», "a/1/iii", some 4⟩, rules := [{ kind := .power, who := "DOE", what := "reject an application", cond := ["entity fails to disclose or mitigate COI or COC"], refs := [⟨UsLaw.Cfr.T2.«s910.270», "a/1", some 1⟩], quote := "Reject an application." }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.270», "a/2", some 5⟩, rules := [{ kind := .power, who := "DOE", what := "inquire into covered individual's disclosures and entity review", quote := "inquire, at any time before, during, or" },
-        { kind := .duty, who := "non-Federal entity", what := "submit or permit on-site review of pertinent records", quote := "required to submit or permit on-site review" },
-        { kind := .duty, who := "DOE", what := "maintain confidentiality of records of financial interests", refs := [⟨UsLaw.Cfr.T2.«s200.208», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.339», "", none⟩], quote := "maintain the confidentiality of all records" },
-        { kind := .power, who := "DOE", what := "determine COI/COC biases project or entity mismanaged it", refs := [⟨UsLaw.Cfr.T2.«s200.208», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.339», "", none⟩], quote := "determine that a particular COI or COC" },
-        { kind := .power, who := "DOE", what := "impose specific award conditions or take specified actions", refs := [⟨UsLaw.Cfr.T2.«s200.208», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.339», "", none⟩], quote := "determine that the imposition of specific award" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.270», "b", some 6⟩, rules := [{ kind := .effect, who := "non-Federal entity", what := "costs of procurement or transaction may be disallowed", cond := ["entity fails to disclose OCI before procurement"], refs := [⟨UsLaw.Cfr.T2.«s200.208», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.339», "", none⟩], quote := "costs of such procurement or transaction may" },
-        { kind := .power, who := "DOE", what := "impose award conditions or take actions under 200.339", cond := ["entity fails to disclose or mitigate OCI"], refs := [⟨UsLaw.Cfr.T2.«s200.208», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.339», "", none⟩], quote := "determine that imposition of specific award conditions" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.270», "c", some 7⟩, rules := [{ kind := .penalty, who := "someone", what := "criminal, civil, or administrative penalties for false records", refs := [⟨UsLaw.Usc.T18.«s287», "", none⟩, ⟨UsLaw.Usc.T18.«s1001», "", none⟩], quote := "subject to criminal, civil, or administrative" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.270», "d", some 8⟩, rules := [{ kind := .procedure, who := "contracting officer or program official", what := "coordinate with counsel and refer matter to DOE OIG", cond := ["fraud, misrepresentation, or related misconduct is suspected"], quote := "coordinate with appropriate counsel and thereafter, as" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.270», "e", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.270», "e/1", some 10⟩, rules := [{ kind := .power, who := "DOE", what := "reject an application", cond := ["covered individual knowingly fails to disclose information"], refs := [⟨UsLaw.Cfr.T2.«s910.270», "e", some 9⟩], quote := "Reject an application;" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.270», "e/2", some 11⟩, rules := [{ kind := .power, who := "DOE", what := "suspend or terminate Federal financial assistance award", cond := ["covered individual knowingly fails to disclose information"], refs := [⟨UsLaw.Cfr.T2.«s910.270», "e", some 9⟩], quote := "Suspend or terminate a Federal financial assistance" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.270», "e/3", some 12⟩, rules := [{ kind := .power, who := "DOE", what := "discontinue or de-obligate funding for individual or entity", cond := ["covered individual knowingly fails to disclose information"], refs := [⟨UsLaw.Cfr.T2.«s910.270», "e", some 9⟩], quote := "Temporarily or permanently discontinue or de-obligate" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.270», "e/4", some 13⟩, rules := [{ kind := .power, who := "DOE", what := "refer recipients for suspension or debarment proceedings", cond := ["covered individual knowingly fails to disclose information"], refs := [⟨UsLaw.Cfr.T2.«s910.270», "e", some 9⟩], quote := "Refer recipients for consideration of suspension" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.270», "e/5", some 14⟩, rules := [{ kind := .power, who := "DOE", what := "refer failure to disclose to OIG or authorities", cond := ["covered individual knowingly fails to disclose information"], refs := [⟨UsLaw.Cfr.T2.«s910.270», "e", some 9⟩], quote := "Refer the failure to disclose to the" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.270», "e/6", some 15⟩, rules := [{ kind := .power, who := "DOE", what := "report entity in FAPIIS to alert Federal agencies", cond := ["covered individual knowingly fails to disclose information"], refs := [⟨UsLaw.Cfr.T2.«s910.270», "e", some 9⟩], quote := "Report the entity in the Federal Awardee" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.270», "e/7", some 16⟩, rules := [{ kind := .power, who := "DOE", what := "take actions described in 2 CFR 200.339", cond := ["covered individual knowingly fails to disclose information"], refs := [⟨UsLaw.Cfr.T2.«s200.339», "", none⟩, ⟨UsLaw.Cfr.T2.«s910.270», "e", some 9⟩], quote := "Take one or more of the actions" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.270», "e/8", some 17⟩, rules := [{ kind := .power, who := "DOE", what := "take authorized actions against covered individual or entity", cond := ["covered individual knowingly fails to disclose information"], refs := [⟨UsLaw.Cfr.T2.«s910.270», "e", some 9⟩], quote := "Take such other actions against the covered" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+      { loc := ⟨UsLaw.Cfr.T2.«s182.110», "", none⟩, rules := [{ kind := .purpose, who := "Federal agencies", what := "specify standard policies and procedures carrying out Drug-Free Workplace Act", quote := "specify standard policies and procedures to" }] }],
+    worded := [none] }
 
-noncomputable def c_s910_350 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s910.350»,
+noncomputable def c_s182_115 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s182.115»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s910.350», "a", some 0⟩, rules := [{ kind := .definition, who := "Non-Federal entity", what := "expanded for DOE to include for-profit organizations", refs := [⟨UsLaw.Cfr.T2.«s200.1», "", none⟩], quote := "definition of Non-Federal entity found in 2" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.350», "b", some 1⟩, rules := [{ kind := .definition, who := "for-profit organization", what := "entity distributing profit not reinvested to employees or shareholders", quote := "defined as one that distributes any profit" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.350», "c", some 2⟩, rules := [{ kind := .effect, who := "Subpart D of 2 CFR part 910", what := "modifies 2 CFR part 200 for for-profit entities", quote := "specific changes to 2 CFR part 200" }] }],
+      { loc := ⟨UsLaw.Cfr.T2.«s182.115», "a", some 0⟩, rules := [{ kind := .other, who := "recipient or awarding official", what := "applies to recipients of Federal assistance awards and agency awarding officials", refs := [⟨UsLaw.Cfr.T2.«s182.605», "", none⟩, ⟨UsLaw.Cfr.T2.«s182.660», "", none⟩], quote := "Portions of this part apply to you" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.115», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.115», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.115», "b", some 3⟩, rules := [{ kind := .other, who := "recipient or awarding official", what := "specifies applicable subparts based on recipient status or awarding role", quote := "The following table shows the subparts" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s182_120 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s182.120»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s182.120», "", none⟩, rules := [{ kind := .exemption, who := "award", what := "exempts award if agency head determines compliance violates foreign laws or obligations", quote := "does not apply to any award" }] }],
+    worded := [none] }
+
+noncomputable def c_s182_125 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s182.125»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s182.125», "", none⟩, rules := [{ kind := .other, who := "procurement contracts", what := "does not apply directly to procurement contracts", refs := [⟨UsLaw.Cfr.T2.«s182.510», "c", some 2⟩], quote := "does not apply directly to procurement contracts" }] }],
+    worded := [none] }
+
+noncomputable def c_s182_15 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s182.15»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s182.15», "", none⟩, rules := [{ kind := .effect, who := "Federal agencies", what := "provides non-regulatory guidance to Federal agencies governing rights of affected persons", quote := "is guidance and not regulation" }] }],
+    worded := [none] }
+
+noncomputable def c_s182_20 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s182.20»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s182.20», "", none⟩, rules := [{ kind := .duty, who := "Federal agency", what := "issue regulation consistent with subparts A through F", refs := [⟨UsLaw.Usc.T41.«s8106», "", none⟩], quote := "must issue a regulation consistent with" }] }],
+    worded := [none] }
+
+noncomputable def c_s182_200 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s182.200»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s182.200», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.200», "a", some 0⟩, rules := [{ kind := .duty, who := "recipient", what := "maintain drug-free workplace on continuing basis as award condition", exc := ["recipient is individual"], refs := [⟨UsLaw.Cfr.T2.«s182.200», "a/1", some 1⟩, ⟨UsLaw.Cfr.T2.«s182.200», "a/2", some 2⟩], quote := "must make a good faith effort" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.200», "a/1", some 1⟩, rules := [{ kind := .duty, who := "recipient", what := "publish drug-free workplace statement and establish awareness program", exc := ["recipient is individual"], refs := [⟨UsLaw.Cfr.T2.«s182.205», "", none⟩, ⟨UsLaw.Cfr.T2.«s182.220», "", none⟩], quote := "Publish a drug-free workplace statement" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.200», "a/2", some 2⟩, rules := [{ kind := .duty, who := "recipient", what := "take actions concerning employees convicted of workplace drug violations", exc := ["recipient is individual"], refs := [⟨UsLaw.Cfr.T2.«s182.225», "", none⟩], quote := "Take actions concerning employees convicted" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.200», "b", some 3⟩, rules := [{ kind := .duty, who := "recipient", what := "identify all known workplaces under Federal awards", exc := ["recipient is individual"], refs := [⟨UsLaw.Cfr.T2.«s182.230», "", none⟩], quote := "must identify all known workplaces under" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s182_205 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s182.205»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s182.205», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.205», "a", some 0⟩, rules := [{ kind := .duty, who := "recipient", what := "publish statement prohibiting unlawful controlled substances in workplace", quote := "Tells your employees that the unlawful" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.205», "b", some 1⟩, rules := [{ kind := .duty, who := "recipient", what := "publish statement specifying actions taken against employees violating prohibition", quote := "Specifies the actions that you will" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.205», "c", some 2⟩, rules := [{ kind := .duty, who := "recipient", what := "state employment condition to abide by terms and report convictions", refs := [⟨UsLaw.Cfr.T2.«s182.205», "c/1", some 3⟩, ⟨UsLaw.Cfr.T2.«s182.205», "c/2", some 4⟩], quote := "Lets each employee know that, as" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.205», "c/1", some 3⟩, rules := [{ kind := .duty, who := "employee", what := "abide by terms of drug-free workplace statement", quote := "Will abide by the terms of" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.205», "c/2", some 4⟩, rules := [{ kind := .duty, who := "employee", what := "notify recipient in writing of workplace criminal drug conviction", when := "within 5 calendar days after conviction", quote := "Must notify you in writing if" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s182_210 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s182.210»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s182.210», "", none⟩, rules := [{ kind := .duty, who := "recipient", what := "give statement copy to each employee engaged under Federal award", refs := [⟨UsLaw.Cfr.T2.«s182.205», "", none⟩], quote := "must require that a copy of" }] }],
+    worded := [none] }
+
+noncomputable def c_s182_215 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s182.215»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s182.215», "", none⟩, rules := [{ kind := .duty, who := "recipient", what := "establish ongoing drug-free awareness program informing employees", refs := [⟨UsLaw.Cfr.T2.«s182.215», "a", some 0⟩, ⟨UsLaw.Cfr.T2.«s182.215», "b", some 1⟩, ⟨UsLaw.Cfr.T2.«s182.215», "c", some 2⟩, ⟨UsLaw.Cfr.T2.«s182.215», "d", some 3⟩], quote := "must establish an ongoing drug-free awareness" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.215», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.215», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.215», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.215», "d", some 3⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s182_220 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s182.220»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s182.220», "", none⟩, rules := [{ kind := .duty, who := "recipient", what := "publish statement and establish program according to table timeline", cond := ["recipient is new without existing statement or program"], refs := [⟨UsLaw.Cfr.T2.«s182.205», "", none⟩, ⟨UsLaw.Cfr.T2.«s182.215», "", none⟩], quote := "must publish the statement and establish" }] }],
+    worded := [none] }
+
+noncomputable def c_s182_225 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s182.225»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s182.225», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.225», "a", some 0⟩, rules := [{ kind := .duty, who := "recipient", what := "notify Federal agencies in writing within 10 days of conviction", when := "within 10 calendar days after learning of conviction", refs := [⟨UsLaw.Cfr.T2.«s182.205», "c/2", some 4⟩, ⟨UsLaw.Cfr.T2.«s182.225», "a/1", some 1⟩, ⟨UsLaw.Cfr.T2.«s182.225», "a/2", some 2⟩, ⟨UsLaw.Cfr.T2.«s182.225», "a/3", some 3⟩, ⟨UsLaw.Cfr.T2.«s182.225», "a/4", some 4⟩, ⟨UsLaw.Cfr.T2.«s182.225», "a/5", some 5⟩], quote := "must notify Federal agencies if an" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.225», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.225», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.225», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.225», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.225», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.225», "b", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.225», "b/1", some 7⟩, rules := [{ kind := .duty, who := "recipient", what := "take appropriate personnel action against convicted employee", exc := ["/us/cfr/t2/s182.225/b/2"], when := "within 30 calendar days of learning", refs := [⟨UsLaw.Usc.T29.«s794», "", none⟩], quote := "Take appropriate personnel action against the" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.225», "b/2", some 8⟩, rules := [{ kind := .duty, who := "recipient", what := "require convicted employee to participate in approved rehabilitation program", exc := ["/us/cfr/t2/s182.225/b/1"], when := "within 30 calendar days of learning", quote := "Require the employee to participate satisfactorily" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s182_230 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s182.230»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s182.230», "a", some 0⟩, rules := [{ kind := .duty, who := "recipient", what := "identify all known workplaces under each Federal agency award", refs := [⟨UsLaw.Cfr.T2.«s182.230», "a/1", some 1⟩, ⟨UsLaw.Cfr.T2.«s182.230», "a/2", some 2⟩], quote := "must identify all known workplaces under" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.230», "a/1", some 1⟩, rules := [{ kind := .permission, who := "recipient", what := "identify workplaces to awarding official at application or award", quote := "To the Federal agency awarding official" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.230», "a/2", some 2⟩, rules := [{ kind := .permission, who := "recipient", what := "keep workplace identification on file and available for inspection", quote := "In documents that you keep on" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.230», "b", some 3⟩, rules := [{ kind := .duty, who := "recipient", what := "include actual address or categorical description in workplace identification", quote := "Your workplace identification for a Federal" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.230», "c", some 4⟩, rules := [{ kind := .duty, who := "recipient", what := "inform Federal agency awarding official of workplace changes", cond := ["workplaces were identified under paragraph (a)(1)"], refs := [⟨UsLaw.Cfr.T2.«s182.230», "a/1", some 1⟩], quote := "you must inform the Federal agency" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s182_25 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s182.25»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s182.25», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.25», "a", some 0⟩, rules := [{ kind := .duty, who := "Federal agency", what := "establish drug-free workplace policies and procedures for Federal awards", quote := "Must establish drug-free workplace policies" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.25», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.25», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.25», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "Federal agency", what := "state whether agency has central point for conviction notifications", refs := [⟨UsLaw.Cfr.T2.«s182.225», "a", some 0⟩, ⟨UsLaw.Cfr.T2.«s182.300», "b", some 1⟩], quote := "Has a central point to which" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.25», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "Federal agency", what := "state whether agency requires conviction notification to awarding official", quote := "Requires the recipient to send the notification" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.25», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.25», "b/2/i", some 6⟩, rules := [{ kind := .duty, who := "Federal agency", what := "state agency head determines drug-free workplace violations", exc := ["/us/cfr/t2/s182.25/b/2/ii"], refs := [⟨UsLaw.Cfr.T2.«s182.500», "", none⟩, ⟨UsLaw.Cfr.T2.«s182.505», "", none⟩], quote := "State that the Federal agency head" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.25», "b/2/ii", some 7⟩, rules := [{ kind := .duty, who := "Federal agency", what := "provide title of official designated to determine violations", exc := ["/us/cfr/t2/s182.25/b/2/i"], refs := [⟨UsLaw.Cfr.T2.«s182.500», "", none⟩, ⟨UsLaw.Cfr.T2.«s182.505», "", none⟩], quote := "Provide the title of the official" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.25», "c", some 8⟩, rules := [{ kind := .permission, who := "Federal agency", what := "identify specific types of financial assistance awards subject to guidance", quote := "May also, at the Federal agency's option" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s182_30 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s182.30»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s182.30», "", none⟩, rules := [{ kind := .duty, who := "Federal agency", what := "issue implementing regulation within its chapter in subtitle B of title 2", quote := "must issue a regulation implementing the guidance" }] }],
+    worded := [none] }
+
+noncomputable def c_s182_300 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s182.300»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s182.300», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.300», "a", some 0⟩, rules := [{ kind := .duty, who := "individual recipient", what := "agree not to engage in unlawful controlled substance activities", quote := "You will not engage in the" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.300», "b", some 1⟩, rules := [{ kind := .duty, who := "individual recipient", what := "report criminal drug offense conviction in writing within 10 days", when := "within 10 calendar days of conviction", refs := [⟨UsLaw.Cfr.T2.«s182.300», "b/1", some 2⟩, ⟨UsLaw.Cfr.T2.«s182.300», "b/2", some 3⟩, ⟨UsLaw.Cfr.T2.«s182.300», "b/3", some 4⟩], quote := "you will report the conviction" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.300», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.300», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.300», "b/3", some 4⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s182_40 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s182.40»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s182.40», "", none⟩, rules := [{ kind := .procedure, who := "OMB", what := "publish proposed changes in Federal Register, consider comments, issue final changes", quote := "publishes proposed changes to the guidance" }] }],
+    worded := [none] }
+
+noncomputable def c_s182_400 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s182.400»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s182.400», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.400», "a", some 0⟩, rules := [{ kind := .duty, who := "Federal agency awarding official", what := "obtain non-individual recipient agreement to comply with subpart B", quote := "Subpart B of this part, if" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.400», "b", some 1⟩, rules := [{ kind := .duty, who := "Federal agency awarding official", what := "obtain individual recipient agreement to comply with subpart C", quote := "Subpart C of this part, if" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s182_5 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s182.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s182.5», "", none⟩, rules := [{ kind := .purpose, who := "part 182", what := "provide guidance on Drug-Free Workplace Act for assistance awards", quote := "provides guidance for Federal agencies on" }] }],
+    worded := [none] }
+
+noncomputable def c_s182_500 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s182.500»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s182.500», "", none⟩, rules := [{ kind := .effect, who := "non-individual recipient", what := "deemed in violation of part upon written agency determination", refs := [⟨UsLaw.Cfr.T2.«s182.500», "a", some 0⟩, ⟨UsLaw.Cfr.T2.«s182.500», "b", some 1⟩], quote := "recipient other than an individual is" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.500», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.500», "b", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s182_505 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s182.505»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s182.505», "", none⟩, rules := [{ kind := .effect, who := "individual recipient", what := "deemed in violation of part upon written agency determination", refs := [⟨UsLaw.Cfr.T2.«s182.505», "a", some 0⟩, ⟨UsLaw.Cfr.T2.«s182.505», "b", some 1⟩], quote := "recipient who is an individual is" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.505», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.505», "b", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s182_510 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s182.510»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s182.510», "", none⟩, rules := [{ kind := .power, who := "Federal agency", what := "suspend payments, suspend or terminate award, or suspend or debar", refs := [⟨UsLaw.Cfr.T2.«s182.500», "", none⟩, ⟨UsLaw.Cfr.T2.«s182.505», "", none⟩, ⟨UsLaw.Cfr.T2.«s182.510», "a", some 0⟩, ⟨UsLaw.Cfr.T2.«s182.510», "b", some 1⟩, ⟨UsLaw.Cfr.T2.«s182.510», "c", some 2⟩], quote := "the Federal agency may take one" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.510», "a", some 0⟩, rules := [{ kind := .penalty, who := "recipient", what := "suspension of payments under the award", quote := "Suspension of payments under the award" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.510», "b", some 1⟩, rules := [{ kind := .penalty, who := "recipient", what := "suspension or termination of the award", quote := "Suspension or termination of the award" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.510», "c", some 2⟩, rules := [{ kind := .penalty, who := "recipient", what := "suspension or debarment of recipient not exceeding five years", amt := "max 5 years", quote := "Suspension or debarment of the recipient" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s182_515 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s182.515»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s182.515», "", none⟩, rules := [{ kind := .power, who := "Federal agency head", what := "waive in writing violation sanctions if in public interest", quote := "may waive, in writing, a suspension" }] }],
+    worded := [none] }
+
+noncomputable def c_s182_605 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s182.605»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s182.605», "", none⟩, rules := [{ kind := .definition, who := "award", what := "award of financial assistance by Federal agency directly to recipient", refs := [⟨UsLaw.Cfr.T2.«s182.605», "a", some 0⟩, ⟨UsLaw.Cfr.T2.«s182.605», "b", some 3⟩], quote := "Award means an award of financial" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.605», "a", some 0⟩, rules := [{ kind := .effect, who := "award", what := "includes grants, cooperative agreements, block grants, and entitlement program grants", refs := [⟨UsLaw.Cfr.T5.«s1310.3», "", none⟩, ⟨UsLaw.Cfr.T2.«s182.605», "a/1", some 1⟩, ⟨UsLaw.Cfr.T2.«s182.605», "a/2", some 2⟩], quote := "The term award includes" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.605», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.605», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.605», "b", some 3⟩, rules := [{ kind := .effect, who := "award", what := "excludes technical assistance, loans, guarantees, subsidies, insurance, appropriations, veterans' benefits", refs := [⟨UsLaw.Cfr.T2.«s182.605», "b/1", some 4⟩, ⟨UsLaw.Cfr.T2.«s182.605», "b/2", some 5⟩, ⟨UsLaw.Cfr.T2.«s182.605», "b/3", some 6⟩, ⟨UsLaw.Cfr.T2.«s182.605», "b/4", some 7⟩, ⟨UsLaw.Cfr.T2.«s182.605», "b/5", some 8⟩, ⟨UsLaw.Cfr.T2.«s182.605», "b/6", some 9⟩, ⟨UsLaw.Cfr.T2.«s182.605», "b/7", some 10⟩], quote := "The term award does not include" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.605», "b/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.605», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.605», "b/3", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.605», "b/4", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.605», "b/5", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.605», "b/6", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.605», "b/7", some 10⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s182_610 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s182.610»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s182.610», "", none⟩, rules := [{ kind := .definition, who := "controlled substance", what := "substance in schedules I through V of Controlled Substances Act", refs := [⟨UsLaw.Usc.T21.«s812», "", none⟩, ⟨UsLaw.Cfr.T21.«s1308.11», "", none⟩, ⟨UsLaw.Cfr.T21.«s1308.15», "", none⟩], quote := "Controlled substance means a controlled substance" }] }],
+    worded := [none] }
+
+noncomputable def c_s182_615 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s182.615»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s182.615», "", none⟩, rules := [{ kind := .definition, who := "conviction", what := "finding of guilt or imposition of sentence by judicial body", quote := "Conviction means a finding of guilt" }] }],
+    worded := [none] }
+
+noncomputable def c_s182_620 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s182.620»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s182.620», "", none⟩, rules := [{ kind := .definition, who := "cooperative agreement", what := "financial assistance award under 31 U.S.C. 6305 with substantial agency involvement", refs := [⟨UsLaw.Usc.T31.«s6305», "", none⟩, ⟨UsLaw.Cfr.T2.«s182.650», "", none⟩, ⟨UsLaw.Usc.T15.«s3710a», "", none⟩], quote := "Cooperative agreement means an award of" }] }],
+    worded := [none] }
+
+noncomputable def c_s182_625 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s182.625»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s182.625», "", none⟩, rules := [{ kind := .definition, who := "criminal drug statute", what := "Federal or non-Federal criminal statute involving controlled substances", quote := "Criminal drug statute means a Federal" }] }],
+    worded := [none] }
+
+noncomputable def c_s182_630 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s182.630»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s182.630», "", none⟩, rules := [{ kind := .definition, who := "debarment", what := "agency action prohibiting recipient participation in procurement and nonprocurement transactions", quote := "Debarment means an action taken by" }] }],
+    worded := [none] }
+
+noncomputable def c_s182_635 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s182.635»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s182.635», "", none⟩, rules := [{ kind := .definition, who := "drug-free workplace", what := "site for work under award where controlled substances are prohibited", quote := "Drug-free workplace means a site for" }] }],
+    worded := [none] }
+
+noncomputable def c_s182_640 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s182.640»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s182.640», "a", some 0⟩, rules := [{ kind := .definition, who := "employee", what := "recipient employee directly engaged in performance of work under award", refs := [⟨UsLaw.Cfr.T2.«s182.640», "a/1", some 1⟩, ⟨UsLaw.Cfr.T2.«s182.640», "a/2", some 2⟩, ⟨UsLaw.Cfr.T2.«s182.640», "a/3", some 3⟩], quote := "Employee means the employee of a" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.640», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.640», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.640», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.640», "b", some 4⟩, rules := [{ kind := .effect, who := "employee", what := "excludes volunteers, off-payroll contractors, and subrecipient or subcontractor employees", quote := "This definition does not include workers" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s182_645 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s182.645»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s182.645», "", none⟩, rules := [{ kind := .definition, who := "Federal agency or agency", what := "executive department, military department, government corporation, or independent regulatory agency", quote := "Federal agency or agency means any" }] }],
+    worded := [none] }
+
+noncomputable def c_s182_650 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s182.650»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s182.650», "", none⟩, rules := [{ kind := .definition, who := "grant", what := "financial assistance transferring value for public purpose without substantial agency involvement", refs := [⟨UsLaw.Usc.T31.«s6304», "", none⟩, ⟨UsLaw.Cfr.T2.«s182.650», "a", some 0⟩, ⟨UsLaw.Cfr.T2.«s182.650», "b", some 1⟩], quote := "Grant means an award of financial" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.650», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s182.650», "b", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s182_655 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s182.655»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s182.655», "", none⟩, rules := [{ kind := .definition, who := "individual", what := "natural person", quote := "Individual means a natural person" }] }],
+    worded := [none] }
+
+noncomputable def c_s182_660 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s182.660»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s182.660», "", none⟩, rules := [{ kind := .definition, who := "recipient", what := "any entity or individual receiving award directly from Federal agency", quote := "Recipient means any individual, corporation, partnership" }] }],
+    worded := [none] }
+
+noncomputable def c_s182_665 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s182.665»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s182.665», "", none⟩, rules := [{ kind := .definition, who := "State", what := "any State, DC, Puerto Rico, or territory or possession", quote := "State means any of the States" }] }],
+    worded := [none] }
+
+noncomputable def c_s182_670 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s182.670»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s182.670», "", none⟩, rules := [{ kind := .definition, who := "suspension", what := "temporary agency action prohibiting recipient participation pending proceedings", quote := "Suspension means an action taken by" }] }],
+    worded := [none] }
+
+noncomputable def c_s183_10 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s183.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s183.10», "a", some 0⟩, rules := [{ kind := .other, who := "grants and cooperative agreements", what := "applies to awards over $50,000 performed outside US supporting contingency operations", amt := "$50,000", quote := "This part applies only to grants" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s183.10», "b", some 1⟩, rules := [{ kind := .effect, who := "part 183", what := "applicable until date of expiration provided in law", quote := "applicable until the date of expiration" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s183_15 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s183.15»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s183.15», "a", some 0⟩, rules := [{ kind := .duty, who := "Federal agency", what := "check SAM.gov Exclusions list prior to making covered award", refs := [⟨UsLaw.Cfr.T2.«s183.35», "", none⟩], quote := "agency must check the current list" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s183.15», "b", some 1⟩, rules := [{ kind := .permission, who := "Federal agency", what := "include appendix A award term in covered awards", quote := "agency may include the award term" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s183.15», "c", some 2⟩, rules := [{ kind := .effect, who := "Federal agency", what := "may become aware of entities providing funds to covered persons", refs := [⟨UsLaw.Cfr.T2.«s183.15», "c/1", some 3⟩, ⟨UsLaw.Cfr.T2.«s183.15», "c/2", some 4⟩], quote := "Federal agency may become aware of" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s183.15», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s183.15», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s183.15», "d", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s183.15», "d/1", some 6⟩, rules := [{ kind := .power, who := "Federal agency", what := "restrict future award of contracts, grants, and cooperative agreements", quote := "Restrict the future award of all" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s183.15», "d/2", some 7⟩, rules := [{ kind := .power, who := "Federal agency", what := "terminate any grant, cooperative agreement, or contract for lack of due diligence", quote := "Terminate any grant, cooperative agreement," }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s183.15», "d/3", some 8⟩, rules := [{ kind := .power, who := "head of contracting activity", what := "void in whole or in part grant, cooperative agreement, or contract", quote := "Void in whole or in part" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s183.15», "e", some 9⟩, rules := [{ kind := .duty, who := "Federal agency", what := "notify recipients in writing of action and 30-day review right", when := "within 30 days of receiving notification", quote := "must notify recipients in writing regarding" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s183_20 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s183.20»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s183.20», "a", some 0⟩, rules := [{ kind := .duty, who := "Federal agency", what := "enter ineligible entity information into SAM.gov Exclusions", cond := ["restricts future awards to covered entity"], refs := [⟨UsLaw.Cfr.T2.«s183.35», "", none⟩], quote := "it must enter information on the ineligible" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s183.20», "b", some 1⟩, rules := [{ kind := .duty, who := "Federal agency", what := "report action as termination for material failure to comply", cond := ["terminates or voids grant under this program"], refs := [⟨UsLaw.Cfr.T2.«s183.35», "", none⟩], quote := "it must report the action as a termination" },
+        { kind := .duty, who := "Federal agency", what := "use CPARS to enter or amend information in SAM.gov", refs := [⟨UsLaw.Cfr.T2.«s183.20», "b", some 1⟩], quote := "Federal agencies must use the Contractor Performance" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s183.20», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s183.20», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Federal agency", what := "document and report future award restriction or termination actions", refs := [⟨UsLaw.Cfr.T2.«s183.20», "d", some 5⟩], quote := "document and report to the head" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s183.20», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Federal agency", what := "document and report decisions not to restrict, terminate, or void", refs := [⟨UsLaw.Cfr.T2.«s183.20», "e", some 10⟩], quote := "Any decision not to restrict all future" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s183.20», "d", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s183.20», "d/1", some 6⟩, rules := [{ kind := .duty, who := "Federal agency", what := "include executive agency taking action in report", refs := [⟨UsLaw.Cfr.T2.«s183.20», "c/1", some 3⟩], quote := "The executive agency taking such action." }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s183.20», "d/2", some 7⟩, rules := [{ kind := .duty, who := "Federal agency", what := "include explanation of basis for action in report", refs := [⟨UsLaw.Cfr.T2.«s183.20», "c/1", some 3⟩], quote := "An explanation of the basis for the action" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s183.20», "d/3", some 8⟩, rules := [{ kind := .duty, who := "Federal agency", what := "include value of terminated or voided agreement in report", refs := [⟨UsLaw.Cfr.T2.«s183.20», "c/1", some 3⟩], quote := "The value of the terminated or voided" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s183.20», "d/4", some 9⟩, rules := [{ kind := .duty, who := "Federal agency", what := "include value of all agency agreements with entity in report", refs := [⟨UsLaw.Cfr.T2.«s183.20», "c/1", some 3⟩], quote := "The value of all grants and cooperative" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s183.20», "e", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s183.20», "e/1", some 11⟩, rules := [{ kind := .duty, who := "Federal agency", what := "include executive agency concerned in report", refs := [⟨UsLaw.Cfr.T2.«s183.20», "c/2", some 4⟩], quote := "The executive agency concerned." }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s183.20», "e/2", some 12⟩, rules := [{ kind := .duty, who := "Federal agency", what := "include explanation of basis for inaction in report", refs := [⟨UsLaw.Cfr.T2.«s183.20», "c/2", some 4⟩], quote := "An explanation of the basis for not" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s183.20», "f", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s183.20», "f/1", some 14⟩, rules := [{ kind := .duty, who := "executive agency", what := "report in writing explanation of basis for record examination", refs := [⟨UsLaw.Cfr.T2.«s183.30», "", none⟩], quote := "An explanation of the basis for the action" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s183.20», "f/2", some 15⟩, rules := [{ kind := .duty, who := "executive agency", what := "report in writing summary of record examination results", refs := [⟨UsLaw.Cfr.T2.«s183.30», "", none⟩], quote := "A summary of the results of any examination" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s183_25 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s183.25»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s183.25», "a", some 0⟩, rules := [{ kind := .duty, who := "Recipients", what := "fulfill award term requirements provided in Appendix A", refs := [⟨UsLaw.Cfr.T2.«p183/app-Appendix-A-to-Part-183», "", none⟩], quote := "Recipients of covered grants or cooperative agreements" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s183.25», "b", some 1⟩, rules := [{ kind := .duty, who := "Recipients", what := "flow down Appendix A award term provisions to subawards", refs := [⟨UsLaw.Cfr.T2.«p183/app-Appendix-A-to-Part-183», "", none⟩], quote := "Recipients must also flow down the provisions" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s183_30 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s183.30»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s183.30», "", none⟩, rules := [{ kind := .power, who := "Federal Government", what := "examine recipient and subaward records", refs := [⟨UsLaw.Cfr.T2.«s183.35», "", none⟩], quote := "the Federal Government is authorized to examine" },
+        { kind := .prohibition, who := "Federal agency", what := "exercise examination authority without required written determination", refs := [⟨UsLaw.Cfr.T2.«s183.35», "", none⟩], quote := "Federal agency may only exercise this authority" }] }],
+    worded := [none] }
+
+noncomputable def c_s183_35 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s183.35»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s183.35», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s183.35», "1", some 0⟩, rules := [{ kind := .definition, who := "Contingency operation", what := "military operation designated by Secretary of Defense under specified criteria", refs := [⟨UsLaw.Cfr.T2.«s183.35», "2", some 1⟩], quote := "Contingency operation, as defined in 10 U.S.C." }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s183.35», "2", some 1⟩, rules := [{ kind := .definition, who := "Contingency operation", what := "military operation resulting in active duty call under specified statutes", refs := [⟨UsLaw.Cfr.T2.«s183.35», "1", some 0⟩], quote := "Results in the call or order to," },
+        { kind := .definition, who := "Covered combatant command", what := "specified geographic and functional combatant commands", refs := [⟨UsLaw.Cfr.T2.«s183.35», "3", some 2⟩, ⟨UsLaw.Cfr.T2.«s183.35», "4", some 3⟩, ⟨UsLaw.Cfr.T2.«s183.35», "5", some 4⟩, ⟨UsLaw.Cfr.T2.«s183.35», "6", some 5⟩], quote := "Covered combatant command means the following:" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s183.35», "3", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s183.35», "4", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s183.35», "5", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s183.35», "6", some 5⟩, rules := [{ kind := .definition, who := "Covered grant or cooperative agreement", what := "agreement over $50,000 performed abroad supporting contingency operation", amt := "> $50000", refs := [⟨UsLaw.Cfr.T2.«s183.35», "1", some 0⟩], quote := "Covered grant or cooperative agreement means a grant" },
+        { kind := .definition, who := "Covered person or entity", what := "person or entity actively opposing US or coalition forces", quote := "Covered person or entity means a person or" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s183_5 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s183.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s183.5», "", none⟩, rules := [{ kind := .purpose, who := "Federal agencies", what := "provide guidance implementing Never Contract with the Enemy requirements", quote := "provides guidance to Federal agencies on" }] }],
+    worded := [none] }
+
+noncomputable def c_s184_1 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s184.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s184.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "Federal agencies", what := "guidance on Build America Buy America preference implementation", quote := "This part provides guidance to Federal agencies" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s184.1», "b", some 1⟩, rules := [{ kind := .duty, who := "head of each Federal agency", what := "ensure funds not obligated unless covered items domestically produced", refs := [⟨UsLaw.Cfr.T2.«s184.3», "", none⟩], quote := "head of each Federal agency must ensure" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s184_2 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s184.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s184.2», "a", some 0⟩, rules := [{ kind := .exemption, who := "Federal agency", what := "part does not apply to qualifying pre-existing Buy America preferences", when := "applied before November 15, 2021", quote := "This part does not apply to a" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s184.2», "b", some 1⟩, rules := [{ kind := .effect, who := "this part", what := "effective date is October 23, 2023", when := "October 23, 2023", quote := "effective date of this part is October" },
+        { kind := .effect, who := "this part", what := "applies to awards obligated on or after effective date", exc := ["paragraph (c) applies"], when := "on or after October 23, 2023", refs := [⟨UsLaw.Cfr.T2.«s184.2», "c", some 2⟩], quote := "this part applies to Federal awards obligated" },
+        { kind := .effect, who := "Federal awards", what := "subject to OMB Memorandum M-22-11", when := "on or after May 14, 2022 and before October 23, 2023", quote := "Awards obligated on or after May 14," }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s184.2», "c", some 2⟩, rules := [{ kind := .effect, who := "additional Federal award", what := "subject to OMB Memorandum M-22-11", cond := ["obligated within one year of effective date"], exc := ["significant design or planning changes made"], when := "within one year of October 23, 2023", quote := "additional Federal award is subject to OMB" },
+        { kind := .permission, who := "Federal agency", what := "apply this part to additional award if design changes made", cond := ["significant design or planning changes made"], refs := [⟨UsLaw.Cfr.T2.«s184.2», "c", some 2⟩], quote := "Federal agency may apply this part to" },
+        { kind := .effect, who := "Federal awards", what := "subject to this part if obligated after one year", when := "after one year from October 23, 2023", quote := "obligated after one year from the effective" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s184.2», "d", some 3⟩, rules := [{ kind := .effect, who := "provisions of this part", what := "separate and severable from one another", quote := "provisions of this part are separate and" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s184_3 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s184.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s184.3», "", none⟩, rules := [{ kind := .effect, who := "acronyms", what := "acronyms have same meaning as in 2 CFR 200.0", refs := [⟨UsLaw.Cfr.T2.«s200.0», "", none⟩], quote := "Acronyms used in this part have the" },
+        { kind := .effect, who := "undefined terms", what := "terms not defined have meaning in 2 CFR 200.1", exc := ["equipment, expenditures, and supplies"], refs := [⟨UsLaw.Cfr.T2.«s200.1», "", none⟩], quote := "Terms not defined in this part have" },
+        { kind := .definition, who := "Build America, Buy America Act", what := "specified divisions of Infrastructure Investment and Jobs Act", quote := "Build America, Buy America Act means division" },
+        { kind := .definition, who := "Buy America Preference", what := "domestic content procurement preference under section 70914", quote := "Buy America Preference means the “domestic content" },
+        { kind := .definition, who := "Component", what := "article, material, or supply incorporated directly into product", quote := "Component means an article, material, or supply," },
+        { kind := .definition, who := "Construction materials", what := "articles consisting of only one listed item", refs := [⟨UsLaw.Cfr.T2.«s184.3», "1", some 0⟩, ⟨UsLaw.Cfr.T2.«s184.3», "2", some 9⟩], quote := "Construction materials means articles, materials, or supplies" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s184.3», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s184.3», "1/i", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s184.3», "1/ii", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s184.3», "1/iii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s184.3», "1/iv", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s184.3», "1/v", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s184.3», "1/vi", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s184.3», "1/vii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s184.3», "1/viii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s184.3», "2", some 9⟩, rules := [{ kind := .effect, who := "construction material", what := "minor additions of binding agents do not change categorization", quote := "Minor additions of articles, materials, supplies, or" },
+        { kind := .definition, who := "Infrastructure project", what := "activity related to construction, alteration, maintenance, or repair", scope := "United States", refs := [⟨UsLaw.Cfr.T2.«s184.4», "c", some 2⟩, ⟨UsLaw.Cfr.T2.«s184.4», "d", some 3⟩], quote := "Infrastructure project means any activity related to" },
+        { kind := .definition, who := "Iron or steel products", what := "articles consisting wholly or predominantly of iron or steel", refs := [⟨UsLaw.Cfr.T2.«s184.3», "2", some 9⟩], quote := "Iron or steel products means articles, materials," },
+        { kind := .definition, who := "Manufactured products", what := "articles processed into specific form or combined with others", exc := ["classified as iron/steel, construction, or 70917(c) material"], refs := [⟨UsLaw.Cfr.T2.«s184.4», "e", some 4⟩], quote := "Manufactured products means: (1) Articles, materials," },
+        { kind := .definition, who := "Manufacturer", what := "entity performing final manufacturing process producing manufactured product", quote := "Manufacturer means the entity that performs the" },
+        { kind := .definition, who := "Predominantly of iron or steel or a combination of both", what := "iron and steel content cost exceeds 50 percent total cost", amt := "> 50%", quote := "Predominantly of iron or steel or a" },
+        { kind := .definition, who := "Produced in the United States", what := "domestic manufacturing standards for iron/steel, manufactured, and construction items", refs := [⟨UsLaw.Cfr.T2.«s184.5», "", none⟩, ⟨UsLaw.Cfr.T2.«s184.6», "", none⟩], quote := "Produced in the United States means: (1)" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s184.3», "2/i", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s184.3», "2/ii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s184.3», "3", some 15⟩, rules := [{ kind := .definition, who := "Section 70917(c) materials", what := "cement, aggregates, or aggregate binding agents or additives", quote := "Section 70917(c) materials means cement and" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 15] }
+
+noncomputable def c_s184_4 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s184.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s184.4», "a", some 0⟩, rules := [{ kind := .effect, who := "Buy America Preference", what := "applies to awards with funds for US infrastructure projects", scope := "United States", refs := [⟨UsLaw.Cfr.T2.«s184.3», "", none⟩], quote := "Buy America Preference applies to Federal awards" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s184.4», "b", some 1⟩, rules := [{ kind := .duty, who := "Federal agency", what := "include Buy America Preference in award terms and conditions", refs := [⟨UsLaw.Cfr.T2.«s184.4», "a", some 0⟩], quote := "All Federal awards with infrastructure projects must" },
+        { kind := .duty, who := "recipient", what := "include Buy America Preference in all subawards and contracts", refs := [⟨UsLaw.Cfr.T2.«s184.4», "a", some 0⟩], quote := "Buy America Preference must be included in" },
+        { kind := .effect, who := "Federal award terms and conditions", what := "flow down to subawards to subrecipients", exc := ["terms specifically indicate otherwise"], quote := "terms and conditions of a Federal award" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s184.4», "c", some 2⟩, rules := [{ kind := .definition, who := "Infrastructure", what := "public infrastructure projects including specified structures and facilities", scope := "United States", quote := "Infrastructure encompasses public infrastructure projects in the" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s184.4», "d", some 3⟩, rules := [{ kind := .procedure, who := "Federal agency", what := "interpret infrastructure broadly based on illustrative factors", refs := [⟨UsLaw.Cfr.T2.«s184.4», "c", some 2⟩], quote := "Federal agency should interpret the term “infrastructure”" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s184.4», "e/1", some 5⟩, rules := [{ kind := .procedure, who := "Federal agency", what := "classify articles into only one listed category", refs := [⟨UsLaw.Cfr.T2.«s184.4», "e/2", some 10⟩], quote := "article, material, or supply should only" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s184.4», "e/1/i", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s184.4», "e/1/ii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s184.4», "e/1/iii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s184.4», "e/1/iv", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s184.4», "e/2", some 10⟩, rules := [{ kind := .effect, who := "article, material, or supply", what := "classified based on status when brought to work site", refs := [⟨UsLaw.Cfr.T2.«s184.4», "e/1", some 5⟩], quote := "classification of an article, material, or" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s184.4», "f", some 11⟩, rules := [{ kind := .duty, who := "recipient", what := "meet Buy America Preference for single category item is classified", refs := [⟨UsLaw.Cfr.T2.«s184.4», "e/1", some 5⟩], quote := "incorporated into an infrastructure project must meet" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s184_5 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s184.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s184.5», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s184.5», "a", some 0⟩, rules := [{ kind := .effect, who := "purchased components", what := "component cost is acquisition cost including transportation and duties", quote := "acquisition cost, including transportation costs to the" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s184.5», "b", some 1⟩, rules := [{ kind := .effect, who := "manufactured components", what := "component cost is manufacturing and transportation costs plus allocable overhead", quote := "all costs associated with the manufacture of" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s184_6 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s184.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s184.6», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s184.6», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Non-ferrous metals", what := "produced in US if all processes occurred in US", scope := "United States", quote := "All manufacturing processes, from initial smelting or" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s184.6», "a/2", some 2⟩, rules := [{ kind := .effect, who := "Plastic and polymer-based products", what := "produced in US if processes through final form occurred in US", scope := "United States", quote := "All manufacturing processes, from initial combination of" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s184.6», "a/3", some 3⟩, rules := [{ kind := .effect, who := "Glass", what := "produced in US if processes through cutting occurred in US", scope := "United States", quote := "All manufacturing processes, from initial batching and" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s184.6», "a/4", some 4⟩, rules := [{ kind := .effect, who := "Fiber optic cable", what := "produced in US if jacketing, glass, and optical fiber processes US", scope := "United States", refs := [⟨UsLaw.Cfr.T2.«s184.6», "a/3", some 3⟩, ⟨UsLaw.Cfr.T2.«s184.6», "a/5", some 5⟩], quote := "All manufacturing processes, from the initial ribboning" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s184.6», "a/5", some 5⟩, rules := [{ kind := .effect, who := "Optical fiber", what := "produced in US if preform through draw occurred in US", scope := "United States", quote := "All manufacturing processes, from the initial preform" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s184.6», "a/6", some 6⟩, rules := [{ kind := .effect, who := "Lumber", what := "produced in US if debarking through planing occurred in US", scope := "United States", quote := "All manufacturing processes, from initial debarking through" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s184.6», "a/7", some 7⟩, rules := [{ kind := .effect, who := "Drywall", what := "produced in US if blending through drying occurred in US", scope := "United States", quote := "All manufacturing processes, from initial blending of" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s184.6», "a/8", some 8⟩, rules := [{ kind := .effect, who := "Engineered wood", what := "produced in US if combination through final form occurred in US", scope := "United States", quote := "All manufacturing processes from the initial combination" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s184.6», "b", some 9⟩, rules := [{ kind := .procedure, who := "Federal agency", what := "apply only single standard under paragraph (a) per material", refs := [⟨UsLaw.Cfr.T2.«s184.6», "a", some 0⟩], quote := "only a single standard under paragraph (a)" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s184_7 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s184.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s184.7», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s184.7», "a/1", some 1⟩, rules := [{ kind := .power, who := "Federal agency", what := "waive Buy America Preference for public interest", quote := "waive the application of the Buy" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s184.7», "a/2", some 2⟩, rules := [{ kind := .power, who := "Federal agency", what := "waive Buy America Preference for nonavailability of materials", quote := "waive the application of the Buy" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s184.7», "a/3", some 3⟩, rules := [{ kind := .power, who := "Federal agency", what := "waive Buy America Preference for unreasonable cost", quote := "waive the application of the Buy" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s184.7», "b", some 4⟩, rules := [{ kind := .permission, who := "Recipients", what := "request waivers from a Federal agency", cond := ["recipient reasonably believes waiver justified under (a)"], refs := [⟨UsLaw.Cfr.T2.«s184.7», "a", some 0⟩], quote := "Recipients may request waivers from a" },
+        { kind := .duty, who := "Recipients", what := "provide waiver request to Federal agency in writing", quote := "must be provided to the Federal" },
+        { kind := .duty, who := "Federal agencies", what := "provide waiver request submission instructions and guidance", quote := "Federal agencies must provide waiver request" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s184.7», "c", some 5⟩, rules := [{ kind := .duty, who := "Federal agency", what := "prepare detailed written explanation for proposed waiver", when := "before issuing a proposed waiver", refs := [⟨UsLaw.Cfr.T2.«s184.7», "a", some 0⟩], quote := "must prepare a detailed written explanation" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s184.7», "d", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s184.7», "d/1", some 7⟩, rules := [{ kind := .duty, who := "Federal agency", what := "make proposed waiver and explanation publicly available on designated website", when := "before issuing a final waiver", quote := "Make the proposed waiver and the" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s184.7», "d/2", some 8⟩, rules := [{ kind := .duty, who := "Federal agency", what := "provide at least 15 calendar days for public comment", exc := ["as provided in paragraph (e)"], when := "before issuing a final waiver", refs := [⟨UsLaw.Cfr.T2.«s184.7», "e", some 10⟩], quote := "provide a period of not less" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s184.7», "d/3", some 9⟩, rules := [{ kind := .duty, who := "Federal agency", what := "submit waiver determination to Made in America Office for review", exc := ["Director of OMB provides otherwise"], when := "before issuing a final waiver", quote := "submit the waiver determination to the" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s184.7», "e", some 10⟩, rules := [{ kind := .definition, who := "Waivers of general applicability", what := "waivers that apply generally across multiple Federal awards", quote := "Waivers of general applicability mean waivers" },
+        { kind := .duty, who := "Federal agency", what := "provide at least 30 days public comment on modification/renewal", quote := "must provide a period of not" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s184_8 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s184.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s184.8», "a", some 0⟩, rules := [{ kind := .exemption, who := "Buy America Preference", what := "does not apply to specified disaster or emergency assistance expenditures", refs := [⟨UsLaw.Usc.T42.«s5170a», "", none⟩, ⟨UsLaw.Usc.T42.«s5170b», "", none⟩, ⟨UsLaw.Usc.T42.«s5170c», "", none⟩, ⟨UsLaw.Usc.T42.«s5172», "", none⟩, ⟨UsLaw.Usc.T42.«s5174», "", none⟩, ⟨UsLaw.Usc.T42.«s5192», "", none⟩, ⟨UsLaw.Usc.T42.«s5170», "", none⟩, ⟨UsLaw.Usc.T42.«s5191», "", none⟩], quote := "Buy America Preference does not apply" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s184.8», "b", some 1⟩, rules := [{ kind := .definition, who := "Pre and post disaster or emergency response expenditures", what := "non-Stafford financial assistance expenditures for emergency or major disaster events", refs := [⟨UsLaw.Cfr.T2.«s184.8», "b/1", some 2⟩, ⟨UsLaw.Cfr.T2.«s184.8», "b/2", some 3⟩, ⟨UsLaw.Usc.T42.«s5121», "", none⟩, ⟨UsLaw.Usc.T42.«s5122», "1", some 0⟩, ⟨UsLaw.Usc.T42.«s5122», "2", some 1⟩], quote := "Pre and post disaster or emergency" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s184.8», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s184.8», "b/2", some 3⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s1880_10 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s1880.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s1880.10», "", none⟩, rules := [{ kind := .effect, who := "OMB guidance", what := "adopted as NASA policies and procedures for debarment and suspension", quote := "gives regulatory effect for NASA to" }] }],
+    worded := [none] }
+
+noncomputable def c_s1880_137 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s1880.137»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s1880.137», "", none⟩, rules := [{ kind := .power, who := "Chief Acquisition Officer", what := "grant exception to let excluded person participate in covered transaction", refs := [⟨UsLaw.Cfr.T2.«s180.135», "", none⟩], quote := "Chief Acquisition Officer has the authority" }] }],
+    worded := [none] }
+
+noncomputable def c_s1880_20 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s1880.20»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s1880.20», "", none⟩, rules := [{ kind := .effect, who := "this part and OMB guidance", what := "apply to covered participants, respondents, officials, and awarding officers", refs := [⟨UsLaw.Cfr.T2.«s180.100», "b", some 1⟩, ⟨UsLaw.Cfr.T2.«s1880.20», "a", some 0⟩, ⟨UsLaw.Cfr.T2.«s1880.20», "b", some 1⟩, ⟨UsLaw.Cfr.T2.«s1880.20», "c", some 2⟩, ⟨UsLaw.Cfr.T2.«s1880.20», "d", some 3⟩], quote := "apply to you if you are" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s1880.20», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s1880.20», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s1880.20», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s1880.20», "d", some 3⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s1880_220 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s1880.220»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s1880.220», "", none⟩, rules := [{ kind := .effect, who := "NASA", what := "extends coverage to all lower tier subcontracts at all dollar values", refs := [⟨UsLaw.Cfr.T2.«s180.220», "c", some 7⟩], quote := "NASA extends coverage of nonprocurement suspension" }] }],
+    worded := [none] }
+
+noncomputable def c_s1880_30 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s1880.30»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s1880.30», "", none⟩, rules := [{ kind := .duty, who := "covered persons", what := "follow OMB guidance in 2 CFR 180 as supplemented by this part", quote := "The NASA policies and procedures that" }] }],
+    worded := [none] }
+
+noncomputable def c_s1880_332 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s1880.332»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s1880.332», "", none⟩, rules := [{ kind := .duty, who := "participant", what := "include compliance term in lower-tier transactions", quote := "You as a participant must include" }] }],
+    worded := [none] }
+
+noncomputable def c_s1880_437 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s1880.437»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s1880.437», "", none⟩, rules := [{ kind := .duty, who := "agency official", what := "include term requiring compliance and passthrough in transaction", refs := [⟨UsLaw.Cfr.T2.«s180.435», "", none⟩], quote := "you must include a term or" }] }],
+    worded := [none] }
+
+noncomputable def c_s1882_120 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s1882.120»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s1882.120», "", none⟩, rules := [{ kind := .exemption, who := "award", what := "exempt if determined inconsistent with international obligations or foreign law", quote := "This part does not apply to" }] }],
+    worded := [none] }
+
+noncomputable def c_s1882_5 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s1882.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s1882.5», "", none⟩, rules := [{ kind := .effect, who := "OMB guidance", what := "adopted as NASA drug-free workplace policies and procedures", quote := "gives regulatory effect for NASA to" }] }],
+    worded := [none] }
+
+noncomputable def c_s1882_500 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s1882.500»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s1882.500», "", none⟩, rules := [{ kind := .effect, who := "recipient other than an individual", what := "in violation if Assistant Administrator determines subpart B violation or drug convictions", refs := [⟨UsLaw.Cfr.T2.«s1882.500», "a", some 0⟩, ⟨UsLaw.Cfr.T2.«s1882.500», "b", some 1⟩], quote := "A recipient other than an individual" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s1882.500», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s1882.500», "b", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s1882_505 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s1882.505»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s1882.505», "", none⟩, rules := [{ kind := .effect, who := "individual recipient", what := "in violation if Assistant Administrator determines subpart C violation or drug conviction", refs := [⟨UsLaw.Cfr.T2.«s1882.505», "a", some 0⟩, ⟨UsLaw.Cfr.T2.«s1882.505», "b", some 1⟩], quote := "An individual recipient is in violation" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s1882.505», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s1882.505», "b", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s1882_515 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s1882.515»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s1882.515», "", none⟩, rules := [{ kind := .power, who := "Assistant Administrator for Procurement and CAO", what := "waive suspension, termination, or award exclusion; nondelegable", quote := "may waive with respect to a" }] }],
+    worded := [none] }
+
+noncomputable def c_s1900_1 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s1900.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s1900.1», "", none⟩, rules := [{ kind := .effect, who := "OMB guidance", what := "adopted as United States Agency for Global Media regulations", quote := "gives regulatory effect to the terms" }] }],
+    worded := [none] }
+
+noncomputable def c_s200_0 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s200.0»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s200.0», "a", some 0⟩, rules := [{ kind := .definition, who := "CAS", what := "Cost Accounting Standards", quote := "CAS Cost Accounting Standards" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.0», "b", some 1⟩, rules := [{ kind := .definition, who := "CFR", what := "Code of Federal Regulations", quote := "CFR Code of Federal Regulations" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.0», "c", some 2⟩, rules := [{ kind := .definition, who := "F&A", what := "Facilities and Administration", quote := "F&A Facilities and Administration" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.0», "d", some 3⟩, rules := [{ kind := .definition, who := "FAC", what := "Federal Audit Clearinghouse", quote := "FAC Federal Audit Clearinghouse" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.0», "e", some 4⟩, rules := [{ kind := .definition, who := "FAIN", what := "Federal Award Identification Number", quote := "FAIN Federal Award Identification Number" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.0», "f", some 5⟩, rules := [{ kind := .definition, who := "FAR", what := "Federal Acquisition Regulation", quote := "FAR Federal Acquisition Regulation" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.0», "g", some 6⟩, rules := [{ kind := .definition, who := "FASB", what := "Financial Accounting Standards Board", quote := "FASB Financial Accounting Standards Board" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.0», "h", some 7⟩, rules := [{ kind := .definition, who := "FFATA", what := "Federal Funding Accountability and Transparency Act of 2006 or Transparency Act", refs := [⟨UsLaw.Usc.T31.«s6101», "", none⟩], quote := "FFATA Federal Funding Accountability and" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.0», "i", some 8⟩, rules := [{ kind := .definition, who := "FOIA", what := "Freedom of Information Act", quote := "FOIA Freedom of Information Act" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.0», "j", some 9⟩, rules := [{ kind := .definition, who := "FR", what := "Federal Register", quote := "FR Federal Register" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.0», "k", some 10⟩, rules := [{ kind := .definition, who := "GAAP", what := "Generally Accepted Accounting Principles", quote := "GAAP Generally Accepted Accounting Principles" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.0», "l", some 11⟩, rules := [{ kind := .definition, who := "GAGAS", what := "Generally Accepted Government Auditing Standards", quote := "GAGAS Generally Accepted Government Auditing" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.0», "m", some 12⟩, rules := [{ kind := .definition, who := "GASB", what := "Government Accounting Standards Board", quote := "GASB Government Accounting Standards Board" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.0», "n", some 13⟩, rules := [{ kind := .definition, who := "GAO", what := "Government Accountability Office", quote := "GAO Government Accountability Office" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.0», "o", some 14⟩, rules := [{ kind := .definition, who := "GSA", what := "General Services Administration", quote := "GSA General Services Administration" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.0», "p", some 15⟩, rules := [{ kind := .definition, who := "IBS", what := "Institutional Base Salary", quote := "IBS Institutional Base Salary" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.0», "q", some 16⟩, rules := [{ kind := .definition, who := "IHE", what := "Institutions of Higher Education", quote := "IHE Institutions of Higher Education" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.0», "r", some 17⟩, rules := [{ kind := .definition, who := "IRC", what := "Internal Revenue Code", quote := "IRC Internal Revenue Code" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.0», "s", some 18⟩, rules := [{ kind := .definition, who := "ISDEAA", what := "Indian Self-Determination and Education and Assistance Act", quote := "ISDEAA Indian Self-Determination and Education" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.0», "t", some 19⟩, rules := [{ kind := .definition, who := "MTC", what := "Modified Total Cost", quote := "MTC Modified Total Cost" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.0», "u", some 20⟩, rules := [{ kind := .definition, who := "MTDC", what := "Modified Total Direct Cost", quote := "MTDC Modified Total Direct Cost" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.0», "v", some 21⟩, rules := [{ kind := .definition, who := "NFE", what := "Non-Federal Entity", quote := "NFE Non-Federal Entity" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.0», "w", some 22⟩, rules := [{ kind := .definition, who := "NOFO", what := "Notice of Funding Opportunity", quote := "NOFO Notice of Funding Opportunity" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.0», "x", some 23⟩, rules := [{ kind := .definition, who := "OMB", what := "Office of Management and Budget", quote := "OMB Office of Management and Budget" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.0», "y", some 24⟩, rules := [{ kind := .definition, who := "PII", what := "Personally Identifiable Information", quote := "PII Personally Identifiable Information" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.0», "z", some 25⟩, rules := [{ kind := .definition, who := "PMS", what := "Payment Management System", quote := "PMS Payment Management System" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.0», "aa", some 26⟩, rules := [{ kind := .definition, who := "SAM", what := "System for Award Management (SAM.gov)", quote := "SAM System for Award Management" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.0», "bb", some 27⟩, rules := [{ kind := .definition, who := "UEI", what := "Unique Entity Identifier", quote := "UEI Unique Entity Identifier" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.0», "cc", some 28⟩, rules := [{ kind := .definition, who := "U.S.C.", what := "United States Code", quote := "U.S.C. United States Code" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.0», "dd", some 29⟩, rules := [{ kind := .definition, who := "VAT", what := "Value Added Tax", quote := "VAT Value Added Tax" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29] }
+
+noncomputable def c_s200_1 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s200.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s200.1», "", none⟩, rules := [{ kind := .effect, who := "rule precedence", what := "statutory or regulatory definitions take precedence over these definitions", quote := "take precedence over the following definitions." },
+        { kind := .effect, who := "rule precedence", what := "these definitions take precedence over federal regulations", cond := ["implementing specific statutory requirements government-wide"], quote := "take precedence over Federal regulations." },
+        { kind := .definition, who := "Acquisition cost", what := "total cost to ready asset for intended use", quote := "Acquisition cost means the (total) cost" },
+        { kind := .definition, who := "Advance payment", what := "payment made before recipient disburses funds for program", quote := "Advance payment means a payment that" },
+        { kind := .definition, who := "Allocation", what := "assigning costs to cost objectives in reasonable proportion", quote := "Allocation means the process of assigning" },
+        { kind := .definition, who := "Assistance Listings", what := "publicly available listing of federal assistance programs", quote := "Assistance Listings refer to the publicly" },
+        { kind := .definition, who := "Assistance Listing number", what := "unique number assigned to identify Assistance Listing", quote := "Assistance Listing number means a unique" },
+        { kind := .definition, who := "Assistance Listing program title", what := "title corresponding to Assistance Listing number", quote := "Assistance Listing program title means the" },
+        { kind := .definition, who := "Audit finding", what := "deficiencies required to report in schedule of findings", refs := [⟨UsLaw.Cfr.T2.«s200.516», "a", some 0⟩], quote := "Audit finding means deficiencies which the" },
+        { kind := .definition, who := "Auditee", what := "any non-Federal entity audited under this part", refs := [⟨UsLaw.Cfr.T2.«s200.501», "", none⟩], quote := "Auditee means any non-Federal entity" },
+        { kind := .definition, who := "Auditor", what := "qualified external auditor meeting GAGAS standards", quote := "Auditor means an auditor who is" },
+        { kind := .definition, who := "Budget", what := "approved financial plan for Federal award", quote := "Budget means the financial plan for" },
+        { kind := .definition, who := "Budget period", what := "authorized award time interval to incur financial obligations", refs := [⟨UsLaw.Cfr.T2.«s200.308», "", none⟩], quote := "Budget period means the time interval" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.1», "1", some 0⟩, rules := [{ kind := .definition, who := "Capital assets", what := "tangible or intangible operating assets capitalized under GAAP", quote := "Tangible or intangible assets used in" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.1», "1/i", some 1⟩, rules := [{ kind := .definition, who := "Capital assets", what := "land, buildings, equipment, intellectual property, or financed leases", quote := "Land, buildings (facilities), equipment, and" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.1», "1/ii", some 2⟩, rules := [{ kind := .definition, who := "Capital assets", what := "additions or renovations materially increasing value or life", quote := "Additions, improvements, modifications, replacements, rearrangements," }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.1», "2", some 3⟩, rules := [{ kind := .definition, who := "Capital assets", what := "does not include intangible right-to-use operating assets", refs := [⟨UsLaw.Cfr.T2.«s200.465», "", none⟩], quote := "do not include intangible right-to-use" },
+        { kind := .definition, who := "Capital expenditures", what := "expenditures to acquire or materially improve capital assets", quote := "Capital expenditures means expenditures to acquire" },
+        { kind := .definition, who := "Central service cost allocation plan", what := "documentation allocating allowable centralized service costs", quote := "Central service cost allocation plan means" },
+        { kind := .definition, who := "Claim", what := "written assertion seeking money, terms adjustment, or relief", quote := "Claim means, depending on the context," }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.1», "2/i", some 4⟩, rules := [{ kind := .definition, who := "Claim", what := "payment of money", quote := "The payment of money;" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.1», "2/ii", some 5⟩, rules := [{ kind := .definition, who := "Claim", what := "adjustment or interpretation of Federal award terms", quote := "The adjustment or interpretation of the" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.1», "2/iii", some 6⟩, rules := [{ kind := .definition, who := "Claim", what := "other relief or undisputed payment request", quote := "Other relief arising under or relating" },
+        { kind := .definition, who := "Class of Federal awards", what := "group of awards with specific provisions or exceptions", quote := "Class of Federal awards means a" },
+        { kind := .definition, who := "Closeout", what := "process determining completed administrative actions and required work", refs := [⟨UsLaw.Cfr.T2.«s200.344», "", none⟩], quote := "Closeout means the process by which" },
+        { kind := .definition, who := "Cluster of programs", what := "grouping of related programs sharing common compliance requirements", refs := [⟨UsLaw.Cfr.T2.«s200.332», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.501», "d", some 5⟩, ⟨UsLaw.Cfr.T2.«s200.518», "", none⟩], quote := "Cluster of programs means a grouping" },
+        { kind := .duty, who := "State", what := "identify awards and advise subrecipients of compliance", when := "designating other clusters", refs := [⟨UsLaw.Cfr.T2.«s200.332», "", none⟩], quote := "a State must identify the Federal" },
+        { kind := .definition, who := "Cognizant agency for audit", what := "designated Federal agency carrying out single audit responsibilities", refs := [⟨UsLaw.Cfr.T2.«s200.513», "a", some 0⟩], quote := "Cognizant agency for audit means the" },
+        { kind := .definition, who := "Cognizant agency for indirect costs", what := "Federal agency reviewing and approving indirect cost proposals", quote := "Cognizant agency for indirect costs means" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.1», "3", some 8⟩, rules := [{ kind := .effect, who := "Cognizant agency for indirect costs", what := "assignments for State and local governments under Appendix V", quote := "For State and local governments: Appendix" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.1», "4", some 9⟩, rules := [{ kind := .effect, who := "Cognizant agency for indirect costs", what := "assignments for Indian Tribes under Appendix VII", quote := "For Indian Tribes: Appendix VII, paragraph" },
+        { kind := .definition, who := "Compliance supplement", what := "annually updated authoritative compliance requirements source for auditors", quote := "Compliance supplement means an annually updated" },
+        { kind := .definition, who := "Computing devices", what := "machines acquiring, storing, analyzing, and processing data electronically", quote := "Computing devices means machines that acquire," },
+        { kind := .definition, who := "Contract", what := "legal instrument conducting procurement under a Federal award", refs := [⟨UsLaw.Cfr.T2.«s200.331», "", none⟩], quote := "Contract means, for the purpose of" },
+        { kind := .definition, who := "Contractor", what := "entity that receives a contract", quote := "Contractor means an entity that receives" },
+        { kind := .definition, who := "Continuation funding", what := "second or subsequent budget period within performance period", quote := "Continuation funding means the second or" },
+        { kind := .definition, who := "Cooperative agreement", what := "financial assistance instrument with substantial Federal involvement", refs := [⟨UsLaw.Usc.T31.«s6101», "3", some 2⟩], quote := "Cooperative agreement means a legal instrument" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.1», "4/i", some 10⟩, rules := [{ kind := .definition, who := "Cooperative agreement", what := "excludes cooperative research and development agreements", refs := [⟨UsLaw.Usc.T15.«s3710a», "", none⟩], quote := "A cooperative research and development agreement" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.1», "4/ii", some 11⟩, rules := [{ kind := .definition, who := "Cooperative agreement", what := "excludes agreements providing only direct cash, subsidies, loans", quote := "An agreement that provides only:" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.1», "4/ii/A", some 12⟩, rules := [{ kind := .definition, who := "Cooperative agreement", what := "direct United States Government cash assistance to individual", quote := "Direct United States Government cash assistance" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.1», "4/ii/B", some 13⟩, rules := [{ kind := .definition, who := "Cooperative agreement", what := "subsidy", quote := "A subsidy;" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.1», "4/ii/C", some 14⟩, rules := [{ kind := .definition, who := "Cooperative agreement", what := "loan", quote := "A loan;" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.1», "4/ii/D", some 15⟩, rules := [{ kind := .definition, who := "Cooperative agreement", what := "loan guarantee", quote := "A loan guarantee; or" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.1», "4/ii/E", some 16⟩, rules := [{ kind := .definition, who := "Cooperative agreement", what := "insurance", quote := "Insurance." },
+        { kind := .definition, who := "Corrective action", what := "action correcting deficiencies, producing improvements, or refuting findings", quote := "Corrective action means action taken by" },
+        { kind := .definition, who := "Cost allocation plan", what := "central service or public assistance cost allocation plan", quote := "Cost allocation plan means a central" },
+        { kind := .definition, who := "Cost objective", what := "unit or activity for which cost data accumulated", quote := "Cost objective means a program, function," },
+        { kind := .definition, who := "Cost sharing", what := "portion of project costs not paid by Federal funds", refs := [⟨UsLaw.Cfr.T2.«s200.306», "", none⟩], quote := "Cost sharing means the portion of" },
+        { kind := .definition, who := "Disallowed cost", what := "charges determined unallowable under Federal statutes or award", quote := "Disallowed cost means charges to a" },
+        { kind := .definition, who := "Discretionary award", what := "award where Federal agency exercises judgment in selection", quote := "Discretionary award means an award in" },
+        { kind := .definition, who := "Equipment", what := "tangible personal property exceeding useful life and capitalization threshold", amt := "$10,000", quote := "Equipment means tangible personal property (including" },
+        { kind := .definition, who := "Expenditures", what := "charges made by recipient or subrecipient to project", quote := "Expenditures means charges made by a" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.1», "4/iii", some 17⟩, rules := [{ kind := .definition, who := "Expenditures", what := "value of third-party in-kind contributions applied", quote := "The value of third-party in-kind" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.1», "4/iv", some 18⟩, rules := [{ kind := .definition, who := "Expenditures", what := "cash advances, subrecipient payments, and net accrued amounts", quote := "The amount of cash advance payments" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.1», "4/iv/A", some 19⟩, rules := [{ kind := .definition, who := "Expenditures", what := "goods and other property received", quote := "Goods and other property received;" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.1», "4/iv/B", some 20⟩, rules := [{ kind := .definition, who := "Expenditures", what := "services performed by employees, contractors, and payees", quote := "Services performed by employees, contractors, subrecipients," }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.1», "4/iv/C", some 21⟩, rules := [{ kind := .definition, who := "Expenditures", what := "programs for which no current performance required", quote := "Programs for which no current services" },
+        { kind := .definition, who := "Federal agency", what := "agency defined at 5 U.S.C. 551(1) and 552(f)", refs := [⟨UsLaw.Usc.T5.«s551», "1", some 0⟩, ⟨UsLaw.Usc.T5.«s552», "f", some 186⟩], quote := "Federal agency means an “agency” as" },
+        { kind := .definition, who := "Federal Audit Clearinghouse (FAC)", what := "repository designated by OMB for subpart F information", quote := "Federal Audit Clearinghouse (FAC) means the" },
+        { kind := .definition, who := "Federal award", what := "financial assistance, FAR cost-reimbursement contract, or governing instrument", refs := [⟨UsLaw.Cfr.T2.«s200.101», "", none⟩], quote := "Federal award has the meaning, depending" },
+        { kind := .definition, who := "Federal award date", what := "date Federal agency official signed award or reached alternative", refs := [⟨UsLaw.Usc.T31.«s1501», "", none⟩], quote := "Federal award date means the date" },
+        { kind := .definition, who := "Federal financial assistance", what := "assistance received or administered in specified grant forms", quote := "Federal financial assistance means: (1) Assistance" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.1», "4/v", some 22⟩, rules := [{ kind := .definition, who := "Federal financial assistance", what := "food commodities", quote := "Food commodities; and" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.1», "4/vi", some 23⟩, rules := [{ kind := .definition, who := "Federal financial assistance", what := "other financial assistance except loans, insurance, or subsidies", quote := "Other financial assistance (except assistance listed" },
+        { kind := .definition, who := "Federal financial assistance", what := "includes loans, loan guarantees, interest subsidies, insurance", scope := "§ 200.203 and subpart F", refs := [⟨UsLaw.Cfr.T2.«s200.203», "", none⟩], quote := "Federal financial assistance also includes assistance" },
+        { kind := .definition, who := "Federal financial assistance", what := "includes grants, cooperative agreements, loans, and loan guarantees", scope := "§ 200.216", refs := [⟨UsLaw.Cfr.T2.«s200.216», "", none⟩], quote := "Federal financial assistance includes assistance that" },
+        { kind := .definition, who := "Federal financial assistance", what := "excludes reimbursement for services rendered to individuals", refs := [⟨UsLaw.Cfr.T2.«s200.502», "h", some 18⟩, ⟨UsLaw.Cfr.T2.«s200.502», "i", some 19⟩], quote := "does not include amounts received as" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.1», "5", some 24⟩, rules := [{ kind := .definition, who := "Federal financial assistance", what := "includes loans and loan guarantees", scope := "part 184", quote := "Federal financial assistance also includes assistance" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.1», "5/i", some 25⟩, rules := [{ kind := .definition, who := "Federal financial assistance", what := "loans", scope := "part 184", quote := "Loans; and" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.1», "5/ii", some 26⟩, rules := [{ kind := .definition, who := "Federal financial assistance", what := "loan guarantees", scope := "part 184", quote := "Loan Guarantees." },
+        { kind := .definition, who := "Federal interest", what := "dollar value proportional to Federal participation in property", refs := [⟨UsLaw.Cfr.T2.«s200.330», "", none⟩], quote := "Federal interest means, for purposes of" },
+        { kind := .definition, who := "Federal program", what := "all Federal awards assigned single Assistance Listings Number", quote := "Federal program means: (1) All Federal" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.1», "5/iii", some 27⟩, rules := [{ kind := .definition, who := "Federal program", what := "includes research, student aid, and other program clusters", quote := "“Other clusters,” as described in the" },
+        { kind := .definition, who := "Federal share", what := "portion of Federal award costs paid using funds", quote := "Federal share means the portion of" },
+        { kind := .definition, who := "Final cost objective", what := "cost objective allocated both direct and indirect costs", quote := "Final cost objective means a cost" },
+        { kind := .definition, who := "Financial obligations", what := "orders, contracts, and subawards requiring payment under award", quote := "Financial obligations means orders placed for" },
+        { kind := .definition, who := "Fixed amount award", what := "grant or cooperative agreement funding specific amount regardless", refs := [⟨UsLaw.Cfr.T2.«s200.101», "b", some 5⟩, ⟨UsLaw.Cfr.T2.«s200.102», "c", some 2⟩, ⟨UsLaw.Cfr.T2.«s200.201», "b", some 1⟩, ⟨UsLaw.Cfr.T2.«s200.333», "", none⟩], quote := "Fixed amount award means a type" },
+        { kind := .definition, who := "For-profit organization", what := "organization or entity organized for purpose of profit", quote := "For-profit organization generally means an organization" },
+        { kind := .definition, who := "Foreign organization", what := "entity located outside United States subject to foreign laws", quote := "Foreign organization means an entity that" },
+        { kind := .definition, who := "Foreign public entity", what := "foreign government, foreign governmental entity, or international organization", quote := "Foreign public entity means: (1) A" },
+        { kind := .definition, who := "General purpose equipment", what := "equipment not limited to technical, research, or medical", quote := "General purpose equipment means equipment that" },
+        { kind := .definition, who := "Generally accepted accounting principles (GAAP)", what := "accounting standards issued by GASB and FASB", quote := "Generally accepted accounting principles (GAAP) has" },
+        { kind := .definition, who := "Generally accepted government auditing standards (GAGAS)", what := "auditing standards issued by Comptroller General of United States", quote := "Generally accepted government auditing standards (GAGAS)," },
+        { kind := .definition, who := "Grant agreement or grant", what := "financial assistance instrument transferring value without substantial involvement", refs := [⟨UsLaw.Usc.T31.«s6101», "3", some 2⟩, ⟨UsLaw.Usc.T31.«s6302», "", none⟩, ⟨UsLaw.Usc.T31.«s6304», "", none⟩], quote := "Grant agreement or grant means a" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.1», "5/vi", some 28⟩, rules := [{ kind := .definition, who := "Grant agreement or grant", what := "excludes agreement providing direct cash, loan, or insurance", quote := "A loan guarantee; or (v)" },
+        { kind := .definition, who := "Highest-level owner", what := "entity owning or controlling immediate owner of applicant", refs := [⟨UsLaw.Cfr.T48.«s52.204-17», "", none⟩], quote := "Highest-level owner means the entity that" },
+        { kind := .definition, who := "Hospital", what := "facility licensed or operated as hospital", quote := "Hospital means a facility licensed as" },
+        { kind := .definition, who := "Improper payment", what := "payment made incorrectly or that should not have been", quote := "Improper payment means a payment that" },
+        { kind := .definition, who := "Indian Tribe", what := "recognized Indian Tribe, band, nation, or Alaska Native village", refs := [⟨UsLaw.Usc.T25.«s5304», "e", some 4⟩], quote := "Indian Tribe means any Indian Tribe," },
+        { kind := .definition, who := "Indirect cost", what := "cost incurred for common purpose benefiting multiple objectives", quote := "Indirect cost means those costs incurred" },
+        { kind := .duty, who := "recipients", what := "distribute indirect cost pools to cost objectives equitably", quote := "Indirect cost pools must be distributed" },
+        { kind := .definition, who := "Indirect cost rate proposal", what := "documentation prepared by recipient to substantiate indirect cost rate", quote := "Indirect cost rate proposal means the" },
+        { kind := .definition, who := "Information technology systems", what := "computing devices, software, firmware, and related electronic services", quote := "Information technology systems means computing devices," },
+        { kind := .definition, who := "Institution of Higher Education (IHE)", what := "defined at 20 U.S.C. 1001", refs := [⟨UsLaw.Usc.T20.«s1001», "", none⟩], quote := "Institution of Higher Education (IHE) is" },
+        { kind := .definition, who := "Intangible property", what := "property having no physical existence", quote := "Intangible property means property having no" },
+        { kind := .definition, who := "Intermediate cost objective", what := "cost objective accumulating indirect costs allocated to pools", quote := "Intermediate cost objective means a cost" },
+        { kind := .definition, who := "Internal control for recipients and subrecipients", what := "processes providing reasonable assurance regarding operations, reporting, compliance", quote := "Internal control for recipients and subrecipients" },
+        { kind := .definition, who := "Loan", what := "Federal loan or loan guarantee received or administered", quote := "Loan means a Federal loan or" },
+        { kind := .definition, who := "Local government", what := "any unit of government within a State", quote := "Local government means any unit of" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.1», "6", some 29⟩, rules := [{ kind := .definition, who := "Local government", what := "township", quote := "Township;" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.1», "7", some 30⟩, rules := [{ kind := .definition, who := "Local government", what := "parish", quote := "Parish;" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.1», "8", some 31⟩, rules := [{ kind := .definition, who := "Local government", what := "local public authority including public housing agency", quote := "Local public authority, including any public" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.1», "9", some 32⟩, rules := [{ kind := .definition, who := "Local government", what := "special district", quote := "Special district;" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.1», "10", some 33⟩, rules := [{ kind := .definition, who := "Local government", what := "school district", quote := "School district;" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.1», "11", some 34⟩, rules := [{ kind := .definition, who := "Local government", what := "intrastate district", quote := "Intrastate district;" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.1», "12", some 35⟩, rules := [{ kind := .definition, who := "Local government", what := "council of governments", quote := "Council of governments, whether or not" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.1», "13", some 36⟩, rules := [{ kind := .definition, who := "Local government", what := "any agency or instrumentality of regional or local government", quote := "Any other agency or instrumentality of" },
+        { kind := .definition, who := "Major program", what := "Federal program determined to be major under audit criteria", refs := [⟨UsLaw.Cfr.T2.«s200.503», "e", some 4⟩, ⟨UsLaw.Cfr.T2.«s200.518», "", none⟩], quote := "Major program means a Federal program" },
+        { kind := .definition, who := "Management decision", what := "written determination evaluating adequacy of proposed corrective actions", quote := "Management decision means the Federal agency's" },
+        { kind := .definition, who := "Micro-purchase", what := "individual procurement transaction not exceeding micro-purchase threshold", refs := [⟨UsLaw.Cfr.T2.«s200.320», "", none⟩], quote := "Micro-purchase means an individual procurement" },
+        { kind := .definition, who := "Micro-purchase threshold", what := "dollar amount at or below which micro-purchase procedures apply", refs := [⟨UsLaw.Cfr.T2.«s200.320», "", none⟩], quote := "Micro-purchase threshold means the dollar" },
+        { kind := .definition, who := "Modified Total Direct Cost (MTDC)", what := "direct salaries, wages, benefits, materials, and first $50,000 subawards", amt := "$50,000", quote := "Modified Total Direct Cost (MTDC) means" },
+        { kind := .definition, who := "Non-discretionary award", what := "award made according to statutory criteria without agency discretion", quote := "Non-discretionary award means an award" },
+        { kind := .definition, who := "Non-Federal entity (NFE)", what := "State, local, Indian Tribe, IHE, or nonprofit carrying award", quote := "Non-Federal entity (NFE) means a" },
+        { kind := .definition, who := "Nonprofit organization", what := "non-IHE organized primarily for public interest rather than profit", quote := "Nonprofit organization means any organization that:" },
+        { kind := .definition, who := "Notice of funding opportunity", what := "formal announcement of Federal financial assistance availability", quote := "Notice of funding opportunity means a" },
+        { kind := .definition, who := "Office of Management and Budget (OMB)", what := "Executive Office of the President Office of Management and Budget", quote := "Office of Management and Budget (OMB)" },
+        { kind := .definition, who := "Oversight agency for audit", what := "Federal agency providing predominant direct funding to auditee", refs := [⟨UsLaw.Cfr.T2.«s200.510», "b", some 1⟩, ⟨UsLaw.Cfr.T2.«s200.513», "b", some 17⟩], quote := "Oversight agency for audit means the" },
+        { kind := .definition, who := "Participant", what := "individual participating in program activities not responsible for implementation", quote := "Participant generally means an individual participating" },
+        { kind := .definition, who := "Participant support costs", what := "direct costs supporting participants and award involvement", quote := "Participant support costs means direct costs" },
+        { kind := .definition, who := "Pass-through entity", what := "recipient or subrecipient providing subaward to subrecipient", quote := "Pass-through entity means a recipient or" },
+        { kind := .definition, who := "Performance goal", what := "measurable target level of performance comparing actual achievement", quote := "Performance goal means a measurable target" },
+        { kind := .definition, who := "Period of performance", what := "time interval between start and end date of award", refs := [⟨UsLaw.Cfr.T2.«s200.211», "b/5", some 6⟩], quote := "Period of performance means the time" },
+        { kind := .definition, who := "Personal property", what := "property other than real property", quote := "Personal property means property other than" },
+        { kind := .definition, who := "Personally Identifiable Information (PII)", what := "information that can distinguish or trace individual's identity", quote := "Personally Identifiable Information (PII) means" },
+        { kind := .definition, who := "Prior approval", what := "written approval obtained in advance by authorized official", quote := "Prior approval means the written approval" },
+        { kind := .definition, who := "Program income", what := "gross income earned directly generated by award-supported activity", refs := [⟨UsLaw.Cfr.T2.«s200.307», "c", some 5⟩, ⟨UsLaw.Cfr.T2.«s200.407», "", none⟩], quote := "Program income means gross income earned" },
+        { kind := .definition, who := "Project cost", what := "total allowable costs and cost sharing incurred under award", quote := "Project cost means total allowable costs" },
+        { kind := .definition, who := "Property", what := "real property or personal property", quote := "Property means real property or personal" },
+        { kind := .definition, who := "Protected Personally Identifiable Information (Protected PII)", what := "PII not required to be disclosed by law", quote := "Protected Personally Identifiable Information (Protected" },
+        { kind := .definition, who := "Questioned cost", what := "cost noncompliant, lacking adequate documentation, or appearing unreasonable", quote := "Questioned cost has the meaning given" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.1», "13/i", some 37⟩, rules := [{ kind := .definition, who := "Questioned cost", what := "noncompliant or suspected noncompliant with Federal statutes or terms", quote := "Is noncompliant or suspected noncompliant with" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.1», "13/ii", some 38⟩, rules := [{ kind := .definition, who := "Questioned cost", what := "lacked adequate documentation to support compliance at audit", quote := "At the time of the audit," }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.1», "13/iii", some 39⟩, rules := [{ kind := .definition, who := "Questioned cost", what := "unreasonable and not reflecting prudent person actions", quote := "Appeared unreasonable and did not reflect" },
+        { kind := .definition, who := "Real property", what := "land, improvements, structures, and legal interests in land", quote := "Real property means land, including land" },
+        { kind := .definition, who := "Recipient", what := "entity receiving Federal award directly from Federal agency", quote := "Recipient means an entity that receives" },
+        { kind := .definition, who := "Renewal award", what := "Federal award contiguous with expiring award beginning new period", quote := "Renewal award means a Federal award" },
+        { kind := .definition, who := "Research and Development (R&D)", what := "basic and applied research and development activities", quote := "Research and Development (R&D) means" },
+        { kind := .definition, who := "Simplified acquisition threshold", what := "dollar amount below which small purchase methods may apply", refs := [⟨UsLaw.Cfr.T2.«s200.320», "", none⟩], quote := "Simplified acquisition threshold means the dollar" },
+        { kind := .definition, who := "Special purpose equipment", what := "equipment used only for research, medical, or technical activities", quote := "Special purpose equipment means equipment that" },
+        { kind := .definition, who := "State", what := "any State, DC, Puerto Rico, or US territory", quote := "State means any State of the" },
+        { kind := .definition, who := "Student Financial Aid (SFA)", what := "Federal awards under general student assistance programs", quote := "Student Financial Aid (SFA) means" },
+        { kind := .definition, who := "Subaward", what := "award provided by pass-through entity to subrecipient", refs := [⟨UsLaw.Cfr.T2.«s200.331», "", none⟩], quote := "Subaward means an award provided by" },
+        { kind := .definition, who := "Subrecipient", what := "entity receiving subaward from pass-through entity", quote := "Subrecipient means an entity that receives" },
+        { kind := .definition, who := "Subsidiary", what := "entity more than 50 percent owned by parent corporation", quote := "Subsidiary means an entity in which" },
+        { kind := .definition, who := "Supply", what := "tangible personal property not meeting equipment definition", amt := "$10,000", quote := "Supply means all tangible personal property" },
+        { kind := .definition, who := "Telecommunications cost", what := "cost of using communication technologies", quote := "Telecommunications cost means the cost of" },
+        { kind := .definition, who := "Termination", what := "action by Federal agency or pass-through entity discontinuing award", quote := "Termination means the action a Federal" },
+        { kind := .definition, who := "Third-party in-kind contributions", what := "non-cash property or services contributed without charge by third-parties", quote := "Third-party in-kind contributions means the" },
+        { kind := .definition, who := "Unliquidated financial obligation", what := "incurred financial obligations not yet paid or recorded", quote := "Unliquidated financial obligation means financial" },
+        { kind := .definition, who := "Unobligated balance", what := "amount of award funds not yet obligated", quote := "Unobligated balance means the amount of" },
+        { kind := .definition, who := "Voluntary committed cost sharing", what := "cost sharing pledged voluntarily in proposal budget becoming binding", refs := [⟨UsLaw.Cfr.T2.«s200.306», "", none⟩], quote := "Voluntary committed cost sharing means cost" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39] }
+
+noncomputable def c_s200_100 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s200.100»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s200.100», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "Federal agencies", what := "establish uniform requirements and prohibit additional requirements", exc := ["allowed in §§ 200.102, 200.211", "required by statute, regulation, or EO"], refs := [⟨UsLaw.Cfr.T2.«s200.102», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.211», "", none⟩], quote := "establishes uniform administrative requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.100», "a/2", some 2⟩, rules := [{ kind := .purpose, who := "Federal agencies", what := "provide policy for reporting assistance programs to OMB", quote := "provides Federal agencies with the policy" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.100», "b", some 3⟩, rules := [{ kind := .purpose, who := "Federal agencies", what := "set administrative requirements for Federal financial assistance", quote := "set forth the uniform administrative requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.100», "c", some 4⟩, rules := [{ kind := .purpose, who := "recipient or subrecipient", what := "establish principles for determining allowable costs", quote := "establishes principles for determining allowable costs" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.100», "d", some 5⟩, rules := [{ kind := .purpose, who := "Federal agencies", what := "set consistency standards for non-Federal entity audits", quote := "sets forth the standards for achieving" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s200_101 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s200.101»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s200.101», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Federal agencies", what := "subparts A through F apply to awards to non-Federal entities", quote := "apply to Federal agencies that make" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.101», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Federal agencies", what := "apply subparts A through F to non-Federal entities", exc := ["particular section or statute provides otherwise"], quote := "must apply subparts A though F" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.101», "a/3", some 3⟩, rules := [{ kind := .definition, who := "“must”", what := "indication of a requirement", quote := "the word “must” indicates a" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.101», "a/4", some 4⟩, rules := [{ kind := .definition, who := "“or”", what := "requirement or recommendation applies to either or both", exc := ["context clearly indicates otherwise"], quote := "any requirements or recommendations in the" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.101», "b/1", some 6⟩, rules := [{ kind := .duty, who := "pass-through entities", what := "comply with requirements in subpart D and other sections", refs := [⟨UsLaw.Cfr.T2.«s200.331», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.332», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.333», "", none⟩], quote := "must comply with the requirements described" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.101», "b/2", some 7⟩, rules := [{ kind := .effect, who := "subparts A and B", what := "apply to financial assistance except loans and insurance exceptions", refs := [⟨UsLaw.Cfr.T2.«s200.111», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.112», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.113», "", none⟩], quote := "apply to all Federal financial assistance" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.101», "b/3", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.101», "b/3/i", some 9⟩, rules := [{ kind := .effect, who := "§ 200.203", what := "apply to agreements for loans, guarantees, subsidies, insurance", refs := [⟨UsLaw.Cfr.T2.«s200.203», "", none⟩], quote := "also applies to agreements for loans" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.101», "b/3/ii", some 10⟩, rules := [{ kind := .effect, who := "§ 200.216", what := "apply to loans and grants", refs := [⟨UsLaw.Cfr.T2.«s200.216», "", none⟩], quote := "applies to loans and grants" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.101», "b/3/iii", some 11⟩, rules := [{ kind := .effect, who := "§§ 200.303, 200.331-200.333", what := "apply to all types of Federal financial assistance", refs := [⟨UsLaw.Cfr.T2.«s200.303», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.331», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.332», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.333», "", none⟩], quote := "also apply to all types of" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.101», "b/4", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.101», "b/4/i", some 13⟩, rules := [{ kind := .exemption, who := "food commodities", what := "exempt from Subpart E cost principles", quote := "Food commodities provided through grants and" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.101», "b/4/ii", some 14⟩, rules := [{ kind := .effect, who := "fixed amount awards", what := "Subpart E inapplicable except specified sections", refs := [⟨UsLaw.Cfr.T2.«s200.400», "g", some 6⟩, ⟨UsLaw.Cfr.T2.«s200.402», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.405», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.407», "d", some 3⟩], quote := "except for §§ 200.400(g), 200.402" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.101», "b/4/iii", some 15⟩, rules := [{ kind := .exemption, who := "loans, guarantees, subsidies, insurance", what := "exempt from Subpart E cost principles", quote := "Agreements for loans, loan guarantees, interest" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.101», "b/4/iv", some 16⟩, rules := [{ kind := .exemption, who := "Federal awards to hospitals", what := "exempt from Subpart E cost principles", quote := "Federal awards to hospitals" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.101», "b/5", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.101», "b/5/i", some 18⟩, rules := [{ kind := .effect, who := "non-Federal entity", what := "subpart F applies to grants and cooperative agreements", quote := "Grants and cooperative agreements" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.101», "b/5/ii", some 19⟩, rules := [{ kind := .effect, who := "non-Federal entity", what := "subpart F applies to FAR contracts except fixed price", quote := "Contracts and subcontracts awarded under the" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.101», "b/5/iii", some 20⟩, rules := [{ kind := .effect, who := "non-Federal entity", what := "subpart F applies to loans, guarantees, subsidies, insurance", quote := "Agreements for loans, loan guarantees, interest" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.101», "b/5/iv", some 21⟩, rules := [{ kind := .effect, who := "non-Federal entity", what := "subpart F applies to other financial assistance", quote := "Any other form of Federal financial" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.101», "c/1", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.101», "c/1/i", some 24⟩, rules := [{ kind := .effect, who := "non-Federal entity", what := "FAR contract terms and conditions prevail over part", cond := ["conflict arises"], quote := "terms and conditions of the contract" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.101», "c/1/ii", some 25⟩, rules := [{ kind := .effect, who := "Cost Accounting Standards", what := "take precedence over this part", cond := ["CAS applicable to contract or subcontract"], quote := "take precedence over this part" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.101», "c/1/iii", some 26⟩, rules := [{ kind := .effect, who := "recipient", what := "costs unallowable under 41 U.S.C. 4304(a) always unallowable", quote := "always unallowable" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.101», "c/2", some 27⟩, rules := [{ kind := .effect, who := "non-Federal entity", what := "only specified subparts apply to cost-reimbursement FAR contract", refs := [⟨UsLaw.Cfr.T2.«s200.331», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.333», "", none⟩], quote := "only subpart D, §§ 200.331 through" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.101», "c/3", some 28⟩, rules := [{ kind := .effect, who := "non-Federal entity", what := "only specified portions apply to fixed-price FAR contract", refs := [⟨UsLaw.Cfr.T2.«s200.111», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.112», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.113», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.303», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.331», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.333», "", none⟩], quote := "only subpart A, subpart B" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.101», "d", some 29⟩, rules := [{ kind := .effect, who := "Federal statutes or regulations", what := "govern in conflicts with this part except subpart F", quote := "Federal statutes or regulations govern in" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.101», "e", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.101», "e/1", some 31⟩, rules := [{ kind := .exemption, who := "block grant awards", what := "exempt from subparts C, D, and E", exc := ["CSBG subrecipient under 42 U.S.C. 9916(a)(1)(B)"], quote := "block grant awards authorized by the" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.101», "e/2", some 32⟩, rules := [{ kind := .exemption, who := "Impact Aid awards", what := "exempt from subparts C, D, and E", quote := "Federal awards to local education agencies" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.101», "e/3", some 33⟩, rules := [{ kind := .exemption, who := "State Home Per Diem Program", what := "payments exempt from subparts C, D, and E", quote := "Payments under the Department of Veterans" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.101», "e/4", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.101», "e/4/i", some 35⟩, rules := [{ kind := .exemption, who := "Child Care Block Grant", what := "awards exempt from subparts C, D, E", quote := "Child Care and Development Block Grant" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.101», "e/4/ii", some 36⟩, rules := [{ kind := .exemption, who := "Child Care Fund", what := "mandatory and matching awards exempt from subparts C-E", quote := "Child Care Mandatory and Matching Funds" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.101», "f", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.101», "f/1", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.101», "f/1/i", some 39⟩, rules := [{ kind := .exemption, who := "TANF", what := "exempt from subpart C guidance except specified sections", refs := [⟨UsLaw.Cfr.T2.«s200.203», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.216», "", none⟩], quote := "Temporary Assistance for Needy Families" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.101», "f/1/ii", some 40⟩, rules := [{ kind := .exemption, who := "Child Support Enforcement", what := "exempt from subpart C guidance except specified sections", refs := [⟨UsLaw.Cfr.T2.«s200.203», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.216», "", none⟩], quote := "Child Support Enforcement and Establishment of" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.101», "f/1/iii", some 41⟩, rules := [{ kind := .exemption, who := "Foster Care payments", what := "exempt from subpart C guidance except specified sections", refs := [⟨UsLaw.Cfr.T2.«s200.203», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.216», "", none⟩], quote := "Federal Payments for Foster Care, Prevention," }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.101», "f/1/iv", some 42⟩, rules := [{ kind := .exemption, who := "Aid to Aged, Blind, Disabled", what := "exempt from subpart C guidance except specified sections", refs := [⟨UsLaw.Cfr.T2.«s200.203», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.216», "", none⟩], quote := "Aid to the Aged, Blind, and" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.101», "f/1/v", some 43⟩, rules := [{ kind := .exemption, who := "Medicaid", what := "exempt from subpart C guidance except specified sections", exc := ["State Medicaid Fraud Control program"], refs := [⟨UsLaw.Cfr.T2.«s200.203», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.216», "", none⟩], quote := "Medical Assistance (Medicaid)" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.101», "f/1/vi", some 44⟩, rules := [{ kind := .exemption, who := "CHIP", what := "exempt from subpart C guidance except specified sections", refs := [⟨UsLaw.Cfr.T2.«s200.203», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.216», "", none⟩], quote := "Children's Health Insurance Program" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.101», "f/2", some 45⟩, rules := [{ kind := .exemption, who := "experimental or pilot project", what := "exempt from subpart C guidance if supported by (f)(1)", refs := [⟨UsLaw.Cfr.T2.«s200.101», "f/1", some 38⟩], quote := "experimental, pilot, or demonstration project" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.101», "f/3", some 46⟩, rules := [{ kind := .exemption, who := "refugee and entrant awards", what := "exempt from subpart C guidance except specified sections", refs := [⟨UsLaw.Cfr.T2.«s200.203», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.216», "", none⟩], quote := "subsection 412(e) of the Immigration" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.101», "f/4", some 47⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.101», "f/4/i", some 48⟩, rules := [{ kind := .exemption, who := "National School Lunch Program", what := "exempt from subpart C guidance except specified sections", refs := [⟨UsLaw.Cfr.T2.«s200.203», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.216», "", none⟩], quote := "National School Lunch Program" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.101», "f/4/ii", some 49⟩, rules := [{ kind := .exemption, who := "Commodity Assistance", what := "exempt from subpart C guidance except specified sections", refs := [⟨UsLaw.Cfr.T2.«s200.203», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.216», "", none⟩], quote := "Commodity Assistance (Section 6 of the" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.101», "f/4/iii", some 50⟩, rules := [{ kind := .exemption, who := "Special Meal Assistance", what := "exempt from subpart C guidance except specified sections", refs := [⟨UsLaw.Cfr.T2.«s200.203», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.216», "", none⟩], quote := "Special Meal Assistance (Section 11 of" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.101», "f/4/iv", some 51⟩, rules := [{ kind := .exemption, who := "Summer Food Service Program", what := "exempt from subpart C guidance except specified sections", refs := [⟨UsLaw.Cfr.T2.«s200.203», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.216», "", none⟩], quote := "Summer Food Service Program for Children" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.101», "f/4/v", some 52⟩, rules := [{ kind := .exemption, who := "Child and Adult Care Food", what := "exempt from subpart C guidance except specified sections", refs := [⟨UsLaw.Cfr.T2.«s200.203», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.216», "", none⟩], quote := "Child and Adult Care Food Program" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.101», "f/5", some 53⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.101», "f/5/i", some 54⟩, rules := [{ kind := .exemption, who := "Special Milk Program", what := "exempt from subpart C guidance except specified sections", refs := [⟨UsLaw.Cfr.T2.«s200.203», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.216», "", none⟩], quote := "Special Milk Program (Section 3 of" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.101», "f/5/ii", some 55⟩, rules := [{ kind := .exemption, who := "School Breakfast Program", what := "exempt from subpart C guidance except specified sections", refs := [⟨UsLaw.Cfr.T2.«s200.203», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.216», "", none⟩], quote := "School Breakfast Program (Section 4 of" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.101», "f/5/iii", some 56⟩, rules := [{ kind := .exemption, who := "State Administrative Expenses", what := "exempt from subpart C guidance except specified sections", refs := [⟨UsLaw.Cfr.T2.«s200.203», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.216», "", none⟩], quote := "State Administrative Expenses (Section 7 of" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.101», "f/6", some 57⟩, rules := [{ kind := .exemption, who := "Food and Nutrition Act SAE", what := "exempt from subpart C guidance except specified sections", refs := [⟨UsLaw.Cfr.T2.«s200.203», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.216», "", none⟩], quote := "Entitlement awards for State Administrative Expenses" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.101», "f/7", some 58⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.101», "f/7/i", some 59⟩, rules := [{ kind := .exemption, who := "WIC", what := "exempt from subpart C guidance except specified sections", refs := [⟨UsLaw.Cfr.T2.«s200.203», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.216», "", none⟩], quote := "Special Supplemental Nutrition Program for Women," }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.101», "f/7/ii", some 60⟩, rules := [{ kind := .exemption, who := "Emergency Food Assistance", what := "exempt from subpart C guidance except specified sections", refs := [⟨UsLaw.Cfr.T2.«s200.203», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.216», "", none⟩], quote := "The Emergency Food Assistance Programs" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.101», "f/7/iii", some 61⟩, rules := [{ kind := .exemption, who := "Commodity Supplemental Food", what := "exempt from subpart C guidance except specified sections", refs := [⟨UsLaw.Cfr.T2.«s200.203», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.216», "", none⟩], quote := "Commodity Supplemental Food Program" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61] }
+
+noncomputable def c_s200_102 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s200.102»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s200.102», "a", some 0⟩, rules := [{ kind := .power, who := "OMB", what := "allow class exceptions from requirements when not prohibited by statute", exc := ["subpart F"], quote := "OMB may allow exceptions from requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.102», "b", some 1⟩, rules := [{ kind := .power, who := "Federal agency", what := "adjust class requirements when required by Federal statutes or regulations", exc := ["subpart F"], quote := "Federal agency may adjust requirements to" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.102», "c", some 2⟩, rules := [{ kind := .power, who := "Federal agency", what := "allow case-by-case exceptions for individual awards or entities", exc := ["indirect costs", "prohibited by law"], refs := [⟨UsLaw.Cfr.T2.«s200.1», "", none⟩], quote := "allow exceptions to requirements of this" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s910_352 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s910.352»,
+noncomputable def c_s200_103 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s200.103»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s910.352», "", none⟩, rules := [{ kind := .duty, who := "For-Profit Entities", what := "follow Cost Principles in 48 CFR 31.2", exc := ["patent prosecution costs specifically authorized in award"], quote := "Cost Principles contained in 48 CFR 31.2" }] }],
+      { loc := ⟨UsLaw.Cfr.T2.«s200.103», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.103», "a", some 0⟩, rules := [{ kind := .effect, who := "subparts B through D", what := "authorized under CFO Act and listed authorities", quote := "authorized under 31 U.S.C. 503" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.103», "b", some 1⟩, rules := [{ kind := .effect, who := "subpart E", what := "authorized under Budget and Accounting Act and listed authorities", quote := "authorized under the Budget and Accounting" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.103», "c", some 2⟩, rules := [{ kind := .effect, who := "subpart F", what := "authorized under Single Audit Act Amendments and listed authorities", quote := "authorized under the Single Audit Act" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s200_104 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s200.104»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s200.104», "", none⟩, rules := [{ kind := .effect, who := "this part", what := "supersede previous OMB guidance under title 2 CFR and circulars", quote := "superseded previous OMB guidance issued under" }] }],
     worded := [none] }
 
-noncomputable def c_s910_354 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s910.354»,
+noncomputable def c_s200_105 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s200.105»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s910.354», "a", some 0⟩, rules := [{ kind := .exemption, who := "For-Profit Recipients", what := "exempt from advance payment requirement under 2 CFR 200.305(b)(1)", refs := [⟨UsLaw.Cfr.T2.«s200.305», "b/1", some 2⟩], quote := "an exception to 2 CFR 200.305(b)(1)" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.354», "b", some 1⟩, rules := [{ kind := .duty, who := "Federal awarding agency", what := "reimburse non-Federal entity for actual cash disbursements", quote := "must reimburse the non-Federal entity for its" },
-        { kind := .duty, who := "Federal awarding agency", what := "make payment within 30 calendar days of billing", exc := ["agency reasonably believes request to be improper"], when := "reimbursement method is used", quote := "must make payment within 30 calendar days" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s910_356 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s910.356»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s910.356», "", none⟩, rules := [{ kind := .effect, who := "For-Profit Recipients", what := "2 CFR 910 Subpart F applies instead of Single Audit", quote := "exception to the Single Audit requirements contained" }] }],
-    worded := [none] }
-
-noncomputable def c_s910_358 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s910.358»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s910.358», "a", some 0⟩, rules := [{ kind := .power, who := "DOE", what := "allow non-Federal entities to earn profit or fee", refs := [⟨UsLaw.Cfr.T2.«s200.400», "g", some 6⟩], quote := "expressly allow non-federal entities to earn a" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.358», "b", some 1⟩, rules := [{ kind := .permission, who := "DOE", what := "pay profit or fee under SBIR and STTR only", refs := [⟨UsLaw.Cfr.T2.«s910.358», "c", some 2⟩, ⟨UsLaw.Cfr.T2.«s910.358», "d", some 3⟩], quote := "profit or fee to be paid under" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.358», "c", some 2⟩, rules := [{ kind := .effect, who := "awards under SBIR or STTR", what := "contain specific provision allowing profit or fee payment", refs := [⟨UsLaw.Cfr.T2.«s910.358», "b", some 1⟩], quote := "will contain a specific provision which allows" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.358», "d", some 3⟩, rules := [{ kind := .prohibition, who := "DOE programs awarding grants and cooperative agreements", what := "allow profit or fee", exc := ["under SBIR or STTR programs"], refs := [⟨UsLaw.Cfr.T2.«s910.358», "b", some 1⟩], quote := "Profit or Fee is unallowable for all" }] }],
+      { loc := ⟨UsLaw.Cfr.T2.«s200.105», "a", some 0⟩, rules := [{ kind := .effect, who := "this part", what := "take precedence over inconsistent non-regulatory materials", exc := ["required by statute", "authorized under § 200.102"], refs := [⟨UsLaw.Cfr.T2.«s200.102», "", none⟩], quote := "takes precedence over any administrative requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.105», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.105», "b/1", some 2⟩, rules := [{ kind := .power, who := "Federal agencies", what := "impose binding requirements via approved notice and comment procedures", quote := "Notice and public comment procedures through" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.105», "b/2", some 3⟩, rules := [{ kind := .power, who := "Federal agencies", what := "impose binding requirements by incorporation into award terms", quote := "Incorporating requirements into the terms and" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s910_360 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s910.360»,
+noncomputable def c_s200_106 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s200.106»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s910.360», "a", some 0⟩, rules := [{ kind := .permission, who := "Recipients", what := "purchase real property or equipment with Federal funds", cond := ["acquisition cost per unit is $5,000 or more"], amt := "$5,000", refs := [⟨UsLaw.Cfr.T2.«s910.360», "b", some 1⟩], quote := "only with the prior written approval of" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.360», "b", some 1⟩, rules := [{ kind := .effect, who := "recipient", what := "title to real property or equipment vests conditionally in recipient", exc := ["statute authorizes and award specifies unconditional vesting"], refs := [⟨UsLaw.Cfr.T2.«s910.360», "b/1", some 2⟩, ⟨UsLaw.Cfr.T2.«s910.360», "b/2", some 3⟩, ⟨UsLaw.Cfr.T2.«s910.360», "b/3", some 4⟩, ⟨UsLaw.Cfr.T2.«s910.360», "b/4", some 5⟩], quote := "title to real property or equipment vests" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.360», "b/1", some 2⟩, rules := [{ kind := .duty, who := "recipient", what := "use real property or equipment for project's authorized purposes", quote := "Use the real property or equipment for" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.360», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "recipient", what := "encumber real property or equipment without prior written approval", quote := "Not encumber or permit any encumbrance" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.360», "b/3", some 4⟩, rules := [{ kind := .duty, who := "recipient", what := "use and dispose of property under paragraphs (e), (f), (g)", refs := [⟨UsLaw.Cfr.T2.«s910.360», "e", some 13⟩, ⟨UsLaw.Cfr.T2.«s910.360», "f", some 14⟩, ⟨UsLaw.Cfr.T2.«s910.360», "g/1", some 25⟩], quote := "Use and dispose of the real property" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.360», "b/4", some 5⟩, rules := [{ kind := .duty, who := "recipient", what := "record UCC financing statements for equipment purchased with funds", exc := ["SBIR/STTR grant agreement specifies otherwise", "Federal share under $1,000,000 unless required"], amt := "$1,000,000", quote := "Properly record, and consent to the Department's" },
-        { kind := .duty, who := "contracting officer", what := "approve UCC financing statements in writing prior to recording", refs := [⟨UsLaw.Cfr.T2.«s910.360», "b/4", some 5⟩], quote := "financing statement(s) must be approved in" },
-        { kind := .duty, who := "contracting officer", what := "withhold reimbursement of Federal share until UCC statements filed", exc := ["financial assistance agreement provides otherwise"], refs := [⟨UsLaw.Cfr.T2.«s910.360», "b/4", some 5⟩], quote := "filed before the contracting officer may reimburse" },
-        { kind := .duty, who := "recipient", what := "make amendments or additional UCC recordings as directed", refs := [⟨UsLaw.Cfr.T2.«s910.360», "b/4", some 5⟩], quote := "make any amendments to the financing statements" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.360», "c", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.360», "c/1", some 7⟩, rules := [{ kind := .power, who := "contracting officer", what := "notify recipient of noncompliance under 2 CFR 200.339", cond := ["recipient fails to comply with paragraph (b)"], refs := [⟨UsLaw.Cfr.T2.«s910.360», "b", some 1⟩, ⟨UsLaw.Cfr.T2.«s200.339», "", none⟩], quote := "Notify the recipient of noncompliance in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.360», "c/2", some 8⟩, rules := [{ kind := .power, who := "contracting officer", what := "impose special award conditions", cond := ["recipient fails to comply with paragraph (b)"], refs := [⟨UsLaw.Cfr.T2.«s910.360», "b", some 1⟩, ⟨UsLaw.Cfr.T2.«s200.206», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.208», "", none⟩, ⟨UsLaw.Cfr.T2.«s910.372», "", none⟩], quote := "Impose special award conditions pursuant to 2" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.360», "c/3", some 9⟩, rules := [{ kind := .power, who := "contracting officer", what := "issue disposition instructions in accordance with paragraph (g)", cond := ["recipient fails to comply with paragraph (b)"], refs := [⟨UsLaw.Cfr.T2.«s910.360», "b", some 1⟩, ⟨UsLaw.Cfr.T2.«s910.360», "g/1", some 25⟩], quote := "Issue instructions to the recipient for disposition" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.360», "c/4", some 10⟩, rules := [{ kind := .power, who := "contracting officer", what := "effect recording of UCC financing statement", cond := ["recipient fails to properly record UCC financing statement"], refs := [⟨UsLaw.Cfr.T2.«s910.360», "b/4", some 5⟩], quote := "effect such a recording; and" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.360», "c/5", some 11⟩, rules := [{ kind := .power, who := "contracting officer", what := "apply other legally available remedies", cond := ["recipient fails to comply with paragraph (b)"], refs := [⟨UsLaw.Cfr.T2.«s910.360», "b", some 1⟩], quote := "Apply other remedies that may be legally" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.360», "d", some 12⟩, rules := [{ kind := .effect, who := "recipient and Government", what := "conditional title in recipient; undivided reversionary interest in Government", cond := ["property offered and included as recipient's cost share"], refs := [⟨UsLaw.Cfr.T2.«s910.360», "b", some 1⟩, ⟨UsLaw.Cfr.T2.«s200.306», "h", some 16⟩, ⟨UsLaw.Cfr.T2.«s200.311», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.313», "", none⟩], quote := "holds conditional title to the property and" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.360», "e", some 13⟩, rules := [{ kind := .duty, who := "Recipients", what := "provide equivalent insurance coverage for federally acquired property", quote := "provide the equivalent insurance coverage for real" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.360», "f", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.360», "f/1", some 15⟩, rules := [{ kind := .duty, who := "recipient", what := "make real property and equipment available for other projects", exc := ["unconditional title vests by statute and award terms"], when := "during the Project Period", refs := [⟨UsLaw.Cfr.T2.«s910.360», "f/1/i", some 16⟩, ⟨UsLaw.Cfr.T2.«s910.360», "f/1/ii", some 17⟩, ⟨UsLaw.Cfr.T2.«s910.360», "f/1/iii", some 18⟩], quote := "must make real property and equipment available" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.360», "f/1/i", some 16⟩, rules := [{ kind := .effect, who := "activities sponsored by DOE awards", what := "first priority for use of real property or equipment", refs := [⟨UsLaw.Cfr.T2.«s910.360», "f/1", some 15⟩], quote := "Activities sponsored by DOE grants, cooperative agreements," }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.360», "f/1/ii", some 17⟩, rules := [{ kind := .effect, who := "activities sponsored by other Federal awards", what := "second priority for use of real property or equipment", refs := [⟨UsLaw.Cfr.T2.«s910.360», "f/1", some 15⟩], quote := "Activities sponsored by other Federal agencies' grants," }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.360», "f/1/iii", some 18⟩, rules := [{ kind := .effect, who := "Federal procurement or non-Federally sponsored activities", what := "third priority; use charges must be assessed", refs := [⟨UsLaw.Cfr.T2.«s910.360», "f/1", some 15⟩], quote := "Activities under Federal procurement contracts or activities" },
-        { kind := .duty, who := "recipient", what := "assess use charges equivalent to comparable lease rates", refs := [⟨UsLaw.Cfr.T2.«s910.360», "f/1", some 15⟩], quote := "use charges must be at rates equivalent" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.360», "f/2", some 19⟩, rules := [{ kind := .permission, who := "recipient", what := "use real property or equipment for other projects", when := "project funding ceases, property unneeded, or work suspended", refs := [⟨UsLaw.Cfr.T2.«s910.360», "f/2/i", some 20⟩, ⟨UsLaw.Cfr.T2.«s910.360», "f/2/ii", some 21⟩, ⟨UsLaw.Cfr.T2.«s910.360», "f/2/iii", some 22⟩, ⟨UsLaw.Cfr.T2.«s910.360», "f/2/iv", some 23⟩], quote := "may use the real property or equipment" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.360», "f/2/i", some 20⟩, rules := [{ kind := .effect, who := "condition", what := "Federally sponsored projects exist for property use", refs := [⟨UsLaw.Cfr.T2.«s910.360», "f/2", some 19⟩], quote := "Federally sponsored projects for which the real" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.360», "f/2/ii", some 21⟩, rules := [{ kind := .duty, who := "contracting officer", what := "ensure formal change of accountability to funded Federal award", refs := [⟨UsLaw.Cfr.T2.«s910.360», "f/2", some 19⟩], quote := "must ensure that there is a formal" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.360», "f/2/iii", some 22⟩, rules := [{ kind := .duty, who := "recipient", what := "follow priority order in paragraph (f)(1)", refs := [⟨UsLaw.Cfr.T2.«s910.360», "f/1", some 15⟩, ⟨UsLaw.Cfr.T2.«s910.360», "f/2", some 19⟩], quote := "use of the real property or equipment" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.360», "f/2/iv", some 23⟩, rules := [{ kind := .duty, who := "recipient", what := "dispose of property in accordance with paragraph (g)", cond := ["only use is for projects without Federal sponsorship"], refs := [⟨UsLaw.Cfr.T2.«s910.360», "g/1", some 25⟩], quote := "must proceed with disposition of the real" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.360», "g/1", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.360», "g/1/i", some 26⟩, rules := [{ kind := .permission, who := "recipient", what := "retain, sell, or dispose of equipment without obligation", cond := ["equipment fair market value is less than $5,000"], amt := "$5,000", refs := [⟨UsLaw.Cfr.T2.«s910.360», "g/1", some 25⟩], quote := "retained, sold, or otherwise disposed of with" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.360», "g/1/ii", some 27⟩, rules := [{ kind := .permission, who := "recipient", what := "replace equipment by trade-in or sale offset", cond := ["contracting officer grants written approval"], refs := [⟨UsLaw.Cfr.T2.«s910.360», "g/1", some 25⟩], quote := "replace it with an item that is" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.360», "g/1/iii", some 28⟩, rules := [{ kind := .right, who := "recipient", what := "retain title by compensating Government for Federal participation percentage", refs := [⟨UsLaw.Cfr.T2.«s910.360», "g/1", some 25⟩], quote := "retain title, without further obligation to the" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.360», "g/1/iv", some 29⟩, rules := [{ kind := .duty, who := "recipient", what := "request disposition instructions from responsible agency", exc := ["recipient elects retention or requests trade-in replacement"], refs := [⟨UsLaw.Cfr.T2.«s910.360», "g/1", some 25⟩], quote := "must request disposition instructions from the responsible" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.360», "g/2", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.360», "g/2/i", some 31⟩, rules := [{ kind := .duty, who := "contracting officer", what := "issue property disposition instructions within 120 calendar days", when := "after recipient's request", refs := [⟨UsLaw.Cfr.T2.«s910.360», "g/2", some 30⟩, ⟨UsLaw.Cfr.T2.«s910.360», "g/2/i/A", some 32⟩, ⟨UsLaw.Cfr.T2.«s910.360», "g/2/i/B", some 33⟩], quote := "issue instructions to the recipient for disposition" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.360», "g/2/i/A", some 32⟩, rules := [{ kind := .right, who := "recipient", what := "receive compensation for attributable percentage plus shipping/storage costs", cond := ["directed to transfer title to Government or third-party"], refs := [⟨UsLaw.Cfr.T2.«s910.360», "g/2/i", some 31⟩], quote := "entitled to compensation for its attributable percentage" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.360», "g/2/i/B", some 33⟩, rules := [{ kind := .duty, who := "recipient", what := "sell property, pay Federal percentage, use competitive procedures", cond := ["directed or authorized to sell property"], refs := [⟨UsLaw.Cfr.T2.«s910.360», "g/2/i", some 31⟩], quote := "Sell the real property or equipment and" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.360», "g/3", some 34⟩, rules := [{ kind := .duty, who := "recipient", what := "dispose of property through paragraph (g)(2)(i)(B) option", cond := ["contracting officer fails to issue instructions within 120 days"], refs := [⟨UsLaw.Cfr.T2.«s910.360», "g/2/i/B", some 33⟩], quote := "must dispose of the real property or" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34] }
+      { loc := ⟨UsLaw.Cfr.T2.«s200.106», "", none⟩, rules := [{ kind := .duty, who := "Federal agencies", what := "implement subparts C through F in codified regulations", exc := ["required by statute", "approved by OMB"], quote := "must implement the language in subparts" }] }],
+    worded := [none] }
 
-noncomputable def c_s910_362 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s910.362»,
+noncomputable def c_s200_107 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s200.107»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s910.362», "a", some 0⟩, rules := [{ kind := .purpose, who := "DOE", what := "set policies for rights to data and inventions", scope := "/us/cfr/t2/pt910/sbptD", quote := "This section sets forth the policies" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.362», "b", some 1⟩, rules := [{ kind := .duty, who := "DOE", what := "include standard small business patent rights clause in award", cond := ["recipient is small business", "award for research, development, or demonstration"], exc := ["exceptional circumstances under 35 U.S.C. 202(e)"], refs := [⟨UsLaw.Usc.T35.«s202», "", none⟩, ⟨UsLaw.Usc.T35.«s202», "e", some 15⟩], quote := "the award must contain the standard clause" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.362», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.362», "c/1", some 3⟩, rules := [{ kind := .duty, who := "DOE", what := "include standard large business no waiver patent clause", cond := ["recipient is for-profit non-small business", "award for research, development, demonstration"], exc := ["c/2"], refs := [⟨UsLaw.Cfr.T2.«s910.362», "c/2", some 4⟩, ⟨UsLaw.Usc.T35.«s201», "h", some 7⟩], quote := "the award must contain the standard clause" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.362», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.362», "c/2/i", some 5⟩, rules := [{ kind := .exemption, who := "DOE", what := "exempt award from c/1", cond := ["DOE grants class waiver under 10 CFR 784"], refs := [⟨UsLaw.Cfr.T2.«s910.362», "c/1", some 3⟩], quote := "DOE grants a class waiver" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.362», "c/2/ii", some 6⟩, rules := [{ kind := .exemption, who := "DOE", what := "exempt award from c/1", cond := ["applicant receives advance patent waiver under 10 CFR 784"], refs := [⟨UsLaw.Cfr.T2.«s910.362», "c/1", some 3⟩], quote := "receives an advance patent waiver" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.362», "c/2/iii", some 7⟩, rules := [{ kind := .exemption, who := "DOE", what := "exempt subaward from c/1", cond := ["subaward covered by prime award waiver"], refs := [⟨UsLaw.Cfr.T2.«s910.362», "c/1", some 3⟩], quote := "subaward is covered by a waiver" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.362», "c/3", some 8⟩, rules := [{ kind := .permission, who := "DOE", what := "include third-party background licensing provision under special circumstances", cond := ["written concurrence of DOE program official"], quote := "a provision providing for a right" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.362», "d/1", some 10⟩, rules := [{ kind := .duty, who := "DOE", what := "include Rights in Data General clause in award", exc := ["d/2", "d/3", "e", "f"], refs := [⟨UsLaw.Cfr.T2.«s910.362», "d/2", some 11⟩, ⟨UsLaw.Cfr.T2.«s910.362», "d/3", some 12⟩, ⟨UsLaw.Cfr.T2.«s910.362», "e/1", some 14⟩, ⟨UsLaw.Cfr.T2.«s910.362», "f", some 16⟩], quote := "any award under this subpart must contain" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.362», "d/2", some 11⟩, rules := [{ kind := .power, who := "contracting officer", what := "insert Alternate I or II data delivery clause", cond := ["delivery of limited rights data or software necessary"], quote := "may insert in the award the standard" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.362», "d/3", some 12⟩, rules := [{ kind := .power, who := "contracting officer", what := "include special provisions requiring written approval prior to asserting copyright", cond := ["software specified for delivery or special circumstances exist"], quote := "may include in the award special provisions" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.362», "e/1", some 14⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert protected data clause or modified version in award", cond := ["statute provides period protecting data from disclosure"], quote := "contracting officer must insert in the award" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.362», "e/2", some 15⟩, rules := [{ kind := .effect, who := "award under e/1", what := "subject to provisions of d/2 and d/3", refs := [⟨UsLaw.Cfr.T2.«s910.362», "d/2", some 11⟩, ⟨UsLaw.Cfr.T2.«s910.362», "d/3", some 12⟩, ⟨UsLaw.Cfr.T2.«s910.362», "e/1", some 14⟩], quote := "An award under paragraph (e)(1) of this" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.362», "f", some 16⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert Rights in Data SBIR Program clause in award", cond := ["applicant receives award under SBIR or STTR"], quote := "contracting officer must insert in the award" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.362», "g/1", some 18⟩, rules := [{ kind := .effect, who := "work under grant", what := "not subject to authorization and consent under 28 U.S.C. 1498", refs := [⟨UsLaw.Usc.T28.«s1498», "", none⟩], quote := "not subject to authorization and consent" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.362», "g/2", some 19⟩, rules := [{ kind := .effect, who := "work under cooperative agreement", what := "subject to authorization and consent consistent with 48 CFR 27.201-1", refs := [⟨UsLaw.Cfr.T48.«s27.201-1», "", none⟩], quote := "subject to authorization and consent to the" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.362», "g/3", some 20⟩, rules := [{ kind := .power, who := "contracting officer", what := "include clauses addressing other patent matters in cooperative agreement", quote := "contracting officer, in consultation with patent counsel," }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 14, some 15, some 16, some 18, some 19, some 20] }
+      { loc := ⟨UsLaw.Cfr.T2.«s200.107», "", none⟩, rules := [{ kind := .duty, who := "OMB", what := "review Federal agency implementation and approve exceptions with justification", quote := "OMB will review Federal agency regulations" }] }],
+    worded := [none] }
 
-noncomputable def c_s910_364 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s910.364»,
+noncomputable def c_s200_108 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s200.108»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s910.364», "a", some 0⟩, rules := [{ kind := .duty, who := "recipient", what := "submit annual Utilization Reports on invention utilization", cond := ["recipient obtains title to invention"], when := "at least 10 years from disclosure", quote := "shall submit annual reports on the utilization" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.364», "a/1", some 1⟩, rules := [{ kind := .duty, who := "recipient", what := "include status of development in Utilization Report", refs := [⟨UsLaw.Cfr.T2.«s910.364», "a", some 0⟩], quote := "Status of development" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.364», "a/2", some 2⟩, rules := [{ kind := .duty, who := "recipient", what := "include date of first commercial sale or use in report", refs := [⟨UsLaw.Cfr.T2.«s910.364», "a", some 0⟩], quote := "Date of first commercial sale or use" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.364», "a/3", some 3⟩, rules := [{ kind := .duty, who := "recipient", what := "include gross royalties received in Utilization Report", refs := [⟨UsLaw.Cfr.T2.«s910.364», "a", some 0⟩], quote := "Gross royalties received by the recipient" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.364», "a/4", some 4⟩, rules := [{ kind := .duty, who := "recipient", what := "include location of manufacture in Utilization Report", refs := [⟨UsLaw.Cfr.T2.«s910.364», "a", some 0⟩], quote := "location of any manufacture of products" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.364», "a/5", some 5⟩, rules := [{ kind := .duty, who := "recipient", what := "include other reasonably specified data in report", refs := [⟨UsLaw.Cfr.T2.«s910.364», "a", some 0⟩], quote := "Any such other data and information" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.364», "b", some 6⟩, rules := [{ kind := .duty, who := "DOE", what := "not disclose marked confidential information outside Government", cond := ["marked privileged and confidential", "permitted by law"], quote := "it shall not disclose such information" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+      { loc := ⟨UsLaw.Cfr.T2.«s200.108», "", none⟩, rules := [{ kind := .procedure, who := "inquirer", what := "direct inquiries to OMB or responsible agencies as appropriate", quote := "Inquiries from Federal agencies concerning this" }] }],
+    worded := [none] }
 
-noncomputable def c_s910_366 : Coverage :=
-  { sec := UsLaw.Cfr.T2.«s910.366»,
+noncomputable def c_s200_109 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s200.109»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s910.366», "a", some 0⟩, rules := [{ kind := .duty, who := "recipient", what := "comply with all applicable U.S. export control laws", cond := ["award is for research, development, or demonstration"], quote := "must comply with all applicable U.S. laws" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s910.366», "b", some 1⟩, rules := [{ kind := .duty, who := "DOE", what := "require U.S. manufacturing support plans in awards and subawards", quote := "all awards subject to this subpart, including" }] }],
+      { loc := ⟨UsLaw.Cfr.T2.«s200.109», "", none⟩, rules := [{ kind := .duty, who := "OMB", what := "review this part periodically", quote := "OMB will review this part periodically." }] }],
+    worded := [none] }
+
+noncomputable def c_s200_110 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s200.110»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s200.110», "a", some 0⟩, rules := [{ kind := .effect, who := "standards of this part", what := "effective upon agency implementation or when amendment becomes final", quote := "become effective once implemented by Federal" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.110», "b", some 1⟩, rules := [{ kind := .effect, who := "indirect cost rate changes", what := "effective date based on newly renegotiated rate effective date", quote := "Existing negotiated indirect cost rates will" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def all : List Coverage := [c_s1120_610, c_s1120_615, c_s1120_700, c_s1120_705, c_s1120_710, c_s1122_1, c_s1122_100, c_s1122_105, c_s1122_110, c_s1122_115, c_s1122_120, c_s1122_2, c_s1122_3, c_s1125_10, c_s1125_1010, c_s1125_137, c_s1125_20, c_s1125_220, c_s1125_30, c_s1125_332, c_s1125_40, c_s1125_425, c_s1125_437, c_s1125_930, c_s1125_937, c_s1126_1, c_s1126_2, c_s1126_3, c_s1126_4, c_s1126_5, c_s1126_6, c_s1128_1, c_s1128_100, c_s1128_105, c_s1128_2, c_s1128_200, c_s1128_205, c_s1128_210, c_s1128_215, c_s1128_220, c_s1128_3, c_s1128_300, c_s1128_305, c_s1128_310, c_s1128_315, c_s1128_320, c_s1128_325, c_s1128_4, c_s1128_400, c_s1128_405, c_s1128_410, c_s1128_415, c_s1128_420, c_s1128_425, c_s1128_430, c_s782_500, c_s782_505, c_s782_605, c_s801_10, c_s801_1010, c_s801_1100, c_s801_1105, c_s801_1110, c_s801_1111, c_s801_1112, c_s801_1113, c_s801_137, c_s801_20, c_s801_220, c_s801_30, c_s801_332, c_s801_437, c_s801_930, c_s801_995, c_s802_101, c_s901_10, c_s901_1010, c_s901_137, c_s901_20, c_s901_220, c_s901_30, c_s901_332, c_s901_437, c_s901_930, c_s901_950, c_s902_10, c_s902_20, c_s902_225, c_s902_30, c_s902_300, c_s902_400, c_s902_500, c_s902_505, c_s902_605, c_s902_645, c_s910_120, c_s910_122, c_s910_124, c_s910_126, c_s910_127, c_s910_128, c_s910_130, c_s910_132, c_s910_133, c_s910_200, c_s910_210, c_s910_230, c_s910_240, c_s910_250, c_s910_260, c_s910_270, c_s910_350, c_s910_352, c_s910_354, c_s910_356, c_s910_358, c_s910_360, c_s910_362, c_s910_364, c_s910_366]
+noncomputable def c_s200_111 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s200.111»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s200.111», "a", some 0⟩, rules := [{ kind := .duty, who := "Federal agencies", what := "state announcements, applications, and award info in US dollars", quote := "must be in terms of U.S." }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.111», "c", some 1⟩, rules := [{ kind := .effect, who := "English language meaning", what := "control in event of inconsistency with another language", quote := "English language meaning will control" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s200_112 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s200.112»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s200.112», "", none⟩, rules := [{ kind := .duty, who := "Federal agencies", what := "establish conflict of interest policies for Federal awards", quote := "Federal agencies must establish conflict of" }] }],
+    worded := [none] }
+
+noncomputable def c_s200_113 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s200.113»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s200.113», "", none⟩, rules := [{ kind := .duty, who := "applicant, recipient, or subrecipient", what := "promptly disclose in writing evidence of fraud or FCA violation", refs := [⟨UsLaw.Cfr.T2.«s200.339», "", none⟩], quote := "must promptly disclose whenever, in connection" }] }],
+    worded := [none] }
+
+noncomputable def c_s200_200 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s200.200»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s200.200», "", none⟩, rules := [{ kind := .purpose, who := "Federal agencies", what := "prescribe instructions and pre-award matters for planning and award", refs := [⟨UsLaw.Cfr.T2.«s200.201», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.217», "", none⟩], quote := "prescribe instructions and other pre-award matters" }] }],
+    worded := [none] }
+
+noncomputable def c_s200_201 : Coverage :=
+  { sec := UsLaw.Cfr.T2.«s200.201»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T2.«s200.201», "a", some 0⟩, rules := [{ kind := .duty, who := "Federal agency or pass-through entity", what := "decide on appropriate type of award agreement", refs := [⟨UsLaw.Usc.T31.«s6301», "", none⟩], quote := "must decide on the appropriate type" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.201», "b", some 1⟩, rules := [{ kind := .permission, who := "Federal agency or pass-through entity", what := "use fixed amount awards", refs := [⟨UsLaw.Cfr.T2.«s200.333», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.1», "", none⟩], quote := "may use fixed amount awards" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.201», "b/1", some 2⟩, rules := [{ kind := .permission, who := "Federal agency or pass-through entity", what := "use fixed amount awards", cond := ["project scope has measurable goals", "accurate pricing data is available"], refs := [⟨UsLaw.Cfr.T2.«s200.101», "b/4/ii", some 14⟩], quote := "may use fixed amount awards if" },
+        { kind := .duty, who := "Federal agency or pass-through entity", what := "base accountability on performance and results", quote := "Accountability must be based on performance" },
+        { kind := .exemption, who := "recipient or subrecipient", what := "no financial reporting required under fixed award", quote := "no financial reporting is required" },
+        { kind := .duty, who := "Federal agency or pass-through entity", what := "base payments on meeting specific requirements", quote := "Payments must be based on meeting" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.201», "b/1/i", some 3⟩, rules := [{ kind := .permission, who := "Federal agency or pass-through entity", what := "pay award in several partial payments", quote := "In several partial payments" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.201», "b/1/ii", some 4⟩, rules := [{ kind := .permission, who := "Federal agency or pass-through entity", what := "pay award on a unit price basis", quote := "On a unit price basis" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.201», "b/1/iii", some 5⟩, rules := [{ kind := .permission, who := "Federal agency or pass-through entity", what := "pay award in one completion payment", quote := "In one payment at the completion" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.201», "b/2", some 6⟩, rules := [{ kind := .prohibition, who := "Federal agency or pass-through entity", what := "use fixed amount award in cost sharing programs", quote := "must not be used in programs" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.201», "b/3", some 7⟩, rules := [{ kind := .permission, who := "recipient or subrecipient", what := "generate and use program income", refs := [⟨UsLaw.Cfr.T2.«s200.307», "", none⟩], quote := "may generate and use program income" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.201», "b/4", some 8⟩, rules := [{ kind := .duty, who := "recipient or subrecipient", what := "certify project completion and lawful expenditures", when := "at the end of fixed award", refs := [⟨UsLaw.Cfr.T2.«s200.403», "", none⟩], quote := "must certify in writing to the" },
+        { kind := .duty, who := "Federal agency or pass-through entity", what := "reduce award by amount reflecting uncompleted activities", cond := ["required activities were not carried out"], refs := [⟨UsLaw.Cfr.T2.«s200.201», "b/1/ii", some 4⟩], quote := "award must be reduced by the" },
+        { kind := .right, who := "recipient or subrecipient", what := "retain any unexpended funds", cond := ["required activities were completed"], quote := "is entitled to any unexpended funds" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.201», "b/5", some 9⟩, rules := [{ kind := .permission, who := "Federal agency or pass-through entity", what := "establish periodic reports for fixed amount awards", quote := "Periodic reports may be established" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.201», "b/6", some 10⟩, rules := [{ kind := .effect, who := "recipient or subrecipient", what := "prior approval requirements apply to fixed awards", refs := [⟨UsLaw.Cfr.T2.«s200.308», "f", some 5⟩, ⟨UsLaw.Cfr.T2.«s200.333», "", none⟩], quote := "Prior approval requirements that apply to" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def all : List Coverage := [c_s180_875, c_s180_880, c_s180_885, c_s180_900, c_s180_905, c_s180_910, c_s180_915, c_s180_920, c_s180_925, c_s180_930, c_s180_935, c_s180_940, c_s180_945, c_s180_950, c_s180_955, c_s180_960, c_s180_965, c_s180_970, c_s180_975, c_s180_980, c_s180_985, c_s180_990, c_s180_995, c_s1800_1, c_s1800_10, c_s1800_2, c_s1800_210, c_s1800_211, c_s1800_3, c_s1800_306, c_s1800_312, c_s1800_315, c_s1800_4, c_s1800_5, c_s182_10, c_s182_100, c_s182_105, c_s182_110, c_s182_115, c_s182_120, c_s182_125, c_s182_15, c_s182_20, c_s182_200, c_s182_205, c_s182_210, c_s182_215, c_s182_220, c_s182_225, c_s182_230, c_s182_25, c_s182_30, c_s182_300, c_s182_40, c_s182_400, c_s182_5, c_s182_500, c_s182_505, c_s182_510, c_s182_515, c_s182_605, c_s182_610, c_s182_615, c_s182_620, c_s182_625, c_s182_630, c_s182_635, c_s182_640, c_s182_645, c_s182_650, c_s182_655, c_s182_660, c_s182_665, c_s182_670, c_s183_10, c_s183_15, c_s183_20, c_s183_25, c_s183_30, c_s183_35, c_s183_5, c_s184_1, c_s184_2, c_s184_3, c_s184_4, c_s184_5, c_s184_6, c_s184_7, c_s184_8, c_s1880_10, c_s1880_137, c_s1880_20, c_s1880_220, c_s1880_30, c_s1880_332, c_s1880_437, c_s1882_120, c_s1882_5, c_s1882_500, c_s1882_505, c_s1882_515, c_s1900_1, c_s200_0, c_s200_1, c_s200_100, c_s200_101, c_s200_102, c_s200_103, c_s200_104, c_s200_105, c_s200_106, c_s200_107, c_s200_108, c_s200_109, c_s200_110, c_s200_111, c_s200_112, c_s200_113, c_s200_200, c_s200_201]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s1120_610, c_s1120_615, c_s1120_700, c_s1120_705, c_s1120_710, c_s1122_1, c_s1122_100, c_s1122_105, c_s1122_110, c_s1122_115, c_s1122_120, c_s1122_2, c_s1122_3, c_s1125_10, c_s1125_1010, c_s1125_137, c_s1125_20, c_s1125_220, c_s1125_30, c_s1125_332, c_s1125_40, c_s1125_425, c_s1125_437, c_s1125_930, c_s1125_937, c_s1126_1, c_s1126_2, c_s1126_3, c_s1126_4, c_s1126_5, c_s1126_6, c_s1128_1, c_s1128_100, c_s1128_105, c_s1128_2, c_s1128_200, c_s1128_205, c_s1128_210, c_s1128_215, c_s1128_220, c_s1128_3, c_s1128_300, c_s1128_305, c_s1128_310, c_s1128_315, c_s1128_320, c_s1128_325, c_s1128_4, c_s1128_400, c_s1128_405, c_s1128_410, c_s1128_415, c_s1128_420, c_s1128_425, c_s1128_430, c_s782_500, c_s782_505, c_s782_605, c_s801_10, c_s801_1010, c_s801_1100, c_s801_1105, c_s801_1110, c_s801_1111, c_s801_1112, c_s801_1113, c_s801_137, c_s801_20, c_s801_220, c_s801_30, c_s801_332, c_s801_437, c_s801_930, c_s801_995, c_s802_101, c_s901_10, c_s901_1010, c_s901_137, c_s901_20, c_s901_220, c_s901_30, c_s901_332, c_s901_437, c_s901_930, c_s901_950, c_s902_10, c_s902_20, c_s902_225, c_s902_30].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s902_300, c_s902_400, c_s902_500, c_s902_505, c_s902_605, c_s902_645, c_s910_120, c_s910_122, c_s910_124, c_s910_126, c_s910_127, c_s910_128, c_s910_130, c_s910_132, c_s910_133, c_s910_200, c_s910_210, c_s910_230, c_s910_240, c_s910_250, c_s910_260, c_s910_270, c_s910_350, c_s910_352, c_s910_354, c_s910_356, c_s910_358, c_s910_360, c_s910_362, c_s910_364, c_s910_366].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s180_875, c_s180_880, c_s180_885, c_s180_900, c_s180_905, c_s180_910, c_s180_915, c_s180_920, c_s180_925, c_s180_930, c_s180_935, c_s180_940, c_s180_945, c_s180_950, c_s180_955, c_s180_960, c_s180_965, c_s180_970, c_s180_975, c_s180_980, c_s180_985, c_s180_990, c_s180_995, c_s1800_1, c_s1800_10, c_s1800_2, c_s1800_210, c_s1800_211, c_s1800_3, c_s1800_306, c_s1800_312, c_s1800_315, c_s1800_4, c_s1800_5, c_s182_10, c_s182_100, c_s182_105, c_s182_110, c_s182_115, c_s182_120, c_s182_125, c_s182_15, c_s182_20, c_s182_200, c_s182_205, c_s182_210, c_s182_215, c_s182_220, c_s182_225, c_s182_230, c_s182_25, c_s182_30, c_s182_300, c_s182_40, c_s182_400, c_s182_5, c_s182_500, c_s182_505, c_s182_510, c_s182_515, c_s182_605, c_s182_610, c_s182_615, c_s182_620, c_s182_625, c_s182_630, c_s182_635, c_s182_640, c_s182_645, c_s182_650, c_s182_655, c_s182_660, c_s182_665, c_s182_670, c_s183_10, c_s183_15, c_s183_20, c_s183_25, c_s183_30, c_s183_35, c_s183_5, c_s184_1, c_s184_2, c_s184_3, c_s184_4, c_s184_5, c_s184_6, c_s184_7, c_s184_8, c_s1880_10, c_s1880_137, c_s1880_20, c_s1880_220].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s1880_30, c_s1880_332, c_s1880_437, c_s1882_120, c_s1882_5, c_s1882_500, c_s1882_505, c_s1882_515, c_s1900_1, c_s200_0, c_s200_1, c_s200_100, c_s200_101, c_s200_102, c_s200_103, c_s200_104, c_s200_105, c_s200_106, c_s200_107, c_s200_108, c_s200_109, c_s200_110, c_s200_111, c_s200_112, c_s200_113, c_s200_200, c_s200_201].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T2.N6

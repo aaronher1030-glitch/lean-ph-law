@@ -3,8 +3,9 @@ import UsLaw.Usc.T19.S0
 import UsLaw.Usc.T19.S1
 import UsLaw.Usc.T19.S2
 import UsLaw.Usc.T19.S3
+import UsLaw.Usc.T19.S4
+import UsLaw.Usc.T2.S0
 import UsLaw.Usc.T2.S1
-import UsLaw.Usc.T2.S3
 
 namespace UsLaw.Faults.Usc.Typo.F18
 open UsLaw

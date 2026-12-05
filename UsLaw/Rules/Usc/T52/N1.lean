@@ -1,8 +1,7 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Usc.T26.S6
-import UsLaw.Usc.T29.S0
-import UsLaw.Usc.T36.S0
-import UsLaw.Usc.T42.S21
+import UsLaw.Usc.T29.S3
+import UsLaw.Usc.T36.S3
+import UsLaw.Usc.T42.S1
 import UsLaw.Usc.T44.S0
 import UsLaw.Usc.T52.S0
 
@@ -343,7 +342,7 @@ noncomputable def c_s30102 : Coverage :=
         { kind := .prohibition, who := "political committee", what := "make disbursements except by check on designated depository accounts", exc := ["petty cash disbursements under paragraph (2)"], refs := [⟨UsLaw.Usc.T52.«s30102», "h/2", some 30⟩], quote := "No disbursements may be made (other than" }] },
       { loc := ⟨UsLaw.Usc.T52.«s30102», "h/2", some 30⟩, rules := [{ kind := .permission, who := "political committee", what := "maintain petty cash fund for disbursements up to $100", amt := "<= $100", quote := "A political committee may maintain a petty" },
         { kind := .duty, who := "political committee", what := "maintain record of petty cash disbursements", refs := [⟨UsLaw.Usc.T52.«s30102», "c/5", some 12⟩], quote := "A record of all petty cash disbursements" }] },
-      { loc := ⟨UsLaw.Usc.T52.«s30102», "i", some 31⟩, rules := [{ kind := .effect, who := "political committee records and reports", what := "deemed in compliance when best efforts shown by treasurer", refs := [⟨UsLaw.Usc.T26.«stH», "ch95", some 0⟩, ⟨UsLaw.Usc.T26.«stH», "ch96", some 1⟩], quote := "any report or any records of such" }] }],
+      { loc := ⟨UsLaw.Usc.T52.«s30102», "i", some 31⟩, rules := [{ kind := .effect, who := "political committee records and reports", what := "deemed in compliance when best efforts shown by treasurer", quote := "any report or any records of such" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31] }
 
 noncomputable def c_s30103 : Coverage :=
@@ -704,7 +703,7 @@ noncomputable def c_s30109 : Coverage :=
       { loc := ⟨UsLaw.Usc.T52.«s30109», "a/12/B", some 40⟩, rules := [{ kind := .penalty, who := "violator", what := "fine not more than $2,000", amt := "<= $2,000", refs := [⟨UsLaw.Usc.T52.«s30109», "a/12/A", some 39⟩], quote := "shall be fined not more than" },
         { kind := .penalty, who := "knowing and willful violator", what := "fine not more than $5,000", amt := "<= $5,000", refs := [⟨UsLaw.Usc.T52.«s30109», "a/12/A", some 39⟩], quote := "knowingly and willfully violates the provisions" }] },
       { loc := ⟨UsLaw.Usc.T52.«s30109», "b", some 41⟩, rules := [{ kind := .duty, who := "Commission", what := "notify person failing to file required pre-election report", quote := "Commission shall notify the person of" },
-        { kind := .duty, who := "Commission", what := "publish name and unfiled reports before election", cond := ["no satisfactory response within 4 business days"], quote := "Commission shall, pursuant to [ref], publish" }] },
+        { kind := .duty, who := "Commission", what := "publish name and unfiled reports before election", cond := ["no satisfactory response within 4 business days"], quote := "Commission shall, pursuant to section 30111(a)(7) of this title, publish" }] },
       { loc := ⟨UsLaw.Usc.T52.«s30109», "c", some 42⟩, rules := [{ kind := .duty, who := "Attorney General", what := "report to Commission on action on referred violation", when := "within 60 days, then every 30", quote := "Attorney General shall report to the" }] },
       { loc := ⟨UsLaw.Usc.T52.«s30109», "d", some 43⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T52.«s30109», "d/1/A", some 45⟩, rules := [] },
@@ -1161,7 +1160,7 @@ noncomputable def c_s30126 : Coverage :=
 noncomputable def c_s30141 : Coverage :=
   { sec := UsLaw.Usc.T52.«s30141»,
     items := [
-      { loc := ⟨UsLaw.Usc.T52.«s30141», "", none⟩, rules := [{ kind := .duty, who := "Secretary of Transportation, FCC, and STB", what := "each maintain regulations on unsecured credit to Federal candidates", quote := "shall each maintain, its own regulations with" }] }],
+      { loc := ⟨UsLaw.Usc.T52.«s30141», "", none⟩, rules := [{ kind := .duty, who := "Secretary of Transportation, FCC, and STB", what := "each maintain regulations on unsecured credit to Federal candidates", quote := "its own regulations with" }] }],
     worded := [none] }
 
 noncomputable def c_s30142 : Coverage :=

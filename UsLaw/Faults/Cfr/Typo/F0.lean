@@ -1,17 +1,9 @@
 import UsLaw.Kernel.Fault
 import UsLaw.Cfr.T1.S0
+import UsLaw.Cfr.T10.A0
 import UsLaw.Cfr.T10.S0
 import UsLaw.Cfr.T10.S1
-import UsLaw.Cfr.T10.S10
-import UsLaw.Cfr.T10.S11
-import UsLaw.Cfr.T10.S12
-import UsLaw.Cfr.T10.S15
-import UsLaw.Cfr.T10.S16
-import UsLaw.Cfr.T10.S17
 import UsLaw.Cfr.T10.S2
-import UsLaw.Cfr.T10.S4
-import UsLaw.Cfr.T10.S8
-import UsLaw.Cfr.T10.S9
 
 namespace UsLaw.Faults.Cfr.Typo.F0
 open UsLaw
@@ -112,8 +104,8 @@ noncomputable def f_f3b81650b834 : Fault := { id := "f3b81650b834", kind := .typ
 noncomputable def f_b2401e658044 : Fault := { id := "b2401e658044", kind := .typo, site := ⟨UsLaw.Cfr.T10.«s1004.9», "a/6/iv/C", some 15⟩, words := "this of this section", evidence := .reading "this of this section" "Doubled words 'of this of this' appear in the text.", note := "Doubled words 'of this of this' appear in the text." }
 /-- /us/cfr/t10/s1005.6/c: Erroneously refers to 'the Administrator' where the rest of the section consistently refers to 'the Secretary'. -/
 noncomputable def f_e3ccd9a6243c : Fault := { id := "e3ccd9a6243c", kind := .typo, site := ⟨UsLaw.Cfr.T10.«s1005.6», "c", some 2⟩, words := "notify the Administrator of changes", evidence := .reading "notify the Administrator of changes" "Erroneously refers to 'the Administrator' where the rest of the section consistently refers to 'the Secretary'.", note := "Erroneously refers to 'the Administrator' where the rest of the section consistently refers to 'the Secretary'." }
-/-- /us/cfr/t10/s1008.12/ii: The Privacy Act has no subsection (7); 5 U.S.C. 552a(k) lists subsection (f). -/
-noncomputable def f_911a77bccbc8 : Fault := { id := "911a77bccbc8", kind := .typo, site := ⟨UsLaw.Cfr.T10.«s1008.12», "ii", some 4⟩, words := "(H) and (I), and (7) of the Act.", evidence := .reading "(H) and (I), and (7) of the Act." "The Privacy Act has no subsection (7); 5 U.S.C. 552a(k) lists subsection (f).", note := "The Privacy Act has no subsection (7); 5 U.S.C. 552a(k) lists subsection (f)." }
+/-- /us/cfr/t10/s1008.12/a/2/ii: The Privacy Act has no subsection (7); 5 U.S.C. 552a(k) lists subsection (f). -/
+noncomputable def f_911a77bccbc8 : Fault := { id := "911a77bccbc8", kind := .typo, site := ⟨UsLaw.Cfr.T10.«s1008.12», "a/2/ii", some 7⟩, words := "(H) and (I), and (7) of the Act.", evidence := .reading "(H) and (I), and (7) of the Act." "The Privacy Act has no subsection (7); 5 U.S.C. 552a(k) lists subsection (f).", note := "The Privacy Act has no subsection (7); 5 U.S.C. 552a(k) lists subsection (f)." }
 /-- /us/cfr/t10/s1008.14: Clear typos: 'quilty' for 'guilty' and 'misdeamenaor' for 'misdemeanor'. -/
 noncomputable def f_fceb86de444d : Fault := { id := "fceb86de444d", kind := .typo, site := ⟨UsLaw.Cfr.T10.«s1008.14», "", none⟩, words := "shall be quilty of a misdeamenaor", evidence := .reading "shall be quilty of a misdeamenaor" "Clear typos: 'quilty' for 'guilty' and 'misdeamenaor' for 'misdemeanor'.", note := "Clear typos: 'quilty' for 'guilty' and 'misdeamenaor' for 'misdemeanor'." }
 /-- /us/cfr/t10/s1008.15/d/2: Typo writing 'adverse effort' instead of 'adverse effect', contradicting paragraphs (d) and (d)(3). -/

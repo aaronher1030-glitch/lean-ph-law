@@ -1,14 +1,13 @@
 import UsLaw.Kernel.Fault
 import UsLaw.Cfr.T43.S17
+import UsLaw.Cfr.T43.S18
 import UsLaw.Cfr.T44.S0
 import UsLaw.Cfr.T44.S1
 import UsLaw.Cfr.T44.S2
+import UsLaw.Cfr.T44.S3
+import UsLaw.Cfr.T45.A0
 import UsLaw.Cfr.T45.S0
 import UsLaw.Cfr.T45.S1
-import UsLaw.Cfr.T45.S11
-import UsLaw.Cfr.T45.S12
-import UsLaw.Cfr.T45.S2
-import UsLaw.Cfr.T45.S3
 
 namespace UsLaw.Faults.Cfr.Typo.F88
 open UsLaw
@@ -71,14 +70,14 @@ noncomputable def f_666c96636c00 : Fault := { id := "666c96636c00", kind := .typ
 noncomputable def f_4de3a4e0de23 : Fault := { id := "4de3a4e0de23", kind := .typo, site := ⟨UsLaw.Cfr.T44.«s206.349», "", none⟩, words := "coastal barriers along with Atlantic and", evidence := .reading "coastal barriers along with Atlantic and" "Typo 'along with' instead of 'along the'.", note := "Typo 'along with' instead of 'along the'." }
 /-- /us/cfr/t44/s206.361/e: Number disagreement between singular article "an" and plural noun "extensions". -/
 noncomputable def f_c7a34e943546 : Fault := { id := "c7a34e943546", kind := .typo, site := ⟨UsLaw.Cfr.T44.«s206.361», "e", some 4⟩, words := "requests for an extensions of loans", evidence := .reading "requests for an extensions of loans" "Number disagreement between singular article \"an\" and plural noun \"extensions\".", note := "Number disagreement between singular article \"an\" and plural noun \"extensions\"." }
-/-- /us/cfr/t44/s206.363/ii: Clauses (iv) and (vi) in the same list are verbatim duplicates. -/
-noncomputable def f_ad6ea73a96d4 : Fault := { id := "ad6ea73a96d4", kind := .typo, site := ⟨UsLaw.Cfr.T44.«s206.363», "ii", some 7⟩, words := "Ability to obtain financial assistance or needed revenue from State and other Federal agencies for direct program expenditures", evidence := .reading "Ability to obtain financial assistance or needed revenue from State and other Federal agencies for direct program expenditures" "Clauses (iv) and (vi) in the same list are verbatim duplicates.", note := "Clauses (iv) and (vi) in the same list are verbatim duplicates." }
+/-- /us/cfr/t44/s206.363/b/3/ii: Clauses (iv) and (vi) in the same list are verbatim duplicates. -/
+noncomputable def f_ad6ea73a96d4 : Fault := { id := "ad6ea73a96d4", kind := .typo, site := ⟨UsLaw.Cfr.T44.«s206.363», "b/3/ii", some 10⟩, words := "Ability to obtain financial assistance or needed revenue from State and other Federal agencies for direct program expenditures", evidence := .reading "Ability to obtain financial assistance or needed revenue from State and other Federal agencies for direct program expenditures" "Clauses (iv) and (vi) in the same list are verbatim duplicates.", note := "Clauses (iv) and (vi) in the same list are verbatim duplicates." }
 /-- /us/cfr/t44/s206.377/c/3: 'if was it was not' contains an extraneous, duplicated 'was'. -/
 noncomputable def f_718e2e2ca7c8 : Fault := { id := "718e2e2ca7c8", kind := .typo, site := ⟨UsLaw.Cfr.T44.«s206.377», "c/3", some 11⟩, words := "if was it was not", evidence := .reading "if was it was not" "'if was it was not' contains an extraneous, duplicated 'was'.", note := "'if was it was not' contains an extraneous, duplicated 'was'." }
 /-- /us/cfr/t44/s206.437/b/1: Missing relative pronoun 'that' or 'which' before 'will have responsibility'. -/
 noncomputable def f_f5a89951193b : Fault := { id := "f5a89951193b", kind := .typo, site := ⟨UsLaw.Cfr.T44.«s206.437», "b/1", some 2⟩, words := "State agency will have responsibility", evidence := .reading "State agency will have responsibility" "Missing relative pronoun 'that' or 'which' before 'will have responsibility'.", note := "Missing relative pronoun 'that' or 'which' before 'will have responsibility'." }
-/-- /us/cfr/t44/s208.12/ii: Typographical period inside the word 'Tabl.e'. -/
-noncomputable def f_1d14a0069a13 : Fault := { id := "1d14a0069a13", kind := .typo, site := ⟨UsLaw.Cfr.T44.«s208.12», "ii", some 13⟩, words := "§ 208.32, Maximum Pay Rate Tabl.e", evidence := .reading "§ 208.32, Maximum Pay Rate Tabl.e" "Typographical period inside the word 'Tabl.e'.", note := "Typographical period inside the word 'Tabl.e'." }
+/-- /us/cfr/t44/s208.12/d/4/ii: Typographical period inside the word 'Tabl.e'. -/
+noncomputable def f_1d14a0069a13 : Fault := { id := "1d14a0069a13", kind := .typo, site := ⟨UsLaw.Cfr.T44.«s208.12», "d/4/ii", some 18⟩, words := "§ 208.32, Maximum Pay Rate Tabl.e", evidence := .reading "§ 208.32, Maximum Pay Rate Tabl.e" "Typographical period inside the word 'Tabl.e'.", note := "Typographical period inside the word 'Tabl.e'." }
 /-- /us/cfr/t44/s209.10/b: The text contains clear typos: 'grounds or race' instead of 'grounds of race', and a missing comma between 'religion' and 'nationality'. -/
 noncomputable def f_8acb235471f2 : Fault := { id := "8acb235471f2", kind := .typo, site := ⟨UsLaw.Cfr.T44.«s209.10», "b", some 1⟩, words := "grounds or race, color, religion nationality, sex", evidence := .reading "grounds or race, color, religion nationality, sex" "The text contains clear typos: 'grounds or race' instead of 'grounds of race', and a missing comma between 'religion' and 'nationality'.", note := "The text contains clear typos: 'grounds or race' instead of 'grounds of race', and a missing comma between 'religion' and 'nationality'." }
 /-- /us/cfr/t44/s295.1: The preposition 'for' is missing between 'claims' and 'injuries'. -/

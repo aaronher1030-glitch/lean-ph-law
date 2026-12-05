@@ -3,29 +3,33 @@ import UsLaw.Cfr.T13.S1
 import UsLaw.Cfr.T13.S2
 import UsLaw.Cfr.T13.S3
 import UsLaw.Cfr.T13.S4
-import UsLaw.Cfr.T2.S0
-import UsLaw.Cfr.T2.S1
-import UsLaw.Cfr.T2.S4
-import UsLaw.Cfr.T38.S1
+import UsLaw.Cfr.T2.S2
+import UsLaw.Cfr.T2.S3
+import UsLaw.Cfr.T38.S6
 import UsLaw.Cfr.T41.S3
-import UsLaw.Cfr.T48.S0
-import UsLaw.Usc.T15.S2
+import UsLaw.Cfr.T48.S8
+import UsLaw.Usc.T15.S6
 import UsLaw.Usc.T18.S0
-import UsLaw.Usc.T18.S1
-import UsLaw.Usc.T18.S4
-import UsLaw.Usc.T26.S1
-import UsLaw.Usc.T26.S4
+import UsLaw.Usc.T18.S2
+import UsLaw.Usc.T18.S3
+import UsLaw.Usc.T26.S3
 import UsLaw.Usc.T31.S0
 import UsLaw.Usc.T31.S1
 import UsLaw.Usc.T38.S0
 import UsLaw.Usc.T38.S3
 import UsLaw.Usc.T41.S0
-import UsLaw.Usc.T42.S15
+import UsLaw.Usc.T42.S25
 import UsLaw.Usc.T48.S1
 import UsLaw.Usc.T48.S2
 
 namespace UsLaw.Rules.Cfr.T13.N9
 open UsLaw
+
+noncomputable def c_s127_352 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s127.352»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s127.352», "", none⟩, rules := [{ kind := .procedure, who := "SBA", what := "periodically hold open solicitations", quote := "SBA will periodically hold open solicitations." }] }],
+    worded := [none] }
 
 noncomputable def c_s127_353 : Coverage :=
   { sec := UsLaw.Cfr.T13.«s127.353»,
@@ -471,14 +475,14 @@ noncomputable def c_s128_202 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T13.«s128.202», "g/2", some 11⟩, rules := [{ kind := .right, who := "qualifying veterans", what := "receive 100 percent of value of owned shares upon sale", quote := "100 percent of the value of" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s128.202», "g/3", some 12⟩, rules := [{ kind := .right, who := "qualifying veterans", what := "receive at least 51 percent retained earnings and 100 percent value upon dissolution", quote := "At least 51 percent of the" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s128.202», "h", some 13⟩, rules := [{ kind := .effect, who := "SBA", what := "determine ownership without regard to community property laws", quote := "determined without regard to community property" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s128.202», "h/i/1", some 15⟩, rules := [{ kind := .effect, who := "small business concern", what := "continue to qualify as SDVOSB-owned and controlled during specified period", cond := ["surviving spouse acquires deceased veteran's ownership and conditions met"], refs := [⟨UsLaw.Cfr.T13.«s128.202», "i", some 16⟩, ⟨UsLaw.Cfr.T13.«s128.202», "ii", some 17⟩, ⟨UsLaw.Usc.T38.«s101», "16", some 28⟩], quote := "will continue to qualify as a" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s128.202», "i", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s128.202», "ii", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s128.202», "ii/i", some 18⟩, rules := [{ kind := .effect, who := "period for surviving spouse", what := "ends on date surviving spouse remarries", quote := "date on which the surviving spouse" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s128.202», "ii/ii", some 19⟩, rules := [{ kind := .effect, who := "period for surviving spouse", what := "ends on date surviving spouse relinquishes ownership interest", quote := "date on which the surviving spouse" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s128.202», "ii/iii", some 20⟩, rules := [{ kind := .effect, who := "period for surviving spouse", what := "ends 10 years after death for 100 percent disability or service-connected death", amt := "10 years", quote := "10 years after the date of" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s128.202», "ii/iv", some 21⟩, rules := [{ kind := .effect, who := "period for surviving spouse", what := "ends 3 years after death for disability rated under 100 percent", amt := "3 years", quote := "3 years after the date of" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
+      { loc := ⟨UsLaw.Cfr.T13.«s128.202», "i/1", some 15⟩, rules := [{ kind := .effect, who := "small business concern", what := "continue to qualify as SDVOSB-owned and controlled during specified period", cond := ["surviving spouse acquires deceased veteran's ownership and conditions met"], refs := [⟨UsLaw.Cfr.T13.«s128.202», "i/1/i", some 16⟩, ⟨UsLaw.Cfr.T13.«s128.202», "i/1/ii", some 17⟩, ⟨UsLaw.Usc.T38.«s101», "16", some 28⟩], quote := "will continue to qualify as a" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s128.202», "i/1/i", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s128.202», "i/1/ii", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s128.202», "i/2/i", some 20⟩, rules := [{ kind := .effect, who := "period for surviving spouse", what := "ends on date surviving spouse remarries", quote := "date on which the surviving spouse" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s128.202», "i/2/ii", some 21⟩, rules := [{ kind := .effect, who := "period for surviving spouse", what := "ends on date surviving spouse relinquishes ownership interest", quote := "date on which the surviving spouse" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s128.202», "i/2/iii", some 22⟩, rules := [{ kind := .effect, who := "period for surviving spouse", what := "ends 10 years after death for 100 percent disability or service-connected death", amt := "10 years", quote := "10 years after the date of" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s128.202», "i/2/iv", some 23⟩, rules := [{ kind := .effect, who := "period for surviving spouse", what := "ends 3 years after death for disability rated under 100 percent", amt := "3 years", quote := "3 years after the date of" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17, some 20, some 21, some 22, some 23] }
 
 noncomputable def c_s128_203 : Coverage :=
   { sec := UsLaw.Cfr.T13.«s128.203»,
@@ -507,16 +511,16 @@ noncomputable def c_s128_203 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T13.«s128.203», "h/4", some 21⟩, rules := [{ kind := .prohibition, who := "non-qualifying veteran", what := "provide critical support or license significantly influencing business decisions", quote := "Provide critical financial or bonding support" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s128.203», "h/5", some 22⟩, rules := [{ kind := .prohibition, who := "non-qualifying veteran", what := "be former employer or principal of former employer of qualifying veteran", exc := ["concern demonstrates relationship gives no control and benefits concern"], quote := "Be a former employer, or a" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s128.203», "h/6", some 23⟩, rules := [{ kind := .prohibition, who := "non-qualifying veteran", what := "receive compensation exceeding highest officer's compensation", exc := ["commercially reasonable or veteran elected lower compensation"], quote := "Receive compensation from the concern in" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s128.203», "j", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s128.203», "j/1", some 26⟩, rules := [{ kind := .exemption, who := "qualifying veteran", what := "lack of unilateral power over adding equity stakeholder does not negate control", quote := "Adding a new equity stakeholder or" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s128.203», "j/2", some 27⟩, rules := [{ kind := .exemption, who := "qualifying veteran", what := "lack of unilateral power over company dissolution does not negate control", quote := "Dissolution of the company;" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s128.203», "j/3", some 28⟩, rules := [{ kind := .exemption, who := "qualifying veteran", what := "lack of unilateral power over sale of company or assets does not negate control", quote := "Sale of the company or all" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s128.203», "j/4", some 29⟩, rules := [{ kind := .exemption, who := "qualifying veteran", what := "lack of unilateral power over merger does not negate control", quote := "The merger of the company;" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s128.203», "j/5", some 30⟩, rules := [{ kind := .exemption, who := "qualifying veteran", what := "lack of unilateral power over bankruptcy does not negate control", quote := "Company declaring bankruptcy;" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s128.203», "j/6", some 31⟩, rules := [{ kind := .exemption, who := "qualifying veteran", what := "lack of unilateral power over amending governance documents does not negate control", refs := [⟨UsLaw.Cfr.T13.«s128.203», "j/1", some 26⟩, ⟨UsLaw.Cfr.T13.«s128.203», "j/2", some 27⟩, ⟨UsLaw.Cfr.T13.«s128.203», "j/3", some 28⟩, ⟨UsLaw.Cfr.T13.«s128.203», "j/4", some 29⟩, ⟨UsLaw.Cfr.T13.«s128.203», "j/5", some 30⟩], quote := "Amendment of the company's corporate" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s128.203», "j/7", some 32⟩, rules := [{ kind := .exemption, who := "qualifying veteran", what := "lack of unilateral power over minority-protecting extraordinary action does not negate control", quote := "Any other extraordinary action that is" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s128.203», "k", some 33⟩, rules := [{ kind := .permission, who := "concern", what := "designate individuals to control concern during qualifying veteran's active duty", cond := ["veteran is reserve component member called to active duty"], quote := "may elect to designate in writing" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33] }
+      { loc := ⟨UsLaw.Cfr.T13.«s128.203», "j", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s128.203», "j/1", some 29⟩, rules := [{ kind := .exemption, who := "qualifying veteran", what := "lack of unilateral power over adding equity stakeholder does not negate control", quote := "Adding a new equity stakeholder or" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s128.203», "j/2", some 30⟩, rules := [{ kind := .exemption, who := "qualifying veteran", what := "lack of unilateral power over company dissolution does not negate control", quote := "Dissolution of the company;" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s128.203», "j/3", some 31⟩, rules := [{ kind := .exemption, who := "qualifying veteran", what := "lack of unilateral power over sale of company or assets does not negate control", quote := "Sale of the company or all" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s128.203», "j/4", some 32⟩, rules := [{ kind := .exemption, who := "qualifying veteran", what := "lack of unilateral power over merger does not negate control", quote := "The merger of the company;" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s128.203», "j/5", some 33⟩, rules := [{ kind := .exemption, who := "qualifying veteran", what := "lack of unilateral power over bankruptcy does not negate control", quote := "Company declaring bankruptcy;" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s128.203», "j/6", some 34⟩, rules := [{ kind := .exemption, who := "qualifying veteran", what := "lack of unilateral power over amending governance documents does not negate control", refs := [⟨UsLaw.Cfr.T13.«s128.203», "j/1", some 29⟩, ⟨UsLaw.Cfr.T13.«s128.203», "j/2", some 30⟩, ⟨UsLaw.Cfr.T13.«s128.203», "j/3", some 31⟩, ⟨UsLaw.Cfr.T13.«s128.203», "j/4", some 32⟩, ⟨UsLaw.Cfr.T13.«s128.203», "j/5", some 33⟩], quote := "Amendment of the company's corporate" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s128.203», "j/7", some 35⟩, rules := [{ kind := .exemption, who := "qualifying veteran", what := "lack of unilateral power over minority-protecting extraordinary action does not negate control", quote := "Any other extraordinary action that is" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s128.203», "k", some 36⟩, rules := [{ kind := .permission, who := "concern", what := "designate individuals to control concern during qualifying veteran's active duty", cond := ["veteran is reserve component member called to active duty"], quote := "may elect to designate in writing" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36] }
 
 noncomputable def c_s128_204 : Coverage :=
   { sec := UsLaw.Cfr.T13.«s128.204»,
@@ -679,19 +683,19 @@ noncomputable def c_s128_401 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T13.«s128.401», "b", some 1⟩, rules := [{ kind := .permission, who := "joint venture", what := "submit offer for VOSB or SDVOSB contract", cond := ["joint venture meets requirements in § 128.402"], refs := [⟨UsLaw.Cfr.T13.«s128.402», "", none⟩], quote := "A joint venture may submit an offer" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s128.401», "c", some 2⟩, rules := [{ kind := .permission, who := "certified VOSB or SDVOSB", what := "submit offer on contract for supplies", cond := ["meets requirements of non-manufacturer rule"], refs := [⟨UsLaw.Cfr.T13.«s121.406», "b/1", some 4⟩], quote := "non-manufacturer may submit an offer" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s128.401», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s128.401», "d/i", some 4⟩, rules := [{ kind := .procedure, who := "SBA", what := "determine eligibility as of initial offer date", exc := ["firm required to recertify"], refs := [⟨UsLaw.Cfr.T13.«s125.12», "", none⟩], quote := "SBA determines a VOSB or SDVOSB's eligibility" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s128.401», "d/i/A", some 5⟩, rules := [{ kind := .effect, who := "business concern", what := "treated as VOSB or SDVOSB for goaling", exc := ["contracting officer requests recertification or sets aside"], quote := "is a VOSB or SDVOSB for goaling purposes" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s128.401», "d/i/B", some 6⟩, rules := [{ kind := .effect, who := "business concern", what := "treated as VOSB or SDVOSB for each order", exc := ["contracting officer requests recertification"], quote := "is a VOSB or SDVOSB for each order" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s128.401», "d/ii", some 7⟩, rules := [{ kind := .procedure, who := "SBA", what := "determine status at initial offer for order", cond := ["contracting officer requests new certification"], quote := "SBA will determine VOSB or SDVOSB status" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s128.401», "d/iii", some 8⟩, rules := [{ kind := .procedure, who := "SBA", what := "determine size as of initial offer date", quote := "size will be determined as of the date" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s128.401», "e", some 9⟩, rules := [{ kind := .duty, who := "prime contractor", what := "comply with recertification requirements regarding certified SDVOSB status", refs := [⟨UsLaw.Cfr.T13.«s125.12», "", none⟩], quote := "must comply with the recertification requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s128.401», "f", some 10⟩, rules := [{ kind := .duty, who := "business concern", what := "meet applicable limitations on subcontracting requirements", refs := [⟨UsLaw.Cfr.T13.«s125.6», "", none⟩], quote := "must meet the applicable limitations on subcontracting" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s128.401», "g", some 11⟩, rules := [{ kind := .effect, who := "prime contractor", what := "ineligible for award of VOSB/SDVOSB contract", cond := ["unduly reliant on non-certified subcontractor"], quote := "prime contractor is not eligible for award" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s128.401», "g/1", some 12⟩, rules := [{ kind := .other, who := "party", what := "issue may be grounds for status or size protest", refs := [⟨UsLaw.Cfr.T13.«s134.1003», "c", some 2⟩, ⟨UsLaw.Cfr.T13.«s121.103», "h/2", some 63⟩], quote := "may be grounds for a VOSB or SDVOSB status" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s128.401», "g/2", some 13⟩, rules := [{ kind := .effect, who := "prime VOSB or SDVOSB contractor", what := "deemed performing primary requirements and not unduly reliant", cond := ["demonstrates compliance with limitations on subcontracting"], refs := [⟨UsLaw.Cfr.T13.«s125.6», "", none⟩], quote := "SBA will find that a prime VOSB or SDVOSB" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s128.401», "g/3", some 14⟩, rules := [{ kind := .definition, who := "primary and vital requirements of the contract", what := "management, supervision and oversight of general construction project", scope := "general construction contract", quote := "primary and vital requirements of the contract are" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s128.401», "h", some 15⟩, rules := [{ kind := .duty, who := "concern", what := "be certified VOSB or SDVOSB as of initial bid date", when := "phase one initial bid", scope := "architect-engineering, design-build, two-step bidding", quote := "must be certified as a VOSB or SDVOSB" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+      { loc := ⟨UsLaw.Cfr.T13.«s128.401», "d/1/i", some 5⟩, rules := [{ kind := .procedure, who := "SBA", what := "determine eligibility as of initial offer date", exc := ["firm required to recertify"], refs := [⟨UsLaw.Cfr.T13.«s125.12», "", none⟩], quote := "SBA determines a VOSB or SDVOSB's eligibility" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s128.401», "d/1/i/A", some 6⟩, rules := [{ kind := .effect, who := "business concern", what := "treated as VOSB or SDVOSB for goaling", exc := ["contracting officer requests recertification or sets aside"], quote := "is a VOSB or SDVOSB for goaling purposes" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s128.401», "d/1/i/B", some 7⟩, rules := [{ kind := .effect, who := "business concern", what := "treated as VOSB or SDVOSB for each order", exc := ["contracting officer requests recertification"], quote := "is a VOSB or SDVOSB for each order" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s128.401», "d/1/ii", some 8⟩, rules := [{ kind := .procedure, who := "SBA", what := "determine status at initial offer for order", cond := ["contracting officer requests new certification"], quote := "SBA will determine VOSB or SDVOSB status" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s128.401», "d/1/iii", some 9⟩, rules := [{ kind := .procedure, who := "SBA", what := "determine size as of initial offer date", quote := "size will be determined as of the date" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s128.401», "e", some 14⟩, rules := [{ kind := .duty, who := "prime contractor", what := "comply with recertification requirements regarding certified SDVOSB status", refs := [⟨UsLaw.Cfr.T13.«s125.12», "", none⟩], quote := "must comply with the recertification requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s128.401», "f", some 15⟩, rules := [{ kind := .duty, who := "business concern", what := "meet applicable limitations on subcontracting requirements", refs := [⟨UsLaw.Cfr.T13.«s125.6», "", none⟩], quote := "must meet the applicable limitations on subcontracting" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s128.401», "g", some 16⟩, rules := [{ kind := .effect, who := "prime contractor", what := "ineligible for award of VOSB/SDVOSB contract", cond := ["unduly reliant on non-certified subcontractor"], quote := "prime contractor is not eligible for award" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s128.401», "g/1", some 17⟩, rules := [{ kind := .other, who := "party", what := "issue may be grounds for status or size protest", refs := [⟨UsLaw.Cfr.T13.«s134.1003», "c", some 2⟩, ⟨UsLaw.Cfr.T13.«s121.103», "h/2", some 63⟩], quote := "may be grounds for a VOSB or SDVOSB status" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s128.401», "g/2", some 18⟩, rules := [{ kind := .effect, who := "prime VOSB or SDVOSB contractor", what := "deemed performing primary requirements and not unduly reliant", cond := ["demonstrates compliance with limitations on subcontracting"], refs := [⟨UsLaw.Cfr.T13.«s125.6», "", none⟩], quote := "SBA will find that a prime VOSB or SDVOSB" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s128.401», "g/3", some 19⟩, rules := [{ kind := .definition, who := "primary and vital requirements of the contract", what := "management, supervision and oversight of general construction project", scope := "general construction contract", quote := "primary and vital requirements of the contract are" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s128.401», "h", some 20⟩, rules := [{ kind := .duty, who := "concern", what := "be certified VOSB or SDVOSB as of initial bid date", when := "phase one initial bid", scope := "architect-engineering, design-build, two-step bidding", quote := "must be certified as a VOSB or SDVOSB" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
 
 noncomputable def c_s128_402 : Coverage :=
   { sec := UsLaw.Cfr.T13.«s128.402»,
@@ -723,17 +727,17 @@ noncomputable def c_s128_402 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T13.«s128.402», "d/2/i", some 26⟩, rules := [{ kind := .duty, who := "certified VOSB or SDVOSB partner", what := "perform work that is more than administrative or ministerial", quote := "must be more than administrative or ministerial" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s128.402», "d/2/ii", some 27⟩, rules := [{ kind := .procedure, who := "SBA", what := "aggregate work done by certified partners to determine 40 percent", amt := ">= 40%", quote := "amount of work done by the partners" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s128.402», "e", some 28⟩, rules := [{ kind := .duty, who := "certified VOSB or SDVOSB partner", what := "make certifications to contracting officer under own name", when := "at time of initial offer", quote := "must make the following certifications to the" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s128.402», "e/i", some 29⟩, rules := [{ kind := .duty, who := "certified VOSB or SDVOSB partner", what := "certify it is certified VOSB or SDVOSB", quote := "It is a certified VOSB or" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s128.402», "e/ii", some 30⟩, rules := [{ kind := .duty, who := "certified VOSB or SDVOSB partner", what := "certify it and affiliates are small under NAICS code", quote := "small under the size standard corresponding to" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s128.402», "e/iii", some 31⟩, rules := [{ kind := .duty, who := "certified VOSB or SDVOSB partner", what := "certify compliance with limitations on subcontracting", refs := [⟨UsLaw.Cfr.T13.«s125.6», "", none⟩], quote := "It will comply with the applicable limitations" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s128.402», "e/iii/A", some 32⟩, rules := [{ kind := .duty, who := "joint venture partner", what := "certify entry into compliant joint venture agreement", when := "prior to identification as apparent successful offeror", refs := [⟨UsLaw.Cfr.T13.«s128.402», "c", some 7⟩], quote := "entered into a joint venture agreement that" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s128.402», "e/iii/B", some 33⟩, rules := [{ kind := .duty, who := "joint venture partner", what := "certify contract performance in compliance with agreement and limits", when := "prior to identification as apparent successful offeror", refs := [⟨UsLaw.Cfr.T13.«s128.402», "d/1", some 24⟩, ⟨UsLaw.Cfr.T13.«s128.402», "d/2", some 25⟩], quote := "parties will perform the contract in compliance" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s128.402», "ii", some 34⟩, rules := [{ kind := .duty, who := "joint venture", what := "meet agreement requirements at identification as apparent successful offeror", refs := [⟨UsLaw.Cfr.T13.«s128.402», "c", some 7⟩], quote := "meet the joint venture agreement requirements set" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s128.402», "ii/i", some 35⟩, rules := [{ kind := .duty, who := "certified VOSB or SDVOSB partner", what := "describe how meeting performance of work requirements", quote := "must describe how it is meeting or" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s128.402», "ii/i/1", some 36⟩, rules := [{ kind := .duty, who := "certified VOSB or SDVOSB partner", what := "annually submit signed performance of work report", quote := "must annually submit a report to the" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s128.402», "ii/i/2", some 37⟩, rules := [{ kind := .duty, who := "certified VOSB or SDVOSB partner", what := "submit signed completion report to contracting officer and SBA", when := "at completion of contract", refs := [⟨UsLaw.Cfr.T13.«s128.402», "c", some 7⟩], quote := "submit a report to the relevant contracting" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s128.402», "ii/i/3", some 38⟩, rules := [{ kind := .permission, who := "any person", what := "report noncompliance to SBA or Inspector General", quote := "may report that information to SBA and/or" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38] }
+      { loc := ⟨UsLaw.Cfr.T13.«s128.402», "e/1/i", some 30⟩, rules := [{ kind := .duty, who := "certified VOSB or SDVOSB partner", what := "certify it is certified VOSB or SDVOSB", quote := "It is a certified VOSB or" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s128.402», "e/1/ii", some 31⟩, rules := [{ kind := .duty, who := "certified VOSB or SDVOSB partner", what := "certify it and affiliates are small under NAICS code", quote := "small under the size standard corresponding to" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s128.402», "e/1/iii", some 32⟩, rules := [{ kind := .duty, who := "certified VOSB or SDVOSB partner", what := "certify compliance with limitations on subcontracting", refs := [⟨UsLaw.Cfr.T13.«s125.6», "", none⟩], quote := "It will comply with the applicable limitations" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s128.402», "e/2/i/A", some 35⟩, rules := [{ kind := .duty, who := "joint venture partner", what := "certify entry into compliant joint venture agreement", when := "prior to identification as apparent successful offeror", refs := [⟨UsLaw.Cfr.T13.«s128.402», "c", some 7⟩], quote := "entered into a joint venture agreement that" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s128.402», "e/2/i/B", some 36⟩, rules := [{ kind := .duty, who := "joint venture partner", what := "certify contract performance in compliance with agreement and limits", when := "prior to identification as apparent successful offeror", refs := [⟨UsLaw.Cfr.T13.«s128.402», "d/1", some 24⟩, ⟨UsLaw.Cfr.T13.«s128.402», "d/2", some 25⟩], quote := "parties will perform the contract in compliance" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s128.402», "e/2/ii", some 37⟩, rules := [{ kind := .duty, who := "joint venture", what := "meet agreement requirements at identification as apparent successful offeror", refs := [⟨UsLaw.Cfr.T13.«s128.402», "c", some 7⟩], quote := "meet the joint venture agreement requirements set" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s128.402», "i", some 41⟩, rules := [{ kind := .duty, who := "certified VOSB or SDVOSB partner", what := "describe how meeting performance of work requirements", quote := "must describe how it is meeting or" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s128.402», "i/1", some 42⟩, rules := [{ kind := .duty, who := "certified VOSB or SDVOSB partner", what := "annually submit signed performance of work report", quote := "must annually submit a report to the" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s128.402», "i/2", some 43⟩, rules := [{ kind := .duty, who := "certified VOSB or SDVOSB partner", what := "submit signed completion report to contracting officer and SBA", when := "at completion of contract", refs := [⟨UsLaw.Cfr.T13.«s128.402», "c", some 7⟩], quote := "submit a report to the relevant contracting" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s128.402», "i/3", some 44⟩, rules := [{ kind := .permission, who := "any person", what := "report noncompliance to SBA or Inspector General", quote := "may report that information to SBA and/or" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 24, some 25, some 26, some 27, some 28, some 30, some 31, some 32, some 35, some 36, some 37, some 41, some 42, some 43, some 44] }
 
 noncomputable def c_s128_403 : Coverage :=
   { sec := UsLaw.Cfr.T13.«s128.403»,
@@ -757,11 +761,11 @@ noncomputable def c_s128_404 : Coverage :=
         { kind := .effect, who := "8(a) BD, HUBZone, SDVOSB, or WOSB programs", what := "no order of precedence among programs", quote := "There is no order of precedence among" },
         { kind := .duty, who := "contracting officer", what := "document contract file with set-aside rationale and market research", quote := "contracting officer must document the contract file" },
         { kind := .duty, who := "contracting officer", what := "document contract file that offeror's SAM certifications were reviewed", quote := "contracting officer must document the contract file" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s128.404», "ii", some 2⟩, rules := [{ kind := .other, who := "SBA", what := "considers small business goals and agency needs for program choice", quote := "SBA believes that progress in fulfilling" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s128.404», "ii/1", some 3⟩, rules := [{ kind := .duty, who := "contracting officer", what := "have reasonable expectation of two responsible SDVOSB offers", cond := ["contracting officer decides on SDVOSB set-aside"], refs := [⟨UsLaw.Cfr.T13.«s128.404», "ii", some 2⟩], quote := "Have a reasonable expectation that at least" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s128.404», "ii/2", some 4⟩, rules := [{ kind := .duty, who := "contracting officer", what := "determine award can be made at fair market price", cond := ["contracting officer decides on SDVOSB set-aside"], refs := [⟨UsLaw.Cfr.T13.«s128.404», "ii", some 2⟩], quote := "Determine that the award can be made" },
+      { loc := ⟨UsLaw.Cfr.T13.«s128.404», "b/2/ii", some 5⟩, rules := [{ kind := .other, who := "SBA", what := "considers small business goals and agency needs for program choice", quote := "SBA believes that progress in fulfilling" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s128.404», "c/1", some 7⟩, rules := [{ kind := .duty, who := "contracting officer", what := "have reasonable expectation of two responsible SDVOSB offers", cond := ["contracting officer decides on SDVOSB set-aside"], refs := [⟨UsLaw.Cfr.T13.«s128.404», "b/2/ii", some 5⟩], quote := "Have a reasonable expectation that at least" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s128.404», "c/2", some 8⟩, rules := [{ kind := .duty, who := "contracting officer", what := "determine award can be made at fair market price", cond := ["contracting officer decides on SDVOSB set-aside"], refs := [⟨UsLaw.Cfr.T13.«s128.404», "b/2/ii", some 5⟩], quote := "Determine that the award can be made" },
         { kind := .prohibition, who := "procuring activity", what := "restrict SDVOSB competition to require additional certifications or preferences", quote := "procuring activity cannot restrict an SDVOSB competition" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
+    worded := [some 0, some 1, some 5, some 7, some 8] }
 
 noncomputable def c_s128_405 : Coverage :=
   { sec := UsLaw.Cfr.T13.«s128.405»,
@@ -1265,18 +1269,6 @@ noncomputable def c_s130_450 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T13.«s130.450», "h/7", some 17⟩, rules := [{ kind := .prohibition, who := "SBDC network", what := "use resources for work inconsistent with SBDC Program", refs := [⟨UsLaw.Cfr.T13.«s130.450», "h", some 10⟩], quote := "Funds or other resources provided for" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
 
-noncomputable def c_p146_app_Appendix_A_to_Part_146 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«p146/app-Appendix-A-to-Part-146»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«p146/app-Appendix-A-to-Part-146», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«p146/app-Appendix-A-to-Part-146», "1", some 0⟩, rules := [{ kind := .other, who := "certifier", what := "certify no appropriated funds paid for lobbying", quote := "No Federal appropriated funds have been paid" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«p146/app-Appendix-A-to-Part-146», "2", some 1⟩, rules := [{ kind := .duty, who := "certifier", what := "submit Standard Form-LLL if non-appropriated funds paid", cond := ["non-appropriated funds paid for lobbying"], quote := "undersigned shall complete and submit Standard Form-LLL" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«p146/app-Appendix-A-to-Part-146», "3", some 2⟩, rules := [{ kind := .duty, who := "certifier", what := "require certification language in subawards at all tiers", quote := "undersigned shall require that the language of" },
-        { kind := .penalty, who := "any person failing to file", what := "civil penalty of $10,000 to $100,000", cond := ["fails to file required certification"], amt := "$10,000 to $100,000", refs := [⟨UsLaw.Usc.T31.«s1352», "", none⟩], quote := "subject to a civil penalty of not less" },
-        { kind := .duty, who := "loan guarantee or insurance certifier", what := "submit Standard Form-LLL if lobbying funds paid", cond := ["funds paid for lobbying loan commitment"], quote := "complete and submit Standard Form-LLL, “Disclosure" },
-        { kind := .penalty, who := "any person failing to file", what := "civil penalty of $10,000 to $100,000", cond := ["fails to file required statement"], amt := "$10,000 to $100,000", refs := [⟨UsLaw.Usc.T31.«s1352», "", none⟩], quote := "subject to a civil penalty of not less than $10,000 and not more than $100,000 for each such failure." }] }],
-    worded := [none, some 0, some 1, some 2] }
-
 noncomputable def c_s130_460 : Coverage :=
   { sec := UsLaw.Cfr.T13.«s130.460»,
     items := [
@@ -1569,20 +1561,20 @@ noncomputable def c_s130_840 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T13.«s130.840», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Lead Center", what := "collect inventory and documentation of intellectual property", quote := "must be collected by the Lead Center" },
         { kind := .duty, who := "recipient organization", what := "provide intellectual property inventory and documentation", cond := ["SBA is not renewing cooperative agreement"], quote := "must provide an intellectual property inventory" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s130.840», "d", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s130.840», "d/i", some 6⟩, rules := [{ kind := .duty, who := "recipient organization", what := "compile, evaluate SBDC property and provide report", cond := ["cooperative agreement not being renewed"], when := "prior to submitting final annual financial report", quote := "An inventory of the SBDC property" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s130.840», "d/ii", some 7⟩, rules := [{ kind := .duty, who := "recipient organization", what := "reconcile program income and transfer unused balances", cond := ["cooperative agreement not being renewed"], when := "prior to submitting final annual financial report", quote := "Program income balances must be reconciled," }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s130.840», "d/iii", some 8⟩, rules := [{ kind := .duty, who := "recipient organization", what := "compile client counseling and training records", cond := ["cooperative agreement not being renewed"], when := "prior to submitting final annual financial report", quote := "must be compiled to facilitate" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s130.840», "d/iv", some 9⟩, rules := [{ kind := .duty, who := "recipient organization", what := "compile financial records for SBA examination", cond := ["cooperative agreement not being renewed"], when := "prior to submitting final annual financial report", quote := "Financial records will be compiled" },
-        { kind := .duty, who := "recipient organization", what := "perform close out actions in d/1/i through iv", cond := ["terminating SBDC service center agreement"], refs := [⟨UsLaw.Cfr.T13.«s130.840», "d/i", some 6⟩, ⟨UsLaw.Cfr.T13.«s130.840», "d/ii", some 7⟩, ⟨UsLaw.Cfr.T13.«s130.840», "d/iii", some 8⟩, ⟨UsLaw.Cfr.T13.«s130.840», "d/iv", some 9⟩], quote := "will perform the close out actions" },
-        { kind := .duty, who := "AA/SBDC", what := "issue disposition instructions to former recipient organization", when := "upon receipt of final financial report", refs := [⟨UsLaw.Cfr.T13.«s130.840», "e/1", some 11⟩, ⟨UsLaw.Cfr.T13.«s130.840», "e/2", some 12⟩], quote := "the AA/SBDC will issue disposition" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s130.840», "e/1", some 11⟩, rules := [{ kind := .duty, who := "recipient organization", what := "include inventory information and program income in report", quote := "must include the information identified" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s130.840», "e/2", some 12⟩, rules := [{ kind := .duty, who := "AA/SBDC", what := "issue written disposition instructions providing specified details", refs := [⟨UsLaw.Cfr.T13.«s130.840», "e/2/i", some 13⟩, ⟨UsLaw.Cfr.T13.«s130.840», "e/2/ii", some 14⟩, ⟨UsLaw.Cfr.T13.«s130.840», "e/2/iii", some 15⟩, ⟨UsLaw.Cfr.T13.«s130.840», "e/2/iv", some 16⟩, ⟨UsLaw.Cfr.T13.«s130.840», "e/2/v", some 17⟩], quote := "will issue written disposition instructions" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s130.840», "e/2/i", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s130.840», "e/2/ii", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s130.840», "e/2/iii", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s130.840», "e/2/iv", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s130.840», "e/2/v", some 17⟩, rules := [] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+      { loc := ⟨UsLaw.Cfr.T13.«s130.840», "d/1/i", some 7⟩, rules := [{ kind := .duty, who := "recipient organization", what := "compile, evaluate SBDC property and provide report", cond := ["cooperative agreement not being renewed"], when := "prior to submitting final annual financial report", quote := "An inventory of the SBDC property" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s130.840», "d/1/ii", some 8⟩, rules := [{ kind := .duty, who := "recipient organization", what := "reconcile program income and transfer unused balances", cond := ["cooperative agreement not being renewed"], when := "prior to submitting final annual financial report", quote := "Program income balances must be reconciled," }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s130.840», "d/1/iii", some 9⟩, rules := [{ kind := .duty, who := "recipient organization", what := "compile client counseling and training records", cond := ["cooperative agreement not being renewed"], when := "prior to submitting final annual financial report", quote := "must be compiled to facilitate" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s130.840», "d/1/iv", some 10⟩, rules := [{ kind := .duty, who := "recipient organization", what := "compile financial records for SBA examination", cond := ["cooperative agreement not being renewed"], when := "prior to submitting final annual financial report", quote := "Financial records will be compiled" },
+        { kind := .duty, who := "recipient organization", what := "perform close out actions in d/1/i through iv", cond := ["terminating SBDC service center agreement"], refs := [⟨UsLaw.Cfr.T13.«s130.840», "d/1/i", some 7⟩, ⟨UsLaw.Cfr.T13.«s130.840», "d/1/ii", some 8⟩, ⟨UsLaw.Cfr.T13.«s130.840», "d/1/iii", some 9⟩, ⟨UsLaw.Cfr.T13.«s130.840», "d/1/iv", some 10⟩], quote := "will perform the close out actions" },
+        { kind := .duty, who := "AA/SBDC", what := "issue disposition instructions to former recipient organization", when := "upon receipt of final financial report", refs := [⟨UsLaw.Cfr.T13.«s130.840», "e/1", some 14⟩, ⟨UsLaw.Cfr.T13.«s130.840», "e/2", some 15⟩], quote := "the AA/SBDC will issue disposition" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s130.840», "e/1", some 14⟩, rules := [{ kind := .duty, who := "recipient organization", what := "include inventory information and program income in report", quote := "must include the information identified" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s130.840», "e/2", some 15⟩, rules := [{ kind := .duty, who := "AA/SBDC", what := "issue written disposition instructions providing specified details", refs := [⟨UsLaw.Cfr.T13.«s130.840», "e/2/i", some 16⟩, ⟨UsLaw.Cfr.T13.«s130.840», "e/2/ii", some 17⟩, ⟨UsLaw.Cfr.T13.«s130.840», "e/2/iii", some 18⟩, ⟨UsLaw.Cfr.T13.«s130.840», "e/2/iv", some 19⟩, ⟨UsLaw.Cfr.T13.«s130.840», "e/2/v", some 20⟩], quote := "will issue written disposition instructions" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s130.840», "e/2/i", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s130.840», "e/2/ii", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s130.840», "e/2/iii", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s130.840», "e/2/iv", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s130.840», "e/2/v", some 20⟩, rules := [] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
 
 noncomputable def c_s131_100 : Coverage :=
   { sec := UsLaw.Cfr.T13.«s131.100»,
@@ -1849,10 +1841,10 @@ noncomputable def c_s131_510 : Coverage :=
         { kind := .permission, who := "SBA district office personnel", what := "inspect WBC records and client files", quote := "personnel may inspect WBC records" }] }],
     worded := [none] }
 
-noncomputable def all : List Coverage := [c_s127_353, c_s127_354, c_s127_355, c_s127_356, c_s127_400, c_s127_401, c_s127_402, c_s127_403, c_s127_404, c_s127_405, c_s127_500, c_s127_501, c_s127_502, c_s127_503, c_s127_504, c_s127_506, c_s127_507, c_s127_508, c_s127_509, c_s127_600, c_s127_601, c_s127_602, c_s127_603, c_s127_604, c_s127_605, c_s127_700, c_s128_100, c_s128_101, c_s128_102, c_s128_200, c_s128_201, c_s128_202, c_s128_203, c_s128_204, c_s128_300, c_s128_301, c_s128_302, c_s128_303, c_s128_304, c_s128_305, c_s128_306, c_s128_307, c_s128_308, c_s128_309, c_s128_310, c_s128_400, c_s128_401, c_s128_402, c_s128_403, c_s128_404, c_s128_405, c_s128_406, c_s128_407, c_s128_408, c_s128_500, c_s128_600, c_s128_700, c_s129_100, c_s129_101, c_s129_102, c_s129_103, c_s129_104, c_s129_200, c_s129_201, c_s129_300, c_s129_301, c_s130_100, c_s130_110, c_s130_200, c_s130_300, c_s130_310, c_s130_320, c_s130_330, c_s130_340, c_s130_350, c_s130_360, c_s130_370, c_s130_380, c_s130_400, c_s130_410, c_s130_420, c_s130_430, c_s130_440, c_s130_450, c_p146_app_Appendix_A_to_Part_146, c_s130_460, c_s130_465, c_s130_470, c_s130_480, c_s130_490, c_s130_500, c_s130_600, c_s130_610, c_s130_620, c_s130_630, c_s130_700, c_s130_800, c_s130_810, c_s130_820, c_s130_825, c_s130_830, c_s130_840, c_s131_100, c_s131_110, c_s131_200, c_s131_300, c_s131_310, c_s131_320, c_s131_330, c_s131_340, c_s131_350, c_s131_400, c_s131_410, c_s131_420, c_s131_430, c_s131_440, c_s131_450, c_s131_460, c_s131_500, c_s131_510]
+noncomputable def all : List Coverage := [c_s127_352, c_s127_353, c_s127_354, c_s127_355, c_s127_356, c_s127_400, c_s127_401, c_s127_402, c_s127_403, c_s127_404, c_s127_405, c_s127_500, c_s127_501, c_s127_502, c_s127_503, c_s127_504, c_s127_506, c_s127_507, c_s127_508, c_s127_509, c_s127_600, c_s127_601, c_s127_602, c_s127_603, c_s127_604, c_s127_605, c_s127_700, c_s128_100, c_s128_101, c_s128_102, c_s128_200, c_s128_201, c_s128_202, c_s128_203, c_s128_204, c_s128_300, c_s128_301, c_s128_302, c_s128_303, c_s128_304, c_s128_305, c_s128_306, c_s128_307, c_s128_308, c_s128_309, c_s128_310, c_s128_400, c_s128_401, c_s128_402, c_s128_403, c_s128_404, c_s128_405, c_s128_406, c_s128_407, c_s128_408, c_s128_500, c_s128_600, c_s128_700, c_s129_100, c_s129_101, c_s129_102, c_s129_103, c_s129_104, c_s129_200, c_s129_201, c_s129_300, c_s129_301, c_s130_100, c_s130_110, c_s130_200, c_s130_300, c_s130_310, c_s130_320, c_s130_330, c_s130_340, c_s130_350, c_s130_360, c_s130_370, c_s130_380, c_s130_400, c_s130_410, c_s130_420, c_s130_430, c_s130_440, c_s130_450, c_s130_460, c_s130_465, c_s130_470, c_s130_480, c_s130_490, c_s130_500, c_s130_600, c_s130_610, c_s130_620, c_s130_630, c_s130_700, c_s130_800, c_s130_810, c_s130_820, c_s130_825, c_s130_830, c_s130_840, c_s131_100, c_s131_110, c_s131_200, c_s131_300, c_s131_310, c_s131_320, c_s131_330, c_s131_340, c_s131_350, c_s131_400, c_s131_410, c_s131_420, c_s131_430, c_s131_440, c_s131_450, c_s131_460, c_s131_500, c_s131_510]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s127_353, c_s127_354, c_s127_355, c_s127_356, c_s127_400, c_s127_401, c_s127_402, c_s127_403, c_s127_404, c_s127_405, c_s127_500, c_s127_501, c_s127_502, c_s127_503, c_s127_504, c_s127_506, c_s127_507, c_s127_508, c_s127_509, c_s127_600, c_s127_601, c_s127_602, c_s127_603, c_s127_604, c_s127_605, c_s127_700, c_s128_100, c_s128_101, c_s128_102, c_s128_200, c_s128_201, c_s128_202, c_s128_203, c_s128_204, c_s128_300, c_s128_301, c_s128_302, c_s128_303, c_s128_304, c_s128_305, c_s128_306, c_s128_307, c_s128_308, c_s128_309].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s127_352, c_s127_353, c_s127_354, c_s127_355, c_s127_356, c_s127_400, c_s127_401, c_s127_402, c_s127_403, c_s127_404, c_s127_405, c_s127_500, c_s127_501, c_s127_502, c_s127_503, c_s127_504, c_s127_506, c_s127_507, c_s127_508, c_s127_509, c_s127_600, c_s127_601, c_s127_602, c_s127_603, c_s127_604, c_s127_605, c_s127_700, c_s128_100, c_s128_101, c_s128_102, c_s128_200, c_s128_201, c_s128_202, c_s128_203, c_s128_204, c_s128_300, c_s128_301, c_s128_302, c_s128_303, c_s128_304, c_s128_305, c_s128_306, c_s128_307, c_s128_308, c_s128_309].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s128_310, c_s128_400, c_s128_401, c_s128_402, c_s128_403, c_s128_404, c_s128_405, c_s128_406, c_s128_407, c_s128_408, c_s128_500, c_s128_600, c_s128_700, c_s129_100, c_s129_101, c_s129_102, c_s129_103, c_s129_104, c_s129_200, c_s129_201, c_s129_300, c_s129_301, c_s130_100, c_s130_110, c_s130_200, c_s130_300, c_s130_310, c_s130_320, c_s130_330, c_s130_340, c_s130_350, c_s130_360, c_s130_370, c_s130_380, c_s130_400, c_s130_410, c_s130_420, c_s130_430, c_s130_440, c_s130_450].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_p146_app_Appendix_A_to_Part_146, c_s130_460, c_s130_465, c_s130_470, c_s130_480, c_s130_490, c_s130_500, c_s130_600, c_s130_610, c_s130_620, c_s130_630, c_s130_700, c_s130_800, c_s130_810, c_s130_820, c_s130_825, c_s130_830, c_s130_840, c_s131_100, c_s131_110, c_s131_200, c_s131_300, c_s131_310, c_s131_320, c_s131_330, c_s131_340, c_s131_350, c_s131_400, c_s131_410, c_s131_420, c_s131_430, c_s131_440, c_s131_450, c_s131_460, c_s131_500, c_s131_510].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s130_460, c_s130_465, c_s130_470, c_s130_480, c_s130_490, c_s130_500, c_s130_600, c_s130_610, c_s130_620, c_s130_630, c_s130_700, c_s130_800, c_s130_810, c_s130_820, c_s130_825, c_s130_830, c_s130_840, c_s131_100, c_s131_110, c_s131_200, c_s131_300, c_s131_310, c_s131_320, c_s131_330, c_s131_340, c_s131_350, c_s131_400, c_s131_410, c_s131_420, c_s131_430, c_s131_440, c_s131_450, c_s131_460, c_s131_500, c_s131_510].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T13.N9

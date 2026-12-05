@@ -1,12 +1,12 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Usc.T15.S0
-import UsLaw.Usc.T15.S2
+import UsLaw.Usc.T15.S6
+import UsLaw.Usc.T15.S8
+import UsLaw.Usc.T18.S0
 import UsLaw.Usc.T18.S1
 import UsLaw.Usc.T18.S2
-import UsLaw.Usc.T18.S3
-import UsLaw.Usc.T29.S0
+import UsLaw.Usc.T29.S2
 import UsLaw.Usc.T39.S0
-import UsLaw.Usc.T44.S0
+import UsLaw.Usc.T44.S1
 import UsLaw.Usc.T49.S2
 import UsLaw.Usc.T5.S0
 import UsLaw.Usc.T5.S1

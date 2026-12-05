@@ -1,2121 +1,1437 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Usc.T16.S10
-import UsLaw.Usc.T16.S13
-import UsLaw.Usc.T16.S14
-import UsLaw.Usc.T16.S15
-import UsLaw.Usc.T22.S4
-import UsLaw.Usc.T33.S3
-import UsLaw.Usc.T42.S13
+import UsLaw.Cfr.T15.S5
+import UsLaw.Usc.T16.S1
+import UsLaw.Usc.T16.S16
+import UsLaw.Usc.T16.S2
+import UsLaw.Usc.T16.S4
+import UsLaw.Usc.T18.S2
+import UsLaw.Usc.T22.S5
+import UsLaw.Usc.T22.S6
+import UsLaw.Usc.T26.S7
+import UsLaw.Usc.T28.S1
+import UsLaw.Usc.T33.S0
+import UsLaw.Usc.T46.S0
+import UsLaw.Usc.T5.S1
+import UsLaw.Usc.T5.S2
+import UsLaw.Usc.T7.S4
 
 namespace UsLaw.Rules.Usc.T16.N15
 open UsLaw
 
-noncomputable def c_s3871b : Coverage :=
-  { sec := UsLaw.Usc.T16.«s3871b»,
+noncomputable def c_s742l_1 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s742l–1»,
     items := [
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "enter into partnership agreement with eligible partner", quote := "may enter into a partnership agreement" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "b/1/A", some 3⟩, rules := [{ kind := .effect, who := "partnership agreement", what := "period not to exceed 5 years", exc := ["b/1/B"], quote := "for a period not to exceed 5" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "b/1/B", some 4⟩, rules := [{ kind := .effect, who := "partnership agreement", what := "longer than 5 years if necessary for program objectives", quote := "period that is longer than 5 years" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "b/2", some 5⟩, rules := [{ kind := .permission, who := "Secretary", what := "renew partnership agreement for up to 5 years", refs := [⟨UsLaw.Usc.T16.«s3871b», "e/5", some 60⟩], quote := "may be renewed under subsection (e)(5)" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "b/3", some 6⟩, rules := [{ kind := .power, who := "Secretary", what := "extend agreement or renewal 1 time up to 12 months", quote := "may each be extended 1 time for" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "c", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "c/1", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "c/1/A", some 9⟩, rules := [{ kind := .duty, who := "eligible partner", what := "define scope of project", refs := [⟨UsLaw.Usc.T16.«s3871b», "c/1/A/i", some 10⟩, ⟨UsLaw.Usc.T16.«s3871b», "c/1/A/ii", some 11⟩, ⟨UsLaw.Usc.T16.«s3871b», "c/1/A/iii", some 12⟩, ⟨UsLaw.Usc.T16.«s3871b», "c/1/A/iv", some 13⟩, ⟨UsLaw.Usc.T16.«s3871b», "c/1/A/v", some 14⟩], quote := "define the scope of a project" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "c/1/A/i", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "c/1/A/ii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "c/1/A/iii", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "c/1/A/iv", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "c/1/A/v", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "c/1/B", some 15⟩, rules := [{ kind := .duty, who := "eligible partner", what := "conduct outreach and education to producers", quote := "conduct outreach and education to producers" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "c/1/C", some 16⟩, rules := [{ kind := .duty, who := "eligible partner", what := "act on behalf of producer applying for assistance", cond := ["requested by participating producer"], quote := "act on behalf of a producer" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "c/1/D", some 17⟩, rules := [{ kind := .duty, who := "eligible partner", what := "leverage assistance with additional contributions", quote := "leverage financial or technical assistance provided by" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "c/1/E", some 18⟩, rules := [{ kind := .duty, who := "eligible partner", what := "conduct assessment of project progress and outcomes", refs := [⟨UsLaw.Usc.T16.«s3871b», "c/1/E/i", some 19⟩, ⟨UsLaw.Usc.T16.«s3871b», "c/1/E/ii", some 20⟩], quote := "conduct an assessment of—" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "c/1/E/i", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "c/1/E/ii", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "c/1/F", some 21⟩, rules := [{ kind := .duty, who := "eligible partner", what := "report results and leveraged funds to Secretary", when := "conclusion of project", quote := "report to the Secretary on its results" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "c/2", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "c/2/A", some 23⟩, rules := [{ kind := .duty, who := "eligible partner", what := "provide significant portion of overall project costs", quote := "provide a significant portion of the overall" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "c/2/B", some 24⟩, rules := [{ kind := .effect, who := "eligible partner contribution", what := "direct funding, in-kind support, or combination", refs := [⟨UsLaw.Usc.T16.«s3871b», "c/2/A", some 23⟩, ⟨UsLaw.Usc.T16.«s3871b», "c/2/B/i", some 25⟩, ⟨UsLaw.Usc.T16.«s3871b», "c/2/B/ii", some 26⟩, ⟨UsLaw.Usc.T16.«s3871b», "c/2/B/iii", some 27⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "c/2/B/i", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "c/2/B/ii", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "c/2/B/iii", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "c/2/C", some 28⟩, rules := [{ kind := .permission, who := "Secretary", what := "consider certain pre-effective date staff salaries as partner contribution", refs := [⟨UsLaw.Usc.T16.«s3871b», "c/2/A", some 23⟩, ⟨UsLaw.Usc.T16.«s3871b», "e", some 40⟩], quote := "may be considered to be a part" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "d", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "d/1", some 30⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish timeline for carrying out Secretary duties under agreement", refs := [⟨UsLaw.Usc.T16.«s3871b», "d/1/A", some 31⟩, ⟨UsLaw.Usc.T16.«s3871b», "d/1/B", some 32⟩, ⟨UsLaw.Usc.T16.«s3871b», "d/1/C", some 33⟩], quote := "establish a timeline for carrying out the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "d/1/A", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "d/1/B", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "d/1/C", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "d/2", some 34⟩, rules := [{ kind := .duty, who := "Secretary", what := "identify State program coordinator to assist eligible partners", scope := "each State", quote := "identify in each State a program coordinator" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "d/3", some 35⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish assessment guidance for eligible partners", refs := [⟨UsLaw.Usc.T16.«s3871b», "c/1/E", some 18⟩], quote := "establish guidance to assist eligible partners" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "d/4", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "d/4/A", some 37⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide semiannual contract status report to eligible partner", exc := ["funded through alternative funding arrangement or grant"], quote := "semiannual report describing the status of" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "d/4/B", some 38⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide annual technical assistance use report to eligible partner", exc := ["funded through alternative funding arrangement or grant"], quote := "annual report describing how the Secretary used" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "d/5", some 39⟩, rules := [{ kind := .duty, who := "Secretary", what := "ensure eligible activity effectively achieves identified conservation benefits", refs := [⟨UsLaw.Usc.T16.«s3871b», "c/1/A/i", some 10⟩], quote := "ensure that any eligible activity effectively achieves" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "e", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "e/1", some 41⟩, rules := [{ kind := .duty, who := "Secretary", what := "conduct simplified competitive process to select partnership agreement applications", quote := "conduct a simplified competitive process to select" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "e/2", some 42⟩, rules := [{ kind := .duty, who := "Secretary", what := "make public the evaluation criteria used for applications", refs := [⟨UsLaw.Usc.T16.«s3871b», "e/1", some 41⟩], quote := "make public the criteria used in evaluating" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "e/3", some 43⟩, rules := [{ kind := .duty, who := "Secretary", what := "develop simplified application describing scope, plan, resources, and partners", refs := [⟨UsLaw.Usc.T16.«s3871b», "e/3/A", some 44⟩, ⟨UsLaw.Usc.T16.«s3871b», "e/3/B", some 45⟩, ⟨UsLaw.Usc.T16.«s3871b», "e/3/C", some 46⟩, ⟨UsLaw.Usc.T16.«s3871b», "e/3/D", some 47⟩, ⟨UsLaw.Usc.T16.«s3871b», "e/3/E", some 48⟩], quote := "develop a simplified application that includes a" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "e/3/A", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "e/3/B", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "e/3/C", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "e/3/D", some 47⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "e/3/E", some 48⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "e/4", some 49⟩, rules := [{ kind := .power, who := "Secretary", what := "give higher priority to applications meeting specified criteria", refs := [⟨UsLaw.Usc.T16.«s3871b», "e/4/A", some 50⟩, ⟨UsLaw.Usc.T16.«s3871b», "e/4/B", some 51⟩, ⟨UsLaw.Usc.T16.«s3871b», "e/4/C", some 52⟩, ⟨UsLaw.Usc.T16.«s3871b», "e/4/D", some 53⟩, ⟨UsLaw.Usc.T16.«s3871b», "e/4/E", some 54⟩, ⟨UsLaw.Usc.T16.«s3871b», "e/4/F", some 57⟩, ⟨UsLaw.Usc.T16.«s3871b», "e/4/G", some 58⟩, ⟨UsLaw.Usc.T16.«s3871b», "e/4/H", some 59⟩], quote := "may give a higher priority to applications" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "e/4/A", some 50⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "e/4/B", some 51⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "e/4/C", some 52⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "e/4/D", some 53⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "e/4/E", some 54⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "e/4/E/i", some 55⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "e/4/E/ii", some 56⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "e/4/F", some 57⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "e/4/G", some 58⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "e/4/H", some 59⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "e/5", some 60⟩, rules := [{ kind := .power, who := "Secretary", what := "renew partnership agreement through expedited noncompetitive process", cond := ["project met or exceeded objectives", "renewal requested"], refs := [⟨UsLaw.Usc.T16.«s3871b», "e/5/A", some 61⟩, ⟨UsLaw.Usc.T16.«s3871b», "e/5/B", some 62⟩], quote := "may renew the partnership agreement through" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "e/5/A", some 61⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "e/5/B", some 62⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871b», "f", some 63⟩, rules := [{ kind := .exemption, who := "eligible partner", what := "adjusted gross income limitation does not apply under program", quote := "adjusted gross income limitation described in [ref]" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63] }
+      { loc := ⟨UsLaw.Usc.T16.«s742l–1», "", none⟩, rules := [{ kind := .power, who := "Secretary of the Interior", what := "use available law enforcement funds for information, rewards, evidence, or expenses", when := "fiscal year 2023 and hereafter", amt := "up to $750,000", quote := "may at the discretion of the" }] }],
+    worded := [none] }
 
-noncomputable def c_s3871c : Coverage :=
-  { sec := UsLaw.Usc.T16.«s3871c»,
+noncomputable def c_s742m : Coverage :=
+  { sec := UsLaw.Usc.T16.«s742m»,
     items := [
-      { loc := ⟨UsLaw.Usc.T16.«s3871c», "a", some 0⟩, rules := [{ kind := .permission, who := "producer", what := "receive assistance for eligible activities through program contract", quote := "may receive financial or technical assistance" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871c», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871c», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish program contract with producer for eligible activities", quote := "establish a program contract to be entered" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871c», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871c», "b/2/A", some 4⟩, rules := [{ kind := .permission, who := "eligible partner", what := "submit bundle of applications on behalf of producers", quote := "submit to the Secretary, on behalf of" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871c», "b/2/B", some 5⟩, rules := [{ kind := .power, who := "Secretary", what := "give priority to bundled applications", refs := [⟨UsLaw.Usc.T16.«s3871c», "b/2/A", some 4⟩], quote := "may give priority to applications described" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871c», "c", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871c», "c/1", some 7⟩, rules := [{ kind := .power, who := "Secretary", what := "make payments to producer necessary for program purposes", quote := "may make payments to a producer" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871c», "c/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871c», "c/2/A", some 9⟩, rules := [{ kind := .power, who := "Secretary", what := "provide payments for 5 years encouraging dryland conversion", quote := "provide payments for a period of 5" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871c», "c/2/B", some 10⟩, rules := [{ kind := .power, who := "Secretary", what := "provide payments for 5 years improving nutrient management", quote := "provide payments for a period of 5" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871c», "c/3", some 11⟩, rules := [{ kind := .power, who := "Secretary", what := "waive payment limitation for producers", cond := ["necessary to fulfill program objectives"], quote := "may waive the applicability of the limitation" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871c», "d", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871c», "d/1", some 13⟩, rules := [{ kind := .effect, who := "partnership agreement", what := "may be funded through alternative funding arrangement or grant", quote := "may be funded through an alternative funding" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871c», "d/2", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871c», "d/2/A", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871c», "d/2/A/i", some 16⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide funding directly to eligible partner under funding agreement", refs := [⟨UsLaw.Usc.T16.«s3871c», "d/1", some 13⟩], quote := "provide funding directly to the eligible partner" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871c», "d/2/A/ii", some 17⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide technical and administrative assistance as mutually agreed", refs := [⟨UsLaw.Usc.T16.«s3871c», "d/1", some 13⟩], quote := "provide technical and administrative assistance, as mutually" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871c», "d/2/B", some 18⟩, rules := [{ kind := .duty, who := "Secretary", what := "limit alternative funding arrangements or grants to 15 per year", amt := "15 per fiscal year", quote := "enter into not more than 15" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871c», "d/3", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871c», "d/3/A", some 20⟩, rules := [{ kind := .duty, who := "eligible partner", what := "carry out eligible activities with producers for conservation benefits", refs := [⟨UsLaw.Usc.T16.«s3871c», "d/1", some 13⟩, ⟨UsLaw.Usc.T16.«s3871c», "d/3/A/i", some 21⟩, ⟨UsLaw.Usc.T16.«s3871c», "d/3/A/ii", some 24⟩, ⟨UsLaw.Usc.T16.«s3871c», "d/3/A/iii", some 25⟩, ⟨UsLaw.Usc.T16.«s3871c», "d/3/A/iv", some 28⟩], quote := "carry out eligible activities on eligible land" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871c», "d/3/A/i", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871c», "d/3/A/i/I", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871c», "d/3/A/i/II", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871c», "d/3/A/ii", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871c», "d/3/A/iii", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871c», "d/3/A/iii/I", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871c», "d/3/A/iii/II", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871c», "d/3/A/iv", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871c», "d/3/B", some 29⟩, rules := [{ kind := .duty, who := "eligible partner", what := "submit annual project status report to Secretary", refs := [⟨UsLaw.Usc.T16.«s3871c», "d/1", some 13⟩, ⟨UsLaw.Usc.T16.«s3871c», "d/3/B/i", some 30⟩, ⟨UsLaw.Usc.T16.«s3871c», "d/3/B/ii", some 31⟩, ⟨UsLaw.Usc.T16.«s3871c», "d/3/B/iii", some 32⟩, ⟨UsLaw.Usc.T16.«s3871c», "d/3/B/iv/I", some 34⟩, ⟨UsLaw.Usc.T16.«s3871c», "d/3/B/iv/II", some 35⟩, ⟨UsLaw.Usc.T16.«s3871c», "d/3/B/v", some 36⟩], quote := "submit to the Secretary, in addition to" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871c», "d/3/B/i", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871c», "d/3/B/ii", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871c», "d/3/B/iii", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871c», "d/3/B/iv/I", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871c», "d/3/B/iv/II", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871c», "d/3/B/v", some 36⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 34, some 35, some 36] }
+      { loc := ⟨UsLaw.Usc.T16.«s742m», "", none⟩, rules := [{ kind := .power, who := "Secretary of the Interior", what := "relinquish exclusive legislative jurisdiction over lands or interests to State or territory", quote := "may relinquish to a State, or" },
+        { kind := .procedure, who := "Secretary of the Interior", what := "accomplish relinquishment by filing notice with executive or under State law", quote := "may be accomplished (1) by filing" }] }],
+    worded := [none] }
 
-noncomputable def c_s3871d : Coverage :=
-  { sec := UsLaw.Usc.T16.«s3871d»,
+noncomputable def c_s743a : Coverage :=
+  { sec := UsLaw.Usc.T16.«s743a»,
     items := [
-      { loc := ⟨UsLaw.Usc.T16.«s3871d», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871d», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "use CCC funds for program", when := "fiscal year 2026", amt := "$425,000,000", quote := "$425,000,000 for fiscal year 2026" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871d», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "use CCC funds for program", when := "fiscal year 2027", amt := "$450,000,000", quote := "$450,000,000 for fiscal year 2027" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871d», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "use CCC funds for program", when := "fiscal year 2028", amt := "$450,000,000", quote := "$450,000,000 for fiscal year 2028" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871d», "a/4", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "use CCC funds for program", when := "fiscal year 2029", amt := "$450,000,000", quote := "$450,000,000 for fiscal year 2029" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871d», "a/5", some 5⟩, rules := [{ kind := .duty, who := "Secretary", what := "use CCC funds for program", when := "fiscal year 2030", amt := "$450,000,000", quote := "$450,000,000 for fiscal year 2030" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871d», "a/6", some 6⟩, rules := [{ kind := .duty, who := "Secretary", what := "use CCC funds for program", when := "fiscal year 2031", amt := "$450,000,000", quote := "$450,000,000 for fiscal year 2031" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871d», "b", some 7⟩, rules := [{ kind := .effect, who := "program funds", what := "remain available until expended", refs := [⟨UsLaw.Usc.T16.«s3871d», "a", some 0⟩], quote := "shall remain available until expended" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871d», "c", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871d», "c/1", some 9⟩, rules := [{ kind := .duty, who := "Secretary", what := "allocate 50 percent of funds to state/multistate competitive projects", amt := "50 percent", refs := [⟨UsLaw.Usc.T16.«s3871d», "a", some 0⟩], quote := "50 percent of the funds to" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871d», "c/2", some 10⟩, rules := [{ kind := .duty, who := "Secretary", what := "allocate 50 percent of funds to critical conservation area projects", amt := "50 percent", refs := [⟨UsLaw.Usc.T16.«s3871d», "a", some 0⟩], quote := "50 percent of the funds to projects" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871d», "d", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871d», "d/1", some 12⟩, rules := [{ kind := .prohibition, who := "anyone", what := "use program funds for administrative expenses of eligible partners", exc := ["d/2"], quote := "none of the funds made available for" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871d», "d/2", some 13⟩, rules := [{ kind := .power, who := "Secretary", what := "advance funding up to 90 days for project development outreach", exc := ["funded through alternative funding arrangement or grant"], refs := [⟨UsLaw.Usc.T16.«s3871d», "d/2/A", some 14⟩, ⟨UsLaw.Usc.T16.«s3871d», "d/2/B", some 15⟩, ⟨UsLaw.Usc.T16.«s3871d», "d/2/C", some 16⟩], quote := "may advance reasonable amounts of funding for" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871d», "d/2/A", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871d», "d/2/B", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871d», "d/2/C", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871d», "e", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871d», "e/1", some 18⟩, rules := [{ kind := .duty, who := "Secretary", what := "identify and publish technical assistance amount at project selection", quote := "identify and make publicly available the amount" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871d», "e/2", some 19⟩, rules := [{ kind := .duty, who := "Secretary", what := "limit technical assistance costs to specific and necessary costs", quote := "limit costs of the Secretary for technical" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871d», "e/3", some 20⟩, rules := [{ kind := .duty, who := "Secretary", what := "encourage third-party providers to provide technical assistance", quote := "develop and implement strategies to encourage third-party" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
+      { loc := ⟨UsLaw.Usc.T16.«s743a», "a", some 0⟩, rules := [{ kind := .definition, who := "agency", what := "department operating Coast Guard, Army, Navy, Air Force, AEC, and NASA", quote := "the term “agency” means the" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s743a», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s743a», "b/i", some 2⟩, rules := [{ kind := .power, who := "chief executive officer of each agency", what := "detail commissioned, enlisted, and civilian personnel to Director", quote := "detail from the agency for duty" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s743a», "b/ii", some 3⟩, rules := [{ kind := .power, who := "chief executive officer of each agency", what := "loan equipment of the agency to the Director", quote := "loan equipment of the agency to" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s743a», "c", some 4⟩, rules := [{ kind := .duty, who := "Director of the United States Fish and Wildlife Service", what := "make annual report to Congress describing utilization and additional costs", when := "end of fiscal year provisions utilized", quote := "shall make a report to Congress" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s3871e : Coverage :=
-  { sec := UsLaw.Usc.T16.«s3871e»,
+noncomputable def c_s744 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s744»,
     items := [
-      { loc := ⟨UsLaw.Usc.T16.«s3871e», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "make public project information selected through competitive process", quote := "make publicly available information on projects selected" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871e», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "submit biennial project status report to congressional committees", when := "by December 31 2019 and biennially", refs := [⟨UsLaw.Usc.T16.«s3871e», "b/1", some 2⟩, ⟨UsLaw.Usc.T16.«s3871e», "b/2", some 5⟩, ⟨UsLaw.Usc.T16.«s3871e», "b/3", some 6⟩, ⟨UsLaw.Usc.T16.«s3871e», "b/4", some 7⟩, ⟨UsLaw.Usc.T16.«s3871e», "b/5", some 8⟩, ⟨UsLaw.Usc.T16.«s3871e», "b/6", some 12⟩], quote := "submit to the Committee on Agriculture of" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871e», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871e», "b/1/A", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871e», "b/1/B", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871e», "b/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871e», "b/3", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871e», "b/4", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871e», "b/5", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871e», "b/5/A", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871e», "b/5/B", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871e», "b/5/C", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871e», "b/6", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871e», "b/6/A", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871e», "b/6/B", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871e», "b/6/C", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871e», "b/6/D", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871e», "c", some 17⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "provide program assistance to producer lacking required compliance agreement", refs := [⟨UsLaw.Usc.T16.«s3871e», "c/1", some 18⟩, ⟨UsLaw.Usc.T16.«s3871e», "c/2", some 19⟩], quote := "may not provide assistance under the program" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871e», "c/1", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871e», "c/2", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871e», "d", some 20⟩, rules := [{ kind := .duty, who := "Secretary and eligible partners", what := "conduct outreach to historically underserved producers", refs := [⟨UsLaw.Usc.T16.«s3871c», "d", some 12⟩], quote := "conduct outreach to beginning farmers and ranchers" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871e», "e", some 21⟩, rules := [{ kind := .power, who := "Secretary", what := "issue regulations to carry out the program", quote := "shall issue regulations to carry out the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
+      { loc := ⟨UsLaw.Usc.T16.«s744», "", none⟩, rules := [{ kind := .duty, who := "Secretary of the Interior or Secretary of Commerce", what := "investigate diminution of food fishes, causes, and measures, and report to Congress", quote := "shall prosecute investigations and inquiries on" },
+        { kind := .duty, who := "Secretary of the Interior or Secretary of Commerce", what := "conduct investigations and experiments to ameliorate damage by predacious fishes", quote := "authorized and directed to conduct investigations" },
+        { kind := .duty, who := "heads of executive departments", what := "render necessary and practicable aid to Secretary in investigations", quote := "shall cause to be rendered all" }] }],
+    worded := [none] }
 
-noncomputable def c_s3871f : Coverage :=
-  { sec := UsLaw.Usc.T16.«s3871f»,
+noncomputable def c_s745 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s745»,
     items := [
-      { loc := ⟨UsLaw.Usc.T16.«s3871f», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871f», "a/1", some 1⟩, rules := [{ kind := .definition, who := "critical conservation area", what := "geographical area with critical conservation condition addressable through program", quote := "The term “critical conservation area” means" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871f», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871f», "a/2/A", some 3⟩, rules := [{ kind := .definition, who := "priority resource concern", what := "natural resource concern addressable through water quality improvement", quote := "The term “priority resource concern” means" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871f», "a/2/B", some 4⟩, rules := [{ kind := .definition, who := "priority resource concern", what := "natural resource concern addressable through water quantity improvement", quote := "water quantity improvement, including improvement relating" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871f», "a/2/B/i", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871f», "a/2/B/ii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871f», "a/2/B/iii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871f», "a/2/C", some 8⟩, rules := [{ kind := .definition, who := "priority resource concern", what := "natural resource concern addressable through wildlife habitat restoration", quote := "wildlife habitat restoration to address species" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871f», "a/2/D", some 9⟩, rules := [{ kind := .definition, who := "priority resource concern", what := "natural resource concern addressable through other natural resource improvements", quote := "other natural resource improvements, as determined" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871f», "b", some 10⟩, rules := [{ kind := .duty, who := "Secretary", what := "select applications within critical conservation areas addressing priority resource concerns", quote := "the Secretary shall select applications" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871f», "c", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871f», "c/1", some 12⟩, rules := [{ kind := .duty, who := "Secretary", what := "identify priority resource concerns applying to each designated critical area", when := "after February 7, 2014", quote := "The Secretary shall identify 1 or" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871f», "c/2", some 13⟩, rules := [{ kind := .duty, who := "Secretary", what := "give priority based on specified regional characteristics", quote := "the Secretary shall give priority to" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871f», "c/2/A", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871f», "c/2/B", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871f», "c/2/C", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871f», "c/2/D", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871f», "c/3", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871f», "c/3/A", some 19⟩, rules := [{ kind := .power, who := "Secretary", what := "review designations not more frequently than once every 5 years", quote := "review designations of critical conservation areas" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871f», "c/3/B", some 20⟩, rules := [{ kind := .power, who := "Secretary", what := "withdraw designation only if area no longer critical conservation area", quote := "withdraw designation of a critical conservation" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871f», "c/4", some 21⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "designate more than 8 geographical areas as critical conservation areas", amt := "8", quote := "The Secretary may not designate more" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871f», "d", some 22⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide outreach and education to eligible partners and producers", quote := "The Secretary shall provide outreach and" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871f», "e", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871f», "e/1", some 24⟩, rules := [{ kind := .duty, who := "Secretary", what := "administer partnership agreements or program contracts consistent with program terms", exc := ["/us/usc/t16/s3871f/e/2"], quote := "the Secretary shall administer any partnership" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3871f», "e/2", some 25⟩, rules := [{ kind := .duty, who := "Secretary", what := "ensure eligible activities complement and consist with other programs and strategies", quote := "ensure that eligible activities carried out" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
+      { loc := ⟨UsLaw.Usc.T16.«s745», "", none⟩, rules := [{ kind := .power, who := "Secretary of the Interior or Secretary of Commerce", what := "take fish or specimens in seacoast tidal waters and lakes", quote := "may take or cause to be" }] }],
+    worded := [none] }
 
-noncomputable def c_s3901 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s3901»,
+noncomputable def c_s746 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s746»,
     items := [
-      { loc := ⟨UsLaw.Usc.T16.«s3901», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3901», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds wetlands contribute to economy, food, water, flood control, resources", quote := "wetlands play an integral role in" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3901», "a/2", some 2⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds wetlands provide essential habitat for fish and wildlife survival", quote := "wetlands provide habitat essential for the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3901», "a/3", some 3⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds migratory bird treaties require Federal protection of wetlands", quote := "the migratory bird treaty obligations of" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3901», "a/4", some 4⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds wetlands provide significant recreational and commercial benefits", quote := "wetlands, and the fish, wildlife, and" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3901», "a/4/A", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3901», "a/4/B", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3901», "a/4/C", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3901», "a/5", some 8⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds wetlands enhance water quality and water supply", quote := "wetlands enhance the water quality and" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3901», "a/6", some 9⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds wetlands provide natural flood and erosion control", quote := "wetlands provide a natural means of" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3901», "a/7", some 10⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds wetlands have been reduced by half and continue disappearing", quote := "wetlands constitute only a small percentage" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3901», "a/8", some 11⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds certain Federal activities have inappropriately altered wetlands", quote := "certain activities of the Federal Government" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3901», "a/9", some 12⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds cooperation in wetlands conservation should be strengthened", quote := "the existing Federal, State, and private" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3901», "b", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3901», "b/1", some 14⟩, rules := [{ kind := .purpose, who := "Congress", what := "promote wetlands conservation through intensifying cooperative efforts among governments and private interests", quote := "intensifying cooperative efforts among private interests" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3901», "b/2", some 15⟩, rules := [{ kind := .purpose, who := "Congress", what := "promote wetlands conservation through intensifying efforts to protect wetlands by acquisition", quote := "intensifying efforts to protect the wetlands" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+      { loc := ⟨UsLaw.Usc.T16.«s746», "", none⟩, rules := [{ kind := .power, who := "Secretary of the Navy", what := "place Fish and Wildlife Service vessels on same footing as National Ocean Survey", quote := "authorized to place the vessels of" }] }],
+    worded := [none] }
 
-noncomputable def c_s3902 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s3902»,
+noncomputable def c_s746a : Coverage :=
+  { sec := UsLaw.Usc.T16.«s746a»,
     items := [
-      { loc := ⟨UsLaw.Usc.T16.«s3902», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3902», "1", some 0⟩, rules := [{ kind := .definition, who := "Committees", what := "specified committees of House of Representatives and Senate", quote := "The term “Committees” means the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3902», "2", some 1⟩, rules := [{ kind := .definition, who := "designated unit", what := "unit of National Wildlife Refuge System designated under section 3911(a)(2)", quote := "The term “designated unit” means" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3902», "3", some 2⟩, rules := [{ kind := .definition, who := "hydric soil", what := "soil saturated, flooded, or ponded developing anaerobic conditions supporting hydrophytic vegetation", quote := "The term “hydric soil” means" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3902», "4", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3902», "4/A", some 4⟩, rules := [{ kind := .definition, who := "hydrophytic vegetation", what := "plant growing in water", quote := "The term “hydrophytic vegetation” means" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3902», "4/B", some 5⟩, rules := [{ kind := .definition, who := "hydrophytic vegetation", what := "plant growing in substrate deficient in oxygen from excessive water", quote := "a substrate that is at least" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3902», "5", some 6⟩, rules := [{ kind := .definition, who := "wetland", what := "land with predominant hydric soils saturated sufficiently supporting hydrophytic vegetation", quote := "The term “wetland” means land that" }] }],
+      { loc := ⟨UsLaw.Usc.T16.«s746a», "", none⟩, rules := [{ kind := .duty, who := "Secretary of the Interior", what := "charge reasonable fees for full vessel operation and maintenance costs", when := "on and after October 21, 1998", quote := "the Secretary shall charge reasonable fees" }] }],
+    worded := [none] }
+
+noncomputable def c_s748 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s748»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s748», "", none⟩, rules := [{ kind := .prohibition, who := "United States Fish and Wildlife Service", what := "expend fish propagation appropriations in States lacking adequate laws or rights", quote := "Appropriations for propagation of food fishes" }] }],
+    worded := [none] }
+
+noncomputable def c_s750 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s750»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s750», "", none⟩, rules := [{ kind := .establishment, who := "station on Mississippi River", what := "fish-rescue and mussel-propagation station on Mississippi River", quote := "There shall be established on the" }] }],
+    worded := [none] }
+
+noncomputable def c_s7501 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s7501»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s7501», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7501», "1", some 0⟩, rules := [{ kind := .definition, who := "coastal county", what := "meaning given in NOAA's List of Coastal Counties", quote := "The term “coastal county” has" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7501», "2", some 1⟩, rules := [{ kind := .definition, who := "coastal State", what := "meaning given term coastal state in referenced statute", refs := [⟨UsLaw.Usc.T16.«s1453», "", none⟩], quote := "coastal State” has the meaning" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7501», "3", some 2⟩, rules := [{ kind := .definition, who := "Foundation", what := "National Fish and Wildlife Foundation established by referenced statute", refs := [⟨UsLaw.Usc.T16.«s3701», "", none⟩], quote := "Foundation” means the National Fish" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7501», "4", some 3⟩, rules := [{ kind := .definition, who := "Fund", what := "National Oceans and Coastal Security Fund established under referenced section", refs := [⟨UsLaw.Usc.T16.«s7503», "", none⟩], quote := "Fund” means the National Oceans" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7501», "5", some 4⟩, rules := [{ kind := .definition, who := "Indian tribe", what := "any federally recognized Indian tribe", quote := "Indian tribe” means any federally" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7501», "6", some 5⟩, rules := [{ kind := .definition, who := "Administrator", what := "Under Secretary of Commerce for Oceans and Atmosphere and NOAA Administrator", quote := "Administrator” means the Under Secretary" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7501», "7", some 6⟩, rules := [{ kind := .definition, who := "tidal shoreline", what := "meaning given pursuant to 15 CFR 923.110(c)(2)(i) or successor", refs := [⟨UsLaw.Cfr.T15.«s923.110», "c/2/i", some 9⟩], quote := "tidal shoreline” has the meaning" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s3912 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s3912»,
+noncomputable def c_s7502 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s7502»,
     items := [
-      { loc := ⟨UsLaw.Usc.T16.«s3912», "", none⟩, rules := [{ kind := .duty, who := "United States", what := "pay quarterly amount equal to arms import duties into fund", when := "beginning next quarter after November 10, 1986", quote := "shall, beginning with the next fiscal" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Usc.T16.«s7502», "a", some 0⟩, rules := [{ kind := .purpose, who := "Congress", what := "better understand and utilize oceans, coasts, and Great Lakes", quote := "purposes of this chapter are to" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7502», "b", some 1⟩, rules := [{ kind := .power, who := "Administrator and Foundation", what := "enter into agreements necessary to carry out chapter purposes", refs := [⟨UsLaw.Usc.T16.«s7502», "a", some 0⟩], quote := "may enter into such agreements as" }] }],
+    worded := [some 0, some 1] }
 
-noncomputable def c_s3921 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s3921»,
+noncomputable def c_s7503 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s7503»,
     items := [
-      { loc := ⟨UsLaw.Usc.T16.«s3921», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish and periodically review and revise national wetlands priority conservation plan", quote := "The Secretary shall establish, and periodically" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3921», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "consult specified officials before establishing plan required by subsection (a)", refs := [⟨UsLaw.Usc.T16.«s3921», "a", some 0⟩], quote := "The Secretary shall establish the plan" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3921», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3921», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3921», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3921», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3921», "c", some 6⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider specified historical, current, and environmental wetland factors in establishing plan", refs := [⟨UsLaw.Usc.T16.«s3921», "a", some 0⟩], quote := "The Secretary, in establishing the plan" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3921», "c/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3921», "c/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3921», "c/3", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3921», "c/3/A", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3921», "c/3/B", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3921», "c/3/C", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3921», "c/3/D", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3921», "c/3/E", some 14⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s3922 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s3922»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s3922», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "purchase wetlands or interests in wetlands consistent with conservation plan", exc := ["acquired under Migratory Bird Conservation Act of 1929"], refs := [⟨UsLaw.Usc.T16.«s3921», "", none⟩], quote := "The Secretary is authorized to purchase" }] }],
-    worded := [none] }
-
-noncomputable def c_s3923 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s3923»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s3923», "", none⟩, rules := [{ kind := .prohibition, who := "United States", what := "use eminent domain to acquire farming/ranching constructed or conservation wetlands", quote := "The powers of condemnation or eminent" }] }],
-    worded := [none] }
-
-noncomputable def c_s3931 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s3931»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s3931», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3931», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "produce top-priority National Wetlands Inventory maps", when := "by September 30, 1988", quote := "produce, by September 30, 1988," }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3931», "a/1/A", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3931», "a/1/B", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3931», "a/1/C", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3931», "a/2", some 5⟩, rules := [{ kind := .duty, who := "Secretary", what := "produce National Wetlands Inventory maps for contiguous United States", when := "by September 30, 1998", quote := "produce, by September 30, 1998," }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3931», "a/3", some 6⟩, rules := [{ kind := .duty, who := "Secretary", what := "produce National Wetlands Inventory maps for Alaska and noncontiguous portions", when := "by September 30, 2000", quote := "produce, by September 30, 2000," }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3931», "a/4", some 7⟩, rules := [{ kind := .duty, who := "Secretary", what := "produce decennial reports updating status and trends of wetlands", when := "by September 30, 1990 and ten-year intervals thereafter", quote := "produce, by September 30, 1990," }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3931», "a/5", some 8⟩, rules := [{ kind := .duty, who := "Secretary", what := "produce report assessing historical and 1980s wetland acreage by State", when := "by April 30, 1990", quote := "produce, by April 30, 1990," }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3931», "a/5/A", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3931», "a/5/B", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3931», "a/6", some 11⟩, rules := [{ kind := .duty, who := "Secretary", what := "produce digital wetlands data base for United States", when := "by September 30, 2004", quote := "produce, by September 30, 2004," }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3931», "a/7", some 12⟩, rules := [{ kind := .duty, who := "Secretary", what := "archive and make available for dissemination digitized wetlands data and maps", when := "as such become available", quote := "archive and make available for dissemination" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3931», "b", some 13⟩, rules := [{ kind := .duty, who := "Secretary", what := "notify appropriate State and local governments before beginning map preparation", refs := [⟨UsLaw.Usc.T16.«s3931», "a", some 0⟩], quote := "The Secretary shall notify the appropriate" }] }],
+      { loc := ⟨UsLaw.Usc.T16.«s7503», "a", some 0⟩, rules := [{ kind := .power, who := "Administrator and Foundation", what := "establish National Oceans and Coastal Security Fund as tax exempt fund", quote := "authorized to establish the National Oceans" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7503», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7503», "b/1", some 2⟩, rules := [{ kind := .effect, who := "Fund", what := "receives appropriated or otherwise available amounts to carry out chapter", quote := "There shall be deposited into the" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7503», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "depositing amounts donated by foreign government into Fund", refs := [⟨UsLaw.Usc.T5.«s7342», "a", some 0⟩], quote := "No amounts donated by a foreign" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7503», "c", some 4⟩, rules := [{ kind := .effect, who := "Foundation", what := "receipts subject to National Fish and Wildlife Foundation Establishment Act", exc := ["sections 4(e)(1)(B) and 10(a) of that Act"], refs := [⟨UsLaw.Usc.T16.«s3701», "", none⟩, ⟨UsLaw.Usc.T16.«s3703», "e/1/B", some 28⟩, ⟨UsLaw.Usc.T16.«s3709», "a", some 0⟩], quote := "shall be subject to the provisions" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7503», "c/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7503», "c/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7503», "d", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7503», "d/1", some 8⟩, rules := [{ kind := .permission, who := "Foundation", what := "use annual deposited funds to award grants to coastal States", refs := [⟨UsLaw.Usc.T16.«s7505», "b", some 17⟩], quote := "funds may be used by the" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7503», "d/2", some 9⟩, rules := [{ kind := .permission, who := "Foundation", what := "use annual deposited funds to award national grants", refs := [⟨UsLaw.Usc.T16.«s7505», "c", some 26⟩], quote := "funds may be used by the" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7503», "d/3", some 10⟩, rules := [{ kind := .power, who := "Administrator and Foundation", what := "use up to 2 percent of deposited funds for administrative expenses", amt := "<= 2%", quote := "no more than 2 percent may" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7503», "e", some 11⟩, rules := [{ kind := .power, who := "Administrator", what := "recover Federal payments after notice and opportunity for hearing", cond := ["Foundation makes unauthorized withdrawal/expenditure or noncompliant with standard"], refs := [⟨UsLaw.Usc.T16.«s7505», "a/1", some 1⟩], quote := "authorized to recover any Federal payments" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7503», "e/1", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7503», "e/2", some 13⟩, rules := [] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 
-noncomputable def c_s3932 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s3932»,
+noncomputable def c_s7504 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s7504»,
     items := [
-      { loc := ⟨UsLaw.Usc.T16.«s3932», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3932», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "submit report on lower Mississippi plain and prairie pothole wetlands", when := "by March 30, 1987", quote := "by March 30, 1987, a" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3932», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "submit report regarding wetland trends in all other United States areas", when := "by September 30, 1987", quote := "by September 30, 1987, a" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3932», "b", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "include specified analyses, compilations, and recommendations in reports", refs := [⟨UsLaw.Usc.T16.«s3932», "a", some 0⟩], quote := "The reports required under subsection (a)" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3932», "b/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3932», "b/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3932», "b/2/A", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3932», "b/2/B", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3932», "b/3", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3932», "b/4", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3932», "b/5", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3932», "b/5/A", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3932», "b/5/B", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3932», "b/5/C", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3932», "b/5/D", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3932», "b/6", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3932», "b/6/A", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3932», "b/6/B", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3932», "b/6/C", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3932», "b/6/D", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3932», "b/7", some 20⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
-
-noncomputable def c_s3951 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s3951»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s3951», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3951», "1", some 0⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of the Army", quote := "“Secretary” means the Secretary of the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3951», "2", some 1⟩, rules := [{ kind := .definition, who := "Administrator", what := "Administrator of the Environmental Protection Agency", quote := "“Administrator” means the Administrator of the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3951», "3", some 2⟩, rules := [{ kind := .definition, who := "development activities", what := "activity resulting directly in non-de-minimis change in hydrology or vegetation", quote := "“development activities” means any activity, including" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3951», "4", some 3⟩, rules := [{ kind := .definition, who := "State", what := "State of Louisiana", quote := "“State” means the State of Louisiana;" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3951», "5", some 4⟩, rules := [{ kind := .definition, who := "coastal State", what := "State or specified territory bordering Atlantic, Pacific, Arctic, Gulf, or Great Lakes", quote := "“coastal State” means a State of" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3951», "6", some 5⟩, rules := [{ kind := .definition, who := "coastal wetlands restoration project", what := "technically feasible activity to restore coastal wetlands in Louisiana", quote := "“coastal wetlands restoration project” means any" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3951», "7", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3951», "7/A", some 7⟩, rules := [{ kind := .definition, who := "coastal wetlands conservation project", what := "obtaining real property interest for long-term conservation of coastal lands/waters", quote := "the obtaining of a real property" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3951», "7/B", some 8⟩, rules := [{ kind := .definition, who := "coastal wetlands conservation project", what := "restoration, management, or enhancement conducted on long-term conserved coastal lands/waters", quote := "the restoration, management, or enhancement of" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3951», "8", some 9⟩, rules := [{ kind := .definition, who := "Governor", what := "Governor of Louisiana", quote := "“Governor” means the Governor of Louisiana;" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3951», "9", some 10⟩, rules := [{ kind := .definition, who := "Task Force", what := "Louisiana Coastal Wetlands Conservation and Restoration Task Force", quote := "“Task Force” means the Louisiana Coastal" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3951», "10", some 11⟩, rules := [{ kind := .definition, who := "Director", what := "Director of the United States Fish and Wildlife Service", quote := "“Director” means the Director of the" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s3952 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s3952»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s3952», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3952», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "convene Task Force to initiate list preparation", when := "within 45 days after November 29, 1990", quote := "Secretary shall convene the Task Force" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3952», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "convene Task Force meetings to ensure annual transmittal", quote := "Secretary shall convene meetings of the Task" },
-        { kind := .power, who := "Task Force", what := "produce list by majority vote if necessary", quote := "Task Force shall produce the list" },
-        { kind := .prohibition, who := "Task Force", what := "do not place project without lead concurrence", quote := "no coastal wetlands restoration project shall be" },
-        { kind := .duty, who := "constructor", what := "construct projects consistent with Mississippi River navigation or flood control", quote := "shall be constructed consistent with" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3952», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "transmit priority project list to Congress", when := "within 1 year after November 29, 1990", refs := [⟨UsLaw.Usc.T16.«s3952», "a/1", some 1⟩], quote := "Secretary shall transmit to the Congress" },
-        { kind := .duty, who := "Task Force members", what := "update list annually", quote := "list shall be updated annually" },
-        { kind := .duty, who := "Secretary", what := "transmit annual updated list with status and statement", quote := "transmitted by the Secretary to the Congress" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3952», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3952», "a/4/A", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3952», "a/4/A/i", some 6⟩, rules := [{ kind := .duty, who := "Task Force", what := "identify coastal area covered by restoration project", quote := "identification, by map or other means" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3952», "a/4/A/ii", some 7⟩, rules := [{ kind := .duty, who := "Task Force", what := "include detailed description, timetable, and cost for project", quote := "detailed description of each proposed coastal" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3952», "a/4/B", some 8⟩, rules := [{ kind := .effect, who := "project list", what := "include only projects substantially completable within 5 years", exc := ["subsection (b) plan becomes effective"], refs := [⟨UsLaw.Usc.T16.«s3952», "b", some 11⟩], quote := "list shall include only those coastal" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3952», "a/4/C", some 9⟩, rules := [{ kind := .effect, who := "project list", what := "include only projects identified in subsection (b) plan", cond := ["subsection (b) plan becomes effective"], refs := [⟨UsLaw.Usc.T16.«s3952», "b", some 11⟩], quote := "list shall include only those coastal" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3952», "a/5", some 10⟩, rules := [{ kind := .duty, who := "Secretary", what := "allocate funds among Task Force members", quote := "Secretary shall, with the funds made" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3952», "b", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3952», "b/1", some 12⟩, rules := [{ kind := .duty, who := "Task Force", what := "prepare coastal wetlands restoration plan", when := "within 3 years from November 29, 1990", quote := "Task Force shall prepare a plan" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3952», "b/2", some 13⟩, rules := [{ kind := .purpose, who := "restoration plan", what := "develop comprehensive approach to restore Louisiana coastal wetlands", quote := "purpose of the restoration plan is" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3952», "b/3", some 14⟩, rules := [{ kind := .duty, who := "Task Force", what := "seek to integrate specified feasibility study and plan", quote := "Task Force shall seek to integrate" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3952», "b/4", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3952», "b/4/A", some 16⟩, rules := [{ kind := .duty, who := "Task Force", what := "identify entire coastal wetlands area in State", quote := "identification of the entire area in" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3952», "b/4/B", some 17⟩, rules := [{ kind := .duty, who := "Task Force", what := "identify coastal areas in need of projects", quote := "identification, by map or other means" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3952», "b/4/C", some 18⟩, rules := [{ kind := .duty, who := "Task Force", what := "identify high priority coastal wetlands restoration projects", refs := [⟨UsLaw.Usc.T16.«s3952», "b/4/B", some 17⟩], quote := "identification of high priority coastal wetlands" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3952», "b/4/D", some 19⟩, rules := [{ kind := .duty, who := "Task Force", what := "list coastal wetlands restoration projects in priority order", refs := [⟨UsLaw.Usc.T16.«s3952», "a", some 0⟩], quote := "listing of such coastal wetlands restoration" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3952», "b/4/E", some 20⟩, rules := [{ kind := .duty, who := "Task Force", what := "provide detailed description and justification for each project", quote := "detailed description of each proposed coastal" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3952», "b/4/F", some 21⟩, rules := [{ kind := .duty, who := "Task Force", what := "include proposed activities for each project", quote := "proposed activities to be carried out" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3952», "b/4/G", some 22⟩, rules := [{ kind := .duty, who := "Task Force", what := "include benefits to be realized by each project", quote := "benefits to be realized by each such" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3952», "b/4/H", some 23⟩, rules := [{ kind := .duty, who := "Task Force", what := "include estimated timetable for project completion", quote := "estimated timetable for completion of each" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3952», "b/4/I", some 24⟩, rules := [{ kind := .duty, who := "Task Force", what := "include estimate of cost for each project", quote := "estimate of the cost of each" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3952», "b/4/J", some 25⟩, rules := [{ kind := .duty, who := "Task Force", what := "identify lead member for each listed project", quote := "identification of a lead Task Force member" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3952», "b/4/K", some 26⟩, rules := [{ kind := .duty, who := "Task Force", what := "consult with public and provide public review", quote := "consultation with the public and provision" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3952», "b/4/L", some 27⟩, rules := [{ kind := .duty, who := "Task Force", what := "evaluate effectiveness of each project", quote := "evaluation of the effectiveness of each" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3952», "b/5", some 28⟩, rules := [{ kind := .power, who := "Task Force", what := "modify restoration plan as necessary", quote := "Task Force may modify the restoration" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3952», "b/6", some 29⟩, rules := [{ kind := .duty, who := "Secretary", what := "submit completed restoration plan to Congress", quote := "Secretary shall submit the plan to" },
-        { kind := .effect, who := "restoration plan", what := "become effective 90 days after submission to Congress", when := "90 days after submission", quote := "restoration plan shall become effective ninety" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3952», "b/7", some 30⟩, rules := [{ kind := .duty, who := "Task Force", what := "submit plan evaluation report to Congress triennially", when := "at least every 3 years", quote := "Task Force shall provide a report" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3952», "c", some 31⟩, rules := [{ kind := .effect, who := "benefits of qualifying project", what := "deemed to exceed costs where determination is required", quote := "deemed to exceed the costs of" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3952», "d", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3952», "d/1", some 33⟩, rules := [{ kind := .duty, who := "Secretary", what := "ensure actions are consistent with restoration plan", exc := ["emergency actions"], quote := "Secretary, in consultation with the Director" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3952», "d/2", some 34⟩, rules := [{ kind := .duty, who := "Secretary of Commerce", what := "approve plan as coastal zone management program amendment", cond := ["requested by Governor of Louisiana"], quote := "Secretary of Commerce shall approve the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3952», "e", some 35⟩, rules := [{ kind := .duty, who := "Secretary", what := "allocate funds among Task Force members for projects", quote := "Secretary shall, with the funds made" },
-        { kind := .prohibition, who := "Secretary", what := "do not fund project lacking long-term conservation conditions", quote := "Secretary shall not fund a coastal" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3952», "f", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3952», "f/1", some 37⟩, rules := [{ kind := .effect, who := "Federal share", what := "provide 75 percent of project cost", amt := "75%", quote := "shall provide 75 percent of the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3952», "f/2", some 38⟩, rules := [{ kind := .effect, who := "Federal share", what := "provide 85 percent of project cost", cond := ["conservation plan approved pursuant to ref"], amt := "85%", quote := "shall be 85 percent of the" },
-        { kind := .effect, who := "Federal share", what := "revert to 75 percent of project cost", cond := ["State fails reasonable steps"], exc := ["90 days elapsed after notice or hearing"], amt := "75%", quote := "revert to 75 percent of the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3952», "f/3", some 39⟩, rules := [{ kind := .duty, who := "State", what := "contribute non-Federal share with at least 5% cash", amt := ">= 5% cash", quote := "State share shall consist of a" },
-        { kind := .permission, who := "State", what := "provide balance of share through land, easements, or in-kind", quote := "balance of such State share may" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3952», "f/4", some 40⟩, rules := [{ kind := .exemption, who := "specified projects", what := "exempt from cost-sharing provisions of this subsection", refs := [⟨UsLaw.Usc.T16.«s3952», "f/1", some 37⟩, ⟨UsLaw.Usc.T16.«s3952», "f/2", some 38⟩, ⟨UsLaw.Usc.T16.«s3952», "f/3", some 39⟩, ⟨UsLaw.Usc.T16.«s3952», "f/5", some 41⟩], quote := "shall not affect the existing cost-sharing" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3952», "f/5", some 41⟩, rules := [{ kind := .effect, who := "Federal share", what := "provide 90 percent of cost in 1996 and 1997", cond := ["conservation plan approved", "Secretary determines reduction"], amt := "90%", quote := "shall provide 90 percent of the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41] }
-
-noncomputable def c_s3953 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s3953»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s3953», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3953», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary, Director, and Administrator", what := "enter into agreement with Governor upon notification", refs := [⟨UsLaw.Usc.T16.«s3953», "a/2", some 2⟩], quote := "directed to enter into an agreement" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3953», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3953», "a/2/A", some 3⟩, rules := [{ kind := .duty, who := "Secretary, Director, and Administrator", what := "enter into agreement with State under subparagraph (B)", refs := [⟨UsLaw.Usc.T16.«s3953», "a/2/B", some 4⟩], quote := "shall promptly enter into an agreement" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3953», "a/2/B", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3953», "a/2/B/i", some 5⟩, rules := [{ kind := .duty, who := "agreement", what := "set process for State to develop conservation plan", quote := "set forth a process by which" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3953», "a/2/B/ii", some 6⟩, rules := [{ kind := .duty, who := "agreement", what := "designate single State agency to develop plan", quote := "designate a single agency of the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3953», "a/2/B/iii", some 7⟩, rules := [{ kind := .duty, who := "agreement", what := "assure public and agency participation in plan development", quote := "assure an opportunity for participation in" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3953», "a/2/B/iv", some 8⟩, rules := [{ kind := .duty, who := "agreement", what := "obligate State to submit plan within 3 years", exc := ["extended by the parties"], quote := "obligate the State, not later than" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3953», "a/2/B/v", some 9⟩, rules := [{ kind := .duty, who := "agreement", what := "obligate State to implement plan upon approval", quote := "obligate the State to implement the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3953», "a/3", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3953», "a/3/A", some 11⟩, rules := [{ kind := .duty, who := "Administrator", what := "grant up to 75 percent of plan development costs", amt := "<= 75%", quote := "make grants during the development of" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3953», "a/3/B", some 12⟩, rules := [{ kind := .duty, who := "Secretary, Director, and Administrator", what := "provide technical assistance to State for plan development", quote := "shall provide technical assistance to the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3953», "b", some 13⟩, rules := [{ kind := .purpose, who := "conservation plan", what := "achieve no net loss of coastal wetlands from development", quote := "goal of achieving no net loss" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3953», "c", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3953», "c/1", some 15⟩, rules := [{ kind := .duty, who := "conservation plan", what := "identify entire coastal wetlands area in State", quote := "identification of the entire coastal area" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3953», "c/2", some 16⟩, rules := [{ kind := .duty, who := "conservation plan", what := "designate single State agency for implementation and enforcement", quote := "designation of a single State agency" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3953», "c/3", some 17⟩, rules := [{ kind := .duty, who := "conservation plan", what := "identify additional State measures to achieve no net loss", quote := "identification of measures that the State" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3953», "c/4", some 18⟩, rules := [{ kind := .duty, who := "conservation plan", what := "include wetlands accounting system for development impacts", quote := "system that the State shall implement" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3953», "c/5", some 19⟩, rules := [{ kind := .duty, who := "conservation plan", what := "include assurances of adequate personnel, funding, and authority", quote := "satisfactory assurances that the State will" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3953», "c/6", some 20⟩, rules := [{ kind := .duty, who := "conservation plan", what := "include public education program on wetlands conservation", quote := "program to be carried out by" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3953», "c/7", some 21⟩, rules := [{ kind := .duty, who := "conservation plan", what := "include program encouraging low-impact development technology", quote := "program to encourage the use of" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3953», "c/8", some 22⟩, rules := [{ kind := .duty, who := "conservation plan", what := "include program for options encouraging private wetlands conservation", quote := "program for the review, evaluation, and" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3953», "d", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3953», "d/1", some 24⟩, rules := [{ kind := .duty, who := "Secretary, Director, and Administrator", what := "approve or disapprove plan within 180 days of receipt", when := "within 180 days", quote := "approve or disapprove it" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3953», "d/2", some 25⟩, rules := [{ kind := .duty, who := "Secretary, Director, and Administrator", what := "approve conservation plan meeting statutory criteria", refs := [⟨UsLaw.Usc.T16.«s3953», "a", some 0⟩, ⟨UsLaw.Usc.T16.«s3953», "d/2/A", some 26⟩, ⟨UsLaw.Usc.T16.«s3953», "d/2/B", some 27⟩, ⟨UsLaw.Usc.T16.«s3953», "d/2/C", some 28⟩], quote := "shall approve a conservation plan submitted" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3953», "d/2/A", some 26⟩, rules := [{ kind := .effect, who := "approval condition", what := "State must have adequate authority to implement plan", quote := "State has adequate authority to fully" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3953», "d/2/B", some 27⟩, rules := [{ kind := .effect, who := "approval condition", what := "plan must be adequate to attain no net loss", quote := "adequate to attain the goal of" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3953», "d/2/C", some 28⟩, rules := [{ kind := .effect, who := "approval condition", what := "plan must be developed in accordance with agreement", refs := [⟨UsLaw.Usc.T16.«s3953», "a", some 0⟩], quote := "developed in accordance with terms of" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3953», "e", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3953», "e/1", some 30⟩, rules := [{ kind := .duty, who := "Secretary, Director, and Administrator", what := "submit explanation to Governor if plan noncompliant", refs := [⟨UsLaw.Usc.T16.«s3953», "d", some 23⟩], quote := "submit to the Governor a statement" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3953», "e/2", some 31⟩, rules := [{ kind := .duty, who := "Secretary, Director, and Administrator", what := "determine within 90 days if modifications bring compliance", when := "within 90 days", refs := [⟨UsLaw.Usc.T16.«s3953», "d", some 23⟩], quote := "shall have ninety days to determine" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3953», "e/3", some 32⟩, rules := [{ kind := .effect, who := "modified plan", what := "deemed approved upon expiration of 90-day inaction period", when := "90 days after submission", quote := "deemed to be approved effective upon" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3953», "f", some 33⟩, rules := [{ kind := .effect, who := "amended plan", what := "considered new plan subject to section requirements", exc := ["minor changes"], quote := "considered a new plan and shall" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3953», "g", some 34⟩, rules := [{ kind := .duty, who := "State", what := "implement approved conservation plan", quote := "shall be implemented as provided therein" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3953», "h", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3953», "h/1", some 36⟩, rules := [{ kind := .duty, who := "Secretary, Director, and Administrator", what := "report to Congress on conservation plan status", when := "within 180 days after agreement", refs := [⟨UsLaw.Usc.T16.«s3953», "a", some 0⟩, ⟨UsLaw.Usc.T16.«s3953», "c", some 14⟩], quote := "report to the Congress as to" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3953», "h/2", some 37⟩, rules := [{ kind := .duty, who := "Secretary, Director, and Administrator", what := "report to Congress biennially on plan status and effectiveness", when := "every 24 months", quote := "report to the Congress on the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37] }
-
-noncomputable def c_s3954 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s3954»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s3954», "a", some 0⟩, rules := [{ kind := .duty, who := "Director", what := "make matching grants to coastal States for conservation", quote := "make matching grants to any coastal" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3954», "b", some 1⟩, rules := [{ kind := .power, who := "Director", what := "provide matching moneys to coastal State submitting proposal", refs := [⟨UsLaw.Usc.T16.«s3954», "b/1", some 2⟩, ⟨UsLaw.Usc.T16.«s3954», "b/2", some 3⟩, ⟨UsLaw.Usc.T16.«s3954», "d", some 5⟩], quote := "Director may grant or otherwise provide" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3954», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Director", what := "prioritize projects consistent with National Wetlands Priority Conservation Plan", quote := "consistent with the National Wetlands Priority" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3954», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Director", what := "prioritize projects in States with dedicated acquisition funding", quote := "in coastal States that have established" },
-        { kind := .duty, who := "Director", what := "give priority consideration to maritime forests on barrier islands", quote := "priority consideration shall be given to" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3954», "c", some 4⟩, rules := [{ kind := .prohibition, who := "Director", what := "do not grant matching moneys without long-term conservation terms", quote := "Director may only grant or otherwise" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3954», "d", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3954», "d/1", some 6⟩, rules := [{ kind := .effect, who := "Federal matching grant", what := "limited to 50 percent of total project costs", amt := "<= 50%", quote := "not to exceed 50 percent of" },
-        { kind := .effect, who := "Federal matching grant", what := "may cover up to 75 percent if dedicated funding exists", amt := "<= 75%", refs := [⟨UsLaw.Usc.T16.«s3954», "d/1/A", some 7⟩, ⟨UsLaw.Usc.T16.«s3954», "d/1/B", some 8⟩], quote := "not to exceed 75 percent of" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3954», "d/1/A", some 7⟩, rules := [{ kind := .effect, who := "dedicated funding mechanism", what := "qualifying trust fund whose principal is not spent", quote := "trust fund from which the principal" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3954», "d/1/B", some 8⟩, rules := [{ kind := .effect, who := "dedicated funding mechanism", what := "fund derived from dedicated recurring source of monies", quote := "fund derived from a dedicated recurring" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3954», "d/2", some 9⟩, rules := [{ kind := .duty, who := "coastal State", what := "derive required matching moneys from non-Federal source", quote := "derived from a non-Federal source" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3954», "d/3", some 10⟩, rules := [{ kind := .permission, who := "coastal State", what := "use non-Federal in-kind contributions for matching share", quote := "in-kind contributions of property or personnel" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3954», "e", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3954», "e/1", some 12⟩, rules := [{ kind := .power, who := "Director", what := "make partial matching payments as project progresses", refs := [⟨UsLaw.Usc.T16.«s3954», "d", some 5⟩], quote := "Director may from time to time" },
-        { kind := .prohibition, who := "Director", what := "do not exceed Federal pro rata share in payments", refs := [⟨UsLaw.Usc.T16.«s3954», "d", some 5⟩], quote := "shall not be more than the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3954», "e/2", some 13⟩, rules := [{ kind := .power, who := "Director", what := "agree to pay remaining Federal share from subsequent moneys", quote := "Director may enter into agreements to" },
-        { kind := .effect, who := "liability of United States", what := "contingent upon continued availability of funds", quote := "liability of the United States under" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3954», "f", some 14⟩, rules := [{ kind := .duty, who := "Director", what := "direct National Wetland Inventory to update Texas wetlands maps", scope := "Texas", quote := "Director shall, with the funds made" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s3955 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s3955»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s3955», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3955», "a/1", some 1⟩, rules := [{ kind := .appropriation, who := "Congress", what := "make Task Force planning expenditures", amt := "<= $5,000,000 annually; 70 percent", refs := [⟨UsLaw.Usc.T16.«s3955», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T16.«s3955», "a/1/B", some 3⟩, ⟨UsLaw.Usc.T16.«s3955», "a/1/C", some 4⟩, ⟨UsLaw.Usc.T16.«s3955», "a/1/D", some 5⟩, ⟨UsLaw.Usc.T16.«s3955», "a/1/E", some 6⟩], quote := "not to exceed the aggregate amount" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3955», "a/1/A", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3955», "a/1/B", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3955», "a/1/C", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3955», "a/1/D", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3955», "a/1/E", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3955», "a/2", some 7⟩, rules := [{ kind := .appropriation, who := "Congress", what := "carry out priority coastal wetlands restoration projects", amt := "70 percent", quote := "to carry out coastal wetlands restoration" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3955», "a/3", some 8⟩, rules := [{ kind := .appropriation, who := "Congress", what := "carry out priority wetlands restoration projects", amt := "70 percent", quote := "to carry out wetlands restoration projects" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3955», "a/4", some 9⟩, rules := [{ kind := .appropriation, who := "Congress", what := "grant funds to assist State conservation plan", amt := "<= $2,500,000 annually, <= $10,000,000 total", quote := "to make grants not to exceed" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3955», "b", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3955», "b/1", some 11⟩, rules := [{ kind := .appropriation, who := "Director", what := "make coastal wetlands conservation project grants", exc := ["eligible to receive funding under subsection (a)"], amt := "15 percent", quote := "to any coastal State, except States" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3955», "b/2", some 12⟩, rules := [{ kind := .appropriation, who := "Director", what := "grant funds for Texas wetlands assessment", amt := "$2,500,000 total", quote := "in the amount of $2,500,000 in" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3955», "c", some 13⟩, rules := [{ kind := .appropriation, who := "Secretary of the Interior", what := "allocate funds for coastal wetlands conservation projects", amt := "15 percent", quote := "15 percent shall be available to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s3956 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s3956»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s3956», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "carry out aquatic and associated ecosystem projects", quote := "The Secretary is authorized to carry" },
-        { kind := .duty, who := "Secretary", what := "give projects equal consideration with navigation projects", quote := "the Secretary shall give such projects" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3956», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "study feasibility of modifying navigation projects", quote := "directed to study the feasibility of" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s3957 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s3957»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s3957», "a", some 0⟩, rules := [{ kind := .duty, who := "Task Force", what := "issue guidelines for Louisiana environmental banks", when := "not later than 1 year after December 16, 2016", scope := "Louisiana", quote := "the Task Force shall, after public" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3957», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3957», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Task Force", what := "include bank establishment and approval procedures", quote := "set forth procedures for establishment and" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3957», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Task Force", what := "establish bank siting criteria enhancing resilience", quote := "establish criteria for siting of environmental" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3957», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Task Force", what := "establish criteria ensuring adequate financial assurances", quote := "establish criteria that ensure environmental banks" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3957», "b/4", some 5⟩, rules := [{ kind := .duty, who := "Task Force", what := "prohibit credit use where existing bank available", refs := [⟨UsLaw.Usc.T33.«s1344», "", none⟩], quote := "stipulate that credits from environmental banks" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3957», "b/5", some 6⟩, rules := [{ kind := .duty, who := "Task Force", what := "establish performance criteria for environmental banks", quote := "establish performance criteria for environmental banks" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3957», "b/6", some 7⟩, rules := [{ kind := .duty, who := "Task Force", what := "establish criteria and assurance for monitoring", quote := "establish criteria and financial assurance for" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3957», "c", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3957», "c/1", some 9⟩, rules := [{ kind := .definition, who := "environmental bank", what := "project to restore natural resources for credits", quote := "the term “environmental bank” means a" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3957», "c/2", some 10⟩, rules := [{ kind := .permission, who := "person", what := "use mitigation credits to satisfy federal liability", quote := "Mitigation credits created from environmental banks" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3957», "d", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3957», "d/1", some 12⟩, rules := [{ kind := .duty, who := "person", what := "comply with all applicable federal laws", refs := [⟨UsLaw.Usc.T16.«s3957», "d/1/A", some 13⟩, ⟨UsLaw.Usc.T16.«s3957», "d/1/B", some 14⟩, ⟨UsLaw.Usc.T16.«s3957», "d/1/C", some 15⟩, ⟨UsLaw.Usc.T16.«s3957», "d/1/D", some 16⟩, ⟨UsLaw.Usc.T16.«s3957», "d/1/E", some 17⟩], quote := "shall comply with all applicable requirements" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3957», "d/1/A", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3957», "d/1/B", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3957», "d/1/C", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3957», "d/1/D", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3957», "d/1/E", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3957», "d/2", some 18⟩, rules := [{ kind := .effect, who := "section", what := "does not affect preexisting authority or requirements", refs := [⟨UsLaw.Usc.T16.«s3957», "d/2/A", some 19⟩, ⟨UsLaw.Usc.T16.«s3957», "d/2/B", some 20⟩], quote := "Nothing in this section may be" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3957», "d/2/A", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3957», "d/2/B", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s3957», "e", some 21⟩, rules := [{ kind := .prohibition, who := "person", what := "create or approve environmental banks", when := "after 14 years after December 16, 2016", quote := "No new environmental bank may be" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
-
-noncomputable def c_s4001 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4001»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4001», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4001», "1", some 0⟩, rules := [{ kind := .purpose, who := "Congress", what := "recognize commercial fishing industry contribution to economy", quote := "the commercial fishing industry of the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4001», "2", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "recognize commercial fisheries employment provision", quote := "the commercial fisheries of the United" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4001», "3", some 2⟩, rules := [{ kind := .purpose, who := "Congress", what := "recognize nutritional value of fish", quote := "fish contribute an important nutritional component" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4001», "4", some 3⟩, rules := [{ kind := .purpose, who := "Congress", what := "recognize health benefits of seafood consumption", quote := "increased consumption of seafood in the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4001», "5", some 4⟩, rules := [{ kind := .purpose, who := "Congress", what := "recognize insufficiency of federal development programs", quote := "Federally supported development programs for commercial" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4001», "6", some 5⟩, rules := [{ kind := .purpose, who := "Congress", what := "recognize underutilization of fish species", quote := "many fish species are underutilized by" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4001», "7", some 6⟩, rules := [{ kind := .purpose, who := "Congress", what := "recognize potential for expansion of fishing industry", quote := "the United States fishing industry has" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s4002 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4002»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4002», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4002», "1", some 0⟩, rules := [{ kind := .purpose, who := "chapter", what := "strengthen competitive position of commercial fishing industry", quote := "strengthen the competitive position of the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4002», "2", some 1⟩, rules := [{ kind := .purpose, who := "chapter", what := "encourage development of all harvestable fish species", quote := "encourage the development and utilization of" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4002», "3", some 2⟩, rules := [{ kind := .purpose, who := "chapter", what := "encourage utilization of domestically produced fish", quote := "encourage the utilization of domestically-produced fish" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4002», "4", some 3⟩, rules := [{ kind := .purpose, who := "chapter", what := "help develop quality and efficiency methods", quote := "help the United States fishing industry" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4002», "5", some 4⟩, rules := [{ kind := .purpose, who := "chapter", what := "educate and inform consumers on fish use", quote := "educate and inform consumers on the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4002», "6", some 5⟩, rules := [{ kind := .purpose, who := "chapter", what := "coordinate fisheries marketing and research programs", quote := "develop better coordination of fisheries marketing" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4002», "7", some 6⟩, rules := [{ kind := .purpose, who := "chapter", what := "educate public about nutritional value of fish", quote := "educate and inform the public about" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s4003 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4003»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4003», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4003», "1", some 0⟩, rules := [{ kind := .definition, who := "consumer education", what := "actions undertaken informing consumers regarding fish consumption", quote := "“consumer education” means actions undertaken to" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4003», "2", some 1⟩, rules := [{ kind := .definition, who := "council", what := "seafood promotional council established under cited provision", quote := "“council” means a seafood promotional council" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4003», "3", some 2⟩, rules := [{ kind := .definition, who := "fish", what := "aquatic animal life used for human consumption", exc := ["marine mammals and seabirds"], quote := "“fish” means finfish, mollusks, crustaceans" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4003», "4", some 3⟩, rules := [{ kind := .definition, who := "Fund", what := "Fisheries Promotional Fund established under cited provision", quote := "“Fund” means the Fisheries Promotional Fund" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4003», "5", some 4⟩, rules := [{ kind := .definition, who := "harvester", what := "individual catching or growing fish for sale", quote := "“harvester” means any individual who is" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4003», "6", some 5⟩, rules := [{ kind := .definition, who := "importer", what := "person importing fish or acting as agent", quote := "“importer” means any person in the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4003», "7", some 6⟩, rules := [{ kind := .definition, who := "marketer", what := "person selling fish in wholesale retail trade", exc := ["primary business function is processing or packaging"], quote := "“marketer” means any person who is" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4003», "8", some 7⟩, rules := [{ kind := .definition, who := "marketing and promotion", what := "activity aimed at encouraging consumption of fish", quote := "“marketing and promotion” means an activity" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4003», "9", some 8⟩, rules := [{ kind := .definition, who := "member", what := "person serving on National Council or council", quote := "“member” means any person serving on" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4003», "10", some 9⟩, rules := [{ kind := .definition, who := "National Council", what := "National Fish and Seafood Promotional Council", quote := "“National Council” means the National Fish" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4003», "11", some 10⟩, rules := [{ kind := .definition, who := "person", what := "individual or organized entity under law", quote := "“person” means any individual, group of" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4003», "12", some 11⟩, rules := [{ kind := .definition, who := "processor", what := "person preparing or packaging fish for sale", quote := "“processor” means any person who is" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4003», "13", some 12⟩, rules := [{ kind := .definition, who := "receiver", what := "person owning fish vessels or acquiring fish", quote := "“receiver” means any person who owns" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4003», "14", some 13⟩, rules := [{ kind := .definition, who := "research", what := "research advancing desirability or quality of fish", quote := "“research” means any type of research" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4003», "15", some 14⟩, rules := [{ kind := .definition, who := "sector", what := "any of the designated industry or consumer sectors", refs := [⟨UsLaw.Usc.T16.«s4003», "15/A", some 15⟩, ⟨UsLaw.Usc.T16.«s4003», "15/B", some 16⟩, ⟨UsLaw.Usc.T16.«s4003», "15/C", some 17⟩, ⟨UsLaw.Usc.T16.«s4003», "15/D", some 18⟩, ⟨UsLaw.Usc.T16.«s4003», "15/E", some 19⟩, ⟨UsLaw.Usc.T16.«s4003», "15/F", some 20⟩], quote := "“sector” means—" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4003», "15/A", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4003», "15/B", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4003», "15/C", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4003», "15/D", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4003», "15/E", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4003», "15/F", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4003», "16", some 21⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of Commerce or designee", quote := "“Secretary” means the Secretary of Commerce" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4003», "17", some 22⟩, rules := [{ kind := .definition, who := "United States", what := "the States, territories, possessions, and commonwealths", quote := "“United States” means the several States" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
-
-noncomputable def c_s4004 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4004»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4004», "a", some 0⟩, rules := [{ kind := .establishment, who := "Congress", what := "National Fish and Seafood Promotional Council", quote := "There is established the National Fish" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4004», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4004», "b/1", some 2⟩, rules := [{ kind := .effect, who := "National Council", what := "composed of Secretary and fifteen voting members", quote := "The National Council shall be composed" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4004», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "nominator", what := "submit nominations in prescribed manner", quote := "Nominations for appointees shall be submitted" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4004», "c", some 4⟩, rules := [{ kind := .effect, who := "National Council", what := "comprised of regional representation from four regions", quote := "The National Council shall be comprised" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4004», "d", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4004», "d/1", some 6⟩, rules := [{ kind := .effect, who := "voting members", what := "composition of fifteen voting members", refs := [⟨UsLaw.Usc.T16.«s4004», "d/1/A", some 7⟩, ⟨UsLaw.Usc.T16.«s4004», "d/1/B", some 8⟩, ⟨UsLaw.Usc.T16.«s4004», "d/1/C", some 9⟩, ⟨UsLaw.Usc.T16.«s4004», "d/1/D", some 10⟩, ⟨UsLaw.Usc.T16.«s4004», "d/1/E", some 11⟩, ⟨UsLaw.Usc.T16.«s4004», "d/1/F", some 12⟩], quote := "The voting members of the National" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4004», "d/1/A", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4004», "d/1/B", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4004», "d/1/C", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4004», "d/1/D", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4004», "d/1/E", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4004», "d/1/F", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4004», "d/2", some 13⟩, rules := [{ kind := .effect, who := "voting members", what := "regional member allocations among industry roles", refs := [⟨UsLaw.Usc.T16.«s4004», "d/1/A", some 7⟩, ⟨UsLaw.Usc.T16.«s4004», "d/1/B", some 8⟩, ⟨UsLaw.Usc.T16.«s4004», "d/1/C", some 9⟩, ⟨UsLaw.Usc.T16.«s4004», "d/1/D", some 10⟩], quote := "one shall be a harvester, one" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4004», "e", some 14⟩, rules := [{ kind := .effect, who := "member", what := "appointed for term of 4 years", quote := "Members of the National Council shall" },
-        { kind := .power, who := "Secretary", what := "appoint new member to fill vacancy", when := "within sixty days", quote := "The Secretary shall appoint a new" },
-        { kind := .permission, who := "member", what := "remain on Council until successor appointed", quote := "Any member may remain on the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4004», "f", some 15⟩, rules := [{ kind := .duty, who := "National Council", what := "annually elect Chairman by majority vote", cond := ["quorum is present"], quote := "The National Council shall annually elect" },
-        { kind := .effect, who := "National Council", what := "ten members constitute a quorum", quote := "Ten members of the National Council" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4004», "g", some 16⟩, rules := [{ kind := .duty, who := "National Council", what := "first meet", when := "within 180 days after November 14, 1986", quote := "The National Council shall first meet" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4004», "h", some 17⟩, rules := [{ kind := .right, who := "member", what := "serve without compensation and receive travel reimbursement", quote := "Members of the National Council shall" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s4005 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4005»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4005», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4005», "a/1", some 1⟩, rules := [{ kind := .duty, who := "National Council", what := "submit annual marketing and promotion plan", quote := "prepare and submit to the Secretary," }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4005», "a/2", some 2⟩, rules := [{ kind := .duty, who := "National Council", what := "submit annual budget of expenses and disbursements", quote := "prepare and submit to the Secretary," }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4005», "a/3", some 3⟩, rules := [{ kind := .duty, who := "National Council", what := "maintain accounting records of funds entrusted", quote := "maintain accounting records of the receipt" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4005», "a/4", some 4⟩, rules := [{ kind := .duty, who := "National Council", what := "maintain books and records determined appropriate", quote := "maintain such books and records as" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4005», "a/5", some 5⟩, rules := [{ kind := .duty, who := "National Council", what := "submit reports or proposals to Secretary", quote := "prepare and submit to the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4005», "b", some 6⟩, rules := [{ kind := .effect, who := "annual marketing and promotion plan", what := "objectives of annual plan", refs := [⟨UsLaw.Usc.T16.«s4005», "b/1", some 7⟩, ⟨UsLaw.Usc.T16.«s4005», "b/2", some 8⟩, ⟨UsLaw.Usc.T16.«s4005», "b/3", some 9⟩], quote := "Each annual marketing and promotion plan" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4005», "b/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4005», "b/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4005», "b/3", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4005», "c", some 10⟩, rules := [{ kind := .prohibition, who := "National Council", what := "reference private brand or use deceptive acts", quote := "shall contain no reference to a" },
-        { kind := .prohibition, who := "National Council", what := "promote consumption of single fish species", exc := ["generic illustrations in promoting consumption"], quote := "may not promote the consumption or" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4005», "d", some 11⟩, rules := [{ kind := .power, who := "National Council", what := "employ executive director and staff", amt := "<= Senior Executive Service Level 6", quote := "The National Council may employ and" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4005», "e", some 12⟩, rules := [{ kind := .power, who := "National Council", what := "enter into referendum funding agreements", quote := "The National Council may enter into" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4005», "f", some 13⟩, rules := [{ kind := .power, who := "National Council", what := "enter into agreements to carry out activities", quote := "enter into agreements to develop and" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4005», "g", some 14⟩, rules := [{ kind := .effect, who := "National Council", what := "ceases to exist", when := "on December 31, 1991", quote := "The National Council shall cease to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s4006 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4006»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4006», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4006», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "review and approve plan and budget", when := "within sixty days after submission", quote := "review the annual marketing and promotion" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4006», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "administer Fund and withdraw sums", refs := [⟨UsLaw.Usc.T16.«s4006», "b", some 6⟩], quote := "administer the Fund and, in accordance" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4006», "a/3", some 3⟩, rules := [{ kind := .power, who := "Secretary", what := "promulgate regulations", quote := "promulgate regulations necessary to carry out" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4006», "a/4", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide administrative assistance to Council", quote := "provide such administrative assistance as the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4006», "a/5", some 5⟩, rules := [{ kind := .duty, who := "Secretary", what := "make initial Council appointments", when := "within ninety days after November 14, 1986", quote := "make all initial appointments to the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4006», "b", some 6⟩, rules := [{ kind := .duty, who := "Secretary", what := "withdraw sums from Fund upon Council request", exc := ["requested purposes not likely to further chapter"], quote := "The Secretary shall make withdrawals of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s4007 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4007»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4007», "", none⟩, rules := [{ kind := .permission, who := "person", what := "make voluntary payments to assist National Council", quote := "Any person may make voluntary payments" },
-        { kind := .duty, who := "Secretary", what := "deposit voluntary payments into Fund", refs := [⟨UsLaw.Usc.T16.«s4008», "", none⟩], quote := "The Secretary shall deposit such payments" }] }],
-    worded := [none] }
-
-noncomputable def c_s4008 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4008»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4008», "a", some 0⟩, rules := [{ kind := .establishment, who := "Congress", what := "Fisheries Promotional Fund", quote := "There is established in the Treasury" },
-        { kind := .effect, who := "Fisheries Promotional Fund", what := "available to carry out plan and budget", quote := "The Fund shall be available, to" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4008», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4008», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "deposit transferred moneys into Fund", quote := "the moneys transferred to the Fund" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4008», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "deposit voluntary payments into Fund", refs := [⟨UsLaw.Usc.T16.«s4007», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4008», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "deposit investment receipts into Fund", refs := [⟨UsLaw.Usc.T16.«s4008», "c", some 5⟩], quote := "receipts from investments made under subsection" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4008», "c", some 5⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "keep unneeded sums in interest-bearing accounts", quote := "Sums in the Fund that are" },
-        { kind := .duty, who := "Secretary of the Treasury", what := "deposit investment revenue into Fund", quote := "Any revenue accruing from such deposits" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4008», "d", some 6⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize appropriations from Fund", when := "FY 1987 through FY 1991", quote := "There are authorized to be appropriated" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s4009 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4009»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4009», "a", some 0⟩, rules := [{ kind := .permission, who := "persons meeting b/6 requirements", what := "file application for charter for seafood marketing council", refs := [⟨UsLaw.Usc.T16.«s4009», "b/6", some 7⟩], quote := "may be filed by persons" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4009», "b", some 1⟩, rules := [{ kind := .procedure, who := "applicants", what := "file proposed charter text with Secretary", refs := [⟨UsLaw.Usc.T16.«s4009», "b/6", some 7⟩], quote := "shall be made by filing" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4009», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "proposed charter", what := "contain council name and establishment proclamation", quote := "the name of the council" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4009», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "proposed charter", what := "declare council purposes and objectives", quote := "a declaration of the purposes" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4009», "b/3", some 4⟩, rules := [{ kind := .procedure, who := "proposed charter", what := "describe species of fish and fish products", quote := "a description of the species" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4009», "b/4", some 5⟩, rules := [{ kind := .procedure, who := "proposed charter", what := "identify sectors and number and terms of representatives", quote := "the identification of each sector" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4009», "b/5", some 6⟩, rules := [{ kind := .procedure, who := "proposed charter", what := "identify sectors subject to establishment referendum", refs := [⟨UsLaw.Usc.T16.«s4009», "e", some 25⟩], quote := "the identification of those sectors" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4009», "b/6", some 7⟩, rules := [{ kind := .procedure, who := "proposed charter", what := "specify minimum requirements for sector participants to vote", refs := [⟨UsLaw.Usc.T16.«s4009», "b/5", some 6⟩], quote := "a specification for each sector" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4009», "b/7/A", some 9⟩, rules := [{ kind := .procedure, who := "proposed charter", what := "describe assessment rate determination procedures", quote := "a description of the procedures" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4009», "b/7/B", some 10⟩, rules := [{ kind := .procedure, who := "proposed charter", what := "state first-year proposed rates on receivers and importers", quote := "the proposed rate or rates" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4009», "b/7/C", some 11⟩, rules := [{ kind := .procedure, who := "proposed charter", what := "state maximum rate increase over preceding period", quote := "the maximum amount an assessment rate" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4009», "b/7/D", some 12⟩, rules := [{ kind := .procedure, who := "proposed charter", what := "state maximum rates imposed during council operation", quote := "the maximum rate or rates that" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4009», "b/8", some 13⟩, rules := [{ kind := .procedure, who := "proposed charter", what := "define quorum and chairman selection procedures", quote := "setting forth the definition of" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4009», "b/9", some 14⟩, rules := [{ kind := .procedure, who := "proposed charter", what := "set proxy voting procedures", quote := "setting forth the voting procedures" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4009», "b/10", some 15⟩, rules := [{ kind := .procedure, who := "proposed charter", what := "include administrative provisions Secretary considers necessary", quote := "such other provisions relating to" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4009», "c", some 16⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "approve proposed charter", exc := ["charter satisfies c/1 and c/2"], refs := [⟨UsLaw.Usc.T16.«s4009», "a", some 0⟩, ⟨UsLaw.Usc.T16.«s4009», "c/1", some 17⟩, ⟨UsLaw.Usc.T16.«s4009», "c/2", some 18⟩], quote := "may not approve a proposed" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4009», "c/1", some 17⟩, rules := [{ kind := .procedure, who := "proposed charter", what := "provide voting members for harvesting, receiving, importing sectors", quote := "the council will have voting" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4009», "c/2", some 18⟩, rules := [{ kind := .procedure, who := "proposed charter", what := "provide members serve uncompensated with expense reimbursement", quote := "members of the council shall" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4009», "d", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4009», "d/1", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4009», "d/1/A", some 21⟩, rules := [{ kind := .duty, who := "Secretary", what := "identify sector participants eligible to participate in referendum", when := "within 180 days of receipt", refs := [⟨UsLaw.Usc.T16.«s4009», "e", some 25⟩], quote := "identify, to the extent practicable" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4009», "d/1/B", some 22⟩, rules := [{ kind := .duty, who := "Secretary", what := "determine if charter includes required sector participant petition", when := "within 180 days of receipt", refs := [⟨UsLaw.Usc.T16.«s4009», "b/3", some 4⟩, ⟨UsLaw.Usc.T16.«s4009», "b/5", some 6⟩], quote := "determine, to the extent practicable" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4009», "d/1/C", some 23⟩, rules := [{ kind := .duty, who := "Secretary", what := "determine if proposed charter complies with law", when := "within 180 days of receipt", quote := "determine if the proposed charter" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4009», "d/2", some 24⟩, rules := [{ kind := .duty, who := "Secretary", what := "advise applicants in writing of reasons for negative determination", cond := ["negative determination made under d/1"], refs := [⟨UsLaw.Usc.T16.«s4009», "d/1", some 20⟩], quote := "shall advise in writing the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4009», "e", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4009», "e/1", some 26⟩, rules := [{ kind := .duty, who := "Secretary", what := "conduct referendum among identified sector participants", when := "within 90 days after determinations", refs := [⟨UsLaw.Usc.T16.«s4009», "d/1", some 20⟩, ⟨UsLaw.Usc.T16.«s4009», "d/1/A", some 21⟩], quote := "shall conduct a referendum on" },
-        { kind := .duty, who := "Secretary", what := "establish council and approve charter by order", cond := ["majority in each sector representing 66% value votes yes"], refs := [⟨UsLaw.Usc.T16.«s4009», "a", some 0⟩, ⟨UsLaw.Usc.T16.«s4009», "b/3", some 4⟩], quote := "shall by order establish the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4009», "e/2", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4009», "e/2/A", some 28⟩, rules := [{ kind := .duty, who := "Secretary", what := "publish proposed charter text and eligible voter list", when := "not less than 30 days prior", refs := [⟨UsLaw.Usc.T16.«s4009», "e", some 25⟩], quote := "publish (by such means as" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4009», "e/2/B", some 29⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide for public comment including public meeting opportunity", when := "not less than 30 days prior", refs := [⟨UsLaw.Usc.T16.«s4009», "e", some 25⟩], quote := "provide for public comment, including" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4009», "e/3/A", some 31⟩, rules := [{ kind := .duty, who := "Secretary", what := "pay all costs of referendum establishing council", refs := [⟨UsLaw.Usc.T16.«s4009», "e", some 25⟩], quote := "shall pay all costs of" },
-        { kind := .duty, who := "council", what := "reimburse Secretary for referendum expenses from assessments", when := "within two years after established", refs := [⟨UsLaw.Usc.T16.«s4009», "e", some 25⟩], quote := "shall reimburse the Secretary for" },
-        { kind := .duty, who := "Secretary", what := "require applicants to post bond and recover if referendum fails", when := "prior to holding referendum", refs := [⟨UsLaw.Usc.T16.«s4009», "e", some 25⟩], quote := "require the applicants to post" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4009», "e/3/B", some 32⟩, rules := [{ kind := .definition, who := "expenses incurred for the conduct of the referendum", what := "additional direct referendum costs excluding Government salaries and overhead", refs := [⟨UsLaw.Usc.T16.«s4009», "e/3/A", some 31⟩], quote := "the term “expenses incurred for" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4009», "f", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4009», "f/1", some 34⟩, rules := [{ kind := .duty, who := "Secretary", what := "solicit council nominations from represented sectors", when := "within 30 days after council established", refs := [⟨UsLaw.Usc.T16.«s4009», "e", some 25⟩, ⟨UsLaw.Usc.T16.«s4009», "f/3", some 36⟩], quote := "shall solicit from the sectors" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4009», "f/2", some 35⟩, rules := [{ kind := .effect, who := "person", what := "ineligible for council nomination or appointment", exc := ["knowledgeable, experienced, actively engaged in represented sector"], quote := "No person is eligible for" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4009», "f/3", some 36⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint council members from nominees", when := "within 60 days after 30-day solicitation period", refs := [⟨UsLaw.Usc.T16.«s4009», "f/1", some 34⟩], quote := "appoint the members of the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4009», "f/4", some 37⟩, rules := [{ kind := .duty, who := "Secretary", what := "fill council vacancy in same manner as original appointment", when := "within 60 days after vacancy occurs", quote := "shall be filled, within sixty" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4009», "f/5", some 38⟩, rules := [{ kind := .duty, who := "Secretary", what := "remove council member", cond := ["council recommends removal for cause by two-thirds vote"], quote := "shall remove any member of" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4009», "g", some 39⟩, rules := [{ kind := .effect, who := "council", what := "not an instrumentality of the United States Government", quote := "is not an instrumentality of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39] }
-
-noncomputable def c_s4010 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4010»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4010», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4010», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4010», "a/1/A", some 2⟩, rules := [{ kind := .duty, who := "each council", what := "adopt a seal judicially noticed", quote := "Adopt a seal which shall" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4010», "a/1/B", some 3⟩, rules := [{ kind := .duty, who := "each council", what := "implement all terms of its charter", quote := "implement all terms of its" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4010», "a/1/C", some 4⟩, rules := [{ kind := .duty, who := "each council", what := "prepare and submit marketing and promotion plan to Secretary", quote := "prepare and submit to the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4010», "a/1/D", some 5⟩, rules := [{ kind := .duty, who := "each council", what := "implement and administer approved marketing and promotion plan", quote := "implement and administer an approved" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4010», "a/1/E", some 6⟩, rules := [{ kind := .duty, who := "each council", what := "determine and administer collection of assessments", refs := [⟨UsLaw.Usc.T16.«s4010», "a/2", some 16⟩], quote := "determine the assessments to be" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4010», "a/1/F", some 7⟩, rules := [{ kind := .duty, who := "each council", what := "receive, investigate, and report violation accounts to Secretary", refs := [⟨UsLaw.Usc.T16.«s4010», "c", some 29⟩], quote := "receive, investigate and report to" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4010», "a/1/G", some 8⟩, rules := [{ kind := .duty, who := "each council", what := "prepare and submit annual budget to Secretary", refs := [⟨UsLaw.Usc.T16.«s4010», "a/1/G/i", some 9⟩, ⟨UsLaw.Usc.T16.«s4010», "a/1/G/ii", some 10⟩, ⟨UsLaw.Usc.T16.«s4010», "a/1/G/iii", some 11⟩, ⟨UsLaw.Usc.T16.«s4010», "a/1/G/iv", some 12⟩], quote := "prepare and submit to the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4010», "a/1/G/i", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4010», "a/1/G/ii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4010», "a/1/G/iii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4010», "a/1/G/iv", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4010», "a/1/H", some 13⟩, rules := [{ kind := .duty, who := "each council", what := "maintain books, submit accounting reports and annual audit", when := "at end of each fiscal year", quote := "maintain books and records, prepare" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4010», "a/1/I", some 14⟩, rules := [{ kind := .duty, who := "each council", what := "reimburse Secretary for failed termination or establishment referendum expenses", quote := "reimburse the Secretary for the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4010», "a/1/J", some 15⟩, rules := [{ kind := .duty, who := "each council", what := "prepare and submit reports or proposals to Secretary", quote := "prepare and submit to the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4010», "a/2", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4010», "a/2/A", some 17⟩, rules := [{ kind := .duty, who := "council", what := "use collected funds for research, education, and promotion", quote := "research, consumer education, and other" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4010», "a/2/B", some 18⟩, rules := [{ kind := .duty, who := "council", what := "use collected funds for budgeted council expenses", refs := [⟨UsLaw.Usc.T16.«s4010», "a/1/G", some 8⟩], quote := "other expenses, as described in" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4010», "a/2/C", some 19⟩, rules := [{ kind := .duty, who := "council", what := "use collected funds for administration authorized by Secretary", quote := "such other expenses for the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4010», "a/2/D", some 20⟩, rules := [{ kind := .duty, who := "council", what := "use collected funds for reserve fund and reimbursable expenses", refs := [⟨UsLaw.Usc.T16.«s4010», "b/5", some 28⟩], quote := "any reserve fund established under" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4010», "a/3", some 21⟩, rules := [{ kind := .purpose, who := "marketing and promotion plans", what := "designed to increase general fish demand", refs := [⟨UsLaw.Usc.T16.«s4010», "a/1/C", some 4⟩], quote := "shall be designed to increase" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4010», "a/4", some 22⟩, rules := [{ kind := .prohibition, who := "council", what := "reference private brand or use deceptive promotion practices", quote := "may not contain references to" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4010», "b", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4010», "b/1", some 24⟩, rules := [{ kind := .power, who := "council", what := "sue and be sued", quote := "sue and be sued" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4010», "b/2", some 25⟩, rules := [{ kind := .power, who := "council", what := "enter into contracts", quote := "enter into contracts" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4010», "b/3", some 26⟩, rules := [{ kind := .power, who := "council", what := "employ executive director and determine salary", quote := "employ and determine the salary" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4010», "b/4", some 27⟩, rules := [{ kind := .power, who := "council", what := "collaborate with other councils and National Council", quote := "collaborate with other councils and" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4010», "b/5", some 28⟩, rules := [{ kind := .power, who := "council", what := "establish reserve fund up to current operating budget", amt := "max current fiscal year budgeted amount", quote := "establish a reserve fund from" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4010», "c", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4010», "c/1", some 30⟩, rules := [{ kind := .power, who := "council", what := "develop and submit quality standards to Secretary", quote := "develop and submit to the" },
-        { kind := .duty, who := "Secretary", what := "develop quality standards upon council request", quote := "Secretary shall develop, quality standards" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4010», "c/2", some 31⟩, rules := [{ kind := .power, who := "council", what := "adopt quality standard by majority vote after referendum approval", refs := [⟨UsLaw.Usc.T16.«s4010», "c/1", some 30⟩], quote := "may be adopted by a" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4010», "c/3", some 32⟩, rules := [{ kind := .duty, who := "council", what := "develop and file official identification for adopted standard", refs := [⟨UsLaw.Usc.T16.«s4010», "c/2", some 31⟩], quote := "develop and file with the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4010», "c/4", some 33⟩, rules := [{ kind := .power, who := "Secretary", what := "establish regulations for official identification use", refs := [⟨UsLaw.Usc.T16.«s4010», "c/3", some 32⟩], quote := "establish by regulation procedures for" },
-        { kind := .effect, who := "violation", what := "misuse of official identification violates chapter", quote := "Misuse of an official identification" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4010», "c/5", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4010», "c/5/A", some 35⟩, rules := [{ kind := .duty, who := "Secretary", what := "publish proposed identification regulations for wide publicity", when := "prior to issuing final regulations", refs := [⟨UsLaw.Usc.T16.«s4010», "c/4", some 33⟩], quote := "publish the proposed regulations by" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4010», "c/5/B", some 36⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide public comment and hearing opportunity", when := "prior to issuing final regulations", refs := [⟨UsLaw.Usc.T16.«s4010», "c/4", some 33⟩], quote := "provide for public comment and" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4010», "c/6", some 37⟩, rules := [{ kind := .power, who := "council", what := "receive, investigate, and report identification regulation violations", refs := [⟨UsLaw.Usc.T16.«s4010», "c/4", some 33⟩], quote := "receive, investigate and report to" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4010», "c/7", some 38⟩, rules := [{ kind := .duty, who := "Secretary", what := "immediately repeal identification regulation upon council termination", when := "upon termination of council", refs := [⟨UsLaw.Usc.T16.«s4010», "c/4", some 33⟩], quote := "shall be repealed immediately by" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4010», "c/8", some 39⟩, rules := [{ kind := .procedure, who := "council", what := "apply adoption procedures to standard amendment or termination", refs := [⟨UsLaw.Usc.T16.«s4010», "c", some 29⟩], quote := "The procedures applicable to the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4010», "d", some 40⟩, rules := [{ kind := .power, who := "council", what := "submit charter amendments to Secretary", refs := [⟨UsLaw.Usc.T16.«s4009», "d", some 19⟩, ⟨UsLaw.Usc.T16.«s4009», "e", some 25⟩], quote := "submit to the Secretary amendments" },
-        { kind := .procedure, who := "Secretary", what := "approve or disapprove charter amendments like original charter", refs := [⟨UsLaw.Usc.T16.«s4009», "d", some 19⟩, ⟨UsLaw.Usc.T16.«s4009», "e", some 25⟩], quote := "shall be approved or disapproved" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40] }
-
-noncomputable def c_s4011 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4011»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4011», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4011», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "review and approve or disapprove plans and budgets", when := "within 60 days after submission", quote := "review, for consistency with the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4011», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "immediately notify council in writing of plan or budget disapproval", quote := "immediately notify a council in" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4011», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "issue orders necessary to implement quality standards", quote := "issue orders and amendments to" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4011», "a/4", some 4⟩, rules := [{ kind := .power, who := "Secretary", what := "promulgate regulations necessary to carry out chapter", quote := "promulgate regulations necessary to carry" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4011», "a/5", some 5⟩, rules := [{ kind := .duty, who := "Secretary", what := "enforce chapter provisions", quote := "enforce the provisions of this" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4011», "a/6", some 6⟩, rules := [{ kind := .duty, who := "Secretary", what := "make all council appointments", quote := "make all appointments to councils" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4011», "b", some 7⟩, rules := [{ kind := .power, who := "Secretary", what := "provide requested administrative or technical assistance", quote := "provide, on a reimbursable or" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s4012 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4012»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4012», "a", some 0⟩, rules := [{ kind := .duty, who := "council", what := "impose and administer collection of necessary assessments", quote := "shall impose and administer the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4012», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4012», "b/1", some 2⟩, rules := [{ kind := .effect, who := "assessment", what := "imposed on receiving or importing sector participants per charter", quote := "shall be imposed on sector" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4012», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4012», "b/2/A", some 4⟩, rules := [{ kind := .effect, who := "receiving sector assessment", what := "percentage of value when purchased from harvesters", exc := ["owner of fish processing vessel"], quote := "in the form of a" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4012», "b/2/B", some 5⟩, rules := [{ kind := .effect, who := "fish processing vessel assessment", what := "percentage of value not less than non-processing-vessel purchase value", quote := "for an owner of a" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4012», "b/3", some 6⟩, rules := [{ kind := .effect, who := "importing sector assessment", what := "percentage of customs value upon customs entry or withdrawal", quote := "in the form of a" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4012», "c", some 7⟩, rules := [{ kind := .prohibition, who := "council", what := "impose assessment on person ineligible for referendum", exc := ["person subsequently meets referendum requirements"], quote := "may not impose an assessment" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4012», "d", some 8⟩, rules := [{ kind := .permission, who := "person", what := "make voluntary payments or in-kind contributions to council", quote := "Any person may make voluntary" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4012», "e", some 9⟩, rules := [{ kind := .duty, who := "council", what := "deposit collected funds in charter-specified council account", quote := "shall be deposited by the" },
-        { kind := .effect, who := "council funds", what := "limited to funds authorized under this section", quote := "Funds eligible to be collected" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4012», "f", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4012», "f/1", some 11⟩, rules := [{ kind := .duty, who := "sector participants", what := "make necessary information and data available to Secretary", quote := "Sector participants shall make available" },
-        { kind := .duty, who := "covered persons", what := "keep information obtained under subsection confidential", exc := ["disclosure permitted under f/2 or f/3"], refs := [⟨UsLaw.Usc.T16.«s4012», "f/2", some 12⟩, ⟨UsLaw.Usc.T16.«s4012», "f/3", some 13⟩], quote := "shall be kept confidential by" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4012», "f/2", some 12⟩, rules := [{ kind := .permission, who := "Secretary", what := "disclose information in assessment suit or administrative proceeding", cond := ["allowed by presiding officer"], refs := [⟨UsLaw.Usc.T16.«s4012», "f/1", some 11⟩], quote := "the Secretary may disclose information" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4012», "f/3", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4012», "f/3/A", some 14⟩, rules := [{ kind := .permission, who := "covered persons", what := "issue general statistical statements not identifying individuals", refs := [⟨UsLaw.Usc.T16.«s4012», "f/1", some 11⟩], quote := "the issuance of general or" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4012», "f/3/B", some 15⟩, rules := [{ kind := .permission, who := "Secretary", what := "publish names and violation details of assessment or standard violators", refs := [⟨UsLaw.Usc.T16.«s4012», "a", some 0⟩, ⟨UsLaw.Usc.T16.«s4012», "f/1", some 11⟩], quote := "publication by direction of the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4012», "f/4", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4012», "f/4/A", some 17⟩, rules := [{ kind := .penalty, who := "individual", what := "fine of up to $1,000, up to 1 year imprisonment, or both", cond := ["knowingly violates confidentiality requirement"], amt := "max $1,000", refs := [⟨UsLaw.Usc.T16.«s4012», "f/1", some 11⟩], quote := "subject to a fine of" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4012», "f/4/B", some 18⟩, rules := [{ kind := .penalty, who := "officer or employee", what := "removed from council or Department of Commerce office", cond := ["convicted of knowingly violating confidentiality requirement"], refs := [⟨UsLaw.Usc.T16.«s4012», "f/1", some 11⟩], quote := "removed from office if an" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s4013 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4013»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4013», "a", some 0⟩, rules := [{ kind := .right, who := "person subject to assessment", what := "file written petition with Secretary challenging assessment, plan, or obligation", refs := [⟨UsLaw.Usc.T16.«s4013», "a/1", some 1⟩, ⟨UsLaw.Usc.T16.«s4013», "a/2", some 2⟩, ⟨UsLaw.Usc.T16.«s4013», "a/3", some 3⟩], quote := "may file a written petition" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4013», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4013», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4013», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4013», "b", some 4⟩, rules := [{ kind := .procedure, who := "person filing petition", what := "submit written petition within prescribed period", quote := "Any such petition shall be" },
-        { kind := .right, who := "petitioner", what := "receive hearing opportunity in accordance with regulations", quote := "given an opportunity for a" },
-        { kind := .duty, who := "Secretary", what := "rule upon petition", when := "after hearing or evidence consideration", quote := "Secretary shall make a ruling" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s4014 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4014»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4014», "", none⟩, rules := [{ kind := .right, who := "person paying assessment", what := "demand and promptly receive refund from council", quote := "may demand and shall promptly" },
-        { kind := .procedure, who := "refund requester", what := "demand refund within prescribed council procedures", quote := "must be made in accordance" },
-        { kind := .procedure, who := "council", what := "establish refund procedures before collecting assessment", quote := "Procedures to provide such a" },
-        { kind := .procedure, who := "refund procedures", what := "allow refund requests for at least 90 days from collection", quote := "allow any person to request" },
-        { kind := .duty, who := "council", what := "pay refund within 60 days after demand", when := "within 60 days after demand", quote := "refund shall be made within" }] }],
-    worded := [none] }
-
-noncomputable def c_s4015 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4015»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4015», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4015», "a/1", some 1⟩, rules := [{ kind := .right, who := "sector participants", what := "file petition with Secretary to terminate council", cond := ["at least three sector participants in sector"], refs := [⟨UsLaw.Usc.T16.«s4015», "a/2", some 2⟩], quote := "petition to terminate a council may" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4015», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "conduct referendum for termination of council", cond := ["petition meets signature and value thresholds"], when := "within 90 days after determination", refs := [⟨UsLaw.Usc.T16.«s4015», "a/1", some 1⟩], quote := "shall conduct a referendum for termination" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4015», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "publish notice of referendum and explanatory document", when := "not less than 30 days prior", refs := [⟨UsLaw.Usc.T16.«s4015», "a/1", some 1⟩], quote := "Secretary shall publish a notice" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4015», "a/4", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "terminate council by order", cond := ["majority voting favors and represents 66% value"], refs := [⟨UsLaw.Usc.T16.«s4015», "a/1", some 1⟩, ⟨UsLaw.Usc.T16.«s4015», "a/2", some 2⟩], quote := "Secretary shall by order terminate" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4015», "a/5", some 5⟩, rules := [{ kind := .duty, who := "Secretary", what := "initially pay all costs of referendum", quote := "Secretary initially shall pay all costs" },
-        { kind := .duty, who := "Secretary", what := "require petitioners to post acceptable bond or security", when := "prior to conducting such a referendum", quote := "shall require petitioners to post a bond" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4015», "a/6/A", some 7⟩, rules := [{ kind := .duty, who := "Secretary", what := "immediately recover amount of bond posted", cond := ["referendum fails to terminate council"], refs := [⟨UsLaw.Usc.T16.«s4015», "a/5", some 5⟩], quote := "Secretary shall immediately recover the amount" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4015», "a/6/B", some 8⟩, rules := [{ kind := .duty, who := "Secretary", what := "recover referendum expenses from council account", cond := ["referendum results in termination of council"], refs := [⟨UsLaw.Usc.T16.«s4015», "a/5", some 5⟩], quote := "recover the expenses incurred for the conduct" },
-        { kind := .duty, who := "Secretary", what := "recover balance of expenses from bond petitioners", cond := ["council account insufficient to recover all expenses"], refs := [⟨UsLaw.Usc.T16.«s4015», "a/5", some 5⟩], quote := "recover the balance of such expenses" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4015», "b", some 9⟩, rules := [{ kind := .duty, who := "Secretary", what := "ensure remaining council moneys paid prorated to participants", cond := ["council is terminated under subsection (a)"], refs := [⟨UsLaw.Usc.T16.«s4015», "a", some 0⟩], quote := "take such action as is necessary" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9] }
-
-noncomputable def c_s4016 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4016»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4016», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4016», "a/1", some 1⟩, rules := [{ kind := .power, who := "district courts of the United States", what := "enforce, prevent, and restrain violations of chapter orders", quote := "jurisdiction specifically to enforce and to prevent" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4016», "a/2/A", some 3⟩, rules := [{ kind := .permission, who := "council", what := "refer violation matter to Secretary", quote := "may refer the matter to the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4016», "a/2/B", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "refer civil action to Attorney General", exc := ["subparagraphs (C) or (D) apply"], refs := [⟨UsLaw.Usc.T16.«s4016», "a/2/A", some 3⟩, ⟨UsLaw.Usc.T16.«s4016», "a/2/C", some 5⟩, ⟨UsLaw.Usc.T16.«s4016», "a/2/D", some 6⟩], quote := "shall be referred to the Attorney General" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4016», "a/2/C", some 5⟩, rules := [{ kind := .exemption, who := "Secretary", what := "not refer violation to Attorney General", cond := ["administrative action or warning adequately serves enforcement"], refs := [⟨UsLaw.Usc.T16.«s4016», "a/2/B", some 4⟩, ⟨UsLaw.Usc.T16.«s4016», "b", some 7⟩], quote := "Secretary is not required to refer" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4016», "a/2/D", some 6⟩, rules := [{ kind := .permission, who := "council", what := "bring action in its own name", cond := ["Secretary or AG fails within 60 days"], refs := [⟨UsLaw.Usc.T16.«s4016», "a/2/A", some 3⟩], quote := "bring an action in its own name" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4016», "b", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4016», "b/1/A", some 9⟩, rules := [{ kind := .permission, who := "council", what := "recover costs of litigation and unpaid assessment interest", cond := ["council brings action under subsection (a)(2)"], refs := [⟨UsLaw.Usc.T16.«s4016», "a/2", some 2⟩], quote := "council may recover costs of litigation" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4016», "b/1/B", some 10⟩, rules := [{ kind := .penalty, who := "Secretary", what := "assess civil penalty against violator", amt := "$500 to $5,000 per violation", quote := "assessed a civil penalty by the Secretary" },
-        { kind := .effect, who := "violator", what := "each violation shall be a separate offense", quote := "Each violation shall be a separate offense" },
-        { kind := .power, who := "Secretary", what := "issue order to cease and desist from violation", quote := "Secretary may issue an order requiring" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4016», "b/1/C", some 11⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "assess penalty or issue cease and desist order", exc := ["affected person given notice and hearing opportunity"], refs := [⟨UsLaw.Usc.T16.«s4016», "b/1/B", some 10⟩], quote := "No penalty shall be assessed" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4016», "b/1/D", some 12⟩, rules := [{ kind := .effect, who := "order of Secretary", what := "final and conclusive", exc := ["affected person files appeal with court of appeals"], refs := [⟨UsLaw.Usc.T16.«s4016», "b/1/B", some 10⟩, ⟨UsLaw.Usc.T16.«s4016», "b/2/A", some 14⟩], quote := "shall be final and conclusive, unless" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4016», "b/2/A", some 14⟩, rules := [{ kind := .right, who := "person found in violation", what := "obtain review in United States court of appeals", when := "within thirty days after order date", refs := [⟨UsLaw.Usc.T16.«s4016», "b/1", some 8⟩], quote := "may obtain review of such action" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4016», "b/2/B", some 15⟩, rules := [{ kind := .duty, who := "Secretary", what := "promptly file certified copy of record in court", refs := [⟨UsLaw.Usc.T16.«s4016», "b/2/A", some 14⟩], quote := "Secretary shall promptly file in the court" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4016», "b/2/C", some 16⟩, rules := [{ kind := .effect, who := "court of appeals", what := "set aside Secretary findings", cond := ["unsupported by substantial evidence or unlawful"], refs := [⟨UsLaw.Usc.T16.«s4016», "b/2/A", some 14⟩], quote := "findings of the Secretary shall be set aside" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4016», "b/3/A", some 18⟩, rules := [{ kind := .duty, who := "Secretary", what := "refer matter to Attorney General", cond := ["person fails to pay final civil penalty"], refs := [⟨UsLaw.Usc.T16.«s4016», "b/1/B", some 10⟩], quote := "Secretary shall refer the matter to" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4016», "b/3/B", some 19⟩, rules := [{ kind := .duty, who := "Attorney General", what := "institute appropriate action in district court to recover penalty", refs := [⟨UsLaw.Usc.T16.«s4016», "b/3/A", some 18⟩], quote := "Attorney General shall institute appropriate action" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4016», "b/3/C", some 20⟩, rules := [{ kind := .permission, who := "council", what := "institute action in its own name", cond := ["Attorney General fails within sixty days of referral"], refs := [⟨UsLaw.Usc.T16.«s4016», "b/3/A", some 18⟩], quote := "council to whose programs the assessment" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 18, some 19, some 20] }
-
-noncomputable def c_s4017 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4017»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4017», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4017», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "make investigations to carry out responsibilities under chapter", quote := "Secretary may make such investigations" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4017», "a/2", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "make investigations to determine whether chapter violation occurred", quote := "determine whether any person has engaged" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4017», "b", some 3⟩, rules := [{ kind := .power, who := "Secretary", what := "administer oaths, subpoena witnesses, compel attendance, require records", scope := "United States", refs := [⟨UsLaw.Usc.T16.«s4017», "a", some 0⟩], quote := "Secretary may administer oaths and affirmations" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4017», "c", some 4⟩, rules := [{ kind := .power, who := "Secretary", what := "invoke aid of court of United States for subpoena", cond := ["contumacy or refusal to obey subpoena"], refs := [⟨UsLaw.Usc.T16.«s4017», "b", some 3⟩], quote := "Secretary may invoke the aid of any court" },
-        { kind := .power, who := "court of the United States", what := "order person to appear, produce records, or testify", refs := [⟨UsLaw.Usc.T16.«s4017», "b", some 3⟩], quote := "court may issue an order requiring" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s4101 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4101»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4101», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4101», "1", some 0⟩, rules := [{ kind := .purpose, who := "Congress", what := "promote and encourage State interjurisdictional fishery activities", quote := "promote and encourage State activities" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4101», "2", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "promote management of interjurisdictional fishery resources throughout range", quote := "promote and encourage management of interjurisdictional" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4101», "3", some 2⟩, rules := [{ kind := .purpose, who := "Congress", what := "promote research on ecosystems and interspecies fishery management", quote := "promote and encourage research in preparation" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s4102 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4102»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4102», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4102», "1", some 0⟩, rules := [{ kind := .definition, who := "Federal fishery management plan", what := "plan developed under Magnuson-Stevens Act", quote := "The term “Federal fishery management plan” means" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4102», "2", some 1⟩, rules := [{ kind := .definition, who := "fishery resource", what := "finfish, mollusks, crustaceans, and other marine life excluding mammals and birds", quote := "The term “fishery resource” means" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4102», "3", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4102», "3/A", some 3⟩, rules := [{ kind := .definition, who := "interjurisdictional fishery resource", what := "fishery resource with fishery in State waters and EEZ", quote := "fishery resource for which a fishery occurs" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4102», "3/B", some 4⟩, rules := [{ kind := .definition, who := "interjurisdictional fishery resource", what := "fishery resource with interstate fishery management plan", quote := "fishery resource for which there exists" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4102», "3/C", some 5⟩, rules := [{ kind := .definition, who := "interjurisdictional fishery resource", what := "fishery resource migrating between Great Lakes States waters", quote := "fishery resource which migrates between" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4102», "4", some 6⟩, rules := [{ kind := .definition, who := "interstate fishery management plan", what := "fishery management plan developed and adopted by interstate commission", quote := "The term “interstate fishery management plan” means" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4102», "5", some 7⟩, rules := [{ kind := .definition, who := "interstate commission", what := "commission or administrative body established by interstate compact", quote := "The term “interstate commission” means" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4102», "6", some 8⟩, rules := [{ kind := .definition, who := "interstate compact", what := "multi-State compact consented to by Congress for fishery conservation", quote := "The term “interstate compact” means" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4102», "7", some 9⟩, rules := [{ kind := .definition, who := "project", what := "research program supporting interjurisdictional fishery management or agreement", quote := "The term “project” means a program" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4102», "8", some 10⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of Commerce", quote := "The term “Secretary” means the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4102», "9", some 11⟩, rules := [{ kind := .definition, who := "State", what := "several States, Puerto Rico, American Samoa, Virgin Islands, Guam, CNMI", quote := "The term “State” means any of" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4102», "10", some 12⟩, rules := [{ kind := .definition, who := "State agency", what := "State department or official authorized to regulate commercial fisheries", quote := "The term “State agency” means any department" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s4103 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4103»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4103», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "apportion appropriated funds among States", when := "October 1 of each fiscal year", quote := "shall be apportioned by the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4103», "b", some 1⟩, rules := [{ kind := .effect, who := "Secretary", what := "State apportionment determined by commercial volume and value ratio", quote := "amount of funds apportioned to each State" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4103», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4103», "c/1", some 3⟩, rules := [{ kind := .prohibition, who := "State", what := "receive apportionment less than 0.5 percent for FY 1987-1988", when := "fiscal year 1987 or fiscal year 1988", amt := "0.5% minimum", refs := [⟨UsLaw.Usc.T16.«s4103», "b", some 1⟩], quote := "No State may receive an apportionment" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4103», "c/2", some 4⟩, rules := [{ kind := .prohibition, who := "State", what := "receive apportionment less than 1 percent", cond := ["ratio under subsection (b) is 1/3% or higher"], when := "any fiscal year after fiscal year 1988", amt := "1% minimum", refs := [⟨UsLaw.Usc.T16.«s4103», "b", some 1⟩], quote := "no State that, under the apportionment" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4103», "c/3", some 5⟩, rules := [{ kind := .prohibition, who := "State", what := "receive apportionment", cond := ["formula ratio is less than one-third of 1%"], exc := ["State meets compact, agreement, or Great Lakes criteria"], when := "any fiscal year after fiscal year 1988", refs := [⟨UsLaw.Usc.T16.«s4103», "b", some 1⟩, ⟨UsLaw.Usc.T16.«s4103», "c/3/A", some 6⟩, ⟨UsLaw.Usc.T16.«s4103», "c/3/B", some 7⟩, ⟨UsLaw.Usc.T16.«s4103», "c/3/C", some 8⟩, ⟨UsLaw.Usc.T16.«s4103», "c/3/D", some 9⟩], quote := "no State may receive an apportionment" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4103», "c/3/A", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4103», "c/3/B", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4103», "c/3/C", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4103», "c/3/D", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4103», "c/4", some 10⟩, rules := [{ kind := .prohibition, who := "State", what := "receive apportionment less than 0.5 percent", cond := ["ratio under 1/3% and meets qualifying criteria"], amt := "0.5% minimum", refs := [⟨UsLaw.Usc.T16.«s4103», "b", some 1⟩, ⟨UsLaw.Usc.T16.«s4103», "c/3/A", some 6⟩, ⟨UsLaw.Usc.T16.«s4103», "c/3/B", some 7⟩, ⟨UsLaw.Usc.T16.«s4103», "c/3/C", some 8⟩, ⟨UsLaw.Usc.T16.«s4103», "c/3/D", some 9⟩], quote := "receive an apportionment for any fiscal year" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4103», "c/5", some 11⟩, rules := [{ kind := .prohibition, who := "State", what := "receive apportionment exceeding 6 percent of available funds", amt := "6% maximum", quote := "which is more than 6 percent" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4103», "d", some 12⟩, rules := [{ kind := .effect, who := "unused apportionment", what := "added to funds appropriated for next fiscal year", refs := [⟨UsLaw.Usc.T16.«s4103», "d/1", some 13⟩, ⟨UsLaw.Usc.T16.«s4103», "d/2", some 14⟩, ⟨UsLaw.Usc.T16.«s4103», "d/3", some 15⟩, ⟨UsLaw.Usc.T16.«s4103», "a", some 0⟩], quote := "shall be added to such funds" },
-        { kind := .effect, who := "State", what := "notification or return of funds is irrevocable", refs := [⟨UsLaw.Usc.T16.«s4103», "d/2", some 14⟩, ⟨UsLaw.Usc.T16.«s4103», "d/3", some 15⟩], quote := "notification or return of funds referred to" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4103», "d/1", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4103», "d/2", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4103», "d/3", some 15⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s4104 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4104»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4104», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4104», "a/1", some 1⟩, rules := [{ kind := .permission, who := "State", what := "submit project proposal to Secretary", quote := "submit to the Secretary a proposal" },
-        { kind := .effect, who := "State", what := "non-construction costs capped at 10% and paid by State", amt := "10% maximum", quote := "shall not exceed 10 percent of" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4104», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "obligate funds for project before proposal approved", refs := [⟨UsLaw.Usc.T16.«s4104», "a/1", some 1⟩, ⟨UsLaw.Usc.T16.«s4107», "", none⟩], quote := "No part of any funds appropriated" },
-        { kind := .duty, who := "Secretary", what := "evaluate project proposal criteria before approval", refs := [⟨UsLaw.Usc.T16.«s4104», "a/2/A", some 3⟩, ⟨UsLaw.Usc.T16.«s4104», "a/2/B", some 4⟩, ⟨UsLaw.Usc.T16.«s4104», "a/2/C", some 5⟩, ⟨UsLaw.Usc.T16.«s4104», "a/2/D", some 6⟩, ⟨UsLaw.Usc.T16.«s4104», "a/2/E", some 7⟩, ⟨UsLaw.Usc.T16.«s4104», "a/2/F", some 8⟩, ⟨UsLaw.Usc.T16.«s4104», "a/2/G", some 9⟩], quote := "Secretary, before approving any proposal" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4104», "a/2/A", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4104», "a/2/B", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4104», "a/2/C", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4104», "a/2/D", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4104», "a/2/E", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4104», "a/2/F", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4104», "a/2/G", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4104», "a/3", some 10⟩, rules := [{ kind := .effect, who := "Federal share", what := "cost share capped at 75%", exc := ["State adopted interstate plan or consistent regulations"], amt := "75% maximum", refs := [⟨UsLaw.Usc.T16.«s4104», "a/3/A", some 11⟩, ⟨UsLaw.Usc.T16.«s4104», "a/3/B", some 12⟩], quote := "shall not exceed 75 percent" },
-        { kind := .effect, who := "Federal share", what := "cost share capped at 90%", cond := ["State adopted interstate plan or consistent regulations"], amt := "90% maximum", refs := [⟨UsLaw.Usc.T16.«s4104», "a/3/A", some 11⟩, ⟨UsLaw.Usc.T16.«s4104», "a/3/B", some 12⟩], quote := "Federal share shall not exceed 90" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4104», "a/3/A", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4104», "a/3/B", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4104», "a/4/A", some 14⟩, rules := [{ kind := .duty, who := "Secretary", what := "give prompt written notice of proposal approval or disapproval", refs := [⟨UsLaw.Usc.T16.«s4104», "a/1", some 1⟩], quote := "Secretary shall promptly give written notification" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4104», "a/4/B", some 15⟩, rules := [{ kind := .effect, who := "funds", what := "treated as obligated during fiscal year of approval notice", refs := [⟨UsLaw.Usc.T16.«s4104», "a/4/A", some 14⟩], quote := "treated as having been obligated with" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4104», "b", some 16⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "expend funds except on approved project proposals", exc := ["up to $25,000 obligated for mutual enforcement agreement"], amt := "$25,000 maximum per fiscal year", refs := [⟨UsLaw.Usc.T16.«s4104», "a", some 0⟩], quote := "expenditure of funds under this chapter" },
-        { kind := .duty, who := "State", what := "replace misapplied funds before receiving additional funds", refs := [⟨UsLaw.Usc.T16.«s4104», "b", some 16⟩], quote := "funds shall be replaced by the State" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4104», "c", some 17⟩, rules := [{ kind := .duty, who := "Secretary", what := "cause Federal share to be paid to State authority", when := "project completed or Secretary deems appropriate", refs := [⟨UsLaw.Usc.T16.«s4104», "a/3", some 10⟩], quote := "Secretary shall cause to be paid" },
-        { kind := .effect, who := "payment to interstate commission", what := "charged against apportionment of State concerned", refs := [⟨UsLaw.Usc.T16.«s4103», "", none⟩], quote := "charged against the apportionment of the State" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s4105 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4105»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4105», "a", some 0⟩, rules := [{ kind := .duty, who := "State agency", what := "supervise project work under applicable Federal and State laws", quote := "All work, including the furnishing of" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4105», "b", some 1⟩, rules := [{ kind := .effect, who := "State", what := "title to acquired property vests in State", quote := "Title to all property, real and" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4105», "c", some 2⟩, rules := [{ kind := .duty, who := "State", what := "pay disposal proceeds into Treasury proportionally to Federal share", cond := ["State disposes of property acquired under chapter"], quote := "State shall pay into the Treasury" },
-        { kind := .effect, who := "State", what := "disposal payment capped at acquisition funds provided", quote := "In no case shall the amount" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s4106 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4106»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4106», "", none⟩, rules := [{ kind := .duty, who := "Secretary", what := "submit biennial report to specified congressional committees", when := "within 90 days after FY 1988 and biennially thereafter", refs := [⟨UsLaw.Usc.T16.«s4106», "1", some 0⟩, ⟨UsLaw.Usc.T16.«s4106», "2", some 1⟩, ⟨UsLaw.Usc.T16.«s4106», "3", some 2⟩, ⟨UsLaw.Usc.T16.«s4106», "4", some 3⟩], quote := "Secretary shall submit to the Committee" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4106», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4106», "2", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4106», "3", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4106», "4", some 3⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s4201 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4201»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4201», "", none⟩, rules := [{ kind := .purpose, who := "Congress", what := "perpetuate healthy populations of African elephants", quote := "purpose of this chapter is to" }] }],
-    worded := [none] }
-
-noncomputable def c_s4202 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4202»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4202», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4202», "1", some 0⟩, rules := [{ kind := .purpose, who := "Congress", what := "find elephant populations in Africa have declined alarmingly", quote := "Elephant populations in Africa have declined" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4202», "2", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "find illegal ivory trade causes elephant decline", quote := "large illegal trade in African elephant" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4202», "3", some 2⟩, rules := [{ kind := .purpose, who := "Congress", what := "find African elephant listed as threatened under ESA", refs := [⟨UsLaw.Usc.T16.«s1531», "", none⟩], quote := "African elephant is listed as threatened" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4202», "4", some 3⟩, rules := [{ kind := .purpose, who := "Congress", what := "find Asian elephant endangered and affected by ivory trade", refs := [⟨UsLaw.Usc.T16.«s1533», "", none⟩], quote := "trade in African elephant ivory does" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4202», "5", some 4⟩, rules := [{ kind := .purpose, who := "Congress", what := "find CITES established Ivory Control System", quote := "parties to CITES established the CITES" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4202», "6", some 5⟩, rules := [{ kind := .purpose, who := "Congress", what := "find Ivory Control System should continue to assess effectiveness", quote := "Ivory Control System entered into force" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4202», "7", some 6⟩, rules := [{ kind := .purpose, who := "Congress", what := "find many African countries lack resources for elephant protection", quote := "many do not have sufficient resources" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4202», "8", some 7⟩, rules := [{ kind := .purpose, who := "Congress", what := "find United States shares responsibility for elephant conservation", quote := "United States, as a party to" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4202», "9", some 8⟩, rules := [{ kind := .purpose, who := "Congress", what := "find sport hunting provides important funding for elephant conservation", quote := "proper utilization of well-managed elephant populations" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s4203 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4203»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4203», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4203», "1", some 0⟩, rules := [{ kind := .purpose, who := "United States", what := "assist elephant conservation by supporting African and CITES programs", quote := "assist in the conservation and protection" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4203», "2", some 1⟩, rules := [{ kind := .purpose, who := "United States", what := "provide financial resources for African elephant programs", quote := "provide financial resources for those programs" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s4211 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4211»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4211», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "provide financial assistance from Fund for approved elephant projects", refs := [⟨UsLaw.Usc.T16.«s4244», "4", some 3⟩], quote := "Secretary may provide financial assistance under" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4211», "b", some 1⟩, rules := [{ kind := .permission, who := "African government agency, CITES Secretariat, experienced organization or individual", what := "submit to Secretary an African elephant project proposal", refs := [⟨UsLaw.Usc.T16.«s4211», "b/1", some 2⟩, ⟨UsLaw.Usc.T16.«s4211», "b/2", some 3⟩, ⟨UsLaw.Usc.T16.«s4211», "b/3", some 4⟩, ⟨UsLaw.Usc.T16.«s4211», "b/4", some 5⟩, ⟨UsLaw.Usc.T16.«s4211», "b/5", some 6⟩, ⟨UsLaw.Usc.T16.«s4211», "b/6", some 7⟩], quote := "may submit to the Secretary a" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4211», "b/1", some 2⟩, rules := [{ kind := .duty, who := "proposal submitter", what := "include name of person responsible for conducting project", refs := [⟨UsLaw.Usc.T16.«s4211», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4211», "b/2", some 3⟩, rules := [{ kind := .duty, who := "proposal submitter", what := "include succinct statement of need and purposes", refs := [⟨UsLaw.Usc.T16.«s4211», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4211», "b/3", some 4⟩, rules := [{ kind := .duty, who := "proposal submitter", what := "include description of qualifications of individuals conducting project", refs := [⟨UsLaw.Usc.T16.«s4211», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4211», "b/4", some 5⟩, rules := [{ kind := .duty, who := "proposal submitter", what := "include estimate of funds and time required", refs := [⟨UsLaw.Usc.T16.«s4211», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4211», "b/5", some 6⟩, rules := [{ kind := .duty, who := "proposal submitter", what := "include evidence of governmental support from project countries", cond := ["support may be important for project success"], refs := [⟨UsLaw.Usc.T16.«s4211», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4211», "b/6", some 7⟩, rules := [{ kind := .duty, who := "proposal submitter", what := "include other necessary or appropriate eligibility evaluation information", refs := [⟨UsLaw.Usc.T16.«s4211», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4211», "c", some 8⟩, rules := [{ kind := .duty, who := "Secretary", what := "review project proposal against criteria and merit", refs := [⟨UsLaw.Usc.T16.«s4211», "d", some 9⟩], quote := "Secretary shall review each project proposal" },
-        { kind := .duty, who := "Secretary", what := "approve or disapprove proposal and notify submitter", when := "within 6 months after receiving proposal", refs := [⟨UsLaw.Usc.T16.«s4211», "d", some 9⟩], quote := "Secretary shall approve or disapprove the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4211», "d", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4211», "d/1", some 10⟩, rules := [{ kind := .power, who := "Secretary", what := "approve project developing usable sound scientific information", refs := [⟨UsLaw.Usc.T16.«s4211», "d", some 9⟩], quote := "Secretary may approve a project under this" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4211», "d/2", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4211», "d/2/A", some 12⟩, rules := [{ kind := .power, who := "Secretary", what := "approve project assisting efforts ensuring controlled monitored taking", refs := [⟨UsLaw.Usc.T16.«s4211», "d", some 9⟩], quote := "Secretary may approve a project under this" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4211», "d/2/B", some 13⟩, rules := [{ kind := .power, who := "Secretary", what := "approve project assisting efforts implementing sustainable conservation programs", refs := [⟨UsLaw.Usc.T16.«s4211», "d", some 9⟩], quote := "Secretary may approve a project under this" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4211», "d/2/C", some 14⟩, rules := [{ kind := .power, who := "Secretary", what := "approve project assisting efforts enhancing CITES compliance", refs := [⟨UsLaw.Usc.T16.«s4211», "d", some 9⟩], quote := "Secretary may approve a project under this" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4211», "e", some 15⟩, rules := [{ kind := .duty, who := "Secretary", what := "give consideration to projects enhancing sustainable conservation programs", scope := "to maximum extent practical", quote := "Secretary shall give consideration to projects" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4211», "f", some 16⟩, rules := [{ kind := .duty, who := "assistance recipient", what := "provide requested periodic reports to FWS Director", quote := "shall provide such periodic reports to" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4211», "g", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4211», "g/1", some 18⟩, rules := [{ kind := .power, who := "Secretary", what := "award multiyear grant up to 5 years", quote := "Secretary may award to a person" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4211», "g/2", some 19⟩, rules := [{ kind := .effect, who := "Secretary", what := "authority to award grant on annual basis preserved", refs := [⟨UsLaw.Usc.T16.«s4211», "g/1", some 18⟩], quote := "Nothing in this subsection precludes the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s4212 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4212»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4212», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "accept and use donations of funds for assistance", quote := "Secretary may accept and use donations" },
-        { kind := .duty, who := "Secretary", what := "transfer received donation amounts to Treasury for Fund deposit", refs := [⟨UsLaw.Usc.T16.«s4244», "4", some 3⟩], quote := "shall be transferred by the Secretary" }] }],
-    worded := [none] }
-
-noncomputable def c_s4214 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4214»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4214», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "convene advisory group from elephant conservation organizations", quote := "Secretary may convene an advisory group" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4214», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4214», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4214», "b/1/A", some 3⟩, rules := [{ kind := .duty, who := "Advisory Group", what := "ensure each meeting of advisory group is public", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4214», "b/1/B", some 4⟩, rules := [{ kind := .duty, who := "Advisory Group", what := "provide opportunity for public statements at each meeting", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4214», "b/2", some 5⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide timely public notice of each advisory group meeting", quote := "Secretary shall provide to the public" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4214», "b/3", some 6⟩, rules := [{ kind := .duty, who := "Secretary", what := "keep and make available to public meeting minutes", quote := "Minutes of each meeting of the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4214», "c", some 7⟩, rules := [{ kind := .exemption, who := "advisory group", what := "chapter 10 of title 5 does not apply", quote := "Chapter 10 of title 5 shall" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s4221 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4221»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4221», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4221», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "publish Federal Register notice requesting information on elephant programs", when := "within 1 month after October 7, 1988", quote := "Secretary shall issue a call for" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4221», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "submit written request through Secretary of State to countries", when := "within 1 month after October 7, 1988", quote := "submitting a written request for such" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4221», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4221», "b/1", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "review program and publish criteria determination", when := "not later than October 7, 1989", quote := "review the African elephant conservation program" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4221», "b/1/A", some 5⟩, rules := [{ kind := .duty, who := "Secretary", what := "determine and publish if country is CITES party adhering to system", when := "not later than 1 year after October 7, 1988", refs := [⟨UsLaw.Usc.T16.«s4221», "b/1", some 4⟩], quote := "shall issue and publish in the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4221», "b/1/B", some 6⟩, rules := [{ kind := .duty, who := "Secretary", what := "determine and publish if country conservation program meets information progress criteria", when := "not later than 1 year after October 7, 1988", refs := [⟨UsLaw.Usc.T16.«s4221», "b/1", some 4⟩], quote := "shall issue and publish in the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4221», "b/1/C", some 7⟩, rules := [{ kind := .duty, who := "Secretary", what := "determine and publish if taking of elephants is controlled and monitored", when := "not later than 1 year after October 7, 1988", refs := [⟨UsLaw.Usc.T16.«s4221», "b/1", some 4⟩], quote := "shall issue and publish in the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4221», "b/1/D", some 8⟩, rules := [{ kind := .duty, who := "Secretary", what := "determine and publish if ivory quota is based on criteria", when := "not later than 1 year after October 7, 1988", refs := [⟨UsLaw.Usc.T16.«s4221», "b/1", some 4⟩, ⟨UsLaw.Usc.T16.«s4221», "b/1/B", some 6⟩], quote := "shall issue and publish in the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4221», "b/1/E", some 9⟩, rules := [{ kind := .duty, who := "Secretary", what := "determine and publish if country has not exceeded ivory quota", when := "not later than 1 year after October 7, 1988", refs := [⟨UsLaw.Usc.T16.«s4221», "b/1", some 4⟩], quote := "shall issue and publish in the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4221», "b/2", some 10⟩, rules := [{ kind := .power, who := "Secretary", what := "delay issuing determination until no later than December 31, 1989", cond := ["finding insufficient information within 1 year after October 7, 1988"], refs := [⟨UsLaw.Usc.T16.«s4221», "b/1", some 4⟩], quote := "Secretary may delay issuing the determination" },
-        { kind := .duty, who := "Secretary", what := "publish statement in Federal Register explaining reasons for delay", when := "at time of finding insufficient information", refs := [⟨UsLaw.Usc.T16.«s4221», "b/1", some 4⟩], quote := "Secretary shall issue and publish in" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s4222 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4222»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4222», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4222», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish moratorium on raw and worked ivory imports", when := "immediately upon determining country fails criteria", refs := [⟨UsLaw.Usc.T16.«s4221», "b/1", some 4⟩], quote := "Secretary shall establish a moratorium on" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4222», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish ivory import moratorium by January 1, 1990", exc := ["Secretary concludes before date that country meets criteria"], refs := [⟨UsLaw.Usc.T16.«s4221», "b/1", some 4⟩], quote := "Secretary shall establish a moratorium on" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4222», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4222», "b/1", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish ivory import moratorium from intermediary country not CITES party", when := "immediately upon determination", refs := [⟨UsLaw.Usc.T16.«s4222», "b", some 3⟩], quote := "Secretary shall establish a moratorium on" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4222», "b/2", some 5⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish ivory moratorium from intermediary not adhering to control system", when := "immediately upon determination", refs := [⟨UsLaw.Usc.T16.«s4222», "b", some 3⟩], quote := "Secretary shall establish a moratorium on" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4222», "b/3", some 6⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish ivory moratorium from intermediary importing raw ivory from nonproducer", when := "immediately upon determination", refs := [⟨UsLaw.Usc.T16.«s4222», "b", some 3⟩], quote := "Secretary shall establish a moratorium on" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4222», "b/4", some 7⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish ivory moratorium from intermediary importing ivory from non-CITES party", when := "immediately upon determination", refs := [⟨UsLaw.Usc.T16.«s4222», "b", some 3⟩], quote := "Secretary shall establish a moratorium on" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4222», "b/5", some 8⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish ivory moratorium from intermediary importing illegally exported ivory", when := "immediately upon determination", refs := [⟨UsLaw.Usc.T16.«s4222», "b", some 3⟩], quote := "Secretary shall establish a moratorium on" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4222», "b/6", some 9⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish ivory moratorium from intermediary substantially increasing moratorium country imports", when := "immediately upon determination", refs := [⟨UsLaw.Usc.T16.«s4222», "b", some 3⟩], quote := "Secretary shall establish a moratorium on" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4222», "b/7", some 10⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish ivory moratorium from intermediary importing from moratorium country", exc := ["imported by vessel during first 6 months with pre-moratorium shipping docs"], when := "immediately upon determination", refs := [⟨UsLaw.Usc.T16.«s4222», "b", some 3⟩], quote := "Secretary shall establish a moratorium on" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4222», "c", some 11⟩, rules := [{ kind := .duty, who := "Secretary", what := "suspend moratorium if reasons for establishing no longer exist", when := "after notice and public comment", quote := "Secretary shall suspend a moratorium established" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4222», "d", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4222», "d/1", some 13⟩, rules := [{ kind := .right, who := "any person", what := "submit petition to establish or suspend moratorium", when := "at any time", quote := "Any person may at any time" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4222», "d/2", some 14⟩, rules := [{ kind := .duty, who := "Secretary", what := "publish notice of petition receipt and provide public comment", quote := "Secretary shall publish a notice of" },
-        { kind := .duty, who := "Secretary", what := "rule on petition", when := "not later than 90 days after close of comment", refs := [⟨UsLaw.Usc.T16.«s4222», "d/1", some 13⟩], quote := "Secretary shall rule on such petition" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4222», "e", some 15⟩, rules := [{ kind := .permission, who := "individual", what := "import legally taken sport-hunted trophies from quota-submitting country", refs := [⟨UsLaw.Usc.T16.«s4244», "7", some 6⟩, ⟨UsLaw.Usc.T16.«s4244», "8", some 7⟩], quote := "Individuals may import sport-hunted elephant" },
-        { kind := .prohibition, who := "Secretary", what := "establish moratorium prohibiting importation of qualifying sport-hunted elephant trophies", refs := [⟨UsLaw.Usc.T16.«s4244», "7", some 6⟩, ⟨UsLaw.Usc.T16.«s4244», "8", some 7⟩], quote := "Secretary shall not establish any moratorium" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4222», "f", some 16⟩, rules := [{ kind := .effect, who := "confiscated ivory trade", what := "not sole cause for moratorium if proceeds support conservation", refs := [⟨UsLaw.Usc.T16.«s4244», "3", some 2⟩], quote := "shall not be the sole cause" },
-        { kind := .exemption, who := "non-CITES country", what := "exception inapplicable until measures adopted barring illegal dealers", refs := [⟨UsLaw.Usc.T16.«s4244», "2", some 1⟩], quote := "this subsection shall not apply until" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s4223 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4223»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4223», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4223», "1", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "import raw ivory from any non-ivory producing country", exc := ["as provided in sport-hunted trophies exception"], refs := [⟨UsLaw.Usc.T16.«s4222», "e", some 15⟩, ⟨UsLaw.Usc.T16.«s4244», "7", some 6⟩, ⟨UsLaw.Usc.T16.«s4244», "10", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4223», "2", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "export raw ivory from the United States", exc := ["as provided in sport-hunted trophies exception"], refs := [⟨UsLaw.Usc.T16.«s4222», "e", some 15⟩, ⟨UsLaw.Usc.T16.«s4244», "10", some 9⟩, ⟨UsLaw.Usc.T16.«s4244», "12", some 11⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4223», "3", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "import ivory exported in violation of producer laws or CITES", exc := ["as provided in sport-hunted trophies exception"], refs := [⟨UsLaw.Usc.T16.«s4222», "e", some 15⟩, ⟨UsLaw.Usc.T16.«s4244», "3", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4223», "4", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "import worked ivory from country without certification of legal sources", exc := ["worked ivory is personal effects"], refs := [⟨UsLaw.Usc.T16.«s4222», "e", some 15⟩, ⟨UsLaw.Usc.T16.«s4244», "9", some 8⟩, ⟨UsLaw.Usc.T16.«s4244», "13", some 12⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4223», "5", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "import ivory from country subject to effective moratorium", exc := ["as provided in sport-hunted trophies exception"], refs := [⟨UsLaw.Usc.T16.«s4222», "", none⟩], quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s4224 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4224»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4224», "a", some 0⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under title 18 or imprisonment up to 1 year or both", cond := ["knowing violation of section 4223"], refs := [⟨UsLaw.Usc.T16.«s4223», "", none⟩], quote := "fined under title 18 or" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4224», "b", some 1⟩, rules := [{ kind := .penalty, who := "violator", what := "civil penalty assessed by Secretary up to $5,000 per violation", amt := "up to $5,000", refs := [⟨UsLaw.Usc.T16.«s4223», "", none⟩], quote := "civil penalty by the Secretary of" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4224», "c", some 2⟩, rules := [{ kind := .procedure, who := "civil penalty proceedings", what := "conduct pursuant to ESA penalty procedures", refs := [⟨UsLaw.Usc.T16.«s1540», "a/3", some 3⟩], quote := "conducted in accordance with the procedures" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4224», "d", some 3⟩, rules := [{ kind := .power, who := "Secretary of the Treasury", what := "use collected penalties to pay rewards", cond := ["subject to appropriations"], refs := [⟨UsLaw.Usc.T16.«s4225», "", none⟩], quote := "penalties collected under this section may" },
-        { kind := .duty, who := "Secretary of the Treasury", what := "deposit penalties not used for rewards into Fund", refs := [⟨UsLaw.Usc.T16.«s4225», "", none⟩, ⟨UsLaw.Usc.T16.«s4244», "4", some 3⟩], quote := "shall be deposited by the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4224», "e", some 4⟩, rules := [{ kind := .duty, who := "Secretary, Treasury Secretary, Coast Guard Secretary", what := "enforce subchapter in same manner as under ESA", refs := [⟨UsLaw.Usc.T16.«s1540», "e", some 10⟩], quote := "shall enforce this subchapter in the" },
-        { kind := .effect, who := "ESA enforcement provisions", what := "apply to actions arising under this subchapter", refs := [⟨UsLaw.Usc.T16.«s1540», "c", some 8⟩, ⟨UsLaw.Usc.T16.«s1540», "e/1", some 11⟩, ⟨UsLaw.Usc.T16.«s1540», "f", some 19⟩], quote := "shall apply to actions arising under" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s4225 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4225»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4225», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of the Treasury", what := "pay reward upon recommendation of Secretary", refs := [⟨UsLaw.Usc.T16.«s4244», "11", some 10⟩], quote := "Secretary of the Treasury may pay" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4225», "b", some 1⟩, rules := [{ kind := .effect, who := "reward amount", what := "lesser of 50 percent of penalty or $25,000", amt := "up to $25,000", quote := "equal to not more than one-half" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4225», "c", some 2⟩, rules := [{ kind := .exemption, who := "US, State, or local officer or employee", what := "ineligible for reward for information furnished in official duties", quote := "shall not be eligible for a" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s4241 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4241»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4241», "", none⟩, rules := [{ kind := .effect, who := "Secretary's authority", what := "supplementary to ESA authority and does not diminish Lacey Act authority", refs := [⟨UsLaw.Usc.T16.«s1531», "", none⟩, ⟨UsLaw.Usc.T16.«s3371», "", none⟩], quote := "authority of the Secretary under this" }] }],
-    worded := [none] }
-
-noncomputable def c_s4242 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4242»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4242», "", none⟩, rules := [{ kind := .effect, who := "nonadhering country", what := "deemed diminishing effectiveness of international program for endangered species", refs := [⟨UsLaw.Usc.T22.«s1978», "", none⟩], quote := "that country is deemed, for purposes" }] }],
-    worded := [none] }
-
-noncomputable def c_s4244 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4244»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4244», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4244», "1", some 0⟩, rules := [{ kind := .definition, who := "African elephant", what := "any animal of the species loxodonta africana", quote := "“African elephant” means any animal of" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4244», "2", some 1⟩, rules := [{ kind := .definition, who := "CITES", what := "Convention on International Trade in Endangered Species", quote := "“CITES” means the Convention on the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4244», "3", some 2⟩, rules := [{ kind := .definition, who := "CITES Ivory Control System", what := "ivory quota and marking system established by CITES", quote := "“CITES Ivory Control System” means the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4244», "4", some 3⟩, rules := [{ kind := .definition, who := "Fund", what := "Multinational Species Conservation Fund account", refs := [⟨UsLaw.Usc.T16.«s4246», "", none⟩], quote := "“Fund” means the account established by" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4244», "5", some 4⟩, rules := [{ kind := .definition, who := "import and importation", what := "meanings given under Endangered Species Act of 1973", refs := [⟨UsLaw.Usc.T16.«s1532», "10", some 18⟩], quote := "“import” and “importation” have the meanings" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4244», "6", some 5⟩, rules := [{ kind := .definition, who := "intermediary country", what := "country exporting raw or worked ivory not originating therein", quote := "“intermediary country” means a country that" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4244», "7", some 6⟩, rules := [{ kind := .definition, who := "ivory producing country", what := "African country within which African elephant range is located", quote := "“ivory producing country” means any African" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4244», "8", some 7⟩, rules := [{ kind := .definition, who := "ivory quota", what := "quota submitted to CITES Secretariat under Ivory Control System", refs := [⟨UsLaw.Usc.T16.«s4244», "2", some 1⟩, ⟨UsLaw.Usc.T16.«s4244», "3", some 2⟩], quote := "“ivory quota” means a quota submitted" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4244», "9", some 8⟩, rules := [{ kind := .definition, who := "personal effects", what := "non-sale household effects or accompanying baggage of person moving", scope := "to or from US", quote := "“personal effects” means articles which are" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4244», "10", some 9⟩, rules := [{ kind := .definition, who := "raw ivory", what := "African elephant tusk or piece thereof unaltered or minimally carved", quote := "“raw ivory” means any African elephant" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4244», "11", some 10⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of the Interior", quote := "“Secretary” means the Secretary of the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4244», "12", some 11⟩, rules := [{ kind := .definition, who := "United States", what := "fifty States, DC, PR, Guam, CNMI, and US territories", quote := "“United States” means the fifty States," }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4244», "13", some 12⟩, rules := [{ kind := .definition, who := "worked ivory", what := "African elephant tusk or piece thereof not raw ivory", refs := [⟨UsLaw.Usc.T16.«s4244», "10", some 9⟩], quote := "“worked ivory” means any African elephant" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s4245 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4245»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4245», "a", some 0⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorized for Fund and Secretary up to $5,000,000 annually", when := "fiscal years 2025 through 2029", amt := "$5,000,000", refs := [⟨UsLaw.Usc.T16.«s4244», "4", some 3⟩], quote := "authorized to be appropriated to the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4245», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "expend greater of 3 percent or $100,000 for administrative expenses", amt := "3% or $100,000", quote := "Secretary may expend not more than" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s4246 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4246»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4246», "", none⟩, rules := [{ kind := .effect, who := "donations", what := "deposited to Fund and available without further appropriation", when := "fiscal year 1999 and thereafter", refs := [⟨UsLaw.Usc.T16.«s4212», "", none⟩, ⟨UsLaw.Usc.T16.«s4244», "4", some 3⟩], quote := "" },
-        { kind := .effect, who := "unused penalties under section 2204", what := "deposited to Fund and available without further appropriation", when := "fiscal year 1999 and thereafter", refs := [⟨UsLaw.Usc.T16.«s4211», "", none⟩, ⟨UsLaw.Usc.T16.«s4224», "", none⟩, ⟨UsLaw.Usc.T16.«s4225», "", none⟩], quote := "penalties received by the United States" },
-        { kind := .power, who := "Secretary of the Interior", what := "use not more than 3 percent of Fund appropriations for administration", when := "fiscal year 1999 and thereafter", amt := "3%", refs := [⟨UsLaw.Usc.T16.«s4244», "4", some 3⟩], quote := "not more than three percent of" }] }],
-    worded := [none] }
-
-noncomputable def c_s4261 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4261»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4261», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4261», "1", some 0⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds Asian elephant populations continue to decline toward extinction", quote := "Asian elephant populations in nations within" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4261», "2", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds Asian elephant listed endangered under ESA and CITES Appendix I", refs := [⟨UsLaw.Usc.T16.«s1533», "", none⟩], quote := "Asian elephant is listed as an" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4261», "3", some 2⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds conservation challenges great and resources insufficient", quote := "resources to date have not been" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4261», "4", some 3⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds Asian elephant is tropical forest flagship species", quote := "flagship species for the conservation of" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4261», "5", some 4⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds threats include habitat loss, conflict, poaching, and domestication", quote := "threats to the Asian elephant in" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4261», "6", some 5⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds addressing threats requires joint national and international effort", quote := "require the joint commitment and effort" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s4262 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4262»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4262», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4262», "1", some 0⟩, rules := [{ kind := .purpose, who := "Congress", what := "perpetuate healthy populations of Asian elephants", quote := "perpetuate healthy populations of Asian elephants" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4262», "2", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "assist Asian elephant conservation by supporting range state and CITES programs", quote := "assist in the conservation and" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4262», "3", some 2⟩, rules := [{ kind := .purpose, who := "Congress", what := "provide financial resources for Asian elephant programs", quote := "provide financial resources for those programs" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s4263 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4263»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4263», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4263», "1", some 0⟩, rules := [{ kind := .definition, who := "CITES", what := "Convention on International Trade in Endangered Species", quote := "“CITES” means the Convention on International" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4263», "2", some 1⟩, rules := [{ kind := .definition, who := "conservation", what := "methods and activities to bring Asian elephants from extinction risk", quote := "“conservation” means the use of methods" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4263», "3", some 2⟩, rules := [{ kind := .definition, who := "Fund", what := "Multinational Species Conservation Fund account", refs := [⟨UsLaw.Usc.T16.«s4246», "", none⟩], quote := "“Fund” means the account established by" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4263», "4", some 3⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of the Interior", quote := "“Secretary” means the Secretary of the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4263», "5", some 4⟩, rules := [{ kind := .definition, who := "Administrator", what := "Administrator of the Agency for International Development", quote := "“Administrator” means the Administrator of the" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s4264 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4264»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4264», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "use Fund amounts for Asian elephant conservation", refs := [⟨UsLaw.Usc.T16.«s4264», "", none⟩], quote := "shall use amounts in the Fund" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4264», "b", some 1⟩, rules := [{ kind := .permission, who := "eligible entity or person", what := "submit project proposal to Secretary", refs := [⟨UsLaw.Usc.T16.«s4264», "", none⟩], quote := "may submit to the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4264», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "applicant", what := "include individual responsible for conducting project", quote := "The name of the individual" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4264», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "applicant", what := "include succinct statement of project purposes", quote := "A succinct statement of the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4264», "b/3", some 4⟩, rules := [{ kind := .procedure, who := "applicant", what := "include qualifications of individuals conducting project", quote := "A description of the qualifications" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4264», "b/4", some 5⟩, rules := [{ kind := .procedure, who := "applicant", what := "include estimate of required funds and time", quote := "An estimate of the funds" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4264», "b/5", some 6⟩, rules := [{ kind := .procedure, who := "applicant", what := "include evidence of governmental support", cond := ["Secretary determines support required"], quote := "Evidence of support of the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4264», "b/6", some 7⟩, rules := [{ kind := .procedure, who := "applicant", what := "include matching funding source and amount", quote := "Information regarding the source and" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4264», "b/7", some 8⟩, rules := [{ kind := .procedure, who := "applicant", what := "include other necessary information", quote := "Any other information the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4264», "c", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4264», "c/1", some 10⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide copy of proposal to Administrator", when := "within 30 days after receipt", refs := [⟨UsLaw.Usc.T16.«s4264», "d", some 15⟩], quote := "provide a copy of the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4264», "c/2", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4264», "c/2/A", some 12⟩, rules := [{ kind := .duty, who := "Secretary", what := "request written comments from project countries", when := "within 6 months after receipt", quote := "request written comments on the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4264», "c/2/B", some 13⟩, rules := [{ kind := .duty, who := "Secretary", what := "approve or disapprove proposal", when := "within 6 months after receipt", quote := "approve or disapprove the proposal" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4264», "c/2/C", some 14⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide written notice of approval decision", when := "within 6 months after receipt", quote := "provide written notification of that" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4264», "d", some 15⟩, rules := [{ kind := .power, who := "Secretary", what := "approve final project proposal", refs := [⟨UsLaw.Usc.T16.«s4264», "d/1", some 16⟩, ⟨UsLaw.Usc.T16.«s4264», "d/2", some 17⟩, ⟨UsLaw.Usc.T16.«s4264», "d/3", some 18⟩, ⟨UsLaw.Usc.T16.«s4264», "d/4", some 19⟩, ⟨UsLaw.Usc.T16.«s4264», "d/5", some 20⟩], quote := "The Secretary may approve a" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4264», "d/1", some 16⟩, rules := [{ kind := .other, who := "Secretary", what := "enhance conservation programs", refs := [⟨UsLaw.Usc.T16.«s4264», "d", some 15⟩], quote := "implement conservation programs" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4264», "d/2", some 17⟩, rules := [{ kind := .other, who := "Secretary", what := "address conflicts between humans and elephants", refs := [⟨UsLaw.Usc.T16.«s4264», "d", some 15⟩], quote := "address the conflicts between humans" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4264», "d/3", some 18⟩, rules := [{ kind := .other, who := "Secretary", what := "enhance compliance with CITES and laws", refs := [⟨UsLaw.Usc.T16.«s4264», "d", some 15⟩], quote := "enhance compliance with provisions of" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4264», "d/4", some 19⟩, rules := [{ kind := .other, who := "Secretary", what := "develop sound scientific information", refs := [⟨UsLaw.Usc.T16.«s4264», "d", some 15⟩], quote := "develop sound scientific information on" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4264», "d/5", some 20⟩, rules := [{ kind := .other, who := "Secretary", what := "promote cooperative projects with entities", refs := [⟨UsLaw.Usc.T16.«s4264», "d", some 15⟩], quote := "promote cooperative projects on those" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4264», "e", some 21⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider sustainable integrated conservation development projects", quote := "shall give consideration to projects" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4264», "f", some 22⟩, rules := [{ kind := .duty, who := "recipient", what := "provide periodic reports to Secretary and Administrator", quote := "shall provide periodic reports, as" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4264», "g", some 23⟩, rules := [{ kind := .duty, who := "Secretary", what := "give priority to projects with matching funds", quote := "shall give priority to those" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4264», "h", some 24⟩, rules := [{ kind := .prohibition, who := "grant recipient", what := "use grant amounts for captive breeding", exc := ["captive breeding is for release"], refs := [⟨UsLaw.Usc.T16.«s4264», "", none⟩], quote := "may not be used for" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4264», "i", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4264», "i/1", some 26⟩, rules := [{ kind := .power, who := "Secretary", what := "award multiyear grant up to 5 years", refs := [⟨UsLaw.Usc.T16.«s4264», "", none⟩], quote := "may award to a person" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4264», "i/2", some 27⟩, rules := [{ kind := .permission, who := "Secretary", what := "award grant on annual basis", refs := [⟨UsLaw.Usc.T16.«s4264», "i/1", some 26⟩], quote := "Nothing in this subsection precludes" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
-
-noncomputable def c_s4265 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4265»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4265», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "accept and use donations", refs := [⟨UsLaw.Usc.T16.«s4264», "", none⟩], quote := "Secretary may accept and use" }] }],
-    worded := [none] }
-
-noncomputable def c_s4265a : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4265a»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4265a», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "convene advisory group on Asian elephants", quote := "may convene an advisory group" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4265a», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4265a», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4265a», "b/1/A", some 3⟩, rules := [{ kind := .duty, who := "Advisory Group", what := "ensure each meeting is open to public", quote := "ensure that each meeting of" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4265a», "b/1/B", some 4⟩, rules := [{ kind := .duty, who := "Advisory Group", what := "provide opportunity to present statements", quote := "provide, at each meeting, an" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4265a», "b/2", some 5⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide timely public notice of meetings", quote := "shall provide to the public" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4265a», "b/3", some 6⟩, rules := [{ kind := .duty, who := "Secretary", what := "keep and make available meeting minutes", quote := "Minutes of each meeting of" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4265a», "c", some 7⟩, rules := [{ kind := .exemption, who := "advisory group", what := "chapter 10 of title 5 not applicable", quote := "Chapter 10 of title 5" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s4266 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4266»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4266», "a", some 0⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorized to Fund", when := "fiscal years 2025 through 2029", amt := "$5,000,000", quote := "authorized to be appropriated to" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4266», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "expend funds for administrative expenses", amt := "<= max(3% available, $100000)", quote := "may expend not more than" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s4301 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4301»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4301», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4301», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "findings on significant caves", quote := "significant caves on Federal lands" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4301», "a/2", some 2⟩, rules := [{ kind := .purpose, who := "Congress", what := "findings on threats to significant caves", quote := "these significant caves are threatened" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4301», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4301», "b/1", some 4⟩, rules := [{ kind := .purpose, who := "Congress", what := "purpose to protect significant caves", quote := "to secure, protect, and" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4301», "b/2", some 5⟩, rules := [{ kind := .purpose, who := "Congress", what := "purpose to foster cooperation and information", quote := "to foster increased cooperation and" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4301», "c", some 6⟩, rules := [{ kind := .purpose, who := "United States", what := "policy to protect significant caves", quote := "It is the policy of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s4302 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4302»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4302», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4302», "1", some 0⟩, rules := [{ kind := .definition, who := "cave", what := "void beneath surface large enough to enter", quote := "The term “cave” means any" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4302», "2", some 1⟩, rules := [{ kind := .definition, who := "Federal lands", what := "lands owned by US administered by Secretaries", quote := "The term “Federal lands” means" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4302», "3", some 2⟩, rules := [{ kind := .definition, who := "Indian lands", what := "tribal lands held in trust or restricted", quote := "The term “Indian lands” means" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4302», "4", some 3⟩, rules := [{ kind := .definition, who := "Indian tribe", what := "tribe, band, or Alaska Native entity", quote := "The term “Indian tribe” means" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4302», "5", some 4⟩, rules := [{ kind := .definition, who := "cave resource", what := "naturally occurring material in Federal caves", quote := "The term “cave resource” includes" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4302», "6", some 5⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of Agriculture or Interior", quote := "The term “Secretary” means the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4302», "7", some 6⟩, rules := [{ kind := .definition, who := "speleothem", what := "natural mineral formation in cave or tube", quote := "The term “speleothem” means any" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4302», "8", some 7⟩, rules := [{ kind := .definition, who := "speleogen", what := "relief features bedrock of cave or tube", quote := "The term “speleogen” means relief" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s4303 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4303»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4303», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "issue regulations for chapter purposes", when := "<= 9 months after November 18, 1988", quote := "the Secretary shall issue such" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4303», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4303», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4303», "b/1/A", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "prepare initial list of significant caves", when := "<= 1 year after final regulations", quote := "The Secretary shall prepare an" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4303», "b/1/B", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "update list and consider recommended caves", quote := "The initial list of significant" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4303», "b/2", some 5⟩, rules := [{ kind := .duty, who := "Secretary", what := "regulate or restrict significant cave use", quote := "regulation or restriction of use" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4303», "b/3", some 6⟩, rules := [{ kind := .duty, who := "Secretary", what := "enter volunteer management agreements", quote := "entering into volunteer management agreements" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4303», "b/4", some 7⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint appropriate advisory committees", quote := "appointment of appropriate advisory committees" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4303», "c", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4303», "c/1", some 9⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider caves in land management plans", cond := ["preparation began after November 18, 1988"], quote := "ensure that significant caves are" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4303», "c/2", some 10⟩, rules := [{ kind := .duty, who := "Secretary", what := "foster communication and information exchange", quote := "foster communication, cooperation, and exchange" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s4304 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4304»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4304», "a", some 0⟩, rules := [{ kind := .prohibition, who := "agency", what := "disclose significant cave specific location", exc := ["disclosure furthers chapter without risk"], quote := "may not be made available" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4304», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "provide cave information upon written request", refs := [⟨UsLaw.Usc.T16.«s4304», "b/1", some 2⟩, ⟨UsLaw.Usc.T16.«s4304», "b/2", some 3⟩, ⟨UsLaw.Usc.T16.«s4304», "b/3", some 4⟩], quote := "Secretary may make available information" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4304», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "requester", what := "describe specific site or area", quote := "describe the specific site or" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4304», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "requester", what := "explain purpose of request", quote := "explain the purpose for which" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4304», "b/3", some 4⟩, rules := [{ kind := .procedure, who := "requester", what := "include confidentiality and protection assurances", quote := "include assurances satisfactory to the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s4305 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4305»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4305», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "issue permits for cave resource removal", refs := [⟨UsLaw.Usc.T16.«s4305», "a/1", some 1⟩, ⟨UsLaw.Usc.T16.«s4305», "a/2", some 2⟩], quote := "authorized to issue permits for" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4305», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "permit", what := "include time, scope, location, and purpose", quote := "Any permit issued pursuant to" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4305», "a/2", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "issue permit only if consistent", quote := "may issue a permit pursuant" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4305», "b", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "revoke permit for violation, penalty, conviction", refs := [⟨UsLaw.Usc.T16.«s4306», "", none⟩, ⟨UsLaw.Usc.T16.«s4307», "", none⟩], quote := "Any permit issued under this" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4305», "c", some 4⟩, rules := [{ kind := .prohibition, who := "permittee", what := "transfer permit issued under chapter", quote := "Permits issued under this chapter" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4305», "d", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4305», "d/1/A", some 7⟩, rules := [{ kind := .power, who := "Secretary", what := "delegate permitting authority to Indian tribe", refs := [⟨UsLaw.Usc.T16.«s4305», "d/1/A", some 7⟩], quote := "authorized to delegate to the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4305», "d/1/B", some 8⟩, rules := [{ kind := .procedure, who := "Secretary", what := "obtain consent and include requested terms", exc := ["delegated under subparagraph (A)"], scope := "Indian lands", refs := [⟨UsLaw.Usc.T16.«s4305», "d/1/A", some 7⟩], quote := "may be issued only after" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4305», "d/2", some 9⟩, rules := [{ kind := .duty, who := "Secretary", what := "notify tribe before issuing permit", cond := ["issuance may harm cultural site"], quote := "prior to issuing such permit," }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4305», "d/3", some 10⟩, rules := [{ kind := .exemption, who := "Indian or tribe", what := "permit not required for resource removal", scope := "Indian lands", quote := "A permit shall not be" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4305», "e", some 11⟩, rules := [{ kind := .effect, who := "authorized action", what := "not treated as violation of chapter", refs := [⟨UsLaw.Usc.T16.«s4306», "", none⟩], quote := "No action specifically authorized by" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s4306 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4306»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4306», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4306», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "harm cave or alter life movement", exc := ["authorized by Secretary"], refs := [⟨UsLaw.Usc.T16.«s4306», "b", some 5⟩], quote := "knowingly destroys, disturbs, defaces, mars" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4306», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "traffic cave resources knowingly removed illegally", refs := [⟨UsLaw.Usc.T16.«s4306», "b", some 5⟩], quote := "possesses, consumes, sells, barters or" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4306», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "counsel, procure, solicit violation of subsection", refs := [⟨UsLaw.Usc.T16.«s4306», "b", some 5⟩], quote := "Any person who counsels, procures" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4306», "a/4", some 4⟩, rules := [{ kind := .exemption, who := "person", what := "pre-enactment lawful possessors exempted", cond := ["in lawful possession before Nov 18, 1988"], refs := [⟨UsLaw.Usc.T16.«s4306», "a/1", some 1⟩, ⟨UsLaw.Usc.T16.«s4306», "a/2", some 2⟩, ⟨UsLaw.Usc.T16.«s4306», "a/3", some 3⟩], quote := "Nothing in this section shall" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4306», "b", some 5⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under title 18 or imprisonment", amt := "<= 1 year; <= 3 years if repeat", refs := [⟨UsLaw.Usc.T16.«s4306», "a/1", some 1⟩, ⟨UsLaw.Usc.T16.«s4306», "a/2", some 2⟩, ⟨UsLaw.Usc.T16.«s4306», "a/3", some 3⟩], quote := "The punishment for violating any" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s4307 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4307»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4307», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4307», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "assess civil penalty for violations", refs := [⟨UsLaw.Usc.T16.«s4307», "a/2", some 2⟩], quote := "may issue an order assessing" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4307», "a/2", some 2⟩, rules := [{ kind := .effect, who := "civil penalty", what := "determined by factors up to limit", amt := "<= $10,000", quote := "The amount of such civil" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4307», "b", some 3⟩, rules := [{ kind := .right, who := "person aggrieved", what := "file petition for judicial review", when := "within 30 days of order", quote := "may file a petition for" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4307», "c", some 4⟩, rules := [{ kind := .duty, who := "Attorney General", what := "bring civil action to recover penalty", cond := ["person fails to pay assessment"], refs := [⟨UsLaw.Usc.T16.«s4307», "c/1", some 5⟩, ⟨UsLaw.Usc.T16.«s4307», "c/2", some 6⟩], quote := "Attorney General shall bring a" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4307», "c/1", some 5⟩, rules := [{ kind := .procedure, who := "person", what := "fail to pay within 30 days", quote := "within 30 days after the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4307», "c/2", some 6⟩, rules := [{ kind := .procedure, who := "person", what := "fail to pay within 10 days", quote := "within 10 days after court" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4307», "d", some 7⟩, rules := [{ kind := .power, who := "Secretary", what := "issue subpoenas in penalty proceedings", quote := "The Secretary may issue subpoenas" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s4308 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4308»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4308», "a", some 0⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorized to carry out chapter", amt := "$100,000", quote := "authorized to be appropriated $100,000" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4308», "b", some 1⟩, rules := [{ kind := .effect, who := "land management plan", what := "no amendment required if prepared pre-enactment", cond := ["preparation began before Nov 18, 1988"], quote := "Nothing in this chapter shall" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4308», "c", some 2⟩, rules := [{ kind := .establishment, who := "Treasury", what := "special fund for cave receipts", refs := [⟨UsLaw.Usc.T16.«s4305», "", none⟩, ⟨UsLaw.Usc.T16.«s4306», "", none⟩, ⟨UsLaw.Usc.T16.«s4307», "", none⟩], quote := "placed in a special fund" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4308», "d", some 3⟩, rules := [{ kind := .effect, who := "mining laws and rights", what := "mining laws and rights unaffected", quote := "Nothing in this chapter shall" }] }],
+      { loc := ⟨UsLaw.Usc.T16.«s7504», "a", some 0⟩, rules := [{ kind := .power, who := "Foundation", what := "allocate Fund amounts for programs understanding and utilizing coastal resources", quote := "Amounts in the Fund may be" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7504», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7504», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "using chapter funds to fund litigation against Federal Government", quote := "No funds made available under this" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7504», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "using chapter funds for national marine monuments, spatial planning, or Policy", quote := "fund the creation of national marine" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s4309 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4309»,
+noncomputable def c_s7505 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s7505»,
     items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4309», "a", some 0⟩, rules := [{ kind := .effect, who := "chapter", what := "does not authorize water appropriation", refs := [⟨UsLaw.Usc.T16.«s4309», "a/1", some 1⟩, ⟨UsLaw.Usc.T16.«s4309», "a/2", some 2⟩, ⟨UsLaw.Usc.T16.«s4309», "a/3", some 3⟩], quote := "Nothing in this chapter shall" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4309», "a/1", some 1⟩, rules := [{ kind := .effect, who := "chapter", what := "does not affect water jurisdiction", quote := "affect the rights or jurisdiction" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4309», "a/2", some 2⟩, rules := [{ kind := .effect, who := "chapter", what := "does not alter interstate compacts", quote := "alter, amend, repeal, interpret" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4309», "a/3", some 3⟩, rules := [{ kind := .effect, who := "chapter", what := "does not alter water rights", quote := "alter or establish the respective" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4309», "b", some 4⟩, rules := [{ kind := .effect, who := "chapter", what := "does not affect state wildlife jurisdiction", quote := "Nothing in this chapter shall" }] }],
+      { loc := ⟨UsLaw.Usc.T16.«s7505», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7505», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Foundation", what := "establish grant administration procedures within 90 days after administrative funds available", when := "within 90 days after funds deposited and available", refs := [⟨UsLaw.Usc.T16.«s7504», "", none⟩], quote := "the Foundation shall establish the following" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7505», "a/1/A", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7505», "a/1/B", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7505», "a/1/B/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7505», "a/1/B/ii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7505», "a/1/C", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7505», "a/1/C/i", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7505», "a/1/C/ii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7505», "a/1/C/ii/I", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7505», "a/1/C/ii/II", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7505», "a/1/D", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7505», "a/1/E", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7505», "a/1/F", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7505», "a/1/G", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7505», "a/1/H", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7505», "a/2", some 16⟩, rules := [{ kind := .duty, who := "Foundation", what := "submit grant procedures, measures, methods, and standards to Administrator for approval", refs := [⟨UsLaw.Usc.T16.«s7505», "a/1", some 1⟩], quote := "Foundation shall submit to the Administrator" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7505», "b", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7505», "b/1", some 18⟩, rules := [{ kind := .power, who := "Administrator and Foundation", what := "award grants according to established procedures to coastal States and territories", refs := [⟨UsLaw.Usc.T16.«s7505», "a", some 0⟩, ⟨UsLaw.Usc.T16.«s7503», "", none⟩], quote := "may award grants according to the" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7505», "b/1/A", some 19⟩, rules := [{ kind := .power, who := "Foundation", what := "consider shoreline miles, population density, and other factors for grant distribution", refs := [⟨UsLaw.Usc.T16.«s7505», "b/1", some 18⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7505», "b/1/A/i", some 20⟩, rules := [{ kind := .permission, who := "Foundation", what := "consider percent of shoreline miles", quote := "percent of total United States shoreline" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7505», "b/1/A/ii", some 21⟩, rules := [{ kind := .permission, who := "Foundation", what := "consider coastal population density", quote := "coastal population density; and" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7505», "b/1/A/iii", some 22⟩, rules := [{ kind := .permission, who := "Foundation", what := "consider other factors", quote := "other factors;" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7505», "b/1/B", some 23⟩, rules := [{ kind := .power, who := "Foundation", what := "establish criteria for States including requirement for state fund distribution plan", refs := [⟨UsLaw.Usc.T16.«s7505», "b/1", some 18⟩], quote := "establish criteria for States, including the" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7505», "b/1/C", some 24⟩, rules := [{ kind := .power, who := "Foundation", what := "establish maximum and minimum funding percentages for each State or territory", refs := [⟨UsLaw.Usc.T16.«s7505», "b/1", some 18⟩], quote := "establish a maximum and minimum percentage" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7505», "b/2", some 25⟩, rules := [{ kind := .duty, who := "State receiving subsection (b) grant", what := "ensure Indian tribes eligible to participate in competitive grants", refs := [⟨UsLaw.Usc.T16.«s7505», "b", some 17⟩], quote := "shall ensure that Indian tribes in" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7505», "c", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7505», "c/1", some 27⟩, rules := [{ kind := .power, who := "Administrator and Foundation", what := "award national grants according to established procedures", refs := [⟨UsLaw.Usc.T16.«s7505», "a", some 0⟩, ⟨UsLaw.Usc.T16.«s7504», "", none⟩], quote := "Administrator and the Foundation may award" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7505», "c/2", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7505», "c/2/A", some 29⟩, rules := [{ kind := .power, who := "Foundation", what := "establish advisory panel to review applications for national grants", refs := [⟨UsLaw.Usc.T16.«s7505», "c/1", some 27⟩], quote := "Foundation may establish an advisory panel" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7505», "c/2/B", some 30⟩, rules := [{ kind := .duty, who := "Foundation", what := "include representatives of industries, regions, and academia on advisory panel", refs := [⟨UsLaw.Usc.T16.«s7505», "c/2/A", some 29⟩], quote := "advisory panel described under subparagraph (A)" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7505», "c/2/B/i", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7505», "c/2/B/ii", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7505», "c/2/B/iii", some 33⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33] }
+
+noncomputable def c_s7506 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s7506»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s7506», "a", some 0⟩, rules := [{ kind := .duty, who := "Foundation", what := "submit annual report on Fund operation to congressional committees", when := "<= 60 days after fiscal year end", quote := "Foundation shall submit to the Committee" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7506», "b", some 1⟩, rules := [{ kind := .duty, who := "Foundation", what := "include receipts, deposits, balance, and expenditures in annual report", refs := [⟨UsLaw.Usc.T16.«s7506», "a", some 0⟩], quote := "Each annual report submitted under subsection" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7506», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7506», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7506», "b/3", some 4⟩, rules := [] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s4310 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4310»,
+noncomputable def c_s7507 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s7507»,
     items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4310», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of the Interior", what := "establish Cave Research Program", quote := "shall establish and administer a" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4310», "b", some 1⟩, rules := [{ kind := .purpose, who := "Cave Research Program", what := "produce education materials and evaluate resources", quote := "The Program shall produce educational" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4310», "c", some 2⟩, rules := [{ kind := .other, who := "Cave Research Program", what := "directed primarily toward Park Service lands", quote := "directed primarily toward lands managed" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Usc.T16.«s7507», "", none⟩, rules := [{ kind := .appropriation, who := "Congress", what := "such sums as necessary for chapter for fiscal years 2017-2019", when := "fiscal years 2017, 2018, and 2019", quote := "authorized to be appropriated such sums" }] }],
+    worded := [none] }
 
-noncomputable def c_s4401 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4401»,
+noncomputable def c_s751 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s751»,
     items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4401», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4401», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "migratory bird populations depend on wetland conservation", quote := "the maintenance of healthy populations" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4401», "a/2", some 2⟩, rules := [{ kind := .purpose, who := "Congress", what := "wetland ecosystems provide habitat with various values", quote := "wetland ecosystems provide essential and significant" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4401», "a/3", some 3⟩, rules := [{ kind := .purpose, who := "Congress", what := "35 percent of rare species depend on wetlands", quote := "almost 35 per centum of all" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4401», "a/4", some 4⟩, rules := [{ kind := .purpose, who := "Congress", what := "wetland ecosystems provide flood and storm control values", quote := "wetland ecosystems provide substantial flood" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4401», "a/5", some 5⟩, rules := [{ kind := .purpose, who := "Congress", what := "wetland ecosystems contribute to water quality and availability", quote := "wetland ecosystems make a significant contribution" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4401», "a/6", some 6⟩, rules := [{ kind := .purpose, who := "Congress", what := "wetland ecosystems provide important aquatic recreational areas", quote := "wetland ecosystems provide aquatic areas important" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4401», "a/7", some 7⟩, rules := [{ kind := .purpose, who := "Congress", what := "over 50 percent of US wetlands lost", quote := "more than 50 per centum of" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4401», "a/8", some 8⟩, rules := [{ kind := .purpose, who := "Congress", what := "wetland destruction caused downward trends in bird populations", quote := "wetlands destruction, loss of nesting cover" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4401», "a/9", some 9⟩, rules := [{ kind := .purpose, who := "Congress", what := "migratory bird treaty obligations require wetland protection", quote := "the migratory bird treaty obligations" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4401», "a/10", some 10⟩, rules := [{ kind := .purpose, who := "Congress", what := "1988 amendments require identification of nongame conservation measures", refs := [⟨UsLaw.Usc.T16.«s1531», "", none⟩], quote := "the 1988 amendments to the Fish" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4401», "a/11", some 11⟩, rules := [{ kind := .purpose, who := "Congress", what := "migratory bird protection requires long-term trilateral planning", quote := "protection of migratory birds and their" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4401», "a/12", some 12⟩, rules := [{ kind := .purpose, who := "Congress", what := "North American Waterfowl Management Plan provides habitat framework", quote := "the North American Waterfowl Management Plan" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4401», "a/13", some 13⟩, rules := [{ kind := .purpose, who := "Congress", what := "1988 tripartite agreement provides expanded Mexico cooperative efforts", quote := "a tripartite agreement signed in March" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4401», "a/14", some 14⟩, rules := [{ kind := .purpose, who := "Congress", what := "conservation requires coordinated action of diverse groups", quote := "the long-term conservation of migratory birds" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4401», "a/15", some 15⟩, rules := [{ kind := .purpose, who := "Congress", what := "Ramsar Convention requires promoting conservation and wise use", quote := "the treaty obligations of the United" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4401», "b", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4401», "b/1", some 17⟩, rules := [{ kind := .purpose, who := "public agencies", what := "protect, enhance, restore, and manage wetland ecosystems", quote := "to protect, enhance, restore, and" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4401», "b/2", some 18⟩, rules := [{ kind := .purpose, who := "public agencies", what := "maintain current or improved migratory bird distributions", quote := "to maintain current or improved distributions" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4401», "b/3", some 19⟩, rules := [{ kind := .purpose, who := "public agencies", what := "sustain abundance of waterfowl and wetland migratory birds", quote := "to sustain an abundance of waterfowl" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
+      { loc := ⟨UsLaw.Usc.T16.«s751», "", none⟩, rules := [{ kind := .establishment, who := "Mississippi rescue station personnel", what := "authorized supervisory, cultural, engineering, and clerical personnel", quote := "there is authorized the following personnel," }] }],
+    worded := [none] }
 
-noncomputable def c_s4402 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4402»,
+noncomputable def c_s753 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s753»,
     items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4402», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4402», "1", some 0⟩, rules := [{ kind := .definition, who := "Agreement", what := "Tripartite Agreement signed in March 1988", quote := "The term “Agreement” means the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4402», "2", some 1⟩, rules := [{ kind := .definition, who := "appropriate Committees", what := "Senate Environment Committee and House Resources Committee", quote := "The term “appropriate Committees” means" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4402», "3", some 2⟩, rules := [{ kind := .definition, who := "flyway", what := "four administrative units used in waterfowl management", quote := "The term “flyway” means the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4402», "4", some 3⟩, rules := [{ kind := .definition, who := "Migratory Bird Conservation Commission", what := "commission established by cited reference", quote := "The term “Migratory Bird Conservation Commission”" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4402», "5", some 4⟩, rules := [{ kind := .definition, who := "migratory birds", what := "wild birds native to North America unconfined and protected", refs := [⟨UsLaw.Usc.T16.«s703», "", none⟩, ⟨UsLaw.Usc.T16.«s1531», "", none⟩], quote := "The term “migratory birds” means" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4402», "6", some 5⟩, rules := [{ kind := .definition, who := "Plan", what := "North American Waterfowl Management Plan signed 1986 and 1994", quote := "The term “Plan” means the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4402», "7", some 6⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of the Interior", quote := "The term “Secretary” means the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4402», "8", some 7⟩, rules := [{ kind := .definition, who := "State", what := "State fish and wildlife agency", quote := "The term “State” means the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4402», "9", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4402», "9/A", some 9⟩, rules := [{ kind := .definition, who := "wetlands conservation project", what := "obtaining real property interest ensuring long-term conservation", quote := "the obtaining of a real property" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4402», "9/B", some 10⟩, rules := [{ kind := .definition, who := "wetlands conservation project", what := "restoration, management, or enhancement for long-term conservation", quote := "the restoration, management, or enhancement" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4402», "9/C", some 11⟩, rules := [{ kind := .definition, who := "wetlands conservation project", what := "technical training, infrastructure, and studies in Mexico", scope := "Mexico", quote := "in the case of projects undertaken" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+      { loc := ⟨UsLaw.Usc.T16.«s753», "", none⟩, rules := [{ kind := .effect, who := "cooperative work of Fish and Wildlife Service", what := "subject to Act of July 24, 1919", when := "on and after July 2, 1942", refs := [⟨UsLaw.Usc.T7.«s2279i», "", none⟩], quote := "shall be subject to the provisions" }] }],
+    worded := [none] }
 
-noncomputable def c_s4403 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4403»,
+noncomputable def c_s753a : Coverage :=
+  { sec := UsLaw.Usc.T16.«s753a»,
     items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4403», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4403», "a/1", some 1⟩, rules := [{ kind := .establishment, who := "North American Wetlands Conservation Council", what := "established consisting of nine uncompensated members", quote := "There shall be established a North" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4403», "a/1/A", some 2⟩, rules := [{ kind := .effect, who := "Council", what := "one member shall be Fish and Wildlife Service Director", refs := [⟨UsLaw.Usc.T42.«s4321», "", none⟩], quote := "one shall be the Director of" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4403», "a/1/B", some 3⟩, rules := [{ kind := .effect, who := "Council", what := "one member shall be Foundation Board Executive Director", quote := "one shall be the Executive Director" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4403», "a/1/C", some 4⟩, rules := [{ kind := .power, who := "Secretary", what := "appoint four State fish and wildlife agency Directors", quote := "four shall be individuals who shall" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4403», "a/1/D", some 5⟩, rules := [{ kind := .power, who := "Secretary", what := "appoint three individuals representing active charitable organizations", refs := [⟨UsLaw.Usc.T16.«s4403», "a/1/C", some 4⟩, ⟨UsLaw.Usc.T16.«s4403», "a/1/D", some 5⟩], quote := "three shall be individuals who shall" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4403», "a/2", some 6⟩, rules := [{ kind := .power, who := "Secretary", what := "appoint alternate Council member for appointed members", refs := [⟨UsLaw.Usc.T16.«s4403», "a/1/C", some 4⟩, ⟨UsLaw.Usc.T16.«s4403», "a/1/D", some 5⟩, ⟨UsLaw.Usc.T16.«s4403», "a/2/A", some 7⟩, ⟨UsLaw.Usc.T16.«s4403», "a/2/B", some 8⟩], quote := "The Secretary shall appoint an alternate" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4403», "a/2/A", some 7⟩, rules := [{ kind := .duty, who := "alternate member", what := "perform member duties until vacancy filled", refs := [⟨UsLaw.Usc.T16.«s4403», "b/4", some 13⟩], quote := "until a vacancy referred to in" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4403», "a/2/B", some 8⟩, rules := [{ kind := .duty, who := "alternate member", what := "perform member duties during anticipated absence", quote := "in the event of the anticipated" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4403», "b", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4403», "b/1", some 10⟩, rules := [{ kind := .effect, who := "appointed member", what := "term of office is three years", exc := ["b/2", "b/3"], refs := [⟨UsLaw.Usc.T16.«s4403», "a/1/C", some 4⟩, ⟨UsLaw.Usc.T16.«s4403», "a/1/D", some 5⟩, ⟨UsLaw.Usc.T16.«s4403», "b/2", some 11⟩, ⟨UsLaw.Usc.T16.«s4403», "b/3", some 12⟩], quote := "the term of office of a" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4403», "b/2", some 11⟩, rules := [{ kind := .effect, who := "appointed member", what := "staggered terms for initial State director members", when := "first appointed after December 13, 1989", refs := [⟨UsLaw.Usc.T16.«s4403», "a/1/C", some 4⟩], quote := "Of the Council members first appointed" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4403», "b/3", some 12⟩, rules := [{ kind := .effect, who := "appointed member", what := "staggered terms for initial organization members", when := "first appointed after December 13, 1989", refs := [⟨UsLaw.Usc.T16.«s4403», "a/1/D", some 5⟩], quote := "Of the Council members first appointed" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4403», "b/4", some 13⟩, rules := [{ kind := .power, who := "Secretary", what := "fill vacancy for remainder of applicable term", refs := [⟨UsLaw.Usc.T16.«s4403», "a/1/C", some 4⟩, ⟨UsLaw.Usc.T16.«s4403», "a/1/D", some 5⟩], quote := "Whenever a vacancy occurs among members" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4403», "c", some 14⟩, rules := [{ kind := .power, who := "Secretary", what := "include ex officio nonvoting members", refs := [⟨UsLaw.Usc.T16.«s4403», "c/1", some 15⟩, ⟨UsLaw.Usc.T16.«s4403», "c/2", some 16⟩, ⟨UsLaw.Usc.T16.«s4403», "c/3", some 17⟩], quote := "The Secretary is authorized and encouraged" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4403», "c/1", some 15⟩, rules := [{ kind := .effect, who := "Council", what := "include Canadian and Mexican government agency representatives", quote := "the Federal, provincial, territorial, or" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4403», "c/2", some 16⟩, rules := [{ kind := .effect, who := "Council", what := "include EPA and other Federal agency representatives", quote := "the Environmental Protection Agency and other" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4403», "c/3", some 17⟩, rules := [{ kind := .effect, who := "Council", what := "include nonprofit and Native American representatives", quote := "nonprofit charitable organizations and Native American" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4403», "d", some 18⟩, rules := [{ kind := .power, who := "Council", what := "elect Chairman from members for three-year term", quote := "The Chairman shall be elected by" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4403», "e", some 19⟩, rules := [{ kind := .effect, who := "Council", what := "majority of current membership constitutes quorum", quote := "A majority of the current membership" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4403», "f", some 20⟩, rules := [{ kind := .duty, who := "Council", what := "meet at call of Chairman at least annually", quote := "The Council shall meet at the" },
-        { kind := .duty, who := "Council", what := "hold meetings open to public with adequate notice", quote := "Council meetings shall be open to" },
-        { kind := .power, who := "Secretary", what := "remove appointed member missing three consecutive meetings", refs := [⟨UsLaw.Usc.T16.«s4403», "a/1/C", some 4⟩, ⟨UsLaw.Usc.T16.«s4403», "a/1/D", some 5⟩, ⟨UsLaw.Usc.T16.«s4403», "b/4", some 13⟩], quote := "If a Council member appointed under" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4403», "g", some 21⟩, rules := [{ kind := .power, who := "Director of the United States Fish and Wildlife Service", what := "appoint coordinator serving at pleasure of Director", refs := [⟨UsLaw.Usc.T16.«s4403», "g/1", some 22⟩, ⟨UsLaw.Usc.T16.«s4403», "g/2", some 23⟩, ⟨UsLaw.Usc.T16.«s4403», "g/3", some 24⟩], quote := "The Director of the United States" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4403», "g/1", some 22⟩, rules := [{ kind := .effect, who := "coordinator", what := "be educated and experienced in conservation principles", quote := "who shall be educated and experienced" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4403», "g/2", some 23⟩, rules := [{ kind := .duty, who := "coordinator", what := "facilitate project consideration and assist Council", quote := "who shall be responsible, with assistance" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4403», "g/3", some 24⟩, rules := [{ kind := .right, who := "coordinator", what := "be compensated with administrative funds", quote := "who shall be compensated with the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
+      { loc := ⟨UsLaw.Usc.T16.«s753a», "", none⟩, rules := [{ kind := .power, who := "Secretary of the Interior or Secretary of Commerce", what := "enter into cooperative research unit agreements with colleges, States, nonprofits", quote := "authorized to continue to enter into" },
+        { kind := .effect, who := "Federal participation", what := "limited to personnel assignment, researcher assistance, equipment loan, and incidental expenses", quote := "Federal participation in the conduct of" }] }],
+    worded := [none] }
 
-noncomputable def c_s4404 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4404»,
+noncomputable def c_s753b : Coverage :=
+  { sec := UsLaw.Usc.T16.«s753b»,
     items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4404», "a", some 0⟩, rules := [{ kind := .duty, who := "Council", what := "recommend wetlands conservation projects based on statutory factors", refs := [⟨UsLaw.Usc.T16.«s4404», "a/1", some 1⟩, ⟨UsLaw.Usc.T16.«s4404», "a/2", some 2⟩, ⟨UsLaw.Usc.T16.«s4404», "a/3", some 3⟩, ⟨UsLaw.Usc.T16.«s4404», "a/4", some 4⟩, ⟨UsLaw.Usc.T16.«s4404», "a/5", some 5⟩, ⟨UsLaw.Usc.T16.«s4404», "a/6", some 6⟩, ⟨UsLaw.Usc.T16.«s4404», "a/7", some 7⟩], quote := "The Council shall recommend wetlands conservation" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4404», "a/1", some 1⟩, rules := [{ kind := .other, who := "Council", what := "consider fulfillment of statutory, Plan, or Agreement purposes", quote := "the extent to which the wetlands" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4404», "a/2", some 2⟩, rules := [{ kind := .other, who := "Council", what := "consider availability of non-Federal matching moneys", quote := "the availability of sufficient non-Federal moneys" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4404», "a/3", some 3⟩, rules := [{ kind := .other, who := "Council", what := "consider extent of public-private partnership", quote := "the extent to which any wetlands" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4404», "a/4", some 4⟩, rules := [{ kind := .other, who := "Council", what := "consider consistency with National Wetlands Priority Plan", scope := "United States", quote := "the consistency of any wetlands conservation" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4404», "a/5", some 5⟩, rules := [{ kind := .other, who := "Council", what := "consider aid to nongame birds and endangered species", refs := [⟨UsLaw.Usc.T16.«s1531», "", none⟩], quote := "the extent to which any wetlands" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4404», "a/6", some 6⟩, rules := [{ kind := .other, who := "Council", what := "consider substantiality of character and design", quote := "the substantiality of the character and" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4404», "a/7", some 7⟩, rules := [{ kind := .other, who := "Council", what := "consider recommendations of participating partnerships", quote := "the recommendations of any partnerships among" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4404», "b", some 8⟩, rules := [{ kind := .duty, who := "Council", what := "submit annual description of prioritized project recommendations", refs := [⟨UsLaw.Usc.T16.«s4404», "a", some 0⟩], quote := "The Council shall submit to the" },
-        { kind := .effect, who := "Council", what := "recommendations under cited section deemed Federal actions", refs := [⟨UsLaw.Usc.T42.«s4321», "", none⟩], quote := "recommendations by the Council for carrying" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4404», "c", some 9⟩, rules := [{ kind := .power, who := "Council", what := "establish practices and procedures for statutory functions", refs := [⟨UsLaw.Usc.T16.«s4404», "a", some 0⟩, ⟨UsLaw.Usc.T16.«s4404», "b", some 8⟩, ⟨UsLaw.Usc.T16.«s4404», "c/1", some 10⟩, ⟨UsLaw.Usc.T16.«s4404», "c/2", some 11⟩], quote := "The Council shall establish practices and" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4404», "c/1", some 10⟩, rules := [{ kind := .procedure, who := "Council", what := "quorum must be present to transact business", quote := "a quorum of the Council must" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4404», "c/2", some 11⟩, rules := [{ kind := .procedure, who := "Council", what := "two-thirds vote of members present required for recommendations", refs := [⟨UsLaw.Usc.T16.«s4404», "b", some 8⟩], quote := "no recommendations referred to in subsection" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4404», "d", some 12⟩, rules := [{ kind := .power, who := "Chairman of the Council", what := "select 2 US citizen Council members for Commission", quote := "The Chairman of the Council shall" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4404», "e", some 13⟩, rules := [{ kind := .power, who := "Migratory Bird Conservation Commission", what := "approve, reject, or reorder priority of recommended projects", refs := [⟨UsLaw.Usc.T16.«s4404», "a", some 0⟩, ⟨UsLaw.Usc.T16.«s4404», "d", some 12⟩], quote := "The Migratory Bird Conservation Commission, along" },
-        { kind := .effect, who := "Migratory Bird Conservation Commission", what := "Federal funding available upon approval", cond := ["Commission approves project"], quote := "If the Migratory Bird Conservation Commission" },
-        { kind := .duty, who := "Migratory Bird Conservation Commission", what := "provide written explanatory statement upon rejection or reordering", cond := ["Commission rejects or reorders priority"], refs := [⟨UsLaw.Usc.T16.«s4402», "2", some 1⟩], quote := "If the Migratory Bird Conservation Commission rejects" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4404», "f", some 14⟩, rules := [{ kind := .duty, who := "Migratory Bird Conservation Commission", what := "submit annual report on approved and recommended projects", refs := [⟨UsLaw.Usc.T16.«s4402», "2", some 1⟩, ⟨UsLaw.Usc.T16.«s4404», "a", some 0⟩, ⟨UsLaw.Usc.T16.«s4404», "e", some 13⟩], quote := "The Migratory Bird Conservation Commission shall submit" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+      { loc := ⟨UsLaw.Usc.T16.«s753b», "", none⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize sums necessary to carry out cooperative unit agreements", refs := [⟨UsLaw.Usc.T16.«s753a», "", none⟩], quote := "authorized to be appropriated such sums" }] }],
+    worded := [none] }
 
-noncomputable def c_s4405 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4405»,
+noncomputable def c_s754 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s754»,
     items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4405», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4405», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "assist approved wetlands conservation projects with funds", scope := "United States", quote := "the Secretary shall assist in carrying" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4405», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "include acquired interests in National Wildlife Refuge System", exc := ["a/3"], scope := "United States", refs := [⟨UsLaw.Usc.T16.«s4405», "a/3", some 3⟩], quote := "any lands or waters or interests" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4405», "a/3", some 3⟩, rules := [{ kind := .power, who := "Secretary", what := "provide funds or convey interests without cost to entity", cond := ["Commission concurs", "real property should not be included in System", "recipient identified in Council recommendation"], scope := "United States", quote := "the Secretary may, with the concurrence" },
-        { kind := .prohibition, who := "Secretary", what := "convey interest unless transferee committed to manage and deed reverts", scope := "United States", quote := "The Secretary shall not convey any" },
-        { kind := .effect, who := "real property interest", what := "conveyed subject to long-term conservation administration terms", scope := "United States", quote := "Any real property interest conveyed pursuant" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4405», "b", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide funds to entities for approved conservation projects", scope := "Canada or Mexico", quote := "the Secretary shall grant or otherwise" },
-        { kind := .power, who := "Secretary", what := "provide grant funds only subject to conservation administration terms", scope := "Canada or Mexico", quote := "The Secretary may only grant or" },
-        { kind := .effect, who := "real property interest", what := "acquired property shall not become part of Refuge System", scope := "Canada or Mexico", quote := "Real property and interests in real" },
-        { kind := .exemption, who := "real property interest", what := "Refuge System acquisition laws inapplicable to acquired property", scope := "Canada or Mexico", quote := "Acquisitions of real property and interests" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
+      { loc := ⟨UsLaw.Usc.T16.«s754», "", none⟩, rules := [{ kind := .permission, who := "officers and crews of Fish and Wildlife Service vessels", what := "receive commutation of rations under regulations", when := "on and after July 2, 1942", amt := "not to exceed $1 per man per day", quote := "commutation of rations (not to exceed" },
+        { kind := .effect, who := "salaries of vessel officers and crews", what := "exempt from deductions for quarters and rations", quote := "shall not be construed to require" }] }],
+    worded := [none] }
 
-noncomputable def c_s4406 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4406»,
+noncomputable def c_s754a : Coverage :=
+  { sec := UsLaw.Usc.T16.«s754a»,
     items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4406», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4406», "b", some 1⟩, rules := [{ kind := .appropriation, who := "Department of the Interior", what := "sums received as migratory bird fines, penalties, forfeitures", quote := "The sums received under [ref] as" },
-        { kind := .effect, who := "Department of the Interior", what := "subsection not construed to require sale of instrumentalities", quote := "This subsection shall not be construed" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4406», "c", some 2⟩, rules := [{ kind := .appropriation, who := "Department of the Interior", what := "authorized appropriations for allocation", when := "fiscal years 2021 through 2030", amt := "<= $60,000,000", quote := "not to exceed $60,000,000 for" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4406», "d", some 3⟩, rules := [{ kind := .effect, who := "sums made available", what := "funds available until expended", quote := "Sums made available under this section" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Usc.T16.«s754a», "", none⟩, rules := [{ kind := .power, who := "Secretary of the Interior", what := "purchase vessel crew clothing and stores for resale and reimbursement", amt := "not to exceed $5,000", quote := "purchase, to the extent of not" }] }],
+    worded := [none] }
 
-noncomputable def c_s4407 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4407»,
+noncomputable def c_s754b : Coverage :=
+  { sec := UsLaw.Usc.T16.«s754b»,
     items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4407», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4407», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "allocate designated percentage for approved wetlands projects in Canada and Mexico", amt := "30% to 60% less up to 4% admin", refs := [⟨UsLaw.Usc.T16.«s4407», "b", some 3⟩], quote := "shall be allocated by the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4407», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "allocate remainder of sum for approved wetlands projects in United States", amt := "40% to 70%", refs := [⟨UsLaw.Usc.T16.«s4407», "a/1", some 1⟩, ⟨UsLaw.Usc.T16.«s4407», "b", some 3⟩], quote := "shall be allocated by the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4407», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4407», "b/1", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "require non-Federal US matching funds equal to subsection (a) allocation", exc := ["projects on Federal lands and waters"], refs := [⟨UsLaw.Usc.T16.«s4407», "b/2", some 5⟩, ⟨UsLaw.Usc.T16.«s4407», "a", some 0⟩], quote := "the Secretary shall require that" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4407», "b/2", some 5⟩, rules := [{ kind := .permission, who := "Secretary", what := "pay 100 percent of costs on Federal lands and waters", refs := [⟨UsLaw.Usc.T16.«s4407», "a", some 0⟩], quote := "may be used to pay 100 percent" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4407», "b/3", some 6⟩, rules := [{ kind := .prohibition, who := "recipient", what := "derive non-Federal share from Federal grant programs", quote := "may not be derived from Federal grant" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4407», "c", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4407», "c/1", some 8⟩, rules := [{ kind := .permission, who := "Secretary", what := "make partial progress payments not exceeding Federal pro rata share", refs := [⟨UsLaw.Usc.T16.«s4407», "b", some 3⟩], quote := "may from time to time make payments" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4407», "c/2", some 9⟩, rules := [{ kind := .power, who := "Secretary", what := "enter agreements for initial and subsequent Federal share payments", quote := "may enter into agreements to make payments" }] }],
+      { loc := ⟨UsLaw.Usc.T16.«s754b», "", none⟩, rules := [{ kind := .effect, who := "private reimbursable agreement sums", what := "credited to Resource Management account and remain available until expended", when := "fiscal year 1999 and thereafter", quote := "sums provided by private entities for" }] }],
+    worded := [none] }
+
+noncomputable def c_s754c : Coverage :=
+  { sec := UsLaw.Usc.T16.«s754c»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s754c», "", none⟩, rules := [{ kind := .power, who := "United States Fish and Wildlife Service", what := "record obligations against accounts receivable from State, local, tribal governments", when := "before, on, and after November 29, 1999", quote := "record obligations against accounts receivable from" },
+        { kind := .duty, who := "United States Fish and Wildlife Service", what := "credit reimbursable amounts within 90 days of payment request", when := "within 90 days of request", quote := "shall credit amounts received from such" }] }],
+    worded := [none] }
+
+noncomputable def c_s754d : Coverage :=
+  { sec := UsLaw.Usc.T16.«s754d»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s754d», "", none⟩, rules := [{ kind := .duty, who := "United States Fish and Wildlife Service", what := "establish and implement fee schedule for non-Interior forensic services", when := "fiscal year 2001 and thereafter", quote := "establish and implement a fee schedule" },
+        { kind := .power, who := "Director of the Fish and Wildlife Service", what := "collect fees credited to appropriation and available until expended", quote := "Fees shall be collected as determined" }] }],
+    worded := [none] }
+
+noncomputable def c_s754e : Coverage :=
+  { sec := UsLaw.Usc.T16.«s754e»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s754e», "", none⟩, rules := [{ kind := .effect, who := "environmental contaminants funds", what := "up to $1,000,000 available until expended for sample analyses", when := "fiscal year 2012 and hereafter", amt := "up to $1,000,000", quote := "up to $1,000,000 may remain" }] }],
+    worded := [none] }
+
+noncomputable def c_s755 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s755»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s755», "", none⟩, rules := [{ kind := .duty, who := "Secretary of Commerce", what := "establish salmon-cultural stations in Columbia River Basin in Oregon, Washington, Idaho", refs := [⟨UsLaw.Usc.T16.«s756», "", none⟩, ⟨UsLaw.Usc.T16.«s757», "", none⟩], quote := "authorized and directed to establish one" }] }],
+    worded := [none] }
+
+noncomputable def c_s756 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s756»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s756», "", none⟩, rules := [{ kind := .duty, who := "Secretary of Commerce", what := "investigate and survey Columbia River fishery resources", quote := "authorized and directed (1) to conduct" },
+        { kind := .duty, who := "Secretary of Commerce", what := "construct devices for feeding, spawning, and fish passage in Columbia Basin", quote := "to construct and install devices in" },
+        { kind := .power, who := "Secretary of Commerce", what := "perform activities necessary for fish conservation in Columbia River Basin", quote := "perform all other activities necessary for" }] }],
+    worded := [none] }
+
+noncomputable def c_s757 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s757»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s757», "", none⟩, rules := [{ kind := .power, who := "Secretary of Commerce", what := "utilize facilities and services of Oregon, Washington, and Idaho conservation agencies", refs := [⟨UsLaw.Usc.T16.«s755», "", none⟩, ⟨UsLaw.Usc.T16.«s756», "", none⟩], quote := "authorized to utilize the facilities and" },
+        { kind := .power, who := "Secretary of Commerce", what := "expend appropriated funds for facilities and improvements on non-Federal lands", cond := ["State agency obtains title, interest, right-of-way, or license"], refs := [⟨UsLaw.Usc.T16.«s755», "", none⟩, ⟨UsLaw.Usc.T16.«s756», "", none⟩], quote := "expended for the construction of facilities" }] }],
+    worded := [none] }
+
+noncomputable def c_s757a : Coverage :=
+  { sec := UsLaw.Usc.T16.«s757a»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s757a», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of the Interior", what := "enter into cooperative agreements with States or non-Federal interests for fisheries", refs := [⟨UsLaw.Usc.T16.«s757b», "", none⟩, ⟨UsLaw.Usc.T16.«s757c», "", none⟩, ⟨UsLaw.Usc.T16.«s757d», "", none⟩, ⟨UsLaw.Usc.T16.«s757e», "", none⟩, ⟨UsLaw.Usc.T16.«s757f», "", none⟩], quote := "authorized to enter into cooperative agreements" },
+        { kind := .effect, who := "Federal share of cooperative agreement costs", what := "not to exceed 50 percent exclusive of Federal land value", exc := ["c"], amt := "max 50%", refs := [⟨UsLaw.Usc.T16.«s757a», "c", some 4⟩], quote := "Federal share, including the operation and" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s757a», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s757a», "b/1", some 2⟩, rules := [{ kind := .power, who := "Secretary of the Interior", what := "enter agreements with States to operate facilities and manage acquired lands", quote := "enter into agreements with the States" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s757a», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Secretary of the Interior", what := "conduct, promote, and encourage ecosystem and interspecies research", quote := "shall conduct, promote, and encourage" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s757a», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s757a», "c/1", some 5⟩, rules := [{ kind := .effect, who := "Federal share of program costs", what := "increased to maximum 66⅔ percent for joint basin agreements", cond := ["two or more States jointly enter cooperative agreement"], amt := "max 66⅔%", quote := "Federal share of the program costs" },
+        { kind := .definition, who := "basin", what := "rivers and tributaries, lakes, and other bodies of water or portions", quote := "the term “basin” includes rivers" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s757a», "c/2", some 6⟩, rules := [{ kind := .effect, who := "Federal share of grant", what := "up to 90 percent for State implementing interstate commission plan", amt := "up to 90%", refs := [⟨UsLaw.Usc.T16.«s757a», "c/2/A", some 7⟩, ⟨UsLaw.Usc.T16.«s757a», "c/2/B", some 8⟩, ⟨UsLaw.Usc.T16.«s757a», "c/2/C", some 9⟩], quote := "Federal share of any grant made" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s757a», "c/2/A", some 7⟩, rules := [{ kind := .definition, who := "interstate commission", what := "Atlantic States Marine Fisheries Compact commission", refs := [⟨UsLaw.Usc.T16.«s757a», "c/2", some 6⟩], quote := "commission established by the Atlantic States" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s757a», "c/2/B", some 8⟩, rules := [{ kind := .definition, who := "interstate commission", what := "Pacific Marine Fisheries Compact commission", refs := [⟨UsLaw.Usc.T16.«s757a», "c/2", some 6⟩], quote := "commission established by the Pacific Marine" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s757a», "c/2/C", some 9⟩, rules := [{ kind := .definition, who := "interstate commission", what := "Gulf States Marine Fisheries Compact commission", refs := [⟨UsLaw.Usc.T16.«s757a», "c/2", some 6⟩], quote := "commission established by the Gulf States" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
 
-noncomputable def c_s4408 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4408»,
+noncomputable def c_s757b : Coverage :=
+  { sec := UsLaw.Usc.T16.«s757b»,
     items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4408», "", none⟩, rules := [{ kind := .duty, who := "head of each Federal agency", what := "cooperate with Director to restore, protect, and enhance habitats", scope := "lands and waters of each agency", quote := "shall, to the extent consistent" }] }],
+      { loc := ⟨UsLaw.Usc.T16.«s757b», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "conduct investigations, surveys, and research", quote := "to conduct such investigations, engineering and" },
+        { kind := .power, who := "Secretary", what := "carry out stream clearance activities", quote := "to carry out stream clearance activities" },
+        { kind := .power, who := "Secretary", what := "construct, install, maintain, and operate devices and structures", quote := "construct, install, maintain, and operate devices" },
+        { kind := .power, who := "Secretary", what := "construct, operate, and maintain fish hatcheries", quote := "construct, operate, and maintain fish hatcheries" },
+        { kind := .power, who := "Secretary", what := "conduct studies and make recommendations regarding waters", quote := "conduct such studies and make such recommendations" },
+        { kind := .duty, who := "Secretary", what := "transmit study reports and recommendations to specified entities", quote := "reports on such studies and the recommendations" },
+        { kind := .power, who := "specified agencies or States", what := "plan and construct needed water resources projects", when := "determined by Secretary solely for fish conservation", quote := "may be planned and constructed by the" },
+        { kind := .power, who := "Secretary", what := "acquire lands or interests by purchase, lease, donation, exchange", quote := "acquire lands or interests therein by purchase" },
+        { kind := .power, who := "Secretary", what := "accept or pay cash to equalize exchange values", quote := "accept cash from, or pay cash to" },
+        { kind := .power, who := "Secretary", what := "accept donations and use funds for lands", quote := "accept donations of funds and to use" },
+        { kind := .power, who := "Secretary", what := "administer acquired lands or interests", quote := "administer such lands or interests therein for" },
+        { kind := .effect, who := "cooperating States or non-Federal interests", what := "hold title to acquired lands or interests", quote := "Title to lands or interests therein acquired" }] }],
     worded := [none] }
 
-noncomputable def c_s4409 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4409»,
+noncomputable def c_s757c : Coverage :=
+  { sec := UsLaw.Usc.T16.«s757c»,
     items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4409», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4409», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4409», "1/A", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "include biennial assessment of restored wetlands and migratory bird habitat", quote := "The report shall include" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4409», "1/B", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "include biennial assessment of migratory bird population and distribution trends", quote := "The report shall include" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4409», "1/C", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "include biennial assessment of status of Western Hemisphere agreements", quote := "The report shall include" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4409», "1/D", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "include biennial assessment of funded wetlands conservation projects", quote := "The report shall include" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4409», "2", some 5⟩, rules := [{ kind := .duty, who := "Secretary", what := "include annual assessment of project status and expenditure accounting", quote := "The report shall include" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s4410 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4410»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4410», "", none⟩, rules := [{ kind := .duty, who := "Secretary", what := "undertake with Canada and Mexico to revise Plan goals every 5 years", when := "in 1998 and every 5 years thereafter", quote := "The Secretary shall, in 1998 and" }] }],
+      { loc := ⟨UsLaw.Usc.T16.«s757c», "", none⟩, rules := [{ kind := .prohibition, who := "anyone", what := "carry out authorized activities on federal lands without approval", exc := ["prior approval of administering department or agency"], quote := "shall be carried out only with the" }] }],
     worded := [none] }
 
-noncomputable def c_s4411 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4411»,
+noncomputable def c_s757d : Coverage :=
+  { sec := UsLaw.Usc.T16.«s757d»,
     items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4411», "a", some 0⟩, rules := [{ kind := .effect, who := "Secretary", what := "land acquisition authorities under other statutes remain unaffected", quote := "Nothing in this chapter affects, alters, or" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4411», "b", some 1⟩, rules := [{ kind := .prohibition, who := "recipient", what := "use funds for fish and wildlife mitigation under specified Acts", quote := "may not be used for fish and" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s4412 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4412»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4412», "", none⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "levy costs against Migratory Bird Conservation Account unless property-acquisition related", quote := "only those personnel and administrative costs directly" }] }],
+      { loc := ⟨UsLaw.Usc.T16.«s757d», "", none⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorized appropriations for sections 757a to 757f", when := "FY 2007 through 2012", amt := "<= $4,500,000 annually", quote := "not to exceed $4,500,000 for each" }] }],
     worded := [none] }
 
-noncomputable def c_s4413 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4413»,
+noncomputable def c_s757e : Coverage :=
+  { sec := UsLaw.Usc.T16.«s757e»,
     items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4413», "", none⟩, rules := [{ kind := .duty, who := "Secretary", what := "negotiate Western Hemisphere bird agreements and recommend implementing legislation", quote := "The Secretary shall undertake with the appropriate" }] }],
+      { loc := ⟨UsLaw.Usc.T16.«s757e», "", none⟩, rules := [{ kind := .effect, who := "sections 757a to 757f", what := "do not affect or apply to sections 755 to 757", quote := "shall not be construed to affect, modify" },
+        { kind := .right, who := "State of Idaho", what := "eligible on equal standing for federal funding", quote := "State of Idaho shall be eligible on" }] }],
     worded := [none] }
 
-noncomputable def c_s4414 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4414»,
+noncomputable def c_s757f : Coverage :=
+  { sec := UsLaw.Usc.T16.«s757f»,
     items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4414», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4414», "1", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "develop and implement North American wetlands conservation strategy", when := "not later than January 31, 1996", quote := "develop and implement a strategy" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4414», "2", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "develop and implement wetlands conservation project monitoring procedures", when := "not later than January 31, 1996", quote := "develop and implement procedures to monitor" }] }],
-    worded := [none, some 0, some 1] }
+      { loc := ⟨UsLaw.Usc.T16.«s757f», "", none⟩, rules := [{ kind := .duty, who := "Secretary of the Interior", what := "make recommendations concerning pollution detrimental to fish and wildlife", refs := [⟨UsLaw.Usc.T16.«s757a», "", none⟩, ⟨UsLaw.Usc.T16.«s757f», "", none⟩], quote := "make recommendations to the Secretary of Health" },
+        { kind := .duty, who := "Secretary of Health and Human Services", what := "design recommendations and enforcement measures to enhance water quality", quote := "designed to enhance the quality of such" }] }],
+    worded := [none] }
 
-noncomputable def c_s4501 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4501»,
+noncomputable def c_s758 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s758»,
     items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4501», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "focus chapter activities on key greenhouse-gas-emitting countries", quote := "the Secretary shall focus such activities" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4501», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4501», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4501», "b/1/A", some 3⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "provide assistance for forest conservation and sustainable management", scope := "outside US, territories, possessions", quote := "provide assistance that promotes sustainable" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4501», "b/1/B", some 4⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "provide assistance for forest plantation technology and tree improvement", scope := "outside US, territories, possessions", quote := "provide assistance that promotes sustainable" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4501», "b/1/C", some 5⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "provide assistance for rehabilitating damaged lands and watersheds", scope := "outside US, territories, possessions", quote := "provide assistance that promotes sustainable" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4501», "b/1/D", some 6⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "provide assistance for damaging agent prevention and control", scope := "outside US, territories, possessions", quote := "provide assistance that promotes sustainable" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4501», "b/1/E", some 7⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "provide natural disaster planning, training, and operational assistance", scope := "outside US, territories, possessions", quote := "provide assistance that promotes sustainable" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4501», "b/1/F", some 8⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "provide assistance for more complete forest product utilization", scope := "outside US, territories, possessions", quote := "provide assistance that promotes sustainable" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4501», "b/1/G", some 9⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "provide assistance for range protection and enhancement", scope := "outside US, territories, possessions", quote := "provide assistance that promotes sustainable" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4501», "b/1/H", some 10⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "provide assistance for wildlife and fisheries habitat improvement", scope := "outside US, territories, possessions", quote := "provide assistance that promotes sustainable" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4501», "b/2", some 11⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "share technical, managerial, extension, and administrative natural resource skills", scope := "outside US, territories, possessions", quote := "share technical, managerial, extension, and" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4501», "b/3", some 12⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "provide education and training in scientific information and technologies", scope := "outside US, territories, possessions", quote := "provide education and training opportunities to" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4501», "b/4", some 13⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "engage in scientific exchange and cooperative research with foreign institutions", scope := "outside US, territories, possessions", quote := "engage in scientific exchange and cooperative" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4501», "b/5", some 14⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "cooperate with organizations furthering international natural resource programs", scope := "outside US, territories, possessions", quote := "cooperate with domestic and international organizations" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4501», "c", some 15⟩, rules := [{ kind := .duty, who := "Secretary", what := "undertake activities in AID recipient countries only with AID concurrence", refs := [⟨UsLaw.Usc.T16.«s4501», "b", some 1⟩], quote := "only at the request, or with" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+      { loc := ⟨UsLaw.Usc.T16.«s758», "", none⟩, rules := [{ kind := .purpose, who := "United States", what := "provide for exploration, development, and maintenance of Pacific fishing", quote := "policy of the United States to provide" }] }],
+    worded := [none] }
 
-noncomputable def c_s4502 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4502»,
+noncomputable def c_s758a : Coverage :=
+  { sec := UsLaw.Usc.T16.«s758a»,
     items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4502», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4502», "1", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "participate in global and regional meetings reforming Tropical Forestry Plan", quote := "support and actively participate in global" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4502», "2", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "provide technical assistance to tropical countries for forestry development strategies", quote := "provide technical assistance to tropical countries" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4502», "3", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "cooperate with tropical countries on forestry research, training, and technical programs", quote := "cooperate with tropical countries on research" }] }],
-    worded := [none, some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Usc.T16.«s758a», "", none⟩, rules := [{ kind := .duty, who := "Secretary of Commerce", what := "conduct Pacific fishing explorations and related studies", quote := "authorized and directed to conduct such fishing" }] }],
+    worded := [none] }
 
-noncomputable def c_s4502a : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4502a»,
+noncomputable def c_s758b : Coverage :=
+  { sec := UsLaw.Usc.T16.«s758b»,
     items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4502a», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4502a», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "provide assistance to demonstrate sustainable harvesting of native woods", quote := "develop, promote, and demonstrate sustainable harvesting" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4502a», "a/2", some 2⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "provide assistance to promote habitat preservation and species recovery", quote := "promote habitat preservation and species protection" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4502a», "a/3", some 3⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "provide assistance to protect indigenous species and watersheds", quote := "protect indigenous plant and animal species" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4502a», "a/4", some 4⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "provide assistance to establish biological control agents for non-native species", quote := "establish biological control agents for non-native" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4502a», "a/5", some 5⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "provide assistance to establish tropical forest baseline monitoring systems", quote := "establish a monitoring system in tropical" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4502a», "a/6", some 6⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "provide assistance to detect and appraise tropical forest stresses", quote := "detect and appraise stresses affecting tropical" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4502a», "a/7", some 7⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "provide assistance to determine causes of tropical forest changes", quote := "determine the causes of changes that" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4502a», "a/8", some 8⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "provide assistance for research, demonstration, education, training, and outreach", refs := [⟨UsLaw.Usc.T16.«s4502a», "a", some 0⟩], quote := "engage in research, demonstration, education, training" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4502a», "b", some 9⟩, rules := [{ kind := .effect, who := "assistance", what := "may take the form of grants, contracts, or cooperative agreements", quote := "may be in the form of grants" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4502a», "c", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4502a», "c/1", some 11⟩, rules := [{ kind := .definition, who := "eligible entity", what := "State forester, State, political subdivision, Federal agency, or private person", quote := "The term “eligible entity” means a" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4502a», "c/2", some 12⟩, rules := [{ kind := .definition, who := "State", what := "50 States, DC/territories listed, and Palau until Compact in effect", quote := "The term “State” means each of" }] }],
+      { loc := ⟨UsLaw.Usc.T16.«s758b», "", none⟩, rules := [{ kind := .permission, who := "Secretary of Commerce", what := "cooperate with government agencies and other entities", refs := [⟨UsLaw.Usc.T16.«s758», "", none⟩, ⟨UsLaw.Usc.T16.«s758a», "", none⟩], quote := "Secretary of Commerce may cooperate with appropriate" }] }],
+    worded := [none] }
+
+noncomputable def c_s758c : Coverage :=
+  { sec := UsLaw.Usc.T16.«s758c»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s758c», "", none⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorized appropriations for Hawaii laboratory, vessels, and facilities", quote := "authorized to be appropriated, out of any" },
+        { kind := .prohibition, who := "anyone", what := "expend appropriation for land acquisition in Hawaii", quote := "no part of said appropriation shall be" },
+        { kind := .permission, who := "disposal agency", what := "transfer up to three surplus vessels without reimbursement", quote := "authorized to be transferred to the Secretary" }] }],
+    worded := [none] }
+
+noncomputable def c_s758d : Coverage :=
+  { sec := UsLaw.Usc.T16.«s758d»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s758d», "", none⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorized appropriations for Pacific Ocean activities", when := "fiscal years after 1947-1948", refs := [⟨UsLaw.Usc.T16.«s758», "", none⟩, ⟨UsLaw.Usc.T16.«s758d», "", none⟩], quote := "authorized to be appropriated from time to" }] }],
+    worded := [none] }
+
+noncomputable def c_s758e : Coverage :=
+  { sec := UsLaw.Usc.T16.«s758e»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s758e», "", none⟩, rules := [{ kind := .power, who := "Secretary of Commerce", what := "carry out Pacific Ocean fisheries development program", refs := [⟨UsLaw.Usc.T16.«s758e», "", none⟩, ⟨UsLaw.Usc.T16.«s758e–5», "", none⟩], quote := "authorized to carry out, directly or by" },
+        { kind := .duty, who := "Secretary of Commerce", what := "include exploration, stock assessment, gear development, and evaluation", refs := [⟨UsLaw.Usc.T16.«s758e», "", none⟩, ⟨UsLaw.Usc.T16.«s758e–5», "", none⟩], quote := "program shall include, but not be limited" }] }],
+    worded := [none] }
+
+noncomputable def c_s758e_1 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s758e–1»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s758e–1», "", none⟩, rules := [{ kind := .duty, who := "Secretary of Commerce", what := "consult with specified officials, governments, and regional agency", refs := [⟨UsLaw.Usc.T16.«s758e», "", none⟩, ⟨UsLaw.Usc.T16.«s758e–5», "", none⟩], quote := "Secretary shall consult, and may otherwise cooperate" },
+        { kind := .permission, who := "Secretary of Commerce", what := "cooperate with specified officials, governments, and regional agency", refs := [⟨UsLaw.Usc.T16.«s758e», "", none⟩, ⟨UsLaw.Usc.T16.«s758e–5», "", none⟩], quote := "and may otherwise cooperate, with the Secretary" }] }],
+    worded := [none] }
+
+noncomputable def c_s758e_1a : Coverage :=
+  { sec := UsLaw.Usc.T16.«s758e–1a»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s758e–1a», "", none⟩, rules := [{ kind := .power, who := "Secretary of Commerce", what := "establish cooperative program for development of Pacific fisheries resources", quote := "may establish in accordance with" },
+        { kind := .duty, who := "Secretary of Commerce", what := "submit cooperative program within one year of agency formation", when := "within one year following agency formation", quote := "submitted to the President and the Congress" },
+        { kind := .duty, who := "Secretary of Commerce", what := "make research results and findings available to member nations", refs := [⟨UsLaw.Usc.T16.«s758e», "", none⟩, ⟨UsLaw.Usc.T16.«s758e–5», "", none⟩], quote := "Secretary shall make available to all interested" }] }],
+    worded := [none] }
+
+noncomputable def c_s758e_3 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s758e–3»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s758e–3», "", none⟩, rules := [{ kind := .power, who := "Secretary of Commerce", what := "prescribe regulations for fisheries development program", refs := [⟨UsLaw.Usc.T16.«s758e», "", none⟩, ⟨UsLaw.Usc.T16.«s758e–5», "", none⟩], quote := "Secretary shall prescribe such regulations as may" },
+        { kind := .effect, who := "contract under section 758e", what := "subject to terms and conditions deemed necessary", quote := "shall be subject to such terms and" }] }],
+    worded := [none] }
+
+noncomputable def c_s758e_4 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s758e–4»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s758e–4», "", none⟩, rules := [{ kind := .definition, who := "Central, Western, and South Pacific Ocean", what := "area between latitudes 30N-30S and longitudes 120E-130W", refs := [⟨UsLaw.Usc.T16.«s758e», "", none⟩, ⟨UsLaw.Usc.T16.«s758e–5», "", none⟩], quote := "means that area of the Pacific Ocean" }] }],
+    worded := [none] }
+
+noncomputable def c_s758e_5 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s758e–5»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s758e–5», "", none⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorized appropriations for July 1, 1973 through June 30, 1976", when := "July 1, 1973 to June 30, 1976", amt := "$3,000,000", refs := [⟨UsLaw.Usc.T16.«s758e», "", none⟩, ⟨UsLaw.Usc.T16.«s758e–5», "", none⟩], quote := "period beginning July 1, 1973, and" },
+        { kind := .appropriation, who := "Congress", what := "authorized appropriations for July 1, 1976 through September 30, 1979", when := "July 1, 1976 to September 30, 1979", amt := "$4,000,000", refs := [⟨UsLaw.Usc.T16.«s758e», "", none⟩, ⟨UsLaw.Usc.T16.«s758e–5», "", none⟩], quote := "period beginning July 1, 1976, and" },
+        { kind := .appropriation, who := "Congress", what := "authorized appropriations for fiscal years 1980 through 1995", when := "FY 1980 through 1995", amt := "$5,000,000 annually", refs := [⟨UsLaw.Usc.T16.«s758e», "", none⟩, ⟨UsLaw.Usc.T16.«s758e–5», "", none⟩], quote := "each of the fiscal years 1980" },
+        { kind := .effect, who := "appropriated funds", what := "remain available until expended", refs := [⟨UsLaw.Usc.T16.«s758e», "", none⟩, ⟨UsLaw.Usc.T16.«s758e–5», "", none⟩], quote := "shall remain available until expended" }] }],
+    worded := [none] }
+
+noncomputable def c_s760 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s760»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s760», "", none⟩, rules := [{ kind := .power, who := "Secretary of the Interior", what := "construct, equip, maintain, and operate Kentucky fish hatchery", scope := "Kentucky", quote := "authorized to construct, equip, maintain, and" }] }],
+    worded := [none] }
+
+noncomputable def c_s760_1 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s760–1»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s760–1», "", none⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorized appropriations for Kentucky fish hatchery", quote := "authorized to be appropriated from time to" }] }],
+    worded := [none] }
+
+noncomputable def c_s760_10 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s760–10»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s760–10», "", none⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorized appropriations for Pennsylvania fish hatchery", quote := "authorized to be appropriated such sums as" }] }],
+    worded := [none] }
+
+noncomputable def c_s760_11 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s760–11»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s760–11», "", none⟩, rules := [{ kind := .power, who := "Secretary of the Interior", what := "accept Orangeburg County fish hatchery and water rights", scope := "Orangeburg County, South Carolina", quote := "authorized, in his discretion and upon" },
+        { kind := .power, who := "Secretary of the Interior", what := "rehabilitate, expand, purchase adjoining lands, equip, and operate hatchery", scope := "Orangeburg County, South Carolina", quote := "authorized to rehabilitate and expand the" }] }],
+    worded := [none] }
+
+noncomputable def c_s760_12 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s760–12»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s760–12», "", none⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorized appropriations for South Carolina fish hatchery", quote := "authorized to be appropriated such funds as" }] }],
+    worded := [none] }
+
+noncomputable def c_s760_2 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s760–2»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s760–2», "", none⟩, rules := [{ kind := .power, who := "Secretary of the Interior", what := "establish, construct, equip, operate, and maintain Miles City hatchery", scope := "Miles City, Montana", quote := "authorized to establish, construct, equip, operate" }] }],
+    worded := [none] }
+
+noncomputable def c_s760_3 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s760–3»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s760–3», "", none⟩, rules := [{ kind := .duty, who := "Secretary of the Interior", what := "establish, construct, equip, operate, and maintain Pisgah trout hatchery", scope := "Pisgah National Forest, North Carolina", quote := "shall establish, construct, equip, operate, and" }] }],
+    worded := [none] }
+
+noncomputable def c_s760_4 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s760–4»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s760–4», "", none⟩, rules := [{ kind := .duty, who := "Secretary of the Interior", what := "develop, reconstruct, equip, operate, and maintain Holden trout hatchery", scope := "Pittsford, Vermont", quote := "shall develop, reconstruct, equip, operate, and" }] }],
+    worded := [none] }
+
+noncomputable def c_s760_5 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s760–5»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s760–5», "", none⟩, rules := [{ kind := .duty, who := "Secretary of the Interior", what := "construct, equip, maintain, and operate Paint Bank fish hatchery", scope := "Paint Bank, Virginia", quote := "authorized and directed to construct, equip" }] }],
+    worded := [none] }
+
+noncomputable def c_s760_6 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s760–6»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s760–6», "", none⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorized appropriations for Virginia fish hatchery", quote := "authorized to be appropriated such sums as" }] }],
+    worded := [none] }
+
+noncomputable def c_s760_7 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s760–7»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s760–7», "", none⟩, rules := [{ kind := .power, who := "Secretary of the Interior", what := "establish, construct, equip, operate, and maintain West Virginia hatchery", scope := "West Virginia", quote := "authorized to establish, construct, equip, operate" }] }],
+    worded := [none] }
+
+noncomputable def c_s760_8 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s760–8»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s760–8», "", none⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorized appropriations for West Virginia fish hatchery", quote := "authorized to be appropriated such sums as" }] }],
+    worded := [none] }
+
+noncomputable def c_s760_9 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s760–9»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s760–9», "", none⟩, rules := [{ kind := .power, who := "Secretary of the Interior", what := "establish, construct, equip, operate, and maintain Pennsylvania hatchery", scope := "Pennsylvania", quote := "authorized to establish, construct, equip, operate" }] }],
+    worded := [none] }
+
+noncomputable def c_s7601 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s7601»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s7601», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7601», "1", some 0⟩, rules := [{ kind := .definition, who := "appropriate congressional committees", what := "Senate Foreign Relations and Appropriations; House Foreign Affairs and Appropriations", quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7601», "1/A", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7601», "1/B", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7601», "2", some 3⟩, rules := [{ kind := .definition, who := "Co-Chairs of the Task Force", what := "Secretary of State, Secretary of the Interior, and Attorney General", quote := "Co-Chairs of the Task Force” means" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7601», "3", some 4⟩, rules := [{ kind := .definition, who := "community conservation", what := "conservation approach involving local communities recognizing rights to natural resources", quote := "community conservation” means an approach" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7601», "3/A", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7601», "3/B", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7601», "4", some 7⟩, rules := [{ kind := .definition, who := "country of concern", what := "foreign country designated by Secretary of State with government involvement/facilitation", refs := [⟨UsLaw.Usc.T16.«s7621», "b", some 1⟩], quote := "country of concern” means a foreign" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7601», "4/A", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7601», "4/B", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7601», "5", some 10⟩, rules := [{ kind := .definition, who := "focus country", what := "foreign country determined as major source, transit point, or consumer", quote := "focus country” refers to a foreign" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7601», "6", some 11⟩, rules := [{ kind := .definition, who := "defense article; defense service; significant military equipment; training", what := "meanings given such terms in referenced section", refs := [⟨UsLaw.Usc.T22.«s2794», "", none⟩], quote := "defense article”, “defense service”, “significant" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7601», "7", some 12⟩, rules := [{ kind := .definition, who := "Implementation Plan", what := "Implementation Plan for National Strategy for Combating Wildlife Trafficking", quote := "Implementation Plan” means the Implementation" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7601», "8", some 13⟩, rules := [{ kind := .definition, who := "National Strategy", what := "National Strategy for Combating Wildlife Trafficking published February 11, 2014", quote := "National Strategy” means the National" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7601», "9", some 14⟩, rules := [{ kind := .definition, who := "national wildlife services", what := "ministries and government bodies designated for wildlife management in focus country", refs := [⟨UsLaw.Usc.T16.«s7601», "5", some 10⟩], quote := "national wildlife services” refers to" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7601», "10", some 15⟩, rules := [{ kind := .definition, who := "security force", what := "military, law enforcement, gendarmerie, park ranger, or wildlife protection force", quote := "security force” means a military," }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7601», "11", some 16⟩, rules := [{ kind := .definition, who := "Task Force", what := "Presidential Task Force on Wildlife Trafficking established by EO 13648", refs := [⟨UsLaw.Usc.T16.«s7631», "", none⟩], quote := "Task Force” means the Presidential" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7601», "12", some 17⟩, rules := [{ kind := .definition, who := "wildlife trafficking", what := "poaching, illegal taking, or illegal trade of protected species and products", quote := "wildlife trafficking” refers to the" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s760a : Coverage :=
+  { sec := UsLaw.Usc.T16.«s760a»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s760a», "", none⟩, rules := [{ kind := .duty, who := "Secretary of Commerce", what := "undertake comprehensive continuing study of Atlantic coast fish species", scope := "Atlantic coast", quote := "directed to undertake a comprehensive continuing" }] }],
+    worded := [none] }
+
+noncomputable def c_s760aa : Coverage :=
+  { sec := UsLaw.Usc.T16.«s760aa»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s760aa», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s760aa», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "National Fish Hatchery System composition and conservation roles", quote := "National Fish Hatchery System (in this" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s760aa», "a/1/A", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s760aa», "a/1/B", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s760aa», "a/1/C", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s760aa», "a/1/D", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s760aa», "a/2", some 6⟩, rules := [{ kind := .purpose, who := "Congress", what := "challenges facing National Fish Hatchery System facilities", quote := "System faces many challenges, including aging" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s760aa», "a/3", some 7⟩, rules := [{ kind := .purpose, who := "Congress", what := "supplementing hatchery funding through volunteers, donations, and partnerships", quote := "By encouraging volunteer programs and donations" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s760aa», "a/4", some 8⟩, rules := [{ kind := .purpose, who := "Congress", what := "promoting awareness and participation through educational programs", quote := "By encouraging hatchery educational programs, public" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s760aa», "b", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s760aa», "b/1", some 10⟩, rules := [{ kind := .purpose, who := "Congress", what := "encourage volunteers to assist in hatchery management", quote := "encourage the use of volunteers to" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s760aa», "b/2", some 11⟩, rules := [{ kind := .purpose, who := "Congress", what := "facilitate partnerships between System and non-Federal entities", quote := "facilitate partnerships between the System and" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s760aa», "b/3", some 12⟩, rules := [{ kind := .purpose, who := "Congress", what := "encourage donations and contributions to System", quote := "encourage donations and other contributions by" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
-noncomputable def c_s4503 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4503»,
+noncomputable def c_s760aa_1 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s760aa–1»,
     items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4503», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "expand capabilities and construct facilities at Caribbean Forest and Institute", quote := "The Secretary shall expand the capabilities" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4503», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "prepare and submit tropical forestry plan to specified committees", when := "not later than 1 year after November 5, 1990", refs := [⟨UsLaw.Usc.T16.«s4503», "a", some 0⟩], quote := "prepare and submit to the Committee" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4503», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "include in plan provisions for major tropical forest education center", refs := [⟨UsLaw.Usc.T16.«s4503», "a", some 0⟩], quote := "Such plan shall include provisions for" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4503», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "include in plan provisions for housing and classroom facilities", refs := [⟨UsLaw.Usc.T16.«s4503», "a", some 0⟩], quote := "Such plan shall include provisions for" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4503», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "include in plan provisions for endangered species study facilities", refs := [⟨UsLaw.Usc.T16.«s4503», "a", some 0⟩], quote := "Such plan shall include provisions for" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s4503a : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4503a»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4503a», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4503a», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "expand capabilities and construct facilities at Institute of Pacific Islands Forestry", quote := "expand the capabilities of and construct" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4503a», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "expand capabilities and construct facilities at Hawaii tropical forests", quote := "expand the capabilities of and construct" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4503a», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4503a», "b/1", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "submit tropical forestry plan to committees within 1 year of action plan", refs := [⟨UsLaw.Usc.T16.«s4503a», "a", some 0⟩], quote := "prepare and submit to the Committee" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4503a», "b/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4503a», "b/2/A", some 6⟩, rules := [{ kind := .duty, who := "Secretary", what := "include model center for research, education, and outreach in plan", quote := "The plan shall provide for" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4503a», "b/2/B", some 7⟩, rules := [{ kind := .duty, who := "Secretary", what := "include Hawaii experimental tropical forest research and housing facilities in plan", quote := "The plan shall provide for" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4503a», "b/2/C", some 8⟩, rules := [{ kind := .duty, who := "Secretary", what := "include endangered species facilities in plan", quote := "The plan shall provide for" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4503a», "b/2/D", some 9⟩, rules := [{ kind := .duty, who := "Secretary", what := "include non-native species biological control study in plan", quote := "The plan shall provide for" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4503a», "b/2/E", some 10⟩, rules := [{ kind := .duty, who := "Secretary", what := "include global climate change research elements in plan", quote := "The plan shall provide for" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4503a», "b/2/F", some 11⟩, rules := [{ kind := .duty, who := "Secretary", what := "include review of existing Federal forestry programs in plan", quote := "The plan shall provide for" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4503a», "b/2/G", some 12⟩, rules := [{ kind := .duty, who := "Secretary", what := "include establishment of Hawaii experimental tropical forests in plan", quote := "The plan shall provide for" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4503a», "b/3", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4503a», "b/3/A", some 14⟩, rules := [{ kind := .duty, who := "Secretary", what := "identify plan capability to promote understanding of ecosystem processes and biodiversity", refs := [⟨UsLaw.Usc.T16.«s4503a», "b/2/F", some 11⟩], quote := "the Secretary shall identify the capability" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4503a», "b/3/B", some 15⟩, rules := [{ kind := .duty, who := "Secretary", what := "identify plan capability to demonstrate tropical forest reserve system benefits", refs := [⟨UsLaw.Usc.T16.«s4503a», "b/2/F", some 11⟩], quote := "the Secretary shall identify the capability" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4503a», "b/3/C", some 16⟩, rules := [{ kind := .duty, who := "Secretary", what := "identify plan capability to promote watershed and forest management", refs := [⟨UsLaw.Usc.T16.«s4503a», "b/2/F", some 11⟩], quote := "the Secretary shall identify the capability" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4503a», "b/3/D", some 17⟩, rules := [{ kind := .duty, who := "Secretary", what := "identify plan capability to develop compatible adjacent land uses", refs := [⟨UsLaw.Usc.T16.«s4503a», "b/2/F", some 11⟩], quote := "the Secretary shall identify the capability" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4503a», "b/3/E", some 18⟩, rules := [{ kind := .duty, who := "Secretary", what := "identify plan capability to develop degraded land reclamation methods", refs := [⟨UsLaw.Usc.T16.«s4503a», "b/2/F", some 11⟩], quote := "the Secretary shall identify the capability" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s4503b : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4503b»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4503b», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4503b», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Forest", what := "the Hawaii Experimental Tropical Forest", quote := "The term “Forest” means the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4503b», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Governor", what := "the Governor of Hawaii", quote := "The term “Governor” means the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4503b», "a/3", some 3⟩, rules := [{ kind := .definition, who := "Lands", what := "lands, waters, and interests in lands and waters", quote := "The term “lands” means lands," }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4503b», "a/4", some 4⟩, rules := [{ kind := .definition, who := "State", what := "the State of Hawaii", quote := "The term “State” means the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4503b», "b", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4503b», "b/1", some 6⟩, rules := [{ kind := .duty, who := "Secretary", what := "manage Forest as quality tropical forest management model upon Governor's request", scope := "Hawaii", quote := "at the request of the Governor" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4503b», "b/2", some 7⟩, rules := [{ kind := .duty, who := "Secretary", what := "manage Forest as research site upon Governor's request", scope := "Hawaii", quote := "at the request of the Governor" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4503b», "b/3", some 8⟩, rules := [{ kind := .duty, who := "Secretary", what := "manage Forest as outreach, education, and demonstration center upon Governor's request", scope := "Hawaii", quote := "at the request of the Governor" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4503b», "c", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4503b», "c/1", some 10⟩, rules := [{ kind := .duty, who := "Governor and Secretary", what := "identify suitable sites of sufficient size in State for Forest", scope := "Hawaii", quote := "The Governor and the Secretary shall identify" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4503b», "c/2", some 11⟩, rules := [{ kind := .duty, who := "Governor and Secretary", what := "delineate exterior boundaries on official map and make available for inspection", scope := "Hawaii", quote := "The exterior boundaries of the Forest" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4503b», "d", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4503b», "d/1", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4503b», "d/1/A", some 14⟩, rules := [{ kind := .power, who := "Secretary", what := "administer Forest in cooperation with Governor and State agencies", quote := "to administer the Forest in cooperation" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4503b», "d/1/B", some 15⟩, rules := [{ kind := .power, who := "Secretary", what := "make grants and enter contracts/agreements with entities and individuals", quote := "to make grants and enter into" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4503b», "d/1/C", some 16⟩, rules := [{ kind := .power, who := "Secretary", what := "exercise existing cooperative forestry and research authority for Forest purposes", quote := "to exercise existing authority with respect" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4503b», "d/1/D", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4503b», "d/1/D/i", some 18⟩, rules := [{ kind := .power, who := "Secretary", what := "issue or apply rules and regulations to administer Forest for subsection (b) purposes", refs := [⟨UsLaw.Usc.T16.«s4503b», "b", some 5⟩], quote := "to issue necessary rules and regulations" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4503b», "d/1/D/ii", some 19⟩, rules := [{ kind := .power, who := "Secretary", what := "issue or apply rules and regulations to protect persons within Forest", quote := "to protect persons within the Forest" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4503b», "d/1/D/iii", some 20⟩, rules := [{ kind := .power, who := "Secretary", what := "issue or apply rules and regulations to preserve and protect Forest resources", quote := "to preserve and protect the resources" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4503b», "d/2", some 21⟩, rules := [{ kind := .power, who := "Secretary", what := "exercise referenced land acquisition authority to carry out section", quote := "The authority in [ref] shall be" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4503b», "d/3", some 22⟩, rules := [{ kind := .effect, who := "State of Hawaii", what := "retains civil and criminal jurisdiction over persons within Forest", exc := ["penalty for offense against United States"], scope := "Hawaii Experimental Tropical Forest", quote := "Nothing in this section is intended to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
-
-noncomputable def c_s4503d : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4503d»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4503d», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4503d», "1", some 0⟩, rules := [{ kind := .definition, who := "Institutes of Tropical Forestry", what := "Institute of Tropical Forestry in Puerto Rico and Pacific Islands Institute", quote := "The term “Institutes of Tropical Forestry”" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4503d», "2", some 1⟩, rules := [{ kind := .definition, who := "Secretary", what := "the Secretary of Agriculture", quote := "The term “Secretary” means the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4503d», "3", some 2⟩, rules := [{ kind := .definition, who := "State", what := "50 States, specified territories, and Palau until Compact takes effect", quote := "The term “State” means each of" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s4504 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4504»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4504», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "coordinate international activities under chapter with Federal and international entities", quote := "The Secretary shall coordinate all activities" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4504», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "provide technical and financial assistance, equipment, and facilities without reimbursement", quote := "The Secretary may provide assistance, as" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s4505 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4505»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4505», "", none⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorizes necessary sums to carry out chapter", quote := "There are authorized to be appropriated" }] }],
-    worded := [none] }
-
-noncomputable def c_s4601 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4601»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4601», "a", some 0⟩, rules := [{ kind := .establishment, who := "Take Pride in America Program", what := "established within the Department of the Interior", quote := "There is hereby established the Take" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4601», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4601», "b/1", some 2⟩, rules := [{ kind := .purpose, who := "TPIA Program", what := "establish and maintain public awareness campaign for resource stewardship", quote := "To establish and maintain a public" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4601», "b/1/A", some 3⟩, rules := [{ kind := .purpose, who := "TPIA Program", what := "instill public appreciation for lands and resources", quote := "to instill in the public the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4601», "b/1/B", some 4⟩, rules := [{ kind := .purpose, who := "TPIA Program", what := "encourage stewardship of lands and resources", quote := "to encourage an attitude of stewardship" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4601», "b/1/C", some 5⟩, rules := [{ kind := .purpose, who := "TPIA Program", what := "promote community conservation ethic participation", quote := "to promote participation by individuals, organizations," }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4601», "b/2", some 6⟩, rules := [{ kind := .purpose, who := "TPIA Program", what := "conduct national awards program honoring resource stewardship efforts", refs := [⟨UsLaw.Usc.T16.«s4601», "b/1", some 2⟩], quote := "To conduct a national awards program" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s4602 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4602»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4602», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "solicit, accept, hold, administer, invest, and use gifts and bequests", quote := "The Secretary may solicit, accept, hold" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4602», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "maintain full accounting of gifts and bequests", refs := [⟨UsLaw.Usc.T16.«s4602», "a", some 0⟩], quote := "The Secretary shall maintain a full" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4602», "c", some 2⟩, rules := [{ kind := .effect, who := "accepted property", what := "treated as gift, bequest, or devise to United States", refs := [⟨UsLaw.Usc.T16.«s4602», "a", some 0⟩], quote := "shall be considered as a gift" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4602», "d", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "use donated property and proceeds consistent with donor terms", refs := [⟨UsLaw.Usc.T16.«s4602», "a", some 0⟩], quote := "Any property and the proceeds thereof" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s4603 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4603»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4603», "", none⟩, rules := [{ kind := .duty, who := "Secretary of the Interior", what := "provide necessary facilities, administrative services, personnel, and support to TPIA", quote := "The Secretary of the Interior shall" }] }],
-    worded := [none] }
-
-noncomputable def c_s4604 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4604»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4604», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "recruit, train, and accept unpaid volunteers without regard to civil service laws", quote := "The Secretary is authorized to recruit" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4604», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "pay incidental expenses of volunteers", refs := [⟨UsLaw.Usc.T16.«s4604», "a", some 0⟩], quote := "The Secretary is authorized to provide" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4604», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4604», "c/1", some 3⟩, rules := [{ kind := .effect, who := "volunteer", what := "not deemed a Federal employee for general Federal employment laws", exc := ["tort claims or work injury compensation applies"], refs := [⟨UsLaw.Usc.T16.«s4604», "c/2", some 4⟩, ⟨UsLaw.Usc.T16.«s4604», "c/3", some 5⟩], quote := "a volunteer shall not be deemed" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4604», "c/2", some 4⟩, rules := [{ kind := .effect, who := "volunteer", what := "deemed Federal employee for Federal Tort Claims Act purposes", refs := [⟨UsLaw.Usc.T16.«s4604», "a", some 0⟩], quote := "shall be considered an employee of" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4604», "c/3", some 5⟩, rules := [{ kind := .effect, who := "volunteer", what := "deemed employee for Federal employee work injury compensation purposes", refs := [⟨UsLaw.Usc.T16.«s4604», "a", some 0⟩], quote := "shall be considered an employee (as" }] }],
+      { loc := ⟨UsLaw.Usc.T16.«s760aa–1», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of the Interior", what := "accept gifts, devises, or bequests for National Fish Hatchery System", quote := "may accept any gifts, devises, or" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s760aa–1», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s760aa–1», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Secretary of the Interior", what := "deposit gifts into Treasury and expend for System programs", quote := "shall be deposited in a separate account" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s760aa–1», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s760aa–1», "b/2/A", some 4⟩, rules := [{ kind := .duty, who := "Secretary of the Interior", what := "disburse facility-specific gifts only for benefit of that facility", quote := "disbursed only for the benefit of" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s760aa–1», "b/2/B", some 5⟩, rules := [{ kind := .power, who := "Secretary of the Interior", what := "provide matching funds for facility gifts", amt := "<= gift amount or fair market value", quote := "may provide funds to match gifts" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s4605 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4605»,
+noncomputable def c_s760aa_2 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s760aa–2»,
     items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4605», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "enter contracts and cooperative agreements to further TPIA Program", quote := "The Secretary is authorized to enter" }] }],
-    worded := [none] }
-
-noncomputable def c_s4606 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4606»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4606», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "distribute promotional pamphlets and appropriate items for TPIA Program", quote := "The Secretary is authorized to distribute" }] }],
-    worded := [none] }
-
-noncomputable def c_s4607 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4607»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4607», "", none⟩, rules := [{ kind := .duty, who := "Department of the Interior", what := "administer registered Take Pride in America slogan, logo, and goodwill", quote := "shall be administered pursuant to the" }] }],
-    worded := [none] }
-
-noncomputable def c_s4608 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4608»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4608», "a", some 0⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize appropriations to Secretary to carry out chapter", amt := "<= FY1990 expended", quote := "sums as may be necessary" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4608», "b", some 1⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize appropriations to other agencies for Take Pride programs", quote := "sums as may be necessary" }] }],
+      { loc := ⟨UsLaw.Usc.T16.«s760aa–2», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of the Interior", what := "carry out volunteer coordinator pilot projects at System facilities", quote := "shall carry out a pilot project" },
+        { kind := .duty, who := "volunteer coordinator", what := "recruit, train, and supervise volunteers", quote := "volunteer coordinator shall be responsible for" },
+        { kind := .permission, who := "volunteer coordinator", what := "assist partners and coordinate volunteer activities", quote := "volunteer coordinator may be responsible for" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s760aa–2», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary of the Interior", what := "submit pilot project evaluation report", when := "<= 3 years after October 16, 2006", quote := "shall submit a report to the" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s4701 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4701»,
+noncomputable def c_s760aa_3 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s760aa–3»,
     items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4701», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4701», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds untreated ballast water introduces nonindigenous species", quote := "discharge of untreated water" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4701», "a/2", some 2⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds nonindigenous species disrupt aquatic environment and economy", quote := "favorable, nonindigenous species become established" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4701», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4701», "a/3/A", some 4⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds zebra mussel infested Mississippi River drainage", quote := "waters south of the Great" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4701», "a/3/B", some 5⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds zebra mussel infested Arkansas River", quote := "waters west of the Great" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4701», "a/3/C", some 6⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds zebra mussel infested Hudson River and Lake Champlain", quote := "waters east of the Great" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4701», "a/4", some 7⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds potential zebra mussel disruption estimated at $5,000,000,000", quote := "potential economic disruption to communities" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4701», "a/5", some 8⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds zebra mussel discovered on Lake Champlain in 1993", quote := "zebra mussel was discovered on" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4701», "a/6", some 9⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds zebra mussel discovered in Chesapeake Bay watershed in 1992", quote := "zebra mussel was discovered at" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4701», "a/7", some 10⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds zebra mussel poses imminent risk to Chesapeake Bay", quote := "poses an imminent risk of" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4701», "a/8", some 11⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds Chesapeake Bay risks further nonindigenous species invasions", quote := "largest recipient of foreign ballast" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4701», "a/9", some 12⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds zebra mussel is one example of thousands of species", quote := "zebra mussel is only one" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4701», "a/10", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4701», "a/10/A", some 14⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds ruffe caused fish declines in Duluth Harbor", quote := "caused severe declines in populations" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4701», "a/10/B", some 15⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds ruffe have spread to Lake Huron", quote := "have spread to Lake Huron" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4701», "a/10/C", some 16⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds ruffe likely to spread quickly across North America", quote := "likely to spread quickly to" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4701», "a/11", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4701», "a/11/A", some 18⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds mitten crab established on Pacific Coast", quote := "mitten crab (Eriocher sinensis)" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4701», "a/11/B", some 19⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds green crab established in Atlantic Ocean waters", quote := "green crab (Carcinus maenas)" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4701», "a/11/C", some 20⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds brown mussel established along Gulf of Mexico", quote := "brown mussel (Perna perna)" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4701», "a/11/D", some 21⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds certain shellfish pathogens infest coastal waters", quote := "certain shellfish pathogens" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4701», "a/12", some 22⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds aquatic nuisance vegetation species introduced to waters", quote := "many aquatic nuisance vegetation species" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4701», "a/13", some 23⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds destructive species infestations may occur without preventive measures", quote := "preventive management measures are not" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4701», "a/14", some 24⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds aquatic nuisance species unintentionally transported to inland waters", quote := "once introduced into waters of" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4701», "a/15", some 25⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds resolving nuisance species requires government cooperation and investment", quote := "resolving the problems associated with" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4701», "b", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4701», "b/1", some 27⟩, rules := [{ kind := .purpose, who := "Congress", what := "state purpose to prevent nonindigenous species introductions via ballast", quote := "prevent unintentional introduction and dispersal" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4701», "b/2", some 28⟩, rules := [{ kind := .purpose, who := "Congress", what := "state purpose to coordinate federal research and control activities", quote := "coordinate federally conducted, funded, or" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4701», "b/3", some 29⟩, rules := [{ kind := .purpose, who := "Congress", what := "state purpose to develop non-ballast pathway control methods", quote := "develop and carry out environmentally" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4701», "b/4", some 30⟩, rules := [{ kind := .purpose, who := "Congress", what := "state purpose to understand and minimize economic and ecological impacts", quote := "understand and minimize economic and" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4701», "b/5", some 31⟩, rules := [{ kind := .purpose, who := "Congress", what := "state purpose to establish zebra mussel research and assistance program", quote := "establish a program of research" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31] }
+      { loc := ⟨UsLaw.Usc.T16.«s760aa–3», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of the Interior", what := "approve projects and programs meeting statutory criteria", quote := "may approve projects and programs for" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s760aa–3», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s760aa–3», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s760aa–3», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s760aa–3», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s760aa–3», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s760aa–3», "b", some 6⟩, rules := [{ kind := .duty, who := "Secretary of the Interior", what := "deposit project receipts into separate Treasury account", refs := [⟨UsLaw.Usc.T16.«s760aa–3», "a", some 0⟩], quote := "shall be deposited in a separate account" },
+        { kind := .power, who := "Secretary of the Interior", what := "expend facility funds for volunteer expenses and cooperative agreements", quote := "available to the Secretary of the Interior" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s4702 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4702»,
+noncomputable def c_s760aa_4 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s760aa–4»,
     items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4702», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4702», "1", some 0⟩, rules := [{ kind := .definition, who := "aquatic nuisance species", what := "nonindigenous species threatening native diversity, abundance, or activities", quote := "nonindigenous species that threatens the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4702», "2", some 1⟩, rules := [{ kind := .definition, who := "Assistant Secretary", what := "Assistant Secretary of the Army (Civil Works)", quote := "Assistant Secretary of the Army" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4702», "3", some 2⟩, rules := [{ kind := .definition, who := "ballast water", what := "water and associated sediments manipulating vessel trim and stability", quote := "any water and associated sediments" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4702», "4", some 3⟩, rules := [{ kind := .definition, who := "Director", what := "Director of the United States Fish and Wildlife Service", quote := "Director of the United States" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4702», "5", some 4⟩, rules := [{ kind := .definition, who := "exclusive economic zone", what := "United States and Canadian exclusive economic zones", quote := "Exclusive Economic Zone of the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4702», "6", some 5⟩, rules := [{ kind := .definition, who := "environmentally sound", what := "methods minimizing adverse ecosystem impacts and emphasizing nonchemical measures", quote := "methods, efforts, actions or programs" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4702», "7", some 6⟩, rules := [{ kind := .definition, who := "Great Lakes", what := "specified lakes, connecting channels, and drainage basin waters", quote := "Lake Ontario, Lake Erie, Lake" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4702», "8", some 7⟩, rules := [{ kind := .definition, who := "Great Lakes region", what := "the 8 States that border on Great Lakes", quote := "8 States that border on" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4702», "9", some 8⟩, rules := [{ kind := .definition, who := "Indian tribe", what := "recognized Indian tribe, band, nation, community, or Alaska Native entity", quote := "Indian tribe, band, nation, or" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4702», "10", some 9⟩, rules := [{ kind := .definition, who := "interstate organization", what := "specified interstate compact, federal statute, or treaty-created entity", quote := "interstate organization” means an entity" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4702», "10/A", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4702», "10/A/i", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4702», "10/A/ii", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4702», "10/A/iii", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4702», "10/B/i", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4702», "10/B/i/I", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4702», "10/B/i/II", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4702», "10/B/ii", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4702», "10/B/ii/I", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4702», "10/B/ii/II", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4702», "10/B/iii", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4702», "10/C", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4702», "11", some 23⟩, rules := [{ kind := .definition, who := "nonindigenous species", what := "species or viable biological material entering ecosystem beyond historic range", quote := "any species or other viable" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4702», "12", some 24⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of department in which Coast Guard is operating", quote := "Secretary of the department in" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4702», "13", some 25⟩, rules := [{ kind := .definition, who := "State", what := "several States, DC, American Samoa, Guam, PR, CNMI, and USVI", quote := "each of the several States" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4702», "14", some 26⟩, rules := [{ kind := .definition, who := "recreational vessel", what := "recreational vessel as defined in linked citation", quote := "recreational vessel” has the meaning" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4702», "15", some 27⟩, rules := [{ kind := .definition, who := "Task Force", what := "Aquatic Nuisance Species Task Force", quote := "Aquatic Nuisance Species Task Force" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4702», "16", some 28⟩, rules := [{ kind := .definition, who := "territorial sea", what := "belt of sea measured from United States baseline", quote := "belt of the sea measured" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4702», "17", some 29⟩, rules := [{ kind := .definition, who := "Under Secretary", what := "Under Secretary of Commerce for Oceans and Atmosphere", quote := "Under Secretary of Commerce for" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4702», "18", some 30⟩, rules := [{ kind := .definition, who := "waters of the United States", what := "navigable waters and territorial sea of United States", quote := "navigable waters and the territorial" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4702», "19", some 31⟩, rules := [{ kind := .definition, who := "unintentional introduction", what := "nonindigenous species introduction occurring without purposeful or intentional acts", quote := "introduction of nonindigenous species that" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31] }
-
-noncomputable def c_s4712 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4712»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "a/1/A", some 2⟩, rules := [{ kind := .duty, who := "Task Force", what := "assess environmental effects of ballast water exchange", quote := "assess the environmental effects of" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "a/1/B", some 3⟩, rules := [{ kind := .duty, who := "Task Force", what := "identify waters where ballast exchange poses no threat", quote := "identify areas within the waters" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "a/2", some 4⟩, rules := [{ kind := .duty, who := "Task Force", what := "conduct study determining if nuisance species threaten non-Great-Lakes waters", quote := "conduct a study to determine" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "a/3", some 5⟩, rules := [{ kind := .duty, who := "Secretary", what := "conduct study on vessel controls for non-Great-Lakes waters", quote := "conduct a study to determine" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "a/3/A", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "a/3/B", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "a/3/C", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "b", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "b/1", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "b/1/A", some 11⟩, rules := [{ kind := .duty, who := "Task Force", what := "conduct ecological surveys of specified and determined waters", quote := "conduct ecological surveys of the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "b/1/A/i", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "b/1/A/ii", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "b/1/B", some 14⟩, rules := [{ kind := .procedure, who := "Task Force", what := "examine invasion patterns and estimate vessel management effectiveness", refs := [⟨UsLaw.Usc.T16.«s4712», "b/1/A", some 11⟩], quote := "examine the attributes and patterns" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "b/1/B/i", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "b/1/B/ii", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "b/2", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "b/2/A", some 18⟩, rules := [{ kind := .duty, who := "Secretary", what := "conduct surveys of ballast water discharge rates and practices", refs := [⟨UsLaw.Usc.T16.«s4712», "b/1/A", some 11⟩], quote := "conduct surveys of ballast water" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "b/2/B", some 19⟩, rules := [{ kind := .procedure, who := "Secretary", what := "examine discharge trends and assess guidelines effectiveness", refs := [⟨UsLaw.Usc.T16.«s4712», "b/2/A", some 18⟩], quote := "examine the rate of, and" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "b/2/B/i", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "b/2/B/ii", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "b/3", some 22⟩, rules := [{ kind := .duty, who := "Secretary", what := "conduct survey of Columbia River system", refs := [⟨UsLaw.Usc.T16.«s4712», "b/1", some 10⟩, ⟨UsLaw.Usc.T16.«s4712», "b/2", some 17⟩], quote := "conduct an ecological and ballast" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "c", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "c/1", some 24⟩, rules := [{ kind := .duty, who := "Task Force", what := "submit study results and recommendations to Congress", when := "<= 18 months after November 29, 1990", refs := [⟨UsLaw.Usc.T16.«s4712», "a/1", some 1⟩], quote := "submit a report to the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "c/2", some 25⟩, rules := [{ kind := .duty, who := "Secretary and Task Force", what := "submit reports to Congress on subsection (a) studies", when := "<= 18 months after November 29, 1990", refs := [⟨UsLaw.Usc.T16.«s4712», "a/2", some 4⟩, ⟨UsLaw.Usc.T16.«s4712», "a/3", some 5⟩], quote := "each submit to the Congress" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "d", some 26⟩, rules := [{ kind := .permission, who := "Secretary", what := "enter into negotiations with foreign governments through IMO", quote := "encouraged to enter into negotiations" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "e", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "e/1", some 28⟩, rules := [{ kind := .power, who := "Under Secretary", what := "make available funds for Chesapeake Bay research grants", amt := "<= $750,000", quote := "make available not to exceed" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "e/2", some 29⟩, rules := [{ kind := .power, who := "Under Secretary", what := "make available funds for Gulf of Mexico research grants", amt := "<= $500,000", quote := "make available not to exceed" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "e/3", some 30⟩, rules := [{ kind := .power, who := "Under Secretary", what := "make available funds for Pacific Coast research grants", amt := "<= $500,000", quote := "make available not to exceed" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "e/4", some 31⟩, rules := [{ kind := .power, who := "Under Secretary", what := "make available funds for Atlantic Coast research grants", amt := "<= $500,000", quote := "make available not to exceed" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "e/5", some 32⟩, rules := [{ kind := .power, who := "Under Secretary", what := "make available funds for San Francisco Bay-Delta research grants", amt := "<= $750,000", quote := "make available not to exceed" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "f", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "f/1", some 34⟩, rules := [{ kind := .duty, who := "Secretary", what := "develop and maintain national ballast data clearinghouse", refs := [⟨UsLaw.Usc.T16.«s4712», "b", some 9⟩], quote := "develop and maintain, in consultation" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "f/1/A", some 35⟩, rules := [{ kind := .duty, who := "Secretary", what := "maintain clearinghouse data on ballasting practices", refs := [⟨UsLaw.Usc.T16.«s4712», "b", some 9⟩], quote := "ballasting practices;" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "f/1/B", some 36⟩, rules := [{ kind := .duty, who := "Secretary", what := "maintain clearinghouse data on guidelines compliance", refs := [⟨UsLaw.Usc.T16.«s4712», "b", some 9⟩], quote := "compliance with the guidelines issued pursuant" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "f/1/C", some 37⟩, rules := [{ kind := .duty, who := "Secretary", what := "maintain clearinghouse data obtained under subsection (b)", refs := [⟨UsLaw.Usc.T16.«s4712», "b", some 9⟩], quote := "any other information obtained by the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "f/2", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "f/2/A", some 39⟩, rules := [{ kind := .duty, who := "owner or operator", what := "submit ballast water management report form", exc := ["operating exclusively within single COTP Zone"], when := "<= 6 hours after arrival", quote := "submit to the National Ballast" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "f/2/B", some 40⟩, rules := [{ kind := .permission, who := "owner or operator", what := "submit single report for multiple discharges in port", refs := [⟨UsLaw.Usc.T16.«s4712», "f/2/A", some 39⟩], quote := "submit a single report under" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "f/2/C", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "f/2/C/i", some 42⟩, rules := [{ kind := .power, who := "State", what := "require advance ballast water report form", cond := ["voyage anticipated > 24 hours"], when := "<= 24 hours prior to arrival", quote := "require the owner or operator" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "f/2/C/ii", some 43⟩, rules := [{ kind := .power, who := "State", what := "require advance ballast water report form before departure", cond := ["voyage anticipated <= 24 hours"], when := "before departing port of departure", quote := "before departing the port or" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "f/3", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "f/3/A", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "f/3/A/i", some 46⟩, rules := [{ kind := .duty, who := "National Ballast Information Clearinghouse", what := "immediately disseminate electronic report to interested States", refs := [⟨UsLaw.Usc.T16.«s4712», "f/2", some 38⟩], quote := "immediately disseminate the report to" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "f/3/A/ii", some 47⟩, rules := [{ kind := .duty, who := "National Ballast Information Clearinghouse", what := "disseminate non-electronic report to interested States as soon as practicable", refs := [⟨UsLaw.Usc.T16.«s4712», "f/2", some 38⟩], quote := "disseminate the report to interested" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "f/3/B", some 48⟩, rules := [{ kind := .duty, who := "National Ballast Information Clearinghouse", what := "make report data available to public electronically", when := "<= 30 days after receipt", refs := [⟨UsLaw.Usc.T16.«s4712», "f/2", some 38⟩], quote := "make the data in the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "f/4", some 49⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "f/4/A", some 50⟩, rules := [{ kind := .duty, who := "Secretary", what := "prepare and submit report", when := "annually after July 1, 2019", quote := "prepare and submit a report" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "f/4/B", some 51⟩, rules := [{ kind := .procedure, who := "Secretary", what := "synthesize and analyze clearinghouse data for preceding 2-year period", refs := [⟨UsLaw.Usc.T16.«s4712», "f/1", some 34⟩, ⟨UsLaw.Usc.T16.«s4712», "f/4/A", some 50⟩], quote := "synthesize and analyze the data" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "f/4/B/i", some 52⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "f/4/B/ii", some 53⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "f/4/C", some 54⟩, rules := [{ kind := .procedure, who := "Secretary", what := "prepare report with Task Force and Smithsonian Institution", refs := [⟨UsLaw.Usc.T16.«s4712», "f/4/A", some 50⟩], quote := "prepare each report under this" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "f/4/C/i", some 55⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "f/4/C/ii", some 56⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "f/4/D", some 57⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "f/4/D/i", some 58⟩, rules := [{ kind := .duty, who := "Secretary", what := "submit report to Task Force and specified congressional committees", refs := [⟨UsLaw.Usc.T16.«s4712», "f/4/A", some 50⟩], quote := "submit each report under this" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "f/4/D/i/I", some 59⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "f/4/D/i/II", some 60⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "f/4/D/i/III", some 61⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "f/4/D/ii", some 62⟩, rules := [{ kind := .duty, who := "Secretary", what := "make each report available to public", refs := [⟨UsLaw.Usc.T16.«s4712», "f/4/A", some 50⟩], quote := "make each report available to" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4712», "f/5", some 63⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish working group to create data sharing process", when := "<= 1 year after December 4, 2018", quote := "establish a working group, including" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63] }
-
-noncomputable def c_s4713 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4713»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4713», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "implement ballast water management program for DOD seagoing vessels", cond := ["operational conditions permit"], quote := "implement a ballast water management" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4713», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "implement ballast water management program for Coast Guard seagoing vessels", cond := ["operational conditions permit"], quote := "implement a ballast water management" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s4714 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4714»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4714», "a", some 0⟩, rules := [{ kind := .definition, who := "“technologies and practices”", what := "technologies and practices satisfying specified operational and safety criteria", refs := [⟨UsLaw.Usc.T16.«s4714», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T16.«s4714», "a/1/B", some 3⟩, ⟨UsLaw.Usc.T16.«s4714», "a/2", some 4⟩, ⟨UsLaw.Usc.T16.«s4714», "a/3", some 5⟩, ⟨UsLaw.Usc.T16.«s4714», "a/4", some 6⟩, ⟨UsLaw.Usc.T16.«s4714», "a/5", some 7⟩, ⟨UsLaw.Usc.T16.«s4714», "a/6", some 8⟩, ⟨UsLaw.Usc.T16.«s4714», "a/7", some 9⟩, ⟨UsLaw.Usc.T16.«s4714», "a/8", some 10⟩], quote := "the term “technologies and practices” means" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4714», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4714», "a/1/A", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4714», "a/1/B", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4714», "a/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4714», "a/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4714», "a/4", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4714», "a/5", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4714», "a/6", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4714», "a/7", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4714», "a/8", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4714», "b", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4714», "b/1", some 12⟩, rules := [{ kind := .duty, who := "Secretary of the Interior and Secretary of Commerce", what := "conduct a ballast water management demonstration program", when := "18-month period beginning when funds made available", scope := "Great Lakes and other waters of the United States", quote := "shall conduct a ballast water management demonstration" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4714», "b/2", some 13⟩, rules := [{ kind := .duty, who := "Secretary of the Interior and Secretary of Commerce", what := "perform installation and construction in the United States", scope := "United States", refs := [⟨UsLaw.Usc.T16.«s4714», "b", some 11⟩], quote := "shall be performed in the United States" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4714», "b/3", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4714», "b/3/A", some 15⟩, rules := [{ kind := .duty, who := "Secretary of the Interior and Secretary of Commerce", what := "use only approved, conducive, and actively used vessels", refs := [⟨UsLaw.Usc.T16.«s4714», "b/3/A/i", some 16⟩, ⟨UsLaw.Usc.T16.«s4714», "b/3/A/ii", some 17⟩, ⟨UsLaw.Usc.T16.«s4714», "b/3/A/iii", some 18⟩], quote := "use only vessels that" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4714», "b/3/A/i", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4714», "b/3/A/ii", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4714», "b/3/A/iii", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4714», "b/3/A/iii/I", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4714», "b/3/A/iii/II", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4714», "b/3/B", some 21⟩, rules := [{ kind := .duty, who := "Secretary of the Interior and Secretary of Commerce", what := "select vessels giving prioritized consideration", refs := [⟨UsLaw.Usc.T16.«s4714», "b/3/B/i", some 22⟩, ⟨UsLaw.Usc.T16.«s4714», "b/3/B/ii", some 23⟩, ⟨UsLaw.Usc.T16.«s4714», "b/3/B/iii", some 24⟩], quote := "select vessels for participation in the program" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4714», "b/3/B/i", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4714», "b/3/B/ii", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4714», "b/3/B/iii", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4714», "b/3/C", some 25⟩, rules := [{ kind := .duty, who := "Secretary of the Interior and Secretary of Commerce", what := "seek to use a variety of vessel types", refs := [⟨UsLaw.Usc.T16.«s4714», "b/3/C/i", some 26⟩, ⟨UsLaw.Usc.T16.«s4714», "b/3/C/ii", some 27⟩], quote := "seek to use a variety of vessel" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4714», "b/3/C/i", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4714», "b/3/C/ii", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4714», "b/4", some 28⟩, rules := [{ kind := .duty, who := "Secretary of the Interior and Secretary of Commerce", what := "give priority consideration to technologies identified by NRC Marine Board", refs := [⟨UsLaw.Usc.T16.«s4714», "b", some 11⟩], quote := "shall give priority consideration to technologies" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4714», "b/5", some 29⟩, rules := [{ kind := .duty, who := "Secretary of the Interior and Secretary of Commerce", what := "submit report on demonstration program to Congress", when := "not later than 3 years after October 26, 1996", refs := [⟨UsLaw.Usc.T16.«s4714», "b", some 11⟩], quote := "shall prepare and submit a report" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4714», "c", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4714», "c/1", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4714», "c/1/A", some 32⟩, rules := [{ kind := .power, who := "Secretary of the Interior", what := "enter into cooperative agreements with governments and private entities", refs := [⟨UsLaw.Usc.T16.«s4714», "b", some 11⟩], quote := "enter into cooperative agreements with appropriate officials" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4714», "c/1/B", some 33⟩, rules := [{ kind := .power, who := "Secretary of the Interior", what := "accept funds, facilities, equipment, or personnel from Federal agencies", refs := [⟨UsLaw.Usc.T16.«s4714», "b", some 11⟩], quote := "accept funds, facilities, equipment, or personnel" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4714», "c/1/C", some 34⟩, rules := [{ kind := .power, who := "Secretary of the Interior", what := "accept donations of property and services", refs := [⟨UsLaw.Usc.T16.«s4714», "b", some 11⟩], quote := "accept donations of property and services" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4714», "c/2", some 35⟩, rules := [{ kind := .duty, who := "Secretary of the Interior", what := "consult and cooperate with IMO and Task Force", quote := "shall consult and cooperate with the International" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35] }
-
-noncomputable def c_s4721 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4721»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4721», "a", some 0⟩, rules := [{ kind := .establishment, who := "Aquatic Nuisance Species Task Force", what := "establish an Aquatic Nuisance Species Task Force", quote := "There is hereby established an “Aquatic Nuisance" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4721», "b", some 1⟩, rules := [{ kind := .other, who := "Task Force", what := "consist of enumerated officials and other agency heads", refs := [⟨UsLaw.Usc.T16.«s4721», "b/1", some 2⟩, ⟨UsLaw.Usc.T16.«s4721», "b/2", some 3⟩, ⟨UsLaw.Usc.T16.«s4721», "b/3", some 4⟩, ⟨UsLaw.Usc.T16.«s4721», "b/4", some 5⟩, ⟨UsLaw.Usc.T16.«s4721», "b/5", some 6⟩, ⟨UsLaw.Usc.T16.«s4721», "b/6", some 7⟩, ⟨UsLaw.Usc.T16.«s4721», "b/7", some 8⟩, ⟨UsLaw.Usc.T16.«s4721», "b/8", some 9⟩, ⟨UsLaw.Usc.T16.«s4721», "b/9", some 10⟩, ⟨UsLaw.Usc.T16.«s4721», "b/10", some 11⟩], quote := "Membership of the Task Force shall consist" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4721», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4721», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4721», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4721», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4721», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4721», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4721», "b/7", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4721», "b/8", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4721», "b/9", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4721», "b/10", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4721», "c", some 12⟩, rules := [{ kind := .duty, who := "chairpersons", what := "invite specified entities and agencies to participate as ex officio members", refs := [⟨UsLaw.Usc.T16.«s4721», "d", some 13⟩], quote := "shall invite representatives of the Great Lakes" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4721», "d", some 13⟩, rules := [{ kind := .establishment, who := "Director and Under Secretary", what := "serve as co-chairpersons and carry out subchapter", quote := "shall serve as co-chairpersons of the Task" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4721», "e", some 14⟩, rules := [{ kind := .duty, who := "Director and Under Secretary", what := "develop memorandum of understanding describing joint roles", when := "within six months of November 29, 1990", quote := "shall develop a memorandum of understanding" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4721», "f", some 15⟩, rules := [{ kind := .duty, who := "Task Force member", what := "coordinate subchapter actions with other members and entities", quote := "shall coordinate any action to carry out" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4721», "g", some 16⟩, rules := [{ kind := .power, who := "chairpersons", what := "invite representatives of nongovernmental entities to participate as observers", refs := [⟨UsLaw.Usc.T16.«s4721», "d", some 13⟩], quote := "may invite representatives of nongovernmental entities" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s4722 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4722»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "a", some 0⟩, rules := [{ kind := .duty, who := "Task Force", what := "develop and implement aquatic nuisance species program for US waters", scope := "waters of the United States", quote := "shall develop and implement a program for" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "b", some 1⟩, rules := [{ kind := .duty, who := "Task Force", what := "include specified contents in program developed under subsection (a)", refs := [⟨UsLaw.Usc.T16.«s4722», "a", some 0⟩, ⟨UsLaw.Usc.T16.«s4722», "b/1", some 2⟩, ⟨UsLaw.Usc.T16.«s4722», "b/2", some 3⟩, ⟨UsLaw.Usc.T16.«s4722», "b/3", some 4⟩, ⟨UsLaw.Usc.T16.«s4722», "b/4", some 5⟩, ⟨UsLaw.Usc.T16.«s4722», "b/5", some 6⟩, ⟨UsLaw.Usc.T16.«s4722», "b/6", some 7⟩], quote := "The program developed under subsection (a) shall" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "c", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "c/1", some 9⟩, rules := [{ kind := .duty, who := "Task Force", what := "establish and implement measures to minimize introduction risk", scope := "waters of the United States", refs := [⟨UsLaw.Usc.T16.«s4722», "a", some 0⟩, ⟨UsLaw.Usc.T16.«s4722», "c/1/A", some 10⟩, ⟨UsLaw.Usc.T16.«s4722», "c/1/B", some 11⟩, ⟨UsLaw.Usc.T16.«s4722», "c/1/C", some 12⟩], quote := "shall establish and implement measures, within the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "c/1/A", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "c/1/B", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "c/1/C", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "c/2", some 13⟩, rules := [{ kind := .duty, who := "Task Force", what := "carry out cooperative efforts to minimize introduction risk", cond := ["substantial risk of unintentional introduction and adverse consequences likely substantial"], quote := "shall, acting through the appropriate Federal agency" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "d", some 14⟩, rules := [{ kind := .duty, who := "Task Force", what := "establish and implement monitoring measures", refs := [⟨UsLaw.Usc.T16.«s4722», "a", some 0⟩, ⟨UsLaw.Usc.T16.«s4722», "d/1", some 15⟩, ⟨UsLaw.Usc.T16.«s4722», "d/2", some 16⟩, ⟨UsLaw.Usc.T16.«s4722», "d/3", some 17⟩], quote := "shall establish and implement monitoring measures, within" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "d/1", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "d/2", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "d/3", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "e", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "e/1", some 19⟩, rules := [{ kind := .power, who := "Task Force", what := "develop cooperative efforts to control established aquatic nuisance species", refs := [⟨UsLaw.Usc.T16.«s4722», "a", some 0⟩], quote := "may develop cooperative efforts, within the program" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "e/2", some 20⟩, rules := [{ kind := .duty, who := "Task Force", what := "evaluate need, feasibility, costs, and determine nature of control", quote := "shall evaluate the need for control" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "e/3", some 21⟩, rules := [{ kind := .duty, who := "Task Force", what := "develop proposed control program, publish notice, and complete development", cond := ["Task Force determines control is warranted"], when := "within 180 days of proposing a control program", refs := [⟨UsLaw.Usc.T16.«s4722», "e/2", some 20⟩], quote := "shall develop a proposed control program to" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "e/4", some 22⟩, rules := [{ kind := .power, who := "Task Force", what := "provide technical assistance and recommendations for vessel inspections", refs := [⟨UsLaw.Usc.T16.«s4722», "e/4/A", some 23⟩, ⟨UsLaw.Usc.T16.«s4722», "e/4/B", some 24⟩], quote := "may provide technical assistance and recommendations for" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "e/4/A", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "e/4/B", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "e/5", some 25⟩, rules := [{ kind := .power, who := "Task Force", what := "consult with Indian Tribes and solicit specified input", refs := [⟨UsLaw.Usc.T16.«s4722», "e/4", some 22⟩, ⟨UsLaw.Usc.T16.«s4722», "e/5/A", some 26⟩, ⟨UsLaw.Usc.T16.«s4722», "e/5/B", some 27⟩, ⟨UsLaw.Usc.T16.«s4722», "e/5/C", some 28⟩], quote := "may consult with Indian Tribes and solicit" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "e/5/A", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "e/5/B", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "e/5/C", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "f", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "f/1", some 30⟩, rules := [{ kind := .duty, who := "Task Force", what := "conduct research concerning risks, pathways, methods, and effectiveness", refs := [⟨UsLaw.Usc.T16.«s4722», "a", some 0⟩, ⟨UsLaw.Usc.T16.«s4722», "f/1/A", some 31⟩, ⟨UsLaw.Usc.T16.«s4722», "f/1/B", some 32⟩, ⟨UsLaw.Usc.T16.«s4722», "f/1/C", some 33⟩, ⟨UsLaw.Usc.T16.«s4722», "f/1/D", some 34⟩], quote := "shall, within the program developed under subsection" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "f/1/A", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "f/1/B", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "f/1/C", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "f/1/D", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "f/2", some 35⟩, rules := [{ kind := .duty, who := "Task Force", what := "establish and follow protocol to prevent introduction during research", when := "within 90 days of November 29, 1990", quote := "shall establish and follow a protocol to" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "f/3", some 36⟩, rules := [{ kind := .duty, who := "Task Force", what := "allocate funds for competitive research grants conditioned on protocol", refs := [⟨UsLaw.Usc.T16.«s4722», "f/2", some 35⟩], quote := "shall allocate funds authorized under this chapter" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "g", some 37⟩, rules := [{ kind := .duty, who := "Task Force", what := "provide technical assistance to minimize risks, including early warning", refs := [⟨UsLaw.Usc.T16.«s4722», "a", some 0⟩], quote := "shall, within the program developed under subsection" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "h", some 38⟩, rules := [{ kind := .duty, who := "Task Force", what := "establish and implement educational programs concerning aquatic nuisance species", refs := [⟨UsLaw.Usc.T16.«s4722», "a", some 0⟩], quote := "shall, with the program developed under subsection" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "i", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "i/1", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "i/1/A", some 41⟩, rules := [{ kind := .duty, who := "Task Force", what := "undertake zebra mussel program of prevention, monitoring, control, education, research", scope := "Great Lakes and other waters of the United States", refs := [⟨UsLaw.Usc.T16.«s4722», "a", some 0⟩, ⟨UsLaw.Usc.T16.«s4722», "i/1/A/i", some 42⟩, ⟨UsLaw.Usc.T16.«s4722», "i/1/A/ii", some 43⟩, ⟨UsLaw.Usc.T16.«s4722», "i/1/A/iii", some 44⟩, ⟨UsLaw.Usc.T16.«s4722», "i/1/A/iv", some 45⟩], quote := "shall, within the program developed under subsection" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "i/1/A/i", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "i/1/A/ii", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "i/1/A/iii", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "i/1/A/iv", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "i/1/B", some 46⟩, rules := [{ kind := .duty, who := "Assistant Secretary", what := "develop public facility control program and collect and publish information", quote := "shall develop a program of research, technology" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "i/1/C", some 47⟩, rules := [{ kind := .duty, who := "Task Force", what := "develop and submit voluntary guidelines for recreational activities", when := "not later than 1 year after October 26, 1996", quote := "shall develop and submit to the Secretary" },
-        { kind := .duty, who := "Secretary", what := "issue voluntary guidelines based on Task Force submission", when := "not later than 4 months after submission", quote := "Secretary shall issue voluntary guidelines that are" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "i/2", some 48⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "i/2/A", some 49⟩, rules := [{ kind := .duty, who := "Administrator of the Environmental Protection Agency", what := "provide competitive research grants for dispersal control methods", refs := [⟨UsLaw.Usc.T16.«s4722», "f/2", some 35⟩, ⟨UsLaw.Usc.T16.«s4722», "i/2/A/i", some 50⟩, ⟨UsLaw.Usc.T16.«s4722», "i/2/A/ii", some 51⟩], quote := "shall provide research grants on a competitive" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "i/2/A/i", some 50⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "i/2/A/ii", some 51⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "i/2/B", some 52⟩, rules := [{ kind := .appropriation, who := "Congress", what := "EPA dispersal containment analysis grants", amt := "$500,000", refs := [⟨UsLaw.Usc.T16.«s4722», "i/2", some 48⟩], quote := "authorized to be appropriated to the Environmental" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "i/3", some 53⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "i/3/A", some 54⟩, rules := [{ kind := .duty, who := "Assistant Secretary", what := "investigate and identify methods preventing dispersal through Chicago canal", quote := "shall investigate and identify environmentally sound methods" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "i/3/B", some 55⟩, rules := [{ kind := .duty, who := "Assistant Secretary", what := "issue report to Congress on Chicago canal barrier recommendations", when := "not later than 18 months after October 26, 1996", refs := [⟨UsLaw.Usc.T16.«s4722», "i/3/A", some 54⟩, ⟨UsLaw.Usc.T16.«s4722», "i/3/B/i", some 56⟩, ⟨UsLaw.Usc.T16.«s4722», "i/3/B/ii", some 57⟩], quote := "shall issue a report to the Congress" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "i/3/B/i", some 56⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "i/3/B/ii", some 57⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "i/3/C", some 58⟩, rules := [{ kind := .appropriation, who := "Congress", what := "Department of the Army dispersal barrier demonstration project", amt := "such sums as necessary", refs := [⟨UsLaw.Usc.T16.«s4722», "i/3", some 53⟩], quote := "authorized to be appropriated to the Department" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "i/4", some 59⟩, rules := [{ kind := .power, who := "Administrator of the Environmental Protection Agency and Secretary of the Army", what := "enter into agreements for contributions for studies", refs := [⟨UsLaw.Usc.T16.«s4722», "i/2", some 48⟩, ⟨UsLaw.Usc.T16.«s4722», "i/3", some 53⟩], quote := "may enter into an agreement with an" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "i/5", some 60⟩, rules := [{ kind := .duty, who := "Great Lakes Environmental Research Laboratory of NOAA", what := "provide technical assistance for subsection research", refs := [⟨UsLaw.Usc.T16.«s4722», "i", some 39⟩], quote := "shall provide technical assistance to appropriate entities" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "j", some 61⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "j/1", some 62⟩, rules := [{ kind := .power, who := "Director, Secretary, and Under Secretary", what := "issue rules and regulations to implement this section", quote := "may issue such rules and regulations as" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "j/2", some 63⟩, rules := [{ kind := .duty, who := "Task Force", what := "provide opportunities for participation and delegate control program responsibility", quote := "shall provide opportunities for affected Federal agencies" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "k", some 64⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "k/1", some 65⟩, rules := [{ kind := .duty, who := "Task Force", what := "submit report describing program and protocol to Congress", when := "not later than 12 months after November 29, 1990", refs := [⟨UsLaw.Usc.T16.«s4722», "a", some 0⟩, ⟨UsLaw.Usc.T16.«s4722», "f/2", some 35⟩], quote := "shall submit a report describing the program" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "k/2", some 66⟩, rules := [{ kind := .duty, who := "Task Force", what := "submit annual progress report to Congress", when := "annually after report under paragraph (1)", refs := [⟨UsLaw.Usc.T16.«s4722», "k/1", some 65⟩], quote := "shall submit a report to the Congress" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4722», "k/3", some 67⟩, rules := [{ kind := .duty, who := "Task Force", what := "submit report recommending changes to eliminate authority gaps", when := "not later than 90 days after December 23, 2022", quote := "shall submit a report to Congress recommending" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67] }
-
-noncomputable def c_s4723 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4723»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4723», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4723», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Task Force", what := "request Great Lakes Commission convene Great Lakes panel", when := "not later than 30 days following November 29, 1990", refs := [⟨UsLaw.Usc.T16.«s4723», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T16.«s4723», "a/1/B", some 3⟩, ⟨UsLaw.Usc.T16.«s4723», "a/1/C", some 4⟩, ⟨UsLaw.Usc.T16.«s4723», "a/1/D", some 5⟩, ⟨UsLaw.Usc.T16.«s4723», "a/1/E", some 6⟩, ⟨UsLaw.Usc.T16.«s4723», "a/1/F", some 7⟩], quote := "shall request that the Great Lakes Commission" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4723», "a/1/A", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4723», "a/1/B", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4723», "a/1/C", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4723», "a/1/D", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4723», "a/1/E", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4723», "a/1/F", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4723», "a/2", some 8⟩, rules := [{ kind := .duty, who := "Task Force", what := "request Great Lakes Fishery Commission provide information to panel", refs := [⟨UsLaw.Usc.T16.«s4723», "a/1", some 1⟩], quote := "shall request that the Great Lakes Fishery" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4723», "a/3", some 9⟩, rules := [{ kind := .permission, who := "Great Lakes panel", what := "invite Canadian representatives to participate as observers", refs := [⟨UsLaw.Usc.T16.«s4723», "a/1", some 1⟩], quote := "panel convened under this subsection is encouraged" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4723», "b", some 10⟩, rules := [{ kind := .duty, who := "Task Force", what := "request Western regional panel to perform specified functions", when := "not later than 30 days after October 26, 1996", refs := [⟨UsLaw.Usc.T16.«s4723», "b/1", some 11⟩, ⟨UsLaw.Usc.T16.«s4723», "b/2", some 12⟩, ⟨UsLaw.Usc.T16.«s4723», "b/3", some 13⟩, ⟨UsLaw.Usc.T16.«s4723», "b/4", some 14⟩, ⟨UsLaw.Usc.T16.«s4723», "b/5", some 15⟩, ⟨UsLaw.Usc.T16.«s4723», "b/6", some 16⟩], quote := "shall request a Western regional panel" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4723», "b/1", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4723», "b/2", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4723», "b/3", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4723», "b/4", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4723», "b/5", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4723», "b/6", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4723», "c", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4723», "c/1", some 18⟩, rules := [{ kind := .duty, who := "Task Force", what := "encourage development and use of additional regional panels", refs := [⟨UsLaw.Usc.T16.«s4723», "a", some 0⟩, ⟨UsLaw.Usc.T16.«s4723», "b", some 10⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4723», "c/2", some 19⟩, rules := [{ kind := .duty, who := "Task Force", what := "cooperate with regional panels and similar entities", refs := [⟨UsLaw.Usc.T16.«s4723», "c/1", some 18⟩], quote := "cooperate with regional panels and similar entities" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s4724 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4724»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4724», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4724», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4724», "a/1/A", some 2⟩, rules := [{ kind := .permission, who := "Governor of each State or Governors and Indian tribes", what := "submit comprehensive management plan to Task Force", quote := "may prepare and submit" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4724», "a/1/B", some 3⟩, rules := [{ kind := .permission, who := "Governor of each State or Governors and Indian tribes", what := "submit public facility management plan to Assistant Secretary", quote := "may jointly prepare and submit" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4724», "a/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4724», "a/2/A", some 5⟩, rules := [{ kind := .duty, who := "State or interstate organization", what := "identify and describe State and local programs in plan", quote := "identify and describe State and local" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4724», "a/2/B", some 6⟩, rules := [{ kind := .duty, who := "State or interstate organization", what := "identify needed Federal activities and coordination manner in plan", quote := "identify Federal activities that may be" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4724», "a/2/C", some 7⟩, rules := [{ kind := .duty, who := "State or interstate organization", what := "identify lack of authority necessary to protect public health", quote := "identify any authority that the State" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4724», "a/2/D", some 8⟩, rules := [{ kind := .duty, who := "State or interstate organization", what := "include implementation schedule, annual objectives, and enabling legislation", quote := "schedule of implementing the plan" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4724», "a/3", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4724», "a/3/A", some 10⟩, rules := [{ kind := .purpose, who := "State or interstate organization", what := "involve local governments, regional entities, tribes, and experts", quote := "should, to the maximum extent practicable" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4724», "a/3/B", some 11⟩, rules := [{ kind := .power, who := "Task Force or Assistant Secretary", what := "provide technical assistance in developing and implementing management plan", quote := "may provide technical assistance" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4724», "a/4", some 12⟩, rules := [{ kind := .duty, who := "Task Force or Assistant Secretary", what := "review and approve or return plan with recommended modifications", when := "within 90 days after submission", quote := "shall review the proposed plan and" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4724», "b", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4724», "b/1", some 14⟩, rules := [{ kind := .power, who := "Director", what := "make grants to States with approved management plans", quote := "may, at the recommendation of the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4724», "b/2", some 15⟩, rules := [{ kind := .procedure, who := "grant applicant", what := "include identification of best management practices in application", quote := "application for a grant under this" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4724», "b/3", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4724», "b/3/A", some 17⟩, rules := [{ kind := .effect, who := "Federal share", what := "not exceed 75 percent of cost incurred by State", amt := "<= 75%", quote := "shall not exceed 75 percent of" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4724», "b/3/B", some 18⟩, rules := [{ kind := .effect, who := "Federal share", what := "not exceed 50 percent of cost incurred by State", amt := "<= 50%", quote := "shall not exceed 50 percent of" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4724», "b/4", some 19⟩, rules := [{ kind := .prohibition, who := "grant recipient", what := "incur administrative costs exceeding 5 percent of grant", amt := "<= 5%", quote := "shall not exceed 5 percent of" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4724», "b/5", some 20⟩, rules := [{ kind := .permission, who := "non-Federal interests", what := "use in-kind contributions for non-Federal share of costs", quote := "in-kind contributions of property or personnel" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4724», "c", some 21⟩, rules := [{ kind := .power, who := "Director or Under Secretary", what := "provide assistance to State or Indian tribe enforcing plan", quote := "may provide assistance to a State" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
-
-noncomputable def c_s4725 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4725»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4725», "a", some 0⟩, rules := [{ kind := .duty, who := "Federal agencies", what := "take actions consistent with applicable environmental laws", quote := "shall be consistent with all applicable" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4725», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4725», "b/1", some 2⟩, rules := [{ kind := .effect, who := "chapter", what := "not affect State authority over aquatic nuisance species", exc := ["discharge incidental to vessel operation regulated under [ref]"], refs := [⟨UsLaw.Usc.T16.«s4725», "b/2", some 3⟩], quote := "nothing in this chapter shall affect" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4725», "b/2", some 3⟩, rules := [{ kind := .effect, who := "vessel incidental discharge", what := "regulate discharge in accordance with referenced section", quote := "shall be regulated in accordance with" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4725», "c", some 4⟩, rules := [{ kind := .effect, who := "State compliance", what := "not relieve any person from complying with subchapter", quote := "shall not relieve any person of" }] }],
+      { loc := ⟨UsLaw.Usc.T16.«s760aa–4», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of the Interior", what := "develop guidance for hatchery education programs", when := "within 1 year after October 16, 2006", refs := [⟨UsLaw.Usc.T16.«s760aa–4», "a/1", some 1⟩, ⟨UsLaw.Usc.T16.«s760aa–4», "a/2", some 2⟩, ⟨UsLaw.Usc.T16.«s760aa–4», "a/3", some 3⟩], quote := "Secretary of the Interior shall develop guidance" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s760aa–4», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "Secretary of the Interior", what := "provide outdoor classroom opportunities combining curricula and experience", quote := "providing outdoor classroom opportunities for students" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s760aa–4», "a/2", some 2⟩, rules := [{ kind := .purpose, who := "Secretary of the Interior", what := "promote understanding and conservation of hatchery resources", quote := "promoting understanding and conservation of fish" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s760aa–4», "a/3", some 3⟩, rules := [{ kind := .purpose, who := "Secretary of the Interior", what := "improve scientific literacy with formal and nonformal education", quote := "improving scientific literacy in conjunction" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s760aa–4», "b", some 4⟩, rules := [{ kind := .permission, who := "Secretary of the Interior", what := "develop or enhance hatchery educational programs as appropriate", refs := [⟨UsLaw.Usc.T16.«s760aa–4», "a", some 0⟩, ⟨UsLaw.Usc.T16.«s760aa–4», "b", some 4⟩], quote := "may, with assistance from the Fish" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s4726 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4726»,
+noncomputable def c_s760b : Coverage :=
+  { sec := UsLaw.Usc.T16.«s760b»,
     items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4726», "a", some 0⟩, rules := [{ kind := .duty, who := "Task Force", what := "provide advice to Secretary of State on shared water species", quote := "shall provide timely advice to the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4726», "b", some 1⟩, rules := [{ kind := .purpose, who := "Secretary of State", what := "initiate negotiations with foreign countries on shared water species", quote := "is encouraged to initiate negotiations with" }] }],
+      { loc := ⟨UsLaw.Usc.T16.«s760b», "", none⟩, rules := [{ kind := .duty, who := "Secretary of Commerce", what := "apply to federal agencies for boats and equipment", refs := [⟨UsLaw.Usc.T16.«s760a», "", none⟩], quote := "directed to make application through appropriate" },
+        { kind := .power, who := "Federal departments and agencies", what := "transfer boats and equipment to Department of Commerce", quote := "authorized to transfer such boats and" }] }],
+    worded := [none] }
+
+noncomputable def c_s760c : Coverage :=
+  { sec := UsLaw.Usc.T16.«s760c»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s760c», "", none⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorized appropriations for Atlantic coast fish studies", amt := "<= $250,000 annually", refs := [⟨UsLaw.Usc.T16.«s760a», "", none⟩, ⟨UsLaw.Usc.T16.«s760c», "", none⟩], quote := "not in excess of $250,000 per" }] }],
+    worded := [none] }
+
+noncomputable def c_s760d : Coverage :=
+  { sec := UsLaw.Usc.T16.«s760d»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s760d», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of Commerce", what := "make grants to universities and colleges for commercial fishing education", quote := "authorized to make grants, out of" },
+        { kind := .duty, who := "Secretary of Commerce", what := "apportion grant funds equitably among States and Territories", quote := "shall be apportioned on an equitable" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s760d», "b", some 1⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorized appropriations for commercial fishing education grants", when := "FY beginning July 1, 1955 and thereafter", amt := "<= $550,000 annually", quote := "not in excess of $550,000 for" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s760d», "c", some 2⟩, rules := [{ kind := .power, who := "Secretary of Commerce", what := "establish regulations", quote := "may establish such regulations as may" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s760e : Coverage :=
+  { sec := UsLaw.Usc.T16.«s760e»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s760e», "", none⟩, rules := [{ kind := .duty, who := "Secretary of Commerce", what := "undertake comprehensive continuing study of migratory marine game fish", quote := "directed to undertake a comprehensive continuing" }] }],
+    worded := [none] }
+
+noncomputable def c_s760f : Coverage :=
+  { sec := UsLaw.Usc.T16.«s760f»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s760f», "", none⟩, rules := [{ kind := .power, who := "Secretary of Commerce", what := "acquire lands, construct laboratories, purchase boats, and employ personnel", refs := [⟨UsLaw.Usc.T16.«s760e», "", none⟩, ⟨UsLaw.Usc.T16.«s760g», "", none⟩], quote := "to acquire lands, construct laboratory or" },
+        { kind := .power, who := "Secretary of Commerce", what := "cooperate or contract with State and other institutions", refs := [⟨UsLaw.Usc.T16.«s760e», "", none⟩, ⟨UsLaw.Usc.T16.«s760g», "", none⟩], quote := "to cooperate or contract with State" },
+        { kind := .power, who := "Secretary of Commerce", what := "publish research results", refs := [⟨UsLaw.Usc.T16.«s760e», "", none⟩], quote := "to make public the results of" }] }],
+    worded := [none] }
+
+noncomputable def c_s760g : Coverage :=
+  { sec := UsLaw.Usc.T16.«s760g»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s760g», "", none⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorized appropriations for migratory game fish study", amt := "<= $2,700,000 annually", refs := [⟨UsLaw.Usc.T16.«s760e», "", none⟩, ⟨UsLaw.Usc.T16.«s760g», "", none⟩], quote := "no more than $2,700,000 be" }] }],
+    worded := [none] }
+
+noncomputable def c_s7611 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s7611»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s7611», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7611», "1", some 0⟩, rules := [{ kind := .purpose, who := "Congress", what := "support collaborative interagency approach to wildlife trafficking", quote := "to support a collaborative, interagency" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7611», "2", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "protect and conserve wild elephant and rhino populations and species", quote := "to protect and conserve the remaining" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7611», "3", some 2⟩, rules := [{ kind := .purpose, who := "Congress", what := "disrupt transnational organized criminal networks and wildlife trade financing", quote := "to disrupt regional and global transnational" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7611», "4", some 3⟩, rules := [{ kind := .purpose, who := "Congress", what := "prevent poaching and trafficking from being living in focus countries", quote := "to prevent wildlife poaching and trafficking" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7611», "5", some 4⟩, rules := [{ kind := .purpose, who := "Congress", what := "support efforts and collaborate with entities combating poaching and trafficking", quote := "to support the efforts of, and" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7611», "6", some 5⟩, rules := [{ kind := .purpose, who := "Congress", what := "assist focus countries in implementing national anti-trafficking laws", quote := "to assist focus countries in implementation" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7611», "7", some 6⟩, rules := [{ kind := .purpose, who := "Congress", what := "ensure United States anti-trafficking assistance is planned, coordinated, and prioritized", quote := "to ensure that United States assistance" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s7612 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s7612»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s7612», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7612», "1", some 0⟩, rules := [{ kind := .purpose, who := "United States", what := "take immediate actions to stop illegal global wildlife trade", quote := "to take immediate actions to stop" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7612», "2", some 1⟩, rules := [{ kind := .purpose, who := "United States", what := "provide assistance to help focus countries halt poaching and illegal trade", quote := "to provide technical and other forms" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7612», "2/A", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7612», "2/B", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7612», "2/C", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7612», "2/D", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7612», "2/E", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7612», "2/F", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7612», "2/G", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7612», "2/H", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7612», "3", some 10⟩, rules := [{ kind := .purpose, who := "United States", what := "employ United States assets and resources coordinatedly to curtail poaching", quote := "to employ appropriate assets and resources" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7612», "4", some 11⟩, rules := [{ kind := .purpose, who := "United States", what := "build upon National Strategy to combat wildlife trafficking holistically", quote := "to build upon the National Strategy" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7612», "5", some 12⟩, rules := [{ kind := .purpose, who := "United States", what := "recognize ties of wildlife trafficking to broader transnational organized crime", quote := "to recognize the ties of wildlife" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s7621 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s7621»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s7621», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "submit biennial report to Congress listing focus countries", when := "not later than one year after October 7, 2016, and biennially thereafter by June 1", quote := "shall submit to Congress a report" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7621», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "list each country determined to be country of concern", refs := [⟨UsLaw.Usc.T16.«s7621», "a", some 0⟩], quote := "shall also list each country determined" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7621», "c", some 2⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "publish procedure in Federal Register for removing countries from list", when := "concurrently with first report after December 23, 2022", refs := [⟨UsLaw.Usc.T16.«s7621», "b", some 1⟩], quote := "shall publish in the Federal Register" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7621», "d", some 3⟩, rules := [{ kind := .effect, who := "section", what := "section ceases to have force or effect", when := "on September 30, 2028", quote := "This section shall cease to have" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s7631 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s7631»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s7631», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7631», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Task Force", what := "ensure agencies collaborate to prepare focus country mission threat assessment", when := "not later than 90 days after submission of report", quote := "collaborate, to the greatest extent practicable" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7631», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Task Force", what := "ensure agencies collaborate to prepare focus country strategic plan", when := "not later than 180 days after assessment", refs := [⟨UsLaw.Usc.T16.«s7631», "a/1", some 1⟩], quote := "collaborate, to the greatest extent practicable, with relevant ministries" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7631», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Task Force", what := "ensure agencies coordinate efforts with partners to implement strategic plans", refs := [⟨UsLaw.Usc.T16.«s7631», "a/2", some 2⟩], quote := "coordinate efforts among United States Federal" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7631», "a/4", some 4⟩, rules := [{ kind := .duty, who := "Task Force", what := "consult and coordinate with qualified anti-poaching stakeholders", when := "not less frequently than annually", quote := "not less frequently than annually, consult" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7631», "a/5", some 5⟩, rules := [{ kind := .duty, who := "Task Force", what := "pursue programs and develop strategy expanding anti-poaching technology role", quote := "pursue programs and develop a strategy" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7631», "a/5/A", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7631», "a/5/B", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7631», "a/6", some 8⟩, rules := [{ kind := .duty, who := "Task Force", what := "consider programs addressing illegal wildlife trade on digital platforms", quote := "consider programs and initiatives that address" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7631», "a/7/A", some 10⟩, rules := [{ kind := .duty, who := "Task Force", what := "implement interventions addressing drivers of poaching, trafficking, and demand", quote := "implement interventions to address the drivers" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7631», "a/7/B", some 11⟩, rules := [{ kind := .duty, who := "Task Force", what := "set benchmarks for measuring effectiveness of interventions", refs := [⟨UsLaw.Usc.T16.«s7631», "a/7/A", some 10⟩], quote := "set benchmarks for measuring the effectiveness" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7631», "a/7/C", some 12⟩, rules := [{ kind := .duty, who := "Task Force", what := "consider alignment and coordination with Task Force indicators", quote := "consider alignment and coordination with indicators" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7631», "a/8", some 13⟩, rules := [{ kind := .duty, who := "Task Force", what := "consider opportunities to increase law enforcement and financial coordination", quote := "consider additional opportunities to increase coordination" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7631», "a/9", some 14⟩, rules := [{ kind := .duty, who := "Task Force", what := "coordinate or carry out other functions necessary to implement chapter", quote := "coordinate or carry out other functions" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7631», "b", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7631», "b/1", some 16⟩, rules := [{ kind := .duty, who := "Task Force", what := "ensure Federal agency anti-trafficking activities are coordinated not duplicated", quote := "ensure that the activities of the" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7631», "b/2", some 17⟩, rules := [{ kind := .duty, who := "Task Force", what := "encourage efficiencies and coordination among Federal agency trafficking initiatives", quote := "encourage efficiencies and coordination among the" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7631», "c", some 18⟩, rules := [{ kind := .duty, who := "Task Force", what := "carry out responsibilities consistent with agency authorities and responsibilities", quote := "shall carry out its responsibilities under" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7631», "d", some 19⟩, rules := [{ kind := .duty, who := "Task Force", what := "submit strategic assessment and brief congressional committees biennially", when := "one year after October 7, 2016, and biennially thereafter", quote := "shall submit a strategic assessment of" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7631», "d/1", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7631», "d/1/A", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7631», "d/1/B", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7631», "d/2", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7631», "d/3", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7631», "d/4", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7631», "d/5", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7631», "d/6", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7631», "e", some 28⟩, rules := [{ kind := .effect, who := "Task Force", what := "statutory authorization for Task Force terminates", when := "on September 30, 2028", quote := "provided by this chapter shall terminate" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28] }
+
+noncomputable def c_s7641 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s7641»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s7641», "a", some 0⟩, rules := [{ kind := .permission, who := "Secretary of State and Administrator of USAID", what := "provide assistance to focus countries for wildlife law enforcement", quote := "may provide assistance to focus countries" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7641», "b", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "United States should provide defense articles and training to Africa", quote := "It is the sense of Congress" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s4727 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4727»,
+noncomputable def c_s7642 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s7642»,
     items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4727», "", none⟩, rules := [{ kind := .duty, who := "Task Force", what := "evaluate approaches for intentional introductions and submit report", when := "within 1 year of November 29, 1990", quote := "shall, in consultation with State fish" }] }],
+      { loc := ⟨UsLaw.Usc.T16.«s7642», "a", some 0⟩, rules := [{ kind := .permission, who := "Secretary of State and Administrator of USAID", what := "design and implement investigative capacity building programs in focus countries", quote := "may design and implement programs in" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7642», "b", some 1⟩, rules := [{ kind := .permission, who := "Secretary of State and Administrator of USAID", what := "design and implement transnational wildlife anti-trafficking programs in focus countries", quote := "may design and implement programs, including" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s7643 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s7643»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s7643», "", none⟩, rules := [{ kind := .duty, who := "chief of mission", what := "begin to implement strategic plan recommendations for focus country", when := "as soon as practicable but not later than 2 years after October 7, 2016", quote := "each chief of mission to a" }] }],
     worded := [none] }
 
-noncomputable def c_s4728 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s4728»,
+noncomputable def c_s7644 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s7644»,
     items := [
-      { loc := ⟨UsLaw.Usc.T16.«s4728», "", none⟩, rules := [{ kind := .duty, who := "Task Force", what := "undertake comprehensive program to control brown tree snake", quote := "shall, within the program developed under" }] }],
+      { loc := ⟨UsLaw.Usc.T16.«s7644», "", none⟩, rules := [{ kind := .permission, who := "Secretary of State", what := "provide support in focus countries for community conservation programs", quote := "may provide support in focus countries" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7644», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7644», "2", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7644», "3", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7644», "4", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7644», "5", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7644», "6", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7644», "7", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7644», "8", some 7⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s7701 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s7701»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s7701», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7701», "1", some 0⟩, rules := [{ kind := .definition, who := "Commission", what := "North Pacific Fisheries Commission under North Pacific Fisheries Convention", quote := "The term “Commission” means the" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7701», "2", some 1⟩, rules := [{ kind := .definition, who := "Commissioner", what := "United States Commissioner appointed under referenced section", quote := "The term “Commissioner” means a United" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7701», "3", some 2⟩, rules := [{ kind := .definition, who := "Convention Area", what := "area to which North Pacific Fisheries Convention applies", quote := "The term “Convention Area” means the" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7701», "4", some 3⟩, rules := [{ kind := .definition, who := "Council", what := "North Pacific, Pacific, or Western Pacific Fishery Management Council", quote := "The term “Council” means the North" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7701», "5", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7701», "5/A", some 5⟩, rules := [{ kind := .definition, who := "exclusive economic zone", what := "zone established by Presidential Proclamation Numbered 5030", scope := "United States", quote := "with respect to the United States" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7701», "5/B", some 6⟩, rules := [{ kind := .definition, who := "exclusive economic zone", what := "designated zone similar to Presidential Proclamation 5030 zone", scope := "foreign country", quote := "with respect to a foreign country" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7701», "6", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7701», "6/A", some 8⟩, rules := [{ kind := .definition, who := "fisheries resources", what := "marine species caught by fishing vessel in Convention Area and products", exc := ["6/B"], quote := "all fish, mollusks, crustaceans, and" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7701», "6/B", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7701», "6/B/i", some 10⟩, rules := [{ kind := .exemption, who := "sedentary species and indicator species", what := "excluded from fisheries resources", refs := [⟨UsLaw.Usc.T16.«s7701», "6/A", some 8⟩], quote := "sedentary species insofar as they are" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7701», "6/B/ii", some 11⟩, rules := [{ kind := .exemption, who := "catadromous species", what := "excluded from fisheries resources", refs := [⟨UsLaw.Usc.T16.«s7701», "6/A", some 8⟩], quote := "catadromous species;" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7701», "6/B/iii", some 12⟩, rules := [{ kind := .exemption, who := "marine mammals, marine reptiles, or seabirds", what := "excluded from fisheries resources", refs := [⟨UsLaw.Usc.T16.«s7701», "6/A", some 8⟩], quote := "marine mammals, marine reptiles, or seabirds" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7701», "6/B/iv", some 13⟩, rules := [{ kind := .exemption, who := "other marine species covered by preexisting instruments", what := "excluded from fisheries resources", refs := [⟨UsLaw.Usc.T16.«s7701», "6/A", some 8⟩], quote := "other marine species already covered by" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7701», "7", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7701», "7/A", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7701», "7/A/i", some 16⟩, rules := [{ kind := .definition, who := "fishing activities", what := "searching for, catching, taking, or harvesting of fisheries resources", exc := ["7/B"], quote := "the actual or attempted searching for" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7701», "7/A/ii", some 17⟩, rules := [{ kind := .definition, who := "fishing activities", what := "activity reasonably expected to result in locating or taking fisheries", exc := ["7/B"], quote := "engaging in any activity that can" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7701», "7/A/iii", some 18⟩, rules := [{ kind := .definition, who := "fishing activities", what := "processing of fisheries resources at sea", exc := ["7/B"], quote := "the processing of fisheries resources at" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7701», "7/A/iv", some 19⟩, rules := [{ kind := .definition, who := "fishing activities", what := "transshipment of fisheries resources at sea or in port", exc := ["7/B"], quote := "the transshipment of fisheries resources at" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7701», "7/A/v", some 20⟩, rules := [{ kind := .definition, who := "fishing activities", what := "operation at sea in direct support of specified fishing activities", exc := ["7/B"], refs := [⟨UsLaw.Usc.T16.«s7701», "7/A/i", some 16⟩, ⟨UsLaw.Usc.T16.«s7701», "7/A/ii", some 17⟩, ⟨UsLaw.Usc.T16.«s7701», "7/A/iii", some 18⟩, ⟨UsLaw.Usc.T16.«s7701», "7/A/iv", some 19⟩], quote := "any operation at sea in direct" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7701», "7/B", some 21⟩, rules := [{ kind := .exemption, who := "emergency operations", what := "excluded from fishing activities", refs := [⟨UsLaw.Usc.T16.«s7701», "7/A/i", some 16⟩, ⟨UsLaw.Usc.T16.«s7701», "7/A/ii", some 17⟩, ⟨UsLaw.Usc.T16.«s7701», "7/A/iii", some 18⟩, ⟨UsLaw.Usc.T16.«s7701», "7/A/iv", some 19⟩, ⟨UsLaw.Usc.T16.«s7701», "7/A/v", some 20⟩], quote := "does not include any operation related" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7701», "8", some 22⟩, rules := [{ kind := .definition, who := "fishing vessel", what := "vessel used or intended for engaging in fishing activities", quote := "any vessel used or intended for" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7701», "9", some 23⟩, rules := [{ kind := .definition, who := "high seas", what := "areas outside exclusive economic zone of US or other country", quote := "does not include an area that" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7701», "10", some 24⟩, rules := [{ kind := .definition, who := "North Pacific Fisheries Convention", what := "Convention on High Seas Fisheries in North Pacific Ocean", quote := "means the Convention on the Conservation" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7701», "11", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7701», "11/A", some 26⟩, rules := [{ kind := .definition, who := "person", what := "individual, whether or not United States citizen or national", quote := "any individual, whether or not a" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7701», "11/B", some 27⟩, rules := [{ kind := .definition, who := "person", what := "corporation, partnership, association, or entity under State laws or not", quote := "any corporation, partnership, association, or" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7701», "11/C", some 28⟩, rules := [{ kind := .definition, who := "person", what := "Federal, State, local, tribal, or foreign government or entity", quote := "any Federal, State, local, tribal" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7701», "12", some 29⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of Commerce", quote := "the term “Secretary” means the Secretary" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7701», "13", some 30⟩, rules := [{ kind := .definition, who := "State", what := "several States, DC, Northern Mariana Islands, and territories or possessions", quote := "each of the several States of" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7701», "14", some 31⟩, rules := [{ kind := .definition, who := "straddling stock", what := "fisheries stock migrating between economic exclusion zone and Convention Area", quote := "stock of fisheries resources that migrates" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7701», "15", some 32⟩, rules := [{ kind := .definition, who := "transshipment", what := "unloading fisheries resources from one vessel to another at sea or port", quote := "the unloading of any fisheries resources" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7701», "16", some 33⟩, rules := [{ kind := .definition, who := "1982 Convention", what := "United Nations Convention on Law of the Sea of 1982", quote := "means the United Nations Convention on" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33] }
+
+noncomputable def c_s7702 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s7702»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s7702», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7702», "a/1", some 1⟩, rules := [{ kind := .duty, who := "United States", what := "be represented on the Commission by five United States Commissioners", quote := "United States shall be represented on" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7702», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7702», "a/2/A", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7702», "a/2/A/i", some 4⟩, rules := [{ kind := .power, who := "President", what := "appoint two Commissioners from Commerce, State, or Coast Guard", refs := [⟨UsLaw.Usc.T16.«s7702», "a/2/A/i/I", some 5⟩, ⟨UsLaw.Usc.T16.«s7702», "a/2/A/i/II", some 6⟩, ⟨UsLaw.Usc.T16.«s7702», "a/2/A/i/III", some 7⟩], quote := "Two of the Commissioners shall be appointed" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7702», "a/2/A/i/I", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7702», "a/2/A/i/II", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7702», "a/2/A/i/III", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7702», "a/2/A/ii", some 8⟩, rules := [{ kind := .duty, who := "President", what := "select Commissioner knowledgeable or experienced concerning North Pacific fisheries resources", refs := [⟨UsLaw.Usc.T16.«s7702», "a/2/A/i", some 4⟩], quote := "President shall select a Commissioner from" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7702», "a/2/B", some 9⟩, rules := [{ kind := .effect, who := "chairman of the North Pacific Fishery Management Council or designee", what := "be one Commissioner", quote := "One Commissioner shall be the chairman" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7702», "a/2/C", some 10⟩, rules := [{ kind := .effect, who := "chairman of the Pacific Fishery Management Council or designee", what := "be one Commissioner", quote := "One Commissioner shall be the chairman" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7702», "a/2/D", some 11⟩, rules := [{ kind := .effect, who := "chairman of the Western Pacific Fishery Management Council or designee", what := "be one Commissioner", quote := "One Commissioner shall be the chairman" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7702», "b", some 12⟩, rules := [{ kind := .power, who := "Secretary of State", what := "designate alternate Commissioner in event of vacancy", cond := ["vacancy in position under subsection (a)"], refs := [⟨UsLaw.Usc.T16.«s7702», "a", some 0⟩], quote := "may designate from time to time" },
+        { kind := .power, who := "alternate Commissioner", what := "exercise powers of absent Commissioner and serve remainder of term", refs := [⟨UsLaw.Usc.T16.«s7702», "a", some 0⟩], quote := "may exercise all powers and duties" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7702», "c", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7702», "c/1", some 14⟩, rules := [{ kind := .effect, who := "individual serving as Commissioner or alternate Commissioner", what := "not be considered Federal employee except for compensation and torts", exc := ["officer or employee of the United States Government"], quote := "shall not be considered a Federal" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7702», "c/2", some 15⟩, rules := [{ kind := .prohibition, who := "individual serving as Commissioner or alternate Commissioner", what := "receive no compensation for services", quote := "shall receive no compensation for the" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7702», "c/3", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7702», "c/3/A", some 17⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "pay necessary travel expenses of Commissioner or alternate Commissioner", refs := [⟨UsLaw.Usc.T5.«s5701», "", none⟩, ⟨UsLaw.Usc.T5.«s5702», "", none⟩, ⟨UsLaw.Usc.T5.«s5704», "", none⟩, ⟨UsLaw.Usc.T5.«s5705», "", none⟩, ⟨UsLaw.Usc.T5.«s5706», "", none⟩, ⟨UsLaw.Usc.T5.«s5707», "", none⟩, ⟨UsLaw.Usc.T5.«s5708», "", none⟩, ⟨UsLaw.Usc.T5.«s5731», "", none⟩], quote := "Secretary of State shall pay the" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7702», "c/3/B", some 18⟩, rules := [{ kind := .permission, who := "Secretary", what := "reimburse Secretary of State for travel expenses expended", refs := [⟨UsLaw.Usc.T16.«s7702», "c/3/A", some 17⟩], quote := "Secretary may reimburse the Secretary of" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7702», "d", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7702», "d/1", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7702», "d/1/A", some 21⟩, rules := [{ kind := .establishment, who := "Secretary", what := "advisory committee composed of 11 members appointed by Secretary", refs := [⟨UsLaw.Usc.T16.«s7702», "d/1/A/i", some 22⟩, ⟨UsLaw.Usc.T16.«s7702», "d/1/A/ii", some 23⟩, ⟨UsLaw.Usc.T16.«s7702», "d/1/A/iii", some 24⟩, ⟨UsLaw.Usc.T16.«s7702», "d/1/A/iv", some 25⟩, ⟨UsLaw.Usc.T16.«s7702», "d/1/A/v", some 26⟩, ⟨UsLaw.Usc.T16.«s7702», "d/1/A/vi", some 27⟩, ⟨UsLaw.Usc.T16.«s7702», "d/1/A/vii", some 28⟩, ⟨UsLaw.Usc.T16.«s7702», "d/1/A/viii", some 29⟩, ⟨UsLaw.Usc.T16.«s7702», "d/1/A/ix", some 30⟩], quote := "There is established an advisory committee" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7702», "d/1/A/i", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7702», "d/1/A/ii", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7702», "d/1/A/iii", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7702», "d/1/A/iv", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7702», "d/1/A/v", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7702», "d/1/A/vi", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7702», "d/1/A/vii", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7702», "d/1/A/viii", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7702», "d/1/A/ix", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7702», "d/1/B", some 31⟩, rules := [{ kind := .effect, who := "member of Advisory Committee", what := "serve 2-year term eligible for reappointment for 3 consecutive terms", quote := "shall serve for a term of" },
+        { kind := .duty, who := "Commissioners", what := "notify Advisory Committee in advance of each meeting", quote := "Commissioners shall notify the Advisory Committee" },
+        { kind := .duty, who := "Advisory Committee", what := "attend meetings and examine and be heard on proposed matters", quote := "Advisory Committee shall attend each meeting" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7702», "d/1/C", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7702», "d/1/C/i", some 33⟩, rules := [{ kind := .power, who := "Advisory Committee", what := "determine organization and prescribe practices and procedures", quote := "Advisory Committee shall determine its organization" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7702», "d/1/C/ii", some 34⟩, rules := [{ kind := .duty, who := "Advisory Committee", what := "publish and make available statement of organization, practices, and procedures", quote := "Advisory Committee shall publish and make" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7702», "d/1/C/iii", some 35⟩, rules := [{ kind := .effect, who := "majority of members of Advisory Committee", what := "constitute quorum to conduct business", quote := "A majority of the members of" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7702», "d/1/C/iv", some 36⟩, rules := [{ kind := .duty, who := "Advisory Committee", what := "hold open meetings except in executive session, with timely notice", quote := "Meetings of the Advisory Committee, except" },
+        { kind := .exemption, who := "Advisory Committee", what := "not subject to Federal Advisory Committee Act", quote := "Advisory Committee shall not be subject" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7702», "d/1/C/v", some 37⟩, rules := [{ kind := .duty, who := "Advisory Committee", what := "utilize teleconferences and webinars to extent practicable to reduce costs", quote := "Advisory Committee shall, to the extent" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7702», "d/1/D", some 38⟩, rules := [{ kind := .duty, who := "Secretary and Secretary of State", what := "furnish Advisory Committee relevant fisheries information and agreements", quote := "Secretary and the Secretary of State" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7702», "d/2", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7702», "d/2/A", some 40⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide necessary administrative and technical support services to Advisory Committee", quote := "Secretary shall provide to the Advisory" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7702», "d/2/B", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7702», "d/2/B/i", some 42⟩, rules := [{ kind := .duty, who := "individual appointed to Advisory Committee", what := "serve without pay", refs := [⟨UsLaw.Usc.T16.«s7702», "d/2/B", some 41⟩], quote := "shall serve without pay" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7702», "d/2/B/ii", some 43⟩, rules := [{ kind := .effect, who := "individual appointed to Advisory Committee", what := "not be Federal employee except for injury compensation and torts", refs := [⟨UsLaw.Usc.T16.«s7702», "d/2/B", some 41⟩], quote := "shall not be considered a Federal" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7702», "d/2/C", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7702», "d/2/C/i", some 45⟩, rules := [{ kind := .permission, who := "Secretary of State", what := "pay necessary travel expenses of Advisory Committee members", refs := [⟨UsLaw.Usc.T5.«s5701», "", none⟩, ⟨UsLaw.Usc.T5.«s5702», "", none⟩, ⟨UsLaw.Usc.T5.«s5704», "", none⟩, ⟨UsLaw.Usc.T5.«s5705», "", none⟩, ⟨UsLaw.Usc.T5.«s5706», "", none⟩, ⟨UsLaw.Usc.T5.«s5707», "", none⟩, ⟨UsLaw.Usc.T5.«s5708», "", none⟩, ⟨UsLaw.Usc.T5.«s5731», "", none⟩], quote := "Secretary of State may pay the" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7702», "d/2/C/ii", some 46⟩, rules := [{ kind := .permission, who := "Secretary", what := "reimburse Secretary of State for travel expenses paid under subparagraph", refs := [⟨UsLaw.Usc.T16.«s7702», "d/2/C/i", some 45⟩], quote := "Secretary may reimburse the Secretary of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46] }
+
+noncomputable def c_s7703 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s7703»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s7703», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7703», "1", some 0⟩, rules := [{ kind := .permission, who := "Secretary of State", what := "receive and transmit communications of and to Commission", refs := [⟨UsLaw.Usc.T16.«s7703», "", none⟩], quote := "receive and transmit, on behalf of" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7703», "2", some 1⟩, rules := [{ kind := .permission, who := "Secretary of State", what := "act upon or refer communication received pursuant to paragraph (1)", refs := [⟨UsLaw.Usc.T16.«s7703», "", none⟩, ⟨UsLaw.Usc.T16.«s7703», "1", some 0⟩], quote := "act upon, or refer to another" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7703», "3", some 2⟩, rules := [{ kind := .permission, who := "Secretary of State", what := "object to Commission decisions with concurrence of Secretary", refs := [⟨UsLaw.Usc.T16.«s7703», "", none⟩], quote := "object to the decisions of the" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7703», "4", some 3⟩, rules := [{ kind := .permission, who := "Secretary of State", what := "request and utilize assistance, services, personnel, equipment, and facilities", refs := [⟨UsLaw.Usc.T16.«s7703», "", none⟩], quote := "request and utilize on a reimbursed" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s7704 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s7704»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s7704», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7704», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "promulgate regulations necessary to carry out international obligations and decisions", quote := "Secretary, in consultation with the Secretary" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7704», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "obtain Council approval for straddling stock regulation within exclusive economic zone", cond := ["implementing Commission measure governing straddling stock under Council"], quote := "regulation promulgated by the Secretary to" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7704», "b", some 3⟩, rules := [{ kind := .effect, who := "regulations under subsection (a)", what := "apply only to persons, fishing vessels, or covered fisheries resources", refs := [⟨UsLaw.Usc.T16.«s7704», "a", some 0⟩], quote := "Regulations promulgated under subsection (a) shall" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7704», "c", some 4⟩, rules := [{ kind := .power, who := "Secretary", what := "conduct and utilize agency assistance for scientific and implementation programs", refs := [⟨UsLaw.Usc.T16.«s7704», "c/1", some 5⟩, ⟨UsLaw.Usc.T16.«s7704», "c/2", some 6⟩, ⟨UsLaw.Usc.T16.«s7704», "c/3", some 7⟩, ⟨UsLaw.Usc.T16.«s7704», "c/4", some 8⟩, ⟨UsLaw.Usc.T16.«s7704», "c/5", some 9⟩], quote := "Secretary may conduct, and may request" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7704», "c/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7704», "c/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7704», "c/3", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7704», "c/4", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7704», "c/5", some 9⟩, rules := [{ kind := .power, who := "Secretary", what := "assess and collect fees up to 3 percent of ex-vessel value", cond := ["recommended by United States Commissioners"], amt := "<= 3%", refs := [⟨UsLaw.Usc.T16.«s7704», "c", some 4⟩], quote := "assessment and collection of fees, not" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7704», "d", some 10⟩, rules := [{ kind := .duty, who := "Secretary", what := "ensure consistency of fishery management programs administered under listed laws", refs := [⟨UsLaw.Usc.T16.«s1801», "", none⟩], quote := "Secretary shall ensure the consistency, to" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7704», "e", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7704», "e/1", some 12⟩, rules := [{ kind := .right, who := "person", what := "obtain judicial review under chapter 7 of title 5", when := "petition filed within 30 days of promulgation", quote := "Regulations promulgated by the Secretary under" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7704», "e/2", some 13⟩, rules := [{ kind := .duty, who := "Secretary", what := "file response to petition within 30 days after service", exc := ["extended by court for good cause"], when := "not later than 30 days", refs := [⟨UsLaw.Usc.T16.«s7704», "e/1", some 12⟩], quote := "Secretary shall file a response to" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7704», "e/3", some 14⟩, rules := [{ kind := .duty, who := "Secretary", what := "include copy of administrative record in response under paragraph (2)", refs := [⟨UsLaw.Usc.T16.«s7704», "e/2", some 13⟩], quote := "response of the Secretary under paragraph" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7704», "e/4", some 15⟩, rules := [{ kind := .duty, who := "appropriate court", what := "assign matter for hearing at earliest possible date", cond := ["person who files petition moves"], refs := [⟨UsLaw.Usc.T16.«s7704», "e", some 11⟩], quote := "appropriate court shall assign the matter" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s7705 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s7705»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s7705», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7705», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary and Secretary of Coast Guard department", what := "administer and enforce this chapter and regulations issued hereunder", refs := [⟨UsLaw.Usc.T16.«s7705», "a", some 0⟩], quote := "shall administer and enforce this chapter" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7705», "a/2", some 2⟩, rules := [{ kind := .power, who := "Secretary and Secretary of Coast Guard department", what := "request and utilize assistance, personnel, and facilities of other agencies", refs := [⟨UsLaw.Usc.T16.«s7705», "a", some 0⟩], quote := "may request and utilize on a" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7705», "b", some 3⟩, rules := [{ kind := .duty, who := "Secretary and Secretary of Coast Guard department", what := "prevent violations of chapter using powers under cited Magnuson-Stevens provisions", refs := [⟨UsLaw.Usc.T16.«s1858», "", none⟩, ⟨UsLaw.Usc.T16.«s1859», "", none⟩, ⟨UsLaw.Usc.T16.«s1860», "", none⟩, ⟨UsLaw.Usc.T16.«s1861», "", none⟩], quote := "Secretary and the Secretary of the" },
+        { kind := .penalty, who := "person violating this chapter", what := "subject to penalties and privileges under cited Magnuson-Stevens provisions", refs := [⟨UsLaw.Usc.T16.«s1858», "", none⟩, ⟨UsLaw.Usc.T16.«s1859», "", none⟩, ⟨UsLaw.Usc.T16.«s1860», "", none⟩, ⟨UsLaw.Usc.T16.«s1861», "", none⟩], quote := "Any person that violates this chapter" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7705», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7705», "c/1", some 5⟩, rules := [{ kind := .effect, who := "district courts of the United States", what := "have jurisdiction over cases or controversies arising under chapter", refs := [⟨UsLaw.Usc.T16.«s7705», "c/1/A", some 6⟩, ⟨UsLaw.Usc.T16.«s7705», "c/1/B", some 7⟩, ⟨UsLaw.Usc.T16.«s7705», "c/1/C", some 8⟩, ⟨UsLaw.Usc.T16.«s7705», "c/1/D", some 9⟩, ⟨UsLaw.Usc.T16.«s7705», "c/2", some 10⟩, ⟨UsLaw.Usc.T16.«s7705», "c/3", some 13⟩], quote := "district courts of the United States" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7705», "c/1/A", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7705», "c/1/B", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7705», "c/1/C", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7705», "c/1/D", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7705», "c/2", some 10⟩, rules := [{ kind := .effect, who := "United States District Court for the District of Hawaii", what := "be appropriate court for Hawaii and Pacific possessions", exc := ["Guam, Wake Island, or Northern Mariana Islands"], refs := [⟨UsLaw.Usc.T16.«s7705», "c/2/A", some 11⟩, ⟨UsLaw.Usc.T16.«s7705», "c/2/B", some 12⟩], quote := "appropriate court is the United States" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7705», "c/2/A", some 11⟩, rules := [{ kind := .effect, who := "United States District Court for the District of Guam", what := "be appropriate court for Guam and Wake Island", quote := "appropriate court is the United States" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7705», "c/2/B", some 12⟩, rules := [{ kind := .effect, who := "United States District Court for the District of the Northern Mariana Islands", what := "be appropriate court for Northern Mariana Islands", quote := "appropriate court is the United States" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7705», "c/3", some 13⟩, rules := [{ kind := .effect, who := "violation", what := "constitute separate offense committed where it first occurred or authorized", refs := [⟨UsLaw.Usc.T18.«s3238», "", none⟩], quote := "Each violation shall be a separate" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7705», "d", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7705», "d/1", some 15⟩, rules := [{ kind := .prohibition, who := "person", what := "disclose information submitted under chapter", exc := ["disclosed pursuant to subparagraphs (A) through (E)"], refs := [⟨UsLaw.Usc.T16.«s7705», "d/1/A", some 16⟩, ⟨UsLaw.Usc.T16.«s7705», "d/1/B", some 17⟩, ⟨UsLaw.Usc.T16.«s7705», "d/1/C", some 18⟩, ⟨UsLaw.Usc.T16.«s7705», "d/1/D", some 19⟩, ⟨UsLaw.Usc.T16.«s7705», "d/1/E", some 20⟩], quote := "shall be confidential and may not" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7705», "d/1/A", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7705», "d/1/B", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7705», "d/1/C", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7705», "d/1/D", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7705», "d/1/E", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7705», "d/2", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7705», "d/2/A", some 22⟩, rules := [{ kind := .duty, who := "Secretary", what := "promulgate regulations on procedures necessary to preserve information confidentiality", exc := ["provided in subparagraph (B)"], refs := [⟨UsLaw.Usc.T16.«s7705», "d/2/B", some 23⟩], quote := "Secretary shall promulgate regulations regarding the" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7705», "d/2/B", some 23⟩, rules := [{ kind := .permission, who := "Secretary", what := "release or make public submitted information in aggregate or summary form", quote := "Secretary may release or make public" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7705», "d/3", some 24⟩, rules := [{ kind := .effect, who := "subsection (d)", what := "not prevent Secretary from using submitted information for conservation and management", refs := [⟨UsLaw.Usc.T16.«s7705», "d", some 14⟩], quote := "Nothing in this subsection shall be" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
+
+noncomputable def c_s7706 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s7706»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s7706», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7706», "1", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "violate this chapter or any regulation or permit issued hereunder", refs := [⟨UsLaw.Usc.T16.«s7706», "", none⟩], quote := "to violate this chapter or any" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7706», "2", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "use fishing vessel without, after revocation, or during suspension of permit", refs := [⟨UsLaw.Usc.T16.«s7706», "", none⟩], quote := "to use any fishing vessel to" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7706», "3", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "refuse authorized officer to board fishing vessel for enforcement inspection", refs := [⟨UsLaw.Usc.T16.«s7706», "", none⟩], quote := "to refuse to permit any officer" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7706», "4", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "assault, resist, oppose, impede, intimidate, or interfere with authorized officer", refs := [⟨UsLaw.Usc.T16.«s7706», "", none⟩], quote := "to assault, resist, oppose, impede," }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7706», "5", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "resist lawful arrest for act prohibited under this chapter", refs := [⟨UsLaw.Usc.T16.«s7706», "", none⟩], quote := "to resist a lawful arrest for" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7706», "6", some 5⟩, rules := [{ kind := .prohibition, who := "person", what := "ship, transport, sell, buy, import, export, or possess illegally taken resources", refs := [⟨UsLaw.Usc.T16.«s7706», "", none⟩, ⟨UsLaw.Usc.T16.«s7706», "1", some 0⟩, ⟨UsLaw.Usc.T16.«s7706», "2", some 1⟩], quote := "to ship, transport, offer for" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7706», "7", some 6⟩, rules := [{ kind := .prohibition, who := "person", what := "interfere with, delay, or prevent apprehension or arrest of violator", refs := [⟨UsLaw.Usc.T16.«s7706», "", none⟩], quote := "to interfere with, delay, or" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7706», "8", some 7⟩, rules := [{ kind := .prohibition, who := "person", what := "submit false information to Secretary regarding matters considered under chapter", refs := [⟨UsLaw.Usc.T16.«s7706», "", none⟩], quote := "to submit to the Secretary false" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7706», "9", some 8⟩, rules := [{ kind := .prohibition, who := "person", what := "assault, resist, oppose, impede, intimidate, harass, bribe, or interfere with observer", refs := [⟨UsLaw.Usc.T16.«s7706», "", none⟩], quote := "to assault, resist, oppose, impede," }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7706», "10", some 9⟩, rules := [{ kind := .prohibition, who := "person", what := "engage in fishing activities in violation of regulation under chapter", refs := [⟨UsLaw.Usc.T16.«s7706», "", none⟩], quote := "to engage in fishing activities in" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7706», "11", some 10⟩, rules := [{ kind := .prohibition, who := "person", what := "fail to make, keep, or furnish catch returns, records, or reports", refs := [⟨UsLaw.Usc.T16.«s7706», "", none⟩], quote := "to fail to make, keep, or" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7706», "12", some 11⟩, rules := [{ kind := .prohibition, who := "person", what := "fail to stop vessel upon being hailed by authorized official", refs := [⟨UsLaw.Usc.T16.«s7706», "", none⟩], quote := "to fail to stop a vessel" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7706», "13", some 12⟩, rules := [{ kind := .prohibition, who := "person", what := "import fisheries resources in violation of regulation during denied entry period", refs := [⟨UsLaw.Usc.T16.«s7706», "", none⟩], quote := "to import, in violation of any" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7706», "14", some 13⟩, rules := [{ kind := .prohibition, who := "person", what := "make or submit false record, account, label, or identification of resources", refs := [⟨UsLaw.Usc.T16.«s7706», "", none⟩], quote := "to make or submit any false" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7706», "15", some 14⟩, rules := [{ kind := .prohibition, who := "person", what := "refuse boarding by authorized inspector under Commission boarding procedures", refs := [⟨UsLaw.Usc.T16.«s7706», "", none⟩], quote := "to refuse to authorize and accept" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s7707 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s7707»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s7707», "a", some 0⟩, rules := [{ kind := .permission, who := "Secretary", what := "cooperate with Federal agencies, public or private institutions, and treaty parties", quote := "Secretary may cooperate with any Federal" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7707», "b", some 1⟩, rules := [{ kind := .permission, who := "Federal agency", what := "cooperate in scientific programs and furnish facilities and personnel upon request", quote := "Each Federal agency may, upon the" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7707», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s7707», "c/1", some 3⟩, rules := [{ kind := .effect, who := "Secretary or Commission", what := "not prevented from conducting or authorizing fishing operations and experiments", refs := [⟨UsLaw.Usc.T16.«s7707», "c", some 2⟩], quote := "Nothing in this chapter, or in" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7707», "c/2", some 4⟩, rules := [{ kind := .effect, who := "Secretary or Commission", what := "not prevented from discharging other duties under North Pacific Fisheries Convention", refs := [⟨UsLaw.Usc.T16.«s7707», "c", some 2⟩], quote := "discharging any other duties prescribed by" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s7707», "d", some 5⟩, rules := [{ kind := .effect, who := "chapter", what := "not diminish or increase State jurisdiction in United States territorial sea", quote := "Nothing in this chapter shall be" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s7708 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s7708»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s7708», "", none⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "ensure participation by Northern Mariana Islands, American Samoa, and Guam", quote := "Secretary of State shall ensure participation" }] }],
     worded := [none] }
 
-noncomputable def all : List Coverage := [c_s3871b, c_s3871c, c_s3871d, c_s3871e, c_s3871f, c_s3901, c_s3902, c_s3912, c_s3921, c_s3922, c_s3923, c_s3931, c_s3932, c_s3951, c_s3952, c_s3953, c_s3954, c_s3955, c_s3956, c_s3957, c_s4001, c_s4002, c_s4003, c_s4004, c_s4005, c_s4006, c_s4007, c_s4008, c_s4009, c_s4010, c_s4011, c_s4012, c_s4013, c_s4014, c_s4015, c_s4016, c_s4017, c_s4101, c_s4102, c_s4103, c_s4104, c_s4105, c_s4106, c_s4201, c_s4202, c_s4203, c_s4211, c_s4212, c_s4214, c_s4221, c_s4222, c_s4223, c_s4224, c_s4225, c_s4241, c_s4242, c_s4244, c_s4245, c_s4246, c_s4261, c_s4262, c_s4263, c_s4264, c_s4265, c_s4265a, c_s4266, c_s4301, c_s4302, c_s4303, c_s4304, c_s4305, c_s4306, c_s4307, c_s4308, c_s4309, c_s4310, c_s4401, c_s4402, c_s4403, c_s4404, c_s4405, c_s4406, c_s4407, c_s4408, c_s4409, c_s4410, c_s4411, c_s4412, c_s4413, c_s4414, c_s4501, c_s4502, c_s4502a, c_s4503, c_s4503a, c_s4503b, c_s4503d, c_s4504, c_s4505, c_s4601, c_s4602, c_s4603, c_s4604, c_s4605, c_s4606, c_s4607, c_s4608, c_s4701, c_s4702, c_s4712, c_s4713, c_s4714, c_s4721, c_s4722, c_s4723, c_s4724, c_s4725, c_s4726, c_s4727, c_s4728]
+noncomputable def c_s7709 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s7709»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s7709», "", none⟩, rules := [{ kind := .duty, who := "master of commercial fishing vessel without capable monitoring system", what := "ensure fishing gear is stowed or placed not readily available", when := "entering and transiting bounded exclusive economic zone", quote := "Masters of commercial fishing vessels of" }] }],
+    worded := [none] }
+
+noncomputable def c_s7710 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s7710»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s7710», "", none⟩, rules := [{ kind := .appropriation, who := "Congress", what := "carry out chapter and pay US Commission contribution", when := "fiscal years 2017 through 2021", amt := "$300,000", quote := "There is authorized to be appropriated" }] }],
+    worded := [none] }
+
+noncomputable def c_s773 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s773»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s773», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s773», "a", some 0⟩, rules := [{ kind := .definition, who := "“Convention”", what := "1953 Convention between US and Canada and regulations thereunder", quote := "“Convention” means the Convention between" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773», "b", some 1⟩, rules := [{ kind := .definition, who := "“Commission”", what := "International Pacific Halibut Commission provided by Convention", quote := "“Commission” means the International Pacific Halibut" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773», "c", some 2⟩, rules := [{ kind := .definition, who := "“Fishery conservation zone”", what := "fishery conservation zone established by section 1811", refs := [⟨UsLaw.Usc.T16.«s1811», "", none⟩], quote := "“Fishery conservation zone” means the fishery" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773», "d", some 3⟩, rules := [{ kind := .definition, who := "“Convention waters” means", what := "maritime areas off US and Canadian west coast", quote := "“Convention waters” means the maritime areas" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773», "e", some 4⟩, rules := [{ kind := .definition, who := "“Halibut”", what := "Hippoglossus stenolepis inhabiting Convention waters", quote := "“Halibut” means fish of the species" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773», "f", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s773», "f/1", some 6⟩, rules := [{ kind := .definition, who := "“Fishing vessel”", what := "vessel catching, processing, or transporting fish loaded in waters", quote := "any vessel engaged in catching fish" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773», "f/2", some 7⟩, rules := [{ kind := .definition, who := "“Fishing vessel”", what := "vessel outfitted to engage in paragraph (1) activity", refs := [⟨UsLaw.Usc.T16.«s773», "f/1", some 6⟩], quote := "any vessel outfitted to engage in" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773», "f/3", some 8⟩, rules := [{ kind := .definition, who := "“Fishing vessel”", what := "vessel in normal support of described vessel", refs := [⟨UsLaw.Usc.T16.«s773», "f/1", some 6⟩, ⟨UsLaw.Usc.T16.«s773», "f/2", some 7⟩], quote := "any vessel in normal support of" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773», "g", some 9⟩, rules := [{ kind := .definition, who := "“Secretary”", what := "Secretary of Commerce", quote := "“Secretary” means the Secretary of Commerce" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s773a : Coverage :=
+  { sec := UsLaw.Usc.T16.«s773a»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s773a», "a", some 0⟩, rules := [{ kind := .establishment, who := "United States Commissioners", what := "three Commissioners appointed by President serving at pleasure without compensation", amt := "3", quote := "represented on the Commission by three" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773a», "a/1", some 1⟩, rules := [{ kind := .effect, who := "one Commissioner", what := "be an official of NOAA", quote := "one shall be an official of" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773a», "a/2", some 2⟩, rules := [{ kind := .effect, who := "two Commissioners", what := "be knowledgeable or experienced concerning Northern Pacific halibut fishery", quote := "two shall be knowledgeable or experienced" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773a», "a/3", some 3⟩, rules := [{ kind := .effect, who := "Commissioners", what := "not be considered Federal employees except for torts/injury compensation", refs := [⟨UsLaw.Usc.T5.«s8101», "", none⟩, ⟨UsLaw.Usc.T28.«s2671», "", none⟩], quote := "not be considered Federal employees except" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773a», "b", some 4⟩, rules := [{ kind := .power, who := "Secretary of State", what := "designate alternate Commissioners to Commission in consultation with Secretary", refs := [⟨UsLaw.Usc.T16.«s773», "g", some 9⟩], quote := "may designate from time to time alternate" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s773b : Coverage :=
+  { sec := UsLaw.Usc.T16.«s773b»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s773b», "", none⟩, rules := [{ kind := .power, who := "Secretary of State", what := "accept or reject Commission recommendations with concurrence of Secretary", refs := [⟨UsLaw.Usc.T16.«s773», "g", some 9⟩], quote := "may accept or reject, on behalf" }] }],
+    worded := [none] }
+
+noncomputable def c_s773c : Coverage :=
+  { sec := UsLaw.Usc.T16.«s773c»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s773c», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "carry out Convention and subchapter", refs := [⟨UsLaw.Usc.T16.«s773», "g", some 9⟩], quote := "shall have general responsibility to carry" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773c», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s773c», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "adopt regulations to carry out Convention and subchapter", refs := [⟨UsLaw.Usc.T16.«s773», "g", some 9⟩], quote := "adopt such regulations as may be necessary" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773c», "b/2", some 3⟩, rules := [{ kind := .permission, who := "Secretary", what := "cooperate with authorized Canadian officials with concurrence of Secretary", refs := [⟨UsLaw.Usc.T16.«s773», "g", some 9⟩], quote := "may, with the concurrence of the Secretary" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773c», "c", some 4⟩, rules := [{ kind := .power, who := "Regional Fishery Management Council", what := "develop regulations governing US portion of Convention waters", quote := "may develop regulations governing the United States" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s773d : Coverage :=
+  { sec := UsLaw.Usc.T16.«s773d»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s773d», "", none⟩, rules := [{ kind := .power, who := "any agency of the Federal Government", what := "cooperate with Commission and furnish reimbursable facilities and personnel", quote := "authorized upon request of the Commission" }] }],
+    worded := [none] }
+
+noncomputable def c_s773e : Coverage :=
+  { sec := UsLaw.Usc.T16.«s773e»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s773e», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s773e», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s773e», "1/A", some 1⟩, rules := [{ kind := .prohibition, who := "person subject to US jurisdiction", what := "violate Convention, subchapter, or regulation", quote := "to violate any provision of the Convention" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773e», "1/B", some 2⟩, rules := [{ kind := .prohibition, who := "person subject to US jurisdiction", what := "refuse to permit officer to board fishing vessel", quote := "to refuse to permit any enforcement officer" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773e», "1/C", some 3⟩, rules := [{ kind := .prohibition, who := "person subject to US jurisdiction", what := "forcibly assault, resist, or impede enforcement officer", refs := [⟨UsLaw.Usc.T16.«s773e», "1/B", some 2⟩], quote := "forcibly assault, resist, oppose, impede" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773e», "1/D", some 4⟩, rules := [{ kind := .prohibition, who := "person subject to US jurisdiction", what := "resist lawful arrest or detention for prohibited act", refs := [⟨UsLaw.Usc.T16.«s773e», "", none⟩], quote := "to resist a lawful arrest or detention" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773e», "1/E", some 5⟩, rules := [{ kind := .prohibition, who := "person subject to US jurisdiction", what := "ship, transport, sell, purchase, or possess unlawfully taken fish", quote := "ship, transport, offer for sale, sell" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773e», "1/F", some 6⟩, rules := [{ kind := .prohibition, who := "person subject to US jurisdiction", what := "interfere with, delay, or prevent apprehension of violator", refs := [⟨UsLaw.Usc.T16.«s773e», "", none⟩], quote := "interfere with, delay or prevent" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773e», "2", some 7⟩, rules := [{ kind := .prohibition, who := "foreign fishing vessel or owner or operator", what := "engage in halibut fishing in fishery conservation zone", exc := ["authorized by and conducted under Convention/subchapter"], refs := [⟨UsLaw.Usc.T16.«s773», "c", some 2⟩], quote := "engage in fishing for halibut in the" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s773f : Coverage :=
+  { sec := UsLaw.Usc.T16.«s773f»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s773f», "a", some 0⟩, rules := [{ kind := .penalty, who := "person committing prohibited act", what := "civil penalty assessed by Secretary", amt := "max $200000 per violation", refs := [⟨UsLaw.Usc.T16.«s773e», "", none⟩], quote := "shall be liable to the United States" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773f», "b", some 1⟩, rules := [{ kind := .right, who := "person assessed civil penalty", what := "obtain judicial review in appropriate US court within 30 days", when := "within 30 days of order", refs := [⟨UsLaw.Usc.T16.«s773f», "a", some 0⟩], quote := "may obtain review thereof in the appropriate" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773f», "c", some 2⟩, rules := [{ kind := .duty, who := "Attorney General of the United States", what := "recover unpaid assessed penalty in district court upon referral", refs := [⟨UsLaw.Usc.T16.«s773f», "a", some 0⟩], quote := "shall recover the amount assessed in any" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773f», "d", some 3⟩, rules := [{ kind := .power, who := "Secretary", what := "compromise, modify, or remit any civil penalty", quote := "may compromise, modify, or remit, with" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773f», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s773f», "e/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s773f», "e/1/A", some 6⟩, rules := [{ kind := .power, who := "Secretary", what := "take permit-related action if vessel used in prohibited act", refs := [⟨UsLaw.Usc.T16.«s773f», "e/2", some 9⟩, ⟨UsLaw.Usc.T16.«s773e», "", none⟩], quote := "a vessel has been used in the" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773f», "e/1/B", some 7⟩, rules := [{ kind := .power, who := "Secretary", what := "take permit-related action if permittee violated subchapter | [ref]", refs := [⟨UsLaw.Usc.T16.«s773f», "e/2", some 9⟩, ⟨UsLaw.Usc.T16.«s773e», "", none⟩], quote := "acted in violation of" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773f», "e/1/C", some 8⟩, rules := [{ kind := .power, who := "Secretary", what := "take permit-related action if penalty, fine, or settlement unpaid", refs := [⟨UsLaw.Usc.T16.«s773f», "e/2", some 9⟩], quote := "has not been paid and is overdue" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773f», "e/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s773f», "e/2/A", some 10⟩, rules := [{ kind := .power, who := "Secretary", what := "revoke permit issued with respect to vessel or person", refs := [⟨UsLaw.Usc.T16.«s773f», "e/1", some 5⟩], quote := "revoke any permit issued with respect to" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773f», "e/2/B", some 11⟩, rules := [{ kind := .power, who := "Secretary", what := "suspend permit for period considered appropriate", refs := [⟨UsLaw.Usc.T16.«s773f», "e/1", some 5⟩], quote := "suspend such permit for a period of" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773f», "e/2/C", some 12⟩, rules := [{ kind := .power, who := "Secretary", what := "deny permit", refs := [⟨UsLaw.Usc.T16.«s773f», "e/1", some 5⟩], quote := "deny such permit" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773f», "e/2/D", some 13⟩, rules := [{ kind := .power, who := "Secretary", what := "impose additional conditions and restrictions on permit", refs := [⟨UsLaw.Usc.T16.«s773f», "e/1", some 5⟩], quote := "impose additional conditions and restrictions on" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773f», "e/3", some 14⟩, rules := [{ kind := .duty, who := "Secretary", what := "take into account gravity, culpability, history, and justice", refs := [⟨UsLaw.Usc.T16.«s773f», "e", some 4⟩], quote := "Secretary shall take into account" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773f», "e/3/A", some 15⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider nature, circumstances, extent, and gravity of prohibited acts", when := "imposing sanction under subsection (e)", quote := "the nature, circumstances, extent, and gravity" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773f», "e/3/B", some 16⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider violator culpability, prior offenses, and justice requirements", when := "imposing sanction under subsection (e)", quote := "with respect to the violator, the degree" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773f», "e/4", some 17⟩, rules := [{ kind := .effect, who := "owner", what := "transfer of ownership shall not extinguish permit sanction", quote := "shall not extinguish any permit sanction that" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773f», "e/5", some 18⟩, rules := [{ kind := .duty, who := "Secretary", what := "reinstate suspended permit upon payment of overdue amounts plus interest", refs := [⟨UsLaw.Usc.T16.«s773f», "e/2/B", some 11⟩], quote := "Secretary shall reinstate the permit upon payment" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773f», "e/6", some 19⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "impose permit sanction without prior opportunity for hearing", refs := [⟨UsLaw.Usc.T16.«s773f», "e", some 4⟩], quote := "No sanction shall be imposed under this" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773f», "e/7", some 20⟩, rules := [{ kind := .definition, who := "“permit”", what := "license, certificate, approval, registration, quota share, or other permission", quote := "“permit” means any license, certificate, approval" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
+
+noncomputable def c_s773g : Coverage :=
+  { sec := UsLaw.Usc.T16.«s773g»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s773g», "a", some 0⟩, rules := [{ kind := .penalty, who := "person committing specified prohibited acts", what := "guilty of criminal offense", refs := [⟨UsLaw.Usc.T16.«s773e», "", none⟩], quote := "guilty of any offense if he commits" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773g», "b", some 1⟩, rules := [{ kind := .penalty, who := "offender", what := "fine or imprisonment or both", amt := "max $200000 or 6 months; max $400000 or 10 years", refs := [⟨UsLaw.Usc.T16.«s773g», "a", some 0⟩], quote := "punishable by a fine of not more" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773g», "c", some 2⟩, rules := [{ kind := .effect, who := "offense", what := "subject to Federal jurisdiction", refs := [⟨UsLaw.Usc.T16.«s773g», "a", some 0⟩], quote := "Federal jurisdiction over any offense described" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s773h : Coverage :=
+  { sec := UsLaw.Usc.T16.«s773h»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s773h», "a", some 0⟩, rules := [{ kind := .penalty, who := "vessel or fish involved in prohibited act", what := "subject to civil forfeiture to United States", refs := [⟨UsLaw.Usc.T16.«s773e», "", none⟩], quote := "shall be subject to forfeiture to the" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773h», "b", some 1⟩, rules := [{ kind := .power, who := "district court of the United States", what := "order forfeiture authorized under subsection (a) or subsection (d) action", refs := [⟨UsLaw.Usc.T16.«s773h», "a", some 0⟩, ⟨UsLaw.Usc.T16.«s773h», "d", some 7⟩], quote := "shall have jurisdiction, upon application by" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773h», "c", some 2⟩, rules := [{ kind := .power, who := "Attorney General", what := "seize forfeited property declared forfeited to the United States", refs := [⟨UsLaw.Usc.T16.«s773h», "a", some 0⟩, ⟨UsLaw.Usc.T16.«s773h», "c/1", some 3⟩, ⟨UsLaw.Usc.T16.«s773h», "c/2", some 4⟩, ⟨UsLaw.Usc.T16.«s773h», "c/3", some 5⟩, ⟨UsLaw.Usc.T16.«s773h», "c/4", some 6⟩], quote := "Attorney General may seize any property" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773h», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s773h», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s773h», "c/3", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s773h», "c/4", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s773h», "d", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s773h», "d/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s773h», "d/1/A", some 9⟩, rules := [{ kind := .power, who := "authorized officer", what := "stay execution of process upon receipt of satisfactory bond", refs := [⟨UsLaw.Usc.T16.«s773h», "b", some 1⟩], quote := "stay the execution of such process" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773h», "d/1/B", some 10⟩, rules := [{ kind := .power, who := "authorized officer", what := "discharge fish seized upon receipt of satisfactory bond", refs := [⟨UsLaw.Usc.T16.«s773h», "b", some 1⟩], quote := "discharge any fish seized pursuant to such" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773h», "d/2", some 11⟩, rules := [{ kind := .power, who := "Secretary", what := "dispose of seized fish pursuant to court order or regulations", quote := "disposed of pursuant to the order of" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773h», "e", some 12⟩, rules := [{ kind := .effect, who := "fish found on seized vessel", what := "rebuttably presumed taken or retained in violation", refs := [⟨UsLaw.Usc.T16.«s773e», "", none⟩], quote := "rebuttable presumption that all fish found on" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s773i : Coverage :=
+  { sec := UsLaw.Usc.T16.«s773i»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s773i», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Commerce and Secretary of department in which Coast Guard is operating", what := "enforce Convention, subchapter, and regulations", quote := "shall be enforced by the Secretary" },
+        { kind := .power, who := "Secretary of Commerce and Secretary of department in which Coast Guard is operating", what := "utilize personnel, services, equipment, and facilities of other agencies", quote := "utilize the personnel, services, equipment" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773i», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s773i», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s773i», "b/1/A", some 3⟩, rules := [{ kind := .power, who := "authorized officer", what := "arrest person with reasonable cause of prohibited act", refs := [⟨UsLaw.Usc.T16.«s773e», "", none⟩], quote := "arrest any person, if he has reasonable" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773i», "b/1/B", some 4⟩, rules := [{ kind := .power, who := "authorized officer", what := "board, and search or inspect, any fishing vessel", quote := "board, and search or inspect, any" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773i», "b/1/C", some 5⟩, rules := [{ kind := .power, who := "authorized officer", what := "enter, and search or inspect, shoreside facilities", when := "at reasonable times", quote := "enter, and search or inspect, shoreside" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773i», "b/1/D", some 6⟩, rules := [{ kind := .power, who := "authorized officer", what := "seize fishing vessel used in prohibited act", refs := [⟨UsLaw.Usc.T16.«s773e», "", none⟩], quote := "seize any fishing vessel (together with" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773i», "b/1/E", some 7⟩, rules := [{ kind := .power, who := "authorized officer", what := "seize fish taken or retained or proceeds thereof", refs := [⟨UsLaw.Usc.T16.«s773e», "", none⟩], quote := "seize any fish (wherever found) taken" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773i», "b/1/F", some 8⟩, rules := [{ kind := .power, who := "authorized officer", what := "seize other evidence related to prohibited act", refs := [⟨UsLaw.Usc.T16.«s773e», "", none⟩], quote := "seize any other evidence related to" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773i», "b/2", some 9⟩, rules := [{ kind := .power, who := "authorized officer", what := "execute warrant or other process issued by court", quote := "execute any warrant or other process" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773i», "b/3", some 10⟩, rules := [{ kind := .power, who := "authorized officer", what := "exercise any other lawful authority", quote := "exercise any other lawful authority" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773i», "c", some 11⟩, rules := [{ kind := .permission, who := "authorized officer", what := "issue citation to vessel owner or operator", cond := ["officer finds vessel operating in prohibited act"], refs := [⟨UsLaw.Usc.T16.«s773e», "", none⟩, ⟨UsLaw.Usc.T16.«s773i», "b", some 1⟩], quote := "issue a citation to the owner" },
+        { kind := .duty, who := "authorized officer", what := "note issuance of citation on permit", cond := ["permit has been issued for such vessel"], quote := "note the issuance of any citation" },
+        { kind := .duty, who := "Secretary of Commerce", what := "maintain record of all citations issued", quote := "maintain a record of all citations" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773i», "d", some 12⟩, rules := [{ kind := .effect, who := "United States district courts", what := "have exclusive jurisdiction over cases or controversies", quote := "have exclusive jurisdiction over any case" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773i», "d/1", some 13⟩, rules := [{ kind := .power, who := "United States district court", what := "enter restraining orders or prohibitions", quote := "enter restraining orders or prohibitions" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773i», "d/2", some 14⟩, rules := [{ kind := .power, who := "United States district court", what := "issue warrants, process in rem or other process", quote := "issue warrants, process in rem or" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773i», "d/3", some 15⟩, rules := [{ kind := .power, who := "United States district court", what := "prescribe and accept satisfactory bonds or other security", quote := "prescribe and accept satisfactory bonds or" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773i», "d/4", some 16⟩, rules := [{ kind := .power, who := "United States district court", what := "take other actions in interest of justice", quote := "take such other actions as are" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773i», "e", some 17⟩, rules := [{ kind := .permission, who := "officers or employees of United States", what := "be directed to attend as witness and produce records", when := "requested by appropriate authorities of Canada", quote := "directed to attend as a witness" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773i», "f", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s773i», "f/1", some 19⟩, rules := [{ kind := .power, who := "Secretary of Commerce", what := "conduct or cause to be conducted law enforcement investigations", quote := "conduct or cause to be conducted" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773i», "f/2", some 20⟩, rules := [{ kind := .power, who := "Secretary of Commerce or designated officer", what := "administer oaths, subpena witnesses, take evidence, require documents", quote := "empowered to administer oaths and affirmations" },
+        { kind := .power, who := "Secretary of Commerce", what := "require witness attendance and document production from anywhere in US", quote := "required from any place in the" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773i», "f/3", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s773i», "f/3/A", some 22⟩, rules := [{ kind := .procedure, who := "authorized server", what := "serve process by delivery to individual, partner, officer, or agent", quote := "by delivering a copy thereof to" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773i», "f/3/B", some 23⟩, rules := [{ kind := .procedure, who := "authorized server", what := "serve process by leaving copy at residence or principal office", quote := "by leaving a copy thereof at" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773i», "f/3/C", some 24⟩, rules := [{ kind := .procedure, who := "authorized server", what := "serve process by mailing registered or certified mail", quote := "by mailing a copy thereof by" },
+        { kind := .effect, who := "verified return or returned post office receipt", what := "constitute proof of service", quote := "shall be proof of same" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
+
+noncomputable def c_s773j : Coverage :=
+  { sec := UsLaw.Usc.T16.«s773j»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s773j», "", none⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize necessary sums for Convention and subchapter", when := "fiscal year 1983 and beyond", quote := "authorized to be appropriated for fiscal" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773j», "a", some 0⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize necessary travel expenses of Commissioners", quote := "necessary travel expenses of the United" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s773j», "b", some 1⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize US share of joint Commission expenses", quote := "the United States share of the" },
+        { kind := .exemption, who := "Commissioners", what := "are not subject to 22 USC 262b regarding joint commitments", refs := [⟨UsLaw.Usc.T22.«s262b», "", none⟩], quote := "not, with respect to commitments concerning" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s773k : Coverage :=
+  { sec := UsLaw.Usc.T16.«s773k»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s773k», "", none⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize sums for Secretary of State to provide Commission facilities", when := "fiscal year 1983 and beyond", quote := "authorized to be appropriated such sums" },
+        { kind := .duty, who := "Secretary of State", what := "locate facilities on or near University of Washington campus", scope := "State of Washington", quote := "located on or near the campus" }] }],
+    worded := [none] }
+
+noncomputable def c_s777 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s777»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s777», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of the Interior", what := "cooperate with States through fish and game departments", quote := "authorized and directed to cooperate with" },
+        { kind := .prohibition, who := "any person", what := "expend apportioned money in State", exc := ["legislature assented and passed conservation laws prohibiting fee diversion"], quote := "No money apportioned under this chapter" },
+        { kind := .effect, who := "governor of State", what := "assent suffices until adjournment of first regular legislative session", quote := "assent of the governor of the" },
+        { kind := .duty, who := "Secretary of the Interior and State fish and game department", what := "agree upon fish restoration and management projects", quote := "agree upon the fish restoration and" },
+        { kind := .duty, who := "State", what := "conform all projects to standards fixed by Secretary", quote := "all projects shall conform to the" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777», "b/1", some 2⟩, rules := [{ kind := .duty, who := "each coastal State", what := "equitably allocate apportioned amounts between marine and freshwater projects", exc := ["paragraph (2) applies"], refs := [⟨UsLaw.Usc.T16.«s777», "b/2", some 3⟩], quote := "equitably allocate amounts apportioned to such" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777», "b/2/A", some 4⟩, rules := [{ kind := .duty, who := "coastal State", what := "allocate to freshwater projects not less than FY 1988 amount", exc := ["subparagraph (B) applies"], refs := [⟨UsLaw.Usc.T16.«s777», "b/2/B", some 5⟩], quote := "shall not be less than the" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777», "b/2/B", some 5⟩, rules := [{ kind := .exemption, who := "coastal State", what := "subparagraph (A) does not apply", cond := ["apportionment is less than FY 1988 apportionment"], refs := [⟨UsLaw.Usc.T16.«s777», "b/2/A", some 4⟩], quote := "Subparagraph (A) shall not apply" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777», "b/3", some 6⟩, rules := [{ kind := .definition, who := "coastal State", what := "enumerated coastal States, Puerto Rico, Virgin Islands, Guam, Samoa, CNMI", quote := "term “coastal State” means any" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s777a : Coverage :=
+  { sec := UsLaw.Usc.T16.«s777a»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s777a», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777a», "1", some 0⟩, rules := [{ kind := .definition, who := "fish restoration and management projects", what := "projects designed for restoration and management of sport or recreation fish", quote := "term “fish restoration and management projects”" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777a», "1/A", some 1⟩, rules := [{ kind := .definition, who := "fish restoration and management projects", what := "includes research into problems of fish management and culture", quote := "research into problems of fish management" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777a», "1/B", some 2⟩, rules := [{ kind := .definition, who := "fish restoration and management projects", what := "includes acquisition of facts necessary to guide fishing regulation", quote := "acquisition of such facts as are" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777a», "1/C", some 3⟩, rules := [{ kind := .definition, who := "fish restoration and management projects", what := "includes formulation and adoption of plans for restocking waters", quote := "formulation and adoption of plans of" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777a», "1/D", some 4⟩, rules := [{ kind := .definition, who := "fish restoration and management projects", what := "includes selection, restoration, improvement of hatching, feeding, breeding places", quote := "selection, restoration, rehabilitation, and improvement" },
+        { kind := .definition, who := "State fish and game department", what := "State department, division, commission, or officials exercising fish and game functions", quote := "term “State fish and game department”" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777a», "2", some 5⟩, rules := [{ kind := .definition, who := "outreach and communications program", what := "program to improve communications regarding angling and boating opportunities and conservation", quote := "term “outreach and communications program” means" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777a», "3", some 6⟩, rules := [{ kind := .definition, who := "aquatic resource education program", what := "program designed to enhance public understanding of aquatic resources and sportfishing", quote := "term “aquatic resource education program” means" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s777b : Coverage :=
+  { sec := UsLaw.Usc.T16.«s777b»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s777b», "", none⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize appropriation of credited Trust Fund amounts", refs := [⟨UsLaw.Usc.T26.«s9504», "", none⟩], quote := "authorized to be appropriated from the" },
+        { kind := .effect, who := "credited amounts", what := "treated as equal to described revenues for 1951 Act", quote := "treated as the amounts that are" },
+        { kind := .effect, who := "annual appropriation", what := "continue available during succeeding fiscal years", quote := "continue available during succeeding fiscal years" },
+        { kind := .appropriation, who := "Congress", what := "make unexpended apportioned funds available through succeeding fiscal year", quote := "authorized to be made available for" },
+        { kind := .power, who := "Secretary of the Interior", what := "make expired unexpended apportioned funds available to supplement state apportionments", refs := [⟨UsLaw.Usc.T16.«s777c», "", none⟩], quote := "made available for expenditure by the" }] }],
+    worded := [none] }
+
+noncomputable def c_s777c : Coverage :=
+  { sec := UsLaw.Usc.T16.«s777c»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s777c», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777c», "a/1", some 1⟩, rules := [{ kind := .effect, who := "annual appropriation balance", what := "18.673 percent distributed to Secretary of Interior for coastal wetlands", when := "through fiscal year 2026", amt := "18.673%", refs := [⟨UsLaw.Usc.T16.«s777b», "", none⟩, ⟨UsLaw.Usc.T16.«s777c», "b", some 7⟩, ⟨UsLaw.Usc.T16.«s777m», "", none⟩, ⟨UsLaw.Usc.T16.«s3951», "", none⟩], quote := "An amount equal to 18.673" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777c», "a/2", some 2⟩, rules := [{ kind := .effect, who := "annual appropriation balance", what := "17.315 percent distributed for State recreational boating safety programs", when := "through fiscal year 2026", amt := "17.315%", refs := [⟨UsLaw.Usc.T16.«s777b», "", none⟩, ⟨UsLaw.Usc.T16.«s777c», "b", some 7⟩, ⟨UsLaw.Usc.T16.«s777m», "", none⟩, ⟨UsLaw.Usc.T46.«s13104», "", none⟩], quote := "An amount equal to 17.315" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777c», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777c», "a/3/A", some 4⟩, rules := [{ kind := .effect, who := "annual appropriation balance", what := "4 percent distributed for qualified boating infrastructure projects", when := "through fiscal year 2026", amt := "4%", refs := [⟨UsLaw.Usc.T16.«s777b», "", none⟩, ⟨UsLaw.Usc.T16.«s777c», "b", some 7⟩, ⟨UsLaw.Usc.T16.«s777m», "", none⟩, ⟨UsLaw.Usc.T33.«s1322», "", none⟩, ⟨UsLaw.Usc.T16.«s777g–1», "", none⟩], quote := "An amount equal to 4 percent" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777c», "a/3/B", some 5⟩, rules := [{ kind := .effect, who := "funds under subparagraph (A)", what := "not more than 75 percent available for projects under either section", amt := "75%", refs := [⟨UsLaw.Usc.T16.«s777c», "a/3/A", some 4⟩], quote := "Not more than 75 percent of" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777c», "a/4", some 6⟩, rules := [{ kind := .effect, who := "annual appropriation balance", what := "2.0 percent distributed to National Outreach and Communications Program", when := "through fiscal year 2026", amt := "2.0%", refs := [⟨UsLaw.Usc.T16.«s777b», "", none⟩, ⟨UsLaw.Usc.T16.«s777c», "b", some 7⟩, ⟨UsLaw.Usc.T16.«s777m», "", none⟩, ⟨UsLaw.Usc.T16.«s777g–1», "", none⟩], quote := "An amount equal to 2.0 percent" },
+        { kind := .effect, who := "National Outreach and Communications funds", what := "remain available for 3 fiscal years", quote := "remain available for 3 fiscal years" },
+        { kind := .power, who := "Secretary of the Interior", what := "expend unobligated outreach funds under subsection (c)", when := "after 3 fiscal years", refs := [⟨UsLaw.Usc.T16.«s777c», "c", some 31⟩], quote := "unobligated by the Secretary for that" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777c», "b", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777c», "b/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777c», "b/1/A", some 9⟩, rules := [{ kind := .permission, who := "Secretary of the Interior", what := "use no more than subparagraph (B) amount for administration", when := "through fiscal year 2026", refs := [⟨UsLaw.Usc.T16.«s777b», "", none⟩, ⟨UsLaw.Usc.T16.«s777c», "b/1/B", some 10⟩, ⟨UsLaw.Usc.T16.«s777m», "", none⟩], quote := "may use no more than the" },
+        { kind := .prohibition, who := "Secretary of the Interior", what := "include administrative set-aside in annual appropriation distributed under subsection (a)", refs := [⟨UsLaw.Usc.T16.«s777c», "a", some 0⟩, ⟨UsLaw.Usc.T16.«s777c», "b/1/B", some 10⟩], quote := "may not be included in the" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777c», "b/1/B", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777c», "b/1/B/i", some 11⟩, rules := [{ kind := .effect, who := "available administrative amount", what := "$12,786,434 multiplied by CPI-U change relative to preceding fiscal year", when := "fiscal year including November 15, 2021", amt := "$12,786,434", quote := "product obtained by multiplying" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777c», "b/1/B/i/I", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777c», "b/1/B/i/II", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777c», "b/1/B/ii", some 14⟩, rules := [{ kind := .effect, who := "available administrative amount", what := "prior year available amount plus prior amount multiplied by CPI-U change", when := "each fiscal year after FY 2022", quote := "for each fiscal year thereafter, the" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777c», "b/1/B/ii/I", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777c», "b/1/B/ii/II", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777c», "b/1/B/ii/II/aa", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777c», "b/1/B/ii/II/bb", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777c», "b/2", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777c», "b/2/A", some 20⟩, rules := [{ kind := .permission, who := "Secretary of department in which Coast Guard is operating", what := "use no more than subparagraph (B) amount for administration", when := "fiscal years 2022 through 2026", refs := [⟨UsLaw.Usc.T16.«s777b», "", none⟩, ⟨UsLaw.Usc.T16.«s777c», "b/2/B", some 21⟩, ⟨UsLaw.Usc.T46.«s13110», "", none⟩], quote := "may use no more than the" },
+        { kind := .prohibition, who := "Secretary of department in which Coast Guard is operating", what := "include Coast Guard administration set-aside in subsection (a) distribution", refs := [⟨UsLaw.Usc.T16.«s777c», "a", some 0⟩, ⟨UsLaw.Usc.T16.«s777c», "b/2/B", some 21⟩], quote := "may not be included in the" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777c», "b/2/B", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777c», "b/2/B/i", some 22⟩, rules := [{ kind := .effect, who := "available Coast Guard administrative amount", what := "$12,786,434", when := "fiscal year 2022", amt := "$12,786,434", quote := "for fiscal year 2022, $12,786,434" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777c», "b/2/B/ii", some 23⟩, rules := [{ kind := .effect, who := "available Coast Guard administrative amount", what := "prior year amount plus prior amount multiplied by CPI-U change", when := "fiscal year 2023 and thereafter", quote := "for fiscal year 2023 and each" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777c», "b/2/B/ii/I", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777c», "b/2/B/ii/II", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777c», "b/2/B/ii/II/aa", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777c», "b/2/B/ii/II/bb", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777c», "b/3", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777c», "b/3/A", some 29⟩, rules := [{ kind := .effect, who := "available amount under paragraph (1)", what := "remain available for obligation until end of subsequent fiscal year", refs := [⟨UsLaw.Usc.T16.«s777c», "b/1", some 8⟩], quote := "remain available for obligation for use" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777c», "b/3/B", some 30⟩, rules := [{ kind := .duty, who := "Secretary of the Interior", what := "apportion unobligated administrative amounts among States under subsection (c)", when := "not later than 60 days after FY end", refs := [⟨UsLaw.Usc.T16.«s777c», "b/1", some 8⟩, ⟨UsLaw.Usc.T16.«s777c», "c", some 31⟩], quote := "apportion among the States any of" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777c», "c", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777c», "c/1", some 32⟩, rules := [{ kind := .duty, who := "Secretary of the Interior", what := "apportion 58.012 percent of balance among States by area and licenses", amt := "58.012%", refs := [⟨UsLaw.Usc.T16.«s777c», "b", some 7⟩, ⟨UsLaw.Usc.T16.«s777m», "", none⟩], quote := "apportion 58.012 percent of the" },
+        { kind := .duty, who := "Secretary of the Interior", what := "adjust apportionments so States receive between 1 and 5 percent", amt := "1% to 5%", quote := "no State shall receive less than" },
+        { kind := .permission, who := "Secretary of the Interior", what := "allocate up to $4,500 to State with small apportionment", cond := ["State sets aside or appropriates $1,500"], amt := "$4,500", quote := "allocate not more than $4,500" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777c», "c/2", some 33⟩, rules := [{ kind := .duty, who := "Secretary of the Interior", what := "deduct amounts used for grants under 16 USC 777m-1", refs := [⟨UsLaw.Usc.T16.«s777c», "c/1", some 32⟩], quote := "deduct from the amount to be" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777c», "d", some 34⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize unallocated sums available for expenditure through succeeding fiscal year", quote := "authorized to be made available for" },
+        { kind := .definition, who := "fiscal year", what := "period of twelve consecutive months from October 1 through September 30", quote := "term fiscal year as used in" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777c», "e", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777c», "e/1", some 36⟩, rules := [{ kind := .duty, who := "Secretary of the Interior", what := "use only funds authorized under subsection (a) for administrative expenses", refs := [⟨UsLaw.Usc.T16.«s777b», "", none⟩, ⟨UsLaw.Usc.T16.«s777c», "a/1", some 1⟩, ⟨UsLaw.Usc.T16.«s777c», "a/3", some 3⟩, ⟨UsLaw.Usc.T16.«s777c», "a/4", some 6⟩], quote := "use only funds authorized for use" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777c», "e/2", some 37⟩, rules := [{ kind := .permission, who := "Secretary of the Interior", what := "use not more than $1,300,000 for paragraph (1) expenses", amt := "$1,300,000", refs := [⟨UsLaw.Usc.T16.«s777c», "e/1", some 36⟩], quote := "use not more than $1,300,000" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777c», "f", some 38⟩, rules := [{ kind := .duty, who := "Secretary of the Interior", what := "transfer unobligated 3-year boating and outreach funds to Coast Guard", when := "after 3 fiscal years", refs := [⟨UsLaw.Usc.T16.«s777c», "a/3", some 3⟩, ⟨UsLaw.Usc.T16.«s777c», "a/4", some 6⟩, ⟨UsLaw.Usc.T46.«s13104», "", none⟩], quote := "shall be transferred to the Secretary" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38] }
+
+noncomputable def c_s777d : Coverage :=
+  { sec := UsLaw.Usc.T16.«s777d»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s777d», "", none⟩, rules := [{ kind := .duty, who := "Secretary of the Interior", what := "certify estimated deductions and apportionments to Treasury and State departments", when := "time deduction or apportionment is made", quote := "certify, at the time at which" }] }],
+    worded := [none] }
+
+noncomputable def c_s777e : Coverage :=
+  { sec := UsLaw.Usc.T16.«s777e»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s777e», "a", some 0⟩, rules := [{ kind := .procedure, who := "State", what := "submit fish restoration programs or projects in either specified way", quote := "submit programs or projects for fish" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777e», "a/1", some 1⟩, rules := [{ kind := .duty, who := "State", what := "submit comprehensive fish and wildlife resource management plan", refs := [⟨UsLaw.Usc.T16.«s777e», "a/1", some 1⟩], quote := "The State shall prepare and submit" },
+        { kind := .power, who := "Secretary of the Interior", what := "finance up to 75 percent of plan segment implementation costs", cond := ["Secretary approves plans and annual agreement"], amt := "up to 75%", refs := [⟨UsLaw.Usc.T16.«s777e», "a/1", some 1⟩], quote := "he may finance up to 75" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777e», "a/2", some 2⟩, rules := [{ kind := .permission, who := "State", what := "submit detailed statements of fish restoration project", refs := [⟨UsLaw.Usc.T16.«s777e», "a/2", some 2⟩], quote := "A State may elect to avail" },
+        { kind := .duty, who := "State fish and game department", what := "furnish surveys, plans, specifications, and estimates", cond := ["Secretary finds project meets standards and approves"], refs := [⟨UsLaw.Usc.T16.«s777e», "a/2", some 2⟩], quote := "the State fish and game department shall furnish" },
+        { kind := .duty, who := "Secretary of the Interior", what := "set aside US share not exceeding 75 percent of cost", cond := ["Secretary approves plans, specifications, and estimates"], amt := "not exceeding 75%", refs := [⟨UsLaw.Usc.T16.«s777e», "a/2", some 2⟩], quote := "immediately set aside so much of said" },
+        { kind := .duty, who := "Secretary of the Interior", what := "approve only comprehensive plans or projects substantial in character", refs := [⟨UsLaw.Usc.T16.«s777e», "a/2", some 2⟩], quote := "The Secretary of the Interior shall approve" },
+        { kind := .duty, who := "State", what := "replace funds applied otherwise before further apportionment participation", refs := [⟨UsLaw.Usc.T16.«s777e», "a/2", some 2⟩], quote := "they shall be replaced by the State" },
+        { kind := .prohibition, who := "Secretary of the Interior", what := "pay apportioned money until participation agreement approved", refs := [⟨UsLaw.Usc.T16.«s777e», "a/2", some 2⟩], quote := "No payment of any money apportioned under" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777e», "b", some 3⟩, rules := [{ kind := .definition, who := "project", what := "fishery program, all other definitions notwithstanding", cond := ["State elects comprehensive plan under a(1)"], refs := [⟨UsLaw.Usc.T16.«s777e», "a/1", some 1⟩], quote := "the term “project” may be defined" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777e», "c", some 4⟩, rules := [{ kind := .prohibition, who := "State", what := "charge central service administrative costs exceeding 3 percent", amt := "3%", refs := [⟨UsLaw.Usc.T16.«s777e», "c", some 4⟩], quote := "shall not exceed in any one fiscal" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777e», "d", some 5⟩, rules := [{ kind := .power, who := "Secretary of the Interior", what := "agree to finance initial and remaining acquisition and construction costs", amt := "up to 75%", refs := [⟨UsLaw.Usc.T16.«s777e», "d", some 5⟩], quote := "may enter into agreements to finance up" },
+        { kind := .effect, who := "United States", what := "liability in agreement is contingent upon continued fund availability", refs := [⟨UsLaw.Usc.T16.«s777e», "d", some 5⟩], quote := "liability of the United States in any" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s777e_1 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s777e–1»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s777e–1», "a", some 0⟩, rules := [{ kind := .effect, who := "this section", what := "cited as New England Fishery Resources Restoration Act of 1990", refs := [⟨UsLaw.Usc.T16.«s777e–1», "a", some 0⟩], quote := "This section may be cited as" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777e–1», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777e–1», "b/1", some 2⟩, rules := [{ kind := .purpose, who := "Congress", what := "ensure timely and effective implementation of restoration plans and programs", refs := [⟨UsLaw.Usc.T16.«s777e–1», "b/1", some 2⟩], quote := "ensure timely and effective implementation of" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777e–1», "b/2", some 3⟩, rules := [{ kind := .purpose, who := "Congress", what := "complete study of fish passage impediments on small streams and rivers", refs := [⟨UsLaw.Usc.T16.«s777e–1», "b/2", some 3⟩], quote := "complete a study of fish passage" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777e–1», "b/3", some 4⟩, rules := [{ kind := .purpose, who := "Congress", what := "develop inventory of important fish and wildlife habitat", refs := [⟨UsLaw.Usc.T16.«s777e–1», "b/3", some 4⟩], quote := "develop an inventory of important fish" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777e–1», "c", some 5⟩, rules := [{ kind := .duty, who := "Director of the United States Fish and Wildlife Service", what := "establish and implement programs restoring significant interjurisdictional fishery resources", refs := [⟨UsLaw.Usc.T16.«s777e–1», "c", some 5⟩], quote := "shall formulate, establish and implement programs" },
+        { kind := .duty, who := "Director of the United States Fish and Wildlife Service", what := "prepare and submit annual report to congressional committees", refs := [⟨UsLaw.Usc.T16.«s777e–1», "c", some 5⟩], quote := "shall prepare and submit to the" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777e–1», "d", some 6⟩, rules := [{ kind := .duty, who := "Director of the United States Fish and Wildlife Service", what := "conduct study of fish passage impediments from unlicensed dams", refs := [⟨UsLaw.Usc.T16.«s777e–1», "d", some 6⟩], quote := "The Director shall conduct a study" },
+        { kind := .duty, who := "Director of the United States Fish and Wildlife Service", what := "provide public notice of fish passage study", refs := [⟨UsLaw.Usc.T16.«s777e–1», "d", some 6⟩], quote := "provide notice to the public of" },
+        { kind := .duty, who := "Director of the United States Fish and Wildlife Service", what := "submit fish passage study report to congressional committees", when := "within 3 years of November 16, 1990", refs := [⟨UsLaw.Usc.T16.«s777e–1», "d", some 6⟩], quote := "Within three years of November 16," }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777e–1», "d/1", some 7⟩, rules := [{ kind := .duty, who := "Director of the United States Fish and Wildlife Service", what := "identify unlicensed dams and human-caused obstructions needing fish passage", refs := [⟨UsLaw.Usc.T16.«s777e–1», "d", some 6⟩], quote := "all dams not licensed by the" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777e–1», "d/2", some 8⟩, rules := [{ kind := .duty, who := "Director of the United States Fish and Wildlife Service", what := "propose nature, size, and cost of fish passage facilities", refs := [⟨UsLaw.Usc.T16.«s777e–1», "d/1", some 7⟩], quote := "the proposed nature and size and" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777e–1», "e", some 9⟩, rules := [{ kind := .duty, who := "Director of the United States Fish and Wildlife Service", what := "inventory natural values and habitat in New England river basins", refs := [⟨UsLaw.Usc.T16.«s777e–1», "e", some 9⟩], quote := "The Director shall inventory the natural" },
+        { kind := .duty, who := "Director of the United States Fish and Wildlife Service", what := "identify public or private measures for protection or access", refs := [⟨UsLaw.Usc.T16.«s777e–1», "e", some 9⟩], quote := "identify appropriate public or private measures" },
+        { kind := .duty, who := "Director of the United States Fish and Wildlife Service", what := "submit inventory report to congressional committees", when := "within 2 years of November 16, 1990", refs := [⟨UsLaw.Usc.T16.«s777e–1», "e", some 9⟩], quote := "Within two years of November 16," }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777e–1», "f", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777e–1», "f/1", some 11⟩, rules := [{ kind := .appropriation, who := "Director of the United States Fish and Wildlife Service", what := "implement fishery resource restoration plans and programs", when := "fiscal years 1991 through 1995", amt := "$5,000,000 per year", refs := [⟨UsLaw.Usc.T16.«s777e–1», "c", some 5⟩], quote := "$5,000,000 per year for fiscal" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777e–1», "f/2", some 12⟩, rules := [{ kind := .appropriation, who := "Director of the United States Fish and Wildlife Service", what := "conduct fish passage study under subsection (d)", when := "fiscal years 1991 through 1993", amt := "$500,000 per year", refs := [⟨UsLaw.Usc.T16.«s777e–1», "d", some 6⟩], quote := "$500,000 per year for fiscal" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777e–1», "f/3", some 13⟩, rules := [{ kind := .appropriation, who := "Director of the United States Fish and Wildlife Service", what := "conduct inventory and assessment required under subsection (e)", amt := "$500,000", refs := [⟨UsLaw.Usc.T16.«s777e–1», "e", some 9⟩], quote := "$500,000 to conduct the inventory and" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s777f : Coverage :=
+  { sec := UsLaw.Usc.T16.«s777f»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s777f», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of the Interior", what := "pay amount set aside to State upon project completion or conduct", refs := [⟨UsLaw.Usc.T16.«s777f», "a", some 0⟩], quote := "he shall cause to be paid" },
+        { kind := .permission, who := "Secretary of the Interior", what := "make progress payments not exceeding US pro rata share", refs := [⟨UsLaw.Usc.T16.«s777f», "a", some 0⟩], quote := "may, in his discretion, from time" },
+        { kind := .power, who := "Secretary of the Interior", what := "advance funds to State under comprehensive fish and wildlife plan", refs := [⟨UsLaw.Usc.T16.«s777e», "a/1", some 1⟩], quote := "advance funds to the State for" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777f», "b", some 1⟩, rules := [{ kind := .procedure, who := "State", what := "perform construction work under supervision of fish and game department", refs := [⟨UsLaw.Usc.T16.«s777f», "b", some 1⟩], quote := "Any construction work and labor in" },
+        { kind := .power, who := "Secretary of the Interior", what := "jointly determine times and amounts of payments with State department", refs := [⟨UsLaw.Usc.T16.«s777f», "b", some 1⟩], quote := "may jointly determine at what times" },
+        { kind := .procedure, who := "State fish and game department", what := "receive payments to designated official or depository authorized by State", refs := [⟨UsLaw.Usc.T16.«s777f», "b", some 1⟩], quote := "Such payments shall be made against" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s777g : Coverage :=
+  { sec := UsLaw.Usc.T16.«s777g»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s777g», "a", some 0⟩, rules := [{ kind := .duty, who := "State", what := "maintain fish-restoration and management projects under respective laws", refs := [⟨UsLaw.Usc.T16.«s777g», "a", some 0⟩], quote := "shall be the duty of the" },
+        { kind := .effect, who := "project", what := "maintenance of prior completed projects may be considered projects", when := "beginning July 1, 1953", refs := [⟨UsLaw.Usc.T16.«s777g», "a", some 0⟩], quote := "maintenance of projects heretofore completed under" },
+        { kind := .effect, who := "State", what := "title to acquired property and improvements vests in State", refs := [⟨UsLaw.Usc.T16.«s777g», "a", some 0⟩], quote := "shall be vested in such State" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777g», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777g», "b/1", some 2⟩, rules := [{ kind := .duty, who := "State", what := "allocate 15 percent of apportioned funds for recreational boating access", amt := "15%", refs := [⟨UsLaw.Usc.T16.«s777c», "", none⟩], quote := "Each State shall allocate 15 percent" },
+        { kind := .permission, who := "State", what := "allocate more or less than 15 percent averaging 15% over 5 years", amt := "15% regional 5-year average", scope := "within FWS Administrative Region", refs := [⟨UsLaw.Usc.T16.«s777g», "b/1", some 2⟩], quote := "may allocate more or less than" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777g», "b/2", some 3⟩, rules := [{ kind := .appropriation, who := "State", what := "unexpended allocated funds available for boating access for four fiscal years", when := "succeeding four fiscal years", refs := [⟨UsLaw.Usc.T16.«s777g», "b/1", some 2⟩], quote := "authorized to be made available for" },
+        { kind := .appropriation, who := "Secretary of the Interior", what := "unexpended funds after period supplement 58.012 percent balance apportionment", refs := [⟨UsLaw.Usc.T16.«s777c», "", none⟩], quote := "authorized to be made available for expenditure" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777g», "c", some 4⟩, rules := [{ kind := .permission, who := "State", what := "use up to 15 percent of funds for aquatic resource education", amt := "up to 15%", refs := [⟨UsLaw.Usc.T16.«s777c», "", none⟩], quote := "Each State may use not to" },
+        { kind := .prohibition, who := "State", what := "derive non-Federal share from other Federal grant programs", refs := [⟨UsLaw.Usc.T16.«s777g», "c", some 4⟩], quote := "may not be derived from other" },
+        { kind := .duty, who := "Secretary of the Interior", what := "issue regulations regarding criteria for programs", when := "within 120 days after effective date", refs := [⟨UsLaw.Usc.T16.«s777g», "c", some 4⟩], quote := "The Secretary shall issue not later" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777g», "d", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777g», "d/1", some 6⟩, rules := [{ kind := .duty, who := "Secretary of the Interior", what := "develop and implement national plan for outreach and communications", when := "within 1 year after June 9, 1998", refs := [⟨UsLaw.Usc.T16.«s777g», "d/1", some 6⟩], quote := "within 1 year after June 9," }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777g», "d/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777g», "d/2/A", some 8⟩, rules := [{ kind := .duty, who := "national plan", what := "provide guidance for outreach and communications programs", refs := [⟨UsLaw.Usc.T16.«s777g», "d/1", some 6⟩], quote := "guidance, including guidance on the" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777g», "d/2/B", some 9⟩, rules := [{ kind := .duty, who := "national plan", what := "provide for establishment of a national program", refs := [⟨UsLaw.Usc.T16.«s777g», "d/1", some 6⟩], quote := "for the establishment of a national" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777g», "d/3", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777g», "d/3/A", some 11⟩, rules := [{ kind := .power, who := "Secretary of the Interior", what := "make outreach and communications grants to States or private entities", refs := [⟨UsLaw.Usc.T16.«s777c», "b", some 7⟩], quote := "to make grants to any State" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777g», "d/3/B", some 12⟩, rules := [{ kind := .power, who := "Secretary of the Interior", what := "fund contracts with States or private entities for outreach programs", refs := [⟨UsLaw.Usc.T16.«s777c», "b", some 7⟩], quote := "to fund contracts with States or" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777g», "d/4", some 13⟩, rules := [{ kind := .duty, who := "Secretary of the Interior", what := "review national plan not less frequently than once every 3 years", when := "at least once every 3 years", refs := [⟨UsLaw.Usc.T16.«s777g», "d/1", some 6⟩], quote := "not less frequently than once every" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777g», "e", some 14⟩, rules := [{ kind := .duty, who := "State", what := "develop outreach and communications plan and submit to Secretary", when := "within 12 months after national plan completion", refs := [⟨UsLaw.Usc.T16.«s777g», "d/1", some 6⟩], quote := "Within 12 months after the completion" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777g», "e/1", some 15⟩, rules := [{ kind := .duty, who := "State", what := "review national plan developed under subsection (d)", refs := [⟨UsLaw.Usc.T16.«s777g», "d", some 5⟩], quote := "review the national plan developed under" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777g», "e/2", some 16⟩, rules := [{ kind := .duty, who := "State", what := "consult with anglers, boaters, industries, and public", refs := [⟨UsLaw.Usc.T16.«s777g», "e", some 14⟩], quote := "consult with anglers, boaters, the" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777g», "e/3", some 17⟩, rules := [{ kind := .duty, who := "State", what := "establish priorities for proposed State outreach and communications program", refs := [⟨UsLaw.Usc.T16.«s777g», "e", some 14⟩], quote := "establish priorities for the State outreach" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777g», "f", some 18⟩, rules := [{ kind := .permission, who := "State", what := "use apportioned amounts for up to 75 percent of pumpout facility costs", amt := "up to 75%", refs := [⟨UsLaw.Usc.T16.«s777c», "", none⟩], quote := "Amounts apportioned to States under" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777g», "g", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777g», "g/1", some 20⟩, rules := [{ kind := .duty, who := "Secretary of the Interior", what := "adopt national framework for public boat access needs assessment", when := "within 6 months after June 9, 1998", refs := [⟨UsLaw.Usc.T16.«s777g», "g/1", some 20⟩], quote := "Within 6 months after June 9," }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777g», "g/2", some 21⟩, rules := [{ kind := .duty, who := "State", what := "report boat access needs survey findings to Secretary", cond := ["State agrees to conduct survey"], when := "within 18 months after June 9, 1998", refs := [⟨UsLaw.Usc.T16.«s777g», "g/1", some 20⟩], quote := "Within 18 months after June 9," }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777g», "g/3", some 22⟩, rules := [{ kind := .exemption, who := "State", what := "exempt from reporting requirement", cond := ["Secretary certifies State has adequate boat access plan"], when := "within 18 months after June 9, 1998", refs := [⟨UsLaw.Usc.T16.«s777g», "g/2", some 21⟩], quote := "Paragraph (2) does not apply" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777g», "g/4", some 23⟩, rules := [{ kind := .power, who := "State", what := "fund assessment costs from motorboat access funds under subsection (b)(1)", refs := [⟨UsLaw.Usc.T16.«s777g», "b/1", some 2⟩, ⟨UsLaw.Usc.T16.«s777g», "g/2", some 21⟩], quote := "may fund the costs of conducting" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
+
+noncomputable def c_s777g_1 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s777g–1»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s777g–1», "a", some 0⟩, rules := [{ kind := .purpose, who := "Congress", what := "provide funds to States for transient nontrailerable recreational vessel facilities", refs := [⟨UsLaw.Usc.T16.«s777g–1», "a", some 0⟩], quote := "The purpose of this section is" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777g–1», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777g–1», "c", some 2⟩, rules := [{ kind := .permission, who := "State", what := "develop and submit plan for facilities for transient nontrailerable vessels", when := "within 6 months after submitting survey", refs := [⟨UsLaw.Usc.T16.«s777g», "g", some 19⟩], quote := "may develop and submit to the" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777g–1», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777g–1», "d/1", some 4⟩, rules := [{ kind := .duty, who := "Secretary of the Interior", what := "obligate funds to grant States up to 75% facility costs", amt := "up to 75%", refs := [⟨UsLaw.Usc.T16.«s777c», "a/4", some 6⟩], quote := "The Secretary of the Interior shall" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777g–1», "d/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777g–1», "d/2/A", some 6⟩, rules := [{ kind := .duty, who := "Secretary of the Interior", what := "prioritize transient nontrailerable recreational vessel facility construction under plan", refs := [⟨UsLaw.Usc.T16.«s777g–1», "c", some 2⟩, ⟨UsLaw.Usc.T16.«s777g–1», "d/1", some 4⟩], quote := "consist of the construction, renovation, or" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777g–1», "d/2/B", some 7⟩, rules := [{ kind := .duty, who := "Secretary of the Interior", what := "prioritize public-private partnership facility development, maintenance, and operation", refs := [⟨UsLaw.Usc.T16.«s777g–1», "d/1", some 4⟩], quote := "provide for public/private partnership efforts" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777g–1», "d/2/C", some 8⟩, rules := [{ kind := .duty, who := "Secretary of the Interior", what := "prioritize innovative ways to increase transient facility availability", refs := [⟨UsLaw.Usc.T16.«s777g–1», "d/1", some 4⟩], quote := "propose innovative ways to increase the" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777g–1», "e", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777g–1», "e/1", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777g–1», "e/1/A", some 11⟩, rules := [{ kind := .definition, who := "nontrailerable recreational vessel", what := "pleasure recreational vessel 26 feet in length or longer", refs := [⟨UsLaw.Usc.T16.«s777g–1», "e/1", some 10⟩], quote := "“nontrailerable recreational vessel” means a" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777g–1», "e/1/B", some 12⟩, rules := [{ kind := .definition, who := "nontrailerable recreational vessel", what := "chartered recreational vessel 26 feet in length or longer", refs := [⟨UsLaw.Usc.T16.«s777g–1», "e/1", some 10⟩], quote := "leased, rented, or chartered to another" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777g–1», "e/2", some 13⟩, rules := [{ kind := .definition, who := "facilities for transient nontrailerable recreational vessels", what := "public structures on navigable waters for temporary nontrailerable vessel use", refs := [⟨UsLaw.Usc.T16.«s777g–1», "e/2", some 13⟩], quote := "“facilities for transient nontrailerable recreational vessels”" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777g–1», "e/3", some 14⟩, rules := [{ kind := .definition, who := "State", what := "each State, DC, Puerto Rico, Guam, American Samoa, VI, and CNMI", refs := [⟨UsLaw.Usc.T16.«s777g–1», "e/3", some 14⟩], quote := "“State” means each of the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s777h : Coverage :=
+  { sec := UsLaw.Usc.T16.«s777h»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s777h», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777h», "a/1", some 1⟩, rules := [{ kind := .permission, who := "Secretary of the Interior", what := "use available amounts for certified direct employee personnel costs", exc := ["b"], refs := [⟨UsLaw.Usc.T16.«s777h», "b", some 16⟩], quote := "personnel costs of employees for the work hours" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777h», "a/2", some 2⟩, rules := [{ kind := .permission, who := "Secretary of the Interior", what := "use available amounts for directly associated support costs", exc := ["b"], refs := [⟨UsLaw.Usc.T16.«s777h», "a/1", some 1⟩, ⟨UsLaw.Usc.T16.«s777h», "b", some 16⟩], quote := "support costs directly associated with personnel costs" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777h», "a/3", some 3⟩, rules := [{ kind := .permission, who := "Secretary of the Interior", what := "use available amounts for determining substantiality of State plans", exc := ["b"], refs := [⟨UsLaw.Usc.T16.«s777h», "b", some 16⟩], quote := "costs of determining under section 777e(a) of this title whether State" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777h», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777h», "a/4/A", some 5⟩, rules := [{ kind := .permission, who := "Secretary of the Interior", what := "use available amounts for overhead costs based on actual costs", exc := ["b"], refs := [⟨UsLaw.Usc.T16.«s777h», "b", some 16⟩], quote := "overhead costs, including the costs of general" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777h», "a/4/B", some 6⟩, rules := [{ kind := .permission, who := "Secretary of the Interior", what := "use available amounts for overhead per-employee capped amount", exc := ["b", "a/4/A"], refs := [⟨UsLaw.Usc.T16.«s777h», "a/1", some 1⟩, ⟨UsLaw.Usc.T16.«s777h», "a/4/A", some 5⟩, ⟨UsLaw.Usc.T16.«s777h», "b", some 16⟩], quote := "in the case of costs that are" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777h», "a/5", some 7⟩, rules := [{ kind := .permission, who := "Secretary of the Interior", what := "use available amounts for quinquennial State audits", exc := ["b"], refs := [⟨UsLaw.Usc.T16.«s777h», "b", some 16⟩], quote := "costs incurred in auditing, every 5 years" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777h», "a/6", some 8⟩, rules := [{ kind := .permission, who := "Secretary of the Interior", what := "use available amounts for costs of biennial audits", exc := ["b"], refs := [⟨UsLaw.Usc.T16.«s777h», "b", some 16⟩, ⟨UsLaw.Usc.T16.«s777h», "d", some 22⟩], quote := "costs of audits under subsection (d)" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777h», "a/7", some 9⟩, rules := [{ kind := .permission, who := "Secretary of the Interior", what := "use available amounts for necessary personnel training costs", exc := ["b"], refs := [⟨UsLaw.Usc.T16.«s777h», "b", some 16⟩], quote := "costs of necessary training of Federal and" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777h», "a/8", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777h», "a/8/A", some 11⟩, rules := [{ kind := .permission, who := "Secretary of the Interior", what := "use available amounts for travel related to State programs", exc := ["b"], refs := [⟨UsLaw.Usc.T16.«s777h», "b", some 16⟩], quote := "costs of travel to States, territories, and" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777h», "a/8/B", some 12⟩, rules := [{ kind := .permission, who := "Secretary of the Interior", what := "use available amounts for travel administering grant sections", exc := ["b"], refs := [⟨UsLaw.Usc.T16.«s777e», "", none⟩, ⟨UsLaw.Usc.T16.«s777m», "", none⟩, ⟨UsLaw.Usc.T16.«s777h», "b", some 16⟩], quote := "administer grants under section 777e or 777m" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777h», "a/9", some 13⟩, rules := [{ kind := .permission, who := "Secretary of the Interior", what := "use available amounts for approved foreign travel", exc := ["b"], refs := [⟨UsLaw.Usc.T16.«s777h», "b", some 16⟩], quote := "costs of travel outside the United States" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777h», "a/10", some 14⟩, rules := [{ kind := .permission, who := "Secretary of the Interior", what := "use available amounts for relocation expenses under certified cap", exc := ["b"], refs := [⟨UsLaw.Usc.T16.«s777h», "b", some 16⟩], quote := "relocation expenses for personnel who, after relocation" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777h», "a/11", some 15⟩, rules := [{ kind := .permission, who := "Secretary of the Interior", what := "use available amounts for auditing and administering grants", exc := ["b"], refs := [⟨UsLaw.Usc.T16.«s777e», "", none⟩, ⟨UsLaw.Usc.T16.«s777m», "", none⟩, ⟨UsLaw.Usc.T16.«s777h», "b", some 16⟩], quote := "costs to audit, evaluate, approve, disapprove, and" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777h», "b", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777h», "b/1", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777h», "b/1/A", some 18⟩, rules := [{ kind := .duty, who := "Secretary of the Interior", what := "submit report on administrative expense to specified committees", cond := ["Secretary determines other expense needed"], refs := [⟨UsLaw.Usc.T16.«s777h», "a", some 0⟩, ⟨UsLaw.Usc.T16.«s777h», "b/2", some 20⟩], quote := "shall submit to the Committee on Environment" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777h», "b/1/B", some 19⟩, rules := [{ kind := .permission, who := "Secretary of the Interior", what := "use available amounts for other administrative expense", when := "after 30 days after submitting report", refs := [⟨UsLaw.Usc.T16.«s777h», "b/1/A", some 18⟩, ⟨UsLaw.Usc.T16.«s777h», "b/2", some 20⟩], quote := "may use any such available amounts for" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777h», "b/2", some 20⟩, rules := [{ kind := .prohibition, who := "Secretary of the Interior", what := "use more than $25,000 for other expenses", amt := "$25,000", refs := [⟨UsLaw.Usc.T16.«s777h», "b/1", some 17⟩], quote := "may use under paragraph (1) not more" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777h», "c", some 21⟩, rules := [{ kind := .prohibition, who := "Secretary of the Interior", what := "supplement general appropriations using subsection (b) amounts", refs := [⟨UsLaw.Usc.T16.«s777h», "b", some 16⟩], quote := "shall not use available amounts under subsection" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777h», "d", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777h», "d/1", some 23⟩, rules := [{ kind := .duty, who := "Inspector General of the Department of the Interior", what := "procure biennial audits of administrative expenditures and obligations", quote := "shall procure the performance of biennial audits" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777h», "d/2", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777h», "d/2/A", some 25⟩, rules := [{ kind := .procedure, who := "Inspector General of the Department of the Interior", what := "award audit contract under competitive procedures to unassociated entity", quote := "shall be performed under a contract that" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777h», "d/2/B", some 26⟩, rules := [{ kind := .duty, who := "auditor", what := "report to and be supervised by Inspector General", quote := "shall report to, and be supervised by" },
+        { kind := .duty, who := "auditor", what := "submit copy of findings to Secretary simultaneously", quote := "shall submit a copy of the biennial" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777h», "d/3", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777h», "d/3/A", some 28⟩, rules := [{ kind := .duty, who := "Inspector General of the Department of the Interior", what := "submit report on audit results to specified committees", refs := [⟨UsLaw.Usc.T16.«s777h», "d", some 22⟩], quote := "promptly submit to the Committee on Resources" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777h», "d/3/B", some 29⟩, rules := [{ kind := .duty, who := "Inspector General of the Department of the Interior", what := "submit copy of each audit to specified committees", refs := [⟨UsLaw.Usc.T16.«s777h», "d", some 22⟩], quote := "a copy of each audit under this" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29] }
+
+noncomputable def c_s777i : Coverage :=
+  { sec := UsLaw.Usc.T16.«s777i»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s777i», "", none⟩, rules := [{ kind := .power, who := "Secretary of the Interior", what := "make rules and regulations for carrying out chapter", quote := "authorized to make rules and regulations for" }] }],
+    worded := [none] }
+
+noncomputable def c_s777k : Coverage :=
+  { sec := UsLaw.Usc.T16.«s777k»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s777k», "", none⟩, rules := [{ kind := .permission, who := "Secretary of the Interior", what := "cooperate with specified territorial officials in fish projects", quote := "authorized to cooperate with the Secretary of" },
+        { kind := .power, who := "Secretary of the Interior", what := "apportion available funds to territories within specified percentages", amt := "<= 1% for PR; <= 1/3% each for others", quote := "authorized to apportion to Puerto Rico, the" },
+        { kind := .prohibition, who := "Secretary of the Interior", what := "require cooperating agencies to pay over 25 percent", amt := "<= 25%", quote := "shall in no event require any of" },
+        { kind := .effect, who := "unexpended or unobligated balance", what := "available in succeeding year for approved territorial projects", quote := "shall be made available for expenditure in" },
+        { kind := .power, who := "Secretary of the Interior", what := "supplement state balance using unused second-year funds", quote := "authorized to be made available for expenditure" }] }],
+    worded := [none] }
+
+noncomputable def c_s777l : Coverage :=
+  { sec := UsLaw.Usc.T16.«s777l»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s777l», "", none⟩, rules := [{ kind := .permission, who := "State", what := "use non-cash contributions in lieu of State share", quote := "may use contributions of funds, real property" },
+        { kind := .effect, who := "State share", what := "considered paid equal to fair market value of contributions", quote := "considered to be paid in an amount equal" }] }],
+    worded := [none] }
+
+noncomputable def c_s777m : Coverage :=
+  { sec := UsLaw.Usc.T16.«s777m»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s777m», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777m», "a/1", some 1⟩, rules := [{ kind := .appropriation, who := "Secretary of the Interior", what := "distribution of up to $3,000,000 for multistate grants", amt := "<= $3,000,000", quote := "Not more than $3,000,000 shall be" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777m», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777m», "a/2/A", some 3⟩, rules := [{ kind := .effect, who := "amounts made available", what := "remain available for grantmaking for two fiscal years", refs := [⟨UsLaw.Usc.T16.«s777m», "a/1", some 1⟩], quote := "remain available for making grants only for" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777m», "a/2/B", some 4⟩, rules := [{ kind := .duty, who := "Secretary of the Interior", what := "apportion remaining available amounts among States", when := "at end of availability period", refs := [⟨UsLaw.Usc.T16.«s777m», "a/2/A", some 3⟩], quote := "shall apportion any amounts that remain available" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777m», "b", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777m», "b/1", some 6⟩, rules := [{ kind := .prohibition, who := "Secretary of the Interior", what := "award grant unless project benefits designated number of entities", refs := [⟨UsLaw.Usc.T16.«s777m», "b/1/A", some 7⟩, ⟨UsLaw.Usc.T16.«s777m», "b/1/B", some 8⟩, ⟨UsLaw.Usc.T16.«s777m», "b/1/C", some 9⟩], quote := "A project shall not be eligible for" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777m», "b/1/A", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777m», "b/1/B", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777m», "b/1/C", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777m», "b/2", some 10⟩, rules := [{ kind := .permission, who := "Secretary of the Interior", what := "make grants only for projects on priority list", refs := [⟨UsLaw.Usc.T16.«s777m», "b/3", some 11⟩], quote := "may make grants under this section only" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777m», "b/3", some 11⟩, rules := [{ kind := .definition, who := "priority list of projects", what := "sport fish restoration priority list approved and submitted annually", refs := [⟨UsLaw.Usc.T16.«s777m», "b/2", some 10⟩], quote := "priority list of sport fish restoration projects" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777m», "b/3/A", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777m», "b/3/A/i", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777m», "b/3/A/ii", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777m», "b/3/A/iii", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777m», "b/3/B", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777m», "b/3/C", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777m», "b/4", some 18⟩, rules := [{ kind := .duty, who := "Assistant Director for Wildlife and Sport Fish Restoration Programs", what := "publish submitted priority list in Federal Register", refs := [⟨UsLaw.Usc.T16.«s777m», "b/3/C", some 17⟩], quote := "shall publish in the Federal Register each" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777m», "c", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777m», "c/1", some 20⟩, rules := [{ kind := .permission, who := "Secretary of the Interior", what := "make grants only to specified eligible grantees", refs := [⟨UsLaw.Usc.T16.«s777m», "c/1/A", some 21⟩, ⟨UsLaw.Usc.T16.«s777m», "c/1/B", some 22⟩, ⟨UsLaw.Usc.T16.«s777m», "c/1/C", some 23⟩], quote := "may make a grant under this section" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777m», "c/1/A", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777m», "c/1/B", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777m», "c/1/C", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777m», "c/2", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777m», "c/2/A", some 25⟩, rules := [{ kind := .duty, who := "nongovernmental organization applicant", what := "submit certification of compliance to Association with application", refs := [⟨UsLaw.Usc.T16.«s777m», "c/2/A/i", some 26⟩, ⟨UsLaw.Usc.T16.«s777m», "c/2/A/ii", some 27⟩], quote := "shall submit with the application to the" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777m», "c/2/A/i", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777m», "c/2/A/ii", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777m», "c/2/B", some 28⟩, rules := [{ kind := .penalty, who := "nongovernmental organization", what := "return all received funds upon violation of certification", refs := [⟨UsLaw.Usc.T16.«s777m», "c/2/A", some 25⟩], quote := "shall return all funds received under this" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777m», "d", some 29⟩, rules := [{ kind := .prohibition, who := "grantee", what := "use grant in opposition to regulated taking of fish", quote := "shall not be used, in whole or" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777m», "e", some 30⟩, rules := [{ kind := .appropriation, who := "Secretary of the Interior", what := "distribution of up to $1,200,000 annually for activities", amt := "<= $1,200,000", refs := [⟨UsLaw.Usc.T16.«s777m», "e/1", some 31⟩, ⟨UsLaw.Usc.T16.«s777m», "e/2", some 36⟩, ⟨UsLaw.Usc.T16.«s777m», "e/3", some 37⟩], quote := "Not more than $1,200,000 of each" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777m», "e/1", some 31⟩, rules := [{ kind := .appropriation, who := "commissions", what := "$200,000 made available to each named fisheries commission", amt := "$200,000", refs := [⟨UsLaw.Usc.T16.«s777m», "e/1/A", some 32⟩, ⟨UsLaw.Usc.T16.«s777m», "e/1/B", some 33⟩, ⟨UsLaw.Usc.T16.«s777m», "e/1/C", some 34⟩, ⟨UsLaw.Usc.T16.«s777m», "e/1/D", some 35⟩], quote := "$200,000 shall be made available for" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777m», "e/1/A", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777m», "e/1/B", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777m», "e/1/C", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777m», "e/1/D", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s777m», "e/2", some 36⟩, rules := [{ kind := .appropriation, who := "Sport Fishing and Boating Partnership Council", what := "$400,000 made available to Council", amt := "$400,000", quote := "$400,000 shall be made available for" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777m», "e/3", some 37⟩, rules := [{ kind := .duty, who := "Sport Fishing and Boating Partnership Council", what := "use determined unobligated funds to study derelict vessels", when := "remaining unobligated as of October 1, 2021", refs := [⟨UsLaw.Usc.T16.«s777m», "e/2", some 36⟩], quote := "shall be used to study the impact" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s777m», "f", some 38⟩, rules := [{ kind := .exemption, who := "activity under this section", what := "chapter 10 of title 5 does not apply", quote := "Chapter 10 of title 5 shall" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38] }
+
+noncomputable def c_s778 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s778»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s778», "", none⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "establish research and experimentation centers for listed purposes", refs := [⟨UsLaw.Usc.T16.«s778», "1", some 0⟩, ⟨UsLaw.Usc.T16.«s778», "2", some 1⟩, ⟨UsLaw.Usc.T16.«s778», "3", some 2⟩, ⟨UsLaw.Usc.T16.«s778», "4", some 3⟩, ⟨UsLaw.Usc.T16.«s778», "5", some 4⟩, ⟨UsLaw.Usc.T16.«s778», "6", some 5⟩], quote := "shall establish 1 or more centers" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s778», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s778», "2", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s778», "3", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s778», "4", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s778», "5", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s778», "6", some 5⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s778a : Coverage :=
+  { sec := UsLaw.Usc.T16.«s778a»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s778a», "", none⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "acquire land, build, hire personnel, cooperate, publish results", quote := "authorized (1) to acquire by purchase" }] }],
+    worded := [none] }
+
+noncomputable def c_s778b : Coverage :=
+  { sec := UsLaw.Usc.T16.«s778b»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s778b», "", none⟩, rules := [{ kind := .permission, who := "Secretary of the Interior", what := "cooperate by furnishing requested information and assistance", quote := "authorized to cooperate in carrying out the" }] }],
+    worded := [none] }
+
+noncomputable def all : List Coverage := [c_s742l_1, c_s742m, c_s743a, c_s744, c_s745, c_s746, c_s746a, c_s748, c_s750, c_s7501, c_s7502, c_s7503, c_s7504, c_s7505, c_s7506, c_s7507, c_s751, c_s753, c_s753a, c_s753b, c_s754, c_s754a, c_s754b, c_s754c, c_s754d, c_s754e, c_s755, c_s756, c_s757, c_s757a, c_s757b, c_s757c, c_s757d, c_s757e, c_s757f, c_s758, c_s758a, c_s758b, c_s758c, c_s758d, c_s758e, c_s758e_1, c_s758e_1a, c_s758e_3, c_s758e_4, c_s758e_5, c_s760, c_s760_1, c_s760_10, c_s760_11, c_s760_12, c_s760_2, c_s760_3, c_s760_4, c_s760_5, c_s760_6, c_s760_7, c_s760_8, c_s760_9, c_s7601, c_s760a, c_s760aa, c_s760aa_1, c_s760aa_2, c_s760aa_3, c_s760aa_4, c_s760b, c_s760c, c_s760d, c_s760e, c_s760f, c_s760g, c_s7611, c_s7612, c_s7621, c_s7631, c_s7641, c_s7642, c_s7643, c_s7644, c_s7701, c_s7702, c_s7703, c_s7704, c_s7705, c_s7706, c_s7707, c_s7708, c_s7709, c_s7710, c_s773, c_s773a, c_s773b, c_s773c, c_s773d, c_s773e, c_s773f, c_s773g, c_s773h, c_s773i, c_s773j, c_s773k, c_s777, c_s777a, c_s777b, c_s777c, c_s777d, c_s777e, c_s777e_1, c_s777f, c_s777g, c_s777g_1, c_s777h, c_s777i, c_s777k, c_s777l, c_s777m, c_s778, c_s778a, c_s778b]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s3871b, c_s3871c, c_s3871d, c_s3871e, c_s3871f, c_s3901, c_s3902, c_s3912, c_s3921, c_s3922, c_s3923, c_s3931, c_s3932, c_s3951, c_s3952].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s3953, c_s3954, c_s3955, c_s3956, c_s3957, c_s4001, c_s4002, c_s4003, c_s4004, c_s4005, c_s4006, c_s4007, c_s4008, c_s4009, c_s4010, c_s4011, c_s4012, c_s4013, c_s4014, c_s4015].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s4016, c_s4017, c_s4101, c_s4102, c_s4103, c_s4104, c_s4105, c_s4106, c_s4201, c_s4202, c_s4203, c_s4211, c_s4212, c_s4214, c_s4221, c_s4222, c_s4223, c_s4224, c_s4225, c_s4241, c_s4242, c_s4244, c_s4245, c_s4246, c_s4261, c_s4262, c_s4263, c_s4264, c_s4265, c_s4265a, c_s4266, c_s4301, c_s4302, c_s4303, c_s4304, c_s4305, c_s4306, c_s4307, c_s4308].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s4309, c_s4310, c_s4401, c_s4402, c_s4403, c_s4404, c_s4405, c_s4406, c_s4407, c_s4408, c_s4409, c_s4410, c_s4411, c_s4412, c_s4413, c_s4414, c_s4501, c_s4502, c_s4502a, c_s4503, c_s4503a, c_s4503b, c_s4503d, c_s4504, c_s4505, c_s4601, c_s4602, c_s4603, c_s4604, c_s4605, c_s4606, c_s4607, c_s4608, c_s4701, c_s4702, c_s4712].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok4 : [c_s4713, c_s4714, c_s4721, c_s4722, c_s4723, c_s4724, c_s4725, c_s4726, c_s4727, c_s4728].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s742l_1, c_s742m, c_s743a, c_s744, c_s745, c_s746, c_s746a, c_s748, c_s750, c_s7501, c_s7502, c_s7503, c_s7504, c_s7505, c_s7506, c_s7507, c_s751, c_s753, c_s753a, c_s753b, c_s754, c_s754a, c_s754b, c_s754c, c_s754d, c_s754e, c_s755, c_s756, c_s757, c_s757a, c_s757b, c_s757c, c_s757d, c_s757e, c_s757f, c_s758, c_s758a, c_s758b, c_s758c, c_s758d, c_s758e, c_s758e_1, c_s758e_1a, c_s758e_3, c_s758e_4, c_s758e_5, c_s760, c_s760_1, c_s760_10, c_s760_11, c_s760_12, c_s760_2, c_s760_3, c_s760_4, c_s760_5, c_s760_6, c_s760_7, c_s760_8, c_s760_9, c_s7601, c_s760a, c_s760aa, c_s760aa_1, c_s760aa_2, c_s760aa_3, c_s760aa_4, c_s760b, c_s760c, c_s760d, c_s760e, c_s760f, c_s760g, c_s7611, c_s7612, c_s7621, c_s7631, c_s7641, c_s7642, c_s7643, c_s7644, c_s7701, c_s7702].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s7703, c_s7704, c_s7705, c_s7706, c_s7707, c_s7708, c_s7709, c_s7710, c_s773, c_s773a, c_s773b, c_s773c, c_s773d, c_s773e, c_s773f, c_s773g, c_s773h, c_s773i, c_s773j, c_s773k, c_s777, c_s777a, c_s777b, c_s777c, c_s777d, c_s777e, c_s777e_1, c_s777f, c_s777g, c_s777g_1, c_s777h].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s777i, c_s777k, c_s777l, c_s777m, c_s778, c_s778a, c_s778b].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T16.N15

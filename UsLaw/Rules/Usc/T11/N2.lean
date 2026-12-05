@@ -162,7 +162,7 @@ noncomputable def c_s765 : Coverage :=
   { sec := UsLaw.Usc.T11.«s765»,
     items := [
       { loc := ⟨UsLaw.Usc.T11.«s765», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T11.«s765», "a/1", some 1⟩, rules := [{ kind := .duty, who := "required notice", what := "instruct customer to file claim and specify property promptly", refs := [⟨UsLaw.Usc.T11.«s765», "a", some 0⟩, ⟨UsLaw.Usc.T11.«s765», "a/1", some 1⟩], quote := "notice required by [ref] to customers" }] },
+      { loc := ⟨UsLaw.Usc.T11.«s765», "a/1", some 1⟩, rules := [{ kind := .duty, who := "required notice", what := "instruct customer to file claim and specify property promptly", refs := [⟨UsLaw.Usc.T11.«s765», "a", some 0⟩, ⟨UsLaw.Usc.T11.«s765», "a/1", some 1⟩], quote := "notice required by section 342 of this title to customers" }] },
       { loc := ⟨UsLaw.Usc.T11.«s765», "a/2", some 2⟩, rules := [{ kind := .duty, who := "required notice", what := "instruct customer to instruct trustee regarding commodity contract disposition", refs := [⟨UsLaw.Usc.T11.«s765», "a", some 0⟩, ⟨UsLaw.Usc.T11.«s765», "a/2", some 2⟩], quote := "instruct the trustee of such customer’s" }] },
       { loc := ⟨UsLaw.Usc.T11.«s765», "b", some 3⟩, rules := [{ kind := .duty, who := "the trustee", what := "comply with customer instruction and transmit instruction if transferred", refs := [⟨UsLaw.Usc.T11.«s765», "b", some 3⟩], quote := "trustee shall comply, to the extent" }] }],
     worded := [some 0, some 1, some 2, some 3] }

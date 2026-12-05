@@ -1,12 +1,9 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Cfr.T40.S0
-import UsLaw.Cfr.T40.S1
-import UsLaw.Cfr.T40.S47
-import UsLaw.Cfr.T40.S48
-import UsLaw.Cfr.T40.S49
-import UsLaw.Cfr.T40.S50
-import UsLaw.Cfr.T40.S51
-import UsLaw.Cfr.T40.S86
+import UsLaw.Cfr.T40.S11
+import UsLaw.Cfr.T40.S12
+import UsLaw.Cfr.T40.S13
+import UsLaw.Cfr.T40.S14
+import UsLaw.Cfr.T40.S15
 
 namespace UsLaw.Faults.Cfr.Typo.F61
 open UsLaw
@@ -207,8 +204,8 @@ noncomputable def f_6656759694f3 : Fault := { id := "6656759694f3", kind := .typ
 noncomputable def f_b5fd71ef3707 : Fault := { id := "b5fd71ef3707", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s227.18», "d", some 3⟩, words := "unacceptable estetic nuisance", evidence := .reading "unacceptable estetic nuisance" "'estetic' is a misspelling of 'esthetic', used in the introductory text.", note := "'estetic' is a misspelling of 'esthetic', used in the introductory text." }
 /-- /us/cfr/t40/s227.21/k: 'places' in 'sand and gravel places and other mineral deposits' is a typo for 'placers'. -/
 noncomputable def f_61fee183bfc4 : Fault := { id := "61fee183bfc4", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s227.21», "k", some 10⟩, words := "sand and gravel places and other", evidence := .reading "sand and gravel places and other" "'places' in 'sand and gravel places and other mineral deposits' is a typo for 'placers'.", note := "'places' in 'sand and gravel places and other mineral deposits' is a typo for 'placers'." }
-/-- /us/cfr/t40/s228.13/ii/iii: A comma appears instead of a period between 'macrozooplankton' and the capitalized 'Towing'. -/
-noncomputable def f_1ee1bef749e3 : Fault := { id := "1ee1bef749e3", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s228.13», "ii/iii", some 12⟩, words := "At each station vertical or oblique tows with appropriately-meshed nets shall be used to assess the microzooplankton, the nekton, and the macrozooplankton, Towing", evidence := .reading "At each station vertical or oblique tows with appropriately-meshed nets shall be used to assess the microzooplankton, the nekton, and the macrozooplankton, Towing" "A comma appears instead of a period between 'macrozooplankton' and the capitalized 'Towing'.", note := "A comma appears instead of a period between 'macrozooplankton' and the capitalized 'Towing'." }
+/-- /us/cfr/t40/s228.13/e/4/iii: A comma appears instead of a period between 'macrozooplankton' and the capitalized 'Towing'. -/
+noncomputable def f_1ee1bef749e3 : Fault := { id := "1ee1bef749e3", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s228.13», "e/4/iii", some 30⟩, words := "At each station vertical or oblique tows with appropriately-meshed nets shall be used to assess the microzooplankton, the nekton, and the macrozooplankton, Towing", evidence := .reading "At each station vertical or oblique tows with appropriately-meshed nets shall be used to assess the microzooplankton, the nekton, and the macrozooplankton, Towing" "A comma appears instead of a period between 'macrozooplankton' and the capitalized 'Towing'.", note := "A comma appears instead of a period between 'macrozooplankton' and the capitalized 'Towing'." }
 /-- /us/cfr/t40/s228.15/j/13/i: Coordinate '28°50″51″ N' uses a double prime (seconds) instead of a single prime (minutes) after 50. -/
 noncomputable def f_b9c50e2a73c6 : Fault := { id := "b9c50e2a73c6", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s228.15», "j/13/i", some 449⟩, words := "28°50″51″ N", evidence := .reading "28°50″51″ N" "Coordinate '28°50″51″ N' uses a double prime (seconds) instead of a single prime (minutes) after 50.", note := "Coordinate '28°50″51″ N' uses a double prime (seconds) instead of a single prime (minutes) after 50." }
 

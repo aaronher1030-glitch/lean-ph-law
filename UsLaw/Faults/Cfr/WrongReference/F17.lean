@@ -1,34 +1,21 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Cfr.T38.S1
+import UsLaw.Cfr.T38.S5
+import UsLaw.Cfr.T38.S6
 import UsLaw.Cfr.T38.S7
 import UsLaw.Cfr.T38.S8
-import UsLaw.Cfr.T38.S9
 import UsLaw.Cfr.T39.S0
 import UsLaw.Cfr.T39.S1
 import UsLaw.Cfr.T39.S2
-import UsLaw.Cfr.T39.S3
 import UsLaw.Cfr.T4.S0
-import UsLaw.Cfr.T40.S15
-import UsLaw.Cfr.T40.S16
-import UsLaw.Cfr.T40.S21
-import UsLaw.Cfr.T40.S22
-import UsLaw.Cfr.T40.S24
-import UsLaw.Cfr.T40.S25
-import UsLaw.Cfr.T40.S26
-import UsLaw.Cfr.T40.S28
-import UsLaw.Cfr.T40.S29
-import UsLaw.Cfr.T40.S31
-import UsLaw.Cfr.T40.S33
-import UsLaw.Cfr.T40.S36
-import UsLaw.Cfr.T40.S40
-import UsLaw.Cfr.T40.S41
-import UsLaw.Cfr.T40.S42
-import UsLaw.Cfr.T40.S5
-import UsLaw.Cfr.T40.S51
-import UsLaw.Cfr.T40.S81
-import UsLaw.Cfr.T40.S82
-import UsLaw.Cfr.T40.S83
-import UsLaw.Cfr.T40.S84
+import UsLaw.Cfr.T40.A0
+import UsLaw.Cfr.T40.A1
+import UsLaw.Cfr.T40.A2
+import UsLaw.Cfr.T40.A3
+import UsLaw.Cfr.T40.S0
+import UsLaw.Cfr.T40.S1
+import UsLaw.Cfr.T40.S2
+import UsLaw.Cfr.T40.S3
+import UsLaw.Cfr.T40.S4
 
 namespace UsLaw.Faults.Cfr.WrongReference.F17
 open UsLaw
@@ -42,13 +29,13 @@ noncomputable def f_97cb891ed60a : Fault := { id := "97cb891ed60a", kind := .wro
 /-- /us/cfr/t38/s21.9750/b/1/iii: Paragraph (b)(1)(iii) cites the result of paragraph (b)(2), which depends on (b)(1), instead of paragraph (b)(1)(ii). -/
 noncomputable def f_ecc542071aca : Fault := { id := "ecc542071aca", kind := .wrongReference, site := ⟨UsLaw.Cfr.T38.«s21.9750», "b/1/iii", some 5⟩, words := "result of paragraph (b)(2)", evidence := .reading "result of paragraph (b)(2)" "Paragraph (b)(1)(iii) cites the result of paragraph (b)(2), which depends on (b)(1), instead of paragraph (b)(1)(ii).", note := "Paragraph (b)(1)(iii) cites the result of paragraph (b)(2), which depends on (b)(1), instead of paragraph (b)(1)(ii)." }
 /-- /us/cfr/t38/s3.2500/h: Paragraph (f) governs applicability, whereas paragraph (g) sets the 60-day time period for simultaneously contested claims. -/
-noncomputable def f_6b09e44d0629 : Fault := { id := "6b09e44d0629", kind := .wrongReference, site := ⟨UsLaw.Cfr.T38.«s3.2500», "h", some 15⟩, words := "time period specified in paragraph (f) of this section, as applicable to simultaneously contested claims", evidence := .reading "time period specified in paragraph (f) of this section, as applicable to simultaneously contested claims" "Paragraph (f) governs applicability, whereas paragraph (g) sets the 60-day time period for simultaneously contested claims.", note := "Paragraph (f) governs applicability, whereas paragraph (g) sets the 60-day time period for simultaneously contested claims." }
+noncomputable def f_6b09e44d0629 : Fault := { id := "6b09e44d0629", kind := .wrongReference, site := ⟨UsLaw.Cfr.T38.«s3.2500», "h", some 17⟩, words := "time period specified in paragraph (f) of this section, as applicable to simultaneously contested claims", evidence := .reading "time period specified in paragraph (f) of this section, as applicable to simultaneously contested claims" "Paragraph (f) governs applicability, whereas paragraph (g) sets the 60-day time period for simultaneously contested claims.", note := "Paragraph (f) governs applicability, whereas paragraph (g) sets the 60-day time period for simultaneously contested claims." }
 /-- /us/cfr/t38/s3.2601/h: Paragraph (d) governs the filing period; paragraph (f) governs the closed evidentiary record and bar on new evidence. -/
 noncomputable def f_1103d4215add : Fault := { id := "1103d4215add", kind := .wrongReference, site := ⟨UsLaw.Cfr.T38.«s3.2601», "h", some 13⟩, words := "in accordance with paragraph (d) of this section", evidence := .reading "in accordance with paragraph (d) of this section" "Paragraph (d) governs the filing period; paragraph (f) governs the closed evidentiary record and bar on new evidence.", note := "Paragraph (d) governs the filing period; paragraph (f) governs the closed evidentiary record and bar on new evidence." }
 /-- /us/cfr/t38/s3.262/s/1: Paragraph (s)(1) defines 'casualty loss' for paragraph (t), which covers Radiation Exposure Compensation Act payments instead of casualty losses in paragraph (s). -/
-noncomputable def f_0bbf3d562726 : Fault := { id := "0bbf3d562726", kind := .wrongReference, site := ⟨UsLaw.Cfr.T38.«s3.262», "s/1", some 45⟩, words := "For purposes of paragraph (t) of", evidence := .reading "For purposes of paragraph (t) of" "Paragraph (s)(1) defines 'casualty loss' for paragraph (t), which covers Radiation Exposure Compensation Act payments instead of casualty losses in paragraph (s).", note := "Paragraph (s)(1) defines 'casualty loss' for paragraph (t), which covers Radiation Exposure Compensation Act payments instead of casualty losses in paragraph (s)." }
-/-- /us/cfr/t38/s3.327/ii: Paragraph (b)(2)(i) lists an exception for static disabilities rather than scheduling examinations; scheduling is addressed in paragraph (b)(1). -/
-noncomputable def f_cd093507b64c : Fault := { id := "cd093507b64c", kind := .wrongReference, site := ⟨UsLaw.Cfr.T38.«s3.327», "ii", some 2⟩, words := "examinations scheduled in paragraph (b)(2)(i) of this section", evidence := .reading "examinations scheduled in paragraph (b)(2)(i) of this section" "Paragraph (b)(2)(i) lists an exception for static disabilities rather than scheduling examinations; scheduling is addressed in paragraph (b)(1).", note := "Paragraph (b)(2)(i) lists an exception for static disabilities rather than scheduling examinations; scheduling is addressed in paragraph (b)(1)." }
+noncomputable def f_0bbf3d562726 : Fault := { id := "0bbf3d562726", kind := .wrongReference, site := ⟨UsLaw.Cfr.T38.«s3.262», "s/1", some 59⟩, words := "For purposes of paragraph (t) of", evidence := .reading "For purposes of paragraph (t) of" "Paragraph (s)(1) defines 'casualty loss' for paragraph (t), which covers Radiation Exposure Compensation Act payments instead of casualty losses in paragraph (s).", note := "Paragraph (s)(1) defines 'casualty loss' for paragraph (t), which covers Radiation Exposure Compensation Act payments instead of casualty losses in paragraph (s)." }
+/-- /us/cfr/t38/s3.327/b/2: Paragraph (b)(2)(i) lists an exception for static disabilities rather than scheduling examinations; scheduling is addressed in paragraph (b)(1). -/
+noncomputable def f_cd093507b64c : Fault := { id := "cd093507b64c", kind := .wrongReference, site := ⟨UsLaw.Cfr.T38.«s3.327», "b/2", some 3⟩, words := "examinations scheduled in paragraph (b)(2)(i) of this section", evidence := .reading "examinations scheduled in paragraph (b)(2)(i) of this section" "Paragraph (b)(2)(i) lists an exception for static disabilities rather than scheduling examinations; scheduling is addressed in paragraph (b)(1).", note := "Paragraph (b)(2)(i) lists an exception for static disabilities rather than scheduling examinations; scheduling is addressed in paragraph (b)(1)." }
 /-- /us/cfr/t38/s3.712: '38 U.S.C. 1541 and 544' omits the '1' in '1544', which is cited correctly later in the same sentence. -/
 noncomputable def f_09b9dbd69fe6 : Fault := { id := "09b9dbd69fe6", kind := .wrongReference, site := ⟨UsLaw.Cfr.T38.«s3.712», "", none⟩, words := "38 U.S.C. 1541 and 544, as 38 U.S.C. 1541", evidence := .reading "38 U.S.C. 1541 and 544, as 38 U.S.C. 1541" "'38 U.S.C. 1541 and 544' omits the '1' in '1544', which is cited correctly later in the same sentence.", note := "'38 U.S.C. 1541 and 544' omits the '1' in '1544', which is cited correctly later in the same sentence." }
 /-- /us/cfr/t38/s36.4204/f/4: Paragraph (f)(4) refers to maximum terms in paragraph (c)(1) or (3), but maximum terms are set in paragraph (f)(1) and (3). -/
@@ -75,8 +62,8 @@ noncomputable def f_ca9f68f553e4 : Fault := { id := "ca9f68f553e4", kind := .wro
 noncomputable def f_d013497b7e24 : Fault := { id := "d013497b7e24", kind := .wrongReference, site := ⟨UsLaw.Cfr.T38.«s51.110», "b/4", some 10⟩, words := "under paragraph (d) of this section", evidence := .reading "under paragraph (d) of this section" "Paragraph (d) governs submission of assessments, whereas individualized comprehensive care plans are governed by paragraph (e).", note := "Paragraph (d) governs submission of assessments, whereas individualized comprehensive care plans are governed by paragraph (e)." }
 /-- /us/cfr/t38/s51.110/f/2: Paragraph (b)(2) specifies assessment frequency rather than resident status items, which are described in paragraph (b)(1). -/
 noncomputable def f_680e2de579fa : Fault := { id := "680e2de579fa", kind := .wrongReference, site := ⟨UsLaw.Cfr.T38.«s51.110», "f/2", some 30⟩, words := "items in paragraph (b)(2) of this section", evidence := .reading "items in paragraph (b)(2) of this section" "Paragraph (b)(2) specifies assessment frequency rather than resident status items, which are described in paragraph (b)(1).", note := "Paragraph (b)(2) specifies assessment frequency rather than resident status items, which are described in paragraph (b)(1)." }
-/-- /us/cfr/t38/s51.30/d/iv: Paragraph (c) has no subparagraphs; the four provisional certification criteria are in paragraphs (d)(1)(i)-(iv). -/
-noncomputable def f_f55b877387f3 : Fault := { id := "f55b877387f3", kind := .wrongReference, site := ⟨UsLaw.Cfr.T38.«s51.30», "d/iv", some 7⟩, words := "paragraphs (c)(1)(i)-(iv) of this section", evidence := .reading "paragraphs (c)(1)(i)-(iv) of this section" "Paragraph (c) has no subparagraphs; the four provisional certification criteria are in paragraphs (d)(1)(i)-(iv).", note := "Paragraph (c) has no subparagraphs; the four provisional certification criteria are in paragraphs (d)(1)(i)-(iv)." }
+/-- /us/cfr/t38/s51.30/d/1/iv: Paragraph (c) has no subparagraphs; the four provisional certification criteria are in paragraphs (d)(1)(i)-(iv). -/
+noncomputable def f_f55b877387f3 : Fault := { id := "f55b877387f3", kind := .wrongReference, site := ⟨UsLaw.Cfr.T38.«s51.30», "d/1/iv", some 8⟩, words := "paragraphs (c)(1)(i)-(iv) of this section", evidence := .reading "paragraphs (c)(1)(i)-(iv) of this section" "Paragraph (c) has no subparagraphs; the four provisional certification criteria are in paragraphs (d)(1)(i)-(iv).", note := "Paragraph (c) has no subparagraphs; the four provisional certification criteria are in paragraphs (d)(1)(i)-(iv)." }
 /-- /us/cfr/t38/s61.80/c/3/v: Subdivision (c)(vi) does not exist; the performance improvement plan is outlined in paragraph (c)(3)(vi). -/
 noncomputable def f_8e49aec3ca35 : Fault := { id := "8e49aec3ca35", kind := .wrongReference, site := ⟨UsLaw.Cfr.T38.«s61.80», "c/3/v", some 30⟩, words := "38 CFR 61.80(c)(vi)", evidence := .reading "38 CFR 61.80(c)(vi)" "Subdivision (c)(vi) does not exist; the performance improvement plan is outlined in paragraph (c)(3)(vi).", note := "Subdivision (c)(vi) does not exist; the performance improvement plan is outlined in paragraph (c)(3)(vi)." }
 /-- /us/cfr/t38/s61.80/c/3/vi: Subdivision (c)(3)(A)(i) through (iv) does not exist under CFR numbering or this section's hierarchy, where (c)(3) subdivides into Roman numerals. -/
@@ -103,8 +90,8 @@ noncomputable def f_805e0aa3a52d : Fault := { id := "805e0aa3a52d", kind := .wro
 noncomputable def f_1037332cfcc8 : Fault := { id := "1037332cfcc8", kind := .wrongReference, site := ⟨UsLaw.Cfr.T4.«s22.13», "a/1", some 1⟩, words := "§ 22.8(c) and § 22.8(f) of this part [Rules 8(e) and 8(f)]", evidence := .reading "§ 22.8(c) and § 22.8(f) of this part [Rules 8(e) and 8(f)]" "The text itself mismatches \"§ 22.8(c)\" with bracketed \"Rules 8(e)\", proving one reference is wrong.", note := "The text itself mismatches \"§ 22.8(c)\" with bracketed \"Rules 8(e)\", proving one reference is wrong." }
 /-- /us/cfr/t40/p112/app-Appendix-E-to-Part-112/3: COLREG demarcation lines are codified in 33 CFR part 80 (80.740 and 80.850), not 49 CFR. -/
 noncomputable def f_a0d9752e6269 : Fault := { id := "a0d9752e6269", kind := .wrongReference, site := ⟨UsLaw.Cfr.T40.«p112/app-Appendix-E-to-Part-112», "3", some 2⟩, words := "defined in 49 CFR 80.740 and 80.850.", evidence := .reading "defined in 49 CFR 80.740 and 80.850." "COLREG demarcation lines are codified in 33 CFR part 80 (80.740 and 80.850), not 49 CFR.", note := "COLREG demarcation lines are codified in 33 CFR part 80 (80.740 and 80.850), not 49 CFR." }
-/-- /us/cfr/t40/p205/app-Appendix-I-to-Subparts-D-E-of-Part-205/ii: Paragraph (c)(3) cites paragraph (1) (rider weight) instead of paragraph (c)(2) (gear and throttle procedure). -/
-noncomputable def f_911e66baa31c : Fault := { id := "911e66baa31c", kind := .wrongReference, site := ⟨UsLaw.Cfr.T40.«p205/app-Appendix-I-to-Subparts-D-E-of-Part-205», "ii", some 66⟩, words := "procedure of paragraph (1), above, must be followed", evidence := .reading "procedure of paragraph (1), above, must be followed" "Paragraph (c)(3) cites paragraph (1) (rider weight) instead of paragraph (c)(2) (gear and throttle procedure).", note := "Paragraph (c)(3) cites paragraph (1) (rider weight) instead of paragraph (c)(2) (gear and throttle procedure)." }
+/-- /us/cfr/t40/p205/app-Appendix-I-to-Subparts-D-E-of-Part-205/i: Paragraph (c)(3) cites paragraph (1) (rider weight) instead of paragraph (c)(2) (gear and throttle procedure). -/
+noncomputable def f_911e66baa31c : Fault := { id := "911e66baa31c", kind := .wrongReference, site := ⟨UsLaw.Cfr.T40.«p205/app-Appendix-I-to-Subparts-D-E-of-Part-205», "i", some 65⟩, words := "procedure of paragraph (1), above, must be followed", evidence := .reading "procedure of paragraph (1), above, must be followed" "Paragraph (c)(3) cites paragraph (1) (rider weight) instead of paragraph (c)(2) (gear and throttle procedure).", note := "Paragraph (c)(3) cites paragraph (1) (rider weight) instead of paragraph (c)(2) (gear and throttle procedure)." }
 /-- /us/cfr/t40/p50/app-Appendix-S-to-Part-50/d/ii/B: Section 3.2(c)(i) does not discuss test design values; the note that the test design value is not the actual design value is in 3.2(c)(ii)(A). -/
 noncomputable def f_de9cc63678fb : Fault := { id := "de9cc63678fb", kind := .wrongReference, site := ⟨UsLaw.Cfr.T40.«p50/app-Appendix-S-to-Part-50», "d/ii/B", some 9⟩, words := "As noted in section 3.2(c)(i),", evidence := .reading "As noted in section 3.2(c)(i)," "Section 3.2(c)(i) does not discuss test design values; the note that the test design value is not the actual design value is in 3.2(c)(ii)(A).", note := "Section 3.2(c)(i) does not discuss test design values; the note that the test design value is not the actual design value is in 3.2(c)(ii)(A)." }
 /-- /us/cfr/t40/p60/app-Table-1-to-Subpart-LLLL-of-Part-60: The sulfur dioxide row cites '40 CFR part 40, appendix A-4' instead of '40 CFR part 60, appendix A-4' used elsewhere in the table. -/

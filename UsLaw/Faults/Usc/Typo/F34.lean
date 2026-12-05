@@ -1,8 +1,8 @@
 import UsLaw.Kernel.Fault
 import UsLaw.Usc.T31.S0
 import UsLaw.Usc.T31.S1
-import UsLaw.Usc.T33.S2
-import UsLaw.Usc.T33.S3
+import UsLaw.Usc.T33.S0
+import UsLaw.Usc.T33.S1
 
 namespace UsLaw.Faults.Usc.Typo.F34
 open UsLaw

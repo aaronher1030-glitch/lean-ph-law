@@ -1,2219 +1,2591 @@
 import UsLaw.Kernel.Norm
+import UsLaw.Cfr.T26.S14
 import UsLaw.Cfr.T42.S11
-import UsLaw.Cfr.T42.S12
-import UsLaw.Cfr.T42.S15
+import UsLaw.Cfr.T42.S16
+import UsLaw.Cfr.T42.S17
+import UsLaw.Cfr.T42.S18
 import UsLaw.Cfr.T42.S19
+import UsLaw.Cfr.T42.S3
+import UsLaw.Cfr.T42.S4
+import UsLaw.Cfr.T42.S5
 import UsLaw.Cfr.T42.S6
 import UsLaw.Cfr.T42.S7
 import UsLaw.Cfr.T42.S8
-import UsLaw.Cfr.T42.S9
-import UsLaw.Usc.T21.S0
-import UsLaw.Usc.T42.S5
-import UsLaw.Usc.T42.S6
+import UsLaw.Usc.T25.S6
+import UsLaw.Usc.T42.S15
+import UsLaw.Usc.T42.S3
+import UsLaw.Usc.T42.S4
 
 namespace UsLaw.Rules.Cfr.T42.N54
 open UsLaw
 
-noncomputable def c_s403_914 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s403.914»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s403.914», "a", some 0⟩, rules := [{ kind := .effect, who := "subpart", what := "preempts State or local disclosure laws on payments to covered recipients", quote := "this subpart preempts any statute or" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s403.914», "b/1", some 2⟩, rules := [{ kind := .duty, who := "reporting entity", what := "report information required for public health or oversight purposes", quote := "must still be reported to appropriate" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s403.914», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s403.914», "b/2/i", some 4⟩, rules := [{ kind := .definition, who := "governmental agencies", what := "includes agencies charged with preventing or controlling disease, injury, disability", refs := [⟨UsLaw.Cfr.T42.«s403.914», "b/1", some 2⟩], quote := "Agencies that are charged with preventing" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s403.914», "b/2/ii", some 5⟩, rules := [{ kind := .definition, who := "governmental agencies", what := "includes agencies conducting authorized healthcare oversight activities", refs := [⟨UsLaw.Cfr.T42.«s403.914», "b/1", some 2⟩], quote := "Agencies that conduct oversight activities authorized" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s405_1000 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1000»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1000», "a", some 0⟩, rules := [{ kind := .right, who := "party", what := "request hearing before ALJ", cond := ["dissatisfied with QIC reconsideration or period elapsed"], refs := [⟨UsLaw.Cfr.T42.«s405.970», "", none⟩], quote := "party may request a hearing before" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1000», "b", some 1⟩, rules := [{ kind := .right, who := "party", what := "submit evidence, examine evidence, and present witnesses", refs := [⟨UsLaw.Cfr.T42.«s405.1018», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1028», "", none⟩], quote := "parties may submit evidence (subject to" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1000», "c", some 2⟩, rules := [{ kind := .permission, who := "CMS or contractor", what := "participate in proceedings or join hearing as party", refs := [⟨UsLaw.Cfr.T42.«s405.1010», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1012», "", none⟩], quote := "CMS or its contractor may participate" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1000», "d", some 3⟩, rules := [{ kind := .duty, who := "ALJ or attorney adjudicator", what := "conduct de novo review and issue decision on record", quote := "conducts a de novo review and" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1000», "e", some 4⟩, rules := [{ kind := .power, who := "ALJ or attorney adjudicator", what := "make decision based on file evidence", cond := ["all parties due notice waive appearance right"], quote := "make a decision based on the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1000», "f", some 5⟩, rules := [{ kind := .power, who := "ALJ", what := "require parties to participate in hearing", cond := ["necessary to decide case"], quote := "ALJ may require the parties to" },
-        { kind := .power, who := "ALJ", what := "hold hearing to obtain non-party testimony", quote := "may hold a hearing to obtain" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1000», "g", some 6⟩, rules := [{ kind := .power, who := "ALJ or attorney adjudicator", what := "issue decision on the record on own initiative", cond := ["record fully favorable to appellant", "non-appellant not liable"], exc := ["CMS or contractor elected party status"], refs := [⟨UsLaw.Cfr.T42.«s405.1012», "", none⟩], quote := "issue a decision on the record" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1000», "h", some 7⟩, rules := [{ kind := .duty, who := "OMHA", what := "consolidate timely hearing requests on same claim into one", quote := "requests are consolidated into one proceeding" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s405_1002 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1002»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1002», "a", some 0⟩, rules := [{ kind := .right, who := "party", what := "hearing before an ALJ", cond := ["written request within 60 days", "AIC met"], refs := [⟨UsLaw.Cfr.T42.«s405.1002», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s405.1002», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s405.1006», "", none⟩], quote := "right to a hearing before an" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1002», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1002», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1002», "a/3", some 3⟩, rules := [{ kind := .effect, who := "date of receipt of reconsideration", what := "presumed 5 calendar days after reconsideration date", exc := ["evidence to the contrary"], quote := "presumed to be 5 calendar days" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1002», "a/4", some 4⟩, rules := [{ kind := .effect, who := "hearing request filing date", what := "date received by office specified in reconsideration", quote := "considered as filed on the date" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1002», "b", some 5⟩, rules := [{ kind := .right, who := "party", what := "hearing before an ALJ", cond := ["escalation requested", "QIC fails to timely decide", "AIC met"], refs := [⟨UsLaw.Cfr.T42.«s405.970», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1006», "", none⟩], quote := "right to a hearing before an" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1002», "b/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1002», "b/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1002», "b/3", some 8⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s405_1004 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1004»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1004», "a", some 0⟩, rules := [{ kind := .right, who := "party to QIC dismissal", what := "have dismissal reviewed by ALJ or attorney adjudicator", cond := ["a/1", "a/2"], quote := "right to have the dismissal reviewed" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1004», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "party", what := "file written request for review within 60 days", when := "60 days after notice receipt", quote := "files a written request for review" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1004», "a/2", some 2⟩, rules := [{ kind := .duty, who := "party", what := "meet amount in controversy requirements of § 405.1006", refs := [⟨UsLaw.Cfr.T42.«s405.1006», "", none⟩], quote := "meets the amount in controversy requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1004», "a/3", some 3⟩, rules := [{ kind := .effect, who := "date of receipt of dismissal", what := "presumed 5 calendar days after dismissal notice date", exc := ["evidence to the contrary"], quote := "presumed to be 5 calendar days" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1004», "a/4", some 4⟩, rules := [{ kind := .effect, who := "request for review", what := "considered filed on date received by specified office", quote := "considered as filed on the date" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1004», "b", some 5⟩, rules := [{ kind := .duty, who := "ALJ or attorney adjudicator", what := "vacate dismissal and remand case to QIC", cond := ["QIC dismissal was in error"], refs := [⟨UsLaw.Cfr.T42.«s405.1056», "", none⟩], quote := "vacates the dismissal and remands the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1004», "c", some 6⟩, rules := [{ kind := .duty, who := "ALJ or attorney adjudicator", what := "issue notice of decision affirming QIC dismissal", cond := ["affirming QIC dismissal"], refs := [⟨UsLaw.Cfr.T42.«s405.1046», "b", some 5⟩], quote := "issues a notice of decision affirming" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1004», "d", some 7⟩, rules := [{ kind := .permission, who := "ALJ or attorney adjudicator", what := "dismiss request for review of QIC dismissal", refs := [⟨UsLaw.Cfr.T42.«s405.1052», "b", some 14⟩], quote := "may dismiss the request for review" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s405_1006 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1006»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1006», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1006», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Common issues of law and fact", what := "claims denied or reduced for similar reasons and facts", scope := "aggregating claims under section", quote := "Common issues of law and fact" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1006», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Delivery of similar or related services", what := "like or coordinated services or items provided to beneficiaries", scope := "aggregating claims under section", quote := "Delivery of similar or related services" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1006», "b", some 3⟩, rules := [{ kind := .duty, who := "party", what := "meet amount in controversy requirements to obtain hearing", quote := "must meet the amount in controversy" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1006», "b/1", some 4⟩, rules := [{ kind := .effect, who := "required amount remaining in controversy", what := "$100 increased by CPI medical care increase", amt := "$100", quote := "required amount remaining in controversy must" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1006», "b/2", some 5⟩, rules := [{ kind := .effect, who := "required amount remaining in controversy", what := "rounded to nearest multiple of $10", quote := "rounded to the nearest multiple of" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1006», "c", some 6⟩, rules := [{ kind := .duty, who := "party", what := "meet amount in controversy to obtain judicial review", when := "at time requesting judicial review", quote := "must meet the amount in controversy" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1006», "c/1", some 7⟩, rules := [{ kind := .effect, who := "required amount remaining in controversy", what := "$1,000 or more adjusted under b/1 and b/2", amt := "$1,000", refs := [⟨UsLaw.Cfr.T42.«s405.1006», "b/1", some 4⟩, ⟨UsLaw.Cfr.T42.«s405.1006», "b/2", some 5⟩], quote := "must be $1,000 or more" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1006», "c/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1006», "d", some 9⟩, rules := [{ kind := .effect, who := "amount remaining in controversy", what := "actual charges reduced by Medicare payments and cost-sharing", refs := [⟨UsLaw.Cfr.T42.«s405.1006», "d/i", some 10⟩, ⟨UsLaw.Cfr.T42.«s405.1006», "d/ii", some 11⟩], quote := "computed as the actual amount charged" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1006», "d/i", some 10⟩, rules := [{ kind := .effect, who := "amount remaining in controversy", what := "reduced by Medicare payments already made or awarded", quote := "Medicare payments already made or awarded" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1006», "d/ii", some 11⟩, rules := [{ kind := .effect, who := "amount remaining in controversy", what := "reduced by deductible and coinsurance collectible; special rules", quote := "deductible and/or coinsurance amounts that may" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1006», "e", some 12⟩, rules := [{ kind := .permission, who := "appellant", what := "aggregate two or more claims for ALJ hearing", cond := ["e/i", "e/ii", "e/iii"], quote := "aggregate two or more claims to" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1006», "e/i", some 13⟩, rules := [{ kind := .effect, who := "aggregated claims", what := "previously reconsidered by a QIC", quote := "previously reconsidered by a QIC" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1006», "e/ii", some 14⟩, rules := [{ kind := .procedure, who := "appellant", what := "request aggregation within 60 calendar days of reconsiderations", when := "within 60 calendar days after receipt", quote := "requests aggregation of claims appealed in" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1006», "e/iii", some 15⟩, rules := [{ kind := .effect, who := "single or multiple appellant claims", what := "involve related services or common issues; combine parts", quote := "involve the delivery of similar or" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1006», "i", some 16⟩, rules := [{ kind := .effect, who := "aggregated escalated claims", what := "pending before QIC in same reconsideration request", quote := "pending before the QIC in conjunction" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1006», "ii", some 17⟩, rules := [{ kind := .procedure, who := "appellant", what := "request aggregation in escalation request; content requirements", quote := "requests aggregation of the claims for" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1006», "ii/1", some 18⟩, rules := [{ kind := .duty, who := "appellant", what := "specify all claims sought to be aggregated", quote := "Specify all of the claims the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1006», "ii/2", some 19⟩, rules := [{ kind := .duty, who := "appellant", what := "state why claims involve common issues or related services", quote := "State why the appellant(s) believes that" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s405_1008 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1008»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1008», "", none⟩, rules := [{ kind := .effect, who := "hearing request filer and reconsideration parties", what := "are parties to proceedings on ALJ hearing request", refs := [⟨UsLaw.Cfr.T42.«s405.1012», "", none⟩], quote := "are parties to the proceedings on" }] }],
-    worded := [none] }
-
-noncomputable def c_s405_1010 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1010»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1010», "a/1", some 1⟩, rules := [{ kind := .permission, who := "CMS or contractor", what := "elect to participate upon filing notice of intent", refs := [⟨UsLaw.Cfr.T42.«s405.1010», "b", some 3⟩], quote := "elect to participate in the proceedings" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1010», "a/2", some 2⟩, rules := [{ kind := .power, who := "ALJ", what := "request but not require CMS or contractor participation", quote := "may request, but may not require" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1010», "b", some 3⟩, rules := [{ kind := .duty, who := "CMS or contractor", what := "send written notice of intent to participate", cond := ["electing to participate before hearing notice"], refs := [⟨UsLaw.Cfr.T42.«s405.1010», "b/i", some 4⟩, ⟨UsLaw.Cfr.T42.«s405.1010», "b/ii", some 5⟩], quote := "must send written notice of its" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1010», "b/i", some 4⟩, rules := [{ kind := .duty, who := "CMS or contractor", what := "send notice to ALJ, adjudicator, or Chief designee", quote := "assigned ALJ or attorney adjudicator, or" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1010», "b/ii", some 5⟩, rules := [{ kind := .duty, who := "CMS or contractor", what := "send notice to parties; rules for hearing notices", quote := "parties who were sent a copy" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1010», "i", some 6⟩, rules := [{ kind := .duty, who := "CMS or contractor", what := "send election within 30 days of filing notice", cond := ["no hearing scheduled"], when := "within 30 calendar days after notification", quote := "no later than 30 calendar days" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1010», "ii", some 7⟩, rules := [{ kind := .duty, who := "CMS or contractor", what := "send election within 10 days of notice receipt", cond := ["hearing scheduled"], when := "within 10 calendar days after receipt", quote := "no later than 10 calendar days" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1010», "ii/i", some 8⟩, rules := [{ kind := .duty, who := "CMS or contractor", what := "submit position paper or testimony within specified timeframes", exc := ["ALJ or adjudicator grants additional time"], quote := "position paper or written testimony must" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1010», "ii/ii", some 9⟩, rules := [{ kind := .duty, who := "CMS or contractor", what := "send copy of submission to OMHA and parties", refs := [⟨UsLaw.Cfr.T42.«s405.1010», "ii/ii/A", some 10⟩, ⟨UsLaw.Cfr.T42.«s405.1010», "ii/ii/B", some 11⟩], quote := "A copy of any position paper" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1010», "ii/ii/A", some 10⟩, rules := [{ kind := .duty, who := "CMS or contractor", what := "send copy to parties entitled to election notice", cond := ["submitted before receipt of hearing notice"], refs := [⟨UsLaw.Cfr.T42.«s405.1010», "b", some 3⟩], quote := "parties that are required to be" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1010», "ii/ii/B", some 11⟩, rules := [{ kind := .duty, who := "CMS or contractor", what := "send copy to parties sent notice of hearing", cond := ["submitted after receipt of hearing notice"], quote := "parties who were sent a copy" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1010», "ii/iii", some 12⟩, rules := [{ kind := .effect, who := "position paper or written testimony", what := "not considered if not timely submitted or sent", quote := "will not be considered in deciding" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1010», "ii/d/1", some 14⟩, rules := [{ kind := .prohibition, who := "entity electing participant status", what := "participate in oral hearing if party already exists", refs := [⟨UsLaw.Cfr.T42.«s405.1012», "", none⟩], quote := "may participate in the oral hearing" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1010», "ii/d/2", some 15⟩, rules := [{ kind := .effect, who := "entities electing participant status", what := "only first responding entity participates in oral hearing", refs := [⟨UsLaw.Cfr.T42.«s405.1012», "", none⟩], quote := "only the first entity to file" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1010», "ii/d/3", some 16⟩, rules := [{ kind := .power, who := "ALJ", what := "grant leave to precluded entity; call witness; invalidity", refs := [⟨UsLaw.Cfr.T42.«s405.1012», "", none⟩], quote := "grant leave to the precluded entity" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16] }
-
-noncomputable def c_s405_1012 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1012»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1012», "a/1", some 1⟩, rules := [{ kind := .permission, who := "CMS or contractor", what := "elect to be party to hearing within 10 days", exc := ["hearing request filed by unrepresented beneficiary"], when := "within 10 days after notice receipt", refs := [⟨UsLaw.Cfr.T42.«s405.1012», "b", some 3⟩], quote := "elect to be a party to" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1012», "a/2", some 2⟩, rules := [{ kind := .power, who := "ALJ", what := "request but not require CMS or contractor party status", exc := ["hearing request filed by unrepresented beneficiary"], quote := "may request, but may not require" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1012», "b", some 3⟩, rules := [{ kind := .duty, who := "CMS or contractor", what := "send written notice of intent to be party", quote := "must send written notice to the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1012», "c/1", some 5⟩, rules := [{ kind := .permission, who := "CMS or contractor", what := "file papers, submit evidence, testify, call and cross-examine", quote := "file position papers, submit evidence, provide" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1012», "c/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1012», "c/2/i", some 7⟩, rules := [{ kind := .duty, who := "CMS or contractor", what := "submit paper, testimony, or evidence 5 days before hearing", exc := ["ALJ grants additional time"], when := "no later than 5 days prior", quote := "submitted no later than 5 calendar" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1012», "c/2/ii", some 8⟩, rules := [{ kind := .duty, who := "CMS or contractor", what := "send copy of submission to OMHA and noticed parties", refs := [⟨UsLaw.Cfr.T42.«s405.1012», "c/2/i", some 7⟩], quote := "A copy of any position paper" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1012», "c/2/iii", some 9⟩, rules := [{ kind := .effect, who := "position paper, written testimony, or evidence", what := "not considered if untimely submitted or sent", quote := "will not be considered in deciding" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1012», "d/1", some 11⟩, rules := [{ kind := .effect, who := "electing entities", what := "first becomes party, others become participants unless granted leave", refs := [⟨UsLaw.Cfr.T42.«s405.1010», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1012», "d/2", some 12⟩], quote := "first entity to file its election" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1012», "d/2", some 12⟩, rules := [{ kind := .power, who := "ALJ", what := "grant leave to be party if necessary", cond := ["precluded under paragraph (d)(1)"], refs := [⟨UsLaw.Cfr.T42.«s405.1012», "d/1", some 11⟩], quote := "grant leave to be a party" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1012», "e/1", some 14⟩, rules := [{ kind := .power, who := "ALJ", what := "determine CMS or contractor election is invalid", quote := "determine that a CMS or contractor" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1012», "e/2", some 15⟩, rules := [{ kind := .duty, who := "ALJ", what := "send written notice of invalid election", refs := [⟨UsLaw.Cfr.T42.«s405.1012», "e/2/i", some 16⟩, ⟨UsLaw.Cfr.T42.«s405.1012», "e/2/ii", some 17⟩], quote := "written notice must be sent to" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1012», "e/2/i", some 16⟩, rules := [{ kind := .duty, who := "ALJ", what := "send invalid election notice by decision or dismissal date", cond := ["election submitted after hearing occurred"], quote := "no later than the date the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1012», "e/2/ii", some 17⟩, rules := [{ kind := .duty, who := "ALJ", what := "send invalid election notice prior to hearing; oral notice", cond := ["election submitted before hearing occurs"], quote := "must be sent prior to the" }] }],
-    worded := [some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s405_1014 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1014»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1014», "a/1", some 1⟩, rules := [{ kind := .duty, who := "appellant", what := "submit request for ALJ hearing or QIC dismissal review in writing", quote := "must be made in writing." }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1014», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "appellant", what := "include beneficiary name, address, Medicare number, and phone if unrepresented party", quote := "The request must include all" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1014», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "appellant", what := "include appellant name, address, and telephone number", cond := ["appellant is not the beneficiary"], quote := "The request must include all" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1014», "a/1/iii", some 4⟩, rules := [{ kind := .duty, who := "appellant", what := "include designated representative name, address, and telephone number", cond := ["designated representative exists"], quote := "The request must include all" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1014», "a/1/iv", some 5⟩, rules := [{ kind := .duty, who := "appellant", what := "include appeal number or document control number assigned to QIC notice", cond := ["appeal number or DCN exists"], quote := "The request must include all" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1014», "a/1/v", some 6⟩, rules := [{ kind := .duty, who := "appellant", what := "include dates of service of claim being appealed", cond := ["applicable"], quote := "The request must include all" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1014», "a/1/vi", some 7⟩, rules := [{ kind := .duty, who := "appellant", what := "include reasons appellant disagrees with QIC reconsideration or determination", quote := "The request must include all" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1014», "a/2", some 8⟩, rules := [{ kind := .duty, who := "appellant", what := "submit statement of additional evidence and date it will be submitted", quote := "The appellant must submit a statement" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1014», "a/3", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1014», "a/3/i", some 10⟩, rules := [{ kind := .duty, who := "appellant", what := "include information in paragraphs (a)(1) and (2) for each sample claim", cond := ["appealing statistical sample or extrapolation"], refs := [⟨UsLaw.Cfr.T42.«s405.1014», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s405.1014», "a/2", some 8⟩], quote := "Include the information in paragraphs" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1014», "a/3/ii", some 11⟩, rules := [{ kind := .duty, who := "appellant", what := "file hearing request for all sampled claims within 60 days", cond := ["appealing statistical sample or extrapolation"], when := "within 60 calendar days of receiving last reconsideration", quote := "File the request for hearing" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1014», "a/3/iii", some 12⟩, rules := [{ kind := .duty, who := "appellant", what := "assert reasons disagreeing with statistical sample or extrapolation", cond := ["appealing statistical sample or extrapolation"], quote := "Assert the reasons the appellant" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1014», "b/1", some 14⟩, rules := [{ kind := .procedure, who := "OMHA", what := "provide appellant opportunity to complete incomplete request and dismiss upon noncompletion", refs := [⟨UsLaw.Cfr.T42.«s405.1014», "a/1", some 1⟩], quote := "If a request is not complete," }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1014», "b/2", some 15⟩, rules := [{ kind := .procedure, who := "OMHA", what := "consider supporting materials submitted in determining whether request is complete", quote := "materials will be considered in determining" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1014», "c", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1014», "c/1", some 17⟩, rules := [{ kind := .procedure, who := "appellant", what := "file request within 60 days of receiving notice", exc := ["appeal is of extrapolations"], when := "within 60 calendar days of notice", refs := [⟨UsLaw.Cfr.T42.«s405.1014», "a/3/ii", some 11⟩], quote := "Within 60 calendar days from" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1014», "c/2", some 18⟩, rules := [{ kind := .duty, who := "OMHA", what := "notify appellant of receipt date and commencement of adjudication time frame", cond := ["filed timely with other office"], refs := [⟨UsLaw.Cfr.T42.«s405.1016», "", none⟩], quote := "OMHA must notify the appellant" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1014», "d/1", some 20⟩, rules := [{ kind := .duty, who := "appellant", what := "send copy of request and necessary materials to other parties", refs := [⟨UsLaw.Cfr.T42.«s405.1014», "b", some 13⟩], quote := "The appellant must send a copy" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1014», "d/2", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1014», "d/2/i", some 22⟩, rules := [{ kind := .definition, who := "evidence of copy sent", what := "includes certification on standard form that copy is being sent", refs := [⟨UsLaw.Cfr.T42.«s405.1014», "d/1", some 20⟩], quote := "Certification on the standard form" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1014», "d/2/ii", some 23⟩, rules := [{ kind := .definition, who := "evidence of copy sent", what := "includes indication on request that copy is being sent", refs := [⟨UsLaw.Cfr.T42.«s405.1014», "d/1", some 20⟩], quote := "An indication, such as a copy" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1014», "d/2/iii", some 24⟩, rules := [{ kind := .definition, who := "evidence of copy sent", what := "includes affidavit or certificate of service identifying recipient and contents", refs := [⟨UsLaw.Cfr.T42.«s405.1014», "d/1", some 20⟩], quote := "An affidavit or certificate of service" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1014», "d/2/iv", some 25⟩, rules := [{ kind := .definition, who := "evidence of copy sent", what := "includes mailing or shipping receipt identifying recipient and contents", refs := [⟨UsLaw.Cfr.T42.«s405.1014», "d/1", some 20⟩], quote := "A mailing or shipping receipt" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1014», "d/3", some 26⟩, rules := [{ kind := .procedure, who := "OMHA", what := "provide additional opportunity to send copies and dismiss request upon failure", exc := ["appellant is unrepresented beneficiary"], refs := [⟨UsLaw.Cfr.T42.«s405.1014», "d/1", some 20⟩], quote := "the appellant will be provided" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1014», "e/1", some 28⟩, rules := [{ kind := .permission, who := "appellant", what := "request extension of filing time for good cause", cond := ["request not filed within 60 days"], when := "not filed within 60 calendar days", refs := [⟨UsLaw.Cfr.T42.«s405.942», "b/2", some 8⟩, ⟨UsLaw.Cfr.T42.«s405.942», "b/3", some 12⟩], quote := "an appellant may request an extension" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1014», "e/2", some 29⟩, rules := [{ kind := .duty, who := "appellant", what := "file written extension request giving reasons why filing was late", refs := [⟨UsLaw.Cfr.T42.«s405.1014», "e/1", some 28⟩], quote := "Any request for an extension of" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1014», "e/3", some 30⟩, rules := [{ kind := .power, who := "ALJ or attorney adjudicator", what := "find good cause for missing deadline to file hearing or review", refs := [⟨UsLaw.Cfr.T42.«s405.942», "b/2", some 8⟩, ⟨UsLaw.Cfr.T42.«s405.942», "b/3", some 12⟩], quote := "An ALJ or attorney adjudicator may" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1014», "e/4", some 31⟩, rules := [{ kind := .effect, who := "adjudication period", what := "begins on date ALJ or attorney adjudicator grants extension request", cond := ["request for hearing not timely filed"], refs := [⟨UsLaw.Cfr.T42.«s405.1016», "", none⟩], quote := "any applicable adjudication period in § 405.1016" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1014», "e/5", some 32⟩, rules := [{ kind := .right, who := "OMHA", what := "extension determination is not subject to further review", quote := "A determination granting a request to" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 17, some 18, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 28, some 29, some 30, some 31, some 32] }
-
-noncomputable def c_s405_1016 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1016»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1016», "a", some 0⟩, rules := [{ kind := .duty, who := "ALJ or attorney adjudicator", what := "issue decision, dismissal order, or remand within 90 days", when := "within 90 calendar days of request receipt", quote := "an ALJ or attorney adjudicator issues" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1016», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "OMHA", what := "adjudication period begins on receipt of timely request or extension grant", refs := [⟨UsLaw.Cfr.T42.«s405.1016», "a", some 0⟩], quote := "adjudication period specified in paragraph (a)" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1016», "b/2", some 3⟩, rules := [{ kind := .effect, who := "remanded appeal", what := "subject to paragraph (a) adjudication time frame beginning on receipt", refs := [⟨UsLaw.Cfr.T42.«s405.1016», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s405.1016», "c", some 4⟩], quote := "remanded appeal will be subject to" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1016», "c", some 4⟩, rules := [{ kind := .duty, who := "ALJ or attorney adjudicator", what := "issue decision, dismissal, or remand within 180 days of escalation", when := "within 180 calendar days of escalation receipt", refs := [⟨UsLaw.Cfr.T42.«s405.970», "", none⟩], quote := "an ALJ or attorney adjudicator issues" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1016», "d/1", some 6⟩, rules := [{ kind := .permission, who := "appellant", what := "waive adjudication period for specific agreed period", refs := [⟨UsLaw.Cfr.T42.«s405.1016», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s405.1016», "c", some 4⟩], quote := "appellant may waive the adjudication period" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1016», "d/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1016», "d/2/i", some 8⟩, rules := [{ kind := .effect, who := "adjudication periods", what := "extended by duration of stay of action ordered by court", refs := [⟨UsLaw.Cfr.T42.«s405.1016», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s405.1016», "c", some 4⟩], quote := "duration of a stay of action" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1016», "d/2/ii", some 9⟩, rules := [{ kind := .effect, who := "adjudication periods", what := "extended by duration of stay of proceedings granted on motion", cond := ["no other party filed hearing request"], refs := [⟨UsLaw.Cfr.T42.«s405.1016», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s405.1016», "c", some 4⟩], quote := "duration of a stay of proceedings" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1016», "e", some 10⟩, rules := [{ kind := .right, who := "filing party", what := "escalate appeal to Council if adjudication period exceeded", refs := [⟨UsLaw.Cfr.T42.«s405.1016», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s405.1016», "d", some 5⟩, ⟨UsLaw.Cfr.T42.«s405.1016», "f", some 11⟩], quote := "party that filed the request for" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1016», "f", some 11⟩, rules := [{ kind := .permission, who := "appellant", what := "escalate appeal to Council by filing written request with OMHA", cond := ["appeal pending at end of adjudication period"], refs := [⟨UsLaw.Cfr.T42.«s405.1016», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s405.1016», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s405.1016», "c", some 4⟩, ⟨UsLaw.Cfr.T42.«s405.1016», "d", some 5⟩], quote := "may exercise the option of escalating" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1016», "f/i", some 12⟩, rules := [{ kind := .duty, who := "OMHA", what := "send notice to appellant regarding inability to issue decision and escalation", cond := ["escalation requirements met and cannot decide within 5 days"], refs := [⟨UsLaw.Cfr.T42.«s405.1016», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s405.1016», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s405.1016», "c", some 4⟩, ⟨UsLaw.Cfr.T42.«s405.1016», "d", some 5⟩, ⟨UsLaw.Cfr.T42.«s405.1016», "f", some 11⟩, ⟨UsLaw.Cfr.T42.«s405.1102», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s405.1108», "", none⟩], quote := "Send a notice to the appellant" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1016», "f/ii", some 13⟩, rules := [{ kind := .duty, who := "OMHA", what := "forward case file to Council or send invalidation notice within 5 days", refs := [⟨UsLaw.Cfr.T42.«s405.1016», "f", some 11⟩], quote := "Forward the case file to the" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s405_1018 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1018»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1018», "a", some 0⟩, rules := [{ kind := .duty, who := "party", what := "submit all evidence with request, by specified date, or within 10 days", when := "within 10 calendar days of notice", refs := [⟨UsLaw.Cfr.T42.«s405.1014», "a/2", some 8⟩], quote := "parties must submit all written or" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1018», "b", some 1⟩, rules := [{ kind := .effect, who := "adjudication period", what := "extended by days between 10 days after notice and evidence receipt", cond := ["evidence submitted later than 10 days"], refs := [⟨UsLaw.Cfr.T42.«s405.1016», "", none⟩], quote := "any applicable adjudication period specified in" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1018», "c/1", some 3⟩, rules := [{ kind := .duty, who := "provider, supplier, or represented beneficiary", what := "submit statement explaining why evidence was not previously submitted", refs := [⟨UsLaw.Cfr.T42.«s405.1028», "", none⟩], quote := "must be accompanied by a statement" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1018», "c/2", some 4⟩, rules := [{ kind := .effect, who := "submitted evidence", what := "will not be considered", exc := ["explanatory statement included"], refs := [⟨UsLaw.Cfr.T42.«s405.1018», "c/1", some 3⟩], quote := "evidence will not be considered." }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1018», "d/1", some 6⟩, rules := [{ kind := .exemption, who := "oral hearing testimony or unrepresented beneficiary evidence", what := "exempt from paragraphs (a) and (b) evidence submission requirements", refs := [⟨UsLaw.Cfr.T42.«s405.1018», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s405.1018», "b", some 1⟩], quote := "do not apply to oral testimony" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1018», "d/2", some 7⟩, rules := [{ kind := .exemption, who := "specified entities and oral hearing testimony", what := "exempt from paragraph (c) explanatory statement requirements", refs := [⟨UsLaw.Cfr.T42.«s405.1018», "c/1", some 3⟩, ⟨UsLaw.Cfr.T42.«s405.1018», "c/2", some 4⟩], quote := "requirements in paragraph (c) of this" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 6, some 7] }
-
-noncomputable def c_s405_1020 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1020»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1020», "a", some 0⟩, rules := [{ kind := .power, who := "ALJ", what := "set time and place for hearing", quote := "sets the time and place for" },
-        { kind := .power, who := "ALJ", what := "change time and place of hearing", cond := ["necessary"], quote := "may change the time and place" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1020», "b", some 1⟩, rules := [{ kind := .duty, who := "ALJ", what := "direct unrepresented beneficiary appearance by VTC", cond := ["ALJ finds VTC technology is available"], exc := ["ALJ finds good cause for in-person appearance"], quote := "will direct that the appearance of an" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1020», "b/i", some 2⟩, rules := [{ kind := .permission, who := "ALJ", what := "offer to conduct hearing by telephone", cond := ["record suggests telephone may be more convenient"], quote := "may also offer to conduct a hearing" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1020», "b/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1020», "b/ii/A", some 4⟩, rules := [{ kind := .power, who := "ALJ", what := "find good cause for in-person hearing", cond := ["with concurrence of Chief ALJ or designee", "VTC or telephone technology is not available"], refs := [⟨UsLaw.Cfr.T42.«s405.1020», "b/ii", some 3⟩], quote := "may find good cause that an in-person" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1020», "b/ii/B", some 5⟩, rules := [{ kind := .power, who := "ALJ", what := "find good cause for in-person hearing", cond := ["with concurrence of Chief ALJ or designee", "special or extraordinary circumstances exist"], refs := [⟨UsLaw.Cfr.T42.«s405.1020», "b/ii", some 3⟩], quote := "may find good cause that an in-person" },
-        { kind := .duty, who := "ALJ", what := "direct individual appearance by telephone", exc := ["unrepresented beneficiary who filed request", "ALJ finds good cause for other means"], refs := [⟨UsLaw.Cfr.T42.«s405.1020», "b/ii", some 3⟩], quote := "will direct that the appearance of an individual" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1020», "i", some 6⟩, rules := [{ kind := .power, who := "ALJ", what := "find good cause for appearance by VTC", cond := ["VTC is necessary to examine facts"], quote := "may find good cause for an appearance" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1020», "ii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1020», "ii/A", some 8⟩, rules := [{ kind := .power, who := "ALJ", what := "find good cause for in-person hearing", cond := ["with concurrence of Chief ALJ or designee", "VTC and telephone technology are not available"], refs := [⟨UsLaw.Cfr.T42.«s405.1020», "ii", some 7⟩], quote := "also may find good cause that an" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1020», "ii/B", some 9⟩, rules := [{ kind := .power, who := "ALJ", what := "find good cause for in-person hearing", cond := ["with concurrence of Chief ALJ or designee", "special or extraordinary circumstances exist"], refs := [⟨UsLaw.Cfr.T42.«s405.1020», "ii", some 7⟩], quote := "also may find good cause that an" },
-        { kind := .duty, who := "OMHA", what := "send notice of hearing", refs := [⟨UsLaw.Cfr.T42.«s405.1010», "b", some 3⟩], quote := "notice of hearing is sent to all" },
-        { kind := .duty, who := "notice of hearing", what := "require parties to reply", quote := "will require all parties to the ALJ" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1020», "ii/B/i", some 10⟩, rules := [{ kind := .duty, who := "party to ALJ hearing", what := "acknowledge attendance plans or object to time or place", refs := [⟨UsLaw.Cfr.T42.«s405.1020», "ii/B", some 9⟩], quote := "Acknowledging whether they plan to attend" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1020», "ii/B/ii", some 11⟩, rules := [{ kind := .duty, who := "entity or organization party or representative", what := "specify who plans to attend and in what capacity", refs := [⟨UsLaw.Cfr.T42.«s405.1020», "ii/B", some 9⟩], quote := "specifying who from the entity or organization" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1020», "ii/B/iii", some 12⟩, rules := [{ kind := .duty, who := "party to ALJ hearing", what := "list witnesses who will testify at hearing", refs := [⟨UsLaw.Cfr.T42.«s405.1020», "ii/B", some 9⟩], quote := "Listing the witnesses who will be providing" },
-        { kind := .duty, who := "notice of hearing", what := "require CMS or contractor to reply", quote := "will require CMS or a contractor that" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1020», "ii/B/d", some 13⟩, rules := [{ kind := .right, who := "party", what := "waive right to hearing and request record decision", refs := [⟨UsLaw.Cfr.T42.«s405.1038», "b", some 1⟩], quote := "may also waive the right to a" },
-        { kind := .power, who := "ALJ", what := "require parties to attend hearing", cond := ["necessary to decide the case"], refs := [⟨UsLaw.Cfr.T42.«s405.1000», "", none⟩], quote := "may require the parties to attend" },
-        { kind := .power, who := "ALJ", what := "hold hearing to obtain non-party testimony", cond := ["necessary to obtain testimony from non-party"], quote := "may still hold a hearing to obtain" },
-        { kind := .duty, who := "ALJ", what := "give parties opportunity to appear when testimony given", refs := [⟨UsLaw.Cfr.T42.«s405.1020», "ii/B/d", some 13⟩], quote := "will give the parties the opportunity to" },
-        { kind := .duty, who := "party", what := "notify ALJ of time and place objection", cond := ["party objects to time and place"], when := "at earliest possible opportunity before hearing", quote := "must notify the ALJ at the earliest" },
-        { kind := .duty, who := "party objecting to time and place", what := "state reason for objection and desired time and place", quote := "must state the reason for the objection" },
-        { kind := .duty, who := "party objecting to time and place", what := "submit request in writing", exc := ["oral emergency request day prior or day of"], quote := "request must be in writing, except that" },
-        { kind := .duty, who := "ALJ", what := "document oral rescheduling request in writing", quote := "must document all oral requests for a" },
-        { kind := .power, who := "ALJ", what := "change time or place of hearing", cond := ["party has good cause"], quote := "may change the time or place of" },
-        { kind := .effect, who := "request for in-person or VTC hearing", what := "objection and request considered under paragraph (i)", refs := [⟨UsLaw.Cfr.T42.«s405.1020», "ii/B/d/4", some 17⟩, ⟨UsLaw.Cfr.T42.«s405.1020», "ii/B/d/5", some 18⟩], quote := "objection and request are considered in paragraph" },
-        { kind := .power, who := "ALJ", what := "find good cause for changing time or place", cond := ["party or representative unable to attend", "physical/mental condition, injury, or family death"], refs := [⟨UsLaw.Cfr.T42.«s405.1020», "ii/B/d/1", some 14⟩], quote := "can find good cause for changing the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1020», "ii/B/d/1", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1020», "ii/B/d/2", some 15⟩, rules := [{ kind := .power, who := "ALJ", what := "find good cause for changing time or place", cond := ["severe weather makes travel impossible"], refs := [⟨UsLaw.Cfr.T42.«s405.1020», "ii/B/d", some 13⟩], quote := "Severe weather conditions make it impossible to" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1020», "ii/B/d/3", some 16⟩, rules := [{ kind := .power, who := "ALJ", what := "find good cause for changing time or place", cond := ["good cause exists under paragraph (g)"], refs := [⟨UsLaw.Cfr.T42.«s405.1020», "ii/B/d", some 13⟩], quote := "Good cause exists as set forth in" },
-        { kind := .duty, who := "ALJ", what := "consider party reason, facts, and administration impact", when := "determining good cause under paragraph (g)", quote := "ALJ considers the party's reason for" },
-        { kind := .effect, who := "adjudication period", what := "exclude time between scheduled and new hearing dates", cond := ["hearing postponed at appellant's request"], refs := [⟨UsLaw.Cfr.T42.«s405.1016», "", none⟩], quote := "time between the originally scheduled hearing date" },
-        { kind := .duty, who := "objecting party", what := "notify ALJ and request VTC or in-person hearing", cond := ["objecting to VTC or telephone hearing"], when := "earliest possible opportunity before hearing", quote := "must notify the ALJ at the earliest" },
-        { kind := .duty, who := "party requesting in-person or VTC", what := "state reason and desired time or place", quote := "must state the reason for the objection" },
-        { kind := .duty, who := "party requesting in-person or VTC", what := "submit request in writing", quote := "request must be in writing." }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1020», "ii/B/d/4", some 17⟩, rules := [{ kind := .duty, who := "ALJ", what := "issue decision, dismissal, or remand within time frame", cond := ["in-person or VTC request granted"], exc := ["party agrees in writing to waive time"], refs := [⟨UsLaw.Cfr.T42.«s405.1016», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1020», "ii/B/d/3", some 16⟩], quote := "issues a decision, dismissal, or remand" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1020», "ii/B/d/5", some 18⟩, rules := [{ kind := .power, who := "ALJ", what := "grant request and reschedule hearing", cond := ["good cause found", "concurrence of Chief ALJ for in-person"], quote := "may grant the request, with the concurrence" },
-        { kind := .exemption, who := "unrepresented beneficiary", what := "good cause requirement for VTC hearing request", cond := ["unrepresented beneficiary objects to telephone hearing"], quote := "Good cause is not required for a" },
-        { kind := .duty, who := "OMHA", what := "send amended notice of hearing", cond := ["ALJ changes time or place"], refs := [⟨UsLaw.Cfr.T42.«s405.1022», "a", some 0⟩], quote := "amended notice of hearing must be sent" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s405_1022 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1022»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1022», "a", some 0⟩, rules := [{ kind := .duty, who := "OMHA", what := "mail, transmit, or serve notice of hearing", exc := ["recipient indicates in writing refusal"], when := "at least 20 calendar days before hearing", quote := "notice of the hearing will be mailed" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1022», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1022», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "notice of hearing", what := "contain statement of appeal issues", refs := [⟨UsLaw.Cfr.T42.«s405.1022», "b/1", some 2⟩], quote := "statement that the issues before the ALJ" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1022», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "notice of hearing", what := "contain statement of specific new issues considered", refs := [⟨UsLaw.Cfr.T42.«s405.1022», "b/1", some 2⟩, ⟨UsLaw.Cfr.T42.«s405.1032», "", none⟩], quote := "statement of any specific new issues the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1022», "b/2", some 5⟩, rules := [{ kind := .duty, who := "notice of hearing", what := "inform parties they may designate representative", quote := "notice will inform the parties that they" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1022», "b/3", some 6⟩, rules := [{ kind := .duty, who := "notice of hearing", what := "include change procedures, dismissal reminder, scheduling info", quote := "notice must include an explanation of the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1022», "b/4", some 7⟩, rules := [{ kind := .duty, who := "OMHA", what := "inform appellant whether appearance is VTC, telephone, or in-person", quote := "appellant will also be told if his" },
-        { kind := .duty, who := "notice of hearing", what := "advise scheduled place is VTC site and explain", cond := ["appearance scheduled by VTC"], quote := "notice of hearing will advise that the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1022», "b/5", some 8⟩, rules := [{ kind := .duty, who := "notice of hearing", what := "advise parties of procedures to request in-person hearing", refs := [⟨UsLaw.Cfr.T42.«s405.1020», "i", some 6⟩], quote := "notice advises the appellant or other parties" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1022», "c/1", some 10⟩, rules := [{ kind := .duty, who := "OMHA", what := "attempt to contact party for explanation", cond := ["party does not acknowledge receipt"], quote := "OMHA attempts to contact the party for" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1022», "c/2", some 11⟩, rules := [{ kind := .duty, who := "OMHA", what := "send copy of notice by certified mail", cond := ["party states notice was not received"], quote := "copy of the notice is sent to" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1022», "c/3", some 12⟩, rules := [{ kind := .permission, who := "party", what := "request that ALJ reschedule hearing", quote := "party may request that the ALJ reschedule" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12] }
-
-noncomputable def c_s405_1024 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1024»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1024», "a", some 0⟩, rules := [{ kind := .duty, who := "objecting party", what := "notify ALJ in writing of objections to issues", cond := ["party objects to notice issues"], when := "earliest opportunity, no later than 5 days", quote := "must notify the ALJ in writing at" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1024», "b", some 1⟩, rules := [{ kind := .duty, who := "objecting party", what := "state reasons and send copy to parties and CMS", quote := "party must state the reasons for his" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1024», "c", some 2⟩, rules := [{ kind := .duty, who := "ALJ", what := "decide objections in writing, conference, or hearing", quote := "ALJ makes a decision on the objections" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s405_1026 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1026»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1026», "a", some 0⟩, rules := [{ kind := .prohibition, who := "ALJ or attorney adjudicator", what := "adjudicate appeal", cond := ["prejudiced, partial, or interested in matter"], quote := "cannot adjudicate an appeal if he or" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1026», "b", some 1⟩, rules := [{ kind := .duty, who := "objecting party", what := "notify ALJ or attorney adjudicator of objection", cond := ["party objects to assigned adjudicator"], when := "within 10 days of notice or before decision", quote := "party must notify the ALJ within 10" },
-        { kind := .duty, who := "ALJ or attorney adjudicator", what := "consider objections and decide whether to proceed or withdraw", quote := "ALJ or attorney adjudicator considers the party's" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1026», "c", some 2⟩, rules := [{ kind := .duty, who := "OMHA", what := "assign another ALJ or attorney adjudicator", cond := ["ALJ or attorney adjudicator withdraws"], quote := "another ALJ or attorney adjudicator will be" },
-        { kind := .permission, who := "party", what := "present objections to Council", cond := ["ALJ or attorney adjudicator does not withdraw"], when := "after action issued", refs := [⟨UsLaw.Cfr.T42.«s405.1100», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1130», "", none⟩], quote := "party may, after the ALJ or attorney" },
-        { kind := .duty, who := "Council", what := "consider revising decision or dismissal or holding new hearing", cond := ["objections presented after action"], refs := [⟨UsLaw.Cfr.T42.«s405.1100», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1130», "", none⟩], quote := "Council will then consider whether the decision" },
-        { kind := .duty, who := "Council", what := "consider reasons for objection", cond := ["case escalated before ALJ decision"], quote := "Council considers the reasons the party objected" },
-        { kind := .power, who := "Council", what := "remand case to another ALJ for hearing and decision", cond := ["Council deems it necessary"], quote := "may remand the case to another ALJ" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1026», "d", some 3⟩, rules := [{ kind := .effect, who := "adjudication time frame", what := "extend by 14 calendar days", cond := ["party objects and adjudicator withdraws"], amt := "14 calendar days", refs := [⟨UsLaw.Cfr.T42.«s405.1016», "", none⟩], quote := "adjudication time frame that applies to the" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s405_1028 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1028»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1028», "a", some 0⟩, rules := [{ kind := .duty, who := "ALJ or attorney adjudicator", what := "examine new evidence for good cause", when := "after hearing requested but before held or decided", refs := [⟨UsLaw.Cfr.T42.«s405.1018», "", none⟩], quote := "ALJ or attorney adjudicator will examine any" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1028», "a/i", some 1⟩, rules := [{ kind := .duty, who := "ALJ or attorney adjudicator", what := "find good cause for new evidence", cond := ["material to reconsideration issue not previously identified"], refs := [⟨UsLaw.Cfr.T42.«s405.1028», "a", some 0⟩], quote := "ALJ or attorney adjudicator finds good cause" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1028», "a/ii", some 2⟩, rules := [{ kind := .duty, who := "ALJ", what := "find good cause for new evidence", cond := ["material to new issue under § 405.1032(b)(1)"], refs := [⟨UsLaw.Cfr.T42.«s405.1028», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1028», "a/iii", some 3⟩, rules := [{ kind := .duty, who := "ALJ or attorney adjudicator", what := "find good cause for new evidence", cond := ["reasonable attempts made before reconsideration issued"], refs := [⟨UsLaw.Cfr.T42.«s405.1028», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1028», "a/iv", some 4⟩, rules := [{ kind := .duty, who := "ALJ or attorney adjudicator", what := "find good cause for new evidence", cond := ["evidence demonstrated submitted to QIC before reconsideration"], refs := [⟨UsLaw.Cfr.T42.«s405.1028», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1028», "a/v", some 5⟩, rules := [{ kind := .duty, who := "ALJ or attorney adjudicator", what := "find good cause for new evidence", cond := ["party demonstrated could not obtain before reconsideration"], refs := [⟨UsLaw.Cfr.T42.«s405.1028», "a", some 0⟩], quote := "" },
-        { kind := .duty, who := "ALJ or attorney adjudicator", what := "exclude evidence from proceeding and consideration", cond := ["good cause does not exist"], quote := "must exclude the evidence from the proceeding" },
-        { kind := .duty, who := "ALJ", what := "notify parties whether evidence is considered", when := "as soon as possible, no later than hearing", quote := "ALJ must notify all parties and participants" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1028», "b", some 6⟩, rules := [{ kind := .power, who := "ALJ or attorney adjudicator", what := "exclude duplicative evidence from consideration", quote := "may exclude from consideration any evidence submitted" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s405_1030 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1030»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1030», "a", some 0⟩, rules := [{ kind := .effect, who := "hearing", what := "open to parties and necessary persons", quote := "hearing is open to the parties and" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1030», "b/1", some 2⟩, rules := [{ kind := .duty, who := "ALJ", what := "examine issues and question parties and witnesses", quote := "ALJ fully examines the issues, questions the" },
-        { kind := .power, who := "ALJ", what := "accept material evidence", refs := [⟨UsLaw.Cfr.T42.«s405.1018», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1028», "", none⟩], quote := "may accept evidence that is material to" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1030», "b/2", some 3⟩, rules := [{ kind := .power, who := "ALJ", what := "limit non-relevant, repetitive, or developed testimony", quote := "ALJ may limit testimony and/or argument" },
-        { kind := .permission, who := "ALJ", what := "provide opportunity for written statements and affidavits", quote := "ALJ may, but is not required to," },
-        { kind := .duty, who := "party or representative", what := "submit written statements within designated time frame", quote := "written statements and affidavits must be submitted" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1030», "b/3", some 4⟩, rules := [{ kind := .power, who := "ALJ", what := "excuse disruptive party or representative and continue hearing", cond := ["disruptive after warning"], quote := "ALJ may excuse the party or representative" },
-        { kind := .duty, who := "ALJ", what := "provide excused party opportunity for written statements", cond := ["party or representative excused"], quote := "ALJ will provide the party or representative" },
-        { kind := .permission, who := "excused party or representative", what := "request hearing recording and respond in writing", cond := ["party or representative excused"], refs := [⟨UsLaw.Cfr.T42.«s405.1042», "", none⟩], quote := "party or representative may request a recording" },
-        { kind := .duty, who := "excused party or representative", what := "submit written statements within designated time frame", quote := "written statements and affidavits must be submitted" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1030», "c", some 5⟩, rules := [{ kind := .power, who := "ALJ", what := "stop hearing temporarily and continue later", cond := ["material evidence missing at hearing"], quote := "ALJ may also stop the hearing temporarily" },
-        { kind := .duty, who := "ALJ", what := "determine good cause for not producing missing evidence", cond := ["provider, supplier, or represented beneficiary possesses evidence"], refs := [⟨UsLaw.Cfr.T42.«s405.1028», "", none⟩], quote := "ALJ must determine if the appellant had" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1030», "d", some 6⟩, rules := [{ kind := .effect, who := "adjudication period", what := "extend under § 405.1018(b)", cond := ["appellant submits evidence under paragraph (b) or (c)"], refs := [⟨UsLaw.Cfr.T42.«s405.1030», "b/1", some 2⟩, ⟨UsLaw.Cfr.T42.«s405.1030», "b/2", some 3⟩, ⟨UsLaw.Cfr.T42.«s405.1030», "b/3", some 4⟩, ⟨UsLaw.Cfr.T42.«s405.1030», "c", some 5⟩, ⟨UsLaw.Cfr.T42.«s405.1016», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1018», "b", some 1⟩], quote := "adjudication period specified in § 405.1016 is" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1030», "e/1", some 8⟩, rules := [{ kind := .permission, who := "ALJ", what := "continue hearing to later date", quote := "hearing may be continued to a later" },
-        { kind := .duty, who := "OMHA", what := "send notice of continued hearing", refs := [⟨UsLaw.Cfr.T42.«s405.1022», "", none⟩], quote := "Notice of the continued hearing must be" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1030», "e/2", some 9⟩, rules := [{ kind := .effect, who := "adjudication period", what := "extend by period between initial and continued dates", cond := ["appellant requests continuance"], refs := [⟨UsLaw.Cfr.T42.«s405.1016», "", none⟩], quote := "adjudication period is extended by the period" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1030», "f/1", some 11⟩, rules := [{ kind := .power, who := "ALJ", what := "conduct supplemental hearing", when := "before mailing notice of decision", quote := "ALJ may conduct a supplemental hearing at" },
-        { kind := .power, who := "ALJ", what := "determine necessity and scope of supplemental hearing", quote := "ALJ determines whether a supplemental hearing is" },
-        { kind := .duty, who := "OMHA", what := "send notice of supplemental hearing", refs := [⟨UsLaw.Cfr.T42.«s405.1022», "", none⟩], quote := "Notice of the supplemental hearing must be" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1030», "f/2", some 12⟩, rules := [{ kind := .effect, who := "adjudication period", what := "extend by period between initial and supplemental dates", cond := ["appellant requests supplemental hearing"], refs := [⟨UsLaw.Cfr.T42.«s405.1016», "", none⟩], quote := "adjudication period is extended by the period" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 11, some 12] }
-
-noncomputable def c_s405_1032 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1032»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1032», "a", some 0⟩, rules := [{ kind := .definition, who := "party", what := "non-CMS non-contractor participant in hearing", scope := "a", quote := "“party” does not include a representative" },
-        { kind := .effect, who := "issues before ALJ or attorney adjudicator", what := "all issues specified in hearing request brought out previously not fully favorable", quote := "issues before the ALJ or attorney" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1032», "b", some 1⟩, rules := [{ kind := .power, who := "ALJ or party", what := "raise new issue relating to claim or appealed matter", quote := "ALJ or any party may raise" },
-        { kind := .power, who := "ALJ", what := "consider new issue", cond := ["resolution could have material impact", "b/i or b/ii applies"], quote := "ALJ may only consider a new issue" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1032», "b/i", some 2⟩, rules := [{ kind := .effect, who := "condition for considering new issue", what := "new and material evidence not available or known at determination", quote := "There is new and material evidence" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1032», "b/ii", some 3⟩, rules := [{ kind := .effect, who := "power", what := "ALJ | consider new issue at hearing", cond := ["notifies parties before hearing start"], quote := "consider a new issue at the hearing" },
-        { kind := .right, who := "parties", what := "at least 10 calendar days to submit evidence on new issue", cond := ["notice sent after notice of hearing"], quote := "parties will have at least 10 calendar" },
-        { kind := .procedure, who := "OMHA", what := "keep record open until opportunity to submit evidence expires", cond := ["hearing conducted before evidence submission time expires"], quote := "record will remain open until the opportunity" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1032», "c/1", some 5⟩, rules := [{ kind := .power, who := "appellant", what := "add unrequested claims to pending appeal", cond := ["adjudicated in same appealed reconsideration", "period not expired or extension granted"], refs := [⟨UsLaw.Cfr.T42.«s405.1014», "e", some 27⟩], quote := "Claims that were not specified in a" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1032», "c/2", some 6⟩, rules := [{ kind := .duty, who := "appellant", what := "submit evidence demonstrating complete request and materials sent to other parties", when := "before claim added to pending appeal", refs := [⟨UsLaw.Cfr.T42.«s405.1014», "b", some 13⟩, ⟨UsLaw.Cfr.T42.«s405.1014», "d", some 19⟩], quote := "appellant must submit evidence that demonstrates" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1032», "d", some 7⟩, rules := [{ kind := .prohibition, who := "ALJ or attorney adjudicator", what := "consider or decide statistical sample and extrapolation issues", cond := ["appellant omits disagreement reasons from hearing request"], refs := [⟨UsLaw.Cfr.T42.«s405.1014», "a/3/iii", some 12⟩], quote := "issues related to how the statistical" },
-        { kind := .duty, who := "ALJ or attorney adjudicator", what := "base decision on review of entire sample to extent appropriate", cond := ["party asserts disagreement in request for hearing"], refs := [⟨UsLaw.Cfr.T42.«s405.1014», "a/3/iii", some 12⟩, ⟨UsLaw.Cfr.T42.«s405.1032», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s405.1032», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s405.1032», "c/1", some 5⟩, ⟨UsLaw.Cfr.T42.«s405.1032», "c/2", some 6⟩], quote := "must base his or her decision" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7] }
-
-noncomputable def c_s405_1034 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1034»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1034», "a", some 0⟩, rules := [{ kind := .power, who := "ALJ or attorney adjudicator", what := "request missing essential information from QIC or successor", cond := ["record missing essential info available only from CMS/contractors"], quote := "information may be requested from the QIC" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1034», "a/1", some 1⟩, rules := [{ kind := .effect, who := "redeterminations, reconsiderations, and dismissals copies", what := "can be provided only by CMS or its contractors", quote := "can be provided only by CMS" },
-        { kind := .duty, who := "OMHA", what := "confirm electronic copy available in system of record and accept it", when := "prior to issuing information request to QIC", quote := "OMHA will confirm whether an electronic" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1034», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Can be provided only by CMS or its contractors", what := "not publicly available, not possessed by, not obtainable by parties", scope := "/us/cfr/t42/s405.1034", quote := "“Can be provided only by CMS" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1034», "b", some 3⟩, rules := [{ kind := .effect, who := "jurisdiction and pending status", what := "ALJ or attorney adjudicator retains jurisdiction and case remains at OMHA", quote := "ALJ or attorney adjudicator retains jurisdiction" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1034», "c", some 4⟩, rules := [{ kind := .duty, who := "QIC", what := "furnish info or respond within 15 calendar days", when := "after receiving request", amt := "15 calendar days", quote := "QIC has 15 calendar days" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1034», "d", some 5⟩, rules := [{ kind := .effect, who := "adjudication period", what := "extended by request-to-response duration up to 20 calendar days", cond := ["adjudication period applies"], amt := "20 calendar days", refs := [⟨UsLaw.Cfr.T42.«s405.1016», "", none⟩], quote := "adjudication period is extended by the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s405_1036 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1036»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1036», "a/1", some 1⟩, rules := [{ kind := .right, who := "party", what := "appear before ALJ to present evidence and state position", refs := [⟨UsLaw.Cfr.T42.«s405.1020», "", none⟩], quote := "right to appear before the ALJ" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1036», "a/2", some 2⟩, rules := [{ kind := .permission, who := "party", what := "make appearance by representative via VTC, telephone, or in person", refs := [⟨UsLaw.Cfr.T42.«s405.1020», "", none⟩], quote := "make his or her appearance by" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1036», "a/3", some 3⟩, rules := [{ kind := .permission, who := "witness or CMS", what := "give testimony or participate by VTC, telephone, or in person", refs := [⟨UsLaw.Cfr.T42.«s405.1020», "", none⟩], quote := "Witness testimony may be given and" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1036», "b/1", some 5⟩, rules := [{ kind := .permission, who := "party", what := "submit written statement waiving appearance at hearing", quote := "submit to OMHA a written statement" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1036», "b/2", some 6⟩, rules := [{ kind := .right, who := "appellant", what := "withdraw waiver at any time before hearing decision notice", when := "before notice of hearing decision", refs := [⟨UsLaw.Cfr.T42.«s405.1016», "", none⟩], quote := "withdraw his or her waiver at" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1036», "b/3", some 7⟩, rules := [{ kind := .right, who := "other parties", what := "withdraw waiver up to date of scheduled hearing", when := "up to scheduled hearing date", quote := "withdraw their waiver up to the date" },
-        { kind := .power, who := "ALJ", what := "require parties to attend oral hearing if necessary", quote := "require them to attend an oral" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1036», "c", some 8⟩, rules := [{ kind := .permission, who := "party or representative", what := "appear before ALJ to present summary, state case, or enter statements", quote := "appear before the ALJ to state" },
-        { kind := .duty, who := "party or representative", what := "provide copy of written statements to other parties at submission", when := "at submission to ALJ", quote := "copy of any written statements must" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1036», "d", some 9⟩, rules := [{ kind := .permission, who := "witnesses", what := "appear at hearing", quote := "Witnesses may appear at a hearing" },
-        { kind := .duty, who := "witnesses", what := "testify under oath or affirmation", exc := ["ALJ finds important reason to excuse"], quote := "testify under oath or affirmation, unless" },
-        { kind := .power, who := "ALJ", what := "ask witnesses relevant questions and allow parties/representatives to do so", quote := "ask the witnesses any questions relevant" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1036», "e", some 10⟩, rules := [{ kind := .power, who := "ALJ", what := "receive evidence even if not admissible under court rules", quote := "receive evidence at the hearing even" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1036», "f/1", some 12⟩, rules := [{ kind := .power, who := "ALJ", what := "issue subpoenas for witness testimony and document production", exc := ["subpoena is to CMS or its contractors"], quote := "issue subpoenas for the appearance and" },
-        { kind := .prohibition, who := "ALJ", what := "issue subpoena to CMS or its contractors", quote := "may not issue a subpoena to CMS" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1036», "f/2", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1036», "f/2/i", some 14⟩, rules := [{ kind := .duty, who := "party", what := "give names of witnesses or documents to be produced in request", scope := "f/2", quote := "Give the names of the witnesses" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1036», "f/2/ii", some 15⟩, rules := [{ kind := .duty, who := "party", what := "describe address or location of witnesses or documents in request", scope := "f/2", quote := "Describe the address or location of" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1036», "f/2/iii", some 16⟩, rules := [{ kind := .duty, who := "party", what := "state important facts witness or document is expected to prove", scope := "f/2", quote := "State the important facts that the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1036», "f/2/iv", some 17⟩, rules := [{ kind := .duty, who := "party", what := "indicate why facts cannot be proven without subpoena in request", scope := "f/2", quote := "Indicate why these facts cannot be" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1036», "f/3", some 18⟩, rules := [{ kind := .duty, who := "party", what := "file written subpoena request meeting f/2 before discovery period ends", refs := [⟨UsLaw.Cfr.T42.«s405.1036», "f/2", some 13⟩, ⟨UsLaw.Cfr.T42.«s405.1037», "c", some 8⟩], quote := "must file a written request for" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1036», "f/4", some 19⟩, rules := [{ kind := .effect, who := "requested subpoena", what := "issued only if party sought discovery, moved to compel, won, unreceived", refs := [⟨UsLaw.Cfr.T42.«s405.1036», "f/4/i", some 20⟩, ⟨UsLaw.Cfr.T42.«s405.1036», "f/4/ii", some 21⟩, ⟨UsLaw.Cfr.T42.«s405.1036», "f/4/iii", some 22⟩, ⟨UsLaw.Cfr.T42.«s405.1036», "f/4/iv", some 23⟩], quote := "subpoena will be issued only where" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1036», "f/4/i", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1036», "f/4/ii", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1036», "f/4/iii", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1036», "f/4/iv", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1036», "f/5", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1036», "f/5/i", some 25⟩, rules := [{ kind := .prohibition, who := "Council", what := "immediately review ALJ subpoena ruling", exc := ["subpoena compels privileged or protected matter objected to before ALJ"], refs := [⟨UsLaw.Cfr.T42.«s405.1016», "e", some 10⟩, ⟨UsLaw.Cfr.T42.«s405.1016», "f", some 11⟩, ⟨UsLaw.Cfr.T42.«s405.1102», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1110», "", none⟩], quote := "ruling on a subpoena request is" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1036», "f/5/ii", some 26⟩, rules := [{ kind := .duty, who := "Council", what := "review subpoena ruling objected to by CMS", cond := ["CMS objects to subpoena ruling"], quote := "Council must take review and the" },
-        { kind := .effect, who := "subpoena ruling", what := "automatically stayed pending Council order", cond := ["CMS objects to subpoena ruling"], quote := "automatically stayed pending the Council's order" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1036», "f/5/iii", some 27⟩, rules := [{ kind := .duty, who := "ALJ", what := "stay all proceedings affected by subpoena upon notice of intent", when := "upon notice of intent to seek Council review", quote := "stay all proceedings affected by the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1036», "f/5/iv", some 28⟩, rules := [{ kind := .power, who := "ALJ", what := "determine length of stay", amt := "at least 15 calendar days", quote := "determines the length of the stay" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1036», "f/5/v", some 29⟩, rules := [{ kind := .effect, who := "subpoena", what := "stayed until Council issues written decision", cond := ["Council grants request for review"], quote := "stayed until the Council issues a" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1036», "f/5/vi", some 30⟩, rules := [{ kind := .effect, who := "stay", what := "lifted and ALJ action stands", cond := ["Council does not grant or take review during stay"], quote := "stay is lifted and the ALJ's" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1036», "f/6/i", some 32⟩, rules := [{ kind := .power, who := "ALJ", what := "request Secretary to seek enforcement of subpoena in court", cond := ["party or non-party refused to comply with subpoena"], refs := [⟨UsLaw.Usc.T42.«s405», "e", some 100⟩], quote := "request the Secretary to seek enforcement" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1036», "f/6/ii", some 33⟩, rules := [{ kind := .duty, who := "ALJ", what := "include written findings, specific request, subpoena copy, certified mail receipt", scope := "f/6/i enforcement request", quote := "enforcement request by an ALJ must" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1036», "f/6/iii", some 34⟩, rules := [{ kind := .duty, who := "ALJ", what := "promptly mail copy of notice and related documents to affected persons", quote := "promptly mail a copy of the" }] }],
-    worded := [some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 32, some 33, some 34] }
-
-noncomputable def c_s405_1037 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1037»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1037», "a/1", some 1⟩, rules := [{ kind := .effect, who := "discovery", what := "permissible only when CMS or contractor elects to be party", refs := [⟨UsLaw.Cfr.T42.«s405.1012», "", none⟩], quote := "Discovery is permissible only when CMS" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1037», "a/2", some 2⟩, rules := [{ kind := .power, who := "ALJ", what := "permit discovery of relevant, unprivileged matter not unduly burdensome", quote := "permit discovery of a matter that" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1037», "a/3", some 3⟩, rules := [{ kind := .duty, who := "party", what := "comply with discovery requirements, limitations, and ALJ orders", quote := "Any discovery initiated by a party" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1037», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1037», "b/1", some 5⟩, rules := [{ kind := .right, who := "party", what := "request reasonable production of documents for inspection and copying", quote := "request of another party the reasonable" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1037», "b/2", some 6⟩, rules := [{ kind := .prohibition, who := "party", what := "take deposition of another party", exc := ["deponent agrees or ALJ finds necessary and appropriate"], quote := "not take the deposition, upon oral" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1037», "b/3", some 7⟩, rules := [{ kind := .prohibition, who := "party", what := "request admissions, send interrogatories, or take impermissible discovery", quote := "not request admissions or send interrogatories" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1037», "c/1", some 9⟩, rules := [{ kind := .effect, who := "discovery request timeliness", what := "timely if receipt date is no later than date specified", quote := "discovery request is timely if the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1037», "c/2", some 10⟩, rules := [{ kind := .prohibition, who := "party", what := "conduct discovery later than date specified by ALJ", quote := "not conduct discovery any later than" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1037», "c/3", some 11⟩, rules := [{ kind := .duty, who := "ALJ", what := "give other parties reasonable period to respond before ruling", when := "before ruling on extension request", quote := "give the other parties to the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1037», "c/4", some 12⟩, rules := [{ kind := .power, who := "ALJ", what := "extend discovery time", cond := ["requesting party establishes not dilatory or at fault"], quote := "extend the time in which to" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1037», "c/5", some 13⟩, rules := [{ kind := .duty, who := "ALJ", what := "impose new deadline and ensure discovery ends 45 days pre-hearing", cond := ["ALJ grants extension request"], amt := "45 calendar days", quote := "impose a new discovery deadline and" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1037», "d/1", some 15⟩, rules := [{ kind := .duty, who := "party", what := "make good faith effort to resolve or narrow discovery dispute", quote := "make a good faith effort to" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1037», "d/2", some 16⟩, rules := [{ kind := .permission, who := "party", what := "submit motion to compel or motion for protective order", quote := "submit to the ALJ a motion" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1037», "d/3", some 17⟩, rules := [{ kind := .duty, who := "movant", what := "include self-sworn declaration of efforts to resolve discovery dispute", scope := "d/2 motions and responses", quote := "must include a self-sworn declaration" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1037», "d/4", some 18⟩, rules := [{ kind := .duty, who := "ALJ", what := "decide motion in accordance with this section and prior rulings", quote := "ALJ must decide any motion in" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1037», "d/5", some 19⟩, rules := [{ kind := .duty, who := "ALJ", what := "issue and mail discovery ruling granting or denying motion", quote := "issue and mail to each party" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1037», "e", some 20⟩, rules := [{ kind := .prohibition, who := "Council", what := "immediately review ALJ discovery or disclosure ruling", exc := ["ruling authorizes privileged or protected discovery objected to"], refs := [⟨UsLaw.Cfr.T42.«s405.1016», "e", some 10⟩, ⟨UsLaw.Cfr.T42.«s405.1016», "f", some 11⟩, ⟨UsLaw.Cfr.T42.«s405.1100», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1102», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1110», "", none⟩], quote := "discovery ruling, or an ALJ disclosure" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1037», "e/i", some 21⟩, rules := [{ kind := .duty, who := "Council", what := "review discovery ruling objected to by CMS", cond := ["CMS objects to discovery ruling"], quote := "Council must take review and the" },
-        { kind := .effect, who := "discovery ruling", what := "automatically stayed pending Council order", cond := ["CMS objects to discovery ruling"], quote := "discovery ruling at issue is automatically" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1037», "e/ii", some 22⟩, rules := [{ kind := .duty, who := "ALJ", what := "stay all proceedings affected by ruling upon notice of intent", when := "upon notice of intent to seek Council review", quote := "stay all proceedings affected by the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1037», "e/iii", some 23⟩, rules := [{ kind := .power, who := "ALJ", what := "determine length of stay", amt := "at least 15 calendar days", quote := "determines the length of the stay" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1037», "e/iv", some 24⟩, rules := [{ kind := .effect, who := "discovery ruling", what := "stayed until Council issues written decision affirming, reversing, modifying, remanding", cond := ["CMS requests review or Council grants party request"], quote := "ruling is stayed until the time" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1037», "e/v", some 25⟩, rules := [{ kind := .effect, who := "discovery stay", what := "lifted and ruling stands", cond := ["Council does not grant or take review within stay"], quote := "stay is lifted and the ruling" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1037», "f", some 26⟩, rules := [{ kind := .effect, who := "adjudication period", what := "extended for duration of discovery", cond := ["adjudication period applies and discovery requested"], refs := [⟨UsLaw.Cfr.T42.«s405.1016», "", none⟩], quote := "adjudication period is extended for the" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26] }
-
-noncomputable def c_s405_1038 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1038»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1038», "a", some 0⟩, rules := [{ kind := .power, who := "ALJ or attorney adjudicator", what := "issue fully favorable decision without hearing or prior notice", cond := ["record supports appellant fully", "no other party liable"], exc := ["CMS/contractor elected to be party"], refs := [⟨UsLaw.Cfr.T42.«s405.1012», "", none⟩], quote := "issue a decision without giving the" },
-        { kind := .duty, who := "ALJ or attorney adjudicator", what := "inform parties in decision notice of right to hearing and evidence", scope := "decisions under a", quote := "notice of the decision informs the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1038», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1038», "b/1/i", some 3⟩, rules := [{ kind := .power, who := "ALJ or attorney adjudicator", what := "decide case on record without hearing", cond := ["all parties waive appearance in writing"], quote := "decide a case on the record" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1038», "b/1/ii", some 4⟩, rules := [{ kind := .power, who := "ALJ or attorney adjudicator", what := "decide case on record without hearing", cond := ["appellant lives abroad, OMHA uninformed, no other parties want appearance"], quote := "appellant lives outside the United States" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1038», "b/2", some 5⟩, rules := [{ kind := .duty, who := "ALJ or attorney adjudicator", what := "refer to record evidence on which decision was based", when := "hearing is not held", quote := "must refer to the evidence in" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1038», "c", some 6⟩, rules := [{ kind := .power, who := "ALJ or attorney adjudicator", what := "issue stipulated decision in favor of appellant/liable parties", cond := ["CMS/contractor statement supports coverage/payment and agrees to amount"], quote := "issue a stipulated decision finding in" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s405_1040 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1040»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1040», "a", some 0⟩, rules := [{ kind := .power, who := "ALJ", what := "hold prehearing or posthearing conference", quote := "decide on his or her own" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1040», "b", some 1⟩, rules := [{ kind := .duty, who := "ALJ", what := "give notice of conference time, place, and purpose", exc := ["party waives written notice in writing"], when := "at least 7 calendar days before conference", amt := "7 calendar days", quote := "informs the parties who will be" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1040», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1040», "c/1", some 3⟩, rules := [{ kind := .power, who := "ALJ or designated OMHA attorney", what := "conduct conference", quote := "ALJ or an OMHA attorney designated" },
-        { kind := .power, who := "ALJ", what := "consider additional matters if parties consent in writing", cond := ["ALJ conducts conference and parties consent"], quote := "only the ALJ conducting a conference" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1040», "c/2", some 4⟩, rules := [{ kind := .duty, who := "ALJ", what := "make audio recording of conference", quote := "audio recording of the conference is" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1040», "d", some 5⟩, rules := [{ kind := .duty, who := "ALJ", what := "issue order to attendees stating agreements and actions resulting", quote := "issues an order to all parties" },
-        { kind := .effect, who := "agreements and actions", what := "become part of administrative record and bind all parties", cond := ["no party objects within 10 days or granted time"], amt := "10 calendar days", quote := "become part of the administrative record" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s405_1042 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1042»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1042», "a/1", some 1⟩, rules := [{ kind := .duty, who := "OMHA", what := "make complete record of evidence and administrative proceedings", quote := "OMHA makes a complete record of" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1042», "a/2", some 2⟩, rules := [{ kind := .effect, who := "the record", what := "include marked exhibits, determinations, used evidence, admitted and excluded evidence", quote := "The record will include marked as" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1042», "a/3", some 3⟩, rules := [{ kind := .right, who := "a party", what := "request and review copy of the record", when := "prior to or at hearing; before notice of decision", quote := "party may request and review a copy" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1042», "a/4", some 4⟩, rules := [{ kind := .duty, who := "OMHA", what := "forward complete record to the Council", cond := ["review requested or case escalated to Council"], refs := [⟨UsLaw.Cfr.T42.«s405.1042», "a/1", some 1⟩], quote := "complete record, including any prehearing and" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1042», "a/5", some 5⟩, rules := [{ kind := .duty, who := "OMHA", what := "prepare typed transcription of hearing", cond := ["party seeks timely judicial review", "jurisdictional criteria met"], exc := ["court remands case on Secretary's motion"], quote := "typed transcription of the hearing is prepared" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1042», "b/1", some 7⟩, rules := [{ kind := .right, who := "a party", what := "request and receive copy of all or part of record", when := "while appeal pending at OMHA", quote := "party may request and receive a copy" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1042», "b/2", some 8⟩, rules := [{ kind := .effect, who := "any adjudication period under § 405.1016", what := "extend by time from request receipt through response deadline", cond := ["party requests copy and opportunity to comment"], refs := [⟨UsLaw.Cfr.T42.«s405.1016», "", none⟩], quote := "adjudication period that applies in accordance with" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1042», "b/3", some 9⟩, rules := [{ kind := .prohibition, who := "OMHA", what := "furnish protected individual information without consent", exc := ["requesting party obtains consent from individual"], quote := "such portions of the record will not" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9] }
-
-noncomputable def c_s405_1044 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1044»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1044», "a/1", some 1⟩, rules := [{ kind := .permission, who := "ALJ", what := "hold consolidated hearing", cond := ["one or more issues same across pending appeals"], quote := "consolidated hearing may be held if" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1044», "a/2", some 2⟩, rules := [{ kind := .power, who := "ALJ", what := "grant or deny appellant request for consolidation", quote := "discretion of the ALJ to grant or" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1044», "a/3", some 3⟩, rules := [{ kind := .power, who := "ALJ", what := "propose consolidation of appeals in one hearing", quote := "ALJ may also propose on his or" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1044», "a/4", some 4⟩, rules := [{ kind := .duty, who := "ALJ", what := "include notice of consolidated hearing in hearing notice", refs := [⟨UsLaw.Cfr.T42.«s405.1020», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1022», "", none⟩], quote := "Notice of a consolidated hearing must be" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1044», "b/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1044», "b/1/i", some 7⟩, rules := [{ kind := .permission, who := "ALJ", what := "make consolidated decision and record", cond := ["ALJ decides to hold consolidated hearing"], quote := "consolidated decision and record; or" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1044», "b/1/ii", some 8⟩, rules := [{ kind := .permission, who := "ALJ", what := "make separate decision and record on each appeal", cond := ["ALJ decides to hold consolidated hearing"], quote := "separate decision and record on each appeal" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1044», "b/2", some 9⟩, rules := [{ kind := .duty, who := "ALJ", what := "ensure common material evidence and recordings included in each record", cond := ["separate decision and record made"], quote := "ALJ is responsible for making sure that" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1044», "b/3", some 10⟩, rules := [{ kind := .power, who := "ALJ or attorney adjudicator", what := "make consolidated decision and record without hearing", cond := ["no hearing conducted", "multiple appeals share issues"], quote := "ALJ or attorney adjudicator may make a" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1044», "c", some 11⟩, rules := [{ kind := .prohibition, who := "ALJ or attorney adjudicator", what := "conduct consolidated proceedings for different appellants", exc := ["claims aggregated under § 405.1006", "disclosure authorized"], refs := [⟨UsLaw.Cfr.T42.«s405.1006», "", none⟩], quote := "Consolidated proceedings may only be conducted for" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s405_1046 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1046»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1046», "a", some 0⟩, rules := [{ kind := .duty, who := "ALJ or attorney adjudicator", what := "issue written decision with findings, conclusions, and reasons", exc := ["request for hearing dismissed or remanded"], refs := [⟨UsLaw.Cfr.T42.«s405.1046», "a/i", some 1⟩, ⟨UsLaw.Cfr.T42.«s405.1046», "a/ii", some 2⟩, ⟨UsLaw.Cfr.T42.«s405.1046», "a/iii", some 3⟩, ⟨UsLaw.Cfr.T42.«s405.1046», "a/iv", some 4⟩], quote := "ALJ or attorney adjudicator will issue a" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1046», "a/i", some 1⟩, rules := [{ kind := .duty, who := "ALJ or attorney adjudicator", what := "include specific reasons and clinical or scientific evidence summary", quote := "specific reasons for the determination, including, to" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1046», "a/ii", some 2⟩, rules := [{ kind := .duty, who := "ALJ or attorney adjudicator", what := "discuss new evidence and good cause determination", refs := [⟨UsLaw.Cfr.T42.«s405.1028», "", none⟩], quote := "discussion of the new evidence and the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1046», "a/iii", some 3⟩, rules := [{ kind := .duty, who := "ALJ or attorney adjudicator", what := "include procedures for obtaining additional information", quote := "procedures for obtaining additional information concerning the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1046», "a/iv", some 4⟩, rules := [{ kind := .duty, who := "ALJ or attorney adjudicator", what := "include notification of right to appeal to Council", quote := "Notification of the right to appeal the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1046», "b", some 5⟩, rules := [{ kind := .duty, who := "ALJ or attorney adjudicator", what := "issue written decision affirming QIC dismissal", exc := ["request dismissed, vacated, or remanded"], refs := [⟨UsLaw.Cfr.T42.«s405.1046», "b/i", some 6⟩, ⟨UsLaw.Cfr.T42.«s405.1046», "b/ii", some 7⟩, ⟨UsLaw.Cfr.T42.«s405.1046», "b/iii", some 8⟩], quote := "ALJ or attorney adjudicator will issue a" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1046», "b/i", some 6⟩, rules := [{ kind := .duty, who := "ALJ or attorney adjudicator", what := "include specific reasons, evidence summary, and applicable authorities", quote := "specific reasons for the determination, including a" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1046», "b/ii", some 7⟩, rules := [{ kind := .duty, who := "ALJ or attorney adjudicator", what := "include procedures for obtaining additional information", quote := "procedures for obtaining additional information concerning the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1046», "b/iii", some 8⟩, rules := [{ kind := .duty, who := "ALJ or attorney adjudicator", what := "notify that decision is binding unless reopened and revised", quote := "Notification that the decision is binding and" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1046», "c", some 9⟩, rules := [{ kind := .duty, who := "ALJ or attorney adjudicator", what := "issue recommended decision", cond := ["directed to do so in Council remand"], quote := "ALJ or attorney adjudicator issues a recommended" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s405_1048 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1048»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1048», "a", some 0⟩, rules := [{ kind := .effect, who := "decision of ALJ or attorney adjudicator on hearing request", what := "binding on all parties", exc := ["a/1", "a/2", "a/3", "a/4", "a/5"], refs := [⟨UsLaw.Cfr.T42.«s405.1048», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s405.1048», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s405.1048», "a/3", some 3⟩, ⟨UsLaw.Cfr.T42.«s405.1048», "a/4", some 4⟩, ⟨UsLaw.Cfr.T42.«s405.1048», "a/5", some 5⟩], quote := "decision of the ALJ or attorney adjudicator" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1048», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "decision of ALJ or attorney adjudicator", what := "nonbinding if Council reviews and decides or remands, or court decides", refs := [⟨UsLaw.Cfr.T42.«s405.1110», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1132», "", none⟩], quote := "party requests a review of the decision" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1048», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "decision of ALJ or attorney adjudicator", what := "nonbinding if reopened and revised under § 405.980", refs := [⟨UsLaw.Cfr.T42.«s405.980», "", none⟩], quote := "decision is reopened and revised by an" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1048», "a/3", some 3⟩, rules := [{ kind := .exemption, who := "decision of ALJ or attorney adjudicator", what := "nonbinding if expedited access to judicial review used", refs := [⟨UsLaw.Cfr.T42.«s405.990», "", none⟩], quote := "expedited access to judicial review process at" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1048», "a/4", some 4⟩, rules := [{ kind := .exemption, who := "decision of ALJ or attorney adjudicator", what := "nonbinding if recommended decision and Council issues decision", quote := "ALJ's or attorney adjudicator's decision is a" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1048», "a/5", some 5⟩, rules := [{ kind := .exemption, who := "decision of ALJ or attorney adjudicator", what := "nonbinding if Council assumes jurisdiction on remand and decides", refs := [⟨UsLaw.Cfr.T42.«s405.1138», "", none⟩], quote := "Council assumes jurisdiction under the procedures in" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1048», "b", some 6⟩, rules := [{ kind := .effect, who := "decision on request for review of QIC dismissal", what := "binding on all parties", exc := ["reopened and revised under § 405.980"], refs := [⟨UsLaw.Cfr.T42.«s405.980», "", none⟩], quote := "decision of the ALJ or attorney adjudicator" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s405_1050 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1050»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1050», "", none⟩, rules := [{ kind := .power, who := "Council", what := "assume responsibility for hearing request pending before OMHA", quote := "Council may assume responsibility for holding a" }] }],
-    worded := [none] }
-
-noncomputable def c_s405_1052 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1052»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1052», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1052», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1052», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "ALJ", what := "dismiss hearing request for nonappearance", cond := ["notice given, acknowledged, and no good cause shown"], when := "within 10 calendar days after hearing", refs := [⟨UsLaw.Cfr.T42.«s405.1052», "a/1/iii", some 4⟩], quote := "ALJ dismisses a request for a hearing" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1052», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "ALJ", what := "dismiss hearing request for nonappearance", cond := ["no acknowledgment recorded, inquiry sent, no good cause"], when := "within 10 calendar days after notice", refs := [⟨UsLaw.Cfr.T42.«s405.1052», "a/1/iii", some 4⟩], quote := "ALJ sends a notice to the party" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1052», "a/1/iii", some 4⟩, rules := [{ kind := .duty, who := "ALJ", what := "consider limitations in determining good cause", refs := [⟨UsLaw.Cfr.T42.«s405.1052», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T42.«s405.1052», "a/1/ii", some 3⟩], quote := "ALJ considers any physical, mental, educational," }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1052», "a/2", some 5⟩, rules := [{ kind := .duty, who := "ALJ", what := "dismiss hearing request", cond := ["requester has no right under § 405.1002"], refs := [⟨UsLaw.Cfr.T42.«s405.1002», "", none⟩], quote := "person or entity requesting a hearing has" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1052», "a/3", some 6⟩, rules := [{ kind := .duty, who := "ALJ", what := "dismiss hearing request", cond := ["untimely filed and no good cause extension found"], refs := [⟨UsLaw.Cfr.T42.«s405.1014», "e", some 27⟩], quote := "party did not request a hearing within" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1052», "a/4", some 7⟩, rules := [{ kind := .duty, who := "ALJ", what := "dismiss hearing request", cond := ["beneficiary died, no remaining financial interest, no other appeals"], refs := [⟨UsLaw.Cfr.T42.«s405.1052», "a/4/i", some 8⟩, ⟨UsLaw.Cfr.T42.«s405.1052», "a/4/ii", some 9⟩, ⟨UsLaw.Cfr.T42.«s405.1052», "a/4/iii", some 10⟩], quote := "beneficiary whose claim is being appealed died" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1052», "a/4/i", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1052», "a/4/ii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1052», "a/4/iii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1052», "a/5", some 11⟩, rules := [{ kind := .duty, who := "ALJ", what := "dismiss hearing request or refuse issues", cond := ["previous binding determination made on same facts and issues"], quote := "previous determination or decision under this subpart" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1052», "a/6", some 12⟩, rules := [{ kind := .duty, who := "ALJ", what := "dismiss hearing request", cond := ["appellant abandons request"], quote := "appellant abandons the request for hearing" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1052», "a/7", some 13⟩, rules := [{ kind := .duty, who := "ALJ", what := "dismiss hearing request", cond := ["request incomplete or unserved after opportunity to cure"], refs := [⟨UsLaw.Cfr.T42.«s405.1014», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s405.1014», "d", some 19⟩], quote := "appellant's request is not complete in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1052», "b", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1052», "b/1", some 15⟩, rules := [{ kind := .duty, who := "ALJ or attorney adjudicator", what := "dismiss request for review of QIC dismissal", cond := ["requester has no right under § 405.1004"], refs := [⟨UsLaw.Cfr.T42.«s405.1004», "", none⟩], quote := "person or entity requesting a review of" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1052», "b/2", some 16⟩, rules := [{ kind := .duty, who := "ALJ or attorney adjudicator", what := "dismiss request for review of QIC dismissal", cond := ["untimely filed and no good cause extension found"], refs := [⟨UsLaw.Cfr.T42.«s405.1014», "e", some 27⟩], quote := "party did not request a review within" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1052», "b/3", some 17⟩, rules := [{ kind := .duty, who := "ALJ or attorney adjudicator", what := "dismiss request for review of QIC dismissal", cond := ["beneficiary died, no financial interest, no other appeals"], refs := [⟨UsLaw.Cfr.T42.«s405.1052», "b/3/i", some 18⟩, ⟨UsLaw.Cfr.T42.«s405.1052», "b/3/ii", some 19⟩, ⟨UsLaw.Cfr.T42.«s405.1052», "b/3/iii", some 20⟩], quote := "beneficiary whose claim is being appealed died" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1052», "b/3/i", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1052», "b/3/ii", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1052», "b/3/iii", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1052», "b/4", some 21⟩, rules := [{ kind := .duty, who := "ALJ or attorney adjudicator", what := "dismiss request for review of QIC dismissal", cond := ["request incomplete or unserved after opportunity to cure"], refs := [⟨UsLaw.Cfr.T42.«s405.1014», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s405.1014», "d", some 19⟩], quote := "appellant's request is not complete in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1052», "c", some 22⟩, rules := [{ kind := .power, who := "ALJ or attorney adjudicator", what := "dismiss hearing or review request upon party withdrawal request", when := "before notice of decision, dismissal, remand", quote := "ALJ or attorney adjudicator may dismiss the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1052», "d", some 23⟩, rules := [{ kind := .duty, who := "OMHA", what := "transmit written notice of dismissal", refs := [⟨UsLaw.Cfr.T42.«s405.1052», "e", some 24⟩], quote := "OMHA mails or otherwise transmits a written" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1052», "e", some 24⟩, rules := [{ kind := .power, who := "ALJ or attorney adjudicator", what := "vacate dismissal upon good and sufficient cause", when := "within 180 calendar days of dismissal notice", quote := "vacate his or her dismissal of a" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
-
-noncomputable def c_s405_1054 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1054»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1054», "a", some 0⟩, rules := [{ kind := .effect, who := "dismissal of hearing request", what := "binding", exc := ["vacated under § 405.1108(b) or § 405.1052(e)"], refs := [⟨UsLaw.Cfr.T42.«s405.1108», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s405.1052», "e", some 24⟩], quote := "dismissal of a request for a hearing" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1054», "b", some 1⟩, rules := [{ kind := .effect, who := "dismissal of request for review of QIC dismissal", what := "binding and not subject to further review", exc := ["vacated under § 405.1052(e)"], refs := [⟨UsLaw.Cfr.T42.«s405.1052», "e", some 24⟩], quote := "dismissal of a request for review of" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s405_1056 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1056»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1056», "a/1", some 1⟩, rules := [{ kind := .power, who := "ALJ or attorney adjudicator", what := "remand to reconstruct record or initiate new appeal", cond := ["requested missing determination copy not timely furnished"], refs := [⟨UsLaw.Cfr.T42.«s405.1034», "", none⟩], quote := "ALJ or attorney adjudicator may issue a" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1056», "a/2", some 2⟩, rules := [{ kind := .power, who := "ALJ or attorney adjudicator", what := "remand to reconstruct record or initiate new appeal", cond := ["QIC does not furnish case file"], quote := "ALJ or attorney adjudicator may issue a" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1056», "a/3", some 3⟩, rules := [{ kind := .effect, who := "remanded case", what := "ceases to be remanded and adjudication period extends", cond := ["record reconstructed and case returned to OMHA"], refs := [⟨UsLaw.Cfr.T42.«s405.1016», "", none⟩], quote := "case is no longer remanded and the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1056», "b", some 4⟩, rules := [{ kind := .duty, who := "ALJ or attorney adjudicator", what := "remand reconsideration to QIC or successor", cond := ["no redetermination was made or redetermination dismissed"], quote := "reconsideration will be remanded to the QIC" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1056», "c", some 5⟩, rules := [{ kind := .power, who := "ALJ or attorney adjudicator", what := "grant joint remand request", cond := ["remanding will likely resolve matter"], when := "prior to issuing decision or dismissal", quote := "ALJ or attorney adjudicator may grant the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1056», "d/1", some 7⟩, rules := [{ kind := .duty, who := "ALJ or attorney adjudicator", what := "remand case to appropriate QIC", cond := ["QIC dismissal was in error"], refs := [⟨UsLaw.Cfr.T42.«s405.1004», "b", some 5⟩], quote := "ALJ or attorney adjudicator will remand a" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1056», "d/2", some 8⟩, rules := [{ kind := .power, who := "ALJ or attorney adjudicator", what := "remand dismissal review under paragraph (a) procedures", cond := ["dismissal notice or file cannot be obtained"], refs := [⟨UsLaw.Cfr.T42.«s405.1056», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s405.1056», "a/2", some 2⟩], quote := "remand a request for review of a" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1056», "e/1", some 10⟩, rules := [{ kind := .duty, who := "ALJ or attorney adjudicator", what := "remand appeal to QIC", cond := ["appellant entitled to LCD or NCD relief"], refs := [⟨UsLaw.Cfr.T42.«s426.460», "b/1", some 2⟩, ⟨UsLaw.Cfr.T42.«s426.488», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s426.560», "b/1", some 2⟩], quote := "ALJ or attorney adjudicator remands an appeal" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1056», "e/2", some 11⟩, rules := [{ kind := .duty, who := "ALJ or attorney adjudicator", what := "apply LCD or NCD in place on service date", exc := ["appellant entitled to LCD or NCD relief"], refs := [⟨UsLaw.Cfr.T42.«s426.460», "b/1", some 2⟩, ⟨UsLaw.Cfr.T42.«s426.488», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s426.560», "b/1", some 2⟩], quote := "ALJ or attorney adjudicator applies the LCD" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1056», "f", some 12⟩, rules := [{ kind := .duty, who := "OMHA", what := "transmit written notice of remand", refs := [⟨UsLaw.Cfr.T42.«s405.1056», "d/1", some 7⟩], quote := "OMHA mails or otherwise transmits a written" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1056», "g", some 13⟩, rules := [{ kind := .duty, who := "Chief ALJ or designee", what := "review remand and vacate if unauthorized", exc := ["remand issued under paragraph (d)(1)"], when := "within 30 calendar days of remand notice", refs := [⟨UsLaw.Cfr.T42.«s405.1056», "d/1", some 7⟩], quote := "Chief ALJ or designee will review the" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s405_1058 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1058»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1058», "", none⟩, rules := [{ kind := .effect, who := "remand of hearing or review request", what := "binding", exc := ["vacated under § 405.1056(g)"], refs := [⟨UsLaw.Cfr.T42.«s405.1056», "g", some 13⟩], quote := "remand of a request for hearing or" }] }],
-    worded := [none] }
-
-noncomputable def c_s405_1060 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1060»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1060», "a/1", some 1⟩, rules := [{ kind := .definition, who := "NCD", what := "Secretary determination whether item or service covered nationally", quote := "determination by the Secretary of whether" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1060», "a/2", some 2⟩, rules := [{ kind := .effect, who := "NCD", what := "excludes code assignment or payment amount determinations", quote := "does not include a determination" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1060», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "Secretary", what := "makes NCDs under section 1862(a)(1) or other applicable provisions", quote := "made under section 1862(a)(1) of the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1060», "a/4", some 4⟩, rules := [{ kind := .effect, who := "NCD", what := "binds intermediaries, carriers, QIOs, QICs, ALJs, adjudicators, Council", quote := "binding on fiscal intermediaries, carriers, QIOs" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1060», "b/1", some 6⟩, rules := [{ kind := .prohibition, who := "ALJ or attorney adjudicator", what := "must not disregard, set aside, or review NCD", quote := "may not disregard, set aside, or" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1060», "b/2", some 7⟩, rules := [{ kind := .permission, who := "ALJ or attorney adjudicator", what := "review facts to determine NCD applicability and correct application", quote := "may review the facts of a" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1060», "c/1", some 9⟩, rules := [{ kind := .prohibition, who := "Council", what := "must not disregard, set aside, or review NCD", exc := ["DAB reviews under part 426"], quote := "may not disregard, set aside, or" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1060», "c/2", some 10⟩, rules := [{ kind := .permission, who := "Council", what := "review facts to determine NCD applicability and correct application", quote := "may review the facts of a" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 6, some 7, some 9, some 10] }
-
-noncomputable def c_s405_1062 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1062»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1062», "a", some 0⟩, rules := [{ kind := .effect, who := "ALJs, attorney adjudicators, Council", what := "not bound by LCDs, LMRPs, or CMS guidance; give substantial deference", quote := "not bound by LCDs, LMRPs, or" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1062», "b", some 1⟩, rules := [{ kind := .duty, who := "ALJ, attorney adjudicator, Council", what := "explain why policy not followed; decision has no precedential effect", cond := ["declining to follow policy in particular case"], quote := "must explain the reasons why the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1062», "c", some 2⟩, rules := [{ kind := .prohibition, who := "ALJ, attorney adjudicator, Council", what := "must not set aside or review validity of LMRP or LCD", exc := ["reviewed or set aside under part 426"], quote := "may not set aside or review" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s405_1063 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1063»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1063», "a", some 0⟩, rules := [{ kind := .effect, who := "Medicare and Medicaid laws and regulations", what := "bind ALJs, attorney adjudicators, and Council", quote := "binding on ALJs and attorney adjudicators" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1063», "b", some 1⟩, rules := [{ kind := .effect, who := "CMS Rulings", what := "bind all CMS components, relevant HHS components, and SSA", refs := [⟨UsLaw.Cfr.T42.«s401.108», "", none⟩], quote := "rulings are binding on all CMS" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1063», "c", some 2⟩, rules := [{ kind := .effect, who := "precedential decisions", what := "bind all CMS components, relevant HHS components, and SSA", refs := [⟨UsLaw.Cfr.T42.«s401.109», "", none⟩], quote := "binding on all CMS components, all" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s405_1100 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1100»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1100», "a", some 0⟩, rules := [{ kind := .permission, who := "appellant or other party", what := "request Council review of ALJ or adjudicator decision or dismissal", quote := "may request that the Council review" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1100», "b", some 1⟩, rules := [{ kind := .permission, who := "appellant", what := "request escalation to Council without ALJ or adjudicator decision", refs := [⟨UsLaw.Cfr.T42.«s405.1016», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1108», "", none⟩], quote := "may request that a case be" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1100», "c", some 2⟩, rules := [{ kind := .procedure, who := "Council", what := "conducts de novo review, issues decision, dismissal, or remand", exc := ["90 calendar day period extended"], when := "within 90 days of review request", quote := "issues a final decision or dismissal" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1100», "d", some 3⟩, rules := [{ kind := .procedure, who := "Council", what := "issues decision, dismissal, or remand to OMHA Chief ALJ", exc := ["180 calendar day period extended"], when := "within 180 days of escalation request", quote := "will issue a final decision or" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s405_1102 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1102»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1102», "a/1", some 1⟩, rules := [{ kind := .permission, who := "party", what := "request Council review", when := "within 60 days after receipt", quote := "may request a Council review if" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1102», "a/2", some 2⟩, rules := [{ kind := .effect, who := "date of receipt", what := "presumed 5 calendar days after notice date", exc := ["evidence to the contrary"], quote := "presumed to be 5 calendar days" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1102», "a/3", some 3⟩, rules := [{ kind := .effect, who := "request", what := "considered filed on date received by specified entity", quote := "considered as filed on the date" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1102», "b", some 4⟩, rules := [{ kind := .permission, who := "party", what := "ask that filing deadline be extended", cond := ["written", "filed with Council", "explains reason"], quote := "may ask that the time for" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1102», "b/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1102», "b/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1102», "b/3", some 7⟩, rules := [{ kind := .power, who := "Council", what := "extend filing time period upon finding good cause", refs := [⟨UsLaw.Cfr.T42.«s405.942», "b/2", some 8⟩, ⟨UsLaw.Cfr.T42.«s405.942», "b/3", some 12⟩], quote := "time period will be extended" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1102», "c", some 8⟩, rules := [{ kind := .right, who := "party", what := "no right to Council review of specified remands or dismissals", quote := "does not have the right to" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1102», "d", some 9⟩, rules := [{ kind := .definition, who := "party", what := "includes CMS where CMS entered as party under § 405.1012", scope := "§§ 405.1100 through 405.1140", refs := [⟨UsLaw.Cfr.T42.«s405.1012», "", none⟩], quote := "term “party”, includes CMS where CMS" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s405_1106 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1106»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1106», "a", some 0⟩, rules := [{ kind := .procedure, who := "appellant", what := "file request with specified entity and copy other parties; non-copying tolls", refs := [⟨UsLaw.Cfr.T42.«s405.1100», "", none⟩], quote := "request for review must be filed" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1106», "b", some 1⟩, rules := [{ kind := .procedure, who := "appellant", what := "file escalation request with OMHA and copy parties; non-copying tolls", refs := [⟨UsLaw.Cfr.T42.«s405.1016», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1100», "", none⟩], quote := "request for escalation must be filed" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s405_1108 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1108»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1108», "a", some 0⟩, rules := [{ kind := .procedure, who := "Council", what := "review de novo, consider record, adopt, modify, reverse, or remand", exc := ["paragraphs (c) and (d) apply"], refs := [⟨UsLaw.Cfr.T42.«s405.1108», "c", some 2⟩, ⟨UsLaw.Cfr.T42.«s405.1108», "d", some 3⟩], quote := "Council will review the ALJ's or" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1108», "b", some 1⟩, rules := [{ kind := .power, who := "Council", what := "deny review or vacate dismissal and remand to ALJ or adjudicator", cond := ["review requested of dismissal of hearing request"], quote := "may deny review or vacate the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1108», "c", some 2⟩, rules := [{ kind := .duty, who := "Council", what := "dismiss request for review or dismiss request for hearing", cond := ["no right to review or dismissal ground exists"], quote := "Council will dismiss a request for" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1108», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1108», "d/1", some 4⟩, rules := [{ kind := .power, who := "Council", what := "issue decision based on QIC record and additional ALJ evidence", quote := "Issue a decision based on the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1108», "d/2", some 5⟩, rules := [{ kind := .power, who := "Council", what := "conduct additional proceedings, including a hearing, to issue decision", quote := "Conduct any additional proceedings, including a" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1108», "d/3", some 6⟩, rules := [{ kind := .power, who := "Council", what := "remand case to OMHA for further proceedings", quote := "Remand the case to OMHA for" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1108», "d/4", some 7⟩, rules := [{ kind := .power, who := "Council", what := "dismiss request for review when appellant lacks escalation right", quote := "Dismiss the request for Council review" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1108», "d/5", some 8⟩, rules := [{ kind := .power, who := "Council", what := "dismiss request for hearing for any ALJ dismissal reason", quote := "Dismiss the request for a hearing" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s405_1110 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1110»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1110», "a", some 0⟩, rules := [{ kind := .power, who := "Council", what := "decide on own motion to review ALJ or adjudicator action", quote := "may decide on its own motion" },
-        { kind := .permission, who := "CMS or contractor", what := "refer case to Council for review within 60 days", when := "within 60 days of decision receipt", quote := "may refer a case to the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1110», "b/1", some 2⟩, rules := [{ kind := .permission, who := "CMS or contractor", what := "refer case for material legal error or broad policy issue", quote := "may refer a case to the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1110», "b/1/i", some 3⟩, rules := [{ kind := .permission, who := "CMS", what := "request own motion review if participated at OMHA level", quote := "request that the Council take own" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1110», "b/1/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1110», "b/2", some 5⟩, rules := [{ kind := .procedure, who := "CMS and parties", what := "CMS files referral within 60 days; parties may comment in 20", when := "within 60 days after decision received", refs := [⟨UsLaw.Cfr.T42.«s405.1046», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s405.1052», "d", some 23⟩], quote := "referral to the Council is made" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1110», "c", some 6⟩, rules := [{ kind := .procedure, who := "Council", what := "decides whether to accept review under applicable referral standard", quote := "exercises its own motion authority if" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1110», "d", some 7⟩, rules := [{ kind := .procedure, who := "Council", what := "issues action within 90 days; decision binding if deadline missed", when := "within 90 days after CMS referral", quote := "must issue its action no later" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1110», "e", some 8⟩, rules := [{ kind := .effect, who := "date of receipt", what := "presumed 5 calendar days after notice date", exc := ["evidence to the contrary"], quote := "presumed to be 5 calendar days" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s405_1112 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1112»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1112», "a", some 0⟩, rules := [{ kind := .procedure, who := "party", what := "file written request containing specified claim details with specified entity", quote := "request for Council review must be" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1112», "b", some 1⟩, rules := [{ kind := .procedure, who := "party", what := "identify disputed parts and explain reasons for disagreement in request", quote := "request for review must identify the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1112», "c", some 2⟩, rules := [{ kind := .duty, who := "Council", what := "limit review to exceptions raised", exc := ["appellant is an unrepresented beneficiary"], quote := "limit its review of an ALJ's" },
-        { kind := .definition, who := "representative", what := "appointment acceptor, excluding family, legal guardian, or routine actor", scope := "section 405.1112 only", quote := "define a representative as anyone who" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s405_1114 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1114»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1114», "", none⟩, rules := [{ kind := .duty, who := "Council", what := "dismiss request for review", cond := ["untimely filed without extension"], quote := "Council dismisses a request for review" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1114», "a", some 0⟩, rules := [{ kind := .duty, who := "Council", what := "dismiss request for review", cond := ["party asks to withdraw request"], quote := "party asks to withdraw the request" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1114», "b", some 1⟩, rules := [{ kind := .duty, who := "Council", what := "dismiss request for review", cond := ["party lacks right to request review"], quote := "party does not have a right" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1114», "c", some 2⟩, rules := [{ kind := .duty, who := "Council", what := "dismiss request for review", cond := ["beneficiary died and criteria (1)-(3) apply"], refs := [⟨UsLaw.Cfr.T42.«s405.1114», "c/1", some 3⟩, ⟨UsLaw.Cfr.T42.«s405.1114», "c/2", some 4⟩, ⟨UsLaw.Cfr.T42.«s405.1114», "c/3", some 5⟩], quote := "beneficiary whose claim is being appealed" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1114», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1114», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1114», "c/3", some 5⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s405_1116 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1116»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1116», "", none⟩, rules := [{ kind := .effect, who := "Council dismissal or denial", what := "binding and unreviewable unless vacated; hearing dismissal judicial-review barred", quote := "binding and not subject to further" }] }],
-    worded := [none] }
-
-noncomputable def c_s405_1118 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1118»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1118», "", none⟩, rules := [{ kind := .right, who := "party", what := "request and receive copy of record; comment request tolls deadline", quote := "may request and receive a copy" }] }],
-    worded := [none] }
-
-noncomputable def c_s405_1120 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1120»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1120», "", none⟩, rules := [{ kind := .duty, who := "Council", what := "give parties reasonable opportunity to file briefs upon request", quote := "give the party requesting review, as" },
-        { kind := .procedure, who := "party", what := "send copy of submitted brief or statement to all parties", quote := "Any party who submits a brief" },
-        { kind := .effect, who := "adjudication deadline", what := "tolled from brief request receipt until brief received by Council", exc := ["filed with request for review"], refs := [⟨UsLaw.Cfr.T42.«s405.1100», "", none⟩], quote := "will not be counted toward the" },
-        { kind := .permission, who := "Council", what := "request CMS or contractor to file brief or position paper", quote := "may also request, but not require" },
-        { kind := .prohibition, who := "Council", what := "must not draw adverse inference from CMS or contractor participation", quote := "will not draw any adverse inference" }] }],
-    worded := [none] }
-
-noncomputable def c_s405_1122 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1122»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1122», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Council", what := "limit review of evidence to record before ALJ or adjudicator", cond := ["reviewing ALJ or attorney adjudicator decision"], exc := ["decision decides new issue parties could not address"], quote := "Council limits its review of the evidence" },
-        { kind := .duty, who := "Council", what := "consider evidence submitted with review request related to new issue", cond := ["reviewing ALJ or attorney adjudicator decision", "decision decides new issue parties could not address"], quote := "considers any evidence related to that issue" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1122», "a/2", some 2⟩, rules := [{ kind := .power, who := "Council", what := "remand case to ALJ or adjudicator for evidence and decision", cond := ["additional evidence needed to resolve case issues", "record indicates previous decision-makers did not seek evidence"], quote := "may remand the case to an ALJ" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1122», "b/1", some 4⟩, rules := [{ kind := .duty, who := "Council", what := "decide escalated case on QIC record and entered OMHA evidence", cond := ["reviewing case escalated from OMHA level"], quote := "will decide the case based on" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1122», "b/2", some 5⟩, rules := [{ kind := .power, who := "Council", what := "remand escalated case to ALJ or adjudicator for evidence", cond := ["additional evidence received or needed", "record indicates previous decision-makers did not seek evidence"], quote := "may remand the case to an ALJ" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1122», "c/1", some 7⟩, rules := [{ kind := .duty, who := "Council", what := "determine whether good cause existed for late evidence submission", cond := ["provider, supplier, or represented beneficiary submits new QIC evidence"], refs := [⟨UsLaw.Cfr.T42.«s405.1122», "c/2", some 8⟩], quote := "must determine if the provider, supplier" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1122», "c/2", some 8⟩, rules := [{ kind := .duty, who := "Council", what := "exclude evidence from proceeding and not consider or remand it", cond := ["Council determines good cause does not exist"], refs := [⟨UsLaw.Cfr.T42.«s405.1122», "c/1", some 7⟩], quote := "must exclude the evidence from the proceeding" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1122», "c/3", some 9⟩, rules := [{ kind := .duty, who := "Council", what := "notify all parties", cond := ["Council excludes the evidence"], refs := [⟨UsLaw.Cfr.T42.«s405.1122», "c/2", some 8⟩], quote := "must notify all parties if it excludes" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1122», "c/3/i", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1122», "c/3/ii", some 11⟩, rules := [{ kind := .power, who := "Council", what := "remand to ALJ or adjudicator", cond := ["ALJ or adjudicator excluded evidence for lack of good cause", "Council finds good cause existed under § 405.1028"], refs := [⟨UsLaw.Cfr.T42.«s405.1028», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1122», "c/3/i", some 10⟩], quote := "may remand to an ALJ or attorney" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1122», "c/3/iii", some 12⟩, rules := [{ kind := .power, who := "Council", what := "remand to ALJ or adjudicator", cond := ["new evidence submitted by non-provider, non-supplier, or unrepresented beneficiary"], refs := [⟨UsLaw.Cfr.T42.«s405.1122», "c/3", some 9⟩], quote := "The new evidence is submitted by" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1122», "d/1", some 14⟩, rules := [{ kind := .power, who := "Council", what := "issue subpoenas requiring party to produce documents for inspection", cond := ["reasonably necessary for full presentation of case"], exc := ["subpoena is to CMS or its contractors"], quote := "issue subpoenas requiring a party to make" },
-        { kind := .prohibition, who := "Council", what := "issue subpoena to CMS or its contractors", quote := "may not issue a subpoena to CMS" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1122», "d/2", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1122», "d/2/i", some 16⟩, rules := [{ kind := .duty, who := "party", what := "describe documents to be produced in subpoena request", quote := "Give a sufficient description of the documents" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1122», "d/2/ii", some 17⟩, rules := [{ kind := .duty, who := "party", what := "state important facts documents are expected to prove", quote := "State the important facts that the documents" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1122», "d/2/iii", some 18⟩, rules := [{ kind := .duty, who := "party", what := "indicate why facts could not be proven without subpoena", quote := "Indicate why these facts could not be" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1122», "d/3", some 19⟩, rules := [{ kind := .duty, who := "party", what := "file written subpoena request complying with d/2 within 10 days", when := "within 10 calendar days of escalation request", refs := [⟨UsLaw.Cfr.T42.«s405.1122», "d/2", some 15⟩], quote := "must file a written request that complies" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1122», "d/4", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1122», "d/4/i", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1122», "d/4/ii", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1122», "d/4/iii", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1122», "d/4/iv", some 24⟩, rules := [{ kind := .effect, who := "Council", what := "subpoena will issue", cond := ["party sought discovery", "party filed motion to compel", "motion granted", "party still not received requested discovery"], refs := [⟨UsLaw.Cfr.T42.«s405.1122», "d/4/i", some 21⟩, ⟨UsLaw.Cfr.T42.«s405.1122», "d/4/ii", some 22⟩, ⟨UsLaw.Cfr.T42.«s405.1122», "d/4/iii", some 23⟩], quote := "A subpoena will issue only where" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1122», "e", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1122», "e/1", some 26⟩, rules := [{ kind := .effect, who := "Council subpoena ruling", what := "not subject to immediate review by Secretary", quote := "not subject to immediate review by the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1122», "e/2", some 27⟩, rules := [{ kind := .power, who := "Secretary", what := "review subpoena compelling disclosure over objection immediately", cond := ["objection based on privilege or protection made before Council"], refs := [⟨UsLaw.Cfr.T42.«s405.1122», "e/1", some 26⟩], quote := "Secretary may review immediately that subpoena" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1122», "e/3", some 28⟩, rules := [{ kind := .duty, who := "Council", what := "stay all proceedings affected by subpoena upon notice", when := "upon notice of intent to seek Secretary review", quote := "must stay all proceedings affected by the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1122», "e/4", some 29⟩, rules := [{ kind := .power, who := "Council", what := "determine length of stay, minimum 15 calendar days", amt := "min 15 calendar days", quote := "Council determines the length of the stay" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1122», "e/5", some 30⟩, rules := [{ kind := .effect, who := "subpoena", what := "stayed until Secretary issues written decision affirming, reversing, modifying, remanding", cond := ["Secretary grants request for review"], quote := "is stayed until the Secretary issues a" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1122», "e/6", some 31⟩, rules := [{ kind := .effect, who := "stay", what := "lifted and Council action stands", cond := ["Secretary does not grant review within stay period"], quote := "stay is lifted and the Council's action" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1122», "f/1", some 33⟩, rules := [{ kind := .power, who := "Council", what := "request Secretary to seek subpoena enforcement under 42 USC 405(e)", cond := ["subpoenaed party or non-party refuses to comply"], quote := "request the Secretary to seek enforcement" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1122», "f/2", some 34⟩, rules := [{ kind := .duty, who := "Council", what := "provide written notice detailing noncompliance, copy, and certified mail receipt", cond := ["Council requests Secretary enforcement"], refs := [⟨UsLaw.Cfr.T42.«s405.1122», "f/1", some 33⟩], quote := "must consist of a written notice to" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1122», "f/3", some 35⟩, rules := [{ kind := .duty, who := "Council", what := "promptly mail copy of notice and documents to parties", refs := [⟨UsLaw.Cfr.T42.«s405.1122», "f/2", some 34⟩], quote := "promptly mail a copy of the notice" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1122», "f/4", some 36⟩, rules := [{ kind := .effect, who := "stay", what := "lifted and subpoena stands", cond := ["Secretary does not grant review within stay period"], quote := "stay is lifted and the subpoena stands" }] }],
-    worded := [some 1, some 2, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 33, some 34, some 35, some 36] }
-
-noncomputable def c_s405_1124 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1124»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1124», "", none⟩, rules := [{ kind := .right, who := "party", what := "request appearance before Council to present oral argument", quote := "request to appear before the Council to" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1124», "a", some 0⟩, rules := [{ kind := .duty, who := "Council", what := "grant request for oral argument", cond := ["case raises important law, policy, or fact question"], quote := "grants a request for oral argument if" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1124», "b", some 1⟩, rules := [{ kind := .power, who := "Council", what := "decide on own initiative that oral argument is necessary", quote := "decide on its own that oral argument" },
-        { kind := .duty, who := "Council", what := "notify parties of time and place of oral argument", cond := ["Council decides to hear oral argument"], when := "at least 10 calendar days before", quote := "tells the parties of the time and" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1124», "c", some 2⟩, rules := [{ kind := .right, who := "newly hired representative", what := "request extension of time for oral argument preparation", cond := ["beneficiary was previously unrepresented"], quote := "newly hired representative may request an extension" },
-        { kind := .duty, who := "Council", what := "consider whether oral argument extension request is reasonable", cond := ["newly hired representative requests extension"], refs := [⟨UsLaw.Cfr.T42.«s405.1124», "c", some 2⟩], quote := "Council must consider whether the extension is" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1124», "d", some 3⟩, rules := [{ kind := .power, who := "Council", what := "request CMS or contractor to appear before Council", quote := "request, but not require, CMS or its" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1124», "e", some 4⟩, rules := [{ kind := .prohibition, who := "Council", what := "draw inference from nonparticipation of CMS or contractor", quote := "not draw any inference if CMS or" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s405_1126 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1126»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1126», "a", some 0⟩, rules := [{ kind := .power, who := "Council", what := "remand case where additional evidence or ALJ action needed", exc := ["as specified in § 405.1122(c)"], refs := [⟨UsLaw.Cfr.T42.«s405.1122», "c", some 6⟩], quote := "may remand a case in which additional" },
-        { kind := .duty, who := "Council", what := "designate whether ALJ or adjudicator issues decision or recommended decision", quote := "designate in its remand order whether the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1126», "b", some 1⟩, rules := [{ kind := .duty, who := "ALJ or attorney adjudicator", what := "take action ordered by Council on remand", quote := "will take any action that is ordered" },
-        { kind := .permission, who := "ALJ or attorney adjudicator", what := "take additional action not inconsistent with remand order", quote := "may take any additional action that is" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1126», "c", some 2⟩, rules := [{ kind := .duty, who := "ALJ or attorney adjudicator", what := "mail notice and recommended decision to parties", when := "when sending case with recommended decision", quote := "notice is mailed to the parties at" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1126», "d/1", some 4⟩, rules := [{ kind := .right, who := "party", what := "file briefs or statements within 20 calendar days", when := "within 20 calendar days of date", quote := "file with the Council briefs or other" },
-        { kind := .right, who := "party", what := "ask Council for additional time to file briefs", quote := "ask the Council for additional time to" },
-        { kind := .duty, who := "Council", what := "extend period for filing briefs upon showing of good cause", cond := ["party shows good cause for extension request"], quote := "extend this period, as appropriate, if the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1126», "d/2", some 5⟩, rules := [{ kind := .procedure, who := "party", what := "follow subpart procedures for briefs and evidence from Council", quote := "follow the procedures explained in this subpart" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1126», "e/1", some 7⟩, rules := [{ kind := .duty, who := "Council", what := "conduct proceedings and issue decision or dismissal under subpart", when := "after receiving recommended decision", quote := "conduct proceedings and issue its decision or" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1126», "e/2", some 8⟩, rules := [{ kind := .power, who := "Council", what := "remand case again to ALJ or adjudicator for evidence", cond := ["Council determines more evidence is required"], exc := ["Council decides it can obtain evidence more quickly"], quote := "may again remand the case to an" },
-        { kind := .duty, who := "Council", what := "take appropriate action to get evidence quickly", cond := ["Council decides it can get evidence more quickly"], quote := "will take appropriate action" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 7, some 8] }
-
-noncomputable def c_s405_1128 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1128»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1128», "a", some 0⟩, rules := [{ kind := .duty, who := "Council", what := "make decision or remand case to ALJ or adjudicator", when := "after reviewing record and additional evidence", refs := [⟨UsLaw.Cfr.T42.«s405.1122», "", none⟩], quote := "will make a decision or remand the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1128», "b", some 1⟩, rules := [{ kind := .power, who := "Council", what := "adopt, modify, or reverse ALJ or adjudicator decision", quote := "adopt, modify, or reverse the ALJ's" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1128», "c", some 2⟩, rules := [{ kind := .duty, who := "Council", what := "mail copy of decision to parties at last known addresses", exc := ["overpayment case with multiple beneficiaries and no liability"], quote := "mails a copy of its decision to" },
-        { kind := .permission, who := "Council", what := "send written notice only to appellant in certain overpayment cases", cond := ["overpayment case involving multiple beneficiaries without beneficiary liability"], quote := "send written notice only to the appellant" },
-        { kind := .duty, who := "Medicare contractor", what := "issue remittance advice notice to provider or supplier", cond := ["decision will result in payment to them"], quote := "contractor must issue any electronic or paper" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s405_1130 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1130»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1130», "", none⟩, rules := [{ kind := .effect, who := "Council decision", what := "final and binding on all parties", exc := ["Federal district court modifies decision", "decision revised under § 405.980"], refs := [⟨UsLaw.Cfr.T42.«s405.980», "", none⟩], quote := "decision is final and binding on all" },
-        { kind := .right, who := "party", what := "file action in Federal district court", when := "within 60 calendar days after notice", amt := "60 calendar days", quote := "file an action in a Federal district" }] }],
-    worded := [none] }
-
-noncomputable def c_s405_1132 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1132»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1132», "a", some 0⟩, rules := [{ kind := .right, who := "appellant", what := "request escalation of appeal to Federal district court", cond := ["Council does not timely decide, dismiss, or remand"], exc := ["appeal is of ALJ or adjudicator dismissal"], refs := [⟨UsLaw.Cfr.T42.«s405.1100», "", none⟩], quote := "request that the appeal, other than" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1132», "a/1", some 1⟩, rules := [{ kind := .power, who := "Council", what := "issue decision, dismissal, or remand order upon escalation request", when := "within 5 days of request or period end", amt := "5 calendar days", refs := [⟨UsLaw.Cfr.T42.«s405.1100», "", none⟩], quote := "Issue a decision or dismissal or remand" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1132», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Council", what := "send notice confirming inability to decide within statutory timeframe", cond := ["Council unable to issue decision, dismissal, or remand"], refs := [⟨UsLaw.Cfr.T42.«s405.1132», "a/1", some 1⟩], quote := "send a notice to the appellant acknowledging" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1132», "b", some 3⟩, rules := [{ kind := .right, who := "party", what := "file action in Federal district court", cond := ["Council sends notice of inability to decide"], exc := ["party is appealing ALJ or adjudicator dismissal"], when := "within 60 calendar days after notice", amt := "60 calendar days", quote := "file an action in a Federal district" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s405_1134 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1134»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1134», "a", some 0⟩, rules := [{ kind := .right, who := "party", what := "request extension of time for filing Federal court action", cond := ["party to Council decision or certified EAJR request"], quote := "request that the time for filing an" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1134», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1134», "b/1", some 2⟩, rules := [{ kind := .duty, who := "requesting party", what := "make extension request in writing", quote := "Be in writing" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1134», "b/2", some 3⟩, rules := [{ kind := .duty, who := "requesting party", what := "give reasons why action not filed within stated period", quote := "Give the reasons why the action was" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1134», "b/3", some 4⟩, rules := [{ kind := .duty, who := "requesting party", what := "file extension request with Council", quote := "Be filed with the Council" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1134», "c", some 5⟩, rules := [{ kind := .duty, who := "Council", what := "extend time period for filing Federal court action", cond := ["party shows good cause under § 405.942(b)(2) or (b)(3)"], refs := [⟨UsLaw.Cfr.T42.«s405.942», "b/2", some 8⟩, ⟨UsLaw.Cfr.T42.«s405.942», "b/3", some 12⟩], quote := "time period will be extended" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s405_1136 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1136»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1136», "a/1", some 1⟩, rules := [{ kind := .right, who := "party", what := "obtain court review if amount in controversy requirement satisfied", cond := ["party to decision or appellant requesting escalation", "amount satisfies § 405.1006(c)"], refs := [⟨UsLaw.Cfr.T42.«s405.1006», "c", some 6⟩], quote := "obtain a court review if the amount" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1136», "a/2", some 2⟩, rules := [{ kind := .effect, who := "case", what := "remains with Council until final order is issued", cond := ["adjudication period expires and escalation not requested"], refs := [⟨UsLaw.Cfr.T42.«s405.1100», "", none⟩], quote := "case remains with the Council until a" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1136», "b/1", some 4⟩, rules := [{ kind := .duty, who := "plaintiff", what := "file civil action in judicial district of residence or business", scope := "district where party resides or principal business", quote := "must be filed in the district court" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1136», "b/2", some 5⟩, rules := [{ kind := .duty, who := "plaintiff", what := "file civil action in District Court for District of Columbia", cond := ["party does not reside or have business in district"], scope := "District Court for District of Columbia", quote := "must be filed in the District Court" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1136», "c/1", some 7⟩, rules := [{ kind := .duty, who := "plaintiff", what := "file civil action within specified time periods", refs := [⟨UsLaw.Cfr.T42.«s405.1130», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1132», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1134», "", none⟩], quote := "must be filed within the time periods" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1136», "c/2", some 8⟩, rules := [{ kind := .effect, who := "notice receipt date", what := "presumed to be 5 calendar days after date of notice", exc := ["reasonable showing to contrary"], amt := "5 calendar days", quote := "presumed to be 5 calendar days after" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1136», "c/3", some 9⟩, rules := [{ kind := .duty, who := "plaintiff", what := "file civil action within 60 calendar days after certification", cond := ["case certified under § 405.990"], exc := ["time extended upon good cause showing"], when := "within 60 calendar days after receipt", amt := "60 calendar days", refs := [⟨UsLaw.Cfr.T42.«s405.990», "", none⟩], quote := "must be filed within 60 calendar days" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1136», "d/1", some 11⟩, rules := [{ kind := .definition, who := "proper defendant", what := "Secretary of HHS in official capacity", quote := "Secretary of HHS, in his or her" },
-        { kind := .effect, who := "civil action", what := "survives change or vacancy in Office of Secretary", quote := "properly filed shall survive notwithstanding any change" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1136», "d/2", some 12⟩, rules := [{ kind := .duty, who := "court or clerk", what := "notify plaintiff of incorrectly named defendant", cond := ["complaint erroneously filed against non-Secretary US entity"], quote := "plaintiff will be notified that he or" },
-        { kind := .right, who := "plaintiff", what := "60 calendar days from notice to commence action against Secretary", cond := ["complaint erroneously filed against improper defendant"], amt := "60 calendar days", quote := "granted 60 calendar days from the date" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1136», "e", some 13⟩, rules := [{ kind := .prohibition, who := "court", what := "review Part B payment method regulation published before 1991", cond := ["regulation published or instruction issued before 1991"], quote := "court may not review a regulation or" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1136», "f/1", some 15⟩, rules := [{ kind := .effect, who := "Secretary factual findings", what := "conclusive if supported by substantial evidence", quote := "findings of the Secretary of HHS as" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1136», "f/2", some 16⟩, rules := [{ kind := .procedure, who := "court", what := "review only proof conformity and regulation validity", cond := ["adverse decision due to failure of proof under 205(a)"], quote := "court will review only whether the proof" }] }],
-    worded := [some 1, some 2, some 4, some 5, some 7, some 8, some 9, some 11, some 12, some 13, some 15, some 16] }
-
-noncomputable def c_s405_1138 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1138»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1138», "", none⟩, rules := [{ kind := .power, who := "Council", what := "decide case or remand to ALJ or adjudicator", cond := ["Federal district court remands case to Secretary"], exc := ["court order specifies otherwise"], refs := [⟨UsLaw.Cfr.T42.«s405.1140», "", none⟩], quote := "may make a decision, or it may" }] }],
-    worded := [none] }
-
-noncomputable def c_s405_1140 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1140»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1140», "a/1", some 1⟩, rules := [{ kind := .effect, who := "ALJ decision on remand", what := "becomes final decision of Secretary unless Council assumes jurisdiction", refs := [⟨UsLaw.Cfr.T42.«s405.1138», "", none⟩], quote := "becomes the final decision of the Secretary" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1140», "a/2", some 2⟩, rules := [{ kind := .power, who := "Council", what := "assume jurisdiction based on written exceptions or own motion", refs := [⟨UsLaw.Cfr.T42.«s405.1140», "c", some 8⟩], quote := "Council may assume jurisdiction based on" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1140», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Council", what := "make new final decision or remand to ALJ or adjudicator", cond := ["Council assumes jurisdiction"], quote := "makes a new, independent decision based on" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1140», "b/1", some 5⟩, rules := [{ kind := .right, who := "party", what := "file written exceptions disagreeing with ALJ or adjudicator decision", when := "within 30 calendar days of decision receipt", amt := "30 calendar days", quote := "file exceptions to the decision with the" },
-        { kind := .duty, who := "Council", what := "grant timely request for 30 calendar day extension", cond := ["party timely requests 30-day extension"], amt := "30 calendar days", quote := "Council will grant a timely request for" },
-        { kind := .power, who := "Council", what := "grant extension of more than 30 calendar days", cond := ["party requests and Council finds good cause"], amt := "> 30 calendar days", refs := [⟨UsLaw.Cfr.T42.«s405.942», "b/2", some 8⟩, ⟨UsLaw.Cfr.T42.«s405.942», "b/3", some 12⟩], quote := "may be granted if the Council finds" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1140», "b/2", some 6⟩, rules := [{ kind := .duty, who := "Council", what := "consider reasons for disagreeing with ALJ or adjudicator decision", cond := ["written exceptions timely filed"], quote := "considers the party's reasons for disagreeing" },
-        { kind := .duty, who := "Council", what := "issue notice explaining why no change warranted", cond := ["Council concludes no reason to change decision"], quote := "issue a notice addressing the exceptions and" },
-        { kind := .effect, who := "ALJ or attorney adjudicator decision", what := "final decision of Secretary after remand", cond := ["Council concludes no change warranted after exceptions"], quote := "is the final decision of the Secretary" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1140», "b/3", some 7⟩, rules := [{ kind := .power, who := "Council", what := "assume jurisdiction at any time", cond := ["party files written exceptions"], quote := "Council may assume jurisdiction at any time" },
-        { kind := .duty, who := "Council", what := "make new independent decision or remand to ALJ or adjudicator", cond := ["Council assumes jurisdiction after exceptions filed"], quote := "makes a new, independent decision based on" },
-        { kind := .effect, who := "Council new decision", what := "final decision of Secretary after remand", cond := ["Council assumes jurisdiction and decides"], quote := "new decision of the Council is the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1140», "c/1", some 9⟩, rules := [{ kind := .power, who := "Council", what := "assume jurisdiction without exceptions being filed", when := "within 60 calendar days after decision", amt := "60 calendar days", quote := "assume jurisdiction of the case even though" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1140», "c/2", some 10⟩, rules := [{ kind := .duty, who := "Council", what := "mail notice of jurisdiction assumption to parties", refs := [⟨UsLaw.Cfr.T42.«s405.1140», "c/1", some 9⟩], quote := "Notice of this action is mailed to" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1140», "c/3", some 11⟩, rules := [{ kind := .right, who := "parties", what := "file briefs or written statements with Council", refs := [⟨UsLaw.Cfr.T42.«s405.1140», "c/1", some 9⟩], quote := "provided with the opportunity to file briefs" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1140», "c/4", some 12⟩, rules := [{ kind := .duty, who := "Council", what := "issue final decision or remand to ALJ or adjudicator", when := "after briefs received or time expired", quote := "Council will either issue a final decision" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1140», "d", some 13⟩, rules := [{ kind := .effect, who := "ALJ or attorney adjudicator decision", what := "becomes final decision of Secretary after remand", cond := ["no exceptions filed and Council does not assume jurisdiction"], when := "after 60 calendar days after decision", amt := "60 calendar days", quote := "becomes the final decision of the Secretary" }] }],
-    worded := [some 1, some 2, some 3, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s405_1200 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1200»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1200», "a/1", some 1⟩, rules := [{ kind := .definition, who := "provider", what := "HHA, SNF, CORF, or hospice", refs := [⟨UsLaw.Cfr.T42.«s405.1200», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1204», "", none⟩], quote := "provider, is defined as a home health" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1200», "a/2", some 2⟩, rules := [{ kind := .definition, who := "termination of Medicare-covered service", what := "discharge from residential provider or complete cessation of coverage", refs := [⟨UsLaw.Cfr.T42.«s405.1200», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1204», "", none⟩], quote := "a termination of Medicare-covered service is" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1200», "b", some 3⟩, rules := [{ kind := .duty, who := "provider", what := "deliver valid written standardized termination notice to beneficiary", quote := "must deliver valid written notice to the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1200», "b/1", some 4⟩, rules := [{ kind := .duty, who := "provider", what := "notify beneficiary no later than 2 days before proposed end", when := "no later than 2 days before end", quote := "must notify the beneficiary of the decision" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1200», "b/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1200», "b/2/i", some 6⟩, rules := [{ kind := .duty, who := "provider", what := "include date coverage ends in termination notice", refs := [⟨UsLaw.Cfr.T42.«s405.1200», "b/2", some 5⟩], quote := "date that coverage of services ends" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1200», "b/2/ii", some 7⟩, rules := [{ kind := .duty, who := "provider", what := "include date beneficiary liability begins in termination notice", refs := [⟨UsLaw.Cfr.T42.«s405.1200», "b/2", some 5⟩], quote := "date that the beneficiary's financial liability" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1200», "b/2/iii", some 8⟩, rules := [{ kind := .duty, who := "provider", what := "include description of expedited determination right in termination notice", refs := [⟨UsLaw.Cfr.T42.«s405.1202», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1200», "b/2", some 5⟩], quote := "description of the beneficiary's right to" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1200», "b/2/iv", some 9⟩, rules := [{ kind := .duty, who := "provider", what := "include beneficiary's right to receive detailed information in notice", refs := [⟨UsLaw.Cfr.T42.«s405.1202», "f", some 24⟩, ⟨UsLaw.Cfr.T42.«s405.1200», "b/2", some 5⟩], quote := "right to receive the detailed information" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1200», "b/2/v", some 10⟩, rules := [{ kind := .duty, who := "provider", what := "include any other CMS required information in termination notice", refs := [⟨UsLaw.Cfr.T42.«s405.1200», "b/2", some 5⟩], quote := "other information required by CMS" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1200», "b/3", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1200», "b/3/i", some 12⟩, rules := [{ kind := .effect, who := "delivery of termination notice", what := "valid if beneficiary or representative signed and dated comprehending notice", refs := [⟨UsLaw.Cfr.T42.«s405.1200», "b/3", some 11⟩], quote := "signed and dated the notice to indicate" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1200», "b/3/ii", some 13⟩, rules := [{ kind := .effect, who := "delivery of termination notice", what := "valid if delivered timely and containing all required elements", refs := [⟨UsLaw.Cfr.T42.«s405.1200», "b/1", some 4⟩, ⟨UsLaw.Cfr.T42.«s405.1200», "b/2", some 5⟩, ⟨UsLaw.Cfr.T42.«s405.1200», "b/3", some 11⟩], quote := "delivered in accordance with paragraph (b)(1)" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1200», "b/4", some 14⟩, rules := [{ kind := .permission, who := "provider", what := "annotate notice to indicate beneficiary's refusal to sign", quote := "may annotate its notice to indicate the" },
-        { kind := .effect, who := "date of refusal", what := "considered date of receipt of notice", quote := "date of refusal is considered the date" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1200», "b/5", some 15⟩, rules := [{ kind := .effect, who := "provider", what := "financially liable for continued services until later of specified dates", refs := [⟨UsLaw.Cfr.T42.«s405.1200», "b/3", some 11⟩], quote := "financially liable for continued services until 2" },
-        { kind := .permission, who := "beneficiary", what := "waive continuation of services upon agreement to earlier discharge", quote := "may waive continuation of services if he" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s405_1202 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1202»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1202», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1202», "a/1", some 1⟩, rules := [{ kind := .right, who := "beneficiary", what := "expedited determination by QIO for non-residential provider services", cond := ["beneficiary disagrees", "physician certifies health risk"], refs := [⟨UsLaw.Cfr.T42.«s405.1202», "a", some 0⟩], quote := "beneficiary has a right to an expedited" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1202», "a/2", some 2⟩, rules := [{ kind := .right, who := "beneficiary", what := "expedited determination by QIO for residential provider or hospice", cond := ["beneficiary disagrees with discharge decision"], refs := [⟨UsLaw.Cfr.T42.«s405.1202», "a", some 0⟩], quote := "beneficiary disagrees with the provider's decision" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1202», "b/1", some 4⟩, rules := [{ kind := .procedure, who := "beneficiary", what := "submit expedited determination request to QIO by next-day noon", when := "by noon of calendar day following notice", quote := "submit a request for a determination to" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1202», "b/2", some 5⟩, rules := [{ kind := .duty, who := "beneficiary", what := "be available to answer questions or supply information to QIO", quote := "must be available to answer questions or" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1202», "b/3", some 6⟩, rules := [{ kind := .permission, who := "beneficiary", what := "submit evidence to QIO for consideration", quote := "may, but is not required to, submit" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1202», "b/4", some 7⟩, rules := [{ kind := .duty, who := "QIO", what := "accept untimely expedited determination request and decide as soon as possible", refs := [⟨UsLaw.Cfr.T42.«s405.1202», "e/6", some 18⟩, ⟨UsLaw.Cfr.T42.«s405.1202», "g", some 32⟩], quote := "will accept the request and make a" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1202», "c", some 8⟩, rules := [{ kind := .effect, who := "coverage of provider services", what := "continues until termination notice date unless QIO reverses", refs := [⟨UsLaw.Cfr.T42.«s405.1202», "e/7", some 19⟩], quote := "continues until the date and time designated" },
-        { kind := .effect, who := "provider", what := "liable for costs of additional coverage if delayed by provider", refs := [⟨UsLaw.Cfr.T42.«s405.1202», "e/7", some 19⟩], quote := "provider may be liable for the costs" },
-        { kind := .effect, who := "coverage of provider services", what := "continues until at least 2 days after valid notice received", cond := ["QIO finds beneficiary did not receive notice"], quote := "continues until at least 2 days after" },
-        { kind := .exemption, who := "provider services coverage", what := "continuation not required if QIO finds threat to health or safety", quote := "Continuation of coverage is not required if" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1202», "d", some 9⟩, rules := [{ kind := .effect, who := "provider", what := "bears burden of proof to demonstrate termination is correct", quote := "burden of proof rests with the provider" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1202», "d/1", some 10⟩, rules := [{ kind := .duty, who := "provider", what := "supply information required by QIO to sustain termination decision", refs := [⟨UsLaw.Cfr.T42.«s405.1202», "f", some 24⟩], quote := "provider should supply any and all information" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1202», "d/2", some 11⟩, rules := [{ kind := .permission, who := "beneficiary", what := "submit evidence to QIO for consideration", quote := "beneficiary may submit evidence to be considered" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1202», "e/1", some 13⟩, rules := [{ kind := .duty, who := "QIO", what := "immediately notify provider of expedited determination request", when := "on day QIO receives request", refs := [⟨UsLaw.Cfr.T42.«s405.1202», "b", some 3⟩], quote := "immediately notify the provider of those services" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1202», "e/2", some 14⟩, rules := [{ kind := .duty, who := "QIO", what := "determine whether provider delivered valid termination notice", refs := [⟨UsLaw.Cfr.T42.«s405.1200», "b", some 3⟩, ⟨UsLaw.Cfr.T42.«s405.1202», "f", some 24⟩], quote := "determines whether the provider delivered valid notice" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1202», "e/3", some 15⟩, rules := [{ kind := .duty, who := "QIO", what := "examine medical records and determine whether physician certified risk", quote := "examines the medical and other records that" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1202», "e/4", some 16⟩, rules := [{ kind := .duty, who := "QIO", what := "solicit views of beneficiary who requested expedited determination", quote := "must solicit the views of the beneficiary" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1202», "e/5", some 17⟩, rules := [{ kind := .duty, who := "QIO", what := "provide opportunity for provider or practitioner to explain termination", quote := "provide an opportunity for the provider/practitioner to" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1202», "e/6", some 18⟩, rules := [{ kind := .duty, who := "QIO", what := "notify beneficiary, physician, and provider of determination within 72 hours", when := "no later than 72 hours after", quote := "notify the beneficiary, beneficiary's physician, and" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1202», "e/7", some 19⟩, rules := [{ kind := .power, who := "QIO", what := "decide on evidence at hand or defer decision if info missing", quote := "may make its determination based on the" },
-        { kind := .effect, who := "provider", what := "held financially liable if delay causes extended coverage", quote := "provider may be held financially liable for" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1202», "e/8", some 20⟩, rules := [{ kind := .permission, who := "QIO", what := "provide initial notification by telephone", refs := [⟨UsLaw.Cfr.T42.«s405.1202», "e/8", some 20⟩], quote := "initial notification may be by telephone, followed" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1202», "e/8/i", some 21⟩, rules := [{ kind := .duty, who := "QIO", what := "include rationale for determination in written notice", refs := [⟨UsLaw.Cfr.T42.«s405.1202», "e/8", some 20⟩], quote := "rationale for the determination" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1202», "e/8/ii", some 22⟩, rules := [{ kind := .duty, who := "QIO", what := "include payment consequences and liability date in written notice", refs := [⟨UsLaw.Cfr.T42.«s405.1202», "e/8", some 20⟩], quote := "explanation of the Medicare payment consequences" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1202», "e/8/iii", some 23⟩, rules := [{ kind := .duty, who := "QIO", what := "include reconsideration rights and procedures in written notice", refs := [⟨UsLaw.Cfr.T42.«s405.1202», "e/8", some 20⟩], quote := "right to a reconsideration of the QIO's" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1202», "f/1", some 25⟩, rules := [{ kind := .duty, who := "provider", what := "send detailed notice to beneficiary by close of business", when := "close of business day of notification", refs := [⟨UsLaw.Cfr.T42.«s405.1202», "f/1", some 25⟩], quote := "send a detailed notice to the beneficiary" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1202», "f/1/i", some 26⟩, rules := [{ kind := .duty, who := "provider", what := "include explanation why services are no longer covered in detailed notice", refs := [⟨UsLaw.Cfr.T42.«s405.1202», "f/1", some 25⟩], quote := "specific and detailed explanation why services are" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1202», "f/1/ii", some 27⟩, rules := [{ kind := .duty, who := "provider", what := "include description and citations of Medicare coverage rules in detailed notice", refs := [⟨UsLaw.Cfr.T42.«s405.1202», "f/1", some 25⟩], quote := "description of any applicable Medicare coverage rule" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1202», "f/1/iii", some 28⟩, rules := [{ kind := .duty, who := "provider", what := "include specific facts relevant to coverage determination in detailed notice", refs := [⟨UsLaw.Cfr.T42.«s405.1202», "f/1", some 25⟩], quote := "Facts specific to the beneficiary and relevant" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1202», "f/1/iv", some 29⟩, rules := [{ kind := .duty, who := "provider", what := "include any other information required by CMS in detailed notice", refs := [⟨UsLaw.Cfr.T42.«s405.1202», "f/1", some 25⟩], quote := "Any other information required by CMS" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1202», "f/2", some 30⟩, rules := [{ kind := .duty, who := "provider", what := "supply all information needed by QIO by close of business", when := "close of business day QIO notifies", refs := [⟨UsLaw.Cfr.T42.«s405.1200», "b", some 3⟩, ⟨UsLaw.Cfr.T42.«s405.1202», "f/1", some 25⟩], quote := "supply all information that the QIO needs" },
-        { kind := .power, who := "QIO", what := "permit provider to supply information by phone or writing", refs := [⟨UsLaw.Cfr.T42.«s405.1202», "f/2", some 30⟩], quote := "discretion of the QIO, the provider may" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1202», "f/3", some 31⟩, rules := [{ kind := .duty, who := "provider", what := "furnish beneficiary copies of or access to documentation sent QIO", when := "close of business first day after", refs := [⟨UsLaw.Cfr.T42.«s405.1202», "f/3", some 31⟩], quote := "furnish the beneficiary with a copy of" },
-        { kind := .permission, who := "provider", what := "charge beneficiary reasonable amount for copying and delivery costs", refs := [⟨UsLaw.Cfr.T42.«s405.1202», "f/3", some 31⟩], quote := "may charge the beneficiary a reasonable amount" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1202», "g", some 32⟩, rules := [{ kind := .prohibition, who := "provider", what := "bill beneficiary for disputed services until expedited review completed", quote := "may not bill the beneficiary for any" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32] }
-
-noncomputable def c_s405_1204 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1204»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1204», "a", some 0⟩, rules := [{ kind := .right, who := "beneficiary", what := "request expedited reconsideration by appropriate QIC", quote := "may request an expedited reconsideration by the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1204», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "beneficiary", what := "submit expedited reconsideration request to QIC by next-day noon", when := "by noon of calendar day following", refs := [⟨UsLaw.Cfr.T42.«s405.1204», "b/1", some 2⟩], quote := "submit a request for the reconsideration to" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1204», "b/2", some 3⟩, rules := [{ kind := .duty, who := "beneficiary", what := "be available to answer questions or supply information to QIC", quote := "must be available to answer questions or" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1204», "b/3", some 4⟩, rules := [{ kind := .permission, who := "beneficiary", what := "submit evidence to QIC for consideration", quote := "beneficiary may, but is not required to" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1204», "b/4", some 5⟩, rules := [{ kind := .right, who := "beneficiary", what := "request reconsideration under standard claims appeal process", refs := [⟨UsLaw.Cfr.T42.«s405.1204», "c/3", some 9⟩, ⟨UsLaw.Cfr.T42.«s405.1204», "c/5", some 14⟩, ⟨UsLaw.Cfr.T42.«s405.1204», "f", some 20⟩], quote := "subsequently may request a reconsideration under the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1204», "c/1", some 7⟩, rules := [{ kind := .duty, who := "QIC", what := "immediately notify QIO and provider of expedited reconsideration request", when := "on day QIC receives request", refs := [⟨UsLaw.Cfr.T42.«s405.1204», "b", some 1⟩], quote := "immediately notify the QIO that made the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1204», "c/2", some 8⟩, rules := [{ kind := .duty, who := "QIC", what := "offer beneficiary and provider opportunity to provide further information", quote := "offer the beneficiary and the provider an" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1204», "c/3", some 9⟩, rules := [{ kind := .duty, who := "QIC", what := "notify QIO, beneficiary, physician, and provider within 72 hours", exc := ["beneficiary requests extension"], when := "no later than 72 hours after", refs := [⟨UsLaw.Cfr.T42.«s405.1204», "c/6", some 15⟩], quote := "notify the QIO, the beneficiary, the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1204», "c/4", some 10⟩, rules := [{ kind := .permission, who := "QIC", what := "make initial notification by telephone", refs := [⟨UsLaw.Cfr.T42.«s405.1204», "c/4", some 10⟩], quote := "initial notification may be done by telephone" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1204», "c/4/i", some 11⟩, rules := [{ kind := .duty, who := "QIC", what := "include rationale for reconsideration decision in written notice", refs := [⟨UsLaw.Cfr.T42.«s405.1204», "c/4", some 10⟩], quote := "rationale for the reconsideration decision" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1204», "c/4/ii", some 12⟩, rules := [{ kind := .duty, who := "QIC", what := "include payment consequences and liability date in written notice", refs := [⟨UsLaw.Cfr.T42.«s405.1204», "c/4", some 10⟩], quote := "Medicare payment consequences of the determination" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1204», "c/4/iii", some 13⟩, rules := [{ kind := .duty, who := "QIC", what := "include appeal rights to OMHA in written notice", refs := [⟨UsLaw.Cfr.T42.«s405.1204», "c/4", some 10⟩], quote := "appeal the QIC's reconsideration decision to" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1204», "c/5", some 14⟩, rules := [{ kind := .duty, who := "QIC", what := "notify beneficiary of OMHA escalation right if decision not timely", exc := ["beneficiary requests extension"], when := "within 72 hours of request", refs := [⟨UsLaw.Cfr.T42.«s405.1006», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1204», "c/6", some 15⟩], quote := "notify the beneficiary of his or her" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1204», "c/6", some 15⟩, rules := [{ kind := .permission, who := "beneficiary", what := "request extension of reconsideration time not exceeding 14 days", amt := "14 days", refs := [⟨UsLaw.Cfr.T42.«s405.1204», "c/3", some 9⟩], quote := "request (either in writing or orally) that" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1204», "d/1", some 17⟩, rules := [{ kind := .duty, who := "QIO", what := "supply needed information to QIC by close of business", when := "close of business day QIC notifies", refs := [⟨UsLaw.Cfr.T42.«s405.1204», "d/1", some 17⟩], quote := "supply all information that the QIC needs" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1204», "d/2", some 18⟩, rules := [{ kind := .duty, who := "QIO", what := "furnish beneficiary with copy of or access to QIC documentation", when := "close of business first day after", refs := [⟨UsLaw.Cfr.T42.«s405.1204», "d/2", some 18⟩], quote := "furnish the beneficiary with a copy of" },
-        { kind := .permission, who := "QIO", what := "charge beneficiary reasonable amount for copying and delivery costs", refs := [⟨UsLaw.Cfr.T42.«s405.1204», "d/2", some 18⟩], quote := "may charge the beneficiary a reasonable amount" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1204», "e", some 19⟩, rules := [{ kind := .permission, who := "provider", what := "submit evidence to QIC for consideration", refs := [⟨UsLaw.Cfr.T42.«s405.1204», "e", some 19⟩], quote := "may, but is not required to, submit" },
-        { kind := .effect, who := "QIC", what := "decides reconsideration on available information if provider fails to comply", refs := [⟨UsLaw.Cfr.T42.«s405.1204», "e", some 19⟩], quote := "makes its reconsideration decision based on the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1204», "f", some 20⟩, rules := [{ kind := .prohibition, who := "provider", what := "bill beneficiary for disputed services until QIC determination", refs := [⟨UsLaw.Cfr.T42.«s405.1204», "b/1", some 2⟩], quote := "may not bill the beneficiary for any" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 17, some 18, some 19, some 20] }
-
-noncomputable def c_s405_1205 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1205»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1205», "a/1", some 1⟩, rules := [{ kind := .definition, who := "hospital", what := "facility providing care at inpatient hospital level, including critical access", refs := [⟨UsLaw.Cfr.T42.«s405.1204», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1205», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1206», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1208», "", none⟩], quote := "“hospital” is defined as any facility providing" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1205», "a/2", some 2⟩, rules := [{ kind := .definition, who := "discharge", what := "formal release of beneficiary from inpatient hospital", refs := [⟨UsLaw.Cfr.T42.«s405.1204», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1205», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1206», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1208», "", none⟩], quote := "discharge is a formal release of a" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1205», "b", some 3⟩, rules := [{ kind := .duty, who := "hospital", what := "deliver valid written notice of hospital discharge rights", quote := "hospitals must deliver valid, written notice of" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1205», "b/1", some 4⟩, rules := [{ kind := .duty, who := "hospital", what := "provide discharge rights notice within 2 calendar days following admission", when := "no later than 2 calendar days", quote := "provide the notice at or near admission" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1205», "b/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1205», "b/2/i", some 6⟩, rules := [{ kind := .duty, who := "hospital", what := "include inpatient and post-hospital rights in discharge notice", refs := [⟨UsLaw.Cfr.T42.«s405.1205», "b/2", some 5⟩], quote := "rights as a hospital inpatient including the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1205», "b/2/ii", some 7⟩, rules := [{ kind := .duty, who := "hospital", what := "include expedited determination rights and process description in notice", refs := [⟨UsLaw.Cfr.T42.«s405.1206», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1205», "b/2", some 5⟩], quote := "right to request an expedited determination of" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1205», "b/2/iii", some 8⟩, rules := [{ kind := .duty, who := "hospital", what := "include continued stay liability circumstances in discharge notice", refs := [⟨UsLaw.Cfr.T42.«s405.1205», "b/2", some 5⟩], quote := "circumstances under which a beneficiary will or" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1205», "b/2/iv", some 9⟩, rules := [{ kind := .duty, who := "hospital", what := "include right to additional detailed information in discharge notice", refs := [⟨UsLaw.Cfr.T42.«s405.1206», "e", some 25⟩, ⟨UsLaw.Cfr.T42.«s405.1205», "b/2", some 5⟩], quote := "right to receive additional detailed information in" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1205», "b/2/v", some 10⟩, rules := [{ kind := .duty, who := "hospital", what := "include any other CMS required information in discharge notice", refs := [⟨UsLaw.Cfr.T42.«s405.1205», "b/2", some 5⟩], quote := "other information required by CMS" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1205», "b/3", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1205», "b/3/i", some 12⟩, rules := [{ kind := .effect, who := "delivery of notice of rights", what := "valid if signed and dated by beneficiary or representative", exc := ["beneficiary refuses to sign"], refs := [⟨UsLaw.Cfr.T42.«s405.1205», "b/3", some 11⟩, ⟨UsLaw.Cfr.T42.«s405.1205», "b/4", some 14⟩], quote := "signed and dated the notice to indicate" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1205», "b/3/ii", some 13⟩, rules := [{ kind := .effect, who := "delivery of notice of rights", what := "valid if delivered timely and containing all required elements", refs := [⟨UsLaw.Cfr.T42.«s405.1205», "b/1", some 4⟩, ⟨UsLaw.Cfr.T42.«s405.1205», "b/2", some 5⟩, ⟨UsLaw.Cfr.T42.«s405.1205», "b/3", some 11⟩], quote := "delivered in accordance with paragraph (b)(1)" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1205», "b/4", some 14⟩, rules := [{ kind := .permission, who := "hospital", what := "annotate notice to indicate beneficiary's refusal to sign", quote := "may annotate its notice to indicate the" },
-        { kind := .effect, who := "date of refusal", what := "considered date of receipt of notice", quote := "date of refusal is considered the date" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1205», "c/1", some 16⟩, rules := [{ kind := .duty, who := "hospital", what := "present copy of signed notice prior to discharge", when := "not more than 2 calendar days", refs := [⟨UsLaw.Cfr.T42.«s405.1205», "b/2", some 5⟩], quote := "must present a copy of the signed" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1205», "c/2", some 17⟩, rules := [{ kind := .exemption, who := "hospital", what := "follow up notification not required if advance notice delivered within 2 days", refs := [⟨UsLaw.Cfr.T42.«s405.1205», "b", some 3⟩], quote := "Follow up notification is not required if" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 16, some 17] }
-
-noncomputable def c_s405_1206 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1206»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1206», "a", some 0⟩, rules := [{ kind := .right, who := "beneficiary", what := "request expedited QIO determination", refs := [⟨UsLaw.Cfr.T42.«s405.1206», "a", some 0⟩], quote := "right to request an expedited determination" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1206», "b/1", some 2⟩, rules := [{ kind := .duty, who := "beneficiary", what := "request QIO expedited determination", when := "no later than day of discharge", refs := [⟨UsLaw.Cfr.T42.«s476.78», "", none⟩], quote := "must submit a request to the QIO" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1206», "b/2", some 3⟩, rules := [{ kind := .duty, who := "beneficiary or representative", what := "be available to discuss case", when := "upon request by the QIO", quote := "must be available to discuss" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1206», "b/3", some 4⟩, rules := [{ kind := .permission, who := "beneficiary", what := "submit written evidence to QIO", quote := "may, but is not required to" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1206», "b/4", some 5⟩, rules := [{ kind := .effect, who := "beneficiary", what := "receive financial liability protections", cond := ["timely request made under (b)(1)"], refs := [⟨UsLaw.Cfr.T42.«s405.1206», "b/1", some 2⟩], quote := "subject to the financial liability protections" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1206», "b/5", some 6⟩, rules := [{ kind := .permission, who := "beneficiary", what := "request expedited QIO determination during hospitalization", cond := ["failed timely request", "remains without coverage"], refs := [⟨UsLaw.Cfr.T42.«s405.1206», "b/1", some 2⟩, ⟨UsLaw.Cfr.T42.«s405.1206», "d/6/ii", some 17⟩], quote := "still may request an expedited QIO" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1206», "b/6", some 7⟩, rules := [{ kind := .permission, who := "beneficiary", what := "request QIO review", cond := ["failed timely request", "no longer inpatient"], when := "within 30 days or good cause", refs := [⟨UsLaw.Cfr.T42.«s405.1206», "b/1", some 2⟩, ⟨UsLaw.Cfr.T42.«s405.1206», "d/6/iii", some 18⟩], quote := "may request QIO review within 30" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1206», "c", some 8⟩, rules := [{ kind := .duty, who := "hospital", what := "prove discharge is correct decision", refs := [⟨UsLaw.Cfr.T42.«s405.1206», "e/2", some 31⟩], quote := "burden of proof rests with the hospital" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1206», "d/1", some 10⟩, rules := [{ kind := .duty, who := "QIO", what := "notify hospital of expedited determination request", when := "immediately upon receiving request", refs := [⟨UsLaw.Cfr.T42.«s405.1206», "b/1", some 2⟩], quote := "immediately notify the hospital that a request" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1206», "d/2", some 11⟩, rules := [{ kind := .duty, who := "QIO", what := "determine whether hospital delivered valid notice", refs := [⟨UsLaw.Cfr.T42.«s405.1205», "b/3", some 11⟩], quote := "determines whether the hospital delivered valid notice" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1206», "d/3", some 12⟩, rules := [{ kind := .duty, who := "QIO", what := "examine medical and other records", quote := "examines the medical and other records" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1206», "d/4", some 13⟩, rules := [{ kind := .duty, who := "QIO", what := "solicit views of beneficiary or representative", quote := "must solicit the views of the beneficiary" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1206», "d/5", some 14⟩, rules := [{ kind := .duty, who := "QIO", what := "provide opportunity for hospital explanation", quote := "must provide an opportunity for the hospital" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1206», "d/6/i", some 16⟩, rules := [{ kind := .duty, who := "QIO", what := "decide and notify parties", when := "within 1 calendar day of pertinent info", refs := [⟨UsLaw.Cfr.T42.«s405.1206», "b/1", some 2⟩], quote := "must make a determination and notify" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1206», "d/6/ii", some 17⟩, rules := [{ kind := .duty, who := "QIO", what := "decide and notify parties", when := "within 2 calendar days of request", refs := [⟨UsLaw.Cfr.T42.«s405.1206», "b/5", some 6⟩], quote := "will make a determination and notify" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1206», "d/6/iii", some 18⟩, rules := [{ kind := .duty, who := "QIO", what := "decide and notify parties", when := "within 30 calendar days of request", refs := [⟨UsLaw.Cfr.T42.«s405.1206», "b/6", some 7⟩], quote := "will make a determination and notify" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1206», "d/7", some 19⟩, rules := [{ kind := .power, who := "QIO", what := "decide on evidence at hand or defer", quote := "may make its determination based on" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1206», "d/8", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1206», "d/8/i", some 21⟩, rules := [{ kind := .procedure, who := "QIO", what := "include determination basis in notice", refs := [⟨UsLaw.Cfr.T42.«s405.1206», "d/8", some 20⟩], quote := "basis for the determination" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1206», "d/8/ii", some 22⟩, rules := [{ kind := .procedure, who := "QIO", what := "include detailed rationale in notice", refs := [⟨UsLaw.Cfr.T42.«s405.1206», "d/8", some 20⟩], quote := "detailed rationale for the determination" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1206», "d/8/iii", some 23⟩, rules := [{ kind := .procedure, who := "QIO", what := "explain Medicare payment consequences and liability date", refs := [⟨UsLaw.Cfr.T42.«s405.1206», "d/8", some 20⟩], quote := "explanation of the Medicare payment consequences" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1206», "d/8/iv", some 24⟩, rules := [{ kind := .procedure, who := "QIO", what := "include reconsideration rights info in notice", refs := [⟨UsLaw.Cfr.T42.«s405.1204», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1206», "d/8", some 20⟩], quote := "Information about the beneficiary's right" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1206», "e/1", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1206», "e/1/i", some 27⟩, rules := [{ kind := .procedure, who := "hospital", what := "include explanation why services no longer covered", refs := [⟨UsLaw.Cfr.T42.«s405.1206», "e/1", some 26⟩], quote := "detailed explanation why services are either" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1206», "e/1/ii", some 28⟩, rules := [{ kind := .procedure, who := "hospital", what := "include applicable Medicare coverage rule description", refs := [⟨UsLaw.Cfr.T42.«s405.1206», "e/1", some 26⟩], quote := "description of any applicable Medicare coverage" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1206», "e/1/iii", some 29⟩, rules := [{ kind := .procedure, who := "hospital", what := "include case-specific relevant facts in notice", refs := [⟨UsLaw.Cfr.T42.«s405.1206», "e/1", some 26⟩], quote := "Facts specific to the beneficiary and" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1206», "e/1/iv", some 30⟩, rules := [{ kind := .procedure, who := "hospital", what := "include other CMS-required info in notice", refs := [⟨UsLaw.Cfr.T42.«s405.1206», "e/1", some 26⟩], quote := "Any other information required by CMS" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1206», "e/2", some 31⟩, rules := [{ kind := .duty, who := "hospital", what := "supply needed info to QIO", when := "by noon of day after notice", refs := [⟨UsLaw.Cfr.T42.«s405.1205», "b", some 3⟩, ⟨UsLaw.Cfr.T42.«s405.1205», "c", some 15⟩, ⟨UsLaw.Cfr.T42.«s405.1206», "e/1", some 26⟩], quote := "must supply all information that the QIO" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1206», "e/3", some 32⟩, rules := [{ kind := .duty, who := "hospital", what := "furnish beneficiary requested sent documentation", when := "by close of business next day", quote := "must furnish the beneficiary with a copy" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1206», "f", some 33⟩, rules := [{ kind := .effect, who := "beneficiary", what := "not liable for continued care charges", refs := [⟨UsLaw.Cfr.T42.«s405.1205», "c", some 15⟩, ⟨UsLaw.Cfr.T42.«s405.1206», "b/1", some 2⟩, ⟨UsLaw.Cfr.T42.«s405.1208», "", none⟩], quote := "beneficiary is not financially responsible" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1206», "g", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1206», "g/1", some 35⟩, rules := [{ kind := .right, who := "beneficiary", what := "request reconsideration under § 405.1204", cond := ["beneficiary is still an inpatient"], refs := [⟨UsLaw.Cfr.T42.«s405.1204», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1206», "g", some 34⟩], quote := "may request a reconsideration according" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1206», "g/2", some 36⟩, rules := [{ kind := .effect, who := "QIO determination", what := "subject to general claims appeal process", cond := ["beneficiary no longer inpatient"], refs := [⟨UsLaw.Cfr.T42.«s405.1206», "g", some 34⟩], quote := "subject to the general claims appeal" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36] }
-
-noncomputable def c_s405_1208 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1208»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1208», "a/1", some 1⟩, rules := [{ kind := .power, who := "hospital", what := "request expedited QIO determination", cond := ["unable to obtain physician agreement"], quote := "may request an expedited determination" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1208», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "hospital", what := "charge beneficiary before QIO specified date", quote := "may not charge a beneficiary until" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1208», "b/1", some 4⟩, rules := [{ kind := .duty, who := "hospital", what := "notify beneficiary of review request", quote := "must (acting directly or through its" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1208», "b/2", some 5⟩, rules := [{ kind := .duty, who := "hospital", what := "supply pertinent info to QIO", when := "by close of next working day", quote := "must supply any pertinent information the QIO" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1208», "c/1", some 7⟩, rules := [{ kind := .duty, who := "QIO", what := "notify hospital of receipt and missing records", quote := "must notify the hospital that it has" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1208», "c/2", some 8⟩, rules := [{ kind := .duty, who := "QIO", what := "examine pertinent service records", quote := "must examine the pertinent records pertaining" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1208», "c/3", some 9⟩, rules := [{ kind := .duty, who := "QIO", what := "solicit views of beneficiary", quote := "must solicit the views of the beneficiary" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1208», "c/4", some 10⟩, rules := [{ kind := .duty, who := "QIO", what := "determine and notify within 2 working days", when := "within 2 working days", quote := "must make a determination and notify" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1208», "d/1", some 12⟩, rules := [{ kind := .duty, who := "QIO", what := "notify parties by phone then in writing", refs := [⟨UsLaw.Cfr.T42.«s405.1208», "c/4", some 10⟩], quote := "must notify the beneficiary, physician, and hospital" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1208», "d/2", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1208», "d/2/i", some 14⟩, rules := [{ kind := .procedure, who := "QIO", what := "include determination basis in notice", refs := [⟨UsLaw.Cfr.T42.«s405.1208», "d/2", some 13⟩], quote := "basis for the determination;." }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1208», "d/2/ii", some 15⟩, rules := [{ kind := .procedure, who := "QIO", what := "include detailed rationale in notice", refs := [⟨UsLaw.Cfr.T42.«s405.1208», "d/2", some 13⟩], quote := "detailed rationale for the determination;" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1208», "d/2/iii", some 16⟩, rules := [{ kind := .procedure, who := "QIO", what := "explain payment consequences and liability date", refs := [⟨UsLaw.Cfr.T42.«s405.1208», "d/2", some 13⟩], quote := "explaining the Medicare payment consequences" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1208», "d/2/iv", some 17⟩, rules := [{ kind := .procedure, who := "QIO", what := "inform beneficiary of appeal rights and timeframe", refs := [⟨UsLaw.Cfr.T42.«s405.1208», "d/2", some 13⟩], quote := "informing the beneficiary of his or her" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1208», "e", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1208», "e/1", some 19⟩, rules := [{ kind := .right, who := "beneficiary", what := "request reconsideration under § 405.1204", cond := ["beneficiary is still an inpatient"], refs := [⟨UsLaw.Cfr.T42.«s405.1204», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1204», "b/1", some 2⟩, ⟨UsLaw.Cfr.T42.«s405.1204», "c/3", some 9⟩, ⟨UsLaw.Cfr.T42.«s405.1204», "c/5", some 14⟩, ⟨UsLaw.Cfr.T42.«s405.1204», "f", some 20⟩], quote := "may request a reconsideration according" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1208», "e/2", some 20⟩, rules := [{ kind := .effect, who := "QIO determination", what := "subject to general claims appeal process", cond := ["beneficiary no longer inpatient"], quote := "subject to the general claims appeal" }] }],
-    worded := [some 1, some 2, some 4, some 5, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
-
-noncomputable def c_s405_1210 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1210»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1210», "a/1", some 1⟩, rules := [{ kind := .definition, who := "hospital", what := "facility providing care at inpatient level", refs := [⟨UsLaw.Cfr.T42.«s405.1211», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1212», "", none⟩], quote := "defined as any facility providing care" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1210», "a/2", some 2⟩, rules := [{ kind := .definition, who := "change in status", what := "reclassification from inpatient to outpatient observation", refs := [⟨UsLaw.Cfr.T42.«s405.1211», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1212», "", none⟩], quote := "change in status occurs when" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1210», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1210», "a/3/i", some 4⟩, rules := [{ kind := .definition, who := "eligible to pursue an appeal", what := "admitted formally as inpatient", refs := [⟨UsLaw.Cfr.T42.«s405.1210», "a/3", some 3⟩], quote := "formally admitted as a hospital inpatient" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1210», "a/3/ii", some 5⟩, rules := [{ kind := .definition, who := "eligible to pursue an appeal", what := "reclassified as outpatient receiving observation", refs := [⟨UsLaw.Cfr.T42.«s405.1210», "a/3", some 3⟩], quote := "subsequently reclassified by the hospital" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1210», "a/3/iii/A", some 7⟩, rules := [{ kind := .definition, who := "eligible to pursue an appeal", what := "not enrolled in Part B coverage", refs := [⟨UsLaw.Cfr.T42.«s405.1210», "a/3", some 3⟩], quote := "not enrolled in Part B coverage" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1210», "a/3/iii/B", some 8⟩, rules := [{ kind := .definition, who := "eligible to pursue an appeal", what := "stayed 3+ days with <3 inpatient", refs := [⟨UsLaw.Cfr.T42.«s405.1210», "a/3", some 3⟩], quote := "stayed at the hospital for 3" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1210», "a/3/iv", some 9⟩, rules := [{ kind := .procedure, who := "hospital", what := "count 3 consecutive days per SNF rules", refs := [⟨UsLaw.Cfr.T42.«s409.30», "", none⟩], quote := "counted using the rules for determining" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1210», "b", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1210», "b/1", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1210», "b/1/i", some 12⟩, rules := [{ kind := .duty, who := "hospital", what := "deliver advance written notice", cond := ["reclassified and not enrolled in Part B"], when := "not later than 4 hours before", refs := [⟨UsLaw.Cfr.T42.«s405.1210», "b", some 10⟩], quote := "provide the notice not later than" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1210», "b/1/ii", some 13⟩, rules := [{ kind := .duty, who := "hospital", what := "deliver advance written notice", cond := ["reclassified and 3+ days stay (<3 inpatient)"], when := "not later than 4 hours before", refs := [⟨UsLaw.Cfr.T42.«s405.1210», "b", some 10⟩], quote := "has stayed in the hospital for" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1210», "b/2", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1210», "b/2/i", some 15⟩, rules := [{ kind := .procedure, who := "hospital", what := "include change in status and appeal rights", refs := [⟨UsLaw.Cfr.T42.«s405.1210», "b", some 10⟩, ⟨UsLaw.Cfr.T42.«s405.1211», "", none⟩], quote := "change in status and the appeal" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1210», "b/2/ii", some 16⟩, rules := [{ kind := .procedure, who := "hospital", what := "explain implications of change in status", refs := [⟨UsLaw.Cfr.T42.«s405.1210», "b", some 10⟩], quote := "explanation of the implications of the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1210», "b/2/iii", some 17⟩, rules := [{ kind := .procedure, who := "hospital", what := "include other CMS-required information in notice", refs := [⟨UsLaw.Cfr.T42.«s405.1210», "b", some 10⟩], quote := "Any other information required by CMS" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1210», "b/3", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1210», "b/3/i", some 19⟩, rules := [{ kind := .procedure, who := "hospital", what := "obtain signature and date on notice", exc := ["beneficiary refuses to sign"], refs := [⟨UsLaw.Cfr.T42.«s405.1210», "b/4", some 21⟩], quote := "signed and dated the notice" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1210», "b/3/ii", some 20⟩, rules := [{ kind := .procedure, who := "hospital", what := "deliver timely notice containing all required elements", refs := [⟨UsLaw.Cfr.T42.«s405.1210», "b/1", some 11⟩, ⟨UsLaw.Cfr.T42.«s405.1210», "b/2", some 14⟩], quote := "delivered in accordance with paragraph" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1210», "b/4", some 21⟩, rules := [{ kind := .effect, who := "refusal date", what := "considered date of receipt of notice", quote := "date of refusal is considered the" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
-
-noncomputable def c_s405_1211 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1211»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1211», "a", some 0⟩, rules := [{ kind := .right, who := "eligible beneficiary", what := "request expedited QIO determination", refs := [⟨UsLaw.Cfr.T42.«s405.1210», "a/3", some 3⟩, ⟨UsLaw.Cfr.T42.«s405.1211», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s405.1211», "a/2", some 2⟩], quote := "right to request an expedited determination" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1211», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1211», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1211», "b/1", some 4⟩, rules := [{ kind := .duty, who := "eligible beneficiary", what := "submit request to QIO", when := "before release from hospital", refs := [⟨UsLaw.Cfr.T42.«s476.78», "", none⟩], quote := "must submit a request to the QIO" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1211», "b/2", some 5⟩, rules := [{ kind := .duty, who := "eligible beneficiary or representative", what := "be available to discuss case", when := "upon request by QIO", quote := "must be available to discuss" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1211», "b/3", some 6⟩, rules := [{ kind := .permission, who := "eligible beneficiary", what := "submit written evidence to QIO", quote := "may, but is not required to" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1211», "b/4", some 7⟩, rules := [{ kind := .effect, who := "eligible beneficiary", what := "receive billing protection under paragraph (e)", cond := ["timely request under (b)(1)"], refs := [⟨UsLaw.Cfr.T42.«s405.1211», "b/1", some 4⟩, ⟨UsLaw.Cfr.T42.«s405.1211», "e", some 33⟩], quote := "subject to the billing protection" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1211», "b/5", some 8⟩, rules := [{ kind := .permission, who := "eligible beneficiary", what := "request untimely expedited determination at any time", refs := [⟨UsLaw.Cfr.T42.«s405.1211», "b/1", some 4⟩, ⟨UsLaw.Cfr.T42.«s405.1211», "c/6/ii", some 17⟩, ⟨UsLaw.Cfr.T42.«s405.1211», "e", some 33⟩], quote := "may still request an untimely expedited" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1211», "c/1", some 10⟩, rules := [{ kind := .duty, who := "QIO", what := "notify hospital of expedited determination request", when := "immediately upon receiving request", refs := [⟨UsLaw.Cfr.T42.«s405.1211», "b/1", some 4⟩], quote := "immediately notify the hospital that a request" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1211», "c/2", some 11⟩, rules := [{ kind := .duty, who := "QIO", what := "determine whether hospital delivered valid notice", refs := [⟨UsLaw.Cfr.T42.«s405.1210», "b/3", some 18⟩], quote := "determines whether the hospital delivered valid" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1211», "c/3", some 12⟩, rules := [{ kind := .duty, who := "QIO", what := "examine records pertaining to status change", quote := "examines the medical and other records" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1211», "c/4", some 13⟩, rules := [{ kind := .duty, who := "QIO", what := "solicit views of eligible beneficiary", quote := "must solicit the views of the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1211», "c/5", some 14⟩, rules := [{ kind := .duty, who := "QIO", what := "provide opportunity for hospital explanation", quote := "must provide an opportunity for the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1211», "c/6", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1211», "c/6/i", some 16⟩, rules := [{ kind := .duty, who := "QIO", what := "decide timely request", when := "within 1 calendar day of info", refs := [⟨UsLaw.Cfr.T42.«s405.1211», "b/1", some 4⟩, ⟨UsLaw.Cfr.T42.«s405.1211», "d/1/i", some 26⟩], quote := "must make a determination within 1" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1211», "c/6/ii", some 17⟩, rules := [{ kind := .duty, who := "QIO", what := "decide untimely request", when := "within 2 calendar days of info", refs := [⟨UsLaw.Cfr.T42.«s405.1211», "d/1/i", some 26⟩], quote := "must make a determination within 2" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1211», "c/7", some 18⟩, rules := [{ kind := .power, who := "QIO", what := "determine on evidence or defer decision", refs := [⟨UsLaw.Cfr.T42.«s405.1211», "d/1/i", some 26⟩], quote := "may make its determination based on" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1211», "c/8", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1211», "c/8/i", some 20⟩, rules := [{ kind := .procedure, who := "QIO", what := "include determination basis in notice", refs := [⟨UsLaw.Cfr.T42.«s405.1211», "c/8", some 19⟩], quote := "basis for the determination" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1211», "c/8/ii", some 21⟩, rules := [{ kind := .procedure, who := "QIO", what := "include detailed rationale in notice", refs := [⟨UsLaw.Cfr.T42.«s405.1211», "c/8", some 19⟩], quote := "detailed rationale for the determination" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1211», "c/8/iii", some 22⟩, rules := [{ kind := .procedure, who := "QIO", what := "explain Medicare payment consequences in notice", refs := [⟨UsLaw.Cfr.T42.«s405.1211», "c/8", some 19⟩], quote := "explanation of the Medicare payment consequences" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1211», "c/8/iv", some 23⟩, rules := [{ kind := .procedure, who := "QIO", what := "include expedited reconsideration rights in notice", refs := [⟨UsLaw.Cfr.T42.«s405.1211», "c/8", some 19⟩, ⟨UsLaw.Cfr.T42.«s405.1212», "", none⟩], quote := "Information about the eligible beneficiary's right" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1211», "d/1/i", some 26⟩, rules := [{ kind := .duty, who := "hospital", what := "supply needed info to QIO", refs := [⟨UsLaw.Cfr.T42.«s405.1210», "b", some 10⟩], quote := "must supply all information that the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1211», "d/1/ii", some 27⟩, rules := [{ kind := .duty, who := "hospital", what := "furnish info to QIO", when := "by noon of next calendar day", quote := "must furnish this information as soon" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1211», "d/1/iii", some 28⟩, rules := [{ kind := .duty, who := "hospital", what := "make info available by phone or writing", quote := "must make the information available" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1211», "d/2/i", some 30⟩, rules := [{ kind := .duty, who := "hospital", what := "furnish beneficiary requested sent documentation", quote := "must furnish the beneficiary with a copy" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1211», "d/2/ii", some 31⟩, rules := [{ kind := .permission, who := "hospital", what := "charge reasonable copying and delivery costs", quote := "may charge the beneficiary a reasonable" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1211», "d/2/iii", some 32⟩, rules := [{ kind := .duty, who := "hospital", what := "accommodate documentation request", when := "by close of business next day", quote := "must accommodate such a request by" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1211», "e", some 33⟩, rules := [{ kind := .prohibition, who := "hospital", what := "bill beneficiary for disputed services", when := "during expedited review process", refs := [⟨UsLaw.Cfr.T42.«s405.1211», "b/1", some 4⟩, ⟨UsLaw.Cfr.T42.«s405.1211», "b/4", some 7⟩], quote := "may not bill the beneficiary for" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1211», "f", some 34⟩, rules := [{ kind := .effect, who := "QIO determination", what := "binds beneficiary, hospital, and MAC", exc := ["eligible beneficiary requests reconsideration"], refs := [⟨UsLaw.Cfr.T42.«s405.1212», "", none⟩], quote := "determination is binding for payment purposes" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 26, some 27, some 28, some 30, some 31, some 32, some 33, some 34] }
-
-noncomputable def c_s405_1212 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1212»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1212», "a", some 0⟩, rules := [{ kind := .right, who := "eligible beneficiary", what := "request expedited reconsideration by QIO identified in notice", refs := [⟨UsLaw.Cfr.T42.«s405.1211», "c/6", some 15⟩, ⟨UsLaw.Cfr.T42.«s405.1211», "c/8/iv", some 23⟩], quote := "may request an expedited reconsideration by" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1212», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "eligible beneficiary", what := "submit reconsideration request to QIO in writing or by telephone", when := "by noon of calendar day following notification", quote := "must submit a request for the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1212», "b/2", some 3⟩, rules := [{ kind := .duty, who := "eligible beneficiary or representative", what := "be available to answer questions or supply information to QIO", quote := "must be available to answer questions" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1212», "b/3", some 4⟩, rules := [{ kind := .permission, who := "eligible beneficiary", what := "submit evidence to QIO for consideration in reconsideration", quote := "may, but is not required to," }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1212», "b/4", some 5⟩, rules := [{ kind := .effect, who := "eligible beneficiary", what := "subject to billing protection under paragraph (e)", cond := ["request is timely under paragraph (b)(1)"], refs := [⟨UsLaw.Cfr.T42.«s405.1212», "b/1", some 2⟩, ⟨UsLaw.Cfr.T42.«s405.1212», "e", some 19⟩], quote := "is subject to the billing protection" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1212», "b/5", some 6⟩, rules := [{ kind := .permission, who := "eligible beneficiary", what := "request expedited QIO reconsideration at any time", cond := ["failed to make timely request"], refs := [⟨UsLaw.Cfr.T42.«s405.1212», "b/1", some 2⟩, ⟨UsLaw.Cfr.T42.«s405.1212», "c/3/ii", some 12⟩, ⟨UsLaw.Cfr.T42.«s405.1212», "e", some 19⟩], quote := "may still request an expedited QIO" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1212», "c/1", some 8⟩, rules := [{ kind := .duty, who := "QIO", what := "immediately notify hospital of expedited reconsideration request", when := "day QIO receives request under paragraph (b)", refs := [⟨UsLaw.Cfr.T42.«s405.1212», "b/1", some 2⟩], quote := "must immediately notify the hospital of" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1212», "c/2", some 9⟩, rules := [{ kind := .duty, who := "QIO", what := "offer eligible beneficiary and hospital opportunity to provide further information", quote := "must offer the eligible beneficiary and" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1212», "c/3", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1212», "c/3/i", some 11⟩, rules := [{ kind := .duty, who := "QIO", what := "make reconsideration determination within 2 calendar days of receiving information", cond := ["beneficiary makes timely request under paragraph (b)(1)"], refs := [⟨UsLaw.Cfr.T42.«s405.1212», "b/1", some 2⟩], quote := "must make a reconsideration determination within" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1212», "c/3/ii", some 12⟩, rules := [{ kind := .duty, who := "QIO", what := "make reconsideration determination within 3 calendar days of receiving information", cond := ["beneficiary makes untimely request"], quote := "must make a reconsideration determination within" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1212», "c/4", some 13⟩, rules := [{ kind := .duty, who := "QIO", what := "notify beneficiary, hospital, and SNF of decision by telephone and notice", refs := [⟨UsLaw.Cfr.T42.«s405.1212», "c/4/i", some 14⟩, ⟨UsLaw.Cfr.T42.«s405.1212», "c/4/ii", some 15⟩, ⟨UsLaw.Cfr.T42.«s405.1212», "c/4/iii", some 16⟩, ⟨UsLaw.Cfr.T42.«s405.1212», "c/4/iv", some 17⟩], quote := "must notify the eligible beneficiary, the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1212», "c/4/i", some 14⟩, rules := [{ kind := .duty, who := "QIO", what := "include basis for determination in written notice", quote := "The basis for the determination." }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1212», "c/4/ii", some 15⟩, rules := [{ kind := .duty, who := "QIO", what := "include detailed rationale for determination in written notice", quote := "A detailed rationale for the determination." }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1212», "c/4/iii", some 16⟩, rules := [{ kind := .duty, who := "QIO", what := "include explanation of Medicare payment consequences in written notice", quote := "An explanation of the Medicare payment" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1212», "c/4/iv", some 17⟩, rules := [{ kind := .duty, who := "QIO", what := "include information about appeal rights to OMHA for ALJ hearing", quote := "Information about the eligible beneficiary's right" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1212», "d", some 18⟩, rules := [{ kind := .permission, who := "hospital", what := "submit evidence to QIO for consideration in reconsideration decision", quote := "may, but is not required to," },
-        { kind := .duty, who := "QIO", what := "make reconsideration decision based on available information", cond := ["hospital fails to comply with information request"], quote := "makes its reconsideration decision based on" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1212», "e", some 19⟩, rules := [{ kind := .prohibition, who := "hospital", what := "bill beneficiary for disputed services until QIO makes reconsideration decision", when := "beneficiary makes timely expedited reconsideration request", refs := [⟨UsLaw.Cfr.T42.«s405.1212», "b/1", some 2⟩], quote := "may not bill the beneficiary for" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1212», "f", some 20⟩, rules := [{ kind := .effect, who := "QIO expedited reconsideration", what := "binding for payment purposes upon beneficiary, hospital, and MAC", exc := ["beneficiary requests ALJ hearing under part 478 subpart B"], quote := "is binding for payment purposes only," }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
-
-noncomputable def c_s405_1801 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1801»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1801», "a", some 0⟩, rules := [{ kind := .definition, who := "Administrator", what := "Administrator or Deputy Administrator of CMS", quote := "Administrator means the Administrator or Deputy" },
-        { kind := .definition, who := "Administrator review", what := "review provided in section 1878(f) and §§ 405.1834 and 405.1875", refs := [⟨UsLaw.Usc.T42.«s1395oo», "f", some 13⟩, ⟨UsLaw.Cfr.T42.«s405.1834», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1875», "", none⟩], quote := "Administrator review means that review provided" },
-        { kind := .definition, who := "Board", what := "Provider Reimbursement Review Board established under section 1878 and § 405.1845", refs := [⟨UsLaw.Usc.T42.«s1395oo», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1845», "", none⟩], quote := "Board means the Provider Reimbursement Review" },
-        { kind := .definition, who := "Board hearing", what := "hearing provided for in section 1878(a) and § 405.1835", refs := [⟨UsLaw.Usc.T42.«s1395oo», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s405.1835», "", none⟩], quote := "Board hearing means that hearing provided" },
-        { kind := .definition, who := "CMS reviewing official", what := "reviewing official provided for in § 405.1834", refs := [⟨UsLaw.Cfr.T42.«s405.1834», "", none⟩], quote := "CMS reviewing official means the reviewing" },
-        { kind := .definition, who := "CMS reviewing official procedure", what := "review provided for in § 405.1834", refs := [⟨UsLaw.Cfr.T42.«s405.1834», "", none⟩], quote := "CMS reviewing official procedure means the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1801», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Contractor determination", what := "final determination of total reimbursement due provider filing cost report", refs := [⟨UsLaw.Cfr.T42.«s413.20», "", none⟩, ⟨UsLaw.Cfr.T42.«s413.24», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1803», "", none⟩], quote := "the term means a final determination" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1801», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Contractor determination", what := "final determination of total payment due hospital under prospective payment system", refs := [⟨UsLaw.Cfr.T42.«s405.1803», "", none⟩], quote := "the term means a final determination" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1801», "a/3", some 3⟩, rules := [{ kind := .effect, who := "Contractor determination", what := "synonymous with statutory and regulatory final determination phrases for PRRB appeals", refs := [⟨UsLaw.Usc.T42.«s1395oo», "a", some 0⟩], quote := "the term is synonymous with the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1801», "a/4", some 4⟩, rules := [{ kind := .definition, who := "Contractor determination", what := "excludes CMS action compromising overpayment claim or terminating collection under § 405.376", refs := [⟨UsLaw.Cfr.T42.«s405.376», "", none⟩], quote := "the term does not include an" },
-        { kind := .definition, who := "Contractor hearing", what := "hearing provided for in § 405.1809", refs := [⟨UsLaw.Cfr.T42.«s405.1809», "", none⟩], quote := "Contractor hearing means that hearing provided" },
-        { kind := .definition, who := "Contractor hearing officer(s)", what := "hearing officer or panel provided for in § 405.1817", refs := [⟨UsLaw.Cfr.T42.«s405.1817», "", none⟩], quote := "Contractor hearing officer(s) means the hearing" },
-        { kind := .definition, who := "Date of receipt", what := "date document or material is received by party or reviewing entity", quote := "Date of receipt means the date" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1801», "a/4/i", some 5⟩, rules := [{ kind := .effect, who := "date of receipt", what := "synonymous with notice in section 1878 and subpart for nonparties", refs := [⟨UsLaw.Usc.T42.«s1395oo», "", none⟩], quote := "is synonymous with the term “notice,”" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1801», "a/4/ii", some 6⟩, rules := [{ kind := .effect, who := "date of receipt", what := "presumed stamped received date or electronic delivery date", cond := ["no contractor hearing officer is appointed or presiding"], refs := [⟨UsLaw.Cfr.T42.«s405.1801», "i", some 8⟩], quote := "is presumed to be, as applicable," }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1801», "a/4/iii", some 7⟩, rules := [{ kind := .effect, who := "date of receipt", what := "presumed 5 days after issuance unless actual later receipt proven", cond := ["documents involved in proceedings before reviewing entity"], quote := "is presumed to be 5 days" },
-        { kind := .effect, who := "determination as to date of receipt", what := "final and binding as to all parties to appeal", scope := "reviewing entity", refs := [⟨UsLaw.Cfr.T42.«s405.1801», "i", some 8⟩], quote := "is final and binding as to" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1801», "i", some 8⟩, rules := [{ kind := .effect, who := "date of receipt", what := "presumed delivery date if transmitted by nationally-recognized next-day courier", quote := "Of delivery where the document or" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1801», "ii", some 9⟩, rules := [{ kind := .effect, who := "date of receipt", what := "presumed stamped received date unless clear and convincing evidence proves different", cond := ["nationally-recognized next-day courier not employed"], quote := "Stamped “Received” by the reviewing entity" },
-        { kind := .effect, who := "date of receipt", what := "presumed date of electronic delivery", cond := ["transmitted by electronic delivery"], quote := "Of electronic delivery." },
-        { kind := .definition, who := "In writing or written", what := "hard copy or electronic submission throughout subpart", refs := [⟨UsLaw.Cfr.T42.«s405.1801», "i", some 8⟩], quote := "In writing or written means a" },
-        { kind := .definition, who := "Reviewing entity", what := "contractor hearing officer(s), CMS reviewing official, Board, or Administrator", quote := "Reviewing entity means the contractor hearing" },
-        { kind := .duty, who := "provider", what := "file cost report with contractor to be paid for covered services", refs := [⟨UsLaw.Cfr.T42.«s413.24», "", none⟩], quote := "a provider must file a cost" },
-        { kind := .definition, who := "provider", what := "includes hospital, CAH, SNF, and other entities listed under the Act", refs := [⟨UsLaw.Cfr.T42.«s418.3», "", none⟩], quote := "the term “provider” includes a hospital" },
-        { kind := .permission, who := "nonprovider entities", what := "participate in Medicare program without qualifying as providers under Act", refs := [⟨UsLaw.Cfr.T42.«s400.200», "", none⟩], quote := "may participate in the Medicare program," },
-        { kind := .prohibition, who := "nonprovider entities", what := "obtain contractor hearing or Board hearing under section 1878", exc := ["provided at § 413.420(g)"], refs := [⟨UsLaw.Usc.T42.«s1395oo», "", none⟩], quote := "may not obtain a contractor hearing" },
-        { kind := .right, who := "nonprovider entities", what := "some other hearing available", cond := ["amount in controversy is at least $1,000"], amt := "at least $1,000", quote := "Some other hearing will be available" },
-        { kind := .effect, who := "procedural rules for Board hearing", what := "applicable to maximum extent possible for any nonprovider hearing", quote := "the procedural rules for a Board" },
-        { kind := .effect, who := "subpart", what := "applies to cost reporting periods ending on or after December 31, 1971", exc := ["provided in (c)(2), (c)(3), or § 405.1885(e)"], quote := "this subpart applies to all cost" },
-        { kind := .effect, who := "§§ 405.1835 to 405.1877", what := "apply only to cost reporting periods ending on or after June 30, 1973", refs := [⟨UsLaw.Cfr.T42.«s405.1835», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1877», "", none⟩], quote := "Sections 405.1835 to 405.1877 apply only" },
-        { kind := .effect, who := "appeals procedures in §§ 405.1811 to 405.1877", what := "apply to PPS hospital cost reporting periods beginning on/after October 1, 1983", refs := [⟨UsLaw.Cfr.T42.«s405.1811», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1877», "", none⟩], quote := "become applicable with the hospital's first" },
-        { kind := .power, who := "reviewing entity", what := "prescribe method for party submissions including mandatory electronic filing", exc := ["subpoena requests sent to nonparty under § 405.1857(c)"], quote := "reviewing entity may prescribe the method(s)" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1801», "ii/1", some 10⟩, rules := [{ kind := .effect, who := "day of act, event, or default", what := "not included in designated time period", quote := "begins to run is not included." }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1801», "ii/2", some 11⟩, rules := [{ kind := .effect, who := "each succeeding calendar day", what := "included in designated time period", exc := ["reviewing entity unable to conduct business from extraordinary circumstances"], quote := "Each succeeding calendar day, including the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1801», "ii/3", some 12⟩, rules := [{ kind := .effect, who := "deadline", what := "becomes next business day", cond := ["last day is weekend, holiday, or extraordinary closure"], quote := "the deadline becomes the next day" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1801», "ii/4", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1801», "ii/4/i", some 14⟩, rules := [{ kind := .effect, who := "reviewing entity", what := "includes contractor if hearing officer is not yet appointed or presiding", quote := "The contractor, if the contractor hearing" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1801», "ii/4/ii", some 15⟩, rules := [{ kind := .effect, who := "reviewing entity", what := "includes Office of the Attorney Advisor", quote := "The Office of the Attorney Advisor." }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s405_1803 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1803»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1803», "a", some 0⟩, rules := [{ kind := .duty, who := "contractor", what := "furnish written notice of final reimbursement determination within reasonable time", refs := [⟨UsLaw.Cfr.T42.«s405.1835», "c/1", some 15⟩, ⟨UsLaw.Cfr.T42.«s405.1805», "", none⟩], quote := "contractor must within a reasonable period" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1803», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1803», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "contractor", what := "explain determination of total program reimbursement due on reasonable cost basis", quote := "Explain the contractor's determination of total" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1803», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "contractor", what := "relate determination to provider's claimed total program reimbursement", quote := "Relate this determination to the provider's" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1803», "a/2", some 4⟩, rules := [{ kind := .duty, who := "contractor", what := "include PPS payment determination and explain differences with amounts received", quote := "must include in the notice its" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1803», "a/3", some 5⟩, rules := [{ kind := .effect, who := "determination of program reimbursement letter", what := "serves as notice of program reimbursement for hospice cap calculation", quote := "shall serve as a notice of" },
-        { kind := .procedure, who := "hospice cap appeal", what := "filing period begins with receipt of determination letter", quote := "time period for filing cap appeals" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1803», "b", some 6⟩, rules := [{ kind := .duty, who := "contractor", what := "explain reimbursement differences with citations to law, regulations, rulings, instructions", quote := "must include in each notice appropriate" },
-        { kind := .duty, who := "contractor", what := "inform provider of right to hearing within 180 days of receipt", refs := [⟨UsLaw.Cfr.T42.«s405.1809», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1811», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1815», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1835», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1843», "", none⟩], quote := "must also inform the provider of" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1803», "c", some 7⟩, rules := [{ kind := .effect, who := "contractor determination", what := "basis for retroactive payment adjustments and overpayment recoupment under § 405.373", refs := [⟨UsLaw.Cfr.T42.«s413.64», "f", some 13⟩, ⟨UsLaw.Cfr.T42.«s405.373», "", none⟩], quote := "is the basis for making the" },
-        { kind := .effect, who := "recoupment of overpayments", what := "made notwithstanding any request for hearing under § 405.1811 or § 405.1835", refs := [⟨UsLaw.Cfr.T42.«s405.1811», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1835», "", none⟩], quote := "Recoupment is made notwithstanding any request" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1803», "d/1", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1803», "d/1/i", some 10⟩, rules := [{ kind := .effect, who := "paragraph (d)", what := "applies to final contractor or Board hearing decisions", refs := [⟨UsLaw.Cfr.T42.«s405.1833», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1871», "b", some 6⟩], quote := "A final hearing decision by the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1803», "d/1/ii", some 11⟩, rules := [{ kind := .effect, who := "paragraph (d)", what := "applies to final decisions by CMS reviewing official or Administrator", refs := [⟨UsLaw.Cfr.T42.«s405.1834», "f/1", some 37⟩], quote := "A final decision by a CMS" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1803», "d/1/iii", some 12⟩, rules := [{ kind := .effect, who := "paragraph (d)", what := "applies to final non-appealable court judgments under section 1878 jurisdiction", refs := [⟨UsLaw.Usc.T42.«s1395oo», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1842», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1877», "", none⟩], quote := "A final, non-appealable judgment by" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1803», "d/2", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1803», "d/2/i", some 14⟩, rules := [{ kind := .duty, who := "contractor", what := "promptly determine effect of final decision or judgment on contractor determination", when := "upon notification from CMS", quote := "Determine the effect of the final" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1803», "d/2/ii", some 15⟩, rules := [{ kind := .duty, who := "contractor", what := "issue revised determination and make, recoup, or offset payments as necessary", refs := [⟨UsLaw.Cfr.T42.«s405.371», "", none⟩], quote := "Issue any revised contractor determination, and" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1803», "d/3", some 16⟩, rules := [{ kind := .power, who := "CMS", what := "require contractor to audit any item before payment adjustment", refs := [⟨UsLaw.Cfr.T42.«s405.1803», "d/2", some 13⟩], quote := "CMS may require the contractor to" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1803», "d/4", some 17⟩, rules := [{ kind := .duty, who := "contractor", what := "implement settlement agreement in accordance with paragraphs (d)(2) and (d)(3)", exc := ["particular settlement agreement provides otherwise"], refs := [⟨UsLaw.Cfr.T42.«s405.1803», "d/2", some 13⟩, ⟨UsLaw.Cfr.T42.«s405.1803», "d/3", some 16⟩], quote := "contractor must implement the settlement agreement" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s405_1804 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1804»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1804», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1804», "a", some 0⟩, rules := [{ kind := .exemption, who := "budget neutrality adjustment under section 1886(e)(1)", what := "neither administrative nor judicial review is available", refs := [⟨UsLaw.Usc.T42.«s1395ww», "e/1", some 710⟩], quote := "Neither administrative nor judicial review is" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1804», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1804», "b/1", some 2⟩, rules := [{ kind := .exemption, who := "establishment of DRGs", what := "neither administrative nor judicial review is available", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1804», "b/2", some 3⟩, rules := [{ kind := .exemption, who := "methodology for classification of inpatient discharges within DRGs", what := "neither administrative nor judicial review is available", quote := "The methodology for the classification of" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1804», "b/3", some 4⟩, rules := [{ kind := .exemption, who := "weighting factors reflecting relative hospital resources within each DRG", what := "neither administrative nor judicial review is available", quote := "Appropriate weighting factors that reflect the" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s405_1805 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1805»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1805», "", none⟩, rules := [{ kind := .definition, who := "Parties to contractor determination", what := "provider and any entity found to be related organization under § 413.17", refs := [⟨UsLaw.Cfr.T42.«s413.17», "", none⟩], quote := "The parties to the contractor's determination" }] }],
-    worded := [none] }
-
-noncomputable def c_s405_1807 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1807»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1807», "", none⟩, rules := [{ kind := .effect, who := "contractor determination", what := "final and binding on parties", exc := ["hearing requested or determination revised"], refs := [⟨UsLaw.Cfr.T42.«s405.1807», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s405.1807», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s405.1807», "c", some 2⟩], quote := "determination shall be final and binding" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1807», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1807», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1807», "c", some 2⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s405_1809 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1809»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1809», "a", some 0⟩, rules := [{ kind := .duty, who := "contractor", what := "establish and maintain written procedures for contractor hearings", refs := [⟨UsLaw.Cfr.T42.«s405.1804», "", none⟩], quote := "Each contractor must establish and maintain" },
-        { kind := .duty, who := "contractor", what := "provide hearing on contractor determination if timely request filed", refs := [⟨UsLaw.Cfr.T42.«s405.1803», "", none⟩], quote := "procedures must provide for a hearing" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1809», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1809», "b/1", some 2⟩, rules := [{ kind := .effect, who := "amount in controversy", what := "must be at least $1,000 for periods ending before June 30, 1973", amt := "at least $1000", quote := "must be at least $1000." }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1809», "b/2", some 3⟩, rules := [{ kind := .effect, who := "amount in controversy", what := "must be at least $1,000 but less than $10,000", when := "periods ending on or after June 30, 1973", amt := "$1000 to $10,000", quote := "at least $1000 but less" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s405_1811 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1811»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1811», "a", some 0⟩, rules := [{ kind := .right, who := "provider", what := "have right to contractor hearing as single appeal", cond := ["dissatisfied with reimbursement determination", "amount controversy at least $1,000, under $10,000", "hearing request received within 180 days"], refs := [⟨UsLaw.Cfr.T42.«s405.1803», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1813», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1839», "", none⟩], quote := "provider (but no other individual, entity" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1811», "a/1", some 1⟩, rules := [{ kind := .duty, who := "contractor hearing officer", what := "limit review to specifically revised matters", cond := ["determination reopened under § 405.1885"], refs := [⟨UsLaw.Cfr.T42.«s405.1803», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1832», "c/2/i", some 8⟩, ⟨UsLaw.Cfr.T42.«s405.1885», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1887», "d", some 5⟩, ⟨UsLaw.Cfr.T42.«s405.1889», "b", some 1⟩], quote := "any review by the contractor hearing" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1811», "a/2", some 2⟩, rules := [{ kind := .effect, who := "amount in controversy", what := "be at least $1,000 but less than $10,000", exc := ["provider is IOPO or histocompatibility lab"], amt := "at least $1,000 but less than $10,000", refs := [⟨UsLaw.Cfr.T42.«s405.1839», "", none⟩], quote := "amount in controversy (as determined in" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1811», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "provider", what := "ensure contractor receives request within 180 days", exc := ["provider qualifies for good cause extension"], when := "no later than 180 days after receipt", refs := [⟨UsLaw.Cfr.T42.«s405.1813», "", none⟩], quote := "date of receipt by the contractor" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1811», "b", some 4⟩, rules := [{ kind := .power, who := "contractor hearing officer", what := "dismiss appeal with prejudice or take remedial action", cond := ["hearing request lacks required elements"], refs := [⟨UsLaw.Cfr.T42.«s405.1811», "b/1", some 5⟩, ⟨UsLaw.Cfr.T42.«s405.1811», "b/2", some 6⟩, ⟨UsLaw.Cfr.T42.«s405.1811», "b/3", some 10⟩], quote := "may dismiss with prejudice the appeal" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1811», "b/1", some 5⟩, rules := [{ kind := .procedure, who := "provider", what := "demonstrate satisfaction of hearing requirements", refs := [⟨UsLaw.Cfr.T42.«s405.1811», "a", some 0⟩], quote := "A demonstration that the provider satisfies" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1811», "b/2", some 6⟩, rules := [{ kind := .procedure, who := "provider", what := "explain dissatisfaction for each specific item", refs := [⟨UsLaw.Cfr.T42.«s405.1811», "b/2/i", some 7⟩, ⟨UsLaw.Cfr.T42.«s405.1811», "b/2/ii", some 8⟩, ⟨UsLaw.Cfr.T42.«s405.1811», "b/2/iii", some 9⟩], quote := "separate explanation of why, and a" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1811», "b/2/i", some 7⟩, rules := [{ kind := .procedure, who := "provider", what := "explain why Medicare payment is incorrect", quote := "Why the provider believes Medicare payment" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1811», "b/2/ii", some 8⟩, rules := [{ kind := .procedure, who := "provider", what := "explain how Medicare payment should be determined differently", quote := "How and why the provider believes" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1811», "b/2/iii", some 9⟩, rules := [{ kind := .procedure, who := "provider", what := "explain nature and amount of self-disallowed item", cond := ["provider self-disallows item"], quote := "explanation of the nature and amount" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1811», "b/3", some 10⟩, rules := [{ kind := .procedure, who := "provider", what := "submit copy of determination and supporting documentary evidence", refs := [⟨UsLaw.Cfr.T42.«s405.1811», "b/1", some 5⟩, ⟨UsLaw.Cfr.T42.«s405.1811», "b/2", some 6⟩], quote := "copy of the final contractor or" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1811», "c", some 11⟩, rules := [{ kind := .right, who := "provider", what := "have right to contractor hearing for specific items", cond := ["contractor determination not issued within 12 months", "request received within 180 days of expiration", "amount controversy at least $1,000, under $10,000"], refs := [⟨UsLaw.Cfr.T42.«s405.1813», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1839», "", none⟩], quote := "provider (but no other individual, entity" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1811», "c/1", some 12⟩, rules := [{ kind := .effect, who := "date of receipt of cost report", what := "presumed to be electronic delivery or stamped date", exc := ["preponderance of evidence shows earlier date"], quote := "presumed to be the date of" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1811», "c/2", some 13⟩, rules := [{ kind := .procedure, who := "provider", what := "ensure contractor receives request within 180 days", exc := ["provider qualifies for good cause extension"], when := "no later than 180 days after 12 months", refs := [⟨UsLaw.Cfr.T42.«s405.1813», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1811», "c/1", some 12⟩], quote := "date of receipt by the contractor" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1811», "c/3", some 14⟩, rules := [{ kind := .effect, who := "amount in controversy", what := "be at least $1,000 but less than $10,000", exc := ["provider is IOPO or histocompatibility lab"], amt := "at least $1,000 but less than $10,000", refs := [⟨UsLaw.Cfr.T42.«s405.1839», "", none⟩], quote := "amount in controversy (as determined in" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1811», "d", some 15⟩, rules := [{ kind := .power, who := "contractor hearing officer", what := "dismiss appeal with prejudice or take remedial action", cond := ["hearing request lacks required elements"], refs := [⟨UsLaw.Cfr.T42.«s405.1811», "d/1", some 16⟩, ⟨UsLaw.Cfr.T42.«s405.1811», "d/2", some 17⟩, ⟨UsLaw.Cfr.T42.«s405.1811», "d/3", some 21⟩], quote := "may dismiss with prejudice the appeal" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1811», "d/1", some 16⟩, rules := [{ kind := .procedure, who := "provider", what := "demonstrate satisfaction of paragraph (c) requirements", refs := [⟨UsLaw.Cfr.T42.«s405.1811», "c", some 11⟩], quote := "demonstration that the provider satisfies the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1811», "d/2", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1811», "d/2/i", some 18⟩, rules := [{ kind := .procedure, who := "provider", what := "explain why Medicare payment is incorrect", quote := "Why the provider believes Medicare payment" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1811», "d/2/ii", some 19⟩, rules := [{ kind := .procedure, who := "provider", what := "explain how Medicare payment must be determined differently", quote := "How and why the provider believes" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1811», "d/2/iii", some 20⟩, rules := [{ kind := .procedure, who := "provider", what := "describe nature, amount, and payment sought", cond := ["provider self-disallows specific item"], quote := "description of the nature and amount" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1811», "d/3", some 21⟩, rules := [{ kind := .procedure, who := "provider", what := "submit copy of necessary documentary evidence", refs := [⟨UsLaw.Cfr.T42.«s405.1811», "d/1", some 16⟩, ⟨UsLaw.Cfr.T42.«s405.1811», "d/2", some 17⟩], quote := "copy of any documentary evidence the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1811», "e", some 22⟩, rules := [{ kind := .permission, who := "provider", what := "add specific Medicare payment issues to hearing request", cond := ["compliant with (e)(1), (e)(2), and (e)(3)"], refs := [⟨UsLaw.Cfr.T42.«s405.1811», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s405.1811», "b", some 4⟩, ⟨UsLaw.Cfr.T42.«s405.1811», "c", some 11⟩, ⟨UsLaw.Cfr.T42.«s405.1811», "d", some 15⟩, ⟨UsLaw.Cfr.T42.«s405.1811», "e/1", some 23⟩, ⟨UsLaw.Cfr.T42.«s405.1811», "e/2", some 24⟩, ⟨UsLaw.Cfr.T42.«s405.1811», "e/3", some 25⟩], quote := "may add specific Medicare payment issues" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1811», "e/1", some 23⟩, rules := [{ kind := .procedure, who := "provider", what := "comply with hearing request requirements for new items", refs := [⟨UsLaw.Cfr.T42.«s405.1811», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s405.1811», "b", some 4⟩, ⟨UsLaw.Cfr.T42.«s405.1811», "c", some 11⟩, ⟨UsLaw.Cfr.T42.«s405.1811», "d", some 15⟩], quote := "complies with the requirements of paragraphs" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1811», "e/2", some 24⟩, rules := [{ kind := .effect, who := "combined specific items", what := "satisfy applicable amount in controversy requirements", refs := [⟨UsLaw.Cfr.T42.«s405.1811», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s405.1811», "c/3", some 14⟩], quote := "when combined, satisfy the amount in" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1811», "e/3", some 25⟩, rules := [{ kind := .procedure, who := "provider", what := "ensure hearing officer receives request within 60 days", when := "within 60 days after 180-day period", refs := [⟨UsLaw.Cfr.T42.«s405.1811», "a/3", some 3⟩, ⟨UsLaw.Cfr.T42.«s405.1811», "c/2", some 13⟩], quote := "receives the provider's request to add" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
-
-noncomputable def c_s405_1813 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1813»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1813», "a", some 0⟩, rules := [{ kind := .duty, who := "contractor hearing officer", what := "dismiss hearing request received after 180 days", exc := ["hearing officer extends time limit for good cause"], refs := [⟨UsLaw.Cfr.T42.«s405.1811», "a/3", some 3⟩, ⟨UsLaw.Cfr.T42.«s405.1811», "c/2", some 13⟩], quote := "must be dismissed by the contractor" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1813», "b", some 1⟩, rules := [{ kind := .power, who := "contractor hearing officer", what := "find good cause to extend time limit", cond := ["provider shows extraordinary circumstances", "extension request received within reasonable time"], refs := [⟨UsLaw.Cfr.T42.«s405.1811», "a/3", some 3⟩, ⟨UsLaw.Cfr.T42.«s405.1811», "c/2", some 13⟩], quote := "may find good cause to extend" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1813», "c", some 2⟩, rules := [{ kind := .prohibition, who := "contractor hearing officer", what := "grant request for extension", cond := ["based on legal change or ruling", "extension request received over 3 years after determination"], refs := [⟨UsLaw.Cfr.T42.«s405.1813», "c/1", some 3⟩, ⟨UsLaw.Cfr.T42.«s405.1813», "c/2", some 4⟩], quote := "may not grant a request for" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1813», "c/1", some 3⟩, rules := [{ kind := .effect, who := "extension basis", what := "preclude extension grant", cond := ["provider relies on change in law or policy"], quote := "provider relies on a change in" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1813», "c/2", some 4⟩, rules := [{ kind := .effect, who := "extension request", what := "preclude extension grant", cond := ["received later than 3 years after determination"], when := "later than 3 years after determination", quote := "later than 3 years after the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1813», "d", some 5⟩, rules := [{ kind := .duty, who := "contractor hearing officer", what := "send prompt written notice of extension decision", refs := [⟨UsLaw.Cfr.T42.«s405.1813», "", none⟩], quote := "must send prompt written notice to" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1813», "e/1", some 7⟩, rules := [{ kind := .effect, who := "denial and dismissal decision", what := "be final and binding on provider", exc := ["reviewed by CMS or Administrator, or reopened"], refs := [⟨UsLaw.Cfr.T42.«s405.1813», "e/1/i", some 8⟩, ⟨UsLaw.Cfr.T42.«s405.1813», "e/1/ii", some 9⟩, ⟨UsLaw.Cfr.T42.«s405.1813», "e/1/iii", some 10⟩], quote := "is final and binding on the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1813», "e/1/i", some 8⟩, rules := [{ kind := .permission, who := "CMS reviewing official", what := "review dismissal decision", refs := [⟨UsLaw.Cfr.T42.«s405.1834», "b/2/i", some 6⟩], quote := "Reviewed by a CMS reviewing official" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1813», "e/1/ii", some 9⟩, rules := [{ kind := .permission, who := "Administrator", what := "review dismissal decision", refs := [⟨UsLaw.Cfr.T42.«s405.1813», "e/1", some 7⟩], quote := "Reviewed by the Administrator" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1813», "e/1/iii", some 10⟩, rules := [{ kind := .power, who := "contractor hearing officer", what := "reopen and revise dismissal decision", refs := [⟨UsLaw.Cfr.T42.«s405.1885», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1889», "", none⟩], quote := "Reopened and revised by the contractor" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1813», "e/2", some 11⟩, rules := [{ kind := .procedure, who := "contractor hearing officer", what := "send decision to CMS component and Reviewing Official", refs := [⟨UsLaw.Cfr.T42.«s405.1834», "b/4", some 10⟩], quote := "promptly sends the decision to the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1813», "e/3", some 12⟩, rules := [{ kind := .prohibition, who := "CMS reviewing official", what := "immediately review decision granting extension request", refs := [⟨UsLaw.Cfr.T42.«s405.1834», "b/3", some 9⟩, ⟨UsLaw.Cfr.T42.«s405.1813», "e/3/i", some 13⟩, ⟨UsLaw.Cfr.T42.«s405.1813», "e/3/ii", some 14⟩], quote := "is not subject to immediate review" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1813», "e/3/i", some 13⟩, rules := [{ kind := .permission, who := "CMS reviewing official", what := "examine extension decision during review of final decision", refs := [⟨UsLaw.Cfr.T42.«s405.1834», "b/2/i", some 6⟩, ⟨UsLaw.Cfr.T42.«s405.1834», "b/2/ii", some 7⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1813», "e/3/ii", some 14⟩, rules := [{ kind := .permission, who := "Administrator", what := "examine extension decision during review of reviewing official", quote := "Administrator's review of a CMS reviewing" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s405_1814 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1814»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1814», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1814», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "contractor hearing officer", what := "determine jurisdiction for each matter at issue", refs := [⟨UsLaw.Cfr.T42.«s405.1814», "b", some 11⟩], quote := "Determine in accordance with paragraph (b)" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1814», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "contractor hearing officer", what := "make preliminary jurisdictional determination before certain proceedings", refs := [⟨UsLaw.Cfr.T42.«s405.1814», "a/1/ii/A", some 4⟩, ⟨UsLaw.Cfr.T42.«s405.1814», "a/1/ii/B", some 5⟩, ⟨UsLaw.Cfr.T42.«s405.1814», "a/1/ii/C", some 6⟩], quote := "Make a preliminary determination of the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1814», "a/1/ii/A", some 4⟩, rules := [{ kind := .procedure, who := "contractor hearing officer", what := "preliminary jurisdictional determination precedes legal question authority determination", refs := [⟨UsLaw.Cfr.T42.«s405.1829», "", none⟩], quote := "Determining its authority to decide a" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1814», "a/1/ii/B", some 5⟩, rules := [{ kind := .procedure, who := "contractor hearing officer", what := "preliminary jurisdictional determination precedes permitting discovery", refs := [⟨UsLaw.Cfr.T42.«s405.1821», "", none⟩], quote := "Permitting discovery (as specified in §" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1814», "a/1/ii/C", some 6⟩, rules := [{ kind := .procedure, who := "contractor hearing officer", what := "preliminary jurisdictional determination precedes conducting hearing", refs := [⟨UsLaw.Cfr.T42.«s405.1819», "", none⟩], quote := "Conducting a hearing (as specified in" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1814», "a/2", some 7⟩, rules := [{ kind := .power, who := "contractor hearing officer", what := "revise preliminary determination and promptly notify parties", quote := "revise a preliminary jurisdictional determination at" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1814», "a/3", some 8⟩, rules := [{ kind := .duty, who := "contractor hearing officer", what := "include final jurisdictional finding in hearing decision", refs := [⟨UsLaw.Cfr.T42.«s405.1831», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1814», "c/1", some 15⟩], quote := "must include a final jurisdictional finding" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1814», "a/4", some 9⟩, rules := [{ kind := .duty, who := "contractor hearing officer", what := "issue jurisdictional dismissal decision", cond := ["lacking jurisdiction over every matter"], refs := [⟨UsLaw.Cfr.T42.«s405.1814», "c/2", some 16⟩], quote := "issues a jurisdictional dismissal decision under" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1814», "a/5", some 10⟩, rules := [{ kind := .effect, who := "jurisdictional findings and dismissals", what := "be subject to CMS reviewing official and Administrator", refs := [⟨UsLaw.Cfr.T42.«s405.1834», "b/2/i", some 6⟩, ⟨UsLaw.Cfr.T42.«s405.1834», "b/2/ii", some 7⟩, ⟨UsLaw.Cfr.T42.«s405.1834», "g", some 43⟩, ⟨UsLaw.Cfr.T42.«s405.1814», "d", some 21⟩], quote := "subject to the CMS reviewing official" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1814», "b", some 11⟩, rules := [{ kind := .effect, who := "jurisdiction", what := "determined separately for each matter at issue", cond := ["provider has hearing right under § 405.1811"], exc := ["removed from jurisdiction by statute or regulation"], refs := [⟨UsLaw.Cfr.T42.«s405.1811», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1814», "b/1", some 12⟩, ⟨UsLaw.Cfr.T42.«s405.1814», "b/2", some 13⟩], quote := "determined separately for each specific matter" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1814», "b/1", some 12⟩, rules := [{ kind := .effect, who := "non-payable item findings", what := "be excluded from hearing officer jurisdiction", quote := "removed from the jurisdiction of the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1814», "b/2", some 13⟩, rules := [{ kind := .effect, who := "prospective payment system matters", what := "be excluded from hearing officer jurisdiction", refs := [⟨UsLaw.Cfr.T42.«s405.1804», "", none⟩], quote := "Certain matters affecting payments to hospitals" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1814», "c/1", some 15⟩, rules := [{ kind := .duty, who := "contractor hearing officer", what := "include jurisdictional findings of fact and law", refs := [⟨UsLaw.Cfr.T42.«s405.1831», "", none⟩], quote := "must make a final determination of" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1814», "c/2", some 16⟩, rules := [{ kind := .duty, who := "contractor hearing officer", what := "issue dismissal with findings of fact and law", cond := ["lacking jurisdiction over every matter"], quote := "must issue a jurisdictional dismissal decision" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1814», "c/3", some 17⟩, rules := [{ kind := .effect, who := "jurisdictional dismissal decision", what := "be final and binding on parties", exc := ["reviewed by CMS or Administrator, or reopened"], refs := [⟨UsLaw.Cfr.T42.«s405.1834», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1885», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1889», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1814», "c/2", some 16⟩, ⟨UsLaw.Cfr.T42.«s405.1814», "c/3/i", some 18⟩, ⟨UsLaw.Cfr.T42.«s405.1814», "c/3/ii", some 19⟩, ⟨UsLaw.Cfr.T42.«s405.1814», "c/3/iii", some 20⟩], quote := "is final and binding on the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1814», "c/3/i", some 18⟩, rules := [{ kind := .permission, who := "CMS reviewing official", what := "review jurisdictional dismissal decision", refs := [⟨UsLaw.Cfr.T42.«s405.1834», "", none⟩], quote := "Reviewed by a CMS reviewing official" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1814», "c/3/ii", some 19⟩, rules := [{ kind := .permission, who := "Administrator", what := "review jurisdictional dismissal decision", refs := [⟨UsLaw.Cfr.T42.«s405.1834», "", none⟩], quote := "subsequently reviewed by the Administrator in" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1814», "c/3/iii", some 20⟩, rules := [{ kind := .power, who := "contractor hearing officer", what := "reopen and revise jurisdictional dismissal decision", refs := [⟨UsLaw.Cfr.T42.«s405.1885», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1889», "", none⟩], quote := "Reopened and revised by the contractor" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1814», "d", some 21⟩, rules := [{ kind := .prohibition, who := "party", what := "seek further review of jurisdictional finding", exc := ["reviewed under § 405.1834(b)(2) or Administrator review"], refs := [⟨UsLaw.Cfr.T42.«s405.1834», "b/2", some 5⟩], quote := "not subject to further administrative review" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
-
-noncomputable def c_s405_1815 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1815»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1815», "", none⟩, rules := [{ kind := .effect, who := "parties to proceedings", what := "be provider and any related organization", exc := ["entity is contractor or CMS"], refs := [⟨UsLaw.Cfr.T42.«s405.1811», "", none⟩, ⟨UsLaw.Cfr.T42.«s413.17», "", none⟩], quote := "parties to all proceedings before the" },
-        { kind := .duty, who := "contractor hearing officer", what := "give parties reasonable notice of time, date, place", quote := "The parties must be given reasonable" },
-        { kind := .prohibition, who := "contractor hearing officer", what := "make contractor or CMS party to proceedings", quote := "Neither the contractor nor CMS may" }] }],
-    worded := [none] }
-
-noncomputable def c_s405_1817 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1817»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1817», "", none⟩, rules := [{ kind := .duty, who := "designated hearing officer", what := "conduct contractor hearing", refs := [⟨UsLaw.Cfr.T42.«s405.1809», "", none⟩], quote := "contractor hearing provided for in §" },
-        { kind := .prohibition, who := "hearing officer", what := "conduct hearing", cond := ["directly responsible for determination", "prejudiced", "partial", "interested in pending matter"], quote := "no hearing officer (or officers) shall" },
-        { kind := .procedure, who := "objecting party", what := "present written notice of objection at earliest opportunity", quote := "Notice of any objection which a" },
-        { kind := .power, who := "hearing officer", what := "proceed with hearing or withdraw upon considering objection", quote := "at his discretion, either proceed in" },
-        { kind := .procedure, who := "objecting party", what := "present objections to executive official after hearing", cond := ["hearing officer does not withdraw"], quote := "present his objections to an executive" },
-        { kind := .duty, who := "contractor executive official", what := "rule promptly on objection", quote := "who shall rule promptly on the" }] }],
-    worded := [none] }
-
-noncomputable def c_s405_1819 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1819»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1819», "", none⟩, rules := [{ kind := .right, who := "party and representative", what := "attend open hearing", refs := [⟨UsLaw.Cfr.T42.«s405.1815», "", none⟩], quote := "hearing shall be open to all" },
-        { kind := .duty, who := "hearing officer", what := "inquire into matters and receive relevant evidence", quote := "hearing officer(s) shall inquire fully into" },
-        { kind := .power, who := "hearing officer", what := "reopen hearing record to receive relevant evidence", when := "prior to sending notice of decision", quote := "reopen the hearing record for the" },
-        { kind := .power, who := "hearing officer", what := "determine order of evidence and conduct of hearing", quote := "conduct of the hearing shall be" }] }],
-    worded := [none] }
-
-noncomputable def c_s405_1821 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1821»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1821», "a/1", some 1⟩, rules := [{ kind := .power, who := "contractor hearing officer", what := "permit limited prehearing discovery upon request of party", cond := ["request is timely", "jurisdiction preliminarily found"], refs := [⟨UsLaw.Cfr.T42.«s405.1814», "a", some 0⟩], quote := "Limited prehearing discovery may be permitted" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1821», "a/2", some 2⟩, rules := [{ kind := .effect, who := "prehearing discovery request", what := "is timely if served within 120 days before scheduled start", exc := ["hearing officer extends time"], quote := "request by a party is served" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1821», "a/3", some 3⟩, rules := [{ kind := .duty, who := "party", what := "serve discovery responses no later than 45 days before hearing", exc := ["hearing officer orders otherwise"], quote := "Responses by a party to interrogatories" },
-        { kind := .duty, who := "nonparty", what := "serve document production responses within 75 days of service", exc := ["parties agree otherwise", "hearing officer extends time"], quote := "Responses by a nonparty to requests" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1821», "a/4", some 4⟩, rules := [{ kind := .duty, who := "hearing officer", what := "give parties and nonparty reasonable period to respond to extension | before: ruling on discovery extension request", quote := "hearing officer(s) must give the other" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1821», "a/5", some 5⟩, rules := [{ kind := .duty, who := "hearing officer", what := "set new deadline and may reschedule hearing date", cond := ["extension request is granted"], quote := "hearing officer(s) sets a new deadline" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1821», "b", some 6⟩, rules := [{ kind := .power, who := "contractor hearing officer", what := "permit discovery of relevant nonprivileged matter", exc := ["request is unreasonable, unduly burdensome or inappropriate"], refs := [⟨UsLaw.Cfr.T42.«s405.1821», "b/i", some 7⟩, ⟨UsLaw.Cfr.T42.«s405.1821», "b/ii", some 8⟩, ⟨UsLaw.Cfr.T42.«s405.1821», "b/iii", some 9⟩], quote := "may permit discovery of a matter" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1821», "b/i", some 7⟩, rules := [{ kind := .permission, who := "party", what := "request reasonable production of documents from party or nonparty", exc := ["nonparty is CMS, HHS, or Federal agency"], quote := "party may request of another party" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1821», "b/ii", some 8⟩, rules := [{ kind := .permission, who := "party", what := "request another party respond to reasonable written interrogatories", quote := "request another party to respond to" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1821», "b/iii", some 9⟩, rules := [{ kind := .prohibition, who := "party", what := "request admissions, take depositions, or take unauthorized discovery", refs := [⟨UsLaw.Cfr.T42.«s405.1821», "", none⟩], quote := "party may not request admissions" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1821», "c/1", some 11⟩, rules := [{ kind := .permission, who := "party", what := "request discovery of party or nonparty except Federal agencies", refs := [⟨UsLaw.Cfr.T42.«s405.1815», "", none⟩], quote := "party may request discovery of another" },
-        { kind := .duty, who := "party", what := "promptly send discovery request to target and all other parties", quote := "Any discovery request filed with the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1821», "c/2", some 12⟩, rules := [{ kind := .right, who := "nonparty", what := "have rights of a party in responding to discovery", refs := [⟨UsLaw.Cfr.T42.«s405.1821», "c/3", some 13⟩], quote := "nonparty has the rights any party" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1821», "c/3", some 13⟩, rules := [{ kind := .duty, who := "party and nonparty", what := "make good faith effort to resolve or narrow discovery dispute", quote := "required to make a good faith" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1821», "c/3/i", some 14⟩, rules := [{ kind := .permission, who := "party", what := "submit motion to compel discovery to hearing officer", refs := [⟨UsLaw.Cfr.T42.«s405.1821», "", none⟩], quote := "party may submit to the contractor" },
-        { kind := .permission, who := "party or nonparty", what := "submit motion for protective order to hearing officer", quote := "motion for a protective order regarding" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1821», "c/3/ii", some 15⟩, rules := [{ kind := .duty, who := "movant", what := "include self-sworn declaration of dispute resolution efforts with motion", quote := "must include a self-sworn declaration" },
-        { kind := .duty, who := "responding party", what := "include self-sworn declaration of dispute resolution efforts with response", quote := "self-sworn declaration describing efforts to" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1821», "c/3/iii", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1821», "c/3/iii/A", some 17⟩, rules := [{ kind := .duty, who := "hearing officer", what := "decide motion under this section and prior rulings", refs := [⟨UsLaw.Cfr.T42.«s405.1821», "", none⟩], quote := "Decide the motion in accordance with" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1821», "c/3/iii/B", some 18⟩, rules := [{ kind := .duty, who := "hearing officer", what := "issue and send discovery ruling on motion", quote := "Issue and send to each party" },
-        { kind := .prohibition, who := "contractor hearing officer", what := "compel any action from Secretary or CMS", quote := "Nothing in this section authorizes the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1821», "d", some 19⟩, rules := [{ kind := .prohibition, who := "CMS official", what := "immediately review discovery or disclosure ruling", exc := ["ruling authorizes discovery over privilege or protection objection"], refs := [⟨UsLaw.Cfr.T42.«s405.1834», "", none⟩], quote := "is not subject to immediate review" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1821», "d/i", some 20⟩, rules := [{ kind := .duty, who := "contractor hearing officer", what := "stay affected proceedings upon notice of intent to seek review", quote := "contractor hearing officer stays all proceedings" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1821», "d/ii", some 21⟩, rules := [{ kind := .duty, who := "contractor hearing officer", what := "determine stay length of not less than 15 days", quote := "contractor hearing officer must determine, under" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1821», "d/iii", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1821», "d/iii/A", some 23⟩, rules := [{ kind := .effect, who := "discovery ruling", what := "is stayed until CMS reviewing official issues written decision", cond := ["CMS official grants review or takes own motion review"], quote := "ruling is stayed until such time" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1821», "d/iii/B", some 24⟩, rules := [{ kind := .effect, who := "stay", what := "is lifted and ruling not subject to immediate review", cond := ["review not granted within stay time"], quote := "stay is lifted and the ruling" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1821», "e", some 25⟩, rules := [{ kind := .power, who := "contractor hearing officer", what := "schedule prehearing conference in person or telephonically", quote := "contractor hearing officer(s) has discretion" },
-        { kind := .power, who := "hearing officer panel", what := "appoint hearing officers to act for panel at prehearing conference", quote := "panel may appoint one or more" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
-
-noncomputable def c_s405_1823 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1823»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1823», "", none⟩, rules := [{ kind := .power, who := "contractor hearing officer", what := "receive evidence inadmissible under court rules of evidence", quote := "Evidence may be received at the" },
-        { kind := .duty, who := "hearing officer", what := "give parties opportunity for submission of facts and arguments", quote := "hearing officer(s) shall give the" },
-        { kind := .duty, who := "hearing officer", what := "render final ruling on admissibility excluding irrelevant or repetitious evidence", quote := "hearing officer(s) shall render a" }] }],
-    worded := [none] }
-
-noncomputable def c_s405_1825 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1825»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1825», "", none⟩, rules := [{ kind := .power, who := "hearing officer", what := "examine witnesses", quote := "hearing officer(s) may examine the" },
-        { kind := .duty, who := "hearing officer", what := "allow parties and representatives to examine witnesses", quote := "shall allow the parties and their" },
-        { kind := .right, who := "party", what := "cross-examine witnesses", quote := "Parties to the proceedings may also" }] }],
-    worded := [none] }
-
-noncomputable def c_s405_1827 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1827»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1827», "a", some 0⟩, rules := [{ kind := .duty, who := "contractor hearing officer", what := "maintain complete record of all appeal proceedings", quote := "contractor hearing officer(s) must maintain" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1827», "b", some 1⟩, rules := [{ kind := .effect, who := "record", what := "consists of timely materials, correspondence, rulings, and decisions", refs := [⟨UsLaw.Cfr.T42.«s405.1821», "c", some 10⟩], quote := "record consists of all documents" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1827», "c", some 2⟩, rules := [{ kind := .duty, who := "contractor hearing officer", what := "include complete transcription of hearing proceedings in record", quote := "record must include a complete transcription" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1827», "d", some 3⟩, rules := [{ kind := .duty, who := "contractor hearing officer", what := "make copy of transcription available to any requesting party", quote := "copy of the transcription must be" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s405_1829 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1829»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1829», "a", some 0⟩, rules := [{ kind := .duty, who := "hearing officer", what := "comply with title XVIII, regulations, CMS Rulings, and general instructions", refs := [⟨UsLaw.Cfr.T42.«s401.108», "", none⟩], quote := "hearing officer(s) in exercising his" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1829», "b/1", some 2⟩, rules := [{ kind := .duty, who := "hearing officer", what := "affirm, modify, or reverse contractor findings on matters at issue", cond := ["hearing officer has jurisdiction and authority"], refs := [⟨UsLaw.Cfr.T42.«s405.1811», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1831», "", none⟩], quote := "hearing officer(s) must affirm, modify," }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1829», "b/2", some 3⟩, rules := [{ kind := .power, who := "contractor hearing officer", what := "make additional revisions on specific matters", exc := ["hearing officer lacks jurisdiction or matter untimely raised"], refs := [⟨UsLaw.Cfr.T42.«s405.1814», "b", some 11⟩], quote := "contractor hearing officer(s) also may" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1829», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1829», "b/3/i", some 5⟩, rules := [{ kind := .effect, who := "contractor hearing officer", what := "authority to revise is limited to matters with hearing jurisdiction", refs := [⟨UsLaw.Cfr.T42.«s405.1811», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1814», "", none⟩], quote := "hearing officer(s) has jurisdiction to" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1829», "b/3/ii", some 6⟩, rules := [{ kind := .effect, who := "contractor hearing officer", what := "authority to revise is limited to timely raised matters", refs := [⟨UsLaw.Cfr.T42.«s405.1811», "b", some 4⟩, ⟨UsLaw.Cfr.T42.«s405.1811», "c", some 11⟩], quote := "specific matter was timely raised in" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s405_1831 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1831»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1831», "a", some 0⟩, rules := [{ kind := .duty, who := "contractor hearing officer", what := "promptly issue written hearing decision", cond := ["hearing officer finds jurisdiction and conducts hearing"], refs := [⟨UsLaw.Cfr.T42.«s405.1814», "a", some 0⟩], quote := "contractor hearing officer(s) must promptly" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1831», "b", some 1⟩, rules := [{ kind := .duty, who := "contractor hearing officer", what := "base decision on hearing evidence and record evidence", refs := [⟨UsLaw.Cfr.T42.«s405.1823», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1827», "", none⟩], quote := "decision must be based on the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1831», "c", some 2⟩, rules := [{ kind := .duty, who := "contractor hearing officer", what := "include findings of fact, legal conclusions, and citations in decision", refs := [⟨UsLaw.Cfr.T42.«s405.1814», "c/1", some 15⟩], quote := "decision must include findings of fact" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1831», "d", some 3⟩, rules := [{ kind := .duty, who := "contractor hearing officer", what := "promptly send decision copy to contractor, parties, and CMS", quote := "copy of the decision must be" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1831», "e", some 4⟩, rules := [{ kind := .duty, who := "contractor hearing officer", what := "remand to contractor to determine merits", cond := ["contractor denial was invalidly based on procedural grounds or documentation"], quote := "contractor hearing officer(s) remands to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s405_1832 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1832»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1832», "a", some 0⟩, rules := [{ kind := .duty, who := "provider", what := "include appropriate claim for item in cost report for reimbursement", quote := "provider must include in its cost" },
-        { kind := .duty, who := "contractor hearing officer", what := "address cost report claim questions under this section", cond := ["claim appropriateness questioned in appeal"], refs := [⟨UsLaw.Cfr.T42.«s405.1832», "", none⟩], quote := "contractor hearing officer(s) must address" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1832», "b", some 1⟩, rules := [{ kind := .duty, who := "contractor hearing officer", what := "give parties opportunity to submit evidence and argument on claim", quote := "contractor hearing officer(s) must give" },
-        { kind := .duty, who := "contractor hearing officer", what := "prepare written findings and conclusions following 413.24(j)(3)", quote := "prepare written specific findings of fact" },
-        { kind := .duty, who := "contractor hearing officer", what := "promptly give copy of findings to parties and include in record", refs := [⟨UsLaw.Cfr.T42.«s405.1827», "", none⟩], quote := "promptly give a copy of such" },
-        { kind := .prohibition, who := "contractor hearing officer", what := "rely on findings to deny or decline jurisdiction", refs := [⟨UsLaw.Cfr.T42.«s405.1832», "c/1", some 3⟩, ⟨UsLaw.Cfr.T42.«s405.1832», "c/2", some 7⟩], quote := "must not be invoked or relied" },
-        { kind := .duty, who := "contractor hearing officer", what := "issue overall decision under paragraph (d) or (e)", refs := [⟨UsLaw.Cfr.T42.«s405.1832», "d", some 11⟩, ⟨UsLaw.Cfr.T42.«s405.1832», "e", some 14⟩], quote := "contractor hearing officer(s) must proceed" },
-        { kind := .duty, who := "contractor hearing officer", what := "include paragraph (b)(1) findings in overall hearing decision", refs := [⟨UsLaw.Cfr.T42.«s405.1832», "d", some 11⟩], quote := "written specific factual findings and legal" },
-        { kind := .prohibition, who := "contractor hearing officer", what := "include paragraph (b)(1) findings in jurisdictional dismissal decision", refs := [⟨UsLaw.Cfr.T42.«s405.1832», "e", some 14⟩], quote := "must not be included in the" },
-        { kind := .power, who := "contractor hearing officer", what := "permit reimbursement in hearing decision only under paragraph (f)", refs := [⟨UsLaw.Cfr.T42.«s405.1832», "f", some 15⟩], quote := "may permit reimbursement for the specific" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1832», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1832», "c/1/i", some 4⟩, rules := [{ kind := .prohibition, who := "contractor hearing officer", what := "deny jurisdiction based on paragraph (b)(1) findings", refs := [⟨UsLaw.Cfr.T42.«s405.1832», "b", some 1⟩], quote := "Deny jurisdiction over the specific item" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1832», "c/1/ii", some 5⟩, rules := [{ kind := .prohibition, who := "contractor hearing officer", what := "decline to exercise jurisdiction based on paragraph (b)(1) findings", refs := [⟨UsLaw.Cfr.T42.«s405.1832», "b", some 1⟩], quote := "Decline to exercise jurisdiction over the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1832», "c/1/iii", some 6⟩, rules := [{ kind := .prohibition, who := "contractor hearing officer", what := "impose sanctions or adverse action based on paragraph (b)(1) findings", exc := ["provided in paragraph (f)"], refs := [⟨UsLaw.Cfr.T42.«s405.1832», "f", some 15⟩, ⟨UsLaw.Cfr.T42.«s405.1832», "b", some 1⟩], quote := "Impose any sanction or take any" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1832», "c/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1832», "c/2/i", some 8⟩, rules := [{ kind := .prohibition, who := "contractor hearing officer", what := "deny jurisdiction based on absence of adjustment or determination", exc := ["appeal based on reopening without revision"], refs := [⟨UsLaw.Cfr.T42.«s405.1885», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1887», "d", some 5⟩, ⟨UsLaw.Cfr.T42.«s405.1889», "b", some 1⟩], quote := "Deny jurisdiction over the specific item" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1832», "c/2/ii", some 9⟩, rules := [{ kind := .prohibition, who := "contractor hearing officer", what := "decline to exercise jurisdiction based on lack of adjustment", quote := "Decline to exercise jurisdiction over the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1832», "c/2/iii", some 10⟩, rules := [{ kind := .prohibition, who := "contractor hearing officer", what := "impose sanction or adverse action based on lack of adjustment", exc := ["provided in paragraph (f)"], refs := [⟨UsLaw.Cfr.T42.«s405.1832», "f", some 15⟩], quote := "Impose any sanction or take any" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1832», "d", some 11⟩, rules := [{ kind := .duty, who := "contractor hearing officer", what := "include paragraph (b)(1) findings in hearing decision under 405.1831", refs := [⟨UsLaw.Cfr.T42.«s405.1832», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s405.1831», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1833», "", none⟩], quote := "must be included in such hearing" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1832», "d/1", some 12⟩, rules := [{ kind := .duty, who := "contractor hearing officer", what := "address other substantive reimbursement requirements", cond := ["cost report included appropriate claim"], quote := "contractor hearing decision also must address" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1832», "d/2", some 13⟩, rules := [{ kind := .power, who := "contractor hearing officer", what := "decide whether to address other reimbursement requirements", cond := ["cost report lacked appropriate claim"], quote := "contractor hearing officer(s) has discretion" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1832», "e", some 14⟩, rules := [{ kind := .prohibition, who := "contractor hearing officer", what := "include paragraph (b)(1) findings in jurisdictional dismissal decision", refs := [⟨UsLaw.Cfr.T42.«s405.1832», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s405.1814», "c", some 14⟩], quote := "must not be included in such" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1832», "f", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1832», "f/1", some 16⟩, rules := [{ kind := .effect, who := "specific item", what := "is reimbursable only if all other substantive requirements satisfied", cond := ["claim appropriate under final decision"], refs := [⟨UsLaw.Cfr.T42.«s405.1833», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1832», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s405.1832», "d", some 11⟩], quote := "specific item is reimbursable in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1832», "f/2", some 17⟩, rules := [{ kind := .effect, who := "specific item", what := "is not reimbursable", cond := ["claim not appropriate under final decision"], refs := [⟨UsLaw.Cfr.T42.«s405.1833», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1832», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s405.1832», "d", some 11⟩], quote := "specific item is not reimbursable" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s405_1833 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1833»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1833», "a", some 0⟩, rules := [{ kind := .effect, who := "contractor hearing decision", what := "final and binding on all parties and contractor", exc := ["a/1", "a/2"], refs := [⟨UsLaw.Cfr.T42.«s405.1831», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1833», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s405.1833», "a/2", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1833», "a/1", some 1⟩, rules := [{ kind := .effect, who := "contractor hearing decision", what := "not final if reviewed by CMS reviewing official or Administrator", refs := [⟨UsLaw.Cfr.T42.«s405.1834», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1833», "a/2", some 2⟩, rules := [{ kind := .effect, who := "contractor hearing decision", what := "not final if reopened and revised by hearing officer(s)", refs := [⟨UsLaw.Cfr.T42.«s405.1885», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1889», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1833», "b", some 3⟩, rules := [{ kind := .effect, who := "final contractor hearing decisions", what := "subject to provisions of § 405.1803(d)", refs := [⟨UsLaw.Cfr.T42.«s405.1803», "d", some 8⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s405_1834 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1834»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1834», "a", some 0⟩, rules := [{ kind := .right, who := "CMS or dissatisfied provider party", what := "entitled to review by CMS reviewing official", cond := ["meets requirements of paragraph (c)"], refs := [⟨UsLaw.Cfr.T42.«s405.1834», "c", some 13⟩, ⟨UsLaw.Cfr.T42.«s405.1834», "e/1", some 30⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1834», "b/1", some 2⟩, rules := [{ kind := .power, who := "CMS reviewing official", what := "immediately review final decision of contractor hearing officer(s)", refs := [⟨UsLaw.Cfr.T42.«s405.1834», "b/2", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1834», "b/1/i", some 3⟩, rules := [{ kind := .effect, who := "nonfinal decisions and actions", what := "not immediately reviewable", exc := ["b/3 applies"], refs := [⟨UsLaw.Cfr.T42.«s405.1834», "b/3", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1834», "b/1/ii", some 4⟩, rules := [{ kind := .power, who := "CMS reviewing official", what := "exercise review on provider or CMS request, or own motion", refs := [⟨UsLaw.Cfr.T42.«s405.1834», "c", some 13⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1834», "b/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1834», "b/2/i", some 6⟩, rules := [{ kind := .power, who := "CMS reviewing official", what := "immediately review any final jurisdictional dismissal decision", refs := [⟨UsLaw.Cfr.T42.«s405.1813», "e/1", some 7⟩, ⟨UsLaw.Cfr.T42.«s405.1814», "c/3", some 17⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1834», "b/2/ii", some 7⟩, rules := [{ kind := .power, who := "CMS reviewing official", what := "immediately review any final contractor hearing decision", refs := [⟨UsLaw.Cfr.T42.«s405.1831», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1834», "b/2/iii", some 8⟩, rules := [{ kind := .duty, who := "CMS reviewing official", what := "address specific findings and conclusions regarding appropriate claim", refs := [⟨UsLaw.Cfr.T42.«s405.1834», "e", some 29⟩, ⟨UsLaw.Cfr.T42.«s405.1832», "d", some 11⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1834», "b/3", some 9⟩, rules := [{ kind := .power, who := "CMS reviewing official", what := "immediately review ruling authorizing discovery/disclosure involving privilege or protection", refs := [⟨UsLaw.Cfr.T42.«s405.1834», "b/2", some 5⟩, ⟨UsLaw.Cfr.T42.«s405.1813», "e/2", some 11⟩, ⟨UsLaw.Cfr.T42.«s405.1814», "c", some 14⟩, ⟨UsLaw.Cfr.T42.«s405.1814», "d", some 21⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1834», "b/4", some 10⟩, rules := [{ kind := .duty, who := "contractor hearing officer(s)", what := "promptly send copies of decisions and record to CMS component", refs := [⟨UsLaw.Cfr.T42.«s405.1834», "b/2", some 5⟩, ⟨UsLaw.Cfr.T42.«s405.1834», "b/3", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1834», "b/4/i", some 11⟩, rules := [{ kind := .duty, who := "requester/submitter", what := "send review requests and written submissions to appropriate CMS component", refs := [⟨UsLaw.Cfr.T42.«s405.1834», "c", some 13⟩, ⟨UsLaw.Cfr.T42.«s405.1834», "d", some 25⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1834», "b/4/ii", some 12⟩, rules := [{ kind := .duty, who := "appropriate CMS component", what := "examine reviewable decisions, requests, and submissions to assist review", refs := [⟨UsLaw.Cfr.T42.«s405.1834», "b/2", some 5⟩, ⟨UsLaw.Cfr.T42.«s405.1834», "b/3", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1834», "c/1", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1834», "c/1/i", some 15⟩, rules := [{ kind := .procedure, who := "CMS reviewing official", what := "grant provider review request received within 60 days of decision", when := "within 60 days of provider receipt", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1834», "c/1/ii", some 16⟩, rules := [{ kind := .procedure, who := "CMS reviewing official", what := "grant review request for paragraph (b)(2) decision meeting requirements", refs := [⟨UsLaw.Cfr.T42.«s405.1834», "b/2", some 5⟩, ⟨UsLaw.Cfr.T42.«s405.1834», "c/2", some 17⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1834», "c/2", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1834», "c/2/i", some 18⟩, rules := [{ kind := .procedure, who := "provider", what := "describe aspects of hearing officer decision with which dissatisfied", refs := [⟨UsLaw.Cfr.T42.«s405.1834», "c/2", some 17⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1834», "c/2/ii", some 19⟩, rules := [{ kind := .procedure, who := "provider", what := "describe reasons for provider's dissatisfaction in review request", refs := [⟨UsLaw.Cfr.T42.«s405.1834», "c/2", some 17⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1834», "c/2/iii", some 20⟩, rules := [{ kind := .procedure, who := "provider", what := "describe argument or record evidence supporting position in review request", refs := [⟨UsLaw.Cfr.T42.«s405.1834», "c/2", some 17⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1834», "c/2/iv", some 21⟩, rules := [{ kind := .procedure, who := "provider", what := "describe extra-record evidence and demonstrate improper exclusion in review request", refs := [⟨UsLaw.Cfr.T42.«s405.1834», "c/2", some 17⟩, ⟨UsLaw.Cfr.T42.«s405.1823», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1834», "c/3", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1834», "c/3/i", some 23⟩, rules := [{ kind := .procedure, who := "provider", what := "request immediate review within 5 business days after notice", when := "within 5 business days of notice", refs := [⟨UsLaw.Cfr.T42.«s405.1834», "b/3", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1834», "c/3/ii", some 24⟩, rules := [{ kind := .procedure, who := "provider", what := "state reasons ruling is in error and potential harm", refs := [⟨UsLaw.Cfr.T42.«s405.1834», "b/3", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1834», "d/1", some 26⟩, rules := [{ kind := .power, who := "Administrator", what := "take own motion review of decision or reviewable action", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1834», "d/2", some 27⟩, rules := [{ kind := .duty, who := "CMS reviewing official", what := "notify parties and contractor of review intent within 60 days", when := "within 60 days of decision", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1834», "d/3", some 28⟩, rules := [{ kind := .duty, who := "CMS reviewing official", what := "identify issues with particularity and provide comment period", refs := [⟨UsLaw.Cfr.T42.«s405.1834», "c/2", some 17⟩, ⟨UsLaw.Cfr.T42.«s405.1815», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1834», "e/1", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1834», "e/2", some 31⟩, rules := [{ kind := .effect, who := "review of decision", what := "limited to written record hearing unless specified determinations made", refs := [⟨UsLaw.Cfr.T42.«s405.1834», "b/2", some 5⟩, ⟨UsLaw.Cfr.T42.«s405.1834», "e/2/i", some 32⟩, ⟨UsLaw.Cfr.T42.«s405.1834», "e/2/ii", some 33⟩, ⟨UsLaw.Cfr.T42.«s405.1834», "e/2/iii", some 34⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1834», "e/2/i", some 32⟩, rules := [{ kind := .power, who := "CMS reviewing official", what := "determine extra-record evidence may be considered", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1834», "e/2/ii", some 33⟩, rules := [{ kind := .power, who := "CMS reviewing official", what := "determine oral hearing is necessary for extra-record evidence", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1834», "e/2/iii", some 34⟩, rules := [{ kind := .power, who := "CMS reviewing official", what := "determine remand to contractor hearing officer(s) not necessary/appropriate", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1834», "e/3", some 35⟩, rules := [{ kind := .duty, who := "CMS reviewing official", what := "issue written decision with findings, and affirm, reverse, modify, or remand", refs := [⟨UsLaw.Cfr.T42.«s405.1834», "b/2", some 5⟩, ⟨UsLaw.Cfr.T42.«s405.1834», "b/3", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1834», "f/1", some 37⟩, rules := [{ kind := .effect, who := "CMS reviewing official decision", what := "final and binding on each party and contractor", exc := ["remanded or as set forth in paragraph (g)"], refs := [⟨UsLaw.Cfr.T42.«s405.1834», "g", some 43⟩, ⟨UsLaw.Cfr.T42.«s405.1834», "f/2", some 38⟩, ⟨UsLaw.Cfr.T42.«s405.1885», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1889», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1803», "d", some 8⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1834», "f/2", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1834», "f/2/i", some 39⟩, rules := [{ kind := .procedure, who := "CMS reviewing official", what := "vacate contractor hearing officer decision in remand order", refs := [⟨UsLaw.Cfr.T42.«s405.1834», "f/2", some 38⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1834», "f/2/ii", some 40⟩, rules := [{ kind := .procedure, who := "CMS reviewing official", what := "govern remand by § 405.1875(f)(2) criteria and require specific actions", refs := [⟨UsLaw.Cfr.T42.«s405.1834», "f/2", some 38⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1834», "f/2/iii", some 41⟩, rules := [{ kind := .procedure, who := "contractor hearing officer(s)", what := "take required actions on remand and issue new decision", refs := [⟨UsLaw.Cfr.T42.«s405.1834», "f/2", some 38⟩, ⟨UsLaw.Cfr.T42.«s405.1831», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1833», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1834», "f/3", some 42⟩, rules := [{ kind := .duty, who := "CMS reviewing official", what := "promptly send decision copies and submissions to CMS component and Administrator", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1834», "g", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1834», "g/1", some 44⟩, rules := [{ kind := .right, who := "CMS or party to decision", what := "request Administrator review of CMS reviewing official decision", refs := [⟨UsLaw.Cfr.T42.«s405.1834», "g", some 43⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1834», "g/2", some 45⟩, rules := [{ kind := .procedure, who := "party or CMS", what := "request Administrator review within 15 days of receiving final decision", when := "within 15 days of receipt", refs := [⟨UsLaw.Cfr.T42.«s405.1834», "g/2/i", some 46⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1834», "g/2/i", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1834», "g/2/i/A", some 47⟩, rules := [{ kind := .procedure, who := "requestor", what := "describe aspects of reviewing official decision with which dissatisfied", refs := [⟨UsLaw.Cfr.T42.«s405.1834», "g/2/i", some 46⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1834», "g/2/i/B", some 48⟩, rules := [{ kind := .procedure, who := "requestor", what := "describe reasons for dissatisfaction in Administrator review request", refs := [⟨UsLaw.Cfr.T42.«s405.1834», "g/2/i", some 46⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1834», "g/2/i/C", some 49⟩, rules := [{ kind := .procedure, who := "requestor", what := "describe supporting argument or record evidence in review request", refs := [⟨UsLaw.Cfr.T42.«s405.1834», "g/2/i", some 46⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1834», "g/2/i/D", some 50⟩, rules := [{ kind := .procedure, who := "provider", what := "describe extra-record evidence and demonstrate improper exclusion below", refs := [⟨UsLaw.Cfr.T42.«s405.1834», "g/2/i", some 46⟩, ⟨UsLaw.Cfr.T42.«s405.1823», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1834», "g/2/ii", some 51⟩, rules := [{ kind := .duty, who := "Administrator", what := "issue notice of review intent or decline within 45 days", when := "within 45 days of request receipt", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1834», "g/2/iii", some 52⟩, rules := [{ kind := .effect, who := "CMS reviewing official decision", what := "becomes final if Administrator declines or fails to determine in 45 days", when := "45 days after request receipt", refs := [⟨UsLaw.Cfr.T42.«s405.1834», "f/1", some 37⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1834», "g/3", some 53⟩, rules := [{ kind := .power, who := "Administrator", what := "issue own-motion Notice of Review within 45 days of receiving decision", when := "within 45 days of decision receipt", refs := [⟨UsLaw.Cfr.T42.«s405.1834», "g/2", some 45⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1834», "g/4", some 54⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1834», "g/4/i", some 55⟩, rules := [{ kind := .duty, who := "Administrator", what := "set deadlines for comments if review is elected", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1834», "g/4/ii", some 56⟩, rules := [{ kind := .effect, who := "Administrator decision", what := "affirming, reversing, or modifying is final and binding", refs := [⟨UsLaw.Cfr.T42.«s405.1803», "d", some 8⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1834», "g/5", some 57⟩, rules := [{ kind := .effect, who := "CMS reviewing official decision", what := "becomes final if Administrator issues no written decision within 60 days", when := "60 days after Notice of Review", refs := [⟨UsLaw.Cfr.T42.«s405.1834», "f/1", some 37⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1834», "g/6", some 58⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1834», "g/6/i", some 59⟩, rules := [{ kind := .procedure, who := "Administrator", what := "vacate reviewing official or hearing officer decision on remanded issues", refs := [⟨UsLaw.Cfr.T42.«s405.1834», "g/6", some 58⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1834», "g/6/ii", some 60⟩, rules := [{ kind := .procedure, who := "Administrator", what := "govern remand by § 405.1875(f)(2) criteria and require specific actions", refs := [⟨UsLaw.Cfr.T42.«s405.1834», "g/6", some 58⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1834», "g/6/iii", some 61⟩, rules := [{ kind := .duty, who := "CMS reviewing official, hearing officer, or contractor", what := "take required actions on remand and issue new decision", refs := [⟨UsLaw.Cfr.T42.«s405.1834», "g/6", some 58⟩], quote := "" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 26, some 27, some 28, some 30, some 31, some 32, some 33, some 34, some 35, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61] }
-
-noncomputable def c_s405_1835 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1835»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1835», "a", some 0⟩, rules := [{ kind := .right, who := "provider", what := "Board hearing as single provider appeal on final contractor/Secretary determination", cond := ["a/1", "a/2", "a/3"], refs := [⟨UsLaw.Cfr.T42.«s405.1835», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s405.1835», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s405.1835», "a/3", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1835», "a/1", some 1⟩, rules := [{ kind := .effect, who := "provider", what := "dissatisfied with final reimbursement determination in written notice", refs := [⟨UsLaw.Cfr.T42.«s405.1803», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1885», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1887», "d", some 5⟩, ⟨UsLaw.Cfr.T42.«s405.1889», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s405.1873», "c/2/i", some 8⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1835», "a/2", some 2⟩, rules := [{ kind := .effect, who := "amount in controversy", what := "must be $10,000 or more", amt := "$10,000 or more", refs := [⟨UsLaw.Cfr.T42.«s405.1839», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1835», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "provider", what := "Board must receive hearing request within 180 days of determination receipt", exc := ["good cause extension under § 405.1836"], when := "within 180 days of receipt", refs := [⟨UsLaw.Cfr.T42.«s405.1836», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1835», "b", some 4⟩, rules := [{ kind := .procedure, who := "provider", what := "submit hearing request in writing with elements in paragraphs (b)(1)-(4)", refs := [⟨UsLaw.Cfr.T42.«s405.1835», "b/1", some 5⟩, ⟨UsLaw.Cfr.T42.«s405.1835», "b/2", some 6⟩, ⟨UsLaw.Cfr.T42.«s405.1835», "b/3", some 10⟩, ⟨UsLaw.Cfr.T42.«s405.1835», "b/4", some 11⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1835», "b/1", some 5⟩, rules := [{ kind := .procedure, who := "provider", what := "demonstrate satisfaction of hearing requirements and identify determination", refs := [⟨UsLaw.Cfr.T42.«s405.1835», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1835», "b/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1835», "b/2/i", some 7⟩, rules := [{ kind := .procedure, who := "provider", what := "explain why Medicare payment is incorrect or payment calculation inaccessible", refs := [⟨UsLaw.Cfr.T42.«s405.1835», "b/2", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1835», "b/2/ii", some 8⟩, rules := [{ kind := .procedure, who := "provider", what := "explain how and why Medicare payment must be determined differently", refs := [⟨UsLaw.Cfr.T42.«s405.1835», "b/2", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1835», "b/2/iii", some 9⟩, rules := [{ kind := .procedure, who := "provider", what := "explain self-disallowed item nature, amount, reimbursement sought, and reason", refs := [⟨UsLaw.Cfr.T42.«s405.1835», "b/2", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1835», "b/3", some 10⟩, rules := [{ kind := .procedure, who := "provider", what := "include copy of determination and necessary documentary evidence in request", refs := [⟨UsLaw.Cfr.T42.«s405.1835», "b/1", some 5⟩, ⟨UsLaw.Cfr.T42.«s405.1835», "b/2", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1835», "b/4", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1835», "b/4/i", some 12⟩, rules := [{ kind := .procedure, who := "provider", what := "state no related provider has pending Board hearing on same issues", refs := [⟨UsLaw.Cfr.T42.«s405.1835», "b/4", some 11⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1835», "b/4/ii", some 13⟩, rules := [{ kind := .procedure, who := "provider", what := "provide name, provider number, and case number for related pending appeals", refs := [⟨UsLaw.Cfr.T42.«s405.1835», "b/4", some 11⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1835», "c", some 14⟩, rules := [{ kind := .right, who := "provider", what := "Board hearing as single provider appeal based on untimely determination", cond := ["c/1", "c/2", "c/3"], refs := [⟨UsLaw.Cfr.T42.«s405.1835», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s405.1835», "c/1", some 15⟩, ⟨UsLaw.Cfr.T42.«s405.1835», "c/2", some 16⟩, ⟨UsLaw.Cfr.T42.«s405.1835», "c/3", some 17⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1835», "c/1", some 15⟩, rules := [{ kind := .effect, who := "provider", what := "final contractor determination not issued within 12 months of perfected report", when := "within 12 months after receipt", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1835», "c/2", some 16⟩, rules := [{ kind := .procedure, who := "provider", what := "Board must receive hearing request within 180 days after 12-month period", exc := ["good cause extension under § 405.1836"], when := "within 180 days after 12-month period", refs := [⟨UsLaw.Cfr.T42.«s405.1836», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1835», "c/1", some 15⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1835», "c/3", some 17⟩, rules := [{ kind := .effect, who := "amount in controversy", what := "must be $10,000 or more", amt := "$10,000 or more", refs := [⟨UsLaw.Cfr.T42.«s405.1839», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1835», "d", some 18⟩, rules := [{ kind := .procedure, who := "provider", what := "submit hearing request in writing with elements in paragraphs (d)(1)-(4)", refs := [⟨UsLaw.Cfr.T42.«s405.1835», "c", some 14⟩, ⟨UsLaw.Cfr.T42.«s405.1835», "d/1", some 19⟩, ⟨UsLaw.Cfr.T42.«s405.1835», "d/2", some 20⟩, ⟨UsLaw.Cfr.T42.«s405.1835», "d/3", some 24⟩, ⟨UsLaw.Cfr.T42.«s405.1835», "d/4", some 25⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1835», "d/1", some 19⟩, rules := [{ kind := .procedure, who := "provider", what := "demonstrate satisfaction of requirements for Board hearing under paragraph (c)", refs := [⟨UsLaw.Cfr.T42.«s405.1835», "c", some 14⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1835», "d/2", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1835», "d/2/i", some 21⟩, rules := [{ kind := .procedure, who := "provider", what := "explain why Medicare payment is incorrect or payment calculation inaccessible", refs := [⟨UsLaw.Cfr.T42.«s405.1835», "d/2", some 20⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1835», "d/2/ii", some 22⟩, rules := [{ kind := .procedure, who := "provider", what := "explain how and why Medicare payment must be determined differently", refs := [⟨UsLaw.Cfr.T42.«s405.1835», "d/2", some 20⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1835», "d/2/iii", some 23⟩, rules := [{ kind := .procedure, who := "provider", what := "describe nature, amount, and reimbursement sought for self-disallowed item", refs := [⟨UsLaw.Cfr.T42.«s405.1835», "d/2", some 20⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1835», "d/3", some 24⟩, rules := [{ kind := .procedure, who := "provider", what := "include copy of documentary evidence necessary to satisfy hearing requirements", refs := [⟨UsLaw.Cfr.T42.«s405.1835», "d/1", some 19⟩, ⟨UsLaw.Cfr.T42.«s405.1835», "d/2", some 20⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1835», "d/4", some 25⟩, rules := [{ kind := .procedure, who := "provider", what := "provide parent corporation name, address, and related pending appeal statement", refs := [⟨UsLaw.Cfr.T42.«s405.1835», "b/4/i", some 12⟩, ⟨UsLaw.Cfr.T42.«s405.1835», "b/4/ii", some 13⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1835», "e", some 26⟩, rules := [{ kind := .power, who := "provider", what := "add specific Medicare payment issues to original hearing request", cond := ["e/1", "e/2", "e/3"], refs := [⟨UsLaw.Cfr.T42.«s405.1835», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s405.1835», "b", some 4⟩, ⟨UsLaw.Cfr.T42.«s405.1835», "c", some 14⟩, ⟨UsLaw.Cfr.T42.«s405.1835», "d", some 18⟩, ⟨UsLaw.Cfr.T42.«s405.1835», "e/1", some 27⟩, ⟨UsLaw.Cfr.T42.«s405.1835», "e/2", some 28⟩, ⟨UsLaw.Cfr.T42.«s405.1835», "e/3", some 29⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1835», "e/1", some 27⟩, rules := [{ kind := .procedure, who := "provider", what := "request to add issues complies with filing requirements for each item", refs := [⟨UsLaw.Cfr.T42.«s405.1835», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s405.1835», "b", some 4⟩, ⟨UsLaw.Cfr.T42.«s405.1835», "c", some 14⟩, ⟨UsLaw.Cfr.T42.«s405.1835», "d", some 18⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1835», "e/2", some 28⟩, rules := [{ kind := .effect, who := "combined specific items", what := "satisfy amount in controversy requirements of paragraph (a)(2) or (c)(3)", refs := [⟨UsLaw.Cfr.T42.«s405.1835», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s405.1835», "c/3", some 17⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1835», "e/3", some 29⟩, rules := [{ kind := .procedure, who := "provider", what := "Board receives request within 60 days after expiration of 180-day period", when := "within 60 days after 180-day period", refs := [⟨UsLaw.Cfr.T42.«s405.1835», "a/3", some 3⟩, ⟨UsLaw.Cfr.T42.«s405.1835», "c/2", some 16⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29] }
-
-noncomputable def c_s405_1836 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1836»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1836», "a", some 0⟩, rules := [{ kind := .duty, who := "Board", what := "dismiss untimely Board hearing request", exc := ["Board extends time limit for good cause"], refs := [⟨UsLaw.Cfr.T42.«s405.1835», "a/3", some 3⟩, ⟨UsLaw.Cfr.T42.«s405.1835», "c/2", some 16⟩], quote := "" },
-        { kind := .power, who := "Board", what := "extend time limit upon good cause showing", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1836», "b", some 1⟩, rules := [{ kind := .power, who := "Board", what := "find good cause to extend time limit", cond := ["provider demonstrates extraordinary circumstances beyond control", "written request received within reasonable time"], refs := [⟨UsLaw.Cfr.T42.«s405.1835», "a/3", some 3⟩, ⟨UsLaw.Cfr.T42.«s405.1835», "c/2", some 16⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1836», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1836», "c/1", some 3⟩, rules := [{ kind := .prohibition, who := "Board", what := "grant extension request", cond := ["provider relies on change in law"], refs := [⟨UsLaw.Cfr.T42.«s405.1836», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1836», "c/2", some 4⟩, rules := [{ kind := .prohibition, who := "Board", what := "grant extension request", cond := ["receipt is later than 3 years"], refs := [⟨UsLaw.Cfr.T42.«s405.1836», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1836», "d", some 5⟩, rules := [{ kind := .duty, who := "Board", what := "give prompt written detailed notice", cond := ["extension request is granted or denied"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1836», "e/1", some 7⟩, rules := [{ kind := .duty, who := "Board", what := "issue dismissal decision dismissing appeal", cond := ["denies extension and lacks jurisdiction"], refs := [⟨UsLaw.Cfr.T42.«s405.1836», "d", some 5⟩, ⟨UsLaw.Cfr.T42.«s405.1840», "c", some 13⟩, ⟨UsLaw.Cfr.T42.«s405.1843», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1836», "e/2", some 8⟩, rules := [{ kind := .effect, who := "Board dismissal decision", what := "final and binding on the parties", exc := ["reversed affirmed modified or remanded"], when := "no later than 60 days", refs := [⟨UsLaw.Cfr.T42.«s405.1836», "e/1", some 7⟩, ⟨UsLaw.Cfr.T42.«s405.1875», "a/2/ii", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1836», "e/2/i", some 9⟩, rules := [{ kind := .effect, who := "Board dismissal decision", what := "inoperative during 60-day review period", refs := [⟨UsLaw.Cfr.T42.«s405.1836», "e/1", some 7⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1836», "e/2/ii", some 10⟩, rules := [{ kind := .power, who := "Board", what := "reopen and revise otherwise final dismissal decision", refs := [⟨UsLaw.Cfr.T42.«s405.1836», "e/1", some 7⟩, ⟨UsLaw.Cfr.T42.«s405.1885», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1889», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1836», "e/3", some 11⟩, rules := [{ kind := .power, who := "Administrator", what := "review decision granting extension solely during specified review", refs := [⟨UsLaw.Cfr.T42.«s405.1875», "a/2", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1836», "e/4", some 12⟩, rules := [{ kind := .effect, who := "good cause finding", what := "not subject to judicial review", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s405_1837 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1837»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1837», "a", some 0⟩, rules := [{ kind := .right, who := "provider", what := "Board hearing as part of group appeal", cond := ["satisfies hearing criteria except individual amount", "involves single common question", "aggregate amount is $50,000 or more"], refs := [⟨UsLaw.Cfr.T42.«s405.1837», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s405.1837», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s405.1837», "a/3", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1837», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "provider", what := "satisfy individual hearing requirements except amount", refs := [⟨UsLaw.Cfr.T42.«s405.1835», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s405.1835», "c", some 14⟩, ⟨UsLaw.Cfr.T42.«s405.1835», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s405.1835», "c/3", some 17⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1837», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "group appeal", what := "involve single common question of fact or law", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1837», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "group appeal", what := "aggregate amount in controversy is $50,000 or more", amt := "$50,000", refs := [⟨UsLaw.Cfr.T42.«s405.1839», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1837», "b", some 4⟩, rules := [{ kind := .duty, who := "providers under common ownership or control", what := "bring appeal as group appeal", cond := ["common question", "same calendar year", "aggregate amount is $50,000 or more"], amt := "$50,000", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1837», "ii", some 5⟩, rules := [{ kind := .permission, who := "providers under common ownership or control", what := "appeal more than one cost reporting period", amt := "$50,000", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1837», "ii/i", some 6⟩, rules := [{ kind := .procedure, who := "providers not under common ownership", what := "submit written request for group appeal hearing", refs := [⟨UsLaw.Cfr.T42.«s405.1837», "ii/c", some 8⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1837», "ii/ii", some 7⟩, rules := [{ kind := .procedure, who := "providers not under common ownership", what := "request transfer of issue to group appeal", refs := [⟨UsLaw.Cfr.T42.«s405.1835», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1837», "ii/c", some 8⟩, rules := [{ kind := .duty, who := "providers", what := "submit written group appeal request to Board", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1837», "ii/c/1", some 9⟩, rules := [{ kind := .procedure, who := "providers", what := "demonstrate request satisfies group appeal hearing requirements", refs := [⟨UsLaw.Cfr.T42.«s405.1837», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1837», "ii/c/2", some 10⟩, rules := [{ kind := .procedure, who := "providers", what := "explain dissatisfaction with determination under appeal", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1837», "ii/c/3", some 11⟩, rules := [{ kind := .procedure, who := "providers", what := "submit determinations documentary evidence and description of question", refs := [⟨UsLaw.Cfr.T42.«s405.1837», "ii/c/1", some 9⟩, ⟨UsLaw.Cfr.T42.«s405.1837», "ii/c/2", some 10⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1837», "ii/c/4", some 12⟩, rules := [{ kind := .procedure, who := "providers", what := "include statement requesting jurisdictional findings or requesting deferral", refs := [⟨UsLaw.Cfr.T42.«s405.1837», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s405.1840», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1837», "ii/d/1", some 14⟩, rules := [{ kind := .duty, who := "Board", what := "take necessary ministerial steps upon receipt", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1837», "ii/d/2", some 15⟩, rules := [{ kind := .permission, who := "provider", what := "file group appeal before fully formed", amt := "$50,000", refs := [⟨UsLaw.Cfr.T42.«s405.1837», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s405.1837», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s405.1837», "a/3", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1837», "ii/d/3", some 16⟩, rules := [{ kind := .duty, who := "Board", what := "make separate jurisdictional findings for added periods", refs := [⟨UsLaw.Cfr.T42.«s405.1837», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s405.1839», "b", some 3⟩, ⟨UsLaw.Cfr.T42.«s405.1840», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1837», "ii/d/4", some 17⟩, rules := [{ kind := .permission, who := "provider", what := "submit request to join group appeal", when := "before Board issues specified decisions", refs := [⟨UsLaw.Cfr.T42.«s405.1875», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s405.1811», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1835», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1835», "a/3", some 3⟩, ⟨UsLaw.Cfr.T42.«s405.1835», "c/2", some 16⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s405_1839 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1839»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1839», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "single provider", what := "demonstrate reimbursement increase meets controversy amount requirement", amt := "$1,000 to $10,000", refs := [⟨UsLaw.Cfr.T42.«s405.1811», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s405.1811», "c/3", some 14⟩, ⟨UsLaw.Cfr.T42.«s405.1835», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s405.1835», "c/3", some 17⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1839», "a/2", some 2⟩, rules := [{ kind := .permission, who := "single provider", what := "aggregate claims from same cost reporting period", quote := "" },
-        { kind := .prohibition, who := "single provider", what := "aggregate claims from multiple cost reporting periods", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1839», "b/1", some 4⟩, rules := [{ kind := .procedure, who := "group", what := "demonstrate aggregate reimbursement increase of at least $50,000", amt := "$50,000", refs := [⟨UsLaw.Cfr.T42.«s405.1837», "a/3", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1839», "b/2/i", some 6⟩, rules := [{ kind := .prohibition, who := "group members", what := "aggregate claims involving different issues", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1839», "b/2/i/A", some 7⟩, rules := [{ kind := .procedure, who := "group appeal", what := "involve single question common to each provider", refs := [⟨UsLaw.Cfr.T42.«s405.1837», "a/2", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1839», "b/2/i/B", some 8⟩, rules := [{ kind := .effect, who := "single common issue", what := "may exist over different cost reporting periods", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1839», "b/2/ii", some 9⟩, rules := [{ kind := .permission, who := "provider", what := "appeal multiple cost reporting periods in group", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1839», "c/1", some 11⟩, rules := [{ kind := .procedure, who := "provider", what := "increase program reimbursement by at least threshold", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1839», "c/2", some 12⟩, rules := [{ kind := .effect, who := "amount in controversy requirement", what := "not satisfied if favorable appeal decreases reimbursement", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1839», "c/3", some 13⟩, rules := [{ kind := .effect, who := "effects on periods not at issue", what := "have no bearing on amount in controversy", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1839», "c/4", some 14⟩, rules := [{ kind := .effect, who := "contractor appeal", what := "transferred to Board if controversy is $10,000+", amt := "$10,000", refs := [⟨UsLaw.Cfr.T42.«s405.1811», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1839», "c/5", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1839», "c/5/A", some 16⟩, rules := [{ kind := .effect, who := "Board", what := "retains jurisdiction when controversy decreases from settlement", refs := [⟨UsLaw.Cfr.T42.«s405.1839», "c/5", some 15⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1839», "c/5/B", some 17⟩, rules := [{ kind := .effect, who := "Board", what := "does not retain jurisdiction after accurate assessment", refs := [⟨UsLaw.Cfr.T42.«s405.1839», "c/5", some 15⟩], quote := "" }] }],
-    worded := [some 1, some 2, some 4, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s405_1840 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1840»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1840», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Board", what := "determine whether it has jurisdiction to grant hearing", refs := [⟨UsLaw.Cfr.T42.«s405.1835», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1837», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1840», "b", some 10⟩], quote := "the Board must determine in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1840», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Board", what := "make preliminary determination of jurisdiction scope", when := "before conducting specified proceedings", refs := [⟨UsLaw.Cfr.T42.«s405.1840», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T42.«s405.1840», "a/2/ii", some 4⟩, ⟨UsLaw.Cfr.T42.«s405.1840», "a/2/iii", some 5⟩, ⟨UsLaw.Cfr.T42.«s405.1840», "a/2/iv", some 6⟩], quote := "must make a preliminary determination" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1840», "a/2/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1840», "a/2/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1840», "a/2/iii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1840», "a/2/iv", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1840», "a/3", some 7⟩, rules := [{ kind := .permission, who := "Board", what := "revise preliminary determination of jurisdiction", when := "at any subsequent stage of proceedings", quote := "may revise a preliminary determination" },
-        { kind := .duty, who := "Board", what := "promptly notify parties of revised determination", quote := "must promptly notify the parties" },
-        { kind := .duty, who := "Board", what := "include jurisdictional finding for each specific matter", scope := "EJR and hearing decisions", refs := [⟨UsLaw.Cfr.T42.«s405.1840», "c/1", some 14⟩, ⟨UsLaw.Cfr.T42.«s405.1842», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1871», "", none⟩], quote := "must include a jurisdictional finding" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1840», "a/4", some 8⟩, rules := [{ kind := .duty, who := "Board", what := "issue dismissal decision under paragraph (c)(2)", cond := ["Board finally determines it lacks jurisdiction"], refs := [⟨UsLaw.Cfr.T42.«s405.1840», "c/2", some 15⟩], quote := "must issue a dismissal decision under" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1840», "a/5", some 9⟩, rules := [{ kind := .effect, who := "final jurisdictional findings and dismissal decisions", what := "subject to Administrator and judicial review", refs := [⟨UsLaw.Cfr.T42.«s405.1840», "c/1", some 14⟩, ⟨UsLaw.Cfr.T42.«s405.1840», "c/2", some 15⟩, ⟨UsLaw.Cfr.T42.«s405.1840», "d", some 17⟩], quote := "are subject to Administrator and judicial" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1840», "b", some 10⟩, rules := [{ kind := .duty, who := "Board", what := "determine jurisdiction separately for each specific matter", exc := ["amount in controversy requirement"], refs := [⟨UsLaw.Cfr.T42.«s405.1835», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1837», "", none⟩], quote := "must be determined separately for each" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1840», "b/1", some 11⟩, rules := [{ kind := .effect, who := "finding that items or services are excluded", what := "excluded from jurisdiction of the Board", quote := "removed from jurisdiction of the Board" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1840», "b/2", some 12⟩, rules := [{ kind := .effect, who := "certain matters affecting hospital prospective payments", what := "excluded from jurisdiction of the Board", refs := [⟨UsLaw.Cfr.T42.«s405.1804», "", none⟩], quote := "removed from jurisdiction of the Board" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1840», "c/1", some 14⟩, rules := [{ kind := .duty, who := "Board", what := "make separate jurisdiction determination for each matter", when := "issuing EJR decision or hearing decision", refs := [⟨UsLaw.Cfr.T42.«s405.1842», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1871», "", none⟩], quote := "must make a separate determination" },
-        { kind := .duty, who := "Board", what := "include findings of fact and conclusions of law", scope := "decision by the Board", quote := "must include specific findings of fact" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1840», "c/2", some 15⟩, rules := [{ kind := .duty, who := "Board", what := "issue dismissal decision dismissing the appeal", cond := ["Board determines it lacks jurisdiction over all matters"], exc := ["§§ 405.1836(e)(1), 405.1842(f)(2)(i)"], refs := [⟨UsLaw.Cfr.T42.«s405.1836», "e/1", some 7⟩, ⟨UsLaw.Cfr.T42.«s405.1842», "f/2/i", some 30⟩], quote := "it must issue a dismissal decision" },
-        { kind := .duty, who := "Board", what := "send copy of dismissal decision promptly to parties", refs := [⟨UsLaw.Cfr.T42.«s405.1843», "", none⟩], quote := "copy of the Board's decision must" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1840», "c/3", some 16⟩, rules := [{ kind := .effect, who := "dismissal decision", what := "final and binding on the parties", exc := ["reversed affirmed modified remanded by Administrator within 60 days"], refs := [⟨UsLaw.Cfr.T42.«s405.1875», "a/2/ii", some 4⟩], quote := "is final and binding on the" },
-        { kind := .effect, who := "dismissal decision", what := "inoperative during 60-day period or if Administrator acts", quote := "is inoperative during the 60-day period" },
-        { kind := .permission, who := "Board", what := "reopen and revise final dismissal decision", refs := [⟨UsLaw.Cfr.T42.«s405.1885», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1889», "", none⟩], quote := "may be reopened and revised by" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1840», "d", some 17⟩, rules := [{ kind := .prohibition, who := "Board", what := "subject jurisdictional finding to review", exc := ["course of Administrator or judicial review"], refs := [⟨UsLaw.Cfr.T42.«s405.1875», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s405.1877», "a", some 0⟩], quote := "not subject to further administrative and" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s405_1842 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1842»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1842», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "this section", what := "implement right of provider to seek EJR", refs := [⟨UsLaw.Cfr.T42.«s405.1840», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1867», "", none⟩], quote := "implements provisions in section 1878(f)(1)" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1842», "a/2", some 2⟩, rules := [{ kind := .permission, who := "provider", what := "request decision that provider may seek EJR", quote := "may request a Board decision that" },
-        { kind := .permission, who := "Board", what := "consider issuing EJR decision on own motion", quote := "may consider issuing a decision on" },
-        { kind := .duty, who := "Board", what := "include jurisdictional finding and authority determination", scope := "each EJR decision", quote := "must include a specific jurisdictional finding" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1842», "a/3", some 3⟩, rules := [{ kind := .power, who := "Administrator", what := "review Board jurisdictional finding", quote := "may review the Board's jurisdictional finding" },
-        { kind := .prohibition, who := "Administrator", what := "review Board authority determination", quote := "but not the Board's authority determination" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1842», "a/4", some 4⟩, rules := [{ kind := .right, who := "provider", what := "seek EJR of legal question", cond := ["final decision finds jurisdiction and no authority", "or 30 days elapse without authority determination"], refs := [⟨UsLaw.Cfr.T42.«s405.1842», "a/4/i", some 5⟩, ⟨UsLaw.Cfr.T42.«s405.1842», "a/4/ii", some 6⟩], quote := "right to seek EJR of the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1842», "a/4/i", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1842», "a/4/ii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1842», "b", some 7⟩, rules := [{ kind := .duty, who := "Board", what := "find jurisdiction before determining authority", quote := "must find that the Board has" },
-        { kind := .permission, who := "provider or group", what := "request Board to grant EJR", quote := "may request the Board to grant" },
-        { kind := .permission, who := "Board", what := "consider on own motion whether to grant EJR", quote := "on its own motion may consider" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1842», "c/1", some 9⟩, rules := [{ kind := .permission, who := "Board", what := "consider whether it lacks authority to decide question", cond := ["Board finds jurisdiction on specific matter"], refs := [⟨UsLaw.Cfr.T42.«s405.1840», "a", some 0⟩], quote := "may then consider on its own" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1842», "c/2", some 10⟩, rules := [{ kind := .duty, who := "Board", what := "initiate own motion consideration by written notice", refs := [⟨UsLaw.Cfr.T42.«s405.1843», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1842», "c/2/i", some 11⟩, ⟨UsLaw.Cfr.T42.«s405.1842», "c/2/ii", some 12⟩], quote := "must initiate its own motion consideration" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1842», "c/2/i", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1842», "c/2/ii", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1842», "c/3", some 13⟩, rules := [{ kind := .duty, who := "Board", what := "determine if information is sufficient for EJR decision", when := "after considering written responses from parties", quote := "must determine whether it has sufficient" },
-        { kind := .permission, who := "Board", what := "request additional information from party", quote := "may request additional information regarding its" },
-        { kind := .duty, who := "Board", what := "give party reasonable opportunity to comment", quote := "must give any other party a" },
-        { kind := .duty, who := "Board", what := "issue EJR decision under paragraph (f)", when := "after determining no further information needed", refs := [⟨UsLaw.Cfr.T42.«s405.1842», "f", some 25⟩], quote := "it must issue an EJR decision" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1842», "d", some 14⟩, rules := [{ kind := .permission, who := "provider", what := "request determination that Board lacks legal authority", refs := [⟨UsLaw.Cfr.T42.«s405.1843», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1842», "d/1", some 15⟩, ⟨UsLaw.Cfr.T42.«s405.1842», "d/2", some 16⟩], quote := "may request a determination by the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1842», "d/1", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1842», "d/2", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1842», "e/1", some 18⟩, rules := [{ kind := .duty, who := "Board", what := "consider whether it lacks authority", cond := ["Board finds jurisdiction over matter"], refs := [⟨UsLaw.Cfr.T42.«s405.1840», "a", some 0⟩], quote := "(and only then) it must consider" },
-        { kind := .duty, who := "Board", what := "determine authority by issuing EJR decision", when := "within 30 days after complete request", refs := [⟨UsLaw.Cfr.T42.«s405.1842», "d/1", some 15⟩, ⟨UsLaw.Cfr.T42.«s405.1842», "e/2", some 19⟩], quote := "required to make a determination of" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1842», "e/2", some 19⟩, rules := [{ kind := .definition, who := "complete provider request", what := "request and all necessary information and documents", refs := [⟨UsLaw.Cfr.T42.«s405.1842», "e/2/i", some 20⟩, ⟨UsLaw.Cfr.T42.«s405.1842», "e/2/ii", some 21⟩], quote := "A complete provider request for EJR" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1842», "e/2/i", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1842», "e/2/ii", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1842», "e/3", some 22⟩, rules := [{ kind := .duty, who := "Board", what := "review provider request and responses from parties", refs := [⟨UsLaw.Cfr.T42.«s405.1843», "", none⟩], quote := "must review the request, along with" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1842», "e/3/i", some 23⟩, rules := [{ kind := .duty, who := "Board", what := "issue EJR decision within 30 days of complete request", amt := "30 days", refs := [⟨UsLaw.Cfr.T42.«s405.1842», "f", some 25⟩], quote := "issue an EJR decision in accordance" },
-        { kind := .right, who := "provider", what := "file federal complaint for EJR", cond := ["Board fails to decide within 30 days"], amt := "30 days", quote := "right to file a complaint in" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1842», "e/3/ii", some 24⟩, rules := [{ kind := .duty, who := "Board", what := "issue notice describing missing info within 30 days", cond := ["request is incomplete"], amt := "30 days", quote := "issue no later than 30 days" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1842», "f", some 25⟩, rules := [{ kind := .duty, who := "Board", what := "issue EJR decision", refs := [⟨UsLaw.Cfr.T42.«s405.1842», "c", some 8⟩, ⟨UsLaw.Cfr.T42.«s405.1842», "e/3/i", some 23⟩], quote := "required to issue an EJR decision" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1842», "f/1", some 26⟩, rules := [{ kind := .duty, who := "Board", what := "grant EJR for legal question", cond := ["Board has jurisdiction and lacks authority"], refs := [⟨UsLaw.Cfr.T42.«s405.1842», "f/1/i", some 27⟩, ⟨UsLaw.Cfr.T42.«s405.1842», "f/1/ii", some 28⟩], quote := "decision must grant EJR for a" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1842», "f/1/i", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1842», "f/1/ii", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1842», "f/2", some 29⟩, rules := [{ kind := .duty, who := "Board", what := "deny EJR for legal question", cond := ["no jurisdiction, has authority, or insufficient info"], refs := [⟨UsLaw.Cfr.T42.«s405.1842», "f/2/i", some 30⟩, ⟨UsLaw.Cfr.T42.«s405.1842», "f/2/ii", some 31⟩, ⟨UsLaw.Cfr.T42.«s405.1842», "f/2/iii", some 32⟩], quote := "decision must deny EJR for a" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1842», "f/2/i", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1842», "f/2/ii", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1842», "f/2/iii", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1842», "f/3", some 33⟩, rules := [{ kind := .duty, who := "Board", what := "send copy of decision promptly", refs := [⟨UsLaw.Cfr.T42.«s405.1843», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1842», "f/3/i", some 34⟩, ⟨UsLaw.Cfr.T42.«s405.1842», "f/3/ii", some 35⟩], quote := "copy of the Board's decision must" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1842», "f/3/i", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1842», "f/3/ii", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1842», "g", some 36⟩, rules := [{ kind := .power, who := "Administrator", what := "review jurisdictional component of Board EJR decision", refs := [⟨UsLaw.Cfr.T42.«s405.1875», "a/2/iii", some 5⟩], quote := "Administrator may review, on his or" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1842», "ii", some 37⟩, rules := [{ kind := .prohibition, who := "Administrator", what := "review Board determination of legal authority", quote := "Administrator may not review the Board's" },
-        { kind := .effect, who := "Board EJR decision", what := "final and binding unless Administrator acts within 60 days", amt := "60 days", refs := [⟨UsLaw.Cfr.T42.«s405.1875», "a/2/iii", some 5⟩], quote := "becomes final and binding on the" },
-        { kind := .effect, who := "Board EJR decision", what := "inoperative during 60-day review period or if modified", amt := "60 days", quote := "decision is inoperative during the 60-day" },
-        { kind := .permission, who := "Board", what := "reopen and revise final decision", refs := [⟨UsLaw.Cfr.T42.«s405.1885», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1889», "", none⟩], quote := "may be reopened and revised in" },
-        { kind := .right, who := "provider", what := "file federal complaint for EJR", cond := ["Board grants EJR"], quote := "provider may file a complaint in" },
-        { kind := .effect, who := "Board decision granting EJR", what := "nonfinal if Administrator finds no jurisdiction within 60 days", amt := "60 days", refs := [⟨UsLaw.Cfr.T42.«s405.1877», "a/3", some 3⟩], quote := "the Board's decision is nonfinal" },
-        { kind := .prohibition, who := "provider", what := "obtain EJR if Board finds authority to decide", quote := "provider has no right to obtain" },
-        { kind := .right, who := "provider", what := "obtain EJR after jurisdiction denial", cond := ["Administrator reverses jurisdiction or court reverses and Administrator remands"], refs := [⟨UsLaw.Cfr.T42.«s405.1842», "ii/i", some 38⟩, ⟨UsLaw.Cfr.T42.«s405.1842», "ii/ii", some 39⟩], quote := "right to obtain EJR unless" },
-        { kind := .duty, who := "Board", what := "issue EJR decision within 30 days of complete request", amt := "30 days", refs := [⟨UsLaw.Cfr.T42.«s405.1842», "e/3/i", some 23⟩], quote := "Board must issue an EJR decision" },
-        { kind := .right, who := "provider", what := "seek EJR if Board misses 30-day deadline", amt := "30 days", quote := "provider(s) has a right to" },
-        { kind := .prohibition, who := "Board", what := "conduct further proceedings on legal question", cond := ["final decision grants EJR"], quote := "Board may not conduct any further" },
-        { kind := .duty, who := "Board", what := "dismiss matter or entire appeal", cond := ["final decision grants EJR"], quote := "Board must dismiss— (i) The specific" },
-        { kind := .duty, who := "Board", what := "conduct further proceedings on question and issue decision", cond := ["final decision denies EJR because Board has authority"], exc := ["provider files lawsuit on question"], quote := "Board must conduct further proceedings on" },
-        { kind := .duty, who := "Board or Administrator", what := "dismiss matter or appeal entirely", cond := ["final decision denies EJR for lack of jurisdiction"], refs := [⟨UsLaw.Cfr.T42.«s405.1840», "d", some 17⟩, ⟨UsLaw.Cfr.T42.«s405.1877», "a", some 0⟩], quote := "must, as applicable, dismiss the specific" },
-        { kind := .duty, who := "Office of the Attorney Advisor", what := "promptly notify Board and provide copy of complaint", when := "provider files lawsuit seeking judicial review", quote := "Office of the Attorney Advisor must" },
-        { kind := .duty, who := "Board", what := "carry out dismissal or proceedings", cond := ["lawsuit filed after final EJR decision"], quote := "Board must carry out the applicable" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1842», "ii/i", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1842», "ii/ii", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1842», "ii/iii", some 40⟩, rules := [{ kind := .prohibition, who := "Board", what := "conduct further proceedings on question or matter", cond := ["lawsuit filed before final EJR decision"], when := "until lawsuit is resolved", quote := "Board may not conduct any further" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40] }
-
-noncomputable def c_s405_1843 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1843»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1843», "a/1", some 1⟩, rules := [{ kind := .definition, who := "parties to Board appeal", what := "provider, contractor, and applicable related organization", refs := [⟨UsLaw.Cfr.T42.«s405.1835», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1837», "", none⟩, ⟨UsLaw.Cfr.T42.«s413.17», "", none⟩], quote := "parties to all proceedings in the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1843», "a/2", some 2⟩, rules := [{ kind := .duty, who := "parties to Board appeal", what := "familiarize themselves with appeal instructions and filing requirements", quote := "are to familiarize themselves with the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1843», "b", some 3⟩, rules := [{ kind := .prohibition, who := "Secretary and CMS", what := "be made party to Board appeal", quote := "Neither the Secretary nor CMS may" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1843», "b/1", some 4⟩, rules := [{ kind := .power, who := "Board", what := "call HHS or CMS employee or officer as witness", quote := "Board may call as a witness" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1843», "b/2", some 5⟩, rules := [{ kind := .effect, who := "45 CFR Part 2", what := "applies to whether HHS or CMS employee appears", quote := "regulations at 45 CFR Part 2" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1843», "c", some 6⟩, rules := [{ kind := .permission, who := "contractor", what := "designate Secretary or CMS representative to represent contractor", quote := "contractor may designate a representative from" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1843», "d", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1843», "d/1", some 8⟩, rules := [{ kind := .permission, who := "CMS", what := "file amicus curiae briefing papers with Board", refs := [⟨UsLaw.Cfr.T42.«s405.1863», "", none⟩], quote := "May file amicus curiae (friend of" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1843», "d/2", some 9⟩, rules := [{ kind := .duty, who := "CMS", what := "promptly send copies of filed documents to parties", quote := "Must promptly send copies of any" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1843», "e", some 10⟩, rules := [{ kind := .right, who := "nonparty other than CMS", what := "seek leave from Board to file amicus brief", quote := "nonparty other than CMS may seek" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1843», "f", some 11⟩, rules := [{ kind := .power, who := "Board", what := "exclude amicus curiae briefing paper from record", quote := "Board may exclude from the record" },
-        { kind := .duty, who := "Board", what := "state reasons in writing when excluding CMS amicus paper", quote := "states for the record its reason(s)" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s405_1845 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1845»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1845», "a", some 0⟩, rules := [{ kind := .establishment, who := "Board", what := "consist of five members appointed by Secretary", quote := "consists of five members appointed by" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1845», "a/1", some 1⟩, rules := [{ kind := .duty, who := "All members", what := "be knowledgeable in payment under Medicare Part A", refs := [⟨UsLaw.Cfr.T42.«s405.1845», "a", some 0⟩], quote := "All members must be knowledgeable in" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1845», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Board", what := "have at least one certified public accountant", refs := [⟨UsLaw.Cfr.T42.«s405.1845», "a", some 0⟩], quote := "least one member must be a" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1845», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Board", what := "have at least two members representative of providers", refs := [⟨UsLaw.Cfr.T42.«s405.1845», "a", some 0⟩], quote := "least two Board members must be" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1845», "b", some 4⟩, rules := [{ kind := .effect, who := "Board members", what := "have 3-year term of office", exc := ["designated shorter by Secretary for staggered terms"], quote := "term of office for Board members" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1845», "b/1", some 5⟩, rules := [{ kind := .prohibition, who := "member", what := "serve more than three consecutive terms", refs := [⟨UsLaw.Cfr.T42.«s405.1845», "b", some 4⟩], quote := "No member may serve more than" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1845», "b/2", some 6⟩, rules := [{ kind := .power, who := "Secretary", what := "terminate Board member's term for good cause", refs := [⟨UsLaw.Cfr.T42.«s405.1845», "b", some 4⟩], quote := "authority to terminate a Board member's" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1845», "c", some 7⟩, rules := [{ kind := .power, who := "Secretary", what := "designate one Board member as Chairperson", refs := [⟨UsLaw.Cfr.T42.«s405.1845», "a", some 0⟩], quote := "designates one member of the Board" },
-        { kind := .duty, who := "Chairperson", what := "coordinate and direct Board administrative activities and proceedings", refs := [⟨UsLaw.Cfr.T42.«s405.1845», "c", some 7⟩], quote := "coordinates and directs the administrative activities" },
-        { kind := .duty, who := "CMS", what := "provide administrative support for the Board", refs := [⟨UsLaw.Cfr.T42.«s405.1845», "c", some 7⟩], quote := "CMS provides administrative support for the" },
-        { kind := .effect, who := "Board", what := "solely responsible for content of its decisions", refs := [⟨UsLaw.Cfr.T42.«s405.1845», "c", some 7⟩], quote := "solely responsible for the content of" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1845», "d/1", some 9⟩, rules := [{ kind := .duty, who := "Board", what := "have quorum to issue specified final decisions", refs := [⟨UsLaw.Cfr.T42.«s405.1875», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T42.«s405.1875», "a/2/iii", some 5⟩, ⟨UsLaw.Cfr.T42.«s405.1875», "a/2/iv", some 6⟩], quote := "Board must have a quorum in" },
-        { kind := .exemption, who := "Board", what := "act without quorum for other Board actions", refs := [⟨UsLaw.Cfr.T42.«s405.1845», "d/1", some 9⟩], quote := "quorum is not required for other" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1845», "d/2", some 10⟩, rules := [{ kind := .definition, who := "quorum", what := "three members including at least one representative of providers", refs := [⟨UsLaw.Cfr.T42.«s405.1845», "d/1", some 9⟩], quote := "Three Board members, at least one" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1845», "d/3", some 11⟩, rules := [{ kind := .effect, who := "opinion of the majority", what := "constitute Board decision for specified final decisions", refs := [⟨UsLaw.Cfr.T42.«s405.1875», "a/2", some 2⟩], quote := "constitutes the Board's decision" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1845», "e", some 12⟩, rules := [{ kind := .power, who := "Board", what := "conduct hearing and issue hearing decision", cond := ["finds jurisdiction", "determines legal authority to fully resolve"], refs := [⟨UsLaw.Cfr.T42.«s405.1840», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1867», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1871», "", none⟩], quote := "may conduct a hearing and issue" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1845», "f/1", some 14⟩, rules := [{ kind := .exemption, who := "Board", what := "hold oral hearing without quorum", refs := [⟨UsLaw.Cfr.T42.«s405.1845», "d", some 8⟩, ⟨UsLaw.Cfr.T42.«s405.1851», "", none⟩], quote := "does not need a quorum in" },
-        { kind := .power, who := "Chairperson", what := "designate one or more members to conduct hearing", refs := [⟨UsLaw.Cfr.T42.«s405.1845», "c", some 7⟩], quote := "may designate one or more Board" },
-        { kind := .permission, who := "Board", what := "hold more than one oral hearing at time", refs := [⟨UsLaw.Cfr.T42.«s405.1845», "f/1", some 14⟩], quote := "may hold more than one oral" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1845», "f/2", some 15⟩, rules := [{ kind := .permission, who := "provider and related organizations", what := "waive oral hearing and stipulate written record decision", cond := ["contractor agrees", "Board approves"], refs := [⟨UsLaw.Cfr.T42.«s405.1843», "a", some 0⟩], quote := "may waive any right to an" },
-        { kind := .definition, who := "on-the-written-record hearing", what := "all evidence and written argument submitted and included", refs := [⟨UsLaw.Cfr.T42.«s405.1865», "", none⟩], quote := "An on-the-written-record hearing consists of" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1845», "g", some 16⟩, rules := [{ kind := .duty, who := "Board", what := "base hearing decision on transcript, evidence, written argument", refs := [⟨UsLaw.Cfr.T42.«s405.1855», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1865», "", none⟩], quote := "Board's hearing decision must be based" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1845», "h/1", some 18⟩, rules := [{ kind := .effect, who := "Board remand order", what := "reviewed solely during Administrator or judicial review", exc := ["provided in paragraph (h)(3)"], refs := [⟨UsLaw.Cfr.T42.«s405.1845», "h/3", some 23⟩, ⟨UsLaw.Cfr.T42.«s405.1875», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s405.1877», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s405.1877», "c/3", some 13⟩], quote := "may be reviewed solely during the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1845», "h/2", some 19⟩, rules := [{ kind := .power, who := "Board", what := "order remand requiring specific actions of a party", refs := [⟨UsLaw.Cfr.T42.«s405.1845», "h/2/i", some 20⟩, ⟨UsLaw.Cfr.T42.«s405.1845», "h/2/ii", some 21⟩, ⟨UsLaw.Cfr.T42.«s405.1845», "h/2/iii", some 22⟩], quote := "may order a remand requiring specific" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1845», "h/2/i", some 20⟩, rules := [{ kind := .duty, who := "Board", what := "specify actions and explain basis for remand", refs := [⟨UsLaw.Cfr.T42.«s405.1845», "h/2", some 19⟩], quote := "Specify any actions required of the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1845», "h/2/ii", some 21⟩, rules := [{ kind := .duty, who := "Board", what := "issue remand order in writing", refs := [⟨UsLaw.Cfr.T42.«s405.1845», "h/2", some 19⟩], quote := "Issue the remand order in writing" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1845», "h/2/iii", some 22⟩, rules := [{ kind := .duty, who := "Board", what := "send remand order promptly to parties and nonparties", refs := [⟨UsLaw.Cfr.T42.«s405.1845», "h/2", some 19⟩], quote := "Send the remand order promptly to" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1845», "h/3", some 23⟩, rules := [{ kind := .prohibition, who := "Administrator", what := "conduct immediate review of Board remand order", exc := ["Administrator determines order might evade review"], refs := [⟨UsLaw.Cfr.T42.«s405.1875», "a/2/iv", some 6⟩], quote := "not subject to immediate Administrator review" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 18, some 19, some 20, some 21, some 22, some 23] }
-
-noncomputable def c_s405_1847 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1847»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1847», "", none⟩, rules := [{ kind := .prohibition, who := "Board member", what := "join hearing conduct if prejudiced, partial, or interested", quote := "No Board member shall join in" },
-        { kind := .procedure, who := "objecting party", what := "present written objection to Board member at earliest opportunity", quote := "Notice of any objection which a" },
-        { kind := .duty, who := "Board member", what := "consider objection and proceed or withdraw in discretion", refs := [⟨UsLaw.Cfr.T42.«s405.1847», "", none⟩], quote := "consider the objection and shall, in" },
-        { kind := .right, who := "objecting party", what := "petition Board and obtain ruling before hearing proceeds", cond := ["Board member does not withdraw"], refs := [⟨UsLaw.Cfr.T42.«s405.1847», "", none⟩], quote := "may petition the Board, presenting its" }] }],
-    worded := [none] }
-
-noncomputable def c_s405_1849 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1849»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1849», "", none⟩, rules := [{ kind := .duty, who := "Board", what := "fix hearing time and place and send notice", when := "not less than 30 days prior", quote := "fix the time and place for" },
-        { kind := .power, who := "Board", what := "reschedule, adjourn, postpone, or reopen hearing with notice", cond := ["on own motion or good cause shown"], quote := "reschedule, adjourn, postpone, or reopen" }] }],
-    worded := [none] }
-
-noncomputable def c_s405_1851 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1851»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1851», "", none⟩, rules := [{ kind := .right, who := "parties, CMS representatives, and designated persons", what := "attend Board hearing", quote := "open to the parties, to representatives" },
-        { kind := .duty, who := "Board", what := "inquire fully and receive relevant and material evidence", quote := "inquire fully into all of the" },
-        { kind := .power, who := "Board", what := "reconvene hearing for unpresented relevant and material evidence", when := "prior to issuing notice of decision", quote := "reconvene the hearing for the receipt" },
-        { kind := .effect, who := "presentation order and hearing conduct", what := "be at discretion of Board", quote := "conduct of the hearing shall be" }] }],
-    worded := [none] }
-
-noncomputable def c_s405_1853 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1853»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1853», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1853», "a/1", some 1⟩, rules := [{ kind := .duty, who := "contractor", what := "promptly review hearing request materials and determination information", when := "upon notification of hearing request", refs := [⟨UsLaw.Cfr.T42.«s405.1853», "a", some 0⟩], quote := "Promptly review both the materials submitted" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1853», "a/2", some 2⟩, rules := [{ kind := .duty, who := "contractor", what := "expeditiously attempt to resolve issues and submit stipulations", when := "upon notification of hearing request", refs := [⟨UsLaw.Cfr.T42.«s405.1853», "a", some 0⟩], quote := "Expeditiously attempt to join with the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1853», "a/3", some 3⟩, rules := [{ kind := .duty, who := "contractor", what := "ensure evidence considered in determination is in record", when := "upon notification of hearing request", refs := [⟨UsLaw.Cfr.T42.«s405.1853», "a", some 0⟩], quote := "Ensure that the evidence it considered" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1853», "b/1", some 5⟩, rules := [{ kind := .duty, who := "parties", what := "file position papers to narrow issues further", when := "after preliminary narrowing of issues", quote := "parties must file position papers in" },
-        { kind := .power, who := "Board", what := "establish deadlines for submitting position papers", quote := "Board establishes the deadlines as to" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1853», "b/2", some 6⟩, rules := [{ kind := .power, who := "Board", what := "extend deadline for submitting position paper", refs := [⟨UsLaw.Cfr.T42.«s405.1853», "b/1", some 5⟩], quote := "discretion to extend the deadline for" },
-        { kind := .duty, who := "position paper", what := "set forth relevant facts, arguments on jurisdiction and merits", refs := [⟨UsLaw.Cfr.T42.«s405.1840», "", none⟩], quote := "Each position paper must set forth" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1853», "b/3", some 7⟩, rules := [{ kind := .duty, who := "party", what := "accompany position paper with jurisdiction exhibits", exc := ["Board order or instruction provides contrary"], refs := [⟨UsLaw.Cfr.T42.«s405.1853», "b/1", some 5⟩], quote := "supporting exhibits regarding Board jurisdiction must" },
-        { kind := .permission, who := "party", what := "submit merits exhibits within timeframe decided by Board", refs := [⟨UsLaw.Cfr.T42.«s405.1853», "b/1", some 5⟩], quote := "Exhibits regarding the merits of the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1853», "c/1", some 9⟩, rules := [{ kind := .permission, who := "Board members", what := "conduct initial status conference in person or telephone", when := "upon review of position papers", refs := [⟨UsLaw.Cfr.T42.«s405.1853», "b/1", some 5⟩], quote := "conduct an initial status conference" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1853», "c/2", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1853», "c/2/i", some 11⟩, rules := [{ kind := .power, who := "Board", what := "discuss simplification of issues at status conference", quote := "Simplification of the issues." }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1853», "c/2/ii", some 12⟩, rules := [{ kind := .power, who := "Board", what := "discuss amendments to pleadings at status conference", quote := "The necessity or desirability of amendments to" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1853», "c/2/iii", some 13⟩, rules := [{ kind := .power, who := "Board", what := "discuss stipulations and admissions at status conference", quote := "Stipulations and admissions of fact or as" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1853», "c/2/iv", some 14⟩, rules := [{ kind := .power, who := "Board", what := "discuss submission of case on stipulated record at conference", quote := "Whether the parties can agree to submission" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1853», "c/2/v", some 15⟩, rules := [{ kind := .power, who := "Board", what := "discuss waiver of oral appearance at status conference", quote := "Whether a party may waive appearance at" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1853», "c/2/vi", some 16⟩, rules := [{ kind := .power, who := "Board", what := "discuss limitation of witness numbers at status conference", quote := "Limitation of the number of witnesses." }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1853», "c/2/vii", some 17⟩, rules := [{ kind := .power, who := "Board", what := "discuss scheduling witness lists and exhibit exchange at conference", quote := "Scheduling dates for the exchange of witness" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1853», "c/2/viii", some 18⟩, rules := [{ kind := .power, who := "Board", what := "discuss discovery at status conference", quote := "Discovery as permitted under this section." }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1853», "c/2/ix", some 19⟩, rules := [{ kind := .power, who := "Board", what := "discuss time and place for hearing at status conference", quote := "The time and place for the hearing." }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1853», "c/2/x", some 20⟩, rules := [{ kind := .power, who := "Board", what := "discuss potential settlement of issues at status conference", quote := "Potential settlement of some or all of" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1853», "c/2/xi", some 21⟩, rules := [{ kind := .power, who := "Board", what := "issue orders at conference to narrow issues and expedite", refs := [⟨UsLaw.Cfr.T42.«s405.1853», "c/1", some 9⟩], quote := "issue any orders at the conference" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1853», "c/3", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1853», "c/3/i", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1853», "c/3/ii", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1853», "d", some 25⟩, rules := [{ kind := .power, who := "Board", what := "conduct further status conferences", cond := ["requested by party or on own motion"], quote := "conduct further status conferences where it" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1853», "e", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1853», "ii", some 27⟩, rules := [{ kind := .power, who := "Board", what := "permit discovery of relevant, unprivileged, reasonable matter", refs := [⟨UsLaw.Cfr.T42.«s405.1853», "e", some 26⟩], quote := "permit discovery of a matter that" },
-        { kind := .duty, who := "party", what := "comply with discovery requirements and limitations", refs := [⟨UsLaw.Cfr.T42.«s405.1853», "e", some 26⟩], quote := "must comply with all requirements and" },
-        { kind := .other, who := "Federal Rules", what := "serve as guidance for permitted discovery", refs := [⟨UsLaw.Cfr.T42.«s405.1853», "e", some 26⟩], quote := "Federal Rules of Evidence serve as" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1853», "ii/i", some 28⟩, rules := [{ kind := .right, who := "party", what := "request reasonable document production from party or nonparty", exc := ["requested of CMS, Secretary, or Federal agency"], refs := [⟨UsLaw.Cfr.T42.«s405.1853», "ii", some 27⟩], quote := "request of another party, or of" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1853», "ii/ii", some 29⟩, rules := [{ kind := .right, who := "party", what := "request another party respond to reasonable interrogatories", refs := [⟨UsLaw.Cfr.T42.«s405.1853», "ii", some 27⟩], quote := "request another party to respond to" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1853», "ii/iii/A", some 31⟩, rules := [{ kind := .prohibition, who := "party", what := "depose another party or nonparty", exc := ["deponent agrees", "Board finds necessary under civil rules"], refs := [⟨UsLaw.Cfr.T42.«s405.1853», "ii", some 27⟩], quote := "party may not take the deposition" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1853», "ii/iii/B", some 32⟩, rules := [{ kind := .effect, who := "45 CFR Part 2", what := "apply to depositions of CMS or HHS personnel", refs := [⟨UsLaw.Cfr.T42.«s405.1853», "ii/iii/A", some 31⟩], quote := "regulations at 45 CFR Part 2" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1853», "ii/iv", some 33⟩, rules := [{ kind := .prohibition, who := "party", what := "request admissions or unauthorized discovery", refs := [⟨UsLaw.Cfr.T42.«s405.1853», "e", some 26⟩], quote := "not request admissions or take any" },
-        { kind := .procedure, who := "party", what := "serve discovery request no later than 120 days", exc := ["Board extends time for request"], when := "no later than 120 days before", refs := [⟨UsLaw.Cfr.T42.«s405.1853», "e", some 26⟩], quote := "discovery request is timely if the" },
-        { kind := .duty, who := "party", what := "give reasonable written notice to scheduled deponent", exc := ["Board order or instruction sets schedule"], refs := [⟨UsLaw.Cfr.T42.«s405.1853», "ii/iii/A", some 31⟩], quote := "give reasonable notice in writing to" },
-        { kind := .prohibition, who := "party", what := "hold deposition later than 45 days before hearing", exc := ["Board orders otherwise"], when := "later than 45 days before hearing", refs := [⟨UsLaw.Cfr.T42.«s405.1853», "ii/iii/A", some 31⟩], quote := "not be held any later than" },
-        { kind := .procedure, who := "responding party or nonparty", what := "respond according to agreement or Federal Rules", exc := ["Board order or instruction sets schedule"], refs := [⟨UsLaw.Cfr.T42.«s405.1853», "ii/i", some 28⟩, ⟨UsLaw.Cfr.T42.«s405.1853», "ii/ii", some 29⟩], quote := "responses to interrogatories and requests for" },
-        { kind := .duty, who := "responding party or nonparty", what := "serve discovery responses no later than 45 days", exc := ["Board orders otherwise"], when := "no later than 45 days before", refs := [⟨UsLaw.Cfr.T42.«s405.1853», "ii/i", some 28⟩, ⟨UsLaw.Cfr.T42.«s405.1853», "ii/ii", some 29⟩], quote := "must be served no later than" },
-        { kind := .duty, who := "Board", what := "give reasonable response period before ruling on extension", refs := [⟨UsLaw.Cfr.T42.«s405.1853», "e", some 26⟩], quote := "give the other parties to the" },
-        { kind := .power, who := "Board", what := "extend discovery request, conduct, or response deadlines", refs := [⟨UsLaw.Cfr.T42.«s405.1853», "e", some 26⟩], quote := "discretion to extend the time in" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1853», "ii/v", some 34⟩, rules := [{ kind := .power, who := "Board", what := "set new discovery deadline and reschedule hearing", cond := ["Board grants extension request"], refs := [⟨UsLaw.Cfr.T42.«s405.1853», "ii/iv", some 33⟩], quote := "sets a new discovery deadline and" },
-        { kind := .right, who := "nonparty", what := "exercise rights of party in responding to discovery", refs := [⟨UsLaw.Cfr.T42.«s405.1853», "e", some 26⟩], quote := "nonparty has the rights any party" },
-        { kind := .duty, who := "party", what := "make good faith effort to resolve discovery dispute", refs := [⟨UsLaw.Cfr.T42.«s405.1853», "e", some 26⟩], quote := "required to make a good faith" },
-        { kind := .right, who := "party or nonparty", what := "submit motion to compel or protective order", refs := [⟨UsLaw.Cfr.T42.«s405.1853», "e", some 26⟩], quote := "submit to the Board a motion" },
-        { kind := .duty, who := "movant and respondent", what := "include self-sworn declaration of efforts to resolve", refs := [⟨UsLaw.Cfr.T42.«s405.1853», "ii/v", some 34⟩], quote := "must include a self-sworn declaration" },
-        { kind := .duty, who := "Board", what := "decide discovery motion under section and prior rulings", refs := [⟨UsLaw.Cfr.T42.«s405.1853», "ii/v", some 34⟩], quote := "Board must decide any motion in" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1853», "ii/vi/A", some 36⟩, rules := [{ kind := .duty, who := "Board", what := "issue and send discovery ruling on motion", refs := [⟨UsLaw.Cfr.T42.«s405.1853», "ii/v", some 34⟩], quote := "Board must issue and send to" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1853», "ii/vi/B", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1853», "ii/vi/B/1", some 38⟩, rules := [{ kind := .duty, who := "discovery ruling", what := "specifically identify parts upheld and rejected", refs := [⟨UsLaw.Cfr.T42.«s405.1853», "ii/vi/A", some 36⟩], quote := "Specifically identify any part of the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1853», "ii/vi/B/2", some 39⟩, rules := [{ kind := .duty, who := "discovery ruling", what := "impose necessary and appropriate discovery limits", refs := [⟨UsLaw.Cfr.T42.«s405.1853», "ii/vi/A", some 36⟩], quote := "Impose any limits on discovery the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1853», "ii/vii", some 40⟩, rules := [{ kind := .prohibition, who := "Board", what := "compel any action from Secretary or CMS", refs := [⟨UsLaw.Cfr.T42.«s405.1853», "e", some 26⟩], quote := "Nothing in this section authorizes the" },
-        { kind := .prohibition, who := "Administrator", what := "immediately review Board discovery or disclosure ruling", refs := [⟨UsLaw.Cfr.T42.«s405.1875», "a/3", some 8⟩], quote := "not subject to immediate review by" },
-        { kind := .effect, who := "discovery or disclosure ruling", what := "reviewed solely during Administrator or judicial review", exc := ["exception in paragraph (e)(6)(ii) applies"], refs := [⟨UsLaw.Cfr.T42.«s405.1875», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s405.1877», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s405.1877», "c/3", some 13⟩], quote := "reviewed solely during the course of" },
-        { kind := .right, who := "party or nonparty", what := "seek immediate Administrator review for privileged matters", cond := ["objection was made before Board"], refs := [⟨UsLaw.Cfr.T42.«s405.1875», "a/3/i", some 9⟩], quote := "may be reviewed immediately by the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1853», "ii/vii/A/1", some 42⟩, rules := [{ kind := .duty, who := "Board", what := "stay proceedings affected by ruling", when := "upon notice of intent to seek review", refs := [⟨UsLaw.Cfr.T42.«s405.1853», "ii/vii", some 40⟩], quote := "Board must stay all proceedings affected" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1853», "ii/vii/A/2", some 43⟩, rules := [{ kind := .duty, who := "Board", what := "determine stay length of at least 15 days", amt := ">= 15 days", refs := [⟨UsLaw.Cfr.T42.«s405.1853», "ii/vii/A/1", some 42⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1853», "ii/vii/B", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1853», "ii/vii/B/1", some 45⟩, rules := [{ kind := .effect, who := "discovery or disclosure ruling", what := "stayed until Administrator issues written decision", cond := ["Administrator grants or takes review"], refs := [⟨UsLaw.Cfr.T42.«s405.1853», "ii/vii/A/1", some 42⟩], quote := "ruling is stayed until the time" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1853», "ii/vii/B/2", some 46⟩, rules := [{ kind := .effect, who := "stay", what := "lifted and ruling not subject to immediate review", cond := ["Administrator does not grant review during stay"], refs := [⟨UsLaw.Cfr.T42.«s405.1853», "ii/vii/A/1", some 42⟩], quote := "stay is lifted and the ruling" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 31, some 32, some 33, some 34, some 36, some 37, some 38, some 39, some 40, some 42, some 43, some 44, some 45, some 46] }
-
-noncomputable def c_s405_1855 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1855»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1855», "", none⟩, rules := [{ kind := .permission, who := "Board", what := "receive evidence inadmissible under court rules of evidence", quote := "Evidence may be received at the" },
-        { kind := .duty, who := "Board", what := "give parties opportunity to submit facts and arguments", quote := "give the parties opportunity for submission" },
-        { kind := .duty, who := "Board", what := "exclude irrelevant, immaterial, or repetitious evidence", quote := "exclude irrelevant, immaterial, or unduly repetitious" },
-        { kind := .duty, who := "Board", what := "render final ruling on admissibility of evidence", quote := "render a final ruling on the" }] }],
-    worded := [none] }
-
-noncomputable def c_s405_1857 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1857»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1857», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1857», "a/1/i", some 2⟩, rules := [{ kind := .power, who := "the Board", what := "issue subpoena to party or nonparty", refs := [⟨UsLaw.Cfr.T42.«s405.1840», "a", some 0⟩], quote := "Board may issue a subpoena" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1857», "a/1/ii", some 3⟩, rules := [{ kind := .power, who := "the Board", what := "issue subpoena at party's request", refs := [⟨UsLaw.Cfr.T42.«s405.1853», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1845», "", none⟩], quote := "At the request of a party" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1857», "a/1/iii", some 4⟩, rules := [{ kind := .power, who := "the Board", what := "issue hearing subpoena on own motion", quote := "On its own motion solely" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1857», "a/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1857», "a/2/i", some 6⟩, rules := [{ kind := .procedure, who := "the Board", what := "receive discovery subpoena request", when := "120 days before hearing", quote := "Discovery, 120 days before" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1857», "a/2/ii", some 7⟩, rules := [{ kind := .procedure, who := "the Board", what := "receive oral hearing subpoena request", when := "45 days before hearing", quote := "An oral hearing, 45 days" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1857», "a/3", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1857», "a/3/i", some 9⟩, rules := [{ kind := .prohibition, who := "the Board", what := "issue discovery subpoena late", when := "90 days before hearing", refs := [⟨UsLaw.Cfr.T42.«s405.1857», "a/4", some 11⟩], quote := "Discovery, 90 days before" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1857», "a/3/ii", some 10⟩, rules := [{ kind := .prohibition, who := "the Board", what := "issue hearing subpoena late", when := "30 days before hearing", refs := [⟨UsLaw.Cfr.T42.«s405.1857», "a/4", some 11⟩], quote := "An oral hearing, whether issued" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1857», "a/4", some 11⟩, rules := [{ kind := .power, who := "the Board", what := "extend subpoena deadlines after notice", refs := [⟨UsLaw.Cfr.T42.«s405.1857», "a/2", some 5⟩, ⟨UsLaw.Cfr.T42.«s405.1857», "a/3", some 8⟩], quote := "Board may extend the deadlines" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1857», "b", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1857», "b/i", some 13⟩, rules := [{ kind := .power, who := "the Board", what := "issue discovery subpoena under paragraph (c)(1)", cond := ["all applicable"], refs := [⟨UsLaw.Cfr.T42.«s405.1857», "ii/i", some 18⟩], quote := "subpoena was requested in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1857», "b/ii", some 14⟩, rules := [{ kind := .power, who := "the Board", what := "issue discovery subpoena complying with discovery rules", refs := [⟨UsLaw.Cfr.T42.«s405.1853», "e", some 26⟩], quote := "discovery request complies with the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1857», "b/iii", some 15⟩, rules := [{ kind := .power, who := "the Board", what := "issue discovery subpoena when necessary", quote := "subpoena is necessary and appropriate" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1857», "i", some 16⟩, rules := [{ kind := .power, who := "the Board", what := "issue hearing subpoena meeting request requirements", refs := [⟨UsLaw.Cfr.T42.«s405.1857», "ii/i", some 18⟩], quote := "subpoena request meets the requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1857», "ii", some 17⟩, rules := [{ kind := .power, who := "the Board", what := "issue hearing subpoena when necessary and appropriate", refs := [⟨UsLaw.Cfr.T42.«s405.1855», "", none⟩], quote := "subpoena is necessary and appropriate" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1857», "ii/i", some 18⟩, rules := [{ kind := .procedure, who := "requesting party", what := "specify witness or document details in request", quote := "Identify with particularity any witnesses" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1857», "ii/ii", some 19⟩, rules := [{ kind := .procedure, who := "requesting party", what := "describe facts expected to establish in request", quote := "Describe specifically, in the case" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1857», "ii/iii", some 20⟩, rules := [{ kind := .procedure, who := "requesting party", what := "explain appropriateness of subpoena request", refs := [⟨UsLaw.Cfr.T42.«s405.1857», "b", some 12⟩], quote := "Explain why a subpoena is" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1857», "ii/iii/A", some 21⟩, rules := [{ kind := .procedure, who := "the Board", what := "include statutory authority notice in subpoena", refs := [⟨UsLaw.Cfr.T42.«s405.1857», "", none⟩], quote := "subpoena is issued in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1857», "ii/iii/B", some 22⟩, rules := [{ kind := .procedure, who := "the Board", what := "provide notice CMS pays witness fees", quote := "CMS must pay the fees" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1857», "ii/iv", some 23⟩, rules := [{ kind := .procedure, who := "the Board", what := "require document production in subpoena", quote := "require the production of specific" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1857», "ii/d", some 24⟩, rules := [{ kind := .effect, who := "Board subpoena action", what := "is not immediately reviewable by Administrator", exc := ["privilege or protection objected to"], refs := [⟨UsLaw.Cfr.T42.«s405.1875», "a/3", some 8⟩], quote := "Board's action is not subject" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
-
-noncomputable def c_s405_1859 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1859»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1859», "", none⟩, rules := [{ kind := .duty, who := "witnesses", what := "testify under oath or affirmation", exc := ["excused by Board for cause"], quote := "Witnesses at the hearing shall" },
-        { kind := .power, who := "the Board", what := "examine witnesses", quote := "Board may examine the witnesses" },
-        { kind := .duty, who := "the Board", what := "allow parties to examine witnesses", quote := "shall allow the parties or" },
-        { kind := .right, who := "parties", what := "cross-examine witnesses", quote := "Parties to the proceeding may" }] }],
-    worded := [none] }
-
-noncomputable def c_s405_1861 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1861»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1861», "", none⟩, rules := [{ kind := .right, who := "parties", what := "reasonable time for oral argument or briefs", quote := "parties, upon their request, shall" },
-        { kind := .procedure, who := "parties", what := "file sufficient copies of written statements", quote := "Copies of any brief or" }] }],
-    worded := [none] }
-
-noncomputable def c_s405_1863 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1863»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1863», "", none⟩, rules := [{ kind := .duty, who := "the Board", what := "promptly notify CMS of policy at issue", cond := ["party puts administrative policy in issue"], quote := "Board will promptly notify to" }] }],
-    worded := [none] }
-
-noncomputable def c_s405_1865 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1865»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1865», "a/1", some 1⟩, rules := [{ kind := .duty, who := "the Board and Administrator", what := "maintain complete record of all proceedings", quote := "Board and, if applicable, the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1865», "a/2", some 2⟩, rules := [{ kind := .definition, who := "administrative record", what := "materials submitted and Board issuances", quote := "administrative record consists of all" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1865», "a/3", some 3⟩, rules := [{ kind := .definition, who := "record", what := "unappended record and any appendix", refs := [⟨UsLaw.Cfr.T42.«s405.1865», "b", some 6⟩], quote := "term “record” is intended" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1865», "a/4", some 4⟩, rules := [{ kind := .effect, who := "hearing record", what := "includes complete transcription of oral hearing", quote := "record includes a complete transcription" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1865», "a/5", some 5⟩, rules := [{ kind := .right, who := "any party", what := "obtain copy of transcription upon request", quote := "copy of any transcription must" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1865», "b", some 6⟩, rules := [{ kind := .procedure, who := "the Board", what := "segregate inadmissible evidence in record appendix", refs := [⟨UsLaw.Cfr.T42.«s405.1855», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1875», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1877», "", none⟩], quote := "clearly identified and segregated in" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1865», "c", some 7⟩, rules := [{ kind := .procedure, who := "the Administrator", what := "include materials in administrative record", refs := [⟨UsLaw.Cfr.T42.«s405.1865», "b", some 6⟩], quote := "administrative record also includes all" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s405_1867 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1867»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1867», "", none⟩, rules := [{ kind := .duty, who := "the Board", what := "comply with Title XVIII and regulations", refs := [⟨UsLaw.Cfr.T42.«s401.108», "", none⟩], quote := "Board must comply with all" },
-        { kind := .duty, who := "the Board", what := "afford great weight to CMS policies", quote := "Board shall afford great weight" }] }],
-    worded := [none] }
-
-noncomputable def c_s405_1868 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1868»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1868», "a", some 0⟩, rules := [{ kind := .power, who := "the Board", what := "make rules and establish procedures", quote := "Board has full power and" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1868», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1868», "b/1", some 2⟩, rules := [{ kind := .power, who := "the Board", what := "dismiss appeal with prejudice", cond := ["provider fails to meet requirement"], quote := "Dismiss the appeal with prejudice" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1868», "b/2", some 3⟩, rules := [{ kind := .power, who := "the Board", what := "issue order to show cause", cond := ["provider fails to meet requirement"], quote := "Issue an order requiring the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1868», "b/3", some 4⟩, rules := [{ kind := .power, who := "the Board", what := "take other remedial action", cond := ["provider fails to meet requirement"], quote := "Take any other remedial action" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1868», "c", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1868», "c/1", some 6⟩, rules := [{ kind := .power, who := "the Board", what := "take appropriate action against contractor noncompliance", cond := ["contractor fails to meet requirement"], refs := [⟨UsLaw.Cfr.T42.«s405.1868», "c/1/i", some 7⟩, ⟨UsLaw.Cfr.T42.«s405.1868», "c/1/ii", some 8⟩], quote := "Take other actions that it" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1868», "c/1/i", some 7⟩, rules := [{ kind := .power, who := "the Board", what := "issue decision on written record", quote := "Issuing a decision based on" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1868», "c/1/ii", some 8⟩, rules := [{ kind := .power, who := "the Board", what := "notify CMS of contractor noncompliance", refs := [⟨UsLaw.Cfr.T42.«s421.120», "", none⟩, ⟨UsLaw.Cfr.T42.«s421.122», "", none⟩, ⟨UsLaw.Cfr.T42.«s421.124», "", none⟩], quote := "Issuing a written notice to" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1868», "c/2", some 9⟩, rules := [{ kind := .prohibition, who := "the Board", what := "reverse determination or rule against contractor", quote := "Not use its authority to" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1868», "d/1", some 11⟩, rules := [{ kind := .duty, who := "the Board", what := "issue written dismissal decision explaining reasons", cond := ["appeal dismissed with prejudice"], refs := [⟨UsLaw.Cfr.T42.«s405.1843», "", none⟩], quote := "must issue a dismissal decision" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1868», "d/2", some 12⟩, rules := [{ kind := .effect, who := "dismissal decision", what := "is final and binding on parties", exc := ["reversed or remanded by Administrator"], when := "within 60 days of receipt", refs := [⟨UsLaw.Cfr.T42.«s405.1875», "a/2/ii", some 4⟩], quote := "dismissal decision by the Board" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1868», "d/2/i", some 13⟩, rules := [{ kind := .effect, who := "dismissal decision", what := "is inoperative during 60-day review period", when := "during 60-day review period", quote := "Board decision is inoperative during" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1868», "d/2/ii", some 14⟩, rules := [{ kind := .power, who := "the Board", what := "reopen and revise final decision", refs := [⟨UsLaw.Cfr.T42.«s405.1885», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1889», "", none⟩], quote := "Board may reopen and revise" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1868», "e/1", some 16⟩, rules := [{ kind := .effect, who := "Board action other than dismissal", what := "not subject to immediate review", refs := [⟨UsLaw.Cfr.T42.«s405.1875», "a/3", some 8⟩, ⟨UsLaw.Cfr.T42.«s405.1877», "a/3", some 3⟩], quote := "not subject to immediate Administrator" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1868», "e/2", some 17⟩, rules := [{ kind := .procedure, who := "Board action other than dismissal", what := "reviewed solely during final decision review", refs := [⟨UsLaw.Cfr.T42.«s405.1875», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s405.1877», "a", some 0⟩], quote := "reviewed solely during the course" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1868», "f", some 18⟩, rules := [{ kind := .permission, who := "any person", what := "ex parte communication on procedural matters", quote := "Ex parte communications with Board" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1868», "g", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1868», "g/1", some 20⟩, rules := [{ kind := .duty, who := "the Board", what := "investigate breach of confidentiality allegation", quote := "Investigates the allegation" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1868», "g/2", some 21⟩, rules := [{ kind := .power, who := "the Board", what := "take remedial action for breach", quote := "May take remedial action when" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 16, some 17, some 18, some 19, some 20, some 21] }
-
-noncomputable def c_s405_1869 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1869»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1869», "a", some 0⟩, rules := [{ kind := .power, who := "the Board", what := "affirm, modify, or reverse contractor findings", cond := ["Board has jurisdiction and authority"], refs := [⟨UsLaw.Cfr.T42.«s405.1840», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1842», "f", some 25⟩, ⟨UsLaw.Cfr.T42.«s405.1867», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1871», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1869», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s405.1869», "a/2", some 2⟩], quote := "give the Board the power" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1869», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "the Board", what := "make revisions if jurisdiction exists", refs := [⟨UsLaw.Cfr.T42.«s405.1840», "", none⟩], quote := "Board has jurisdiction to grant" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1869», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "the Board", what := "make revisions if matter timely raised", refs := [⟨UsLaw.Cfr.T42.«s405.1835», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1837», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1835», "c", some 14⟩], quote := "matter at issue was timely" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1869», "b/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1869», "b/1/i", some 5⟩, rules := [{ kind := .power, who := "the Board", what := "affirm, modify, or reverse findings", cond := ["Board has jurisdiction and authority"], refs := [⟨UsLaw.Cfr.T42.«s405.1840», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1835», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1837», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1842», "f", some 25⟩, ⟨UsLaw.Cfr.T42.«s405.1867», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1871», "", none⟩], quote := "Affirm, modify, or reverse the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1869», "b/1/ii", some 6⟩, rules := [{ kind := .power, who := "the Board", what := "make additional revisions on specific matters", refs := [⟨UsLaw.Cfr.T42.«s405.1840», "b", some 10⟩], quote := "Make additional revisions on each" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1869», "b/2", some 7⟩, rules := [{ kind := .effect, who := "the Board", what := "additional revision authority limited to necessity", quote := "authority under this section to" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s405_1871 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1871»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1871», "a/1", some 1⟩, rules := [{ kind := .duty, who := "the Board", what := "issue hearing decision on the merits", cond := ["Board finds jurisdiction and hears"], refs := [⟨UsLaw.Cfr.T42.«s405.1840», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s405.1845», "e", some 12⟩], quote := "Board must issue a hearing" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1871», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "the Board", what := "base written decision on admissible evidence", refs := [⟨UsLaw.Cfr.T42.«s405.1845», "g", some 16⟩, ⟨UsLaw.Cfr.T42.«s405.1865», "", none⟩], quote := "hearing decision must be in" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1871», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "the Board", what := "include jurisdictional findings and relief analysis", refs := [⟨UsLaw.Cfr.T42.«s405.1840», "c/1", some 14⟩], quote := "decision must include findings of" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1871», "a/4", some 4⟩, rules := [{ kind := .procedure, who := "the Board", what := "include citations and explain departures", quote := "decision must include appropriate citations" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1871», "a/5", some 5⟩, rules := [{ kind := .duty, who := "the Board", what := "promptly send decision copy to parties", quote := "copy of the decision must" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1871», "b/1", some 7⟩, rules := [{ kind := .effect, who := "hearing decision", what := "is final and binding on parties", exc := ["reversed or remanded by Administrator"], when := "within 60 days of receipt", refs := [⟨UsLaw.Cfr.T42.«s405.1871», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s405.1875», "a/2/i", some 3⟩], quote := "hearing decision issued in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1871», "b/2", some 8⟩, rules := [{ kind := .effect, who := "hearing decision", what := "is inoperative during 60-day review period", when := "during 60-day review period", quote := "hearing decision is inoperative during" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1871», "b/3", some 9⟩, rules := [{ kind := .effect, who := "final hearing decision", what := "is subject to section 405.1803(d)", exc := ["subject of judicial review"], refs := [⟨UsLaw.Cfr.T42.«s405.1871», "b/1", some 7⟩, ⟨UsLaw.Cfr.T42.«s405.1803», "d", some 8⟩, ⟨UsLaw.Cfr.T42.«s405.1877», "", none⟩], quote := "hearing decision that is final" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1871», "b/4", some 10⟩, rules := [{ kind := .power, who := "the Board", what := "reopen and revise final decision", refs := [⟨UsLaw.Cfr.T42.«s405.1871», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s405.1871», "b", some 6⟩, ⟨UsLaw.Cfr.T42.«s405.1885», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1889», "", none⟩], quote := "final Board decision under paragraph" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1871», "b/5", some 11⟩, rules := [{ kind := .duty, who := "the Board", what := "remand to contractor on procedural invalidity", cond := ["contractor procedural denial held invalid"], quote := "Board remands to the contractor" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s405_1873 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1873»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1873», "a", some 0⟩, rules := [{ kind := .duty, who := "provider", what := "include in cost report an appropriate claim for item", quote := "provider must include in its cost report" },
-        { kind := .duty, who := "Board", what := "address whether cost report included appropriate claim", cond := ["provider appeals", "any party questions appropriate claim"], refs := [⟨UsLaw.Cfr.T42.«s405.1873», "", none⟩], quote := "Board must address such question" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1873», "b", some 1⟩, rules := [{ kind := .duty, who := "Board", what := "give parties adequate opportunity to submit evidence and argument", quote := "Board must give the parties an" },
-        { kind := .duty, who := "Board", what := "review evidence and argument and prepare written findings and conclusions", quote := "Board must review such evidence and" },
-        { kind := .duty, who := "Board", what := "give copy of written findings and conclusions to each party", refs := [⟨UsLaw.Cfr.T42.«s405.1865», "", none⟩], quote := "Board must promptly give a copy" },
-        { kind := .prohibition, who := "Board", what := "rely on findings to deny or decline jurisdiction or sanction", refs := [⟨UsLaw.Cfr.T42.«s405.1873», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s405.1873», "c", some 2⟩], quote := "must not be invoked or relied" },
-        { kind := .duty, who := "Board", what := "issue one of four types of overall decisions", refs := [⟨UsLaw.Cfr.T42.«s405.1873», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s405.1873», "d", some 11⟩, ⟨UsLaw.Cfr.T42.«s405.1873», "e", some 14⟩], quote := "Board must proceed to issue one" },
-        { kind := .duty, who := "Board", what := "include written findings and conclusions in overall Board decision", cond := ["issuing overall Board decision under paragraph (d)"], refs := [⟨UsLaw.Cfr.T42.«s405.1873», "d", some 11⟩], quote := "must be included in such overall" },
-        { kind := .prohibition, who := "Board", what := "include written findings and conclusions in overall Board decision", cond := ["issuing overall Board decision under paragraph (e)"], refs := [⟨UsLaw.Cfr.T42.«s405.1873», "e", some 14⟩], quote := "must not be included in the" },
-        { kind := .permission, who := "Board", what := "permit reimbursement for specific item under appeal", cond := ["issuing overall decision under paragraph (d)"], refs := [⟨UsLaw.Cfr.T42.«s405.1873», "d", some 11⟩, ⟨UsLaw.Cfr.T42.«s405.1873», "f", some 17⟩], quote := "Board may permit reimbursement for the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1873», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1873», "c/1/i", some 4⟩, rules := [{ kind := .prohibition, who := "Board", what := "deny jurisdiction based on appropriate claim findings and conclusions", refs := [⟨UsLaw.Cfr.T42.«s405.1873», "b", some 1⟩], quote := "Deny jurisdiction over the specific item" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1873», "c/1/ii", some 5⟩, rules := [{ kind := .prohibition, who := "Board", what := "decline to exercise jurisdiction based on claim findings and conclusions", refs := [⟨UsLaw.Cfr.T42.«s405.1873», "b", some 1⟩], quote := "Decline to exercise jurisdiction over the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1873», "c/1/iii", some 6⟩, rules := [{ kind := .prohibition, who := "Board", what := "take § 405.1868 actions, sanction, or act against party interests", exc := ["provided in paragraph (f)"], refs := [⟨UsLaw.Cfr.T42.«s405.1868», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s405.1868», "c", some 5⟩, ⟨UsLaw.Cfr.T42.«s405.1868», "d", some 10⟩, ⟨UsLaw.Cfr.T42.«s405.1873», "f", some 17⟩, ⟨UsLaw.Cfr.T42.«s405.1873», "b", some 1⟩], quote := "Take any of the actions set" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1873», "c/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1873», "c/2/i", some 8⟩, rules := [{ kind := .prohibition, who := "Board", what := "deny jurisdiction based on absence of change or contractor determination", exc := ["appeal based on reopening without revision"], refs := [⟨UsLaw.Cfr.T42.«s405.1885», "", none⟩], quote := "Deny jurisdiction over the specific item" },
-        { kind := .duty, who := "Board", what := "deny jurisdiction over specific item under appeal", cond := ["appeal based on reopening without revision"], refs := [⟨UsLaw.Cfr.T42.«s405.1885», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1887», "d", some 5⟩, ⟨UsLaw.Cfr.T42.«s405.1889», "b", some 1⟩], quote := "Board must deny jurisdiction over the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1873», "c/2/ii", some 9⟩, rules := [{ kind := .prohibition, who := "Board", what := "decline to exercise jurisdiction based on absence of change", quote := "Decline to exercise jurisdiction over the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1873», "c/2/iii", some 10⟩, rules := [{ kind := .prohibition, who := "Board", what := "take § 405.1868 actions, sanction, or act against party interests", exc := ["provided in paragraph (f)"], refs := [⟨UsLaw.Cfr.T42.«s405.1868», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s405.1868», "c", some 5⟩, ⟨UsLaw.Cfr.T42.«s405.1868», "d", some 10⟩, ⟨UsLaw.Cfr.T42.«s405.1873», "f", some 17⟩], quote := "Take any of the actions set" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1873», "d", some 11⟩, rules := [{ kind := .duty, who := "Board", what := "include appropriate claim findings and conclusions in hearing decision", refs := [⟨UsLaw.Cfr.T42.«s405.1871», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1871», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s405.1871», "b", some 6⟩, ⟨UsLaw.Cfr.T42.«s405.1873», "b", some 1⟩], quote := "must be included in such hearing" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1873», "d/i", some 12⟩, rules := [{ kind := .duty, who := "Board", what := "address whether other substantive reimbursement requirements are satisfied", cond := ["cost report included appropriate claim"], quote := "hearing decision must also address whether" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1873», "d/ii", some 13⟩, rules := [{ kind := .power, who := "Board", what := "decide whether to address other substantive reimbursement requirements", cond := ["cost report did not include appropriate claim"], quote := "Board has discretion whether or not" },
-        { kind := .duty, who := "Board", what := "include appropriate claim findings and conclusions in granted EJR decision", refs := [⟨UsLaw.Cfr.T42.«s405.1842», "f/1", some 26⟩, ⟨UsLaw.Cfr.T42.«s405.1873», "b", some 1⟩], quote := "must be included in such EJR" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1873», "e", some 14⟩, rules := [{ kind := .prohibition, who := "Board", what := "include claim findings and conclusions in jurisdictional dismissal decision", refs := [⟨UsLaw.Cfr.T42.«s405.1840», "c", some 13⟩, ⟨UsLaw.Cfr.T42.«s405.1873», "b", some 1⟩], quote := "must not be included in such" },
-        { kind := .prohibition, who := "Board", what := "include claim findings and conclusions in denied EJR decision", refs := [⟨UsLaw.Cfr.T42.«s405.1842», "f/2", some 29⟩, ⟨UsLaw.Cfr.T42.«s405.1873», "b", some 1⟩], quote := "must not be included in such" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1873», "e/i", some 15⟩, rules := [{ kind := .duty, who := "Board", what := "include claim findings and conclusions in further hearing or EJR grant", refs := [⟨UsLaw.Cfr.T42.«s405.1873», "d", some 11⟩, ⟨UsLaw.Cfr.T42.«s405.1873», "b", some 1⟩], quote := "Must be included in any further" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1873», "e/ii", some 16⟩, rules := [{ kind := .prohibition, who := "Board", what := "include claim findings in further dismissal or EJR denial", refs := [⟨UsLaw.Cfr.T42.«s405.1873», "e", some 14⟩, ⟨UsLaw.Cfr.T42.«s405.1873», "b", some 1⟩], quote := "Must not be included in any" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1873», "f", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1873», "f/i", some 18⟩, rules := [{ kind := .effect, who := "specific item", what := "reimbursable in accordance with Medicare policy", cond := ["appropriate claim included", "other substantive requirements satisfied"], refs := [⟨UsLaw.Cfr.T42.«s405.1871», "b", some 6⟩, ⟨UsLaw.Cfr.T42.«s405.1875», "a/2/v", some 7⟩, ⟨UsLaw.Cfr.T42.«s405.1873», "b", some 1⟩], quote := "specific item is reimbursable in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1873», "f/ii", some 19⟩, rules := [{ kind := .effect, who := "specific item", what := "not reimbursable", cond := ["appropriate claim not included"], refs := [⟨UsLaw.Cfr.T42.«s405.1871», "b", some 6⟩, ⟨UsLaw.Cfr.T42.«s405.1875», "a/2/v", some 7⟩, ⟨UsLaw.Cfr.T42.«s405.1873», "b", some 1⟩], quote := "specific item is not reimbursable, regardless" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1873», "i", some 20⟩, rules := [{ kind := .effect, who := "specific item", what := "reimbursable as permitted by final Federal court EJR decision", cond := ["appropriate claim included"], refs := [⟨UsLaw.Cfr.T42.«s405.1875», "a/2/v", some 7⟩, ⟨UsLaw.Cfr.T42.«s405.1873», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s405.1842», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1877», "", none⟩], quote := "specific item is reimbursable in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1873», "ii", some 21⟩, rules := [{ kind := .effect, who := "specific item", what := "not reimbursable", exc := ["findings reversed by Federal court", "permitted by court decision"], refs := [⟨UsLaw.Cfr.T42.«s405.1873», "ii/A", some 22⟩, ⟨UsLaw.Cfr.T42.«s405.1873», "ii/B", some 23⟩], quote := "specific item is not reimbursable, unless" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1873», "ii/A", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1873», "ii/B", some 23⟩, rules := [] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
-
-noncomputable def c_s405_1875 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1875»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1875», "a", some 0⟩, rules := [{ kind := .power, who := "Administrator", what := "immediately review any specified Board decision", refs := [⟨UsLaw.Cfr.T42.«s405.1875», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s405.1875», "a/3", some 8⟩], quote := "" },
-        { kind := .procedure, who := "review requester", what := "send requests and submissions to Attorney Advisor", refs := [⟨UsLaw.Cfr.T42.«s405.1875», "c", some 19⟩], quote := "" },
-        { kind := .duty, who := "Office of the Attorney Advisor", what := "examine each specified Board decision and described matter", refs := [⟨UsLaw.Cfr.T42.«s405.1875», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s405.1845», "h/3", some 23⟩], quote := "" },
-        { kind := .duty, who := "Board", what := "send copy of decision to Attorney Advisor", when := "upon issuance", refs := [⟨UsLaw.Cfr.T42.«s405.1875», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T42.«s405.1875», "a/2/ii", some 4⟩, ⟨UsLaw.Cfr.T42.«s405.1875», "a/2/iii", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1875», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "Administrator", what := "render decision within 60 days of provider receipt", refs := [⟨UsLaw.Cfr.T42.«s405.1875», "", none⟩], quote := "" },
-        { kind := .definition, who := "date of rendering", what := "date Administrator signs decision", refs := [⟨UsLaw.Cfr.T42.«s405.1875», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1875», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1875», "a/2/i", some 3⟩, rules := [{ kind := .power, who := "Administrator", what := "immediately review Board hearing decision", refs := [⟨UsLaw.Cfr.T42.«s405.1871», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1875», "a/2/ii", some 4⟩, rules := [{ kind := .power, who := "Administrator", what := "immediately review Board dismissal decision", refs := [⟨UsLaw.Cfr.T42.«s405.1836», "e/1", some 7⟩, ⟨UsLaw.Cfr.T42.«s405.1840», "c/2", some 15⟩, ⟨UsLaw.Cfr.T42.«s405.1868», "d/1", some 11⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1875», "a/2/iii", some 5⟩, rules := [{ kind := .power, who := "Administrator", what := "immediately review Board jurisdiction in EJR decision", quote := "" },
-        { kind := .prohibition, who := "Administrator", what := "review Board authority determination to decide legal question", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1875», "a/2/iv", some 6⟩, rules := [{ kind := .power, who := "Administrator", what := "immediately review any Board decision deemed final", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1875», "a/2/v", some 7⟩, rules := [{ kind := .duty, who := "Administrator", what := "include and address Board findings on appropriate claim", cond := ["reviewing hearing decision or EJR jurisdiction"], refs := [⟨UsLaw.Cfr.T42.«s405.1873», "d", some 11⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1875», "a/3", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1875», "a/3/i", some 9⟩, rules := [{ kind := .power, who := "Administrator", what := "immediately review Board ruling authorizing discovery or disclosure", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1875», "a/3/ii", some 10⟩, rules := [{ kind := .power, who := "Administrator", what := "immediately review Board subpoena compelling disclosure", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1875», "b", some 11⟩, rules := [{ kind := .procedure, who := "Administrator", what := "consider listed illustrative criteria when deciding whether to review", refs := [⟨UsLaw.Cfr.T42.«s405.1875», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s405.1875», "a/3", some 8⟩, ⟨UsLaw.Cfr.T42.«s405.1875», "b/1", some 12⟩, ⟨UsLaw.Cfr.T42.«s405.1875», "b/2", some 13⟩, ⟨UsLaw.Cfr.T42.«s405.1875», "b/3", some 14⟩, ⟨UsLaw.Cfr.T42.«s405.1875», "b/4", some 15⟩, ⟨UsLaw.Cfr.T42.«s405.1875», "b/5", some 16⟩, ⟨UsLaw.Cfr.T42.«s405.1875», "b/6", some 17⟩, ⟨UsLaw.Cfr.T42.«s405.1875», "b/7", some 18⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1875», "b/1", some 12⟩, rules := [{ kind := .procedure, who := "Administrator", what := "consider whether Board made erroneous legal interpretation", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1875», "b/2", some 13⟩, rules := [{ kind := .procedure, who := "Administrator", what := "consider whether Board hearing decision meets requirements", refs := [⟨UsLaw.Cfr.T42.«s405.1871», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1875», "b/3", some 14⟩, rules := [{ kind := .procedure, who := "Administrator", what := "consider whether Board erred regarding evidence admission", refs := [⟨UsLaw.Cfr.T42.«s405.1855», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1865», "b", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1875», "b/4", some 15⟩, rules := [{ kind := .procedure, who := "Administrator", what := "consider whether case presents significant policy issue", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1875», "b/5", some 16⟩, rules := [{ kind := .procedure, who := "Administrator", what := "consider whether Board incorrectly determined jurisdiction or authority", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1875», "b/6", some 17⟩, rules := [{ kind := .procedure, who := "Administrator", what := "consider whether Board action requires clarification or amplification", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1875», "b/7", some 18⟩, rules := [{ kind := .procedure, who := "Administrator", what := "consider whether remand to Board may be necessary", refs := [⟨UsLaw.Cfr.T42.«s405.1875», "ii/d/4", some 32⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1875», "c", some 19⟩, rules := [{ kind := .procedure, who := "party or CMS", what := "request Administrator review of specified Board decision", refs := [⟨UsLaw.Cfr.T42.«s405.1875», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s405.1875», "a/3", some 8⟩], quote := "" },
-        { kind := .procedure, who := "nonparty", what := "request Administrator review solely of disclosure ruling or subpoena", refs := [⟨UsLaw.Cfr.T42.«s405.1875», "a/3/i", some 9⟩, ⟨UsLaw.Cfr.T42.«s405.1875», "a/3/ii", some 10⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1875», "ii", some 20⟩, rules := [{ kind := .procedure, who := "review requester", what := "ensure receipt by Attorney Advisor within 15 days", refs := [⟨UsLaw.Cfr.T42.«s405.1875», "c", some 19⟩], quote := "" },
-        { kind := .procedure, who := "review requester", what := "submit request in writing identifying issues and explanation", refs := [⟨UsLaw.Cfr.T42.«s405.1875», "b", some 11⟩], quote := "" },
-        { kind := .procedure, who := "review requester", what := "promptly send copy of request to parties", refs := [⟨UsLaw.Cfr.T42.«s405.1875», "c", some 19⟩], quote := "" },
-        { kind := .procedure, who := "review requester", what := "submit immediate review request within 5 business days", refs := [⟨UsLaw.Cfr.T42.«s405.1875», "a/3/i", some 9⟩, ⟨UsLaw.Cfr.T42.«s405.1875», "a/3/ii", some 10⟩], quote := "" },
-        { kind := .duty, who := "Administrator", what := "send written review notice to parties stating issues", when := "Administrator decides to review", refs := [⟨UsLaw.Cfr.T42.«s405.1875», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s405.1875», "a/3", some 8⟩], quote := "" },
-        { kind := .power, who := "Administrator", what := "decline to review Board decision or issue", refs := [⟨UsLaw.Cfr.T42.«s405.1875», "c", some 19⟩], quote := "" },
-        { kind := .permission, who := "party, CMS, or affected nonparty", what := "tender written submissions regarding review", cond := ["Administrator accepts review"], refs := [⟨UsLaw.Cfr.T42.«s405.1875», "a/3/i", some 9⟩, ⟨UsLaw.Cfr.T42.«s405.1875», "a/3/ii", some 10⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1875», "ii/i", some 21⟩, rules := [{ kind := .procedure, who := "submitting person", what := "ensure receipt by Attorney Advisor within 15 days", refs := [⟨UsLaw.Cfr.T42.«s405.1875», "ii", some 20⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1875», "ii/ii", some 22⟩, rules := [{ kind := .procedure, who := "submitting person", what := "limit submission to accepted issues and record", refs := [⟨UsLaw.Cfr.T42.«s405.1865», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1875», "ii/ii/A", some 23⟩, ⟨UsLaw.Cfr.T42.«s405.1875», "ii/ii/B", some 24⟩, ⟨UsLaw.Cfr.T42.«s405.1875», "ii/ii/C", some 25⟩, ⟨UsLaw.Cfr.T42.«s405.1875», "ii/ii/D", some 26⟩, ⟨UsLaw.Cfr.T42.«s405.1875», "ii/ii/E", some 27⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1875», "ii/ii/A", some 23⟩, rules := [{ kind := .permission, who := "submitting person", what := "include argument and analysis in submission", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1875», "ii/ii/B", some 24⟩, rules := [{ kind := .permission, who := "submitting person", what := "include supporting reasons and record excerpts in submission", refs := [⟨UsLaw.Cfr.T42.«s405.1875», "ii/ii/A", some 23⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1875», "ii/ii/C", some 25⟩, rules := [{ kind := .permission, who := "submitting person", what := "include proposed findings and conclusions in submission", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1875», "ii/ii/D", some 26⟩, rules := [{ kind := .permission, who := "submitting person", what := "include rebuttal to prior submissions", refs := [⟨UsLaw.Cfr.T42.«s405.1875», "ii", some 20⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1875», "ii/ii/E", some 27⟩, rules := [{ kind := .permission, who := "submitting person", what := "include request and reasons for remand to Board", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1875», "ii/d", some 28⟩, rules := [{ kind := .prohibition, who := "Administrator", what := "consider noncompliant or untimely ex parte communication", refs := [⟨UsLaw.Cfr.T42.«s405.1875», "ii/d/1", some 29⟩, ⟨UsLaw.Cfr.T42.«s405.1875», "ii/d/2", some 30⟩, ⟨UsLaw.Cfr.T42.«s405.1875», "ii/d/3", some 31⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1875», "ii/d/1", some 29⟩, rules := [{ kind := .procedure, who := "communicating person", what := "submit communication in writing", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1875», "ii/d/2", some 30⟩, rules := [{ kind := .procedure, who := "communicating person", what := "certify copies were served on all parties", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1875», "ii/d/3", some 31⟩, rules := [{ kind := .power, who := "Administrator", what := "render written decision on Board decision or matter", refs := [⟨UsLaw.Cfr.T42.«s405.1875», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s405.1875», "a/3", some 8⟩, ⟨UsLaw.Cfr.T42.«s405.1875», "ii/d/4", some 32⟩], quote := "" },
-        { kind := .duty, who := "Administrator", what := "render decision within 60 days of provider receipt", quote := "" },
-        { kind := .duty, who := "Administrator", what := "promptly send copy of decision to parties", quote := "" },
-        { kind := .permission, who := "Administrator", what := "rely on listed authorities, record, and undisputed facts", refs := [⟨UsLaw.Cfr.T42.«s405.1865», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1875», "ii/d/4", some 32⟩, rules := [{ kind := .effect, who := "timely affirming, reversing, or modifying decision", what := "is final and binding on each party", refs := [⟨UsLaw.Cfr.T42.«s405.1875», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s405.1877», "a/4", some 6⟩], quote := "" },
-        { kind := .power, who := "Administrator", what := "reopen and revise final decision", refs := [⟨UsLaw.Cfr.T42.«s405.1885», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1889», "", none⟩], quote := "" },
-        { kind := .effect, who := "Administrator remand decision", what := "is not a final decision for judicial review", refs := [⟨UsLaw.Cfr.T42.«s405.1803», "d", some 8⟩, ⟨UsLaw.Cfr.T42.«s405.1877», "a/4", some 6⟩], quote := "" },
-        { kind := .effect, who := "remand to Board", what := "vacates Board decision or modifies ruling", refs := [⟨UsLaw.Cfr.T42.«s405.1875», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s405.1875», "a/3", some 8⟩], quote := "" },
-        { kind := .power, who := "Administrator", what := "direct Board to take further action on remand", quote := "" },
-        { kind := .duty, who := "Board", what := "take required remand actions and issue decision", refs := [⟨UsLaw.Cfr.T42.«s405.1875», "ii/d/4", some 32⟩], quote := "" },
-        { kind := .effect, who := "post-remand Board action", what := "is subject to Administrator review", refs := [⟨UsLaw.Cfr.T42.«s405.1875», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s405.1875», "a/3", some 8⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1875», "ii/d/5", some 33⟩, rules := [{ kind := .power, who := "Administrator", what := "order remand to HHS, CMS, or contractor", quote := "" },
-        { kind := .duty, who := "Administrator", what := "remand to contractor to determine claim merits", cond := ["contractor procedural or documentation denial invalid"], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33] }
-
-noncomputable def c_s405_1877 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1877»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1877», "a/1", some 1⟩, rules := [{ kind := .effect, who := "reviewing entity decision", what := "subject to judicial review solely under section 1878(f)(1)", refs := [⟨UsLaw.Usc.T42.«s405», "h", some 103⟩, ⟨UsLaw.Usc.T42.«s1395ii», "", none⟩, ⟨UsLaw.Usc.T42.«s1395oo», "f/1", some 14⟩, ⟨UsLaw.Cfr.T42.«s405.1842», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1877», "a/2", some 2⟩, rules := [{ kind := .right, who := "provider", what := "obtain judicial review of final Board decision or Administrator action", when := "no later than 60 days after receipt", refs := [⟨UsLaw.Usc.T42.«s1395oo», "f/1", some 14⟩], quote := "" },
-        { kind := .definition, who := "proper defendant", what := "the Secretary in civil action under section 1878(f)(1)", refs := [⟨UsLaw.Usc.T42.«s1395oo», "f/1", some 14⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1877», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1877», "a/3/i", some 4⟩, rules := [{ kind := .effect, who := "Board decision", what := "final and subject to judicial review", cond := ["specified in 405.1875(a)(2)(i)-(iii) or deemed final by Administrator", "not reversed, affirmed, modified, or remanded within 60 days"], refs := [⟨UsLaw.Cfr.T42.«s405.1875», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T42.«s405.1875», "a/2/iv", some 6⟩, ⟨UsLaw.Cfr.T42.«s405.1877», "a/3/ii", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1877», "a/3/ii", some 5⟩, rules := [{ kind := .exemption, who := "provider", what := "seeking Administrator review under 405.1875(c) before seeking judicial review", refs := [⟨UsLaw.Cfr.T42.«s405.1875», "c", some 19⟩, ⟨UsLaw.Usc.T42.«s1395oo», "f/1", some 14⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1877», "a/4", some 6⟩, rules := [{ kind := .effect, who := "Administrator action", what := "only decision subject to judicial review", cond := ["Administrator timely reverses, affirms, or modifies Board decision"], refs := [⟨UsLaw.Usc.T42.«s1395oo», "f/1", some 14⟩], quote := "" },
-        { kind := .effect, who := "remand of Board decision", what := "vacates decision and is not final decision reviewable", refs := [⟨UsLaw.Usc.T42.«s1395oo», "f/1", some 14⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1877», "b", some 7⟩, rules := [{ kind := .procedure, who := "provider", what := "file civil action for judicial review of Board decision", cond := ["Administrator declines review"], when := "within 60 days after receipt of Board decision", refs := [⟨UsLaw.Usc.T42.«s1395oo», "f/1", some 14⟩, ⟨UsLaw.Cfr.T42.«s405.1875», "a/2", some 2⟩], quote := "" },
-        { kind := .prohibition, who := "provider", what := "obtain judicial review of Board decision", cond := ["Administrator timely decides to review and renders timely decision"], refs := [⟨UsLaw.Usc.T42.«s1395oo», "f/1", some 14⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1877», "b/i", some 8⟩, rules := [{ kind := .procedure, who := "provider", what := "request judicial review of Administrator decision by civil action", cond := ["Administrator timely reverses, affirms, or modifies decision"], when := "within 60 days after receipt of Administrator decision", refs := [⟨UsLaw.Usc.T42.«s1395oo», "f/1", some 14⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1877», "b/ii", some 9⟩, rules := [{ kind := .prohibition, who := "provider", what := "judicial review of Board decision or Administrator remand", cond := ["Administrator timely vacates and remands for further proceedings"], refs := [⟨UsLaw.Usc.T42.«s1395oo», "f/1", some 14⟩], quote := "" },
-        { kind := .effect, who := "Administrator inaction", what := "constitutes affirmation of Board decision", cond := ["Administrator accepts review but fails to render timely decision"], quote := "" },
-        { kind := .procedure, who := "provider", what := "file civil action requesting review of Administrator final decision", cond := ["Administrator accepts review but timely decision not rendered"], when := "within 60 days after expiration of 60-day period", refs := [⟨UsLaw.Usc.T42.«s1395oo», "f/1", some 14⟩, ⟨UsLaw.Cfr.T42.«s405.1875», "a/1", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1877», "c", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1877», "c/1", some 11⟩, rules := [{ kind := .prohibition, who := "Board", what := "reviewing contractor nonpayment finding based on 1862 coverage exclusions", refs := [⟨UsLaw.Usc.T42.«s1395y», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1840», "b/1", some 11⟩], quote := "" },
-        { kind := .prohibition, who := "court", what := "judicial review of contractor nonpayment finding under section 1878(f)(1)", refs := [⟨UsLaw.Usc.T42.«s1395oo», "f/1", some 14⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1877», "c/2", some 12⟩, rules := [{ kind := .prohibition, who := "reviewing entity", what := "administrative or judicial review of certain prospective payment matters", refs := [⟨UsLaw.Usc.T42.«s1395ww», "d/7", some 555⟩, ⟨UsLaw.Cfr.T42.«s405.1804», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1840», "b/2", some 12⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1877», "c/3", some 13⟩, rules := [{ kind := .prohibition, who := "court", what := "immediate judicial review of Board remand, discovery, or subpoena", refs := [⟨UsLaw.Usc.T42.«s1395oo», "f/1", some 14⟩, ⟨UsLaw.Cfr.T42.«s405.1875», "a/3/i", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1877», "d", some 14⟩, rules := [{ kind := .duty, who := "providers in group appeal", what := "file civil action as a group for common question", refs := [⟨UsLaw.Usc.T42.«s1395oo», "f/1", some 14⟩, ⟨UsLaw.Cfr.T42.«s405.1837», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1877», "e", some 15⟩, rules := [{ kind := .procedure, who := "provider", what := "bring single provider civil action in located district or D.D.C.", refs := [⟨UsLaw.Usc.T42.«s1395oo», "f/1", some 14⟩, ⟨UsLaw.Cfr.T42.«s405.1835», "", none⟩], quote := "" },
-        { kind := .procedure, who := "providers", what := "bring group civil action where most providers located or D.D.C.", refs := [⟨UsLaw.Usc.T42.«s1395oo», "f/1", some 14⟩, ⟨UsLaw.Cfr.T42.«s405.1837», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1877», "f", some 16⟩, rules := [{ kind := .procedure, who := "party", what := "serve process as described under 45 CFR part 4", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1877», "g", some 17⟩, rules := [{ kind := .effect, who := "court remand order", what := "deemed directed to Administrator in first instance", exc := ["inconsistent with court remand order or other court order"], refs := [⟨UsLaw.Cfr.T42.«s405.1877», "ii", some 18⟩], quote := "" },
-        { kind := .duty, who := "Administrator", what := "prepare appropriate remand order upon court remand notification", exc := ["inconsistent with court order"], refs := [⟨UsLaw.Cfr.T42.«s405.1877», "ii", some 18⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1877», "ii", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1877», "ii/A", some 19⟩, rules := [{ kind := .duty, who := "Administrator", what := "describe specific requirements of court remand order in remand order", refs := [⟨UsLaw.Cfr.T42.«s405.1877», "g", some 17⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1877», "ii/B", some 20⟩, rules := [{ kind := .duty, who := "Administrator", what := "require compliance with court requirements in remand order", refs := [⟨UsLaw.Cfr.T42.«s405.1877», "g", some 17⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1877», "ii/C", some 21⟩, rules := [{ kind := .duty, who := "Administrator", what := "remand matter to appropriate entity for further action", refs := [⟨UsLaw.Cfr.T42.«s405.1877», "g", some 17⟩], quote := "" },
-        { kind := .effect, who := "entity response after remand", what := "subject to further proceedings before Board or Administrator", quote := "" },
-        { kind := .effect, who := "final non-appealable court judgment", what := "subject to provisions of 405.1803(d)", exc := ["inconsistent with court final judgment or order"], refs := [⟨UsLaw.Cfr.T42.«s405.1803», "d", some 8⟩], quote := "" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
-
-noncomputable def c_s405_1881 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1881»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1881», "", none⟩, rules := [{ kind := .permission, who := "provider or other party", what := "be represented by legal counsel or other appointed representative", refs := [⟨UsLaw.Cfr.T42.«s405.1819», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1851», "", none⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s405_1883 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1883»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1883», "", none⟩, rules := [{ kind := .power, who := "appointed representative", what := "accept or give request or notice for party", refs := [⟨UsLaw.Cfr.T42.«s405.1881», "", none⟩], quote := "" },
-        { kind := .right, who := "appointed representative", what := "present evidence, allegations, and obtain hearing request information", refs := [⟨UsLaw.Cfr.T42.«s405.1811», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1835», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1837», "", none⟩], quote := "" },
-        { kind := .effect, who := "notice or request sent to representative", what := "has same force and effect as if sent to party", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s405_1885 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1885»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1885», "a/1", some 1⟩, rules := [{ kind := .power, who := "CMS, contractor, or reviewing entity", what := "reopen determination or decision regarding specific findings", refs := [⟨UsLaw.Cfr.T42.«s405.1885», "a/1/iv", some 5⟩, ⟨UsLaw.Cfr.T42.«s405.1885», "a/2", some 6⟩, ⟨UsLaw.Cfr.T42.«s405.1801», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1885», "a/1/i", some 2⟩, rules := [{ kind := .definition, who := "specific finding on matter at issue", what := "legal, factual, or mixed matter of law and fact", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1885», "a/1/ii", some 3⟩, rules := [{ kind := .effect, who := "specific finding on matter at issue", what := "may include factual matter from same cost reporting period", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1885», "a/1/iii", some 4⟩, rules := [{ kind := .definition, who := "predicate fact", what := "finding based on matter predating period used for later reimbursement", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1885», "a/1/iv", some 5⟩, rules := [{ kind := .prohibition, who := "CMS, contractor, or reviewing entity", what := "reopen or revise specific finding except as provided", refs := [⟨UsLaw.Cfr.T42.«s405.1885», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1887», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1889», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1885», "a/2", some 6⟩, rules := [{ kind := .procedure, who := "CMS, contractor, or reviewing entity", what := "reopen determination by own motion with notice or on request", refs := [⟨UsLaw.Cfr.T42.«s405.1887», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1885», "a/3", some 7⟩, rules := [{ kind := .effect, who := "contractor reopening discretion", what := "subject to contrary directive from CMS", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1885», "a/4", some 8⟩, rules := [{ kind := .effect, who := "CMS-directed contractor reopening", what := "considered own motion reopening by contractor and may revise matter", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1885», "a/5", some 9⟩, rules := [{ kind := .effect, who := "revised determination or decision", what := "appealable to extent provided in 405.1889", refs := [⟨UsLaw.Cfr.T42.«s405.1889», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1885», "a/6", some 10⟩, rules := [{ kind := .effect, who := "determination or decision to reopen or not", what := "not final and not subject to administrative or judicial review", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1885», "b", some 11⟩, rules := [{ kind := .effect, who := "own motion reopening", what := "timely only if notice sent within 3 years of determination", refs := [⟨UsLaw.Cfr.T42.«s405.1887», "", none⟩], quote := "" },
-        { kind := .effect, who := "reopening made upon request", what := "timely only if request received within 3 years of determination", refs := [⟨UsLaw.Cfr.T42.«s405.1801», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1885», "ii", some 12⟩, rules := [{ kind := .effect, who := "request to reopen", what := "does not toll time to appeal determination or decision", quote := "" },
-        { kind := .effect, who := "request to reopen received within 3 years", what := "timely although reopening notice is issued after 3-year period", refs := [⟨UsLaw.Cfr.T42.«s405.1887», "", none⟩], quote := "" },
-        { kind := .effect, who := "3-year reopening limitation", what := "applies separately to each specific finding", exc := ["finding made under section 1861(v)(1)(A) reasonable cost"], refs := [⟨UsLaw.Usc.T42.«s1395x», "v/1/A", some 185⟩], quote := "" },
-        { kind := .power, who := "CMS, contractor, or reviewing entity", what := "reopen and revise at any time if procured by fraud", quote := "" },
-        { kind := .effect, who := "jurisdiction for reopening", what := "rests exclusively with entity rendering determination or decision", refs := [⟨UsLaw.Cfr.T42.«s405.1885», "ii/1", some 13⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1885», "ii/1", some 13⟩, rules := [{ kind := .power, who := "CMS", what := "direct contractor to reopen and revise any matter", refs := [⟨UsLaw.Cfr.T42.«s405.1885», "b", some 11⟩, ⟨UsLaw.Cfr.T42.«s405.1885», "ii/2", some 16⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1885», "ii/1/i", some 14⟩, rules := [{ kind := .duty, who := "contractor", what := "reopen and revise determination upon explicit CMS notice of inconsistency", quote := "" },
-        { kind := .power, who := "CMS", what := "direct contractor reopening to implement decision, judgment, or settlement", refs := [⟨UsLaw.Cfr.T42.«s405.1833», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1871», "b", some 6⟩, ⟨UsLaw.Cfr.T42.«s405.1875», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1877», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1885», "ii/1/ii", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1885», "ii/2", some 16⟩, rules := [{ kind := .prohibition, who := "CMS, contractor, or reviewing entity", what := "reopening determination based on CMS legal interpretation change", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1885», "ii/3", some 17⟩, rules := [{ kind := .power, who := "CMS or contractor", what := "reopen determination currently pending on appeal to Board or Administrator", refs := [⟨UsLaw.Cfr.T42.«s405.1885», "ii/3/i", some 18⟩, ⟨UsLaw.Cfr.T42.«s405.1885», "ii/3/ii", some 19⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1885», "ii/3/i", some 18⟩, rules := [{ kind := .effect, who := "scope of reopening of pending appeal", what := "may include any matter covered by determination", refs := [⟨UsLaw.Cfr.T42.«s405.1885», "ii/3", some 17⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1885», "ii/3/ii", some 19⟩, rules := [{ kind := .duty, who := "contractor", what := "send notice copy to Board or Administrator through Attorney Advisor", refs := [⟨UsLaw.Cfr.T42.«s405.1887», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1885», "ii/4", some 20⟩, rules := [{ kind := .power, who := "CMS or contractor", what := "reopen unappealed determination before Board appeal deadline expires", refs := [⟨UsLaw.Cfr.T42.«s405.1887», "a", some 0⟩], quote := "" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
-
-noncomputable def c_s405_1887 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1887»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1887», "a", some 0⟩, rules := [{ kind := .duty, who := "CMS, contractor, or reviewing entity", what := "provide written notice of reopening to all parties", refs := [⟨UsLaw.Cfr.T42.«s405.1885», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1887», "a/1", some 1⟩, rules := [{ kind := .duty, who := "CMS reviewing official or Board", what := "send reopening notice promptly to Administrator", refs := [⟨UsLaw.Cfr.T42.«s405.1887», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1887», "a/2", some 2⟩, rules := [{ kind := .duty, who := "contractor", what := "meet requirements of 405.1885(c)(3) and (c)(4) for pending appeal reopenings", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1887», "b", some 3⟩, rules := [{ kind := .right, who := "parties to determination or decision", what := "reasonable period of time to present additional evidence or argument", when := "upon receipt of reopening notice", refs := [⟨UsLaw.Cfr.T42.«s405.1887», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1887», "c", some 4⟩, rules := [{ kind := .duty, who := "CMS, contractor, or reviewing entity", what := "provide written notice promptly to parties upon concluding reopening", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1887», "d", some 5⟩, rules := [{ kind := .effect, who := "reopening", what := "does not extend appeal rights", refs := [⟨UsLaw.Cfr.T42.«s405.1889», "", none⟩], quote := "" },
-        { kind := .prohibition, who := "party", what := "appealing matter reconsidered but not revised in reopening", refs := [⟨UsLaw.Cfr.T42.«s405.1889», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s405_1889 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.1889»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1889», "a", some 0⟩, rules := [{ kind := .effect, who := "revision in reopened determination or decision", what := "considered separate and distinct determination or decision subject to specified provisions", refs := [⟨UsLaw.Cfr.T42.«s405.1811», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1834», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1835», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1837», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1875», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1877», "", none⟩, ⟨UsLaw.Cfr.T42.«s405.1885», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1889», "b/1", some 2⟩, rules := [{ kind := .effect, who := "scope of appeal of revised determination", what := "limited only to matters specifically revised", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.1889», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "reviewing entity", what := "considering any matter not specifically revised in appeal of revision", refs := [⟨UsLaw.Cfr.T42.«s405.1889», "b/1", some 2⟩], quote := "" }] }],
+noncomputable def c_s414_1660 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.1660»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.1660», "a", some 0⟩, rules := [{ kind := .effect, who := "old code payment amounts", what := "mapped to new codes to ensure continuity of pricing", cond := ["HCPCS codes are divided or combined"], quote := "mapped to the new codes to ensure" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.1660», "b/1", some 2⟩, rules := [{ kind := .effect, who := "payment amounts", what := "apply to each item described by new codes", cond := ["single code describes multiple items", "separate codes subsequently established"], quote := "continue to apply to each of the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.1660», "b/2", some 3⟩, rules := [{ kind := .effect, who := "payment amounts", what := "weighted average by allowed services of formerly separate codes", cond := ["codes for several items combined into single code"], quote := "average (arithmetic mean), weighted by allowed" }] }],
     worded := [some 0, some 2, some 3] }
 
-noncomputable def c_s405_201 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.201»,
+noncomputable def c_s414_1670 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.1670»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.201», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.201», "a/1", some 1⟩, rules := [{ kind := .effect, who := "CMS", what := "use FDA device categorization for Medicare coverage decisions", quote := "CMS uses the FDA categorization of" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.201», "a/2", some 2⟩, rules := [{ kind := .permission, who := "CMS", what := "consider certain FDA-approved Category B devices for coverage", quote := "CMS may consider for Medicare coverage" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.201», "a/3", some 3⟩, rules := [{ kind := .duty, who := "CMS", what := "identify criteria for coverage in IDE studies", quote := "CMS identifies criteria for coverage of" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.201», "b", some 4⟩, rules := [{ kind := .definition, who := "Category A (Experimental) device", what := "device type with unresolved safety and effectiveness questions", quote := "Category A (Experimental) device refers to" },
-        { kind := .definition, who := "Category B (Nonexperimental/investigational) device", what := "device with resolved incremental risk questions or known safety", quote := "Category B (Nonexperimental/investigational) device refers to" },
-        { kind := .definition, who := "ClinicalTrials.gov", what := "NIH National Library of Medicine online study database", quote := "ClinicalTrials.gov refers to the National" },
-        { kind := .definition, who := "Contractors", what := "entities contracting with CMS to adjudicate Medicare claims", quote := "Contractors refers to Medicare Administrative Contractors" },
-        { kind := .definition, who := "Investigational device exemption (IDE)", what := "FDA-approved application permitting lawful clinical study shipping", refs := [⟨UsLaw.Usc.T21.«s360j», "g", some 48⟩], quote := "Investigational device exemption (IDE) refers to" },
-        { kind := .definition, who := "Routine care items and services", what := "generally available items furnished during clinical study", quote := "Routine care items and services refers" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
+      { loc := ⟨UsLaw.Cfr.T42.«s414.1670», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.1670», "a", some 0⟩, rules := [{ kind := .duty, who := "CMS", what := "perform analysis to determine if item statutorily excluded", when := "at start of HCPCS coding cycle", refs := [⟨UsLaw.Cfr.T42.«s414.1670», "", none⟩], quote := "CMS performs an analysis to determine" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.1670», "a/1", some 1⟩, rules := [{ kind := .duty, who := "CMS", what := "determine whether item is lymphedema compression treatment item", cond := ["item is not excluded by statute"], refs := [⟨UsLaw.Cfr.T42.«s414.1670», "", none⟩], quote := "CMS determines whether the item is" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.1670», "a/2", some 2⟩, rules := [{ kind := .effect, who := "analysis", what := "concluded", cond := ["item is excluded by statute"], refs := [⟨UsLaw.Cfr.T42.«s414.1670», "", none⟩], quote := "the analysis is concluded." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.1670», "b", some 3⟩, rules := [{ kind := .duty, who := "CMS", what := "make preliminary payment determination for item or service", cond := ["preliminary determination is item is lymphedema compression item"], refs := [⟨UsLaw.Cfr.T42.«s414.1670», "", none⟩], quote := "CMS makes a preliminary payment determination" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.1670», "c", some 4⟩, rules := [{ kind := .duty, who := "CMS", what := "post preliminary determinations on CMS.gov", when := "approximately 2 weeks prior to public meeting", refs := [⟨UsLaw.Cfr.T42.«s414.1670», "", none⟩], quote := "CMS posts preliminary benefit category determinations" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.1670», "d", some 5⟩, rules := [{ kind := .duty, who := "CMS", what := "establish determinations through program instructions", when := "after consideration of public consultation at meeting", refs := [⟨UsLaw.Cfr.T42.«s414.1670», "", none⟩], quote := "CMS establishes the benefit category determinations" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s405_203 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.203»,
+noncomputable def c_s414_1680 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.1680»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.203», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.203», "a/1", some 1⟩, rules := [{ kind := .duty, who := "FDA", what := "assign device with approved IDE to Category A", quote := "FDA assigns a device with an" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.203», "a/2", some 2⟩, rules := [{ kind := .duty, who := "FDA", what := "assign device with approved IDE to Category B", quote := "FDA assigns a device with an" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.203», "b", some 3⟩, rules := [{ kind := .duty, who := "FDA", what := "notify CMS of device categorization upon notifying sponsor", when := "when it notifies the sponsor", quote := "FDA notifies CMS, when it notifies" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.203», "c", some 4⟩, rules := [{ kind := .duty, who := "CMS", what := "use device categorization in Medicare coverage decisions", quote := "CMS uses the categorization of the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
+      { loc := ⟨UsLaw.Cfr.T42.«s414.1680», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Medicare", what := "pay for gradient compression items outside frequency limits", exc := ["replacing lost, stolen, or damaged items", "needed for changed medical condition"], refs := [⟨UsLaw.Cfr.T42.«s414.1680», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s414.1680», "c", some 4⟩], quote := "no payment may be made for" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.1680», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.1680», "b/1", some 2⟩, rules := [{ kind := .effect, who := "initial items", what := "maximum three units daytime garments or wraps per affected part", cond := ["reasonable and necessary for treatment"], amt := "3 units", quote := "Three units of daytime gradient compression" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.1680», "b/2", some 3⟩, rules := [{ kind := .effect, who := "initial items", what := "maximum two nighttime garments per affected extremity or part", cond := ["reasonable and necessary for treatment"], amt := "2 garments", quote := "Two garments for nighttime use per" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.1680», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.1680», "c/1", some 5⟩, rules := [{ kind := .effect, who := "replacement items", what := "payment made once every 6 months per affected part", cond := ["reasonable and necessary for treatment"], when := "once every 6 months", quote := "can be made once every 6 months." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.1680», "c/2", some 6⟩, rules := [{ kind := .effect, who := "replacement items", what := "payment made once every 2 years per affected part", cond := ["reasonable and necessary for treatment"], when := "once every 2 years", quote := "can be made once every 2 years." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.1680», "d", some 7⟩, rules := [{ kind := .power, who := "DME MAC", what := "determine quantity of compression bandaging supplies needed by beneficiary", refs := [⟨UsLaw.Cfr.T42.«s414.1680», "", none⟩], quote := "Determinations regarding the quantity of compression" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
 
-noncomputable def c_s405_205 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.205»,
+noncomputable def c_s414_1690 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.1690»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.205», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.205», "a/1", some 1⟩, rules := [{ kind := .duty, who := "FDA", what := "notify CMS of Category B device categorization", cond := ["meets requirements of § 411.15(o) exception"], when := "when it notifies the sponsor", quote := "FDA notifies CMS, when it notifies" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.205», "a/2", some 2⟩, rules := [{ kind := .duty, who := "CMS", what := "use Category B categorization in coverage decisions", cond := ["meets requirements of § 411.15(o) exception"], quote := "CMS uses the categorization of the" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.205», "b", some 3⟩, rules := [{ kind := .duty, who := "FDA", what := "notify sponsor and CMS if device loses exception", cond := ["device no longer meets § 411.15(o) exception"], refs := [⟨UsLaw.Cfr.T42.«s405.205», "a/2", some 2⟩], quote := "FDA notifies the sponsor and CMS" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s405_207 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.207»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.207», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Medicare", what := "pay for services related to noncovered device", cond := ["CMS determines device not reasonable and necessary"], quote := "Medicare payment is not made for" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.207», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.207», "b/1", some 2⟩, rules := [{ kind := .permission, who := "Medicare", what := "pay for covered services treating condition from noncovered device", quote := "Medicare payment may be made for" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.207», "b/2", some 3⟩, rules := [{ kind := .permission, who := "Medicare", what := "pay for routine care items for Category A devices", cond := ["furnished in approved studies meeting § 405.211"], refs := [⟨UsLaw.Cfr.T42.«s405.201», "b", some 4⟩, ⟨UsLaw.Cfr.T42.«s405.211», "", none⟩], quote := "Routine care items and services related" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s405.207», "b/3", some 4⟩, rules := [{ kind := .permission, who := "Medicare", what := "pay for routine care items for Category B devices", cond := ["furnished in approved studies meeting § 405.211"], refs := [⟨UsLaw.Cfr.T42.«s405.201», "b", some 4⟩, ⟨UsLaw.Cfr.T42.«s405.211», "", none⟩], quote := "Routine care items and services related" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s405_209 : Coverage :=
-  { sec := UsLaw.Cfr.T42.«s405.209»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s405.209», "", none⟩, rules := [{ kind := .effect, who := "Medicare payment", what := "based on and capped at amount for equivalent approved device", quote := "based on, and may not exceed" }] }],
+      { loc := ⟨UsLaw.Cfr.T42.«s414.1690», "", none⟩, rules := [{ kind := .power, who := "CMS", what := "adjust payment amounts using competitive bidding information under § 414.210(g)", refs := [⟨UsLaw.Cfr.T42.«s414.1650», "b", some 3⟩, ⟨UsLaw.Cfr.T42.«s414.210», "g", some 37⟩], quote := "payment amounts for lymphedema compression treatment" }] }],
     worded := [none] }
 
-noncomputable def all : List Coverage := [c_s403_914, c_s405_1000, c_s405_1002, c_s405_1004, c_s405_1006, c_s405_1008, c_s405_1010, c_s405_1012, c_s405_1014, c_s405_1016, c_s405_1018, c_s405_1020, c_s405_1022, c_s405_1024, c_s405_1026, c_s405_1028, c_s405_1030, c_s405_1032, c_s405_1034, c_s405_1036, c_s405_1037, c_s405_1038, c_s405_1040, c_s405_1042, c_s405_1044, c_s405_1046, c_s405_1048, c_s405_1050, c_s405_1052, c_s405_1054, c_s405_1056, c_s405_1058, c_s405_1060, c_s405_1062, c_s405_1063, c_s405_1100, c_s405_1102, c_s405_1106, c_s405_1108, c_s405_1110, c_s405_1112, c_s405_1114, c_s405_1116, c_s405_1118, c_s405_1120, c_s405_1122, c_s405_1124, c_s405_1126, c_s405_1128, c_s405_1130, c_s405_1132, c_s405_1134, c_s405_1136, c_s405_1138, c_s405_1140, c_s405_1200, c_s405_1202, c_s405_1204, c_s405_1205, c_s405_1206, c_s405_1208, c_s405_1210, c_s405_1211, c_s405_1212, c_s405_1801, c_s405_1803, c_s405_1804, c_s405_1805, c_s405_1807, c_s405_1809, c_s405_1811, c_s405_1813, c_s405_1814, c_s405_1815, c_s405_1817, c_s405_1819, c_s405_1821, c_s405_1823, c_s405_1825, c_s405_1827, c_s405_1829, c_s405_1831, c_s405_1832, c_s405_1833, c_s405_1834, c_s405_1835, c_s405_1836, c_s405_1837, c_s405_1839, c_s405_1840, c_s405_1842, c_s405_1843, c_s405_1845, c_s405_1847, c_s405_1849, c_s405_1851, c_s405_1853, c_s405_1855, c_s405_1857, c_s405_1859, c_s405_1861, c_s405_1863, c_s405_1865, c_s405_1867, c_s405_1868, c_s405_1869, c_s405_1871, c_s405_1873, c_s405_1875, c_s405_1877, c_s405_1881, c_s405_1883, c_s405_1885, c_s405_1887, c_s405_1889, c_s405_201, c_s405_203, c_s405_205, c_s405_207, c_s405_209]
+noncomputable def c_s414_1700 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.1700»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.1700», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.1700», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Medicare payment", what := "80 percent of actual charge", cond := ["actual charge is less than fee schedule amount"], when := "on or after January 1, 2024", refs := [⟨UsLaw.Cfr.T42.«s414.1700», "", none⟩], quote := "The actual charge for the item" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.1700», "a/2", some 2⟩, rules := [{ kind := .effect, who := "Medicare payment", what := "80 percent of fee schedule amount", cond := ["fee schedule amount is less than actual charge"], when := "on or after January 1, 2024", refs := [⟨UsLaw.Cfr.T42.«s414.1700», "", none⟩], quote := "The fee schedule amount for the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.1700», "b", some 3⟩, rules := [{ kind := .effect, who := "payment amount", what := "single payment amount made per visit", refs := [⟨UsLaw.Cfr.T42.«s414.1700», "", none⟩], quote := "A single payment amount is made" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.1700», "c", some 4⟩, rules := [{ kind := .effect, who := "CMS", what := "used CY 2023 bundled rate updated by CY 2024 percentage", when := "establishing CY 2024 initial payment amount", refs := [⟨UsLaw.Cfr.T42.«s414.1700», "", none⟩], quote := "CMS used the CY 2023 bundled" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.1700», "d", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.1700», "d/1", some 6⟩, rules := [{ kind := .effect, who := "per-visit payment amount", what := "increase annually by current calendar year home health update percentage", when := "annually beginning in 2025", refs := [⟨UsLaw.Cfr.T42.«s414.1700», "", none⟩], quote := "an annual increase in the per-visit" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.1700», "d/2", some 7⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s414_2 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.2», "", none⟩, rules := [{ kind := .definition, who := "AA", what := "anesthesiologist assistant", quote := "AA stands for anesthesiologist assistant" },
+        { kind := .definition, who := "AHPB", what := "adjusted historical payment basis", quote := "AHPB stands for adjusted historical" },
+        { kind := .definition, who := "CF", what := "conversion factor", quote := "CF stands for conversion factor" },
+        { kind := .definition, who := "CRNA", what := "certified registered nurse anesthetist", quote := "CRNA stands for certified registered" },
+        { kind := .definition, who := "CY", what := "calendar year", quote := "CY stands for calendar year" },
+        { kind := .definition, who := "FY", what := "fiscal year", quote := "FY stands for fiscal year" },
+        { kind := .definition, who := "GAF", what := "geographic adjustment factor", quote := "GAF stands for geographic adjustment" },
+        { kind := .definition, who := "GPCI", what := "geographic practice cost index", quote := "GPCI stands for geographic practice" },
+        { kind := .definition, who := "HCPCS", what := "CMS Common Procedure Coding System", quote := "HCPCS stands for CMS Common" },
+        { kind := .definition, who := "Health Professional Shortage Area (HPSA)", what := "area designated under Public Health Service Act", quote := "Health Professional Shortage Area (HPSA) means" },
+        { kind := .definition, who := "Major surgical procedure", what := "surgical procedure with 10-day/90-day global period", quote := "Major surgical procedure means a surgical" },
+        { kind := .definition, who := "RVU", what := "relative value unit", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.2», "1", some 0⟩, rules := [{ kind := .definition, who := "Physician services", what := "professional services of specified medical doctors and chiropractors", quote := "Professional services of doctors of medicine" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.2», "2", some 1⟩, rules := [{ kind := .definition, who := "Physician services", what := "supplies and services covered incident to physician services", refs := [⟨UsLaw.Cfr.T42.«s414.36», "", none⟩], quote := "Supplies and services covered “incident to”" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.2», "3", some 2⟩, rules := [{ kind := .definition, who := "Physician services", what := "outpatient therapy furnished by non-provider person or entity", refs := [⟨UsLaw.Cfr.T42.«s400.202», "", none⟩], quote := "Outpatient physical and occupational therapy services" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.2», "4", some 3⟩, rules := [{ kind := .definition, who := "Physician services", what := "diagnostic x-ray and tests excluding diagnostic lab tests", quote := "Diagnostic x-ray tests and other diagnostic" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.2», "5", some 4⟩, rules := [{ kind := .definition, who := "Physician services", what := "x-ray radium and radioactive isotope therapy services", quote := "X-ray, radium, and radioactive isotope therapy" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.2», "6", some 5⟩, rules := [{ kind := .definition, who := "Physician services", what := "antigens described in section 1861(s)(2)(G) of Act", quote := "Antigens, as described in section 1861(s)(2)(G)" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.2», "7", some 6⟩, rules := [{ kind := .definition, who := "Physician services", what := "bone mass measurement", quote := "Bone mass measurement" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.2», "8", some 7⟩, rules := [{ kind := .definition, who := "Physician services", what := "screening mammography services", quote := "Screening mammography services" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s414_20 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.20»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.20», "a", some 0⟩, rules := [{ kind := .effect, who := "fee schedule amount for participating supplier", what := "RVUs * GAF * CF", refs := [⟨UsLaw.Cfr.T42.«s414.2», "", none⟩, ⟨UsLaw.Cfr.T42.«s414.20», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s414.20», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s414.20», "a/3", some 3⟩], quote := "computed as the product of the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.20», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.20», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.20», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.20», "b", some 4⟩, rules := [{ kind := .effect, who := "fee schedule amount for nonparticipating supplier", what := "0.95 * fee schedule amount under (a)", refs := [⟨UsLaw.Cfr.T42.«s414.20», "a", some 0⟩], quote := "95 percent of the fee schedule" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s414_200 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.200»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.200», "", none⟩, rules := [{ kind := .purpose, who := "CMS", what := "specify payment rules for DME, prosthetics, and orthotics", quote := "This subpart implements sections 1834(a), (h)" }] }],
+    worded := [none] }
+
+noncomputable def c_s414_202 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.202»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.202», "", none⟩, rules := [{ kind := .definition, who := "Complex rehabilitative power-driven wheelchair", what := "power-driven wheelchair classified under paragraph 1 or 2", refs := [⟨UsLaw.Cfr.T42.«s414.202», "1", some 0⟩, ⟨UsLaw.Cfr.T42.«s414.202», "2", some 1⟩], quote := "Complex rehabilitative power-driven wheelchair means a" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.202», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.202», "2", some 1⟩, rules := [{ kind := .definition, who := "Covered item update", what := "percentage increase in CPI-U for 12 months ending June", quote := "Covered item update means the percentage" },
+        { kind := .definition, who := "Durable medical equipment", what := "equipment meeting repeated use, lifespan, medical purpose, home suitability", refs := [⟨UsLaw.Cfr.T42.«s414.202», "3", some 2⟩, ⟨UsLaw.Cfr.T42.«s414.202», "4", some 3⟩, ⟨UsLaw.Cfr.T42.«s414.202», "5", some 4⟩], quote := "Durable medical equipment means equipment, furnished" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.202», "3", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.202», "4", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.202», "5", some 4⟩, rules := [{ kind := .definition, who := "Prosthetic and orthotic devices", what := "specified replacement devices, cataract eyeglasses, and braces; excludes nutrients", quote := "Prosthetic and orthotic devices means— (1)" },
+        { kind := .definition, who := "Region", what := "BEA areas for 414.210(g), or contractor service areas for 414.228", refs := [⟨UsLaw.Cfr.T42.«s414.210», "g", some 37⟩, ⟨UsLaw.Cfr.T42.«s414.228», "", none⟩], quote := "Region means, for the purpose of" },
+        { kind := .definition, who := "Rural area", what := "area where 50 percent is outside MSA, or designated low-density", refs := [⟨UsLaw.Cfr.T42.«s414.210», "g", some 37⟩], quote := "Rural area means, for the purpose" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s414_21 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.21»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.21», "", none⟩, rules := [{ kind := .effect, who := "Medicare payment", what := "be lesser of actual charge or fee schedule", quote := "based on the lesser of the" }] }],
+    worded := [none] }
+
+noncomputable def c_s414_210 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.210»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.210», "a", some 0⟩, rules := [{ kind := .effect, who := "Medicare", what := "pays 80 percent of lesser of actual charge or fee schedule", exc := ["c", "d", "g"], when := "on or after January 1, 1989", refs := [⟨UsLaw.Cfr.T42.«s414.210», "c", some 13⟩, ⟨UsLaw.Cfr.T42.«s414.210», "d", some 14⟩, ⟨UsLaw.Cfr.T42.«s414.210», "g", some 37⟩, ⟨UsLaw.Cfr.T42.«s414.210», "e", some 15⟩, ⟨UsLaw.Cfr.T42.«s414.210», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s414.210», "a/2", some 2⟩], quote := "Medicare pays for durable medical equipment" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.210», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.210», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.210», "b/1", some 4⟩, rules := [{ kind := .duty, who := "carrier", what := "determines fee schedules for specified equipment and device classes", refs := [⟨UsLaw.Cfr.T42.«s414.210», "b/1/i", some 5⟩, ⟨UsLaw.Cfr.T42.«s414.210», "b/1/ii", some 6⟩, ⟨UsLaw.Cfr.T42.«s414.210», "b/1/iii", some 7⟩, ⟨UsLaw.Cfr.T42.«s414.210», "b/1/iv", some 8⟩, ⟨UsLaw.Cfr.T42.«s414.210», "b/1/v", some 9⟩, ⟨UsLaw.Cfr.T42.«s414.210», "b/1/vi", some 10⟩, ⟨UsLaw.Cfr.T42.«s414.210», "b/1/vii", some 11⟩], quote := "The carrier determines fee schedules for" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.210», "b/1/i", some 5⟩, rules := [{ kind := .other, who := "carrier", what := "determines fee schedule for inexpensive or routinely purchased items", refs := [⟨UsLaw.Cfr.T42.«s414.220», "", none⟩], quote := "Inexpensive or routinely purchased items" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.210», "b/1/ii", some 6⟩, rules := [{ kind := .other, who := "carrier", what := "determines fee schedule for items requiring frequent and substantial servicing", refs := [⟨UsLaw.Cfr.T42.«s414.222», "", none⟩], quote := "Items requiring frequent and substantial servicing" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.210», "b/1/iii", some 7⟩, rules := [{ kind := .other, who := "carrier", what := "determines fee schedule for certain customized items", refs := [⟨UsLaw.Cfr.T42.«s414.224», "", none⟩], quote := "Certain customized items, as specified" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.210», "b/1/iv", some 8⟩, rules := [{ kind := .other, who := "carrier", what := "determines fee schedule for oxygen and oxygen equipment", refs := [⟨UsLaw.Cfr.T42.«s414.226», "", none⟩], quote := "Oxygen and oxygen equipment, as specified" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.210», "b/1/v", some 9⟩, rules := [{ kind := .other, who := "carrier", what := "determines fee schedule for prosthetic and orthotic devices", refs := [⟨UsLaw.Cfr.T42.«s414.228», "", none⟩], quote := "Prosthetic and orthotic devices, as specified" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.210», "b/1/vi", some 10⟩, rules := [{ kind := .other, who := "carrier", what := "determines fee schedule for other DME capped rental items", refs := [⟨UsLaw.Cfr.T42.«s414.229», "", none⟩], quote := "Other durable medical equipment (capped rental" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.210», "b/1/vii", some 11⟩, rules := [{ kind := .other, who := "carrier", what := "determines fee schedule for TENS devices", refs := [⟨UsLaw.Cfr.T42.«s414.232», "", none⟩], quote := "Transcutaneous electrical nerve stimulators (TENS)" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.210», "b/2", some 12⟩, rules := [{ kind := .power, who := "CMS", what := "designates items in each equipment or device class through instructions", quote := "CMS designates the items in each" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.210», "c", some 13⟩, rules := [{ kind := .effect, who := "Medicare", what := "pays qualifying HHAs 80 percent of determined fee schedule", refs := [⟨UsLaw.Cfr.T42.«s413.13», "a", some 0⟩], quote := "are paid on the basis of 80 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.210», "d", some 14⟩, rules := [{ kind := .prohibition, who := "CMS and carrier", what := "must not establish special reasonable charge based on inherent reasonableness", when := "January 1, 1989 to January 1, 1991", refs := [⟨UsLaw.Cfr.T42.«s405.502», "g", some 39⟩], quote := "neither CMS nor a carrier may establish" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.210», "e", some 15⟩, rules := [{ kind := .duty, who := "carrier", what := "pays reasonable and necessary charges for beneficiary-owned equipment servicing", exc := ["e/iii"], refs := [⟨UsLaw.Cfr.T42.«s414.210», "e/2/i", some 18⟩, ⟨UsLaw.Cfr.T42.«s414.210», "e/2/ii", some 19⟩, ⟨UsLaw.Cfr.T42.«s414.210», "e/2/iii", some 20⟩], quote := "the carrier pays the reasonable and necessary" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.210», "e/2/i", some 18⟩, rules := [{ kind := .prohibition, who := "carrier", what := "must not make payments during first 6 months post-rental period", refs := [⟨UsLaw.Cfr.T42.«s414.226», "a/1", some 1⟩], quote := "no payments are made" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.210», "e/2/ii", some 19⟩, rules := [{ kind := .permission, who := "carrier", what := "may pay for 30 minutes routine servicing labor during month one", quote := "payment may be made during the first" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.210», "e/2/iii", some 20⟩, rules := [{ kind := .duty, who := "supplier", what := "inspects equipment at beneficiary home during first month of period", quote := "The supplier must visit the beneficiary's home" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.210», "e/3/i", some 22⟩, rules := [{ kind := .exemption, who := "carrier", what := "does not pay servicing for items requiring frequent substantial servicing", refs := [⟨UsLaw.Cfr.T42.«s414.222», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s414.210», "e", some 15⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.210», "e/3/ii", some 23⟩, rules := [{ kind := .duty, who := "supplier", what := "furnishes replacement equipment at no cost if carrier determines short lifetime", refs := [⟨UsLaw.Cfr.T42.«s414.229», "f/2", some 27⟩, ⟨UsLaw.Cfr.T42.«s414.210», "f/1", some 33⟩], quote := "A supplier that transfers title to a" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.210», "e/5/i", some 28⟩, rules := [{ kind := .prohibition, who := "carrier", what := "must not make payments during first 6 months post-rental period", refs := [⟨UsLaw.Cfr.T42.«s414.226», "a/1", some 1⟩], quote := "no payments are made" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.210», "e/5/ii", some 29⟩, rules := [{ kind := .permission, who := "carrier", what := "may pay routine maintenance and servicing fee during month one", when := "on or after July 1, 2010", quote := "payment may be made during the first" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.210», "e/5/iii", some 30⟩, rules := [{ kind := .effect, who := "carrier", what := "caps servicing fee at 10 percent of concentrator purchase price", amt := "<= 10% purchase price", quote := "Payment for maintenance and servicing is made" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.210», "e/5/iv", some 31⟩, rules := [{ kind := .duty, who := "supplier", what := "inspects equipment at beneficiary home during first month of period", quote := "The supplier must visit the beneficiary's home" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.210», "f/1", some 33⟩, rules := [{ kind := .power, who := "CMS or carrier", what := "determines reasonable useful lifetime of DME or prosthetics and orthotics", amt := ">= 5 years", quote := "The reasonable useful lifetime of DME or" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.210», "f/2", some 34⟩, rules := [{ kind := .effect, who := "Medicare", what := "pays replacement oxygen equipment under section 414.226(a)", refs := [⟨UsLaw.Cfr.T42.«s414.226», "a", some 0⟩], quote := "payment is made in accordance with § 414.226(a)" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.210», "f/3", some 35⟩, rules := [{ kind := .effect, who := "Medicare", what := "pays replacement capped rental item under section 414.229(a)(2) or (a)(3)", refs := [⟨UsLaw.Cfr.T42.«s414.229», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s414.229», "a/3", some 3⟩], quote := "payment is made in accordance with § 414.229(a)(2)" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.210», "f/4", some 36⟩, rules := [{ kind := .effect, who := "Medicare", what := "pays replacement equipment for other beneficiary-owned items on purchase basis", quote := "payment is made on a purchase basis" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.210», "g/1/v", some 43⟩, rules := [{ kind := .effect, who := "carrier", what := "adjusts rural contiguous US fee schedule to 110 percent national average", when := "before February 28, 2022", amt := "110% national average price", quote := "adjusted to 110 percent of the national" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.210», "g/2/i/A", some 46⟩, rules := [{ kind := .other, who := "CMS", what := "uses average single payment amounts for noncontiguous CBAs in adjustment", quote := "The average of the single payment amounts" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.210», "g/2/i/B", some 47⟩, rules := [{ kind := .other, who := "CMS", what := "uses 110 percent of national average price in adjustment", quote := "110 percent of the national average price" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.210», "g/6/ii/C", some 62⟩, rules := [{ kind := .other, who := "CMS", what := "groups power wheelchairs for price inversion adjustment", quote := "Power wheelchairs (HCPCS codes K0813, K0814" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.210», "g/6/ii/D", some 63⟩, rules := [{ kind := .other, who := "CMS", what := "groups seat lift mechanisms for price inversion adjustment", quote := "Seat lift mechanisms (HCPCS codes E0627" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.210», "g/6/ii/E", some 64⟩, rules := [{ kind := .other, who := "CMS", what := "groups TENS devices for price inversion adjustment", quote := "TENS devices (HCPCS codes E0720 and" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.210», "g/6/ii/F", some 65⟩, rules := [{ kind := .other, who := "CMS", what := "groups walkers for price inversion adjustment", quote := "Walkers (HCPCS codes E0130, E0135" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.210», "g/9/vi", some 75⟩, rules := [{ kind := .effect, who := "carrier", what := "adjusts fee schedule to adjusted payment amount under paragraph (g)", when := "on or after January 1, 2024", quote := "based on the fee schedule amount for" }] }],
+    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 18, some 19, some 20, some 22, some 23, some 28, some 29, some 30, some 31, some 33, some 34, some 35, some 36, some 43, some 46, some 47, some 62, some 63, some 64, some 65, some 75] }
+
+noncomputable def c_s414_22 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.22»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.22», "", none⟩, rules := [{ kind := .duty, who := "CMS", what := "establish RVUs for physician work, practice expense, malpractice", quote := "CMS establishes RVUs for physicians'" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.22», "a", some 0⟩, rules := [{ kind := .procedure, who := "CMS", what := "establish physician work RVUs using relative value scale", refs := [⟨UsLaw.Cfr.T42.«s414.46», "", none⟩], quote := "Physician work RVUs are established using" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.22», "a/2/ii", some 4⟩, rules := [{ kind := .procedure, who := "CMS", what := "base radiology RVUs on statutory relative value scale", refs := [⟨UsLaw.Cfr.T42.«s414.22», "b/2/i", some 8⟩, ⟨UsLaw.Cfr.T42.«s414.22», "b/2/ii", some 9⟩], quote := "CMS bases the RVUs for all" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.22», "b/2/i", some 8⟩, rules := [{ kind := .procedure, who := "CMS", what := "multiply specialty average PE percentage by specialty service proportion", quote := "Multiply the average practice expense percentage" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.22», "b/2/ii", some 9⟩, rules := [{ kind := .procedure, who := "CMS", what := "compute resource-based PE RVUs across two levels", when := "in 2002 and subsequent years", quote := "Add the products for all specialties." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.22», "b/5/i/A", some 16⟩, rules := [{ kind := .effect, who := "CMS", what := "apply facility practice expense RVUs to listed facility services", refs := [⟨UsLaw.Cfr.T42.«s412.2», "c/5", some 12⟩, ⟨UsLaw.Cfr.T42.«s410.78», "", none⟩], quote := "The facility practice expense RVUs apply" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.22», "b/5/i/B", some 17⟩, rules := [{ kind := .effect, who := "CMS", what := "apply nonfacility PE RVUs to locations outside facility list", refs := [⟨UsLaw.Cfr.T42.«s414.22», "b/5/i/A", some 16⟩], quote := "The nonfacility practice expense RVUs apply" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.22», "b/5/i/C", some 18⟩, rules := [{ kind := .effect, who := "CMS", what := "pay outpatient therapy and CORF services using nonfacility PE RVUs", quote := "Outpatient therapy services (including physical therapy," }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.22», "b/6/iii", some 23⟩, rules := [{ kind := .procedure, who := "CMS", what := "consider survey data submitted by specified deadlines for PE RVUs", when := "by March 1, 2004; by March 1, 2005", quote := "CMS will consider for use in" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.22», "c/1", some 25⟩, rules := [{ kind := .procedure, who := "CMS", what := "compute malpractice RVUs applying historical percentages to 1991 base", quote := "Malpractice insurance RVUs are computed for" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.22», "c/2", some 26⟩, rules := [{ kind := .procedure, who := "CMS", what := "compute average historical malpractice percentage summing specialty products", quote := "Multiply the average malpractice insurance percentage" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.22», "c/3", some 29⟩, rules := [{ kind := .procedure, who := "CMS", what := "base malpractice RVUs on relative malpractice insurance resources", when := "in the year 2000 and subsequent years", quote := "malpractice RVUs are based on the" }] }],
+    worded := [none, some 0, some 4, some 8, some 9, some 16, some 17, some 18, some 23, some 25, some 26, some 29] }
+
+noncomputable def c_s414_220 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.220»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.220», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Inexpensive equipment", what := "equipment average purchase price <= $150 during July 1986 through June 1987", quote := "Inexpensive equipment means equipment the average" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.220», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Routinely purchased equipment", what := "equipment acquired by purchase nationally >= 75% July 1986 through June 1987", quote := "Routinely purchased equipment means equipment that" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.220», "a/3", some 3⟩, rules := [{ kind := .definition, who := "accessories", what := "meet definitions of inexpensive and routinely purchased equipment", when := "after 1993-12-31", refs := [⟨UsLaw.Cfr.T42.«s414.222», "", none⟩, ⟨UsLaw.Cfr.T42.«s414.220», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s414.220», "a/2", some 2⟩], quote := "accessories used in conjunction with a" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.220», "b/1", some 5⟩, rules := [{ kind := .effect, who := "Medicare", what := "payment made on rental basis or purchase lump sum", exc := ["payment exceeds purchase fee schedule amount"], refs := [⟨UsLaw.Cfr.T42.«s414.220», "b/3", some 7⟩], quote := "payment for inexpensive and routinely purchased" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.220», "b/2", some 6⟩, rules := [{ kind := .effect, who := "Medicare", what := "payment made using inexpensive and routinely purchased methodology", when := "after 1993-12-31", quote := "payment for ostomy supplies, tracheostomy supplies," }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.220», "b/3", some 7⟩, rules := [{ kind := .prohibition, who := "Medicare", what := "total payments for item must not exceed purchase fee schedule amount", quote := "total amount of payments made for" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.220», "c", some 8⟩, rules := [{ kind := .effect, who := "carrier", what := "fee schedule amount is local payment amount", when := "1989 through 1990", refs := [⟨UsLaw.Cfr.T42.«s414.220», "c/1", some 9⟩, ⟨UsLaw.Cfr.T42.«s414.220», "c/2", some 10⟩], quote := "fee schedule amount for payment of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.220», "c/1", some 9⟩, rules := [{ kind := .duty, who := "carrier", what := "determine average reasonable charge based on mean of allowed charges", refs := [⟨UsLaw.Cfr.T42.«s414.220», "c", some 8⟩], quote := "carrier determines the average reasonable charge" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.220», "c/2", some 10⟩, rules := [{ kind := .duty, who := "carrier", what := "adjust determined amount by CPI-U change for ending December 1987", refs := [⟨UsLaw.Cfr.T42.«s414.220», "c/1", some 9⟩], quote := "carrier adjusts the amount determined under" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.220», "d", some 11⟩, rules := [{ kind := .effect, who := "local payment amounts", what := "updated annually by covered item update; reduced by 1% for 1991-1992", when := "after 1990", quote := "local payment amounts of the preceding" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.220», "e", some 12⟩, rules := [{ kind := .effect, who := "fee schedule amounts", what := "equal to national limited payment amount", when := "after 1990", refs := [⟨UsLaw.Cfr.T42.«s414.220», "f", some 13⟩], quote := "fee schedule amounts are equal to" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.220», "f", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.220», "f/1", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.220», "f/1/i", some 15⟩, rules := [{ kind := .effect, who := "national limited payment amount", what := "100% of local payment amount", cond := ["local amount between 85% and 100% of weighted average"], when := "1991", quote := "100 percent of the local payment" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.220», "f/1/ii", some 16⟩, rules := [{ kind := .effect, who := "national limited payment amount", what := "67% local amount plus 33% weighted average", cond := ["local amount exceeds weighted average"], when := "1991", quote := "sum of 67 percent of the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.220», "f/1/iii", some 17⟩, rules := [{ kind := .effect, who := "national limited payment amount", what := "67% local amount plus 33% of 85% weighted average", cond := ["local amount < 85% of weighted average"], when := "1991", quote := "sum of 67 percent of the local payment amount plus 33 percent of 85" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.220», "f/2", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.220», "f/2/i", some 19⟩, rules := [{ kind := .effect, who := "national limited payment amount", what := "100% of local payment amount", cond := ["local amount between 85% and 100% of weighted average"], when := "1992", quote := "100 percent of the local payment" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.220», "f/2/ii", some 20⟩, rules := [{ kind := .effect, who := "national limited payment amount", what := "33% local amount plus 67% weighted average", cond := ["local amount exceeds weighted average"], when := "1992", quote := "sum of 33 percent of the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.220», "f/2/iii", some 21⟩, rules := [{ kind := .effect, who := "national limited payment amount", what := "33% local amount plus 67% of 85% weighted average", cond := ["local amount < 85% of weighted average"], when := "1992", quote := "sum of 33 percent of the local payment amount plus 67 percent of 85" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.220», "f/3", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.220», "f/3/i", some 23⟩, rules := [{ kind := .effect, who := "national limited payment amount", what := "100% of local payment amount", cond := ["local amount between 85% and 100% of weighted average"], when := "1993", quote := "100 percent of the local payment" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.220», "f/3/ii", some 24⟩, rules := [{ kind := .effect, who := "national limited payment amount", what := "100% of weighted average of all local payment amounts", cond := ["local amount exceeds weighted average"], when := "1993", quote := "100 percent of the weighted average" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.220», "f/3/iii", some 25⟩, rules := [{ kind := .effect, who := "national limited payment amount", what := "85% of weighted average of all local payment amounts", cond := ["local amount < 85% of weighted average"], when := "1993", quote := "85 percent of the weighted average" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.220», "f/4", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.220», "f/4/i", some 27⟩, rules := [{ kind := .effect, who := "national limited payment amount", what := "100% of local payment amount", cond := ["local amount between 85% and 100% of median"], when := "after 1993", quote := "100 percent of the local payment" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.220», "f/4/ii", some 28⟩, rules := [{ kind := .effect, who := "national limited payment amount", what := "100% of median of all local payment amounts", cond := ["local payment amount exceeds median"], when := "after 1993", quote := "100 percent of the median of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.220», "f/4/iii", some 29⟩, rules := [{ kind := .effect, who := "national limited payment amount", what := "85% of median of all local payment amounts", cond := ["local payment amount < 85% of median"], when := "after 1993", quote := "85 percent of the median of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.220», "g", some 30⟩, rules := [{ kind := .effect, who := "national limited payment amount", what := "computed based on local 1992 charges increased by updates", when := "after 1993-12-31", scope := "surgical dressings", quote := "national limited payment amount is computed" }] }],
+    worded := [some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30] }
+
+noncomputable def c_s414_222 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.222»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.222», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.222», "a/1", some 1⟩, rules := [{ kind := .definition, who := "items requiring frequent and substantial servicing", what := "ventilators except continuous airway pressure or bi-level respiratory assist devices", quote := "Ventilators (except those that are either" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.222», "a/2", some 2⟩, rules := [{ kind := .definition, who := "items requiring frequent and substantial servicing", what := "continuous and intermittent positive pressure breathing machines", quote := "Continuous and intermittent positive pressure breathing" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.222», "a/3", some 3⟩, rules := [{ kind := .definition, who := "items requiring frequent and substantial servicing", what := "continuous passive motion machines", quote := "Continuous passive motion machines." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.222», "a/4", some 4⟩, rules := [{ kind := .definition, who := "items requiring frequent and substantial servicing", what := "other items specified in CMS program instructions", quote := "Other items specified in CMS program" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.222», "a/5", some 5⟩, rules := [{ kind := .definition, who := "items requiring frequent and substantial servicing", what := "other items identified by the carrier", quote := "Other items identified by the carrier." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.222», "b", some 6⟩, rules := [{ kind := .effect, who := "Medicare", what := "rental payments made monthly until medical necessity ends", scope := "frequent and substantial servicing items", quote := "Rental payments for items requiring frequent" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.222», "c", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.222», "c/1", some 8⟩, rules := [{ kind := .duty, who := "carrier", what := "determine average reasonable rental charge based on mean allowed charges", when := "1989 through 1990", refs := [⟨UsLaw.Cfr.T42.«s414.222», "c/2", some 9⟩], quote := "carrier determines the average reasonable charge" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.222», "c/2", some 9⟩, rules := [{ kind := .duty, who := "carrier", what := "adjust rental amounts by CPI-U change ending December 1987", when := "1989 through 1990", refs := [⟨UsLaw.Cfr.T42.«s414.222», "c/1", some 8⟩], quote := "carrier adjusts the amounts determined under" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.222», "d", some 10⟩, rules := [{ kind := .effect, who := "fee schedules", what := "determined using methodology in § 414.220(d), (e), and (f)", when := "after 1990", refs := [⟨UsLaw.Cfr.T42.«s414.220», "d", some 11⟩, ⟨UsLaw.Cfr.T42.«s414.220», "e", some 12⟩, ⟨UsLaw.Cfr.T42.«s414.220», "f", some 13⟩], quote := "fee schedules are determined using the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.222», "e", some 11⟩, rules := [{ kind := .procedure, who := "carrier", what := "count rental period from first month of continuous rental", when := "after 1993-12-31", quote := "rental period begins with the first" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.222», "f", some 12⟩, rules := [{ kind := .definition, who := "multi-function ventilator", what := "ventilator under (a)(1) performing additional necessary functions classified elsewhere", refs := [⟨UsLaw.Cfr.T42.«s414.222», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s414.220», "", none⟩, ⟨UsLaw.Cfr.T42.«s414.226», "", none⟩, ⟨UsLaw.Cfr.T42.«s414.229», "", none⟩], quote := "multi-function ventilator is a ventilator as" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.222», "f/3/ii", some 17⟩, rules := [{ kind := .effect, who := "Medicare", what := "monthly cost for additional function calculated per cited formula", refs := [⟨UsLaw.Cfr.T42.«s414.210», "g", some 37⟩, ⟨UsLaw.Cfr.T42.«s414.220», "", none⟩, ⟨UsLaw.Cfr.T42.«s414.220», "c", some 8⟩, ⟨UsLaw.Cfr.T42.«s414.220», "d", some 11⟩, ⟨UsLaw.Cfr.T42.«s414.220», "e", some 12⟩, ⟨UsLaw.Cfr.T42.«s414.220», "f", some 13⟩, ⟨UsLaw.Cfr.T42.«s414.226», "e", some 39⟩, ⟨UsLaw.Cfr.T42.«s414.226», "f", some 52⟩, ⟨UsLaw.Cfr.T42.«s414.229», "c", some 10⟩], quote := "monthly cost is equal to the fee" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.222», "f/2", some 14⟩, rules := [{ kind := .effect, who := "Medicare", what := "monthly rental fee schedule amount equals base ventilator plus additional functions", when := "after 2018-12-31", refs := [⟨UsLaw.Cfr.T42.«s414.222», "c", some 7⟩, ⟨UsLaw.Cfr.T42.«s414.222», "d", some 10⟩, ⟨UsLaw.Cfr.T42.«s414.222», "f/1", some 13⟩, ⟨UsLaw.Cfr.T42.«s414.222», "f/3", some 15⟩], quote := "monthly rental fee schedule amount for" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.222», "f/3", some 15⟩, rules := [{ kind := .effect, who := "Medicare", what := "monthly cost equals monthly rental fee schedule amount plus update", scope := "functions classified under § 414.222 pre-1994", refs := [⟨UsLaw.Cfr.T42.«s414.222», "c", some 7⟩, ⟨UsLaw.Cfr.T42.«s414.222», "d", some 10⟩], quote := "monthly cost is equal to the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 17] }
+
+noncomputable def c_s414_224 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.224»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.224», "a", some 0⟩, rules := [{ kind := .definition, who := "customized item", what := "item uniquely constructed or substantially modified for specific beneficiary under orders", refs := [⟨UsLaw.Cfr.T42.«s414.224», "b", some 1⟩], quote := "To be considered a customized item" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.224», "b", some 1⟩, rules := [{ kind := .effect, who := "carrier", what := "payment made lump sum for purchase based on individual consideration", refs := [⟨UsLaw.Cfr.T42.«s414.224», "a", some 0⟩], quote := "Payment is made on a lump" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s414_226 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.226»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "a", some 0⟩, rules := [{ kind := .effect, who := "CMS", what := "pay monthly fee schedule amount for rental or purchase", refs := [⟨UsLaw.Cfr.T42.«s414.230», "", none⟩], quote := "Payment for rental of oxygen" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "b/1", some 4⟩, rules := [{ kind := .effect, who := "CMS", what := "separate monthly fee schedule amounts calculated", when := "prior to 2007", refs := [⟨UsLaw.Cfr.T42.«s414.226», "b/1/i", some 5⟩, ⟨UsLaw.Cfr.T42.«s414.226», "b/1/ii", some 6⟩, ⟨UsLaw.Cfr.T42.«s414.226», "b/1/iii", some 7⟩, ⟨UsLaw.Cfr.T42.«s414.226», "b/1/iv", some 8⟩], quote := "Monthly fee schedule amounts are separately" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "b/1/i", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "b/1/ii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "b/1/iii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "b/1/iv", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "b/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "b/2/i", some 10⟩, rules := [{ kind := .duty, who := "carrier", what := "determine base local average monthly payment rate", when := "for 1989 and 1990", refs := [⟨UsLaw.Cfr.T42.«s414.226», "b/2/i/A", some 11⟩, ⟨UsLaw.Cfr.T42.«s414.226», "b/2/i/B", some 12⟩], quote := "carrier determines the base local average" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "b/2/i/A", some 11⟩, rules := [{ kind := .effect, who := "carrier", what := "exclude purchase charges for oxygen systems", refs := [⟨UsLaw.Cfr.T42.«s414.226», "b/1/i", some 5⟩], quote := "Purchase charges for oxygen systems are" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "b/2/i/B", some 12⟩, rules := [{ kind := .effect, who := "carrier", what := "exclude purchase charges for portable equipment", refs := [⟨UsLaw.Cfr.T42.«s414.226», "b/1/ii", some 6⟩], quote := "Purchase charges for portable equipment are" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "b/2/ii", some 13⟩, rules := [{ kind := .duty, who := "carrier", what := "determine local monthly payment amount", when := "for 1989 and 1990", quote := "carrier determines the local monthly payment" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "b/3", some 14⟩, rules := [{ kind := .effect, who := "CMS", what := "determine contents fee schedule amounts under 414.220", when := "1991 through 2006", refs := [⟨UsLaw.Cfr.T42.«s414.226», "b/1/iii", some 7⟩, ⟨UsLaw.Cfr.T42.«s414.226», "b/1/iv", some 8⟩, ⟨UsLaw.Cfr.T42.«s414.220», "d", some 11⟩, ⟨UsLaw.Cfr.T42.«s414.220», "e", some 12⟩, ⟨UsLaw.Cfr.T42.«s414.220», "f", some 13⟩], quote := "fee schedule amounts for items described" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "b/4", some 15⟩, rules := [{ kind := .effect, who := "CMS", what := "determine equipment fee schedule amounts under 414.220", when := "1991 through 2006", refs := [⟨UsLaw.Cfr.T42.«s414.226», "b/1/i", some 5⟩, ⟨UsLaw.Cfr.T42.«s414.226», "b/1/ii", some 6⟩, ⟨UsLaw.Cfr.T42.«s414.220», "d", some 11⟩, ⟨UsLaw.Cfr.T42.«s414.220», "e", some 12⟩, ⟨UsLaw.Cfr.T42.«s414.220», "f", some 13⟩], quote := "fee schedule amounts for items described" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "b/5", some 16⟩, rules := [{ kind := .effect, who := "CMS", what := "reduce fee schedule amounts under 1834(a)(21)(A)", when := "2005 and 2006", refs := [⟨UsLaw.Cfr.T42.«s414.226», "b/4", some 15⟩], quote := "fee schedule amounts determined under paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "c/1", some 18⟩, rules := [{ kind := .effect, who := "CMS", what := "calculate national limited monthly payment rates", when := "for 2007", refs := [⟨UsLaw.Cfr.T42.«s414.226», "c/1/i", some 19⟩, ⟨UsLaw.Cfr.T42.«s414.226», "c/1/ii", some 20⟩, ⟨UsLaw.Cfr.T42.«s414.226», "c/1/iii", some 21⟩, ⟨UsLaw.Cfr.T42.«s414.226», "c/1/iv", some 22⟩, ⟨UsLaw.Cfr.T42.«s414.226», "c/1/v", some 23⟩], quote := "national limited monthly payment rates are" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "c/1/i", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "c/1/ii", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "c/1/iii", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "c/1/iv", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "c/1/v", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "c/2", some 24⟩, rules := [{ kind := .effect, who := "CMS", what := "set rate equal to weighted average minus $1.44", amt := "$1.44", refs := [⟨UsLaw.Cfr.T42.«s414.226», "c/1/i", some 19⟩, ⟨UsLaw.Cfr.T42.«s414.226», "b/5", some 16⟩], quote := "rate for items described in paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "c/3", some 25⟩, rules := [{ kind := .effect, who := "CMS", what := "set rate equal to weighted average fee schedule amount", refs := [⟨UsLaw.Cfr.T42.«s414.226», "c/1/ii", some 20⟩, ⟨UsLaw.Cfr.T42.«s414.226», "b/5", some 16⟩], quote := "equal to the weighted average of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "c/4", some 26⟩, rules := [{ kind := .effect, who := "CMS", what := "rate = rate under (c)(5) * 24 / 36", refs := [⟨UsLaw.Cfr.T42.«s414.226», "c/1/iii", some 21⟩, ⟨UsLaw.Cfr.T42.«s414.226», "c/5", some 27⟩], quote := "multiplied by 24, and divided" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "c/5", some 27⟩, rules := [{ kind := .effect, who := "CMS", what := "rate = 50 percent of weighted average amount", refs := [⟨UsLaw.Cfr.T42.«s414.226», "c/1/iv", some 22⟩, ⟨UsLaw.Cfr.T42.«s414.226», "c/1/v", some 23⟩, ⟨UsLaw.Cfr.T42.«s414.226», "b/3", some 14⟩, ⟨UsLaw.Cfr.T42.«s414.226», "b/1/iii", some 7⟩], quote := "equal to 50 percent of the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "c/6", some 28⟩, rules := [{ kind := .duty, who := "CMS", what := "adjust national limited monthly payment rate annually", when := "2008 through 2018", refs := [⟨UsLaw.Cfr.T42.«s414.226», "c/1/i", some 19⟩], quote := "CMS makes an annual adjustment to" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "d/1", some 30⟩, rules := [{ kind := .effect, who := "CMS", what := "pay fee schedule amount when beneficiary rents stationary equipment", when := "2007 through 2018", refs := [⟨UsLaw.Cfr.T42.«s414.226», "c/1/i", some 19⟩], quote := "paid when the beneficiary rents stationary" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "d/2", some 31⟩, rules := [{ kind := .effect, who := "CMS", what := "pay fee schedule amount when beneficiary rents portable equipment", when := "2007 through 2018", refs := [⟨UsLaw.Cfr.T42.«s414.226», "c/1/ii", some 20⟩, ⟨UsLaw.Cfr.T42.«s414.226», "c/1/iii", some 21⟩, ⟨UsLaw.Cfr.T42.«s414.226», "g/2", some 70⟩], quote := "paid when the beneficiary rents portable" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "d/3", some 32⟩, rules := [{ kind := .effect, who := "CMS", what := "pay stationary contents fee schedule amount", cond := ["beneficiary owns stationary equipment", "or beneficiary rents stationary equipment after 36-month cap"], when := "2007 through 2018", refs := [⟨UsLaw.Cfr.T42.«s414.226», "c/1/iv", some 22⟩, ⟨UsLaw.Cfr.T42.«s414.226», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s414.226», "d/3/i", some 33⟩, ⟨UsLaw.Cfr.T42.«s414.226», "d/3/ii", some 34⟩], quote := "fee schedule amount for items described" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "d/3/i", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "d/3/ii", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "d/4", some 35⟩, rules := [{ kind := .effect, who := "CMS", what := "pay portable contents fee schedule amount", cond := ["beneficiary owns equipment", "or rents equipment without stationary", "or rents equipment after cap"], when := "2007 through 2018", refs := [⟨UsLaw.Cfr.T42.«s414.226», "c/1/v", some 23⟩, ⟨UsLaw.Cfr.T42.«s414.226», "c/1/ii", some 20⟩, ⟨UsLaw.Cfr.T42.«s414.226», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s414.226», "d/4/i", some 36⟩, ⟨UsLaw.Cfr.T42.«s414.226», "d/4/ii", some 37⟩, ⟨UsLaw.Cfr.T42.«s414.226», "d/4/iii", some 38⟩], quote := "fee schedule amount for items described" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "d/4/i", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "d/4/ii", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "d/4/iii", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "e/1", some 40⟩, rules := [{ kind := .effect, who := "CMS", what := "calculate national limited monthly payment rates", when := "for 2019", refs := [⟨UsLaw.Cfr.T42.«s414.226», "e/1/i", some 41⟩, ⟨UsLaw.Cfr.T42.«s414.226», "e/1/ii", some 42⟩, ⟨UsLaw.Cfr.T42.«s414.226», "e/1/iii", some 43⟩, ⟨UsLaw.Cfr.T42.«s414.226», "e/1/iv", some 44⟩, ⟨UsLaw.Cfr.T42.«s414.226», "e/1/v", some 45⟩, ⟨UsLaw.Cfr.T42.«s414.226», "e/1/vi", some 46⟩, ⟨UsLaw.Cfr.T42.«s414.226», "e/1/vii", some 47⟩], quote := "national limited monthly payment rates are" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "e/1/i", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "e/1/ii", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "e/1/iii", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "e/1/iv", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "e/1/v", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "e/1/vi", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "e/1/vii", some 47⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "e/2", some 48⟩, rules := [{ kind := .effect, who := "CMS", what := "determine monthly payment rates under 414.210(g)", refs := [⟨UsLaw.Cfr.T42.«s414.226», "e/1/i", some 41⟩, ⟨UsLaw.Cfr.T42.«s414.226», "e/1/ii", some 42⟩, ⟨UsLaw.Cfr.T42.«s414.226», "e/1/iv", some 44⟩, ⟨UsLaw.Cfr.T42.«s414.226», "e/1/v", some 45⟩, ⟨UsLaw.Cfr.T42.«s414.226», "e/1/vi", some 46⟩, ⟨UsLaw.Cfr.T42.«s414.210», "g", some 37⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "e/3", some 49⟩, rules := [{ kind := .effect, who := "CMS", what := "determine portable liquid equipment rate under 414.210(g)", refs := [⟨UsLaw.Cfr.T42.«s414.226», "e/1/iii", some 43⟩, ⟨UsLaw.Cfr.T42.«s414.226», "e/1/iv", some 44⟩, ⟨UsLaw.Cfr.T42.«s414.210», "g", some 37⟩], quote := "determined initially based on the monthly" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "e/4", some 50⟩, rules := [{ kind := .effect, who := "CMS", what := "determine high-flow liquid contents rate under 414.210(g)", refs := [⟨UsLaw.Cfr.T42.«s414.226», "e/1/vii", some 47⟩, ⟨UsLaw.Cfr.T42.«s414.226», "e/1/vi", some 46⟩, ⟨UsLaw.Cfr.T42.«s414.210», "g", some 37⟩], quote := "determined initially based on 150 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "e/5", some 51⟩, rules := [{ kind := .duty, who := "CMS", what := "make budget-neutral annual adjustments to monthly payment rates", when := "beginning in 2019", refs := [⟨UsLaw.Cfr.T42.«s414.226», "e/1/i", some 41⟩, ⟨UsLaw.Cfr.T42.«s414.226», "e/1/ii", some 42⟩, ⟨UsLaw.Cfr.T42.«s414.226», "e/1/iii", some 43⟩, ⟨UsLaw.Cfr.T42.«s414.226», "e/1/iv", some 44⟩, ⟨UsLaw.Cfr.T42.«s414.226», "e/1/v", some 45⟩, ⟨UsLaw.Cfr.T42.«s414.226», "e/1/vi", some 46⟩, ⟨UsLaw.Cfr.T42.«s414.226», "e/1/vii", some 47⟩], quote := "CMS makes an annual adjustment to" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "f/1", some 53⟩, rules := [{ kind := .effect, who := "CMS", what := "pay fee schedule amount when beneficiary rents stationary equipment", when := "after 2018", refs := [⟨UsLaw.Cfr.T42.«s414.226», "e/1/i", some 41⟩], quote := "paid when the beneficiary rents stationary" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "f/2", some 54⟩, rules := [{ kind := .effect, who := "CMS", what := "pay fee schedule amount when beneficiary rents portable equipment", when := "after 2018", refs := [⟨UsLaw.Cfr.T42.«s414.226», "e/1/ii", some 42⟩, ⟨UsLaw.Cfr.T42.«s414.226», "e/1/iii", some 43⟩, ⟨UsLaw.Cfr.T42.«s414.226», "e/1/iv", some 44⟩, ⟨UsLaw.Cfr.T42.«s414.226», "g/2", some 70⟩], quote := "paid when the beneficiary rents portable" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "f/3", some 55⟩, rules := [{ kind := .effect, who := "CMS", what := "pay stationary contents fee schedule amount", cond := ["beneficiary owns stationary equipment", "or beneficiary rents stationary equipment after 36-month cap"], when := "after 2018", refs := [⟨UsLaw.Cfr.T42.«s414.226», "e/1/v", some 45⟩, ⟨UsLaw.Cfr.T42.«s414.226», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s414.226», "f/3/i", some 56⟩, ⟨UsLaw.Cfr.T42.«s414.226», "f/3/ii", some 57⟩], quote := "fee schedule amount for items described" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "f/3/i", some 56⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "f/3/ii", some 57⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "f/4", some 58⟩, rules := [{ kind := .effect, who := "CMS", what := "pay portable contents fee schedule amount", cond := ["beneficiary owns equipment", "or rents equipment without stationary", "or rents equipment after cap"], when := "after 2018", refs := [⟨UsLaw.Cfr.T42.«s414.226», "e/1/vi", some 46⟩, ⟨UsLaw.Cfr.T42.«s414.226», "e/1/ii", some 42⟩, ⟨UsLaw.Cfr.T42.«s414.226», "e/1/iii", some 43⟩, ⟨UsLaw.Cfr.T42.«s414.226», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s414.226», "f/4/i", some 59⟩, ⟨UsLaw.Cfr.T42.«s414.226», "f/4/ii", some 60⟩, ⟨UsLaw.Cfr.T42.«s414.226», "f/4/iii", some 61⟩], quote := "fee schedule amount for items described" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "f/4/i", some 59⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "f/4/ii", some 60⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "f/4/iii", some 61⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "f/5", some 62⟩, rules := [{ kind := .effect, who := "CMS", what := "pay high-flow portable liquid contents fee schedule amount", cond := ["flow rate over 4 L/min", "and owns, rents alone, or rents after cap"], when := "after 2018", refs := [⟨UsLaw.Cfr.T42.«s414.226», "e/1/vii", some 47⟩, ⟨UsLaw.Cfr.T42.«s414.226», "e/1/iii", some 43⟩, ⟨UsLaw.Cfr.T42.«s414.226», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s414.226», "f/5/i", some 63⟩, ⟨UsLaw.Cfr.T42.«s414.226», "f/5/ii", some 64⟩, ⟨UsLaw.Cfr.T42.«s414.226», "f/5/iii", some 65⟩], quote := "fee schedule amount for items described" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "f/5/i", some 63⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "f/5/ii", some 64⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "f/5/iii", some 65⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "g/1", some 67⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "g/1/i", some 68⟩, rules := [{ kind := .effect, who := "CMS", what := "increase fee schedule amount by 50 percent", cond := ["prescribed flow rate exceeds four liters/min"], refs := [⟨UsLaw.Cfr.T42.«s414.226», "c/1/i", some 19⟩, ⟨UsLaw.Cfr.T42.«s414.226», "g/2", some 70⟩], quote := "fee schedule amount is increased by" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "g/1/ii", some 69⟩, rules := [{ kind := .effect, who := "CMS", what := "decrease fee schedule amount by 50 percent", cond := ["prescribed flow rate under one liter/min"], refs := [⟨UsLaw.Cfr.T42.«s414.226», "c/1/i", some 19⟩], quote := "fee schedule amount is decreased by" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "g/2", some 70⟩, rules := [{ kind := .effect, who := "CMS", what := "limit total fee schedule amount to higher alternative", cond := ["portable equipment used", "and prescribed flow rate exceeds four liters/min"], refs := [⟨UsLaw.Cfr.T42.«s414.226», "c/1/i", some 19⟩, ⟨UsLaw.Cfr.T42.«s414.226», "c/1/ii", some 20⟩, ⟨UsLaw.Cfr.T42.«s414.226», "c/1/iii", some 21⟩, ⟨UsLaw.Cfr.T42.«s414.226», "g/1/i", some 68⟩, ⟨UsLaw.Cfr.T42.«s414.226», "g/2/i", some 71⟩, ⟨UsLaw.Cfr.T42.«s414.226», "g/2/ii", some 72⟩], quote := "total fee schedule amount recognized for" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "g/2/i", some 71⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "g/2/ii", some 72⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "g/3", some 73⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "g/3/i", some 74⟩, rules := [{ kind := .effect, who := "CMS", what := "use flow rate for stationary equipment", cond := ["prescribed rate differs between stationary and portable"], quote := "flow rate for the stationary equipment" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "g/3/ii", some 75⟩, rules := [{ kind := .effect, who := "CMS", what := "use flow rate for patient at rest", cond := ["prescribed rate differs between rest and exercise"], quote := "flow rate for the patient at" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "g/3/iii", some 76⟩, rules := [{ kind := .effect, who := "CMS", what := "use average of nighttime and daytime flow rates", cond := ["prescribed rate differs between night and day"], quote := "average of the two flow rates" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "h/1", some 78⟩, rules := [{ kind := .duty, who := "supplier", what := "continue furnishing oxygen equipment or arrange transfer", when := "after 36th continuous month", refs := [⟨UsLaw.Cfr.T42.«s414.210», "f/1", some 33⟩, ⟨UsLaw.Cfr.T42.«s414.226», "h/1/i", some 79⟩, ⟨UsLaw.Cfr.T42.«s414.226», "h/1/ii", some 80⟩], quote := "supplier that furnishes oxygen equipment for" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "h/1/i", some 79⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "h/1/ii", some 80⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "h/2", some 81⟩, rules := [{ kind := .duty, who := "supplier", what := "continue furnishing oxygen contents or arrange transfer", when := "after 36th continuous month", refs := [⟨UsLaw.Cfr.T42.«s414.210», "f/1", some 33⟩, ⟨UsLaw.Cfr.T42.«s414.226», "h/2/i", some 82⟩, ⟨UsLaw.Cfr.T42.«s414.226», "h/2/ii", some 83⟩], quote := "supplier that furnishes liquid or gaseous" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "h/2/i", some 82⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "h/2/ii", some 83⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "i/1", some 85⟩, rules := [{ kind := .duty, who := "supplier", what := "continue furnishing equipment for 36 months", exc := ["medical necessity ends", "or exception in (i)(1)(i)-(iv) applies"], when := "rentals on or after January 1, 2007", refs := [⟨UsLaw.Cfr.T42.«s414.226», "i/1/i", some 86⟩, ⟨UsLaw.Cfr.T42.«s414.226», "i/1/ii", some 87⟩, ⟨UsLaw.Cfr.T42.«s414.226», "i/1/iii", some 88⟩, ⟨UsLaw.Cfr.T42.«s414.226», "i/1/iv", some 89⟩], quote := "must continue to furnish the equipment" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "i/1/i", some 86⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "i/1/ii", some 87⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "i/1/iii", some 88⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "i/1/iv", some 89⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "i/2", some 90⟩, rules := [{ kind := .prohibition, who := "supplier", what := "must not replace equipment before useful lifetime expires", exc := ["exception in (i)(2)(i)-(iv) applies"], refs := [⟨UsLaw.Cfr.T42.«s414.210», "f/1", some 33⟩, ⟨UsLaw.Cfr.T42.«s414.226», "i/2/i", some 91⟩, ⟨UsLaw.Cfr.T42.«s414.226», "i/2/ii", some 92⟩, ⟨UsLaw.Cfr.T42.«s414.226», "i/2/iii", some 93⟩, ⟨UsLaw.Cfr.T42.«s414.226», "i/2/iv", some 94⟩], quote := "may not be replaced by the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "i/2/i", some 91⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "i/2/ii", some 92⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "i/2/iii", some 93⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "i/2/iv", some 94⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.226», "i/3", some 95⟩, rules := [{ kind := .duty, who := "supplier", what := "disclose intentions regarding assignment of rental claims", when := "before furnishing oxygen equipment", quote := "supplier must disclose to the beneficiary" }] }],
+    worded := [some 0, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 78, some 79, some 80, some 81, some 82, some 83, some 85, some 86, some 87, some 88, some 89, some 90, some 91, some 92, some 93, some 94, some 95] }
+
+noncomputable def c_s414_228 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.228»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.228», "a", some 0⟩, rules := [{ kind := .effect, who := "CMS", what := "pay on lump-sum basis for prosthetic and orthotic devices", quote := "Payment is made on a lump-sum" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.228», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.228», "b/1", some 2⟩, rules := [{ kind := .duty, who := "carrier", what := "determine base local purchase price", quote := "carrier determines a base local purchase" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.228», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.228», "b/2/i", some 4⟩, rules := [{ kind := .duty, who := "carrier", what := "adjust base local purchase price by CPI-U", when := "for 1989 and 1990", refs := [⟨UsLaw.Cfr.T42.«s414.228», "b/1", some 2⟩], quote := "base local purchase price is adjusted" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.228», "b/2/ii", some 5⟩, rules := [{ kind := .duty, who := "carrier", what := "adjust preceding year local purchase price by percentage", when := "for 1991 through 1993", quote := "local purchase price for the preceding" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.228», "b/2/iii", some 6⟩, rules := [{ kind := .effect, who := "carrier", what := "applicable percentage increase is 0 percent", when := "for 1994 and 1995", quote := "applicable percentage increase is 0 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.228», "b/2/iv", some 7⟩, rules := [{ kind := .effect, who := "carrier", what := "applicable percentage increase is 12-month CPI-U change", when := "for all subsequent years", quote := "applicable percentage increase is equal to" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.228», "b/3", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.228», "b/3/i", some 9⟩, rules := [{ kind := .duty, who := "CMS", what := "determine regional purchase price as weighted carrier average", when := "for 1992", refs := [⟨UsLaw.Cfr.T42.«s414.228», "b/2", some 3⟩], quote := "CMS determines the regional purchase price" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.228», "b/3/ii", some 10⟩, rules := [{ kind := .duty, who := "CMS", what := "adjust preceding regional price by applicable percentage increase", when := "for 1993 and subsequent years", refs := [⟨UsLaw.Cfr.T42.«s414.228», "b/2/ii", some 5⟩, ⟨UsLaw.Cfr.T42.«s414.228», "b/2/iii", some 6⟩, ⟨UsLaw.Cfr.T42.«s414.228», "b/2/iv", some 7⟩], quote := "regional purchase price for the preceding" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.228», "b/4", some 11⟩, rules := [{ kind := .duty, who := "CMS", what := "determine purchase price under transition formulas", refs := [⟨UsLaw.Cfr.T42.«s414.228», "b/4/i", some 12⟩, ⟨UsLaw.Cfr.T42.«s414.228», "b/4/ii", some 13⟩, ⟨UsLaw.Cfr.T42.«s414.228», "b/4/iii", some 14⟩, ⟨UsLaw.Cfr.T42.«s414.228», "b/4/iv", some 15⟩], quote := "CMS determines a purchase price equal" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.228», "b/4/i", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.228», "b/4/ii", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.228», "b/4/iii", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.228», "b/4/iv", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.228», "b/5", some 16⟩, rules := [{ kind := .duty, who := "CMS", what := "determine unweighted national average purchase price", when := "for 1992 and subsequent years", refs := [⟨UsLaw.Cfr.T42.«s414.228», "b/4", some 11⟩], quote := "CMS determines a national average purchase" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.228», "b/6", some 17⟩, rules := [{ kind := .duty, who := "CMS", what := "determine fee schedule amount subject to floor and ceiling", refs := [⟨UsLaw.Cfr.T42.«s414.228», "b/4", some 11⟩, ⟨UsLaw.Cfr.T42.«s414.228», "b/5", some 16⟩, ⟨UsLaw.Cfr.T42.«s414.228», "b/6/i", some 18⟩, ⟨UsLaw.Cfr.T42.«s414.228», "b/6/ii", some 19⟩], quote := "CMS determines the fee schedule amount" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.228», "b/6/i", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.228», "b/6/ii", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.228», "c", some 20⟩, rules := [{ kind := .effect, who := "CMS", what := "apply payment rules to therapeutic shoes", when := "furnished after December 31, 2004", refs := [⟨UsLaw.Cfr.T42.«s414.228», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s414.228», "b", some 1⟩], quote := "payment rules specified in paragraphs (a)" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
+
+noncomputable def c_s414_229 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.229»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.229», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.229», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Medicare", what := "pay on rental or purchase option basis", when := "furnished prior to January 1, 2006", refs := [⟨UsLaw.Cfr.T42.«s414.229», "b/1", some 7⟩, ⟨UsLaw.Cfr.T42.«s414.229», "b/2", some 8⟩, ⟨UsLaw.Cfr.T42.«s414.229», "b/3", some 9⟩, ⟨UsLaw.Cfr.T42.«s414.229», "c", some 10⟩, ⟨UsLaw.Cfr.T42.«s414.229», "c/1", some 11⟩, ⟨UsLaw.Cfr.T42.«s414.229», "d/1", some 15⟩, ⟨UsLaw.Cfr.T42.«s414.229», "d/2", some 16⟩, ⟨UsLaw.Cfr.T42.«s414.229», "d/2/i", some 17⟩, ⟨UsLaw.Cfr.T42.«s414.229», "d/2/ii", some 18⟩], quote := "payment is made on a rental or purchase option" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.229», "a/2", some 2⟩, rules := [{ kind := .effect, who := "Medicare", what := "pay under paragraph (f)", when := "furnished on or after January 1, 2006", refs := [⟨UsLaw.Cfr.T42.«s414.229», "e/3", some 24⟩], quote := "payment is made in accordance with the rules" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.229», "a/3", some 3⟩, rules := [{ kind := .effect, who := "Medicare", what := "pay under paragraph (f) or (h)", when := "furnished January 1, 2006 through December 31, 2010", refs := [⟨UsLaw.Cfr.T42.«s414.229», "e/3", some 24⟩, ⟨UsLaw.Cfr.T42.«s414.229», "g/4", some 41⟩], quote := "payment is made in accordance with the rules" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.229», "a/4", some 4⟩, rules := [{ kind := .effect, who := "Medicare", what := "pay under paragraph (f)", when := "furnished on or after January 1, 2011", refs := [⟨UsLaw.Cfr.T42.«s414.229», "e/3", some 24⟩], quote := "payment is made in accordance with the rules" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.229», "a/5", some 5⟩, rules := [{ kind := .effect, who := "Medicare", what := "pay under paragraph (f) or (h)", when := "furnished on or after January 1, 2011", refs := [⟨UsLaw.Cfr.T42.«s414.229», "e/3", some 24⟩, ⟨UsLaw.Cfr.T42.«s414.229», "g/4", some 41⟩], quote := "payment is made in accordance with the rules" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.229», "b/1", some 7⟩, rules := [{ kind := .effect, who := "rental fee schedule amount", what := "equals 10 percent of recognized purchase price", when := "1989 and 1990", amt := "85 to 115 percent of prevailing charge", refs := [⟨UsLaw.Cfr.T42.«s414.229», "c", some 10⟩, ⟨UsLaw.Cfr.T42.«s405.504», "", none⟩], quote := "monthly fee schedule amount for rental of other covered" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.229», "b/2", some 8⟩, rules := [{ kind := .effect, who := "rental fee schedule amount", what := "equals 10 percent first 3 months then 7.5 percent", when := "1991 and subsequent years", refs := [⟨UsLaw.Cfr.T42.«s414.229», "c", some 10⟩], quote := "monthly fee schedule amount for rental of other covered" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.229», "b/3", some 9⟩, rules := [{ kind := .effect, who := "rental fee schedule amount", what := "equals 15 percent first 3 months then 6 percent", when := "furnished on or after January 1, 2011", refs := [⟨UsLaw.Cfr.T42.«s414.229», "c", some 10⟩], quote := "monthly fee schedule amount for rental equipment equals" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.229», "c", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.229», "c/1", some 11⟩, rules := [{ kind := .duty, who := "carrier", what := "determine base local purchase price amount", when := "1989 and 1990", quote := "carrier determines a base local purchase price" },
+        { kind := .effect, who := "purchase price", what := "calculated under specified inflation and base rules", when := "1989 and subsequent years", refs := [⟨UsLaw.Cfr.T42.«s414.220», "", none⟩], quote := "purchase price is equal to the base local" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.229», "d/1", some 15⟩, rules := [{ kind := .duty, who := "supplier", what := "offer purchase option for power-driven wheelchairs", when := "first furnished", refs := [⟨UsLaw.Cfr.T42.«s414.229», "c", some 10⟩], quote := "Suppliers must offer beneficiaries the option of purchasing" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.229», "d/2", some 16⟩, rules := [{ kind := .duty, who := "supplier", what := "offer option of converting capped rental items", when := "during 10th continuous rental month", quote := "Suppliers must offer beneficiaries the option of converting" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.229», "d/2/i", some 17⟩, rules := [{ kind := .duty, who := "supplier", what := "provide item without charge except maintenance and servicing", cond := ["beneficiary does not accept purchase option"], when := "after 15 rental months paid", refs := [⟨UsLaw.Cfr.T42.«s414.230», "", none⟩], quote := "supplier must continue to provide the item" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.229», "d/2/ii", some 18⟩, rules := [{ kind := .duty, who := "supplier", what := "transfer title to equipment to beneficiary", cond := ["beneficiary accepts purchase option"], when := "first day after 13 continuous rental months", refs := [⟨UsLaw.Cfr.T42.«s414.229», "c", some 10⟩], quote := "supplier must transfer title to the equipment" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.229», "e/3", some 24⟩, rules := [{ kind := .duty, who := "supplier", what := "transfer title to beneficiary", when := "first day after 13th continuous month", refs := [⟨UsLaw.Cfr.T42.«s414.210», "e", some 15⟩, ⟨UsLaw.Cfr.T42.«s414.230», "", none⟩], quote := "supplier must transfer title to the item" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.229», "g/1/i", some 31⟩, rules := [{ kind := .duty, who := "supplier", what := "continue furnishing equipment until medical necessity ends", exc := ["item becomes subject to competitive acquisition program"], refs := [⟨UsLaw.Cfr.T42.«s414.229», "g/1/ii", some 32⟩, ⟨UsLaw.Cfr.T42.«s414.229», "g/1/iii", some 33⟩, ⟨UsLaw.Cfr.T42.«s414.229», "g/1/iv", some 34⟩], quote := "supplier that furnishes an item for the first" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.229», "g/1/ii", some 32⟩, rules := [{ kind := .exemption, who := "supplier", what := "need not continue furnishing equipment", cond := ["beneficiary relocates outside normal service area"], quote := "beneficiary relocates to an area that is outside" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.229», "g/1/iii", some 33⟩, rules := [{ kind := .exemption, who := "supplier", what := "need not continue furnishing equipment", cond := ["beneficiary elects different supplier prior to 13 months"], quote := "beneficiary elects to obtain the equipment from a" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.229», "g/1/iv", some 34⟩, rules := [{ kind := .exemption, who := "supplier", what := "need not continue furnishing equipment", cond := ["CMS or carrier determines exception applies"], quote := "CMS or the carrier determines that an exception" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.229», "g/4", some 41⟩, rules := [{ kind := .duty, who := "supplier", what := "disclose whether it can maintain and service item", when := "no later than 2 months before title transfer", quote := "supplier must disclose to the beneficiary whether it can" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 15, some 16, some 17, some 18, some 24, some 31, some 32, some 33, some 34, some 41] }
+
+noncomputable def c_s414_230 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.230»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.230», "a", some 0⟩, rules := [{ kind := .purpose, who := "continuous use rules", what := "apply in determining period of continuous use", quote := "sets forth the rules that apply in determining" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.230», "b/1", some 2⟩, rules := [{ kind := .effect, who := "period of continuous use", what := "begins first month of need until need ends", quote := "period of continuous use begins with the first" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.230», "b/2", some 3⟩, rules := [{ kind := .effect, who := "period of continuous use", what := "begins on January 1, 2006", when := "receiving oxygen equipment on December 31, 2005", quote := "period of continuous use for the equipment begins" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.230», "c/1", some 5⟩, rules := [{ kind := .effect, who := "period of continuous use", what := "allows for temporary interruptions in use", quote := "allows for temporary interruptions in the use of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.230», "c/2", some 6⟩, rules := [{ kind := .effect, who := "interruption", what := "deemed temporary if not longer than 60 days plus", quote := "interruption of not longer than 60 consecutive days" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.230», "c/3", some 7⟩, rules := [{ kind := .effect, who := "medical necessity", what := "presumed to continue", exc := ["break lasts over 60 days plus remaining days"], quote := "medical necessity is presumed to continue" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.230», "d", some 8⟩, rules := [{ kind := .effect, who := "new rental period", what := "begins if supplier submits required documentation", cond := ["interruption exceeds 60 days plus remaining rental month"], refs := [⟨UsLaw.Cfr.T42.«s414.230», "d/1", some 9⟩, ⟨UsLaw.Cfr.T42.«s414.230», "d/2", some 10⟩, ⟨UsLaw.Cfr.T42.«s414.230», "d/3", some 11⟩], quote := "new rental period begins if the supplier submits" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.230», "d/1", some 9⟩, rules := [{ kind := .duty, who := "supplier", what := "submit new prescription", quote := "A new prescription." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.230», "d/2", some 10⟩, rules := [{ kind := .duty, who := "supplier", what := "submit new medical necessity documentation", quote := "New medical necessity documentation." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.230», "d/3", some 11⟩, rules := [{ kind := .duty, who := "supplier", what := "submit statement of reason and end of necessity", quote := "statement describing the reason for the interruption" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.230», "e", some 12⟩, rules := [{ kind := .effect, who := "move by beneficiary", what := "does not constitute interruption in continuous use", quote := "permanent or temporary move made by a beneficiary" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.230», "f/1", some 14⟩, rules := [{ kind := .effect, who := "period of continuous use", what := "begins new period for new or additional equipment", exc := ["base equipment is modified by addition"], quote := "new period of continuous use begins for the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.230», "f/2", some 15⟩, rules := [{ kind := .effect, who := "period of continuous use", what := "does not begin new period for modality change", quote := "new period of continuous use does not begin" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.230», "g", some 16⟩, rules := [{ kind := .effect, who := "period of continuous use", what := "does not begin new period upon supplier change", quote := "beneficiary changes suppliers, a new period of continuous" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.230», "h", some 17⟩, rules := [{ kind := .effect, who := "period of continuous use", what := "does not begin until useful lifetime ends", when := "oxygen equipment furnished after 36-month rental period", refs := [⟨UsLaw.Cfr.T42.«s414.226», "h", some 77⟩], quote := "new period of continuous use does not begin" }] }],
+    worded := [some 0, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s414_232 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.232»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.232», "a", some 0⟩, rules := [{ kind := .effect, who := "payment for TENS", what := "made on purchase basis with percentage reductions", refs := [⟨UsLaw.Cfr.T42.«s414.232», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s414.232», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s414.232», "a/3", some 3⟩, ⟨UsLaw.Cfr.T42.«s414.220», "", none⟩], quote := "payment for TENS is made on a purchase" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.232», "a/1", some 1⟩, rules := [{ kind := .effect, who := "TENS payment amount", what := "reduced by 15 percent", when := "effective April 1, 1990", quote := "original payment amount is reduced by 15 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.232», "a/2", some 2⟩, rules := [{ kind := .effect, who := "TENS payment amount", what := "reduced by 15 percent", when := "effective January 1, 1991", refs := [⟨UsLaw.Cfr.T42.«s414.232», "a/1", some 1⟩], quote := "reduced payment amount in paragraph (a)(1) is reduced" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.232», "a/3", some 3⟩, rules := [{ kind := .effect, who := "TENS payment amount", what := "reduced by 45 percent", when := "effective January 1, 1994", refs := [⟨UsLaw.Cfr.T42.«s414.232», "a/1", some 1⟩], quote := "reduced payment amount in paragraph (a)(1) is reduced" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.232», "b", some 4⟩, rules := [{ kind := .permission, who := "Medicare", what := "make two months rental payments plus purchase price", amt := "10 percent of purchase price per month", quote := "two months of rental payments may be made" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s414_234 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.234»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.234», "a", some 0⟩, rules := [{ kind := .definition, who := "Prior authorization", what := "process requesting provisional affirmation of coverage before furnishing", quote := "Prior authorization is a process through which a" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.234», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.234», "b/1/i", some 3⟩, rules := [{ kind := .effect, who := "Master List inclusion criteria", what := "includes DMEPOS fee schedule items meeting threshold criteria", refs := [⟨UsLaw.Cfr.T42.«s414.234», "b/1/i/A", some 4⟩, ⟨UsLaw.Cfr.T42.«s414.234», "b/1/i/B", some 5⟩], quote := "average purchase fee of $500" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.234», "b/1/i/A", some 4⟩, rules := [{ kind := .effect, who := "Master List inclusion criteria", what := "met if identified with high fraud or utilization", when := "published in 2015 or later", quote := "Identified as having a high rate of potential" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.234», "b/1/i/B", some 5⟩, rules := [{ kind := .effect, who := "Master List inclusion criteria", what := "met if listed with high improper payment rate", when := "2018 or later", quote := "Listed in the 2018 or later Comprehensive" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.234», "b/1/ii", some 6⟩, rules := [{ kind := .effect, who := "Master List inclusion criteria", what := "includes items with 1,000 claims and aberrant billing", refs := [⟨UsLaw.Cfr.T42.«s414.234», "b/1/ii/A", some 7⟩, ⟨UsLaw.Cfr.T42.«s414.234», "b/1/ii/B", some 8⟩], quote := "annual Master List updates shall include any items" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.234», "b/1/ii/A", some 7⟩, rules := [{ kind := .effect, who := "aberrant billing pattern", what := "payment increase double percent change of DMEPOS claims", quote := "Double the percent change of all DMEPOS claim" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.234», "b/1/ii/B", some 8⟩, rules := [{ kind := .effect, who := "aberrant billing pattern", what := "payment increase exceeding 30 percent", quote := "Exceeding a 30 percent increase in payment" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.234», "b/1/iii", some 9⟩, rules := [{ kind := .effect, who := "Master List inclusion criteria", what := "includes items statutorily requiring encounter, order, or authorization", quote := "Any item statutorily requiring a face-to-face encounter" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.234», "b/2", some 10⟩, rules := [{ kind := .duty, who := "CMS", what := "publish self-updating Master List in Federal Register", when := "annually at minimum", quote := "Master List is self-updating at a minimum annually" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.234», "b/3", some 11⟩, rules := [{ kind := .duty, who := "CMS", what := "add DMEPOS items to Master List", cond := ["identified in reports and meeting threshold criteria"], refs := [⟨UsLaw.Cfr.T42.«s414.234», "b/3/i", some 12⟩, ⟨UsLaw.Cfr.T42.«s414.234», "b/3/ii", some 13⟩, ⟨UsLaw.Cfr.T42.«s414.234», "b/3/iii", some 14⟩], quote := "added to the Master List:" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.234», "b/3/i", some 12⟩, rules := [{ kind := .effect, who := "Master List addition", what := "includes items in OIG reports published after 2020", quote := "OIG reports published after 2020." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.234», "b/3/ii", some 13⟩, rules := [{ kind := .effect, who := "Master List addition", what := "includes items in GAO reports published after 2020", quote := "GAO reports published after 2020." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.234», "b/3/iii", some 14⟩, rules := [{ kind := .effect, who := "Master List addition", what := "includes items in CERT reports published after 2020", quote := "CERT Medicare FFS Supplemental Improper Payment Data" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.234», "b/4", some 15⟩, rules := [{ kind := .duty, who := "CMS", what := "remove items from Master List after 10 years", exc := ["identified in designated reports within preceding 5 years"], quote := "Items are removed from the Master List after" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.234», "b/5", some 16⟩, rules := [{ kind := .duty, who := "CMS", what := "remove discontinued or uncovered items from Master List", quote := "Items that are discontinued or are no longer" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.234», "b/6", some 17⟩, rules := [{ kind := .duty, who := "CMS", what := "remove item if cost drops below threshold criteria", refs := [⟨UsLaw.Cfr.T42.«s414.234», "b/1/i", some 3⟩], quote := "item is removed from the list if the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.234», "b/7", some 18⟩, rules := [{ kind := .duty, who := "CMS", what := "replace discontinued HCPCS code item with equivalent item", quote := "removed from the Master List and replaced by" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.234», "c", some 19⟩, rules := [{ kind := .duty, who := "CMS", what := "publish Required Prior Authorization List", exc := ["exempt under paragraph (c)(1)(ii)"], refs := [⟨UsLaw.Cfr.T42.«s414.234», "c/1/ii", some 22⟩], quote := "CMS publishes in the Federal Register and posts" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.234», "c/1/i", some 21⟩, rules := [{ kind := .power, who := "CMS", what := "implement prior authorization nationally or locally", refs := [⟨UsLaw.Cfr.T42.«s414.234», "b/1", some 2⟩], quote := "implement prior authorization nationally or locally." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.234», "c/1/ii", some 22⟩, rules := [{ kind := .power, who := "CMS", what := "limit prior authorization requirement or exempt compliant suppliers", refs := [⟨UsLaw.Cfr.T42.«s414.234», "c/1/ii/A", some 23⟩], quote := "CMS may elect to limit the prior authorization" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.234», "c/1/ii/A", some 23⟩, rules := [{ kind := .exemption, who := "compliant supplier", what := "exempt from prior authorization upon 90 percent payable claims", exc := ["non-payable claims rate exceeds 10 percent"], quote := "exemption is provided for a supplier that achieves" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.234», "c/1/ii/B", some 24⟩, rules := [{ kind := .duty, who := "CMS", what := "provide notice at least 60 days before effective date", quote := "CMS provides a notice of an exemption or" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.234», "c/1/iii", some 25⟩, rules := [{ kind := .duty, who := "CMS or contractor", what := "deny claim lacking provisional affirmation", when := "effective no less than 60 days after publication", quote := "CMS or its contractors denies a claim for" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.234», "c/2/ii", some 28⟩, rules := [{ kind := .permission, who := "CMS or contractor", what := "deny claim receiving provisional affirmation", refs := [⟨UsLaw.Cfr.T42.«s414.234», "c/2/ii/A", some 29⟩, ⟨UsLaw.Cfr.T42.«s414.234», "c/2/ii/B", some 30⟩], quote := "Claims receiving a provisional affirmation may be denied" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.234», "c/2/ii/A", some 29⟩, rules := [{ kind := .effect, who := "denial reason", what := "post-submission technical requirements", quote := "Technical requirements that can only be evaluated after" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.234», "c/2/ii/B", some 30⟩, rules := [{ kind := .effect, who := "denial reason", what := "information not available at time of request", refs := [⟨UsLaw.Cfr.T42.«s414.234», "d/1", some 32⟩, ⟨UsLaw.Cfr.T42.«s414.234», "d/2", some 36⟩], quote := "Information not available at the time of a" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.234», "d/1", some 32⟩, rules := [{ kind := .duty, who := "requester", what := "include all documentation showing compliance with Medicare rules", refs := [⟨UsLaw.Cfr.T42.«s414.234», "d/1/i", some 33⟩, ⟨UsLaw.Cfr.T42.«s414.234», "d/1/ii", some 34⟩, ⟨UsLaw.Cfr.T42.«s414.234», "d/1/iii", some 35⟩, ⟨UsLaw.Cfr.T42.«s410.38», "", none⟩], quote := "Include all relevant documentation necessary to show that" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.234», "d/1/i", some 33⟩, rules := [{ kind := .duty, who := "requester", what := "include written order or prescription", quote := "Written order/prescription." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.234», "d/1/ii", some 34⟩, rules := [{ kind := .duty, who := "requester", what := "include relevant beneficiary medical record information", quote := "Relevant information from the beneficiary's medical record." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.234», "d/1/iii", some 35⟩, rules := [{ kind := .duty, who := "requester", what := "include relevant supplier produced documentation", quote := "Relevant supplier produced documentation." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.234», "d/2", some 36⟩, rules := [{ kind := .duty, who := "CMS or contractor", what := "issue provisional affirmation if rules met", when := "submitted before item furnished and claim submitted", quote := "CMS or its contractor issues a provisional affirmation" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.234», "e/3", some 40⟩, rules := [{ kind := .duty, who := "CMS or contractor", what := "issue non-affirmation decision if rules not met", quote := "CMS or its contractor issues a non-affirmation decision" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.234», "e/4", some 41⟩, rules := [{ kind := .permission, who := "requester", what := "resubmit prior authorization request", when := "before item furnished and claim submitted", quote := "requester may resubmit a prior authorization request before" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.234», "e/5", some 42⟩, rules := [{ kind := .duty, who := "CMS or contractor", what := "expedite review and communicate decision upon expedited criteria", refs := [⟨UsLaw.Cfr.T42.«s414.234», "f/2/i", some 46⟩, ⟨UsLaw.Cfr.T42.«s414.234», "f/2/ii", some 47⟩], quote := "expedites the review of the prior authorization request" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.234», "f/2/i", some 46⟩, rules := [{ kind := .power, who := "CMS", what := "suspend prior authorization requirements at any time", quote := "CMS may suspend prior authorization requirements generally or" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.234», "f/2/ii", some 47⟩, rules := [{ kind := .duty, who := "CMS", what := "provide notification of suspension via Federal Register and website", quote := "CMS provides notification of the suspension of the" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 21, some 22, some 23, some 24, some 25, some 28, some 29, some 30, some 32, some 33, some 34, some 35, some 36, some 40, some 41, some 42, some 46, some 47] }
+
+noncomputable def c_s414_236 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.236»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.236», "a", some 0⟩, rules := [{ kind := .duty, who := "CMS or contractors", what := "make effort to determine fee schedule pricing history", cond := ["a new HCPCS code is added"], quote := "make every effort to determine" },
+        { kind := .effect, who := "CMS or contractors", what := "map previous fee schedule amounts to new codes", cond := ["there is a fee schedule pricing history"], quote := "previous fee schedule amounts for the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.236», "b", some 1⟩, rules := [{ kind := .prohibition, who := "CMS or contractors", what := "total components fee amounts not exceed original item amount", when := "code divided into several component codes", quote := "must not be higher than the" },
+        { kind := .effect, who := "CMS or contractors", what := "apply single code fee amounts to each new item code", when := "single code divided into separate complete items", quote := "continue to apply to each of" },
+        { kind := .effect, who := "CMS or contractors", what := "total component fee schedule amounts for new global code", when := "component codes combined into single global code", quote := "established by totaling the fee schedule" },
+        { kind := .effect, who := "CMS or contractors", what := "use weighted average of fee amounts for single code", when := "codes for different items combined into one", quote := "using the average (arithmetic mean), weighted" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s414_238 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.238»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.238», "a", some 0⟩, rules := [{ kind := .effect, who := "CMS", what := "establish fee schedule amounts under paragraphs b or c", cond := ["new HCPCS code lacks fee pricing history"], refs := [⟨UsLaw.Cfr.T42.«s414.238», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s414.238», "c", some 2⟩], quote := "established based on the process described" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.238», "b", some 1⟩, rules := [{ kind := .effect, who := "CMS", what := "establish fee amounts using comparable existing fee schedule amounts", cond := ["items determined comparable based on specified factors"], refs := [⟨UsLaw.Cfr.T42.«s414.238», "c", some 2⟩], quote := "established using existing fee schedule amounts" },
+        { kind := .effect, who := "CMS", what := "establish fee amounts in accordance with paragraph c", cond := ["no comparable items with existing fee amounts"], refs := [⟨UsLaw.Cfr.T42.«s414.238», "c", some 2⟩], quote := "established in accordance with paragraph (c)" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.238», "c/1", some 3⟩, rules := [{ kind := .permission, who := "CMS", what := "establish fee amounts using supplier price lists", cond := ["new HCPCS code items not comparable"], quote := "may be established using supplier price" },
+        { kind := .effect, who := "CMS", what := "apply deflation factors against current pricing", cond := ["only available price info outside base period"], quote := "deflation factors are applied against current" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.238», "c/1/i", some 4⟩, rules := [{ kind := .effect, who := "CMS", what := "calculate deflation factors via specified formula", quote := "((base CPI-U minus current CPI-U)" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.238», "c/1/ii", some 5⟩, rules := [{ kind := .effect, who := "CMS", what := "increase deflated amounts by statutory update factors", quote := "increased by the update factors specified" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.238», "c/2", some 6⟩, rules := [{ kind := .effect, who := "CMS", what := "make one-time fee adjustment using new prices", cond := ["prices decrease by under 15 percent"], when := "within 5 years of establishing fee amounts", refs := [⟨UsLaw.Cfr.T42.«s414.238», "c/1", some 3⟩], quote := "a one-time adjustment to the" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s414_24 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.24»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.24», "a", some 0⟩, rules := [{ kind := .definition, who := "Existing code", what := "code not new under paragraph (c)(2), including revisions", refs := [⟨UsLaw.Cfr.T42.«s414.24», "c", some 2⟩], quote := "Existing code means a code that" },
+        { kind := .definition, who := "New code", what := "code describing service not previously described or valued", quote := "New code means a code that" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.24», "b", some 1⟩, rules := [{ kind := .duty, who := "CMS", what := "publish changes in RVUs or direct PE inputs through rulemaking", when := "for calendar year 2017 and beyond", quote := "CMS publishes, through notice and comment" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.24», "c", some 2⟩, rules := [{ kind := .duty, who := "CMS", what := "establish new code RVUs and PE inputs, publishing interim or final", refs := [⟨UsLaw.Cfr.T42.«s414.24», "b", some 1⟩], quote := "CMS establishes RVUs and direct PE" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.24», "d/1", some 6⟩, rules := [{ kind := .power, who := "Carriers", what := "establish relative values for local codes not in HCPCS 1-2", quote := "Carriers establish relative values for local" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.24», "d/2", some 7⟩, rules := [{ kind := .duty, who := "Carriers", what := "obtain prior approval from CMS for physician service local codes", refs := [⟨UsLaw.Cfr.T42.«s414.2», "", none⟩], quote := "Carriers must obtain prior approval from" }] }],
+    worded := [some 0, some 1, some 2, some 6, some 7] }
+
+noncomputable def c_s414_240 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.240»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.240», "a", some 0⟩, rules := [{ kind := .definition, who := "Benefit category determination", what := "national determination whether item meets statutory definition not excluded", quote := "Benefit category determination means a national" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.240», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.240», "b/1", some 2⟩, rules := [{ kind := .duty, who := "CMS", what := "perform analysis whether item excluded or meets category definition", when := "at start of HCPCS coding cycle", quote := "CMS performs an analysis to determine" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.240», "b/2", some 3⟩, rules := [{ kind := .duty, who := "CMS", what := "make preliminary payment determination for item or service", cond := ["preliminary benefit category determination made"], quote := "CMS makes a preliminary payment determination" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.240», "b/3", some 4⟩, rules := [{ kind := .duty, who := "CMS", what := "post preliminary determinations on CMS.gov", when := "approximately 2 weeks prior to public meeting", quote := "CMS posts preliminary benefit category determinations" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.240», "b/4", some 5⟩, rules := [{ kind := .duty, who := "CMS", what := "establish benefit and payment determinations through program instructions", when := "after consideration of public consultation", quote := "CMS establishes the benefit category determinations" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s414_26 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.26»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.26», "", none⟩, rules := [{ kind := .duty, who := "CMS", what := "establish a GAF for each service in each area", quote := "CMS establishes a GAF for each" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.26», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.26», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "CMS", what := "use index reflecting one-fourth difference from national work effort", refs := [⟨UsLaw.Cfr.T42.«s414.22», "a", some 0⟩], quote := "An index that reflects one-fourth of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.26», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "CMS", what := "use index reflecting relative practice expense costs compared to average", refs := [⟨UsLaw.Cfr.T42.«s414.22», "a/2/ii", some 4⟩], quote := "An index that reflects the relative" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.26», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "CMS", what := "use index reflecting relative malpractice expense costs compared to average", refs := [⟨UsLaw.Cfr.T42.«s414.22», "c/1", some 25⟩], quote := "An index that reflects the relative" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.26», "b", some 4⟩, rules := [{ kind := .power, who := "CMS", what := "establish more than one practice expense index for service classes", cond := ["single index application would be substantially inequitable"], refs := [⟨UsLaw.Cfr.T42.«s414.26», "a/2", some 2⟩], quote := "more than one index may be" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.26», "c", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.26», "c/1/i", some 7⟩, rules := [{ kind := .effect, who := "qualifying State", what := "qualify as Frontier State if 50% counties have low density", amt := "< 6 persons per square mile", quote := "At least 50 percent of counties" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.26», "c/1/ii", some 8⟩, rules := [{ kind := .procedure, who := "CMS", what := "set Frontier State PE index floor at 1.00 using census data", when := "effective on or after January 1, 2011", amt := "not less than 1.00", quote := "The practice expense value applied for" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.26», "c/3/ii", some 12⟩, rules := [{ kind := .procedure, who := "CMS", what := "publish annual list of Frontier States and sum GAF components", refs := [⟨UsLaw.Cfr.T42.«s414.26», "d/1", some 14⟩, ⟨UsLaw.Cfr.T42.«s414.26», "d/2", some 15⟩, ⟨UsLaw.Cfr.T42.«s414.26», "d/3", some 16⟩], quote := "CMS will publish annually a listing" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.26», "d/1", some 14⟩, rules := [{ kind := .definition, who := "geographic physicians' work adjustment factor", what := "product of work relative value proportion and work index value", refs := [⟨UsLaw.Cfr.T42.«s414.26», "a/1", some 1⟩], quote := "The geographic physicians' work adjustment factor" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.26», "d/2", some 15⟩, rules := [{ kind := .definition, who := "geographic practice expense adjustment factor", what := "product of PE relative value proportion and practice expense GPCI", refs := [⟨UsLaw.Cfr.T42.«s414.26», "a/2", some 2⟩], quote := "The geographic practice expense adjustment factor" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.26», "d/3", some 16⟩, rules := [{ kind := .definition, who := "geographic malpractice adjustment factor", what := "product of malpractice relative value proportion and malpractice GPCI", refs := [⟨UsLaw.Cfr.T42.«s414.26», "a/3", some 3⟩], quote := "The geographic malpractice adjustment factor" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 12, some 14, some 15, some 16] }
+
+noncomputable def c_s414_28 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.28»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.28», "", none⟩, rules := [{ kind := .duty, who := "CMS", what := "establish CFs under section 1848(d) of the Act", quote := "CMS establishes CFs in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.28», "a", some 0⟩, rules := [{ kind := .procedure, who := "CMS", what := "establish 1992 CF equal to adjusted 1991 aggregate payments", refs := [⟨UsLaw.Cfr.T42.«s414.30», "", none⟩], quote := "CMS established the CF for 1992" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.28», "b", some 1⟩, rules := [{ kind := .power, who := "CMS", what := "adjust conversion factors annually within $20 million budget neutrality limit", when := "beginning January 1, 1996", amt := "$20 million", refs := [⟨UsLaw.Cfr.T42.«s414.30», "", none⟩], quote := "CF for each calendar year may" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s414_30 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.30»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.30», "", none⟩, rules := [{ kind := .effect, who := "conversion factor update", what := "equal MEI adjusted by expenditure growth excess over performance standard", refs := [⟨UsLaw.Cfr.T42.«s414.30», "b/1", some 2⟩, ⟨UsLaw.Cfr.T42.«s414.30», "b/2", some 3⟩, ⟨UsLaw.Cfr.T42.«s414.30», "b/3", some 4⟩], quote := "Unless Congress acts in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.30», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.30», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.30», "b/1", some 2⟩, rules := [{ kind := .effect, who := "downward adjustment", what := "limit downward update adjustment to 2 percentage points", when := "for CYs 1992 and 1993", amt := "2 percentage points", quote := "For CYs 1992 and 1993," }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.30», "b/2", some 3⟩, rules := [{ kind := .effect, who := "downward adjustment", what := "limit downward update adjustment to 2.5 percentage points", when := "for CY 1994", amt := "2.5 percentage points", quote := "For CY 1994, 2.5 percentage" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.30», "b/3", some 4⟩, rules := [{ kind := .effect, who := "downward adjustment", what := "limit downward update adjustment to 5 percentage points", when := "for CYs 1995 and thereafter", amt := "5 percentage points", quote := "For CYs 1995 and thereafter," }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s414_300 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.300»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.300», "", none⟩, rules := [{ kind := .purpose, who := "CMS", what := "sets criteria and procedures for ESRD patient payment", refs := [⟨UsLaw.Cfr.T42.«s414.300», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s414.300», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s414.300», "c", some 2⟩, ⟨UsLaw.Cfr.T42.«s414.300», "d", some 3⟩], quote := "sets forth criteria and procedures for" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.300», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.300», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.300», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.300», "d", some 3⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s414_310 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.310»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.310», "a", some 0⟩, rules := [{ kind := .effect, who := "CMS", what := "pay physician services furnished to renal dialysis patients", cond := ["covered and reasonable and medically necessary"], quote := "subject to payment if the services" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.310», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.310», "b/1/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.310», "b/1/i/A", some 4⟩, rules := [{ kind := .effect, who := "CMS", what := "apply section to outpatient maintenance dialysis in ESRD facility", scope := "/us/cfr/t42/s414.310", quote := "In an independent or hospital-based ESRD" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.310», "b/1/i/B", some 5⟩, rules := [{ kind := .effect, who := "CMS", what := "apply section to outpatient maintenance dialysis at home", scope := "/us/cfr/t42/s414.310", quote := "At home." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.310», "b/1/ii", some 6⟩, rules := [{ kind := .effect, who := "CMS", what := "apply section to hospital inpatients under MCP method", scope := "/us/cfr/t42/s414.310", refs := [⟨UsLaw.Cfr.T42.«s414.314», "", none⟩], quote := "Hospital inpatients for which the physician" },
+        { kind := .exemption, who := "physician administrative services", what := "section does not apply to physician administrative services", refs := [⟨UsLaw.Cfr.T42.«s413.170», "", none⟩], quote := "They do not apply to administrative" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.310», "c", some 8⟩, rules := [{ kind := .definition, who := "Administrative services", what := "physician services for supervision or supportive of facility overall", refs := [⟨UsLaw.Cfr.T42.«s414.310», "c/3", some 11⟩], quote := "Administrative services are physician services that" },
+        { kind := .definition, who := "Dialysis session", what := "time period between patient arrival and departure at facility", quote := "Dialysis session is the period of" },
+        { kind := .definition, who := "Medical direction", what := "routine professional service with substantial physician direct involvement", quote := "Medical direction, in contrast to supervision" },
+        { kind := .definition, who := "Routine professional services", what := "physicians services furnished during dialysis session satisfying requirements", refs := [⟨UsLaw.Cfr.T42.«s414.310», "c/1", some 9⟩, ⟨UsLaw.Cfr.T42.«s414.310», "c/2", some 10⟩, ⟨UsLaw.Cfr.T42.«s414.310», "c/3", some 11⟩, ⟨UsLaw.Cfr.T42.«s414.310», "d", some 12⟩], quote := "Routine professional services include all physicians'" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.310», "c/1", some 9⟩, rules := [{ kind := .effect, who := "Routine professional services", what := "requirement that services personally furnished to individual patient", quote := "personally furnished by a physician to" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.310», "c/2", some 10⟩, rules := [{ kind := .effect, who := "Routine professional services", what := "requirement that services contribute directly to diagnosis or treatment", quote := "contribute directly to the diagnosis or" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.310», "c/3", some 11⟩, rules := [{ kind := .effect, who := "Routine professional services", what := "requirement that services ordinarily performed by physician", quote := "ordinarily must be performed by a" },
+        { kind := .definition, who := "Supervision of staff", what := "administrative service monitoring and guiding non-physician healthcare personnel", quote := "Supervision of staff, in contrast to" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.310», "d", some 12⟩, rules := [{ kind := .effect, who := "Routine professional services", what := "includes enumerated services when medically appropriate", refs := [⟨UsLaw.Cfr.T42.«s414.310», "d/1", some 13⟩, ⟨UsLaw.Cfr.T42.«s414.310», "d/2", some 17⟩, ⟨UsLaw.Cfr.T42.«s414.310», "d/3", some 18⟩, ⟨UsLaw.Cfr.T42.«s414.310», "d/4", some 19⟩], quote := "Routine professional services include at least" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.310», "d/1", some 13⟩, rules := [{ kind := .effect, who := "Routine professional services", what := "includes visits and documentation review during dialysis for management", refs := [⟨UsLaw.Cfr.T42.«s414.310», "d/1/i", some 14⟩, ⟨UsLaw.Cfr.T42.«s414.310», "d/1/ii", some 15⟩, ⟨UsLaw.Cfr.T42.«s414.310», "d/1/iii", some 16⟩], quote := "Visits to the patient during dialysis," }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.310», "d/1/i", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.310», "d/1/ii", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.310», "d/1/iii", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.310», "d/2", some 17⟩, rules := [{ kind := .effect, who := "Routine professional services", what := "includes medical direction of staff during dialysis session", quote := "Medical direction of staff in delivering" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.310», "d/3", some 18⟩, rules := [{ kind := .effect, who := "Routine professional services", what := "includes pre-dialysis and post-dialysis examinations", quote := "Pre-dialysis and post-dialysis examinations, or examinations" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.310», "d/4", some 19⟩, rules := [{ kind := .effect, who := "Routine professional services", what := "includes catheter insertion for peritoneal dialysis without indwelling catheters", quote := "Insertion of catheters for patients who" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.310», "e", some 20⟩, rules := [{ kind := .permission, who := "CMS", what := "pay routine professional services under initial or MCP method", when := "beginning August 7, 1990", refs := [⟨UsLaw.Cfr.T42.«s414.313», "", none⟩, ⟨UsLaw.Cfr.T42.«s414.314», "", none⟩], quote := "may be paid under either the" },
+        { kind := .effect, who := "CMS", what := "pay physician services only under MCP method", when := "after July 31, 1983 and before August 6, 1990", refs := [⟨UsLaw.Cfr.T42.«s414.314», "", none⟩], quote := "payable only under the MCP method" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
+
+noncomputable def c_s414_313 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.313»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.313», "a", some 0⟩, rules := [{ kind := .duty, who := "intermediary", what := "pay facility add-on to composite rate for services", quote := "intermediary pays the facility for routine" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.313», "b/1", some 2⟩, rules := [{ kind := .effect, who := "intermediary", what := "pay administrative services as facility composite rate", quote := "paid for as part of the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.313», "b/2", some 3⟩, rules := [{ kind := .duty, who := "carrier", what := "pay physician or beneficiary under reasonable charge criteria", refs := [⟨UsLaw.Cfr.T42.«s414.313», "b/2/i", some 4⟩, ⟨UsLaw.Cfr.T42.«s414.313», "b/2/ii", some 5⟩, ⟨UsLaw.Cfr.T42.«s414.313», "b/2/iii", some 6⟩, ⟨UsLaw.Cfr.T42.«s414.313», "b/2/iv", some 7⟩], quote := "carrier pays the physician or the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.313», "b/2/i", some 4⟩, rules := [{ kind := .effect, who := "carrier", what := "pay separately for services outside dialysis session", refs := [⟨UsLaw.Cfr.T42.«s414.313», "b/2", some 3⟩], quote := "furnished at a time other than" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.313», "b/2/ii", some 5⟩, rules := [{ kind := .effect, who := "carrier", what := "pay separately for surgical services except catheter insertion", refs := [⟨UsLaw.Cfr.T42.«s414.313», "b/2", some 3⟩], quote := "Physician surgical services other than insertion" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.313», "b/2/iii", some 6⟩, rules := [{ kind := .effect, who := "carrier", what := "pay separately for services to certain hospital inpatients", refs := [⟨UsLaw.Cfr.T42.«s414.313», "b/2", some 3⟩], quote := "furnished to hospital inpatients who were" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.313», "b/2/iv", some 7⟩, rules := [{ kind := .effect, who := "carrier", what := "pay separately for administration of hepatitis B vaccine", refs := [⟨UsLaw.Cfr.T42.«s414.313», "b/2", some 3⟩], quote := "Administration of hepatitis B vaccine." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.313», "c/1", some 9⟩, rules := [{ kind := .duty, who := "physician", what := "submit statement of initial method election to carrier/intermediary", quote := "Each physician in a facility must" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.313», "c/2", some 10⟩, rules := [{ kind := .effect, who := "CMS", what := "initial method applies starting second month after unanimous election", refs := [⟨UsLaw.Cfr.T42.«s414.313», "d", some 11⟩], quote := "applies to dialysis services furnished beginning" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.313», "d/1", some 12⟩, rules := [{ kind := .permission, who := "physicians", what := "terminate initial method by written notice to carrier/intermediary", quote := "Physicians may terminate the initial method" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.313», "d/2", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.313», "d/2/i", some 14⟩, rules := [{ kind := .effect, who := "CMS", what := "set termination effective January 1 of following year", cond := ["notice received on or before November 1"], quote := "effective date of the termination is" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.313», "d/2/ii", some 15⟩, rules := [{ kind := .effect, who := "CMS", what := "set termination effective January 1 of second year", cond := ["notice received after November 1"], quote := "effective date of the termination is" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.313», "e", some 16⟩, rules := [{ kind := .power, who := "CMS", what := "re-evaluate and adjust add-on amount factors periodically", quote := "re-evaluated periodically and may be adjusted," }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.313», "f", some 17⟩, rules := [{ kind := .duty, who := "CMS", what := "publish revisions to add-on amounts in Federal Register", quote := "Revisions to the add-on amounts are" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s414_314 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.314»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.314», "a/1", some 1⟩, rules := [{ kind := .duty, who := "carrier", what := "pay monthly MCP amount per patient for professional services", exc := ["listed in paragraph b"], refs := [⟨UsLaw.Cfr.T42.«s414.314», "b", some 6⟩], quote := "carrier pays an MCP amount for" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.314», "a/2", some 2⟩, rules := [{ kind := .duty, who := "carrier", what := "pay MCP to physician if assigned or to beneficiary", quote := "carrier pays the MCP amount, subject" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.314», "a/3", some 3⟩, rules := [{ kind := .effect, who := "carrier", what := "align MCP amounts with physicians' charging patterns in localities", quote := "capitation amounts are consistent with physicians'" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.314», "a/4", some 4⟩, rules := [{ kind := .effect, who := "carrier", what := "condition MCP on physician furnishing all required monthly services", exc := ["listed in paragraph b"], refs := [⟨UsLaw.Cfr.T42.«s414.314», "b", some 6⟩], quote := "Payment of the capitation amount for" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.314», "a/5", some 5⟩, rules := [{ kind := .duty, who := "carrier", what := "pay physician administrative services to facility as composite rate", refs := [⟨UsLaw.Cfr.T42.«s414.310», "", none⟩], quote := "made to the dialysis facility as" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.314», "b/1", some 7⟩, rules := [{ kind := .permission, who := "carrier", what := "pay non-MCP services under reasonable charge rules", refs := [⟨UsLaw.Cfr.T42.«s414.314», "b/1/i", some 8⟩, ⟨UsLaw.Cfr.T42.«s414.314», "b/1/ii", some 9⟩, ⟨UsLaw.Cfr.T42.«s414.314», "b/1/iii", some 10⟩, ⟨UsLaw.Cfr.T42.«s414.314», "b/1/iv", some 11⟩, ⟨UsLaw.Cfr.T42.«s414.314», "b/1/v", some 12⟩], quote := "may be paid in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.314», "b/1/i", some 8⟩, rules := [{ kind := .effect, who := "carrier", what := "exclude hepatitis B vaccine administration from MCP", refs := [⟨UsLaw.Cfr.T42.«s414.314», "b/1", some 7⟩], quote := "Administration of hepatitis B vaccine." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.314», "b/1/ii", some 9⟩, rules := [{ kind := .effect, who := "carrier", what := "exclude substitute physician covered services from MCP", refs := [⟨UsLaw.Cfr.T42.«s414.314», "b/1", some 7⟩, ⟨UsLaw.Cfr.T42.«s414.314», "b/3", some 19⟩], quote := "covered physician services furnished by another" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.314», "b/1/iii", some 10⟩, rules := [{ kind := .effect, who := "carrier", what := "exclude inpatient services if physician elects not receive MCP", refs := [⟨UsLaw.Cfr.T42.«s414.314», "b/1", some 7⟩], quote := "covered physician services furnished to hospital" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.314», "b/1/iv", some 11⟩, rules := [{ kind := .effect, who := "carrier", what := "exclude surgical services other than peritoneal catheter insertion", refs := [⟨UsLaw.Cfr.T42.«s414.314», "b/1", some 7⟩], quote := "Surgical services, including declotting of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.314», "b/1/v", some 12⟩, rules := [{ kind := .effect, who := "carrier", what := "exclude non-renal-related physician services from MCP", refs := [⟨UsLaw.Cfr.T42.«s414.314», "b/1", some 7⟩, ⟨UsLaw.Cfr.T42.«s414.314», "b/1/v/A", some 13⟩, ⟨UsLaw.Cfr.T42.«s414.314», "b/1/v/B", some 14⟩, ⟨UsLaw.Cfr.T42.«s414.314», "b/1/v/C", some 15⟩, ⟨UsLaw.Cfr.T42.«s414.314», "b/2", some 16⟩], quote := "Needed physician services that are" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.314», "b/1/v/A", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.314», "b/1/v/B", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.314», "b/1/v/C", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.314», "b/2", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.314», "b/2/i", some 17⟩, rules := [{ kind := .duty, who := "physician", what := "provide documentation that services unrelated to renal condition", refs := [⟨UsLaw.Cfr.T42.«s414.314», "b/1/v", some 12⟩], quote := "physician must provide documentation to show" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.314», "b/2/ii", some 18⟩, rules := [{ kind := .duty, who := "carrier's medical staff", what := "determine whether additional payment is warranted based on documentation", refs := [⟨UsLaw.Cfr.T42.«s414.314», "b/1/v", some 12⟩, ⟨UsLaw.Cfr.T42.«s414.314», "b/2/i", some 17⟩], quote := "carrier's medical staff, acting on" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.314», "b/3", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.314», "b/3/i", some 20⟩, rules := [{ kind := .effect, who := "carrier", what := "reduce MCP proportionately for separate inpatient billing days", quote := "MCP is reduced in proportion to" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.314», "b/3/ii", some 21⟩, rules := [{ kind := .effect, who := "carrier", what := "reduce MCP proportionately for days patient unattended", quote := "Not attended by the physician or" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.314», "c", some 22⟩, rules := [{ kind := .effect, who := "carrier", what := "determine MCP payment under Medicare physician fee schedule", scope := "/us/cfr/t42/pt414", quote := "amount of payment for the MCP" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
+
+noncomputable def c_s414_316 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.316»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.316», "a", some 0⟩, rules := [{ kind := .duty, who := "carrier", what := "pay flat amount covering self-dialysis and home dialysis training", quote := "carrier pays a flat amount that" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.316», "b", some 1⟩, rules := [{ kind := .duty, who := "CMS", what := "determine payment amount based on experience and review periodically", quote := "CMS determines the amount on the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.316», "c", some 2⟩, rules := [{ kind := .procedure, who := "carrier", what := "make payment at end of training course", refs := [⟨UsLaw.Cfr.T42.«s414.313», "", none⟩, ⟨UsLaw.Cfr.T42.«s414.314», "", none⟩], quote := "payment is made at the end" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.316», "d", some 3⟩, rules := [{ kind := .effect, who := "carrier", what := "prorate payment amount to time spent in training", cond := ["training is not completed"], quote := "payment amount is proportionate to the" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s414_320 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.320»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.320», "a/1", some 1⟩, rules := [{ kind := .effect, who := "carrier", what := "comprehensive payment covers all surgeon services during 60-day period", quote := "comprehensive payment is subject to the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.320», "a/2", some 2⟩, rules := [{ kind := .permission, who := "carrier", what := "include additional sums in comprehensive payment for concurrent surgery", quote := "Additional sums, in amounts established on" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.320», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "carrier", what := "comprehensive payment amount must not exceed lower limit", refs := [⟨UsLaw.Cfr.T42.«s414.320», "a/3/i", some 4⟩, ⟨UsLaw.Cfr.T42.«s414.320», "a/3/ii", some 5⟩], quote := "may not exceed the lower of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.320», "a/3/i", some 4⟩, rules := [{ kind := .effect, who := "carrier", what := "limit comprehensive payment to actual charges", refs := [⟨UsLaw.Cfr.T42.«s414.320», "a/3", some 3⟩], quote := "actual charges made for the services." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.320», "a/3/ii", some 5⟩, rules := [{ kind := .effect, who := "carrier", what := "limit comprehensive payment to adjusted national payment levels", refs := [⟨UsLaw.Cfr.T42.«s414.320», "a/3", some 3⟩], quote := "Overall national payment levels established under" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.320», "a/4", some 6⟩, rules := [{ kind := .duty, who := "carrier", what := "revise maximum allowances at calendar year start by lesser", refs := [⟨UsLaw.Cfr.T42.«s414.320», "a/4/i", some 7⟩, ⟨UsLaw.Cfr.T42.«s414.320», "a/4/ii", some 8⟩], quote := "Maximum allowances computed under these instructions" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.320», "a/4/i", some 7⟩, rules := [{ kind := .effect, who := "carrier", what := "limit allowance revision to economic index changes", refs := [⟨UsLaw.Cfr.T42.«s405.504», "a/3/i", some 8⟩, ⟨UsLaw.Cfr.T42.«s414.320», "a/4", some 6⟩], quote := "Changes in the economic index as" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.320», "a/4/ii", some 8⟩, rules := [{ kind := .effect, who := "carrier", what := "limit allowance revision to weighted average prevailing charge changes", refs := [⟨UsLaw.Cfr.T42.«s414.320», "a/4", some 6⟩, ⟨UsLaw.Cfr.T42.«s414.320», "a/4/ii/A", some 9⟩, ⟨UsLaw.Cfr.T42.«s414.320», "a/4/ii/B", some 10⟩], quote := "Percentage changes in the weighted average" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.320», "a/4/ii/A", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.320», "a/4/ii/B", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.320», "b", some 11⟩, rules := [{ kind := .effect, who := "carrier", what := "pay other specialist or post-60-day surgeon services under reasonable charges", refs := [⟨UsLaw.Cfr.T42.«s405.502», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s405.502», "b", some 11⟩, ⟨UsLaw.Cfr.T42.«s405.502», "c", some 12⟩, ⟨UsLaw.Cfr.T42.«s405.502», "d", some 13⟩], quote := "Payments for covered medical services furnished" },
+        { kind := .effect, who := "CMS", what := "change renal transplantation physician payments based on experience/advances", quote := "payments for physicians' services in connection" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s414_330 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.330»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.330», "a", some 0⟩, rules := [{ kind := .effect, who := "Medicare", what := "pays for home dialysis equipment under prospective rates", exc := ["furnished prior to January 1, 2011", "subparagraphs (a)(2)(i)-(iv) conditions met"], refs := [⟨UsLaw.Cfr.T42.«s413.210», "", none⟩, ⟨UsLaw.Cfr.T42.«s414.330», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T42.«s414.330», "a/2/ii", some 4⟩, ⟨UsLaw.Cfr.T42.«s414.330», "a/2/iii", some 5⟩, ⟨UsLaw.Cfr.T42.«s414.330», "a/2/iv", some 15⟩], quote := "Medicare pays for home dialysis equipment" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.330», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "patient condition", what := "patient elects supplier not approved dialysis facility", refs := [⟨UsLaw.Cfr.T42.«s414.330», "a", some 0⟩], quote := "The patient elects to obtain home" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.330», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "patient", what := "certify to CMS having only one supplier", refs := [⟨UsLaw.Cfr.T42.«s414.330», "a", some 0⟩], quote := "The patient certifies to CMS that" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.330», "a/2/iii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.330», "a/2/iii/A", some 6⟩, rules := [{ kind := .duty, who := "supplier", what := "agree to receive payment on assignment-related basis", refs := [⟨UsLaw.Cfr.T42.«s414.330», "a", some 0⟩], quote := "Agrees to receive Medicare payment for" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.330», "a/2/iii/B", some 7⟩, rules := [{ kind := .duty, who := "supplier", what := "certify written agreement with one approved facility", refs := [⟨UsLaw.Cfr.T42.«s414.330», "a", some 0⟩], quote := "Certifies to CMS that it has" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.330», "a/2/iii/B/1", some 8⟩, rules := [{ kind := .duty, who := "facility or hospital", what := "furnish all home dialysis support services", refs := [⟨UsLaw.Cfr.T42.«s414.330», "a/2/iii/B", some 7⟩], quote := "furnish all home dialysis support services" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.330», "a/2/iii/B/2", some 9⟩, rules := [{ kind := .duty, who := "facility or hospital", what := "furnish institutional dialysis services and supplies", refs := [⟨UsLaw.Cfr.T42.«s414.330», "a/2/iii/B", some 7⟩], quote := "furnish institutional dialysis services and supplies" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.330», "a/2/iii/B/3", some 10⟩, rules := [{ kind := .duty, who := "facility or hospital", what := "furnish dialysis-related emergency services", refs := [⟨UsLaw.Cfr.T42.«s414.330», "a/2/iii/B", some 7⟩], quote := "furnish dialysis-related emergency services." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.330», "a/2/iii/B/4", some 11⟩, rules := [{ kind := .duty, who := "facility or hospital", what := "arrange approved laboratory tests under composite rate", refs := [⟨UsLaw.Cfr.T42.«s414.330», "a/2/iii/B", some 7⟩, ⟨UsLaw.Cfr.T42.«s413.170», "", none⟩], quote := "arrange for a Medicare approved laboratory" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.330», "a/2/iii/B/5", some 12⟩, rules := [{ kind := .duty, who := "facility or hospital", what := "arrange approved laboratory tests not under composite", refs := [⟨UsLaw.Cfr.T42.«s414.330», "a/2/iii/B", some 7⟩, ⟨UsLaw.Cfr.T42.«s413.170», "", none⟩], quote := "arrange for a Medicare approved laboratory to perform" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.330», "a/2/iii/B/6", some 13⟩, rules := [{ kind := .duty, who := "facility or hospital", what := "furnish all other necessary dialysis services", refs := [⟨UsLaw.Cfr.T42.«s414.330», "a/2/iii/B", some 7⟩], quote := "furnish all other necessary dialysis services" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.330», "a/2/iii/B/7", some 14⟩, rules := [{ kind := .duty, who := "facility or hospital", what := "satisfy documentation and reporting requirements", refs := [⟨UsLaw.Cfr.T42.«s414.330», "a/2/iii/B", some 7⟩], quote := "satisfy all documentation, recordkeeping and reporting" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.330», "a/2/iv", some 15⟩, rules := [{ kind := .duty, who := "supplier", what := "agree to report patient data every 45 days", refs := [⟨UsLaw.Cfr.T42.«s414.330», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s494.100», "c/2", some 30⟩], quote := "Agrees to report to the ESRD" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.330», "b", some 16⟩, rules := [{ kind := .effect, who := "Medicare", what := "pays for support services under prospective rates", exc := ["prior to 2011 and supplier not approved"], refs := [⟨UsLaw.Cfr.T42.«s413.210», "", none⟩, ⟨UsLaw.Cfr.T42.«s414.330», "b/2/i", some 19⟩, ⟨UsLaw.Cfr.T42.«s414.330», "b/2/ii", some 20⟩], quote := "Medicare pays for support services only" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.330», "b/2/i", some 19⟩, rules := [{ kind := .effect, who := "Medicare", what := "pays hospital ESRD on reasonable cost basis", when := "furnished prior to January 1, 2011", refs := [⟨UsLaw.Cfr.T42.«s414.330», "b", some 16⟩], quote := "Medicare pays on a reasonable cost" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.330», "b/2/ii", some 20⟩, rules := [{ kind := .effect, who := "Medicare", what := "pays independent ESRD on reasonable charge basis", when := "furnished prior to January 1, 2011", refs := [⟨UsLaw.Cfr.T42.«s414.330», "b", some 16⟩], quote := "Medicare pays on the basis of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.330», "c", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.330», "c/1", some 22⟩, rules := [{ kind := .effect, who := "Medicare", what := "limits payment for home dialysis support services", when := "prior to January 1, 2011", refs := [⟨UsLaw.Cfr.T42.«s414.330», "c", some 21⟩], quote := "The amount of payment for home" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.330», "c/2", some 23⟩, rules := [{ kind := .effect, who := "Medicare", what := "limits payment for equipment and supplies", when := "prior to January 1, 2011", refs := [⟨UsLaw.Cfr.T42.«s414.330», "c", some 21⟩, ⟨UsLaw.Cfr.T42.«s414.330», "c/1", some 22⟩, ⟨UsLaw.Cfr.T42.«s413.170», "", none⟩], quote := "Payment for home dialysis equipment and" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.330», "c/3", some 24⟩, rules := [{ kind := .procedure, who := "CMS", what := "incorporate updated data and publish notices", when := "prior to January 1, 2011", refs := [⟨UsLaw.Cfr.T42.«s414.330», "c", some 21⟩, ⟨UsLaw.Cfr.T42.«s413.170», "", none⟩], quote := "Updated data are incorporated into the" }] }],
+    worded := [some 0, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 19, some 20, some 21, some 22, some 23, some 24] }
+
+noncomputable def c_s414_335 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.335»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.335», "a", some 0⟩, rules := [{ kind := .effect, who := "Medicare", what := "pays only approved ESRD facility for EPO", when := "effective January 1, 2011", refs := [⟨UsLaw.Cfr.T42.«s413.230», "", none⟩], quote := "Effective January 1, 2011, payment" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.335», "b", some 1⟩, rules := [{ kind := .effect, who := "Medicare", what := "adds training amount to base rate", when := "after January 1, 2011", refs := [⟨UsLaw.Cfr.T42.«s413.230», "", none⟩], quote := "a home and self training amount" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s414_34 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.34»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.34», "a/1", some 1⟩, rules := [{ kind := .effect, who := "office medical supplies", what := "included in practice expense portion of physician payment", exc := ["otherwise specified in paragraph (a)"], refs := [⟨UsLaw.Cfr.T42.«s414.34», "a/2", some 2⟩], quote := "office medical supplies are considered to" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.34», "a/2", some 2⟩, rules := [{ kind := .permission, who := "CMS", what := "pay separately for specialized disposable supplies in office settings", cond := ["furnished before January 1, 1999"], refs := [⟨UsLaw.Cfr.T42.«s414.34», "a/3", some 6⟩, ⟨UsLaw.Cfr.T42.«s414.34», "a/4", some 9⟩], quote := "separate payment may be made for" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.34», "a/2/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.34», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.34», "a/2/iii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.34», "a/3", some 6⟩, rules := [{ kind := .definition, who := "provider settings", what := "hospital inpatient and outpatient departments and ambulatory surgical centers", refs := [⟨UsLaw.Cfr.T42.«s414.34», "a/3/i", some 7⟩, ⟨UsLaw.Cfr.T42.«s414.34», "a/3/ii", some 8⟩], quote := "provider settings include only the following" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.34», "a/3/i", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.34», "a/3/ii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.34», "a/4", some 9⟩, rules := [{ kind := .definition, who := "routinely furnished in provider settings", what := "furnished in provider settings more than 50 percent of time", amt := "> 50 percent", quote := "routinely furnished in provider settings” means" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.34», "a/5", some 10⟩, rules := [{ kind := .duty, who := "CMS", what := "establish list of services eligible for separate supply payment", refs := [⟨UsLaw.Cfr.T42.«s414.34», "a/2", some 2⟩], quote := "CMS establishes a list of services" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.34», "a/6", some 11⟩, rules := [{ kind := .exemption, who := "fee schedule amount for supplies", what := "not subject to a GPCI adjustment", quote := "supplies billed separately is not subject" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.34», "b", some 12⟩, rules := [{ kind := .effect, who := "nonphysician services", what := "paid as if personally furnished by the physician", cond := ["covered as incident to a physician's service"], quote := "Services of nonphysicians that are covered" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s414_36 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.36»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.36», "", none⟩, rules := [{ kind := .procedure, who := "CMS", what := "pay for incident drugs under 42 CFR 405.517", refs := [⟨UsLaw.Cfr.T42.«s405.517», "", none⟩], quote := "Payment for drugs incident to a" }] }],
+    worded := [none] }
+
+noncomputable def c_s414_39 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.39»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.39», "a", some 0⟩, rules := [{ kind := .effect, who := "care plan oversight payment", what := "included in payment for visits and other services", exc := ["specified in paragraphs (b) and (c)"], refs := [⟨UsLaw.Cfr.T42.«s414.39», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s414.39», "c/1", some 6⟩], quote := "payment for care plan oversight is" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.39», "b", some 1⟩, rules := [{ kind := .permission, who := "CMS", what := "pay separately for physician care plan oversight under specified conditions", refs := [⟨UsLaw.Cfr.T42.«s414.39», "b/1", some 2⟩, ⟨UsLaw.Cfr.T42.«s414.39», "b/2", some 3⟩, ⟨UsLaw.Cfr.T42.«s414.39», "b/3", some 4⟩], quote := "Separate payment is made under the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.39», "b/1", some 2⟩, rules := [{ kind := .effect, who := "care plan oversight services", what := "require recurrent physician supervision of 30 or more minutes monthly", amt := ">= 30 minutes", quote := "recurrent physician supervision of therapy involving" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.39», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "physician", what := "not receive payment unless face-to-face visit occurs and disaffiliation maintained", refs := [⟨UsLaw.Cfr.T42.«s424.22», "d", some 31⟩], quote := "Payment is made to only one" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.39», "b/3", some 4⟩, rules := [{ kind := .effect, who := "care plan oversight payment", what := "allowed during postoperative period if documented as unrelated to surgery", quote := "payment for care plan oversight services" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.39», "c/1", some 6⟩, rules := [{ kind := .power, who := "NPP", what := "furnish physician care plan oversight under supervising or collaborating physician", refs := [⟨UsLaw.Cfr.T42.«s414.39», "c/1/i", some 7⟩, ⟨UsLaw.Cfr.T42.«s414.39», "c/1/ii", some 8⟩, ⟨UsLaw.Cfr.T42.«s414.39», "c/1/iii", some 9⟩], quote := "An NPP can furnish physician care" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.39», "c/1/i", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.39», "c/1/ii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.39», "c/1/iii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.39», "c/2", some 10⟩, rules := [{ kind := .permission, who := "CMS", what := "pay for NPP care plan oversight meeting examination and integration rules", refs := [⟨UsLaw.Cfr.T42.«s414.39», "c/2/i", some 11⟩, ⟨UsLaw.Cfr.T42.«s414.39», "c/2/ii", some 12⟩, ⟨UsLaw.Cfr.T42.«s414.39», "c/2/iii", some 13⟩], quote := "Payment may be made for care" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.39», "c/2/i", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.39», "c/2/ii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.39», "c/2/iii", some 13⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s414_4 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.4», "a", some 0⟩, rules := [{ kind := .power, who := "CMS", what := "establish physician fee schedule areas", quote := "CMS establishes physician fee schedule areas" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.4», "b", some 1⟩, rules := [{ kind := .procedure, who := "CMS", what := "announce proposed changes and publish final changes", quote := "CMS announces proposed changes to fee" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s414_40 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.40»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.40», "a", some 0⟩, rules := [{ kind := .duty, who := "CMS", what := "establish uniform national service definitions, codes, and payment modifiers", quote := "CMS establishes uniform national definitions of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.40», "b", some 1⟩, rules := [{ kind := .duty, who := "CMS", what := "establish uniform national ancillary policies for physician fee schedule", refs := [⟨UsLaw.Cfr.T42.«s414.40», "b/1", some 2⟩, ⟨UsLaw.Cfr.T42.«s414.40», "b/2", some 3⟩, ⟨UsLaw.Cfr.T42.«s414.40», "b/3", some 4⟩], quote := "CMS establishes uniform national ancillary policies" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.40», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.40», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.40», "b/3", some 4⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s414_400 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.400»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.400», "", none⟩, rules := [{ kind := .purpose, who := "CMS", what := "implements competitive bidding programs for DMEPOS items", quote := "This subpart implements competitive bidding programs" }] }],
+    worded := [none] }
+
+noncomputable def c_s414_402 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.402»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.402», "", none⟩, rules := [{ kind := .definition, who := "Adjusted fee schedule amount", what := "payment amount established under subpart C, D, Q", refs := [⟨UsLaw.Cfr.T42.«s414.402», "1", some 0⟩, ⟨UsLaw.Cfr.T42.«s414.402», "2", some 1⟩, ⟨UsLaw.Cfr.T42.«s414.402», "3", some 2⟩], quote := "Adjusted fee schedule amount means the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.402», "1", some 0⟩, rules := [{ kind := .definition, who := "Affected party", what := "supplier notified DMEPOS CBP contract will terminate", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.402», "2", some 1⟩, rules := [{ kind := .definition, who := "Bid", what := "offer to furnish items for price and period", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.402», "3", some 2⟩, rules := [{ kind := .definition, who := "Bidding entity", what := "entity named in Form A of bid", quote := "Bidding entity means the entity whose" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.402», "4", some 3⟩, rules := [{ kind := .definition, who := "Other DME", what := "other DME described in § 414.229", refs := [⟨UsLaw.Cfr.T42.«s414.229», "", none⟩], quote := "Other DME described in § 414.229" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.402», "4/i", some 4⟩, rules := [{ kind := .definition, who := "Inexpensive or routinely purchased items", what := "items specified in § 414.220(a)", refs := [⟨UsLaw.Cfr.T42.«s414.220», "a", some 0⟩], quote := "Inexpensive or routinely purchased items, as" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.402», "4/ii", some 5⟩, rules := [{ kind := .definition, who := "Items requiring frequent and substantial servicing", what := "items specified in § 414.222(a)", refs := [⟨UsLaw.Cfr.T42.«s414.222», "a", some 0⟩], quote := "Items requiring frequent and substantial servicing," }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.402», "4/iii", some 6⟩, rules := [{ kind := .definition, who := "Oxygen and oxygen equipment", what := "oxygen specified in § 414.226(c)(1)", refs := [⟨UsLaw.Cfr.T42.«s414.226», "c/1", some 18⟩], quote := "Oxygen and oxygen equipment, as specified" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.402», "4/iv", some 7⟩, rules := [{ kind := .definition, who := "Other DME (capped rental items)", what := "capped rental items specified in § 414.229", refs := [⟨UsLaw.Cfr.T42.«s414.229», "", none⟩], quote := "Other DME (capped rental items), as" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.402», "5", some 8⟩, rules := [{ kind := .definition, who := "Lymphedema compression treatment items", what := "lymphedema compression treatment items included in CBP", quote := "Lymphedema compression treatment items." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.402», "6", some 9⟩, rules := [{ kind := .definition, who := "Other medical equipment", what := "medical equipment under section 1861(m)(5) including supplies", quote := "Other medical equipment described in section" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s414_404 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.404»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.404», "a", some 0⟩, rules := [{ kind := .effect, who := "this subpart", what := "applies to all suppliers furnishing § 414.402 items", exc := ["specified in paragraph (b)"], refs := [⟨UsLaw.Cfr.T42.«s414.402», "", none⟩, ⟨UsLaw.Cfr.T42.«s414.404», "b/1", some 2⟩, ⟨UsLaw.Cfr.T42.«s414.404», "b/2", some 6⟩], quote := "this subpart applies to all suppliers" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.404», "b/1", some 2⟩, rules := [{ kind := .permission, who := "physicians, treating practitioners, and hospitals", what := "furnish certain DME without submitting bid", cond := ["crutches, canes, etc.", "own patients", "billed properly"], refs := [⟨UsLaw.Cfr.T42.«s414.404», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T42.«s414.404», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T42.«s414.404», "b/1/iii", some 5⟩], quote := "Physicians, treating practitioners, and hospitals may" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.404», "b/1/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.404», "b/1/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.404», "b/1/iii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.404», "b/2", some 6⟩, rules := [{ kind := .permission, who := "physical or occupational therapist", what := "furnish competitively bid OTS orthotics without bidding", cond := ["furnished only to therapist's own patients"], refs := [⟨UsLaw.Cfr.T42.«s410.60», "c", some 16⟩, ⟨UsLaw.Cfr.T42.«s410.59», "c", some 16⟩], quote := "A physical therapist in private practice" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.404», "b/3", some 7⟩, rules := [{ kind := .effect, who := "Medicare", what := "pays for excepted items under § 414.408(a)", refs := [⟨UsLaw.Cfr.T42.«s414.404», "b/1", some 2⟩, ⟨UsLaw.Cfr.T42.«s414.404», "b/2", some 6⟩, ⟨UsLaw.Cfr.T42.«s414.408», "a", some 0⟩], quote := "will be paid in accordance with" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s414_406 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.406»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.406», "a", some 0⟩, rules := [{ kind := .power, who := "CMS", what := "designate implementation contractors", quote := "CMS designates one or more implementation" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.406», "b", some 1⟩, rules := [{ kind := .power, who := "CMS", what := "designate CBAs through program instructions or other", quote := "CMS designates through program instructions or" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.406», "c", some 2⟩, rules := [{ kind := .power, who := "CMS", what := "revise designated CBAs", refs := [⟨UsLaw.Cfr.T42.«s414.406», "b", some 1⟩], quote := "CMS may revise the CBAs designated" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.406», "d", some 3⟩, rules := [{ kind := .power, who := "CMS", what := "designate competitively bid items", quote := "CMS designates the items that are" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.406», "e", some 4⟩, rules := [{ kind := .duty, who := "DME MAC", what := "process claims for items in geographic region", quote := "also processes claims for items furnished" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s414_408 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.408»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.408», "a/1", some 1⟩, rules := [{ kind := .effect, who := "payment basis", what := "80% of single payment amount under § 414.416", refs := [⟨UsLaw.Cfr.T42.«s414.416», "", none⟩], quote := "80 percent of the single payment amount" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.408», "a/2", some 2⟩, rules := [{ kind := .effect, who := "payment basis", what := "80% of lesser of actual charge or fee schedule", cond := ["beneficiary does not maintain permanent residence in CBA"], quote := "80 percent of the lesser of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.408», "b/1", some 4⟩, rules := [{ kind := .effect, who := "single payment amount", what := "updated based on CPI-U change for preceding period", when := "second year of contract period", quote := "updated based on the percentage change" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.408», "b/2", some 5⟩, rules := [{ kind := .effect, who := "single payment amount", what := "updated based on CPI-U change for preceding period", when := "third year of contract period", quote := "updated based on the percentage change" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.408», "b/3", some 6⟩, rules := [{ kind := .effect, who := "single payment amount", what := "capped at unadjusted fee schedule or 110% adjusted", quote := "In no case can the updated single payment" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.408», "c", some 7⟩, rules := [{ kind := .effect, who := "payment", what := "made on an assignment-related basis", quote := "made on an assignment-related basis." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.408», "d", some 8⟩, rules := [{ kind := .effect, who := "advanced beneficiary notice", what := "use not precluded by competitive bidding implementation", quote := "does not preclude the use of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.408», "e/1", some 10⟩, rules := [{ kind := .duty, who := "supplier", what := "competitively bid items must be furnished by contract supplier", exc := ["e/2"], quote := "must be furnished by a contract supplier" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.408», "e/2/i", some 12⟩, rules := [{ kind := .permission, who := "grandfathered supplier", what := "furnish grandfathered item to beneficiary", refs := [⟨UsLaw.Cfr.T42.«s414.408», "i/2/iii", some 53⟩], quote := "furnish a grandfathered item to a beneficiary" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.408», "e/2/ii", some 13⟩, rules := [{ kind := .permission, who := "Medicare", what := "make secondary payment for noncontract supplier item", refs := [⟨UsLaw.Cfr.T42.«s411.32», "", none⟩, ⟨UsLaw.Cfr.T42.«s411.33», "", none⟩], quote := "may make a secondary payment for an item" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.408», "e/2/iii", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.408», "e/2/iii/A", some 15⟩, rules := [{ kind := .permission, who := "beneficiary", what := "obtain item from contract supplier in another CBA", cond := ["outside residence CBA", "item included in other CBA"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.408», "e/2/iii/B", some 16⟩, rules := [{ kind := .permission, who := "beneficiary", what := "obtain item from supplier with Medicare billing number", cond := ["outside residence CBA", "non-CBA or item excluded"], quote := "Supplier with a valid Medicare billing number" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.408», "e/2/iv", some 17⟩, rules := [{ kind := .permission, who := "practitioner or hospital", what := "furnish item in accordance with § 414.404(b)", refs := [⟨UsLaw.Cfr.T42.«s414.404», "b", some 1⟩], quote := "may furnish an item in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.408», "e/2/v", some 18⟩, rules := [{ kind := .permission, who := "IHS or Tribal provider", what := "furnish item to eligible AI/AN Medicare beneficiary", refs := [⟨UsLaw.Cfr.T42.«s400.202», "", none⟩, ⟨UsLaw.Usc.T25.«s5301», "", none⟩], quote := "may furnish an item to an AI/AN" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.408», "e/3", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.408», "e/3/i", some 20⟩, rules := [{ kind := .prohibition, who := "Medicare", what := "must not pay for item furnished in violation", exc := ["e/2"], refs := [⟨UsLaw.Cfr.T42.«s414.408», "e/1", some 10⟩, ⟨UsLaw.Cfr.T42.«s414.408», "e/2", some 11⟩], quote := "Medicare will not make payment for an item" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.408», "e/3/ii", some 21⟩, rules := [{ kind := .effect, who := "beneficiary", what := "no financial liability to noncontract supplier", exc := ["e/2", "beneficiary signed advanced beneficiary notice"], refs := [⟨UsLaw.Cfr.T42.«s414.408», "e/1", some 10⟩, ⟨UsLaw.Cfr.T42.«s414.408», "e/2", some 11⟩], quote := "has no financial liability to a noncontract" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.408», "e/4", some 22⟩, rules := [{ kind := .duty, who := "CMS", what := "separately designate noncontract supplier Medicare billing numbers", refs := [⟨UsLaw.Cfr.T42.«s414.408», "e/1", some 10⟩, ⟨UsLaw.Cfr.T42.«s414.408», "e/2", some 11⟩], quote := "separately designates the Medicare billing number of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.408», "f/1", some 24⟩, rules := [{ kind := .effect, who := "single payment amounts", what := "calculated based on bids submitted and accepted", quote := "calculated based on the bids submitted and accepted" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.408», "f/2", some 25⟩, rules := [{ kind := .effect, who := "payment amount", what := "75% of single payment amount for new equipment", refs := [⟨UsLaw.Cfr.T42.«s414.408», "f/1", some 24⟩], quote := "equal to 75 percent of the single" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.408», "g", some 26⟩, rules := [{ kind := .effect, who := "single payment amounts", what := "calculated based on bids submitted and accepted", refs := [⟨UsLaw.Cfr.T42.«s414.408», "g/1", some 27⟩, ⟨UsLaw.Cfr.T42.«s414.408», "g/2", some 28⟩, ⟨UsLaw.Cfr.T42.«s414.408», "g/3", some 29⟩, ⟨UsLaw.Cfr.T42.«s414.408», "g/4", some 30⟩, ⟨UsLaw.Cfr.T42.«s414.408», "g/5", some 31⟩, ⟨UsLaw.Cfr.T42.«s414.408», "g/6", some 32⟩], quote := "calculated based on the bids submitted and accepted" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.408», "g/1", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.408», "g/2", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.408», "g/3", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.408», "g/4", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.408», "g/5", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.408», "g/6", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.408», "h", some 33⟩, rules := [{ kind := .effect, who := "payment amount", what := "capped rental payment rates and rules applied", refs := [⟨UsLaw.Cfr.T42.«s414.408», "f/1", some 24⟩, ⟨UsLaw.Cfr.T42.«s414.408», "i/2/iii", some 53⟩], quote := "equal to 10 percent of the single" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.408», "h/3/ii", some 38⟩, rules := [{ kind := .effect, who := "payment amount", what := "rented equipment payment rules and limits applied", refs := [⟨UsLaw.Cfr.T42.«s414.408», "f/1", some 24⟩], quote := "Medicare does not make payment to a contract" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.408», "i", some 46⟩, rules := [{ kind := .effect, who := "single payment amounts", what := "calculated based on monthly bids for five classes", refs := [⟨UsLaw.Cfr.T42.«s414.226», "c/1", some 18⟩, ⟨UsLaw.Cfr.T42.«s414.408», "i/2/i/A", some 50⟩, ⟨UsLaw.Cfr.T42.«s414.408», "i/2/i/B", some 51⟩], quote := "calculated based on the bids submitted and accepted" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.408», "i/2/i/A", some 50⟩, rules := [{ kind := .duty, who := "Medicare", what := "make monthly payments for up to (36 minus former months)", cond := ["26 or less monthly payments to former supplier"], quote := "makes a monthly payment to the contract supplier" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.408», "i/2/i/B", some 51⟩, rules := [{ kind := .duty, who := "Medicare", what := "make 10 monthly payments to contract supplier", cond := ["27 or more monthly payments to former supplier"], quote := "makes 10 monthly payments to the contract" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.408», "i/2/ii", some 52⟩, rules := [{ kind := .duty, who := "contract supplier", what := "transfer title of oxygen equipment to beneficiary", when := "first day after final rental payment month", refs := [⟨UsLaw.Cfr.T42.«s414.408», "i", some 46⟩, ⟨UsLaw.Cfr.T42.«s414.408», "i/2/i/A", some 50⟩, ⟨UsLaw.Cfr.T42.«s414.408», "i/2/i/B", some 51⟩], quote := "transfer title of the oxygen equipment to" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.408», "i/2/iii", some 53⟩, rules := [{ kind := .effect, who := "Medicare payment", what := "oxygen equipment payment and grandfathered supplier election rules", refs := [⟨UsLaw.Cfr.T42.«s414.408», "i", some 46⟩, ⟨UsLaw.Cfr.T42.«s414.220», "", none⟩, ⟨UsLaw.Cfr.T42.«s414.229», "", none⟩, ⟨UsLaw.Cfr.T42.«s414.222», "", none⟩, ⟨UsLaw.Cfr.T42.«s414.408», "a/1", some 1⟩], quote := "Medicare does not make payment to a contract supplier" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.408», "j/2/iv", some 62⟩, rules := [{ kind := .effect, who := "grandfathered items", what := "grandfathered supplier continuation, notification, and choice rules apply", refs := [⟨UsLaw.Cfr.T42.«s414.226», "c/1", some 18⟩, ⟨UsLaw.Cfr.T42.«s414.408», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s414.402», "", none⟩], quote := "payment is made in accordance with paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.408», "j/5/i/A/1", some 71⟩, rules := [{ kind := .duty, who := "supplier", what := "send notice at least 30 business days before implementation", quote := "least 30 business days before the start" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.408», "j/5/i/A/2", some 72⟩, rules := [{ kind := .duty, who := "supplier", what := "identify grandfathered items willing to continue renting", quote := "Identify the grandfathered items that the supplier" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.408», "j/5/i/A/3", some 73⟩, rules := [{ kind := .duty, who := "supplier", what := "provide written notice and maintain proof of delivery", quote := "Be in writing (for example, by letter" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.408», "j/5/i/A/4", some 74⟩, rules := [{ kind := .duty, who := "supplier", what := "state willingness to furnish items for remaining months", quote := "State that the supplier is willing to" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.408», "j/5/i/A/5", some 75⟩, rules := [{ kind := .duty, who := "supplier", what := "state beneficiary choice regarding grandfathered or contract supplier", quote := "State that the beneficiary has the choice" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.408», "j/5/i/A/6", some 76⟩, rules := [{ kind := .duty, who := "supplier", what := "provide telephone number and instruct beneficiary to call", quote := "Provide the supplier's telephone number and instruct" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.408», "j/5/i/A/7", some 77⟩, rules := [{ kind := .duty, who := "supplier", what := "state how beneficiary can obtain CBP information", refs := [⟨UsLaw.Cfr.T42.«s414.408», "j/5/ii/A", some 89⟩, ⟨UsLaw.Cfr.T42.«s414.408», "j/5/ii/B", some 90⟩, ⟨UsLaw.Cfr.T42.«s414.408», "j/5/ii/C", some 94⟩, ⟨UsLaw.Cfr.T42.«s414.408», "j/5/ii/D", some 95⟩], quote := "State that the beneficiary can obtain information" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.408», "j/5/ii/A", some 89⟩, rules := [{ kind := .duty, who := "supplier", what := "state agreement to furnish items for remaining months", quote := "State that the supplier agrees to continue" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.408», "j/5/ii/B", some 90⟩, rules := [{ kind := .duty, who := "supplier", what := "include name, address, NSC number, and product categories", quote := "Include the following information: (1) Name and" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.408», "j/5/ii/C", some 94⟩, rules := [{ kind := .duty, who := "supplier", what := "state agreement to meet grandfathered supplier terms", quote := "State that the supplier agrees to meet" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.408», "j/5/ii/D", some 95⟩, rules := [{ kind := .effect, who := "noncontract suppliers", what := "non-grandfathered supplier obligations, maintenance, and beneficiary-owned items rules", refs := [⟨UsLaw.Cfr.T42.«s414.408», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s414.210», "e", some 15⟩, ⟨UsLaw.Cfr.T42.«s414.402», "", none⟩], quote := "Be provided by the supplier to CMS" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.408», "l", some 116⟩, rules := [{ kind := .exemption, who := "items under § 414.409", what := "exempt from specified payment rules", refs := [⟨UsLaw.Cfr.T42.«s414.408», "f/1", some 24⟩, ⟨UsLaw.Cfr.T42.«s414.408», "f/2", some 25⟩, ⟨UsLaw.Cfr.T42.«s414.408», "g", some 26⟩, ⟨UsLaw.Cfr.T42.«s414.408», "h", some 33⟩, ⟨UsLaw.Cfr.T42.«s414.408», "i/2/iii", some 53⟩, ⟨UsLaw.Cfr.T42.«s414.408», "j/2/iv", some 62⟩, ⟨UsLaw.Cfr.T42.«s414.408», "j/5/ii/D", some 95⟩, ⟨UsLaw.Cfr.T42.«s414.409», "", none⟩], quote := "do not apply to items and services" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.408», "m", some 117⟩, rules := [{ kind := .duty, who := "CMS", what := "make separate payments for continuous glucose monitors/infusion pump supplies", quote := "CMS continues, as applicable, to make" }] }],
+    worded := [some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 38, some 46, some 50, some 51, some 52, some 53, some 62, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 89, some 90, some 94, some 95, some 116, some 117] }
+
+noncomputable def c_s414_409 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.409»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.409», "a", some 0⟩, rules := [{ kind := .effect, who := "CMS", what := "pay on bundled continuous monthly rental basis", refs := [⟨UsLaw.Cfr.T42.«s414.408», "f", some 23⟩, ⟨UsLaw.Cfr.T42.«s414.408», "g", some 26⟩, ⟨UsLaw.Cfr.T42.«s414.408», "h", some 33⟩, ⟨UsLaw.Cfr.T42.«s414.408», "j/2", some 58⟩, ⟨UsLaw.Cfr.T42.«s414.408», "j/3", some 63⟩, ⟨UsLaw.Cfr.T42.«s414.408», "j/7", some 108⟩, ⟨UsLaw.Cfr.T42.«s414.408», "k", some 109⟩], quote := "payment is made on a bundled" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.409», "b", some 1⟩, rules := [{ kind := .effect, who := "CMS", what := "pay grandfathered supplier under section 414.408(a)(1)", refs := [⟨UsLaw.Cfr.T42.«s414.408», "a/1", some 1⟩], quote := "Payment to a supplier that elects" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.409», "c", some 2⟩, rules := [{ kind := .effect, who := "contract supplier", what := "assume responsibility meeting monthly needs for DME", quote := "results in the contract supplier taking" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.409», "d", some 3⟩, rules := [{ kind := .duty, who := "contract supplier", what := "repair furnished power wheelchairs following title transfer", cond := ["power wheelchairs furnished in covered competitions", "title transferred to beneficiary"], exc := ["supplier did not furnish wheelchair"], quote := "shall continue to repair power wheelchairs" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s414_410 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.410»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.410», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.410», "a/1", some 1⟩, rules := [{ kind := .effect, who := "CMS", what := "phase in competitive bidding in specified MSAs", when := "CY 2009", quote := "In CY 2009, in Cincinnati—Middletown" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.410», "a/2", some 2⟩, rules := [{ kind := .effect, who := "CMS", what := "phase in competitive bidding in 91 MSAs", when := "CY 2011", refs := [⟨UsLaw.Cfr.T42.«s414.410», "a/1", some 1⟩], quote := "In CY 2011, in an additional" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.410», "a/3", some 3⟩, rules := [{ kind := .effect, who := "CMS", what := "phase in additional CBAs", when := "after CY 2011 or CY 2010", quote := "After CY 2011, additional CBAs" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.410», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.410», "a/4/i", some 5⟩, rules := [{ kind := .effect, who := "rural areas", what := "excluded from competitions", when := "after CY 2011 and prior to CY 2015", refs := [⟨UsLaw.Cfr.T42.«s414.410», "a/4", some 4⟩], quote := "Rural areas." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.410», "a/4/ii", some 6⟩, rules := [{ kind := .effect, who := "MSAs under 250,000 population", what := "excluded from competitions", when := "after CY 2011 and prior to CY 2015", refs := [⟨UsLaw.Cfr.T42.«s414.410», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s414.410», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s414.410», "a/4", some 4⟩], quote := "MSAs not selected under paragraphs (a)(1)" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.410», "a/4/iii", some 7⟩, rules := [{ kind := .effect, who := "low population density area", what := "excluded from competitions", when := "after CY 2011 and prior to CY 2015", refs := [⟨UsLaw.Cfr.T42.«s414.410», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s414.410», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s414.410», "a/4", some 4⟩], quote := "An area with low population density" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.410», "b", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.410», "b/1", some 9⟩, rules := [{ kind := .duty, who := "CMS", what := "consider MSA total population selecting CBAs", when := "CY 2007 and CY 2009", refs := [⟨UsLaw.Cfr.T42.«s414.410», "b", some 8⟩], quote := "The total population of an MSA." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.410», "b/2", some 10⟩, rules := [{ kind := .duty, who := "CMS", what := "consider allowed charges per beneficiary selecting CBAs", when := "CY 2007 and CY 2009", refs := [⟨UsLaw.Cfr.T42.«s414.410», "b", some 8⟩], quote := "The Medicare allowed charges for DMEPOS" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.410», "b/3", some 11⟩, rules := [{ kind := .duty, who := "CMS", what := "consider suppliers per beneficiary selecting CBAs", when := "CY 2007 and CY 2009", refs := [⟨UsLaw.Cfr.T42.«s414.410», "b", some 8⟩], quote := "The total number of DMEPOS suppliers" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.410», "b/4", some 12⟩, rules := [{ kind := .duty, who := "CMS", what := "consider MSA geographic location selecting CBAs", when := "CY 2007 and CY 2009", refs := [⟨UsLaw.Cfr.T42.«s414.410», "b", some 8⟩], quote := "An MSA's geographic location." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.410», "c", some 13⟩, rules := [{ kind := .power, who := "CMS", what := "exclude rural or low density area from CBA", refs := [⟨UsLaw.Cfr.T42.«s412.64», "b/1/ii/C", some 7⟩, ⟨UsLaw.Cfr.T42.«s414.410», "c/1", some 14⟩, ⟨UsLaw.Cfr.T42.«s414.410», "c/2", some 15⟩, ⟨UsLaw.Cfr.T42.«s414.410», "c/3", some 16⟩], quote := "CMS may exclude from a CBA" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.410», "c/1", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.410», "c/2", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.410», "c/3", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.410», "d/1", some 18⟩, rules := [{ kind := .duty, who := "CMS", what := "designate additional CBAs likely yielding significant savings", when := "after CY 2009", quote := "CMS designates through program instructions" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.410», "d/2", some 19⟩, rules := [{ kind := .power, who := "CMS", what := "designate nationwide or regional CBAs for mail order", when := "after CY 2009", quote := "CMS may designate through program instructions" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 18, some 19] }
+
+noncomputable def c_s414_411 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.411»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.411», "a", some 0⟩, rules := [{ kind := .duty, who := "supplier", what := "demonstrate bid covers 50 percent of market products", quote := "A supplier must demonstrate that their bid" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.411», "b", some 1⟩, rules := [{ kind := .power, who := "CMS", what := "apply special rule to local competitions", refs := [⟨UsLaw.Cfr.T42.«s414.411», "a", some 0⟩], quote := "CMS may apply this special rule" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s414_412 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.412»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.412», "a", some 0⟩, rules := [{ kind := .duty, who := "supplier", what := "submit bid and be awarded contract for payment", exc := ["/us/cfr/t42/s414.404/b applies"], refs := [⟨UsLaw.Cfr.T42.«s414.404», "b", some 1⟩], quote := "the supplier must submit a bid" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.412», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "bidder", what := "submit composite bids for lead items", refs := [⟨UsLaw.Cfr.T42.«s414.402», "", none⟩], quote := "Composite bids, as defined in § 414.402" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.412», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "bidder", what := "bid over unadjusted fee schedule amount", quote := "must not exceed the unadjusted fee" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.412», "b/3", some 4⟩, rules := [{ kind := .prohibition, who := "bidder", what := "bid over lesser of SPA plus 10% or fee schedule", refs := [⟨UsLaw.Cfr.T42.«s414.412», "b/3/i", some 5⟩, ⟨UsLaw.Cfr.T42.«s414.412», "b/3/ii", some 6⟩], quote := "must not exceed, for the same CBA" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.412», "b/3/i", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.412», "b/3/ii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.412», "b/4", some 7⟩, rules := [{ kind := .prohibition, who := "bidder", what := "bid over lesser of adjusted SPA plus 10% or fee", refs := [⟨UsLaw.Cfr.T42.«s414.412», "b/4/i", some 8⟩, ⟨UsLaw.Cfr.T42.«s414.412», "b/4/ii", some 9⟩], quote := "must not exceed the lesser of the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.412», "b/4/i", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.412», "b/4/ii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.412», "b/5", some 10⟩, rules := [{ kind := .prohibition, who := "bidder", what := "bid over lesser of adjusted fee plus 10% or unadjusted", refs := [⟨UsLaw.Cfr.T42.«s414.412», "b/5/i", some 11⟩, ⟨UsLaw.Cfr.T42.«s414.412», "b/5/ii", some 12⟩], quote := "must not exceed the lesser of the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.412», "b/5/i", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.412», "b/5/ii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.412», "b/6", some 13⟩, rules := [{ kind := .prohibition, who := "bidder", what := "bid over average monthly payment under subpart D", refs := [⟨UsLaw.Cfr.T42.«s414.409», "a", some 0⟩], quote := "cannot exceed the average monthly payment" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.412», "b/7", some 14⟩, rules := [{ kind := .prohibition, who := "bidder", what := "bid over updated 1993 fee schedule amounts", refs := [⟨UsLaw.Cfr.T42.«s414.409», "a", some 0⟩], quote := "cannot exceed the 1993 fee schedule" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.412», "b/8", some 15⟩, rules := [{ kind := .duty, who := "supplier", what := "consider section 414.409(d) when submitting bids", refs := [⟨UsLaw.Cfr.T42.«s414.409», "d", some 3⟩], quote := "Suppliers shall take into consideration the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.412», "b/9", some 16⟩, rules := [{ kind := .prohibition, who := "bidder", what := "bid over monthly fee plus purchase fee divided by 60", quote := "must not exceed the payment amount" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.412», "b/10", some 17⟩, rules := [{ kind := .prohibition, who := "bidder", what := "bid over supplies payment plus 13-month continuous rental divided by 60", refs := [⟨UsLaw.Cfr.T42.«s414.210», "g", some 37⟩], quote := "must not exceed the nonrural payment" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.412», "b/11", some 18⟩, rules := [{ kind := .prohibition, who := "bidder", what := "bid over average nonrural payment amount under subpart D", refs := [⟨UsLaw.Cfr.T42.«s414.210», "g", some 37⟩], quote := "cannot exceed the average nonrural payment" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.412», "b/12", some 19⟩, rules := [{ kind := .prohibition, who := "bidder", what := "bid over average payment amount under subparts C, D, Q", refs := [⟨UsLaw.Cfr.T42.«s414.412», "b/9", some 16⟩, ⟨UsLaw.Cfr.T42.«s414.412», "b/10", some 17⟩, ⟨UsLaw.Cfr.T42.«s414.412», "b/11", some 18⟩], quote := "must not exceed the average payment" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.412», "c", some 20⟩, rules := [{ kind := .duty, who := "bidder", what := "include all costs related to furnishing items", quote := "A bid must include all costs" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.412», "d/1", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.412», "d/1/i", some 23⟩, rules := [{ kind := .definition, who := "ownership interest", what := "possession of equity in capital, stock, or profits", quote := "An ownership interest is the possession" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.412», "d/1/ii", some 24⟩, rules := [{ kind := .definition, who := "controlling interest", what := "owner is officer, director, or partner in another", quote := "A controlling interest exists if one" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.412», "d/1/iii", some 25⟩, rules := [{ kind := .definition, who := "commonly-owned", what := "one has at least 5 percent ownership interest", quote := "Two or more suppliers are commonly-owned" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.412», "d/2", some 26⟩, rules := [{ kind := .duty, who := "supplier", what := "disclose in bid ownership or controlling interests", quote := "A supplier must disclose in its" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.412», "d/3", some 27⟩, rules := [{ kind := .duty, who := "commonly-owned suppliers", what := "submit single bid to furnish product category", quote := "Commonly-owned or controlled suppliers must submit" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.412», "e/1", some 29⟩, rules := [{ kind := .duty, who := "mail order supplier", what := "submit bid to furnish items in CBA", quote := "Suppliers that furnish items through the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.412», "e/2", some 30⟩, rules := [{ kind := .permission, who := "mail order supplier", what := "submit same bid amount across competitive bidding programs", refs := [⟨UsLaw.Cfr.T42.«s414.412», "e/1", some 29⟩], quote := "may submit the same bid amount" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.412», "f", some 31⟩, rules := [{ kind := .exemption, who := "non-mail order supplier", what := "participating in mail order competitive bidding program", refs := [⟨UsLaw.Cfr.T42.«s414.412», "f/1", some 32⟩, ⟨UsLaw.Cfr.T42.«s414.412», "f/2", some 33⟩], quote := "are not required to participate in" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.412», "f/1", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.412», "f/2", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.412», "g", some 34⟩, rules := [{ kind := .duty, who := "bidding entity", what := "obtain bid surety bond and submit copy", amt := "$50,000", refs := [⟨UsLaw.Cfr.T42.«s414.412», "g/2/i/A", some 38⟩, ⟨UsLaw.Cfr.T42.«s414.412», "g/2/i/B", some 39⟩, ⟨UsLaw.Cfr.T42.«s414.412», "g/2/i/C", some 40⟩, ⟨UsLaw.Cfr.T42.«s414.412», "g/2/i/D", some 41⟩, ⟨UsLaw.Cfr.T42.«s414.412», "g/2/i/E", some 42⟩, ⟨UsLaw.Cfr.T42.«s414.412», "g/2/i/F", some 43⟩, ⟨UsLaw.Cfr.T42.«s414.412», "g/2/i/G", some 44⟩, ⟨UsLaw.Cfr.T42.«s414.412», "g/2/i/H", some 45⟩, ⟨UsLaw.Cfr.T42.«s414.412», "g/2/ii", some 46⟩], quote := "A bidding entity may not submit" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.412», "g/2/i/A", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.412», "g/2/i/B", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.412», "g/2/i/C", some 40⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.412», "g/2/i/D", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.412», "g/2/i/E", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.412», "g/2/i/F", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.412», "g/2/i/G", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.412», "g/2/i/H", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.412», "g/2/ii", some 46⟩, rules := [{ kind := .duty, who := "bidding entity", what := "maintain bid surety bond until collected or returned", refs := [⟨UsLaw.Cfr.T42.«s414.412», "g", some 34⟩], quote := "The bid surety bond must be" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.412», "g/4/ii/A", some 54⟩, rules := [{ kind := .effect, who := "bidding entity", what := "contract terminated and barred from next round", cond := ["accepted contract but breached for nonperformance"], refs := [⟨UsLaw.Cfr.T42.«s414.412», "g/4/ii/B", some 55⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.412», "g/4/ii/B", some 55⟩, rules := [] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 22, some 23, some 24, some 25, some 26, some 27, some 29, some 30, some 31, some 32, some 33, some 34, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 54, some 55] }
+
+noncomputable def c_s414_414 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.414»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.414», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.414», "a", some 0⟩, rules := [{ kind := .purpose, who := "CMS", what := "govern evaluation and selection of suppliers for contract awards", quote := "rules set forth in this section" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.414», "b/1", some 2⟩, rules := [{ kind := .duty, who := "each supplier", what := "meet enrollment standards specified in § 424.57(c)", refs := [⟨UsLaw.Cfr.T42.«s424.57», "c", some 13⟩], quote := "must meet the enrollment standards" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.414», "b/2", some 3⟩, rules := [{ kind := .duty, who := "each supplier", what := "disclose legal actions, sanctions, revocations, convictions, exclusions, debarments", quote := "must disclose information about any" },
+        { kind := .duty, who := "supplier", what := "certify in bid that information is complete and accurate", quote := "must certify in its bid" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.414», "b/3", some 4⟩, rules := [{ kind := .duty, who := "each supplier", what := "have all State and local licenses required", quote := "must have all State and" },
+        { kind := .prohibition, who := "CMS", what := "award contract to entity in CBA", exc := ["entity meets applicable State licensure requirements"], quote := "may not award a contract" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.414», "b/4", some 5⟩, rules := [{ kind := .duty, who := "each supplier", what := "submit bona fide bid complying with request terms", quote := "must submit a bona fide bid" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.414», "b/5", some 6⟩, rules := [{ kind := .duty, who := "each network", what := "meet requirements specified in § 414.418", refs := [⟨UsLaw.Cfr.T42.«s414.418», "", none⟩], quote := "must meet the requirements specified" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.414», "c", some 7⟩, rules := [{ kind := .duty, who := "each supplier", what := "meet quality standards and be accredited by approved organization", exc := ["grace period is specified by CMS"], refs := [⟨UsLaw.Cfr.T42.«s424.58», "", none⟩], quote := "must meet applicable quality standards" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.414», "d", some 8⟩, rules := [{ kind := .duty, who := "bidding entity", what := "submit business credit report with score or rating", exc := ["entity lacks sufficient operational history to generate score"], when := "by close of bid window", refs := [⟨UsLaw.Cfr.T42.«s414.414», "d/2/i", some 15⟩, ⟨UsLaw.Cfr.T42.«s414.414», "d/2/ii", some 16⟩, ⟨UsLaw.Cfr.T42.«s414.414», "d/2/iii", some 17⟩], quote := "submit a business credit report" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.414», "d/1/ii", some 11⟩, rules := [{ kind := .duty, who := "bidding entity", what := "submit business report showing no data and official's personal report", cond := ["unable to generate business credit score"], when := "by close of bid window", quote := "required to submit both a" },
+        { kind := .duty, who := "bidding entity", what := "submit required credit documentation meeting specified timing and content", when := "generated within 90 days before bid opening", refs := [⟨UsLaw.Cfr.T42.«s414.414», "d", some 8⟩, ⟨UsLaw.Cfr.T42.«s414.414», "d/1/ii", some 11⟩], quote := "must submit the documentation described" },
+        { kind := .duty, who := "bidding entity", what := "attest to submitting single bid and furnishing all competition items", quote := "must attest in the bidding" },
+        { kind := .duty, who := "CMS", what := "publish credit report scoring list before bid window opens", when := "before opening of bid window", refs := [⟨UsLaw.Cfr.T42.«s414.414», "d/2/i", some 15⟩, ⟨UsLaw.Cfr.T42.«s414.414», "d/2/ii", some 16⟩, ⟨UsLaw.Cfr.T42.«s414.414», "d/2/iii", some 17⟩], quote := "credit report scoring list is published" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.414», "d/2/i", some 15⟩, rules := [{ kind := .duty, who := "bidding entity", what := "obtain credit reports from approved credit agencies", quote := "must obtain business and personal" },
+        { kind := .permission, who := "bidding entity", what := "utilize different approved credit agencies for business and personal reports", quote := "do not have to utilize" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.414», "d/2/ii", some 16⟩, rules := [{ kind := .duty, who := "bidding entity", what := "submit approved credit reports and associated numerical scores", quote := "ratings that must be submitted" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.414», "d/2/iii", some 17⟩, rules := [{ kind := .procedure, who := "CMS", what := "determine if bidding entity meets financial sustainability threshold", quote := "system that will be utilized" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.414», "e/1", some 19⟩, rules := [{ kind := .procedure, who := "CMS", what := "calculate number of suppliers selected in accordance with paragraph (h)", refs := [⟨UsLaw.Cfr.T42.«s414.414», "e/3", some 21⟩], quote := "Calculating the number of suppliers" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.414», "e/2", some 20⟩, rules := [{ kind := .procedure, who := "CMS", what := "array composite bids from lowest to highest price", quote := "Arraying the composite bids from" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.414», "e/3", some 21⟩, rules := [{ kind := .procedure, who := "CMS", what := "select calculated number of eligible suppliers with lowest composite bids", refs := [⟨UsLaw.Cfr.T42.«s414.414», "b/1", some 2⟩, ⟨UsLaw.Cfr.T42.«s414.414», "b/2", some 3⟩, ⟨UsLaw.Cfr.T42.«s414.414», "b/3", some 4⟩, ⟨UsLaw.Cfr.T42.«s414.414», "b/4", some 5⟩, ⟨UsLaw.Cfr.T42.«s414.414», "b/5", some 6⟩, ⟨UsLaw.Cfr.T42.«s414.414», "c", some 7⟩, ⟨UsLaw.Cfr.T42.«s414.414», "d", some 8⟩, ⟨UsLaw.Cfr.T42.«s414.414», "d/1/ii", some 11⟩, ⟨UsLaw.Cfr.T42.«s414.414», "e/1", some 19⟩], quote := "Selecting the number of suppliers" },
+        { kind := .prohibition, who := "CMS", what := "award DMEPOS CBP supplier contract for competition", exc := ["lead item SPA <= lesser of 110% adjusted or unadjusted fee schedule"], quote := "contract is not awarded for" },
+        { kind := .duty, who := "CMS", what := "ensure small supplier participation by setting target and selecting suppliers", refs := [⟨UsLaw.Cfr.T42.«s414.414», "b/1", some 2⟩, ⟨UsLaw.Cfr.T42.«s414.414», "b/2", some 3⟩, ⟨UsLaw.Cfr.T42.«s414.414», "b/3", some 4⟩, ⟨UsLaw.Cfr.T42.«s414.414», "b/4", some 5⟩, ⟨UsLaw.Cfr.T42.«s414.414», "b/5", some 6⟩, ⟨UsLaw.Cfr.T42.«s414.414», "c", some 7⟩, ⟨UsLaw.Cfr.T42.«s414.414», "d", some 8⟩, ⟨UsLaw.Cfr.T42.«s414.414», "d/1/ii", some 11⟩], quote := "ensures that small suppliers have" },
+        { kind := .effect, who := "bids by small suppliers", what := "excluded from calculating single payment amounts under § 414.416", refs := [⟨UsLaw.Cfr.T42.«s414.416», "", none⟩], quote := "are not used to calculate" },
+        { kind := .effect, who := "contract suppliers selected", what := "= 2 * count(suppliers with >= 5% allowed services in 2018 or 2023) * Part B change", cond := ["competition included in 2018 or 2023 and first recompete after 2023"], quote := "number of contract suppliers selected" },
+        { kind := .duty, who := "CMS", what := "adjust selected contract suppliers within specified limits", refs := [⟨UsLaw.Cfr.T42.«s414.414», "h/1/i/A", some 34⟩, ⟨UsLaw.Cfr.T42.«s414.414», "h/1/i/B", some 35⟩, ⟨UsLaw.Cfr.T42.«s414.414», "h/1/i/C", some 36⟩], quote := "adjusts the number of contract" },
+        { kind := .effect, who := "contract suppliers selected", what := "= count(first recompete after 2023 suppliers) * Part B enrollment trend", cond := ["competition included in 2018 or 2023 and subsequent recompete after 2023"], quote := "equal to the number of" },
+        { kind := .effect, who := "contract suppliers selected", what := "= max(2, round(125% * count(suppliers with >= 3% utilization in prior year)))", cond := ["competition not included in 2018 or 2023 and first conducted after 2023"], quote := "125 percent of the number" },
+        { kind := .effect, who := "contract suppliers selected", what := "= count(prior competition suppliers) * Part B enrollment trend", cond := ["competition not included in 2018 or 2023 and subsequent recompete"], quote := "equal to the number of contract" },
+        { kind := .power, who := "CMS", what := "award additional contracts if needed to meet beneficiary demand", quote := "CMS may award additional contracts" },
+        { kind := .procedure, who := "CMS", what := "select additional suppliers sequentially from array above pivotal bid", quote := "selects additional contract suppliers by" },
+        { kind := .duty, who := "supplier", what := "submit updated information demonstrating compliance before award under (i)(1)", refs := [⟨UsLaw.Cfr.T42.«s414.414», "b/1", some 2⟩, ⟨UsLaw.Cfr.T42.«s414.414», "b/2", some 3⟩, ⟨UsLaw.Cfr.T42.«s414.414», "b/3", some 4⟩, ⟨UsLaw.Cfr.T42.«s414.414», "b/4", some 5⟩, ⟨UsLaw.Cfr.T42.«s414.414», "b/5", some 6⟩, ⟨UsLaw.Cfr.T42.«s414.414», "c", some 7⟩, ⟨UsLaw.Cfr.T42.«s414.414», "d", some 8⟩, ⟨UsLaw.Cfr.T42.«s414.414», "d/1/ii", some 11⟩], quote := "must submit updated information demonstrating" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.414», "h/1/i/A", some 34⟩, rules := [{ kind := .effect, who := "selected contract suppliers", what := "= 50% of 2018 or 2023 lead item contract suppliers", amt := "at least 50%", quote := "Not less than 50 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.414», "h/1/i/B", some 35⟩, rules := [{ kind := .effect, who := "selected contract suppliers", what := "= 75% of 2018 or 2023 lead item contract suppliers", amt := "at most 75%", quote := "Not more than 75 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.414», "h/1/i/C", some 36⟩, rules := [{ kind := .effect, who := "selected contract suppliers", what := "= 2", amt := "at least 2", quote := "At least 2" }] }],
+    worded := [none, some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 11, some 15, some 16, some 17, some 19, some 20, some 21, some 34, some 35, some 36] }
+
+noncomputable def c_s414_416 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.416»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.416», "a", some 0⟩, rules := [{ kind := .duty, who := "CMS", what := "establish single payment amount for each competitive bidding item", quote := "establishes a single payment amount" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.416», "b/1", some 2⟩, rules := [{ kind := .effect, who := "single payment amount", what := "= 75th percentile of qualifying bids for lead item", exc := ["paragraphs (b)(2) and (3) apply"], refs := [⟨UsLaw.Cfr.T42.«s414.416», "b/2", some 3⟩, ⟨UsLaw.Cfr.T42.«s414.416», "b/3", some 4⟩], quote := "equal to the 75th percentile" },
+        { kind := .effect, who := "single payment amount", what := "= amount 75 percent between the two bid amounts", cond := ["75th percentile falls between two bidding entities"], quote := "determined by using the amount" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.416», "b/2", some 3⟩, rules := [{ kind := .effect, who := "non-lead item SPA", what := "= lead item SPA * (2015 area non-lead fee / 2015 area lead fee)", quote := "equal to the single payment" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.416», "b/3", some 4⟩, rules := [{ kind := .effect, who := "remote non-lead item SPA", what := "= remote lead item SPA * (average 2015 area non-lead fee / average 2015 area lead fee)", quote := "equal to the single payment" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.416», "b/3/i/A", some 6⟩, rules := [{ kind := .effect, who := "2015 CGM fee schedule amount", what := "= 2025 fee schedule amount minus covered item update factors 2016-2025", quote := "calculated using the 2025 fee" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.416», "b/3/i/B", some 7⟩, rules := [{ kind := .effect, who := "2015 bundled CGM rental fee", what := "= 2015 supplies fee + (average 2015 purchase fee / 60)", quote := "calculated by adding the 2015" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.416», "b/3/ii", some 8⟩, rules := [{ kind := .effect, who := "2015 CGM owned supplies fee", what := "= 2025 fee schedule amount minus covered item update factors 2016-2025", quote := "calculated using the 2025 fee" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.416», "b/3/iii", some 9⟩, rules := [{ kind := .effect, who := "2015 bundled insulin pump fee", what := "= (average nonrural pump fee * 10.5 / 60) + (average nonrural cartridge fee * 9) + (average weekly supplies fee * 4)", quote := "calculated using the average 2015" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.416», "b/3/iv", some 10⟩, rules := [{ kind := .effect, who := "2015 owned pump supplies fee", what := "= (average cartridge fee * 9) + (average weekly supplies fee * 4)", quote := "calculated using the average 2015" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s414_418 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.418»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.418», "a", some 0⟩, rules := [{ kind := .permission, who := "network", what := "comprise at least 2 and at most 20 small suppliers", amt := "2 to 20", quote := "comprised of at least 2" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.418», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.418», "b/1", some 2⟩, rules := [{ kind := .duty, who := "each network", what := "form single legal entity, submit agreement, and identify members", quote := "must form a single legal" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.418», "b/2", some 3⟩, rules := [{ kind := .duty, who := "each network member", what := "satisfy requirements in § 414.414(b) through (d)", refs := [⟨UsLaw.Cfr.T42.«s414.414», "b/1", some 2⟩, ⟨UsLaw.Cfr.T42.«s414.414», "b/2", some 3⟩, ⟨UsLaw.Cfr.T42.«s414.414», "b/3", some 4⟩, ⟨UsLaw.Cfr.T42.«s414.414», "b/4", some 5⟩, ⟨UsLaw.Cfr.T42.«s414.414», "b/5", some 6⟩, ⟨UsLaw.Cfr.T42.«s414.414», "c", some 7⟩, ⟨UsLaw.Cfr.T42.«s414.414», "d", some 8⟩], quote := "Each member of the network" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.418», "b/3", some 4⟩, rules := [{ kind := .permission, who := "small supplier", what := "join one or more networks", quote := "may join one or more" },
+        { kind := .prohibition, who := "small supplier", what := "submit individual bid in same CBA and product category as its network", quote := "cannot submit an individual bid" },
+        { kind := .prohibition, who := "small supplier", what := "belong to multiple networks bidding same category in same CBA", quote := "may not be a member" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.418», "b/4", some 5⟩, rules := [{ kind := .prohibition, who := "network", what := "be anticompetitive", quote := "network cannot be anticompetitive" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.418», "b/5", some 6⟩, rules := [{ kind := .duty, who := "network", what := "include member certifications of inability to furnish independently", quote := "must include a statement from" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.418», "b/6", some 7⟩, rules := [{ kind := .prohibition, who := "network", what := "exceed 20 percent Medicare demand market share at bid submission", when := "at time network submits bid", amt := "at most 20 percent", quote := "cannot exceed 20 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.418», "c", some 8⟩, rules := [{ kind := .duty, who := "each supplier", what := "submit own claims if network awarded contract", cond := ["network is awarded a contract"], quote := "each supplier must submit its" },
+        { kind := .right, who := "each supplier", what := "receive direct payment from Medicare for furnished items", cond := ["network is awarded a contract"], quote := "will receive payment directly from" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s414_42 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.42»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.42», "a", some 0⟩, rules := [{ kind := .duty, who := "CMS", what := "phase in fee schedule payments for practitioners in first four years", exc := ["primary care or rural HPSA services"], when := "during CYs 1992 and 1993", refs := [⟨UsLaw.Cfr.T42.«s414.42», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s414.42», "d", some 5⟩], quote := "fee schedule payment amount or prevailing" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.42», "b", some 1⟩, rules := [{ kind := .exemption, who := "new practitioner fee schedule phase-in", what := "exempt primary care and rural HPSA services from phase-in", refs := [⟨UsLaw.Cfr.T42.«s414.42», "d", some 5⟩], quote := "reduction required in paragraph (d) of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.42», "c/1", some 3⟩, rules := [{ kind := .definition, who := "first year of practice", what := "first CY practitioner furnishes Medicare Part B services within 6 months", quote := "The “first year of practice“ is" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.42», "c/2", some 4⟩, rules := [{ kind := .definition, who := "second, third, and fourth years of practice", what := "first, second, and third CYs following the first year", refs := [⟨UsLaw.Cfr.T42.«s414.42», "c/1", some 3⟩], quote := "second, third, and fourth years of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.42», "d", some 5⟩, rules := [{ kind := .effect, who := "fee schedule payment", what := "limited to phased percentages for first four practice years", refs := [⟨UsLaw.Cfr.T42.«s414.42», "d/1", some 6⟩, ⟨UsLaw.Cfr.T42.«s414.42», "d/2", some 7⟩, ⟨UsLaw.Cfr.T42.«s414.42», "d/3", some 8⟩, ⟨UsLaw.Cfr.T42.«s414.42», "d/4", some 9⟩], quote := "fee schedule payment for the service" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.42», "d/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.42», "d/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.42», "d/3", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.42», "d/4", some 9⟩, rules := [] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s414_420 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.420»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.420», "a/1", some 1⟩, rules := [{ kind := .permission, who := "physician or treating practitioner", what := "prescribe in writing particular brand or mode of delivery", cond := ["avoids adverse medical outcome for beneficiary"], quote := "may prescribe, in writing, a particular" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.420», "a/2", some 2⟩, rules := [{ kind := .duty, who := "physician or treating practitioner", what := "document why brand or mode avoids adverse outcome", when := "prescribing under paragraph (a)(1)", refs := [⟨UsLaw.Cfr.T42.«s414.420», "a/1", some 1⟩], quote := "must document the reason in the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.420», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.420», "b/1", some 4⟩, rules := [{ kind := .duty, who := "contract supplier", what := "furnish particular brand or mode of delivery prescribed", cond := ["practitioner prescribes particular brand or mode"], refs := [⟨UsLaw.Cfr.T42.«s414.420», "b/2", some 5⟩, ⟨UsLaw.Cfr.T42.«s414.420», "b/3", some 6⟩], quote := "Furnish the particular brand or mode" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.420», "b/2", some 5⟩, rules := [{ kind := .duty, who := "contract supplier", what := "consult practitioner to find alternative and obtain revised prescription", cond := ["practitioner prescribes particular brand or mode"], refs := [⟨UsLaw.Cfr.T42.«s414.420», "b/1", some 4⟩, ⟨UsLaw.Cfr.T42.«s414.420», "b/3", some 6⟩], quote := "Consult with the physician or treating" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.420», "b/3", some 6⟩, rules := [{ kind := .duty, who := "contract supplier", what := "assist beneficiary in locating supplier furnishing prescribed item", cond := ["practitioner prescribes particular brand or mode"], refs := [⟨UsLaw.Cfr.T42.«s414.420», "b/1", some 4⟩, ⟨UsLaw.Cfr.T42.«s414.420», "b/2", some 5⟩], quote := "Assist the beneficiary in locating a" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.420», "c", some 7⟩, rules := [{ kind := .effect, who := "Medicare", what := "make no additional payment for particular brand or mode", quote := "does not make an additional payment" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.420», "d", some 8⟩, rules := [{ kind := .prohibition, who := "contract supplier", what := "submit Medicare claim if furnishing different item than prescribed", quote := "prohibited from submitting a claim to" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s414_422 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.422»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.422», "a", some 0⟩, rules := [{ kind := .power, who := "CMS", what := "specify terms and conditions of contracts under this subpart", quote := "CMS specifies the terms and conditions" },
+        { kind := .duty, who := "a contract supplier", what := "comply with all terms of its contract", quote := "contract supplier must comply with all" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.422», "b", some 1⟩, rules := [{ kind := .duty, who := "CMS", what := "recompete competitive bidding contracts at least every 3 years", quote := "CMS recompetes competitive bidding contracts at" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.422», "c", some 2⟩, rules := [{ kind := .duty, who := "a contract supplier", what := "furnish same items made available to other customers", quote := "must be the same items that" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.422», "d/1", some 4⟩, rules := [{ kind := .permission, who := "CMS", what := "transfer a contract to an eligible successor entity", cond := ["successor entity merges with or acquires supplier"], refs := [⟨UsLaw.Cfr.T42.«s414.422», "d/1/i", some 5⟩, ⟨UsLaw.Cfr.T42.«s414.422», "d/1/ii", some 6⟩, ⟨UsLaw.Cfr.T42.«s414.422», "d/1/iii", some 7⟩], quote := "CMS may transfer a contract to" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.422», "d/1/i", some 5⟩, rules := [{ kind := .duty, who := "a successor entity", what := "meet all contract supplier requirements for applicable program", quote := "Meets all requirements applicable to contract" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.422», "d/1/ii", some 6⟩, rules := [{ kind := .duty, who := "a successor entity", what := "submit financial documentation to CMS prior to CHOW date", exc := ["previously submitted sufficient information exists"], refs := [⟨UsLaw.Cfr.T42.«s414.414», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s414.414», "d", some 8⟩], quote := "Submits to CMS the documentation described" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.422», "d/1/iii", some 7⟩, rules := [{ kind := .duty, who := "a successor entity", what := "submit acceptable signed novation agreement to CMS", when := "within 10 days after CHOW", quote := "Submits to CMS a signed novation" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.422», "d/2", some 8⟩, rules := [{ kind := .permission, who := "CMS", what := "transfer entire contract to a successor entity", exc := ["specified in paragraph (d)(3)"], refs := [⟨UsLaw.Cfr.T42.«s414.422», "d/3", some 9⟩], quote := "CMS may transfer the entire contract" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.422», "d/3", some 9⟩, rules := [{ kind := .permission, who := "CMS", what := "transfer portion of contract performed by distinct company", cond := ["supplier sells company furnishing specific category/CBA", "conditions in (i)-(v) are met"], refs := [⟨UsLaw.Cfr.T42.«s414.422», "d/3/i", some 10⟩, ⟨UsLaw.Cfr.T42.«s414.422», "d/3/ii", some 11⟩, ⟨UsLaw.Cfr.T42.«s414.422», "d/3/iii", some 12⟩, ⟨UsLaw.Cfr.T42.«s414.422», "d/3/iv", some 13⟩, ⟨UsLaw.Cfr.T42.«s414.422», "d/3/v", some 14⟩], quote := "CMS may transfer the portion of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.422», "d/3/i", some 10⟩, rules := [{ kind := .duty, who := "a successor entity", what := "acquire every CBA, product category, and location transferred", quote := "Every CBA, product category, and location" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.422», "d/3/ii", some 11⟩, rules := [{ kind := .effect, who := "original contract terms", what := "remain unchanged for untransferred CBAs and product categories", exc := ["transferred by CMS in subsequent CHOW"], quote := "remain unchanged in that original contract" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.422», "d/3/iii", some 12⟩, rules := [{ kind := .duty, who := "a successor entity", what := "meet all requirements of paragraph (d)(1)", refs := [⟨UsLaw.Cfr.T42.«s414.422», "d/1", some 4⟩], quote := "All requirements of paragraph (d)(1)" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.422», "d/3/iv", some 13⟩, rules := [{ kind := .effect, who := "sale of distinct company", what := "include all assets associated with CBA or category", quote := "sale of the distinct company includes" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.422», "d/3/v", some 14⟩, rules := [{ kind := .effect, who := "CMS determination", what := "determine transfer will not disrupt service or harm", quote := "CMS determines that transfer of part" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.422», "e", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.422», "e/1", some 16⟩, rules := [{ kind := .duty, who := "a contract supplier", what := "agree to furnish items to requesting CBA residents/visitors", exc := ["prohibited under section 1877 or law"], refs := [⟨UsLaw.Cfr.T42.«s414.422», "e", some 15⟩], quote := "contract supplier must agree to furnish" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.422», "e/2", some 17⟩, rules := [{ kind := .permission, who := "a qualified SNF or NF", what := "furnish items to own eligible Part B patients", exc := ["prohibited under section 1877 or law"], refs := [⟨UsLaw.Cfr.T42.«s414.422», "e", some 15⟩], quote := "may furnish items under a competitive" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.422», "e/3", some 18⟩, rules := [{ kind := .duty, who := "a contract supplier for diabetic testing supplies", what := "furnish brand working with beneficiary's chosen monitor", exc := ["prohibited under section 1877 or law"], refs := [⟨UsLaw.Cfr.T42.«s414.422», "e", some 15⟩], quote := "must furnish the brand of diabetic" },
+        { kind := .prohibition, who := "a contract supplier for diabetic testing supplies", what := "influence or incentivize beneficiary to switch brands", exc := ["prohibited under section 1877 or law"], refs := [⟨UsLaw.Cfr.T42.«s414.422», "e", some 15⟩], quote := "prohibited from influencing or incentivizing the" },
+        { kind := .prohibition, who := "a contract supplier for diabetic testing supplies", what := "furnish information about alternative brands", exc := ["beneficiary requests such information"], refs := [⟨UsLaw.Cfr.T42.«s414.422», "e", some 15⟩], quote := "may not furnish information about alternative" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.422», "f/1", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.422», "f/1/i", some 21⟩, rules := [{ kind := .duty, who := "a supplier", what := "disclose each subcontracting arrangement under contract", when := "within 10 days after entering contract", refs := [⟨UsLaw.Cfr.T42.«s414.422», "f/1", some 20⟩], quote := "supplier must disclose information on both" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.422», "f/1/ii", some 22⟩, rules := [{ kind := .duty, who := "a supplier", what := "disclose whether each subcontractor meets statutory requirements", when := "within 10 days after entering contract", refs := [⟨UsLaw.Cfr.T42.«s414.422», "f/1", some 20⟩], quote := "Whether each subcontractor meets the requirement" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.422», "f/2", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.422», "f/2/i", some 24⟩, rules := [{ kind := .duty, who := "a supplier", what := "disclose subsequent subcontracting arrangement under contract", when := "within 10 days after entering arrangement", refs := [⟨UsLaw.Cfr.T42.«s414.422», "f/2", some 23⟩], quote := "supplier must disclose information on both" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.422», "f/2/ii", some 25⟩, rules := [{ kind := .duty, who := "a supplier", what := "disclose whether subsequent subcontractor meets statutory requirements", when := "within 10 days after entering arrangement", refs := [⟨UsLaw.Cfr.T42.«s414.422», "f/2", some 23⟩], quote := "Whether the subcontractor meets the requirement" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.422», "g/1", some 27⟩, rules := [{ kind := .definition, who := "breach of contract", what := "any deviation from contract requirements", quote := "Any deviation from contract requirements, including" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.422», "g/2", some 28⟩, rules := [{ kind := .power, who := "CMS", what := "take specified breach actions specified in notice", cond := ["contract supplier breaches contract"], refs := [⟨UsLaw.Cfr.T42.«s414.422», "g/2/i", some 29⟩, ⟨UsLaw.Cfr.T42.«s414.422», "g/2/ii", some 30⟩, ⟨UsLaw.Cfr.T42.«s414.422», "g/2/iii", some 31⟩, ⟨UsLaw.Cfr.T42.«s414.422», "g/2/iv", some 32⟩], quote := "CMS may take one or more" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.422», "g/2/i", some 29⟩, rules := [{ kind := .power, who := "CMS", what := "suspend the contract supplier's contract", quote := "Suspend the contract supplier's contract" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.422», "g/2/ii", some 30⟩, rules := [{ kind := .power, who := "CMS", what := "terminate the contract", quote := "Terminate the contract" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.422», "g/2/iii", some 31⟩, rules := [{ kind := .power, who := "CMS", what := "preclude supplier from participating in CBP", quote := "Preclude the contract supplier from participating" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.422», "g/2/iv", some 32⟩, rules := [{ kind := .power, who := "CMS", what := "avail itself of other remedies allowed by law", quote := "Avail itself of other remedies allowed" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.422», "h/1", some 34⟩, rules := [{ kind := .power, who := "CMS", what := "unilaterally terminate or modify supplier contracts", cond := ["contract suppliers unable to furnish items"], refs := [⟨UsLaw.Cfr.T42.«s414.422», "h/2", some 38⟩], quote := "CMS may unilaterally terminate or modify" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.422», "h/1/i", some 35⟩, rules := [{ kind := .duty, who := "CMS", what := "unilaterally terminate contract encompassing all competitions in area", cond := ["items/services encompass all competitions in contract"], refs := [⟨UsLaw.Cfr.T42.«s414.422», "h/2", some 38⟩], quote := "CMS will unilaterally terminate the DMEPOS" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.422», "h/1/ii", some 36⟩, rules := [{ kind := .duty, who := "CMS", what := "unilaterally modify contract to remove specified obligations", cond := ["items/services encompass only portion of competitions"], refs := [⟨UsLaw.Cfr.T42.«s414.422», "h/2", some 38⟩], quote := "CMS will unilaterally modify the DMEPOS" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.422», "h/1/iii", some 37⟩, rules := [{ kind := .duty, who := "CMS", what := "revert to general fee-for-service requirements in subpart D", when := "after termination or modification of contracts", quote := "CMS reverts back to the general" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.422», "h/2", some 38⟩, rules := [{ kind := .permission, who := "CMS", what := "remove PHE-impacted items/services from DMEPOS CBP", cond := ["all qualifying criteria in (i)-(iv) met"], refs := [⟨UsLaw.Cfr.T42.«s414.422», "h/2/i", some 39⟩, ⟨UsLaw.Cfr.T42.«s414.422», "h/2/ii", some 40⟩, ⟨UsLaw.Cfr.T42.«s414.422», "h/2/iii", some 41⟩, ⟨UsLaw.Cfr.T42.«s414.422», "h/2/iv", some 42⟩], quote := "CMS may remove items and services" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.422», "h/2/i", some 39⟩, rules := [{ kind := .effect, who := "qualifying criterion", what := "Secretary declares PHE under section 319", quote := "Secretary declares a PHE under section" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.422», "h/2/ii", some 40⟩, rules := [{ kind := .effect, who := "qualifying criterion", what := "CMS determines verifiable DMEPOS access problem exists", quote := "CMS determines that verifiable evidence exists" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.422», "h/2/iii", some 41⟩, rules := [{ kind := .effect, who := "qualifying criterion", what := "CMS determines awarding additional contracts ineffective", refs := [⟨UsLaw.Cfr.T42.«s414.414», "i", some 42⟩], quote := "awarding additional DMEPOS CBP supplier contracts" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.422», "h/2/iv", some 42⟩, rules := [{ kind := .effect, who := "qualifying criterion", what := "CMS determines terminating or modifying contracts alleviates concerns", quote := "CMS determines terminating or modifying each" }] }],
+    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 20, some 21, some 22, some 23, some 24, some 25, some 27, some 28, some 29, some 30, some 31, some 32, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42] }
+
+noncomputable def c_s414_423 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.423»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.423», "", none⟩, rules := [{ kind := .purpose, who := "the section", what := "implement appeals process for contract breach actions", refs := [⟨UsLaw.Cfr.T42.«s414.422», "g/2", some 28⟩], quote := "This section implements an appeals process" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.423», "a", some 0⟩, rules := [{ kind := .power, who := "CMS", what := "take breach actions specified in § 414.422(g)(2)", cond := ["supplier breaches DMEPOS CBP contract"], refs := [⟨UsLaw.Cfr.T42.«s414.422», "g/2", some 28⟩], quote := "CMS may take one or more" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.423», "b", some 1⟩, rules := [{ kind := .duty, who := "CMS", what := "notify supplier of breach in notice of breach", cond := ["CMS determines supplier breached contract"], refs := [⟨UsLaw.Cfr.T42.«s414.423», "b/2/i", some 4⟩, ⟨UsLaw.Cfr.T42.«s414.423», "b/2/ii", some 5⟩, ⟨UsLaw.Cfr.T42.«s414.423», "b/2/iii", some 6⟩, ⟨UsLaw.Cfr.T42.«s414.423», "b/2/iv", some 7⟩, ⟨UsLaw.Cfr.T42.«s414.423», "b/2/v", some 8⟩, ⟨UsLaw.Cfr.T42.«s414.423», "b/2/vi", some 9⟩], quote := "it will notify the supplier of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.423», "b/2/i", some 4⟩, rules := [{ kind := .duty, who := "CMS", what := "include details of breach in notice", quote := "details of the breach of contract" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.423», "b/2/ii", some 5⟩, rules := [{ kind := .duty, who := "CMS", what := "include actions taken and timeframes in notice", refs := [⟨UsLaw.Cfr.T42.«s414.422», "g/2", some 28⟩], quote := "action(s) that CMS is taking as" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.423», "b/2/iii", some 6⟩, rules := [{ kind := .duty, who := "CMS", what := "include hearing rights and CAP option in notice", refs := [⟨UsLaw.Cfr.T42.«s414.423», "c", some 12⟩], quote := "right to request a hearing by" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.423», "b/2/iv", some 7⟩, rules := [{ kind := .duty, who := "CMS", what := "include hearing request submission address in notice", quote := "address to which the written request" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.423», "b/2/v", some 8⟩, rules := [{ kind := .duty, who := "CMS", what := "include CAP submission address in notice", cond := ["CAP submission is allowed"], quote := "address to which the CAP must" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.423», "b/2/vi", some 9⟩, rules := [{ kind := .effect, who := "breach action", what := "take effect on specified date or 45 days", exc := ["timely hearing filed", "or CAP timely submitted"], refs := [⟨UsLaw.Cfr.T42.«s414.423», "b/2/vi/A", some 10⟩, ⟨UsLaw.Cfr.T42.«s414.423», "b/2/vi/B", some 11⟩], quote := "effective date of the action(s) that" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.423», "b/2/vi/A", some 10⟩, rules := [{ kind := .effect, who := "exception to effective date", what := "timely hearing request has been filed", quote := "timely hearing request has been filed" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.423», "b/2/vi/B", some 11⟩, rules := [{ kind := .effect, who := "exception to effective date", what := "CAP submitted within 30 days of notice", cond := ["CMS allows supplier to submit CAP"], quote := "CAP has been submitted within 30" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.423», "c", some 12⟩, rules := [{ kind := .power, who := "CMS", what := "allow supplier to submit written CAP at sole discretion", exc := ["supplier excluded, debarred, convicted of crime"], quote := "CMS has the option to allow" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.423», "c/1/ii", some 15⟩, rules := [{ kind := .right, who := "a supplier", what := "request hearing on breach of contract action", cond := ["chooses not to submit CAP or insufficient"], refs := [⟨UsLaw.Cfr.T42.«s414.423», "e/3", some 25⟩, ⟨UsLaw.Cfr.T42.«s414.423», "f/5", some 31⟩], quote := "supplier may request a hearing on" },
+        { kind := .procedure, who := "a supplier", what := "submit CAP within 30 days of notice", cond := ["allowed by CMS"], quote := "CAP must be submitted within 30" },
+        { kind := .procedure, who := "a supplier", what := "request hearing by CBIC hearing officer within 30 days", cond := ["supplier decides not to submit CAP"], quote := "request a hearing by a CBIC" },
+        { kind := .procedure, who := "a CBIC hearing officer", what := "schedule and conduct hearing upon timely request", refs := [⟨UsLaw.Cfr.T42.«s414.423», "f/5", some 31⟩, ⟨UsLaw.Cfr.T42.«s414.423», "i/6", some 55⟩, ⟨UsLaw.Cfr.T42.«s414.423», "i/7", some 56⟩, ⟨UsLaw.Cfr.T42.«s414.423», "i/8", some 57⟩], quote := "The CBIC Hearing Officer schedules and" },
+        { kind := .duty, who := "a supplier", what := "provide follow-up report within 5 days of implementation", cond := ["CMS accepts the CAP"], quote := "supplier must provide a follow-up report" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.423», "d/1", some 20⟩, rules := [{ kind := .purpose, who := "the CAP", what := "remedy all deficiencies identified in breach notice", quote := "remedy all of the deficiencies that were" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.423», "d/2", some 21⟩, rules := [{ kind := .purpose, who := "the CAP", what := "identify implementation timeframes for each component", quote := "To identify the timeframes by which" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.423», "e/3", some 25⟩, rules := [{ kind := .right, who := "a supplier receiving breach notice", what := "request hearing before CBIC hearing officer", cond := ["officer not involved in original breach determination"], refs := [⟨UsLaw.Cfr.T42.«s414.423», "f/4", some 30⟩], quote := "right to request a hearing before" },
+        { kind := .procedure, who := "an authorized official of a supplier", what := "submit written hearing request within 30 days of notice", quote := "must submit a written request to" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.423», "f/4", some 30⟩, rules := [{ kind := .prohibition, who := "any person", what := "use DMEPOS appeals process for other Medicare parts", quote := "not to be used in place of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.423», "f/5", some 31⟩, rules := [{ kind := .effect, who := "breach action", what := "take effect 45 days from date of notice", cond := ["CAP opportunity given but omitted and no timely hearing"], quote := "breach of contract action(s) will take" },
+        { kind := .procedure, who := "the hearing officer", what := "contact parties to schedule hearing within 30 days", when := "within 30 days from timely request", refs := [⟨UsLaw.Cfr.T42.«s414.423», "g/5/i", some 38⟩, ⟨UsLaw.Cfr.T42.«s414.423», "g/5/ii", some 39⟩, ⟨UsLaw.Cfr.T42.«s414.423», "g/5/iii", some 40⟩, ⟨UsLaw.Cfr.T42.«s414.423», "g/5/iv", some 41⟩, ⟨UsLaw.Cfr.T42.«s414.423», "g/5/v", some 42⟩], quote := "hearing officer will contact the parties" },
+        { kind := .permission, who := "parties to hearing", what := "hold hearing in person or by telephone", cond := ["parties request"], quote := "may be held in person or" },
+        { kind := .duty, who := "the hearing officer", what := "send scheduling notice at least 30 days before", quote := "must be sent to the parties" },
+        { kind := .power, who := "the hearing officer", what := "change time and place of hearing on 30 days' notice", quote := "change the time and place for" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.423», "g/5/i", some 38⟩, rules := [{ kind := .duty, who := "the hearing officer", what := "include description of hearing procedure in scheduling notice", quote := "description of the hearing procedure" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.423», "g/5/ii", some 39⟩, rules := [{ kind := .duty, who := "the hearing officer", what := "include specific issues to be resolved in notice", quote := "specific issues to be resolved" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.423», "g/5/iii", some 40⟩, rules := [{ kind := .duty, who := "the hearing officer", what := "include notice that supplier has burden of proof", quote := "supplier has the burden to prove" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.423», "g/5/iv", some 41⟩, rules := [{ kind := .duty, who := "the hearing officer", what := "include opportunity for parties to submit additional evidence", quote := "opportunity for parties to the hearing" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.423», "g/5/v", some 42⟩, rules := [{ kind := .duty, who := "the hearing officer", what := "include notification that evidence will be shared in advance", quote := "notification that all evidence submitted, both" },
+        { kind := .duty, who := "a supplier", what := "bear burden of proof by convincing evidence", quote := "burden of proof is on the" },
+        { kind := .duty, who := "a supplier", what := "submit evidence with its request for hearing", quote := "evidence must be submitted with its" },
+        { kind := .prohibition, who := "a Medicare DMEPOS supplier", what := "introduce new evidence later during hearing", cond := ["failed to submit evidence with request"], exc := ["permitted by the hearing officer"], quote := "precluded from introducing new evidence later" },
+        { kind := .permission, who := "CMS", what := "submit evidence within 10 days of scheduling notice", quote := "opportunity to submit evidence to the" },
+        { kind := .duty, who := "the hearing officer", what := "share submitted evidence at least 15 days before hearing", quote := "share all evidence submitted by the" },
+        { kind := .duty, who := "the hearing officer", what := "conduct thorough and independent review of evidence", refs := [⟨UsLaw.Cfr.T42.«s414.423», "i/6", some 55⟩, ⟨UsLaw.Cfr.T42.«s414.423», "i/7", some 56⟩, ⟨UsLaw.Cfr.T42.«s414.423», "i/8", some 57⟩], quote := "conduct a thorough and independent review" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.423», "i/6", some 55⟩, rules := [{ kind := .duty, who := "the hearing officer", what := "ensure complete record of hearing is available", quote := "complete record of the hearing is" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.423», "i/7", some 56⟩, rules := [{ kind := .duty, who := "the hearing officer", what := "prepare file of record of hearing", quote := "Prepare a file of the record" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.423», "i/8", some 57⟩, rules := [{ kind := .duty, who := "the hearing officer", what := "comply with Title 18, regulations, and CMS manuals", quote := "Comply with all applicable provisions of" },
+        { kind := .duty, who := "the hearing officer", what := "issue written recommendation to CMS within 30 days", exc := ["extension granted by CMS"], when := "within 30 days of hearing close", refs := [⟨UsLaw.Cfr.T42.«s414.423», "k/3/i", some 66⟩, ⟨UsLaw.Cfr.T42.«s414.423», "k/3/ii", some 67⟩], quote := "issue a written recommendation(s) to CMS" },
+        { kind := .duty, who := "CMS", what := "make final decision within 30 days of recommendation", when := "within 30 days of receiving recommendation", refs := [⟨UsLaw.Cfr.T42.«s414.423», "k/3/i", some 66⟩, ⟨UsLaw.Cfr.T42.«s414.423», "k/3/ii", some 67⟩], quote := "decision(s) will be made within 30" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.423», "k/3/i", some 66⟩, rules := [{ kind := .duty, who := "CMS", what := "state in notice if breach actions still apply", refs := [⟨UsLaw.Cfr.T42.«s414.423», "b", some 1⟩], quote := "breach of contract action(s) included in" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.423», "k/3/ii", some 67⟩, rules := [{ kind := .duty, who := "CMS", what := "state in notice effective date for breach actions", refs := [⟨UsLaw.Cfr.T42.«s414.423», "k/3/i", some 66⟩], quote := "effective date for any breach of" },
+        { kind := .effect, who := "CMS breach decision", what := "be final and binding", quote := "This decision(s) is final and binding" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.423», "l", some 69⟩, rules := [{ kind := .prohibition, who := "all contract locations", what := "furnish competitive bid items or receive reimbursement", when := "during contract suspension", quote := "cannot furnish competitive bid items to" },
+        { kind := .duty, who := "a suspended supplier", what := "notify recurring/rental beneficiaries of suspension", when := "within 15 days of final notice", refs := [⟨UsLaw.Cfr.T42.«s414.423», "l/1/ii/A", some 73⟩, ⟨UsLaw.Cfr.T42.«s414.423», "l/1/ii/B", some 74⟩], quote := "must notify all beneficiaries who are" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.423», "l/1/ii/A", some 73⟩, rules := [{ kind := .duty, who := "a suspended supplier", what := "provide beneficiary notice within 15 days of final notice", quote := "must be provided within 15 days" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.423», "l/1/ii/B", some 74⟩, rules := [{ kind := .duty, who := "a suspended supplier", what := "inform beneficiary to select new contract supplier", quote := "inform the beneficiary that they must" },
+        { kind := .prohibition, who := "all contract locations", what := "furnish items or receive Medicare reimbursement", when := "after effective date of termination", quote := "can no longer furnish competitive bid" },
+        { kind := .duty, who := "a terminated supplier", what := "notify recurring/rental beneficiaries of contract termination", when := "within 15 days of final termination notice", quote := "notify all beneficiaries, who are receiving" },
+        { kind := .effect, who := "precluded supplier", what := "barred from participating in specified CBP round", refs := [⟨UsLaw.Cfr.T42.«s414.423», "b", some 1⟩], quote := "will not be allowed to participate" },
+        { kind := .duty, who := "CMS", what := "include details of other remedies in breach notice", refs := [⟨UsLaw.Cfr.T42.«s414.422», "g/2/iv", some 32⟩, ⟨UsLaw.Cfr.T42.«s414.423», "b", some 1⟩], quote := "details of the remedies will be" }] }],
+    worded := [none, some 0, some 1, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 15, some 20, some 21, some 25, some 30, some 31, some 38, some 39, some 40, some 41, some 42, some 55, some 56, some 57, some 66, some 67, some 69, some 73, some 74] }
+
+noncomputable def c_s414_424 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.424»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.424», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.424», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "any person", what := "seek administrative or judicial review of payment amounts", refs := [⟨UsLaw.Cfr.T42.«s414.424», "a", some 0⟩], quote := "no administrative or judicial review under" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.424», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "any person", what := "seek administrative or judicial review of contract awards", refs := [⟨UsLaw.Cfr.T42.«s414.424», "a", some 0⟩], quote := "no administrative or judicial review under" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.424», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "any person", what := "seek administrative or judicial review of CBA designations", refs := [⟨UsLaw.Cfr.T42.«s414.424», "a", some 0⟩], quote := "no administrative or judicial review under" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.424», "a/4", some 4⟩, rules := [{ kind := .prohibition, who := "any person", what := "seek administrative or judicial review of program phase-in", refs := [⟨UsLaw.Cfr.T42.«s414.424», "a", some 0⟩], quote := "no administrative or judicial review under" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.424», "a/5", some 5⟩, rules := [{ kind := .prohibition, who := "any person", what := "seek administrative or judicial review of item selection", refs := [⟨UsLaw.Cfr.T42.«s414.424», "a", some 0⟩], quote := "no administrative or judicial review under" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.424», "a/6", some 6⟩, rules := [{ kind := .prohibition, who := "any person", what := "seek review of bidding structure or supplier counts", refs := [⟨UsLaw.Cfr.T42.«s414.424», "a", some 0⟩], quote := "no administrative or judicial review under" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.424», "b", some 7⟩, rules := [{ kind := .prohibition, who := "any person", what := "appeal denied claim for unauthorized item in CBA", cond := ["CMS determined item furnished unauthorizedly in CBA"], quote := "denied claim is not appealable if" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s414_425 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.425»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.425», "a/1", some 1⟩, rules := [{ kind := .permission, who := "aggrieved supplier", what := "file a claim under this section", quote := "may file a claim under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.425», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "subcontractor of a contract supplier", what := "submit a claim under this section", quote := "is not eligible to submit a claim" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.425», "b/1", some 4⟩, rules := [{ kind := .duty, who := "claimant", what := "file completed claim within 90 days", exc := ["Federal holiday or Sunday"], when := "within 90 days of January 1, 2010", quote := "must be filed within 90 days" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.425», "b/2", some 5⟩, rules := [{ kind := .effect, who := "date of filing", what := "actual date of receipt by CBIC", quote := "actual date of receipt by the CBIC" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.425», "c/1", some 7⟩, rules := [{ kind := .duty, who := "claimant", what := "include supplier information in claim", quote := "Information that must be included" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.425», "c/2", some 8⟩, rules := [{ kind := .duty, who := "claimant", what := "include copy of signed contract with CMS", quote := "copy of the signed contract entered into" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.425», "c/3", some 9⟩, rules := [{ kind := .duty, who := "claimant", what := "include detailed explanation of damages incurred", quote := "detailed explanation of the damages incurred" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.425», "c/3/i", some 10⟩, rules := [{ kind := .duty, who := "claimant", what := "document damages through receipts", quote := "Documentation of the supplier's damages through receipts" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.425», "c/3/ii", some 11⟩, rules := [{ kind := .duty, who := "claimant", what := "provide records substantiating damages", quote := "Records that substantiate the supplier's damages" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.425», "c/4", some 12⟩, rules := [{ kind := .duty, who := "supplier", what := "explain how it would be damaged if not reimbursed", quote := "must explain how it would be damaged" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.425», "c/5", some 13⟩, rules := [{ kind := .duty, who := "claimant", what := "document mitigation steps in claim", quote := "claim must document steps the supplier took" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.425», "d", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.425», "d/1", some 15⟩, rules := [{ kind := .effect, who := "bid submission cost", what := "not be considered in a claim", quote := "cost of submitting a bid" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.425», "d/2", some 16⟩, rules := [{ kind := .effect, who := "consulting or marketing costs", what := "not be considered in a claim", quote := "fees or costs incurred for consulting" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.425», "d/3", some 17⟩, rules := [{ kind := .effect, who := "accreditation or licensure costs", what := "not be considered in a claim", quote := "Costs associated with accreditation or licensure" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.425», "d/4", some 18⟩, rules := [{ kind := .effect, who := "costs incurred before March 20, 2008", what := "not be considered in a claim", quote := "Costs incurred before March 20, 2008" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.425», "d/5", some 19⟩, rules := [{ kind := .effect, who := "post-July 14, 2008 performance costs", what := "not be considered in a claim", exc := ["costs incurred to mitigate damages"], quote := "Costs incurred for contract performance after" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.425», "d/6", some 20⟩, rules := [{ kind := .effect, who := "expected contract profits", what := "not be considered in a claim", quote := "profits a supplier may have expected" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.425», "d/7", some 21⟩, rules := [{ kind := .effect, who := "non-contract costs", what := "not be considered in a claim", quote := "Costs that would have occurred without" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.425», "d/8", some 22⟩, rules := [{ kind := .effect, who := "non-contract-specific asset costs", what := "not be considered in a claim", quote := "which the supplier did not purchase" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.425», "d/9", some 23⟩, rules := [{ kind := .effect, who := "recouped costs", what := "not be considered in a claim", quote := "Costs that the supplier has recouped" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.425», "e/1", some 25⟩, rules := [{ kind := .duty, who := "claimant", what := "file claim with CMS CBIC", quote := "must be filed with the CMS" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.425», "e/2", some 26⟩, rules := [{ kind := .duty, who := "claimant", what := "include accuracy certification from authorized official", quote := "Claims must include a statement from" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.425», "e/3", some 27⟩, rules := [{ kind := .prohibition, who := "CBIC", what := "accept electronic submissions of claims", quote := "does not accept electronic submissions" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.425», "f/1/i", some 30⟩, rules := [{ kind := .duty, who := "CBIC", what := "review claim for timeliness, completeness, and eligibility", quote := "CBIC will review the claim" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.425», "f/1/ii", some 31⟩, rules := [{ kind := .duty, who := "CBIC", what := "review complete, timely claims on merits", quote := "CBIC will review the claim on" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.425», "f/1/iii", some 32⟩, rules := [{ kind := .duty, who := "CBIC", what := "make recommendation with explanation to Determining Authority", quote := "will make a recommendation to the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.425», "f/1/iv", some 33⟩, rules := [{ kind := .duty, who := "CBIC", what := "recommend particular damage award or no damages", quote := "recommendation must be either to award" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.425», "f/1/iv/A", some 34⟩, rules := [{ kind := .duty, who := "CBIC", what := "calculate recommended reasonable damages amount", cond := ["CBIC recommends that damages are warranted"], quote := "will calculate a recommended reasonable amount" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.425», "f/1/iv/B", some 35⟩, rules := [{ kind := .effect, who := "reasonable amount", what := "consider costs incurred and mitigation actions", quote := "reasonable amount will consider both costs" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.425», "f/1/v", some 36⟩, rules := [{ kind := .duty, who := "CBIC", what := "send recommendation to Determining Authority", quote := "recommendation will be sent to the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.425», "f/2/i", some 38⟩, rules := [{ kind := .duty, who := "Determining Authority", what := "review recommendation of CBIC", quote := "Determining Authority shall review the recommendation" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.425», "f/2/ii", some 39⟩, rules := [{ kind := .permission, who := "Determining Authority", what := "seek further information from claimant or CBIC", quote := "may seek further information from the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.425», "f/2/iii", some 40⟩, rules := [{ kind := .power, who := "Determining Authority", what := "set deadline for receipt of additional information", quote := "may set a deadline for receipt" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.425», "f/2/iv", some 41⟩, rules := [{ kind := .duty, who := "Determining Authority", what := "submit signed decision and direct CBIC notification", cond := ["Determining Authority concurs with CBIC recommendation"], quote := "shall submit a final signed decision" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.425», "f/2/v", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.425», "f/2/v/A", some 43⟩, rules := [{ kind := .power, who := "Determining Authority", what := "grant or deny damages claim", cond := ["Determining Authority non-concurs with recommendation"], quote := "Write a determination granting (in whole" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.425», "f/2/v/B", some 44⟩, rules := [{ kind := .power, who := "Determining Authority", what := "direct CBIC to write determination for signature", cond := ["Determining Authority non-concurs with recommendation"], quote := "Direct the CBIC to write said" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.425», "f/2/v/C", some 45⟩, rules := [{ kind := .power, who := "Determining Authority", what := "return claim to CBIC with instructions", cond := ["Determining Authority non-concurs with recommendation"], quote := "Return the claim to the CBIC" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.425», "f/2/vi", some 46⟩, rules := [{ kind := .effect, who := "Determining Authority determination", what := "final and not subject to review", quote := "final and not subject to administrative" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.425», "g/1", some 48⟩, rules := [{ kind := .duty, who := "Determining Authority", what := "make determination within 120 days", when := "within 120 days of receipt", quote := "Every effort will be made to" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.425», "g/2", some 49⟩, rules := [{ kind := .procedure, who := "Determining Authority", what := "issue decision as soon as practicable", cond := ["complex cases or large workload"], quote := "decision will be issued as soon" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.425», "h", some 50⟩, rules := [{ kind := .duty, who := "CBIC", what := "mail determination to claimant by certified mail", quote := "CBIC must mail the Determining Authority's" }] }],
+    worded := [some 1, some 2, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 25, some 26, some 27, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 48, some 49, some 50] }
+
+noncomputable def c_s414_426 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.426»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.426», "", none⟩, rules := [{ kind := .power, who := "CMS", what := "adjust single payment amount for item", when := "HCPCS code revised after contract period begins", quote := "CMS adjusts the single payment amount" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.426», "a", some 0⟩, rules := [{ kind := .effect, who := "payment amount", what := "sum of component amounts equals original item amount", cond := ["code divided into component codes"], quote := "sum of single payment amounts for" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.426», "b", some 1⟩, rules := [{ kind := .effect, who := "payment amount", what := "each new code amount equals single code amount", cond := ["code divided into separate codes"], quote := "single payment amount for each of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.426», "c", some 2⟩, rules := [{ kind := .effect, who := "payment amount", what := "new code amount equals total component amounts", cond := ["component codes merged into single code"], quote := "single payment amount for the new" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.426», "d", some 3⟩, rules := [{ kind := .permission, who := "any supplier", what := "furnish items under single merged code", cond := ["multiple codes for similar items merged"], quote := "may be furnished by any supplier" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s414_44 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.44»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.44», "a", some 0⟩, rules := [{ kind := .procedure, who := "CMS", what := "compute adjusted historical payment basis for 1992 budget-neutral payments", amt := "5.5 percent", quote := "adjusted historical payment basis (AHPB) is" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.44», "b", some 5⟩, rules := [{ kind := .effect, who := "fee schedule payment", what := "adjusted for non-radiology services furnished during CY 1992", when := "during CY 1992", refs := [⟨UsLaw.Cfr.T42.«s414.44», "a", some 0⟩], quote := "Adjustment of 1992 payments for physician" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.44», "b/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.44», "b/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.44», "b/3", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.44», "c", some 9⟩, rules := [{ kind := .effect, who := "fee schedule payment", what := "adjusted for radiology services furnished during CY 1992", when := "during CY 1992", refs := [⟨UsLaw.Cfr.T42.«s414.44», "a", some 0⟩], quote := "Adjustment of 1992 payments for radiology" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.44», "c/1", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.44», "c/2", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.44», "c/3", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.44», "d", some 13⟩, rules := [{ kind := .effect, who := "fee schedule payment", what := "equal 75% updated 1992 transition amount plus 25% 1993 amount", when := "during CY 1993", amt := "75% + 25%", quote := "equal to 75 percent of the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.44», "e", some 14⟩, rules := [{ kind := .effect, who := "fee schedule payment", what := "equal 67% updated 1993 transition amount plus 33% 1994 amount", when := "during CY 1994", amt := "67% + 33%", quote := "equal to 67 percent of the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.44», "f", some 15⟩, rules := [{ kind := .effect, who := "fee schedule payment", what := "equal 50% updated 1994 transition amount plus 50% 1995 amount", when := "during CY 1995", amt := "50% + 50%", quote := "equal to 50 percent of the" }] }],
+    worded := [some 0, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s414_46 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.46»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.46», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.46», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Base unit", what := "value reflecting activities other than anesthesia time", refs := [⟨UsLaw.Cfr.T42.«s414.46», "a/3", some 3⟩], quote := "Base unit means the value" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.46», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Anesthesia practitioner", what := "solo physician, non-directed CRNA, or directed CRNA", quote := "Anesthesia practitioner, for the purpose" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.46», "a/3", some 3⟩, rules := [{ kind := .definition, who := "Anesthesia time", what := "time anesthesia practitioner is present with patient", refs := [⟨UsLaw.Cfr.T42.«s414.46», "a/2", some 2⟩], quote := "Anesthesia time means the time" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.46», "b", some 4⟩, rules := [{ kind := .duty, who := "CMS", what := "pay lesser of actual charge or fee schedule", refs := [⟨UsLaw.Cfr.T42.«s414.46», "b/1", some 5⟩], quote := "CMS pays the lesser of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.46», "b/1", some 5⟩, rules := [{ kind := .duty, who := "carrier", what := "base fee schedule on units product with CF", refs := [⟨UsLaw.Cfr.T42.«s415.110», "", none⟩], quote := "The carrier bases the fee schedule" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.46», "b/2", some 6⟩, rules := [{ kind := .duty, who := "CMS", what := "furnish carrier base units for anesthesia codes", amt := "4 units", quote := "CMS furnishes the carrier with" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.46», "b/3", some 7⟩, rules := [{ kind := .prohibition, who := "physician or CRNA", what := "not charge modifier units", quote := "Modifier units are not allowed" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.46», "c/1", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.46», "c/1/i", some 10⟩, rules := [{ kind := .effect, who := "anesthesia service", what := "deemed personally performed", cond := ["physician performs entire anesthesia service alone"], refs := [⟨UsLaw.Cfr.T42.«s414.46», "c/1", some 9⟩], quote := "considers an anesthesia service to be" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.46», "c/1/ii", some 11⟩, rules := [{ kind := .effect, who := "anesthesia service", what := "deemed personally performed", cond := ["physician establishes attending relationship in 1-2 cases"], when := "before January 1, 1994", refs := [⟨UsLaw.Cfr.T42.«s414.46», "c/1", some 9⟩], quote := "considers an anesthesia service to be" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.46», "c/1/iii", some 12⟩, rules := [{ kind := .effect, who := "anesthesia service", what := "deemed personally performed", cond := ["physician establishes attending relationship in 1 case"], when := "on or after January 1, 1994", refs := [⟨UsLaw.Cfr.T42.«s414.46», "c/1", some 9⟩, ⟨UsLaw.Cfr.T42.«s415.170», "", none⟩, ⟨UsLaw.Cfr.T42.«s415.184», "", none⟩], quote := "considers an anesthesia service to be" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.46», "c/1/iv", some 13⟩, rules := [{ kind := .effect, who := "anesthesia service", what := "deemed personally performed", cond := ["physician and CRNA or AA medically necessary"], refs := [⟨UsLaw.Cfr.T42.«s414.46», "c/1", some 9⟩], quote := "considers an anesthesia service to be" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.46», "c/1/v", some 14⟩, rules := [{ kind := .effect, who := "anesthesia service", what := "deemed personally performed", cond := ["physician continuously involved with student nurse anesthetist"], refs := [⟨UsLaw.Cfr.T42.«s414.46», "c/1", some 9⟩], quote := "considers an anesthesia service to be" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.46», "c/1/vi", some 15⟩, rules := [{ kind := .effect, who := "anesthesia service", what := "deemed personally performed", cond := ["physician continuously involved with CRNA or AA"], when := "prior to January 1, 1998", refs := [⟨UsLaw.Cfr.T42.«s414.46», "c/1", some 9⟩], quote := "considers an anesthesia service to be" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.46», "c/2", some 16⟩, rules := [{ kind := .duty, who := "CMS", what := "determine fee schedule using unreduced units and CF", amt := "1 unit = 15 minutes", quote := "CMS determines the fee schedule amount" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.46», "d/1", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.46», "d/1/i", some 19⟩, rules := [{ kind := .effect, who := "anesthesia service", what := "deemed medically directed", cond := ["physician performs § 415.110 activities"], refs := [⟨UsLaw.Cfr.T42.«s414.46», "d/1", some 18⟩, ⟨UsLaw.Cfr.T42.«s415.110», "", none⟩], quote := "considers an anesthesia service to be" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.46», "d/1/ii", some 20⟩, rules := [{ kind := .effect, who := "anesthesia service", what := "deemed medically directed", cond := ["physician directs two to four concurrent cases"], refs := [⟨UsLaw.Cfr.T42.«s414.46», "d/1", some 18⟩], quote := "considers an anesthesia service to be" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.46», "d/1/iii", some 21⟩, rules := [{ kind := .effect, who := "anesthesia service", what := "deemed medically directed", cond := ["physician directs single CRNA or AA"], when := "on or after January 1, 1998", refs := [⟨UsLaw.Cfr.T42.«s414.46», "d/1", some 18⟩, ⟨UsLaw.Cfr.T42.«s415.110», "", none⟩], quote := "Medical direction can occur for" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.46», "d/2", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.46», "d/2/i", some 23⟩, rules := [{ kind := .effect, who := "medical direction rules", what := "apply to qualified individuals and student nurse anesthetists", when := "on or after January 1, 1994", quote := "If more than two procedures are" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.46», "d/2/ii", some 24⟩, rules := [{ kind := .exemption, who := "single anesthesia resident case", what := "medical direction rules do not apply", when := "on or after January 1, 2010", refs := [⟨UsLaw.Cfr.T42.«s414.46», "e", some 31⟩], quote := "the medical direction rules do not" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.46», "d/3", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.46», "d/3/i", some 26⟩, rules := [{ kind := .effect, who := "medical direction payment", what := "set at 60 percent of personal allowance", when := "CY 1994", amt := "60%", refs := [⟨UsLaw.Cfr.T42.«s414.46», "d/3", some 25⟩], quote := "CY 1994—60 percent of the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.46», "d/3/ii", some 27⟩, rules := [{ kind := .effect, who := "medical direction payment", what := "set at 57.5 percent of personal allowance", when := "CY 1995", amt := "57.5%", refs := [⟨UsLaw.Cfr.T42.«s414.46», "d/3", some 25⟩], quote := "CY 1995—57.5 percent of the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.46», "d/3/iii", some 28⟩, rules := [{ kind := .effect, who := "medical direction payment", what := "set at 55 percent of personal allowance", when := "CY 1996", amt := "55%", refs := [⟨UsLaw.Cfr.T42.«s414.46», "d/3", some 25⟩], quote := "CY 1996—55 percent of the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.46», "d/3/iv", some 29⟩, rules := [{ kind := .effect, who := "medical direction payment", what := "set at 52.5 percent of personal allowance", when := "CY 1997", amt := "52.5%", refs := [⟨UsLaw.Cfr.T42.«s414.46», "d/3", some 25⟩], quote := "CY 1997—52.5 percent of the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.46», "d/3/v", some 30⟩, rules := [{ kind := .effect, who := "medical direction payment", what := "set at 50 percent of personal allowance", when := "CY 1998 and thereafter", amt := "50%", refs := [⟨UsLaw.Cfr.T42.«s414.46», "d/3", some 25⟩], quote := "CY 1998 and thereafter—50 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.46», "e", some 31⟩, rules := [{ kind := .effect, who := "fee schedule amount", what := "equals 100 percent of personally performed amount", cond := ["teaching anesthesiologist fulfills § 415.178 criteria"], when := "on or after January 1, 2010", amt := "100%", refs := [⟨UsLaw.Cfr.T42.«s415.178», "", none⟩], quote := "the fee schedule amount must be" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.46», "f", some 32⟩, rules := [{ kind := .effect, who := "fee schedule amount", what := "based on CF and three base units", cond := ["physician medically supervises over four concurrent services"], amt := "3 base units", quote := "CMS bases the fee schedule amount" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.46», "g/1", some 34⟩, rules := [{ kind := .duty, who := "CMS", what := "pay separately for reasonable medical/surgical services", refs := [⟨UsLaw.Cfr.T42.«s414.20», "", none⟩], quote := "CMS allows separate payment under the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.46», "g/2", some 35⟩, rules := [{ kind := .prohibition, who := "CMS", what := "not make separate payment for included services", quote := "CMS makes no separate payment for" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.46», "h", some 36⟩, rules := [{ kind := .duty, who := "carrier", what := "pay based on highest base unit and time", cond := ["physician involved in multiple anesthesia services"], quote := "the carrier makes payment according to" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 34, some 35, some 36] }
+
+noncomputable def c_s414_48 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.48»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.48», "a", some 0⟩, rules := [{ kind := .permission, who := "nonparticipating supplier", what := "charge beneficiary up to limiting charge", cond := ["supplier does not accept assignment"], refs := [⟨UsLaw.Cfr.T42.«s414.48», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s400.202», "", none⟩], quote := "may charge a beneficiary an amount" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.48», "b", some 1⟩, rules := [{ kind := .effect, who := "limiting charge", what := "set at 115 percent of fee schedule", amt := "115%", refs := [⟨UsLaw.Cfr.T42.«s414.20», "b", some 4⟩], quote := "the limiting charge is 115 percent" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s414_5 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.5», "a", some 0⟩, rules := [{ kind := .permission, who := "hospital", what := "be paid for specified Part B inpatient services", cond := ["Part A denied or determined unreasonable", "beneficiary enrolled in Part B"], refs := [⟨UsLaw.Cfr.T42.«s482.30», "d", some 23⟩, ⟨UsLaw.Cfr.T42.«s485.641», "", none⟩], quote := "hospital may be paid for any" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.5», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Part B inpatient services", what := "include § 419.21(a) non-outpatient status services", refs := [⟨UsLaw.Cfr.T42.«s419.21», "a", some 0⟩], quote := "Services described in § 419.21(a)" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.5», "a/2", some 2⟩, rules := [{ kind := .effect, who := "Part B inpatient services", what := "include physical speech-language and occupational therapy services", quote := "Physical therapy services, speech-language pathology" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.5», "a/3", some 3⟩, rules := [{ kind := .effect, who := "Part B inpatient services", what := "include covered ambulance services", quote := "Ambulance services, as described in section" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.5», "a/4", some 4⟩, rules := [{ kind := .effect, who := "Part B inpatient services", what := "include prosthetic devices supplies and orthotic devices", exc := ["excluded under § 419.2(b)(11)"], refs := [⟨UsLaw.Cfr.T42.«s419.2», "b/11", some 12⟩], quote := "Except as provided in § 419.2(b)(11)" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.5», "a/5", some 5⟩, rules := [{ kind := .effect, who := "Part B inpatient services", what := "include durable medical equipment for home use", exc := ["excluded under § 419.2(b)(10)"], refs := [⟨UsLaw.Cfr.T42.«s419.2», "b/10", some 11⟩], quote := "Except as provided in § 419.2(b)(10)" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.5», "a/6", some 6⟩, rules := [{ kind := .effect, who := "Part B inpatient services", what := "include clinical diagnostic laboratory services", quote := "Clinical diagnostic laboratory services" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.5», "a/7/i", some 8⟩, rules := [{ kind := .effect, who := "Part B inpatient services", what := "include screening mammography services", when := "on or after 2003-12-08", quote := "screening mammography services" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.5», "a/7/ii", some 9⟩, rules := [{ kind := .effect, who := "Part B inpatient services", what := "include diagnostic mammography services", when := "on or after 2005-01-01", quote := "diagnostic mammography services" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.5», "a/8", some 10⟩, rules := [{ kind := .effect, who := "Part B inpatient services", what := "include annual wellness visit providing personalized plan", when := "on or after 2011-01-01", refs := [⟨UsLaw.Cfr.T42.«s410.15», "", none⟩], quote := "annual wellness visit providing personalized prevention" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.5», "b", some 11⟩, rules := [{ kind := .permission, who := "hospital", what := "be paid for outpatient services furnished prior admission", cond := ["Part A denied or determined unreasonable"], refs := [⟨UsLaw.Cfr.T42.«s412.2», "c/5", some 12⟩, ⟨UsLaw.Cfr.T42.«s412.405», "", none⟩, ⟨UsLaw.Cfr.T42.«s412.540», "", none⟩, ⟨UsLaw.Cfr.T42.«s412.604», "f", some 20⟩, ⟨UsLaw.Cfr.T42.«s413.40», "c/2", some 40⟩], quote := "hospital may be paid for hospital" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.5», "c", some 12⟩, rules := [{ kind := .procedure, who := "claimant", what := "file Part B claims within § 424.44(a) limits", refs := [⟨UsLaw.Cfr.T42.«s424.44», "a", some 0⟩], quote := "must be filed in accordance with" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s414_50 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.50»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.50», "a/1", some 1⟩, rules := [{ kind := .effect, who := "payment to billing supplier", what := "may not exceed lowest of specified amounts", cond := ["ordering physician/supplier and performing physician do not share"], refs := [⟨UsLaw.Cfr.T42.«s414.50», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T42.«s414.50», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T42.«s414.50», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T42.«s413.17», "", none⟩], quote := "payment to the billing physician or" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.50», "a/1/i", some 2⟩, rules := [{ kind := .effect, who := "payment cap amount", what := "net charge from performing supplier to billing supplier", refs := [⟨UsLaw.Cfr.T42.«s414.50», "a/1", some 1⟩], quote := "The performing supplier's net charge" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.50», "a/1/ii", some 3⟩, rules := [{ kind := .effect, who := "payment cap amount", what := "billing physician or other supplier's actual charge", refs := [⟨UsLaw.Cfr.T42.«s414.50», "a/1", some 1⟩], quote := "The billing physician or other supplier's" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.50», "a/1/iii", some 4⟩, rules := [{ kind := .effect, who := "payment cap amount", what := "fee schedule amount allowed if billed directly", refs := [⟨UsLaw.Cfr.T42.«s414.50», "a/1", some 1⟩], quote := "The fee schedule amount for the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.50», "a/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.50», "a/2/i", some 6⟩, rules := [{ kind := .procedure, who := "billing supplier", what := "determine net charge excluding leased equipment/space costs", refs := [⟨UsLaw.Cfr.T42.«s414.50», "a/1", some 1⟩], quote := "The net charge must be determined" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.50», "a/2/ii", some 7⟩, rules := [{ kind := .effect, who := "performing physician", what := "deemed sharing practice if furnishing substantially all services", amt := "at least 75 percent", refs := [⟨UsLaw.Cfr.T42.«s414.50», "a/2/ii/A", some 8⟩, ⟨UsLaw.Cfr.T42.«s414.50», "a/2/ii/B", some 9⟩], quote := "A performing physician shares a practice" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.50», "a/2/ii/A", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.50», "a/2/ii/B", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.50», "a/2/iii", some 10⟩, rules := [{ kind := .effect, who := "physician", what := "deemed sharing practice if performing in billing office", refs := [⟨UsLaw.Cfr.T42.«s411.351», "", none⟩], quote := "A physician will be deemed to" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.50», "b/1", some 12⟩, rules := [{ kind := .duty, who := "billing physician or supplier", what := "identify performing supplier and indicate net charge", quote := "billing physician or other supplier must" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.50», "b/2", some 13⟩, rules := [{ kind := .permission, who := "assigned supplier", what := "bill beneficiaries only applicable deductibles and coinsurance", quote := "may bill beneficiaries for only the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.50», "b/3", some 14⟩, rules := [{ kind := .prohibition, who := "nonparticipating supplier", what := "not bill beneficiary more than paragraph (a) amount", refs := [⟨UsLaw.Cfr.T42.«s414.50», "a", some 0⟩], quote := "may not bill the beneficiary more" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14] }
+
+noncomputable def c_s414_500 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.500»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.500», "", none⟩, rules := [{ kind := .purpose, who := "subpart G", what := "implement provisions of Act sections 1833(h)(8) and 1834A", quote := "implements provisions of 1833(h)(8) of the" }] }],
+    worded := [none] }
+
+noncomputable def c_s414_502 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.502»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.502», "", none⟩, rules := [{ kind := .definition, who := "actual list charge", what := "publicly available rate on first day ADLT obtainable", quote := "Actual list charge means the publicly" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.502», "1", some 0⟩, rules := [{ kind := .definition, who := "advanced diagnostic laboratory test (ADLT)", what := "single-laboratory Medicare Part B CDLT meeting specified criteria", quote := "Advanced diagnostic laboratory test (ADLT) means" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.502», "1/i", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.502», "1/ii", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.502», "1/iii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.502», "1/iv", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.502», "2", some 5⟩, rules := [{ kind := .definition, who := "applicable information", what := "private payor rate and volume data per test", quote := "Applicable information, with respect to each" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.502», "2/i", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.502», "2/ii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.502», "2/iii", some 8⟩, rules := [{ kind := .definition, who := "applicable laboratory", what := "laboratory meeting billing, revenue and dollar thresholds", refs := [⟨UsLaw.Cfr.T42.«s493.2», "", none⟩], quote := "Applicable laboratory means an entity that" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.502», "3", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.502», "3/i", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.502», "3/ii", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.502», "4", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.502», "4/i", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.502», "4/ii", some 17⟩, rules := [{ kind := .definition, who := "blood bank or center", what := "entity primarily collecting, processing, testing, distributing blood", quote := "Blood bank or center means an entity" },
+        { kind := .definition, who := "data collection period", what := "six-month period preceding data reporting period", quote := "Data collection period is the 6" },
+        { kind := .definition, who := "data reporting period", what := "three-month period from January 1 through March 31", quote := "Data reporting period is the 3-month" },
+        { kind := .definition, who := "National Provider Identifier (NPI)", what := "standard unique health identifier assigned by NPPES", quote := "National Provider Identifier (NPI) means the" },
+        { kind := .definition, who := "new advanced diagnostic laboratory test (ADLT)", what := "ADLT unpaid under fee schedule before 2018", when := "prior to January 1, 2018", quote := "New advanced diagnostic laboratory test (ADLT)" },
+        { kind := .definition, who := "new ADLT initial period", what := "period of 3 calendar quarters following coverage", quote := "New ADLT initial period means a" },
+        { kind := .definition, who := "new clinical diagnostic laboratory test (CDLT)", what := "CDLT assigned new/revised code and not ADLT", quote := "New clinical diagnostic laboratory test (CDLT)" },
+        { kind := .definition, who := "new test", what := "CDLT assigned new or revised code post-2005", when := "on or after January 1, 2005", quote := "New test means any clinical diagnostic" },
+        { kind := .definition, who := "private payor", what := "health insurance issuer, group plan, MA, or MCO", quote := "Private payor means" },
+        { kind := .definition, who := "private payor rate", what := "final amount paid by private payor post-concessions", quote := "Private payor rate, with respect to" },
+        { kind := .definition, who := "publicly available rate", what := "lowest accessible amount charged for an ADLT", quote := "Publicly available rate means the lowest" },
+        { kind := .definition, who := "reporting entity", what := "entity reporting tax information to IRS for components", quote := "Reporting entity is the entity that" },
+        { kind := .definition, who := "single laboratory", what := "laboratory furnishing test and its owner or subsidiary", refs := [⟨UsLaw.Cfr.T42.«s493.2», "", none⟩], quote := "Single laboratory, for purposes of an" },
+        { kind := .definition, who := "specific HCPCS code", what := "HCPCS code excluding unlisted CPT and NOC codes", quote := "Specific HCPCS code means a HCPCS" },
+        { kind := .definition, who := "Substantially Revised Healthcare Common Procedure Coding System Code", what := "code with substantive change to test/procedure definition", quote := "Substantially Revised Healthcare Common Procedure Coding" },
+        { kind := .definition, who := "successor owner", what := "single laboratory assuming ownership of designing laboratory", quote := "Successor owner, for purposes of an" },
+        { kind := .definition, who := "Taxpayer Identification Number (TIN)", what := "federal TIN or EIN defined by IRS", refs := [⟨UsLaw.Cfr.T26.«s301.6109-1», "", none⟩], quote := "Taxpayer Identification Number (TIN) means a" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s414_504 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.504»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.504», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.504», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.504», "a/1", some 1⟩, rules := [{ kind := .duty, who := "reporting entity", what := "report non-ADLT applicable information every 3 years", when := "every 3 years beginning January 1, 2026", quote := "every 3 years beginning January 1" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.504», "a/2", some 2⟩, rules := [{ kind := .duty, who := "reporting entity", what := "report continuing ADLT applicable information every year", when := "every year beginning January 1, 2017", quote := "every year beginning January 1, 2017" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.504», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.504», "a/3/i", some 4⟩, rules := [{ kind := .duty, who := "reporting entity", what := "report new ADLT information by second quarter end", when := "no later than last day of second quarter", quote := "no later than the last day" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.504», "a/3/ii", some 5⟩, rules := [{ kind := .duty, who := "reporting entity", what := "report new ADLT information annually thereafter", when := "Thereafter, every year", quote := "Thereafter, every year" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.504», "b", some 6⟩, rules := [{ kind := .duty, who := "reporting entity", what := "report applicable information in form specified by CMS", quote := "must be reported in the form" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.504», "c", some 7⟩, rules := [{ kind := .duty, who := "laboratory", what := "attest to actual list charge in application", quote := "must, in its new ADLT application" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.504», "d", some 8⟩, rules := [{ kind := .duty, who := "officer of reporting entity", what := "sign certification statement assuring data integrity", quote := "must sign the certification statement and" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.504», "e", some 9⟩, rules := [{ kind := .power, who := "Secretary", what := "apply civil monetary penalty up to $10,000 per day", amt := "up to $10,000 per day", refs := [⟨UsLaw.Usc.T42.«s1320a–7b», "", none⟩], quote := "may apply a civil monetary penalty" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.504», "f", some 10⟩, rules := [{ kind := .prohibition, who := "CMS", what := "disclose applicable information identifying payor, lab, or prices", exc := ["review by CBO/GAO/MedPAC or enforcement needs"], quote := "will not disclose applicable information reported" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.504», "g", some 11⟩, rules := [{ kind := .prohibition, who := "reporting entity", what := "report applicable information for non-applicable laboratories", quote := "may not be reported for an" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s414_506 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.506»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.506», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.506», "a", some 0⟩, rules := [{ kind := .duty, who := "CMS", what := "make available list of codes under payment consideration", quote := "CMS makes available to the public" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.506», "b", some 1⟩, rules := [{ kind := .duty, who := "CMS", what := "publish Federal Register notice of public meeting", refs := [⟨UsLaw.Cfr.T42.«s414.508», "", none⟩], quote := "CMS publishes a Federal Register notice" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.506», "c", some 2⟩, rules := [{ kind := .duty, who := "CMS", what := "convene public meeting at least 30 days post-notice", when := "Not fewer than 30 days after", quote := "CMS convenes a meeting that includes" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.506», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.506», "d/1", some 4⟩, rules := [{ kind := .duty, who := "CMS", what := "make available proposed determinations list with explanation", quote := "makes available to the public (through" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.506», "d/2", some 5⟩, rules := [{ kind := .duty, who := "CMS", what := "make available final determinations list of payment amounts", quote := "Final determinations of the payment amounts" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.506», "d/3", some 6⟩, rules := [{ kind := .duty, who := "CMS", what := "explain how Advisory Panel recommendations were considered", when := "On or after January 1, 2018", quote := "provide an explanation of how it" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.506», "d/4", some 7⟩, rules := [{ kind := .duty, who := "CMS", what := "make available explanation of gapfilled payment rate", when := "On or after January 1, 2018", refs := [⟨UsLaw.Cfr.T42.«s414.508», "b/2", some 16⟩, ⟨UsLaw.Cfr.T42.«s414.509», "b/2/i", some 16⟩, ⟨UsLaw.Cfr.T42.«s414.509», "b/2/iii", some 18⟩], quote := "make available to the public an" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.506», "e", some 8⟩, rules := [{ kind := .establishment, who := "CMS", what := "Advisory Panel on CDLTs", refs := [⟨UsLaw.Cfr.T42.«s414.508», "", none⟩], quote := "advisory panel, called the Advisory Panel" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s414_507 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.507»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.507», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.507», "a", some 0⟩, rules := [{ kind := .effect, who := "payment rate for a CDLT", what := "weighted median for the test", when := "on or after January 1, 2018", refs := [⟨UsLaw.Cfr.T42.«s414.507», "d", some 3⟩, ⟨UsLaw.Cfr.T42.«s414.508», "", none⟩, ⟨UsLaw.Cfr.T42.«s414.522», "", none⟩, ⟨UsLaw.Cfr.T42.«s414.507», "b", some 1⟩], quote := "payment rate for a CDLT furnished" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.507», "b", some 1⟩, rules := [{ kind := .effect, who := "weighted median", what := "arraying distribution of private payor rates weighted by volume", refs := [⟨UsLaw.Cfr.T42.«s414.507», "a", some 0⟩], quote := "weighted median is calculated by arraying" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.507», "c", some 2⟩, rules := [{ kind := .prohibition, who := "payment amounts under this section", what := "not subject to geographic or other adjustment", quote := "not subject to any adjustment" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.507», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.507», "d/1", some 4⟩, rules := [{ kind := .effect, who := "CDLT payment rate reduction", what := "maximum 10 percent of national limitation amount", when := "2018", refs := [⟨UsLaw.Cfr.T42.«s414.507», "d", some 3⟩], quote := "10 percent of the national limitation" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.507», "d/2", some 5⟩, rules := [{ kind := .effect, who := "CDLT payment rate reduction", what := "maximum 10 percent of 2018 payment rate", when := "2019", refs := [⟨UsLaw.Cfr.T42.«s414.507», "d", some 3⟩], quote := "10 percent of the payment rate established in 2018" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.507», "d/3", some 6⟩, rules := [{ kind := .effect, who := "CDLT payment rate reduction", what := "maximum 10 percent of 2019 payment rate", when := "2020", refs := [⟨UsLaw.Cfr.T42.«s414.507», "d", some 3⟩], quote := "10 percent of the payment rate established in 2019" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.507», "d/4", some 7⟩, rules := [{ kind := .effect, who := "CDLT payment rate reduction", what := "maximum 0.0 percent of 2020 payment rate", when := "2021", refs := [⟨UsLaw.Cfr.T42.«s414.507», "d", some 3⟩], quote := "0.0 percent of the payment rate established in 2020" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.507», "d/5", some 8⟩, rules := [{ kind := .effect, who := "CDLT payment rate reduction", what := "maximum 0.0 percent of 2021 payment rate", when := "2022", refs := [⟨UsLaw.Cfr.T42.«s414.507», "d", some 3⟩], quote := "0.0 percent of the payment rate established in 2021" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.507», "d/6", some 9⟩, rules := [{ kind := .effect, who := "CDLT payment rate reduction", what := "maximum 0.0 percent of 2022 payment rate", when := "2023", refs := [⟨UsLaw.Cfr.T42.«s414.507», "d", some 3⟩], quote := "0.0 percent of the payment rate established in 2022" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.507», "d/7", some 10⟩, rules := [{ kind := .effect, who := "CDLT payment rate reduction", what := "maximum 0.0 percent of 2023 payment rate", when := "2024", refs := [⟨UsLaw.Cfr.T42.«s414.507», "d", some 3⟩], quote := "0.0 percent of the payment rate established in 2023" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.507», "d/8", some 11⟩, rules := [{ kind := .effect, who := "CDLT payment rate reduction", what := "maximum 0.0 percent of 2024 payment rate", when := "2025", refs := [⟨UsLaw.Cfr.T42.«s414.507», "d", some 3⟩], quote := "0.0 percent of the payment rate established in 2024" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.507», "d/9", some 12⟩, rules := [{ kind := .effect, who := "CDLT payment rate reduction", what := "maximum 15 percent of 2025 payment rate", when := "2026", refs := [⟨UsLaw.Cfr.T42.«s414.507», "d", some 3⟩], quote := "15 percent of the payment rate established in 2025" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.507», "d/10", some 13⟩, rules := [{ kind := .effect, who := "CDLT payment rate reduction", what := "maximum 15 percent of 2026 payment rate", when := "2027", refs := [⟨UsLaw.Cfr.T42.«s414.507», "d", some 3⟩], quote := "15 percent of the payment rate established in 2026" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.507», "d/11", some 14⟩, rules := [{ kind := .effect, who := "CDLT payment rate reduction", what := "maximum 15 percent of 2027 payment rate", when := "2028", refs := [⟨UsLaw.Cfr.T42.«s414.507», "d", some 3⟩], quote := "15 percent of the payment rate established in 2027" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.507», "e", some 15⟩, rules := [{ kind := .prohibition, who := "any person", what := "no administrative or judicial review of payment rates", quote := "There is no administrative or judicial review" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.507», "f", some 16⟩, rules := [{ kind := .effect, who := "payment for CDLT with no applicable info", what := "based on crosswalking or gapfilling methods", refs := [⟨UsLaw.Cfr.T42.«s414.508», "b/1", some 13⟩, ⟨UsLaw.Cfr.T42.«s414.508», "b/2", some 16⟩], quote := "payment is made based on the crosswalking" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.507», "g", some 17⟩, rules := [{ kind := .effect, who := "payment for ADLTs", what := "based on crosswalking or gapfilling methods", when := "April 1, 2014 to December 31, 2017", refs := [⟨UsLaw.Cfr.T42.«s414.508», "a", some 0⟩], quote := "payment is based on the crosswalking or gapfilling" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s414_508 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.508»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.508», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.508», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.508», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "CMS", what := "assign local fee schedule and national limitation amount to new CDLT", cond := ["crosswalking used"], when := "assigned code Jan 1, 2005 to Dec 31, 2017", refs := [⟨UsLaw.Cfr.T42.«s414.508», "a", some 0⟩], quote := "CMS assigns to the new CDLT code" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.508», "a/1/ii", some 3⟩, rules := [{ kind := .effect, who := "payment for new CDLT code", what := "lesser of local fee schedule amount or national limitation amount", when := "assigned code Jan 1, 2005 to Dec 31, 2017", refs := [⟨UsLaw.Cfr.T42.«s414.508», "a", some 0⟩], quote := "Payment for the new CDLT code is made" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.508», "a/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.508», "a/2/i", some 5⟩, rules := [{ kind := .duty, who := "CMS", what := "establish MAC-specific amounts using specified information sources", cond := ["gapfilling used", "in first year"], when := "assigned code Jan 1, 2005 to Dec 31, 2017", refs := [⟨UsLaw.Cfr.T42.«s414.508», "a", some 0⟩], quote := "In the first year, Medicare Administrative Contractor-specific amounts" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.508», "a/2/i/A", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.508», "a/2/i/B", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.508», "a/2/i/C", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.508», "a/2/i/D", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.508», "a/2/ii", some 10⟩, rules := [{ kind := .effect, who := "test code", what := "paid at national limitation amount, median of contractor-specific amounts", cond := ["gapfilling used", "in second year"], refs := [⟨UsLaw.Cfr.T42.«s414.508», "a", some 0⟩], quote := "In the second year, the test code is paid" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.508», "a/2/iii", some 11⟩, rules := [{ kind := .power, who := "CMS", what := "crosswalk test if contractor amounts will not pay appropriately", cond := ["HCPCS assigned on or before Dec 31, 2007"], quote := "CMS may crosswalk the test" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.508», "b", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.508», "b/1", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.508», "b/1/i", some 14⟩, rules := [{ kind := .duty, who := "CMS", what := "assign payment amount of comparable existing CDLT to new code", cond := ["crosswalking used"], when := "assigned code on or after Jan 1, 2018", refs := [⟨UsLaw.Cfr.T42.«s414.507», "", none⟩], quote := "CMS assigns to the new CDLT code, the payment" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.508», "b/1/ii", some 15⟩, rules := [{ kind := .effect, who := "payment for new CDLT code", what := "payment amount established under § 414.507", refs := [⟨UsLaw.Cfr.T42.«s414.507», "", none⟩], quote := "Payment for the new CDLT code is made at" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.508», "b/2", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.508», "b/2/i", some 17⟩, rules := [{ kind := .duty, who := "CMS", what := "establish MAC-specific amounts using specified information sources", cond := ["gapfilling used", "in first year"], when := "assigned code on or after Jan 1, 2018", refs := [⟨UsLaw.Cfr.T42.«s414.508», "b", some 12⟩], quote := "In the first year, Medicare Administrative Contractor-specific amounts are established" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.508», "b/2/i/A", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.508», "b/2/i/B", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.508», "b/2/i/C", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.508», "b/2/i/D", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.508», "b/2/i/E", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.508», "b/2/ii", some 23⟩, rules := [{ kind := .effect, who := "CDLT code", what := "paid at median of MAC-specific amounts", cond := ["gapfilling used", "in second year"], quote := "paid at the median of the Medicare Administrative Contractor-specific" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
+
+noncomputable def c_s414_509 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.509»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.509», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.509», "a/1", some 1⟩, rules := [{ kind := .duty, who := "CMS", what := "receive written reconsideration requests on payment basis", when := "within 60 days after determination", refs := [⟨UsLaw.Cfr.T42.«s414.506», "d/2", some 5⟩], quote := "CMS will receive reconsideration requests in written format" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.509», "a/2/i", some 3⟩, rules := [{ kind := .permission, who := "requestor submitting request", what := "present reconsideration request at public meeting", cond := ["requested opportunity as part of written submission"], refs := [⟨UsLaw.Cfr.T42.«s414.509», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s414.506», "c", some 2⟩], quote := "may also present its reconsideration request at the public meeting" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.509», "a/2/ii", some 4⟩, rules := [{ kind := .permission, who := "members of the public", what := "comment verbally at public meeting and submit written comments after", refs := [⟨UsLaw.Cfr.T42.«s414.506», "c", some 2⟩], quote := "members of the public may comment on the reconsideration request" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.509», "a/3", some 5⟩, rules := [{ kind := .power, who := "CMS", what := "reconsider determination of basis for payment and change basis", quote := "CMS may reconsider its determination of the basis" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.509», "a/4", some 6⟩, rules := [{ kind := .effect, who := "revised basis for payment", what := "final and not subject to further reconsideration", quote := "new basis for payment is final and is not" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.509», "b", some 7⟩, rules := [{ kind := .duty, who := "CMS", what := "receive written reconsideration requests regarding crosswalk determination", when := "within 60 days after determination", refs := [⟨UsLaw.Cfr.T42.«s414.506», "d/2", some 5⟩], quote := "receives reconsideration requests in written format regarding whether CMS" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.509», "b/1/ii/A", some 11⟩, rules := [{ kind := .permission, who := "requestor submitting request", what := "present reconsideration request at public meeting", cond := ["requested opportunity as part of written submission"], refs := [⟨UsLaw.Cfr.T42.«s414.509», "b", some 7⟩, ⟨UsLaw.Cfr.T42.«s414.506», "c", some 2⟩], quote := "may also present its reconsideration request at the public meeting" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.509», "b/1/ii/B", some 12⟩, rules := [{ kind := .effect, who := "revised amount of payment", what := "final and not subject to further reconsideration", quote := "new amount of payment is final and is not" }] }],
+    worded := [none, some 1, some 3, some 4, some 5, some 6, some 7, some 11, some 12] }
+
+noncomputable def c_s414_510 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.510»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.510», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.510», "a", some 0⟩, rules := [{ kind := .effect, who := "date of service", what := "date specimen was collected", exc := ["paragraph (b) applies"], refs := [⟨UsLaw.Cfr.T42.«s414.510», "b/1", some 2⟩, ⟨UsLaw.Cfr.T42.«s414.510», "b/2", some 3⟩, ⟨UsLaw.Cfr.T42.«s414.510», "b/3", some 11⟩, ⟨UsLaw.Cfr.T42.«s414.510», "b/5", some 18⟩], quote := "date of service of the test must be the date" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.510», "b/1", some 2⟩, rules := [{ kind := .effect, who := "date of service", what := "date collection ended", cond := ["collection spans 2 calendar days"], quote := "date of service must be the date the collection ended" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.510», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.510», "b/2/i", some 4⟩, rules := [{ kind := .effect, who := "date of service", what := "date test was performed", cond := ["stored 30 days or less", "meets A-E"], refs := [⟨UsLaw.Cfr.T42.«s414.510», "b/2/i/A", some 5⟩, ⟨UsLaw.Cfr.T42.«s414.510», "b/2/i/B", some 6⟩, ⟨UsLaw.Cfr.T42.«s414.510», "b/2/i/C", some 7⟩, ⟨UsLaw.Cfr.T42.«s414.510», "b/2/i/D", some 8⟩, ⟨UsLaw.Cfr.T42.«s414.510», "b/2/i/E", some 9⟩], quote := "date of service of the test must be the date the test was performed" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.510», "b/2/i/A", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.510», "b/2/i/B", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.510», "b/2/i/C", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.510», "b/2/i/D", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.510», "b/2/i/E", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.510», "b/2/ii", some 10⟩, rules := [{ kind := .effect, who := "date of service", what := "date specimen obtained from storage", cond := ["stored more than 30 days before testing"], quote := "date of service of the test must be the date the specimen was obtained" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.510», "b/3", some 11⟩, rules := [{ kind := .effect, who := "date of service", what := "date test was performed", cond := ["chemotherapy sensitivity test on live tissue", "meets i-v"], refs := [⟨UsLaw.Cfr.T42.«s414.510», "b/3/i", some 12⟩, ⟨UsLaw.Cfr.T42.«s414.510», "b/3/ii", some 13⟩, ⟨UsLaw.Cfr.T42.«s414.510», "b/3/iii", some 14⟩, ⟨UsLaw.Cfr.T42.«s414.510», "b/3/iv", some 15⟩, ⟨UsLaw.Cfr.T42.«s414.510», "b/3/v", some 16⟩], quote := "date of service of the test must be the date the test was performed only if" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.510», "b/3/i", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.510», "b/3/ii", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.510», "b/3/iii", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.510», "b/3/iv", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.510», "b/3/v", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.510», "b/4", some 17⟩, rules := [{ kind := .definition, who := "chemotherapy sensitivity test", what := "test identified by Secretary requiring fresh tissue for tumor cell sensitivity", quote := "“chemotherapy sensitivity test” means a test identified" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.510», "b/5", some 18⟩, rules := [{ kind := .effect, who := "date of service", what := "date test was performed", cond := ["molecular pathology/ADLT/MAAA/81490", "meets i-v"], refs := [⟨UsLaw.Cfr.T42.«s414.510», "b/5/i", some 19⟩, ⟨UsLaw.Cfr.T42.«s414.510», "b/5/ii", some 20⟩, ⟨UsLaw.Cfr.T42.«s414.510», "b/5/iii", some 21⟩, ⟨UsLaw.Cfr.T42.«s414.510», "b/5/iv", some 22⟩, ⟨UsLaw.Cfr.T42.«s414.510», "b/5/v", some 23⟩, ⟨UsLaw.Cfr.T42.«s414.502», "", none⟩, ⟨UsLaw.Cfr.T42.«s410.2», "", none⟩], quote := "date of service of the test must be the date the test was performed only if" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.510», "b/5/i", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.510», "b/5/ii", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.510», "b/5/iii", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.510», "b/5/iv", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.510», "b/5/v", some 23⟩, rules := [] }],
+    worded := [none, some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
+
+noncomputable def c_s414_52 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.52»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.52», "", none⟩, rules := [{ kind := .effect, who := "allowed amounts", what := "capped by limits in paragraphs (a) through (d)", refs := [⟨UsLaw.Cfr.T42.«s414.52», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s414.52», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s414.52», "c", some 2⟩, ⟨UsLaw.Cfr.T42.«s414.52», "d", some 3⟩], quote := "may not exceed the limits specified" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.52», "a", some 0⟩, rules := [{ kind := .effect, who := "allowed amount", what := "capped at 65 percent of physician amount", when := "January 1, 1992 to December 31, 1997", amt := "65%", quote := "65 percent of the amount that" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.52», "b", some 1⟩, rules := [{ kind := .effect, who := "allowed amount", what := "capped at 75 percent of fee schedule", when := "January 1, 1992 to December 31, 1997", amt := "75%", quote := "75 percent of the physician fee" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.52», "c", some 2⟩, rules := [{ kind := .effect, who := "allowed amount", what := "capped at 85 percent of fee schedule", when := "January 1, 1992 to December 31, 1997", amt := "85%", quote := "85 percent of the physician fee" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.52», "d", some 3⟩, rules := [{ kind := .effect, who := "allowed amount", what := "capped at 85 percent of fee schedule", when := "beginning January 1, 1998", amt := "85%", quote := "85 percent of the physician fee" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s414_522 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.522»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.522», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.522», "a/1", some 1⟩, rules := [{ kind := .effect, who := "payment rate for new ADLT", what := "actual list charge", when := "during new ADLT initial period", refs := [⟨UsLaw.Cfr.T42.«s414.522», "a", some 0⟩], quote := "is equal to its actual list charge" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.522», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Medicare Administrative Contractor", what := "determine payment rate based on laboratory information", when := "prior to new ADLT initial period", refs := [⟨UsLaw.Cfr.T42.«s414.522», "a", some 0⟩], quote := "determined by the Medicare Administrative Contractor based on" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.522», "b", some 3⟩, rules := [{ kind := .effect, who := "payment rate for new ADLT", what := "weighted median under § 414.507(b)", when := "after new ADLT initial period", refs := [⟨UsLaw.Cfr.T42.«s414.507», "b", some 1⟩], quote := "equal to the weighted median established under" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.522», "c", some 4⟩, rules := [{ kind := .duty, who := "CMS", what := "recoup difference between actual list charge and 130 percent of median", cond := ["actual list charge exceeds 130% of median"], when := "after new ADLT initial period", refs := [⟨UsLaw.Cfr.T42.«s414.507», "", none⟩], quote := "CMS will recoup the difference between the ADLT" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.522», "d", some 5⟩, rules := [{ kind := .effect, who := "payment rate for new ADLT", what := "determined by gapfilling or crosswalking", cond := ["no applicable info received by quarter 2 end"], refs := [⟨UsLaw.Cfr.T42.«s414.508», "b/1", some 13⟩, ⟨UsLaw.Cfr.T42.«s414.508», "b/2", some 16⟩], quote := "payment rate for the test is determined either by" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s414_523 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.523»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.523», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.523», "a", some 0⟩, rules := [{ kind := .duty, who := "CMS", what := "pay specimen collection fee and travel allowance", refs := [⟨UsLaw.Cfr.T42.«s414.523», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s414.523», "a/2", some 11⟩], quote := "CMS pays a specimen collection fee" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.523», "a/1", some 1⟩, rules := [{ kind := .duty, who := "CMS", what := "pay $8.57 for all specimens collected in one encounter", cond := ["conditions in (i)-(iii) met"], when := "beginning January 1, 2023", amt := "$8.57", refs := [⟨UsLaw.Cfr.T42.«s414.523», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T42.«s414.523», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T42.«s414.523», "a/1/iii", some 6⟩, ⟨UsLaw.Cfr.T42.«s414.523», "a/1/iv", some 9⟩, ⟨UsLaw.Cfr.T42.«s414.523», "a/1/v", some 10⟩], quote := "CMS pays $8.57 for all specimens collected" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.523», "a/1/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.523», "a/1/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.523», "a/1/ii/A", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.523», "a/1/ii/B", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.523», "a/1/iii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.523», "a/1/iii/A", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.523», "a/1/iii/B", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.523», "a/1/iv", some 9⟩, rules := [{ kind := .duty, who := "CMS", what := "update specimen collection fee annually by CPI-U percent change", when := "beginning January 1, 2024", refs := [⟨UsLaw.Cfr.T42.«s414.523», "a/1", some 1⟩], quote := "CMS updates the specimen collection fee amount" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.523», "a/1/v", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.523», "a/2", some 11⟩, rules := [{ kind := .duty, who := "CMS", what := "pay travel allowance where specimen collection fee is paid", refs := [⟨UsLaw.Cfr.T42.«s414.523», "a/2/ii", some 13⟩, ⟨UsLaw.Cfr.T42.«s414.523», "a/1", some 1⟩], quote := "CMS pays a travel allowance, as calculated under" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.523», "a/2/ii", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.523», "a/2/ii/A", some 14⟩, rules := [{ kind := .effect, who := "flat-rate travel allowance", what := "applies when technician travels 20 eligible miles or less", refs := [⟨UsLaw.Cfr.T42.«s414.523», "a/2/iii/C/1", some 22⟩], quote := "flat-rate travel allowance applies when the trained technician" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.523», "a/2/ii/B", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.523», "a/2/ii/B/1", some 16⟩, rules := [{ kind := .effect, who := "per-mile travel allowance", what := "applies when technician travels more than 20 eligible miles", refs := [⟨UsLaw.Cfr.T42.«s414.523», "a/2/iii/C/2", some 23⟩], quote := "per-mile travel allowance applies when" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.523», "a/2/ii/B/2", some 17⟩, rules := [{ kind := .effect, who := "per-mile travel allowance", what := "applies when technician travels to multiple locations for multiple beneficiaries", refs := [⟨UsLaw.Cfr.T42.«s414.523», "a/2/iii/C/2", some 23⟩], quote := "travels to more than one location for specimen" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.523», "a/2/iii/C/1", some 22⟩, rules := [{ kind := .effect, who := "flat-rate travel allowance amount", what := "rate * 10 / number of beneficiaries paid fee", refs := [⟨UsLaw.Cfr.T42.«s414.523», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s414.523», "a/2/ii/A", some 14⟩], quote := "travel allowance mileage rate specified in paragraph (a)(2)(iii)(B) of this section multiplied by ten" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.523», "a/2/iii/C/2", some 23⟩, rules := [{ kind := .effect, who := "per-mile travel allowance amount", what := "eligible miles * rate / number of beneficiaries paid fee", refs := [⟨UsLaw.Cfr.T42.«s414.523», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s414.523», "a/2/ii/B", some 15⟩], quote := "number of eligible miles multiplied by the travel" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 17, some 22, some 23] }
+
+noncomputable def c_s414_53 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.53»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.53», "", none⟩, rules := [{ kind := .effect, who := "fee schedule", what := "set at 75 percent of clinical psychologist amount", amt := "75%", quote := "set at 75 percent of the" }] }],
+    worded := [none] }
+
+noncomputable def c_s414_54 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.54»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.54», "a", some 0⟩, rules := [{ kind := .effect, who := "allowed amount", what := "capped at 65 percent of fee schedule", when := "after December 31, 1991", amt := "65%", quote := "may not exceed 65 percent of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.54», "b", some 1⟩, rules := [{ kind := .effect, who := "allowed amount", what := "capped at 100 percent of fee schedule", when := "on or after January 1, 2011", amt := "100%", quote := "may not exceed 100 percent of" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s414_56 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.56»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.56», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.56», "a/1", some 1⟩, rules := [{ kind := .effect, who := "allowed amount", what := "capped at 75 percent of fee schedule", when := "January 1, 1992 to December 31, 1997", amt := "75%", scope := "rural hospital", quote := "75 percent of the physician fee" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.56», "a/2", some 2⟩, rules := [{ kind := .effect, who := "allowed amount", what := "capped at 85 percent of fee schedule", when := "January 1, 1992 to December 31, 1997", amt := "85%", scope := "rural non-hospital", quote := "85 percent of the physician fee" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.56», "b", some 3⟩, rules := [{ kind := .effect, who := "allowed amount", what := "capped at 85 percent of fee schedule", when := "January 1, 1992 to December 31, 1997", amt := "85%", scope := "nursing facility", quote := "may not exceed 85 percent of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.56», "c", some 4⟩, rules := [{ kind := .effect, who := "allowed amount", what := "capped at 85 percent of fee schedule", when := "beginning January 1, 1998", amt := "85%", quote := "may not exceed 85 percent of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s414_58 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.58»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.58», "a", some 0⟩, rules := [{ kind := .duty, who := "CMS", what := "establish payment under physician fee schedule", refs := [⟨UsLaw.Cfr.T42.«s414.1», "", none⟩, ⟨UsLaw.Cfr.T42.«s414.48», "", none⟩, ⟨UsLaw.Cfr.T42.«s415.100», "", none⟩, ⟨UsLaw.Cfr.T42.«s415.130», "", none⟩, ⟨UsLaw.Cfr.T42.«s415.190», "", none⟩], quote := "CMS establishes payment for physician services" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.58», "b", some 1⟩, rules := [{ kind := .permission, who := "CMS", what := "pay on reasonable cost basis", cond := ["hospital exercises election under § 415.160"], refs := [⟨UsLaw.Cfr.T42.«s415.160», "", none⟩, ⟨UsLaw.Cfr.T42.«s415.162», "", none⟩], quote := "may be made on a reasonable" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s414_60 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.60»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.60», "a", some 0⟩, rules := [{ kind := .effect, who := "CRNA allowance", what := "based on allowable base and time units", refs := [⟨UsLaw.Cfr.T42.«s414.60», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s414.60», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s414.46», "a", some 0⟩], quote := "based on allowable base and time" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.60», "a/1", some 1⟩, rules := [{ kind := .effect, who := "directed CRNA allowance", what := "based on percentage of solo physician allowance", when := "beginning CY 1994", refs := [⟨UsLaw.Cfr.T42.«s414.46», "d/3", some 25⟩], quote := "based on a fixed percentage of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.60», "a/2", some 2⟩, rules := [{ kind := .effect, who := "non-directed CRNA CF", what := "may not exceed solo physician CF", when := "beginning CY 1994", quote := "may not exceed the CF for" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.60», "b", some 3⟩, rules := [{ kind := .permission, who := "CMS", what := "pay CRNA or related entity", quote := "Payment for an anesthesia service furnished" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.60», "c", some 4⟩, rules := [{ kind := .effect, who := "CRNA payment", what := "made only on assignment-related basis", quote := "Payment for the services of a" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s414_601 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.601»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.601», "", none⟩, rules := [{ kind := .purpose, who := "subpart", what := "implements section 1834(l) of Act establishing fee schedule", refs := [⟨UsLaw.Cfr.T42.«s413.70», "b/5", some 57⟩], quote := "This subpart implements section 1834(l) of the Act" }] }],
+    worded := [none] }
+
+noncomputable def c_s414_605 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.605»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.605», "", none⟩, rules := [{ kind := .definition, who := "ground ambulance services", what := "land and water ambulance services", quote := "" },
+        { kind := .definition, who := "Advanced life support (ALS) assessment", what := "assessment by ALS crew when only ALS qualified", quote := "" },
+        { kind := .definition, who := "Advanced life support (ALS) intervention", what := "procedure required by law furnished by ALS personnel", quote := "" },
+        { kind := .definition, who := "Advanced life support, level 1 (ALS1)", what := "ground transport, supplies, and ALS assessment or intervention", quote := "" },
+        { kind := .definition, who := "Advanced life support, level 2 (ALS2)", what := "ground transport, supplies, and three IV medications or procedure", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.605», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.605», "2", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.605», "3", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.605», "4", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.605», "5", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.605», "6", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.605», "7", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.605», "8", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.605», "8/i", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.605», "8/ii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.605», "8/iii", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.605», "8/iv", some 11⟩, rules := [{ kind := .definition, who := "Advanced life support (ALS) personnel", what := "individual trained to EMT-Intermediate or paramedic level", quote := "" },
+        { kind := .definition, who := "EMT-Intermediate", what := "individual qualified as EMT-Basic and for advanced techniques", quote := "" },
+        { kind := .definition, who := "EMT-Paramedic", what := "individual qualified as EMT-Intermediate with enhanced skills", quote := "" },
+        { kind := .definition, who := "Basic life support (BLS)", what := "ground transport, supplies, and BLS ambulance services", quote := "" },
+        { kind := .duty, who := "ambulance entity", what := "staff ambulance with at least two qualified people", scope := "BLS", quote := "" },
+        { kind := .definition, who := "Conversion factor (CF)", what := "dollar amount multiplied by RVUs for base rates", quote := "" },
+        { kind := .definition, who := "Emergency response", what := "responding immediately at BLS or ALS1 level", quote := "" },
+        { kind := .definition, who := "Fixed wing air ambulance (FW)", what := "transportation by certified fixed wing aircraft and supplies", quote := "" },
+        { kind := .definition, who := "Geographic adjustment factor (GAF)", what := "practice expense GPCI applied to base rate percentage", quote := "" },
+        { kind := .definition, who := "Ground ambulance organization", what := "Medicare provider or supplier of ground ambulance services", quote := "" },
+        { kind := .definition, who := "Loaded mileage", what := "number of miles Medicare beneficiary is transported", quote := "" },
+        { kind := .definition, who := "Paramedic ALS intercept (PI)", what := "EMT-Paramedic services by entity not furnishing ground transport", refs := [⟨UsLaw.Cfr.T42.«s410.40», "d", some 25⟩], quote := "" },
+        { kind := .definition, who := "Point of pick-up", what := "location of beneficiary when placed on ambulance", quote := "" },
+        { kind := .definition, who := "Relative value units (RVUs)", what := "value assigned to ground ambulance service", quote := "" },
+        { kind := .definition, who := "Rotary wing air ambulance (RW)", what := "transportation by certified helicopter and supplies", quote := "" },
+        { kind := .definition, who := "Rural adjustment factor (RAF)", what := "adjustment applied to base rate for rural pick-up", quote := "" },
+        { kind := .definition, who := "Rural area", what := "area outside urban area or Goldsmith modification tract", quote := "" },
+        { kind := .definition, who := "Specialty care transport (SCT)", what := "interfacility ground transport beyond EMT-Paramedic scope", quote := "" },
+        { kind := .definition, who := "Urban area", what := "Metropolitan Statistical Area defined by OMB", quote := "" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s414_61 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.61»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.61», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.61», "a/1", some 1⟩, rules := [{ kind := .effect, who := "teaching CRNA service", what := "payable under fee schedule", cond := ["CRNA continuously present in single case"], when := "beginning January 1, 2010", refs := [⟨UsLaw.Cfr.T42.«s414.61», "a", some 0⟩], quote := "may be paid under one of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.61», "a/2", some 2⟩, rules := [{ kind := .effect, who := "teaching CRNA service", what := "payable under fee schedule", cond := ["CRNA involved in two concurrent cases"], when := "beginning January 1, 2010", refs := [⟨UsLaw.Cfr.T42.«s414.61», "a", some 0⟩], quote := "may be paid under one of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.61», "b", some 3⟩, rules := [{ kind := .effect, who := "teaching CRNA allowance", what := "determined same as solo personal physician service", refs := [⟨UsLaw.Cfr.T42.«s414.61», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s414.46», "c", some 8⟩], quote := "determined in the same way as" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s414_610 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.610»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.610», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.610», "a", some 0⟩, rules := [{ kind := .effect, who := "Medicare payment for ambulance services", what := "lesser of actual charge or fee schedule amount", exc := ["critical access hospital services under § 413.70(b)"], refs := [⟨UsLaw.Cfr.T42.«s413.70», "b", some 30⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.610», "b", some 1⟩, rules := [{ kind := .duty, who := "ambulance suppliers", what := "accept Medicare allowed charge as payment in full", when := "on or after April 1, 2002", refs := [⟨UsLaw.Cfr.T42.«s414.601», "", none⟩], quote := "" },
+        { kind := .prohibition, who := "ambulance suppliers", what := "bill or collect amounts besides Part B deductible/coinsurance", when := "on or after April 1, 2002", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.610», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.610», "c/1", some 3⟩, rules := [{ kind := .effect, who := "service-level base rate", what := "CF * applicable RVUs", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.610», "c/1/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.610», "c/1/i/A", some 5⟩, rules := [{ kind := .effect, who := "ambulance services originating in urban areas", what := "rate is 1 percent higher than otherwise applicable", when := "July 1, 2004 through December 31, 2006", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.610», "c/1/i/B", some 6⟩, rules := [{ kind := .effect, who := "ambulance services originating in rural areas", what := "rate is 2 percent higher than otherwise applicable", when := "July 1, 2004 through December 31, 2006", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.610», "c/1/ii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.610», "c/1/ii/A", some 8⟩, rules := [{ kind := .effect, who := "ambulance services originating in urban areas", what := "rate is 2 percent higher than otherwise applicable", when := "July 1, 2008 through September 30, 2025", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.610», "c/1/ii/B", some 9⟩, rules := [{ kind := .effect, who := "ambulance services originating in rural areas", what := "rate is 3 percent higher than otherwise applicable", when := "July 1, 2008 through September 30, 2025", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.610», "c/1/iii", some 10⟩, rules := [{ kind := .effect, who := "ground ambulance payment amount", what := "min(charge, GAF-adjusted base) + min(mileage charges, rate * miles)", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.610», "c/2", some 11⟩, rules := [{ kind := .effect, who := "air ambulance payment amount", what := "min(charge, GAF/RAF-adjusted base) + rate * miles", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.610», "c/3", some 12⟩, rules := [{ kind := .effect, who := "payment for mileage", what := "based on loaded miles flown or transported", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.610», "c/4", some 13⟩, rules := [{ kind := .effect, who := "GAF adjustment", what := "PE GPCI applied to 70% ground/50% air", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.610», "c/5/i", some 15⟩, rules := [{ kind := .effect, who := "rural ground mileage rate", what := "increased 50% for first 17 miles", scope := "rural point of pickup", quote := "" },
+        { kind := .effect, who := "rural air ambulance total payment", what := "increased by 50 percent", scope := "rural point of pickup", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.610», "c/5/ii", some 16⟩, rules := [{ kind := .effect, who := "ground ambulance base rate", what := "increased by 22.6 percent", cond := ["pickup in lowest 25 percent rural population"], when := "July 1, 2004 through September 30, 2025", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.610», "c/6", some 17⟩, rules := [{ kind := .effect, who := "payment allowance per beneficiary", what := "75% service plus 50% mileage allowance", cond := ["two patients transported simultaneously"], quote := "" },
+        { kind := .effect, who := "payment allowance per beneficiary", what := "60% service plus mileage allowance divided by count", cond := ["three or more patients transported simultaneously"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.610», "c/7", some 18⟩, rules := [{ kind := .effect, who := "loaded ambulance miles greater than 50", what := "paid based on rate 25 percent higher", when := "July 1, 2004 through December 31, 2008", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.610», "c/8", some 19⟩, rules := [{ kind := .effect, who := "fee schedule amount", what := "reduced by 10 percent", cond := ["non-emergency BLS transport for ESRD dialysis"], when := "October 1, 2013 through September 30, 2018", quote := "" },
+        { kind := .effect, who := "fee schedule amount", what := "reduced by 23 percent", cond := ["non-emergency BLS transport for ESRD dialysis"], when := "on or after October 1, 2018", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.610», "c/9", some 20⟩, rules := [{ kind := .effect, who := "ground ambulance payments", what := "reduced by 10 percent for applicable period", cond := ["selected organization fails to report data"], refs := [⟨UsLaw.Cfr.T42.«s414.610», "", none⟩, ⟨UsLaw.Cfr.T42.«s414.605», "", none⟩, ⟨UsLaw.Cfr.T42.«s414.626», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s414.626», "c", some 5⟩, ⟨UsLaw.Cfr.T42.«s414.626», "d", some 13⟩, ⟨UsLaw.Cfr.T42.«s414.626», "e/1", some 25⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.610», "d", some 21⟩, rules := [{ kind := .effect, who := "payment under subpart", what := "payment in full for all costs", quote := "" },
+        { kind := .prohibition, who := "CMS", what := "make direct payment under subpart for consolidated billing", cond := ["billing required consolidated with another benefit"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.610», "e", some 22⟩, rules := [{ kind := .duty, who := "claimant", what := "report zip code of point of pick-up", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.610», "f", some 23⟩, rules := [{ kind := .effect, who := "CF, base rates, and mileage rates", what := "updated annually by inflation factor minus productivity", refs := [⟨UsLaw.Cfr.T42.«s414.610», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.610», "g", some 24⟩, rules := [{ kind := .power, who := "Secretary", what := "adjust CF and air ambulance rates reflecting actual practices", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.610», "h", some 25⟩, rules := [{ kind := .duty, who := "Secretary", what := "treat designated area as rural for air ambulance", when := "July 1, 2008 through June 30, 2013", quote := "" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
+
+noncomputable def c_s414_615 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.615»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.615», "", none⟩, rules := [{ kind := .effect, who := "fee schedule for ambulance services", what := "phased in over 5 years beginning April 1, 2002", refs := [⟨UsLaw.Cfr.T42.«s414.610», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.615», "a", some 0⟩, rules := [{ kind := .effect, who := "ambulance payment", what := "80% reasonable charge/cost + 20% fee schedule", when := "CY 2002", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.615», "b", some 1⟩, rules := [{ kind := .effect, who := "ambulance payment", what := "60% reasonable charge/cost + 40% fee schedule", when := "CY 2003", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.615», "c", some 2⟩, rules := [{ kind := .effect, who := "ambulance payment", what := "40% reasonable charge/cost + 60% fee schedule", when := "CY 2004", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.615», "d", some 3⟩, rules := [{ kind := .effect, who := "ambulance payment", what := "20% reasonable charge/cost + 80% fee schedule", when := "CY 2005", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.615», "e", some 4⟩, rules := [{ kind := .effect, who := "ambulance payment", what := "based solely on ambulance fee schedule amount", when := "CY 2006 and thereafter", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.615», "f", some 5⟩, rules := [{ kind := .effect, who := "transition payment portions", what := "updated annually for inflation", refs := [⟨UsLaw.Cfr.T42.«s414.610», "f", some 23⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.615», "g", some 6⟩, rules := [{ kind := .exemption, who := "carrier-processed ground mileage claims", what := "exempt from blended payment allowance", cond := ["carrier historically paid only out-of-county mileage separately"], refs := [⟨UsLaw.Cfr.T42.«s414.615», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s414.615», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s414.615», "c", some 2⟩, ⟨UsLaw.Cfr.T42.«s414.615», "d", some 3⟩], quote := "" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s414_617 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.617»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.617», "", none⟩, rules := [{ kind := .effect, who := "ground ambulance base rate", what := "subject to nine census division regional floor blend", when := "July 1, 2004 through December 31, 2009", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s414_62 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.62»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.62», "", none⟩, rules := [{ kind := .effect, who := "fee schedule", what := "set at 100 percent of physician amount", amt := "100%", quote := "set at 100 percent of the" }] }],
+    worded := [none] }
+
+noncomputable def c_s414_620 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.620»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.620», "a", some 0⟩, rules := [{ kind := .duty, who := "CMS", what := "announce inflation and productivity payment rate changes", refs := [⟨UsLaw.Cfr.T42.«s414.610», "f", some 23⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.620», "b", some 1⟩, rules := [{ kind := .duty, who := "CMS", what := "follow rulemaking procedures for revisions from other factors", refs := [⟨UsLaw.Cfr.T42.«s414.610», "f", some 23⟩], quote := "" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s414_625 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.625»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.625», "", none⟩, rules := [{ kind := .prohibition, who := "any person or court", what := "administratively or judicially review ambulance fee schedule amounts", refs := [⟨UsLaw.Cfr.T42.«s414.625», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s414.625», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s414.625», "c", some 2⟩, ⟨UsLaw.Cfr.T42.«s414.625», "d", some 3⟩, ⟨UsLaw.Cfr.T42.«s414.625», "e", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.625», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.625», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.625», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.625», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.625», "e", some 4⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s414_626 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.626»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.626», "a", some 0⟩, rules := [{ kind := .definition, who := "Data collection period", what := "ground ambulance organization's 12-month annual accounting period", quote := "12-month period that reflects the ground" },
+        { kind := .definition, who := "Data reporting period", what := "5-month period beginning day after data collection period ends", quote := "5-month period that begins the day" },
+        { kind := .definition, who := "For a year", what := "one of calendar years from 2020 through 2024", quote := "one of the calendar years from" },
+        { kind := .definition, who := "Medicare Ground Ambulance Data Collection Instrument", what := "single survey-based instrument accessed via secure web-based system", quote := "single survey-based data collection instrument that" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.626», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.626», "b/1", some 2⟩, rules := [{ kind := .duty, who := "ground ambulance organization", what := "select data collection period and provide start date to CMS", exc := ["hardship exemption granted under paragraph (d)"], when := "within 30 days of notification", refs := [⟨UsLaw.Cfr.T42.«s414.626», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s414.626», "d", some 13⟩, ⟨UsLaw.Cfr.T42.«s414.626», "c/3", some 11⟩], quote := "select a data collection period that corresponds" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.626», "b/2", some 3⟩, rules := [{ kind := .duty, who := "ground ambulance organization", what := "collect data necessary to complete data collection instrument", exc := ["hardship exemption granted under paragraph (d)"], when := "during its selected data collection period", refs := [⟨UsLaw.Cfr.T42.«s414.626», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s414.626», "d", some 13⟩], quote := "Collect during its selected data collection period" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.626», "b/3", some 4⟩, rules := [{ kind := .duty, who := "ground ambulance organization", what := "submit completed data collection instrument to CMS", exc := ["hardship exemption granted under paragraph (d)"], when := "during corresponding data reporting period", refs := [⟨UsLaw.Cfr.T42.«s414.626», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s414.626», "d", some 13⟩], quote := "Submit to CMS a completed Medicare" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.626», "c/1", some 6⟩, rules := [{ kind := .duty, who := "CMS", what := "select stratified random sample of 25 percent eligible organizations", refs := [⟨UsLaw.Cfr.T42.«s414.626», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s414.626», "c/1/i", some 7⟩, ⟨UsLaw.Cfr.T42.«s414.626», "c/1/ii", some 8⟩, ⟨UsLaw.Cfr.T42.«s414.626», "c/1/iii", some 9⟩], quote := "select a random sample of 25 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.626», "c/1/i", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.626», "c/1/ii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.626», "c/1/iii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.626», "c/2", some 10⟩, rules := [{ kind := .effect, who := "ground ambulance organization", what := "is eligible for data reporting selection for a year", cond := ["enrolled in Medicare", "submitted Medicare transport claim in prior year"], refs := [⟨UsLaw.Cfr.T42.«s414.626», "b/1", some 2⟩], quote := "eligible to be selected for data reporting" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.626», "c/3", some 11⟩, rules := [{ kind := .duty, who := "CMS", what := "notify eligible organization of selection by website and mail/email", when := "at least 30 days prior to year", quote := "notify an eligible ground ambulance organization that" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.626», "c/4", some 12⟩, rules := [{ kind := .prohibition, who := "CMS", what := "select same ground ambulance organization in 2 consecutive years | to: extent practicable", refs := [⟨UsLaw.Cfr.T42.«s414.626», "c/1", some 6⟩], quote := "not select the same ground ambulance organization" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.626», "d", some 13⟩, rules := [{ kind := .permission, who := "ground ambulance organization", what := "request exception to reporting requirements for significant hardship", refs := [⟨UsLaw.Cfr.T42.«s414.626», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s414.626», "c", some 5⟩], quote := "may request and CMS may grant" },
+        { kind := .power, who := "CMS", what := "grant exception to reporting requirements for significant hardship", refs := [⟨UsLaw.Cfr.T42.«s414.626», "b", some 1⟩], quote := "CMS may grant an exception" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.626», "d/1", some 14⟩, rules := [{ kind := .duty, who := "ground ambulance organization", what := "submit hardship exemption request with specified information to CMS", when := "within 90 calendar days of notification", refs := [⟨UsLaw.Cfr.T42.«s414.626», "d/1/i", some 15⟩, ⟨UsLaw.Cfr.T42.«s414.626», "d/1/ii", some 16⟩, ⟨UsLaw.Cfr.T42.«s414.626», "d/1/iii", some 17⟩, ⟨UsLaw.Cfr.T42.«s414.626», "d/1/iv", some 18⟩, ⟨UsLaw.Cfr.T42.«s414.626», "d/1/v", some 19⟩, ⟨UsLaw.Cfr.T42.«s414.626», "d/1/vi", some 20⟩, ⟨UsLaw.Cfr.T42.«s414.626», "d/1/vii", some 21⟩, ⟨UsLaw.Cfr.T42.«s414.626», "d/1/viii", some 22⟩], quote := "submit a request to CMS, in the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.626», "d/1/i", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.626», "d/1/ii", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.626», "d/1/iii", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.626», "d/1/iv", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.626», "d/1/v", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.626», "d/1/vi", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.626», "d/1/vii", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.626», "d/1/viii", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.626», "d/2", some 23⟩, rules := [{ kind := .duty, who := "CMS", what := "provide written response to hardship exemption request", when := "within 30 days of receipt", quote := "provide a written response to the hardship" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.626», "e/1", some 25⟩, rules := [{ kind := .duty, who := "CMS", what := "send written notice of payment reduction under § 414.610(c)(9)", cond := ["selected organization fails to sufficiently report data"], refs := [⟨UsLaw.Cfr.T42.«s414.626», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s414.626», "c", some 5⟩, ⟨UsLaw.Cfr.T42.«s414.610», "c/9", some 20⟩], quote := "will receive written notification from CMS" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.626», "e/2", some 26⟩, rules := [{ kind := .permission, who := "ground ambulance organization", what := "submit request for informal review with required information", when := "within 90 days of notification receipt", refs := [⟨UsLaw.Cfr.T42.«s414.626», "e/1", some 25⟩, ⟨UsLaw.Cfr.T42.«s414.610», "c/9", some 20⟩, ⟨UsLaw.Cfr.T42.«s414.626», "e/2/i", some 27⟩, ⟨UsLaw.Cfr.T42.«s414.626», "e/2/ii", some 28⟩, ⟨UsLaw.Cfr.T42.«s414.626», "e/2/iii", some 29⟩, ⟨UsLaw.Cfr.T42.«s414.626», "e/2/iv", some 30⟩, ⟨UsLaw.Cfr.T42.«s414.626», "e/2/v", some 31⟩], quote := "may submit a request for an informal" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.626», "e/2/i", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.626», "e/2/ii", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.626», "e/2/iii", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.626», "e/2/iv", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.626», "e/2/v", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.626», "f", some 32⟩, rules := [{ kind := .duty, who := "CMS", what := "post collected data on its website", when := "beginning 2024, at least every 2 years", quote := "post on its website data that it" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.626», "g", some 33⟩, rules := [{ kind := .prohibition, who := "ground ambulance organization", what := "seek administrative or judicial review of required data or selection", refs := [⟨UsLaw.Cfr.T42.«s414.626», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s414.626», "c", some 5⟩], quote := "There is no administrative or judicial review" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33] }
+
+noncomputable def c_s414_63 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.63»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.63», "a", some 0⟩, rules := [{ kind := .effect, who := "payment", what := "made under physician fee schedule", exc := ["provided in paragraph (d)"], refs := [⟨UsLaw.Cfr.T42.«s414.63», "d", some 3⟩, ⟨UsLaw.Cfr.T42.«s414.1», "", none⟩, ⟨UsLaw.Cfr.T42.«s414.48», "", none⟩], quote := "payment for outpatient diabetes self-management training" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.63», "b", some 1⟩, rules := [{ kind := .permission, who := "CMS", what := "pay approved entity furnishing diabetes training", quote := "Payment may be made to an" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.63», "c", some 2⟩, rules := [{ kind := .permission, who := "CMS", what := "pay for training sessions actually attended", quote := "Payment may be made for training" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.63», "d", some 3⟩, rules := [{ kind := .permission, who := "CMS", what := "pay other entities not routinely paid PFS", amt := "PFS amount", refs := [⟨UsLaw.Cfr.T42.«s414.63», "a", some 0⟩], quote := "Payments may be made to other" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.63», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.63», "e/1", some 5⟩, rules := [{ kind := .effect, who := "fee-for-service payment", what := "allowed", cond := ["beneficiary has not received prior training"], refs := [⟨UsLaw.Cfr.T42.«s414.63», "e", some 4⟩], quote := "Has not previously received initial training" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.63», "e/2", some 6⟩, rules := [{ kind := .effect, who := "fee-for-service payment", what := "allowed", cond := ["beneficiary not inpatient in hospital/SNF/hospice/home"], refs := [⟨UsLaw.Cfr.T42.«s414.63», "e", some 4⟩], quote := "Is not receiving services as an" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.63», "e/3", some 7⟩, rules := [{ kind := .effect, who := "fee-for-service payment", what := "allowed", cond := ["beneficiary not outpatient in RHC or FQHC"], refs := [⟨UsLaw.Cfr.T42.«s414.63», "e", some 4⟩], quote := "Is not receiving services as an" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s414_64 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.64»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.64», "a", some 0⟩, rules := [{ kind := .duty, who := "CMS", what := "pay nonphysicians 80 or 100 percent", amt := "80% or 100%", refs := [⟨UsLaw.Cfr.T42.«s414.64», "b", some 1⟩], quote := "Medicare payment for medical nutrition therapy" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.64», "b", some 1⟩, rules := [{ kind := .permission, who := "CMS", what := "pay qualified registered dietician or nutrition professional", quote := "Payment may be made to a" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.64», "c", some 2⟩, rules := [{ kind := .duty, who := "CMS", what := "pay suppliers on or after enrollment date", quote := "Medicare pays suppliers of medical nutrition" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.64», "d", some 3⟩, rules := [{ kind := .effect, who := "payment", what := "allowed only for attended documented sessions", quote := "Payment is made only for documented" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.64», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.64», "e/1", some 5⟩, rules := [{ kind := .effect, who := "fee-for-service payment", what := "conditioned on beneficiary not being inpatient", refs := [⟨UsLaw.Cfr.T42.«s414.64», "e", some 4⟩], quote := "Is not an inpatient of a" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.64», "e/2", some 6⟩, rules := [{ kind := .effect, who := "fee-for-service payment", what := "conditioned on beneficiary not receiving RHC/FQHC/ESRD services", refs := [⟨UsLaw.Cfr.T42.«s414.64», "e", some 4⟩], quote := "Is not receiving services in an" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s414_65 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.65»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.65», "a", some 0⟩, rules := [{ kind := .effect, who := "Medicare payment amount", what := "fee schedule amount applicable for service of physician or practitioner", refs := [⟨UsLaw.Cfr.T42.«s410.78», "", none⟩, ⟨UsLaw.Cfr.T42.«s414.65», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s414.65», "a/2", some 2⟩], quote := "is equal to the current fee schedule" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.65», "a/1", some 1⟩, rules := [{ kind := .right, who := "physician or practitioner at distant site", what := "bill and receive payment for professional service via interactive telecommunications", quote := "Only the physician or practitioner at the distant site" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.65», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "physician or practitioner at distant site", what := "not share payments with referring practitioner or telepresenter", quote := "may not be shared with the referring practitioner" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.65», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.65», "b/1", some 4⟩, rules := [{ kind := .effect, who := "originating site payment amount", what := "lesser of actual charge or $20, updated by MEI annually", when := "on or after October 1, 2001", quote := "is the lesser of the actual charge" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.65», "b/2", some 5⟩, rules := [{ kind := .right, who := "originating site", what := "bill for originating site facility fee on assignment-related basis", quote := "Only the originating site may bill" },
+        { kind := .prohibition, who := "distant site physician or practitioner", what := "not bill or receive payment for facility fees", quote := "may not bill for or receive payment" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.65», "b/3", some 6⟩, rules := [{ kind := .prohibition, who := "Medicare", what := "no originating site facility fee payment made", cond := ["originating site described in § 410.78(b)(3)(x)-(xii) or exception in § 410.78(b)(4)(iv)(A)-(B)"], refs := [⟨UsLaw.Cfr.T42.«s410.78», "b/3/x", some 32⟩, ⟨UsLaw.Cfr.T42.«s410.78», "b/3/xi", some 33⟩, ⟨UsLaw.Cfr.T42.«s410.78», "b/3/xii", some 34⟩, ⟨UsLaw.Cfr.T42.«s410.78», "b/4/iv/A", some 45⟩, ⟨UsLaw.Cfr.T42.«s410.78», "b/4/iv/B", some 46⟩], quote := "No originating site facility fee payment is made" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.65», "c", some 7⟩, rules := [{ kind := .effect, who := "payment for professional service and facility fee", what := "subject to statutory coinsurance and deductible requirements", quote := "subject to the coinsurance and deductible requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.65», "d", some 8⟩, rules := [{ kind := .effect, who := "payment to physicians, practitioners, and originating sites", what := "made only on an assignment-related basis", quote := "made only on an assignment-related basis" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.65», "e", some 9⟩, rules := [{ kind := .penalty, who := "distant site practitioner or originating site facility", what := "subject to applicable sanctions", cond := ["acts under paragraphs (e)(1) through (e)(4)"], refs := [⟨UsLaw.Cfr.T42.«s414.65», "e/1", some 10⟩, ⟨UsLaw.Cfr.T42.«s414.65», "e/2", some 11⟩, ⟨UsLaw.Cfr.T42.«s414.65», "e/3", some 12⟩, ⟨UsLaw.Cfr.T42.«s414.65», "e/4", some 13⟩], quote := "may be subject to the applicable sanctions" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.65», "e/1", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.65», "e/2", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.65», "e/3", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.65», "e/4", some 13⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s414_66 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.66»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.66», "a", some 0⟩, rules := [{ kind := .definition, who := "Physician scarcity area", what := "area with shortage of primary care or specialty physicians to Medicare population", quote := "Physician scarcity area is defined as" },
+        { kind := .definition, who := "Primary care physician", what := "general practitioner, family practice practitioner, general internist, obstetrician, or gynecologist", quote := "Primary care physician is defined as" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.66», "b", some 1⟩, rules := [{ kind := .effect, who := "physicians' services", what := "eligible for 5 percent incentive payment", cond := ["furnished to beneficiary in PSA for primary or specialist care"], amt := "5 percent", quote := "eligible for a 5 percent incentive payment" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.66», "c", some 2⟩, rules := [{ kind := .right, who := "primary care physicians", what := "entitled to additional 5 percent incentive payment", when := "furnished on or after January 1, 2005 and before January 1, 2008", amt := "5 percent", scope := "primary care PSAs", quote := "entitled to an additional 5 percent incentive payment" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.66», "d", some 3⟩, rules := [{ kind := .right, who := "physicians defined in section 1861(r)(1) of the Act", what := "entitled to additional 5 percent payment", when := "furnished on or after January 1, 2005 and before January 1, 2008", amt := "5 percent", scope := "specialist care PSAs", quote := "entitled to an additional 5 percent payment" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s414_67 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.67»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.67», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.67», "a/1", some 1⟩, rules := [{ kind := .effect, who := "HPSA bonuses", what := "payable for services furnished by physicians in geographic primary medical care HPSAs", refs := [⟨UsLaw.Cfr.T42.«s414.67», "a", some 0⟩], quote := "HPSA bonuses are payable for services" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.67», "a/2", some 2⟩, rules := [{ kind := .effect, who := "HPSA bonuses", what := "payable for services furnished by psychiatrists in geographic mental health HPSAs", exc := ["services already eligible based on geographic primary care HPSA"], refs := [⟨UsLaw.Cfr.T42.«s414.67», "a", some 0⟩], quote := "HPSA bonuses are payable for services furnished by psychiatrists" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.67», "a/3", some 3⟩, rules := [{ kind := .right, who := "physicians eligible for HPSA physician bonus", what := "entitled to 10 percent incentive payment above physician fee schedule amount", amt := "10 percent", quote := "entitled to a 10 percent incentive payment" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.67», "a/4", some 4⟩, rules := [{ kind := .duty, who := "physicians", what := "use AQ modifier to receive HPSA physician bonus payment", cond := ["area designated prior to year but not on published zip code list"], quote := "must use the AQ modifier to receive" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.67», "b", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.67», "b/1", some 6⟩, rules := [{ kind := .effect, who := "HPSA surgical incentive payment", what := "payable for major surgical procedure by general surgeon", when := "on or after January 1, 2011 and before January 1, 2016", scope := "area recognized under paragraph (a)(1)", refs := [⟨UsLaw.Cfr.T42.«s414.2», "", none⟩, ⟨UsLaw.Cfr.T42.«s414.67», "a/1", some 1⟩], quote := "furnished by a general surgeon on or after" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.67», "b/2", some 7⟩, rules := [{ kind := .effect, who := "HPSA surgical incentive payment", what := "made quarterly at 10 percent of Part B payment amount", amt := "10 percent", refs := [⟨UsLaw.Cfr.T42.«s414.67», "b/1", some 6⟩], quote := "Payment will be made on a quarterly basis" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.67», "b/3", some 8⟩, rules := [{ kind := .duty, who := "physicians", what := "report HCPCS modifier -AQ to receive HPSA surgical incentive payment", cond := ["area designated prior to year but not on published zip code list"], refs := [⟨UsLaw.Cfr.T42.«s414.67», "a/1", some 1⟩], quote := "should report HCPCS modifier -AQ to receive" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.67», "b/4", some 9⟩, rules := [{ kind := .effect, who := "HPSA surgical incentive payment", what := "made to surgeon or to CAH where benefits reassigned under optional method", refs := [⟨UsLaw.Cfr.T42.«s414.67», "b/2", some 7⟩], quote := "made to the surgeon or, where the surgeon has reassigned" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s414_68 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.68»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "a", some 0⟩, rules := [{ kind := .duty, who := "suppliers", what := "become accredited by a designated accreditation organization", when := "beginning January 1, 2012", quote := "must become accredited by an accreditation organization" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "b", some 1⟩, rules := [{ kind := .definition, who := "Accredited supplier", what := "supplier accredited by CMS-designated accreditation organization", quote := "Accredited supplier means a supplier that" },
+        { kind := .definition, who := "Advanced diagnostic imaging service", what := "diagnostic services specified in paragraphs (b)(i) through (iv)", quote := "Advanced diagnostic imaging service means any" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "b/i", some 2⟩, rules := [{ kind := .other, who := "Magnetic resonance imaging", what := "included in advanced diagnostic imaging services", quote := "(i) Magnetic resonance imaging." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "b/ii", some 3⟩, rules := [{ kind := .other, who := "Computed tomography", what := "included in advanced diagnostic imaging services", quote := "(ii) Computed tomography." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "b/iii", some 4⟩, rules := [{ kind := .other, who := "Nuclear medicine", what := "included in advanced diagnostic imaging services", quote := "(iii) Nuclear medicine." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "b/iv", some 5⟩, rules := [{ kind := .definition, who := "CMS-approved accreditation organization", what := "organization designated by CMS to perform section 1834(e) functions", quote := "CMS-approved accreditation organization means an accreditation" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "c", some 6⟩, rules := [{ kind := .duty, who := "independent accreditation organization", what := "furnish CMS with all information in paragraphs (c)(1) through (14)", cond := ["applying for approval or reapproval"], quote := "is required to furnish CMS with" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "c/1", some 7⟩, rules := [{ kind := .duty, who := "independent accreditation organization", what := "describe how accreditation criteria satisfy section 1834(e)(3) statutory standards", quote := "A detailed description of how the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "c/1/i", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "c/1/ii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "c/1/iii", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "c/1/iv", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "c/1/v", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "c/1/vi", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "c/2", some 14⟩, rules := [{ kind := .duty, who := "independent accreditation organization", what := "agree to conform requirements and maintain standards equal or more stringent", quote := "An agreement to conform accreditation requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "c/3", some 15⟩, rules := [{ kind := .duty, who := "independent accreditation organization", what := "demonstrate knowledge and experience in advanced diagnostic imaging arena", quote := "Information that demonstrates the accreditation organization's" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "c/4", some 16⟩, rules := [{ kind := .duty, who := "independent accreditation organization", what := "furnish proposed fees including plans reducing burden for small/rural suppliers", quote := "proposed fees for accreditation for each" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "c/5", some 17⟩, rules := [{ kind := .duty, who := "independent accreditation organization", what := "furnish specific documentation requirements and attestations requested by CMS", quote := "Any specific documentation requirements and attestations" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "c/6", some 18⟩, rules := [{ kind := .duty, who := "independent accreditation organization", what := "furnish detailed description of survey process", quote := "A detailed description of the organization's" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "c/6/i", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "c/6/ii", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "c/6/iii", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "c/6/iv", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "c/6/v", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "c/6/vi", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "c/6/vii", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "c/6/viii", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "c/6/viii/A", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "c/6/viii/B", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "c/6/viii/C", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "c/6/ix", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "c/6/x", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "c/6/xi", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "c/6/xii", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "c/7", some 34⟩, rules := [{ kind := .duty, who := "independent accreditation organization", what := "furnish detailed information about size and composition of survey teams", quote := "Detailed information about the size and" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "c/8", some 35⟩, rules := [{ kind := .duty, who := "independent accreditation organization", what := "describe data management and analysis system for surveys and decisions", quote := "A description of the organization's data" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "c/9", some 36⟩, rules := [{ kind := .duty, who := "independent accreditation organization", what := "furnish procedures for responding to and investigating complaints against facilities", quote := "The organization's procedures for responding to" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "c/10", some 37⟩, rules := [{ kind := .duty, who := "independent accreditation organization", what := "furnish policies for withholding/removal of accreditation and notifying CMS", quote := "The organization's policies and procedures for" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "c/11", some 38⟩, rules := [{ kind := .duty, who := "independent accreditation organization", what := "furnish list of accredited suppliers, accreditation type, and expiration date", quote := "A list of all currently accredited" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "c/12", some 39⟩, rules := [{ kind := .duty, who := "independent accreditation organization", what := "demonstrate ability to furnish CMS electronic data in ASCII comparable code", quote := "A written presentation that demonstrates the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "c/13", some 40⟩, rules := [{ kind := .duty, who := "independent accreditation organization", what := "furnish resource analysis demonstrating adequate staffing, funding, and resources", quote := "A resource analysis that demonstrates that" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "c/14", some 41⟩, rules := [{ kind := .duty, who := "independent accreditation organization", what := "acknowledge agreement to carry out activities in paragraphs (c)(14)(i) through (x)", quote := "A statement acknowledging that, as a" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "c/14/i", some 42⟩, rules := [{ kind := .duty, who := "independent accreditation organization", what := "prioritize surveys for suppliers needing accreditation by January 1, 2012", quote := "Prioritize surveys for those suppliers needing" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "c/14/ii", some 43⟩, rules := [{ kind := .duty, who := "independent accreditation organization", what := "notify CMS in writing of adverse action against supplier within 30 days", quote := "Notify CMS, in writing, of any" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "c/14/iii", some 44⟩, rules := [{ kind := .duty, who := "independent accreditation organization", what := "notify all accredited suppliers within 10 days of removal from list", quote := "Notify all accredited suppliers within 10" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "c/14/iv", some 45⟩, rules := [{ kind := .duty, who := "independent accreditation organization", what := "notify CMS in writing at least 30 days before significant changes", quote := "Notify CMS, in writing, at least" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "c/14/v", some 46⟩, rules := [{ kind := .duty, who := "independent accreditation organization", what := "permit surveyors to serve as witnesses if CMS takes adverse action", quote := "Permit its surveyors to serve as" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "c/14/vi", some 47⟩, rules := [{ kind := .duty, who := "independent accreditation organization", what := "notify CMS in writing within 2 business days of immediate jeopardy deficiency", quote := "Notify CMS, in writing (electronically or" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "c/14/vii", some 48⟩, rules := [{ kind := .duty, who := "independent accreditation organization", what := "provide annual summary data relating to past year's accreditations and trends", quote := "Provide, on an annual basis, summary" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "c/14/viii", some 49⟩, rules := [{ kind := .duty, who := "independent accreditation organization", what := "attest not performing surveys of Medicare suppliers with financial relationship", quote := "Attest that the organization will not" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "c/14/ix", some 50⟩, rules := [{ kind := .duty, who := "independent accreditation organization", what := "conform accreditation requirements to changes in Medicare requirements", quote := "Conform accreditation requirements to changes in" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "c/14/x", some 51⟩, rules := [{ kind := .duty, who := "independent accreditation organization", what := "work collaboratively with CMS to direct suppliers to remaining organizations", cond := ["CMS withdraws approved status"], quote := "work collaboratively with CMS to direct" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "d", some 52⟩, rules := [{ kind := .procedure, who := "CMS", what := "notify organization and afford opportunity to provide additional information", cond := ["additional information is necessary for determination"], quote := "the organization must be notified and" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "e", some 53⟩, rules := [{ kind := .power, who := "CMS", what := "visit organization offices to verify representations made in application", quote := "CMS may visit the organization's offices" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "f", some 54⟩, rules := [{ kind := .procedure, who := "accreditation organization", what := "receive formal notice from CMS approving or denying request", quote := "will receive a formal notice from" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "g", some 55⟩, rules := [{ kind := .duty, who := "CMS-approved accreditation organization", what := "carry out ongoing activities in paragraphs (g)(1) through (6)", quote := "must carry out the following activities" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "g/1", some 56⟩, rules := [{ kind := .duty, who := "CMS-approved accreditation organization", what := "provide CMS in written format items in paragraphs (g)(1)(i) through (v)", quote := "Provide CMS with all of the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "g/1/i", some 57⟩, rules := [{ kind := .duty, who := "CMS-approved accreditation organization", what := "provide copies of accreditation surveys and survey-related information", quote := "Copies of all accreditation surveys, together" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "g/1/ii", some 58⟩, rules := [{ kind := .duty, who := "CMS-approved accreditation organization", what := "provide notice of all accreditation decisions", quote := "Notice of all accreditation decisions." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "g/1/iii", some 59⟩, rules := [{ kind := .duty, who := "CMS-approved accreditation organization", what := "provide notice of all complaints related to suppliers", quote := "Notice of all complaints related to" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "g/1/iv", some 60⟩, rules := [{ kind := .duty, who := "CMS-approved accreditation organization", what := "provide information about accredited suppliers subject to remedial or adverse action", quote := "Information about all accredited suppliers against" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "g/1/v", some 61⟩, rules := [{ kind := .power, who := "CMS", what := "withdraw approval of accreditation organization", cond := ["organization implements changes before or without CMS approval"], quote := "CMS may withdraw its approval of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "g/2", some 62⟩, rules := [{ kind := .duty, who := "accreditation organization", what := "submit acknowledgment of receipt of CMS notification within 30 calendar days", quote := "must submit an acknowledgment of receipt" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "g/3", some 63⟩, rules := [{ kind := .duty, who := "accreditation organization", what := "permit surveyors to serve as witnesses if CMS takes adverse action", quote := "must permit its surveyors to serve" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "g/4", some 64⟩, rules := [{ kind := .duty, who := "accreditation organization", what := "provide CMS written notice of immediate jeopardy deficiency within 2 business days", quote := "must provide CMS with written notice" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "g/5", some 65⟩, rules := [{ kind := .duty, who := "accreditation organization", what := "provide written notice of withdrawal to all accredited suppliers within 10 days", quote := "must provide written notice of the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "g/6", some 66⟩, rules := [{ kind := .duty, who := "accreditation organization", what := "provide on annual basis summary data specified by CMS", quote := "must provide, on an annual basis," }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "h", some 67⟩, rules := [{ kind := .establishment, who := "CMS", what := "establishes criteria and procedures for oversight and withdrawal of approval", quote := "This paragraph establishes specific criteria and" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "h/1/i", some 69⟩, rules := [{ kind := .power, who := "CMS", what := "conduct validation audit of accredited supplier", quote := "CMS or its contractor may conduct" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "h/1/ii", some 70⟩, rules := [{ kind := .duty, who := "CMS", what := "conduct audits on representative sample or in response to allegations", quote := "audits must be conducted on a" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "h/1/ii/A", some 71⟩, rules := [{ kind := .effect, who := "audit", what := "is comprehensive and addresses all standards or focuses on specific standard", cond := ["conducted on representative sample basis"], quote := "the audit is comprehensive and addresses" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "h/1/ii/B", some 72⟩, rules := [{ kind := .duty, who := "CMS", what := "audit any standards determined related to allegations", cond := ["conducted in response to allegation"], quote := "CMS audits any standards that CMS" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "h/2/i", some 74⟩, rules := [{ kind := .duty, who := "CMS", what := "give organization written notice of intent to withdraw approval", cond := ["validation audit results indicate specified disparity or systemic problems"], refs := [⟨UsLaw.Cfr.T42.«s414.68», "h/3", some 79⟩], quote := "then CMS will give the organization" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "h/2/i/A", some 75⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "h/2/i/B", some 76⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "h/2/i/C", some 77⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "h/2/ii", some 78⟩, rules := [{ kind := .power, who := "CMS", what := "provide written notice of intent to withdraw approval", cond := ["review, observation, or daily experience suggests noncompliance"], quote := "CMS may also provide the organization" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "h/3", some 79⟩, rules := [{ kind := .power, who := "CMS", what := "withdraw approval of accreditation organization at any time", cond := ["conditions in paragraph (h)(3)(i) or (ii) are met"], quote := "CMS may withdraw its approval of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "h/3/i", some 80⟩, rules := [{ kind := .other, who := "CMS", what := "determine accreditation no longer adequately assures suppliers meet industry standards", quote := "Accreditation by the organization no longer" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "h/3/ii", some 81⟩, rules := [{ kind := .other, who := "CMS", what := "determine accreditation organization failed to meet application/reapplication obligations", quote := "failed to meet its obligations with" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "i", some 82⟩, rules := [{ kind := .right, who := "accreditation organization", what := "entitled to reconsideration of determination that requirements lack reasonable assurance", quote := "is entitled to a reconsideration." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "i/1/i", some 84⟩, rules := [{ kind := .procedure, who := "accreditation organization", what := "file request within 30 calendar days of receipt of adverse notice", quote := "request must be filed within 30" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "i/1/ii", some 85⟩, rules := [{ kind := .procedure, who := "accreditation organization", what := "specify findings or issues disagreed with and reasons for disagreement", quote := "must specify the findings or issues" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "i/1/iii", some 86⟩, rules := [{ kind := .permission, who := "requestor", what := "withdraw request for reconsideration before issuance of determination", quote := "requestor may withdraw its request for" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "i/2", some 87⟩, rules := [{ kind := .duty, who := "CMS", what := "provide informal hearing opportunity and written notice of hearing | in: response to request for reconsideration", quote := "CMS provides the accreditation organization with—" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "i/2/i", some 88⟩, rules := [{ kind := .duty, who := "CMS", what := "provide opportunity for informal hearing before appointed hearing officer", quote := "opportunity for an informal hearing to" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "i/2/ii", some 89⟩, rules := [{ kind := .duty, who := "CMS", what := "provide written notice of hearing at least 10 business days prior", quote := "Written notice of the time and" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "i/3/i", some 91⟩, rules := [{ kind := .other, who := "informal reconsideration hearing", what := "open to CMS and requesting organization representatives, advisors, and counsel", quote := "The informal reconsideration hearing is open" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "i/3/i/A", some 92⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "i/3/i/B", some 93⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "i/3/i/B/1", some 94⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "i/3/i/B/2", some 95⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "i/3/i/B/3", some 96⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "i/3/ii", some 97⟩, rules := [{ kind := .procedure, who := "hearing officer", what := "conduct hearing and receive testimony and documents", quote := "hearing is conducted by the hearing" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "i/3/iii", some 98⟩, rules := [{ kind := .power, who := "hearing officer", what := "accept testimony and evidence even if inadmissible under FRCP", quote := "Testimony and other evidence may be" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "i/3/iv", some 99⟩, rules := [{ kind := .prohibition, who := "hearing officer", what := "compel by subpoena production of witnesses, papers, or other evidence", quote := "does not have the authority to" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "i/3/v", some 100⟩, rules := [{ kind := .duty, who := "hearing officer", what := "present findings and recommendations within 45 calendar days of close", quote := "presents the findings and recommendations to" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "i/3/vi", some 101⟩, rules := [{ kind := .duty, who := "hearing officer", what := "include separate numbered findings of fact and legal conclusions in report", quote := "report of the hearing officer includes" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "i/3/vii", some 102⟩, rules := [{ kind := .effect, who := "hearing officer's decision", what := "is final", quote := "hearing officer's decision is final." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.68», "j", some 103⟩, rules := [{ kind := .duty, who := "accreditation organization", what := "comply with requirements at 42 CFR 488.5(f)", cond := ["wishing to undergo change of ownership"], refs := [⟨UsLaw.Cfr.T42.«s488.5», "f", some 55⟩], quote := "are subject to the requirements set" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 69, some 70, some 71, some 72, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82, some 84, some 85, some 86, some 87, some 88, some 89, some 91, some 92, some 93, some 94, some 95, some 96, some 97, some 98, some 99, some 100, some 101, some 102, some 103] }
+
+noncomputable def c_s414_701 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.701»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.701», "", none⟩, rules := [{ kind := .purpose, who := "CMS", what := "specify methodology for Part B drug payment allowance limit", quote := "This subpart implements section 1842(o)" }] }],
+    worded := [none] }
+
+noncomputable def c_s414_704 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.704»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.704», "", none⟩, rules := [{ kind := .definition, who := "Drug", what := "both drugs and biologicals", quote := "Drug refers to both drugs and biologicals" }] }],
+    worded := [none] }
+
+noncomputable def c_s414_707 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.707»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.707», "a/1", some 1⟩, rules := [{ kind := .effect, who := "drug payment", what := "based on lesser of actual charge or 85 percent AWP", exc := ["exceptions in paragraphs (a)(2) through (a)(8) apply"], when := "calendar year 2004", refs := [⟨UsLaw.Cfr.T42.«s414.707», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T42.«s414.707», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T42.«s414.707», "a/2", some 4⟩, ⟨UsLaw.Cfr.T42.«s414.707», "a/3", some 9⟩, ⟨UsLaw.Cfr.T42.«s414.707», "a/4", some 10⟩, ⟨UsLaw.Cfr.T42.«s414.707», "a/5", some 11⟩, ⟨UsLaw.Cfr.T42.«s414.707», "a/6", some 12⟩, ⟨UsLaw.Cfr.T42.«s414.707», "a/7", some 15⟩], quote := "Payment for a drug in calendar year" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.707», "a/1/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.707», "a/1/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.707», "a/2", some 4⟩, rules := [{ kind := .effect, who := "drug payment limits", what := "calculated using 95 percent of average wholesale price", refs := [⟨UsLaw.Cfr.T42.«s414.707», "a/2/i", some 5⟩, ⟨UsLaw.Cfr.T42.«s414.707», "a/2/ii", some 6⟩, ⟨UsLaw.Cfr.T42.«s414.707», "a/2/iii", some 7⟩, ⟨UsLaw.Cfr.T42.«s414.707», "a/2/iv", some 8⟩], quote := "payment limits for the following drugs are" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.707», "a/2/i", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.707», "a/2/ii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.707», "a/2/iii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.707», "a/2/iv", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.707», "a/3", some 9⟩, rules := [{ kind := .effect, who := "durable medical equipment infusion drug payment", what := "calculated using 95 percent of October 1, 2003 AWP", quote := "calculated using 95 percent of the average" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.707», "a/4", some 10⟩, rules := [{ kind := .effect, who := "specified table drugs payment", what := "calculated using specified table percentages of April 1, 2003 AWP", quote := "calculated based on the percentages of the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.707», "a/5", some 11⟩, rules := [{ kind := .effect, who := "imiglucerase and alglucerase payment", what := "calculated using 94 percent of April 1, 2003 AWP", quote := "calculated using 94 percent of the average" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.707», "a/6", some 12⟩, rules := [{ kind := .power, who := "Secretary", what := "calculate payment limit using deemed percentage of AWP", refs := [⟨UsLaw.Cfr.T42.«s414.707», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T42.«s414.707», "a/4", some 10⟩, ⟨UsLaw.Cfr.T42.«s414.707», "a/6/i", some 13⟩, ⟨UsLaw.Cfr.T42.«s414.707», "a/6/ii", some 14⟩], quote := "Secretary deems appropriate based on data" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.707», "a/6/i", some 13⟩, rules := [{ kind := .duty, who := "drug manufacturer", what := "submit data after October 15, 2003 and before January 1, 2004", refs := [⟨UsLaw.Cfr.T42.«s414.707», "a/6", some 12⟩], quote := "manufacturer must submit data after October 15" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.707», "a/6/ii", some 14⟩, rules := [{ kind := .effect, who := "Secretary percentage", what := "applies only for drugs furnished on or after April 1, 2004", refs := [⟨UsLaw.Cfr.T42.«s414.707», "a/6", some 12⟩], quote := "percentage only applies for drugs furnished on" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.707», "a/7", some 15⟩, rules := [{ kind := .effect, who := "blood and blood products payment", what := "determined in same manner as on October 1, 2003", exc := ["blood clotting factors"], refs := [⟨UsLaw.Cfr.T42.«s414.707», "a/2/i", some 5⟩], quote := "determined in the same manner as such" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.707», "b", some 16⟩, rules := [{ kind := .duty, who := "biller", what := "accept allowed charge as full payment on assignment-related basis", when := "services furnished on or after February 1, 2001", quote := "All billers must accept the program allowed" },
+        { kind := .prohibition, who := "biller", what := "bill or collect amount exceeding unmet Part B deductible/coinsurance", when := "services furnished on or after February 1, 2001", quote := "may not bill nor collect from the" },
+        { kind := .penalty, who := "supplier", what := "subject to statutory sanctions for mandatory assignment violations", quote := "Violations of this requirement may subject the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.707», "c", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.707», "c/1", some 18⟩, rules := [{ kind := .duty, who := "requester", what := "report beneficiary most recent hemoglobin or hematocrit level", cond := ["request is for cancer-treatment anti-anemia drugs"], when := "on or after January 1, 2008", refs := [⟨UsLaw.Cfr.T42.«s414.707», "c", some 17⟩], quote := "report the beneficiary's most recent hemoglobin" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.707», "c/2", some 19⟩, rules := [{ kind := .duty, who := "requester", what := "report beneficiary most recent hemoglobin or hematocrit level", cond := ["request is for erythropoiesis stimulating agents"], when := "on or after January 1, 2008", refs := [⟨UsLaw.Cfr.T42.«s414.707», "c", some 17⟩], quote := "report the beneficiary's most recent hemoglobin" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
+
+noncomputable def c_s414_80 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.80»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.80», "a", some 0⟩, rules := [{ kind := .definition, who := "Eligible primary care practitioner", what := "physician or non-physician practitioner meeting criteria in (a)(i) or (a)(ii)", quote := "Eligible primary care practitioner means one" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.80», "a/i", some 1⟩, rules := [{ kind := .definition, who := "eligible primary care physician", what := "physician enrolled with specified specialty designation and 60 percent primary care charges", quote := "A physician (as defined in section" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.80», "a/i/A", some 2⟩, rules := [{ kind := .other, who := "eligible physician", what := "enrolled in Medicare with primary specialty designation 08, 11, 37, or 38", quote := "Enrolled in Medicare with a primary" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.80», "a/i/B", some 3⟩, rules := [{ kind := .other, who := "eligible physician", what := "has at least 60 percent allowed charges for primary care services", quote := "At least 60 percent of the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.80», "a/ii", some 4⟩, rules := [{ kind := .definition, who := "eligible primary care non-physician practitioner", what := "nurse practitioner, clinical nurse specialist, or PA meeting specialty and charge criteria", quote := "A nurse practitioner, clinical nurse specialist," }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.80», "a/ii/A", some 5⟩, rules := [{ kind := .other, who := "eligible practitioner", what := "enrolled in Medicare with primary specialty designation 50, 89, or 97", quote := "Enrolled in Medicare with a primary" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.80», "a/ii/B", some 6⟩, rules := [{ kind := .other, who := "eligible practitioner", what := "has at least 60 percent allowed charges for primary care services", quote := "At least 60 percent of the practitioner's" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.80», "i", some 7⟩, rules := [{ kind := .definition, who := "Primary care services", what := "evaluation and management services specified in paragraphs (i) through (v)", quote := "" },
+        { kind := .effect, who := "payment amount", what := "10 percent incentive payment added for primary care services", cond := ["furnished January 1, 2011 through December 31, 2015"], amt := "10 percent", quote := "an amount equal to 10 percent" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s414_800 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.800»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.800», "", none⟩, rules := [{ kind := .purpose, who := "CMS", what := "specify requirements for submitting manufacturer's average sales price data", quote := "specifying the requirements for submission of a" }] }],
+    worded := [none] }
+
+noncomputable def c_s414_802 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.802»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.802», "", none⟩, rules := [{ kind := .definition, who := "Biological", what := "product licensed under section 351 of Public Health Service Act", quote := "Biological means a product licensed under section" },
+        { kind := .definition, who := "Bona fide service fees", what := "fair-market-value itemized fees not passed on to clients", quote := "fees paid by a manufacturer to an" },
+        { kind := .definition, who := "Bundled arrangement", what := "arrangement where concessions are conditioned on purchasing other drugs/products", quote := "arrangement regardless of physical packaging under which" },
+        { kind := .definition, who := "Drug", what := "drug or biological, including items payable under Part B", quote := "Drug means a drug or a biological" },
+        { kind := .definition, who := "Manufacturer", what := "entity engaged in production, preparation, or distribution of prescription drugs", refs := [⟨UsLaw.Cfr.T42.«s414.802», "1", some 0⟩, ⟨UsLaw.Cfr.T42.«s414.802», "2", some 1⟩], quote := "Manufacturer means any entity that is engaged" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.802», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.802», "2", some 1⟩, rules := [{ kind := .definition, who := "Unit", what := "product represented by 11-digit NDC, excluding CAP drug units", refs := [⟨UsLaw.Cfr.T42.«s414.902», "", none⟩], quote := "Unit means the product represented by the" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s414_804 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.804»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.804», "a/1", some 1⟩, rules := [{ kind := .duty, who := "manufacturer", what := "calculate quarterly average sales price per 11-digit NDC", refs := [⟨UsLaw.Cfr.T42.«s414.804», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s414.804», "a/3", some 12⟩, ⟨UsLaw.Cfr.T42.«s414.804», "a/4", some 19⟩], quote := "manufacturer's average sales price for a quarter" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.804», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "deduct price concessions in calculating manufacturer average sales price", refs := [⟨UsLaw.Cfr.T42.«s414.804», "a/2/i/A", some 4⟩, ⟨UsLaw.Cfr.T42.«s414.804», "a/2/i/B", some 5⟩, ⟨UsLaw.Cfr.T42.«s414.804», "a/2/i/C", some 6⟩, ⟨UsLaw.Cfr.T42.«s414.804», "a/2/i/D", some 7⟩, ⟨UsLaw.Cfr.T42.«s414.804», "a/2/i/E", some 8⟩], quote := "manufacturer must deduct price concessions" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.804», "a/2/i/A", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.804», "a/2/i/B", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.804», "a/2/i/C", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.804», "a/2/i/D", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.804», "a/2/i/E", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.804», "a/2/ii", some 9⟩, rules := [{ kind := .exemption, who := "bona fide services fees", what := "are not considered price concessions", refs := [⟨UsLaw.Cfr.T42.«s414.804», "a/2/i", some 3⟩], quote := "bona fide services fees are not considered" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.804», "a/2/iii", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "allocate bundled discounts proportionately to dollar value of all units", refs := [⟨UsLaw.Cfr.T42.«s414.802», "", none⟩], quote := "allocated proportionately to the dollar value of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.804», "a/2/iv", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "proportionately allocate aggregate multi-drug bundled discounts across all bundle products", quote := "proportionally allocated across all the drugs or" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.804», "a/3", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "estimate lagged price concessions according to prescribed formula", refs := [⟨UsLaw.Cfr.T42.«s414.804», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s414.804», "a/3/i/A", some 14⟩, ⟨UsLaw.Cfr.T42.«s414.804», "a/3/i/B", some 15⟩, ⟨UsLaw.Cfr.T42.«s414.804», "a/3/ii", some 16⟩, ⟨UsLaw.Cfr.T42.«s414.804», "a/3/iii", some 17⟩], quote := "manufacturer must estimate this amount in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.804», "a/3/i/A", some 14⟩, rules := [{ kind := .effect, who := "price concessions percentage", what := "sum of recent 12-month concessions divided by 12-month eligible sales", cond := ["NDC has at least 12 months of sales"], quote := "manufacturer calculates a percentage equal to the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.804», "a/3/i/B", some 15⟩, rules := [{ kind := .effect, who := "price concessions percentage", what := "calculation performed for total number of months of sales", cond := ["NDC has less than 12 months of sales"], refs := [⟨UsLaw.Cfr.T42.«s414.804», "a/3/i/A", some 14⟩], quote := "performed for the time period equaling the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.804», "a/3/ii", some 16⟩, rules := [{ kind := .duty, who := "manufacturer", what := "multiply percentage by quarter sales and subtract from quarter sales", refs := [⟨UsLaw.Cfr.T42.«s414.804», "a/3/i/A", some 14⟩, ⟨UsLaw.Cfr.T42.«s414.804», "a/3/i/B", some 15⟩], quote := "manufacturer multiplies the applicable percentage described" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.804», "a/3/iii", some 17⟩, rules := [{ kind := .duty, who := "manufacturer", what := "divide subtracted result by quarter units sold to calculate ASP", refs := [⟨UsLaw.Cfr.T42.«s414.804», "a/3/ii", some 16⟩], quote := "manufacturer uses the result of the calculation" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.804», "a/3/iv", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.804», "a/4/i", some 20⟩, rules := [{ kind := .duty, who := "manufacturer", what := "exclude statutory best-price exempt sales and nominal sales from ASP", quote := "manufacturer must exclude sales that are exempt" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.804», "a/4/ii", some 21⟩, rules := [{ kind := .duty, who := "manufacturer", what := "identify nominal sales using same-quarter average manufacturer price", quote := "manufacturer calculates the average manufacturer price as" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.804», "a/5", some 22⟩, rules := [{ kind := .duty, who := "manufacturer", what := "calculate ASP quarterly and submit within 30 days of close", refs := [⟨UsLaw.Cfr.T42.«s414.804», "a/5/i", some 23⟩, ⟨UsLaw.Cfr.T42.«s414.804», "a/5/ii", some 24⟩, ⟨UsLaw.Cfr.T42.«s414.804», "a/5/iii", some 25⟩], quote := "calculated by the manufacturer every calendar quarter" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.804», "a/5/i", some 23⟩, rules := [{ kind := .duty, who := "manufacturer", what := "calculate ASP every calendar quarter", quote := "average sales price, which must be calculated" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.804», "a/5/ii", some 24⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit reasonable ASP calculation assumptions and FMV methodology documentation", when := "effective January 1, 2026", quote := "reasonable assumptions for calculations of the manufacturer's" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.804», "a/5/iii", some 25⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit recipient certification letter for bona fide service fees", when := "effective January 1, 2026", quote := "certification letter from the recipient of a" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.804», "a/6", some 26⟩, rules := [{ kind := .duty, who := "manufacturer", what := "calculate ASP based on container product amount on label", quote := "calculated based on the amount of product" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.804», "a/7", some 27⟩, rules := [{ kind := .duty, who := "manufacturer", what := "certify each report by CEO, CFO, or authorized delegate", refs := [⟨UsLaw.Cfr.T42.«s414.804», "a/7/i", some 28⟩, ⟨UsLaw.Cfr.T42.«s414.804», "a/7/ii", some 29⟩, ⟨UsLaw.Cfr.T42.«s414.804», "a/7/iii", some 30⟩], quote := "Each report must be certified by one" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.804», "a/7/i", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.804», "a/7/ii", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.804», "a/7/iii", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.804», "b", some 31⟩, rules := [] }],
+    worded := [some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 17, some 18, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31] }
+
+noncomputable def c_s414_806 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.806»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.806», "a", some 0⟩, rules := [{ kind := .other, who := "CMS", what := "section 1847A(d)(4)(A) specifies penalties for ASP misrepresentation", refs := [⟨UsLaw.Cfr.T42.«s414.802», "", none⟩], quote := "Section 1847A(d)(4)(A) of the Act specifies" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.806», "b", some 1⟩, rules := [{ kind := .other, who := "CMS", what := "section 1927(b)(3)(C) or 1847A(d)(4)(B)-(C) specifies untimely/false reporting penalties", quote := "specifies the penalties associated with a manufacturer's" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s414_84 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.84»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.84», "a", some 0⟩, rules := [{ kind := .definition, who := "Attendance payment", what := "payment made to an MDPP supplier when beneficiary attends core/maintenance session", quote := "Attendance payment means a payment" },
+        { kind := .definition, who := "Performance goal", what := "weight loss goal MDPP beneficiary must achieve during services period", quote := "Performance goal means a weight loss" },
+        { kind := .definition, who := "Performance payment", what := "payment made to MDPP supplier when beneficiary achieves performance goal", quote := "Performance payment means a payment" },
+        { kind := .effect, who := "CMS", what := "allow up to 22 sessions in 12-month timeframe", amt := "22 sessions", quote := "CMS will allow up to 22" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.84», "b", some 1⟩, rules := [{ kind := .duty, who := "MDPP supplier", what := "accept Medicare allowed charge as payment in full", refs := [⟨UsLaw.Cfr.T42.«s424.55», "", none⟩], quote := "MDPP suppliers must accept the Medicare" },
+        { kind := .prohibition, who := "MDPP supplier", what := "not bill or collect any amount from beneficiary", quote := "may not bill or collect from" },
+        { kind := .effect, who := "CMS", what := "make performance payment only if conditions met", refs := [⟨UsLaw.Cfr.T42.«s424.55», "", none⟩], quote := "CMS will make a performance payment" },
+        { kind := .duty, who := "MDPP supplier", what := "report NPI of coach furnishing session on claim", quote := "MDPP supplier must report the NPI" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.84», "b/1", some 2⟩, rules := [{ kind := .effect, who := "CMS", what := "make performance payment for 5-percent weight loss", quote := "CMS makes a performance payment to" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.84», "b/1/i", some 3⟩, rules := [{ kind := .effect, who := "CMS", what := "performance payment amount for CY 2024 is $145", when := "January 1, 2024 through December 31, 2024", amt := "$145", quote := "through December 31, 2024 the amount is $145" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.84», "b/1/ii", some 4⟩, rules := [{ kind := .effect, who := "CMS", what := "performance payment amount adjusted under paragraph (d)", when := "calendar year subsequent to CY 2018", refs := [⟨UsLaw.Cfr.T42.«s414.84», "d", some 17⟩], quote := "adjusted as specified in paragraph (d)" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.84», "b/1/iii", some 5⟩, rules := [{ kind := .effect, who := "CMS", what := "performance payment amount for maintained weight loss is $8", cond := ["beneficiary maintains required minimum weight loss"], amt := "$8", quote := "minimum weight loss during a core maintenance session" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.84», "b/2", some 6⟩, rules := [{ kind := .effect, who := "CMS", what := "make performance payment for 9-percent weight loss", quote := "CMS makes a performance payment to" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.84», "b/2/i", some 7⟩, rules := [{ kind := .effect, who := "CMS", what := "performance payment amount for CY 2024 is $25", when := "January 1, 2024 through December 31, 2024", amt := "$25", quote := "through December 31, 2024. $25" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.84», "b/2/ii", some 8⟩, rules := [{ kind := .effect, who := "CMS", what := "performance payment amount adjusted under paragraph (d)", when := "calendar year subsequent to CY 2018", refs := [⟨UsLaw.Cfr.T42.«s414.84», "d", some 17⟩], quote := "adjusted as specified in paragraph (d)" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.84», "c", some 9⟩, rules := [{ kind := .effect, who := "CMS", what := "make payment if beneficiary attends core/maintenance session", refs := [⟨UsLaw.Cfr.T42.«s424.55», "", none⟩], quote := "CMS makes a payment to an" },
+        { kind := .duty, who := "MDPP supplier", what := "accept Medicare allowed charge as payment in full", refs := [⟨UsLaw.Cfr.T42.«s424.55», "", none⟩], quote := "MDPP suppliers must accept the Medicare" },
+        { kind := .prohibition, who := "MDPP supplier", what := "not bill or collect any amount from beneficiary", quote := "may not bill or collect from" },
+        { kind := .effect, who := "CMS", what := "make attendance payment only if requirements met", refs := [⟨UsLaw.Cfr.T42.«s424.55», "", none⟩], quote := "CMS will make an attendance payment" },
+        { kind := .duty, who := "MDPP supplier", what := "report NPI of coach furnishing session on claim", quote := "MDPP supplier must report the NPI" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.84», "c/1", some 10⟩, rules := [{ kind := .effect, who := "CMS", what := "attendance payment applies to first core session furnished by supplier", quote := "The first core session attended, which" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.84», "c/2", some 11⟩, rules := [{ kind := .effect, who := "CMS", what := "distance learning HCPCS G-code applies for distance learning services", refs := [⟨UsLaw.Cfr.T42.«s410.79», "b", some 1⟩], quote := "distance learning HCPCS G-code applies" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.84», "c/3", some 12⟩, rules := [{ kind := .effect, who := "CMS", what := "Online HCPCS G-code applies for Online services", refs := [⟨UsLaw.Cfr.T42.«s410.79», "b", some 1⟩], quote := "Online HCPCS G-code applies for" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.84», "c/4", some 13⟩, rules := [{ kind := .effect, who := "Medicare", what := "pay for up to 22 sessions in 12-month period", amt := "22 sessions", quote := "Medicare pays for up to 22" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.84», "c/4/i", some 14⟩, rules := [{ kind := .effect, who := "Medicare", what := "attendance payment amount for CY 2024 is $25", when := "January 1, 2024 through December 31, 2024", amt := "$25", quote := "through December 31, 2024. $25" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.84», "c/4/ii", some 15⟩, rules := [{ kind := .effect, who := "Medicare", what := "attendance payment amount for CY 2026 is $18", when := "January 1, 2026 through December 31, 2026", amt := "$18", quote := "through December 31, 2026, $18" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.84», "c/5", some 16⟩, rules := [{ kind := .duty, who := "MDPP supplier", what := "append CPT Modifier 76 to claim for make-up session", quote := "Modifier 76 (repeat services by same physician)" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.84», "d", some 17⟩, rules := [{ kind := .effect, who := "CMS", what := "adjust performance and attendance payments annually by CPI-U", quote := "adjusted each calendar year by the" },
+        { kind := .duty, who := "CMS", what := "publish annual MDPP services payment update by transmittal", quote := "payment update will be published by" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s414_90 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.90»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.90», "a", some 0⟩, rules := [{ kind := .purpose, who := "eligible professional", what := "section implements specified provisions of the Act", quote := "This section implements the following provisions" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.90», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "eligible professional", what := "implements payment based on fee schedule under 1848(a)", refs := [⟨UsLaw.Usc.T42.«s1395w–4», "a", some 0⟩], quote := "1848(a)—Payment Based on Fee Schedule." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.90», "a/2", some 2⟩, rules := [{ kind := .purpose, who := "eligible professional", what := "implements quality reporting system under 1848(k)", refs := [⟨UsLaw.Usc.T42.«s1395w–4», "k", some 547⟩], quote := "1848(k)—Quality Reporting System." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.90», "a/3", some 3⟩, rules := [{ kind := .purpose, who := "eligible professional", what := "implements incentive payments under 1848(m)", refs := [⟨UsLaw.Usc.T42.«s1395w–4», "m", some 593⟩], quote := "1848(m)—Incentive Payments for Quality Reporting." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.90», "b", some 4⟩, rules := [{ kind := .definition, who := "Administrative claims", what := "reporting mechanism using claims to report PQRS data", quote := "Administrative claims means a reporting mechanism" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.90», "b/i", some 5⟩, rules := [{ kind := .definition, who := "Eligible professional", what := "physician under eligible professional definition", quote := "(i) A physician." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.90», "b/ii", some 6⟩, rules := [{ kind := .definition, who := "Eligible professional", what := "practitioner described in section 1842(b)(18)(C) of Act", refs := [⟨UsLaw.Usc.T42.«s1395u», "b/18/C", some 170⟩], quote := "practitioner described in section 1842(b)(18)(C)" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.90», "b/iii", some 7⟩, rules := [{ kind := .definition, who := "Eligible professional", what := "physical, occupational therapist or speech-language pathologist", quote := "A physical or occupational therapist or" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.90», "b/iv", some 8⟩, rules := [{ kind := .definition, who := "Eligible professional", what := "qualified audiologist defined in 1861(ll)(3)(B) of Act", quote := "A qualified audiologist (as defined in" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.90», "i", some 9⟩, rules := [{ kind := .duty, who := "Maintenance of Certification Program", what := "require physician maintain valid unrestricted US license", quote := "program requires the physician to maintain" },
+        { kind := .duty, who := "Maintenance of Certification Program", what := "require physician participate in educational programs", quote := "requires a physician to participate in" },
+        { kind := .effect, who := "Secretary", what := "determine allowed charges from claims processed within 2 months", quote := "total estimated allowed charges for covered" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.90», "i/i", some 10⟩, rules := [{ kind := .definition, who := "Maintenance of Certification Program Practice Assessment", what := "assessment including initial practice assessment of evidence-based medicine", quote := "Includes an initial assessment of an" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.90», "i/ii", some 11⟩, rules := [{ kind := .definition, who := "Maintenance of Certification Program Practice Assessment", what := "assessment including survey of patient experience with care", quote := "Includes a survey of patient experience" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.90», "i/iii", some 12⟩, rules := [{ kind := .definition, who := "Maintenance of Certification Program Practice Assessment", what := "requires quality improvement intervention addressing initial assessment weakness", quote := "Requires a physician to implement a" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.90», "i/iv", some 13⟩, rules := [{ kind := .duty, who := "qualified clinical data registry", what := "possess benchmarking capacity measuring comparative quality of care", quote := "Possess benchmarking capacity that measures the" },
+        { kind := .duty, who := "Secretary", what := "treat eligible professional as satisfactorily submitting data", cond := ["satisfactorily participating in QCDR"], refs := [⟨UsLaw.Cfr.T42.«s414.90», "i/B", some 27⟩, ⟨UsLaw.Cfr.T42.«s414.90», "i/c", some 14⟩], quote := "Secretary must treat an individual eligible" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.90», "i/c", some 14⟩, rules := [{ kind := .permission, who := "eligible professional", what := "receive incentive for covered services furnished during period", when := "2007 to 2014", quote := "an eligible professional (or in the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.90», "i/c/1", some 15⟩, rules := [{ kind := .effect, who := "eligible professional", what := "incentive conditioned on applicable established PQRS quality measures", quote := "There are any quality measures that" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.90», "i/c/2", some 16⟩, rules := [{ kind := .duty, who := "Secretary", what := "pay applicable quality percent of estimated allowed charges", refs := [⟨UsLaw.Usc.T42.«s1395i–2», "", none⟩, ⟨UsLaw.Usc.T42.«s1395w–4», "", none⟩], quote := "there also must be paid to" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.90», "i/c/3", some 17⟩, rules := [{ kind := .effect, who := "Secretary", what := "applicable quality percent set by program year schedule", quote := "The applicable quality percent is as" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.90», "i/d", some 23⟩, rules := [{ kind := .duty, who := "Secretary", what := "increase applicable percent by 0.5 percentage points", when := "through 2014", amt := "0.5 percentage points", refs := [⟨UsLaw.Cfr.T42.«s414.90», "i/d/1", some 24⟩, ⟨UsLaw.Cfr.T42.«s414.90», "i/c/3", some 17⟩], quote := "must be increased by 0.5" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.90», "i/d/1", some 24⟩, rules := [{ kind := .right, who := "eligible professional", what := "qualify for additional incentive payment under paragraph (d)", refs := [⟨UsLaw.Cfr.T42.«s414.90», "i/d", some 23⟩], quote := "In order to qualify for the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.90», "i/A", some 26⟩, rules := [{ kind := .right, who := "eligible professional", what := "qualify via Maintenance of Certification meeting registry criteria", quote := "criteria for a registry (as specified" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.90», "i/B", some 27⟩, rules := [{ kind := .right, who := "eligible professional", what := "qualify via alternate Maintenance of Certification form and manner", quote := "alternative form and manner determined appropriate" },
+        { kind := .duty, who := "Maintenance of Certification Program", what := "submit required information on eligible professional's behalf to Secretary", quote := "Maintenance of Certification Program must submit" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.90», "i/2/ii/A", some 37⟩, rules := [{ kind := .prohibition, who := "eligible professional", what := "use 6-month reporting period for EHR-based individual measures", when := "2011", quote := "6-month reporting period is not available" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.90», "i/2/ii/B", some 38⟩, rules := [{ kind := .effect, who := "eligible professional", what := "6-month reporting period available only for registry-based measures groups", when := "2012 and subsequent program years", quote := "only available for registry-based reporting of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.90», "i/2/v", some 46⟩, rules := [{ kind := .procedure, who := "eligible professional", what := "report PQRS quality measures to qualify for 2014 incentive", when := "2014", quote := "report information on PQRS quality measures" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.90», "i/3/i/A", some 49⟩, rules := [{ kind := .procedure, who := "eligible professional", what := "report at least 9 measures covering 3 domains via claims", when := "2014", quote := "Report at least 9 measures covering" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.90», "i/3/i/B", some 50⟩, rules := [{ kind := .procedure, who := "eligible professional", what := "report 9 measures covering 3 domains via direct EHR", when := "2014", quote := "report 9 measures covering at least" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.90», "i/3/iv", some 55⟩, rules := [{ kind := .procedure, who := "group practice", what := "report PQRS quality measures using specified group reporting mechanisms", when := "2013 and subsequent years", quote := "group practice must report information on" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.90», "i/4/vi", some 62⟩, rules := [{ kind := .procedure, who := "group practice", what := "report quality measures according to specified group practice criteria", when := "2014", quote := "report information on PQRS quality measures" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.90», "j/2/i/A", some 83⟩, rules := [{ kind := .prohibition, who := "eligible professional", what := "attach G-code when resubmitting Part B claim for reprocessing", quote := "eligible professional may not attach a" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.90», "j/2/i/B", some 84⟩, rules := [{ kind := .procedure, who := "eligible professional", what := "report PQRS measures via claims for 2016 payment adjustment", when := "2016", quote := "report information on PQRS quality measures" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.90», "j/3/i/A/1/i", some 95⟩, rules := [{ kind := .procedure, who := "eligible professional", what := "report designated measures for at least 50 percent of patients", scope := "/us/cfr/t42/s414.90/ii/d/5/B/3/i/A", quote := "Report at least 9 measures covering at least 3" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.90», "j/3/i/A/1/ii", some 96⟩, rules := [{ kind := .procedure, who := "eligible professional", what := "report designated measures for at least 50 percent of patients", scope := "/us/cfr/t42/s414.90/ii/d/5/B/3/i/A", quote := "Report at least 3 measures covering at least 1" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.90», "j/3/i/A/2", some 97⟩, rules := [{ kind := .effect, who := "Secretary", what := "exclude measures with a 0 percent performance rate", quote := "Measures with a 0 percent performance" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.90», "j/6", some 133⟩, rules := [{ kind := .procedure, who := "group practice", what := "report PQRS quality measures for 2016 payment adjustment", when := "2016", quote := "report information on PQRS quality measures" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.90», "j/6/ii/A/1", some 139⟩, rules := [{ kind := .procedure, who := "group practice", what := "report 9 measures covering 3 NQS domains via registry", when := "2016", quote := "Report at least 9 measures, covering" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.90», "j/6/ii/A/2", some 140⟩, rules := [{ kind := .procedure, who := "group practice", what := "report 3 measures covering 1 NQS domain via registry", when := "2016", quote := "Report at least 3 measures, covering" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.90», "j/7", some 144⟩, rules := [{ kind := .procedure, who := "group practice", what := "report PQRS quality measures for 2017 payment adjustment", when := "2017", quote := "report information on PQRS quality measures" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.90», "j/7/viii", some 154⟩, rules := [{ kind := .procedure, who := "eligible professional", what := "report PQRS quality measures for 2018 payment adjustment", when := "2018", quote := "report information on PQRS quality measures" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.90», "j/8/i/A/1/i", some 159⟩, rules := [{ kind := .procedure, who := "eligible professional", what := "report designated measures for at least 50 percent of patients", scope := "/us/cfr/t42/s414.90/ii/d/8/i/A", quote := "Report at least 6 measures and report each measure" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.90», "j/8/i/A/1/ii", some 160⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.90», "j/8/i/A/2", some 161⟩, rules := [{ kind := .other, who := "Secretary", what := "reserved subdivision", quote := "[Reserved]" },
+        { kind := .procedure, who := "group practice", what := "report PQRS quality measures for 2018 payment adjustment", when := "2018", quote := "report information on PQRS quality measures" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.90», "k/3/i/A", some 190⟩, rules := [{ kind := .procedure, who := "eligible professional", what := "report 9 QCDR measures covering 3 domains for 2016", when := "2016", quote := "Report at least 9 measures available" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.90», "k/3/i/B", some 191⟩, rules := [{ kind := .procedure, who := "eligible professional", what := "report 3 QCDR measures covering 1 domain for 2016", when := "2016", quote := "Report at least 3 measures available" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.90», "m", some 205⟩, rules := [{ kind := .right, who := "eligible professional", what := "seek informal review of unsatisfactory PQRS submission determination", quote := "Eligible professionals or group practices may" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.90», "m/1", some 206⟩, rules := [{ kind := .procedure, who := "eligible professional", what := "submit written informal review request to CMS within deadline", quote := "eligible professional or group practice must" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.90», "m/2", some 207⟩, rules := [{ kind := .duty, who := "CMS", what := "provide written response within 90 days of request receipt", quote := "CMS will provide a written response" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.90», "m/3", some 210⟩, rules := [{ kind := .power, who := "CMS", what := "allow resubmission of third-party vendor data correcting errors", quote := "CMS may allow for the resubmission" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 23, some 24, some 26, some 27, some 37, some 38, some 46, some 49, some 50, some 55, some 62, some 83, some 84, some 95, some 96, some 97, some 133, some 139, some 140, some 144, some 154, some 159, some 160, some 161, some 190, some 191, some 205, some 206, some 207, some 210] }
+
+noncomputable def c_s414_900 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.900»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.900», "a", some 0⟩, rules := [{ kind := .purpose, who := "CMS", what := "implement payment methodologies for Medicare Part B covered drugs", quote := "This subpart implements sections 1842(o), 1847A" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.900», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.900», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.900», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.900», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.900», "b/3/i", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.900», "b/3/ii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.900», "b/3/iii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.900», "b/3/iv", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.900», "b/3/v", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.900», "b/3/vi", some 10⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s414_902 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.902»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.902», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.902», "1", some 0⟩, rules := [{ kind := .definition, who := "applicable five-year period", what := "five-year period beginning October 1, 2022", cond := ["payment made under 1847A(b)(8) as of September 30, 2022"], quote := "the 5-year period beginning on October 1, 2022" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.902», "2", some 1⟩, rules := [{ kind := .definition, who := "applicable five-year period", what := "five-year period beginning first day of calendar quarter", cond := ["payment first made during October 1, 2022-December 31, 2027"], quote := "5-year period beginning on the first day" },
+        { kind := .definition, who := "approved CAP vendor", what := "entity awarded contract by CMS to participate in CAP", quote := "entity that has been awarded a contract by CMS" },
+        { kind := .definition, who := "bid", what := "offer to furnish CAP drug for particular price and time", quote := "offer to furnish a CAP drug within a category" },
+        { kind := .definition, who := "biological", what := "product licensed under section 351 of Public Health Service Act", quote := "product licensed under section 351" },
+        { kind := .definition, who := "biosimilar biological product", what := "biological product approved under abbreviated application per PHSA section 351", refs := [⟨UsLaw.Usc.T42.«s262», "", none⟩], quote := "biological product approved under an abbreviated application" },
+        { kind := .definition, who := "CAP drug", what := "physician-administered drug or biological supplied by approved vendor under CAP", quote := "physician-administered drug or biological furnished on or after" },
+        { kind := .definition, who := "competitive acquisition area", what := "geographic area established by Secretary for implementing CAP", quote := "geographic area established by the Secretary" },
+        { kind := .definition, who := "competitive acquisition program (CAP)", what := "program defined under section 1847B of the Act", quote := "program as defined under section 1847B" },
+        { kind := .definition, who := "designated carrier", what := "entity assigned by CMS to process and pay CAP drug claims", quote := "entity assigned by CMS to process and pay" },
+        { kind := .definition, who := "drug", what := "both drugs and biologicals", quote := "both drugs and biologicals" },
+        { kind := .definition, who := "emergency delivery", what := "delivery of CAP drug within one business day", exc := ["in the Pacific Territories"], scope := "United States and its territories", quote := "delivery of a CAP drug within one business day" },
+        { kind := .definition, who := "emergency delivery", what := "delivery of CAP drug within 5 business days", scope := "Pacific Territories", quote := "delivery of a CAP drug within 5 business days" },
+        { kind := .duty, who := "approved CAP vendor", what := "reduce delivery timeframe if product stability requires it", quote := "this timeframe shall be reduced if product stability" },
+        { kind := .definition, who := "emergency situation", what := "unforeseen occurrence determined by CAP physician requiring prompt action", refs := [⟨UsLaw.Cfr.T42.«s414.906», "e", some 37⟩], quote := "unforeseen occurrence or situation determined by the participating" },
+        { kind := .definition, who := "local carrier", what := "entity assigned by CMS to process and pay administration claims", quote := "entity assigned by CMS to process and pay claims" },
+        { kind := .definition, who := "low volume dose", what := "FDA-labeled dose where removed container volume does not exceed 0.4 mL", amt := "<= 0.4 mL", quote := "FDA-labeled dose of a drug for which" },
+        { kind := .definition, who := "manufacturer's average sales price", what := "price calculated and reported under part 414 subpart J", quote := "price calculated and reported by a manufacturer" },
+        { kind := .definition, who := "multiple source drug", what := "drug described by section 1847A(c)(6)(C) of the Act", quote := "drug described by section 1847A(c)(6)(C) of the Act" },
+        { kind := .definition, who := "new refund quarter", what := "calendar quarter in § 414.940(a) report sent in first following year", refs := [⟨UsLaw.Cfr.T42.«s414.940», "a", some 0⟩], quote := "calendar quarter that is included in a report" },
+        { kind := .definition, who := "Pacific Territories", what := "American Samoa, Guam, or the Northern Mariana Islands", quote := "American Samoa, Guam, or the Northern Mariana Islands" },
+        { kind := .definition, who := "participating CAP physician", what := "physician electing to participate in the CAP", quote := "physician electing to participate in the CAP" },
+        { kind := .duty, who := "participating CAP physician", what := "complete and sign participating CAP physician election agreement", quote := "participating CAP physician must complete and sign" },
+        { kind := .duty, who := "non-participating Medicare physician electing CAP", what := "agree to accept assignment for CAP drug administration claims", quote := "must agree to accept assignment for CAP drug" },
+        { kind := .definition, who := "participating CAP physician election agreement", what := "agreement signed to notify CMS of election and agree to terms", quote := "agreement that the physician signs to notify CMS" },
+        { kind := .definition, who := "prescription order", what := "written order submitted by participating CAP physician to vendor", quote := "written order submitted by the participating CAP physician" },
+        { kind := .definition, who := "qualifying biosimilar biological product", what := "biosimilar biological product with ASP less than reference biological ASP", quote := "biosimilar biological product (as described in section 1847A(b)(1)(C)" },
+        { kind := .definition, who := "reference biological product", what := "biological product licensed under PHSA 351 referred to in biosimilar application", refs := [⟨UsLaw.Usc.T42.«s262», "", none⟩], quote := "biological product licensed under such section 351" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.902», "2/i", some 2⟩, rules := [{ kind := .definition, who := "refundable single-dose container or single-use package drug", what := "paid single source or biosimilar product furnished from single-dose/use container", quote := "Furnished from a single-dose container or single-use" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.902», "2/ii", some 3⟩, rules := [{ kind := .definition, who := "refundable single-dose container or single-use package drug", what := "paid single source or biosimilar product furnished from unlabeled ampule", quote := "Furnished from an ampule for which product labeling" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.902», "2/iii", some 4⟩, rules := [{ kind := .definition, who := "refundable single-dose container or single-use package drug", what := "paid single source or biosimilar product furnished from <= 2 mL container", amt := "<= 2 mL", quote := "Furnished from a container with a total labeled" },
+        { kind := .exemption, who := "therapeutic/diagnostic radiopharmaceutical or imaging agent", what := "refundable single-dose container or single-use package drug definition does not apply", quote := "A drug that is a therapeutic radiopharmaceutical" },
+        { kind := .exemption, who := "drug requiring filtration and discarding unused portion", what := "refundable single-dose container or single-use package drug definition does not apply", quote := "requires filtration during the drug preparation process" },
+        { kind := .exemption, who := "drug approved on or after November 15, 2021", what := "refundable single-dose container or single-use package drug definition does not apply", when := "until last day of sixth full marketed quarter", quote := "until the last day of the sixth full" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.902», "2/iv", some 9⟩, rules := [{ kind := .exemption, who := "drug approved on or after November 15, 2021 with NCD", what := "refundable single-dose container or single-use package drug definition does not apply", when := "until last day of sixth full paid quarter", quote := "until the last day of the sixth full quarter" },
+        { kind := .definition, who := "routine delivery", what := "delivery of drug within 2 business days", exc := ["in the Pacific Territories"], scope := "United States and its territories", quote := "delivery of a drug within 2 business days" },
+        { kind := .definition, who := "routine delivery", what := "delivery of CAP drug within 7 business days", scope := "Pacific Territories", quote := "delivery of a CAP drug within 7 business days" },
+        { kind := .duty, who := "approved CAP vendor", what := "reduce routine delivery timeframe if product stability requires it", quote := "this timeframe will be reduced if product stability" },
+        { kind := .definition, who := "single source drug", what := "drug described by section 1847A(c)(6)(D) of the Act", quote := "drug described by section 1847A(c)(6)(D) of the Act" },
+        { kind := .definition, who := "timely delivery", what := "delivery of CAP drug within defined routine and emergency timeframes", quote := "delivery of a CAP drug within the defined" },
+        { kind := .definition, who := "unit", what := "term defined as in part 414 subpart J", quote := "Unit is defined as in part 414" },
+        { kind := .definition, who := "updated refund quarter", what := "calendar quarter in § 414.940(a) report sent in second following year", refs := [⟨UsLaw.Cfr.T42.«s414.940», "a", some 0⟩], quote := "calendar quarter that is included in a report described" },
+        { kind := .definition, who := "wholesale acquisition cost (WAC)", what := "price described by section 1847A(c)(6)(B) of the Act", quote := "price described by section 1847A(c)(6)(B) of the Act" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 9] }
+
+noncomputable def c_s414_904 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.904»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.904», "a", some 0⟩, rules := [{ kind := .effect, who := "CMS", what := "Payment is based on lesser of actual charge or ASP amount", when := "On or after January 1, 2005", refs := [⟨UsLaw.Cfr.T42.«s414.904», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s414.904», "a/2", some 2⟩], quote := "Payment for a drug furnished on" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.904», "a/1", some 1⟩, rules := [{ kind := .effect, who := "CMS", what := "Actual charge on the claim for program benefits applies", quote := "The actual charge on the claim" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.904», "a/2", some 2⟩, rules := [{ kind := .effect, who := "CMS", what := "106 percent of ASP applies, subject to limitations and exceptions", refs := [⟨UsLaw.Cfr.T42.«s414.904», "b/2/ii/B", some 15⟩, ⟨UsLaw.Cfr.T42.«s414.904», "d/3/ii/C", some 37⟩], quote := "106 percent of the average sales" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.904», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.904», "a/3/i", some 4⟩, rules := [{ kind := .procedure, who := "CMS", what := "Calculate ASP payment limit based on FDA-approved label container amount", quote := "CMS calculates an average sales price" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.904», "a/3/ii", some 5⟩, rules := [{ kind := .effect, who := "CMS", what := "Additional product in container is not incorporated into ASP payment limit", quote := "Additional product contained in the vial" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.904», "a/3/iii", some 6⟩, rules := [{ kind := .prohibition, who := "CMS", what := "Must not make payment for product exceeding FDA-approved label amount", quote := "No payment is made for amounts" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.904», "b", some 7⟩, rules := [{ kind := .effect, who := "CMS", what := "ASP for multiple source drug code is volume-weighted average", refs := [⟨UsLaw.Cfr.T42.«s414.904», "b/2/i/A", some 11⟩, ⟨UsLaw.Cfr.T42.«s414.904», "b/2/i/B", some 12⟩], quote := "The average sales price for all" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.904», "b/2/i/A", some 11⟩, rules := [{ kind := .procedure, who := "CMS", what := "Sum products of manufacturer's ASP and total units sold", when := "Before April 1, 2008", quote := "Computing the sum of the products" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.904», "b/2/i/B", some 12⟩, rules := [{ kind := .procedure, who := "CMS", what := "Divide sum by total units sold for all NDCs", when := "Before April 1, 2008", quote := "Dividing that sum by the sum" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.904», "b/2/ii", some 13⟩, rules := [{ kind := .procedure, who := "CMS", what := "ASP determined by computing sum and dividing by units", when := "On or after April 1, 2008", refs := [⟨UsLaw.Cfr.T42.«s414.904», "b/2/ii/A", some 14⟩, ⟨UsLaw.Cfr.T42.«s414.904», "b/2/ii/B", some 15⟩], quote := "average sales price is determined by" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.904», "b/2/ii/A", some 14⟩, rules := [{ kind := .procedure, who := "Secretary", what := "Sum products of manufacturer's ASP and total units sold", when := "On or after April 1, 2008", quote := "Computing the sum of the products" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.904», "b/2/ii/B", some 15⟩, rules := [{ kind := .effect, who := "CMS", what := "Define billing unit, calculate ASPs, and set ESRD and ASP limitations", refs := [⟨UsLaw.Cfr.T42.«s414.904», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s414.904», "d/3/i", some 33⟩, ⟨UsLaw.Cfr.T42.«s414.904», "d/3/ii", some 34⟩], quote := "Dividing the sum determined under clause" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.904», "d/3/i", some 33⟩, rules := [{ kind := .procedure, who := "CMS", what := "Apply substituted payment amount at next ASP calculation period for 1 quarter", quote := "payment amount substitution will be applied" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.904», "d/3/ii", some 34⟩, rules := [{ kind := .effect, who := "CMS", what := "Pay 103 percent of AMP when substitution criteria are met", refs := [⟨UsLaw.Cfr.T42.«s414.904», "d/3/ii/C", some 37⟩], quote := "Payment at 103 percent of the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.904», "d/3/ii/C", some 37⟩, rules := [{ kind := .effect, who := "CMS", what := "Set thresholds, shortage exclusions, exceptions, DME, blood, and initial period rules", refs := [⟨UsLaw.Cfr.T42.«s414.904», "e/4/i", some 55⟩, ⟨UsLaw.Cfr.T42.«s414.904», "e/4/ii", some 58⟩], quote := "Beginning in 2013, the drug" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.904», "e/4/i", some 55⟩, rules := [{ kind := .effect, who := "CMS", what := "Set initial period payment amounts based on WAC or 2003 methodology", refs := [⟨UsLaw.Cfr.T42.«s414.904», "e/4/ii", some 58⟩], quote := "In general. Except as provided in" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.904», "e/4/ii", some 58⟩, rules := [{ kind := .effect, who := "CMS", what := "Limit biosimilar payment during initial period to lesser of specified amounts", refs := [⟨UsLaw.Cfr.T42.«s414.904», "e/4/i", some 55⟩], quote := "Limitation on payment amount for biosimilar" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.904», "i/1", some 73⟩, rules := [{ kind := .effect, who := "CMS", what := "Determine multiple source drug payment limit where negative or zero ASP", refs := [⟨UsLaw.Cfr.T42.«s414.904», "i/1/iii", some 76⟩], quote := "For a multiple source drug (as" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.904», "i/1/iii", some 76⟩, rules := [{ kind := .effect, who := "CMS", what := "Calculate payment limits where ASP data missing or zero", refs := [⟨UsLaw.Cfr.T42.«s414.904», "i/3/ii/B/1", some 87⟩, ⟨UsLaw.Cfr.T42.«s414.904», "i/3/ii/B/2", some 88⟩], quote := "In circumstances in which manufacturer's ASP" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.904», "i/3/ii/B/1", some 87⟩, rules := [{ kind := .effect, who := "CMS", what := "Add 6 percent of reference product amount for non-qualifying biosimilar", cond := ["biosimilar is not a qualifying biosimilar"], quote := "6 percent of the amount determined" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.904», "i/3/ii/B/2", some 88⟩, rules := [{ kind := .effect, who := "CMS", what := "Add 8 percent of reference product amount for qualifying biosimilar", cond := ["biosimilar is a qualifying biosimilar"], quote := "8 percent of the amount determined" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 11, some 12, some 13, some 14, some 15, some 33, some 34, some 37, some 55, some 58, some 73, some 76, some 87, some 88] }
+
+noncomputable def c_s414_906 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.906»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.906», "a", some 0⟩, rules := [{ kind := .permission, who := "CMS", what := "pay for a CAP drug through the CAP", when := "beginning in 2006", refs := [⟨UsLaw.Cfr.T42.«s414.904», "", none⟩, ⟨UsLaw.Cfr.T42.«s414.906», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s414.906», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s414.906», "a/3", some 3⟩, ⟨UsLaw.Cfr.T42.«s414.906», "a/4", some 4⟩, ⟨UsLaw.Cfr.T42.«s414.906», "a/5", some 5⟩], quote := "payment for a CAP drug may" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.906», "a/1", some 1⟩, rules := [{ kind := .effect, who := "CAP drug", what := "supplied under CAP by approved vendor", quote := "supplied under the CAP by an" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.906», "a/2", some 2⟩, rules := [{ kind := .duty, who := "approved CAP vendor", what := "submit claim for prescribed drug supplied", quote := "claim for the prescribed drug is" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.906», "a/3", some 3⟩, rules := [{ kind := .duty, who := "approved CAP vendor", what := "collect deductible and coinsurance after administration", quote := "collects applicable deductible and coinsurance with" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.906», "a/4", some 4⟩, rules := [{ kind := .duty, who := "approved CAP vendor", what := "deliver unopened CAP drugs with statutory compliance language", quote := "delivers CAP drugs directly to the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.906», "a/5", some 5⟩, rules := [{ kind := .duty, who := "approved CAP vendor", what := "bill Medicare only for administered amount", quote := "bills Medicare only for the amount" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.906», "b", some 6⟩, rules := [{ kind := .permission, who := "CMS", what := "exclude specific CAP drugs from CAP", refs := [⟨UsLaw.Cfr.T42.«s414.906», "b/1", some 7⟩, ⟨UsLaw.Cfr.T42.«s414.906», "b/2", some 8⟩], quote := "may be excluded from the CAP" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.906», "b/1", some 7⟩, rules := [{ kind := .effect, who := "exclusion condition", what := "application of bidding not likely to save significantly", quote := "Is not likely to result in" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.906», "b/2", some 8⟩, rules := [{ kind := .effect, who := "exclusion condition", what := "application of bidding likely to impact access adversely", quote := "Is likely to have an adverse" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.906», "c", some 9⟩, rules := [{ kind := .effect, who := "payment for CAP drugs", what := "based on bids submitted from bidding process", exc := ["as specified in paragraph (c)(2)"], refs := [⟨UsLaw.Cfr.T42.«s414.906», "c/2", some 14⟩, ⟨UsLaw.Cfr.T42.«s414.910», "", none⟩], quote := "payment for CAP drugs is based" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.906», "c/1/i", some 11⟩, rules := [{ kind := .effect, who := "single payment amount", what := "determined on bids and updated to payment year", quote := "A single payment amount for each" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.906», "c/1/ii", some 12⟩, rules := [{ kind := .effect, who := "single payment amount", what := "updated quarterly on reasonable net acquisition costs", quote := "single payment amount is then updated" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.906», "c/1/iii", some 13⟩, rules := [{ kind := .effect, who := "other drug payment amount", what := "updated quarterly based on net acquisition costs", refs := [⟨UsLaw.Cfr.T42.«s414.910», "", none⟩], quote := "payment amount for each other drug" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.906», "c/2/i", some 15⟩, rules := [{ kind := .effect, who := "first update", what := "effective first day of claims processing", quote := "first update is effective on the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.906», "c/2/ii", some 16⟩, rules := [{ kind := .duty, who := "approved CAP vendor", what := "report RNAC data within 30 days of quarter close", quote := "must report to CMS or its" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.906», "c/2/iii", some 17⟩, rules := [{ kind := .duty, who := "CMS", what := "use only RNAC data from active approved CAP vendors", quote := "only RNAC data from approved CAP" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.906», "c/2/iv", some 18⟩, rules := [{ kind := .duty, who := "CMS", what := "exclude RNAC data if vendor will not be contracted", quote := "CMS excludes such RNAC data submitted" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.906», "c/2/v", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.906», "c/2/v/A", some 20⟩, rules := [{ kind := .effect, who := "payment amount weights", what := "calculated based on contract bidding weights", quote := "Contract bidding weights." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.906», "c/2/v/B", some 21⟩, rules := [{ kind := .effect, who := "payment amount weights", what := "calculated based on CAP claims data", quote := "CAP claims data." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.906», "c/2/vi", some 22⟩, rules := [{ kind := .duty, who := "CMS", what := "determine payment limit using most recent statutory limits", quote := "payment limit must be determined using" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.906», "c/2/vii", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.906», "c/2/vii/A", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.906», "c/2/vii/A/1", some 25⟩, rules := [{ kind := .procedure, who := "CMS", what := "calculate percent change in net acquisition costs", quote := "Calculating the percent change in reasonable" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.906», "c/2/vii/A/2", some 26⟩, rules := [{ kind := .procedure, who := "CMS", what := "calculate median of adjusted CAP payment amounts", quote := "Calculating the median of all participating" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.906», "c/2/vii/A/3", some 27⟩, rules := [{ kind := .procedure, who := "CMS", what := "limit payment as described in paragraph (c)(1)", refs := [⟨UsLaw.Cfr.T42.«s414.906», "c/1", some 10⟩], quote := "Limiting the payment as described in" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.906», "c/2/vii/B", some 28⟩, rules := [{ kind := .effect, who := "update percentage", what := "median percent change subject to paragraph (c)(1) limit", refs := [⟨UsLaw.Cfr.T42.«s414.906», "c/1", some 10⟩], quote := "median percent change, subject to the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.906», "c/2/vii/C", some 29⟩, rules := [{ kind := .duty, who := "CMS", what := "apply single update percentage to composite bid group", quote := "single update percentage must be applied" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.906», "c/2/viii", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.906», "c/2/viii/A", some 31⟩, rules := [{ kind := .procedure, who := "CMS", what := "update drug payment amount by calculating median percent change", quote := "most recent previous payment amount for" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.906», "c/2/viii/B", some 32⟩, rules := [{ kind := .duty, who := "CMS", what := "apply median percent change to each drug", refs := [⟨UsLaw.Cfr.T42.«s414.906», "c/1", some 10⟩], quote := "median percent change calculated for each" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.906», "c/3", some 33⟩, rules := [{ kind := .permission, who := "CMS", what := "use alternative payment amount to establish CAP payment", cond := ["c/3/i", "c/3/ii"], quote := "alternative payment amount established under section" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.906», "c/3/i", some 34⟩, rules := [{ kind := .effect, who := "CAP drug condition", what := "properly assigned to a CAP category", quote := "properly assigned to a category established" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.906», "c/3/ii", some 35⟩, rules := [{ kind := .effect, who := "CAP drug condition", what := "HCPCS code must be established", quote := "drug for which a HCPCS code" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.906», "d", some 36⟩, rules := [{ kind := .establishment, who := "CMS", what := "process for adjustments for unadministered billed drugs", quote := "There is an established process for" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.906», "e", some 37⟩, rules := [{ kind := .permission, who := "participating CAP physician", what := "acquire CAP drugs to resupply private inventory", cond := ["e/1", "e/2", "e/3", "e/4"], quote := "may acquire drugs under the CAP" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.906», "e/1", some 38⟩, rules := [{ kind := .effect, who := "resupply condition", what := "drugs were required immediately", quote := "drugs were required immediately." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.906», "e/2", some 39⟩, rules := [{ kind := .effect, who := "resupply condition", what := "physician could not have anticipated need", quote := "could not have anticipated the need" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.906», "e/3", some 40⟩, rules := [{ kind := .effect, who := "resupply condition", what := "vendor could not deliver in timely manner", refs := [⟨UsLaw.Cfr.T42.«s414.902», "", none⟩], quote := "approved CAP vendor could not have" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.906», "e/4", some 41⟩, rules := [{ kind := .effect, who := "resupply condition", what := "physician administered drugs in emergency situation", refs := [⟨UsLaw.Cfr.T42.«s414.902», "", none⟩], quote := "physician administered the drugs in an" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.906», "f", some 42⟩, rules := [{ kind := .permission, who := "approved CAP vendor", what := "agree to furnish substitute NDC within HCPCS code", cond := ["f/i", "f/ii"], quote := "approved CAP vendor may agree to" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.906», "f/1/i", some 44⟩, rules := [{ kind := .effect, who := "substitution condition", what := "vendor accepts established payment amount", quote := "willing to accept the payment amount" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.906», "f/1/ii", some 45⟩, rules := [{ kind := .effect, who := "substitution condition", what := "vendor obtains physician prior approval", refs := [⟨UsLaw.Cfr.T42.«s414.906», "f/2/i", some 47⟩, ⟨UsLaw.Cfr.T42.«s414.906», "f/2/ii", some 48⟩, ⟨UsLaw.Cfr.T42.«s414.906», "f/2/iii/A", some 50⟩, ⟨UsLaw.Cfr.T42.«s414.906», "f/2/iii/B", some 51⟩, ⟨UsLaw.Cfr.T42.«s414.906», "f/3/iii/C", some 60⟩, ⟨UsLaw.Cfr.T42.«s414.906», "f/4/i", some 63⟩, ⟨UsLaw.Cfr.T42.«s414.906», "f/4/ii", some 64⟩], quote := "Obtains the participating CAP physician's prior" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.906», "f/2/i", some 47⟩, rules := [{ kind := .effect, who := "substitution criterion", what := "proposed substitution of NDC for 2 weeks or longer", quote := "Proposed substitution of an NDC for" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.906», "f/2/ii", some 48⟩, rules := [{ kind := .effect, who := "substitution criterion", what := "proposed addition of NDCs within CAP category", quote := "Proposed addition of one or more" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.906», "f/2/iii/A", some 50⟩, rules := [{ kind := .effect, who := "addition criterion", what := "proposed addition of newly issued HCPCS codes", quote := "One or more newly issued HCPCS" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.906», "f/2/iii/B", some 51⟩, rules := [{ kind := .effect, who := "addition criterion", what := "proposed addition of specified orphan drug J codes", quote := "One of the following single indication" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.906», "f/3/i", some 55⟩, rules := [{ kind := .duty, who := "approved CAP vendor", what := "specify NDC and HCPCS code to add or substitute", quote := "Specify the NDC(s) and the respective" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.906», "f/3/ii", some 56⟩, rules := [{ kind := .duty, who := "approved CAP vendor", what := "address rationale for substitution or addition", quote := "Address the rationale for the substitution" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.906», "f/3/iii", some 57⟩, rules := [{ kind := .duty, who := "approved CAP vendor", what := "address impact on safety and drug waste", quote := "Address the impact of the substitution" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.906», "f/3/iii/C", some 60⟩, rules := [{ kind := .duty, who := "approved CAP vendor", what := "address potential for cost savings", quote := "potential for cost savings. (iv) In" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.906», "f/4/i", some 63⟩, rules := [{ kind := .effect, who := "approved request", what := "effective beginning of next calendar quarter", exc := ["specified in paragraph (f)(4)(ii)"], refs := [⟨UsLaw.Cfr.T42.«s414.906», "f/4/ii", some 64⟩], quote := "approved request is effective at the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.906», "f/4/ii", some 64⟩, rules := [{ kind := .effect, who := "emergency substitution", what := "effective immediately upon CMS approval and physician notice", quote := "substitutions for request based on a" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 44, some 45, some 47, some 48, some 50, some 51, some 55, some 56, some 57, some 60, some 63, some 64] }
+
+noncomputable def c_s414_908 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.908»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.908», "a", some 0⟩, rules := [{ kind := .duty, who := "CMS", what := "provide vendor selection process annually to CAP physicians", refs := [⟨UsLaw.Cfr.T42.«s414.908», "a/i", some 1⟩, ⟨UsLaw.Cfr.T42.«s414.908», "a/ii", some 2⟩, ⟨UsLaw.Cfr.T42.«s414.908», "a/iii", some 3⟩, ⟨UsLaw.Cfr.T42.«s414.908», "a/iv", some 4⟩, ⟨UsLaw.Cfr.T42.«s414.908», "a/v", some 5⟩], quote := "CMS provides the participating CAP physician" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.908», "a/i", some 1⟩, rules := [{ kind := .effect, who := "exception condition", what := "selected approved CAP vendor ceases participation", quote := "selected approved CAP vendor ceases participation" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.908», "a/ii", some 2⟩, rules := [{ kind := .effect, who := "exception condition", what := "physician leaves a participating group practice", quote := "physician leaves a group practice participating" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.908», "a/iii", some 3⟩, rules := [{ kind := .effect, who := "exception condition", what := "participating CAP physician relocates to another area", quote := "participating CAP physician relocates to another" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.908», "a/iv", some 4⟩, rules := [{ kind := .right, who := "participating CAP physician", what := "withdraw from CAP category immediately upon notice", cond := ["conditions of § 414.914(i) have been met"], refs := [⟨UsLaw.Cfr.T42.«s414.914», "i", some 52⟩], quote := "withdraw from the CAP category for" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.908», "a/v", some 5⟩, rules := [{ kind := .effect, who := "exception condition", what := "other exigent circumstances defined by CMS exist", refs := [⟨UsLaw.Cfr.T42.«s414.908», "a/v/A", some 6⟩, ⟨UsLaw.Cfr.T42.«s414.908», "a/v/B", some 7⟩], quote := "Other exigent circumstances defined by CMS" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.908», "a/v/A", some 6⟩, rules := [{ kind := .procedure, who := "participating CAP physician", what := "submit written termination request within 60 days", refs := [⟨UsLaw.Cfr.T42.«s414.917», "", none⟩], quote := "participating CAP physician submits a written" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.908», "a/v/B", some 7⟩, rules := [{ kind := .procedure, who := "participating CAP physician", what := "submit written termination request after 60 days", refs := [⟨UsLaw.Cfr.T42.«s414.917», "", none⟩], quote := "participating CAP physician submits a written request to" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.908», "i", some 8⟩, rules := [{ kind := .duty, who := "participating CAP physician", what := "elect approved CAP vendor for category and area", quote := "Elects to use an approved CAP" },
+        { kind := .duty, who := "participating CAP physician", what := "complete and sign CAP election agreement", refs := [⟨UsLaw.Cfr.T42.«s414.908», "v/A", some 10⟩, ⟨UsLaw.Cfr.T42.«s414.908», "v/B", some 11⟩, ⟨UsLaw.Cfr.T42.«s414.908», "v/C", some 12⟩, ⟨UsLaw.Cfr.T42.«s414.908», "v/D", some 13⟩, ⟨UsLaw.Cfr.T42.«s414.908», "v/E", some 14⟩, ⟨UsLaw.Cfr.T42.«s414.908», "v/F", some 15⟩, ⟨UsLaw.Cfr.T42.«s414.908», "v/G", some 16⟩, ⟨UsLaw.Cfr.T42.«s414.908», "v/H", some 17⟩, ⟨UsLaw.Cfr.T42.«s414.908», "v/I", some 18⟩, ⟨UsLaw.Cfr.T42.«s414.908», "v/J", some 19⟩, ⟨UsLaw.Cfr.T42.«s414.908», "v/K", some 20⟩, ⟨UsLaw.Cfr.T42.«s414.908», "v/L", some 21⟩, ⟨UsLaw.Cfr.T42.«s414.908», "v/M", some 22⟩], quote := "Completes and signs the CAP election" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.908», "v/A", some 10⟩, rules := [{ kind := .duty, who := "participating CAP physician", what := "provide date of order to approved vendor", quote := "Date of order." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.908», "v/B", some 11⟩, rules := [{ kind := .duty, who := "participating CAP physician", what := "provide beneficiary name, address, and phone number", quote := "Beneficiary name, address, and phone" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.908», "v/C", some 12⟩, rules := [{ kind := .duty, who := "participating CAP physician", what := "provide physician identifying information", quote := "Physician identifying information: Name, practice location/shipping" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.908», "v/D", some 13⟩, rules := [{ kind := .duty, who := "participating CAP physician", what := "provide drug name", quote := "Drug name." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.908», "v/E", some 14⟩, rules := [{ kind := .duty, who := "participating CAP physician", what := "provide strength", quote := "Strength." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.908», "v/F", some 15⟩, rules := [{ kind := .duty, who := "participating CAP physician", what := "provide quantity ordered", quote := "Quantity ordered." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.908», "v/G", some 16⟩, rules := [{ kind := .duty, who := "participating CAP physician", what := "provide dose", quote := "Dose." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.908», "v/H", some 17⟩, rules := [{ kind := .duty, who := "participating CAP physician", what := "provide frequency and instructions", quote := "Frequency/instructions." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.908», "v/I", some 18⟩, rules := [{ kind := .duty, who := "participating CAP physician", what := "provide anticipated date of administration", quote := "Anticipated date of administration." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.908», "v/J", some 19⟩, rules := [{ kind := .duty, who := "participating CAP physician", what := "provide beneficiary Medicare HIC number", quote := "Beneficiary Medicare information/Health insurance (HIC)" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.908», "v/K", some 20⟩, rules := [{ kind := .duty, who := "participating CAP physician", what := "provide supplementary insurance information if applicable", quote := "Supplementary insurance information (if applicable)." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.908», "v/L", some 21⟩, rules := [{ kind := .duty, who := "participating CAP physician", what := "provide Medicaid information if applicable", quote := "Medicaid information (if applicable)." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.908», "v/M", some 22⟩, rules := [{ kind := .duty, who := "participating CAP physician", what := "provide additional required patient information", refs := [⟨UsLaw.Cfr.T42.«s414.908», "x/i", some 24⟩, ⟨UsLaw.Cfr.T42.«s414.908», "x/ii", some 27⟩, ⟨UsLaw.Cfr.T42.«s414.908», "x/iii", some 28⟩, ⟨UsLaw.Cfr.T42.«s414.908», "x/iv", some 29⟩, ⟨UsLaw.Cfr.T42.«s414.908», "x/v", some 30⟩, ⟨UsLaw.Cfr.T42.«s414.908», "x/vi", some 31⟩, ⟨UsLaw.Cfr.T42.«s414.908», "x/vii", some 32⟩, ⟨UsLaw.Cfr.T42.«s414.908», "x/viii", some 33⟩, ⟨UsLaw.Cfr.T42.«s414.908», "x/ix", some 34⟩, ⟨UsLaw.Cfr.T42.«s414.908», "x/x", some 35⟩, ⟨UsLaw.Cfr.T42.«s414.908», "x/xi", some 36⟩], quote := "Additional patient information: date of birth," }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.908», "x/i", some 24⟩, rules := [{ kind := .effect, who := "selection criteria", what := "lowest five composite bids under statutory limit", quote := "Submission of the bid prices using" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.908», "x/ii", some 27⟩, rules := [{ kind := .effect, who := "selection criteria", what := "ability to ensure product integrity", quote := "Ability to ensure product integrity." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.908», "x/iii", some 28⟩, rules := [{ kind := .effect, who := "selection criteria", what := "customer service and grievance process", quote := "Customer service/Grievance process." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.908», "x/iv", some 29⟩, rules := [{ kind := .effect, who := "selection criteria", what := "at least 3 years injectable drug experience", quote := "At least 3 years experience in" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.908», "x/v", some 30⟩, rules := [{ kind := .effect, who := "selection criteria", what := "financial performance and solvency", quote := "Financial performance and solvency." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.908», "x/vi", some 31⟩, rules := [{ kind := .effect, who := "selection criteria", what := "record of integrity and internal integrity measures", quote := "Record of integrity and the implementation" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.908», "x/vii", some 32⟩, rules := [{ kind := .effect, who := "selection criteria", what := "internal financial controls", quote := "Internal financial controls." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.908», "x/viii", some 33⟩, rules := [{ kind := .effect, who := "selection criteria", what := "acquisition of CAP drugs directly from manufacturer", quote := "Acquisition of all CAP drugs directly" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.908», "x/ix", some 34⟩, rules := [{ kind := .effect, who := "selection criteria", what := "maintenance of appropriate licensure in supply States", quote := "Maintenance of appropriate licensure to supply" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.908», "x/x", some 35⟩, rules := [{ kind := .effect, who := "selection criteria", what := "cost-sharing assistance under § 414.914(g)", refs := [⟨UsLaw.Cfr.T42.«s414.914», "g", some 33⟩], quote := "Cost-sharing assistance as described in §" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.908», "x/xi", some 36⟩, rules := [{ kind := .effect, who := "selection criteria", what := "other factors determined by CMS", quote := "Other factors as determined by CMS." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.908», "x/c", some 37⟩, rules := [{ kind := .power, who := "CMS", what := "refuse or terminate vendor contract", refs := [⟨UsLaw.Cfr.T42.«s414.908», "x/c/1", some 38⟩, ⟨UsLaw.Cfr.T42.«s414.908», "x/c/2", some 39⟩, ⟨UsLaw.Cfr.T42.«s414.908», "x/c/3", some 40⟩, ⟨UsLaw.Cfr.T42.«s414.914», "a", some 0⟩], quote := "CMS may refuse to award a" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.908», "x/c/1", some 38⟩, rules := [{ kind := .effect, who := "refusal basis", what := "suspension or revocation of drug distribution license", quote := "Suspension or revocation by the Federal" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.908», "x/c/2", some 39⟩, rules := [{ kind := .effect, who := "refusal basis", what := "exclusion under section 1128 of the Act", quote := "Exclusion of the entity under section" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.908», "x/c/3", some 40⟩, rules := [{ kind := .effect, who := "refusal basis", what := "past violations regarding drug marketing or distribution", quote := "Past violations or misconduct related to" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.908», "x/d", some 41⟩, rules := [{ kind := .duty, who := "CMS", what := "conduct competition for multiple source drugs", quote := "there must be a competition among" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 24, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41] }
+
+noncomputable def c_s414_910 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.910»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.910», "a", some 0⟩, rules := [{ kind := .permission, who := "entities", what := "bid to furnish CAP drugs in acquisition areas", quote := "Entities may bid to furnish CAP" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.910», "b", some 1⟩, rules := [{ kind := .duty, who := "bidder", what := "submit uniform bid for specific acquisition area", quote := "bid for any CAP drug for" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.910», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.910», "c/1", some 3⟩, rules := [{ kind := .duty, who := "bidder", what := "include delivery costs in bid price", quote := "All costs related to the delivery" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.910», "c/2", some 4⟩, rules := [{ kind := .duty, who := "bidder", what := "include dispensing costs and exclude administration costs", quote := "costs of dispensing (including shipping) of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s414_912 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.912»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.912», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.912», "a/1", some 1⟩, rules := [{ kind := .duty, who := "approved CAP vendor and applicant", what := "comply with FAR subpart 9.5 conflict standards", quote := "conflict of interest standards and requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.912», "a/2", some 2⟩, rules := [{ kind := .duty, who := "approved CAP vendor and applicant", what := "comply with standards in individual contract", quote := "requirements and standards contained in each" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.912», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.912», "b/1", some 4⟩, rules := [{ kind := .duty, who := "approved CAP vendor", what := "require personnel compliance with code of conduct", quote := "State the need for management, employees," }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.912», "b/2", some 5⟩, rules := [{ kind := .duty, who := "approved CAP vendor", what := "state expectations for detecting and resolving conflicts", quote := "State the approved CAP vendor's expectations" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s414_914 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.914»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.914», "a", some 0⟩, rules := [{ kind := .effect, who := "CMS and approved CAP vendor", what := "contract term is 3 years", exc := ["terminated or suspended earlier"], refs := [⟨UsLaw.Cfr.T42.«s414.914», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s414.914», "a/2", some 2⟩, ⟨UsLaw.Cfr.T42.«s414.917», "", none⟩], quote := "contract between CMS and the approved CAP" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.914», "a/1", some 1⟩, rules := [{ kind := .power, who := "CMS", what := "terminate contract for default if vendor violates contract", quote := "By CMS for default if the approved" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.914», "a/2", some 2⟩, rules := [{ kind := .power, who := "CMS or approved CAP vendor", what := "terminate contract without violation by notifying by June 30", when := "effective December 31 of that year", quote := "by either CMS or the approved CAP" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.914», "b", some 3⟩, rules := [{ kind := .duty, who := "CMS and approved CAP vendor", what := "provide code of conduct including conflict of interest standards", refs := [⟨UsLaw.Cfr.T42.«s414.912», "", none⟩], quote := "contract will provide for a code of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.914», "c", some 4⟩, rules := [{ kind := .duty, who := "approved CAP vendor", what := "implement compliance plan containing policies and procedures controlling abuse", refs := [⟨UsLaw.Cfr.T42.«s414.914», "c/1", some 5⟩, ⟨UsLaw.Cfr.T42.«s414.914», "c/2", some 6⟩, ⟨UsLaw.Cfr.T42.«s414.914», "c/3", some 7⟩, ⟨UsLaw.Cfr.T42.«s414.914», "c/4", some 8⟩, ⟨UsLaw.Cfr.T42.«s414.914», "c/5", some 9⟩, ⟨UsLaw.Cfr.T42.«s414.914», "c/6", some 10⟩, ⟨UsLaw.Cfr.T42.«s414.914», "c/7", some 13⟩], quote := "approved CAP vendor will have and implement" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.914», "c/1", some 5⟩, rules := [{ kind := .duty, who := "approved CAP vendor", what := "maintain written policies and conduct standards articulating legal compliance", quote := "Written policies, procedures, and standards of conduct" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.914», "c/2", some 6⟩, rules := [{ kind := .duty, who := "approved CAP vendor", what := "designate compliance officer and committee accountable to senior management", quote := "designation of a compliance officer and compliance" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.914», "c/3", some 7⟩, rules := [{ kind := .duty, who := "approved CAP vendor", what := "train compliance officer, employees, contractors, agents, and directors", quote := "Effective training and education of the compliance" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.914», "c/4", some 8⟩, rules := [{ kind := .duty, who := "approved CAP vendor", what := "enforce standards through well publicized disciplinary guidelines", quote := "Enforcement of standards through well publicized disciplinary" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.914», "c/5", some 9⟩, rules := [{ kind := .duty, who := "approved CAP vendor", what := "maintain procedures for internal monitoring and auditing", quote := "Procedures for effective internal monitoring and auditing." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.914», "c/6", some 10⟩, rules := [{ kind := .duty, who := "approved CAP vendor", what := "maintain procedures for responses to offenses and corrective initiatives", refs := [⟨UsLaw.Cfr.T42.«s414.914», "c/6/i", some 11⟩, ⟨UsLaw.Cfr.T42.«s414.914», "c/6/ii", some 12⟩], quote := "Procedures for ensuring prompt responses to detected" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.914», "c/6/i", some 11⟩, rules := [{ kind := .duty, who := "approved CAP vendor", what := "conduct timely inquiry if misconduct evidence is discovered", cond := ["discovers evidence of misconduct related to payment"], quote := "conduct a timely and reasonable inquiry into" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.914», "c/6/ii", some 12⟩, rules := [{ kind := .duty, who := "approved CAP vendor", what := "conduct appropriate corrective actions for potential violations", refs := [⟨UsLaw.Cfr.T42.«s414.914», "c/6/i", some 11⟩], quote := "conduct appropriate corrective actions including, but not" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.914», "c/7", some 13⟩, rules := [{ kind := .duty, who := "approved CAP vendor", what := "maintain procedures to voluntarily self-report fraud to government agency", quote := "Procedures to voluntarily self-report potential fraud or" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.914», "d", some 14⟩, rules := [{ kind := .duty, who := "CMS and approved CAP vendor", what := "provide for disclosure of reasonable net acquisition costs quarterly", quote := "contract must provide for disclosure of the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.914», "e", some 15⟩, rules := [{ kind := .duty, who := "CMS and approved CAP vendor", what := "provide for appropriate adjustments described in § 414.906(c)(1)", refs := [⟨UsLaw.Cfr.T42.«s414.906», "c/1", some 10⟩], quote := "contract must provide for appropriate adjustments as" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.914», "f", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.914», "f/1", some 17⟩, rules := [{ kind := .duty, who := "approved CAP vendor", what := "have arrangements to acquire and deliver CAP drugs", quote := "Have sufficient arrangements to acquire and deliver" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.914», "f/2", some 18⟩, rules := [{ kind := .duty, who := "approved CAP vendor", what := "have shipment arrangements for at least 5 weekdays weekly", refs := [⟨UsLaw.Cfr.T42.«s414.902», "", none⟩], quote := "Have arrangements in effect for shipment at" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.914», "f/3", some 19⟩, rules := [{ kind := .duty, who := "approved CAP vendor", what := "have procedures to resolve complaints and inquiries regarding shipment", quote := "Have procedures in place to address and" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.914», "f/4", some 20⟩, rules := [{ kind := .duty, who := "approved CAP vendor", what := "have grievance and appeals process for dispute resolution", quote := "Have a grievance and appeals process for" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.914», "f/5", some 21⟩, rules := [{ kind := .duty, who := "approved CAP vendor", what := "respond to inquiries within 2 business days or sooner", when := "within 2 business days", quote := "Respond within 2 business days to any" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.914», "f/6", some 22⟩, rules := [{ kind := .duty, who := "approved CAP vendor", what := "staff toll-free telephone line during specified business hours", when := "8:30 a.m. until 5 p.m.", quote := "Staff a toll-free telephone line from 8:30" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.914», "f/7", some 23⟩, rules := [{ kind := .duty, who := "approved CAP vendor", what := "staff emergency toll-free line for weekends and evenings", quote := "Staff an emergency toll-free telephone line for" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.914», "f/8", some 24⟩, rules := [{ kind := .duty, who := "approved CAP vendor", what := "include assistance for disabled, hearing impaired, and Spanish-speaking", quote := "Include assistance for the disabled, the hearing" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.914», "f/9", some 25⟩, rules := [{ kind := .duty, who := "approved CAP vendor", what := "meet applicable licensure requirements in each State supplying drugs", quote := "Meet applicable licensure requirements in each State" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.914», "f/10", some 26⟩, rules := [{ kind := .duty, who := "approved CAP vendor", what := "be enrolled in Medicare as a participating supplier", quote := "Be enrolled in Medicare as a participating" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.914», "f/11", some 27⟩, rules := [{ kind := .duty, who := "approved CAP vendor", what := "comply with applicable laws and guidance preventing fraud", quote := "Comply with all applicable Federal and State" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.914», "f/12", some 28⟩, rules := [{ kind := .duty, who := "approved CAP vendor", what := "supply CAP drugs upon prescription order to participating physicians", exc := ["paragraph (h) or § 414.916(b) met"], refs := [⟨UsLaw.Cfr.T42.«s414.914», "h", some 37⟩, ⟨UsLaw.Cfr.T42.«s414.916», "b", some 1⟩], quote := "Supply CAP drugs upon receipt of a" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.914», "f/13", some 29⟩, rules := [{ kind := .duty, who := "approved CAP vendor", what := "provide quarterly drug list updates and annual entire list", exc := ["immediate notification required"], refs := [⟨UsLaw.Cfr.T42.«s414.906», "f/4", some 62⟩], quote := "Provide direct notification to participating CAP physicians" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.914», "f/14", some 30⟩, rules := [{ kind := .duty, who := "approved CAP vendor", what := "ensure subcontractors meet requirements while maintaining ultimate contract responsibility", quote := "Ensure that subcontractors who are involved in" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.914», "f/15", some 31⟩, rules := [{ kind := .duty, who := "approved CAP vendor", what := "comply with product integrity and record keeping requirements", quote := "Comply with product integrity and record keeping" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.914», "f/16", some 32⟩, rules := [{ kind := .duty, who := "approved CAP vendor", what := "comply with other contract terms specified by CMS", quote := "Comply with such other terms and conditions" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.914», "g", some 33⟩, rules := [{ kind := .duty, who := "approved CAP vendor", what := "provide financial difficulty assistance to beneficiaries through specified means", refs := [⟨UsLaw.Cfr.T42.«s414.914», "g/1", some 34⟩, ⟨UsLaw.Cfr.T42.«s414.914», "g/2", some 35⟩, ⟨UsLaw.Cfr.T42.«s414.914», "g/3", some 36⟩], quote := "approved CAP vendor must provide assistance to" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.914», "g/1", some 34⟩, rules := [{ kind := .permission, who := "approved CAP vendor", what := "refer beneficiary to bona fide independent charitable organization", quote := "Referral to a bona fide and independent" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.914», "g/2", some 35⟩, rules := [{ kind := .permission, who := "approved CAP vendor", what := "implement reasonable payment plan for beneficiary", quote := "Implementation of a reasonable payment plan." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.914», "g/3", some 36⟩, rules := [{ kind := .permission, who := "approved CAP vendor", what := "waive cost-sharing upon financial need or collection failure", exc := ["advertised or made as part of solicitation"], quote := "full or partial waiver of the cost-sharing" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.914», "h", some 37⟩, rules := [{ kind := .duty, who := "approved CAP vendor", what := "verify drug administration before collecting applicable cost-sharing amount", refs := [⟨UsLaw.Cfr.T42.«s414.914», "h/1", some 38⟩, ⟨UsLaw.Cfr.T42.«s414.914», "h/2", some 48⟩], quote := "approved CAP vendor must verify drug administration" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.914», "h/1", some 38⟩, rules := [{ kind := .duty, who := "approved CAP vendor", what := "document in writing specified administration verification information", refs := [⟨UsLaw.Cfr.T42.«s414.914», "h/1/i", some 39⟩, ⟨UsLaw.Cfr.T42.«s414.914», "h/1/ii", some 40⟩, ⟨UsLaw.Cfr.T42.«s414.914», "h/1/iii", some 41⟩, ⟨UsLaw.Cfr.T42.«s414.914», "h/1/iv", some 42⟩, ⟨UsLaw.Cfr.T42.«s414.914», "h/1/v", some 43⟩, ⟨UsLaw.Cfr.T42.«s414.914», "h/1/vi", some 44⟩, ⟨UsLaw.Cfr.T42.«s414.914», "h/1/vii", some 45⟩, ⟨UsLaw.Cfr.T42.«s414.914», "h/1/viii", some 46⟩, ⟨UsLaw.Cfr.T42.«s414.914», "h/1/ix", some 47⟩], quote := "approved CAP vendor documents, in writing, the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.914», "h/1/i", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.914», "h/1/ii", some 40⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.914», "h/1/iii", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.914», "h/1/iv", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.914», "h/1/v", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.914», "h/1/vi", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.914», "h/1/vii", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.914», "h/1/viii", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.914», "h/1/ix", some 47⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.914», "h/2", some 48⟩, rules := [{ kind := .duty, who := "approved CAP vendor", what := "maintain identities, date, and time if obtained verbally", cond := ["information is obtained verbally"], refs := [⟨UsLaw.Cfr.T42.«s414.914», "h/2/i", some 49⟩, ⟨UsLaw.Cfr.T42.«s414.914», "h/2/ii", some 50⟩], quote := "If the information is obtained verbally, the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.914», "h/2/i", some 49⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.914», "h/2/ii", some 50⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.914», "h/3", some 51⟩, rules := [{ kind := .duty, who := "approved CAP vendor", what := "provide administration verification information to CMS or beneficiary", quote := "approved CAP vendor must provide this information" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.914», "i", some 52⟩, rules := [{ kind := .duty, who := "approved CAP vendor", what := "comply with billing, refund, and notification procedures before refusing shipments", refs := [⟨UsLaw.Cfr.T42.«s414.914», "g", some 33⟩], quote := "approved CAP vendor must comply with the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.914», "i/4", some 56⟩, rules := [{ kind := .duty, who := "approved CAP vendor", what := "follow assistance conditions if beneficiary demonstrates financial need", cond := ["beneficiary demonstrates a financial need"], refs := [⟨UsLaw.Cfr.T42.«s414.914», "g", some 33⟩], quote := "If the beneficiary demonstrates a financial need," }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.914», "i/5", some 57⟩, rules := [{ kind := .definition, who := "delivery", what := "postmark date or date bill presented to beneficiary", refs := [⟨UsLaw.Cfr.T42.«s414.914», "i/5/i", some 58⟩, ⟨UsLaw.Cfr.T42.«s414.914», "i/5/ii", some 59⟩, ⟨UsLaw.Cfr.T42.«s414.914», "i/6", some 60⟩, ⟨UsLaw.Cfr.T42.«s414.914», "i/8", some 62⟩], quote := "delivery means postmark date, or the date" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.914», "i/5/i", some 58⟩, rules := [{ kind := .permission, who := "approved CAP vendor", what := "refuse further shipments after 45 days unpaid bill", exc := ["assistance requested within 45 days"], when := "after 45 days from delivery", refs := [⟨UsLaw.Cfr.T42.«s414.914», "i/5/ii", some 59⟩], quote := "approved CAP vendor may refuse further shipments" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.914», "i/5/ii", some 59⟩, rules := [{ kind := .effect, who := "approved CAP vendor and beneficiary", what := "apply paragraph (h)(6), (7), or (8) provisions", cond := ["beneficiary requested cost-sharing assistance within 45 days"], refs := [⟨UsLaw.Cfr.T42.«s414.914», "i/6", some 60⟩, ⟨UsLaw.Cfr.T42.«s414.914», "i/7", some 61⟩, ⟨UsLaw.Cfr.T42.«s414.914», "i/8", some 62⟩], quote := "beneficiary has requested cost-sharing assistance within 45" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.914», "i/6", some 60⟩, rules := [{ kind := .duty, who := "approved CAP vendor", what := "continue shipping CAP drugs if beneficiary complies with payment plan", cond := ["beneficiary makes initial payment within 15 days"], refs := [⟨UsLaw.Cfr.T42.«s414.914», "g/2", some 35⟩], quote := "approved CAP vendor must continue to ship" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.914», "i/7", some 61⟩, rules := [{ kind := .prohibition, who := "approved CAP vendor", what := "not refuse to ship drugs if cost-sharing waived", cond := ["vendor waived cost-sharing obligations"], refs := [⟨UsLaw.Cfr.T42.«s414.914», "g/3", some 36⟩], quote := "approved CAP vendor may not refuse to" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.914», "i/8", some 62⟩, rules := [{ kind := .permission, who := "approved CAP vendor", what := "refuse to ship drugs if unpaid 15 days after referral", cond := ["past due balance not paid 15 days"], when := "15 days after date of delivery", refs := [⟨UsLaw.Cfr.T42.«s414.914», "g/1", some 34⟩], quote := "approved CAP vendor may refuse to ship" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.914», "i/9", some 63⟩, rules := [{ kind := .permission, who := "approved CAP vendor", what := "refuse shipments for lesser of end of year or paid", quote := "approved CAP vendor may refuse to make" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63] }
+
+noncomputable def c_s414_916 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.916»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.916», "a", some 0⟩, rules := [{ kind := .procedure, who := "designated carrier and CMS", what := "resolve CAP vendor dissatisfaction through dispute resolution and reconsideration", quote := "Cases of an approved CAP vendor's dissatisfaction" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.916», "b/1", some 2⟩, rules := [{ kind := .permission, who := "approved CAP vendor", what := "appeal to carrier to counsel physician on clean claims", cond := ["vendor not paid on claims"], refs := [⟨UsLaw.Cfr.T42.«s414.916», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T42.«s414.916», "b/1/ii", some 4⟩], quote := "vendor may appeal to the designated carrier" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.916», "b/1/i", some 3⟩, rules := [{ kind := .permission, who := "approved CAP vendor", what := "ask designated carrier to review participating physician performance", quote := "Review the participating CAP physician's performance; and" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.916», "b/1/ii", some 4⟩, rules := [{ kind := .permission, who := "approved CAP vendor", what := "ask designated carrier to recommend suspension of physician CAP agreement", quote := "Potentially recommend to CMS that CMS suspend" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.916», "b/2", some 5⟩, rules := [{ kind := .duty, who := "designated carrier", what := "gather information and recommend to CMS regarding physician participation", refs := [⟨UsLaw.Cfr.T42.«s414.916», "b/2/i", some 6⟩, ⟨UsLaw.Cfr.T42.«s414.916», "b/2/ii", some 7⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.916», "b/2/i", some 6⟩, rules := [{ kind := .duty, who := "designated carrier", what := "gather information from specified parties", refs := [⟨UsLaw.Cfr.T42.«s414.916», "b/2", some 5⟩], quote := "Gathers information from the local carrier" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.916», "b/2/ii", some 7⟩, rules := [{ kind := .duty, who := "designated carrier", what := "recommend to CMS whether physician followed CAP drug administration claims rules", refs := [⟨UsLaw.Cfr.T42.«s414.916», "b/2", some 5⟩], quote := "Makes a recommendation to CMS on whether" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.916», "b/3", some 8⟩, rules := [{ kind := .duty, who := "CMS", what := "review recommendation and gather info before deciding suspension", quote := "CMS will review the recommendation of the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.916», "b/4", some 9⟩, rules := [{ kind := .duty, who := "approved CAP vendor", what := "cease drug delivery to suspended physician until suspension lifted", when := "upon notification from CMS of suspension", quote := "approved CAP vendor must cease delivery of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.916», "b/5", some 10⟩, rules := [{ kind := .right, who := "participating CAP physician", what := "appeal suspension by requesting reconsideration of CMS decision", quote := "participating CAP physician may appeal that suspension" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.916», "c", some 11⟩, rules := [{ kind := .right, who := "participating CAP physician", what := "request reconsideration of suspension or termination denial", when := "within 30 days of decision letter", refs := [⟨UsLaw.Cfr.T42.«s414.916», "c/4/i", some 16⟩, ⟨UsLaw.Cfr.T42.«s414.916», "c/4/ii", some 17⟩, ⟨UsLaw.Cfr.T42.«s414.916», "c/4/iii", some 18⟩, ⟨UsLaw.Cfr.T42.«s414.916», "c/4/iv", some 19⟩, ⟨UsLaw.Cfr.T42.«s414.916», "c/4/v", some 20⟩, ⟨UsLaw.Cfr.T42.«s414.917», "d", some 45⟩, ⟨UsLaw.Cfr.T42.«s414.908», "a/v", some 5⟩], quote := "participating CAP physician dissatisfied with a determination" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.916», "c/4/i", some 16⟩, rules := [{ kind := .duty, who := "participating CAP physician", what := "specify findings or issues of disagreement in request", quote := "findings or issues with which the participating" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.916», "c/4/ii", some 17⟩, rules := [{ kind := .duty, who := "participating CAP physician", what := "specify reasons for disagreement in reconsideration request", quote := "reasons for the disagreement;" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.916», "c/4/iii", some 18⟩, rules := [{ kind := .duty, who := "participating CAP physician", what := "specify recital of facts and law supporting position", quote := "recital of the facts and law supporting" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.916», "c/4/iv", some 19⟩, rules := [{ kind := .duty, who := "participating CAP physician", what := "specify any supporting documentation in reconsideration request", quote := "Any supporting documentation; and" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.916», "c/4/v", some 20⟩, rules := [{ kind := .duty, who := "participating CAP physician", what := "specify any supporting statements from vendors, carriers, or beneficiaries", quote := "Any supporting statements from approved CAP vendors," }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.916», "c/6/i", some 23⟩, rules := [{ kind := .duty, who := "CMS", what := "appoint hearing officer for discretionary informal reconsideration hearing", quote := "conducted by a hearing officer appointed by" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.916», "c/6/ii", some 24⟩, rules := [{ kind := .right, who := "participating CAP physician", what := "present rebuttal evidence at hearing and receive decision", refs := [⟨UsLaw.Cfr.T42.«s414.916», "c/7/ii/A", some 28⟩, ⟨UsLaw.Cfr.T42.«s414.916», "c/7/ii/B", some 34⟩, ⟨UsLaw.Cfr.T42.«s414.916», "c/7/ii/C", some 35⟩, ⟨UsLaw.Cfr.T42.«s414.916», "c/7/ii/D", some 36⟩, ⟨UsLaw.Cfr.T42.«s414.916», "c/7/ii/E", some 37⟩], quote := "opportunity to present, by telephone or in" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.916», "c/7/ii/A", some 28⟩, rules := [{ kind := .right, who := "CMS and participating CAP physician", what := "attend hearing with representatives, advisors, and counsel", refs := [⟨UsLaw.Cfr.T42.«s414.916», "c/7/ii/A/1", some 29⟩, ⟨UsLaw.Cfr.T42.«s414.916», "c/7/ii/A/2", some 30⟩, ⟨UsLaw.Cfr.T42.«s414.916», "c/7/ii/A/3", some 31⟩, ⟨UsLaw.Cfr.T42.«s414.916», "c/7/ii/A/4", some 32⟩, ⟨UsLaw.Cfr.T42.«s414.916», "c/7/ii/A/5", some 33⟩], quote := "hearing is open to CMS and the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.916», "c/7/ii/A/1", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.916», "c/7/ii/A/2", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.916», "c/7/ii/A/3", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.916», "c/7/ii/A/4", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.916», "c/7/ii/A/5", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.916», "c/7/ii/B", some 34⟩, rules := [{ kind := .duty, who := "hearing officer", what := "conduct hearing and receive relevant testimony", quote := "hearing is conducted by the hearing officer" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.916», "c/7/ii/C", some 35⟩, rules := [{ kind := .power, who := "hearing officer", what := "accept testimony and evidence inadmissible under federal evidence rules", quote := "Testimony and other evidence may be accepted" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.916», "c/7/ii/D", some 36⟩, rules := [{ kind := .right, who := "CMS and participating CAP physician", what := "call witnesses from specified hearing attendees", refs := [⟨UsLaw.Cfr.T42.«s414.916», "c/7/ii/A", some 28⟩], quote := "Either party may call witnesses from among" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.916», "c/7/ii/E", some 37⟩, rules := [{ kind := .effect, who := "hearing officer", what := "lacks authority to compel witnesses or evidence by subpoena", quote := "hearing officer does not have the authority" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 16, some 17, some 18, some 19, some 20, some 23, some 24, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37] }
+
+noncomputable def c_s414_917 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.917»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.917», "a", some 0⟩, rules := [{ kind := .permission, who := "participating CAP physician", what := "address issue through vendor grievance and ADR process", quote := "physician may address the issue" },
+        { kind := .permission, who := "approved CAP vendor", what := "request reconsideration under paragraph c", cond := ["CMS suspends or terminates contract"], refs := [⟨UsLaw.Cfr.T42.«s414.917», "c", some 10⟩, ⟨UsLaw.Cfr.T42.«s414.914», "a", some 0⟩], quote := "approved CAP vendor may request" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.917», "b/1", some 2⟩, rules := [{ kind := .permission, who := "participating CAP physician", what := "use approved CAP vendor grievance process", quote := "participating CAP physician may use" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.917», "b/1/i", some 3⟩, rules := [{ kind := .permission, who := "participating CAP physician", what := "ask designated carrier to review performance", cond := ["issues not resolved through grievance"], quote := "ask the designated carrier to" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.917», "b/1/ii", some 4⟩, rules := [{ kind := .permission, who := "participating CAP physician", what := "ask designated carrier to recommend termination", cond := ["issues not resolved through grievance"], quote := "Potentially recommend termination of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.917», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.917», "b/2/i", some 6⟩, rules := [{ kind := .duty, who := "designated carrier", what := "gather information from specified parties", quote := "Gathers information from the local" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.917», "b/2/ii", some 7⟩, rules := [{ kind := .duty, who := "designated carrier", what := "make recommendation to CMS on vendor obligations", quote := "Makes a recommendation to CMS" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.917», "b/3", some 8⟩, rules := [{ kind := .duty, who := "CMS", what := "review recommendation and gather additional information", when := "before deciding whether to terminate", quote := "CMS will review the recommendation" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.917», "b/4", some 9⟩, rules := [{ kind := .permission, who := "approved CAP vendor", what := "appeal termination by requesting reconsideration", quote := "approved CAP vendor may appeal" },
+        { kind := .duty, who := "CMS", what := "make determination on vendor service and quality obligations", quote := "A determination must be made" },
+        { kind := .effect, who := "approved CAP vendor contract", what := "remains suspended during reconsideration process", quote := "contract will remain suspended during" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.917», "c", some 10⟩, rules := [{ kind := .right, who := "approved CAP vendor", what := "reconsideration of contract suspension or termination", quote := "entitled to a reconsideration as" },
+        { kind := .duty, who := "CMS", what := "reconsider determination if written request filed", refs := [⟨UsLaw.Cfr.T42.«s414.917», "c/4/i", some 15⟩, ⟨UsLaw.Cfr.T42.«s414.917», "c/4/ii", some 16⟩, ⟨UsLaw.Cfr.T42.«s414.917», "c/4/iii", some 17⟩, ⟨UsLaw.Cfr.T42.«s414.917», "c/4/iv", some 18⟩, ⟨UsLaw.Cfr.T42.«s414.917», "c/4/v", some 19⟩], quote := "CMS will reconsider any determination" },
+        { kind := .permission, who := "approved CAP vendor", what := "request reconsideration by filing request with CMS", when := "within 30 days of notice", quote := "request a reconsideration of the" },
+        { kind := .permission, who := "approved CAP vendor", what := "withdraw request for reconsideration", when := "before issuance of reconsideration determination", quote := "withdraw its request for reconsideration" },
+        { kind := .power, who := "CMS", what := "provide informal hearing", quote := "provide the approved CAP vendor" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.917», "c/4/i", some 15⟩, rules := [{ kind := .duty, who := "approved CAP vendor", what := "specify findings or issues disagreed with", quote := "findings or issues with which" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.917», "c/4/ii", some 16⟩, rules := [{ kind := .duty, who := "approved CAP vendor", what := "specify reasons for disagreement", quote := "The reasons for the disagreement" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.917», "c/4/iii", some 17⟩, rules := [{ kind := .duty, who := "approved CAP vendor", what := "recite facts and law supporting position", quote := "recital of the facts and" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.917», "c/4/iv", some 18⟩, rules := [{ kind := .duty, who := "approved CAP vendor", what := "specify supporting documentation", quote := "Any supporting documentation" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.917», "c/4/v", some 19⟩, rules := [{ kind := .duty, who := "approved CAP vendor", what := "specify supporting statements from specified parties", quote := "Any supporting statements from participating" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.917», "c/6/i", some 22⟩, rules := [{ kind := .duty, who := "hearing officer", what := "conduct informal hearing", quote := "Is conducted by a hearing" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.917», "c/6/ii", some 23⟩, rules := [{ kind := .right, who := "approved CAP vendor", what := "present evidence to rebut CMS decision", quote := "opportunity to present, by telephone" },
+        { kind := .duty, who := "CMS", what := "provide written notice of informal hearing", when := "at least 10 days before", quote := "provide written notice of the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.917», "c/7/ii/A", some 27⟩, rules := [{ kind := .effect, who := "informal hearing", what := "is open to CMS and requesting vendor", quote := "hearing is open to CMS" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.917», "c/7/ii/A/1", some 28⟩, rules := [{ kind := .effect, who := "authorized representatives", what := "may attend informal hearing", quote := "Authorized representatives" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.917», "c/7/ii/A/2", some 29⟩, rules := [{ kind := .effect, who := "technical advisors", what := "may attend informal hearing", quote := "Technical advisors (individuals with knowledge" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.917», "c/7/ii/A/3", some 30⟩, rules := [{ kind := .effect, who := "carrier representatives", what := "may attend informal hearing", quote := "Representatives from the local carriers" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.917», "c/7/ii/A/4", some 31⟩, rules := [{ kind := .effect, who := "participating CAP physician", what := "may attend informal hearing", cond := ["physician requested suspension"], quote := "participating CAP physician who requested" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.917», "c/7/ii/A/5", some 32⟩, rules := [{ kind := .effect, who := "legal counsel", what := "may attend informal hearing", quote := "Legal counsel" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.917», "c/7/ii/B", some 33⟩, rules := [{ kind := .duty, who := "hearing officer", what := "conduct hearing and receive relevant testimony", quote := "hearing will be conducted by" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.917», "c/7/ii/C", some 34⟩, rules := [{ kind := .permission, who := "hearing officer", what := "accept testimony and evidence inadmissible in Federal court", quote := "may be accepted by the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.917», "c/7/ii/D", some 35⟩, rules := [{ kind := .permission, who := "either party", what := "call witnesses specified in paragraph c 7 ii A", refs := [⟨UsLaw.Cfr.T42.«s414.917», "c/7/ii/A", some 27⟩], quote := "Either party may call witnesses" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.917», "c/7/ii/E", some 36⟩, rules := [{ kind := .prohibition, who := "hearing officer", what := "compel production of witnesses or evidence by subpoena", quote := "does not have the authority" },
+        { kind := .duty, who := "hearing officer", what := "present findings and recommendations within 30 days", exc := ["hearing conducted in person or phone"], when := "within 30 days of receipt", quote := "present the findings and recommendations" },
+        { kind := .duty, who := "hearing officer", what := "send hearing notice within 10 days of request", when := "if hearing conducted in person/phone", quote := "send a hearing notice to" },
+        { kind := .duty, who := "hearing officer", what := "issue findings within 30 days of hearing", when := "within 30 days from conclusion", quote := "due to the approved CAP" },
+        { kind := .duty, who := "hearing officer", what := "include numbered factual findings and legal conclusions", quote := "report of the hearing officer" },
+        { kind := .effect, who := "hearing officer decision", what := "is final unless reviewed within 30 days", quote := "hearing officer's decision is final" },
+        { kind := .permission, who := "approved CAP vendor", what := "resume participation in CAP", cond := ["decision is favorable"], quote := "approved CAP vendor may resume" },
+        { kind := .power, who := "hearing officer and CMS official", what := "review favorable or unfavorable decisions", quote := "CMS official may review decisions" },
+        { kind := .power, who := "CMS official", what := "accept, reject, or modify hearing officer findings", quote := "CMS official may accept, reject" },
+        { kind := .duty, who := "CMS official", what := "issue final reconsideration determination to vendor", cond := ["CMS official reviews decision"], quote := "official will issue a final" },
+        { kind := .effect, who := "CMS official reconsideration determination", what := "is final", quote := "determination of the CMS official" },
+        { kind := .duty, who := "designated carrier and CMS", what := "complete process for physician exigent circumstances requests", quote := "process must be completed for" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.917», "d/1", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.917», "d/1/i", some 47⟩, rules := [{ kind := .duty, who := "designated carrier", what := "forward vendor service request to vendor within 1 business day", quote := "forward the issue to the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.917», "d/1/ii", some 48⟩, rules := [{ kind := .duty, who := "designated carrier", what := "investigate and take specified action within 2 business days", refs := [⟨UsLaw.Cfr.T42.«s414.916», "b/2", some 5⟩], quote := "Continue to investigate, consistent with" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.917», "d/2", some 53⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.917», "d/2/i", some 54⟩, rules := [{ kind := .duty, who := "CMS", what := "approve or deny termination request within 2 business days", quote := "Approve or deny the request" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.917», "d/2/ii", some 55⟩, rules := [{ kind := .duty, who := "CMS", what := "communicate decision to contractors and physician", quote := "Communicate the decision to the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.917», "d/3", some 56⟩, rules := [{ kind := .duty, who := "CMS", what := "include written notice of reconsideration right in denial", refs := [⟨UsLaw.Cfr.T42.«s414.916», "c", some 11⟩], quote := "must include written notification of" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.917», "d/4", some 57⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.917», "d/4/i", some 58⟩, rules := [{ kind := .duty, who := "physician", what := "submit claims for CAP drugs supplied prior to termination", refs := [⟨UsLaw.Cfr.T42.«s414.908», "a", some 0⟩], quote := "Continue to submit claims for" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.917», "d/4/ii", some 59⟩, rules := [{ kind := .duty, who := "physician", what := "return unused CAP drugs to vendor upon termination", quote := "Return any unused CAP drugs" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.917», "d/4/iii", some 60⟩, rules := [{ kind := .duty, who := "physician", what := "cooperate in post-payment review activities", quote := "Cooperate in any post-payment review" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.917», "d/5", some 61⟩, rules := [{ kind := .duty, who := "approved CAP vendor", what := "refund unadministered drug payments to CMS and beneficiaries", quote := "must refund any payments made" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 15, some 16, some 17, some 18, some 19, some 22, some 23, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 46, some 47, some 48, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61] }
+
+noncomputable def c_s414_918 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.918»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.918», "", none⟩, rules := [{ kind := .effect, who := "CAP drug payment", what := "may be made only on assignment-related basis", quote := "Payment for a CAP drug" }] }],
+    worded := [none] }
+
+noncomputable def c_s414_92 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.92»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.92», "a", some 0⟩, rules := [{ kind := .purpose, who := "Medicare", what := "implement section 1848(a) and (m) of Act", refs := [⟨UsLaw.Cfr.T42.«s414.92», "a/1", some 1⟩, ⟨UsLaw.Cfr.T42.«s414.92», "a/2", some 2⟩], quote := "This section implements the following provisions" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.92», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.92», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.92», "b", some 3⟩, rules := [{ kind := .definition, who := "Certified electronic health record technology", what := "vendor's product and version in 45 CFR 170.102", quote := "Certified electronic health record technology means" },
+        { kind := .definition, who := "Covered professional services", what := "services paid under Medicare physician fee schedule", quote := "Covered professional services means services for" },
+        { kind := .definition, who := "Electronic Prescribing Incentive Program", what := "incentive payment program under section 1848(m)", quote := "Electronic Prescribing Incentive Program means the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.92», "b/i", some 4⟩, rules := [{ kind := .definition, who := "Eligible professional", what := "physician with prescribing authority", quote := "A physician." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.92», "b/ii", some 5⟩, rules := [{ kind := .definition, who := "Eligible professional", what := "practitioner described in section 1842(b)(18)(C) of Act", quote := "A practitioner described in section 1842(b)(18)(C)" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.92», "b/iii", some 6⟩, rules := [{ kind := .definition, who := "Eligible professional", what := "therapist or qualified speech-language pathologist", quote := "A physical or occupational therapist or" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.92», "b/iv", some 7⟩, rules := [{ kind := .definition, who := "Eligible professional", what := "qualified audiologist under section 1861(ll)(3)(B) of Act", quote := "A qualified audiologist (as defined in" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.92», "i/A", some 9⟩, rules := [{ kind := .definition, who := "Group practice", what := "group practice defined at § 414.90(b) participating in PQRS", quote := "Defined at § 414.90(b), that is participating" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.92», "i/B", some 10⟩, rules := [{ kind := .definition, who := "Group practice", what := "group in Medicare program incorporating PQRS requirements", quote := "In a Medicare-approved demonstration project or" },
+        { kind := .definition, who := "Qualified electronic health record product", what := "CMS-designated product and version for PQRS", quote := "Qualified electronic health record product means" },
+        { kind := .definition, who := "Qualified registry", what := "CMS-designated medical registry or MOC program", quote := "Qualified registry means a medical registry or" },
+        { kind := .duty, who := "CMS", what := "pay electronic prescribing incentive payment", cond := ["eligible professional is successful electronic prescriber"], exc := ["ii/iii", "ii/iii/C"], refs := [⟨UsLaw.Cfr.T42.«s414.92», "i/C", some 12⟩, ⟨UsLaw.Cfr.T42.«s414.92», "i/C", some 12⟩, ⟨UsLaw.Cfr.T42.«s414.92», "i/C/i", some 13⟩], quote := "there also must be paid to the" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.92», "i/B/i", some 11⟩, rules := [{ kind := .procedure, who := "CMS", what := "determine total estimated allowed charges based on NCH claims", when := "no later than 2 months post-period", quote := "total estimated allowed charges for covered professional" },
+        { kind := .procedure, who := "CMS", what := "separately determine incentive payments for each practice", cond := ["professional furnishes services in multiple practices"], quote := "incentive payments are separately determined for each" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.92», "i/C", some 12⟩, rules := [{ kind := .procedure, who := "CMS", what := "pay incentive payments as consolidated payment to TIN holder", quote := "will be paid as a single consolidated" },
+        { kind := .effect, who := "applicable electronic prescribing percent", what := "1.0 percent", when := "for 2011 and 2012 program years", quote := "For the 2011 and 2012 program" },
+        { kind := .effect, who := "applicable electronic prescribing percent", what := "0.5 percent", when := "for 2013 program year", quote := "For the 2013 program year, 0.5" },
+        { kind := .exemption, who := "eligible professional", what := "paragraph (c) incentive payments", cond := ["professional receives EHR incentive payment under 1848(o)(1)(A)"], quote := "provisions of this paragraph do not apply" },
+        { kind := .effect, who := "fee schedule amount", what := "fee schedule amount equals applicable percent", cond := ["not successful prescriber", "covered services furnished 2012-2014"], exc := ["ii/iii/C", "ii/iii/C/6"], refs := [⟨UsLaw.Cfr.T42.«s414.92», "i/C/i", some 13⟩, ⟨UsLaw.Cfr.T42.«s414.92», "i/C/i", some 13⟩, ⟨UsLaw.Cfr.T42.«s414.92», "i/C/i", some 13⟩], quote := "fee schedule amount for such services furnished" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.92», "i/C/i", some 13⟩, rules := [{ kind := .effect, who := "applicable percent", what := "99 percent", when := "for 2012", quote := "For 2012, 99 percent;" },
+        { kind := .effect, who := "applicable percent", what := "98.5 percent", when := "for 2013", quote := "For 2013, 98.5 percent; and" },
+        { kind := .power, who := "CMS", what := "exempt professional from payment adjustment for significant hardship", quote := "CMS may, on a case-by-case basis," },
+        { kind := .effect, who := "applicable percent", what := "98 percent", when := "for 2014", quote := "For 2014, 98 percent." }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.92», "i/C/ii/1", some 15⟩, rules := [{ kind := .permission, who := "eligible professional", what := "request hardship exemption from 2012 adjustment", cond := ["rural area without high speed internet access"], quote := "practice is located in a rural area" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.92», "i/C/ii/2", some 16⟩, rules := [{ kind := .permission, who := "eligible professional", what := "request hardship exemption from 2012 adjustment", cond := ["area without sufficient available pharmacies"], quote := "practice is located in an area without" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.92», "i/C/ii/3", some 17⟩, rules := [{ kind := .permission, who := "eligible professional", what := "request hardship exemption from 2012 adjustment", cond := ["registered for EHR program and adopted CEHRT"], quote := "Registration to participate in the Medicare or" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.92», "i/C/ii/4", some 18⟩, rules := [{ kind := .permission, who := "eligible professional", what := "request hardship exemption from 2012 adjustment", cond := ["unable to e-prescribe due to law"], quote := "Inability to electronically prescribe due to local," }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.92», "i/C/ii/5", some 19⟩, rules := [{ kind := .permission, who := "eligible professional", what := "request hardship exemption from 2012 adjustment", cond := ["achieves meaningful use during reporting period"], quote := "achieve meaningful use during the respective 6" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.92», "i/C/ii/6", some 20⟩, rules := [{ kind := .permission, who := "eligible professional", what := "request hardship exemption from 2012 adjustment", cond := ["registered for EHR program and adopted CEHRT"], quote := "registered to participate in the EHR Incentive" },
+        { kind := .exemption, who := "eligible professional", what := "payment adjustment under paragraph (c)(2)", cond := ["not MD, DO, podiatrist, NP, or PA"], quote := "professional is not an MD, DO, podiatrist," },
+        { kind := .exemption, who := "eligible professional", what := "payment adjustment under paragraph (c)(2)", cond := ["under 100 measure denominator cases during period"], quote := "does not have at least 100 cases" },
+        { kind := .exemption, who := "eligible professional", what := "paragraphs (c)(1) and (c)(2) payment provisions", cond := ["measure allowed charges under 10 percent of total"], quote := "provisions of paragraphs (c)(1) and (c)(2)" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.92», "i/C/d", some 22⟩, rules := [{ kind := .procedure, who := "eligible professional", what := "meet CMS criteria and reporting mechanisms for incentive", quote := "must meet the criteria for being a" },
+        { kind := .effect, who := "eligible professional", what := "receive at most one incentive payment per TIN/NPI", quote := "will receive only one electronic prescribing incentive" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.92», "i/C/d/1", some 23⟩, rules := [{ kind := .definition, who := "reporting period", what := "entire calendar year", scope := "paragraph (d)", quote := "reporting period with respect to a program" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.92», "i/C/d/2", some 24⟩, rules := [{ kind := .procedure, who := "eligible professional", what := "report measure on Part B claims, registry, or EHR", refs := [⟨UsLaw.Cfr.T42.«s414.92», "i/C/d/2", some 24⟩], quote := "must report information on the electronic prescribing" },
+        { kind := .effect, who := "group practice", what := "treated as successful prescriber if meeting CMS criteria", quote := "treated as a successful electronic prescriber for" },
+        { kind := .effect, who := "group practice", what := "group practice payment is in lieu of individual payments", quote := "Payments to a group practice under this paragraph" },
+        { kind := .duty, who := "eligible professional", what := "participate via group practice reporting option", cond := ["reassigned Medicare billing rights to selected group TIN"], quote := "professional must participate in the Electronic Prescribing" },
+        { kind := .permission, who := "eligible professional", what := "individually qualify under TIN not selected for group", quote := "professional may individually qualify for an electronic" },
+        { kind := .procedure, who := "eligible professional", what := "meet successful prescriber criteria for payment adjustment", quote := "must meet the criteria for being a" },
+        { kind := .definition, who := "reporting period", what := "calendar year 2011", scope := "2013 payment adjustment", quote := "12-month period from January 1, 2011" },
+        { kind := .definition, who := "reporting period", what := "January 1, 2012 through June 30, 2012", scope := "2013 payment adjustment", quote := "6-month period from January 1, 2012" },
+        { kind := .prohibition, who := "eligible professional", what := "attach G-code when re-submitting Part B claim", quote := "eligible professional may not attach a G-code" },
+        { kind := .permission, who := "eligible professional", what := "seek informal review of incentive or adjustment determination", quote := "Eligible professionals (or in the case of" },
+        { kind := .procedure, who := "eligible professional", what := "submit informal review request to CMS via email", when := "within 90 days of feedback reports release", quote := "must submit a request to CMS via" },
+        { kind := .procedure, who := "eligible professional", what := "submit informal review request by February 28", when := "by February 28 of adjustment year", quote := "must submit a request to CMS via" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.92», "i/B/iii/3", some 37⟩, rules := [{ kind := .duty, who := "CMS", what := "provide written response of informal review determination", quote := "CMS will provide a written response of" },
+        { kind := .effect, who := "CMS determination", what := "decisions based on informal review are final", quote := "All decisions based on the informal review" },
+        { kind := .duty, who := "CMS", what := "post successful electronic prescribers list on public website", when := "each program year", quote := "CMS will post on a public Web" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17, some 18, some 19, some 20, some 22, some 23, some 24, some 37] }
+
+noncomputable def c_s414_920 : Coverage :=
+  { sec := UsLaw.Cfr.T42.«s414.920»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T42.«s414.920», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.920», "a", some 0⟩, rules := [{ kind := .exemption, who := "CAP payment amount establishment", what := "not subject to administrative or judicial review", quote := "not subject to administrative or" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.920», "b", some 1⟩, rules := [{ kind := .exemption, who := "vendor contract awards", what := "not subject to administrative or judicial review", quote := "awarding of vendor contracts" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.920», "c", some 2⟩, rules := [{ kind := .exemption, who := "competitive acquisition area establishment", what := "not subject to administrative or judicial review", quote := "establishment of competitive acquisition areas" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.920», "d", some 3⟩, rules := [{ kind := .exemption, who := "CAP drug selection", what := "not subject to administrative or judicial review", quote := "selection of CAP drugs" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.920», "e", some 4⟩, rules := [{ kind := .exemption, who := "bidding structure", what := "not subject to administrative or judicial review", quote := "The bidding structure" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s414.920», "f", some 5⟩, rules := [{ kind := .exemption, who := "number of vendors selected", what := "not subject to administrative or judicial review", quote := "number of vendors selected" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def all : List Coverage := [c_s414_1660, c_s414_1670, c_s414_1680, c_s414_1690, c_s414_1700, c_s414_2, c_s414_20, c_s414_200, c_s414_202, c_s414_21, c_s414_210, c_s414_22, c_s414_220, c_s414_222, c_s414_224, c_s414_226, c_s414_228, c_s414_229, c_s414_230, c_s414_232, c_s414_234, c_s414_236, c_s414_238, c_s414_24, c_s414_240, c_s414_26, c_s414_28, c_s414_30, c_s414_300, c_s414_310, c_s414_313, c_s414_314, c_s414_316, c_s414_320, c_s414_330, c_s414_335, c_s414_34, c_s414_36, c_s414_39, c_s414_4, c_s414_40, c_s414_400, c_s414_402, c_s414_404, c_s414_406, c_s414_408, c_s414_409, c_s414_410, c_s414_411, c_s414_412, c_s414_414, c_s414_416, c_s414_418, c_s414_42, c_s414_420, c_s414_422, c_s414_423, c_s414_424, c_s414_425, c_s414_426, c_s414_44, c_s414_46, c_s414_48, c_s414_5, c_s414_50, c_s414_500, c_s414_502, c_s414_504, c_s414_506, c_s414_507, c_s414_508, c_s414_509, c_s414_510, c_s414_52, c_s414_522, c_s414_523, c_s414_53, c_s414_54, c_s414_56, c_s414_58, c_s414_60, c_s414_601, c_s414_605, c_s414_61, c_s414_610, c_s414_615, c_s414_617, c_s414_62, c_s414_620, c_s414_625, c_s414_626, c_s414_63, c_s414_64, c_s414_65, c_s414_66, c_s414_67, c_s414_68, c_s414_701, c_s414_704, c_s414_707, c_s414_80, c_s414_800, c_s414_802, c_s414_804, c_s414_806, c_s414_84, c_s414_90, c_s414_900, c_s414_902, c_s414_904, c_s414_906, c_s414_908, c_s414_910, c_s414_912, c_s414_914, c_s414_916, c_s414_917, c_s414_918, c_s414_92, c_s414_920]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s403_914, c_s405_1000, c_s405_1002, c_s405_1004, c_s405_1006, c_s405_1008, c_s405_1010, c_s405_1012, c_s405_1014, c_s405_1016, c_s405_1018, c_s405_1020, c_s405_1022, c_s405_1024, c_s405_1026, c_s405_1028, c_s405_1030, c_s405_1032, c_s405_1034, c_s405_1036, c_s405_1037, c_s405_1038, c_s405_1040, c_s405_1042, c_s405_1044, c_s405_1046, c_s405_1048, c_s405_1050, c_s405_1052].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s405_1054, c_s405_1056, c_s405_1058, c_s405_1060, c_s405_1062, c_s405_1063, c_s405_1100, c_s405_1102, c_s405_1106, c_s405_1108, c_s405_1110, c_s405_1112, c_s405_1114, c_s405_1116, c_s405_1118, c_s405_1120, c_s405_1122, c_s405_1124, c_s405_1126, c_s405_1128, c_s405_1130, c_s405_1132, c_s405_1134, c_s405_1136, c_s405_1138, c_s405_1140, c_s405_1200, c_s405_1202, c_s405_1204, c_s405_1205, c_s405_1206, c_s405_1208, c_s405_1210].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s405_1211, c_s405_1212, c_s405_1801, c_s405_1803, c_s405_1804, c_s405_1805, c_s405_1807, c_s405_1809, c_s405_1811, c_s405_1813, c_s405_1814, c_s405_1815, c_s405_1817, c_s405_1819, c_s405_1821, c_s405_1823, c_s405_1825, c_s405_1827, c_s405_1829, c_s405_1831, c_s405_1832, c_s405_1833, c_s405_1834, c_s405_1835].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s405_1836, c_s405_1837, c_s405_1839, c_s405_1840, c_s405_1842, c_s405_1843, c_s405_1845, c_s405_1847, c_s405_1849, c_s405_1851, c_s405_1853, c_s405_1855, c_s405_1857, c_s405_1859, c_s405_1861, c_s405_1863, c_s405_1865, c_s405_1867, c_s405_1868, c_s405_1869, c_s405_1871, c_s405_1873, c_s405_1875].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok4 : [c_s405_1877, c_s405_1881, c_s405_1883, c_s405_1885, c_s405_1887, c_s405_1889, c_s405_201, c_s405_203, c_s405_205, c_s405_207, c_s405_209].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s414_1660, c_s414_1670, c_s414_1680, c_s414_1690, c_s414_1700, c_s414_2, c_s414_20, c_s414_200, c_s414_202, c_s414_21, c_s414_210, c_s414_22, c_s414_220, c_s414_222, c_s414_224, c_s414_226, c_s414_228, c_s414_229, c_s414_230, c_s414_232, c_s414_234].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s414_236, c_s414_238, c_s414_24, c_s414_240, c_s414_26, c_s414_28, c_s414_30, c_s414_300, c_s414_310, c_s414_313, c_s414_314, c_s414_316, c_s414_320, c_s414_330, c_s414_335, c_s414_34, c_s414_36, c_s414_39, c_s414_4, c_s414_40, c_s414_400, c_s414_402, c_s414_404, c_s414_406, c_s414_408, c_s414_409, c_s414_410, c_s414_411, c_s414_412].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s414_414, c_s414_416, c_s414_418, c_s414_42, c_s414_420, c_s414_422, c_s414_423, c_s414_424, c_s414_425, c_s414_426, c_s414_44, c_s414_46, c_s414_48, c_s414_5, c_s414_50, c_s414_500, c_s414_502, c_s414_504, c_s414_506, c_s414_507].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s414_508, c_s414_509, c_s414_510, c_s414_52, c_s414_522, c_s414_523, c_s414_53, c_s414_54, c_s414_56, c_s414_58, c_s414_60, c_s414_601, c_s414_605, c_s414_61, c_s414_610, c_s414_615, c_s414_617, c_s414_62, c_s414_620, c_s414_625, c_s414_626, c_s414_63, c_s414_64, c_s414_65, c_s414_66, c_s414_67, c_s414_68].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok4 : [c_s414_701, c_s414_704, c_s414_707, c_s414_80, c_s414_800, c_s414_802, c_s414_804, c_s414_806, c_s414_84, c_s414_90, c_s414_900, c_s414_902, c_s414_904, c_s414_906, c_s414_908, c_s414_910, c_s414_912, c_s414_914].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok5 : [c_s414_916, c_s414_917, c_s414_918, c_s414_92, c_s414_920].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T42.N54

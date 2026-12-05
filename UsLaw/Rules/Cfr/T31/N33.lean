@@ -1,16 +1,321 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Cfr.T26.S11
+import UsLaw.Cfr.T2.S2
+import UsLaw.Cfr.T23.S0
+import UsLaw.Cfr.T23.S1
+import UsLaw.Cfr.T23.S2
 import UsLaw.Cfr.T31.S5
-import UsLaw.Cfr.T31.S6
+import UsLaw.Cfr.T31.S7
+import UsLaw.Cfr.T40.S23
+import UsLaw.Cfr.T44.S0
 import UsLaw.Usc.T12.S0
 import UsLaw.Usc.T12.S2
 import UsLaw.Usc.T12.S3
-import UsLaw.Usc.T26.S1
+import UsLaw.Usc.T12.S7
+import UsLaw.Usc.T15.S6
+import UsLaw.Usc.T20.S7
+import UsLaw.Usc.T23.S0
+import UsLaw.Usc.T25.S5
+import UsLaw.Usc.T26.S2
+import UsLaw.Usc.T26.S3
+import UsLaw.Usc.T29.S1
 import UsLaw.Usc.T31.S0
+import UsLaw.Usc.T33.S0
+import UsLaw.Usc.T40.S0
+import UsLaw.Usc.T42.S0
+import UsLaw.Usc.T42.S20
+import UsLaw.Usc.T42.S24
+import UsLaw.Usc.T42.S25
+import UsLaw.Usc.T42.S26
+import UsLaw.Usc.T42.S3
+import UsLaw.Usc.T42.S30
+import UsLaw.Usc.T42.S4
+import UsLaw.Usc.T42.S9
+import UsLaw.Usc.T49.S4
 import UsLaw.Usc.T5.S3
+import UsLaw.Usc.T7.S3
 
 namespace UsLaw.Rules.Cfr.T31.N33
 open UsLaw
+
+noncomputable def c_s344_6 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s344.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s344.6», "a", some 0⟩, rules := [{ kind := .permission, who := "owner", what := "redeem zero-percent certificate after 15 days, others per holding schedule", quote := "can be redeemed, at the owner's option" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s344.6», "b", some 4⟩, rules := [{ kind := .permission, who := "owner", what := "request partial redemptions in whole dollar amounts", exc := ["balance less than $1,000 must redeem in total"], quote := "You may request partial redemptions in" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s344.6», "c", some 5⟩, rules := [{ kind := .duty, who := "official", what := "submit electronic request via SLGSafe 14 to 60 days before redemption", refs := [⟨UsLaw.Cfr.T31.«s344.2», "e/2/ii", some 12⟩], quote := "official authorized to redeem the securities" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s344.6», "d", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s344.6», "d/1", some 7⟩, rules := [{ kind := .duty, who := "Treasury", what := "pay fractional interest since last payment date upon early redemption", refs := [⟨UsLaw.Cfr.T31.«s344.6», "d", some 6⟩], quote := "Treasury pays interest for the fractional" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s344.6», "d/2", some 8⟩, rules := [{ kind := .effect, who := "redemption value", what := "discounted by current Treasury borrowing rate for remaining term", refs := [⟨UsLaw.Cfr.T31.«s344.6», "d", some 6⟩], quote := "remaining interest and principal payments are" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s344.6», "e", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s344.6», "e/1", some 10⟩, rules := [{ kind := .duty, who := "Treasury", what := "pay fractional interest since last payment date upon early redemption", refs := [⟨UsLaw.Cfr.T31.«s344.6», "e", some 9⟩], quote := "Treasury pays interest for the fractional" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s344.6», "e/2", some 11⟩, rules := [{ kind := .effect, who := "redemption proceeds", what := "deduct market charge if current Treasury rate exceeds original rate", refs := [⟨UsLaw.Cfr.T31.«s344.6», "e", some 9⟩], quote := "amount shall be deducted from the" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s344.6», "f", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s344.6», "f/1", some 13⟩, rules := [{ kind := .effect, who := "interest", what := "recalculate interest and deduct overpayments plus compounded interest", refs := [⟨UsLaw.Cfr.T31.«s344.6», "f", some 12⟩], quote := "Interest for the entire period the" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s344.6», "f/2", some 14⟩, rules := [{ kind := .effect, who := "redemption proceeds", what := "deduct market charge if current Treasury rate exceeds original rate", refs := [⟨UsLaw.Cfr.T31.«s344.6», "f", some 12⟩], quote := "amount shall be deducted from the" }] }],
+    worded := [some 0, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s344_7 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s344.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s344.7», "", none⟩, rules := [{ kind := .definition, who := "Demand Deposit securities", what := "one-day certificates of indebtedness automatically rolled over daily until redemption", quote := "Demand Deposit securities are one-day certificates" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s344.7», "a", some 0⟩, rules := [{ kind := .effect, who := "Demand Deposit rate", what := "based on adjusted average yield of 13-week Treasury bills", quote := "Each security shall bear a rate" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s344.7», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "subscriber", what := "calculate annualized effective Demand Deposit rate pursuant to Equation 1", quote := "calculate the annualized effective Demand Deposit" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s344.7», "a/1/ii", some 3⟩, rules := [{ kind := .procedure, who := "subscriber", what := "calculate daily factor for Demand Deposit rate using Equation 2", quote := "calculate the daily factor for the" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s344.7», "b/1", some 6⟩, rules := [{ kind := .effect, who := "Demand Deposit funds", what := "remain subject to normal terms and conditions", quote := "Funds left invested in Demand Deposit" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s344.7», "b/2", some 7⟩, rules := [{ kind := .effect, who := "90-day certificates", what := "earn simple interest equal to daily factor times days outstanding", quote := "Funds invested in 90-day certificates" }] }],
+    worded := [none, some 0, some 1, some 3, some 6, some 7] }
+
+noncomputable def c_s344_8 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s344.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s344.8», "a", some 0⟩, rules := [{ kind := .duty, who := "subscriber", what := "set business-day issue date within 60 days of subscription receipt", quote := "subscriber must set the issue date" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s344.8», "b", some 1⟩, rules := [{ kind := .duty, who := "subscriber", what := "enter required information into SLGSafe to start subscription", refs := [⟨UsLaw.Cfr.T31.«s344.8», "b/1", some 2⟩, ⟨UsLaw.Cfr.T31.«s344.8», "b/2", some 3⟩, ⟨UsLaw.Cfr.T31.«s344.8», "b/3", some 4⟩, ⟨UsLaw.Cfr.T31.«s344.8», "b/4", some 5⟩, ⟨UsLaw.Cfr.T31.«s344.8», "b/5", some 6⟩, ⟨UsLaw.Cfr.T31.«s344.2», "e/1", some 7⟩], quote := "starts the subscription process by entering" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s344.8», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s344.8», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s344.8», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s344.8», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s344.8», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s344.8», "c", some 7⟩, rules := [{ kind := .prohibition, who := "subscriber", what := "cancel subscription", exc := ["established unrelated to creating cost-free option"], quote := "You cannot cancel a subscription unless" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s344.8», "d", some 8⟩, rules := [{ kind := .permission, who := "subscriber", what := "change subscription principal by up to 10 percent before 3 p.m.", quote := "You can change a subscription on" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s344.8», "e", some 9⟩, rules := [{ kind := .duty, who := "subscriber", what := "complete subscription complying with required electronic details and certifications", refs := [⟨UsLaw.Cfr.T31.«s344.8», "e/1", some 10⟩, ⟨UsLaw.Cfr.T31.«s344.8», "e/2", some 11⟩, ⟨UsLaw.Cfr.T31.«s344.8», "e/3", some 12⟩, ⟨UsLaw.Cfr.T31.«s344.8», "e/4", some 13⟩, ⟨UsLaw.Cfr.T31.«s344.8», "e/5", some 14⟩, ⟨UsLaw.Cfr.T31.«s344.8», "e/6", some 15⟩, ⟨UsLaw.Cfr.T31.«s344.8», "e/7", some 16⟩, ⟨UsLaw.Cfr.T31.«s344.2», "e/1", some 7⟩, ⟨UsLaw.Cfr.T31.«s344.2», "e/2/i", some 9⟩, ⟨UsLaw.Cfr.T31.«s344.2», "e/4", some 14⟩], quote := "completed subscription must" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s344.8», "e/1", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s344.8», "e/2", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s344.8», "e/3", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s344.8», "e/4", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s344.8», "e/5", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s344.8», "e/6", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s344.8», "e/7", some 16⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s344_9 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s344.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s344.9», "a", some 0⟩, rules := [{ kind := .permission, who := "owner", what := "redeem Demand Deposit securities by timely advance notice", refs := [⟨UsLaw.Cfr.T31.«s344.9», "a/1", some 1⟩, ⟨UsLaw.Cfr.T31.«s344.9», "a/2", some 2⟩, ⟨UsLaw.Cfr.T31.«s344.9», "a/3", some 3⟩], quote := "Demand Deposit securities can be redeemed" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s344.9», "a/1", some 1⟩, rules := [{ kind := .duty, who := "owner", what := "provide request at least one business day prior for <=$10M", amt := "<=$10,000,000", refs := [⟨UsLaw.Cfr.T31.«s344.9», "a", some 0⟩], quote := "One business day before the requested" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s344.9», "a/2", some 2⟩, rules := [{ kind := .duty, who := "owner", what := "provide request at least three business days prior for $10M-$500M", amt := ">$10,000,000 and <$500,000,000", refs := [⟨UsLaw.Cfr.T31.«s344.9», "a", some 0⟩], quote := "Three business days before the requested" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s344.9», "a/3", some 3⟩, rules := [{ kind := .duty, who := "owner", what := "provide request at least five business days prior for >=$500M", amt := ">=$500,000,000", refs := [⟨UsLaw.Cfr.T31.«s344.9», "a", some 0⟩], quote := "Five business days before the requested" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s344.9», "b", some 4⟩, rules := [{ kind := .permission, who := "owner", what := "request partial redemptions in any amount", exc := ["balance under $1,000 must redeem in total"], quote := "You may request partial redemptions in" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s344.9», "c", some 5⟩, rules := [{ kind := .duty, who := "authorized official", what := "submit electronic request via SLGSafe by 3 p.m. Eastern", quote := "official authorized to redeem the securities" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s346_0 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s346.0»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s346.0», "", none⟩, rules := [{ kind := .power, who := "Secretary of the Treasury", what := "offer United States Individual Retirement Bonds for sale", when := "January 1, 1975 to April 30, 1982", quote := "offers for sale, beginning January 1," },
+        { kind := .right, who := "individuals eligible for retirement savings deductions", what := "invest in United States Individual Retirement Bonds", when := "January 1, 1975 to April 30, 1982", quote := "available for investment only to individuals" }] }],
+    worded := [none] }
+
+noncomputable def c_s346_1 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s346.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s346.1», "a", some 0⟩, rules := [{ kind := .effect, who := "Individual Retirement Bonds", what := "issued at par", quote := "will be issued at par." }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s346.1», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Individual Retirement Bonds", what := "earn 6 percent per annum compounded semiannually", when := "issue dates January 1, 1975 through July 1, 1979", amt := "6 percent", quote := "6 percent per annum, compounded semiannually" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s346.1», "a/2", some 2⟩, rules := [{ kind := .effect, who := "Individual Retirement Bonds", what := "earn 6.5 percent per annum compounded semiannually", when := "issue dates August 1, 1979 through October 1, 1980", amt := "6.5 percent", quote := "6.5. percent per annum, compounded" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s346.1», "a/3", some 3⟩, rules := [{ kind := .effect, who := "Individual Retirement Bonds", what := "earn 8 percent per annum compounded semiannually", when := "issue dates November 1, 1980 through September 1, 1981", amt := "8 percent", quote := "8 percent per annum, compounded semiannually" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s346.1», "a/4", some 4⟩, rules := [{ kind := .effect, who := "Individual Retirement Bonds", what := "earn 9 percent per annum compounded semiannually", when := "issue dates October 1, 1981 or thereafter", amt := "9 percent", quote := "9 percent per annum, compounded semiannually" },
+        { kind := .effect, who := "Individual Retirement Bonds", what := "interest paid only upon redemption until redemption or maturity", quote := "Interest will be paid only upon" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s346.1», "b", some 5⟩, rules := [{ kind := .effect, who := "Individual Retirement Bonds", what := "mature at owner age 70 1/2 or 5 years post-death", quote := "maturity date of any bond issued" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s346.1», "b/1", some 6⟩, rules := [{ kind := .effect, who := "Individual Retirement Bonds", what := "investment yield ceases at accrual date preceding 70 1/2 years", quote := "first day of the seventh (7th)" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s346.1», "b/2", some 7⟩, rules := [{ kind := .effect, who := "Individual Retirement Bonds", what := "investment yield ceases at accrual date preceding 60 months post-death", quote := "first day of the sixtieth (60th)" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s346.1», "c", some 8⟩, rules := [{ kind := .effect, who := "Individual Retirement Bonds", what := "available only in registered form in denominations $50, $75, $100, $500", amt := "$50, $75, $100, $500", quote := "available only in registered form and" },
+        { kind := .duty, who := "issuing agent", what := "enter issue date and imprint validating stamp on bond", when := "at time of issue", quote := "issuing agent will enter in the" },
+        { kind := .effect, who := "Individual Retirement Bonds", what := "interest accrues beginning on issue date", quote := "determine the date from which interest" },
+        { kind := .effect, who := "Individual Retirement Bonds", what := "valid only if payment received, duly inscribed, dated, stamped, delivered", quote := "valid only if an authorized issuing" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s346_10 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s346.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s346.10», "a", some 0⟩, rules := [{ kind := .duty, who := "Bureau of the Fiscal Service", what := "reissue bond to add, eliminate, or substitute beneficiary", cond := ["requested on Form PD 3564"], refs := [⟨UsLaw.Cfr.T31.«s346.10», "a", some 0⟩], quote := "An Individual Retirement Bond will be reissued" },
+        { kind := .exemption, who := "beneficiary", what := "not require consent for removal from bond registration", quote := "No consent will be required to support" },
+        { kind := .effect, who := "request for reissue", what := "treat request for reissue as ineffective", cond := ["owner dies", "notice received before delivery"], refs := [⟨UsLaw.Cfr.T31.«s346.10», "a", some 0⟩], quote := "such request shall be treated as ineffective" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s346.10», "b", some 1⟩, rules := [{ kind := .duty, who := "Bureau of the Fiscal Service", what := "reissue bond upon error or legal change of name", cond := ["appropriate request submitted"], refs := [⟨UsLaw.Cfr.T31.«s346.10», "b", some 1⟩], quote := "Reissue of an Individual Retirement Bond will be made" },
+        { kind := .procedure, who := "applicant", what := "obtain reissue procedure information from Federal Reserve Bank or Bureau", refs := [⟨UsLaw.Cfr.T31.«s346.10», "b", some 1⟩], quote := "Information as to the procedure to be followed" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s346_11 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s346.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s346.11», "", none⟩, rules := [{ kind := .prohibition, who := "United States", what := "recognize representative designation to request payment or reissue", exc := ["provided in these regulations"], refs := [⟨UsLaw.Cfr.T31.«s346.9», "", none⟩], quote := "No designation of an attorney, agent, or other representative" }] }],
+    worded := [none] }
+
+noncomputable def c_s346_12 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s346.12»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s346.12», "", none⟩, rules := [{ kind := .duty, who := "Bureau of the Fiscal Service", what := "grant relief upon identification and proof of loss", cond := ["bond lost, stolen, or destroyed"], refs := [⟨UsLaw.Cfr.T31.«s346.12», "", none⟩], quote := "relief will be granted upon identification" },
+        { kind := .procedure, who := "applicant", what := "furnish bond description and send report of loss", refs := [⟨UsLaw.Cfr.T31.«s346.12», "", none⟩], quote := "A description of the bond by denomination" },
+        { kind := .duty, who := "Bureau of the Fiscal Service", what := "give full instructions for obtaining substitute bonds or payment", when := "after report received", refs := [⟨UsLaw.Cfr.T31.«s346.12», "", none⟩], quote := "Full instructions for obtaining substitute bonds" }] }],
+    worded := [none] }
+
+noncomputable def c_s346_13 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s346.13»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s346.13», "", none⟩, rules := [{ kind := .effect, who := "Individual Retirement Bond", what := "be subject to tax treatment under IRC section 409", refs := [⟨UsLaw.Cfr.T31.«s346.13», "", none⟩], quote := "The tax treatment provided under section 409" },
+        { kind := .effect, who := "Individual Retirement Bond", what := "be subject to estate, inheritance, or excise taxes", refs := [⟨UsLaw.Cfr.T31.«s346.13», "", none⟩], quote := "The bonds are subject to estate, inheritance" },
+        { kind := .exemption, who := "Individual Retirement Bond", what := "exempt from state, municipal, or local taxes on principal or interest", refs := [⟨UsLaw.Cfr.T31.«s346.13», "", none⟩], quote := "exempt from all taxation now or hereafter imposed" },
+        { kind := .procedure, who := "taxpayer", what := "direct federal tax inquiries to District Director of Internal Revenue", refs := [⟨UsLaw.Cfr.T31.«s346.13», "", none⟩], quote := "Inquiry concerning the application of any Federal tax" }] }],
+    worded := [none] }
+
+noncomputable def c_s346_14 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s346.14»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s346.14», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s346.14», "a", some 0⟩, rules := [{ kind := .permission, who := "postmaster, acting postmaster, inspector-in-charge, or designated clerk", what := "certify requests for payment or transactions", refs := [⟨UsLaw.Cfr.T31.«s346.14», "", none⟩], quote := "Any postmaster, acting postmaster, or inspector-in-charge" },
+        { kind := .procedure, who := "designated post office official or clerk", what := "certify in postmaster name and authenticate with dating stamp", refs := [⟨UsLaw.Cfr.T31.«s346.14», "a", some 0⟩], quote := "should certify in the name of the postmaster" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s346.14», "b", some 1⟩, rules := [{ kind := .permission, who := "bank or trust company officer or designated employee", what := "certify requests for payment or transactions", refs := [⟨UsLaw.Cfr.T31.«s346.14», "", none⟩], quote := "Any officer of a Federal Reserve Bank" },
+        { kind := .procedure, who := "bank officer or designated employee", what := "authenticate certification by corporate seal or Series E dating stamp", refs := [⟨UsLaw.Cfr.T31.«s346.14», "b", some 1⟩], quote := "should be authenticated by either a legible imprint" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s346.14», "c", some 2⟩, rules := [{ kind := .permission, who := "officer of Series E issuing agent", what := "certify requests for payment or transactions", refs := [⟨UsLaw.Cfr.T31.«s346.14», "", none⟩], quote := "Any officer of a corporation or any other organization" },
+        { kind := .duty, who := "officer of Series E issuing agent", what := "authenticate certification by legible imprint of dating stamp", refs := [⟨UsLaw.Cfr.T31.«s346.14», "c", some 2⟩], quote := "All certifications by such officers must be authenticated" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s346.14», "d", some 3⟩, rules := [{ kind := .permission, who := "diplomatic officer, consular officer, or foreign branch officer", what := "certify requests in foreign countries", refs := [⟨UsLaw.Cfr.T31.«s346.14», "", none⟩], quote := "requests may be signed in the presence of" },
+        { kind := .permission, who := "notary or officer authorized to administer oaths", what := "certify requests if United States officer unavailable", cond := ["official character certified by diplomatic or consular officer"], refs := [⟨UsLaw.Cfr.T31.«s346.14», "d", some 3⟩], quote := "requests may be signed in the presence of and be certified by a notary" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s346.14», "e", some 4⟩, rules := [{ kind := .power, who := "Commissioner of Fiscal Service or Federal Reserve Bank", what := "make special certification provision when authorized officers inaccessible", refs := [⟨UsLaw.Cfr.T31.«s346.14», "", none⟩], quote := "is authorized to make special provision for certification" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s346_15 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s346.15»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s346.15», "a", some 0⟩, rules := [{ kind := .effect, who := "Individual Retirement Bond", what := "be subject to Department of the Treasury Circular No. 300", refs := [⟨UsLaw.Cfr.T31.«s346.15», "a", some 0⟩], quote := "All Individual Retirement Bonds shall be subject" },
+        { kind := .procedure, who := "person", what := "obtain copies of general regulations from Federal Reserve Bank or Treasury", refs := [⟨UsLaw.Cfr.T31.«s346.15», "a", some 0⟩], quote := "Copies of the general regulations may be obtained" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s346.15», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary of the Treasury", what := "reject purchase applications or refuse bond issuance", cond := ["deemed in the public interest"], refs := [⟨UsLaw.Cfr.T31.«s346.15», "b", some 1⟩], quote := "reserves the right to reject any application" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s346.15», "c", some 2⟩, rules := [{ kind := .power, who := "Secretary of the Treasury", what := "require additional evidence or indemnity bond", refs := [⟨UsLaw.Cfr.T31.«s346.15», "c", some 2⟩], quote := "may require such additional evidence as may" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s346.15», "d", some 3⟩, rules := [{ kind := .power, who := "Secretary of the Treasury", what := "waive or modify circular provisions", exc := ["inconsistent with law, impairs rights, or causes expense"], refs := [⟨UsLaw.Cfr.T31.«s346.15», "d", some 3⟩], quote := "reserves the right, in his discretion, to waive" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s346.15», "e", some 4⟩, rules := [{ kind := .power, who := "Federal Reserve Banks and Branches", what := "perform services requested by Secretary as fiscal agents", refs := [⟨UsLaw.Cfr.T31.«s346.15», "e", some 4⟩], quote := "are authorized to perform such services as may" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s346.15», "f", some 5⟩, rules := [{ kind := .power, who := "Secretary of the Treasury", what := "supplement or amend circular terms at any time", refs := [⟨UsLaw.Cfr.T31.«s346.15», "f", some 5⟩], quote := "may at any time, or from time to time" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s346_2 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s346.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s346.2», "a", some 0⟩, rules := [{ kind := .effect, who := "Individual Retirement Bonds", what := "registration limited to natural persons in single or beneficiary form", quote := "registration of Individual Retirement Bonds is" },
+        { kind := .prohibition, who := "registered owner", what := "designate more than one beneficiary on a bond", quote := "No more than one beneficiary may" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s346.2», "b", some 1⟩, rules := [{ kind := .effect, who := "Individual Retirement Bonds", what := "inscription shows owner name, address, birthdate, and beneficiary name", quote := "inscription on the face of each" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s346_3 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s346.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s346.3», "a", some 0⟩, rules := [{ kind := .permission, who := "purchaser", what := "purchase bonds over-the-counter or by mail from specified agencies", quote := "may be purchased over-the-counter or" },
+        { kind := .power, who := "Federal Reserve Banks and Branches and Treasury Department", what := "issue Individual Retirement Bonds", quote := "only the Federal Reserve Banks and" },
+        { kind := .effect, who := "Individual Retirement Bonds", what := "dating governed by date application and payment received by agency", quote := "date of receipt of the application" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s346.3», "b", some 1⟩, rules := [{ kind := .procedure, who := "purchaser", what := "apply on Form PD 4345 with remittance drawn to designated entity", quote := "Applications for the purchase of Individual" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s346.3», "c", some 2⟩, rules := [{ kind := .duty, who := "United States", what := "deliver bonds in person or by mail to purchaser address", scope := "US, territories, possessions, Puerto Rico, Canal Zone", quote := "Delivery of bonds will be made" },
+        { kind := .prohibition, who := "United States", what := "deliver bonds by mail outside authorized geographic scope", quote := "No mail deliveries elsewhere will be" },
+        { kind := .duty, who := "United States", what := "deliver bonds to directed US address if owner resides abroad", cond := ["registered owner temporarily resides abroad"], quote := "delivered to such address in the" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s346_4 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s346.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s346.4», "", none⟩, rules := [{ kind := .duty, who := "issuing agent", what := "furnish copy of Form PD 4345 to purchaser", when := "at time bond is issued", quote := "issuing agent will furnish therewith to" }] }],
+    worded := [none] }
+
+noncomputable def c_s346_5 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s346.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s346.5», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s346.5», "a/1", some 1⟩, rules := [{ kind := .effect, who := "individual electing under section 219", what := "bond purchases limited to lesser of 15% earned income or $1,500", exc := ["b"], amt := "$1,500", quote := "may not exceed 15 percent of" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s346.5», "a/2", some 2⟩, rules := [{ kind := .effect, who := "individual electing under section 220", what := "total purchases limited to lesser of 15% earned income or $1,750", exc := ["b"], amt := "$1,750", quote := "may not exceed 15 percent of" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s346.5», "b", some 3⟩, rules := [{ kind := .exemption, who := "rollover bond purchases", what := "exempt from annual purchase limitations", refs := [⟨UsLaw.Cfr.T31.«s346.5», "a", some 0⟩], quote := "above limitations do not apply to" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s346_6 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s346.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s346.6», "", none⟩, rules := [{ kind := .prohibition, who := "bondholder", what := "transfer, sell, discount, or pledge Individual Retirement Bonds", quote := "not transferable, and may not be" }] }],
+    worded := [none] }
+
+noncomputable def c_s346_7 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s346.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s346.7», "", none⟩, rules := [{ kind := .effect, who := "court", what := "judicial determination giving effect to voluntary transfer inter vivos not recognized", quote := "No judicial determination will be recognized" },
+        { kind := .effect, who := "claim against owner", what := "recognized when established by valid judicial proceedings", exc := ["payment to purchaser or officer before eligible redemption"], quote := "claim against a registered owner will" },
+        { kind := .effect, who := "Department of the Treasury", what := "will not accept adverse claims or protect non-possessory litigants", quote := "Neither the Department of the Treasury" }] }],
+    worded := [none] }
+
+noncomputable def c_s346_8 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s346.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s346.8», "a", some 0⟩, rules := [{ kind := .right, who := "registered owner", what := "redeem Individual Retirement Bond during first 12 months without interest", when := "during first 12 months of issue date", quote := "redeemable at any time during the" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s346.8», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s346.8», "b/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s346.8», "b/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s346.8», "b/iii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s346.8», "b/iv", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s346.8», "b/v", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s346.8», "b/vi", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s346.8», "b/vii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s346.8», "b/viii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s346.8», "b/ix", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s346.8», "c", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s346.8», "c/i", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s346.8», "c/ii", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s346.8», "c/iii", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s346.8», "c/iv", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s346.8», "c/v", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s346.8», "c/vi", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s346.8», "d", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s346.8», "e", some 21⟩, rules := [{ kind := .right, who := "registered owner", what := "partially redeem bond over $50 face value in authorized denominations", exc := ["after death of registered owner"], amt := "> $50", quote := "may be redeemed in part, at" },
+        { kind := .duty, who := "issuing agent", what := "reissue remainder of bond as of original issue date", when := "upon partial redemption", quote := "remainder will be reissued as of" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s346.8», "d/1", some 19⟩, rules := [{ kind := .procedure, who := "registered owner", what := "present bond with certified request for payment to designated office", quote := "presented, with the request for payment" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s346.8», "d/2", some 20⟩, rules := [{ kind := .procedure, who := "representative of owner's estate", what := "present bond with certified request and qualification proof", quote := "presented, with the request signed as" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 21] }
+
+noncomputable def c_s346_9 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s346.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s346.9», "a", some 0⟩, rules := [{ kind := .effect, who := "bond proceeds", what := "paid in order of precedence: executor, widow(er), children, parents, next-of-kin", cond := ["owner dies and beneficiary absent or predeceased"], refs := [⟨UsLaw.Cfr.T31.«s346.9», "a/1", some 1⟩, ⟨UsLaw.Cfr.T31.«s346.9», "a/2", some 2⟩, ⟨UsLaw.Cfr.T31.«s346.9», "a/3", some 3⟩, ⟨UsLaw.Cfr.T31.«s346.9», "a/4", some 4⟩, ⟨UsLaw.Cfr.T31.«s346.9», "a/5", some 5⟩], quote := "paid in the following order of" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s346.9», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s346.9», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s346.9», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s346.9», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s346.9», "a/5", some 5⟩, rules := [{ kind := .procedure, who := "claimant", what := "submit certified death certificate, applications, and bonds to designated offices", refs := [⟨UsLaw.Cfr.T31.«s346.9», "a/1", some 1⟩, ⟨UsLaw.Cfr.T31.«s346.9», "a/2", some 2⟩, ⟨UsLaw.Cfr.T31.«s346.9», "a/3", some 3⟩, ⟨UsLaw.Cfr.T31.«s346.9», "a/4", some 4⟩], quote := "Payment of bonds under paragraph (a)(1)" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s346.9», "b", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s346.9», "b/1", some 7⟩, rules := [{ kind := .right, who := "surviving designated beneficiary", what := "receive bond payment upon presentation and surrendered request", cond := ["designated beneficiary survived owner"], quote := "To the designated beneficiary upon his" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s346.9», "b/2", some 8⟩, rules := [{ kind := .effect, who := "bond proceeds", what := "paid in precedence of (a)(1)–(5) to beneficiary's successors", cond := ["beneficiary survived owner but died before presentment"], refs := [⟨UsLaw.Cfr.T31.«s346.9», "a/1", some 1⟩, ⟨UsLaw.Cfr.T31.«s346.9», "a/2", some 2⟩, ⟨UsLaw.Cfr.T31.«s346.9», "a/3", some 3⟩, ⟨UsLaw.Cfr.T31.«s346.9», "a/4", some 4⟩, ⟨UsLaw.Cfr.T31.«s346.9», "a/5", some 5⟩], quote := "payment will be made in the" },
+        { kind := .procedure, who := "claimant", what := "submit owner and beneficiary death certificates and present bond", quote := "duly certified copy of the registered" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s346.9», "c", some 9⟩, rules := [{ kind := .effect, who := "Department of the Treasury", what := "discharge of bond obligation under precedence rules is final", refs := [⟨UsLaw.Cfr.T31.«s346.9», "a", some 0⟩, ⟨UsLaw.Cfr.T31.«s346.9», "b", some 6⟩], quote := "discharge of the obligation in accordance" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s347_0 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s347.0»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s347.0», "", none⟩, rules := [{ kind := .power, who := "Secretary of the Treasury", what := "offer retirement savings bonds to IRA and Auto-IRA custodians", refs := [⟨UsLaw.Cfr.T31.«s347.0», "", none⟩], quote := "offers retirement savings bonds to the IRA custodian" },
+        { kind := .effect, who := "retirement savings bond", what := "issue to and be held by custodians for participants", refs := [⟨UsLaw.Cfr.T31.«s347.0», "", none⟩], quote := "The nonmarketable bonds are issued to and held" },
+        { kind := .power, who := "Fiscal Assistant Secretary", what := "act on behalf of Secretary on Part 347 matters", refs := [⟨UsLaw.Cfr.T31.«s347.0», "", none⟩], quote := "is authorized to act on behalf of the Secretary" },
+        { kind := .power, who := "Commissioner of the Fiscal Service", what := "administer Part 347 through Bureau of the Fiscal Service", refs := [⟨UsLaw.Cfr.T31.«s347.0», "", none⟩], quote := "is delegated the responsibility to administer this part" }] }],
+    worded := [none] }
+
+noncomputable def c_s347_1 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s347.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s347.1», "", none⟩, rules := [{ kind := .effect, who := "Part 347 regulations", what := "apply to retirement savings bonds issued to custodians", refs := [⟨UsLaw.Cfr.T31.«s347.1», "", none⟩], quote := "The regulations in this part apply to retirement" }] }],
+    worded := [none] }
+
+noncomputable def c_s347_10 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s347.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s347.10», "a", some 0⟩, rules := [{ kind := .effect, who := "retirement savings bond", what := "issue solely to IRA custodian for Treasury program", refs := [⟨UsLaw.Cfr.T31.«s347.10», "a", some 0⟩], quote := "Retirement savings bonds are issued to the IRA" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s347.10», "b", some 1⟩, rules := [{ kind := .power, who := "Bureau of the Fiscal Service", what := "reissue bonds to successor IRA custodian", cond := ["Fiscal Service designates successor IRA custodian"], refs := [⟨UsLaw.Cfr.T31.«s347.10», "b", some 1⟩], quote := "Fiscal Service may reissue retirement savings bonds" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s347_11 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s347.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s347.11», "", none⟩, rules := [{ kind := .duty, who := "IRA custodian", what := "credit retirement savings bond to single Roth IRA", refs := [⟨UsLaw.Cfr.T31.«s347.11», "", none⟩], quote := "Each retirement savings bond issued to the IRA" }] }],
+    worded := [none] }
+
+noncomputable def c_s347_12 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s347.12»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s347.12», "", none⟩, rules := [{ kind := .effect, who := "calendar year bond addition", what := "limit by applicable annual Internal Revenue Code limits", refs := [⟨UsLaw.Cfr.T31.«s347.12», "", none⟩], quote := "The amount that initially may be contributed" },
+        { kind := .prohibition, who := "IRA custodian", what := "hold retirement savings bond exceeding $15,000 in participant IRA", amt := "$15,000", refs := [⟨UsLaw.Cfr.T31.«s347.12», "", none⟩], quote := "shall not exceed $15,000." }] }],
+    worded := [none] }
+
+noncomputable def c_s347_13 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s347.13»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s347.13», "", none⟩, rules := [{ kind := .power, who := "Bureau of the Fiscal Service", what := "establish minimum amounts for contributions to retirement savings bond", refs := [⟨UsLaw.Cfr.T31.«s347.13», "", none⟩], quote := "Fiscal Service is authorized to establish minimum" }] }],
+    worded := [none] }
 
 noncomputable def c_s347_14 : Coverage :=
   { sec := UsLaw.Cfr.T31.«s347.14»,
@@ -192,6 +497,456 @@ noncomputable def c_s348_3 : Coverage :=
         { kind := .power, who := "Secretary of the Treasury", what := "supplement or amend terms of regulations", quote := "supplement or amend the terms of" }] }],
     worded := [none] }
 
+noncomputable def c_s35_1 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s35.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s35.1», "", none⟩, rules := [{ kind := .purpose, who := "Treasury", what := "implement sections 602 and 603 of Social Security Act", quote := "This part implements sections 602" }] }],
+    worded := [none] }
+
+noncomputable def c_s35_10 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s35.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s35.10», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "identify amount used in violation of § 35.5, 35.6, 35.7", when := "prior to December 31, 2026", refs := [⟨UsLaw.Cfr.T31.«s35.5», "", none⟩, ⟨UsLaw.Cfr.T31.«s35.6», "", none⟩, ⟨UsLaw.Cfr.T31.«s35.7», "", none⟩], quote := "may be identified at any time" },
+        { kind := .duty, who := "recipient", what := "calculate and report amounts used in violation of § 35.8", when := "annually", refs := [⟨UsLaw.Cfr.T31.«s35.8», "", none⟩], quote := "must calculate and report any amounts" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.10», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.10», "b/2/i", some 6⟩, rules := [{ kind := .effect, who := "Secretary", what := "calculate recoupment as lesser of § 35.8(c) amount and funds received", cond := ["violation of § 35.8"], refs := [⟨UsLaw.Cfr.T31.«s35.8», "", none⟩, ⟨UsLaw.Cfr.T31.«s35.8», "c", some 10⟩, ⟨UsLaw.Cfr.T31.«s35.10», "b/2/ii", some 7⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.10», "b/2/ii", some 7⟩, rules := [{ kind := .effect, who := "Secretary", what := "calculate recoupment as lesser of § 35.8(c) amount and funds received", cond := ["violation of § 35.8"], refs := [⟨UsLaw.Cfr.T31.«s35.8», "", none⟩, ⟨UsLaw.Cfr.T31.«s35.8», "c", some 10⟩, ⟨UsLaw.Cfr.T31.«s35.10», "b/2/i", some 6⟩], quote := "amount of funds received by such" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.10», "c", some 8⟩, rules := [{ kind := .duty, who := "Treasury", what := "provide initial written notice and explanation of recoupment amount", cond := ["Secretary calculates recoupment under paragraph (b)"], refs := [⟨UsLaw.Cfr.T31.«s35.10», "b", some 3⟩], quote := "will provide the recipient an initial" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.10», "d", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.10», "d/1", some 10⟩, rules := [{ kind := .permission, who := "recipient", what := "submit written request for reconsideration of recoupment amount", when := "within 60 days of initial notice", refs := [⟨UsLaw.Cfr.T31.«s35.10», "c", some 8⟩, ⟨UsLaw.Cfr.T31.«s35.10», "d/2", some 11⟩], quote := "may submit a written request" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.10», "d/2", some 11⟩, rules := [{ kind := .duty, who := "recipient", what := "include explanation, supporting reasons, and additional information in request", cond := ["requesting reconsideration under paragraph (d)"], refs := [⟨UsLaw.Cfr.T31.«s35.10», "d/1", some 10⟩], quote := "discussion of supporting reasons, along with" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.10», "e", some 12⟩, rules := [{ kind := .duty, who := "Secretary", what := "notify recipient of decision affirming, withdrawing, or modifying recoupment", when := "within 60 days of request or deadline", refs := [⟨UsLaw.Cfr.T31.«s35.10», "d", some 9⟩], quote := "recipient will be notified of the" },
+        { kind := .duty, who := "recipient", what := "exhaust subpart procedures prior to seeking judicial review", refs := [⟨UsLaw.Cfr.T31.«s35.10», "", none⟩], quote := "must invoke and exhaust the procedures" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.10», "f", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.10», "f/1", some 14⟩, rules := [{ kind := .duty, who := "recipient", what := "repay amounts subject to recoupment", cond := ["recipient does not request reconsideration"], when := "within 120 days of recoupment notice", refs := [⟨UsLaw.Cfr.T31.«s35.10», "c", some 8⟩, ⟨UsLaw.Cfr.T31.«s35.10», "d", some 9⟩], quote := "Within 120 calendar days of receipt of the notice" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.10», "f/2", some 15⟩, rules := [{ kind := .duty, who := "recipient", what := "repay amounts subject to recoupment", cond := ["recipient requests reconsideration"], when := "within 120 days of decision", refs := [⟨UsLaw.Cfr.T31.«s35.10», "d", some 9⟩, ⟨UsLaw.Cfr.T31.«s35.10», "e", some 12⟩], quote := "Within 120 calendar days of receipt of the Secretary's" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.10», "g", some 16⟩, rules := [{ kind := .permission, who := "Secretary", what := "notify recipient of violations and provide consultation and remediation", when := "prior to seeking recoupment or other action", refs := [⟨UsLaw.Cfr.T31.«s35.10», "c", some 8⟩, ⟨UsLaw.Cfr.T31.«s35.10», "d", some 9⟩, ⟨UsLaw.Cfr.T31.«s35.10», "e", some 12⟩, ⟨UsLaw.Cfr.T31.«s35.10», "f", some 13⟩], quote := "may notify the recipient of potential" }] }],
+    worded := [some 0, some 3, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s35_11 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s35.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s35.11», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "withhold 50 percent of allocated funds", cond := ["unemployment rate less than two points above Feb 2020"], when := "until May 10, 2022 to 12 months from certification", quote := "will withhold 50 percent of the" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.11», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.11», "b/1", some 2⟩, rules := [{ kind := .duty, who := "State or Territory", what := "submit certification of required payment and compliant use", cond := ["seeking payment of withheld amount under paragraph (a)"], refs := [⟨UsLaw.Cfr.T31.«s35.11», "a", some 0⟩], quote := "must submit to the Secretary the" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.11», "b/2", some 3⟩, rules := [{ kind := .duty, who := "State or Territory", what := "submit any required unfiled reports under this part", cond := ["seeking payment of withheld amount under paragraph (a)"], refs := [⟨UsLaw.Cfr.T31.«s35.11», "a", some 0⟩], quote := "Any reports required to be filed" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s35_12 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s35.12»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s35.12», "a", some 0⟩, rules := [{ kind := .duty, who := "State or Territory", what := "distribute payment to nonentitlement units without debt offset", quote := "shall distribute the amount of the" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.12», "b", some 1⟩, rules := [{ kind := .prohibition, who := "State or Territory", what := "not pay nonentitlement unit in excess of 75 percent of budget", amt := "75% of budget as of Jan 27, 2020", refs := [⟨UsLaw.Cfr.T31.«s35.12», "a", some 0⟩], quote := "may not make a payment to" },
+        { kind := .definition, who := "most recent budget", what := "total annual budget in effect as of January 27, 2020", quote := "most recent budget shall mean the" },
+        { kind := .duty, who := "State or Territory", what := "permit expenditure certification if no formal budget as of Jan 27, 2020", quote := "shall permit a nonentitlement unit of" },
+        { kind := .permission, who := "State or Territory", what := "rely on expenditure certification for complying with this section", quote := "may rely on such certification for" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.12», "c", some 2⟩, rules := [{ kind := .duty, who := "State or Territory", what := "distribute county payment to units of general local government", quote := "shall distribute the amount of the" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.12», "d", some 3⟩, rules := [{ kind := .prohibition, who := "State or Territory", what := "not place additional conditions or requirements on distributions", quote := "may not place additional conditions or" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s35_2 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s35.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s35.2», "", none⟩, rules := [{ kind := .effect, who := "31 CFR part 35", what := "applies to specified entities accepting section 602 or 603 funds", quote := "This part applies to states," }] }],
+    worded := [none] }
+
+noncomputable def c_s35_20 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s35.20»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s35.20», "a", some 0⟩, rules := [{ kind := .purpose, who := "Treasury", what := "establish executive compensation, dividend, and buyback restrictions under ECIP", quote := "establishes restrictions on executive compensation" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.20», "b", some 1⟩, rules := [{ kind := .effect, who := "subpart", what := "applies on consolidated basis to specified institutions issuing ECIP instruments", refs := [⟨UsLaw.Cfr.T31.«s35.21», "", none⟩], quote := "applies on a consolidated basis to" },
+        { kind := .duty, who := "ECIP recipient", what := "comply with requirements of this subpart during ECIP period", refs := [⟨UsLaw.Cfr.T31.«s35.21», "", none⟩], quote := "must comply with the requirements of" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.20», "c", some 2⟩, rules := [{ kind := .effect, who := "subpart", what := "does not limit banking agency authority under other law", quote := "Nothing in this subpart shall be" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s35_21 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s35.21»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s35.21», "", none⟩, rules := [{ kind := .effect, who := "terms", what := "have same meaning as in relevant statutes unless modified", quote := "have the same meaning as set" },
+        { kind := .definition, who := "Act", what := "Community Development Banking and Financial Institutions Act of 1994", quote := "Act means the Community Development" },
+        { kind := .definition, who := "Appropriate Federal banking agency", what := "meaning in 12 U.S.C. 1813 and NCUA for credit unions", refs := [⟨UsLaw.Usc.T12.«s1813», "", none⟩], quote := "Appropriate Federal banking agency has the" },
+        { kind := .definition, who := "Capital distributions", what := "dividends, non-senior security payments, redemptions, repurchases, or similar", refs := [⟨UsLaw.Cfr.T31.«s35.21», "1", some 0⟩, ⟨UsLaw.Cfr.T31.«s35.21», "2", some 1⟩, ⟨UsLaw.Cfr.T31.«s35.21», "3", some 2⟩, ⟨UsLaw.Cfr.T31.«s35.21», "4", some 3⟩, ⟨UsLaw.Cfr.T31.«s35.21», "5", some 4⟩], quote := "Capital distributions means:" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.21», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.21», "2", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.21», "3", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.21», "4", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.21», "5", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.21», "5/i", some 5⟩, rules := [{ kind := .exemption, who := "Capital distributions", what := "excludes ESOP share redemptions or repurchases required by ERISA", refs := [⟨UsLaw.Cfr.T31.«s35.21», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.21», "5/ii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.21», "5/ii/A", some 7⟩, rules := [{ kind := .exemption, who := "Capital distributions", what := "excludes ordinary dividends and interest on credit union member accounts", refs := [⟨UsLaw.Cfr.T31.«s35.21», "", none⟩], quote := "Payments of dividends and interest" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.21», "5/ii/B", some 8⟩, rules := [{ kind := .exemption, who := "Capital distributions", what := "excludes redemptions of credit union membership share interests", refs := [⟨UsLaw.Cfr.T31.«s35.21», "", none⟩], quote := "Redemptions of membership share interests" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.21», "5/iii", some 9⟩, rules := [{ kind := .exemption, who := "Capital distributions", what := "excludes non-senior security redemptions funded by replacement non-senior securities", refs := [⟨UsLaw.Cfr.T31.«s35.21», "", none⟩, ⟨UsLaw.Cfr.T31.«s35.23», "b", some 3⟩], quote := "redemptions or repurchases of non-senior" },
+        { kind := .definition, who := "ECIP", what := "Emergency Capital Investment Program under Act section 104A", quote := "ECIP means the Emergency Capital" },
+        { kind := .definition, who := "ECIP investment", what := "preferred stock, subordinated debt, or instrument issued under ECIP", quote := "ECIP investment means any preferred" },
+        { kind := .definition, who := "ECIP investment agreement", what := "agreement between ECIP recipient and Treasury regarding ECIP investment", quote := "ECIP investment agreement means the" },
+        { kind := .definition, who := "ECIP investment date", what := "date ECIP recipient first issued an ECIP investment", quote := "ECIP investment date means the" },
+        { kind := .definition, who := "ECIP period", what := "period from investment date until redemption, transfer, or 10 years", quote := "ECIP period means the period" },
+        { kind := .definition, who := "ECIP recipient", what := "entity receiving capital investment under ECIP", quote := "ECIP recipient means any entity" },
+        { kind := .definition, who := "Excessive or luxury expenditures", what := "non-reasonable expenditures for entertainment, renovations, transport, gross-ups, or similar", refs := [⟨UsLaw.Cfr.T31.«s35.21», "5/iv", some 10⟩, ⟨UsLaw.Cfr.T31.«s35.21», "5/v", some 11⟩], quote := "Excessive or luxury expenditures means:" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.21», "5/iv", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.21», "5/v", some 11⟩, rules := [{ kind := .exemption, who := "Excessive or luxury expenditures", what := "excludes reasonable capital investments in technology and equipment", refs := [⟨UsLaw.Cfr.T31.«s35.21», "5/iii", some 9⟩], quote := "reasonable capital investments in technology" },
+        { kind := .definition, who := "Excessive or luxury expenditures policy", what := "written standards addressing luxury expenditures and meeting specified requirements", refs := [⟨UsLaw.Cfr.T31.«s35.21», "6", some 12⟩], quote := "Excessive or luxury expenditures policy means" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.21», "6", some 12⟩, rules := [{ kind := .definition, who := "FDIC", what := "Federal Deposit Insurance Corporation", quote := "FDIC means the Federal Deposit" },
+        { kind := .definition, who := "Federal Reserve Board", what := "Board of Governors of the Federal Reserve System", quote := "Federal Reserve Board means the" },
+        { kind := .definition, who := "NCUA", what := "National Credit Union Administration", quote := "NCUA means the National Credit" },
+        { kind := .definition, who := "Non-senior security", what := "equity or instrument pari passu with or junior to ECIP", quote := "Non-senior security means any equity" },
+        { kind := .definition, who := "OCC", what := "Office of the Comptroller of the Currency", quote := "OCC means the Office of" },
+        { kind := .definition, who := "Principal executive officer", what := "chief executive officer or individual performing similar function", quote := "Principal executive officer means the" },
+        { kind := .definition, who := "Principal financial officer", what := "chief financial officer or individual performing similar function", quote := "Principal financial officer means the" },
+        { kind := .definition, who := "Senior executive officer", what := "president, VP of principal unit, or policymaking officer", quote := "Senior executive officer means an" },
+        { kind := .definition, who := "Severance payment", what := "payment or benefit connected with employment termination except accrued benefits", quote := "Severance payment means any payment" },
+        { kind := .definition, who := "Total compensation", what := "all compensation other than severance payment provided to officer or employee", refs := [⟨UsLaw.Cfr.T31.«s35.21», "6", some 12⟩], quote := "Total compensation means all compensation" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s35_22 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s35.22»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s35.22», "a", some 0⟩, rules := [{ kind := .duty, who := "ECIP recipient", what := "ensure senior executive officer compensation is appropriate and not excessive", quote := "must ensure that the total compensation" },
+        { kind := .effect, who := "ECIP recipient", what := "deemed compliant with executive compensation rules if meeting specified standards", exc := ["informed otherwise by the Department of the Treasury"], refs := [⟨UsLaw.Cfr.T31.«s35.22», "a/1", some 1⟩, ⟨UsLaw.Cfr.T31.«s35.22», "a/2", some 2⟩, ⟨UsLaw.Cfr.T31.«s35.22», "a/3", some 3⟩, ⟨UsLaw.Cfr.T31.«s35.22», "a/4", some 4⟩], quote := "is considered to have satisfied the requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.22», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.22», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.22», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.22», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.22», "b", some 5⟩, rules := [{ kind := .prohibition, who := "ECIP recipient", what := "not make excessive severance payments to any senior executive officer", quote := "shall not make excessive severance payments" },
+        { kind := .effect, who := "ECIP recipient", what := "deemed compliant with severance payment rules if meeting specified standards", exc := ["informed otherwise by the Department of the Treasury"], refs := [⟨UsLaw.Cfr.T31.«s35.22», "b/1", some 6⟩, ⟨UsLaw.Cfr.T31.«s35.22», "b/2", some 7⟩], quote := "is considered to have satisfied the requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.22», "b/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.22», "b/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.22», "c/1", some 9⟩, rules := [{ kind := .duty, who := "ECIP recipient board of directors", what := "adopt, provide to Treasury and banking agency, and post luxury policy", when := "ninety days after ECIP investment date", quote := "must adopt an excessive or luxury expenditures" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.22», "c/2", some 10⟩, rules := [{ kind := .duty, who := "ECIP recipient board of directors", what := "provide and post material amendments to luxury expenditures policy", when := "within ninety days of adoption", quote := "must provide the amended policy" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.22», "c/3", some 11⟩, rules := [{ kind := .duty, who := "ECIP recipient", what := "maintain and disclose material amendments to luxury expenditures policy", exc := ["Treasury determines discontinuation not contrary to public interest"], when := "during the ECIP period", quote := "must maintain, and continue the disclosure" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.22», "d", some 12⟩, rules := [{ kind := .duty, who := "ECIP recipient", what := "obtain Treasury prior approval before materially changing compliance policies", refs := [⟨UsLaw.Cfr.T31.«s35.22», "a", some 0⟩, ⟨UsLaw.Cfr.T31.«s35.22», "b", some 5⟩, ⟨UsLaw.Cfr.T31.«s35.22», "c/1", some 9⟩], quote := "must obtain prior approval from the Department" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.22», "d/1", some 13⟩, rules := [{ kind := .procedure, who := "ECIP recipient", what := "submit material change request in writing describing change and impacts", when := "at least thirty days prior to effective date", quote := "must be submitted by an ECIP recipient" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.22», "d/2", some 14⟩, rules := [{ kind := .effect, who := "Treasury", what := "material change request deemed approved unless objected to or extension notified", when := "thirty days after complete request provided", quote := "will be deemed approved thirty days after" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s35_23 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s35.23»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s35.23», "a", some 0⟩, rules := [{ kind := .prohibition, who := "ECIP recipient", what := "not make capital distribution on non-senior security", exc := ["preferred dividends paid in full", "or non-preferred principal interest fully paid"], refs := [⟨UsLaw.Cfr.T31.«s35.23», "a/1", some 1⟩, ⟨UsLaw.Cfr.T31.«s35.23», "a/2", some 2⟩], quote := "shall not make any capital distribution" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.23», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.23», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.23», "b/1", some 4⟩, rules := [{ kind := .duty, who := "ECIP recipient", what := "obtain Treasury approval before capital distribution exceeding eligible distributable income", quote := "shall obtain the approval of the Department" },
+        { kind := .definition, who := "eligible distributable income", what := "reported YTD net income plus prior two years net income less distributions", quote := "means the sum of the ECIP recipient's" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.23», "b/2", some 5⟩, rules := [{ kind := .duty, who := "federally insured credit union ECIP recipient", what := "obtain Treasury prior approval for certain capital distributions", refs := [⟨UsLaw.Cfr.T31.«s35.23», "b/2/i", some 6⟩, ⟨UsLaw.Cfr.T31.«s35.23», "b/2/ii", some 7⟩], quote := "shall obtain the Department of the Treasury's prior approval" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.23», "b/2/i", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.23», "b/2/ii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.23», "c", some 8⟩, rules := [{ kind := .permission, who := "ECIP recipient S corp or pass-through", what := "make capital distributions reasonably required to cover owner tax obligations", refs := [⟨UsLaw.Cfr.T31.«s35.23», "a", some 0⟩, ⟨UsLaw.Cfr.T31.«s35.23», "b/1", some 4⟩, ⟨UsLaw.Cfr.T31.«s35.23», "b/2", some 5⟩], quote := "may make capital distributions, to the extent" },
+        { kind := .duty, who := "ECIP recipient S corp or pass-through", what := "reconcile permitted tax distributions annually adjusting subsequent distributions", quote := "Such distributions shall be subject to an annual" },
+        { kind := .duty, who := "ECIP recipient S corp or pass-through", what := "comply with Federal regulator limitations on tax-related distributions", quote := "must also comply with any applicable limitations" }] }],
+    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s35_24 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s35.24»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s35.24», "", none⟩, rules := [{ kind := .duty, who := "ECIP recipient", what := "submit annual certification executed by two senior officers of compliance", when := "on an annual basis", refs := [⟨UsLaw.Cfr.T31.«s35.22», "", none⟩, ⟨UsLaw.Cfr.T31.«s35.23», "", none⟩], quote := "shall, in accordance with the terms and conditions" }] }],
+    worded := [none] }
+
+noncomputable def c_s35_25 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s35.25»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s35.25», "", none⟩, rules := [{ kind := .power, who := "Department of the Treasury", what := "grant exemptions or waivers from buyback and dividend payment restrictions", quote := "may grant exemptions or waivers" }] }],
+    worded := [none] }
+
+noncomputable def c_s35_26 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s35.26»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s35.26», "a", some 0⟩, rules := [{ kind := .other, who := "subpart", what := "issued pursuant to Sections 3007 and 3010 of Small Business Jobs Act", quote := "This subpart is issued by the U.S." }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.26», "b", some 1⟩, rules := [{ kind := .purpose, who := "U.S. Department of the Treasury", what := "collect demographics-related data regarding SSBCI-supported business owners", quote := "The U.S. Department of the Treasury is collecting" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s35_27 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s35.27»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s35.27», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.27», "a", some 0⟩, rules := [{ kind := .definition, who := "controlling influence over a business", what := "having the power to control, manage, or direct the business", quote := "means having the power to control, manage" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.27», "b", some 1⟩, rules := [{ kind := .definition, who := "jurisdiction", what := "state, specified territories, designated subdivision, eligible municipality, or Tribal government", refs := [⟨UsLaw.Cfr.T31.«s35.27», "b/1", some 2⟩, ⟨UsLaw.Cfr.T31.«s35.27», "b/2", some 3⟩, ⟨UsLaw.Cfr.T31.«s35.27», "b/3", some 4⟩, ⟨UsLaw.Cfr.T31.«s35.27», "b/4", some 5⟩, ⟨UsLaw.Cfr.T31.«s35.27», "b/5", some 6⟩], quote := "means:" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.27», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.27», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.27», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.27», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.27», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.27», "c", some 7⟩, rules := [{ kind := .definition, who := "minority individual", what := "natural person identifying as specified racial or ethnic minority groups", quote := "means a natural person who identifies as" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.27», "d", some 8⟩, rules := [{ kind := .definition, who := "minority-owned or controlled business", what := "business qualifying under ownership, mutual institution composition, or controlling influence", refs := [⟨UsLaw.Cfr.T31.«s35.27», "d/1", some 9⟩, ⟨UsLaw.Cfr.T31.«s35.27», "d/2", some 10⟩, ⟨UsLaw.Cfr.T31.«s35.27», "d/3", some 11⟩, ⟨UsLaw.Cfr.T31.«s35.27», "d/4", some 12⟩], quote := "means a business that:" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.27», "d/1", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.27», "d/2", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.27», "d/3", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.27», "d/4", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.27», "e", some 13⟩, rules := [{ kind := .definition, who := "participating jurisdiction", what := "jurisdiction approved by Treasury for participation in SSBCI", quote := "means a jurisdiction that has been approved" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.27», "f", some 14⟩, rules := [{ kind := .definition, who := "principal owner of a business", what := "natural person or qualifying trustee owning 25 percent or more equity", quote := "means a natural person who directly or indirectly" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.27», "g", some 15⟩, rules := [{ kind := .definition, who := "socially and economically disadvantaged individual (SEDI) demographics-related business", what := "business owned and controlled by individuals with diminished credit access", refs := [⟨UsLaw.Cfr.T31.«s35.27», "g/1", some 16⟩, ⟨UsLaw.Cfr.T31.«s35.27», "g/2", some 17⟩, ⟨UsLaw.Cfr.T31.«s35.27», "g/3", some 18⟩, ⟨UsLaw.Cfr.T31.«s35.27», "g/4", some 19⟩, ⟨UsLaw.Cfr.T31.«s35.27», "g/5", some 20⟩, ⟨UsLaw.Cfr.T31.«s35.27», "g/6", some 21⟩, ⟨UsLaw.Cfr.T31.«s35.27», "g/7", some 22⟩, ⟨UsLaw.Cfr.T31.«s35.27», "g/8", some 23⟩, ⟨UsLaw.Cfr.T31.«s35.27», "g/9", some 24⟩, ⟨UsLaw.Cfr.T31.«s35.27», "g/10", some 25⟩, ⟨UsLaw.Cfr.T31.«s35.27», "g/11", some 26⟩, ⟨UsLaw.Cfr.T31.«s35.27», "g/12", some 29⟩], quote := "means a business owned and controlled by individuals" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.27», "g/1", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.27», "g/2", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.27», "g/3", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.27», "g/4", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.27», "g/5", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.27», "g/6", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.27», "g/7", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.27», "g/8", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.27», "g/9", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.27», "g/10", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.27», "g/11", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.27», "g/11/i", some 27⟩, rules := [{ kind := .definition, who := "underserved communities", what := "populations sharing characteristics or geographies systematically denied economic, social, civic opportunity", refs := [⟨UsLaw.Cfr.T31.«s35.27», "g/11/ii", some 28⟩], quote := "are populations sharing a particular characteristic" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.27», "g/11/ii", some 28⟩, rules := [{ kind := .definition, who := "equity", what := "consistent and systematic fair, just, and impartial treatment of all individuals", quote := "is consistent and systematic fair, just, and impartial" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.27», "g/12", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.27», "g/12/i", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.27», "g/12/ii", some 31⟩, rules := [{ kind := .definition, who := "veteran-owned or controlled business", what := "business qualifying under veteran ownership, mutual institution composition, or controlling influence", refs := [⟨UsLaw.Cfr.T31.«s35.27», "h/1", some 34⟩, ⟨UsLaw.Cfr.T31.«s35.27», "h/2", some 35⟩, ⟨UsLaw.Cfr.T31.«s35.27», "h/3", some 36⟩, ⟨UsLaw.Cfr.T31.«s35.27», "h/4", some 37⟩], quote := "means a business that:" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.27», "h/1", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.27», "h/2", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.27», "h/3", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.27», "h/4", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.27», "i", some 38⟩, rules := [{ kind := .definition, who := "women-owned or controlled business", what := "business qualifying under female ownership, mutual institution composition, or controlling influence", quote := "means a business that:" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 34, some 35, some 36, some 37, some 38] }
+
+noncomputable def c_s35_28 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s35.28»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s35.28», "", none⟩, rules := [{ kind := .duty, who := "participating jurisdiction", what := "submit annual demographics report for supported businesses to Treasury", when := "annually by March 31 from 2023 through 2028", refs := [⟨UsLaw.Cfr.T31.«s35.28», "a/1", some 1⟩, ⟨UsLaw.Cfr.T31.«s35.28», "b", some 3⟩, ⟨UsLaw.Cfr.T31.«s35.28», "c", some 4⟩, ⟨UsLaw.Cfr.T31.«s35.28», "d", some 5⟩, ⟨UsLaw.Cfr.T31.«s35.28», "e/1", some 7⟩, ⟨UsLaw.Cfr.T31.«s35.28», "f", some 9⟩, ⟨UsLaw.Cfr.T31.«s35.28», "g", some 10⟩, ⟨UsLaw.Cfr.T31.«s35.28», "h", some 11⟩, ⟨UsLaw.Cfr.T31.«s35.28», "i", some 12⟩, ⟨UsLaw.Cfr.T31.«s35.28», "j", some 13⟩], quote := "each participating jurisdiction shall submit to the" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.28», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "participating jurisdiction", what := "indicate applicable self-certified SEDI demographics-related categories in report", refs := [⟨UsLaw.Cfr.T31.«s35.27», "g/11/i", some 27⟩], quote := "Indicate which one or more of the following" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.28», "a/2", some 2⟩, rules := [{ kind := .duty, who := "participating jurisdiction", what := "permit business to identify all applicable SEDI categories and report them", quote := "must permit each business to identify all" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.28», "b", some 3⟩, rules := [{ kind := .procedure, who := "participating jurisdiction", what := "indicate minority-owned or controlled business status in report", quote := "Indicate whether the business is a minority-owned" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.28», "c", some 4⟩, rules := [{ kind := .procedure, who := "participating jurisdiction", what := "indicate women-owned or controlled business status in report", quote := "Indicate whether the business is a women-owned" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.28», "d", some 5⟩, rules := [{ kind := .procedure, who := "participating jurisdiction", what := "indicate veteran-owned or controlled business status in report", quote := "Indicate whether the business is a veteran-owned" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.28», "e/1", some 7⟩, rules := [{ kind := .procedure, who := "participating jurisdiction", what := "indicate race categories for each principal owner of business", refs := [⟨UsLaw.Cfr.T31.«s35.28», "e/2", some 8⟩], quote := "indicate which one or more of the following" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.28», "e/2", some 8⟩, rules := [{ kind := .duty, who := "participating jurisdiction", what := "permit business to identify all OMB race categories and report them", refs := [⟨UsLaw.Cfr.T31.«s35.28», "e/1", some 7⟩], quote := "must permit each business to identify all" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.28», "f", some 9⟩, rules := [{ kind := .procedure, who := "participating jurisdiction", what := "indicate ethnicity categories for each principal owner of business", quote := "indicate which of the following ethnicity categories" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.28», "g", some 10⟩, rules := [{ kind := .procedure, who := "participating jurisdiction", what := "indicate Middle Eastern or North African ancestry for each principal owner", quote := "indicate which of the following ancestry categories" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.28», "h", some 11⟩, rules := [{ kind := .procedure, who := "participating jurisdiction", what := "indicate gender categories for each principal owner of business", quote := "indicate which of the following gender categories" },
+        { kind := .duty, who := "participating jurisdiction", what := "provide write-in option and report text if self-describe gender chosen", quote := "must provide an option for the business" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.28», "i", some 12⟩, rules := [{ kind := .procedure, who := "participating jurisdiction", what := "indicate sexual orientation categories for each principal owner of business", quote := "indicate which of the following sexual orientation" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.28», "j", some 13⟩, rules := [{ kind := .procedure, who := "participating jurisdiction", what := "indicate veteran status category for each principal owner of business", quote := "indicate which of the following categories the principal" }] }],
+    worded := [none, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s35_29 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s35.29»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s35.29», "", none⟩, rules := [{ kind := .duty, who := "participating jurisdictions", what := "submit SSBCI report using formats specified on Treasury website", refs := [⟨UsLaw.Cfr.T31.«s35.28», "", none⟩], quote := "must submit the information required under § 35.28" }] }],
+    worded := [none] }
+
+noncomputable def c_s35_3 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s35.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s35.3», "", none⟩, rules := [{ kind := .definition, who := "Baseline", what := "tax revenue for recipient fiscal year 2019, adjusted for inflation", quote := "Baseline means tax revenue of the recipient" },
+        { kind := .definition, who := "Capital expenditures", what := "meaning given in 2 CFR 200.1", refs := [⟨UsLaw.Cfr.T2.«s200.1», "", none⟩], quote := "Capital expenditures has the same meaning given" },
+        { kind := .definition, who := "County", what := "county, parish, or equivalent county division", quote := "County means a county, parish, or other" },
+        { kind := .definition, who := "Covered benefits", what := "leave, employee insurance, retirement, unemployment plans, workers' compensation, and FICA", quote := "Covered benefits include, but are not limited" },
+        { kind := .definition, who := "Covered change", what := "change reducing any tax or delaying imposition of any tax", quote := "Covered change means a change in law" },
+        { kind := .definition, who := "Covered period", what := "period starting March 3, 2021 and ending per paragraph (2)", refs := [⟨UsLaw.Cfr.T31.«s35.3», "1", some 0⟩, ⟨UsLaw.Cfr.T31.«s35.3», "2", some 1⟩], quote := "Covered period means, with respect to" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.3», "1", some 0⟩, rules := [{ kind := .effect, who := "Covered period", what := "begins on March 3, 2021", when := "March 3, 2021", quote := "Begins on March 3, 2021; and" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.3», "2", some 1⟩, rules := [{ kind := .effect, who := "Covered period", what := "ends on fiscal year end when funds expended or returned", quote := "Ends on the last day of the fiscal" },
+        { kind := .definition, who := "COVID-19", what := "Coronavirus Disease 2019", quote := "COVID-19 means the Coronavirus Disease 2019." },
+        { kind := .definition, who := "COVID-19 public health emergency", what := "period beginning January 27, 2020 until national emergency termination", when := "beginning January 27, 2020", quote := "COVID-19 public health emergency means the period" },
+        { kind := .definition, who := "Delivery sequence", what := "order in which disaster relief agencies provide assistance", refs := [⟨UsLaw.Cfr.T44.«s206.191», "", none⟩], quote := "Delivery sequence means the order in which" },
+        { kind := .definition, who := "Deposit", what := "extraordinary payment of accrued, unfunded liability excluding routine contributions", quote := "Deposit means an extraordinary payment of an accrued" },
+        { kind := .definition, who := "Disaster loss", what := "loss suffered from major disaster or emergency under Stafford Act", refs := [⟨UsLaw.Usc.T42.«s5170», "", none⟩], quote := "Disaster loss means a loss suffered as a" },
+        { kind := .definition, who := "Eligible employer", what := "employer of eligible worker performing essential work", quote := "Eligible employer means an employer of an eligible" },
+        { kind := .definition, who := "Eligible workers", what := "workers needed to maintain essential critical infrastructure operations or designated", quote := "Eligible workers means workers needed to maintain" },
+        { kind := .definition, who := "Emergency relief", what := "assistance needed to save lives, protect property, health, safety", quote := "Emergency relief means assistance that is needed" },
+        { kind := .definition, who := "Essential work", what := "work not teleworking from residence and involving regular interactions or handling", refs := [⟨UsLaw.Cfr.T31.«s35.3», "2/i", some 2⟩, ⟨UsLaw.Cfr.T31.«s35.3», "2/ii", some 3⟩], quote := "Essential work means work that: (1) Is" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.3», "2/i", some 2⟩, rules := [{ kind := .effect, who := "Essential work", what := "involves regular in-person interactions with patients, public, or coworkers", quote := "Regular in-person interactions with patients, the public" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.3», "2/ii", some 3⟩, rules := [{ kind := .effect, who := "Essential work", what := "involves regular physical handling of items handled by patients, public, coworkers", quote := "Regular physical handling of items that were handled" },
+        { kind := .definition, who := "Funds", what := "amounts provided under Social Security Act section 602(b), 603(b), or 603(c)(4)", quote := "Funds means, with respect to a recipient" },
+        { kind := .definition, who := "General revenue", what := "money received from tax revenue, current charges, miscellaneous revenue, per rules", quote := "General revenue means money that is received from" },
+        { kind := .definition, who := "Infrastructure Investment and Jobs Act", what := "Public Law 117-58", quote := "Infrastructure Investment and Jobs Act means the Infrastructure" },
+        { kind := .definition, who := "Intergovernmental transfers", what := "money received from other governments including grants and shared taxes", quote := "Intergovernmental transfers means money received from other" },
+        { kind := .definition, who := "Low-income household", what := "household at or below 185% FPG or 40% AMI", quote := "Low-income household means a household with" },
+        { kind := .definition, who := "Micro-business", what := "small business that has five or fewer employees, owned by employees", quote := "Micro-business means a small business that has" },
+        { kind := .definition, who := "Moderate-income household", what := "household at or below 300% FPG or 65% AMI", quote := "Moderate-income household means a household with" },
+        { kind := .definition, who := "Metropolitan city", what := "meaning in 42 U.S.C. 5302(a)(4) including certain deferring cities", refs := [⟨UsLaw.Usc.T42.«s5302», "a/4", some 4⟩], quote := "Metropolitan city has the meaning given that term" },
+        { kind := .definition, who := "Natural disaster", what := "natural catastrophe attributable to natural causes causing substantial damage or threat", quote := "Natural disaster means any hurricane, tornado, storm" },
+        { kind := .definition, who := "Net reduction in total spending", what := "formula subtracting reporting year non-fund spending from inflation-adjusted 2019 spending", quote := "Net reduction in total spending is measured as" },
+        { kind := .definition, who := "Nonentitlement unit of local government", what := "city under 42 U.S.C. 5302(a)(5) that is not metropolitan city", refs := [⟨UsLaw.Usc.T42.«s5302», "a/5", some 5⟩], quote := "Nonentitlement unit of local government means a" },
+        { kind := .definition, who := "Nonprofit", what := "nonprofit organization tax-exempt under IRC 501(c)(3) or 501(c)(19)", refs := [⟨UsLaw.Usc.T26.«s501», "c/3", some 9⟩, ⟨UsLaw.Usc.T26.«s501», "c/19", some 115⟩], quote := "Nonprofit means a nonprofit organization that is exempt" },
+        { kind := .definition, who := "Obligation", what := "orders placed, contracts entered, or binding federal requirements resulting from funds", quote := "Obligation means an order placed for property and" },
+        { kind := .definition, who := "Operating expenses", what := "costs necessary to operate public transportation system, excluding preventive maintenance", quote := "Operating expenses means costs necessary to operate and" },
+        { kind := .definition, who := "Pension fund", what := "defined benefit plan, excluding defined contribution plan", quote := "Pension fund means a defined benefit plan and" },
+        { kind := .definition, who := "Period of performance", what := "time period described in § 35.5 to obligate and expend funds", refs := [⟨UsLaw.Cfr.T31.«s35.5», "", none⟩], quote := "Period of performance means the time period described" },
+        { kind := .definition, who := "Premium pay", what := "up to $13 per hour additional pay, maximum $25,000 per worker", amt := "$13 per hour, $25,000 total", quote := "Premium pay means an amount of up to" },
+        { kind := .definition, who := "Qualified census tract", what := "meaning given in 26 U.S.C. 42(d)(5)(B)(ii)(I)", refs := [⟨UsLaw.Usc.T26.«s42», "d/5/B/ii/I", some 91⟩], quote := "Qualified census tract has the same meaning given" },
+        { kind := .definition, who := "Recipient", what := "State, territory, Tribal government, or local unit receiving covered funds", quote := "Recipient means a State, territory, Tribal government" },
+        { kind := .definition, who := "Reporting year", what := "single or partial year in covered period aligned to fiscal year", quote := "Reporting year means a single year or partial" },
+        { kind := .definition, who := "Secretary", what := "Secretary of the Treasury", quote := "Secretary means the Secretary of the Treasury." },
+        { kind := .definition, who := "State", what := "each of the 50 States and the District of Columbia", quote := "State means each of the 50 States" },
+        { kind := .definition, who := "Small business", what := "entity with up to 500 employees/standard and Small Business Act concern", refs := [⟨UsLaw.Usc.T15.«s632», "", none⟩], quote := "Small business means a business concern or other" },
+        { kind := .definition, who := "Surface Transportation project", what := "project eligible under specified statutory provisions", refs := [⟨UsLaw.Cfr.T31.«s35.3», "3", some 4⟩, ⟨UsLaw.Cfr.T31.«s35.3», "4", some 5⟩, ⟨UsLaw.Cfr.T31.«s35.3», "5", some 6⟩, ⟨UsLaw.Cfr.T31.«s35.3», "6", some 7⟩, ⟨UsLaw.Cfr.T31.«s35.3», "7", some 8⟩, ⟨UsLaw.Cfr.T31.«s35.3», "8", some 9⟩, ⟨UsLaw.Cfr.T31.«s35.3», "9", some 10⟩, ⟨UsLaw.Cfr.T31.«s35.3», "10", some 11⟩, ⟨UsLaw.Cfr.T31.«s35.3», "11", some 12⟩, ⟨UsLaw.Cfr.T31.«s35.3», "12", some 13⟩, ⟨UsLaw.Cfr.T31.«s35.3», "13", some 14⟩, ⟨UsLaw.Cfr.T31.«s35.3», "14", some 15⟩, ⟨UsLaw.Cfr.T31.«s35.3», "15", some 16⟩, ⟨UsLaw.Cfr.T31.«s35.3», "16", some 17⟩, ⟨UsLaw.Cfr.T31.«s35.3», "17", some 18⟩, ⟨UsLaw.Cfr.T31.«s35.3», "18", some 19⟩, ⟨UsLaw.Cfr.T31.«s35.3», "19", some 20⟩, ⟨UsLaw.Cfr.T31.«s35.3», "20", some 21⟩, ⟨UsLaw.Cfr.T31.«s35.3», "21", some 22⟩, ⟨UsLaw.Cfr.T31.«s35.3», "22", some 23⟩, ⟨UsLaw.Cfr.T31.«s35.3», "23", some 24⟩, ⟨UsLaw.Cfr.T31.«s35.3», "24", some 25⟩, ⟨UsLaw.Cfr.T31.«s35.3», "25", some 26⟩, ⟨UsLaw.Cfr.T31.«s35.3», "26", some 27⟩, ⟨UsLaw.Cfr.T31.«s35.3», "27", some 28⟩], quote := "Surface Transportation project means any of the" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.3», "3", some 4⟩, rules := [{ kind := .effect, who := "Surface Transportation project", what := "project eligible under 23 U.S.C. 124", refs := [⟨UsLaw.Usc.T23.«s124», "", none⟩], quote := "A project eligible under 23 U.S.C. 124" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.3», "4", some 5⟩, rules := [{ kind := .effect, who := "Surface Transportation project", what := "project eligible under 23 U.S.C. 133", refs := [⟨UsLaw.Usc.T23.«s133», "", none⟩], quote := "A project eligible under 23 U.S.C. 133" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.3», "5", some 6⟩, rules := [{ kind := .effect, who := "Surface Transportation project", what := "activity to carry out 23 U.S.C. 134", refs := [⟨UsLaw.Usc.T23.«s134», "", none⟩], quote := "An activity to carry out 23 U.S.C. 134" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.3», "6", some 7⟩, rules := [{ kind := .effect, who := "Surface Transportation project", what := "project eligible under 23 U.S.C. 148", refs := [⟨UsLaw.Usc.T23.«s148», "", none⟩], quote := "A project eligible under 23 U.S.C. 148" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.3», "7", some 8⟩, rules := [{ kind := .effect, who := "Surface Transportation project", what := "project eligible under 23 U.S.C. 149", refs := [⟨UsLaw.Usc.T23.«s149», "", none⟩], quote := "A project eligible under 23 U.S.C. 149" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.3», "8", some 9⟩, rules := [{ kind := .effect, who := "Surface Transportation project", what := "project eligible under 23 U.S.C. 151(f)", refs := [⟨UsLaw.Usc.T23.«s151», "f", some 25⟩], quote := "A project eligible under 23 U.S.C. 151(f)" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.3», "9", some 10⟩, rules := [{ kind := .effect, who := "Surface Transportation project", what := "project eligible under 23 U.S.C. 165", refs := [⟨UsLaw.Usc.T23.«s165», "", none⟩], quote := "A project eligible under 23 U.S.C. 165" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.3», "10", some 11⟩, rules := [{ kind := .effect, who := "Surface Transportation project", what := "project eligible under 23 U.S.C. 167", refs := [⟨UsLaw.Usc.T23.«s167», "", none⟩], quote := "A project eligible under 23 U.S.C. 167" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.3», "11", some 12⟩, rules := [{ kind := .effect, who := "Surface Transportation project", what := "project eligible under 23 U.S.C. 173", refs := [⟨UsLaw.Usc.T23.«s173», "", none⟩], quote := "A project eligible under 23 U.S.C. 173" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.3», "12", some 13⟩, rules := [{ kind := .effect, who := "Surface Transportation project", what := "project eligible under 23 U.S.C. 175", refs := [⟨UsLaw.Usc.T23.«s175», "", none⟩], quote := "A project eligible under 23 U.S.C. 175" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.3», "13", some 14⟩, rules := [{ kind := .effect, who := "Surface Transportation project", what := "project eligible under 23 U.S.C. 176", refs := [⟨UsLaw.Usc.T23.«s176», "", none⟩], quote := "A project eligible under 23 U.S.C. 176" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.3», "14", some 15⟩, rules := [{ kind := .effect, who := "Surface Transportation project", what := "project eligible under 23 U.S.C. 202", refs := [⟨UsLaw.Usc.T23.«s202», "", none⟩], quote := "A project eligible under 23 U.S.C. 202" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.3», "15", some 16⟩, rules := [{ kind := .effect, who := "Surface Transportation project", what := "project eligible under 23 U.S.C. 203", refs := [⟨UsLaw.Usc.T23.«s203», "", none⟩], quote := "A project eligible under 23 U.S.C. 203" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.3», "16", some 17⟩, rules := [{ kind := .effect, who := "Surface Transportation project", what := "project eligible under 23 U.S.C. 204", refs := [⟨UsLaw.Usc.T23.«s204», "", none⟩], quote := "A project eligible under 23 U.S.C. 204" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.3», "17", some 18⟩, rules := [{ kind := .effect, who := "Surface Transportation project", what := "project eligible under the RAISE grant program", quote := "A project eligible under the program for" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.3», "18", some 19⟩, rules := [{ kind := .effect, who := "Surface Transportation project", what := "project eligible for TIFIA credit assistance under 23 U.S.C. chapter 6", quote := "A project eligible for credit assistance under" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.3», "19", some 20⟩, rules := [{ kind := .effect, who := "Surface Transportation project", what := "project furthering Appalachian Development Highway System under 40 U.S.C. 14501", refs := [⟨UsLaw.Usc.T40.«s14501», "", none⟩], quote := "A project that furthers the completion of" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.3», "20", some 21⟩, rules := [{ kind := .effect, who := "Surface Transportation project", what := "project eligible under 49 U.S.C. 5307", refs := [⟨UsLaw.Usc.T49.«s5307», "", none⟩], quote := "A project eligible under 49 U.S.C. 5307" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.3», "21", some 22⟩, rules := [{ kind := .effect, who := "Surface Transportation project", what := "project eligible under 49 U.S.C. 5309", refs := [⟨UsLaw.Usc.T49.«s5309», "", none⟩], quote := "A project eligible under 49 U.S.C. 5309" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.3», "22", some 23⟩, rules := [{ kind := .effect, who := "Surface Transportation project", what := "project eligible under 49 U.S.C. 5311", refs := [⟨UsLaw.Usc.T49.«s5311», "", none⟩], quote := "A project eligible under 49 U.S.C. 5311" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.3», "23", some 24⟩, rules := [{ kind := .effect, who := "Surface Transportation project", what := "project eligible under 49 U.S.C. 5337", refs := [⟨UsLaw.Usc.T49.«s5337», "", none⟩], quote := "A project eligible under 49 U.S.C. 5337" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.3», "24", some 25⟩, rules := [{ kind := .effect, who := "Surface Transportation project", what := "project eligible under 49 U.S.C. 5339", refs := [⟨UsLaw.Usc.T49.«s5339», "", none⟩], quote := "A project eligible under 49 U.S.C. 5339" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.3», "25", some 26⟩, rules := [{ kind := .effect, who := "Surface Transportation project", what := "project eligible under 49 U.S.C. 6703", refs := [⟨UsLaw.Usc.T49.«s6703», "", none⟩], quote := "A project eligible under 49 U.S.C. 6703" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.3», "26", some 27⟩, rules := [{ kind := .effect, who := "Surface Transportation project", what := "project eligible under Highway Infrastructure Program bridge program under IIJA", quote := "A project eligible under the bridge replacement" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.3», "27", some 28⟩, rules := [{ kind := .effect, who := "Surface Transportation project", what := "project eligible under 49 U.S.C. 6701 for § 35.6(h)(1)(i)(C) purposes", refs := [⟨UsLaw.Usc.T49.«s6701», "", none⟩, ⟨UsLaw.Cfr.T31.«s35.6», "h/1/i/C", some 115⟩], quote := "A project eligible under 49 U.S.C. 6701" },
+        { kind := .definition, who := "Tax revenue", what := "compulsory contribution exacted for public purposes, excluding refunds and specified items", quote := "Tax revenue means revenue received from a compulsory" },
+        { kind := .definition, who := "Territory", what := "Puerto Rico, USVI, Guam, CNMI, or American Samoa", quote := "Territory means the Commonwealth of Puerto Rico" },
+        { kind := .definition, who := "Title I eligible schools", what := "schools eligible under 20 U.S.C. 6313", refs := [⟨UsLaw.Usc.T20.«s6313», "", none⟩], quote := "Title I eligible schools means schools eligible" },
+        { kind := .definition, who := "Title I project", what := "activity eligible under 42 U.S.C. 5305(a)", refs := [⟨UsLaw.Usc.T42.«s5305», "a", some 0⟩], quote := "Title I project means an activity eligible" },
+        { kind := .definition, who := "Tribal enterprise", what := "business concern wholly or partly owned by Tribal governments per criteria", quote := "Tribal enterprise means a business concern: (1)" },
+        { kind := .definition, who := "Tribal government", what := "recognized governing body of Indian or Alaska Native Tribe listed under 25 U.S.C. 5131", refs := [⟨UsLaw.Usc.T25.«s5131», "", none⟩], quote := "Tribal government means the recognized governing body" },
+        { kind := .definition, who := "Unemployment rate", what := "U-3 unemployment rate from BLS Local Area Unemployment Statistics", quote := "Unemployment rate means the U-3 unemployment rate" },
+        { kind := .definition, who := "Unemployment trust fund", what := "trust fund established under 42 U.S.C. 1104", refs := [⟨UsLaw.Usc.T42.«s1104», "", none⟩], quote := "Unemployment trust fund means an unemployment trust" },
+        { kind := .definition, who := "Unit of general local government", what := "meaning given in 42 U.S.C. 5302(a)(1)", refs := [⟨UsLaw.Usc.T42.«s5302», "a/1", some 1⟩], quote := "Unit of general local government has the meaning" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28] }
+
+noncomputable def c_s35_4 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s35.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s35.4», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "take action to enforce legal conditions and prevent evasion of subpart", quote := "take action to enforce conditions or violations" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.4», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "extend or accelerate any deadline or compliance date under this part", cond := ["Secretary determines that extension or acceleration appropriate"], quote := "extend or accelerate any deadline or compliance" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.4», "c", some 2⟩, rules := [{ kind := .duty, who := "recipients", what := "provide periodic accounting and tax revenue reports during period of performance", when := "during the period of performance", quote := "recipients shall provide to the Secretary or" },
+        { kind := .power, who := "Secretary", what := "request additional information necessary to administer subpart or prevent evasions", quote := "Secretary may request other additional information as" },
+        { kind := .penalty, who := "person making false statement or claim", what := "criminal, civil, or administrative sanctions, fines, imprisonment, damages, or debarment", quote := "False statements or claims made to the" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s35_5 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s35.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s35.5», "a", some 0⟩, rules := [{ kind := .permission, who := "recipient", what := "use funds for § 35.6(b)-(f) purposes for costs incurred March 3, 2021-December 31, 2024", when := "March 3, 2021 to December 31, 2024", refs := [⟨UsLaw.Cfr.T31.«s35.6», "b", some 1⟩, ⟨UsLaw.Cfr.T31.«s35.6», "c", some 30⟩, ⟨UsLaw.Cfr.T31.«s35.6», "d", some 34⟩, ⟨UsLaw.Cfr.T31.«s35.6», "e", some 52⟩, ⟨UsLaw.Cfr.T31.«s35.6», "f", some 84⟩], quote := "recipient may only use funds for the" },
+        { kind := .permission, who := "recipient", what := "use funds for § 35.6(g)-(h) purposes for costs incurred December 29, 2022-December 31, 2024", when := "December 29, 2022 to December 31, 2024", refs := [⟨UsLaw.Cfr.T31.«s35.6», "g", some 85⟩, ⟨UsLaw.Cfr.T31.«s35.6», "h", some 110⟩], quote := "recipient may only use funds for the purposes" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.5», "b", some 1⟩, rules := [{ kind := .effect, who := "recipient", what := "cost considered incurred if recipient incurred obligation by December 31, 2024", when := "by December 31, 2024", refs := [⟨UsLaw.Cfr.T31.«s35.5», "a", some 0⟩], quote := "cost shall be considered to have been" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.5», "c", some 2⟩, rules := [{ kind := .duty, who := "recipient", what := "return funds not obligated by December 31, 2024", exc := ["reported by April 30, 2024 for compliance"], when := "by December 31, 2024", quote := "recipient must return any funds that have" },
+        { kind := .duty, who := "recipient", what := "return funds obligated for § 35.6(b)-(g) but not expended by December 31, 2026", when := "by December 31, 2026", refs := [⟨UsLaw.Cfr.T31.«s35.6», "b", some 1⟩, ⟨UsLaw.Cfr.T31.«s35.6», "c", some 30⟩, ⟨UsLaw.Cfr.T31.«s35.6», "d", some 34⟩, ⟨UsLaw.Cfr.T31.«s35.6», "e", some 52⟩, ⟨UsLaw.Cfr.T31.«s35.6», "f", some 84⟩, ⟨UsLaw.Cfr.T31.«s35.6», "g", some 85⟩], quote := "return funds obligated for a use identified" },
+        { kind := .duty, who := "recipient", what := "return funds obligated for § 35.6(h) but not expended by September 30, 2026", when := "by September 30, 2026", refs := [⟨UsLaw.Cfr.T31.«s35.6», "h", some 110⟩], quote := "return funds obligated for a use identified in § 35.6(h)" },
+        { kind := .duty, who := "recipient", what := "return April 30, 2024 reported compliance funds not expended by December 31, 2026", exc := ["administrative expenses necessary to close out award"], when := "by December 31, 2026", quote := "return funds in the amount reported to" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s35_6 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s35.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "a", some 0⟩, rules := [{ kind := .permission, who := "recipient", what := "use funds for purposes described in paragraphs (b) through (h)", refs := [⟨UsLaw.Cfr.T31.«s35.7», "", none⟩, ⟨UsLaw.Cfr.T31.«s35.8», "", none⟩, ⟨UsLaw.Cfr.T31.«s35.6», "b", some 1⟩, ⟨UsLaw.Cfr.T31.«s35.6», "c", some 30⟩, ⟨UsLaw.Cfr.T31.«s35.6», "d", some 34⟩, ⟨UsLaw.Cfr.T31.«s35.6», "e", some 52⟩, ⟨UsLaw.Cfr.T31.«s35.6», "g/1", some 86⟩, ⟨UsLaw.Cfr.T31.«s35.6», "h/1", some 111⟩, ⟨UsLaw.Cfr.T31.«s35.6», "h/2", some 129⟩], quote := "recipient may use funds for one or" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "b", some 1⟩, rules := [{ kind := .permission, who := "recipient", what := "use funds responding to public health emergency or negative economic impacts", cond := ["meets (b)(1) or enumerated in (b)(3)", "meets (b)(4) for capital expenditure"], refs := [⟨UsLaw.Cfr.T31.«s35.6», "b/1", some 2⟩, ⟨UsLaw.Cfr.T31.«s35.6», "b/3", some 12⟩, ⟨UsLaw.Cfr.T31.«s35.6», "b/4", some 26⟩], quote := "recipient may use funds to respond to" },
+        { kind := .power, who := "Treasury", what := "articulate additional eligible programs, services, or capital expenditures", quote := "Treasury may also articulate additional eligible programs" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "b/1/i", some 3⟩, rules := [{ kind := .effect, who := "program, service, or capital expenditure", what := "deemed eligible under paragraph (b)(1)", cond := ["recipient identifies harm and program responds to harm"], refs := [⟨UsLaw.Cfr.T31.«s35.6», "b/1/ii", some 4⟩], quote := "program, service, or capital expenditure is eligible" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "b/1/ii", some 4⟩, rules := [{ kind := .effect, who := "program, service, or capital expenditure", what := "deemed to respond to harm or impact", cond := ["reasonably designed to benefit and reasonably proportional to harm"], quote := "responds to a harm or impact experienced" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "b/2", some 5⟩, rules := [{ kind := .permission, who := "recipient", what := "rely on presumptions to identify impacted or disproportionately impacted beneficiaries", refs := [⟨UsLaw.Cfr.T31.«s35.6», "b/1", some 2⟩, ⟨UsLaw.Cfr.T31.«s35.6», "b/3", some 12⟩, ⟨UsLaw.Cfr.T31.«s35.6», "b/2/i", some 6⟩, ⟨UsLaw.Cfr.T31.«s35.6», "b/2/ii", some 7⟩, ⟨UsLaw.Cfr.T31.«s35.6», "b/2/iii", some 8⟩], quote := "recipient may rely on the following presumptions" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "b/2/i", some 6⟩, rules := [{ kind := .effect, who := "households or populations", what := "presumed impacted by public health emergency or negative economic impacts", cond := ["unemployed, food/housing insecure, qualify for named programs, or LMI"], quote := "presumed to be impacted by the public" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "b/2/ii", some 7⟩, rules := [{ kind := .effect, who := "general public", what := "presumed impacted by public health emergency", refs := [⟨UsLaw.Cfr.T31.«s35.6», "b/3/i/A", some 14⟩, ⟨UsLaw.Cfr.T31.«s35.6», "b/3/i/C", some 16⟩], quote := "general public is presumed to be impacted" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "b/2/iii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "b/2/iii/A", some 9⟩, rules := [{ kind := .effect, who := "households and populations", what := "presumed disproportionately impacted", cond := ["residing in QCT, territories, Tribal/territorial services, or qualify for programs"], refs := [⟨UsLaw.Usc.T42.«s601», "", none⟩, ⟨UsLaw.Usc.T7.«s2011», "", none⟩, ⟨UsLaw.Usc.T42.«s1751», "", none⟩, ⟨UsLaw.Usc.T42.«s1395w–114», "", none⟩], quote := "presumed to be disproportionately impacted by the" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "b/2/iii/B", some 10⟩, rules := [{ kind := .effect, who := "small businesses", what := "presumed disproportionately impacted", cond := ["operating in QCT, territories, or operated by/on Tribal lands"], quote := "Small businesses operating in a qualified census" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "b/2/iii/C", some 11⟩, rules := [{ kind := .effect, who := "nonprofit organizations", what := "presumed disproportionately impacted", cond := ["operating in QCT, territories, or operated by/on Tribal lands"], quote := "Nonprofit organizations operating in a qualified census" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "b/3", some 12⟩, rules := [{ kind := .permission, who := "recipient", what := "use funds to respond to emergency or impacts", exc := ["grossly disproportionate to harm"], refs := [⟨UsLaw.Cfr.T31.«s35.6», "b/3/i", some 13⟩, ⟨UsLaw.Cfr.T31.«s35.6», "b/3/ii", some 18⟩], quote := "recipient may use funds to respond to" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "b/3/i", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "b/3/i/A", some 14⟩, rules := [{ kind := .permission, who := "recipient", what := "use funds for COVID-19 mitigation and prevention", cond := ["consistent with CDC recommendations and guidance"], refs := [⟨UsLaw.Cfr.T31.«s35.6», "b/3", some 12⟩], quote := "COVID-19 mitigation and prevention in a" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "b/3/i/B", some 15⟩, rules := [{ kind := .permission, who := "recipient", what := "use funds for medical expenses testing and treating COVID-19", cond := ["consistent with CDC recommendations and guidance"], refs := [⟨UsLaw.Cfr.T31.«s35.6», "b/3", some 12⟩], quote := "Medical expenses related to testing and treating" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "b/3/i/C", some 16⟩, rules := [{ kind := .permission, who := "recipient", what := "use funds for behavioral health care", refs := [⟨UsLaw.Cfr.T31.«s35.6», "b/3", some 12⟩], quote := "Behavioral health care, including prevention, treatment" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "b/3/i/D", some 17⟩, rules := [{ kind := .permission, who := "recipient", what := "use funds for preventing and responding to increased violence", refs := [⟨UsLaw.Cfr.T31.«s35.6», "b/3", some 12⟩], quote := "Preventing and responding to increased violence resulting" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "b/3/ii", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "b/3/ii/A", some 19⟩, rules := [{ kind := .permission, who := "recipient", what := "use funds for assistance to households and individuals", exc := ["reduces weekly benefits prior to Dec 31, 2024"], when := "after April 1, 2022 for UI repayment", refs := [⟨UsLaw.Usc.T42.«s1321», "", none⟩, ⟨UsLaw.Cfr.T31.«s35.6», "b/3", some 12⟩], quote := "Assistance to households and individuals, including:" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "b/3/ii/B", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "b/3/ii/B/1", some 21⟩, rules := [{ kind := .permission, who := "recipient", what := "use funds for small business pandemic response programs", refs := [⟨UsLaw.Cfr.T31.«s35.6», "b/3", some 12⟩], quote := "Programs, services, or capital expenditures that" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "b/3/ii/B/2", some 22⟩, rules := [{ kind := .permission, who := "recipient", what := "use funds for assistance responding to disproportionately impacted small businesses", refs := [⟨UsLaw.Cfr.T31.«s35.6», "b/3", some 12⟩], quote := "program, service, capital expenditure, or other" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "b/3/ii/C", some 23⟩, rules := [{ kind := .permission, who := "recipient", what := "use funds for assistance to nonprofit organizations", refs := [⟨UsLaw.Cfr.T31.«s35.6», "b/3", some 12⟩], quote := "Assistance to nonprofit organizations including programs" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "b/3/ii/D", some 24⟩, rules := [{ kind := .permission, who := "recipient", what := "use funds for assistance to tourism, travel, hospitality, impacted industries", refs := [⟨UsLaw.Cfr.T31.«s35.6», "b/3", some 12⟩], quote := "Assistance to tourism, travel, hospitality, and" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "b/3/ii/E", some 25⟩, rules := [{ kind := .permission, who := "recipient", what := "use funds for expenses supporting public sector capacity and workforce", refs := [⟨UsLaw.Cfr.T31.«s35.6», "b/3", some 12⟩], quote := "Expenses to support public sector capacity and" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "b/4", some 26⟩, rules := [{ kind := .duty, who := "recipient", what := "prepare written justification for certain capital expenditures", exc := ["recipient is Tribal government"], refs := [⟨UsLaw.Cfr.T31.«s35.6», "b/4/i", some 27⟩, ⟨UsLaw.Cfr.T31.«s35.6», "b/4/ii", some 28⟩, ⟨UsLaw.Cfr.T31.«s35.6», "b/4/iii", some 29⟩], quote := "recipient, other than a Tribal government, must" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "b/4/i", some 27⟩, rules := [{ kind := .duty, who := "recipient", what := "describe harm or need in capital expenditure justification", refs := [⟨UsLaw.Cfr.T31.«s35.6», "b/4", some 26⟩], quote := "Describe the harm or need to be" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "b/4/ii", some 28⟩, rules := [{ kind := .duty, who := "recipient", what := "explain why capital expenditure is appropriate in justification", refs := [⟨UsLaw.Cfr.T31.«s35.6», "b/4", some 26⟩], quote := "Explain why a capital expenditure is appropriate" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "b/4/iii", some 29⟩, rules := [{ kind := .duty, who := "recipient", what := "compare proposed capital expenditure to at least two alternatives", refs := [⟨UsLaw.Cfr.T31.«s35.6», "b/4", some 26⟩], quote := "Compare the proposed capital expenditure to at" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "c", some 30⟩, rules := [{ kind := .permission, who := "recipient", what := "use funds for premium pay or grants to eligible employers", cond := ["responds to eligible workers performing essential work"], refs := [⟨UsLaw.Cfr.T31.«s35.6», "c/1", some 31⟩, ⟨UsLaw.Cfr.T31.«s35.6», "c/2", some 32⟩, ⟨UsLaw.Cfr.T31.«s35.6», "c/3", some 33⟩], quote := "recipient may use funds to provide premium" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "c/1", some 31⟩, rules := [{ kind := .effect, who := "premium pay or grant", what := "deemed responsive to essential work", cond := ["total wages/remuneration <= 150% of state/county average annual wage"], refs := [⟨UsLaw.Cfr.T31.«s35.6», "c", some 30⟩], quote := "eligible worker's total wages and remuneration" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "c/2", some 32⟩, rules := [{ kind := .effect, who := "premium pay or grant", what := "deemed responsive to essential work", cond := ["eligible worker is not exempt from FLSA overtime provisions"], refs := [⟨UsLaw.Usc.T29.«s207», "", none⟩, ⟨UsLaw.Cfr.T31.«s35.6», "c", some 30⟩], quote := "eligible worker is not exempt from the" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "c/3", some 33⟩, rules := [{ kind := .effect, who := "premium pay or grant", what := "deemed responsive to essential work", cond := ["recipient submitted written justification to Secretary"], refs := [⟨UsLaw.Cfr.T31.«s35.6», "c", some 30⟩], quote := "recipient has submitted to the Secretary a" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "d", some 34⟩, rules := [{ kind := .permission, who := "recipient", what := "use funds for provision of government services", amt := "<= max($10,000,000, general revenue reduction)", refs := [⟨UsLaw.Cfr.T31.«s35.6», "d/1", some 35⟩, ⟨UsLaw.Cfr.T31.«s35.6», "d/2", some 36⟩], quote := "recipient may use funds for the provision" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "d/1", some 35⟩, rules := [{ kind := .effect, who := "standard revenue loss allowance", what := "fixed at $10,000,000", amt := "$10,000,000", refs := [⟨UsLaw.Cfr.T31.«s35.6», "d", some 34⟩], quote := "$10,000,000; or" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "d/2", some 36⟩, rules := [{ kind := .effect, who := "revenue loss reduction amount", what := "calculated as sum of reductions across calculation dates", refs := [⟨UsLaw.Cfr.T31.«s35.6», "d/2/i", some 37⟩, ⟨UsLaw.Cfr.T31.«s35.6», "d/2/ii", some 40⟩], quote := "amount of the reduction in the recipient's" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "d/2/i", some 37⟩, rules := [{ kind := .duty, who := "recipient", what := "make one-time election to calculate reduction under (A) or (B)", refs := [⟨UsLaw.Cfr.T31.«s35.6», "d/2/i/A", some 38⟩, ⟨UsLaw.Cfr.T31.«s35.6», "d/2/i/B", some 39⟩], quote := "recipient must make a one-time election" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "d/2/i/A", some 38⟩, rules := [{ kind := .effect, who := "calculation dates option A", what := "December 31 of 2020, 2021, 2022, and 2023", refs := [⟨UsLaw.Cfr.T31.«s35.6», "d/2/i", some 37⟩], quote := "December 31, 2020, December 31," }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "d/2/i/B", some 39⟩, rules := [{ kind := .effect, who := "calculation dates option B", what := "last day of fiscal years ending in 2020-2023", refs := [⟨UsLaw.Cfr.T31.«s35.6», "d/2/i", some 37⟩], quote := "last day of each of the recipient's" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "d/2/ii", some 40⟩, rules := [{ kind := .effect, who := "general revenue reduction per date", what := "Max{[Base Year Revenue*(1+Growth Adjustment)^(nt/12)] - Actual General Revenue; 0}", refs := [⟨UsLaw.Cfr.T31.«s35.6», "d/2/ii/A", some 41⟩, ⟨UsLaw.Cfr.T31.«s35.6», "d/2/ii/B", some 42⟩, ⟨UsLaw.Cfr.T31.«s35.6», "d/2/ii/C", some 43⟩, ⟨UsLaw.Cfr.T31.«s35.6», "d/2/ii/D", some 44⟩, ⟨UsLaw.Cfr.T31.«s35.6», "d/2/ii/E", some 45⟩], quote := "reduction in a recipient's general revenue for" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "d/2/ii/A", some 41⟩, rules := [{ kind := .definition, who := "Base Year Revenue", what := "general revenue for most recent full fiscal year prior to emergency", refs := [⟨UsLaw.Cfr.T31.«s35.6», "d/2/ii", some 40⟩], quote := "Base Year Revenue is the recipient's general" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "d/2/ii/B", some 42⟩, rules := [{ kind := .definition, who := "Growth Adjustment", what := "greater of 5.2 percent and three-year pre-emergency average revenue growth", refs := [⟨UsLaw.Cfr.T31.«s35.6», "d/2/ii", some 40⟩], quote := "Growth Adjustment is equal to the greater" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "d/2/ii/C", some 43⟩, rules := [{ kind := .definition, who := "n", what := "number of months elapsed from base year end to calculation date", refs := [⟨UsLaw.Cfr.T31.«s35.6», "d/2/ii", some 40⟩], quote := "n equals the number of months elapsed" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "d/2/ii/D", some 44⟩, rules := [{ kind := .definition, who := "Subscript t", what := "specific calculation date", refs := [⟨UsLaw.Cfr.T31.«s35.6», "d/2/ii", some 40⟩], quote := "Subscript t denotes the specific calculation date" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "d/2/ii/E", some 45⟩, rules := [{ kind := .definition, who := "Actual General Revenue", what := "actual general revenue collected during 12-month period ending on date", refs := [⟨UsLaw.Cfr.T31.«s35.6», "d/2/ii/E/1", some 46⟩, ⟨UsLaw.Cfr.T31.«s35.6», "d/2/ii/E/2", some 47⟩, ⟨UsLaw.Cfr.T31.«s35.6», "d/2/ii/E/3", some 48⟩, ⟨UsLaw.Cfr.T31.«s35.6», "d/2/ii/E/4", some 51⟩], quote := "Actual General Revenue is a recipient's actual" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "d/2/ii/E/1", some 46⟩, rules := [{ kind := .duty, who := "recipient", what := "add tax decrease amount from post-Jan 6, 2022 law change", when := "calculation dates on or after April 1, 2022", refs := [⟨UsLaw.Cfr.T31.«s35.6», "d/2/ii/E", some 45⟩], quote := "recipient must add to actual general revenue" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "d/2/ii/E/2", some 47⟩, rules := [{ kind := .duty, who := "recipient", what := "subtract tax increase amount from post-Jan 6, 2022 law change", when := "calculation dates on or after April 1, 2022", refs := [⟨UsLaw.Cfr.T31.«s35.6», "d/2/ii/E", some 45⟩], quote := "recipient must subtract from actual general revenue" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "d/2/ii/E/3", some 48⟩, rules := [{ kind := .permission, who := "recipient", what := "make one-time election to adjust revenue for prior tax changes", when := "Jan 27, 2020 to Jan 6, 2022", refs := [⟨UsLaw.Cfr.T31.«s35.6», "d/2/ii/E/3/i", some 49⟩, ⟨UsLaw.Cfr.T31.«s35.6», "d/2/ii/E/3/ii", some 50⟩], quote := "recipient makes a one-time election to" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "d/2/ii/E/3/i", some 49⟩, rules := [{ kind := .duty, who := "recipient", what := "add tax decrease amount from prior period law change", cond := ["recipient made election under (d)(2)(ii)(E)(3)"], refs := [⟨UsLaw.Cfr.T31.«s35.6», "d/2/ii/E/3", some 48⟩], quote := "recipient must add to actual general revenue" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "d/2/ii/E/3/ii", some 50⟩, rules := [{ kind := .duty, who := "recipient", what := "subtract tax increase amount from prior period law change", cond := ["recipient made election under (d)(2)(ii)(E)(3)"], refs := [⟨UsLaw.Cfr.T31.«s35.6», "d/2/ii/E/3", some 48⟩], quote := "recipient must subtract from actual general revenue" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "d/2/ii/E/4", some 51⟩, rules := [{ kind := .duty, who := "recipient", what := "make adjustments for tax changes during Jan 6-Mar 31, 2022", cond := ["recipient made election referenced in paragraph"], refs := [⟨UsLaw.Cfr.T31.«s35.6», "d/2/ii/E", some 45⟩], quote := "recipient must also make the adjustments referenced" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "e", some 52⟩, rules := [{ kind := .permission, who := "recipient", what := "use funds for investments in water, sewer, and broadband", refs := [⟨UsLaw.Cfr.T31.«s35.6», "e/1", some 53⟩, ⟨UsLaw.Cfr.T31.«s35.6», "e/1/ii", some 55⟩], quote := "recipient may use funds to make the" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "e/1", some 53⟩, rules := [{ kind := .permission, who := "recipient", what := "use funds for Clean Water State Revolving Fund eligible projects", refs := [⟨UsLaw.Usc.T33.«s1383», "c", some 2⟩], quote := "Projects or activities of the type that" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "e/1/ii", some 55⟩, rules := [{ kind := .permission, who := "recipient", what := "use funds for stormwater and drinking water SRF projects", refs := [⟨UsLaw.Usc.T33.«s1383», "c/5", some 7⟩, ⟨UsLaw.Usc.T42.«s300j–12», "", none⟩, ⟨UsLaw.Cfr.T40.«s35.3520», "", none⟩, ⟨UsLaw.Cfr.T31.«s35.6», "e/1/iii/A", some 57⟩, ⟨UsLaw.Cfr.T31.«s35.6», "e/1/iii/B", some 58⟩], quote := "Projects to manage, reduce, treat, or" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "e/1/iii/A", some 57⟩, rules := [{ kind := .exemption, who := "recipient", what := "exempt from 40 CFR 35.3520(c)(2) and (e)(6) restrictions", refs := [⟨UsLaw.Cfr.T40.«s35.3520», "c/2", some 15⟩, ⟨UsLaw.Cfr.T40.«s35.3520», "e/6", some 29⟩], quote := "recipient is not required to comply with" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "e/1/iii/B", some 58⟩, rules := [{ kind := .duty, who := "recipient", what := "replace full length of service line in lead projects", refs := [⟨UsLaw.Cfr.T31.«s35.6», "e/1/ii", some 55⟩], quote := "recipient must replace the full length of" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "e/1/v/C", some 65⟩, rules := [{ kind := .effect, who := "drinking water project", what := "must be cost-effective means for achieving desired service level", refs := [⟨UsLaw.Cfr.T31.«s35.6», "e/1/ii", some 55⟩], quote := "project is a cost-effective means for" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "e/1/v/D", some 66⟩, rules := [{ kind := .effect, who := "drinking water project", what := "must be projected to provide adequate drinking water over life", refs := [⟨UsLaw.Cfr.T31.«s35.6», "e/1/ii", some 55⟩], quote := "project is projected to continue to provide" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "e/1/vi/E", some 72⟩, rules := [{ kind := .effect, who := "dam or reservoir project", what := "must be cost-effective means for achieving desired service level", refs := [⟨UsLaw.Cfr.T31.«s35.6», "e/1/ii", some 55⟩], quote := "project is a cost-effective means for achieving" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "e/2/i/B/1", some 78⟩, rules := [{ kind := .effect, who := "broadband infrastructure", what := "must reliably meet or exceed symmetrical 100 Mbps speeds", exc := ["excessive cost, geography, or topography makes impracticable"], refs := [⟨UsLaw.Cfr.T31.«s35.6», "e/1/vi/E", some 72⟩, ⟨UsLaw.Cfr.T31.«s35.6», "e/2/i/B/2", some 79⟩], quote := "Reliably meet or exceed symmetrical 100" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "e/2/i/B/2", some 79⟩, rules := [{ kind := .effect, who := "broadband infrastructure", what := "must meet 100/20-100 Mbps and scale to symmetrical 100 Mbps", cond := ["symmetrical 100 Mbps not practicable"], refs := [⟨UsLaw.Cfr.T31.«s35.6», "e/1/vi/E", some 72⟩], quote := "cases where it is not practicable" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "g/1", some 86⟩, rules := [{ kind := .effect, who := "recipient", what := "deemed providing natural disaster emergency relief", cond := ["identifies disaster declaration/threat and provides proportional relief"], refs := [⟨UsLaw.Cfr.T31.«s35.6», "g/1/i", some 87⟩, ⟨UsLaw.Cfr.T31.«s35.6», "g/1/ii", some 90⟩], quote := "recipient provides emergency relief from the physical" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "g/1/i", some 87⟩, rules := [{ kind := .duty, who := "recipient", what := "identify disaster subject to declaration or threatened future disaster", refs := [⟨UsLaw.Cfr.T31.«s35.6», "g/1", some 86⟩], quote := "Identifies either: (A) a natural disaster" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "g/1/ii", some 90⟩, rules := [{ kind := .duty, who := "recipient", what := "provide relief responding and proportional to natural disaster impacts", refs := [⟨UsLaw.Cfr.T31.«s35.6», "g/1", some 86⟩], quote := "Provides emergency relief that responds to and" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "g/2", some 93⟩, rules := [{ kind := .permission, who := "recipient", what := "use funds for emergency relief from natural disaster impacts", refs := [⟨UsLaw.Cfr.T31.«s35.6», "g/2/i", some 94⟩, ⟨UsLaw.Cfr.T31.«s35.6», "g/2/i/F", some 100⟩, ⟨UsLaw.Cfr.T31.«s35.6», "g/2/i/G", some 101⟩], quote := "recipient may use funds to provide emergency" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "g/2/i", some 94⟩, rules := [{ kind := .permission, who := "recipient", what := "engage in enumerated disaster response activities", cond := ["related and proportional to natural disaster impacts"], refs := [⟨UsLaw.Cfr.T31.«s35.6», "g/2", some 93⟩], quote := "engaging in one of the following activities" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "g/2/i/F", some 100⟩, rules := [{ kind := .permission, who := "recipient", what := "use funds for disaster cash assistance for low-income/uninsured", refs := [⟨UsLaw.Cfr.T31.«s35.6», "g/2", some 93⟩], quote := "Cash assistance for uninsured or underinsured expenses" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "g/2/i/G", some 101⟩, rules := [{ kind := .permission, who := "recipient", what := "use funds for primary residence home repairs or mitigation", refs := [⟨UsLaw.Cfr.T31.«s35.6», "g/2", some 93⟩], quote := "Home repairs for uninhabitable primary residences; or" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "h/1", some 111⟩, rules := [{ kind := .permission, who := "recipient", what := "use funds for Surface Transportation projects", refs := [⟨UsLaw.Cfr.T31.«s35.6», "h/1/ii", some 116⟩, ⟨UsLaw.Cfr.T31.«s35.3», "", none⟩], quote := "recipient may use funds for Surface Transportation" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "h/1/ii", some 116⟩, rules := [{ kind := .duty, who := "recipient", what := "comply with titles 23, 40, and 49 requirements", exc := ["otherwise determined by Secretary or delegated head"], refs := [⟨UsLaw.Cfr.T31.«s35.6», "h/1", some 111⟩], quote := "Except as otherwise determined by the Secretary" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "h/1/ii/B/1", some 119⟩, rules := [{ kind := .effect, who := "Surface Transportation projects", what := "project eligibility requirements apply", refs := [⟨UsLaw.Cfr.T31.«s35.6», "h/1/ii", some 116⟩], quote := "Project eligibility requirements;" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "h/1/ii/B/2", some 120⟩, rules := [{ kind := .effect, who := "Surface Transportation projects", what := "project approval requirements apply", exc := ["under (h)(1)(i)(B) meeting subclauses (i)-(iii) criteria"], refs := [⟨UsLaw.Cfr.T31.«s35.6», "h/1/ii", some 116⟩, ⟨UsLaw.Cfr.T31.«s35.6», "h/1/ii/B/2/i", some 121⟩, ⟨UsLaw.Cfr.T31.«s35.6», "h/1/ii/B/2/ii", some 122⟩, ⟨UsLaw.Cfr.T31.«s35.6», "h/1/ii/B/2/iii", some 123⟩], quote := "Project approval requirements, provided that such" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "h/1/ii/B/2/i", some 121⟩, rules := [{ kind := .effect, who := "Surface Transportation project", what := "qualifies under paragraph (17) of definition in § 35.3", refs := [⟨UsLaw.Cfr.T31.«s35.3», "", none⟩], quote := "qualifies as an “eligible project” under" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "h/1/ii/B/2/ii", some 122⟩, rules := [{ kind := .effect, who := "Surface Transportation project", what := "recipient uses not more than $10 million in funds", amt := "<= $10,000,000", refs := [⟨UsLaw.Cfr.T31.«s35.6», "h/1/ii/B/2", some 120⟩], quote := "recipient does not use more than $10" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "h/1/ii/B/2/iii", some 123⟩, rules := [{ kind := .effect, who := "Surface Transportation project", what := "entire scope limited to categorical exclusions without unusual circumstances", refs := [⟨UsLaw.Cfr.T23.«s771.116», "", none⟩, ⟨UsLaw.Cfr.T23.«s771.117», "", none⟩, ⟨UsLaw.Cfr.T23.«s771.118», "", none⟩], quote := "entire project scope, including for avoidance of" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "h/1/ii/B/3", some 124⟩, rules := [{ kind := .effect, who := "Surface Transportation projects", what := "wage and employee protection requirements apply", refs := [⟨UsLaw.Usc.T23.«s113», "", none⟩, ⟨UsLaw.Usc.T49.«s5333», "a", some 0⟩, ⟨UsLaw.Usc.T49.«s5333», "b", some 1⟩], quote := "Wage and employee protection requirements, including the" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "h/1/ii/B/4", some 125⟩, rules := [{ kind := .effect, who := "Surface Transportation projects", what := "domestic preference procurement requirements apply", exc := ["under (h)(1)(i)(B) meeting (h)(1)(ii)(B)(2)(i)-(iii)"], refs := [⟨UsLaw.Usc.T23.«s313», "", none⟩, ⟨UsLaw.Usc.T49.«s5323», "j", some 42⟩, ⟨UsLaw.Cfr.T23.«s635.410», "", none⟩, ⟨UsLaw.Cfr.T31.«s35.6», "h/1/ii/B/2", some 120⟩], quote := "Domestic preference procurement requirements, including the" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "h/1/ii/B/5", some 126⟩, rules := [{ kind := .effect, who := "Surface Transportation projects", what := "design, planning, construction, operation, limits, toll rules apply", exc := ["STIP/TIP for non-DOT-funded projects without regional significance"], refs := [⟨UsLaw.Cfr.T23.«s450.218», "", none⟩, ⟨UsLaw.Usc.T42.«s4321», "", none⟩, ⟨UsLaw.Usc.T23.«s119», "e", some 34⟩, ⟨UsLaw.Usc.T23.«s150», "", none⟩], quote := "Project design, planning, construction, operation, maintenance" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "h/2", some 129⟩, rules := [{ kind := .permission, who := "recipient", what := "use funds for Title I projects", refs := [⟨UsLaw.Cfr.T31.«s35.6», "h/2/i", some 130⟩, ⟨UsLaw.Cfr.T31.«s35.6», "h/2/ii", some 137⟩], quote := "recipient may use funds for Title I" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "h/2/i", some 130⟩, rules := [{ kind := .duty, who := "recipient", what := "comply with Housing and Community Development Act Title I", exc := ["otherwise determined by Secretary or delegated head"], refs := [⟨UsLaw.Usc.T42.«s5301», "", none⟩], quote := "Except as otherwise determined by the Secretary" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "h/2/ii", some 137⟩, rules := [{ kind := .duty, who := "recipient", what := "comply with IIJA section 60102 for broadband projects", refs := [⟨UsLaw.Cfr.T31.«s35.6», "", none⟩], quote := "To the extent a Title I project" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "h/3/i", some 139⟩, rules := [{ kind := .prohibition, who := "recipient", what := "use funds for (h)(1) and (h)(2) exceeding cap", amt := "<= max($10,000,000, 30% total award)", refs := [⟨UsLaw.Cfr.T31.«s35.6», "h/1", some 111⟩, ⟨UsLaw.Cfr.T31.«s35.6», "h/2", some 129⟩, ⟨UsLaw.Usc.T42.«s802», "", none⟩, ⟨UsLaw.Usc.T42.«s803», "", none⟩], quote := "total amount of funds that a recipient" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.6», "h/3/ii", some 140⟩, rules := [{ kind := .prohibition, who := "recipient", what := "supplant other federal or non-federal funds with (h) funds", refs := [⟨UsLaw.Cfr.T31.«s35.6», "h/1", some 111⟩, ⟨UsLaw.Cfr.T31.«s35.6», "h/2", some 129⟩], quote := "supplement, and not supplant, other Federal" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 55, some 57, some 58, some 65, some 66, some 72, some 78, some 79, some 86, some 87, some 90, some 93, some 94, some 100, some 101, some 111, some 116, some 119, some 120, some 121, some 122, some 123, some 124, some 125, some 126, some 129, some 130, some 137, some 139, some 140] }
+
+noncomputable def c_s35_7 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s35.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s35.7», "", none⟩, rules := [{ kind := .prohibition, who := "recipient", what := "not use funds for deposit into pension fund", exc := ["recipient is a Tribal government"], quote := "may not use funds for deposit" }] }],
+    worded := [none] }
+
+noncomputable def c_s35_8 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s35.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s35.8», "a", some 0⟩, rules := [{ kind := .prohibition, who := "State or Territory", what := "not use funds to offset net tax revenue reduction", when := "during covered period", quote := "shall not use funds to either" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.8», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.8», "b/1", some 2⟩, rules := [{ kind := .effect, who := "Treasury", what := "treat funds used to offset reduction", cond := ["State or Territory made covered change", "covered change reduces tax revenue", "conditions of (b)(2)-(4) met"], refs := [⟨UsLaw.Cfr.T31.«s35.8», "b/2", some 3⟩, ⟨UsLaw.Cfr.T31.«s35.8», "b/3", some 4⟩, ⟨UsLaw.Cfr.T31.«s35.8», "b/4", some 5⟩], quote := "will consider a State or Territory" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.8», "b/2", some 3⟩, rules := [{ kind := .effect, who := "Treasury", what := "treat funds used to offset reduction", cond := ["reductions exceed 1 percent of baseline", "conditions of (b)(1), (b)(3)-(4) met"], refs := [⟨UsLaw.Cfr.T31.«s35.8», "b/1", some 2⟩, ⟨UsLaw.Cfr.T31.«s35.8», "b/3", some 4⟩, ⟨UsLaw.Cfr.T31.«s35.8», "b/4", some 5⟩], quote := "aggregate amount of the measured" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.8», "b/3", some 4⟩, rules := [{ kind := .effect, who := "Treasury", what := "treat funds used to offset reduction", cond := ["State or Territory reports net tax revenue reduction", "conditions of (b)(1)-(2), (b)(4) met"], refs := [⟨UsLaw.Cfr.T31.«s35.8», "b/1", some 2⟩, ⟨UsLaw.Cfr.T31.«s35.8», "b/2", some 3⟩, ⟨UsLaw.Cfr.T31.«s35.8», "b/4", some 5⟩], quote := "reports a reduction in net tax" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.8», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.8», "b/4/i", some 6⟩, rules := [{ kind := .effect, who := "Treasury", what := "treat funds used to offset reduction", cond := ["reductions exceed expected increases and spending reductions", "conditions of (b)(1)-(3) met"], refs := [⟨UsLaw.Cfr.T31.«s35.8», "b/1", some 2⟩, ⟨UsLaw.Cfr.T31.«s35.8», "b/2", some 3⟩, ⟨UsLaw.Cfr.T31.«s35.8», "b/3", some 4⟩, ⟨UsLaw.Cfr.T31.«s35.8», "b/4/ii", some 7⟩], quote := "aggregate amount of measured or predicted" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.8», "b/4/ii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.8», "b/4/ii/A", some 8⟩, rules := [{ kind := .effect, who := "Treasury", what := "count spending cuts in non-funded departments toward spending reductions", refs := [⟨UsLaw.Cfr.T31.«s35.8», "b/4", some 5⟩], quote := "in which the State or Territory" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.8», "b/4/ii/B", some 9⟩, rules := [{ kind := .effect, who := "Treasury", what := "count spending cuts minus funds used toward spending reductions", refs := [⟨UsLaw.Cfr.T31.«s35.8», "b/4", some 5⟩], quote := "minus funds used" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.8», "c", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.8», "c/1", some 11⟩, rules := [{ kind := .effect, who := "amount used in violation", what := "min(net tax revenue reduction, covered change reductions minus offsets)", cond := ["considered in violation under paragraph (b)"], refs := [⟨UsLaw.Cfr.T31.«s35.8», "b", some 1⟩, ⟨UsLaw.Cfr.T31.«s35.8», "c/2", some 12⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s35.8», "c/2", some 12⟩, rules := [{ kind := .effect, who := "amount used in violation", what := "min(net tax revenue reduction, covered change reductions minus offsets)", cond := ["considered in violation under paragraph (b)"], refs := [⟨UsLaw.Cfr.T31.«s35.8», "b", some 1⟩, ⟨UsLaw.Cfr.T31.«s35.8», "b/1", some 2⟩, ⟨UsLaw.Cfr.T31.«s35.8», "b/4/i", some 6⟩, ⟨UsLaw.Cfr.T31.«s35.8», "b/4/ii", some 7⟩, ⟨UsLaw.Cfr.T31.«s35.8», "c/1", some 11⟩], quote := "aggregate amount of the reductions" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s35_9 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s35.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s35.9», "", none⟩, rules := [{ kind := .duty, who := "recipient", what := "comply with applicable Federal statutes, regulations, and orders", quote := "must comply with all other applicable" },
+        { kind := .duty, who := "recipient", what := "provide for compliance with ARPA, subpart, and guidance in agreements", quote := "shall provide for compliance with the" }] }],
+    worded := [none] }
+
 noncomputable def c_s351_0 : Coverage :=
   { sec := UsLaw.Cfr.T31.«s351.0»,
     items := [
@@ -273,12 +1028,12 @@ noncomputable def c_s351_20 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T31.«s351.20», "", none⟩, rules := [{ kind := .effect, who := "bond redemption value", what := "redemption value is higher of minimum or market yield", scope := "original maturity period", quote := "redemption value of a bond on a given interest accrual date" }] },
       { loc := ⟨UsLaw.Cfr.T31.«s351.20», "a", some 0⟩, rules := [{ kind := .right, who := "bond holder", what := "obtain guaranteed minimum yields by web, email, or mail", scope := "issued prior to April 1, 1995", quote := "You may obtain the guaranteed minimum investment yields" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s351.20», "ii", some 1⟩, rules := [{ kind := .effect, who := "Series EE savings bonds", what := "guaranteed minimum investment yield determined by issue date table", when := "5 years or more from issue", scope := "issued Nov 1, 1982 through Apr 1, 1995", quote := "guaranteed minimum investment yield of a bond" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s351.20», "ii/1", some 2⟩, rules := [{ kind := .duty, who := "Treasury", what := "determine average market yield on 5-year Treasury securities", when := "each 6-month period starting May 1, 1982", quote := "determine the average market yield on outstanding marketable" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s351.20», "ii/2", some 3⟩, rules := [{ kind := .effect, who := "Series EE savings bonds", what := "market-based yield is 85 percent of 10-period average", scope := "issued prior to May 1, 1989", quote := "market-based variable investment yield from its first" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s351.20», "ii/3", some 4⟩, rules := [{ kind := .effect, who := "Series EE savings bonds", what := "market-based yield is 85 percent of 10-period average", scope := "issued May 1, 1989 through April 1, 1995", quote := "market-based variable investment yield from the issue date" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s351.20», "ii/4", some 5⟩, rules := [{ kind := .procedure, who := "Treasury", what := "include average market yield for each additional 6-month period", when := "after 5 years up to original maturity", quote := "average market yield for each additional 6-month period" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+      { loc := ⟨UsLaw.Cfr.T31.«s351.20», "a/2/ii", some 4⟩, rules := [{ kind := .effect, who := "Series EE savings bonds", what := "guaranteed minimum investment yield determined by issue date table", when := "5 years or more from issue", scope := "issued Nov 1, 1982 through Apr 1, 1995", quote := "guaranteed minimum investment yield of a bond" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s351.20», "b/1", some 6⟩, rules := [{ kind := .duty, who := "Treasury", what := "determine average market yield on 5-year Treasury securities", when := "each 6-month period starting May 1, 1982", quote := "determine the average market yield on outstanding marketable" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s351.20», "b/2", some 7⟩, rules := [{ kind := .effect, who := "Series EE savings bonds", what := "market-based yield is 85 percent of 10-period average", scope := "issued prior to May 1, 1989", quote := "market-based variable investment yield from its first" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s351.20», "b/3", some 8⟩, rules := [{ kind := .effect, who := "Series EE savings bonds", what := "market-based yield is 85 percent of 10-period average", scope := "issued May 1, 1989 through April 1, 1995", quote := "market-based variable investment yield from the issue date" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s351.20», "b/4", some 9⟩, rules := [{ kind := .procedure, who := "Treasury", what := "include average market yield for each additional 6-month period", when := "after 5 years up to original maturity", quote := "average market yield for each additional 6-month period" }] }],
+    worded := [none, some 0, some 4, some 6, some 7, some 8, some 9] }
 
 noncomputable def c_s351_21 : Coverage :=
   { sec := UsLaw.Cfr.T31.«s351.21»,
@@ -347,8 +1102,8 @@ noncomputable def c_s351_29 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T31.«s351.29», "a", some 0⟩, rules := [{ kind := .effect, who := "Series EE savings bonds", what := "original maturity is 17 years after issue date", scope := "issued May 1, 1997 to May 1, 2003", quote := "Bonds reach original maturity at 17 years" },
         { kind := .effect, who := "Series EE savings bonds", what := "original maturity is 20 years after issue date", scope := "issued June 1, 2003 through April 1, 2005", quote := "Bonds reach original maturity at 20 years" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s351.29», "b", some 1⟩, rules := [{ kind := .effect, who := "Series EE savings bonds", what := "reach final maturity at 30 years and cease earning interest", amt := "30 years", scope := "issued May 1, 1997 through April 1, 2005", quote := "reach final maturity at 30 years after the issue date" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T31.«s351.29», "b", some 3⟩, rules := [{ kind := .effect, who := "Series EE savings bonds", what := "reach final maturity at 30 years and cease earning interest", amt := "30 years", scope := "issued May 1, 1997 through April 1, 2005", quote := "reach final maturity at 30 years after the issue date" }] }],
+    worded := [some 0, some 3] }
 
 noncomputable def c_s351_3 : Coverage :=
   { sec := UsLaw.Cfr.T31.«s351.3»,
@@ -605,468 +1360,9 @@ noncomputable def c_s351_71 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T31.«s351.71», "b", some 1⟩, rules := [{ kind := .effect, who := "redemption values shown", what := "reflect three-month interest penalty", cond := ["within 5 years from issue date"], quote := "reflect the three-month interest penalty" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s351_8 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s351.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s351.8», "", none⟩, rules := [{ kind := .effect, who := "Series EE bond interest", what := "accrues into redemption value and is payable upon redemption", quote := "accrues and becomes part of the" }] }],
-    worded := [none] }
-
-noncomputable def c_s351_81 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s351.81»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s351.81», "", none⟩, rules := [{ kind := .right, who := "taxpayer", what := "exclude interest on qualified bonds from gross income", cond := ["paid qualified higher education expenses during same year"], quote := "You may be able to exclude" }] }],
-    worded := [none] }
-
-noncomputable def c_s351_82 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s351.82»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s351.82», "", none⟩, rules := [{ kind := .prohibition, who := "Fiscal Service", what := "permit bonds issued in chain letter or pyramid scheme", quote := "We do not permit bonds to" },
-        { kind := .power, who := "issuing agent", what := "refuse to issue bond or accept order if connected", quote := "authorize an issuing agent to refuse" },
-        { kind := .effect, who := "issuing agent's decision", what := "final", quote := "The agent's decision is final." }] }],
-    worded := [none] }
-
-noncomputable def c_s351_84 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s351.84»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s351.84», "", none⟩, rules := [{ kind := .power, who := "Fiscal Service", what := "reject any application for Series EE bonds", quote := "We may reject any application for" },
-        { kind := .power, who := "Fiscal Service", what := "refuse to issue or permit bonds in public interest", quote := "We may refuse to issue, or" },
-        { kind := .effect, who := "Fiscal Service action", what := "final", quote := "Our action in any such respect" }] }],
-    worded := [none] }
-
-noncomputable def c_s351_85 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s351.85»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s351.85», "", none⟩, rules := [{ kind := .power, who := "Fiscal Service", what := "waive or modify any provision of part 351", cond := ["inconsistent with law or equity", "not impair material existing rights", "not subject US to substantial expense"], refs := [⟨UsLaw.Cfr.T31.«s351.85», "a", some 0⟩, ⟨UsLaw.Cfr.T31.«s351.85», "b", some 1⟩, ⟨UsLaw.Cfr.T31.«s351.85», "c", some 2⟩], quote := "We may waive or modify any" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s351.85», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s351.85», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s351.85», "c", some 2⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s351_86 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s351.86»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s351.86», "a", some 0⟩, rules := [{ kind := .definition, who := "Federal Reserve Banks and Branches", what := "fiscal agents of the United States", quote := "Federal Reserve Banks and Branches are" },
-        { kind := .power, who := "Federal Reserve Banks and Branches", what := "perform services requested in connection with Series EE bonds", quote := "authorized to perform such services as" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s351.86», "b", some 1⟩, rules := [{ kind := .effect, who := "designated Federal Reserve Offices", what := "provide savings bond services for specified districts and areas", quote := "designated the following Federal Reserve Offices" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s351_87 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s351.87»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s351.87», "", none⟩, rules := [{ kind := .power, who := "Fiscal Service", what := "revise, supplement or amend terms of this offering", when := "at any time", quote := "We may revise, supplement or amend" }] }],
-    worded := [none] }
-
-noncomputable def c_s351_9 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s351.9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s351.9», "a", some 0⟩, rules := [{ kind := .right, who := "bond owner", what := "receive redemption value upon surrendering definitive bond for payment", quote := "paid the redemption value of your" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s351.9», "b", some 1⟩, rules := [{ kind := .right, who := "bond owner", what := "receive redemption value of book-entry bond at final maturity", exc := ["redeemed previously"], when := "at final maturity", quote := "paid the redemption value of your" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s352_0 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s352.0»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s352.0», "", none⟩, rules := [{ kind := .effect, who := "offering of Series HH bonds", what := "terminated at close of business on August 31, 2004", when := "on August 31, 2004", quote := "offering is being withdrawn and will" }] }],
-    worded := [none] }
-
-noncomputable def c_s352_1 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s352.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s352.1», "", none⟩, rules := [{ kind := .effect, who := "Series HH bonds", what := "subject to Department of the Treasury Circular No. 3-80", quote := "Series HH bonds are subject to" }] }],
-    worded := [none] }
-
-noncomputable def c_s352_10 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s352.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s352.10», "", none⟩, rules := [{ kind := .effect, who := "Series HH bond interest", what := "subject to Internal Revenue Code taxes", quote := "is subject to all taxes imposed" },
-        { kind := .effect, who := "Series HH bonds", what := "subject to estate, inheritance, gift, or excise taxes", quote := "The bonds are subject to estate," },
-        { kind := .exemption, who := "Series HH bonds", what := "exempt from State or local taxation on principal interest", scope := "State or local", quote := "are exempt from all taxation" }] }],
-    worded := [none] }
-
-noncomputable def c_s352_11 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s352.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s352.11», "", none⟩, rules := [{ kind := .power, who := "Commissioner of Fiscal Service", what := "reject application or refuse to issue Series HH bonds", quote := "reserved the right to reject" },
-        { kind := .effect, who := "Commissioner action", what := "final regarding rejection or refusal to issue bonds", quote := "The Commissioner's action in such" }] }],
-    worded := [none] }
-
-noncomputable def c_s352_12 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s352.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s352.12», "", none⟩, rules := [{ kind := .power, who := "Commissioner of Fiscal Service", what := "waive or modify Circular provisions", cond := ["a", "b", "c"], refs := [⟨UsLaw.Cfr.T31.«s352.12», "a", some 0⟩, ⟨UsLaw.Cfr.T31.«s352.12», "b", some 1⟩, ⟨UsLaw.Cfr.T31.«s352.12», "c", some 2⟩], quote := "may waive or modify any" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s352.12», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s352.12», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s352.12», "c", some 2⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s352_13 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s352.13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s352.13», "a", some 0⟩, rules := [{ kind := .power, who := "Federal Reserve Banks and Branches", what := "perform requested fiscal agent services for Series HH bonds", quote := "are authorized to perform such" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s352.13», "b/1", some 2⟩, rules := [{ kind := .effect, who := "designated Federal Reserve Offices", what := "designated to provide savings bond services", quote := "have been designated to provide" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s352.13», "b/2", some 3⟩, rules := [{ kind := .permission, who := "other Federal Reserve Offices", what := "provide some savings bond services until March 1, 1996", when := "until March 1, 1996", quote := "may continue to provide some" }] }],
-    worded := [some 0, some 2, some 3] }
-
-noncomputable def c_s352_14 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s352.14»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s352.14», "", none⟩, rules := [{ kind := .power, who := "Secretary of Treasury", what := "supplement or amend terms of bond offering", quote := "may at any time or from" }] }],
-    worded := [none] }
-
-noncomputable def c_s352_2 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s352.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s352.2», "a", some 0⟩, rules := [{ kind := .effect, who := "Series HH bonds", what := "issued only in registered form and nontransferable", quote := "Series HH bonds were issued only" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s352.2», "b", some 1⟩, rules := [{ kind := .effect, who := "Series HH bonds", what := "issued at face amount in denominations $500–$10,000", amt := "$500, $1,000, $5,000, $10,000", quote := "Series HH bonds were issued at" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s352.2», "c", some 2⟩, rules := [{ kind := .effect, who := "Series HH bonds", what := "reach final maturity 20 years from issue dates", refs := [⟨UsLaw.Cfr.T31.«s352.7», "f", some 11⟩], quote := "reach final maturity 20 years from" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s352.2», "d", some 3⟩, rules := [{ kind := .right, who := "bondholder", what := "redeem Series HH bond after six months from issue date", when := "after six months from issue date", quote := "A Series HH bond may be" },
-        { kind := .prohibition, who := "Secretary of the Treasury", what := "call Series HH bonds for redemption prior to maturity", quote := "The Secretary of the Treasury may" },
-        { kind := .duty, who := "paying agent", what := "make redemption in regular course without deferral", cond := ["surrendered in month prior to payment"], exc := ["presenter specifically requests delay until date"], quote := "redemption will not be deferred but" },
-        { kind := .prohibition, who := "paying agent", what := "accept request to defer redemption exceeding one month preceding payment", quote := "A request to defer redemption made" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s352.2», "e/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s352.2», "e/1/i", some 6⟩, rules := [{ kind := .effect, who := "Series HH bonds yield", what := "furnished in rate announcements by Secretary", cond := ["issue date on or after January 1, 2003"], quote := "investment yield applicable to Series HH" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s352.2», "e/1/ii", some 7⟩, rules := [{ kind := .effect, who := "Series HH bonds yield", what := "4 percent per annum paid semiannually to original maturity", cond := ["issue date March 1, 1993, through December 1, 2002"], amt := "4 percent", quote := "yield 4 percent per annum," }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s352.2», "e/1/iii", some 8⟩, rules := [{ kind := .effect, who := "Series HH bonds yield", what := "6 percent per annum paid semiannually to original maturity", cond := ["issue date November 1, 1986, through February 1, 1993"], amt := "6 percent", quote := "yield 6 percent per annum," }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s352.2», "e/1/iv", some 9⟩, rules := [{ kind := .effect, who := "Series HH bonds yield", what := "6 percent per annum paid semiannually to original maturity", cond := ["issue date November 1, 1986, through September 1, 1989"], amt := "6 percent", quote := "will yield 6 percent per annum," }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s352.2», "e/1/v", some 10⟩, rules := [{ kind := .effect, who := "Series HH bonds yield", what := "7.5 percent per annum paid semiannually to original maturity", cond := ["issue date November 1, 1982, through October 1, 1986"], amt := "7.5 percent", quote := "will yield 7.5 percent per" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s352.2», "e/1/vi", some 11⟩, rules := [{ kind := .effect, who := "Series HH bonds yield", what := "8.5 percent per annum paid semiannually to original maturity", cond := ["issue date May 1, 1981, through October 1, 1982"], amt := "8.5 percent", quote := "will yield 8.5 percent per" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s352.2», "e/1/vii", some 12⟩, rules := [{ kind := .effect, who := "Series HH bonds yield", what := "increased by 1 percent effective with semiannual period", cond := ["issue date November 1, 1980, through April 1, 1981"], amt := "8.5 percent", quote := "originally offered to yield 7.5 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s352.2», "e/1/viii", some 13⟩, rules := [{ kind := .effect, who := "Series HH bonds yield", what := "increased by two 1 percent additions effective specified periods", cond := ["issue date January 1, 1980, through October 1, 1980"], amt := "8.5 percent", quote := "originally offered to yield 6.5 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s352.2», "e/2", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s352.2», "e/2/i", some 15⟩, rules := [{ kind := .effect, who := "Series HH bonds yield", what := "furnished in rate announcements by Secretary", cond := ["entering extended maturity on/after January 1, 2003"], quote := "furnished in rate announcements by the" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s352.2», "e/2/ii", some 16⟩, rules := [{ kind := .effect, who := "Series HH bonds yield", what := "4 percent per annum paid semiannually", cond := ["entered extended maturity March 1, 1993–December 1, 2002"], amt := "4 percent", quote := "is 4 percent per annum," }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s352.2», "e/2/iii", some 17⟩, rules := [{ kind := .effect, who := "Series HH bonds yield", what := "6 percent per annum paid semiannually", cond := ["entered extended maturity January 1, 1990–February 1, 1993"], amt := "6 percent", quote := "is 6 percent per annum," }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s352.2», "f", some 18⟩, rules := [{ kind := .effect, who := "interest on Series HH bond", what := "paid semiannually; ceases at final maturity or redemption", quote := "The interest on a Series HH" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s352.2», "f/1", some 19⟩, rules := [{ kind := .duty, who := "Fiscal Service", what := "pay interest by ACH to registered owner or coowner", cond := ["issued on or after October 1, 1989"], exc := ["extraordinary circumstances warrant payment by check"], quote := "interest on Series HH bonds issued" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s352.2», "f/2", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s352.2», "f/2/i", some 21⟩, rules := [{ kind := .effect, who := "interest on Series HH bonds", what := "paid by check to registered owner or both coowners", cond := ["issued prior to October 1, 1989"], quote := "By check drawn to the order" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s352.2», "f/2/ii", some 22⟩, rules := [{ kind := .permission, who := "owner or coowner", what := "request interest paid by ACH method", cond := ["issued prior to October 1, 1989"], quote := "Upon request, by the ACH" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s352.2», "g", some 23⟩, rules := [{ kind := .effect, who := "ACH interest payments", what := "subject to § 353.31 and processed under 31 CFR part 370", refs := [⟨UsLaw.Cfr.T31.«s353.31», "", none⟩, ⟨UsLaw.Cfr.T31.«s352.2», "f/1", some 19⟩, ⟨UsLaw.Cfr.T31.«s352.2», "f/2", some 20⟩], quote := "apply to the submission of deposit" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s352.2», "g/1", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s352.2», "g/2", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s352.2», "g/3", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s352.2», "h", some 27⟩, rules := [{ kind := .duty, who := "Fiscal Service and Federal Reserve Banks", what := "make available tables of interest payments and redemption values", quote := "Tables showing the interest payments and" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
-
-noncomputable def c_s352_3 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s352.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s352.3», "a", some 0⟩, rules := [{ kind := .effect, who := "Series HH bonds", what := "registered as set forth in 31 CFR part 353 subpart B", quote := "Series HH bonds may be registered" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s352.3», "b", some 1⟩, rules := [{ kind := .effect, who := "Series HH bond", what := "validly issued when registered and bearing issue date and indicia", quote := "A bond is validly issued when" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s352.3», "c", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "include taxpayer identifying number of owner or first-named co-owner", quote := "The registration of a bond must" },
-        { kind := .permission, who := "applicant", what := "omit taxpayer identifying number of second-named coowner or beneficiary", quote := "number of the second-named coowner" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s352_4 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s352.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s352.4», "", none⟩, rules := [{ kind := .exemption, who := "Series HH bonds", what := "not subject to a purchase limitation", quote := "Series HH bonds issued under the" }] }],
-    worded := [none] }
-
-noncomputable def c_s352_5 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s352.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s352.5», "", none⟩, rules := [{ kind := .effect, who := "Series HH bonds", what := "redeemable only by Federal Reserve Banks and Fiscal Service", refs := [⟨UsLaw.Cfr.T31.«s352.13», "", none⟩], quote := "Series HH bonds were issued and" }] }],
-    worded := [none] }
-
-noncomputable def c_s352_7 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s352.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s352.7», "a", some 0⟩, rules := [{ kind := .permission, who := "owners", what := "exchange Series E, EE bonds and savings notes", when := "prior to August 31, 2004", quote := "owners were permitted to exchange" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s352.7», "b", some 1⟩, rules := [{ kind := .duty, who := "authorized issuing agent", what := "issue Series HH bonds on exchange", quote := "Series HH bonds were issued" },
-        { kind := .duty, who := "submitter", what := "bear properly signed and certified request for payment", cond := ["submitted directly to Federal Reserve Bank"], refs := [⟨UsLaw.Cfr.T31.«s351.13», "", none⟩], quote := "each was required to bear" },
-        { kind := .duty, who := "applicant", what := "draw check to order of Federal Reserve Bank", cond := ["additional cash needed"], refs := [⟨UsLaw.Cfr.T31.«s352.7», "d", some 3⟩], quote := "were required to be drawn" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s352.7», "c", some 2⟩, rules := [{ kind := .power, who := "financial institutions", what := "redeem eligible securities and forward application", refs := [⟨UsLaw.Cfr.T31.«s351.13», "", none⟩], quote := "authorizes financial institutions qualified as" },
-        { kind := .duty, who := "financial institutions", what := "redeem on exchange only authorized securities", quote := "were required to be securities" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s352.7», "d", some 3⟩, rules := [{ kind := .duty, who := "submitter", what := "submit eligible securities totaling $500 or more", amt := ">= $500", quote := "was required to be $500" },
-        { kind := .duty, who := "issuing agent", what := "issue Series HH bonds in exact amount", cond := ["current redemption value even multiple of $500"], quote := "were required to be issued" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s352.7», "d/1", some 4⟩, rules := [{ kind := .permission, who := "owner", what := "add cash to next higher $500 multiple", cond := ["value exceeds not even multiple of $500"], amt := "$500", refs := [⟨UsLaw.Cfr.T31.«s352.7», "d", some 3⟩], quote := "To add the cash necessary" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s352.7», "d/2", some 5⟩, rules := [{ kind := .permission, who := "owner", what := "receive payment reducing to next lower $500 multiple", cond := ["value exceeds not even multiple of $500"], amt := "$500", refs := [⟨UsLaw.Cfr.T31.«s352.7», "d", some 3⟩], quote := "To receive a payment to" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s352.7», "e", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s352.7», "e/1", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "name owner as owner or first-named coowner", cond := ["securities in single ownership form"], quote := "owner was required to be named" },
-        { kind := .permission, who := "applicant", what := "name coowner or beneficiary", cond := ["securities in single ownership form"], quote := "A coowner or beneficiary was permitted" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s352.7», "e/2", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "name principal coowner as owner or first coowner", cond := ["securities in coownership form with principal coowner"], quote := "that person was required to be" },
-        { kind := .permission, who := "applicant", what := "name coowner or beneficiary", cond := ["securities in coownership form with principal coowner"], quote := "A coowner or beneficiary was also" },
-        { kind := .definition, who := "principal coowner", what := "coowner purchasing securities or receiving without contribution", quote := "The “principal coowner” was the" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s352.7», "e/3", some 9⟩, rules := [{ kind := .duty, who := "applicant", what := "name both persons as coowners on bonds", cond := ["both coowners shared purchase or received jointly"], quote := "both persons were required to be" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s352.7», "e/4", some 10⟩, rules := [{ kind := .duty, who := "applicant", what := "name owner as owner or first-named coowner", cond := ["securities presented in beneficiary form", "owner living"], quote := "owner was required to be named" },
-        { kind := .duty, who := "applicant", what := "name surviving beneficiary as owner or first coowner", cond := ["securities in beneficiary form", "owner deceased"], quote := "surviving beneficiary was required to be" },
-        { kind := .permission, who := "applicant", what := "name coowner or beneficiary", cond := ["securities presented in beneficiary form"], quote := "a coowner or beneficiary was permitted" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s352.7», "f", some 11⟩, rules := [{ kind := .effect, who := "Series HH bonds", what := "dated as of first day of redemption month", quote := "were dated as of the first" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s352.7», "g/1", some 13⟩, rules := [{ kind := .permission, who := "owner", what := "defer reporting interest until maturity redemption or disposition", quote := "was permitted to continue to defer" },
-        { kind := .effect, who := "reissue transaction", what := "may terminate tax deferral privilege", refs := [⟨UsLaw.Cfr.T31.«s352.7», "e", some 6⟩], quote := "may result in termination of" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s352.7», "g/2", some 14⟩, rules := [{ kind := .duty, who := "bond", what := "bear legend showing deferred interest amount", quote := "Each bond issued in a tax-deferred" },
-        { kind := .duty, who := "owner", what := "treat legend interest as income and report", refs := [⟨UsLaw.Cfr.T31.«s352.7», "g/1", some 13⟩], quote := "This interest must be treated" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s352.7», "g/3", some 15⟩, rules := [{ kind := .effect, who := "amount paid to owner", what := "reportable as income to extent representing interest", refs := [⟨UsLaw.Cfr.T31.«s352.7», "d", some 3⟩], quote := "was reportable as income for" },
-        { kind := .duty, who := "paying agent", what := "report interest income of $10 or more", amt := ">= $10", refs := [⟨UsLaw.Cfr.T26.«s1.6049-4», "", none⟩], quote := "a paying agent was required to" },
-        { kind := .permission, who := "paying agent", what := "report separately per exchange or aggregate annually", amt := ">= $10", quote := "A separate report was permitted" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s352.7», "h", some 16⟩, rules := [{ kind := .effect, who := "exchange rules", what := "apply to exchanges without tax deferral", refs := [⟨UsLaw.Cfr.T31.«s352.7», "a", some 0⟩, ⟨UsLaw.Cfr.T31.«s352.7», "b", some 1⟩, ⟨UsLaw.Cfr.T31.«s352.7», "c", some 2⟩, ⟨UsLaw.Cfr.T31.«s352.7», "d", some 3⟩, ⟨UsLaw.Cfr.T31.«s352.7», "e", some 6⟩, ⟨UsLaw.Cfr.T31.«s352.7», "f", some 11⟩], quote := "also applied to exchanges by" },
-        { kind := .duty, who := "Series HH bonds", what := "show 0 in tax-deferral legend", cond := ["issued in non-tax-deferred exchange"], quote := "were required to show a “0”" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s352_8 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s352.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s352.8», "a", some 0⟩, rules := [{ kind := .permission, who := "owner", what := "reinvest proceeds of matured Series H HH bonds", when := "prior to August 31, 2004", quote := "were permitted to be reinvested" },
-        { kind := .prohibition, who := "owner", what := "continue tax deferral on matured Series H proceeds", quote := "was not permitted to be continued" },
-        { kind := .duty, who := "owner", what := "report legend amount for year of final maturity", quote := "must be reported for Federal" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s352.8», "b", some 1⟩, rules := [{ kind := .effect, who := "reinvestment transaction", what := "subject to exchange rules; bonds identical to non-tax-deferred", refs := [⟨UsLaw.Cfr.T31.«s352.7», "", none⟩], quote := "were subject to the rules governing" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s352_9 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s352.9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s352.9», "", none⟩, rules := [{ kind := .duty, who := "authorized issuing agents", what := "deliver Series HH bonds by mail", scope := "United States, territories, possessions, Puerto Rico", quote := "delivered Series HH bonds by mail" },
-        { kind := .prohibition, who := "authorized issuing agents", what := "deliver bonds by mail outside authorized areas", quote := "No mail deliveries elsewhere were made." },
-        { kind := .duty, who := "authorized issuing agents", what := "deliver foreign-resident citizen bonds only to US address", scope := "United States", quote := "delivered only to such address" }] }],
-    worded := [none] }
-
-noncomputable def c_s353_0 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s353.0»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s353.0», "a", some 0⟩, rules := [{ kind := .effect, who := "regulations in part 353", what := "govern definitive Series EE and HH savings bonds", when := "issued January 1, 1980 or later", quote := "The regulations in this part" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.0», "b", some 1⟩, rules := [{ kind := .effect, who := "regulations in part 315", what := "govern all other definitive savings bonds and notes", quote := "The regulations in 31 CFR" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.0», "c", some 2⟩, rules := [{ kind := .effect, who := "regulations in part 363", what := "govern book-entry and converted Series EE savings bonds", quote := "govern Series EE savings bonds" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s353_1 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s353.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s353.1», "a", some 0⟩, rules := [{ kind := .effect, who := "Bureau of Fiscal Service", what := "responsible for administering Savings Bonds Program", quote := "is responsible for administering the" },
-        { kind := .power, who := "Federal Reserve Bank of Minneapolis", what := "process transactions as fiscal agent of United States", quote := "Authority to process transactions has" },
-        { kind := .power, who := "Secretary of Treasury", what := "delegate processing authority to other Federal Reserve Banks", quote := "may be delegated to other" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.1», "b", some 1⟩, rules := [{ kind := .effect, who := "Bureau of Fiscal Service", what := "provides savings bond information online and by mail", refs := [⟨UsLaw.Cfr.T31.«s353.1», "b/1", some 2⟩, ⟨UsLaw.Cfr.T31.«s353.1», "b/2", some 3⟩], quote := "Information about savings bonds and" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.1», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.1», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.1», "c", some 4⟩, rules := [{ kind := .duty, who := "filer", what := "file notices and documents with designated agencies", refs := [⟨UsLaw.Cfr.T31.«s353.1», "a", some 0⟩, ⟨UsLaw.Cfr.T31.«s353.1», "b/1", some 2⟩, ⟨UsLaw.Cfr.T31.«s353.1», "b/2", some 3⟩], quote := "Notices and documents must be" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s353_10 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s353.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s353.10», "", none⟩, rules := [{ kind := .duty, who := "person", what := "compute purchase limit according to § 353.11", refs := [⟨UsLaw.Cfr.T31.«s353.11», "", none⟩, ⟨UsLaw.Cfr.T31.«s353.10», "a", some 0⟩, ⟨UsLaw.Cfr.T31.«s353.10», "b", some 1⟩], quote := "computed according to the provisions of" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.10», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.10», "b", some 1⟩, rules := [] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s353_11 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s353.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s353.11», "a", some 0⟩, rules := [{ kind := .procedure, who := "person", what := "compute individual purchases separately from fiduciary purchases", quote := "computed separately from purchases in a fiduciary" },
-        { kind := .effect, who := "fund or trust", what := "regarded as single entity for purchase computation", quote := "regarded as an entity, regardless of the" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.11», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.11», "b/1", some 2⟩, rules := [{ kind := .effect, who := "person", what := "include bonds registered in person's name alone", quote := "registered in the name of that person" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.11», "b/2", some 3⟩, rules := [{ kind := .effect, who := "person", what := "include bonds registered in estate representative's name", quote := "representative of the estate of that person" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.11», "b/3", some 4⟩, rules := [{ kind := .effect, who := "person", what := "include bonds registered as first-named coowner", quote := "that person as first-named coowner" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.11», "c", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.11», "c/1", some 6⟩, rules := [{ kind := .exemption, who := "person", what := "exclude bonds naming person as beneficiary", quote := "that person is named beneficiary" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.11», "c/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.11», "c/2/i", some 8⟩, rules := [{ kind := .exemption, who := "person", what := "exclude bonds acquired as surviving beneficiary", refs := [⟨UsLaw.Cfr.T31.«s353.70», "", none⟩], quote := "Under § 353.70 as surviving beneficiary" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.11», "c/2/ii", some 9⟩, rules := [{ kind := .exemption, who := "person", what := "exclude bonds acquired as heir or legatee", quote := "heir or a legatee of the deceased" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.11», "c/2/iii", some 10⟩, rules := [{ kind := .exemption, who := "person", what := "exclude bonds acquired upon termination of trust", quote := "termination of a trust or the happening" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.11», "c/3", some 11⟩, rules := [{ kind := .exemption, who := "person", what := "exclude bonds issued in authorized exchange or reinvestment", quote := "authorized exchange or reinvestment" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.11», "c/4", some 12⟩, rules := [{ kind := .exemption, who := "person", what := "exclude bonds purchased and redeemed in same year", quote := "purchased and redeemed within the same calendar" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s353_12 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s353.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s353.12», "", none⟩, rules := [{ kind := .power, who := "Bureau of the Fiscal Service", what := "take action deemed necessary to adjust excess bonds", quote := "reserves the right to take any action" }] }],
-    worded := [none] }
-
-noncomputable def c_s353_13 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s353.13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s353.13», "a", some 0⟩, rules := [{ kind := .definition, who := "plan", what := "contributory plans for exclusive benefit of employees", quote := "contributory plans established by the employer for" },
-        { kind := .duty, who := "plan", what := "afford regular savings through payroll deductions and employer contributions", quote := "afford employees the means of making regular" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.13», "b/1", some 2⟩, rules := [{ kind := .definition, who := "assets", what := "all employee and employer contributions assets and accretions", quote := "all the employees' contributions and assets" },
-        { kind := .effect, who := "plan", what := "right to receive assets does not require in-kind distribution", quote := "not be construed to require the distribution" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.13», "b/2", some 3⟩, rules := [{ kind := .definition, who := "beneficiary", what := "designated person or estate to receive benefits upon death", quote := "designated by the employee in accordance with" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.13», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.13», "c/1", some 5⟩, rules := [{ kind := .duty, who := "plan", what := "credit all assets to individual accounts of participating employees", refs := [⟨UsLaw.Cfr.T31.«s353.13», "c/3", some 7⟩], quote := "credited to the individual accounts of participating" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.13», "c/2", some 6⟩, rules := [{ kind := .duty, who := "plan", what := "purchase bonds only with credited assets in authorized denominations", quote := "only with assets credited to the accounts" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.13», "c/3", some 7⟩, rules := [{ kind := .right, who := "participating employee", what := "receive from trustee all credited assets upon request", refs := [⟨UsLaw.Usc.T26.«s401», "", none⟩], quote := "irrevocable right to request and receive from" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.13», "c/4", some 8⟩, rules := [{ kind := .right, who := "beneficiary", what := "demand and receive all credited assets upon employee death", quote := "absolute and unconditional right to demand and" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.13», "c/5", some 9⟩, rules := [{ kind := .duty, who := "plan trustee", what := "pay or reissue bond to extent of employee share", when := "settlement is made with employee or beneficiary", quote := "bond must be paid or reissued to" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.13», "d", some 10⟩, rules := [{ kind := .procedure, who := "trustee", what := "submit plan, instructions, and trust agreement to Federal Reserve", refs := [⟨UsLaw.Cfr.T31.«s353.13», "d/1", some 11⟩], quote := "submit to the designated Federal Reserve Bank" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.13», "d/1", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.13», "e", some 12⟩, rules := [{ kind := .permission, who := "employer", what := "purchase savings bonds under certain vacation plans", quote := "purchased under certain vacation plans" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s353_15 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s353.15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s353.15», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "transfer savings bonds", exc := ["specifically provided in regulations"], quote := "Savings bonds are not transferable" },
-        { kind := .effect, who := "savings bond", what := "payable only to owners named on bonds", exc := ["specifically provided in regulations"], quote := "payable only to the owners named" }] }],
-    worded := [none] }
-
-noncomputable def c_s353_16 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s353.16»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s353.16», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "hypothecate, pledge, or use savings bond as security", quote := "may not be hypothecated, pledged, or" }] }],
-    worded := [none] }
-
-noncomputable def c_s353_2 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s353.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s353.2», "a", some 0⟩, rules := [{ kind := .definition, who := "Bond, or Series EE or HH savings bond", what := "definitive United States Savings Bond Series EE or HH", quote := "Bond, or Series EE or" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.2», "b", some 1⟩, rules := [{ kind := .definition, who := "Book-entry bond", what := "savings bond maintained by Treasury as computer record", quote := "Book-entry bond means a savings" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.2», "c", some 2⟩, rules := [{ kind := .definition, who := "Converted bond", what := "definitive bond surrendered and converted to book-entry bond", quote := "Converted bond means a savings" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.2», "d", some 3⟩, rules := [{ kind := .definition, who := "Incompetent", what := "individual incapable of handling business affairs due to disability", quote := "Incompetent means an individual who" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.2», "e", some 4⟩, rules := [{ kind := .definition, who := "Inscription", what := "information printed on face of bond", quote := "Inscription means the information that" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.2», "f", some 5⟩, rules := [{ kind := .definition, who := "Issuing agent", what := "organization qualified under Circular 4-67 to issue bonds", quote := "Issuing agent means an organization" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.2», "g", some 6⟩, rules := [{ kind := .definition, who := "Paying agent", what := "financial institution qualified under Circular 750 to make payment", quote := "Paying agent means a financial" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.2», "h", some 7⟩, rules := [{ kind := .definition, who := "Payment", what := "redemption unless otherwise indicated", quote := "Payment means redemption, unless otherwise" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.2», "i", some 8⟩, rules := [{ kind := .definition, who := "Person", what := "any legal entity including individuals, corporations, or fiduciaries", quote := "Person means any legal entity" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.2», "j", some 9⟩, rules := [{ kind := .definition, who := "Personal trust estates", what := "trust estates established by natural persons for beneficiaries", quote := "Personal trust estates means trust" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.2», "k", some 10⟩, rules := [{ kind := .definition, who := "Registration", what := "maintenance of names and taxpayer identification numbers on records", quote := "Registration means that the names" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.2», "l", some 11⟩, rules := [{ kind := .definition, who := "Reissue", what := "cancellation, retirement, and reissue of new or book-entry bond", refs := [⟨UsLaw.Cfr.T31.«s353.48», "", none⟩], quote := "Reissue means the cancellation and" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.2», "m", some 12⟩, rules := [{ kind := .definition, who := "Representative of the estate of a minor, incompetent, aged person, absentee, et al.", what := "court-appointed or qualified person authorized to act for individual", quote := "Representative of the estate of" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.2», "n", some 13⟩, rules := [{ kind := .definition, who := "Substitute bond", what := "bond issued under relief claim or application", quote := "Substitute bond means a bond" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.2», "o", some 14⟩, rules := [{ kind := .definition, who := "Surrender", what := "actual receipt of bond with payment or reissue request", quote := "Surrender means the actual receipt" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.2», "p", some 15⟩, rules := [{ kind := .definition, who := "Taxpayer identifying number", what := "social security account number or employer identification number", quote := "Taxpayer identifying number means a" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.2», "q", some 16⟩, rules := [{ kind := .definition, who := "Voluntary guardian", what := "individual recognized as authorized to act for an incompetent", refs := [⟨UsLaw.Cfr.T31.«s353.64», "", none⟩], quote := "Voluntary guardian means an individual" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.2», "r", some 17⟩, rules := [{ kind := .definition, who := "Voluntary representative", what := "person qualified to request payment or distribution of bonds", refs := [⟨UsLaw.Cfr.T31.«s353.71», "", none⟩], quote := "Voluntary representative means the person" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s353_20 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s353.20»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s353.20», "a", some 0⟩, rules := [{ kind := .duty, who := "Department of the Treasury", what := "refuse recognition of judicial determinations of inter vivos transfer", quote := "will not recognize a judicial determination" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.20», "b", some 1⟩, rules := [{ kind := .duty, who := "Department of the Treasury", what := "recognize claims established by specifically listed valid judicial proceedings", refs := [⟨UsLaw.Cfr.T31.«s353.23», "", none⟩], quote := "will recognize a claim against an owner" },
-        { kind := .duty, who := "Department of the Treasury", what := "refuse recognition of escheat proceedings", quote := "Escheat proceedings will not be recognized" },
-        { kind := .power, who := "Department of the Treasury", what := "require evidence establishing validity of judicial proceedings", quote := "Treasury may require any other evidence to" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.20», "c", some 2⟩, rules := [{ kind := .duty, who := "Department of the Treasury and agencies", what := "refuse adverse claim notice or protection for non-possessing litigant", quote := "will not accept a notice of an" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s353_21 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s353.21»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s353.21», "a", some 0⟩, rules := [{ kind := .duty, who := "Department of the Treasury", what := "pay savings bond to purchaser or officer under levy", exc := ["IRS levy", "coowner interest not established"], quote := "will pay (but not reissue)" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.21», "b", some 1⟩, rules := [{ kind := .duty, who := "Department of the Treasury", what := "pay savings bond at current redemption value", refs := [⟨UsLaw.Cfr.T31.«s353.21», "a", some 0⟩], quote := "will pay, at current redemption value" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s353_22 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s353.22»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s353.22», "a", some 0⟩, rules := [{ kind := .duty, who := "Department of the Treasury", what := "recognize divorce decree ratifying settlement or settling bond", refs := [⟨UsLaw.Cfr.T31.«s353.23», "", none⟩], quote := "will recognize a divorce decree that" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.22», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "applicant", what := "submit request, court order, or property settlement agreement", refs := [⟨UsLaw.Cfr.T31.«s353.23», "", none⟩], quote := "must be submitted either" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.22», "b", some 2⟩, rules := [{ kind := .duty, who := "Department of the Treasury", what := "pay or reissue bond per gift causa mortis", quote := "will be paid or reissued at" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.22», "c", some 3⟩, rules := [{ kind := .effect, who := "rights of parties", what := "governed by regulations current at entry of final order", quote := "rights of the parties will be" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s353_23 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s353.23»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s353.23», "a", some 0⟩, rules := [{ kind := .procedure, who := "applicant", what := "submit certified copies and court clerk certification", quote := "certified copies of the final judgment" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.23», "b", some 1⟩, rules := [{ kind := .procedure, who := "trustee in bankruptcy or receiver", what := "submit certified evidence of appointment and qualification", quote := "must be supported by appropriate evidence" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.23», "c", some 2⟩, rules := [{ kind := .procedure, who := "receiver in equity or court officer", what := "submit certified copy of order authorizing presentation", quote := "must be supported by a copy" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s353_24 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s353.24»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s353.24», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.24», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Contact point", what := "individual designated to receive referrals from Bureau", refs := [⟨UsLaw.Cfr.T31.«s353.24», "ii", some 4⟩], quote := "Contact point means the individual" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.24», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Forfeiting agency", what := "federal law enforcement agency responsible for forfeiture", quote := "Forfeiting agency means the federal" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.24», "a/3", some 3⟩, rules := [{ kind := .definition, who := "Administrative forfeiture", what := "process of property forfeiture by Federal agency", quote := "Administrative forfeiture means the process" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.24», "ii", some 4⟩, rules := [{ kind := .definition, who := "Judicial forfeiture", what := "district court civil or criminal forfeiture proceeding", quote := "Judicial forfeiture means either a civil" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s353_25 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s353.25»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s353.25», "", none⟩, rules := [{ kind := .power, who := "Commissioner of the Fiscal Service", what := "require bond of indemnity before granting relief", quote := "may require a bond of indemnity" }] }],
-    worded := [none] }
-
-noncomputable def c_s353_26 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s353.26»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s353.26», "a", some 0⟩, rules := [{ kind := .procedure, who := "claimant", what := "execute and submit relief application with serial numbers", cond := ["serial numbers are known"], quote := "claimant should execute an application" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.26», "b", some 1⟩, rules := [{ kind := .duty, who := "claimant", what := "provide sufficient information to identify bond serial number", cond := ["bond serial number is not known"], refs := [⟨UsLaw.Cfr.T31.«s353.29», "c", some 2⟩], quote := "claimant must provide sufficient information" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.26», "c", some 2⟩, rules := [{ kind := .procedure, who := "applicant", what := "submit defaced bond and all fragments of mutilated bond", quote := "all available fragments of a mutilated" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.26», "d", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "request payment as authorized under these regulations", quote := "application must be made by the" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.26», "d/1", some 4⟩, rules := [{ kind := .duty, who := "owner and beneficiary", what := "join in relief application if living", cond := ["bond is in beneficiary form"], quote := "both will ordinarily be required" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.26», "d/2", some 5⟩, rules := [{ kind := .duty, who := "both parents", what := "join in relief application for incompetent minor", cond := ["minor lacks competency and understanding"], quote := "both parents will ordinarily be required" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.26», "e", some 6⟩, rules := [{ kind := .duty, who := "Bureau of the Fiscal Service", what := "grant relief by replacement bond or payment", quote := "relief will be granted either by" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s353_27 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s353.27»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s353.27», "", none⟩, rules := [{ kind := .duty, who := "bond purchaser", what := "notify issuing agent promptly about bond non-receipt", quote := "issuing agent must be notified as" }] }],
-    worded := [none] }
-
-noncomputable def c_s353_28 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s353.28»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s353.28», "a", some 0⟩, rules := [{ kind := .duty, who := "bond claimant", what := "promptly notify Bureau of recovered or received bond", when := "before relief is granted", quote := "must be notified promptly" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.28», "b", some 1⟩, rules := [{ kind := .duty, who := "person recovering bond", what := "promptly submit recovered bond to Bureau for cancellation", when := "after relief has been granted", quote := "must be promptly submitted to the" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s353_29 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s353.29»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s353.29», "a", some 0⟩, rules := [{ kind := .duty, who := "Bureau of the Fiscal Service", what := "adjudicate lost, stolen, or destroyed bond claims", quote := "will adjudicate claims for lost" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.29», "b", some 1⟩, rules := [{ kind := .effect, who := "bond redemption", what := "presumed properly paid after 10 years without claim", when := "10 years after recorded redemption", quote := "will be presumed to have been" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.29», "c", some 2⟩, rules := [{ kind := .prohibition, who := "Bureau of the Fiscal Service", what := "entertain claim unless serial number supplied", when := "six years or more after maturity", quote := "No claim filed six years or" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s353_3 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s353.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s353.3», "", none⟩, rules := [{ kind := .permission, who := "bond owners", what := "convert definitive Series EE savings bonds to book-entry", quote := "may be converted to book-entry" }] }],
-    worded := [none] }
-
-noncomputable def c_s353_30 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s353.30»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s353.30», "", none⟩, rules := [{ kind := .effect, who := "Series EE bonds", what := "accrued interest payable only at redemption", quote := "payable only at redemption as part" }] }],
-    worded := [none] }
-
-noncomputable def c_s353_31 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s353.31»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s353.31», "a", some 0⟩, rules := [{ kind := .effect, who := "Series HH bond", what := "interest paid semiannually and ceases at redemption", quote := "Interest on a Series HH bond" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.31», "b", some 1⟩, rules := [{ kind := .duty, who := "Bureau of the Fiscal Service", what := "pay Series HH interest by ACH or check", quote := "Interest on bonds issued on or" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.31», "c", some 2⟩, rules := [{ kind := .procedure, who := "party giving notice", what := "submit interest delivery notice at least one month prior", quote := "must be received by the Bureau" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.31», "d", some 3⟩, rules := [{ kind := .power, who := "Bureau of the Fiscal Service", what := "physically reissue Series HH bond regardless of interest dates", quote := "Physical reissue of a Series HH" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.31», "e", some 4⟩, rules := [{ kind := .duty, who := "endorser", what := "endorse interest checks in accordance with 31 CFR 355", quote := "Interest checks must be endorsed in" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.31», "f", some 5⟩, rules := [{ kind := .duty, who := "Bureau of the Fiscal Service", what := "make payments to same deposit account at financial institution", quote := "Payments on all Series HH bonds" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.31», "ii", some 6⟩, rules := [{ kind := .procedure, who := "owner or coowner", what := "notify Bureau if interest check or ACH not received", quote := "Bureau of the Fiscal Service, Parkersburg" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.31», "ii/i", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.31», "ii/ii", some 8⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s353_35 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s353.35»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s353.35», "a", some 0⟩, rules := [{ kind := .duty, who := "Department of the Treasury", what := "pay savings bond to entitled persons", quote := "Payment of a savings bond will" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.35», "b", some 1⟩, rules := [{ kind := .duty, who := "Department of the Treasury", what := "pay Series EE bond at current redemption value", when := "after 6 or 12 months", quote := "will be paid at any time" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s353.35», "c", some 2⟩, rules := [{ kind := .duty, who := "Department of the Treasury", what := "pay Series HH bond after six months", quote := "will be paid at any time" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s353_36 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s353.36»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s353.36», "", none⟩, rules := [{ kind := .duty, who := "Department of the Treasury", what := "pay single ownership bond to owner during lifetime", quote := "will be paid to the owner" }] }],
-    worded := [none] }
-
-noncomputable def c_s353_37 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s353.37»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s353.37», "", none⟩, rules := [{ kind := .duty, who := "Department of the Treasury", what := "pay coownership bond to either coowner upon surrender", refs := [⟨UsLaw.Cfr.T31.«s353.43», "", none⟩], quote := "will be paid to either coowner" }] }],
-    worded := [none] }
-
-noncomputable def c_s353_38 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s353.38»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s353.38», "", none⟩, rules := [{ kind := .duty, who := "Department of the Treasury", what := "pay beneficiary bond to registered owner during lifetime", refs := [⟨UsLaw.Cfr.T31.«s353.43», "", none⟩], quote := "will be paid to the registered" }] }],
-    worded := [none] }
-
-noncomputable def all : List Coverage := [c_s347_14, c_s347_15, c_s347_16, c_s347_2, c_s347_3, c_s347_30, c_s347_31, c_s347_32, c_s347_33, c_s347_34, c_s347_35, c_s347_36, c_s347_37, c_s347_40, c_s347_41, c_s347_42, c_s348_0, c_s348_1, c_s348_2, c_s348_3, c_s351_0, c_s351_1, c_s351_10, c_s351_11, c_s351_12, c_s351_13, c_s351_14, c_s351_15, c_s351_16, c_s351_19, c_s351_2, c_s351_20, c_s351_21, c_s351_22, c_s351_23, c_s351_24, c_s351_25, c_s351_26, c_s351_27, c_s351_28, c_s351_29, c_s351_3, c_s351_30, c_s351_31, c_s351_32, c_s351_33, c_s351_34, c_s351_35, c_s351_4, c_s351_40, c_s351_41, c_s351_42, c_s351_43, c_s351_46, c_s351_47, c_s351_48, c_s351_49, c_s351_5, c_s351_50, c_s351_51, c_s351_6, c_s351_60, c_s351_61, c_s351_62, c_s351_63, c_s351_64, c_s351_65, c_s351_68, c_s351_69, c_s351_7, c_s351_70, c_s351_71, c_s351_8, c_s351_81, c_s351_82, c_s351_84, c_s351_85, c_s351_86, c_s351_87, c_s351_9, c_s352_0, c_s352_1, c_s352_10, c_s352_11, c_s352_12, c_s352_13, c_s352_14, c_s352_2, c_s352_3, c_s352_4, c_s352_5, c_s352_7, c_s352_8, c_s352_9, c_s353_0, c_s353_1, c_s353_10, c_s353_11, c_s353_12, c_s353_13, c_s353_15, c_s353_16, c_s353_2, c_s353_20, c_s353_21, c_s353_22, c_s353_23, c_s353_24, c_s353_25, c_s353_26, c_s353_27, c_s353_28, c_s353_29, c_s353_3, c_s353_30, c_s353_31, c_s353_35, c_s353_36, c_s353_37, c_s353_38]
+noncomputable def all : List Coverage := [c_s344_6, c_s344_7, c_s344_8, c_s344_9, c_s346_0, c_s346_1, c_s346_10, c_s346_11, c_s346_12, c_s346_13, c_s346_14, c_s346_15, c_s346_2, c_s346_3, c_s346_4, c_s346_5, c_s346_6, c_s346_7, c_s346_8, c_s346_9, c_s347_0, c_s347_1, c_s347_10, c_s347_11, c_s347_12, c_s347_13, c_s347_14, c_s347_15, c_s347_16, c_s347_2, c_s347_3, c_s347_30, c_s347_31, c_s347_32, c_s347_33, c_s347_34, c_s347_35, c_s347_36, c_s347_37, c_s347_40, c_s347_41, c_s347_42, c_s348_0, c_s348_1, c_s348_2, c_s348_3, c_s35_1, c_s35_10, c_s35_11, c_s35_12, c_s35_2, c_s35_20, c_s35_21, c_s35_22, c_s35_23, c_s35_24, c_s35_25, c_s35_26, c_s35_27, c_s35_28, c_s35_29, c_s35_3, c_s35_4, c_s35_5, c_s35_6, c_s35_7, c_s35_8, c_s35_9, c_s351_0, c_s351_1, c_s351_10, c_s351_11, c_s351_12, c_s351_13, c_s351_14, c_s351_15, c_s351_16, c_s351_19, c_s351_2, c_s351_20, c_s351_21, c_s351_22, c_s351_23, c_s351_24, c_s351_25, c_s351_26, c_s351_27, c_s351_28, c_s351_29, c_s351_3, c_s351_30, c_s351_31, c_s351_32, c_s351_33, c_s351_34, c_s351_35, c_s351_4, c_s351_40, c_s351_41, c_s351_42, c_s351_43, c_s351_46, c_s351_47, c_s351_48, c_s351_49, c_s351_5, c_s351_50, c_s351_51, c_s351_6, c_s351_60, c_s351_61, c_s351_62, c_s351_63, c_s351_64, c_s351_65, c_s351_68, c_s351_69, c_s351_7, c_s351_70, c_s351_71]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s347_14, c_s347_15, c_s347_16, c_s347_2, c_s347_3, c_s347_30, c_s347_31, c_s347_32, c_s347_33, c_s347_34, c_s347_35, c_s347_36, c_s347_37, c_s347_40, c_s347_41, c_s347_42, c_s348_0, c_s348_1, c_s348_2, c_s348_3, c_s351_0, c_s351_1, c_s351_10, c_s351_11, c_s351_12, c_s351_13, c_s351_14, c_s351_15, c_s351_16, c_s351_19, c_s351_2, c_s351_20, c_s351_21, c_s351_22, c_s351_23, c_s351_24, c_s351_25, c_s351_26, c_s351_27, c_s351_28, c_s351_29, c_s351_3, c_s351_30, c_s351_31, c_s351_32, c_s351_33, c_s351_34, c_s351_35, c_s351_4, c_s351_40, c_s351_41, c_s351_42, c_s351_43, c_s351_46, c_s351_47, c_s351_48, c_s351_49, c_s351_5, c_s351_50, c_s351_51, c_s351_6, c_s351_60, c_s351_61, c_s351_62, c_s351_63, c_s351_64, c_s351_65, c_s351_68, c_s351_69, c_s351_7, c_s351_70, c_s351_71, c_s351_8, c_s351_81, c_s351_82, c_s351_84, c_s351_85, c_s351_86, c_s351_87, c_s351_9, c_s352_0, c_s352_1, c_s352_10, c_s352_11, c_s352_12, c_s352_13, c_s352_14, c_s352_2, c_s352_3, c_s352_4, c_s352_5, c_s352_7, c_s352_8, c_s352_9, c_s353_0, c_s353_1, c_s353_10, c_s353_11, c_s353_12, c_s353_13, c_s353_15, c_s353_16, c_s353_2, c_s353_20].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s353_21, c_s353_22, c_s353_23, c_s353_24, c_s353_25, c_s353_26, c_s353_27, c_s353_28, c_s353_29, c_s353_3, c_s353_30, c_s353_31, c_s353_35, c_s353_36, c_s353_37, c_s353_38].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s344_6, c_s344_7, c_s344_8, c_s344_9, c_s346_0, c_s346_1, c_s346_10, c_s346_11, c_s346_12, c_s346_13, c_s346_14, c_s346_15, c_s346_2, c_s346_3, c_s346_4, c_s346_5, c_s346_6, c_s346_7, c_s346_8, c_s346_9, c_s347_0, c_s347_1, c_s347_10, c_s347_11, c_s347_12, c_s347_13, c_s347_14, c_s347_15, c_s347_16, c_s347_2, c_s347_3, c_s347_30, c_s347_31, c_s347_32, c_s347_33, c_s347_34, c_s347_35, c_s347_36, c_s347_37, c_s347_40, c_s347_41, c_s347_42, c_s348_0, c_s348_1, c_s348_2, c_s348_3, c_s35_1, c_s35_10, c_s35_11, c_s35_12, c_s35_2, c_s35_20, c_s35_21, c_s35_22, c_s35_23, c_s35_24, c_s35_25, c_s35_26, c_s35_27, c_s35_28, c_s35_29, c_s35_3].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s35_4, c_s35_5, c_s35_6, c_s35_7, c_s35_8, c_s35_9, c_s351_0, c_s351_1, c_s351_10, c_s351_11, c_s351_12, c_s351_13, c_s351_14, c_s351_15, c_s351_16, c_s351_19, c_s351_2, c_s351_20, c_s351_21, c_s351_22, c_s351_23, c_s351_24, c_s351_25, c_s351_26, c_s351_27, c_s351_28, c_s351_29, c_s351_3, c_s351_30, c_s351_31, c_s351_32, c_s351_33, c_s351_34, c_s351_35, c_s351_4, c_s351_40, c_s351_41, c_s351_42, c_s351_43, c_s351_46, c_s351_47, c_s351_48, c_s351_49, c_s351_5, c_s351_50, c_s351_51, c_s351_6, c_s351_60, c_s351_61, c_s351_62, c_s351_63, c_s351_64, c_s351_65, c_s351_68, c_s351_69, c_s351_7, c_s351_70, c_s351_71].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T31.N33

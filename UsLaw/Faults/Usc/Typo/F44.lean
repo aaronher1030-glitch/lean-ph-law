@@ -1,6 +1,6 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Usc.T42.S24
-import UsLaw.Usc.T42.S25
+import UsLaw.Usc.T42.S5
+import UsLaw.Usc.T42.S6
 import UsLaw.Usc.T42.S7
 import UsLaw.Usc.T42.S8
 

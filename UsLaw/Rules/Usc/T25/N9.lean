@@ -1,556 +1,20 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Cfr.T25.S5
+import UsLaw.Cfr.T25.S3
+import UsLaw.Cfr.T25.S4
 import UsLaw.Cfr.T25.S6
-import UsLaw.Cfr.T25.S7
-import UsLaw.Usc.T18.S0
-import UsLaw.Usc.T20.S2
-import UsLaw.Usc.T25.S0
+import UsLaw.Usc.T25.S4
+import UsLaw.Usc.T25.S5
+import UsLaw.Usc.T25.S6
 import UsLaw.Usc.T25.S7
-import UsLaw.Usc.T28.S2
+import UsLaw.Usc.T25.S8
 import UsLaw.Usc.T31.S0
 import UsLaw.Usc.T40.S0
 import UsLaw.Usc.T41.S0
 import UsLaw.Usc.T44.S0
-import UsLaw.Usc.T5.S0
+import UsLaw.Usc.T5.S1
 
 namespace UsLaw.Rules.Usc.T25.N9
 open UsLaw
-
-noncomputable def c_s5309 : Coverage :=
-  { sec := UsLaw.Usc.T25.«s5309»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T25.«s5309», "", none⟩, rules := [{ kind := .power, who := "appropriate Secretary", what := "determine use of excess construction funds after consultation with tribes", when := "actual costs are less than estimated", quote := "use of the resulting excess funds" }] }],
-    worded := [none] }
-
-noncomputable def c_s5310 : Coverage :=
-  { sec := UsLaw.Usc.T25.«s5310»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T25.«s5310», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5310», "1", some 0⟩, rules := [{ kind := .permission, who := "Indian tribe, tribal organization, or consortium", what := "invest advance payments in US obligations, guaranteed securities, or mutual funds", when := "on and after December 8, 2004", quote := "invested by the Indian tribe, tribal" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5310», "2", some 1⟩, rules := [{ kind := .permission, who := "Indian tribe, tribal organization, or consortium", what := "deposit advance payments into federally insured or fully collateralized accounts", when := "on and after December 8, 2004", quote := "deposited only into accounts that are" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s5321 : Coverage :=
-  { sec := UsLaw.Usc.T25.«s5321»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T25.«s5321», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5321», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "enter into self-determination contract upon request of tribe by tribal resolution", refs := [⟨UsLaw.Usc.T25.«s5321», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T25.«s5321», "a/1/B", some 3⟩, ⟨UsLaw.Usc.T25.«s5321», "a/1/C", some 4⟩, ⟨UsLaw.Usc.T25.«s5321», "a/1/D", some 5⟩, ⟨UsLaw.Usc.T25.«s5321», "a/1/E", some 6⟩], quote := "is directed, upon the request of" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5321», "a/1/A", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5321», "a/1/B", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5321», "a/1/C", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5321», "a/1/D", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5321», "a/1/E", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5321», "a/2", some 7⟩, rules := [{ kind := .duty, who := "Secretary", what := "approve proposal and award contract within 90 days unless declining", exc := ["finding clearly demonstrates statutory declination criteria"], refs := [⟨UsLaw.Usc.T25.«s5321», "a/1", some 1⟩, ⟨UsLaw.Usc.T25.«s5321», "a/2/A", some 8⟩, ⟨UsLaw.Usc.T25.«s5321», "a/2/B", some 9⟩, ⟨UsLaw.Usc.T25.«s5321», "a/2/C", some 10⟩, ⟨UsLaw.Usc.T25.«s5321», "a/2/D", some 11⟩, ⟨UsLaw.Usc.T25.«s5321», "a/2/E", some 12⟩, ⟨UsLaw.Usc.T25.«s5321», "a/4", some 14⟩], quote := "within ninety days after receipt of" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5321», "a/2/A", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5321», "a/2/B", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5321», "a/2/C", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5321», "a/2/D", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5321», "a/2/E", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5321», "a/3", some 13⟩, rules := [{ kind := .permission, who := "tribal organization", what := "consolidate two or more mature self-determination contracts into single contract", quote := "those contracts may be consolidated into" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5321», "a/4", some 14⟩, rules := [{ kind := .duty, who := "Secretary", what := "approve severable portion of proposal not supporting declination finding", refs := [⟨UsLaw.Usc.T25.«s5321», "a/1", some 1⟩, ⟨UsLaw.Usc.T25.«s5321», "a/2", some 7⟩, ⟨UsLaw.Usc.T25.«s5321», "a/4/A", some 15⟩, ⟨UsLaw.Usc.T25.«s5321», "a/4/B", some 16⟩, ⟨UsLaw.Usc.T25.«s5321», "b", some 17⟩], quote := "The Secretary shall approve any severable" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5321», "a/4/A", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5321», "a/4/B", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5321», "b", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5321», "b/1", some 18⟩, rules := [{ kind := .duty, who := "Secretary", what := "state objections in writing to tribal organization", when := "declining to enter into self-determination contract", refs := [⟨UsLaw.Usc.T25.«s5321», "a", some 0⟩], quote := "state any objections in writing to" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5321», "b/2", some 19⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide assistance to tribal organization to overcome stated objections", when := "declining to enter into self-determination contract", refs := [⟨UsLaw.Usc.T25.«s5321», "a", some 0⟩], quote := "provide assistance to the tribal organization" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5321», "b/3", some 20⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide hearing on record with full discovery and appeal opportunity", when := "declining to enter into self-determination contract", refs := [⟨UsLaw.Usc.T25.«s5321», "a", some 0⟩], quote := "provide the tribal organization with a" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5321», "c", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5321», "c/1", some 22⟩, rules := [{ kind := .duty, who := "Secretary", what := "obtain or provide liability insurance or equivalent coverage cost-effectively", quote := "responsible for obtaining or providing liability" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5321», "c/2", some 23⟩, rules := [{ kind := .duty, who := "Secretary", what := "give preference to coverage underwritten by Indian-owned economic enterprises", quote := "give a preference to coverage underwritten" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5321», "c/3/A", some 25⟩, rules := [{ kind := .duty, who := "insurance policy", what := "contain provision waiving carrier's right to raise tribal sovereign immunity", quote := "Any policy of insurance obtained or" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5321», "c/3/B", some 26⟩, rules := [{ kind := .prohibition, who := "insurance waiver", what := "waive tribal sovereign immunity regarding prejudgment interest or punitive damages", refs := [⟨UsLaw.Usc.T25.«s5321», "c/3/A", some 25⟩], quote := "No waiver of the sovereign immunity" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5321», "d", some 27⟩, rules := [{ kind := .effect, who := "tribe, tribal organization, or Indian contractor", what := "deemed part of Public Health Service and employees deemed Service employees", refs := [⟨UsLaw.Usc.T28.«s2679», "", none⟩], quote := "is deemed to be part of" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5321», "e", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5321», "e/1", some 29⟩, rules := [{ kind := .duty, who := "Secretary", what := "bear burden of proof clearly demonstrating validity of declination grounds", refs := [⟨UsLaw.Usc.T25.«s5321», "b/3", some 20⟩], quote := "Secretary shall have the burden of" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5321», "e/2", some 30⟩, rules := [{ kind := .duty, who := "Department official", what := "make final agency appeal decision at higher level or through administrative judge", refs := [⟨UsLaw.Usc.T25.«s5321», "b/3", some 20⟩, ⟨UsLaw.Usc.T25.«s5321», "e/2/A", some 31⟩, ⟨UsLaw.Usc.T25.«s5321», "e/2/B", some 32⟩], quote := "shall be made either—" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5321», "e/2/A", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5321», "e/2/B", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5321», "f", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5321», "f/1", some 34⟩, rules := [{ kind := .duty, who := "Secretary", what := "negotiate in good faith to maximize implementation of self-determination policy", quote := "negotiate in good faith to maximize" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5321», "f/2", some 35⟩, rules := [{ kind := .duty, who := "Secretary", what := "carry out chapter maximizing Tribal self-determination consistent with specified purposes", refs := [⟨UsLaw.Usc.T25.«s5321», "f/2/A", some 36⟩, ⟨UsLaw.Usc.T25.«s5321», "f/2/B", some 37⟩], quote := "carry out this chapter in a" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5321», "f/2/A", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5321», "f/2/B", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5321», "g", some 38⟩, rules := [{ kind := .effect, who := "chapter provisions and agreements", what := "liberally construed for Indian Tribe and ambiguities resolved in Tribe's favor", quote := "liberally construed for the benefit of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38] }
-
-noncomputable def c_s5322 : Coverage :=
-  { sec := UsLaw.Usc.T25.«s5322»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T25.«s5322», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5322», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary of the Interior", what := "contract or make grants to improve tribal government", quote := "contract with or make a grant" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5322», "a/2", some 2⟩, rules := [{ kind := .power, who := "Secretary of the Interior", what := "contract or grant to improve capacity to contract", quote := "contract with or make a grant" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5322», "a/3", some 3⟩, rules := [{ kind := .power, who := "Secretary of the Interior", what := "contract or grant for land acquisition, acquire trust land", quote := "acquisition of land in connection with" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5322», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5322», "b/1", some 5⟩, rules := [{ kind := .power, who := "Secretary of Health and Human Services", what := "make grants for health facilities, services, or training", refs := [⟨UsLaw.Usc.T25.«s5322», "b", some 4⟩], quote := "make grants to any Indian tribe" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5322», "b/2", some 6⟩, rules := [{ kind := .power, who := "Secretary of Health and Human Services", what := "make grants to improve capacity to contract", refs := [⟨UsLaw.Usc.T25.«s5322», "b", some 4⟩], quote := "make grants to any Indian tribe" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5322», "c", some 7⟩, rules := [{ kind := .permission, who := "tribal organization", what := "use grant funds as matching shares for Federal programs", quote := "may be used as matching shares" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5322», "d", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5322», "d/1", some 9⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide technical assistance to develop new contract", quote := "provide technical assistance on a nonreimbursable" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5322», "d/2", some 10⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide technical assistance for program assumption", quote := "provide technical assistance on a nonreimbursable" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5322», "d/3", some 11⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide technical assistance to modify declined proposals", quote := "provide technical assistance on a nonreimbursable" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5322», "e", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5322», "e/1", some 13⟩, rules := [{ kind := .power, who := "Secretary", what := "grant funds to obtain designated technical assistance", quote := "make a grant to any tribal" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5322», "e/2", some 14⟩, rules := [{ kind := .power, who := "Secretary", what := "grant funds for planning and evaluating Federal programs", quote := "make a grant to any tribal" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s5323 : Coverage :=
-  { sec := UsLaw.Usc.T25.«s5323»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T25.«s5323», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5323», "e", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5323», "e/1", some 2⟩, rules := [{ kind := .right, who := "qualifying employee", what := "retain workers compensation coverage and benefits", refs := [⟨UsLaw.Usc.T25.«s5323», "e", some 1⟩], quote := "retain coverage, rights, and benefits under" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5323», "e/1/A", some 3⟩, rules := [{ kind := .effect, who := "injured employee", what := "credit injury payment against disability compensation", quote := "credited against disability compensation payable" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5323», "e/1/B", some 4⟩, rules := [{ kind := .effect, who := "dependent of deceased employee", what := "credit death payment against death compensation", quote := "credited against death compensation payable" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5323», "e/2", some 5⟩, rules := [{ kind := .right, who := "qualifying employee", what := "retain retirement coverage and benefits and credit sick leave", cond := ["deductions and contributions are currently deposited"], refs := [⟨UsLaw.Usc.T25.«s5323», "e", some 1⟩], quote := "retain coverage, rights, and benefits under" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5323», "e/3", some 6⟩, rules := [{ kind := .right, who := "qualifying employee", what := "retain health insurance coverage and benefits", cond := ["deductions and contributions are currently deposited"], refs := [⟨UsLaw.Usc.T25.«s5323», "e", some 1⟩], quote := "retain coverage, rights, and benefits under" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5323», "e/4", some 7⟩, rules := [{ kind := .right, who := "qualifying employee", what := "retain life insurance coverage and benefits", cond := ["deductions and contributions are currently deposited"], refs := [⟨UsLaw.Usc.T25.«s5323», "e", some 1⟩], quote := "retain coverage, rights, and benefits under" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5323», "f", some 8⟩, rules := [{ kind := .duty, who := "tribal organization", what := "deposit currently employee deductions and agency contributions", refs := [⟨UsLaw.Usc.T25.«s5323», "e/2", some 5⟩, ⟨UsLaw.Usc.T25.«s5323», "e/3", some 6⟩, ⟨UsLaw.Usc.T25.«s5323», "e/4", some 7⟩], quote := "shall deposit currently in the appropriate" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5323», "g", some 9⟩, rules := [{ kind := .duty, who := "employee and tribal organization", what := "elect retention of benefits before employment date", refs := [⟨UsLaw.Usc.T25.«s5323», "e", some 1⟩], quote := "shall make the election to retain" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5323», "h", some 10⟩, rules := [{ kind := .definition, who := "employee", what := "employee as defined in referenced section", refs := [⟨UsLaw.Usc.T25.«s5323», "e", some 1⟩, ⟨UsLaw.Usc.T25.«s5323», "f", some 8⟩, ⟨UsLaw.Usc.T25.«s5323», "g", some 9⟩], quote := "term “employee” means an employee" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5323», "i", some 11⟩, rules := [{ kind := .power, who := "President", what := "prescribe regulations to carry out specified subsections", refs := [⟨UsLaw.Usc.T25.«s5323», "e", some 1⟩, ⟨UsLaw.Usc.T25.«s5323», "f", some 8⟩, ⟨UsLaw.Usc.T25.«s5323», "g", some 9⟩, ⟨UsLaw.Usc.T25.«s5323», "h", some 10⟩], quote := "may prescribe regulations necessary to carry" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5323», "j", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5323», "j/1", some 13⟩, rules := [{ kind := .permission, who := "federal officer or employee", what := "act as agent or attorney for tribal organization", cond := ["officer or employee advises head in writing"], refs := [⟨UsLaw.Usc.T18.«s205», "", none⟩, ⟨UsLaw.Usc.T18.«s207», "", none⟩], quote := "may act as agent or attorney" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5323», "j/2", some 14⟩, rules := [{ kind := .permission, who := "former federal officer or employee", what := "act as agent or attorney for tribal organization", cond := ["former personnel advises head in writing"], refs := [⟨UsLaw.Usc.T18.«s205», "", none⟩, ⟨UsLaw.Usc.T18.«s207», "", none⟩], quote := "may act as agent or attorney" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5323», "k", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5323», "m", some 16⟩, rules := [{ kind := .effect, who := "qualifying Indian employee", what := "status converts to career appointment in competitive service", when := "after three years of continuous service", quote := "shall be converted to a career" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s5324 : Coverage :=
-  { sec := UsLaw.Usc.T25.«s5324»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "tribal organizations", what := "not subject to Federal contracting laws", exc := ["such laws expressly apply to Indian tribes"], refs := [⟨UsLaw.Usc.T25.«s5324», "a/3", some 3⟩], quote := "shall not be subject to Federal" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "a/2", some 2⟩, rules := [{ kind := .duty, who := "tribe or tribal organization", what := "set forth nonconstruction program standards in proposal and contract", quote := "Program standards applicable to a nonconstruction" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "a/3/A", some 4⟩, rules := [{ kind := .effect, who := "subtitle I title 41 division B provisions", what := "apply to construction contracts only under specified conditions", exc := ["sections 1123, 2303, 2304, and 2313"], refs := [⟨UsLaw.Usc.T25.«s5324», "a/3/A/i", some 5⟩, ⟨UsLaw.Usc.T25.«s5324», "a/3/A/ii", some 6⟩, ⟨UsLaw.Usc.T25.«s5324», "a/3/A/iii", some 7⟩], quote := "shall apply only to the extent" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "a/3/A/i", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "a/3/A/ii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "a/3/A/iii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "a/3/B", some 8⟩, rules := [{ kind := .duty, who := "Secretary and tribal organization", what := "include list of meeting requirements in attachment to contract", refs := [⟨UsLaw.Usc.T25.«s5324», "a/3/A/i", some 5⟩, ⟨UsLaw.Usc.T25.«s5324», "a/3/A/ii", some 6⟩, ⟨UsLaw.Usc.T25.«s5324», "a/3/A/iii", some 7⟩], quote := "shall be included in an attachment" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "a/3/C/i", some 10⟩, rules := [{ kind := .exemption, who := "tribe or tribal organization", what := "exempt construction contract from listed acquisition laws", exc := ["provided in subparagraph (B)", "expressly provided in such law"], refs := [⟨UsLaw.Usc.T25.«s5324», "a/3/B", some 8⟩, ⟨UsLaw.Usc.T25.«s5324», "a/3/C/ii", some 11⟩], quote := "no Federal law listed in clause" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "a/3/C/ii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "a/3/C/ii/I", some 12⟩, rules := [{ kind := .definition, who := "laws listed in this paragraph", what := "include title 40 chapters 1-11 and title 41 subtitle I division C", refs := [⟨UsLaw.Usc.T25.«s5324», "a/3/C/ii", some 11⟩], quote := "Chapters 1 to 11 of title" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "a/3/C/ii/II", some 13⟩, rules := [{ kind := .definition, who := "laws listed in this paragraph", what := "include cited provision", refs := [⟨UsLaw.Usc.T25.«s5324», "a/3/C/ii", some 11⟩], quote := "[ref]." }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "a/3/C/ii/III", some 14⟩, rules := [{ kind := .definition, who := "laws listed in this paragraph", what := "include Section 9(c) of Act of Aug. 2, 1946", refs := [⟨UsLaw.Usc.T25.«s5324», "a/3/C/ii", some 11⟩], quote := "Section 9(c) of the Act" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "a/3/C/ii/IV", some 15⟩, rules := [{ kind := .definition, who := "laws listed in this paragraph", what := "include title 41 subtitle I division C with exceptions", refs := [⟨UsLaw.Usc.T25.«s5324», "a/3/C/ii", some 11⟩], quote := "Division C (except sections 3302" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "a/3/C/ii/V", some 16⟩, rules := [{ kind := .definition, who := "laws listed in this paragraph", what := "include cited Act", refs := [⟨UsLaw.Usc.T25.«s5324», "a/3/C/ii", some 11⟩], quote := "[ref] ([ref]; chapter 479)." }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "a/3/C/ii/VI", some 17⟩, rules := [{ kind := .definition, who := "laws listed in this paragraph", what := "include chapters 21, 25, 27, 29, and 31 of title 44", refs := [⟨UsLaw.Usc.T25.«s5324», "a/3/C/ii", some 11⟩], quote := "Chapters 21, 25, 27, 29, and" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "a/3/C/ii/VII", some 18⟩, rules := [{ kind := .definition, who := "laws listed in this paragraph", what := "include cited provision", refs := [⟨UsLaw.Usc.T25.«s5324», "a/3/C/ii", some 11⟩], quote := "[ref]." }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "a/3/C/ii/VIII", some 19⟩, rules := [{ kind := .definition, who := "laws listed in this paragraph", what := "include Chapter 65 of title 41", refs := [⟨UsLaw.Usc.T25.«s5324», "a/3/C/ii", some 11⟩], quote := "Chapter 65 of title 41." }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "a/3/C/ii/IX", some 20⟩, rules := [{ kind := .definition, who := "laws listed in this paragraph", what := "include Chapter 67 of title 41", refs := [⟨UsLaw.Usc.T25.«s5324», "a/3/C/ii", some 11⟩], quote := "Chapter 67 of title 41." }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "a/3/C/ii/X", some 21⟩, rules := [{ kind := .definition, who := "laws listed in this paragraph", what := "include Small Business Act", refs := [⟨UsLaw.Usc.T25.«s5324», "a/3/C/ii", some 11⟩], quote := "The Small Business Act ([ref] et" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "a/3/C/ii/XI", some 22⟩, rules := [{ kind := .definition, who := "laws listed in this paragraph", what := "include Executive Order Nos. 12138, 11246, 11701 and 11758", refs := [⟨UsLaw.Usc.T25.«s5324», "a/3/C/ii", some 11⟩], quote := "Executive Order Nos. 12138, 11246," }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "b", some 23⟩, rules := [{ kind := .permission, who := "appropriate Secretary", what := "make payments in advance or reimbursement in installments", refs := [⟨UsLaw.Usc.T25.«s5321», "", none⟩, ⟨UsLaw.Usc.T25.«s5322», "", none⟩], quote := "Payments of any grants or under" },
-        { kind := .duty, who := "appropriate Secretary", what := "schedule fund transfers to minimize time elapsing before disbursement", quote := "transfer of funds shall be scheduled" },
-        { kind := .exemption, who := "tribal organizations", what := "not held accountable for interest earned pending disbursement", quote := "shall not be held accountable for" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "c", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "c/1", some 25⟩, rules := [{ kind := .effect, who := "self-determination contract", what := "amounts subject to availability of appropriations", quote := "amounts of such contracts shall be" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "c/1/A", some 26⟩, rules := [{ kind := .effect, who := "non-mature self-determination contract", what := "term not to exceed three years", exc := ["Secretary and tribe agree longer advisable"], quote := "term not to exceed three years" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "c/1/B", some 27⟩, rules := [{ kind := .effect, who := "mature contract", what := "term definite or indefinite as requested by tribe", quote := "definite or an indefinite term, as" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "c/2", some 28⟩, rules := [{ kind := .permission, who := "Secretary and tribal organization", what := "renegotiate contract amounts annually to reflect changed circumstances", quote := "amounts of such contracts may be" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "d", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "d/1", some 30⟩, rules := [{ kind := .duty, who := "Secretary", what := "use calendar year as contract basis upon election", cond := ["tribal organization elects"], exc := ["Secretary and tribe agree on different period"], quote := "Secretary shall use the calendar year" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "d/2", some 31⟩, rules := [{ kind := .duty, who := "Secretary", what := "submit annual report to Congress on additional obligation authority", when := "on or before April 1 of each year", quote := "submit a report to the Congress" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "e", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "e/1", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "e/1/A", some 34⟩, rules := [{ kind := .effect, who := "retrocession of contract", what := "effective 1 year after tribe or tribal organization submits request", exc := ["tribe or tribal organization rescinds request"], refs := [⟨UsLaw.Usc.T25.«s5324», "e/1", some 33⟩], quote := "date that is 1 year after" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "e/1/B", some 35⟩, rules := [{ kind := .effect, who := "retrocession of contract", what := "effective date contract expires", exc := ["tribe or tribal organization rescinds request"], refs := [⟨UsLaw.Usc.T25.«s5324», "e/1", some 33⟩], quote := "date on which the contract expires" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "e/2", some 36⟩, rules := [{ kind := .effect, who := "retrocession of contract", what := "effective date mutually agreed by Secretary and tribe", exc := ["tribe or tribal organization rescinds request"], quote := "date as may be mutually agreed" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "f", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "f/1", some 38⟩, rules := [{ kind := .permission, who := "appropriate Secretary", what := "permit tribe to utilize existing school buildings, hospitals, and property", refs := [⟨UsLaw.Usc.T25.«s5321», "", none⟩, ⟨UsLaw.Usc.T25.«s5322», "", none⟩], quote := "permit an Indian tribe or tribal" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "f/2", some 39⟩, rules := [{ kind := .permission, who := "appropriate Secretary", what := "donate excess personal or real property to tribe", refs := [⟨UsLaw.Usc.T25.«s5321», "", none⟩, ⟨UsLaw.Usc.T25.«s5322», "", none⟩], quote := "donate to an Indian tribe or" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "f/2/A", some 40⟩, rules := [{ kind := .effect, who := "title to property and equipment", what := "vest in appropriate tribe or tribal organization", exc := ["otherwise requested by tribe or tribal organization"], refs := [⟨UsLaw.Usc.T25.«s5324», "f/2/B", some 41⟩], quote := "vest in the appropriate tribe or" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "f/2/B", some 41⟩, rules := [{ kind := .power, who := "Secretary", what := "revert title to Department upon retrocession, rescission, or termination", cond := ["property value exceeds $5,000"], amt := "> $5000", refs := [⟨UsLaw.Usc.T25.«s5324», "f/2/A", some 40⟩], quote := "title to such property and equipment" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "f/2/C", some 42⟩, rules := [{ kind := .right, who := "tribe or tribal organization", what := "property remains eligible for replacement as if title in US", refs := [⟨UsLaw.Usc.T25.«s5324», "f/2/A", some 40⟩], quote := "shall remain eligible for replacement on" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "f/3", some 43⟩, rules := [{ kind := .power, who := "appropriate Secretary", what := "acquire excess or surplus Government property for donation to tribe", cond := ["Secretary determines property appropriate for authorized purpose"], quote := "acquire excess or surplus Government personal" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "g", some 44⟩, rules := [{ kind := .permission, who := "appropriate Secretary and tribe", what := "include provisions for performance of personal services in contracts or grants", refs := [⟨UsLaw.Usc.T25.«s5321», "", none⟩, ⟨UsLaw.Usc.T25.«s5322», "", none⟩], quote := "may include provisions for the performance" },
-        { kind := .prohibition, who := "Secretary", what := "make contract impairing ability to discharge trust responsibilities", quote := "Secretary shall not make any contract" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "h", some 45⟩, rules := [{ kind := .duty, who := "Secretary and tribal organization", what := "include provisions assuring fair and uniform provision of services", refs := [⟨UsLaw.Usc.T25.«s5321», "", none⟩, ⟨UsLaw.Usc.T25.«s5322», "", none⟩], quote := "shall include provisions to assure the" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "i", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "i/1", some 47⟩, rules := [{ kind := .duty, who := "Secretary", what := "take action to ensure services provided to non-served tribes", cond := ["self-determination contract requires Secretary divide program administration"], quote := "Secretary shall take such action as" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "i/2", some 48⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "limit or reduce funding for program serving a tribe", quote := "Nothing in this subchapter shall be" },
-        { kind := .right, who := "tribe or tribal organization", what := "apply dispute provisions if contract violates section", quote := "may apply the provisions of [ref]" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "j", some 49⟩, rules := [{ kind := .permission, who := "tribal organization", what := "propose redesign of program, activity, function, or service", quote := "may propose a redesign of a" },
-        { kind := .duty, who := "Secretary", what := "evaluate any proposal to redesign program, activity, function, or service", quote := "Secretary shall evaluate any proposal to" },
-        { kind := .duty, who := "Secretary", what := "apply specified criteria and procedures when declining redesign proposal", quote := "Secretary shall apply the criteria and" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "k", some 50⟩, rules := [{ kind := .effect, who := "tribal organization", what := "deemed executive agency and part of IHS for supply access", quote := "deemed an executive agency and part" },
-        { kind := .right, who := "employees of tribal organization", what := "access Federal sources of supply as executive agency employees", quote := "eligible to have access to such" },
-        { kind := .duty, who := "Secretary", what := "enter into agreement to acquire GSA/agency supplies on tribe's behalf", cond := ["requested by Indian tribe"], quote := "Secretary shall, at the request of" },
-        { kind := .duty, who := "Secretary", what := "undertake supply acquisitions through most efficient and speedy means practicable", quote := "acquisitions shall be undertaken through the" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "l", some 51⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "l/1", some 52⟩, rules := [{ kind := .duty, who := "Secretary", what := "enter into facility lease upon request of tribe or organization", cond := ["tribe holds title, leasehold, or trust interest in facility"], quote := "Secretary shall enter into a lease" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "l/2", some 53⟩, rules := [{ kind := .duty, who := "Secretary", what := "compensate tribe or tribal organization for use of leased facility", refs := [⟨UsLaw.Usc.T25.«s5324», "l/1", some 52⟩], quote := "Secretary shall compensate each Indian tribe" },
-        { kind := .permission, who := "Secretary", what := "include rent, depreciation, expenses, and allowable costs in compensation", quote := "Such compensation may include rent, depreciation" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "m", some 54⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "m/1", some 55⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "m/1/A", some 56⟩, rules := [{ kind := .effect, who := "construction contract", what := "subject to chapter provisions other than sections 5321(a)(2), 5325(l), 5329, 5330", exc := ["otherwise provided in this chapter"], refs := [⟨UsLaw.Usc.T25.«s5321», "a/2", some 7⟩, ⟨UsLaw.Usc.T25.«s5325», "l", some 58⟩, ⟨UsLaw.Usc.T25.«s5329», "", none⟩, ⟨UsLaw.Usc.T25.«s5330», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "m/1/B", some 57⟩, rules := [{ kind := .effect, who := "construction contract", what := "subject to section 314 of 1991 Appropriations Act", quote := "section 314 of the Department" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "m/2", some 58⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide available construction project information within 30 days of request", when := "not later than 30 days after receiving request", quote := "Secretary shall provide, not later than" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "m/3", some 59⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide for precontract negotiation phase upon request of tribe", cond := ["requested by tribe or tribal organization"], quote := "Secretary shall provide for a precontract" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "m/3/A", some 60⟩, rules := [{ kind := .procedure, who := "Secretary and tribe", what := "provide technical assistance during precontract negotiation phase", refs := [⟨UsLaw.Usc.T25.«s5324», "m/2", some 58⟩], quote := "provision of technical assistance pursuant to" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "m/3/B", some 61⟩, rules := [{ kind := .procedure, who := "Secretary and tribe", what := "conduct joint scoping session to review plans and identify agreement", quote := "joint scoping session between the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "m/3/C", some 62⟩, rules := [{ kind := .procedure, who := "Secretary", what := "revise plans, designs, or cost estimates responding to concerns", quote := "opportunity for the Secretary to revise" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "m/3/D", some 63⟩, rules := [{ kind := .procedure, who := "Secretary and tribe", what := "hold negotiation session to develop mutually agreeable contract proposal", quote := "negotiation session during which the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "m/3/E", some 64⟩, rules := [{ kind := .permission, who := "tribe or tribal organization", what := "request alternative dispute resolution under title 5", quote := "use of an alternative dispute resolution" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "m/3/F", some 65⟩, rules := [{ kind := .procedure, who := "tribe or tribal organization", what := "submit final contract proposal to Secretary", quote := "submission to the Secretary by the" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "m/4/A", some 67⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide for reasonable admin costs and profit in fixed-price funding", exc := ["provided in subparagraph (B)"], refs := [⟨UsLaw.Usc.T25.«s5324», "m/4/A/i", some 68⟩, ⟨UsLaw.Usc.T25.«s5324», "m/4/A/ii", some 69⟩, ⟨UsLaw.Usc.T25.«s5324», "m/4/B", some 70⟩], quote := "Secretary shall provide for the following" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "m/4/A/i", some 68⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "m/4/A/ii", some 69⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "m/4/B", some 70⟩, rules := [{ kind := .exemption, who := "Secretary", what := "not required to separately identify general admin costs and profit", refs := [⟨UsLaw.Usc.T25.«s5324», "m/4/A/i", some 68⟩, ⟨UsLaw.Usc.T25.«s5324», "m/4/A/ii", some 69⟩], quote := "not be required to separately identify" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "m/4/C", some 71⟩, rules := [{ kind := .duty, who := "Secretary", what := "award construction contract amount reflecting overall fair and reasonable price", refs := [⟨UsLaw.Usc.T25.«s5324», "m/4/C/i", some 72⟩, ⟨UsLaw.Usc.T25.«s5324», "m/4/C/ii", some 73⟩, ⟨UsLaw.Usc.T25.«s5324», "m/4/C/iii", some 74⟩, ⟨UsLaw.Usc.T25.«s5324», "m/4/C/iv", some 75⟩], quote := "total amount awarded under a construction" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "m/4/C/i", some 72⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "m/4/C/ii", some 73⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "m/4/C/iii", some 74⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "m/4/C/iv", some 75⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "m/4/C/v", some 76⟩, rules := [{ kind := .permission, who := "tribe or tribal organization", what := "submit final contract proposal if unable to agree", quote := "tribe or tribal organization may submit" },
-        { kind := .duty, who := "Secretary", what := "approve proposal and award contract within 30 days unless declined", exc := ["Secretary declines proposal pursuant to law"], when := "not later than 30 days after receiving proposal", quote := "Secretary shall approve the contract proposal" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "n", some 77⟩, rules := [{ kind := .effect, who := "rental rates for housing in Alaska", what := "determined based on reasonable value and circumstances of quarters", refs := [⟨UsLaw.Usc.T25.«s5324», "n/1", some 78⟩, ⟨UsLaw.Usc.T25.«s5324», "n/2", some 79⟩], quote := "rental rates for housing provided to" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "n/1", some 78⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "n/2", some 79⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "o", some 80⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "o/1", some 81⟩, rules := [{ kind := .permission, who := "Indian tribe or tribal organization", what := "elect to deem patient records as Federal records for storage", quote := "patient records may be deemed to" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "o/2", some 82⟩, rules := [{ kind := .exemption, who := "patient records", what := "not considered Federal records for purposes of title 5 chapter 5", refs := [⟨UsLaw.Usc.T25.«s5324», "o/1", some 81⟩], quote := "shall not be considered Federal records" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "p", some 83⟩, rules := [{ kind := .duty, who := "Secretary", what := "interpret Federal laws and orders to facilitate self-determination contracts", exc := ["otherwise provided by law"], refs := [⟨UsLaw.Usc.T25.«s5324», "p/1", some 84⟩, ⟨UsLaw.Usc.T25.«s5324», "p/2", some 87⟩, ⟨UsLaw.Usc.T25.«s5324», "p/3", some 88⟩], quote := "Secretary shall interpret all Federal laws" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "p/1", some 84⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "p/1/A", some 85⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "p/1/B", some 86⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "p/2", some 87⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "p/3", some 88⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "q", some 89⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "q/1", some 90⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide technical assistance to develop adequate internal controls as practicable", cond := ["Secretary determines Indian Tribe lacks adequate internal controls"], quote := "Secretary shall, as soon as practicable" },
-        { kind := .duty, who := "Secretary and Indian Tribe", what := "develop plan for assessing subsequent effectiveness of technical assistance", quote := "Secretary and the Tribe shall develop" },
-        { kind := .prohibition, who := "Secretary", what := "reassume, decline, or reject compact or contract based on inability/lack", quote := "shall not result in the reassumption" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5324», "q/2", some 91⟩, rules := [{ kind := .duty, who := "Secretary", what := "prepare and include internal controls report with required annual reports", refs := [⟨UsLaw.Usc.T25.«s5372», "b/2/A", some 6⟩, ⟨UsLaw.Usc.T25.«s5394», "b/2/A", some 6⟩], quote := "Secretary shall prepare a report to" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82, some 83, some 84, some 85, some 86, some 87, some 88, some 89, some 90, some 91] }
-
-noncomputable def c_s5325 : Coverage :=
-  { sec := UsLaw.Usc.T25.«s5325»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "fund not less than Secretary would have otherwise provided", quote := "shall not be less than" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "add contract support costs for prudent management activities", refs := [⟨UsLaw.Usc.T25.«s5325», "a/1", some 1⟩], quote := "There shall be added to" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "a/2/A", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "a/2/B", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "a/3/A", some 6⟩, rules := [{ kind := .effect, who := "contract support costs", what := "include reimbursing tribal contractor direct and indirect costs", exc := ["duplicate funding under subsection (a)(1)"], refs := [⟨UsLaw.Usc.T25.«s5325», "a/1", some 1⟩, ⟨UsLaw.Usc.T25.«s5325», "a/3/A/i", some 7⟩, ⟨UsLaw.Usc.T25.«s5325», "a/3/A/ii", some 8⟩], quote := "shall include the costs of reimbursing" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "a/3/A/i", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "a/3/A/ii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "a/3/B", some 9⟩, rules := [{ kind := .effect, who := "reimbursement rate", what := "deem at least 50 percent of governing body expenses reasonable", refs := [⟨UsLaw.Usc.T25.«s5325», "a/3/A/ii", some 8⟩], quote := "not less than 50 percent" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "a/3/C", some 10⟩, rules := [{ kind := .right, who := "tribe or tribal organization", what := "negotiate annual contract support funds with Secretary", quote := "shall have the option to negotiate" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "a/4", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "a/4/A", some 12⟩, rules := [{ kind := .duty, who := "tribe or tribal organization", what := "use contract savings for additional services or benefits", quote := "be used to provide additional" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "a/4/B", some 13⟩, rules := [{ kind := .permission, who := "tribe or tribal organization", what := "expend contract savings in succeeding fiscal year", quote := "be expended by the tribe" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "a/5", some 14⟩, rules := [{ kind := .duty, who := "Secretary", what := "include startup costs in contract support payments", cond := ["initial year contract in effect"], exc := ["barred under paragraph (6)"], refs := [⟨UsLaw.Usc.T25.«s5325», "a/2", some 2⟩, ⟨UsLaw.Usc.T25.«s5325», "a/5/A", some 15⟩, ⟨UsLaw.Usc.T25.«s5325», "a/5/B", some 16⟩, ⟨UsLaw.Usc.T25.«s5325», "a/6", some 17⟩], quote := "shall include startup costs consisting of" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "a/5/A", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "a/5/B", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "a/6", some 17⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "include pre-initial-year costs without prior written notification", refs := [⟨UsLaw.Usc.T25.«s5325», "a/2", some 2⟩], quote := "may not be included in" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "b", some 18⟩, rules := [{ kind := .effect, who := "provision of funds", what := "subject to appropriations without duty to reduce other tribe funding", quote := "is subject to the availability" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "b/1", some 19⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "reduce contract funds for contract monitoring or administration", refs := [⟨UsLaw.Usc.T25.«s5325», "a", some 0⟩], quote := "shall not be reduced to make" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "b/2", some 20⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "reduce contract funds in subsequent years", refs := [⟨UsLaw.Usc.T25.«s5325», "a", some 0⟩, ⟨UsLaw.Usc.T25.«s5325», "b/2/A", some 21⟩, ⟨UsLaw.Usc.T25.«s5325», "b/2/B", some 22⟩, ⟨UsLaw.Usc.T25.«s5325», "b/2/C", some 23⟩, ⟨UsLaw.Usc.T25.«s5325», "b/2/D", some 24⟩, ⟨UsLaw.Usc.T25.«s5325», "b/2/E", some 25⟩], quote := "shall not be reduced by the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "b/2/A", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "b/2/B", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "b/2/C", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "b/2/D", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "b/2/E", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "b/3", some 26⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "reduce contract funds to pay for Federal functions", refs := [⟨UsLaw.Usc.T25.«s5325», "a", some 0⟩], quote := "shall not be reduced by the Secretary to pay" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "b/4", some 27⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "reduce contract funds for displaced Federal personnel costs", refs := [⟨UsLaw.Usc.T25.«s5325», "a", some 0⟩], quote := "shall not be reduced by the Secretary to pay" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "b/5", some 28⟩, rules := [{ kind := .power, who := "Secretary", what := "increase contract funds at tribal organization request", refs := [⟨UsLaw.Usc.T25.«s5325», "a", some 0⟩], quote := "may, at the request of" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "c", some 29⟩, rules := [{ kind := .duty, who := "Secretary", what := "submit annual implementation report to Congress", when := "not later than May 15 annually", refs := [⟨UsLaw.Usc.T25.«s5325», "c/1", some 30⟩, ⟨UsLaw.Usc.T25.«s5325», "c/2", some 31⟩, ⟨UsLaw.Usc.T25.«s5325», "c/3", some 32⟩, ⟨UsLaw.Usc.T25.«s5325», "c/4", some 33⟩, ⟨UsLaw.Usc.T25.«s5325», "c/5", some 34⟩, ⟨UsLaw.Usc.T25.«s5325», "c/6", some 35⟩], quote := "shall prepare and submit to Congress" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "c/1", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "c/2", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "c/3", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "c/4", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "c/5", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "c/6", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "d", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "d/1", some 37⟩, rules := [{ kind := .prohibition, who := "agency", what := "adjust future rates or collect shortfalls caused by underfunding", quote := "shall not form the basis for" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "d/2", some 38⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "construe subsection to fund less than full indirect costs", refs := [⟨UsLaw.Usc.T25.«s5325», "d", some 36⟩], quote := "Nothing in this subsection shall" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "e", some 39⟩, rules := [{ kind := .exemption, who := "Indian tribes and tribal organizations", what := "not liable for pre-1992 indirect cost indebtedness", when := "fiscal years prior to fiscal year 1992", quote := "shall not be held liable" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "f", some 40⟩, rules := [{ kind := .effect, who := "disallowance remedies", what := "bar remedy unless notice given within 365 days of audit", refs := [⟨UsLaw.Usc.T25.«s5325», "f", some 40⟩], quote := "barred unless the Secretary has" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "g", some 41⟩, rules := [{ kind := .duty, who := "Secretary", what := "add full entitlement amount upon contract approval", refs := [⟨UsLaw.Usc.T25.«s5325», "a", some 0⟩], quote := "shall add to the contract" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "h", some 42⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider only contract administration costs, excluding pass-throughs", quote := "shall take into consideration only" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "i", some 43⟩, rules := [{ kind := .duty, who := "Secretary", what := "consult Indian tribes annually on IHS and BIA budget", when := "annually", quote := "shall consult with, and solicit" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "j", some 44⟩, rules := [{ kind := .permission, who := "tribal organization", what := "use contract funds for program matching requirements", quote := "may use funds provided under" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "k", some 45⟩, rules := [{ kind := .permission, who := "tribal organization", what := "expend contract funds without Secretary approval for listed purposes", refs := [⟨UsLaw.Usc.T25.«s5325», "k/1", some 46⟩, ⟨UsLaw.Usc.T25.«s5325», "k/2", some 47⟩, ⟨UsLaw.Usc.T25.«s5325», "k/3", some 48⟩, ⟨UsLaw.Usc.T25.«s5325», "k/4", some 49⟩, ⟨UsLaw.Usc.T25.«s5325», "k/5", some 50⟩, ⟨UsLaw.Usc.T25.«s5325», "k/6", some 51⟩, ⟨UsLaw.Usc.T25.«s5325», "k/7", some 52⟩, ⟨UsLaw.Usc.T25.«s5325», "k/8", some 53⟩, ⟨UsLaw.Usc.T25.«s5325», "k/9", some 54⟩, ⟨UsLaw.Usc.T25.«s5325», "k/10", some 55⟩, ⟨UsLaw.Usc.T25.«s5325», "k/11", some 56⟩, ⟨UsLaw.Usc.T25.«s5325», "k/12", some 57⟩], quote := "may, without the approval of" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "k/1", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "k/2", some 47⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "k/3", some 48⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "k/4", some 49⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "k/5", some 50⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "k/6", some 51⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "k/7", some 52⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "k/8", some 53⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "k/9", some 54⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "k/10", some 55⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "k/11", some 56⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "k/12", some 57⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "l", some 58⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "l/1", some 59⟩, rules := [{ kind := .power, who := "Secretary", what := "suspend or withhold payment for 30 days upon failure", quote := "may only suspend, withhold, or" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "l/2", some 60⟩, rules := [{ kind := .duty, who := "Secretary", what := "bear burden of clearly demonstrating grounds for suspension", refs := [⟨UsLaw.Usc.T25.«s5325», "l", some 58⟩], quote := "shall have the burden of proof" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "m", some 61⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "m/1", some 62⟩, rules := [{ kind := .duty, who := "tribal organization", what := "use earned program income to further contract purposes", quote := "shall be used by the tribal" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "m/2", some 63⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "reduce contract funds based on earned program income", quote := "shall not be a basis for" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "n", some 64⟩, rules := [{ kind := .duty, who := "Secretary", what := "make administrative savings available for additional services", refs := [⟨UsLaw.Usc.T25.«s5325», "a", some 0⟩], quote := "shall make such savings available" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5325», "o", some 65⟩, rules := [{ kind := .permission, who := "tribal organization", what := "rebudget allocations within approved budget", exc := ["adverse effect on contract performance"], quote := "may, with respect to allocations" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65] }
-
-noncomputable def c_s5326 : Coverage :=
-  { sec := UsLaw.Usc.T25.«s5326»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T25.«s5326», "", none⟩, rules := [{ kind := .prohibition, who := "Indian Health Service", what := "expend funds for contract support outside ISDA or non-IHS", quote := "may be expended only for" }] }],
-    worded := [none] }
-
-noncomputable def c_s5327 : Coverage :=
-  { sec := UsLaw.Usc.T25.«s5327»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T25.«s5327», "", none⟩, rules := [{ kind := .prohibition, who := "Department of the Interior", what := "expend funds for contract support outside ISDA or non-DOI", quote := "may be expended only for" }] }],
-    worded := [none] }
-
-noncomputable def c_s5328 : Coverage :=
-  { sec := UsLaw.Usc.T25.«s5328»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T25.«s5328», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5328», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary of the Interior and Secretary of Health and Human Services", what := "promulgate self-determination regulations only on specified subjects", quote := "may not promulgate any regulation" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5328», "a/2/A", some 3⟩, rules := [{ kind := .duty, who := "Secretary of the Interior and Secretary of Health and Human Services", what := "promulgate regulations under Title 5 and in CFR Title 25", refs := [⟨UsLaw.Usc.T25.«s5328», "a/2/A/i", some 4⟩, ⟨UsLaw.Usc.T25.«s5328», "a/2/A/ii", some 5⟩, ⟨UsLaw.Usc.T25.«s5328», "c", some 8⟩, ⟨UsLaw.Usc.T25.«s5328», "d", some 9⟩, ⟨UsLaw.Usc.T25.«s5328», "e", some 19⟩], quote := "shall be promulgated" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5328», "a/2/A/i", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5328», "a/2/A/ii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5328», "a/2/B", some 6⟩, rules := [{ kind := .effect, who := "authority to promulgate regulations", what := "expire if final regulations not promulgated within 20 months", when := "20 months after October 25, 1994", quote := "shall expire if final regulations" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5328», "b", some 7⟩, rules := [{ kind := .effect, who := "provisions of chapter", what := "supersede conflicting prior laws and regulations", when := "day before October 25, 1994", quote := "shall supersede any conflicting provisions" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5328», "c", some 8⟩, rules := [{ kind := .power, who := "Secretary of the Interior and Secretary of Health and Human Services", what := "revise and amend regulations with tribal participation", quote := "are authorized, with the participation" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5328», "d", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5328», "d/1", some 10⟩, rules := [{ kind := .duty, who := "Secretary of the Interior and Secretary of Health and Human Services", what := "confer and allow tribal participation in rulemaking", refs := [⟨UsLaw.Usc.T25.«s5328», "a", some 0⟩], quote := "shall confer with, and allow" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5328», "d/2/A", some 12⟩, rules := [{ kind := .duty, who := "Secretary of the Interior and Secretary of Health and Human Services", what := "follow Negotiated Rulemaking Act and ACUS guidance", refs := [⟨UsLaw.Usc.T25.«s5328», "d/2/A/i", some 13⟩, ⟨UsLaw.Usc.T25.«s5328», "d/2/A/ii", some 14⟩], quote := "shall follow the guidance of" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5328», "d/2/A/i", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5328», "d/2/A/ii", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5328», "d/2/B", some 15⟩, rules := [{ kind := .duty, who := "tribal participants", what := "be nominated by and represent described groups and regions", refs := [⟨UsLaw.Usc.T25.«s5328», "d/2/A", some 12⟩], quote := "shall be nominated by and" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5328», "d/2/C", some 16⟩, rules := [{ kind := .duty, who := "Secretary of the Interior and Secretary of Health and Human Services", what := "publish proposed regulations within 180 days of enactment", when := "not later than 180 days after October 25, 1994", quote := "shall be published in the" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5328», "d/2/D", some 17⟩, rules := [{ kind := .power, who := "Secretary of the Interior and Secretary of Health and Human Services", what := "establish and fund interagency committees or advisory bodies", quote := "are authorized to jointly establish" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5328», "d/2/E", some 18⟩, rules := [{ kind := .power, who := "Secretary", what := "submit proposed legislation to Congress extending deadlines", refs := [⟨UsLaw.Usc.T25.«s5328», "a/2/B", some 6⟩, ⟨UsLaw.Usc.T25.«s5328», "d/2/C", some 16⟩], quote := "may submit proposed legislation to" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5328», "e", some 19⟩, rules := [{ kind := .power, who := "Secretary", what := "grant exceptions to or waive regulations for contracts", quote := "may, with respect to a" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s5329 : Coverage :=
-  { sec := UsLaw.Usc.T25.«s5329»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T25.«s5329», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5329», "a/1", some 1⟩, rules := [{ kind := .duty, who := "self-determination contract", what := "contain or incorporate model agreement provisions", refs := [⟨UsLaw.Usc.T25.«s5329», "c", some 4⟩], quote := "contain, or incorporate by reference" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5329», "a/2", some 2⟩, rules := [{ kind := .permission, who := "parties to contract", what := "include agreed other provisions", quote := "contain such other provisions as" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5329», "b", some 3⟩, rules := [{ kind := .power, who := "Secretary", what := "make payments pursuant to model agreement section 1(b)(6)", quote := "may make payments pursuant to" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5329», "c", some 4⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s5330 : Coverage :=
-  { sec := UsLaw.Usc.T25.«s5330»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T25.«s5330», "", none⟩, rules := [{ kind := .power, who := "appropriate Secretary", what := "rescind contract or grant and assume control of program", cond := ["tribal performance involves specified violation", "tribal organization has not taken prescribed corrective action"], refs := [⟨UsLaw.Usc.T25.«s5321», "", none⟩, ⟨UsLaw.Usc.T25.«s5322», "", none⟩], quote := "such Secretary may, under regulations prescribed by" },
-        { kind := .power, who := "appropriate Secretary", what := "immediately rescind contract or grant and resume control", cond := ["immediate threat of imminent harm exists", "threat arises from contractor failure"], quote := "immediately rescind a contract or grant, in whole" },
-        { kind := .duty, who := "appropriate Secretary", what := "provide tribal organization hearing on record within ten days", when := "immediate rescission occurs", quote := "Secretary shall provide the tribal organization with a" },
-        { kind := .power, who := "appropriate Secretary", what := "decline new contract or grant and retain control", when := "until satisfied violations or endangerment corrected", quote := "may decline to enter into a new contract" },
-        { kind := .duty, who := "appropriate Secretary", what := "carry burden of proof to clearly demonstrate validity of grounds", scope := "in any hearing or appeal under this section", quote := "Secretary shall have the burden of proof to establish" },
-        { kind := .effect, who := "/us/usc/t25/s5330", what := "shall not be construed as contravening OSHA of 1970", quote := "Nothing in this section shall be construed as" }] }],
-    worded := [none] }
-
-noncomputable def c_s5331 : Coverage :=
-  { sec := UsLaw.Usc.T25.«s5331»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T25.«s5331», "a", some 0⟩, rules := [{ kind := .power, who := "United States district courts", what := "exercise original jurisdiction over civil actions under chapter", refs := [⟨UsLaw.Usc.T25.«s5331», "d", some 3⟩], quote := "district courts shall have original jurisdiction over any" },
-        { kind := .power, who := "United States district courts", what := "order appropriate relief including money damages and injunctions", quote := "district courts may order appropriate relief including money" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5331», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "revise or amend self-determination contract without tribal consent", quote := "Secretary shall not revise or amend a self-determination" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5331», "c", some 2⟩, rules := [{ kind := .effect, who := "Equal Access to Justice Act", what := "apply to administrative appeals regarding self-determination contracts", when := "pending on or filed after October 5, 1988", quote := "shall apply to administrative appeals pending on or" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5331», "d", some 3⟩, rules := [{ kind := .effect, who := "/us/usc/t41/ch71", what := "applies to self-determination contracts with IBCA hearing appeals", quote := "Chapter 71 of title 41 shall apply" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5331», "e", some 4⟩, rules := [{ kind := .effect, who := "d", what := "applies to cases pending or commenced on or after March 17, 1986", refs := [⟨UsLaw.Usc.T25.«s5331», "d", some 3⟩], quote := "Subsection (d) of this section shall apply" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s5332 : Coverage :=
-  { sec := UsLaw.Usc.T25.«s5332»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T25.«s5332», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5332», "1", some 0⟩, rules := [{ kind := .effect, who := "Indian tribe", what := "retains sovereign immunity from suit unaffected by this chapter", quote := "affecting, modifying, diminishing, or otherwise impairing the" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5332», "2", some 1⟩, rules := [{ kind := .effect, who := "United States", what := "does not terminate existing trust responsibility toward Indian people", quote := "authorizing or requiring the termination of any existing" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s5341 : Coverage :=
-  { sec := UsLaw.Usc.T25.«s5341»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T25.«s5341», "", none⟩, rules := [{ kind := .power, who := "Secretary of the Interior", what := "accept donations of funds or property for Indians", quote := "Secretary of the Interior may accept donations of" },
-        { kind := .power, who := "Secretary of the Interior", what := "use donated property pursuant to terms in furtherance of programs", quote := "he may use the donated property in accordance" },
-        { kind := .duty, who := "Secretary of the Interior", what := "submit annual report to Congress on donations and allocations", quote := "An annual report shall be made to the" }] }],
-    worded := [none] }
-
-noncomputable def c_s5342 : Coverage :=
-  { sec := UsLaw.Usc.T25.«s5342»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T25.«s5342», "", none⟩, rules := [{ kind := .power, who := "Secretary of the Interior", what := "contract with States, Territories, or entities for Indian welfare", quote := "authorized, in his discretion, to enter into" },
-        { kind := .power, who := "Secretary of the Interior", what := "expend appropriated moneys under contracts for Indian welfare", quote := "expend under such contract or contracts, moneys appropriated" }] }],
-    worded := [none] }
-
-noncomputable def c_s5343 : Coverage :=
-  { sec := UsLaw.Usc.T25.«s5343»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T25.«s5343», "", none⟩, rules := [{ kind := .power, who := "Secretary of the Interior", what := "permit contracting party to utilize government property", refs := [⟨UsLaw.Usc.T25.«s5342», "", none⟩, ⟨UsLaw.Usc.T25.«s5348», "", none⟩], quote := "may permit such contracting party to utilize, for" }] }],
-    worded := [none] }
-
-noncomputable def c_s5344 : Coverage :=
-  { sec := UsLaw.Usc.T25.«s5344»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T25.«s5344», "", none⟩, rules := [{ kind := .power, who := "Secretary of the Interior", what := "perform acts and make rules and minimum standards", refs := [⟨UsLaw.Usc.T25.«s5342», "", none⟩, ⟨UsLaw.Usc.T25.«s5348», "", none⟩], quote := "authorized to perform any and all acts and" },
-        { kind := .duty, who := "Secretary of the Interior", what := "maintain standards not lower than highest state or territorial standards", refs := [⟨UsLaw.Usc.T25.«s5342», "", none⟩, ⟨UsLaw.Usc.T25.«s5348», "", none⟩], quote := "standards of service are not less than the" }] }],
-    worded := [none] }
-
-noncomputable def c_s5345 : Coverage :=
-  { sec := UsLaw.Usc.T25.«s5345»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T25.«s5345», "", none⟩, rules := [{ kind := .prohibition, who := "Secretary of the Interior", what := "enter education contract without approved education plan meeting requirements", quote := "shall not enter into any contract for the" },
-        { kind := .duty, who := "contractor", what := "prorate expenditures to cover only Indian students when non-Indians participate", quote := "money expended under such contract shall be prorated" }] }],
-    worded := [none] }
-
-noncomputable def c_s5346 : Coverage :=
-  { sec := UsLaw.Usc.T25.«s5346»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T25.«s5346», "a", some 0⟩, rules := [{ kind := .duty, who := "parents of Indian children", what := "elect local committee when school board lacks Indian majority", refs := [⟨UsLaw.Usc.T25.«s5342», "", none⟩, ⟨UsLaw.Usc.T25.«s5348», "", none⟩], quote := "parents of the Indian children enrolled in the" },
-        { kind := .right, who := "local committee", what := "participate in development and approve or disapprove education programs", quote := "committee shall fully participate in the development of" },
-        { kind := .power, who := "affected tribal governing body", what := "utilize existing Indian committee or advisory school board", quote := "may, in the discretion of the affected tribal" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5346», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary of the Interior", what := "revoke contract if contractor fails to permit committee duties", refs := [⟨UsLaw.Usc.T25.«s5346», "a", some 0⟩], quote := "may, in his discretion, revoke any contract" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s5347 : Coverage :=
-  { sec := UsLaw.Usc.T25.«s5347»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T25.«s5347», "", none⟩, rules := [{ kind := .power, who := "Secretary of the Interior", what := "reimburse school district full per capita costs of non-resident Indians", quote := "may, in the discretion of the Secretary of" }] }],
-    worded := [none] }
-
-noncomputable def c_s5348 : Coverage :=
-  { sec := UsLaw.Usc.T25.«s5348»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "a/1", some 1⟩, rules := [{ kind := .definition, who := "contracting party", what := "entity having contract under sections 5342 to 5348", refs := [⟨UsLaw.Usc.T25.«s5342», "", none⟩, ⟨UsLaw.Usc.T25.«s5348», "", none⟩], quote := "“contracting party” means an entity that has a" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "a/2", some 2⟩, rules := [{ kind := .definition, who := "eligible entity", what := "entity eligible to apply for supplemental or operational program", refs := [⟨UsLaw.Usc.T25.«s5342», "", none⟩, ⟨UsLaw.Usc.T25.«s5348», "", none⟩], quote := "“eligible entity” means an entity that is eligible" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "a/3", some 3⟩, rules := [{ kind := .definition, who := "existing contracting party", what := "contracting party with contract in effect on December 31, 2018", refs := [⟨UsLaw.Usc.T25.«s5342», "", none⟩, ⟨UsLaw.Usc.T25.«s5348», "", none⟩], quote := "“existing contracting party” means a contracting party" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "a/4", some 4⟩, rules := [{ kind := .definition, who := "JOM Modernization Act", what := "Johnson-O’Malley Supplemental Indian Education Program Modernization Act", quote := "“JOM Modernization Act” means the Johnson-O’Malley" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "a/5", some 5⟩, rules := [{ kind := .definition, who := "new contracting party", what := "entity entering into contract after December 31, 2018", refs := [⟨UsLaw.Usc.T25.«s5342», "", none⟩, ⟨UsLaw.Usc.T25.«s5348», "", none⟩], quote := "“new contracting party” means an entity that" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "a/6", some 6⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of the Interior", quote := "“Secretary” means the Secretary of the Interior." }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "b", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "b/1", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "b/1/A", some 9⟩, rules := [{ kind := .duty, who := "Secretary", what := "determine initial number of eligible Indian students served or potentially served", refs := [⟨UsLaw.Usc.T25.«s5348», "b/1/B", some 10⟩], quote := "Secretary shall make an initial determination of the" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "b/1/B", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "b/1/B/i", some 11⟩, rules := [{ kind := .duty, who := "Secretary", what := "publish preliminary report on eligible Indian students within 180 days", when := "within 180 days after December 31, 2018", refs := [⟨UsLaw.Usc.T25.«s5348», "b/1/B/i/I", some 12⟩, ⟨UsLaw.Usc.T25.«s5348», "b/1/B/i/II", some 13⟩, ⟨UsLaw.Usc.T25.«s5348», "b/1/B/i/III", some 14⟩], quote := "publish a preliminary report describing the number of" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "b/1/B/i/I", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "b/1/B/i/II", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "b/1/B/i/III", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "b/1/B/ii", some 15⟩, rules := [{ kind := .duty, who := "Secretary", what := "reconcile preliminary report data with contracting party data and enrollment", refs := [⟨UsLaw.Usc.T25.«s5348», "b/1/B/ii/I", some 16⟩, ⟨UsLaw.Usc.T25.«s5348», "b/1/B/ii/II", some 17⟩], quote := "Secretary shall reconcile the data described in the" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "b/1/B/ii/I", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "b/1/B/ii/II", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "b/1/B/iii", some 18⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish 60-day comment period on preliminary report for eligible entities", refs := [⟨UsLaw.Usc.T25.«s5348», "b/1/B/iv", some 19⟩], quote := "Secretary shall establish a 60-day comment period" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "b/1/B/iv", some 19⟩, rules := [{ kind := .duty, who := "Secretary", what := "publish final report on initial determination within 120 days", when := "within 120 days after concluding consultation", quote := "Secretary shall publish a final report on the" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "b/2", some 20⟩, rules := [{ kind := .duty, who := "Secretary", what := "determine served eligible Indian students based on reporting process", refs := [⟨UsLaw.Usc.T25.«s5348», "b/1", some 8⟩, ⟨UsLaw.Usc.T25.«s5348», "c", some 21⟩], quote := "Secretary shall determine the number of eligible Indian" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "c", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "c/1", some 22⟩, rules := [{ kind := .duty, who := "contracting party", what := "submit report describing eligible Indian students served and expenditures", refs := [⟨UsLaw.Usc.T25.«s5342», "", none⟩, ⟨UsLaw.Usc.T25.«s5348», "", none⟩], quote := "contracting party shall submit to the Secretary a" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "c/2", some 23⟩, rules := [{ kind := .penalty, who := "contracting party", what := "receive no program amounts for following fiscal year", cond := ["contracting party fails to submit report under paragraph (1)"], refs := [⟨UsLaw.Usc.T25.«s5348», "c/1", some 22⟩, ⟨UsLaw.Usc.T25.«s5342», "", none⟩, ⟨UsLaw.Usc.T25.«s5348», "", none⟩], quote := "receive no amounts under sections 5342 to" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "c/3", some 24⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide contracting parties timely information on deadlines and penalties", refs := [⟨UsLaw.Usc.T25.«s5348», "c/2", some 23⟩, ⟨UsLaw.Usc.T25.«s5348», "c/3/A", some 25⟩, ⟨UsLaw.Usc.T25.«s5348», "c/3/B", some 26⟩], quote := "Secretary shall provide contracting parties with timely information" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "c/3/A", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "c/3/B", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "c/4", some 27⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide technical assistance and training through Director of BIE", quote := "Secretary, acting through the Director of the Bureau" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "d", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "d/1", some 29⟩, rules := [{ kind := .power, who := "Secretary", what := "include student count determinations in annual Interior budget request", refs := [⟨UsLaw.Usc.T25.«s5348», "d/1/A", some 30⟩], quote := "may include in the budget request of the" },
-        { kind := .duty, who := "Secretary", what := "submit annual report to specified congressional committees and publicize", refs := [⟨UsLaw.Usc.T25.«s5348», "d/1/B/i", some 32⟩, ⟨UsLaw.Usc.T25.«s5348», "d/1/B/ii", some 33⟩, ⟨UsLaw.Usc.T25.«s5348», "d/1/B/iii", some 34⟩, ⟨UsLaw.Usc.T25.«s5348», "d/1/B/iv", some 35⟩, ⟨UsLaw.Usc.T25.«s5348», "d/1/C", some 36⟩], quote := "shall submit to—" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "d/1/A", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "d/1/B", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "d/1/B/i", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "d/1/B/ii", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "d/1/B/iii", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "d/1/B/iv", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "d/1/C", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "d/2", some 37⟩, rules := [{ kind := .duty, who := "Secretary", what := "prepare report minimizing new administrative burdens on contracting parties", refs := [⟨UsLaw.Usc.T25.«s5348», "d/1", some 29⟩], quote := "Secretary shall prepare the report under paragraph (1)" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "e", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "e/1", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "e/1/A", some 40⟩, rules := [{ kind := .right, who := "existing contracting party", what := "receive funding not less than amount received for fiscal year 2018", exc := ["e/1/B, e/1/C, e/1/D"], refs := [⟨UsLaw.Usc.T25.«s5348», "e/1/B", some 41⟩, ⟨UsLaw.Usc.T25.«s5348», "e/1/C", some 47⟩, ⟨UsLaw.Usc.T25.«s5348», "e/1/D", some 48⟩], quote := "existing contracting party shall not receive an amount" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "e/1/B", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "e/1/B/i", some 42⟩, rules := [{ kind := .effect, who := "existing contracting party", what := "receive reduced funding under specified noncompliance or student decrease conditions", refs := [⟨UsLaw.Usc.T25.«s5348», "e/1/B/i/I", some 43⟩, ⟨UsLaw.Usc.T25.«s5348», "e/1/B/i/II", some 44⟩, ⟨UsLaw.Usc.T25.«s5348», "e/1/B/i/III", some 45⟩], quote := "existing contracting party shall receive an amount under" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "e/1/B/i/I", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "e/1/B/i/II", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "e/1/B/i/III", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "e/1/B/ii", some 46⟩, rules := [{ kind := .duty, who := "Secretary", what := "limit student count funding reduction to prior per student funding", amt := "not less than prior per-student amount", refs := [⟨UsLaw.Usc.T25.«s5348», "e/1/B/i/III", some 45⟩], quote := "reduction in an amount pursuant to clause (i)(III)" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "e/1/C", some 47⟩, rules := [{ kind := .duty, who := "Secretary", what := "ratably reduce amounts if available appropriations are insufficient", refs := [⟨UsLaw.Usc.T25.«s5348», "e/1/A", some 40⟩], quote := "Secretary shall ratably reduce those amounts for the" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "e/1/D", some 48⟩, rules := [{ kind := .effect, who := "e/1", what := "ceases to be effective 4 years after December 31, 2018", when := "December 31, 2022", refs := [⟨UsLaw.Usc.T25.«s5348», "e/1", some 39⟩], quote := "This paragraph shall cease to be effective 4" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "e/2", some 49⟩, rules := [{ kind := .effect, who := "contracting party", what := "receives decrease in funding per student of at most 10 percent", when := "beginning 4 years after December 31, 2018", amt := "max 10 percent decrease", quote := "no contracting party shall receive for a fiscal" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "f", some 50⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "f/1", some 51⟩, rules := [{ kind := .power, who := "Secretary", what := "recommend legislation to increase per-student funding to 1995 levels", refs := [⟨UsLaw.Usc.T25.«s5348», "f/1/A", some 52⟩, ⟨UsLaw.Usc.T25.«s5348», "f/1/B", some 53⟩], quote := "Secretary may make recommendations for legislation to increase" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "f/1/A", some 52⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "f/1/B", some 53⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "f/2", some 54⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "f/2/A", some 55⟩, rules := [{ kind := .duty, who := "Secretary", what := "allocate excess appropriations first to underfunded new contracting parties", exc := ["f/2/B"], refs := [⟨UsLaw.Usc.T25.«s5348», "e", some 38⟩, ⟨UsLaw.Usc.T25.«s5348», "f/2/A/i", some 56⟩, ⟨UsLaw.Usc.T25.«s5348», "f/2/A/ii", some 57⟩, ⟨UsLaw.Usc.T25.«s5348», "f/2/B", some 58⟩], quote := "excess amounts shall—" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "f/2/A/i", some 56⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "f/2/A/ii", some 57⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "f/2/B", some 58⟩, rules := [{ kind := .effect, who := "f/2/A", what := "has no effect after each contracting party receives full allocation", refs := [⟨UsLaw.Usc.T25.«s5348», "f/2/A", some 55⟩], quote := "Subparagraph (A) shall have no effect after" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "g", some 59⟩, rules := [{ kind := .duty, who := "Secretary", what := "consult tribes and contact educational agencies lacking contracts", refs := [⟨UsLaw.Usc.T25.«s5348», "g/1", some 60⟩, ⟨UsLaw.Usc.T25.«s5348», "g/2", some 61⟩], quote := "Secretary shall consult with Indian tribes and contact" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "g/1", some 60⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "g/2", some 61⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "h", some 62⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "h/1", some 63⟩, rules := [{ kind := .duty, who := "Secretary", what := "complete rulemaking on eligible Indian student definition and funding formula", when := "within 1 year after December 31, 2018", refs := [⟨UsLaw.Usc.T25.«s5348», "h/1/A", some 64⟩, ⟨UsLaw.Usc.T25.«s5348», "h/1/B", some 65⟩, ⟨UsLaw.Usc.T25.«s5348», "h/1/C", some 66⟩], quote := "undertake and complete a rulemaking process, following" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "h/1/A", some 64⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "h/1/B", some 65⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "h/1/C", some 66⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "h/2", some 67⟩, rules := [{ kind := .duty, who := "Secretary", what := "submit report to Congress on rulemaking results and recommendations", when := "within 30 days after rulemaking complete", refs := [⟨UsLaw.Usc.T25.«s5348», "h/1", some 63⟩], quote := "Secretary shall submit a report to Congress describing" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "i", some 68⟩, rules := [{ kind := .duty, who := "Secretary", what := "protect eligible Indian student privacy rights under FERPA", refs := [⟨UsLaw.Usc.T20.«s1232g», "", none⟩], quote := "Secretary shall ensure that data is collected and" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "j", some 69⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "j/1", some 70⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "conduct review of section implementation during preceding 2-year period", when := "within 18 months after final report published", refs := [⟨UsLaw.Usc.T25.«s5348», "b/1/B/iv", some 19⟩, ⟨UsLaw.Usc.T25.«s5348», "j/1/A", some 71⟩, ⟨UsLaw.Usc.T25.«s5348», "j/1/B", some 72⟩, ⟨UsLaw.Usc.T25.«s5348», "j/1/C", some 73⟩], quote := "conduct a review of the implementation of this" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "j/1/A", some 71⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "j/1/B", some 72⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "j/1/C", some 73⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "j/2", some 74⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "submit review report to specified congressional committees and publicize", refs := [⟨UsLaw.Usc.T25.«s5348», "j/1", some 70⟩, ⟨UsLaw.Usc.T25.«s5348», "j/2/A", some 75⟩, ⟨UsLaw.Usc.T25.«s5348», "j/2/B", some 76⟩, ⟨UsLaw.Usc.T25.«s5348», "j/2/C", some 77⟩, ⟨UsLaw.Usc.T25.«s5348», "j/2/D", some 78⟩, ⟨UsLaw.Usc.T25.«s5348», "j/3", some 79⟩], quote := "submit a report describing the results of the" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "j/2/A", some 75⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "j/2/B", some 76⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "j/2/C", some 77⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "j/2/D", some 78⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "j/3", some 79⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "k", some 80⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "k/1", some 81⟩, rules := [{ kind := .effect, who := "/us/usc/t25/s5348", what := "does not create a new program or duplicate program activities", refs := [⟨UsLaw.Usc.T25.«s5342», "", none⟩, ⟨UsLaw.Usc.T25.«s5348», "", none⟩], quote := "creates a new program or duplicates program activities" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5348», "k/2", some 82⟩, rules := [{ kind := .effect, who := "/us/usc/t25/s5348", what := "does not diminish prior regulations unless expressly provided", refs := [⟨UsLaw.Usc.T25.«s5342», "", none⟩, ⟨UsLaw.Usc.T25.«s5348», "", none⟩], quote := "replaces or diminishes the effect of regulations to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82] }
-
-noncomputable def c_s5351 : Coverage :=
-  { sec := UsLaw.Usc.T25.«s5351»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T25.«s5351», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "contract with State agency or district for school facilities", cond := ["facilities necessary for education of resident Indians"], quote := "authorized to enter into a contract" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5351», "b", some 1⟩, rules := [{ kind := .permission, who := "Secretary", what := "expend not less than 75 percent on eligible projects", amt := "not less than 75 per centum", quote := "expend not less than 75 per centum" },
-        { kind := .duty, who := "Secretary", what := "allocate funds based on existing funding priorities", quote := "funds shall be allocated on the basis" },
-        { kind := .duty, who := "Secretary of Education", what := "submit list of eligible projects to Secretary", when := "at beginning of each fiscal year", quote := "submit to the Secretary, at the beginning" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5351», "c", some 2⟩, rules := [{ kind := .permission, who := "Secretary", what := "expend not more than 25 percent on eligible school", amt := "not more than 25 per centum", quote := "expend not more than 25 per centum" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5351», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5351», "d/1", some 4⟩, rules := [{ kind := .duty, who := "relevant State educational agency", what := "provide Indian students education standards not less than non-Indian", quote := "provide Indian students attending any such facilities" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5351», "d/2", some 5⟩, rules := [{ kind := .duty, who := "relevant State educational agency", what := "meet State and local building codes and standards", quote := "meet, with respect to such facilities" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5351», "e", some 6⟩, rules := [{ kind := .duty, who := "Secretary", what := "consult with designated entity and affected Indian tribe governing body", exc := ["application submitted by majority-Indian elected school board"], when := "prior to entering into contract", quote := "shall consult with the entity designated" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5351», "f", some 7⟩, rules := [{ kind := .duty, who := "Secretary", what := "evaluate program effectiveness and transmit report to Congress", when := "within ninety days after January 4, 1978", refs := [⟨UsLaw.Usc.T25.«s5351», "f/1", some 8⟩, ⟨UsLaw.Usc.T25.«s5351», "f/2", some 9⟩, ⟨UsLaw.Usc.T25.«s5351», "f/3", some 10⟩, ⟨UsLaw.Usc.T25.«s5351», "f/4", some 11⟩, ⟨UsLaw.Usc.T25.«s5351», "f/5", some 12⟩], quote := "evaluate the effectiveness of the program" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5351», "f/1", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5351», "f/2", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5351», "f/3", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5351», "f/4", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5351», "f/5", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5351», "g", some 13⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize appropriations for school facilities", amt := "$35,000,000", quote := "authorized to be appropriated the sum" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s5352 : Coverage :=
-  { sec := UsLaw.Usc.T25.«s5352»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T25.«s5352», "", none⟩, rules := [{ kind := .prohibition, who := "Federal agency", what := "make grant or contract funds available to school district", exc := ["Secretary satisfied Indian students receive equal education quality"], quote := "No funds from any grant or contract" }] }],
-    worded := [none] }
-
-noncomputable def c_s5353 : Coverage :=
-  { sec := UsLaw.Usc.T25.«s5353»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T25.«s5353», "", none⟩, rules := [{ kind := .prohibition, who := "Federal agency", what := "make funds available directly to non-public/tribal entities", quote := "directly to other than public agencies" },
-        { kind := .permission, who := "assisted entities", what := "use funds to contract for necessary services", quote := "may use funds provided herein to contract" }] }],
-    worded := [none] }
-
-noncomputable def c_s5354 : Coverage :=
-  { sec := UsLaw.Usc.T25.«s5354»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T25.«s5354», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s5354», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "consult with Indian organizations to formulate regulations", when := "within six months from January 4, 1975", quote := "consult with national and regional Indian organizations" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5354», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "present proposed regulations to congressional committees", when := "within seven months from January 4, 1975", quote := "present the proposed rules and regulations" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5354», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "publish proposed rules in Federal Register", when := "within eight months from January 4, 1975", quote := "publish proposed rules and regulations" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5354», "a/4", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "promulgate rules and regulations", when := "within ten months from January 4, 1975", quote := "promulgate rules and regulations to implement" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5354», "b", some 5⟩, rules := [{ kind := .power, who := "Secretary", what := "revise and amend rules or regulations", quote := "authorized to revise and amend any rules" },
-        { kind := .duty, who := "Secretary", what := "consult Indian organizations and publish proposed revisions", when := "not less than sixty days prior", quote := "consult with appropriate national and regional" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
 noncomputable def c_s5355 : Coverage :=
   { sec := UsLaw.Usc.T25.«s5355»,
@@ -1457,7 +921,7 @@ noncomputable def c_s5412 : Coverage :=
       { loc := ⟨UsLaw.Usc.T25.«s5412», "l/2/C", some 61⟩, rules := [{ kind := .effect, who := "administrative cost percentage", what := "is 15 percent", when := "each fiscal year thereafter", quote := "each fiscal year thereafter, 15" }] },
       { loc := ⟨UsLaw.Usc.T25.«s5412», "l/3", some 62⟩, rules := [{ kind := .effect, who := "Foundation", what := "appointment of officers and employees subject to available funds", quote := "appointment of officers and employees" }] },
       { loc := ⟨UsLaw.Usc.T25.«s5412», "l/4", some 63⟩, rules := [{ kind := .effect, who := "Foundation personnel", what := "not considered officer, employee, or agent of United States", quote := "not by reason of association" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5412», "m", some 64⟩, rules := [{ kind := .duty, who := "Foundation", what := "comply with cited audit provisions", quote := "comply with [ref] as if" }] },
+      { loc := ⟨UsLaw.Usc.T25.«s5412», "m", some 64⟩, rules := [{ kind := .duty, who := "Foundation", what := "comply with cited audit provisions", quote := "comply with section 10101 of title 36 as if" }] },
       { loc := ⟨UsLaw.Usc.T25.«s5412», "n", some 65⟩, rules := [{ kind := .appropriation, who := "Secretary", what := "use up to $500,000 annually from unobligated amounts", when := "each of fiscal years 2011 through 2015", amt := "$500,000", quote := "may use to carry out" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65] }
 
@@ -1590,6 +1054,13 @@ noncomputable def c_s5506 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Usc.T25.«s5506», "", none⟩, rules := [{ kind := .effect, who := "conveyed property and receipts", what := "exempt from Federal, State, and local taxation", when := "while held in trust by United States", refs := [⟨UsLaw.Usc.T25.«s5505», "", none⟩], quote := "shall be exempt from Federal, State, and local" },
         { kind := .effect, who := "distribution of receipts", what := "not considered income or resources for taxation or benefit reduction", refs := [⟨UsLaw.Usc.T25.«s5505», "", none⟩], quote := "neither be considered as income or resources" }] }],
+    worded := [none] }
+
+noncomputable def c_s56 : Coverage :=
+  { sec := UsLaw.Usc.T25.«s56»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T25.«s56», "", none⟩, rules := [{ kind := .power, who := "Secretary of the Interior", what := "allow quarters, fuel, and light to certain Indian Service employees", cond := ["compensation is not prescribed by law"], quote := "may allow quarters, fuel, and light" },
+        { kind := .effect, who := "quarters, fuel, and light expenditures", what := "authorized retroactively for expenditures authorized prior to June 7, 1924", when := "prior to June 7, 1924", quote := "retroactive to the extent of approving" }] }],
     worded := [none] }
 
 noncomputable def c_s5601 : Coverage :=
@@ -1929,6 +1400,13 @@ noncomputable def c_s5705 : Coverage :=
       { loc := ⟨UsLaw.Usc.T25.«s5705», "c", some 22⟩, rules := [{ kind := .duty, who := "Federal Bureau of Investigation", what := "include gender in annual missing and unidentified persons website statistics", when := "beginning in first calendar year after October 10, 2020, and annually thereafter", quote := "the Federal Bureau of Investigation shall" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
 
+noncomputable def c_s58 : Coverage :=
+  { sec := UsLaw.Usc.T25.«s58»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T25.«s58», "", none⟩, rules := [{ kind := .duty, who := "Secretary of the Interior", what := "prescribe number and kind of employees at each agency", quote := "shall be prescribed by the Secretary" },
+        { kind := .prohibition, who := "agency", what := "employ any employees other than those prescribed", quote := "none other shall be employed" }] }],
+    worded := [none] }
+
 noncomputable def c_s5801 : Coverage :=
   { sec := UsLaw.Usc.T25.«s5801»,
     items := [
@@ -2126,6 +1604,13 @@ noncomputable def c_s5807 : Coverage :=
       { loc := ⟨UsLaw.Usc.T25.«s5807», "", none⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorizes $5,000,000 for each of fiscal years 2020 through 2024", amt := "$5,000,000/year", quote := "authorized to be appropriated to carry" }] }],
     worded := [none] }
 
+noncomputable def c_s59 : Coverage :=
+  { sec := UsLaw.Usc.T25.«s59»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T25.«s59», "", none⟩, rules := [{ kind := .power, who := "Secretary of the Interior", what := "use pay funds for other employees when not creating deficiency", cond := ["not required for purpose appropriated"], quote := "funds provided for the pay of" },
+        { kind := .permission, who := "Secretary of the Interior", what := "detail specified employees for other service when necessary", cond := ["not required for duty engaged"], quote := "specified employees may be detailed for" }] }],
+    worded := [none] }
+
 noncomputable def c_s5901 : Coverage :=
   { sec := UsLaw.Usc.T25.«s5901»,
     items := [
@@ -2218,13 +1703,188 @@ noncomputable def c_s5903 : Coverage :=
       { loc := ⟨UsLaw.Usc.T25.«s5903», "b/5", some 8⟩, rules := [{ kind := .duty, who := "Realty Ombudsman", what := "serve as intermediary resolving inquiries and complaints", quote := "serve as the intermediary between the" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
-noncomputable def all : List Coverage := [c_s5309, c_s5310, c_s5321, c_s5322, c_s5323, c_s5324, c_s5325, c_s5326, c_s5327, c_s5328, c_s5329, c_s5330, c_s5331, c_s5332, c_s5341, c_s5342, c_s5343, c_s5344, c_s5345, c_s5346, c_s5347, c_s5348, c_s5351, c_s5352, c_s5353, c_s5354, c_s5355, c_s5356, c_s5361, c_s5362, c_s5363, c_s5364, c_s5365, c_s5366, c_s5367, c_s5368, c_s5369, c_s5370, c_s5371, c_s5372, c_s5373, c_s5374, c_s5375, c_s5376, c_s5377, c_s5381, c_s5382, c_s5383, c_s5384, c_s5385, c_s5386, c_s5387, c_s5388, c_s5389, c_s5390, c_s5391, c_s5392, c_s5393, c_s5394, c_s5395, c_s5396, c_s5397, c_s5398, c_s5399, c_s5411, c_s5412, c_s5413, c_s5421, c_s5422, c_s5423, c_s5501, c_s5502, c_s5503, c_s5504, c_s5505, c_s5506, c_s5601, c_s5602, c_s5611, c_s5612, c_s5613, c_s5614, c_s5615, c_s5631, c_s5632, c_s5633, c_s5634, c_s5635, c_s5636, c_s5701, c_s5702, c_s5703, c_s5704, c_s5705, c_s5801, c_s5802, c_s5803, c_s5804, c_s5805, c_s5806, c_s5807, c_s5901, c_s5902, c_s5903]
+noncomputable def c_s6 : Coverage :=
+  { sec := UsLaw.Usc.T25.«s6»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T25.«s6», "", none⟩, rules := [{ kind := .duty, who := "Commissioner of Indian Affairs", what := "provide seal approved by President for office", quote := "cause a seal to be made" },
+        { kind := .effect, who := "authenticated copies of office records", what := "evidence equally with originals", quote := "shall be evidence equally with the" }] }],
+    worded := [none] }
+
+noncomputable def c_s60 : Coverage :=
+  { sec := UsLaw.Usc.T25.«s60»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T25.«s60», "", none⟩, rules := [{ kind := .effect, who := "compensations prescribed by title 28", what := "full of all emoluments or allowances whatsoever", quote := "shall be in full of all" },
+        { kind := .permission, who := "United States", what := "make reasonable allowance or provision for offices and office contingencies", cond := ["necessary"], quote := "reasonable allowance or provision may be" }] }],
+    worded := [none] }
+
+noncomputable def c_s61 : Coverage :=
+  { sec := UsLaw.Usc.T25.«s61»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T25.«s61», "", none⟩, rules := [{ kind := .duty, who := "Indian Office", what := "submit annual detailed estimates for required personal services", quote := "Annual estimates in detail shall be" },
+        { kind := .prohibition, who := "Indian Office", what := "employ personal services not specifically appropriated for", exc := ["temporary details of field employees connected with employment"], quote := "not be lawful to employ in" }] }],
+    worded := [none] }
+
+noncomputable def c_s62 : Coverage :=
+  { sec := UsLaw.Usc.T25.«s62»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T25.«s62», "", none⟩, rules := [{ kind := .power, who := "President", what := "discontinue any Indian agency or transfer it to another place", cond := ["judged expedient"], quote := "President shall, whenever he may judge" }] }],
+    worded := [none] }
+
+noncomputable def c_s63 : Coverage :=
+  { sec := UsLaw.Usc.T25.«s63»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T25.«s63», "", none⟩, rules := [{ kind := .power, who := "President", what := "consolidate two or more agencies into one", quote := "President may, in his discretion, consolidate" },
+        { kind := .power, who := "President", what := "consolidate tribes and abolish unnecessary agencies on executive-order reservations", cond := ["with consent of affected tribes"], quote := "with the consent of the tribes" }] }],
+    worded := [none] }
+
+noncomputable def c_s64 : Coverage :=
+  { sec := UsLaw.Usc.T25.«s64»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T25.«s64», "", none⟩, rules := [{ kind := .duty, who := "President", what := "dispense with services of practicable Indian agents and superintendents", quote := "duty of the President to dispense" },
+        { kind := .duty, who := "President", what := "require same person to perform duties of two agencies for one salary", cond := ["practicable"], quote := "require the same person to perform" }] }],
+    worded := [none] }
+
+noncomputable def c_s65 : Coverage :=
+  { sec := UsLaw.Usc.T25.«s65»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T25.«s65», "", none⟩, rules := [{ kind := .duty, who := "Secretary of the Interior", what := "cause unnecessary agents, subagents, interpreters, mechanics discontinued", quote := "shall, under the direction of the" }] }],
+    worded := [none] }
+
+noncomputable def c_s66 : Coverage :=
+  { sec := UsLaw.Usc.T25.«s66»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T25.«s66», "", none⟩, rules := [{ kind := .power, who := "Commissioner of Indian Affairs", what := "devolve agency duties on school superintendent with Secretary approval", cond := ["superintendent can properly perform duties"], quote := "may devolve the duties of Indian" },
+        { kind := .power, who := "Commissioner of Indian Affairs", what := "increase pay of superintendent performing agency duties", amt := "up to $300 per annum", quote := "pay of any superintendent who performs" }] }],
+    worded := [none] }
+
+noncomputable def c_s7 : Coverage :=
+  { sec := UsLaw.Usc.T25.«s7»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T25.«s7», "", none⟩, rules := [{ kind := .duty, who := "Commissioner of Indian Affairs", what := "keep custody of seal and furnish certified copies upon payment", exc := ["requested by Government officers", "indigent Indians"], amt := "$0.10/100 words; $1/map; $0.25/cert", quote := "furnish certified copies of any such" },
+        { kind := .duty, who := "Commissioner of Indian Affairs", what := "designate receiving clerk and pay receipts into Treasury", quote := "amounts so received shall, under the" },
+        { kind := .power, who := "Commissioner of Indian Affairs", what := "furnish unverified copies in discretion without fees", quote := "nor for such unverified copies as" }] }],
+    worded := [none] }
+
+noncomputable def c_s71 : Coverage :=
+  { sec := UsLaw.Usc.T25.«s71»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T25.«s71», "", none⟩, rules := [{ kind := .prohibition, who := "United States", what := "recognize Indian nation or tribe as independent nation for treaties", quote := "No Indian nation or tribe within" },
+        { kind := .effect, who := "treaty lawfully made prior to March 3, 1871", what := "obligation not invalidated or impaired by section", when := "prior to March 3, 1871", quote := "no obligation of any treaty lawfully" },
+        { kind := .effect, who := "Indian treaties, Executive orders, and Acts of Congress", what := "construed to prohibit State or local tax on fishing income", cond := ["[ref] does not permit like Federal tax"], quote := "construed to prohibit (in addition to" }] }],
+    worded := [none] }
+
+noncomputable def c_s8 : Coverage :=
+  { sec := UsLaw.Usc.T25.«s8»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T25.«s8», "", none⟩, rules := [{ kind := .duty, who := "Commissioner of Indian Affairs", what := "administratively examine Indian affairs accounts and transmit to GAO", quote := "transmitted to the Commissioner for administrative" }] }],
+    worded := [none] }
+
+noncomputable def c_s81 : Coverage :=
+  { sec := UsLaw.Usc.T25.«s81»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T25.«s81», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T25.«s81», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Indian lands", what := "lands held in trust or subject to restriction against alienation", quote := "lands the title to which is" }] },
+      { loc := ⟨UsLaw.Usc.T25.«s81», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Indian tribe", what := "meaning given in [ref]", quote := "has the meaning given that term" }] },
+      { loc := ⟨UsLaw.Usc.T25.«s81», "a/3", some 3⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of the Interior", quote := "means the Secretary of the Interior" }] },
+      { loc := ⟨UsLaw.Usc.T25.«s81», "b", some 4⟩, rules := [{ kind := .effect, who := "agreement encumbering Indian lands for 7 or more years", what := "invalid without approval of Secretary or designee", exc := ["exempted under subsection (c)"], refs := [⟨UsLaw.Usc.T25.«s81», "c", some 5⟩], quote := "No agreement or contract with an" }] },
+      { loc := ⟨UsLaw.Usc.T25.«s81», "c", some 5⟩, rules := [{ kind := .exemption, who := "agreement determined not covered under subsection (b)", what := "subsection (b) does not apply", refs := [⟨UsLaw.Usc.T25.«s81», "b", some 4⟩], quote := "Subsection (b) shall not apply" }] },
+      { loc := ⟨UsLaw.Usc.T25.«s81», "d", some 6⟩, rules := [{ kind := .duty, who := "Secretary", what := "refuse to approve covered agreement", cond := ["violates Federal law", "lacks breach remedies or immunity terms"], refs := [⟨UsLaw.Usc.T25.«s81», "b", some 4⟩, ⟨UsLaw.Usc.T25.«s81», "d/1", some 7⟩, ⟨UsLaw.Usc.T25.«s81», "d/2/A", some 9⟩, ⟨UsLaw.Usc.T25.«s81», "d/2/B", some 10⟩, ⟨UsLaw.Usc.T25.«s81», "d/2/C", some 11⟩], quote := "shall refuse to approve an agreement" }] },
+      { loc := ⟨UsLaw.Usc.T25.«s81», "d/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T25.«s81», "d/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T25.«s81», "d/2/A", some 9⟩, rules := [{ kind := .duty, who := "Secretary", what := "refuse covered agreement lacking breach remedies provision", refs := [⟨UsLaw.Usc.T25.«s81», "b", some 4⟩], quote := "provides for remedies in the case" }] },
+      { loc := ⟨UsLaw.Usc.T25.«s81», "d/2/B", some 10⟩, rules := [{ kind := .duty, who := "Secretary", what := "refuse covered agreement lacking tribal sovereign immunity disclosure provision", refs := [⟨UsLaw.Usc.T25.«s81», "b", some 4⟩], quote := "references a tribal code, ordinance, or" }] },
+      { loc := ⟨UsLaw.Usc.T25.«s81», "d/2/C", some 11⟩, rules := [{ kind := .duty, who := "Secretary", what := "refuse covered agreement lacking express sovereign immunity waiver provision", refs := [⟨UsLaw.Usc.T25.«s81», "b", some 4⟩], quote := "includes an express waiver of the" }] },
+      { loc := ⟨UsLaw.Usc.T25.«s81», "e", some 12⟩, rules := [{ kind := .duty, who := "Secretary", what := "issue regulations identifying agreements not covered under subsection (b)", when := "not later than 180 days after March 14, 2000", refs := [⟨UsLaw.Usc.T25.«s81», "b", some 4⟩], quote := "shall issue regulations for identifying types" }] },
+      { loc := ⟨UsLaw.Usc.T25.«s81», "f", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T25.«s81», "f/1", some 14⟩, rules := [{ kind := .effect, who := "section", what := "not construed to require Secretary approval of attorney legal services contract", quote := "require the Secretary to approve a" }] },
+      { loc := ⟨UsLaw.Usc.T25.«s81», "f/2", some 15⟩, rules := [{ kind := .effect, who := "section", what := "not construed to amend or repeal NIGC authority under IGRA", quote := "amend or repeal the authority of" }] },
+      { loc := ⟨UsLaw.Usc.T25.«s81», "f/3", some 16⟩, rules := [{ kind := .effect, who := "section", what := "not construed to alter tribal law requiring Secretary approval of tribal actions", quote := "alter or amend any ordinance, resolution" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s81a : Coverage :=
+  { sec := UsLaw.Usc.T25.«s81a»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T25.«s81a», "", none⟩, rules := [{ kind := .effect, who := "specified attorney claim contracts approved prior to June 26, 1936", what := "deemed sufficient compliance with [ref]", when := "approved prior to June 26, 1936", quote := "deemed a sufficient compliance with" },
+        { kind := .power, who := "Secretary of the Interior", what := "cancel contract after notice and hearing for proper cause", refs := [⟨UsLaw.Usc.T25.«s81a», "", none⟩], quote := "power of the Secretary of the" },
+        { kind := .effect, who := "section and [ref]", what := "not construed to revive contract terminated by time, law, or party acts", quote := "not be construed to revive any" }] }],
+    worded := [none] }
+
+noncomputable def c_s81b : Coverage :=
+  { sec := UsLaw.Usc.T25.«s81b»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T25.«s81b», "", none⟩, rules := [{ kind := .permission, who := "contracting parties", what := "continue existing valid attorney claim contract approved prior to June 26, 1936", exc := ["subsequent contract made and approved"], when := "made and approved prior to June 26, 1936", quote := "may be continued in full force" }] }],
+    worded := [none] }
+
+noncomputable def c_s82 : Coverage :=
+  { sec := UsLaw.Usc.T25.«s82»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T25.«s82», "", none⟩, rules := [{ kind := .prohibition, who := "United States officer", what := "pay money to agent or attorney other than fees due under contract", quote := "No money shall be paid to" },
+        { kind := .duty, who := "United States", what := "pay moneys due tribe or Indians through own officers or agents", quote := "moneys due the tribe, Indian, or" },
+        { kind := .prohibition, who := "United States", what := "pay for services under contract until sworn detailed statement filed", quote := "no money or thing shall be" },
+        { kind := .duty, who := "Secretary of the Interior and Commissioner of Indian Affairs", what := "determine from statement whether contract complied with or fulfilled", refs := [⟨UsLaw.Usc.T25.«s82», "", none⟩], quote := "determine therefrom whether, in their judgment" },
+        { kind := .power, who := "United States", what := "pay contract amount in full or proportion to services rendered", refs := [⟨UsLaw.Usc.T25.«s82», "", none⟩], quote := "same may be paid, and, if" }] }],
+    worded := [none] }
+
+noncomputable def c_s82a : Coverage :=
+  { sec := UsLaw.Usc.T25.«s82a»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T25.«s82a», "", none⟩, rules := [{ kind := .power, who := "Choctaw, Chickasaw, Cherokee, Creek, or Seminole Tribes", what := "make money or property contracts with Secretary approval", exc := ["prosecution of claims against the United States"], quote := "may be made by said tribes" }] }],
+    worded := [none] }
+
+noncomputable def c_s85 : Coverage :=
+  { sec := UsLaw.Usc.T25.«s85»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T25.«s85», "", none⟩, rules := [{ kind := .effect, who := "contract relating to tribal funds or property in hands of US", what := "invalid unless US consent previously given", quote := "No contract made with any Indian" },
+        { kind := .prohibition, who := "payer", what := "make payment for services rendered without previous US consent", quote := "nor shall any payment for services" }] }],
+    worded := [none] }
+
+noncomputable def c_s86 : Coverage :=
+  { sec := UsLaw.Usc.T25.«s86»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T25.«s86», "", none⟩, rules := [{ kind := .effect, who := "land allotted to applicant for enrollment in Five Civilized Tribes", what := "not encumbered by debt contracted prior to alienation authorization", quote := "shall not be affected or encumbered" },
+        { kind := .permission, who := "Secretary of the Interior", what := "use Oklahoma bank tribal interest to defray per capita payment expenses", quote := "interest accruing from tribal funds and" }] }],
+    worded := [none] }
+
+noncomputable def c_s88 : Coverage :=
+  { sec := UsLaw.Usc.T25.«s88»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T25.«s88», "", none⟩, rules := [{ kind := .effect, who := "person presenting voucher", what := "not entitled to payment or credit", cond := ["voucher contains material misrepresentation"], quote := "shall not be entitled to payment or credit" },
+        { kind := .power, who := "United States", what := "recharge and recover credit or payment", cond := ["credit given or payment made on false voucher"], quote := "recharge the same to the officer or person" },
+        { kind := .effect, who := "parties to business", what := "presumed to know facts in voucher in civil actions", quote := "be presumed to know the facts in relation" },
+        { kind := .duty, who := "United States", what := "print section on blank voucher forms where practicable", quote := "this section shall be printed on the blank forms" }] }],
+    worded := [none] }
+
+noncomputable def c_s9 : Coverage :=
+  { sec := UsLaw.Usc.T25.«s9»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T25.«s9», "", none⟩, rules := [{ kind := .power, who := "President", what := "prescribe regulations carrying into effect Indian affairs acts and accounts", quote := "prescribe such regulations as he may" }] }],
+    worded := [none] }
+
+noncomputable def c_s97 : Coverage :=
+  { sec := UsLaw.Usc.T25.«s97»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T25.«s97», "", none⟩, rules := [{ kind := .duty, who := "officer conducting contract letting", what := "file and preserve proposals or bids received", scope := "Indian Service", quote := "proposals or bids received shall be filed and preserved" }] }],
+    worded := [none] }
+
+noncomputable def c_s98 : Coverage :=
+  { sec := UsLaw.Usc.T25.«s98»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T25.«s98», "", none⟩, rules := [{ kind := .prohibition, who := "United States", what := "pay unauthorized Indian supply claims from specified appropriations", quote := "No claims for supplies for Indians, purchased without" }] }],
+    worded := [none] }
+
+noncomputable def c_s99 : Coverage :=
+  { sec := UsLaw.Usc.T25.«s99»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T25.«s99», "", none⟩, rules := [{ kind := .power, who := "Commissioner of Indian Affairs", what := "advertise for bids and enter into advance contracts", quote := "authorized to advertise in the spring of each" },
+        { kind := .duty, who := "Commissioner of Indian Affairs", what := "include non-liability clause if Congress fails to appropriate", quote := "shall contain a clause that no deliveries shall" }] }],
+    worded := [none] }
+
+noncomputable def all : List Coverage := [c_s5355, c_s5356, c_s5361, c_s5362, c_s5363, c_s5364, c_s5365, c_s5366, c_s5367, c_s5368, c_s5369, c_s5370, c_s5371, c_s5372, c_s5373, c_s5374, c_s5375, c_s5376, c_s5377, c_s5381, c_s5382, c_s5383, c_s5384, c_s5385, c_s5386, c_s5387, c_s5388, c_s5389, c_s5390, c_s5391, c_s5392, c_s5393, c_s5394, c_s5395, c_s5396, c_s5397, c_s5398, c_s5399, c_s5411, c_s5412, c_s5413, c_s5421, c_s5422, c_s5423, c_s5501, c_s5502, c_s5503, c_s5504, c_s5505, c_s5506, c_s56, c_s5601, c_s5602, c_s5611, c_s5612, c_s5613, c_s5614, c_s5615, c_s5631, c_s5632, c_s5633, c_s5634, c_s5635, c_s5636, c_s5701, c_s5702, c_s5703, c_s5704, c_s5705, c_s58, c_s5801, c_s5802, c_s5803, c_s5804, c_s5805, c_s5806, c_s5807, c_s59, c_s5901, c_s5902, c_s5903, c_s6, c_s60, c_s61, c_s62, c_s63, c_s64, c_s65, c_s66, c_s7, c_s71, c_s8, c_s81, c_s81a, c_s81b, c_s82, c_s82a, c_s85, c_s86, c_s88, c_s9, c_s97, c_s98, c_s99]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s5309, c_s5310, c_s5321, c_s5322, c_s5323, c_s5324, c_s5325, c_s5326, c_s5327, c_s5328, c_s5329, c_s5330, c_s5331, c_s5332, c_s5341, c_s5342, c_s5343, c_s5344, c_s5345, c_s5346, c_s5347, c_s5348].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s5351, c_s5352, c_s5353, c_s5354, c_s5355, c_s5356, c_s5361, c_s5362, c_s5363, c_s5364, c_s5365, c_s5366, c_s5367, c_s5368].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s5369, c_s5370, c_s5371, c_s5372, c_s5373, c_s5374, c_s5375, c_s5376, c_s5377, c_s5381, c_s5382, c_s5383, c_s5384, c_s5385, c_s5386, c_s5387, c_s5388, c_s5389, c_s5390, c_s5391, c_s5392, c_s5393, c_s5394, c_s5395, c_s5396, c_s5397, c_s5398, c_s5399, c_s5411].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s5412, c_s5413, c_s5421, c_s5422, c_s5423, c_s5501, c_s5502, c_s5503, c_s5504, c_s5505, c_s5506, c_s5601, c_s5602, c_s5611, c_s5612, c_s5613, c_s5614, c_s5615, c_s5631, c_s5632, c_s5633, c_s5634, c_s5635, c_s5636].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok4 : [c_s5701, c_s5702, c_s5703, c_s5704, c_s5705, c_s5801, c_s5802, c_s5803, c_s5804, c_s5805, c_s5806, c_s5807, c_s5901, c_s5902].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok5 : [c_s5903].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s5355, c_s5356, c_s5361, c_s5362, c_s5363, c_s5364, c_s5365, c_s5366, c_s5367, c_s5368].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s5369, c_s5370, c_s5371, c_s5372, c_s5373, c_s5374, c_s5375, c_s5376, c_s5377, c_s5381, c_s5382, c_s5383, c_s5384, c_s5385, c_s5386, c_s5387, c_s5388, c_s5389, c_s5390, c_s5391, c_s5392, c_s5393, c_s5394, c_s5395, c_s5396, c_s5397, c_s5398, c_s5399, c_s5411].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s5412, c_s5413, c_s5421, c_s5422, c_s5423, c_s5501, c_s5502, c_s5503, c_s5504, c_s5505, c_s5506, c_s56, c_s5601, c_s5602, c_s5611, c_s5612, c_s5613, c_s5614, c_s5615, c_s5631, c_s5632, c_s5633, c_s5634, c_s5635, c_s5636].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s5701, c_s5702, c_s5703, c_s5704, c_s5705, c_s58, c_s5801, c_s5802, c_s5803, c_s5804, c_s5805, c_s5806, c_s5807, c_s59, c_s5901, c_s5902].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok4 : [c_s5903, c_s6, c_s60, c_s61, c_s62, c_s63, c_s64, c_s65, c_s66, c_s7, c_s71, c_s8, c_s81, c_s81a, c_s81b, c_s82, c_s82a, c_s85, c_s86, c_s88, c_s9, c_s97, c_s98, c_s99].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T25.N9

@@ -1,3015 +1,1372 @@
 import UsLaw.Kernel.Norm
+import UsLaw.Cfr.T17.S4
+import UsLaw.Cfr.T33.A0
 import UsLaw.Cfr.T33.S13
+import UsLaw.Cfr.T33.S7
+import UsLaw.Usc.T15.S8
+import UsLaw.Usc.T16.S0
+import UsLaw.Usc.T16.S1
 import UsLaw.Usc.T16.S11
-import UsLaw.Usc.T25.S7
+import UsLaw.Usc.T16.S14
+import UsLaw.Usc.T16.S4
+import UsLaw.Usc.T18.S0
+import UsLaw.Usc.T2.S5
+import UsLaw.Usc.T26.S0
+import UsLaw.Usc.T26.S2
+import UsLaw.Usc.T26.S3
+import UsLaw.Usc.T29.S3
+import UsLaw.Usc.T31.S0
 import UsLaw.Usc.T33.S0
-import UsLaw.Usc.T33.S1
 import UsLaw.Usc.T33.S3
-import UsLaw.Usc.T42.S9
-import UsLaw.Usc.T43.S3
-import UsLaw.Usc.T46.S0
-import UsLaw.Usc.T5.S0
+import UsLaw.Usc.T42.S12
+import UsLaw.Usc.T42.S19
+import UsLaw.Usc.T42.S20
+import UsLaw.Usc.T42.S24
+import UsLaw.Usc.T42.S27
+import UsLaw.Usc.T42.S29
+import UsLaw.Usc.T42.S30
+import UsLaw.Usc.T54.S0
+import UsLaw.Usc.T7.S6
 
 namespace UsLaw.Rules.Cfr.T33.N13
 open UsLaw
 
-noncomputable def c_s207_170b : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s207.170b»,
+noncomputable def c_s385_6 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s385.6»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s207.170b», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or agency", what := "open navigation lock on demand during specified hours", quote := "lock shall be opened upon demand" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.170b», "b", some 1⟩, rules := [{ kind := .duty, who := "owner", what := "place designated signs at each side of lock", quote := "place signs, of such size and" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T33.«s385.6», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of the Army", what := "review and if necessary revise regulations of this part at least five-yearly", when := "at least every five years", quote := "review, and if necessary revise, the" },
+        { kind := .power, who := "Secretary of the Army", what := "review and revise regulations whenever necessary to attain Plan goals", quote := "review and revise the regulations of" },
+        { kind := .duty, who := "Secretary of the Army", what := "place notice in Federal Register upon initiating regulations review", when := "upon initiating review of regulations", quote := "place appropriate notice in the Federal" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s385.6», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary of the Army", what := "promulgate revisions after notice, public comment, specified concurrence and consultations", refs := [⟨UsLaw.Cfr.T33.«s385.6», "c", some 2⟩], quote := "promulgate any revisions to the regulations" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s385.6», "c", some 2⟩, rules := [{ kind := .duty, who := "Secretary of the Interior and Governor", what := "provide written concurrence or non-concurrence within 180 days of final revisions", exc := ["shorter period agreed to"], when := "within 180 days after provision", quote := "provide the Secretary of the Army" },
+        { kind := .effect, who := "revised programmatic regulations", what := "concurrency process of paragraph (b) deemed met", cond := ["failure to provide statement within specified time frame"], refs := [⟨UsLaw.Cfr.T33.«s385.6», "b", some 1⟩], quote := "failure to provide a written statement" }] }],
+    worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s207_170c : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s207.170c»,
+noncomputable def c_s385_7 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s385.7»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s207.170c», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or agency", what := "open navigation locks upon demand during specified hours", quote := "required to open the navigation locks" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.170c», "b", some 1⟩, rules := [{ kind := .duty, who := "owner or agency", what := "place designated signs at each side of locks", quote := "place signs, of such size and" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T33.«s385.7», "", none⟩, rules := [{ kind := .right, who := "public", what := "obtain concurrency statements from Corps Jacksonville District or designated website", quote := "concurrency statements can be obtained from" }] }],
+    worded := [none] }
 
-noncomputable def c_s207_170d : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s207.170d»,
+noncomputable def c_s385_8 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s385.8»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s207.170d», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or agency", what := "open navigation lock on demand during specified hours", quote := "lock shall be opened upon demand" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.170d», "b", some 1⟩, rules := [{ kind := .duty, who := "owner", what := "place designated signs at each side of lock", quote := "place signs, of such size and" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s207_175a : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s207.175a»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s207.175a», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or agency", what := "open navigation lock on demand during specified hours", quote := "lock shall be opened upon demand" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.175a», "b", some 1⟩, rules := [{ kind := .duty, who := "owner or agency", what := "place designated signs at each side of lock", quote := "place signs, of such size and" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s207_180 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s207.180»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s207.180», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.180», "a/1", some 1⟩, rules := [{ kind := .effect, who := "waterways", what := "section applies to described Gulf navigable waters", refs := [⟨UsLaw.Cfr.T33.«s207.180», "a/1", some 1⟩], quote := "The regulations in this section shall apply" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.180», "a/2", some 2⟩, rules := [{ kind := .effect, who := "locks and floodgates", what := "section applies to all described locks and floodgates", refs := [⟨UsLaw.Cfr.T33.«s207.180», "a/1", some 1⟩], quote := "All locks, floodgates, and appurtenant structures" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.180», "a/3", some 3⟩, rules := [{ kind := .effect, who := "structures", what := "section applies to bridges, wharves, and other structures", quote := "All bridges, wharves, and other structures" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.180», "a/4", some 4⟩, rules := [{ kind := .definition, who := "vessels", what := "floating craft other than rafts", quote := "The term “vessels” as used" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.180», "a/5", some 5⟩, rules := [{ kind := .definition, who := "raft", what := "assemblages of floating logs or timber fastened together", quote := "The term “raft” as used" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.180», "b", some 6⟩, rules := [{ kind := .duty, who := "District Engineers", what := "direct use, administration, and navigation of waterways", quote := "shall be under the direction of the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.180», "b/1", some 7⟩, rules := [{ kind := .effect, who := "U.S. District Engineer, Mobile, Ala.", what := "jurisdiction covers St. Marks River to Pearl River", scope := "St. Marks River to Pearl River", quote := "The St. Marks River, Fla., to" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.180», "b/2", some 8⟩, rules := [{ kind := .effect, who := "U.S. District Engineer, Vicksburg, Miss.", what := "jurisdiction covers Pearl River and tributaries", scope := "Pearl River and its tributaries", quote := "The Pearl River and its tributaries" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.180», "b/3", some 9⟩, rules := [{ kind := .effect, who := "U.S. District Engineer, New Orleans, La.", what := "jurisdiction covers Pearl River to Sabine River", scope := "Pearl River to Sabine River", quote := "From Pearl River, Mississippi and Louisiana" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.180», "b/4", some 10⟩, rules := [{ kind := .effect, who := "U.S. District Engineer, Galveston, Tex.", what := "jurisdiction covers Sabine River to Rio Grande", scope := "Sabine River to Rio Grande", quote := "The Sabine River, Louisiana and Texas" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.180», "c", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.180», "d/1", some 13⟩, rules := [{ kind := .definition, who := "lock", what := "locks, floodgates, appurtenant structures, and lock area", quote := "The term “lock” as used" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.180», "d/2", some 14⟩, rules := [{ kind := .definition, who := "lockmaster", what := "official in charge of operating lock or floodgate", quote := "The term “lockmaster” as used" },
-        { kind := .duty, who := "lockmaster", what := "immediately manage and enforce rules for lock", quote := "is responsible for the immediate management" },
-        { kind := .power, who := "lockmaster", what := "give necessary and appropriate orders in lock area", quote := "authorized to give all necessary and appropriate" },
-        { kind := .prohibition, who := "everyone", what := "cause movement of vessel within lock area", exc := ["instructed by lockmaster or authorized assistants"], quote := "no one shall cause any movement" },
-        { kind := .power, who := "lockmaster", what := "refuse lock passage to noncomplying vessels", quote := "may refuse passage through the lock" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.180», "d/3", some 15⟩, rules := [{ kind := .duty, who := "vessels desiring lock passage", what := "notify lockmaster by three long blasts or calls", when := "within a reasonable distance from lock", quote := "shall notify the lockmaster by three" },
-        { kind := .duty, who := "lockmaster", what := "reply with three long blasts or calls", when := "lock is ready for entrance", quote := "reply with three long blasts of" },
-        { kind := .duty, who := "lockmaster", what := "reply with four or more short distinct blasts", when := "lock is not ready for entrance", quote := "reply by four or more short," },
-        { kind := .duty, who := "lockmaster", what := "indicate permission to leave lock by one blast", quote := "Permission to leave the lock shall" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.180», "d/4", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.180», "d/4/i", some 17⟩, rules := [{ kind := .effect, who := "lock signals", what := "one green light indicates open; red indicates closed", when := "from sunset to sunrise", quote := "One green light shall indicate the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.180», "d/4/ii", some 18⟩, rules := [{ kind := .duty, who := "lock personnel", what := "display discs identical to light signals from mast", when := "from sunrise to sunset", refs := [⟨UsLaw.Cfr.T33.«s207.180», "d/4/i", some 17⟩], quote := "Large discs, identical in color and" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.180», "d/5", some 19⟩, rules := [{ kind := .duty, who := "locks", what := "monitor VHF Channel 14 and/or AM-2738 kHz continuously", quote := "Locks will monitor continuously VHF—Channel 14" },
-        { kind := .duty, who := "radio-equipped vessel", what := "advise lock by radio immediately upon arrival", when := "upon arrival at a lock", quote := "will immediately advise the lock by" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.180», "d/6", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.180», "d/6/i", some 21⟩, rules := [{ kind := .effect, who := "vessels", what := "locking order: Government, passenger, commercial, rafts, pleasure", quote := "The order of precedence for locking" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.180», "d/6/ii", some 22⟩, rules := [{ kind := .effect, who := "vessels", what := "vessel arriving first locked through first", quote := "arriving first at a lock will" },
-        { kind := .effect, who := "vessels", what := "vessel at water chamber elevation locked first", when := "vessels approach simultaneously from opposite directions", quote := "approaching at the same elevation as" },
-        { kind := .power, who := "lockmaster", what := "depart from normal locking precedence order", refs := [⟨UsLaw.Cfr.T33.«s207.180», "d/6/i", some 21⟩], quote := "authorized to depart from the normal" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.180», "d/6/iii", some 23⟩, rules := [{ kind := .permission, who := "lockmaster", what := "expedite pleasure boats by locking with commercial craft", exc := ["vessels carrying dangerous cargoes under 46 CFR 146"], quote := "may be expedited by locking them" },
-        { kind := .duty, who := "lockmaster", what := "make separate lockage after reasonable time", cond := ["no combined lockage made within 3 lockages"], quote := "separate lockage shall be made." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.180», "d/7", some 24⟩, rules := [{ kind := .prohibition, who := "vessel or tow", what := "enter or exit lock before being signaled", quote := "No vessel or tow shall enter" },
-        { kind := .duty, who := "awaiting vessels or tows", what := "not obstruct navigation and remain at safe distance", when := "awaiting turn", quote := "must not obstruct navigation and must" },
-        { kind := .duty, who := "masters and pilots", what := "enter or exit lock with reasonable promptness", when := "after receiving proper signal", quote := "shall enter or exit from a" },
-        { kind := .duty, who := "vessel masters", what := "provide sufficient men to assist locking operation", cond := ["deemed necessary by lockmaster"], quote := "Masters of vessels shall provide sufficient" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.180», "d/8", some 25⟩, rules := [{ kind := .duty, who := "vessels or tows", what := "enter and exit locks under sufficient control", quote := "shall enter and exit from locks" },
-        { kind := .duty, who := "vessels", what := "equip with and use suitable fenders and lines", quote := "Vessels shall be equipped with and" },
-        { kind := .prohibition, who := "vessels", what := "meet or pass between walls or lock approaches", quote := "Vessels shall not meet or pass" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.180», "d/9", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.180», "d/9/i", some 27⟩, rules := [{ kind := .prohibition, who := "vessels in sinking condition", what := "enter locks or approach channels", quote := "Vessels in a sinking condition." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.180», "d/9/ii", some 28⟩, rules := [{ kind := .prohibition, who := "leaking or spilling vessels", what := "enter locks or approach channels", quote := "Vessels leaking or spilling cargo." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.180», "d/9/iii", some 29⟩, rules := [{ kind := .prohibition, who := "vessels lacking required draft clearance", what := "enter locks or approach channels", quote := "Vessels not having a draft of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.180», "d/9/iv", some 30⟩, rules := [{ kind := .prohibition, who := "dangerously loaded vessels", what := "enter locks or approach channels", quote := "liable to damage the structure." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.180», "d/9/v", some 31⟩, rules := [{ kind := .prohibition, who := "vessels with hanging or dragging chains", what := "enter locks or approach channels", quote := "Vessels having chains, links, or" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.180», "d/9/vi", some 32⟩, rules := [{ kind := .duty, who := "vessels with dangerous cargo", what := "have hatch covers in place and securely fastened", quote := "must have the hatch covers in" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.180», "d/10", some 33⟩, rules := [{ kind := .effect, who := "tows locking in sections", what := "allowed only two consecutive lockages", cond := ["other vessels waiting for lockage"], exc := ["decided otherwise by lockmaster"], quote := "allowed only two consecutive lockages if" },
-        { kind := .duty, who := "lock personnel", what := "make lockages both ways alternately whenever practicable", cond := ["other tows waiting above and below"], quote := "lockages will be made both ways" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.180», "d/11/i", some 35⟩, rules := [{ kind := .duty, who := "vessels and tows", what := "moor where directed by bow, stern, spring lines", when := "in a lock", quote := "shall be moored where directed by" },
-        { kind := .prohibition, who := "vessels and tows", what := "let go lines before exit signal given", when := "in a lock", quote := "lines shall not be let go" },
-        { kind := .prohibition, who := "everyone", what := "tie to lock ladders", when := "in a lock", quote := "Tying to the lock ladders is" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.180», "d/11/ii", some 36⟩, rules := [{ kind := .prohibition, who := "vessels or tows", what := "moor near lock approaches", exc := ["awaiting lockage"], quote := "Mooring near the approaches to locks" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.180», "d/12", some 37⟩, rules := [{ kind := .duty, who := "assisting personnel", what := "follow direction of official on duty at lock", quote := "personnel assisting in the lockage of" },
-        { kind := .prohibition, who := "everyone", what := "operate gates, valves, accessories, or controls", exc := ["under lockmaster's direction"], quote := "No gates, valves or other accessories" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.180», "d/13", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.180», "d/14", some 39⟩, rules := [{ kind := .duty, who := "raft operators", what := "lock rafts through as directed by lockmaster", quote := "Rafts shall be locked through as" },
-        { kind := .prohibition, who := "lockmaster", what := "lock raft not constructed per paragraph (f)", refs := [⟨UsLaw.Cfr.T33.«s207.180», "ii/1", some 43⟩], quote := "No raft will be locked that" },
-        { kind := .duty, who := "person in charge of raft", what := "register with lockmaster immediately upon arriving", when := "desiring lockage", quote := "shall register with the lockmaster immediately" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.180», "e/1", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.180», "ii", some 42⟩, rules := [{ kind := .permission, who := "tows up to 74 feet wide", what := "operate on designated portions of Algiers and Harvey", amt := "74 feet", scope := "Algiers Canal; Harvey Canal mile 0-6", quote := "tows 74 feet in width will" },
-        { kind := .duty, who := "tows over 55 feet wide", what := "obtain canal clearance before entering Algiers or Harvey", amt := "55 feet", quote := "will obtain clearance from the lockmaster" },
-        { kind := .duty, who := "overwidth tows", what := "report clearing canal and rearrange to prescribed dimensions", when := "immediately upon leaving canal", quote := "will report clearing Algiers or Harvey" },
-        { kind := .duty, who := "lockmaster", what := "withhold permission for overwidth tows until opposing clear", amt := "55 feet", quote := "lockmaster will withhold permission for additional" },
-        { kind := .prohibition, who := "vessels or tows", what := "navigate drawbridge before movable span is fully opened", quote := "shall not navigate through a drawbridge" },
-        { kind := .prohibition, who := "overhanging vessels or tows", what := "enter narrow parts without District Engineer approval", quote := "shall not enter or pass through" },
-        { kind := .duty, who := "passing vessels", what := "give proper signals and pass per Rules of Road", quote := "Passing vessels shall give the proper" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.180», "ii/1", some 43⟩, rules := [{ kind := .permission, who := "rafts", what := "navigate waterway only if properly and securely assembled", quote := "Rafts will be permitted to navigate" },
-        { kind := .duty, who := "raft operators", what := "secure each raft to prevent loss or sinking", quote := "Each raft shall be so secured" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.180», "ii/2", some 44⟩, rules := [{ kind := .duty, who := "rafts", what := "carry sufficient men for proper management", quote := "All rafts shall carry sufficient men" },
-        { kind := .duty, who := "raft owner", what := "remove loose logs broken from raft from waterway", quote := "responsibility of the owner to remove" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.180», "ii/3", some 45⟩, rules := [{ kind := .permission, who := "raft operators", what := "build, assemble, or break up raft within waterway", cond := ["work will not restrict waterway use"], quote := "Building, assembling, or breaking up of" },
-        { kind := .duty, who := "raft operators", what := "clear loose logs from work area", quote := "work area must be cleared of" },
-        { kind := .duty, who := "vessel master", what := "report accident to lockmaster or bridgetender", when := "damage done to federally owned structure", quote := "shall report the accident to the" },
-        { kind := .duty, who := "vessel master", what := "report damage to aids or nonfederal bridges", refs := [⟨UsLaw.Cfr.T33.«s207.180», "ii/3", some 45⟩], quote := "must be reported to the Commander," },
-        { kind := .duty, who := "waterway users", what := "report to District Engineer accident obstructing navigation", when := "earliest possible date", quote := "shall report to the District Engineer" },
-        { kind := .duty, who := "waterway users", what := "furnish name, location, and owner info for accident", quote := "information to be furnished the District" },
-        { kind := .duty, who := "sunken vessel owner", what := "properly mark vessel as soon as practicable", when := "after sinking", quote := "owner of a sunken vessel shall" },
-        { kind := .prohibition, who := "everyone", what := "trespass on or injure United States waterway property", quote := "Trespass on or injury to waterway" },
-        { kind := .prohibition, who := "everyone", what := "conduct business, trade, or land freight on Government", exc := ["permission of the District Engineer"], quote := "No business, trading, or landing of" },
-        { kind := .power, who := "District Engineer", what := "establish policy for mooring, crews, supplies, emergency repairs", cond := ["navigation is not impeded thereby"], quote := "District Engineer may establish policy pertaining" },
-        { kind := .effect, who := "vessel owners and operators", what := "liability for damage to waterway or structures unaffected", quote := "regulations of this section will not" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 35, some 36, some 37, some 38, some 39, some 41, some 42, some 43, some 44, some 45] }
-
-noncomputable def c_s207_185 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s207.185»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s207.185», "a", some 0⟩, rules := [{ kind := .duty, who := "noncommercial craft", what := "lock through only at 6:00, 11:45, 6:30", exc := ["cases of emergency", "room in commercial lockage"], when := "March 15 to September 15", scope := "Beaumont Navigation District Lock", quote := "locked through only at 6:00 and" },
-        { kind := .permission, who := "noncommercial craft", what := "pass through whenever lockage made for commercial boat", cond := ["room in the lock"], quote := "other craft may likewise pass through" },
-        { kind := .duty, who := "lock personnel", what := "make lockages in accordance with § 207.180", exc := ["March 15 to September 15"], refs := [⟨UsLaw.Cfr.T33.«s207.180», "", none⟩], quote := "lockages shall be made in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.185», "b", some 1⟩, rules := [{ kind := .power, who := "lock tender", what := "judge whether boat is commercial or pleasure boat", quote := "lock tender or one in charge" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s207_187 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s207.187»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s207.187», "a", some 0⟩, rules := [{ kind := .effect, who := "regulations", what := "apply to Brazos Floodgates, Colorado Locks, tributary channel", scope := "Mile 400.8 and 441.5 west Harvey", quote := "regulations in this section shall apply" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.187», "b", some 1⟩, rules := [{ kind := .definition, who := "current", what := "velocity of flow of water in river", amt := "statute miles per hour", quote := "term current means the velocity of" },
-        { kind := .definition, who := "head differential", what := "water level difference between river and waterway", amt := "measured in feet", quote := "term “head differential” means the difference" },
-        { kind := .definition, who := "Lockmaster", what := "official in charge of floodgates or locks", quote := "term “Lockmaster” means the official in" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.187», "c", some 2⟩, rules := [{ kind := .duty, who := "lock personnel", what := "open floodgates and locks for passage", cond := ["current < 2 mph", "head differential < 0.7 foot"], amt := "2 miles per hour, 0.7 foot", quote := "opened for the passage of single" },
-        { kind := .duty, who := "lock personnel", what := "operate Colorado River locks using riverside gates", cond := ["head differential is less than 0.7"], amt := "0.7 foot", quote := "operated as floodgates, using only the" },
-        { kind := .effect, who := "vessels", what := "passage limited to single or two empty barges", cond := ["current > 2 mph", "head differential limits met"], amt := "2 miles per hour, 0.7 foot, 1.8 feet", quote := "passage shall be afforded only for" },
-        { kind := .effect, who := "two abreast barges", what := "considered as one barge", cond := ["combined width is 55 feet or less"], amt := "55 feet", quote := "considered as one barge." },
-        { kind := .effect, who := "barge section", what := "considered as one barge", exc := ["rake section attached to single box"], quote := "Each section of an integrated barge" },
-        { kind := .duty, who := "person in charge of vessel", what := "determine whether safe passage can be effected", quote := "responsibility of the master, pilot or" },
-        { kind := .duty, who := "person in charge of vessel", what := "delay passage until conditions improve and crossing assured", cond := ["conditions are not favorable"], quote := "passage shall be delayed until conditions" },
-        { kind := .duty, who := "lock personnel", what := "close Brazos River Floodgates to navigation", cond := ["head differential exceeds 1.8 feet"], amt := "1.8 feet", quote := "closed to navigation when the head" },
-        { kind := .duty, who := "lock personnel", what := "close Colorado River Locks to navigation", cond := ["river current exceeds critical velocity"], quote := "closed to navigation when the current" },
-        { kind := .duty, who := "lock personnel", what := "close floodgates or locks to navigation", cond := ["District Engineer deems required for protection/maintenance"], quote := "closed to navigation when in the" },
-        { kind := .duty, who := "vessels awaiting passage", what := "moor parallel and close to bank at facilities", when := "floodgates or locks closed", quote := "Vessels awaiting passage shall be moored" },
-        { kind := .duty, who := "barges", what := "moor fore and aft to separate mooring facilities", amt := "2 lines", quote := "Barges shall be moored fore and" },
-        { kind := .prohibition, who := "vessels", what := "beach in lieu of mooring", quote := "Beaching of vessels in lieu of" },
-        { kind := .duty, who := "vessels making fast", what := "notify Lockmaster of number of each facility used", quote := "vessels making fast to them shall" },
-        { kind := .effect, who := "floodgates and locks", what := "equipped with VHF-FM radio channels 12, 13, 14, 16", quote := "transmitting and receiving on VHF—FM Channels" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.187», "ii", some 3⟩, rules := [{ kind := .effect, who := "floodgates and locks", what := "equipped with telephone facilities", quote := "floodgates and locks are equipped with" },
-        { kind := .effect, who := "arrival posts", what := "established on approaches with alternate red-white bands", amt := "10 feet high, 10 inches diameter", quote := "Arrival posts 10 feet high and" },
-        { kind := .duty, who := "vessels", what := "determine arrival at floodgates or locks per § 207.180(d)(4)", refs := [⟨UsLaw.Cfr.T33.«s207.180», "d/4", some 16⟩], quote := "Arrival at the floodgates or locks" },
-        { kind := .duty, who := "vessels navigating Colorado River", what := "signal Lockmaster by two long blasts", when := "1/4 to 1/2 mile from crossing", amt := "0.25 to 0.5 mile", quote := "give notice to the Lockmaster by" },
-        { kind := .duty, who := "Lockmaster", what := "reply with two long blasts and display green", when := "locks and crossing clear of vessels", quote := "reply by two long and distinct" },
-        { kind := .duty, who := "Lockmaster", what := "reply with four short blasts and display red", when := "vessels in river crossing or locks", quote := "reply by four or more short" },
-        { kind := .duty, who := "Lockmaster", what := "signal two long blasts and green light", when := "locks and crossing become clear of vessels", quote := "lockmaster shall indicate to the waiting" },
-        { kind := .duty, who := "lock personnel", what := "sound long and short blast every 30 seconds", when := "red light obscured by fog, mist, rain", amt := "30 seconds", quote := "audible signal consisting of a long" },
-        { kind := .duty, who := "vessels navigating Colorado River", what := "obey stop signs one-fourth mile from GIWW", amt := "0.25 mile", quote := "These signs must be obeyed." }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s385.8», "a", some 0⟩, rules := [{ kind := .purpose, who := "Comprehensive Everglades Restoration Plan", what := "framework for modifications and operational changes to South Florida Project", quote := "CERP) is a framework for modifications" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s385.8», "b", some 1⟩, rules := [{ kind := .duty, who := "Corps of Engineers and non-Federal sponsors", what := "implement Plan in consultation with specified entities to ensure water protection", quote := "implement the Plan, as authorized by" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s385.8», "c", some 2⟩, rules := [{ kind := .duty, who := "Corps of Engineers and non-Federal sponsors", what := "ensure Project Implementation Reports identify water dedicated to natural system", quote := "identify the appropriate quantity, timing, and" },
+        { kind := .duty, who := "South Florida Water Management District or Florida Department of Environmental Protection", what := "make sufficient water reservations under State law before permitting consumptive use", when := "before water is permitted for consumptive use", quote := "make sufficient reservations of water for" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s385.8», "d", some 3⟩, rules := [{ kind := .duty, who := "Corps of Engineers and non-Federal sponsors", what := "implement Plan to continuously improve expected performance level based on new information", quote := "implement the Plan in a manner" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s207_20 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s207.20»,
+noncomputable def c_s385_9 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s385.9»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s207.20», "a", some 0⟩, rules := [{ kind := .definition, who := "canal", what := "limits from Canal Station Minus 100 to Cleveland Ledge Light", quote := "canal, including approaches, extends from" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.20», "b/1", some 2⟩, rules := [{ kind := .power, who := "Division Engineer or Engineer-In-Charge", what := "supervise waterway movement and operations and prescribe vessel dimension rules", quote := "shall be under the supervision of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.20», "b/2", some 3⟩, rules := [{ kind := .duty, who := "vessels transiting the canal", what := "obey orders of the marine traffic controller", quote := "Vessels transiting the canal must obey" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.20», "b/3", some 4⟩, rules := [{ kind := .other, who := "U.S. government", what := "tugs stationed at West Boat Basin and patrol vessel manned 24-hours", quote := "tugs stationed at the West Boat" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.20», "c", some 5⟩, rules := [{ kind := .other, who := "marine traffic controller", what := "on duty 24 hours a day in traffic control center", quote := "marine traffic controller on duty 24" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.20», "c/1", some 6⟩, rules := [{ kind := .procedure, who := "vessels communicating by radio", what := "call controller on channel 16, switch to 12 or 14", quote := "call the traffic controller on channel" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.20», "c/2", some 7⟩, rules := [{ kind := .procedure, who := "caller", what := "call (617) 759-4431 for telephone communications", quote := "telephone communications with the traffic controller" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.20», "c/3", some 8⟩, rules := [{ kind := .duty, who := "vessels", what := "maintain radio guard on Marine VHF-FM channel 13 during canal passage", quote := "maintain a radio guard on Marine" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.20», "c/4", some 9⟩, rules := [{ kind := .effect, who := "radio communications in canal vicinity", what := "tape recorded for future reference", quote := "tape recorded for future reference" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.20», "d", some 10⟩, rules := [{ kind := .permission, who := "adequately powered and seaworthy vessels", what := "pass through canal subject to depth, width, and clearance limits", quote := "open for passage to all adequately" },
-        { kind := .prohibition, who := "vessel having greater draft forward than aft", what := "transit the canal", quote := "No vessel having a greater draft" },
-        { kind := .duty, who := "craft of low power and wind driven", what := "have and use auxiliary power during passage throughout canal", refs := [⟨UsLaw.Cfr.T33.«s207.20», "a", some 0⟩], quote := "required to have and use auxiliary" },
-        { kind := .duty, who := "low powered vessels", what := "await slack water or favorable current for canal transit", quote := "required to await slack water or" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.20», "e/1", some 12⟩, rules := [{ kind := .duty, who := "tows", what := "be made-up outside canal entrances", quote := "Tows shall be made-up outside" },
-        { kind := .duty, who := "vessels towing vessels without rudder", what := "use two lines or a bridle and one tow line", quote := "use two lines or a bridle" },
-        { kind := .duty, who := "tow lines of hawsers", what := "be hauled as short as practicable for safe handling", quote := "hauled as short as practicable for" },
-        { kind := .prohibition, who := "towboat", what := "enter waterway with more than two barges in tow", exc := ["prior approval is granted by Engineer-In-Charge"], quote := "No towboat will be allowed to" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.20», "e/2", some 13⟩, rules := [{ kind := .duty, who := "pontoon rafts", what := "not exceed length 600 feet or width 100 feet", amt := "max 600 feet, max 100 feet", quote := "maximum length of pontoon rafts using" },
-        { kind := .duty, who := "pontoon rafts exceeding 200 feet in length", what := "have additional tug on stern", amt := "> 200 feet", quote := "have an additional tug on the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.20», "e/3", some 14⟩, rules := [{ kind := .duty, who := "dead ships", what := "transit canal during daylight hours with sufficient tugs", quote := "transit the canal during daylight hours" },
-        { kind := .prohibition, who := "dead ship", what := "enter canal", exc := ["prior approval is granted by Engineer-In-Charge"], quote := "dead ship will not be allowed" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.20», "f", some 15⟩, rules := [{ kind := .duty, who := "master or pilot of vessel carrying dangerous cargoes", what := "notify Marine Traffic Controller prior to entering canal", quote := "notify the Marine Traffic Controller prior" },
-        { kind := .definition, who := "dangerous cargoes", what := "items in 33 CFR 126.10 bulk, Class A explosives, LNG, LPG", quote := "Dangerous cargoes are defined as those" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.20», "f/1", some 16⟩, rules := [{ kind := .duty, who := "vessels carrying dangerous cargoes", what := "have sufficient horsepower or wait for favorable current conditions", quote := "horsepower to overcome tidal currents" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.20», "f/2", some 17⟩, rules := [{ kind := .duty, who := "vessels carrying dangerous cargoes", what := "transit during daylight hours", quote := "Transits will be during daylight hours" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.20», "f/3", some 18⟩, rules := [{ kind := .prohibition, who := "vessels carrying dangerous cargoes", what := "transit when visibility is unstable or less than 2 miles", amt := "2 miles", quote := "No transit will be permitted when" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.20», "f/4", some 19⟩, rules := [{ kind := .duty, who := "vessels carrying dangerous cargoes", what := "await a clear canal for passage", quote := "Transits must await a clear canal" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.20», "g/1", some 21⟩, rules := [{ kind := .permission, who := "vessels under 65 feet in length", what := "enter canal without obtaining clearance", amt := "< 65 feet", quote := "enter the canal without obtaining clearance" },
-        { kind := .duty, who := "craft in canal", what := "make complete passage through canal", exc := ["excursion craft coordinated with controller"], quote := "required to make a complete passage" },
-        { kind := .prohibition, who := "all vessels", what := "proceed beyond stop signs when railroad bridge span is closed", when := "railroad bridge span closed", quote := "directed not to proceed beyond the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.20», "g/2", some 22⟩, rules := [{ kind := .prohibition, who := "vessels 65 feet in length and over", what := "enter canal until clearance is obtained by radio", amt := ">= 65 feet", refs := [⟨UsLaw.Cfr.T33.«s207.20», "c", some 5⟩], quote := "shall not enter the canal until" },
-        { kind := .duty, who := "vessel delayed or stopped at designated basins or bulkhead", what := "obtain second clearance prior to continuing passage", quote := "second clearance must be obtained prior" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.20», "g/3", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.20», "g/3/i", some 24⟩, rules := [{ kind := .effect, who := "vessels owned or operated by United States", what := "first priority for canal clearance", quote := "First—To vessels owned or operated by" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.20», "g/3/ii", some 25⟩, rules := [{ kind := .effect, who := "passenger vessels", what := "second priority for canal clearance", quote := "Second—To passenger vessels" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.20», "g/3/iii", some 26⟩, rules := [{ kind := .effect, who := "tankers and barges at Canal Electric Terminal", what := "third priority for canal clearance", quote := "Third—To tankers and barges docking" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.20», "g/3/iv", some 27⟩, rules := [{ kind := .effect, who := "merchant vessels, towboats, fishing, pleasure, and miscellaneous craft", what := "fourth priority for canal clearance", quote := "Fourth—To merchant vessels, towboats, commercial" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.20», "g/4", some 28⟩, rules := [{ kind := .prohibition, who := "vessels carrying flammable or combustible cargoes", what := "pass through canal when visibility is less than 1/2 mile", amt := "1/2 mile", quote := "restricted from passage through the canal" },
-        { kind := .permission, who := "other vessels", what := "transit canal in thick weather by radar with controller clearance", quote := "transit the canal in thick weather" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.20», "h", some 29⟩, rules := [{ kind := .effect, who := "traffic lights", what := "apply to all vessels 65 feet in length and over", amt := ">= 65 feet", quote := "apply to all vessels 65 feet" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.20», "h/1", some 30⟩, rules := [{ kind := .permission, who := "westbound vessels", what := "proceed westward through canal when green light is on", when := "green light is on", quote := "vessels may proceed westward through" },
-        { kind := .duty, who := "westbound vessels 65 feet and over", what := "stop clear of Cape Cod Bay entrance when red light on", when := "red light is on", amt := ">= 65 feet", quote := "must stop clear of the Cape" },
-        { kind := .duty, who := "westbound vessels 65 feet and over drawing under 25 feet", what := "stop at East Mooring Basin when yellow light is on", when := "yellow light is on", amt := ">= 65 feet, < 25 feet draft", quote := "proceed as far as the East" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.20», "h/2", some 31⟩, rules := [{ kind := .permission, who := "eastbound vessels", what := "proceed eastward through canal when green light is on", when := "green light is on", quote := "vessels may proceed eastward through the" },
-        { kind := .duty, who := "eastbound vessels 65 feet and over drawing under 25 feet", what := "keep southerly of entrance buoys and use anchorage areas", when := "red light is on", amt := ">= 65 feet, < 25 feet draft", quote := "keep southerly of Hog Island Channel" },
-        { kind := .duty, who := "eastbound vessels drawing 25 feet and over", what := "lay to or anchor in vicinity of Buoy 11 until cleared", when := "red light is on", amt := ">= 25 feet draft", quote := "lay to or anchor in the" },
-        { kind := .duty, who := "eastbound vessels", what := "proceed through Hog Island Channel and stop at West Mooring Basin", when := "yellow light is on", quote := "proceed through Hog Island Channel as" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.20», "h/2/i", some 32⟩, rules := [{ kind := .procedure, who := "bridge operator", what := "sound two long blasts before lowering and one long blast before raising", quote := "sound two long blasts of an" },
-        { kind := .procedure, who := "bridge operator", what := "sound four short blasts when span cannot be raised immediately", quote := "danger signals of four short blasts" },
-        { kind := .procedure, who := "bridge operator", what := "sound four short blasts every two minutes when closed in fog", when := "lift span closed in fog", amt := "every 2 minutes", quote := "four short blasts sounded from the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.20», "j", some 33⟩, rules := [{ kind := .duty, who := "vessels", what := "pass mooring, boat basins, state pier, and plant at minimum speed", quote := "pass mooring and boat basin facilities" },
-        { kind := .duty, who := "vessels", what := "observe prescribed minimum running times for land cut and channel", quote := "following speed regulations must be observed" },
-        { kind := .duty, who := "vessels unable to transit land cut against 6.0 knot head current", what := "obtain helper tug at owner's expense or await favorable tide", amt := "max 2 hours 30 minutes", refs := [⟨UsLaw.Cfr.T33.«s207.20», "k", some 34⟩], quote := "obtain the assistance of a helper" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.20», "k/1", some 35⟩, rules := [{ kind := .duty, who := "vessels within limits of canal", what := "comply with applicable navigation rules", quote := "comply with applicable navigation rules" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.20», "k/2", some 36⟩, rules := [{ kind := .duty, who := "vessels within limits of canal", what := "comply with Coast Guard pilotage requirements", quote := "comply with the applicable requirements for" },
-        { kind := .duty, who := "vessels", what := "notify traffic controller of pilot's name before clearance to enter", quote := "notified of the name of the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.20», "k/3", some 37⟩, rules := [{ kind := .duty, who := "master of vessel", what := "notify controller as soon as emergency appears developing", quote := "notifying the marine traffic controller as" },
-        { kind := .power, who := "marine traffic controller", what := "require master to accept assistance of helper vessel in emergency", quote := "require the master to accept the" },
-        { kind := .right, who := "U.S. government", what := "seek compensation from vessel owners for assistance costs incurred", quote := "reserves the right to seek compensation" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.20», "k/4", some 38⟩, rules := [{ kind := .right, who := "vessels proceeding with current", what := "have right-of-way over vessels proceeding against current", quote := "have the right-of-way over those" },
-        { kind := .duty, who := "craft up to 65 feet in length", what := "not interfere with navigation of longer vessels", amt := "<= 65 feet", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.20», "k/5", some 39⟩, rules := [{ kind := .prohibition, who := "vessels", what := "pass another vessel proceeding in same direction", exc := ["leading low powered ship unable to make headway"], quote := "passing of one vessel by another" },
-        { kind := .prohibition, who := "vessels", what := "meet or pass at easterly end between Station Minus 40 and 60", exc := ["extreme emergency"], quote := "Meeting or passing of vessels at" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.20», "k/5/i", some 40⟩, rules := [{ kind := .duty, who := "vessel", what := "avoid meeting and passing", scope := "Sagamore Bridge", refs := [⟨UsLaw.Cfr.T33.«s207.20», "k/5", some 39⟩], quote := "Sagamore Bridge." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.20», "k/5/ii", some 41⟩, rules := [{ kind := .duty, who := "vessel", what := "avoid meeting and passing", scope := "Bourne Bridge", refs := [⟨UsLaw.Cfr.T33.«s207.20», "k/5", some 39⟩], quote := "Bourne Bridge." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.20», "k/5/iii", some 42⟩, rules := [{ kind := .duty, who := "vessel", what := "avoid meeting and passing", scope := "Railroad Bridge", refs := [⟨UsLaw.Cfr.T33.«s207.20», "k/5", some 39⟩], quote := "Railroad Bridge." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.20», "k/5/iv", some 43⟩, rules := [{ kind := .duty, who := "vessel", what := "avoid meeting and passing", scope := "Mass Maritime Academy", refs := [⟨UsLaw.Cfr.T33.«s207.20», "k/5", some 39⟩], quote := "Mass Maritime Academy." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.20», "k/6", some 44⟩, rules := [{ kind := .prohibition, who := "vessels and craft", what := "obstruct navigation by unnecessarily idling at low speed", quote := "obstruct navigation by unnecessarily idling at" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.20», "k/7", some 45⟩, rules := [{ kind := .prohibition, who := "vessels", what := "anchor in Cape Cod Canal Channel", exc := ["emergencies"], quote := "Anchoring in the Cape Cod Canal" },
-        { kind := .duty, who := "masters of vessels anchoring in or adjacent to canal channel", what := "immediately notify marine traffic controller", quote := "immediately notify the marine traffic controller" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.20», "k/8", some 46⟩, rules := [{ kind := .duty, who := "vessels mooring or anchoring at Sandwich bulkhead", what := "do so without obstructing vessel movements to and from facilities", quote := "not to obstruct or impede vessel" },
-        { kind := .prohibition, who := "vessels", what := "occupy Sandwich bulkhead facilities over 24 hours without controller permission", amt := "> 24 hours", quote := "permission to occupy them for periods" },
-        { kind := .prohibition, who := "vessels", what := "moor in West Boat Basin at Buzzards Bay", exc := ["in an emergency"], quote := "Mooring in the West Boat Basin" },
-        { kind := .prohibition, who := "craft utilizing East Boat Basin", what := "tie up at Corps float or block floating plant access", quote := "not permitted to tie up at" },
-        { kind := .duty, who := "unattended vessels or barges", what := "be securely tied with adequate lines or cables", quote := "securely tied with adequate lines or" },
-        { kind := .prohibition, who := "vessels", what := "be left unattended along face of government bulkhead", quote := "not be left unattended along the" },
-        { kind := .duty, who := "responsible person with movement authority", what := "remain onboard vessel at bulkhead at all times", quote := "remain onboard at all times" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.20», "l", some 47⟩, rules := [{ kind := .power, who := "Division Engineer or authorized representative", what := "supervise and direct removal of grounded, wrecked or damaged vessel", quote := "supervise and direct all operations that" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.20», "m", some 48⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.20», "n", some 49⟩, rules := [{ kind := .prohibition, who := "any person", what := "throw, pump, sweep refuse into canal or deposit on grounds", quote := "No oil or other allied liquids" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.20», "o", some 50⟩, rules := [{ kind := .prohibition, who := "any person", what := "trespass upon canal property", exc := ["authorized under paragraph (q)"], refs := [⟨UsLaw.Cfr.T33.«s207.20», "q", some 52⟩], quote := "trespass upon the canal property is" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.20», "p", some 51⟩, rules := [{ kind := .power, who := "Division Engineer or authorized representative", what := "establish rules and regulations governing use of canal bridges", quote := "establish rules and regulations governing the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.20», "q", some 52⟩, rules := [{ kind := .purpose, who := "Secretary of the Army", what := "provide public safe and healthful recreational opportunities in canal projects", quote := "policy of the Secretary of the" },
-        { kind := .other, who := "recreational users", what := "recreational use of canal and lands shall be at users risk", quote := "recreational use of the canal and" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.20», "ii", some 53⟩, rules := [{ kind := .prohibition, who := "project operators, lessees, licensees, and concessionaires", what := "discriminate based on sex, race, creed, color, or national origin", quote := "discriminate against any person or persons" },
-        { kind := .prohibition, who := "any person", what := "operate off-road vehicles on government lands except in designated areas", quote := "Operation of motor vehicles, motorcycles, minibikes" },
-        { kind := .prohibition, who := "any person", what := "swim, skin dive, snorkel, or scuba dive in canal", exc := ["diving authorized by Engineer-In-Charge for canal operations"], quote := "Swimming, skin diving, snorkeling, and" },
-        { kind := .prohibition, who := "any person", what := "camp overnight on government land", exc := ["in areas designated by Division Engineer"], quote := "Overnight tenting or camping on government" },
-        { kind := .permission, who := "persons", what := "fish with rod and line from banks on federal canal property", exc := ["in areas designated by Division Engineer"], quote := "fish with rod and line from" },
-        { kind := .prohibition, who := "any person", what := "fish or lobster by boat in canal between entrances", exc := ["by boat west of State Pier outside channel"], quote := "Fishing and lobstering by boat in" },
-        { kind := .permission, who := "any person", what := "hunt in accordance with federal and state game laws", quote := "Hunting is permitted in accordance with" },
-        { kind := .prohibition, who := "any person", what := "have open fires", exc := ["by special permission and continuously overseen"], quote := "No open fires will be allowed" },
-        { kind := .prohibition, who := "any person", what := "bring horses to camping, picnic, swimming beaches, or recreation areas", quote := "bring or have horses in camping" },
-        { kind := .prohibition, who := "any person", what := "bring pets into recreation areas", exc := ["penned, caged, or leashed up to 6 feet"], amt := "max 6 feet", quote := "bring dogs (except seeing eye dogs)" },
-        { kind := .power, who := "Division Engineer", what := "establish visiting hours schedule and close or restrict public use", quote := "establish a reasonable schedule of visiting" },
-        { kind := .prohibition, who := "any person", what := "operate audio device to unreasonably annoy, endanger, or affect canal traffic", quote := "operation or use of any audio" },
-        { kind := .prohibition, who := "any person", what := "possess loaded firearms, ammunition, weapons, or explosives", exc := ["law enforcement, hunting under rules, or written permission"], refs := [⟨UsLaw.Cfr.T33.«s207.20», "ii", some 53⟩], quote := "possession of loaded firearms, ammunition, projectile" },
-        { kind := .prohibition, who := "any person", what := "possess or use fireworks", exc := ["written permission received from Division Engineer"], quote := "possession or use of fireworks is" },
-        { kind := .prohibition, who := "any person", what := "destroy, injure, deface, or remove public property", exc := ["written permission of Division Engineer"], quote := "Destruction, injury, defacement or removal" },
-        { kind := .prohibition, who := "any person", what := "abandon personal property on project lands or waters", quote := "Abandonment of personal property is prohibited" },
-        { kind := .power, who := "Division Engineer", what := "impound unattended personal property after 24 hours and assess fee", amt := "24 hours", quote := "impounded and stored at a storage" },
-        { kind := .duty, who := "Division Engineer", what := "dispose of unclaimed personal property after required holding periods", amt := "$25, 120 days, 3 months", quote := "dispose of all lost, abandoned, or" },
-        { kind := .duty, who := "finder of abandoned or lost articles", what := "deposit article at Canal Administration office or with Canal ranger", quote := "deposited by the finder at the" },
-        { kind := .prohibition, who := "any person", what := "advertise by billboards, signs, markers, or audio devices", exc := ["written permission received from Division Engineer"], quote := "Advertising by the use of billboards" },
-        { kind := .prohibition, who := "any person", what := "engage in or solicit business", exc := ["written permission of Division Engineer"], quote := "engaging in or solicitation of business" },
-        { kind := .prohibition, who := "any person", what := "construct or place structure under, upon, or over project", exc := ["permit issued by Division Engineer"], quote := "construction or placing of any structure" },
-        { kind := .duty, who := "sponsor of special events", what := "obtain prior approval from Engineer-In-Charge", quote := "Prior approval must be obtained from" },
-        { kind := .prohibition, who := "sponsor of special event", what := "charge fee to public without written fee schedule approval", quote := "not be charged any fee by" },
-        { kind := .prohibition, who := "any person", what := "interfere with government employee in conduct of official canal duties", quote := "Interference with any government employee in" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53] }
+      { loc := ⟨UsLaw.Cfr.T33.«s385.9», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s385.9», "a", some 0⟩, rules := [{ kind := .procedure, who := "Corps of Engineers and non-Federal sponsors", what := "formulate, evaluate, and justify projects on next-added increment basis", quote := "formulated, evaluated, and justified based on" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s385.9», "b", some 1⟩, rules := [{ kind := .duty, who := "Corps of Engineers and non-Federal sponsors", what := "establish interim goals and consistent interim targets", refs := [⟨UsLaw.Cfr.T33.«s385.38», "", none⟩, ⟨UsLaw.Cfr.T33.«s385.39», "", none⟩], quote := "Interim goals shall be established in" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s385.9», "c", some 2⟩, rules := [{ kind := .duty, who := "Corps of Engineers and non-Federal sponsors", what := "seek continuous improvement of Plan through adaptive management process", quote := "Continuous improvement of the Plan shall" }] }],
+    worded := [none, some 0, some 1, some 2] }
 
-noncomputable def c_s207_200 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s207.200»,
+noncomputable def c_s386_1 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s386.1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s207.200», "a", some 0⟩, rules := [{ kind := .prohibition, who := "vessel or craft", what := "anchor over revetted banks of river", exc := ["great emergency"], quote := "no vessel or craft shall anchor" },
-        { kind := .prohibition, who := "floating plant", what := "land against revetment banks except regular landings", exc := ["launches and small craft", "emergency"], quote := "no floating plant other than launches" },
-        { kind := .duty, who := "vessels", what := "exercise every precaution to avoid revetment damage", quote := "every precaution to avoid damage to" },
-        { kind := .duty, who := "log raft operators", what := "construct, tie up, land without mattress or paving damage", quote := "performed in such a manner as" },
-        { kind := .effect, who := "District Engineers and President", what := "publish revetted area locations from time to time", quote := "will be published from time to" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.200», "b", some 1⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s386.1», "", none⟩, rules := [{ kind := .purpose, who := "Corps of Engineers", what := "establish process, policies, and procedures for administering WIFIA credit assistance", quote := "The purpose of this rule is" }] }],
+    worded := [none] }
+
+noncomputable def c_s386_10 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s386.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s386.10», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.10», "a/1", some 1⟩, rules := [{ kind := .duty, who := "project and borrower", what := "be creditworthy", quote := "The project and prospective borrower shall" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.10», "a/2", some 2⟩, rules := [{ kind := .duty, who := "project", what := "have eligible costs reasonably anticipated at $20M+", amt := ">= $20000000", quote := "A project shall have eligible project" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.10», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.10», "a/3/i", some 4⟩, rules := [{ kind := .duty, who := "Federal credit instrument", what := "be repayable from dedicated revenue sources", quote := "Shall be repayable, in whole or" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.10», "a/3/ii", some 5⟩, rules := [{ kind := .duty, who := "Federal credit instrument", what := "include rate covenant or coverage security feature", quote := "Shall include a rate covenant, coverage" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.10», "a/3/iii", some 6⟩, rules := [{ kind := .permission, who := "Federal credit instrument", what := "have lien on revenues subject to senior lien", quote := "May have a lien on revenues" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.10», "a/4", some 7⟩, rules := [{ kind := .duty, who := "entity", what := "ensure project undertaken is publicly sponsored", cond := ["entity is not state, local, or tribal"], quote := "the project that the entity is" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.10», "a/5", some 8⟩, rules := [{ kind := .duty, who := "prospective borrower", what := "develop O&M plan identifying adequate revenues", quote := "The prospective borrower shall have developed" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.10», "b", some 9⟩, rules := [{ kind := .permission, who := "Secretary", what := "accept general obligation or corporate promissory pledges", refs := [⟨UsLaw.Cfr.T33.«s386.10», "a/3", some 3⟩], quote := "the Secretary may accept general obligation" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.10», "c", some 10⟩, rules := [{ kind := .effect, who := "WIFIA eligibility requirements", what := "does not supersede other Federal law requirements", refs := [⟨UsLaw.Usc.T33.«s3907», "c", some 56⟩], quote := "nothing in section 3907(c)" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s386_11 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s386.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s386.11», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.11», "a", some 0⟩, rules := [{ kind := .effect, who := "Corps", what := "consider national or regional economic/public benefit significance", refs := [⟨UsLaw.Cfr.T33.«s386.11», "a/1", some 1⟩, ⟨UsLaw.Cfr.T33.«s386.11», "a/2", some 2⟩, ⟨UsLaw.Cfr.T33.«s386.11», "a/3", some 3⟩, ⟨UsLaw.Cfr.T33.«s386.11», "a/4", some 4⟩, ⟨UsLaw.Cfr.T33.«s386.11», "a/5", some 5⟩], quote := "The extent to which the project" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.11», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.11», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.11», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.11», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.11», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.11», "b", some 6⟩, rules := [{ kind := .effect, who := "Corps", what := "consider non-WIFIA public or private financing included", quote := "The extent to which the project" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.11», "c", some 7⟩, rules := [{ kind := .effect, who := "Corps", what := "consider likelihood assistance enables earlier project commencement", quote := "The likelihood that WIFIA credit assistance" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.11», "d", some 8⟩, rules := [{ kind := .effect, who := "Corps", what := "consider project use of new/innovative approaches", quote := "The extent to which the project" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.11», "e", some 9⟩, rules := [{ kind := .effect, who := "Corps", what := "consider budget authority required to fund instrument", quote := "The amount of budget authority required" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.11», "f", some 10⟩, rules := [{ kind := .effect, who := "Corps", what := "consider protection against extreme weather or environment", refs := [⟨UsLaw.Cfr.T33.«s386.11», "f/1", some 11⟩, ⟨UsLaw.Cfr.T33.«s386.11», "f/2", some 12⟩], quote := "The extent to which the project" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.11», "f/1", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.11», "f/2", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.11», "g", some 13⟩, rules := [{ kind := .effect, who := "Corps", what := "consider service to clean energy areas", quote := "The extent to which a project" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.11», "h", some 14⟩, rules := [{ kind := .effect, who := "Corps", what := "consider service to water resource challenge regions", refs := [⟨UsLaw.Cfr.T33.«s386.11», "h/1", some 15⟩, ⟨UsLaw.Cfr.T33.«s386.11», "h/2", some 16⟩, ⟨UsLaw.Cfr.T33.«s386.11», "h/3", some 17⟩, ⟨UsLaw.Cfr.T33.«s386.11», "h/4", some 18⟩, ⟨UsLaw.Cfr.T33.«s386.11», "h/5", some 19⟩], quote := "The extent to which a project" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.11», "h/1", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.11», "h/2", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.11», "h/3", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.11», "h/4", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.11», "h/5", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.11», "i", some 20⟩, rules := [{ kind := .effect, who := "Corps", what := "consider municipal, State, or regional priorities addressed", quote := "The extent to which the project" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.11», "j", some 21⟩, rules := [{ kind := .effect, who := "Corps", what := "consider readiness of project to proceed development", quote := "The readiness of the project to" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.11», "k", some 22⟩, rules := [{ kind := .effect, who := "Corps", what := "consider reduction in overall Federal contributions", quote := "The extent to which WIFIA credit" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.11», "l", some 23⟩, rules := [{ kind := .effect, who := "Corps", what := "consider service to economically disadvantaged communities", quote := "The extent to which the project" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
+
+noncomputable def c_s386_12 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s386.12»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s386.12», "a", some 0⟩, rules := [{ kind := .power, who := "Corps", what := "offer written term sheet or credit agreement", quote := "The Corps, after review and evaluation" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.12», "b", some 1⟩, rules := [{ kind := .effect, who := "term sheet execution", what := "does not commit Secretary to loan agreement", quote := "The issuance of a term sheet" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s207_249 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s207.249»,
+noncomputable def c_s386_13 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s386.13»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s207.249», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.249», "b", some 1⟩, rules := [{ kind := .duty, who := "lockmaster", what := "manage and control lock and lock area", quote := "charged with the immediate control and" },
-        { kind := .duty, who := "lockmaster", what := "insure compliance with laws and regulations", quote := "He shall insure that all laws," },
-        { kind := .power, who := "lockmaster", what := "give necessary orders to employees and persons", quote := "authorized to give all necessary orders" },
-        { kind := .prohibition, who := "any person", what := "cause movement of vessel except under lockmaster direction", quote := "No one shall cause any movement" },
-        { kind := .definition, who := "lock area", what := "area from downstream to upstream arrival posts", quote := "“lock area” is considered to extend" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.249», "ii", some 2⟩, rules := [{ kind := .power, who := "contract lock operator", what := "give orders and direction for lock operation", quote := "Contract lock operators shall give all" },
-        { kind := .prohibition, who := "any person", what := "cause movement of vessel except under operator direction", quote := "No one shall cause any movement of" },
-        { kind := .duty, who := "contract lock operator", what := "perform all duties of lockmasters except law enforcement", refs := [⟨UsLaw.Cfr.T33.«s207.249», "b", some 1⟩], quote := "All duties and responsibilities of the" },
-        { kind := .duty, who := "offsite government employee designated by Vicksburg District Engineer", what := "enforce all laws, rules, and regulations", quote := "responsibility for enforcing all laws, rules" },
-        { kind := .duty, who := "vessel desiring passage", what := "give notice by one long and one short blast", when := "not less than three-fourths mile from lock", quote := "give notice to the lockmaster by" },
-        { kind := .duty, who := "vessel carrying dangerous cargo desiring passage", what := "give notice by one long and two short blasts", when := "not less than three-fourths mile from lock", quote := "signal will be one long and" },
-        { kind := .duty, who := "lockmaster", what := "reply with one long blast", when := "lock is ready for entrance", quote := "reply with one long blast of" },
-        { kind := .duty, who := "lockmaster", what := "reply by four or more short distinct blasts", when := "lock is not ready for entrance", quote := "reply by four or more short," },
-        { kind := .duty, who := "lockmaster", what := "indicate permission to leave by one short blast", quote := "Permission to leave the lock shall" },
-        { kind := .definition, who := "distinct blast", what := "clearly audible blast of any length", quote := "distinct blast is defined as a" },
-        { kind := .definition, who := "long blast", what := "blast of from 4 to 6 seconds duration", quote := "long blast means a blast of" },
-        { kind := .definition, who := "short blast", what := "blast of about 1 second duration", quote := "short blast is of about 1" },
-        { kind := .duty, who := "vessel not equipped with sound signal desiring passage", what := "give notice by one long blast of wall horn", quote := "give notice to the lockmaster by" },
-        { kind := .permission, who := "vessel desiring passage", what := "activate horn by pulling properly marked chain or rope", quote := "horn may be activated by pulling" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.249», "ii/i", some 3⟩, rules := [{ kind := .effect, who := "one green light", what := "indicates lock is open to approaching navigation", quote := "One green light to indicate that" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.249», "ii/ii", some 4⟩, rules := [{ kind := .effect, who := "one red light", what := "indicates lock is not open to approaching navigation", quote := "One red light to indicate that" },
-        { kind := .duty, who := "vessels", what := "stand clear", cond := ["one red light is displayed"], quote := "Vessels shall stand clear." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.249», "ii/iii", some 5⟩, rules := [{ kind := .effect, who := "continuous flashing red light", what := "indicates traffic will bypass lock and pass over dam", scope := "Ouachita and Black Rivers", quote := "continuous flashing red light, visible upstream" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.249», "ii/iv", some 6⟩, rules := [{ kind := .effect, who := "lock operation", what := "ceases until water level falls", when := "water rises within 2 feet of wall top", scope := "Red River Locks and Dams", quote := "operation of the locks will cease" },
-        { kind := .prohibition, who := "vessel, tow, or raft", what := "attempt to navigate over lock or other structures", when := "high river stages", scope := "Red River Locks and Dams", quote := "No vessel, tow, or raft shall" },
-        { kind := .duty, who := "locks", what := "monitor Channel 16 at all times", quote := "Channel 16, frequency of 156.8 mhz), will be monitored" },
-        { kind := .effect, who := "radiotelephone communications", what := "do not affect sound or visual signal requirements", refs := [⟨UsLaw.Cfr.T33.«s207.249», "ii", some 2⟩, ⟨UsLaw.Cfr.T33.«s207.249», "ii/i", some 3⟩, ⟨UsLaw.Cfr.T33.«s207.249», "ii/ii", some 4⟩, ⟨UsLaw.Cfr.T33.«s207.249», "ii/iii", some 5⟩, ⟨UsLaw.Cfr.T33.«s207.249», "ii/iv", some 6⟩], quote := "shall in no way affect the" },
-        { kind := .effect, who := "vessel arriving first at lock", what := "locks through first", quote := "vessel arriving first at a lock" },
-        { kind := .effect, who := "simultaneously arriving vessel at same water elevation as chamber", what := "locks through first", quote := "approaching at the same elevation as" },
-        { kind := .duty, who := "lockmaster", what := "give precedence to US, passenger, commercial, rafts, pleasure craft", quote := "Precedence shall be given to vessels" },
-        { kind := .effect, who := "vessel arriving at or opposite arrival posts or markers", what := "considered as having arrived at the lock", refs := [⟨UsLaw.Cfr.T33.«s207.249», "ii/iv", some 6⟩], quote := "considered as having arrived at the" },
-        { kind := .power, who := "lockmaster", what := "prescribe departure from normal order of precedence", quote := "lockmaster may prescribe such departure from" },
-        { kind := .permission, who := "lockmaster", what := "expedite lockage of pleasure craft with commercial craft", exc := ["barges carrying dangerous cargoes"], quote := "lockage of pleasure boats, houseboats, or" },
-        { kind := .duty, who := "lockmaster", what := "make separate lockages for pleasure craft", cond := ["no combined lockage within time for 3 lockages"], quote := "separate lockages shall be made." },
-        { kind := .permission, who := "vessels, tows, or rafts exceeding dimensions or breaking sections", what := "transit lock upon lockmaster determination", scope := "Ouachita and Black Rivers", quote := "may transit the lock at such" },
-        { kind := .duty, who := "vessels, tows, or rafts exceeding dimensions or breaking sections", what := "comply with special handling requirements", scope := "Ouachita and Black Rivers", quote := "subject to such special handling requirements" },
-        { kind := .effect, who := "single passage vessel tow", what := "maximum dimensions are 80 feet wide, 705 long, 9 draft", scope := "Red River Waterway", quote := "maximum dimensions on the Red River" },
-        { kind := .permission, who := "tows requiring breaking into sections", what := "transit lock upon operator determination", scope := "Red River Waterway", quote := "tows requiring breaking into two or" },
-        { kind := .duty, who := "tows requiring breaking into sections", what := "comply with special handling requirements", scope := "Red River Waterway", quote := "craft are also subject to such" },
-        { kind := .prohibition, who := "vessel or raft", what := "enter or leave locks before being signaled", quote := "No vessel or raft shall enter" },
-        { kind := .prohibition, who := "waiting vessels or rafts", what := "obstruct navigation", quote := "must not obstruct navigation and must" },
-        { kind := .duty, who := "waiting vessels or rafts", what := "remain at a safe distance from locks", quote := "must remain at a safe distance" },
-        { kind := .duty, who := "vessels or rafts", what := "take rear position and arrange tow before entering", quote := "arrange the tow for locking in" },
-        { kind := .prohibition, who := "masters, pilots, or persons in charge of rafts", what := "cause undue delay in entering or leaving locks", quote := "cause no undue delay in entering" },
-        { kind := .duty, who := "masters, pilots, or persons in charge of rafts", what := "prevent unnecessary obstruction of approaches by tow parts", quote := "approaches are not at any time" },
-        { kind := .duty, who := "masters, pilots, or persons in charge of rafts", what := "provide sufficient men to move promptly without damage", quote := "provide sufficient men to move through" },
-        { kind := .duty, who := "vessels or tows", what := "enter locks with reasonable promptness after signal", quote := "enter locks with reasonable promptness after" },
-        { kind := .duty, who := "vessels", what := "enter and leave locks under control preventing damage", quote := "under such control as to prevent" },
-        { kind := .duty, who := "vessels", what := "provide suitable lines, fenders, and night lights", quote := "provided with suitable lines and fenders," },
-        { kind := .duty, who := "vessels", what := "use fenders to protect walls and gates", quote := "always use fenders to protect the" },
-        { kind := .duty, who := "vessels", what := "water-soak or fireproof fenders before lock or approach use", quote := "Fenders on vessels shall be water-soaked" },
-        { kind := .prohibition, who := "vessels", what := "meet or pass between guide walls or fender systems", quote := "not meet or pass each other" },
-        { kind := .prohibition, who := "vessels without 2 feet draft clearance or having damaging projections", what := "enter approaches or pass through locks", quote := "shall not enter the approaches to" },
-        { kind := .prohibition, who := "vessels with hanging or dragging chains, lines, or drags", what := "pass locks or dams", quote := "will not be permitted to pass" },
-        { kind := .duty, who := "towing vessels", what := "accompany all tows or partial tows through locks", quote := "accompany all tows or partial tows" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.249», "ii/v", some 7⟩, rules := [{ kind := .prohibition, who := "vessel whose cargo projects beyond sides", what := "enter lockage", quote := "No vessel whose cargo projects beyond" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.249», "ii/vi", some 8⟩, rules := [{ kind := .prohibition, who := "vessels in a sinking condition", what := "enter locks or approaches", quote := "Vessels in a sinking condition shall" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.249», "ii/vii", some 9⟩, rules := [{ kind := .power, who := "lockmaster", what := "refuse lockage to noncomplying vessels", refs := [⟨UsLaw.Cfr.T33.«s207.249», "ii/iv", some 6⟩, ⟨UsLaw.Cfr.T33.«s207.249», "ii/v", some 7⟩, ⟨UsLaw.Cfr.T33.«s207.249», "ii/vi", some 8⟩], quote := "lockmaster may refuse to lock vessels" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.249», "ii/viii", some 10⟩, rules := [{ kind := .effect, who := "this section", what := "does not affect boat owners/operators damage liability", quote := "This section shall not affect the" },
-        { kind := .effect, who := "tows or rafts locking in sections", what := "limited to two consecutive lockages when vessels wait", exc := ["special cases allowed"], quote := "allowed only two consecutive lockages if" },
-        { kind := .duty, who := "lockmaster", what := "lock sections both ways alternately whenever practicable", cond := ["tows or rafts waiting above and below"], quote := "sections will be locked both ways" },
-        { kind := .prohibition, who := "following tow or raft", what := "pass any part until preceding tow wholly passes", cond := ["two or more waiting in same direction"], quote := "no part of one shall pass" },
-        { kind := .duty, who := "vessels and rafts in lock", what := "moor where directed by lockmaster with specified lines", quote := "moored where directed by the lockmaster" },
-        { kind := .prohibition, who := "vessel or raft in lock", what := "let go lines before signal to leave", quote := "lines shall not be let go" },
-        { kind := .prohibition, who := "any person", what := "tie to lock ladders", quote := "Tying to the lock ladders is" },
-        { kind := .prohibition, who := "any person", what := "moor near approaches or where interfering with navigation", exc := ["waiting for lockage"], quote := "mooring of vessels or rafts near" },
-        { kind := .prohibition, who := "any person", what := "move lock gates, valves, and accessories", exc := ["under lockmaster direction"], quote := "moved only under the direction of" },
-        { kind := .duty, who := "vessels and rafts using locks", what := "furnish ample help on lock walls for handling lines", cond := ["required by lockmaster"], quote := "furnish ample help on the lock" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.249», "ii/c", some 11⟩, rules := [{ kind := .prohibition, who := "any person", what := "trespass on lock grounds or injure waterway property", quote := "Trespass on lock grounds or other" },
-        { kind := .prohibition, who := "any person", what := "land freight, passengers, or baggage on government structures", exc := ["permitted by lockmaster"], quote := "No landing of freight, passengers, or" },
-        { kind := .prohibition, who := "unauthorized person", what := "go on dam, lock walls, guide walls, abutments", exc := ["US employee or assisting locking under lockmaster"], quote := "No person except employees of the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.249», "ii/d", some 12⟩, rules := [{ kind := .duty, who := "vessel regularly navigating subject waterways", what := "keep copy of this section on board at all times", quote := "copy of the regulations in this" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+      { loc := ⟨UsLaw.Cfr.T33.«s386.13», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Corps", what := "execute loan agreement without satisfaction of conditions", refs := [⟨UsLaw.Cfr.T33.«s386.13», "a/1", some 1⟩, ⟨UsLaw.Cfr.T33.«s386.13», "a/2", some 2⟩, ⟨UsLaw.Cfr.T33.«s386.13», "a/3", some 20⟩, ⟨UsLaw.Cfr.T33.«s386.13», "a/4", some 23⟩], quote := "Each Loan Agreement or Loan Guarantee" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.13», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "borrower", what := "pay fees with Federal funds or loans", exc := ["Act of Congress authorizes or instrument proceeds"], refs := [⟨UsLaw.Cfr.T33.«s386.15», "", none⟩], quote := "no Federal funds, proceeds of Federal" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.13», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.13», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "Corps", what := "ensure project qualifies under WIFIA", quote := "The project qualifies as an eligible" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.13», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "Corps", what := "limit face value to 49 percent costs", exc := ["credit assistance approved up to 80%"], amt := "<= 49%", quote := "The face value of the credit" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.13», "a/2/iii", some 5⟩, rules := [{ kind := .duty, who := "Corps", what := "ensure loan guarantee excludes tax exempt debt", refs := [⟨UsLaw.Usc.T26.«s149», "b", some 8⟩], quote := "If the credit instrument is a" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.13», "a/2/iv", some 6⟩, rules := [{ kind := .duty, who := "Corps", what := "ensure combined funds sufficient for project completion", quote := "The amount of the credit agreement" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.13», "a/2/v", some 7⟩, rules := [{ kind := .duty, who := "Corps", what := "ensure borrower pledges collateral or general obligation", quote := "The borrower is pledging collateral and/or" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.13», "a/2/vi", some 8⟩, rules := [{ kind := .duty, who := "Corps", what := "include default protection terms in agreement", quote := "The credit agreement and related documents" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.13», "a/2/vii", some 9⟩, rules := [{ kind := .duty, who := "Corps", what := "verify applicant willingness and capability to perform", quote := "There is satisfactory evidence that the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.13», "a/2/viii", some 10⟩, rules := [{ kind := .duty, who := "Corps", what := "ensure applicant perfects and maintains security liens", quote := "The applicant has taken and is" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.13», "a/2/ix", some 11⟩, rules := [{ kind := .duty, who := "Corps", what := "ensure site access rights for project monitoring", quote := "The Corps or its representatives have" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.13», "a/2/x", some 12⟩, rules := [{ kind := .duty, who := "Corps", what := "agree with applicant on information disclosure terms", quote := "The Corps and the applicant agree" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.13», "a/2/xi", some 13⟩, rules := [{ kind := .duty, who := "Corps", what := "ensure applicant files for all regulatory approvals", quote := "The applicant will file or has" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.13», "a/2/xii", some 14⟩, rules := [{ kind := .duty, who := "Corps", what := "ensure applicant has no delinquent Federal debt", exc := ["resolved under Debt Collection Improvement Act"], quote := "The applicant has no delinquent Federal" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.13», "a/2/xiii", some 15⟩, rules := [{ kind := .prohibition, who := "applicant", what := "use loan proceeds for Corps cash contributions", exc := ["fees allowed under 33 U.S.C. 3908(b)(7)"], refs := [⟨UsLaw.Usc.T33.«s3908», "b/7", some 20⟩, ⟨UsLaw.Cfr.T33.«s386.15», "", none⟩], quote := "Loan proceeds provided under the agreement" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.13», "a/2/xiv", some 16⟩, rules := [{ kind := .effect, who := "loan proceed costs", what := "ineligible for reimbursement or non-Federal cost-share credit", quote := "Costs incurred with loan proceeds under" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.13», "a/2/xv", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.13», "a/2/xv/A", some 18⟩, rules := [{ kind := .power, who := "Corps", what := "require collateral and credit support provisions", quote := "Such collateral and other credit support" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.13», "a/2/xv/B", some 19⟩, rules := [{ kind := .power, who := "Corps", what := "require intercreditor and collateral sharing terms", quote := "Such collateral sharing, priorities and voting" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.13», "a/3", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.13», "a/3/i", some 21⟩, rules := [{ kind := .duty, who := "applicant", what := "keep project records for audit and evaluation", quote := "The applicant must keep such records" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.13», "a/3/ii", some 22⟩, rules := [{ kind := .right, who := "Corps and IG", what := "have access to pertinent records of applicant", quote := "The Corps and the Inspector General" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.13», "a/4", some 23⟩, rules := [{ kind := .duty, who := "Corps", what := "obtain OMB approval of subsidy cost calculation", quote := "OMB has reviewed and approved the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.13», "b", some 24⟩, rules := [{ kind := .duty, who := "prospective borrower", what := "satisfy terms and submit final rating letter", when := "prior to closing", quote := "By the closing date, the prospective" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.13», "c", some 25⟩, rules := [{ kind := .effect, who := "agreement execution", what := "approves application and legally obligates budget authority", quote := "The execution of a Loan Agreement" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
 
-noncomputable def c_s207_260 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s207.260»,
+noncomputable def c_s386_14 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s386.14»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s207.260», "a", some 0⟩, rules := [{ kind := .duty, who := "vessels navigating canal", what := "obey USCG Pilot Rules for Western Rivers", quote := "governed by the Pilot Rules for" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.260», "b", some 1⟩, rules := [{ kind := .permission, who := "rafts", what := "navigate canal", cond := ["properly and securely assembled"], quote := "permitted to navigate the canal only" },
-        { kind := .duty, who := "person assembling raft", what := "secure each section to prevent sinking of any log", quote := "secured within itself as to prevent" },
-        { kind := .duty, who := "person assembling raft", what := "fasten section with chains or wire rope", quote := "fastened with chains or wire rope" },
-        { kind := .duty, who := "person assembling raft", what := "use logs, chains, and means in good condition", quote := "assembling rafts shall be in good" },
-        { kind := .prohibition, who := "any person", what := "tow raft section", exc := ["logs float high enough to prevent sinking"], quote := "No section of a raft will" },
-        { kind := .prohibition, who := "rafts", what := "exceed 50 feet wide by 600 feet long", quote := "not be of greater dimensions than" },
-        { kind := .duty, who := "rafts longer than 300 feet", what := "be handled by two tugs", quote := "handled by two tugs; and in" },
-        { kind := .duty, who := "rafts", what := "be handled by sufficient tug power", quote := "handled by sufficient tug power to" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.260», "c", some 2⟩, rules := [{ kind := .prohibition, who := "vessel or raft", what := "moor along west bank between specified points", when := "stage below 20 feet on Vicksburg Gage", scope := "Lat 32°21′16″/Long 90°53′05″ to Lat 32°20′55″/Long 90°53′18″", quote := "no vessel or raft shall be" },
-        { kind := .prohibition, who := "vessel or raft", what := "moor along west bank from mouth to Lat 32°20′21″", scope := "mouth of canal to Lat 32°20′21″, Long 90°53′44″", quote := "west bank of the canal at" },
-        { kind := .prohibition, who := "vessel or raft", what := "moor along east bank from mouth to Lat 32°20′12″", scope := "mouth of canal to Lat 32°20′12″, Long 90°53′41″", quote := "east bank of the canal at" },
-        { kind := .duty, who := "tied-up boats, barges, or rafts", what := "moor by bow and stern lines parallel and close to bank", quote := "moored by bow and stern lines" },
-        { kind := .duty, who := "tied-up boats, barges, or rafts", what := "secure lines at intervals preventing draw away", quote := "Lines shall be secured at sufficiently" },
-        { kind := .prohibition, who := "vessel or raft", what := "moor along canal banks longer than 5 calendar days", exc := ["written permission from District Engineer"], quote := "longer than five (5) calendar days" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.260», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.260», "e", some 4⟩, rules := [{ kind := .prohibition, who := "any person", what := "roll or throw refuse or material into canal", quote := "roll or throw any stones, ashes," },
-        { kind := .prohibition, who := "any person", what := "place material on bank or berm liable to wash in", quote := "place any such material on the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.260», "f", some 5⟩, rules := [{ kind := .duty, who := "masters and pilots of craft", what := "avoid damaging revetment, dike, floodwall, or improvement", quote := "avoid damaging any revetment, dike, floodwall," },
-        { kind := .prohibition, who := "masters and pilots of craft", what := "disturb navigation aids, gages, or marks", quote := "not disturb any gages or marks" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.260», "g", some 6⟩, rules := [{ kind := .duty, who := "canal users", what := "leave open clear fairway channel at least 175 feet wide", quote := "clear channel not less than 175" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+      { loc := ⟨UsLaw.Cfr.T33.«s386.14», "", none⟩, rules := [{ kind := .duty, who := "borrower", what := "provide annual audited financial statements and reports", quote := "The borrower will provide annual audited" }] }],
+    worded := [none] }
 
-noncomputable def c_s207_270 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s207.270»,
+noncomputable def c_s386_15 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s386.15»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s207.270», "a", some 0⟩, rules := [{ kind := .prohibition, who := "any person", what := "float sack rafts, loose timbers, logs, or cribs", quote := "floating of “sack”, rafts, or" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.270», "b", some 1⟩, rules := [{ kind := .duty, who := "raft assemblers", what := "make rafts of parallel logs secured by cross sticks, chains", quote := "Rafts shall be made up of" },
-        { kind := .prohibition, who := "rafts", what := "exceed 60 feet wide or 800 feet long", quote := "No raft shall be over 60" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.270», "c", some 2⟩, rules := [{ kind := .duty, who := "person rafting nonbuoyant timber", what := "include self-buoyant logs to safely float whole crib", quote := "crib must contain self-buoyant logs" },
-        { kind := .duty, who := "person assembling nonbuoyant timber cribs", what := "use extra strong connections", quote := "extra strong connections must be used" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.270», "d", some 3⟩, rules := [{ kind := .prohibition, who := "any person", what := "move raft at stages below 3.4 feet on Greenwood gage", quote := "No raft shall be moved at" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.270», "e", some 4⟩, rules := [{ kind := .duty, who := "raft in transit", what := "be accompanied by sufficient men or power boats", quote := "accompanied by sufficient men, or by" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.270», "f", some 5⟩, rules := [{ kind := .duty, who := "rafts", what := "float or tie to bank without interfering with boats", quote := "so floated, and when not in" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.270», "g", some 6⟩, rules := [{ kind := .duty, who := "rafts left unattended", what := "be securely tied at each end and intermediate points", quote := "securely tied at each end and" },
-        { kind := .duty, who := "rafts left unattended at night", what := "expose white light at each end", when := "at night", quote := "white light shall be exposed at" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.270», "h", some 7⟩, rules := [{ kind := .effect, who := "§ 207.270", what := "applies to Tallahatchie River between Batesville and mouth", refs := [⟨UsLaw.Cfr.T33.«s207.270», "a", some 0⟩, ⟨UsLaw.Cfr.T33.«s207.270», "b", some 1⟩, ⟨UsLaw.Cfr.T33.«s207.270», "c", some 2⟩, ⟨UsLaw.Cfr.T33.«s207.270», "d", some 3⟩, ⟨UsLaw.Cfr.T33.«s207.270», "e", some 4⟩, ⟨UsLaw.Cfr.T33.«s207.270», "f", some 5⟩, ⟨UsLaw.Cfr.T33.«s207.270», "g", some 6⟩], quote := "section shall apply to the portion" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+      { loc := ⟨UsLaw.Cfr.T33.«s386.15», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "pay non-refundable application fee upon application", exc := ["project serves small or disadvantaged community"], amt := "$25000", refs := [⟨UsLaw.Cfr.T33.«s386.15», "b", some 1⟩], quote := "The Corps will require a non-refundable" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.15», "b", some 1⟩, rules := [{ kind := .duty, who := "selected project", what := "pay transaction processing fee upon closing", exc := ["modified pursuant to paragraph (f)"], refs := [⟨UsLaw.Cfr.T33.«s386.15», "f", some 5⟩], quote := "the Corps will require an additional" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.15», "c", some 2⟩, rules := [{ kind := .duty, who := "borrower", what := "pay servicing fee for each credit instrument", quote := "The Corps will require borrowers to" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.15», "d", some 3⟩, rules := [{ kind := .power, who := "Corps and applicant", what := "agree upon supplemental fee reducing subsidy cost", cond := ["insufficient budget authority in given year"], quote := "the Corps and the approved applicant" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.15», "e", some 4⟩, rules := [{ kind := .power, who := "Corps", what := "reduce fees for governmental or tribal entities", cond := ["Congress appropriates funds beyond administrative costs"], refs := [⟨UsLaw.Cfr.T33.«s386.15», "c", some 2⟩], quote := "the Corps may utilize such appropriated" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.15», "f", some 5⟩, rules := [{ kind := .power, who := "Corps", what := "require borrower payment of enhanced monitoring fees", cond := ["borrower experiences technical, financial, or legal difficulty"], quote := "The Corps may require payment in" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s207_275 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s207.275»,
+noncomputable def c_s386_2 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s386.2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s207.275», "a", some 0⟩, rules := [{ kind := .effect, who := "this section", what := "apply to specified locks and structures in Arkansas and Oklahoma", quote := "These regulations apply to all locks" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.275», "b", some 1⟩, rules := [{ kind := .power, who := "Army Corps of Engineers district officers", what := "direct use, administration, and navigation of covered structures", refs := [⟨UsLaw.Cfr.T33.«s207.275», "b/1", some 2⟩, ⟨UsLaw.Cfr.T33.«s207.275», "b/2", some 3⟩], quote := "shall be under the direction of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.275», "b/1", some 2⟩, rules := [{ kind := .effect, who := "District Engineer, Little Rock", what := "jurisdiction extends from Mississippi River to Arkansas-Oklahoma line", quote := "From Mississippi River, Arkansas, to" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.275», "b/2", some 3⟩, rules := [{ kind := .effect, who := "District Engineer, Tulsa", what := "jurisdiction extends from Arkansas-Oklahoma line to Catoosa, Oklahoma", quote := "From Arkansas-Oklahoma State line at" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.275», "c", some 4⟩, rules := [{ kind := .duty, who := "lockmaster", what := "manage lock and lock area and ensure rules are followed", quote := "lockmaster shall be charge with" },
-        { kind := .power, who := "lockmaster", what := "give necessary orders to government employees and persons in lock area", quote := "authorized to give all necessary orders" },
-        { kind := .prohibition, who := "any person", what := "cause movement of floating thing in lock area without lockmaster direction", quote := "No one shall cause any movement" },
-        { kind := .power, who := "lockmaster", what := "refuse lockage upon failure to comply with lockmaster directions", quote := "may result in refusal of lockage" },
-        { kind := .definition, who := "lock area", what := "area considered between upstream and downstream arrival points", quote := "“lock area” is considered to be" },
-        { kind := .power, who := "district engineer", what := "extend limits of lock area consistent with safe waterway use", quote := "may extend the limits of the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.275», "d/1", some 6⟩, rules := [{ kind := .duty, who := "lockmaster", what := "grant lock precedence according to specified vessel priority order", quote := "Precedence shall be given to vessels" },
-        { kind := .power, who := "lockmaster", what := "depart from arrival precedence for optimum utilization or specified priority", refs := [⟨UsLaw.Cfr.T33.«s207.275», "d/2", some 7⟩, ⟨UsLaw.Cfr.T33.«s207.275», "h", some 34⟩], quote := "lockmaster may depart from this procedure" },
-        { kind := .effect, who := "arriving vessels", what := "deemed arrived when reaching markers or mooring cells", quote := "considered as having arrived at the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.275», "d/2", some 7⟩, rules := [{ kind := .permission, who := "vessels over 105 feet wide or 595 feet long", what := "transit lock when determined not to unduly delay others nor endanger structure", quote := "may transit the lock at such" },
-        { kind := .duty, who := "oversized vessel operators", what := "comply with special handling requirements deemed necessary by lockmaster", quote := "subject to such special handling requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.275», "e/1", some 9⟩, rules := [{ kind := .power, who := "lockmaster", what := "exclude leaking vessels from locks", quote := "Leaking vessels may be excluded from" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.275», "e/2", some 10⟩, rules := [{ kind := .prohibition, who := "any person", what := "smoke, maintain open flame, or produce flammable atmosphere in lock chamber", quote := "will not be permitted in the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.275», "e/3", some 11⟩, rules := [{ kind := .duty, who := "deckhands handling lines", what := "wear personal flotation device during locking procedures", quote := "shall wear a personal flotation device" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.275», "f", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.275», "f/1", some 13⟩, rules := [{ kind := .duty, who := "dangerous cargo barge operators", what := "close all hatches before tow enters lock area", quote := "All hatches on barges used to" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.275», "f/2", some 14⟩, rules := [{ kind := .duty, who := "towboat pilots", what := "furnish cargo and shipment information prior to entering lock area", quote := "towboat pilots shall furnish the name" },
-        { kind := .duty, who := "towboat pilots", what := "furnish cargo information in chamber if radio missing or out of service", cond := ["radio is not equipped or out of service"], quote := "pilots shall furnish this information to" },
-        { kind := .duty, who := "towboat pilots", what := "make required Title 46 shipping papers available to lockmaster", quote := "shipping papers required by title 46" },
-        { kind := .duty, who := "lockmaster", what := "refuse lockage when required shipment information is not furnished", quote := "Lockage shall be refused when this" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.275», "f/3", some 15⟩, rules := [{ kind := .duty, who := "vessel operators", what := "water-soak or spark proof fenders", quote := "Fenders shall be water-soaked or" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.275», "f/4", some 16⟩, rules := [{ kind := .prohibition, who := "any person", what := "smoke, maintain open flames, chip, or produce sparks in lock area", quote := "or other spark producing activity are" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.275», "f/5", some 17⟩, rules := [{ kind := .permission, who := "lockmaster", what := "permit simultaneous lockage with dangerous cargo vessel during significant delays", exc := ["simultaneous lockage is with pleasure craft"], refs := [⟨UsLaw.Cfr.T33.«s207.275», "f/5/i", some 18⟩, ⟨UsLaw.Cfr.T33.«s207.275», "f/5/ii", some 19⟩], quote := "simultaneous lockages, except with pleasure craft" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.275», "f/5/i", some 18⟩, rules := [{ kind := .duty, who := "vessel operators", what := "secure first vessel entering or last exiting before other enters or leaves", quote := "shall be secured before the other" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.275», "f/5/ii", some 19⟩, rules := [{ kind := .duty, who := "vessel masters", what := "agree to joint use of lock for simultaneous lockage", quote := "All masters involved have agreed to" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.275», "g/1", some 21⟩, rules := [{ kind := .duty, who := "lockmaster", what := "determine order of entry and exit for multiple boats or tows", quote := "entry and exit shall be determined" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.275», "g/2", some 22⟩, rules := [{ kind := .duty, who := "tows entering lock", what := "stop completely at designated point before proceeding to mooring position", quote := "shall come to a complete stop" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.275», "g/3", some 23⟩, rules := [{ kind := .prohibition, who := "tows", what := "exceed 200 feet per minute or safe stopping speed entering or exiting", quote := "tow speeds shall not exceed 200" },
-        { kind := .duty, who := "vessels navigating Norrell Dam", what := "reduce speed to minimum steerageway during high water", quote := "shall reduce speed to the minimum" },
-        { kind := .prohibition, who := "towboat operators", what := "turn off engines in lock unless authorized by lockmaster", exc := ["authorized by lockmaster"], quote := "engines shall not be turned off" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.275», "g/4", some 24⟩, rules := [{ kind := .duty, who := "vessels passing lock", what := "maintain sides and ends free from damaging protrusions", quote := "shall be free from protrusions of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.275», "g/5", some 25⟩, rules := [{ kind := .duty, who := "vessels passing lock", what := "provide suitable fenders", quote := "All vessels shall be provided with" },
-        { kind := .duty, who := "tow operators", what := "station one or more deckhands at bow and stern entering and exiting", quote := "one deckhand, or more if the" },
-        { kind := .duty, who := "deckhands", what := "maintain stations and protect lock walls with hand-held fenders", quote := "maintain their stations while tows are" },
-        { kind := .duty, who := "tows 100 feet wide or wider", what := "station two deckhands at bows entering locks until past miter gates", quote := "two deckhands shall be stationed at" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.275», "g/6", some 26⟩, rules := [{ kind := .duty, who := "masters and pilots", what := "use every precaution to prevent unnecessary delay entering or leaving locks", quote := "must use every precaution to prevent" },
-        { kind := .penalty, who := "vessels failing prompt entry", what := "lose turn upon failing to enter lock with reasonable promptness", quote := "Vessels failing to enter locks with" },
-        { kind := .prohibition, who := "any person", what := "rearrange or switch barges in locks or approaches without approval", exc := ["approved or directed by lockmaster"], quote := "Rearranging or switching of barges in" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.275», "g/7", some 27⟩, rules := [{ kind := .prohibition, who := "vessels", what := "enter lock unless draft is at least two feet under sill depth", quote := "No vessel shall enter a lock" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.275», "g/8", some 28⟩, rules := [{ kind := .duty, who := "vessels awaiting turn", what := "position to avoid interfering with leaving vessels and minimize approach time", quote := "Vessels awaiting their turn to lock" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.275», "g/9/i", some 30⟩, rules := [{ kind := .permission, who := "tows or rafts in sections", what := "receive only two consecutive lockages if others wait", exc := ["more allowed in special cases"], quote := "allowed only two consecutive lockages if" },
-        { kind := .prohibition, who := "part of a tow", what := "pass lock until preceding whole tow has passed", quote := "No part of a tow shall" },
-        { kind := .power, who := "lockmaster", what := "prescribe departure from normal precedence for lock utilization", quote := "lockmaster may prescribe a departure from" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.275», "g/9/ii", some 31⟩, rules := [{ kind := .duty, who := "tow operators", what := "provide one or more deckhands to tend bow and stern lines", quote := "One deckhand, or more if the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.275», "g/10", some 32⟩, rules := [{ kind := .duty, who := "vessels", what := "enter and leave locks under control preventing damage to walls and gates", quote := "Vessels shall enter and leave locks" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.275», "g/11", some 33⟩, rules := [{ kind := .prohibition, who := "any person", what := "place or discharge refuse into lock, on walls, esplanade, or property", quote := "Placing or discharging refuse of any" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.275», "h", some 34⟩, rules := [{ kind := .power, who := "lockmaster", what := "expedite pleasure craft by locking through with commercial vessels", exc := ["commercial vessel carries volatile, toxic, flammable, explosive cargo"], quote := "lockmasters may expedite the lockage of" },
-        { kind := .duty, who := "lockmaster", what := "make separate lockage of pleasure craft if not accomplished in three lockages", quote := "separate lockage of pleasure craft shall" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.275», "i", some 35⟩, rules := [{ kind := .prohibition, who := "rafts and dredge discharge line tows", what := "obstruct lock approaches while awaiting lockage", quote := "shall not obstruct the lock approaches" },
-        { kind := .duty, who := "rafts and dredge discharge line tows", what := "assemble securely to assure control while entering and exiting", quote := "properly and securely assembled to assure" },
-        { kind := .prohibition, who := "any person", what := "pass loose logs through lock", quote := "passage of loose logs through a" },
-        { kind := .duty, who := "lockmaster", what := "refuse lockage to rafts unless logs float sufficiently high", quote := "Lockage will be refused to rafts" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.275», "j", some 36⟩, rules := [{ kind := .duty, who := "vessels in locks", what := "moor as directed by lockmaster with opposing bow and stern lines", quote := "all vessels shall be moored as" },
-        { kind := .duty, who := "vessels in locks", what := "have one additional line on head of tow for emergency use", quote := "have one additional line available on" },
-        { kind := .duty, who := "vessel pilots and deckhands", what := "remain at pilot station and stand by lines throughout locking", quote := "pilot of a vessel shall remain" },
-        { kind := .prohibition, who := "vessel pilots", what := "move propeller when securely moored except emergency or lockmaster direction", exc := ["emergency", "directed by lockmaster"], quote := "shall not cause movement of the" },
-        { kind := .prohibition, who := "any person", what := "tie to lock ladders", quote := "Tying to lock ladders is strictly" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.275», "ii", some 37⟩, rules := [{ kind := .prohibition, who := "any person", what := "moor vessel at or between arrival points without lockmaster permission", exc := ["permitted by lockmaster"], quote := "Mooring of any vessel will not" },
-        { kind := .prohibition, who := "vessels over 40 feet", what := "land or anchor against revetted banks without written permission", exc := ["written permission of district engineer", "emergency"], quote := "shall not land or anchor against" },
-        { kind := .duty, who := "vessel operators", what := "notify adjacent locks when emergency landing against revetted banks is necessary", cond := ["emergency landing is necessary"], quote := "adjacent locks shall be notified" },
-        { kind := .duty, who := "vessel operators", what := "exercise every precaution to avoid damage to revetment works", quote := "every precaution to avoid damage to" },
-        { kind := .duty, who := "log raft operators", what := "obtain permission of district engineer to construct, tie up, or land", quote := "require the permission of the district" },
-        { kind := .prohibition, who := "tows", what := "use government junction mooring facilities for barge storage or fleeting activities", quote := "shall not be used for storage" },
-        { kind := .power, who := "district engineer", what := "determine maximum permissible mooring time at junction facilities", quote := "maximum permissible time of mooring at" },
-        { kind := .duty, who := "vessels", what := "approach cautiously and enter or leave locks only when signaled", quote := "Vessels must approach the locks with" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.275», "ii/1", some 38⟩, rules := [{ kind := .duty, who := "district engineers", what := "advise interested parties of radio channels for lock communication", quote := "District engineers will advise all known" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.275», "ii/2", some 39⟩, rules := [{ kind := .effect, who := "vessels and locks", what := "prescribe sound horn signals for lockage procedures", refs := [⟨UsLaw.Cfr.T33.«s207.275», "ii/2/i", some 40⟩, ⟨UsLaw.Cfr.T33.«s207.275», "ii/2/ii", some 41⟩, ⟨UsLaw.Cfr.T33.«s207.275», "ii/2/iii", some 42⟩, ⟨UsLaw.Cfr.T33.«s207.275», "ii/2/iv", some 43⟩], quote := "sound signals are prescribed for use" },
-        { kind := .definition, who := "prolonged blast", what := "blast of horn from four to six seconds duration", quote := "prolonged blast means a blast of" },
-        { kind := .definition, who := "short blast", what := "blast of horn of about one second duration", quote := "short blast means a blast of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.275», "ii/2/i", some 40⟩, rules := [{ kind := .duty, who := "vessels desiring lockage", what := "signal lockmaster with horn blasts according to single or double requirement", exc := ["pleasure craft not equipped with horn"], refs := [⟨UsLaw.Cfr.T33.«s207.275», "h", some 34⟩], quote := "give notice to the lockmaster by" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.275», "ii/2/ii", some 41⟩, rules := [{ kind := .duty, who := "lockmaster", what := "give one prolonged blast to signal permission to enter lock chamber", quote := "lockmaster shall give one prolonged blast" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.275», "ii/2/iii", some 42⟩, rules := [{ kind := .duty, who := "lockmaster", what := "give one short blast to grant permission to leave lock chamber", quote := "give permission to leave the lock" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.275», "ii/2/iv", some 43⟩, rules := [{ kind := .duty, who := "lockmaster", what := "sound five or more short rapid blasts to signal caution or danger", quote := "Five or more short and rapid" },
-        { kind := .duty, who := "vessel masters and crews", what := "become alert and take coping steps upon hearing rapid blast signal", when := "signal is given by lockmaster", quote := "masters and crews of vessels in" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.275», "ii/3", some 44⟩, rules := [{ kind := .effect, who := "visual signal lights", what := "displayed outside each lock gate to govern approaching vessels", refs := [⟨UsLaw.Cfr.T33.«s207.275», "ii/3/i", some 45⟩, ⟨UsLaw.Cfr.T33.«s207.275», "ii/3/ii", some 46⟩, ⟨UsLaw.Cfr.T33.«s207.275», "ii/3/iii", some 47⟩, ⟨UsLaw.Cfr.T33.«s207.275», "ii/3/iv", some 48⟩], quote := "Signal lights are displayed outside each" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.275», "ii/3/i", some 45⟩, rules := [{ kind := .effect, who := "flashing green light", what := "indicates lock is open to approaching navigation", quote := "One flashing green light to indicate" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.275», "ii/3/ii", some 46⟩, rules := [{ kind := .duty, who := "approaching vessels", what := "stand clear when flashing red light indicates lock is not open", quote := "Vessels shall stand clear" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.275», "ii/3/iii", some 47⟩, rules := [{ kind := .permission, who := "vessels", what := "enter lock with caution when flashing amber and green lights display", quote := "Vessels can enter the lock with" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.275», "ii/3/iv", some 48⟩, rules := [{ kind := .duty, who := "pilots", what := "signal by radio or horn and await acknowledgment absent visual signals", quote := "wait for the lockmaster to acknowledge" },
-        { kind := .duty, who := "lock personnel", what := "display prescribed navigation lights at specified locks during darkness and fog", refs := [⟨UsLaw.Cfr.T33.«s207.275», "ii/3/iv", some 48⟩], quote := "navigation lights will be displayed at" },
-        { kind := .duty, who := "Lock No. 2 and Norrell personnel", what := "display prescribed navigation lights during darkness and heavy fog", quote := "navigation lights will be displayed at Lock" },
-        { kind := .duty, who := "Norrell Lock and Dam personnel", what := "display navigation lights or discs when navigation passes over dam", quote := "navigation lights will be displayed at Norrell" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.275», "ii/3/m", some 50⟩, rules := [{ kind := .establishment, who := "district engineers", what := "designated restricted areas in waters immediately above and below each dam", quote := "designated as restricted areas" },
-        { kind := .prohibition, who := "vessel or floating craft", what := "enter restricted area without permission of lockmaster", exc := ["permitted by lockmaster"], quote := "shall enter any such restricted area" },
-        { kind := .power, who := "district engineer", what := "determine and conspicuously mark limits of restricted areas at dams", quote := "limits of the restricted areas at" },
-        { kind := .prohibition, who := "any person", what := "trespass on locks, dams, or pertaining property without lockmaster permission", exc := ["specifically permitted by lockmaster"], quote := "Trespass on locks or dams or" },
-        { kind := .penalty, who := "willful injury perpetrators", what := "prosecuted for committing willful injury to United States property or personnel", quote := "property or personnel will be prosecuted" },
-        { kind := .prohibition, who := "any person", what := "fish from lock or dam structures", quote := "No fishing will be permitted from" },
-        { kind := .prohibition, who := "non-employees of United States", what := "move lock machinery or meddle with machinery or parts", exc := ["directed by lockmaster"], quote := "No one but employees of the" },
-        { kind := .duty, who := "vessels passing repair or construction", what := "reduce speed and navigate with special caution near works", quote := "reduce their speed and navigate with" },
-        { kind := .duty, who := "navigation interests", what := "report loose uncontrolled barges immediately to nearest lock and Coast Guard", quote := "reported to the nearest lock and" },
-        { kind := .duty, who := "navigation interests", what := "keep lockmaster informed of loose barge recovery progress", quote := "lockmaster shall be kept informed of" },
-        { kind := .duty, who := "waterway users", what := "expeditiously report marine accidents obstructing channel to lockmaster or engineer", quote := "report to the nearest lockmaster or" },
-        { kind := .duty, who := "sunken vessel owners", what := "take immediate steps to mark wreck properly", quote := "owner of a sunken vessel shall" },
-        { kind := .duty, who := "barge operators", what := "report sunken or sinking barges to upstream and downstream locks and Coast Guard", quote := "Sunken or sinking barges shall be" },
-        { kind := .duty, who := "incident reporters", what := "precisely identify cargo when reporting uncontrolled, sunken, or sinking barges", quote := "cargo in the barges shall be" },
-        { kind := .duty, who := "sunken vessel owners or masters", what := "provide district engineer copy of report furnished to Coast Guard", quote := "provide the appropriate district engineer with" },
-        { kind := .effect, who := "this section", what := "not affect vessel owners' and operators' liability for damage", quote := "shall not affect the liability of" },
-        { kind := .duty, who := "vessel masters", what := "report damage to Government property to nearest lockmaster or district engineer", quote := "master of the vessel shall report" },
-        { kind := .power, who := "district engineer", what := "refuse lockage after notice for persistent violation of regulations or orders", quote := "lockage may be refused by the" },
-        { kind := .power, who := "lockmaster", what := "refuse lockage to protect government property near lock", quote := "lockmaster may refuse lockage if" },
-        { kind := .duty, who := "commercial vessels", what := "keep copy of these regulations on board at all times", quote := "shall be kept at all times" },
-        { kind := .duty, who := "commercial vessel masters", what := "have current navigation charts and applicable Notices to Navigation Interest aboard", quote := "required to have on board current" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 50] }
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "a", some 0⟩, rules := [{ kind := .definition, who := "Application", what := "form and attachments submitted by selected prospective borrowers", quote := "Application means the form and attachments" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "b", some 1⟩, rules := [{ kind := .definition, who := "Borrower", what := "entity primarily liable on Federal credit instrument", refs := [⟨UsLaw.Cfr.T33.«s386.2», "m", some 30⟩], quote := "Borrower means any entity that enters" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "c", some 2⟩, rules := [{ kind := .definition, who := "Clean energy", what := "energy systems, processes, and practices avoiding GHG", quote := "Clean energy means systems, processes" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "d", some 3⟩, rules := [{ kind := .definition, who := "Community", what := "people in a geographic area with common characteristic", quote := "Community means a collection of people" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "e", some 4⟩, rules := [{ kind := .definition, who := "Credit agreement", what := "contract between Corps and borrower establishing terms", quote := "Credit agreement means a contractual agreement" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "f", some 5⟩, rules := [{ kind := .definition, who := "Credit assistance", what := "secured loan or loan guarantee under 33 USC 3908", refs := [⟨UsLaw.Usc.T33.«s3908», "", none⟩], quote := "Credit assistance means a secured loan" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "g", some 6⟩, rules := [{ kind := .definition, who := "Credit subsidy", what := "cost under 2 U.S.C. 661a(5)", refs := [⟨UsLaw.Usc.T2.«s661a», "5", some 4⟩, ⟨UsLaw.Cfr.T33.«s386.2», "g/1", some 7⟩, ⟨UsLaw.Cfr.T33.«s386.2», "g/2", some 8⟩], quote := "Credit subsidy shall have the same" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "g/1", some 7⟩, rules := [{ kind := .other, who := "cash flow item", what := "payments by Government for defaults, subsidies, or others", quote := "Payments by the Government to cover" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "g/2", some 8⟩, rules := [{ kind := .other, who := "cash flow item", what := "payments to Government including fees, penalties, recoveries", quote := "Payments to the Government including origination" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "h", some 9⟩, rules := [{ kind := .definition, who := "Economically disadvantaged community", what := "community meeting at least one specified criterion", refs := [⟨UsLaw.Cfr.T33.«s386.2», "h/1", some 10⟩, ⟨UsLaw.Cfr.T33.«s386.2», "h/2", some 11⟩, ⟨UsLaw.Cfr.T33.«s386.2», "h/3", some 12⟩, ⟨UsLaw.Cfr.T33.«s386.2», "h/4", some 13⟩, ⟨UsLaw.Cfr.T33.«s386.2», "h/5", some 14⟩], quote := "Economically disadvantaged community refers to" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "h/1", some 10⟩, rules := [{ kind := .other, who := "criterion", what := "low-income community", quote := "Low-income;" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "h/2", some 11⟩, rules := [{ kind := .other, who := "criterion", what := "unemployment rate above national average", quote := "Unemployment rate above national average;" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "h/3", some 12⟩, rules := [{ kind := .other, who := "criterion", what := "Indian country under 18 USC 1151 or near Alaska Native Village", refs := [⟨UsLaw.Usc.T18.«s1151», "", none⟩], quote := "Indian country as defined in 18" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "h/4", some 13⟩, rules := [{ kind := .other, who := "criterion", what := "U.S. Territories", quote := "U.S. Territories; or" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "h/5", some 14⟩, rules := [{ kind := .other, who := "criterion", what := "identified as disadvantaged by Climate and Economic Justice Screening Tool", quote := "Identified as disadvantaged by the Climate" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "i", some 15⟩, rules := [{ kind := .definition, who := "Economically justified", what := "anticipated benefits will exceed the costs", quote := "Economically justified means that the anticipated" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "j", some 16⟩, rules := [{ kind := .definition, who := "Eligible entity", what := "entity specified in paragraphs (j)(1) through (7)", refs := [⟨UsLaw.Cfr.T33.«s386.2», "j/1", some 17⟩, ⟨UsLaw.Cfr.T33.«s386.2», "j/2", some 18⟩, ⟨UsLaw.Cfr.T33.«s386.2», "j/3", some 19⟩, ⟨UsLaw.Cfr.T33.«s386.2», "j/4", some 20⟩, ⟨UsLaw.Cfr.T33.«s386.2», "j/5", some 21⟩, ⟨UsLaw.Cfr.T33.«s386.2», "j/6", some 22⟩, ⟨UsLaw.Cfr.T33.«s386.2», "j/7", some 23⟩], quote := "Eligible entity means one of the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "j/1", some 17⟩, rules := [{ kind := .other, who := "eligible entity type", what := "corporation", quote := "A corporation;" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "j/2", some 18⟩, rules := [{ kind := .other, who := "eligible entity type", what := "partnership", quote := "A partnership;" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "j/3", some 19⟩, rules := [{ kind := .other, who := "eligible entity type", what := "joint venture", quote := "A joint venture;" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "j/4", some 20⟩, rules := [{ kind := .other, who := "eligible entity type", what := "trust", quote := "A trust;" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "j/5", some 21⟩, rules := [{ kind := .other, who := "eligible entity type", what := "State or local government entity, agency, or instrumentality", quote := "A State, or local government entity" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "j/6", some 22⟩, rules := [{ kind := .other, who := "eligible entity type", what := "Tribal government or consortium of Tribal governments", quote := "A Tribal government or consortium of" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "j/7", some 23⟩, rules := [{ kind := .other, who := "eligible entity type", what := "State infrastructure financing authority", refs := [⟨UsLaw.Cfr.T33.«s386.2», "dd", some 60⟩], quote := "A State infrastructure financing authority." }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "k", some 24⟩, rules := [{ kind := .definition, who := "Eligible project costs", what := "amounts paid by or for borrower including specified costs", refs := [⟨UsLaw.Cfr.T33.«s386.2», "k/1", some 25⟩, ⟨UsLaw.Cfr.T33.«s386.2», "k/2", some 26⟩, ⟨UsLaw.Cfr.T33.«s386.2», "k/3", some 27⟩, ⟨UsLaw.Cfr.T33.«s386.2», "k/4", some 28⟩], quote := "Eligible project costs means the amounts" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "k/1", some 25⟩, rules := [{ kind := .other, who := "eligible project cost", what := "development-phase activities, planning, environmental review, permitting, and engineering", quote := "Development-phase activities, including planning, feasibility" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "k/2", some 26⟩, rules := [{ kind := .other, who := "eligible project cost", what := "construction, reconstruction, rehabilitation, and replacement activities", quote := "Construction, reconstruction, rehabilitation, and replacement" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "k/3", some 27⟩, rules := [{ kind := .other, who := "eligible project cost", what := "property acquisition, environmental mitigation, construction contingencies, and equipment", quote := "Acquisition of real property or an" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "k/4", some 28⟩, rules := [{ kind := .other, who := "eligible project cost", what := "capitalized interest, reserve funds, capital issuance, and carrying costs", quote := "Capitalized interest necessary to meet market" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "l", some 29⟩, rules := [{ kind := .definition, who := "Environmentally acceptable", what := "project will satisfy all applicable necessary environmental requirements", refs := [⟨UsLaw.Cfr.T33.«s386.5», "a", some 0⟩], quote := "Environmentally acceptable means the project will" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "m", some 30⟩, rules := [{ kind := .definition, who := "Federal credit instrument", what := "secured loan or loan guarantee under 33 USC 3901-3914", refs := [⟨UsLaw.Usc.T33.«s3901», "", none⟩], quote := "Federal credit instrument means a secured" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "n", some 31⟩, rules := [{ kind := .definition, who := "Investment-grade rating", what := "rating of BBB minus, Baa3, or higher by NRSRO", refs := [⟨UsLaw.Cfr.T33.«s386.2», "s", some 39⟩], quote := "Investment-grade rating means a rating category" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "o", some 32⟩, rules := [{ kind := .definition, who := "Iron and steel products", what := "specified products made primarily of iron or steel", quote := "Iron and steel products means the following" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "p", some 33⟩, rules := [{ kind := .definition, who := "Lender", what := "non-Federal qualified institutional buyer under 17 CFR 230.144A(a)", refs := [⟨UsLaw.Cfr.T17.«s230.144A», "a", some 0⟩, ⟨UsLaw.Cfr.T33.«s386.2», "p/1", some 34⟩, ⟨UsLaw.Cfr.T33.«s386.2», "p/2", some 35⟩, ⟨UsLaw.Cfr.T33.«s386.2», "p/3", some 36⟩], quote := "Lender means any non-Federal qualified institutional" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "p/1", some 34⟩, rules := [{ kind := .other, who := "lender inclusion", what := "qualified retirement plan that is qualified institutional buyer", refs := [⟨UsLaw.Usc.T26.«s4974», "c", some 2⟩], quote := "A qualified retirement plan (as defined" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "p/2", some 35⟩, rules := [{ kind := .other, who := "lender inclusion", what := "governmental plan that is qualified institutional buyer", refs := [⟨UsLaw.Usc.T26.«s414», "d", some 19⟩], quote := "A governmental plan (as defined in" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "p/3", some 36⟩, rules := [{ kind := .other, who := "lender inclusion", what := "the Federal Financing Bank", quote := "The Federal Financing Bank." }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "q", some 37⟩, rules := [{ kind := .definition, who := "Loan guarantee", what := "pledge by Secretary to pay principal and interest", quote := "Loan guarantee means any guarantee or" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "r", some 38⟩, rules := [{ kind := .definition, who := "Low income", what := "per capita income 80 percent or less of national average", quote := "Low income means the area has" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "s", some 39⟩, rules := [{ kind := .definition, who := "Nationally recognized statistical rating organization (NRSRO)", what := "credit rating agency registered under 15 U.S.C. 78c", refs := [⟨UsLaw.Usc.T15.«s78c», "", none⟩], quote := "Nationally recognized statistical rating organization (NRSRO)" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "t", some 40⟩, rules := [{ kind := .definition, who := "Non-Federal", what := "organization not an agency or instrumentality of Federal Government", quote := "Non-Federal means an organization that is" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "u", some 41⟩, rules := [{ kind := .definition, who := "Preliminary application", what := "form and attachments prospective borrowers submit following funding announcement", quote := "Preliminary application means the form and attachments" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "v", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "v/1", some 43⟩, rules := [{ kind := .definition, who := "Project", what := "safety projects to maintain, upgrade, repair specified dams", refs := [⟨UsLaw.Cfr.T33.«s386.2», "v/2", some 44⟩], quote := "Safety projects to maintain, upgrade, and" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "v/2", some 44⟩, rules := [{ kind := .definition, who := "Project", what := "qualifying project for flood, navigation, or aquatic restoration", refs := [⟨UsLaw.Cfr.T33.«s386.2», "v/1", some 43⟩, ⟨UsLaw.Cfr.T33.«s386.2», "v/2/i", some 45⟩, ⟨UsLaw.Cfr.T33.«s386.2», "v/2/ii", some 46⟩, ⟨UsLaw.Cfr.T33.«s386.2», "v/2/iii", some 47⟩, ⟨UsLaw.Cfr.T33.«s386.2», "v/2/iv", some 48⟩], quote := "Any project that meets the criteria" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "v/2/i", some 45⟩, rules := [{ kind := .other, who := "project type", what := "project to reduce flood damage", quote := "A project to reduce flood damage;" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "v/2/ii", some 46⟩, rules := [{ kind := .other, who := "project type", what := "project to restore aquatic ecosystems", quote := "A project to restore aquatic ecosystems;" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "v/2/iii", some 47⟩, rules := [{ kind := .other, who := "project type", what := "project to improve inland and intracoastal waterways navigation", quote := "A project to improve the inland" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "v/2/iv", some 48⟩, rules := [{ kind := .other, who := "project type", what := "project to improve navigation of coastal inland harbor", quote := "A project to improve navigation of" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "v/3", some 49⟩, rules := [{ kind := .definition, who := "Project", what := "acquisition of real property for project meeting paragraph (v)(1)", refs := [⟨UsLaw.Cfr.T33.«s386.2», "v/1", some 43⟩, ⟨UsLaw.Cfr.T33.«s386.2», "v/3/i", some 50⟩, ⟨UsLaw.Cfr.T33.«s386.2», "v/3/ii", some 51⟩], quote := "Acquisition of real property or an interest" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "v/3/i", some 50⟩, rules := [{ kind := .other, who := "project condition", what := "acquisition integral to project eligible for WIFIA credit assistance", refs := [⟨UsLaw.Cfr.T33.«s386.2», "ll", some 68⟩], quote := "If the acquisition is integral to" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "v/3/ii", some 51⟩, rules := [{ kind := .other, who := "project condition", what := "acquisition pursuant to plan mitigating environmental impacts of eligible projects", refs := [⟨UsLaw.Cfr.T33.«s386.2», "ll", some 68⟩], quote := "Pursuant to an existing plan that" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "v/4", some 52⟩, rules := [{ kind := .definition, who := "Project", what := "combination of eligible projects secured by common security pledge", refs := [⟨UsLaw.Cfr.T33.«s386.2», "ll", some 68⟩], quote := "A combination of projects secured by" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "w", some 53⟩, rules := [{ kind := .definition, who := "Project obligation", what := "debt obligation issued by borrower other than Federal credit instrument", refs := [⟨UsLaw.Cfr.T33.«s386.2», "m", some 30⟩], quote := "Project obligation means any note, bond" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "x", some 54⟩, rules := [{ kind := .definition, who := "Projected substantial completion date", what := "expected date project is sufficiently complete for intended use", quote := "Projected substantial completion date means the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "y", some 55⟩, rules := [{ kind := .definition, who := "Prospective borrower", what := "eligible entity seeking credit assistance", refs := [⟨UsLaw.Cfr.T33.«s386.2», "f", some 5⟩, ⟨UsLaw.Cfr.T33.«s386.2», "j", some 16⟩], quote := "Prospective borrower means an eligible entity" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "z", some 56⟩, rules := [{ kind := .definition, who := "Publicly sponsored", what := "obligor demonstrates consultation with and support of affected government", quote := "Publicly sponsored means the obligor can" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "aa", some 57⟩, rules := [{ kind := .definition, who := "Secured loan", what := "direct loan or debt obligation issued by borrower funded by Secretary", refs := [⟨UsLaw.Usc.T33.«s3908», "", none⟩], quote := "Secured loan means a direct loan or" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "bb", some 58⟩, rules := [{ kind := .definition, who := "Small community", what := "community of not more than 25,000 individuals", amt := "<= 25000 individuals", quote := "Small community means a community of not" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "cc", some 59⟩, rules := [{ kind := .definition, who := "State", what := "any fifty States, DC, Puerto Rico, territory or possession", quote := "State means any of the fifty States," }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "dd", some 60⟩, rules := [{ kind := .definition, who := "State infrastructure financing authority", what := "State entity designated to receive capitalization grant or carry out title", refs := [⟨UsLaw.Usc.T33.«s1381», "", none⟩, ⟨UsLaw.Usc.T42.«s300j–12», "", none⟩], quote := "State infrastructure financing authority means the State" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "ee", some 61⟩, rules := [{ kind := .definition, who := "Subsidy amount", what := "budget authority sufficient to cover estimated long-term cost to Government", refs := [⟨UsLaw.Usc.T2.«s661», "", none⟩], quote := "Subsidy amount means the dollar amount of" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "ff", some 62⟩, rules := [{ kind := .definition, who := "Substantial completion", what := "project stage sufficiently complete to be used for intended use", quote := "Substantial completion means the stage in the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "gg", some 63⟩, rules := [{ kind := .definition, who := "Technically sound", what := "project will meet all applicable engineering, safety, and technical standards", quote := "Technically sound means the project will meet" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "hh", some 64⟩, rules := [{ kind := .definition, who := "Term sheet", what := "contractual agreement setting key business terms of Federal credit instrument", quote := "Term sheet means a contractual agreement between" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "ii", some 65⟩, rules := [{ kind := .definition, who := "Territory", what := "commonwealths, territories, and possessions of US in Title 48", quote := "Territory means each of the commonwealths, territories," }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "jj", some 66⟩, rules := [{ kind := .definition, who := "Treatment works", what := "meaning given the term in 33 U.S.C. 1292", refs := [⟨UsLaw.Usc.T33.«s1292», "", none⟩], quote := "Treatment works has the meaning given the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "kk", some 67⟩, rules := [{ kind := .definition, who := "Unemployment rate above national average", what := "area unemployment rate at least 1 percent above national average", amt := ">= 1 percent", quote := "Unemployment rate above national average means the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.2», "ll", some 68⟩, rules := [{ kind := .definition, who := "WIFIA", what := "Water Infrastructure Finance and Innovation Act of 2014, as amended", quote := "WIFIA means the Water Infrastructure Finance and" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68] }
 
-noncomputable def c_s207_300 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s207.300»,
+noncomputable def c_s386_3 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s386.3»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s207.300», "a", some 0⟩, rules := [{ kind := .duty, who := "lockmaster", what := "manage lock and lock area and enforce all applicable rules", exc := ["/us/cfr/t33/s207.300/a/2"], quote := "lockmaster shall be charged with the immediate control" },
-        { kind := .prohibition, who := "any person", what := "cause movement in lock or approaches except under lockmaster direction", exc := ["/us/cfr/t33/s207.300/a/2"], quote := "No one shall cause any movement of any vessel" },
-        { kind := .power, who := "lockmaster", what := "depart from regulations as deemed necessary in an emergency", exc := ["/us/cfr/t33/s207.300/a/2"], quote := "In the event of an emergency, the lockmaster may depart" },
-        { kind := .duty, who := "contract personnel", what := "give orders and directions for lock operation", scope := "Cordell Hull Lock", quote := "Contract personnel shall give all necessary orders" },
-        { kind := .prohibition, who := "any person", what := "cause movement in lock or approaches except under contract lock operator", scope := "Cordell Hull Lock", quote := "No one shall cause any movement of any vessel, boat or other" },
-        { kind := .duty, who := "contract lock operator", what := "perform all duties and responsibilities of the lockmaster", scope := "Cordell Hull Lock", refs := [⟨UsLaw.Cfr.T33.«s207.300», "a", some 0⟩], quote := "All duties and responsibilities of the lockmaster set forth" },
-        { kind := .duty, who := "Nashville District Engineer", what := "designate government employee to enforce all laws, rules, and regulations", scope := "Cordell Hull Lock", quote := "responsibility for enforcing all laws, rules, and regulations shall be vested" },
-        { kind := .duty, who := "Nashville District Engineer", what := "notify users and public concerning designated government employee", scope := "Cordell Hull Lock", quote := "district engineer will notify waterway users and the general public" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.300», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.300», "b/1/i", some 3⟩, rules := [{ kind := .prohibition, who := "tows with flammable or hazardous cargo barges", what := "strip barges or transfer cargo", quote := "Stripping barges or transferring cargo is prohibited." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.300», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "tows with flammable or hazardous cargo barges", what := "close and latch all hatches", exc := ["carrying a gas-free certificate"], quote := "All hatches on barges used to transport flammable or hazardous" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.300», "b/1/iii", some 5⟩, rules := [{ kind := .duty, who := "tows with flammable or hazardous cargo barges", what := "use spark-proof protective rubbing fenders", quote := "Spark-proof protective rubbing fenders (“possums”) shall be used." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.300», "b/2/i", some 7⟩, rules := [{ kind := .power, who := "lockmaster", what := "exclude leaking vessels from locks until repaired to lockmaster satisfaction", quote := "Leaking vessels may be excluded from locks until they have been repaired" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.300», "b/2/ii", some 8⟩, rules := [{ kind := .prohibition, who := "all vessels", what := "smoke, use open flames, or perform spark-producing activities on deck", when := "during locking cycle", quote := "Smoking, open flames, and chipping or other spark-producing activities are prohibited" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.300», "b/2/iii", some 9⟩, rules := [{ kind := .prohibition, who := "all vessels", what := "paint in lock chamber during locking cycle", when := "during locking cycle", quote := "Painting will not be permitted in the lock chamber during the locking cycle." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.300», "b/2/iv", some 10⟩, rules := [{ kind := .duty, who := "tows", what := "reduce speed so tow can be stopped by checking", quote := "Tow speeds shall be reduced to a rate of travel" },
-        { kind := .prohibition, who := "tows", what := "turn off engines in lock before tow stopped and made fast", quote := "Engines shall not be turned off in the lock until the tow" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.300», "b/2/v", some 11⟩, rules := [{ kind := .duty, who := "crew members of vessels required to carry work vests", what := "wear work vests during lockage", exc := ["in enclosed area reasonably precluding falling overboard"], when := "during lockage", quote := "All crew members of vessels required to carry work vests (life jackets) shall wear them" },
-        { kind := .duty, who := "deckhands handling lines", what := "wear life jacket during locking procedure", when := "during locking procedure", quote := "All deckhands handling lines during locking procedure shall wear a life jacket." },
-        { kind := .duty, who := "vessels not required to have work vests aboard", what := "have prescribed life saving devices located for ready access", quote := "Vessels not required by Coast Guard regulations to have work vests aboard shall have" },
-        { kind := .power, who := "lockmaster", what := "refuse lockage to vessel failing to conform to life-saving requirements", quote := "lockmaster may refuse lockage to any vessel which fails to conform" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.300», "c", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.300», "c/1", some 13⟩, rules := [{ kind := .duty, who := "navigation interests", what := "immediately report uncontrolled barges with cargo, time, and location to lock", quote := "Any incident resulting in uncontrolled barges shall immediately be reported" },
-        { kind := .duty, who := "navigation interests", what := "keep lockmaster or locks informed of barge recovery progress", quote := "lockmaster or locks shall be kept informed of the progress" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.300», "c/2", some 14⟩, rules := [{ kind := .duty, who := "navigation interests", what := "notify nearest lock if moored barges breaking away could endanger lock", quote := "nearest lock shall be so notified, preferably the downstream lock." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.300», "c/3", some 15⟩, rules := [{ kind := .duty, who := "navigation interests", what := "report sunken or sinking barges to nearest downstream and upstream locks", quote := "Sunken or sinking barges shall be reported to the nearest lock" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.300», "c/4", some 16⟩, rules := [{ kind := .duty, who := "navigation interests", what := "notify nearest downstream lock of oil spill details and recovery measures", quote := "notify the nearest lock downstream, specifying the time and location" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.300», "c/5", some 17⟩, rules := [{ kind := .duty, who := "navigation interests", what := "report any activity conceivably endangering navigation or structure to lock", quote := "Any other activity on the waterways that could conceivably endanger navigation" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.300», "c/6", some 18⟩, rules := [{ kind := .duty, who := "navigation interests", what := "accurately identify cargo when reporting uncontrolled or sunken barges", quote := "cargo in the barges shall be accurately identified." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.300», "d/1", some 20⟩, rules := [{ kind := .right, who := "vessels", what := "lock through first in order of arrival", exc := ["vessels belong to United States", "commercial passenger vessels"], quote := "vessel arriving first at a lock shall normally be first" },
-        { kind := .right, who := "commercial passenger vessels", what := "precedence over cargo tows and like craft", cond := ["operating on published schedule or regularly in for-hire trade"], quote := "Licensed commercial passenger vessels operating on a published schedule or regularly" },
-        { kind := .right, who := "commercial cargo tows", what := "precedence over recreational craft", exc := ["paragraph f applies"], refs := [⟨UsLaw.Cfr.T33.«s207.300», "f", some 23⟩], quote := "Commercial cargo tows shall have precedence over recreational craft," }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.300», "d/2", some 21⟩, rules := [{ kind := .effect, who := "vessel arriving at arrival posts or markers", what := "deemed arrived at the locks", quote := "considered as having arrived at the locks within the meaning" },
-        { kind := .power, who := "lockmaster", what := "depart from normal precedence order to achieve best lock utilization", quote := "lockmaster may prescribe such departure from the normal order of precedence" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.300», "e", some 22⟩, rules := [{ kind := .duty, who := "masters and pilots", what := "use every precaution to prevent delay in entering or leaving locks", quote := "Masters and pilots must use every precaution to prevent unnecessary delay" },
-        { kind := .penalty, who := "vessels", what := "forfeit turn", cond := ["failing to enter locks with promptness when signalled"], quote := "Vessels failing to enter locks with reasonable promptness when signalled to do so shall lose their turn." },
-        { kind := .prohibition, who := "any person", what := "rearrange or switch barges in locks or approaches", exc := ["approved or directed by lockmaster"], quote := "Rearranging or switching of barges in the locks or in approaches is prohibited" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.300», "f", some 23⟩, rules := [{ kind := .duty, who := "lockmaster", what := "expedite lockage of recreational craft by locking with commercial craft", cond := ["both parties agree to joint use"], quote := "lockage of recreational craft shall be expedited by locking them through" },
-        { kind := .duty, who := "lockmaster", what := "direct recreational craft enter and depart while tow secured", cond := ["recreational craft locked simultaneously with commercial tows", "practicable"], quote := "lockmaster will direct, whenever practicable, that the recreational craft enter" },
-        { kind := .prohibition, who := "lockmaster", what := "lock recreational craft with vessels carrying volatile or toxic cargoes", quote := "Recreational craft will not be locked through with vessels carrying volatile" },
-        { kind := .duty, who := "lockmaster", what := "make separate lockage of recreational craft", cond := ["lockage not accomplished within time of three other lockages"], quote := "separate lockage of recreational craft shall be made." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.300», "g", some 24⟩, rules := [{ kind := .permission, who := "lockmaster", what := "permit simultaneous lockage of tows carrying dangerous cargoes", cond := ["agreement exists", "vessels secured", "no leak", "all masters agree"], refs := [⟨UsLaw.Cfr.T33.«s207.300», "g/1", some 25⟩, ⟨UsLaw.Cfr.T33.«s207.300», "g/2", some 26⟩, ⟨UsLaw.Cfr.T33.«s207.300», "g/3", some 27⟩], quote := "Simultaneous lockage of other tows with tows carrying dangerous cargoes or containing flammable vapors" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.300», "g/1", some 25⟩, rules := [{ kind := .effect, who := "lockmaster", what := "condition that first in and last out are secured", refs := [⟨UsLaw.Cfr.T33.«s207.300», "g", some 24⟩], quote := "The first vessel or tow in and the last vessel" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.300», "g/2", some 26⟩, rules := [{ kind := .effect, who := "lockmaster", what := "condition that dangerous cargo vessel or tow is not leaking", refs := [⟨UsLaw.Cfr.T33.«s207.300», "g", some 24⟩], quote := "Any vessel or tow carrying dangerous cargoes is not leaking." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.300», "g/3", some 27⟩, rules := [{ kind := .effect, who := "lockmaster", what := "condition that all masters have agreed to joint use", refs := [⟨UsLaw.Cfr.T33.«s207.300», "g", some 24⟩], quote := "All masters involved have agreed to the joint use of the lock" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.300», "h", some 28⟩, rules := [{ kind := .duty, who := "vessels awaiting lockage", what := "remain clear of structure and minimize approach time when signaled", quote := "Vessels awaiting their turn to lock shall remain sufficiently clear" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.300», "i", some 29⟩, rules := [{ kind := .duty, who := "vessels desiring navigable pass", what := "wait outside approach limits when dams are up, raised, lowered", exc := ["authorized otherwise by lockmaster"], quote := "vessels desiring to use the pass shall wait outside the limits" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.300», "j", some 30⟩, rules := [{ kind := .duty, who := "vessels and lockmasters", what := "make whistle long blasts under 10 seconds, short under 3 seconds", cond := ["whistle is used"], amt := "max 10 seconds; max 3 seconds", quote := "long blasts of the whistle shall not exceed 10 seconds" },
-        { kind := .duty, who := "lockmaster", what := "indicate by voice or hand wave when vessel may enter/leave", cond := ["lock lacks sound or visual signal installation"], quote := "lockmaster will indicate by voice or by the wave of a hand" },
-        { kind := .duty, who := "vessels", what := "approach with caution and await signal before entering or leaving", quote := "Vessels must approach the locks with caution and shall not enter" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.300», "j/1", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.300», "j/1/i", some 32⟩, rules := [{ kind := .duty, who := "vessels desiring lockage", what := "give prescribed whistle signal within one mile of approaching lock", amt := "max 1 mile", quote := "Vessels desiring lockage shall on approaching a lock give the following signals" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.300», "j/1/ii", some 33⟩, rules := [{ kind := .duty, who := "lock", what := "signal permission to enter using prescribed whistle blasts", quote := "When the lock is ready for entrance, the lock will give" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.300», "j/1/iii", some 34⟩, rules := [{ kind := .duty, who := "lock", what := "signal permission to leave using prescribed whistle blasts", quote := "Permission to leave the locks will be indicated by the following signals" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.300», "j/1/iv", some 35⟩, rules := [{ kind := .duty, who := "captains and crews of vessels in vicinity", what := "alert to reason and cope with situation upon four short blasts", cond := ["four or more short blasts delivered by lock"], quote := "captains and crews of vessels in the vicinity shall immediately become on the alert" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.300», "j/2", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.300», "j/2/i", some 37⟩, rules := [{ kind := .duty, who := "vessel", what := "stand clear when red light displayed", cond := ["red light displayed"], quote := "Red light. Lock cannot be made ready immediately. Vessel shall stand clear." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.300», "j/2/ii", some 38⟩, rules := [{ kind := .permission, who := "vessel", what := "approach under full control when amber light displayed", cond := ["amber light displayed"], quote := "Amber light. Lock is being made ready. Vessel may approach" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.300», "j/2/iii", some 39⟩, rules := [{ kind := .effect, who := "lock", what := "green light indicates lock ready for entrance", quote := "Green light. Lock is ready for entrance." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.300», "j/2/iv", some 40⟩, rules := [{ kind := .permission, who := "vessel", what := "enter under full control and extreme caution on green and amber", cond := ["green and amber displayed"], quote := "Green and amber. Lock is ready for entrance but gates cannot" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.300», "j/3", some 41⟩, rules := [{ kind := .permission, who := "vessel desiring passage", what := "make radio contact with operational lock via VHF-FM Maritime Band", scope := "operational locks except Kentucky River and Lock 3 Green River", quote := "Radio contact may be made by any vessel desiring passage." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.300», "j/4", some 42⟩, rules := [{ kind := .prohibition, who := "locks", what := "work on 156.8 MHz (Ch. 16)", exc := ["emergency involving risk of immediate loss of life or property"], quote := "locks are not permitted to work on this frequency except in an emergency" },
-        { kind := .permission, who := "vessels", what := "call and work Ch. 13 without switching", quote := "Vessels may call and work Ch. 13, without switching," },
-        { kind := .duty, who := "vessels", what := "refrain from interrupting or delaying Bridge to Bridge traffic", quote := "vessel to lock traffic must not interrupt or delay Bridge to Bridge traffic" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.300», "k", some 43⟩, rules := [{ kind := .duty, who := "raft operators", what := "moor rafts to avoid obstructing lock entrance and bring as directed", quote := "Rafts to be locked through shall be moored in such manner" },
-        { kind := .duty, who := "raft operators", what := "reassemble sections beyond lock without interfering with other vessels", when := "after passing the lock", quote := "After passing the lock the sections shall be reassembled at such distance" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.300», "l", some 44⟩, rules := [{ kind := .power, who := "lockmaster", what := "determine order of entry if multiple boats or tows enter", quote := "order of entry shall be determined by the lockmaster." },
-        { kind := .prohibition, who := "boats", what := "pass another boat in the lock", exc := ["directed by the lockmaster"], quote := "Except as directed by the lockmaster, no boat shall pass another" },
-        { kind := .prohibition, who := "boats", what := "enter or leave locks without direction from lockmaster", quote := "In no case will boats be permitted to enter or leave the locks" },
-        { kind := .duty, who := "craft passing through lock", what := "maintain sides free from projections injuring lock walls", quote := "sides of all craft passing through any lock shall be free from projections" },
-        { kind := .duty, who := "vessels", what := "provide and use suitable fenders to protect lock and guide walls", quote := "All vessels shall be provided with suitable fenders, and shall be used" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.300», "m", some 45⟩, rules := [{ kind := .duty, who := "vessel", what := "moor as directed by lockmaster with opposing bow and stern lines", when := "in locks", quote := "All vessels when in the locks shall" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.300», "ii", some 46⟩, rules := [{ kind := .prohibition, who := "any person", what := "moor unattended or nonpropelled vessels within 1200 feet of lock", amt := "1200 feet", scope := "upper or lower channel approaches", quote := "Mooring of unattended or nonpropelled vessels or small craft at the upper or lower channel approaches will not be permitted within 1200 feet" },
-        { kind := .prohibition, who := "vessel or other craft", what := "regularly or permanently moor in reach of navigation channel", exc := ["authorized in writing by District Engineer"], quote := "No vessel or other craft shall regularly or permanently moor in any reach" },
-        { kind := .prohibition, who := "floating craft", what := "moor in narrow or hazardous section of waterway", exc := ["emergency", "authorized in writing by District Engineer"], quote := "Nor shall any floating craft, except in an emergency, moor" },
-        { kind := .prohibition, who := "vessel or other craft", what := "regularly or permanently moor in congested section of waterway", exc := ["moored at approved facilities", "written exception by District Engineer"], quote := "all vessels or other craft are prohibited from regularly or permanently mooring in any section" },
-        { kind := .power, who := "District Engineer", what := "authorize in writing exceptions to channel and congested mooring prohibitions", quote := "District Engineer may authorize in writing exceptions to any of the above" },
-        { kind := .prohibition, who := "vessel or other craft", what := "moor to railroad tracks, riverbanks near tracks, utility poles, bridges", quote := "No vessel or other craft shall be moored to railroad tracks," },
-        { kind := .prohibition, who := "vessel or craft", what := "anchor over revetted banks of river", exc := ["great emergency"], quote := "Except in case of great emergency, no vessel or craft shall anchor over revetted banks" },
-        { kind := .prohibition, who := "floating plant", what := "land against revetted banks except at regular commercial landings", exc := ["launches and similar small craft", "great emergency"], quote := "no floating plant other than launches and similar small craft shall land against banks protected by revetment" },
-        { kind := .duty, who := "log raft operators", what := "construct, tie up, or land log rafts without damaging revetments", quote := "construction of log rafts along mattressed or paved banks or the tying up and landing" },
-        { kind := .duty, who := "vessel", what := "advise lockmaster at nearest lock when utilizing federal mooring facility", quote := "advise the lockmaster at the nearest lock from that point by the most expeditious means." },
-        { kind := .prohibition, who := "vessel", what := "attempt lock entry if draft not at least 3 inches shallower than sill depth", amt := "min 3 inches", quote := "No vessel shall attempt to enter a lock unless its draft is at least three inches less" },
-        { kind := .prohibition, who := "any person", what := "move lock machinery", exc := ["employees of the United States", "directed by lockmaster"], quote := "No one but employees of the United States shall move any lock machinery" },
-        { kind := .prohibition, who := "any person", what := "tamper or meddle with machinery or other lock parts", quote := "Tampering or meddling with the machinery or other parts of the lock is strictly forbidden." },
-        { kind := .prohibition, who := "any person", what := "place or discharge refuse into lock, walls, esplanade, canal, or bank", quote := "Placing or discharging refuse of any description into the lock, on lock walls" },
-        { kind := .duty, who := "vessels", what := "reduce speed and exercise special caution when passing construction or repair", quote := "vessels passing structures in the process of construction or repair shall reduce their speed" },
-        { kind := .effect, who := "§", what := "regulations do not affect liability of owners/operators for structural damage", quote := "restrictions and admonitions contained in these regulations shall not affect the liability" },
-        { kind := .prohibition, who := "any person", what := "trespass on locks, dams, or pertaining U.S. property", exc := ["specifically permitted areas"], quote := "Trespass on locks or dams or other U.S. property pertaining to the locks or dams is strictly prohibited" },
-        { kind := .prohibition, who := "any person", what := "fish from lock walls, guide walls, guard walls, or dams", exc := ["areas designated and posted by District Engineer"], quote := "No fishing will be permitted from lock walls, guide walls, or guard walls" },
-        { kind := .permission, who := "personnel from commercial and recreational craft", what := "enter lock structure for legitimate business reasons", quote := "Personnel from commercial and recreational craft will be allowed on the lock structure" },
-        { kind := .prohibition, who := "vessel or floating craft", what := "enter restricted areas posted immediately above and below each dam", quote := "No vessel or other floating craft shall enter any such restricted area at any time." },
-        { kind := .duty, who := "vessels", what := "exercise care to minimize waves and washes during high water periods", when := "river stages exceed ordinary high water", quote := "exercise reasonable care to minimize the effects of their bow waves" },
-        { kind := .duty, who := "vessels", what := "operate carefully and observe minimum bank distances near levees", quote := "observe minimum distances from banks which may be prescribed from time to time" },
-        { kind := .duty, who := "Corps of Engineers", what := "display prescribed navigation lights at locks during hours of darkness", when := "hours of darkness", scope := "all locks and dams except Kentucky River and Lock 3 Green River", quote := "following navigation lights will be displayed during hours of darkness:" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.300», "ii/i", some 47⟩, rules := [{ kind := .duty, who := "Corps of Engineers", what := "display three vertical green lights on upstream end of guard/intermediate wall", when := "hours of darkness", scope := "fixed dams or movable dams when up", quote := "Three green lights visible through an arc of 360° arranged in a vertical line" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.300», "ii/ii", some 48⟩, rules := [{ kind := .duty, who := "Corps of Engineers", what := "display two vertical green lights on downstream end of guard/intermediate wall", when := "hours of darkness", scope := "fixed dams or movable dams when up", quote := "Two green lights visible through an arc of 360° arranged in a vertical line" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.300», "ii/iii", some 49⟩, rules := [{ kind := .duty, who := "Corps of Engineers", what := "display single red light on each end of land guide wall", when := "hours of darkness", scope := "fixed dams or movable dams", quote := "A single red light, visible through an arc of 360° on each end" },
-        { kind := .duty, who := "Corps of Engineers", what := "display three red lights upstream, two red downstream on river wall", when := "hours of darkness until awash", scope := "movable dams lowered or partly lowered", quote := "displayed during hours of darkness until lock walls and weir piers are awash." },
-        { kind := .duty, who := "Corps of Engineers", what := "display white disk by day, white light by night when weirs open", when := "bear traps or weirs open causing set", quote := "displaying a white circular disk 5 feet in diameter" },
-        { kind := .duty, who := "Corps of Engineers", what := "display single red light on lock river wall ends when inoperative", scope := "Locks 1 and 2 Green River during high river stages", quote := "At Locks No. 1 and 2, Green River, when the locks are not in operation" },
-        { kind := .duty, who := "Corps of Engineers", what := "display single red light at each end of river wall", when := "hours of darkness until awash", scope := "Kentucky River and Lock 3 Green River", quote := "A single red light visible through an arc of 360° shall be displayed during hours of darkness" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.300», "ii/x/1", some 51⟩, rules := [{ kind := .duty, who := "Corps of Engineers", what := "mark limits of navigable pass with nun and can buoys", when := "river wall and dam awash until covered by project depth", quote := "limits of the navigable pass through the dam will be marked by buoys" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.300», "ii/x/2", some 52⟩, rules := [{ kind := .permission, who := "Corps of Engineers", what := "use red light on powerhouse instead of river wall buoys", when := "until structure awash", quote := "single red light located on top of one of these structures may be used instead" },
-        { kind := .duty, who := "vessel regularly navigating rivers", what := "keep a copy of these regulations on board at all times", quote := "A copy of these regulations shall be kept at all times on board each vessel" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 51, some 52] }
+      { loc := ⟨UsLaw.Cfr.T33.«s386.3», "a", some 0⟩, rules := [{ kind := .effect, who := "credit assistance", what := "capped at 49% eligible costs or senior project obligations", refs := [⟨UsLaw.Usc.T33.«s3908», "b/2/B", some 8⟩], quote := "The total amount of credit assistance" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.3», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "may offer credit assistance exceeding 49% of eligible costs", cond := ["excess assistance uses <= 25% fiscal-year subsidy"], refs := [⟨UsLaw.Usc.T33.«s3912», "d", some 15⟩, ⟨UsLaw.Cfr.T33.«s386.3», "b/1", some 2⟩, ⟨UsLaw.Cfr.T33.«s386.3», "b/2", some 3⟩], quote := "the Secretary may offer credit assistance" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.3», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "Corps", what := "consider exceeding 49% credit assistance on case-by-case basis", quote := "Use of the authority to offer" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.3», "b/2", some 3⟩, rules := [{ kind := .duty, who := "borrower", what := "meet and adhere to all other criteria and requirements", cond := ["authority to exceed 49% is used"], quote := "all other criteria and requirements described" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.3», "c", some 4⟩, rules := [{ kind := .effect, who := "total Federal assistance", what := "capped at 80% of total project costs", exc := ["specified rural water projects for Indian Tribe"], refs := [⟨UsLaw.Cfr.T33.«s386.2», "f", some 5⟩], quote := "total Federal assistance may not exceed" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.3», "d", some 5⟩, rules := [{ kind := .prohibition, who := "borrower", what := "must not use credit assistance proceeds for Corps cash contributions", exc := ["fees allowed by 33 U.S.C. 3908(b)(7)"], refs := [⟨UsLaw.Usc.T33.«s3908», "b/7", some 20⟩, ⟨UsLaw.Cfr.T33.«s386.15», "", none⟩], quote := "Proceeds from the credit assistance shall" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.3», "e", some 6⟩, rules := [{ kind := .permission, who := "Secretary", what := "may approve pre-assistance costs and in-kind contributions for eligible costs", refs := [⟨UsLaw.Cfr.T33.«s386.2», "k", some 24⟩, ⟨UsLaw.Cfr.T33.«s386.3», "h", some 12⟩], quote := "Costs incurred, and the value of" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.3», "f", some 7⟩, rules := [{ kind := .prohibition, who := "borrower", what := "must not refinance internal or interim costs over one year post-completion", when := "later than 1 year after substantial completion", refs := [⟨UsLaw.Cfr.T33.«s386.2», "ff", some 62⟩], quote := "No costs financed internally or with" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.3», "g", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.3», "g/1", some 9⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "must not obligate funds before categorical exclusion determination", refs := [⟨UsLaw.Cfr.T33.«s386.3», "g", some 8⟩], quote := "To issuance of a determination that" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.3», "g/2", some 10⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "must not obligate funds before finding of no significant impact", refs := [⟨UsLaw.Cfr.T33.«s386.3», "g", some 8⟩], quote := "Issuance of a Finding of No" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.3», "g/3", some 11⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "must not obligate funds before record of decision under NEPA", refs := [⟨UsLaw.Usc.T42.«s4321», "", none⟩, ⟨UsLaw.Cfr.T33.«s386.3», "g", some 8⟩], quote := "Issuance of a Record of Decision" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.3», "h", some 12⟩, rules := [{ kind := .duty, who := "Secretary", what := "fund secured loan based on financing needs and incurred costs", refs := [⟨UsLaw.Cfr.T33.«s386.2», "aa", some 57⟩, ⟨UsLaw.Cfr.T33.«s386.2», "e", some 4⟩], quote := "The Secretary shall fund a secured" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.3», "i", some 13⟩, rules := [{ kind := .effect, who := "secured loan interest rate", what := "equals or exceeds yield on comparable Treasury securities", refs := [⟨UsLaw.Usc.T33.«s3908», "b/4", some 13⟩], quote := "The interest rate on a secured" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.3», "j", some 14⟩, rules := [{ kind := .effect, who := "secured loan maturity date", what := "earlier of 35 years post-completion or project useful life", amt := "<= 35 years", refs := [⟨UsLaw.Cfr.T33.«s386.2», "dd", some 60⟩, ⟨UsLaw.Cfr.T33.«s386.2», "ff", some 62⟩], quote := "The final maturity date of a" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.3», "k", some 15⟩, rules := [{ kind := .prohibition, who := "borrower", what := "must not subordinate secured loan to project obligations in bankruptcy", refs := [⟨UsLaw.Usc.T33.«s3908», "b/6", some 19⟩], quote := "A secured loan will not be" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.3», "l", some 16⟩, rules := [{ kind := .duty, who := "Corps", what := "establish repayment schedule starting not later than 5 years post-completion", amt := "<= 35 years maturity", refs := [⟨UsLaw.Cfr.T33.«s386.2», "dd", some 60⟩], quote := "The Corps will establish a repayment" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
 
-noncomputable def c_s207_306 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s207.306»,
+noncomputable def c_s386_4 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s386.4»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s207.306», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.306», "b", some 1⟩, rules := [{ kind := .effect, who := "regulations in this section", what := "implement regulations contained in paragraph(s) of § 207.300", refs := [⟨UsLaw.Cfr.T33.«s207.300», "", none⟩], quote := "shall implement those contained in paragraph(s)" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s386.4», "a", some 0⟩, rules := [{ kind := .duty, who := "Corps", what := "publish solicitation announcing credit assistance availability", when := "each fiscal year budget authority available", refs := [⟨UsLaw.Cfr.T33.«s386.2», "m", some 30⟩, ⟨UsLaw.Cfr.T33.«s386.2», "u", some 41⟩], quote := "the Corps shall publish a solicitation" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.4», "b", some 1⟩, rules := [{ kind := .duty, who := "prospective borrower", what := "follow application process and submit preliminary application and financing details", refs := [⟨UsLaw.Cfr.T33.«s386.2», "y", some 55⟩, ⟨UsLaw.Cfr.T33.«s386.2», "u", some 41⟩], quote := "Prospective borrowers seeking credit assistance under" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.4», "c", some 2⟩, rules := [{ kind := .procedure, who := "prospective borrower", what := "proceed to closing after term sheet approval or negotiated terms", refs := [⟨UsLaw.Cfr.T33.«s386.2», "hh", some 64⟩, ⟨UsLaw.Cfr.T33.«s386.13», "", none⟩], quote := "the prospective borrower will proceed to" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s386_5 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s386.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s386.5», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.5», "a/1", some 1⟩, rules := [{ kind := .duty, who := "project", what := "comply with National Environmental Policy Act of 1969", refs := [⟨UsLaw.Usc.T42.«s4321», "", none⟩], quote := "The National Environmental Policy Act of" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.5», "a/2", some 2⟩, rules := [{ kind := .duty, who := "project", what := "comply with Archeological and Historic Preservation Act", refs := [⟨UsLaw.Usc.T16.«s469», "", none⟩], quote := "Archeological and Historic Preservation Act, 16" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.5», "a/3", some 3⟩, rules := [{ kind := .duty, who := "project", what := "comply with Clean Air Act", refs := [⟨UsLaw.Usc.T42.«s7401», "", none⟩], quote := "Clean Air Act, 42 U.S.C." }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.5», "a/4", some 4⟩, rules := [{ kind := .duty, who := "project", what := "comply with Clean Water Act", refs := [⟨UsLaw.Usc.T33.«s1251», "", none⟩], quote := "Clean Water Act, 33 U.S.C." }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.5», "a/5", some 5⟩, rules := [{ kind := .duty, who := "project", what := "comply with Coastal Barrier Resources Act", refs := [⟨UsLaw.Usc.T16.«s3501», "", none⟩], quote := "Coastal Barrier Resources Act, 16" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.5», "a/6", some 6⟩, rules := [{ kind := .duty, who := "project", what := "comply with Coastal Zone Management Act", refs := [⟨UsLaw.Usc.T16.«s1451», "", none⟩], quote := "Coastal Zone Management Act, 16" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.5», "a/7", some 7⟩, rules := [{ kind := .duty, who := "project", what := "comply with Endangered Species Act", refs := [⟨UsLaw.Usc.T16.«s1531», "", none⟩], quote := "Endangered Species Act, 16 U.S.C." }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.5», "a/8", some 8⟩, rules := [{ kind := .duty, who := "project", what := "comply with Executive Order 12898 on Environmental Justice", quote := "Federal Actions to Address Environmental Justice" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.5», "a/9", some 9⟩, rules := [{ kind := .duty, who := "project", what := "comply with Executive Order 11988 on Floodplain Management", quote := "Floodplain Management, Executive Order 11988" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.5», "a/10", some 10⟩, rules := [{ kind := .duty, who := "project", what := "comply with Executive Order 11990 on Protection of Wetlands", quote := "Protection of Wetlands, Executive Order 11990" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.5», "a/11", some 11⟩, rules := [{ kind := .duty, who := "project", what := "comply with Farmland Protection Policy Act", refs := [⟨UsLaw.Usc.T7.«s4201», "", none⟩], quote := "Farmland Protection Policy Act, 7" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.5», "a/12", some 12⟩, rules := [{ kind := .duty, who := "project", what := "comply with Fish and Wildlife Coordination Act", refs := [⟨UsLaw.Usc.T16.«s661», "", none⟩], quote := "Fish and Wildlife Coordination Act, 16" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.5», "a/13", some 13⟩, rules := [{ kind := .duty, who := "project", what := "comply with Magnuson-Stevens Fishery Conservation and Management Act", refs := [⟨UsLaw.Usc.T16.«s1801», "", none⟩], quote := "Magnuson-Stevens Fishery Conservation and Management" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.5», "a/14", some 14⟩, rules := [{ kind := .duty, who := "project", what := "comply with National Historic Preservation Act", refs := [⟨UsLaw.Usc.T54.«s300101», "", none⟩], quote := "National Historic Preservation Act, 54" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.5», "a/15", some 15⟩, rules := [{ kind := .duty, who := "project", what := "comply with Safe Drinking Water Act", refs := [⟨UsLaw.Usc.T42.«s300f», "", none⟩], quote := "Safe Drinking Water Act, 42" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.5», "a/16", some 16⟩, rules := [{ kind := .duty, who := "project", what := "comply with Wild and Scenic Rivers Act", refs := [⟨UsLaw.Usc.T16.«s1271», "", none⟩], quote := "Wild and Scenic Rivers Act, 16" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.5», "b/1", some 18⟩, rules := [{ kind := .duty, who := "project", what := "comply with Executive Order 12549 on Debarment and Suspension", quote := "Debarment and Suspension, Executive Order 12549" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.5», "b/2", some 19⟩, rules := [{ kind := .duty, who := "project", what := "comply with restrictions on lobbying under 31 U.S.C. 1352", refs := [⟨UsLaw.Usc.T31.«s1352», "", none⟩], quote := "New Restrictions on Lobbying, 31" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.5», "b/3", some 20⟩, rules := [{ kind := .duty, who := "project", what := "comply with prohibitions under 42 USC 7606 and 33 USC 1368", refs := [⟨UsLaw.Usc.T42.«s7606», "", none⟩, ⟨UsLaw.Usc.T33.«s1368», "", none⟩], quote := "Prohibitions relating to violations of the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.5», "b/4", some 21⟩, rules := [{ kind := .duty, who := "project", what := "comply with Uniform Relocation Assistance and Real Property Acquisition Policies Act", refs := [⟨UsLaw.Usc.T42.«s4601», "", none⟩], quote := "The Uniform Relocation Assistance and Real" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.5», "c/1", some 23⟩, rules := [{ kind := .duty, who := "project", what := "comply with Age Discrimination Act", refs := [⟨UsLaw.Usc.T42.«s6101», "", none⟩], quote := "Age Discrimination Act, 42 U.S.C.6101" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.5», "c/2", some 24⟩, rules := [{ kind := .duty, who := "project", what := "comply with Executive Order 11246 on Equal Employment Opportunity", quote := "Equal Employment Opportunity, Executive Order 11246" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.5», "c/3", some 25⟩, rules := [{ kind := .duty, who := "project", what := "comply with Section 504 of Rehabilitation Act", refs := [⟨UsLaw.Usc.T29.«s794», "", none⟩], quote := "Section 504 of the Rehabilitation Act" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.5», "c/4", some 26⟩, rules := [{ kind := .duty, who := "project", what := "comply with Title VI of Civil Rights Act of 1964", refs := [⟨UsLaw.Usc.T42.«s2000d», "", none⟩], quote := "Title VI of the Civil Rights" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.5», "d", some 27⟩, rules := [{ kind := .duty, who := "project", what := "comply with other applicable Federal requirements", quote := "Other Federal and compliance requirements as" }] }],
+    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 18, some 19, some 20, some 21, some 23, some 24, some 25, some 26, some 27] }
+
+noncomputable def c_s386_6 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s386.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s386.6», "a", some 0⟩, rules := [{ kind := .duty, who := "Corps", what := "follow E.O. 11988, E.O. 13690, and ER 1165-2-26", quote := "In making WIFIA funding decisions under" },
+        { kind := .duty, who := "applicant", what := "submit sufficient information for Corps to determine floodplain compliance", refs := [⟨UsLaw.Cfr.T33.«s386.6», "a", some 0⟩], quote := "Applicants shall submit information regarding the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.6», "b", some 1⟩, rules := [{ kind := .duty, who := "project", what := "meet or exceed applicable standards and E.O. 11988", quote := "Projects funded under this part will" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.6», "c", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "determine whether project occurs in floodplain and whether action is critical", quote := "project applicants shall determine whether the" },
+        { kind := .duty, who := "Corps", what := "implement Federal Flood Risk Management Standard and avoid unwise floodplain uses", quote := "The Corps will implement the Federal" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s386_7 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s386.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s386.7», "a", some 0⟩, rules := [{ kind := .duty, who := "project receiving credit assistance", what := "use only domestic iron and steel", exc := ["waiver granted by authorized official"], refs := [⟨UsLaw.Cfr.T33.«s386.7», "b", some 1⟩], quote := "All projects receiving credit assistance" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.7», "b", some 1⟩, rules := [{ kind := .definition, who := "iron and steel products", what := "specified products made primarily of iron/steel", refs := [⟨UsLaw.Usc.T33.«s3914», "b", some 1⟩], quote := "“iron and steel products” means the following" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s207_310 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s207.310»,
+noncomputable def c_s386_8 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s386.8»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s207.310», "a", some 0⟩, rules := [{ kind := .effect, who := "regulations", what := "rescind previous regulations of Secretary of War", quote := "All previous regulations of the Secretary" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.310», "b", some 1⟩, rules := [{ kind := .duty, who := "Mississippi River Power Co.", what := "discharge normal river flow below dam at all times", exc := ["specially provided in this section"], quote := "normal flow of the river shall" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.310», "c", some 2⟩, rules := [{ kind := .prohibition, who := "Mississippi River Power Co.", what := "raise pond level behind Keokuk Dam during navigation", cond := ["natural flow is falling or under approximately 64,000 cfs"], exc := ["written permission of U.S. District Engineer"], amt := "64,000 cubic feet per second, 6 feet", quote := "shall not during the period of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.310», "d", some 3⟩, rules := [{ kind := .procedure, who := "District Engineer", what := "grant permits governed by dam authorization law", quote := "granting of permits by the District" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.310», "e", some 4⟩, rules := [{ kind := .duty, who := "power company", what := "give due notice to District Engineer when proposing pond level change", quote := "shall give due notice to the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.310», "f", some 5⟩, rules := [{ kind := .duty, who := "power company", what := "hold river discharge operation records open to inspection", quote := "shall hold all records relating to" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.310», "g", some 6⟩, rules := [{ kind := .duty, who := "district engineer or authorized agent", what := "observe power company operations, maintain gages, and make examinations", quote := "It shall be the duty of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.310», "h", some 7⟩, rules := [{ kind := .effect, who := "Department of the Army", what := "approves regulating flow method; paragraph (g) rules exclude compensating variations", refs := [⟨UsLaw.Cfr.T33.«s207.310», "g", some 6⟩], quote := "approves the method of regulating the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+      { loc := ⟨UsLaw.Cfr.T33.«s386.8», "", none⟩, rules := [{ kind := .duty, who := "employer", what := "pay prevailing wages determined by Labor Secretary", quote := "All laborers and mechanics employed" }] }],
+    worded := [none] }
 
-noncomputable def c_s207_320 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s207.320»,
+noncomputable def c_s386_9 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s386.9»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s207.320», "", none⟩, rules := [{ kind := .effect, who := "regulations", what := "prescribe pool level control and supersede January 1, 1928 regulations", quote := "this section is prescribed for the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.320», "a", some 0⟩, rules := [{ kind := .prohibition, who := "licensee", what := "allow pool above dam to drop below elevations or exceed variations", amt := "744.5 feet, 743.3 feet, 745.5 feet, 0.5 foot per day, 0.1 foot per hour", quote := "pool above the dam shall not" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.320», "b", some 1⟩, rules := [{ kind := .duty, who := "licensee", what := "remove or lower all flashboards on dam crest", when := "pool above dam is above elevation 746.5", amt := "746.5 feet", quote := "all flashboards on the crest of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.320», "c", some 2⟩, rules := [{ kind := .duty, who := "licensee", what := "temporarily discharge water as directed by District Engineer", refs := [⟨UsLaw.Cfr.T33.«s207.320», "a", some 0⟩], quote := "licensee shall temporarily discharge water at" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.320», "d", some 3⟩, rules := [{ kind := .duty, who := "U.S. District Engineer", what := "notify licensee of periods river is considered open to navigation", quote := "duty of the U.S. District" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.320», "e", some 4⟩, rules := [{ kind := .duty, who := "District Engineer or authorized agent", what := "determine compliance by inspections, notify licensee, and report noncompliance", refs := [⟨UsLaw.Cfr.T33.«s207.320», "a", some 0⟩, ⟨UsLaw.Cfr.T33.«s207.320», "b", some 1⟩, ⟨UsLaw.Cfr.T33.«s207.320», "c", some 2⟩, ⟨UsLaw.Cfr.T33.«s207.320», "d", some 3⟩], quote := "duty of the said District Engineer" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+      { loc := ⟨UsLaw.Cfr.T33.«s386.9», "a", some 0⟩, rules := [{ kind := .duty, who := "Corps", what := "require preliminary rating opinion letter", when := "prospective borrower submits application", refs := [⟨UsLaw.Cfr.T33.«s386.9», "b", some 1⟩], quote := "the Corps shall require a preliminary" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.9», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.9», "b/1", some 2⟩, rules := [{ kind := .effect, who := "full funding", what := "contingent on investment-grade ratings for senior obligations", quote := "The assignment of investment-grade ratings" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.9», "b/2/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.9», "b/2/i/A", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.9», "b/2/i/B", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.9», "b/2/i/C", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.9», "b/2/ii", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "provide final rating opinion letter on direct loan", cond := ["instrument is senior, pari passu, general"], refs := [⟨UsLaw.Cfr.T33.«s386.9», "b/2/i", some 4⟩], quote := "The applicant must provide at least" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s386.9», "c", some 9⟩, rules := [{ kind := .duty, who := "prospective borrower", what := "exclude bond insurance effect from rating letters", exc := ["insurance credit enhancement secures WIFIA obligation"], refs := [⟨UsLaw.Cfr.T33.«s386.9», "a", some 0⟩, ⟨UsLaw.Cfr.T33.«s386.9», "b", some 1⟩], quote := "Neither the preliminary rating opinion letter" }] }],
+    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9] }
 
-noncomputable def c_s207_330 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s207.330»,
+noncomputable def c_s4_01 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s4.01»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s207.330», "a", some 0⟩, rules := [{ kind := .duty, who := "parties transporting logs, timbers, or rafts", what := "conduct operations to minimize interference with navigation and prevent log jams", quote := "shall conduct their operations so as" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.330», "b", some 1⟩, rules := [{ kind := .duty, who := "owner or representative in charge", what := "break log jam with least practicable delay", when := "formation of a jam", quote := "shall cause the same to be" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.330», "c", some 2⟩, rules := [{ kind := .duty, who := "representatives in charge of logs", what := "provide reasonable and necessary assistance to passing craft", quote := "shall be given all reasonable and" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.330», "d", some 3⟩, rules := [{ kind := .duty, who := "individual, firm, or corporation banking logs", what := "place logs to maintain clear navigable channel width", amt := ">= 20 feet", quote := "shall so place them as to" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.330», "e", some 4⟩, rules := [{ kind := .prohibition, who := "parties using river for rafted poles", what := "tie rafts abreast, with insufficient clearance, or exceeding three without landing", amt := ">= 50 feet, <= 3 rafts", quote := "shall not tie rafts up to" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s4.01», "", none⟩, rules := [{ kind := .purpose, who := "Coast Guard", what := "display OMB control numbers for information collection requirements", quote := "collects and displays the control numbers" }] }],
+    worded := [none] }
+
+noncomputable def c_s4_02 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s4.02»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s4.02», "", none⟩, rules := [{ kind := .effect, who := "Coast Guard", what := "lists current OMB control numbers for specified regulatory provisions", quote := "33 CFR part or section whereidentified" }] }],
+    worded := [none] }
+
+noncomputable def c_s40_1 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s40.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s40.1», "", none⟩, rules := [{ kind := .procedure, who := "applicant", what := "submit application online at uscga.edu using designated forms", quote := "Applications must be submitted online at" },
+        { kind := .power, who := "Superintendent of the Coast Guard Academy", what := "tender cadet appointments based on academic performance, scores, and board", quote := "The Superintendent of the Coast Guard" }] }],
+    worded := [none] }
+
+noncomputable def c_s401_1 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.1», "", none⟩, rules := [{ kind := .effect, who := "Seaway Regulations", what := "cites regulations as Seaway Regulations", quote := "These regulations may be cited as" }] }],
+    worded := [none] }
+
+noncomputable def c_s401_10 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.10», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.10», "a/1", some 1⟩, rules := [{ kind := .duty, who := "mooring lines", what := "be of uniform thickness throughout length", quote := "Be of a uniform thickness throughout" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.10», "a/2", some 2⟩, rules := [{ kind := .duty, who := "mooring lines", what := "have diameter max 28 mm wire or 64 mm synthetic", quote := "diameter not greater than 28 mm" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.10», "a/3", some 3⟩, rules := [{ kind := .duty, who := "mooring lines", what := "have spliced eye at least 2.4 m wire or 1.8 m synthetic", quote := "fitted with a hand spliced eye" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.10», "a/4", some 4⟩, rules := [{ kind := .duty, who := "mooring lines", what := "have sufficient strength to check vessel", quote := "Have sufficient strength to check" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.10», "a/5", some 5⟩, rules := [{ kind := .duty, who := "mooring lines", what := "be leadable to either side as required", quote := "arranged so that they may be" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.10», "a/6", some 6⟩, rules := [{ kind := .duty, who := "vessel", what := "keep mooring line test certificates available onboard", quote := "test certificate for each mooring line" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.10», "b", some 7⟩, rules := [{ kind := .duty, who := "vessel over 200 m", what := "use wire mooring lines complying with breaking strength table", exc := ["permitted by an officer"], refs := [⟨UsLaw.Cfr.T33.«s401.10», "d", some 9⟩], quote := "shall only use wire mooring lines" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.10», "c", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.10», "d", some 9⟩, rules := [{ kind := .prohibition, who := "any vessel", what := "use nylon line", quote := "nylon line is not permitted" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.10», "e", some 10⟩, rules := [{ kind := .duty, who := "hand held synthetic line", what := "meet paragraph (a) criteria and measure at least 65 m", refs := [⟨UsLaw.Cfr.T33.«s401.10», "a", some 0⟩], quote := "shall have a minimum length of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s401_101 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.101»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.101», "a", some 0⟩, rules := [{ kind := .penalty, who := "person willfully and knowingly violating regulation", what := "fine or imprisonment or both", amt := "up to $50,000 fine, 5 years prison", quote := "fined not more than $50,000" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.101», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.101», "b/1", some 2⟩, rules := [{ kind := .definition, who := "person", what := "anyone handling vessel contrary to regulations or orders", refs := [⟨UsLaw.Cfr.T33.«s401.101», "a", some 0⟩], quote := "person” is deemed to be" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.101», "b/2", some 3⟩, rules := [{ kind := .definition, who := "person", what := "party to act described in paragraph (b)(1)", refs := [⟨UsLaw.Cfr.T33.«s401.101», "a", some 0⟩, ⟨UsLaw.Cfr.T33.«s401.101», "b/1", some 2⟩], quote := "party to any act described" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.101», "b/3", some 4⟩, rules := [{ kind := .definition, who := "person", what := "owner, charterer, or master of vessel committing act", refs := [⟨UsLaw.Cfr.T33.«s401.101», "a", some 0⟩, ⟨UsLaw.Cfr.T33.«s401.101», "b/1", some 2⟩], quote := "owner, charterer or master of" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s207_340 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s207.340»,
+noncomputable def c_s401_102 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.102»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s207.340», "a", some 0⟩, rules := [{ kind := .definition, who := "these reservoirs", what := "Winnibigoshish, Leech Lake, Pokegama, Sandy Lake, Pine River and Gull Lake", quote := "These reservoirs include Winnibigoshish, Leech" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.340», "b", some 1⟩, rules := [{ kind := .penalty, who := "person knowingly and willfully violating rules", what := "fine up to $500 or imprisonment up to 6 months", amt := "<= $500, <= 6 months", refs := [⟨UsLaw.Usc.T33.«s601», "", none⟩], quote := "liable to a fine not exceeding" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.340», "c", some 2⟩, rules := [{ kind := .effect, who := "regulations", what := "revoke February 11, 1931 regulations and subsequent amendments", quote := "hereby revoked and the following substituted" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.340», "d", some 3⟩, rules := [{ kind := .power, who := "U.S. District Engineer, St. Paul, Minnesota", what := "direct accumulation and discharge of water from reservoirs", quote := "shall be under the direction of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.340», "d/1", some 4⟩, rules := [{ kind := .power, who := "officer in charge", what := "vary discharge at any time for repairs, inspection, or damage prevention", quote := "discharge from any reservoir may be" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.340», "d/2", some 5⟩, rules := [{ kind := .duty, who := "officer in charge", what := "regulate discharge during navigation season to maintain sufficient water stage", quote := "volume of water discharged from the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.340», "e", some 6⟩, rules := [{ kind := .permission, who := "any person", what := "sluice or lock logs through dams", quote := "Logs and other floating bodies may" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.340», "f", some 7⟩, rules := [{ kind := .prohibition, who := "person", what := "place floating bodies in stream or pond above or below dam", quote := "No person shall place floating bodies" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.340», "g", some 8⟩, rules := [{ kind := .prohibition, who := "person", what := "trespass on reservoir dam, dike, embankment, or property", quote := "No one shall trespass on any" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s401.102», "a", some 0⟩, rules := [{ kind := .penalty, who := "person described in § 401.101(b)", what := "liable to civil penalty of not more than $117,608", cond := ["violates regulation in this chapter"], amt := "$117608", refs := [⟨UsLaw.Cfr.T33.«s401.101», "b", some 1⟩], quote := "liable to a civil penalty" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.102», "b", some 1⟩, rules := [{ kind := .power, who := "Corporation", what := "remit, mitigate or compromise any penalty", refs := [⟨UsLaw.Cfr.T33.«s401.102», "a", some 0⟩], quote := "may, in its discretion, remit, mitigate" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.102», "c", some 2⟩, rules := [{ kind := .power, who := "Corporation", what := "request Attorney General commence action for collection in district court", cond := ["failure to collect penalty levied under section"], quote := "may request the United States Attorney General" },
+        { kind := .effect, who := "vessel", what := "liable in rem and proceeded against accordingly", cond := ["violation of regulation committed by means of vessel"], quote := "shall be liable in rem" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s401_11 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.11», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.11», "a/1", some 1⟩, rules := [{ kind := .duty, who := "mooring lines", what := "lead through Manager/Corporation approved fairlead or closed chock", quote := "Be led at the vessel's side" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.11», "a/2", some 2⟩, rules := [{ kind := .duty, who := "mooring lines", what := "pass through at most 3 fixed horn rollers", quote := "Pass through not more than three" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.11», "a/3", some 3⟩, rules := [{ kind := .duty, who := "hull-flush fairleads", what := "be permanently fendered to prevent line pinching", quote := "be permanently fendered to prevent" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.11», "a/4", some 4⟩, rules := [{ kind := .duty, who := "vessel", what := "round sharp edges of fairlead chock or bulwark", quote := "all sharp edges of the fairlead" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.11», "b", some 5⟩, rules := [{ kind := .duty, who := "wire lines", what := "lead only through approved roller type fairleads", quote := "Wire lines shall only be led" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s401_12 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.12»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.12», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.12», "a/1", some 1⟩, rules := [{ kind := .duty, who := "vessel 100 m or less", what := "have at least 3 mooring lines two power operated", exc := ["permitted by an officer"], quote := "at least three mooring lines" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.12», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "vessel 100 m or less", what := "lead forward and astern power-operated lines", quote := "One line shall lead forward from" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.12», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "vessel 100 m or less", what := "lead hawser astern from bow through closed chock", quote := "One synthetic hawser may be hand" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.12», "a/2", some 4⟩, rules := [{ kind := .duty, who := "vessel over 100 m up to 150 m", what := "have 3 power-operated mooring lines", exc := ["permitted by an officer"], quote := "have three mooring lines—wires" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.12», "a/2/i", some 5⟩, rules := [{ kind := .duty, who := "vessel over 100 m up to 150 m", what := "lead all lines through approved chocks or fairleads", quote := "All lines shall be led through" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.12», "a/2/ii", some 6⟩, rules := [{ kind := .duty, who := "vessel over 100 m up to 150 m", what := "lead two lines from bow and one from quarter", quote := "One mooring line shall lead forward" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.12», "a/3", some 7⟩, rules := [{ kind := .duty, who := "vessel over 150 m up to 200 m", what := "have 4 power-operated mooring lines", exc := ["permitted by an officer"], quote := "have four mooring lines, wires" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.12», "a/3/i", some 8⟩, rules := [{ kind := .duty, who := "vessel over 150 m up to 200 m", what := "lead one forward and one astern from bow", quote := "One mooring line shall lead forward and one mooring line shall lead astern from the break" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.12», "a/3/ii", some 9⟩, rules := [{ kind := .duty, who := "vessel over 150 m up to 200 m", what := "lead one forward and one astern from quarter", quote := "One mooring line shall lead forward and one mooring line shall lead astern from the quarter" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.12», "a/3/iii", some 10⟩, rules := [{ kind := .duty, who := "vessel over 150 m up to 200 m", what := "lead all lines through approved chocks or fairleads", quote := "All lines shall be led through closed chocks or fairleads acceptable" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.12», "a/4", some 11⟩, rules := [{ kind := .duty, who := "vessel over 200 m", what := "have 4 power-operated wire mooring lines", exc := ["permitted by an officer"], quote := "have four mooring lines—wires, independently" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.12», "a/4/i", some 12⟩, rules := [{ kind := .duty, who := "vessel over 200 m", what := "lead one forward and one astern from bow", quote := "One mooring line shall lead forward and one mooring line shall lead astern from the break of the bow." }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.12», "a/4/ii", some 13⟩, rules := [{ kind := .duty, who := "vessel over 200 m", what := "lead one forward and one astern from quarter", quote := "One mooring line shall lead forward and one mooring line shall lead astern from the quarter." }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.12», "a/4/iii", some 14⟩, rules := [{ kind := .duty, who := "vessel over 200 m", what := "lead all lines through approved type fairlead", quote := "All lines shall be led through a type" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.12», "a/5", some 15⟩, rules := [{ kind := .duty, who := "vessel", what := "have at least two spare mooring lines ready", quote := "minimum of two spare mooring lines" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.12», "b", some 16⟩, rules := [{ kind := .duty, who := "vessel 100 m or more", what := "locate fairleads or chocks according to table specifications", exc := ["permitted by the officer"], quote := "table sets out the requirements for" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s401_13 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.13»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.13», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.13», "a", some 0⟩, rules := [{ kind := .duty, who := "hand lines", what := "be made of material acceptable to Manager/Corporation", quote := "Be made of material acceptable to" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.13», "b", some 1⟩, rules := [{ kind := .duty, who := "hand lines", what := "be uniform 12-18 mm diameter and at least 30 m", quote := "Be of uniform thickness and have" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.13», "c", some 2⟩, rules := [{ kind := .prohibition, who := "hand lines", what := "be weighted or have knotted ends", quote := "Not be weighted or have knotted" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s401_14 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.14»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.14», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel", what := "clear anchors and have buoys free to deploy", when := "prior to entering Seaway", quote := "have their anchors cleared and have" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.14», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel", what := "deploy anchor marking buoy when dropping anchor", exc := ["designated Seaway anchorages"], scope := "Seaway waters", quote := "deploy the anchor marking buoy when" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.14», "c", some 2⟩, rules := [{ kind := .duty, who := "vessel", what := "have operational anchors and retrieve any deployed anchor", quote := "equipped with operational anchor(s) suitably rigged" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s401_15 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.15»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.15», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel over 125 m keel laid after 1975-01-01", what := "be equipped with a stern anchor", quote := "equipped with a stern anchor." }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.15», "b", some 1⟩, rules := [{ kind := .duty, who := "ITB or ATB over 125 m constructed after 2003-01-01", what := "be equipped with a stern anchor", quote := "constructed after January 1, 2003" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s401_16 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.16»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.16», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.16», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel or ITB/ATB of 1600 gross registered tons", what := "have direction and shaft rpm indicators in wheelhouse/engine room", quote := "Propeller direction and shaft r.p.m." }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.16», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel or ITB/ATB of 1600 gross registered tons", what := "have wrong-way propeller direction alarms within 8 seconds", exc := ["device prevents engine operation against orders"], quote := "Visible and audible wrong-way propeller" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s401_17 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.17»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.17», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.17», "a", some 0⟩, rules := [{ kind := .duty, who := "variable pitch vessel of 1600 gross registered tons", what := "have pitch indicator in wheelhouse and engine room", quote := "pitch indicator in the wheelhouse and" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.17», "b", some 1⟩, rules := [{ kind := .duty, who := "variable pitch vessel of 1600 gross registered tons", what := "have wrong-way pitch alarms with max 8 second delay", quote := "Visible and audible pitch alarms, with" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s401_18 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.18»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.18», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.18», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel", what := "have steering light on centerline visible from helm", quote := "steering light located on the centerline" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.18», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel", what := "have two steering lights equidistant from centerline", quote := "Two steering lights located at equal" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s401_19 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.19»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.19», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel lacking ordure containers", what := "have sewage disposal system meeting Canadian and U.S. laws", quote := "equipped with a sewage disposal system" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.19», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.19», "b/1", some 2⟩, rules := [{ kind := .duty, who := "vessel", what := "destroy garbage by incinerator or disposal device", quote := "Destroyed by means of an incinerator" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.19», "b/2", some 3⟩, rules := [{ kind := .duty, who := "vessel", what := "retain garbage in covered leak-proof containers onboard", quote := "Retained on board in covered, leak-proof" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.19», "c", some 4⟩, rules := [{ kind := .prohibition, who := "any person", what := "discharge or dispose substance onto lockwall or tie-up wall", quote := "No substance shall be discharged or" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.19», "d", some 5⟩, rules := [{ kind := .prohibition, who := "any vessel", what := "burn shipboard garbage between CIP 2/Cape Vincent, CIP 15/16", quote := "Burning of shipboard garbage is prohibited" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s401_2 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.2», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.2», "a", some 0⟩, rules := [{ kind := .definition, who := "Corporation", what := "Great Lakes St. Lawrence Seaway Development Corporation", quote := "Corporation means the Great Lakes St." }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.2», "b", some 1⟩, rules := [{ kind := .definition, who := "E-business", what := "web applications for electronic submission to SLSMC", quote := "E-business means web applications on the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.2», "c", some 2⟩, rules := [{ kind := .definition, who := "Flashpoint", what := "lowest temperature liquid vapor forms ignitable mixture", quote := "Flashpoint means the lowest temperature of" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.2», "d", some 3⟩, rules := [{ kind := .definition, who := "Hands Free Mooring (HFM)", what := "system using vacuum pads on lock rails", quote := "Hands Free Mooring (HFM) means" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.2», "e", some 4⟩, rules := [{ kind := .definition, who := "Manager", what := "St. Lawrence Seaway Management Corporation", quote := "Manager means the St. Lawrence Seaway" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.2», "f", some 5⟩, rules := [{ kind := .definition, who := "Navigation season", what := "annual period designated for open navigation", quote := "Navigation season means the annual period" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.2», "g", some 6⟩, rules := [{ kind := .definition, who := "E-business", what := "web applications for electronic submission to SLSMC", quote := "E-business means web applications on the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.2», "h", some 7⟩, rules := [{ kind := .definition, who := "Passing through", what := "transit through lock or enclosed approach waters", quote := "Passing through means in transit through" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.2», "i", some 8⟩, rules := [{ kind := .definition, who := "Pleasure craft", what := "vessel used exclusively for pleasure without fare", quote := "Pleasure craft means a vessel, however" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.2», "j", some 9⟩, rules := [{ kind := .definition, who := "Preclearance", what := "authorization to transit given by Corporation/Manager", quote := "Preclearance means the authorization given by" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.2», "k", some 10⟩, rules := [{ kind := .definition, who := "Representative", what := "owner, charterer, agent, or toll payer", quote := "Representative means the owner or charterer" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.2», "l", some 11⟩, rules := [{ kind := .definition, who := "Seaway", what := "deep waterway between Montreal and Lake Erie", quote := "Seaway means the deep waterway between" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.2», "m", some 12⟩, rules := [{ kind := .definition, who := "Seaway station", what := "radio station operated by Corporation or Manager", refs := [⟨UsLaw.Cfr.T33.«s401.62», "", none⟩], quote := "Seaway station means a radio station" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.2», "n", some 13⟩, rules := [{ kind := .definition, who := "Tanker", what := "vessel specifically constructed for carrying bulk liquids", quote := "Tanker means any vessel specifically constructed" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.2», "o", some 14⟩, rules := [{ kind := .definition, who := "Tariff of Tolls", what := "Schedule of Tolls in Canada", quote := "Tariff of Tolls means the same" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.2», "p", some 15⟩, rules := [{ kind := .definition, who := "Tolls(s) or tolls and charges", what := "included in definition of fees in Canada", quote := "Tolls(s) or tolls and charges" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.2», "q", some 16⟩, rules := [{ kind := .definition, who := "Towed", what := "pushed or pulled through the water", quote := "Towed means pushed or pulled through" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.2», "r", some 17⟩, rules := [{ kind := .definition, who := "Transit", what := "use Seaway upbound or downbound", quote := "Transit means to use the Seaway" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.2», "s", some 18⟩, rules := [{ kind := .definition, who := "Vessel", what := "craft used as water transportation means", quote := "Vessel (ship in Canada) means any" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.2», "t", some 19⟩, rules := [{ kind := .definition, who := "Vessel traffic controller", what := "officer controlling vessel traffic from Seaway station", quote := "Vessel traffic controller (ship traffic controller" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
+
+noncomputable def c_s401_20 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.20»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.20», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.20», "a/1", some 1⟩, rules := [{ kind := .duty, who := "commercial pre-clearance vessel >=300 GT, >20m LOA, or >50 passengers", what := "use AIS transponder to transit Seaway", refs := [⟨UsLaw.Cfr.T33.«s401.22», "", none⟩], quote := "must use an Automatic Identification System" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.20», "a/2", some 2⟩, rules := [{ kind := .duty, who := "dredge, floating plant, or towing vessel over 8 m", what := "use AIS transponder to transit Seaway", quote := "Each dredge, floating plant or towing" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.20», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.20», "b/1", some 4⟩, rules := [{ kind := .duty, who := "AIS vessel", what := "comply with IMO Resolution MSC.74(69) Annex 3", refs := [⟨UsLaw.Cfr.T33.«s401.20», "a", some 0⟩], quote := "Resolution MSC.74(69), Annex 3" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.20», "b/2", some 5⟩, rules := [{ kind := .duty, who := "AIS vessel", what := "comply with ITU-R Recommendation M.1371-5: 2014", refs := [⟨UsLaw.Cfr.T33.«s401.20», "a", some 0⟩], quote := "Recommendation M.1371-5: 2014" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.20», "b/3", some 6⟩, rules := [{ kind := .duty, who := "AIS vessel", what := "comply with IEC 61993-2 Ed.3", refs := [⟨UsLaw.Cfr.T33.«s401.20», "a", some 0⟩], quote := "IEC 61993-2 Ed.3" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.20», "b/4", some 7⟩, rules := [{ kind := .duty, who := "AIS vessel", what := "comply with IMO Guidelines NAV 48/18 with pilot plug", refs := [⟨UsLaw.Cfr.T33.«s401.20», "a", some 0⟩], quote := "Guidelines for Installation of Shipborne" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.20», "b/5", some 8⟩, rules := [{ kind := .duty, who := "AIS vessel", what := "locate MKD visibly near conning position", refs := [⟨UsLaw.Cfr.T33.«s401.20», "a", some 0⟩], quote := "The Minimum Keyboard Display (MKD) shall" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.20», "b/6", some 9⟩, rules := [{ kind := .duty, who := "AIS vessel", what := "compute AIS position reports using SBAS", refs := [⟨UsLaw.Cfr.T33.«s401.20», "a", some 0⟩], quote := "Computation of AIS position reports using" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.20», "b/7", some 10⟩, rules := [{ kind := .permission, who := "AIS vessel", what := "use temporary unit meeting paragraphs (b)(1)-(6)", refs := [⟨UsLaw.Cfr.T33.«s401.20», "b/1", some 4⟩, ⟨UsLaw.Cfr.T33.«s401.20», "b/2", some 5⟩, ⟨UsLaw.Cfr.T33.«s401.20», "b/3", some 6⟩, ⟨UsLaw.Cfr.T33.«s401.20», "b/4", some 7⟩, ⟨UsLaw.Cfr.T33.«s401.20», "b/5", some 8⟩, ⟨UsLaw.Cfr.T33.«s401.20», "b/6", some 9⟩], quote := "use of a temporary unit meeting" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.20», "b/8", some 11⟩, rules := [{ kind := .permission, who := "vessel under 30 m LOA", what := "use portable AIS compatible with (b)(1)-(3), (5), (6)", refs := [⟨UsLaw.Cfr.T33.«s401.20», "b/1", some 4⟩, ⟨UsLaw.Cfr.T33.«s401.20», "b/2", some 5⟩, ⟨UsLaw.Cfr.T33.«s401.20», "b/3", some 6⟩, ⟨UsLaw.Cfr.T33.«s401.20», "b/5", some 8⟩, ⟨UsLaw.Cfr.T33.«s401.20», "b/6", some 9⟩], quote := "use of portable AIS compatible with" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s401_201 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.201»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.201», "a", some 0⟩, rules := [{ kind := .effect, who := "Administrator of SLSDC", what := "holds delegated authority vested in Secretary under specified statutory sections", quote := "delegated to the Administrator of the Saint" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.201», "b", some 1⟩, rules := [{ kind := .power, who := "Administrator", what := "authorize Corporation's Associate Administrator to administer statute under this subpart", quote := "authorizes the Corporation's Associate Administrator" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s401_202 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.202»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.202», "", none⟩, rules := [{ kind := .purpose, who := "anyone", what := "statute authorizes assessment and collection of civil penalty up to $25,000", cond := ["violates regulation issued under that section"], amt := "$25000", quote := "authorizes the assessment and collection of" }] }],
+    worded := [none] }
+
+noncomputable def c_s401_203 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.203»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.203», "a", some 0⟩, rules := [{ kind := .procedure, who := "Corporation", what := "bring violations of Seaway Regulations to alleged violator's attention", when := "at time of detection whenever possible", quote := "brought to the attention of the" },
+        { kind := .procedure, who := "Corporation", what := "give written notification of fact of violation", cond := ["appropriate"], quote := "written notification of the fact of" },
+        { kind := .procedure, who := "alleged violator", what := "appear before Associate Administrator or submit written statement", when := "within 15 days of notification", quote := "has 15 days in which to" },
+        { kind := .duty, who := "Associate Administrator", what := "determine whether violation of Seaway Regulations occurred", when := "upon expiration of 15-day period", quote := "Associate Administrator shall, upon expiration of" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.203», "b", some 1⟩, rules := [{ kind := .duty, who := "Associate Administrator", what := "determine whether to invoke no penalty or part/full penalty", cond := ["decides violation of Seaway Regulations occurred"], quote := "determination will be made as to" },
+        { kind := .duty, who := "Associate Administrator", what := "give written notice of decision advising violator", quote := "written notice of the decision shall" },
+        { kind := .right, who := "violator", what := "petition for relief or appear in person", when := "within 15 days or longer allowed period", quote := "right to petition for relief within" },
+        { kind := .power, who := "Associate Administrator", what := "mitigate penalty or remit it in full", exc := ["action limited by paragraph (f)"], refs := [⟨UsLaw.Cfr.T33.«s401.203», "f", some 5⟩], quote := "may mitigate the penalty or remit" },
+        { kind := .prohibition, who := "Associate Administrator", what := "take remission or mitigation action", cond := ["violator maintains non-commission", "invocation of penalty concluded proper"], quote := "no remission or mitigation action will" },
+        { kind := .permission, who := "Associate Administrator", what := "grant relief as circumstances warrant", cond := ["violator petitions for relief without contesting violation"], quote := "relief may be granted as the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.203», "c", some 2⟩, rules := [{ kind := .effect, who := "penalty mitigation", what := "conditional upon payment of balance within 15 days or allowed period", quote := "conditional upon payment of the balance" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.203», "d", some 3⟩, rules := [{ kind := .right, who := "violator", what := "appeal to Administrator from action of Associate Administrator", when := "within 15 days or longer allowed period", quote := "may appeal to the Administrator from" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.203», "e", some 4⟩, rules := [{ kind := .duty, who := "Associate Administrator", what := "grant reasonable extension of time", cond := ["alleged violator requests additional time", "sufficient justification shown"], quote := "will grant a reasonable extension of" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.203», "f", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.203», "f/1", some 6⟩, rules := [{ kind := .duty, who := "Corporation's Chief Counsel", what := "forward case to US Attorney with recommendation to collect penalty", cond := ["violator does not respond within prescribed time"], refs := [⟨UsLaw.Cfr.T33.«s401.203», "f", some 5⟩], quote := "forward cases involving violations of the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.203», "f/2", some 7⟩, rules := [{ kind := .duty, who := "Corporation's Chief Counsel", what := "forward case to US Attorney with recommendation to collect penalty", cond := ["violator fails or refuses to pay or appeal within time"], refs := [⟨UsLaw.Cfr.T33.«s401.203», "f", some 5⟩], quote := "fails or refuses to pay the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.203», "f/3", some 8⟩, rules := [{ kind := .duty, who := "Corporation's Chief Counsel", what := "forward case to US Attorney with recommendation to collect penalty", cond := ["denial rejected, violator fails to appeal or remit payment"], refs := [⟨UsLaw.Cfr.T33.«s401.203», "f", some 5⟩, ⟨UsLaw.Cfr.T33.«s401.203», "b", some 1⟩], quote := "Associate Administrator, upon review, disagrees and" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.203», "f/4", some 9⟩, rules := [{ kind := .duty, who := "Corporation's Chief Counsel", what := "forward case to US Attorney with recommendation to collect penalty", cond := ["violator fails to pay penalty determined by Administrator"], refs := [⟨UsLaw.Cfr.T33.«s401.203», "f", some 5⟩], quote := "fails to pay within the prescribed" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.203», "g", some 10⟩, rules := [{ kind := .duty, who := "Corporation's Chief Counsel", what := "refer findings to United States Attorney for appropriate action", cond := ["report discloses evidence of Federal criminal statute violation"], refs := [⟨UsLaw.Cfr.T33.«s401.204», "", none⟩], quote := "shall refer the findings to the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s401_204 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.204»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.204», "a", some 0⟩, rules := [{ kind := .effect, who := "Department of Justice", what := "finally determines prosecution in Federal courts for criminal violations", quote := "finally determined the Department of Justice" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.204», "b", some 1⟩, rules := [{ kind := .power, who := "Corporation's Chief Counsel", what := "determine whether criminal violation justifies referral to U.S. Attorney", quote := "authorized to determine whether or not" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.204», "c", some 2⟩, rules := [{ kind := .duty, who := "Corporation's Chief Counsel", what := "identify violated regulations and make specific recommendations to U.S. Attorney", quote := "identify the regulations that were violated" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.204», "d", some 3⟩, rules := [{ kind := .effect, who := "Corporation", what := "authority terminates with respect to criminal aspects of violation", when := "upon referral of case to U.S. Attorney", quote := "terminates the Corporation's authority with respect" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s401_205 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.205»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.205», "a", some 0⟩, rules := [{ kind := .power, who := "Corporation's Chief Counsel", what := "determine whether to refer criminal violation to U.S. Attorney", refs := [⟨UsLaw.Cfr.T33.«s401.204», "", none⟩], quote := "authorized to determine whether to refer" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.205», "b", some 1⟩, rules := [{ kind := .effect, who := "civil penalty proceedings", what := "initiation by Associate Administrator not barred by U.S. Attorney criminal decision", quote := "shall not bar the initiation of" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s401_206 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.206»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.206», "a", some 0⟩, rules := [{ kind := .duty, who := "payor", what := "pay by money order or certified check mailed to Comptroller", exc := ["paid in person at Corporation offices"], quote := "payment must be by money order" },
+        { kind := .permission, who := "payor", what := "pay in person in cash, postal money order, or check", cond := ["payment made in person at Corporation offices"], quote := "payment may be in cash or" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.206», "b", some 1⟩, rules := [{ kind := .duty, who := "Corporation", what := "acknowledge payment of penalty by written receipt", quote := "acknowledged by written receipt" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.206», "c", some 2⟩, rules := [{ kind := .duty, who := "Corporation", what := "notify payor and request application for refund mailed to Chief Engineer", cond := ["penalty paid determined improperly or excessively imposed"], quote := "payor will be notified and requested" },
+        { kind := .procedure, who := "payor", what := "submit application for refund within one year of notification", when := "within one year of notification date", quote := "must be made by the payor" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.206», "d", some 3⟩, rules := [{ kind := .duty, who := "alleged violator", what := "post bond suitable to Associate Administrator before departing", cond := ["alleged violator is about to leave US jurisdiction"], quote := "required, before being allowed to depart" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s401_21 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.21»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.21», "", none⟩, rules := [{ kind := .duty, who := "vessels transiting U.S. Seaway waters", what := "comply with Schedule I requirements", scope := "U.S. waters of St. Lawrence Seaway", quote := "subject to the requirements set out" }] }],
+    worded := [none] }
+
+noncomputable def c_s401_22 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.22»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.22», "a", some 0⟩, rules := [{ kind := .prohibition, who := "vessel", what := "transit without preclearance application approved by Corporation or Manager", exc := ["pleasure craft 300 gross registered tons or less"], refs := [⟨UsLaw.Cfr.T33.«s401.24», "", none⟩, ⟨UsLaw.Cfr.T33.«s401.25», "", none⟩], quote := "No vessel, other than a pleasure" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.22», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.22», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "vessel", what := "transit while preclearance suspended for toll guarantee expiration", refs := [⟨UsLaw.Cfr.T33.«s401.22», "b", some 1⟩], quote := "expiration of the representative's guarantee" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.22», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "vessel", what := "transit while preclearance suspended for change of representative", refs := [⟨UsLaw.Cfr.T33.«s401.22», "b", some 1⟩], quote := "A change of representative of the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.22», "b/3", some 4⟩, rules := [{ kind := .prohibition, who := "vessel", what := "transit while preclearance suspended for physical alteration | until: preclearance reapplication approved", refs := [⟨UsLaw.Cfr.T33.«s401.22», "b", some 1⟩], quote := "material alteration in the physical characteristics" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.22», "b/4", some 5⟩, rules := [{ kind := .prohibition, who := "vessel", what := "transit while preclearance suspended for past due invoices", refs := [⟨UsLaw.Cfr.T33.«s401.22», "b", some 1⟩, ⟨UsLaw.Cfr.T33.«s401.75», "", none⟩], quote := "Past due invoices by the representative" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.22», "c", some 6⟩, rules := [{ kind := .prohibition, who := "non-commercial vessel 300 GT or less", what := "apply for preclearance status", exc := ["permitted by an officer"], quote := "cannot apply for preclearance status and" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s401_23 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.23»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.23», "a", some 0⟩, rules := [{ kind := .effect, who := "vessel applying for preclearance", what := "liability insurance >= $100 per gross registered ton required", quote := "condition of approval of an application" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.23», "b", some 1⟩, rules := [{ kind := .prohibition, who := "vessel", what := "transit while liability insurance is not in force", quote := "No vessel shall transit while its" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s401_24 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.24»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.24», "a", some 0⟩, rules := [{ kind := .permission, who := "representative of vessel", what := "apply for preclearance on form guaranteeing fees", when := "24h prior, 08:00-16:00 M-F non-holidays", quote := "representative of a vessel may, on" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.24», "b", some 1⟩, rules := [{ kind := .permission, who := "Manager", what := "assign 5-year continuous preclearance for toll-exempt representatives", refs := [⟨UsLaw.Cfr.T33.«s401.26», "c", some 9⟩, ⟨UsLaw.Cfr.T33.«s401.26», "d", some 15⟩], quote := "continuous preclearance status may be assigned" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.24», "c", some 2⟩, rules := [{ kind := .permission, who := "Manager", what := "assign 1-year continuous preclearance for valid toll security representatives", refs := [⟨UsLaw.Cfr.T33.«s401.26», "c", some 9⟩, ⟨UsLaw.Cfr.T33.«s401.26», "d", some 15⟩], quote := "continuous preclearance status may be assigned to all vessels under their responsibility. Validation of the continuous preclearance status will be required every year." }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.24», "d", some 3⟩, rules := [{ kind := .duty, who := "representative", what := "apply for preclearance when vessel modified or upgraded", quote := "application for preclearance will be required" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s401_25 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.25»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.25», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.25», "a", some 0⟩, rules := [{ kind := .duty, who := "Corporation or Manager", what := "give preclearance approval upon approving application", quote := "Give the approval" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.25», "b", some 1⟩, rules := [{ kind := .duty, who := "Corporation or Manager", what := "assign number to preclearance approval", quote := "Assign a number to the approval" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s401_26 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.26»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.26», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.26», "a/1", some 1⟩, rules := [{ kind := .duty, who := "vessel representative", what := "provide toll security via money deposit with Manager", when := "before transit", quote := "deposit of money with the Manager" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.26», "a/2", some 2⟩, rules := [{ kind := .duty, who := "vessel representative", what := "provide toll security via approved institution letter of guarantee", when := "before transit", quote := "letter of guarantee to the Manager" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.26», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.26», "a/4", some 4⟩, rules := [{ kind := .duty, who := "vessel representative", what := "provide toll security via institution letter of guarantee", refs := [⟨UsLaw.Cfr.T33.«s401.26», "a/2", some 2⟩], quote := "letter of guarantee to the Manager given by an institution referred to" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.26», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.26», "a/5/i", some 6⟩, rules := [{ kind := .duty, who := "bonding company", what := "appear on Treasury Board of Canada acceptable list", refs := [⟨UsLaw.Cfr.T33.«s401.26», "a/5", some 5⟩], quote := "Appear on the list of acceptable" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.26», "a/5/ii", some 7⟩, rules := [{ kind := .duty, who := "bonding company", what := "meet Manager's financial soundness requirements", refs := [⟨UsLaw.Cfr.T33.«s401.26», "a/5", some 5⟩], quote := "Meet financial soundness requirements as may" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.26», "b", some 8⟩, rules := [{ kind := .duty, who := "vessel toll security", what := "cover tariff tolls for tonnage cargo lockage and estimated charges", quote := "security for the tolls of a" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.26», "c/1", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.26», "c/1/i", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.26», "c/1/ii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.26», "c/1/iii", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.26», "c/2", some 14⟩, rules := [{ kind := .exemption, who := "qualifying vessels", what := "security for tolls not required if toll invoices paid 5 years", cond := ["precleared", "same owner", "same representative"], refs := [⟨UsLaw.Cfr.T33.«s401.26», "c/1/i", some 11⟩, ⟨UsLaw.Cfr.T33.«s401.26», "c/1/ii", some 12⟩, ⟨UsLaw.Cfr.T33.«s401.26», "c/1/iii", some 13⟩, ⟨UsLaw.Cfr.T33.«s401.75», "a", some 0⟩], quote := "security for the tolls may not" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.26», "d", some 15⟩, rules := [{ kind := .permission, who := "Manager", what := "reduce or eliminate security for tolls with 5-year clean payment", cond := ["precleared", "same owner", "same representative"], refs := [⟨UsLaw.Cfr.T33.«s401.75», "a", some 0⟩], quote := "security for the tolls may be" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.26», "e", some 16⟩, rules := [{ kind := .power, who := "Manager", what := "suspend vessel preclearance if security provided is insufficient", quote := "Manager may suspend the preclearance" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s401_27 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.27»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.27», "", none⟩, rules := [{ kind := .duty, who := "vessel", what := "comply promptly with transit instructions from officer", quote := "comply promptly with transit instructions given" }] }],
+    worded := [none] }
+
+noncomputable def c_s401_28 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.28»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.28», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel over 12 m LOA", what := "regulate speed over bottom to not exceed designated Schedule II limits", quote := "in no event shall such a" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.28», "b", some 1⟩, rules := [{ kind := .duty, who := "Corporation or Manager", what := "transmit designated reduced speed limits as transit instructions", refs := [⟨UsLaw.Cfr.T33.«s401.27», "", none⟩], quote := "speed shall be transmitted as transit" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.28», "c", some 2⟩, rules := [{ kind := .duty, who := "vessel under way", what := "proceed at reasonable speed without causing undue delay", quote := "proceed at a reasonable speed so" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.28», "d", some 3⟩, rules := [{ kind := .duty, who := "vessel passing moored vessel or equipment", what := "proceed at speed that will not endanger them", quote := "proceed at a speed that will" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.28», "e", some 4⟩, rules := [{ kind := .duty, who := "vessel approaching lift bridge", what := "proceed at speed preventing passing Limit of Approach sign", quote := "proceed at a speed so that" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s401_29 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.29»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.29», "a", some 0⟩, rules := [{ kind := .duty, who := "master", what := "control cargo loading, draft, speed to avoid bottom striking", quote := "loading of cargo, draft and speed" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.29», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel", what := "satisfy minimum draft and not exceed 79.2 dm or designated draught", amt := "79.2 dm", quote := "not, in any case, exceed 79.2 dm" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.29», "c", some 2⟩, rules := [{ kind := .permission, who := "vessel", what := "load up to 7 cm above maximum permissible draught", cond := ["equipped with DIS", "meets required DIS conditions"], amt := "7 cm", refs := [⟨UsLaw.Cfr.T33.«s401.29», "b", some 1⟩, ⟨UsLaw.Cfr.T33.«s401.29», "c/1", some 3⟩, ⟨UsLaw.Cfr.T33.«s401.29», "c/2", some 8⟩, ⟨UsLaw.Cfr.T33.«s401.29», "c/3", some 14⟩, ⟨UsLaw.Cfr.T33.«s401.29», "c/4", some 15⟩, ⟨UsLaw.Cfr.T33.«s401.29», "c/5", some 16⟩], quote := "permitted to load at an increased draught" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.29», "c/1", some 3⟩, rules := [{ kind := .duty, who := "vessel", what := "have operational IACS-approved DIS meeting implementation specifications and listed equipment", refs := [⟨UsLaw.Cfr.T33.«s401.29», "c/1/i", some 4⟩, ⟨UsLaw.Cfr.T33.«s401.29», "c/1/ii", some 5⟩, ⟨UsLaw.Cfr.T33.«s401.29», "c/1/iii", some 6⟩, ⟨UsLaw.Cfr.T33.«s401.29», "c/1/iv", some 7⟩], quote := "operational Draught Information System (DIS) approved" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.29», "c/1/i", some 4⟩, rules := [{ kind := .duty, who := "vessel", what := "have onboard operational AIS with Seaway-approved accuracy", quote := "operational AIS with accuracy approved" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.29», "c/1/ii", some 5⟩, rules := [{ kind := .duty, who := "vessel", what := "have onboard up-to-date electronic charts", quote := "Up-to-date electronic charts" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.29», "c/1/iii", some 6⟩, rules := [{ kind := .duty, who := "vessel", what := "have onboard up-to-date charts containing high resolution bathymetric data", quote := "charts containing high resolution bathymetric data" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.29», "c/1/iv", some 7⟩, rules := [{ kind := .duty, who := "vessel", what := "have operational bow thruster", quote := "equipped with a bow thruster and" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.29», "c/2", some 8⟩, rules := [{ kind := .duty, who := "vessel", what := "locate DIS Tool Display near primary conning position visible and legible", refs := [⟨UsLaw.Cfr.T33.«s401.29», "c/2/i", some 9⟩, ⟨UsLaw.Cfr.T33.«s401.29», "c/2/ii", some 10⟩, ⟨UsLaw.Cfr.T33.«s401.29», "c/2/iii", some 11⟩, ⟨UsLaw.Cfr.T33.«s401.29», "c/2/iv", some 12⟩, ⟨UsLaw.Cfr.T33.«s401.29», "c/2/v", some 13⟩], quote := "DIS Tool Display shall be located" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.29», "c/2/i", some 9⟩, rules := [{ kind := .duty, who := "vessel", what := "keep DIS verification document onboard and make available for inspection", quote := "Verification document of the DIS must" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.29», "c/2/ii", some 10⟩, rules := [{ kind := .duty, who := "vessel", what := "maintain valid DIS software license", quote := "DIS license to use the software" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.29», "c/2/iii", some 11⟩, rules := [{ kind := .duty, who := "vessel", what := "use DIS software version matching IACS letter or higher", quote := "Software version of DIS matches the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.29», "c/2/iv", some 12⟩, rules := [{ kind := .duty, who := "vessel", what := "keep company officer-training attestation onboard and available for inspection", quote := "company letter attesting to officer training" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.29», "c/2/v", some 13⟩, rules := [{ kind := .duty, who := "vessel", what := "have DIS-trained officer on bridge when transiting with DIS", scope := "Seaway waters", quote := "trained officer on the use of" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.29», "c/3", some 14⟩, rules := [{ kind := .duty, who := "vessel", what := "notify Manager or Corporation 96 hours before intending DIS use", when := "at least 96 hours in advance", quote := "notify the Manager or the Corporation" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.29», "c/4", some 15⟩, rules := [{ kind := .duty, who := "vessel", what := "email completed DIS Confirmation Checklist 96 hours before initial seasonal transit", when := "at least 96 hours prior", quote := "email a completed DIS Confirmation Checklist" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.29», "c/5", some 16⟩, rules := [{ kind := .duty, who := "vessel", what := "immediately notify Manager or Corporation if DIS, AIS, or thruster fails", cond := ["transiting above paragraph (b) draft"], refs := [⟨UsLaw.Cfr.T33.«s401.29», "b", some 1⟩], quote := "vessel must notify the Manager or" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s401_3 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.3», "a", some 0⟩, rules := [{ kind := .prohibition, who := "vessel", what := "transit if over 222.5m length or 23.8m breadth", exc := ["authorized pursuant to paragraph (e)"], refs := [⟨UsLaw.Cfr.T33.«s401.3», "e", some 4⟩], quote := "no vessel of more than 222.5" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.3», "b", some 1⟩, rules := [{ kind := .prohibition, who := "vessel", what := "transit if extending over 35.5m above water", quote := "No vessel shall transit if any" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.3», "c", some 2⟩, rules := [{ kind := .prohibition, who := "vessel", what := "transit if bridges or appurtenances protrude beyond hull", quote := "No vessel shall transit if any" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.3», "d", some 3⟩, rules := [{ kind := .prohibition, who := "vessel", what := "extend beyond lock wall limits alongside wall", quote := "No vessel's hull or superstructure when" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.3», "e", some 4⟩, rules := [{ kind := .power, who := "Manager and Corporation", what := "consider transit of specified wider/longer vessels", cond := ["applicant applies"], refs := [⟨UsLaw.Cfr.T33.«s401.3», "a", some 0⟩], quote := "shall, on application to the Manager" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.3», "f", some 5⟩, rules := [{ kind := .effect, who := "vessel", what := "subject to transit restrictions during ice cover", cond := ["beam exceeds 23.20 meters"], quote := "Vessels with beams greater than 23.20" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s401_30 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.30»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.30», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel", what := "be adequately ballasted", quote := "Every vessel shall be adequately ballasted" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.30», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel", what := "be properly trimmed", quote := "Every vessel shall be properly trimmed" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.30», "c", some 2⟩, rules := [{ kind := .prohibition, who := "vessel", what := "transit if trim by stern exceeds 45.7 dm", exc := ["exceptional circumstances and special permission"], amt := "45.7 dm", quote := "trim by the stern exceeds 45.7" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.30», "d", some 3⟩, rules := [{ kind := .power, who := "officer", what := "refuse transit or delay inadequately ballasted or improperly trimmed vessel", quote := "may be refused transit or may" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.30», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.30», "e/1", some 5⟩, rules := [{ kind := .duty, who := "vessel entering Seaway", what := "agree to comply with 2000 Code of Best Practices", cond := ["operating beyond exclusive economic zone"], scope := "Great Lakes and Seaway", quote := "agree to comply with the “Code" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.30», "e/2", some 6⟩, rules := [{ kind := .duty, who := "vessel entering Seaway", what := "agree to comply with 2001 Voluntary Management Practices", cond := ["operating within Great Lakes and Seaway"], scope := "Great Lakes and Seaway", quote := "agree to comply with the “Voluntary" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.30», "f", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.30», "f/1", some 8⟩, rules := [{ kind := .duty, who := "vessel", what := "flush residual ballast tanks with saltwater 200 nm from shore", cond := ["carrying only residual ballast/sediment from outside EEZ"], amt := "200 nautical miles, 30 ppt", scope := "before entering Seaway", quote := "Conduct a saltwater flushing of their" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.30», "f/2", some 9⟩, rules := [{ kind := .duty, who := "vessel", what := "maintain ability to measure tank salinity levels to ensure 30 ppt", amt := "30 ppt", quote := "Maintain the ability to measure salinity" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.30», "g", some 10⟩, rules := [{ kind := .duty, who := "vessel", what := "retain noncompliant tank ballast water until exiting Seaway", scope := "Seaway", refs := [⟨UsLaw.Cfr.T33.«s401.30», "f", some 7⟩], quote := "retain any ballast water until it" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.30», "h", some 11⟩, rules := [{ kind := .exemption, who := "vessel", what := "ballast requirements do not apply", cond := ["armed forces vessel", "state-owned noncommercial vessel"], refs := [⟨UsLaw.Cfr.T33.«s401.30», "a", some 0⟩, ⟨UsLaw.Cfr.T33.«s401.30», "b", some 1⟩, ⟨UsLaw.Cfr.T33.«s401.30», "c", some 2⟩, ⟨UsLaw.Cfr.T33.«s401.30», "d", some 3⟩, ⟨UsLaw.Cfr.T33.«s401.30», "e/1", some 5⟩, ⟨UsLaw.Cfr.T33.«s401.30», "e/2", some 6⟩, ⟨UsLaw.Cfr.T33.«s401.30», "f/1", some 8⟩, ⟨UsLaw.Cfr.T33.«s401.30», "f/2", some 9⟩, ⟨UsLaw.Cfr.T33.«s401.30», "g", some 10⟩], quote := "do not apply to vessels of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s401_31 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.31»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.31», "a", some 0⟩, rules := [{ kind := .effect, who := "vessel meeting and passing", what := "governed by Canadian Collision Regulations and US Inland Rules", quote := "meeting and passing of vessels shall" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.31», "b", some 1⟩, rules := [{ kind := .prohibition, who := "vessel", what := "meet another vessel between bridge caution signs or in no-meeting areas", quote := "No vessel shall meet another vessel" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.31», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.31», "c/1", some 3⟩, rules := [{ kind := .prohibition, who := "vessel", what := "overtake and pass another vessel in any canal", exc := ["instructed by traffic controller"], scope := "canal", refs := [⟨UsLaw.Cfr.T33.«s401.31», "c", some 2⟩], quote := "In any canal" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.31», "c/2", some 4⟩, rules := [{ kind := .prohibition, who := "vessel", what := "overtake and pass another vessel within 600 m of entrance", exc := ["instructed by traffic controller"], amt := "600 m", refs := [⟨UsLaw.Cfr.T33.«s401.31», "c", some 2⟩], quote := "Within 600 m of a" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.31», "c/3", some 5⟩, rules := [{ kind := .prohibition, who := "vessel", what := "overtake and pass after passing order established by traffic controller", exc := ["instructed by traffic controller"], refs := [⟨UsLaw.Cfr.T33.«s401.31», "c", some 2⟩], quote := "After the order of passing through" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s401_32 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.32»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.32», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel", what := "secure cargo booms to afford maximum wheelhouse visibility", quote := "cargo booms secured in a manner" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.32», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.32», "b/1", some 2⟩, rules := [{ kind := .duty, who := "vessel", what := "stow deck cargo affording unrestricted wheelhouse view for navigation", quote := "Affords an unrestricted view from the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.32», "b/2", some 3⟩, rules := [{ kind := .duty, who := "vessel", what := "stow deck cargo without interfering with mooring equipment", quote := "Does not interfere with mooring equipment" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.32», "c", some 4⟩, rules := [{ kind := .duty, who := "vessel", what := "notify Seaway Traffic Control Center of deck cargo height", when := "prior to transit or departing port/wharf", scope := "Seaway", quote := "Seaway Traffic Control Center shall be" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s401_33 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.33»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.33», "", none⟩, rules := [{ kind := .prohibition, who := "vessel", what := "transit Seaway if unusual design, under tow, or oversized", exc := ["in accordance with special instructions"], scope := "Seaway", refs := [⟨UsLaw.Cfr.T33.«s401.3», "", none⟩], quote := "transit the Seaway except in accordance" }] }],
+    worded := [none] }
+
+noncomputable def c_s401_34 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.34»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.34», "a", some 0⟩, rules := [{ kind := .prohibition, who := "vessel not self-propelled", what := "be underway in Seaway waters", exc := ["securely tied to tugs under special instructions", "equipped with operational anchor"], scope := "Seaway", refs := [⟨UsLaw.Cfr.T33.«s401.33», "", none⟩], quote := "No vessel that is not self-propelled" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.34», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel in tow", what := "undergo inspection prior to transit and give 24-hour notice", exc := ["has valid Seaway Inspection Certificate"], when := "24 hour notice of arrival", quote := "inspected prior to every transit unless" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.34», "c", some 2⟩, rules := [{ kind := .duty, who := "vessel in tow", what := "be adequately manned for Seaway transit", scope := "Seaway", quote := "Every vessel in tow must be" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s401_35 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.35»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.35», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.35», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel transiting designated areas", what := "man propulsion machinery including main engine control station", scope := "between CIP 2-Tibbetts, 15-16", quote := "Man the propulsion machinery of the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.35», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel transiting designated areas", what := "operate propulsion machinery to respond immediately through full range", scope := "between CIP 2-Tibbetts, 15-16", quote := "Operate the propulsion machinery so that" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.35», "b/1", some 2⟩, rules := [{ kind := .duty, who := "vessel", what := "override EPL or ShaPoLi during Seaway transit", scope := "Seaway", quote := "override the EPL or ShaPoLi while" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.35», "b/2", some 3⟩, rules := [{ kind := .duty, who := "bridge team", what := "understand engine limitation functionality and advise onboard pilot", quote := "bridge team must be aware of" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.35», "c", some 4⟩, rules := [{ kind := .duty, who := "vessel transiting designated areas", what := "man wheelhouse with helmsman and master or certified deck officer", scope := "between CIP 2-Tibbetts, 15-16", quote := "Man the wheelhouse of the vessel" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.35», "d", some 5⟩, rules := [{ kind := .duty, who := "vessel transiting designated areas", what := "have sufficient well-rested crew for mooring and essential duties", scope := "between CIP 2-Tibbetts, 15-16", quote := "Have sufficient well rested crewmembers available" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s401_36 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.36»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.36», "", none⟩, rules := [{ kind := .duty, who := "vessel", what := "advance to lock in order instructed by traffic controller", quote := "Vessels shall advance to a lock" }] }],
+    worded := [none] }
+
+noncomputable def c_s401_37 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.37»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.37», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel awaiting instructions", what := "moor at tie-up wall close to designated sign or preceding ship", quote := "moor at the tie-up wall" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.37», "b", some 1⟩, rules := [{ kind := .duty, who := "crew member", what := "wear approved personal flotation devices on landing booms or tie-up walls", quote := "wear approved personal flotation devices" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.37», "c", some 2⟩, rules := [{ kind := .duty, who := "vessel", what := "use synthetic mooring lines when Seaway personnel provide tie-up", scope := "Canadian Locks approach walls", quote := "synthetic mooring lines should be used" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s401_38 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.38»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.38», "", none⟩, rules := [{ kind := .duty, who := "vessel approaching lock", what := "obey signal lights and not pass approach sign on red/no light", quote := "comply with directions indicated by the" }] }],
+    worded := [none] }
+
+noncomputable def c_s401_39 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.39»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.39», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.39», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel", what := "ensure winches pay out and heave in at minimum 46 m/min", amt := "46 m per minute", quote := "capable of paying out and heaving" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.39», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel", what := "pass eye of each mooring line outward through side fairleads", when := "before entering lock", quote := "eye of each mooring line shall" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s401_39_1 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.39-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.39-1», "", none⟩, rules := [{ kind := .duty, who := "vessel", what := "raise non-permanent fenders when passing lock gate or HFM equipment", quote := "raise its fenders when passing a" }] }],
+    worded := [none] }
+
+noncomputable def c_s401_4 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.4», "", none⟩, rules := [{ kind := .prohibition, who := "vessel", what := "transit locks if under 6m or 900kg", quote := "No vessel of less than 6" }] }],
+    worded := [none] }
+
+noncomputable def c_s401_40 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.40»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.40», "a", some 0⟩, rules := [{ kind := .prohibition, who := "vessel", what := "enter lock so stem passes stop symbol nearest closed gates", exc := ["directed by Manager and Corporation"], quote := "proceed into a lock in such" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.40», "b", some 1⟩, rules := [{ kind := .prohibition, who := "vessel", what := "allow stern to pass stop symbol on cast-off in lock", quote := "fall back in such a manner" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.40», "c", some 2⟩, rules := [{ kind := .duty, who := "vessel proceeding into lock", what := "position and moor as directed by mooring officer", quote := "positioned and moored as directed by" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.40», "d", some 3⟩, rules := [{ kind := .effect, who := "master", what := "is not relieved of responsibility to avoid passing stop symbol", refs := [⟨UsLaw.Cfr.T33.«s401.40», "a", some 0⟩], quote := "does not relive the Master of" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.40», "e", some 4⟩, rules := [{ kind := .prohibition, who := "vessel", what := "use thrusters when passing lock gate or HFM unit", quote := "No vessel shall use thrusters when" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s401_41 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.41»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.41», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.41», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel astern in tandem lockage", what := "stop sufficiently distant from preceding vessel to avoid collision", quote := "Come to a full stop a" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.41», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel astern in tandem lockage", what := "move into mooring position as directed by lock officer", quote := "moved into mooring position as directed" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s401_42 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.42»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.42», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.42», "a/1", some 1⟩, rules := [{ kind := .duty, who := "downbound vessel", what := "pass own hand lines bowline-secured to linehandlers after passing gates", refs := [⟨UsLaw.Cfr.T33.«s401.42», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T33.«s401.42», "a/1/ii", some 3⟩], quote := "A downbound vessel shall use its" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.42», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "downbound vessel", what := "pass #4 mooring wire hand line when aft fairleads pass open gates", quote := "For the #4 mooring wire, the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.42», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "downbound vessel", what := "pass #2 mooring wire hand line when forward fairleads pass HFM unit", quote := "For the #2 mooring wire, the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.42», "a/2", some 4⟩, rules := [{ kind := .duty, who := "linehandler", what := "pass hand lines to upbound vessels after passing last HFM unit", amt := "60 cm", quote := "Hand lines shall be passed to" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.42», "a/3", some 5⟩, rules := [{ kind := .duty, who := "vessel at specified locks", what := "use own hand lines under paragraph (a)(1) whether upbound or downbound", scope := "Iroquois Lock and Lock 8", refs := [⟨UsLaw.Cfr.T33.«s401.42», "a/1", some 1⟩], quote := "both upbound and downbound vessels shall" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.42», "a/4", some 6⟩, rules := [{ kind := .duty, who := "upbound vessel over 218 m", what := "secure hand line to No. 1 wire eye with bowline", amt := "218 m", scope := "Locks 4 and 5, Welland", quote := "secure the hand lien to the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.42», "b", some 7⟩, rules := [{ kind := .prohibition, who := "person", what := "pass mooring lines over side in manner dangerous to lock crew", quote := "Mooring lines shall not be passed" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s401_43 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.43»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.43», "", none⟩, rules := [{ kind := .duty, who := "vessel", what := "moor at side of tie-up wall or lock designated in table", exc := ["otherwise directed by officer"], quote := "moor at the side of the" }] }],
+    worded := [none] }
+
+noncomputable def c_s401_44 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.44»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.44», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel moored by HFM", what := "keep at least one well-rested crew member on deck during lockage", amt := "1 crew member", quote := "minimum of one well rested crew" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.44», "b", some 1⟩, rules := [{ kind := .procedure, who := "Canadian Locks", what := "process designated small vessels without lines except upbound Locks 4, 5, 6", scope := "Canadian Locks", quote := "processed without mooring lines at the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.44», "c", some 2⟩, rules := [{ kind := .duty, who := "vessel moored by HFM or without lines", what := "keep at least one well-rested crew member on deck during lockage", amt := "1 crew member", quote := "minimum of one (1) well rested" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.44», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.44», "d/1", some 4⟩, rules := [{ kind := .duty, who := "vessel using lines", what := "place mooring lines on posts only as directed by mooring officer", quote := "Mooring lines shall only be placed" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.44», "d/2", some 5⟩, rules := [{ kind := .prohibition, who := "person", what := "operate mooring line winch before officer signals line is placed", quote := "No winch from which a mooring" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.44», "d/3", some 6⟩, rules := [{ kind := .duty, who := "vessel using lines", what := "keep mooring lines slack until all clear signal is given", quote := "lines shall be kept slack until" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s401_45 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.45»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.45», "", none⟩, rules := [{ kind := .duty, who := "master", what := "stop vessel safely on check without deploying anchors entering lock chamber", quote := "At no time shall the vessel" }] }],
+    worded := [none] }
+
+noncomputable def c_s401_46 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.46»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.46», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel", what := "keep lines under crew visual control and attendance during lock passage", quote := "Lines of a vessel shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.46», "b", some 1⟩, rules := [{ kind := .duty, who := "crew member", what := "attend each hand-held line for tension control in lock chamber", amt := "1 member per line", quote := "attended by at least one member" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.46», "c", some 2⟩, rules := [{ kind := .duty, who := "vessel", what := "attend deck mooring lines individually unless equipped with side control", quote := "Mooring lines on deck must be" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s401_47 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.47»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.47», "a", some 0⟩, rules := [{ kind := .prohibition, who := "vessel", what := "cast off mooring lines except as directed by mooring officer", quote := "Mooring lines shall only be cast" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.47», "b", some 1⟩, rules := [{ kind := .prohibition, who := "vessel", what := "exit lock before gates, arresters, bridge open and all clear given", quote := "No vessel shall proceed out of" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.47», "c", some 2⟩, rules := [{ kind := .prohibition, who := "vessel using HFM", what := "use engines before lock operator provides all clear instruction", quote := "no vessel shall use its engine(s)" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s401_48 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.48»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.48», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.48», "a", some 0⟩, rules := [{ kind := .prohibition, who := "vessel", what := "turn about in canal without permission from traffic controller", refs := [⟨UsLaw.Cfr.T33.«s401.48», "", none⟩], quote := "With permission from the traffic controller" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.48», "b", some 1⟩, rules := [{ kind := .prohibition, who := "vessel", what := "turn about in canal except at table-specified locations", refs := [⟨UsLaw.Cfr.T33.«s401.48», "", none⟩], quote := "At the locations set out in" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s401_49 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.49»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.49», "", none⟩, rules := [{ kind := .prohibition, who := "vessel", what := "drop anchor in canal or tie to bank without traffic controller authorization", exc := ["in an emergency"], quote := "no vessel shall drop anchor in" }] }],
+    worded := [none] }
+
+noncomputable def c_s401_5 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.5», "a", some 0⟩, rules := [{ kind := .prohibition, who := "vessel", what := "transit Seaway", exc := ["properly propelled and equipped"], refs := [⟨UsLaw.Cfr.T33.«s401.6», "", none⟩, ⟨UsLaw.Cfr.T33.«s401.21», "", none⟩], quote := "No vessel shall transit unless it" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.5», "b", some 1⟩, rules := [] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s401_50 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.50»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.50», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.50», "a", some 0⟩, rules := [{ kind := .permission, who := "vessel", what := "drop anchor at Point Fortier (Lake St. Louis)", scope := "Point Fortier", refs := [⟨UsLaw.Cfr.T33.«s401.50», "", none⟩], quote := "Point Fortier (Lake St. Louis)" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.50», "b", some 1⟩, rules := [{ kind := .permission, who := "vessel", what := "drop anchor at Melocheville (Beauharnois Canal)", scope := "Melocheville", refs := [⟨UsLaw.Cfr.T33.«s401.50», "", none⟩], quote := "Melocheville (Beauharnois Canal)" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.50», "c", some 2⟩, rules := [{ kind := .permission, who := "vessel", what := "drop anchor at St. Zotique, Dickerson Island, Stonehouse Point", scope := "Lake St. Francis", refs := [⟨UsLaw.Cfr.T33.«s401.50», "", none⟩], quote := "St. Zotique, Dickerson Island and" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.50», "d", some 3⟩, rules := [{ kind := .permission, who := "vessel", what := "drop anchor at Wilson Hill Island and Morrisburg", scope := "Lake St. Lawrence", refs := [⟨UsLaw.Cfr.T33.«s401.50», "", none⟩], quote := "Wilson Hill Island and Morrisburg" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.50», "e", some 4⟩, rules := [{ kind := .permission, who := "vessel", what := "drop anchor at Prescott, Union Park, Carleton Island", scope := "St. Lawrence River", refs := [⟨UsLaw.Cfr.T33.«s401.50», "", none⟩], quote := "Prescott, Union Park and Carleton" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.50», "f", some 5⟩, rules := [{ kind := .permission, who := "vessel", what := "drop anchor off Tibbetts point", scope := "Lake Ontario", refs := [⟨UsLaw.Cfr.T33.«s401.50», "", none⟩], quote := "Off Tibbetts point (Lake Ontario)" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.50», "g", some 6⟩, rules := [{ kind := .permission, who := "vessel", what := "drop anchor off Port Weller", scope := "Lake Ontario", refs := [⟨UsLaw.Cfr.T33.«s401.50», "", none⟩], quote := "Off Port Weller (Lake Ontario)" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.50», "h", some 7⟩, rules := [{ kind := .permission, who := "vessel", what := "drop anchor off Port Colborne", scope := "Lake Erie", refs := [⟨UsLaw.Cfr.T33.«s401.50», "", none⟩], quote := "Off Port Colborne (Lake Erie)" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s401_51 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.51»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.51», "a", some 0⟩, rules := [{ kind := .duty, who := "master", what := "signal bridge operator by VHF radio abreast bridge whistle signs", exc := ["approach recognized by flashing signal"], quote := "master shall signal the vessel's presence" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.51», "b", some 1⟩, rules := [{ kind := .other, who := "bridge whistle signs", what := "placed 550 m to 2990 m from non-lock moveable bridges", amt := "550 m to 2990 m", quote := "placed at distances varying between 550" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s401_52 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.52»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.52», "a", some 0⟩, rules := [{ kind := .prohibition, who := "vessel", what := "pass movable bridge approach sign before fully open and green light", quote := "No vessel shall pass the limit" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.52», "b", some 1⟩, rules := [{ kind := .prohibition, who := "vessel", what := "pass Kahnawake twin bridge approach sign before both open and green", scope := "South Shore Canal, Kahnawake", quote := "until both bridges are in a" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s401_53 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.53»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.53», "", none⟩, rules := [{ kind := .prohibition, who := "vessel", what := "operate, anchor, fasten, or moor so as to obstruct navigation", quote := "obstructs or hinders navigation" }] }],
+    worded := [none] }
+
+noncomputable def c_s401_54 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.54»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.54», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "interfere with navigation aids or use them as moorings", quote := "Aids to navigation shall not be" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.54», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "set out Seaway buoys or markers without authorization", scope := "Seaway", quote := "set out buoys or navigation" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s401_55 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.55»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.55», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "use searchlight so rays interfere with Seaway structure operators or vessels", quote := "No searchlight shall be used in" }] }],
+    worded := [none] }
+
+noncomputable def c_s401_56 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.56»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.56», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.56», "a", some 0⟩, rules := [{ kind := .duty, who := "master", what := "navigate so as to avoid damage to Seaway property", quote := "Navigate so as to avoid damage" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.56», "b", some 1⟩, rules := [{ kind := .duty, who := "master", what := "prevent defacement of Seaway property by crew members", quote := "Prevent defacement of Seaway property by" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s401_57 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.57»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.57», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person other than crew", what := "disembark or board vessel while passing through", exc := ["authorized by officer"], quote := "Except as authorized by an officer" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.57», "b", some 1⟩, rules := [{ kind := .prohibition, who := "crew member", what := "disembark or board passing vessel except to carry out essential duties", quote := "No member of the crew of" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.57», "c", some 2⟩, rules := [{ kind := .duty, who := "crew member", what := "assist persons disembarking or boarding under safe conditions", quote := "Persons disembarking or boarding shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.57», "d", some 3⟩, rules := [{ kind := .duty, who := "person", what := "confirm vessel is fully secured with Captain before boarding or disembarking", quote := "only do so after they have" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s401_58 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.58»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.58», "a", some 0⟩, rules := [{ kind := .power, who := "traffic controller or lock officer", what := "schedule or delay transit of pleasure craft at U.S. locks", scope := "U.S. locks", quote := "transit of pleasure craft shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.58», "b", some 1⟩, rules := [{ kind := .duty, who := "pleasure craft", what := "reserve online before transiting Canadian locks according to schedule", scope := "Canadian locks", quote := "first make a reservation on the" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s401_59 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.59»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.59», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.59», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "vessel", what := "emit sparks or excessive smoke", quote := "Emit sparks or excessive smoke" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.59», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "vessel", what := "blow boiler tubes", quote := "Blow boiler tubes" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.59», "b", some 3⟩, rules := [{ kind := .prohibition, who := "vessel", what := "discharge unauthorized substances into Seaway waters", scope := "Seaway waters", refs := [⟨UsLaw.Cfr.T33.«s401.59», "b/1", some 4⟩, ⟨UsLaw.Cfr.T33.«s401.59», "b/2", some 5⟩], quote := "discharge into Seaway waters any substance" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.59», "b/1", some 4⟩, rules := [{ kind := .prohibition, who := "vessel", what := "discharge any substance from Lock 7 to mile 17", scope := "Welland Canal Lock 7 to mile 17", refs := [⟨UsLaw.Cfr.T33.«s401.59», "b", some 3⟩], quote := "From Lock 7 (Thorold) to" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.59», "b/2", some 5⟩, rules := [{ kind := .prohibition, who := "vessel", what := "discharge any substance from Lock 8 to outer Port Colborne Piers", scope := "Lock 8 to Port Colborne Piers", refs := [⟨UsLaw.Cfr.T33.«s401.59», "b", some 3⟩], quote := "From Lock 8 (Port Colborne)" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.59», "c", some 6⟩, rules := [{ kind := .duty, who := "vessel", what := "record each Seaway location where bilge water has been discharged", scope := "Seaway or adjacent waters", quote := "A record shall be kept by" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.59», "d", some 7⟩, rules := [{ kind := .prohibition, who := "vessel", what := "discharge garbage, ashes, ordure, litter, or other materials", exc := ["authorized by Corporation or Manager"], quote := "discharge garbage, ashes, ordure, litter" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.59», "e", some 8⟩, rules := [{ kind := .prohibition, who := "person", what := "perform over the side painting in Seaway", exc := ["authorized by Manager or Corporation"], scope := "Seaway", quote := "no over the side painting shall" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
-noncomputable def c_s207_350 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s207.350»,
+noncomputable def c_s401_6 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.6»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s207.350», "a/1", some 1⟩, rules := [{ kind := .duty, who := "parties operating on river", what := "permit natural run of water and refrain from sluicing logs", when := "May 1 to September 30 during specified days and hours", quote := "full natural run of water in" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.350», "a/2", some 2⟩, rules := [{ kind := .right, who := "parties handling logs upon the river", what := "sluice, drive, float logs, and regulate river flow", exc := ["period specified in paragraph (a)(1)"], refs := [⟨UsLaw.Cfr.T33.«s207.350», "a/1", some 1⟩], quote := "shall have the right to sluice" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.350», "a/3", some 3⟩, rules := [{ kind := .effect, who := "paragraph (a)", what := "remain in force until modified or rescinded", refs := [⟨UsLaw.Usc.T33.«s410», "", none⟩], quote := "paragraph shall remain in force until" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.350», "b/1", some 5⟩, rules := [{ kind := .duty, who := "dam operator", what := "maintain reduced flow limits between April 1 and October 31", amt := "1,600 feet per second", quote := "reduced flow shall be not less" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.350», "b/2", some 6⟩, rules := [{ kind := .duty, who := "Northern States Power Co.", what := "establish approved automatic water-stage recorders at specified localities", refs := [⟨UsLaw.Cfr.T33.«s207.350», "b/2/i", some 7⟩, ⟨UsLaw.Cfr.T33.«s207.350», "b/2/ii", some 8⟩, ⟨UsLaw.Cfr.T33.«s207.350», "b/2/iii", some 9⟩, ⟨UsLaw.Cfr.T33.«s207.350», "b/2/iv", some 10⟩, ⟨UsLaw.Cfr.T33.«s207.350», "b/2/v", some 11⟩], quote := "Northern States Power Co. shall establish" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.350», "b/2/i", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.350», "b/2/ii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.350», "b/2/iii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.350», "b/2/iv", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.350», "b/2/v", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.350», "b/3", some 12⟩, rules := [{ kind := .duty, who := "Northern States Power Co.", what := "install and maintain gages satisfactorily to District Engineer", quote := "gages are to be installed and" }] }],
-    worded := [some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s207_360 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s207.360»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s207.360», "a", some 0⟩, rules := [{ kind := .right, who := "parties handling logs", what := "sluice, drive, and float logs during navigation season", cond := ["sufficient channel maintained during specified hours"], quote := "shall have the right to sluice" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.360», "b", some 1⟩, rules := [{ kind := .duty, who := "owners of loose logs", what := "maintain sufficient force of men and construct necessary guide booms", quote := "Owners of loose logs running in" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.360», "c", some 2⟩, rules := [{ kind := .duty, who := "owners of sack and brail rafts", what := "handle rafts without interfering with navigation or boat landings", quote := "Owners of sack and brail rafts" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s401.6», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel over 20.0 m", what := "have draft markings both sides at bow and stern", quote := "shall be correctly and distinctly marked" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.6», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel over 110 m", what := "have midship draft markings on both sides", refs := [⟨UsLaw.Cfr.T33.«s401.6», "a", some 0⟩], quote := "shall be marked on both sides" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.6», "c", some 2⟩, rules := [{ kind := .duty, who := "vessel with bulbous bow projecting beyond stem head", what := "mark bulbous bow symbol and projecting length in meters", quote := "a symbol of a bulbous bow" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s207_370 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s207.370»,
+noncomputable def c_s401_60 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.60»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s207.370», "a", some 0⟩, rules := [{ kind := .right, who := "parties handling logs", what := "sluice, drive, and float logs during navigation season", cond := ["sufficient channel is maintained at all times"], quote := "shall have the right to sluice" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.370», "b", some 1⟩, rules := [{ kind := .duty, who := "log drivers", what := "accompany each log drive with sufficient force of men", quote := "sufficient force of men must accompany" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.370», "c", some 2⟩, rules := [{ kind := .effect, who := "this section", what := "remain in force until modified or rescinded", quote := "section shall remain in force until" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T33.«s401.60», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel", what := "maintain VHF listening watch on assigned frequency and give arrival notice", scope := "Seaway traffic control sector", refs := [⟨UsLaw.Cfr.T33.«s401.64», "", none⟩], quote := "on radio listening watch on the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.60», "b", some 1⟩, rules := [{ kind := .effect, who := "arrival notice", what := "deemed given when acknowledged by Seaway station", quote := "deemed to have been given when" }] }],
+    worded := [some 0, some 1] }
 
-noncomputable def c_s207_380 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s207.380»,
+noncomputable def c_s401_61 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.61»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s207.380», "a", some 0⟩, rules := [{ kind := .duty, who := "parties wishing to run logs on Red Lake River", what := "provide storage booms near head of river", quote := "must provide storage booms near the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.380», "b", some 1⟩, rules := [{ kind := .prohibition, who := "any person", what := "turn into river more logs than can be received at storage boom", quote := "No one will be permitted to" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.380», "c", some 2⟩, rules := [{ kind := .duty, who := "tows arriving at head of river", what := "turn logs into river successively and drive them to storage boom", quote := "Tows arriving at the head of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.380», "d", some 3⟩, rules := [{ kind := .right, who := "parties authorized to run logs", what := "use river on successive days in rotation to run logs", amt := "<= 1,000,000 feet, board measure per day", quote := "shall have the use of the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.380», "e", some 4⟩, rules := [{ kind := .duty, who := "parties conducting drive", what := "limit logs passing any point to 1,500,000 board feet per 24 hours", amt := "<= 1,500,000 feet, board measure per 24 hours", quote := "not more than 1,500,000 feet" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.380», "f", some 5⟩, rules := [{ kind := .effect, who := "this section", what := "remain in force until modified or rescinded", quote := "section shall remain in force until" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+      { loc := ⟨UsLaw.Cfr.T33.«s401.61», "", none⟩, rules := [{ kind := .effect, who := "Seaway stations", what := "operate on listed assigned VHF frequencies", quote := "Seaway stations operate on the following" }] }],
+    worded := [none] }
 
-noncomputable def c_s207_420 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s207.420»,
+noncomputable def c_s401_62 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.62»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s207.420», "a", some 0⟩, rules := [{ kind := .duty, who := "Controlling works operator", what := "maintain Chicago River water level lower than Lake Michigan", exc := ["excessive storm run-off", "lake level below minus 2 feet"], scope := "Chicago River", quote := "The controlling works shall be so operated" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.420», "a/1", some 1⟩, rules := [{ kind := .power, who := "U.S. District Engineer, Chicago, Illinois", what := "determine elevation maintained in Chicago River at west end of lock", scope := "Chicago River at west end of lock", quote := "will be determined from time to time" },
-        { kind := .duty, who := "Controlling works operator", what := "maintain elevation between minus 0.5 and minus 2.0 feet CCD", exc := ["excessive storm run-off", "lake level below minus 2 feet"], scope := "Chicago River at west end of lock", refs := [⟨UsLaw.Cfr.T33.«s207.420», "a", some 0⟩], quote := "It shall at no time be higher" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.420», "b", some 2⟩, rules := [{ kind := .duty, who := "Metropolitan Sanitary District of Chicago", what := "operate lock under general supervision of U.S. District Engineer", scope := "Chicago River lock", quote := "The lock shall be operated by" },
-        { kind := .duty, who := "Lock operator", what := "keep lock gates in closed position", exc := ["passage of navigation"], scope := "Chicago River lock", quote := "lock gates shall be kept in the closed position" },
-        { kind := .duty, who := "Lock operator", what := "mark east end of northeast guide wall with lights", scope := "Chicago River lock", quote := "east end of the northeast guide wall shall be marked" },
-        { kind := .duty, who := "Lock operator", what := "mark west end of northwest gate block with traffic light", scope := "Chicago River lock", quote := "west end of the northwest gate block shall be marked" },
-        { kind := .duty, who := "Lock operator", what := "mark southeast and southwest guide walls with intermittent white light", scope := "Chicago River lock", quote := "east end of the southeast guide wall" },
-        { kind := .duty, who := "Lockmaster", what := "immediately control and manage lock and lock area", scope := "Chicago River lock and lock area", quote := "lockmaster shall be charged with the immediate control" },
-        { kind := .duty, who := "Lockmaster", what := "ensure all laws, rules, and regulations are complied with", scope := "Chicago River lock and lock area", quote := "He shall see that all laws" },
-        { kind := .power, who := "Lockmaster", what := "give necessary orders to Government employees and persons in lock area", scope := "Chicago River lock and lock area", quote := "authorized to give all necessary orders" },
-        { kind := .prohibition, who := "Any person", what := "cause movement of floating thing in lock except under lockmaster direction", scope := "Chicago River lock and approaches", quote := "No one shall cause any movement" },
-        { kind := .procedure, who := "Vessel", what := "signal for lockage by whistle, horn, idling, or standing", scope := "Chicago River lock", quote := "Signals from vessels for lockage shall be" },
-        { kind := .procedure, who := "Lockmaster", what := "signal vessels by traffic light, horn, or voice", scope := "Chicago River lock", quote := "Signals from the lockmaster shall be by" },
-        { kind := .permission, who := "Lockmaster", what := "signal vessel by wave of hand or lantern in emergency", when := "in case of emergency", scope := "Chicago River lock", quote := "lockmaster may signal the vessel by wave" },
-        { kind := .duty, who := "Vessel", what := "approach lock with caution and await lockmaster signal before entering", scope := "Chicago River lock", quote := "Vessels must approach the lock with caution" },
-        { kind := .procedure, who := "Sound signals", what := "last 4 seconds for long blast and 1 second for short blast", scope := "Chicago River lock", quote := "A long blast shall be of 4 second duration" },
-        { kind := .duty, who := "Inbound vessel", what := "signal for lockage by 2 long and 2 short blasts", cond := ["within 4,000 feet from lock"], scope := "Chicago River lock", quote := "Inbound vessels at a distance of not more" },
-        { kind := .duty, who := "Outbound vessel", what := "signal for lockage by 2 long and 2 short blasts", when := "immediately after crossing under Lake Shore Drive bridge", scope := "Chicago River lock", quote := "outbound vessels immediately after crossing under" },
-        { kind := .duty, who := "Vessel under 500 gross tons", what := "enter lock under caution when traffic light shows green", cond := ["traffic light shows green"], scope := "Chicago River lock", quote := "vessels under 500 gross tons shall come ahead" },
-        { kind := .duty, who := "Vessel of 500 gross tons or more", what := "stop along guide wall when traffic light shows green", cond := ["traffic light shows green"], scope := "Chicago River lock", refs := [⟨UsLaw.Cfr.T33.«s207.420», "ii", some 3⟩], quote := "vessels of 500 gross tons or more shall come to a stop" },
-        { kind := .duty, who := "Vessel", what := "moor to south guide wall or proceed upon 1 long blast", cond := ["traffic light out of order or invisible"], scope := "Chicago River lock", quote := "Should the traffic light be out of order" },
-        { kind := .prohibition, who := "Vessel", what := "pass beyond end of south guide wall when traffic light shows red", cond := ["traffic light shows red"], scope := "Chicago River lock", quote := "vessels shall not pass beyond the end" },
-        { kind := .permission, who := "Vessel", what := "approach and moor to south guide wall if authorized by horn blast", cond := ["traffic light red and authorized by 1 long blast"], scope := "Chicago River lock", quote := "vessels may approach and moor to said wall" },
-        { kind := .effect, who := "Lock horn", what := "1 short blast indicates permission to leave lock", scope := "Chicago River lock", quote := "Permission to leave the lock shall be indicated" },
-        { kind := .effect, who := "Lock signals", what := "4 or more flashes or short blasts indicate caution or danger", scope := "Chicago River lock", quote := "Caution or danger will be indicated by 4" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.420», "ii", some 3⟩, rules := [{ kind := .prohibition, who := "Vessel in lock", what := "blow whistle signals without lockmaster permission", scope := "Chicago River lock", quote := "vessels shall not blow whistle signals" },
-        { kind := .duty, who := "Master and chief engineer", what := "be on duty at stations when passing through lock", cond := ["vessel is 500 gross tons or more"], scope := "Chicago River lock", quote := "master and chief engineer of each vessel" },
-        { kind := .duty, who := "Vessel or tow of 500 gross tons or more", what := "stop at Stop sign on south guide wall until directed", scope := "Chicago River lock", quote := "come to a full stop at the point" },
-        { kind := .prohibition, who := "Vessel", what := "transit lock when drawing within 6 inches of sill depth", exc := ["under special permission from lockmaster"], scope := "Chicago River lock", quote := "drawing within 6 inches of the depth" },
-        { kind := .duty, who := "Lockmaster", what := "lock vessels in arrival order, prioritizing US and commercial craft", scope := "Chicago River lock", quote := "vessel arriving first at a lock shall be first" },
-        { kind := .power, who := "U.S. Army Corps of Engineers", what := "establish arrival posts or markers ashore above or below locks", scope := "Chicago River lock", quote := "Arrival posts or markers may be established" },
-        { kind := .duty, who := "Lockmaster", what := "expedite pleasure boats by locking through with non-hazardous commercial craft", scope := "Chicago River lock", quote := "lockage of pleasure boats, house boats or like craft" },
-        { kind := .duty, who := "Lockmaster", what := "make separate lockage for pleasure boats if combined not timely accomplished", scope := "Chicago River lock", quote := "separate lockage shall be made" },
-        { kind := .duty, who := "Vessel of 500 gross tons or more", what := "approach at maximum 2 mph and depart at maximum 6 mph", scope := "Chicago River lock", quote := "navigate at a speed not exceeding 2 miles per hour" },
-        { kind := .duty, who := "Vessel of 500 gross tons or more", what := "operate propellers at slow speed while entering or leaving lock", scope := "Chicago River lock", quote := "propellers of vessels of 500 gross tons or more" },
-        { kind := .permission, who := "Assisting tug, Coast Guard, or fire vessel", what := "navigate at higher speed when authorized by lockmaster", scope := "Chicago River lock", quote := "may navigate at a higher speed when authorized" },
-        { kind := .duty, who := "Vessel of less than 500 gross tons", what := "operate at reasonable speed", scope := "Chicago River lock", quote := "Vessels of less than 500 gross tons shall operate" },
-        { kind := .duty, who := "Vessel", what := "moor in lock or approach walls as directed by lockmaster", scope := "Chicago River lock", quote := "Vessels shall be moored in the lock" },
-        { kind := .prohibition, who := "Any person", what := "tie to lock ladders, lamp standards, or railings", scope := "Chicago River lock", quote := "Tying to lock ladders, lamp standards, or railings" },
-        { kind := .duty, who := "Commercial vessel or tow of 500 gross tons or more", what := "have line out upon entering and moor with four lines", scope := "Chicago River lock", quote := "have at least one line out when entering" },
-        { kind := .prohibition, who := "Commercial vessel", what := "work wheels when lock gates are closed", scope := "Chicago River lock", quote := "commercial vessels shall not be permitted to work their wheels" },
-        { kind := .duty, who := "Commercial vessel of 500 gross tons or more", what := "have at least two seamen ashore handling mooring lines", scope := "Chicago River lock", quote := "have at least two seamen ashore to handle" },
-        { kind := .prohibition, who := "Vessel", what := "cast off mooring lines before gates fully opened and signal given", scope := "Chicago River lock", quote := "Mooring lines shall not be cast off until" },
-        { kind := .procedure, who := "Vessel", what := "release lines leading aft first, then forward lines after moving", scope := "Chicago River lock", quote := "lines leading aft shall be released first" },
-        { kind := .duty, who := "Master and pilot", what := "use every precaution to prevent unnecessary delay", scope := "Chicago River lock", quote := "Masters and pilots must use every precaution" },
-        { kind := .penalty, who := "Vessel", what := "lose turn", cond := ["failing to enter lock promptly or arriving with impeding tow"], scope := "Chicago River lock", quote := "shall lose their turn" },
-        { kind := .prohibition, who := "Any person", what := "deposit refuse, pass coal, or emit dense smoke in lock", scope := "Chicago River lock", quote := "depositing of ashes or refuse matter of any kind" },
-        { kind := .power, who := "Lockmaster", what := "deny lock passage to vessels with projections, leaks, or sinking condition", scope := "Chicago River lock", quote := "lockmaster may deny the privilege of passage" },
-        { kind := .duty, who := "Barge and oil tanker", what := "be provided with suitable nonmetallic fenders used as directed", scope := "Chicago River lock", quote := "All barges and oil tankers must be provided" },
-        { kind := .prohibition, who := "Any person other than lock employee", what := "operate lock machinery or tamper with lock parts", scope := "Chicago River lock", quote := "Lock employees only shall be permitted to operate" },
-        { kind := .duty, who := "Vessel navigating lock regularly", what := "keep copy of this section on board at all times", scope := "Chicago River lock", refs := [⟨UsLaw.Cfr.T33.«s207.420», "", none⟩], quote := "copy of the regulations in this section shall be kept" },
-        { kind := .right, who := "Vessel owner or operator", what := "obtain copies of section regulations from lockmaster without charge", scope := "Chicago River lock", refs := [⟨UsLaw.Cfr.T33.«s207.420», "", none⟩], quote := "Copies may be obtained without charge" },
-        { kind := .power, who := "Lockmaster", what := "deny passage or use of lock to vessel failing to comply", scope := "Chicago River lock", refs := [⟨UsLaw.Cfr.T33.«s207.420», "", none⟩], quote := "may in the discretion of the lockmaster be denied" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T33.«s401.62», "", none⟩, rules := [{ kind := .effect, who := "Seaway stations", what := "located at listed sectors and facilities", quote := "Seaway stations are located as follows" }] }],
+    worded := [none] }
 
-noncomputable def c_s207_425 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s207.425»,
+noncomputable def c_s401_63 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.63»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s207.425», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Controlling works operator", what := "maintain downstream water level lower than Lake Michigan", exc := ["excessive storm run-off into Illinois Waterway", "lake level below minus 2 feet"], scope := "downstream end of Thomas J. O'Brien Lock", quote := "The controlling works shall be so operated" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.425», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Controlling works operator", what := "maintain elevation between minus 0.5 and minus 2.0 feet CCD", exc := ["excessive storm run-off into Illinois Waterway", "lake level below minus 2 feet"], scope := "downstream end of Thomas J. O'Brien Lock", refs := [⟨UsLaw.Cfr.T33.«s207.425», "a/1", some 1⟩], quote := "elevation to be maintained at the downstream end" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.425», "b", some 3⟩, rules := [{ kind := .effect, who := "Thomas J. O'Brien Lock and Dam", what := "governed by 33 CFR 207.300", scope := "Thomas J. O'Brien Lock and Dam", refs := [⟨UsLaw.Cfr.T33.«s207.300», "", none⟩], quote := "All rules and regulations defined in § 207.300" }] }],
-    worded := [some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T33.«s401.63», "", none⟩, rules := [{ kind := .duty, who := "every vessel", what := "use channels of communication in each control sector as listed", quote := "Every vessel shall use the channels" }] }],
+    worded := [none] }
 
-noncomputable def c_s207_440 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s207.440»,
+noncomputable def c_s401_64 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.64»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s207.440», "a", some 0⟩, rules := [{ kind := .power, who := "District Engineer", what := "direct use, administration, and navigation of canal and canal grounds", scope := "St. Marys Falls Canal and canal grounds", quote := "shall be under the direction of the District Engineer" },
-        { kind := .definition, who := "canal", what := "natural waters, locks, and waterway between western and eastern limits", scope := "St. Marys Falls Canal", quote := "term “canal” shall include all of" },
-        { kind := .definition, who := "canal grounds", what := "lands, piers, buildings, and works acquired for channel improvement", scope := "St. Marys Falls Canal", quote := "term “canal grounds” shall include all of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.440», "b", some 1⟩, rules := [{ kind := .duty, who := "Master of registered vessel", what := "report vessel name and draft to Coast Guard Lookout Stations", when := "upon arriving at Sailors Encampment, Little Rapids Cut, or Brush Point", scope := "St. Marys Falls Canal locks", quote := "Masters of all registered vessels approaching" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.440», "c", some 2⟩, rules := [{ kind := .duty, who := "Master of approaching vessel", what := "request lock dispatch by radiotelephone to Chief Lockmaster", scope := "St. Marys Falls Canal dispatch tower", quote := "vessel masters shall request lock dispatch" },
-        { kind := .duty, who := "Master of upbound vessel", what := "request lock dispatch immediately before initiating turn at Mission Point", scope := "intersection of Course 1 and Course 2", quote := "Every up bound vessel requiring lock transit" },
-        { kind := .duty, who := "Master of downbound vessel", what := "request lock dispatch when approximately one-half mile downstream from Big Point", scope := "St. Marys River", quote := "Every down bound vessel shall call when" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.440», "d", some 3⟩, rules := [{ kind := .prohibition, who := "Vessel in locks", what := "blow whistle signals without District Engineer authorization", scope := "St. Marys Falls Canal locks", quote := "vessels shall not blow whistle signals" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.440», "e/1", some 5⟩, rules := [{ kind := .duty, who := "Master of vessel of 400 gross tons or more", what := "be on duty in pilot house on bridge", when := "navigating canal under own power", scope := "St. Marys Falls Canal", quote := "In the pilot house, on the bridge" },
-        { kind := .duty, who := "Vessel of 400 gross tons or more", what := "maintain mate and able seaman on watch to assist", when := "navigating canal under own power", scope := "St. Marys Falls Canal", quote := "One mate and one able seaman shall" },
-        { kind := .duty, who := "Vessel of 400 gross tons or more", what := "maintain engineering watch officer on duty and chief engineer available", when := "navigating canal under own power", scope := "St. Marys Falls Canal", quote := "in the engine room, the engineering watch" },
-        { kind := .duty, who := "Vessel with power deck winches of 400 gross tons or more", what := "provide mates or signalman at forward and aft ends", when := "during lock transit", scope := "St. Marys Falls Canal locks", quote := "mates or signalman at the forward and" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.440», "e/2", some 6⟩, rules := [{ kind := .duty, who := "Cargo vessel with bow thrusters and friction winches", what := "provide two line handlers on piers under normal weather", scope := "St. Marys Falls Canal piers", quote := "Two line handlers from the vessel are required" },
-        { kind := .power, who := "Lockmaster", what := "require three line handlers under severe weather conditions", when := "under severe weather conditions", scope := "St. Marys Falls Canal piers", quote := "Lockmasters can ask for three persons" },
-        { kind := .power, who := "Lockmaster", what := "require four line handlers during mechanical problems or extreme severe weather", scope := "St. Marys Falls Canal piers", quote := "lockmaster may require four vessel-supplied line handlers" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.440», "ii", some 7⟩, rules := [{ kind := .duty, who := "Vessel lacking friction winches or lacking bow and stern thrusters", what := "provide four vessel-supplied line handlers on pier at all times", scope := "St. Marys Falls Canal pier", quote := "Four vessel-supplied line handlers are required" },
-        { kind := .duty, who := "Vessel within canal limits", what := "navigate at maximum 2.5 mph approaching and 6 mph leaving locks", scope := "St. Marys Falls Canal", quote := "navigate at a speed greater than 2 1/2 miles" },
-        { kind := .permission, who := "Assisting tug", what := "navigate at higher speed when authorized by District Engineer", scope := "St. Marys Falls Canal", quote := "may be authorized by the District Engineer" },
-        { kind := .duty, who := "Vessel", what := "minimize thruster use and refrain from use opposite lock gates", scope := "Soo Locks", quote := "Bow and/or stern thruster use shall be kept" },
-        { kind := .permission, who := "Vessel", what := "use thrusters sparingly for short durations or in emergency", scope := "Soo Locks", quote := "They may be used sparingly for short durations" },
-        { kind := .duty, who := "Vessel", what := "maintain zero thrust while moored with lines out and during pool changes", scope := "Soo Locks", quote := "Thrusters shall be at zero thrust during" },
-        { kind := .power, who := "District Engineer", what := "grant precedence through canal to U.S. Government vessels", scope := "St. Marys Falls Canal", quote := "vessels or boats owned or operated by the U.S. Government may be given precedence" },
-        { kind := .duty, who := "Lockmaster", what := "pass registered vessels through locks in order of dispatch arrival", exc := ["otherwise directed by District Engineer"], scope := "St. Marys Falls Canal locks", quote := "All registered vessels will be passed through" },
-        { kind := .effect, who := "Vessel stopped on own business", what := "loses precedence over vessels already dispatched", scope := "St. Marys Falls Canal", quote := "not entitled to precedence over other vessels" },
-        { kind := .duty, who := "Vessel approaching locks", what := "stop at pier signs until ordered to proceed", scope := "St. Marys Falls Canal locks", quote := "stop at the points indicated by signs" },
-        { kind := .prohibition, who := "Vessel", what := "enter or leave lock before gates fully recessed and directions given", scope := "St. Marys Falls Canal locks", quote := "Vessels and boats shall not proceed to enter" },
-        { kind := .duty, who := "Master or clerk of passing vessel", what := "submit passenger, freight, and tonnage report to canal office", scope := "St. Marys Falls Canal", quote := "master or clerk of the vessel or craft shall report" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.440», "ii/i", some 8⟩, rules := [{ kind := .effect, who := "Vessels departing simultaneously", what := "first vessel ready for release leaves first while other lock restrained", scope := "MacArthur Lock and Poe Lock", quote := "first vessel to leave will be the vessel" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.440», "ii/i/A", some 9⟩, rules := [{ kind := .prohibition, who := "Retained vessel on downbound passage", what := "leave lock before bow of first vessel reaches East Center pier", scope := "MacArthur Lock and Poe Lock", quote := "vessel retained shall not leave the lock" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.440», "ii/i/B", some 10⟩, rules := [{ kind := .prohibition, who := "Retained vessel on upbound passage", what := "leave lock before bow of first vessel reaches railroad bridge", scope := "MacArthur Lock and Poe Lock", quote := "vessel retained shall not leave the lock until" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.440», "ii/ii", some 11⟩, rules := [{ kind := .permission, who := "1,000 foot vessel departing Poe Lock", what := "start leaving once departing vessel reaches end of nose pier", scope := "Poe Lock and MacArthur Lock", quote := "1,000 foot vessel may start to leave" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.440», "ii/iii", some 12⟩, rules := [{ kind := .duty, who := "Departed vessels", what := "remain in radio contact with each other and Chief Lockmaster", scope := "St. Marys Falls Canal lock area", quote := "Vessels will remain in radio contact" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.440», "ii/iv", some 13⟩, rules := [{ kind := .power, who := "Chief Lockmaster", what := "determine need for departure deviation on case-by-case basis", scope := "MacArthur Lock and Poe Lock", refs := [⟨UsLaw.Cfr.T33.«s207.440», "ii/i", some 8⟩], quote := "need for a deviation from the procedures" },
-        { kind := .duty, who := "Vessel masters agreeing to different departure scheme", what := "notify Chief Lockmaster and request change", scope := "MacArthur Lock and Poe Lock", quote := "they both shall notify the Chief Lockmaster" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.440», "ii/l", some 14⟩, rules := [{ kind := .prohibition, who := "Any person", what := "conduct business, trading, loading, or landing on piers or lock walls", exc := ["prior authority of District Engineer"], scope := "St. Marys Falls Canal grounds", quote := "No business, trading, or loading or landing" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.440», "ii/m", some 15⟩, rules := [{ kind := .prohibition, who := "Any person", what := "throw material into canal or litter grounds", scope := "St. Marys Falls Canal and grounds", quote := "No person shall throw material of any kind" },
-        { kind := .prohibition, who := "Any person", what := "discharge steam, wash boiler flues, or emit dense smoke", scope := "St. Marys Falls Canal and locks", quote := "releasing of vessel steam, water, or waste" },
-        { kind := .prohibition, who := "Any person", what := "navigate canal with craft having projecting iron or rough damaging surface", scope := "St. Marys Falls Canal", quote := "No person shall enter or navigate the canal" },
-        { kind := .prohibition, who := "Person in charge of vessel", what := "obstruct canal or delay passing without prior District Engineer authority", scope := "St. Marys Falls Canal", quote := "No person shall cause or permit any vessel" },
-        { kind := .prohibition, who := "Any person", what := "enter canal grounds without permission or injure public property", scope := "St. Marys Falls Canal grounds", quote := "No person shall enter upon any part" },
-        { kind := .duty, who := "Vessel master", what := "request tug assistance if severe control problems may be experienced", scope := "Soo Locks", quote := "must request assistance by one or more tugs" },
-        { kind := .duty, who := "Vessel master and pilot", what := "consult lockmaster concerning local conditions well in advance", scope := "Soo Locks", quote := "Vessel masters and pilots must consult with" },
-        { kind := .duty, who := "Non self-powered vessel", what := "be assisted by one or more tugs of sufficient power", scope := "St. Marys Falls Canal", quote := "required to be assisted by one or more tugs" },
-        { kind := .prohibition, who := "Any person", what := "smoke or have open flames within 50 feet of tanker", exc := ["in designated places on board tanker"], scope := "St. Marys Falls Canal grounds and locks", quote := "Smoking and open flames are prohibited on" },
-        { kind := .duty, who := "Vessel transporting inflammable liquids", what := "be prevented by suitable fenders from contacting unfendered structures", exc := ["equipped with fixed timber fenders"], scope := "St. Marys Falls Canal", quote := "prevented from contacting any unfendered pier" },
-        { kind := .power, who := "Division Engineer", what := "authorize changes to annual lock opening and closing schedule", scope := "St. Marys Falls Canal locks", refs := [⟨UsLaw.Cfr.T33.«s207.440», "ii/m/1", some 16⟩, ⟨UsLaw.Cfr.T33.«s207.440», "ii/m/2", some 17⟩], quote := "except as may be authorized by the Division Engineer" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.440», "ii/m/1", some 16⟩, rules := [{ kind := .duty, who := "District Engineer", what := "place at least one lock in operation on March 25", scope := "St. Marys Falls Canal locks", quote := "At least one lock will be placed" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.440», "ii/m/2", some 17⟩, rules := [{ kind := .duty, who := "District Engineer", what := "operate locks only for vessels departing or passing before deadlines", scope := "St. Marys Falls Canal locks", quote := "locks will be maintained in operation only" },
-        { kind := .duty, who := "Vessel of over 600 feet length", what := "be equipped with adequate deck winches", scope := "MacArthur Lock", quote := "vessel of greater length than 600 feet must be equipped" },
-        { kind := .prohibition, who := "Vessel over 730 feet long or 75 feet wide", what := "transit MacArthur Lock", exc := ["Poe Lock out of service over 24 hours and length under 768 feet"], scope := "MacArthur Lock", refs := [⟨UsLaw.Cfr.T33.«s207.440», "ii/m/2", some 17⟩], quote := "maximum overall dimensions of vessels that will" },
-        { kind := .power, who := "District Engineer", what := "allow vessels between 730 and 767 feet in MacArthur Lock", cond := ["Poe Lock out of service for over 24 hours"], scope := "MacArthur Lock", quote := "District Engineer may allow vessels greater than" },
-        { kind := .duty, who := "Master of vessel exceeding 730 feet in length", what := "adhere to special handling procedures prescribed by District Engineer", scope := "MacArthur Lock", quote := "Masters of vessels exceeding 730 feet in length shall be required" },
-        { kind := .permission, who := "Vessel up to 1,000 feet long and 100 feet wide", what := "transit New Poe Lock without special restrictions", scope := "New Poe Lock", quote := "transit the New Poe Lock without special restrictions" },
-        { kind := .permission, who := "Vessel between 100-105 feet wide or 1,000-1,100 feet long", what := "transit New Poe Lock upon determination of no delay or danger", scope := "New Poe Lock", quote := "will be permitted to transit the New Poe Lock" },
-        { kind := .duty, who := "Vessel transiting New Poe Lock over 1,000 feet long", what := "be equipped with six mooring cables and winches ready", scope := "New Poe Lock", quote := "Vessels over 1,000 feet in length will be required" },
-        { kind := .power, who := "District Engineer", what := "deny locks and canal privileges to person refusing compliance or using abusive language", scope := "St. Marys Falls Canal and grounds", quote := "may, in the discretion of the District Engineer" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s207_441 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s207.441»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s207.441», "a", some 0⟩, rules := [{ kind := .purpose, who := "St. Marys Falls Canal and Locks regulations", what := "supplement general regulations in 207.440 as protective measures", refs := [⟨UsLaw.Cfr.T33.«s207.440», "", none⟩], quote := "The regulations in this section" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.441», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.441», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.441», "b/4", some 3⟩, rules := [{ kind := .prohibition, who := "hazardous material cargo vessels", what := "not clean or gas free tanks in locks or approach canals", scope := "Soo Locks approach canals", quote := "Cleaning and gas freeing of tanks" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.441», "ii", some 4⟩, rules := [{ kind := .prohibition, who := "locks operator", what := "not release other vessel toward approaching tank vessel", exc := ["tank vessel certified gas free", "carrying non-combustible products"], when := "tank vessel approaching Soo Locks", quote := "no other vessel will be released" },
-        { kind := .prohibition, who := "locks operator", what := "not release tank vessel from Soo lock chamber", exc := ["tank vessel certified gas free", "carrying non-combustible products"], when := "channel not clear or moored", quote := "will not be released from the lock" },
-        { kind := .permission, who := "tanker vessels", what := "transit MacArthur Lock when locks park is closed", exc := ["prohibited under paragraph (b)(5)"], refs := [⟨UsLaw.Cfr.T33.«s207.441», "b", some 1⟩], quote := "tankers with any type cargo will" },
-        { kind := .permission, who := "tankers with noncombustible cargo or gas-free", what := "transit MacArthur Lock when park is open", quote := "will be allowed to transit the MacArthur Lock" },
-        { kind := .prohibition, who := "vessels carrying explosives", what := "not transit U.S. Locks", exc := ["U.S. vessel of war", "public vessel under 46 U.S.C. 2101"], refs := [⟨UsLaw.Usc.T46.«s2101», "", none⟩], quote := "All vessels, except U.S. vessels" },
-        { kind := .duty, who := "vessel masters", what := "ensure crew and passenger conduct and regulatory compliance", scope := "St. Marys Falls Canal and Locks", quote := "Masters of vessels are responsible for" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.441», "ii/1", some 5⟩, rules := [{ kind := .permission, who := "master, mate, and deckhands", what := "go ashore from transiting vessels for transit business", amt := "max 4 men per ship", quote := "permitted to go ashore from transiting" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.441», "ii/2", some 6⟩, rules := [{ kind := .permission, who := "personnel", what := "embark at locks with request letter and Coast Guard seaman document", quote := "will be permitted to embark at" },
-        { kind := .procedure, who := "civilian guard", what := "arrange escort from gate to vessel after presenting papers", quote := "will arrange escort from the gate" },
-        { kind := .duty, who := "vessel master", what := "notify Chief Lockmaster prior to debarking personnel", quote := "vessel master will furnish prior notification" },
-        { kind := .procedure, who := "debarking personnel", what := "carry master's letter and be escorted to gate", quote := "will be furnished a letter by" },
-        { kind := .procedure, who := "Chief Lockmaster", what := "route vessel with litter case to MacArthur Lock", when := "debarking for medical attention", quote := "route the vessel to the MacArthur Lock" },
-        { kind := .power, who := "Area Engineer", what := "arrange clearance of ambulances and medical personnel", quote := "Area Engineer will make the necessary" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.441», "ii/3", some 7⟩, rules := [{ kind := .prohibition, who := "passengers or guest passengers", what := "not embark or debark at St. Marys Falls Canal", exc := ["emergency when medical attention is required"], quote := "No passengers or guest passengers will" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.441», "ii/4", some 8⟩, rules := [{ kind := .effect, who := "embarkation letters", what := "valid only for single passage through lock area", refs := [⟨UsLaw.Cfr.T33.«s207.441», "ii/2", some 6⟩], quote := "valid only for a single passage" },
-        { kind := .power, who := "Area Engineer", what := "arrange clearance for requested extended access", quote := "may arrange for the necessary clearance" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.441», "ii/5", some 9⟩, rules := [{ kind := .power, who := "Area Engineer", what := "approve or disapprove emergency embarkation or debarkation requests", quote := "will be approved or disapproved by" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s207_460 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s207.460»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s207.460», "a", some 0⟩, rules := [{ kind := .power, who := "district engineer", what := "determine navigation seasons, days, and hours of lock operation", scope := "Fox River and Wolf River", quote := "navigation seasons will commence and close" },
-        { kind := .duty, who := "district engineer", what := "issue public notice announcing schedules at least 10 days in advance", quote := "Public notices will be issued announcing" },
-        { kind := .duty, who := "vessel operators", what := "obey direction of lockmaster or authorized representative", scope := "Fox River canals, locks, and approaches", quote := "subject to the direction of the lockmaster" },
-        { kind := .duty, who := "approaching boats", what := "signal for lockage by four distinct short whistles", quote := "signal for lockage by four distinct" },
-        { kind := .prohibition, who := "lock tender", what := "not open locks on audible signal during advance-notice period", when := "required elsewhere for prior lockages", quote := "Locks will not be opened on" },
-        { kind := .duty, who := "craft being locked", what := "secure craft to mooring posts on lock walls", quote := "secured to the mooring posts on" },
-        { kind := .duty, who := "large craft", what := "use one head line and at least one spring line", quote := "Large craft shall use one head" },
-        { kind := .duty, who := "craft being locked", what := "keep lines fastened until lock tender signals to leave", quote := "Lines shall remain fastened until the" },
-        { kind := .prohibition, who := "floating craft", what := "not obstruct canals or approaches, or delay lock transit", exc := ["permitted by proper authority"], quote := "No boat, barge, raft or" },
-        { kind := .duty, who := "boats tying up", what := "notify Project Engineer directly or through lock tender", quote := "notify the Project Engineer directly or" },
-        { kind := .duty, who := "boats using canals", what := "moor securely in assigned places", quote := "securely moored in the places assigned" },
-        { kind := .power, who := "Project Engineer", what := "direct removal of unremoved boats at owner's expense", quote := "will be removed, as directed by" },
-        { kind := .duty, who := "boats unloading over canal banks", what := "obtain advance permission from District Engineer through Project Engineer", quote := "obtain permission in advance from the" },
-        { kind := .duty, who := "lock operator", what := "provide lockages to commercial craft during pleasure boat periods", refs := [⟨UsLaw.Cfr.T33.«s207.460», "ii", some 1⟩], quote := "provided lockages during the same period" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.460», "ii", some 1⟩, rules := [{ kind := .other, who := "pleasure craft", what := "not more than one lockage each way through lock daily", amt := "1 lockage each way per 24 hours", quote := "not more than one lockage each" },
-        { kind := .duty, who := "small craft", what := "pass locks in groups of at least six", exc := ["separate lockage granted if traffic permits"], amt := "min 6 craft", quote := "in groups of not less than" },
-        { kind := .permission, who := "lock operator", what := "provide lockage during other hours upon prior request", refs := [⟨UsLaw.Cfr.T33.«s207.460», "ii", some 1⟩], quote := "Lockage may be provided during certain" },
-        { kind := .duty, who := "vessel operators", what := "avoid striking locks, walls, gates, machinery, or canal banks", quote := "use great care not to strike" },
-        { kind := .duty, who := "boats using canals", what := "be free from projecting irons and rough surfaces, carry fenders", quote := "All boats using the canals shall" },
-        { kind := .prohibition, who := "boats", what := "not enter or leave locks until gates recessed and directed", quote := "not be permitted to enter or" },
-        { kind := .prohibition, who := "vessels", what := "not race, crowd alongside, or cause excessive swells", quote := "No vessel shall be raced or" },
-        { kind := .duty, who := "vessels", what := "keep speed at minimum consistent with safe navigation", quote := "Speed shall be kept at a" },
-        { kind := .prohibition, who := "unauthorized persons", what := "not operate gate or valve or interfere with employees", exc := ["authorized by lock tender"], quote := "No one, unless authorized by" },
-        { kind := .power, who := "lock tender", what := "call master of boat using lock for assistance", quote := "call for assistance from the master" },
-        { kind := .prohibition, who := "boats", what := "not enter canal or lock if draft exceeds channel depth", quote := "No boat shall enter a canal" },
-        { kind := .right, who := "downstream boats", what := "have right-of-way over upstream boats", quote := "Boats going downstream shall have the" },
-        { kind := .right, who := "arriving boats or tows", what := "have precedence in passage in order of arrival", exc := ["vessels giving advance notice ready"], quote := "arriving first at any of the" },
-        { kind := .right, who := "U.S. boats or public works vessels", what := "have precedence over all other vessels", quote := "boats and barges belonging to the" },
-        { kind := .right, who := "commercial passenger boats", what := "have precedence over tows", quote := "commercial passenger boats shall have precedence" },
-        { kind := .effect, who := "boats not taking first opportunity", what := "lose turn for lock passage", quote := "lose their turn" },
-        { kind := .right, who := "tows requiring multiple lockages", what := "lock all units ahead of same-direction vessels", quote := "all units of the tow will" },
-        { kind := .right, who := "opposing craft", what := "have priority over second lockage of tow", when := "tow requires two lockages", quote := "craft awaiting lockage in the opposite" },
-        { kind := .prohibition, who := "unpowered boats or rafts", what := "not transit canal without power-operated boat", exc := ["small boats controlled by sails or oars"], quote := "brought through the canal unless accompanied" },
-        { kind := .prohibition, who := "persons", what := "not dump refuse into waterway or place on banks", quote := "No refuse or other material shall" },
-        { kind := .prohibition, who := "any party", what := "not draw Fox River water below crest of next dam", quote := "No water shall be drawn by" },
-        { kind := .penalty, who := "person obstructing navigation", what := "pay all damages, delays, and removal expenses", quote := "responsible for all damages and delays" },
-        { kind := .prohibition, who := "persons", what := "not trespass on waterway property or injure U.S. property", quote := "Trespass on waterway property or injury" },
-        { kind := .prohibition, who := "persons", what := "not conduct business, trade, or land freight on Government property", exc := ["permit or lease approved by Secretary of Army"], quote := "No business, trading or landing of" },
-        { kind := .duty, who := "person controlling Neenah Channel dam", what := "operate outlet works to regulate water to reduce flood threat", when := "directed during high water", quote := "duty of the person owning, operating" },
-        { kind := .effect, who := "drydock at Kaukauna", what := "governed by general Fox River navigation regulations", quote := "use will be governed by the" },
-        { kind := .permission, who := "private parties", what := "use Kaukauna drydock under District Engineer supervision", when := "not required by United States", quote := "may be used by private parties" },
-        { kind := .permission, who := "District Engineer", what := "loan drydock to private parties only if no private dock", quote := "loaned to private parties only when" },
-        { kind := .duty, who := "private applicants", what := "establish under signature that no private drydock is available", quote := "establish over their signature the fact" },
-        { kind := .duty, who := "private parties", what := "give advance notice of drydock request to Assistant Engineer", quote := "give notice to the U.S. Assistant" },
-        { kind := .prohibition, who := "boats", what := "not enter Kaukauna drydock without permission", quote := "No boat will enter the dock" },
-        { kind := .duty, who := "private drydock users", what := "furnish material, labor, and gate operation labor under supervision", quote := "furnish all material and labor, including" },
-        { kind := .prohibition, who := "unauthorized persons", what := "not operate or meddle with Kaukauna drydock gate or sluice", exc := ["under personal supervision of authorized employee"], quote := "No gate or sluice of the" },
-        { kind := .prohibition, who := "boats", what := "not occupy Kaukauna drydock over 2 days when others wait", exc := ["District Engineer finds circumstances justify longer"], amt := "max 2 days", quote := "" },
-        { kind := .power, who := "District Engineer", what := "remove unauthorized boat from Kaukauna drydock at owner's expense", quote := "authorized to remove from the drydock" },
-        { kind := .duty, who := "private parties", what := "pay repair mechanics and laborers before boat leaves drydock", quote := "must be paid before the boat" },
-        { kind := .prohibition, who := "drydock occupants", what := "not use Government repair shop, timber shed, or tools", quote := "shall not be used by parties" },
-        { kind := .permission, who := "drydock occupants", what := "deposit lumber and repair materials in yards temporarily", quote := "may be deposited in the drydock" },
-        { kind := .duty, who := "boat owner", what := "remove or dispose of refuse and old repair material", when := "before boat leaves dock", quote := "All refuse and old material taken" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.460», "ii/i", some 2⟩, rules := [{ kind := .other, who := "docking charges", what := "rates per linear foot and minimums", amt := "$0.75/ft min $25; $0.65/ft min $20", quote := "Docking charges (including lay time for" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.460», "ii/ii", some 3⟩, rules := [{ kind := .other, who := "lay-day charges", what := "daily rates per linear foot and minimums", amt := "$0.20/ft/day min $7/day", quote := "Lay-day charges (excluding Sundays and" },
-        { kind := .other, who := "post-repair occupancy charge", what := "fifty dollars per day or part of day", amt := "$50/day", quote := "shall be $50 per day or" },
-        { kind := .effect, who := "drydock use period", what := "measured from dock placed at disposal until boat exits", quote := "considered in use by a boat" },
-        { kind := .definition, who := "length of all vessels", what := "overall length measured on main deck stem to stern", quote := "length of all vessels shall be" },
-        { kind := .duty, who := "vessel owner", what := "pay drydock charges within 10 days of bill", amt := "10 days", quote := "paid within 10 days from date" },
-        { kind := .effect, who := "unpaid drydock charges", what := "boat liable and owner denied drydock use", quote := "owner of the vessel shall be" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s207_470 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s207.470»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s207.470», "a", some 0⟩, rules := [{ kind := .duty, who := "boat and floating thing operators", what := "obey orders and instructions of canal superintendent", scope := "Sturgeon Bay and Lake Michigan Ship Canal", quote := "orders and instructions must be obeyed" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.470», "b", some 1⟩, rules := [{ kind := .duty, who := "steamers or tugs entering canal", what := "blow whistle for 1 minute", amt := "1 minute", quote := "blow their whistles for 1 minute" },
-        { kind := .duty, who := "approaching steamers", what := "slacken speed when approaching craft in opposite direction", quote := "slacken speed so as to pass" },
-        { kind := .duty, who := "steamers nearing short bend", what := "sound one long whistle blast within half-mile", when := "approaching steamer obscured within half mile", amt := "0.5 miles", quote := "signal by one long blast of" },
-        { kind := .duty, who := "approaching steamer pilot", what := "answer curve warning signal with similar whistle blast", quote := "answered by a similar blast by" },
-        { kind := .duty, who := "meeting steamers", what := "exchange usual meeting and passing signals", when := "bend signal answered", quote := "usual signals for the meeting and" },
-        { kind := .effect, who := "unanswered steamer pilot", what := "consider channel clear and govern himself accordingly", when := "first alarm signal not answered", quote := "consider the channel clear and govern" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.470», "c", some 2⟩, rules := [{ kind := .prohibition, who := "vessels passing through canal", what := "not exceed speed of 5 miles per hour", amt := "max 5 mph", quote := "shall not exceed 5 miles per" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.470», "d", some 3⟩, rules := [{ kind := .duty, who := "boats", what := "keep in center of canal all the way through", exc := ["passing other craft"], quote := "center must be kept all the" },
-        { kind := .prohibition, who := "grounded boat operators", what := "not operate boat engines rapidly or strongly", when := "in case of grounding", quote := "rapid or strong working of boat's" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.470», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.470», "h/1", some 6⟩, rules := [{ kind := .prohibition, who := "persons", what := "not pass bag rafts, sack rafts, or loose logs through canal", quote := "passage of bag or sack rafts" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.470», "h/2", some 7⟩, rules := [{ kind := .duty, who := "raft operators", what := "make up rafts with parallel logs held closely together", quote := "made up with logs parallel to" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.470», "h/3", some 8⟩, rules := [{ kind := .prohibition, who := "raft operators", what := "not exceed 50 feet wide by 600 feet long", amt := "max 50 ft wide, 600 ft long", quote := "not be of greater dimensions, either" },
-        { kind := .duty, who := "raft operators", what := "handle rafts longer than 300 feet with two tugs", cond := ["raft longer than 300 feet"], amt := "2 tugs", quote := "handled by two tugs" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.470», "h/4", some 9⟩, rules := [{ kind := .prohibition, who := "rafts", what := "not pass through canal without superintendent's special permission", quote := "No raft shall pass through the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.470», "h/5", some 10⟩, rules := [{ kind := .duty, who := "tug masters and raft operators", what := "avoid damaging canal revetments and displacing navigation aids", quote := "avoid damaging the canal revetments, and" },
-        { kind := .duty, who := "tug masters and raft operators", what := "report accidentally displaced navigation aids to superintendent promptly", quote := "report the fact at the earliest" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.470», "h/5/i", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.470», "h/5/m", some 12⟩, rules := [{ kind := .prohibition, who := "persons", what := "not roll or throw stones, ashes, cinders, or materials into canal", quote := "No person shall roll or throw" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.470», "n", some 13⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s207_476 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s207.476»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s207.476», "a", some 0⟩, rules := [{ kind := .effect, who := "District Engineer, Detroit", what := "directs and supervises lock use, administration, and navigation", quote := "lock shall be under the direction" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.476», "b", some 1⟩, rules := [{ kind := .duty, who := "lockmaster", what := "manage lock, lock area, and lock approach channels", quote := "charged with the immediate control and" },
-        { kind := .power, who := "lockmaster", what := "give necessary orders to government employees and lock persons", quote := "authorized to give all necessary orders" },
-        { kind := .prohibition, who := "person", what := "move floating object in lock except under lockmaster's direction", exc := ["by or under lockmaster direction"], quote := "No one shall cause any movement" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.476», "c", some 2⟩, rules := [{ kind := .power, who := "District Engineer", what := "determine opening and closing of lock operating season", quote := "season will commence and close as" },
-        { kind := .duty, who := "District Engineer", what := "issue public notices of opening and closing dates", when := "at least 15 days in advance", quote := "Public notices will be issued announcing" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.476», "d/1", some 4⟩, rules := [{ kind := .prohibition, who := "craft", what := "transit lock if overall length exceeds 60 feet", amt := "60 feet", quote := "Overall length—60 feet." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.476», "d/2", some 5⟩, rules := [{ kind := .prohibition, who := "craft", what := "transit lock if overall width exceeds 16 feet", amt := "16 feet", quote := "Overall width—16 feet." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.476», "d/3", some 6⟩, rules := [{ kind := .prohibition, who := "craft", what := "transit lock if height exceeds 15 feet at low water datum", amt := "15 feet", quote := "Height above water—15 feet" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.476», "d/4", some 7⟩, rules := [{ kind := .prohibition, who := "craft", what := "transit lock if draft exceeds 6 feet at low water datum", amt := "6 feet", quote := "Draft—6 feet when lower pool" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.476», "e/1", some 9⟩, rules := [{ kind := .duty, who := "craft", what := "sound one long and one short blast within 200 yards", when := "not farther than 200 yards", quote := "Craft desiring lockage in either direction" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.476», "e/2", some 10⟩, rules := [{ kind := .permission, who := "craft lacking whistle", what := "signal using guide-wall signal on starboard side", quote := "Craft not equipped with whistle, horn" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.476», "f/1", some 12⟩, rules := [{ kind := .duty, who := "craft operator", what := "stand clear of lock while red signal light shows", when := "while the red signal light shows", quote := "Stand clear of the lock while" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.476», "f/2", some 13⟩, rules := [{ kind := .duty, who := "craft operator", what := "approach and enter lock when green light shows and horn sounds", when := "green light shows, 3 blasts", quote := "approach and enter the lock." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.476», "f/3", some 14⟩, rules := [{ kind := .duty, who := "craft operator", what := "maintain full control of craft while entering lock", when := "while entering the lock", quote := "Full control of the craft must" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.476», "f/4", some 15⟩, rules := [{ kind := .duty, who := "craft operator", what := "securely moor craft to lock wall cleats and bitts", when := "after entrance to lock is complete", quote := "craft shall be securely moored to" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.476», "f/5", some 16⟩, rules := [{ kind := .duty, who := "craft operator", what := "maintain constant attention to mooring lines while moored", when := "while moored in the lock", quote := "operator of the craft shall maintain" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.476», "f/6", some 17⟩, rules := [{ kind := .duty, who := "craft operator", what := "keep craft securely moored until gate open and horn sounds", exc := ["gate fully open, 1 blast"], quote := "craft shall remain securely moored until" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.476», "f/7", some 18⟩, rules := [{ kind := .duty, who := "craft operator", what := "immediately leave lock under full control when gate open and sounded", when := "exit gate open, 1 blast", quote := "craft shall immediately leave the lock" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.476», "g", some 19⟩, rules := [{ kind := .right, who := "craft arriving first", what := "lock through first", exc := ["craft belongs to government entity"], quote := "craft arriving first at the lock" },
-        { kind := .power, who := "District Engineer", what := "establish arrival posts above and below lock", quote := "Arrival posts may be established above" },
-        { kind := .effect, who := "craft", what := "craft at arrival post deemed arrived at lock", refs := [⟨UsLaw.Cfr.T33.«s207.476», "g", some 19⟩], quote := "considered as having arrived at the" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s207_480 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s207.480»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s207.480», "a", some 0⟩, rules := [{ kind := .duty, who := "vessels entering harbor", what := "take positions assigned by officer in charge", quote := "required to take such positions as" },
-        { kind := .power, who := "officer in charge", what := "direct movements from breakwater or government tug", quote := "officer in charge, who will direct" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.480», "b", some 1⟩, rules := [{ kind := .duty, who := "first steam vessel", what := "proceed to upper end of breakwater", when := "entering harbor for shelter without directions", quote := "first steam vessel, or the first" },
-        { kind := .duty, who := "later steam vessels", what := "place themselves in compact position close to preceding vessels", when := "entering later without directions", quote := "place themselves in a compact position" },
-        { kind := .duty, who := "sailing craft", what := "locate so as not to obstruct entering vessels", when := "in absence of directions", quote := "Sailing craft will so locate themselves" },
-        { kind := .prohibition, who := "vessels", what := "interfere with pier reconstruction or repairs", quote := "will in no way place themselves" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.480», "c", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "use chains in making fast to breakwater", quote := "use of chains in making fast" },
-        { kind := .duty, who := "vessels", what := "attach lines to snubbing posts only and take in outboard anchors", quote := "Lines must be attached to the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.480», "d", some 3⟩, rules := [{ kind := .duty, who := "steam craft with tow", what := "place tows compactly alongside breakwater and handle towlines", cond := ["practicable"], quote := "place them compactly alongside the breakwater" },
-        { kind := .duty, who := "steam craft with tow", what := "drop anchor and take in towlines", cond := ["impracticable to place alongside breakwater"], quote := "each drop anchor and at once" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.480», "e", some 4⟩, rules := [{ kind := .right, who := "passenger boats", what := "preference as to location and attention by officer", quote := "Passenger boats will, in general, have" },
-        { kind := .duty, who := "rafts", what := "give way to all documented craft", quote := "Rafts will give way to all" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.480», "f", some 5⟩, rules := [{ kind := .duty, who := "vessels making fast", what := "place fenders between vessel and breakwater", quote := "place such fenders between themselves and" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.480», "g", some 6⟩, rules := [{ kind := .prohibition, who := "person", what := "unload wood, coal, ballast, stone, or freight upon breakwater", exc := ["allowed by special permission"], quote := "unloading of wood, coal, ballast, stone" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.480», "h", some 7⟩, rules := [{ kind := .duty, who := "floating property", what := "display outboard conspicuous white light from sunset to sunrise", when := "from sunset to sunrise", quote := "keep outboard from sunset to sunrise" },
-        { kind := .duty, who := "floating property", what := "maintain watchman in immediate charge while in harbor", quote := "must have upon it and in" },
-        { kind := .duty, who := "floating property", what := "take in or cover all colored lights", when := "on anchoring or making fast", quote := "All colored lights must be at" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s401.64», "a", some 0⟩, rules := [{ kind := .duty, who := "every vessel", what := "report on assigned frequency and give Schedule III info", when := "opposite any calling in point", quote := "shall report on the assigned frequency" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.64», "b", some 1⟩, rules := [{ kind := .duty, who := "reporting vessel", what := "report changes in paragraph (a) information to Seaway station", cond := ["ETAs vary by 30 minutes or more"], refs := [⟨UsLaw.Cfr.T33.«s401.64», "a", some 0⟩], quote := "Changes in information provided under paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.64», "c", some 2⟩, rules := [{ kind := .duty, who := "downbound vessel in St. Lambert Lock", what := "switch to channel 10 for Quebec VMC traffic report", quote := "switch to channel 10" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.64», "d", some 3⟩, rules := [{ kind := .duty, who := "downbound vessel", what := "return to guarding channel 14 until clear of lock chamber", refs := [⟨UsLaw.Cfr.T33.«s401.64», "c", some 2⟩], quote := "downbound vessel shall return to guarding" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.64», "e", some 4⟩, rules := [{ kind := .duty, who := "master of downbound vessel", what := "call Seaway Beauharnois and request channel 10 switch permission", when := "cleared downstream end of lower approach wall", quote := "master of the vessel shall call" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.64», "f", some 5⟩, rules := [{ kind := .duty, who := "Seaway Beauharnois", what := "grant requested permission and advise of cleared upbound traffic", refs := [⟨UsLaw.Cfr.T33.«s401.64», "e", some 4⟩], quote := "Seaway Beauharnois shall grant the permission" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.64», "g", some 6⟩, rules := [{ kind := .duty, who := "downbound vessel", what := "remain on channel 14 until meeting has been completed", cond := ["meeting expected between lower approach wall and CIP 2"], quote := "downbound vessel shall remain on channel" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.64», "h", some 7⟩, rules := [{ kind := .duty, who := "downbound vessel", what := "call Seaway Beauharnois before switching to channel 10", when := "after the meeting", quote := "downbound vessel shall call “Seaway Beauharnois”" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
 
-noncomputable def c_s207_50 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s207.50»,
+noncomputable def c_s401_65 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.65»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s207.50», "a", some 0⟩, rules := [{ kind := .duty, who := "lockmaster", what := "control and manage lock and approach channels", quote := "charged with the immediate control" },
-        { kind := .power, who := "lockmaster", what := "order compliance with lock rules", quote := "authorized to give all necessary orders" },
-        { kind := .prohibition, who := "any person", what := "move vessel in lock or approaches", exc := ["directed by lockmaster or assistants"], quote := "No one shall cause any movement" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.50», "b", some 1⟩, rules := [{ kind := .duty, who := "steamboats or tows", what := "signal lock tender before lockage", when := "not more than three-fourths mile", quote := "shall give notice to the lock" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.50», "b/1", some 2⟩, rules := [{ kind := .effect, who := "one long blast of a horn", what := "indicate that vessel must wait", quote := "indicate that the vessel must wait" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.50», "b/2", some 3⟩, rules := [{ kind := .effect, who := "one short blast of a horn", what := "indicate lock being made ready for entrance", quote := "indicate that the lock is being" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.50», "b/3", some 4⟩, rules := [{ kind := .effect, who := "two short blasts of a horn", what := "indicate permission to enter the lock", quote := "Two short blasts of a horn" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.50», "b/4", some 5⟩, rules := [{ kind := .effect, who := "four short and rapid blasts", what := "attract attention, indicate caution, signal danger", quote := "Four short and rapid blasts to" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.50», "c", some 6⟩, rules := [{ kind := .duty, who := "deep-draft boats", what := "clear miter sills by 3 inches", amt := "3 inches", quote := "must clear the miter sills by" },
-        { kind := .prohibition, who := "boats drawing too much water", what := "lighter cargo in lock entrances", quote := "not be allowed to lighter cargo" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.50», "d", some 7⟩, rules := [{ kind := .right, who := "vessel arriving first", what := "lock through first", exc := ["precedence to US or commercial vessels"], quote := "first to lock through" },
-        { kind := .power, who := "Corps of Engineers", what := "establish arrival posts or markers ashore", quote := "Arrival posts or markers may be" },
-        { kind := .duty, who := "vessels entering same lockage", what := "enter as directed by lock tender", quote := "enter as directed by the lock" },
-        { kind := .prohibition, who := "boat", what := "run ahead of another in lock", quote := "No boat shall run ahead of" },
-        { kind := .duty, who := "boat entering first", what := "leave lock first", quote := "enters first shall leave first" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.50», "e", some 8⟩, rules := [{ kind := .duty, who := "lockmaster", what := "expedite lockage of pleasure boats with commercial craft", exc := ["barges carrying gasoline or hazardous materials"], quote := "lockage of pleasure boats, house boats" },
-        { kind := .permission, who := "pleasure craft", what := "lock through with craft carrying petroleum other than gasoline", cond := ["clear distance of 100 feet maintained"], amt := "100 feet", quote := "Lockage of pleasure craft may be" },
-        { kind := .duty, who := "lockmaster", what := "make separate lockage for pleasure craft", cond := ["combined lockage not accomplished within reasonable time"], quote := "separate lockage shall be made" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.50», "f", some 9⟩, rules := [{ kind := .duty, who := "waiting boats", what := "lie at distance leaving room for passing boats", quote := "lie at a sufficient distance from" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.50», "g/1", some 11⟩, rules := [{ kind := .prohibition, who := "boats", what := "cause delay entering or leaving lock", quote := "Boats must not cause delay in" },
-        { kind := .duty, who := "masters and pilots with tows", what := "provide enough men to move barges promptly", quote := "provide enough men to move barges" },
-        { kind := .penalty, who := "boats failing to enter promptly", what := "lose turn to enter lock", quote := "lose their turn" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.50», "g/2", some 12⟩, rules := [{ kind := .penalty, who := "tugboats arriving in condition delaying lockage", what := "lose turn if ordered by lock tender", quote := "lose their turn if so ordered" },
-        { kind := .power, who := "lock tender", what := "exclude leaking boats until safe", quote := "Leaking boats may be excluded until" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.50», "h", some 13⟩, rules := [{ kind := .duty, who := "boats in lock or entrance", what := "moor where directed with bow, stern, spring lines", quote := "moored where directed by the lock" },
-        { kind := .prohibition, who := "any person", what := "tie boats to lock ladders", quote := "Tying boats to the lock ladders" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.50», "i", some 14⟩, rules := [{ kind := .prohibition, who := "boats", what := "enter or leave lock before gates rest in recesses", quote := "not be permitted to enter or" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.50», "j", some 15⟩, rules := [{ kind := .duty, who := "craft passing through lock", what := "be free from projections scarring walls", quote := "free from projections or sharp corners" },
-        { kind := .duty, who := "steamboats", what := "provide suitable fenders", quote := "Steamboats must be provided with suitable" },
-        { kind := .duty, who := "tow operator", what := "keep one man at tow head using fender", when := "until cleared lock and guide walls", quote := "One man shall be kept at" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.50», "k", some 16⟩, rules := [{ kind := .prohibition, who := "person other than US employees", what := "move lock valve, gate, or machinery", quote := "None but employees of the United" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.50», "l", some 17⟩, rules := [{ kind := .prohibition, who := "any person", what := "throw refuse in lock or transfer coal to steamboat", quote := "Throwing ashes, refuse, or other" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.50», "m", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.50», "n", some 19⟩, rules := [{ kind := .prohibition, who := "any person", what := "trespass or willfully injure US lock property", quote := "strictly prohibited" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.50», "o", some 20⟩, rules := [{ kind := .penalty, who := "noncompliant boats", what := "refusal of lockage until satisfactory assurances received", refs := [⟨UsLaw.Cfr.T33.«s207.50», "", none⟩, ⟨UsLaw.Cfr.T33.«s207.50», "", none⟩], quote := "refused lockage until assurances have been" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
+      { loc := ⟨UsLaw.Cfr.T33.«s401.65», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.65», "a/1", some 1⟩, rules := [{ kind := .duty, who := "vessel entering or leaving Toronto or Hamilton", what := "report to appropriate Seaway station 1 nautical mile outside harbor", quote := "1 nautical mile outside the harbor" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.65», "a/2", some 2⟩, rules := [{ kind := .duty, who := "vessel entering or leaving other lake ports", what := "report to appropriate Seaway station when crossing harbor entrance", quote := "when crossing the harbor entrance" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.65», "b", some 3⟩, rules := [{ kind := .duty, who := "vessel arriving at port, dock, or anchorage", what := "report to appropriate Seaway station, giving estimated departure time", quote := "report to the appropriate Seaway station" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.65», "c", some 4⟩, rules := [{ kind := .duty, who := "departing vessel", what := "report destination and next checkpoint ETA to Seaway station", when := "at least four hours prior to departure", quote := "every vessel shall report to the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.65», "d", some 5⟩, rules := [{ kind := .duty, who := "vessel intending dive or ROV operation", what := "provide 24-hour minimum notice to Seaway Traffic Control Centre", quote := "provide a 24-hour minimum notice" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s207_560 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s207.560»,
+noncomputable def c_s401_66 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.66»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s207.560», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.560», "d", some 1⟩, rules := [{ kind := .prohibition, who := "vessel", what := "moor or anchor to US structure without consent", exc := ["consent of District Engineer or agent"], quote := "No vessel shall moor or anchor" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.560», "e", some 2⟩, rules := [{ kind := .prohibition, who := "vessel", what := "moor or anchor to interfere with channel improvement or maintenance", quote := "No vessel shall moor or anchor" },
-        { kind := .duty, who := "vessel owner", what := "move vessel upon notification and within time specified", when := "notified by District Engineer", quote := "owner thereof shall cause said vessel" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s207_565 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s207.565»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s207.565», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.565», "c", some 1⟩, rules := [{ kind := .prohibition, who := "vessel or craft", what := "moor or anchor to US structure without consent", exc := ["consent of District Engineer"], quote := "No vessel or other craft shall" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.565», "d", some 2⟩, rules := [{ kind := .prohibition, who := "vessel or craft", what := "moor or anchor to interfere with channel improvement or maintenance", quote := "No vessel or other craft shall" },
-        { kind := .duty, who := "owner", what := "move vessel or craft upon notification within time specified", when := "notified by District Engineer", quote := "owner thereof shall cause such vessel" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s207_570 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s207.570»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s207.570», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.570», "c", some 1⟩, rules := [{ kind := .prohibition, who := "vessel", what := "moor or anchor to US structure without consent", exc := ["consent of District Engineer or agent"], quote := "No vessel shall moor or anchor" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.570», "d", some 2⟩, rules := [{ kind := .prohibition, who := "vessel", what := "moor or anchor to interfere with channel improvement or maintenance", quote := "No vessel shall moor or anchor" },
-        { kind := .duty, who := "vessel owner", what := "move vessel upon notification within time specified", when := "notified by District Engineer", quote := "owner thereof shall cause said vessel" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s207_580 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s207.580»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s207.580», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.580», "c", some 1⟩, rules := [{ kind := .prohibition, who := "vessel", what := "moor or anchor to US structure without consent", exc := ["consent of District Engineer or agent"], quote := "No vessel shall moor or anchor" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.580», "d", some 2⟩, rules := [{ kind := .prohibition, who := "vessel", what := "moor or anchor to interfere with channel improvement or maintenance", quote := "No vessel shall moor or anchor" },
-        { kind := .duty, who := "vessel owner", what := "move vessel upon notification within time specified", when := "notified by District Engineer", quote := "owner thereof shall cause said vessel" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s207_590 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s207.590»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s207.590», "a", some 0⟩, rules := [{ kind := .definition, who := "canal", what := "Black Rock Waterway, Lock, and associated lands and appurtenances", quote := "term “canal” when used in this" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.590», "b", some 1⟩, rules := [{ kind := .duty, who := "District Engineer", what := "direct use, administration, and navigation of canal and appurtenances", quote := "canal and all of its appurtenances" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.590», "c", some 2⟩, rules := [{ kind := .duty, who := "vessels", what := "obey orders and instructions of authorized agents of District Engineer", quote := "their orders and instructions must be" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.590», "d", some 3⟩, rules := [{ kind := .right, who := "U.S. Government vessels", what := "precedence over all others for canal passage", quote := "vessels or boats belonging to the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.590», "e", some 4⟩, rules := [{ kind := .duty, who := "registered vessels", what := "pass through canal in order of arrival at canal limits", exc := ["otherwise directed under this section"], refs := [⟨UsLaw.Cfr.T33.«s207.590», "", none⟩], quote := "pass through the canal in order" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.590», "f", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.590», "g", some 6⟩, rules := [{ kind := .prohibition, who := "vessel", what := "pass or approach within quarter-mile of same-direction vessel south of bridge", exc := ["exempt small vessel or tug"], amt := "0.25 mile", scope := "south of Ferry Street Bridge", quote := "No vessel shall pass or approach" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.590», "h", some 7⟩, rules := [{ kind := .prohibition, who := "vessel or boat", what := "anchor or moor along canal except at designated localities", exc := ["designated by District Engineer"], quote := "No vessel or boat shall anchor" },
-        { kind := .prohibition, who := "person", what := "conduct business, trading, or landing on canal lands without permission", exc := ["articles carried in hand", "permitted"], quote := "no business, trading, or landing" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.590», "i", some 8⟩, rules := [{ kind := .prohibition, who := "person or operator", what := "throw or discharge solid material or petroleum into canal or lock", quote := "throw or discharge or permit to" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.590», "j", some 9⟩, rules := [{ kind := .duty, who := "vessels and tows", what := "navigate with care not to strike or disturb channel buoys", quote := "All vessels and tows shall be" },
-        { kind := .duty, who := "person", what := "report buoy damage or displacement immediately to Black Rock Lock", when := "buoy struck, damaged, or displaced", quote := "fact shall be reported immediately to" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.590», "k", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.590», "k/1", some 11⟩, rules := [{ kind := .duty, who := "vessel unable to pass bridge", what := "reduce speed to stop safely without touching bridge", quote := "reduce speed sufficiently to enable them" },
-        { kind := .duty, who := "large vessels", what := "employ tug assistance in strong winds", cond := ["wind is dangerously strong"], quote := "passage of the bridge shall not" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.590», "k/2", some 12⟩, rules := [{ kind := .right, who := "northbound vessels", what := "right-of-way and priority through bridge over southbound vessels", quote := "Vessels and boats bound north shall" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.590», "k/3", some 13⟩, rules := [{ kind := .duty, who := "vessel desiring bridge passage", what := "signal by one long and two short whistle blasts", quote := "signal therefor by one long and" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.590», "k/4", some 14⟩, rules := [{ kind := .duty, who := "bridge operator", what := "answer opening signal and proceed at once to lift bridge", when := "upon receiving opening signal", quote := "bridge operator shall answer by giving" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.590», "k/5", some 15⟩, rules := [{ kind := .duty, who := "bridge operator", what := "sound five short whistle blasts if bridge cannot be lifted", when := "bridge cannot be lifted", quote := "answer a vessel signal by giving" },
-        { kind := .duty, who := "vessel", what := "stop until bridge ready when bridge operator sounds 5 blasts", when := "bridge operator sounds five blasts", quote := "vessel shall then be stopped until" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.590», "k/6", some 16⟩, rules := [{ kind := .duty, who := "bridge operator", what := "display red flags by day and red lights by night", when := "bridge disabled for 30 minutes", quote := "red flags will be displayed on" },
-        { kind := .prohibition, who := "vessel or boat", what := "signal for or attempt bridge passage when disablement signals displayed", when := "disablement signals are displayed", quote := "no vessel or boat shall signal" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.590», "l/1", some 18⟩, rules := [{ kind := .prohibition, who := "vessels", what := "meet or pass in restricted channel between Bird Island and bridge", exc := ["vessel under 150 ft length"], scope := "Bird Island to railway bridge", quote := "Vessels will not be permitted to" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.590», "l/2", some 19⟩, rules := [{ kind := .duty, who := "vessel over 150 feet", what := "maintain designated radio equipment or make advance entry arrangements", exc := ["arrangements made with lock beforehand"], amt := "150 feet", quote := "mandatory that all vessels over 150" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.590», "l/3", some 20⟩, rules := [{ kind := .effect, who := "Black Rock Lock", what := "operates VHF(FM) channels 16, 14, 12 and listens on 16", quote := "radio communication equipment operates on VHF" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.590», "l/4", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.590», "l/4/i", some 22⟩, rules := [{ kind := .duty, who := "vessel entering from harbor or river", what := "call lock on channel 16 or phone 15 minutes before buoy", when := "15 minutes before buoy arrival", quote := "call the Black Rock Lock on" },
-        { kind := .duty, who := "vessel entering from harbor or river", what := "furnish vessel details and call again abreast of breakwater light", when := "abreast of breakwater light", quote := "second call shall be made to" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.590», "l/4/ii", some 23⟩, rules := [{ kind := .duty, who := "vessel entering canal", what := "call lock immediately before departing dock and abreast of light", when := "before departing dock; abreast light", quote := "call the Black Rock Lock on" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.590», "l/4/iii", some 24⟩, rules := [{ kind := .duty, who := "vessel", what := "utilize VHF(FM) frequencies in radio communication with lock", quote := "VHF(FM) frequencies will be utilized." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.590», "l/4/iv", some 25⟩, rules := [{ kind := .duty, who := "vessel", what := "utilize VHF(FM) over MF(AM) frequencies if available", cond := ["VHF(FM) available"], quote := "VHF (FM) frequencies will be utilized" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.590», "l/4/v", some 26⟩, rules := [{ kind := .duty, who := "vessel entering canal", what := "maintain standby radio watch until canal and lock transit completed", when := "upon making initial contact", quote := "maintain a standby watch at the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.590», "l/4/vi", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.590», "m", some 28⟩, rules := [{ kind := .duty, who := "vessels desiring lock", what := "signal by two long and two short whistle blasts", quote := "signal by two long and two" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.590», "m/1", some 29⟩, rules := [{ kind := .prohibition, who := "northbound vessels", what := "approach within 300 feet of upper gates until signaled", exc := ["lock ready and lockmaster signals"], amt := "300 feet", quote := "not be brought to within less" },
-        { kind := .prohibition, who := "southbound vessels", what := "approach within 200 feet of lower gates until signaled", exc := ["lock ready and lockmaster signals"], amt := "200 feet", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.590», "m/2", some 30⟩, rules := [{ kind := .prohibition, who := "vessels and boats", what := "moor to approach walls except for lockage waiting or permitted", exc := ["waiting for lockage", "lockmaster permits"], quote := "Vessels and boats shall not moor" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.590», "m/3", some 31⟩, rules := [{ kind := .right, who := "commercial vessels", what := "preference over pleasure craft in lock passage", quote := "Commercial vessels will receive preference in" },
-        { kind := .prohibition, who := "pleasure craft", what := "lock through with vessels carrying inflammable cargo", quote := "Pleasure craft will not be permitted" },
-        { kind := .duty, who := "vessels in lock", what := "fasten one head and spring line and retain until signal", when := "while in lock", quote := "fasten one head line and one" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.590», "m/4", some 32⟩, rules := [{ kind := .duty, who := "lockmaster", what := "pass vessels in order of arrival subject to paired small locking", exc := ["ordered to lock with another"], quote := "passed through the lock in order" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.590», "m/5", some 33⟩, rules := [{ kind := .duty, who := "vessels and boats", what := "maneuver with care to avoid striking lock structures", quote := "maneuvered with great care so as" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.590», "m/6", some 34⟩, rules := [{ kind := .prohibition, who := "vessels and boats", what := "enter or leave lock until gates recessed and directed", exc := ["gates fully recessed and lockmaster directs"], quote := "not enter or leave until the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.590», "m/7", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.590», "m/8", some 36⟩, rules := [{ kind := .prohibition, who := "person", what := "trespass on lock property", scope := "lock property", quote := "Trespass on lock property is strictly" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.590», "m/8/i", some 37⟩, rules := [{ kind := .permission, who := "master, mate, and linesmen", what := "go ashore for transit business up to maximum 4 persons", amt := "4 persons", scope := "railway bridge to lower pier", quote := "maximum of only four (4) men" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.590», "m/8/ii", some 38⟩, rules := [{ kind := .prohibition, who := "crew member", what := "board ship at locks without advance written request and approval", exc := ["requested in writing and approved"], quote := "No crew members will be permitted" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.590», "m/8/iii", some 39⟩, rules := [{ kind := .prohibition, who := "crew member", what := "leave transiting ship unless certified emergency and approved", exc := ["certified emergency and approved"], quote := "No crew member may leave a" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.590», "m/8/iv", some 40⟩, rules := [{ kind := .prohibition, who := "guest passengers", what := "board or disembark at canal or locks", quote := "No guest passengers will be permitted" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.590», "m/9", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.590», "m/9/i", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.590», "m/9/ii", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.590», "m/9/iii", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.590», "m/9/iv", some 45⟩, rules := [{ kind := .power, who := "District Engineer", what := "extend operating hours during navigation season", quote := "hours may be extended by the" },
-        { kind := .duty, who := "District Engineer", what := "issue public notices of season opening and closing dates", when := "at least 10 days in advance", quote := "Public notices will be issued announcing" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.590», "m/10", some 46⟩, rules := [{ kind := .permission, who := "commercial vessels", what := "lock through during non-operational hours by prior arrangement", quote := "commercial vessels may be locked through" },
-        { kind := .procedure, who := "commercial vessel", what := "request non-operational locking 24 hours in advance", when := "at least 24 hours advance", quote := "Requests for non-operational hours lockings" },
-        { kind := .duty, who := "vessel operator", what := "give prompt notification by telephone or radio if locking delayed", when := "requested lockage must be delayed", quote := "prompt notification shall be given by" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46] }
-
-noncomputable def c_s207_60 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s207.60»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s207.60», "a", some 0⟩, rules := [{ kind := .duty, who := "power plant operator", what := "cease operation when pool falls to main spillway crest", when := "water rises to 14.43 feet MSL", amt := "14.33 feet, 14.43 feet", quote := "operation of the power plant shall" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.60», "b", some 1⟩, rules := [{ kind := .permission, who := "dam operator", what := "maintain flashboards on spillway section", cond := ["flashboards drop automatically at 18.5 feet MSL"], amt := "14.33 feet, 16.33 feet, 18.5 feet", quote := "Flashboards may be maintained on the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.60», "c", some 2⟩, rules := [{ kind := .effect, who := "ceramic tide staff on easterly wall", what := "tide staff for determining pool elevation", amt := "2 feet", quote := "tide staff to be used in" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.60», "d", some 3⟩, rules := [{ kind := .power, who := "District Engineer, New York City", what := "supervise and approve pool regulation and flashboard maintenance", quote := "subject to the supervision and approval" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s207_600 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s207.600»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s207.600», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.600», "c", some 1⟩, rules := [{ kind := .prohibition, who := "vessel", what := "moor or anchor to US structure without consent", exc := ["consent of District Engineer or agent"], quote := "No vessel shall moor or anchor" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.600», "d", some 2⟩, rules := [{ kind := .prohibition, who := "vessel", what := "moor or anchor to interfere with channel improvement or maintenance", quote := "No vessel shall moor or anchor" },
-        { kind := .duty, who := "vessel owner", what := "move vessel upon notification within time specified", when := "notified by District Engineer", quote := "owner thereof shall cause said vessel" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s207_610 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s207.610»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s207.610», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.610», "d", some 1⟩, rules := [{ kind := .duty, who := "first self-propelled vessel", what := "proceed to upstream end of breakwater and moor", when := "stopping at harbor for shelter", quote := "first self-propelled vessel stopping at" },
-        { kind := .duty, who := "later self-propelled vessels", what := "moor in compact position close to preceding vessels", quote := "All similar vessels entering later will" },
-        { kind := .right, who := "passenger vessels", what := "preference as to moorage location", quote := "Passenger vessels will, in general, have" },
-        { kind := .duty, who := "sailing craft", what := "locate so as not to obstruct entering vessels", quote := "Sailing craft will so locate themselves" },
-        { kind := .prohibition, who := "vessels", what := "interfere with reconstruction or repair work in progress", quote := "place themselves so as not to" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.610», "e", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "use chains in making fast to breakwater", quote := "use of chains in making fast" },
-        { kind := .duty, who := "vessels", what := "attach lines to snubbing posts only and take in outboard anchors", quote := "Lines must be attached to the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.610», "f", some 3⟩, rules := [{ kind := .duty, who := "vessels with tow", what := "moor tows compactly along breakwater without interfering with vessels", cond := ["practicable"], quote := "Vessels with other craft in tow" },
-        { kind := .duty, who := "vessels with tow", what := "take in or dispose of towlines to permit vessel departures", cond := ["necessary to moor alongside vessels"], quote := "towlines shall be taken in or" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.610», "g", some 4⟩, rules := [{ kind := .duty, who := "vessels mooring to breakwater", what := "place suitable fenders between vessel and breakwater", quote := "place suitable fenders between themselves and" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.610», "h", some 5⟩, rules := [{ kind := .prohibition, who := "person", what := "unload freight upon breakwater without special permission", exc := ["special permission from District Engineer"], quote := "unloading of freight of any class" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.610», "h/i", some 6⟩, rules := [{ kind := .duty, who := "vessel moored in harbor", what := "have at least one experienced person upon it", quote := "must have at least one experienced person" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s207_640 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s207.640»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s207.640», "a", some 0⟩, rules := [{ kind := .power, who := "District Engineer", what := "have jurisdiction over lock, approaches, and bridge", quote := "shall be under the jurisdiction of" },
-        { kind := .duty, who := "lockmaster", what := "manage lock, bridge, and lock area", quote := "charged with the immediate control" },
-        { kind := .duty, who := "crews", what := "assist in lockage as required by lockmaster", quote := "render such assistance in the lockage" },
-        { kind := .procedure, who := "craft desiring lockage", what := "sound two long followed by two short blasts", when := "one-half mile from lock", quote := "signal by two long blasts followed" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.640», "ii", some 1⟩, rules := [{ kind := .procedure, who := "craft", what := "observe visual and sound lock traffic signals", quote := "used in conjunction with sound signals" },
-        { kind := .procedure, who := "craft", what := "observe visual river traffic signals", quote := "Visual river traffic signals" },
-        { kind := .permission, who := "craft equipped with two-way radio", what := "communicate with lock crew on 156.60 mc", quote := "communicate with the crew operating" },
-        { kind := .prohibition, who := "vessel", what := "enter lock if dimensions or draft exceed limits", quote := "must not attempt to enter" },
-        { kind := .effect, who := "craft", what := "lock through in designated order of precedence", quote := "locked through in order of arrival" },
-        { kind := .penalty, who := "boat failing to enter promptly", what := "lose turn", quote := "shall lose their turn" },
-        { kind := .power, who := "lockmaster", what := "decide whether multiple vessels lock together", quote := "decide whether one or more vessels" },
-        { kind := .prohibition, who := "vessel", what := "race or crowd alongside another in canals", scope := "barge canals", quote := "shall not be raced or crowded" },
-        { kind := .duty, who := "vessel", what := "reduce speed to safe minimum", scope := "barge canals and lock", quote := "speed shall be reduced to" },
-        { kind := .duty, who := "following vessel", what := "remain at least 200 feet astern", when := "entering lock", quote := "remain at least 200 feet" },
-        { kind := .prohibition, who := "vessel", what := "overtake another without lockmaster direction", quote := "No overtaking, except when directed" },
-        { kind := .procedure, who := "lockmaster", what := "coordinate small boat lockage or lock separately", quote := "coordinated with the lockage of" },
-        { kind := .procedure, who := "small boat desiring lockage", what := "sound two long and two short horn blasts", quote := "sound two long blasts followed" },
-        { kind := .duty, who := "boat in lock", what := "moor to fastenings until signal to leave", scope := "in lock", quote := "moored to the fastenings provided" },
-        { kind := .prohibition, who := "boat or craft", what := "moor or anchor where interfering with navigation", scope := "approaches to lock", quote := "mooring or anchoring of boats" },
-        { kind := .duty, who := "boat or tow", what := "lie in designated waiting area", quote := "lie in designated waiting areas" },
-        { kind := .duty, who := "barge tow divided into sections", what := "reassemble at non-obstructing distance after lockage", quote := "reassembled at such a distance" },
-        { kind := .prohibition, who := "boat or barge", what := "obstruct navigation by unnecessary delays", quote := "must not obstruct navigation by" },
-        { kind := .duty, who := "vessel owner or operator", what := "use great care to avoid striking structures", quote := "use great care not to strike" },
-        { kind := .prohibition, who := "boat with damaging surface", what := "enter lock without suitable buffers and fenders", exc := ["provided with suitable buffers and fenders"], quote := "not be permitted to enter" },
-        { kind := .duty, who := "towing vessel", what := "use required tow lines and haul short", quote := "use two tow lines or" },
-        { kind := .duty, who := "pilot or person in charge", what := "provide sufficient crew to handle lines", quote := "provide a sufficient number of men" },
-        { kind := .prohibition, who := "person", what := "operate bridge, gate, valve, or machinery", exc := ["authorized by lockmaster"], quote := "No person, unless authorized by" },
-        { kind := .prohibition, who := "person", what := "land freight or baggage over lock walls", quote := "No one shall land freight" },
-        { kind := .prohibition, who := "person", what := "discharge or deposit material in lock area", quote := "No material of any kind shall" },
-        { kind := .power, who := "lockmaster", what := "refuse lockage for persistent violations", quote := "lockage may be refused by" },
-        { kind := .effect, who := "navigable waters laws and regulations", what := "govern use, administration, and navigation", quote := "existing Federal laws, rules and regulations" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s401.66», "a", some 0⟩, rules := [{ kind := .duty, who := "master of vessel", what := "report accident or occurrence to Seaway station and authority", when := "as soon as possible before departing Seaway", quote := "master of the vessel shall report" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.66», "b", some 1⟩, rules := [{ kind := .duty, who := "dangerous cargo vessel or bulk liquid tanker", what := "file current load plan copy with Corporation and Manager", refs := [⟨UsLaw.Cfr.T33.«s401.72», "e", some 4⟩], quote := "shall file with the Corporation and the" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s207_680 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s207.680»,
+noncomputable def c_s401_67 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.67»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s207.680», "a", some 0⟩, rules := [{ kind := .power, who := "District Engineer", what := "have charge of canal, locks, and appurtenances", quote := "in the charge of the District" },
-        { kind := .duty, who := "lockmaster", what := "manage canal, locks, grounds, and public property", quote := "charged with the immediate control" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.680», "b", some 1⟩, rules := [{ kind := .duty, who := "lockmaster or assistant", what := "direct movement, operation, and moorage of vessels", scope := "locks, canal basin, lock approaches", quote := "direct the movement, operation, and moorage" },
-        { kind := .duty, who := "crew", what := "render assistance required by lockmaster", quote := "render such assistance as the lock" },
-        { kind := .procedure, who := "vessel desiring lockage", what := "signal by whistle, radio, telephone, or notice", quote := "signal the same by one long" },
-        { kind := .prohibition, who := "vessel or craft", what := "enter locks if exceeding controlling dimensions", quote := "prohibited from entering the locks" },
-        { kind := .penalty, who := "vessel or craft entering in violation", what := "bear responsibility for all resulting damages", quote := "responsible for all resulting damages" },
-        { kind := .effect, who := "vessel or craft", what := "lock through in order of precedence", refs := [⟨UsLaw.Cfr.T33.«s207.680», "b/i", some 2⟩, ⟨UsLaw.Cfr.T33.«s207.680», "b/ii", some 3⟩, ⟨UsLaw.Cfr.T33.«s207.680», "b/iii", some 4⟩, ⟨UsLaw.Cfr.T33.«s207.680», "b/iv", some 5⟩, ⟨UsLaw.Cfr.T33.«s207.680», "b/v", some 6⟩], quote := "order of precedence shall be as" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.680», "b/i", some 2⟩, rules := [{ kind := .other, who := "craft", what := "take first precedence if owned by US", quote := "boats owned by the United States" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.680», "b/ii", some 3⟩, rules := [{ kind := .other, who := "craft", what := "take second precedence if passenger boat", quote := "passenger boats" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.680», "b/iii", some 4⟩, rules := [{ kind := .other, who := "craft", what := "take third precedence if freight or tow", quote := "freight and tow boats" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.680», "b/iv", some 5⟩, rules := [{ kind := .other, who := "craft", what := "take fourth precedence if raft", quote := "rafts" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.680», "b/v", some 6⟩, rules := [{ kind := .other, who := "craft", what := "take fifth precedence if small or pleasure", quote := "small vessels and pleasure craft" },
-        { kind := .power, who := "lockmaster", what := "decide whether multiple vessels lock together", quote := "decide whether one or more vessels" },
-        { kind := .prohibition, who := "person", what := "enter locks without lockmaster authorization", quote := "No one shall attempt to enter" },
-        { kind := .prohibition, who := "person", what := "take vessel within approach limits without signal", scope := "500 ft above, 300 ft below", quote := "No one shall take a vessel" },
-        { kind := .duty, who := "vessel", what := "operate under slow bell within approach limits", scope := "500 ft above, 300 ft below", quote := "operated under “slow bell”" },
-        { kind := .permission, who := "lockmaster", what := "pass small craft singularly, grouped, or mixed", quote := "passed through the locks singularly" },
-        { kind := .prohibition, who := "person", what := "operate machinery or interfere with lock operation", exc := ["authorized by lockmaster or assistants"], quote := "No person, unless authorized by" },
-        { kind := .duty, who := "person in charge", what := "provide sufficient personnel, lines, and towing equipment", quote := "provide sufficient personnel, lines and" },
-        { kind := .duty, who := "vessel regularly navigating locks", what := "keep copy of regulations on board", quote := "kept on board each vessel regularly" },
-        { kind := .duty, who := "petroleum vessel", what := "equip with timber fenders or suitable alternatives", quote := "equipped with fixed timber fenders" },
-        { kind := .duty, who := "unpowered petroleum barge or vessel", what := "be assisted by one or more tugs", scope := "canal or locks", quote := "assisted by one or more tugs" },
-        { kind := .duty, who := "craft in locks", what := "moor by head, spring, and other lines", scope := "in locks", quote := "moored by head and spring lines" },
-        { kind := .prohibition, who := "craft", what := "moor in approaches if interfering with navigation", scope := "approaches to locks", quote := "mooring of boats, tows or other" },
-        { kind := .prohibition, who := "craft", what := "obstruct navigation by unnecessary delay", quote := "must not obstruct navigation by unnecessary" },
-        { kind := .penalty, who := "vessel failing to enter promptly", what := "forfeit turn", quote := "forfeit their turn" },
-        { kind := .prohibition, who := "person", what := "unload freight or baggage over walls", exc := ["at provided place or as directed"], quote := "No freight or baggage shall be" },
-        { kind := .prohibition, who := "person", what := "dump refuse or material into canal or berm", refs := [⟨UsLaw.Usc.T33.«s407», "", none⟩, ⟨UsLaw.Usc.T33.«s411», "", none⟩], quote := "No refuse or other material shall" },
-        { kind := .duty, who := "person in charge", what := "prevent vessel or log raft from striking", quote := "use great care to prevent" },
-        { kind := .prohibition, who := "damaging craft or log raft", what := "enter locks without protective fenders or buffers", exc := ["provided with suitable protective buffers"], quote := "not be permitted to enter the locks" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.680», "c", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.680», "d", some 8⟩, rules := [{ kind := .prohibition, who := "person", what := "trespass, damage property, or fish within reservation", quote := "No one shall trespass on" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.680», "e", some 9⟩, rules := [{ kind := .definition, who := "vessel, boat, barge, raft", what := "includes all types of floating things", quote := "shall include all types of floating" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s207_718 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s207.718»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s207.718», "a", some 0⟩, rules := [{ kind := .power, who := "District Engineer", what := "set schedule for daily recreational vessel lockage", quote := "set (issue) a schedule for" },
-        { kind := .definition, who := "recreational vessels", what := "pleasure boats used for recreational purposes", quote := "Recreational vessels are pleasure boats" },
-        { kind := .definition, who := "commercial vessels", what := "licensed passenger vessels operating on schedule or for hire", quote := "Commercial vessels include licensed commercial" },
-        { kind := .duty, who := "District Engineer", what := "provide at least two daily recreational lockages", cond := ["recreational schedule is set"], quote := "provide for a minimum of one" },
-        { kind := .duty, who := "District Engineer", what := "issue schedule at least 30 days prior to implementation", quote := "issued at least 30 days prior" },
-        { kind := .duty, who := "District Engineer", what := "consider comments and evaluate conditions before issuing schedule", quote := "will consider all public comments and" },
-        { kind := .duty, who := "project engineer", what := "issue orders and instructions to lockmaster", quote := "shall issue orders and instructions to" },
-        { kind := .definition, who := "lockmaster", what := "person in immediate charge of lock", quote := "designate the person in immediate charge" },
-        { kind := .power, who := "lockmaster", what := "take action without instructions in emergencies and routine work", quote := "authority to take action without waiting" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.718», "b", some 1⟩, rules := [{ kind := .duty, who := "lockmaster", what := "exercise immediate control and management of lock and area", quote := "charged with immediate control and management" },
-        { kind := .duty, who := "lockmaster", what := "demand compliance with laws and regulations", quote := "shall demand compliance with all laws" },
-        { kind := .power, who := "lockmaster", what := "issue necessary orders and directions", quote := "authorized to issue necessary orders and" },
-        { kind := .effect, who := "lock facilities use", what := "contingent upon compliance and safety", quote := "contingent upon compliance with regulations" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.718», "c", some 2⟩, rules := [{ kind := .prohibition, who := "anyone", what := "initiate vessel movement in lock or approaches without lockmaster direction", quote := "No one shall initiate any movement" },
-        { kind := .definition, who := "vessel", what := "all connected units tugs barges tows boats floating objects", quote := "“Vessel” as used herein includes all" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.718», "d", some 3⟩, rules := [{ kind := .duty, who := "vessels equipped with two-way radio", what := "call station at least one-half hour before arrival", cond := ["desiring lockage"], quote := "call WUJ 33 Bonneville" },
-        { kind := .duty, who := "vessel pilot house personnel", what := "monitor channel 14 constantly from approach to exit", quote := "Channel 14 shall be monitored constantly" },
-        { kind := .duty, who := "commercial freight or log-tow operator", what := "report cargo dimensions draft and hazards before entering", quote := "shall report the nature of any" },
-        { kind := .permission, who := "vessels", what := "use pull-cord signal stations to signal lockmaster", quote := "may be used in place of" },
-        { kind := .duty, who := "all vessels", what := "enter in sequence prescribed by lockmaster", when := "green light is on", quote := "all vessels will enter in" },
-        { kind := .prohibition, who := "vessels", what := "enter lock when red stop light is on", when := "red light is on", quote := "vessels shall stand clear" },
-        { kind := .duty, who := "lockmaster", what := "sound one long air horn blast when ready for entrance", quote := "signal that the lock is ready" },
-        { kind := .duty, who := "lockmaster", what := "light green light and sound short blast when ready for exit", quote := "lighting the green exit light and" },
-        { kind := .duty, who := "vessel operator", what := "signal when properly moored and ready upon lockmaster query", quote := "will signal when he is properly" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.718», "e", some 4⟩, rules := [{ kind := .effect, who := "lock chamber dimensions", what := "nominal overall vessel dimensions 84 feet wide 650 feet long", amt := "84 ft, 650 ft", quote := "Nominal overall dimensions of vessels allowed" },
-        { kind := .prohibition, who := "vessels", what := "enter navigation lock if draft under clearance threshold", exc := ["draft is one foot less than sill depth"], amt := "1 ft", quote := "Vessels shall not enter the navigation" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.718», "f", some 5⟩, rules := [{ kind := .duty, who := "lockmaster", what := "lock through vessel or tow arriving first first", exc := ["precedence modified or United States vessel requires immediate passage"], quote := "vessel or tow arriving first; at the" },
-        { kind := .duty, who := "lockmaster", what := "give precedence to United States owned or operated vessels", cond := ["immediate passage is required"], quote := "vessels owned or operated by the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.718», "f/1", some 6⟩, rules := [{ kind := .duty, who := "lockmaster", what := "give precedence to recreation craft at appointed schedule time", cond := ["recreational vessel lockage schedule is in effect"], when := "appointed time for lockage", refs := [⟨UsLaw.Cfr.T33.«s207.718», "h", some 9⟩], quote := "recreation craft shall take precedence" },
-        { kind := .duty, who := "lockmaster", what := "give precedence to commercial and tow vessels at non-appointed times", cond := ["recreational vessel lockage schedule is in effect"], when := "other than the appointed time", refs := [⟨UsLaw.Cfr.T33.«s207.718», "h", some 9⟩], quote := "commercial and tow vessels shall take" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.718», "f/2", some 7⟩, rules := [{ kind := .duty, who := "lockmaster", what := "give precedence to commercial and tow vessels", cond := ["recreational vessel lockage schedule not in effect"], quote := "commercial and tow vessels shall take" },
-        { kind := .permission, who := "lockmaster", what := "lock recreational vessel through separately after one hour waiting", cond := ["recreational schedule not in effect", "no commercial vessels scheduled within one hour"], amt := "1 hr", quote := "recreational vessel may be locked through" },
-        { kind := .duty, who := "lockmaster", what := "lock recreational craft through after three commercial lockages", cond := ["combined lockage cannot be arranged"], amt := "3 lockages", quote := "locked through after waiting three commercial" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.718», "g", some 8⟩, rules := [{ kind := .effect, who := "vessels failing to enter promptly", what := "lose turn to enter lock", quote := "shall lose their turn" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.718», "h", some 9⟩, rules := [{ kind := .power, who := "lockmaster", what := "decide whether multiple vessels or tows lock through simultaneously", quote := "decide whether one or more vessels" },
-        { kind := .duty, who := "lockmaster", what := "pass vessels with flammable or highly hazardous cargo separately", quote := "passed separately from all other vessels" },
-        { kind := .permission, who := "lockmaster and captains", what := "lock recreational vessels through with commercial vessels by agreement", quote := "recreational vessels may be locked through" },
-        { kind := .prohibition, who := "recreational vessels", what := "make separate lockage under recreational schedule", exc := ["in accordance with schedule or circumstances warrant"], quote := "separate lockage will not be made" },
-        { kind := .duty, who := "recreational vessel", what := "enter after commercial vessel and depart while commercial vessel secured", cond := ["locked simultaneously with commercial vessel"], quote := "enter the lock chamber after the" },
-        { kind := .permission, who := "recreational boating groups", what := "request special lockage schedules from district engineer", quote := "request special schedules by contacting the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.718», "i", some 10⟩, rules := [{ kind := .prohibition, who := "anyone", what := "moor or anchor in lock approaches interfering with navigation", quote := "Mooring or anchoring in the approaches" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.718», "j", some 11⟩, rules := [{ kind := .duty, who := "vessels waiting for lockage", what := "wait in clear outside approach channel", exc := ["permitted by lockmaster to lie inside at specified place"], quote := "wait in the clear outside of" },
-        { kind := .permission, who := "vessels", what := "lay-to at downstream moorage facility at Bonneville at own risk", cond := ["100-foot-wide open channel maintained"], amt := "100 ft", scope := "Bonneville", quote := "lay-to at the downstream moorage facility" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.718», "k", some 12⟩, rules := [{ kind := .duty, who := "all vessels", what := "moor within lock chamber within painted wall lines", quote := "All vessels must be moored within" },
-        { kind := .duty, who := "all vessels", what := "moor in lock chamber to floating mooring bits without slipping", quote := "Moorage within the lock chamber will" },
-        { kind := .prohibition, who := "lockmaster", what := "lock small vessel with large vessel unless large vessel moored motionless", quote := "Small vessels will not be locked with" },
-        { kind := .duty, who := "vessel operator", what := "constantly monitor vessel position and mooring bit ties", quote := "operator will constantly monitor the position" },
-        { kind := .prohibition, who := "vessels", what := "use propulsion within lock chamber during gate closure or as directed", quote := "Propulsion by vessels within the lock" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.718», "l", some 13⟩, rules := [{ kind := .duty, who := "vessel operator", what := "attend wheelhouse, monitor position, and maintain radio or communication", when := "during entire lockage", quote := "constantly attend the wheelhouse, be aware" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.718», "m", some 14⟩, rules := [{ kind := .duty, who := "vessels", what := "maintain safe speed and control at all times", quote := "adequately powered to maintain a safe" },
-        { kind := .prohibition, who := "vessels", what := "race or crowd alongside another in approach channels", quote := "shall not be raced or crowded" },
-        { kind := .duty, who := "vessels", what := "reduce speed to minimum consistent with safe navigation when entering", quote := "speed shall be reduced to a" },
-        { kind := .duty, who := "following vessel", what := "remain at least 200 feet astern of vessel ahead", amt := "200 ft", quote := "remain at least 200 feet astern" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.718», "n", some 15⟩, rules := [{ kind := .prohibition, who := "vessels", what := "unnecessarily delay any operation of the locks", quote := "shall not unnecessarily delay any operation" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.718», "o", some 16⟩, rules := [{ kind := .prohibition, who := "anyone", what := "land freight, baggage, personnel, or passengers over lock walls", exc := ["by permission and direction of lockmaster"], quote := "No freight, baggage, personnel, or" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.718», "p", some 17⟩, rules := [{ kind := .effect, who := "vessel owners and operators", what := "not relieved of liability for damage or obstruction removal", quote := "shall not relieve owners and/or operators" },
-        { kind := .prohibition, who := "vessels", what := "enter locks or approaches in unstable condition or with sinking potential", quote := "No vessel in less than stable" },
-        { kind := .duty, who := "vessels", what := "exercise great care not to strike lock, gate, appurtenance, machinery, walls", quote := "Vessels must use great care not" },
-        { kind := .prohibition, who := "vessels with projecting irons or rough surfaces", what := "enter lock unless provided with suitable buffers and fenders", quote := "shall not enter the lock unless" },
-        { kind := .prohibition, who := "vessels with hanging or bottom-dragging chains lines or drags", what := "pass through lock", quote := "dragging on the bottom for steering" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.718», "q", some 18⟩, rules := [{ kind := .duty, who := "towing vessel person in charge", what := "secure towed vessel before incoming approach until clear of outgoing", quote := "secure the second vessel to the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.718», "r", some 19⟩, rules := [{ kind := .effect, who := "owner or master of vessel", what := "subject to statutory penalties, violation reports, and lockage refusal", cond := ["violating regulations"], refs := [⟨UsLaw.Usc.T33.«s1», "", none⟩], quote := "Any violation of these regulations may" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.718», "s", some 20⟩, rules := [{ kind := .prohibition, who := "anyone", what := "throw or discharge material into lock or lock area", quote := "No material of any kind shall" },
-        { kind := .duty, who := "lockmaster", what := "refuse lockage and report to Coast Guard leaking or spilling vessels", quote := "Vessels leaking or spilling cargo will" },
-        { kind := .duty, who := "vessel operator", what := "position deck cargo so as not to fall overboard", quote := "Deck cargo will be so positioned" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.718», "t", some 21⟩, rules := [{ kind := .prohibition, who := "unauthorized person", what := "open or close bridge, gate, valve, or operate machinery", exc := ["authorized by lockmaster"], quote := "No person, unless authorized by the" },
-        { kind := .power, who := "lockmaster", what := "call for assistance from master of vessel using lock", quote := "call for assistance from the master" },
-        { kind := .power, who := "lockmaster", what := "deny use of lock to vessel master refusing requested assistance", quote := "Masters of vessels refusing to provide" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.718», "u", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.718», "w", some 23⟩, rules := [{ kind := .prohibition, who := "vessel", what := "enter or remain in restricted area without permission", exc := ["permission obtained from District Engineer or representative"], quote := "No vessel shall enter or remain" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.718», "w/1", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.718», "w/2", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.718», "w/3", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.718», "w/4", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.718», "w/5", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.718», "w/6", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.718», "w/7", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.718», "w/8", some 31⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31] }
-
-noncomputable def c_s207_750 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s207.750»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s207.750», "a", some 0⟩, rules := [{ kind := .definition, who := "canal grounds", what := "area between Oak Bay jetties south end and dredge channel north end", scope := "paragraph (a)", quote := "“canal grounds” when used in this paragraph" },
-        { kind := .definition, who := "canal", what := "water lying between specified limits and banks containing same", scope := "paragraph (a)", quote := "“canal” is the water lying between" },
-        { kind := .prohibition, who := "any person", what := "conduct business, loading, or landing of freight or baggage", scope := "over canal piers or bulkheads", quote := "No business, loading, or landing of freight" },
-        { kind := .prohibition, who := "person", what := "throw material of any kind into canal", scope := "canal", quote := "No person shall throw material of any kind" },
-        { kind := .duty, who := "person in charge of obstructing craft", what := "notify District Engineer, Seattle, by telephone or telegraph", when := "canal is obstructed by vessel, raft, craft", quote := "District Engineer, Seattle, shall be notified by telephone" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.750», "b", some 1⟩, rules := [{ kind := .definition, who := "canal", what := "water area in locks, channel, and adjacent waters specified", scope := "paragraph (b)", quote := "“canal” as used in the regulations" },
-        { kind := .definition, who := "canal grounds", what := "all grounds set aside for canal use or occupied in construction", scope := "paragraph (b)", quote := "“canal grounds” shall include all grounds" },
-        { kind := .establishment, who := "District Engineer, Corps of Engineers, Seattle", what := "supervision of canal and all appurtenances", quote := "canal and all its appurtenances shall be under" },
-        { kind := .duty, who := "District Engineer", what := "detail assistants necessary for canal operation and enforcement", quote := "District Engineer will detail as many assistants" },
-        { kind := .power, who := "District Engineer and authorized assistants", what := "direct movement of vessels and floating things in canal approaches", quote := "movement of all vessels and other floating things" },
-        { kind := .duty, who := "master or person in charge of watercraft", what := "acknowledge and obey orders given under regulations", quote := "All orders given under the regulations to any" },
-        { kind := .effect, who := "failure to comply with signals or instructions", what := "constitutes violation of regulations", quote := "Failure to see, understand, or comply with" },
-        { kind := .power, who := "District Engineer", what := "deny privileges of canal or canal grounds", cond := ["refusing to comply with regulations or orders"], quote := "Any person refusing to comply with the regulations" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.750», "b/i", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "operate watercraft or vessel exceeding 7 nautical miles per hour", cond := ["within 200 feet of shoreline, pier, or installation"], amt := "7 nautical miles per hour", scope := "described canal sections outside locks", quote := "unlawful for any person to operate any watercraft or vessel at a speed in excess of 7" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.750», "b/ii", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "operate watercraft or vessel exceeding 4 nautical miles per hour", amt := "4 nautical miles per hour", scope := "between west and east guide piers at locks", quote := "unlawful for any person to operate any watercraft or vessel at a speed in excess of 4" },
-        { kind := .prohibition, who := "vessels of 300 gross tons or over and towed vessels", what := "pass red traffic signal lights", exc := ["destinated 2500 ft east Ballard Bridge non-interfering"], quote := "Vessels of 300 gross tons and over and all vessels with tows, except as hereinafter provided, shall not pass the red lights" },
-        { kind := .permission, who := "vessel", what := "proceed", when := "green light indicated", quote := "green lights will indicate that vessels may proceed" },
-        { kind := .exemption, who := "vessels under 300 gross tons without tows", what := "disregard traffic signals", quote := "Vessels of less than 300 gross tons without tows may disregard" },
-        { kind := .duty, who := "vessels under 300 gross tons without tows", what := "travel at very slow speed when passing other vessels", quote := "they shall travel at very slow speed" },
-        { kind := .permission, who := "vessels 300 gross tons or over and towed vessels", what := "pass red signals on Ballard Bridge", cond := ["destination easterly within 2,500 feet", "passage non-interfering"], exc := ["towing logs"], quote := "may pass the red signals on the Ballard" },
-        { kind := .duty, who := "vessels with tows desiring to use locks", what := "sound two long and three short blasts", quote := "indicate by two long and three short blasts" },
-        { kind := .duty, who := "vessels without tows desiring to use locks", what := "sound two long and two short blasts", quote := "All other vessels desiring to use the locks" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.750», "ii", some 4⟩, rules := [{ kind := .effect, who := "green signal light", what := "indicates large lock has been made ready", quote := "green light will indicate to vessels bound" },
-        { kind := .duty, who := "vessels bound for large lock", what := "moor at pier", cond := ["red light is burning"], quote := "vessels bound for the large lock shall moor" },
-        { kind := .duty, who := "masters of vessels approaching locks from Puget Sound", what := "immediately comply with instructions by voice or signal", quote := "masters of all vessels approaching the locks" },
-        { kind := .duty, who := "vessels approaching locks", what := "stop at indicated points until ordered to proceed", quote := "All vessels approaching the locks shall stop" },
-        { kind := .right, who := "vessels of US, Seattle, and regular passenger vessels", what := "precedence over all others in passing through locks", exc := ["otherwise directed by District Engineer"], quote := "shall have precedence over all others in passing" },
-        { kind := .right, who := "registered merchant vessels", what := "precedence over pleasure craft", quote := "Registered merchant vessels shall have precedence over" },
-        { kind := .duty, who := "pleasure craft", what := "pass through in order of arrival at locks", quote := "which shall pass through in the order of" },
-        { kind := .right, who := "registered merchant vessels and pleasure craft", what := "precedence over vessels towing floated timber or logs", quote := "both shall have precedence over vessels towing" },
-        { kind := .power, who := "lockmaster", what := "deny use of locks to tows of timber and logs", when := "both locks are busy passing other traffic", quote := "Tows of floated timber and logs may be denied" },
-        { kind := .duty, who := "Corps of Engineers", what := "give advance notice to towboat companies of log denial periods", quote := "advance notice will be given towboat companies" },
-        { kind := .duty, who := "masters of vessels", what := "exercise greatest care when entering either lock", quote := "Masters of vessels shall exercise the greatest care" },
-        { kind := .duty, who := "vessels entering locks", what := "maintain very slow forward movement while taking position", quote := "forward movement of vessels while taking position" },
-        { kind := .duty, who := "boats entering small lock", what := "reduce speed to at most 2.5 mph within 200 feet", amt := "2.5 miles per hour", quote := "reduce their speed to not more than two and one-half miles per hour" },
-        { kind := .duty, who := "boats entering small lock", what := "come to practically a full stop before entering lock", quote := "come to practically a full stop before entering" },
-        { kind := .duty, who := "masters of vessels entering locks", what := "immediately comply with instructions from lock attendants", quote := "immediately comply with instructions by voice or signal" },
-        { kind := .duty, who := "vessels entering locks", what := "be equipped with adequate lines at least 50 feet long", amt := "50 feet", quote := "equipped with adequate lines, at least 50" },
-        { kind := .duty, who := "vessels and rafts in large lock", what := "moor at top of lock wall", quote := "While in the large lock vessels and rafts will be moored" },
-        { kind := .duty, who := "vessels in small lock", what := "moor to floating mooring wall", quote := "While in the small lock vessels shall be moored" },
-        { kind := .prohibition, who := "vessels in locks", what := "release lines until lock force gives signal to leave", quote := "Lines shall not be released until the signal" },
-        { kind := .duty, who := "vessels leaving locks", what := "leave without delay after release signal", quote := "after which there shall be no delay" },
-        { kind := .duty, who := "vessels not equipped with power winches", what := "equip with suitable fiber mooring lines of sufficient strength", quote := "equipped with suitable mooring lines of manila" },
-        { kind := .prohibition, who := "vessels not equipped with power winches", what := "use wire rope for tie-up", quote := "use of wire rope for tie-up by vessels not equipped to handle such lines with power winches is prohibited" },
-        { kind := .power, who := "lockmaster", what := "deny use of locks", cond := ["lines bad condition or barge mooring bits inaccessible"], quote := "Vessels may be denied the use of the locks if their lines" },
-        { kind := .power, who := "lockmaster", what := "require vessel without deck assistance to wait until lock clears", quote := "Persons attempting to take vessels through the locks" },
-        { kind := .prohibition, who := "lockmaster", what := "lock small craft through with barges carrying petroleum or hazardous material", quote := "Under no circumstances will small craft, such as" },
-        { kind := .permission, who := "lockmaster", what := "lock small craft through with barge tows containing non-dangerous material", quote := "At the discretion of the lockmaster, small craft" },
-        { kind := .duty, who := "operators of small and large vessels in proximity", what := "exercise all precautions to prevent accident", quote := "exercise all precautions to prevent accident" },
-        { kind := .effect, who := "lock regulations", what := "do not affect liability of owners and operators for damage", quote := "shall not affect the liability of the owners" },
-        { kind := .duty, who := "vessels with projections that might damage locks", what := "fit with adequate fenders", quote := "fitted with adequate fenders" },
-        { kind := .power, who := "lockmaster", what := "refuse lockage of leaking vessels or overhanging load vessels", quote := "Lockage of leaking vessels or vessels with overhanging loads may be refused" },
-        { kind := .duty, who := "leaking or overhanging craft refused lockage", what := "moor outside channel approach to lock", quote := "Such barge or craft shall be moored in" },
-        { kind := .duty, who := "lockmaster", what := "refuse passage of vessels posing threat without District Engineer written permission", quote := "will be refused passage until written permission to pass" },
-        { kind := .duty, who := "vessel proponent", what := "provide District Engineer sufficient written data and drawings for determination", quote := "Sufficient written data and drawings shall be provided" },
-        { kind := .right, who := "District Engineer", what := "inspect unusual vessels prior to passage", quote := "District Engineer shall have the right to inspect" },
-        { kind := .duty, who := "operators of vessels", what := "use care to avoid striking guide walls or canal structures", quote := "operators of all vessels shall use care to" },
-        { kind := .duty, who := "tow of hazardous cargo", what := "station minimum of one man with portable fender at head", quote := "minimum of one man with a portable fender" },
-        { kind := .duty, who := "tow of hazardous cargo", what := "station man with portable fender at aft", cond := ["lockmaster directs"], quote := "and at the aft if the lockmaster so directs" },
-        { kind := .duty, who := "vessels", what := "securely fasten cylinders and containers holding pressurized gases or chemicals", quote := "securely fastened to the hull of the vessel" },
-        { kind := .duty, who := "vessels", what := "securely fasten containers of volatile materials with tight-fitting covers", quote := "securely fastened with tight-fitting covers" },
-        { kind := .prohibition, who := "any person", what := "apply paint to vessel exterior while in lock chamber", scope := "lock chamber", quote := "no paint will be allowed to be applied" },
-        { kind := .duty, who := "tank barges", what := "close all hatches prior to entering lock", quote := "All hatches of tank barges must be closed" },
-        { kind := .effect, who := "tank barges with open hatches", what := "lockage denied", quote := "Tank barges with open hatch or hatches will be denied" },
-        { kind := .prohibition, who := "any person", what := "smoke aboard vessels with cargoes of fuel or explosives", quote := "No smoking will be permitted aboard vessels with" },
-        { kind := .duty, who := "vessels carrying hazardous cargoes", what := "identify hazardous cargoes with lockmaster", quote := "identified with the lockmaster" },
-        { kind := .duty, who := "vessels carrying hazardous cargoes", what := "comply with DOT hazardous cargo regulations and carry markings", quote := "in compliance with Department of Transportation (U.S. Coast" },
-        { kind := .duty, who := "vessels transiting hazardous cargoes", what := "adhere to all DOT safety regulations", quote := "All DOT safety regulations for transit of hazardous" },
-        { kind := .prohibition, who := "log raft", what := "pass through canal exceeding 700 feet length or 76 feet width", amt := "700 feet length; 76 feet width", scope := "canal", quote := "No log raft exceeding 700 feet in length" },
-        { kind := .duty, who := "log raft operators", what := "ensure boom sticks are smooth, rounded, and securely tied", quote := "Boom sticks shall be smooth, with rounded ends" },
-        { kind := .prohibition, who := "vessel", what := "tow rafts with non-floating logs in canal", exc := ["non-floating logs are securely fastened against escape"], quote := "shall not be towed in the canal until" },
-        { kind := .duty, who := "log raft operator", what := "fasten assigned number on raft log and retain until used", cond := ["required"], quote := "given a number that shall be fastened on" },
-        { kind := .permission, who := "rafts bound for canal", what := "moor at floats in Shilshole Bay", quote := "Rafts bound for the canal may be moored" },
-        { kind := .duty, who := "vessels engaged in towing", what := "use tow lines of least practicable length and maintain full control", quote := "use tow lines of the least practicable length" },
-        { kind := .prohibition, who := "vessels engaged in towing", what := "tow more than one craft abreast exceeding 70 feet total width", cond := ["total width exceeds 70 feet"], amt := "70 feet", quote := "Towing more than one craft abreast is forbidden" },
-        { kind := .duty, who := "vessels and tows in canal", what := "keep as close as practicable to center or right side", exc := ["passing other craft or preparing to moor"], quote := "kept as close as practicable to the center" },
-        { kind := .duty, who := "slowly moving rafts, tows, or vessels", what := "pull out of way when meeting craft or overtaken", cond := ["practicable"], quote := "pull out of the way when meeting other" },
-        { kind := .prohibition, who := "vessels", what := "obstruct canal or delay other vessels by slow passage", quote := "Vessels are forbidden to obstruct the canal in any" },
-        { kind := .duty, who := "small maneuverable vessels near large vessels", what := "keep clear and operate with caution", quote := "keep clear and operate with caution in order" },
-        { kind := .duty, who := "all vessels", what := "operate with extreme caution and adequate safety precautions", quote := "All vessels shall operate with extreme caution" },
-        { kind := .prohibition, who := "person", what := "place floating objects in dredged channels interfering with navigation", scope := "dredged channels or canal", quote := "placing of logs, vessels, or other floating objects" },
-        { kind := .prohibition, who := "vessels exceeding 100 feet length", what := "turn around in Fremont Cut or Portage Cut concrete revetted portions", amt := "100 feet", scope := "Fremont Cut or Portage Cut", quote := "Vessels exceeding 100 feet in length shall not turn around" },
-        { kind := .prohibition, who := "vessel", what := "work propellers excessively creating objectionable currents in canal", quote := "Excessive working of the propellers of a vessel" },
-        { kind := .prohibition, who := "grounded vessel", what := "work engines rapidly or strongly", cond := ["vessel is grounded"], quote := "rapid or strong working of the vessel's engines is forbidden" },
-        { kind := .prohibition, who := "person", what := "conduct business, trading, or landing passengers, freight, baggage", scope := "canal piers, lock walls, canal grounds", quote := "No business, trading, or landing of passengers" },
-        { kind := .prohibition, who := "person in charge of or employed on boat", what := "land or moor boat at canal piers", exc := ["in transit or specially permitted by District Engineer"], quote := "prohibited from landing or mooring such boat at any" },
-        { kind := .prohibition, who := "person", what := "deposit oil or refuse in canal or on canal grounds", scope := "canal or canal grounds", quote := "deposit, either from watercraft or from the shore" },
-        { kind := .prohibition, who := "vessel", what := "allow side discharged water to spill on lock wall", scope := "lock wall", quote := "nor shall water discharged from the side" },
-        { kind := .duty, who := "masters and persons in charge of tows and vessels", what := "watch aids to navigation and promptly report displacement or damage", quote := "promptly report to the District Engineering or his" },
-        { kind := .purpose, who := "salt water barrier", what := "reduce salt water intrusion into Lake Washington", quote := "purpose of this barrier is to reduce salt" },
-        { kind := .duty, who := "vessel operator from east to west exceeding barrier depth", what := "sound one long and two short blasts", cond := ["draft exceeds barrier depth"], quote := "advise the lockmaster by sounding one long and two short" },
-        { kind := .permission, who := "vessel operator", what := "assume barrier lowered when yellow light extinguished", quote := "operator of the vessel may assume the barrier" },
-        { kind := .duty, who := "vessel operator from west to east exceeding barrier depth", what := "sound one long and two short blasts", cond := ["draft exceeds barrier depth"], quote := "advise the lockmaster by sounding one long and two short blasts" },
-        { kind := .duty, who := "vessel operator", what := "satisfy himself of barrier position prior to passing over it", quote := "responsibility of the vessel operator to satisfy himself" },
-        { kind := .effect, who := "red and green signal lights at West Spokane Street", what := "govern specified vessels through West Waterway narrow section and draws", scope := "narrow section of West Waterway", quote := "governed by red and green traffic signal lights" },
-        { kind := .effect, who := "two green lights vertically displayed", what := "indicate waterway clear", scope := "West Waterway", quote := "indicate that the waterway is clear" },
-        { kind := .effect, who := "two red lights vertically displayed", what := "indicate waterway not clear", scope := "West Waterway", quote := "indicate that the waterway is not clear" },
-        { kind := .duty, who := "vessel approaching West Waterway narrow section", what := "sound one long blast of whistle", scope := "West Waterway", quote := "give one long blast of a whistle" },
-        { kind := .prohibition, who := "vessel approaching West Waterway narrow section", what := "enter narrow section until green lights displayed", scope := "West Waterway", quote := "shall not enter the narrow section until" },
-        { kind := .permission, who := "vessel", what := "follow another vessel in either direction", scope := "West Waterway", quote := "One vessel may follow another vessel in" },
-        { kind := .prohibition, who := "bridge or waterway operator", what := "keep channel open in one direction for unreasonable time", cond := ["vessel is waiting at other end"], scope := "West Waterway", quote := "channel shall not be kept open in the same direction" },
-        { kind := .duty, who := "tugs, launches, and small craft", what := "keep close to one side of channel when vessels passing", scope := "West Waterway", quote := "Tugs, launches, and small craft shall keep" },
-        { kind := .duty, who := "all craft", what := "proceed with caution", scope := "West Waterway", quote := "All craft shall proceed with caution" },
-        { kind := .effect, who := "display of green light", what := "does not guarantee channel clear of traffic", scope := "West Waterway", quote := "green light is not a guarantee that the channel" },
-        { kind := .exemption, who := "United States and City of Seattle", what := "not responsible for damage chargeable to signal lights mistakes or failure", scope := "West Waterway", quote := "neither the United States nor the City of Seattle will be responsible" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s207_800 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s207.800»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s207.800», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.800», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Navigable waters of the United States", what := "waters subject to tidal ebb and flow or used in commerce", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.800», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.800», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "Offenses and Violations", what := "failure to submit a required report", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.800», "a/2/ii", some 4⟩, rules := [{ kind := .definition, who := "Offenses and Violations", what := "failure to provide a timely, accurate, and complete report", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.800», "a/2/iii", some 5⟩, rules := [{ kind := .definition, who := "Offenses and Violations", what := "failure to submit monthly listings of idle vessels or vessels in transit", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.800», "a/2/iv", some 6⟩, rules := [{ kind := .definition, who := "Offenses and Violations", what := "failure to submit a report required by lockmaster or canal operator", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.800», "a/3", some 7⟩, rules := [{ kind := .definition, who := "Leased or chartered vessel", what := "vessel where owner relinquishes control by contract for time or remuneration", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.800», "a/4", some 8⟩, rules := [{ kind := .definition, who := "Person or entity", what := "an individual, corporation, partnership, or company", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.800», "a/5", some 9⟩, rules := [{ kind := .definition, who := "Timely", what := "movement data received by Center within 30 days after month's close", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.800», "a/6", some 10⟩, rules := [{ kind := .definition, who := "Commercial vessel", what := "vessel transporting merchandise or passengers for hire or in course of business", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.800», "a/7", some 11⟩, rules := [{ kind := .definition, who := "Reporting situation", what := "a vessel movement by an operator that is required to be reported", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.800», "a/7/i", some 12⟩, rules := [{ kind := .duty, who := "Company B", what := "report movements of the barge until the lease or charter expires", cond := ["Company A leases or charters barge to Company B"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.800», "a/7/ii", some 13⟩, rules := [{ kind := .duty, who := "Company A", what := "report entire movement of barge from Minneapolis origin to New Orleans destination", cond := ["barge towed by Company A then B without lease"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.800», "a/7/iii", some 14⟩, rules := [{ kind := .duty, who := "Company A", what := "file report on barge traded to Company B", cond := ["Company A swaps barge with Company B without lease"], quote := "" },
-        { kind := .duty, who := "Company B", what := "file report on barge traded to Company A", cond := ["Company A swaps barge with Company B without lease"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.800», "a/7/iv", some 15⟩, rules := [{ kind := .duty, who := "Company A", what := "report movements as originating in Minneapolis and terminating in Mobile", cond := ["barge is reconsigned to Mobile, AL"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.800», "a/7/v", some 16⟩, rules := [{ kind := .duty, who := "Company A", what := "report entire movements from Minneapolis to New Orleans dock", cond := ["barge deposited at fleeting area and towed by B"], quote := "" },
-        { kind := .duty, who := "Company B", what := "refrain from reporting any barge movement", cond := ["barge towed from fleeting area by B for owner A"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.800», "b", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.800», "b/1", some 18⟩, rules := [{ kind := .duty, who := "person or entity receiving remuneration", what := "assure activity report of commercial vessels is timely filed", exc := ["paragraph (b)(2) applies"], refs := [⟨UsLaw.Cfr.T33.«s207.800», "b/2", some 21⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.800», "b/1/i", some 19⟩, rules := [{ kind := .duty, who := "lessee or charterer", what := "file reports for commercial vessel until lease or charter expires", cond := ["vessel is under lease or charter agreement"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.800», "b/1/ii", some 20⟩, rules := [{ kind := .duty, who := "vessel owner or designated agent", what := "ensure all commercial activity of vessel is timely reported", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.800», "b/2", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.800», "b/2/i", some 22⟩, rules := [{ kind := .duty, who := "vessel operating companies", what := "request and file monthly reports on ENG Forms with Corps", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.800», "b/2/i/A", some 23⟩, rules := [{ kind := .duty, who := "vessel operating companies", what := "report all movements of domestic waterborne commercial vessels", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.800», "b/2/i/B", some 24⟩, rules := [{ kind := .duty, who := "vessel operating companies", what := "report vessels idle during the month", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.800», "b/2/i/C", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.800», "b/2/i/C/1", some 26⟩, rules := [{ kind := .exemption, who := "movements of recreational vessels", what := "need not be reported", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.800», "b/2/i/C/2", some 27⟩, rules := [{ kind := .exemption, who := "movements of fire, police, and patrol vessels", what := "need not be reported", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.800», "b/2/i/C/3", some 28⟩, rules := [{ kind := .exemption, who := "movements of vessels exclusively engaged in construction", what := "need not be reported", quote := "" },
-        { kind := .duty, who := "vessel operating companies", what := "timely report movements of supplies, materials, and crews to construction site", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.800», "b/2/i/C/4", some 29⟩, rules := [{ kind := .exemption, who := "movements of dredges to or from the dredging site", what := "need not be reported", quote := "" },
-        { kind := .duty, who := "vessel operating companies", what := "report vessel movements of dredged material to disposal site", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.800», "b/2/i/C/5", some 30⟩, rules := [{ kind := .exemption, who := "specific movements", what := "need not be reported", cond := ["granted exemption in writing by Center"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.800», "b/2/i/D", some 31⟩, rules := [{ kind := .duty, who := "vessel operating companies", what := "complete and file ENG Forms 3925 and 3925b monthly", when := "each month", quote := "" },
-        { kind := .duty, who := "vessel operating companies", what := "report vessels completing no move during month as idle or in transit", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.800», "b/2/i/E", some 32⟩, rules := [{ kind := .permission, who := "vessel operating company", what := "request waiver to provide information on computer printouts or alternate medium", quote := "" },
-        { kind := .power, who := "Waterborne Commerce Center", what := "approve waiver for alternate reporting medium", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.800», "b/2/i/F", some 33⟩, rules := [{ kind := .duty, who := "vessel operating companies", what := "provide Harbor Maintenance Tax information on ENG Form 3925", scope := "cargo movements into or out of covered ports", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.800», "b/2/i/F/1", some 34⟩, rules := [{ kind := .duty, who := "vessel operating companies", what := "report shipper name and IRS number or Social Security number", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.800», "b/2/i/F/2", some 35⟩, rules := [{ kind := .duty, who := "shipper", what := "list appropriate exemption code", cond := ["specific exemption applies to shipper"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.800», "b/2/i/F/3", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.800», "b/2/ii", some 37⟩, rules := [{ kind := .duty, who := "vessel operating companies", what := "annually file inventory of available vessels and characteristics on specified forms", when := "annually", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.800», "b/2/iii", some 38⟩, rules := [{ kind := .duty, who := "vessel operating companies", what := "report sale, charter, or lease of vessels to other companies", quote := "" },
-        { kind := .effect, who := "former company of record", what := "remains responsible for vessel movements until Corps receives proper notice", exc := ["notification of transaction received by Corps"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.800», "b/2/iv", some 39⟩, rules := [{ kind := .duty, who := "masters of self-propelled non-recreational vessels", what := "provide data on specified ENG Forms to lockmaster or canal operator", when := "passing through Corps-operated locks and canals", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.800», "c", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.800», "c/1", some 41⟩, rules := [{ kind := .penalty, who := "person violating regulation", what := "fine of up to $5,000 or imprisonment up to two months", amt := "$5,000 fine, 2 months imprisonment", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.800», "c/2", some 42⟩, rules := [{ kind := .penalty, who := "person or entity", what := "civil penalty up to $7,156 per violation", cond := ["failing to provide timely, accurate, complete required reports"], amt := "up to $7,156", refs := [⟨UsLaw.Usc.T33.«s555», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.800», "c/3", some 43⟩, rules := [{ kind := .power, who := "lockmaster or canal operator", what := "refuse to allow vessel passage", cond := ["offenses or violations occur"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.800», "d", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.800», "d/1", some 45⟩, rules := [{ kind := .power, who := "Corps", what := "use listed data sources to identify vessel operating companies", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.800», "d/1/i", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.800», "d/1/ii", some 47⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.800», "d/1/iii", some 48⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.800», "d/1/iv", some 49⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.800», "d/1/v", some 50⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.800», "d/1/vi", some 51⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.800», "d/1/vii", some 52⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.800», "d/1/viii", some 53⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.800», "d/2", some 54⟩, rules := [{ kind := .duty, who := "Chief of Waterborne Commerce Statistics Center", what := "notify responsible party and allow 30 days for delinquent reports", when := "reporting violation determined to have occurred", quote := "" },
-        { kind := .power, who := "Army Corps of Engineers", what := "undertake civil or criminal actions including proposing penalties", cond := ["reports not filed within 30-day notice period"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.800», "d/3", some 55⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.800», "d/3/i", some 56⟩, rules := [{ kind := .power, who := "Chief of Waterborne Commerce Statistics Center", what := "assess Class I civil penalty under 33 CFR part 326", cond := ["person or entity failed to comply"], quote := "" },
-        { kind := .exemption, who := "penalty assessment proceeding under this section", what := "Clean Water Act notice, comment, and state coordination procedures do not apply", refs := [⟨UsLaw.Usc.T33.«s1319», "g/4", some 45⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.800», "d/3/ii", some 57⟩, rules := [{ kind := .duty, who := "Chief of Waterborne Commerce Statistics Center", what := "prepare and process proposed civil penalty order with required details", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.800», "d/3/iii", some 58⟩, rules := [{ kind := .right, who := "recipient of proposed civil penalty order", what := "file written hearing request addressed to Director of Center", quote := "" },
-        { kind := .duty, who := "Director of Water Resources Support Center", what := "provide reasonable opportunity to present evidence and issue final order", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.800», "d/4", some 59⟩, rules := [{ kind := .power, who := "Chief of Waterborne Commerce Statistics Center", what := "refer appropriate cases to local U.S. Attorney for judicial remedies", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59] }
-
-noncomputable def c_s207_9 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s207.9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s207.9», "a", some 0⟩, rules := [{ kind := .definition, who := "superintendent", what := "himself and/or his personnel then on duty at dam", quote := "term superintendent as used in the" },
-        { kind := .duty, who := "watercraft master or operator", what := "obey orders of superintendent within locks or 100 yards", scope := "locks or within 100 yards", quote := "whose orders must be obeyed" },
-        { kind := .effect, who := "order of superintendent", what := "does not relieve master of vessel safety responsibility", quote := "This order does not relieve the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.9», "b", some 1⟩, rules := [{ kind := .effect, who := "locks", what := "consists of one large lock and two small locks", quote := "There are three (3) locks to" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.9», "c", some 2⟩, rules := [{ kind := .prohibition, who := "vessel drawing within six inches over sill", what := "lockage", exc := ["under special permission of superintendent"], quote := "shall not be permitted lockage except" },
-        { kind := .duty, who := "vessel using locks", what := "mark bow and stern with exact draft of water", cond := ["drawing more than 10 feet"], quote := "accurately and distinctly marked at bow" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.9», "d", some 3⟩, rules := [{ kind := .power, who := "superintendent", what := "deny passage through locks to unseaworthy or noncompliant craft", quote := "superintendent may deny passage through the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.9», "e/1", some 5⟩, rules := [{ kind := .prohibition, who := "boat", what := "enter or leave locks", exc := ["directed to do so by superintendent", "lock gates at rest in recesses"], quote := "In no case shall boats be" },
-        { kind := .prohibition, who := "all persons", what := "damaging locks or throwing material into locks", quote := "prohibited from willfully or carelessly damaging" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.9», "e/2", some 6⟩, rules := [{ kind := .prohibition, who := "person", what := "permit vessel, scow, raft, or float to contact gate", quote := "No person shall permit or suffer" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.9», "f", some 7⟩, rules := [{ kind := .duty, who := "craft passing through locks", what := "keep sides free from projections and provide suitable fenders", quote := "sides of all craft passing through" },
-        { kind := .duty, who := "tow operator", what := "keep one or more men at head until cleared", quote := "One or more men as the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.9», "g", some 8⟩, rules := [{ kind := .prohibition, who := "person in charge of craft", what := "remain in locks or approaches longer than necessary", exc := ["especially permitted by superintendent"], quote := "No person shall cause or permit" },
-        { kind := .duty, who := "person in charge of craft", what := "remove craft at once", cond := ["directed by superintendent for obstructing navigation"], quote := "it shall be removed at once" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.9», "h", some 9⟩, rules := [{ kind := .duty, who := "lock personnel", what := "operate locks promptly for passage upon signal", quote := "locks shall be operated promptly for" },
-        { kind := .duty, who := "registered merchant vessel", what := "pass through locks in order directed by superintendent", quote := "All registered merchant vessels shall pass" },
-        { kind := .permission, who := "other craft", what := "pass through locks at discretion of superintendent", quote := "Other craft shall be allowed to" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.9», "h/i/1", some 11⟩, rules := [{ kind := .duty, who := "barge navigating locks", what := "be assisted by one or more tugs of sufficient power", quote := "All barges navigating the locks whether" },
-        { kind := .duty, who := "craft approaching locks", what := "stop where not obstructing opposing vessels in or entering", quote := "All craft approaching the locks while" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.9», "h/i/2", some 12⟩, rules := [{ kind := .duty, who := "vessel over 100 gross tons", what := "attach at least two lines to bollards to check speed", quote := "attach not less than two good" },
-        { kind := .duty, who := "vessel crew", what := "attend line, cable, or hawser on board passing into lock", quote := "Each line, cable, or hawser" },
-        { kind := .duty, who := "vessel operator", what := "maintain slow speed and full control", cond := ["within 100 feet of forward lock gate"], quote := "speed of the vessel must be" },
-        { kind := .permission, who := "towboat and vessel under 100 gross tons", what := "enter locks without lines out subject to superintendent discretion", quote := "enter the locks without having lines" },
-        { kind := .duty, who := "master or person in charge of vessel", what := "make fast any line thrown from lock walls as directed", quote := "arrange to have any line, cable" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.9», "h/i/3", some 13⟩, rules := [{ kind := .permission, who := "operator of vessel under 200 gross tons", what := "use floating moorings in large lock to fasten lines", quote := "use the floating moorings in the" },
-        { kind := .prohibition, who := "operator of vessel greater than 30 gross tons", what := "use floating moorings to check way on vessel", quote := "shall not be used to check" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.9», "h/i/4", some 14⟩, rules := [{ kind := .permission, who := "vessel less than 30 gross tons", what := "fasten lines to floating moorings in large or small locks", quote := "Vessels less than 30 gross tons" },
-        { kind := .prohibition, who := "all persons", what := "go on floating moorings", quote := "All persons shall keep off the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.9», "h/i/5", some 15⟩, rules := [{ kind := .prohibition, who := "person", what := "attach line to anything on dam except provided fixtures", quote := "No line shall be attached to" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.9», "h/i/6", some 16⟩, rules := [{ kind := .duty, who := "craft", what := "include a sufficient bow line and stern line in equipment", quote := "Equipment of each craft shall include" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.9», "j", some 17⟩, rules := [{ kind := .duty, who := "person in charge of craft", what := "securely fasten craft in lock and attend mooring lines", quote := "it shall be securely fastened in" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.9», "k", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.9», "l/1", some 20⟩, rules := [{ kind := .duty, who := "craft desiring lockage", what := "signal by two long and two short blasts on approaching", quote := "All craft desiring lockage shall, on" },
-        { kind := .effect, who := "lock personnel", what := "sounding two long blasts directs craft not to enter", quote := "Two long blasts from the lock" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.9», "l/2", some 21⟩, rules := [{ kind := .prohibition, who := "vessel", what := "come within 100 feet of gate when signal is red", exc := ["directed by superintendent"], quote := "No vessel shall come within 100" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.9», "l/3", some 22⟩, rules := [{ kind := .right, who := "fireboat and US Government craft", what := "prompt and preferential lockage when sounding four long blasts", quote := "Fireboats and craft owned by the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.9», "l/4", some 23⟩, rules := [{ kind := .prohibition, who := "vessel", what := "move into or out of lock", exc := ["controlling signal is green"], quote := "No vessel shall move into or" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.9», "l/5", some 24⟩, rules := [{ kind := .duty, who := "master or person in charge of vessel", what := "ascertain by personal observation that lock gate is fully open", when := "before proceeding", quote := "duty of every master or person" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.9», "m", some 25⟩, rules := [{ kind := .prohibition, who := "person", what := "operate lock gates, signals, or appliances", exc := ["lock employee"], quote := "Lock employees only shall be permitted" },
-        { kind := .prohibition, who := "person", what := "deface or injure dam, pier, wall, structure, or mechanism", quote := "No person shall deface or injure" },
-        { kind := .prohibition, who := "person", what := "make fast to dam, guard, guide wall, or pier", exc := ["with consent of superintendent"], quote := "nor shall any person, without the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.9», "n", some 26⟩, rules := [{ kind := .duty, who := "vessel regularly navigating locks", what := "keep copy of regulations on board at all times", quote := "copy of the regulations in this" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 20, some 21, some 22, some 23, some 24, some 25, some 26] }
-
-noncomputable def c_s208_10 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s208.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s208.10», "a/1", some 1⟩, rules := [{ kind := .duty, who := "responsible local agency", what := "continuously maintain and operate structures and facilities for maximum benefits", quote := "continuously maintained in such a manner" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.10», "a/2", some 2⟩, rules := [{ kind := .duty, who := "State, political subdivision, or responsible local agency", what := "appoint permanent committee consisting of or headed by Superintendent", quote := "shall appoint a permanent committee" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.10», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Superintendent", what := "keep reserve supply of materials on hand at all times", quote := "shall be kept on hand" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.10», "a/4", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "permit encroachment or trespass adversely affecting project works", scope := "rights-of-way for protective facilities", quote := "No encroachment or trespass which will" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.10», "a/5", some 5⟩, rules := [{ kind := .prohibition, who := "person", what := "pass improvement, excavate, construct, or alter works without District Engineer determination", exc := ["prior determination by District Engineer"], quote := "No improvement shall be passed over" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.10», "a/6", some 6⟩, rules := [{ kind := .duty, who := "Superintendent", what := "submit semiannual report to District Engineer covering works", quote := "duty of the superintendent to submit" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.10», "a/7", some 7⟩, rules := [{ kind := .right, who := "District Engineer or authorized representatives", what := "access at all times to all portions of protective works", quote := "shall have access at all times" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.10», "a/8", some 8⟩, rules := [{ kind := .duty, who := "Superintendent", what := "promptly take or make maintenance measures or repairs deemed necessary", quote := "shall be promptly taken or made" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.10», "a/9", some 9⟩, rules := [{ kind := .duty, who := "local authorities", what := "insure coordination of connected facilities with Superintendent during flood periods", quote := "Appropriate measures shall be taken" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.10», "a/10", some 10⟩, rules := [{ kind := .duty, who := "Department of the Army", what := "furnish local interests Operation and Maintenance Manual for completed project", quote := "will furnish local interests with an" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.10», "b", some 11⟩, rules := [{ kind := .duty, who := "Superintendent", what := "provide maintenance to insure serviceability of levees in flood", quote := "Superintendent shall provide at all times" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.10», "b/i", some 12⟩, rules := [{ kind := .duty, who := "Superintendent", what := "inspect levee to ensure no unusual settlement or material loss", quote := "No unusual settlement, sloughing, or" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.10», "b/ii", some 13⟩, rules := [{ kind := .duty, who := "Superintendent", what := "inspect levee to ensure no caving affecting stability occurred", quote := "No caving has occurred on either" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.10», "b/iii", some 14⟩, rules := [{ kind := .duty, who := "Superintendent", what := "inspect levee to ensure no seepage, saturation, or boils", quote := "No seepage, saturated areas, or sand" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.10», "b/iv", some 15⟩, rules := [{ kind := .duty, who := "Superintendent", what := "inspect levee to ensure drainage systems and relief wells work", quote := "Toe drainage systems and pressure relief" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.10», "b/v", some 16⟩, rules := [{ kind := .duty, who := "Superintendent", what := "inspect levee to ensure drains and gates are working", quote := "Drains through the levees and gates" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.10», "b/vi", some 17⟩, rules := [{ kind := .duty, who := "Superintendent", what := "inspect levee to ensure no revetment or riprap displaced", quote := "No revetment work or riprap has" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.10», "b/vii", some 18⟩, rules := [{ kind := .duty, who := "Superintendent", what := "inspect levee to ensure no action retards sod growth", quote := "No action is being taken, such" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.10», "b/viii", some 19⟩, rules := [{ kind := .duty, who := "Superintendent", what := "inspect levee to ensure access roads are properly maintained", quote := "Access roads to and on the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.10», "b/ix", some 20⟩, rules := [{ kind := .duty, who := "Superintendent", what := "inspect levee to ensure cattle guards and gates good", quote := "Cattle guards and gates are in" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.10», "b/x", some 21⟩, rules := [{ kind := .duty, who := "Superintendent", what := "inspect levee to ensure crown and roadway drain readily", quote := "Crown of levee is shaped so" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.10», "b/xi", some 22⟩, rules := [{ kind := .duty, who := "Superintendent", what := "inspect levee to ensure no unauthorized grazing or traffic", quote := "There is no unauthorized grazing or" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.10», "b/xii", some 23⟩, rules := [{ kind := .duty, who := "Superintendent", what := "inspect levee every 90 days and patrol during floods", quote := "Encroachments are not being made on" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.10», "i", some 24⟩, rules := [{ kind := .duty, who := "Superintendent", what := "patrol levee to ensure no slides or sloughs develop", when := "during flood periods", quote := "There are no indications of slides" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.10», "ii", some 25⟩, rules := [{ kind := .duty, who := "Superintendent", what := "patrol levee, inspect flood walls, and maintain walls", quote := "Wave wash or scouring action is" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.10», "ii/i", some 26⟩, rules := [{ kind := .duty, who := "Superintendent", what := "inspect flood wall to ensure no seepage or sand boils", quote := "No seepage, saturated areas, or sand" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.10», "ii/ii", some 27⟩, rules := [{ kind := .duty, who := "Superintendent", what := "inspect flood wall to ensure no undue settlement occurred", quote := "No undue settlement has occurred which" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.10», "ii/iii", some 28⟩, rules := [{ kind := .duty, who := "Superintendent", what := "inspect flood wall to ensure no tree roots extend under", quote := "No trees exist, the roots of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.10», "ii/iv", some 29⟩, rules := [{ kind := .duty, who := "Superintendent", what := "inspect flood wall to ensure concrete has not cracked", quote := "The concrete has not undergone cracking" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.10», "ii/v", some 30⟩, rules := [{ kind := .duty, who := "Superintendent", what := "inspect flood wall to ensure no right-of-way encroachments", quote := "There are no encroachments upon the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.10», "ii/vi", some 31⟩, rules := [{ kind := .duty, who := "Superintendent", what := "inspect flood wall to ensure trash prevented and no fires", quote := "Care is being exercised to prevent" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.10», "ii/vii", some 32⟩, rules := [{ kind := .duty, who := "Superintendent", what := "inspect flood wall to ensure no bank caving riverward", quote := "No bank caving conditions exist riverward" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.10», "ii/viii", some 33⟩, rules := [{ kind := .duty, who := "Superintendent", what := "inspect drainage systems and relieve wells of wall every 90 days", quote := "Toe drainage systems and pressure relief" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.10», "ii/d", some 34⟩, rules := [{ kind := .duty, who := "Superintendent", what := "maintain and operate drainage structures, closure structures, pumps, channels, facilities", quote := "Adequate measures shall be taken to" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34] }
-
-noncomputable def c_s208_11 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s208.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s208.11», "a", some 0⟩, rules := [{ kind := .purpose, who := "Secretary of the Army", what := "prescribe responsibilities and procedures for regulating reservoir projects", quote := "This regulation prescribes the responsibilities" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.11», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.11», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Secretary of the Army", what := "prescribe regulations for use of storage allocated for flood control", refs := [⟨UsLaw.Usc.T33.«s709», "", none⟩], quote := "duty of the Secretary of War" },
-        { kind := .duty, who := "Tennessee Valley Authority", what := "regulate release of water from Tennessee River into Ohio River", when := "case of danger from floods", refs := [⟨UsLaw.Usc.T33.«s709», "", none⟩], quote := "Tennessee Valley Authority is directed to" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.11», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Secretary of the Army", what := "prescribe rules and regulations for project operation", quote := "directs the Secretary of the Army" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.11», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.11», "b/3/i", some 5⟩, rules := [{ kind := .permission, who := "Federal Energy Regulatory Commission", what := "stipulate that licensee enter agreement with Department of the Army", quote := "Commission may further stipulate as a" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.11», "b/3/i/A", some 6⟩, rules := [{ kind := .prohibition, who := "Federal Energy Regulatory Commission", what := "issue license affecting navigable capacity before plans approved", refs := [⟨UsLaw.Cfr.T33.«s208.11», "b/3/i", some 5⟩], quote := "no license affecting the navigable capacity" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.11», "b/3/i/B", some 7⟩, rules := [{ kind := .duty, who := "licensee", what := "maintain and operate works so as not to impair navigation", refs := [⟨UsLaw.Cfr.T33.«s208.11», "b/3/i", some 5⟩], quote := "licensee shall * * * so maintain" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.11», "b/3/i/C", some 8⟩, rules := [{ kind := .duty, who := "Secretary of the Army", what := "prescribe rules and regulations controlling operation of navigation facilities", refs := [⟨UsLaw.Cfr.T33.«s208.11», "b/3/i", some 5⟩], quote := "shall at all times be controlled" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.11», "b/3/ii", some 9⟩, rules := [{ kind := .duty, who := "licensee", what := "release water from reservoir at rate prescribed by Secretary", refs := [⟨UsLaw.Cfr.T33.«s208.11», "b/3/i", some 5⟩], quote := "Licensee shall release water from the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.11», "c", some 10⟩, rules := [{ kind := .effect, who := "§", what := "applies to authorized flood control and navigation storage projects", exc := ["/us/cfr/t33/s208.10", "/us/cfr/t33/pt207"], quote := "This regulation applies to Federal authorized" },
-        { kind := .permission, who := "Corps of Engineers", what := "exclude small reservoirs containing under 12500 acre-feet", amt := "< 12500 acre-feet", refs := [⟨UsLaw.Cfr.T33.«s208.10», "", none⟩], quote := "Small reservoirs, containing less than 12,500" },
-        { kind := .duty, who := "project owner", what := "comply with Fish and Wildlife Coordination Act and FWPCA Amendments", quote := "owner and/or operating agency will comply" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.11», "c/1", some 11⟩, rules := [{ kind := .definition, who := "reservoir and project", what := "all water resource impoundment projects subject to regulation", quote := "terms reservoir and project as used" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.11», "c/2", some 12⟩, rules := [{ kind := .definition, who := "project owner", what := "entity responsible for maintenance, physical operation, and safety", quote := "term project owner refers to the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.11», "c/3", some 13⟩, rules := [{ kind := .definition, who := "letter of understanding", what := "statements consummating regulation and defining cooperation and compliance requirements", quote := "term letter of understanding as used" },
-        { kind := .duty, who := "Chief of Engineers", what := "sign letter of understanding", quote := "letter of understanding will be signed" },
-        { kind := .duty, who := "project owner", what := "sign letter of understanding", quote := "signed by a duly authorized representative" },
-        { kind := .permission, who := "project owner", what := "substitute field working agreement for letter of understanding", quote := "field working agreement” may be substituted" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.11», "c/4", some 14⟩, rules := [{ kind := .definition, who := "water control agreement", what := "compilation of criteria, guidelines, diagrams, schedules, curves, and specifications", quote := "term water control agreement refers to" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.11», "c/5", some 15⟩, rules := [{ kind := .definition, who := "water control plan", what := "plan of regulation for water resources project", quote := "term water control plan is limited" },
-        { kind := .duty, who := "Corps of Engineers", what := "ensure water control plan conforms with storage capacity allocations", quote := "water control plan must conform with" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.11», "c/6", some 16⟩, rules := [{ kind := .definition, who := "real-time", what := "processing data timely to influence physical response", quote := "term real-time denotes the processing" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.11», "d", some 17⟩, rules := [{ kind := .permission, who := "Corps of Engineers", what := "temporarily prescribe regulation of storage space on day-to-day basis", when := "during any emergency", quote := "Corps of Engineers may temporarily prescribe" },
-        { kind := .duty, who := "Chief of Engineers", what := "send letter to project owner upon noncompliance with regulations", when := "upon refusal to comply", quote := "letter will be sent to the" },
-        { kind := .permission, who := "Corps of Engineers", what := "prescribe continuing regulation of flood control storage space", quote := "Corps of Engineers may prescribe the" },
-        { kind := .duty, who := "Corps of Engineers", what := "develop and document water control plan in manual", when := "prior to project completion", quote := "water control plan, will be developed" },
-        { kind := .duty, who := "Corps of Engineers", what := "furnish water control manual to project owner", when := "after approval", quote := "manual will be furnished the project" },
-        { kind := .duty, who := "Corps of Engineers", what := "prepare water control diagram or release schedule", quote := "water control diagram (graphical) will be" },
-        { kind := .duty, who := "Chief of Engineers", what := "sign water control diagram or release schedule", quote := "diagram or release schedule will be" },
-        { kind := .duty, who := "project owner", what := "sign water control diagram or release schedule", quote := "signed by a duly authorized representative of" },
-        { kind := .duty, who := "designated operating agency", what := "sign water control diagram or release schedule", quote := "designated operating agency, and will be" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.11», "ii", some 18⟩, rules := [{ kind := .effect, who := "§", what := "supersedes prior flood control regulations listed in paragraph (e)", refs := [⟨UsLaw.Cfr.T33.«s208.11», "ii/v", some 23⟩], quote := "are hereby superseded" },
-        { kind := .power, who := "Secretary of the Army", what := "promulgate specific regulations when agreement cannot be reached", quote := "Nothing in this regulation prohibits the" },
-        { kind := .duty, who := "project owner", what := "provide instrumentation and communication equipment", exc := ["extenuating circumstances or license condition"], quote := "project owner will provide instrumentation in" },
-        { kind := .duty, who := "project owner", what := "provide measurement and reporting of hydrometeorological parameters", cond := ["owner retains real-time implementation"], quote := "owner will also provide or arrange" },
-        { kind := .permission, who := "Corps of Engineers", what := "agree to share costs for data collection stations", quote := "Corps of Engineers may agree to" },
-        { kind := .effect, who := "project owner", what := "is responsible for safety of dam and surcharge storage", quote := "project owner is responsible for the" },
-        { kind := .duty, who := "Corps of Engineers", what := "jointly sponsor public involvement activities to apprise public", quote := "Corps of Engineers and other interested" },
-        { kind := .duty, who := "project owner", what := "jointly sponsor public involvement activities to apprise public", quote := "interested Federal and State agencies, and" },
-        { kind := .duty, who := "Corps of Engineers", what := "publish notice of initial public meeting in newspapers", when := "once a week for 3 weeks", quote := "Notice of the initial public meeting" },
-        { kind := .duty, who := "Corps of Engineers", what := "make water control manual available for public examination", when := "upon request", quote := "water control manual will be made" },
-        { kind := .duty, who := "project owner", what := "keep storage space available for flood control and navigation", refs := [⟨UsLaw.Cfr.T33.«s208.11», "c/4", some 14⟩, ⟨UsLaw.Cfr.T33.«s208.11», "c/5", some 15⟩], quote := "Storage space in the reservoirs allocated" },
-        { kind := .duty, who := "project owner", what := "evacuate water impounded in flood control space safely", quote := "Any water impounded in the flood" },
-        { kind := .duty, who := "project owner", what := "monitor and report conditions to Corps on timely basis", quote := "project owner shall monitor current reservoir" },
-        { kind := .duty, who := "project owner", what := "make real-time determinations and report to Corps", cond := ["owner retains real-time implementation responsibility"], quote := "he shall make current determinations of" },
-        { kind := .power, who := "Corps of Engineers", what := "temporarily modify water control plan", when := "in time of emergency", quote := "water control plan is subject to" },
-        { kind := .duty, who := "Corps of Engineers", what := "confirm modification in writing the same day", when := "modification made in emergency", quote := "action taken shall be confirmed in" },
-        { kind := .permission, who := "project owner", what := "temporarily deviate from water control plan", when := "emergency to protect dam safety", quote := "project owner may temporarily deviate from" },
-        { kind := .duty, who := "project owner", what := "immediately report and confirm deviation in writing the same day", when := "deviating temporarily in emergency", quote := "Actions shall be confirmed in writing" },
-        { kind := .prohibition, who := "project owner", what := "continue deviation without approval of Chief of Engineers", quote := "Continuation of the deviation will require" },
-        { kind := .prohibition, who := "project owner", what := "deviate from plan without advance approval of Chief of Engineers", exc := ["emergency pursuant to paragraph (d)(9)(vii)"], refs := [⟨UsLaw.Cfr.T33.«s208.11», "ii", some 18⟩], quote := "Advance approval of the Chief of" },
-        { kind := .duty, who := "Corps of Engineers", what := "revise water control plan and associated documents as necessary", quote := "associated documents will be revised by" },
-        { kind := .duty, who := "Division Engineer", what := "keep original water control agreement on file", quote := "signed document) water control agreement shall" },
-        { kind := .duty, who := "Corps of Engineers", what := "publish specified project information in Federal Register", when := "prior to operational status or transfer", refs := [⟨UsLaw.Cfr.T33.«s208.11», "ii/i", some 19⟩, ⟨UsLaw.Cfr.T33.«s208.11», "ii/ii", some 20⟩, ⟨UsLaw.Cfr.T33.«s208.11», "ii/iii", some 21⟩, ⟨UsLaw.Cfr.T33.«s208.11», "ii/iv", some 22⟩, ⟨UsLaw.Cfr.T33.«s208.11», "ii/v", some 23⟩], quote := "following information for each project subject" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.11», "ii/i", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.11», "ii/ii", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.11», "ii/iii", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.11», "ii/iv", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.11», "ii/v", some 23⟩, rules := [{ kind := .effect, who := "§", what := "prescribes pertintent data for listed reservoir projects", quote := "List of Projects[Non-Corps projects with" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
-
-noncomputable def c_s208_19 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s208.19»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s208.19», "", none⟩, rules := [{ kind := .duty, who := "Lower Colorado River Authority", what := "operate Marshall Ford Dam and Reservoir under approved water control plan", quote := "shall operate the Marshall Ford Dam" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s401.67», "", none⟩, rules := [{ kind := .effect, who := "vessel carrying defined explosives", what := "deemed an explosive vessel", quote := "deemed for the purpose of these Regulations" }] }],
     worded := [none] }
 
-noncomputable def c_s208_22 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s208.22»,
+noncomputable def c_s401_68 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.68»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s208.22», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.22», "a", some 0⟩, rules := [{ kind := .duty, who := "Bureau of Reclamation or designated agent", what := "operate flood control discharge facilities under District Engineer direction", cond := ["reservoir between elevation 1,940.2 and 1,969.1"], quote := "flood control discharge facilities shall be operated" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.22», "b", some 1⟩, rules := [{ kind := .duty, who := "Bureau of Reclamation or designated agent", what := "release water at maximum rate until pool recedes to 1,969.1", cond := ["reservoir level exceeds elevation 1,969.1"], quote := "releases shall be made at the maximum" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.22», "c", some 2⟩, rules := [{ kind := .duty, who := "Bureau of Reclamation representative", what := "furnish daily reports and telephone reports during flood conditions", quote := "shall furnish daily to the District Engineer" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.22», "d", some 3⟩, rules := [{ kind := .power, who := "District Engineer", what := "temporarily modify regulations governing flood control storage capacity", cond := ["during flood", "basis of conditions at the time"], quote := "subject to temporary modification in time" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.22», "e", some 4⟩, rules := [{ kind := .prohibition, who := "Bureau of Reclamation or designated agent", what := "not restrict releases necessary for municipal, industrial, and irrigation uses", quote := "Flood control operation shall not restrict" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.22», "f", some 5⟩, rules := [{ kind := .prohibition, who := "Bureau of Reclamation or designated agent", what := "not release water inconsistently with emergency dam protection requirements", quote := "releases shall not be made at rates" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.22», "g", some 6⟩, rules := [{ kind := .duty, who := "Bureau of Reclamation", what := "maintain river outlet works discharge characteristics per construction plans", quote := "discharge characteristics of the river outlet works" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.22», "h", some 7⟩, rules := [{ kind := .effect, who := "elevations stated in this section", what := "referred to the datum in use at Twin Buttes Dam", quote := "All elevations stated in this section are" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+      { loc := ⟨UsLaw.Cfr.T33.«s401.68», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.68», "a/1", some 1⟩, rules := [{ kind := .duty, who := "vessel carrying mass explosive risk explosives", what := "obtain Seaway Explosives Permission Letter", amt := "up to 2 tonnes", quote := "Explosives Permission Letter is required for" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.68», "a/2", some 2⟩, rules := [{ kind := .duty, who := "vessel carrying non-mass exploding explosives", what := "obtain Seaway Explosives Permission Letter", amt := "> 10 tonnes, <= 50 tonnes", quote := "carrying more than 10 tonnes" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.68», "a/3", some 3⟩, rules := [{ kind := .duty, who := "vessel carrying fire hazard explosives", what := "obtain Seaway Explosives Permission Letter", amt := "> 100 tonnes, <= 500 tonnes", quote := "carrying more than 100 tonnes and" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.68», "a/4", some 4⟩, rules := [{ kind := .duty, who := "vessel carrying safety explosives and shop goods", what := "obtain Seaway Explosives Permission Letter", amt := "> 100 tonnes, <= 500 tonnes", quote := "carrying more than 100 tonnes and up" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.68», "b", some 5⟩, rules := [{ kind := .prohibition, who := "explosive vessel carrying explosives above maximums", what := "transit Seaway; obtain Seaway Explosives Permission Letter", refs := [⟨UsLaw.Cfr.T33.«s401.68», "a", some 0⟩], quote := "no Seaway Explosives Permission Letter shall" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.68», "c", some 6⟩, rules := [{ kind := .permission, who := "applicant", what := "submit written Seaway Explosives Permission Letter application to SLSMC or GLS", quote := "written application for a Seaway Explosives" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.68», "d", some 7⟩, rules := [{ kind := .duty, who := "explosive vessel in transit", what := "keep signed permission letter and loading certificate copies on board", quote := "shall be kept on board every explosive" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
 
-noncomputable def c_s208_25 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s208.25»,
+noncomputable def c_s401_69 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.69»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s208.25», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.25», "a", some 0⟩, rules := [{ kind := .duty, who := "Representative", what := "operate discharge facilities under District Engineer direction", cond := ["pool stage exceeds elevation 745 at dam"], quote := "discharge facilities shall be operated under" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.25», "b", some 1⟩, rules := [{ kind := .duty, who := "District Engineer", what := "advise Representative of anticipated inflow and essential storage increases", quote := "District Engineer will advise the Representative" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.25», "c", some 2⟩, rules := [{ kind := .duty, who := "Representative", what := "furnish daily reports and additional flood condition reports", quote := "Representative shall furnish the District Engineer, daily" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.25», "d", some 3⟩, rules := [{ kind := .duty, who := "District Engineer", what := "furnish information and instructions governing operations during communication breakdown", quote := "District Engineer will furnish the Representative" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.25», "e", some 4⟩, rules := [{ kind := .effect, who := "elevations stated in this section", what := "referred to Pensacola datum", amt := "1.07 feet below mean sea level", quote := "Elevations stated in this section are referred" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s208_26 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s208.26»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s208.26», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.26», "a", some 0⟩, rules := [{ kind := .duty, who := "Bureau of Reclamation or designated agent", what := "operate flood discharge facilities under District Engineer direction", cond := ["reservoir level between elevation 1559 and 1562"], quote := "flood control discharge facilities shall be operated" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.26», "b", some 1⟩, rules := [{ kind := .duty, who := "Bureau of Reclamation or designated agent", what := "operate reservoir to obtain maximum overall benefits including preflood releases", cond := ["reservoir level below elevation 1559", "predicted runoff exceeds capacity"], quote := "reservoir will be operated to obtain" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.26», "c", some 2⟩, rules := [{ kind := .duty, who := "Bureau of Reclamation or designated agent", what := "release equal to inflow or 2,000 cfs, with exceptions", cond := ["reservoir level exceeds elevation 1559"], quote := "releases will be made equal to inflow" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.26», "d", some 3⟩, rules := [{ kind := .duty, who := "Bureau of Reclamation or designated agent", what := "make maximum releases through spillway gates until receded to 1559", cond := ["reservoir level exceeds elevation 1562"], quote := "releases shall be made at the maximum" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.26», "e", some 4⟩, rules := [{ kind := .duty, who := "Bureau of Reclamation or designated agent", what := "release equal to inflow until gates fully open and maintained", cond := ["pool above elevation 1559", "communication unobtainable"], quote := "releases shall be made equal to inflow" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.26», "f", some 5⟩, rules := [{ kind := .duty, who := "Bureau of Reclamation representative or agent", what := "furnish daily reports and expedited flood reports to District Engineer", quote := "will furnish daily to the District Engineer" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.26», "g", some 6⟩, rules := [{ kind := .power, who := "District Engineer", what := "temporarily modify regulations governing storage capacity above elevation 1559", cond := ["in time of flood", "approved by Bureau"], quote := "subject to temporary modification by the District" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.26», "h", some 7⟩, rules := [{ kind := .prohibition, who := "Bureau of Reclamation or designated agent", what := "not restrict releases necessary for irrigation, municipal, and industrial uses", quote := "Flood control operation shall not restrict" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.26», "i", some 8⟩, rules := [{ kind := .prohibition, who := "Bureau of Reclamation or designated agent", what := "not release at rates inconsistent with dam protection requirements", quote := "releases shall not be made at rates" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.26», "j", some 9⟩, rules := [{ kind := .duty, who := "Bureau of Reclamation", what := "advise District Engineer and assume operational responsibility to ensure safety", cond := ["operation will jeopardize safety of Altus Dam"], quote := "they will so advise the District Engineer" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.26», "k", some 10⟩, rules := [{ kind := .duty, who := "Bureau of Reclamation", what := "maintain spillways discharge characteristics per construction plans", quote := "discharge characteristics of the controlled and the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.26», "l", some 11⟩, rules := [{ kind := .effect, who := "elevations stated in this section", what := "referred to datum in use at Altus Dam", quote := "All elevations stated in this section are" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s401.69», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.69», "a", some 0⟩, rules := [{ kind := .effect, who := "tanker carrying specified flammable liquids in bulk", what := "deemed hazardous cargo vessel", cond := ["flashpoint below 61 °C"], quote := "deemed to be a hazardous cargo" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.69», "b", some 1⟩, rules := [{ kind := .effect, who := "tanker carrying compressed liquefied gases, acids, or chemicals", what := "deemed hazardous cargo vessel", quote := "deemed to be a hazardous cargo" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.69», "b/1", some 2⟩, rules := [{ kind := .effect, who := "vessel carrying Class 2 gases", what := "deemed hazardous cargo vessel", amt := "> 50 tonnes", quote := "In excess of 50 tonnes of gases" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.69», "b/2", some 3⟩, rules := [{ kind := .effect, who := "vessel carrying Class 3 flammable liquids", what := "deemed hazardous cargo vessel", amt := "> 50 tonnes", quote := "In excess of 50 tonnes of flammable liquids" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.69», "b/3", some 4⟩, rules := [{ kind := .effect, who := "vessel carrying Class 4 substances", what := "deemed hazardous cargo vessel", amt := "> 50 tonnes", quote := "In excess of 50 tonnes of flammable solids" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.69», "b/4", some 5⟩, rules := [{ kind := .effect, who := "vessel carrying Class 5 substances", what := "deemed hazardous cargo vessel", amt := "> 50 tonnes", quote := "In excess of 50 tonnes of oxidizing substances" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.69», "b/5", some 6⟩, rules := [{ kind := .effect, who := "vessel carrying Class 6 substances", what := "deemed hazardous cargo vessel", amt := "> 0 tonnes", quote := "Any quantity of poisonous (toxic) substances" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.69», "b/6", some 7⟩, rules := [{ kind := .effect, who := "vessel carrying Class 7 substances", what := "deemed hazardous cargo vessel", amt := "> 0 tonnes", quote := "Any quantity of radioactive substances" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.69», "b/7", some 8⟩, rules := [{ kind := .effect, who := "vessel carrying Class 8 substances", what := "deemed hazardous cargo vessel", amt := "> 50 tonnes", quote := "In excess of 50 tonnes of corrosive substances" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.69», "b/8", some 9⟩, rules := [{ kind := .effect, who := "vessel carrying hot metal turnings, borings, cuttings, shavings", what := "deemed hazardous cargo vessel", cond := ["temperature in excess of 65.5 °C"], quote := "Any quantity of metal turnings, borings" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.69», "b/9", some 10⟩, rules := [{ kind := .effect, who := "vessel carrying grain under hazardous fumigation", what := "deemed hazardous cargo vessel", quote := "Any quantity of grain that is" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.69», "b/10", some 11⟩, rules := [{ kind := .effect, who := "vessel carrying direct reduced iron", what := "deemed hazardous cargo vessel", quote := "Any quantity of direct reduced iron" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
-noncomputable def c_s208_27 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s208.27»,
+noncomputable def c_s401_7 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.7»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s208.27», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.27», "a", some 0⟩, rules := [{ kind := .duty, who := "Bureau of Reclamation", what := "operate flood discharge facilities under District Engineer direction", cond := ["reservoir level between elevation 1342.0 and 1354.8"], quote := "flood control discharge facilities shall be operated" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.27», "b", some 1⟩, rules := [{ kind := .duty, who := "Bureau of Reclamation", what := "release at maximum rate until pool recedes to elevation 1354.8", cond := ["reservoir level exceeds elevation 1354.8"], quote := "releases shall be made at the maximum" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.27», "c", some 2⟩, rules := [{ kind := .duty, who := "Bureau of Reclamation representative", what := "furnish daily reports and expedited flood regulation reports", quote := "shall furnish daily to the District Engineer" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.27», "d", some 3⟩, rules := [{ kind := .power, who := "District Engineer", what := "temporarily modify regulations governing flood control storage capacity", cond := ["in time of flood", "desirable on current conditions"], quote := "subject to temporary modification in time" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.27», "e", some 4⟩, rules := [{ kind := .prohibition, who := "Bureau of Reclamation", what := "not restrict releases necessary for municipal-industrial and irrigation uses", quote := "Flood control operation shall not restrict" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.27», "f", some 5⟩, rules := [{ kind := .prohibition, who := "Bureau of Reclamation", what := "not release inconsistently with emergency dam protection or flood routing", quote := "releases shall not be made at rates" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.27», "g", some 6⟩, rules := [{ kind := .effect, who := "elevations stated in this section", what := "referred to datum in use at Fort Cobb Dam", quote := "All elevations stated in this section are" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+      { loc := ⟨UsLaw.Cfr.T33.«s401.7», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.7», "a/1", some 1⟩, rules := [{ kind := .duty, who := "vessel protruding to endanger Seaway", what := "have horizontal permanent steel fenders max 15 cm thick", quote := "shall be equipped with only horizontal" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.7», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.7», "a/2/i", some 3⟩, rules := [{ kind := .permission, who := "vessel protruding to endanger Seaway", what := "use floating portable fenders on special application", quote := "portable fenders, other than rope hawsers" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.7», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "vessel protruding to endanger Seaway", what := "horizontally suspend portable fenders without damaging Seaway installations", refs := [⟨UsLaw.Cfr.T33.«s401.7», "a/2", some 2⟩], quote := "Securely fastened and suspended" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.7», "b", some 5⟩, rules := [{ kind := .prohibition, who := "any person", what := "use tires as fenders", quote := "Tires shall not be used" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.7», "c", some 6⟩, rules := [{ kind := .permission, who := "vessel of unusual design", what := "use permanent fenders up to 30 cm thick", quote := "utilize permanent fenders not greater than" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s208_28 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s208.28»,
+noncomputable def c_s401_70 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.70»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s208.28», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.28», "a", some 0⟩, rules := [{ kind := .duty, who := "Bureau of Reclamation", what := "operate flood discharge facilities under District Engineer direction", cond := ["reservoir level between elevation 1652.0 and 1668.6"], quote := "flood control discharge facilities shall be operated" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.28», "b", some 1⟩, rules := [{ kind := .duty, who := "Bureau of Reclamation", what := "release at maximum rate until pool recedes to elevation 1668.6", cond := ["reservoir level exceeds elevation 1668.6"], quote := "releases shall be made at the maximum" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.28», "c", some 2⟩, rules := [{ kind := .duty, who := "Bureau of Reclamation representative", what := "furnish daily reports and expedited flood regulation reports", quote := "shall furnish daily to the District Engineer" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.28», "d", some 3⟩, rules := [{ kind := .power, who := "District Engineer", what := "temporarily modify regulations governing flood control storage capacity", cond := ["in time of flood", "desirable on current conditions"], quote := "subject to temporary modification in time" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.28», "e", some 4⟩, rules := [{ kind := .prohibition, who := "Bureau of Reclamation", what := "not restrict releases necessary for municipal-industrial and irrigation uses", quote := "Flood control operations shall not restrict" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.28», "f", some 5⟩, rules := [{ kind := .prohibition, who := "Bureau of Reclamation", what := "not release inconsistently with emergency dam protection or flood routing", quote := "releases shall not be made at rates" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.28», "g", some 6⟩, rules := [{ kind := .effect, who := "elevations stated in this section", what := "referred to datum in use at Foss Dam", quote := "All elevations stated in this section are" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s208_29 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s208.29»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s208.29», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.29», "a", some 0⟩, rules := [{ kind := .duty, who := "Bureau of Reclamation or designated agent", what := "operate flood control discharge facilities under District Engineer direction", cond := ["lake level between elevation 872 and 885.3"], quote := "the flood control discharge facilities shall be operated" },
-        { kind := .duty, who := "Bureau of Reclamation or designated agent", what := "limit flood control releases to not exceed bankfull downstream", cond := ["lake level between elevation 872 and 885.3"], quote := "flood control releases shall be limited to amounts" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.29», "b", some 1⟩, rules := [{ kind := .duty, who := "Bureau of Reclamation or designated agent", what := "release at maximum rate possible through works and spillway", cond := ["level in Lake of the Arbuckles exceeds elevation 885.3"], quote := "releases shall be made at the maximum rate" },
-        { kind := .duty, who := "Bureau of Reclamation or designated agent", what := "release to equal inflow or maximum permissible under (a)", cond := ["lake level recedes to elevation 885.3"], refs := [⟨UsLaw.Cfr.T33.«s208.29», "a", some 0⟩], quote := "releases shall be made to equal inflow" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.29», "c", some 2⟩, rules := [{ kind := .duty, who := "representative or designated agent", what := "furnish daily report to District Engineer showing specified data", quote := "shall furnish daily to the District Engineer" },
-        { kind := .duty, who := "representative or designated agent", what := "report at once and daily to District Engineer", cond := ["lake level rises to elevation 872", "flood releases necessary or imminent"], exc := ["otherwise instructed"], when := "by 9 a.m. each day", quote := "shall report at once to the District Engineer" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.29», "d", some 3⟩, rules := [{ kind := .power, who := "District Engineer", what := "temporarily modify regulations governing flood control storage capacity", cond := ["found desirable in time of flood"], scope := "storage capacity above elevation 872", quote := "subject to temporary modification in time of flood" },
-        { kind := .duty, who := "District Engineer", what := "communicate modifications and confirm in writing on same day", cond := ["temporary modification made"], quote := "Such desired modifications shall be communicated" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.29», "e", some 4⟩, rules := [{ kind := .prohibition, who := "Bureau of Reclamation or designated agent", what := "restrict necessary municipal and industrial pumping or downstream releases", quote := "Flood control operation shall not restrict pumping" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.29», "f", some 5⟩, rules := [{ kind := .prohibition, who := "Bureau of Reclamation or designated agent", what := "release at rates inconsistent with dam protection or safe routing", quote := "releases shall not be made at rates" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.29», "g", some 6⟩, rules := [{ kind := .duty, who := "Bureau of Reclamation or designated agent", what := "maintain river outlet works discharge characteristics per construction plans", quote := "discharge characteristics of the river outlet works" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.29», "h", some 7⟩, rules := [{ kind := .definition, who := "elevations stated in this section", what := "elevations at Arbuckle Dam referred to local datum", quote := "All elevations stated in this section are" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s208_32 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s208.32»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s208.32», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.32», "a", some 0⟩, rules := [{ kind := .duty, who := "Bureau of Reclamation or designated agent", what := "operate flood control discharge facilities under District Engineer direction", cond := ["reservoir level between elevation 2941.3 and 2965.0"], quote := "flood control discharge facilities shall be operated under" },
-        { kind := .duty, who := "Bureau of Reclamation or designated agent", what := "limit releases to not exceed bankfull downstream or specified limits", cond := ["reservoir level between elevation 2941.3 and 2965.0"], quote := "All flood control releases shall be made" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.32», "b", some 1⟩, rules := [{ kind := .duty, who := "Bureau of Reclamation or designated agent", what := "release at maximum rate possible through outlet works and spillway", cond := ["reservoir level exceeds elevation 2965.0"], quote := "releases shall be made at the maximum rate" },
-        { kind := .duty, who := "Bureau of Reclamation or designated agent", what := "release to equal inflow or maximum permissible under (a)", cond := ["pool level recedes to elevation 2965.0"], refs := [⟨UsLaw.Cfr.T33.«s208.32», "a", some 0⟩], quote := "releases will be made to equal inflow" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.32», "c", some 2⟩, rules := [{ kind := .duty, who := "representative or designated agent", what := "furnish daily report to District Engineer showing specified data", quote := "will furnish daily to the District Engineer" },
-        { kind := .duty, who := "representative or designated agent", what := "report at once and daily to District Engineer", cond := ["reservoir level rises to elevation 2941.3", "flood releases necessary or imminent"], exc := ["otherwise instructed"], when := "by 9 a.m. each day", quote := "shall report at once to the District Engineer" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.32», "d", some 3⟩, rules := [{ kind := .power, who := "District Engineer", what := "temporarily modify regulations governing flood control storage capacity", cond := ["found desirable in time of flood"], scope := "storage capacity above elevation 2941.3", quote := "subject to temporary modification in time of flood" },
-        { kind := .duty, who := "District Engineer", what := "communicate modifications and confirm in writing on same day", cond := ["temporary modification made"], quote := "Such desired modifications shall be communicated" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.32», "e", some 4⟩, rules := [{ kind := .prohibition, who := "Bureau of Reclamation or designated agent", what := "restrict necessary municipal and industrial pumping or downstream releases", quote := "Flood control operation shall not restrict pumping" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.32», "f", some 5⟩, rules := [{ kind := .prohibition, who := "Bureau of Reclamation or designated agent", what := "release at rates inconsistent with dam protection or safe routing", quote := "releases shall not be made at rates" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.32», "g", some 6⟩, rules := [{ kind := .duty, who := "Bureau of Reclamation or designated agent", what := "maintain flood control outlet works discharge characteristics per construction plans", quote := "discharge characteristics of the flood control outlet works" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.32», "h", some 7⟩, rules := [{ kind := .definition, who := "elevations stated in this section", what := "elevations at Sanford Dam referred to local datum", quote := "All elevations stated in this section are" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s208_33 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s208.33»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s208.33», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.33», "a", some 0⟩, rules := [{ kind := .duty, who := "Bureau of Reclamation or designated agent", what := "operate flood control discharge facilities under District Engineer direction", cond := ["reservoir level between elevation 1421.6 and 1429.0"], quote := "flood control discharge facilities shall be operated under" },
-        { kind := .duty, who := "Bureau of Reclamation or designated agent", what := "limit releases to not exceed bankfull downstream or specified limits", cond := ["reservoir level between elevation 1421.6 and 1429.0"], quote := "All flood control releases shall be made" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.33», "b", some 1⟩, rules := [{ kind := .duty, who := "Bureau of Reclamation or designated agent", what := "release at maximum rate possible through works and spillway", cond := ["reservoir level exceeds elevation 1429.0"], quote := "releases shall be made at the maximum rate" },
-        { kind := .duty, who := "Bureau of Reclamation or designated agent", what := "release to equal inflow or maximum permissible under (a)", cond := ["pool recedes to elevation 1429.0"], refs := [⟨UsLaw.Cfr.T33.«s208.33», "a", some 0⟩], quote := "releases shall be made to equal inflow" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.33», "c", some 2⟩, rules := [{ kind := .duty, who := "representative or designated agent", what := "furnish daily report to District Engineer showing specified data", quote := "shall furnish daily to the District Engineer" },
-        { kind := .duty, who := "representative or designated agent", what := "report at once and daily to District Engineer", cond := ["reservoir pool rises to elevation 1421.6", "flood releases necessary or imminent"], exc := ["otherwise instructed"], when := "by 9 a.m. each day", quote := "shall report at once to the District Engineer" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.33», "d", some 3⟩, rules := [{ kind := .power, who := "District Engineer", what := "temporarily modify regulations governing flood control storage capacity", cond := ["found desirable in time of flood"], scope := "storage capacity above elevation 1421.6", quote := "subject to temporary modification in time of flood" },
-        { kind := .duty, who := "District Engineer", what := "communicate modifications and confirm in writing on same day", cond := ["temporary modification made"], quote := "Such desired modifications shall be communicated" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.33», "e", some 4⟩, rules := [{ kind := .prohibition, who := "Bureau of Reclamation or designated agent", what := "restrict necessary municipal and industrial pumping or downstream releases", quote := "Flood control operation shall not restrict pumping" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.33», "f", some 5⟩, rules := [{ kind := .prohibition, who := "Bureau of Reclamation or designated agent", what := "release at rates inconsistent with dam protection or safe routing", quote := "releases shall not be made at rates" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.33», "g", some 6⟩, rules := [{ kind := .duty, who := "Bureau of Reclamation or designated agent", what := "maintain river outlet works discharge characteristics per construction plans", quote := "discharge characteristics of the river outlet works" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.33», "h", some 7⟩, rules := [{ kind := .definition, who := "elevations stated in this section", what := "elevations at Cheney Dam referred to local datum", quote := "All elevations stated in this section are" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s208_34 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s208.34»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s208.34», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.34», "a", some 0⟩, rules := [{ kind := .duty, who := "Bureau of Reclamation or designated agent", what := "operate flood control discharge facilities under District Engineer direction", cond := ["reservoir level between elevation 1039 and 1049.4"], quote := "flood control discharge facilities at Norman Dam" },
-        { kind := .duty, who := "Bureau of Reclamation or designated agent", what := "limit releases to not produce flows exceeding bankfull downstream", cond := ["reservoir level between elevation 1039 and 1049.4"], quote := "flood control releases shall be limited to" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.34», "b", some 1⟩, rules := [{ kind := .duty, who := "Bureau of Reclamation or designated agent", what := "release at maximum rate possible through works and spillway", cond := ["reservoir level in Lake Thunderbird exceeds elevation 1049.4"], quote := "releases shall be made at the maximum" },
-        { kind := .duty, who := "Bureau of Reclamation or designated agent", what := "release to equal inflow or maximum permissible under (a)", cond := ["pool recedes to elevation 1049.4"], refs := [⟨UsLaw.Cfr.T33.«s208.34», "a", some 0⟩], quote := "releases shall be made to equal inflow" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.34», "c", some 2⟩, rules := [{ kind := .duty, who := "representative or designated agent", what := "furnish daily report to District Engineer showing specified data", quote := "shall furnish daily to the District Engineer" },
-        { kind := .duty, who := "representative or designated agent", what := "report at once and daily to District Engineer", cond := ["reservoir level rises to elevation 1039", "flood releases necessary or imminent"], exc := ["otherwise instructed"], when := "by 9 a.m. each day", quote := "shall report at once to the District Engineer" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.34», "d", some 3⟩, rules := [{ kind := .power, who := "District Engineer", what := "temporarily modify regulations governing flood control storage capacity", cond := ["found desirable in time of flood"], scope := "storage capacity above elevation 1039.0", quote := "subject to temporary modification in time of flood" },
-        { kind := .duty, who := "District Engineer", what := "communicate modifications and confirm in writing on same day", cond := ["temporary modification made"], quote := "Such desired modifications shall be communicated" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.34», "e", some 4⟩, rules := [{ kind := .prohibition, who := "Bureau of Reclamation or designated agent", what := "restrict necessary municipal and industrial pumping or downstream releases", quote := "Flood control operation shall not restrict pumping" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.34», "f", some 5⟩, rules := [{ kind := .prohibition, who := "Bureau of Reclamation or designated agent", what := "release at rates inconsistent with dam protection or safe routing", quote := "releases shall not be made at rates" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.34», "g", some 6⟩, rules := [{ kind := .duty, who := "Bureau of Reclamation or designated agent", what := "maintain river outlet works discharge characteristics per construction plans", quote := "discharge characteristics of the river outlet works" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.34», "h", some 7⟩, rules := [{ kind := .definition, who := "elevations stated in this section", what := "elevations at Norman Dam referred to local datum", quote := "All elevations stated in this section are" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s208_82 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s208.82»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s208.82», "", none⟩, rules := [{ kind := .duty, who := "Turlock and Modesto Irrigation Districts", what := "operate Don Pedro Dam and Reservoir for flood control", quote := "shall operate Don Pedro Dam and Reservoir" },
-        { kind := .duty, who := "City and County of San Francisco", what := "operate Hetch Hetchy and Cherry Valley Dams for flood control", quote := "shall operate Hetch Hetchy Dam and" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.82», "a", some 0⟩, rules := [{ kind := .duty, who := "Turlock and Modesto Irrigation Districts", what := "keep flood-control storage space available in Don Pedro Reservoir", exc := ["storage of floodwater is necessary"], refs := [⟨UsLaw.Cfr.T33.«s208.82», "d", some 3⟩], quote := "Storage space in Don Pedro Reservoir shall" },
-        { kind := .power, who := "Corps of Engineers and the Districts", what := "develop revisions of Don Pedro Flood-Control Storage Reservation Diagram", quote := "Revisions of the Flood-Control Storage Reservation" },
-        { kind := .duty, who := "District Engineer and the Districts", what := "keep copies of current Don Pedro Diagram on file", quote := "Copies of the Flood-Control Storage Reservation Diagram" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.82», "b", some 1⟩, rules := [{ kind := .duty, who := "City and County of San Francisco", what := "keep flood-control storage space available in Hetch Hetchy Reservoir", exc := ["storage of floodwater is necessary"], refs := [⟨UsLaw.Cfr.T33.«s208.82», "e", some 4⟩], quote := "Storage space in Hetch Hetchy Reservoir" },
-        { kind := .power, who := "Corps of Engineers and the City", what := "develop revisions of Hetch Hetchy Storage Reservation Diagram", quote := "Revisions of the Flood-Control Storage Reservation" },
-        { kind := .duty, who := "District Engineer and San Francisco PUC", what := "keep copies of current Hetch Hetchy Diagram on file", quote := "Copies of the Flood-Control Storage Reservation Diagram" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.82», "c", some 2⟩, rules := [{ kind := .duty, who := "City and County of San Francisco", what := "keep flood-control storage space available in Cherry Valley Reservoir", exc := ["storage of floodwater is necessary"], refs := [⟨UsLaw.Cfr.T33.«s208.82», "e", some 4⟩], quote := "Storage space in Cherry Valley Reservoir" },
-        { kind := .power, who := "Corps of Engineers and the City", what := "develop revisions of Cherry Valley Storage Reservation Diagram", quote := "Revisions of the Flood-Control Storage Reservation" },
-        { kind := .duty, who := "District Engineer and San Francisco PUC", what := "keep copies of current Cherry Valley Diagram on file", quote := "Copies of the Flood-Control Storage Reservation Diagram" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.82», "d", some 3⟩, rules := [{ kind := .duty, who := "Turlock and Modesto Irrigation Districts", what := "release floodwater without exceeding flow limits below LaGrange Dam", amt := "7000 c.f.s., 9000 c.f.s.", quote := "shall be released as rapidly as can" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.82», "e", some 4⟩, rules := [{ kind := .duty, who := "City and County of San Francisco", what := "release floodwater without exceeding channel capacities or encroaching Don Pedro", quote := "shall be released as rapidly as can" },
-        { kind := .duty, who := "City and County of San Francisco", what := "proportion releases to equalize encroachment between Hetch Hetchy and Cherry Valley", quote := "Such releases shall be proportioned between Hetch" },
-        { kind := .duty, who := "City and County of San Francisco", what := "restrict releases when Don Pedro storage space is under 90 percent", cond := ["storage space in Don Pedro is under 90%"], amt := "90 percent", quote := "releases from Hetch Hetchy and Cherry" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.82», "f", some 5⟩, rules := [{ kind := .duty, who := "Turlock and Modesto Irrigation Districts", what := "limit downstream flows and maximum release when reservoir exceeds elevation 605.55", cond := ["water level rises above elevation 605.55"], amt := "605.55 elevation", refs := [⟨UsLaw.Cfr.T33.«s208.82», "d", some 3⟩], quote := "subsequent operation of the dam shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.82», "g", some 6⟩, rules := [{ kind := .duty, who := "City and County of San Francisco", what := "limit downstream flows and maximum release when reservoir exceeds elevation 3806", cond := ["water level rises above elevation 3806"], amt := "3806 elevation", refs := [⟨UsLaw.Cfr.T33.«s208.82», "e", some 4⟩], quote := "subsequent operation of the dam shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.82», "h", some 7⟩, rules := [{ kind := .duty, who := "City and County of San Francisco", what := "limit downstream flows and maximum release when reservoir exceeds elevation 4700", cond := ["water level rises above elevation 4700"], amt := "4700 elevation", refs := [⟨UsLaw.Cfr.T33.«s208.82», "e", some 4⟩], quote := "subsequent operation of the dam shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.82», "i", some 8⟩, rules := [{ kind := .effect, who := "/us/cfr/t33/s208.82", what := "does not require dangerously rapid changes in release magnitudes", quote := "Nothing in the regulations of this section" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.82», "j", some 9⟩, rules := [{ kind := .duty, who := "Turlock and Modesto Irrigation Districts", what := "procure hydrologic data and calculate Don Pedro storage and releases", quote := "The Districts shall procure such current basic" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.82», "k", some 10⟩, rules := [{ kind := .duty, who := "City and County of San Francisco", what := "procure hydrologic data and calculate Hetch Hetchy and Cherry releases", quote := "The City shall procure such current basic" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.82», "l", some 11⟩, rules := [{ kind := .duty, who := "City and County of San Francisco", what := "advise District Engineer and Districts of operating data for reservoirs", quote := "The City shall keep the District Engineer" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.82», "m", some 12⟩, rules := [{ kind := .duty, who := "Turlock and Modesto Irrigation Districts", what := "advise District Engineer and City of operating data for Don Pedro", quote := "The Districts shall keep the District Engineer" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s208.82», "n", some 13⟩, rules := [{ kind := .power, who := "District Engineer", what := "temporarily modify flood-control regulations during flood emergency", cond := ["necessary in time of flood emergency"], quote := "subject to temporary modification by the District" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s209_138a : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s209.138a»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s209.138a», "a", some 0⟩, rules := [{ kind := .duty, who := "Department of the Army", what := "base authorization determination on navigation and national security effects", refs := [⟨UsLaw.Usc.T43.«s1333», "f", some 21⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.138a», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.138a», "b/1", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "cover all drilling within single tract by single application", scope := "Gulf of Santa Catalina", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.138a», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "applicant", what := "submit applications at least 120 days advance of drilling", cond := ["practicable", "within traffic scheme or 2 nautical miles"], scope := "Gulf of Santa Catalina", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.138a», "b/3", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "include drilling sites and dates, and designate liaison", scope := "Gulf of Santa Catalina", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.138a», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.138a», "b/4/i", some 6⟩, rules := [{ kind := .duty, who := "exploratory vessels", what := "be sited near traffic lane boundaries to degree practicable", scope := "Gulf of Santa Catalina", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.138a», "b/4/ii", some 7⟩, rules := [{ kind := .duty, who := "exploratory vessels", what := "be separated by at least 8 nautical miles", amt := "8 nautical miles", scope := "Gulf of Santa Catalina", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.138a», "b/4/iii", some 8⟩, rules := [{ kind := .prohibition, who := "exploratory vessels", what := "not have pendant buoys within 3,000 yards from others", amt := "3000 yards", scope := "Gulf of Santa Catalina", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.138a», "b/4/iv", some 9⟩, rules := [{ kind := .prohibition, who := "exploratory rigs and vessels", what := "have no equipment at depth under 100 feet", exc := ["marked with class I private aids to navigation"], amt := "100 feet", scope := "Gulf of Santa Catalina", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s209_140 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s209.140»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s209.140», "a", some 0⟩, rules := [{ kind := .effect, who := "Corps of Engineers", what := "performs Federal Power Act functions only upon Commission request", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.140», "b", some 1⟩, rules := [{ kind := .procedure, who := "Division and District Engineers", what := "perform field work and submit reports addressed to Chief", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.140», "c/1", some 3⟩, rules := [{ kind := .procedure, who := "Chief of Engineers", what := "assign permit or license investigation to Division Engineer", when := "requested by Federal Power Commission", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.140», "c/2", some 4⟩, rules := [{ kind := .prohibition, who := "anyone", what := "hold public hearing on application or declaration", exc := ["specifically authorized by Commission or Chief of Engineers"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.140», "c/3", some 5⟩, rules := [{ kind := .duty, who := "Division Engineer", what := "describe facts and include recommendations on development in report", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.140», "c/4", some 6⟩, rules := [{ kind := .duty, who := "Division Engineer", what := "include recommended license terms and conditions in report", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.140», "c/5", some 7⟩, rules := [{ kind := .duty, who := "Division Engineer", what := "include coordination recommendations and discussed interests in permit report", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.140», "c/6", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.140», "c/6/i", some 9⟩, rules := [{ kind := .duty, who := "Division Engineer", what := "state whether project interferes with Federal reservation in report", cond := ["on Federal reservation under Department of Army jurisdiction"], refs := [⟨UsLaw.Cfr.T33.«s209.140», "c/6", some 8⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.140», "c/6/ii", some 10⟩, rules := [{ kind := .duty, who := "Division Engineer", what := "state whether dam may be used for additional public purposes", cond := ["contemplates dam under Department of Army jurisdiction"], refs := [⟨UsLaw.Cfr.T33.«s209.140», "c/6", some 8⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.140», "c/6/iii", some 11⟩, rules := [{ kind := .duty, who := "Division Engineer", what := "state whether development should be undertaken by United States", cond := ["on reservation or dam under Army jurisdiction"], refs := [⟨UsLaw.Cfr.T33.«s209.140», "c/6", some 8⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.140», "c/7", some 12⟩, rules := [{ kind := .prohibition, who := "anyone", what := "release reports or furnish findings before Chief of Engineers release", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.140», "d/1", some 14⟩, rules := [{ kind := .duty, who := "Chief of Engineers", what := "assign responsibility for supervision to Division Engineer", when := "requested by Federal Power Commission", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.140», "d/2", some 15⟩, rules := [{ kind := .duty, who := "Division Engineer", what := "classify projects as major, minor, minor part, or transmission", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.140», "d/3", some 16⟩, rules := [{ kind := .duty, who := "Division Engineer", what := "inspect major project construction monthly or as necessary", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.140», "d/4", some 17⟩, rules := [{ kind := .duty, who := "Division Engineer", what := "make annual inspection of completed major and minor projects", exc := ["transmission line project not requested by Commission"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.140», "d/5", some 18⟩, rules := [{ kind := .procedure, who := "Division Engineer", what := "submit supervision and inspection reports pursuant to paragraph (e)", refs := [⟨UsLaw.Cfr.T33.«s209.140», "e", some 19⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.140», "e", some 19⟩, rules := [{ kind := .procedure, who := "Division Engineer", what := "submit periodic supervision reports in triplicate to Chief of Engineers", when := "not later than 15th of following month", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.140», "e/1", some 20⟩, rules := [{ kind := .procedure, who := "Division Engineer", what := "submit construction supervision reports as specified upon assignment", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.140», "e/2", some 21⟩, rules := [{ kind := .procedure, who := "Division Engineer", what := "submit annual operation reports on Form 10 after initial completion", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.140», "e/3", some 22⟩, rules := [{ kind := .procedure, who := "Division Engineer", what := "submit annual reports on Form 10 omitting supervision expense", when := "Commission assumes supervision of operation", refs := [⟨UsLaw.Cfr.T33.«s209.140», "e/3/i", some 23⟩, ⟨UsLaw.Cfr.T33.«s209.140», "e/3/ii", some 24⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.140», "e/3/i", some 23⟩, rules := [{ kind := .duty, who := "Division Engineer", what := "report whether operation has been satisfactory regarding navigation", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.140», "e/3/ii", some 24⟩, rules := [{ kind := .duty, who := "Division Engineer", what := "report any navigation infractions by licensee coming to attention", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.140», "f", some 25⟩, rules := [{ kind := .power, who := "Chief of Engineers", what := "approve structural plans for non-Federal hydroelectric projects affecting navigation", refs := [⟨UsLaw.Usc.T16.«s797», "e", some 4⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
-
-noncomputable def c_s209_141 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s209.141»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s209.141», "a", some 0⟩, rules := [{ kind := .purpose, who := "Corps of Engineers", what := "establish policies coordinating hydroelectric facilities with power marketing agencies", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.141», "b", some 1⟩, rules := [{ kind := .effect, who := "all civil works field operating agencies", what := "regulation applies to FOAs with marketable power facilities", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.141», "c/1", some 3⟩, rules := [{ kind := .other, who := "Section 5 Flood Control Act of 1944", what := "serves as referenced authority", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.141», "c/2", some 4⟩, rules := [{ kind := .other, who := "Section 302 Department of Energy Organization Act", what := "serves as referenced authority", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.141», "d", some 5⟩, rules := [{ kind := .effect, who := "Secretary of Energy", what := "receives excess electric power from Army reservoir projects", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.141», "e/1", some 7⟩, rules := [{ kind := .duty, who := "Corps of Engineers", what := "operate hydroelectric power projects and provide information to marketing agencies", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.141», "e/2", some 8⟩, rules := [{ kind := .duty, who := "FOA Commanders", what := "develop operating information exchange system with power marketing agency", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.141», "f", some 9⟩, rules := [{ kind := .power, who := "Division Engineer", what := "delegate information coordination responsibility to District Engineer", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.141», "g", some 10⟩, rules := [{ kind := .duty, who := "FOA", what := "provide prompt written notification of anticipated power operation changes", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.141», "ii", some 11⟩, rules := [{ kind := .duty, who := "FOA", what := "notify marketing agency in writing annually when no changes expected", quote := "" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s209_155 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s209.155»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s209.155», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Department of the Army", what := "expend river and harbor funds inside established harbor lines", refs := [⟨UsLaw.Usc.T33.«s628», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.155», "b", some 1⟩, rules := [{ kind := .other, who := "Department of the Army", what := "disfavors expending funds removing obstructions shoreward of harbor lines", quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s209_160 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s209.160»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s209.160», "", none⟩, rules := [{ kind := .duty, who := "hydraulic mining owner or manager", what := "file verified petition with Commission before hydraulic process mining", scope := "Sacramento and San Joaquin River systems", refs := [⟨UsLaw.Usc.T33.«s661», "", none⟩, ⟨UsLaw.Usc.T33.«s669», "", none⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s401.70», "", none⟩, rules := [{ kind := .duty, who := "explosive and specified hazardous cargo vessels", what := "equip non-metallic fenders on each side", exc := ["carrying cargo in center tanks with gas-free wings"], refs := [⟨UsLaw.Cfr.T33.«s401.68», "", none⟩], quote := "shall be equipped with a sufficient number" }] }],
     worded := [none] }
 
-noncomputable def c_s209_170 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s209.170»,
+noncomputable def c_s401_71 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.71»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s209.170», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.170», "b", some 1⟩, rules := [{ kind := .prohibition, who := "any person", what := "take possession, use, build upon, alter, deface, destroy, or injure Federal works", exc := ["permitted by Secretary of the Army"], refs := [⟨UsLaw.Usc.T33.«s408», "", none⟩], quote := "" },
-        { kind := .power, who := "Secretary of the Army", what := "grant permission for temporary occupation or use of public works", cond := ["not injurious to public interest"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.170», "c/1", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "discharge refuse matter into navigable water or tributary", exc := ["flowing from streets and sewers in liquid state", "public works improvement operations"], refs := [⟨UsLaw.Usc.T33.«s407», "", none⟩], quote := "" },
-        { kind := .prohibition, who := "person", what := "deposit material on bank liable to wash into navigable water", exc := ["public works improvement operations"], refs := [⟨UsLaw.Usc.T33.«s407», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.170», "c/2", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "place refuse or other matter in designated tidal waters", exc := ["flowing from streets and sewers in liquid state"], scope := "New York, Hampton Roads, Baltimore tidal waters", quote := "" },
-        { kind := .power, who := "Supervisor of the Harbor", what := "enforce act under direction of Secretary of the Army", scope := "New York, Hampton Roads, Baltimore tidal waters", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.170», "d/1", some 6⟩, rules := [{ kind := .penalty, who := "violator", what := "misdemeanor penalty of fine, imprisonment, or both", refs := [⟨UsLaw.Usc.T33.«s406», "", none⟩], quote := "" },
-        { kind := .power, who := "district court", what := "enforce removal of unlawful structures by injunction", refs := [⟨UsLaw.Usc.T33.«s406», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.170», "d/2", some 7⟩, rules := [{ kind := .penalty, who := "violator", what := "misdemeanor penalty of fine, imprisonment, or both", refs := [⟨UsLaw.Usc.T33.«s412», "", none⟩], quote := "" },
-        { kind := .penalty, who := "master, pilot, or engineer", what := "license revocation or suspension upon conviction", refs := [⟨UsLaw.Usc.T33.«s412», "", none⟩], quote := "" },
-        { kind := .penalty, who := "offending craft", what := "liability for pecuniary penalties and amount of damages done", refs := [⟨UsLaw.Usc.T33.«s412», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.170», "e/1", some 9⟩, rules := [{ kind := .duty, who := "Department of Justice", what := "conduct legal proceedings to enforce sections 9 to 16", refs := [⟨UsLaw.Usc.T33.«s413», "", none⟩], quote := "" },
-        { kind := .duty, who := "United States attorney", what := "prosecute offenders vigorously upon request", refs := [⟨UsLaw.Usc.T33.«s413», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.170», "e/2", some 10⟩, rules := [{ kind := .power, who := "District Engineers and customs officers", what := "swear out process and arrest persons violating sections 9 to 16", exc := ["without process for offense outside presence"], refs := [⟨UsLaw.Usc.T33.«s413», "", none⟩], quote := "" },
-        { kind := .duty, who := "arresting official", what := "bring arrested person forthwith before commissioner, judge, or court", refs := [⟨UsLaw.Usc.T33.«s413», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.170», "e/3", some 11⟩, rules := [{ kind := .duty, who := "District Engineer", what := "notice violations and take steps to secure enforcement", quote := "" },
-        { kind := .duty, who := "District Engineer", what := "investigate violations and determine damage amount under section 16", refs := [⟨UsLaw.Usc.T33.«s412», "", none⟩], quote := "" },
-        { kind := .duty, who := "District Engineer", what := "advise responsible parties to remove structure, deposit, or repair damage", quote := "" },
-        { kind := .duty, who := "District Engineer", what := "report case to Chief of Engineers before communicating with parties", cond := ["reasonable doubt as to legal liability"], quote := "" },
-        { kind := .permission, who := "District Engineer", what := "cause repairs made by United States employees and collect costs", cond := ["requested in writing", "bond furnished"], quote := "" },
-        { kind := .duty, who := "District Engineer", what := "make final settlement by collecting estimated damages", cond := ["damage not repaired within reasonable time"], quote := "" },
-        { kind := .duty, who := "District Engineer", what := "deposit all sums promptly to Treasurer of the United States", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.170», "e/4", some 12⟩, rules := [{ kind := .duty, who := "District Engineer", what := "report matter to Chief of Engineers with evidence and recommended action", cond := ["parties deny responsibility, refuse, or neglect repair"], refs := [⟨UsLaw.Usc.T33.«s413», "", none⟩], quote := "" },
-        { kind := .permission, who := "District Engineer", what := "report case directly to U.S. attorney for the district", cond := ["requiring immediate action"], quote := "" },
-        { kind := .duty, who := "District Engineer", what := "advise Chief of Engineers of direct referral by written report", when := "reported directly to U.S. attorney", quote := "" },
-        { kind := .duty, who := "District Engineer", what := "accompany prosecution reports with full statement and correspondence copies", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.170», "e/5", some 13⟩, rules := [{ kind := .procedure, who := "District Engineer", what := "notify parties of consequences without repair demand for injurious deposits", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.170», "e/6", some 14⟩, rules := [{ kind := .effect, who := "Corps of Engineers expenses", what := "payable from waterway funds or contingency river and harbor funds", refs := [⟨UsLaw.Usc.T33.«s417», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14] }
+      { loc := ⟨UsLaw.Cfr.T33.«s401.71», "", none⟩, rules := [{ kind := .duty, who := "explosive or hazardous cargo vessel", what := "display B flag at masthead or conspicuous position", quote := "shall display at the masthead or" }] }],
+    worded := [none] }
 
-noncomputable def c_s209_180 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s209.180»,
+noncomputable def c_s401_72 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.72»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s209.180», "a", some 0⟩, rules := [{ kind := .duty, who := "District Engineer", what := "assure necessity and arrange time and duration of temporary closure", when := "closure application received", quote := "" },
-        { kind := .power, who := "District Engineer", what := "inform applicant of no Department of the Army objection", cond := ["no question as to necessity and propriety"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.180», "b", some 1⟩, rules := [{ kind := .duty, who := "District Engineer", what := "consider effect of closure on through navigation", quote := "" },
-        { kind := .duty, who := "District Engineer", what := "forward case to Division Engineer for coordination", cond := ["coordination with other districts necessary"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.180», "c", some 2⟩, rules := [{ kind := .duty, who := "District Engineer", what := "forward non-authorized cases to Chief of Engineers with recommendations", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s401.72», "a", some 0⟩, rules := [{ kind := .duty, who := "explosive or hazardous cargo vessel", what := "report nature and tonnage of cargo; declare fumigant details", refs := [⟨UsLaw.Cfr.T33.«s401.64», "a", some 0⟩], quote := "report the nature and tonnage of" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.72», "b", some 1⟩, rules := [{ kind := .duty, who := "explosive vessel requiring permission letter", what := "give Seaway Explosives Permission Letter number when reporting in", quote := "give the number of its Seaway" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.72», "c", some 2⟩, rules := [{ kind := .duty, who := "hazardous vessel carrying metal turnings or shavings", what := "report compartment high temperature readings when reporting cargo info", refs := [⟨UsLaw.Cfr.T33.«s401.64», "a", some 0⟩], quote := "give the high temperature reading of each" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.72», "d", some 3⟩, rules := [{ kind := .duty, who := "vessel carrying radioactive substances", what := "give number and issue date of CNSC or USNRC certificate", quote := "give the number and date of issue" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.72», "e", some 4⟩, rules := [{ kind := .duty, who := "dangerous cargo vessel, liquid tanker, or fumigated vessel", what := "file load plan copy containing items (1) through (5)", when := "prior to transiting Seaway", refs := [⟨UsLaw.Cfr.T33.«s401.66», "", none⟩, ⟨UsLaw.Cfr.T33.«s401.72», "e/1", some 5⟩, ⟨UsLaw.Cfr.T33.«s401.72», "e/2", some 6⟩, ⟨UsLaw.Cfr.T33.«s401.72», "e/3", some 7⟩, ⟨UsLaw.Cfr.T33.«s401.72», "e/4", some 8⟩, ⟨UsLaw.Cfr.T33.«s401.72», "e/5", some 9⟩], quote := "file with the Manager a copy" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.72», "e/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.72», "e/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.72», "e/3", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.72», "e/4", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.72», "e/5", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.72», "e/6", some 10⟩, rules := [{ kind := .duty, who := "tanker in ballast", what := "report previous cargo of each hold on load plan", refs := [⟨UsLaw.Cfr.T33.«s401.72», "e", some 4⟩], quote := "Tankers in ballast shall report the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.72», "f", some 11⟩, rules := [{ kind := .duty, who := "tanker", what := "detail load plan info on tank layout and cross-section plan", quote := "information required under this section shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.72», "g", some 12⟩, rules := [{ kind := .duty, who := "vessel carrying hazardous cargo", what := "provide info to prepare SDS if SDS unavailable at Center", quote := "vessel shall provide information enabling the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.72», "h", some 13⟩, rules := [{ kind := .duty, who := "vessel", what := "submit load plan to nearest Center; submit updated plan before departure", quote := "submit its load plan to the nearest" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.72», "h/i", some 14⟩, rules := [{ kind := .effect, who := "non-compliant vessel", what := "subject to delays or transit refusal", quote := "may result in unnecessary delays or" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s401_73 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.73»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.73», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.73», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "person or vessel", what := "clean or gas-free tanks in a canal or lock", quote := "Cleaning and gas freeing of tanks shall" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.73», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "person or vessel", what := "clean or gas-free tanks in area not clear of vessels/structures", quote := "In an area that is not clear" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.73», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "person or vessel", what := "clean or gas-free tanks before reporting to nearest Seaway station", quote := "Before gas freeing and tank cleaning has" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.73», "b", some 4⟩, rules := [{ kind := .prohibition, who := "vessel", what := "commence hot work on designated walls/wharves until accepted and acknowledged", quote := "hot work shall not commence until" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.73», "b/1", some 5⟩, rules := [{ kind := .duty, who := "SLSMC Traffic Control Centre", what := "accept hot work request only under specified conditions", refs := [⟨UsLaw.Cfr.T33.«s401.73», "b/1/i", some 6⟩, ⟨UsLaw.Cfr.T33.«s401.73», "b/1/ii", some 9⟩, ⟨UsLaw.Cfr.T33.«s401.73», "b/1/iii", some 10⟩, ⟨UsLaw.Cfr.T33.«s401.73», "b/1/iv", some 11⟩, ⟨UsLaw.Cfr.T33.«s401.73», "b/1/v", some 12⟩, ⟨UsLaw.Cfr.T33.«s401.73», "b/1/vi", some 13⟩], quote := "Centre will accept the request to" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.73», "b/1/i", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.73», "b/1/i/A", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.73», "b/1/i/B", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.73», "b/1/ii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.73», "b/1/iii", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.73», "b/1/iv", some 11⟩, rules := [{ kind := .duty, who := "hot work personnel", what := "temporarily cease welding operations during vessel meets and lockages", quote := "Welding operations shall temporarily cease during" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.73», "b/1/v", some 12⟩, rules := [{ kind := .duty, who := "hot work personnel", what := "cease welding operations at direction of Traffic Controller", quote := "Welding operations shall cease at the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.73», "b/1/vi", some 13⟩, rules := [{ kind := .duty, who := "hot work personnel", what := "contain all sparks and flames on vessel", quote := "All sparks and/or flames are to" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.73», "b/2", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.73», "c", some 15⟩, rules := [{ kind := .duty, who := "tanker performing hot work", what := "be gas-free or inerted and send certificate before arriving", quote := "tanker must be gas free or have" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s401_74 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.74»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.74», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel representative", what := "submit electronic Transit Declaration on website within 14 days after entry", exc := ["non-cargo vessel"], quote := "Transit Declaration (Cargo) shall be completed" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.74», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel representative", what := "show loaded or manifest weight, or offloaded petroleum weight, on declaration", quote := "manifest weight of cargo shall be shown" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.74», "c", some 2⟩, rules := [{ kind := .duty, who := "vessel representative", what := "submit certified electronic cargo manifest with declaration for overseas cargo", quote := "cargo manifest, duly certified, shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.74», "d", some 3⟩, rules := [{ kind := .permission, who := "vessel representative", what := "submit weight-scale certificate in lieu of cargo manifest or bill", quote := "document issued in the place of a" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.74», "e", some 4⟩, rules := [{ kind := .duty, who := "vessel representative", what := "immediately forward revision to Manager if declaration found inaccurate", quote := "representative shall immediately forward to the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.74», "f", some 5⟩, rules := [{ kind := .effect, who := "Corporation and Manager", what := "assess fees from declarations; forward fee invoices to representative", quote := "Declarations shall be used in assessing fees" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.74», "g", some 6⟩, rules := [{ kind := .duty, who := "vessel representative", what := "accompany declaration with customs form/letter or notify Manager for aid cargo", quote := "appropriate Canadian or U.S. customs form" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s401_75 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.75»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.75», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel representative", what := "pay toll invoice in Canadian funds within 45 days", quote := "Every toll invoice shall be paid" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.75», "b", some 1⟩, rules := [{ kind := .duty, who := "pleasure craft", what := "pay lock transit fees using reservation system or specified funds", quote := "Fees, established by agreement between Canada" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.75», "c", some 2⟩, rules := [{ kind := .duty, who := "vessel representative", what := "pay Seaway-arranged security guard fees within 30 days of billing", amt := "Canadian funds", quote := "security guard in compliance with Transport" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.75», "d", some 3⟩, rules := [{ kind := .effect, who := "vessel representative with toll account unpaid after 45 days", what := "subject to preclearance suspension or waived security removal", refs := [⟨UsLaw.Cfr.T33.«s401.26», "c", some 9⟩, ⟨UsLaw.Cfr.T33.«s401.26», "d", some 15⟩], quote := "past due toll accounts, unpaid after" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s401_76 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.76»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.76», "", none⟩, rules := [{ kind := .effect, who := "cargo carried both upbound and downbound on same voyage", what := "deemed ballast and not subject to toll assessment", quote := "deemed to be ballast and not subject" }] }],
+    worded := [none] }
+
+noncomputable def c_s401_78 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.78»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.78», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel", what := "carry required documentary evidence on board and make available to officer", quote := "Documentary evidence, comprising inspection certificates, load" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.78», "b", some 1⟩, rules := [{ kind := .duty, who := "agent, owner, or operator", what := "retain cargo evidence for 5 years or until Seaway audit", quote := "kept by the agent, owner or" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.78», "c", some 2⟩, rules := [{ kind := .duty, who := "vessel and St. Lawrence Seaway", what := "complete required Declaration of Security prior to entering first lock", quote := "completed prior to entry into the" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s209_200 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s209.200»,
+noncomputable def c_s401_79 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.79»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s209.200», "a/1", some 1⟩, rules := [{ kind := .other, who := "Secretary of the Army regulations", what := "contained in Code of Federal Regulations title 33 Chapter II", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.200», "a/2", some 2⟩, rules := [{ kind := .duty, who := "district engineer or division engineer", what := "distribute departmental regulation copies to known interested parties", when := "publication noted in Federal Register", quote := "" },
-        { kind := .procedure, who := "Department of the Army", what := "publish regulations in Federal Register at least 30 days before effective date", exc := ["otherwise provided upon good cause"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.200», "b/1", some 4⟩, rules := [{ kind := .power, who := "Secretary of the Army", what := "prescribe regulations for use, administration, and navigation of navigable waters", refs := [⟨UsLaw.Usc.T33.«s1», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.200», "b/2", some 5⟩, rules := [{ kind := .effect, who := "Secretary of the Army regulations", what := "enforceable under section 17 of River and Harbor Act of 1899", refs := [⟨UsLaw.Usc.T33.«s413», "", none⟩, ⟨UsLaw.Usc.T33.«s499», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.200», "b/3", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.200», "b/3/i", some 7⟩, rules := [{ kind := .duty, who := "District Engineer", what := "ensure navigation regulations are brought to public attention", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.200», "b/3/ii", some 8⟩, rules := [{ kind := .duty, who := "District Engineer", what := "ensure navigation regulations are properly and fairly administered", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.200», "b/3/iii", some 9⟩, rules := [{ kind := .duty, who := "District Engineer", what := "recommend revisions necessary to permit full waterway use", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.200», "c/1", some 11⟩, rules := [{ kind := .power, who := "Secretary of the Army", what := "prescribe danger zone regulations for areas endangered by defense operations", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.200», "c/2", some 12⟩, rules := [{ kind := .duty, who := "District Engineer", what := "verify applicant completed interagency coordination, airspace clearance, and local discussions", when := "danger zone approval requested", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.200», "c/3", some 13⟩, rules := [{ kind := .duty, who := "District Engineer", what := "exercise danger zone authority without unreasonable interference to food fishing", quote := "" },
-        { kind := .duty, who := "District Engineer", what := "consult U.S. Fish and Wildlife Service regional director", cond := ["fishing operations may be affected"], quote := "" },
-        { kind := .duty, who := "District Engineer", what := "forward two notice copies to Chief of Staff, U.S. Air Force", quote := "" },
-        { kind := .duty, who := "District Engineer", what := "send gunnery and bombing notices to Army, Navy, and FAA representatives", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.200», "c/4", some 14⟩, rules := [{ kind := .permission, who := "District Engineer", what := "inform applicant formal danger zone regulations are not required", cond := ["safe temporary or intermittent operations without restrictions"], quote := "" },
-        { kind := .duty, who := "District Engineer", what := "issue notices for mariners and send copies to Coast Guard and Navy", cond := ["temporary operations conducted without formal regulations"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.200», "d/1", some 16⟩, rules := [{ kind := .power, who := "Secretary of the Army", what := "prescribe regulations governing transportation and dumping of dredgings and refuse", refs := [⟨UsLaw.Usc.T33.«s419», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.200», "d/2", some 17⟩, rules := [{ kind := .power, who := "Secretary of the Army", what := "permit deposit of refuse in navigable waters", refs := [⟨UsLaw.Usc.T33.«s407», "", none⟩], quote := "" },
-        { kind := .duty, who := "District Engineer", what := "solicit U.S. Coast Guard views through local Coast Guard District Commander", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.200», "d/3", some 18⟩, rules := [{ kind := .power, who := "Supervisor of New York Harbor", what := "establish dumping areas and enforce regulations under Secretary of the Army", refs := [⟨UsLaw.Usc.T33.«s441», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.200», "d/4", some 19⟩, rules := [{ kind := .duty, who := "District and Division Engineers", what := "consider navigation requirements and prevent unreasonable injury to wildlife", when := "considering dumping ground requests", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.200», "e/1", some 21⟩, rules := [{ kind := .duty, who := "District Engineer", what := "issue public notices fixing comment deadline of normally at least 30 days", when := "applications for regulations received", refs := [⟨UsLaw.Cfr.T33.«s209.200», "b", some 3⟩, ⟨UsLaw.Cfr.T33.«s209.200», "c", some 10⟩, ⟨UsLaw.Cfr.T33.«s209.200», "d", some 15⟩, ⟨UsLaw.Cfr.T33.«s209.200», "e", some 20⟩, ⟨UsLaw.Cfr.T33.«s209.200», "f", some 24⟩], quote := "" },
-        { kind := .permission, who := "District Engineer", what := "give interested parties a minimum of 10 days to present protests", cond := ["time is essential element adequately explained"], quote := "" },
-        { kind := .duty, who := "District Engineer", what := "send copy of every public notice to Chief of Engineers", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.200», "e/2", some 22⟩, rules := [{ kind := .duty, who := "District Engineer", what := "attach notice copies and recipient list to application reports", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.200», "e/3", some 23⟩, rules := [{ kind := .duty, who := "District Engineer", what := "inform Member of Congress of final action taken", cond := ["response received from Member of Congress"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.200», "f/1", some 25⟩, rules := [{ kind := .duty, who := "Chief of Engineers", what := "hold public hearings when sufficient public interest exists", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.200», "f/2", some 26⟩, rules := [{ kind := .duty, who := "District Engineer", what := "notify Division Engineer of hearing need and obtain concurrence", quote := "" },
-        { kind := .duty, who := "Corps of Engineers", what := "hold public hearings upon official request of Congress or local authorities", quote := "" }] }],
-    worded := [some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 16, some 17, some 18, some 19, some 21, some 22, some 23, some 25, some 26] }
+      { loc := ⟨UsLaw.Cfr.T33.«s401.79», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.79», "a/1", some 1⟩, rules := [{ kind := .duty, who := "foreign flagged vessel >= 300 GRT", what := "submit ENOA 96 hours before entering CIP 2", cond := ["voyage time to CIP 2 >= 96 hours"], quote := "submit an ENOA 96 hours before" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.79», "a/2", some 2⟩, rules := [{ kind := .duty, who := "foreign flagged vessel >= 300 GRT", what := "submit ENOA before departure and at least 24 hours before CIP 2", cond := ["voyage time to CIP 2 < 96 hours"], quote := "at least 24 hours before entering" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.79», "a/3", some 3⟩, rules := [{ kind := .duty, who := "foreign flagged vessel >= 300 GRT", what := "submit ENOA changes at least 12 hours before CIP 2", quote := "at least 12 hours before entering" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.79», "a/4", some 4⟩, rules := [{ kind := .procedure, who := "foreign flagged vessel >= 300 GRT", what := "submit ENOA electronically following USCG NVMC procedures", quote := "provided electronically following the USCG National" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.79», "a/5", some 5⟩, rules := [{ kind := .procedure, who := "foreign flagged vessel >= 300 GRT", what := "complete ENOA selections as specified for Seaway entry", refs := [⟨UsLaw.Cfr.T33.«s401.79», "a/5/i", some 6⟩, ⟨UsLaw.Cfr.T33.«s401.79», "a/5/ii", some 7⟩, ⟨UsLaw.Cfr.T33.«s401.79», "a/5/iii", some 8⟩], quote := "complete the ENOA correctly for Seaway" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.79», "a/5/i", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.79», "a/5/ii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.79», "a/5/iii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.79», "b", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.79», "b/1", some 10⟩, rules := [{ kind := .duty, who := "agent of foreign flagged vessel", what := "provide initial 120-hr and additional 24-hr inspection notices by email", quote := "Agents must provide the Seaway Ship" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.79», "b/2", some 11⟩, rules := [{ kind := .permission, who := "foreign flagged vessel", what := "perform self-inspection in interim season; submit report 120 hours prior", quote := "Foreign flagged vessels may be permitted" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.79», "b/3", some 12⟩, rules := [{ kind := .duty, who := "foreign flagged vessel", what := "undergo ESI or self-inspection on first transit of season", quote := "ESI or self-inspection is required on" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.79», "b/4", some 13⟩, rules := [{ kind := .duty, who := "approved inland domestic vessel", what := "submit inspection report every 2 seasons within 30 days of fit-out", quote := "submit the “Seaway Ship Inspection Report”" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.79», "b/5", some 14⟩, rules := [{ kind := .effect, who := "non-participating inland domestic vessel", what := "subject to Seaway inspection every two navigation seasons", quote := "subject to a Seaway inspection every" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.79», "b/6", some 15⟩, rules := [{ kind := .effect, who := "unapproved tug/barge combination", what := "subject to Seaway inspection prior to every transit", exc := ["provided valid round-trip inspection report"], quote := "subject to Seaway inspection prior to" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.79», "b/7", some 16⟩, rules := [{ kind := .effect, who := "tall, passenger, or unusual vessel", what := "subject to yearly Seaway ESI", quote := "subject to Seaway yearly ESI" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.79», "b/8", some 17⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
 
-noncomputable def c_s209_220 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s209.220»,
+noncomputable def c_s401_8 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.8»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s209.220», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Department of the Army", what := "undertake construction on authorized local protection works", exc := ["satisfactory assurances of local cooperation accepted", "required lands and rights-of-way made available"], refs := [⟨UsLaw.Cfr.T33.«s208.10», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.220», "b", some 1⟩, rules := [{ kind := .procedure, who := "District Engineer", what := "determine and forward proposed reservoir regulations through Division Engineer", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s401.8», "a", some 0⟩, rules := [{ kind := .permission, who := "vessel over 50 m and 2 m freeboard", what := "be equipped with landing booms", quote := "may be equipped with landing booms" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.8», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.8», "b/1", some 2⟩, rules := [{ kind := .duty, who := "vessel with landing booms", what := "equip adequate landing boom on each side", quote := "must be equipped with an adequate" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.8», "b/2", some 3⟩, rules := [{ kind := .duty, who := "vessel with landing booms", what := "comply with applicable landing boom regulations", quote := "must be in compliance with applicable" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.8», "b/3", some 4⟩, rules := [{ kind := .duty, who := "vessel crew", what := "be trained in landing booms for landing ashore", quote := "shall be adequately trained" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.8», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.8», "b/4/i", some 6⟩, rules := [{ kind := .duty, who := "vessel with landing booms", what := "have test certificates dated within 5 years onboard", quote := "test certificates for each of the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.8», "b/4/ii", some 7⟩, rules := [{ kind := .duty, who := "vessel with landing booms", what := "have training demonstration documents onboard", quote := "Documents to demonstrate appropriate training" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.8», "b/4/iii", some 8⟩, rules := [{ kind := .duty, who := "vessel with landing booms", what := "have documented tests and maintenance records onboard", quote := "Documented tests and maintenance records" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.8», "c", some 9⟩, rules := [{ kind := .power, who := "Lock personnel", what := "tie up vessels lacking or not using booms", scope := "U.S. Locks", quote := "may be tied up at the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.8», "d", some 10⟩, rules := [{ kind := .power, who := "Seaway authority", what := "delay or anchor vessels lacking or not using booms", scope := "Canadian Locks", quote := "may be delayed and/or put" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s401_80 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.80»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.80», "a", some 0⟩, rules := [{ kind := .duty, who := "master of explosive or hazardous cargo vessel", what := "report dangerous cargo nature, quantity, classification, and stowage", quote := "master of any explosive vessel or" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.80», "b", some 1⟩, rules := [{ kind := .duty, who := "master of vessel taking on dangerous cargo in Seaway", what := "report dangerous cargo details at least 4 hours prior to transit", quote := "report to the nearest Seaway station" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.80», "c", some 2⟩, rules := [{ kind := .duty, who := "vessel carrying Certain Dangerous Cargo", what := "report CDC to nearest Seaway station prior to Seaway transit", refs := [⟨UsLaw.Cfr.T33.«s160.202», "", none⟩], quote := "Vessels carrying “Certain Dangerous Cargo” (CDC)" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s401_81 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.81»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.81», "a", some 0⟩, rules := [{ kind := .duty, who := "master of vessel involved in Seaway accident", what := "report accident to Seaway station and Coast Guard or TC Marine", when := "as soon as possible before departing Seaway", quote := "master of the vessel shall report" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.81», "b", some 1⟩, rules := [{ kind := .duty, who := "master of approaching vessel involved in last-voyage accident", what := "report accident to nearest Seaway station before entering Seaway", quote := "master of the vessel shall report" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s209_230 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s209.230»,
+noncomputable def c_s401_82 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.82»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s209.230», "", none⟩, rules := [{ kind := .power, who := "Department of the Army", what := "prepare and administer recreation plans for reservoir areas", cond := ["use consistent with authorized project purposes", "use not contrary to public interest"], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s401.82», "", none⟩, rules := [{ kind := .prohibition, who := "vessel extending more than 33.5 m above water level", what := "transit Seaway before furnishing height information to nearest Seaway station", amt := "> 33.5 m", quote := "shall not transit any part of" }] }],
     worded := [none] }
 
-noncomputable def c_s209_300 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s209.300»,
+noncomputable def c_s401_83 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.83»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s209.300», "a", some 0⟩, rules := [{ kind := .procedure, who := "District Engineers", what := "submit recommended supplemental project regulations through Division Engineers", cond := ["regulations not sufficiently broad for project"], refs := [⟨UsLaw.Cfr.T33.«s208.10», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.300», "b", some 1⟩, rules := [{ kind := .other, who := "Corps of Engineers", what := "reference regulations for flood control or navigation storage", quote := "" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T33.«s401.83», "", none⟩, rules := [{ kind := .duty, who := "vessel anchoring, mooring, or tying up", what := "report position immediately and not resume voyage without permission", quote := "report its position to the traffic" }] }],
+    worded := [none] }
 
-noncomputable def c_s209_310 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s209.310»,
+noncomputable def c_s401_84 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.84»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s209.310», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.310», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "Corps of Engineers", what := "indicate submarine cables and pipelines by shaded areas", scope := "protected inland waters", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.310», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "Corps of Engineers", what := "limit cable or pipeline shaded areas to 500 feet per side", exc := ["on small scale charts lacking prominence"], amt := "500 feet", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.310», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "Corps of Engineers", what := "show installation character or ownership on nautical chart", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.310», "b", some 4⟩, rules := [{ kind := .duty, who := "District engineers", what := "furnish copies of submarine cable and pipeline permits to NOAA", refs := [⟨UsLaw.Cfr.T33.«s209.310», "a", some 0⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
+      { loc := ⟨UsLaw.Cfr.T33.«s401.84», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.84», "a", some 0⟩, rules := [{ kind := .duty, who := "master of vessel transiting Seaway", what := "immediately report safe transit impairment conditions to Seaway station", quote := "Any condition of the vessel that" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.84», "b", some 1⟩, rules := [{ kind := .duty, who := "master of vessel transiting Seaway", what := "immediately report vessel hazardous condition to Seaway station", quote := "Any hazardous condition of the vessel" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.84», "c", some 2⟩, rules := [{ kind := .duty, who := "master of vessel transiting Seaway", what := "immediately report equipment malfunction to Seaway station", quote := "Any malfunction of equipment on the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.84», "d", some 3⟩, rules := [{ kind := .duty, who := "master of vessel transiting Seaway", what := "immediately report operational equipment modification/malfunction to Seaway station", quote := "Any modification or malfunction on the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.84», "e", some 4⟩, rules := [{ kind := .duty, who := "master of vessel transiting Seaway", what := "immediately report tow control difficulty to Seaway station", quote := "Any difficulty on the part of" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.84», "f", some 5⟩, rules := [{ kind := .duty, who := "master of vessel transiting Seaway", what := "immediately report unpublished hazard, dangerous situation, or aid malfunction", quote := "Any hazard, dangerous situation or malfunctioning" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.84», "g", some 6⟩, rules := [{ kind := .duty, who := "master of vessel transiting Seaway", what := "immediately report lost anchor and precise location to Seaway station", quote := "Any loss of anchor with particulars" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.84», "h", some 7⟩, rules := [{ kind := .duty, who := "master of vessel transiting Seaway", what := "immediately report location where visibility is under one nautical mile", quote := "Any location where visibility is less" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
 
-noncomputable def c_s209_315 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s209.315»,
+noncomputable def c_s401_85 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.85»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s209.315», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.315», "a", some 0⟩, rules := [{ kind := .prohibition, who := "the public", what := "enter areas where presence causes serious accident hazards", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.315», "b", some 1⟩, rules := [{ kind := .prohibition, who := "the public", what := "enter areas where presence interferes with navigation operations", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.315», "c", some 2⟩, rules := [{ kind := .right, who := "the public", what := "access navigation works areas", exc := ["prohibited under paragraphs (a) or (b)"], refs := [⟨UsLaw.Cfr.T33.«s209.315», "a", some 0⟩, ⟨UsLaw.Cfr.T33.«s209.315», "b", some 1⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s401.85», "", none⟩, rules := [{ kind := .duty, who := "master of vessel intending to transit Seaway", what := "report conditions in § 401.84(a)-(d) prior to entering Seaway", refs := [⟨UsLaw.Cfr.T33.«s401.84», "a", some 0⟩, ⟨UsLaw.Cfr.T33.«s401.84», "b", some 1⟩, ⟨UsLaw.Cfr.T33.«s401.84», "c", some 2⟩, ⟨UsLaw.Cfr.T33.«s401.84», "d", some 3⟩], quote := "master of any vessel which intends" }] }],
+    worded := [none] }
+
+noncomputable def c_s401_86 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.86»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s401.86», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.86», "a", some 0⟩, rules := [{ kind := .power, who := "officer", what := "detain vessel causing damage to Corporation property until security provided", refs := [⟨UsLaw.Cfr.T33.«s401.86», "", none⟩], quote := "detain a vessel that causes" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.86», "b", some 1⟩, rules := [{ kind := .power, who := "officer", what := "detain vessel causing damage to goods/cargo on Corporation property until security provided", refs := [⟨UsLaw.Cfr.T33.«s401.86», "", none⟩], quote := "Damage to goods or cargo stored" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.86», "c", some 2⟩, rules := [{ kind := .power, who := "officer", what := "detain vessel causing injury to Corporation employees until security provided", refs := [⟨UsLaw.Cfr.T33.«s401.86», "", none⟩], quote := "Injury to employees of the Corporation" }] }],
     worded := [none, some 0, some 1, some 2] }
 
-noncomputable def c_s209_320 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s209.320»,
+noncomputable def c_s401_87 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.87»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s209.320», "", none⟩, rules := [{ kind := .duty, who := "Department of the Army", what := "hold confidential data furnished under nondisclosure understanding", quote := "" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T33.«s401.87», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.87», "a/1", some 1⟩, rules := [{ kind := .power, who := "an officer", what := "detain vessel", cond := ["tolls or charges levied unpaid"], quote := "officer may detain a vessel" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.87», "a/2", some 2⟩, rules := [{ kind := .power, who := "an officer", what := "detain vessel", cond := ["violation of regulations occurred"], quote := "officer may detain a vessel" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.87», "b", some 3⟩, rules := [{ kind := .duty, who := "the Corporation", what := "release vessel detained under paragraph (a)(1)", when := "unpaid tolls or charges paid", refs := [⟨UsLaw.Cfr.T33.«s401.87», "a/1", some 1⟩], quote := "shall be released when" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.87», "c", some 4⟩, rules := [{ kind := .power, who := "the Corporation", what := "release vessel detained under paragraph (a)(2)", when := "security deposited with Corporation", refs := [⟨UsLaw.Cfr.T33.«s401.87», "a/2", some 2⟩], quote := "may be released when" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.87», "d", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.87», "d/1", some 6⟩, rules := [{ kind := .power, who := "the Corporation", what := "return deposit", cond := ["deposit made under paragraph (c)"], refs := [⟨UsLaw.Cfr.T33.«s401.87», "c", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.87», "d/2", some 7⟩, rules := [{ kind := .power, who := "the Corporation", what := "hold deposit in trust as security", cond := ["deposit made under paragraph (c)"], refs := [⟨UsLaw.Cfr.T33.«s401.87», "c", some 4⟩], quote := "Hold the deposit in trust" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.87», "d/3", some 8⟩, rules := [{ kind := .power, who := "the Corporation", what := "retain deposit", cond := ["deposit made under paragraph (c)", "depositor agrees to retention"], refs := [⟨UsLaw.Cfr.T33.«s401.87», "c", some 4⟩], quote := "Retain the deposit if" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.87», "e", some 9⟩, rules := [{ kind := .right, who := "depositor", what := "bring action for recovery of deposit", refs := [⟨UsLaw.Cfr.T33.«s401.87», "c", some 4⟩], quote := "he may bring an action" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
 
-noncomputable def c_s209_325 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s209.325»,
+noncomputable def c_s401_88 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.88»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s209.325», "a", some 0⟩, rules := [{ kind := .purpose, who := "all Corps of Engineers installations", what := "use regulation for aids, chart data, and publication", quote := "This regulation prescribes the policy" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.325», "b", some 1⟩, rules := [{ kind := .duty, who := "all elements of Corps of Engineers", what := "apply this regulation", cond := ["having Civil Works responsibilities"], quote := "This regulation will be applied by" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.325», "c", some 2⟩, rules := [{ kind := .other, who := "Corps of Engineers", what := "refer to Public Law 85-480", quote := "Reference. Public Law 85-480" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.325», "d/1", some 4⟩, rules := [{ kind := .duty, who := "District Engineers", what := "consult with Coast Guard District Commander", when := "during design of improvement projects", quote := "District Engineers will consult with" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.325», "d/1/i", some 5⟩, rules := [{ kind := .duty, who := "District Engineers", what := "furnish project authorization information and project document", refs := [⟨UsLaw.Cfr.T33.«s209.325», "d/1", some 4⟩], quote := "Information as to the authorization" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.325», "d/1/ii", some 6⟩, rules := [{ kind := .duty, who := "District Engineers", what := "furnish proposed operations annually upon budget release", refs := [⟨UsLaw.Cfr.T33.«s209.325», "d/1", some 4⟩], quote := "The proposed operations on such projects" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.325», "d/1/iii", some 7⟩, rules := [{ kind := .duty, who := "District Engineers", what := "furnish plans showing final channel limits or structures", when := "at time work is undertaken", refs := [⟨UsLaw.Cfr.T33.«s209.325», "d/1", some 4⟩], quote := "Plans showing the final location" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.325», "d/2", some 8⟩, rules := [{ kind := .duty, who := "District Engineers", what := "confer and promptly inform Coast Guard District Commander", quote := "Changes in channel limits affecting navigation" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.325», "d/3", some 9⟩, rules := [{ kind := .duty, who := "District Engineers", what := "furnish Coast Guard District Commanders relevant facts immediately", quote := "District Engineers will furnish direct to" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.325», "d/4", some 10⟩, rules := [{ kind := .duty, who := "District Engineers", what := "give advance notice and accounts to Coast Guard", refs := [⟨UsLaw.Cfr.T33.«s209.325», "d/4", some 10⟩], quote := "Districts Engineers will, when practicable" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.325», "e/1", some 12⟩, rules := [{ kind := .duty, who := "District Engineer", what := "install and maintain temporary markers pending Coast Guard aids", quote := "necessary temporary markers, such as ranges" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.325», "e/2", some 13⟩, rules := [{ kind := .duty, who := "District Engineers", what := "notify Coast Guard District Commander of established/discontinued aids", exc := ["temporary, unimportant, or ferry/shallow markings"], quote := "District Engineers will notify the Coast" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.325», "e/3", some 14⟩, rules := [{ kind := .duty, who := "District Engineers", what := "ensure aids do not conflict and confer with Commander", quote := "District Engineers should see that they" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.325», "e/4", some 15⟩, rules := [{ kind := .duty, who := "Coast Guard District Commander", what := "furnish reporting forms upon request", quote := "blank forms for reporting information regarding" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.325», "e/5", some 16⟩, rules := [{ kind := .duty, who := "Corps of Engineers", what := "report marker information and avoid misleading general navigation", quote := "Care will be exercised to see" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.325», "f/1", some 18⟩, rules := [{ kind := .duty, who := "Corps of Engineers", what := "paint Corps dredging buoys white with light green tops", quote := "Corps buoys will be painted white" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.325», "f/2", some 19⟩, rules := [{ kind := .duty, who := "Corps of Engineers", what := "make prior arrangements with Coast Guard for special markings", quote := "prior arrangements will be made with" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.325», "g/1", some 21⟩, rules := [{ kind := .duty, who := "District Engineers", what := "report channel conditions promptly using standard tabular forms", quote := "report the channel conditions promptly, using" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.325», "g/2", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.325», "g/2/i", some 23⟩, rules := [{ kind := .duty, who := "District Engineers", what := "include NAD 27 or State Plane grids on drawings", refs := [⟨UsLaw.Cfr.T33.«s209.325», "g/2", some 22⟩], quote := "Either NAD 27 or State Plane" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.325», "g/2/ii", some 24⟩, rules := [{ kind := .duty, who := "District Engineers", what := "include plots of aid positions on channel drawings", refs := [⟨UsLaw.Cfr.T33.«s209.325», "g/2", some 22⟩], quote := "Plots of the positions of aids" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.325», "g/2/iii", some 25⟩, rules := [{ kind := .duty, who := "District Engineers", what := "include written notations of fixed aid coordinates on drawings", refs := [⟨UsLaw.Cfr.T33.«s209.325», "g/2", some 22⟩], quote := "Written notations of the coordinates in" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.325», "g/3", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.325», "g/3/i", some 27⟩, rules := [{ kind := .procedure, who := "District Engineers", what := "use ENG Form 4020-R for channels 400+ feet wide", refs := [⟨UsLaw.Cfr.T33.«s209.325», "g/3", some 26⟩], quote := "For channels 400 feet wide and" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.325», "g/3/ii", some 28⟩, rules := [{ kind := .procedure, who := "District Engineers", what := "use ENG Form 4021-R for channels 100-400 feet wide", refs := [⟨UsLaw.Cfr.T33.«s209.325», "g/3", some 26⟩], quote := "For channels 100 to 400" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.325», "g/3/iii", some 29⟩, rules := [{ kind := .procedure, who := "District Engineers", what := "report controlling depths based on 80 percent project width", exc := ["project depth under 10 feet except inlets"], refs := [⟨UsLaw.Cfr.T33.«s209.325», "g/3", some 26⟩], quote := "report controlling depths only based on" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.325», "g/4", some 30⟩, rules := [{ kind := .duty, who := "District Engineers", what := "amplify depth tabulations and describe localized irregular project areas", quote := "The tabulations of depths should be" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.325», "g/5", some 31⟩, rules := [{ kind := .duty, who := "District Engineers", what := "report channel conditions, shoaling, and operations simultaneously without delay", quote := "necessary measures will be taken to" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.325», "g/6", some 32⟩, rules := [{ kind := .duty, who := "District Engineers", what := "send prompt chart correction information and data to agencies", quote := "send to both offices promptly, as" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.325», "g/7", some 33⟩, rules := [{ kind := .duty, who := "District Engineers", what := "send survey tracing prints direct to DMA and NOS", quote := "a print of each tracing will" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.325», "g/8", some 34⟩, rules := [{ kind := .duty, who := "District Engineers", what := "issue bulletins or notices on operations to regular users", cond := ["considered necessary"], quote := "brought to the attention of vessel" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.325», "h", some 35⟩, rules := [{ kind := .duty, who := "District Engineers", what := "submit numbered special reports promptly concerning navigation changes", quote := "Changes affecting navigation will be made" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.325», "h/i/1", some 37⟩, rules := [{ kind := .power, who := "Chief of Engineers", what := "publish pamphlets, maps, and brochures on Civil Works", quote := "authorizes the Chief of Engineers to" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.325», "h/i/2", some 38⟩, rules := [{ kind := .power, who := "Chief of Engineers", what := "sell publications and charge not less than reproduction cost", quote := "authorizes the Chief of Engineers to provide" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.325», "h/i/3", some 39⟩, rules := [{ kind := .power, who := "District Engineers", what := "publish and sell authorized Civil Works materials", quote := "District Engineers are authorized to publish" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.325», "h/i/4", some 40⟩, rules := [{ kind := .duty, who := "Corps of Engineers", what := "state survey dates and print required disclaimer notation", when := "on condition survey maps distributed publicly", quote := "Condition survey maps or charts, sold" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 18, some 19, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 37, some 38, some 39, some 40] }
+      { loc := ⟨UsLaw.Cfr.T33.«s401.88», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.88», "a/1", some 1⟩, rules := [{ kind := .power, who := "the Corporation", what := "direct seizure and sale of vessel or cargo", cond := ["tolls and charges unpaid after reasonable time"], scope := "court order required", refs := [⟨UsLaw.Cfr.T33.«s401.87», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.88», "a/2", some 2⟩, rules := [{ kind := .power, who := "the Corporation", what := "direct seizure and sale of vessel or cargo", cond := ["fine or penalty unpaid after reasonable time"], scope := "court order required", refs := [⟨UsLaw.Cfr.T33.«s401.87», "a", some 0⟩], quote := "Corporation may direct that" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.88», "b", some 3⟩, rules := [{ kind := .power, who := "the Corporation", what := "sell seized vessel or cargo", when := "after reasonable notice given to representative", refs := [⟨UsLaw.Cfr.T33.«s401.88», "a/1", some 1⟩, ⟨UsLaw.Cfr.T33.«s401.88», "a/2", some 2⟩], quote := "Corporation may, after giving" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.88», "c", some 4⟩, rules := [{ kind := .duty, who := "the Corporation", what := "deduct costs and tolls or fine and pay balance", refs := [⟨UsLaw.Cfr.T33.«s401.88», "b", some 3⟩, ⟨UsLaw.Cfr.T33.«s401.88», "c/1", some 5⟩, ⟨UsLaw.Cfr.T33.«s401.88», "c/2", some 6⟩], quote := "shall be deducted from the proceeds" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.88», "c/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.88», "c/2", some 6⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s209_335 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s209.335»,
+noncomputable def c_s401_89 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.89»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s209.335», "a", some 0⟩, rules := [{ kind := .duty, who := "Corps of Engineers", what := "publish general notice of proposed rulemaking in Federal Register", exc := ["military/personnel functions, interpretative rules, or good cause"], refs := [⟨UsLaw.Usc.T5.«s553», "", none⟩], quote := "requires publication of general notice of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.335», "b", some 1⟩, rules := [{ kind := .duty, who := "Corps of Engineers", what := "include proceeding details, authority, and terms in notice", quote := "General notice of proposed rule making" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T33.«s401.89», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.89», "a/1", some 1⟩, rules := [{ kind := .power, who := "an officer", what := "refuse vessel transit", cond := ["vessel not equipped per rules"], scope := "Canadian waters of Seaway", refs := [⟨UsLaw.Cfr.T33.«s401.5», "", none⟩, ⟨UsLaw.Cfr.T33.«s401.19», "", none⟩, ⟨UsLaw.Cfr.T33.«p401/app-Schedule-I-to-Subpart-A-of-Part-401», "", none⟩], quote := "officer may refuse to allow" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.89», "a/2", some 2⟩, rules := [{ kind := .power, who := "an officer", what := "refuse vessel transit", cond := ["vessel condition prevents safe or expeditious transit"], quote := "officer may refuse to allow" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.89», "a/3", some 3⟩, rules := [{ kind := .power, who := "an officer", what := "refuse vessel transit", cond := ["vessel manned with incompetent or inadequate crew"], quote := "officer may refuse to allow" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.89», "a/4", some 4⟩, rules := [{ kind := .power, who := "an officer", what := "refuse vessel transit", cond := ["vessel violates safety, flag, or class rules"], quote := "officer may refuse to allow" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.89», "b", some 5⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s209_340 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s209.340»,
+noncomputable def c_s401_9 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.9»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s209.340», "a", some 0⟩, rules := [{ kind := .purpose, who := "Corps of Engineers", what := "define policies and procedures for laboratory testing services", quote := "The purpose of this section is" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.340», "b", some 1⟩, rules := [{ kind := .other, who := "Corps of Engineers", what := "regulation applies to Divisions, Districts, and Sedimentation Project", quote := "This regulation applies to Corps of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.340», "c/1", some 3⟩, rules := [{ kind := .other, who := "Corps of Engineers", what := "refer to AR 37-20", quote := "AR 37-20." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.340», "c/2", some 4⟩, rules := [{ kind := .other, who := "Corps of Engineers", what := "refer to AR 37-27", quote := "AR 37-27." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.340», "c/3", some 5⟩, rules := [{ kind := .other, who := "Corps of Engineers", what := "refer to ER 1-1-6", quote := "ER 1-1-6." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.340», "c/4", some 6⟩, rules := [{ kind := .other, who := "Corps of Engineers", what := "refer to ER 10-1-3, Appendix XIII", quote := "ER 10-1-3, Appendix XIII." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.340», "c/5", some 7⟩, rules := [{ kind := .other, who := "Corps of Engineers", what := "refer to ER 1110-1-8100", quote := "ER 1110-1-8100." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.340», "c/6", some 8⟩, rules := [{ kind := .other, who := "Corps of Engineers", what := "refer to ER 1140-2-303", quote := "ER 1140-2-303." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.340», "d", some 9⟩, rules := [{ kind := .permission, who := "Corps of Engineers", what := "perform laboratory investigations and materials testing for others", refs := [⟨UsLaw.Cfr.T33.«s209.340», "f", some 21⟩], quote := "laboratory investigations and materials testing may" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.340», "d/1", some 10⟩, rules := [{ kind := .duty, who := "Corps of Engineers", what := "perform testing work on a cost reimbursable basis", refs := [⟨UsLaw.Cfr.T33.«s209.340», "d", some 9⟩], quote := "The work will be performed on" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.340», "d/2", some 11⟩, rules := [{ kind := .duty, who := "Corps of Engineers", what := "require certification of commercial unavailability before performing work", refs := [⟨UsLaw.Cfr.T33.«s209.340», "d", some 9⟩], quote := "Work may be performed for State" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.340», "d/3", some 12⟩, rules := [{ kind := .duty, who := "Corps of Engineers", what := "ensure testing work does not interfere with essential missions", refs := [⟨UsLaw.Cfr.T33.«s209.340», "d", some 9⟩], quote := "Performance of the work will not" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.340», "d/4", some 13⟩, rules := [{ kind := .duty, who := "Corps of Engineers", what := "ensure testing work requires no permanent staff increases", refs := [⟨UsLaw.Cfr.T33.«s209.340», "d", some 9⟩], quote := "not require an increase in the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.340», "d/5", some 14⟩, rules := [{ kind := .duty, who := "Corps of Engineers", what := "ensure testing work requires no normal facility expansion", refs := [⟨UsLaw.Cfr.T33.«s209.340», "d", some 9⟩], quote := "not require expansion of normal facilities" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.340», "d/6", some 15⟩, rules := [{ kind := .duty, who := "Corps of Engineers", what := "ensure work is within authorized laboratory activities scope", refs := [⟨UsLaw.Cfr.T33.«s209.340», "d", some 9⟩], quote := "The work is within the scope" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.340», "d/7", some 16⟩, rules := [{ kind := .duty, who := "Corps of Engineers", what := "ensure performance is not adverse to public interest", refs := [⟨UsLaw.Cfr.T33.«s209.340», "d", some 9⟩], quote := "will not be adverse to the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.340», "d/8", some 17⟩, rules := [{ kind := .duty, who := "Corps of Engineers", what := "obtain non-litigation, non-promotional certification prior to testing", refs := [⟨UsLaw.Cfr.T33.«s209.340», "d", some 9⟩], quote := "written certification will be obtained from" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.340», "e", some 18⟩, rules := [{ kind := .duty, who := "Corps of Engineers", what := "obtain reimbursement and deposits in advance with surcharge", amt := "15 percent", refs := [⟨UsLaw.Cfr.T33.«s209.340», "e/i", some 19⟩, ⟨UsLaw.Cfr.T33.«s209.340», "e/ii", some 20⟩], quote := "Reimbursement for work for the Department" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.340», "e/i", some 19⟩, rules := [{ kind := .exemption, who := "foreign governments and private concerns", what := "exempt from 15 percent surcharge", cond := ["principal support derives from Federal funds"], refs := [⟨UsLaw.Cfr.T33.«s209.340», "e", some 18⟩], quote := "When the final product will directly" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.340», "e/ii", some 20⟩, rules := [{ kind := .exemption, who := "foreign governments and private concerns", what := "exempt from 15 percent surcharge", cond := ["exception approved by HQDA for direct benefit"], refs := [⟨UsLaw.Cfr.T33.«s209.340», "e", some 18⟩], quote := "Where an exception is granted based" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.340», "f", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.340», "f/1", some 22⟩, rules := [{ kind := .power, who := "Division Engineers", what := "approve laboratory work within dollar limits", amt := "$15,000 or $5,000", quote := "Division Engineers are delegated the authority" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.340», "f/2", some 23⟩, rules := [{ kind := .power, who := "Division and District Engineers", what := "approve hydraulic laboratory work within Division Materials limits", refs := [⟨UsLaw.Cfr.T33.«s209.340», "f/1", some 22⟩], quote := "Division Engineers and District Engineers operating" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.340», "f/3", some 24⟩, rules := [{ kind := .power, who := "District Engineer, St. Paul", what := "perform equipment work and approve testing within dollar limits", amt := "$5,000 or $15,000", quote := "District Engineer, St. Paul is authorized" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.340», "g", some 25⟩, rules := [{ kind := .duty, who := "Corps of Engineers", what := "submit final reports to sponsor, HQDA, and DDC", quote := "Final reports of results will be" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
+      { loc := ⟨UsLaw.Cfr.T33.«s401.9», "a", some 0⟩, rules := [{ kind := .duty, who := "self-propelled vessel over 20 m LOA", what := "be equipped with two VHF radios", exc := ["pleasure craft under 20.0 m"], quote := "shall be equipped with two VHF" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.9», "a/1", some 1⟩, rules := [{ kind := .duty, who := "any communicator", what := "communicate on applicable VHF frequency", quote := "All communications shall be on the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.9», "a/2", some 2⟩, rules := [{ kind := .effect, who := "Traffic Control Center communications", what := "communications may be recorded", quote := "may be recorded for quality assurance" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.9», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.9», "b/1", some 4⟩, rules := [{ kind := .duty, who := "vessel radio transmitter", what := "have power output to communicate from 48 km", quote := "Have sufficient power output" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.9», "b/2", some 5⟩, rules := [{ kind := .duty, who := "vessel radio transmitter", what := "operate from wheelhouse on specified channels", quote := "Be fitted to operate from the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.9», "c", some 6⟩, rules := [{ kind := .duty, who := "vessel", what := "service compass error over 2 degrees and report", quote := "must be serviced prior to transiting" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s209_345 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s209.345»,
+noncomputable def c_s401_90 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s401.90»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s209.345», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.345», "a", some 0⟩, rules := [{ kind := .purpose, who := "Corps of Engineers", what := "regulate reimbursement for advance non-Federal project construction", quote := "gives general instructions on use" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.345», "b", some 1⟩, rules := [{ kind := .other, who := "field operating agencies", what := "regulation applies to Civil Works responsibilities", scope := "all field operating agencies having Civil Works responsibilities", quote := "applies to all field operating agencies" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.345», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.345», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.345», "c/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.345», "c/4", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.345», "c/5", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.345», "c/6", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.345», "d/1", some 10⟩, rules := [{ kind := .duty, who := "Corps of Engineers", what := "restrict use of section 215 authority", exc := ["d/1/i", "d/1/ii", "d/1/iii", "d/1/iv", "d/1/v"], refs := [⟨UsLaw.Cfr.T33.«s209.345», "d/1/i", some 11⟩, ⟨UsLaw.Cfr.T33.«s209.345», "d/1/ii", some 12⟩, ⟨UsLaw.Cfr.T33.«s209.345», "d/1/iii", some 13⟩, ⟨UsLaw.Cfr.T33.«s209.345», "d/1/iv", some 14⟩, ⟨UsLaw.Cfr.T33.«s209.345», "d/1/v", some 15⟩], quote := "restrict the use of this authority" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.345», "d/1/i", some 11⟩, rules := [{ kind := .other, who := "non-Federal work", what := "be separately useful or integral part thereof", quote := "will be separately useful" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.345», "d/1/ii", some 12⟩, rules := [{ kind := .other, who := "non-Federal entity", what := "not create a potential hazard", quote := "will not create a potential hazard" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.345», "d/1/iii", some 13⟩, rules := [{ kind := .other, who := "proposal approval", what := "be in the general public interest", quote := "will be in the general public interest" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.345», "d/1/iv", some 14⟩, rules := [{ kind := .other, who := "reimbursement or credit", what := "require commencement after authorization and agreement execution", quote := "Only work commenced after project authorization" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.345», "d/1/v", some 15⟩, rules := [{ kind := .other, who := "proposed reimbursement", what := "not exceed estimated reduction in Federal expenditures", quote := "Proposed reimbursement will not exceed the amount" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.345», "d/2", some 16⟩, rules := [{ kind := .duty, who := "Chief of Engineers", what := "inform Secretary and Appropriations Subcommittees of proposed arrangements", when := "before finally approving section 215 agreement", quote := "Chief of Engineers will inform the Secretary" },
-        { kind := .prohibition, who := "Chief of Engineers", what := "sign agreement", exc := ["Secretarial and Committee concurrences are obtained"], quote := "will not sign an agreement until" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.345», "d/3", some 17⟩, rules := [{ kind := .prohibition, who := "Corps of Engineers", what := "use section 215 authority to circumvent Congressional intent", quote := "will not be used where it" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.345», "d/4", some 18⟩, rules := [{ kind := .duty, who := "agreement", what := "call for reimbursement or credit only when funds appropriated and allocated | until: allotment established and firm procedures established", quote := "shall call for reimbursement, or for credit" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.345», "d/5", some 19⟩, rules := [{ kind := .duty, who := "non-Federal entity", what := "develop design memorandum, engineering plans, and specifications", quote := "non-Federal entity will normally be required" },
-        { kind := .power, who := "District Engineer", what := "provide engineering services with advanced non-Federal funds", cond := ["impracticable to obtain services elsewhere"], refs := [⟨UsLaw.Cfr.T33.«s209.345», "e/2", some 24⟩], quote := "may provide engineering services with funds advanced" },
-        { kind := .effect, who := "engineering and overhead costs", what := "include in the reimbursement agreement", quote := "will be part of the reimbursement agreement" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.345», "d/6", some 20⟩, rules := [{ kind := .duty, who := "agreement", what := "include required local cooperation items", refs := [⟨UsLaw.Usc.T42.«s1962d–5b», "", none⟩], quote := "shall include local cooperation items required" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.345», "d/7", some 21⟩, rules := [{ kind := .exemption, who := "small projects under listed authorities", what := "exempt from section 215 reimbursement", refs := [⟨UsLaw.Usc.T33.«s577», "", none⟩, ⟨UsLaw.Usc.T33.«s701s», "", none⟩, ⟨UsLaw.Usc.T33.«s426g», "", none⟩, ⟨UsLaw.Usc.T33.«s701r», "", none⟩], quote := "is not applicable to small projects" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.345», "e/1", some 23⟩, rules := [{ kind := .procedure, who := "non-Federal entities", what := "confer with District Engineer and submit written proposal", quote := "should confer with the District Engineer" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.345», "e/2", some 24⟩, rules := [{ kind := .permission, who := "draft agreement", what := "propose Corps accomplish work via advanced non-Federal funds", cond := ["planning funds unavailable and local preparation impractical"], quote := "draft agreement may propose that this" },
-        { kind := .duty, who := "draft agreement", what := "set forth proposed advances of funds for enumerated purposes", quote := "will be clearly set forth in" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.345», "e/3", some 25⟩, rules := [{ kind := .procedure, who := "District Engineer", what := "submit unsigned draft agreement to OCE", quote := "District Engineer will submit for review" },
-        { kind := .duty, who := "Corps of Engineers", what := "prepare all agreements for signature of Chief of Engineers", quote := "All agreements will be prepared for" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.345», "e/4", some 26⟩, rules := [{ kind := .procedure, who := "District Engineer", what := "negotiate final agreement after receiving required changes from Chief", quote := "will negotiate a final agreement with" },
-        { kind := .procedure, who := "District Engineer", what := "forward three signed copies to HQDA", when := "after non-Federal entity signs agreement", quote := "will forward three copies to HQDA" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.345», "e/5", some 27⟩, rules := [{ kind := .procedure, who := "District Engineer", what := "transmit signed agreement to non-Federal entity", when := "upon receipt of executed agreement from OCE", quote := "will transmit the signed agreement to" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.345», "e/6", some 28⟩, rules := [{ kind := .procedure, who := "Division Engineer", what := "review design memorandum and submit to OCE with recommendations", cond := ["design memorandum meets criteria in paragraph (d)(1)"], refs := [⟨UsLaw.Cfr.T33.«s209.345», "d/1", some 10⟩], quote := "will review the (partial) design memorandum" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.345», "e/7", some 29⟩, rules := [{ kind := .power, who := "Division Engineer", what := "approve plans and specifications", quote := "Division Engineer will approve plans" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.345», "e/8", some 30⟩, rules := [{ kind := .procedure, who := "non-Federal entity", what := "award contract", quote := "non-Federal entity will award contract" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.345», "e/9", some 31⟩, rules := [{ kind := .duty, who := "District Engineer", what := "conduct periodic and final inspections", quote := "District Engineer will conduct periodic" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.345», "e/10", some 32⟩, rules := [{ kind := .duty, who := "District Engineer", what := "certify cost data and agreement compliance", when := "upon completion of local work", quote := "District Engineer will certify the cost" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.345», "f", some 33⟩, rules := [{ kind := .procedure, who := "Corps of Engineers", what := "follow general format presented in paragraph (c)(6)", refs := [⟨UsLaw.Cfr.T33.«s209.345», "c/6", some 8⟩], quote := "should follow the general format" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.345», "f/1", some 34⟩, rules := [{ kind := .duty, who := "agreement", what := "expire 3 years after execution if work not commenced", quote := "Expire 3 years after the date" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.345», "f/2", some 35⟩, rules := [{ kind := .duty, who := "agreement", what := "state reasonable time allowed for completion", quote := "State the time allowed for completion" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.345», "f/3", some 36⟩, rules := [{ kind := .duty, who := "agreement", what := "fully describe work and specify manner of execution", quote := "Fully describe the work to be" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.345», "f/4", some 37⟩, rules := [{ kind := .duty, who := "agreement", what := "specify Federal reimbursement will not exceed $1,000,000", amt := "<= $1,000,000", quote := "reimbursement by the Federal Government will" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.345», "f/5", some 38⟩, rules := [{ kind := .duty, who := "agreement", what := "provide for design, plans, and specifications review", quote := "Provide for necessary review of designs" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.345», "f/6", some 39⟩, rules := [{ kind := .duty, who := "agreement", what := "provide for contract review and work inspection", quote := "Provide for examination and review" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.345», "f/7", some 40⟩, rules := [{ kind := .duty, who := "agreement", what := "state reimbursement determination basis and provide for final adjustment", quote := "State fully the basis on which" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.345», "f/8", some 41⟩, rules := [{ kind := .duty, who := "agreement", what := "state reimbursement depends on appropriations without priority precedence", quote := "State that such reimbursement shall depend" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.345», "f/9", some 42⟩, rules := [{ kind := .duty, who := "agreement", what := "specify reimbursement applies only to post-execution work", quote := "Specify that reimbursement or credit for" },
-        { kind := .definition, who := "work", what := "advance engineering, design, and actual construction", quote := "term “work” shall include advance engineering" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.345», "f/10", some 43⟩, rules := [{ kind := .duty, who := "agreement", what := "state agreement does not commit US to reimbursement", cond := ["project not undertaken or modified"], quote := "State that the agreement is not" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.345», "f/11", some 44⟩, rules := [{ kind := .duty, who := "agreement", what := "contain applicable equal employment clauses", quote := "Contain applicable equal employment clauses" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.345», "g/1", some 46⟩, rules := [{ kind := .permission, who := "non-Federal entity", what := "receive reimbursement by cash, contribution reductions, or combination", quote := "may be reimbursed by a payment" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.345», "g/2", some 47⟩, rules := [{ kind := .effect, who := "amount of reimbursement", what := "equal approved expenditures for otherwise Federal work", refs := [⟨UsLaw.Cfr.T33.«s209.345», "f/7", some 40⟩, ⟨UsLaw.Cfr.T33.«s209.345», "f/10", some 43⟩], quote := "shall equal the approved expenditures made" },
-        { kind := .effect, who := "amount of reimbursement", what := "capped at estimated reduction in Federal expenditure", quote := "will not exceed, however, the amount" }] }],
-    worded := [none, some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 46, some 47] }
-
-noncomputable def c_s209_50 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s209.50»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s209.50», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "Mississippi River Commission", what := "open meetings to public observation and afford decisionmaking information", refs := [⟨UsLaw.Usc.T5.«s552b», "", none⟩], quote := "The purpose of this regulation is to" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.50», "a/2", some 2⟩, rules := [{ kind := .right, who := "public", what := "participate in Commission deliberations only as specifically provided in notices", quote := "Public observation of Mississippi River Commission meetings" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.50», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.50», "b/1", some 4⟩, rules := [{ kind := .definition, who := "Commission", what := "The Mississippi River Commission", quote := "Commission means The Mississippi River Commission." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.50», "b/2", some 5⟩, rules := [{ kind := .definition, who := "President", what := "the duly appointed President and Executive Officer of the Commission", quote := "President means the duly appointed President and" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.50», "b/3", some 6⟩, rules := [{ kind := .definition, who := "Commissioner", what := "a duly appointed member of the Commission", quote := "Commissioner means a duly appointed member of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.50», "b/4", some 7⟩, rules := [{ kind := .definition, who := "Secretary", what := "the Secretary of the Commission", quote := "Secretary means the Secretary of the Commission." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.50», "b/5", some 8⟩, rules := [{ kind := .definition, who := "Chief Legal Officer", what := "the Division Counsel or acting Division Counsel of LMVD", quote := "Chief Legal Officer means the Division Counsel" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.50», "b/6", some 9⟩, rules := [{ kind := .definition, who := "Meeting", what := "deliberations of majority of Commissioners determining official business", exc := ["b/6/i", "b/6/ii", "b/6/iii", "b/6/iv"], refs := [⟨UsLaw.Cfr.T33.«s209.50», "b/6/i", some 10⟩, ⟨UsLaw.Cfr.T33.«s209.50», "b/6/ii", some 11⟩, ⟨UsLaw.Cfr.T33.«s209.50», "b/6/iii", some 12⟩, ⟨UsLaw.Cfr.T33.«s209.50», "b/6/iv", some 13⟩], quote := "Meeting means the deliberations of at least" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.50», "b/6/i", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.50», "b/6/ii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.50», "b/6/iii", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.50», "b/6/iv", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.50», "c/1", some 15⟩, rules := [{ kind := .duty, who := "Mississippi River Commission", what := "hold meetings at Vicksburg Mississippi except on inspection trip boats", scope := "Vicksburg, Mississippi", quote := "The meetings of the Commission, except those" },
-        { kind := .power, who := "President", what := "fix meeting times and cause due notice to members and public", quote := "The time of such meetings shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.50», "c/2", some 16⟩, rules := [{ kind := .duty, who := "President", what := "prepare detailed agenda after consultation with Commissioners", quote := "The President shall, after consultation with the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.50», "d/1", some 18⟩, rules := [{ kind := .duty, who := "Secretary", what := "issue public announcement stating time and place at least one week prior", when := "at least one week before meeting", quote := "the Secretary shall issue a public announcement" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.50», "ii", some 19⟩, rules := [{ kind := .duty, who := "Secretary", what := "issue public announcements including required details and media releases", quote := "Lists the agenda items or subjects to" },
-        { kind := .exemption, who := "Secretary", what := "one-week public notice requirement inapplicable upon recorded majority vote", cond := ["majority determines Commission business requires earlier meeting"], quote := "The one-week period for public notice" },
-        { kind := .duty, who := "Secretary", what := "publicly announce unforeseen time or place changes at earliest practicable time", quote := "the Secretary will publicly announce such change" },
-        { kind := .power, who := "Mississippi River Commission", what := "change subject matter or open/close determination by recorded majority vote", cond := ["majority votes business requires and no earlier announcement possible"], quote := "only if: (i) A majority of" },
-        { kind := .duty, who := "Secretary", what := "submit notice of meeting and changes for publication in Federal Register", quote := "shall be submitted for publication in the" },
-        { kind := .duty, who := "Mississippi River Commission", what := "open all meetings to public unless meeting meets specific disclosure exceptions", exc := ["ii/i", "ii/ii", "ii/iii", "ii/iv", "ii/v", "ii/vi", "ii/vii", "ii/viii", "ii/ix"], refs := [⟨UsLaw.Cfr.T33.«s209.50», "ii/i", some 20⟩, ⟨UsLaw.Cfr.T33.«s209.50», "ii/ii", some 21⟩, ⟨UsLaw.Cfr.T33.«s209.50», "ii/iii", some 22⟩, ⟨UsLaw.Cfr.T33.«s209.50», "ii/iv", some 23⟩, ⟨UsLaw.Cfr.T33.«s209.50», "ii/v", some 24⟩, ⟨UsLaw.Cfr.T33.«s209.50», "ii/vi", some 25⟩, ⟨UsLaw.Cfr.T33.«s209.50», "ii/vii", some 26⟩, ⟨UsLaw.Cfr.T33.«s209.50», "ii/viii", some 27⟩, ⟨UsLaw.Cfr.T33.«s209.50», "ii/ix", some 28⟩], quote := "All Commission meetings shall be open to" },
-        { kind := .duty, who := "Mississippi River Commission", what := "consider whether public interest requires meeting open or information released", quote := "the Commission shall consider and determine whether" },
-        { kind := .duty, who := "Mississippi River Commission", what := "vote by recorded vote on closing upon member request after affected request", refs := [⟨UsLaw.Cfr.T33.«s209.50», "ii/v", some 24⟩, ⟨UsLaw.Cfr.T33.«s209.50», "ii/vi", some 25⟩, ⟨UsLaw.Cfr.T33.«s209.50», "ii/vii", some 26⟩], quote := "shall vote by recorded vote whether to" },
-        { kind := .power, who := "Mississippi River Commission", what := "close portion or withhold info only by vote of majority of membership", refs := [⟨UsLaw.Cfr.T33.«s209.50», "ii/i", some 20⟩, ⟨UsLaw.Cfr.T33.«s209.50», "ii/ii", some 21⟩, ⟨UsLaw.Cfr.T33.«s209.50», "ii/iii", some 22⟩, ⟨UsLaw.Cfr.T33.«s209.50», "ii/iv", some 23⟩, ⟨UsLaw.Cfr.T33.«s209.50», "ii/v", some 24⟩, ⟨UsLaw.Cfr.T33.«s209.50», "ii/vi", some 25⟩, ⟨UsLaw.Cfr.T33.«s209.50», "ii/vii", some 26⟩, ⟨UsLaw.Cfr.T33.«s209.50», "ii/viii", some 27⟩, ⟨UsLaw.Cfr.T33.«s209.50», "ii/ix", some 28⟩], quote := "shall be taken only when a majority" },
-        { kind := .procedure, who := "Mississippi River Commission", what := "take separate recorded votes for closing and withholding info with no proxies", quote := "A separate recorded vote of the Commission" },
-        { kind := .duty, who := "Mississippi River Commission", what := "make copy of vote and closing explanation publicly available within one day", when := "within one day of vote", quote := "Within one day of any vote taken" },
-        { kind := .duty, who := "Chief Legal Officer", what := "publicly certify meeting may be closed and state relevant exemptive provisions", refs := [⟨UsLaw.Cfr.T33.«s209.50», "ii/i", some 20⟩, ⟨UsLaw.Cfr.T33.«s209.50», "ii/ii", some 21⟩, ⟨UsLaw.Cfr.T33.«s209.50», "ii/iii", some 22⟩, ⟨UsLaw.Cfr.T33.«s209.50», "ii/iv", some 23⟩, ⟨UsLaw.Cfr.T33.«s209.50», "ii/v", some 24⟩, ⟨UsLaw.Cfr.T33.«s209.50», "ii/vi", some 25⟩, ⟨UsLaw.Cfr.T33.«s209.50», "ii/vii", some 26⟩, ⟨UsLaw.Cfr.T33.«s209.50», "ii/viii", some 27⟩, ⟨UsLaw.Cfr.T33.«s209.50», "ii/ix", some 28⟩], quote := "the Chief Legal Officer of the Commission" },
-        { kind := .duty, who := "Mississippi River Commission", what := "retain legal certification and presiding officer statement in Commission files", quote := "shall be retained in the Commission files." },
-        { kind := .duty, who := "Secretary", what := "maintain transcript or recording, presiding officer statement, and legal certification", refs := [⟨UsLaw.Cfr.T33.«s209.50», "ii/i", some 20⟩, ⟨UsLaw.Cfr.T33.«s209.50», "ii/ii", some 21⟩, ⟨UsLaw.Cfr.T33.«s209.50», "ii/iii", some 22⟩, ⟨UsLaw.Cfr.T33.«s209.50», "ii/iv", some 23⟩, ⟨UsLaw.Cfr.T33.«s209.50», "ii/v", some 24⟩, ⟨UsLaw.Cfr.T33.«s209.50», "ii/vi", some 25⟩, ⟨UsLaw.Cfr.T33.«s209.50», "ii/vii", some 26⟩, ⟨UsLaw.Cfr.T33.«s209.50», "ii/viii", some 27⟩, ⟨UsLaw.Cfr.T33.«s209.50», "ii/ix", some 28⟩], quote := "The Secretary shall maintain in the official" },
-        { kind := .duty, who := "Mississippi River Commission", what := "retain records at least two years or one year following matter conclusion", when := "at least 2 years or 1 year after conclusion", quote := "shall be retained for at least two years" },
-        { kind := .duty, who := "Secretary", what := "make meeting records promptly available to public except withheld information", refs := [⟨UsLaw.Cfr.T33.«s209.50», "ii/i", some 20⟩, ⟨UsLaw.Cfr.T33.«s209.50», "ii/ii", some 21⟩, ⟨UsLaw.Cfr.T33.«s209.50», "ii/iii", some 22⟩, ⟨UsLaw.Cfr.T33.«s209.50», "ii/iv", some 23⟩, ⟨UsLaw.Cfr.T33.«s209.50», "ii/v", some 24⟩, ⟨UsLaw.Cfr.T33.«s209.50», "ii/vi", some 25⟩, ⟨UsLaw.Cfr.T33.«s209.50», "ii/vii", some 26⟩, ⟨UsLaw.Cfr.T33.«s209.50», "ii/viii", some 27⟩, ⟨UsLaw.Cfr.T33.«s209.50», "ii/ix", some 28⟩], quote := "All records required to be maintained in" },
-        { kind := .procedure, who := "public", what := "inspect records at headquarters at 1400 Walnut Street, Vicksburg, Mississippi", scope := "1400 Walnut Street, Vicksburg, Mississippi", quote := "Public inspection of such records shall take" },
-        { kind := .duty, who := "Secretary", what := "provide copies of required records upon request at actual cost", refs := [⟨UsLaw.Cfr.T33.«s209.50», "ii/i", some 20⟩, ⟨UsLaw.Cfr.T33.«s209.50», "ii/ii", some 21⟩, ⟨UsLaw.Cfr.T33.«s209.50», "ii/iii", some 22⟩, ⟨UsLaw.Cfr.T33.«s209.50», "ii/iv", some 23⟩, ⟨UsLaw.Cfr.T33.«s209.50», "ii/v", some 24⟩, ⟨UsLaw.Cfr.T33.«s209.50», "ii/vi", some 25⟩, ⟨UsLaw.Cfr.T33.«s209.50», "ii/vii", some 26⟩, ⟨UsLaw.Cfr.T33.«s209.50», "ii/viii", some 27⟩, ⟨UsLaw.Cfr.T33.«s209.50», "ii/ix", some 28⟩], quote := "The Secretary shall provide (subject to withholding" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.50», "ii/i", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.50», "ii/ii", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.50», "ii/iii", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.50», "ii/iv", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.50», "ii/v", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.50», "ii/vi", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.50», "ii/vii", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.50», "ii/viii", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.50», "ii/ix", some 28⟩, rules := [] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28] }
-
-noncomputable def c_s221_1 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s221.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s221.1», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s221.1», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Corps of Engineers", what := "investigate applications for permits, licenses, and relicensing upon FERC request", quote := "Investigation of applications filed with FERC" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s221.1», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Corps of Engineers", what := "investigate applications for surrender or termination of license upon FERC request", quote := "Investigation of applications for surrender or termination" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s221.1», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Corps of Engineers", what := "supervise and inspect operations of licensed hydroelectric projects upon FERC request", quote := "Supervision and inspection of operations of licensed" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s221.1», "b", some 4⟩, rules := [{ kind := .effect, who := "all field operating agencies having Civil Works responsibilities", what := "regulation applies to agency", quote := "This regulation applies to all field operating" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s221.1», "c/1", some 6⟩, rules := [{ kind := .other, who := "Corps of Engineers", what := "identify Federal Power Act reference", quote := "Federal Power Commission publication entitled “Federal Power" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s221.1», "c/2", some 7⟩, rules := [{ kind := .other, who := "Corps of Engineers", what := "identify Title 18 FERC regulations reference", quote := "Code of Federal Regulations, Title 18," }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s221.1», "c/3", some 8⟩, rules := [{ kind := .other, who := "Corps of Engineers", what := "identify ER 1145-2-303 reference", quote := "ER 1145-2-303 (33 CFR 209.120)," }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s221.1», "c/4", some 9⟩, rules := [{ kind := .other, who := "Corps of Engineers", what := "identify ER 1140-2-1 reference", quote := "ER 1140-2-1, Submission of Data" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s221.1», "d", some 10⟩, rules := [{ kind := .definition, who := "Licensed project", what := "non-Federal hydroelectric project for which FERC issued license", quote := "Licensed project. A non-Federal hydroelectric project" },
-        { kind := .definition, who := "Major projects", what := "hydroelectric projects with more than 2,000 horsepower installed capacity", quote := "Major projects. Hydroelectric projects with more" },
-        { kind := .definition, who := "Minor projects", what := "hydroelectric projects having installed capacity of 2,000 horsepower or less", quote := "Minor projects. Hydroelectric projects having installed" },
-        { kind := .definition, who := "Preliminary permit application", what := "application filed with FERC as preliminary step before license application", quote := "Preliminary permit application. An application filed" },
-        { kind := .definition, who := "Relicensing", what := "procedure applicable to projects whose original license will expire or expired", quote := "Relicensing. A procedure applicable to projects" },
-        { kind := .definition, who := "Take over", what := "act whereby the Federal government assumes project ownership", quote := "Take over. An act whereby the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s221.1», "e", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s221.1», "e/1", some 12⟩, rules := [{ kind := .power, who := "FERC", what := "request President to detail Army officers to serve as engineer officers", refs := [⟨UsLaw.Usc.T16.«s793», "", none⟩], quote := "The Commission may request the President to detail" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s221.1», "e/2", some 13⟩, rules := [{ kind := .prohibition, who := "FERC", what := "not issue license affecting navigable capacity until plans approved by Army", refs := [⟨UsLaw.Usc.T16.«s797», "e", some 4⟩], quote := "Provided that no license affecting the navigable capacity" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s221.1», "f", some 14⟩, rules := [{ kind := .duty, who := "Chief of Engineers", what := "assign investigation of permit, license, or relicensing to Division Engineer", when := "upon referral by FERC", quote := "Chief of Engineers will assign the investigation" },
-        { kind := .duty, who := "Division Engineer", what := "submit investigation report to HQDA (DAEN-CWE-HY) WASH DC 20314", when := "on specified date", quote := "submit a report on the investigation as specified" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s221.1», "f/1/i", some 16⟩, rules := [{ kind := .effect, who := "Corps of Engineers", what := "section 4(e) approval normally obviates section 10 River and Harbor Act permit", refs := [⟨UsLaw.Cfr.T33.«s221.1», "e/2", some 13⟩], quote := "Section 4(e) approval normally will obviate" },
-        { kind := .duty, who := "project applicant", what := "obtain section 404 permit subject to public interest review", refs := [⟨UsLaw.Usc.T33.«s1344», "", none⟩], quote := "section 4(e) does not obviate the need" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s221.1», "f/1/ii", some 17⟩, rules := [{ kind := .procedure, who := "Division Engineer", what := "recommend license provisions required to protect the interest of navigation", quote := "Recommendations for license provisions required to protect" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s221.1», "f/1/iii", some 18⟩, rules := [{ kind := .procedure, who := "Division Engineer", what := "consider project in relation to basin comprehensive plan and cite studies", quote := "Consideration of the project in relation to" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s221.1», "f/1/iv", some 19⟩, rules := [{ kind := .procedure, who := "Division Engineer", what := "consider environmental aspects related to navigation, flood control, Corps interests", quote := "Consideration of environmental aspects of a project" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s221.1», "f/1/v", some 20⟩, rules := [{ kind := .procedure, who := "Division Engineer", what := "consider possible redevelopment of existing project or recommend federal development", quote := "matter of possible redevelopment of an existing" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s221.1», "f/1/vi", some 21⟩, rules := [{ kind := .exemption, who := "FERC licensed dams", what := "exempt from Corps National inspection program", refs := [⟨UsLaw.Usc.T33.«s467a», "", none⟩], quote := "specifically exempted from the Corps National inspection" },
-        { kind := .permission, who := "Corps District and Division offices", what := "comment on license applications regarding design deficiencies brought to attention", quote := "does not preclude the Corps District and" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s221.1», "f/2/i", some 23⟩, rules := [{ kind := .procedure, who := "Division Engineer", what := "consider paragraphs (f)(1) through (6) for relicensing applications", refs := [⟨UsLaw.Cfr.T33.«s221.1», "f/1/i", some 16⟩, ⟨UsLaw.Cfr.T33.«s221.1», "f/1/ii", some 17⟩, ⟨UsLaw.Cfr.T33.«s221.1», "f/1/iii", some 18⟩, ⟨UsLaw.Cfr.T33.«s221.1», "f/1/iv", some 19⟩, ⟨UsLaw.Cfr.T33.«s221.1», "f/1/v", some 20⟩, ⟨UsLaw.Cfr.T33.«s221.1», "f/1/vi", some 21⟩], quote := "Consider paragraphs (f) (1) through (6)" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s221.1», "f/2/ii", some 24⟩, rules := [{ kind := .procedure, who := "Division Engineer", what := "furnish recommendations to FERC regarding possible need for federal take over", refs := [⟨UsLaw.Cfr.T33.«s221.1», "d", some 10⟩], quote := "Recommendations should be furnished to the FERC" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s221.1», "f/2/iii", some 25⟩, rules := [{ kind := .procedure, who := "Division Engineer", what := "review preliminary permit application to coordinate studies and recommend compatibility factors", quote := "Consider appropriate recommendations to insure coordination of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s221.1», "g", some 26⟩, rules := [{ kind := .duty, who := "Division Engineer", what := "consider terms and conditions to protect navigation and water control | in: report to Chief of Engineers", quote := "will always consider the necessity for including" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s221.1», "h", some 27⟩, rules := [{ kind := .other, who := "Corps of Engineers", what := "identify standard terms and conditions forms in appendix B", quote := "Appendix B to this Regulation includes standard" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s221.1», "h/1", some 28⟩, rules := [{ kind := .other, who := "Corps of Engineers", what := "identify Form L-3", quote := "Form L-3 (Revised October 1975)" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s221.1», "h/2", some 29⟩, rules := [{ kind := .other, who := "Corps of Engineers", what := "identify Form L-4 and permit tailoring special terms and conditions", quote := "Form L-4 (Revised October 1975)" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s221.1», "i", some 31⟩, rules := [{ kind := .permission, who := "Corps of Engineers", what := "meet section 10 responsibilities for power activities through FERC licensing", quote := "Corps responsibilities under section 10 of the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s221.1», "ii", some 32⟩, rules := [{ kind := .duty, who := "Division or District Engineers", what := "refer pre-1920 non-Federal water power project applications to FERC", quote := "Applications to Corps Division or District Engineers" },
-        { kind := .duty, who := "Division or District Engineers", what := "advise applicant that application is referred to FERC", quote := "The permittee should be advised that the" },
-        { kind := .duty, who := "Corps of Engineers", what := "require section 404 permit for discharge of dredged or fill material", refs := [⟨UsLaw.Usc.T33.«s1344», "", none⟩], quote := "A Department of the Army permit will" },
-        { kind := .duty, who := "Corps of Engineers", what := "advise FERC that section 103 ocean dumping permit requires Army permit", refs := [⟨UsLaw.Usc.T33.«s1413», "", none⟩], quote := "FERC will be advised that the requirement" },
-        { kind := .duty, who := "Corps of Engineers", what := "meet section 10 permit responsibilities for nonpower activities through Corps procedures", quote := "nonpower activities affecting navigable waters at the" },
-        { kind := .duty, who := "Division Engineers", what := "consider sediment discharge effects when reviewing dam removal applications", quote := "consider, in their review and report to" },
-        { kind := .permission, who := "Corps of Engineers", what := "recommend FERC require licensee bear expense of removing navigation-detrimental shoaling", quote := "recommendation may be made to the FERC," },
-        { kind := .duty, who := "nonpower project owner", what := "obtain section 10 permit for continuation of nonpower project", when := "after power facilities removed", refs := [⟨UsLaw.Usc.T33.«s403», "", none⟩], quote := "continuation of existence of the nonpower project" },
-        { kind := .effect, who := "nonpower project dam and reservoir", what := "governed by State laws and regulations absent FERC nonpower license", refs := [⟨UsLaw.Usc.T16.«s808», "b", some 13⟩], quote := "governed by the laws and regulations of" },
-        { kind := .duty, who := "Division and District Engineers", what := "maintain surveillance of operation and maintenance affecting navigable waters", quote := "include surveillance of operation and maintenance to" },
-        { kind := .duty, who := "Division Engineers", what := "report significant detrimental effects to DAEN-CWE-HY on current basis", quote := "Division Engineers will report to DAEN-CWE-HY" },
-        { kind := .power, who := "Secretary of the Army", what := "inspect dams licensed under Federal Power Act upon request of FERC", refs := [⟨UsLaw.Usc.T33.«s467a», "", none⟩], quote := "Secretary of the Army upon request of" },
-        { kind := .duty, who := "Corps of Engineers", what := "furnish instructions to District Engineer upon FERC request to supervise construction", quote := "instructions will be furnished to the appropriate" },
-        { kind := .procedure, who := "Corps of Engineers", what := "participate in FERC procedures determining headwater benefits from reservoir projects", refs := [⟨UsLaw.Cfr.T33.«s221.1», "c/4", some 9⟩], quote := "participation in FERC procedures in determining headwater" },
-        { kind := .effect, who := "Corps of Engineers personnel salaries", what := "charged against funds for Special Investigations under General Expenses appropriation", quote := "salaries of the Corps of Engineers personnel" },
-        { kind := .permission, who := "FERC", what := "provide reimbursement requested by Chief of Engineers for nonpersonal expenses", quote := "FERC may provide reimbursement if requested by" },
-        { kind := .prohibition, who := "Corps of Engineers", what := "not seek reimbursement for single-investigation non-personal costs under $100", amt := "$100", quote := "Non-personal costs amounting to less than" },
-        { kind := .duty, who := "Division Engineer", what := "submit estimate of required funds if investigation requires significant nonpersonal costs", when := "upon assignment of work", quote := "specifically requested to submit an estimate of" },
-        { kind := .duty, who := "Chief of Engineers", what := "make reimbursement from FERC funds for nonpersonal costs exceeding $100", when := "upon submission of Form 1080 voucher", amt := "> $100", quote := "Reimbursement from the FERC funds for nonpersonal" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s221.1», "", none⟩, rules := [{ kind := .purpose, who := "Corps of Engineers", what := "establish procedures for executing Corps functions under Federal Power Act", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 16, some 17, some 18, some 19, some 20, some 21, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 31, some 32] }
-
-noncomputable def c_s222_2 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s222.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s222.2», "a", some 0⟩, rules := [{ kind := .purpose, who := "Corps of Engineers", what := "provide guidance on acquiring lands downstream from spillways", quote := "provides guidance on the acquisition" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.2», "b", some 1⟩, rules := [{ kind := .effect, who := "regulation", what := "applies to all OCE elements and Civil Works field operating agencies", quote := "applicable to all OCE elements" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.2», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.2», "d", some 3⟩, rules := [{ kind := .duty, who := "dam and lake designers and operators", what := "adhere to public safety awareness in all design and operation phases", quote := "policy of public safety awareness will" },
-        { kind := .duty, who := "Corps of Engineers", what := "acquire real estate interest downstream where spillway discharge creates hazardous condition", quote := "real estate interest will be required" },
-        { kind := .exemption, who := "Corps of Engineers", what := "real estate interest not required where flood conditions are clearly nonhazardous", quote := "real estate interest is not required" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.2», "e", some 4⟩, rules := [{ kind := .procedure, who := "Corps of Engineers", what := "develop hydrologic solution systematically considering non-Federal risks", quote := "appropriate solution should be developed" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.2», "e/1", some 5⟩, rules := [{ kind := .procedure, who := "Corps of Engineers", what := "consider pool elevation and filling probability changes after initial construction", quote := "relationships can change materially" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.2», "e/2", some 6⟩, rules := [{ kind := .procedure, who := "Corps of Engineers", what := "consider changes in river basin water resource needs and pool levels", quote := "are to be considered" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.2», "e/3", some 7⟩, rules := [{ kind := .duty, who := "Corps of Engineers", what := "analyze spillway discharge hazard on a project-by-project basis", quote := "hazard is to be analyzed" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.2», "e/4", some 8⟩, rules := [{ kind := .procedure, who := "Corps of Engineers", what := "consider potential floodway development irrespective of sparse current development", quote := "Sparse present development is not" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.2», "e/5", some 9⟩, rules := [{ kind := .duty, who := "Corps of Engineers", what := "evaluate and consider debris movement and erosion in spillway flow area", quote := "debris and erosion must be evaluated" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.2», "e/6", some 10⟩, rules := [{ kind := .effect, who := "warning systems", what := "warning systems are not an adequate substitute for downstream real estate interest", quote := "Warning systems are not an adequate" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.2», "e/7", some 11⟩, rules := [{ kind := .procedure, who := "Corps of Engineers", what := "design spillways and outlet works to minimize downstream hazards economically", quote := "should be designed to minimize hazards" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.2», "f", some 12⟩, rules := [{ kind := .duty, who := "Corps of Engineers", what := "acquire downstream real estate interest adequate to protect non-Federal interests", quote := "real estate interest required downstream of" },
-        { kind := .prohibition, who := "easement grantor", what := "permanent easement must exclude overnight habitation, damage-prone structures, hazard-increasing activities", quote := "permanent easement must exclude all overnight" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.2», "f/1", some 13⟩, rules := [{ kind := .exemption, who := "Corps of Engineers", what := "no real estate interest required where flood condition is non-hazardous", quote := "No real estate interest is required" },
-        { kind := .procedure, who := "Corps of Engineers", what := "inform affected interests of the nature of imposed non-hazardous flood condition", quote := "Affected interest should be informed" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.2», "f/2", some 14⟩, rules := [{ kind := .exemption, who := "Corps of Engineers", what := "no real estate interest required where dam and spillway do not increase hazards", quote := "Areas where the construction and operation" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.2», "g", some 15⟩, rules := [{ kind := .permission, who := "Corps of Engineers", what := "use downstream lands for purposes other than hydrologic safety", quote := "can be effectively used for purposes" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.2», "h", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.2», "h/1", some 17⟩, rules := [{ kind := .procedure, who := "Corps of Engineers", what := "determine with and without project flood conditions up to probable maximum flood", refs := [⟨UsLaw.Cfr.T33.«s222.2», "h/1/i", some 18⟩, ⟨UsLaw.Cfr.T33.«s222.2», "h/1/ii", some 19⟩, ⟨UsLaw.Cfr.T33.«s222.2», "h/1/iii", some 20⟩, ⟨UsLaw.Cfr.T33.«s222.2», "h/1/iv", some 21⟩, ⟨UsLaw.Cfr.T33.«s222.2», "h/1/v", some 22⟩], quote := "determine the “with” and “without project”" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.2», "h/1/i", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.2», "h/1/ii", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.2», "h/1/iii", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.2», "h/1/iv", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.2», "h/1/v", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.2», "h/2", some 23⟩, rules := [{ kind := .procedure, who := "Corps of Engineers", what := "designate combinations of most hazardous flood magnitudes and conditions as critical", quote := "Designate these combinations of flood magnitude" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.2», "h/3", some 24⟩, rules := [{ kind := .procedure, who := "Corps of Engineers", what := "outline areas where project could increase or create critical conditions", quote := "outline the areas where the project" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.2», "h/4", some 25⟩, rules := [{ kind := .definition, who := "Non-hazardous areas", what := "areas meeting flood depth, duration, velocity, debris, and frequency criteria", refs := [⟨UsLaw.Cfr.T33.«s222.2», "h/4/i", some 26⟩, ⟨UsLaw.Cfr.T33.«s222.2», "h/4/ii", some 27⟩, ⟨UsLaw.Cfr.T33.«s222.2», "h/4/iii", some 28⟩, ⟨UsLaw.Cfr.T33.«s222.2», "h/4/iv", some 29⟩, ⟨UsLaw.Cfr.T33.«s222.2», "h/4/v", some 30⟩, ⟨UsLaw.Cfr.T33.«s222.2», "h/4/vi", some 31⟩], quote := "Non-hazardous areas are defined as" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.2», "h/4/i", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.2», "h/4/ii", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.2», "h/4/iii", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.2», "h/4/iv", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.2», "h/4/v", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.2», "h/4/vi", some 31⟩, rules := [{ kind := .definition, who := "Hazardous areas", what := "areas downstream from spillways where any non-hazardous criteria are exceeded", refs := [⟨UsLaw.Cfr.T33.«s222.2», "h/4/i", some 26⟩, ⟨UsLaw.Cfr.T33.«s222.2», "h/4/ii", some 27⟩, ⟨UsLaw.Cfr.T33.«s222.2», "h/4/iii", some 28⟩, ⟨UsLaw.Cfr.T33.«s222.2», "h/4/iv", some 29⟩, ⟨UsLaw.Cfr.T33.«s222.2», "h/4/v", some 30⟩, ⟨UsLaw.Cfr.T33.«s222.2», "h/4/vi", some 31⟩], quote := "Hazardous areas are those where any" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.2», "h/5", some 32⟩, rules := [{ kind := .procedure, who := "Corps of Engineers", what := "decide on extent of area and estate required for hydrologic safety", refs := [⟨UsLaw.Cfr.T33.«s222.2», "c", some 2⟩, ⟨UsLaw.Cfr.T33.«s222.2», "d", some 3⟩, ⟨UsLaw.Cfr.T33.«s222.2», "e", some 4⟩, ⟨UsLaw.Cfr.T33.«s222.2», "f", some 12⟩], quote := "decide on the extent of area" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.2», "h/5/i", some 33⟩, rules := [{ kind := .duty, who := "Corps of Engineers", what := "identify lands to be acquired and include costs in project reports", refs := [⟨UsLaw.Cfr.T33.«s222.2», "h/4", some 25⟩], quote := "Lands to be acquired downstream from" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33] }
-
-noncomputable def c_s222_3 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s222.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s222.3», "a", some 0⟩, rules := [{ kind := .purpose, who := "regulation", what := "prescribes minimum vertical clearances for power and communication lines over reservoirs", quote := "prescribes the minimum vertical clearances to" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.3», "b", some 1⟩, rules := [{ kind := .effect, who := "regulation", what := "applies to all field operating agencies having Civil Works responsibilities", quote := "applies to all field operating agencies" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.3», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.3», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.3», "d", some 5⟩, rules := [{ kind := .definition, who := "Design high water level", what := "higher of 50-year flood envelope profile or flood control pool top elevation", quote := "The design high water level above" },
-        { kind := .definition, who := "Low point of line", what := "elevation of line's lowest point considering factors under ANSI C2", quote := "The low point of the line shall" },
-        { kind := .definition, who := "Minimum vertical clearance", what := "distance from design high water level to low point of line", refs := [⟨UsLaw.Cfr.T33.«s222.3», "d", some 5⟩], quote := "The minimum vertical clearance shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.3», "e", some 6⟩, rules := [{ kind := .duty, who := "line constructor", what := "maintain vertical clearances over reservoirs at least equal to ANSI C2 rule 232", quote := "shall not be less than required" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.3», "e/1", some 7⟩, rules := [{ kind := .duty, who := "line constructor", what := "maintain vertical clearances at least equal to ANSI C2 Table 232-1 Item 7", quote := "shall not be less than shown" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.3», "e/2", some 8⟩, rules := [{ kind := .procedure, who := "line constructor", what := "provide justification if proposing clearances not in accordance with ANSI C2 Table 232-1", quote := "justification for the clearances should be" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.3», "f", some 9⟩, rules := [{ kind := .duty, who := "line constructor", what := "provide greater clearances over navigable waters if required under 33 CFR 322.5(i)(2)", quote := "greater clearances will be provided if" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s222_4 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s222.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s222.4», "a", some 0⟩, rules := [{ kind := .purpose, who := "Corps of Engineers", what := "assure structural integrity and operational adequacy of major Civil Works structures", quote := "This regulation states policy, defines objectives" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.4», "b", some 1⟩, rules := [{ kind := .other, who := "field operating agencies", what := "apply regulation to all field operating agencies with Civil Works responsibilities", quote := "applicable to all field operating agencies having Civil Works" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.4», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.4», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.4», "c/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.4», "c/4", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.4», "c/5", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.4», "d", some 8⟩, rules := [{ kind := .duty, who := "Corps of Engineers", what := "evaluate potentially damaging earthquake effects on critical Civil Works structures", quote := "will be evaluated following potentially damaging earthquakes" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.4», "e", some 9⟩, rules := [{ kind := .duty, who := "Corps of Engineers", what := "evaluate and report post-earthquake changes in appearance or functional capability", quote := "Any post-earthquake change in appearance or functional capability" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.4», "f/1", some 11⟩, rules := [{ kind := .duty, who := "Corps of Engineers", what := "notify Chief of Engineering Division and dispatch engineering evaluation team", cond := ["earthquake causes significant damage (intensity VII or greater)"], refs := [⟨UsLaw.Cfr.T33.«s222.4», "f/1", some 11⟩], quote := "Chief, Engineering Division, should be immediately notified" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.4», "f/2", some 12⟩, rules := [{ kind := .duty, who := "project operations personnel", what := "make immediate inspection of project structures and notify Engineering Division", cond := ["earthquake is felt but causes insignificant damage (intensity VI or less)"], refs := [⟨UsLaw.Cfr.T33.«s222.4», "f/1", some 11⟩], quote := "project operations personnel should make an immediate inspection" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.4», "f/3", some 13⟩, rules := [{ kind := .duty, who := "Corps of Engineers", what := "notify HQDA of inspection program as soon as established", when := "post-earthquake engineering inspection is deemed necessary", quote := "HQDA (DAEN-CWE) WASH DC 20314 will be notified" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.4», "f/4", some 14⟩, rules := [{ kind := .duty, who := "Corps of Engineers", what := "incorporate special instrumentation in selected structures relating to earthquake safety", refs := [⟨UsLaw.Cfr.T33.«s222.4», "c/1", some 3⟩, ⟨UsLaw.Cfr.T33.«s222.4», "c/3", some 5⟩], quote := "Additional special types of instrumentation will be incorporated" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.4», "f/5", some 15⟩, rules := [{ kind := .duty, who := "Corps of Engineers", what := "prepare and transmit technical report through Division Engineer to HQDA", refs := [⟨UsLaw.Cfr.T33.«s222.4», "c/1", some 3⟩, ⟨UsLaw.Cfr.T33.«s222.4», "h/4", some 21⟩], quote := "formal technical report will be prepared in a format" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.4», "g", some 16⟩, rules := [{ kind := .duty, who := "Corps of Engineers", what := "include post-earthquake inspections and damage types in dam safety training", refs := [⟨UsLaw.Cfr.T33.«s222.4», "c/4", some 6⟩], quote := "dam safety training program covered by paragraph 6" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.4», "h/1", some 18⟩, rules := [{ kind := .duty, who := "District Engineering Divisions", what := "formulate inspection programs, conduct inspections, evaluate data, and provide training", refs := [⟨UsLaw.Cfr.T33.«s222.4», "g", some 16⟩], quote := "Engineering Divisions of the District offices will formulate" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.4», "h/2", some 19⟩, rules := [{ kind := .duty, who := "District Construction Divisions", what := "install earthquake instrumentation and collect data during construction period", quote := "Construction Divisions of the District offices will be responsible" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.4», "h/3", some 20⟩, rules := [{ kind := .duty, who := "District Operations Divisions", what := "assess immediate damage, notify Engineering Division, and collect operational data", refs := [⟨UsLaw.Cfr.T33.«s222.4», "f/1", some 11⟩, ⟨UsLaw.Cfr.T33.«s222.4», "f/2", some 12⟩], quote := "Operations Division of the District offices will be responsible" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.4», "h/4", some 21⟩, rules := [{ kind := .duty, who := "Division", what := "send report of seismic instrumentation records to Waterways Experiment Station", when := "recordable earthquake record is obtained from seismic instrumentation", refs := [⟨UsLaw.Cfr.T33.«s222.4», "h/4", some 21⟩], quote := "Division will send a report of all pertinent instrumentation" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.4», "h/5", some 22⟩, rules := [{ kind := .duty, who := "Division Engineering Divisions", what := "select structures for instrumentation, monitor activities, and inform HQDA", refs := [⟨UsLaw.Cfr.T33.«s222.4», "h/5", some 22⟩], quote := "Engineering Divisions of the Division offices will select" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.4», "h/6", some 23⟩, rules := [{ kind := .power, who := "Division Engineers", what := "issue supplementary regulations adapting policies and instructions to Division conditions", quote := "Division Engineers are responsible for issuing any supplementary regulations" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.4», "h/6/i", some 24⟩, rules := [{ kind := .effect, who := "Corps of Engineers", what := "fund evaluation and inspection program from Operations and Maintenance, General", amt := "96X3123", quote := "Funding for the evaluation and inspection program will be" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 15, some 16, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
-
-noncomputable def c_s222_5 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s222.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s222.5», "a", some 0⟩, rules := [{ kind := .purpose, who := "U.S. Army Corps of Engineers", what := "prescribe policies and procedures for water control management activities", quote := "This regulation prescribes policies and procedures" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.5», "b", some 1⟩, rules := [{ kind := .other, who := "field operating activities", what := "apply to field operating activities having civil works responsibilities", quote := "applicable to all field operating activities" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.5», "c", some 2⟩, rules := [{ kind := .other, who := "Appendix A", what := "list Corps publications and referenced Federal statutes and regulations", quote := "Appendix A lists U.S. Army Corps" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.5», "d", some 3⟩, rules := [{ kind := .procedure, who := "field operating activities", what := "refer reservoir authorization interpretation questions to CDR USACE", quote := "Questions that require interpretations of authorizations" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.5», "e/1", some 5⟩, rules := [{ kind := .definition, who := "water control plans", what := "coordinated regulation schedules and data collection and operation provisions", quote := "Water control plans include coordinated regulation" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.5», "e/2", some 6⟩, rules := [{ kind := .definition, who := "reservoir regulation schedule", what := "compilation of operating criteria, guidelines, rule curves and specifications", quote := "The term “reservoir regulation schedule” refers" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.5», "f/1", some 8⟩, rules := [{ kind := .duty, who := "U.S. Army Corps of Engineers", what := "develop water control plans conforming with authorizing legislation and reports", quote := "Water control plans will be developed" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.5», "f/2", some 9⟩, rules := [{ kind := .duty, who := "Corps field office personnel", what := "keep approved water control plans up-to-date through continuing study", quote := "Necessary actions will be taken to" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.5», "f/3", some 10⟩, rules := [{ kind := .duty, who := "U.S. Army Corps of Engineers", what := "clearly document water control plans in water control manuals", quote := "Water control plans developed for specific" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.5», "f/4", some 11⟩, rules := [{ kind := .duty, who := "U.S. Army Corps of Engineers", what := "include efficient water management and conservation in water control plans", quote := "Development and execution of water control" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.5», "f/5", some 12⟩, rules := [{ kind := .duty, who := "Corps field level", what := "establish provisions for data collection, regulation directives, and regulation", quote := "Adequate provisions for collection, analysis and" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.5», "f/6", some 13⟩, rules := [{ kind := .duty, who := "U.S. Army Corps of Engineers", what := "provide for monitoring operations, formulating advisories, and informing public", quote := "Appropriate provisions will be made for" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.5», "f/7", some 14⟩, rules := [{ kind := .duty, who := "U.S. Army Corps of Engineers", what := "ensure safety, minimize downstream impacts, and provide adequate hazard warnings", quote := "In development and execution of water" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.5», "f/8", some 15⟩, rules := [{ kind := .duty, who := "Corps of Engineers personnel", what := "observe NWS legal responsibility for issuing forecasts and flood warnings", quote := "Corps of Engineers personnel must recognize" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.5», "f/9", some 16⟩, rules := [{ kind := .duty, who := "U.S. Army Corps of Engineers", what := "develop water control plans in concert with impacted basin interests", quote := "Water control plans will be developed" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.5», "f/10", some 17⟩, rules := [{ kind := .duty, who := "U.S. Army Corps of Engineers", what := "submit fiscal year budget requests for water control management activities", quote := "Fiscal year budget requests for water" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.5», "g", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.5», "g/A", some 19⟩, rules := [{ kind := .duty, who := "Corps of Engineers", what := "require public involvement and meetings for new or changed plans", refs := [⟨UsLaw.Cfr.T33.«s222.5», "g", some 18⟩], quote := "Conditions that require public involvement and" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.5», "g/B", some 20⟩, rules := [{ kind := .exemption, who := "Corps of Engineers", what := "exempt administrative or informational manual revisions from public meeting requirements", refs := [⟨UsLaw.Cfr.T33.«s222.5», "g/A", some 19⟩], quote := "do not require public meetings" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.5», "g/C", some 21⟩, rules := [{ kind := .duty, who := "Corps of Engineers", what := "provide public information at least 30 days before public meeting", cond := ["conditions described in paragraph (g)(2)(i)(A) occur"], refs := [⟨UsLaw.Cfr.T33.«s222.5», "g/A", some 19⟩], quote := "Corps will provide information to the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.5», "g/D", some 22⟩, rules := [{ kind := .duty, who := "responsible division office", what := "send proposed water control manual to Headquarters prior to approval", cond := ["conditions described in paragraph (g)(2)(i)(A) occur"], refs := [⟨UsLaw.Cfr.T33.«s222.5», "g/A", some 19⟩], quote := "responsible division office will send each" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.5», "ii", some 23⟩, rules := [{ kind := .right, who := "general public", what := "examine water control manual upon request at appropriate Corps office", quote := "made available for examination by the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.5», "ii/i/1", some 25⟩, rules := [{ kind := .definition, who := "water control manual", what := "manuals that relate primarily to functional regulation of project/system", quote := "term “water control manual” refers to" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.5», "ii/i/2", some 26⟩, rules := [{ kind := .duty, who := "U.S. Army Corps of Engineers", what := "prepare water control manuals for supervised reservoirs and regulated structures", quote := "Water control manuals prepared in substantially" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.5», "ii/i/3", some 27⟩, rules := [{ kind := .duty, who := "U.S. Army Corps of Engineers", what := "include sufficient detail in preliminary manuals to establish initial regulation", quote := "Preliminary water control manuals,” for projects" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.5», "ii/i/4", some 28⟩, rules := [{ kind := .duty, who := "U.S. Army Corps of Engineers", what := "supersede preliminary manuals with interim or final manuals within one year", quote := "preliminary manuals should be superseded by" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.5», "ii/i/5", some 29⟩, rules := [{ kind := .duty, who := "U.S. Army Corps of Engineers", what := "include special regulations section for emergency situations in each manual", quote := "Each water control manual will contain" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.5», "ii/i/6", some 30⟩, rules := [{ kind := .duty, who := "U.S. Army Corps of Engineers", what := "forward one copy of manuals and revisions to DAEN-CWE-HW", quote := "One copy of all water control" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.5», "ii/ii", some 31⟩, rules := [{ kind := .definition, who := "seasonal allocations", what := "storage varies on a fixed seasonal basis", quote := "Seasonal allocations: Storage varies on a" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.5», "ii/iii", some 32⟩, rules := [{ kind := .definition, who := "variable allocations", what := "variable flood control allocations depending on hydrologic parameters", quote := "Variable allocations of flood control from" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.5», "ii/l", some 33⟩, rules := [{ kind := .duty, who := "division commanders", what := "establish and maintain construction-stage water control and contingency plans", quote := "Division commanders shall make certain that" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.5», "ii/m", some 34⟩, rules := [{ kind := .duty, who := "division commanders", what := "submit annual water control management report to DAEN-CWE-HW by February 1", when := "by 1 February each year", refs := [⟨UsLaw.Cfr.T33.«s222.5», "ii/m/A", some 35⟩], quote := "annual report will be submitted to" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.5», "ii/m/A", some 35⟩, rules := [{ kind := .duty, who := "division water control managers", what := "outline system performance requirements in master plans", refs := [⟨UsLaw.Cfr.T33.«s222.5», "ii/m", some 34⟩], quote := "Outline the system performance requirements, including" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.5», "ii/m/B", some 36⟩, rules := [{ kind := .duty, who := "division water control managers", what := "describe extent existing facilities fulfill master plan performance requirements", refs := [⟨UsLaw.Cfr.T33.«s222.5», "ii/m", some 34⟩], quote := "Describe the extent to which existing" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.5», "ii/m/C", some 37⟩, rules := [{ kind := .duty, who := "division water control managers", what := "describe alternative approaches upgrading water control data systems", refs := [⟨UsLaw.Cfr.T33.«s222.5», "ii/m", some 34⟩], quote := "Describe alternative approaches which will upgrade" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.5», "ii/m/D", some 38⟩, rules := [{ kind := .duty, who := "division water control managers", what := "justify and recommend system considering timeliness, reliability, economics, other factors", refs := [⟨UsLaw.Cfr.T33.«s222.5», "ii/m", some 34⟩], quote := "Justify and recommend a system considering" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.5», "ii/m/E", some 39⟩, rules := [{ kind := .duty, who := "division water control managers", what := "delineate system scope, schedules, expenditures, total costs, and funding sources", refs := [⟨UsLaw.Cfr.T33.«s222.5», "ii/m", some 34⟩], quote := "Delineate system scope, implementation schedules" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39] }
-
-noncomputable def c_s222_6 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s222.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s222.6», "a", some 0⟩, rules := [{ kind := .purpose, who := "Corps of Engineers", what := "state objectives, responsibilities, and procedures for National Program for Inspection of Non-Federal Dams", quote := "This regulation states objectives, assigns responsibilities" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.6», "b", some 1⟩, rules := [{ kind := .effect, who := "Corps of Engineers", what := "applies to all Divisions and Districts having Civil Works functions", quote := "applicable to all Divisions and Districts" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.6», "c/1", some 3⟩, rules := [{ kind := .other, who := "Corps of Engineers", what := "references National Dam Inspection Act, Pub. L. 92-367", quote := "The National Dam Inspection Act, Pub. L. 92-367" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.6», "c/2", some 4⟩, rules := [{ kind := .other, who := "Corps of Engineers", what := "references Freedom of Information Act, Pub. L. 87-487", quote := "Freedom of Information Act, Pub. L. 87-487" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.6», "c/3", some 5⟩, rules := [{ kind := .other, who := "Corps of Engineers", what := "references ER 500-1-1", quote := "ER 500-1-1." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.6», "d", some 6⟩, rules := [{ kind := .power, who := "Secretary of the Army", what := "carry out national program of inspection of non-Federal dams", quote := "authorizes the Secretary of the Army" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.6», "e", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.6», "e/1", some 8⟩, rules := [{ kind := .purpose, who := "Corps of Engineers", what := "provide update of the National Inventory of Dams", quote := "An update of the National Inventory of Dams." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.6», "e/2", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.6», "e/2/i", some 10⟩, rules := [{ kind := .purpose, who := "Corps of Engineers", what := "inspect non-Federal dams in high hazard potential category", quote := "Dams which are in the high hazard" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.6», "e/2/ii", some 11⟩, rules := [{ kind := .purpose, who := "Corps of Engineers", what := "inspect significant hazard dams representing immediate danger to public safety", quote := "Dams in the significant hazard potential category believed" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.6», "e/2/iii", some 12⟩, rules := [{ kind := .purpose, who := "Corps of Engineers", what := "inspect significant hazard potential dams located on Federal lands", quote := "Dams in the significant hazard potential category located" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.6», "e/2/iv", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.6», "e/2/iv/A", some 14⟩, rules := [{ kind := .exemption, who := "Bureau of Reclamation", what := "dams under certain Federal agency jurisdictions excluded from national inspection program", quote := "Dams under the jurisdiction of the Bureau of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.6», "e/2/iv/B", some 15⟩, rules := [{ kind := .exemption, who := "Federal Energy Regulatory Commission", what := "dams constructed pursuant to Federal Power Act licenses excluded from inspection", quote := "Dams which have been constructed pursuant to licenses" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.6», "e/2/iv/C", some 16⟩, rules := [{ kind := .exemption, who := "dam owner", what := "dams inspected within 12 months prior by State excluded upon Governor request", quote := "Dams which have been inspected within the 12-month" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.6», "f", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.6», "f/1", some 18⟩, rules := [{ kind := .purpose, who := "Corps of Engineers", what := "update National Inventory of Dams by 30 September 1980", when := "by 1980-09-30", quote := "update the National Inventory of Dams by 30 September 1980." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.6», "f/2", some 19⟩, rules := [{ kind := .purpose, who := "Corps of Engineers", what := "perform initial inspection and evaluation of non-Federal dams by 30 September 1981", when := "by 1981-09-31", quote := "perform the initial technical inspection and evaluation" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.6», "f/3", some 20⟩, rules := [{ kind := .purpose, who := "Corps of Engineers", what := "obtain information to determine if further Federal dam safety actions needed", quote := "obtain additional information and experience that may be" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.6», "f/4", some 21⟩, rules := [{ kind := .purpose, who := "Corps of Engineers", what := "encourage States to establish dam safety programs by 30 September 1981", when := "by 1981-09-30", quote := "Encourage the States to establish effective dam safety" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.6», "g", some 22⟩, rules := [{ kind := .effect, who := "dam owner", what := "has basic legal responsibility for potential hazards, Phase II studies, and remedies", quote := "The owner has the basic legal responsibility" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.6», "ii", some 23⟩, rules := [{ kind := .effect, who := "State", what := "has basic responsibility for citizen protection and ensuring timely remedial actions", quote := "The State has the basic responsibility for the protection" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.6», "ii/A", some 24⟩, rules := [{ kind := .duty, who := "Water Resources Support Center", what := "coordinate both inventory and inspection programs", quote := "Program Coordination of both the inventory and inspection" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.6», "ii/B", some 25⟩, rules := [{ kind := .duty, who := "Water Resources Support Center", what := "develop and define functional tasks to achieve program objectives", quote := "Developing and defining functional tasks to achieve program" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.6», "ii/C", some 26⟩, rules := [{ kind := .duty, who := "Water Resources Support Center", what := "determine resource requirements and budget", quote := "Determining resource requirements. (Budget)" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.6», "ii/D", some 27⟩, rules := [{ kind := .duty, who := "Water Resources Support Center", what := "compile and disseminate progress reports", quote := "Compiling and disseminating progress reports." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.6», "ii/E", some 28⟩, rules := [{ kind := .duty, who := "Water Resources Support Center", what := "monitor program progress and recommend corrective measures", quote := "Monitoring and evaluating program progress and recommending corrective" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.6», "ii/F", some 29⟩, rules := [{ kind := .duty, who := "Water Resources Support Center", what := "collect and evaluate dam safety data for comprehensive national program", quote := "Collecting and evaluating data pertaining to inspection reports" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.6», "ii/G", some 30⟩, rules := [{ kind := .duty, who := "Water Resources Support Center", what := "respond to inquiries from Congress, media, organizations, and public", quote := "Responding to Congressional, media, scientific and engineering" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.6», "ii/G/1", some 31⟩, rules := [{ kind := .definition, who := "dams covered by the Act", what := "artificial barriers 25+ ft high or impounding 50+ acre-feet, with exceptions", quote := "Those dams are defined as all artificial barriers" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.6», "ii/G/2", some 32⟩, rules := [{ kind := .duty, who := "Corps of Engineers", what := "provide inventory data for all dams in accordance with appendix B", quote := "Inventory data for all dams shall be provided" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.6», "ii/G/3", some 33⟩, rules := [{ kind := .duty, who := "Corps of Engineers", what := "classify hazard potential in accordance with appendix D guidelines", quote := "hazard potential classification shall be in accordance with" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.6», "ii/G/4", some 34⟩, rules := [{ kind := .permission, who := "Corps of Engineers", what := "accomplish inventory work under State or Corps supervision using specified personnel", quote := "Work in any State may be accomplished:" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.6», "ii/G/4/i", some 35⟩, rules := [{ kind := .permission, who := "State", what := "accomplish work under State supervision utilizing State personnel or AE", quote := "Under State supervision utilizing State personnel" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.6», "ii/G/4/ii", some 36⟩, rules := [{ kind := .permission, who := "Corps", what := "accomplish work under Corps supervision utilizing specified personnel or contracts", quote := "Under Corps supervision utilizing Corps employees" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.6», "ii/G/5", some 37⟩, rules := [{ kind := .duty, who := "Corps of Engineers", what := "assign minimum staff in Districts and Divisions to monitor inventory activities", quote := "A minimum staff should be assigned in Districts" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.6», "ii/G/6", some 38⟩, rules := [{ kind := .effect, who := "Corps of Engineers", what := "maintains computerized database on BCS EKS system accessible to all offices", quote := "National Inventory of Dams computerized data base in" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.6», "ii/G/7", some 39⟩, rules := [{ kind := .other, who := "Corps of Engineers", what := "refers to appendix B for details on accessing and updating inventory", quote := "Appendix B indicates details on accessing and updating" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.6», "ii/G/8", some 40⟩, rules := [{ kind := .other, who := "Corps of Engineers", what := "refers to appendix I for LANDSAT and DAM program procedures", quote := "Appendix I describes the procedure for using NASA" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.6», "ii/G/9", some 41⟩, rules := [{ kind := .duty, who := "District Engineer", what := "complete and verify inventory data and ensure accuracy for each State", quote := "All inventory data for dams will be completed" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.6», "ii/G/9/i", some 42⟩, rules := [{ kind := .duty, who := "Corps of Engineers", what := "verify hazard classification and require State request for significant hazard dam inspections", quote := "No inspection of a dam should be initiated" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.6», "ii/G/9/ii", some 43⟩, rules := [{ kind := .duty, who := "Corps of Engineers", what := "coordinate inspections of non-Federal dams on Federal lands with responsible agency", quote := "Selection for inspection of non-Federal dams located on" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.6», "ii/G/9/iii", some 44⟩, rules := [{ kind := .duty, who := "Corps of Engineers", what := "inspect Indian trust high hazard dams and privately owned dams, excluding BIA", quote := "Indian-owned dams on trust lands are considered to" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.6», "ii/G/9/iv", some 45⟩, rules := [{ kind := .duty, who := "Corps of Engineers", what := "limit dam inspections to Phase I unless inexpensive additional investigations approved", quote := "Dam inspections should be limited to Phase I" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.6», "ii/G/9/v/1", some 47⟩, rules := [{ kind := .effect, who := "Corps of Engineers", what := "informs Governor project unsafe if high hazard to life downstream exists", cond := ["<ii/G/9/v/2>", "<ii/G/9/v/3"], quote := "There is high hazard to loss of life" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.6», "ii/G/9/v/2", some 48⟩, rules := [{ kind := .effect, who := "Corps of Engineers", what := "informs Governor project unsafe if overtopping failure significantly increases downstream life hazard", cond := ["<ii/G/9/v/1>", "<ii/G/9/v/3"], quote := "Dam failure resulting from overtopping would significantly increase" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.6», "ii/G/9/v/3", some 49⟩, rules := [{ kind := .effect, who := "Corps of Engineers", what := "informs Governor project unsafe if spillway cannot pass half probable maximum flood", cond := ["<ii/G/9/v/1>", "<ii/G/9/v/2"], quote := "The spillway is not capable of passing one-half" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.6», "ii/G/9/vi", some 50⟩, rules := [{ kind := .duty, who := "Corps of Engineers", what := "provide one level of independent review for all inspection reports", quote := "All inspection reports will receive one level of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.6», "ii/G/9/l", some 51⟩, rules := [{ kind := .duty, who := "Corps of Engineers", what := "use Fixed-Price Architect Engineer Contracts for Services under Corps supervision", quote := "Contracts for performing inventory and inspection activities under supervision" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s222.6», "ii/G/9/m", some 52⟩, rules := [{ kind := .duty, who := "State", what := "pay salaries, per diem, and travel expenses for State trainee employees", quote := "Salaries, per diem and travel expenses relating to" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 47, some 48, some 49, some 50, some 51, some 52] }
-
-noncomputable def c_s230_2 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s230.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s230.2», "", none⟩, rules := [{ kind := .effect, who := "U.S. Army Corps of Engineers Civil Works program", what := "applies to U.S. Army Corps of Engineers Civil Works program", exc := ["permitting programs", "33 U.S.C. 408 request program"], quote := "This regulation is applicable to the U.S." }] }],
-    worded := [none] }
-
-noncomputable def c_s230_9 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s230.9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s230.9», "", none⟩, rules := [{ kind := .effect, who := "listed actions", what := "categorically excluded from NEPA documentation", quote := "Actions listed below when considered individually" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s230.9», "a", some 0⟩, rules := [{ kind := .procedure, who := "district commanders", what := "furnish proposed categorical exclusion modification info to division commander", cond := ["district commander determines modification needed"], refs := [⟨UsLaw.Cfr.T33.«s230.9», "a", some 0⟩], quote := "If a district commander determines that" },
-        { kind := .procedure, who := "division commander", what := "review actions to determine recommending modification", refs := [⟨UsLaw.Cfr.T33.«s230.9», "a", some 0⟩], quote := "who will review and analyze the actions" },
-        { kind := .procedure, who := "HQUSACE (CECW-RE)", what := "review recommended changes and revise categorical exclusions list", refs := [⟨UsLaw.Cfr.T33.«s230.9», "a", some 0⟩], quote := "HQUSACE (CECW-RE) will review recommended" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s230.9», "b", some 1⟩, rules := [{ kind := .effect, who := "completed Corps projects activities", what := "categorically excluded from NEPA documentation", refs := [⟨UsLaw.Cfr.T33.«s230.9», "", none⟩], quote := "Activities at completed Corps projects which" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s230.9», "c", some 2⟩, rules := [{ kind := .effect, who := "minor maintenance dredging", what := "categorically excluded from NEPA documentation", refs := [⟨UsLaw.Cfr.T33.«s230.9», "", none⟩], quote := "Minor maintenance dredging using existing disposal" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s230.9», "d", some 3⟩, rules := [{ kind := .effect, who := "planning and technical studies", what := "categorically excluded from NEPA documentation", exc := ["contain construction recommendations"], refs := [⟨UsLaw.Cfr.T33.«s230.9», "", none⟩], quote := "Planning and technical studies which do" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s230.9», "e", some 4⟩, rules := [{ kind := .effect, who := "specified O&M grants and plans", what := "categorically excluded from NEPA documentation", refs := [⟨UsLaw.Cfr.T33.«s230.9», "", none⟩], quote := "All Operations and Maintenance grants, general" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s230.9», "f", some 5⟩, rules := [{ kind := .effect, who := "real estate grants for excess property", what := "categorically excluded from NEPA documentation", refs := [⟨UsLaw.Cfr.T33.«s230.9», "", none⟩], quote := "Real estate grants for use of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s230.9», "g", some 6⟩, rules := [{ kind := .effect, who := "real estate grants for Government housing", what := "categorically excluded from NEPA documentation", refs := [⟨UsLaw.Cfr.T33.«s230.9», "", none⟩], quote := "Real estate grants for Government-owned housing." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s230.9», "h", some 7⟩, rules := [{ kind := .effect, who := "real property exchanges", what := "categorically excluded from NEPA documentation", refs := [⟨UsLaw.Cfr.T33.«s230.9», "", none⟩], quote := "Exchanges of excess real property and" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s230.9», "h/i", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s230.9», "h/i/1", some 9⟩, rules := [{ kind := .effect, who := "minor access roads and boat ramps", what := "categorically excluded from NEPA documentation", refs := [⟨UsLaw.Cfr.T33.«s230.9», "", none⟩, ⟨UsLaw.Cfr.T33.«s230.9», "h/i", some 8⟩], quote := "Minor access roads, streets and boat" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s230.9», "h/i/2", some 10⟩, rules := [{ kind := .effect, who := "minor utility distribution lines", what := "categorically excluded from NEPA documentation", refs := [⟨UsLaw.Cfr.T33.«s230.9», "", none⟩, ⟨UsLaw.Cfr.T33.«s230.9», "h/i", some 8⟩], quote := "Minor utility distribution and collection lines," }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s230.9», "h/i/3", some 11⟩, rules := [{ kind := .effect, who := "borrow area material removal", what := "categorically excluded from NEPA documentation", refs := [⟨UsLaw.Cfr.T33.«s230.9», "", none⟩, ⟨UsLaw.Cfr.T33.«s230.9», "h/i", some 8⟩], quote := "Removal of sand, gravel, rock," }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s230.9», "h/i/4", some 12⟩, rules := [{ kind := .effect, who := "seismic and gravity meter surveys", what := "categorically excluded from NEPA documentation", refs := [⟨UsLaw.Cfr.T33.«s230.9», "", none⟩, ⟨UsLaw.Cfr.T33.«s230.9», "h/i", some 8⟩], quote := "Oil and gas seismic and gravity" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s230.9», "j", some 13⟩, rules := [{ kind := .effect, who := "easement area consent grants", what := "categorically excluded from NEPA documentation", refs := [⟨UsLaw.Cfr.T33.«s230.9», "", none⟩], quote := "Real estate grants of consent to" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s230.9», "k", some 14⟩, rules := [{ kind := .effect, who := "archeological and historical investigation grants", what := "categorically excluded from NEPA documentation", refs := [⟨UsLaw.Cfr.T33.«s230.9», "", none⟩], quote := "Real estate grants for archeological and" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s230.9», "l", some 15⟩, rules := [{ kind := .effect, who := "existing real estate grant renewals", what := "categorically excluded from NEPA documentation", refs := [⟨UsLaw.Cfr.T33.«s230.9», "", none⟩], quote := "Renewal and minor amendments of existing" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s230.9», "m", some 16⟩, rules := [{ kind := .effect, who := "GSA excess property reporting", what := "categorically excluded from NEPA documentation", refs := [⟨UsLaw.Cfr.T33.«s230.9», "", none⟩], quote := "Reporting excess real property to the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s230.9», "n", some 17⟩, rules := [{ kind := .effect, who := "boundary agreements and encroachment disposals", what := "categorically excluded from NEPA documentation", refs := [⟨UsLaw.Cfr.T33.«s230.9», "", none⟩], quote := "Boundary line agreements and disposal of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s230.9», "o", some 18⟩, rules := [{ kind := .effect, who := "excess easement interest disposals", what := "categorically excluded from NEPA documentation", refs := [⟨UsLaw.Cfr.T33.«s230.9», "", none⟩], quote := "Disposal of excess easement interest to" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s230.9», "p", some 19⟩, rules := [{ kind := .effect, who := "off-site building disposals", what := "categorically excluded from NEPA documentation", refs := [⟨UsLaw.Cfr.T33.«s230.9», "", none⟩], quote := "Disposal of existing buildings and improvements" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s230.9», "q", some 20⟩, rules := [{ kind := .effect, who := "cottage site area sales", what := "categorically excluded from NEPA documentation", refs := [⟨UsLaw.Cfr.T33.«s230.9», "", none⟩], quote := "Sale of existing cottage site areas." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s230.9», "r", some 21⟩, rules := [{ kind := .effect, who := "public domain land returns", what := "categorically excluded from NEPA documentation", refs := [⟨UsLaw.Cfr.T33.«s230.9», "", none⟩], quote := "Return of public domain lands to" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s230.9», "s", some 22⟩, rules := [{ kind := .effect, who := "land transfers to Federal agencies", what := "categorically excluded from NEPA documentation", refs := [⟨UsLaw.Cfr.T33.«s230.9», "", none⟩], quote := "Transfer and grants of lands to" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
-
-noncomputable def c_s234_1 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s234.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s234.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "ASPs", what := "prescribe procedures for executing Corps Civil Works mission", refs := [⟨UsLaw.Usc.T42.«s1962–3», "", none⟩], quote := "This part prescribes the Agency Specific" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.1», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.1», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.1», "d", some 3⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s234_10 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s234.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s234.10», "a", some 0⟩, rules := [{ kind := .duty, who := "Corps", what := "compare alternatives to each other and No Action", quote := "Alternatives shall be compared to each" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.10», "a/1", some 1⟩, rules := [{ kind := .permission, who := "Corps", what := "consider temporal factors in alternative evaluations", refs := [⟨UsLaw.Cfr.T33.«s234.10», "a", some 0⟩], quote := "Temporal factors, since certain effects may" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.10», "a/2", some 2⟩, rules := [{ kind := .permission, who := "Corps", what := "conduct regional-scale analyses separate from net public benefits", refs := [⟨UsLaw.Cfr.T33.«s234.10», "a", some 0⟩], quote := "Regional-scale analyses may be useful" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.10», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Corps", what := "engage stakeholders on alternative preferences and effects", refs := [⟨UsLaw.Cfr.T33.«s234.10», "a", some 0⟩], quote := "Robust engagement at this stage shall" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.10», "b", some 4⟩, rules := [{ kind := .duty, who := "Corps", what := "assess and describe tradeoffs among potential alternatives", quote := "Tradeoffs among potential alternatives will be" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.10», "b/1", some 5⟩, rules := [{ kind := .duty, who := "Corps", what := "reflect effectiveness of alternatives in solving water problem", refs := [⟨UsLaw.Cfr.T33.«s234.10», "b", some 4⟩], quote := "effectiveness of alternatives in solving the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.10», "b/2", some 6⟩, rules := [{ kind := .duty, who := "Corps", what := "reflect monetary and nonmonetary sacrifices relative to baseline", refs := [⟨UsLaw.Cfr.T33.«s234.10», "b", some 4⟩], quote := "What must be given up in" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.10», "b/3", some 7⟩, rules := [{ kind := .duty, who := "Corps", what := "reflect differences among alternatives in tradeoff displays", refs := [⟨UsLaw.Cfr.T33.«s234.10», "b", some 4⟩], quote := "The differences among alternatives." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.10», "c", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.10», "c/1", some 9⟩, rules := [{ kind := .duty, who := "Corps", what := "address completeness, effectiveness, efficiency, and acceptability criteria", refs := [⟨UsLaw.Cfr.T33.«s234.10», "c", some 8⟩], quote := "analysis must explicitly address the extent" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.10», "c/2", some 10⟩, rules := [{ kind := .duty, who := "Corps", what := "include matrix summarizing tradeoffs relative to baseline", refs := [⟨UsLaw.Cfr.T33.«s234.10», "c", some 8⟩], quote := "matrix summarizing the tradeoffs, relative to" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.10», "c/3", some 11⟩, rules := [{ kind := .duty, who := "Corps", what := "display other important tradeoffs using text and tables", refs := [⟨UsLaw.Cfr.T33.«s234.10», "c", some 8⟩], quote := "Additional text and tables should display" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.10», "c/4", some 12⟩, rules := [{ kind := .duty, who := "Corps", what := "include summary table displaying measured and qualitative effects", refs := [⟨UsLaw.Cfr.T33.«s234.10», "c", some 8⟩], quote := "summary table displaying the economic, environmental," }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.10», "c/5", some 13⟩, rules := [{ kind := .duty, who := "Corps", what := "include table showing extent Guiding Principles are achieved", refs := [⟨UsLaw.Cfr.T33.«s234.10», "c", some 8⟩], quote := "table indicating the extent to which" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s234_11 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s234.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s234.11», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Corps", what := "explain assumptions and net public benefits in report", quote := "report must include an explanation of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.11», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.11», "a/2/i", some 3⟩, rules := [{ kind := .permission, who := "Corps", what := "recommend authorization of an alternative project, program, plan", refs := [⟨UsLaw.Cfr.T33.«s234.11», "a/2", some 2⟩], quote := "Authorization of an alternative project, program," }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.11», "a/2/ii", some 4⟩, rules := [{ kind := .permission, who := "Corps", what := "recommend implementation of an alternative under existing law", refs := [⟨UsLaw.Cfr.T33.«s234.11», "a/2", some 2⟩], quote := "Implementation of an alternative under existing" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.11», "a/2/iii", some 5⟩, rules := [{ kind := .permission, who := "Corps", what := "recommend implementation of a project by others", refs := [⟨UsLaw.Cfr.T33.«s234.11», "a/2", some 2⟩], quote := "Implementation of a project, program or" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.11», "a/2/iv", some 6⟩, rules := [{ kind := .permission, who := "Corps", what := "recommend no action", refs := [⟨UsLaw.Cfr.T33.«s234.11», "a/2", some 2⟩], quote := "No action." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.11», "a/3", some 7⟩, rules := [{ kind := .duty, who := "Corps", what := "evaluate and justify each separable element independently", quote := "analyze, evaluate, fully consider, and justify" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.11», "a/4", some 8⟩, rules := [{ kind := .duty, who := "Corps", what := "clearly delineate recommended Federal water resources project actions", quote := "recommendation will clearly delineate the Federal" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.11», "b", some 9⟩, rules := [{ kind := .duty, who := "Corps", what := "obtain exception from Assistant Secretary to recommend plan", exc := ["recommended plan maximizes net public benefits"], quote := "requires an exception from the Assistant" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s234_2 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s234.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s234.2», "", none⟩, rules := [{ kind := .definition, who := "Acceptability", what := "viability and appropriateness from perspective of general public", quote := "Acceptability. The viability and appropriateness of" },
-        { kind := .definition, who := "Adaptive management", what := "iterative process to design, implement, monitor, adjust action", quote := "Adaptive management. A deliberate, iterative, and" },
-        { kind := .definition, who := "Completeness", what := "extent alternative accounts for all necessary features and actions", quote := "Completeness. The extent to which an" },
-        { kind := .definition, who := "Effectiveness", what := "extent alternative alleviates problems and achieves opportunities", quote := "Effectiveness. The extent to which an" },
-        { kind := .definition, who := "Efficiency", what := "extent alternative alleviates problems and realizes opportunities least cost", quote := "Efficiency. The extent to which an" },
-        { kind := .definition, who := "Federal investment", what := "Corps investments related to water resources development projects", quote := "Federal investment. Investments made by the" },
-        { kind := .definition, who := "Federal Objective", what := "fundamental goal of Federal investments in water resources", quote := "Federal Objective. The fundamental goal of" },
-        { kind := .definition, who := "Indigenous Knowledge", what := "body of observations, knowledge, practices developed by Tribes", quote := "Indigenous Knowledge. Indigenous Knowledge may be" },
-        { kind := .definition, who := "Nature-based alternatives", what := "alternative comprised of actions to manage ecosystems for challenges", quote := "Nature-based alternatives. An alternative comprised of" },
-        { kind := .definition, who := "Non-Federal interest", what := "legally constituted public body or authorized non-profit entity", refs := [⟨UsLaw.Cfr.T33.«s234.2», "2", some 0⟩, ⟨UsLaw.Usc.T25.«s5304», "", none⟩], quote := "Non-Federal interest. (1) A legally" },
-        { kind := .definition, who := "Nonstructural alternative", what := "alternative comprised of nonstructural approaches addressing water problem", quote := "" },
-        { kind := .definition, who := "Nonstructural approach", what := "approach altering use of infrastructure to minimize adverse changes", quote := "" },
-        { kind := .definition, who := "Professional judgment", what := "evidence-based decision relying on training and experience", quote := "" },
-        { kind := .definition, who := "Public benefits", what := "economic, environmental, and social impacts", quote := "" },
-        { kind := .definition, who := "Regional economic development effects", what := "changes in distribution of regional economic activity from alternative", quote := "" },
-        { kind := .definition, who := "Regulatory", what := "activities subject to legal restrictions promulgated by Federal Government", quote := "" },
-        { kind := .definition, who := "Resilience", what := "ability to prepare for, withstand, and recover from disruptions", quote := "" },
-        { kind := .definition, who := "Sustainable", what := "creation and maintenance of conditions where humans and nature coexist", quote := "" },
-        { kind := .definition, who := "Tribal Nation", what := "entity acknowledged by Secretary of Interior under 25 U.S.C. 5130", refs := [⟨UsLaw.Usc.T25.«s5130», "", none⟩], quote := "" },
-        { kind := .definition, who := "Unwise use of floodplains", what := "action diminishing public health/safety or adversely impacting floodplain functions", quote := "" },
-        { kind := .definition, who := "Watershed", what := "land area that drains to a common waterbody", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.2», "2", some 0⟩, rules := [] }],
-    worded := [none, some 0] }
-
-noncomputable def c_s234_3 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s234.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s234.3», "", none⟩, rules := [{ kind := .right, who := "Corps or non-Federal entity", what := "request exception in writing to part requirements or policy", quote := "Exceptions to any requirements or policy" },
-        { kind := .power, who := "Assistant Secretary of the Army for Civil Works", what := "decide requested exceptions in writing", refs := [⟨UsLaw.Cfr.T33.«s234.3», "", none⟩], quote := "will be reviewed for a decision" }] }],
-    worded := [none] }
-
-noncomputable def c_s234_4 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s234.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s234.4», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.4», "b", some 1⟩, rules := [{ kind := .duty, who := "Corps", what := "accomplish Federal Objective by maximizing development and protecting systems", refs := [⟨UsLaw.Cfr.T33.«s234.4», "b/1", some 2⟩, ⟨UsLaw.Cfr.T33.«s234.4», "b/2", some 3⟩, ⟨UsLaw.Cfr.T33.«s234.4», "b/3", some 4⟩, ⟨UsLaw.Usc.T42.«s1962–3», "", none⟩], quote := "The Corps shall accomplish this Federal" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.4», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.4», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.4», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.4», "c", some 5⟩, rules := [{ kind := .duty, who := "Corps", what := "strive to maximize net public benefits to society", quote := "The Corps shall strive to maximize" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.4», "d/1", some 7⟩, rules := [{ kind := .duty, who := "Corps", what := "conduct PR&G analysis for designated Civil Works water investments", exc := ["excluded under d/2"], refs := [⟨UsLaw.Cfr.T33.«s234.4», "d/2", some 8⟩, ⟨UsLaw.Usc.T33.«s549a», "", none⟩], quote := "The PR&G analysis under the Corps'" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.4», "d/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.4», "d/2/i", some 9⟩, rules := [{ kind := .exemption, who := "regulatory actions", what := "exempt from PR&G analysis requirements under this part", refs := [⟨UsLaw.Cfr.T33.«s234.4», "d/2", some 8⟩, ⟨UsLaw.Usc.T33.«s1344», "", none⟩], quote := "Regulatory actions, such as the issuance" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.4», "d/2/ii", some 10⟩, rules := [{ kind := .exemption, who := "real estate actions", what := "exempt from PR&G analysis requirements under this part", refs := [⟨UsLaw.Cfr.T33.«s234.4», "d/2", some 8⟩], quote := "Real estate actions." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.4», "d/2/iii", some 11⟩, rules := [{ kind := .exemption, who := "Planning Assistance to States program", what := "exempt from PR&G analysis requirements under this part", refs := [⟨UsLaw.Cfr.T33.«s234.4», "d/2", some 8⟩], quote := "Planning Assistance to States program." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.4», "d/2/iv", some 12⟩, rules := [{ kind := .exemption, who := "Flood Plain Management Services program", what := "exempt from PR&G analysis requirements under this part", refs := [⟨UsLaw.Cfr.T33.«s234.4», "d/2", some 8⟩], quote := "Flood Plain Management Services program." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.4», "d/2/v", some 13⟩, rules := [{ kind := .exemption, who := "Section 14 program", what := "exempt from PR&G analysis requirements under this part", refs := [⟨UsLaw.Cfr.T33.«s234.4», "d/2", some 8⟩, ⟨UsLaw.Usc.T33.«s408», "", none⟩], quote := "Section 14 of the Rivers and" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.4», "d/2/vi", some 14⟩, rules := [{ kind := .exemption, who := "Public Law 84-99 program", what := "exempt from PR&G analysis requirements under this part", refs := [⟨UsLaw.Cfr.T33.«s234.4», "d/2", some 8⟩], quote := "Public Law 84-99 program." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.4», "d/2/vii", some 15⟩, rules := [{ kind := .exemption, who := "Water Infrastructure Finance and Innovation Act Program", what := "exempt from PR&G analysis requirements under this part", refs := [⟨UsLaw.Cfr.T33.«s234.4», "d/2", some 8⟩], quote := "Water Infrastructure Finance and Innovation Act" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.4», "d/2/viii", some 16⟩, rules := [{ kind := .exemption, who := "Environmental Infrastructure projects", what := "exempt from PR&G analysis requirements under this part", refs := [⟨UsLaw.Cfr.T33.«s234.4», "d/2", some 8⟩], quote := "Environmental Infrastructure projects." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.4», "d/2/ix", some 17⟩, rules := [{ kind := .exemption, who := "Land management plans", what := "exempt from PR&G analysis requirements under this part", refs := [⟨UsLaw.Cfr.T33.«s234.4», "d/2", some 8⟩], quote := "Land management plans." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.4», "d/2/x", some 18⟩, rules := [{ kind := .exemption, who := "routine O&M activities", what := "exempt from PR&G analysis requirements under this part", exc := ["significant proposed changes to existing plan"], refs := [⟨UsLaw.Cfr.T33.«s234.4», "d/2", some 8⟩], quote := "Operation and maintenance activities that are" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.4», "d/2/xi", some 19⟩, rules := [{ kind := .exemption, who := "International and Interagency Services actions", what := "exempt from PR&G analysis requirements under this part", refs := [⟨UsLaw.Cfr.T33.«s234.4», "d/2", some 8⟩], quote := "International and Interagency Services and Support" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.4», "d/2/xii", some 20⟩, rules := [{ kind := .exemption, who := "research or monitoring activities", what := "exempt from PR&G analysis requirements under this part", refs := [⟨UsLaw.Cfr.T33.«s234.4», "d/2", some 8⟩], quote := "Research or monitoring activities." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.4», "d/2/xiii", some 21⟩, rules := [{ kind := .exemption, who := "emergency actions", what := "exempt from PR&G analysis requirements under this part", refs := [⟨UsLaw.Cfr.T33.«s234.4», "d/2", some 8⟩], quote := "Emergency actions." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.4», "d/2/xiv", some 22⟩, rules := [{ kind := .exemption, who := "actions below financial thresholds", what := "exempt from PR&G analysis requirements under this part", refs := [⟨UsLaw.Cfr.T33.«s234.4», "d/2", some 8⟩, ⟨UsLaw.Cfr.T33.«s234.5», "c", some 4⟩], quote := "Projects, programs, or plans that fall" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.4», "d/2/xv", some 23⟩, rules := [{ kind := .exemption, who := "ASA(CW)-exempted actions", what := "exempt from PR&G analysis requirements under this part", refs := [⟨UsLaw.Cfr.T33.«s234.4», "d/2", some 8⟩, ⟨UsLaw.Cfr.T33.«s234.3», "", none⟩], quote := "Additional programs, plans, or projects which" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
-
-noncomputable def c_s234_5 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s234.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s234.5», "a", some 0⟩, rules := [{ kind := .procedure, who := "Corps", what := "determine whether level of analysis is standard or scaled", refs := [⟨UsLaw.Cfr.T33.«s234.5», "a/1", some 1⟩, ⟨UsLaw.Cfr.T33.«s234.5», "a/2", some 2⟩], quote := "the level of analysis shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.5», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.5», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.5», "b", some 3⟩, rules := [{ kind := .duty, who := "Corps", what := "ensure cumulative small routine actions do not elevate analysis level", quote := "The Corps will ensure that cumulative" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.5», "c", some 4⟩, rules := [{ kind := .procedure, who := "Corps", what := "use present value of Federal investment to apply thresholds", refs := [⟨UsLaw.Cfr.T33.«s234.5», "c", some 4⟩], quote := "it is the level of the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s234_6 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s234.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s234.6», "a", some 0⟩, rules := [{ kind := .procedure, who := "Corps", what := "screen alternatives impacting Tribal treaty and water rights", quote := "screening alternatives that impact Tribal treaty" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.6», "b", some 1⟩, rules := [{ kind := .duty, who := "Army Civil Works", what := "seek opportunities to integrate other environmental reviews", quote := "Army Civil Works shall seek opportunities" },
-        { kind := .permission, who := "Army Civil Works", what := "integrate this part and NEPA analyses in single document", quote := "may integrate this part and NEPA" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.6», "c", some 2⟩, rules := [{ kind := .purpose, who := "Corps", what := "promote overarching concepts through investments in water resources", quote := "Guiding Principles provide the overarching concepts" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.6», "c/1", some 3⟩, rules := [{ kind := .definition, who := "Environmental justice", what := "just treatment and involvement of all people in agency decisions", quote := "Environmental justice refers to the just" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.6», "c/1/i", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.6», "c/1/ii", some 5⟩, rules := [{ kind := .duty, who := "Army Civil Works", what := "advance equity by meeting the needs of communities", quote := "Army Civil Works projects and programs shall" },
-        { kind := .duty, who := "Army Civil Works", what := "put disadvantaged communities at front and center of studies", quote := "planning process shall put these communities" },
-        { kind := .duty, who := "Corps", what := "avoid, minimize, or mitigate disproportionate adverse burdens", quote := "burdens of project alternatives on communities with" },
-        { kind := .duty, who := "Corps", what := "ensure communities with EJ concerns have meaningful participation opportunities", quote := "Corps shall ensure that communities with" },
-        { kind := .duty, who := "Corps", what := "display, disclose, and consider effects on EJ communities transparently", quote := "Corps shall also be transparent in" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.6», "c/2", some 6⟩, rules := [{ kind := .duty, who := "Federal entities", what := "meet some level of floodplain resilience for investments affecting floodplains", quote := "floodplains must meet some level of" },
-        { kind := .duty, who := "Corps", what := "minimize adverse impacts and mitigate unavoidable impacts using nature-based approaches", cond := ["construction or adverse impacts cannot be avoided"], quote := "must minimize adverse impacts to these" },
-        { kind := .duty, who := "Corps", what := "identify and communicate potential adverse effects on floodplain functions", quote := "Corps shall identify and communicate potential" },
-        { kind := .duty, who := "Corps", what := "strive to sustain floodplain's natural and beneficial functions", quote := "Corps shall strive to sustain the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.6», "c/3", some 7⟩, rules := [{ kind := .duty, who := "Corps", what := "protect existing ecosystem functions in alternatives", quote := "Alternatives shall protect the existing functions" },
-        { kind := .permission, who := "Corps", what := "restore health of damaged ecosystems where feasible", quote := "may restore the health of damaged" },
-        { kind := .duty, who := "Corps", what := "strive to minimize environmental impacts", when := "adverse impacts cannot be completely avoided", quote := "alternatives shall strive to minimize environmental" },
-        { kind := .duty, who := "Corps", what := "incorporate and evaluate mitigation to offset damages", when := "alternative will cause unavoidable damage", quote := "mitigation to offset damages shall be" },
-        { kind := .duty, who := "Corps", what := "consider ecosystem resilience in developing alternatives", quote := "consideration shall be given to ecosystem" },
-        { kind := .duty, who := "Corps", what := "measure affected ecosystem health as baseline and projected", when := "evaluating alternatives", quote := "health of the affected ecosystem shall" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.6», "c/4", some 8⟩, rules := [{ kind := .duty, who := "Corps", what := "strive to avoid, reduce, or mitigate significant safety risks", quote := "Alternative solutions shall strive to avoid" },
-        { kind := .duty, who := "Corps", what := "evaluate, consider, and document alternative impacts on safety risks", quote := "public safety must be evaluated for" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.6», "c/5", some 9⟩, rules := [{ kind := .duty, who := "Corps", what := "encourage sustainable economic development through water resources investments", quote := "investments in water resources shall encourage" },
-        { kind := .duty, who := "Corps", what := "present information on environmental resources where feasible", quote := "Analysis under sustainable economic development shall" },
-        { kind := .duty, who := "Corps", what := "include information on current and projected socio-economic conditions", quote := "Analysis shall also include information on" },
-        { kind := .duty, who := "Corps", what := "incorporate economic, social, and environmental effects into alternative analysis", quote := "benefits shall be incorporated into the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.6», "c/6", some 10⟩, rules := [{ kind := .duty, who := "Corps", what := "determine appropriately sized watershed case-specifically based on facts", quote := "need being addressed shall be a" },
-        { kind := .duty, who := "Corps", what := "account for other potential investments in the watershed", quote := "investments in the watershed shall also" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.6», "d/1", some 12⟩, rules := [{ kind := .duty, who := "Corps", what := "emphasize collaboration with Tribes, stakeholders, EJ communities, and public", quote := "and shall be emphasized throughout the" },
-        { kind := .right, who := "Tribes and EJ communities", what := "have opportunity to play key role starting earliest phase", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.6», "d/2", some 13⟩, rules := [{ kind := .duty, who := "Army Civil Works", what := "seek to meaningfully collaborate with other entities", quote := "Army Civil Works shall seek to" },
-        { kind := .duty, who := "Army Civil Works", what := "use best practices and techniques for engagement", quote := "and shall use best practices and" },
-        { kind := .duty, who := "Army Civil Works", what := "consider Corps, Tribal, and community resource constraints", quote := "Engagement strategies shall consider Corps, Tribal" },
-        { kind := .duty, who := "Army Civil Works", what := "incorporate Indigenous Knowledge and stakeholder information into problem definition", quote := "public shall be incorporated into the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.6», "e", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.6», "f", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.6», "f/1", some 16⟩, rules := [{ kind := .duty, who := "Corps", what := "ensure planning goals and objectives are consistent with authority", refs := [⟨UsLaw.Cfr.T33.«s234.6», "f", some 15⟩], quote := "Ensure that the planning goals and" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.6», "f/2", some 17⟩, rules := [{ kind := .duty, who := "Corps", what := "identify study purpose, Federal role, and stakeholder views", refs := [⟨UsLaw.Cfr.T33.«s234.6», "f", some 15⟩], quote := "Clearly identify the purpose of the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.6», "f/3", some 18⟩, rules := [{ kind := .duty, who := "Corps", what := "describe problems and opportunities without foreclosing reasonable alternatives", refs := [⟨UsLaw.Cfr.T33.«s234.6», "f", some 15⟩], quote := "Describe the problems and opportunities to" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.6», "f/4", some 19⟩, rules := [{ kind := .duty, who := "Corps", what := "define the study area including relevant watershed activities", refs := [⟨UsLaw.Cfr.T33.«s234.6», "f", some 15⟩], quote := "Define the study area, including activities" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.6», "f/5", some 20⟩, rules := [{ kind := .duty, who := "Corps", what := "describe plans for stakeholder involvement", refs := [⟨UsLaw.Cfr.T33.«s234.6», "f", some 15⟩], quote := "Describe the plans for stakeholder involvement." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.6», "f/6", some 21⟩, rules := [{ kind := .duty, who := "Corps", what := "prepare summary of planning objectives and constraints", refs := [⟨UsLaw.Cfr.T33.«s234.6», "f", some 15⟩], quote := "Prepare a summary of the planning" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.6», "f/7", some 22⟩, rules := [{ kind := .duty, who := "Corps", what := "include discussion of regional and resource social/cultural context", refs := [⟨UsLaw.Cfr.T33.«s234.6», "f", some 15⟩], quote := "Include a discussion of the social" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.6», "g", some 23⟩, rules := [{ kind := .duty, who := "Corps", what := "summarize economic, environmental, and social setting within study area", quote := "within the study area shall cover" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.6», "g/1", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.6», "g/2", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.6», "g/3", some 26⟩, rules := [{ kind := .definition, who := "without-project condition", what := "most likely condition expected without Corps investment over analysis period", quote := "“without-project condition” is the most" },
-        { kind := .duty, who := "Corps", what := "consider effects of climate change using multiple scenario analyses", quote := "shall consider effects of climate change" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.6», "g/4", some 27⟩, rules := [{ kind := .definition, who := "with-project condition", what := "most likely condition expected with specific Corps project or program", quote := "“with-project condition” is the most" },
-        { kind := .duty, who := "Corps", what := "consider effects of climate change using multiple scenario analyses", quote := "and shall consider effects of climate" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.6», "g/5", some 28⟩, rules := [{ kind := .duty, who := "Corps", what := "prepare and make available summary defining conditions", quote := "foreseeable future conditions shall be prepared" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.6», "h", some 29⟩, rules := [{ kind := .duty, who := "Corps", what := "alleviate unsatisfactory conditions or address water resources problem/opportunity", quote := "primary function of an alternative must" },
-        { kind := .duty, who := "Corps", what := "identify relevant parties, authorities, interrelation, and sequencing", cond := ["alternative includes actions beyond Corps missions"], quote := "alternatives shall identify the relevant parties" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.6», "h/1", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.6», "h/2", some 31⟩, rules := [{ kind := .duty, who := "Corps", what := "integrate nonstructural approaches and nature-based solutions into development/evaluation", quote := "planning objectives shall be an integral" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.6», "h/3", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.6», "h/4", some 33⟩, rules := [{ kind := .duty, who := "Corps", what := "consider interrelated effects and seek to maximize net benefits", quote := "Corps shall consider each of these" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33] }
-
-noncomputable def c_s234_7 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s234.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s234.7», "a", some 0⟩, rules := [{ kind := .duty, who := "Corps", what := "clearly describe key assumptions affecting alternative analysis in study", quote := "Any key assumptions that affect the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.7», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Corps", what := "conduct benefit-cost analysis for each alternative", quote := "benefit-cost analysis would be conducted for" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.7», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Corps", what := "align with latest Federal methods and guidance", cond := ["deemed appropriate by Corps"], quote := "align with the latest Federal methods" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.7», "c/1", some 5⟩, rules := [{ kind := .duty, who := "Corps", what := "use best available actionable science to support evaluation", cond := ["sufficient funding available", "information relevant and appropriate"], quote := "shall use the best available actionable" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.7», "c/2", some 6⟩, rules := [{ kind := .duty, who := "Corps", what := "maintain alternatives analysis detail sufficient to inform decision-making", quote := "should be sufficient to inform the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.7», "d", some 7⟩, rules := [{ kind := .duty, who := "Corps", what := "identify, describe, and quantify feasible areas of risk", quote := "shall identify, describe, and quantify (if" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.7», "e", some 8⟩, rules := [{ kind := .duty, who := "Corps", what := "identify and evaluate adaptive management measures as alternatives", cond := ["commensurate with proposed activity and resources"], quote := "measures shall be clearly identified and" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.7», "f", some 9⟩, rules := [{ kind := .duty, who := "Corps", what := "identify and account for climate change conditions", quote := "Conditions resulting from a changing climate" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.7», "g", some 10⟩, rules := [{ kind := .duty, who := "Corps", what := "consider multiple uses, competing demands, and future uses", quote := "consideration of multiple uses, competing demands," }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.7», "h", some 11⟩, rules := [{ kind := .duty, who := "Corps", what := "include full nonstructural and full nature-based alternatives", quote := "a full nonstructural in addition to" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.7», "i", some 12⟩, rules := [{ kind := .duty, who := "Corps", what := "ensure each alternative protects Tribal treaty rights", quote := "Each of the alternatives considered for" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.7», "j", some 13⟩, rules := [{ kind := .duty, who := "Corps", what := "ensure alternatives are consistent with applicable State laws", exc := ["conflicting with Federal laws and regulations"], quote := "must be consistent with applicable State" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.7», "k", some 14⟩, rules := [{ kind := .duty, who := "Corps", what := "ensure alternatives meet treaty and international obligations", quote := "must be consistent with meeting treaty" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.7», "l", some 15⟩, rules := [{ kind := .duty, who := "Corps", what := "document period of analysis with appropriate justification", quote := "period of analysis for the study" }] }],
-    worded := [some 0, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s234_8 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s234.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s234.8», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.8», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Corps", what := "include a No Action alternative in final array", exc := ["feasibility exception under (f) applies"], refs := [⟨UsLaw.Cfr.T33.«s234.8», "f", some 11⟩], quote := "A No Action alternative." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.8», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Corps", what := "include a nonstructural alternative in final array", exc := ["feasibility exception under (f) applies"], refs := [⟨UsLaw.Cfr.T33.«s234.8», "f", some 11⟩], quote := "A nonstructural alternative: An alternative that" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.8», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Corps", what := "include a nature-based solution alternative in final array", exc := ["feasibility exception under (f) applies"], refs := [⟨UsLaw.Cfr.T33.«s234.8», "f", some 11⟩], quote := "A nature-based solution alternative: An" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.8», "a/4", some 4⟩, rules := [{ kind := .duty, who := "Corps", what := "include an environmentally preferred alternative in final array", exc := ["feasibility exception under (f) applies"], refs := [⟨UsLaw.Cfr.T33.«s234.8», "f", some 11⟩], quote := "An environmentally preferred alternative." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.8», "a/5", some 5⟩, rules := [{ kind := .duty, who := "Corps", what := "include alternative seeking to maximize net public benefits", exc := ["feasibility exception under (f) applies"], refs := [⟨UsLaw.Cfr.T33.«s234.8», "f", some 11⟩], quote := "An alternative that seeks to maximize" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.8», "a/6", some 6⟩, rules := [{ kind := .duty, who := "Corps", what := "include an alternative that is locally preferred", exc := ["feasibility exception under (f) applies"], refs := [⟨UsLaw.Cfr.T33.«s234.8», "f", some 11⟩], quote := "An alternative that is locally preferred." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.8», "b", some 7⟩, rules := [{ kind := .duty, who := "Corps", what := "consider nonstructural and nature-based solutions in other alternatives", quote := "Nonstructural measures and nature-based solutions shall" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.8», "c", some 8⟩, rules := [{ kind := .permission, who := "Corps", what := "identify same alternative as multiple required alternatives", quote := "same alternative may be identified as" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.8», "d", some 9⟩, rules := [{ kind := .duty, who := "Corps", what := "include mitigation of unavoidable adverse effects in alternative", quote := "Mitigation of unavoidable adverse effects associated" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.8», "e", some 10⟩, rules := [{ kind := .duty, who := "Corps", what := "identify and explain required legal, regulatory, or policy changes", cond := ["alternative requires legal, regulatory, or policy changes"], quote := "those changes must be clearly identified" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.8», "f", some 11⟩, rules := [{ kind := .duty, who := "Corps", what := "document decision to omit required alternative lacking feasible solution", quote := "study must document that decision." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.8», "g", some 12⟩, rules := [{ kind := .duty, who := "Corps", what := "include specified contextual elements in final array discussion", quote := "discussion of the final array of" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s401.90», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.90», "a/1", some 1⟩, rules := [{ kind := .power, who := "an officer", what := "board vessel and examine vessel, equipment, cargo", scope := "Canadian and U.S. waters", quote := "officer may board any vessel" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.90», "a/2", some 2⟩, rules := [{ kind := .power, who := "an officer", what := "board vessel and determine adequate manning", scope := "Canadian and U.S. waters", quote := "Determine that the vessel is" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.90», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.90», "b/1", some 4⟩, rules := [{ kind := .power, who := "a Manager's officer", what := "require person in charge produce documents", scope := "Canadian waters", refs := [⟨UsLaw.Cfr.T33.«s401.90», "a/1", some 1⟩, ⟨UsLaw.Cfr.T33.«s401.90», "a/2", some 2⟩], quote := "Require any person appearing to" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.90», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.90», "b/2/i", some 6⟩, rules := [{ kind := .power, who := "a Manager's officer", what := "use vessel computer system to examine data", scope := "Canadian waters", quote := "Use or cause to be used" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.90», "b/2/ii", some 7⟩, rules := [{ kind := .power, who := "a Manager's officer", what := "reproduce and remove records from data", scope := "Canadian waters", quote := "Reproduce any record, or cause" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.90», "b/2/iii", some 8⟩, rules := [{ kind := .power, who := "a Manager's officer", what := "use copying equipment to make copies", scope := "Canadian waters", quote := "Use or cause to be used" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.90», "c", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.90», "c/1", some 10⟩, rules := [{ kind := .duty, who := "owner, possessor, controller, or person on vessel", what := "give officer all reasonable inspection assistance", scope := "Canadian waters", quote := "Give the officer all reasonable" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.90», "c/2", some 11⟩, rules := [{ kind := .duty, who := "owner, possessor, controller, or person on vessel", what := "provide officer with relevant information required", scope := "Canadian waters", quote := "Provide the officer with any" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s401.90», "d", some 12⟩, rules := [{ kind := .duty, who := "vessels", what := "provide safe and approved means of boarding", quote := "Vessels shall provide a safe" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
-noncomputable def c_s234_9 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s234.9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s234.9», "a", some 0⟩, rules := [{ kind := .duty, who := "Corps", what := "describe, evaluate, and estimate key effects in final array", quote := "analysis should describe, evaluate, and estimate" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.9», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.9», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Corps", what := "incorporate methods evaluating public benefits compared to costs", refs := [⟨UsLaw.Cfr.T33.«s234.9», "b", some 1⟩], quote := "How public benefits of an alternative" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.9», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Corps", what := "incorporate methods evaluating performance against study objectives", refs := [⟨UsLaw.Cfr.T33.«s234.9», "b", some 1⟩], quote := "How alternatives perform against the objectives" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.9», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Corps", what := "incorporate methods evaluating performance against four formulation criteria", refs := [⟨UsLaw.Cfr.T33.«s234.9», "b", some 1⟩], quote := "How alternatives perform against the four" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s234.9», "c", some 5⟩, rules := [{ kind := .duty, who := "Corps", what := "quantify and monetize practicable costs and benefits", quote := "costs and benefits must be quantified" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s238_1 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s238.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s238.1», "", none⟩, rules := [{ kind := .purpose, who := "Corps", what := "provide policies for participation in flood damage reduction", quote := "regulation provides policies and guidance for" }] }],
-    worded := [none] }
-
-noncomputable def c_s238_10 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s238.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s238.10», "", none⟩, rules := [{ kind := .duty, who := "reporting officers", what := "comply with 1965 SCS-Corps Agreement in determining responsible agency", quote := "reporting officers shall comply with the 1965 Agreement" }] }],
-    worded := [none] }
-
-noncomputable def c_s238_2 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s238.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s238.2», "", none⟩, rules := [{ kind := .effect, who := "all OCE elements and field operating activities", what := "apply regulation across Civil Works responsibilities", quote := "applicable to all OCE elements and" }] }],
-    worded := [none] }
-
-noncomputable def c_s238_3 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s238.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s238.3», "a", some 0⟩, rules := [{ kind := .other, who := "Corps", what := "incorporate Executive Order 11988 by reference", quote := "Executive Order 11988—Floodplain Management, dated" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s238.3», "b", some 1⟩, rules := [{ kind := .other, who := "Corps", what := "incorporate U.S. Water Resources Council Floodplain Guidelines", quote := "Floodplain Management Guidelines, (43 FR 6030)," }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s238.3», "c", some 2⟩, rules := [{ kind := .other, who := "Corps", what := "incorporate ER 1105-2-811 by reference", quote := "ER 1105-2-811." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s238.3», "d", some 3⟩, rules := [{ kind := .other, who := "Corps", what := "incorporate ER 1140-2-302 by reference", quote := "ER 1140-2-302." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s238.3», "e", some 4⟩, rules := [{ kind := .other, who := "Corps", what := "incorporate ER 1140-2-303 by reference", quote := "ER 1140-2-303." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s238.3», "f", some 5⟩, rules := [{ kind := .other, who := "Corps", what := "incorporate EP 1165-2-2 by reference", quote := "EP 1165-2-2." }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s238_4 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s238.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s238.4», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s238.4», "a", some 0⟩, rules := [{ kind := .definition, who := "urban areas", what := "incorporated or unincorporated political subdivisions providing government and continuous development", refs := [⟨UsLaw.Cfr.T33.«s238.4», "a/1", some 1⟩, ⟨UsLaw.Cfr.T33.«s238.4», "a/2", some 2⟩], quote := "Urban areas are cities, towns, or" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s238.4», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s238.4», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s238.4», "b", some 3⟩, rules := [{ kind := .definition, who := "flood damage reduction works in urban areas", what := "adjustments in land use and facilities reducing urban flooding", quote := "Flood damage reduction works in urban" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s238.4», "c", some 4⟩, rules := [{ kind := .definition, who := "storm sewer systems", what := "urban facilities designed to convey runoff to waterways", quote := "Storm sewer systems are the facilities" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s238_5 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s238.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s238.5», "", none⟩, rules := [{ kind := .duty, who := "Corps", what := "project hydrologic changes for period of analysis", quote := "Hydrologic changes must be projected" },
-        { kind := .permission, who := "Corps", what := "provide non-Federal interests with water consequence information", quote := "Corps may be able to provide non-Federal interests" }] }],
-    worded := [none] }
-
-noncomputable def c_s238_6 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s238.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s238.6», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Federal flood control agencies", what := "use political boundaries to specify project responsibility", quote := "Location of political boundaries will not be used" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s238.6», "a/1", some 1⟩, rules := [{ kind := .permission, who := "Corps of Engineers", what := "accomplish flood damage reduction works", quote := "may be accomplished by the Corps" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s238.6», "a/2", some 2⟩, rules := [{ kind := .duty, who := "non-Federal interests", what := "bear responsibility for constructing storm sewer systems", quote := "Construction of storm sewer systems and components thereof will be" },
-        { kind := .duty, who := "non-Federal interests", what := "design storm sewer systems reducing residual damages", quote := "Non-Federal interests have a responsibility to design" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s238.6», "b", some 3⟩, rules := [{ kind := .duty, who := "Federal flood control agencies", what := "consider objectives and requirements of EO 11988", refs := [⟨UsLaw.Cfr.T33.«s238.3», "a", some 0⟩, ⟨UsLaw.Cfr.T33.«s238.3», "b", some 1⟩], quote := "Consideration will be given to the objectives" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s238_7 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s238.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s238.7», "a/1", some 1⟩, rules := [{ kind := .permission, who := "Corps of Engineers", what := "address urban water damage problems under flood control authorities", cond := ["10-percent flood discharge exceeds 800 cfs downstream", "urban drainage area is at least 1.5 sq mi"], refs := [⟨UsLaw.Cfr.T33.«s238.5», "", none⟩], quote := "may be addressed under the flood control authorities" },
-        { kind := .prohibition, who := "Corps of Engineers", what := "evaluate urban streams receiving runoff from outside urban area using 1.5 sq mi criterion", quote := "shall not be evaluated using this 1.5 square mile" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s238.7», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s238.7», "a/3", some 3⟩, rules := [{ kind := .power, who := "Division Engineers", what := "grant exceptions to 800 cfs 10-percent discharge criterion", exc := ["Division Engineer is for NED or POD"], refs := [⟨UsLaw.Cfr.T33.«s238.7», "a/1", some 1⟩, ⟨UsLaw.Cfr.T33.«s238.7», "a/3/i", some 4⟩, ⟨UsLaw.Cfr.T33.«s238.7», "a/3/ii", some 5⟩], quote := "are authorized to grant exceptions to the 800 cfs" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s238.7», "a/3/i", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s238.7», "a/3/ii", some 5⟩, rules := [{ kind := .procedure, who := "person", what := "submit exception requests from NED and POD to HQDA", refs := [⟨UsLaw.Cfr.T33.«s238.7», "a/1", some 1⟩], quote := "should be submitted to HQDA (DAEN-CWP)" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s238.7», "a/4", some 6⟩, rules := [{ kind := .duty, who := "Corps of Engineers", what := "conform flood damage reduction works to definition and justification procedures", refs := [⟨UsLaw.Cfr.T33.«s238.4», "b", some 3⟩], quote := "Flood damage reduction works must conform to" },
-        { kind := .permission, who := "Corps of Engineers", what := "locate flood reduction measures upstream of qualifying point", cond := ["economically justified by qualified stream reach benefits"], quote := "may be located upstream of the particular point" },
-        { kind := .permission, who := "Corps of Engineers", what := "extend flood control improvements into areas upstream of precise point", cond := ["needed to terminate improvements safely and economically"], quote := "may justify the extension of some portions" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s238.7», "b", some 7⟩, rules := [{ kind := .effect, who := "water damage problems", what := "deemed part of local storm drainage system", exc := ["consistent with criteria for flood control"], quote := "will be considered to be a part of local storm drainage" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s238.7», "c/1", some 9⟩, rules := [{ kind := .effect, who := "man-made conveyance structures", what := "assumed to be part of storm sewer systems", exc := ["conveys natural stream", "cost-effective alternative for flood damage reduction"], quote := "will be assumed to be a part of storm sewer systems" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s238.7», "c/2", some 10⟩, rules := [{ kind := .prohibition, who := "Corps of Engineers", what := "classify sanitary sewage or storm runoff conveyance structures as flood damage reduction works", quote := "will not be classified as flood damage reduction works" },
-        { kind := .effect, who := "flows into natural waterway", what := "assumed part of flow regardless of quality", quote := "will be assumed to be a part of the flow thereof" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s238.7», "d", some 11⟩, rules := [{ kind := .permission, who := "Corps of Engineers", what := "design or construct project part of larger HUD plan", cond := ["joint effort is preferable"], quote := "may participate as required" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s238.7», "e", some 12⟩, rules := [{ kind := .procedure, who := "Corps of Engineers", what := "forward unresolved field disagreement with Federal agency to HQDA", quote := "will be forwarded to HQDA (DAEN-CWR) WASH DC 20314" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s238_8 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s238.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s238.8», "", none⟩, rules := [{ kind := .permission, who := "Corps of Engineers", what := "provide related services to State and local governments", amt := "reimbursable basis", quote := "Corps may provide related services to State" },
-        { kind := .permission, who := "Corps of Engineers", what := "furnish specialized or technical services under Inter-governmental Cooperation Act", exc := ["services can be procured reasonably from private firms"], quote := "may be furnished only when such services cannot be procured" }] }],
-    worded := [none] }
-
-noncomputable def c_s238_9 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s238.9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s238.9», "a", some 0⟩, rules := [{ kind := .duty, who := "non-Federal interests", what := "conform cost sharing and local cooperation to applicable regulations", quote := "Cost sharing and other provisions of local cooperation shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s238.9», "b", some 1⟩, rules := [{ kind := .duty, who := "non-Federal entities", what := "provide assurances to adopt and adhere to flood plain management plan", quote := "will be required to provide satisfactory assurances that" },
-        { kind := .duty, who := "District Engineers", what := "inform agencies of flood plain management services under Flood Control Act", refs := [⟨UsLaw.Usc.T33.«s709a», "", none⟩], quote := "District Engineers will inform HUD, and other concerned" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s241_1 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s241.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s241.1», "", none⟩, rules := [{ kind := .purpose, who := "Corps of Engineers", what := "give general instructions implementing WRDA ability to pay flood control projects", refs := [⟨UsLaw.Usc.T33.«s2213», "m", some 87⟩], quote := "gives general instructions on the implementation of section 103(m)" }] }],
-    worded := [none] }
-
-noncomputable def c_s241_2 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s241.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s241.2», "", none⟩, rules := [{ kind := .effect, who := "rule", what := "applies to HQUSACE elements, Major Subordinate Commands, and District Commands", quote := "applies to all U.S. Army Corps of Engineers Headquarters" }] }],
-    worded := [none] }
-
-noncomputable def c_s241_3 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s241.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s241.3», "", none⟩, rules := [{ kind := .procedure, who := "person", what := "obtain referenced USACE and OPM publications", refs := [⟨UsLaw.Cfr.T33.«s241.3», "d", some 3⟩, ⟨UsLaw.Cfr.T33.«s241.3», "e", some 4⟩, ⟨UsLaw.Cfr.T33.«s241.3», "f", some 5⟩, ⟨UsLaw.Cfr.T33.«s241.3», "g", some 6⟩, ⟨UsLaw.Cfr.T33.«s241.3», "h", some 7⟩, ⟨UsLaw.Cfr.T33.«s241.3», "h/i", some 8⟩], quote := "may be obtained from USACE Pub. Depot" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s241.3», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s241.3», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s241.3», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s241.3», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s241.3», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s241.3», "f", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s241.3», "g", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s241.3», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s241.3», "h/i", some 8⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s241_4 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s241.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s241.4», "a", some 0⟩, rules := [{ kind := .duty, who := "Corps of Engineers", what := "apply ability to pay test to all flood control projects", refs := [⟨UsLaw.Usc.T33.«s2213», "", none⟩], quote := "test which will be applied to all flood control projects" },
-        { kind := .definition, who := "standard share", what := "non-Federal share applying to project before ability to pay consideration", refs := [⟨UsLaw.Usc.T33.«s2213», "", none⟩], quote := "refers to the non-Federal share that would apply" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s241.4», "b", some 1⟩, rules := [{ kind := .duty, who := "Corps of Engineers", what := "subject section 103(a) and (b) flood control cost-sharing agreements to test", refs := [⟨UsLaw.Usc.T33.«s701g», "", none⟩, ⟨UsLaw.Usc.T33.«s701r», "", none⟩, ⟨UsLaw.Usc.T33.«s701s», "", none⟩, ⟨UsLaw.Usc.T33.«s2213», "a", some 0⟩, ⟨UsLaw.Usc.T33.«s2213», "b", some 8⟩, ⟨UsLaw.Usc.T33.«s2213», "m", some 87⟩], quote := "requires that all cost-sharing agreements for flood control" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s241.4», "c", some 2⟩, rules := [{ kind := .duty, who := "Corps of Engineers", what := "conduct ability to pay test independently of financing ability analysis", quote := "shall be conducted independently of any analysis" },
-        { kind := .prohibition, who := "Corps of Engineers", what := "use ability to pay test to affect project scope or budgetary priorities", quote := "shall not be used to affect project scope" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s241.4», "d", some 3⟩, rules := [{ kind := .effect, who := "cost-sharing reductions", what := "apply to construction costs only", quote := "will be applied to construction costs only" },
-        { kind := .effect, who := "operations, maintenance and rehabilitation responsibilities", what := "unaffected by ability to pay test", quote := "responsibilities are unaffected by the ability to pay test" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s241.4», "e", some 4⟩, rules := [{ kind := .duty, who := "Corps of Engineers", what := "apply ability to pay test before adjusting for credits", refs := [⟨UsLaw.Cfr.T33.«s241.3», "e", some 4⟩], quote := "test will be applied before any adjustments are made" },
-        { kind := .effect, who := "allowable credits", what := "limited by lower non-Federal share if ability to pay lowers share", refs := [⟨UsLaw.Cfr.T33.«s241.3», "e", some 4⟩], quote := "allowable amount of credits will be limited by" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s241.4», "f", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s241.4», "f/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s241.4», "f/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s241.4», "f/3", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s241.4», "f/4", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s241.4», "g", some 10⟩, rules := [{ kind := .power, who := "non-Federal interest", what := "waive application of ability to pay test", quote := "Non-Federal interest may, at its discretion, waive" },
-        { kind := .effect, who := "non-Federal interest", what := "deemed able to pay standard cost-share without economic inquiry", cond := ["non-Federal interest waives ability to pay test"], quote := "shall be considered to have the ability to pay" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s241_5 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s241.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s241.5», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s241.5», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "Corps", what := "calculate ratio of flood benefits to costs divided by four", refs := [⟨UsLaw.Cfr.T33.«s241.3», "b", some 1⟩], quote := "Calculate the ratio of flood control" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s241.5», "a/2", some 2⟩, rules := [{ kind := .effect, who := "non-Federal share", what := "standard level applies", cond := ["factor as percentage > standard cost-share"], refs := [⟨UsLaw.Cfr.T33.«s241.5», "a/1", some 1⟩], quote := "the standard level will apply." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s241.5», "a/3", some 3⟩, rules := [{ kind := .effect, who := "project", what := "eligible for reduction to BBF or partial reduction", cond := ["factor as percentage < standard cost-share"], amt := ">= 5%", refs := [⟨UsLaw.Cfr.T33.«s241.5», "a/1", some 1⟩, ⟨UsLaw.Cfr.T33.«s241.5», "b", some 4⟩], quote := "projects may be eligible for either" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s241.5», "b", some 4⟩, rules := [{ kind := .other, who := "project", what := "qualifies for full or fraction of cost-share reduction", quote := "Projects may qualify for the full" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s241.5», "b/1", some 5⟩, rules := [{ kind := .duty, who := "HQUSACE", what := "perform and distribute calculations via Engineering Circulars", refs := [⟨UsLaw.Cfr.T33.«s241.5», "b/2", some 6⟩, ⟨UsLaw.Cfr.T33.«s241.5», "b/3", some 7⟩], quote := "the calculations in § 241.5(b) (2)" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s241.5», "b/2", some 6⟩, rules := [{ kind := .procedure, who := "HQUSACE", what := "determine three-year average state personal income index", refs := [⟨UsLaw.Cfr.T33.«s241.3», "c", some 2⟩, ⟨UsLaw.Cfr.T33.«s241.3», "d", some 3⟩], quote := "determine the level of per capita" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s241.5», "b/3", some 7⟩, rules := [{ kind := .procedure, who := "HQUSACE", what := "determine three-year average county personal income index", quote := "determine the level of per capita personal" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s241.5», "b/4", some 8⟩, rules := [{ kind := .procedure, who := "HQUSACE", what := "calculate weighted composite project area index", cond := ["project area spans multiple counties or states"], quote := "calculate a composite project area index" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s241.5», "b/5", some 9⟩, rules := [{ kind := .procedure, who := "HQUSACE", what := "calculate EF = a - b1*(state factor) - b2*(area factor)", refs := [⟨UsLaw.Cfr.T33.«s241.5», "c", some 12⟩], quote := "Calculate an “Eligibility Factor” for the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s241.5», "b/6", some 10⟩, rules := [{ kind := .effect, who := "eligibility factor", what := "EF = 1 for PR, Guam, and territories", scope := "Puerto Rico, Guam, and U.S. territories", quote := "eligibility factor for projects in these" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s241.5», "b/7", some 11⟩, rules := [{ kind := .procedure, who := "HQUSACE", what := "calculate EF using tribe or village income replacement factor", cond := ["project sponsored by Native American tribe"], refs := [⟨UsLaw.Cfr.T33.«s241.5», "b/5", some 9⟩], quote := "EF shall be calculated using information" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s241.5», "c", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s241.5», "c/1", some 13⟩, rules := [{ kind := .effect, who := "non-Federal share", what := "non-Federal cost-share = BBF", cond := ["EF >= 1"], quote := "non-Federal cost-share = BBF" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s241.5», "c/2", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s241.5», "c/2/i", some 15⟩, rules := [{ kind := .effect, who := "non-Federal share", what := "non-Federal cost-share = 50 - EF*(50 - BBF)", cond := ["0 < EF < 1", "LERRD >= 45%"], quote := "non-Federal cost-share = 50 −" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s241.5», "c/2/ii", some 16⟩, rules := [{ kind := .effect, who := "non-Federal share", what := "non-Federal cost-share = (LERRD + 5) - EF*[(LERRD + 5) - BBF]", cond := ["0 < EF < 1", "20% < LERRD < 45%"], quote := "non-Federal cost-share = (LERRD +" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s241.5», "c/2/iii", some 17⟩, rules := [{ kind := .effect, who := "non-Federal share", what := "non-Federal cost-share = 25 - EF*(25 - BBF)", cond := ["0 < EF < 1", "LERRD < 20%"], quote := "non-Federal cost-share = 25 −" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s241.5», "c/3", some 18⟩, rules := [{ kind := .effect, who := "non-Federal share", what := "non-Federal cost-share = 25 - EF*(25 - BBF)", cond := ["0 < EF < 1"], refs := [⟨UsLaw.Usc.T33.«s2213», "b", some 8⟩], quote := "non-Federal cost-share = 25 −" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s241.5», "c/4", some 19⟩, rules := [{ kind := .effect, who := "non-Federal share", what := "non-Federal share cannot be less than 5 percent", amt := ">= 5%", refs := [⟨UsLaw.Cfr.T33.«s241.5», "c/1", some 13⟩, ⟨UsLaw.Cfr.T33.«s241.5», "c/2", some 14⟩, ⟨UsLaw.Cfr.T33.«s241.5», "c/3", some 18⟩], quote := "can the non-Federal share be less" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s241.5», "c/5", some 20⟩, rules := [{ kind := .definition, who := "LERRD", what := "costs of lands, easements, rights-of-way, relocations, disposal areas", quote := "LERRD equals the costs of lands" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s241.5», "d", some 21⟩, rules := [{ kind := .effect, who := "non-Federal share", what := "share is max(LERRD, 35%) up to 50% max", cond := ["normal share > 35%", "per capita cost > $300"], amt := "<= 50%", quote := "will be either LERRD's (i.e.," }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
-
-noncomputable def c_s241_6 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s241.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s241.6», "a", some 0⟩, rules := [{ kind := .permission, who := "project sponsor", what := "defer portion of flood control costs", cond := ["EF > 0"], refs := [⟨UsLaw.Cfr.T33.«s241.5», "a", some 0⟩], quote := "project sponsor will be permitted to" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s241.6», "b", some 1⟩, rules := [{ kind := .permission, who := "project sponsor", what := "defer up to maximum allowable amount", cond := ["EF >= 1"], refs := [⟨UsLaw.Cfr.T33.«s241.6», "a", some 0⟩], quote := "sponsor may defer as much as" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s241.6», "c", some 2⟩, rules := [{ kind := .permission, who := "project sponsor", what := "defer fraction EF of maximum allowable amount", cond := ["0 < EF < 1"], refs := [⟨UsLaw.Cfr.T33.«s241.6», "a", some 0⟩], quote := "sponsor may defer a fraction of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s241.6», "d", some 3⟩, rules := [{ kind := .procedure, who := "non-Federal sponsor", what := "repay deferred payment in equal installments over <= 30 years", refs := [⟨UsLaw.Usc.T33.«s2216», "", none⟩], quote := "deferred payment can be made in" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s241_7 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s241.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s241.7», "a", some 0⟩, rules := [{ kind := .procedure, who := "Corps", what := "apply preliminary test and use revised share for planning", quote := "preliminary ability to pay test will" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s241.7», "b", some 1⟩, rules := [{ kind := .procedure, who := "Corps", what := "apply official test at PCA signing using estimated costs", refs := [⟨UsLaw.Usc.T33.«s2213», "a", some 0⟩], quote := "official application of the ability to" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s241.7», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s241.7», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Corps", what := "specify revised share in PCA without subsequent recalculation", cond := ["eligible for lower share"], quote := "revised share will be specified in" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s241.7», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Corps", what := "attach exhibit containing test components to PCA", cond := ["eligible for lower share"], refs := [⟨UsLaw.Cfr.T33.«s241.5», "a", some 0⟩, ⟨UsLaw.Cfr.T33.«s241.5», "b", some 4⟩, ⟨UsLaw.Cfr.T33.«s241.5», "c", some 12⟩, ⟨UsLaw.Cfr.T33.«s241.5», "d", some 21⟩], quote := "exhibit attached to the Project Cooperation" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s241.7», "d", some 5⟩, rules := [{ kind := .effect, who := "non-Federal share", what := "standard share applies", cond := ["actual standard share < PCA share at completion"], quote := "the standard share will apply." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s241.7», "e/1", some 7⟩, rules := [{ kind := .procedure, who := "Federal Government", what := "adjust expenditures by excess cash, then LERRD, then reimbursement", scope := "structural projects", quote := "Federal Government will make any necessary" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s241.7», "e/2", some 8⟩, rules := [{ kind := .duty, who := "non-Federal sponsor", what := "pay cash >= 5% and make construction cash payments proportionally", exc := ["cash requirement waived under high cost criteria"], amt := ">= 5%", refs := [⟨UsLaw.Cfr.T33.«s241.5», "d", some 21⟩], quote := "required to provide a cash payment" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s241.7», "f", some 9⟩, rules := [{ kind := .effect, who := "non-Federal share", what := "reductions do not affect payment schedules; no cash required", scope := "non-structural projects", quote := "reductions in the non-Federal cost-share as" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9] }
-
-noncomputable def c_s242_1 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s242.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s242.1», "", none⟩, rules := [{ kind := .purpose, who := "Corps", what := "give instructions on Fee Schedule for Flood Plain Management Services", refs := [⟨UsLaw.Usc.T33.«s709a», "", none⟩], quote := "This part gives general instructions on" }] }],
-    worded := [none] }
-
-noncomputable def c_s242_2 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s242.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s242.2», "", none⟩, rules := [{ kind := .other, who := "Corps", what := "applies to HQUSACE, MSCs, and District Commands", quote := "This part applies to all HQUSACE" }] }],
-    worded := [none] }
-
-noncomputable def c_s242_3 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s242.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s242.3», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s242.3», "a", some 0⟩, rules := [{ kind := .other, who := "Corps", what := "Section 321, Public Law 101-640, 74 Stat. 500 reference", refs := [⟨UsLaw.Usc.T33.«s709a», "", none⟩], quote := "Section 321, Public Law 101-640," }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s242.3», "b", some 1⟩, rules := [{ kind := .other, who := "Corps", what := "Engineering Regulation 1105-2-100, Planning Guidance Notebook reference", quote := "Corps of Engineers Engineering Regulation 1105-2-100," }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s242.3», "c", some 2⟩, rules := [{ kind := .other, who := "Corps", what := "Engineering Pamphlet 37-1-4, Cost of Doing Business reference", quote := "Corps of Engineers Engineering Pamphlet 37-1-4," }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s242_4 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s242.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s242.4», "", none⟩, rules := [] }],
-    worded := [none] }
-
-noncomputable def c_s242_5 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s242.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s242.5», "a", some 0⟩, rules := [{ kind := .procedure, who := "Corps", what := "recover service costs via Fee Schedule or negotiated agreement", quote := "either a nonnegotiated Fee Schedule or" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s242.5», "b", some 1⟩, rules := [{ kind := .duty, who := "Corps", what := "provide Flood Plain Management Services to non-Federal public agencies free", quote := "non-Federal public agencies will be provided" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s242_6 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s242.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s242.6», "a", some 0⟩, rules := [{ kind := .procedure, who := "Corps", what := "use Fee Schedule for services between 10 minutes and 1 workday", quote := "Fee Schedule described in this section" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s242.6», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s242.6», "b/1", some 2⟩, rules := [{ kind := .definition, who := "Level 1", what := "basic info from available data without technical evaluation", quote := "Level 1 includes the provision of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s242.6», "b/2", some 3⟩, rules := [{ kind := .definition, who := "Level 2", what := "info from available data requiring minimal technical evaluation", quote := "Level 2 includes the provision of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s242.6», "b/3", some 4⟩, rules := [{ kind := .definition, who := "Level 3", what := "info requiring file search, brief evaluation, and documentation", quote := "Level 3 includes the provision of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s242.6», "b/4", some 5⟩, rules := [{ kind := .definition, who := "Level 4", what := "info requiring moderate search, brief evaluation, composed letter", quote := "Level 4 includes the provision of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s242.6», "b/5", some 6⟩, rules := [{ kind := .definition, who := "Level 5", what := "info requiring significant search, moderate evaluation, letter report", quote := "Level 5 includes the provision of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s242.6», "c", some 7⟩, rules := [{ kind := .duty, who := "responding office", what := "select appropriate level on Fee Schedule to determine charge", quote := "responding office will select the appropriate" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s242.6», "d", some 8⟩, rules := [{ kind := .procedure, who := "Corps", what := "provide services first-come first-served after payment received", quote := "services will be provided on a" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s242.6», "e", some 9⟩, rules := [{ kind := .effect, who := "Corps", what := "fees are set per Table 1 based on average costs", refs := [⟨UsLaw.Cfr.T33.«s242.6», "f", some 10⟩], quote := "The fee for each level is" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s242.6», "f", some 10⟩, rules := [{ kind := .duty, who := "Corps", what := "review fees each fiscal year and revise if necessary", quote := "fees shown in the Fee Schedule" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def all : List Coverage := [c_s207_170b, c_s207_170c, c_s207_170d, c_s207_175a, c_s207_180, c_s207_185, c_s207_187, c_s207_20, c_s207_200, c_s207_249, c_s207_260, c_s207_270, c_s207_275, c_s207_300, c_s207_306, c_s207_310, c_s207_320, c_s207_330, c_s207_340, c_s207_350, c_s207_360, c_s207_370, c_s207_380, c_s207_420, c_s207_425, c_s207_440, c_s207_441, c_s207_460, c_s207_470, c_s207_476, c_s207_480, c_s207_50, c_s207_560, c_s207_565, c_s207_570, c_s207_580, c_s207_590, c_s207_60, c_s207_600, c_s207_610, c_s207_640, c_s207_680, c_s207_718, c_s207_750, c_s207_800, c_s207_9, c_s208_10, c_s208_11, c_s208_19, c_s208_22, c_s208_25, c_s208_26, c_s208_27, c_s208_28, c_s208_29, c_s208_32, c_s208_33, c_s208_34, c_s208_82, c_s209_138a, c_s209_140, c_s209_141, c_s209_155, c_s209_160, c_s209_170, c_s209_180, c_s209_200, c_s209_220, c_s209_230, c_s209_300, c_s209_310, c_s209_315, c_s209_320, c_s209_325, c_s209_335, c_s209_340, c_s209_345, c_s209_50, c_s221_1, c_s222_2, c_s222_3, c_s222_4, c_s222_5, c_s222_6, c_s230_2, c_s230_9, c_s234_1, c_s234_10, c_s234_11, c_s234_2, c_s234_3, c_s234_4, c_s234_5, c_s234_6, c_s234_7, c_s234_8, c_s234_9, c_s238_1, c_s238_10, c_s238_2, c_s238_3, c_s238_4, c_s238_5, c_s238_6, c_s238_7, c_s238_8, c_s238_9, c_s241_1, c_s241_2, c_s241_3, c_s241_4, c_s241_5, c_s241_6, c_s241_7, c_s242_1, c_s242_2, c_s242_3, c_s242_4, c_s242_5, c_s242_6]
+noncomputable def all : List Coverage := [c_s385_6, c_s385_7, c_s385_8, c_s385_9, c_s386_1, c_s386_10, c_s386_11, c_s386_12, c_s386_13, c_s386_14, c_s386_15, c_s386_2, c_s386_3, c_s386_4, c_s386_5, c_s386_6, c_s386_7, c_s386_8, c_s386_9, c_s4_01, c_s4_02, c_s40_1, c_s401_1, c_s401_10, c_s401_101, c_s401_102, c_s401_11, c_s401_12, c_s401_13, c_s401_14, c_s401_15, c_s401_16, c_s401_17, c_s401_18, c_s401_19, c_s401_2, c_s401_20, c_s401_201, c_s401_202, c_s401_203, c_s401_204, c_s401_205, c_s401_206, c_s401_21, c_s401_22, c_s401_23, c_s401_24, c_s401_25, c_s401_26, c_s401_27, c_s401_28, c_s401_29, c_s401_3, c_s401_30, c_s401_31, c_s401_32, c_s401_33, c_s401_34, c_s401_35, c_s401_36, c_s401_37, c_s401_38, c_s401_39, c_s401_39_1, c_s401_4, c_s401_40, c_s401_41, c_s401_42, c_s401_43, c_s401_44, c_s401_45, c_s401_46, c_s401_47, c_s401_48, c_s401_49, c_s401_5, c_s401_50, c_s401_51, c_s401_52, c_s401_53, c_s401_54, c_s401_55, c_s401_56, c_s401_57, c_s401_58, c_s401_59, c_s401_6, c_s401_60, c_s401_61, c_s401_62, c_s401_63, c_s401_64, c_s401_65, c_s401_66, c_s401_67, c_s401_68, c_s401_69, c_s401_7, c_s401_70, c_s401_71, c_s401_72, c_s401_73, c_s401_74, c_s401_75, c_s401_76, c_s401_78, c_s401_79, c_s401_8, c_s401_80, c_s401_81, c_s401_82, c_s401_83, c_s401_84, c_s401_85, c_s401_86, c_s401_87, c_s401_88, c_s401_89, c_s401_9, c_s401_90]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s207_170b, c_s207_170c, c_s207_170d, c_s207_175a, c_s207_180, c_s207_185, c_s207_187, c_s207_20, c_s207_200, c_s207_249, c_s207_260, c_s207_270, c_s207_275, c_s207_300, c_s207_306, c_s207_310, c_s207_320, c_s207_330, c_s207_340, c_s207_350, c_s207_360, c_s207_370, c_s207_380, c_s207_420, c_s207_425, c_s207_440].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s207_441, c_s207_460, c_s207_470, c_s207_476, c_s207_480, c_s207_50, c_s207_560, c_s207_565, c_s207_570, c_s207_580, c_s207_590, c_s207_60, c_s207_600, c_s207_610, c_s207_640, c_s207_680, c_s207_718, c_s207_750, c_s207_800, c_s207_9, c_s208_10].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s208_11, c_s208_19, c_s208_22, c_s208_25, c_s208_26, c_s208_27, c_s208_28, c_s208_29, c_s208_32, c_s208_33, c_s208_34, c_s208_82, c_s209_138a, c_s209_140, c_s209_141, c_s209_155, c_s209_160, c_s209_170, c_s209_180, c_s209_200, c_s209_220, c_s209_230, c_s209_300, c_s209_310, c_s209_315, c_s209_320, c_s209_325, c_s209_335, c_s209_340, c_s209_345].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s209_50, c_s221_1, c_s222_2, c_s222_3, c_s222_4, c_s222_5, c_s222_6, c_s230_2, c_s230_9, c_s234_1, c_s234_10, c_s234_11, c_s234_2, c_s234_3, c_s234_4, c_s234_5, c_s234_6].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok4 : [c_s234_7, c_s234_8, c_s234_9, c_s238_1, c_s238_10, c_s238_2, c_s238_3, c_s238_4, c_s238_5, c_s238_6, c_s238_7, c_s238_8, c_s238_9, c_s241_1, c_s241_2, c_s241_3, c_s241_4, c_s241_5, c_s241_6, c_s241_7, c_s242_1, c_s242_2, c_s242_3, c_s242_4, c_s242_5, c_s242_6].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s385_6, c_s385_7, c_s385_8, c_s385_9, c_s386_1, c_s386_10, c_s386_11, c_s386_12, c_s386_13, c_s386_14, c_s386_15, c_s386_2, c_s386_3, c_s386_4, c_s386_5, c_s386_6, c_s386_7, c_s386_8, c_s386_9, c_s4_01, c_s4_02, c_s40_1, c_s401_1, c_s401_10, c_s401_101, c_s401_102, c_s401_11, c_s401_12, c_s401_13, c_s401_14, c_s401_15, c_s401_16, c_s401_17, c_s401_18, c_s401_19, c_s401_2].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s401_20, c_s401_201, c_s401_202, c_s401_203, c_s401_204, c_s401_205, c_s401_206, c_s401_21, c_s401_22, c_s401_23, c_s401_24, c_s401_25, c_s401_26, c_s401_27, c_s401_28, c_s401_29, c_s401_3, c_s401_30, c_s401_31, c_s401_32, c_s401_33, c_s401_34, c_s401_35, c_s401_36, c_s401_37, c_s401_38, c_s401_39, c_s401_39_1, c_s401_4, c_s401_40, c_s401_41, c_s401_42, c_s401_43, c_s401_44, c_s401_45, c_s401_46, c_s401_47, c_s401_48, c_s401_49, c_s401_5, c_s401_50, c_s401_51, c_s401_52, c_s401_53, c_s401_54, c_s401_55, c_s401_56, c_s401_57, c_s401_58, c_s401_59, c_s401_6, c_s401_60, c_s401_61, c_s401_62, c_s401_63, c_s401_64, c_s401_65, c_s401_66, c_s401_67, c_s401_68, c_s401_69, c_s401_7, c_s401_70, c_s401_71, c_s401_72, c_s401_73].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s401_74, c_s401_75, c_s401_76, c_s401_78, c_s401_79, c_s401_8, c_s401_80, c_s401_81, c_s401_82, c_s401_83, c_s401_84, c_s401_85, c_s401_86, c_s401_87, c_s401_88, c_s401_89, c_s401_9, c_s401_90].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T33.N13

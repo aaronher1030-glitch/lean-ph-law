@@ -1,1218 +1,2525 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Cfr.T26.S18
-import UsLaw.Cfr.T26.S19
 import UsLaw.Cfr.T27.S10
 import UsLaw.Cfr.T27.S11
 import UsLaw.Cfr.T27.S12
-import UsLaw.Usc.T18.S1
-import UsLaw.Usc.T18.S2
-import UsLaw.Usc.T21.S1
-import UsLaw.Usc.T22.S6
-import UsLaw.Usc.T26.S3
-import UsLaw.Usc.T26.S4
-import UsLaw.Usc.T26.S5
-import UsLaw.Usc.T26.S6
+import UsLaw.Cfr.T27.S13
+import UsLaw.Cfr.T27.S6
+import UsLaw.Cfr.T28.S0
+import UsLaw.Usc.T15.S5
+import UsLaw.Usc.T27.S0
 
 namespace UsLaw.Rules.Cfr.T27.N10
 open UsLaw
 
-noncomputable def c_s478_142 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.142»,
+noncomputable def c_s771_60 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.60»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.142», "a", some 0⟩, rules := [{ kind := .effect, who := "Presidential pardon", what := "removes Part 478 disability for Federal felony conviction", quote := "shall remove any disability which otherwise would" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.142», "b", some 1⟩, rules := [{ kind := .effect, who := "State or foreign pardon, expunction, or restoration of civil rights", what := "removes Part 478 disability for conviction", exc := ["document expressly restricts firearms", "rights not fully restored under convicting jurisdiction law"], refs := [⟨UsLaw.Cfr.T27.«s478.142», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s478.142», "b/2", some 3⟩], quote := "shall remove any disability which otherwise" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.142», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.142», "b/2", some 3⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s771.60», "a", some 0⟩, rules := [{ kind := .procedure, who := "licensee or permittee", what := "file written hearing request with Director of Industry Operations", when := "within 15 days after receipt", quote := "file a request, in writing, with" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.60», "b", some 1⟩, rules := [{ kind := .duty, who := "Director of Industry Operations", what := "forward hearing request and notice copy to Office of Chief Counsel", quote := "forward a copy of the request, together" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.60», "c", some 2⟩, rules := [{ kind := .duty, who := "Director of Industry Operations", what := "notify licensee or permittee of administrative law judge assignment", exc := ["administrative law judge already notified"], quote := "shall notify the licensee or permittee of" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.60», "d", some 3⟩, rules := [{ kind := .right, who := "licensee or permittee", what := "request stay of effective date with revocation hearing request", scope := "revocation cases", quote := "may include a request for a stay" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.60», "e", some 4⟩, rules := [{ kind := .duty, who := "Director of Industry Operations", what := "advise licensee or permittee timely whether revocation stay is granted", quote := "shall timely advise the licensee or permittee" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.60», "e/1", some 5⟩, rules := [{ kind := .duty, who := "Director of Industry Operations", what := "refer matter to administrative law judge", cond := ["stay granted"], refs := [⟨UsLaw.Cfr.T27.«s771.60», "b", some 1⟩], quote := "matter shall be referred to an administrative" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.60», "e/2", some 6⟩, rules := [{ kind := .power, who := "licensee or permittee", what := "request immediate hearing", cond := ["stay denied"], quote := "licensee or permittee may request an immediate" },
+        { kind := .duty, who := "Director of Industry Operations", what := "refer denied stay immediately to Office of Chief Counsel", when := "immediate hearing requested", quote := "shall immediately refer the matter to the" },
+        { kind := .duty, who := "administrative law judge", what := "set hearing date within 10 days of request", when := "immediate hearing requested", quote := "hearing, which date shall be no later" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s771_61 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.61»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.61», "", none⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "set hearing and serve notice at least 10 days in advance", quote := "serve notice thereof upon the parties at" }] }],
+    worded := [none] }
+
+noncomputable def c_s771_62 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.62»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.62», "", none⟩, rules := [{ kind := .duty, who := "Director of Industry Operations", what := "return marked disapproved application copy with findings statement", cond := ["applicant fails to request hearing timely"], quote := "will return a copy of the application," }] }],
+    worded := [none] }
+
+noncomputable def c_s771_63 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.63»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.63», "", none⟩, rules := [{ kind := .duty, who := "Director of Industry Operations", what := "make initial decision pursuant to § 771.78(b)", cond := ["licensee or permittee fails to request hearing timely"], refs := [⟨UsLaw.Cfr.T27.«s771.78», "b", some 1⟩], quote := "shall make the initial decision in the" }] }],
+    worded := [none] }
+
+noncomputable def c_s771_64 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.64»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.64», "a", some 0⟩, rules := [{ kind := .permission, who := "licensee or permittee", what := "file and serve written response within 15 days of ALJ designation", refs := [⟨UsLaw.Cfr.T27.«s771.59», "", none⟩, ⟨UsLaw.Cfr.T27.«s771.60», "", none⟩], quote := "written response to the relevant notice may" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.64», "b", some 1⟩, rules := [{ kind := .permission, who := "licensee or permittee", what := "file written answer with Director within 15 days of notice", cond := ["no hearing requested"], quote := "file a written answer to the relevant" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.64», "c", some 2⟩, rules := [{ kind := .procedure, who := "answering party", what := "state concise factual grounds for defense in answer", quote := "answer shall contain a concise statement of" },
+        { kind := .power, who := "administrative law judge or Director of Industry Operations", what := "waive any answer requirements", quote := "may, as a matter of discretion, waive" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.64», "d", some 3⟩, rules := [{ kind := .exemption, who := "initial application proceedings", what := "exempt from filing answers", quote := "Answers need not be filed in initial" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s478_143 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.143»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.143», "", none⟩, rules := [{ kind := .permission, who := "licensee under felony indictment", what := "continue operations pursuant to existing license during indictment", quote := "continue operations pursuant to his existing license" },
-        { kind := .duty, who := "licensee under felony indictment", what := "file timely renewal application showing indictment to continue operations", cond := ["license term expires before conviction becomes final"], quote := "must file a timely application for the" }] }],
-    worded := [none] }
-
-noncomputable def c_s478_145 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.145»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.145», "", none⟩, rules := [{ kind := .exemption, who := "research organizations designated by Director", what := "exempt from section 478.98 for sale or delivery of specified weapons", refs := [⟨UsLaw.Cfr.T27.«s478.98», "", none⟩], quote := "shall not apply to the sale" },
-        { kind := .procedure, who := "research organization", what := "submit duplicate letter application containing required details to Director", quote := "submit a letter application, in duplicate" }] }],
-    worded := [none] }
-
-noncomputable def c_s478_146 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.146»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.146», "", none⟩, rules := [{ kind := .exemption, who := "licensed importer, manufacturer, or dealer", what := "may mail concealable firearms to official personnel under 18 USC 1715", refs := [⟨UsLaw.Usc.T18.«s1715», "", none⟩], quote := "not be construed as prohibiting a licensed" }] }],
-    worded := [none] }
-
-noncomputable def c_s478_147 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.147»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.147», "", none⟩, rules := [{ kind := .permission, who := "person not prohibited by law", what := "ship firearm to licensed importer, manufacturer, or dealer", quote := "may ship a firearm to a licensed" },
-        { kind := .permission, who := "licensed manufacturer, importer, or dealer", what := "return firearm or replacement to person in interstate or foreign commerce", refs := [⟨UsLaw.Cfr.T27.«s478.124», "a", some 0⟩], quote := "may return in interstate or foreign commerce" },
-        { kind := .permission, who := "person not prohibited by law", what := "ship firearm curio or relic to licensed collector", quote := "ship a firearm curio or relic to" },
-        { kind := .permission, who := "licensed collector", what := "return curio or relic to person in interstate or foreign commerce", quote := "licensed collector may return in interstate" }] }],
-    worded := [none] }
-
-noncomputable def c_s478_148 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.148»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.148», "", none⟩, rules := [{ kind := .power, who := "Director", what := "exempt certain armor piercing ammunition from Part 478", quote := "Director may exempt certain armor piercing" },
-        { kind := .procedure, who := "person desiring exemption", what := "submit written request under penalties of perjury containing specified information", quote := "submit a written request to the Director" },
-        { kind := .power, who := "Director", what := "require sample ammunition submission for examination and evaluation", quote := "Director may require that a sample" }] }],
-    worded := [none] }
-
-noncomputable def c_s478_149 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.149»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.149», "", none⟩, rules := [{ kind := .exemption, who := "armor piercing ammunition for authorized testing or experimentation", what := "exempt from sections 478.37 and 478.99(d)", refs := [⟨UsLaw.Cfr.T27.«s478.37», "", none⟩, ⟨UsLaw.Cfr.T27.«s478.99», "d", some 22⟩], quote := "shall not apply to the manufacture" },
-        { kind := .procedure, who := "person desiring authorization", what := "submit duplicate letter application with specified information to Director", quote := "submit a letter application, in duplicate" },
-        { kind := .duty, who := "person receiving approved application", what := "submit approved application to manufacturer or importer", quote := "approved application shall be submitted to" },
-        { kind := .duty, who := "manufacturer or importer", what := "retain copy of approved application in records under subpart H", quote := "retain a copy as part of the" }] }],
-    worded := [none] }
-
-noncomputable def c_s478_150 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.150»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.150», "a", some 0⟩, rules := [{ kind := .effect, who := "27 CFR 478.102(d)(3)", what := "applicable when Director certifies compliance with section 478.102(a)(1) is impracticable", cond := ["officer ratio under 0.0025", "premises extremely remote", "telecommunications absent"], refs := [⟨UsLaw.Cfr.T27.«s478.102», "a/1", some 1⟩, ⟨UsLaw.Cfr.T27.«s478.102», "d/3", some 15⟩, ⟨UsLaw.Cfr.T27.«s478.150», "a/1", some 1⟩, ⟨UsLaw.Cfr.T27.«s478.150», "a/2", some 2⟩, ⟨UsLaw.Cfr.T27.«s478.150», "a/3", some 3⟩], quote := "provisions of § 478.102(d)(3) shall be applicable" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.150», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.150», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.150», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.150», "b", some 4⟩, rules := [{ kind := .procedure, who := "licensee desiring certification", what := "submit written request under perjury penalties with specified supporting information", quote := "submit a written request to the Director" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.150», "c", some 5⟩, rules := [{ kind := .definition, who := "chief law enforcement officer", what := "chief of police, sheriff, equivalent officer, or designee", refs := [⟨UsLaw.Cfr.T27.«s478.129», "c", some 2⟩, ⟨UsLaw.Cfr.T27.«s478.150», "", none⟩], quote := "chief of police, the sheriff, or" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s478_151 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.151»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.151», "a", some 0⟩, rules := [{ kind := .exemption, who := "assembly of rifles or shotguns for authorized testing or experimentation", what := "exempt from section 478.39", refs := [⟨UsLaw.Cfr.T27.«s478.39», "", none⟩], quote := "provisions of § 478.39 shall not apply" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.151», "b", some 1⟩, rules := [{ kind := .procedure, who := "person desiring assembly authorization", what := "submit written request in duplicate under perjury penalties to Director", quote := "submit a written request, in duplicate" },
-        { kind := .power, who := "Director", what := "require submission of firearm parts for examination and evaluation", quote := "require the submission of the firearm" },
-        { kind := .duty, who := "person requesting authorization", what := "advise Director and designate inspection place if submission impractical", cond := ["submission of firearm parts is impractical"], quote := "advise the Director and designate the place" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s478_152 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.152»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.152», "a", some 0⟩, rules := [{ kind := .effect, who := "qualifying firearm or ammunition", what := "subject to seizure and forfeiture under IRC provisions", refs := [⟨UsLaw.Cfr.T27.«s478.152», "c", some 2⟩, ⟨UsLaw.Usc.T26.«s5845», "a", some 0⟩], quote := "shall be subject to seizure and forfeiture" },
-        { kind := .duty, who := "United States", what := "return firearms or ammunition forthwith to owner upon acquittal, dismissal, or order lapse", exc := ["return would place owner or delegate in violation of law"], quote := "seized or relinquished firearms or ammunition shall" },
-        { kind := .duty, who := "United States", what := "commence forfeiture action within 120 days of seizure", quote := "shall be commenced within 120 days" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.152», "b", some 1⟩, rules := [{ kind := .effect, who := "firearms or quantities of ammunition", what := "forfeitable only if particularly named and individually identified", refs := [⟨UsLaw.Cfr.T27.«s478.152», "c", some 2⟩], quote := "Only those firearms or quantities of ammunition" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.152», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.152», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.152», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.152», "c/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.152», "c/4", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.152», "c/5", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.152», "c/6", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.152», "d", some 9⟩, rules := [{ kind := .penalty, who := "person convicted under 18 USC 932 or 933", what := "forfeit proceeds and facilitating property", refs := [⟨UsLaw.Usc.T18.«s924», "d", some 49⟩, ⟨UsLaw.Usc.T18.«s932», "", none⟩, ⟨UsLaw.Usc.T18.«s933», "", none⟩, ⟨UsLaw.Cfr.T27.«s478.152», "d/1", some 10⟩, ⟨UsLaw.Cfr.T27.«s478.152», "d/2", some 11⟩], quote := "forfeit to the United States, irrespective of" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.152», "d/1", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.152», "d/2", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.152», "e", some 12⟩, rules := [{ kind := .penalty, who := "defendant deriving profits under 18 USC 932 or 933", what := "fined up to greater of standard title 18 fine or twice gross proceeds", amt := "max twice gross profits", refs := [⟨UsLaw.Usc.T18.«s932», "", none⟩, ⟨UsLaw.Usc.T18.«s933», "", none⟩, ⟨UsLaw.Cfr.T27.«s478.152», "e/1", some 13⟩, ⟨UsLaw.Cfr.T27.«s478.152», "e/2", some 14⟩], quote := "fined not more than the greater of" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.152», "e/1", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.152», "e/2", some 14⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s478_171 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.171»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.171», "", none⟩, rules := [{ kind := .duty, who := "exporter of firearms or ammunition", what := "export in accordance with Arms Export Control Act section 38", refs := [⟨UsLaw.Usc.T22.«s2778», "", none⟩], quote := "Firearms and ammunition shall be exported" },
-        { kind := .duty, who := "licensed manufacturer, importer, or dealer exporting firearms", what := "maintain records of manufacture, acquisition, foreign consignee, and export date", quote := "maintain records showing the manufacture or" },
-        { kind := .duty, who := "licensed manufacturer or importer exporting armor piercing ammunition", what := "maintain records showing foreign consignee name, address, and export date", quote := "maintain records showing the name and" }] }],
-    worded := [none] }
-
-noncomputable def c_s478_54 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.54»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.54», "", none⟩, rules := [{ kind := .duty, who := "licensed corporation or association", what := "give written notice of control change", when := "within 30 days of change", quote := "shall, within 30 days of such" },
-        { kind := .duty, who := "licensed corporation or association", what := "file Form 7 upon expiration of license", when := "upon expiration of license", refs := [⟨UsLaw.Cfr.T27.«s478.44», "", none⟩], quote := "must file a Form 7 (Firearms)" }] }],
-    worded := [none] }
-
-noncomputable def c_s478_55 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.55»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.55», "", none⟩, rules := [{ kind := .permission, who := "surviving partner", what := "continue operating business under partnership license", cond := ["state law partnership continues for winding up"], quote := "surviving partner may continue to operate" },
-        { kind := .duty, who := "surviving partner acquiring business", what := "obtain license from date of acquisition", cond := ["surviving partner acquires settled business"], refs := [⟨UsLaw.Cfr.T27.«s478.44», "", none⟩], quote := "he shall obtain a license in" },
-        { kind := .effect, who := "multiple surviving partners", what := "rules apply where more than one surviving partner", quote := "also apply where there is more" }] }],
-    worded := [none] }
-
-noncomputable def c_s478_56 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.56»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.56», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.56», "a/1", some 1⟩, rules := [{ kind := .right, who := "surviving representative of deceased", what := "carry on business for remainder of license term", quote := "secure the right to carry on" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.56», "a/2", some 2⟩, rules := [{ kind := .right, who := "bankruptcy receiver, trustee, or assignee", what := "carry on business for remainder of license term", quote := "receiver or trustee in bankruptcy, or" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.56», "b", some 3⟩, rules := [{ kind := .duty, who := "successor continuing business", what := "furnish license for endorsement within 30 days", when := "within 30 days of beginning", quote := "furnish the license for that business" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s478_57 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.57»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.57», "a", some 0⟩, rules := [{ kind := .duty, who := "owner of business discontinued or succeeded", what := "furnish notification to Chief within 30 days", when := "within 30 days of discontinuance", refs := [⟨UsLaw.Cfr.T27.«s478.127», "", none⟩], quote := "shall within 30 days thereof furnish" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.57», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.57», "b/1", some 2⟩, rules := [{ kind := .duty, who := "former licensee", what := "liquidate inventory to licensee within 30 days", when := "within 30 days of termination", quote := "Liquidate the former licensee inventory by" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.57», "b/2", some 3⟩, rules := [{ kind := .duty, who := "former licensee", what := "transfer inventory to lawful responsible person", when := "within 30 days of termination", quote := "Transfer the former licensee inventory to" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.57», "c", some 4⟩, rules := [{ kind := .duty, who := "former licensee", what := "record inventory transfers as dispositions", refs := [⟨UsLaw.Cfr.T27.«s478.122», "b", some 1⟩, ⟨UsLaw.Cfr.T27.«s478.123», "b", some 1⟩, ⟨UsLaw.Cfr.T27.«s478.125», "e", some 12⟩, ⟨UsLaw.Cfr.T27.«s478.127», "", none⟩], quote := "appropriately recorded as dispositions, in accordance" },
-        { kind := .effect, who := "former licensee reselling inventory", what := "subject to presumptions in § 478.13", exc := ["liquidated within 30 days or occasional"], refs := [⟨UsLaw.Cfr.T27.«s478.13», "", none⟩, ⟨UsLaw.Cfr.T27.«s478.57», "b/1", some 2⟩], quote := "subject to the presumptions in §" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.57», "d", some 5⟩, rules := [{ kind := .prohibition, who := "former licensee", what := "engage in business by importing, manufacturing, or restocking", quote := "shall not continue to engage in" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s478_58 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.58»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.58», "", none⟩, rules := [{ kind := .effect, who := "license", what := "confers no right to violate State or other law", quote := "confers no right or privilege to" },
-        { kind := .effect, who := "license", what := "grants no immunity from State or other prosecution", quote := "not by reason of the rights" },
-        { kind := .effect, who := "compliance with State or other law", what := "affords no immunity under Federal law or regulations", quote := "affords no immunity under Federal law" }] }],
-    worded := [none] }
-
-noncomputable def c_s478_59 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.59»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.59», "", none⟩, rules := [{ kind := .duty, who := "ATF", what := "notify applicant of deficiency in application", quote := "applicant shall be notified of the" },
-        { kind := .effect, who := "uncorrected deficient application", what := "considered abandoned and license fee returned", cond := ["not corrected within 30 days of notice"], when := "after 30 days", quote := "application shall be considered as having" }] }],
-    worded := [none] }
-
-noncomputable def c_s478_60 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.60»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.60», "", none⟩, rules := [{ kind := .permission, who := "licensee submitting license for endorsement", what := "continue operations while awaiting return", quote := "may continue his operations while awaiting" }] }],
-    worded := [none] }
-
-noncomputable def c_s478_71 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.71»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.71», "", none⟩, rules := [{ kind := .power, who := "Director", what := "issue notice of denial on Form 4498 to applicant", cond := ["reason to believe applicant not qualified"], refs := [⟨UsLaw.Cfr.T27.«s478.47», "", none⟩], quote := "he may issue a notice of denial" },
-        { kind := .duty, who := "notice of denial", what := "state relied fact and law and afford 15 days to request hearing", quote := "The notice shall set forth the matters" },
-        { kind := .duty, who := "Director", what := "disapprove application and return marked copy to applicant", cond := ["no hearing request filed within 15 days"], when := "within 15 days from notice receipt", quote := "application shall be disapproved and a copy" }] }],
-    worded := [none] }
-
-noncomputable def c_s478_72 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.72»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.72», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "file hearing request in duplicate with Director of Industry Operations", cond := ["desires hearing to review application denial"], when := "within 15 days after notice receipt", quote := "he shall file a request therefor" },
-        { kind := .duty, who := "Director of Industry Operations", what := "arrange hearing and advise applicant of details", when := "not less than 10 days in advance", quote := "make the necessary arrangements for the hearing" },
-        { kind := .right, who := "applicant", what := "submit facts and arguments for review at hearing", quote := "applicant will have the opportunity to submit" },
-        { kind := .prohibition, who := "hearing officer", what := "entertain offers of settlement at hearing", quote := "offers of settlement will not be entertained" },
-        { kind := .duty, who := "Director", what := "render decision confirming or reversing application denial", when := "on conclusion of hearing and consideration", quote := "Director shall render his decision confirming" },
-        { kind := .duty, who := "Director", what := "return copy of application marked Disapproved to applicant", cond := ["denial confirmed"], quote := "A copy of the application, marked “Disapproved,”" },
-        { kind := .duty, who := "Director", what := "notify applicant in writing and issue license", cond := ["decision is license should be issued"], refs := [⟨UsLaw.Cfr.T27.«s478.47», "", none⟩], quote := "applicant shall be so notified, in writing" }] }],
-    worded := [none] }
-
-noncomputable def c_s478_73 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.73»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.73», "a", some 0⟩, rules := [{ kind := .power, who := "Director", what := "issue notice of revocation on ATF Form 4500", cond := ["reason to believe willful violation occurred"], quote := "notice of revocation of the license" },
-        { kind := .power, who := "Director", what := "issue notice of revocation on ATF Form 4500", cond := ["secure gun storage or safety devices unavailable"], exc := ["temporarily unavailable beyond licensee control"], quote := "notice of revocation of the license, on" },
-        { kind := .power, who := "Director", what := "issue notice of revocation, suspension, or civil fine on Form 4500", cond := ["knowing transfer violating NICS or secure storage rules"], refs := [⟨UsLaw.Usc.T18.«s922», "t/5", some 225⟩, ⟨UsLaw.Usc.T18.«s924», "p", some 98⟩], quote := "notice of revocation, suspension, or imposition" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.73», "b", some 1⟩, rules := [{ kind := .duty, who := "notice", what := "set forth violations, dates, places, and sections violated", quote := "The notice shall set forth the matters" },
-        { kind := .duty, who := "Director", what := "afford licensee 15 days to request hearing", when := "from date of receipt of notice", quote := "Director shall afford the licensee 15 days" },
-        { kind := .duty, who := "Director", what := "issue final notice on ATF Form 5300.13", cond := ["licensee does not file timely hearing request"], refs := [⟨UsLaw.Cfr.T27.«s478.74», "", none⟩], quote := "Director shall issue a final notice of" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s478_74 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.74»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.74», "", none⟩, rules := [{ kind := .duty, who := "licensee", what := "file hearing request in duplicate with Director of Industry Operations", cond := ["licensee desires hearing after notice"], when := "within 15 days after notice receipt", quote := "licensee shall file a request, in duplicate" },
-        { kind := .duty, who := "Director of Industry Operations", what := "arrange hearing and advise licensee of details", when := "no less than 10 days in advance", quote := "make necessary arrangements for the hearing" },
-        { kind := .duty, who := "Director", what := "render decision and prepare brief summary of findings", when := "on conclusion of hearing", quote := "Director shall render a decision and shall" },
-        { kind := .duty, who := "Director", what := "furnish certified summary copy with Form 5300.13 to licensee", cond := ["decision is license revoked, suspended, or fine imposed"], quote := "certified copy of the summary shall be" },
-        { kind := .duty, who := "Director", what := "notify licensee in writing", cond := ["decision is license not revoked, suspended, nor fined"], quote := "licensee shall be notified in writing" },
-        { kind := .right, who := "licensee", what := "submit facts and arguments for review at hearing", quote := "licensee will have the opportunity to submit" },
-        { kind := .prohibition, who := "hearing officer", what := "entertain offers of settlement at hearing", quote := "offers of settlement will not be entertained" }] }],
-    worded := [none] }
-
-noncomputable def c_s478_75 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.75»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.75», "", none⟩, rules := [{ kind := .duty, who := "serving party", what := "serve notices and documents by certified mail or personal delivery", scope := "under this subpart", quote := "shall be served by certified mail" },
-        { kind := .procedure, who := "serving party", what := "mail signed duplicate original with return receipt requested", cond := ["service is by certified mail"], quote := "signed duplicate original copy of the formal" },
-        { kind := .procedure, who := "serving party", what := "deliver signed duplicate original copy to applicant, licensee, or agent", cond := ["service is by personal delivery"], quote := "signed duplicate original copy of the formal document shall be delivered" }] }],
-    worded := [none] }
-
-noncomputable def c_s478_76 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.76»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.76», "", none⟩, rules := [{ kind := .permission, who := "applicant or licensee", what := "represent themselves or be represented under power of attorney", quote := "Applicants or licensees may represent themselves" },
-        { kind := .duty, who := "applicant or licensee", what := "file executed power of attorney designating representative", cond := ["represented by another person"], quote := "duly executed power of attorney that shall" },
-        { kind := .duty, who := "applicant or licensee", what := "file Privacy Act and section 6103(c) waivers", cond := ["applicable"], refs := [⟨UsLaw.Usc.T26.«s6103», "c", some 44⟩], quote := "applicant or licensee shall file waivers, if" },
-        { kind := .permission, who := "Director of Industry Operations", what := "be represented by Office of Chief Counsel attorney", refs := [⟨UsLaw.Cfr.T27.«s478.72», "", none⟩, ⟨UsLaw.Cfr.T27.«s478.74», "", none⟩], quote := "may be represented in proceedings under" }] }],
-    worded := [none] }
-
-noncomputable def c_s478_77 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.77»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.77», "", none⟩, rules := [{ kind := .duty, who := "Director of Industry Operations", what := "designate hearing place convenient to aggrieved party", quote := "designated place of the hearing shall be" }] }],
-    worded := [none] }
-
-noncomputable def c_s478_78 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.78»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.78», "a", some 0⟩, rules := [{ kind := .effect, who := "license in possession", what := "remains in effect pending proceedings", cond := ["proceedings pending or timely hearing request filed"], exc := ["license expired without timely renewal application"], quote := "license in the possession of the licensee" },
-        { kind := .permission, who := "licensee", what := "petition district court for judicial review", cond := ["dissatisfied with posthearing adverse decision"], when := "within 60 days after notice receipt", refs := [⟨UsLaw.Usc.T18.«s923», "f/3", some 32⟩], quote := "file a petition for judicial review" },
-        { kind := .power, who := "Director", what := "postpone suspension or revocation or authorize continued operations", cond := ["Director finds justice so requires"], when := "pending judicial review", quote := "he may postpone the effective date" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.78», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.78», "b/1", some 2⟩, rules := [{ kind := .duty, who := "former licensee", what := "liquidate inventory to licensed importer, manufacturer, or dealer", when := "within 30 days or approved extension", quote := "Liquidate the former licensee inventory by selling" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.78», "b/2", some 3⟩, rules := [{ kind := .duty, who := "former licensee", what := "transfer inventory to eligible responsible person", when := "within 30 days or approved extension", quote := "Transfer the former licensee inventory to a" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.78», "c", some 4⟩, rules := [{ kind := .duty, who := "former licensee", what := "record inventory transfers as dispositions prior to delivering records", refs := [⟨UsLaw.Cfr.T27.«s478.122», "b", some 1⟩, ⟨UsLaw.Cfr.T27.«s478.123», "b", some 1⟩, ⟨UsLaw.Cfr.T27.«s478.125», "e", some 12⟩, ⟨UsLaw.Cfr.T27.«s478.127», "", none⟩], quote := "appropriately recorded as dispositions, in accordance" },
-        { kind := .effect, who := "former licensee or responsible person", what := "subject to dealer presumptions in section 478.13 upon reselling inventory", exc := ["sale within 30 days or occasional sale thereafter"], refs := [⟨UsLaw.Cfr.T27.«s478.13», "", none⟩], quote := "subject to the presumptions in § 478.13" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.78», "d", some 5⟩, rules := [{ kind := .prohibition, who := "former licensee", what := "engage in firearms business by importing, manufacturing, or purchasing additional firearms", quote := "former licensee shall not continue to engage" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s478_91 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.91»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.91», "", none⟩, rules := [{ kind := .duty, who := "licensee", what := "keep license posted and available for inspection on premises", quote := "Any license issued under this part shall" }] }],
-    worded := [none] }
-
-noncomputable def c_s478_92 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.92»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.92», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.92», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "licensed manufacturer or licensed importer", what := "place unique serial number and licensee details on frame or receiver", refs := [⟨UsLaw.Cfr.T27.«s478.92», "a/1", some 1⟩], quote := "engraving, casting, stamping (impressing), or otherwise" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.92», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.92», "a/1/ii/A", some 4⟩, rules := [{ kind := .duty, who := "licensed manufacturer or licensed importer", what := "mark model designation on frame, receiver, barrel, or slide", cond := ["designation has been made"], refs := [⟨UsLaw.Cfr.T27.«s478.92», "a/1/ii", some 3⟩], quote := "The model, if such designation" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.92», "a/1/ii/B", some 5⟩, rules := [{ kind := .duty, who := "licensed manufacturer or licensed importer", what := "mark caliber or gauge on frame, receiver, barrel, or slide", refs := [⟨UsLaw.Cfr.T27.«s478.92», "a/1/ii", some 3⟩], quote := "The caliber or gauge" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.92», "a/1/ii/C", some 6⟩, rules := [{ kind := .duty, who := "licensed manufacturer or licensed importer", what := "mark name of foreign manufacturer", cond := ["applicable"], refs := [⟨UsLaw.Cfr.T27.«s478.92», "a/1/ii", some 3⟩], quote := "the name of the foreign manufacturer" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.92», "a/1/ii/D", some 7⟩, rules := [{ kind := .duty, who := "licensed importer", what := "mark country of manufacture on frame, receiver, barrel, or slide", refs := [⟨UsLaw.Cfr.T27.«s478.92», "a/1/ii", some 3⟩], quote := "the name of the country in which" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.92», "a/1/iii", some 8⟩, rules := [{ kind := .duty, who := "licensed manufacturer or licensed importer", what := "mark designated modular subpart of multi-piece frame or receiver", refs := [⟨UsLaw.Cfr.T27.«s478.92», "a/1", some 1⟩], quote := "the modular subpart that is the outermost" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.92», "a/1/iii/A", some 9⟩, rules := [{ kind := .prohibition, who := "person", what := "remove and replace identified subpart of multi-piece frame or receiver", exc := ["replacement not 26 USC 5845 firearm", "identified by original maker", "destroyed under supervision"], refs := [⟨UsLaw.Cfr.T27.«s478.92», "a/1/iii/B", some 10⟩, ⟨UsLaw.Cfr.T27.«s478.92», "a/1/iii/C", some 11⟩, ⟨UsLaw.Usc.T26.«s5845», "", none⟩], quote := "shall not be removed and replaced" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.92», "a/1/iii/B", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.92», "a/1/iii/C", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.92», "a/1/iv", some 12⟩, rules := [{ kind := .duty, who := "licensee", what := "mark separately disposed frame, receiver, or silencer part", exc := ["unknown model, caliber, or gauge omitted"], refs := [⟨UsLaw.Cfr.T27.«s478.92», "a/1", some 1⟩], quote := "must be identified as required by this" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.92», "a/1/v", some 13⟩, rules := [{ kind := .effect, who := "marking requirements", what := "set marking minimum depth at .003 inch and size 1/16 inch", amt := ".003 inch; 1/16 inch", quote := "minimum depth of .003 inch" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.92», "a/1/vi", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.92», "a/1/vi/A", some 15⟩, rules := [{ kind := .duty, who := "licensed manufacturer", what := "identify non-NFA weapon or frame within 7 days or before disposition", when := "within 7 days or prior to disposition", refs := [⟨UsLaw.Usc.T26.«s5845», "", none⟩], quote := "not later than the seventh day following" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.92», "a/1/vi/B", some 16⟩, rules := [{ kind := .duty, who := "licensed manufacturer", what := "identify NFA weapon or silencer part by next business day", when := "by close of next business day", refs := [⟨UsLaw.Usc.T26.«s5845», "", none⟩], quote := "close of the next business day following" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.92», "a/2", some 17⟩, rules := [{ kind := .duty, who := "licensee", what := "identify privately made firearm received within 7 days or before disposition", exc := ["previously identified by another licensee"], when := "within 7 days or before disposition", quote := "must legibly and conspicuously identify each privately" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.92», "a/3", some 18⟩, rules := [{ kind := .definition, who := "identify, legible, and conspicuous", what := "definitions of terms for marking requirements", quote := "the term “identify” means placing marks" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.92», "a/4", some 19⟩, rules := [{ kind := .power, who := "Director", what := "authorize alternate means of firearm identification upon application", quote := "Director may authorize other means of identification" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.92», "ii", some 20⟩, rules := [{ kind := .power, who := "Director", what := "authorize alternate identification for destructive devices", quote := "Director may authorize other means of identification to" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.92», "ii/A", some 21⟩, rules := [{ kind := .permission, who := "licensed manufacturer", what := "adopt markings placed by another manufacturer", cond := ["firearm not disposed to nonlicensee", "serial not duplicated"], quote := "may adopt the serial number and other" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.92», "ii/B", some 22⟩, rules := [{ kind := .permission, who := "licensed manufacturer or licensed importer", what := "adopt markings on remanufactured or imported firearm with added licensee info", cond := ["serial not duplicated", "licensee markings added"], quote := "may adopt the serial number or other" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.92», "ii/C", some 23⟩, rules := [{ kind := .permission, who := "licensed manufacturer", what := "adopt existing markings when performing gunsmithing services for nonlicensee", cond := ["firearms not for sale or distribution"], refs := [⟨UsLaw.Cfr.T27.«s478.11», "", none⟩], quote := "performing services for a nonlicensee as a" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.92», "ii/D", some 24⟩, rules := [{ kind := .permission, who := "licensee", what := "adopt unique identification number previously placed on PMF by nonlicensee", cond := ["licensee adds license prefix before number"], quote := "may adopt a unique identification number previously" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
-
-noncomputable def c_s478_93 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.93»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.93», "", none⟩, rules := [{ kind := .effect, who := "collector license", what := "covers only transactions in curios and relics", refs := [⟨UsLaw.Cfr.T27.«s478.50», "", none⟩], quote := "shall cover only transactions by the licensed" }] }],
-    worded := [none] }
-
-noncomputable def c_s478_94 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.94»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.94», "", none⟩, rules := [{ kind := .duty, who := "transferor licensee", what := "verify transferee identity and status before firearm disposition", refs := [⟨UsLaw.Cfr.T27.«s478.95», "", none⟩], quote := "verify the identity and licensed status of" }] }],
-    worded := [none] }
-
-noncomputable def c_s478_95 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.95»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.95», "", none⟩, rules := [{ kind := .permission, who := "licensee", what := "reproduce and certify original license for sales verification", refs := [⟨UsLaw.Cfr.T27.«s478.94», "", none⟩], quote := "reproduction then certified by the licensee for" }] }],
-    worded := [none] }
-
-noncomputable def c_s478_96 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.96»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.96», "a", some 0⟩, rules := [{ kind := .effect, who := "this section", what := "apply when firearm is purchased or delivered", quote := "The provisions of this section shall" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.96», "b", some 1⟩, rules := [{ kind := .permission, who := "licensed importer, manufacturer, or dealer", what := "sell firearm not subject to § 478.102(a) to nonlicensee", cond := ["nonlicensee does not appear in person", "nonlicensee resides in same State", "nonlicensee furnishes Form 4473"], refs := [⟨UsLaw.Cfr.T27.«s478.102», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s478.124», "", none⟩, ⟨UsLaw.Cfr.T27.«s478.125», "", none⟩], quote := "" },
-        { kind := .duty, who := "nonlicensee", what := "attach true copy of required permit or information", refs := [⟨UsLaw.Cfr.T27.«s478.124», "", none⟩], quote := "nonlicensee shall attach to such record" },
-        { kind := .duty, who := "licensee", what := "forward copy of Form 4473 and delay shipment", when := "prior to shipment or delivery", quote := "licensee shall prior to shipment or" },
-        { kind := .duty, who := "licensee", what := "retain original Form 4473 and delivery evidence", refs := [⟨UsLaw.Cfr.T27.«s478.129», "", none⟩], quote := "shall be retained by the licensee" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.96», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.96», "c/1/i", some 4⟩, rules := [{ kind := .permission, who := "licensed importer, manufacturer, dealer, or collector", what := "sell or deliver rifle or shotgun interstate", cond := ["purchaser meets with licensee in person", "c/1/ii", "c/1/iii", "c/1/iv"], refs := [⟨UsLaw.Cfr.T27.«s478.96», "c/1/ii", some 5⟩, ⟨UsLaw.Cfr.T27.«s478.96», "c/1/iii", some 6⟩, ⟨UsLaw.Cfr.T27.«s478.96», "c/1/iv", some 7⟩], quote := "may sell or deliver a rifle" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.96», "c/1/ii", some 5⟩, rules := [{ kind := .duty, who := "licensed importer, manufacturer, or dealer", what := "comply with provisions of § 478.102", refs := [⟨UsLaw.Cfr.T27.«s478.102», "", none⟩], quote := "complies with the provisions of §" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.96», "c/1/iii", some 6⟩, rules := [{ kind := .duty, who := "purchaser", what := "furnish Form 4473 required by § 478.124", refs := [⟨UsLaw.Cfr.T27.«s478.124», "", none⟩], quote := "purchaser furnishes to the licensed importer" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.96», "c/1/iv", some 7⟩, rules := [{ kind := .duty, who := "sale, delivery, and receipt", what := "fully comply with legal conditions in both States", quote := "fully comply with the legal conditions" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.96», "c/2", some 8⟩, rules := [{ kind := .effect, who := "licensed manufacturer, importer, or dealer", what := "presumed to have actual knowledge of State laws", scope := "paragraph (c)", refs := [⟨UsLaw.Cfr.T27.«s478.96», "c/1", some 3⟩], quote := "presumed, in the absence of evidence" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s478_97 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.97»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.97», "a", some 0⟩, rules := [{ kind := .permission, who := "licensee", what := "lend or rent firearm for temporary sporting use", cond := ["delivery not prohibited by § 478.99", "licensee complies with § 478.102", "licensee records loan or rental"], refs := [⟨UsLaw.Cfr.T27.«s478.99», "b", some 1⟩, ⟨UsLaw.Cfr.T27.«s478.99», "c", some 2⟩, ⟨UsLaw.Cfr.T27.«s478.102», "", none⟩], quote := "licensee may lend or rent a" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.97», "b", some 1⟩, rules := [{ kind := .effect, who := "club, association, or similar organization", what := "not deemed engaged in business of firearms dealer", when := "temporarily furnishing firearms for shooting activity", quote := "does not, unattended by other circumstances" },
-        { kind := .exemption, who := "temporary furnishing of firearms", what := "exempt from firearms licensing and recordkeeping requirements", scope := "on premises of activity", quote := "recordkeeping requirements contained in this part" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s478_98 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.98»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.98», "", none⟩, rules := [{ kind := .prohibition, who := "licensee", what := "sell or deliver destructive device or certain firearms", exc := ["to another licensee", "or recipient furnishes required sworn statement"], refs := [⟨UsLaw.Cfr.T27.«s478.98», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s478.98», "b", some 1⟩], quote := "is prohibited unless the person to" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.98», "a", some 0⟩, rules := [{ kind := .duty, who := "person to receive device or firearm", what := "state reasonable necessity to acquire device or weapon", refs := [⟨UsLaw.Cfr.T27.«s478.98», "", none⟩], quote := "reasons why there is a reasonable" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.98», "b", some 1⟩, rules := [{ kind := .duty, who := "person to receive device or firearm", what := "make sworn statement on application to transfer", quote := "sworn statement shall be made on" },
-        { kind := .prohibition, who := "licensee", what := "sell or deliver device or weapon before approval", exc := ["application approved by Director and returned"], quote := "shall not be made until the" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s478_99 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.99»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.99», "a", some 0⟩, rules := [{ kind := .prohibition, who := "licensed importer, manufacturer, dealer, or collector", what := "sell or deliver firearm to out-of-State nonlicensee", exc := ["rifle or shotgun meeting § 478.96(c)", "or loan or rental under § 478.97"], refs := [⟨UsLaw.Cfr.T27.«s478.96», "c", some 2⟩, ⟨UsLaw.Cfr.T27.«s478.97», "", none⟩], quote := "shall not sell or deliver any" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.99», "b", some 1⟩, rules := [{ kind := .prohibition, who := "licensed importer, manufacturer, dealer, or collector", what := "sell or deliver firearm or ammunition to underage", refs := [⟨UsLaw.Cfr.T27.«s478.99», "b", some 1⟩], quote := "shall not sell or deliver (1)" },
-        { kind := .prohibition, who := "licensed importer, manufacturer, dealer, or collector", what := "sell or deliver firearm violating State law", exc := ["reasonable cause to believe not in violation"], quote := "in violation of any State law" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.99», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.99», "c/1", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "dispose of firearm or ammunition to indicted felon", exc := ["§ 478.143 or § 478.144 applies"], refs := [⟨UsLaw.Cfr.T27.«s478.143», "", none⟩, ⟨UsLaw.Cfr.T27.«s478.144», "", none⟩], quote := "under indictment for, or, except as" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.99», "c/2", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "dispose of firearm or ammunition to fugitive", quote := "Is a fugitive from justice" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.99», "c/3", some 5⟩, rules := [{ kind := .prohibition, who := "person", what := "dispose of firearm to unlawful drug user", refs := [⟨UsLaw.Usc.T21.«s802», "", none⟩], quote := "Is an unlawful user of or" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.99», "c/4", some 6⟩, rules := [{ kind := .prohibition, who := "person", what := "dispose of firearm to committed mental defective", quote := "adjudicated as a mental defective or" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.99», "c/5", some 7⟩, rules := [{ kind := .prohibition, who := "person", what := "dispose of firearm to illegal or nonimmigrant alien", exc := ["§ 478.32(f) applies", "or c/5/i, c/5/ii, c/5/iii, c/5/iv"], refs := [⟨UsLaw.Cfr.T27.«s478.32», "f", some 46⟩, ⟨UsLaw.Cfr.T27.«s478.99», "c/5/i", some 8⟩, ⟨UsLaw.Cfr.T27.«s478.99», "c/5/ii", some 9⟩, ⟨UsLaw.Cfr.T27.«s478.99», "c/5/iii", some 10⟩, ⟨UsLaw.Cfr.T27.«s478.99», "c/5/iv", some 11⟩], quote := "Is an alien illegally or unlawfully" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.99», "c/5/i", some 8⟩, rules := [{ kind := .exemption, who := "nonimmigrant alien", what := "exempt from prohibition if admitted for hunting", quote := "Admitted to the United States for" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.99», "c/5/ii", some 9⟩, rules := [{ kind := .exemption, who := "official foreign government representative", what := "exempt from prohibition if acting in official capacity", quote := "official representative of a foreign government" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.99», "c/5/iii", some 10⟩, rules := [{ kind := .exemption, who := "official or distinguished foreign visitor", what := "exempt from prohibition if acting in official capacity", quote := "official of a foreign government or" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.99», "c/5/iv", some 11⟩, rules := [{ kind := .exemption, who := "foreign law enforcement officer", what := "exempt from prohibition if on official business", quote := "foreign law enforcement officer of a" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.99», "c/6", some 12⟩, rules := [{ kind := .prohibition, who := "person", what := "dispose of firearm to dishonorably discharged person", quote := "discharged from the Armed Forces under" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.99», "c/7", some 13⟩, rules := [{ kind := .prohibition, who := "person", what := "dispose of firearm to person renouncing citizenship", quote := "having been a citizen of the" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.99», "c/8", some 14⟩, rules := [{ kind := .prohibition, who := "person", what := "dispose of firearm to person under restraining order", cond := ["issued after notice and hearing", "and c/8/ii/A or c/8/ii/B"], refs := [⟨UsLaw.Cfr.T27.«s478.99», "c/8/i", some 15⟩, ⟨UsLaw.Cfr.T27.«s478.99», "c/8/ii/A", some 17⟩, ⟨UsLaw.Cfr.T27.«s478.99», "c/8/ii/B", some 18⟩], quote := "subject to a court order that" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.99», "c/8/i", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.99», "c/8/ii/A", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.99», "c/8/ii/B", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.99», "c/9", some 19⟩, rules := [{ kind := .prohibition, who := "person", what := "dispose of firearm to domestic violence misdemeanant", quote := "convicted of a misdemeanor crime of" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.99», "c/10", some 20⟩, rules := [{ kind := .prohibition, who := "person", what := "dispose of firearm to person furthering felony", quote := "Intends to sell or otherwise dispose" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.99», "c/11", some 21⟩, rules := [{ kind := .prohibition, who := "person", what := "dispose of firearm to person supplying prohibited person", refs := [⟨UsLaw.Cfr.T27.«s478.99», "c/1", some 3⟩, ⟨UsLaw.Cfr.T27.«s478.99», "c/2", some 4⟩, ⟨UsLaw.Cfr.T27.«s478.99», "c/3", some 5⟩, ⟨UsLaw.Cfr.T27.«s478.99», "c/4", some 6⟩, ⟨UsLaw.Cfr.T27.«s478.99», "c/5", some 7⟩, ⟨UsLaw.Cfr.T27.«s478.99», "c/6", some 12⟩, ⟨UsLaw.Cfr.T27.«s478.99», "c/7", some 13⟩, ⟨UsLaw.Cfr.T27.«s478.99», "c/8", some 14⟩, ⟨UsLaw.Cfr.T27.«s478.99», "c/9", some 19⟩, ⟨UsLaw.Cfr.T27.«s478.99», "c/10", some 20⟩], quote := "described in any of paragraphs (c)(1)" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.99», "d", some 22⟩, rules := [{ kind := .prohibition, who := "licensed importer or licensed manufacturer", what := "import, manufacture, sell, or deliver armor piercing ammunition", exc := ["d/1", "d/2", "d/3"], refs := [⟨UsLaw.Cfr.T27.«s478.99», "d/1", some 23⟩, ⟨UsLaw.Cfr.T27.«s478.99», "d/2", some 24⟩, ⟨UsLaw.Cfr.T27.«s478.99», "d/3", some 25⟩], quote := "shall not import or manufacture armor" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.99», "d/1", some 23⟩, rules := [{ kind := .exemption, who := "licensed importer or licensed manufacturer", what := "transfer armor piercing ammunition for government use", quote := "use of the United States or" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.99», "d/2", some 24⟩, rules := [{ kind := .exemption, who := "licensed importer or licensed manufacturer", what := "transfer armor piercing ammunition for exportation", quote := "purpose of exportation" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.99», "d/3", some 25⟩, rules := [{ kind := .exemption, who := "licensed importer or licensed manufacturer", what := "transfer armor piercing ammunition for testing", refs := [⟨UsLaw.Cfr.T27.«s478.149», "", none⟩], quote := "purpose of testing or experimentation authorized" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.99», "e", some 26⟩, rules := [{ kind := .prohibition, who := "licensed dealer", what := "willfully transfer armor piercing ammunition", exc := ["inventory prior to August 28, 1986"], refs := [⟨UsLaw.Cfr.T27.«s478.125», "c", some 8⟩], quote := "shall not willfully transfer armor piercing" },
-        { kind := .penalty, who := "licensed dealer", what := "license revocation", cond := ["licensed dealer violates paragraph (e)"], quote := "subject to license revocation. See subpart" },
-        { kind := .duty, who := "Director", what := "furnish each licensed dealer armor piercing information", quote := "Director shall furnish each licensed dealer" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.99», "f", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.99», "f/1", some 28⟩, rules := [{ kind := .prohibition, who := "person", what := "straw purchase firearm for prohibited person", refs := [⟨UsLaw.Usc.T18.«s922», "d", some 39⟩], quote := "Meets the criteria of one or" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.99», "f/2", some 29⟩, rules := [{ kind := .prohibition, who := "person", what := "straw purchase firearm in furtherance of crime", quote := "furtherance of a felony, a Federal" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.99», "f/3", some 30⟩, rules := [{ kind := .prohibition, who := "person", what := "straw purchase firearm for subsequent prohibited transfer", refs := [⟨UsLaw.Cfr.T27.«s478.99», "f/1", some 28⟩, ⟨UsLaw.Cfr.T27.«s478.99», "f/2", some 29⟩], quote := "described in paragraph (f)(1) or" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.99», "g", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.99», "g/1", some 32⟩, rules := [{ kind := .prohibition, who := "person", what := "transfer firearm where receipt constitutes a felony", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.99», "g/2", some 33⟩, rules := [{ kind := .prohibition, who := "person", what := "receive firearm when receipt constitutes a felony", quote := "receiving the firearm would constitute a" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.99», "g/3", some 34⟩, rules := [{ kind := .prohibition, who := "person", what := "attempt or conspire to commit g/1 or g/2", refs := [⟨UsLaw.Cfr.T27.«s478.99», "g/1", some 32⟩, ⟨UsLaw.Cfr.T27.«s478.99», "g/2", some 33⟩], quote := "Attempt or conspire to commit the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34] }
-
-noncomputable def c_s479_1 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.1», "", none⟩, rules := [{ kind := .purpose, who := "27 CFR Part 479", what := "specifies requirements under National Firearms Act for regulated firearms", refs := [⟨UsLaw.Usc.T26.«stE», "ch53", some 54⟩], quote := "contains the procedural and substantive requirements" }] }],
-    worded := [none] }
-
-noncomputable def c_s479_101 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.101»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.101», "a", some 0⟩, rules := [{ kind := .duty, who := "Director", what := "maintain central registry of nonfederal firearms", refs := [⟨UsLaw.Cfr.T27.«s479.101», "a/1", some 1⟩, ⟨UsLaw.Cfr.T27.«s479.101», "a/2", some 2⟩, ⟨UsLaw.Cfr.T27.«s479.101», "a/3", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.101», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.101», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.101», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.101», "b", some 4⟩, rules := [{ kind := .duty, who := "manufacturer, importer, or maker", what := "register each manufactured, imported, or made firearm", quote := "" },
-        { kind := .duty, who := "transferor", what := "register transferred firearm to transferee", quote := "" },
-        { kind := .prohibition, who := "unlawful possessor", what := "register firearm", exc := ["during statutory amnesty period"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.101», "c", some 5⟩, rules := [{ kind := .effect, who := "possessor", what := "deemed registered for firearms held October 31, 1968", when := "on October 31, 1968", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.101», "d", some 6⟩, rules := [{ kind := .effect, who := "National Firearms Registration and Transfer Record", what := "includes firearms registered under section 207", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.101», "e", some 7⟩, rules := [{ kind := .duty, who := "possessor", what := "retain and make available proof of registration", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.101», "f", some 8⟩, rules := [{ kind := .prohibition, who := "Director", what := "register firearm not properly identified", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s479_102 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.102»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.102», "a", some 0⟩, rules := [{ kind := .duty, who := "manufacturer, importer, or maker", what := "legibly identify firearm", refs := [⟨UsLaw.Cfr.T27.«s479.102», "a/1", some 1⟩, ⟨UsLaw.Cfr.T27.«s479.102», "a/2", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.102», "a/1", some 1⟩, rules := [{ kind := .duty, who := "manufacturer, importer, or maker", what := "conspicuously place nonduplicative serial and identifier markings", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.102», "a/2", some 2⟩, rules := [{ kind := .duty, who := "manufacturer, importer, or maker", what := "conspicuously place additional identifying markings", refs := [⟨UsLaw.Cfr.T27.«s479.102», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T27.«s479.102», "a/2/ii", some 4⟩, ⟨UsLaw.Cfr.T27.«s479.102», "a/2/iii", some 5⟩, ⟨UsLaw.Cfr.T27.«s479.102», "a/2/iv", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.102», "a/2/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.102», "a/2/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.102», "a/2/iii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.102», "a/2/iv", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.102», "a/3", some 7⟩, rules := [{ kind := .duty, who := "manufacturer, importer, or maker", what := "identify specified modular subpart of frame or receiver", refs := [⟨UsLaw.Cfr.T27.«s479.102», "a/3/i", some 8⟩, ⟨UsLaw.Cfr.T27.«s479.102», "a/3/ii", some 9⟩, ⟨UsLaw.Cfr.T27.«s479.102», "a/3/iii", some 10⟩], quote := "" },
-        { kind := .prohibition, who := "person", what := "remove and replace identified subpart of frame", exc := ["replacement is nonfirearm, identified, original destroyed"], refs := [⟨UsLaw.Cfr.T27.«s479.102», "a/3/i", some 8⟩, ⟨UsLaw.Cfr.T27.«s479.102», "a/3/ii", some 9⟩, ⟨UsLaw.Cfr.T27.«s479.102», "a/3/iii", some 10⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.102», "a/3/i", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.102», "a/3/ii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.102», "a/3/iii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.102», "a/4", some 11⟩, rules := [{ kind := .duty, who := "disposer", what := "identify separately disposed frame, receiver, or part", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.102», "a/5", some 12⟩, rules := [{ kind := .duty, who := "manufacturer, importer, or maker", what := "engrave markings to prescribed depth and print size", amt := "min .003 in depth; min 1/16 in size", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.102», "a/6", some 13⟩, rules := [{ kind := .duty, who := "manufacturer", what := "identify complete weapon within next business day", when := "by next business day after manufacturing", quote := "" },
-        { kind := .duty, who := "manufacturer", what := "identify separate machinegun or silencer part timely", when := "by next business day after manufacturing", quote := "" },
-        { kind := .duty, who := "importer", what := "identify imported firearms within prescribed period", refs := [⟨UsLaw.Cfr.T27.«s478.112», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.102», "a/7", some 14⟩, rules := [{ kind := .definition, who := "identify", what := "placing marks of identification", quote := "" },
-        { kind := .definition, who := "legible and legibly", what := "markings exclusively Roman letters or Arabic numerals", quote := "" },
-        { kind := .definition, who := "conspicuous and conspicuously", what := "markings easily seen during normal handling unobstructed", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.102», "b", some 15⟩, rules := [{ kind := .power, who := "Director", what := "authorize alternate means of identification", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.102», "b/i", some 16⟩, rules := [{ kind := .permission, who := "manufacturer", what := "adopt existing serial number on newly manufactured firearms", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.102», "b/ii", some 17⟩, rules := [{ kind := .permission, who := "manufacturer or importer", what := "adopt existing markings on remanufactured or imported firearms", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.102», "b/iii", some 18⟩, rules := [{ kind := .permission, who := "manufacturer", what := "adopt existing serial number when performing gunsmithing services", refs := [⟨UsLaw.Cfr.T27.«s478.11», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.102», "ii", some 19⟩, rules := [{ kind := .permission, who := "manufacturer", what := "transfer silencer replacement part for repair unnumbered", quote := "" },
-        { kind := .power, who := "Director", what := "issue voluntary classification determination", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s479_103 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.103»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.103», "", none⟩, rules := [{ kind := .duty, who := "manufacturer", what := "file Form 2 notice in duplicate", quote := "" },
-        { kind := .duty, who := "manufacturer", what := "include daily firearms on one notice", exc := ["provided in § 479.102(b)(4)"], when := "no later than next business day", quote := "" },
-        { kind := .duty, who := "manufacturer", what := "keep Form 2 copy at tax-stamped premises", quote := "" },
-        { kind := .effect, who := "Director", what := "receipt of Form 2 effectuates firearm registration", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s479_104 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.104»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.104», "", none⟩, rules := [{ kind := .duty, who := "governmental entity", what := "register acquired unregistered firearm with Director", quote := "will register such firearm with the Director" },
-        { kind := .procedure, who := "applicant", what := "file Form 10 in duplicate with required details", quote := "filing Form 10 (Firearms), Registration of Firearms" },
-        { kind := .exemption, who := "firearm", what := "registration under section does not apply", cond := ["merely held as evidence in criminal proceeding"], quote := "merely being held for use as evidence" },
-        { kind := .duty, who := "Director", what := "return original Form 10 to registrant with notification", when := "upon registering the firearm", quote := "the Director shall return the original Form 10" },
-        { kind := .prohibition, who := "registrant", what := "transfer registered firearm except to governmental entities for official use", quote := "subsequent transfer will be approved only to" }] }],
-    worded := [none] }
-
-noncomputable def c_s479_105 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.105»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.105», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Director", what := "approve application to make transfer or import machine gun", exc := ["as provided by this section"], refs := [⟨UsLaw.Usc.T18.«s922», "o", some 87⟩, ⟨UsLaw.Usc.T26.«s5812», "", none⟩, ⟨UsLaw.Usc.T26.«s5822», "", none⟩], quote := "no application to make, transfer, or import" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.105», "b", some 1⟩, rules := [{ kind := .permission, who := "person", what := "possess or transfer machine gun lawfully possessed before May 19 1986", quote := "may continue to be lawfully possessed" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.105», "c", some 2⟩, rules := [{ kind := .permission, who := "qualified importers and manufacturers", what := "import or manufacture machine guns on or after May 19 1986", cond := ["for government sale or qualified dealer sales samples"], refs := [⟨UsLaw.Cfr.T27.«s479.105», "d", some 3⟩, ⟨UsLaw.Usc.T22.«s2778», "", none⟩], quote := "may import and manufacture machine guns on" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.105», "d", some 3⟩, rules := [{ kind := .duty, who := "Director", what := "approve qualified dealer application for machine gun sales samples", cond := ["required specific information and need are established"], quote := "will be approved if it is established" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.105», "e", some 4⟩, rules := [{ kind := .duty, who := "Director", what := "approve application to make machine gun for governmental entity", cond := ["established suitable and requested by government entity"], quote := "will be approved if it is established" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.105», "f", some 5⟩, rules := [{ kind := .duty, who := "qualified manufacturer importer or dealer", what := "transfer post-May 19 1986 machine guns before discontinuing business", refs := [⟨UsLaw.Cfr.T27.«s479.105», "d", some 3⟩, ⟨UsLaw.Usc.T18.«s922», "o", some 87⟩], quote := "shall, prior to going out of business" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s479_11 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.11», "", none⟩, rules := [{ kind := .definition, who := "terms", what := "ascribed meanings in this section", scope := "this part and prescribed forms", quote := "terms shall have the meanings ascribed" },
-        { kind := .definition, who := "antique firearm", what := "firearm matching specified pre-1898 criteria", refs := [⟨UsLaw.Cfr.T27.«s479.11», "", none⟩], quote := "Antique firearm. Any firearm not designed" },
-        { kind := .definition, who := "any other weapon", what := "concealable explosive shot weapon or specific shotgun/rifle hybrid", refs := [⟨UsLaw.Cfr.T27.«s479.11», "", none⟩], quote := "Any other weapon. Any weapon or" },
-        { kind := .definition, who := "ATF officer", what := "authorized officer or employee of ATF", quote := "ATF officer. An officer or employee" },
-        { kind := .definition, who := "complete muffler or silencer device", what := "muffler or silencer containing all parts necessary to function", quote := "Complete muffler or silencer device. A" },
-        { kind := .definition, who := "complete weapon", what := "firearm other than muffler/silencer with all necessary functional parts", quote := "Complete weapon. A firearm other than" },
-        { kind := .definition, who := "customs officer", what := "CBP officer, Coast Guard officer, or authorized customs agent", quote := "Customs officer. Any officer of U.S." },
-        { kind := .definition, who := "dealer", what := "person engaged in selling, renting, leasing, or loaning firearms", quote := "Dealer. Any person, not a manufacturer" },
-        { kind := .definition, who := "destructive device", what := "specified explosives, poison gases, large-bore weapons, or conversion parts", quote := "Destructive device. (a) Any explosive," },
-        { kind := .definition, who := "Director", what := "Director of Bureau of Alcohol, Tobacco, Firearms, and Explosives", quote := "Director. The Director, Bureau of Alcohol," },
-        { kind := .definition, who := "Director, Industry Operations", what := "principal regional official responsible for administering regulations in this part", quote := "Director, Industry Operations. The principal regional" },
-        { kind := .definition, who := "Director of the Service Center", what := "director of an IRS Center in an internal revenue region", quote := "Director of the Service Center. A" },
-        { kind := .definition, who := "district director", what := "district director of IRS in an internal revenue district", quote := "District director. A district director of" },
-        { kind := .definition, who := "executed under penalties of perjury", what := "signed with prescribed perjury declaration or specified standard text", quote := "Executed under penalties of perjury. Signed" },
-        { kind := .definition, who := "exportation", what := "severance of goods from US mass to unite with foreign country", quote := "Exportation. The severance of goods from" },
-        { kind := .definition, who := "exporter", what := "person who exports firearms from the United States", quote := "Exporter. Any person who exports firearms" },
-        { kind := .definition, who := "firearm", what := "shotgun, rifle, machine gun, silencer, destructive device, or other weapon", refs := [⟨UsLaw.Cfr.T27.«s479.11», "", none⟩], quote := "Firearm. (a) A shotgun having" },
-        { kind := .definition, who := "fixed ammunition", what := "self-contained unit consisting of case, primer, propellant, and projectile", quote := "Fixed ammunition. That self-contained unit" },
-        { kind := .definition, who := "frame or receiver", what := "same meaning as in 27 CFR 478.12", refs := [⟨UsLaw.Cfr.T27.«s478.12», "", none⟩], quote := "Frame or receiver. The term “frame" },
-        { kind := .definition, who := "importation", what := "bringing firearm into US jurisdiction from outside with intent to unlade", exc := ["stored in foreign trade zone"], quote := "Importation. The bringing of a firearm" },
-        { kind := .definition, who := "importer", what := "person engaged in business of importing firearms into US", quote := "Importer. Any person who is engaged" },
-        { kind := .definition, who := "machine gun", what := "weapon shooting automatically more than one shot by single trigger function", quote := "Machine gun. Any weapon which shoots," },
-        { kind := .definition, who := "make", what := "manufacturing, putting together, altering, or otherwise producing a firearm", quote := "Make. This term and the various" },
-        { kind := .definition, who := "manual reloading", what := "inserting cartridge or shell into chamber by hand or manual device", quote := "Manual reloading. The inserting of a" },
-        { kind := .definition, who := "manufacturer", what := "person engaged in business of manufacturing firearms", quote := "Manufacturer. Any person who is engaged" },
-        { kind := .definition, who := "muffler or silencer", what := "device for muffling portable firearm report, including parts", quote := "Muffler or silencer. Any device for" },
-        { kind := .definition, who := "person", what := "partnership, company, association, trust, corporation, estate, or individual", quote := "Person. A partnership, company, association," },
-        { kind := .definition, who := "pistol", what := "weapon intended to fire projectile from hand-held barrel", quote := "Pistol. A weapon originally designed, made," },
-        { kind := .definition, who := "privately made firearm (PMF)", what := "same meaning as in 27 CFR 478.11", refs := [⟨UsLaw.Cfr.T27.«s478.11», "", none⟩], quote := "Privately made firearm (PMF). The" },
-        { kind := .definition, who := "readily", what := "process, action, or physical state fairly or reasonably efficient", quote := "Readily. A process, action, or physical" },
-        { kind := .definition, who := "responsible person", what := "individual possessing power to direct entity's firearm transactions", quote := "" },
-        { kind := .definition, who := "revolver", what := "projectile weapon with breechloading cylinder rotated by hammer or trigger", quote := "" },
-        { kind := .definition, who := "rifle", what := "shoulder-fired weapon designed to fire single projectile through rifled bore", refs := [⟨UsLaw.Cfr.T27.«s479.11», "8/i", some 8⟩, ⟨UsLaw.Cfr.T27.«s479.11», "8/ii", some 9⟩, ⟨UsLaw.Cfr.T27.«s479.11», "8/iii", some 10⟩, ⟨UsLaw.Cfr.T27.«s479.11», "8/iv", some 11⟩, ⟨UsLaw.Cfr.T27.«s479.11», "8/v", some 12⟩, ⟨UsLaw.Cfr.T27.«s479.11», "8/vi", some 13⟩], quote := "" },
-        { kind := .definition, who := "shotgun", what := "shoulder-fired weapon designed to fire shot or projectile through smooth bore", quote := "" },
-        { kind := .definition, who := "transfer", what := "selling, assigning, pledging, leasing, loaning, giving away, or disposing", exc := ["temporary conveyance for qualified repair or testing"], quote := "" },
-        { kind := .definition, who := "United States", what := "the States and the District of Columbia", quote := "" },
-        { kind := .definition, who := "U.S.C.", what := "the United States Code", quote := "" },
-        { kind := .definition, who := "unserviceable firearm", what := "firearm incapable of discharging and incapable of being readily restored", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.11», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.11», "2", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.11», "3", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.11», "4", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.11», "5", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.11», "6", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.11», "7", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.11», "8", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.11», "8/i", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.11», "8/ii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.11», "8/iii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.11», "8/iv", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.11», "8/v", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.11», "8/vi", some 13⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s479_111 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.111»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.111», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "import firearm into United States or territory", exc := ["established imported for specified authorized purpose"], quote := "No firearm shall be imported or brought" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.111», "a/1", some 1⟩, rules := [{ kind := .definition, who := "authorized purpose", what := "importation for use of United States or State government", quote := "The use of the United States or" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.111», "a/2", some 2⟩, rules := [{ kind := .definition, who := "authorized purpose", what := "importation for scientific or research purposes", quote := "Scientific or research purposes; or" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.111», "a/3", some 3⟩, rules := [{ kind := .definition, who := "authorized purpose", what := "testing use as model or dealer or importer sample", refs := [⟨UsLaw.Usc.T26.«s5861», "", none⟩, ⟨UsLaw.Usc.T26.«s5871», "", none⟩, ⟨UsLaw.Usc.T26.«s5872», "", none⟩], quote := "Testing or use as a model by" },
-        { kind := .procedure, who := "person desiring to import", what := "file Form 6 in triplicate with Director", quote := "shall file with the Director an application" },
-        { kind := .effect, who := "import approval", what := "automatically terminated at expiration of two years", exc := ["further extended by Director"], quote := "shall be automatically terminated at the expiration" },
-        { kind := .prohibition, who := "Customs officers", what := "release firearm from custody", exc := ["covered by effective approved application or for export"], quote := "Customs officers will not permit release of" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.111», "b", some 4⟩, rules := [{ kind := .duty, who := "person importing firearm", what := "comply with requirements and procedures of 27 CFR Part 478", quote := "may not be imported into the United" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.111», "c", some 5⟩, rules := [{ kind := .exemption, who := "person returning firearm", what := "prohibition on importing does not apply", cond := ["established taken out registered and authorized if required"], quote := "shall not be construed as prohibiting the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s479_112 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.112»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.112», "a", some 0⟩, rules := [{ kind := .duty, who := "importer", what := "file Form 2 within 15 days of Customs release", when := "no later than 15 days from release", refs := [⟨UsLaw.Cfr.T27.«s478.112», "", none⟩], quote := "Form 2 (Firearms) covering an imported firearm" },
-        { kind := .effect, who := "registration", what := "timely receipt of Form 2 and Form 6A effectuates registration", refs := [⟨UsLaw.Cfr.T27.«s478.112», "", none⟩], quote := "shall effectuate the registration of the firearm" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.112», "b", some 1⟩, rules := [{ kind := .effect, who := "transfer requirements", what := "requirements relating to firearm transfer apply to imported firearms", quote := "relating to the transfer of a firearm" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.112», "c", some 2⟩, rules := [{ kind := .duty, who := "Director", what := "approve Form 6 application for government sales sample", cond := ["established suitable or potentially suitable for governmental use"], quote := "will be approved if it is established" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.112», "d", some 3⟩, rules := [{ kind := .duty, who := "Director", what := "approve Form 6 application for government sales sample", cond := ["established particularly suitable for governmental use"], quote := "will be approved if it is established" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s479_113 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.113»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.113», "", none⟩, rules := [{ kind := .power, who := "Director", what := "permit conditional importation for examination and testing", quote := "Director shall permit the conditional importation or" },
-        { kind := .procedure, who := "applicant", what := "file application on Form 6 in triplicate with Director", quote := "An application under this section shall be" },
-        { kind := .power, who := "Director", what := "impose conditions upon conditional importation", quote := "The Director may impose conditions upon any" }] }],
-    worded := [none] }
-
-noncomputable def c_s479_114 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.114»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.114», "", none⟩, rules := [{ kind := .duty, who := "person desiring export", what := "file Form 9 in quadruplicate with Director", cond := ["desiring export without payment of transfer tax"], quote := "must file with the Director an application" },
-        { kind := .duty, who := "transferor", what := "file application supported by evidence of exportation course", cond := ["transferring tax-free to person who will export"], exc := ["transferor and exporter are registered special-taxpayers"], quote := "transferor shall likewise file an application supported" }] }],
-    worded := [none] }
-
-noncomputable def c_s479_115 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.115»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.115», "", none⟩, rules := [{ kind := .duty, who := "Director", what := "execute permit Part 2 and return three copies", cond := ["application is acceptable"], quote := "Director will execute the permit, Part 2" },
-        { kind := .effect, who := "permit issuance", what := "suspends assertion of tax liability for six months", amt := "6 months", quote := "will suspend assertion of tax liability for" },
-        { kind := .duty, who := "Director", what := "indicate reason for disapproval and return forms to applicant", cond := ["application is disapproved"], quote := "Director will indicate thereon the reason for" }] }],
-    worded := [none] }
-
-noncomputable def c_s479_116 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.116»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.116», "", none⟩, rules := [{ kind := .prohibition, who := "exporter", what := "ship firearm prior to receipt of permit Form 9", quote := "Shipment may not be made until the" },
-        { kind := .procedure, who := "exporter", what := "address two copies of form to District Director of Customs", cond := ["export is by means other than parcel post"], quote := "two copies of the form must be" },
-        { kind := .procedure, who := "exporter", what := "present one copy of form to receiving postmaster", cond := ["export is by parcel post"], quote := "one copy of the form must be" },
-        { kind := .duty, who := "exporter", what := "return all copies of form to Director immediately", cond := ["exportation is not effected"], quote := "all copies of the form must be" }] }],
-    worded := [none] }
-
-noncomputable def c_s479_117 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.117»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.117», "", none⟩, rules := [{ kind := .power, who := "District Director of Customs", what := "order inspection deemed necessary prior to lading", quote := "District Director of Customs may order such" },
-        { kind := .duty, who := "District Director of Customs", what := "execute certificate of exportation and transmit copy to Director", when := "after merchandise has been duly exported", quote := "execute the certificate of exportation (Part 3" }] }],
-    worded := [none] }
-
-noncomputable def c_s479_118 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.118»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.118», "", none⟩, rules := [{ kind := .duty, who := "exporter", what := "furnish proof of exportation to Director within six months", when := "within six months from permit issuance", refs := [⟨UsLaw.Cfr.T27.«s479.118», "", none⟩, ⟨UsLaw.Cfr.T27.«s479.117», "", none⟩], quote := "exporter shall furnish or cause to be" },
-        { kind := .exemption, who := "actual exporter and seller", what := "relieved from transfer tax liability", cond := ["permit issued and proof of exportation furnished"], quote := "will relieve the actual exporter and the" },
-        { kind := .effect, who := "transfer tax", what := "transfer tax assessed if proof not furnished within period", when := "where satisfactory evidence is not furnished", quote := "the transfer tax will be assessed." }] }],
-    worded := [none] }
-
-noncomputable def c_s479_119 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.119»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.119», "", none⟩, rules := [{ kind := .exemption, who := "person exporting firearm", what := "authorization from Director under 27 CFR 478.28 not required", refs := [⟨UsLaw.Cfr.T27.«s478.28», "", none⟩], quote := "shall not be required that authorization be" }] }],
-    worded := [none] }
-
-noncomputable def c_s479_120 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.120»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.120», "", none⟩, rules := [{ kind := .permission, who := "claimant", what := "submit claim for refund on Form 843", cond := ["firearm exported after manufacturer tax payment with proof"], refs := [⟨UsLaw.Cfr.T27.«s479.118», "", none⟩, ⟨UsLaw.Cfr.T27.«s479.172», "", none⟩], quote := "claim for refund may be submitted on" },
-        { kind := .duty, who := "Director", what := "make refund to exporter", cond := ["manufacturer waives all claim for amount refunded"], quote := "refund shall be made to the exporter." }] }],
-    worded := [none] }
-
-noncomputable def c_s479_121 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.121»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.121», "", none⟩, rules := [{ kind := .exemption, who := "transfer of firearm", what := "exempt from transfer tax", cond := ["transferee in insular possession and title does not pass in US"], quote := "Transfers of firearms to persons in the" },
-        { kind := .duty, who := "transferor", what := "obtain approved permit and supporting documents", scope := "insular possessions", refs := [⟨UsLaw.Cfr.T27.«s479.114», "", none⟩, ⟨UsLaw.Cfr.T27.«s479.115», "", none⟩], quote := "such exempt transactions must be covered by" },
-        { kind := .power, who := "Director", what := "vary permit and documentation requirements for insular possessions", quote := "Director may vary the requirements herein set" },
-        { kind := .prohibition, who := "transferor", what := "ship firearm to insular possession without complying with local requirements", quote := "Shipments to the insular possessions will not" }] }],
-    worded := [none] }
-
-noncomputable def c_s479_122 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.122»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.122», "a", some 0⟩, rules := [{ kind := .duty, who := "firearm importer", what := "register with Director pursuant to Arms Export Control Act", refs := [⟨UsLaw.Usc.T22.«s2778», "", none⟩], quote := "required by the Arms Export Control Act" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.122», "b", some 1⟩, rules := [{ kind := .duty, who := "firearm exporter", what := "obtain license or authorization from State or Commerce Department", cond := ["exporting firearms caliber .22 or larger"], quote := "subject to the requirements of a license" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s479_131 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.131»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.131», "", none⟩, rules := [{ kind := .duty, who := "manufacturer importer and dealer", what := "keep records prescribed by 27 CFR Part 478", quote := "each manufacturer, importer, and dealer in firearms" },
-        { kind := .duty, who := "manufacturer importer and dealer", what := "maintain chronological registration records at place of business", quote := "maintain, in chronological order, at his" },
-        { kind := .duty, who := "manufacturer importer and dealer", what := "make records readily accessible for inspection by ATF officers", quote := "records required by this part shall be" }] }],
-    worded := [none] }
-
-noncomputable def c_s479_141 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.141»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.141», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.141», "a", some 0⟩, rules := [{ kind := .duty, who := "person losing possession", what := "report theft or loss of registered firearm to Director immediately", when := "immediately upon discovery", quote := "make a report to the Director showing" }] }],
-    worded := [none, some 0] }
-
-noncomputable def c_s479_142 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.142»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.142», "", none⟩, rules := [{ kind := .duty, who := "person losing possession", what := "report theft loss or destruction of firearm form to Director", when := "immediately upon discovery", quote := "report the matter to the Director." },
-        { kind := .power, who := "Director", what := "investigate report and issue duplicate document", when := "upon receipt of report", quote := "may issue a duplicate document upon such" }] }],
-    worded := [none] }
-
-noncomputable def c_s479_151 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.151»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.151», "", none⟩, rules := [{ kind := .duty, who := "ATF officer", what := "make return upon inspection of books", cond := ["person required fails or refuses to make return"], quote := "return shall be made by an ATF" },
-        { kind := .effect, who := "substitute return", what := "does not relieve person from default or penalty", quote := "shall not relieve the person from any" }] }],
-    worded := [none] }
-
-noncomputable def c_s479_152 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.152»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.152», "", none⟩, rules := [{ kind := .penalty, who := "person failing to keep records or making false entry", what := "fine and imprisonment under IRC section 5871", refs := [⟨UsLaw.Usc.T26.«s5871», "", none⟩], quote := "is liable to fine and imprisonment as" }] }],
-    worded := [none] }
-
-noncomputable def c_s479_161 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.161»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.161», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "submit remittance for tax stamp with application", quote := "remittance for purchase of the appropriate" },
-        { kind := .duty, who := "Director", what := "cause appropriate tax paid by affixing stamp", when := "upon approval of the application", quote := "Director will cause the appropriate tax" },
-        { kind := .effect, who := "Director", what := "maintain National Firearms Act stamps", quote := "stamps evidencing payment of the transfer" }] }],
-    worded := [none] }
-
-noncomputable def c_s479_162 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.162»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.162», "", none⟩, rules := [{ kind := .duty, who := "any person", what := "use only authorized $5 and $200 stamps", amt := "$5, $200", quote := "only such stamps shall be used" }] }],
-    worded := [none] }
-
-noncomputable def c_s479_163 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.163»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.163», "", none⟩, rules := [{ kind := .prohibition, who := "any person", what := "remove stamp affixed to document and affix to another", quote := "cannot lawfully be removed and affixed" },
-        { kind := .penalty, who := "person willfully reusing stamp", what := "subject to penalty prescribed by 26 U.S.C. 7208", refs := [⟨UsLaw.Usc.T26.«s7208», "", none⟩], quote := "subject to the penalty prescribed by" }] }],
-    worded := [none] }
-
-noncomputable def c_s479_171 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.171»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.171», "", none⟩, rules := [{ kind := .permission, who := "Director", what := "redeem destroyed, mutilated, or useless stamp with another", cond := ["before liability has been incurred"], quote := "stamp may be redeemed by giving" },
-        { kind := .procedure, who := "claimant", what := "file redemption claim on Form 2635 with Director", when := "within 3 years after purchase", quote := "filed on ATF Form 2635 (5620.8)" }] }],
-    worded := [none] }
-
-noncomputable def c_s479_172 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.172»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.172», "", none⟩, rules := [{ kind := .procedure, who := "claimant", what := "file refund claim for assessed tax on Form 2635", when := "within 3 years next after payment", refs := [⟨UsLaw.Cfr.T26.«s301.6091-1», "b", some 1⟩, ⟨UsLaw.Cfr.T26.«s301.6402-2», "a", some 0⟩], quote := "Claims for refunds of such taxes" },
-        { kind := .procedure, who := "applicant", what := "file refund claim on Form 2635 with Director", cond := ["firearm not made or transferred"], when := "within 3 years next after payment", quote := "applicant shall file a claim for refund" }] }],
-    worded := [none] }
-
-noncomputable def c_s479_181 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.181»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.181», "", none⟩, rules := [{ kind := .penalty, who := "person violating 26 U.S.C. Chapter 53", what := "subject to penalties under 26 U.S.C. 5871", refs := [⟨UsLaw.Usc.T26.«s5871», "", none⟩], quote := "subject to the penalties imposed under" }] }],
-    worded := [none] }
-
-noncomputable def c_s479_182 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.182»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.182», "", none⟩, rules := [{ kind := .effect, who := "firearm involved in violation", what := "subject to seizure and forfeiture under internal revenue laws", refs := [⟨UsLaw.Usc.T26.«s5872», "", none⟩], quote := "subject to seizure, and forfeiture under" },
-        { kind := .effect, who := "conveyances used in firearm violations", what := "subject to seizure and forfeiture under Customs laws", quote := "subject to seizure and forfeiture under the Customs" }] }],
-    worded := [none] }
-
-noncomputable def c_s479_191 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.191»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.191», "", none⟩, rules := [{ kind := .effect, who := "internal revenue laws", what := "applicable to taxes under 26 U.S.C. 5801, 5811, 5821", exc := ["inconsistent with 26 U.S.C. Chapter 53"], refs := [⟨UsLaw.Usc.T26.«s5801», "", none⟩, ⟨UsLaw.Usc.T26.«s5811», "", none⟩, ⟨UsLaw.Usc.T26.«s5821», "", none⟩, ⟨UsLaw.Usc.T26.«s5846», "", none⟩], quote := "All of the provisions of the" }] }],
-    worded := [none] }
-
-noncomputable def c_s479_192 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.192»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.192», "", none⟩, rules := [{ kind := .other, who := "person interested", what := "see 18 U.S.C. Chapter 44 and Part 478", quote := "see 18 U.S.C. Chapter 44" }] }],
-    worded := [none] }
-
-noncomputable def c_s479_193 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.193»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.193», "", none⟩, rules := [{ kind := .other, who := "person interested", what := "see 22 U.S.C. 2778 and Part 447", refs := [⟨UsLaw.Usc.T22.«s2778», "", none⟩], quote := "see the Arms Export Control Act" }] }],
-    worded := [none] }
-
-noncomputable def c_s479_21 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.21»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.21», "a", some 0⟩, rules := [{ kind := .power, who := "Director", what := "prescribe all forms required by this part", quote := "Director is authorized to prescribe all" },
-        { kind := .duty, who := "any person", what := "furnish all information called for on forms and regulations", quote := "All of the information called for" },
-        { kind := .duty, who := "any person", what := "execute form under penalties of perjury", when := "form requires execution under penalties of perjury", refs := [⟨UsLaw.Cfr.T27.«s479.11», "", none⟩], quote := "Each form requiring that it be" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.21», "b", some 1⟩, rules := [{ kind := .procedure, who := "any person", what := "submit form requests to ATF Distribution Center or call (202) 648-6420", quote := "Requests for forms should be submitted" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s479_22 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.22»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.22», "", none⟩, rules := [{ kind := .permission, who := "ATF officer", what := "enter premises of firearms importer, manufacturer, or dealer during business hours", when := "during business hours", refs := [⟨UsLaw.Usc.T26.«stE», "ch53", some 54⟩], quote := "may enter during business hours the" },
-        { kind := .permission, who := "ATF officer", what := "examine required books, papers, records, and firearms on premises", refs := [⟨UsLaw.Usc.T26.«stE», "ch53", some 54⟩], quote := "examine any books, papers, or records" },
-        { kind := .power, who := "ATF officer", what := "require production of books, papers, or records to determine tax liability", refs := [⟨UsLaw.Usc.T26.«stE», "ch53", some 54⟩], quote := "require the production of any books," }] }],
-    worded := [none] }
-
-noncomputable def c_s479_23 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.23»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.23», "", none⟩, rules := [{ kind := .prohibition, who := "Government", what := "use required application, registration, or record against person in criminal proceeding", exc := ["prosecution for furnishing false information"], refs := [⟨UsLaw.Usc.T26.«stE», "ch53", some 54⟩], quote := "No information or evidence obtained from" }] }],
-    worded := [none] }
-
-noncomputable def c_s479_24 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.24»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.24», "", none⟩, rules := [{ kind := .duty, who := "Director", what := "determine whether device is excluded from destructive device definition", refs := [⟨UsLaw.Usc.T26.«s5845», "f", some 5⟩, ⟨UsLaw.Cfr.T27.«s479.11», "", none⟩], quote := "Director shall determine in accordance with" },
-        { kind := .procedure, who := "requesting person", what := "submit written request in triplicate under penalties of perjury to Director", refs := [⟨UsLaw.Usc.T26.«s5845», "f", some 5⟩], quote := "submit a written request, in triplicate," },
-        { kind := .power, who := "Director", what := "require submission of sample of device for examination and evaluation", quote := "Director may require the submission to" },
-        { kind := .procedure, who := "requesting person", what := "advise Director and designate examination place", cond := ["submission of device is impracticable"], quote := "advise the Director and designate the" }] }],
-    worded := [none] }
-
-noncomputable def c_s479_25 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.25»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.25», "", none⟩, rules := [{ kind := .duty, who := "Director", what := "determine whether weapon is primarily collector's item and unlikely weapon", refs := [⟨UsLaw.Usc.T26.«s5845», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s479.11», "", none⟩], quote := "Director shall determine in accordance with" },
-        { kind := .procedure, who := "requesting person", what := "follow destructive device determination procedures and submit sustaining collector item information", refs := [⟨UsLaw.Cfr.T27.«s479.24», "", none⟩], quote := "follow the procedures prescribed in §" }] }],
-    worded := [none] }
-
-noncomputable def c_s479_26 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.26»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.26», "a", some 0⟩, rules := [{ kind := .permission, who := "person", what := "use approved alternate method or procedure in lieu of prescribed one", cond := ["Director specifically approves application"], refs := [⟨UsLaw.Cfr.T27.«s479.26», "a/1", some 1⟩, ⟨UsLaw.Cfr.T27.«s479.26», "a/2", some 2⟩, ⟨UsLaw.Cfr.T27.«s479.26», "a/3", some 3⟩], quote := "may use an alternate method or" },
-        { kind := .power, who := "Director", what := "approve alternate method or procedure subject to stated conditions", cond := ["good cause shown, equivalent effect, lawful and no cost increase"], refs := [⟨UsLaw.Cfr.T27.«s479.26», "a/1", some 1⟩, ⟨UsLaw.Cfr.T27.«s479.26», "a/2", some 2⟩, ⟨UsLaw.Cfr.T27.«s479.26», "a/3", some 3⟩], quote := "Director may approve an alternate method" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.26», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.26», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.26», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "person", what := "submit written application to Director, Industry Operations for transmittal to Director", quote := "written application shall be submitted to" },
-        { kind := .prohibition, who := "person", what := "employ alternate method or procedure before application is approved", quote := "Alternate methods or procedures may not" },
-        { kind := .duty, who := "person", what := "comply with terms of approved application during authorization period", quote := "comply with the terms of the" },
-        { kind := .power, who := "Director", what := "withdraw authorization of alternate method or procedure", cond := ["effective administration of this part is hindered"], quote := "Authorization of any alternate method or" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.26», "b", some 4⟩, rules := [{ kind := .power, who := "Director", what := "approve emergency variation from specified operating requirements", cond := ["emergency exists, necessary, not contrary to law or administration"], quote := "Director may approve a method of" },
-        { kind := .effect, who := "person", what := "automatic termination of emergency variation authority", cond := ["failure to comply in good faith with terms"], quote := "Failure to comply in good faith" },
-        { kind := .duty, who := "person", what := "fully comply with prescribed regulations upon variation termination", when := "variation authority terminates", quote := "fully comply with the prescribed requirements" },
-        { kind := .power, who := "Director", what := "withdraw emergency variation authority", cond := ["effective administration of this part is hindered"], quote := "Authority for any variation may be" },
-        { kind := .procedure, who := "person", what := "submit written application for emergency variation to Director, Industry Operations", quote := "written application shall be submitted to" },
-        { kind := .prohibition, who := "person", what := "employ emergency variation before approval", quote := "Variations may not be employed until" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.26», "c", some 5⟩, rules := [{ kind := .duty, who := "person granted variance", what := "retain and make approved application available for examination by ATF officers", refs := [⟨UsLaw.Cfr.T27.«s479.26», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s479.26», "b", some 4⟩], quote := "retain and make available for examination" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s479_31 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.31»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.31», "a", some 0⟩, rules := [{ kind := .duty, who := "person engaging in firearm business", what := "pay special tax at rate specified by § 479.32", when := "before commencing business and by July 1", scope := "United States", refs := [⟨UsLaw.Cfr.T27.«s479.32», "", none⟩], quote := "shall pay a special (occupational) tax" },
-        { kind := .effect, who := "special occupational tax", what := "tax computed for entire tax year without proration", quote := "Special (occupational) tax shall not be prorated." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.31», "b", some 1⟩, rules := [{ kind := .effect, who := "importer, manufacturer, or dealer", what := "incurs special tax liability at each place of business", refs := [⟨UsLaw.Cfr.T27.«s479.38», "", none⟩, ⟨UsLaw.Cfr.T27.«s479.39», "", none⟩], quote := "incurs special tax liability at each place" },
-        { kind := .definition, who := "place of business", what := "entire office, plant or area under same proprietorship", quote := "A place of business means the entire" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s479_32 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.32»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.32», "", none⟩, rules := [{ kind := .effect, who := "special occupational tax", what := "rates are $1000 for Class 1-2, $500 Class 3", exc := ["§ 479.32a applies"], amt := "$1,000, $500", refs := [⟨UsLaw.Cfr.T27.«s479.32a», "", none⟩], quote := "special (occupational) tax rates effective January 1, 1988" }] }],
-    worded := [none] }
-
-noncomputable def c_s479_32a : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.32a»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.32a», "a", some 0⟩, rules := [{ kind := .effect, who := "small importer or manufacturer", what := "rate of special tax is $500 per year", cond := ["gross receipts are less than $500,000"], amt := "$500", refs := [⟨UsLaw.Usc.T26.«s5801», "b", some 3⟩, ⟨UsLaw.Cfr.T27.«s479.32», "", none⟩, ⟨UsLaw.Cfr.T27.«s479.32a», "b", some 1⟩], quote := "rate of tax for such an importer" },
-        { kind := .right, who := "proprietor of new or existing business", what := "qualifies for reduced special tax rate", exc := ["business is member of controlled group"], refs := [⟨UsLaw.Cfr.T27.«s479.32a», "b", some 1⟩], quote := "quality for the reduced special (occupational) tax" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.32a», "b", some 1⟩, rules := [{ kind := .effect, who := "controlled group member", what := "treated as one taxpayer for gross receipts", refs := [⟨UsLaw.Usc.T26.«s5061», "e/3", some 33⟩, ⟨UsLaw.Usc.T26.«s1563», "", none⟩, ⟨UsLaw.Cfr.T27.«s479.32a», "a", some 0⟩], quote := "All persons treated as one taxpayer under" },
-        { kind := .definition, who := "controlled group", what := "controlled group under modified 26 U.S.C. 1563 rules", refs := [⟨UsLaw.Usc.T26.«s1563», "", none⟩], quote := "“Controlled group” means a controlled group" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.32a», "c", some 2⟩, rules := [{ kind := .procedure, who := "taxpayer", what := "annualize gross receipts for short period by formula", quote := "Gross receipts for any taxable year of" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.32a», "d", some 3⟩, rules := [{ kind := .procedure, who := "taxpayer", what := "reduce gross receipts by returns and allowances", quote := "Gross receipts for any taxable year shall" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s479_33 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.33»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.33», "a", some 0⟩, rules := [{ kind := .exemption, who := "person paying special tax", what := "relieved from payment if business exclusively with United States", quote := "relieved from payment of that tax if" },
-        { kind := .power, who := "Director", what := "relieve manufacturer from compliance for United States firearms", quote := "Director may relieve any person manufacturing firearms" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.33», "b", some 1⟩, rules := [{ kind := .procedure, who := "applicant", what := "obtain exemption by filing application letter with Director", refs := [⟨UsLaw.Cfr.T27.«s479.33», "a", some 0⟩], quote := "exemption in this section may be obtained" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s479_34 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.34»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.34», "a", some 0⟩, rules := [{ kind := .procedure, who := "taxpayer", what := "pay special tax by filing Form 5630.7", refs := [⟨UsLaw.Usc.T26.«s5802», "", none⟩], quote := "Special tax shall be paid by return." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.34», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.34», "b/1", some 2⟩, rules := [{ kind := .duty, who := "taxpayer", what := "provide true name on Form 5630.7", quote := "true name of the taxpayer." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.34», "b/2", some 3⟩, rules := [{ kind := .duty, who := "taxpayer", what := "provide trade names on Form 5630.7", quote := "trade name(s) (if any) of the business(es)" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.34», "b/3", some 4⟩, rules := [{ kind := .duty, who := "taxpayer", what := "provide employer identification number on Form 5630.7", refs := [⟨UsLaw.Cfr.T27.«s479.35», "", none⟩], quote := "employer identification number (see § 479.35)." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.34», "b/4", some 5⟩, rules := [{ kind := .duty, who := "taxpayer", what := "provide exact location of place of business", quote := "exact location of the place of business" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.34», "b/5", some 6⟩, rules := [{ kind := .duty, who := "taxpayer", what := "provide classes of special tax subject to", quote := "class(es) of special tax to which" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.34», "b/6", some 7⟩, rules := [{ kind := .duty, who := "taxpayer", what := "provide ownership and control information", exc := ["previously provided and still current"], quote := "Ownership and control information: That is" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.34», "c", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.34», "c/1", some 9⟩, rules := [{ kind := .duty, who := "multiple location or class taxpayer", what := "file one Form 5630.7 covering all locations", quote := "File one special tax return, ATF Form" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.34», "c/2", some 10⟩, rules := [{ kind := .duty, who := "multiple location or class taxpayer", what := "prepare duplicate list and retain copy 3 years", quote := "Prepare, in duplicate, a list identified" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.34», "d", some 11⟩, rules := [{ kind := .procedure, who := "taxpayer", what := "sign Form 5630.7 under penalties of perjury", quote := "return of an individual proprietor shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.34», "e", some 12⟩, rules := [{ kind := .duty, who := "individual taxpayer", what := "attach photograph and completed FBI Form FD-258", exc := ["application filed under 18 U.S.C. Chapter 44"], refs := [⟨UsLaw.Cfr.T27.«s478.44», "a", some 0⟩], quote := "securely attach to Form 5630.7 a photograph" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s479_35 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.35»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.35», "a", some 0⟩, rules := [{ kind := .duty, who := "taxpayer", what := "show employer identification number on special tax returns", refs := [⟨UsLaw.Cfr.T26.«s301.7701-12», "", none⟩, ⟨UsLaw.Cfr.T27.«s70.113», "", none⟩], quote := "employer identification number (defined in 26 CFR" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.35», "b", some 1⟩, rules := [{ kind := .duty, who := "taxpayer without EIN", what := "file IRS Form SS-4 within 7 days", when := "within 7 days after first return", quote := "shall file IRS Form SS-4 to apply" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.35», "c", some 2⟩, rules := [{ kind := .duty, who := "taxpayer", what := "prepare and file Form SS-4 per instructions", quote := "taxpayer shall prepare and file IRS Form" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s479_36 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.36»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.36», "", none⟩, rules := [{ kind := .effect, who := "taxpayer", what := "issued special tax stamp upon return and payment", refs := [⟨UsLaw.Cfr.T27.«s479.34», "", none⟩], quote := "taxpayer will be issued a special tax" }] }],
-    worded := [none] }
-
-noncomputable def c_s479_37 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.37»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.37», "", none⟩, rules := [{ kind := .procedure, who := "taxpayer", what := "report lost stamp and submit affidavit for certificate", quote := "certificate in lieu of the lost or" }] }],
-    worded := [none] }
-
-noncomputable def c_s479_38 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.38»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.38», "", none⟩, rules := [{ kind := .duty, who := "person", what := "pay special tax for each taxable business location", refs := [⟨UsLaw.Usc.T26.«s5801», "", none⟩], quote := "person shall pay the special (occupational) tax" },
-        { kind := .permission, who := "person paying principal tax", what := "utilize other locations solely for storage without tax", quote := "utilize other locations solely for storage of" },
-        { kind := .permission, who := "manufacturer", what := "sell own firearms at place of manufacture", quote := "sell firearms, if such firearms are of" },
-        { kind := .effect, who := "person changing location", what := "liable for tax unless change registered under § 479.46", refs := [⟨UsLaw.Cfr.T27.«s479.46», "", none⟩], quote := "liable for another such tax unless the" }] }],
-    worded := [none] }
-
-noncomputable def c_s479_39 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.39»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.39», "", none⟩, rules := [{ kind := .duty, who := "person", what := "pay special tax for each business at location", refs := [⟨UsLaw.Usc.T26.«s5801», "", none⟩], quote := "special (occupational) tax imposed on each such" },
-        { kind := .exemption, who := "qualified manufacturer or importer", what := "need not qualify as dealer on qualified premises", quote := "not require a qualified manufacturer or importer" },
-        { kind := .duty, who := "qualified manufacturer", what := "qualify as importer if engaging as importer", quote := "manufacturer who engages in business as an" },
-        { kind := .prohibition, who := "qualified dealer", what := "engage in business as manufacturer or importer", quote := "qualified dealer is not entitled to engage" }] }],
-    worded := [none] }
-
-noncomputable def c_s479_40 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.40»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.40», "", none⟩, rules := [{ kind := .effect, who := "partnership", what := "pay only one special tax at one location", quote := "required to pay but one special (occupational)" }] }],
-    worded := [none] }
-
-noncomputable def c_s479_41 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.41»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.41», "", none⟩, rules := [{ kind := .effect, who := "seller", what := "single sale does not create special tax liability", quote := "single sale, unattended by circumstances showing" }] }],
-    worded := [none] }
-
-noncomputable def c_s479_42 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.42»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.42», "", none⟩, rules := [{ kind := .permission, who := "deceased taxpayer successor", what := "carry on business for term without additional payment", refs := [⟨UsLaw.Cfr.T27.«s479.49», "", none⟩], quote := "may carry on this business for the" },
-        { kind := .duty, who := "deceased taxpayer successor", what := "file Form 5630.7 within 30 days of succession", when := "within 30 days after beginning business", quote := "file a new return, Form 5630.7" }] }],
-    worded := [none] }
-
-noncomputable def c_s479_43 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.43»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.43», "", none⟩, rules := [{ kind := .permission, who := "receiver, referee, or assignee", what := "continue business under existing special tax stamp", refs := [⟨UsLaw.Cfr.T27.«s479.42», "", none⟩], quote := "receiver or referee in bankruptcy may continue" },
-        { kind := .duty, who := "receiver, referee, or assignee", what := "register change with ATF per § 479.42", refs := [⟨UsLaw.Cfr.T27.«s479.42», "", none⟩], quote := "change shall be registered with ATF in" }] }],
-    worded := [none] }
-
-noncomputable def c_s479_44 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.44»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.44», "", none⟩, rules := [{ kind := .permission, who := "remaining partner or member", what := "carry on business without additional special tax", refs := [⟨UsLaw.Cfr.T27.«s479.42», "", none⟩], quote := "remaining member, or members, may, without" },
-        { kind := .duty, who := "remaining partner or member", what := "register withdrawal of members per § 479.42", refs := [⟨UsLaw.Cfr.T27.«s479.42», "", none⟩], quote := "change shall be registered in the same" },
-        { kind := .prohibition, who := "new partnership firm", what := "carry on business under old special tax stamp", refs := [⟨UsLaw.Cfr.T27.«s479.34», "", none⟩], quote := "new firm so constituted may not carry" },
-        { kind := .duty, who := "new partnership firm", what := "file return, pay special tax, and register", refs := [⟨UsLaw.Cfr.T27.«s479.34», "", none⟩], quote := "new firm must file a return, pay" },
-        { kind := .duty, who := "corporation succeeding partnership", what := "obtain new special tax stamp in corporate name", quote := "new special tax stamp must be taken" }] }],
-    worded := [none] }
-
-noncomputable def c_s479_45 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.45»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.45», "", none⟩, rules := [{ kind := .effect, who := "corporation", what := "no additional special tax for name or stock change", quote := "Additional special (occupational) tax is not required" },
-        { kind := .effect, who := "stockholder", what := "incurs new tax liability continuing dissolved corporate business", quote := "stockholder in a corporation who after its" }] }],
-    worded := [none] }
-
-noncomputable def c_s479_46 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.46»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.46», "", none⟩, rules := [{ kind := .duty, who := "relocating taxpayer", what := "file Form 5630.7, stamp, and amendment letter", refs := [⟨UsLaw.Cfr.T27.«s479.34», "", none⟩], quote := "file with ATF (a) a return" },
-        { kind := .duty, who := "Chief, National Firearms Act Branch", what := "return amended special tax stamp upon application approval", quote := "Chief, National Firearms Act Branch, upon" },
-        { kind := .prohibition, who := "relocating taxpayer", what := "commence operations at new location prior to approval", quote := "Firearms operations shall not be commenced at" }] }],
-    worded := [none] }
-
-noncomputable def c_s479_47 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.47»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.47», "", none⟩, rules := [{ kind := .duty, who := "renaming taxpayer", what := "file Form 5630.7, stamp, and amendment letter", quote := "file with ATF (a) a return" },
-        { kind := .duty, who := "Chief, National Firearms Act Branch", what := "return amended special tax stamp upon application approval", quote := "Chief, National Firearms Act Branch, upon" },
-        { kind := .prohibition, who := "renaming taxpayer", what := "commence operations under new name prior to approval", quote := "Firearms operations shall not be commenced under" }] }],
-    worded := [none] }
-
-noncomputable def c_s479_48 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.48»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.48», "", none⟩, rules := [{ kind := .penalty, who := "nonpaying taxpayer", what := "liable for unpaid tax, interest, and penalties", refs := [⟨UsLaw.Usc.T26.«s5801», "", none⟩, ⟨UsLaw.Usc.T26.«s6601», "", none⟩, ⟨UsLaw.Usc.T26.«s6651», "", none⟩, ⟨UsLaw.Usc.T26.«s5871», "", none⟩], quote := "liable for such tax, plus the" }] }],
-    worded := [none] }
-
-noncomputable def c_s479_49 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.49»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.49», "", none⟩, rules := [{ kind := .penalty, who := "unregistered successor or relocating taxpayer", what := "liable for additional tax, interest, and criminal penalties", refs := [⟨UsLaw.Usc.T26.«s5801», "", none⟩, ⟨UsLaw.Usc.T26.«s6651», "", none⟩, ⟨UsLaw.Usc.T26.«s6601», "", none⟩, ⟨UsLaw.Usc.T26.«s5871», "", none⟩, ⟨UsLaw.Cfr.T27.«s479.46», "", none⟩, ⟨UsLaw.Cfr.T27.«s479.50», "", none⟩], quote := "will incur liability to an additional payment" }] }],
-    worded := [none] }
-
-noncomputable def c_s479_50 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.50»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.50», "", none⟩, rules := [{ kind := .penalty, who := "delinquent taxpayer", what := "delinquency penalty of 5% to 25% per month", exc := ["reasonable cause shown or fraud addition assessed"], refs := [⟨UsLaw.Usc.T26.«s5801», "", none⟩, ⟨UsLaw.Usc.T26.«s6651», "", none⟩, ⟨UsLaw.Cfr.T27.«s479.51», "", none⟩], quote := "liable for a delinquency penalty computed" }] }],
-    worded := [none] }
-
-noncomputable def c_s479_51 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.51»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.51», "", none⟩, rules := [{ kind := .penalty, who := "fraudulent taxpayer", what := "penalty of 50 percent of underpayment", refs := [⟨UsLaw.Usc.T26.«s6653», "", none⟩], quote := "added to the tax an amount equal" }] }],
-    worded := [none] }
-
-noncomputable def c_s479_52 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.52»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.52», "", none⟩, rules := [{ kind := .effect, who := "special tax stamp", what := "serves merely as receipt and confers no State immunity", refs := [⟨UsLaw.Cfr.T27.«s479.23», "", none⟩], quote := "Special tax stamps are merely receipts" },
-        { kind := .duty, who := "violator of State law", what := "pay Federal special occupational tax", quote := "nevertheless required to pay special (occupational)" }] }],
-    worded := [none] }
-
-noncomputable def c_s479_61 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.61»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.61», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.61», "a/1", some 1⟩, rules := [{ kind := .duty, who := "maker of firearm", what := "pay tax of $200 per machine gun or device", amt := "$200", quote := "$200 for each firearm made, in" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.61», "a/2", some 2⟩, rules := [{ kind := .duty, who := "maker of firearm", what := "pay tax of $0 for other firearms", amt := "$0", refs := [⟨UsLaw.Cfr.T27.«s479.61», "a/1", some 1⟩], quote := "$0 for any firearm made that" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.61», "b", some 3⟩, rules := [{ kind := .duty, who := "Director", what := "indicate tax paid by adding NFA stamp", quote := "Director must indicate that the maker paid" },
-        { kind := .duty, who := "Director", what := "maintain stamps and affix to approved application", quote := "Director maintains the stamps and must affix" },
-        { kind := .permission, who := "Director", what := "designate stamp form as adhesive, electronic, or other", quote := "stamps may be adhesive, in electronic form" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s479_62 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.62»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.62», "a", some 0⟩, rules := [{ kind := .prohibition, who := "any person", what := "make a firearm", exc := ["filed duplicate Form 1 application", "received approval of the Director"], quote := "No person shall make a firearm" },
-        { kind := .effect, who := "approval of Director", what := "effectuate registration of the firearm to applicant", quote := "which approval shall effectuate registration" },
-        { kind := .duty, who := "applicant", what := "furnish all Form 1 information for each responsible person", cond := ["applicant not licensed qualified person", "applicant is entity"], quote := "all information on the Form 1" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.62», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.62», "b/1", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "provide type of application on Form 1", quote := "Type of application, i.e., tax-paid" },
-        { kind := .duty, who := "applicant", what := "remit $200 for machine gun or destructive device", cond := ["making firearm is taxable"], amt := "$200", quote := "applicant must remit $200 with" },
-        { kind := .duty, who := "applicant", what := "remit $0 for other firearms", cond := ["making firearm is taxable"], amt := "$0", quote := "$0 for all other firearms" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.62», "b/2", some 3⟩, rules := [{ kind := .duty, who := "individual applicant", what := "provide name, address, birth date, comply with identification rules", refs := [⟨UsLaw.Cfr.T27.«s479.63», "a", some 0⟩], quote := "If an individual, the applicant shall" },
-        { kind := .duty, who := "entity applicant", what := "provide name, address, EIN, responsible persons' names and addresses", quote := "If other than an individual, the" },
-        { kind := .duty, who := "responsible person", what := "comply with identification requirements", refs := [⟨UsLaw.Cfr.T27.«s479.63», "b", some 3⟩], quote := "Each responsible person of the applicant" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.62», "b/3", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "provide description of firearm on Form 1", quote := "A description of the firearm to" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.62», "b/4", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "provide Federal firearms license number if any", quote := "The applicant's Federal firearms license number" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.62», "b/5", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "provide special occupational tax stamp if applicable", quote := "The applicant's special (occupational) tax stamp" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.62», "b/6", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "provide documentation demonstrating exception or waiver", cond := ["applicant or responsible person is nonimmigrant alien"], refs := [⟨UsLaw.Usc.T18.«s922», "g/5/B", some 68⟩, ⟨UsLaw.Usc.T18.«s922», "y/2", some 259⟩, ⟨UsLaw.Usc.T18.«s922», "y/3", some 266⟩], quote := "applicable documentation demonstrating that the nonimmigrant" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.62», "c", some 8⟩, rules := [{ kind := .duty, who := "applicant or responsible person", what := "forward completed Form 1 or Form 5320.23 to CLEO", when := "prior to submission of application", quote := "all applicants and responsible persons shall" },
-        { kind := .definition, who := "chief law enforcement officer", what := "local chief of police, sheriff, state police head, or prosecutor", quote := "The chief law enforcement officer is" },
-        { kind := .effect, who := "entity applicant", what := "considered located at principal office or place of business", cond := ["entity applicant not licensed qualified person"], quote := "it is considered located at its" },
-        { kind := .effect, who := "trust applicant", what := "considered located at primary location firearm will be maintained", cond := ["applicant is trust"], quote := "considered located at the primary location" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.62», "d", some 9⟩, rules := [{ kind := .duty, who := "Director", what := "affix National Firearms Act stamp and properly cancel it", cond := ["application is approved"], refs := [⟨UsLaw.Cfr.T27.«s479.67», "", none⟩], quote := "the Director will affix a National" },
-        { kind := .duty, who := "Director", what := "return approved application to applicant", cond := ["application is approved"], quote := "The approved application will then be" }] }],
+noncomputable def c_s771_65 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.65»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.65», "", none⟩, rules := [{ kind := .permission, who := "licensee or permittee", what := "admit all material factual allegations charged in notice", quote := "answer may consist of a statement that" },
+        { kind := .duty, who := "Director of Industry Operations", what := "base decision on notice and admitting answer", cond := ["facts admitted"], quote := "shall base the decision on the notice" },
+        { kind := .right, who := "admitting licensee or permittee", what := "submit proposed findings and file appeal", quote := "shall not affect the licensee's or permittee's" }] }],
+    worded := [none] }
+
+noncomputable def c_s771_66 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.66»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.66», "a", some 0⟩, rules := [{ kind := .power, who := "administrative law judge", what := "direct parties to appear for pre-hearing conference", quote := "direct the parties or their qualified representatives" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.66», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.66», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.66», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.66», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.66», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.66», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.66», "a/7", some 7⟩, rules := [{ kind := .exemption, who := "parties", what := "exempt from submitting pre-hearing statements or witness testimony statements", quote := "no requirement in these proceedings for the" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.66», "a/8", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.66», "b", some 9⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "issue order reciting conference action, amendments, and issue limits", when := "as soon as practicable after conference", quote := "administrative law judge shall issue an order" },
+        { kind := .effect, who := "conference order", what := "controls subsequent course of proceedings", exc := ["modified for good cause"], quote := "order shall control the subsequent course of" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
 
-noncomputable def c_s479_63 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.63»,
+noncomputable def c_s771_67 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.67»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.63», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.63», "a/1", some 1⟩, rules := [{ kind := .duty, who := "individual applicant", what := "attach 2x2-inch photograph taken within 1 year", quote := "Securely attach to each copy of" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.63», "a/2", some 2⟩, rules := [{ kind := .duty, who := "individual applicant", what := "attach two properly completed FBI Forms FD-258", quote := "Attach to the application two properly" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.63», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.63», "b/1", some 4⟩, rules := [{ kind := .duty, who := "entity applicant", what := "identify on Form 1 place of business or firearm location", cond := ["not licensed qualified manufacturer, importer, or dealer"], quote := "Be identified on the Form 1" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.63», "b/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.63», "b/2/i", some 6⟩, rules := [{ kind := .duty, who := "entity applicant", what := "attach documentation evidencing entity existence and validity", exc := ["paragraph (c) exception applies"], refs := [⟨UsLaw.Cfr.T27.«s479.63», "c", some 10⟩], quote := "Documentation evidencing the existence and validity" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.63», "b/2/ii", some 7⟩, rules := [{ kind := .duty, who := "entity applicant", what := "attach completed ATF Form 5320.23 for each responsible person", exc := ["paragraph (c) exception applies"], refs := [⟨UsLaw.Cfr.T27.«s479.63», "c", some 10⟩], quote := "A completed ATF Form 5320.23 for" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.63», "b/2/iii", some 8⟩, rules := [{ kind := .duty, who := "entity applicant", what := "attach 2x2-inch photograph of each responsible person on form", exc := ["paragraph (c) exception applies"], refs := [⟨UsLaw.Cfr.T27.«s479.63», "c", some 10⟩], quote := "a 2 x 2-inch photograph of" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.63», "b/2/iv", some 9⟩, rules := [{ kind := .duty, who := "entity applicant", what := "attach two completed FBI Forms FD-258 per responsible person", exc := ["paragraph (c) exception applies"], refs := [⟨UsLaw.Cfr.T27.«s479.63», "c", some 10⟩], quote := "Two properly completed FBI Forms FD-258" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.63», "c", some 10⟩, rules := [{ kind := .permission, who := "applicant entity", what := "provide certification that documentation unchanged since prior approval", cond := ["application approved within preceding 24 months", "documentation unchanged"], quote := "entity may provide a certification that" },
-        { kind := .duty, who := "applicant entity", what := "identify application for which documentation had been submitted", cond := ["certifying unchanged documentation"], quote := "shall identify the application for which" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+      { loc := ⟨UsLaw.Cfr.T27.«s771.67», "", none⟩, rules := [{ kind := .effect, who := "non-appearing applicant", what := "deemed to waive hearing and incur default judgment", cond := ["applicant requested hearing but fails to appear without cause"], quote := "applicant shall be considered to have waived" },
+        { kind := .duty, who := "administrative law judge", what := "recommend disapproval of initial application upon default", cond := ["default judgment entered"], quote := "administrative law judge shall recommend disapproval" }] }],
+    worded := [none] }
 
-noncomputable def c_s479_64 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.64»,
+noncomputable def c_s771_68 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.68»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.64», "a", some 0⟩, rules := [{ kind := .duty, who := "person intending to make firearm", what := "submit Form 1 in duplicate directly to Director", quote := "must submit the application to make" },
-        { kind := .duty, who := "Director", what := "consider application for approval or disapproval", quote := "The Director will consider the application" },
-        { kind := .duty, who := "Director", what := "return original to applicant and retain duplicate", cond := ["application is approved"], quote := "Director will return the original to" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.64», "b", some 1⟩, rules := [{ kind := .duty, who := "Director", what := "contact National Instant Criminal Background Check System", quote := "the Director must contact the National" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.64», "c", some 2⟩, rules := [{ kind := .permission, who := "maker", what := "make described firearm", when := "upon receiving approved application", quote := "maker may make the described firearm" },
-        { kind := .prohibition, who := "maker", what := "make firearm | until: Director approved and returned application with stamp", quote := "maker must not, under any circumstances," }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.64», "d", some 3⟩, rules := [{ kind := .duty, who := "Director", what := "return original Form 1, remittance, and reasons for disapproval", cond := ["Director disapproves application"], quote := "Director will return to the applicant" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s771.68», "", none⟩, rules := [{ kind := .duty, who := "Attorney for the Government", what := "proceed ex parte and offer prima facie evidence", cond := ["licensee or permittee fails to appear without cause"], quote := "Attorney for the Government will proceed ex" },
+        { kind := .permission, who := "Attorney for the Government", what := "submit documents, statements, and affidavits instead of witness testimony", scope := "ex parte hearings under this section", quote := "documents, statements, and affidavits may be" }] }],
+    worded := [none] }
+
+noncomputable def c_s771_69 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.69»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.69», "", none⟩, rules := [{ kind := .right, who := "licensee or permittee", what := "withdraw hearing request by filing written notice with Director", when := "prior to assignment of administrative law judge", quote := "withdraw his request for a hearing" },
+        { kind := .duty, who := "Director of Industry Operations", what := "move administrative law judge to dismiss proceedings as moot", cond := ["withdrawal filed post-assignment and pre-recommended decision"], quote := "shall move the administrative law judge to" },
+        { kind := .duty, who := "Director of Industry Operations", what := "dismiss proceeding by order", cond := ["withdrawal filed before assignment or post-recommended decision"], quote := "shall, by order, dismiss the proceeding" }] }],
+    worded := [none] }
+
+noncomputable def c_s771_70 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.70»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.70», "", none⟩, rules := [{ kind := .right, who := "licensee or permittee", what := "waive hearing and stipulate adjudication on written submissions", quote := "waive the hearing before the administrative law" },
+        { kind := .effect, who := "written submissions and pleadings", what := "constitute the record for the initial decision", quote := "constitute the record on which the initial" },
+        { kind := .right, who := "submitting licensee or permittee", what := "appeal under § 555.79 or to Court of Appeals under § 555.80", refs := [⟨UsLaw.Cfr.T27.«s555.79», "", none⟩, ⟨UsLaw.Cfr.T27.«s555.80», "", none⟩], quote := "right to appeal to the Director pursuant" }] }],
+    worded := [none] }
+
+noncomputable def c_s771_71 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.71»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.71», "", none⟩, rules := [{ kind := .power, who := "Director of Industry Operations", what := "accept surrender of license or permit", exc := ["evidence warrants revocation or denial notice"], when := "surrendered before revocation or denial notice", quote := "Director of Industry Operations may accept the" },
+        { kind := .duty, who := "Director of Industry Operations", what := "refuse surrender and issue revocation or denial notice", cond := ["evidence warrants notice"], quote := "surrender shall be refused and the Director" }] }],
+    worded := [none] }
+
+noncomputable def c_s771_72 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.72»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.72», "", none⟩, rules := [{ kind := .power, who := "Director of Industry Operations", what := "accept surrender and dismiss proceeding as moot", cond := ["surrendered post-notice but before ALJ referral"], exc := ["evidence warrants revocation or denial"], quote := "accept the surrender of the license or" },
+        { kind := .duty, who := "Director of Industry Operations", what := "accept surrender and move ALJ to dismiss as moot", cond := ["surrendered post-referral but pre-recommended decision"], exc := ["evidence warrants revocation or denial"], quote := "move the administrative law judge to dismiss" },
+        { kind := .duty, who := "Director of Industry Operations", what := "refuse surrender and continue proceeding", cond := ["evidence warrants revocation or denial of renewal"], quote := "surrender of the license or permit shall" }] }],
+    worded := [none] }
+
+noncomputable def c_s771_73 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.73»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.73», "", none⟩, rules := [{ kind := .duty, who := "moving party", what := "make and address motions to the administrative law judge", quote := "All motions shall be made and" },
+        { kind := .duty, who := "moving party", what := "serve copies of motion papers upon other parties", quote := "copies of all motion papers shall" },
+        { kind := .power, who := "administrative law judge", what := "dispose of any motion without oral argument", quote := "administrative law judge may dispose of" },
+        { kind := .power, who := "administrative law judge", what := "set motion for hearing and request argument", quote := "set it down for hearing and" },
+        { kind := .power, who := "administrative law judge", what := "dispose of motion prior to or postpone to hearing on merits", quote := "dispose of such motion prior to" },
+        { kind := .prohibition, who := "party", what := "appeal from ruling on motion until whole record is certified", quote := "No appeal may be taken from" }] }],
+    worded := [none] }
+
+noncomputable def c_s771_74 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.74»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.74», "", none⟩, rules := [{ kind := .duty, who := "moving party", what := "file pre-hearing motions in writing stating relief and grounds", quote := "shall be filed in writing with" }] }],
+    worded := [none] }
+
+noncomputable def c_s771_75 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.75»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.75», "", none⟩, rules := [{ kind := .permission, who := "moving party", what := "make motions at hearing in writing or orally on the record", quote := "may be made in writing to" }] }],
+    worded := [none] }
+
+noncomputable def c_s771_76 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.76»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.76», "", none⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "hold hearing at notice time and place unless ordered otherwise", cond := ["hearing is requested"], quote := "it shall be held at the" }] }],
+    worded := [none] }
+
+noncomputable def c_s771_77 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.77»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.77», "a", some 0⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "recommend a decision to the Director of Industry Operations", quote := "shall recommend a decision to the" },
+        { kind := .duty, who := "administrative law judge", what := "certify and immediately forward complete record to Director of Industry Operations", quote := "shall certify the complete record of" },
+        { kind := .duty, who := "administrative law judge", what := "send recommended decision copy to applicant, Attorney for Government, and Director", refs := [⟨UsLaw.Cfr.T27.«s771.107», "", none⟩], quote := "shall also send one copy of" },
+        { kind := .power, who := "Director of Industry Operations", what := "direct applicant to produce necessary records for examination", quote := "applicant may be directed by the" },
+        { kind := .effect, who := "application hearing", what := "be open to the public subject to orderly procedure restrictions", quote := "All hearings on applications shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.77», "b", some 1⟩, rules := [{ kind := .effect, who := "return of application marked Disapproved", what := "be initial decision of Director of Industry Operations", cond := ["no hearing is requested"], quote := "return of the application marked “Disapproved”" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s771_78 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.78»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.78», "a", some 0⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "make recommended decision to Director of Industry Operations", quote := "shall make a recommended decision to" },
+        { kind := .duty, who := "administrative law judge", what := "certify and immediately forward complete record to Director of Industry Operations", quote := "shall certify the complete record of" },
+        { kind := .duty, who := "administrative law judge", what := "send recommended decision copy to licensee or permittee, Attorney, and Director", refs := [⟨UsLaw.Cfr.T27.«s771.109», "", none⟩], quote := "shall also send one copy of" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.78», "b", some 1⟩, rules := [{ kind := .duty, who := "Director of Industry Operations", what := "make initial decision", cond := ["no hearing is requested"], quote := "Director of Industry Operations shall make" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s771_79 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.79»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.79», "", none⟩, rules := [{ kind := .effect, who := "Government", what := "bear burden to show reason to believe applicant not entitled", amt := "preponderance of the evidence", scope := "hearings on initial denial of applications", quote := "burden of proof is on the" }] }],
+    worded := [none] }
+
+noncomputable def c_s771_80 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.80»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.80», "", none⟩, rules := [{ kind := .effect, who := "Government", what := "bear burden to show reason to believe licensee or permittee not entitled", amt := "preponderance of the evidence", scope := "hearings on revocation or denial of renewal", quote := "burden of proof is on the" }] }],
+    worded := [none] }
+
+noncomputable def c_s771_81 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.81»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.81», "", none⟩, rules := [{ kind := .power, who := "administrative law judge", what := "require parties attempt stipulations eliminating evidence on undisputed facts", cond := ["no initial conference under § 771.66"], refs := [⟨UsLaw.Cfr.T27.«s771.66», "", none⟩], quote := "may at the beginning of the" },
+        { kind := .power, who := "administrative law judge", what := "call and conduct conferences to simplify, clarify, and dispose of issues", quote := "should call and conduct any conferences" }] }],
+    worded := [none] }
+
+noncomputable def c_s771_82 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.82»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.82», "", none⟩, rules := [{ kind := .effect, who := "Federal Rules of Evidence", what := "be not binding on proceedings", quote := "Federal Rules of Evidence are not" },
+        { kind := .effect, who := "relevant evidence", what := "be admissible if admissible in non-jury civil proceedings in federal court", quote := "any relevant evidence that would be" },
+        { kind := .power, who := "administrative law judge", what := "relax evidence rules when not impairing rights and serving justice", quote := "may relax such rules in any" },
+        { kind := .duty, who := "administrative law judge", what := "exclude irrelevant, immaterial, or unduly repetitious evidence", quote := "shall provide for the exclusion of" },
+        { kind := .right, who := "party", what := "present case by evidence, submit rebuttal, and conduct cross-examination", quote := "Every party shall have the right" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.82», "a", some 0⟩, rules := [{ kind := .power, who := "administrative law judge", what := "limit cumulative witnesses, exclude repetitious evidence, and limit cross-examination", quote := "right in his discretion to limit" },
+        { kind := .duty, who := "administrative law judge", what := "admit opinion or expert testimony when witness is properly qualified", quote := "Opinion or expert testimony shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.82», "b", some 1⟩, rules := [{ kind := .prohibition, who := "administrative law judge", what := "exclude material and relevant evidence merely because not best evidence", exc := ["authenticity is challenged"], quote := "Material and relevant evidence shall not" },
+        { kind := .duty, who := "offering party", what := "prepare identified excerpts and supply copies with purpose statement", when := "only portions of document relied upon", quote := "offering party shall prepare the" },
+        { kind := .effect, who := "document excerpts", what := "be received in record to exclusion of non-submitted parts", quote := "Only the excerpts, so prepared and" },
+        { kind := .power, who := "administrative law judge", what := "admit compilations, charts, summaries, and photocopies if expediting proceedings", quote := "summaries of data, and photocopies of" },
+        { kind := .duty, who := "party", what := "make objections to evidence in short form stating grounds", quote := "Objections to the evidence shall be" },
+        { kind := .prohibition, who := "reporter", what := "include argument or debate on objections in transcript", exc := ["ordered by administrative law judge"], quote := "transcript shall not include argument or" },
+        { kind := .right, who := "party", what := "be afforded opportunity on timely request to controvert noticed fact", when := "official notice is taken of fact", quote := "afforded an opportunity to controvert such" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.82», "c", some 2⟩, rules := [{ kind := .effect, who := "hearsay evidence", what := "be admissible in proceedings", cond := ["probative, material, and reliable"], quote := "Probative, material, and reliable hearsay" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s771_83 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.83»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.83», "", none⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "inquire whether party has further evidence before closing hearing", quote := "administrative law judge shall inquire of" },
+        { kind := .power, who := "administrative law judge", what := "hear arguments of counsel and limit their time", quote := "administrative law judge may hear" },
+        { kind := .power, who := "administrative law judge", what := "allow briefs to be filed on behalf of either party", quote := "may, in his discretion, allow" },
+        { kind := .duty, who := "administrative law judge", what := "closely limit time for filing briefs to avoid unreasonable delay", quote := "shall closely limit the time within" },
+        { kind := .duty, who := "administrative law judge", what := "ascertain if parties desire to submit proposed findings and conclusions", quote := "shall also ascertain whether the parties" },
+        { kind := .effect, who := "party", what := "be allowed up to 15 days for proposed findings and conclusions", cond := ["parties desire to submit them"], amt := "15 days", quote := "not more than 15 days" }] }],
+    worded := [none] }
+
+noncomputable def c_s771_84 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.84»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.84», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.84», "a", some 0⟩, rules := [{ kind := .power, who := "Director, Director of Industry Operations, or administrative law judge", what := "reopen hearing upon petition showing reasonable grounds", cond := ["default under § 771.67 or § 771.68"], refs := [⟨UsLaw.Cfr.T27.«s771.67», "", none⟩, ⟨UsLaw.Cfr.T27.«s771.68», "", none⟩], quote := "In case of default under §" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.84», "b", some 1⟩, rules := [{ kind := .power, who := "Director, Director of Industry Operations, or administrative law judge", what := "reopen hearing upon petition establishing materiality and due diligence", cond := ["party desires leave for additional evidence"], quote := "Where any party desires leave to" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s771_85 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.85»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.85», "", none⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "make stenographic record and transcript of evidence and proceedings", quote := "stenographic record shall be made of" }] }],
+    worded := [none] }
+
+noncomputable def c_s771_86 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.86»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.86», "", none⟩, rules := [{ kind := .duty, who := "reporter", what := "subscribe oath before administrative law judge to report and transcribe accurately", quote := "reporter making the stenographic record shall" }] }],
+    worded := [none] }
+
+noncomputable def c_s771_95 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.95»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.95», "", none⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "apply governing agency rulings and governing agency precedent", quote := "administrative law judges must apply all" },
+        { kind := .duty, who := "administrative law judge", what := "conduct hearings and render decisions as soon as reasonably possible", quote := "shall render their decisions as soon" },
+        { kind := .duty, who := "administrative law judge", what := "prepare, certify, and forward complete record of proceedings", quote := "responsible for the preparation, certification, and" },
+        { kind := .right, who := "administrative law judge", what := "have access to facilities and temporary personnel by arrangement", quote := "shall have access to facilities and" }] }],
+    worded := [none] }
+
+noncomputable def c_s771_96 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.96»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.96», "", none⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "withdraw from proceeding if deeming himself disqualified", quote := "shall, at any time, withdraw from" },
+        { kind := .duty, who := "Director", what := "determine disqualification upon appeal as part of record and decision", cond := ["timely, sufficient affidavit filed and judge fails to withdraw"], refs := [⟨UsLaw.Cfr.T27.«s771.120», "", none⟩], quote := "Director shall upon appeal, as provided" },
+        { kind := .duty, who := "Director", what := "remand record for de novo hearing before another judge", cond := ["Director decides administrative law judge should be disqualified"], quote := "Director will remand the record for" },
+        { kind := .duty, who := "administrative law judge", what := "review proceeding on merits", cond := ["Director decides against disqualification"], quote := "proceeding will be reviewed on its" },
+        { kind := .effect, who := "party seeking disqualification", what := "bear burden to overcome presumption of judge's honesty and integrity", quote := "burden is upon the party seeking" }] }],
+    worded := [none] }
+
+noncomputable def c_s771_97 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.97»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.97», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.97», "a", some 0⟩, rules := [{ kind := .power, who := "administrative law judge", what := "administer oaths and affirmations", quote := "Administer oaths and affirmations;" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.97», "b", some 1⟩, rules := [{ kind := .power, who := "administrative law judge", what := "issue subpoenas as authorized by law", quote := "Issue subpoenas as authorized by law;" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.97», "c", some 2⟩, rules := [{ kind := .power, who := "administrative law judge", what := "rule upon offers of proof and receive relevant evidence", quote := "Rule upon offers of proof and" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.97», "d", some 3⟩, rules := [{ kind := .power, who := "administrative law judge", what := "take or cause depositions to be taken", quote := "Take or cause depositions to be" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.97», "e", some 4⟩, rules := [{ kind := .power, who := "administrative law judge", what := "regulate the course of the hearing", quote := "Regulate the course of the hearing;" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.97», "f", some 5⟩, rules := [{ kind := .power, who := "administrative law judge", what := "hold conferences for settlement or simplification of issues by consent", quote := "Hold conferences for the settlement or" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.97», "g", some 6⟩, rules := [{ kind := .power, who := "administrative law judge", what := "require attendance at conferences of authorized negotiating representatives", quote := "Require the attendance at such conferences" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.97», "h", some 7⟩, rules := [{ kind := .power, who := "administrative law judge", what := "dispose of procedural requests or similar matters", quote := "Dispose of procedural requests or similar" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.97», "i", some 8⟩, rules := [{ kind := .power, who := "administrative law judge", what := "render recommended decisions in licensing and permit proceedings", quote := "Render recommended decisions in proceedings on" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.97», "j", some 9⟩, rules := [{ kind := .power, who := "administrative law judge", what := "call, examine, and cross-examine witnesses and introduce evidence", quote := "Call, examine, and cross-examine witnesses," }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.97», "k", some 10⟩, rules := [{ kind := .power, who := "administrative law judge", what := "take any other action authorized by ATF rule consistent with APA", quote := "Take any other action authorized by" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s771_98 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.98»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.98», "", none⟩, rules := [{ kind := .prohibition, who := "administrative law judge", what := "perform functions inconsistent with their duties and responsibilities", quote := "shall perform no functions inconsistent" },
+        { kind := .power, who := "Director", what := "assign administrative law judges duties not inconsistent with their functions", quote := "Director may assign administrative law judges" },
+        { kind := .prohibition, who := "administrative law judge", what := "consult any person or party as to factual issues ex parte", exc := ["notice and opportunity for all parties to participate"], quote := "no administrative law judge shall consult" },
+        { kind := .duty, who := "administrative law judge", what := "separate functions entirely from general investigative functions of agency", quote := "functions of the administrative law judge" },
+        { kind := .prohibition, who := "investigative or prosecuting personnel", what := "participate or advise in decisions or appeals in related proceedings", exc := ["as witness or counsel in proceedings"], quote := "No officer, employee, or agent engaged" },
+        { kind := .prohibition, who := "administrative law judge", what := "informally obtain advice or opinions on facts or evidence from parties or ATF", quote := "may not informally obtain advice or" },
+        { kind := .permission, who := "administrative law judge", what := "informally obtain advice on law or procedure from non-investigative personnel", quote := "may, however, informally obtain advice" },
+        { kind := .permission, who := "administrative law judge", what := "consult with and obtain instructions from Director on law and policy", quote := "consult with and obtain instructions from" },
+        { kind := .permission, who := "administrative law judge", what := "participate in non-extensive questioning of witnesses for clarification or expedition", quote := "participate in the questioning of witnesses," }] }],
+    worded := [none] }
+
+noncomputable def c_s771_99 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.99»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.99», "", none⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "conduct a fair and impartial hearing and maintain order", quote := "charged with the duty of conducting" },
+        { kind := .power, who := "administrative law judge", what := "suspend hearing for refusal to obey orders or contemptuous conduct", quote := "administrative law judge may, for good" },
+        { kind := .power, who := "administrative law judge", what := "report attorney's disorderly or contemptuous conduct to DOJ OPR", refs := [⟨UsLaw.Cfr.T28.«s0.39a», "a/9", some 11⟩], quote := "report the matter to the Department" },
+        { kind := .duty, who := "administrative law judge", what := "consider witness's refusal to answer proper questions when weighting testimony", quote := "refusal of a witness to answer" }] }],
+    worded := [none] }
+
+noncomputable def c_s8_1 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s8.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s8.1», "", none⟩, rules := [{ kind := .purpose, who := "regulations in part 8", what := "specify exclusive outlet arrangements and violation criteria", refs := [⟨UsLaw.Usc.T27.«s205», "a", some 0⟩], quote := "" },
+        { kind := .effect, who := "part 8", what := "not exempt any person from State law requirements", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s8_11 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s8.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s8.11», "", none⟩, rules := [{ kind := .definition, who := "Act", what := "the Federal Alcohol Administration Act", quote := "" },
+        { kind := .definition, who := "Administrator", what := "Administrator of the Alcohol and Tobacco Tax and Trade Bureau", quote := "" },
+        { kind := .definition, who := "Appropriate TTB officer", what := "officer or employee authorized under TTB Order 1135.8", quote := "" },
+        { kind := .definition, who := "Industry member", what := "person engaged as producer, importer, wholesaler, or bottler", exc := ["State agency or officer"], quote := "" },
+        { kind := .definition, who := "Product", what := "distilled spirits, wine or malt beverages", quote := "" },
+        { kind := .definition, who := "Retailer", what := "person selling distilled spirits, wine, or malt beverages", exc := ["wholesaler with incidental retail sales under 5%"], amt := "< 5% sales volume", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s8_2 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s8.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s8.2», "", none⟩, rules := [{ kind := .effect, who := "part 8", what := "applies to States, DC, and Puerto Rico", scope := "States, DC, Puerto Rico", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s8_21 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s8.21»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s8.21», "", none⟩, rules := [{ kind := .prohibition, who := "industry member", what := "not require retailer purchase products to exclusion of others", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s8_22 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s8.22»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s8.22», "", none⟩, rules := [{ kind := .prohibition, who := "industry member and retailer", what := "not enter contract requiring purchases beyond single transaction", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s8.22», "a", some 0⟩, rules := [{ kind := .effect, who := "advertising contract requiring purchase", what := "prohibited exclusive contract", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s8.22», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s8.22», "b/1", some 2⟩, rules := [{ kind := .effect, who := "bid contract requiring exclusive purchases", what := "prohibited exclusive contract", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s8.22», "b/2", some 3⟩, rules := [{ kind := .effect, who := "bid contract requiring minimum quantity purchases", what := "prohibited exclusive contract", quote := "" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s8_23 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s8.23»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s8.23», "", none⟩, rules := [{ kind := .effect, who := "third party arrangements resulting in retailer purchase requirement", what := "covered under exclusive outlet provisions", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s8_3 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s8.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s8.3», "a", some 0⟩, rules := [{ kind := .effect, who := "part 8", what := "applies only to transactions between industry members and retailers", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s8.3», "b", some 1⟩, rules := [{ kind := .effect, who := "part 8", what := "applies to State agencies acting as retailers", exc := ["wholesale dealings with retailers"], quote := "" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s8_4 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s8.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s8.4», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s8.4», "a/1", some 1⟩, rules := [{ kind := .effect, who := "regulations in part 8", what := "apply if member requires retailer exclusionary purchases", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s8.4», "a/2", some 2⟩, rules := [{ kind := .effect, who := "regulations in part 8", what := "apply if requirement made in interstate or foreign commerce", quote := "" },
+        { kind := .effect, who := "regulations in part 8", what := "apply if requirement restrains commerce or restricts sales", quote := "" },
+        { kind := .effect, who := "regulations in part 8", what := "apply to malt beverages only if State law similar", scope := "malt beverage transactions", refs := [⟨UsLaw.Usc.T27.«s205», "a", some 0⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s8_5 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s8.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s8.5», "", none⟩, rules := [{ kind := .effect, who := "Administrator authorities", what := "delegated to appropriate TTB officers under Order 1135.8", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s8_51 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s8.51»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s8.51», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s8.51», "a/1", some 1⟩, rules := [{ kind := .effect, who := "exclusion in whole or in part", what := "occurs when practice risks retailer independence and reduces purchases", refs := [⟨UsLaw.Cfr.T27.«s8.51», "a/2", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s8.51», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s8.51», "b", some 3⟩, rules := [{ kind := .other, who := "section 8.51", what := "reference sections on exclusion practices and retailer independence", refs := [⟨UsLaw.Cfr.T27.«s8.52», "", none⟩, ⟨UsLaw.Cfr.T27.«s8.53», "", none⟩, ⟨UsLaw.Cfr.T27.«s8.54», "", none⟩], quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s479_65 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.65»,
+noncomputable def c_s8_52 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s8.52»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.65», "", none⟩, rules := [{ kind := .prohibition, who := "Director", what := "approve application to make a firearm", cond := ["making or possession places person in law violation"], quote := "An application to make a firearm" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s8.52», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s8.52», "a", some 0⟩, rules := [{ kind := .effect, who := "purchases compelled by threat or harm", what := "practice resulting in exclusion", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s8.52», "b", some 1⟩, rules := [{ kind := .effect, who := "contracts requiring purchase and restricting purchases from others", what := "practice resulting in exclusion", quote := "" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s8_53 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s8.53»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s8.53», "", none⟩, rules := [{ kind := .effect, who := "supply contract for one year or less as-needed", what := "deemed not to result in exclusion", exc := ["retailer required to purchase minimum quantity"], amt := "1 year or less", quote := "" }] }],
     worded := [none] }
 
-noncomputable def c_s479_66 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.66»,
+noncomputable def c_s8_54 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s8.54»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.66», "", none⟩, rules := [{ kind := .duty, who := "transferor", what := "comply with firearms transfer laws and regulations", cond := ["firearm made under 26 U.S.C. 5821 transferred"], refs := [⟨UsLaw.Usc.T26.«s5821», "", none⟩], quote := "the transfer provisions of the firearms" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s8.54», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s8.54», "a", some 0⟩, rules := [{ kind := .effect, who := "practice restricting free economic choice of retailer", what := "indication retailer independence is placed at risk", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s8.54», "b", some 1⟩, rules := [{ kind := .effect, who := "obligating retailer participation in promotion", what := "indication retailer independence is placed at risk", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s8.54», "c", some 2⟩, rules := [{ kind := .effect, who := "continuing obligation to purchase or promote", what := "indication retailer independence is placed at risk", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s8.54», "d", some 3⟩, rules := [{ kind := .effect, who := "commitment not to terminate relationship", what := "indication retailer independence is placed at risk", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s8.54», "e", some 4⟩, rules := [{ kind := .effect, who := "practice involving member in day-to-day operations", what := "indication retailer independence is placed at risk", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s8.54», "f", some 5⟩, rules := [{ kind := .effect, who := "discriminatory practice among local retailers without justification", what := "indication retailer independence is placed at risk", quote := "" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s8_6 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s8.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s8.6», "a", some 0⟩, rules := [{ kind := .effect, who := "15 U.S.C. 49 and 50", what := "apply to Administrator jurisdiction and subject persons", refs := [⟨UsLaw.Usc.T15.«s49», "", none⟩, ⟨UsLaw.Usc.T15.«s50», "", none⟩], quote := "" },
+        { kind := .power, who := "Administrator", what := "require reports necessary to carry out powers and duties", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s8.6», "b", some 1⟩, rules := [{ kind := .right, who := "appropriate TTB officer", what := "access and copy documentary evidence under investigation", quote := "" },
+        { kind := .power, who := "appropriate TTB officer", what := "require by subpoena attendance, testimony, and document production", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s8.6», "c", some 2⟩, rules := [{ kind := .power, who := "appropriate TTB officer", what := "require industry member submit written report on trade practices", amt := "not to exceed 3 years", quote := "" },
+        { kind := .duty, who := "industry member", what := "prepare and file report under penalties of perjury", when := "required by TTB officer", quote := "" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s9_0 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.0»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s9.0», "", none⟩, rules := [{ kind := .purpose, who := "regulations in part 9", what := "relate to American viticultural areas created under FAA Act", refs := [⟨UsLaw.Cfr.T27.«s4.25», "e", some 21⟩], quote := "" }] }],
     worded := [none] }
 
-noncomputable def c_s479_67 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.67»,
+noncomputable def c_s9_1 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.67», "", none⟩, rules := [{ kind := .duty, who := "person affixing stamp", what := "cancel stamp by writing initials and date in ink", quote := "The person affixing to a Form" },
-        { kind := .prohibition, who := "person affixing stamp", what := "deface stamp so as to prevent determining denomination", quote := "cancellation shall not so deface the" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T27.«s9.1», "a", some 0⟩, rules := [{ kind := .definition, who := "Administrator", what := "Administrator, Alcohol and Tobacco Tax and Trade Bureau, Treasury", quote := "The Administrator, Alcohol and Tobacco Tax" },
+        { kind := .definition, who := "American viticultural area", what := "viticultural area as defined in § 4.25(e)(1)(i)", refs := [⟨UsLaw.Cfr.T27.«s4.25», "e/1/i", some 23⟩], quote := "A viticultural area as defined in" },
+        { kind := .definition, who := "Appropriate TTB officer", what := "officer or employee authorized under TTB Order 1135.9", quote := "An officer or employee of the" },
+        { kind := .definition, who := "Approved map", what := "U.S.G.S. maps used to define boundary of approved AVA", quote := "The U.S.G.S. map(s) used to define" },
+        { kind := .definition, who := "AVA", what := "American viticultural area", quote := "An American viticultural area." },
+        { kind := .definition, who := "Perfected petition", what := "petition containing all § 9.12 evidence and supporting information", refs := [⟨UsLaw.Cfr.T27.«s9.12», "", none⟩], quote := "A petition containing all of the" },
+        { kind := .definition, who := "Person", what := "individual, partnership, association, corporation, or other entity", quote := "An individual, partnership, association, corporation," },
+        { kind := .definition, who := "Petition", what := "written request signed by petitioner or agent under this part", refs := [⟨UsLaw.Cfr.T27.«s70.701», "c", some 11⟩], quote := "A written request to establish a" },
+        { kind := .definition, who := "Petitioner", what := "individual or entity that submits petition to TTB", quote := "An individual or entity that submits" },
+        { kind := .definition, who := "Term of viticultural significance", what := "name recognized under § 4.39(i)(3)", refs := [⟨UsLaw.Cfr.T27.«s4.39», "i/3", some 45⟩], quote := "A name recognized under § 4.39(i)(3)" },
+        { kind := .definition, who := "TTB", what := "Alcohol and Tobacco Tax and Trade Bureau, Treasury", quote := "The Alcohol and Tobacco Tax and" },
+        { kind := .definition, who := "U.S.G.S.", what := "United States Geological Survey", quote := "The United States Geological Survey." }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.1», "b", some 1⟩, rules := [{ kind := .effect, who := "any other term defined in FAA Act", what := "term has same meaning assigned by that Act", quote := "shall have the same meaning assigned" }] }],
+    worded := [some 0, some 1] }
 
-noncomputable def c_s479_68 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.68»,
+noncomputable def c_s9_100 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.100»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.68», "", none⟩, rules := [{ kind := .permission, who := "qualified manufacturer", what := "make firearms without payment of making tax", quote := "may make firearms without payment of" },
-        { kind := .duty, who := "qualified manufacturer", what := "report and register each firearm made", quote := "manufacturer shall report and register each" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T27.«s9.100», "a", some 0⟩, rules := [{ kind := .definition, who := "Mesilla Valley", what := "viticultural area described in this section", quote := "The name of the viticultural area" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.100», "b", some 1⟩, rules := [{ kind := .effect, who := "Mesilla Valley viticultural area", what := "boundaries determined by 15 approved maps listed", refs := [⟨UsLaw.Cfr.T27.«s9.100», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.100», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.100», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.100», "b/4", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.100», "b/5", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.100», "b/6", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.100», "b/7", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.100», "b/8", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.100», "b/9", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.100», "b/10", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.100», "b/11", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.100», "b/12", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.100», "b/13", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.100», "b/14", some 15⟩, ⟨UsLaw.Cfr.T27.«s9.100», "b/15", some 16⟩], quote := "appropriate maps for determining the boundaries" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.100», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.100», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.100», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.100», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.100», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.100», "b/6", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.100», "b/7", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.100», "b/8", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.100», "b/9", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.100», "b/10", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.100», "b/11", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.100», "b/12", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.100», "b/13", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.100», "b/14", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.100», "b/15", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.100», "c", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.100», "c/1", some 18⟩, rules := [{ kind := .effect, who := "Mesilla Valley viticultural area boundary", what := "runs east 3.7 miles along north section line to contour", refs := [⟨UsLaw.Cfr.T27.«s9.100», "b/9", some 10⟩], quote := "boundary runs east 3.7 miles along" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.100», "c/2", some 19⟩, rules := [{ kind := .effect, who := "Mesilla Valley viticultural area boundary", what := "runs southeasterly 31 miles along contour line to boundary", refs := [⟨UsLaw.Cfr.T27.«s9.100», "b/2", some 3⟩], quote := "runs southeasterly 31 miles along the" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.100», "c/3", some 20⟩, rules := [{ kind := .effect, who := "Mesilla Valley viticultural area boundary", what := "follows military reservation boundary south 3.7 miles, east .8 mile", refs := [⟨UsLaw.Cfr.T27.«s9.100», "b/1", some 2⟩], quote := "follows the Fort Bliss Military Reservation" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.100», "c/4", some 21⟩, rules := [{ kind := .effect, who := "Mesilla Valley viticultural area boundary", what := "runs south along contour approximately 20 miles to road", refs := [⟨UsLaw.Cfr.T27.«s9.100», "b/13", some 14⟩], quote := "runs south along the 4,200 foot" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.100», "c/5", some 22⟩, rules := [{ kind := .effect, who := "Mesilla Valley viticultural area boundary", what := "heads south on La Mesa Road 1.2 miles to boulevard", quote := "heads south on the La Mesa Road" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.100», "c/6", some 23⟩, rules := [{ kind := .effect, who := "Mesilla Valley viticultural area boundary", what := "travels southwesterly 1.1 miles to cross railroad tracks", quote := "travels in a southwesterly direction for 1.1" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.100», "c/7", some 24⟩, rules := [{ kind := .effect, who := "Mesilla Valley viticultural area boundary", what := "proceeds northwesterly along tracks approximately 12.5 miles to contour", refs := [⟨UsLaw.Cfr.T27.«s9.100», "b/14", some 15⟩], quote := "proceeds back into New Mexico northwesterly" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.100», "c/8", some 25⟩, rules := [{ kind := .effect, who := "Mesilla Valley viticultural area boundary", what := "follows contour northwesterly 17 miles to south section line", refs := [⟨UsLaw.Cfr.T27.«s9.100», "b/10", some 11⟩], quote := "follows the 4,100 foot elevation contour" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.100», "c/9", some 26⟩, rules := [{ kind := .effect, who := "Mesilla Valley viticultural area boundary", what := "runs westerly approximately .5 mile to 4,150-foot contour", quote := "runs westerly approximately .5 mile along" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.100», "c/10", some 27⟩, rules := [{ kind := .effect, who := "Mesilla Valley viticultural area boundary", what := "follows contour northward 15 miles to Interstate Highway 70/80/180", refs := [⟨UsLaw.Cfr.T27.«s9.100», "b/8", some 9⟩], quote := "follows the 4,150 foot elevation contour" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.100», "c/11", some 28⟩, rules := [{ kind := .effect, who := "Mesilla Valley viticultural area boundary", what := "runs southwest along highway approximately .9 mile to contour", refs := [⟨UsLaw.Cfr.T27.«s9.100», "b/11", some 12⟩], quote := "runs southwest along Interstate Highway 70/80/180" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.100», "c/12", some 29⟩, rules := [{ kind := .effect, who := "Mesilla Valley viticultural area boundary", what := "meanders northerly on contour 15 miles to section line", refs := [⟨UsLaw.Cfr.T27.«s9.100», "b/9", some 10⟩], quote := "meanders in a northerly direction on the" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.100», "c/13", some 30⟩, rules := [{ kind := .effect, who := "Mesilla Valley viticultural area boundary", what := "goes north along section line to Faulkner Canyon beginning point", refs := [⟨UsLaw.Cfr.T27.«s9.100», "b/9", some 10⟩], quote := "goes north along the section line to" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30] }
 
-noncomputable def c_s479_69 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.69»,
+noncomputable def c_s9_101 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.101»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.69», "", none⟩, rules := [{ kind := .permission, who := "United States or agent", what := "make firearm without payment of making tax", quote := "A firearm may be made by," },
-        { kind := .duty, who := "maker on behalf of United States", what := "file duplicate Form 1 and obtain Director approval", cond := ["firearm made on behalf of United States"], refs := [⟨UsLaw.Cfr.T27.«s479.62», "", none⟩], quote := "maker must file an application, in" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T27.«s9.101», "a", some 0⟩, rules := [{ kind := .definition, who := "The Hamptons, Long Island", what := "viticultural area described in this section", quote := "The name of the viticultural area" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.101», "b", some 1⟩, rules := [{ kind := .effect, who := "The Hamptons, Long Island viticultural area", what := "boundaries determined by 5 approved maps listed", refs := [⟨UsLaw.Cfr.T27.«s9.101», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.101», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.101», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.101», "b/4", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.101», "b/5", some 6⟩], quote := "appropriate maps for determining the boundaries" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.101», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.101», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.101», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.101», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.101», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.101», "c", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.101», "c/1", some 8⟩, rules := [{ kind := .effect, who := "The Hamptons, Long Island viticultural area boundary", what := "travels south approximately 10 miles along township line to ocean", refs := [⟨UsLaw.Cfr.T27.«s9.101», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.101», "b/2", some 3⟩], quote := "boundary travels south approximately 10 miles" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.101», "c/2", some 9⟩, rules := [{ kind := .effect, who := "The Hamptons, Long Island viticultural area boundary", what := "proceeds east and west along features of South Fork to beginning", refs := [⟨UsLaw.Cfr.T27.«s9.101», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.101», "b/4", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.101», "b/5", some 6⟩], quote := "boundary proceeds east and west along" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
 
-noncomputable def c_s479_70 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.70»,
+noncomputable def c_s9_102 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.102»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.70», "", none⟩, rules := [{ kind := .permission, who := "State, possession, political subdivision, or police", what := "make firearm without payment of making tax", quote := "A firearm may be made without" },
-        { kind := .duty, who := "person making firearm", what := "file duplicate Form 1 and obtain Director approval", refs := [⟨UsLaw.Cfr.T27.«s479.62», "", none⟩], quote := "Any person making a firearm under" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T27.«s9.102», "a", some 0⟩, rules := [{ kind := .definition, who := "Sonoma Mountain", what := "viticultural area described in this section", quote := "The name of the viticultural area" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.102», "b", some 1⟩, rules := [{ kind := .effect, who := "Sonoma Mountain viticultural area", what := "boundary determined by 2 approved maps listed", refs := [⟨UsLaw.Cfr.T27.«s9.102», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.102», "b/2", some 3⟩], quote := "approved maps for determining the boundary" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.102», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.102», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.102», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.102», "c/1", some 5⟩, rules := [{ kind := .effect, who := "Sonoma Mountain viticultural area boundary", what := "begins at northernmost crossing of 1600-foot contour and section line", quote := "beginning point is the northern most point" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.102», "c/2", some 6⟩, rules := [{ kind := .effect, who := "Sonoma Mountain viticultural area boundary", what := "follows section line north to 800-foot contour line", quote := "boundary follows this section line north" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.102», "c/3", some 7⟩, rules := [{ kind := .effect, who := "Sonoma Mountain viticultural area boundary", what := "follows 800-foot contour westerly, easterly, and northerly to road", quote := "boundary follows the 800-foot contour line" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.102», "c/4", some 8⟩, rules := [{ kind := .effect, who := "Sonoma Mountain viticultural area boundary", what := "follows Bennett Valley Road easterly to Enterprise Road", quote := "boundary follows Bennett Valley Road easterly" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.102», "c/5", some 9⟩, rules := [{ kind := .effect, who := "Sonoma Mountain viticultural area boundary", what := "follows Enterprise Road southeasterly to unnamed stream in Section 7", quote := "boundary follows Enterprise Road southeasterly" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.102», "c/6", some 10⟩, rules := [{ kind := .effect, who := "Sonoma Mountain viticultural area boundary", what := "follows unnamed stream easterly to 400-foot contour line", quote := "boundary follows this stream easterly to" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.102», "c/7", some 11⟩, rules := [{ kind := .effect, who := "Sonoma Mountain viticultural area boundary", what := "follows 400-foot contour southerly to township line dividing Townships 6N/5N", quote := "boundary follows the 400-foot contour line" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.102», "c/8", some 12⟩, rules := [{ kind := .effect, who := "Sonoma Mountain viticultural area boundary", what := "follows straight line extension of township line west to 1200-foot contour", quote := "boundary follows a straight line extension" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.102», "c/9", some 13⟩, rules := [{ kind := .effect, who := "Sonoma Mountain viticultural area boundary", what := "follows 1200-foot contour northwesterly to range line dividing Ranges 6W/7W", quote := "boundary follows the 1200-foot contour line" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.102», "c/10", some 14⟩, rules := [{ kind := .effect, who := "Sonoma Mountain viticultural area boundary", what := "follows range line south to 1600-foot contour line", quote := "boundary follows this range line south" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.102», "c/11", some 15⟩, rules := [{ kind := .effect, who := "Sonoma Mountain viticultural area boundary", what := "follows 1600-foot contour westerly to beginning point", quote := "boundary follows this contour line westerly" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
 
-noncomputable def c_s479_71 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.71»,
+noncomputable def c_s9_103 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.103»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.71», "", none⟩, rules := [{ kind := .effect, who := "Director approval of Form 1", what := "effectuate registration of firearm to maker", quote := "shall effectuate registration of the firearm" },
-        { kind := .duty, who := "maker", what := "retain original Form 1 as proof of registration", quote := "Form 1 (Firearms) showing approval" },
-        { kind := .duty, who := "maker", what := "make original Form 1 available to ATF officer", when := "on request", quote := "shall be made available to any" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "a", some 0⟩, rules := [{ kind := .definition, who := "Mimbres Valley", what := "viticultural area described in this section", quote := "The name of the viticultural area" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "b", some 1⟩, rules := [{ kind := .effect, who := "Mimbres Valley viticultural area", what := "boundaries determined by 28 approved maps listed", refs := [⟨UsLaw.Cfr.T27.«s9.103», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.103», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.103», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.103», "b/4", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.103», "b/5", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.103», "b/6", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.103», "b/7", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.103», "b/8", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.103», "b/9", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.103», "b/10", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.103», "b/11", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.103», "b/12", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.103», "b/13", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.103», "b/14", some 15⟩, ⟨UsLaw.Cfr.T27.«s9.103», "b/15", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.103», "b/16", some 17⟩, ⟨UsLaw.Cfr.T27.«s9.103», "b/17", some 18⟩, ⟨UsLaw.Cfr.T27.«s9.103», "b/18", some 19⟩, ⟨UsLaw.Cfr.T27.«s9.103», "b/19", some 20⟩, ⟨UsLaw.Cfr.T27.«s9.103», "b/20", some 21⟩, ⟨UsLaw.Cfr.T27.«s9.103», "b/21", some 22⟩, ⟨UsLaw.Cfr.T27.«s9.103», "b/22", some 23⟩, ⟨UsLaw.Cfr.T27.«s9.103», "b/23", some 24⟩, ⟨UsLaw.Cfr.T27.«s9.103», "b/24", some 25⟩, ⟨UsLaw.Cfr.T27.«s9.103», "b/25", some 26⟩, ⟨UsLaw.Cfr.T27.«s9.103», "b/26", some 27⟩, ⟨UsLaw.Cfr.T27.«s9.103», "b/27", some 28⟩, ⟨UsLaw.Cfr.T27.«s9.103», "b/28", some 29⟩], quote := "appropriate maps for determining the boundaries" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "b/6", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "b/7", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "b/8", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "b/9", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "b/10", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "b/11", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "b/12", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "b/13", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "b/14", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "b/15", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "b/16", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "b/17", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "b/18", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "b/19", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "b/20", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "b/21", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "b/22", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "b/23", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "b/24", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "b/25", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "b/26", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "b/27", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "b/28", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "c", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "c/1", some 31⟩, rules := [{ kind := .effect, who := "Mimbres Valley viticultural area boundary", what := "runs northeast 2.25 miles along dirt road to route intersection", refs := [⟨UsLaw.Cfr.T27.«s9.103», "b/13", some 14⟩], quote := "boundary runs northeast 2.25 miles along" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "c/2", some 32⟩, rules := [{ kind := .effect, who := "Mimbres Valley viticultural area boundary", what := "proceeds northerly on N.M. Hwy. 61 for 34.5 miles to road", refs := [⟨UsLaw.Cfr.T27.«s9.103», "b/23", some 24⟩], quote := "boundary proceeds in a generally northerly" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "c/3", some 33⟩, rules := [{ kind := .effect, who := "Mimbres Valley viticultural area boundary", what := "heads east on dirt road .2 mile to Mimbres River", quote := "heads east on the unimproved dirt" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "c/4", some 34⟩, rules := [{ kind := .effect, who := "Mimbres Valley viticultural area boundary", what := "goes south on river .25 mile to 6,000-foot contour line", quote := "goes south on the Mimbres River" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "c/5", some 35⟩, rules := [{ kind := .effect, who := "Mimbres Valley viticultural area boundary", what := "runs south along 6,000-foot contour to east line of Section 11", quote := "boundary runs south along the 6,000" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "c/6", some 36⟩, rules := [{ kind := .effect, who := "Mimbres Valley viticultural area boundary", what := "proceeds south on section line .6 mile to south line", quote := "proceeds south on the section line" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "c/7", some 37⟩, rules := [{ kind := .effect, who := "Mimbres Valley viticultural area boundary", what := "travels east on section line 1.8 miles to dirt road", quote := "travels east on the section line" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "c/8", some 38⟩, rules := [{ kind := .effect, who := "Mimbres Valley viticultural area boundary", what := "heads south on dirt road 2.2 miles to medium duty road", quote := "heads south on the unimproved dirt" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "c/9", some 39⟩, rules := [{ kind := .effect, who := "Mimbres Valley viticultural area boundary", what := "goes south on medium duty road .8 mile to north line", quote := "boundary goes south on the medium" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "c/10", some 40⟩, rules := [{ kind := .effect, who := "Mimbres Valley viticultural area boundary", what := "goes east 5 miles on section line to east line", quote := "boundary goes east 5 miles on" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "c/11", some 41⟩, rules := [{ kind := .effect, who := "Mimbres Valley viticultural area boundary", what := "proceeds south on section line 13 miles to county line", refs := [⟨UsLaw.Cfr.T27.«s9.103», "b/12", some 13⟩], quote := "boundary proceeds south on the section" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "c/12", some 42⟩, rules := [{ kind := .effect, who := "Mimbres Valley viticultural area boundary", what := "travels west on county line 3 miles to east line", quote := "boundary travels west on the Luna/Grant" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "c/13", some 43⟩, rules := [{ kind := .effect, who := "Mimbres Valley viticultural area boundary", what := "goes south on section line 3 miles to south line", quote := "boundary goes south on the section" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "c/14", some 44⟩, rules := [{ kind := .effect, who := "Mimbres Valley viticultural area boundary", what := "goes west on section line approximately .6 mile to road", quote := "goes west on the section line" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "c/15", some 45⟩, rules := [{ kind := .effect, who := "Mimbres Valley viticultural area boundary", what := "heads south on road approximately 10.25 miles to Hwy. 180", refs := [⟨UsLaw.Cfr.T27.«s9.103», "b/26", some 27⟩], quote := "boundary heads south on the light" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "c/16", some 46⟩, rules := [{ kind := .effect, who := "Mimbres Valley viticultural area boundary", what := "proceeds southeasterly on Hwy. 180 approximately 5 miles to north line", refs := [⟨UsLaw.Cfr.T27.«s9.103», "b/11", some 12⟩], quote := "proceeds southeasterly on Hwy. 180" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "c/17", some 47⟩, rules := [{ kind := .effect, who := "Mimbres Valley viticultural area boundary", what := "goes east on section line approximately 11.75 miles to east line", refs := [⟨UsLaw.Cfr.T27.«s9.103», "b/6", some 7⟩], quote := "goes east on the section line approximately" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "c/18", some 48⟩, rules := [{ kind := .effect, who := "Mimbres Valley viticultural area boundary", what := "travels south on section line 1.5 miles to dirt road", quote := "travels south on the section line" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "c/19", some 49⟩, rules := [{ kind := .effect, who := "Mimbres Valley viticultural area boundary", what := "follows dirt road easterly 3 miles to Carne Windmill", quote := "follows the unimproved dirt road in" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "c/20", some 50⟩, rules := [{ kind := .effect, who := "Mimbres Valley viticultural area boundary", what := "follows dirt road southeasterly .75 mile to south line", quote := "follows an unimproved dirt road in" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "c/21", some 51⟩, rules := [{ kind := .effect, who := "Mimbres Valley viticultural area boundary", what := "proceeds east along section line 9 miles to east line", refs := [⟨UsLaw.Cfr.T27.«s9.103», "b/20", some 21⟩], quote := "proceeds east along the section line" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "c/22", some 52⟩, rules := [{ kind := .effect, who := "Mimbres Valley viticultural area boundary", what := "goes south on section line 15 miles to south line", refs := [⟨UsLaw.Cfr.T27.«s9.103», "b/24", some 25⟩], quote := "goes south on the section line" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "c/23", some 53⟩, rules := [{ kind := .effect, who := "Mimbres Valley viticultural area boundary", what := "heads west on section line 8 miles to 4,200-foot contour", refs := [⟨UsLaw.Cfr.T27.«s9.103», "b/16", some 17⟩], quote := "heads west on the section line" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "c/24", some 54⟩, rules := [{ kind := .effect, who := "Mimbres Valley viticultural area boundary", what := "heads north on 4,200-foot contour 11 miles to N.M. Hwy. 549", refs := [⟨UsLaw.Cfr.T27.«s9.103», "b/14", some 15⟩], quote := "heads north on the 4,200 foot" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "c/25", some 55⟩, rules := [{ kind := .effect, who := "Mimbres Valley viticultural area boundary", what := "heads west on N.M. Hwy. 549 for 4.5 miles to road", refs := [⟨UsLaw.Cfr.T27.«s9.103», "b/5", some 6⟩], quote := "boundary heads west on M.M. Hwy." }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "c/26", some 56⟩, rules := [{ kind := .effect, who := "Mimbres Valley viticultural area boundary", what := "goes south on road/section line 4 miles to road", quote := "goes south on the light duty" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "c/27", some 57⟩, rules := [{ kind := .effect, who := "Mimbres Valley viticultural area boundary", what := "heads west 2 miles on road/section line to dirt road", quote := "boundary heads west for 2 miles" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "c/28", some 58⟩, rules := [{ kind := .effect, who := "Mimbres Valley viticultural area boundary", what := "travels south on road/section line 2 miles to dirt road", quote := "travels south on the unimproved dirt" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "c/29", some 59⟩, rules := [{ kind := .effect, who := "Mimbres Valley viticultural area boundary", what := "moves west .25 mile on dirt road to east line", quote := "moves west .25 mile on the" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "c/30", some 60⟩, rules := [{ kind := .effect, who := "Mimbres Valley viticultural area boundary", what := "goes south on section line 6 miles to Crawford Ranch road", refs := [⟨UsLaw.Cfr.T27.«s9.103», "b/25", some 26⟩], quote := "goes south on the section line" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "c/31", some 61⟩, rules := [{ kind := .effect, who := "Mimbres Valley viticultural area boundary", what := "follows dirt road southwest and south approximately 3 miles to line", quote := "follows the unimproved dirt road in a" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "c/32", some 62⟩, rules := [{ kind := .effect, who := "Mimbres Valley viticultural area boundary", what := "travels east 1.1 mile along section line to east line", quote := "travels east for 1.1 mile along" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "c/33", some 63⟩, rules := [{ kind := .effect, who := "Mimbres Valley viticultural area boundary", what := "proceeds south 2 miles on section line to north line", quote := "proceeds south for 2 miles on" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "c/34", some 64⟩, rules := [{ kind := .effect, who := "Mimbres Valley viticultural area boundary", what := "heads east 5 miles on section line to east line", refs := [⟨UsLaw.Cfr.T27.«s9.103», "b/16", some 17⟩], quote := "heads east for 5 miles on" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "c/35", some 65⟩, rules := [{ kind := .effect, who := "Mimbres Valley viticultural area boundary", what := "goes south on section line 7 miles to north line", refs := [⟨UsLaw.Cfr.T27.«s9.103», "b/8", some 9⟩], quote := "boundary goes south on the section" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "c/36", some 66⟩, rules := [{ kind := .effect, who := "Mimbres Valley viticultural area boundary", what := "goes east 4 miles on section line to east line", quote := "goes east for 4 miles on" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "c/37", some 67⟩, rules := [{ kind := .effect, who := "Mimbres Valley viticultural area boundary", what := "goes south on section line 8.7 miles to international border", refs := [⟨UsLaw.Cfr.T27.«s9.103», "b/9", some 10⟩], quote := "goes south on the section line" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "c/38", some 68⟩, rules := [{ kind := .effect, who := "Mimbres Valley viticultural area boundary", what := "follows westerly along international border 23 miles to west line", refs := [⟨UsLaw.Cfr.T27.«s9.103», "b/17", some 18⟩], quote := "follows in a westerly direction along" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "c/39", some 69⟩, rules := [{ kind := .effect, who := "Mimbres Valley viticultural area boundary", what := "heads north on western section 3.5 miles to north line", quote := "heads north on the western section" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "c/40", some 70⟩, rules := [{ kind := .effect, who := "Mimbres Valley viticultural area boundary", what := "moves east 13 miles on section line to east line", refs := [⟨UsLaw.Cfr.T27.«s9.103», "b/7", some 8⟩], quote := "moves east for 13 miles on" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "c/41", some 71⟩, rules := [{ kind := .effect, who := "Mimbres Valley viticultural area boundary", what := "follows section line north 8 miles to south line", refs := [⟨UsLaw.Cfr.T27.«s9.103», "b/21", some 22⟩], quote := "follows the section line north for" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "c/42", some 72⟩, rules := [{ kind := .effect, who := "Mimbres Valley viticultural area boundary", what := "proceeds west on section line 11 miles to longitude point", refs := [⟨UsLaw.Cfr.T27.«s9.103», "b/27", some 28⟩], quote := "proceeds west on the section line" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "c/43", some 73⟩, rules := [{ kind := .effect, who := "Mimbres Valley viticultural area boundary", what := "moves north on longitude point 9 miles to north line", refs := [⟨UsLaw.Cfr.T27.«s9.103», "b/19", some 20⟩], quote := "moves north on the 107 degrees," }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "c/44", some 74⟩, rules := [{ kind := .effect, who := "Mimbres Valley viticultural area boundary", what := "goes west on section line 6.5 miles to west line", refs := [⟨UsLaw.Cfr.T27.«s9.103», "b/3", some 4⟩], quote := "goes west on the section line" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "c/45", some 75⟩, rules := [{ kind := .effect, who := "Mimbres Valley viticultural area boundary", what := "travels north on section line 26.5 miles to railroad tracks", refs := [⟨UsLaw.Cfr.T27.«s9.103», "b/26", some 27⟩], quote := "boundary then travels north on the" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.103», "c/46", some 76⟩, rules := [{ kind := .effect, who := "Mimbres Valley viticultural area boundary", what := "follows railroad tracks northwesterly 5 miles to beginning point", refs := [⟨UsLaw.Cfr.T27.«s9.103», "b/13", some 14⟩], quote := "follows the Atchison, Topeka and Santa" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76] }
 
-noncomputable def c_s479_81 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.81»,
+noncomputable def c_s9_104 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.104»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.81», "", none⟩, rules := [{ kind := .effect, who := "NFA firearm transfer in United States", what := "subject to transfer tax", exc := ["otherwise provided in this part"], quote := "each NFA firearm transfer in the" },
-        { kind := .duty, who := "Director", what := "maintain stamps and affix or apply to approved application", quote := "Director maintains the stamps and must" },
-        { kind := .power, who := "Director", what := "designate form of stamps", quote := "or in another form designated by" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T27.«s9.104», "a", some 0⟩, rules := [{ kind := .definition, who := "South Coast", what := "viticultural area name described in this section", quote := "name of the viticultural area described" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.104», "b", some 1⟩, rules := [{ kind := .effect, who := "four U.S.G.S. maps", what := "appropriate maps for determining boundaries", refs := [⟨UsLaw.Cfr.T27.«s9.104», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.104», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.104», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.104», "b/4", some 5⟩], quote := "appropriate maps for determining the boundaries" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.104», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.104», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.104», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.104», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.104», "c", some 6⟩, rules := [{ kind := .effect, who := "South Coast viticultural area", what := "viticultural area located in California bounded as described", refs := [⟨UsLaw.Cfr.T27.«s9.104», "c/2/ii", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.50», "", none⟩], quote := "located in California" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.104», "c/2/ii", some 10⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 10] }
 
-noncomputable def c_s479_82 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.82»,
+noncomputable def c_s9_105 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.105»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.82», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.82», "a/1", some 1⟩, rules := [{ kind := .effect, who := "transfer tax rate", what := "$200 per firearm", cond := ["machine gun or destructive device"], amt := "$200", quote := "$200 for each firearm transferred," }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.82», "a/2", some 2⟩, rules := [{ kind := .effect, who := "transfer tax rate", what := "$0 per firearm", exc := ["machine gun or destructive device"], amt := "$0", refs := [⟨UsLaw.Cfr.T27.«s479.82», "a/1", some 1⟩], quote := "$0 for any firearm transferred" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.82», "b", some 3⟩, rules := [{ kind := .duty, who := "transferor", what := "pay transfer tax", quote := "The transferor must pay the transfer" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "a", some 0⟩, rules := [{ kind := .definition, who := "Cumberland Valley", what := "viticultural area name described in this section", quote := "name of the viticultural area described" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "b", some 1⟩, rules := [{ kind := .effect, who := "40 U.S.G.S. topographical maps", what := "appropriate maps for determining the boundary", refs := [⟨UsLaw.Cfr.T27.«s9.105», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.105», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.105», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.105», "b/4", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.105», "b/5", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.105», "b/6", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.105», "b/7", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.105», "b/8", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.105», "b/9", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.105», "b/10", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.105», "b/11", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.105», "b/12", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.105», "b/13", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.105», "b/14", some 15⟩, ⟨UsLaw.Cfr.T27.«s9.105», "b/15", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.105», "b/16", some 17⟩, ⟨UsLaw.Cfr.T27.«s9.105», "b/17", some 18⟩, ⟨UsLaw.Cfr.T27.«s9.105», "b/18", some 19⟩, ⟨UsLaw.Cfr.T27.«s9.105», "b/19", some 20⟩, ⟨UsLaw.Cfr.T27.«s9.105», "b/20", some 21⟩, ⟨UsLaw.Cfr.T27.«s9.105», "b/21", some 22⟩, ⟨UsLaw.Cfr.T27.«s9.105», "b/22", some 23⟩, ⟨UsLaw.Cfr.T27.«s9.105», "b/23", some 24⟩, ⟨UsLaw.Cfr.T27.«s9.105», "b/24", some 25⟩, ⟨UsLaw.Cfr.T27.«s9.105», "b/25", some 26⟩, ⟨UsLaw.Cfr.T27.«s9.105», "b/26", some 27⟩, ⟨UsLaw.Cfr.T27.«s9.105», "b/27", some 28⟩, ⟨UsLaw.Cfr.T27.«s9.105», "b/28", some 29⟩, ⟨UsLaw.Cfr.T27.«s9.105», "b/29", some 30⟩, ⟨UsLaw.Cfr.T27.«s9.105», "b/30", some 31⟩, ⟨UsLaw.Cfr.T27.«s9.105», "b/31", some 32⟩, ⟨UsLaw.Cfr.T27.«s9.105», "b/32", some 33⟩, ⟨UsLaw.Cfr.T27.«s9.105», "b/33", some 34⟩, ⟨UsLaw.Cfr.T27.«s9.105», "b/34", some 35⟩, ⟨UsLaw.Cfr.T27.«s9.105», "b/35", some 36⟩, ⟨UsLaw.Cfr.T27.«s9.105», "b/36", some 37⟩, ⟨UsLaw.Cfr.T27.«s9.105», "b/37", some 38⟩, ⟨UsLaw.Cfr.T27.«s9.105», "b/38", some 39⟩, ⟨UsLaw.Cfr.T27.«s9.105», "b/39", some 40⟩, ⟨UsLaw.Cfr.T27.«s9.105», "b/40", some 41⟩], quote := "appropriate maps for determining the boundary" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "b/6", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "b/7", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "b/8", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "b/9", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "b/10", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "b/11", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "b/12", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "b/13", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "b/14", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "b/15", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "b/16", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "b/17", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "b/18", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "b/19", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "b/20", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "b/21", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "b/22", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "b/23", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "b/24", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "b/25", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "b/26", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "b/27", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "b/28", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "b/29", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "b/30", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "b/31", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "b/32", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "b/33", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "b/34", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "b/35", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "b/36", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "b/37", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "b/38", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "b/39", some 40⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "b/40", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "c", some 42⟩, rules := [{ kind := .effect, who := "Cumberland Valley viticultural area", what := "viticultural area located in Maryland and Pennsylvania", refs := [⟨UsLaw.Cfr.T27.«s9.105», "c/1", some 43⟩, ⟨UsLaw.Cfr.T27.«s9.105», "c/2", some 44⟩, ⟨UsLaw.Cfr.T27.«s9.105», "c/3", some 45⟩, ⟨UsLaw.Cfr.T27.«s9.105», "c/4", some 46⟩, ⟨UsLaw.Cfr.T27.«s9.105», "c/5", some 47⟩, ⟨UsLaw.Cfr.T27.«s9.105», "c/6", some 48⟩, ⟨UsLaw.Cfr.T27.«s9.105», "c/7", some 49⟩, ⟨UsLaw.Cfr.T27.«s9.105», "c/8", some 50⟩, ⟨UsLaw.Cfr.T27.«s9.105», "c/9", some 51⟩, ⟨UsLaw.Cfr.T27.«s9.105», "c/10", some 52⟩, ⟨UsLaw.Cfr.T27.«s9.105», "c/11", some 53⟩, ⟨UsLaw.Cfr.T27.«s9.105», "c/12", some 54⟩, ⟨UsLaw.Cfr.T27.«s9.105», "c/13", some 55⟩, ⟨UsLaw.Cfr.T27.«s9.105», "c/14", some 56⟩, ⟨UsLaw.Cfr.T27.«s9.105», "c/15", some 57⟩, ⟨UsLaw.Cfr.T27.«s9.105», "c/16", some 58⟩, ⟨UsLaw.Cfr.T27.«s9.105», "c/17", some 59⟩, ⟨UsLaw.Cfr.T27.«s9.105», "c/18", some 60⟩, ⟨UsLaw.Cfr.T27.«s9.105», "c/19", some 61⟩, ⟨UsLaw.Cfr.T27.«s9.105», "c/20", some 62⟩, ⟨UsLaw.Cfr.T27.«s9.105», "c/21", some 63⟩, ⟨UsLaw.Cfr.T27.«s9.105», "c/22", some 64⟩, ⟨UsLaw.Cfr.T27.«s9.105», "c/23", some 65⟩, ⟨UsLaw.Cfr.T27.«s9.105», "c/24", some 66⟩, ⟨UsLaw.Cfr.T27.«s9.105», "c/25", some 67⟩, ⟨UsLaw.Cfr.T27.«s9.105», "c/26", some 68⟩, ⟨UsLaw.Cfr.T27.«s9.105», "c/27", some 69⟩, ⟨UsLaw.Cfr.T27.«s9.105», "c/28", some 70⟩, ⟨UsLaw.Cfr.T27.«s9.105», "c/29", some 71⟩, ⟨UsLaw.Cfr.T27.«s9.105», "c/30", some 72⟩, ⟨UsLaw.Cfr.T27.«s9.105», "c/31", some 73⟩, ⟨UsLaw.Cfr.T27.«s9.105», "c/32", some 74⟩], quote := "located in Washington County in west-central Maryland" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "c/1", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "c/2", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "c/3", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "c/4", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "c/5", some 47⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "c/6", some 48⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "c/7", some 49⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "c/8", some 50⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "c/9", some 51⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "c/10", some 52⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "c/11", some 53⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "c/12", some 54⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "c/13", some 55⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "c/14", some 56⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "c/15", some 57⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "c/16", some 58⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "c/17", some 59⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "c/18", some 60⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "c/19", some 61⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "c/20", some 62⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "c/21", some 63⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "c/22", some 64⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "c/23", some 65⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "c/24", some 66⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "c/25", some 67⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "c/26", some 68⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "c/27", some 69⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "c/28", some 70⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "c/29", some 71⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "c/30", some 72⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "c/31", some 73⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.105», "c/32", some 74⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74] }
 
-noncomputable def c_s479_83 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.83»,
+noncomputable def c_s9_106 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.106»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.83», "", none⟩, rules := [{ kind := .effect, who := "section 5811 transfer tax", what := "imposed in addition to any import duty", refs := [⟨UsLaw.Usc.T26.«s5811», "", none⟩], quote := "transfer tax imposed by section 5811," }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T27.«s9.106», "a", some 0⟩, rules := [{ kind := .definition, who := "North Yuba", what := "viticultural area name described in this section", quote := "name of the viticultural area described" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.106», "b", some 1⟩, rules := [{ kind := .effect, who := "four U.S.G.S. topographical maps", what := "appropriate maps for determining the boundary", refs := [⟨UsLaw.Cfr.T27.«s9.106», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.106», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.106», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.106», "b/4", some 5⟩], quote := "appropriate maps for determining the boundary" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.106», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.106», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.106», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.106», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.106», "c", some 6⟩, rules := [{ kind := .effect, who := "North Yuba viticultural area", what := "viticultural area located in Yuba County, California", refs := [⟨UsLaw.Cfr.T27.«s9.106», "c/1", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.106», "c/2", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.106», "c/3", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.106», "c/4", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.106», "c/5", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.106», "c/6", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.106», "c/7", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.106», "c/8", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.106», "c/9", some 15⟩, ⟨UsLaw.Cfr.T27.«s9.106», "c/10", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.106», "c/11", some 17⟩, ⟨UsLaw.Cfr.T27.«s9.106», "c/12", some 18⟩, ⟨UsLaw.Cfr.T27.«s9.106», "c/13", some 19⟩, ⟨UsLaw.Cfr.T27.«s9.106», "c/14", some 20⟩, ⟨UsLaw.Cfr.T27.«s9.106», "c/15", some 21⟩, ⟨UsLaw.Cfr.T27.«s9.106», "c/16", some 22⟩, ⟨UsLaw.Cfr.T27.«s9.106», "c/17", some 23⟩, ⟨UsLaw.Cfr.T27.«s9.106», "c/18", some 24⟩, ⟨UsLaw.Cfr.T27.«s9.106», "c/19", some 25⟩, ⟨UsLaw.Cfr.T27.«s9.106», "c/20", some 26⟩, ⟨UsLaw.Cfr.T27.«s9.106», "c/21", some 27⟩, ⟨UsLaw.Cfr.T27.«s9.106», "c/22", some 28⟩, ⟨UsLaw.Cfr.T27.«s9.106», "c/23", some 29⟩], quote := "located in Yuba County in the State" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.106», "c/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.106», "c/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.106», "c/3", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.106», "c/4", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.106», "c/5", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.106», "c/6", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.106», "c/7", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.106», "c/8", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.106», "c/9", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.106», "c/10", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.106», "c/11", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.106», "c/12", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.106», "c/13", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.106», "c/14", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.106», "c/15", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.106», "c/16", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.106», "c/17", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.106», "c/18", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.106», "c/19", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.106», "c/20", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.106», "c/21", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.106», "c/22", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.106», "c/23", some 29⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29] }
 
-noncomputable def c_s479_84 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.84»,
+noncomputable def c_s9_107 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.107»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.84», "a", some 0⟩, rules := [{ kind := .prohibition, who := "any person", what := "transfer firearm in United States", exc := ["duplicate Form 4 filed with and approved by Director"], quote := "no firearm may be transferred in" },
-        { kind := .duty, who := "transferor", what := "file Form 4 application", quote := "application shall be filed by the" },
-        { kind := .duty, who := "transferee", what := "furnish Form 4 information for each responsible person", cond := ["transferee is unqualified entity"], quote := "all information on the Form 4" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.84», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.84», "b/1", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "provide type of firearm transferred on Form 4", quote := "Type of firearm being transferred." },
-        { kind := .duty, who := "applicant", what := "remit $200 for machine gun or destructive device", amt := "$200", quote := "applicant must remit $200 with" },
-        { kind := .duty, who := "applicant", what := "remit $0 for all other firearms", amt := "$0", quote := "$0 for all other firearms, in" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.84», "b/2", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "provide identity and legal status of transferor", quote := "The identity of the transferor by" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.84», "b/3", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "provide transferor's Federal firearms license number if any", quote := "The transferor's Federal firearms license number" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.84», "b/4", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "provide transferor's special occupational tax stamp if any", quote := "The transferor's special (occupational) tax" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.84», "b/5", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "provide identity of transferee", refs := [⟨UsLaw.Cfr.T27.«s479.85», "", none⟩], quote := "The identity of the transferee by" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.84», "b/6", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "provide transferee's Federal firearms license number if any", quote := "The transferee's Federal firearms license number" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.84», "b/7", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "provide transferee's special occupational tax stamp if applicable", quote := "The transferee's special (occupational) tax" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.84», "b/8", some 9⟩, rules := [{ kind := .duty, who := "applicant", what := "provide firearm description on Form 4", quote := "A description of the firearm to" },
-        { kind := .duty, who := "applicant", what := "obtain serial number and conspicuously place on firearm", cond := ["firearm does not bear serial number"], quote := "applicant shall obtain a serial number" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.84», "b/9", some 10⟩, rules := [{ kind := .duty, who := "applicant", what := "provide documentation demonstrating exception or waiver", cond := ["transferee or responsible person is nonimmigrant alien"], refs := [⟨UsLaw.Usc.T18.«s922», "g/5/B", some 68⟩, ⟨UsLaw.Usc.T18.«s922», "y/2", some 259⟩, ⟨UsLaw.Usc.T18.«s922», "y/3", some 266⟩], quote := "applicable documentation demonstrating that the nonimmigrant" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.84», "c", some 11⟩, rules := [{ kind := .duty, who := "transferee or responsible person", what := "forward completed Form 4 or Form 5320.23 to CLEO", when := "prior to submission of application", quote := "all transferees and responsible persons shall" },
-        { kind := .definition, who := "chief law enforcement officer", what := "local police chief, sheriff, state police head, or prosecutor", quote := "The chief law enforcement officer is" },
-        { kind := .effect, who := "transferee entity", what := "considered located at principal office or place of business", cond := ["transferee is unqualified entity"], quote := "it is considered located at its" },
-        { kind := .effect, who := "transferee trust", what := "considered located at primary location firearm will be maintained", cond := ["transferee is unqualified trust"], quote := "it is considered located at the" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.84», "d", some 12⟩, rules := [{ kind := .duty, who := "Director", what := "affix National Firearms Act stamp and properly cancel it", cond := ["application is approved"], refs := [⟨UsLaw.Cfr.T27.«s479.87», "", none⟩], quote := "Director will affix a National Firearms" },
-        { kind := .duty, who := "Director", what := "return approved application to transferor", cond := ["application is approved"], quote := "approved application will then be returned" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s9.107», "a", some 0⟩, rules := [{ kind := .definition, who := "Lodi", what := "viticultural area name described in this section", quote := "name of the viticultural area described" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.107», "b", some 1⟩, rules := [{ kind := .effect, who := "18 U.S.G.S. 7.5 minute series maps", what := "appropriate maps for determining the boundaries", refs := [⟨UsLaw.Cfr.T27.«s9.107», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.107», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.107», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.107», "b/4", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.107», "b/5", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.107», "b/6", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.107», "b/7", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.107», "b/8", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.107», "b/9", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.107», "b/10", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.107», "b/11", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.107», "b/12", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.107», "b/13", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.107», "b/14", some 15⟩, ⟨UsLaw.Cfr.T27.«s9.107», "b/15", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.107», "b/16", some 17⟩, ⟨UsLaw.Cfr.T27.«s9.107», "b/17", some 18⟩, ⟨UsLaw.Cfr.T27.«s9.107», "b/18", some 19⟩], quote := "appropriate maps for determining the boundaries" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.107», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.107», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.107», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.107», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.107», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.107», "b/6", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.107», "b/7", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.107», "b/8", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.107», "b/9", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.107», "b/10", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.107», "b/11", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.107», "b/12", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.107», "b/13", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.107», "b/14", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.107», "b/15", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.107», "b/16", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.107», "b/17", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.107», "b/18", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.107», "c", some 20⟩, rules := [{ kind := .effect, who := "Lodi viticultural area", what := "viticultural area located in Sacramento and San Joaquin counties", refs := [⟨UsLaw.Cfr.T27.«s9.107», "c/1", some 21⟩, ⟨UsLaw.Cfr.T27.«s9.107», "c/2", some 22⟩, ⟨UsLaw.Cfr.T27.«s9.107», "c/3", some 23⟩, ⟨UsLaw.Cfr.T27.«s9.107», "c/4", some 24⟩, ⟨UsLaw.Cfr.T27.«s9.107», "c/5", some 25⟩, ⟨UsLaw.Cfr.T27.«s9.107», "c/6", some 26⟩, ⟨UsLaw.Cfr.T27.«s9.107», "c/7", some 27⟩, ⟨UsLaw.Cfr.T27.«s9.107», "c/8", some 28⟩, ⟨UsLaw.Cfr.T27.«s9.107», "c/9", some 29⟩, ⟨UsLaw.Cfr.T27.«s9.107», "c/10", some 30⟩, ⟨UsLaw.Cfr.T27.«s9.107», "c/11", some 31⟩, ⟨UsLaw.Cfr.T27.«s9.107», "c/12", some 32⟩, ⟨UsLaw.Cfr.T27.«s9.107», "c/13", some 33⟩, ⟨UsLaw.Cfr.T27.«s9.107», "c/14", some 34⟩, ⟨UsLaw.Cfr.T27.«s9.107», "c/15", some 35⟩, ⟨UsLaw.Cfr.T27.«s9.107», "c/16", some 36⟩, ⟨UsLaw.Cfr.T27.«s9.107», "c/17", some 37⟩, ⟨UsLaw.Cfr.T27.«s9.107», "c/18", some 38⟩, ⟨UsLaw.Cfr.T27.«s9.107», "c/19", some 39⟩, ⟨UsLaw.Cfr.T27.«s9.107», "c/20", some 40⟩], quote := "located in California in the counties" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.107», "c/1", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.107», "c/2", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.107», "c/3", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.107», "c/4", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.107», "c/5", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.107», "c/6", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.107», "c/7", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.107», "c/8", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.107», "c/9", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.107», "c/10", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.107», "c/11", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.107», "c/12", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.107», "c/13", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.107», "c/14", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.107», "c/15", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.107», "c/16", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.107», "c/17", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.107», "c/18", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.107», "c/19", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.107», "c/20", some 40⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40] }
+
+noncomputable def c_s9_108 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.108»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s9.108», "a", some 0⟩, rules := [{ kind := .definition, who := "Ozark Mountain", what := "viticultural area named Ozark Mountain", quote := "name of the viticultural area" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.108», "b", some 1⟩, rules := [{ kind := .effect, who := "approved maps", what := "11 USGS 1:250,000 scale maps identified", quote := "appropriate maps for determining the boundaries" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.108», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.108», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.108», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.108», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.108», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.108», "b/6", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.108», "b/7", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.108», "b/8", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.108», "b/9", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.108», "b/10", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.108», "b/11", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.108», "c", some 13⟩, rules := [{ kind := .effect, who := "Ozark Mountain boundary", what := "viticultural area boundary description starting at Missouri and Mississippi confluence", refs := [⟨UsLaw.Cfr.T27.«s9.108», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.108», "c/2/ii", some 17⟩, rules := [{ kind := .effect, who := "Ozark Mountain boundary", what := "boundary segment from Missouri Highway 82 to Stoddard County line", refs := [⟨UsLaw.Cfr.T27.«s9.108», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.108», "c/2/xx", some 34⟩, rules := [{ kind := .effect, who := "Ozark Mountain boundary", what := "boundary segment from Stoddard County to starting point", refs := [⟨UsLaw.Cfr.T27.«s9.108», "b", some 1⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 17, some 34] }
+
+noncomputable def c_s9_109 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.109»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s9.109», "a", some 0⟩, rules := [{ kind := .definition, who := "Northern Neck George Washington Birthplace", what := "viticultural area named Northern Neck George Washington Birthplace", quote := "name of the viticultural area" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.109», "b", some 1⟩, rules := [{ kind := .effect, who := "approved maps", what := "two USGS 1:250,000 scale maps identified", quote := "appropriate maps for determining the boundaries" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.109», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.109», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.109», "c", some 4⟩, rules := [{ kind := .effect, who := "Northern Neck George Washington Birthplace boundary", what := "viticultural area comprises specified counties in Virginia", quote := "consists of all of the lands" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.109», "c/1", some 5⟩, rules := [{ kind := .effect, who := "Northern Neck George Washington Birthplace boundary", what := "boundary segment along Potomac River to Smith Point", refs := [⟨UsLaw.Cfr.T27.«s9.109», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.109», "c/2", some 6⟩, rules := [{ kind := .effect, who := "Northern Neck George Washington Birthplace boundary", what := "boundary segment along Chesapeake Bay to Windmill Point", refs := [⟨UsLaw.Cfr.T27.«s9.109», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.109», "c/3", some 7⟩, rules := [{ kind := .effect, who := "Northern Neck George Washington Birthplace boundary", what := "boundary segment along Rappahannock River to Muddy Creek", refs := [⟨UsLaw.Cfr.T27.«s9.109», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.109», "c/4", some 8⟩, rules := [{ kind := .effect, who := "Northern Neck George Washington Birthplace boundary", what := "boundary segment along county line to beginning point", refs := [⟨UsLaw.Cfr.T27.«s9.109», "b", some 1⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s9_11 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s9.11», "a", some 0⟩, rules := [{ kind := .permission, who := "person", what := "submit AVA petition to TTB to establish or change AVA", quote := "Any person may submit an AVA" },
+        { kind := .duty, who := "petitioner", what := "include with petition all information specified in § 9.12", refs := [⟨UsLaw.Cfr.T27.«s9.12», "", none⟩], quote := "The petitioner is responsible for including" },
+        { kind := .duty, who := "person submitting petition", what := "provide timely and complete responses to TTB information requests", quote := "responsible for providing timely and complete" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.11», "b", some 1⟩, rules := [{ kind := .procedure, who := "petitioner", what := "send AVA petition via Postal Service or private delivery service", quote := "The AVA petition may be sent" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.11», "c", some 2⟩, rules := [{ kind := .purpose, who := "submission of petition", what := "provide documentation to propose establishing or changing AVA", quote := "intended to provide TTB with sufficient" },
+        { kind := .duty, who := "TTB", what := "decide action on petition and advise petitioner", quote := "TTB shall decide what action to" },
+        { kind := .effect, who := "submitted petition", what := "does not compel Treasury official to proceed to rulemaking", quote := "Nothing in this chapter shall, or" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s9_110 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.110»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s9.110», "a", some 0⟩, rules := [{ kind := .definition, who := "San Benito", what := "viticultural area named San Benito", quote := "name of the viticultural area" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.110», "b", some 1⟩, rules := [{ kind := .effect, who := "approved maps", what := "six USGS 7.5 minute series maps identified", quote := "appropriate maps for determining the boundaries" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.110», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.110», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.110», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.110», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.110», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.110», "b/6", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.110», "c", some 8⟩, rules := [{ kind := .effect, who := "San Benito boundary", what := "viticultural area boundary starting at Section 17 crossing latitude 36°37′30″", refs := [⟨UsLaw.Cfr.T27.«s9.110», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.110», "c/2/ii", some 12⟩, rules := [{ kind := .effect, who := "San Benito boundary", what := "boundary segment through ranges and contours to Township line T.13S./T.14S.", refs := [⟨UsLaw.Cfr.T27.«s9.110», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.110», "c/2/xx", some 29⟩, rules := [{ kind := .effect, who := "San Benito boundary", what := "boundary segment along section borders returning to starting point", refs := [⟨UsLaw.Cfr.T27.«s9.110», "b", some 1⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 12, some 29] }
+
+noncomputable def c_s9_111 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.111»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s9.111», "a", some 0⟩, rules := [{ kind := .definition, who := "Kanawha River Valley", what := "viticultural area named Kanawha River Valley", quote := "name of the viticultural area" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.111», "b", some 1⟩, rules := [{ kind := .effect, who := "approved maps", what := "20 USGS 7.5-minute series topographic maps identified", quote := "approved maps for determining the boundary" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.111», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.111», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.111», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.111», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.111», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.111», "b/6", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.111», "b/7", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.111», "b/8", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.111», "b/9", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.111», "b/10", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.111», "b/11", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.111», "b/12", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.111», "b/13", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.111», "b/14", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.111», "b/15", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.111», "b/16", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.111», "b/17", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.111», "b/18", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.111», "b/19", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.111», "b/20", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.111», "c", some 22⟩, rules := [{ kind := .effect, who := "Kanawha River Valley boundary", what := "viticultural area boundary description using parenthetical map references", refs := [⟨UsLaw.Cfr.T27.«s9.111», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.111», "c/1", some 23⟩, rules := [{ kind := .effect, who := "Kanawha River Valley boundary", what := "starting point at confluence of Champaign Creek and Ohio River", refs := [⟨UsLaw.Cfr.T27.«s9.111», "b/1", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.111», "c/2", some 24⟩, rules := [{ kind := .effect, who := "Kanawha River Valley boundary", what := "boundary segment along State Line to Mason-Cabell line", refs := [⟨UsLaw.Cfr.T27.«s9.111», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.111», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.111», "b/4", some 5⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.111», "c/3", some 25⟩, rules := [{ kind := .effect, who := "Kanawha River Valley boundary", what := "straight line southerly to benchmark in Yates Crossing", refs := [⟨UsLaw.Cfr.T27.«s9.111», "b/5", some 6⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.111», "c/4", some 26⟩, rules := [{ kind := .effect, who := "Kanawha River Valley boundary", what := "straight line southeasterly to benchmark in Balls Gap", refs := [⟨UsLaw.Cfr.T27.«s9.111», "b/6", some 7⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.111», "c/5", some 27⟩, rules := [{ kind := .effect, who := "Kanawha River Valley boundary", what := "straight line easterly to benchmark in Institute", refs := [⟨UsLaw.Cfr.T27.«s9.111», "b/7", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.111», "b/8", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.111», "b/9", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.111», "b/10", some 11⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.111», "c/6", some 28⟩, rules := [{ kind := .effect, who := "Kanawha River Valley boundary", what := "straight line northeasterly to benchmark in Pocatalico", refs := [⟨UsLaw.Cfr.T27.«s9.111», "b/11", some 12⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.111», "c/7", some 29⟩, rules := [{ kind := .effect, who := "Kanawha River Valley boundary", what := "straight line northeasterly to confluence in Romance", refs := [⟨UsLaw.Cfr.T27.«s9.111», "b/12", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.111», "b/13", some 14⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.111», "c/8", some 30⟩, rules := [{ kind := .effect, who := "Kanawha River Valley boundary", what := "straight line northwesterly to confluence in Plum Orchard", refs := [⟨UsLaw.Cfr.T27.«s9.111», "b/14", some 15⟩, ⟨UsLaw.Cfr.T27.«s9.111», "b/15", some 16⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.111», "c/9", some 31⟩, rules := [{ kind := .effect, who := "Kanawha River Valley boundary", what := "straight line northwesterly to railroad crossing in Evans", refs := [⟨UsLaw.Cfr.T27.«s9.111», "b/16", some 17⟩, ⟨UsLaw.Cfr.T27.«s9.111», "b/17", some 18⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.111», "c/10", some 32⟩, rules := [{ kind := .effect, who := "Kanawha River Valley boundary", what := "straight line northwesterly to benchmark in Flatrock", refs := [⟨UsLaw.Cfr.T27.«s9.111», "b/18", some 19⟩, ⟨UsLaw.Cfr.T27.«s9.111», "b/19", some 20⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.111», "c/11", some 33⟩, rules := [{ kind := .effect, who := "Kanawha River Valley boundary", what := "straight line northwesterly returning to beginning point", refs := [⟨UsLaw.Cfr.T27.«s9.111», "b/20", some 21⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33] }
+
+noncomputable def c_s9_112 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.112»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s9.112», "a", some 0⟩, rules := [{ kind := .definition, who := "Arkansas Mountain", what := "viticultural area named Arkansas Mountain", quote := "name of the viticultural area" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.112», "b", some 1⟩, rules := [{ kind := .effect, who := "approved maps", what := "two USGS 1:250,000 series maps identified", quote := "appropriate maps for determining the boundary" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.112», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.112», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.112», "c", some 4⟩, rules := [{ kind := .effect, who := "Arkansas Mountain boundary", what := "viticultural area boundary starting near Yoestown to Vache Grasse Creek", refs := [⟨UsLaw.Cfr.T27.«s9.112», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.112», "c/2/ii", some 8⟩, rules := [{ kind := .effect, who := "Arkansas Mountain boundary", what := "boundary segment through creeks, rivers, and county lines returning to start", refs := [⟨UsLaw.Cfr.T27.«s9.112», "b", some 1⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 8] }
+
+noncomputable def c_s9_113 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.113»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s9.113», "a", some 0⟩, rules := [{ kind := .definition, who := "North Fork of Long Island", what := "viticultural area named North Fork of Long Island", quote := "name of the viticultural area" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.113», "b", some 1⟩, rules := [{ kind := .effect, who := "approved maps", what := "five USGS maps identified", quote := "appropriate maps for determining the boundaries" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.113», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.113», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.113», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.113», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.113», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.113», "c", some 7⟩, rules := [{ kind := .effect, who := "North Fork of Long Island boundary", what := "viticultural area comprises specified townships and islands in eastern Suffolk County", quote := "located entirely within eastern Suffolk County" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.113», "c/1", some 8⟩, rules := [{ kind := .effect, who := "North Fork of Long Island boundary", what := "beginning point on Wading River map at Long Island Sound", refs := [⟨UsLaw.Cfr.T27.«s9.113», "b/1", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.113», "c/2", some 9⟩, rules := [{ kind := .effect, who := "North Fork of Long Island boundary", what := "boundary segment south along town line to Peconic River", refs := [⟨UsLaw.Cfr.T27.«s9.113», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.113», "c/3", some 10⟩, rules := [{ kind := .effect, who := "North Fork of Long Island boundary", what := "boundary segment east along Peconic River to town line", refs := [⟨UsLaw.Cfr.T27.«s9.113», "b/2", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.113», "c/4", some 11⟩, rules := [{ kind := .effect, who := "North Fork of Long Island boundary", what := "boundary segment east along town line north of Flanders", refs := [⟨UsLaw.Cfr.T27.«s9.113», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.113», "c/5", some 12⟩, rules := [{ kind := .effect, who := "North Fork of Long Island boundary", what := "boundary segment to Orient Point and west to point of beginning", refs := [⟨UsLaw.Cfr.T27.«s9.113», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.113», "b/4", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.113», "b/5", some 6⟩], quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
-noncomputable def c_s479_85 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.85»,
+noncomputable def c_s9_114 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.114»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.85», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.85», "a/1", some 1⟩, rules := [{ kind := .duty, who := "individual transferee", what := "attach 2x2-inch photograph to each Form 4 copy", quote := "Securely attach to each copy of" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.85», "a/2", some 2⟩, rules := [{ kind := .duty, who := "individual transferee", what := "attach two properly completed FBI Forms FD-258", quote := "Attach to the application two properly" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.85», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.85», "b/1", some 4⟩, rules := [{ kind := .duty, who := "transferee entity", what := "identify place of business or firearm location on Form 4", cond := ["not licensed qualified manufacturer, importer, or dealer"], quote := "Be identified on the Form 4" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.85», "b/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.85», "b/2/i", some 6⟩, rules := [{ kind := .duty, who := "transferee entity", what := "attach documentation evidencing entity existence and validity", exc := ["paragraph (c) exception applies"], refs := [⟨UsLaw.Cfr.T27.«s479.85», "c", some 10⟩], quote := "Documentation evidencing the existence and validity" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.85», "b/2/ii", some 7⟩, rules := [{ kind := .duty, who := "transferee entity", what := "attach completed ATF Form 5320.23 for each responsible person", exc := ["paragraph (c) exception applies"], refs := [⟨UsLaw.Cfr.T27.«s479.85», "c", some 10⟩], quote := "completed ATF Form 5320.23 for" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.85», "b/2/iii", some 8⟩, rules := [{ kind := .duty, who := "transferee entity", what := "attach 2x2-inch photograph of each responsible person on form", exc := ["paragraph (c) exception applies"], refs := [⟨UsLaw.Cfr.T27.«s479.85», "c", some 10⟩], quote := "2 x 2-inch photograph of each" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.85», "b/2/iv", some 9⟩, rules := [{ kind := .duty, who := "transferee entity", what := "attach two completed FBI Forms FD-258 per responsible person", exc := ["paragraph (c) exception applies"], refs := [⟨UsLaw.Cfr.T27.«s479.85», "c", some 10⟩], quote := "Two properly completed FBI Forms FD-258" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.85», "c", some 10⟩, rules := [{ kind := .permission, who := "transferee entity", what := "provide certification that documentation unchanged since prior approval", cond := ["application approved within preceding 24 months", "documentation unchanged"], quote := "entity may provide a certification that" },
-        { kind := .duty, who := "transferee entity", what := "identify application for which documentation had been submitted", cond := ["certifying unchanged documentation"], quote := "shall identify the application for which" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s9.114», "a", some 0⟩, rules := [{ kind := .definition, who := "Old Mission Peninsula", what := "viticultural area named Old Mission Peninsula", quote := "name of the viticultural area" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.114», "b", some 1⟩, rules := [{ kind := .effect, who := "approved maps", what := "two USGS 15 Minute Series maps identified", quote := "appropriate maps for determining the boundaries" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.114», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.114», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.114», "c", some 4⟩, rules := [{ kind := .effect, who := "Old Mission Peninsula boundary", what := "viticultural area consists of Peninsula Township and part of Traverse City", quote := "consists of all of Peninsula Township" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.114», "c/1", some 5⟩, rules := [{ kind := .effect, who := "Old Mission Peninsula boundary", what := "beginning point on West Arm shoreline near Bryant Park", refs := [⟨UsLaw.Cfr.T27.«s9.114», "b/2", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.114», "c/2", some 6⟩, rules := [{ kind := .effect, who := "Old Mission Peninsula boundary", what := "boundary proceeds north along western shoreline to lighthouse", refs := [⟨UsLaw.Cfr.T27.«s9.114», "b/1", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.114», "c/3", some 7⟩, rules := [{ kind := .effect, who := "Old Mission Peninsula boundary", what := "boundary proceeds south along eastern shoreline to Eastern Avenue", refs := [⟨UsLaw.Cfr.T27.«s9.114», "b/2", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.114», "c/4", some 8⟩, rules := [{ kind := .effect, who := "Old Mission Peninsula boundary", what := "boundary travels west along Eastern Avenue for approximately one mile", refs := [⟨UsLaw.Cfr.T27.«s9.114», "b/2", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.114», "c/5", some 9⟩, rules := [{ kind := .effect, who := "Old Mission Peninsula boundary", what := "boundary proceeds due east 500 feet to beginning point", refs := [⟨UsLaw.Cfr.T27.«s9.114», "b/2", some 3⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s9_115 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.115»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s9.115», "a", some 0⟩, rules := [{ kind := .definition, who := "Ozark Highlands", what := "name of the viticultural area described in this section", quote := "is “Ozark Highlands.”" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.115», "b", some 1⟩, rules := [{ kind := .effect, who := "appropriate maps", what := "three specified 1:250,000 series U.S.G.S. maps", quote := "are three U.S.G.S. maps" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.115», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.115», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.115», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.115», "c", some 5⟩, rules := [{ kind := .effect, who := "Ozark Highlands", what := "boundary described from Gasconade River to latitude line 38°00′", quote := "boundary goes northward along the Gasconade" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.115», "c/2/ii", some 9⟩, rules := [{ kind := .effect, who := "Ozark Highlands", what := "boundary proceeds along described courses (ii) through (xix)", quote := "eastward along that latitude line" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.115», "c/2/xx", some 26⟩, rules := [{ kind := .effect, who := "Ozark Highlands", what := "boundary proceeds along described courses (xx) through (xxxi) to beginning", quote := "Then southward along that range line" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 9, some 26] }
+
+noncomputable def c_s9_116 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.116»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s9.116», "a", some 0⟩, rules := [{ kind := .definition, who := "Sonoma Coast", what := "name of the viticultural area described in this section", quote := "is “Sonoma Coast”." }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.116», "b", some 1⟩, rules := [{ kind := .effect, who := "approved maps", what := "six specified U.S.G.S. topographic maps", quote := "are the following six U.S.G.S." }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.116», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.116», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.116», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.116», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.116», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.116», "b/6", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.116», "c", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.116», "c/1", some 9⟩, rules := [{ kind := .effect, who := "Sonoma Coast", what := "boundary begins at Sonoma-Mendocino line and Pacific Ocean shoreline", quote := "shoreline of the Pacific Ocean." }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.116», "c/2", some 10⟩, rules := [{ kind := .effect, who := "Sonoma Coast", what := "boundary follows Pacific Ocean shoreline southerly to Sonoma-Marin line", quote := "follows the shoreline of the Pacific" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.116», "c/3", some 11⟩, rules := [{ kind := .effect, who := "Sonoma Coast", what := "boundary follows Sonoma-Marin line southeasterly to San Pablo Bay", quote := "follows the Sonoma County-Marin County" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.116», "c/4", some 12⟩, rules := [{ kind := .effect, who := "Sonoma Coast", what := "boundary follows San Pablo Bay shoreline easterly to Sonoma-Napa line", quote := "shoreline of San Pablo Bay easterly" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.116», "c/5", some 13⟩, rules := [{ kind := .effect, who := "Sonoma Coast", what := "boundary follows Sonoma-Napa line northerly to Arrowhead Mountain peak", quote := "follows the Sonoma County-Napa County" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.116», "c/6", some 14⟩, rules := [{ kind := .effect, who := "Sonoma Coast", what := "boundary proceeds westerly to peak of Sonoma Mountain", quote := "straight line westerly to the peak" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.116», "c/7", some 15⟩, rules := [{ kind := .effect, who := "Sonoma Coast", what := "boundary proceeds northwesterly to peak of Taylor Mountain", quote := "straight line northwesterly to the" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.116», "c/8", some 16⟩, rules := [{ kind := .effect, who := "Sonoma Coast", what := "boundary proceeds northwesterly to Mark West Road unnamed stream crossing", quote := "in a straight line northwesterly" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.116», "c/9", some 17⟩, rules := [{ kind := .effect, who := "Sonoma Coast", what := "boundary proceeds northerly to headwaters of Brooks Creek", quote := "proceeds northerly in a straight line" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.116», "c/10", some 18⟩, rules := [{ kind := .effect, who := "Sonoma Coast", what := "boundary follows Brooks Creek northwesterly to Russian River confluence", quote := "follows Brooks Creek northwesterly to its" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.116», "c/11", some 19⟩, rules := [{ kind := .effect, who := "Sonoma Coast", what := "boundary proceeds southwesterly to peak at elevation 672 ft", quote := "proceeds southwesterly in a straight line" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.116», "c/12", some 20⟩, rules := [{ kind := .effect, who := "Sonoma Coast", what := "boundary proceeds northwesterly to peak of Black Peak", quote := "proceeds northwesterly in a straight line" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.116», "c/13", some 21⟩, rules := [{ kind := .effect, who := "Sonoma Coast", what := "boundary proceeds westerly to peak at elevation 857 ft", quote := "proceeds westerly in a straight line" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.116», "c/14", some 22⟩, rules := [{ kind := .effect, who := "Sonoma Coast", what := "boundary proceeds westerly to Fitch Mountain peak at 991 ft", quote := "proceeds westerly in a straight line" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.116», "c/15", some 23⟩, rules := [{ kind := .effect, who := "Sonoma Coast", what := "boundary proceeds northwesterly to Chiquita Road and Healdsburg Avenue intersection", quote := "proceeds northwesterly in a straight line" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.116», "c/16", some 24⟩, rules := [{ kind := .effect, who := "Sonoma Coast", what := "boundary follows Healdsburg Avenue southerly across Russian River bridge", quote := "follows that road (known locally as" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.116», "c/17", some 25⟩, rules := [{ kind := .effect, who := "Sonoma Coast", what := "boundary follows Russian River southerly to point opposite Foreman Lane extension", quote := "follows the Russian River southerly to" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.116», "c/18", some 26⟩, rules := [{ kind := .effect, who := "Sonoma Coast", what := "boundary proceeds to Foreman Lane and follows it to Felta Creek", quote := "proceeds in a straight line to" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.116», "c/19", some 27⟩, rules := [{ kind := .effect, who := "Sonoma Coast", what := "boundary follows Felta Creek westerly approximately 18,000 feet to headwaters", quote := "follows Felta Creek approximately 18,000" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.116», "c/20", some 28⟩, rules := [{ kind := .effect, who := "Sonoma Coast", what := "boundary proceeds southwesterly to southwest corner of Section 9, T8N, R10W", quote := "in a straight line southwesterly" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.116», "c/21", some 29⟩, rules := [{ kind := .effect, who := "Sonoma Coast", what := "boundary proceeds southwesterly to Hulbert Creek and 160 ft contour intersection", quote := "in a straight line southwesterly" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.116», "c/22", some 30⟩, rules := [{ kind := .effect, who := "Sonoma Coast", what := "boundary follows Hulbert Creek southerly to Russian River confluence", quote := "follows Hulbert Creek southerly to its" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.116», "c/23", some 31⟩, rules := [{ kind := .effect, who := "Sonoma Coast", what := "boundary follows Russian River southwesterly to Austin Creek confluence", quote := "follows the Russian River southwesterly to" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.116», "c/24", some 32⟩, rules := [{ kind := .effect, who := "Sonoma Coast", what := "boundary proceeds northwesterly to peak of Pole Mountain", quote := "proceeds in a straight line northwesterly" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.116», "c/25", some 33⟩, rules := [{ kind := .effect, who := "Sonoma Coast", what := "boundary proceeds northwesterly to peak of Big Oat Mountain", quote := "proceeds in a straight line northwesterly" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.116», "c/26", some 34⟩, rules := [{ kind := .effect, who := "Sonoma Coast", what := "boundary proceeds northwesterly to peak of Oak Mountain", quote := "proceeds in a straight line northwesterly" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.116», "c/27", some 35⟩, rules := [{ kind := .effect, who := "Sonoma Coast", what := "boundary proceeds northwesterly approximately 14.5 miles to Sonoma-Mendocino line", quote := "proceeds in a straight line northwesterly" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.116», "c/28", some 36⟩, rules := [{ kind := .effect, who := "Sonoma Coast", what := "boundary follows Sonoma-Mendocino line west and southwesterly to beginning point", quote := "follows the Sonoma County-Mendocino County" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36] }
+
+noncomputable def c_s9_117 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.117»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s9.117», "a", some 0⟩, rules := [{ kind := .definition, who := "Stags Leap District", what := "name of the viticultural area described in this section", quote := "is “Stags Leap District.”" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.117», "b", some 1⟩, rules := [{ kind := .effect, who := "appropriate map", what := "Yountville, Calif. 7.5 minute U.S.G.S. topographic map", quote := "is one U.S.G.S. topographic map" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.117», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.117», "c/1", some 3⟩, rules := [{ kind := .effect, who := "Stags Leap District", what := "boundary begins at Silverado Trail intermittent stream intersection, 60-foot contour", quote := "Commencing at the intersection of the" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.117», "c/2", some 4⟩, rules := [{ kind := .effect, who := "Stags Leap District", what := "boundary proceeds southwest approximately 900 feet to Napa River main channel", quote := "southwest in a straight line, approximately" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.117», "c/3", some 5⟩, rules := [{ kind := .effect, who := "Stags Leap District", what := "boundary follows Napa River main branch to Yountville Cross Road", quote := "following the main branch of the" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.117», "c/4", some 6⟩, rules := [{ kind := .effect, who := "Stags Leap District", what := "boundary proceeds northeast along Yountville Cross Road to Silverado Trail", quote := "northeast along the Yountville Cross Road" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.117», "c/5", some 7⟩, rules := [{ kind := .effect, who := "Stags Leap District", what := "boundary proceeds north along Silverado Trail approximately 590 feet to gully", quote := "north along the Silverado Trail approximately" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.117», "c/6", some 8⟩, rules := [{ kind := .effect, who := "Stags Leap District", what := "boundary proceeds northeast along gully centerline to 400-foot contour line", quote := "northeast along the center line of" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.117», "c/7", some 9⟩, rules := [{ kind := .effect, who := "Stags Leap District", what := "boundary follows 400-foot contour line southeast to intermittent stream", quote := "following the 400 foot contour line" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.117», "c/8", some 10⟩, rules := [{ kind := .effect, who := "Stags Leap District", what := "boundary proceeds southwest along intermittent stream to beginning point", quote := "generally southwest direction along that intermittent" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
-noncomputable def c_s479_86 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.86»,
+noncomputable def c_s9_118 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.118»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.86», "", none⟩, rules := [{ kind := .duty, who := "Director", what := "consider completed Form 4 application", quote := "Director will consider a completed and" },
-        { kind := .duty, who := "Director", what := "affix stamp, cancel it, and return approved original application", cond := ["application is approved"], quote := "affix the appropriate National Firearms Act" },
-        { kind := .permission, who := "transferor", what := "transfer firearm to transferee with approved application", cond := ["application is approved"], quote := "may then transfer the firearm to" },
-        { kind := .effect, who := "Director approval of Form 4", what := "effectuate registration of firearm to transferee", quote := "will effectuate registration of the firearm" },
-        { kind := .prohibition, who := "transferee", what := "take possession of firearm | until: Form 4 approved and registration effectuated", quote := "transferee shall not take possession of" },
-        { kind := .duty, who := "transferee", what := "retain approved application as proof of registration", quote := "transferee shall retain the approved application" },
-        { kind := .duty, who := "transferee", what := "make approved Form 4 available to ATF officer", when := "on request", quote := "shall make the approved Form 4" },
-        { kind := .duty, who := "Director", what := "return original application, remittance, and reasons for disapproval", cond := ["application is disapproved"], quote := "original application and the remittance for" },
-        { kind := .prohibition, who := "Director", what := "approve Form 4 application", cond := ["transfer, receipt, or possession places transferee in law violation"], quote := "application, Form 4 (Firearms), to" },
-        { kind := .duty, who := "Director", what := "contact National Instant Criminal Background Check System", quote := "Director shall contact the National Instant" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T27.«s9.118», "a", some 0⟩, rules := [{ kind := .definition, who := "Ben Lomond Mountain", what := "name of the viticultural area described in this section", quote := "is “Ben Lomond Mountain.”" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.118», "b", some 1⟩, rules := [{ kind := .effect, who := "appropriate maps", what := "four specified 7.5 minute series U.S.G.S. maps", quote := "are four 7.5 minute series" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.118», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.118», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.118», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.118», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.118», "c", some 6⟩, rules := [{ kind := .effect, who := "Ben Lomond Mountain", what := "boundary begins at intersection of sections 25, 26, 35, and 36", quote := "The beginning point is the intersection" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.118», "c/1", some 7⟩, rules := [{ kind := .effect, who := "Ben Lomond Mountain", what := "boundary follows 800-foot contour line northwesterly into section 27", quote := "boundary follows the 800-foot contour" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.118», "c/2", some 8⟩, rules := [{ kind := .effect, who := "Ben Lomond Mountain", what := "boundary follows 800-foot contour line easterly, northeasterly, northwesterly into section 15", quote := "along the 800-foot contour line" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.118», "c/3", some 9⟩, rules := [{ kind := .effect, who := "Ben Lomond Mountain", what := "boundary follows 800-foot contour line through section 22 into section 20", quote := "along the 800-foot contour line" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.118», "c/4", some 10⟩, rules := [{ kind := .effect, who := "Ben Lomond Mountain", what := "boundary continues along 800-foot contour line through specified sections", quote := "continuing along the 800-foot contour" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.118», "c/5", some 11⟩, rules := [{ kind := .effect, who := "Ben Lomond Mountain", what := "boundary continues northerly across sections 5, 32 and southwesterly across 31, 6", quote := "continuing in a northerly direction" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.118», "c/6", some 12⟩, rules := [{ kind := .effect, who := "Ben Lomond Mountain", what := "boundary continues northerly across specified sections to Scott Creek intersection", quote := "continuing in a generally northerly direction" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.118», "c/7", some 13⟩, rules := [{ kind := .effect, who := "Ben Lomond Mountain", what := "boundary proceeds northeasterly along Scott Creek south bank to 1600-foot contour", quote := "northeasterly direction along the south" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.118», "c/8", some 14⟩, rules := [{ kind := .effect, who := "Ben Lomond Mountain", what := "boundary follows 1600-foot contour line to Jamison Creek intersection", quote := "generally northeasterly and then southerly" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.118», "c/9", some 15⟩, rules := [{ kind := .effect, who := "Ben Lomond Mountain", what := "boundary proceeds easterly along Jamison Creek south bank to 800-foot contour", quote := "easterly direction along the south" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.118», "c/10", some 16⟩, rules := [{ kind := .effect, who := "Ben Lomond Mountain", what := "boundary follows 800-foot contour line southeasterly across specified sections", quote := "southeasterly direction in a meandering" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.118», "c/11", some 17⟩, rules := [{ kind := .effect, who := "Ben Lomond Mountain", what := "boundary follows 800-foot contour line through sections 31 and 30", quote := "southwesterly, then generally a southeasterly" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.118», "c/12", some 18⟩, rules := [{ kind := .effect, who := "Ben Lomond Mountain", what := "boundary continues along 800-foot contour line to beginning point", quote := "continuing along the 800-foot contour" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
 
-noncomputable def c_s479_87 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.87»,
+noncomputable def c_s9_119 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.119»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.87», "", none⟩, rules := [{ kind := .duty, who := "person cancelling stamp", what := "use method of cancellation prescribed in § 479.67", refs := [⟨UsLaw.Cfr.T27.«s479.67», "", none⟩], quote := "method of cancellation of the stamp" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "a", some 0⟩, rules := [{ kind := .definition, who := "Middle Rio Grande Valley", what := "viticultural area name", quote := "name of the viticultural area" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "b", some 1⟩, rules := [{ kind := .effect, who := "Middle Rio Grande Valley boundaries", what := "determined using 25 listed USGS maps", refs := [⟨UsLaw.Cfr.T27.«s9.119», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.119», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.119», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.119», "b/4", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.119», "b/5", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.119», "b/6", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.119», "b/7", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.119», "b/8", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.119», "b/9", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.119», "b/10", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.119», "b/11", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.119», "b/12", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.119», "b/13", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.119», "b/14", some 15⟩, ⟨UsLaw.Cfr.T27.«s9.119», "b/15", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.119», "b/16", some 17⟩, ⟨UsLaw.Cfr.T27.«s9.119», "b/17", some 18⟩, ⟨UsLaw.Cfr.T27.«s9.119», "b/18", some 19⟩, ⟨UsLaw.Cfr.T27.«s9.119», "b/19", some 20⟩, ⟨UsLaw.Cfr.T27.«s9.119», "b/20", some 21⟩, ⟨UsLaw.Cfr.T27.«s9.119», "b/21", some 22⟩, ⟨UsLaw.Cfr.T27.«s9.119», "b/22", some 23⟩, ⟨UsLaw.Cfr.T27.«s9.119», "b/23", some 24⟩, ⟨UsLaw.Cfr.T27.«s9.119», "b/24", some 25⟩, ⟨UsLaw.Cfr.T27.«s9.119», "b/25", some 26⟩], quote := "approved maps for determining the boundaries" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "b/6", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "b/7", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "b/8", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "b/9", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "b/10", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "b/11", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "b/12", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "b/13", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "b/14", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "b/15", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "b/16", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "b/17", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "b/18", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "b/19", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "b/20", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "b/21", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "b/22", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "b/23", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "b/24", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "b/25", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "c", some 27⟩, rules := [{ kind := .effect, who := "Middle Rio Grande Valley boundary", what := "follows described course from Santa Ana Pueblo map", refs := [⟨UsLaw.Cfr.T27.«s9.119», "c/1", some 28⟩, ⟨UsLaw.Cfr.T27.«s9.119», "c/2", some 29⟩, ⟨UsLaw.Cfr.T27.«s9.119», "c/3", some 30⟩, ⟨UsLaw.Cfr.T27.«s9.119», "c/4", some 31⟩, ⟨UsLaw.Cfr.T27.«s9.119», "c/5", some 32⟩, ⟨UsLaw.Cfr.T27.«s9.119», "c/6", some 33⟩, ⟨UsLaw.Cfr.T27.«s9.119», "c/7", some 34⟩, ⟨UsLaw.Cfr.T27.«s9.119», "c/8", some 35⟩, ⟨UsLaw.Cfr.T27.«s9.119», "c/9", some 36⟩, ⟨UsLaw.Cfr.T27.«s9.119», "c/10", some 37⟩, ⟨UsLaw.Cfr.T27.«s9.119», "c/11", some 38⟩, ⟨UsLaw.Cfr.T27.«s9.119», "c/12", some 39⟩, ⟨UsLaw.Cfr.T27.«s9.119», "c/13", some 40⟩, ⟨UsLaw.Cfr.T27.«s9.119», "c/14", some 41⟩, ⟨UsLaw.Cfr.T27.«s9.119», "c/15", some 42⟩, ⟨UsLaw.Cfr.T27.«s9.119», "c/16", some 43⟩, ⟨UsLaw.Cfr.T27.«s9.119», "c/17", some 44⟩, ⟨UsLaw.Cfr.T27.«s9.119», "c/18", some 45⟩, ⟨UsLaw.Cfr.T27.«s9.119», "c/19", some 46⟩, ⟨UsLaw.Cfr.T27.«s9.119», "c/20", some 47⟩, ⟨UsLaw.Cfr.T27.«s9.119», "c/21", some 48⟩, ⟨UsLaw.Cfr.T27.«s9.119», "c/22", some 49⟩, ⟨UsLaw.Cfr.T27.«s9.119», "c/23", some 50⟩, ⟨UsLaw.Cfr.T27.«s9.119», "c/24", some 51⟩, ⟨UsLaw.Cfr.T27.«s9.119», "c/25", some 52⟩, ⟨UsLaw.Cfr.T27.«s9.119», "c/26", some 53⟩, ⟨UsLaw.Cfr.T27.«s9.119», "c/27", some 54⟩, ⟨UsLaw.Cfr.T27.«s9.119», "c/28", some 55⟩, ⟨UsLaw.Cfr.T27.«s9.119», "c/29", some 56⟩, ⟨UsLaw.Cfr.T27.«s9.119», "c/30", some 57⟩, ⟨UsLaw.Cfr.T27.«s9.119», "c/31", some 58⟩, ⟨UsLaw.Cfr.T27.«s9.119», "c/32", some 59⟩, ⟨UsLaw.Cfr.T27.«s9.119», "c/33", some 60⟩, ⟨UsLaw.Cfr.T27.«s9.119», "c/34", some 61⟩, ⟨UsLaw.Cfr.T27.«s9.119», "c/35", some 62⟩, ⟨UsLaw.Cfr.T27.«s9.119», "c/36", some 63⟩, ⟨UsLaw.Cfr.T27.«s9.119», "c/37", some 64⟩, ⟨UsLaw.Cfr.T27.«s9.119», "c/38", some 65⟩, ⟨UsLaw.Cfr.T27.«s9.119», "c/39", some 66⟩, ⟨UsLaw.Cfr.T27.«s9.119», "c/40", some 67⟩, ⟨UsLaw.Cfr.T27.«s9.119», "c/41", some 68⟩, ⟨UsLaw.Cfr.T27.«s9.119», "c/42", some 69⟩, ⟨UsLaw.Cfr.T27.«s9.119», "c/43", some 70⟩, ⟨UsLaw.Cfr.T27.«s9.119», "c/44", some 71⟩, ⟨UsLaw.Cfr.T27.«s9.119», "c/45", some 72⟩], quote := "boundary of the proposed Middle Rio Grande Valley" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "c/1", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "c/2", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "c/3", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "c/4", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "c/5", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "c/6", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "c/7", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "c/8", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "c/9", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "c/10", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "c/11", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "c/12", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "c/13", some 40⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "c/14", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "c/15", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "c/16", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "c/17", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "c/18", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "c/19", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "c/20", some 47⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "c/21", some 48⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "c/22", some 49⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "c/23", some 50⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "c/24", some 51⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "c/25", some 52⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "c/26", some 53⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "c/27", some 54⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "c/28", some 55⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "c/29", some 56⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "c/30", some 57⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "c/31", some 58⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "c/32", some 59⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "c/33", some 60⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "c/34", some 61⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "c/35", some 62⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "c/36", some 63⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "c/37", some 64⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "c/38", some 65⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "c/39", some 66⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "c/40", some 67⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "c/41", some 68⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "c/42", some 69⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "c/43", some 70⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "c/44", some 71⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.119», "c/45", some 72⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72] }
 
-noncomputable def c_s479_88 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.88»,
+noncomputable def c_s9_12 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.12»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.88», "a", some 0⟩, rules := [{ kind := .permission, who := "qualified person", what := "transfer firearm to another qualified person without transfer tax", quote := "may be transferred by that person" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.88», "b", some 1⟩, rules := [{ kind := .duty, who := "transferor", what := "file duplicate Form 3 application under penalties of perjury", quote := "filing with the Director an application," },
-        { kind := .duty, who := "transferor", what := "provide required entity, license, firearm, and qualification details", quote := "application, Form 3 (Firearms), shall" },
-        { kind := .duty, who := "Director", what := "return original Form 3 to transferor with approval noted", cond := ["Director approves application"], quote := "return the original Form 3 (Firearms)" },
-        { kind := .effect, who := "Director approval of Form 3", what := "remove registration from transferor and register to transferee", quote := "Approval of an application, Form 3" },
-        { kind := .duty, who := "transferor", what := "deliver approved Form 3 with firearm to transferee", when := "upon receipt of approved Form 3", quote := "transferor shall deliver same with the" },
-        { kind := .prohibition, who := "transferor", what := "transfer firearm to transferee | until: Form 3 approved and original returned to transferor", quote := "transferor shall not transfer the firearm" },
-        { kind := .duty, who := "Director", what := "return original Form 3 with disapproval reasons stated", cond := ["Director disapproves application"], quote := "return the original Form 3 (Firearms)" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.88», "c", some 2⟩, rules := [{ kind := .duty, who := "transferor", what := "establish exempt status of transferee before making transfer", quote := "transferor shall be responsible for establishing" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s9.12», "a", some 0⟩, rules := [{ kind := .duty, who := "petitioner", what := "include all evidentiary materials and information specified in section", quote := "must include all of the evidentiary" },
+        { kind := .duty, who := "petition", what := "contain sufficient information requiring no independent TTB research", quote := "must contain sufficient information, data, and" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.12», "a/1", some 1⟩, rules := [{ kind := .effect, who := "proposed AVA name", what := "must be currently and directly associated with viticulture area", quote := "must be currently and directly associated" },
+        { kind := .effect, who := "area within proposed boundary", what := "must be nationally or locally known by specified name", quote := "All of the area within the" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.12», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "petition", what := "completely explain name usage in narrative form", quote := "must completely explain, in narrative form," }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.12», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "proposed name and evidence", what := "must come from sources independent of petitioner", quote := "must come from sources independent of" },
+        { kind := .duty, who := "petitioner", what := "include copies of name evidence materials cross-referenced", quote := "must include with the petition copies" },
+        { kind := .permission, who := "petitioner", what := "include statements from local residents to support name evidence", quote := "statements taken from local residents with" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.12», "a/2", some 4⟩, rules := [{ kind := .duty, who := "petition", what := "explain basis for defining proposed boundary in detail", quote := "must explain in detail the basis" },
+        { kind := .duty, who := "petition", what := "outline boundary commonalities and explain differences from adjacent areas", quote := "must outline the commonalities or similarities" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.12», "a/3", some 5⟩, rules := [{ kind := .duty, who := "petition", what := "describe distinctive viticultural features and differences from adjacent areas", quote := "must provide, in narrative form," }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.12», "a/3/i", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.12», "a/3/ii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.12», "a/3/iii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.12», "a/3/iv", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.12», "a/3/v", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.12», "a/4", some 11⟩, rules := [{ kind := .duty, who := "petitioner", what := "submit U.S.G.S. maps prominently showing proposed AVA boundary", quote := "must submit with the petition, in" },
+        { kind := .permission, who := "petitioner", what := "request map index by State if map name not known", quote := "petitioner may request a map index" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.12», "a/4/ii", some 13⟩, rules := [{ kind := .duty, who := "petition", what := "include clockwise narrative boundary description based on U.S.G.S. markings", quote := "must include a detailed narrative description" },
+        { kind := .permission, who := "boundary description", what := "rely on specified political, road, contour, natural, or man-made features", quote := "may rely on any of the" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.12», "a/4/ii/A", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.12», "a/4/ii/B", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.12», "a/4/ii/C", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.12», "a/4/ii/D", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.12», "a/4/ii/E", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.12», "a/4/ii/F", some 19⟩, rules := [{ kind := .duty, who := "petition", what := "explain consistency and distinctness if proposing AVA within AVA", quote := "must include information that both identifies" },
+        { kind := .duty, who := "petition", what := "address attribute consistency if proposing AVA encompassing existing AVAs", quote := "must include information addressing whether, and" },
+        { kind := .duty, who := "petition", what := "explain why establishment is acceptable where AVA created within AVA", quote := "the petition must explain why establishment" },
+        { kind := .power, who := "TTB", what := "determine smaller AVA is not part of larger AVA", quote := "TTB may determine in the course" },
+        { kind := .duty, who := "petitioner", what := "include paragraphs (a) and (b) evidence for boundary change", refs := [⟨UsLaw.Cfr.T27.«s9.12», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s9.12», "a/4/ii/F", some 19⟩], quote := "must include with the petition all" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.12», "c/1/i", some 23⟩, rules := [{ kind := .duty, who := "petition", what := "show name applies to expansion or excluded area", quote := "must show how the name of" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.12», "c/1/ii", some 24⟩, rules := [{ kind := .duty, who := "petition", what := "demonstrate distinguishing features for boundary expansion or decrease", quote := "must demonstrate that the area covered" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.12», "c/1/iii", some 25⟩, rules := [{ kind := .duty, who := "petition", what := "explain why boundary inaccurate and provide maps and description", quote := "must explain how the boundary of" },
+        { kind := .duty, who := "petition", what := "establish suitability of name change by providing name evidence", refs := [⟨UsLaw.Cfr.T27.«s9.12», "a/1", some 1⟩], quote := "must establish the suitability of that" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 23, some 24, some 25] }
+
+noncomputable def c_s9_120 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.120»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s9.120», "a", some 0⟩, rules := [{ kind := .definition, who := "Sierra Foothills", what := "viticultural area name", quote := "name of the viticultural area" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.120», "b", some 1⟩, rules := [{ kind := .effect, who := "Sierra Foothills boundary", what := "determined using four listed 1:250,000 scale USGS maps", refs := [⟨UsLaw.Cfr.T27.«s9.120», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.120», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.120», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.120», "b/4", some 5⟩], quote := "maps for determining the boundary" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.120», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.120», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.120», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.120», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.120», "c", some 6⟩, rules := [{ kind := .effect, who := "Sierra Foothills boundary", what := "located in listed California counties following described course", refs := [⟨UsLaw.Cfr.T27.«s9.120», "c/1", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.120», "c/2", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.120», "c/3", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.120», "c/4", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.120», "c/5", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.120», "c/6", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.120», "c/7", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.120», "c/8", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.120», "c/9", some 15⟩, ⟨UsLaw.Cfr.T27.«s9.120», "c/10", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.120», "c/11", some 17⟩, ⟨UsLaw.Cfr.T27.«s9.120», "c/12", some 18⟩, ⟨UsLaw.Cfr.T27.«s9.120», "c/13", some 19⟩, ⟨UsLaw.Cfr.T27.«s9.120», "c/14", some 20⟩, ⟨UsLaw.Cfr.T27.«s9.120», "c/15", some 21⟩, ⟨UsLaw.Cfr.T27.«s9.120», "c/16", some 22⟩, ⟨UsLaw.Cfr.T27.«s9.120», "c/17", some 23⟩, ⟨UsLaw.Cfr.T27.«s9.120», "c/18", some 24⟩, ⟨UsLaw.Cfr.T27.«s9.120», "c/19", some 25⟩, ⟨UsLaw.Cfr.T27.«s9.120», "c/20", some 26⟩], quote := "boundary is as follows" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.120», "c/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.120», "c/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.120», "c/3", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.120», "c/4", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.120», "c/5", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.120», "c/6", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.120», "c/7", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.120», "c/8", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.120», "c/9", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.120», "c/10", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.120», "c/11", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.120», "c/12", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.120», "c/13", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.120», "c/14", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.120», "c/15", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.120», "c/16", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.120», "c/17", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.120», "c/18", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.120», "c/19", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.120», "c/20", some 26⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26] }
+
+noncomputable def c_s9_121 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.121»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s9.121», "a", some 0⟩, rules := [{ kind := .definition, who := "Warren Hills", what := "viticultural area name", quote := "name of the viticultural area" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.121», "b", some 1⟩, rules := [{ kind := .effect, who := "Warren Hills boundaries", what := "determined using 13 listed 7.5 minute USGS maps", refs := [⟨UsLaw.Cfr.T27.«s9.121», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.121», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.121», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.121», "b/4", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.121», "b/5", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.121», "b/6", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.121», "b/7", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.121», "b/8", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.121», "b/9", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.121», "b/10", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.121», "b/11", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.121», "b/12", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.121», "b/13", some 14⟩], quote := "maps for determining the boundaries" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.121», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.121», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.121», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.121», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.121», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.121», "b/6", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.121», "b/7", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.121», "b/8", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.121», "b/9", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.121», "b/10", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.121», "b/11", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.121», "b/12", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.121», "b/13", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.121», "c", some 15⟩, rules := [{ kind := .effect, who := "Warren Hills boundary", what := "located in Warren County following described course", refs := [⟨UsLaw.Cfr.T27.«s9.121», "c/2/ii", some 19⟩], quote := "located in Warren County, New Jersey" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.121», "c/2/ii", some 19⟩, rules := [{ kind := .effect, who := "Warren Hills boundary", what := "continues along Sussex County line, Paulins Kill, and Delaware River", quote := "Then northwestward along that county line" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 19] }
+
+noncomputable def c_s9_122 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.122»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s9.122», "a", some 0⟩, rules := [{ kind := .definition, who := "Western Connecticut Highlands", what := "viticultural area name", quote := "name of the viticultural area" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.122», "b", some 1⟩, rules := [{ kind := .effect, who := "Western Connecticut Highlands boundaries", what := "determined using USGS 1:125,000 State of Connecticut map", quote := "approved map for determining the boundaries" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.122», "c", some 2⟩, rules := [{ kind := .effect, who := "Western Connecticut Highlands boundary", what := "follows described course from Merritt Parkway at New York line", refs := [⟨UsLaw.Cfr.T27.«s9.122», "c/1", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.122», "c/2", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.122», "c/3", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.122», "c/4", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.122», "c/5", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.122», "c/6", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.122», "c/7", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.122», "c/8", some 10⟩], quote := "boundaries of the proposed Western Connecticut" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.122», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.122», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.122», "c/3", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.122», "c/4", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.122», "c/5", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.122», "c/6", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.122», "c/7", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.122», "c/8", some 10⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s9_123 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.123»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s9.123», "a", some 0⟩, rules := [{ kind := .definition, who := "Mt. Veeder", what := "viticultural area name", quote := "name of the viticultural area" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.123», "b", some 1⟩, rules := [{ kind := .effect, who := "Mt. Veeder boundaries", what := "determined using three listed 7.5 minute USGS maps", refs := [⟨UsLaw.Cfr.T27.«s9.123», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.123», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.123», "b/3", some 4⟩], quote := "maps for determining the boundaries" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.123», "b/1", some 2⟩, rules := [{ kind := .definition, who := "approved map", what := "Napa California 1951 Photorevised 1980", quote := "Napa, California (1951 (Photorevised (1980))" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.123», "b/2", some 3⟩, rules := [{ kind := .definition, who := "approved map", what := "Rutherford California 1951 Photorevised 1968", quote := "Rutherford, California (1951 (Photorevised (1968))" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.123», "b/3", some 4⟩, rules := [{ kind := .definition, who := "approved map", what := "Sonoma California 1951 Photorevised 1980", quote := "Sonoma, California (1951 (Photorevised (1980))" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.123», "c/1", some 6⟩, rules := [{ kind := .effect, who := "Mt. Veeder boundary", what := "begins at unnamed peak 1,820 and follows described course", refs := [⟨UsLaw.Cfr.T27.«s9.123», "c/2", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.123», "c/3", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.123», "c/4", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.123», "c/5", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.123», "c/6", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.123», "c/7", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.123», "c/8", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.123», "c/9", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.123», "c/10", some 15⟩, ⟨UsLaw.Cfr.T27.«s9.123», "c/11", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.123», "c/12", some 17⟩], quote := "Beginning at unnamed peak, elevation 1,820" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.123», "c/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.123», "c/3", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.123», "c/4", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.123», "c/5", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.123», "c/6", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.123», "c/7", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.123», "c/8", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.123», "c/9", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.123», "c/10", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.123», "c/11", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.123», "c/12", some 17⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s9_124 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.124»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s9.124», "a", some 0⟩, rules := [{ kind := .definition, who := "viticultural area", what := "Wild Horse Valley", quote := "is “Wild Horse Valley.”" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.124», "b", some 1⟩, rules := [{ kind := .effect, who := "appropriate map", what := "Mt. George, California (1951), photorevised 1968", scope := "Wild Horse Valley viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.124», "c", some 2⟩], quote := "is one U.S.G.S. Quadrangle (7.5 Minute Series) map." }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.124», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.124», "c/1", some 3⟩, rules := [{ kind := .procedure, who := "boundary", what := "begin at marked Solano/Napa boundary point", scope := "Wild Horse Valley viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.124», "b", some 1⟩], quote := "The beginning point is on the section line" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.124», "c/2", some 4⟩, rules := [{ kind := .procedure, who := "boundary", what := "run north-northeasterly 0.9 mile to hill summit", amt := "0.9 mile", scope := "Wild Horse Valley viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.124», "c/1", some 3⟩], quote := "boundary runs in a north-northeasterly direction approximately .9" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.124», "c/3", some 5⟩, rules := [{ kind := .procedure, who := "boundary", what := "run northeasterly 0.7 mile to hill summit", amt := "0.7 mile", scope := "Wild Horse Valley viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.124», "c/2", some 4⟩], quote := "Then northeasterly approximately .7 mile to the summit" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.124», "c/4", some 6⟩, rules := [{ kind := .procedure, who := "boundary", what := "run south-southeasterly 0.6 mile to hill summit", amt := "0.6 mile", scope := "Wild Horse Valley viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.124», "c/3", some 5⟩], quote := "Then south-southeasterly approximately .6 mile to the summit" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.124», "c/5", some 7⟩, rules := [{ kind := .procedure, who := "boundary", what := "run south-southeasterly 0.5 mile to hill summit", amt := "0.5 mile", scope := "Wild Horse Valley viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.124», "c/4", some 6⟩], quote := "Then south-southeasterly approximately .5 mile to the summit" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.124», "c/6", some 8⟩, rules := [{ kind := .procedure, who := "boundary", what := "run southerly 0.7 mile to hill summit", amt := "0.7 mile", scope := "Wild Horse Valley viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.124», "c/5", some 7⟩], quote := "Then southerly approximately .7 mile to the summit" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.124», "c/7", some 9⟩, rules := [{ kind := .procedure, who := "boundary", what := "run south-southeasterly 0.4 mile to hill summit", amt := "0.4 mile", scope := "Wild Horse Valley viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.124», "c/6", some 8⟩], quote := "Then south-southeasterly approximately .4 mile to the summit" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.124», "c/8", some 10⟩, rules := [{ kind := .procedure, who := "boundary", what := "run southerly 2.3 miles to section line midpoint", amt := "2.3 miles", scope := "Wild Horse Valley viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.124», "c/7", some 9⟩], quote := "Then southerly approximately 2.3 miles to the midpoint" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.124», "c/9", some 11⟩, rules := [{ kind := .procedure, who := "boundary", what := "run southwesterly 1.3 miles to hill summit", amt := "1.3 miles", scope := "Wild Horse Valley viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.124», "c/8", some 10⟩], quote := "Then southwesterly approximately 1.3 miles to the summit" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.124», "c/10", some 12⟩, rules := [{ kind := .procedure, who := "boundary", what := "run west-northwesterly 1.2 miles to county boundary summit", amt := "1.2 miles", scope := "Wild Horse Valley viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.124», "c/9", some 11⟩], quote := "Then west-northwesterly approximately 1.2 miles to the" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.124», "c/11", some 13⟩, rules := [{ kind := .procedure, who := "boundary", what := "run north-northeasterly 1.5 miles to hill summit", amt := "1.5 miles", scope := "Wild Horse Valley viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.124», "c/10", some 12⟩], quote := "Then north-northeasterly approximately 1.5 miles to the" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.124», "c/12", some 14⟩, rules := [{ kind := .procedure, who := "boundary", what := "run north-northeasterly 1.2 miles to hill summit", amt := "1.2 miles", scope := "Wild Horse Valley viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.124», "c/11", some 13⟩], quote := "Then north-northeasterly approximately 1.2 miles to the" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.124», "c/13", some 15⟩, rules := [{ kind := .procedure, who := "boundary", what := "run north-northwesterly 1.0 mile to beginning point", amt := "1.0 miles", scope := "Wild Horse Valley viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.124», "c/1", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.124», "c/12", some 14⟩], quote := "Then north-northwesterly approximately 1.0 miles to the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s9_125 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.125»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s9.125», "a", some 0⟩, rules := [{ kind := .definition, who := "viticultural area", what := "Fredericksburg in the Texas Hill Country", quote := "is “Fredericksburg in the Texas Hill Country.”" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.125», "b", some 1⟩, rules := [{ kind := .effect, who := "appropriate maps", what := "six specified 1:24,000 USGS topographic maps", scope := "Fredericksburg in the Texas Hill Country viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.125», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.125», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.125», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.125», "b/4", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.125», "b/5", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.125», "b/6", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.125», "c", some 8⟩], quote := "are six U.S.G.S. topographical maps of" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.125», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.125», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.125», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.125», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.125», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.125», "b/6", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.125», "c", some 8⟩, rules := [{ kind := .procedure, who := "boundary", what := "begin on U.S. Route 290 at Jung Road", scope := "Fredericksburg in the Texas Hill Country viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.125», "b/1", some 2⟩], quote := "The beginning point is on the Stonewall Quadrangle" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.125», "c/1", some 9⟩, rules := [{ kind := .procedure, who := "boundary", what := "proceed on Jung Road northwesterly across Pedernales River", scope := "Fredericksburg in the Texas Hill Country viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.125», "c", some 8⟩], quote := "boundary proceeds on Jung Road in a northwesterly" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.125», "c/2", some 10⟩, rules := [{ kind := .procedure, who := "boundary", what := "proceed northwesterly 1 mile along Jung Road", amt := "1 mile", scope := "Fredericksburg in the Texas Hill Country viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.125», "c/1", some 9⟩], quote := "Then northwesterly approximately 1 mile along Jung Road" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.125», "c/3", some 11⟩, rules := [{ kind := .procedure, who := "boundary", what := "proceed north 3.9 miles to Texas Ranch Road 2721", amt := "3.9 miles", scope := "Fredericksburg in the Texas Hill Country viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.125», "c/2", some 10⟩], quote := "Then north along Jung Road approximately 3.9 miles" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.125», "c/4", some 12⟩, rules := [{ kind := .procedure, who := "boundary", what := "proceed westerly 0.1 mile to Texas Ranch Road 1631", amt := "0.1 mile", scope := "Fredericksburg in the Texas Hill Country viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.125», "c/3", some 11⟩], quote := "Then westerly approximately .1 mile on Texas Ranch" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.125», "c/5", some 13⟩, rules := [{ kind := .procedure, who := "boundary", what := "proceed northeasterly 1 mile to 1,800-foot contour line", amt := "1 mile", scope := "Fredericksburg in the Texas Hill Country viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.125», "c/4", some 12⟩], quote := "Then northeasterly along Texas Ranch Road 1631" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.125», "c/6", some 14⟩, rules := [{ kind := .procedure, who := "boundary", what := "proceed northwesterly along 1,800-foot contour to State Route 16", scope := "Fredericksburg in the Texas Hill Country viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.125», "c/5", some 13⟩], quote := "Then northwesterly in a meandering manner along the" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.125», "c/7", some 15⟩, rules := [{ kind := .procedure, who := "boundary", what := "proceed westerly along 1,800-foot contour to State Route 965", scope := "Fredericksburg in the Texas Hill Country viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.125», "c/6", some 14⟩], quote := "Then in a generally westerly direction along the" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.125», "c/8", some 16⟩, rules := [{ kind := .procedure, who := "boundary", what := "follow 1,800-foot contour line south of Kordzik Hills", scope := "Fredericksburg in the Texas Hill Country viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.125», "c/7", some 15⟩], quote := "Then in a northwesterly and then generally a" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.125», "c/9", some 17⟩, rules := [{ kind := .procedure, who := "boundary", what := "follow 1,800-foot contour line to Loudon Road", scope := "Fredericksburg in the Texas Hill Country viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.125», "c/8", some 16⟩], quote := "Then continuing on the 1,800-foot contour line" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.125», "c/10", some 18⟩, rules := [{ kind := .procedure, who := "boundary", what := "follow 1,800-foot contour line to Hayden Ranch Road", scope := "Fredericksburg in the Texas Hill Country viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.125», "c/9", some 17⟩], quote := "Then continuing on the 1,800-foot contour line" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.125», "c/11", some 19⟩, rules := [{ kind := .procedure, who := "boundary", what := "proceed to and east on Road 2093 to Beverly Gold's Road", amt := "0.15 mile", scope := "Fredericksburg in the Texas Hill Country viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.125», "c/10", some 18⟩], quote := "Then 50 yards south on Hayden Ranch" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.125», "c/12", some 20⟩, rules := [{ kind := .procedure, who := "boundary", what := "proceed south 2.6 miles to Texas State Route 16", amt := "2.6 miles", scope := "Fredericksburg in the Texas Hill Country viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.125», "c/11", some 19⟩], quote := "Then approximately 2.6 miles south on Beverly" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.125», "c/13", some 21⟩, rules := [{ kind := .procedure, who := "boundary", what := "proceed northeast 1.5 miles to Bear Creek Road", amt := "1.5 miles", scope := "Fredericksburg in the Texas Hill Country viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.125», "c/12", some 20⟩], quote := "Then approximately 1.5 miles northeast on State" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.125», "c/14", some 22⟩, rules := [{ kind := .procedure, who := "boundary", what := "follow Bear Creek Road 1 mile to 1,700-foot contour", amt := "1 mile", scope := "Fredericksburg in the Texas Hill Country viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.125», "c/13", some 21⟩], quote := "Then approximately 1 mile in a southeasterly," }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.125», "c/15", some 23⟩, rules := [{ kind := .procedure, who := "boundary", what := "follow 1,700-foot contour easterly 10 miles to Road 1376", amt := "10 miles", scope := "Fredericksburg in the Texas Hill Country viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.125», "c/14", some 22⟩], quote := "Then in a generally easterly direction for approximately" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.125», "c/16", some 24⟩, rules := [{ kind := .procedure, who := "boundary", what := "proceed southeast 3.1 miles to Luckenbach Road", amt := "3.1 miles", scope := "Fredericksburg in the Texas Hill Country viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.125», "c/15", some 23⟩], quote := "Then approximately 3.1 miles southeast along Texas" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.125», "c/17", some 25⟩, rules := [{ kind := .procedure, who := "boundary", what := "follow Luckenbach Road 3.8 miles to U.S. Route 290", amt := "3.8 miles", scope := "Fredericksburg in the Texas Hill Country viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.125», "c/16", some 24⟩], quote := "Then approximately 1.3 miles in a generally" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.125», "c/18", some 26⟩, rules := [{ kind := .procedure, who := "boundary", what := "proceed west 0.2 mile to point of beginning", amt := "0.2 mile", scope := "Fredericksburg in the Texas Hill Country viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.125», "c", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.125», "c/17", some 25⟩], quote := "Then west approximately .2 mile on U.S." }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26] }
+
+noncomputable def c_s9_126 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.126»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s9.126», "a", some 0⟩, rules := [{ kind := .definition, who := "viticultural area", what := "Santa Clara Valley", quote := "is “Santa Clara Valley.”" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.126», "b", some 1⟩, rules := [{ kind := .effect, who := "approved maps", what := "25 specified 7.5-minute USGS quadrangle maps", scope := "Santa Clara Valley viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.126», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.126», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.126», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.126», "b/4", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.126», "b/5", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.126», "b/6", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.126», "b/7", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.126», "b/8", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.126», "b/9", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.126», "b/10", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.126», "b/11", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.126», "b/12", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.126», "b/13", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.126», "b/14", some 15⟩, ⟨UsLaw.Cfr.T27.«s9.126», "b/15", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.126», "b/16", some 17⟩, ⟨UsLaw.Cfr.T27.«s9.126», "b/17", some 18⟩, ⟨UsLaw.Cfr.T27.«s9.126», "b/18", some 19⟩, ⟨UsLaw.Cfr.T27.«s9.126», "b/19", some 20⟩, ⟨UsLaw.Cfr.T27.«s9.126», "b/20", some 21⟩, ⟨UsLaw.Cfr.T27.«s9.126», "b/21", some 22⟩, ⟨UsLaw.Cfr.T27.«s9.126», "b/22", some 23⟩, ⟨UsLaw.Cfr.T27.«s9.126», "b/23", some 24⟩, ⟨UsLaw.Cfr.T27.«s9.126», "b/24", some 25⟩, ⟨UsLaw.Cfr.T27.«s9.126», "b/25", some 26⟩, ⟨UsLaw.Cfr.T27.«s9.126», "c", some 27⟩], quote := "are 25 U.S.G.S. Quadrangle (7.5 Minute Series)" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.126», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.126», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.126», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.126», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.126», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.126», "b/6", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.126», "b/7", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.126», "b/8", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.126», "b/9", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.126», "b/10", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.126», "b/11", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.126», "b/12", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.126», "b/13", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.126», "b/14", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.126», "b/15", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.126», "b/16", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.126», "b/17", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.126», "b/18", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.126», "b/19", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.126», "b/20", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.126», "b/21", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.126», "b/22", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.126», "b/23", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.126», "b/24", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.126», "b/25", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.126», "c", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.126», "c/1", some 28⟩, rules := [{ kind := .procedure, who := "boundary", what := "begin at junction of Elephant Head and Pacheco Creeks", scope := "Santa Clara Valley viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.126», "b/18", some 19⟩], quote := "The beginning point is at the junction of" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.126», "c/2", some 29⟩, rules := [{ kind := .procedure, who := "boundary", what := "move northerly 1.2 miles to 600-foot contour line", amt := "1.2 miles", scope := "Santa Clara Valley viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.126», "c/1", some 28⟩], quote := "boundary moves in a northerly direction up Elephant" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.126», "c/3", some 30⟩, rules := [{ kind := .procedure, who := "boundary", what := "meander northwesterly 55 miles to Vargas Road", amt := "55 miles", scope := "Santa Clara Valley viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.126», "b/17", some 18⟩, ⟨UsLaw.Cfr.T27.«s9.126», "c/2", some 29⟩], quote := "meanders in a northwesterly direction along the" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.126», "c/4", some 31⟩, rules := [{ kind := .procedure, who := "boundary", what := "travel northwesterly 0.6 mile to Morrison Canyon Road", amt := "0.6 mile", scope := "Santa Clara Valley viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.126», "c/3", some 30⟩], quote := "travels in a northwesterly direction approx. .6" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.126», "c/5", some 32⟩, rules := [{ kind := .procedure, who := "boundary", what := "follow Morrison Canyon Road west 1.5 miles to Mission Boulevard", amt := "1.5 miles", scope := "Santa Clara Valley viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.126», "c/4", some 31⟩], quote := "follows Morrison Canyon Road west approx. 1.5" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.126», "c/6", some 33⟩, rules := [{ kind := .procedure, who := "boundary", what := "move northwest 0.6 mile on Mission Boulevard to Mowry Avenue", amt := "0.6 mile", scope := "Santa Clara Valley viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.126», "c/5", some 32⟩], quote := "moves northwest on Mission Boulevard (Highway 238)" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.126», "c/7", some 34⟩, rules := [{ kind := .procedure, who := "boundary", what := "go southwesterly 3.6 miles to Nimitz Freeway", amt := "3.6 miles", scope := "Santa Clara Valley viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.126», "b/16", some 17⟩, ⟨UsLaw.Cfr.T27.«s9.126», "c/6", some 33⟩], quote := "goes in a southwesterly direction on Mowry" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.126», "c/8", some 35⟩, rules := [{ kind := .procedure, who := "boundary", what := "move southeasterly 9 miles to Calaveras Boulevard", amt := "9 miles", scope := "Santa Clara Valley viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.126», "b/10", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.126», "c/7", some 34⟩], quote := "moves along the Nimitz Freeway (Highway 880)" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.126», "c/9", some 36⟩, rules := [{ kind := .procedure, who := "boundary", what := "follow Highway 237 westerly 7.2 miles to Bay Shore Freeway", amt := "7.2 miles", scope := "Santa Clara Valley viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.126», "b/15", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.126», "c/8", some 35⟩], quote := "follows Highway 237 in a westerly direction" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.126», "c/10", some 37⟩, rules := [{ kind := .procedure, who := "boundary", what := "follow Bay Shore Freeway northwest 6.5 miles to San Francisquito Creek", amt := "6.5 miles", scope := "Santa Clara Valley viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.126», "b/19", some 20⟩, ⟨UsLaw.Cfr.T27.«s9.126», "c/9", some 36⟩], quote := "follow Bay Shore Freeway (Highway 101) for" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.126», "c/11", some 38⟩, rules := [{ kind := .procedure, who := "boundary", what := "head west 7 miles along San Francisquito Creek to Los Trancos Creek", amt := "7 miles", scope := "Santa Clara Valley viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.126», "c/10", some 37⟩], quote := "heads west on San Francisquito Creek (Santa" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.126», "c/12", some 39⟩, rules := [{ kind := .procedure, who := "boundary", what := "travel south 4 miles along Los Trancos Creek to 600-foot contour", amt := "4 miles", scope := "Santa Clara Valley viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.126», "b/11", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.126», "c/11", some 38⟩], quote := "travels south approx. 4 miles along Los" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.126», "c/13", some 40⟩, rules := [{ kind := .procedure, who := "boundary", what := "move southeasterly 10 miles along 600-foot contour to Regnart Road", amt := "10 miles", scope := "Santa Clara Valley viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.126», "b/4", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.126», "c/12", some 39⟩], quote := "moves along the 600 foot elevation contour" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.126», "c/14", some 41⟩, rules := [{ kind := .procedure, who := "boundary", what := "go northeast 0.7 mile on Regnart Road to 400-foot contour", amt := "0.7 mile", scope := "Santa Clara Valley viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.126», "c/13", some 40⟩], quote := "goes northeast along Regnart Road, approx. .7" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.126», "c/15", some 42⟩, rules := [{ kind := .procedure, who := "boundary", what := "travel southeast 1.4 miles along 400-foot contour to north section line", amt := "1.4 miles", scope := "Santa Clara Valley viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.126», "c/14", some 41⟩], quote := "travels along the 400 foot elevation contour" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.126», "c/16", some 43⟩, rules := [{ kind := .procedure, who := "boundary", what := "go east 0.4 mile on section line to Saratoga Sunnyvale Road", amt := "0.4 mile", scope := "Santa Clara Valley viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.126», "c/15", some 42⟩], quote := "The boundary goes east on the section line" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.126», "c/17", some 44⟩, rules := [{ kind := .procedure, who := "boundary", what := "travel south 1 mile on Saratoga Sunnyvale Road to south section line", amt := "1 mile", scope := "Santa Clara Valley viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.126», "c/16", some 43⟩], quote := "travels south on Saratoga Sunnyvale Road (Highway" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.126», "c/18", some 45⟩, rules := [{ kind := .procedure, who := "boundary", what := "go west 0.75 mile on section line to 600-foot contour", amt := "0.75 mile", scope := "Santa Clara Valley viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.126», "c/17", some 44⟩], quote := "goes west on the section line approx. .75" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.126», "c/19", some 46⟩, rules := [{ kind := .procedure, who := "boundary", what := "follow 600-foot contour southeast 0.75 mile to Pierce Road", amt := "0.75 mile", scope := "Santa Clara Valley viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.126», "c/18", some 45⟩], quote := "follows the 600 foot elevation contour line" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.126», "c/20", some 47⟩, rules := [{ kind := .procedure, who := "boundary", what := "travel south 0.4 mile on Pierce Road to 800-foot contour", amt := "0.4 mile", scope := "Santa Clara Valley viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.126», "c/19", some 46⟩], quote := "travels south on Pierce Road approx. .4" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.126», "c/21", some 48⟩, rules := [{ kind := .procedure, who := "boundary", what := "run southeast 28 miles on 800-foot contour to east section line", amt := "28 miles", scope := "Santa Clara Valley viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.126», "b/13", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.126», "c/20", some 47⟩], quote := "runs southeast approx. 28 miles on the" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.126», "c/22", some 49⟩, rules := [{ kind := .procedure, who := "boundary", what := "go south 0.5 mile on section line to 800-foot contour", amt := "0.5 mile", scope := "Santa Clara Valley viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.126», "c/21", some 48⟩], quote := "goes south on the section line approx. .5" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.126», "c/23", some 50⟩, rules := [{ kind := .procedure, who := "boundary", what := "go southeast 2.7 miles along 800-foot contour to Hecker Pass Road", amt := "2.7 miles", scope := "Santa Clara Valley viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.126», "b/25", some 26⟩, ⟨UsLaw.Cfr.T27.«s9.126», "c/22", some 49⟩], quote := "goes southeast along the 800 foot elevation" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.126», "c/24", some 51⟩, rules := [{ kind := .procedure, who := "boundary", what := "go northeast 0.75 mile on Hecker Pass Road to 600-foot contour", amt := "0.75 mile", scope := "Santa Clara Valley viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.126», "c/23", some 50⟩], quote := "boundary goes northeast on Hecker Pass Road" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.126», "c/25", some 52⟩, rules := [{ kind := .procedure, who := "boundary", what := "travel southeast 7.3 miles along 600-foot contour to western section line", amt := "7.3 miles", scope := "Santa Clara Valley viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.126», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.126», "c/24", some 51⟩], quote := "travels southeast along the 600 foot elevation" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.126», "c/26", some 53⟩, rules := [{ kind := .procedure, who := "boundary", what := "follow south 1.9 miles along section line to south township line", amt := "1.9 miles", scope := "Santa Clara Valley viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.126», "c/25", some 52⟩], quote := "follows south along the section line approx. 1.9" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.126», "c/27", some 54⟩, rules := [{ kind := .procedure, who := "boundary", what := "move easterly 12.4 miles along township line to R5E/R6E intersection", amt := "12.4 miles", scope := "Santa Clara Valley viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.126», "b/24", some 25⟩, ⟨UsLaw.Cfr.T27.«s9.126», "c/26", some 53⟩], quote := "moves in an easterly direction along the township" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.126», "c/28", some 55⟩, rules := [{ kind := .procedure, who := "boundary", what := "go north 5.3 miles along R5E/R6E range line to Pacheco Creek", amt := "5.3 miles", scope := "Santa Clara Valley viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.126», "c/27", some 54⟩], quote := "goes north along R5E/R6E range line approx." }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.126», "c/29", some 56⟩, rules := [{ kind := .procedure, who := "boundary", what := "move northeast 0.5 mile along Pacheco Creek to beginning point", amt := "0.5 mile", scope := "Santa Clara Valley viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.126», "c/1", some 28⟩, ⟨UsLaw.Cfr.T27.«s9.126», "c/28", some 55⟩], quote := "moves northeast along Pacheco Creek approx. .5" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56] }
+
+noncomputable def c_s9_127 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.127»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s9.127», "a", some 0⟩, rules := [{ kind := .definition, who := "viticultural area", what := "Cayuga Lake", quote := "is “Cayuga Lake.”" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.127», "b", some 1⟩, rules := [{ kind := .effect, who := "appropriate map", what := "Elmira, New York; Pennsylvania (1962, revised 1978)", scope := "Cayuga Lake viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.127», "c", some 2⟩], quote := "is one U.S.G.S. map scaled 1:250,000, titled" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.127», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.127», "c/1", some 3⟩, rules := [{ kind := .procedure, who := "boundary", what := "commence at intersection of State Route 90 and State Route 5", scope := "Cayuga Lake viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.127», "b", some 1⟩], quote := "Commencing at the intersection of State Route 90" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.127», "c/2", some 4⟩, rules := [{ kind := .procedure, who := "boundary", what := "proceed south along State Route 90 past State Route 326", amt := "1 mile", scope := "Cayuga Lake viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.127», "c/1", some 3⟩], quote := "Then south along State Route 90 to" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.127», "c/3", some 5⟩, rules := [{ kind := .procedure, who := "boundary", what := "proceed south 0.75 mile until route becomes State Route 90", amt := "0.75 mile", scope := "Cayuga Lake viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.127», "c/2", some 4⟩], quote := "Then south along the primary, all-weather, hard" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.127», "c/4", some 6⟩, rules := [{ kind := .procedure, who := "boundary", what := "proceed south/southeast along State Route 90 to improved surface road", scope := "Cayuga Lake viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.127», "c/3", some 5⟩], quote := "Then south/southeast along State Route 90 until" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.127», "c/5", some 7⟩, rules := [{ kind := .procedure, who := "boundary", what := "proceed south 4 miles along road to State Route 34B", amt := "4 miles", scope := "Cayuga Lake viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.127», "c/4", some 6⟩], quote := "Then south along another light-duty, all-weather, hard" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.127», "c/6", some 8⟩, rules := [{ kind := .procedure, who := "boundary", what := "follow State Route 34B southeast to State Route 34", scope := "Cayuga Lake viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.127», "c/5", some 7⟩], quote := "Then follow State Route 34B in a" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.127», "c/7", some 9⟩, rules := [{ kind := .procedure, who := "boundary", what := "proceed south on State Route 34 to State Route 13", scope := "Cayuga Lake viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.127», "c/6", some 8⟩], quote := "Then south along State Route 34, until" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.127», "c/8", some 10⟩, rules := [{ kind := .procedure, who := "boundary", what := "proceed southwest 1.5 miles along State Routes 34/13 to Route 79", amt := "1.5 miles", scope := "Cayuga Lake viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.127», "c/7", some 9⟩], quote := "Then southwest along State Routes 34/13, approximately" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.127», "c/9", some 11⟩, rules := [{ kind := .procedure, who := "boundary", what := "proceed west 0.5 mile on State Route 79 to Route 96", amt := "0.5 mile", scope := "Cayuga Lake viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.127», "c/8", some 10⟩], quote := "Then west along State Route 79, approximately" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.127», "c/10", some 12⟩, rules := [{ kind := .procedure, who := "boundary", what := "follow State Route 96 northwest to State Routes 414 and 96A", scope := "Cayuga Lake viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.127», "c/9", some 11⟩], quote := "Then along State Route 96, in a" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.127», "c/11", some 13⟩, rules := [{ kind := .procedure, who := "boundary", what := "proceed north along State Routes 96/414 until they divide", amt := "2.5 miles", scope := "Cayuga Lake viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.127», "c/10", some 12⟩], quote := "Then north along State Routes 96/414, until" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.127», "c/12", some 14⟩, rules := [{ kind := .procedure, who := "boundary", what := "follow State Route 414 northeast to U.S. Route 20", scope := "Cayuga Lake viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.127», "c/11", some 13⟩], quote := "Then along State Route 414, in a" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.127», "c/13", some 15⟩, rules := [{ kind := .procedure, who := "boundary", what := "follow U.S. Route 20 northeast to State Routes 318, 89, 5", scope := "Cayuga Lake viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.127», "c/12", some 14⟩], quote := "Then along U.S. Route 20, in" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.127», "c/14", some 16⟩, rules := [{ kind := .procedure, who := "boundary", what := "follow U.S. Route 20/State Route 5 northeast to beginning point", scope := "Cayuga Lake viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.127», "c/1", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.127», "c/13", some 15⟩], quote := "Then along U.S. Route 20/State Route 5," }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s9_128 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.128»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s9.128», "a", some 0⟩, rules := [{ kind := .definition, who := "viticultural area", what := "Seneca Lake", quote := "is “Seneca Lake”." }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.128», "b", some 1⟩, rules := [{ kind := .effect, who := "boundary maps", what := "13 specified 1:24,000 USGS topographic maps", scope := "Seneca Lake viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.128», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.128», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.128», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.128», "b/4", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.128», "b/5", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.128», "b/6", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.128», "b/7", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.128», "b/8", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.128», "b/9", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.128», "b/10", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.128», "b/11", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.128», "b/12", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.128», "b/13", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.128», "c", some 15⟩], quote := "are 13 United States Geological Survey (USGS)" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.128», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.128», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.128», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.128», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.128», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.128», "b/6", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.128», "b/7", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.128», "b/8", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.128», "b/9", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.128», "b/10", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.128», "b/11", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.128», "b/12", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.128», "b/13", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.128», "c", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.128», "c/1", some 16⟩, rules := [{ kind := .procedure, who := "boundary", what := "follow canal south 0.2 miles from bridge to Glen Creek", amt := "0.2 miles", scope := "Seneca Lake viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.128», "b/1", some 2⟩], quote := "Beginning in the town of Watkins Glen at" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.128», "c/2", some 17⟩, rules := [{ kind := .procedure, who := "boundary", what := "follow Glen Creek upstream west to Van Zandt Hollow Road", scope := "Seneca Lake viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.128», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.128», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.128», "c/1", some 16⟩], quote := "Follow Glen Creek upstream (west), crossing onto the" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.128», "c/3", some 18⟩, rules := [{ kind := .procedure, who := "boundary", what := "proceed north on Van Zandt Hollow Road to Cross Road", scope := "Seneca Lake viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.128», "c/2", some 17⟩], quote := "Proceed north on Van Zandt Hollow Road to" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.128», "c/4", some 19⟩, rules := [{ kind := .procedure, who := "boundary", what := "continue north on Cross Road and Cretsley Road to Road 23", scope := "Seneca Lake viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.128», "b/4", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.128», "c/3", some 18⟩], quote := "Continue north on Cross Road, which changes to" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.128», "c/5", some 20⟩, rules := [{ kind := .procedure, who := "boundary", what := "proceed west 0.7 miles on County Road 23 to Pre-emption Road", amt := "0.7 miles", scope := "Seneca Lake viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.128», "c/4", some 19⟩], quote := "Proceed west approximately 0.7 miles on County" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.128», "c/6", some 21⟩, rules := [{ kind := .procedure, who := "boundary", what := "continue north 18 miles on Pre-emption Road to Keuka Lake Outlet", amt := "18 miles", scope := "Seneca Lake viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.128», "b/5", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.128», "b/6", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.128», "b/7", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.128», "c/5", some 20⟩], quote := "Then continue north on Pre-emption Road along the" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.128», "c/7", some 22⟩, rules := [{ kind := .procedure, who := "boundary", what := "follow light duty road across Keuka Outlet 0.3 miles to Outlet Road", amt := "0.3 miles", scope := "Seneca Lake viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.128», "c/6", some 21⟩], quote := "Follow the unnamed light duty road across the" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.128», "c/8", some 23⟩, rules := [{ kind := .procedure, who := "boundary", what := "follow Outlet Road west 0.6 miles to fork", amt := "0.6 miles", scope := "Seneca Lake viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.128», "c/7", some 22⟩], quote := "Follow Outlet Road west along the north bank" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.128», "c/9", some 24⟩, rules := [{ kind := .procedure, who := "boundary", what := "continue north 1 mile on Stiles Road to Pre-emption Road", amt := "1 mile", scope := "Seneca Lake viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.128», "c/8", some 23⟩], quote := "At the fork, continue north approximately 1 mile," }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.128», "c/10", some 25⟩, rules := [{ kind := .procedure, who := "boundary", what := "proceed north 14.6 miles on Pre-emption Road to County Road 4", amt := "14.6 miles", scope := "Seneca Lake viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.128», "b/8", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.128», "b/9", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.128», "c/9", some 24⟩], quote := "Then proceed north 14.6 miles on Pre-emption" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.128», "c/11", some 26⟩, rules := [{ kind := .procedure, who := "boundary", what := "continue west 4.5 miles on County Road 4 to Orleans Road", amt := "4.5 miles", scope := "Seneca Lake viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.128», "c/10", some 25⟩], quote := "Continue west approximately 4.5 miles on County" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.128», "c/12", some 27⟩, rules := [{ kind := .procedure, who := "boundary", what := "proceed north 2.1 miles on Orleans Road to Warner Corners", amt := "2.1 miles", scope := "Seneca Lake viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.128», "c/11", some 26⟩], quote := "Then proceed north on Orleans Road, which becomes" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.128», "c/13", some 28⟩, rules := [{ kind := .procedure, who := "boundary", what := "continue north 1.9 miles on Wheat Road to State Route 88", amt := "1.9 miles", scope := "Seneca Lake viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.128», "c/12", some 27⟩], quote := "Continue north from Warner Corners on Wheat Road" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.128», "c/14", some 29⟩, rules := [{ kind := .procedure, who := "boundary", what := "continue north 1.4 miles on State Route 88 to Route 96", amt := "1.4 miles", scope := "Seneca Lake viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.128», "c/13", some 28⟩], quote := "Continue north on State Route 88 approximately" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.128», "c/15", some 30⟩, rules := [{ kind := .procedure, who := "boundary", what := "continue east 10.4 miles on State Route 96 to Brewer Road", amt := "10.4 miles", scope := "Seneca Lake viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.128», "b/10", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.128», "c/14", some 29⟩], quote := "Continue east on State Route 96 approximately" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.128», "c/16", some 31⟩, rules := [{ kind := .procedure, who := "boundary", what := "follow Brewer Road south 1.8 miles to Route 20/Route 5", amt := "1.8 miles", scope := "Seneca Lake viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.128», "c/15", some 30⟩], quote := "Follow Brewer Road south approximately 1.8 miles" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.128», "c/17", some 32⟩, rules := [{ kind := .procedure, who := "boundary", what := "continue south 0.1 miles to Seneca River south bank", amt := "0.1 miles", scope := "Seneca Lake viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.128», "c/16", some 31⟩], quote := "At the intersection of Brewer Road and U.S." }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.128», "c/18", some 33⟩, rules := [{ kind := .procedure, who := "boundary", what := "follow Seneca River south bank east 0.1 miles to Kendig Creek", amt := "0.1 miles", scope := "Seneca Lake viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.128», "c/17", some 32⟩], quote := "Follow the south bank of the Seneca River" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.128», "c/19", some 34⟩, rules := [{ kind := .procedure, who := "boundary", what := "follow Kendig Creek south 3.3 miles to Yellow Tavern Road", amt := "3.3 miles", scope := "Seneca Lake viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.128», "b/11", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.128», "c/18", some 33⟩], quote := "Continue south following the Kendig Creek approximately 3.3" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.128», "c/20", some 35⟩, rules := [{ kind := .procedure, who := "boundary", what := "follow Yellow Tavern Road west 0.1 miles to Post Road", amt := "0.1 miles", scope := "Seneca Lake viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.128», "c/19", some 34⟩], quote := "Follow Yellow Tavern Road west approximately 0.1 miles," }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.128», "c/21", some 36⟩, rules := [{ kind := .procedure, who := "boundary", what := "follow Post Road south 1.4 miles to State Route 96A", amt := "1.4 miles", scope := "Seneca Lake viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.128», "c/20", some 35⟩], quote := "Follow Post Road south approximately 1.4 miles" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.128», "c/22", some 37⟩, rules := [{ kind := .procedure, who := "boundary", what := "follow State Route 96A south 17.5 miles to village of Lodi", amt := "17.5 miles", scope := "Seneca Lake viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.128», "b/6", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.128», "b/12", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.128», "b/13", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.128», "c/21", some 36⟩], quote := "Then follow State Route 96A south 17.5" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.128», "c/23", some 38⟩, rules := [{ kind := .procedure, who := "boundary", what := "continue south through Lodi onto Center Road-Country Road 137", scope := "Seneca Lake viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.128», "c/22", some 37⟩], quote := "In Lodi, continue south where State Route 96A" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.128», "c/24", some 39⟩, rules := [{ kind := .procedure, who := "boundary", what := "continue south 4.9 miles on Center Road to county line", amt := "4.9 miles", scope := "Seneca Lake viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.128», "c/23", some 38⟩], quote := "Continue south on Center Road-Country Road 137" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.128», "c/25", some 40⟩, rules := [{ kind := .procedure, who := "boundary", what := "proceed west 0.5 miles on county line to Logan Road", amt := "0.5 miles", scope := "Seneca Lake viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.128», "c/24", some 39⟩], quote := "Then proceed west 0.5 miles on the" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.128», "c/26", some 41⟩, rules := [{ kind := .procedure, who := "boundary", what := "proceed 8.6 miles south on Logan Road to Route 227", amt := "8.6 miles", scope := "Seneca Lake viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.128», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.128», "c/25", some 40⟩], quote := "Then proceed 8.6 miles south on Logan" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.128», "c/27", some 42⟩, rules := [{ kind := .procedure, who := "boundary", what := "proceed east 800 feet on Route 227 to Skyline Drive", amt := "800 feet", scope := "Seneca Lake viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.128», "c/26", some 41⟩], quote := "Then proceed approximately 800 feet east on" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.128», "c/28", some 43⟩, rules := [{ kind := .procedure, who := "boundary", what := "proceed south 2.5 miles on Skyline Drive to unnamed stream", amt := "2.5 miles", scope := "Seneca Lake viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.128», "c/27", some 42⟩], quote := "Then proceed south on Skyline Drive for 2.5" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.128», "c/29", some 44⟩, rules := [{ kind := .procedure, who := "boundary", what := "follow unnamed stream west 0.6 miles to State Route 414", amt := "0.6 miles", scope := "Seneca Lake viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.128», "c/28", some 43⟩], quote := "Follow the unnamed stream west approximately 0.6" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.128», "c/30", some 45⟩, rules := [{ kind := .procedure, who := "boundary", what := "continue west 0.5 miles on Route 414 to beginning point", amt := "0.5 miles", scope := "Seneca Lake viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.128», "c/1", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.128», "c/29", some 44⟩], quote := "Continue west on State Route 414 approximately" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45] }
+
+noncomputable def c_s9_129 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.129»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s9.129», "a", some 0⟩, rules := [{ kind := .definition, who := "“Arroyo Grande Valley”", what := "viticultural area name described in this section", quote := "viticultural area described in this section" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.129», "b", some 1⟩, rules := [{ kind := .effect, who := "four U.S.G.S. topographical maps", what := "appropriate maps for Arroyo Grande Valley boundary", amt := "4 maps", refs := [⟨UsLaw.Cfr.T27.«s9.129», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.129», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.129», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.129», "b/4", some 5⟩], quote := "appropriate maps for determining the boundary" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.129», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.129», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.129», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.129», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.129», "c", some 6⟩, rules := [{ kind := .effect, who := "Arroyo Grande Valley viticultural area", what := "located in San Luis Obispo County, California", scope := "San Luis Obispo County, CA", refs := [⟨UsLaw.Cfr.T27.«s9.129», "c/1", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.129», "c/2", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.129», "c/3", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.129», "c/4", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.129», "c/5", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.129», "c/6", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.129», "c/7", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.129», "c/8", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.129», "c/9", some 15⟩, ⟨UsLaw.Cfr.T27.«s9.129», "c/10", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.129», "c/11", some 17⟩, ⟨UsLaw.Cfr.T27.«s9.129», "c/12", some 18⟩, ⟨UsLaw.Cfr.T27.«s9.129», "c/13", some 19⟩, ⟨UsLaw.Cfr.T27.«s9.129», "c/14", some 20⟩, ⟨UsLaw.Cfr.T27.«s9.129», "c/15", some 21⟩, ⟨UsLaw.Cfr.T27.«s9.129», "c/16", some 22⟩, ⟨UsLaw.Cfr.T27.«s9.129», "c/17", some 23⟩, ⟨UsLaw.Cfr.T27.«s9.129», "c/18", some 24⟩, ⟨UsLaw.Cfr.T27.«s9.129», "c/19", some 25⟩, ⟨UsLaw.Cfr.T27.«s9.129», "c/20", some 26⟩, ⟨UsLaw.Cfr.T27.«s9.129», "c/21", some 27⟩, ⟨UsLaw.Cfr.T27.«s9.129», "c/22", some 28⟩, ⟨UsLaw.Cfr.T27.«s9.129», "c/23", some 29⟩, ⟨UsLaw.Cfr.T27.«s9.129», "c/24", some 30⟩, ⟨UsLaw.Cfr.T27.«s9.129», "c/25", some 31⟩, ⟨UsLaw.Cfr.T27.«s9.129», "c/26", some 32⟩, ⟨UsLaw.Cfr.T27.«s9.129», "c/27", some 33⟩, ⟨UsLaw.Cfr.T27.«s9.129», "c/28", some 34⟩, ⟨UsLaw.Cfr.T27.«s9.129», "c/29", some 35⟩, ⟨UsLaw.Cfr.T27.«s9.129», "c/30", some 36⟩, ⟨UsLaw.Cfr.T27.«s9.129», "c/31", some 37⟩, ⟨UsLaw.Cfr.T27.«s9.129», "c/32", some 38⟩, ⟨UsLaw.Cfr.T27.«s9.129», "c/33", some 39⟩], quote := "located in San Luis Obispo County" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.129», "c/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.129», "c/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.129», "c/3", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.129», "c/4", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.129», "c/5", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.129», "c/6", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.129», "c/7", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.129», "c/8", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.129», "c/9", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.129», "c/10", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.129», "c/11", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.129», "c/12", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.129», "c/13", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.129», "c/14", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.129», "c/15", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.129», "c/16", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.129», "c/17", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.129», "c/18", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.129», "c/19", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.129», "c/20", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.129», "c/21", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.129», "c/22", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.129», "c/23", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.129», "c/24", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.129», "c/25", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.129», "c/26", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.129», "c/27", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.129», "c/28", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.129», "c/29", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.129», "c/30", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.129», "c/31", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.129», "c/32", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.129», "c/33", some 39⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39] }
+
+noncomputable def c_s9_13 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.13»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s9.13», "a", some 0⟩, rules := [{ kind := .duty, who := "appropriate TTB officer", what := "acknowledge receipt of petition in letter within 30 days", when := "within 30 days of receipt", quote := "will acknowledge receipt of a submitted" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.13», "b", some 1⟩, rules := [{ kind := .duty, who := "appropriate TTB officer", what := "perform initial review to determine whether petition is perfected", quote := "will perform an initial review of" },
+        { kind := .duty, who := "appropriate TTB officer", what := "return non-perfected petition without prejudice to resubmission", cond := ["petition is not perfected"], quote := "will return it to the petitioner" },
+        { kind := .duty, who := "TTB", what := "decide whether to proceed with rulemaking and advise petitioner", cond := ["petition is perfected"], refs := [⟨UsLaw.Cfr.T27.«s9.14», "", none⟩], quote := "will decide whether to proceed with" },
+        { kind := .duty, who := "TTB", what := "advise petitioner of date of receipt of perfected petition", cond := ["TTB decides to proceed"], quote := "will advise the petitioner of the" },
+        { kind := .duty, who := "TTB", what := "advise petitioner of reasons for deciding not to proceed", cond := ["TTB decides not to proceed"], quote := "will advise the petitioner of the" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.13», "c", some 2⟩, rules := [{ kind := .duty, who := "TTB", what := "place notice of accepted petition on TTB website", when := "perfected petition accepted for rulemaking", quote := "will place a notice to that" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s479_89 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.89»,
+noncomputable def c_s9_130 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.130»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.89», "", none⟩, rules := [{ kind := .permission, who := "transferor", what := "transfer firearm to United States without transfer tax", quote := "firearm may be transferred to the" },
-        { kind := .duty, who := "transferor", what := "follow procedures in § 479.90", exc := ["relieved under other provisions of this part"], refs := [⟨UsLaw.Cfr.T27.«s479.90», "", none⟩], quote := "procedures for the transfer of a" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T27.«s9.130», "a", some 0⟩, rules := [{ kind := .definition, who := "“San Ysidro District”", what := "viticultural area name described in this section", quote := "viticultural area described in this section" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.130», "b", some 1⟩, rules := [{ kind := .effect, who := "four U.S.G.S. Quadrangle maps", what := "appropriate maps for San Ysidro District boundaries", amt := "4 maps", refs := [⟨UsLaw.Cfr.T27.«s9.130», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.130», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.130», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.130», "b/4", some 5⟩], quote := "appropriate maps for determining the boundaries" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.130», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.130», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.130», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.130», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.130», "c", some 6⟩, rules := [{ kind := .effect, who := "San Ysidro District viticultural area", what := "located in Santa Clara County, California", scope := "Santa Clara County, CA", refs := [⟨UsLaw.Cfr.T27.«s9.130», "c/1", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.130», "c/2", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.130», "c/3", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.130», "c/4", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.130», "c/5", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.130», "c/6", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.130», "c/7", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.130», "c/8", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.130», "c/9", some 15⟩, ⟨UsLaw.Cfr.T27.«s9.130», "c/10", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.130», "c/11", some 17⟩], quote := "located in Santa Clara County, California" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.130», "c/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.130», "c/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.130», "c/3", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.130», "c/4", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.130», "c/5", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.130», "c/6", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.130», "c/7", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.130», "c/8", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.130», "c/9", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.130», "c/10", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.130», "c/11", some 17⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
 
-noncomputable def c_s479_90 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.90»,
+noncomputable def c_s9_131 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.131»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.90», "a", some 0⟩, rules := [{ kind := .permission, who := "transferor", what := "transfer firearm without transfer tax", refs := [⟨UsLaw.Cfr.T27.«s479.90», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.90», "b", some 1⟩, rules := [{ kind := .duty, who := "transferor", what := "file Form 5 in duplicate", refs := [⟨UsLaw.Cfr.T27.«s479.90», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s479.85», "", none⟩], quote := "" },
-        { kind := .effect, who := "Director", what := "approve Form 5 effectuating transferee registration", quote := "" },
-        { kind := .duty, who := "transferor", what := "deliver approved Form 5 and firearm", when := "upon receipt of approved Form 5", quote := "" },
-        { kind := .prohibition, who := "transferor", what := "transfer firearm before application approved and returned", quote := "" },
-        { kind := .duty, who := "Director", what := "deny application if unlawful for transferee", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.90», "c", some 2⟩, rules := [{ kind := .duty, who := "transferor", what := "establish exempt status before making transfer", refs := [⟨UsLaw.Cfr.T27.«s479.90», "a", some 0⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T27.«s9.131», "a", some 0⟩, rules := [{ kind := .definition, who := "“Mt. Harlan”", what := "viticultural area name described in this section", quote := "viticultural area described in this section" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.131», "b", some 1⟩, rules := [{ kind := .effect, who := "two U.S.G.S. Quadrangle maps", what := "appropriate maps for Mt. Harlan boundaries", amt := "2 maps", refs := [⟨UsLaw.Cfr.T27.«s9.131», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.131», "b/2", some 3⟩], quote := "appropriate maps for determining the boundaries" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.131», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.131», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.131», "c/1", some 5⟩, rules := [{ kind := .effect, who := "Mt. Harlan viticultural area", what := "boundary description starting at unnamed 3,063′ peak", refs := [⟨UsLaw.Cfr.T27.«s9.131», "c/2", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.131», "c/3", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.131», "c/4", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.131», "c/5", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.131», "c/6", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.131», "c/7", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.131», "c/8", some 12⟩], quote := "The point of beginning is" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.131», "c/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.131», "c/3", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.131», "c/4", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.131», "c/5", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.131», "c/6", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.131», "c/7", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.131», "c/8", some 12⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
-noncomputable def c_s479_90a : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s479.90a»,
+noncomputable def c_s9_132 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.132»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s479.90a», "a", some 0⟩, rules := [{ kind := .permission, who := "executor", what := "possess decedent's registered firearm during probate", refs := [⟨UsLaw.Cfr.T27.«s479.11», "", none⟩], quote := "" },
-        { kind := .duty, who := "executor", what := "submit application to transfer firearm", when := "no later than close of probate", refs := [⟨UsLaw.Cfr.T27.«s479.90a», "c", some 2⟩], quote := "" },
-        { kind := .duty, who := "executor", what := "file ATF Form 5 for beneficiary", cond := ["transfer is to a beneficiary"], refs := [⟨UsLaw.Cfr.T27.«s479.90», "", none⟩, ⟨UsLaw.Cfr.T27.«s479.90a», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.90a», "b", some 1⟩, rules := [{ kind := .duty, who := "executor", what := "file ATF Form 4 for nonbeneficiary", cond := ["no beneficiaries or wish not possess"], refs := [⟨UsLaw.Cfr.T27.«s479.84», "", none⟩, ⟨UsLaw.Cfr.T27.«s479.90a», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s479.90a», "c", some 2⟩, rules := [{ kind := .duty, who := "executor", what := "submit appointment and probate documentation with application", quote := "" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T27.«s9.132», "a", some 0⟩, rules := [{ kind := .definition, who := "“Rouge Valley”", what := "viticultural area name described in this section", quote := "viticultural area described in this section" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.132», "b", some 1⟩, rules := [{ kind := .effect, who := "one U.S.G.S. map titled “Medford”", what := "appropriate map for Rogue Valley boundaries", amt := "1 map", quote := "appropriate map for determining the boundaries" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.132», "c", some 2⟩, rules := [{ kind := .effect, who := "Rogue Valley viticultural area", what := "located within Jackson and Josephine Counties, Oregon", scope := "Jackson and Josephine Counties, OR", refs := [⟨UsLaw.Cfr.T27.«s9.132», "c/1", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.132», "c/2", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.132», "c/3", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.132», "c/4", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.132», "c/5", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.132», "c/6", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.132», "c/7", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.132», "c/8", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.132», "c/9", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.132», "c/10", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.132», "c/11", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.132», "c/12", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.132», "c/13", some 15⟩, ⟨UsLaw.Cfr.T27.«s9.132», "c/14", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.132», "c/15", some 17⟩, ⟨UsLaw.Cfr.T27.«s9.132», "c/16", some 18⟩, ⟨UsLaw.Cfr.T27.«s9.132», "c/17", some 19⟩, ⟨UsLaw.Cfr.T27.«s9.132», "c/18", some 20⟩, ⟨UsLaw.Cfr.T27.«s9.132», "c/19", some 21⟩, ⟨UsLaw.Cfr.T27.«s9.132», "c/20", some 22⟩, ⟨UsLaw.Cfr.T27.«s9.132», "c/21", some 23⟩, ⟨UsLaw.Cfr.T27.«s9.132», "c/22", some 24⟩, ⟨UsLaw.Cfr.T27.«s9.132», "c/23", some 25⟩, ⟨UsLaw.Cfr.T27.«s9.132», "c/24", some 26⟩, ⟨UsLaw.Cfr.T27.«s9.132», "c/25", some 27⟩, ⟨UsLaw.Cfr.T27.«s9.132», "c/26", some 28⟩, ⟨UsLaw.Cfr.T27.«s9.132», "c/27", some 29⟩], quote := "located entirely within Jackson and Josephine" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.132», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.132», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.132», "c/3", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.132», "c/4", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.132», "c/5", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.132», "c/6", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.132», "c/7", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.132», "c/8", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.132», "c/9", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.132», "c/10", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.132», "c/11", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.132», "c/12", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.132», "c/13", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.132», "c/14", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.132», "c/15", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.132», "c/16", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.132», "c/17", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.132», "c/18", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.132», "c/19", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.132», "c/20", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.132», "c/21", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.132», "c/22", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.132», "c/23", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.132», "c/24", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.132», "c/25", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.132», "c/26", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.132», "c/27", some 29⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29] }
 
-noncomputable def all : List Coverage := [c_s478_142, c_s478_143, c_s478_145, c_s478_146, c_s478_147, c_s478_148, c_s478_149, c_s478_150, c_s478_151, c_s478_152, c_s478_171, c_s478_54, c_s478_55, c_s478_56, c_s478_57, c_s478_58, c_s478_59, c_s478_60, c_s478_71, c_s478_72, c_s478_73, c_s478_74, c_s478_75, c_s478_76, c_s478_77, c_s478_78, c_s478_91, c_s478_92, c_s478_93, c_s478_94, c_s478_95, c_s478_96, c_s478_97, c_s478_98, c_s478_99, c_s479_1, c_s479_101, c_s479_102, c_s479_103, c_s479_104, c_s479_105, c_s479_11, c_s479_111, c_s479_112, c_s479_113, c_s479_114, c_s479_115, c_s479_116, c_s479_117, c_s479_118, c_s479_119, c_s479_120, c_s479_121, c_s479_122, c_s479_131, c_s479_141, c_s479_142, c_s479_151, c_s479_152, c_s479_161, c_s479_162, c_s479_163, c_s479_171, c_s479_172, c_s479_181, c_s479_182, c_s479_191, c_s479_192, c_s479_193, c_s479_21, c_s479_22, c_s479_23, c_s479_24, c_s479_25, c_s479_26, c_s479_31, c_s479_32, c_s479_32a, c_s479_33, c_s479_34, c_s479_35, c_s479_36, c_s479_37, c_s479_38, c_s479_39, c_s479_40, c_s479_41, c_s479_42, c_s479_43, c_s479_44, c_s479_45, c_s479_46, c_s479_47, c_s479_48, c_s479_49, c_s479_50, c_s479_51, c_s479_52, c_s479_61, c_s479_62, c_s479_63, c_s479_64, c_s479_65, c_s479_66, c_s479_67, c_s479_68, c_s479_69, c_s479_70, c_s479_71, c_s479_81, c_s479_82, c_s479_83, c_s479_84, c_s479_85, c_s479_86, c_s479_87, c_s479_88, c_s479_89, c_s479_90, c_s479_90a]
+noncomputable def c_s9_133 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.133»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s9.133», "a", some 0⟩, rules := [{ kind := .definition, who := "“Rutherford”", what := "viticultural area name described in this section", quote := "viticultural area described in this section" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.133», "b", some 1⟩, rules := [{ kind := .effect, who := "two U.S.G.S. topographical maps", what := "appropriate maps for Rutherford boundary", amt := "2 maps", refs := [⟨UsLaw.Cfr.T27.«s9.133», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.133», "b/2", some 3⟩], quote := "appropriate maps for determining the boundary" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.133», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.133», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.133», "c", some 4⟩, rules := [{ kind := .effect, who := "Rutherford viticultural area", what := "located in Napa County in California", scope := "Napa County, CA", refs := [⟨UsLaw.Cfr.T27.«s9.133», "c/1", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.133», "c/2", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.133», "c/3", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.133», "c/4", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.133», "c/5", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.133», "c/6", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.133», "c/7", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.133», "c/8", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.133», "c/9", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.133», "c/10", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.133», "c/11", some 15⟩, ⟨UsLaw.Cfr.T27.«s9.133», "c/12", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.133», "c/13", some 17⟩, ⟨UsLaw.Cfr.T27.«s9.133», "c/14", some 18⟩, ⟨UsLaw.Cfr.T27.«s9.133», "c/15", some 19⟩], quote := "located in Napa County in the State" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.133», "c/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.133», "c/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.133», "c/3", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.133», "c/4", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.133», "c/5", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.133», "c/6", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.133», "c/7", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.133», "c/8", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.133», "c/9", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.133», "c/10", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.133», "c/11", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.133», "c/12", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.133», "c/13", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.133», "c/14", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.133», "c/15", some 19⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
+
+noncomputable def c_s9_134 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.134»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s9.134», "a", some 0⟩, rules := [{ kind := .definition, who := "“Oakville”", what := "viticultural area name", quote := "is “Oakville.”" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.134», "b", some 1⟩, rules := [{ kind := .effect, who := "Oakville viticultural area boundary maps", what := "approved U.S.G.S. 7.5 minute series topographical maps", quote := "The appropriate maps for determining" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.134», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.134», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.134», "c", some 4⟩, rules := [{ kind := .effect, who := "Oakville viticultural area", what := "boundary description", scope := "Napa County, California", quote := "located in Napa County in the State" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.134», "c/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.134», "c/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.134», "c/3", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.134», "c/4", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.134», "c/5", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.134», "c/6", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.134», "c/7", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.134», "c/8", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.134», "c/9", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.134», "c/10", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.134», "c/11", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.134», "c/12", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.134», "c/13", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.134», "c/14", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.134», "c/15", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.134», "c/16", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.134», "c/17", some 21⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
+
+noncomputable def c_s9_135 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.135»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s9.135», "a", some 0⟩, rules := [{ kind := .definition, who := "“Virginia's Eastern Shore”", what := "viticultural area name", quote := "is “Virginia's Eastern Shore.”" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.135», "b", some 1⟩, rules := [{ kind := .effect, who := "Virginia's Eastern Shore viticultural area boundary maps", what := "approved 3 U.S.G.S. Quadrangle maps", quote := "The appropriate maps for determining" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.135», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.135», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.135», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.135», "c", some 5⟩, rules := [{ kind := .effect, who := "Virginia's Eastern Shore viticultural area", what := "boundary description", scope := "Accomack and Northampton counties, Virginia", quote := "located in Accomack and Northampton" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.135», "c/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.135», "c/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.135», "c/3", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.135», "c/4", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.135», "c/5", some 10⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s9_136 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.136»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s9.136», "a", some 0⟩, rules := [{ kind := .definition, who := "“Texas Hill Country”", what := "viticultural area name", quote := "is “Texas Hill Country.”" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.136», "b", some 1⟩, rules := [{ kind := .effect, who := "Texas Hill Country viticultural area boundary maps", what := "approved 7 U.S.G.S. maps", quote := "The appropriate maps for determining" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.136», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.136», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.136», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.136», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.136», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.136», "b/6", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.136», "b/7", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.136», "c", some 9⟩, rules := [{ kind := .effect, who := "Texas Hill Country viticultural area", what := "boundary description", scope := "specified counties in Texas", quote := "located in portions of McCulloch" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.136», "c/1", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.136», "c/2", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.136», "c/3", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.136», "c/4", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.136», "c/5", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.136», "c/6", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.136», "c/7", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.136», "c/8", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.136», "c/9", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.136», "c/10", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.136», "c/11", some 20⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
+
+noncomputable def c_s9_137 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.137»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s9.137», "a", some 0⟩, rules := [{ kind := .definition, who := "“Grand Valley”", what := "viticultural area name", quote := "is “Grand Valley.”" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.137», "b", some 1⟩, rules := [{ kind := .effect, who := "Grand Valley viticultural area boundary maps", what := "approved six U.S.G.S. topographical maps", quote := "The appropriate maps for determining" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.137», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.137», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.137», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.137», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.137», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.137», "b/6", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.137», "c", some 8⟩, rules := [{ kind := .effect, who := "Grand Valley viticultural area", what := "boundary description", scope := "Mesa County, Colorado", quote := "located entirely within Mesa County" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.137», "c/1", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.137», "c/2", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.137», "c/3", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.137», "c/4", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.137», "c/5", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.137», "c/6", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.137», "c/7", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.137», "c/8", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.137», "c/9", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.137», "c/10", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.137», "c/11", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.137», "c/12", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.137», "c/13", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.137», "c/14", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.137», "c/15", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.137», "c/16", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.137», "c/17", some 25⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
+
+noncomputable def c_s9_138 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.138»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s9.138», "a", some 0⟩, rules := [{ kind := .definition, who := "“Benmore Valley”", what := "viticultural area name", quote := "is “Benmore Valley.”" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.138», "b", some 1⟩, rules := [{ kind := .effect, who := "Benmore Valley viticultural area boundary maps", what := "approved two U.S.G.S. maps", quote := "The appropriate maps for determining" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.138», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.138», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.138», "c", some 4⟩, rules := [{ kind := .effect, who := "Benmore Valley viticultural area", what := "boundary description", scope := "Lake County, California", quote := "located in the southwest corner" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.138», "c/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.138», "c/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.138», "c/3", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.138», "c/4", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.138», "c/5", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.138», "c/6", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.138», "c/7", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.138», "c/8", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.138», "c/9", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.138», "c/10", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.138», "c/11", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.138», "c/12", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.138», "c/13", some 17⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s9_139 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.139»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s9.139», "a", some 0⟩, rules := [{ kind := .definition, who := "“Santa Lucia Highlands”", what := "viticultural area name", quote := "is “Santa Lucia Highlands.”" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.139», "b", some 1⟩, rules := [{ kind := .effect, who := "Santa Lucia Highlands viticultural area boundary maps", what := "approved 7 U.S.G.S. Quadrangle maps", quote := "The appropriate maps for determining" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.139», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.139», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.139», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.139», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.139», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.139», "b/6", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.139», "b/7", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.139», "c", some 9⟩, rules := [{ kind := .effect, who := "Santa Lucia Highlands viticultural area", what := "boundary description", scope := "Monterey County, California", quote := "located in Monterey County, California." }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.139», "c/1", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.139», "c/2", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.139», "c/3", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.139», "c/4", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.139», "c/5", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.139», "c/6", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.139», "c/7", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.139», "c/8", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.139», "c/9", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.139», "c/10", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.139», "c/11", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.139», "c/12", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.139», "c/13", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.139», "c/14", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.139», "c/15", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.139», "c/16", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.139», "c/17", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.139», "c/18", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.139», "c/19", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.139», "c/20", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.139», "c/21", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.139», "c/22", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.139», "c/23", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.139», "c/24", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.139», "c/25", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.139», "c/26", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.139», "c/27", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.139», "c/28", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.139», "c/29", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.139», "c/30", some 39⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39] }
+
+noncomputable def c_s9_14 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.14»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s9.14», "a", some 0⟩, rules := [{ kind := .duty, who := "TTB", what := "publish NPRM in Federal Register to solicit public comments", cond := ["rulemaking determined appropriate"], quote := "will prepare and publish a notice" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.14», "b", some 1⟩, rules := [{ kind := .duty, who := "TTB", what := "review comments and relevant information and take action", when := "following NPRM comment period", quote := "will review any submitted comments and" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.14», "b/1", some 2⟩, rules := [{ kind := .permission, who := "TTB", what := "prepare final rule adopting proposed AVA action", quote := "Prepare a final rule for publication" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.14», "b/2", some 3⟩, rules := [{ kind := .permission, who := "TTB", what := "prepare notice withdrawing proposal and stating at least one reason", quote := "Prepare a notice for publication in" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.14», "b/2/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.14», "b/2/ii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.14», "b/2/iii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.14», "b/3", some 7⟩, rules := [{ kind := .permission, who := "TTB", what := "prepare new NPRM setting forth modified AVA action", quote := "Prepare a new NPRM for publication" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.14», "b/4", some 8⟩, rules := [{ kind := .permission, who := "TTB", what := "take any other appropriate action authorized by law", quote := "Take any other action deemed appropriate" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s9_140 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.140»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s9.140», "a", some 0⟩, rules := [{ kind := .definition, who := "Atlas Peak", what := "viticultural area described in this section", quote := "is “Atlas Peak.”" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.140», "b", some 1⟩, rules := [{ kind := .effect, who := "approved maps", what := "two U.S.G.S. maps for determining Atlas Peak boundaries", refs := [⟨UsLaw.Cfr.T27.«s9.140», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.140», "b/2", some 3⟩], quote := "maps of determining the boundaries" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.140», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.140», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.140», "c", some 4⟩, rules := [{ kind := .effect, who := "Atlas Peak boundary", what := "located in Napa County within Napa Valley viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.140», "c/1", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.140», "c/2", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.140», "c/3", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.140», "c/4", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.140», "c/5", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.140», "c/6", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.140», "c/7", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.140», "c/8", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.140», "c/9", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.140», "c/10", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.140», "c/11", some 15⟩, ⟨UsLaw.Cfr.T27.«s9.140», "c/12", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.140», "c/13", some 17⟩], quote := "located in Napa County, California." }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.140», "c/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.140», "c/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.140», "c/3", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.140», "c/4", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.140», "c/5", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.140», "c/6", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.140», "c/7", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.140», "c/8", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.140», "c/9", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.140», "c/10", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.140», "c/11", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.140», "c/12", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.140», "c/13", some 17⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s9_141 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.141»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s9.141», "a", some 0⟩, rules := [{ kind := .definition, who := "Escondido Valley", what := "viticultural area described in this section", quote := "is “Escondido Valley.”" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.141», "b", some 1⟩, rules := [{ kind := .effect, who := "approved map", what := "Fort Stockton USGS map for determining boundaries", quote := "appropriate map for determining the boundaries" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.141», "c", some 2⟩, rules := [{ kind := .effect, who := "Escondido Valley boundary", what := "located in Pecos County, Texas", refs := [⟨UsLaw.Cfr.T27.«s9.141», "c/1", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.141», "c/2", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.141», "c/3", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.141», "c/4", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.141», "c/5", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.141», "c/6", some 8⟩], quote := "located in Pecos County, Texas." }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.141», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.141», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.141», "c/3", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.141», "c/4", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.141», "c/5", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.141», "c/6", some 8⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s9_142 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.142»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s9.142», "a", some 0⟩, rules := [{ kind := .definition, who := "Bennett Valley", what := "viticultural area described in this section", quote := "is “Bennett Valley”." }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.142», "b", some 1⟩, rules := [{ kind := .effect, who := "approved maps", what := "four 1:24,000 scale USGS topographic maps", refs := [⟨UsLaw.Cfr.T27.«s9.142», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.142», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.142», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.142», "b/4", some 5⟩], quote := "four 1:24,000 scale USGS topographic maps." }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.142», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.142», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.142», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.142», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.142», "c", some 6⟩, rules := [{ kind := .effect, who := "Bennett Valley boundary", what := "entirely within Sonoma County, California", refs := [⟨UsLaw.Cfr.T27.«s9.142», "c/1", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.142», "c/2", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.142», "c/3", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.142», "c/4", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.142», "c/5", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.142», "c/6", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.142», "c/7", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.142», "c/8", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.142», "c/9", some 15⟩, ⟨UsLaw.Cfr.T27.«s9.142», "c/10", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.142», "c/11", some 17⟩, ⟨UsLaw.Cfr.T27.«s9.142», "c/12", some 18⟩], quote := "entirely within Sonoma County, California," }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.142», "c/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.142», "c/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.142», "c/3", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.142», "c/4", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.142», "c/5", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.142», "c/6", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.142», "c/7", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.142», "c/8", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.142», "c/9", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.142», "c/10", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.142», "c/11", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.142», "c/12", some 18⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
+
+noncomputable def c_s9_143 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.143»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s9.143», "a", some 0⟩, rules := [{ kind := .definition, who := "Spring Mountain District", what := "viticultural area described in this section", quote := "is “Spring Mountain District.”" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.143», "b", some 1⟩, rules := [{ kind := .effect, who := "approved maps", what := "four USGS 7.5 minute series topographical maps", refs := [⟨UsLaw.Cfr.T27.«s9.143», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.143», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.143», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.143», "b/4", some 5⟩], quote := "four U.S.G.S. 7.5 minute series topographical" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.143», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.143», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.143», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.143», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.143», "c", some 6⟩, rules := [{ kind := .effect, who := "Spring Mountain District boundary", what := "located in Napa County within Napa Valley viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.143», "c/1", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.143», "c/2", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.143», "c/3", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.143», "c/4", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.143», "c/5", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.143», "c/6", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.143», "c/7", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.143», "c/8", some 14⟩], quote := "located in Napa County, California," }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.143», "c/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.143», "c/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.143», "c/3", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.143», "c/4", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.143», "c/5", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.143», "c/6", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.143», "c/7", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.143», "c/8", some 14⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s9_144 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.144»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s9.144», "a", some 0⟩, rules := [{ kind := .definition, who := "Texas High Plains", what := "viticultural area described in this section", quote := "is “Texas High Plains.”" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.144», "b", some 1⟩, rules := [{ kind := .effect, who := "approved maps", what := "six USGS topographical maps of 1:250,000 scale", refs := [⟨UsLaw.Cfr.T27.«s9.144», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.144», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.144», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.144», "b/4", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.144», "b/5", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.144», "b/6", some 7⟩], quote := "six U.S.G.S. topographical maps of the" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.144», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.144», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.144», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.144», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.144», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.144», "b/6", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.144», "c", some 8⟩, rules := [{ kind := .effect, who := "Texas High Plains boundary", what := "located in listed 24 counties in Texas", refs := [⟨UsLaw.Cfr.T27.«s9.144», "c/1", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.144», "c/2", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.144», "c/3", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.144», "c/4", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.144», "c/5", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.144», "c/6", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.144», "c/7", some 15⟩], quote := "located in Armstrong, Bailey, Borden," }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.144», "c/1", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.144», "c/2", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.144», "c/3", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.144», "c/4", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.144», "c/5", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.144», "c/6", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.144», "c/7", some 15⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s9_145 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.145»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s9.145», "a", some 0⟩, rules := [{ kind := .definition, who := "Dunnigan Hills", what := "viticultural area described in this section", quote := "is “Dunnigan Hills.”" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.145», "b", some 1⟩, rules := [{ kind := .effect, who := "approved maps", what := "three USGS 15 minute series topographical maps", refs := [⟨UsLaw.Cfr.T27.«s9.145», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.145», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.145», "b/3", some 4⟩], quote := "three U.S.G.S. 15 minute series topographical" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.145», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.145», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.145», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.145», "c", some 5⟩, rules := [{ kind := .effect, who := "Dunnigan Hills boundary", what := "located in Yolo County, California", refs := [⟨UsLaw.Cfr.T27.«s9.145», "c/1", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.145», "c/2", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.145», "c/3", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.145», "c/4", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.145», "c/5", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.145», "c/6", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.145», "c/7", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.145», "c/8", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.145», "c/9", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.145», "c/10", some 15⟩, ⟨UsLaw.Cfr.T27.«s9.145», "c/11", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.145», "c/12", some 17⟩, ⟨UsLaw.Cfr.T27.«s9.145», "c/13", some 18⟩, ⟨UsLaw.Cfr.T27.«s9.145», "c/14", some 19⟩, ⟨UsLaw.Cfr.T27.«s9.145», "c/15", some 20⟩, ⟨UsLaw.Cfr.T27.«s9.145», "c/16", some 21⟩], quote := "located in Yolo County, California." }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.145», "c/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.145», "c/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.145», "c/3", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.145», "c/4", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.145», "c/5", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.145», "c/6", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.145», "c/7", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.145», "c/8", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.145», "c/9", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.145», "c/10", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.145», "c/11", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.145», "c/12", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.145», "c/13", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.145», "c/14", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.145», "c/15", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.145», "c/16", some 21⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
+
+noncomputable def c_s9_146 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.146»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s9.146», "a", some 0⟩, rules := [{ kind := .definition, who := "Lake Wisconsin", what := "viticultural area described in this section", quote := "is “Lake Wisconsin.”" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.146», "b", some 1⟩, rules := [{ kind := .effect, who := "approved maps", what := "two USGS 7.5 minute series topographical maps", refs := [⟨UsLaw.Cfr.T27.«s9.146», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.146», "b/2", some 3⟩], quote := "two U.S.G.S. 7.5 minute series topographical" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.146», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.146», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.146», "c", some 4⟩, rules := [{ kind := .effect, who := "Lake Wisconsin boundary", what := "located in Columbia and Dane Counties, Wisconsin", refs := [⟨UsLaw.Cfr.T27.«s9.146», "c/1", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.146», "c/2", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.146», "c/3", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.146», "c/4", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.146», "c/5", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.146», "c/6", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.146», "c/7", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.146», "c/8", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.146», "c/9", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.146», "c/10", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.146», "c/11", some 15⟩, ⟨UsLaw.Cfr.T27.«s9.146», "c/12", some 16⟩], quote := "located in Columbia and Dane Counties," }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.146», "c/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.146», "c/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.146», "c/3", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.146», "c/4", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.146», "c/5", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.146», "c/6", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.146», "c/7", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.146», "c/8", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.146», "c/9", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.146», "c/10", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.146», "c/11", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.146», "c/12", some 16⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s9_147 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.147»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s9.147», "a", some 0⟩, rules := [{ kind := .definition, who := "Hames Valley", what := "viticultural area described in this section", quote := "is “Hames Valley.”" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.147», "b", some 1⟩, rules := [{ kind := .effect, who := "approved maps", what := "Bradley Quadrangle California USGS map", quote := "one U.S.G.S. 15 minute series topographical" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.147», "c", some 2⟩, rules := [{ kind := .effect, who := "Hames Valley boundary", what := "located in southern Monterey County, California", refs := [⟨UsLaw.Cfr.T27.«s9.147», "c/1", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.147», "c/2", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.147», "c/3", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.147», "c/4", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.147», "c/5", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.147», "c/6", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.147», "c/7", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.147», "c/8", some 10⟩], quote := "located in southern Monterey County in" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.147», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.147», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.147», "c/3", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.147», "c/4", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.147», "c/5", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.147», "c/6", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.147», "c/7", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.147», "c/8", some 10⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s9_148 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.148»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s9.148», "a", some 0⟩, rules := [{ kind := .definition, who := "Seiad Valley", what := "viticultural area described in this section", quote := "is “Seiad Valley.”" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.148», "b", some 1⟩, rules := [{ kind := .effect, who := "approved map", what := "Seiad Valley Calif. USGS map", quote := "a U.S.G.S. 7.5 minute series" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.148», "c", some 2⟩, rules := [{ kind := .effect, who := "Seiad Valley boundary", what := "located in Siskiyou County, California", refs := [⟨UsLaw.Cfr.T27.«s9.148», "c/1", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.148», "c/2", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.148», "c/3", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.148», "c/4", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.148», "c/5", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.148», "c/6", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.148», "c/7", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.148», "c/8", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.148», "c/9", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.148», "c/10", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.148», "c/11", some 13⟩], quote := "located in Siskiyou County, California." }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.148», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.148», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.148», "c/3", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.148», "c/4", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.148», "c/5", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.148», "c/6", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.148», "c/7", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.148», "c/8", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.148», "c/9", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.148», "c/10", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.148», "c/11", some 13⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s9_149 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.149»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s9.149», "a", some 0⟩, rules := [{ kind := .definition, who := "“St. Helena”", what := "viticultural area described in this section", quote := "viticultural area described in this section" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.149», "b", some 1⟩, rules := [{ kind := .effect, who := "appropriate maps", what := "three specified USGS 7.5 minute series topographical maps", refs := [⟨UsLaw.Cfr.T27.«s9.149», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.149», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.149», "b/3", some 4⟩], quote := "appropriate maps for determining the boundary" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.149», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.149», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.149», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.149», "c", some 5⟩, rules := [{ kind := .effect, who := "St. Helena viticultural area", what := "Napa County, California, bounded as specified", refs := [⟨UsLaw.Cfr.T27.«s9.149», "c/1", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.149», "c/2", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.149», "c/3", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.149», "c/4", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.149», "c/5", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.149», "c/6", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.149», "c/7", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.149», "c/8", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.149», "c/9", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.149», "c/10", some 15⟩, ⟨UsLaw.Cfr.T27.«s9.149», "c/11", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.149», "c/12", some 17⟩, ⟨UsLaw.Cfr.T27.«s9.149», "c/13", some 18⟩, ⟨UsLaw.Cfr.T27.«s9.149», "c/14", some 19⟩, ⟨UsLaw.Cfr.T27.«s9.149», "c/15", some 20⟩, ⟨UsLaw.Cfr.T27.«s9.149», "c/16", some 21⟩, ⟨UsLaw.Cfr.T27.«s9.149», "c/17", some 22⟩, ⟨UsLaw.Cfr.T27.«s9.149», "c/18", some 23⟩], quote := "located in Napa County in the State" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.149», "c/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.149», "c/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.149», "c/3", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.149», "c/4", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.149», "c/5", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.149», "c/6", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.149», "c/7", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.149», "c/8", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.149», "c/9", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.149», "c/10", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.149», "c/11", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.149», "c/12", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.149», "c/13", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.149», "c/14", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.149», "c/15", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.149», "c/16", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.149», "c/17", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.149», "c/18", some 23⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
+
+noncomputable def c_s9_150 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.150»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s9.150», "a", some 0⟩, rules := [{ kind := .definition, who := "“Cucamonga Valley”", what := "viticultural area described in this section", quote := "viticultural area described in this section" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.150», "b", some 1⟩, rules := [{ kind := .effect, who := "appropriate maps", what := "ten specified USGS 7.5 minute series topographical maps", refs := [⟨UsLaw.Cfr.T27.«s9.150», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.150», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.150», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.150», "b/4", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.150», "b/5", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.150», "b/6", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.150», "b/7", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.150», "b/8", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.150», "b/9", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.150», "b/10", some 11⟩], quote := "appropriate maps for determining the boundary" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.150», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.150», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.150», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.150», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.150», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.150», "b/6", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.150», "b/7", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.150», "b/8", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.150», "b/9", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.150», "b/10", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.150», "c", some 12⟩, rules := [{ kind := .effect, who := "Cucamonga Valley viticultural area", what := "San Bernardino and Riverside Counties, California, bounded as specified", refs := [⟨UsLaw.Cfr.T27.«s9.150», "c/1", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.150», "c/2", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.150», "c/3", some 15⟩, ⟨UsLaw.Cfr.T27.«s9.150», "c/4", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.150», "c/5", some 17⟩, ⟨UsLaw.Cfr.T27.«s9.150», "c/6", some 18⟩, ⟨UsLaw.Cfr.T27.«s9.150», "c/7", some 19⟩, ⟨UsLaw.Cfr.T27.«s9.150», "c/8", some 20⟩, ⟨UsLaw.Cfr.T27.«s9.150», "c/9", some 21⟩, ⟨UsLaw.Cfr.T27.«s9.150», "c/10", some 22⟩, ⟨UsLaw.Cfr.T27.«s9.150», "c/11", some 23⟩, ⟨UsLaw.Cfr.T27.«s9.150», "c/12", some 24⟩, ⟨UsLaw.Cfr.T27.«s9.150», "c/13", some 25⟩, ⟨UsLaw.Cfr.T27.«s9.150», "c/14", some 26⟩, ⟨UsLaw.Cfr.T27.«s9.150», "c/15", some 27⟩, ⟨UsLaw.Cfr.T27.«s9.150», "c/16", some 28⟩, ⟨UsLaw.Cfr.T27.«s9.150», "c/17", some 29⟩], quote := "located in San Bernardino and Riverside" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.150», "c/1", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.150», "c/2", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.150», "c/3", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.150», "c/4", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.150», "c/5", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.150», "c/6", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.150», "c/7", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.150», "c/8", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.150», "c/9", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.150», "c/10", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.150», "c/11", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.150», "c/12", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.150», "c/13", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.150», "c/14", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.150», "c/15", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.150», "c/16", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.150», "c/17", some 29⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29] }
+
+noncomputable def c_s9_151 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.151»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s9.151», "a", some 0⟩, rules := [{ kind := .definition, who := "“Puget Sound”", what := "viticultural area described in this section", quote := "viticultural area described in this section" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.151», "b", some 1⟩, rules := [{ kind := .effect, who := "appropriate maps", what := "eight specified USGS topographical maps", refs := [⟨UsLaw.Cfr.T27.«s9.151», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.151», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.151», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.151», "b/4", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.151», "b/5", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.151», "b/6", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.151», "b/7", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.151», "b/8", some 9⟩], quote := "appropriate maps for determining the boundary" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.151», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.151», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.151», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.151», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.151», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.151», "b/6", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.151», "b/7", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.151», "b/8", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.151», "c", some 10⟩, rules := [{ kind := .effect, who := "Puget Sound viticultural area", what := "Washington State, bounded as specified", refs := [⟨UsLaw.Cfr.T27.«s9.151», "c/1", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.151», "c/2", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.151», "c/3", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.151», "c/4", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.151», "c/5", some 15⟩, ⟨UsLaw.Cfr.T27.«s9.151», "c/6", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.151», "c/7", some 17⟩, ⟨UsLaw.Cfr.T27.«s9.151», "c/8", some 18⟩, ⟨UsLaw.Cfr.T27.«s9.151», "c/9", some 19⟩, ⟨UsLaw.Cfr.T27.«s9.151», "c/10", some 20⟩, ⟨UsLaw.Cfr.T27.«s9.151», "c/11", some 21⟩, ⟨UsLaw.Cfr.T27.«s9.151», "c/12", some 22⟩, ⟨UsLaw.Cfr.T27.«s9.151», "c/13", some 23⟩, ⟨UsLaw.Cfr.T27.«s9.151», "c/14", some 24⟩, ⟨UsLaw.Cfr.T27.«s9.151», "c/15", some 25⟩, ⟨UsLaw.Cfr.T27.«s9.151», "c/16", some 26⟩, ⟨UsLaw.Cfr.T27.«s9.151», "c/17", some 27⟩, ⟨UsLaw.Cfr.T27.«s9.151», "c/18", some 28⟩, ⟨UsLaw.Cfr.T27.«s9.151», "c/19", some 29⟩, ⟨UsLaw.Cfr.T27.«s9.151», "c/20", some 30⟩, ⟨UsLaw.Cfr.T27.«s9.151», "c/21", some 31⟩, ⟨UsLaw.Cfr.T27.«s9.151», "c/22", some 32⟩, ⟨UsLaw.Cfr.T27.«s9.151», "c/23", some 33⟩, ⟨UsLaw.Cfr.T27.«s9.151», "c/24", some 34⟩, ⟨UsLaw.Cfr.T27.«s9.151», "c/25", some 35⟩, ⟨UsLaw.Cfr.T27.«s9.151», "c/26", some 36⟩, ⟨UsLaw.Cfr.T27.«s9.151», "c/27", some 37⟩, ⟨UsLaw.Cfr.T27.«s9.151», "c/28", some 38⟩, ⟨UsLaw.Cfr.T27.«s9.151», "c/29", some 39⟩, ⟨UsLaw.Cfr.T27.«s9.151», "c/30", some 40⟩, ⟨UsLaw.Cfr.T27.«s9.151», "c/31", some 41⟩, ⟨UsLaw.Cfr.T27.«s9.151», "c/32", some 42⟩, ⟨UsLaw.Cfr.T27.«s9.151», "c/33", some 43⟩, ⟨UsLaw.Cfr.T27.«s9.151», "c/34", some 44⟩, ⟨UsLaw.Cfr.T27.«s9.151», "c/35", some 45⟩, ⟨UsLaw.Cfr.T27.«s9.151», "c/36", some 46⟩, ⟨UsLaw.Cfr.T27.«s9.151», "c/37", some 47⟩, ⟨UsLaw.Cfr.T27.«s9.151», "c/38", some 48⟩], quote := "located in the State of Washington" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.151», "c/1", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.151», "c/2", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.151», "c/3", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.151», "c/4", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.151», "c/5", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.151», "c/6", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.151», "c/7", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.151», "c/8", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.151», "c/9", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.151», "c/10", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.151», "c/11", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.151», "c/12", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.151», "c/13", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.151», "c/14", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.151», "c/15", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.151», "c/16", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.151», "c/17", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.151», "c/18", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.151», "c/19", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.151», "c/20", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.151», "c/21", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.151», "c/22", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.151», "c/23", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.151», "c/24", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.151», "c/25", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.151», "c/26", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.151», "c/27", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.151», "c/28", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.151», "c/29", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.151», "c/30", some 40⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.151», "c/31", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.151», "c/32", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.151», "c/33", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.151», "c/34", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.151», "c/35", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.151», "c/36", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.151», "c/37", some 47⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.151», "c/38", some 48⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48] }
+
+noncomputable def c_s9_152 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.152»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s9.152», "a", some 0⟩, rules := [{ kind := .definition, who := "“Malibu-Newton Canyon”", what := "viticultural area described in this petition", quote := "viticultural area described in this petition" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.152», "b", some 1⟩, rules := [{ kind := .effect, who := "appropriate map", what := "Point Dume Quadrangle, California USGS map", quote := "appropriate map for determining the boundary" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.152», "c", some 2⟩, rules := [{ kind := .effect, who := "Malibu-Newton Canyon viticultural area", what := "Los Angeles County, California, bounded as specified", refs := [⟨UsLaw.Cfr.T27.«s9.152», "c/1", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.152», "c/2", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.152», "c/3", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.152», "c/4", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.152», "c/5", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.152», "c/6", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.152», "c/7", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.152», "c/8", some 10⟩], quote := "located in Los Angeles County, California" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.152», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.152», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.152», "c/3", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.152», "c/4", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.152», "c/5", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.152», "c/6", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.152», "c/7", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.152», "c/8", some 10⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s9_153 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.153»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s9.153», "a", some 0⟩, rules := [{ kind := .definition, who := "“Redwood Valley”", what := "viticultural area described in this section", quote := "viticultural area described in this section" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.153», "b", some 1⟩, rules := [{ kind := .effect, who := "appropriate maps", what := "four specified Quadrangle 7.5 minute series USGS maps", refs := [⟨UsLaw.Cfr.T27.«s9.153», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.153», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.153», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.153», "b/4", some 5⟩], quote := "appropriate maps for determining the boundary" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.153», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.153», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.153», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.153», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.153», "c", some 6⟩, rules := [{ kind := .effect, who := "Redwood Valley viticultural area", what := "Mendocino County, California, bounded as specified", refs := [⟨UsLaw.Cfr.T27.«s9.153», "c/1", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.153», "c/2", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.153», "c/3", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.153», "c/4", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.153», "c/5", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.153», "c/6", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.153», "c/7", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.153», "c/8", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.153», "c/9", some 15⟩, ⟨UsLaw.Cfr.T27.«s9.153», "c/10", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.153», "c/11", some 17⟩, ⟨UsLaw.Cfr.T27.«s9.153», "c/12", some 18⟩], quote := "located in the east central interior portion" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.153», "c/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.153», "c/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.153», "c/3", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.153», "c/4", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.153», "c/5", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.153», "c/6", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.153», "c/7", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.153», "c/8", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.153», "c/9", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.153», "c/10", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.153», "c/11", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.153», "c/12", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.153», "d", some 19⟩, rules := [{ kind := .permission, who := "bottler", what := "use approved label containing Redwood Valley", cond := ["approved prior to November 10, 2014", "wine conforms to prior standards"], when := "wine bottled before November 10, 2016", refs := [⟨UsLaw.Cfr.T27.«s4.25», "", none⟩, ⟨UsLaw.Cfr.T27.«s4.39», "i", some 37⟩], quote := "may be used on wine bottled before" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
+
+noncomputable def c_s9_154 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.154»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s9.154», "a", some 0⟩, rules := [{ kind := .definition, who := "Chiles Valley", what := "name of the viticultural area described in this section", quote := "is “Chiles Valley.”" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.154», "b", some 1⟩, rules := [{ kind := .effect, who := "approved maps", what := "four 1:24,000 scale USGS topography maps determine the boundary", refs := [⟨UsLaw.Cfr.T27.«s9.154», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.154», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.154», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.154», "b/4", some 5⟩], quote := "appropriate maps for determining the boundary" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.154», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.154», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.154», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.154», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.154», "c", some 6⟩, rules := [{ kind := .effect, who := "Chiles Valley viticultural area", what := "located in California, entirely within Napa Valley viticultural area", refs := [⟨UsLaw.Cfr.T27.«s9.154», "c/1", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.154», "c/2", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.154», "c/3", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.154», "c/4", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.154», "c/5", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.154», "c/6", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.154», "c/7", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.154», "c/8", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.154», "c/9", some 15⟩, ⟨UsLaw.Cfr.T27.«s9.154», "c/10", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.154», "c/11", some 17⟩, ⟨UsLaw.Cfr.T27.«s9.154», "c/12", some 18⟩, ⟨UsLaw.Cfr.T27.«s9.154», "c/13", some 19⟩, ⟨UsLaw.Cfr.T27.«s9.154», "c/14", some 20⟩, ⟨UsLaw.Cfr.T27.«s9.154», "c/15", some 21⟩, ⟨UsLaw.Cfr.T27.«s9.154», "c/16", some 22⟩, ⟨UsLaw.Cfr.T27.«s9.154», "c/17", some 23⟩, ⟨UsLaw.Cfr.T27.«s9.154», "c/18", some 24⟩], quote := "entirely within the Napa Valley viticultural area." }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.154», "c/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.154», "c/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.154», "c/3", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.154», "c/4", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.154», "c/5", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.154», "c/6", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.154», "c/7", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.154», "c/8", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.154», "c/9", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.154», "c/10", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.154», "c/11", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.154», "c/12", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.154», "c/13", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.154», "c/14", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.154», "c/15", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.154», "c/16", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.154», "c/17", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.154», "c/18", some 24⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
+
+noncomputable def c_s9_155 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.155»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s9.155», "a", some 0⟩, rules := [{ kind := .definition, who := "Texas Davis Mountains", what := "name of the viticultural area described in this section", quote := "is “Texas Davis Mountains.”" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.155», "b", some 1⟩, rules := [{ kind := .effect, who := "approved map", what := "two 1:100 000 scale USGS metric topographical maps determine boundary", refs := [⟨UsLaw.Cfr.T27.«s9.155», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.155», "b/2", some 3⟩], quote := "appropriate maps for determining the boundary" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.155», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.155», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.155», "c", some 4⟩, rules := [{ kind := .effect, who := "Texas Davis Mountains viticultural area", what := "located in Jeff Davis County, Texas, bounded by described lines", refs := [⟨UsLaw.Cfr.T27.«s9.155», "c/1", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.155», "c/2", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.155», "c/3", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.155», "c/4", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.155», "c/5", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.155», "c/6", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.155», "c/7", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.155», "c/8", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.155», "c/9", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.155», "c/10", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.155», "c/11", some 15⟩, ⟨UsLaw.Cfr.T27.«s9.155», "c/12", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.155», "c/13", some 17⟩, ⟨UsLaw.Cfr.T27.«s9.155», "c/14", some 18⟩, ⟨UsLaw.Cfr.T27.«s9.155», "c/15", some 19⟩, ⟨UsLaw.Cfr.T27.«s9.155», "c/16", some 20⟩], quote := "located in Jeff Davis County, Texas." }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.155», "c/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.155», "c/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.155», "c/3", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.155», "c/4", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.155», "c/5", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.155», "c/6", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.155», "c/7", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.155», "c/8", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.155», "c/9", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.155», "c/10", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.155», "c/11", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.155», "c/12", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.155», "c/13", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.155», "c/14", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.155», "c/15", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.155», "c/16", some 20⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
+
+noncomputable def c_s9_156 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.156»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s9.156», "a", some 0⟩, rules := [{ kind := .definition, who := "Diablo Grande", what := "name of the viticultural area described in this section", quote := "is “Diablo Grande”." }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.156», "b", some 1⟩, rules := [{ kind := .effect, who := "approved maps", what := "four USGS Quadrangle 7.5 Minute Series topographic maps determine boundary", refs := [⟨UsLaw.Cfr.T27.«s9.156», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.156», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.156», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.156», "b/4", some 5⟩], quote := "appropriate maps for determining the boundary" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.156», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.156», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.156», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.156», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.156», "c", some 6⟩, rules := [{ kind := .effect, who := "Diablo Grande viticultural area", what := "located in western foothills of Stanislaus County, California, as described", refs := [⟨UsLaw.Cfr.T27.«s9.156», "c/1", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.156», "c/2", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.156», "c/3", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.156», "c/4", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.156», "c/5", some 11⟩], quote := "western foothills of Stanislaus County, California." }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.156», "c/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.156», "c/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.156», "c/3", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.156», "c/4", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.156», "c/5", some 11⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s9_157 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.157»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "a", some 0⟩, rules := [{ kind := .definition, who := "“San Francisco Bay”", what := "viticultural area described in this section", quote := "name of the viticultural area" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "b", some 1⟩, rules := [{ kind := .effect, who := "appropriate maps", what := "47 1:24,000 Scale USGS topographic maps titled in (b)(1)-(58)", quote := "appropriate maps for determining the boundary" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "b/6", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "b/7", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "b/8", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "b/9", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "b/10", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "b/11", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "b/12", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "b/13", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "b/14", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "b/15", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "b/16", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "b/17", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "b/18", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "b/19", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "b/20", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "b/21", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "b/22", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "b/23", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "b/24", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "b/25", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "b/26", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "b/27", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "b/28", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "b/29", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "b/30", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "b/31", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "b/32", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "b/33", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "b/34", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "b/35", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "b/36", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "b/37", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "b/38", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "b/39", some 40⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "b/40", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "b/41", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "b/42", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "b/43", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "b/44", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "b/45", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "b/46", some 47⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "b/47", some 48⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "b/48", some 49⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "b/49", some 50⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "b/50", some 51⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "b/51", some 52⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "b/52", some 53⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "b/53", some 54⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "b/54", some 55⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "b/55", some 56⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "b/56", some 57⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "b/57", some 58⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "b/58", some 59⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "c", some 60⟩, rules := [{ kind := .effect, who := "San Francisco Bay viticultural area boundary", what := "boundary described in paragraphs (c)(1) through (c)(59)", scope := "/us/cfr/t27/s9.157/c/1.../us/cfr/t27/s9.157/c/59", quote := "boundary of the San Francisco Bay" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "c/1", some 61⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "c/2", some 62⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "c/3", some 63⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "c/4", some 64⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "c/5", some 65⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "c/6", some 66⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "c/7", some 67⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "c/8", some 68⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "c/9", some 69⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "c/10", some 70⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "c/11", some 71⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "c/12", some 72⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "c/13", some 73⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "c/14", some 74⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "c/15", some 75⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "c/16", some 76⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "c/17", some 77⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "c/18", some 78⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "c/19", some 79⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "c/20", some 80⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "c/21", some 81⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "c/22", some 82⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "c/23", some 83⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "c/24", some 84⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "c/25", some 85⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "c/26", some 86⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "c/27", some 87⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "c/28", some 88⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "c/29", some 89⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "c/30", some 90⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "c/31", some 91⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "c/32", some 92⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "c/33", some 93⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "c/34", some 94⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "c/35", some 95⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "c/36", some 96⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "c/37", some 97⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "c/38", some 98⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "c/39", some 99⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "c/40", some 100⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "c/41", some 101⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "c/42", some 102⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "c/43", some 103⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "c/44", some 104⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "c/45", some 105⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "c/46", some 106⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "c/47", some 107⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "c/48", some 108⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "c/49", some 109⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "c/50", some 110⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "c/51", some 111⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "c/52", some 112⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "c/53", some 113⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "c/54", some 114⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "c/55", some 115⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "c/56", some 116⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "c/57", some 117⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "c/58", some 118⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.157», "c/59", some 119⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82, some 83, some 84, some 85, some 86, some 87, some 88, some 89, some 90, some 91, some 92, some 93, some 94, some 95, some 96, some 97, some 98, some 99, some 100, some 101, some 102, some 103, some 104, some 105, some 106, some 107, some 108, some 109, some 110, some 111, some 112, some 113, some 114, some 115, some 116, some 117, some 118, some 119] }
+
+noncomputable def c_s9_158 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.158»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s9.158», "a", some 0⟩, rules := [{ kind := .definition, who := "“Mendocino Ridge”", what := "viticultural area described in this section", quote := "name of the viticultural area" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.158», "b", some 1⟩, rules := [{ kind := .effect, who := "appropriate maps", what := "four 1:62,500 scale U.S.G.S. topographical maps titled in (b)(1)-(4)", quote := "appropriate maps for determining the boundary" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.158», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.158», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.158», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.158», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.158», "c", some 6⟩, rules := [{ kind := .effect, who := "Mendocino Ridge viticultural area boundary", what := "area at or above 1200 foot elevation within description", scope := "/us/cfr/t27/s9.158/c/1.../us/cfr/t27/s9.158/c/10", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.158», "c/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.158», "c/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.158», "c/3", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.158», "c/4", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.158», "c/5", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.158», "c/6", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.158», "c/7", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.158», "c/8", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.158», "c/9", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.158», "c/10", some 16⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s9_159 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.159»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s9.159», "a", some 0⟩, rules := [{ kind := .definition, who := "“Yorkville Highlands”", what := "viticultural area described in this section", quote := "name of the viticultural area" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.159», "b", some 1⟩, rules := [{ kind := .effect, who := "approved maps", what := "six U.S.G.S. topographical maps titled in paragraphs (b)(1) through (6)", quote := "appropriate maps for determining the boundary" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.159», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.159», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.159», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.159», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.159», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.159», "b/6", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.159», "c", some 8⟩, rules := [{ kind := .effect, who := "Yorkville Highlands viticultural area boundary", what := "boundary described in paragraphs (c)(1) through (c)(8)", scope := "/us/cfr/t27/s9.159/c/1.../us/cfr/t27/s9.159/c/8", quote := "boundary is as follows" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.159», "c/1", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.159», "c/2", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.159», "c/3", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.159», "c/4", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.159», "c/5", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.159», "c/6", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.159», "c/7", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.159», "c/8", some 16⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s9_160 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.160»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s9.160», "a", some 0⟩, rules := [{ kind := .definition, who := "Yountville", what := "viticultural area name described in this section", quote := "is “Yountville.”" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.160», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.160», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.160», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.160», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.160», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.160», "c", some 6⟩, rules := [{ kind := .effect, who := "Yountville viticultural area", what := "boundaries defined by landmarks on specified USGS maps", scope := "California", refs := [⟨UsLaw.Cfr.T27.«s9.160», "c/1", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.160», "c/2", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.160», "c/3", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.160», "c/4", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.160», "c/5", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.160», "c/6", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.160», "c/7", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.160», "c/8", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.160», "c/9", some 15⟩, ⟨UsLaw.Cfr.T27.«s9.160», "c/10", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.160», "c/11", some 17⟩, ⟨UsLaw.Cfr.T27.«s9.160», "c/12", some 18⟩, ⟨UsLaw.Cfr.T27.«s9.160», "c/13", some 19⟩], quote := "boundaries of the Yountville viticultural area" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.160», "c/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.160», "c/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.160», "c/3", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.160», "c/4", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.160», "c/5", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.160», "c/6", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.160», "c/7", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.160», "c/8", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.160», "c/9", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.160», "c/10", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.160», "c/11", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.160», "c/12", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.160», "c/13", some 19⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
+
+noncomputable def c_s9_161 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.161»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s9.161», "a", some 0⟩, rules := [{ kind := .definition, who := "Oak Knoll District of Napa Valley", what := "viticultural area name described in this section", quote := "is “Oak Knoll District of Napa Valley”." }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.161», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.161», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.161», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.161», "c", some 4⟩, rules := [{ kind := .effect, who := "Oak Knoll District of Napa Valley", what := "boundaries defined by landmarks on specified USGS maps", scope := "Napa County, California", refs := [⟨UsLaw.Cfr.T27.«s9.161», "c/1", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.161», "c/2", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.161», "c/3", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.161», "c/4", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.161», "c/5", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.161», "c/6", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.161», "c/7", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.161», "c/8", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.161», "c/9", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.161», "c/10", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.161», "c/11", some 15⟩, ⟨UsLaw.Cfr.T27.«s9.161», "c/12", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.161», "c/13", some 17⟩, ⟨UsLaw.Cfr.T27.«s9.161», "c/14", some 18⟩, ⟨UsLaw.Cfr.T27.«s9.161», "c/15", some 19⟩], quote := "boundaries of the Oak Knoll District" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.161», "c/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.161», "c/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.161», "c/3", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.161», "c/4", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.161», "c/5", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.161», "c/6", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.161», "c/7", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.161», "c/8", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.161», "c/9", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.161», "c/10", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.161», "c/11", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.161», "c/12", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.161», "c/13", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.161», "c/14", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.161», "c/15", some 19⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
+
+noncomputable def c_s9_162 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.162»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s9.162», "a", some 0⟩, rules := [{ kind := .definition, who := "Sta. Rita Hills", what := "viticultural area name described in this section", quote := "is “Sta. Rita Hills”." }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.162», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.162», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.162», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.162», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.162», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.162», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.162», "b/6", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.162», "c", some 8⟩, rules := [{ kind := .effect, who := "Sta. Rita Hills viticultural area", what := "boundary defined by points on specified USGS maps", scope := "Santa Barbara County, California", refs := [⟨UsLaw.Cfr.T27.«s9.162», "c/1", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.162», "c/2", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.162», "c/3", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.162», "c/4", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.162», "c/5", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.162», "c/6", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.162», "c/7", some 15⟩, ⟨UsLaw.Cfr.T27.«s9.162», "c/8", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.162», "c/9", some 17⟩, ⟨UsLaw.Cfr.T27.«s9.162», "c/10", some 18⟩, ⟨UsLaw.Cfr.T27.«s9.162», "c/11", some 19⟩, ⟨UsLaw.Cfr.T27.«s9.162», "c/12", some 20⟩, ⟨UsLaw.Cfr.T27.«s9.162», "c/13", some 21⟩, ⟨UsLaw.Cfr.T27.«s9.162», "c/14", some 22⟩, ⟨UsLaw.Cfr.T27.«s9.162», "c/15", some 23⟩, ⟨UsLaw.Cfr.T27.«s9.162», "c/16", some 24⟩, ⟨UsLaw.Cfr.T27.«s9.162», "c/17", some 25⟩, ⟨UsLaw.Cfr.T27.«s9.162», "c/18", some 26⟩, ⟨UsLaw.Cfr.T27.«s9.162», "c/19", some 27⟩, ⟨UsLaw.Cfr.T27.«s9.162», "c/20", some 28⟩], quote := "The boundary is as follows:" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.162», "c/1", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.162», "c/2", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.162», "c/3", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.162», "c/4", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.162», "c/5", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.162», "c/6", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.162», "c/7", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.162», "c/8", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.162», "c/9", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.162», "c/10", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.162», "c/11", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.162», "c/12", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.162», "c/13", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.162», "c/14", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.162», "c/15", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.162», "c/16", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.162», "c/17", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.162», "c/18", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.162», "c/19", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.162», "c/20", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.162», "d", some 29⟩, rules := [{ kind := .effect, who := "certificates of label approval", what := "revoked by operation of regulation", when := "on January 6, 2007", quote := "are revoked by operation of this regulation" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29] }
+
+noncomputable def c_s9_163 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.163»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s9.163», "a", some 0⟩, rules := [{ kind := .definition, who := "Salado Creek", what := "viticultural area name described in this section", quote := "is “Salado Creek”." }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.163», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.163», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.163», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.163», "c", some 4⟩, rules := [{ kind := .effect, who := "Salado Creek viticultural area", what := "boundary defined by landmarks on specified USGS maps", scope := "Stanislaus County, California", refs := [⟨UsLaw.Cfr.T27.«s9.163», "c/1", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.163», "c/2", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.163», "c/3", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.163», "c/4", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.163», "c/5", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.163», "c/6", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.163», "c/7", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.163», "c/8", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.163», "c/9", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.163», "c/10", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.163», "c/11", some 15⟩], quote := "Salado Creek viticultural area boundary is" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.163», "c/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.163», "c/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.163», "c/3", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.163», "c/4", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.163», "c/5", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.163», "c/6", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.163», "c/7", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.163», "c/8", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.163», "c/9", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.163», "c/10", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.163», "c/11", some 15⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s9_164 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.164»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s9.164», "a", some 0⟩, rules := [{ kind := .definition, who := "River Junction", what := "viticultural area name described in this section", quote := "is “River Junction.”" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.164», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.164», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.164», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.164», "c", some 4⟩, rules := [{ kind := .effect, who := "River Junction AVA", what := "boundaries defined by landmarks on specified USGS maps", scope := "San Joaquin County, California", refs := [⟨UsLaw.Cfr.T27.«s9.164», "c/1", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.164», "c/2", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.164», "c/3", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.164», "c/4", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.164», "c/5", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.164», "c/6", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.164», "c/7", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.164», "c/8", some 12⟩], quote := "The boundaries are as follows:" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.164», "c/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.164», "c/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.164», "c/3", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.164», "c/4", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.164», "c/5", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.164», "c/6", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.164», "c/7", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.164», "c/8", some 12⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s9_165 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.165»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s9.165», "a", some 0⟩, rules := [{ kind := .definition, who := "Applegate Valley", what := "viticultural area name described in this section", quote := "is “Applegate Valley.”" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.165», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.165», "c", some 2⟩, rules := [{ kind := .effect, who := "Applegate Valley viticultural area", what := "boundaries defined by landmarks on specified USGS map", scope := "Jackson and Josephine Counties, Oregon", refs := [⟨UsLaw.Cfr.T27.«s9.165», "c/1", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.165», "c/2", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.165», "c/3", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.165», "c/4", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.165», "c/5", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.165», "c/6", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.165», "c/7", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.165», "c/8", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.165», "c/9", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.165», "c/10", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.165», "c/11", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.165», "c/12", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.165», "c/13", some 15⟩, ⟨UsLaw.Cfr.T27.«s9.165», "c/14", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.165», "c/15", some 17⟩, ⟨UsLaw.Cfr.T27.«s9.165», "c/16", some 18⟩], quote := "The boundaries are as follows:" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.165», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.165», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.165», "c/3", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.165», "c/4", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.165», "c/5", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.165», "c/6", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.165», "c/7", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.165», "c/8", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.165», "c/9", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.165», "c/10", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.165», "c/11", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.165», "c/12", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.165», "c/13", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.165», "c/14", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.165», "c/15", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.165», "c/16", some 18⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
+
+noncomputable def c_s9_166 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.166»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s9.166», "a", some 0⟩, rules := [{ kind := .definition, who := "Diamond Mountain District", what := "viticultural area name described in this section", quote := "is “Diamond Mountain District.”" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.166», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.166», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.166», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.166», "c", some 4⟩, rules := [{ kind := .effect, who := "Diamond Mountain District viticultural area", what := "boundaries defined by landmarks on specified USGS maps", scope := "Napa County, California", refs := [⟨UsLaw.Cfr.T27.«s9.166», "c/1", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.166», "c/2", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.166», "c/3", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.166», "c/4", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.166», "c/5", some 9⟩], quote := "The beginning point is where" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.166», "c/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.166», "c/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.166», "c/3", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.166», "c/4", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.166», "c/5", some 9⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s9_167 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s9.167»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s9.167», "a", some 0⟩, rules := [{ kind := .definition, who := "Red Mountain", what := "viticultural area described in this section", quote := "viticultural area described in this section" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.167», "b", some 1⟩, rules := [{ kind := .effect, who := "appropriate map", what := "map for determining boundaries of Red Mountain viticultural area", quote := "map for determining the boundaries" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.167», "c", some 2⟩, rules := [{ kind := .effect, who := "Red Mountain viticultural area", what := "located within Benton County, Washington, within Yakima Valley", quote := "located within Benton County, Washington" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.167», "c/1", some 3⟩, rules := [{ kind := .procedure, who := "boundary", what := "begin at 560-foot elevation level and aqueduct intersection", scope := "section 32", quote := "intersection of the 560-foot elevation" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.167», "c/2", some 4⟩, rules := [{ kind := .procedure, who := "boundary", what := "follow aqueduct east to endpoint at approximately 650 feet", scope := "section 32", quote := "following the aqueduct east to its" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.167», "c/3", some 5⟩, rules := [{ kind := .procedure, who := "boundary", what := "proceed straight southeast to 1173-foot peak", scope := "section 32", quote := "in a straight line southeast to" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.167», "c/4", some 6⟩, rules := [{ kind := .procedure, who := "boundary", what := "proceed straight southeast across section 33 corner to 1253-foot peak", quote := "straight line across the lower southwest" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.167», "c/5", some 7⟩, rules := [{ kind := .procedure, who := "boundary", what := "proceed straight southeast to 1410-foot peak", scope := "section 3", quote := "straight line southeast to the 1410-foot" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.167», "c/6", some 8⟩, rules := [{ kind := .procedure, who := "boundary", what := "proceed straight southeast to sections 10 and 11 border", quote := "border of sections 10 and 11" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.167», "c/7", some 9⟩, rules := [{ kind := .procedure, who := "boundary", what := "proceed straight south along border to corner of sections", amt := "684 feet", quote := "straight line south following the border" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.167», "c/8", some 10⟩, rules := [{ kind := .procedure, who := "boundary", what := "proceed southwest diagonal to 700-foot elevation through sections", scope := "sections 15 and 16", quote := "southwest in a diagonal to the" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.167», "c/9", some 11⟩, rules := [{ kind := .procedure, who := "boundary", what := "follow 700-foot elevation line southwest 1/4 mile to creek", amt := "0.25 mile", quote := "700-foot elevation line southwest 1/4" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.167», "c/10", some 12⟩, rules := [{ kind := .procedure, who := "boundary", what := "follow creek bed southwest through sections to 560-foot point", scope := "sections 16, 17, and 20", quote := "creek bed southwest through section 16" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s9.167», "c/11", some 13⟩, rules := [{ kind := .procedure, who := "boundary", what := "run north along 560-foot line through sections to beginning", scope := "sections 17, 8, 5, and 32", quote := "running north along this elevation line" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def all : List Coverage := [c_s771_60, c_s771_61, c_s771_62, c_s771_63, c_s771_64, c_s771_65, c_s771_66, c_s771_67, c_s771_68, c_s771_69, c_s771_70, c_s771_71, c_s771_72, c_s771_73, c_s771_74, c_s771_75, c_s771_76, c_s771_77, c_s771_78, c_s771_79, c_s771_80, c_s771_81, c_s771_82, c_s771_83, c_s771_84, c_s771_85, c_s771_86, c_s771_95, c_s771_96, c_s771_97, c_s771_98, c_s771_99, c_s8_1, c_s8_11, c_s8_2, c_s8_21, c_s8_22, c_s8_23, c_s8_3, c_s8_4, c_s8_5, c_s8_51, c_s8_52, c_s8_53, c_s8_54, c_s8_6, c_s9_0, c_s9_1, c_s9_100, c_s9_101, c_s9_102, c_s9_103, c_s9_104, c_s9_105, c_s9_106, c_s9_107, c_s9_108, c_s9_109, c_s9_11, c_s9_110, c_s9_111, c_s9_112, c_s9_113, c_s9_114, c_s9_115, c_s9_116, c_s9_117, c_s9_118, c_s9_119, c_s9_12, c_s9_120, c_s9_121, c_s9_122, c_s9_123, c_s9_124, c_s9_125, c_s9_126, c_s9_127, c_s9_128, c_s9_129, c_s9_13, c_s9_130, c_s9_131, c_s9_132, c_s9_133, c_s9_134, c_s9_135, c_s9_136, c_s9_137, c_s9_138, c_s9_139, c_s9_14, c_s9_140, c_s9_141, c_s9_142, c_s9_143, c_s9_144, c_s9_145, c_s9_146, c_s9_147, c_s9_148, c_s9_149, c_s9_150, c_s9_151, c_s9_152, c_s9_153, c_s9_154, c_s9_155, c_s9_156, c_s9_157, c_s9_158, c_s9_159, c_s9_160, c_s9_161, c_s9_162, c_s9_163, c_s9_164, c_s9_165, c_s9_166, c_s9_167]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s478_142, c_s478_143, c_s478_145, c_s478_146, c_s478_147, c_s478_148, c_s478_149, c_s478_150, c_s478_151, c_s478_152, c_s478_171, c_s478_54, c_s478_55, c_s478_56, c_s478_57, c_s478_58, c_s478_59, c_s478_60, c_s478_71, c_s478_72, c_s478_73, c_s478_74, c_s478_75, c_s478_76, c_s478_77, c_s478_78, c_s478_91, c_s478_92, c_s478_93, c_s478_94, c_s478_95, c_s478_96, c_s478_97, c_s478_98, c_s478_99, c_s479_1, c_s479_101, c_s479_102, c_s479_103, c_s479_104, c_s479_105, c_s479_11, c_s479_111, c_s479_112, c_s479_113, c_s479_114, c_s479_115, c_s479_116, c_s479_117, c_s479_118, c_s479_119, c_s479_120, c_s479_121, c_s479_122, c_s479_131, c_s479_141, c_s479_142, c_s479_151, c_s479_152, c_s479_161, c_s479_162, c_s479_163, c_s479_171, c_s479_172, c_s479_181, c_s479_182, c_s479_191, c_s479_192, c_s479_193, c_s479_21, c_s479_22, c_s479_23, c_s479_24, c_s479_25, c_s479_26, c_s479_31, c_s479_32, c_s479_32a, c_s479_33, c_s479_34, c_s479_35, c_s479_36, c_s479_37, c_s479_38, c_s479_39, c_s479_40, c_s479_41, c_s479_42, c_s479_43, c_s479_44, c_s479_45, c_s479_46, c_s479_47, c_s479_48, c_s479_49, c_s479_50, c_s479_51, c_s479_52, c_s479_61, c_s479_62, c_s479_63].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s479_64, c_s479_65, c_s479_66, c_s479_67, c_s479_68, c_s479_69, c_s479_70, c_s479_71, c_s479_81, c_s479_82, c_s479_83, c_s479_84, c_s479_85, c_s479_86, c_s479_87, c_s479_88, c_s479_89, c_s479_90, c_s479_90a].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s771_60, c_s771_61, c_s771_62, c_s771_63, c_s771_64, c_s771_65, c_s771_66, c_s771_67, c_s771_68, c_s771_69, c_s771_70, c_s771_71, c_s771_72, c_s771_73, c_s771_74, c_s771_75, c_s771_76, c_s771_77, c_s771_78, c_s771_79, c_s771_80, c_s771_81, c_s771_82, c_s771_83, c_s771_84, c_s771_85, c_s771_86, c_s771_95, c_s771_96, c_s771_97, c_s771_98, c_s771_99, c_s8_1, c_s8_11, c_s8_2, c_s8_21, c_s8_22, c_s8_23, c_s8_3, c_s8_4, c_s8_5, c_s8_51, c_s8_52, c_s8_53, c_s8_54, c_s8_6, c_s9_0, c_s9_1, c_s9_100, c_s9_101, c_s9_102, c_s9_103, c_s9_104, c_s9_105].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s9_106, c_s9_107, c_s9_108, c_s9_109, c_s9_11, c_s9_110, c_s9_111, c_s9_112, c_s9_113, c_s9_114, c_s9_115, c_s9_116, c_s9_117, c_s9_118, c_s9_119].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s9_12, c_s9_120, c_s9_121, c_s9_122, c_s9_123, c_s9_124, c_s9_125, c_s9_126, c_s9_127, c_s9_128, c_s9_129, c_s9_13].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s9_130, c_s9_131, c_s9_132, c_s9_133, c_s9_134, c_s9_135, c_s9_136, c_s9_137, c_s9_138, c_s9_139, c_s9_14, c_s9_140, c_s9_141, c_s9_142, c_s9_143, c_s9_144].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok4 : [c_s9_145, c_s9_146, c_s9_147, c_s9_148, c_s9_149, c_s9_150, c_s9_151, c_s9_152, c_s9_153, c_s9_154, c_s9_155, c_s9_156, c_s9_157].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok5 : [c_s9_158, c_s9_159, c_s9_160, c_s9_161, c_s9_162, c_s9_163, c_s9_164, c_s9_165, c_s9_166, c_s9_167].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T27.N10

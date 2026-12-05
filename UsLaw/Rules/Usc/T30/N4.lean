@@ -1,13 +1,358 @@
 import UsLaw.Kernel.Norm
+import UsLaw.Usc.T30.S0
 import UsLaw.Usc.T30.S1
 import UsLaw.Usc.T30.S2
-import UsLaw.Usc.T42.S5
+import UsLaw.Usc.T42.S23
+import UsLaw.Usc.T42.S24
 import UsLaw.Usc.T5.S0
 import UsLaw.Usc.T5.S1
 import UsLaw.Usc.T5.S2
 
 namespace UsLaw.Rules.Usc.T30.N4
 open UsLaw
+
+noncomputable def c_s75 : Coverage :=
+  { sec := UsLaw.Usc.T30.«s75»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T30.«s75», "", none⟩, rules := [{ kind := .effect, who := "conflicting coal land claimants", what := "priority of possession determines preference right", when := "improvements commenced after March 3, 1873", quote := "priority of possession and improvement, followed by" },
+        { kind := .permission, who := "Director of the Bureau of Land Management", what := "divide land claimed prior to March 3, 1873", when := "improvements made prior to March 3, 1873", quote := "division of the land claimed may be" },
+        { kind := .power, who := "Director of the Bureau of Land Management", what := "issue needful rules and regulations", refs := [⟨UsLaw.Usc.T30.«s71», "", none⟩, ⟨UsLaw.Usc.T30.«s72», "", none⟩, ⟨UsLaw.Usc.T30.«s73», "", none⟩, ⟨UsLaw.Usc.T30.«s74», "", none⟩], quote := "authorized to issue all needful rules and" }] }],
+    worded := [none] }
+
+noncomputable def c_s76 : Coverage :=
+  { sec := UsLaw.Usc.T30.«s76»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T30.«s76», "", none⟩, rules := [{ kind := .prohibition, who := "United States", what := "not construe coal land provisions to authorize gold, silver, copper sales", refs := [⟨UsLaw.Usc.T30.«s71», "", none⟩, ⟨UsLaw.Usc.T30.«s72», "", none⟩, ⟨UsLaw.Usc.T30.«s73», "", none⟩, ⟨UsLaw.Usc.T30.«s74», "", none⟩, ⟨UsLaw.Usc.T30.«s75», "", none⟩], quote := "or to authorize the sale of lands" }] }],
+    worded := [none] }
+
+noncomputable def c_s77 : Coverage :=
+  { sec := UsLaw.Usc.T30.«s77»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T30.«s77», "", none⟩, rules := [{ kind := .permission, who := "homestead applicant", what := "enter Alabama coal lands under homestead laws", scope := "Alabama", refs := [⟨UsLaw.Usc.T30.«s83», "", none⟩, ⟨UsLaw.Usc.T30.«s84», "", none⟩, ⟨UsLaw.Usc.T30.«s85», "", none⟩], quote := "may be entered under the homestead laws" }] }],
+    worded := [none] }
+
+noncomputable def c_s8 : Coverage :=
+  { sec := UsLaw.Usc.T30.«s8»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T30.«s8», "", none⟩, rules := [{ kind := .duty, who := "Secretary of the Interior", what := "establish and maintain ten mining experiment and seven safety stations", amt := "10 experiment, 7 safety", scope := "United States and Territory of Alaska", refs := [⟨UsLaw.Usc.T30.«s1», "", none⟩, ⟨UsLaw.Usc.T30.«s3», "", none⟩, ⟨UsLaw.Usc.T30.«s5», "", none⟩, ⟨UsLaw.Usc.T30.«s6», "", none⟩, ⟨UsLaw.Usc.T30.«s7», "", none⟩], quote := "authorized and directed to establish and maintain" },
+        { kind := .purpose, who := "mining experiment stations and mine safety stations", what := "make investigations and disseminate information to improve mineral industries", quote := "the province and duty of which" },
+        { kind := .prohibition, who := "Secretary of the Interior", what := "establish over three stations in any one fiscal year", amt := "3 stations per year", quote := "Not more than three mining experiment stations" }] }],
+    worded := [none] }
+
+noncomputable def c_s801 : Coverage :=
+  { sec := UsLaw.Usc.T30.«s801»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T30.«s801», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T30.«s801», "a", some 0⟩, rules := [{ kind := .purpose, who := "Congress", what := "prioritize health and safety of the miner", quote := "first priority and concern of all in" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s801», "b", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "recognize deaths and injuries cause grief and suffering", quote := "deaths and serious injuries from unsafe and" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s801», "c", some 2⟩, rules := [{ kind := .purpose, who := "Congress", what := "declare urgent need for effective measures improving working conditions", quote := "urgent need to provide more effective means" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s801», "d", some 3⟩, rules := [{ kind := .purpose, who := "Congress", what := "declare unsafe conditions cannot be tolerated", quote := "conditions and practices in the Nation’s coal" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s801», "e", some 4⟩, rules := [{ kind := .purpose, who := "Congress", what := "recognize operators with miners have primary prevention responsibility", quote := "primary responsibility to prevent the existence of" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s801», "f", some 5⟩, rules := [{ kind := .purpose, who := "Congress", what := "declare production disruption and income loss burdens commerce", quote := "disruption of production and the loss of" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s801», "g", some 6⟩, rules := [{ kind := .purpose, who := "Congress", what := "state purposes of chapter", refs := [⟨UsLaw.Usc.T30.«s811», "", none⟩], quote := "it is the purpose of this chapter" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s802 : Coverage :=
+  { sec := UsLaw.Usc.T30.«s802»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T30.«s802», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T30.«s802», "a", some 0⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of Labor or his delegate", quote := "“Secretary” means the Secretary of Labor or" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s802», "b", some 1⟩, rules := [{ kind := .definition, who := "commerce", what := "trade, traffic, commerce, transportation, or communication among States or territories", quote := "“commerce” means trade, traffic, commerce, transportation," }] },
+      { loc := ⟨UsLaw.Usc.T30.«s802», "c", some 2⟩, rules := [{ kind := .definition, who := "State", what := "State, DC, Puerto Rico, Virgin Islands, American Samoa, Guam, Trust Territory", quote := "“State” includes a State of the United" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s802», "d", some 3⟩, rules := [{ kind := .definition, who := "operator", what := "owner, lessee, supervisor, or independent contractor performing work at mine", quote := "“operator” means any owner, lessee, or" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s802», "e", some 4⟩, rules := [{ kind := .definition, who := "agent", what := "person charged with operation or supervision responsibility at mine", quote := "“agent” means any person charged with responsibility" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s802», "f", some 5⟩, rules := [{ kind := .definition, who := "person", what := "individual, partnership, association, corporation, firm, subsidiary, or organization", quote := "“person” means any individual, partnership, association," }] },
+      { loc := ⟨UsLaw.Usc.T30.«s802», "g", some 6⟩, rules := [{ kind := .definition, who := "miner", what := "individual working in a coal or other mine", quote := "“miner” means any individual working in" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s802», "h/1", some 8⟩, rules := [{ kind := .definition, who := "coal or other mine", what := "land, roads, and facilities used in extracting or milling nonliquid minerals", quote := "“coal or other mine” means (A)" },
+        { kind := .duty, who := "Secretary of Labor", what := "consider administrative convenience regarding milling determination", quote := "Secretary shall give due consideration to the" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s802», "h/2", some 9⟩, rules := [{ kind := .definition, who := "coal mine", what := "land, structures, and equipment used in extracting and preparing coal", scope := "subchapters II, III, and IV of chapter", quote := "“coal mine” means an area of land" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s802», "i", some 10⟩, rules := [{ kind := .definition, who := "work of preparing the coal", what := "breaking, crushing, sizing, cleaning, washing, drying, mixing, storing, loading coal", quote := "“work of preparing the coal” means the" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s802», "j", some 11⟩, rules := [{ kind := .definition, who := "imminent danger", what := "condition or practice reasonably expected to cause death or serious harm", quote := "“imminent danger” means the existence of" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s802», "k", some 12⟩, rules := [{ kind := .definition, who := "accident", what := "mine explosion, ignition, fire, inundation, injury, or death", quote := "“accident” includes a mine explosion, mine ignition," }] },
+      { loc := ⟨UsLaw.Usc.T30.«s802», "l", some 13⟩, rules := [{ kind := .definition, who := "mandatory health or safety standard", what := "interim standards under subchapters II and III and promulgated standards", refs := [⟨UsLaw.Usc.T30.«s811», "", none⟩], quote := "“mandatory health or safety standard” means the" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s802», "m", some 14⟩, rules := [{ kind := .definition, who := "Panel", what := "Interim Compliance Panel established by chapter", refs := [⟨UsLaw.Usc.T30.«s804», "", none⟩], quote := "“Panel” means the Interim Compliance Panel" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s802», "n", some 15⟩, rules := [{ kind := .definition, who := "Administration", what := "Mine Safety and Health Administration in Department of Labor", quote := "“Administration” means the Mine Safety and" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s802», "o", some 16⟩, rules := [{ kind := .definition, who := "Commission", what := "Federal Mine Safety and Health Review Commission", quote := "“Commission” means the Federal Mine Safety" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s803 : Coverage :=
+  { sec := UsLaw.Usc.T30.«s803»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T30.«s803», "", none⟩, rules := [{ kind := .effect, who := "coal or other mine, operator, and miner", what := "subject to provisions of chapter", cond := ["products enter commerce or operations affect commerce"], quote := "shall be subject to the provisions of" }] }],
+    worded := [none] }
+
+noncomputable def c_s804 : Coverage :=
+  { sec := UsLaw.Usc.T30.«s804»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T30.«s804», "a", some 0⟩, rules := [{ kind := .establishment, who := "Congress", what := "establish Interim Compliance Panel composed of five designated officials", refs := [⟨UsLaw.Usc.T30.«s804», "a/1", some 1⟩, ⟨UsLaw.Usc.T30.«s804», "a/2", some 2⟩, ⟨UsLaw.Usc.T30.«s804», "a/3", some 3⟩, ⟨UsLaw.Usc.T30.«s804», "a/4", some 4⟩, ⟨UsLaw.Usc.T30.«s804», "a/5", some 5⟩], quote := "established the Interim Compliance Panel, which shall" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s804», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T30.«s804», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T30.«s804», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T30.«s804», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T30.«s804», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T30.«s804», "b", some 6⟩, rules := [{ kind := .right, who := "Interim Compliance Panel members", what := "serve without additional compensation and receive travel reimbursement", quote := "Members of the Panel shall serve without" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s804», "c", some 7⟩, rules := [{ kind := .duty, who := "Secretaries of HHS, Commerce, Interior, and Labor", what := "provide requested personnel and assistance to Panel", quote := "shall, upon request of the Panel, provide" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s804», "d", some 8⟩, rules := [{ kind := .effect, who := "Interim Compliance Panel", what := "three members constitute quorum and majority vote decides", quote := "Three members of the Panel shall constitute" },
+        { kind := .power, who := "Interim Compliance Panel members", what := "select chairman from among membership", quote := "chairman of the Panel shall be selected" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s804», "e", some 9⟩, rules := [{ kind := .power, who := "Interim Compliance Panel", what := "appoint administrative law judges necessary for chapter proceedings", refs := [⟨UsLaw.Usc.T5.«s3105», "", none⟩], quote := "authorized to appoint as many administrative law" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s804», "f", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T30.«s804», "f/1", some 11⟩, rules := [{ kind := .duty, who := "Interim Compliance Panel", what := "carry out duties and provide opportunity for public hearing", quote := "function of the Panel to carry out" },
+        { kind := .right, who := "operator or representative of miners", what := "file petition for review of final Panel decision", cond := ["aggrieved by final decision"], refs := [⟨UsLaw.Usc.T30.«s816», "", none⟩], quote := "aggrieved by a final decision of the" },
+        { kind := .duty, who := "Interim Compliance Panel", what := "make findings of fact and issue written decision", cond := ["hearing held"], refs := [⟨UsLaw.Usc.T5.«s554», "", none⟩], quote := "Panel shall make findings of fact and" },
+        { kind := .effect, who := "Interim Compliance Panel provisions", what := "terminate upon completion of Panel functions under chapter", quote := "provisions of this section shall terminate upon" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s804», "f/2", some 12⟩, rules := [{ kind := .duty, who := "Interim Compliance Panel", what := "submit annual written report to Secretary for transmittal to Congress", quote := "make an annual report, in writing, to" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s81 : Coverage :=
+  { sec := UsLaw.Usc.T30.«s81»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T30.«s81», "", none⟩, rules := [{ kind := .right, who := "nonmineral land claimant", what := "receive patent reserving coal to United States", cond := ["land subsequently classified as coal land"], quote := "receive a patent therefor, which shall contain" },
+        { kind := .prohibition, who := "any person", what := "not enter patented land to prospect or mine coal", exc := ["owner consents or court determines security"], quote := "no person shall enter upon said lands" },
+        { kind := .right, who := "patented landowner", what := "mine coal for domestic use on land | until: United States disposes of coal deposit", quote := "right to mine coal for use on" },
+        { kind := .right, who := "nonmineral claimant", what := "obtain hearing determining character of land", quote := "right of any locator, selector, or" }] }],
+    worded := [none] }
+
+noncomputable def c_s811 : Coverage :=
+  { sec := UsLaw.Usc.T30.«s811»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T30.«s811», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "develop, promulgate, and revise improved mandatory health or safety standards", quote := "develop, promulgate, and revise as may" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s811», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "request recommendation of an advisory committee", quote := "may request the recommendation of an" },
+        { kind := .duty, who := "Secretary", what := "provide advisory committee with proposals and pertinent factual information", quote := "Secretary shall provide such an advisory" },
+        { kind := .duty, who := "advisory committee", what := "submit recommendations regarding rule to be promulgated", when := "within 60 to 180 days", quote := "advisory committee shall submit to the" },
+        { kind := .duty, who := "Secretary", what := "refer NIOSH recommendation, publish proposed rule, or publish non-adoption determination", when := "within 60 days after receipt", quote := "must, within 60 days after receipt" },
+        { kind := .duty, who := "Secretary", what := "request recommendations of an advisory committee", cond := ["rule has significant economic impact"], refs := [⟨UsLaw.Usc.T30.«s812», "", none⟩], quote := "required to request the recommendations of" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s811», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "publish proposed mandatory standard rule in Federal Register", quote := "shall publish a proposed rule promulgating" },
+        { kind := .duty, who := "Secretary", what := "publish proposed rule or non-publication determination", when := "within 60 days following advisory submission", refs := [⟨UsLaw.Usc.T30.«s811», "a/1", some 1⟩], quote := "publish a proposed rule, or the" },
+        { kind := .duty, who := "Secretary", what := "afford interested persons 30 days to submit data or comments", quote := "afford interested persons a period of" },
+        { kind := .power, who := "Secretary", what := "extend comment period upon published finding of good cause", quote := "comment period may be extended by" },
+        { kind := .duty, who := "Secretary", what := "include full text, comparative changes, and index in publication", quote := "Publication shall include the text of" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s811», "a/3", some 3⟩, rules := [{ kind := .right, who := "interested person", what := "file written objections and request public hearing", when := "on or before comment period deadline", refs := [⟨UsLaw.Usc.T30.«s811», "a/2", some 2⟩], quote := "any interested person may file with" },
+        { kind := .duty, who := "Secretary", what := "publish Federal Register notice specifying standard and hearing details", when := "within 60 days after objection deadline", quote := "Secretary shall publish in the Federal" },
+        { kind := .duty, who := "Secretary", what := "commence hearing", when := "within 60 days after hearing notice", quote := "hearing under this subsection for the" },
+        { kind := .duty, who := "Secretary", what := "conduct hearings and provide procedures affording participation rights", quote := "Hearings required by this subsection shall" },
+        { kind := .power, who := "Secretary", what := "require attendance of witnesses and production of evidence by subpoena", quote := "may require by subpoena the attendance" },
+        { kind := .power, who := "United States district court", what := "issue order requiring compliance with subpoena upon petition", quote := "may, upon petition by the Secretary" },
+        { kind := .duty, who := "Secretary", what := "make hearing transcript available to public", quote := "transcript shall be taken of any" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s811», "a/4/A", some 5⟩, rules := [{ kind := .duty, who := "Secretary", what := "promulgate, modify, or revoke standards and publish reasons", when := "within 90 days after hearing certification", refs := [⟨UsLaw.Usc.T30.«s811», "a/3", some 3⟩], quote := "within 90 days after certification of" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s811», "a/4/B", some 6⟩, rules := [{ kind := .duty, who := "Secretary", what := "promulgate, modify, or revoke standards and publish reasons", cond := ["no hearing objections filed"], when := "within 90 days after objection expiration", quote := "within 90 days after the period" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s811», "a/4/C", some 7⟩, rules := [{ kind := .duty, who := "Secretary", what := "publish reasons for determining standard should not be promulgated", when := "within times specified in subparagraphs", refs := [⟨UsLaw.Usc.T30.«s811», "a/4/A", some 5⟩, ⟨UsLaw.Usc.T30.«s811», "a/4/B", some 6⟩], quote := "shall, within the times specified in" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s811», "a/5", some 8⟩, rules := [{ kind := .effect, who := "mandatory health or safety standard", what := "effective upon publication unless later date specified", quote := "effective upon publication in the Federal" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s811», "a/6/A", some 10⟩, rules := [{ kind := .duty, who := "Secretary", what := "set toxic material standards assuring no material health impairment", quote := "shall set standards which most adequately" },
+        { kind := .duty, who := "Secretary", what := "express mandatory standards in objective criteria and performance desired", cond := ["practicable"], quote := "standard promulgated shall be expressed in" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s811», "a/6/B", some 11⟩, rules := [{ kind := .duty, who := "Secretary of Health and Human Services", what := "determine potential toxicity of materials or agents in mines", quote := "shall, for each toxic material or" },
+        { kind := .duty, who := "Secretary of Health and Human Services", what := "submit toxicity determinations and pertinent criteria to Secretary", quote := "shall submit such determinations with respect" },
+        { kind := .duty, who := "Secretary", what := "appoint committee, propose rule, or publish determination not to", when := "within 60 days after receiving criteria", refs := [⟨UsLaw.Usc.T30.«s811», "a/1", some 1⟩, ⟨UsLaw.Usc.T30.«s811», "a/2", some 2⟩], quote := "within 60 days after receiving any" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s811», "a/7", some 12⟩, rules := [{ kind := .duty, who := "mandatory health or safety standard", what := "prescribe labels, warnings, protective equipment, monitoring, and exams", quote := "shall prescribe the use of labels" },
+        { kind := .right, who := "miner", what := "receive compensation at regular rate of pay upon transfer", cond := ["transferred due to hazard exposure"], quote := "continue to receive compensation for such" },
+        { kind := .power, who := "Secretary of Health and Human Services", what := "furnish research medical examinations at expense of HHS", quote := "may be furnished at the expense" },
+        { kind := .prohibition, who := "person", what := "furnish exam or test results except to authorized persons", quote := "shall be furnished only to the" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s811», "a/8", some 13⟩, rules := [{ kind := .duty, who := "Secretary", what := "promulgate separate standards for surface mine construction activity", cond := ["practicable"], quote := "promulgate separate mandatory health or safety" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s811», "a/9", some 14⟩, rules := [{ kind := .prohibition, who := "mandatory health or safety standard", what := "reduce protection afforded miners by existing standard", quote := "No mandatory health or safety standard" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s811», "b", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T30.«s811», "b/1", some 16⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide emergency temporary mandatory health or safety standard", cond := ["miners exposed to grave danger"], quote := "Secretary shall provide, without regard to" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s811», "b/2", some 17⟩, rules := [{ kind := .effect, who := "temporary mandatory health or safety standard", what := "effective until superseded by standard under paragraph (3)", refs := [⟨UsLaw.Usc.T30.«s811», "b/3", some 18⟩], quote := "effective until superseded by a mandatory" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s811», "b/3", some 18⟩, rules := [{ kind := .duty, who := "Secretary", what := "commence subsection (a) proceeding using temporary standard as proposed rule", when := "upon publication in Federal Register", refs := [⟨UsLaw.Usc.T30.«s811», "a", some 0⟩], quote := "shall commence a proceeding in accordance" },
+        { kind := .duty, who := "Secretary", what := "promulgate mandatory health or safety standard", when := "no later than 9 months", refs := [⟨UsLaw.Usc.T30.«s811», "b/2", some 17⟩], quote := "promulgate a mandatory health or safety" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s811», "c", some 19⟩, rules := [{ kind := .power, who := "Secretary", what := "modify application of mandatory safety standard to a mine", cond := ["equivalent protection guaranteed or diminution prevented"], quote := "may modify the application of any" },
+        { kind := .duty, who := "Secretary", what := "publish notice, give notice to affected parties, and investigate", when := "upon receipt of petition", quote := "Secretary shall publish notice thereof and" },
+        { kind := .right, who := "operator or representative of miners", what := "public hearing regarding safety standard modification", quote := "opportunity for a public hearing at" },
+        { kind := .duty, who := "Secretary", what := "make findings public and available before granting exception", quote := "findings of the Secretary or his" },
+        { kind := .duty, who := "Secretary", what := "issue decision incorporating findings and send copy to parties", quote := "Secretary shall issue a decision incorporating" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s811», "d", some 20⟩, rules := [{ kind := .right, who := "adversely affected person", what := "file petition challenging validity of mandatory standard", when := "prior to 60th day after", scope := "Court of Appeals for DC Circuit or local circuit", quote := "file a petition challenging the validity" },
+        { kind := .effect, who := "petition challenging standard", what := "does not operate as stay unless ordered by court", quote := "shall not, unless otherwise ordered by" },
+        { kind := .prohibition, who := "court", what := "consider objection not urged before Secretary", exc := ["excused for good cause shown"], quote := "No objection that has not been" },
+        { kind := .effect, who := "mandatory health or safety standard", what := "not subject to challenge for exceeded time limitations", quote := "validity of any mandatory health or" },
+        { kind := .effect, who := "subsection (d) procedures", what := "exclusive means of challenging validity of mandatory standard", quote := "exclusive means of challenging the validity" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s811», "e", some 21⟩, rules := [{ kind := .duty, who := "Secretary", what := "send copy of proposed standard or regulation to mine operator and representative", when := "at time of publication", quote := "Secretary shall send a copy of" },
+        { kind := .duty, who := "operator or agent", what := "post copy of proposed standard immediately on mine bulletin board", quote := "immediately posted on the bulletin board" },
+        { kind := .effect, who := "failure to receive notice", what := "does not relieve obligation to comply with standard or regulation", quote := "failure to receive such notice shall" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
+
+noncomputable def c_s812 : Coverage :=
+  { sec := UsLaw.Usc.T30.«s812»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T30.«s812», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T30.«s812», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary of the Interior", what := "appoint advisory committee on mine safety research and designate chairman", quote := "Secretary of the Interior shall appoint" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s812», "a/1/A", some 2⟩, rules := [{ kind := .definition, who := "member", what := "Director of Office of Science and Technology or delegate", quote := "Director of the Office of Science" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s812», "a/1/B", some 3⟩, rules := [{ kind := .definition, who := "member", what := "Director of NIST or delegate", quote := "Director of the National Institute of" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s812», "a/1/C", some 4⟩, rules := [{ kind := .definition, who := "member", what := "Director of the National Science Foundation or delegate", quote := "Director of the National Science Foundation" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s812», "a/1/D", some 5⟩, rules := [{ kind := .definition, who := "member", what := "other knowledgeable persons appointed by Secretary of the Interior", quote := "such other persons as the Secretary" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s812», "a/2", some 6⟩, rules := [{ kind := .duty, who := "advisory committee", what := "consult with and make recommendations to Secretary of the Interior", quote := "advisory committee shall consult with, and" },
+        { kind := .duty, who := "Secretary of the Interior", what := "consult with and consider recommendations of advisory committee", quote := "Secretary of the Interior shall consult" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s812», "a/3", some 7⟩, rules := [{ kind := .effect, who := "safety research committee chairman and majority", what := "individuals without economic interest in mining industry or government employment", refs := [⟨UsLaw.Usc.T30.«s812», "a/1/D", some 5⟩], quote := "chairman of the committee and a" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s812», "b", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T30.«s812», "b/1", some 9⟩, rules := [{ kind := .duty, who := "Secretary of Health and Human Services", what := "appoint advisory committee on health research and designate chairman", quote := "Secretary of Health and Human Services" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s812», "b/1/A", some 10⟩, rules := [{ kind := .definition, who := "member", what := "Director, United States Bureau of Mines, or delegate", quote := "Director, United States Bureau of Mines" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s812», "b/1/B", some 11⟩, rules := [{ kind := .definition, who := "member", what := "Director of the National Science Foundation or delegate", quote := "Director of the National Science Foundation," }] },
+      { loc := ⟨UsLaw.Usc.T30.«s812», "b/1/C", some 12⟩, rules := [{ kind := .definition, who := "member", what := "Director of the National Institutes of Health or delegate", quote := "Director of the National Institutes of" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s812», "b/1/D", some 13⟩, rules := [{ kind := .definition, who := "member", what := "other knowledgeable persons appointed by Secretary of HHS", quote := "such other persons as the Secretary" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s812», "b/2", some 14⟩, rules := [{ kind := .duty, who := "advisory committee", what := "consult with and make recommendations to Secretary of HHS", quote := "advisory committee shall consult with, and" },
+        { kind := .duty, who := "Secretary of Health and Human Services", what := "consult with and consider recommendations of advisory committee", quote := "Secretary of Health and Human Services" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s812», "b/3", some 15⟩, rules := [{ kind := .effect, who := "health research committee chairman and majority", what := "individuals without economic interest in mining industry or government employment", refs := [⟨UsLaw.Usc.T30.«s812», "b/1/D", some 13⟩], quote := "chairman of the committee and a" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s812», "c", some 16⟩, rules := [{ kind := .power, who := "Secretary or Secretary of HHS", what := "appoint other advisory committees and chairmen", quote := "may appoint other advisory committees as" },
+        { kind := .effect, who := "advisory committee majority", what := "individuals without economic interest in mining industry or government employment", quote := "majority of the members (including the" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s812», "d", some 17⟩, rules := [{ kind := .right, who := "advisory committee members", what := "compensation not exceeding GS-18 maximum and full expense reimbursement", exc := ["officers or employees of government"], amt := "max GS-18", refs := [⟨UsLaw.Usc.T5.«s5332», "", none⟩], quote := "entitled to receive compensation at a" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s813 : Coverage :=
+  { sec := UsLaw.Usc.T30.«s813»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T30.«s813», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary or Secretary of Health and Human Services", what := "make frequent inspections and investigations in mines each year", quote := "shall make frequent inspections and investigations" },
+        { kind := .prohibition, who := "Secretary and Secretary of Health and Human Services", what := "provide advance notice of an inspection to any person", exc := ["carrying out clauses (1) or (2)"], quote := "no advance notice of an inspection shall" },
+        { kind := .permission, who := "Secretary of Health and Human Services", what := "give advance notice of inspections", cond := ["carrying out requirements of clauses (1) and (2)"], quote := "may give advance notice of inspections" },
+        { kind := .duty, who := "Secretary", what := "inspect each underground mine at least four times a year", amt := "4 inspections per year", quote := "shall make inspections of each underground" },
+        { kind := .duty, who := "Secretary", what := "inspect each surface mine at least two times a year", amt := "2 inspections per year", quote := "of each surface coal or other mine" },
+        { kind := .duty, who := "Secretary", what := "develop guidelines for additional inspections of mines", quote := "shall develop guidelines for additional inspections" },
+        { kind := .right, who := "Secretary, Secretary of HHS, and authorized representatives", what := "enter to, upon, or through any mine for inspection or investigation", quote := "shall have a right of entry to" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s813», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "hold public hearings after notice, issue subpoenas, and administer oaths", quote := "may, after notice, hold public hearings" },
+        { kind := .effect, who := "witnesses summoned under subsection (b)", what := "receive same fees and mileage paid in US courts", quote := "Witnesses summoned shall be paid the same" },
+        { kind := .power, who := "US district court", what := "issue order requiring person to appear, testify, or produce documents", quote := "shall have jurisdiction to issue an order" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s813», "c", some 2⟩, rules := [{ kind := .duty, who := "Secretary and Secretary of Health and Human Services", what := "issue regulations requiring operators to maintain exposure records", quote := "shall issue regulations requiring operators to maintain" },
+        { kind := .duty, who := "operator", what := "promptly notify exposed miner and inform of corrective action taken", cond := ["exposure exceeds prescribed standards"], quote := "Each operator shall promptly notify any miner" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s813», "d", some 3⟩, rules := [{ kind := .duty, who := "operator or agent", what := "investigate all accidents to determine cause and prevention", quote := "shall be investigated by the operator or" },
+        { kind := .duty, who := "operator", what := "keep records of accidents and make available to Secretary and State", quote := "Records of such accidents and investigations shall" },
+        { kind := .right, who := "interested persons", what := "inspect accident and investigation records", quote := "shall be open for inspection by interested" },
+        { kind := .duty, who := "operator", what := "report accident records including man-hours worked at least annually", amt := "at least annually", quote := "shall be reported at a frequency determined" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s813», "e", some 4⟩, rules := [{ kind := .duty, who := "Secretary and Secretary of Health and Human Services", what := "obtain information without imposing unreasonable burden on operators", quote := "shall be obtained in such a manner" },
+        { kind := .duty, who := "Secretary and Secretary of Health and Human Services", what := "reduce unnecessary duplication of effort in obtaining information", quote := "Unnecessary duplication of effort in obtaining" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s813», "f", some 5⟩, rules := [{ kind := .right, who := "representative of operator and representative of miners", what := "accompany inspector during physical inspection and participate in conferences", quote := "shall be given an opportunity to accompany" },
+        { kind := .duty, who := "Secretary or authorized representative", what := "consult with reasonable number of miners", cond := ["no authorized miner representative"], quote := "shall consult with a reasonable number of" },
+        { kind := .right, who := "representative of miners who is operator employee", what := "suffer no loss of pay during inspection participation", quote := "shall suffer no loss of pay during" },
+        { kind := .power, who := "Secretary or authorized representative", what := "permit each party equal number of additional representatives", cond := ["more than one representative would aid inspection"], quote := "can permit each party to have an" },
+        { kind := .right, who := "only one representative of miners who is employee", what := "suffer no loss of pay during inspection participation", quote := "only one such representative of miners who" },
+        { kind := .effect, who := "compliance with subsection (f)", what := "not a jurisdictional prerequisite to enforcement of chapter", quote := "shall not be a jurisdictional prerequisite to" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s813», "g", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T30.«s813», "g/1", some 7⟩, rules := [{ kind := .right, who := "miner or representative of miners", what := "obtain immediate inspection by giving written notice of violation or danger", quote := "shall have a right to obtain an" },
+        { kind := .duty, who := "Secretary or authorized representative", what := "provide copy of notice to operator no later than inspection", quote := "a copy shall be provided the operator" },
+        { kind := .duty, who := "Secretary or authorized representative", what := "notify operator forthwith", cond := ["complaint indicates imminent danger exists"], quote := "operator or his agent shall be notified" },
+        { kind := .prohibition, who := "Secretary and authorized representatives", what := "disclose names of complainant or miners in notice copy or notification", quote := "shall not appear in such copy or" },
+        { kind := .duty, who := "Secretary or authorized representative", what := "make special inspection as soon as possible", when := "upon receipt of notification", quote := "special inspection shall be made as soon" },
+        { kind := .duty, who := "Secretary", what := "notify miner or representative in writing", cond := ["Secretary determines violation or danger does not exist"], quote := "shall notify the miner or representative" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s813», "g/2", some 8⟩, rules := [{ kind := .permission, who := "representative of miners or miner", what := "notify Secretary in writing of violation or imminent danger", when := "prior to or during inspection", quote := "may notify the Secretary or any representative" },
+        { kind := .duty, who := "Secretary", what := "establish procedures for informal review of refusal to issue citation/order", quote := "shall, by regulation, establish procedures for" },
+        { kind := .duty, who := "Secretary", what := "furnish written statement of reasons for final disposition", quote := "shall furnish the representative of miners or" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s813», "h", some 9⟩, rules := [{ kind := .duty, who := "operator", what := "maintain records, make reports, and provide information required by Secretaries", quote := "every operator of a coal or other" },
+        { kind := .power, who := "Secretary or Secretary of Health and Human Services", what := "compile, analyze, and publish reports or information obtained", quote := "authorized to compile, analyze, and publish" },
+        { kind := .permission, who := "Secretary or Secretary of Health and Human Services", what := "publish or release required records, reports, findings, citations, or orders", exc := ["otherwise specifically provided by chapter"], quote := "may be published from time to time" },
+        { kind := .duty, who := "Secretary or Secretary of Health and Human Services", what := "make records, reports, findings, citations, notices, or orders publicly available", exc := ["otherwise specifically provided by chapter"], quote := "shall be made available for public inspection" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s813», "i", some 10⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide spot inspection every five working days at irregular intervals", cond := ["excessive methane liberation, fatal gas ignition/explosion in past 5 years, or hazardous condition"], amt := "1 spot inspection per 5 working days", quote := "shall provide a minimum of one spot" },
+        { kind := .definition, who := "liberation of excessive quantities of methane or other explosive gases", what := "liberation of more than one million cubic feet during 24-hour period", amt := ">1,000,000 cu ft / 24 hr", quote := "shall mean liberation of more than one" },
+        { kind := .duty, who := "Secretary", what := "provide spot inspection every 10 working days at irregular intervals", cond := ["mine liberates over 500,000 cubic feet explosive gases per 24-hour period"], amt := "1 spot inspection per 10 working days", quote := "shall provide a minimum of one spot inspection by his authorized representative of all or part of such mine every 10" },
+        { kind := .duty, who := "Secretary", what := "provide spot inspection every 15 working days at irregular intervals", cond := ["mine liberates over 200,000 cubic feet explosive gases per 24-hour period"], amt := "1 spot inspection per 15 working days", quote := "shall provide a minimum of one spot inspection by his authorized representative of all or part of such mine every 15" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s813», "j", some 11⟩, rules := [{ kind := .duty, who := "operator", what := "notify Secretary of accident and preserve evidence", quote := "operator shall notify the Secretary thereof and" },
+        { kind := .duty, who := "operator", what := "provide accident notification within 15 minutes of realizing fatality or potentially fatal injury/entrapment", when := "within 15 minutes of realizing occurrence", quote := "shall be provided by the operator within" },
+        { kind := .duty, who := "Secretary or authorized representative", what := "take action deemed appropriate to protect life during rescue and recovery", cond := ["rescue and recovery work is necessary"], quote := "shall take whatever action he deems appropriate" },
+        { kind := .permission, who := "Secretary or authorized representative", what := "supervise and direct rescue and recovery activities", cond := ["rescue and recovery work is necessary"], quote := "may, if he deems it appropriate" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s813», "k", some 12⟩, rules := [{ kind := .power, who := "authorized representative of the Secretary", what := "issue orders deemed appropriate to insure safety in mine accident", when := "when present at accident", quote := "may issue such orders as he deems" },
+        { kind := .duty, who := "operator", what := "obtain approval of representative for recovery plan", quote := "operator of such mine shall obtain the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s814 : Coverage :=
+  { sec := UsLaw.Usc.T30.«s814»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T30.«s814», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary or authorized representative", what := "issue citation with reasonable promptness describing violation and setting abatement time", cond := ["belief that operator violated chapter, standard, rule, order, or regulation"], quote := "shall, with reasonable promptness, issue a" },
+        { kind := .effect, who := "reasonable promptness requirement for citation", what := "not a jurisdictional prerequisite to enforcement of chapter", quote := "shall not be a jurisdictional prerequisite to" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s814», "b", some 1⟩, rules := [{ kind := .duty, who := "authorized representative of the Secretary", what := "determine affected area and issue withdrawal order", cond := ["violation unabated and abatement time should not be extended"], refs := [⟨UsLaw.Usc.T30.«s814», "c", some 2⟩], quote := "shall promptly issue an order requiring" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s814», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T30.«s814», "c/1", some 3⟩, rules := [{ kind := .exemption, who := "person necessary to eliminate condition", what := "withdrawal from or entry prohibition into area subject to withdrawal order", refs := [⟨UsLaw.Usc.T30.«s814», "b", some 1⟩, ⟨UsLaw.Usc.T30.«s814», "d/1", some 8⟩, ⟨UsLaw.Usc.T30.«s814», "e/1", some 11⟩, ⟨UsLaw.Usc.T30.«s814», "f", some 15⟩], quote := "shall not be required to be" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s814», "c/2", some 4⟩, rules := [{ kind := .exemption, who := "public official on official duty", what := "withdrawal from or entry prohibition into area subject to withdrawal order", refs := [⟨UsLaw.Usc.T30.«s814», "b", some 1⟩, ⟨UsLaw.Usc.T30.«s814», "d/1", some 8⟩, ⟨UsLaw.Usc.T30.«s814», "e/1", some 11⟩, ⟨UsLaw.Usc.T30.«s814», "f", some 15⟩], quote := "any public official whose official duties" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s814», "c/3", some 5⟩, rules := [{ kind := .exemption, who := "qualified representative of miners investigating conditions", what := "withdrawal from or entry prohibition into area subject to withdrawal order", refs := [⟨UsLaw.Usc.T30.«s814», "b", some 1⟩, ⟨UsLaw.Usc.T30.«s814», "d/1", some 8⟩, ⟨UsLaw.Usc.T30.«s814», "e/1", some 11⟩, ⟨UsLaw.Usc.T30.«s814», "f", some 15⟩], quote := "any representative of the miners in" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s814», "c/4", some 6⟩, rules := [{ kind := .exemption, who := "consultant to persons listed in c/1 through c/3", what := "withdrawal from or entry prohibition into area subject to withdrawal order", refs := [⟨UsLaw.Usc.T30.«s814», "c/1", some 3⟩, ⟨UsLaw.Usc.T30.«s814», "c/2", some 4⟩, ⟨UsLaw.Usc.T30.«s814», "c/3", some 5⟩], quote := "any consultant to any of the" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s814», "d", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T30.«s814», "d/1", some 8⟩, rules := [{ kind := .duty, who := "authorized representative of the Secretary", what := "include unwarrantable failure finding in citation", cond := ["violation caused by unwarrantable failure and contributes to hazard"], quote := "shall include such finding in any" },
+        { kind := .duty, who := "authorized representative of the Secretary", what := "issue order requiring withdrawal of persons from affected area", cond := ["another unwarrantable failure violation found within 90 days"], refs := [⟨UsLaw.Usc.T30.«s814», "c", some 2⟩], quote := "shall forthwith issue an order requiring" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s814», "d/2", some 9⟩, rules := [{ kind := .duty, who := "authorized representative of the Secretary", what := "promptly issue withdrawal order upon finding similar violations | until: inspection discloses no similar violations", refs := [⟨UsLaw.Usc.T30.«s814», "d/1", some 8⟩], quote := "withdrawal order shall promptly be issued" },
+        { kind := .effect, who := "paragraph (1) provisions", what := "become applicable again after inspection discloses no similar violations", refs := [⟨UsLaw.Usc.T30.«s814», "d/1", some 8⟩], quote := "provisions of paragraph (1) shall again" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s814», "e", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T30.«s814», "e/1", some 11⟩, rules := [{ kind := .duty, who := "Secretary or authorized representative", what := "give operator written notice that pattern of violations exists", cond := ["pattern of significant and substantial violations exists"], quote := "shall be given written notice that" },
+        { kind := .duty, who := "authorized representative of the Secretary", what := "issue withdrawal order for affected area", cond := ["significant and substantial violation found within 90 days after notice"], refs := [⟨UsLaw.Usc.T30.«s814», "c", some 2⟩], quote := "authorized representative shall issue an order" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s814», "e/2", some 12⟩, rules := [{ kind := .duty, who := "authorized representative of the Secretary", what := "issue withdrawal order upon finding significant and substantial violation on subsequent inspection", refs := [⟨UsLaw.Usc.T30.«s814», "e/1", some 11⟩], quote := "withdrawal order shall be issued by" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s814», "e/3", some 13⟩, rules := [{ kind := .effect, who := "pattern of violations", what := "deemed terminated when inspection of entire mine finds no significant/substantial violations", refs := [⟨UsLaw.Usc.T30.«s814», "e/1", some 11⟩, ⟨UsLaw.Usc.T30.«s814», "e/2", some 12⟩], quote := "pattern of violations that resulted in" },
+        { kind := .effect, who := "paragraphs (1) and (2)", what := "apply again if operator reestablishes pattern of violations", refs := [⟨UsLaw.Usc.T30.«s814», "e/1", some 11⟩, ⟨UsLaw.Usc.T30.«s814», "e/2", some 12⟩], quote := "paragraphs (1) and (2) shall again" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s814», "e/4", some 14⟩, rules := [{ kind := .power, who := "Secretary", what := "make rules establishing criteria for pattern of violations", quote := "Secretary shall make such rules as" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s814», "f", some 15⟩, rules := [{ kind := .duty, who := "Secretary or authorized representative", what := "issue citation fixing reasonable time for abatement of respirable dust violation", cond := ["applicable limit on respirable dust concentration is exceeded"], quote := "shall issue a citation fixing a" },
+        { kind := .duty, who := "operator", what := "take required dust samples of affected area during each production shift | during: period fixed for abatement", quote := "operator of the mine shall cause" },
+        { kind := .duty, who := "Secretary or authorized representative", what := "determine affected area and issue withdrawal order", cond := ["respirable dust violation remains unabated and time not extended"], refs := [⟨UsLaw.Usc.T30.«s814», "c", some 2⟩], quote := "shall promptly issue an order requiring" },
+        { kind := .duty, who := "Secretary", what := "dispatch dust control personnel to mine upon operator request", when := "as soon as possible after order issued", quote := "shall dispatch to the mine involved" },
+        { kind := .power, who := "dispatched dust control personnel", what := "require operator to take actions deemed appropriate to insure health", quote := "may require the operator to take" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s814», "g", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T30.«s814», "g/1", some 17⟩, rules := [{ kind := .duty, who := "Secretary or authorized representative", what := "issue order declaring untrained miner hazard and requiring immediate withdrawal", cond := ["miner employed without requisite safety training"], quote := "shall issue an order under this" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s814», "g/2", some 18⟩, rules := [{ kind := .prohibition, who := "operator", what := "discharge or discriminate against miner ordered withdrawn under paragraph (1)", refs := [⟨UsLaw.Usc.T30.«s814», "g/1", some 17⟩], quote := "No miner who is ordered withdrawn" },
+        { kind := .right, who := "miner ordered withdrawn under paragraph (1)", what := "suffer no loss of compensation during training and determination period", refs := [⟨UsLaw.Usc.T30.«s814», "g/1", some 17⟩], quote := "shall suffer a loss of compensation" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s814», "h", some 19⟩, rules := [{ kind := .effect, who := "citation or order issued under section", what := "remains in effect until modified, terminated, or vacated", quote := "shall remain in effect until modified" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
+
+noncomputable def c_s815 : Coverage :=
+  { sec := UsLaw.Usc.T30.«s815»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T30.«s815», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "notify operator of proposed civil penalty and 30-day contest period", when := "within reasonable time", quote := "notify the operator by certified mail" },
+        { kind := .duty, who := "Secretary", what := "send copy of notification to representative of miners", quote := "A copy of such notification shall be sent" },
+        { kind := .effect, who := "citation and proposed penalty", what := "deemed final order of Commission not subject to review", cond := ["operator fails to notify contest within 30 days", "no notice filed under subsection (d)"], refs := [⟨UsLaw.Usc.T30.«s815», "d", some 13⟩], quote := "deemed a final order of the Commission" },
+        { kind := .effect, who := "operator refusal of certified mail", what := "constitutes receipt within subsection", quote := "Refusal by the operator or his agent" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s815», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T30.«s815», "b/1/A", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "notify operator of failure to correct and proposed penalty", cond := ["operator failed to correct violation within period"], quote := "Secretary shall notify the operator by certified mail" },
+        { kind := .duty, who := "Secretary", what := "send copy of proposed penalty notification to representative of mine employees", quote := "copy of such notification of the proposed assessment" },
+        { kind := .effect, who := "notification of proposed assessment", what := "deemed final order of Commission not subject to review", cond := ["operator fails to contest within 30 days"], quote := "deemed a final order of the Commission and not subject" },
+        { kind := .effect, who := "operator refusal of certified mail", what := "constitutes receipt within subsection", quote := "Refusal by the operator or his agent to accept" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s815», "b/1/B", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider operator history, size, negligence, business effect, gravity, and good faith", quote := "the Secretary shall consider the operator’s history" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s815», "b/2", some 5⟩, rules := [{ kind := .permission, who := "applicant", what := "file written request for temporary relief with Commission", quote := "applicant may file with the Commission a written request" },
+        { kind := .power, who := "Commission", what := "grant temporary relief from specified orders", exc := ["citation issued under cited subsection (a) or (f)"], refs := [⟨UsLaw.Usc.T30.«s815», "b/2/A", some 6⟩, ⟨UsLaw.Usc.T30.«s815», "b/2/B", some 7⟩, ⟨UsLaw.Usc.T30.«s815», "b/2/C", some 8⟩], quote := "The Commission may grant such relief" },
+        { kind := .prohibition, who := "Commission", what := "grant temporary relief for citation under cited subsection (a) or (f)", quote := "No temporary relief shall be granted in the case" },
+        { kind := .duty, who := "Commission", what := "provide procedure for expedited consideration of temporary relief applications", quote := "Commission shall provide a procedure for expedited consideration" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s815», "b/2/A", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T30.«s815», "b/2/B", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T30.«s815», "b/2/C", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T30.«s815», "c", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T30.«s815», "c/1", some 10⟩, rules := [{ kind := .prohibition, who := "person", what := "discriminate against, discharge, or interfere with miner, representative, or applicant", quote := "No person shall discharge or in any manner discriminate" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s815», "c/2", some 11⟩, rules := [{ kind := .permission, who := "miner, applicant, or representative", what := "file complaint with Secretary alleging discrimination", when := "within 60 days after violation", quote := "file a complaint with the Secretary alleging such discrimination" },
+        { kind := .duty, who := "Secretary", what := "forward complaint copy to respondent and commence investigation", when := "within 15 days of receipt", quote := "Secretary shall forward a copy of the complaint" },
+        { kind := .duty, who := "Commission", what := "order immediate reinstatement of miner on expedited basis", cond := ["Secretary finds complaint not frivolously brought"], quote := "Commission, on an expedited basis upon application" },
+        { kind := .duty, who := "Secretary", what := "file complaint with Commission and propose appropriate relief order", cond := ["Secretary determines subsection violated"], quote := "immediately file a complaint with the Commission" },
+        { kind := .duty, who := "Commission", what := "afford hearing opportunity and issue order affirming, modifying, or vacating", quote := "Commission shall afford an opportunity for a hearing" },
+        { kind := .effect, who := "Commission order", what := "becomes final 30 days after issuance", quote := "Such order shall become final 30 days" },
+        { kind := .power, who := "Commission", what := "require affirmative action abating violation, including rehiring with back pay", quote := "Commission shall have authority in such proceedings" },
+        { kind := .permission, who := "complaining miner, applicant, or representative", what := "present additional evidence on own behalf during hearing", quote := "complaining miner, applicant, or representative of miners may present" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s815», "c/3", some 12⟩, rules := [{ kind := .duty, who := "Secretary", what := "notify complainant in writing of violation determination", when := "within 90 days of complaint receipt", refs := [⟨UsLaw.Usc.T30.«s815», "c/2", some 11⟩], quote := "Secretary shall notify, in writing, the miner" },
+        { kind := .right, who := "complainant", what := "file action before Commission charging discrimination or interference", cond := ["Secretary determines no violation"], when := "within 30 days of notice", refs := [⟨UsLaw.Usc.T30.«s815», "c/1", some 10⟩], quote := "complainant shall have the right, within 30 days" },
+        { kind := .duty, who := "Commission", what := "afford hearing and issue order dismissing or sustaining charges", quote := "Commission shall afford an opportunity for a hearing (in accordance" },
+        { kind := .effect, who := "Commission order", what := "becomes final 30 days after issuance", quote := "Such order shall become final 30 days after" },
+        { kind := .duty, who := "Commission", what := "assess reasonable costs, expenses, and attorney's fees against violator", cond := ["order sustains complainant charges"], quote := "a sum equal to the aggregate amount" },
+        { kind := .duty, who := "Secretary and Commission", what := "expedite proceedings under this section", quote := "Proceedings under this section shall be expedited" },
+        { kind := .effect, who := "Commission order", what := "subject to judicial review", quote := "subject to judicial review in accordance with" },
+        { kind := .effect, who := "violation of paragraph (1)", what := "subject to sections 818 and 820(a) of title", refs := [⟨UsLaw.Usc.T30.«s815», "c/1", some 10⟩], quote := "subject to the provisions of sections 818 and 820(a)" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s815», "d", some 13⟩, rules := [{ kind := .duty, who := "Secretary", what := "immediately advise Commission of operator or miner contest notification", cond := ["operator or miner notifies contest within 30 days"], refs := [⟨UsLaw.Usc.T30.«s815», "a", some 0⟩, ⟨UsLaw.Usc.T30.«s815», "b", some 1⟩], quote := "Secretary shall immediately advise the Commission" },
+        { kind := .duty, who := "Commission", what := "afford hearing opportunity and issue order based on factual findings", quote := "Commission shall afford an opportunity for a hearing (in accordance with" },
+        { kind := .effect, who := "Commission order", what := "becomes final 30 days after issuance", quote := "Such order shall become final 30 days" },
+        { kind := .duty, who := "Commission", what := "provide affected miners or representatives opportunity to participate as parties", quote := "rules of procedure prescribed by the Commission shall provide" },
+        { kind := .duty, who := "Commission", what := "expedite proceedings for hearing appeals of cited orders", quote := "Commission shall take whatever action is necessary to expedite" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s816 : Coverage :=
+  { sec := UsLaw.Usc.T30.«s816»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T30.«s816», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T30.«s816», "a/1", some 1⟩, rules := [{ kind := .right, who := "person adversely affected or aggrieved", what := "obtain review of Commission order in court of appeals", when := "within 30 days following order issuance", quote := "Any person adversely affected or aggrieved by an order" },
+        { kind := .duty, who := "Commission", what := "file record in court upon transmission of petition", quote := "thereupon the Commission shall file in the court" },
+        { kind := .power, who := "court", what := "affirm, modify, or set aside Commission order and enforce", quote := "power to make and enter upon the pleadings" },
+        { kind := .prohibition, who := "court", what := "consider objection not urged before Commission", exc := ["excused because of extraordinary circumstances"], quote := "No objection that has not been urged before" },
+        { kind := .effect, who := "Commission factual findings", what := "conclusive if supported by substantial evidence", quote := "findings of the Commission with respect to questions of fact" },
+        { kind := .power, who := "court", what := "order additional material evidence taken before Commission", quote := "court may order such additional evidence to be taken" },
+        { kind := .power, who := "Commission", what := "modify or make new factual findings and modify original order", quote := "Commission may modify its findings as to the facts" },
+        { kind := .duty, who := "Commission", what := "file modified or new findings", quote := "shall file such modified or new findings" },
+        { kind := .effect, who := "court judgment and decree after remand", what := "final, subject to Supreme Court review", quote := "jurisdiction of the court shall be exclusive and its judgment" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s816», "a/2", some 2⟩, rules := [{ kind := .power, who := "court", what := "grant temporary relief pending final determination", exc := ["order pertains to section 814(a) or (f) citation"], refs := [⟨UsLaw.Usc.T30.«s816», "a/2/A", some 3⟩, ⟨UsLaw.Usc.T30.«s816», "a/2/B", some 4⟩, ⟨UsLaw.Usc.T30.«s816», "a/2/C", some 5⟩], quote := "court may, under such conditions as it may prescribe, grant" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s816», "a/2/A", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T30.«s816», "a/2/B", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T30.«s816», "a/2/C", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T30.«s816», "a/3", some 6⟩, rules := [{ kind := .power, who := "court", what := "grant temporary relief pending review of Panel order or decision", refs := [⟨UsLaw.Usc.T30.«s816», "a/3/A", some 7⟩, ⟨UsLaw.Usc.T30.«s816», "a/3/B", some 8⟩], quote := "court may, under such conditions as it may prescribe, grant such temporary relief" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s816», "a/3/A", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T30.«s816», "a/3/B", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T30.«s816», "b", some 9⟩, rules := [{ kind := .right, who := "Secretary", what := "obtain review or enforcement of final Commission order in court of appeals", quote := "Secretary may also obtain review or enforcement" },
+        { kind := .effect, who := "Commission findings and order", what := "conclusive for Secretary enforcement petition filed after 30 days", cond := ["no petition for review filed within 30 days"], refs := [⟨UsLaw.Usc.T30.«s816», "a", some 0⟩], quote := "Commission’s findings of fact and order shall be conclusive" },
+        { kind := .duty, who := "clerk of court", what := "enter decree enforcing order and transmit copy to Secretary and operator", exc := ["otherwise ordered by court"], quote := "clerk of the court, unless otherwise ordered by the court" },
+        { kind := .power, who := "court of appeals", what := "assess penalties and invoke remedies in contempt proceeding", quote := "court of appeals may assess the penalties provided" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s816», "c", some 10⟩, rules := [{ kind := .effect, who := "proceeding commencement", what := "does not stay Commission or Panel order or decision", exc := ["specifically ordered by court"], quote := "shall not, unless specifically ordered by the court, operate as a stay" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
 noncomputable def c_s817 : Coverage :=
   { sec := UsLaw.Usc.T30.«s817»,
@@ -63,6 +408,12 @@ noncomputable def c_s819 : Coverage :=
         { kind := .duty, who := "operator", what := "file controlling person details and health official", cond := ["mine subject to outside control"], quote := "there shall be filed with the Secretary" },
         { kind := .exemption, who := "designated health and safety official", what := "not subject to penalty by mere designation", quote := "designation of a health and safety official" }] }],
     worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s82 : Coverage :=
+  { sec := UsLaw.Usc.T30.«s82»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T30.«s82», "", none⟩, rules := [{ kind := .duty, who := "Secretary of the Interior", what := "issue patent without coal reservation if reclassified noncoal", refs := [⟨UsLaw.Usc.T30.«s81», "", none⟩, ⟨UsLaw.Usc.T30.«s83», "", none⟩, ⟨UsLaw.Usc.T30.«s84», "", none⟩, ⟨UsLaw.Usc.T30.«s85», "", none⟩], quote := "authorized and directed in cases where patents" }] }],
+    worded := [none] }
 
 noncomputable def c_s820 : Coverage :=
   { sec := UsLaw.Usc.T30.«s820»,
@@ -239,6 +590,19 @@ noncomputable def c_s826 : Coverage :=
       { loc := ⟨UsLaw.Usc.T30.«s826», "c", some 4⟩, rules := [{ kind := .definition, who := "regular employer", what := "entity that is legal or statutory employer under State law", quote := "“regular employer” means the entity" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
+noncomputable def c_s83 : Coverage :=
+  { sec := UsLaw.Usc.T30.«s83»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T30.«s83», "", none⟩, rules := [{ kind := .effect, who := "coal lands outside Alaska", what := "subject to homestead, desert-land, selection, reclamation entries", scope := "United States exclusive of Alaska", refs := [⟨UsLaw.Usc.T30.«s84», "", none⟩, ⟨UsLaw.Usc.T30.«s85», "", none⟩], quote := "shall be subject to appropriate entry under" },
+        { kind := .permission, who := "good-faith claimant prior to June 22, 1910", what := "perfect nonmineral entry and receive limited patent", refs := [⟨UsLaw.Usc.T30.«s84», "", none⟩, ⟨UsLaw.Usc.T30.«s85», "", none⟩], quote := "perfect the same under the provisions of" }] }],
+    worded := [none] }
+
+noncomputable def c_s84 : Coverage :=
+  { sec := UsLaw.Usc.T30.«s84»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T30.«s84», "", none⟩, rules := [{ kind := .duty, who := "entry applicant or State or Secretary", what := "state entry is subject to sections 83-85", refs := [⟨UsLaw.Usc.T30.«s83», "", none⟩, ⟨UsLaw.Usc.T30.«s85», "", none⟩], quote := "shall state in the application for entry" }] }],
+    worded := [none] }
+
 noncomputable def c_s841 : Coverage :=
   { sec := UsLaw.Usc.T30.«s841»,
     items := [
@@ -323,6 +687,22 @@ noncomputable def c_s846 : Coverage :=
         { kind := .duty, who := "Secretary", what := "publish proposed mandatory noise exposure standards", refs := [⟨UsLaw.Usc.T30.«s846», "", none⟩], quote := "Secretary shall publish, as provided in" },
         { kind := .duty, who := "operator", what := "conduct periodic noise tests and report certified results", when := "at least every six months", quote := "operator of each coal mine shall" },
         { kind := .prohibition, who := "operator", what := "require use of hazardous protective device or system", quote := "operator shall not require the use" }] }],
+    worded := [none] }
+
+noncomputable def c_s85 : Coverage :=
+  { sec := UsLaw.Usc.T30.«s85»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T30.«s85», "", none⟩, rules := [{ kind := .right, who := "entryman", what := "receive patent with coal reservation upon proof", refs := [⟨UsLaw.Usc.T30.«s83», "", none⟩, ⟨UsLaw.Usc.T30.«s84», "", none⟩], quote := "entitled to a patent to the land" },
+        { kind := .right, who := "qualified person", what := "enter coal land to prospect upon bond approval", refs := [⟨UsLaw.Usc.T30.«s83», "", none⟩, ⟨UsLaw.Usc.T30.«s84», "", none⟩], quote := "right, at all times, to enter" },
+        { kind := .right, who := "coal purchaser", what := "reenter and occupy surface upon damage payment", quote := "reenter and occupy so much of the" },
+        { kind := .right, who := "limited patent owner", what := "mine coal for domestic use on land | until: United States disposes of coal deposit", quote := "right to mine coal for use upon" }] }],
+    worded := [none] }
+
+noncomputable def c_s86 : Coverage :=
+  { sec := UsLaw.Usc.T30.«s86»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T30.«s86», "", none⟩, rules := [{ kind := .effect, who := "surplus Indian reservation coal lands", what := "subject to nonmineral land disposition with coal reserved", quote := "subject to the same disposition as is" },
+        { kind := .duty, who := "Secretary of the Interior", what := "examine, classify, and appraise surplus coal lands", quote := "shall be examined, separated into classes" }] }],
     worded := [none] }
 
 noncomputable def c_s861 : Coverage :=
@@ -606,6 +986,13 @@ noncomputable def c_s869 : Coverage :=
       { loc := ⟨UsLaw.Usc.T30.«s869», "g", some 6⟩, rules := [{ kind := .duty, who := "coal mine operator", what := "provide specified conductors and shielding on medium voltage trailing cables", exc := ["cable reel used and insulation rated at least 2000 volts"], amt := "2000 volts", quote := "Trailing cables for medium voltage circuits" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
+noncomputable def c_s87 : Coverage :=
+  { sec := UsLaw.Usc.T30.«s87»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T30.«s87», "", none⟩, rules := [{ kind := .duty, who := "applicant for Indian surplus land", what := "state application is subject to sections 86 to 89", refs := [⟨UsLaw.Usc.T30.«s86», "", none⟩, ⟨UsLaw.Usc.T30.«s88», "", none⟩, ⟨UsLaw.Usc.T30.«s89», "", none⟩], quote := "state in his application that the same" },
+        { kind := .right, who := "complying applicant", what := "receive patent reserving coal to United States", refs := [⟨UsLaw.Usc.T30.«s86», "", none⟩, ⟨UsLaw.Usc.T30.«s88», "", none⟩, ⟨UsLaw.Usc.T30.«s89», "", none⟩], quote := "entitled to a patent to the lands" }] }],
+    worded := [none] }
+
 noncomputable def c_s870 : Coverage :=
   { sec := UsLaw.Usc.T30.«s870»,
     items := [
@@ -834,6 +1221,33 @@ noncomputable def c_s878 : Coverage :=
       { loc := ⟨UsLaw.Usc.T30.«s878», "k", some 19⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T30.«s878», "l", some 20⟩, rules := [{ kind := .definition, who := "coal mine", what := "includes areas of adjoining mines connected underground", quote := "“coal mine” includes areas of adjoining" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
+
+noncomputable def c_s88 : Coverage :=
+  { sec := UsLaw.Usc.T30.«s88»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T30.«s88», "", none⟩, rules := [{ kind := .right, who := "qualified person", what := "enter land to prospect upon approved bond", refs := [⟨UsLaw.Usc.T30.«s86», "", none⟩, ⟨UsLaw.Usc.T30.«s87», "", none⟩, ⟨UsLaw.Usc.T30.«s89», "", none⟩], quote := "right at all times to enter upon" },
+        { kind := .right, who := "coal acquirer", what := "reenter and occupy surface upon damage payment", quote := "may reenter and occupy so much of" },
+        { kind := .right, who := "limited patent owner", what := "mine coal for domestic use on land | until: United States disposes of coal deposit", quote := "right to mine coal for personal use" }] }],
+    worded := [none] }
+
+noncomputable def c_s89 : Coverage :=
+  { sec := UsLaw.Usc.T30.«s89»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T30.«s89», "", none⟩, rules := [{ kind := .duty, who := "United States", what := "pay surplus land sale proceeds into Treasury Indian fund", refs := [⟨UsLaw.Usc.T30.«s86», "", none⟩, ⟨UsLaw.Usc.T30.«s87», "", none⟩, ⟨UsLaw.Usc.T30.«s88», "", none⟩], quote := "shall be paid into the Treasury of" },
+        { kind := .exemption, who := "Five Civilized Tribes lands", what := "sections 86 to 89 do not apply", scope := "Oklahoma", refs := [⟨UsLaw.Usc.T30.«s86», "", none⟩, ⟨UsLaw.Usc.T30.«s87», "", none⟩, ⟨UsLaw.Usc.T30.«s88», "", none⟩], quote := "shall not apply to the lands of" }] }],
+    worded := [none] }
+
+noncomputable def c_s9 : Coverage :=
+  { sec := UsLaw.Usc.T30.«s9»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T30.«s9», "", none⟩, rules := [{ kind := .power, who := "Secretary of the Interior", what := "accept lands, buildings, or contributions from cooperating States", refs := [⟨UsLaw.Usc.T30.«s8», "", none⟩], quote := "authorized to accept lands, buildings" }] }],
+    worded := [none] }
+
+noncomputable def c_s90 : Coverage :=
+  { sec := UsLaw.Usc.T30.«s90»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T30.«s90», "", none⟩, rules := [{ kind := .effect, who := "coal lands exclusive of Alaska", what := "subject to State selection and isolated tract sale", scope := "United States exclusive of Alaska", refs := [⟨UsLaw.Usc.T30.«s83», "", none⟩, ⟨UsLaw.Usc.T30.«s84», "", none⟩, ⟨UsLaw.Usc.T30.«s85», "", none⟩], quote := "subject to selection by the several States" }] }],
+    worded := [none] }
 
 noncomputable def c_s901 : Coverage :=
   { sec := UsLaw.Usc.T30.«s901»,
@@ -1390,7 +1804,7 @@ noncomputable def c_s965 : Coverage :=
   { sec := UsLaw.Usc.T30.«s965»,
     items := [
       { loc := ⟨UsLaw.Usc.T30.«s965», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Labor", what := "establish Brookwood-Sago Mine Safety Grants program", quote := "Secretary of Labor shall establish a" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s965», "b", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "fund education and training to prevent unsafe mine conditions", quote := "purpose of this section, to provide" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s965», "b", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "fund education and training to prevent unsafe mine conditions", quote := "purpose of this section," }] },
       { loc := ⟨UsLaw.Usc.T30.«s965», "c", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T30.«s965», "c/1", some 3⟩, rules := [{ kind := .effect, who := "applicant", what := "must be public or private nonprofit entity", refs := [⟨UsLaw.Usc.T30.«s965», "c", some 2⟩], quote := "be a public or private nonprofit" }] },
       { loc := ⟨UsLaw.Usc.T30.«s965», "c/2", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "submit application to Secretary of Labor", refs := [⟨UsLaw.Usc.T30.«s965», "c", some 2⟩], quote := "submit to the Secretary of Labor" }] },
@@ -1409,370 +1823,10 @@ noncomputable def c_s966 : Coverage :=
       { loc := ⟨UsLaw.Usc.T30.«s966», "", none⟩, rules := [{ kind := .permission, who := "Mine Safety and Health Administration", what := "retain and utilize up to $2,499,000 in fees each fiscal year", amt := "<= $2,499,000", quote := "may retain up to $2,499,000 in" }] }],
     worded := [none] }
 
-noncomputable def c_s1732 : Coverage :=
-  { sec := UsLaw.Usc.T30.«s1732»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T30.«s1732», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "enter cooperative agreements with State or Indian tribe", quote := "is authorized to enter into a" },
-        { kind := .prohibition, who := "Secretary", what := "enter cooperative agreement with State regarding Indian lands without tribal permission", exc := ["permission of Indian tribe involved"], quote := "shall not enter into any such" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1732», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "make information available under paragraphs (1) and (2)", when := "not later than 30 days", refs := [⟨UsLaw.Usc.T30.«s1732», "b/1", some 2⟩, ⟨UsLaw.Usc.T30.«s1732», "b/2", some 3⟩], quote := "such information shall be made available" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1732», "b/1", some 2⟩, rules := [{ kind := .right, who := "State", what := "access to royalty accounting information on Federal leases upon request", refs := [⟨UsLaw.Usc.T30.«s1732», "b", some 1⟩], quote := "each State shall, upon request, have" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1732», "b/2", some 3⟩, rules := [{ kind := .right, who := "Indian tribe", what := "access to royalty accounting information on tribal leases upon request", refs := [⟨UsLaw.Usc.T30.«s1732», "b", some 1⟩], quote := "each Indian tribe shall, upon request," }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1732», "c", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "enter cooperative agreement in accordance with chapter 63 of title 31", quote := "shall be in accordance with the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s1733 : Coverage :=
-  { sec := UsLaw.Usc.T30.«s1733»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T30.«s1733», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "make confidential information available under cooperative agreement to State or tribe", refs := [⟨UsLaw.Usc.T30.«s1733», "a/1", some 1⟩, ⟨UsLaw.Usc.T30.«s1733», "a/2", some 2⟩, ⟨UsLaw.Usc.T30.«s1733», "a/3", some 3⟩, ⟨UsLaw.Usc.T30.«s1733», "a/4", some 4⟩], quote := "Trade secrets, proprietary and other confidential" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1733», "a/1", some 1⟩, rules := [{ kind := .duty, who := "State or Indian tribe", what := "consent in writing to restrict dissemination of confidential information", quote := "consents in writing to restrict the" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1733», "a/2", some 2⟩, rules := [{ kind := .duty, who := "State or Indian tribe", what := "accept liability for wrongful disclosure", quote := "accepts liability for wrongful disclosure" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1733», "a/3", some 3⟩, rules := [{ kind := .duty, who := "State", what := "demonstrate information is essential to audit, investigation, or litigation", quote := "demonstrates that such information is essential" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1733», "a/4", some 4⟩, rules := [{ kind := .duty, who := "Indian tribe", what := "demonstrate information is essential and waive sovereign immunity for wrongful disclosure", quote := "demonstrates that such information is essential" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1733», "b", some 5⟩, rules := [{ kind := .effect, who := "United States", what := "not liable for wrongful disclosure of information by others", quote := "The United States shall not be" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1733», "c", some 6⟩, rules := [{ kind := .effect, who := "individual, State, or Indian tribe", what := "subject to same disclosure laws applicable to Federal officers or US", quote := "shall be subject to the same" },
-        { kind := .prohibition, who := "State or court", what := "require State officer or employee to disclose confidential information under State law", quote := "may be required to disclose such" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s1734 : Coverage :=
-  { sec := UsLaw.Usc.T30.«s1734»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T30.«s1734», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s1734», "a/1", some 1⟩, rules := [{ kind := .power, who := "State", what := "commence civil action to recover royalty, interest, or civil penalty", quote := "A State may commence a civil" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1734», "a/2/A", some 3⟩, rules := [{ kind := .prohibition, who := "State", what := "commence action prior to 90 days after written notice to Secretary", exc := ["90-day limitation waived by Secretary"], refs := [⟨UsLaw.Usc.T30.«s1734», "a/1", some 1⟩], quote := "No action may be commenced under" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1734», "a/2/B", some 4⟩, rules := [{ kind := .prohibition, who := "State", what := "commence action during 45 days after Secretarial demand or upon full payment", cond := ["Secretary issues demand", "or receives full payment"], refs := [⟨UsLaw.Usc.T30.«s1734», "a/1", some 1⟩, ⟨UsLaw.Usc.T30.«s1734», "a/2/A", some 3⟩], quote := "no action may be commenced under" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1734», "a/2/C", some 5⟩, rules := [{ kind := .prohibition, who := "State", what := "commence action if Attorney General timely commences and diligently prosecutes action", cond := ["case referred to Attorney General", "AG sues within 45 days"], refs := [⟨UsLaw.Usc.T30.«s1734», "a/1", some 1⟩, ⟨UsLaw.Usc.T30.«s1734», "a/2/B", some 4⟩], quote := "no action may be commenced under" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1734», "a/3", some 6⟩, rules := [{ kind := .duty, who := "State", what := "notify Secretary and Attorney General of suit filed under section", quote := "The State shall notify the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1734», "a/4", some 7⟩, rules := [{ kind := .power, who := "court", what := "award costs of litigation including reasonable attorney and expert fees", refs := [⟨UsLaw.Usc.T30.«s1734», "a/1", some 1⟩], quote := "may award costs of litigation including" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1734», "b", some 8⟩, rules := [{ kind := .effect, who := "United States district court", what := "has exclusive venue and jurisdiction to require compliance or order payment", refs := [⟨UsLaw.Usc.T30.«s1734», "a", some 0⟩], quote := "may be brought only in a" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1734», "c", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s1734», "c/1", some 10⟩, rules := [{ kind := .power, who := "State", what := "retain and expend recovered civil penalties", refs := [⟨UsLaw.Usc.T30.«s1734», "a", some 0⟩], quote := "shall be retained by the State" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1734», "c/2", some 11⟩, rules := [{ kind := .duty, who := "State", what := "deposit recovered rent, royalty, or interest into United States Treasury", when := "not later than 10 days after receipt", refs := [⟨UsLaw.Usc.T30.«s1734», "a", some 0⟩], quote := "shall be deposited in the Treasury" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s1735 : Coverage :=
-  { sec := UsLaw.Usc.T30.«s1735»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T30.«s1735», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "delegate royalty management authorities and responsibilities to State upon written request", refs := [⟨UsLaw.Usc.T30.«s1735», "a/1", some 1⟩, ⟨UsLaw.Usc.T30.«s1735», "a/2", some 2⟩, ⟨UsLaw.Usc.T30.«s1735», "a/3", some 3⟩, ⟨UsLaw.Usc.T30.«s1735», "a/4", some 4⟩, ⟨UsLaw.Usc.T30.«s1735», "a/5", some 5⟩], quote := "is authorized to delegate, in accordance" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1735», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s1735», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s1735», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s1735», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s1735», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s1735», "b", some 6⟩, rules := [{ kind := .power, who := "Secretary", what := "delegate requested authorities and responsibilities to State after notice and hearing", cond := ["Secretary makes specified findings"], refs := [⟨UsLaw.Usc.T30.«s1735», "b/1", some 7⟩, ⟨UsLaw.Usc.T30.«s1735», "b/2", some 8⟩, ⟨UsLaw.Usc.T30.«s1735», "b/3", some 9⟩, ⟨UsLaw.Usc.T30.«s1735», "b/4", some 10⟩, ⟨UsLaw.Usc.T30.«s1735», "b/5", some 11⟩, ⟨UsLaw.Usc.T30.«s1735», "b/6", some 12⟩], quote := "is authorized to delegate such authorities" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1735», "b/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s1735», "b/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s1735», "b/3", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s1735», "b/4", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s1735», "b/5", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s1735», "b/6", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s1735», "c", some 13⟩, rules := [{ kind := .duty, who := "Secretary", what := "issue ruling on consistency of State proposal within 90 days", when := "within 90 days after submission", refs := [⟨UsLaw.Usc.T30.«s1735», "d", some 14⟩], quote := "shall issue a ruling as to" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1735», "d", some 14⟩, rules := [{ kind := .duty, who := "Secretary", what := "promulgate standards and regulations pertaining to delegation under subsection (a)", when := "within 12 months after August 13, 1996", refs := [⟨UsLaw.Usc.T30.«s1735», "a", some 0⟩, ⟨UsLaw.Usc.T30.«s1735», "d/1", some 15⟩, ⟨UsLaw.Usc.T30.«s1735», "d/2", some 16⟩, ⟨UsLaw.Usc.T30.«s1735», "d/3", some 17⟩, ⟨UsLaw.Usc.T30.«s1735», "d/4", some 18⟩, ⟨UsLaw.Usc.T30.«s1735», "d/5", some 19⟩, ⟨UsLaw.Usc.T30.«s1735», "d/6", some 20⟩, ⟨UsLaw.Usc.T30.«s1735», "d/7", some 21⟩, ⟨UsLaw.Usc.T30.«s1735», "d/8", some 22⟩, ⟨UsLaw.Usc.T30.«s1735», "d/9", some 23⟩], quote := "shall by rule promulgate, within 12" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1735», "d/1", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s1735», "d/2", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s1735», "d/3", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s1735», "d/4", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s1735», "d/5", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s1735», "d/6", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s1735», "d/7", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s1735», "d/8", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s1735», "d/9", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s1735», "e", some 24⟩, rules := [{ kind := .power, who := "Secretary", what := "revoke delegation after notice and hearing", cond := ["State violates requirements", "or findings no longer hold"], refs := [⟨UsLaw.Usc.T30.«s1735», "b", some 6⟩], quote := "may revoke such delegation" },
-        { kind := .power, who := "Secretary", what := "issue demand or order directly to Federal lessee", cond := ["State fails to issue demand after notice and opportunity"], quote := "may issue such demand or order" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1735», "f", some 25⟩, rules := [{ kind := .duty, who := "Secretary", what := "compensate State for necessary costs of delegated activities", when := "no less than every quarter", quote := "shall compensate any State for those" },
-        { kind := .prohibition, who := "Secretary", what := "compensate State in excess of reasonably anticipated expenditure for direct performance", quote := "Compensation to a State may not" },
-        { kind := .duty, who := "payor", what := "pay all moneys received from leasing activities to United States Treasury", quote := "shall be payable and paid to" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1735», "g", some 26⟩, rules := [{ kind := .right, who := "State", what := "obtain judicial review of delegation proposal approval or disapproval", quote := "shall be subject to judicial review" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1735», "h", some 27⟩, rules := [{ kind := .permission, who := "State", what := "continue operating under delegation existing on August 13, 1996", quote := "may continue to operate under the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
-
-noncomputable def c_s1736 : Coverage :=
-  { sec := UsLaw.Usc.T30.«s1736»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T30.«s1736», "", none⟩, rules := [{ kind := .effect, who := "State or Indian tribe", what := "entitled to 50 percent of civil penalties collected from activities", amt := "50%", quote := "An amount equal to 50 per" },
-        { kind := .effect, who := "State or Indian tribe", what := "payments reduced by cooperative agreement or delegation payments in fiscal year", quote := "Any payments under this section shall" }] }],
-    worded := [none] }
-
-noncomputable def c_s1751 : Coverage :=
-  { sec := UsLaw.Usc.T30.«s1751»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T30.«s1751», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "prescribe rules and regulations reasonably necessary to carry out chapter", quote := "The Secretary shall prescribe such rules" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1751», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "issue implementing rules and regulations in conformity with section 553", quote := "shall be issued in conformity with" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1751», "c", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "contract with non-Federal Government inspectors, auditors, and other persons", quote := "may contract with such non-Federal Government" },
-        { kind := .duty, who := "Secretary", what := "coordinate auditing and enforcement functions to avoid duplicate proceedings", quote := "shall coordinate such functions so as" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s1752 : Coverage :=
-  { sec := UsLaw.Usc.T30.«s1752»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T30.«s1752», "", none⟩, rules := [{ kind := .duty, who := "Secretary", what := "submit annual report to Congress on chapter implementation", quote := "shall submit to the Congress an" },
-        { kind := .duty, who := "Secretary", what := "report on progress of Department in reconciling account balances", quote := "shall also report on the progress" }] }],
-    worded := [none] }
-
-noncomputable def c_s1753 : Coverage :=
-  { sec := UsLaw.Usc.T30.«s1753»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T30.«s1753», "a", some 0⟩, rules := [{ kind := .effect, who := "chapter", what := "penalties and authorities are supplemental to other laws", quote := "are supplemental to, and not in" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1753», "b", some 1⟩, rules := [{ kind := .effect, who := "chapter", what := "does not reduce Secretary's responsibilities regarding other minerals", quote := "Nothing in this chapter shall be" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1753», "c", some 2⟩, rules := [{ kind := .effect, who := "chapter", what := "does not affect authority or responsibility of Inspector General or Comptroller General", quote := "Nothing in this chapter shall be" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1753», "d", some 3⟩, rules := [{ kind := .effect, who := "chapter", what := "does not impair or affect lands entrusted to Tennessee Valley Authority", quote := "No provision of this chapter impairs" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s1754 : Coverage :=
-  { sec := UsLaw.Usc.T30.«s1754»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T30.«s1754», "", none⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorizes appropriations necessary to carry out chapter provisions", when := "Effective October 1, 1983", quote := "authorized to be appropriated such sums" }] }],
-    worded := [none] }
-
-noncomputable def c_s1755 : Coverage :=
-  { sec := UsLaw.Usc.T30.«s1755»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T30.«s1755», "", none⟩, rules := [{ kind := .effect, who := "claim", what := "action to recover penalties barred unless commenced within 6 years", exc := ["fraud"], quote := "any action to recover penalties under" }] }],
-    worded := [none] }
-
-noncomputable def c_s1756 : Coverage :=
-  { sec := UsLaw.Usc.T30.«s1756»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T30.«s1756», "", none⟩, rules := [{ kind := .effect, who := "lessee", what := "liable for royalty payments on lost or wasted oil or gas", cond := ["operator negligence", "or noncompliance with rules or orders"], quote := "Any lessee is liable for royalty" }] }],
-    worded := [none] }
-
-noncomputable def c_s1757 : Coverage :=
-  { sec := UsLaw.Usc.T30.«s1757»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T30.«s1757», "", none⟩, rules := [{ kind := .effect, who := "chapter", what := "invalidity of provision or application does not affect remainder", quote := "remainder of this chapter and the" }] }],
-    worded := [none] }
-
-noncomputable def c_s1758 : Coverage :=
-  { sec := UsLaw.Usc.T30.«s1758»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T30.«s1758», "", none⟩, rules := [{ kind := .power, who := "Minerals Management Service", what := "use royalty-in-kind revenues for transportation, processing, and administrative costs", when := "fiscal year 2006 and thereafter", quote := "MMS may under the royalty-in-kind" }] }],
-    worded := [none] }
-
-noncomputable def c_s1759 : Coverage :=
-  { sec := UsLaw.Usc.T30.«s1759»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T30.«s1759», "", none⟩, rules := [{ kind := .permission, who := "authorized official", what := "collect fees and charges authorized by referenced law", when := "in fiscal year 2009 and thereafter", scope := "to extent provided in appropriations Acts", quote := "fees and charges authorized by" }] }],
-    worded := [none] }
-
-noncomputable def c_s1901 : Coverage :=
-  { sec := UsLaw.Usc.T30.«s1901»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T30.«s1901», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s1901», "1", some 0⟩, rules := [{ kind := .definition, who := "contract", what := "procurement contract in referenced law", refs := [⟨UsLaw.Usc.T30.«s1901», "", none⟩], quote := "has the same meaning as “procurement contract”" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1901», "2", some 1⟩, rules := [{ kind := .definition, who := "cooperative agreement", what := "cooperative agreement in referenced law", refs := [⟨UsLaw.Usc.T30.«s1901», "", none⟩], quote := "has the same meaning as in" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1901», "3", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s1901», "3/A", some 3⟩, rules := [{ kind := .definition, who := "eligible entity", what := "research or educational entity chartered under Federal or State law", refs := [⟨UsLaw.Usc.T30.«s1901», "", none⟩], quote := "a research or educational entity chartered" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1901», "3/B", some 4⟩, rules := [{ kind := .definition, who := "eligible entity", what := "individual who is a United States citizen", refs := [⟨UsLaw.Usc.T30.«s1901», "", none⟩], quote := "an individual who is a United States citizen" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1901», "3/C", some 5⟩, rules := [{ kind := .definition, who := "eligible entity", what := "State or regional agency", refs := [⟨UsLaw.Usc.T30.«s1901», "", none⟩], quote := "a State or regional agency" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1901», "4", some 6⟩, rules := [{ kind := .definition, who := "grant", what := "grant agreement in referenced law", refs := [⟨UsLaw.Usc.T30.«s1901», "", none⟩], quote := "has the same meaning as “grant agreement”" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1901», "5", some 7⟩, rules := [{ kind := .definition, who := "in-kind contribution", what := "noncash contribution by non-Federal entity directly benefiting specific project or program", refs := [⟨UsLaw.Usc.T30.«s1901», "", none⟩], quote := "a noncash contribution provided by a non-Federal entity" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1901», "6", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s1901», "6/A", some 9⟩, rules := [{ kind := .definition, who := "marine mineral resource", what := "sand and aggregates", refs := [⟨UsLaw.Usc.T30.«s1901», "", none⟩], quote := "sand and aggregates" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1901», "6/B", some 10⟩, rules := [{ kind := .definition, who := "marine mineral resource", what := "placers", refs := [⟨UsLaw.Usc.T30.«s1901», "", none⟩], quote := "placers" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1901», "6/C", some 11⟩, rules := [{ kind := .definition, who := "marine mineral resource", what := "phosphates", refs := [⟨UsLaw.Usc.T30.«s1901», "", none⟩], quote := "phosphates" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1901», "6/D", some 12⟩, rules := [{ kind := .definition, who := "marine mineral resource", what := "manganese nodules", refs := [⟨UsLaw.Usc.T30.«s1901», "", none⟩], quote := "manganese nodules" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1901», "6/E", some 13⟩, rules := [{ kind := .definition, who := "marine mineral resource", what := "cobalt crusts", refs := [⟨UsLaw.Usc.T30.«s1901», "", none⟩], quote := "cobalt crusts" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1901», "6/F", some 14⟩, rules := [{ kind := .definition, who := "marine mineral resource", what := "metal sulfides", refs := [⟨UsLaw.Usc.T30.«s1901», "", none⟩], quote := "metal sulfides" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1901», "6/G", some 15⟩, rules := [{ kind := .definition, who := "marine mineral resource", what := "methane hydrate", scope := "sections 1901 through 1905 of this title", refs := [⟨UsLaw.Usc.T30.«s1901», "", none⟩, ⟨UsLaw.Usc.T30.«s1902», "", none⟩, ⟨UsLaw.Usc.T30.«s1903», "", none⟩, ⟨UsLaw.Usc.T30.«s1904», "", none⟩, ⟨UsLaw.Usc.T30.«s1905», "", none⟩], quote := "methane hydrate" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1901», "6/H", some 16⟩, rules := [{ kind := .definition, who := "marine mineral resource", what := "other marine resources excluding oil, gas, fisheries, or marine mammals", refs := [⟨UsLaw.Usc.T30.«s1901», "", none⟩], quote := "other marine resources that are not" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1901», "6/H/i", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s1901», "6/H/ii", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s1901», "6/H/iii", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s1901», "7", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s1901», "7/A", some 21⟩, rules := [{ kind := .definition, who := "methane hydrate", what := "naturally occurring stable methane clathrate crystalline material in deep-ocean or permafrost", refs := [⟨UsLaw.Usc.T30.«s1901», "", none⟩], quote := "a methane clathrate that is in" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1901», "7/B", some 22⟩, rules := [{ kind := .definition, who := "methane hydrate", what := "other natural gas hydrates associated with methane hydrate deposits", refs := [⟨UsLaw.Usc.T30.«s1901», "", none⟩], quote := "other natural gas hydrates found in association" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1901», "8", some 23⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of the Interior", refs := [⟨UsLaw.Usc.T30.«s1901», "", none⟩], quote := "Secretary of the Interior" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
-
-noncomputable def c_s1902 : Coverage :=
-  { sec := UsLaw.Usc.T30.«s1902»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T30.«s1902», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish and carry out marine mineral resources research program", refs := [⟨UsLaw.Usc.T30.«s1902», "", none⟩], quote := "The Secretary shall establish and carry out" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1902», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s1902», "b/1", some 2⟩, rules := [{ kind := .purpose, who := "research program", what := "promote research, identification, assessment, and exploration in environmentally responsible manner", refs := [⟨UsLaw.Usc.T30.«s1902», "", none⟩], quote := "promote research, identification, assessment, and exploration" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1902», "b/2", some 3⟩, rules := [{ kind := .purpose, who := "research program", what := "assist developing domestic technologies for efficient and environmentally sound development", refs := [⟨UsLaw.Usc.T30.«s1902», "", none⟩], quote := "assist in developing domestic technologies required" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1902», "b/3", some 4⟩, rules := [{ kind := .purpose, who := "research program", what := "coordinate and promote use of Federal-assistance technologies and available assets", refs := [⟨UsLaw.Usc.T30.«s1902», "", none⟩], quote := "coordinate and promote the use of technologies" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1902», "b/4", some 5⟩, rules := [{ kind := .purpose, who := "research program", what := "encourage academia and industry joint research through Federal grants, agreements, contracts", refs := [⟨UsLaw.Usc.T30.«s1902», "", none⟩], quote := "encourage academia and industry to conduct" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1902», "c", some 6⟩, rules := [{ kind := .duty, who := "Secretary", what := "ensure participation of non-Federal users in planning and priority setting", refs := [⟨UsLaw.Usc.T30.«s1902», "", none⟩], quote := "the Secretary shall ensure the participation of" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1902», "c/1", some 7⟩, rules := [{ kind := .duty, who := "Secretary", what := "promote and coordinate industry, government, and academia partnerships", refs := [⟨UsLaw.Usc.T30.«s1902», "", none⟩], quote := "promote and coordinate partnerships between industry" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1902», "c/2", some 8⟩, rules := [{ kind := .duty, who := "Secretary", what := "undertake basic information programs and ensure accessible, widely disseminated data", refs := [⟨UsLaw.Usc.T30.«s1902», "", none⟩], quote := "undertake programs to develop the basic information" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1902», "c/3", some 9⟩, rules := [{ kind := .duty, who := "Secretary", what := "identify and promote agency cooperation on promising undersea application technologies", refs := [⟨UsLaw.Usc.T30.«s1902», "", none⟩], quote := "identify, and promote cooperation among agency" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1902», "c/4", some 10⟩, rules := [{ kind := .duty, who := "Secretary", what := "foster communication and coordination among agencies, universities, and private entities", refs := [⟨UsLaw.Usc.T30.«s1902», "", none⟩], quote := "foster communication and coordination between Federal" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s1903 : Coverage :=
-  { sec := UsLaw.Usc.T30.«s1903»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T30.«s1903», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s1903», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "award grants, contracts, or cooperative agreements to eligible entities for research", refs := [⟨UsLaw.Usc.T30.«s1903», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T30.«s1903», "a/1/B", some 3⟩, ⟨UsLaw.Usc.T30.«s1903», "a/1/C", some 4⟩], quote := "The Secretary shall award grants or contracts" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1903», "a/1/A", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s1903», "a/1/B", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s1903», "a/1/C", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s1903», "a/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s1903», "a/2/A", some 6⟩, rules := [{ kind := .effect, who := "Federal share", what := "not exceed 80 percent of total project cost", exc := ["provided in subparagraph (B)(ii)"], refs := [⟨UsLaw.Usc.T30.«s1903», "a/2/B/ii", some 9⟩], quote := "shall not be greater than 80 percent" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1903», "a/2/B", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s1903», "a/2/B/i", some 8⟩, rules := [{ kind := .permission, who := "project participant", what := "provide non-Federal share in form of cash or in-kind contributions", refs := [⟨UsLaw.Usc.T30.«s1903», "a/2/B", some 7⟩], quote := "in the form of cash or in-kind" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1903», "a/2/B/ii", some 9⟩, rules := [{ kind := .effect, who := "non-Federal share", what := "may comprise other Federal program funds if non-Federal funds defray 10%", amt := "at least 10 percent non-Federal", refs := [⟨UsLaw.Usc.T30.«s1903», "a/2/B", some 7⟩], quote := "comprised of funds made available under other" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1903», "a/2/C", some 10⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish consistent terms and conditions for Federal funding", when := "not later than 180 days after October 19, 1996", refs := [⟨UsLaw.Usc.T30.«s1903», "a/2", some 5⟩], quote := "the Secretary shall establish, after consultation" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1903», "b", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s1903», "b/1", some 12⟩, rules := [{ kind := .prohibition, who := "entity", what := "receive grant, contract, or cooperative agreement under subsection (a)", exc := ["submits proposal and evaluated by review panel"], refs := [⟨UsLaw.Usc.T30.«s1903», "a", some 0⟩, ⟨UsLaw.Usc.T30.«s1903», "b/1/A", some 13⟩, ⟨UsLaw.Usc.T30.«s1903», "b/1/B", some 14⟩, ⟨UsLaw.Usc.T30.«s1903», "b/3", some 21⟩], quote := "An entity shall not be eligible to" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1903», "b/1/A", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s1903», "b/1/B", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s1903», "b/2", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s1903», "b/2/A", some 16⟩, rules := [{ kind := .duty, who := "Secretary", what := "chair panel personally or by designee", refs := [⟨UsLaw.Usc.T30.«s1903», "b/2", some 15⟩], quote := "A competitive review panel shall be chaired" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1903», "b/2/A/i", some 17⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint members of competitive review panel", refs := [⟨UsLaw.Usc.T30.«s1903», "b/2", some 15⟩], quote := "The members shall be appointed by the" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1903», "b/2/A/ii", some 18⟩, rules := [{ kind := .duty, who := "Secretary", what := "ensure at least 50 percent of members represent private marine companies", refs := [⟨UsLaw.Usc.T30.«s1903», "b/2", some 15⟩], quote := "Not less than 50 percent of the" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1903», "b/2/A/iii", some 19⟩, rules := [{ kind := .prohibition, who := "member", what := "have interest in grant, contract, or agreement evaluated by panel", refs := [⟨UsLaw.Usc.T30.«s1903», "b/2", some 15⟩], quote := "None of the members may have an" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1903», "b/2/B", some 20⟩, rules := [{ kind := .prohibition, who := "review panel member", what := "receive compensation for performing duties under this section", exc := ["member is Federal employee"], refs := [⟨UsLaw.Usc.T30.«s1903», "b/2", some 15⟩], quote := "shall receive no compensation for performing duties" },
-        { kind := .permission, who := "review panel member", what := "receive travel expenses and per diem away from home or business", refs := [⟨UsLaw.Usc.T30.«s1903», "b/2", some 15⟩], quote := "the member may be allowed travel expenses" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1903», "b/3", some 21⟩, rules := [{ kind := .duty, who := "competitive review panel", what := "base evaluation of proposal on criteria developed by Secretary", refs := [⟨UsLaw.Usc.T30.«s1903», "b/3/A", some 22⟩, ⟨UsLaw.Usc.T30.«s1903», "b/3/B", some 23⟩, ⟨UsLaw.Usc.T30.«s1903», "b/3/C", some 24⟩, ⟨UsLaw.Usc.T30.«s1903», "b/3/D", some 25⟩, ⟨UsLaw.Usc.T30.«s1903», "b/3/E", some 26⟩, ⟨UsLaw.Usc.T30.«s1903», "b/3/F", some 27⟩, ⟨UsLaw.Usc.T30.«s1903», "b/3/G", some 28⟩, ⟨UsLaw.Usc.T30.«s1903», "b/3/H", some 29⟩], quote := "A competitive review panel shall base an" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1903», "b/3/A", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s1903», "b/3/B", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s1903», "b/3/C", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s1903», "b/3/D", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s1903», "b/3/E", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s1903», "b/3/F", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s1903», "b/3/G", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s1903», "b/3/H", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s1903», "c", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s1903», "c/1", some 31⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "use over 10 percent of section funds for administrative expenses", amt := "not more than 10 percent", refs := [⟨UsLaw.Usc.T30.«s1903», "", none⟩], quote := "Not more than 10 percent of the" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1903», "c/2", some 32⟩, rules := [{ kind := .prohibition, who := "person", what := "use section funds for building construction, acquisition, expansion, remodeling, or alteration", refs := [⟨UsLaw.Usc.T30.«s1903», "", none⟩], quote := "None of the funds made available under" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1903», "d", some 33⟩, rules := [{ kind := .duty, who := "eligible entity", what := "submit annual progress report and final technical report to Secretary", refs := [⟨UsLaw.Usc.T30.«s1903», "d/1", some 34⟩, ⟨UsLaw.Usc.T30.«s1903», "d/2", some 35⟩], quote := "shall submit an annual progress report and" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1903», "d/1", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s1903», "d/2", some 35⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35] }
-
-noncomputable def c_s1904 : Coverage :=
-  { sec := UsLaw.Usc.T30.«s1904»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T30.«s1904», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "designate 3 centers for marine mineral research and related activities", when := "not later than 90 days after October 19, 1996", refs := [⟨UsLaw.Usc.T30.«s1904», "", none⟩], quote := "the Secretary shall designate 3 centers for" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1904», "b", some 1⟩, rules := [{ kind := .duty, who := "designated center", what := "concentrate on assigned region among continental shelf, deep seabed/islands, or arctic", refs := [⟨UsLaw.Usc.T30.«s1904», "a", some 0⟩], quote := "One center shall concentrate primarily on research" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1904», "c", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "give priority to university meeting specified research and engineering criteria", refs := [⟨UsLaw.Usc.T30.«s1904», "c/1", some 3⟩, ⟨UsLaw.Usc.T30.«s1904», "c/2", some 4⟩, ⟨UsLaw.Usc.T30.«s1904», "c/3", some 5⟩, ⟨UsLaw.Usc.T30.«s1904», "c/4", some 6⟩, ⟨UsLaw.Usc.T30.«s1904», "c/5", some 7⟩, ⟨UsLaw.Usc.T30.«s1904», "c/6", some 11⟩], quote := "the Secretary shall give priority to a" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1904», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s1904», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s1904», "c/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s1904», "c/4", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s1904», "c/5", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s1904», "c/5/A", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s1904», "c/5/B", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s1904», "c/5/C", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s1904», "c/6", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s1904», "d", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s1904», "d/1", some 13⟩, rules := [{ kind := .duty, who := "center", what := "provide technical assistance to Secretary concerning marine mineral resources", refs := [⟨UsLaw.Usc.T30.«s1904», "", none⟩], quote := "provide technical assistance to the Secretary concerning" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1904», "d/2", some 14⟩, rules := [{ kind := .duty, who := "center", what := "advise Secretary on pertinent international marine mineral resources development activities", refs := [⟨UsLaw.Usc.T30.«s1904», "", none⟩], quote := "advise the Secretary on pertinent international activities" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1904», "d/3", some 15⟩, rules := [{ kind := .duty, who := "center", what := "engage in research, training, and education transfer regarding marine minerals", refs := [⟨UsLaw.Usc.T30.«s1904», "", none⟩], quote := "engage in research, training, and education" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1904», "d/4", some 16⟩, rules := [{ kind := .duty, who := "center", what := "promote efficient identification, assessment, exploration, and management of marine minerals", refs := [⟨UsLaw.Usc.T30.«s1904», "", none⟩], quote := "promote the efficient identification, assessment, exploration" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1904», "e", some 17⟩, rules := [{ kind := .duty, who := "Secretary", what := "allocate equal amount of distributed funds to each center practicable", refs := [⟨UsLaw.Usc.T30.«s1904», "a", some 0⟩], quote := "allocate an equal amount to each center" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1904», "f", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s1904», "f/1", some 19⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "use over 5 percent of section funds for administrative expenses", amt := "not more than 5 percent", refs := [⟨UsLaw.Usc.T30.«s1904», "", none⟩], quote := "Not more than 5 percent of the" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s1904», "f/2", some 20⟩, rules := [{ kind := .prohibition, who := "person", what := "use section funds for building construction, acquisition, expansion, remodeling, or alteration", refs := [⟨UsLaw.Usc.T30.«s1904», "", none⟩], quote := "None of the funds made available under" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
-
-noncomputable def c_s1905 : Coverage :=
-  { sec := UsLaw.Usc.T30.«s1905»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T30.«s1905», "", none⟩, rules := [{ kind := .appropriation, who := "Congress", what := "such sums as are necessary to carry out this chapter", refs := [⟨UsLaw.Usc.T30.«s1905», "", none⟩], quote := "authorized to be appropriated such sums as" }] }],
-    worded := [none] }
-
-noncomputable def c_s2001 : Coverage :=
-  { sec := UsLaw.Usc.T30.«s2001»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T30.«s2001», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s2001», "1", some 0⟩, rules := [{ kind := .purpose, who := "Congress", what := "meet increasing demand and promote energy independence with diversified energy portfolio", quote := "promote energy independence and meet the increasing" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s2001», "2", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "total gas hydrates estimated at 200,000 trillion cubic feet", quote := "total United States resources of gas hydrates" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s2001», "3", some 2⟩, rules := [{ kind := .purpose, who := "Congress", what := "United States may possess over one-fourth of world methane hydrate deposits", quote := "United States may be endowed with over" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s2001», "4", some 3⟩, rules := [{ kind := .purpose, who := "Congress", what := "natural gas supply shortfall expected to occur in or about 2020", quote := "shortfall in natural gas supply from conventional" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s2001», "5", some 4⟩, rules := [{ kind := .purpose, who := "Congress", what := "methane hydrate may alleviate projected natural gas shortfall", quote := "methane hydrate may have the potential to" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s2002 : Coverage :=
-  { sec := UsLaw.Usc.T30.«s2002»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T30.«s2002», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s2002», "1", some 0⟩, rules := [{ kind := .definition, who := "Contract", what := "procurement contract within meaning of referenced law", refs := [⟨UsLaw.Usc.T30.«s2002», "", none⟩], quote := "procurement contract within the meaning of" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s2002», "2", some 1⟩, rules := [{ kind := .definition, who := "Cooperative agreement", what := "cooperative agreement within meaning of referenced law", refs := [⟨UsLaw.Usc.T30.«s2002», "", none⟩], quote := "cooperative agreement within the meaning of" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s2002», "3", some 2⟩, rules := [{ kind := .definition, who := "Director", what := "Director of the National Science Foundation", refs := [⟨UsLaw.Usc.T30.«s2002», "", none⟩], quote := "Director of the National Science Foundation" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s2002», "4", some 3⟩, rules := [{ kind := .definition, who := "Grant", what := "grant awarded under grant agreement within meaning of referenced law", refs := [⟨UsLaw.Usc.T30.«s2002», "", none⟩], quote := "grant awarded under a grant agreement" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s2002», "5", some 4⟩, rules := [{ kind := .definition, who := "Industrial enterprise", what := "private nongovernmental enterprise with methane hydrate research and development expertise", refs := [⟨UsLaw.Usc.T30.«s2002», "", none⟩], quote := "a private, nongovernmental enterprise that has" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s2002», "6", some 5⟩, rules := [{ kind := .definition, who := "Institution of higher education", what := "institution of higher education as defined in referenced law", refs := [⟨UsLaw.Usc.T30.«s2002», "", none⟩], quote := "institution of higher education (as defined in" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s2002», "7", some 6⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of Energy acting through Assistant Secretary for Fossil Energy", refs := [⟨UsLaw.Usc.T30.«s2002», "", none⟩], quote := "Secretary of Energy, acting through the" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s2002», "8", some 7⟩, rules := [{ kind := .definition, who := "Secretary of Commerce", what := "Secretary of Commerce acting through Administrator of NOAA", refs := [⟨UsLaw.Usc.T30.«s2002», "", none⟩], quote := "Secretary of Commerce, acting through the" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s2002», "9", some 8⟩, rules := [{ kind := .definition, who := "Secretary of Defense", what := "Secretary of Defense acting through Secretary of the Navy", refs := [⟨UsLaw.Usc.T30.«s2002», "", none⟩], quote := "Secretary of Defense, acting through the" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s2002», "10", some 9⟩, rules := [{ kind := .definition, who := "Secretary of the Interior", what := "Secretary of the Interior acting through USGS, BLM, and MMS Directors", refs := [⟨UsLaw.Usc.T30.«s2002», "", none⟩], quote := "Secretary of the Interior, acting through" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s2003 : Coverage :=
-  { sec := UsLaw.Usc.T30.«s2003»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T30.«s2003», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s2003», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "commence methane hydrate research and development program in consultation with designated officials", when := "not later than 90 days after August 8, 2005", refs := [⟨UsLaw.Usc.T30.«s2003», "", none⟩], quote := "shall commence a program of methane hydrate" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s2003», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Secretary, Secretary of Commerce, Secretary of Defense, Secretary of the Interior, and Director", what := "designate individuals to carry out this section", refs := [⟨UsLaw.Usc.T30.«s2003», "", none⟩], quote := "shall designate individuals to carry out this" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s2003», "a/3", some 3⟩, rules := [{ kind := .duty, who := "designee of Secretary", what := "coordinate all Department of Energy methane hydrate R&D activities", refs := [⟨UsLaw.Usc.T30.«s2003», "a/2", some 2⟩], quote := "shall coordinate all activities within the Department" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s2003», "a/4", some 4⟩, rules := [{ kind := .duty, who := "designated individuals", what := "meet to review program progress and coordinate interagency efforts", when := "not later than 180 days after August 8, 2005, and every 180 days thereafter", refs := [⟨UsLaw.Usc.T30.«s2003», "a/2", some 2⟩, ⟨UsLaw.Usc.T30.«s2003», "a/4/A", some 5⟩, ⟨UsLaw.Usc.T30.«s2003», "a/4/B", some 6⟩], quote := "shall meet not later than 180" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s2003», "a/4/A", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s2003», "a/4/B", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s2003», "b", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s2003», "b/1", some 8⟩, rules := [{ kind := .permission, who := "Secretary", what := "award grants, contracts, or agreements to institutions and industrial enterprises", refs := [⟨UsLaw.Usc.T30.«s2003», "b/1/A", some 9⟩, ⟨UsLaw.Usc.T30.«s2003», "b/1/B", some 10⟩, ⟨UsLaw.Usc.T30.«s2003», "b/1/C", some 11⟩, ⟨UsLaw.Usc.T30.«s2003», "b/1/D", some 12⟩, ⟨UsLaw.Usc.T30.«s2003», "b/1/E", some 13⟩, ⟨UsLaw.Usc.T30.«s2003», "b/1/F", some 14⟩, ⟨UsLaw.Usc.T30.«s2003», "b/1/G", some 15⟩, ⟨UsLaw.Usc.T30.«s2003», "b/1/H", some 16⟩], quote := "may award grants to, or enter into" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s2003», "b/1/A", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s2003», "b/1/B", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s2003», "b/1/C", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s2003», "b/1/D", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s2003», "b/1/E", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s2003», "b/1/F", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s2003», "b/1/G", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s2003», "b/1/H", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s2003», "b/2", some 17⟩, rules := [{ kind := .procedure, who := "Secretary", what := "make funds available based on competitive process using external peer review", refs := [⟨UsLaw.Usc.T30.«s2003», "b/1", some 8⟩], quote := "based on a competitive process using" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s2003», "c", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s2003», "c/1", some 19⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish advisory panel of specified representatives for methane hydrate program", refs := [⟨UsLaw.Usc.T30.«s2003», "c/1/A", some 20⟩, ⟨UsLaw.Usc.T30.«s2003», "c/1/B", some 21⟩, ⟨UsLaw.Usc.T30.«s2003», "c/1/C", some 22⟩], quote := "The Secretary shall establish an advisory panel" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s2003», "c/1/A", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s2003», "c/1/B", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s2003», "c/1/C", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s2003», "c/1/C/i", some 23⟩, rules := [{ kind := .duty, who := "advisory panel", what := "submit assessment of methane hydrate research program to Congress", when := "not later than 2 years after August 8, 2005, and as advisable", refs := [⟨UsLaw.Usc.T30.«s2003», "c/1", some 19⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s2003», "c/1/C/ii", some 24⟩, rules := [{ kind := .duty, who := "advisory panel", what := "submit assessment of 5-year DOE research plan to Congress", when := "not later than 2 years after August 8, 2005, and as advisable", refs := [⟨UsLaw.Usc.T30.«s2003», "c/1", some 19⟩], quote := "an assessment of the 5-year research" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s2003», "c/2", some 25⟩, rules := [{ kind := .duty, who := "Secretary", what := "ensure appointment of panel member does not pose conflict of interest", refs := [⟨UsLaw.Usc.T30.«s2003», "c/1", some 19⟩], quote := "ensure, to the maximum extent practicable, that" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s2003», "c/3", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s2003», "c/3/A", some 27⟩, rules := [{ kind := .duty, who := "advisory panel", what := "hold initial meeting", when := "not later than 180 days after establishment", refs := [⟨UsLaw.Usc.T30.«s2003», "c/1", some 19⟩], quote := "hold the initial meeting of the advisory" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s2003», "c/3/B", some 28⟩, rules := [{ kind := .duty, who := "advisory panel", what := "meet biennially", refs := [⟨UsLaw.Usc.T30.«s2003», "c/1", some 19⟩], quote := "meet biennially thereafter" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s2003», "c/4", some 29⟩, rules := [{ kind := .duty, who := "advisory panel", what := "coordinate panel activities with DOE program managers at National Laboratories", refs := [⟨UsLaw.Usc.T30.«s2003», "c/1", some 19⟩], quote := "coordinate activities of the advisory panel with" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s2003», "d", some 30⟩, rules := [{ kind := .prohibition, who := "person", what := "use section funds for building construction, acquisition, expansion, remodeling, or alteration", refs := [⟨UsLaw.Usc.T30.«s2003», "", none⟩], quote := "None of the funds made available to" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s2003», "e", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s2003», "e/1", some 32⟩, rules := [{ kind := .duty, who := "Secretary", what := "facilitate and develop partnerships to research and explore methane hydrates", refs := [⟨UsLaw.Usc.T30.«s2003», "b/1", some 8⟩], quote := "facilitate and develop partnerships among government" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s2003», "e/2", some 33⟩, rules := [{ kind := .duty, who := "Secretary", what := "undertake programs to develop basic information for long-term methane hydrate interest", refs := [⟨UsLaw.Usc.T30.«s2003», "b/1", some 8⟩], quote := "undertake programs to develop basic information" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s2003», "e/3", some 34⟩, rules := [{ kind := .duty, who := "Secretary", what := "ensure program data and information are accessible and widely disseminated", refs := [⟨UsLaw.Usc.T30.«s2003», "b/1", some 8⟩], quote := "ensure that the data and information developed" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s2003», "e/4", some 35⟩, rules := [{ kind := .duty, who := "Secretary", what := "promote cooperation among agencies developing promising resource development technologies", refs := [⟨UsLaw.Usc.T30.«s2003», "b/1", some 8⟩], quote := "promote cooperation among agencies that are developing" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s2003», "e/5", some 36⟩, rules := [{ kind := .duty, who := "Secretary", what := "report annually to Congress on results of actions taken", refs := [⟨UsLaw.Usc.T30.«s2003», "", none⟩], quote := "report annually to Congress on the results" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s2003», "e/6", some 37⟩, rules := [{ kind := .duty, who := "Secretary", what := "ensure greater participation by Department of Energy in international efforts", refs := [⟨UsLaw.Usc.T30.«s2003», "b/1", some 8⟩], quote := "ensure, to the maximum extent practicable, greater" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37] }
-
-noncomputable def c_s2004 : Coverage :=
-  { sec := UsLaw.Usc.T30.«s2004»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T30.«s2004», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "offer to enter agreement with National Research Council for study", refs := [⟨UsLaw.Usc.T30.«s2004», "a/1", some 1⟩, ⟨UsLaw.Usc.T30.«s2004», "a/2", some 2⟩], quote := "The Secretary shall offer to enter into" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s2004», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s2004», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s2004», "b", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "submit report containing findings and recommendations of NRC to Congress", when := "not later than September 30, 2009", refs := [⟨UsLaw.Usc.T30.«s2004», "", none⟩], quote := "Not later than September 30, 2009," }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s2005 : Coverage :=
-  { sec := UsLaw.Usc.T30.«s2005»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T30.«s2005», "", none⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide House Science and Senate Energy Committees copies of reports", refs := [⟨UsLaw.Usc.T30.«s2005», "", none⟩], quote := "The Secretary shall provide to the Committee" }] }],
-    worded := [none] }
-
-noncomputable def c_s2006 : Coverage :=
-  { sec := UsLaw.Usc.T30.«s2006»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T30.«s2006», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T30.«s2006», "1", some 0⟩, rules := [{ kind := .appropriation, who := "Secretary", what := "$15,000,000 for fiscal year 2006 to carry out this chapter", amt := "$15,000,000", refs := [⟨UsLaw.Usc.T30.«s2006», "", none⟩], quote := "$15,000,000 for fiscal year 2006" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s2006», "2", some 1⟩, rules := [{ kind := .appropriation, who := "Secretary", what := "$20,000,000 for fiscal year 2007 to carry out this chapter", amt := "$20,000,000", refs := [⟨UsLaw.Usc.T30.«s2006», "", none⟩], quote := "$20,000,000 for fiscal year 2007" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s2006», "3", some 2⟩, rules := [{ kind := .appropriation, who := "Secretary", what := "$30,000,000 for fiscal year 2008 to carry out this chapter", amt := "$30,000,000", refs := [⟨UsLaw.Usc.T30.«s2006», "", none⟩], quote := "$30,000,000 for fiscal year 2008" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s2006», "4", some 3⟩, rules := [{ kind := .appropriation, who := "Secretary", what := "$40,000,000 for fiscal year 2009 to carry out this chapter", amt := "$40,000,000", refs := [⟨UsLaw.Usc.T30.«s2006», "", none⟩], quote := "$40,000,000 for fiscal year 2009" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s2006», "5", some 4⟩, rules := [{ kind := .appropriation, who := "Secretary", what := "$50,000,000 for fiscal year 2010 to carry out this chapter", amt := "$50,000,000", refs := [⟨UsLaw.Usc.T30.«s2006», "", none⟩], quote := "$50,000,000 for fiscal year 2010" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def all : List Coverage := [c_s817, c_s818, c_s819, c_s820, c_s821, c_s822, c_s823, c_s823a, c_s824, c_s825, c_s826, c_s841, c_s842, c_s843, c_s844, c_s845, c_s846, c_s861, c_s862, c_s863, c_s864, c_s865, c_s866, c_s867, c_s868, c_s869, c_s870, c_s871, c_s872, c_s873, c_s874, c_s875, c_s876, c_s877, c_s878, c_s901, c_s902, c_s903, c_s921, c_s922, c_s923, c_s924, c_s925, c_s931, c_s932, c_s932a, c_s933, c_s934, c_s935, c_s936, c_s937, c_s938, c_s939, c_s940, c_s941, c_s942, c_s943, c_s944, c_s951, c_s951a, c_s952, c_s953, c_s954, c_s955, c_s956, c_s957, c_s958, c_s959, c_s960, c_s961, c_s962, c_s963, c_s964, c_s965, c_s966, c_s1732, c_s1733, c_s1734, c_s1735, c_s1736, c_s1751, c_s1752, c_s1753, c_s1754, c_s1755, c_s1756, c_s1757, c_s1758, c_s1759, c_s1901, c_s1902, c_s1903, c_s1904, c_s1905, c_s2001, c_s2002, c_s2003, c_s2004, c_s2005, c_s2006]
+noncomputable def all : List Coverage := [c_s75, c_s76, c_s77, c_s8, c_s801, c_s802, c_s803, c_s804, c_s81, c_s811, c_s812, c_s813, c_s814, c_s815, c_s816, c_s817, c_s818, c_s819, c_s82, c_s820, c_s821, c_s822, c_s823, c_s823a, c_s824, c_s825, c_s826, c_s83, c_s84, c_s841, c_s842, c_s843, c_s844, c_s845, c_s846, c_s85, c_s86, c_s861, c_s862, c_s863, c_s864, c_s865, c_s866, c_s867, c_s868, c_s869, c_s87, c_s870, c_s871, c_s872, c_s873, c_s874, c_s875, c_s876, c_s877, c_s878, c_s88, c_s89, c_s9, c_s90, c_s901, c_s902, c_s903, c_s921, c_s922, c_s923, c_s924, c_s925, c_s931, c_s932, c_s932a, c_s933, c_s934, c_s935, c_s936, c_s937, c_s938, c_s939, c_s940, c_s941, c_s942, c_s943, c_s944, c_s951, c_s951a, c_s952, c_s953, c_s954, c_s955, c_s956, c_s957, c_s958, c_s959, c_s960, c_s961, c_s962, c_s963, c_s964, c_s965, c_s966]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s817, c_s818, c_s819, c_s820, c_s821, c_s822, c_s823, c_s823a, c_s824, c_s825, c_s826, c_s841, c_s842, c_s843, c_s844, c_s845, c_s846, c_s861, c_s862, c_s863, c_s864, c_s865, c_s866, c_s867, c_s868, c_s869, c_s870, c_s871, c_s872, c_s873, c_s874].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s875, c_s876, c_s877, c_s878, c_s901, c_s902, c_s903, c_s921, c_s922, c_s923, c_s924, c_s925, c_s931, c_s932, c_s932a, c_s933, c_s934, c_s935, c_s936, c_s937, c_s938, c_s939, c_s940, c_s941, c_s942, c_s943, c_s944, c_s951, c_s951a, c_s952, c_s953].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s954, c_s955, c_s956, c_s957, c_s958, c_s959, c_s960, c_s961, c_s962, c_s963, c_s964, c_s965, c_s966, c_s1732, c_s1733, c_s1734, c_s1735, c_s1736, c_s1751, c_s1752, c_s1753, c_s1754, c_s1755, c_s1756, c_s1757, c_s1758, c_s1759, c_s1901, c_s1902, c_s1903, c_s1904, c_s1905, c_s2001, c_s2002, c_s2003, c_s2004, c_s2005, c_s2006].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s75, c_s76, c_s77, c_s8, c_s801, c_s802, c_s803, c_s804, c_s81, c_s811, c_s812, c_s813, c_s814, c_s815, c_s816, c_s817, c_s818, c_s819, c_s82, c_s820, c_s821, c_s822, c_s823, c_s823a, c_s824, c_s825, c_s826, c_s83, c_s84, c_s841, c_s842, c_s843, c_s844, c_s845, c_s846, c_s85, c_s86, c_s861, c_s862, c_s863].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s864, c_s865, c_s866, c_s867, c_s868, c_s869, c_s87, c_s870, c_s871, c_s872, c_s873, c_s874, c_s875, c_s876, c_s877, c_s878, c_s88, c_s89, c_s9, c_s90, c_s901, c_s902, c_s903, c_s921, c_s922, c_s923, c_s924, c_s925, c_s931, c_s932].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s932a, c_s933, c_s934, c_s935, c_s936, c_s937, c_s938, c_s939, c_s940, c_s941, c_s942, c_s943, c_s944, c_s951, c_s951a, c_s952, c_s953, c_s954, c_s955, c_s956, c_s957, c_s958, c_s959, c_s960, c_s961, c_s962, c_s963, c_s964, c_s965, c_s966].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T30.N4

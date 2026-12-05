@@ -1,1397 +1,1160 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Cfr.T46.S0
+import UsLaw.Cfr.T33.S5
+import UsLaw.Cfr.T33.S6
+import UsLaw.Cfr.T46.S12
 import UsLaw.Cfr.T46.S17
 import UsLaw.Cfr.T46.S18
 import UsLaw.Cfr.T46.S19
-import UsLaw.Usc.T5.S0
+import UsLaw.Usc.T38.S2
+import UsLaw.Usc.T46.S0
 
 namespace UsLaw.Rules.Cfr.T46.N27
 open UsLaw
 
-noncomputable def c_s163_003_17 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s163.003-17»,
+noncomputable def c_s34_20_20 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s34.20-20»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s163.003-17», "a", some 0⟩, rules := [{ kind := .duty, who := "pilot ladder", what := "pass approval tests in § 163.003-21", refs := [⟨UsLaw.Cfr.T46.«s163.003-21», "", none⟩], quote := "Each pilot ladder must be designed" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s163.003-17», "b", some 1⟩, rules := [] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s163_003_21 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s163.003-21»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s163.003-21», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "conduct each approval test on longest ladder requested", quote := "Each approval test must be conducted" },
-        { kind := .duty, who := "applicant", what := "identify failure cause and make design changes", cond := ["the ladder fails one of the tests"], quote := "the cause of the failure must" },
-        { kind := .duty, who := "applicant", what := "rerun failed test and affected completed tests", when := "after test failure and design change", quote := "must be rerun" },
-        { kind := .prohibition, who := "any person", what := "not use ladder step with residual deflection", refs := [⟨UsLaw.Cfr.T46.«s163.003-21», "", none⟩], quote := "may not be used thereafter" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s163.003-21», "b", some 1⟩, rules := [{ kind := .duty, who := "examiner", what := "visually examine assembled pilot ladder before tests", when := "before starting approval tests", refs := [⟨UsLaw.Cfr.T46.«s163.003-11», "", none⟩, ⟨UsLaw.Cfr.T46.«s163.003-13», "", none⟩, ⟨UsLaw.Cfr.T46.«s163.003-15», "", none⟩], quote := "an assembled pilot ladder is examined" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s163.003-21», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s163.003-21», "c/1", some 3⟩, rules := [{ kind := .procedure, who := "examiner", what := "conduct step flexibility test on six steps", refs := [⟨UsLaw.Cfr.T46.«s163.003-21», "c", some 2⟩], quote := "Step flexibility test. This test is" },
-        { kind := .duty, who := "examiner", what := "apply static load uniformly for at least one minute", amt := "150 kg or 320 kg", quote := "A static load must be applied" },
-        { kind := .prohibition, who := "ladder step", what := "not deflect more than 20 mm under load", quote := "must not deflect more than 20" },
-        { kind := .duty, who := "ladder step", what := "have no residual deflection after load removed", quote := "there must be no residual deflection" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s163.003-21», "c/2", some 4⟩, rules := [{ kind := .procedure, who := "examiner", what := "conduct strength test 1 on six steps", amt := "900 kg", refs := [⟨UsLaw.Cfr.T46.«s163.003-21», "c", some 2⟩], quote := "Strength test #1. An assembled ladder" },
-        { kind := .prohibition, who := "ladder step", what := "not break or crack during strength test 1", quote := "None of the steps may break" },
-        { kind := .prohibition, who := "attachment", what := "not loosen or break during strength test 1", quote := "No attachment between any step" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s163.003-21», "c/3", some 5⟩, rules := [{ kind := .procedure, who := "examiner", what := "conduct strength test 2 with 900 kg load", amt := "900 kg", refs := [⟨UsLaw.Cfr.T46.«s163.003-21», "c", some 2⟩], quote := "Strength test #2. An assembled ladder" },
-        { kind := .prohibition, who := "suspension members and inserts", what := "not break, deform permanently, or be damaged", quote := "The suspension members, and inserts must" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s163.003-21», "c/4", some 6⟩, rules := [{ kind := .procedure, who := "examiner", what := "conduct strength test 3 by drop-unrolling ladder", refs := [⟨UsLaw.Cfr.T46.«s163.003-21», "c", some 2⟩], quote := "Strength test #3. A rolled up" },
-        { kind := .prohibition, who := "ladder parts", what := "not crack, break, loosen, or incur unsafe damage", quote := "its steps and attachments must not" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s163.003-21», "c/5", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "subject one step of each type to friction test", refs := [⟨UsLaw.Cfr.T46.«s163.003-21», "c", some 2⟩], quote := "Step friction test. One step of" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s163.003-21», "c/5/i", some 8⟩, rules := [{ kind := .duty, who := "standard step", what := "meet clean oak dimensions and diamond grooving requirements", refs := [⟨UsLaw.Cfr.T46.«s163.003-11», "b", some 1⟩], quote := "The standard step must have a" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s163.003-21», "c/5/ii", some 9⟩, rules := [{ kind := .duty, who := "examiner", what := "test standard step level with specified metal block", amt := "1.5 kg to 3.0 kg", quote := "The standard step must be set" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s163.003-21», "c/5/iii", some 10⟩, rules := [{ kind := .duty, who := "examiner", what := "raise step until block slides, measure angle, repeat underwater", quote := "The end of the step that" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s163.003-21», "c/5/iv", some 11⟩, rules := [{ kind := .duty, who := "examiner", what := "repeat test procedure using pilot ladder step", refs := [⟨UsLaw.Cfr.T46.«s163.003-21», "c/5/iii", some 10⟩], quote := "The procedure in paragraph (c)(6)(iii)" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s163.003-21», "c/5/v", some 12⟩, rules := [{ kind := .duty, who := "examiner", what := "rub pilot ladder step horizontally for 1500 cycles", amt := "40 kg, 1500 cycles", quote := "The ladder step must then be" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s163.003-21», "c/5/vi", some 13⟩, rules := [{ kind := .duty, who := "examiner", what := "retest step angle starting on rubbed surface", refs := [⟨UsLaw.Cfr.T46.«s163.003-21», "c/5/iii", some 10⟩, ⟨UsLaw.Cfr.T46.«s163.003-21», "c/5/v", some 12⟩], quote := "The step must again be tested" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s163.003-21», "c/5/vii", some 14⟩, rules := [{ kind := .duty, who := "pilot ladder step", what := "produce slide angle at least equal to standard step", refs := [⟨UsLaw.Cfr.T46.«s163.003-21», "c/5/iii", some 10⟩, ⟨UsLaw.Cfr.T46.«s163.003-21», "c/5/iv", some 11⟩, ⟨UsLaw.Cfr.T46.«s163.003-21», "c/5/vi", some 13⟩], quote := "must be equal to or greater than" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s163_003_25 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s163.003-25»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s163.003-25», "a", some 0⟩, rules := [{ kind := .duty, who := "manufacturer", what := "mark bottom of each pilot ladder step permanently", refs := [⟨UsLaw.Cfr.T46.«s163.003-25», "a/1", some 1⟩, ⟨UsLaw.Cfr.T46.«s163.003-25», "a/2", some 2⟩, ⟨UsLaw.Cfr.T46.«s163.003-25», "a/3", some 3⟩, ⟨UsLaw.Cfr.T46.«s163.003-25», "a/4", some 4⟩], quote := "Each pilot ladder step manufactured under" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s163.003-25», "a/1", some 1⟩, rules := [{ kind := .duty, who := "manufacturer", what := "mark name of manufacturer on step bottom", refs := [⟨UsLaw.Cfr.T46.«s163.003-25», "a", some 0⟩], quote := "The name of the manufacturer;" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s163.003-25», "a/2", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "mark manufacturer brand or model designation on step bottom", refs := [⟨UsLaw.Cfr.T46.«s163.003-25», "a", some 0⟩], quote := "The manufacturer's brand or model designation;" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s163.003-25», "a/3", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "mark lot number or manufacture date on step bottom", refs := [⟨UsLaw.Cfr.T46.«s163.003-25», "a", some 0⟩], quote := "The lot number or date of" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s163.003-25», "a/4", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "mark Coast Guard approval number on step bottom", refs := [⟨UsLaw.Cfr.T46.«s163.003-25», "a", some 0⟩], quote := "The Coast Guard approval number." }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s163.003-25», "b", some 5⟩, rules := [{ kind := .duty, who := "seller", what := "mark replacement step with REPLACEMENT STEP ONLY", refs := [⟨UsLaw.Cfr.T46.«s163.003-25», "a", some 0⟩], quote := "each step sold as a replacement" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s163_003_27 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s163.003-27»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s163.003-27», "a", some 0⟩, rules := [{ kind := .duty, who := "manufacturer", what := "test each ladder under this section and subpart 159.007", refs := [⟨UsLaw.Cfr.T46.«s163.003-27», "", none⟩], quote := "Each ladder produced under Coast Guard" },
-        { kind := .prohibition, who := "manufacturer", what := "not mark failed step or sell failed ladder as approved", quote := "Steps that fail testing may not" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s163.003-27», "b", some 1⟩, rules := [{ kind := .duty, who := "manufacturer", what := "separate steps into lots and test sample per lot", amt := "100 steps", refs := [⟨UsLaw.Cfr.T46.«s163.003-21», "c/2", some 4⟩], quote := "Test No. 1: Steps. Steps" },
-        { kind := .duty, who := "manufacturer", what := "test ten additional steps if initial step fails", cond := ["the step fails the test"], amt := "10 steps", quote := "ten more steps must be selected" },
-        { kind := .duty, who := "manufacturer", what := "test each step in lot if any secondary sample fails", cond := ["one or more of the ten steps fails the test"], quote := "each step in the lot must" },
-        { kind := .prohibition, who := "manufacturer", what := "not use step with residual deflection in approved ladder", quote := "No step that has any residual" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s163.003-27», "c", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "separate ladders into lots and test one per lot", amt := "20 ladders", refs := [⟨UsLaw.Cfr.T46.«s163.003-21», "c/3", some 5⟩], quote := "Test No. 2: Ladders. Assembled" },
-        { kind := .duty, who := "manufacturer", what := "test each other ladder in lot if sampled ladder fails", cond := ["the ladder fails the test"], quote := "each other ladder in the lot" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s163.003-27», "d", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "have production test conducted or supervised by independent laboratory", quote := "Each production test must be conducted" },
-        { kind := .effect, who := "manufacturer", what := "independent laboratory participation required only 4 times per year", cond := ["test is performed more than 4 times per year"], amt := "4 times per year", quote := "laboratory participation is required only 4" },
-        { kind := .power, who := "independent laboratory", what := "select times of laboratory participation", cond := ["laboratory does not participate in all tests"], quote := "the times of laboratory participation must" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s163.003-27», "e", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "conduct visual examination as part of each production test", refs := [⟨UsLaw.Cfr.T46.«s163.003-21», "b", some 1⟩], quote := "The visual examination described in § 163.003-21(b)" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s164_003_1 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.003-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.003-1», "a", some 0⟩, rules := [{ kind := .effect, who := "/us/cfr/t46/s164.003-1", what := "no other specifications apply to this subpart", quote := "There are no other specifications applicable" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.003-1», "b", some 1⟩, rules := [] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s164_003_2 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.003-2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.003-2», "a", some 0⟩, rules := [{ kind := .effect, who := "processed kapok", what := "processed kapok shall be of but one grade", quote := "Processed kapok shall be of but" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.003-2», "b", some 1⟩, rules := [] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s164_003_3 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.003-3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.003-3», "a", some 0⟩, rules := [{ kind := .duty, who := "raw kapok fiber", what := "be long, clean, creamy white, lustrous, unadulterated, Java quality", quote := "The raw kapok fiber shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.003-3», "b", some 1⟩, rules := [{ kind := .duty, who := "processor", what := "process kapok by air-blow teasing with gravity/dust traps", quote := "Kapok shall be processed by teasing" },
-        { kind := .prohibition, who := "processor", what := "not use violent beating machines powdering or breaking fibers", quote := "machines using violent beating which breaks" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.003-3», "c", some 2⟩, rules := [{ kind := .duty, who := "processed kapok", what := "have fresh water buoyancy of at least 48 lb/cu ft", amt := "48 lb/cu ft", refs := [⟨UsLaw.Cfr.T46.«s164.003-4», "d", some 3⟩], quote := "Processed kapok shall have a buoyancy" },
-        { kind := .prohibition, who := "manufacturer", what := "not use rejected kapok in Coast Guard inspected lifesaving products", quote := "Rejected kapok shall not be used" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.003-3», "d", some 3⟩, rules := [{ kind := .duty, who := "processed kapok", what := "contain at most 5 percent foreign matter and no adulteration", amt := "5 percent", quote := "The processed kapok shall contain not" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s164_003_4 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.003-4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.003-4», "a", some 0⟩, rules := [{ kind := .duty, who := "manufacturer", what := "furnish testing tank, test cages, and scales at plant", quote := "who shall furnish the necessary testing" },
-        { kind := .effect, who := "kapok fibers", what := "subject to inspection and tests at product manufacturer plant", quote := "Kapok fibers to be used in" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.003-4», "b", some 1⟩, rules := [{ kind := .effect, who := "finished product", what := "prior acceptance of kapok is not guarantee of product acceptance", quote := "shall in no case be construed" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.003-4», "c", some 2⟩, rules := [{ kind := .duty, who := "inspector", what := "test buoyancy on at least 1 lb per 1,000 lb", amt := "1 lb per 1000 lb", quote := "Not less than a one-pound sample" },
-        { kind := .power, who := "inspector", what := "select additional samples for buoyancy tests", quote := "At his discretion, the inspector may" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.003-4», "d", some 3⟩, rules := [{ kind := .procedure, who := "inspector", what := "execute buoyancy test using cylindrical wire cage immersed 48 hours", amt := "16 oz, 48 hours, 12 inches", quote := "The buoyancy test shall be made" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.003-4», "e", some 4⟩, rules := [{ kind := .power, who := "inspector", what := "subject kapok fiber to microscopic examination for adulteration", quote := "Kapok fiber shall, at the option" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.003-4», "f", some 5⟩, rules := [{ kind := .power, who := "inspector", what := "separate foreign matter by hand to test 5 percent limit", refs := [⟨UsLaw.Cfr.T46.«s164.003-3», "d", some 3⟩], quote := "Processed kapok shall, at the option" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s164_003_5 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.003-5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.003-5», "a", some 0⟩, rules := [{ kind := .effect, who := "processed kapok", what := "not subject to formal approval but accepted on subpart compliance", quote := "Processed kapok is not subject to" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.003-5», "b", some 1⟩, rules := [] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s164_006_1 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.006-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.006-1», "a", some 0⟩, rules := [{ kind := .effect, who := "/us/cfr/t46/s164.006-1", what := "no other specifications apply to this subpart", quote := "There are no other specifications applicable" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.006-1», "b", some 1⟩, rules := [] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s164_006_2 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.006-2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.006-2», "a", some 0⟩, rules := [{ kind := .effect, who := "deck coverings", what := "deck coverings shall be of but one grade", quote := "Deck coverings shall be of but" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.006-2», "b", some 1⟩, rules := [] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s164_006_3 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.006-3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.006-3», "a", some 0⟩, rules := [{ kind := .purpose, who := "/us/cfr/t46/s164.006-3", what := "obtain low heat transmission incombustible deck covering producing minimal smoke", quote := "It is the intent of this" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.006-3», "b", some 1⟩, rules := [{ kind := .duty, who := "deck coverings", what := "pass all tests set forth in § 164.006-4", refs := [⟨UsLaw.Cfr.T46.«s164.006-4», "", none⟩], quote := "Deck coverings shall be of such" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s164_006_4 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.006-4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.006-4», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "conduct all tests at National Bureau of Standards or designated lab", quote := "All tests shall be conducted at" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.006-4», "b/1", some 2⟩, rules := [{ kind := .duty, who := "laboratory", what := "test smoke emission of sample under standard decking curve", amt := "1325 degrees F, 1 hour", quote := "Smoke tests. (1) A sample of" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.006-4», "b/2", some 3⟩, rules := [{ kind := .duty, who := "laboratory", what := "calculate instantaneous light transmission and plot straight line curve", refs := [⟨UsLaw.Cfr.T46.«s164.006-4», "b/1", some 2⟩], quote := "Instantaneous values of the percent of" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.006-4», "b/3", some 4⟩, rules := [{ kind := .penalty, who := "deck covering", what := "reject deck covering if any instantaneous light transmission is <= 10%", amt := "10 percent", quote := "Any instantaneous value of 10 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.006-4», "b/4", some 5⟩, rules := [{ kind := .duty, who := "laboratory", what := "calculate light transmission averages at 15, 30, and 60 minutes", refs := [⟨UsLaw.Cfr.T46.«s164.006-4», "b/2", some 3⟩], quote := "Average values of light transmission shall" },
-        { kind := .penalty, who := "deck covering", what := "reject deck covering if average light transmission fails minimum thresholds", amt := "90%, 60%, 50%", refs := [⟨UsLaw.Cfr.T46.«s164.006-4», "b/2", some 3⟩], quote := "If any of the three average" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.006-4», "c/1", some 7⟩, rules := [{ kind := .duty, who := "laboratory", what := "test fire resistance and integrity on sample reaching 1,700 °F", amt := "1700 degrees F, 1 hour", quote := "Fire resistance and integrity tests. (1)" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.006-4», "c/2", some 8⟩, rules := [{ kind := .duty, who := "laboratory", what := "analyze data to determine thicknesses limiting unexposed rise to 250 °F", amt := "250 degrees F", quote := "Data from these tests shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.006-4», "c/3", some 9⟩, rules := [{ kind := .power, who := "Coast Guard", what := "reject deck covering for excessive cracking, buckling, or disintegration", quote := "Excessive cracking, buckling, or disintegration may" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.006-4», "d/1", some 11⟩, rules := [{ kind := .duty, who := "deck covering", what := "have organic carbon content not exceeding 0.12 g/cu cm", amt := "0.12 g/cu cm", quote := "The organic carbon content shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.006-4», "e/1", some 13⟩, rules := [{ kind := .power, who := "Officer in Charge, Marine Inspection", what := "detail marine inspector to inspect factory and select spot check samples", quote := "the cognizant Officer in Charge, Marine" },
-        { kind := .duty, who := "manufacturer", what := "admit marine inspector to deck covering work areas", quote := "The marine inspector shall be admitted" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.006-4», "e/2", some 14⟩, rules := [{ kind := .duty, who := "manufacturer", what := "maintain quality control of materials, methods, and finished product", quote := "Manufacturers of approved deck coverings shall" },
-        { kind := .power, who := "Coast Guard", what := "make spot-check tests on samples from factory or field", quote := "Coast Guard also reserves the right" },
-        { kind := .effect, who := "manufacturer", what := "incur no expense for spot-check tests, but results bind approval", quote := "The manufacturer will incur no expense" },
-        { kind := .right, who := "manufacturer", what := "be advised in advance and witness spot-check tests", quote := "The manufacturer will be advised in" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 11, some 13, some 14] }
-
-noncomputable def c_s164_006_5 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.006-5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.006-5», "a", some 0⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit approval request and required information to Coast Guard Commandant", refs := [⟨UsLaw.Cfr.T46.«s164.006-5», "a/1", some 1⟩, ⟨UsLaw.Cfr.T46.«s164.006-5», "a/2", some 2⟩, ⟨UsLaw.Cfr.T46.«s164.006-5», "a/3", some 3⟩, ⟨UsLaw.Cfr.T46.«s164.006-5», "a/4", some 4⟩], quote := "If a manufacturer desires to have" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.006-5», "a/1", some 1⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit trade name and designation of deck covering", refs := [⟨UsLaw.Cfr.T46.«s164.006-5», "a", some 0⟩], quote := "The trade name and designation of" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.006-5», "a/2", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit proposed range of thicknesses with maximum/minimum thickness info", refs := [⟨UsLaw.Cfr.T46.«s164.006-5», "a", some 0⟩], quote := "The range of thicknesses in which" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.006-5», "a/3", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit deck attachment/protection description and adhesive or coating designation", refs := [⟨UsLaw.Cfr.T46.«s164.006-5», "a", some 0⟩], quote := "Description of method of attachment to" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.006-5», "a/4", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit sample at least 6 inches square and 1/4 inch thick", amt := "6 inches square, 1/4 inch thick", refs := [⟨UsLaw.Cfr.T46.«s164.006-5», "a", some 0⟩], quote := "A sample of the molded deck" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.006-5», "b", some 5⟩, rules := [{ kind := .duty, who := "Coast Guard", what := "examine material and advise manufacturer of samples needed and estimated costs", quote := "The material submitted will be examined" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.006-5», "c", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.006-5», "c/1", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit two samples per thickness on steel plate for tests", refs := [⟨UsLaw.Cfr.T46.«s164.006-5», "c", some 6⟩, ⟨UsLaw.Cfr.T46.«s164.006-4», "b", some 1⟩, ⟨UsLaw.Cfr.T46.«s164.006-4», "c", some 6⟩], quote := "Two samples of each thickness to" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.006-5», "c/2", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit sufficient bulk unmixed material and adhesive or coating sample", refs := [⟨UsLaw.Cfr.T46.«s164.006-5», "c", some 6⟩], quote := "Sufficient bulk material (unmixed) to lay" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.006-5», "c/3", some 9⟩, rules := [{ kind := .permission, who := "manufacturer", what := "indicate desire to witness tests", refs := [⟨UsLaw.Cfr.T46.«s164.006-5», "c", some 6⟩], quote := "If the manufacturer desires to witness" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.006-5», "c/4", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit commitment to reimburse National Bureau of Standards for test costs", refs := [⟨UsLaw.Cfr.T46.«s164.006-5», "c", some 6⟩], quote := "A commitment that he will reimburse" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.006-5», "d", some 11⟩, rules := [{ kind := .duty, who := "Coast Guard", what := "submit material to National Bureau of Standards for testing and report", refs := [⟨UsLaw.Cfr.T46.«s164.006-4», "", none⟩], quote := "The above material will be submitted" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.006-5», "e", some 12⟩, rules := [{ kind := .duty, who := "Coast Guard", what := "forward test report, approval advice, and thickness requirements to manufacturer", refs := [⟨UsLaw.Cfr.T46.«s164.006-5», "e", some 12⟩], quote := "A copy of the test report" },
-        { kind := .duty, who := "Coast Guard", what := "publish approval and thickness specifications in Federal Register", cond := ["approved"], quote := "If approved, this information will be" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s164_006_6 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.006-6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.006-6», "", none⟩, rules := [{ kind := .permission, who := "any person", what := "use series 164.106 approved products where this subpart's products required", quote := "Products approved under approval series 164.106" }] }],
-    worded := [none] }
-
-noncomputable def c_s164_007_1 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.007-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-1», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-1», "a/1", some 1⟩, rules := [{ kind := .effect, who := "structural insulation regulations", what := "subpart 164.009 forms part of this subpart's regulations", refs := [⟨UsLaw.Cfr.T46.«s164.007-1», "a", some 0⟩], quote := "Coast Guard specification: Subpart 164.009 of" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-1», "b", some 2⟩, rules := [{ kind := .permission, who := "any person", what := "use ASTM E 119-98 for guidance", quote := "For guidance you may use the" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-1», "c", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "keep on file specifications, approval certificate, and approved plans", refs := [⟨UsLaw.Cfr.T46.«s164.007-1», "a/1", some 1⟩], quote := "A copy of the specification listed" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-1», "c/1", some 4⟩, rules := [{ kind := .procedure, who := "any person", what := "obtain Coast Guard specification from Coast Guard Headquarters", refs := [⟨UsLaw.Cfr.T46.«s164.007-1», "c", some 3⟩], quote := "The Coast Guard specification may be" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s164_007_10 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.007-10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-10», "", none⟩, rules := [{ kind := .permission, who := "person", what := "use products approved under series 164.107 where required", quote := "Products approved under approval series 164.107" }] }],
-    worded := [none] }
-
-noncomputable def c_s164_007_2 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.007-2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-2», "", none⟩, rules := [{ kind := .purpose, who := "/us/cfr/t46/s164.007-2", what := "set tests to measure insulation value under fire exposure conditions", amt := "139 °C, 60 minutes", quote := "The purpose of this specification is" }] }],
-    worded := [none] }
-
-noncomputable def c_s164_007_3 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.007-3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-3», "a", some 0⟩, rules := [{ kind := .duty, who := "structural insulation", what := "meet incombustible material requirements of subpart 164.009", quote := "Structural insulation shall be of such" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-3», "b", some 1⟩, rules := [{ kind := .duty, who := "structural insulation", what := "pass all tests in § 164.007-4 and retests in § 164.007-8", refs := [⟨UsLaw.Cfr.T46.«s164.007-4», "", none⟩, ⟨UsLaw.Cfr.T46.«s164.007-8», "", none⟩], quote := "successfully pass all of the tests" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-3», "c", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "mark product for field identification, including Coast Guard approval number", quote := "The product shall be so marked" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s34.20-20», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or operator", what := "use approved type discharge outlets", quote := "Discharge outlets shall be of an" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s34.20-20», "b", some 1⟩, rules := [{ kind := .duty, who := "owner or operator", what := "provide at least one mounted foam appliance per station", amt := ">= 1 appliance per station", refs := [⟨UsLaw.Cfr.T46.«s34.20-15», "c", some 2⟩], quote := "At least one mounted foam appliance" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s34.20-20», "c", some 2⟩, rules := [{ kind := .duty, who := "owner or operator", what := "provide hand-held appliances equal to outlets at two largest stations", quote := "The number of hand-held appliances provided" },
+        { kind := .duty, who := "owner or operator", what := "stow hand-held appliances in accessible marked position not isolatable by fire", quote := "Hand-held appliances shall be stowed" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s164_007_4 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.007-4»,
+noncomputable def c_s34_20_25 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s34.20-25»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-4», "a", some 0⟩, rules := [{ kind := .duty, who := "testing laboratory", what := "conduct all tests at designated laboratories", quote := "All tests, including the retests, shall" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-4», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "testing laboratory", what := "condition and measure physical dimensions and weight", quote := "Density measurement: The smallest sample for" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-4», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "testing laboratory", what := "heat sample and calculate moisture and volatile content", quote := "Transfer to a previously dried and" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-4», "c/1", some 5⟩, rules := [{ kind := .procedure, who := "testing laboratory", what := "condition fire test specimens within specified limits", quote := "The fire test specimens shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-4», "c/2", some 6⟩, rules := [{ kind := .procedure, who := "testing laboratory", what := "test representative insulation sample as assembly in furnace", refs := [⟨UsLaw.Cfr.T46.«s164.007-9», "a/5", some 5⟩, ⟨UsLaw.Cfr.T46.«s164.007-7», "", none⟩], quote := "Representative samples of the structural insulation" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-4», "c/3", some 7⟩, rules := [{ kind := .procedure, who := "testing laboratory", what := "attach specimens to steel plate with specified spacing", quote := "The specimens shall be attached to" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-4», "d/1", some 9⟩, rules := [{ kind := .procedure, who := "testing laboratory", what := "determine furnace temperature with four rapid-response thermocouples", quote := "The furnace temperature shall be determined" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-4», "d/2", some 10⟩, rules := [{ kind := .procedure, who := "testing laboratory", what := "continuously control furnace to follow standard time-temperature curve", refs := [⟨UsLaw.Cfr.T46.«s164.007-4», "d/4", some 12⟩], quote := "The furnace temperature shall be continuously" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-4», "d/3", some 11⟩, rules := [{ kind := .definition, who := "standard time-temperature curve", what := "smooth curve drawn through specified time-temperature points", quote := "The standard time-temperature curve is defined" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-4», "d/4", some 12⟩, rules := [{ kind := .procedure, who := "testing laboratory", what := "control furnace within specified percentage and temperature tolerances", quote := "The accuracy of the furnace control" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-4», "e", some 13⟩, rules := [{ kind := .procedure, who := "testing laboratory", what := "construct unexposed surface thermocouple with copper disc pad", quote := "For the unexposed surface temperature measurement" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-4», "f/1", some 15⟩, rules := [{ kind := .procedure, who := "testing laboratory", what := "observe surface temperatures at intervals at specified locations", quote := "All observations shall be taken at" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-4», "f/1/i", some 16⟩, rules := [{ kind := .procedure, who := "testing laboratory", what := "place one thermocouple in center of each quadrant", quote := "One thermocouple located approximately in the" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-4», "f/1/ii", some 17⟩, rules := [{ kind := .procedure, who := "testing laboratory", what := "place one thermocouple close to center", quote := "One thermocouple close to the center" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-4», "f/1/iii", some 18⟩, rules := [{ kind := .procedure, who := "testing laboratory", what := "place one thermocouple near metallic connections", quote := "One thermocouple in way of or" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-4», "f/1/iv", some 19⟩, rules := [{ kind := .permission, who := "testing laboratory", what := "place further thermocouples to determine greater temperature rises", quote := "Further thermocouples at the discretion of" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-4», "f/2", some 20⟩, rules := [{ kind := .procedure, who := "testing laboratory", what := "obtain average rise by averaging specified thermocouple readings", refs := [⟨UsLaw.Cfr.T46.«s164.007-4», "f/1/i", some 16⟩, ⟨UsLaw.Cfr.T46.«s164.007-4», "f/1/ii", some 17⟩], quote := "The average temperature rise on the" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-4», "g", some 21⟩, rules := [{ kind := .duty, who := "testing laboratory", what := "observe and report changes and hazards throughout test", quote := "Throughout the test observations shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-4», "h", some 22⟩, rules := [{ kind := .duty, who := "testing laboratory", what := "continue test for one hour or maximum rise", refs := [⟨UsLaw.Cfr.T46.«s164.007-5», "", none⟩], quote := "The test shall be continued for" }] }],
-    worded := [some 0, some 2, some 3, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
-
-noncomputable def c_s164_007_5 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.007-5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-5», "", none⟩, rules := [{ kind := .effect, who := "structural insulation specimen", what := "must meet unexposed surface temperature rise limits", refs := [⟨UsLaw.Cfr.T46.«s164.007-4», "f/2", some 20⟩], quote := "The insulation value of the specimens" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s34.20-25», "", none⟩, rules := [{ kind := .duty, who := "owner or operator", what := "provide foam monitor capacity >= 3 L/min/m2 of cargo area", when := "keel laid on/after January 1, 1975", amt := ">= 3 L/min/m2 (.073 gpm/sq ft)", quote := "The capacity of each foam monitor" }] }],
     worded := [none] }
 
-noncomputable def c_s164_007_6 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.007-6»,
+noncomputable def c_s34_20_3 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s34.20-3»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-6», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-6», "a/1", some 1⟩, rules := [{ kind := .duty, who := "test report", what := "contain name of manufacturer", quote := "Name of manufacturer." }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-6», "a/2", some 2⟩, rules := [{ kind := .duty, who := "test report", what := "contain purpose of test", quote := "Purpose of test." }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-6», "a/3", some 3⟩, rules := [{ kind := .duty, who := "test report", what := "contain test conditions and date", quote := "Test conditions and date of test." }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-6», "a/4", some 4⟩, rules := [{ kind := .duty, who := "test report", what := "contain description of panel tested and mounting method", quote := "Description of the panel tested giving" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-6», "a/5", some 5⟩, rules := [{ kind := .duty, who := "test report", what := "contain complete time-temperature data and average curves", refs := [⟨UsLaw.Cfr.T46.«s164.007-9», "g/2", some 21⟩], quote := "Complete time-temperature data, including initial" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-6», "a/6", some 6⟩, rules := [{ kind := .duty, who := "test report", what := "contain log maintained by owner relative to occurrences", quote := "A log maintained by the owner" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-6», "a/7", some 7⟩, rules := [{ kind := .duty, who := "test report", what := "contain photographs of panel before and after testing", quote := "Photographs of both sides of the" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-6», "a/8", some 8⟩, rules := [{ kind := .duty, who := "test report", what := "contain summary of test results", quote := "Summary of test results." }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-6», "b", some 9⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+      { loc := ⟨UsLaw.Cfr.T46.«s34.20-3», "a", some 0⟩, rules := [{ kind := .definition, who := "cargo area", what := "maximum beam times total longitudinal extent of cargo tank spaces", quote := "cargo area is defined as the" }] }],
+    worded := [some 0] }
 
-noncomputable def c_s164_007_7 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.007-7»,
+noncomputable def c_s34_20_5 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s34.20-5»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-7», "a", some 0⟩, rules := [{ kind := .effect, who := "test results", what := "are binding when only one sample tested", quote := "When only one sample is tested," }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-7», "b", some 1⟩, rules := [{ kind := .power, who := "Coast Guard", what := "analyze results to determine minimum required thickness", cond := ["more than one sample tested simultaneously"], refs := [⟨UsLaw.Cfr.T46.«s164.007-5», "", none⟩], quote := "When more than one sample of" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-7», "c", some 2⟩, rules := [{ kind := .effect, who := "Coast Guard", what := "may give consideration to correction for inaccurate control", refs := [⟨UsLaw.Cfr.T46.«s164.007-4», "d/4", some 12⟩], quote := "Consideration will be given to correction" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T46.«s34.20-5», "a", some 0⟩, rules := [{ kind := .purpose, who := "deck foam system", what := "provide primary protection to spaces over cargo tanks", quote := "Systems of this type are designed" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s34.20-5», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s34.20-5», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s34.20-5», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "owner or operator", what := "supply foam solution at rate >= 0.6 L/min/sq m deck area", amt := ">= 0.6 L/min/m2 deck area", scope := "usual petroleum products", quote := "0.6 liters/min per square meter" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s34.20-5», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "owner or operator", what := "supply foam solution at rate >= 6 L/min/sq m largest single tank", amt := ">= 6 L/min/m2 largest tank", scope := "usual petroleum products", quote := "6 liters/min per square meter" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s34.20-5», "b/1/iii", some 5⟩, rules := [{ kind := .duty, who := "owner or operator", what := "supply foam solution at rate >= 3 L/min/sq m monitor area", amt := ">= 3 L/min/m2; >= 1250 L/min", scope := "usual petroleum products", quote := "3 liters/min per square meter" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s34.20-5», "b/2", some 6⟩, rules := [{ kind := .duty, who := "owner or operator", what := "determine water rate individually for each vessel", scope := "polar solvent products", quote := "For polar solvent products (e.g." }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s34.20-5», "c", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s34.20-5», "c/1", some 8⟩, rules := [{ kind := .duty, who := "owner or operator", what := "provide foam-producing material for 15 minutes operation", exc := ["keel laid on/after January 1, 1975"], when := "contracted on/after January 1, 1970", amt := "15 minutes", refs := [⟨UsLaw.Cfr.T46.«s34.20-5», "c/2", some 9⟩], quote := "For installations contracted for on or" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s34.20-5», "c/2", some 9⟩, rules := [{ kind := .duty, who := "owner or operator", what := "provide foam-producing material for 20 minutes operation", when := "keel laid on/after January 1, 1975", amt := "20 minutes", quote := "For installations on ships that have" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s34.20-5», "d", some 10⟩, rules := [{ kind := .exemption, who := "owner or operator", what := "omit separate foam-producing supply for each space", quote := "separate supplies need not be provided" },
+        { kind := .duty, who := "owner or operator", what := "provide foam supply sufficient for space requiring greatest amount", quote := "The total available supply shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s34.20-5», "e", some 11⟩, rules := [{ kind := .duty, who := "owner or operator", what := "provide suitable pumps capable of producing required water rate", quote := "Suitable pumps shall be provided capable" },
+        { kind := .permission, who := "owner or operator", what := "use required fire pumps for deck foam water supply", quote := "The fire pumps required by subpart" },
+        { kind := .prohibition, who := "owner or operator", what := "operate deck foam system so as to interfere with fire main", quote := "operation of the deck foam system" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
-noncomputable def c_s164_007_8 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.007-8»,
+noncomputable def c_s34_20_90 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s34.20-90»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-8», "a", some 0⟩, rules := [{ kind := .duty, who := "manufacturer", what := "maintain quality control of materials, methods, and product", quote := "Manufacturers of approved structural insulation shall" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-8», "a/1", some 1⟩, rules := [{ kind := .power, who := "Coast Guard", what := "detail inspector to visit manufacturer and select samples", quote := "The Coast Guard may detail a" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-8», "a/2", some 2⟩, rules := [{ kind := .duty, who := "inspector", what := "forward samples to Commandant for testing", when := "at least once every 5 years; once every 2 years if outside CG District", quote := "At a frequency of not less" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-8», "a/3", some 3⟩, rules := [{ kind := .power, who := "Coast Guard", what := "make spot-check tests on samples during vessel installation", quote := "The Coast Guard reserves the right" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-8», "b", some 4⟩, rules := [{ kind := .duty, who := "testing laboratory", what := "conduct small-scale furnace, incombustibility, density, and thickness retests", quote := "A small scale furnace test (2′" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s164_007_9 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.007-9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-9», "", none⟩, rules := [{ kind := .procedure, who := "manufacturer", what := "accomplish approval items in sequential order", quote := "The following items shall be accomplished" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-9», "a", some 0⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit written request to Commandant with specified information", quote := "If a manufacturer desires to have" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-9», "a/1", some 1⟩, rules := [{ kind := .duty, who := "manufacturer", what := "indicate approval number or obtain incombustible approval first", quote := "If the material has already been" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-9», "a/2", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit description and trade name", quote := "A description and trade name of" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-9», "a/3", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit composition statement and component percentages", quote := "A statement of the composition of" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-9», "a/4", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit 1-foot square sample in proposed thickness", quote := "A sample of the material at" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-9», "a/5", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit range of thicknesses and densities with recommendations", quote := "The range of thicknesses and densities" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-9», "a/6", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit manufacturing locations", quote := "The location of the place or" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-9», "a/7", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit description of attachment and liberal adhesive sample", quote := "Description of attachment to or protection" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-9», "a/8", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit installation sketch showing limitations", quote := "A sketch showing typical installation methods" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-9», "a/9", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit general statement describing manufacturing and quality control", quote := "A general statement describing manufacturing procedures" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-9», "a/10", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit proposed field identification methods including approval numbers", quote := "A statement indicating proposed methods for" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-9», "b", some 11⟩, rules := [{ kind := .duty, who := "Coast Guard", what := "examine submittal and advise manufacturer of suitability", quote := "The above information will be examined" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-9», "c", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit specified samples to testing facility and advise Coast Guard", cond := ["material indicated as suitable for testing"], quote := "If the material is indicated as" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-9», "d", some 13⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit pretest statement, reimbursement commitment, and witness choice", refs := [⟨UsLaw.Cfr.T46.«s164.007-9», "a/3", some 3⟩], quote := "At this time the manufacturer shall" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-9», "d/1", some 14⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit representative product statement and builder advice commitment", refs := [⟨UsLaw.Cfr.T46.«s164.007-9», "a/3", some 3⟩], quote := "A statement that the material is" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-9», "d/2", some 15⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit commitment to reimburse test costs", quote := "A commitment that he will reimburse" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-9», "d/3", some 16⟩, rules := [{ kind := .permission, who := "manufacturer", what := "indicate desire to witness the test", quote := "If the manufacturer desires to witness" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-9», "e", some 17⟩, rules := [{ kind := .power, who := "Coast Guard", what := "authorize testing laboratory to conduct tests", refs := [⟨UsLaw.Cfr.T46.«s164.007-4», "", none⟩, ⟨UsLaw.Cfr.T46.«s164.007-6», "", none⟩], quote := "The National Bureau of Standards will" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-9», "f", some 18⟩, rules := [{ kind := .duty, who := "Coast Guard", what := "notify manufacturer, publish approval in Federal Register, issue certificate", quote := "A copy of the report will" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-9», "g/1", some 20⟩, rules := [{ kind := .duty, who := "manufacturer", what := "notify Coast Guard of desire to use other laboratory", when := "at time of initial contact", quote := "If the manufacturer desires to have" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.007-9», "g/2", some 21⟩, rules := [{ kind := .duty, who := "testing laboratory", what := "submit four copies of report and samples to Coast Guard", refs := [⟨UsLaw.Cfr.T46.«s164.007-6», "", none⟩], quote := "The laboratory shall submit four copies" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 20, some 21] }
-
-noncomputable def c_s164_008_1 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.008-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-1», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-1», "a/1", some 1⟩, rules := [{ kind := .definition, who := "specification", what := "Coast Guard specification in Subpart 164.009", quote := "Coast Guard specification: Subpart 164.009" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-1», "b", some 2⟩, rules := [{ kind := .permission, who := "person", what := "use ASTM E 119-98 for guidance", quote := "For guidance you may use the" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-1», "c", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "keep specification, approval certificate, and approved plans on file", refs := [⟨UsLaw.Cfr.T46.«s164.008-1», "a", some 0⟩], quote := "A copy of the specification listed" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-1», "c/1", some 4⟩, rules := [{ kind := .other, who := "person", what := "obtain Coast Guard specification from Office of Design Systems", quote := "The Coast Guard specification may be" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s164_008_2 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.008-2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-2», "a", some 0⟩, rules := [{ kind := .duty, who := "bulkhead panel", what := "meet incombustible material requirements under subpart 164.009", quote := "Bulkhead panel material shall be of" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-2», "b", some 1⟩, rules := [{ kind := .duty, who := "bulkhead panel", what := "meet thermal insulation for 15 minutes and integrity for 30", cond := ["used in Class B-15, A-30, or A-15 construction"], refs := [⟨UsLaw.Cfr.T46.«s164.008-4», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s164.008-4», "b", some 1⟩], quote := "Bulkhead panels used in Class B-15" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-2», "c", some 2⟩, rules := [{ kind := .duty, who := "bulkhead panel", what := "meet thermal insulation for 15 minutes and integrity for 60", cond := ["used as component in Class A-60 construction"], refs := [⟨UsLaw.Cfr.T46.«s164.008-4», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s164.008-4», "b", some 1⟩], quote := "Bulkhead panels for use as a" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-2», "d", some 3⟩, rules := [{ kind := .duty, who := "bulkhead panel", what := "be marked to be identifiable including approval number", quote := "The product shall be so marked" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-2», "e", some 4⟩, rules := [{ kind := .duty, who := "specimen", what := "be representative of installation with limitations shown on sketch", refs := [⟨UsLaw.Cfr.T46.«s164.008-7», "a/7", some 7⟩], quote := "The specimen to be tested shall" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-2», "f", some 5⟩, rules := [{ kind := .duty, who := "bulkhead panel", what := "successfully pass retests required by § 164.008-6", refs := [⟨UsLaw.Cfr.T46.«s164.008-6», "", none⟩], quote := "The bulkhead panel shall successfully pass" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s164_008_3 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.008-3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-3», "a", some 0⟩, rules := [{ kind := .duty, who := "testing body", what := "conduct all tests and retests at designated laboratories", refs := [⟨UsLaw.Cfr.T46.«s164.008-3», "", none⟩], quote := "All tests, including the retests, shall" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-3», "b/1", some 2⟩, rules := [{ kind := .duty, who := "tester", what := "condition specimens to approximately constant weight", quote := "The test specimens shall be conditioned" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-3», "b/2", some 3⟩, rules := [{ kind := .duty, who := "tester", what := "mount specimens vertically with required exposed surface and height", amt := ">= 4.65 sq m, >= 2.44 m", quote := "The specimens shall be mounted" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-3», "b/3", some 4⟩, rules := [{ kind := .duty, who := "tester", what := "support and secure specimen representative of service conditions", quote := "The specimen shall be supported at the top" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-3», "b/4", some 5⟩, rules := [{ kind := .duty, who := "tester", what := "use securing method preventing flame passage misinterpretation", quote := "The method of securing shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-3», "c/1", some 7⟩, rules := [{ kind := .duty, who := "tester", what := "determine furnace temperature with four rapid-response mineral-insulated thermocouples", amt := "4 thermocouples, 10 cm", quote := "The furnace temperature shall be determined" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-3», "c/2", some 8⟩, rules := [{ kind := .duty, who := "tester", what := "continuously control furnace temperature along standard time-temperature curve", refs := [⟨UsLaw.Cfr.T46.«s164.008-3», "c/4", some 10⟩], quote := "The furnace temperature shall be continuously controlled" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-3», "c/3", some 9⟩, rules := [{ kind := .definition, who := "standard time-temperature curve", what := "curve through specified time and temperature points", quote := "The standard time-temperature curve is defined" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-3», "c/4", some 10⟩, rules := [{ kind := .duty, who := "tester", what := "maintain furnace control within specified area and temperature limits", amt := "15 percent, 10 percent, 5 percent, 100 °C", quote := "The accuracy of the furnace control shall" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-3», "c/5", some 11⟩, rules := [{ kind := .duty, who := "tester", what := "equalize furnace and laboratory pressure at one-third specimen height", quote := "The pressure in the furnace shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-3», "d", some 12⟩, rules := [{ kind := .duty, who := "tester", what := "measure unexposed surface temperature using specified thermocouple and pad", amt := "0.5 mm, 12 mm, 0.2 mm, 50 mm, 4 mm", quote := "a thermocouple of 0.5 mm. (0.020″)" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-3», "e/1", some 14⟩, rules := [{ kind := .duty, who := "tester", what := "conduct ignition test immediately after crack appearance and frequently", cond := ["cracks or openings are formed"], refs := [⟨UsLaw.Cfr.T46.«s164.008-4», "b", some 1⟩], quote := "an ignition test as prescribed" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-3», "e/2", some 15⟩, rules := [{ kind := .duty, who := "tester", what := "use specified cotton wool pad and frame for tests", amt := "10 cm, 2 cm, 3 to 4 grams", refs := [⟨UsLaw.Cfr.T46.«s164.008-4», "b", some 1⟩], quote := "The cotton wool used for the tests" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-3», "e/3", some 16⟩, rules := [{ kind := .duty, who := "tester", what := "hold pad vertically facing aperture with central cotton wool", quote := "the pad shall be held in a vertical" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-3», "f/1", some 18⟩, rules := [{ kind := .duty, who := "tester", what := "observe unexposed surface temperatures at intervals not exceeding 5 minutes", amt := "<= 5 minutes", refs := [⟨UsLaw.Cfr.T46.«s164.008-3», "f/1/i", some 19⟩, ⟨UsLaw.Cfr.T46.«s164.008-3», "f/1/ii", some 20⟩, ⟨UsLaw.Cfr.T46.«s164.008-3», "f/1/iii", some 21⟩, ⟨UsLaw.Cfr.T46.«s164.008-3», "f/1/iv", some 22⟩], quote := "All observations shall be taken at intervals" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-3», "f/1/i", some 19⟩, rules := [{ kind := .duty, who := "tester", what := "locate one thermocouple in center of each steel plate quadrant", amt := "4 thermocouples", quote := "One thermocouple located approximately in the center" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-3», "f/1/ii", some 20⟩, rules := [{ kind := .duty, who := "tester", what := "locate one thermocouple close to center away from joint", amt := "1 thermocouple", quote := "One thermocouple close to the center" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-3», "f/1/iii", some 21⟩, rules := [{ kind := .duty, who := "tester", what := "locate at least one thermocouple at vertical joint", amt := ">= 1 thermocouple", quote := "At least one thermocouple at the vertical" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-3», "f/1/iv", some 22⟩, rules := [{ kind := .permission, who := "testing laboratory or Coast Guard", what := "place further thermocouples at points likely to yield higher rise", quote := "Further thermocouples at the discretion of the" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-3», "f/2", some 23⟩, rules := [{ kind := .procedure, who := "tester", what := "average readings of specified thermocouples to obtain unexposed surface rise", refs := [⟨UsLaw.Cfr.T46.«s164.008-3», "f/1/i", some 19⟩, ⟨UsLaw.Cfr.T46.«s164.008-3», "f/1/ii", some 20⟩], quote := "The average temperature rise on the unexposed" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-3», "g", some 24⟩, rules := [{ kind := .duty, who := "tester", what := "observe changes and occurrences and record in test report", quote := "observations shall be made of all changes" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-3», "h", some 25⟩, rules := [{ kind := .duty, who := "tester", what := "continue test for required duration or until limit conditions met", amt := ">= 30 minutes, >= 60 minutes", refs := [⟨UsLaw.Cfr.T46.«s164.008-2», "b", some 1⟩, ⟨UsLaw.Cfr.T46.«s164.008-2», "c", some 2⟩, ⟨UsLaw.Cfr.T46.«s164.008-4», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s164.008-4», "b", some 1⟩], quote := "The test shall be continued for at least" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
-
-noncomputable def c_s164_008_4 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.008-4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-4», "a", some 0⟩, rules := [{ kind := .duty, who := "bulkhead panel", what := "maintain unexposed temperature rises within specified limits during test", amt := "<= 139 °C, <= 225 °C, 15 minutes", refs := [⟨UsLaw.Cfr.T46.«s164.008-3», "f/2", some 23⟩], quote := "The insulation value of the specimens for" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-4», "b", some 1⟩, rules := [{ kind := .duty, who := "bulkhead panel", what := "withstand passage of flame without igniting cotton wool pad", amt := "up to 1 hour, 25 mm, 30 seconds", refs := [⟨UsLaw.Cfr.T46.«s164.008-3», "e/3", some 16⟩], quote := "Cracks and openings shall not be such" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s164_008_5 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.008-5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-5», "a", some 0⟩, rules := [{ kind := .duty, who := "tester", what := "include enumerated items in test report", refs := [⟨UsLaw.Cfr.T46.«s164.008-7», "e", some 17⟩, ⟨UsLaw.Cfr.T46.«s164.008-7», "g", some 19⟩, ⟨UsLaw.Cfr.T46.«s164.008-5», "a/1", some 1⟩, ⟨UsLaw.Cfr.T46.«s164.008-5», "a/2", some 2⟩, ⟨UsLaw.Cfr.T46.«s164.008-5», "a/3", some 3⟩, ⟨UsLaw.Cfr.T46.«s164.008-5», "a/4", some 4⟩, ⟨UsLaw.Cfr.T46.«s164.008-5», "a/5", some 5⟩, ⟨UsLaw.Cfr.T46.«s164.008-5», "a/6", some 6⟩, ⟨UsLaw.Cfr.T46.«s164.008-5», "a/7", some 7⟩, ⟨UsLaw.Cfr.T46.«s164.008-5», "a/8", some 8⟩, ⟨UsLaw.Cfr.T46.«s164.008-5», "a/9", some 9⟩], quote := "The test report required by § 164.008-7 (e)" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-5», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-5», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-5», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-5», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-5», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-5», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-5», "a/7", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-5», "a/8", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-5», "a/9", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-5», "b", some 10⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s164_008_6 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.008-6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-6», "a", some 0⟩, rules := [{ kind := .duty, who := "manufacturer", what := "maintain quality control to meet subpart and approval conditions", quote := "Manufacturers of approved bulkhead panels shall maintain" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-6», "a/1", some 1⟩, rules := [{ kind := .power, who := "Coast Guard", what := "detail inspector to inspect manufacturing premises and select samples", quote := "The Coast Guard may detail a marine inspector" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-6», "a/2", some 2⟩, rules := [{ kind := .duty, who := "inspector", what := "forward samples from production stock to Commandant for testing", amt := "once every 5 years, every 2 years", quote := "samples of an approved bulkhead panel selected" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-6», "a/3", some 3⟩, rules := [{ kind := .right, who := "Coast Guard", what := "make spot-check tests of approved panels on vessel samples", quote := "The Coast Guard reserves the right to" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-6», "b", some 4⟩, rules := [{ kind := .duty, who := "tester", what := "conduct small scale furnace, incombustibility, density, and thickness tests", amt := "<= 10 percent", quote := "A small scale furnace test (2′ × 2′" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s164_008_7 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.008-7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-7», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "accomplish approval items in sequential order", refs := [⟨UsLaw.Cfr.T46.«s164.008-7», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s164.008-7», "b", some 10⟩, ⟨UsLaw.Cfr.T46.«s164.008-7», "c", some 11⟩, ⟨UsLaw.Cfr.T46.«s164.008-7», "d", some 13⟩, ⟨UsLaw.Cfr.T46.«s164.008-7», "e", some 17⟩, ⟨UsLaw.Cfr.T46.«s164.008-7», "f", some 18⟩, ⟨UsLaw.Cfr.T46.«s164.008-7», "g", some 19⟩], quote := "The following items shall be accomplished in" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-7», "a", some 0⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit written approval request with listed information to Commandant", refs := [⟨UsLaw.Cfr.T46.«s164.008-7», "a/1", some 1⟩, ⟨UsLaw.Cfr.T46.«s164.008-7», "a/2", some 2⟩, ⟨UsLaw.Cfr.T46.«s164.008-7», "a/3", some 3⟩, ⟨UsLaw.Cfr.T46.«s164.008-7», "a/4", some 4⟩, ⟨UsLaw.Cfr.T46.«s164.008-7», "a/5", some 5⟩, ⟨UsLaw.Cfr.T46.«s164.008-7», "a/6", some 6⟩, ⟨UsLaw.Cfr.T46.«s164.008-7», "a/7", some 7⟩, ⟨UsLaw.Cfr.T46.«s164.008-7», "a/8", some 8⟩, ⟨UsLaw.Cfr.T46.«s164.008-7», "a/9", some 9⟩], quote := "a written request shall be submitted to" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-7», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-7», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-7», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-7», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-7», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-7», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-7», "a/7", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-7», "a/8", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-7», "a/9", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-7», "b", some 10⟩, rules := [{ kind := .procedure, who := "Coast Guard", what := "examine request information, advise manufacturer, and provide comments and estimates", quote := "The above information will be examined by" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-7», "c", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit specified samples to NBS and notify Coast Guard", cond := ["material is indicated as suitable for testing"], refs := [⟨UsLaw.Cfr.T46.«s164.008-7», "c/1", some 12⟩], quote := "the manufacturer shall submit the samples required" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-7», "c/1", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit full scale and small scale panels and supply labor", amt := "4.65 sq m, 2.44 m, 60 cm x 60 cm", quote := "One representative panel of the material having" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-7», "d", some 13⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit pretest statement, reimbursement commitment, and witness preference", refs := [⟨UsLaw.Cfr.T46.«s164.008-7», "d/1", some 14⟩, ⟨UsLaw.Cfr.T46.«s164.008-7», "d/2", some 15⟩, ⟨UsLaw.Cfr.T46.«s164.008-7», "d/3", some 16⟩], quote := "At this time the manufacturer shall submit" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-7», "d/1", some 14⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit statement that test material is representative and shipbuilder notified", refs := [⟨UsLaw.Cfr.T46.«s164.008-6», "a/3", some 3⟩], quote := "A statement that the material as offered" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-7», "d/2", some 15⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit commitment to reimburse National Bureau of Standards", quote := "A commitment from the manufacturer that he" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-7», "d/3", some 16⟩, rules := [{ kind := .permission, who := "manufacturer", what := "indicate desire to witness the test", quote := "If the manufacturer desires to witness the" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-7», "e", some 17⟩, rules := [{ kind := .procedure, who := "National Bureau of Standards", what := "conduct test upon authorization, bill manufacturer, and submit report", amt := "4 copies", refs := [⟨UsLaw.Cfr.T46.«s164.008-4», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s164.008-5», "", none⟩], quote := "The National Bureau of Standards will then" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-7», "f", some 18⟩, rules := [{ kind := .procedure, who := "Coast Guard", what := "forward report copy, advise manufacturer, publish notice, issue certificate", quote := "A copy of the report will be" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-7», "g/1", some 20⟩, rules := [{ kind := .duty, who := "manufacturer", what := "request alternative laboratory initially and pay NBS review costs", cond := ["manufacturer desires testing at non-NBS lab"], refs := [⟨UsLaw.Cfr.T46.«s164.008-7», "d/2", some 15⟩], quote := "this information shall be supplied at the" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-7», "g/2", some 21⟩, rules := [{ kind := .duty, who := "testing laboratory", what := "submit four copies of report and material samples to Coast Guard", amt := "4 copies", refs := [⟨UsLaw.Cfr.T46.«s164.008-5», "", none⟩], quote := "The laboratory shall submit four copies of" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 20, some 21] }
-
-noncomputable def c_s164_008_8 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.008-8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.008-8», "", none⟩, rules := [{ kind := .permission, who := "person", what := "use products approved under series 164.108 instead of subpart products", scope := "where subpart 164.008 products required", quote := "Products approved under approval series 164.108" }] }],
-    worded := [none] }
-
-noncomputable def c_s164_009_1 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.009-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-1», "a", some 0⟩, rules := [{ kind := .purpose, who := "Coast Guard", what := "establish scope of noncombustible materials approval subpart", refs := [⟨UsLaw.Cfr.T46.«s164.009-1», "a/1", some 1⟩, ⟨UsLaw.Cfr.T46.«s164.009-1», "a/2", some 2⟩, ⟨UsLaw.Cfr.T46.«s164.009-1», "a/3", some 3⟩], quote := "This subpart contains—" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-1», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-1», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-1», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-1», "b", some 4⟩, rules := [{ kind := .duty, who := "designated laboratory", what := "conduct tests and measurements described in subpart", quote := "The test and measurements described in this" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s164_009_11 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.009-11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-11», "a", some 0⟩, rules := [{ kind := .definition, who := "test furnace apparatus", what := "assembly of furnace tube, stabilizer, shield, stand, controls, holder, and thermocouples", quote := "The test furnace apparatus consists of a" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-11», "b", some 1⟩, rules := [{ kind := .duty, who := "testing laboratory", what := "record temperatures with equipment accurate within 0.5 percent", amt := "0.5 percent", quote := "The temperature recording equipment is accurate to" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s164_009_13 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.009-13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-13», "", none⟩, rules := [{ kind := .procedure, who := "testing laboratory", what := "calibrate furnace to ensure good working order under specified temperature criteria", amt := "750 ±10 °C, 825 to 875 °C, 850 °C", quote := "A calibration is performed on each new" }] }],
-    worded := [none] }
-
-noncomputable def c_s164_009_15 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.009-15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-15», "a", some 0⟩, rules := [{ kind := .procedure, who := "designated laboratory", what := "test material submitted for approval", refs := [⟨UsLaw.Cfr.T46.«s164.009-15», "b", some 1⟩, ⟨UsLaw.Cfr.T46.«s164.009-15», "k", some 15⟩, ⟨UsLaw.Cfr.T46.«s164.009-15», "l", some 20⟩], quote := "Paragraphs (b) through (k) of this section" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-15», "b/1", some 2⟩, rules := [{ kind := .duty, who := "designated laboratory", what := "prepare 5 cylindrical specimens of sample", amt := "5 specimens", quote := "designated laboratory prepares 5 cylindrical specimens representative" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-15», "b/2", some 3⟩, rules := [{ kind := .duty, who := "designated laboratory", what := "prepare specimens consisting of sample layers", cond := ["sample height is less than 47 mm", "sample is not composite material"], refs := [⟨UsLaw.Cfr.T46.«s164.009-15», "b/1", some 2⟩], quote := "specimens prepared consist of layers of the sample." }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-15», "b/3", some 4⟩, rules := [{ kind := .duty, who := "designated laboratory", what := "prepare layers proportional to sample layers", cond := ["sample is a composite material", "height is not 50 ±3mm"], refs := [⟨UsLaw.Cfr.T46.«s164.009-15», "b/1", some 2⟩], quote := "layers of the specimen prepared are proportional" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-15», "b/4", some 5⟩, rules := [{ kind := .duty, who := "designated laboratory", what := "make top and bottom faces as manufactured", refs := [⟨UsLaw.Cfr.T46.«s164.009-15», "b/1", some 2⟩], quote := "top and bottom faces of each specimen" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-15», "b/5", some 6⟩, rules := [{ kind := .duty, who := "designated laboratory", what := "perform test on five component specimens", cond := ["specimen preparation under (b)(2)–(4) impracticable"], refs := [⟨UsLaw.Cfr.T46.«s164.009-15», "b/1", some 2⟩, ⟨UsLaw.Cfr.T46.«s164.009-15», "b/2", some 3⟩, ⟨UsLaw.Cfr.T46.«s164.009-15», "b/3", some 4⟩, ⟨UsLaw.Cfr.T46.«s164.009-15», "b/4", some 5⟩], quote := "test is performed on five specimens of each component" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-15», "c", some 7⟩, rules := [{ kind := .duty, who := "designated laboratory", what := "condition each specimen in oven then desiccator", quote := "Each specimen is conditioned for at least 20 hours" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-15», "d", some 8⟩, rules := [{ kind := .duty, who := "designated laboratory", what := "determine weight of conditioned specimen before testing", refs := [⟨UsLaw.Cfr.T46.«s164.009-15», "c", some 7⟩], quote := "weight of each conditioned specimen after cooling" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-15», "e", some 9⟩, rules := [{ kind := .duty, who := "designated laboratory", what := "place conditioned and weighed specimen in holder", refs := [⟨UsLaw.Cfr.T46.«s164.009-15», "c", some 7⟩, ⟨UsLaw.Cfr.T46.«s164.009-15», "d", some 8⟩], quote := "placed in the specimen holder." }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-15», "f", some 10⟩, rules := [{ kind := .duty, who := "designated laboratory", what := "attach thermocouples to specimen as specified", refs := [⟨UsLaw.Cfr.T46.«s164.009-15», "e", some 9⟩], quote := "thermocouples are attached to the specimen as follows:" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-15», "g", some 11⟩, rules := [{ kind := .duty, who := "designated laboratory", what := "examine apparatus and stabilize furnace temperature", quote := "apparatus is examined to determine whether it is" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-15», "h", some 12⟩, rules := [{ kind := .duty, who := "designated laboratory", what := "insert specimen into furnace within 5 seconds", when := "furnace temperature stabilized at least 10 minutes", refs := [⟨UsLaw.Cfr.T46.«s164.009-15», "g", some 11⟩], quote := "specimen is inserted into the furnace." }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-15», "i", some 13⟩, rules := [{ kind := .duty, who := "designated laboratory", what := "heat specimen for 20 minutes or peak", when := "upon insertion of specimen", refs := [⟨UsLaw.Cfr.T46.«s164.009-15», "h", some 12⟩], quote := "heating period begins upon insertion of the specimen" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-15», "j", some 14⟩, rules := [{ kind := .duty, who := "designated laboratory", what := "measure temperatures, note flaming, weigh hot specimen", when := "during and at end of heating", refs := [⟨UsLaw.Cfr.T46.«s164.009-15», "i", some 13⟩], quote := "Temperature measurements at each thermocouple are made" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-15», "k", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-15», "k/1", some 16⟩, rules := [{ kind := .effect, who := "submitted material", what := "meets approval limit for furnace thermocouple", cond := ["average highest furnace temp is <=50 °C above stabilized"], refs := [⟨UsLaw.Cfr.T46.«s164.009-15», "k", some 15⟩, ⟨UsLaw.Cfr.T46.«s164.009-15», "g", some 11⟩], quote := "highest temperature recorded for each specimen during the test by the furnace thermocouple" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-15», "k/2", some 17⟩, rules := [{ kind := .effect, who := "submitted material", what := "meets approval limit for surface thermocouple", cond := ["average highest surface temp is <=50 °C above stabilized"], refs := [⟨UsLaw.Cfr.T46.«s164.009-15», "k", some 15⟩, ⟨UsLaw.Cfr.T46.«s164.009-15», "g", some 11⟩], quote := "highest temperature recorded for each specimen during the test by the surface thermocouple" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-15», "k/3", some 18⟩, rules := [{ kind := .effect, who := "submitted material", what := "meets approval limit for flaming duration", cond := ["average flaming duration is <=10 seconds"], refs := [⟨UsLaw.Cfr.T46.«s164.009-15», "k", some 15⟩], quote := "duration of flaming of each specimen during the test" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-15», "k/4", some 19⟩, rules := [{ kind := .effect, who := "submitted material", what := "meets approval limit for weight loss", cond := ["average weight loss is <=50% average conditioned weight"], refs := [⟨UsLaw.Cfr.T46.«s164.009-15», "k", some 15⟩, ⟨UsLaw.Cfr.T46.«s164.009-15», "c", some 7⟩, ⟨UsLaw.Cfr.T46.«s164.009-15», "d", some 8⟩, ⟨UsLaw.Cfr.T46.«s164.009-15», "j", some 14⟩], quote := "average weight loss of the specimens after heating" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-15», "l", some 20⟩, rules := [{ kind := .procedure, who := "designated laboratory", what := "test melting materials with weight loss exception", refs := [⟨UsLaw.Cfr.T46.«s164.009-15», "b", some 1⟩, ⟨UsLaw.Cfr.T46.«s164.009-15», "k", some 15⟩, ⟨UsLaw.Cfr.T46.«s164.009-15», "l/1", some 21⟩, ⟨UsLaw.Cfr.T46.«s164.009-15», "l/2", some 22⟩, ⟨UsLaw.Cfr.T46.«s164.009-15», "l/3", some 23⟩, ⟨UsLaw.Cfr.T46.«s164.009-15», "l/4", some 24⟩, ⟨UsLaw.Cfr.T46.«s164.009-15», "l/5", some 25⟩, ⟨UsLaw.Cfr.T46.«s164.009-15», "l/6", some 26⟩], quote := "tested as described in paragraphs (b) through (k)" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-15», "l/1", some 21⟩, rules := [{ kind := .duty, who := "designated laboratory", what := "prepare five additional cylindrical specimens", refs := [⟨UsLaw.Cfr.T46.«s164.009-15», "b", some 1⟩], quote := "Five cylindrical specimens in addition to the five" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-15», "l/2", some 22⟩, rules := [{ kind := .duty, who := "designated laboratory", what := "place additional specimen on dish and condition", refs := [⟨UsLaw.Cfr.T46.«s164.009-15», "c", some 7⟩, ⟨UsLaw.Cfr.T46.«s164.009-15», "l/1", some 21⟩], quote := "Each of the additional specimens is placed on a weighing dish" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-15», "l/3", some 23⟩, rules := [{ kind := .duty, who := "designated laboratory", what := "determine weight of specimen and dish", refs := [⟨UsLaw.Cfr.T46.«s164.009-15», "d", some 8⟩, ⟨UsLaw.Cfr.T46.«s164.009-15», "l/2", some 22⟩], quote := "weight of each specimen and its weighing dish" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-15», "l/4", some 24⟩, rules := [{ kind := .duty, who := "designated laboratory", what := "place specimen and dish into holder uncoupled", refs := [⟨UsLaw.Cfr.T46.«s164.009-15», "l/2", some 22⟩, ⟨UsLaw.Cfr.T46.«s164.009-15», "l/3", some 23⟩], quote := "placed in the specimen holder with the specimen" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-15», "l/5", some 25⟩, rules := [{ kind := .duty, who := "designated laboratory", what := "stabilize, insert, heat, remove, and weigh", when := "furnace stabilized at least 10 minutes", refs := [⟨UsLaw.Cfr.T46.«s164.009-15», "g", some 11⟩, ⟨UsLaw.Cfr.T46.«s164.009-15», "l/4", some 24⟩], quote := "apparatus is prepared as described in paragraph (g)" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-15», "l/6", some 26⟩, rules := [{ kind := .effect, who := "submitted material", what := "meets approval limit for weight loss", cond := ["average weight loss is <=50% average pre-heat weight"], refs := [⟨UsLaw.Cfr.T46.«s164.009-15», "l/1", some 21⟩, ⟨UsLaw.Cfr.T46.«s164.009-15», "l/2", some 22⟩, ⟨UsLaw.Cfr.T46.«s164.009-15», "l/3", some 23⟩, ⟨UsLaw.Cfr.T46.«s164.009-15», "l/4", some 24⟩, ⟨UsLaw.Cfr.T46.«s164.009-15», "l/5", some 25⟩], quote := "average weight loss of the specimens after heating" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26] }
-
-noncomputable def c_s164_009_17 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.009-17»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-17», "a", some 0⟩, rules := [{ kind := .purpose, who := "Coast Guard", what := "state purpose of density measurements", refs := [⟨UsLaw.Cfr.T46.«s164.009-17», "b", some 1⟩, ⟨UsLaw.Cfr.T46.«s164.009-17», "c", some 2⟩, ⟨UsLaw.Cfr.T46.«s164.009-17», "d", some 3⟩, ⟨UsLaw.Cfr.T46.«s164.009-17», "e", some 4⟩], quote := "measurements described in this section are made" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-17», "b", some 1⟩, rules := [{ kind := .duty, who := "designated laboratory", what := "measure dimensions and average for solid specimen", cond := ["sample is a solid material"], quote := "specimen that has a length of 305 mm" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-17», "c", some 2⟩, rules := [{ kind := .duty, who := "designated laboratory", what := "prepare cube specimen and average dimensions", cond := ["sample is fibrous insulation"], quote := "specimen is prepared from sheets of the sample" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-17», "d", some 3⟩, rules := [{ kind := .duty, who := "designated laboratory", what := "determine weight with specified balance scale", quote := "weight of a specimen is determined with" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-17», "e", some 4⟩, rules := [{ kind := .duty, who := "designated laboratory", what := "condition specimen before dimension and weight measurements", refs := [⟨UsLaw.Cfr.T46.«s164.009-17», "b", some 1⟩, ⟨UsLaw.Cfr.T46.«s164.009-17», "c", some 2⟩, ⟨UsLaw.Cfr.T46.«s164.009-17», "d", some 3⟩], quote := "measurements of a specimen are made after it has been conditioned" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s164_009_19 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.009-19»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-19», "a", some 0⟩, rules := [{ kind := .purpose, who := "Coast Guard", what := "state purpose of moisture and volatile measurements", refs := [⟨UsLaw.Cfr.T46.«s164.009-19», "b", some 1⟩, ⟨UsLaw.Cfr.T46.«s164.009-19», "c", some 2⟩], quote := "measurements described in this section are made" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-19», "b", some 1⟩, rules := [{ kind := .duty, who := "designated laboratory", what := "condition, weigh, heat, cool, and reweigh specimen", refs := [⟨UsLaw.Cfr.T46.«s164.009-17», "", none⟩], quote := "specimen cut from the density specimen of a" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-19», "c", some 2⟩, rules := [{ kind := .definition, who := "content of moisture and volatile matter", what := "difference between weighings as percentage of conditioned weight", refs := [⟨UsLaw.Cfr.T46.«s164.009-19», "b", some 1⟩], quote := "difference between the two weighings and is reported" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s164_009_21 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.009-21»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-21», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-21», "a", some 0⟩, rules := [{ kind := .duty, who := "designated laboratory", what := "include name of designated laboratory in report", refs := [⟨UsLaw.Cfr.T46.«s164.009-21», "", none⟩], quote := "Name of the designated laboratory." }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-21», "b", some 1⟩, rules := [{ kind := .duty, who := "designated laboratory", what := "include manufacturer name in laboratory report", refs := [⟨UsLaw.Cfr.T46.«s164.009-21», "", none⟩], quote := "Name of manufacturer of the material." }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-21», "c", some 2⟩, rules := [{ kind := .duty, who := "designated laboratory", what := "include receipt and test dates in report", refs := [⟨UsLaw.Cfr.T46.«s164.009-21», "", none⟩], quote := "Date of receipt of the material and dates" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-21», "d", some 3⟩, rules := [{ kind := .duty, who := "designated laboratory", what := "include trade name of material in report", refs := [⟨UsLaw.Cfr.T46.«s164.009-21», "", none⟩], quote := "Trade name of the material." }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-21», "e", some 4⟩, rules := [{ kind := .duty, who := "designated laboratory", what := "include description of material in report", refs := [⟨UsLaw.Cfr.T46.«s164.009-21», "", none⟩], quote := "Description of the material." }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-21», "f", some 5⟩, rules := [{ kind := .duty, who := "designated laboratory", what := "include density of sample in report", refs := [⟨UsLaw.Cfr.T46.«s164.009-21», "", none⟩, ⟨UsLaw.Cfr.T46.«s164.009-17», "", none⟩], quote := "Density of the sample." }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-21», "g", some 6⟩, rules := [{ kind := .duty, who := "designated laboratory", what := "include moisture and volatile percentage in report", refs := [⟨UsLaw.Cfr.T46.«s164.009-21», "", none⟩, ⟨UsLaw.Cfr.T46.«s164.009-19», "", none⟩], quote := "Percentage of moisture and volatile matter" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-21», "h", some 7⟩, rules := [{ kind := .duty, who := "designated laboratory", what := "describe composite specimens in report", cond := ["specimens prepared from composite material"], refs := [⟨UsLaw.Cfr.T46.«s164.009-21», "", none⟩], quote := "Description of the specimens tested if the specimens" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-21», "i", some 8⟩, rules := [{ kind := .duty, who := "designated laboratory", what := "describe components tested individually in report", cond := ["test done on individual components"], refs := [⟨UsLaw.Cfr.T46.«s164.009-21», "", none⟩], quote := "If the test was done on individual components" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-21», "j", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-21», "j/1", some 10⟩, rules := [{ kind := .duty, who := "designated laboratory", what := "include time and temperature data in report", refs := [⟨UsLaw.Cfr.T46.«s164.009-21», "", none⟩, ⟨UsLaw.Cfr.T46.«s164.009-21», "j", some 9⟩], quote := "Complete time and temperature data for each thermocouple." }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-21», "j/2", some 11⟩, rules := [{ kind := .duty, who := "designated laboratory", what := "include flame emission observations in report", refs := [⟨UsLaw.Cfr.T46.«s164.009-21», "", none⟩, ⟨UsLaw.Cfr.T46.«s164.009-21», "j", some 9⟩], quote := "Each observation of flame emission and the time" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s164_009_23 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.009-23»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-23», "", none⟩, rules := [{ kind := .power, who := "Commander of the Coast Guard District", what := "detail marine inspector to visit factory and conduct inspections", quote := "Commander of the Coast Guard District" },
-        { kind := .duty, who := "Coast Guard", what := "advise manufacturer in advance of testing samples selected", quote := "The manufacturer is advised in advance" },
-        { kind := .right, who := "manufacturer", what := "witness sample tests upon request", quote := "may witness the tests upon request." }] }],
-    worded := [none] }
-
-noncomputable def c_s164_009_25 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.009-25»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-25», "", none⟩, rules := [{ kind := .duty, who := "manufacturer", what := "mark shipping container with approval number and date", quote := "manufacturer must mark each shipping container for an" }] }],
-    worded := [none] }
-
-noncomputable def c_s164_009_26 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.009-26»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-26», "", none⟩, rules := [{ kind := .permission, who := "person", what := "use series 164.109 products where subpart products required", quote := "Products approved under approval series 164.109 may" }] }],
-    worded := [none] }
-
-noncomputable def c_s164_009_3 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.009-3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-3», "", none⟩, rules := [{ kind := .exemption, who := "person", what := "use listed noncombustible materials in merchant vessels without specific approval", refs := [⟨UsLaw.Cfr.T46.«s164.009-3», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s164.009-3», "b", some 1⟩, ⟨UsLaw.Cfr.T46.«s164.009-3», "c", some 2⟩, ⟨UsLaw.Cfr.T46.«s164.009-3», "d", some 3⟩], quote := "The following noncombustible materials may be" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-3», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-3», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-3», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-3», "d", some 3⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s164_009_7 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.009-7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-7», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "include enumerated items in approval application", refs := [⟨UsLaw.Cfr.T46.«s164.009-7», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s164.009-7», "b", some 1⟩, ⟨UsLaw.Cfr.T46.«s164.009-7», "c", some 2⟩, ⟨UsLaw.Cfr.T46.«s164.009-7», "d", some 3⟩, ⟨UsLaw.Cfr.T46.«s164.009-7», "e", some 4⟩, ⟨UsLaw.Cfr.T46.«s164.009-7», "f", some 5⟩, ⟨UsLaw.Cfr.T46.«s164.009-7», "g", some 6⟩, ⟨UsLaw.Cfr.T46.«s164.009-7», "h", some 7⟩], quote := "An application for approval of a material" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-7», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-7», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-7», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-7», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-7», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-7», "f", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "submit sample sized 305 mm square by largest manufactured thickness", amt := "305 mm x 305 mm", quote := "A sample representative of the material that" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-7», "g", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-7», "h", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "commit to pay designated laboratory test and measurement costs", quote := "A commitment by the applicant to pay" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s164_009_9 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.009-9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-9», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "submit approval application to Commandant CG-ENG", refs := [⟨UsLaw.Cfr.T46.«s159.005-1», "", none⟩], quote := "An application for approval of a material" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-9», "b", some 1⟩, rules := [{ kind := .procedure, who := "Coast Guard", what := "examine application and notify applicant of results and sample size", quote := "The application is examined by the Coast" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-9», "c", some 2⟩, rules := [{ kind := .procedure, who := "designated laboratory", what := "notify applicant of time and place for sample submission and testing", quote := "The designated laboratory notifies the applicant of" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-9», "d", some 3⟩, rules := [{ kind := .duty, who := "designated laboratory", what := "conduct tests, prepare test report, and send four copies to Commandant", amt := "4 copies", quote := "The designated laboratory conducts the tests and" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.009-9», "e", some 4⟩, rules := [{ kind := .procedure, who := "Commandant", what := "send test report copy, advise applicant, and issue certificate if approved", quote := "The Commandant sends a copy of the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s164_012_1 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.012-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.012-1», "a", some 0⟩, rules := [{ kind := .effect, who := "subpart 164.012", what := "incorporate listed specifications in effect on contract date", refs := [⟨UsLaw.Cfr.T46.«s164.012-1», "a/1", some 1⟩, ⟨UsLaw.Cfr.T46.«s164.012-1», "a/2", some 2⟩, ⟨UsLaw.Cfr.T46.«s164.012-1», "a/3", some 3⟩], quote := "specifications, of the issue in effect on the" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.012-1», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.012-1», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.012-1», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.012-1», "b", some 4⟩, rules := [{ kind := .duty, who := "manufacturer of Interior Finish", what := "keep copy of subpart and referenced specifications on file", exc := ["qualifying under § 164.012-5(c)"], refs := [⟨UsLaw.Cfr.T46.«s164.012-5», "c", some 2⟩, ⟨UsLaw.Cfr.T46.«s164.012-1», "a/1", some 1⟩, ⟨UsLaw.Cfr.T46.«s164.012-1», "a/2", some 2⟩], quote := "A copy of this subpart, together" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s164_012_10 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.012-10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.012-10», "a", some 0⟩, rules := [{ kind := .duty, who := "Interior Finish", what := "not exceed 0.075 inch thick", amt := "<= 0.075 in", quote := "not be more than 0.075" },
-        { kind := .duty, who := "Interior Finish", what := "undergo test described in § 164.012-1(a)(1) or (2)", refs := [⟨UsLaw.Cfr.T46.«s164.012-1», "a/1", some 1⟩, ⟨UsLaw.Cfr.T46.«s164.012-1», "a/2", some 2⟩], quote := "subjected to the test described in" },
-        { kind := .duty, who := "Interior Finish", what := "be applied to 1/4-inch asbestos cement board, panel, or material", amt := "1/4 in", quote := "applied to a 1/4-inch asbestos" },
-        { kind := .duty, who := "Interior Finish", what := "not exceed flame spread rating 20 and smoke rating 10", amt := "flame <= 20; smoke <= 10", quote := "ratings determined by this test shall" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.012-10», "b", some 1⟩, rules := [] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s164_012_11 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.012-11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.012-11», "", none⟩, rules := [{ kind := .duty, who := "person", what := "include specified USCG approval markings on product", quote := "following information and special markings shall be included:" }] }],
-    worded := [none] }
-
-noncomputable def c_s164_012_12 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.012-12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.012-12», "", none⟩, rules := [{ kind := .definition, who := "recognized laboratory", what := "nonprofit public service testing/evaluating insulation/surfacing safety with Commandant-accepted standards", quote := "A recognized laboratory is one which" },
-        { kind := .effect, who := "Underwriters' Laboratories, Inc.", what := "recognized as laboratory under this section", quote := "The following laboratories are recognized: Underwriters'" }] }],
-    worded := [none] }
-
-noncomputable def c_s164_012_13 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.012-13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.012-13», "a", some 0⟩, rules := [{ kind := .duty, who := "manufacturers of listed and labeled Interior Finishes", what := "maintain quality control and make sufficient inspections and tests", quote := "maintain quality control of the materials" },
-        { kind := .duty, who := "manufacturers of listed and labeled Interior Finishes", what := "make test and material records available to inspectors upon request", quote := "Records of tests conducted by the" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.012-13», "b", some 1⟩, rules := [{ kind := .duty, who := "recognized laboratory inspector", what := "conduct required examinations, inspections, and tests", quote := "will be conducted by the laboratory inspector at" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.012-13», "c", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "admit laboratory or Coast Guard inspector to factory work areas", quote := "shall be admitted to any place" },
-        { kind := .power, who := "laboratory inspector or Coast Guard marine inspector", what := "take samples of construction parts or materials for tests", quote := "either or both inspectors may take" },
-        { kind := .duty, who := "manufacturer", what := "provide suitable place and apparatus for tests at factory", quote := "The manufacturer shall provide a suitable" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.012-13», "d", some 3⟩, rules := [{ kind := .power, who := "recognized laboratory or Coast Guard", what := "conduct unannounced examinations, tests, and inspections", quote := "Unannounced examinations, tests, and inspections of samples" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s34.20-90», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s34.20-90», "a/1", some 1⟩, rules := [{ kind := .effect, who := "existing arrangements, materials, and facilities", what := "deemed satisfactory", cond := ["previously approved", "meeting minimum requirements of paragraph", "maintained in good condition to OCMI"], quote := "Existing arrangements, materials, and facilities previously" },
+        { kind := .permission, who := "owner or operator", what := "make minor repairs to original installation standards", quote := "Minor repairs and alterations may be" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s34.20-90», "a/2", some 2⟩, rules := [{ kind := .effect, who := "owner or operator", what := "cross-reference s34.17-90(a)(5) for pre-Nov 19 1952 installations", when := "contracted prior to November 19, 1952", refs := [⟨UsLaw.Cfr.T46.«s34.17-90», "a/5", some 5⟩], quote := "For installations contracted for prior to" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s34.20-90», "a/3", some 3⟩, rules := [{ kind := .duty, who := "owner or operator", what := "comply generally with ss 34.20-5 through 34.20-20", when := "contracted Nov 4 1957 to Dec 31 1969", refs := [⟨UsLaw.Cfr.T46.«s34.20-5», "", none⟩, ⟨UsLaw.Cfr.T46.«s34.20-20», "", none⟩], quote := "Installations contracted for on or after" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s164_012_14 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.012-14»,
+noncomputable def c_s34_25_1 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s34.25-1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.012-14», "a", some 0⟩, rules := [{ kind := .permission, who := "Manufacturers having a surfacing material", what := "apply for listing and labeling as interior finish", quote := "may make application for listing" },
-        { kind := .duty, who := "recognized laboratory", what := "inform submitter of inspection, examination, and testing requirements", quote := "laboratory will inform the submitter" },
-        { kind := .duty, who := "Manufacturers", what := "include permission to furnish test report and quality control procedures", quote := "request shall include a permission" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.012-14», "b", some 1⟩, rules := [{ kind := .duty, who := "U.S. Coast Guard", what := "review test report and quality control procedures", quote := "U.S. Coast Guard will review" },
-        { kind := .duty, who := "Commandant", what := "notify laboratory of approval and marking authorization", cond := ["approval requirements have been met"], quote := "Commandant will notify the laboratory" },
-        { kind := .permission, who := "recognized laboratory", what := "mark listed and labeled material as U.S. Coast Guard approved", cond := ["material is approved"], quote := "may be marked as being" },
-        { kind := .duty, who := "U.S. Coast Guard", what := "publish notice of approval in CG-190", quote := "Notice of U.S. Coast Guard approval will be published" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.012-14», "c", some 2⟩, rules := [{ kind := .duty, who := "recognized laboratory", what := "request opinion of Commandant if disagreements arise", quote := "opinion of the Commandant shall be requested by" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.012-14», "d", some 3⟩, rules := [{ kind := .permission, who := "manufacturer", what := "request clarification or advice from Commandant anytime", quote := "manufacturer may at any time request clarification" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T46.«s34.25-1», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or operator", what := "comply with subpart provisions except s34.25-90", cond := ["water spray system installed"], when := "contracted on or after January 1, 1964", refs := [⟨UsLaw.Cfr.T46.«s34.25-90», "", none⟩], quote := "Where a water spray extinguishing system" },
+        { kind := .duty, who := "owner or operator", what := "meet requirements of s34.50-90", when := "contracted prior to January 1, 1964", refs := [⟨UsLaw.Cfr.T46.«s34.50-90», "", none⟩], quote := "Installations contracted for prior to January" }] }],
+    worded := [some 0] }
 
-noncomputable def c_s164_012_15 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.012-15»,
+noncomputable def c_s34_25_10 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s34.25-10»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.012-15», "a", some 0⟩, rules := [{ kind := .power, who := "Commandant or recognized laboratory", what := "terminate, withdraw, cancel, or suspend listing", quote := "may be terminated, withdrawn, canceled, or suspended" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.012-15», "b", some 1⟩, rules := [{ kind := .effect, who := "condition for termination", what := "satisfied by any enumerated cause", refs := [⟨UsLaw.Cfr.T46.«s164.012-15», "b/1", some 2⟩, ⟨UsLaw.Cfr.T46.«s164.012-15», "b/2", some 3⟩, ⟨UsLaw.Cfr.T46.«s164.012-15», "b/3", some 4⟩, ⟨UsLaw.Cfr.T46.«s164.012-15», "b/4", some 5⟩, ⟨UsLaw.Cfr.T46.«s164.012-15», "b/5", some 6⟩, ⟨UsLaw.Cfr.T46.«s164.012-15», "a", some 0⟩], quote := "condition which may be the cause for termination" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.012-15», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.012-15», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.012-15», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.012-15», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.012-15», "b/5", some 6⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s34.25-10», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or operator", what := "provide one accessible control valve outside protected space", amt := "1 control valve", quote := "There shall be one control valve" },
+        { kind := .duty, who := "owner or operator", what := "place control valve convenient to main escape and mark it", refs := [⟨UsLaw.Cfr.T46.«s35.40-18», "", none⟩], quote := "The control shall be located as" },
+        { kind := .exemption, who := "owner or operator", what := "omit pump starting from control space", quote := "It shall not be necessary to" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s34.25-10», "b", some 1⟩, rules := [{ kind := .duty, who := "owner or operator", what := "display operating instructions conspicuously near controls", quote := "Complete, but simple instructions for the" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s34.25-10», "c", some 2⟩, rules := [{ kind := .duty, who := "owner or operator", what := "mark valve to space per s35.40-18", refs := [⟨UsLaw.Cfr.T46.«s35.40-18», "", none⟩], quote := "The valve to the space protected" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s34_25_15 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s34.25-15»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s34.25-15», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or operator", what := "ensure piping, valves, and fittings meet subchapter F", quote := "All piping, valves and fittings shall" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s34.25-15», "b", some 1⟩, rules := [{ kind := .duty, who := "owner or operator", what := "use corrosion-resistant materials for distribution piping", exc := ["steel or iron pipe with non-flaking coating used"], quote := "Distribution piping shall be of materials" },
+        { kind := .prohibition, who := "owner or operator", what := "use piping materials readily rendered ineffective by heat", quote := "Materials readily rendered ineffective by heat" },
+        { kind := .duty, who := "owner or operator", what := "obtain approval for piping installation", quote := "The piping shall be subject to" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s34.25-15», "c", some 2⟩, rules := [{ kind := .duty, who := "owner or operator", what := "securely support and protect piping, valves, and fittings", quote := "All piping, valves, and fittings shall be securely" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s34.25-15», "d", some 3⟩, rules := [{ kind := .duty, who := "owner or operator", what := "fit drains, strainers, and dirt traps where necessary", quote := "Drains, strainers, and dirt traps shall" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s34.25-15», "e", some 4⟩, rules := [{ kind := .duty, who := "owner or operator", what := "use metal-to-metal threaded joints with no thread compound", quote := "Threaded joints shall be metal to" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s34.25-15», "f", some 5⟩, rules := [{ kind := .prohibition, who := "owner or operator", what := "use distribution piping for any other purpose", quote := "Distribution piping shall be used for" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s34.25-15», "g", some 6⟩, rules := [{ kind := .duty, who := "owner or operator", what := "thoroughly clean and flush piping prior to nozzle installation", quote := "All piping shall be thoroughly cleaned" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s164_012_16 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.012-16»,
+noncomputable def c_s34_25_20 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s34.25-20»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.012-16», "", none⟩, rules := [{ kind := .permission, who := "person", what := "use series 164.112 products where subpart products required", quote := "Products approved under approval series 164.112 may" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T46.«s34.25-20», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or operator", what := "use approved type spray nozzles", quote := "Spray nozzles shall be of an" }] }],
+    worded := [some 0] }
 
-noncomputable def c_s164_012_5 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.012-5»,
+noncomputable def c_s34_25_5 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s34.25-5»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.012-5», "a", some 0⟩, rules := [{ kind := .definition, who := "Interior Finish", what := "coating, overlay, or veneer except standard paint applied for purpose", quote := "The term “Interior Finish” means" },
-        { kind := .duty, who := "finishes", what := "comply with specification when applied to both sides", quote := "When finishes are applied to both" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.012-5», "b", some 1⟩, rules := [{ kind := .permission, who := "person", what := "use qualifying finishes <=0.075 inch without restriction", refs := [⟨UsLaw.Cfr.T46.«s164.012-10», "", none⟩, ⟨UsLaw.Cfr.T46.«s164.012-5», "c", some 2⟩], quote := "may be used without restriction on all merchant" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.012-5», "c", some 2⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "use nitrocellulose or other highly inflammable or noxious paints/lacquers", quote := "With the exception of nitrocellulose or" },
-        { kind := .exemption, who := "standard paint or approved Incombustible Material", what := "satisfies specification automatically without test or proof of compliance", exc := ["nitrocellulose or highly inflammable paints"], quote := "are considered as automatically satisfying the" },
-        { kind := .permission, who := "person", what := "apply paint to one or both sides of panels", quote := "Paint may be applied to one" },
-        { kind := .prohibition, who := "person", what := "apply paint as internal layer in sandwich or laminar construction", quote := "it shall never be applied as" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s34.25-5», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or operator", what := "design capacity and piping arrangement to blanket space protected uniformly", quote := "The capacity and arrangement shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s34.25-5», "b", some 1⟩, rules := [{ kind := .duty, who := "owner or operator", what := "space nozzles per spray pattern at lowest nozzle system pressure", quote := "The spacing of the spray nozzles" },
+        { kind := .prohibition, who := "owner or operator", what := "design system for nozzle pressure below approved rating", quote := "In no instance shall a system" },
+        { kind := .duty, who := "owner or operator", what := "keep nozzle height at or below maximum approved height", quote := "The maximum permissible height of the" },
+        { kind := .duty, who := "owner or operator", what := "install additional spray nozzles where obstructions exist", quote := "Whenever there are obstructions to coverage" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s34.25-5», "c", some 2⟩, rules := [{ kind := .duty, who := "owner or operator", what := "provide water supply and power independent of protected space", quote := "The water supply shall be from" },
+        { kind := .duty, who := "owner or operator", what := "supply water via dedicated pump or fire pump increased by system capacity", quote := "The pump supplying water for the" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s164_013_1 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.013-1»,
+noncomputable def c_s34_25_90 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s34.25-90»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.013-1», "a", some 0⟩, rules := [{ kind := .purpose, who := "subpart 164.013", what := "contain performance, acceptance, testing, and inspection requirements", quote := "This subpart contains performance requirements" },
-        { kind := .duty, who := "Manufacturers", what := "comply with requirements of subpart 164.019 of this chapter", quote := "Manufacturers shall also comply" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.013-1», "b", some 1⟩, rules := [{ kind := .definition, who := "polyethylene foams accepted under this subpart", what := "non-standard components", quote := "All polyethylene foams accepted under this subpart are non-standard components" },
-        { kind := .effect, who := "finished PFDs", what := "foam acceptance does not guarantee finished PFD acceptance", quote := "shall in no case be construed as a guarantee" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s164_013_2 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.013-2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.013-2», "a", some 0⟩, rules := [{ kind := .effect, who := "material listed in paragraph (b)", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T46.«s164.013-2», "b", some 1⟩], quote := "Certain materials are incorporated by reference into this" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.013-2», "b", some 1⟩, rules := [{ kind := .effect, who := "UL 1191", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T46.«s164.013-3», "", none⟩], quote := "materials approved for incorporation by reference in this" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s164_013_3 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.013-3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.013-3», "a", some 0⟩, rules := [{ kind := .duty, who := "unicellular polyethylene foam", what := "be all new material complying with this specification", quote := "unicellular polyethylene foam shall be all new material" },
-        { kind := .duty, who := "Unicellular polyethylene foam", what := "comply with UL 1191 sections 24-26 and assigned Use Code", quote := "Unicellular polyethylene foam must comply with" },
-        { kind := .duty, who := "Thickness tolerances of the foam", what := "permit manufacture of PFDs complying with required buoyancy tolerances", quote := "Thickness tolerances of the foam must permit" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.013-3», "b", some 1⟩, rules := [{ kind := .permission, who := "Coast Guard", what := "assign Use Codes 4BC and 4H", cond := ["foam C-factor is at least 94"], refs := [⟨UsLaw.Cfr.T46.«s164.013-2», "b", some 1⟩], quote := "may be assigned Use Codes 4BC and" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.013-3», "c", some 2⟩, rules := [{ kind := .permission, who := "Coast Guard", what := "assign Use Codes 2, 3, 5R", cond := ["foam V-factor is at least 85"], refs := [⟨UsLaw.Cfr.T46.«s164.013-2», "b", some 1⟩], quote := "may be assigned Use Codes 2, 3," }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s34.25-90», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s34.25-90», "a/1", some 1⟩, rules := [{ kind := .effect, who := "existing arrangements, materials, and facilities", what := "deemed satisfactory", cond := ["previously approved", "meeting minimum requirements of paragraph", "maintained in good condition to OCMI"], quote := "Existing arrangements, materials, and facilities previously" },
+        { kind := .permission, who := "owner or operator", what := "make minor repairs to original installation standards", quote := "Minor repairs and alterations may be" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s34.25-90», "a/2", some 2⟩, rules := [{ kind := .duty, who := "owner or operator", what := "conform systems generally with cited sections", refs := [⟨UsLaw.Cfr.T46.«s34.25-5», "", none⟩, ⟨UsLaw.Cfr.T46.«s34.25-20», "", none⟩], quote := "The details of the systems shall" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s164_013_4 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.013-4»,
+noncomputable def c_s34_30_1 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s34.30-1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.013-4», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "submit product sample of at least one square foot", amt := ">=1 sq ft by foam thickness", refs := [⟨UsLaw.Cfr.T46.«s164.019-7», "c/4", some 17⟩], quote := "product sample submitted for acceptance as required by" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s34.30-1», "", none⟩, rules := [{ kind := .duty, who := "owner or operator", what := "comply with Chapter 25 of NFPA 13", refs := [⟨UsLaw.Cfr.T46.«s34.01-15», "", none⟩], quote := "Automatic sprinkler systems must comply with" }] }],
     worded := [none] }
 
-noncomputable def c_s164_013_5 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.013-5»,
+noncomputable def c_s34_50_1 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s34.50-1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.013-5», "", none⟩, rules := [{ kind := .duty, who := "manufacturer", what := "ensure UL 1191 tests performed on samples", amt := ">=5 samples per color", refs := [⟨UsLaw.Cfr.T46.«s164.013-2», "b", some 1⟩], quote := "Manufacturers shall ensure that the performance and identification" }] }],
-    worded := [none] }
-
-noncomputable def c_s164_013_6 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.013-6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.013-6», "", none⟩, rules := [{ kind := .duty, who := "Manufacturers", what := "provide in-plant quality control per § 164.019-13 and laboratory requirements", refs := [⟨UsLaw.Cfr.T46.«s164.019-13», "", none⟩], quote := "Manufacturers shall provide in-plant quality control" },
-        { kind := .duty, who := "manufacturer of the foam", what := "bear primary responsibility for quality control over foam production", quote := "manufacturer of the foam has primary responsibility" }] }],
-    worded := [none] }
-
-noncomputable def c_s164_013_7 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.013-7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.013-7», "a", some 0⟩, rules := [{ kind := .duty, who := "manufacturer", what := "permanently mark shipping labels and put-up units", refs := [⟨UsLaw.Cfr.T46.«s164.013-7», "a/1", some 1⟩, ⟨UsLaw.Cfr.T46.«s164.013-7», "a/2", some 2⟩, ⟨UsLaw.Cfr.T46.«s164.013-7», "a/3", some 3⟩, ⟨UsLaw.Cfr.T46.«s164.013-7», "a/4", some 4⟩, ⟨UsLaw.Cfr.T46.«s164.013-7», "a/5", some 5⟩], quote := "manufacturer must ensure that each shipping label," }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.013-7», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.013-7», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.013-7», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.013-7», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.013-7», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.013-7», "b", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "mark each put-up unit with laboratory certification", quote := "Each unit of put-up must be marked with" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s164_015_1 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.015-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.015-1», "a", some 0⟩, rules := [{ kind := .effect, who := "this subpart", what := "specifications and standards form a part of this subpart", quote := "form a part of this subpart" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.015-1», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.015-1», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.015-1», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.015-1», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.015-1», "b", some 5⟩, rules := [{ kind := .duty, who := "plastic foam manufacturer", what := "keep copies of specifications and standards on file", refs := [⟨UsLaw.Cfr.T46.«s164.015-1», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.015-1», "b/1", some 6⟩, rules := [{ kind := .permission, who := "anyone", what := "purchase Federal Specification and Standard from GSA FAS", quote := "may be purchased from" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.015-1», "b/2", some 7⟩, rules := [{ kind := .permission, who := "anyone", what := "obtain Military Specification from Standardization Documents Order Desk", quote := "may be obtained from" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.015-1», "b/3", some 8⟩, rules := [{ kind := .permission, who := "anyone", what := "purchase A.S.T.M. Standard from American Society for Testing Materials", quote := "may be purchased from" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s164_015_2 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.015-2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.015-2», "a", some 0⟩, rules := [{ kind := .duty, who := "plastic foam", what := "be of specified three types", quote := "shall be of three types as" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.015-2», "b", some 1⟩, rules := [] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s164_015_3 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.015-3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.015-3», "a", some 0⟩, rules := [{ kind := .duty, who := "unicellular plastic foam", what := "be all new material complying with this specification", refs := [⟨UsLaw.Cfr.T46.«s164.015-4», "a", some 0⟩], quote := "shall be all new material complying" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.015-3», "b", some 1⟩, rules := [{ kind := .duty, who := "unicellular plastic foam", what := "be produced in sheet stock or molded shapes", quote := "shall be produced in sheet stock" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s164_015_4 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.015-4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.015-4», "a", some 0⟩, rules := [{ kind := .duty, who := "unicellular plastic foam manufacturer", what := "permit marine inspector and provide test place and apparatus", refs := [⟨UsLaw.Cfr.T46.«s164.015-4», "b", some 1⟩, ⟨UsLaw.Cfr.T46.«s164.015-4», "c", some 2⟩, ⟨UsLaw.Cfr.T46.«s164.015-4», "d", some 7⟩, ⟨UsLaw.Cfr.T46.«s164.015-4», "e", some 8⟩, ⟨UsLaw.Cfr.T46.«s164.015-4», "f", some 9⟩, ⟨UsLaw.Cfr.T46.«s164.015-4», "g", some 10⟩, ⟨UsLaw.Cfr.T46.«s164.015-4», "h", some 11⟩, ⟨UsLaw.Cfr.T46.«s164.015-4», "h/i", some 12⟩, ⟨UsLaw.Cfr.T46.«s164.015-4», "j", some 13⟩, ⟨UsLaw.Cfr.T46.«s164.015-4», "k", some 14⟩, ⟨UsLaw.Cfr.T46.«s164.015-4», "l", some 15⟩], quote := "shall provide a suitable place and" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.015-4», "b", some 1⟩, rules := [{ kind := .procedure, who := "person testing", what := "determine density by dividing weight by volume", quote := "shall be determined by dividing the" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.015-4», "c", some 2⟩, rules := [{ kind := .procedure, who := "person testing", what := "conduct fresh water buoyancy test as specified", refs := [⟨UsLaw.Cfr.T46.«s164.015-4», "c/i", some 3⟩, ⟨UsLaw.Cfr.T46.«s164.015-4», "c/ii", some 4⟩, ⟨UsLaw.Cfr.T46.«s164.015-4», "c/iii", some 5⟩, ⟨UsLaw.Cfr.T46.«s164.015-4», "c/iv", some 6⟩], quote := "Proceed as follows:" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.015-4», "c/i", some 3⟩, rules := [{ kind := .procedure, who := "person testing", what := "weigh empty basket under water", quote := "Weigh the empty basket under water." }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.015-4», "c/ii", some 4⟩, rules := [{ kind := .procedure, who := "person testing", what := "submerge sample in basket for 24 hours", quote := "Place the sample inside the basket" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.015-4», "c/iii", some 5⟩, rules := [{ kind := .procedure, who := "person testing", what := "weigh wire basket with sample under water", when := "after 24 hours submergence period", quote := "weigh the wire basket with the" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.015-4», "c/iv", some 6⟩, rules := [{ kind := .procedure, who := "person testing", what := "compute buoyancy by specified formula in lbs./cu. ft.", refs := [⟨UsLaw.Cfr.T46.«s164.015-4», "c/i", some 3⟩, ⟨UsLaw.Cfr.T46.«s164.015-4», "c/iii", some 5⟩], quote := "buoyancy is computed as paragraph (c)(2)(i)" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.015-4», "d", some 7⟩, rules := [{ kind := .procedure, who := "person testing", what := "perform heat aging test and calculate volume loss", quote := "Volume before and after the heat" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.015-4», "e", some 8⟩, rules := [{ kind := .procedure, who := "person testing", what := "determine compression deflection under method 12151 Federal Standard 601", refs := [⟨UsLaw.Cfr.T46.«s164.015-1», "a/3", some 3⟩], quote := "Compression deflection shall be determined in" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.015-4», "f", some 9⟩, rules := [{ kind := .procedure, who := "person testing", what := "determine compression set using specified specimens apparatus and formula", refs := [⟨UsLaw.Cfr.T46.«s164.015-4», "h", some 11⟩], quote := "Compression set shall be calculated by" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.015-4», "g", some 10⟩, rules := [{ kind := .procedure, who := "person testing", what := "test fire retardance according to foam type", refs := [⟨UsLaw.Cfr.T46.«s164.015-1», "a/2", some 2⟩], quote := "Fire retardance—(1) Types A and C" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.015-4», "h", some 11⟩, rules := [{ kind := .procedure, who := "person testing", what := "determine tensile strength and ultimate elongation", refs := [⟨UsLaw.Cfr.T46.«s164.015-1», "a/3", some 3⟩], quote := "Tensile strength and the ultimate elongation" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.015-4», "h/i", some 12⟩, rules := [{ kind := .procedure, who := "person testing", what := "determine water absorption from exposed surface water gain", quote := "Water absorption—(1) Specimens. Test specimens" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.015-4», "j", some 13⟩, rules := [{ kind := .procedure, who := "person testing", what := "test flexibility by bending around mandrel at test temperature", quote := "Flexibility—(1) The size of the" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.015-4», "k", some 14⟩, rules := [{ kind := .procedure, who := "person testing", what := "test oil resistance by immersion in fuel oil", refs := [⟨UsLaw.Cfr.T46.«s164.015-1», "a/1", some 1⟩], quote := "Oil resistance—(1) Specimens. The test" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.015-4», "l", some 15⟩, rules := [{ kind := .procedure, who := "person testing", what := "determine odor of unicellular polyvinyl chloride foam by sniffing", quote := "odor of unicellular polyvinyl chloride foam" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s164_015_5 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.015-5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.015-5», "a", some 0⟩, rules := [{ kind := .effect, who := "unicellular plastic foam", what := "is accepted on basis of this subpart without formal approval", quote := "Unicellular plastic foam is not subject" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.015-5», "b", some 1⟩, rules := [{ kind := .procedure, who := "Commander of Coast Guard District", what := "detail inspector to select samples and submit report", when := "upon receipt of application requesting acceptance", refs := [⟨UsLaw.Cfr.T46.«s164.015-3», "a", some 0⟩], quote := "will detail a marine inspector to" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.015-5», "c", some 2⟩, rules := [{ kind := .effect, who := "acceptance of unicellular plastic foam", what := "does not guarantee acceptance of finished products", quote := "in no case be construed as" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.015-5», "d", some 3⟩, rules := [{ kind := .duty, who := "foam manufacturer", what := "provide lifesaving equipment manufacturer affidavit certifying subpart conformity", quote := "shall provide the manufacturer of the" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s164_018_1 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.018-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-1», "", none⟩, rules := [{ kind := .purpose, who := "retroreflective material", what := "prescribes design requirements approval tests and approval procedures", quote := "This subpart prescribes design requirements, approval" }] }],
-    worded := [none] }
-
-noncomputable def c_s164_018_11 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.018-11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-11», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-11», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "test retroreflective material per L-S-300 conditions", refs := [⟨UsLaw.Cfr.T46.«s164.018-11», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s164.018-11», "a", some 0⟩], quote := "Test conditions." }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-11», "a/2", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "test retroreflective material per L-S-300 test panels", refs := [⟨UsLaw.Cfr.T46.«s164.018-11», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s164.018-11», "a", some 0⟩], quote := "Test panels." }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-11», "a/3", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "test retroreflective material using adhesion test method", cond := ["designed for use with an adhesive"], refs := [⟨UsLaw.Cfr.T46.«s164.018-11», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s164.018-11», "d", some 19⟩, ⟨UsLaw.Cfr.T46.«s164.018-11», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s164.018-11», "d", some 19⟩], quote := "Adhesion test method using a 0.79 kg" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-11», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-11», "a/4/i", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "test unmounted Type I material", cond := ["testing Type I material"], refs := [⟨UsLaw.Cfr.T46.«s164.018-11», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s164.018-11», "a/4", some 4⟩, ⟨UsLaw.Cfr.T46.«s164.018-11», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s164.018-11», "a/4", some 4⟩], quote := "The material must be unmounted;" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-11», "a/4/ii", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "use 1.5 mm mandrel for Type I flexibility", cond := ["testing Type I material"], refs := [⟨UsLaw.Cfr.T46.«s164.018-11», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s164.018-11», "a/4", some 4⟩, ⟨UsLaw.Cfr.T46.«s164.018-11», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s164.018-11», "a/4", some 4⟩], quote := "A 1.5 mm ( 1/16-inch) mandrel must" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-11», "a/4/iii", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "chamber-condition and retest Type I material at −18 °C", cond := ["testing Type I material"], refs := [⟨UsLaw.Cfr.T46.«s164.018-11», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s164.018-11», "a/4", some 4⟩, ⟨UsLaw.Cfr.T46.«s164.018-11», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s164.018-11», "a/4", some 4⟩], quote := "After testing at standard conditions, the material" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-11», "a/5", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "test retroreflective material per L-S-300 reflective intensity", refs := [⟨UsLaw.Cfr.T46.«s164.018-11», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s164.018-11», "a", some 0⟩], quote := "Reflective intensity." }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-11», "a/6", some 9⟩, rules := [{ kind := .duty, who := "applicant", what := "test retroreflective material for accelerated weathering", refs := [⟨UsLaw.Cfr.T46.«s164.018-11», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s164.018-11», "a", some 0⟩], quote := "Resistance to accelerated weathering test method" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-11», "a/7", some 10⟩, rules := [{ kind := .duty, who := "applicant", what := "test retroreflective material for heat, cold, and humidity", refs := [⟨UsLaw.Cfr.T46.«s164.018-11», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s164.018-11», "a", some 0⟩], quote := "Resistance to heat, cold, and humidity." }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-11», "a/8", some 11⟩, rules := [{ kind := .duty, who := "applicant", what := "test retroreflective material for fungus resistance", refs := [⟨UsLaw.Cfr.T46.«s164.018-11», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s164.018-11», "a", some 0⟩], quote := "Fungus resistance." }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-11», "b", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-11», "b/1", some 13⟩, rules := [{ kind := .duty, who := "applicant", what := "test retroreflective material for resistance to water immersion", refs := [⟨UsLaw.Cfr.T46.«s164.018-11», "a/1", some 1⟩, ⟨UsLaw.Cfr.T46.«s164.018-11», "a/2", some 2⟩, ⟨UsLaw.Cfr.T46.«s164.018-11», "a/1", some 1⟩, ⟨UsLaw.Cfr.T46.«s164.018-11», "a/2", some 2⟩], quote := "Resistance to water immersion. Two test panels" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-11», "b/2", some 14⟩, rules := [{ kind := .duty, who := "applicant", what := "test retroreflective material for abrasion resistance", refs := [⟨UsLaw.Cfr.T46.«s164.018-11», "a/1", some 1⟩, ⟨UsLaw.Cfr.T46.«s164.018-11», "a/2", some 2⟩, ⟨UsLaw.Cfr.T46.«s164.018-11», "a/1", some 1⟩, ⟨UsLaw.Cfr.T46.«s164.018-11», "a/2", some 2⟩], quote := "Abrasion resistance. One test panel is used." }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-11», "b/3", some 15⟩, rules := [{ kind := .duty, who := "applicant", what := "test retroreflective material for soil resistance and cleanability", refs := [⟨UsLaw.Cfr.T46.«s164.018-11», "a/1", some 1⟩, ⟨UsLaw.Cfr.T46.«s164.018-11», "a/2", some 2⟩, ⟨UsLaw.Cfr.T46.«s164.018-11», "a/1", some 1⟩, ⟨UsLaw.Cfr.T46.«s164.018-11», "a/2", some 2⟩], quote := "Soil resistance and cleanability. One panel is" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-11», "c", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-11», "c/1", some 17⟩, rules := [{ kind := .permission, who := "person measuring", what := "measure reflective intensity using L-S-300 procedure", refs := [⟨UsLaw.Cfr.T46.«s164.018-11», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s164.018-11», "b/1", some 13⟩, ⟨UsLaw.Cfr.T46.«s164.018-11», "b/2", some 14⟩, ⟨UsLaw.Cfr.T46.«s164.018-11», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s164.018-11», "b/1", some 13⟩, ⟨UsLaw.Cfr.T46.«s164.018-11», "b/2", some 14⟩], quote := "The L-S-300 procedure for measuring reflective intensity;" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-11», "c/2", some 18⟩, rules := [{ kind := .permission, who := "person measuring", what := "measure reflective intensity using Standard 370 procedure", refs := [⟨UsLaw.Cfr.T46.«s164.018-11», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s164.018-11», "b/1", some 13⟩, ⟨UsLaw.Cfr.T46.«s164.018-11», "b/2", some 14⟩, ⟨UsLaw.Cfr.T46.«s164.018-11», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s164.018-11», "b/1", some 13⟩, ⟨UsLaw.Cfr.T46.«s164.018-11», "b/2", some 14⟩], quote := "The procedure for measuring specific intensity per" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-11», "d", some 19⟩, rules := [{ kind := .duty, who := "applicant", what := "repeat adhesion test method using specified panels", cond := ["designed for use with an adhesive"], refs := [⟨UsLaw.Cfr.T46.«s164.018-11», "a/3", some 3⟩, ⟨UsLaw.Cfr.T46.«s164.018-11», "d/1", some 20⟩, ⟨UsLaw.Cfr.T46.«s164.018-11», "d/2", some 21⟩, ⟨UsLaw.Cfr.T46.«s164.018-11», "d/3", some 22⟩, ⟨UsLaw.Cfr.T46.«s164.018-11», "d/4", some 23⟩, ⟨UsLaw.Cfr.T46.«s164.018-11», "d/5", some 24⟩, ⟨UsLaw.Cfr.T46.«s164.018-11», "a/3", some 3⟩], quote := "the “adhesion” test method required by paragraph" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-11», "d/1", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-11», "d/2", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-11», "d/3", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-11», "d/4", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-11», "d/5", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-11», "e", some 25⟩, rules := [{ kind := .duty, who := "applicant", what := "bond flexible test panel to rigid backing", refs := [⟨UsLaw.Cfr.T46.«s164.018-11», "d", some 19⟩, ⟨UsLaw.Cfr.T46.«s164.018-11», "d", some 19⟩], quote := "Each flexible material listed in paragraph (d)" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-11», "f", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-11», "f/1", some 27⟩, rules := [{ kind := .duty, who := "applicant", what := "take test panel material from approved lifesaving equipment", exc := ["certified under paragraph (f)(2)"], refs := [⟨UsLaw.Cfr.T46.«s164.018-11», "d", some 19⟩, ⟨UsLaw.Cfr.T46.«s164.018-11», "f/2", some 28⟩, ⟨UsLaw.Cfr.T46.«s164.018-11», "d", some 19⟩, ⟨UsLaw.Cfr.T46.«s164.018-11», "f/2", some 28⟩], quote := "Be taken from an item of Coast" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-11», "f/2", some 28⟩, rules := [{ kind := .duty, who := "applicant", what := "provide manufacturer certification that material meets applicable specification", exc := ["taken from equipment under (f)(1)"], refs := [⟨UsLaw.Cfr.T46.«s164.018-11», "d", some 19⟩, ⟨UsLaw.Cfr.T46.«s164.018-11», "f/1", some 27⟩, ⟨UsLaw.Cfr.T46.«s164.018-11», "d", some 19⟩, ⟨UsLaw.Cfr.T46.«s164.018-11», "f/1", some 27⟩], quote := "Be certified by the manufacturer of the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28] }
-
-noncomputable def c_s164_018_13 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.018-13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-13», "", none⟩, rules := [{ kind := .power, who := "Commandant", what := "select samples and conduct tests and examinations", when := "necessary", quote := "Commandant may select samples and conduct tests" }] }],
-    worded := [none] }
-
-noncomputable def c_s164_018_3 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.018-3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-3», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-3», "a", some 0⟩, rules := [{ kind := .effect, who := "Type I retroreflective material", what := "approved for flexible surfaces and non-continuously exposed rigid surfaces", quote := "Type I—Material used on flexible surfaces" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-3», "b", some 1⟩, rules := [{ kind := .effect, who := "Type II retroreflective material", what := "approved for continuously exposed rigid surfaces", quote := "Type II—Weather resistant material used on" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s164_018_5 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.018-5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-5», "a", some 0⟩, rules := [{ kind := .effect, who := "this subpart", what := "incorporates by reference listed federal and military specifications", refs := [⟨UsLaw.Cfr.T46.«s164.018-5», "a/1", some 1⟩, ⟨UsLaw.Cfr.T46.«s164.018-5», "a/2", some 2⟩, ⟨UsLaw.Cfr.T46.«s164.018-5», "a/3", some 3⟩, ⟨UsLaw.Cfr.T46.«s164.018-5», "a/4", some 4⟩, ⟨UsLaw.Cfr.T46.«s164.018-5», "a/5", some 5⟩, ⟨UsLaw.Cfr.T46.«s164.018-5», "a/6", some 6⟩, ⟨UsLaw.Cfr.T46.«s164.018-5», "a/7", some 7⟩, ⟨UsLaw.Cfr.T46.«s164.018-5», "a/8", some 8⟩, ⟨UsLaw.Cfr.T46.«s164.018-5», "a/9", some 9⟩], quote := "are incorporated by reference into this" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-5», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-5», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-5», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-5», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-5», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-5», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-5», "a/7", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-5», "a/8", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-5», "a/9", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-5», "b", some 10⟩, rules := [{ kind := .permission, who := "anyone", what := "obtain incorporated specifications and standards from listed sources", quote := "may be obtained from the" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-5», "c", some 11⟩, rules := [{ kind := .other, who := "Coast Guard", what := "obtained approval from Director of Federal Register on June 14 1979", when := "on June 14, 1979", quote := "Approval to incorporate by reference the" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-5», "d", some 12⟩, rules := [{ kind := .effect, who := "changed specification or standard", what := "effective date is date set by issuing authority", exc := ["otherwise determined by Coast Guard"], quote := "effective date for its use will" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s164_018_7 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.018-7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-7», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "submit approval application to Commandant CG-ENG", refs := [⟨UsLaw.Cfr.T46.«s159.005-1», "", none⟩], quote := "must be submitted to the Commandant" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-7», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "include required items in approval application", quote := "Each application for approval must contain" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-7», "c", some 2⟩, rules := [{ kind := .duty, who := "Commandant", what := "advise applicant of approval decision and send approval certificate", cond := ["material is approved"], quote := "The Commandant advises the applicant whether" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s34.50-1», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or operator", what := "comply with subpart provisions except ss34.50-80 and 34.50-90", when := "contracted on or after August 22, 2016", refs := [⟨UsLaw.Cfr.T46.«s34.50-80», "", none⟩, ⟨UsLaw.Cfr.T46.«s34.50-90», "", none⟩], quote := "The provisions of this subpart, with" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s34.50-1», "b", some 1⟩, rules := [{ kind := .duty, who := "owner or operator", what := "meet requirements of s34.50-80", when := "contracted Aug 22 2016 to Dec 31 1961", refs := [⟨UsLaw.Cfr.T46.«s34.50-80», "", none⟩], quote := "Vessels contracted for prior to August" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s34.50-1», "c", some 2⟩, rules := [{ kind := .duty, who := "owner or operator", what := "meet requirements of s34.50-90", when := "contracted prior to January 1, 1962", refs := [⟨UsLaw.Cfr.T46.«s34.50-90», "", none⟩], quote := "All vessels contracted for prior to" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s164_018_9 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.018-9»,
+noncomputable def c_s34_50_10 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s34.50-10»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-9», "a", some 0⟩, rules := [{ kind := .duty, who := "retroreflective material", what := "be capable of attachment by specified methods", quote := "must be capable of being attached" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-9», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-9», "b/1", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "state each designed attachment surface on material or package", quote := "Each surface to which the retroreflective" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-9», "b/2", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "state attachment instructions on material or package", refs := [⟨UsLaw.Cfr.T46.«s164.018-9», "b/1", some 2⟩], quote := "The instructions for attaching the material" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-9», "c", some 4⟩, rules := [{ kind := .duty, who := "adhesive-designed retroreflective material", what := "not peel more than 5 cm during adhesion test", amt := "<= 5 cm", refs := [⟨UsLaw.Cfr.T46.«s164.018-11», "", none⟩], quote := "must not peel for a distance" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-9», "d", some 5⟩, rules := [{ kind := .duty, who := "dry retroreflective material", what := "meet or exceed Table 164.018-9 reflective intensity values", refs := [⟨UsLaw.Cfr.T46.«s164.018-11», "", none⟩], quote := "must be equal to or greater" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-9», "e", some 6⟩, rules := [{ kind := .duty, who := "wet retroreflective material", what := "achieve at least 90 percent of Table 164.018-9 values", amt := ">= 90%", refs := [⟨UsLaw.Cfr.T46.«s164.018-11», "", none⟩], quote := "must be at least 90 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-9», "f", some 7⟩, rules := [{ kind := .duty, who := "accelerated weathering-tested retroreflective material", what := "retain at least 50 percent of Table 164.018-9 values", amt := ">= 50%", refs := [⟨UsLaw.Cfr.T46.«s164.018-11», "", none⟩], quote := "must be at least 50 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-9», "g", some 8⟩, rules := [{ kind := .duty, who := "fungus resistance-tested retroreflective material", what := "not support fungus growth and meet Table 164.018-9 values", refs := [⟨UsLaw.Cfr.T46.«s164.018-11», "", none⟩], quote := "must not support fungus growth, and" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-9», "h", some 9⟩, rules := [{ kind := .duty, who := "water immersion-tested retroreflective material", what := "meet or exceed Table 164.018-9 reflective intensity values", exc := ["within 5 mm of cuts"], refs := [⟨UsLaw.Cfr.T46.«s164.018-11», "", none⟩], quote := "must be equal to or greater" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-9», "i", some 10⟩, rules := [{ kind := .duty, who := "abrasion resistance-tested retroreflective material", what := "retain at least 50 percent of Table 164.018-9 values", amt := ">= 50%", refs := [⟨UsLaw.Cfr.T46.«s164.018-11», "b/2", some 14⟩], quote := "must be at least 50 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-9», "j", some 11⟩, rules := [{ kind := .duty, who := "soil resistance-tested retroreflective material", what := "have no visible damage or permanent soiling", refs := [⟨UsLaw.Cfr.T46.«s164.018-11», "b/3", some 15⟩], quote := "must not have any visible damage" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.018-9», "k", some 12⟩, rules := [{ kind := .duty, who := "retroreflective material", what := "meet requirements in Federal Specification L-S-300", exc := ["provided in paragraphs (c) through (j)"], refs := [⟨UsLaw.Cfr.T46.«s164.018-11», "", none⟩, ⟨UsLaw.Cfr.T46.«s164.018-5», "a/2", some 2⟩, ⟨UsLaw.Cfr.T46.«s164.018-9», "c", some 4⟩, ⟨UsLaw.Cfr.T46.«s164.018-9», "d", some 5⟩, ⟨UsLaw.Cfr.T46.«s164.018-9», "e", some 6⟩, ⟨UsLaw.Cfr.T46.«s164.018-9», "f", some 7⟩, ⟨UsLaw.Cfr.T46.«s164.018-9», "g", some 8⟩, ⟨UsLaw.Cfr.T46.«s164.018-9», "h", some 9⟩, ⟨UsLaw.Cfr.T46.«s164.018-9», "i", some 10⟩, ⟨UsLaw.Cfr.T46.«s164.018-9», "j", some 11⟩], quote := "must meet the requirements prescribed for" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s164_019_1 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.019-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-1», "a", some 0⟩, rules := [{ kind := .purpose, who := "Coast Guard", what := "state general requirements, acceptance procedures, and QC", scope := "/us/cfr/t46/pt164/sp164.019", quote := "This subpart contains general requirements for standard" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-1», "b", some 1⟩, rules := [{ kind := .other, who := "Coast Guard", what := "cross-reference specific component requirements in other subparts", scope := "/us/cfr/t46/pt164", quote := "Other subparts of this part contain specific" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-1», "c", some 2⟩, rules := [{ kind := .other, who := "Coast Guard", what := "cross-reference requirements and limitations in part 160", quote := "Part 160 of this chapter contains" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s164_019_11 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.019-11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-11», "", none⟩, rules := [{ kind := .duty, who := "affiant", what := "notarize and certify affidavit per § 164.019-5(c)", refs := [⟨UsLaw.Cfr.T46.«s164.019-11», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s164.019-11», "b", some 1⟩, ⟨UsLaw.Cfr.T46.«s164.019-11», "c", some 2⟩, ⟨UsLaw.Cfr.T46.«s164.019-11», "d", some 3⟩, ⟨UsLaw.Cfr.T46.«s164.019-11», "e", some 4⟩, ⟨UsLaw.Cfr.T46.«s164.019-11», "f", some 5⟩, ⟨UsLaw.Cfr.T46.«s164.019-11», "g", some 8⟩, ⟨UsLaw.Cfr.T46.«s164.019-11», "h", some 9⟩, ⟨UsLaw.Cfr.T46.«s164.019-5», "c", some 2⟩], quote := "Affidavits required by § 164.019-5(c) must be" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-11», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-11», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-11», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-11», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-11», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-11», "f", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-11», "f/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-11», "f/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-11», "g", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-11», "h", some 9⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s164_019_13 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.019-13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-13», "a", some 0⟩, rules := [{ kind := .duty, who := "component manufacturer", what := "establish procedures for maintaining quality control of materials, operations, finished product", quote := "shall establish procedures for maintaining quality" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-13», "b", some 1⟩, rules := [{ kind := .duty, who := "manufacturer of non-standard components", what := "supplement quality control procedures with recognized laboratory oversight program", exc := ["alternate procedures accepted by the Commandant"], refs := [⟨UsLaw.Cfr.T46.«s164.019-7», "c/9", some 22⟩], quote := "shall supplement its procedures for assuring" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-13», "c", some 2⟩, rules := [{ kind := .procedure, who := "component manufacturer", what := "conduct production tests and inspections under this section and subpart 159.007", quote := "Production tests and inspections must be conducted" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-13», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-13», "d/1", some 4⟩, rules := [{ kind := .duty, who := "component manufacturer", what := "perform all production tests and inspections required by applicable subpart", quote := "Perform all production tests and inspections" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-13», "d/2", some 5⟩, rules := [{ kind := .duty, who := "component manufacturer", what := "adhere to accepted component quality control procedures submitted to Coast Guard", refs := [⟨UsLaw.Cfr.T46.«s164.019-7», "c/8", some 21⟩], quote := "Adhere to the accepted quality control" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-13», "d/3", some 6⟩, rules := [{ kind := .duty, who := "component manufacturer", what := "establish continuing employee training and production and test equipment maintenance programs", quote := "Establish a continuing program of employee" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-13», "e", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-13», "e/1", some 8⟩, rules := [{ kind := .duty, who := "recognized laboratory", what := "audit component manufacturer's records required by § 164.019-15", when := "at least quarterly or more frequently", refs := [⟨UsLaw.Cfr.T46.«s164.019-15», "", none⟩, ⟨UsLaw.Cfr.T46.«s164.019-7», "c/9", some 22⟩], quote := "Audit the component manufacturer's records required" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-13», "e/2", some 9⟩, rules := [{ kind := .duty, who := "recognized laboratory", what := "perform or supervise tests required by this section, subpart, and procedures", when := "at least quarterly or more frequently", refs := [⟨UsLaw.Cfr.T46.«s164.019-7», "c/9", some 22⟩], quote := "Perform, or supervise the performance of" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-13», "e/3", some 10⟩, rules := [{ kind := .duty, who := "recognized laboratory", what := "verify manufacturer quality control compliance and provide annual noncompliance summary report", when := "at least quarterly or more frequently", refs := [⟨UsLaw.Cfr.T46.«s164.019-7», "c/9", some 22⟩], quote := "Verify, during each inspection, compliance by" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-13», "f", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "assign serial lot number enabling determination of raw material sources", quote := "The manufacturer shall assign a lot number" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-13», "g/1", some 13⟩, rules := [{ kind := .procedure, who := "component manufacturer", what := "select test samples and sample sizes in accordance with applicable subpart", quote := "Procedures for selection of test samples" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-13», "g/2", some 14⟩, rules := [{ kind := .duty, who := "inspector", what := "select different samples than were tested by manufacturer", quote := "The inspector shall select different samples" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-13», "h", some 15⟩, rules := [{ kind := .duty, who := "manufacturer or inspector", what := "examine each sample component for conformity with acceptance request and defects", refs := [⟨UsLaw.Cfr.T46.«s164.019-13», "h/i", some 16⟩, ⟨UsLaw.Cfr.T46.«s164.019-13», "h/ii", some 17⟩], quote := "shall examine each sample component to" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-13», "h/i", some 16⟩, rules := [{ kind := .effect, who := "sample component", what := "conforms in construction, markings, and workmanship to request information", quote := "The construction, markings, and workmanship conform" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-13», "h/ii", some 17⟩, rules := [{ kind := .effect, who := "sample component", what := "is not otherwise defective", quote := "The component is not otherwise defective" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-13», "i", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-13», "j/1", some 20⟩, rules := [{ kind := .effect, who := "component lot", what := "passes production testing and is accepted if each sample passes", quote := "A component lot passes production testing" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-13», "j/2", some 21⟩, rules := [{ kind := .permission, who := "component lot", what := "may be accepted after production test failure if additional requirements met", refs := [⟨UsLaw.Cfr.T46.«s164.019-13», "j/2/i", some 22⟩, ⟨UsLaw.Cfr.T46.«s164.019-13», "j/2/ii", some 23⟩], quote := "A lot having a production test failure" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-13», "j/2/i", some 22⟩, rules := [{ kind := .effect, who := "component lot", what := "may be accepted if second sampling average passes test", cond := ["acceptability is based on average result"], quote := "If the average result passes the test" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-13», "j/2/ii", some 23⟩, rules := [{ kind := .effect, who := "component lot", what := "may be accepted if each sample in second sampling passes", cond := ["acceptability is based on individual sample results"], quote := "If each sample in this sampling passes" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-13», "j/3", some 24⟩, rules := [{ kind := .permission, who := "rejected lot", what := "may be resubmitted for testing, examination, or inspection", cond := ["defective components removed or lot reworked under authorization"], refs := [⟨UsLaw.Cfr.T46.«s164.019-13», "j/3/i", some 25⟩, ⟨UsLaw.Cfr.T46.«s164.019-13», "j/3/ii", some 26⟩], quote := "A rejected lot of components may be" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-13», "j/3/i", some 25⟩, rules := [{ kind := .duty, who := "manufacturer", what := "remove each component having the same type of defect", quote := "The manufacturer first removes each component" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-13», "j/3/ii", some 26⟩, rules := [{ kind := .duty, who := "manufacturer", what := "rework lot to correct defect after obtaining authorization", quote := "the manufacturer reworks the lot to correct" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-13», "j/4", some 27⟩, rules := [{ kind := .prohibition, who := "person", what := "sell, offer for sale, or use rejected lot or component", quote := "may not be sold or offered for" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-13», "k", some 28⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide test equipment, facilities, calibration, and inspector access", quote := "The manufacturer shall provide the test equipment" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-13», "l", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-13», "m", some 30⟩, rules := [{ kind := .permission, who := "manufacturer of standard components", what := "follow quality control procedures in Federal/military specification or equivalent accepted procedures", quote := "manufacturers of standard components may follow the" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-13», "n", some 31⟩, rules := [{ kind := .power, who := "Commandant", what := "prescribe additional production tests and inspections to maintain quality control", quote := "The Commandant may prescribe additional production tests" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 17, some 18, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31] }
-
-noncomputable def c_s164_019_15 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.019-15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-15», "a", some 0⟩, rules := [{ kind := .duty, who := "component manufacturer", what := "retain records as required by § 159.007-13", refs := [⟨UsLaw.Cfr.T46.«s159.007-13», "", none⟩], quote := "Each component manufacturer shall retain records" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-15», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-15», "b/1", some 2⟩, rules := [{ kind := .duty, who := "component manufacturer", what := "record test instrument serial number if more than one available", refs := [⟨UsLaw.Cfr.T46.«s164.019-15», "a", some 0⟩], quote := "For each test, the serial number of" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-15», "b/2", some 3⟩, rules := [{ kind := .duty, who := "component manufacturer", what := "record sample identification, lot number, unique component ID, and lot quantity", refs := [⟨UsLaw.Cfr.T46.«s164.019-15», "a", some 0⟩], quote := "For each test and inspection, the identification" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-15», "b/3", some 4⟩, rules := [{ kind := .duty, who := "component manufacturer", what := "record rejection cause, corrective action taken, and final lot disposition", refs := [⟨UsLaw.Cfr.T46.«s164.019-15», "a", some 0⟩], quote := "The cause for rejection, any corrective action" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-15», "c", some 5⟩, rules := [{ kind := .exemption, who := "manufacturer", what := "include procedure descriptions, photographs, or apparatus required by § 159.007-13", cond := ["utilizing procedures and apparatus meeting subpart or accepted procedures"], refs := [⟨UsLaw.Cfr.T46.«s159.007-13», "", none⟩], quote := "are not required to include the description" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-15», "d", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-15», "d/1", some 7⟩, rules := [{ kind := .duty, who := "component manufacturer", what := "retain records for all materials used in production", refs := [⟨UsLaw.Cfr.T46.«s164.019-15», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s164.019-15», "b", some 1⟩], quote := "Records for all materials used in production" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-15», "d/2", some 8⟩, rules := [{ kind := .duty, who := "component manufacturer", what := "retain copy of this subpart and other applicable subparts", refs := [⟨UsLaw.Cfr.T46.«s164.019-15», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s164.019-15», "b", some 1⟩], quote := "A copy of this subpart, and" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-15», "d/3", some 9⟩, rules := [{ kind := .duty, who := "component manufacturer", what := "retain each document incorporated by reference in applicable subparts", refs := [⟨UsLaw.Cfr.T46.«s164.019-15», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s164.019-15», "b", some 1⟩], quote := "Each document incorporated by reference in the" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-15», "d/4", some 10⟩, rules := [{ kind := .duty, who := "component manufacturer", what := "retain copy of accepted component specifications and identifying data", refs := [⟨UsLaw.Cfr.T46.«s164.019-15», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s164.019-15», "b", some 1⟩], quote := "A copy of the accepted component specifications" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-15», "d/5", some 11⟩, rules := [{ kind := .duty, who := "component manufacturer", what := "retain test equipment calibration records", refs := [⟨UsLaw.Cfr.T46.«s164.019-15», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s164.019-15», "b", some 1⟩], quote := "Records of calibration of all test equipment" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-15», "e", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "retain material records required by paragraph (d)(1) for at least 60 months", amt := ">= 60 months", refs := [⟨UsLaw.Cfr.T46.«s164.019-15», "d/1", some 7⟩], quote := "shall retain the records required by paragraph" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-15», "f", some 13⟩, rules := [{ kind := .duty, who := "manufacturer", what := "make test and construction material records available to inspector or Commandant", when := "upon request", quote := "Upon request, manufacturers shall make available" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s164_019_17 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.019-17»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-17», "a", some 0⟩, rules := [{ kind := .permission, who := "Coast Guard", what := "designate laboratory as recognized laboratory under this subpart", cond := ["accepted under subpart 159.010 and established in factory inspection"], refs := [⟨UsLaw.Cfr.T46.«s164.019-17», "a/1", some 1⟩, ⟨UsLaw.Cfr.T46.«s164.019-17», "a/2", some 2⟩], quote := "A laboratory may be designated as a" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-17», "a/1", some 1⟩, rules := [{ kind := .effect, who := "laboratory", what := "is accepted by Coast Guard under subpart 159.010", quote := "Accepted by the Coast Guard as an" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-17», "a/2", some 2⟩, rules := [{ kind := .effect, who := "laboratory", what := "is established in factory inspection, listing, and labeling acceptable to Commandant", quote := "Established in the inspection of factory production" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-17», "b", some 3⟩, rules := [{ kind := .effect, who := "listing of recognized laboratories", what := "is available from Commandant upon request", quote := "A current listing of recognized laboratories is" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s164_019_3 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.019-3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-3», "", none⟩, rules := [{ kind := .definition, who := "Acceptance", what := "certification that component is suitable for PFD manufacture", quote := "Acceptance means certification by the Coast Guard" },
-        { kind := .definition, who := "Commandant", what := "Chief of Lifesaving and Fire Safety Division", quote := "Commandant means the Chief of the Lifesaving" },
-        { kind := .definition, who := "Component manufacturer", what := "component manufacturer or supplier seeking or having acceptance", quote := "Component manufacturer means either a component manufacturer" },
-        { kind := .definition, who := "Inspector", what := "Coast Guard marine inspector, authorized representative, or laboratory representative", quote := "Inspector means a Coast Guard marine inspector," },
-        { kind := .definition, who := "Non-standard component", what := "PFD component equivalent in performance to standard component", quote := "Non-standard component means a PFD component" },
-        { kind := .definition, who := "PFD Type", what := "performance type designation per 33 CFR 175 and subchapter", quote := "PFD Type means the performance type designation" },
-        { kind := .definition, who := "Standard component", what := "PFD component complying with material, construction, performance requirements", quote := "Standard component means a PFD component which" },
-        { kind := .definition, who := "Use Code", what := "alphanumeric code assigned by Commandant designating usable PFD Types", quote := "Use Code means an alphanumeric code assigned" }] }],
-    worded := [none] }
-
-noncomputable def c_s164_019_4 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.019-4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-4», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person constructing PFD", what := "construct PFDs with non-accepted PFD components", quote := "PFDs may be constructed only with Coast" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-4», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person constructing PFD", what := "use PFD components not in accordance with Use Codes", quote := "PFD components may be used in the" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s164_019_5 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.019-5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-5», "a", some 0⟩, rules := [{ kind := .duty, who := "manufacturer", what := "meet applicable requirements and documentation for standard components", quote := "Standard components used in the construction of" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-5», "b", some 1⟩, rules := [{ kind := .effect, who := "standard component", what := "assigned a Use Code from table 164.019-3", refs := [⟨UsLaw.Cfr.T46.«s164.019-3», "", none⟩], quote := "Each standard component is assigned a Use" },
-        { kind := .power, who := "Commandant", what := "assign additional Use Codes", quote := "Additional Use Codes may be assigned by" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-5», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-5», "c/1", some 3⟩, rules := [{ kind := .duty, who := "shipper", what := "accompany each standard component shipment with affidavit", exc := ["under QC program meeting § 164.019-17"], refs := [⟨UsLaw.Cfr.T46.«s164.019-5», "c", some 2⟩, ⟨UsLaw.Cfr.T46.«s164.019-5», "d", some 6⟩, ⟨UsLaw.Cfr.T46.«s164.019-5», "c", some 2⟩, ⟨UsLaw.Cfr.T46.«s164.019-5», "d", some 6⟩, ⟨UsLaw.Cfr.T46.«s164.019-11», "", none⟩, ⟨UsLaw.Cfr.T46.«s164.019-17», "", none⟩], quote := "Each shipment of standard components must be" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-5», "c/2", some 4⟩, rules := [{ kind := .duty, who := "component manufacturer", what := "provide sample or copy of first shipment affidavit to Commandant", exc := ["under QC program meeting § 164.019-17"], refs := [⟨UsLaw.Cfr.T46.«s164.019-5», "c", some 2⟩, ⟨UsLaw.Cfr.T46.«s164.019-5», "d", some 6⟩, ⟨UsLaw.Cfr.T46.«s164.019-5», "c", some 2⟩, ⟨UsLaw.Cfr.T46.«s164.019-5», "d", some 6⟩, ⟨UsLaw.Cfr.T46.«s164.019-17», "", none⟩], quote := "A sample affidavit, or a copy of" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-5», "c/3", some 5⟩, rules := [{ kind := .duty, who := "component manufacturer", what := "provide revised sample or copy affidavit upon material change", exc := ["under QC program meeting § 164.019-17"], refs := [⟨UsLaw.Cfr.T46.«s164.019-5», "c", some 2⟩, ⟨UsLaw.Cfr.T46.«s164.019-5», "d", some 6⟩, ⟨UsLaw.Cfr.T46.«s164.019-5», "c", some 2⟩, ⟨UsLaw.Cfr.T46.«s164.019-5», "d", some 6⟩, ⟨UsLaw.Cfr.T46.«s164.019-17», "", none⟩], quote := "A revised sample affidavit, or a copy" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-5», "d", some 6⟩, rules := [{ kind := .exemption, who := "standard component under QC program", what := "affidavits required under paragraph (c)", refs := [⟨UsLaw.Cfr.T46.«s164.019-5», "c", some 2⟩, ⟨UsLaw.Cfr.T46.«s164.019-5», "c", some 2⟩, ⟨UsLaw.Cfr.T46.«s164.019-17», "", none⟩], quote := "Affidavits are not required to be provided" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-5», "e", some 7⟩, rules := [{ kind := .procedure, who := "Coast Guard", what := "apply §§ 2.75-40 and 2.75-50 to component acceptances", refs := [⟨UsLaw.Cfr.T46.«s2.75-40», "", none⟩, ⟨UsLaw.Cfr.T46.«s2.75-50», "", none⟩], quote := "The procedures in §§ 2.75-40 and" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s34.50-10», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel owner or operator", what := "install approved portable and semi-portable extinguishers", quote := "extinguishers must be installed in accordance" },
+        { kind := .duty, who := "vessel owner or operator", what := "locate equipment conveniently in emergency in opinion of OCMI", quote := "location of the equipment must be" },
+        { kind := .power, who := "Officer in Charge, Marine Inspection", what := "require additional equipment deemed necessary for proper protection", cond := ["special circumstances exist not covered by table"], quote := "may require additional equipment as deemed" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s34.50-10», "b", some 1⟩, rules := [{ kind := .other, who := "vessel owner or operator", what := "see § 34.55-10 for portable extinguishers substituting for sand", quote := "For additional portable extinguishers as a" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s34.50-10», "c", some 2⟩, rules := [{ kind := .duty, who := "vessel owner or operator", what := "locate semi-portable extinguishers in open readily seen", quote := "Semi-portable extinguishers must be located" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s34.50-10», "d", some 3⟩, rules := [{ kind := .permission, who := "vessel owner or operator", what := "place portable extinguishers in marked enclosures with firehose", cond := ["enclosures marked per § 35.40-25"], exc := ["located in open or behind glass"], refs := [⟨UsLaw.Cfr.T46.«s35.40-25», "", none⟩], quote := "may be placed in enclosures together" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s34.50-10», "e", some 4⟩, rules := [{ kind := .duty, who := "vessel owner or operator", what := "number portable extinguishers and stations per § 35.40-25", refs := [⟨UsLaw.Cfr.T46.«s35.40-25», "", none⟩], quote := "must be numbered in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s34.50-10», "f", some 5⟩, rules := [{ kind := .prohibition, who := "vessel owner or operator", what := "locate freeze-protected extinguishers where freezing temperatures expected", quote := "must not be located where freezing" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s34.50-10», "g", some 6⟩, rules := [{ kind := .duty, who := "vessel owner or operator", what := "fit semi-portable extinguishers with hose and nozzle or means", quote := "must be fitted with a suitable" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s34.50-10», "h", some 7⟩, rules := [{ kind := .duty, who := "vessel owner or operator", what := "provide minimum required number and type of extinguishers", quote := "indicates the minimum required number and" },
+        { kind := .permission, who := "vessel owner or operator", what := "use extinguishers with larger ratings or multiple letter designations", cond := ["extinguishers meet requirements of table"], quote := "Extinguishers with larger numerical ratings or" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
 
-noncomputable def c_s164_019_7 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.019-7»,
+noncomputable def c_s34_50_20 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s34.50-20»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-7», "a", some 0⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "use non-standard components in PFD construction without Coast Guard acceptance", quote := "Non-standard components may be used in the" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-7», "b", some 1⟩, rules := [{ kind := .effect, who := "non-standard component", what := "assigned a Use Code as indicated in table 164.019-3", refs := [⟨UsLaw.Cfr.T46.«s164.019-3», "", none⟩], quote := "Each non-standard component is assigned a Use" },
-        { kind := .power, who := "Commandant", what := "assign additional Use Codes", quote := "Additional Use Codes may be assigned by" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-7», "c", some 2⟩, rules := [{ kind := .duty, who := "component manufacturer or recognized laboratory", what := "submit written request for acceptance to Commandant", quote := "The component manufacturer or the recognized laboratory" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-7», "c/1", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "include statement of intended use and requested Use Codes", refs := [⟨UsLaw.Cfr.T46.«s164.019-7», "c", some 2⟩, ⟨UsLaw.Cfr.T46.«s164.019-7», "c/1/i", some 4⟩, ⟨UsLaw.Cfr.T46.«s164.019-7», "c/1/ii", some 5⟩, ⟨UsLaw.Cfr.T46.«s164.019-7», "c/1/iii", some 6⟩, ⟨UsLaw.Cfr.T46.«s164.019-7», "c/1/iv", some 7⟩, ⟨UsLaw.Cfr.T46.«s164.019-7», "c/1/v", some 8⟩, ⟨UsLaw.Cfr.T46.«s164.019-7», "c/1/vi", some 9⟩, ⟨UsLaw.Cfr.T46.«s164.019-7», "c/1/vii", some 10⟩, ⟨UsLaw.Cfr.T46.«s164.019-7», "c/1/viii", some 11⟩, ⟨UsLaw.Cfr.T46.«s164.019-7», "c/1/ix", some 12⟩, ⟨UsLaw.Cfr.T46.«s164.019-7», "c/1/x", some 13⟩, ⟨UsLaw.Cfr.T46.«s164.019-7», "c/1/xi", some 14⟩, ⟨UsLaw.Cfr.T46.«s164.019-7», "c", some 2⟩], quote := "The request must include a statement of" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-7», "c/1/i", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-7», "c/1/ii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-7», "c/1/iii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-7», "c/1/iv", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-7», "c/1/v", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-7», "c/1/vi", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-7», "c/1/vii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-7», "c/1/viii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-7», "c/1/ix", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-7», "c/1/x", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-7», "c/1/xi", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-7», "c/2", some 15⟩, rules := [{ kind := .duty, who := "applicant", what := "include detailed component identification and unique style, part, model number", refs := [⟨UsLaw.Cfr.T46.«s164.019-7», "c", some 2⟩, ⟨UsLaw.Cfr.T46.«s164.019-7», "c", some 2⟩], quote := "The request must include a statement identifying" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-7», "c/3", some 16⟩, rules := [{ kind := .duty, who := "applicant", what := "submit recognized laboratory acceptance test report with request", refs := [⟨UsLaw.Cfr.T46.«s164.019-7», "c", some 2⟩, ⟨UsLaw.Cfr.T46.«s164.019-7», "c", some 2⟩], quote := "The report of a recognized laboratory's test" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-7», "c/4", some 17⟩, rules := [{ kind := .duty, who := "applicant", what := "submit sample of each component considered with request", refs := [⟨UsLaw.Cfr.T46.«s164.019-7», "c", some 2⟩, ⟨UsLaw.Cfr.T46.«s164.019-7», "c", some 2⟩], quote := "A sample of each component that is" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-7», "c/5", some 18⟩, rules := [{ kind := .duty, who := "applicant", what := "submit list of all materials and quantities used", refs := [⟨UsLaw.Cfr.T46.«s164.019-7», "c", some 2⟩, ⟨UsLaw.Cfr.T46.«s164.019-7», "c", some 2⟩], quote := "The request must include a list of" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-7», "c/6", some 19⟩, rules := [{ kind := .duty, who := "applicant", what := "submit scaled drawings showing mechanism details and dimensions", refs := [⟨UsLaw.Cfr.T46.«s164.019-7», "c", some 2⟩, ⟨UsLaw.Cfr.T46.«s164.019-7», "c", some 2⟩], quote := "For hardware and other mechanical components, the" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-7», "c/7", some 20⟩, rules := [{ kind := .duty, who := "applicant", what := "submit statement of production dimensional and performance tolerances", refs := [⟨UsLaw.Cfr.T46.«s164.019-7», "c", some 2⟩, ⟨UsLaw.Cfr.T46.«s164.019-7», "c", some 2⟩], quote := "A statement of dimensional and performance tolerances," }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-7», "c/8", some 21⟩, rules := [{ kind := .duty, who := "applicant", what := "submit description of production quality control procedures", refs := [⟨UsLaw.Cfr.T46.«s164.019-7», "c", some 2⟩, ⟨UsLaw.Cfr.T46.«s164.019-7», "c", some 2⟩], quote := "The request must include a description of" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-7», "c/9", some 22⟩, rules := [{ kind := .duty, who := "applicant", what := "submit detailed description of laboratory oversight procedures and markings", refs := [⟨UsLaw.Cfr.T46.«s164.019-7», "c", some 2⟩, ⟨UsLaw.Cfr.T46.«s164.019-7», "c", some 2⟩], quote := "The request must include a detailed description" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-7», "c/10", some 23⟩, rules := [{ kind := .duty, who := "applicant", what := "submit appropriate installation or use guidelines", refs := [⟨UsLaw.Cfr.T46.«s164.019-7», "c", some 2⟩, ⟨UsLaw.Cfr.T46.«s164.019-7», "c", some 2⟩], quote := "The request must include any appropriate installation" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-7», "d", some 24⟩, rules := [{ kind := .duty, who := "Commandant", what := "provide written notice of acceptance to applicant", when := "acceptance is granted", quote := "When an acceptance is granted, the Commandant" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-7», "e", some 25⟩, rules := [{ kind := .effect, who := "non-conforming component", what := "eligible for acceptance upon meeting alternate requirements providing equal safety", refs := [⟨UsLaw.Cfr.T46.«s164.019-7», "e/1", some 26⟩, ⟨UsLaw.Cfr.T46.«s164.019-7», "e/2", some 27⟩, ⟨UsLaw.Cfr.T46.«s164.019-7», "e/1", some 26⟩, ⟨UsLaw.Cfr.T46.«s164.019-7», "e/2", some 27⟩], quote := "A component that does not meet the" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-7», "e/1", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-7», "e/2", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-7», "f", some 28⟩, rules := [{ kind := .power, who := "Commandant", what := "prescribe additional tests or request additional documentation", quote := "The Commandant may prescribe additional tests or" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-7», "g", some 29⟩, rules := [{ kind := .procedure, who := "Coast Guard", what := "apply §§ 2.75-40 and 2.75-50 to component acceptances", refs := [⟨UsLaw.Cfr.T46.«s2.75-40», "", none⟩, ⟨UsLaw.Cfr.T46.«s2.75-50», "", none⟩], quote := "The producers in §§ 2.75-40 and" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29] }
-
-noncomputable def c_s164_019_9 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.019-9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-9», "a", some 0⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "change non-standard component design, material, process, or construction", exc := ["previously approved by Commandant per (b)"], refs := [⟨UsLaw.Cfr.T46.«s164.019-9», "b", some 1⟩, ⟨UsLaw.Cfr.T46.«s164.019-9», "b", some 1⟩], quote := "The manufacturer shall not change the design," }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.019-9», "b", some 1⟩, rules := [{ kind := .duty, who := "manufacturer or recognized laboratory", what := "submit written request describing non-standard component revisions", quote := "The manufacturer or the recognized laboratory that" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s34.50-20», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel owner or operator", what := "weld or permanently attach frame or support to bulkhead/deck", refs := [⟨UsLaw.Cfr.T46.«s34.50-10», "h", some 7⟩], quote := "must be welded or otherwise permanently" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s34.50-20», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel owner or operator", what := "securely stow wheeled extinguisher when not in use", exc := ["required by table 34.50-10(a)"], refs := [⟨UsLaw.Cfr.T46.«s34.50-10», "h", some 7⟩], quote := "must be securely stowed when not" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s164_023_1 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.023-1»,
+noncomputable def c_s34_50_80 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s34.50-80»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.023-1», "", none⟩, rules := [{ kind := .purpose, who := "Coast Guard", what := "prescribe requirements for thread used in approved personal flotation devices", quote := "This subpart contains performance requirements, acceptance" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s34.50-80», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s34.50-80», "a", some 0⟩, rules := [{ kind := .exemption, who := "vessel contracted prior to August 22, 2016", what := "need not replace previously installed smaller extinguishers", cond := ["maintained in good condition to OCMI satisfaction"], refs := [⟨UsLaw.Cfr.T46.«s34.50-10», "h", some 7⟩], quote := "need not be replaced and may" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s34.50-80», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel contracted prior to August 22, 2016", what := "ensure new equipment and installations meet new vessel requirements", quote := "All new equipment and installations must" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s34_50_90 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s34.50-90»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s34.50-90», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s34.50-90», "a/1", some 1⟩, rules := [{ kind := .duty, who := "vessel contracted prior to January 1, 1962", what := "meet §§ 34.50-5 through 34.50-15", refs := [⟨UsLaw.Cfr.T46.«s34.50-10», "h", some 7⟩], quote := "provisions of §§ 34.50-5 through 34.50-15 shall" },
+        { kind := .permission, who := "vessel contracted prior to January 1, 1962", what := "maintain existing installations in general agreement with table safety", cond := ["OCMI opines in general agreement with table"], refs := [⟨UsLaw.Cfr.T46.«s34.50-10», "h", some 7⟩], quote := "existing installations may be maintained if" },
+        { kind := .permission, who := "vessel contracted prior to January 1, 1962", what := "make minor modifications to same standard as original installation", exc := ["greater departure from table standards permitted than exists"], refs := [⟨UsLaw.Cfr.T46.«s34.50-10», "h", some 7⟩], quote := "minor modifications may be made to" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s34.50-90», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s34.50-90», "b", some 3⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s34_60_1 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s34.60-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s34.60-1», "a", some 0⟩, rules := [{ kind := .effect, who := "subpart 34.60", what := "apply to all tankships", quote := "subpart shall apply to all tankships" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s34.60-1», "b", some 1⟩, rules := [] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s34_60_10 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s34.60-10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s34.60-10», "a", some 0⟩, rules := [{ kind := .duty, who := "tankship", what := "distribute fire axes throughout spaces readily available in emergency", quote := "Fire axes shall be distributed throughout" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s34.60-10», "b", some 1⟩, rules := [{ kind := .permission, who := "tankship", what := "place fire axes in marked enclosures with fire hose", cond := ["enclosures marked as required by § 35.40-15"], exc := ["located in open or behind glass"], refs := [⟨UsLaw.Cfr.T46.«s35.40-15», "", none⟩], quote := "may be placed in enclosures together" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s34_60_5 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s34.60-5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s34.60-5», "a", some 0⟩, rules := [{ kind := .duty, who := "tankship", what := "carry at least minimum number of fire axes per table", quote := "shall carry at least the minimum" },
+        { kind := .power, who := "Officer in Charge, Marine Inspection", what := "require additional fire axes deemed necessary for proper protection", quote := "requiring such additional fire axes as" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s34.60-5», "b", some 1⟩, rules := [] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s349_1 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s349.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s349.1», "", none⟩, rules := [{ kind := .purpose, who := "MARAD", what := "prescribe reemployment certification regulations under Merchant Marine Act", quote := "" }] }],
     worded := [none] }
 
-noncomputable def c_s164_023_11 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.023-11»,
+noncomputable def c_s349_2 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s349.2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.023-11», "a", some 0⟩, rules := [{ kind := .duty, who := "manufacturer", what := "perform performance tests on minimum 5 samples in lightest and darkest colors", amt := ">= 5 samples", refs := [⟨UsLaw.Cfr.T46.«s164.023-7», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s164.023-7», "b", some 6⟩], quote := "Manufacturers shall ensure that the performance tests" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.023-11», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.023-11», "b/1", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "determine average length/weight ratio of thread under Test Method 4010", quote := "The average length/weight ratio of the" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.023-11», "b/2", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "determine generic chemical composition of thread by conclusive analytical means", quote := "The generic chemical composition of the thread" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.023-11», "b/3", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "determine elongation at break on single strand breaking test samples", refs := [⟨UsLaw.Cfr.T46.«s164.023-7», "a/1", some 1⟩, ⟨UsLaw.Cfr.T46.«s164.023-7», "b/1", some 7⟩], quote := "Elongation at break must be determined on" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
+      { loc := ⟨UsLaw.Cfr.T46.«s349.2», "", none⟩, rules := [{ kind := .permission, who := "individual", what := "submit application to MARAD for certification", when := "not later than 45 days after employment", refs := [⟨UsLaw.Cfr.T46.«s349.3», "", none⟩], quote := "individual may submit an application to" }] }],
+    worded := [none] }
 
-noncomputable def c_s164_023_13 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.023-13»,
+noncomputable def c_s349_3 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s349.3»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.023-13», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.023-13», "a/1", some 1⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide Constant Rate of Traverse tensile testing machine for production tests", quote := "A Constant Rate of Traverse tensile testing" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.023-13», "a/2", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide clamps to prevent slippage and twist of samples", quote := "Fletcher, Callaway, U.S. Rubber clamps" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.023-13», "a/3", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide analytical balance or grain-yarn scale accurate to within 0.25 percent", amt := "<= 0.25%", quote := "An analytical balance or grain-yarn scale" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.023-13», "b", some 4⟩, rules := [{ kind := .effect, who := "lot size", what := "must not exceed 460,000 meters or 45 kg of any color", amt := "<= 460,000 meters, <= 45 kg", quote := "Lot size must not exceed 460,000" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.023-13», "c", some 5⟩, rules := [{ kind := .procedure, who := "manufacturer or inspector", what := "select samples at random after entire thread lot has been completed", quote := "Samples must be selected at random by" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.023-13», "d", some 6⟩, rules := [{ kind := .effect, who := "second sampling", what := "must consist of five times original sample size", quote := "A second sampling, where required, must" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.023-13», "e", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.023-13», "e/1", some 8⟩, rules := [{ kind := .duty, who := "component manufacturer", what := "test one sample for breaking strength on each lot of thread", refs := [⟨UsLaw.Cfr.T46.«s164.023-7», "a/1", some 1⟩, ⟨UsLaw.Cfr.T46.«s164.023-7», "b/1", some 7⟩], quote := "One sample must be tested in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.023-13», "e/2", some 9⟩, rules := [{ kind := .duty, who := "component manufacturer", what := "test one sample for length/weight ratio on each lot of thread", refs := [⟨UsLaw.Cfr.T46.«s164.023-11», "b/1", some 2⟩], quote := "One sample must be tested in accordance with § 164.023-11(b)(1)" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.023-13», "f", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.023-13», "f/1", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "ensure recognized laboratory tests composition of one sample of each thread annually", when := "at least annually", refs := [⟨UsLaw.Cfr.T46.«s164.023-11», "b/2", some 3⟩], quote := "At least annually, one sample of each" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.023-13», "f/2", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "ensure recognized laboratory tests breaking strength quarterly in lightest and darkest colors", when := "at least quarterly", refs := [⟨UsLaw.Cfr.T46.«s164.023-7», "a/1", some 1⟩, ⟨UsLaw.Cfr.T46.«s164.023-7», "b/1", some 7⟩], quote := "At least quarterly, one sample in each" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.023-13», "f/3", some 13⟩, rules := [{ kind := .duty, who := "manufacturer", what := "ensure recognized laboratory tests elongation annually in lightest and darkest colors", when := "at least annually", refs := [⟨UsLaw.Cfr.T46.«s164.023-11», "b/3", some 4⟩], quote := "At least annually, one sample of each accepted" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.023-13», "g", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.023-13», "g/1", some 15⟩, rules := [{ kind := .effect, who := "thread lot", what := "breaking strength results must be within -10% to +20% of acceptance values", amt := "-10% to +20%", quote := "Breaking strength test results must be within" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.023-13», "g/2", some 16⟩, rules := [{ kind := .effect, who := "thread lot", what := "length/weight values must be within 5% of acceptance testing values", amt := "<= 5%", quote := "Length/weight values must be within 5" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.023-13», "g/3", some 17⟩, rules := [{ kind := .effect, who := "thread lot", what := "elongation values must be within 20% of acceptance testing values", amt := "<= 20%", quote := "Elongation values must be within 20" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.023-13», "g/4", some 18⟩, rules := [{ kind := .effect, who := "thread lot", what := "composition must be identical to acceptance sample or performance specification", quote := "Composition testing must indicate that the sample" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
+      { loc := ⟨UsLaw.Cfr.T46.«s349.3», "", none⟩, rules := [{ kind := .duty, who := "Administrator", what := "apply criteria to certify seaman reemployment entitlement", refs := [⟨UsLaw.Cfr.T46.«s349.3», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s349.3», "b", some 4⟩, ⟨UsLaw.Cfr.T46.«s349.3», "c", some 5⟩], quote := "Administrator shall apply the following criteria" },
+        { kind := .duty, who := "applicant", what := "submit relevant documentation establishing eligibility to MARAD", refs := [⟨UsLaw.Cfr.T46.«s349.3», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s349.3», "b", some 4⟩, ⟨UsLaw.Cfr.T46.«s349.3», "c", some 5⟩], quote := "responsibility of each applicant for certification" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s349.3», "a", some 0⟩, rules := [{ kind := .effect, who := "applicant", what := "must establish qualifying merchant seaman employment", refs := [⟨UsLaw.Cfr.T46.«s349.3», "a/1", some 1⟩, ⟨UsLaw.Cfr.T46.«s349.3», "a/2", some 2⟩, ⟨UsLaw.Cfr.T46.«s349.3», "a/3", some 3⟩], quote := "applicant was employed after October 8" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s349.3», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s349.3», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s349.3», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s349.3», "b", some 4⟩, rules := [{ kind := .effect, who := "applicant", what := "must establish possession of valid seaman credentials", quote := "seaman possessed a valid license" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s349.3», "c", some 5⟩, rules := [{ kind := .effect, who := "applicant", what := "may establish periods of incapacity during employment", quote := "periods of hospitalization, convalescence, illness" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s164_023_15 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.023-15»,
+noncomputable def c_s349_4 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s349.4»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.023-15», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.023-15», "a/1", some 1⟩, rules := [{ kind := .duty, who := "manufacturer", what := "mark shipping label and put-up unit with manufacturer or supplier name", quote := "The manufacturer's or supplier's name, trade" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.023-15», "a/2", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "mark shipping label and put-up unit with unique style or model", quote := "The unique style, part, or model" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.023-15», "a/3", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "mark shipping label and put-up unit with size of thread", quote := "The size of the thread" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.023-15», "a/4", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "mark shipping label and put-up unit with composition of thread", quote := "The composition of the thread" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.023-15», "a/5", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "mark shipping label and put-up unit with lot number of thread", quote := "The lot number of the thread" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.023-15», "b", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "mark each unit of put-up of non-standard thread with recognized laboratory markings", refs := [⟨UsLaw.Cfr.T46.«s164.023-15», "a", some 0⟩], quote := "must be marked with the appropriate" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+      { loc := ⟨UsLaw.Cfr.T46.«s349.4», "", none⟩, rules := [{ kind := .duty, who := "MARAD", what := "issue or deny certification with written explanation", when := "not later than 20 days after receipt", quote := "MARAD will issue or deny certification" }] }],
+    worded := [none] }
 
-noncomputable def c_s164_023_3 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.023-3»,
+noncomputable def c_s349_5 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s349.5»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.023-3», "a", some 0⟩, rules := [{ kind := .procedure, who := "Coast Guard", what := "incorporate by reference approved materials in this subpart under 5 U.S.C. 552(a)", refs := [⟨UsLaw.Cfr.T46.«s164.023-3», "b", some 1⟩, ⟨UsLaw.Cfr.T46.«s164.023-3», "c", some 2⟩], quote := "Certain materials are incorporated by reference into" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.023-3», "b", some 1⟩, rules := [{ kind := .effect, who := "approved materials", what := "are incorporated by reference in this subpart", quote := "The materials approved for incorporation by reference" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.023-3», "c", some 2⟩, rules := [{ kind := .effect, who := "sources", what := "supply incorporated Federal and military standards and specifications", quote := "The Federal standards may be obtained from" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T46.«s349.5», "a", some 0⟩, rules := [{ kind := .right, who := "individual", what := "reemployment rights and benefits after qualifying employment", refs := [⟨UsLaw.Cfr.T46.«s349.3», "a", some 0⟩], quote := "entitled to reemployment rights and benefits" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s349.5», "b", some 1⟩, rules := [{ kind := .effect, who := "person", what := "reemployment right excludes displacement of title 5 preference eligibles", refs := [⟨UsLaw.Usc.T38.«s4312», "g", some 53⟩], quote := "shall not entitle such person to" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s349.5», "c", some 2⟩, rules := [{ kind := .right, who := "person", what := "reemployment rights and benefits upon satisfying notice requirements", refs := [⟨UsLaw.Cfr.T46.«s349.3», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s349.5», "c/1", some 3⟩, ⟨UsLaw.Cfr.T46.«s349.5», "c/2", some 4⟩], quote := "entitled to reemployment rights and benefits" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s349.5», "c/1", some 3⟩, rules := [{ kind := .duty, who := "person", what := "give advance notice of service to employer", exc := ["precluded by military necessity or impossible"], refs := [⟨UsLaw.Usc.T38.«s4312», "b", some 4⟩], quote := "given advance written or verbal notice" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s349.5», "c/2", some 4⟩, rules := [{ kind := .duty, who := "person", what := "submit reemployment application within specified time limits", quote := "submits an application for reemployment" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s349.5», "d", some 5⟩, rules := [{ kind := .effect, who := "person failing to give timely notice", what := "does not forfeit rights but faces employer discipline", refs := [⟨UsLaw.Cfr.T46.«s349.5», "c", some 2⟩], quote := "shall not automatically forfeit such person's" },
+        { kind := .duty, who := "MARAD", what := "determine whether notice of service was required", quote := "MARAD will make a determination on" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s349.5», "e", some 6⟩, rules := [{ kind := .exemption, who := "employer", what := "not required to reemploy individual upon proving statutory exception", refs := [⟨UsLaw.Usc.T38.«s4312», "d", some 22⟩, ⟨UsLaw.Cfr.T46.«s349.5», "e/1", some 7⟩, ⟨UsLaw.Cfr.T46.«s349.5», "e/2", some 8⟩], quote := "employer is not required to reemploy" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s349.5», "e/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s349.5», "e/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s349.5», "f", some 9⟩, rules := [{ kind := .right, who := "individual certified by MARAD", what := "receive accrued non-wage employment benefits", refs := [⟨UsLaw.Usc.T38.«s4303», "2", some 1⟩], quote := "entitled to other “benefits of employment”" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s349.5», "g/1", some 11⟩, rules := [{ kind := .duty, who := "employer", what := "promptly reemploy certified individual according to statutory priority", refs := [⟨UsLaw.Usc.T38.«s4313», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s349.5», "g/1/i", some 12⟩, ⟨UsLaw.Cfr.T46.«s349.5», "g/1/ii", some 13⟩, ⟨UsLaw.Cfr.T46.«s349.5», "g/1/iii", some 14⟩], quote := "promptly reemployed by the former employer" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s349.5», "g/1/i", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s349.5», "g/1/ii", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s349.5», "g/1/iii", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s349.5», "g/2", some 15⟩, rules := [{ kind := .duty, who := "employer", what := "make reasonable efforts to accommodate service-related disability", refs := [⟨UsLaw.Usc.T38.«s4303», "10", some 37⟩, ⟨UsLaw.Usc.T38.«s4313», "a/3", some 7⟩, ⟨UsLaw.Usc.T38.«s4313», "a/4", some 10⟩], quote := "make “reasonable efforts”, as defined" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 15] }
 
-noncomputable def c_s164_023_5 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.023-5»,
+noncomputable def c_s349_6 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s349.6»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.023-5», "a", some 0⟩, rules := [{ kind := .effect, who := "thread complying with Table 164.023-5(a) specification", what := "is assigned Use Codes 1, 2, 3, 4BC, 4RB, and 5 (any)", quote := "is assigned Use Codes 1, 2" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.023-5», "b", some 1⟩, rules := [{ kind := .effect, who := "thread meeting V-T-295 Type II Class A number size 4", what := "is assigned Use Code 4B", quote := "is assigned Use Code 4B" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s349.6», "", none⟩, rules := [{ kind := .duty, who := "MARAD", what := "provide administrative assistance upon written complaint of denial", quote := "MARAD shall provide administrative assistance to" },
+        { kind := .procedure, who := "complainant", what := "send complaint to MARAD with specified contents", refs := [⟨UsLaw.Cfr.T46.«s349.3», "", none⟩], quote := "complaint must be sent to MARAD" },
+        { kind := .duty, who := "MARAD", what := "review, investigate and attempt to resolve complaint", refs := [⟨UsLaw.Cfr.T46.«s349.6», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s349.6», "b", some 1⟩, ⟨UsLaw.Cfr.T46.«s349.6», "c", some 2⟩, ⟨UsLaw.Cfr.T46.«s349.6», "d", some 3⟩], quote := "MARAD will review, investigate and attempt" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s349.6», "a", some 0⟩, rules := [{ kind := .duty, who := "MARAD", what := "communicate with complainant to assist in pursuing rights", quote := "MARAD will communicate with the individual" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s349.6», "b", some 1⟩, rules := [{ kind := .permission, who := "MARAD", what := "contact employer to resolve complaint", quote := "MARAD may contact the employer" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s349.6», "c", some 2⟩, rules := [{ kind := .permission, who := "MARAD", what := "seek advice from Department of Labor", cond := ["resolution attempts are unsuccessful"], quote := "MARAD may seek advice on the" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s349.6», "d", some 3⟩, rules := [{ kind := .duty, who := "MARAD", what := "notify complainant of unsuccessful resolution effort", quote := "MARAD will notify the complainant of" },
+        { kind := .duty, who := "MARAD", what := "refer complaint to Attorney General or MSPB", cond := ["complainant so requests"], refs := [⟨UsLaw.Usc.T38.«s4323», "", none⟩, ⟨UsLaw.Usc.T38.«s4324», "", none⟩], quote := "MARAD will refer to the Attorney" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s35_01_1 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.01-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.01-1», "a", some 0⟩, rules := [{ kind := .procedure, who := "inspector or issuer", what := "use NFPA No. 306 as guide in conducting inspections/certifications", quote := "shall be used as a guide" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.01-1», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "perform alterations, repairs, or fire-producing operations on specified areas | until: inspection determines operation can be undertaken safely", quote := "no alterations, repairs, or other such" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.01-1», "b/1", some 2⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.01-1», "b/2", some 3⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.01-1», "b/3", some 4⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.01-1», "c", some 5⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.01-1», "c/1", some 6⟩, rules := [{ kind := .duty, who := "National Fire Protection Association certified marine chemist", what := "make inspection in US ports or places", exc := ["certified marine chemist not reasonably available"], scope := "US or territories and possessions", quote := "inspection shall be made by a" },
+        { kind := .power, who := "Officer in Charge, Marine Inspection", what := "select authorized person to inspect individual vessel", cond := ["certified marine chemist not reasonably available"], scope := "US or territories and possessions", quote := "select a person who, in the" },
+        { kind := .duty, who := "certified marine chemist or authorized person", what := "issue written certificate before work is started", cond := ["inspection indicates operations can be safely undertaken"], scope := "US or territories and possessions", quote := "certificate setting forth the fact in" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.01-1», "c/2", some 7⟩, rules := [{ kind := .duty, who := "senior officer present", what := "inspect and make entry in vessel logbook", cond := ["not in US port/place", "chemist/authorized person unavailable"], quote := "inspection shall be made by the" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.01-1», "d", some 8⟩, rules := [{ kind := .duty, who := "senior officer present", what := "secure copies of certificates issued by chemist or authorized person", quote := "responsibility of the senior officer present" },
+        { kind := .duty, who := "senior officer present", what := "maintain safe vessel condition by full observance of certificate requirements", quote := "maintain a safe condition on the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s35_01_10 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.01-10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.01-10», "", none⟩, rules := [{ kind := .duty, who := "loaded tank vessel", what := "carry bill of lading, manifest, or shipping document specifying details", quote := "Each loaded tank vessel must have" },
+        { kind := .prohibition, who := "loaded tank vessel", what := "delay vessel to secure exact quantities of cargo", quote := "tank vessel must not be delayed" },
+        { kind := .permission, who := "Master, towing vessel Master, owner, or agent", what := "make out manifests or bills of lading", quote := "bills of lading may be made" },
+        { kind := .effect, who := "unmanned barge logbook entry", what := "comply with section requirements if shipping papers not available", cond := ["logbook entry gives specified cargo and route details"], quote := "entry in the logbook of the" }] }],
+    worded := [none] }
+
+noncomputable def c_s35_01_15 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.01-15»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.01-15», "", none⟩, rules := [{ kind := .prohibition, who := "person not connected or without legitimate business", what := "board tank ship or barge while under way", exc := ["specifically allowed by certificate"], quote := "No person not connected with the" }] }],
+    worded := [none] }
+
+noncomputable def c_s35_01_2 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.01-2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.01-2», "", none⟩, rules := [{ kind := .effect, who := "part 35", what := "preempt State or local regulations in same field", quote := "have preemptive effect over State or" }] }],
+    worded := [none] }
+
+noncomputable def c_s35_01_25 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.01-25»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.01-25», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "install magnesium sacrificial anodes in bulk flammable/combustible cargo tanks", quote := "The installation of magnesium sacrificial anodes" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.01-25», "b", some 1⟩, rules := [{ kind := .permission, who := "person", what := "use aluminum alloy sacrificial anode in cargo tanks", cond := ["meeting criteria in (b)(1) through (b)(5)"], quote := "sacrificial anode using an aluminum alloy" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.01-25», "b/1", some 2⟩, rules := [{ kind := .effect, who := "aluminum alloy sacrificial anode", what := "maximum allowable energy developed by falling anode is 200 foot-pounds", amt := "200 foot-pounds", quote := "maximum allowable energy that can be" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.01-25», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "install aluminum alloy anode more than 6 feet above bottom", amt := "6 feet", quote := "No anode shall be installed more" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.01-25», "b/3", some 4⟩, rules := [{ kind := .duty, who := "person", what := "install at least two welded or bolted connections per anode", amt := "2 connections", quote := "Each anode shall have at least" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.01-25», "b/4", some 5⟩, rules := [{ kind := .duty, who := "person", what := "submit plans and chemical analysis of alloy composition for approval", quote := "plans of the anode installation and" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.01-25», "b/5", some 6⟩, rules := [{ kind := .permission, who := "person", what := "use other types of sacrificial anode construction", cond := ["given special consideration"], quote := "Other types may be used but" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.01-25», "c", some 7⟩, rules := [{ kind := .permission, who := "person", what := "use sacrificial anodes of materials other than aluminum or magnesium", quote := "Sacrificial anodes using materials other than" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s35_01_3 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.01-3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.01-3», "a", some 0⟩, rules := [{ kind := .effect, who := "part 35", what := "incorporate referenced materials with approval of Director of Federal Register", quote := "Certain material is incorporated by reference" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.01-3», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.01-3», "b/1", some 2⟩, rules := [{ kind := .effect, who := "ASTM F1014-92", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T46.«s35.30-20», "c", some 5⟩], quote := "ASTM F1014-92, Standard Specification for" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.01-3», "b/2", some 3⟩, rules := [{ kind := .effect, who := "ASTM Adjunct F1626", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T46.«s35.10-3», "", none⟩], quote := "ASTM Adjunct F1626, Symbols for" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.01-3», "b/3", some 4⟩, rules := [{ kind := .effect, who := "ASTM D 93-97", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T46.«s35.25-10», "", none⟩], quote := "ASTM D 93-97, Standard Test Methods" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.01-3», "c", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.01-3», "c/1", some 6⟩, rules := [{ kind := .effect, who := "Resolution A.654(16)", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T46.«s35.10-3», "", none⟩], quote := "Resolution A.654(16), Graphical Symbols for" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.01-3», "c/2", some 7⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s35_01_35 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.01-35»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.01-35», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "make extensive repairs or alterations to firefighting equipment without notice", exc := ["in emergency"], quote := "No extensive repairs or alterations, except" },
+        { kind := .duty, who := "person", what := "make repairs/alterations with specified materials and testing as practicable", quote := "shall so far as is practicable" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.01-35», "b", some 1⟩, rules := [{ kind := .duty, who := "person", what := "report emergency repairs/alterations as soon as practicable to OCMI", when := "where vessel calls after repairs", quote := "Emergency repairs or alterations shall be" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s164_023_7 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.023-7»,
+noncomputable def c_s35_01_45 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.01-45»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.023-7», "a", some 0⟩, rules := [{ kind := .effect, who := "non-standard thread meeting paragraphs (a)(1) through (a)(3)", what := "is assigned Use Codes 1, 2, 3, 4BC, 4RB, and 5 (any)", refs := [⟨UsLaw.Cfr.T46.«s164.023-7», "a/1", some 1⟩, ⟨UsLaw.Cfr.T46.«s164.023-7», "a/2", some 2⟩, ⟨UsLaw.Cfr.T46.«s164.023-7», "a/3", some 3⟩], quote := "is assigned Use Codes 1, 2" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.023-7», "a/1", some 1⟩, rules := [{ kind := .effect, who := "thread", what := "has single strand breaking strength of at least 25 N as received", amt := ">= 25 N", quote := "breaking strength of not less than 25" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.023-7», "a/2", some 2⟩, rules := [{ kind := .effect, who := "thread", what := "retains at least 60 percent strength and at least 21 N after weathering", amt := ">= 60%, >= 21 N", quote := "retain at least 60 percent of" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.023-7», "a/3", some 3⟩, rules := [{ kind := .effect, who := "thread", what := "has loop breaking strength of at least 45 N as received", amt := ">= 45 N", refs := [⟨UsLaw.Cfr.T46.«s164.023-7», "a/3/i", some 4⟩, ⟨UsLaw.Cfr.T46.«s164.023-7», "a/3/ii", some 5⟩], quote := "loop breaking strength of not less than" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.023-7», "a/3/i", some 4⟩, rules := [{ kind := .procedure, who := "tester", what := "prepare specimen consisting of two 35 cm pieces of thread", amt := "35 cm", quote := "Each specimen must consist of two 35" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.023-7», "a/3/ii", some 5⟩, rules := [{ kind := .procedure, who := "tester", what := "secure loops in clamps without twisting and determine breaking strength", quote := "Both ends of one piece of thread" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.023-7», "b", some 6⟩, rules := [{ kind := .effect, who := "non-standard thread meeting paragraphs (b)(1) and (b)(2)", what := "is assigned Use Code 4B", refs := [⟨UsLaw.Cfr.T46.«s164.023-7», "b/1", some 7⟩, ⟨UsLaw.Cfr.T46.«s164.023-7», "b/2", some 8⟩], quote := "is assigned Use Code 4B" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.023-7», "b/1", some 7⟩, rules := [{ kind := .effect, who := "thread", what := "has single strand breaking strength of at least 160 N as received", amt := ">= 160 N", quote := "breaking strength of not less than 160" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.023-7», "b/2", some 8⟩, rules := [{ kind := .effect, who := "thread", what := "retains at least 60 percent single strand breaking strength after weathering", amt := ">= 60%", quote := "retain at least 60 percent of its" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.023-7», "c", some 9⟩, rules := [{ kind := .prohibition, who := "Coast Guard", what := "accept cotton thread or monofilament thread for structural applications", exc := ["demonstrated to Commandant to be equivalent to standard thread"], quote := "will not be accepted for use in" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s35.01-45», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.01-45», "a/1", some 1⟩, rules := [{ kind := .effect, who := "special operating conditions", what := "apply to open hopper barges carrying listed flammable liquids", exc := ["constructed or modified under subpart 32.63"], quote := "Flammable liquids having a Reid vapor" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.01-45», "a/2", some 2⟩, rules := [{ kind := .effect, who := "special operating conditions", what := "apply to open hopper barges carrying liquefied flammable gases", exc := ["constructed or modified under subpart 32.63"], quote := "Liquefied flammable gases (part 38" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.01-45», "b", some 3⟩, rules := [{ kind := .duty, who := "open hopper type barge", what := "operate in conformance with section while carrying specified bulk cargoes", exc := ["barge is empty"], quote := "must be operated in conformance with" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.01-45», "c/1", some 5⟩, rules := [{ kind := .prohibition, who := "Person in Charge of towing vessel", what := "place open hopper type barge as lead barge in tow", exc := ["operating conditions make compliance impossible"], quote := "no such open hopper type barge" },
+        { kind := .duty, who := "Person in Charge of towing vessel", what := "place barges in protected positions within tow", exc := ["operating conditions make compliance impossible"], quote := "Such barges must be placed in" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.01-45», "c/2", some 6⟩, rules := [{ kind := .prohibition, who := "person", what := "move open hopper type barge from loading facility with water", exc := ["void spaces and bilges substantially water-free"], quote := "No such open hopper type barge" },
+        { kind := .duty, who := "Person in Charge of towing vessel", what := "conduct periodic inspections and necessary pumping for water-free condition", quote := "Periodic inspections and necessary pumping must" },
+        { kind := .duty, who := "Person in Charge of towing vessel", what := "close and secure all hatch covers and closure devices", exc := ["necessary for inspection or pumping"], quote := "all hatch covers and other hull" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.01-45», "c/3", some 7⟩, rules := [{ kind := .duty, who := "Person in Charge of towing vessel", what := "control speed to ensure protection against diving and swamping", cond := ["open hopper barge in exposed position in tow"], quote := "responsibility of the Person in Charge" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.01-45», "d", some 8⟩, rules := [{ kind := .duty, who := "shipper or barge owner", what := "display additional placards/signs in at least 4 specified locations", when := "specified cargoes carried in any form", amt := "4 locations", quote := "placards or signs must be displayed" },
+        { kind := .duty, who := "shipper or barge owner", what := "maintain placards or signs while barge in temporary storage", quote := "including maintenance of them while such" },
+        { kind := .duty, who := "Person in Charge of towing vessel", what := "maintain placards or signs while barge in transit", quote := "responsible for the continued maintenance of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s35_01_5 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.01-5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.01-5», "", none⟩, rules := [{ kind := .duty, who := "Master and Chief Engineer", what := "see that tankship and crew quarters are kept sanitary", quote := "duty of the Master and Chief" }] }],
+    worded := [none] }
+
+noncomputable def c_s35_01_50 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.01-50»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.01-50», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.01-50», "a/1", some 1⟩, rules := [{ kind := .effect, who := "requirements of this section", what := "apply to tank barges carrying listed flammable liquids", quote := "Flammable liquids having a Reid vapor" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.01-50», "a/2", some 2⟩, rules := [{ kind := .effect, who := "requirements of this section", what := "apply to tank barges carrying liquefied flammable gases", quote := "Liquefied flammable gases (part 38" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.01-50», "b", some 3⟩, rules := [{ kind := .exemption, who := "tank barge constructed/modified under subpart 32.63", what := "exempt from § 35.01-45", refs := [⟨UsLaw.Cfr.T46.«s35.01-45», "", none⟩], quote := "exempt from the provisions of § 35.01-45" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.01-50», "c", some 4⟩, rules := [{ kind := .duty, who := "Person in Charge of towing vessel", what := "control speed to prevent diving and swamping of lead barges", cond := ["necessary to operate box/square-end barges as lead"], quote := "Person in Charge of the towing" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.01-50», "d", some 5⟩, rules := [{ kind := .duty, who := "tank barge", what := "operate in conformance with section while carrying specified bulk cargoes", exc := ["barge is empty and gas-freed"], quote := "must be operated in conformance with" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.01-50», "e", some 6⟩, rules := [{ kind := .prohibition, who := "person", what := "move barge from loading facility unless bilges and voids water-free", exc := ["bilges and void spaces substantially free of water"], quote := "Barges must not be moved from" },
+        { kind := .duty, who := "person", what := "conduct periodic inspections and pumping for water-free condition", quote := "Periodic inspections and necessary pumping must" },
+        { kind := .duty, who := "person", what := "close and secure hatch covers and closure devices at all times", exc := ["considered necessary for inspection or pumping"], quote := "all hatch covers and other hull" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.01-50», "f", some 7⟩, rules := [{ kind := .duty, who := "person", what := "maintain constant surveillance over the tank barge", when := "tanks contain described dangerous cargoes", refs := [⟨UsLaw.Cfr.T46.«s35.01-50», "a", some 0⟩], quote := "barge must be under constant surveillance" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.01-50», "f/1", some 8⟩, rules := [{ kind := .duty, who := "towing vessel", what := "maintain strict watch of unmanned barge in tow while underway", when := "while underway", quote := "strict watch of each unmanned barge" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.01-50», "f/2", some 9⟩, rules := [{ kind := .prohibition, who := "towing vessel", what := "leave unmanned barges unattended", quote := "towing vessel engaged in transporting such" },
+        { kind := .duty, who := "watchman", what := "observe moored barge not gas free and keep unauthorized persons off", cond := ["barge is moored, but not gas free"], quote := "must be under the observation of" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.01-50», "g", some 10⟩, rules := [{ kind := .duty, who := "owner, operator, Master, or Person in Charge", what := "provide required persons while towed and during cargo transfer", refs := [⟨UsLaw.Cfr.T46.«s31.15-5», "", none⟩, ⟨UsLaw.Cfr.T46.«s35.35-1», "", none⟩], quote := "ensure that, while the barge is" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s35_01_55 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.01-55»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.01-55», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.01-55», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Master", what := "keep pilot boarding equipment clean and in good working order", quote := "equipment must be kept clean and" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.01-55», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Master", what := "replace damaged ladder step or spreader step in kind before use", quote := "Each damaged step or spreader step" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.01-55», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.01-55», "b/1", some 4⟩, rules := [{ kind := .duty, who := "Master", what := "ensure only approved pilot boarding equipment is used", quote := "Only approved pilot boarding equipment may" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.01-55», "b/2", some 5⟩, rules := [{ kind := .duty, who := "Master", what := "ensure boarding equipment rests against hull clear of discharges", quote := "pilot boarding equipment must rest firmly" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.01-55», "b/3", some 6⟩, rules := [{ kind := .duty, who := "Master", what := "ensure man ropes, safety line, lifebuoy and light are available", quote := "Two man ropes, a safety line" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.01-55», "b/4", some 7⟩, rules := [{ kind := .duty, who := "Master", what := "ensure deck officer supervises rigging and embarkation/debarkation in person", quote := "must be supervised in person by" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.01-55», "b/5", some 8⟩, rules := [{ kind := .duty, who := "Master", what := "adequately light equipment over side and access point during night", when := "during night operations", quote := "Both the equipment over the side" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.01-55», "b/6", some 9⟩, rules := [{ kind := .duty, who := "Master", what := "keep pilot ladder on deck adjacent to hoist and available", cond := ["pilot hoist is used"], quote := "pilot ladder must be kept on" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
 
-noncomputable def c_s164_023_9 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.023-9»,
+noncomputable def c_s35_01_60 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.01-60»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.023-9», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "submit product sample consisting of at least one unit of put-up", refs := [⟨UsLaw.Cfr.T46.«s164.019-7», "c/4", some 17⟩], quote := "A product sample submitted for acceptance as" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s35.01-60», "", none⟩, rules := [{ kind := .duty, who := "Master and Pilot", what := "exclude persons not connected with navigation while underway", when := "while underway", quote := "Masters and Pilots must exclude from" },
+        { kind := .permission, who := "Master or Pilot", what := "allow specified officers and officials in pilothouse or bridge", quote := "may be allowed in the pilothouse" }] }],
     worded := [none] }
 
-noncomputable def c_s164_105_1 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.105-1»,
+noncomputable def c_s35_03_1 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.03-1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.105-1», "", none⟩, rules := [{ kind := .purpose, who := "Coast Guard", what := "prescribe approval requirements for deck assemblies (A-60) for SOLAS vessels", quote := "This subpart prescribes requirements for approval" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T46.«s35.03-1», "a", some 0⟩, rules := [{ kind := .effect, who := "subpart 35.03", what := "apply to all tank vessels", quote := "Provisions of this subpart shall apply" }] }],
+    worded := [some 0] }
 
-noncomputable def c_s164_105_2 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.105-2»,
+noncomputable def c_s35_03_10 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.03-10»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.105-2», "a", some 0⟩, rules := [{ kind := .procedure, who := "Coast Guard", what := "incorporate approved material by reference into subpart under 5 U.S.C. 552(a)", refs := [⟨UsLaw.Cfr.T46.«s164.105-2», "b", some 1⟩], quote := "Certain material is incorporated by reference into" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.105-2», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.105-2», "b/1", some 2⟩, rules := [{ kind := .effect, who := "2010 FTP Code", what := "is approved for IBR for § 164.105-3(a)", refs := [⟨UsLaw.Cfr.T46.«s164.105-3», "a", some 0⟩], quote := "2010 FTP Code, International Code for" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.105-2», "b/2", some 3⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T46.«s35.03-10», "a", some 0⟩, rules := [{ kind := .permission, who := "tank vessel", what := "carry approved buoyant work vests as safety apparel", quote := "may be carried aboard tank vessels" },
+        { kind := .duty, who := "crew member", what := "use work vests under supervision of designated officers", when := "working near or over water", quote := "shall be used under the supervision" },
+        { kind := .prohibition, who := "tank vessel operator", what := "accept work vests in lieu of approved life preservers", quote := "shall not be accepted in lieu" },
+        { kind := .prohibition, who := "tank vessel operator", what := "substitute work vests for life preservers during drills", quote := "shall not be substituted for" }] }],
+    worded := [some 0] }
 
-noncomputable def c_s164_105_3 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.105-3»,
+noncomputable def c_s35_03_15 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.03-15»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.105-3», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "test deck assembly for non-combustibility and fire resistance under FTP Code", refs := [⟨UsLaw.Cfr.T46.«s164.105-2», "", none⟩], quote := "Each deck assembly submitted for type" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.105-3», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "have all testing and inspections performed by accepted independent laboratory", quote := "All testing and inspections required by this" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.105-3», "c", some 2⟩, rules := [{ kind := .duty, who := "independent laboratory", what := "perform initial factory inspection to select specimens and establish production consistency factors", quote := "The independent laboratory must perform an initial" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.105-3», "d", some 3⟩, rules := [{ kind := .duty, who := "independent laboratory", what := "perform annual production inspections in accordance with subpart 159.007", when := "at least annually", quote := "Production inspections must be performed by the" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.105-3», "e", some 4⟩, rules := [{ kind := .duty, who := "independent laboratory", what := "prepare inspection procedures and fire test report and furnish manufacturer three copies", amt := "3 copies", quote := "The independent laboratory must prepare production" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.105-3», "f", some 5⟩, rules := [{ kind := .duty, who := "shipper", what := "ship approved materials in packaging clearly marked with approval and product details", quote := "Materials approved under this subpart must be" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s164_105_4 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.105-4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.105-4», "a", some 0⟩, rules := [{ kind := .procedure, who := "manufacturer", what := "submit written notice describing product and intended uses", quote := "should submit a written notice to" },
-        { kind := .duty, who := "Commandant", what := "evaluate information and notify manufacturer of suitability for testing", quote := "Commandant will evaluate this information" },
-        { kind := .procedure, who := "manufacturer", what := "contract directly with accepted independent laboratory for tests", quote := "should then contract directly with" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.105-4», "b", some 1⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit written or electronic type approval request with required information", quote := "manufacturer must submit either a written" },
-        { kind := .duty, who := "Commandant", what := "determine whether product is acceptable for type approval", quote := "Commandant determines whether or not" },
-        { kind := .duty, who := "Commandant", what := "issue 5-year type approval certificate", cond := ["product is determined acceptable"], amt := "5 years", quote := "certificate valid for a 5-year" },
-        { kind := .duty, who := "Commandant", what := "notify manufacturer of reasons why product not accepted", exc := ["product is determined acceptable"], quote := "manufacturer will be notified of" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s35.03-15», "a", some 0⟩, rules := [{ kind := .duty, who := "tank vessel operator", what := "stow approved buoyant work vests separately from life preservers", quote := "shall be stowed separately from" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.03-15», "b", some 1⟩, rules := [{ kind := .duty, who := "tank vessel operator", what := "locate work vest stowage to avoid confusion with life preservers", quote := "not to be easily confused" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s164_106_1 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.106-1»,
+noncomputable def c_s35_03_20 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.03-20»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.106-1», "", none⟩, rules := [{ kind := .purpose, who := "Coast Guard", what := "prescribe requirements for approval of primary deck coverings", quote := "prescribes requirements for approval of" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s35.03-20», "a", some 0⟩, rules := [{ kind := .duty, who := "marine inspector", what := "examine each work vest to determine serviceability", quote := "subject to examination by a marine" },
+        { kind := .permission, who := "tank vessel operator", what := "continue satisfactory work vest in service", cond := ["found to be satisfactory"], quote := "may be continued in service" },
+        { kind := .prohibition, who := "marine inspector", what := "stamp work vest with Coast Guard stamp", quote := "shall not be stamped by a" },
+        { kind := .duty, who := "tank vessel operator", what := "remove work vest from vessel", cond := ["not in serviceable condition"], quote := "shall be removed from the vessel" },
+        { kind := .duty, who := "tank vessel operator", what := "destroy work vest beyond repair before marine inspector", cond := ["work vest is beyond repair"], quote := "shall be destroyed or mutilated" }] }],
+    worded := [some 0] }
+
+noncomputable def c_s35_03_25 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.03-25»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.03-25», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.03-25», "a/1", some 1⟩, rules := [{ kind := .duty, who := "tank vessel operator", what := "use, stow, and maintain hybrid PFDs per manual and markings", quote := "Used, stowed, and maintained in" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.03-25», "a/2", some 2⟩, rules := [{ kind := .duty, who := "tank vessel operator", what := "carry hybrid PFDs of same design and operation", quote := "Of the same or similar design" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s35_03_5 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.03-5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.03-5», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.03-5», "a/1", some 1⟩, rules := [{ kind := .effect, who := "buoyant work vest carried under permissive authority", what := "approved under Subpart 160.053", quote := "Each buoyant work vest carried" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.03-5», "a/2", some 2⟩, rules := [{ kind := .effect, who := "buoyant work vest carried under permissive authority", what := "approved under Subpart 160.077 as commercial hybrid PFD", quote := "as a commercial hybrid PFD" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s35_05_1 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.05-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.05-1», "", none⟩, rules := [{ kind := .prohibition, who := "U.S. tankship", what := "navigate without complement of officers and crew in inspection certificate", quote := "No tankship of the United States" }] }],
     worded := [none] }
 
-noncomputable def c_s164_106_2 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.106-2»,
+noncomputable def c_s35_05_15 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.05-15»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.106-2», "a", some 0⟩, rules := [{ kind := .procedure, who := "Coast Guard", what := "incorporate approved material by reference", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "Certain material is incorporated by reference" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.106-2», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.106-2», "b/1", some 2⟩, rules := [{ kind := .effect, who := "2010 FTP Code", what := "incorporate 2010 FTP Code by reference", refs := [⟨UsLaw.Cfr.T46.«s164.106-3», "a", some 0⟩], quote := "IBR approved for § 164.106-3(a)" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.106-2», "b/2", some 3⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T46.«s35.05-15», "a", some 0⟩, rules := [{ kind := .duty, who := "crew of manned tank vessel", what := "ensure at least one crew member remains on board", exc := ["vessel is gas free", "dock provides watchman service"], quote := "must be on board at all" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.05-15», "b/1", some 2⟩, rules := [{ kind := .duty, who := "owner, operator, Master, Person in Charge", what := "monitor security and integrity of unmanned towed tank barge", quote := "responsible for monitoring the security and" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.05-15», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "owner, operator, Master, Person in Charge", what := "ensure added tank barge openings secured, scuppers clear, no leaks", quote := "Ensuring that any tank barge added" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.05-15», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "owner, operator, Master, Person in Charge", what := "ensure every tank barge is properly secured within tow", quote := "properly secured within the tow" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.05-15», "b/1/iii", some 5⟩, rules := [{ kind := .duty, who := "owner, operator, Master, Person in Charge", what := "ensure periodic checks for cargo and water leaks", quote := "periodic checks are made of every" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.05-15», "b/1/iv", some 6⟩, rules := [{ kind := .duty, who := "owner, operator, Master, Person in Charge", what := "know cargo, hazards, and leak procedures for towed barge", quote := "Knowing the cargo of every tank" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.05-15», "b/1/v", some 7⟩, rules := [{ kind := .duty, who := "owner, operator, Master, Person in Charge", what := "ensure crew knows cargo, hazards, and leak procedures", quote := "crew of the vessel know the" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.05-15», "b/1/vi", some 8⟩, rules := [{ kind := .duty, who := "owner, operator, Master, Person in Charge", what := "report water leaks from towed tank barge to Coast Guard", refs := [⟨UsLaw.Cfr.T33.«s151.15», "", none⟩], quote := "Reporting to the Coast Guard any" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.05-15», "b/1/vii", some 9⟩, rules := [{ kind := .duty, who := "owner, operator, Master, Person in Charge", what := "ensure safety precautions followed and no hazardous activity occurs", quote := "follow the proper safety precautions for" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.05-15», "b/2", some 10⟩, rules := [{ kind := .duty, who := "moored barge operator", what := "keep moored barge with oil under responsible surveillance", cond := ["contains more oil than clingage"], quote := "must be kept under surveillance by" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.05-15», "b/3", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.05-15», "b/3/i", some 12⟩, rules := [{ kind := .duty, who := "moored barge operator", what := "keep moored barge without oil under surveillance", cond := ["moored, contains no oil, not gas free"], quote := "must be maintained under surveillance as" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.05-15», "b/3/ii", some 13⟩, rules := [{ kind := .duty, who := "moored barge operator", what := "mark tank hatches Danger—Keep Out and dog hatch covers", cond := ["moored, contains no oil, not gas free"], amt := ">= 3 inch lettering", quote := "All cargo tank hatches must be" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 
-noncomputable def c_s164_106_3 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.106-3»,
+noncomputable def c_s35_05_20 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.05-20»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.106-3», "a", some 0⟩, rules := [{ kind := .duty, who := "manufacturer", what := "test primary deck covering under FTP Code Part 5 and Part 2", refs := [⟨UsLaw.Cfr.T46.«s164.106-2», "", none⟩], quote := "must be tested in accordance with" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.106-3», "b", some 1⟩, rules := [{ kind := .duty, who := "independent laboratory", what := "perform all testing and inspections under subpart 159.010", quote := "must be performed by an independent" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.106-3», "c", some 2⟩, rules := [{ kind := .duty, who := "independent laboratory", what := "perform initial factory inspection to select specimens and establish parameters", quote := "must perform an initial factory inspection" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.106-3», "d", some 3⟩, rules := [{ kind := .duty, who := "independent laboratory", what := "perform production inspections at least annually under subpart 159.007", quote := "Production inspections must be performed" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.106-3», "e", some 4⟩, rules := [{ kind := .duty, who := "independent laboratory", what := "prepare procedures and fire test report and furnish three copies", amt := "3 copies", quote := "must prepare production inspection procedures" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.106-3», "f", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "ship approved materials in packaging clearly marked with specified details", quote := "must be shipped in packaging that" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s164_106_4 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.106-4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.106-4», "a", some 0⟩, rules := [{ kind := .procedure, who := "manufacturer", what := "submit written notice describing product and intended uses", quote := "should submit a written notice to" },
-        { kind := .duty, who := "Commandant", what := "evaluate information and notify manufacturer of suitability for testing", quote := "Commandant will evaluate this information" },
-        { kind := .procedure, who := "manufacturer", what := "contract directly with accepted independent laboratory for tests", quote := "should then contract directly with" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.106-4», "b", some 1⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit written or electronic type approval request with required information", quote := "manufacturer must submit either a written" },
-        { kind := .duty, who := "Commandant", what := "determine whether product is acceptable for type approval", quote := "Commandant determines whether or not" },
-        { kind := .duty, who := "Commandant", what := "issue 5-year type approval certificate", cond := ["product is determined acceptable"], amt := "5 years", quote := "certificate valid for a 5-year" },
-        { kind := .duty, who := "Commandant", what := "notify manufacturer of reasons why product not accepted", exc := ["product is determined acceptable"], quote := "manufacturer will be notified of" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s164_107_1 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.107-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.107-1», "", none⟩, rules := [{ kind := .purpose, who := "Coast Guard", what := "prescribe requirements for approval of structural insulation", quote := "prescribes requirements for approval of" },
-        { kind := .permission, who := "person", what := "use approved products in place of products meeting § 164.007", quote := "may be used in place of" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s35.05-20», "", none⟩, rules := [{ kind := .prohibition, who := "tank vessel employer", what := "engage person known to be incapable of performing duties", quote := "No person shall be engaged as" }] }],
     worded := [none] }
 
-noncomputable def c_s164_107_2 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.107-2»,
+noncomputable def c_s35_05_25 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.05-25»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.107-2», "a", some 0⟩, rules := [{ kind := .procedure, who := "Coast Guard", what := "incorporate approved material by reference", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "Certain material is incorporated by reference" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.107-2», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.107-2», "b/1", some 2⟩, rules := [{ kind := .effect, who := "2010 FTP Code", what := "incorporate 2010 FTP Code by reference", refs := [⟨UsLaw.Cfr.T46.«s164.107-3», "a", some 0⟩], quote := "IBR approved for § 164.107-3(a)" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.107-2», "b/2", some 3⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s164_107_3 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.107-3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.107-3», "a", some 0⟩, rules := [{ kind := .duty, who := "manufacturer", what := "test structural insulation under FTP Code Part 1 and Part 3", refs := [⟨UsLaw.Cfr.T46.«s164.107-2», "", none⟩], quote := "must be tested in accordance with" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.107-3», "b", some 1⟩, rules := [{ kind := .duty, who := "independent laboratory", what := "perform all testing and inspections under subpart 159.010", quote := "must be performed by an independent" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.107-3», "c", some 2⟩, rules := [{ kind := .duty, who := "independent laboratory", what := "perform initial factory inspection to select specimens and establish parameters", quote := "must perform an initial factory inspection" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.107-3», "d", some 3⟩, rules := [{ kind := .duty, who := "independent laboratory", what := "perform production inspections at least annually under subpart 159.007", quote := "Production inspections must be performed" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.107-3», "e", some 4⟩, rules := [{ kind := .duty, who := "independent laboratory", what := "prepare procedures and fire test report and furnish three copies", amt := "3 copies", quote := "must prepare production inspection procedures" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.107-3», "f", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "ship approved materials in packaging clearly marked with specified details", quote := "must be shipped in packaging that" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s164_107_4 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.107-4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.107-4», "a", some 0⟩, rules := [{ kind := .procedure, who := "manufacturer", what := "submit written notice describing product and intended uses", quote := "should submit a written notice to" },
-        { kind := .duty, who := "Commandant", what := "evaluate information and notify manufacturer of suitability for testing", quote := "Commandant will evaluate this information" },
-        { kind := .procedure, who := "manufacturer", what := "contract directly with accepted independent laboratory for tests", quote := "should then contract directly with" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.107-4», "b", some 1⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit written or electronic type approval request with required information", quote := "manufacturer must submit either a written" },
-        { kind := .duty, who := "Commandant", what := "determine whether product is acceptable for type approval", quote := "Commandant determines whether or not" },
-        { kind := .duty, who := "Commandant", what := "issue 5-year type approval certificate", cond := ["product is determined acceptable"], amt := "5 years", quote := "certificate valid for a 5-year" },
-        { kind := .duty, who := "Commandant", what := "notify manufacturer of reasons why product not accepted", exc := ["product is determined acceptable"], quote := "manufacturer will be notified of" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s35.05-25», "a", some 0⟩, rules := [{ kind := .prohibition, who := "individual in charge of tank vessel", what := "allow intoxicated or unfit ill person to perform service", quote := "shall be allowed to perform such" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.05-25», "b", some 1⟩, rules := [{ kind := .prohibition, who := "tank vessel crew", what := "board vessel loading Grade A, B, or C cargo intoxicated without escort", cond := ["loading Grade A, B, or C bulk cargo"], quote := "not be permitted to board the" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s164_108_1 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.108-1»,
+noncomputable def c_s35_07_1 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.07-1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.108-1», "", none⟩, rules := [{ kind := .purpose, who := "Coast Guard", what := "prescribe requirements for approval of bulkheads", quote := "prescribes requirements for approval of" },
-        { kind := .permission, who := "person", what := "use approved products in place of products meeting § 164.008", quote := "may be used in place of" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s35.07-1», "", none⟩, rules := [{ kind := .effect, who := "provisions of subpart", what := "apply to all tank vessels", exc := ["specifically noted otherwise"], quote := "apply to all tank vessels" }] }],
     worded := [none] }
 
-noncomputable def c_s164_108_2 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.108-2»,
+noncomputable def c_s35_07_10 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.07-10»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.108-2», "a", some 0⟩, rules := [{ kind := .procedure, who := "Coast Guard", what := "incorporate approved material by reference", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "Certain material is incorporated by reference" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.108-2», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.108-2», "b/1", some 2⟩, rules := [{ kind := .effect, who := "2010 FTP Code", what := "incorporate 2010 FTP Code by reference", refs := [⟨UsLaw.Cfr.T46.«s164.108-3», "a", some 0⟩], quote := "IBR approved for § 164.108-3(a)" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.108-2», "b/2", some 3⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T46.«s35.07-10», "a", some 0⟩, rules := [{ kind := .duty, who := "Master or Person in Charge", what := "enter required actions and observations into logbook or records", quote := "shall be entered in the Official" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.07-10», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.07-10», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Master of tankship", what := "log onboard training, musters, and drills", quote := "Onboard training, musters, and drills" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.07-10», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Master of tankship", what := "log draft and load line marks", cond := ["150 gross tons and over"], when := "prior to leaving port", refs := [⟨UsLaw.Cfr.T46.«s35.20-5», "", none⟩], quote := "Draft and load line marks. For" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.07-10», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Master of tankship", what := "log verification of vessel compliance with stability requirements", when := "after loading and prior to departure", refs := [⟨UsLaw.Cfr.T46.«s35.20-7», "", none⟩], quote := "Verification of vessel compliance with applicable" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.07-10», "b/4", some 5⟩, rules := [{ kind := .duty, who := "Master of tankship", what := "log steering gear tests", when := "prior to departure or weekly", refs := [⟨UsLaw.Cfr.T46.«s35.20-10», "", none⟩], quote := "Steering gear tests. Prior to departure" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.07-10», "b/5", some 6⟩, rules := [{ kind := .duty, who := "Master of tankship", what := "log fuel oil data upon receipt of fuel oil", when := "upon receipt of fuel oil", refs := [⟨UsLaw.Cfr.T46.«s35.25-10», "", none⟩], quote := "Fuel oil data. Upon receipt of" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.07-10», "b/6", some 7⟩, rules := [{ kind := .duty, who := "Master of tankship", what := "log firefighting equipment inspections and tests annually", when := "once every year", refs := [⟨UsLaw.Cfr.T46.«s31.10-18», "", none⟩], quote := "Inspections and tests of firefighting equipment" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.07-10», "b/7", some 8⟩, rules := [{ kind := .duty, who := "Master of tankship", what := "log operation and inspection of emergency lighting and power", when := "once in each week navigated", refs := [⟨UsLaw.Cfr.T46.«s35.10-15», "", none⟩], quote := "Operation and inspection of the emergency" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.07-10», "b/8", some 9⟩, rules := [{ kind := .duty, who := "Master of tankship", what := "log cargo gear inspections at least once a month", when := "at least once a month", quote := "Cargo gear inspections: At least once" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.07-10», "c", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.07-10», "c/1", some 11⟩, rules := [{ kind := .duty, who := "tank barge operator", what := "record firefighting equipment inspections and tests annually", when := "once every year", refs := [⟨UsLaw.Cfr.T46.«s31.10-18», "", none⟩], quote := "Inspections and tests of firefighting equipment." }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.07-10», "c/2", some 12⟩, rules := [{ kind := .duty, who := "tank barge operator", what := "record draft and load line marks", cond := ["150 gross tons and over"], when := "prior to leaving port", quote := "Draft and load line marks. For" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.07-10», "c/3", some 13⟩, rules := [{ kind := .duty, who := "tank barge operator", what := "record cargo gear inspections at least once a month", when := "at least once a month", quote := "Cargo gear inspections: At least once" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.07-10», "c/4", some 14⟩, rules := [{ kind := .duty, who := "person", what := "enter verification of compliance with stability requirements", when := "after loading, prior to departure, necessary times", refs := [⟨UsLaw.Cfr.T46.«s35.20-7», "", none⟩], quote := "Verification of vessel compliance with applicable" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
 
-noncomputable def c_s164_108_3 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.108-3»,
+noncomputable def c_s35_07_5 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.07-5»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.108-3», "a", some 0⟩, rules := [{ kind := .duty, who := "manufacturer", what := "test bulkhead under FTP Code Part 1 and Part 3", refs := [⟨UsLaw.Cfr.T46.«s164.108-2», "", none⟩], quote := "must be tested in accordance with" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.108-3», "b", some 1⟩, rules := [{ kind := .duty, who := "independent laboratory", what := "perform all testing and inspections under subpart 159.010", quote := "must be performed by an independent" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.108-3», "c", some 2⟩, rules := [{ kind := .duty, who := "independent laboratory", what := "perform initial factory inspection to select specimens and establish parameters", quote := "must perform an initial factory inspection" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.108-3», "d", some 3⟩, rules := [{ kind := .duty, who := "independent laboratory", what := "perform production inspections at least annually under subpart 159.007", quote := "Production inspections must be performed" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.108-3», "e", some 4⟩, rules := [{ kind := .duty, who := "independent laboratory", what := "prepare procedures and fire test report and furnish three copies", amt := "3 copies", quote := "must prepare production inspection procedures" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.108-3», "f", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "ship approved materials in packaging clearly marked with specified details", quote := "must be shipped in packaging that" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s164_108_4 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.108-4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.108-4», "a", some 0⟩, rules := [{ kind := .procedure, who := "manufacturer", what := "submit written notice describing product and intended uses", quote := "should submit a written notice to" },
-        { kind := .duty, who := "Commandant", what := "evaluate information and notify manufacturer of suitability for testing", quote := "Commandant will evaluate this information" },
-        { kind := .procedure, who := "manufacturer", what := "contract directly with accepted independent laboratory for tests", quote := "should then contract directly with" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.108-4», "b", some 1⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit written or electronic type approval request with required information", quote := "manufacturer must submit either a written" },
-        { kind := .duty, who := "Commandant", what := "determine whether product is acceptable for type approval", quote := "Commandant determines whether or not" },
-        { kind := .duty, who := "Commandant", what := "issue 5-year type approval certificate", cond := ["product is determined acceptable"], amt := "5 years", quote := "certificate valid for a 5-year" },
-        { kind := .duty, who := "Commandant", what := "notify manufacturer of reasons why product not accepted", exc := ["product is determined acceptable"], quote := "manufacturer will be notified of" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s35.07-5», "a", some 0⟩, rules := [{ kind := .duty, who := "Master or Person in Charge", what := "maintain official logbook on form CG-706", cond := ["required by 46 U.S.C. 11301"], refs := [⟨UsLaw.Usc.T46.«s11301», "", none⟩], quote := "must maintain the logbook on form" },
+        { kind := .duty, who := "Master or Person in Charge", what := "file official logbook with Officer in Charge, Marine Inspection", cond := ["required by 46 U.S.C. 11301"], when := "voyage is completed", refs := [⟨UsLaw.Usc.T46.«s11301», "", none⟩], quote := "must file the logbook with the" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.07-5», "b", some 1⟩, rules := [{ kind := .duty, who := "Master or Person in Charge", what := "maintain unofficial logbook or record on board", exc := ["required to have official logbook"], refs := [⟨UsLaw.Usc.T46.«s11301», "", none⟩], quote := "must maintain, on board, an" },
+        { kind := .duty, who := "Master or Person in Charge", what := "keep unofficial logs available for marine inspector review for 1 year", when := "for 1 year after date", quote := "must be kept available for review" },
+        { kind := .duty, who := "Master or Person in Charge", what := "maintain separate firefighting equipment records with vessel logs", when := "for validity of certificate of inspection", quote := "Separate records of tests and inspections" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s164_109_1 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.109-1»,
+noncomputable def c_s35_08_1 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.08-1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.109-1», "", none⟩, rules := [{ kind := .purpose, who := "Coast Guard", what := "prescribe requirements for approval of non-combustible materials", quote := "prescribes requirements for approval of" },
-        { kind := .permission, who := "person", what := "use approved products in place of products meeting § 164.009", quote := "may be used in place of" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s35.08-1», "", none⟩, rules := [{ kind := .duty, who := "vessel operator", what := "post stability letter under transparent material in pilothouse", cond := ["stability letter issued"], refs := [⟨UsLaw.Cfr.T46.«s170.120», "", none⟩], quote := "must be posted under glass or" }] }],
     worded := [none] }
 
-noncomputable def c_s164_109_2 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.109-2»,
+noncomputable def c_s35_10_1 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.10-1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.109-2», "a", some 0⟩, rules := [{ kind := .procedure, who := "Coast Guard", what := "incorporate approved material by reference", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "Certain material is incorporated by reference" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.109-2», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.109-2», "b/1", some 2⟩, rules := [{ kind := .effect, who := "2010 FTP Code", what := "incorporate 2010 FTP Code by reference", refs := [⟨UsLaw.Cfr.T46.«s164.109-3», "a", some 0⟩], quote := "IBR approved for § 164.109-3(a)" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.109-2», "b/2", some 3⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s164_109_3 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.109-3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.109-3», "a", some 0⟩, rules := [{ kind := .duty, who := "manufacturer", what := "test non-combustible materials under FTP Code Annex 1 Part 1", refs := [⟨UsLaw.Cfr.T46.«s164.109-2», "", none⟩], quote := "must be tested in accordance with" },
-        { kind := .duty, who := "independent laboratory", what := "test five specimens", amt := "5 specimens", quote := "Five specimens must be tested" },
-        { kind := .exemption, who := "independent laboratory", what := "test need not last longer than 30 minutes", amt := "30 minutes", quote := "need not last longer than 30" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.109-3», "b", some 1⟩, rules := [{ kind := .duty, who := "independent laboratory", what := "perform all testing and inspections under subpart 159.010", quote := "must be performed by an independent" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.109-3», "c", some 2⟩, rules := [{ kind := .duty, who := "independent laboratory", what := "perform initial factory inspection to select specimens and establish parameters", quote := "must perform an initial factory inspection" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.109-3», "d", some 3⟩, rules := [{ kind := .duty, who := "independent laboratory", what := "perform production inspections at least annually under subpart 159.007", quote := "Production inspections must be performed" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.109-3», "e", some 4⟩, rules := [{ kind := .duty, who := "independent laboratory", what := "prepare procedures and fire test report and furnish three copies", amt := "3 copies", quote := "must prepare production inspection procedures" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.109-3», "f", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "ship approved materials in packaging clearly marked with specified details", quote := "must be shipped in packaging that" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s164_109_4 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.109-4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.109-4», "a", some 0⟩, rules := [{ kind := .procedure, who := "manufacturer", what := "submit written notice describing product and intended uses", quote := "should submit a written notice to" },
-        { kind := .duty, who := "Commandant", what := "evaluate information and notify manufacturer of suitability for testing", quote := "Commandant will evaluate this information" },
-        { kind := .procedure, who := "manufacturer", what := "contract directly with accepted independent laboratory for tests", quote := "should then contract directly with" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.109-4», "b", some 1⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit written or electronic type approval request with required information", quote := "manufacturer must submit either a written" },
-        { kind := .duty, who := "Commandant", what := "determine whether product is acceptable for type approval", quote := "Commandant determines whether or not" },
-        { kind := .duty, who := "Commandant", what := "issue 5-year type approval certificate", cond := ["product is determined acceptable"], amt := "5 years", quote := "certificate valid for a 5-year" },
-        { kind := .duty, who := "Commandant", what := "notify manufacturer of reasons why product not accepted", exc := ["product is determined acceptable"], quote := "manufacturer will be notified of" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s164_110_1 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.110-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.110-1», "", none⟩, rules := [{ kind := .purpose, who := "Coast Guard", what := "prescribe requirements for approval of continuous ceilings", quote := "prescribes requirements for approval of" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s35.10-1», "", none⟩, rules := [{ kind := .duty, who := "tankship operator", what := "conduct training, musters, and drills in accordance with subchapter W", quote := "must be in accordance with subchapter" }] }],
     worded := [none] }
 
-noncomputable def c_s164_110_2 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.110-2»,
+noncomputable def c_s35_10_15 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.10-15»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.110-2», "a", some 0⟩, rules := [{ kind := .procedure, who := "Coast Guard", what := "incorporate approved material by reference", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "Certain material is incorporated by reference" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.110-2», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.110-2», "b/1", some 2⟩, rules := [{ kind := .effect, who := "2010 FTP Code", what := "incorporate 2010 FTP Code by reference", refs := [⟨UsLaw.Cfr.T46.«s164.110-3», "a", some 0⟩], quote := "IBR approved for § 164.110-3(a)" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.110-2», "b/2", some 3⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s35.10-15», "a", some 0⟩, rules := [{ kind := .duty, who := "Master", what := "test and inspect emergency lighting and power systems weekly when navigated", when := "once in each week navigated", quote := "tested and inspected at least once" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.10-15», "b", some 1⟩, rules := [{ kind := .duty, who := "Master", what := "test emergency generators under load for at least 2 hours monthly", when := "once in each month navigated", amt := ">= 2 hours", quote := "tested under load for at least" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.10-15», "c", some 2⟩, rules := [{ kind := .duty, who := "Master", what := "test emergency storage batteries once every 6 months navigated", when := "once in each 6-month period", quote := "tested at least once in each" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.10-15», "d", some 3⟩, rules := [{ kind := .duty, who := "Master", what := "note test dates, condition, and performance in vessel logbook", quote := "must be noted in the vessel's" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s164_110_3 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.110-3»,
+noncomputable def c_s35_10_3 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.10-3»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.110-3», "a", some 0⟩, rules := [{ kind := .duty, who := "manufacturer", what := "test continuous ceilings under FTP Code Part 1 and Part 3", refs := [⟨UsLaw.Cfr.T46.«s164.110-2», "", none⟩], quote := "must be tested for non-combustibility" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.110-3», "b", some 1⟩, rules := [{ kind := .duty, who := "independent laboratory", what := "perform all testing and inspections under subpart 159.010", quote := "must be performed by an independent" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.110-3», "c", some 2⟩, rules := [{ kind := .duty, who := "independent laboratory", what := "perform initial factory inspection to select specimens and establish parameters", quote := "must perform an initial factory inspection" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.110-3», "d", some 3⟩, rules := [{ kind := .duty, who := "independent laboratory", what := "perform production inspections at least annually under subpart 159.007", quote := "Production inspections must be performed" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.110-3», "e", some 4⟩, rules := [{ kind := .duty, who := "independent laboratory", what := "prepare procedures and fire test report and furnish three copies", amt := "3 copies", quote := "must prepare production inspection procedures" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.110-3», "f", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "ship approved materials in packaging clearly marked with specified details", quote := "must be shipped in packaging that" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+      { loc := ⟨UsLaw.Cfr.T46.«s35.10-3», "", none⟩, rules := [{ kind := .duty, who := "self-propelled vessel or barge with sleeping accommodations for over six", what := "permanently exhibit general arrangement and watertight compartment plans", scope := "barges > 6 persons, self-propelled", quote := "shall have permanently exhibited for the" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.10-3», "a", some 0⟩, rules := [{ kind := .duty, who := "self-propelled vessel or barge with sleeping accommodations for over six", what := "exhibit general arrangement plans with required fire, access, and ventilation details", quote := "General arrangement plans showing for each" },
+        { kind := .permission, who := "Commandant", what := "allow general arrangement details in alternative medium on board", quote := "may be set out in any" },
+        { kind := .duty, who := "vessel operator", what := "use IMO resolution A.654(16) symbols for plans", cond := ["constructed on/after September 30, 1997 or redrawn"], refs := [⟨UsLaw.Cfr.T46.«s35.01-3», "", none⟩], quote := "symbols used to identify the aforementioned" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.10-3», "b", some 1⟩, rules := [{ kind := .duty, who := "self-propelled vessel or barge with sleeping accommodations for over six", what := "exhibit plans showing watertight compartments, closures, and list correction arrangements", quote := "Plans showing clearly for each deck" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.10-3», "c", some 2⟩, rules := [{ kind := .duty, who := "vessel operator", what := "keep plan information up to date and record changes promptly", quote := "information contained in the plans shall" }] }],
+    worded := [none, some 0, some 1, some 2] }
 
-noncomputable def c_s164_110_4 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.110-4»,
+noncomputable def c_s35_10_5 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.10-5»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.110-4», "a", some 0⟩, rules := [{ kind := .procedure, who := "manufacturer", what := "submit written notice describing product and intended uses", quote := "should submit a written notice to" },
-        { kind := .duty, who := "Commandant", what := "evaluate information and notify manufacturer of suitability for testing", quote := "Commandant will evaluate this information" },
-        { kind := .procedure, who := "manufacturer", what := "contract directly with accepted independent laboratory for tests", quote := "should then contract directly with" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.110-4», "b", some 1⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit written or electronic type approval request with required information", quote := "manufacturer must submit either a written" },
-        { kind := .duty, who := "Commandant", what := "determine whether product is acceptable for type approval", quote := "Commandant determines whether or not" },
-        { kind := .duty, who := "Commandant", what := "issue 5-year type approval certificate", cond := ["product is determined acceptable"], amt := "5 years", quote := "certificate valid for a 5-year" },
-        { kind := .duty, who := "Commandant", what := "notify manufacturer of reasons why product not accepted", exc := ["product is determined acceptable"], quote := "manufacturer will be notified of" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s164_111_1 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.111-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.111-1», "", none⟩, rules := [{ kind := .purpose, who := "Coast Guard", what := "prescribe approval requirements for draperies, curtains, and suspended textiles", quote := "prescribes requirements for approval of" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s35.10-5», "", none⟩, rules := [{ kind := .duty, who := "tankship operator", what := "comply with subchapter W for muster lists, signals, and manning", quote := "must be in accordance with subchapter" }] }],
     worded := [none] }
 
-noncomputable def c_s164_111_2 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.111-2»,
+noncomputable def c_s35_15_1 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.15-1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.111-2», "a", some 0⟩, rules := [{ kind := .procedure, who := "Coast Guard", what := "incorporate approved material by reference", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "Certain material is incorporated by reference" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.111-2», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.111-2», "b/1", some 2⟩, rules := [{ kind := .effect, who := "2010 FTP Code", what := "incorporate 2010 FTP Code by reference", refs := [⟨UsLaw.Cfr.T46.«s164.111-3», "a", some 0⟩], quote := "IBR approved for § 164.111-3(a)" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.111-2», "b/2", some 3⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s35.15-1», "", none⟩, rules := [{ kind := .duty, who := "tank vessel operator", what := "provide casualty notice and retain voyage records under part 4", quote := "requirements for providing notice and reporting" }] }],
+    worded := [none] }
+
+noncomputable def c_s35_20_1 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.20-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.20-1», "a", some 0⟩, rules := [{ kind := .duty, who := "licensed officer", what := "acquaint themselves with latest Notice to Mariners aids information", quote := "required to acquaint themselves with the" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.20-1», "b", some 1⟩, rules := [{ kind := .effect, who := "Local Notices to Mariners", what := "contain navigation safety announcements and information", quote := "contain announcements and information on changes" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.20-1», "c", some 2⟩, rules := [{ kind := .effect, who := "Weekly Notices to Mariners", what := "provide worldwide coverage navigation safety information", quote := "include changes in aids to navigation" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.20-1», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.20-1», "d/1", some 4⟩, rules := [{ kind := .duty, who := "vessel operator", what := "carry adequate and up-to-date charts for intended voyage", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.20-1», "d/2", some 5⟩, rules := [{ kind := .duty, who := "vessel operator", what := "carry adequate and up-to-date sailing directions", quote := "Sailing directions" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.20-1», "d/3", some 6⟩, rules := [{ kind := .duty, who := "vessel operator", what := "carry adequate and up-to-date coast pilots", quote := "Coast pilots" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.20-1», "d/4", some 7⟩, rules := [{ kind := .duty, who := "vessel operator", what := "carry adequate and up-to-date light lists", quote := "Light lists" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.20-1», "d/5", some 8⟩, rules := [{ kind := .duty, who := "vessel operator", what := "carry adequate and up-to-date notices to mariners", quote := "Notices to mariners" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.20-1», "d/6", some 9⟩, rules := [{ kind := .duty, who := "vessel operator", what := "carry adequate and up-to-date tide tables", quote := "Tide tables" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.20-1», "d/7", some 10⟩, rules := [{ kind := .duty, who := "vessel operator", what := "carry adequate and up-to-date current tables", quote := "Current tables" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.20-1», "d/8", some 11⟩, rules := [{ kind := .duty, who := "vessel operator", what := "carry all other necessary nautical publications", quote := "All other nautical publications necessary" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s35_20_10 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.20-10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.20-10», "", none⟩, rules := [{ kind := .duty, who := "licensed officer of tankship", what := "examine and test steering gear, whistle, and communications", when := "<= 12 hours before leaving port; or weekly", quote := "shall be examined and tested by" },
+        { kind := .duty, who := "Master of tankship", what := "record fact and time of steering test in ship's logbook", quote := "recorded in the ship's logbook" }] }],
+    worded := [none] }
+
+noncomputable def c_s35_20_20 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.20-20»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.20-20», "", none⟩, rules := [{ kind := .effect, who := "Master or officer in command", what := "not exonerated from neglect of proper lookout or seafarer precautions", quote := "Nothing in this part exonerates any" }] }],
+    worded := [none] }
+
+noncomputable def c_s35_20_30 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.20-30»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.20-30», "", none⟩, rules := [{ kind := .prohibition, who := "any person", what := "flash blinding light onto bridge or pilothouse of underway vessel", quote := "No person shall flash, or cause" }] }],
+    worded := [none] }
+
+noncomputable def c_s35_20_35 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.20-35»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.20-35», "", none⟩, rules := [{ kind := .prohibition, who := "any person", what := "unnecessarily sound vessel whistle within U.S. harbor limits", scope := "U.S. harbor limits", quote := "unnecessary sounding of a vessel's whistle" }] }],
+    worded := [none] }
+
+noncomputable def c_s35_20_40 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.20-40»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.20-40», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.20-40», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.20-40», "a/1", some 1⟩, rules := [{ kind := .duty, who := "tankship operator", what := "display turning circle diagram for full and half speed in pilothouse", scope := "ocean/coastwise tankship >= 1,600 gross tons", quote := "turning circle diagram to port and" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.20-40», "a/2", some 2⟩, rules := [{ kind := .duty, who := "tankship operator", what := "display stopping time and distance from full and half speed", scope := "ocean/coastwise tankship >= 1,600 gross tons", quote := "time and distance to stop the" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.20-40», "a/3", some 3⟩, rules := [{ kind := .duty, who := "tankship operator", what := "display table of shaft RPMs for fixed propeller vessels", cond := ["fitted with fixed propeller"], scope := "ocean/coastwise tankship >= 1,600 gross tons", quote := "table of shaft revolutions per minute" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.20-40», "a/4", some 4⟩, rules := [{ kind := .duty, who := "tankship operator", what := "display table of control settings for controllable pitch propeller vessels", cond := ["fitted with controllable pitch propeller"], scope := "ocean/coastwise tankship >= 1,600 gross tons", quote := "table of control settings for a" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.20-40», "a/5", some 5⟩, rules := [{ kind := .duty, who := "tankship operator", what := "display table of effective speeds for auxiliary maneuvering devices", cond := ["fitted with auxiliary maneuvering device"], scope := "ocean/coastwise tankship >= 1,600 gross tons", quote := "table of vessel speeds at which" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.20-40», "b", some 6⟩, rules := [{ kind := .duty, who := "tankship operator", what := "provide maneuvering information for normal load and ballast under specified conditions", scope := "ocean/coastwise tankship >= 1,600 gross tons", quote := "maneuvering information must be provided for" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.20-40», "b/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.20-40», "b/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.20-40», "b/3", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.20-40», "b/4", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.20-40», "c", some 11⟩, rules := [{ kind := .duty, who := "tankship operator", what := "display required warning statement at bottom of fact sheet", scope := "ocean/coastwise tankship >= 1,600 gross tons", quote := "following statement must appear: Warning The" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.20-40», "d", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.20-40», "d/1", some 13⟩, rules := [{ kind := .duty, who := "tankship operator", what := "verify fact sheet information six months after placing in service", when := "six months after placing in service", scope := "ocean/coastwise tankship >= 1,600 gross tons", quote := "Verified six months after the vessel" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.20-40», "d/2", some 14⟩, rules := [{ kind := .duty, who := "tankship operator", what := "modify information at six months and verify within three months", when := "six months after in service", scope := "ocean/coastwise tankship >= 1,600 gross tons", quote := "Modified six months after the vessel" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.20-40», "e", some 15⟩, rules := [{ kind := .permission, who := "tankship operator", what := "obtain fact sheet information from specified trials, tests, or models", scope := "ocean/coastwise tankship >= 1,600 gross tons", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.20-40», "e/1", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.20-40», "e/2", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.20-40», "e/3", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.20-40», "e/4", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.20-40», "e/5", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.20-40», "e/6", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.20-40», "f", some 22⟩, rules := [{ kind := .power, who := "Coast Guard", what := "specify fact sheet requirements for specialized craft case-by-case", quote := "will be specified on a case" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
+
+noncomputable def c_s35_20_45 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.20-45»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.20-45», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.20-45», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.20-45», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.20-45», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.20-45», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Master", what := "ensure immediate manual steering control can be established", when := "automatic pilot used in hazardous navigational situations", quote := "possible to immediately establish manual control" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.20-45», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Master", what := "ensure competent person is ready to take over steering control", when := "automatic pilot used in hazardous navigational situations", quote := "competent person is ready at all" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.20-45», "c/3", some 5⟩, rules := [{ kind := .duty, who := "Master", what := "ensure steering changeover is made by or supervised by watch officer", when := "automatic pilot used in hazardous navigational situations", quote := "changeover from automatic to manual steering" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s35_20_5 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.20-5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.20-5», "", none⟩, rules := [{ kind := .duty, who := "Master of every tankship", what := "enter maximum vessel draft in logbook whenever leaving port", when := "whenever leaving port", quote := "enter the maximum draft of the" }] }],
+    worded := [none] }
+
+noncomputable def c_s35_20_7 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.20-7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.20-7», "a", some 0⟩, rules := [{ kind := .duty, who := "Master or Person in Charge", what := "determine vessel complies with applicable stability requirements", exc := ["Certificate of Inspection carries non-stability draft restrictions"], when := "after loading and prior departure", quote := "must determine that the vessel complies" },
+        { kind := .prohibition, who := "Master or Person in Charge", what := "depart until vessel complies with applicable stability requirements", quote := "vessel may not depart until it" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.20-7», "b", some 1⟩, rules := [{ kind := .duty, who := "Master or Person in Charge", what := "determine vessel draft, trim, and stability as necessary", quote := "draft, trim, and stability must" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.20-7», "c", some 2⟩, rules := [{ kind := .duty, who := "Master or Person in Charge", what := "enter attestation verifying stability compliance in logbook", cond := ["logbook is required by § 35.07-5"], refs := [⟨UsLaw.Cfr.T46.«s35.07-5», "", none⟩], quote := "enter an attestation statement verifying that" },
+        { kind := .duty, who := "Master or Person in Charge", what := "retain stability calculations on board for duration of voyage", when := "for duration of voyage", quote := "calculations made in support of the" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.20-7», "d", some 3⟩, rules := [{ kind := .exemption, who := "tank barge operator", what := "stability verification", cond := ["draft restrictions for purposes other than stability"], quote := "Stability verification is not required for" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s164_111_3 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.111-3»,
+noncomputable def c_s35_25_1 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.25-1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.111-3», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "test submitted textiles under FTP Code Annex 1 Part 7", refs := [⟨UsLaw.Cfr.T46.«s164.111-2», "", none⟩], quote := "must be tested for qualities" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.111-3», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "have all testing and inspections performed by accepted independent laboratory", quote := "must be performed by an independent" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.111-3», "c", some 2⟩, rules := [{ kind := .duty, who := "independent laboratory", what := "perform initial factory inspection to select specimens and establish factors", quote := "must perform an initial factory inspection" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.111-3», "d", some 3⟩, rules := [{ kind := .duty, who := "independent laboratory", what := "perform production inspections at least annually under subpart 159.007", quote := "Production inspections must be performed" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.111-3», "e", some 4⟩, rules := [{ kind := .duty, who := "independent laboratory", what := "prepare procedures and report and furnish manufacturer three copies of each", when := "upon completion of required testing", quote := "must prepare production inspection procedures" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.111-3», "f", some 5⟩, rules := [{ kind := .duty, who := "shipper", what := "ship approved materials in packaging clearly marked with required details", quote := "must be shipped in packaging" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+      { loc := ⟨UsLaw.Cfr.T46.«s35.25-1», "", none⟩, rules := [{ kind := .duty, who := "engineer assuming charge of boilers", what := "examine boilers thoroughly forthwith", quote := "examine the same forthwith and thoroughly" },
+        { kind := .duty, who := "engineer assuming charge of boilers", what := "report bad condition to Master, owner, agent, and OCMI", cond := ["any part found in bad condition"], quote := "immediately report the facts to the" }] }],
+    worded := [none] }
 
-noncomputable def c_s164_111_4 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s164.111-4»,
+noncomputable def c_s35_25_10 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.25-10»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s164.111-4», "a", some 0⟩, rules := [{ kind := .procedure, who := "manufacturer", what := "submit written notice describing product and intended uses to Commandant", quote := "should submit a written notice" },
-        { kind := .duty, who := "Commandant", what := "evaluate information and notify manufacturer of product suitability for testing", quote := "The Commandant will evaluate this information" },
-        { kind := .procedure, who := "manufacturer", what := "contract directly with accepted independent laboratory for tests and inspections", quote := "should then contract directly with" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.111-4», "b", some 1⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit request for type approval with required details and documents", when := "upon completion of required testing", quote := "the manufacturer must submit either" },
-        { kind := .power, who := "Commandant", what := "determine whether product is acceptable for type approval", quote := "the Commandant determines whether or not" },
-        { kind := .effect, who := "product", what := "receive type approval certificate valid for 5-year period", cond := ["product is determined acceptable"], quote := "a type approval certificate valid" },
-        { kind := .duty, who := "Commandant", what := "notify manufacturer of reasons why product was not accepted", cond := ["product is not accepted"], quote := "the manufacturer will be notified" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s35.25-10», "a", some 0⟩, rules := [{ kind := .duty, who := "tankship operator", what := "use boiler fuel oil having flashpoint of at least 140 °F", amt := ">= 140 °F", refs := [⟨UsLaw.Cfr.T46.«s35.01-3», "", none⟩], quote := "flashpoint of not less than 140" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.25-10», "b", some 1⟩, rules := [{ kind := .duty, who := "Chief Engineer", what := "log fuel oil quantity, vendor, producer, and certified flashpoint", when := "on receipt of fuel oil", refs := [⟨UsLaw.Cfr.T46.«s35.01-3», "", none⟩], quote := "make an entry in the log" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.25-10», "c", some 2⟩, rules := [{ kind := .duty, who := "Chief Engineer", what := "draw and seal half-pint fuel oil sample and preserve until exhausted", when := "at time supply is received", amt := "0.5 pint", quote := "draw and seal at the time" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s35_25_15 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.25-15»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.25-15», "", none⟩, rules := [{ kind := .duty, who := "Chief Engineer", what := "ensure steam pressure does not exceed certificate of inspection limit", quote := "steam pressure is not carried in" },
+        { kind := .duty, who := "Chief Engineer", what := "ensure inspector-set safety valves are not tampered with or inoperative", quote := "safety valves, once set by the" }] }],
+    worded := [none] }
+
+noncomputable def c_s35_25_5 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.25-5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.25-5», "a", some 0⟩, rules := [{ kind := .duty, who := "Chief Engineer", what := "submit report covering repairs to OCMI before repairing boilers", when := "before making repairs", quote := "must submit a report covering the" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.25-5», "b", some 1⟩, rules := [{ kind := .duty, who := "Chief Engineer", what := "report accident or unsafe wear to OCMI immediately or upon arrival", when := "immediately or upon arrival at port", quote := "report must be made by the" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def all : List Coverage := [c_s163_003_17, c_s163_003_21, c_s163_003_25, c_s163_003_27, c_s164_003_1, c_s164_003_2, c_s164_003_3, c_s164_003_4, c_s164_003_5, c_s164_006_1, c_s164_006_2, c_s164_006_3, c_s164_006_4, c_s164_006_5, c_s164_006_6, c_s164_007_1, c_s164_007_10, c_s164_007_2, c_s164_007_3, c_s164_007_4, c_s164_007_5, c_s164_007_6, c_s164_007_7, c_s164_007_8, c_s164_007_9, c_s164_008_1, c_s164_008_2, c_s164_008_3, c_s164_008_4, c_s164_008_5, c_s164_008_6, c_s164_008_7, c_s164_008_8, c_s164_009_1, c_s164_009_11, c_s164_009_13, c_s164_009_15, c_s164_009_17, c_s164_009_19, c_s164_009_21, c_s164_009_23, c_s164_009_25, c_s164_009_26, c_s164_009_3, c_s164_009_7, c_s164_009_9, c_s164_012_1, c_s164_012_10, c_s164_012_11, c_s164_012_12, c_s164_012_13, c_s164_012_14, c_s164_012_15, c_s164_012_16, c_s164_012_5, c_s164_013_1, c_s164_013_2, c_s164_013_3, c_s164_013_4, c_s164_013_5, c_s164_013_6, c_s164_013_7, c_s164_015_1, c_s164_015_2, c_s164_015_3, c_s164_015_4, c_s164_015_5, c_s164_018_1, c_s164_018_11, c_s164_018_13, c_s164_018_3, c_s164_018_5, c_s164_018_7, c_s164_018_9, c_s164_019_1, c_s164_019_11, c_s164_019_13, c_s164_019_15, c_s164_019_17, c_s164_019_3, c_s164_019_4, c_s164_019_5, c_s164_019_7, c_s164_019_9, c_s164_023_1, c_s164_023_11, c_s164_023_13, c_s164_023_15, c_s164_023_3, c_s164_023_5, c_s164_023_7, c_s164_023_9, c_s164_105_1, c_s164_105_2, c_s164_105_3, c_s164_105_4, c_s164_106_1, c_s164_106_2, c_s164_106_3, c_s164_106_4, c_s164_107_1, c_s164_107_2, c_s164_107_3, c_s164_107_4, c_s164_108_1, c_s164_108_2, c_s164_108_3, c_s164_108_4, c_s164_109_1, c_s164_109_2, c_s164_109_3, c_s164_109_4, c_s164_110_1, c_s164_110_2, c_s164_110_3, c_s164_110_4, c_s164_111_1, c_s164_111_2, c_s164_111_3, c_s164_111_4]
+noncomputable def c_s35_30_1 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.30-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.30-1», "a", some 0⟩, rules := [{ kind := .duty, who := "tank vessel operator", what := "display red signal visible on all sides during dock transfer", when := "during bulk cargo transfer at dock", quote := "red signal (flag by day and" },
+        { kind := .duty, who := "tank vessel operator", what := "display red flag while transferring bulk cargo at anchor", when := "transferring bulk cargo at anchor", quote := "red flag only shall be displayed" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.30-1», "b", some 1⟩, rules := [{ kind := .duty, who := "tank vessel operator", what := "display warning sign at gangway while moored or anchored", exc := ["vessel is empty and gas-freed"], amt := ">= 2 inches high", quote := "sign shall be displayed to warn" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.30-1», "c", some 2⟩, rules := [{ kind := .duty, who := "tank vessel operator", what := "place warning sign in radio room against radio use during liquid transfer", exc := ["permitted by senior deck officer"], quote := "sign shall be placed in radio" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.30-1», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.30-1», "e", some 4⟩, rules := [{ kind := .effect, who := "tank barge operator", what := "refer to § 35.01-45 for open hopper barge placard requirements", refs := [⟨UsLaw.Cfr.T46.«s35.01-45», "", none⟩], quote := "Additional placards or signs required in" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s35_30_10 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.30-10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.30-10», "", none⟩, rules := [{ kind := .prohibition, who := "any person", what := "open cargo tank hatches, ullage holes, or Butterworth plates", exc := ["with flame screens", "under senior crew supervision", "tank is gas free"], quote := "No cargo tank hatches, ullage holes" }] }],
+    worded := [none] }
+
+noncomputable def c_s35_30_15 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.30-15»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.30-15», "a", some 0⟩, rules := [{ kind := .effect, who := "this section", what := "applies only to United States flag vessels", quote := "apply only to United States flag" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.30-15», "b", some 1⟩, rules := [{ kind := .duty, who := "manned tank barge and tankship operators", what := "provide combustible gas indicator suitable for cargo carried", refs := [⟨UsLaw.Cfr.T46.«s35.30-15», "a", some 0⟩], quote := "shall be provided with a combustible" },
+        { kind := .effect, who := "combustible gas indicator", what := "meets requirement if labeled by UL, Factory Mutual, or acceptable body", refs := [⟨UsLaw.Cfr.T46.«s35.30-15», "a", some 0⟩], quote := "will be accepted as meeting this" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s35_30_20 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.30-20»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.30-20», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.30-20», "a/1", some 1⟩, rules := [{ kind := .duty, who := "tankship operator", what := "provide two emergency outfits in widely separated accessible locations", when := "on international voyage", amt := "2 outfits", quote := "Two emergency outfits, stored for use" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.30-20», "a/2", some 2⟩, rules := [{ kind := .duty, who := "tankship operator", what := "provide two emergency outfits in widely separated accessible locations", cond := ["over 1,000 gross tons"], amt := "2 outfits", quote := "Two emergency outfits, stored for use" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.30-20», "a/3", some 3⟩, rules := [{ kind := .duty, who := "tankship operator", what := "provide two emergency outfits in widely separated accessible locations", cond := ["cargo tank depth exceeds 15 feet"], amt := "2 outfits", quote := "Two emergency outfits, stored for use" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.30-20», "b", some 4⟩, rules := [{ kind := .duty, who := "manned tank barge operator", what := "provide one emergency outfit", cond := ["cargo tank depth exceeds 15 feet"], amt := "1 outfit", quote := "One emergency outfit is required for" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.30-20», "c", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.30-20», "c/1", some 6⟩, rules := [{ kind := .duty, who := "vessel operator", what := "equip each emergency outfit with NIOSH-approved SCBA", amt := "1 SCBA", quote := "One pressure-demand, open-circuit, self-contained breathing" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.30-20», "c/2", some 7⟩, rules := [{ kind := .duty, who := "vessel operator", what := "equip each emergency outfit with lifeline with belt or harness", amt := "1 lifeline", quote := "One lifeline with a belt or" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.30-20», "c/3", some 8⟩, rules := [{ kind := .duty, who := "vessel operator", what := "equip each emergency outfit with Type II or III ASTM flashlight", amt := "1 flashlight", refs := [⟨UsLaw.Cfr.T46.«s35.01-3», "", none⟩], quote := "One, Type II or Type III" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.30-20», "c/4", some 9⟩, rules := [{ kind := .duty, who := "vessel operator", what := "equip each emergency outfit with one fire ax", amt := "1 fire ax", quote := "One fire ax." }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.30-20», "c/5", some 10⟩, rules := [{ kind := .duty, who := "vessel operator", what := "equip each emergency outfit with nonconducting boots and gloves", quote := "Boots and gloves of rubber or" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.30-20», "c/6", some 11⟩, rules := [{ kind := .duty, who := "vessel operator", what := "equip each emergency outfit with rigid impact protection helmet", amt := "1 helmet", quote := "A rigid helmet which provides effective" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.30-20», "c/7", some 12⟩, rules := [{ kind := .duty, who := "vessel operator", what := "equip each emergency outfit with protective fire and steam clothing", quote := "Protective clothing of material that will" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.30-20», "d", some 13⟩, rules := [{ kind := .permission, who := "vessel operator", what := "continue using MSHA/NIOSH approved breathing apparatus", cond := ["on vessel on November 23, 1992", "maintained satisfactorily"], quote := "may continue in use as required" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.30-20», "e", some 14⟩, rules := [{ kind := .duty, who := "vessel operator", what := "ensure lifelines meet material, length, hook, and strength standards", amt := ">= 50 feet; >= 1500 pounds", quote := "Lifelines shall be of steel or" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s35_30_25 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.30-25»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.30-25», "", none⟩, rules := [{ kind := .prohibition, who := "any person", what := "accept, store, stow or transport specified explosives on tank vessels", quote := "shall not be accepted, stored, stowed" }] }],
+    worded := [none] }
+
+noncomputable def c_s35_30_30 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.30-30»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.30-30», "", none⟩, rules := [{ kind := .prohibition, who := "any person", what := "use portable electric equipment in hazardous location", exc := ["satisfies paragraph (a), (b), or (c)"], refs := [⟨UsLaw.Cfr.T46.«s35.30-30», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s35.30-30», "b", some 1⟩, ⟨UsLaw.Cfr.T46.«s35.30-30», "c", some 2⟩], quote := "Portable electric equipment must not be" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.30-30», "a", some 0⟩, rules := [{ kind := .exemption, who := "self-contained battery-fed explosion-proof lamps", what := "permitted in Class I Division 1 location if approved", refs := [⟨UsLaw.Cfr.T46.«s35.30-30», "", none⟩], quote := "Self-contained, battery-fed, explosion-proof lamps approved" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.30-30», "b", some 1⟩, rules := [{ kind := .exemption, who := "intrinsically safe equipment", what := "permitted in Class I Division 1 location if approved", refs := [⟨UsLaw.Cfr.T46.«s35.30-30», "", none⟩], quote := "Intrinsically safe equipment approved by Underwriters" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.30-30», "c", some 2⟩, rules := [{ kind := .exemption, who := "electrical equipment", what := "permitted in hazardous location under specified enclosed/gas-free conditions", refs := [⟨UsLaw.Cfr.T46.«s35.30-30», "", none⟩, ⟨UsLaw.Cfr.T46.«s35.30-30», "c/1", some 3⟩, ⟨UsLaw.Cfr.T46.«s35.30-30», "c/2", some 6⟩, ⟨UsLaw.Cfr.T46.«s35.30-30», "c/3", some 12⟩], quote := "Any electrical equipment, if" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.30-30», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.30-30», "c/1/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.30-30», "c/1/ii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.30-30», "c/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.30-30», "c/2/i", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.30-30», "c/2/ii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.30-30», "c/2/iii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.30-30», "c/2/iv", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.30-30», "c/2/v", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.30-30», "c/3", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.30-30», "c/3/i", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.30-30», "c/3/ii", some 14⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s35_30_35 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.30-35»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.30-35», "a", some 0⟩, rules := [{ kind := .prohibition, who := "any person", what := "use spark producing devices in cargo-related spaces with Grades A-D", exc := ["all conditions in paragraphs (a)(1) through (a)(3) are met"], refs := [⟨UsLaw.Cfr.T46.«s35.30-35», "a/1", some 1⟩, ⟨UsLaw.Cfr.T46.«s35.30-35», "a/2", some 2⟩, ⟨UsLaw.Cfr.T46.«s35.30-35», "a/3", some 8⟩], quote := "spark producing devices shall not be" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.30-35», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.30-35», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.30-35», "a/2/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.30-35», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.30-35», "a/2/iii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.30-35», "a/2/iv", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.30-35», "a/2/v", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.30-35», "a/3", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.30-35», "b", some 9⟩, rules := [{ kind := .exemption, who := "small hand tools", what := "permitted in spaces described in paragraph (a)", refs := [⟨UsLaw.Cfr.T46.«s35.30-35», "a", some 0⟩], quote := "does not prohibit the use of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s35_30_40 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.30-40»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.30-40», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.30-40», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel operator", what := "stow fuel in DOT, ASME, or recognized portable safety containers", quote := "Stowage must be in containers approved" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.30-40», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel operator", what := "mark contents on containers and label according to DOT requirements", quote := "contents must be marked on the" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.30-40», "c", some 2⟩, rules := [{ kind := .duty, who := "vessel operator", what := "stow containers on or above weather deck in designated locations", exc := ["non-diesel approved containers under five gallons in paint/lamp locker"], amt := "5 gallons", refs := [⟨UsLaw.Cfr.T46.«s35.30-40», "a", some 0⟩], quote := "Containers must be stowed on or" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s35_30_5 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.30-5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.30-5», "a", some 0⟩, rules := [{ kind := .duty, who := "senior deck officer on duty", what := "exercise skill and experience regarding attendant conditions and circumstances", refs := [⟨UsLaw.Cfr.T46.«s35.30-5», "b", some 1⟩, ⟨UsLaw.Cfr.T46.«s35.30-5», "c", some 2⟩, ⟨UsLaw.Cfr.T46.«s35.30-5», "d", some 3⟩], quote := "must exercise skill and experience" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.30-5», "b", some 1⟩, rules := [{ kind := .permission, who := "vessel personnel", what := "maintain boiler fires during cargo transfer operations", cond := ["senior deck officer inspects safety before loading Grades A, B, C"], quote := "Boiler fires are permitted during cargo" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.30-5», "c", some 2⟩, rules := [{ kind := .prohibition, who := "any person", what := "smoke on weather decks of tank vessels", exc := ["tank vessels are gas free and not alongside docks"], quote := "Smoking is prohibited on the weather" },
+        { kind := .duty, who := "senior deck officer on duty", what := "designate when and where crew may smoke", cond := ["deck officer inspects safety before loading Grades A, B, C"], quote := "must designate when and where the" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.30-5», "d", some 3⟩, rules := [{ kind := .prohibition, who := "any person", what := "use other than safety matches aboard tank vessels", quote := "other than safety matches is forbidden" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s35_35_1 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.35-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-1», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-1», "a/1", some 1⟩, rules := [{ kind := .duty, who := "owner, managing operator, Master, and Person in Charge", what := "ensure enough authorized PICs and Assistants are on duty", scope := "US-documented tankships", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-1», "a/2", some 2⟩, rules := [{ kind := .duty, who := "owner, managing operator, Master, and Person in Charge", what := "ensure cargo transfer or tank cleaning is properly supervised", scope := "US-documented tankships", quote := "Each transfer of liquid cargo in" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-1», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-1», "b/1", some 4⟩, rules := [{ kind := .duty, who := "owner, managing operator, Master, and Person in Charge", what := "ensure transfer or cleaning is supervised by designated PIC", scope := "US tank barges subject to inspection", quote := "no transfer of liquid cargo in" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-1», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-1», "b/2/i", some 6⟩, rules := [{ kind := .duty, who := "Person in Charge of the transfer", what := "ensure enough qualified personnel are on duty", scope := "US tank barges subject to inspection", quote := "Enough qualified personnel are on duty" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-1», "b/2/ii", some 7⟩, rules := [{ kind := .duty, who := "Person in Charge of the transfer", what := "ensure required approved portable extinguishers are aboard and readily available", scope := "US tank barges subject to inspection", refs := [⟨UsLaw.Cfr.T46.«s34.50-10», "a", some 0⟩], quote := "approved portable extinguishers required by table" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-1», "c", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-1», "c/1", some 9⟩, rules := [{ kind := .duty, who := "owner, managing operator, Master, and Person in Charge", what := "ensure enough qualified personnel are on duty", scope := "foreign tankships", quote := "Enough personnel, qualified for the classification" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-1», "c/2", some 10⟩, rules := [{ kind := .duty, who := "owner, managing operator, Master, and Person in Charge", what := "ensure transfer or cleaning is supervised by designated PIC", scope := "foreign tankships", quote := "Each transfer of liquid cargo in" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-1», "d", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-1», "d/1", some 12⟩, rules := [{ kind := .duty, who := "owner, managing operator, Master, and Person in Charge", what := "ensure transfer or cleaning is supervised by designated PIC", scope := "foreign tank barges", quote := "no transfer of liquid cargo in" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-1», "d/2", some 13⟩, rules := [{ kind := .duty, who := "Person in Charge of the transfer", what := "ensure enough qualified personnel are on duty", scope := "foreign tank barges", quote := "ensure that enough qualified personnel are" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-1», "e", some 14⟩, rules := [{ kind := .duty, who := "Person in Charge of the transfer", what := "safely load and discharge liquid cargo in bulk", quote := "responsible for the safe loading and" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-1», "f", some 15⟩, rules := [{ kind := .duty, who := "Person in Charge of the transfer", what := "ensure foreign vessel PIC or interpreter understands English", scope := "US tank vessels lightering foreign vessels", quote := "ensure that the Person in Charge" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s35_35_10 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.35-10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-10», "", none⟩, rules := [{ kind := .duty, who := "Person in Charge of each transfer", what := "ensure freeing-ports and scuppers are plugged during transfer", exc := ["tank vessels using water for cooling decks"], quote := "ensure that all freeing-ports and scuppers" },
+        { kind := .duty, who := "Person in Charge of each transfer", what := "ensure sea valves are closed and lashed or sealed", exc := ["secured by locks"], quote := "sea valves be secured by locks" }] }],
+    worded := [none] }
+
+noncomputable def c_s35_35_15 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.35-15»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-15», "a", some 0⟩, rules := [{ kind := .duty, who := "person connecting cargo equipment", what := "consider movement, use suitable joint materials, and use minimum four bolts", amt := ">= 4 bolts", quote := "bolted flanged coupling must not have" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-15», "b", some 1⟩, rules := [{ kind := .duty, who := "Person in Charge of the transfer", what := "determine weights to ensure adequate ship's tackle supports cargo connections", quote := "determine the weights involved to ensure" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-15», "c", some 2⟩, rules := [{ kind := .duty, who := "vessel personnel", what := "place pans or buckets under cargo hose connections", scope := "on the tank vessel", quote := "Pans or buckets shall be placed" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s35_35_20 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.35-20»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-20», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-20», "a", some 0⟩, rules := [{ kind := .duty, who := "Person in Charge of the transfer", what := "ensure warnings are displayed as required before cargo transfer", refs := [⟨UsLaw.Cfr.T46.«s35.35-20», "", none⟩], quote := "Warnings are displayed as required." }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-20», "b", some 1⟩, rules := [{ kind := .duty, who := "Person in Charge of the transfer", what := "ensure no cargo space repairs occur without permission before transfer", refs := [⟨UsLaw.Cfr.T46.«s35.35-20», "", none⟩], quote := "No repair work in way of" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-20», "c", some 2⟩, rules := [{ kind := .duty, who := "Person in Charge of the transfer", what := "ensure cargo connections are made properly and cargo valves set", refs := [⟨UsLaw.Cfr.T46.«s35.35-20», "", none⟩, ⟨UsLaw.Cfr.T46.«s35.35-15», "", none⟩], quote := "Cargo connections have been made as" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-20», "d", some 3⟩, rules := [{ kind := .duty, who := "Person in Charge of the transfer", what := "ensure cargo connections are made to vessel pipeline not hatch hose", refs := [⟨UsLaw.Cfr.T46.«s35.35-20», "", none⟩], quote := "All cargo connections have been made" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-20», "e", some 4⟩, rules := [{ kind := .duty, who := "Person in Charge of the transfer", what := "ensure no fires or open flames exist on adjacent deck/compartments", when := "loading Grades A, B, and C cargoes", refs := [⟨UsLaw.Cfr.T46.«s35.35-20», "", none⟩], quote := "there are no fires or open" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-20», "f", some 5⟩, rules := [{ kind := .duty, who := "Person in Charge of the transfer", what := "ensure shore terminal or other tank vessel reports readiness", refs := [⟨UsLaw.Cfr.T46.«s35.35-20», "", none⟩], quote := "The shore terminal or the other" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-20», "g", some 6⟩, rules := [{ kind := .duty, who := "Person in Charge of the transfer", what := "ensure all sea valves connected to cargo piping are closed", refs := [⟨UsLaw.Cfr.T46.«s35.35-20», "", none⟩], quote := "All sea valves connected to the" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-20», "h", some 7⟩, rules := [{ kind := .duty, who := "Person in Charge of the transfer", what := "inspect whether boiler fires can be maintained safely", when := "loading Grades A, B, and C cargoes", refs := [⟨UsLaw.Cfr.T46.«s35.35-20», "", none⟩], quote := "an inspection has been made to" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-20», "i", some 8⟩, rules := [{ kind := .duty, who := "Person in Charge of the transfer", what := "inspect whether galley fires can be maintained safely", when := "loading Grades A, B, and C cargoes", refs := [⟨UsLaw.Cfr.T46.«s35.35-20», "", none⟩], quote := "whether galley fires can be maintained" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-20», "j", some 9⟩, rules := [{ kind := .duty, who := "Person in Charge of the transfer", what := "inspect whether non-weather deck smoking may be permitted safely", when := "loading Grades A, B, or C cargoes", refs := [⟨UsLaw.Cfr.T46.«s35.35-20», "", none⟩], quote := "whether smoking may be permitted with" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-20», "k", some 10⟩, rules := [{ kind := .duty, who := "Person in Charge of the transfer", what := "ensure tank top openings are tightly closed with specified exceptions", when := "loading or discharging Grade A cargo", scope := "tankships started on/after July 1, 1951", refs := [⟨UsLaw.Cfr.T46.«s35.35-20», "", none⟩, ⟨UsLaw.Cfr.T46.«s32.20-20», "", none⟩, ⟨UsLaw.Cfr.T46.«s32.55-20», "", none⟩], quote := "all openings in the top of" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-20», "l", some 11⟩, rules := [{ kind := .duty, who := "Person in Charge of the transfer", what := "ensure closed liquid level measurement method is in proper order", when := "loading or discharging Grade A cargo", scope := "tankships started on/after July 1, 1951", refs := [⟨UsLaw.Cfr.T46.«s35.35-20», "", none⟩, ⟨UsLaw.Cfr.T46.«s32.20-20», "", none⟩], quote := "method for determining the liquid level" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-20», "m", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-20», "m/1", some 13⟩, rules := [{ kind := .duty, who := "Person in Charge of the transfer", what := "ensure vapor collection system is properly aligned", when := "transfer includes off-vessel vapor control system", refs := [⟨UsLaw.Cfr.T46.«s35.35-20», "", none⟩, ⟨UsLaw.Cfr.T46.«s35.35-20», "m", some 12⟩], quote := "Each part of the vapor collection" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-20», "m/2", some 14⟩, rules := [{ kind := .duty, who := "Person in Charge of the transfer", what := "ensure vapor collection hoses or arms are properly connected", when := "transfer includes off-vessel vapor control system", refs := [⟨UsLaw.Cfr.T46.«s35.35-20», "", none⟩, ⟨UsLaw.Cfr.T46.«s35.35-20», "m", some 12⟩], quote := "Vapor collection hoses or arms are" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-20», "m/3", some 15⟩, rules := [{ kind := .duty, who := "Person in Charge of the transfer", what := "ensure electrical insulation requirements are provided", when := "transfer includes off-vessel vapor control system", refs := [⟨UsLaw.Cfr.T46.«s35.35-20», "", none⟩, ⟨UsLaw.Cfr.T46.«s35.35-20», "m", some 12⟩], quote := "electrical insulation requirements of 33 CFR" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-20», "m/4", some 16⟩, rules := [{ kind := .duty, who := "Person in Charge of the transfer", what := "determine maximum cargo transfer rate", when := "transfer includes off-vessel vapor control system", refs := [⟨UsLaw.Cfr.T46.«s35.35-20», "", none⟩, ⟨UsLaw.Cfr.T46.«s35.35-20», "m", some 12⟩], quote := "maximum cargo transfer rate is determined" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-20», "m/5", some 17⟩, rules := [{ kind := .duty, who := "Person in Charge of the transfer", what := "determine maximum and minimum operating pressures at vapor connection", when := "transfer includes off-vessel vapor control system", refs := [⟨UsLaw.Cfr.T46.«s35.35-20», "", none⟩, ⟨UsLaw.Cfr.T46.«s35.35-20», "m", some 12⟩], quote := "maximum and minimum operating pressures at" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-20», "m/6", some 18⟩, rules := [{ kind := .duty, who := "Person in Charge of the transfer", what := "ensure tank barge overfill control system is connected and operating", when := "transfer includes off-vessel vapor control system", refs := [⟨UsLaw.Cfr.T46.«s35.35-20», "", none⟩, ⟨UsLaw.Cfr.T46.«s35.35-20», "m", some 12⟩], quote := "overfill control system on a tank" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-20», "m/7", some 19⟩, rules := [{ kind := .duty, who := "Person in Charge of the transfer", what := "ensure required alarms tested within 24 hours and operating", when := "transfer includes off-vessel vapor control system", amt := "24 hours", refs := [⟨UsLaw.Cfr.T46.«s35.35-20», "", none⟩, ⟨UsLaw.Cfr.T46.«s35.35-20», "m", some 12⟩], quote := "Each alarm required by §§ 39.20-7" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-20», "m/8", some 20⟩, rules := [{ kind := .duty, who := "Person in Charge of the transfer", what := "ensure vapor recovery hose is free of defects or reinforcement penetration", when := "transfer includes off-vessel vapor control system", refs := [⟨UsLaw.Cfr.T46.«s35.35-20», "", none⟩, ⟨UsLaw.Cfr.T46.«s35.35-20», "m", some 12⟩], quote := "Each vapor recovery hose has no" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-20», "m/9", some 21⟩, rules := [{ kind := .duty, who := "Person in Charge of the transfer", what := "ensure oxygen content in inerted tank vapor space meets limits", when := "transfer includes off-vessel vapor control system", amt := "<= 60 percent; <= 8 percent", refs := [⟨UsLaw.Cfr.T46.«s35.35-20», "", none⟩, ⟨UsLaw.Cfr.T46.«s35.35-20», "m", some 12⟩, ⟨UsLaw.Cfr.T46.«s35.35-20», "m/9/i", some 22⟩, ⟨UsLaw.Cfr.T46.«s35.35-20», "m/9/ii", some 23⟩], quote := "oxygen content in the vapor space" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-20», "m/9/i", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-20», "m/9/ii", some 23⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
+
+noncomputable def c_s35_35_25 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.35-25»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-25», "", none⟩, rules := [{ kind := .permission, who := "Person in Charge of the transfer", what := "give approval to start transfer", cond := ["requirements of §§ 35.35-20 and 35.35-30 have been met"], refs := [⟨UsLaw.Cfr.T46.«s35.35-20», "", none⟩, ⟨UsLaw.Cfr.T46.«s35.35-30», "", none⟩], quote := "may give approval to start the" }] }],
+    worded := [none] }
+
+noncomputable def c_s35_35_30 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.35-30»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-30», "a", some 0⟩, rules := [{ kind := .duty, who := "Person in Charge of the transfer", what := "prepare Declaration of Inspection in duplicate and retain original aboard", refs := [⟨UsLaw.Cfr.T46.«s35.35-20», "", none⟩, ⟨UsLaw.Cfr.T33.«s156.120», "", none⟩, ⟨UsLaw.Cfr.T33.«s156.150», "", none⟩], quote := "shall prepare, in duplicate, a Declaration" },
+        { kind := .duty, who := "Person in Charge of the transfer", what := "provide duplicate Declaration of Inspection to terminal supervisor or representative", quote := "duplicate provided to the terminal supervisor" },
+        { kind := .right, who := "terminal supervisor or representative", what := "inspect vessel upon demand to verify Declaration of Inspection condition", quote := "supervisor or the representative may, upon" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-30», "b", some 1⟩, rules := [{ kind := .duty, who := "Person in Charge of the transfer", what := "include minimum required certifications and questions in Declaration of Inspection", refs := [⟨UsLaw.Cfr.T46.«s35.35-20», "", none⟩, ⟨UsLaw.Cfr.T46.«s35.35-15», "", none⟩, ⟨UsLaw.Cfr.T46.«s32.53-5», "", none⟩], quote := "must contain at least: Declaration of" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-30», "c", some 2⟩, rules := [{ kind := .duty, who := "Person in Charge of the transfer", what := "include vapor control appendix in Declaration of Inspection", cond := ["transfer includes collection of cargo vapor"], refs := [⟨UsLaw.Cfr.T46.«s35.35-30», "b", some 1⟩], quote := "Declaration of Inspection must include the" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s35_35_35 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.35-35»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-35», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-35», "a", some 0⟩, rules := [{ kind := .duty, who := "Person in Charge of the transfer", what := "supervise the operations of cargo-system valves", refs := [⟨UsLaw.Cfr.T46.«s35.35-35», "", none⟩], quote := "Supervise the operations of cargo-system valves." }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-35», "b", some 1⟩, rules := [{ kind := .duty, who := "Person in Charge of the transfer", what := "commence transfer of cargo at slow rate of cargo flow", refs := [⟨UsLaw.Cfr.T46.«s35.35-35», "", none⟩], quote := "Commence transfer of cargo at slow" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-35», "c", some 2⟩, rules := [{ kind := .duty, who := "Person in Charge of the transfer", what := "observe cargo connections for leakage", refs := [⟨UsLaw.Cfr.T46.«s35.35-35», "", none⟩], quote := "Observe cargo connections for leakage." }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-35», "d", some 3⟩, rules := [{ kind := .duty, who := "Person in Charge of the transfer", what := "observe pressure on cargo system", refs := [⟨UsLaw.Cfr.T46.«s35.35-35», "", none⟩], quote := "Observe pressure on cargo system." }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-35», "e", some 4⟩, rules := [{ kind := .duty, who := "Person in Charge of the transfer", what := "observe rate of loading to avoid tank overflow", when := "transfer is loading", refs := [⟨UsLaw.Cfr.T46.«s35.35-35», "", none⟩], quote := "observe rate of loading to avoid" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-35», "f", some 5⟩, rules := [{ kind := .duty, who := "Person in Charge of the transfer", what := "comply with 33 CFR 156.120 and 156.150", refs := [⟨UsLaw.Cfr.T46.«s35.35-35», "", none⟩, ⟨UsLaw.Cfr.T33.«s156.120», "", none⟩, ⟨UsLaw.Cfr.T33.«s156.150», "", none⟩], quote := "Comply with 33 CFR 156.120" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s35_35_4 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.35-4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-4», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel operator", what := "use one insulating flange or nonconductive hose string between vessel/shore", amt := "1", refs := [⟨UsLaw.Cfr.T33.«s154.2101», "g", some 26⟩], quote := "must use an insulating flange or" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-4», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel operator", what := "insert insulating flange at jetty end and suspend hose appropriately", quote := "insulating flange must be inserted at" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-4», "c", some 2⟩, rules := [{ kind := .duty, who := "vessel operator", what := "inspect and test insulating flange annually to maintain minimum 1,000 ohms", amt := ">= 1,000 ohms", quote := "must be inspected and tested at" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s35_35_40 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.35-40»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-40», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-40», "a", some 0⟩, rules := [{ kind := .prohibition, who := "any person", what := "start or continue cargo transfer operations", when := "during severe electrical storms", refs := [⟨UsLaw.Cfr.T46.«s35.35-40», "", none⟩], quote := "During severe electrical storms." }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-40», "b", some 1⟩, rules := [{ kind := .prohibition, who := "any person", what := "start or continue cargo transfer operations", cond := ["fire occurs on wharf, tanker, or in vicinity"], refs := [⟨UsLaw.Cfr.T46.«s35.35-40», "", none⟩], quote := "If a fire occurs on the" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s35_35_42 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.35-42»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-42», "a", some 0⟩, rules := [{ kind := .prohibition, who := "any vessel", what := "not come alongside or remain alongside tank vessel", exc := ["authorized by Person in Charge", "in way of cargo tanks"], when := "loading or unloading cargo Grade A, B, C", quote := "No vessel may come alongside or remain" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-42», "b", some 1⟩, rules := [{ kind := .prohibition, who := "any vessel", what := "not come alongside or remain alongside tank vessel", exc := ["conditions acceptable to both Persons in Charge", "in way of cargo tanks"], when := "loading or unloading cargo Grade A, B, C", quote := "No vessel may come alongside or remain" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s35_35_45 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.35-45»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-45», "", none⟩, rules := [{ kind := .permission, who := "towing vessel", what := "furnish steam, air, or electric current for pumps", when := "discharging cargo from one or more barges", quote := "towing vessel may furnish steam, air, or" },
+        { kind := .prohibition, who := "cargo", what := "not pass through or over the towing vessel", when := "discharging cargo from one or more barges", quote := "cargo pass through or over the towing" }] }],
+    worded := [none] }
+
+noncomputable def c_s35_35_5 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.35-5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-5», "", none⟩, rules := [{ kind := .prohibition, who := "any person", what := "use vessel/shore bonding cable or wire", exc := ["operationally necessary and compliant with paragraphs (a) and (b)"], refs := [⟨UsLaw.Cfr.T46.«s35.35-5», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s35.35-5», "b", some 1⟩], quote := "permissible only if operationally necessary and" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-5», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel or facility operator", what := "provide approved jetty switch in series with bonding cable", quote := "A switch on the jetty that" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-5», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel or facility operator", what := "locate, operate, attach, and disconnect bonding cable system as specified", amt := ">= 20 feet", quote := "The connection point for the bonding" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s35_35_50 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.35-50»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-50», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel personnel", what := "close valves on cargo connections on the vessel", when := "transfer operations are completed", quote := "valves on cargo connections on the vessel" },
+        { kind := .duty, who := "vessel personnel", what := "drain cargo connections of cargo", when := "transfer operations are completed", quote := "cargo connections shall be drained of cargo." }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-50», "b", some 1⟩, rules := [] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s35_35_55 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.35-55»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-55», "a", some 0⟩, rules := [{ kind := .prohibition, who := "any person", what := "not load or unload packaged goods, freight, stores", exc := ["permitted by Person in Charge of transfer"], when := "loading or unloading Grade A, B, C", quote := "No packaged goods, freight, or ship's" },
+        { kind := .prohibition, who := "any person", what := "not load, unload, or carry explosives as cargo", cond := ["tank vessel contains Grade A, B, C"], quote := "No explosives may be loaded, unloaded, or" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-55», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel personnel", what := "properly dunnage and securely lash or stow cargo", cond := ["carried directly over bulk cargo tanks"], quote := "properly dunnaged to prevent chafing of" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s35_35_60 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.35-60»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-60», "a", some 0⟩, rules := [{ kind := .permission, who := "tank barges", what := "transport deck cargoes directly over bulk cargo spaces", cond := ["nature and handling do not create undue hazard"], quote := "Tank barges may be permitted to transport" },
+        { kind := .duty, who := "tank barges", what := "have decks properly dunnaged to prevent chafing", cond := ["transporting deck cargo directly over bulk cargo"], quote := "properly dunnaged to prevent chafing between" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-60», "b", some 1⟩, rules := [] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s35_35_70 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.35-70»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-70», "", none⟩, rules := [{ kind := .duty, who := "tank vessel's personnel", what := "maintain cargo handling equipment", quote := "cargo handling equipment shall be maintained by" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-70», "a", some 0⟩, rules := [{ kind := .prohibition, who := "tank vessel's personnel", what := "not use cargo hose if pressure causes leakage", quote := "Cargo hose shall not be used in" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-70», "b", some 1⟩, rules := [{ kind := .duty, who := "tank vessel's personnel", what := "test cargo pump relief valves at set pressure", when := "at least once each year", quote := "Cargo pump relief valves shall be tested" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-70», "c", some 2⟩, rules := [{ kind := .duty, who := "tank vessel's personnel", what := "test cargo pump pressure gage for accuracy", when := "at least once a year", quote := "Cargo pump pressure gage shall be tested" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-70», "d", some 3⟩, rules := [{ kind := .duty, who := "tank vessel's personnel", what := "test cargo discharge piping for tightness at MWP", when := "at least once each year", quote := "cargo discharge piping of all tank vessels" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s35_35_75 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.35-75»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-75», "", none⟩, rules := [{ kind := .right, who := "senior officer present", what := "pursue most effective action in judgment for emergency", when := "in case of emergencies", quote := "senior officer present from pursuing the most" }] }],
+    worded := [none] }
+
+noncomputable def c_s35_35_85 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.35-85»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.35-85», "", none⟩, rules := [{ kind := .prohibition, who := "any person", what := "not operate, install, or reinstall air compressor", scope := "cargo area in § 32.35-15", refs := [⟨UsLaw.Cfr.T46.«s32.35-15», "", none⟩], quote := "No person may operate, install, or" }] }],
+    worded := [none] }
+
+noncomputable def c_s35_40_1 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.40-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.40-1», "", none⟩, rules := [{ kind := .duty, who := "vessel owner", what := "mark each general alarm contact maker under subchapter J", quote := "Each general alarm contact maker must be" }] }],
+    worded := [none] }
+
+noncomputable def c_s35_40_10 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.40-10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.40-10», "", none⟩, rules := [{ kind := .duty, who := "vessel owner", what := "mark fire fighting apparatus in specified red letters", amt := "2 inches high", quote := "Each steam, foam, carbon dioxide, or" },
+        { kind := .duty, who := "vessel owner", what := "distinctly mark branch pipe valves to compartments", quote := "Branch pipe valves leading to the several" }] }],
+    worded := [none] }
+
+noncomputable def c_s35_40_15 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.40-15»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.40-15», "", none⟩, rules := [{ kind := .duty, who := "vessel owner", what := "mark fire hose valve in red letters", amt := "2 inches high", quote := "fire hose valve there shall be marked" }] }],
+    worded := [none] }
+
+noncomputable def c_s35_40_17 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.40-17»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.40-17», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel owner", what := "mark required foam hose or monitor valve", amt := "2 inches high", quote := "foam hose/monitor valve there shall be marked" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.40-17», "b", some 1⟩, rules := [] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s35_40_18 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.40-18»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.40-18», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel owner", what := "mark water spray system apparatus in red letters", amt := "2 inches high", quote := "Water spray system apparatus shall be marked:" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.40-18», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel owner", what := "distinctly mark control valve and remote control", quote := "control valve, and its control if located" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s35_40_20 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.40-20»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.40-20», "", none⟩, rules := [{ kind := .duty, who := "vessel owner", what := "mark locker and space where emergency equipment stowed", quote := "locker and space where emergency equipment is" }] }],
+    worded := [none] }
+
+noncomputable def c_s35_40_25 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.40-25»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.40-25», "", none⟩, rules := [{ kind := .duty, who := "vessel owner", what := "mark extinguisher and stowage location with numbers", amt := "0.5 inches", quote := "Each fire extinguisher shall be marked with" }] }],
+    worded := [none] }
+
+noncomputable def c_s35_40_30 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.40-30»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.40-30», "", none⟩, rules := [{ kind := .duty, who := "vessel owner", what := "post emergency steering gear changeover instructions", amt := "0.5 inches", quote := "Instructions in at least 1/2 inch letters" },
+        { kind := .duty, who := "vessel owner", what := "number or letter changeover controls on plate/paint", quote := "switch which is used during the changeover" },
+        { kind := .duty, who := "vessel owner", what := "include wheel and rudder amidship instructions", quote := "Instructions shall be included to line up" }] }],
+    worded := [none] }
+
+noncomputable def c_s35_40_35 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.40-35»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.40-35», "", none⟩, rules := [{ kind := .duty, who := "vessel owner", what := "install rudder direction notice at all steering stations", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s35_40_40 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.40-40»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.40-40», "", none⟩, rules := [{ kind := .duty, who := "tank vessels", what := "comply with subchapter W for lifesaving appliances", quote := "Lifesaving appliances, instructions to passengers, and" }] }],
+    worded := [none] }
+
+noncomputable def c_s35_40_5 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.40-5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.40-5», "", none⟩, rules := [{ kind := .duty, who := "vessel owner", what := "mark general alarm bells under subchapter J", quote := "General alarm bells must be marked in" }] }],
+    worded := [none] }
+
+noncomputable def c_s35_40_6 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.40-6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.40-6», "", none⟩, rules := [{ kind := .duty, who := "vessel owner", what := "mark emergency lights under subchapter J", quote := "Emergency lights must be marked in accordance" }] }],
+    worded := [none] }
+
+noncomputable def c_s35_40_7 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.40-7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.40-7», "", none⟩, rules := [{ kind := .duty, who := "vessel owner", what := "conspicuously mark carbon dioxide or clean agent alarm", cond := ["installed after November 19, 1952"], quote := "conspicuously marked: “WHEN ALARM SOUNDS VACATE" }] }],
+    worded := [none] }
+
+noncomputable def c_s35_40_8 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s35.40-8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s35.40-8», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.40-8», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel owner", what := "conspicuously mark entrance to CO2 cylinder storage space", quote := "Spaces storing carbon dioxide—“CARBON DIOXIDE GAS" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.40-8», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel owner", what := "conspicuously mark entrance to CO2 protected space", quote := "Spaces protected by carbon dioxide—“CARBON DIOXIDE" },
+        { kind := .exemption, who := "vessel owner", what := "omit reference to wintergreen scent on warning sign", cond := ["system not required nor equipped with odorizer"], quote := "reference to wintergreen scent may be omitted" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s35.40-8», "c", some 2⟩, rules := [{ kind := .duty, who := "vessel owner", what := "conspicuously mark entrance to CO2 migration space", quote := "Spaces into which carbon dioxide might migrate" },
+        { kind := .exemption, who := "vessel owner", what := "omit reference to wintergreen scent on warning sign", cond := ["system not required nor equipped with odorizer"], quote := "reference to wintergreen scent may be omitted" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s350_1 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s350.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s350.1», "", none⟩, rules := [{ kind := .purpose, who := "MARAD", what := "prescribe regulations to issue and replace merchant marine decorations", quote := "purpose of this part is to" }] }],
+    worded := [none] }
+
+noncomputable def c_s350_2 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s350.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s350.2», "", none⟩, rules := [{ kind := .power, who := "Secretary of Transportation", what := "award decorations and medals for merchant marine service", quote := "Secretary of Transportation, acting through the" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s350.2», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of Transportation", what := "award Distinguished Service Medal and other awards", quote := "Secretary may award the Distinguished Service" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s350.2», "b", some 1⟩, rules := [{ kind := .duty, who := "MARAD Awards Committee", what := "review and submit award nominations to Administrator", quote := "Nominations for these awards shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s350.2», "c", some 2⟩, rules := [{ kind := .procedure, who := "person", what := "direct award inquiries to Maritime Administrator", quote := "Direct all inquiries concerning eligibility and" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s350_3 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s350.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s350.3», "", none⟩, rules := [{ kind := .power, who := "Administrator", what := "review original applications for specified decorations", quote := "authority to review original applications" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s350.3», "a/1", some 1⟩, rules := [{ kind := .effect, who := "merchant seamen", what := "Merchant Marine Emblem awarded for World War II service", cond := ["served from December 7, 1941 to July 25, 1947"], refs := [⟨UsLaw.Cfr.T46.«s350.3», "", none⟩], quote := "Merchant Marine Emblem, awarded to merchant seamen" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s350.3», "a/2", some 2⟩, rules := [{ kind := .effect, who := "merchant seamen", what := "Victory Medal awarded", cond := ["served on ships 30 days or more", "served December 7, 1941 to September 3, 1945"], refs := [⟨UsLaw.Cfr.T46.«s350.3», "", none⟩], quote := "Victory Medal, awarded to merchant seamen" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s350.3», "a/3", some 3⟩, rules := [{ kind := .effect, who := "merchant seamen", what := "Honorable Service Button awarded", cond := ["served on ships 30 days or more", "served December 7, 1941 to September 3, 1945"], refs := [⟨UsLaw.Cfr.T46.«s350.3», "", none⟩], quote := "Honorable Service Button, awarded to merchant" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s350.3», "a/4", some 4⟩, rules := [{ kind := .effect, who := "merchant seamen", what := "Mariner's Medal awarded", cond := ["serving on ship December 7, 1941 to July 25, 1947", "wounded or injured by enemy act"], refs := [⟨UsLaw.Cfr.T46.«s350.3», "", none⟩], quote := "Mariner's Medal, awarded to merchant seamen" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s350.3», "a/5", some 5⟩, rules := [{ kind := .effect, who := "merchant seamen", what := "Merchant Marine Combat Bar awarded; star attached per abandonment", cond := ["served on ship attacked or damaged by war"], when := "December 7, 1941 to July 25, 1947", refs := [⟨UsLaw.Cfr.T46.«s350.3», "", none⟩], quote := "Merchant Marine Combat Bar, awarded to" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s350.3», "a/6", some 6⟩, rules := [{ kind := .effect, who := "merchant seamen", what := "Merchant Marine Defense Bar and Medal awarded", cond := ["served on merchant vessels"], when := "September 8, 1939 to December 7, 1941", refs := [⟨UsLaw.Cfr.T46.«s350.3», "", none⟩], quote := "Merchant Marine Defense Bar and Medal," }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s350.3», "a/7", some 7⟩, rules := [{ kind := .effect, who := "merchant seamen", what := "Atlantic War Zone Bar and Medal awarded", cond := ["served in Atlantic War Zone"], when := "December 7, 1941 to November 8, 1945", refs := [⟨UsLaw.Cfr.T46.«s350.3», "", none⟩], quote := "Atlantic War Zone Bar and Medal, awarded" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s350.3», "a/8", some 8⟩, rules := [{ kind := .effect, who := "merchant seamen", what := "Mediterranean-Middle East War Zone Bar and Medal awarded", cond := ["served in specified Mediterranean-Middle East zone"], when := "December 7, 1941 to November 8, 1945", refs := [⟨UsLaw.Cfr.T46.«s350.3», "", none⟩], quote := "Mediterranean-Middle East War Zone Bar and Medal," }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s350.3», "a/9", some 9⟩, rules := [{ kind := .effect, who := "merchant seamen", what := "Pacific War Zone Bar and Medal awarded", cond := ["served in specified Pacific War Zone"], when := "December 7, 1941 to March 2, 1946", refs := [⟨UsLaw.Cfr.T46.«s350.3», "", none⟩], quote := "Pacific War Zone Bar and Medal, awarded" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s350.3», "a/10", some 10⟩, rules := [{ kind := .effect, who := "active merchant seamen", what := "Presidential Testimonial Letter awarded", cond := ["sailed during World War II"], refs := [⟨UsLaw.Cfr.T46.«s350.3», "", none⟩], quote := "Presidential Testimonial Letter, signed by President" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s350.3», "a/11", some 11⟩, rules := [{ kind := .effect, who := "merchant seamen", what := "Philippine Defense Ribbon awarded", cond := ["served on ships in Philippine waters 30+ days"], when := "December 8, 1941 to June 15, 1942", refs := [⟨UsLaw.Cfr.T46.«s350.3», "", none⟩], quote := "Philippine Defense Ribbon, awarded to merchant" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s350.3», "a/12", some 12⟩, rules := [{ kind := .effect, who := "merchant seamen", what := "Philippine Liberation Ribbon awarded", cond := ["served on ships in Philippine waters 30+ days"], when := "October 17, 1944 to September 3, 1945", refs := [⟨UsLaw.Cfr.T46.«s350.3», "", none⟩], quote := "Philippine Liberation Ribbon, awarded to merchant" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s350.3», "b", some 13⟩, rules := [{ kind := .effect, who := "merchant seamen", what := "Korean Service bar and medal awarded", cond := ["served in waters adjacent to Korea"], when := "June 30, 1950 to September 30, 1953", refs := [⟨UsLaw.Cfr.T46.«s350.3», "", none⟩], quote := "Korean Service bar and medal for merchant" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s350.3», "c", some 14⟩, rules := [{ kind := .effect, who := "merchant seamen", what := "Vietnam Service bar and medal awarded", cond := ["served in waters adjacent to Vietnam"], when := "July 4, 1965 to August 15, 1973", refs := [⟨UsLaw.Cfr.T46.«s350.3», "", none⟩], quote := "Vietnam Service bar and medal awarded to" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s350.3», "d", some 15⟩, rules := [{ kind := .effect, who := "American merchant seamen", what := "Merchant Marine Expeditionary Award authorized", cond := ["directly participated in designated war zone"], when := "August 2, 1990 to December 31, 1991", refs := [⟨UsLaw.Cfr.T46.«s350.3», "", none⟩], quote := "Merchant Marine Expeditionary Award, authorized on" }] }],
+    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s350_4 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s350.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s350.4», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s350.4», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "submit copy of DD Form 214 or official documents", refs := [⟨UsLaw.Cfr.T46.«s350.4», "a", some 0⟩], quote := "DD Form 214 is required to verify" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s350.4», "a/2", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "submit summary of World War II sailing history", refs := [⟨UsLaw.Cfr.T46.«s350.4», "a", some 0⟩], quote := "summary of World War II sailing history" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s350.4», "a/3", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "submit book/USMS number and World War II home address", refs := [⟨UsLaw.Cfr.T46.«s350.4», "a", some 0⟩], quote := "Book number or United States Maritime Service" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s350.4», "b", some 4⟩, rules := [{ kind := .duty, who := "applicants", what := "provide copies of ship discharges for appropriate voyages", quote := "provide copies of the ship(s) discharge(s)" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s350.4», "c", some 5⟩, rules := [{ kind := .procedure, who := "applicant", what := "direct eligibility information and written request to Maritime Administrator", quote := "written request must be directed to Maritime" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s350_5 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s350.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s350.5», "", none⟩, rules := [{ kind := .permission, who := "person", what := "have previously issued decorations replaced at cost", quote := "replaced at cost upon written request made" }] }],
+    worded := [none] }
+
+noncomputable def c_s350_6 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s350.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s350.6», "", none⟩, rules := [{ kind := .prohibition, who := "anyone other than authorized vendor", what := "sell, manufacture, possess, or display Merchant Marine decorations or imitations", quote := "prohibited by law and subject to fine" }] }],
+    worded := [none] }
+
+noncomputable def c_s350_7 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s350.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s350.7», "", none⟩, rules := [{ kind := .power, who := "Maritime Administration", what := "issue special certificate of recognition of service", cond := ["service determined active duty under Pub. L. 95-202"], quote := "authorized to issue a special certificate of" },
+        { kind := .effect, who := "certificate recipient", what := "certificate does not entitle individual to rights, privileges, or benefits", quote := "does not entitle that individual to any" }] }],
+    worded := [none] }
+
+noncomputable def c_s351_1 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s351.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s351.1», "", none⟩, rules := [{ kind := .purpose, who := "Maritime Administration", what := "set criteria for depositories under Merchant Marine Act programs", quote := "purpose of this part is to set" }] }],
+    worded := [none] }
+
+noncomputable def c_s351_2 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s351.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s351.2», "a", some 0⟩, rules := [{ kind := .effect, who := "FDIC member depository", what := "approved for deposit of funds under Act maritime programs", quote := "will be approved for deposit of funds" },
+        { kind := .effect, who := "SIPC member corporate depository", what := "approved for deposit of Capital Construction Fund program funds", quote := "will also be approved for the deposit" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s351.2», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person making deposits", what := "make or maintain deposits exceeding 5 percent of total deposits", amt := "5 percent", quote := "exceed 5 percent of the depository's" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def all : List Coverage := [c_s34_20_20, c_s34_20_25, c_s34_20_3, c_s34_20_5, c_s34_20_90, c_s34_25_1, c_s34_25_10, c_s34_25_15, c_s34_25_20, c_s34_25_5, c_s34_25_90, c_s34_30_1, c_s34_50_1, c_s34_50_10, c_s34_50_20, c_s34_50_80, c_s34_50_90, c_s34_60_1, c_s34_60_10, c_s34_60_5, c_s349_1, c_s349_2, c_s349_3, c_s349_4, c_s349_5, c_s349_6, c_s35_01_1, c_s35_01_10, c_s35_01_15, c_s35_01_2, c_s35_01_25, c_s35_01_3, c_s35_01_35, c_s35_01_45, c_s35_01_5, c_s35_01_50, c_s35_01_55, c_s35_01_60, c_s35_03_1, c_s35_03_10, c_s35_03_15, c_s35_03_20, c_s35_03_25, c_s35_03_5, c_s35_05_1, c_s35_05_15, c_s35_05_20, c_s35_05_25, c_s35_07_1, c_s35_07_10, c_s35_07_5, c_s35_08_1, c_s35_10_1, c_s35_10_15, c_s35_10_3, c_s35_10_5, c_s35_15_1, c_s35_20_1, c_s35_20_10, c_s35_20_20, c_s35_20_30, c_s35_20_35, c_s35_20_40, c_s35_20_45, c_s35_20_5, c_s35_20_7, c_s35_25_1, c_s35_25_10, c_s35_25_15, c_s35_25_5, c_s35_30_1, c_s35_30_10, c_s35_30_15, c_s35_30_20, c_s35_30_25, c_s35_30_30, c_s35_30_35, c_s35_30_40, c_s35_30_5, c_s35_35_1, c_s35_35_10, c_s35_35_15, c_s35_35_20, c_s35_35_25, c_s35_35_30, c_s35_35_35, c_s35_35_4, c_s35_35_40, c_s35_35_42, c_s35_35_45, c_s35_35_5, c_s35_35_50, c_s35_35_55, c_s35_35_60, c_s35_35_70, c_s35_35_75, c_s35_35_85, c_s35_40_1, c_s35_40_10, c_s35_40_15, c_s35_40_17, c_s35_40_18, c_s35_40_20, c_s35_40_25, c_s35_40_30, c_s35_40_35, c_s35_40_40, c_s35_40_5, c_s35_40_6, c_s35_40_7, c_s35_40_8, c_s350_1, c_s350_2, c_s350_3, c_s350_4, c_s350_5, c_s350_6, c_s350_7, c_s351_1, c_s351_2]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s163_003_17, c_s163_003_21, c_s163_003_25, c_s163_003_27, c_s164_003_1, c_s164_003_2, c_s164_003_3, c_s164_003_4, c_s164_003_5, c_s164_006_1, c_s164_006_2, c_s164_006_3, c_s164_006_4, c_s164_006_5, c_s164_006_6, c_s164_007_1, c_s164_007_10, c_s164_007_2, c_s164_007_3, c_s164_007_4, c_s164_007_5, c_s164_007_6, c_s164_007_7, c_s164_007_8, c_s164_007_9, c_s164_008_1, c_s164_008_2, c_s164_008_3, c_s164_008_4, c_s164_008_5, c_s164_008_6, c_s164_008_7, c_s164_008_8, c_s164_009_1, c_s164_009_11, c_s164_009_13, c_s164_009_15, c_s164_009_17, c_s164_009_19, c_s164_009_21, c_s164_009_23, c_s164_009_25, c_s164_009_26, c_s164_009_3, c_s164_009_7, c_s164_009_9, c_s164_012_1].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s164_012_10, c_s164_012_11, c_s164_012_12, c_s164_012_13, c_s164_012_14, c_s164_012_15, c_s164_012_16, c_s164_012_5, c_s164_013_1, c_s164_013_2, c_s164_013_3, c_s164_013_4, c_s164_013_5, c_s164_013_6, c_s164_013_7, c_s164_015_1, c_s164_015_2, c_s164_015_3, c_s164_015_4, c_s164_015_5, c_s164_018_1, c_s164_018_11, c_s164_018_13, c_s164_018_3, c_s164_018_5, c_s164_018_7, c_s164_018_9, c_s164_019_1, c_s164_019_11, c_s164_019_13, c_s164_019_15, c_s164_019_17, c_s164_019_3, c_s164_019_4, c_s164_019_5, c_s164_019_7, c_s164_019_9, c_s164_023_1, c_s164_023_11, c_s164_023_13, c_s164_023_15, c_s164_023_3, c_s164_023_5, c_s164_023_7, c_s164_023_9, c_s164_105_1, c_s164_105_2, c_s164_105_3].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s164_105_4, c_s164_106_1, c_s164_106_2, c_s164_106_3, c_s164_106_4, c_s164_107_1, c_s164_107_2, c_s164_107_3, c_s164_107_4, c_s164_108_1, c_s164_108_2, c_s164_108_3, c_s164_108_4, c_s164_109_1, c_s164_109_2, c_s164_109_3, c_s164_109_4, c_s164_110_1, c_s164_110_2, c_s164_110_3, c_s164_110_4, c_s164_111_1, c_s164_111_2, c_s164_111_3, c_s164_111_4].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s34_20_20, c_s34_20_25, c_s34_20_3, c_s34_20_5, c_s34_20_90, c_s34_25_1, c_s34_25_10, c_s34_25_15, c_s34_25_20, c_s34_25_5, c_s34_25_90, c_s34_30_1, c_s34_50_1, c_s34_50_10, c_s34_50_20, c_s34_50_80, c_s34_50_90, c_s34_60_1, c_s34_60_10, c_s34_60_5, c_s349_1, c_s349_2, c_s349_3, c_s349_4, c_s349_5, c_s349_6, c_s35_01_1, c_s35_01_10, c_s35_01_15, c_s35_01_2, c_s35_01_25, c_s35_01_3, c_s35_01_35, c_s35_01_45, c_s35_01_5, c_s35_01_50, c_s35_01_55, c_s35_01_60, c_s35_03_1, c_s35_03_10, c_s35_03_15, c_s35_03_20, c_s35_03_25, c_s35_03_5, c_s35_05_1, c_s35_05_15, c_s35_05_20, c_s35_05_25, c_s35_07_1, c_s35_07_10, c_s35_07_5, c_s35_08_1, c_s35_10_1, c_s35_10_15, c_s35_10_3, c_s35_10_5, c_s35_15_1, c_s35_20_1, c_s35_20_10, c_s35_20_20, c_s35_20_30, c_s35_20_35, c_s35_20_40, c_s35_20_45, c_s35_20_5, c_s35_20_7, c_s35_25_1, c_s35_25_10, c_s35_25_15, c_s35_25_5, c_s35_30_1, c_s35_30_10, c_s35_30_15, c_s35_30_20, c_s35_30_25, c_s35_30_30].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s35_30_35, c_s35_30_40, c_s35_30_5, c_s35_35_1, c_s35_35_10, c_s35_35_15, c_s35_35_20, c_s35_35_25, c_s35_35_30, c_s35_35_35, c_s35_35_4, c_s35_35_40, c_s35_35_42, c_s35_35_45, c_s35_35_5, c_s35_35_50, c_s35_35_55, c_s35_35_60, c_s35_35_70, c_s35_35_75, c_s35_35_85, c_s35_40_1, c_s35_40_10, c_s35_40_15, c_s35_40_17, c_s35_40_18, c_s35_40_20, c_s35_40_25, c_s35_40_30, c_s35_40_35, c_s35_40_40, c_s35_40_5, c_s35_40_6, c_s35_40_7, c_s35_40_8, c_s350_1, c_s350_2, c_s350_3, c_s350_4, c_s350_5, c_s350_6, c_s350_7, c_s351_1, c_s351_2].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T46.N27

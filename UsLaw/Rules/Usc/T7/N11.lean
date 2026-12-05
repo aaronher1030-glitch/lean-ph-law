@@ -1,621 +1,14 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Usc.T29.S1
-import UsLaw.Usc.T5.S0
-import UsLaw.Usc.T7.S10
+import UsLaw.Usc.T29.S3
+import UsLaw.Usc.T5.S1
+import UsLaw.Usc.T5.S2
+import UsLaw.Usc.T7.S1
+import UsLaw.Usc.T7.S3
 import UsLaw.Usc.T7.S4
 import UsLaw.Usc.T7.S5
-import UsLaw.Usc.T7.S6
 
 namespace UsLaw.Rules.Usc.T7.N11
 open UsLaw
-
-noncomputable def c_s2247 : Coverage :=
-  { sec := UsLaw.Usc.T7.«s2247»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s2247», "", none⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "furnish samples of pure sugars and specimens at cost", quote := "furnish, upon application, samples of pure" },
-        { kind := .duty, who := "Secretary of Agriculture", what := "deposit receipts from sugar sample sales into Treasury as miscellaneous receipts", quote := "deposited in the Treasury of the United" }] }],
-    worded := [none] }
-
-noncomputable def c_s2247a : Coverage :=
-  { sec := UsLaw.Usc.T7.«s2247a»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s2247a», "", none⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "sell samples or practical forms of farm or food product grades", quote := "sell samples, illustrations, practical forms, or" },
-        { kind := .duty, who := "Secretary of Agriculture", what := "deposit receipts from grade sample sales into Treasury as miscellaneous receipts", quote := "deposited in the Treasury to the credit" }] }],
-    worded := [none] }
-
-noncomputable def c_s2248 : Coverage :=
-  { sec := UsLaw.Usc.T7.«s2248»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s2248», "", none⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "collect and publish statistics relating to spirits of turpentine and rosin", quote := "collect and/or compile and publish annually" }] }],
-    worded := [none] }
-
-noncomputable def c_s2249 : Coverage :=
-  { sec := UsLaw.Usc.T7.«s2249»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s2249», "", none⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "prescribe measure and character of cooperation under 1944 Organic Act", exc := ["provided otherwise by law or appropriation"], quote := "measure and character of cooperation authorized by" }] }],
-    worded := [none] }
-
-noncomputable def c_s2250 : Coverage :=
-  { sec := UsLaw.Usc.T7.«s2250»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s2250», "", none⟩, rules := [{ kind := .power, who := "Department of Agriculture", what := "erect, alter, and repair buildings and public improvements", cond := ["provision made in applicable appropriation within cost limits"], quote := "erect, alter, and repair such buildings" }] }],
-    worded := [none] }
-
-noncomputable def c_s2250a : Coverage :=
-  { sec := UsLaw.Usc.T7.«s2250a»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s2250a», "", none⟩, rules := [{ kind := .permission, who := "Department of Agriculture", what := "expend appropriations for buildings on non-Federal land", cond := ["right to use land obtained for life of structure"], quote := "appropriations of the Department of Agriculture may" },
-        { kind := .appropriation, who := "Department of Agriculture", what := "use available funds for expenses of acquiring right to use land", quote := "available for expenses in connection with acquiring" }] }],
-    worded := [none] }
-
-noncomputable def c_s2250b : Coverage :=
-  { sec := UsLaw.Usc.T7.«s2250b»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s2250b», "", none⟩, rules := [{ kind := .establishment, who := "Department of the Treasury", what := "Nonrecurring expenses fund", quote := "established in the Treasury of the United" },
-        { kind := .permission, who := "Department of Agriculture", what := "transfer expired discretionary unobligated balances into Fund", exc := ["the Forest Service"], when := "not later than 5th fiscal year after availability", quote := "unobligated balances of expired discretionary funds" },
-        { kind := .duty, who := "Department of Agriculture", what := "notify House and Senate Appropriations Committees 15 days before obligating Fund", quote := "notified at least 15 days in" }] }],
-    worded := [none] }
-
-noncomputable def c_s2251 : Coverage :=
-  { sec := UsLaw.Usc.T7.«s2251»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s2251», "", none⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "reimburse PMA appropriation from current affected agency appropriation for set-off expenses", when := "beginning with fiscal year 1942", quote := "reimbursed out of the then current appropriation" }] }],
-    worded := [none] }
-
-noncomputable def c_s2252 : Coverage :=
-  { sec := UsLaw.Usc.T7.«s2252»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s2252», "", none⟩, rules := [{ kind := .power, who := "Production and Marketing Administration", what := "accept reimbursement from nongovernmental agencies or foreign governments for commodity procurement", quote := "reimbursed by nongovernmental agencies or foreign" }] }],
-    worded := [none] }
-
-noncomputable def c_s2253 : Coverage :=
-  { sec := UsLaw.Usc.T7.«s2253»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s2253», "", none⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "execute quitclaim deed for land acquired through mistake or insufficient title", quote := "execute and deliver on behalf of and" },
-        { kind := .duty, who := "grantee of quitclaim deed", what := "restore consideration received or pay value equivalent to United States", cond := ["grantee is person from whom title acquired"], quote := "consideration given by the United States for" }] }],
-    worded := [none] }
-
-noncomputable def c_s2254 : Coverage :=
-  { sec := UsLaw.Usc.T7.«s2254»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s2254», "", none⟩, rules := [{ kind := .appropriation, who := "Agricultural Research Service", what := "use appropriations for aircraft operation and replacement purchase up to one", amt := "1", quote := "purchase of not to exceed one" }] }],
-    worded := [none] }
-
-noncomputable def c_s2254a : Coverage :=
-  { sec := UsLaw.Usc.T7.«s2254a»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s2254a», "", none⟩, rules := [{ kind := .prohibition, who := "Agricultural Research Service", what := "use appropriated funds for tobacco production, processing, or marketing research", when := "on and after December 26, 2007", quote := "none of the funds appropriated under" }] }],
-    worded := [none] }
-
-noncomputable def c_s2254b : Coverage :=
-  { sec := UsLaw.Usc.T7.«s2254b»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s2254b», "", none⟩, rules := [{ kind := .prohibition, who := "Agricultural Research Service", what := "use appropriated funds for tobacco production, processing, or marketing research", when := "on and after December 26, 2007", quote := "none of the funds appropriated under" },
-        { kind := .exemption, who := "Agricultural Research Service", what := "prohibition does not apply to medical, biotech, food, or industrial tobacco research", when := "on and after December 26, 2007", quote := "this paragraph shall not apply to" }] }],
-    worded := [none] }
-
-noncomputable def c_s2254c : Coverage :=
-  { sec := UsLaw.Usc.T7.«s2254c»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s2254c», "", none⟩, rules := [{ kind := .appropriation, who := "Agricultural Research Service", what := "$20,000,000 for each of fiscal years 2021 and 2022 for nutrition research", when := "fiscal years 2021 and 2022", amt := "$20,000,000", quote := "$20,000,000 for each of fiscal" }] }],
-    worded := [none] }
-
-noncomputable def c_s2255 : Coverage :=
-  { sec := UsLaw.Usc.T7.«s2255»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s2255», "", none⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "expend funds for US membership share in international wheat or sugar bodies", cond := ["provision made in applicable appropriation within cost limits"], quote := "expend funds, available for agricultural conservation" }] }],
-    worded := [none] }
-
-noncomputable def c_s2255a : Coverage :=
-  { sec := UsLaw.Usc.T7.«s2255a»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s2255a», "", none⟩, rules := [{ kind := .permission, who := "Department of Agriculture", what := "use appropriations for financial assistance to national and international conferences", cond := ["conferences support agency programs"], when := "on and after October 21, 1993", quote := "appropriations available to the Department of" }] }],
-    worded := [none] }
-
-noncomputable def c_s2255b : Coverage :=
-  { sec := UsLaw.Usc.T7.«s2255b»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s2255b», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2255b», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "submit annual report on USDA conferences to congressional committees", when := "Not later than September 30 each year", refs := [⟨UsLaw.Usc.T7.«s2255b», "a/2", some 2⟩, ⟨UsLaw.Usc.T7.«s2255b», "a/3", some 9⟩], quote := "the Secretary of Agriculture shall submit" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2255b», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2255b», "a/2/A", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2255b», "a/2/A/i", some 4⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "include conference name in report", refs := [⟨UsLaw.Usc.T7.«s2255b», "a/1", some 1⟩], quote := "the name of the conference" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2255b», "a/2/A/ii", some 5⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "include conference location in report", refs := [⟨UsLaw.Usc.T7.«s2255b», "a/1", some 1⟩], quote := "the location of the conference" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2255b», "a/2/A/iii", some 6⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "include number of attending USDA employees in report", refs := [⟨UsLaw.Usc.T7.«s2255b», "a/1", some 1⟩], quote := "the number of Department of Agriculture employees" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2255b», "a/2/A/iv", some 7⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "include conference costs including travel expenses in report", refs := [⟨UsLaw.Usc.T7.«s2255b», "a/1", some 1⟩], quote := "the costs (including travel expenses) relating" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2255b», "a/2/B", some 8⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "include procurement contracting procedures description in report", cond := ["Department awarded procurement contract"], refs := [⟨UsLaw.Usc.T7.«s2255b», "a/1", some 1⟩], quote := "a description of the contracting procedures" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2255b», "a/3", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2255b», "a/3/A", some 10⟩, rules := [{ kind := .exemption, who := "Secretary of Agriculture", what := "report requirement does not apply to conference costing under $50,000", amt := "< $50,000", refs := [⟨UsLaw.Usc.T7.«s2255b», "a/1", some 1⟩], quote := "the requirement in paragraph (1) shall not apply" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2255b», "a/3/B", some 11⟩, rules := [{ kind := .exemption, who := "Secretary of Agriculture", what := "report requirement does not apply to specified official foreign conference", scope := "outside of the United States", refs := [⟨UsLaw.Usc.T7.«s2255b», "a/1", some 1⟩], quote := "outside of the United States that is attended" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2255b», "b", some 12⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "post conference report publicly on USDA website in searchable format", refs := [⟨UsLaw.Usc.T7.«s2255b», "a", some 0⟩], quote := "shall be posted in a searchable format" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2255b», "c", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2255b», "c/1", some 14⟩, rules := [{ kind := .definition, who := "conference", what := "meeting for consultation, education, awareness, or discussion with USDA participants and travel/lodging costs", refs := [⟨UsLaw.Usc.T7.«s2255b», "c/2", some 19⟩], quote := "means a meeting that" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2255b», "c/1/A", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2255b», "c/1/B", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2255b», "c/1/C", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2255b», "c/1/D", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2255b», "c/2", some 19⟩, rules := [{ kind := .definition, who := "conference", what := "does not include certain independent continuing education or curriculum-based training programs", refs := [⟨UsLaw.Usc.T7.«s2255b», "c/1", some 14⟩], quote := "does not include any training program" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s2256 : Coverage :=
-  { sec := UsLaw.Usc.T7.«s2256»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s2256», "", none⟩, rules := [{ kind := .permission, who := "head of department or independent establishment", what := "transfer necessary funds to USDA for inspections, analyses, and tests", cond := ["approved by Secretary of Agriculture"], quote := "may, with the approval of the Secretary, transfer" }] }],
-    worded := [none] }
-
-noncomputable def c_s2257 : Coverage :=
-  { sec := UsLaw.Usc.T7.«s2257»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s2257», "", none⟩, rules := [{ kind := .permission, who := "Department of Agriculture", what := "interchange up to 7 percent of miscellaneous expenses into general expenses", exc := ["extraordinary emergency allows more to be added"], amt := "<= 7%", quote := "Not to exceed 7 per centum" }] }],
-    worded := [none] }
-
-noncomputable def c_s2258 : Coverage :=
-  { sec := UsLaw.Usc.T7.«s2258»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s2258», "", none⟩, rules := [{ kind := .power, who := "Department of Agriculture", what := "subscribe for newspapers necessary to carry out authorized work", quote := "is authorized to subscribe for such newspapers" }] }],
-    worded := [none] }
-
-noncomputable def c_s2259 : Coverage :=
-  { sec := UsLaw.Usc.T7.«s2259»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s2259», "", none⟩, rules := [{ kind := .effect, who := "market-inspection certificate", what := "received in all US courts as prima facie evidence of truth", quote := "shall be received in all courts" }] }],
-    worded := [none] }
-
-noncomputable def c_s2261 : Coverage :=
-  { sec := UsLaw.Usc.T7.«s2261»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s2261», "", none⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "credit foreign market development contributions and exhibition proceeds to appropriations", quote := "is authorized to credit contributions from individuals" }] }],
-    worded := [none] }
-
-noncomputable def c_s2262 : Coverage :=
-  { sec := UsLaw.Usc.T7.«s2262»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s2262», "", none⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "obtain liability insurance for USDA employees operating US motor vehicles abroad", scope := "foreign country", quote := "is authorized to obtain insurance to cover" }] }],
-    worded := [none] }
-
-noncomputable def c_s2262a : Coverage :=
-  { sec := UsLaw.Usc.T7.«s2262a»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s2262a», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "pay tort claims arising outside the United States", scope := "outside the United States", refs := [⟨UsLaw.Usc.T7.«s2262a», "b", some 1⟩], quote := "may pay a tort claim in the manner" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2262a», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Secretary of Agriculture", what := "allow tort claim unless presented in writing within 2 years", when := "within 2 years after claim accrues", quote := "A claim may not be allowed" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2262a», "c", some 2⟩, rules := [{ kind := .effect, who := "award or denial of claim", what := "final notwithstanding any other provision of law", quote := "an award or denial of a claim" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s2263 : Coverage :=
-  { sec := UsLaw.Usc.T7.«s2263»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s2263», "", none⟩, rules := [{ kind := .power, who := "Department of Agriculture", what := "charge appropriation for benefit of another appropriation if later credited", when := "not later than close of fiscal year", quote := "each appropriation available to the Department of Agriculture" }] }],
-    worded := [none] }
-
-noncomputable def c_s2264 : Coverage :=
-  { sec := UsLaw.Usc.T7.«s2264»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s2264», "", none⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "accept, receive, hold, and administer gifts for National Agricultural Library", exc := ["conditioned on non-gift expenditure unapproved by Congress"], quote := "is hereby authorized to accept, receive, hold" }] }],
-    worded := [none] }
-
-noncomputable def c_s2265 : Coverage :=
-  { sec := UsLaw.Usc.T7.«s2265»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s2265», "", none⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "deposit National Agricultural Library gifts or proceeds in Treasury separate account", quote := "shall be deposited in the Treasury of the United States" }] }],
-    worded := [none] }
-
-noncomputable def c_s2266 : Coverage :=
-  { sec := UsLaw.Usc.T7.«s2266»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s2266», "a", some 0⟩, rules := [{ kind := .purpose, who := "Congress", what := "reaffirms historical policy to foster and encourage family farm system", quote := "Congress reaffirms the historical policy" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2266», "b", some 1⟩, rules := [] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s2266a : Coverage :=
-  { sec := UsLaw.Usc.T7.«s2266a»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s2266a», "", none⟩, rules := [{ kind := .establishment, who := "Secretary of Agriculture", what := "program recognizing qualifying Century Farms", refs := [⟨UsLaw.Usc.T7.«s2266a», "1", some 0⟩, ⟨UsLaw.Usc.T7.«s2266a», "2/A", some 2⟩], quote := "The Secretary shall establish a program" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2266a», "1", some 0⟩, rules := [{ kind := .effect, who := "farm", what := "qualifies for recognition if recognized by State department or organization", refs := [⟨UsLaw.Usc.T7.«s2266a», "", none⟩], quote := "a State department of agriculture or similar" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2266a», "2/A", some 2⟩, rules := [{ kind := .effect, who := "farm", what := "qualifies if defined as farm or ranch under 7 CFR 4284.902", refs := [⟨UsLaw.Usc.T7.«s2266a», "", none⟩, ⟨UsLaw.Usc.T7.«s2266a», "2/B", some 3⟩, ⟨UsLaw.Usc.T7.«s2266a», "2/C", some 4⟩], quote := "is defined as a farm or ranch" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2266a», "2/B", some 3⟩, rules := [{ kind := .effect, who := "farm", what := "qualifies if continuously operated for at least 100 years", refs := [⟨UsLaw.Usc.T7.«s2266a», "", none⟩, ⟨UsLaw.Usc.T7.«s2266a», "2/A", some 2⟩, ⟨UsLaw.Usc.T7.«s2266a», "2/C", some 4⟩], quote := "has been in continuous operation for at least 100 years" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2266a», "2/C", some 4⟩, rules := [{ kind := .effect, who := "farm", what := "qualifies if owned by same family for 100 consecutive years", refs := [⟨UsLaw.Usc.T7.«s2266a», "", none⟩, ⟨UsLaw.Usc.T7.«s2266a», "2/A", some 2⟩, ⟨UsLaw.Usc.T7.«s2266a», "2/B", some 3⟩], quote := "has been owned by the same family" }] }],
-    worded := [none, some 0, some 2, some 3, some 4] }
-
-noncomputable def c_s2266b : Coverage :=
-  { sec := UsLaw.Usc.T7.«s2266b»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s2266b», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2266b», "a/1", some 1⟩, rules := [{ kind := .definition, who := "eligible documentation", what := "includes court order, deed certification, tenancy agreement, tax returns, self-certification, or USDA-identified documents", refs := [⟨UsLaw.Usc.T7.«s2266b», "b/1", some 14⟩, ⟨UsLaw.Usc.T7.«s2266b», "c", some 16⟩], quote := "The term “eligible documentation”, with respect" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2266b», "a/1/A", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2266b», "a/1/A/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2266b», "a/1/A/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2266b», "a/1/B", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2266b», "a/1/B/i", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2266b», "a/1/B/ii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2266b», "a/1/B/iii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2266b», "a/1/C", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2266b», "a/1/D", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2266b», "a/1/E", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2266b», "a/2", some 12⟩, rules := [{ kind := .definition, who := "farm number", what := "has meaning given in 7 CFR 718.2 on Dec 20, 2018", quote := "The term “farm number” has the meaning" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2266b», "b", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2266b», "b/1", some 14⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "assign farm number to operator providing eligible documentation of land control", refs := [⟨UsLaw.Usc.T7.«s2266b», "a/1", some 1⟩], quote := "The Secretary shall provide for the assignment" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2266b», "b/2", some 15⟩, rules := [{ kind := .effect, who := "farm number", what := "satisfies any USDA farm number requirement for program participation", refs := [⟨UsLaw.Usc.T7.«s2266b», "b/1", some 14⟩], quote := "shall be sufficient to satisfy any requirement" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2266b», "c", some 16⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "identify alternative forms of eligible documentation for farm number assignment", refs := [⟨UsLaw.Usc.T7.«s2266b», "b/1", some 14⟩], quote := "The Secretary shall identify alternative forms" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s2268 : Coverage :=
-  { sec := UsLaw.Usc.T7.«s2268»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s2268», "", none⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "relinquish legislative jurisdiction over USDA lands to a State", quote := "may, whenever he considers it desirable, relinquish" }] }],
-    worded := [none] }
-
-noncomputable def c_s2268a : Coverage :=
-  { sec := UsLaw.Usc.T7.«s2268a»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s2268a», "a", some 0⟩, rules := [{ kind := .power, who := "Department of Agriculture", what := "acquire land or interest by purchase, exchange, or otherwise", cond := ["provision made in applicable appropriation or other law"], quote := "is authorized to acquire land, or interest" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2268a», "b", some 1⟩, rules := [{ kind := .power, who := "Department of Agriculture", what := "expend land purchase appropriations for purchase options up to $1", exc := ["otherwise provided in appropriation or other law"], amt := "<= $1", quote := "may be expended for options to purchase" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s2269 : Coverage :=
-  { sec := UsLaw.Usc.T7.«s2269»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s2269», "", none⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "accept, receive, hold, utilize, and administer gifts of property", quote := "is authorized to accept, receive, hold, utilize" }] }],
-    worded := [none] }
-
-noncomputable def c_s2270 : Coverage :=
-  { sec := UsLaw.Usc.T7.«s2270»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s2270», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2270», "1", some 0⟩, rules := [{ kind := .power, who := "designated OIG employee", what := "make warrantless arrest for criminal felony violation under specified conditions", refs := [⟨UsLaw.Usc.T7.«s2270», "", none⟩], quote := "make an arrest without a warrant" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2270», "2", some 1⟩, rules := [{ kind := .power, who := "designated OIG employee", what := "execute warrants for arrest, search of premises, or seizure of evidence", refs := [⟨UsLaw.Usc.T7.«s2270», "", none⟩], quote := "execute a warrant for an arrest" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2270», "3", some 2⟩, rules := [{ kind := .power, who := "designated OIG employee", what := "carry a firearm while engaged in official duties", refs := [⟨UsLaw.Usc.T7.«s2270», "", none⟩], quote := "carry a firearm" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s2270a : Coverage :=
-  { sec := UsLaw.Usc.T7.«s2270a»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s2270a», "", none⟩, rules := [{ kind := .effect, who := "transferred forfeiture funds", what := "deposited to account credit for law enforcement activities until expended", when := "For fiscal year 1999 and thereafter", quote := "shall be deposited to the credit of this account" }] }],
-    worded := [none] }
-
-noncomputable def c_s2270b : Coverage :=
-  { sec := UsLaw.Usc.T7.«s2270b»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s2270b», "", none⟩, rules := [{ kind := .duty, who := "Inspector General of the Department of Agriculture", what := "conduct independent investigation of Forest Service fatality from wildfire entrapment/burnover", quote := "shall conduct an investigation of the fatality" }] }],
-    worded := [none] }
-
-noncomputable def c_s2270c : Coverage :=
-  { sec := UsLaw.Usc.T7.«s2270c»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s2270c», "", none⟩, rules := [{ kind := .duty, who := "Inspector General of the Department of Agriculture", what := "submit report on firefighter fatality investigation to Congress and Secretary", when := "As soon as possible after completing investigation", refs := [⟨UsLaw.Usc.T7.«s2270b», "", none⟩], quote := "shall submit to Congress and the Secretary" }] }],
-    worded := [none] }
-
-noncomputable def c_s2271 : Coverage :=
-  { sec := UsLaw.Usc.T7.«s2271»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s2271», "", none⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "increase efforts providing marketing education to small and medium family farms", quote := "shall take such steps as may be necessary" }] }],
-    worded := [none] }
-
-noncomputable def c_s2271a : Coverage :=
-  { sec := UsLaw.Usc.T7.«s2271a»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s2271a», "", none⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "establish program to train farmers and ranchers in advanced marketing techniques", quote := "may establish a program to train farmers" }] }],
-    worded := [none] }
-
-noncomputable def c_s2272 : Coverage :=
-  { sec := UsLaw.Usc.T7.«s2272»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s2272», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "establish program to use volunteers in USDA programs", quote := "may establish a program to use volunteers" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2272», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "accept uncompensated voluntary service that does not displace USDA employees", refs := [⟨UsLaw.Usc.T7.«s2272», "b/1", some 2⟩, ⟨UsLaw.Usc.T7.«s2272», "b/2", some 3⟩], quote := "may accept, subject to regulations issued" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2272», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2272», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2272», "c", some 4⟩, rules := [{ kind := .effect, who := "volunteer", what := "not considered Federal employee except for injury compensation and tort claims", refs := [⟨UsLaw.Usc.T7.«s2272», "a", some 0⟩], quote := "shall not be considered a Federal employee" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s2272a : Coverage :=
-  { sec := UsLaw.Usc.T7.«s2272a»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s2272a», "", none⟩, rules := [{ kind := .permission, who := "Department of Agriculture", what := "use appropriated funds for volunteer incidental expenses and promotional items", when := "On and after August 6, 1996", quote := "may be used for incidental expenses" }] }],
-    worded := [none] }
-
-noncomputable def c_s2273 : Coverage :=
-  { sec := UsLaw.Usc.T7.«s2273»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s2273», "", none⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "assist in local search and rescue operations upon local authority request", quote := "may assist, through the use of Soil Conservation Service" }] }],
-    worded := [none] }
-
-noncomputable def c_s2274 : Coverage :=
-  { sec := UsLaw.Usc.T7.«s2274»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s2274», "", none⟩, rules := [{ kind := .permission, who := "designated USDA employee", what := "carry and use firearm for self-protection during animal quarantine enforcement", quote := "may carry a firearm and use a firearm" }] }],
-    worded := [none] }
-
-noncomputable def c_s2274a : Coverage :=
-  { sec := UsLaw.Usc.T7.«s2274a»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s2274a», "", none⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "permit remote field employees to carry and use firearms for protection", when := "On and after December 8, 2004", quote := "is authorized to permit employees of the United States" }] }],
-    worded := [none] }
-
-noncomputable def c_s2276 : Coverage :=
-  { sec := UsLaw.Usc.T7.«s2276»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s2276», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2276», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "use covered furnished information other than for non-identifiable aggregate data | use such information for a purpose other than", refs := [⟨UsLaw.Usc.T7.«s2276», "d", some 10⟩], quote := "neither the Secretary of Agriculture, any other officer" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2276», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "publicly disclose covered information unless converted to non-identifying statistical/aggregate form", refs := [⟨UsLaw.Usc.T7.«s2276», "d", some 10⟩], quote := "disclose such information to the public, unless" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2276», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "disclose certain NRI or 2018 Act data outside USDA without aggregation", refs := [⟨UsLaw.Usc.T7.«s2276», "d/12", some 22⟩, ⟨UsLaw.Usc.T7.«s2276», "d/13", some 23⟩], quote := "disclose the information to any person or any Federal" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2276», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2276», "b/1", some 5⟩, rules := [{ kind := .prohibition, who := "Federal officer or employee", what := "require person to furnish copy of statistical info provided to USDA", exc := ["Secretary of Agriculture"], refs := [⟨UsLaw.Usc.T7.«s2276», "d", some 10⟩], quote := "no department, agency, officer, or employee" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2276», "b/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2276», "b/2/A", some 7⟩, rules := [{ kind := .effect, who := "statistical information copy", what := "immune from mandatory disclosure of any type including legal process", refs := [⟨UsLaw.Usc.T7.«s2276», "b/1", some 5⟩], quote := "shall be immune from mandatory disclosure" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2276», "b/2/B", some 8⟩, rules := [{ kind := .prohibition, who := "person", what := "admit copy as evidence or use in proceeding without supplier consent", refs := [⟨UsLaw.Usc.T7.«s2276», "b/1", some 5⟩], quote := "shall not, without the consent of such person" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2276», "c", some 9⟩, rules := [{ kind := .penalty, who := "person", what := "fine up to $10,000, imprisonment up to 1 year, or both", amt := "<= $10,000", refs := [⟨UsLaw.Usc.T7.«s2276», "a", some 0⟩], quote := "shall be fined not more than $10,000" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2276», "d", some 10⟩, rules := [{ kind := .definition, who := "provision of law referred to in this subsection", what := "statutes specified in paragraphs (1) through (13)", refs := [⟨UsLaw.Usc.T7.«s2276», "d/1", some 11⟩, ⟨UsLaw.Usc.T7.«s2276», "d/13", some 23⟩], quote := "For purposes of this section, a provision of law" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2276», "d/1", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2276», "d/2", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2276», "d/3", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2276», "d/4", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2276», "d/5", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2276», "d/6", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2276», "d/7", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2276», "d/8", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2276», "d/9", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2276», "d/10", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2276», "d/11", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2276», "d/12", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2276», "d/13", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2276», "e", some 24⟩, rules := [{ kind := .exemption, who := "Secretary of Agriculture", what := "section does not prohibit release of information under 13 USC 2101", refs := [⟨UsLaw.Usc.T7.«s2276», "a", some 0⟩], quote := "This section shall not prohibit the release" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
-
-noncomputable def c_s2277 : Coverage :=
-  { sec := UsLaw.Usc.T7.«s2277»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s2277», "", none⟩, rules := [{ kind := .permission, who := "Animal and Plant Health Inspection Service", what := "use funds to contract with individuals for services abroad", scope := "outside of the United States", quote := "shall be available for contracting with individuals" },
-        { kind := .effect, who := "foreign contractor", what := "not regarded as officer or employee under OPM-administered laws", scope := "outside of the United States", quote := "Such individuals shall not be regarded as officers" }] }],
-    worded := [none] }
-
-noncomputable def c_s2278 : Coverage :=
-  { sec := UsLaw.Usc.T7.«s2278»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s2278», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "consult with USTR regarding consistency with international obligations", cond := ["order provides assessment on imports"], when := "before promulgation or amendment; after November 28, 1990", quote := "shall consult with the United States" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2278», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "ensure order, plan, amendment, implementation, enforcement, or program complies with obligations", quote := "shall take all steps necessary and" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2278», "c", some 2⟩, rules := [{ kind := .effect, who := "this section", what := "not construed as providing a cause of action", quote := "construed as providing for a cause" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s2279 : Coverage :=
-  { sec := UsLaw.Usc.T7.«s2279»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "a/1", some 1⟩, rules := [{ kind := .definition, who := "agricultural programs", what := "those established or authorized by specified Acts or deemed appropriate", refs := [⟨UsLaw.Usc.T7.«s2279», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T7.«s2279», "a/1/B", some 3⟩, ⟨UsLaw.Usc.T7.«s2279», "a/1/C", some 4⟩, ⟨UsLaw.Usc.T7.«s2279», "a/1/D", some 5⟩, ⟨UsLaw.Usc.T7.«s2279», "a/1/E", some 6⟩, ⟨UsLaw.Usc.T7.«s2279», "a/1/F", some 7⟩, ⟨UsLaw.Usc.T7.«s2279», "a/1/G", some 8⟩], quote := "The term “agricultural programs” are those" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "a/1/A", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "a/1/B", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "a/1/C", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "a/1/D", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "a/1/E", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "a/1/F", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "a/1/G", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "a/2", some 9⟩, rules := [{ kind := .definition, who := "beginning farmer or rancher", what := "person operating farm or ranch <=10 years meeting Secretary criteria", refs := [⟨UsLaw.Usc.T7.«s2279», "a/2/A/i", some 11⟩, ⟨UsLaw.Usc.T7.«s2279», "a/2/A/ii", some 12⟩, ⟨UsLaw.Usc.T7.«s2279», "a/2/B", some 13⟩], quote := "The term “beginning farmer or rancher”" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "a/2/A/i", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "a/2/A/ii", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "a/2/B", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "a/3", some 14⟩, rules := [{ kind := .definition, who := "Department", what := "Department of Agriculture", quote := "The term “Department” means the Department" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "a/4", some 15⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of Agriculture", quote := "The term “Secretary” means the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "a/5", some 16⟩, rules := [{ kind := .definition, who := "socially disadvantaged farmer or rancher", what := "farmer or rancher who is member of socially disadvantaged group", refs := [⟨UsLaw.Usc.T7.«s2279», "a/6", some 17⟩], quote := "The term “socially disadvantaged farmer or" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "a/6", some 17⟩, rules := [{ kind := .definition, who := "socially disadvantaged group", what := "group whose members were subjected to racial or ethnic prejudice", quote := "The term “socially disadvantaged group” means" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "a/7", some 18⟩, rules := [{ kind := .definition, who := "veteran farmer or rancher", what := "Armed Forces veteran operating farm <=10 years or recent veteran", refs := [⟨UsLaw.Usc.T7.«s2279», "a/7/A", some 19⟩, ⟨UsLaw.Usc.T7.«s2279», "a/7/B", some 20⟩, ⟨UsLaw.Usc.T7.«s2279», "a/7/C", some 21⟩], quote := "The term “veteran farmer or rancher”" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "a/7/A", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "a/7/B", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "a/7/C", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "b", some 22⟩, rules := [{ kind := .duty, who := "Secretary", what := "encourage and assist targeted farmers through education, training, and participation", refs := [⟨UsLaw.Usc.T7.«s2279», "b/1", some 23⟩, ⟨UsLaw.Usc.T7.«s2279», "b/2", some 24⟩], quote := "The Secretary shall carry out this section" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "b/1", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "b/2", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "c", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "c/1", some 26⟩, rules := [{ kind := .definition, who := "eligible entity", what := "specified community-based, educational, or tribal organizations", scope := "c", refs := [⟨UsLaw.Usc.T7.«s2279», "c/1/A", some 27⟩, ⟨UsLaw.Usc.T7.«s2279», "c/1/B", some 31⟩, ⟨UsLaw.Usc.T7.«s2279», "c/1/C", some 32⟩, ⟨UsLaw.Usc.T7.«s2279», "c/1/D", some 33⟩, ⟨UsLaw.Usc.T7.«s2279», "c/1/E", some 34⟩, ⟨UsLaw.Usc.T7.«s2279», "c/1/F", some 35⟩, ⟨UsLaw.Usc.T7.«s2279», "c/1/G", some 36⟩], quote := "In this subsection, the term “eligible" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "c/1/A", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "c/1/A/i", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "c/1/A/ii", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "c/1/A/iii", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "c/1/B", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "c/1/C", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "c/1/D", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "c/1/E", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "c/1/F", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "c/1/G", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "c/2", some 37⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "carry out outreach and technical assistance program for targeted farmers", when := "fiscal years 2019 through 2023", refs := [⟨UsLaw.Usc.T7.«s2279», "l", some 182⟩, ⟨UsLaw.Usc.T7.«s2279», "c/2/A", some 38⟩, ⟨UsLaw.Usc.T7.«s2279», "c/2/B", some 39⟩], quote := "Using funds made available under subsection (l)," }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "c/2/A", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "c/2/B", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "c/3", some 40⟩, rules := [{ kind := .duty, who := "Secretary", what := "use outreach and technical assistance program exclusively for specified purposes", refs := [⟨UsLaw.Usc.T7.«s2279», "c/2", some 37⟩, ⟨UsLaw.Usc.T7.«s2279», "c/3/A", some 41⟩, ⟨UsLaw.Usc.T7.«s2279», "c/3/B/i", some 43⟩, ⟨UsLaw.Usc.T7.«s2279», "c/3/B/ii", some 44⟩], quote := "The outreach and technical assistance program under" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "c/3/A", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "c/3/B", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "c/3/B/i", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "c/3/B/ii", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "c/4", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "c/4/A", some 46⟩, rules := [{ kind := .power, who := "Secretary", what := "grant or contract with eligible entities for outreach and technical assistance", refs := [⟨UsLaw.Usc.T7.«s2279», "c/1", some 26⟩, ⟨UsLaw.Usc.T7.«s2279», "c/3", some 40⟩], quote := "The Secretary may make grants to, and" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "c/4/B", some 47⟩, rules := [{ kind := .effect, who := "authority under section", what := "is in addition to any other authority provided by law", quote := "The authority to carry out this section" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "c/4/C", some 48⟩, rules := [{ kind := .power, who := "Secretary", what := "grant or contract with organizations funded before January 1, 1996", quote := "the Secretary may make grants to, and" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "c/4/D", some 49⟩, rules := [{ kind := .duty, who := "Secretary", what := "submit and publish annual report on outreach and assistance program", refs := [⟨UsLaw.Usc.T7.«s2279», "c/4/D/i", some 50⟩, ⟨UsLaw.Usc.T7.«s2279», "c/4/D/ii", some 51⟩, ⟨UsLaw.Usc.T7.«s2279», "c/4/D/iii", some 52⟩, ⟨UsLaw.Usc.T7.«s2279», "c/4/D/iv", some 53⟩, ⟨UsLaw.Usc.T7.«s2279», "c/4/D/v", some 54⟩, ⟨UsLaw.Usc.T7.«s2279», "c/4/D/vi", some 55⟩, ⟨UsLaw.Usc.T7.«s2279», "c/4/D/vii", some 56⟩], quote := "The Secretary shall submit to the Committee" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "c/4/D/i", some 50⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "c/4/D/ii", some 51⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "c/4/D/iii", some 52⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "c/4/D/iv", some 53⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "c/4/D/v", some 54⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "c/4/D/vi", some 55⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "c/4/D/vii", some 56⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "c/4/E", some 57⟩, rules := [{ kind := .effect, who := "grant, contract, or agreement", what := "term not longer than 3 years and at most $250,000 per year", amt := "$250,000", refs := [⟨UsLaw.Usc.T7.«s2279», "c/4/A", some 46⟩, ⟨UsLaw.Usc.T7.«s2279», "c/4/E/i", some 58⟩, ⟨UsLaw.Usc.T7.«s2279», "c/4/E/ii", some 59⟩], quote := "A grant, contract, or agreement entered" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "c/4/E/i", some 58⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "c/4/E/ii", some 59⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "c/4/F", some 60⟩, rules := [{ kind := .duty, who := "Secretary", what := "prioritize nongovernmental and community-based organizations with targeted expertise", refs := [⟨UsLaw.Usc.T7.«s2279», "c/4/A", some 46⟩], quote := "the Secretary shall give priority to nongovernmental" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "c/4/G", some 61⟩, rules := [{ kind := .duty, who := "Secretary", what := "ensure geographical diversity of eligible entities to maximum extent practicable", refs := [⟨UsLaw.Usc.T7.«s2279», "c/4/A", some 46⟩], quote := "the Secretary shall ensure the geographical diversity" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "c/4/H", some 62⟩, rules := [{ kind := .prohibition, who := "recipient of grant, contract, or agreement", what := "must not use funds for planning, repair, acquisition, or construction", refs := [⟨UsLaw.Usc.T7.«s2279», "c/4/A", some 46⟩], quote := "may not be used for the planning," }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "c/4/I", some 63⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish and use external peer review process for grants and contracts", refs := [⟨UsLaw.Usc.T7.«s2279», "c/4/A", some 46⟩, ⟨UsLaw.Usc.T7.«s2279», "c/4/I/i", some 64⟩, ⟨UsLaw.Usc.T7.«s2279», "c/4/I/ii", some 65⟩], quote := "The Secretary shall establish a fair and" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "c/4/I/i", some 64⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "c/4/I/ii", some 65⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "c/4/J", some 66⟩, rules := [{ kind := .duty, who := "Secretary", what := "seek input from eligible entities not less than once each year", when := "not less than once each year", quote := "The Secretary shall seek input from eligible" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "c/5", some 67⟩, rules := [{ kind := .duty, who := "Secretary", what := "grant funds to eligible 1890 college to establish policy research center", quote := "The Secretary shall award a grant to" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d", some 68⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/1", some 69⟩, rules := [{ kind := .duty, who := "Secretary", what := "make competitive grants or cooperative agreements for beginning farmer initiatives", when := "fiscal years 2019 through 2023", refs := [⟨UsLaw.Usc.T7.«s2279», "l", some 182⟩], quote := "the Secretary, acting through the Director of" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/2", some 70⟩, rules := [{ kind := .permission, who := "Secretary", what := "include specified subject-area programs and services in beginning farmer initiatives", refs := [⟨UsLaw.Usc.T7.«s2279», "d/1", some 69⟩, ⟨UsLaw.Usc.T7.«s2279», "d/2/A", some 71⟩, ⟨UsLaw.Usc.T7.«s2279», "d/2/B", some 72⟩, ⟨UsLaw.Usc.T7.«s2279», "d/2/C", some 73⟩, ⟨UsLaw.Usc.T7.«s2279», "d/2/D", some 74⟩, ⟨UsLaw.Usc.T7.«s2279», "d/2/E", some 75⟩, ⟨UsLaw.Usc.T7.«s2279», "d/2/F", some 76⟩, ⟨UsLaw.Usc.T7.«s2279», "d/2/G", some 77⟩, ⟨UsLaw.Usc.T7.«s2279», "d/2/H", some 78⟩, ⟨UsLaw.Usc.T7.«s2279», "d/2/I", some 79⟩, ⟨UsLaw.Usc.T7.«s2279», "d/2/J", some 80⟩, ⟨UsLaw.Usc.T7.«s2279», "d/2/K", some 81⟩, ⟨UsLaw.Usc.T7.«s2279», "d/2/L", some 82⟩, ⟨UsLaw.Usc.T7.«s2279», "d/2/M", some 83⟩, ⟨UsLaw.Usc.T7.«s2279», "d/2/N", some 84⟩, ⟨UsLaw.Usc.T7.«s2279», "d/2/O", some 85⟩], quote := "Initiatives described in paragraph (1) may include" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/2/A", some 71⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/2/B", some 72⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/2/C", some 73⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/2/D", some 74⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/2/E", some 75⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/2/F", some 76⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/2/G", some 77⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/2/H", some 78⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/2/I", some 79⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/2/J", some 80⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/2/K", some 81⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/2/L", some 82⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/2/M", some 83⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/2/N", some 84⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/2/O", some 85⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/3", some 86⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/3/A", some 87⟩, rules := [{ kind := .duty, who := "recipient or participant", what := "be collaborative network or partnership of public or private entities", scope := "d", quote := "the recipient of the grant or participant" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/3/B", some 88⟩, rules := [{ kind := .permission, who := "recipient or participant", what := "include specified educational, governmental, or community-based partners", scope := "d", refs := [⟨UsLaw.Usc.T7.«s2279», "d/3/A", some 87⟩, ⟨UsLaw.Usc.T7.«s2279», "d/3/B/i", some 89⟩, ⟨UsLaw.Usc.T7.«s2279», "d/3/B/ii", some 90⟩, ⟨UsLaw.Usc.T7.«s2279», "d/3/B/iii", some 91⟩, ⟨UsLaw.Usc.T7.«s2279», "d/3/B/iv", some 92⟩, ⟨UsLaw.Usc.T7.«s2279», "d/3/B/v", some 93⟩], quote := "A recipient of a grant or a" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/3/B/i", some 89⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/3/B/ii", some 90⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/3/B/iii", some 91⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/3/B/iv", some 92⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/3/B/v", some 93⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/4", some 94⟩, rules := [{ kind := .effect, who := "grant or cooperative agreement", what := "term not longer than 3 years and at most $250,000 yearly", amt := "$250,000", scope := "d", refs := [⟨UsLaw.Usc.T7.«s2279», "d/4/A", some 95⟩, ⟨UsLaw.Usc.T7.«s2279», "d/4/B", some 96⟩], quote := "A grant or cooperative agreement under this" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/4/A", some 95⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/4/B", some 96⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/5", some 97⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/5/A", some 98⟩, rules := [{ kind := .duty, who := "recipient or participant", what := "provide cash or in-kind match equal to 25 percent of funds", exc := ["d/5/B"], amt := "25%", scope := "d", quote := "a recipient or participant shall provide a" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/5/B", some 99⟩, rules := [{ kind := .power, who := "Secretary", what := "waive or reduce matching requirement to reach underserved area or population", refs := [⟨UsLaw.Usc.T7.«s2279», "d/5/A", some 98⟩], quote := "The Secretary may waive or reduce the" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/6", some 100⟩, rules := [{ kind := .duty, who := "Secretary", what := "evaluate specified criteria regarding grant or cooperative agreement applications", scope := "d", refs := [⟨UsLaw.Usc.T7.«s2279», "d/6/A", some 101⟩, ⟨UsLaw.Usc.T7.«s2279», "d/6/B", some 102⟩, ⟨UsLaw.Usc.T7.«s2279», "d/6/C", some 103⟩, ⟨UsLaw.Usc.T7.«s2279», "d/6/D", some 104⟩, ⟨UsLaw.Usc.T7.«s2279», "d/6/E", some 105⟩, ⟨UsLaw.Usc.T7.«s2279», "d/6/F", some 106⟩, ⟨UsLaw.Usc.T7.«s2279», "d/6/G", some 110⟩], quote := "the Secretary shall evaluate, with respect to" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/6/A", some 101⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/6/B", some 102⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/6/C", some 103⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/6/D", some 104⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/6/E", some 105⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/6/F", some 106⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/6/F/i", some 107⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/6/F/ii", some 108⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/6/F/iii", some 109⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/6/G", some 110⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/7", some 111⟩, rules := [{ kind := .duty, who := "Secretary", what := "ensure geographical diversity of recipients or participants to maximum extent practicable", scope := "d", quote := "the Secretary shall ensure the geographical diversity" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/8", some 112⟩, rules := [{ kind := .duty, who := "Secretary", what := "prioritize partnerships led by or including community-based or educational organizations", scope := "d", quote := "the Secretary shall give priority to partnerships" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/9", some 113⟩, rules := [{ kind := .prohibition, who := "recipient or participant", what := "must not use funds for planning, repair, acquisition, or construction", scope := "d", quote := "may not be used for the planning," }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/10", some 114⟩, rules := [{ kind := .permission, who := "recipient or participant", what := "coordinate with recipient of grant or cooperative agreement regarding disabled veterans", scope := "d", quote := "may coordinate with a recipient of a" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/11", some 115⟩, rules := [{ kind := .permission, who := "Secretary", what := "award grant or cooperative agreement to recipient for consecutive years", scope := "d", quote := "may be made to a recipient or" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/12", some 116⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/12/A", some 117⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish and use external peer review process for grants or agreements", scope := "d", refs := [⟨UsLaw.Usc.T7.«s2279», "d/12/B", some 118⟩], quote := "The Secretary shall establish a fair and" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/12/B", some 118⟩, rules := [{ kind := .duty, who := "review panel", what := "include broad representation of peers of applicant who are non-applicants", scope := "d", refs := [⟨UsLaw.Usc.T7.«s2279», "d/12/A", some 117⟩], quote := "The peer review process under subparagraph (A)" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/13", some 119⟩, rules := [{ kind := .power, who := "Secretary", what := "allow non-beginning farmers or ranchers to participate in program or service", cond := ["appropriate", "will not detract from primary purpose"], scope := "d", refs := [⟨UsLaw.Usc.T7.«s2279», "d/13/A", some 120⟩, ⟨UsLaw.Usc.T7.«s2279», "d/13/B", some 121⟩], quote := "Nothing in this subsection prohibits the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/13/A", some 120⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/13/B", some 121⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/14", some 122⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/14/A", some 123⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish beginning farmer and rancher education teams", refs := [⟨UsLaw.Usc.T7.«s2279», "d/14/B", some 124⟩, ⟨UsLaw.Usc.T7.«s2279», "d/14/C", some 125⟩, ⟨UsLaw.Usc.T7.«s2279», "d/14/D", some 128⟩], quote := "The Secretary shall establish beginning farmer and" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/14/B", some 124⟩, rules := [{ kind := .duty, who := "Secretary", what := "include tailored content based on crop or regional diversity", scope := "d/14", quote := "the Secretary shall, to the maximum extent" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/14/C", some 125⟩, rules := [{ kind := .duty, who := "Secretary", what := "obtain short-term specialists and use Department personnel for education teams", scope := "d/14", refs := [⟨UsLaw.Usc.T7.«s2279», "d/14/C/i", some 126⟩, ⟨UsLaw.Usc.T7.«s2279», "d/14/C/ii", some 127⟩], quote := "In establishing an education team under subparagraph" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/14/C/i", some 126⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/14/C/ii", some 127⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/14/D", some 128⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/14/D/i", some 129⟩, rules := [{ kind := .duty, who := "Secretary", what := "cooperate with extension services, agencies, and partner organizations", scope := "d", refs := [⟨UsLaw.Usc.T7.«s2279», "d/14/D/i/I", some 130⟩, ⟨UsLaw.Usc.T7.«s2279», "d/14/D/i/II", some 131⟩, ⟨UsLaw.Usc.T7.«s2279», "d/14/D/i/III", some 132⟩, ⟨UsLaw.Usc.T7.«s2279», "d/14/D/i/IV", some 133⟩, ⟨UsLaw.Usc.T7.«s2279», "d/14/D/i/V", some 134⟩], quote := "the Secretary shall cooperate, to the maximum" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/14/D/i/I", some 130⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/14/D/i/II", some 131⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/14/D/i/III", some 132⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/14/D/i/IV", some 133⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/14/D/i/V", some 134⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/14/D/ii", some 135⟩, rules := [{ kind := .power, who := "Secretary", what := "enter into cooperative agreement reflecting cooperation under subparagraph (A)", refs := [⟨UsLaw.Usc.T7.«s2279», "d/14/A", some 123⟩], quote := "The Secretary may enter into a cooperative" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "d/15", some 136⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish online clearinghouse of education curricula and training materials", quote := "The Secretary shall establish an online clearinghouse" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "e", some 137⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide simplified application process for grant applications requesting under $50,000", amt := "$50,000", refs := [⟨UsLaw.Usc.T7.«s2279», "c", some 25⟩, ⟨UsLaw.Usc.T7.«s2279», "d", some 68⟩], quote := "the Secretary shall make available a simplified" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "f", some 138⟩, rules := [{ kind := .duty, who := "Secretary", what := "seek stakeholder input from specified groups and advisory committees", refs := [⟨UsLaw.Usc.T7.«s2279», "f/1", some 139⟩, ⟨UsLaw.Usc.T7.«s2279», "f/2", some 140⟩, ⟨UsLaw.Usc.T7.«s2279», "f/3", some 141⟩, ⟨UsLaw.Usc.T7.«s2279», "f/4", some 142⟩, ⟨UsLaw.Usc.T7.«s2279», "f/5", some 146⟩, ⟨UsLaw.Usc.T7.«s2279», "f/6", some 147⟩, ⟨UsLaw.Usc.T7.«s2279», "f/7", some 148⟩], quote := "the Secretary shall seek stakeholder input from" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "f/1", some 139⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "f/2", some 140⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "f/3", some 141⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "f/4", some 142⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "f/4/A", some 143⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "f/4/B", some 144⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "f/4/C", some 145⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "f/5", some 146⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "f/6", some 147⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "f/7", some 148⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "g", some 149⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "g/1", some 150⟩, rules := [{ kind := .duty, who := "Secretary", what := "designate qualified federal personnel in county or region to implement section", refs := [⟨UsLaw.Usc.T7.«s2279», "g/2", some 151⟩], quote := "The Secretary shall designate from existing Federal" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "g/2", some 151⟩, rules := [{ kind := .duty, who := "Secretary", what := "designate additional personnel if targeted producers exceed 25 percent in area", amt := "25%", refs := [⟨UsLaw.Usc.T7.«s2279», "g/1", some 150⟩], quote := "the Secretary shall designate additional personnel to" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "h", some 152⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "h/1", some 153⟩, rules := [{ kind := .purpose, who := "Congress", what := "direct Secretary to analyze affirmative action, discrimination appeals, and contracting practices", scope := "h", refs := [⟨UsLaw.Usc.T7.«s2279», "h/2", some 154⟩], quote := "It is the purpose of this subsection" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "h/2", some 154⟩, rules := [{ kind := .duty, who := "Secretary", what := "include specified assessments and reviews in affirmative action and appeals study", scope := "h", refs := [⟨UsLaw.Usc.T7.«s2279», "h/2/A", some 155⟩, ⟨UsLaw.Usc.T7.«s2279», "h/2/B", some 156⟩, ⟨UsLaw.Usc.T7.«s2279», "h/2/C", some 157⟩, ⟨UsLaw.Usc.T7.«s2279», "h/2/D", some 158⟩, ⟨UsLaw.Usc.T7.«s2279», "h/2/E", some 159⟩], quote := "The study shall include—" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "h/2/A", some 155⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "h/2/B", some 156⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "h/2/C", some 157⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "h/2/D", some 158⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "h/2/E", some 159⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "h/2/E/i", some 160⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "h/2/E/ii", some 161⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "h/2/E/iii", some 162⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "h/3", some 163⟩, rules := [{ kind := .duty, who := "Secretary", what := "submit affirmative action and contracting study report to congressional committees", when := "not later than November 28, 1991, and not later than March 1, 2020", refs := [⟨UsLaw.Usc.T7.«s2279», "h/2", some 154⟩], quote := "the Secretary shall prepare and submit to" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "i", some 164⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "i/1", some 165⟩, rules := [{ kind := .duty, who := "Secretary", what := "require suboffices at reservation headquarters staffed at least one day weekly", refs := [⟨UsLaw.Usc.T7.«s2279», "i/2", some 166⟩], quote := "The Secretary shall require the Farm Service" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "i/2", some 166⟩, rules := [{ kind := .duty, who := "Secretary, county offices, and tribe", what := "enter into cooperative agreement for multi-county reservations", refs := [⟨UsLaw.Usc.T7.«s2279», "i/1", some 165⟩], quote := "the Secretary, the relevant county offices and" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "j", some 167⟩, rules := [{ kind := .duty, who := "Secretary", what := "ensure Census and studies accurately document socially disadvantaged producers", quote := "The Secretary shall ensure, to the maximum" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "k", some 168⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "k/1", some 169⟩, rules := [{ kind := .duty, who := "Secretary", what := "report biennially to congressional committees on participation in agricultural programs", when := "every two years after September 30, 1992", refs := [⟨UsLaw.Usc.T7.«s2279», "k/1/A", some 170⟩, ⟨UsLaw.Usc.T7.«s2279», "k/1/B", some 171⟩, ⟨UsLaw.Usc.T7.«s2279», "k/1/C", some 172⟩, ⟨UsLaw.Usc.T7.«s2279», "k/1/D", some 173⟩, ⟨UsLaw.Usc.T7.«s2279», "k/2", some 174⟩], quote := "the Secretary shall report to the Committee" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "k/1/A", some 170⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "k/1/B", some 171⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "k/1/C", some 172⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "k/1/D", some 173⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "k/2", some 174⟩, rules := [{ kind := .duty, who := "Secretary", what := "include specified comparative and county-level data in biennial report", refs := [⟨UsLaw.Usc.T7.«s2279», "k/1", some 169⟩, ⟨UsLaw.Usc.T7.«s2279», "k/2/A", some 175⟩, ⟨UsLaw.Usc.T7.«s2279», "k/2/B", some 176⟩, ⟨UsLaw.Usc.T7.«s2279», "k/2/C", some 177⟩, ⟨UsLaw.Usc.T7.«s2279», "k/2/D", some 180⟩, ⟨UsLaw.Usc.T7.«s2279», "k/2/E", some 181⟩], quote := "the report required by paragraph (1) shall" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "k/2/A", some 175⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "k/2/B", some 176⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "k/2/C", some 177⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "k/2/C/i", some 178⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "k/2/C/ii", some 179⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "k/2/D", some 180⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "k/2/E", some 181⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "l", some 182⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "l/1", some 183⟩, rules := [{ kind := .duty, who := "Secretary", what := "use specified Commodity Credit Corporation funds to carry out this section", refs := [⟨UsLaw.Usc.T7.«s2279», "l/1/A", some 184⟩, ⟨UsLaw.Usc.T7.«s2279», "l/1/B", some 185⟩, ⟨UsLaw.Usc.T7.«s2279», "l/1/C", some 186⟩, ⟨UsLaw.Usc.T7.«s2279», "l/1/D", some 187⟩], quote := "the Secretary shall use to carry out" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "l/1/A", some 184⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "l/1/B", some 185⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "l/1/C", some 186⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "l/1/D", some 187⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "l/2", some 188⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize appropriations of $50,000,000 for each of fiscal years 2019-2023", when := "fiscal years 2019 through 2023", amt := "$50,000,000", quote := "There is authorized to be appropriated to" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "l/3", some 189⟩, rules := [{ kind := .duty, who := "Secretary", what := "allocate 50 percent of funds to subsection (c) and 50 percent to (d)", amt := "50%", refs := [⟨UsLaw.Usc.T7.«s2279», "c", some 25⟩, ⟨UsLaw.Usc.T7.«s2279», "d", some 68⟩, ⟨UsLaw.Usc.T7.«s2279», "l/3/A", some 190⟩, ⟨UsLaw.Usc.T7.«s2279», "l/3/B", some 191⟩], quote := "Of the amounts made available to carry" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "l/3/A", some 190⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "l/3/B", some 191⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "l/4", some 192⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "l/4/A", some 193⟩, rules := [{ kind := .duty, who := "Secretary", what := "use not less than 5 percent of subsection (d) funds for targeted groups", amt := "5%", refs := [⟨UsLaw.Usc.T7.«s2279», "d", some 68⟩, ⟨UsLaw.Usc.T7.«s2279», "l/4/A/i", some 194⟩, ⟨UsLaw.Usc.T7.«s2279», "l/4/A/ii", some 195⟩, ⟨UsLaw.Usc.T7.«s2279», "l/4/A/iii", some 196⟩], quote := "Not less than 5 percent of the" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "l/4/A/i", some 194⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "l/4/A/ii", some 195⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "l/4/A/iii", some 196⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "l/4/B", some 197⟩, rules := [{ kind := .duty, who := "Secretary", what := "use not less than 5 percent of subsection (d) funds for veteran producers", amt := "5%", refs := [⟨UsLaw.Usc.T7.«s2279», "d", some 68⟩], quote := "Not less than 5 percent of the" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "l/5", some 198⟩, rules := [{ kind := .permission, who := "Department agency", what := "participate in grant, contract, or agreement by contributing funds", quote := "Any agency of the Department may participate" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "l/6", some 199⟩, rules := [{ kind := .duty, who := "Secretary", what := "use not more than 5 percent of funds for administrative expenses", amt := "5%", quote := "Not more than 5 percent of the" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279», "l/7", some 200⟩, rules := [{ kind := .prohibition, who := "recipient or party", what := "must not use more than 10 percent of funds for indirect costs", amt := "10%", refs := [⟨UsLaw.Usc.T7.«s2279», "c", some 25⟩, ⟨UsLaw.Usc.T7.«s2279», "d", some 68⟩], quote := "may not use more than 10 percent" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82, some 83, some 84, some 85, some 86, some 87, some 88, some 89, some 90, some 91, some 92, some 93, some 94, some 95, some 96, some 97, some 98, some 99, some 100, some 101, some 102, some 103, some 104, some 105, some 106, some 107, some 108, some 109, some 110, some 111, some 112, some 113, some 114, some 115, some 116, some 117, some 118, some 119, some 120, some 121, some 122, some 123, some 124, some 125, some 126, some 127, some 128, some 129, some 130, some 131, some 132, some 133, some 134, some 135, some 136, some 137, some 138, some 139, some 140, some 141, some 142, some 143, some 144, some 145, some 146, some 147, some 148, some 149, some 150, some 151, some 152, some 153, some 154, some 155, some 156, some 157, some 158, some 159, some 160, some 161, some 162, some 163, some 164, some 165, some 166, some 167, some 168, some 169, some 170, some 171, some 172, some 173, some 174, some 175, some 176, some 177, some 178, some 179, some 180, some 181, some 182, some 183, some 184, some 185, some 186, some 187, some 188, some 189, some 190, some 191, some 192, some 193, some 194, some 195, some 196, some 197, some 198, some 199, some 200] }
-
-noncomputable def c_s2279_1 : Coverage :=
-  { sec := UsLaw.Usc.T7.«s2279–1»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s2279–1», "a", some 0⟩, rules := [{ kind := .purpose, who := "Department of Agriculture", what := "ensure compilation and public disclosure of data", quote := "The purpose of this section is" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279–1», "b", some 1⟩, rules := [{ kind := .definition, who := "socially disadvantaged farmer or rancher", what := "meaning given the term in referenced statute", refs := [⟨UsLaw.Usc.T7.«s2279», "e", some 137⟩], quote := "“socially disadvantaged farmer or rancher” has" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279–1», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279–1», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279–1», "c/1/A", some 4⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "compile raw numbers of applicants and participants", quote := "raw numbers of applicants and participants" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279–1», "c/1/B", some 5⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "compile application and participation rate as percentage", quote := "the application and participation rate" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279–1», "c/2", some 6⟩, rules := [{ kind := .duty, who := "heads of USDA agencies", what := "collect and transmit data determined necessary by Secretary", refs := [⟨UsLaw.Usc.T7.«s2279–1», "c/1", some 3⟩], quote := "collect and transmit to the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279–1», "c/3", some 7⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "compile and present data using NASS systems", refs := [⟨UsLaw.Usc.T7.«s2279–1», "c/1", some 3⟩, ⟨UsLaw.Usc.T7.«s2279–1», "c/3/A", some 8⟩, ⟨UsLaw.Usc.T7.«s2279–1», "c/3/B", some 9⟩, ⟨UsLaw.Usc.T7.«s2279–1», "c/3/C", some 10⟩], quote := "compile and present the data compiled" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279–1», "c/3/A", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279–1», "c/3/B", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279–1», "c/3/C", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279–1», "c/4", some 11⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "maintain and make report readily available to public", refs := [⟨UsLaw.Usc.T7.«s2279–1», "c/3", some 7⟩], quote := "maintain and make readily available" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279–1», "d", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279–1», "d/1", some 13⟩, rules := [{ kind := .prohibition, who := "Secretary of Agriculture", what := "not disclose names or individual data of participant", quote := "shall not disclose the names or" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279–1», "d/2", some 14⟩, rules := [{ kind := .duty, who := "data under this section", what := "be used exclusively for subsection (a) purposes", refs := [⟨UsLaw.Usc.T7.«s2279–1», "a", some 0⟩], quote := "shall be used exclusively for the" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279–1», "d/3", some 15⟩, rules := [{ kind := .prohibition, who := "data under this section", what := "not be used to evaluate individual applications", exc := ["otherwise provided"], quote := "shall not be used for the" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279–1», "e", some 16⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "issue receipt to producer or landowner on request date", cond := ["producer or landowner requests benefit or service"], refs := [⟨UsLaw.Usc.T7.«s2279–1», "e/1", some 17⟩, ⟨UsLaw.Usc.T7.«s2279–1», "e/2", some 18⟩], quote := "shall issue, on the date of" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279–1», "e/1", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279–1», "e/2", some 18⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s2279_2 : Coverage :=
-  { sec := UsLaw.Usc.T7.«s2279–2»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s2279–2», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279–2», "1", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "prepare annual civil rights complaints report", when := "annually", refs := [⟨UsLaw.Usc.T7.«s2279–2», "1/A", some 1⟩, ⟨UsLaw.Usc.T7.«s2279–2», "1/B", some 2⟩, ⟨UsLaw.Usc.T7.«s2279–2», "1/C", some 3⟩, ⟨UsLaw.Usc.T7.«s2279–2», "1/D", some 4⟩], quote := "prepare a report that describes" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279–2», "1/A", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279–2», "1/B", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279–2», "1/C", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279–2», "1/D", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279–2», "2", some 5⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "submit report to congressional agriculture committees", when := "annually", refs := [⟨UsLaw.Usc.T7.«s2279–2», "1", some 0⟩], quote := "submit to the Committee on Agriculture" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2279–2», "3", some 6⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "make report available to public by website posting", when := "annually", refs := [⟨UsLaw.Usc.T7.«s2279–2», "1", some 0⟩], quote := "make the report available to the" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
 noncomputable def c_s2279a : Coverage :=
   { sec := UsLaw.Usc.T7.«s2279a»,
@@ -802,6 +195,23 @@ noncomputable def c_s2279l : Coverage :=
       { loc := ⟨UsLaw.Usc.T7.«s2279l», "b/7", some 8⟩, rules := [{ kind := .duty, who := "Center", what := "perform other necessary duties determined by Secretary", quote := "Any other duties necessary to safeguard" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
+noncomputable def c_s228 : Coverage :=
+  { sec := UsLaw.Usc.T7.«s228»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s228», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "make rules, regulations, orders, and cooperate with entities", quote := "Secretary may make such rules, regulations" },
+        { kind := .power, who := "Secretary", what := "appoint and fix compensation of officers and make expenditures", quote := "power to appoint, remove, and fix" },
+        { kind := .appropriation, who := "Congress", what := "authorize appropriations of necessary sums", quote := "authorized to be appropriated, out of" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s228», "b", some 1⟩, rules := [{ kind := .exemption, who := "sales proceeds deductions for promotion and research", what := "authority of Secretary under chapter does not apply", quote := "authority of the Secretary under this" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s228», "c", some 2⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "testify annually before congressional agriculture committees on budget justification", when := "on or before February 15", quote := "Secretary of Agriculture shall testify before" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s228», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s228», "d/1", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "hold hearing within boundaries of single local government unit", cond := ["hearing concerns single unit or residents thereof"], refs := [⟨UsLaw.Usc.T7.«s228», "d", some 3⟩], quote := "be held within the boundaries of" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s228», "d/2", some 5⟩, rules := [{ kind := .duty, who := "Secretary", what := "hold hearing within boundaries of single geographic area", cond := ["hearing concerns single area or residents thereof"], refs := [⟨UsLaw.Usc.T7.«s228», "d", some 3⟩], quote := "be held within the boundaries of" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s228», "d/3", some 6⟩, rules := [{ kind := .duty, who := "Secretary", what := "hold hearing within single State", cond := ["hearing concerns single State or residents thereof"], refs := [⟨UsLaw.Usc.T7.«s228», "d", some 3⟩], quote := "be held within such State" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s228», "e", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s228», "e/1", some 8⟩, rules := [{ kind := .definition, who := "unit of local government", what := "county, municipality, town, township, village, or general local government", refs := [⟨UsLaw.Usc.T7.«s228», "d", some 3⟩], quote := "“unit of local government” means a" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s228», "e/2", some 9⟩, rules := [{ kind := .definition, who := "geographic area within a State", what := "special purpose district or recognized region not local government", refs := [⟨UsLaw.Usc.T7.«s228», "d", some 3⟩], quote := "“geographic area within a State” means" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
 noncomputable def c_s2281 : Coverage :=
   { sec := UsLaw.Usc.T7.«s2281»,
     items := [
@@ -844,6 +254,150 @@ noncomputable def c_s2286 : Coverage :=
       { loc := ⟨UsLaw.Usc.T7.«s2286», "4", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "terminate advisory committee responsible for Federal employee functions", quote := "responsible for functions that otherwise would" }] },
       { loc := ⟨UsLaw.Usc.T7.«s2286», "5", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "terminate advisory committee not serving essential public function", quote := "does not serve or has ceased" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s228a : Coverage :=
+  { sec := UsLaw.Usc.T7.«s228a»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s228a», "", none⟩, rules := [{ kind := .permission, who := "Secretary", what := "notify Attorney General of grounds for temporary injunction", quote := "Secretary may notify the Attorney General" },
+        { kind := .permission, who := "Attorney General", what := "apply to district court for temporary injunction", quote := "who may apply to the United" },
+        { kind := .duty, who := "district court", what := "issue temporary injunction or restraining order without bond", cond := ["proper showing made"], quote := "court shall, upon a proper showing" },
+        { kind := .permission, who := "attorneys employed by Secretary", what := "represent Secretary in district court action", cond := ["approved by Attorney General"], quote := "Attorneys employed by the Secretary of" }] }],
+    worded := [none] }
+
+noncomputable def c_s228b : Coverage :=
+  { sec := UsLaw.Usc.T7.«s228b»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s228b», "a", some 0⟩, rules := [{ kind := .duty, who := "livestock purchaser", what := "deliver full purchase price before next business day close", quote := "deliver to the seller or his" },
+        { kind := .duty, who := "slaughter livestock purchaser", what := "deliver check or transfer funds before next business day", quote := "actually deliver at the point of" },
+        { kind := .duty, who := "carcass or grade purchaser", what := "make payment or transfer funds following price determination", when := "not later than close of first business day", quote := "not later than the close of" },
+        { kind := .effect, who := "livestock purchaser", what := "mailing check or transferring funds constitutes prompt payment", cond := ["seller not present at transfer point"], quote := "such action being deemed compliance with" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s228b», "b", some 1⟩, rules := [{ kind := .permission, who := "parties to purchase and sale", what := "expressly agree in writing to alternative payment manner", quote := "expressly agree in writing, before such" },
+        { kind := .duty, who := "parties to alternative agreement", what := "disclose agreement in transaction records and accounts", refs := [⟨UsLaw.Usc.T7.«s228b», "b", some 1⟩], quote := "Any such agreement shall be disclosed" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s228b», "c", some 2⟩, rules := [{ kind := .effect, who := "delay in payment or collection", what := "constitute an unfair practice violating this chapter", quote := "considered an “unfair practice” in violation" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s228b_1 : Coverage :=
+  { sec := UsLaw.Usc.T7.«s228b–1»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s228b–1», "a", some 0⟩, rules := [{ kind := .duty, who := "live poultry dealer in cash sale", what := "deliver full amount due before next business day close", quote := "deliver, to the cash seller or" },
+        { kind := .duty, who := "live poultry dealer in growing arrangement", what := "deliver full amount due before fifteenth day close", when := "following week poultry slaughtered", quote := "before the close of the fifteenth" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s228b–1», "b", some 1⟩, rules := [{ kind := .effect, who := "delay or attempt to delay funds collection", what := "constitute an unfair practice violating this chapter", quote := "considered an “unfair practice” in violation" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s228b–1», "c", some 2⟩, rules := [{ kind := .definition, who := "cash sale", what := "sale in which seller does not expressly extend credit", quote := "cash sale means a sale in" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s228b_2 : Coverage :=
+  { sec := UsLaw.Usc.T7.«s228b–2»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s228b–2», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "serve complaint on dealer stating charges and setting hearing", when := "reason to believe dealer violated covered provisions", quote := "he shall cause a complaint in writing" },
+        { kind := .right, who := "live poultry dealer", what := "reasonable opportunity to evidence, cross-examination, and hearing", quote := "there shall be afforded the live poultry dealer" },
+        { kind := .power, who := "Secretary", what := "allow person to intervene in proceeding", cond := ["good cause shown on application"], quote := "allowed by the Secretary to intervene" },
+        { kind := .power, who := "Secretary", what := "amend the complaint prior to close of hearing", quote := "Secretary may amend the complaint" },
+        { kind := .duty, who := "Secretary", what := "adjourn hearing for up to 15 days upon dealer request", cond := ["amendment adds new charges"], amt := "max 15 days", quote := "hearing shall, on the request" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s228b–2», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "make written report of findings and issue cease and desist", cond := ["Secretary finds dealer violated covered provisions"], quote := "shall make a report in writing" },
+        { kind := .duty, who := "Secretary", what := "reduce hearing testimony to writing and file in records", quote := "testimony taken at the hearing shall be" },
+        { kind := .power, who := "Secretary", what := "assess civil penalty of up to $20,000 per violation", amt := "max $20000", quote := "assess a civil penalty of not more" },
+        { kind := .duty, who := "Secretary", what := "consider gravity, business size, and penalty effect on business", quote := "Secretary shall consider the gravity of" },
+        { kind := .prohibition, who := "Secretary", what := "prioritize penalty over dealer's ability to pay cash sellers", quote := "no event can the penalty assessed" },
+        { kind := .power, who := "Secretary", what := "refer unpaid penalty matter to Attorney General", when := "after appeal period lapses or affirmance", quote := "Secretary may refer the matter" },
+        { kind := .power, who := "Attorney General", what := "recover civil penalty by action in District Court", quote := "who may recover such penalty by" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s228b–2», "c", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "amend or set aside report or order upon proper notice", exc := ["record has been filed in court of appeals"], quote := "may amend or set aside the report" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s228b–2», "d", some 3⟩, rules := [{ kind := .procedure, who := "Secretary", what := "serve complaints, orders, and processes per referenced manner", refs := [⟨UsLaw.Usc.T7.«s228b–2», "d", some 3⟩], quote := "may be served in the same manner" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s228b_3 : Coverage :=
+  { sec := UsLaw.Usc.T7.«s228b–3»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s228b–3», "a", some 0⟩, rules := [{ kind := .effect, who := "order of Secretary", what := "final and conclusive unless appealed within 30 days", when := "30 days after service", refs := [⟨UsLaw.Usc.T7.«s228b–2», "", none⟩], quote := "final and conclusive unless within 30 days" },
+        { kind := .right, who := "live poultry dealer", what := "appeal order to court of appeals with bond", when := "within 30 days after service", refs := [⟨UsLaw.Usc.T7.«s228b–2», "", none⟩], quote := "appeals to the court of appeals" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s228b–3», "b", some 1⟩, rules := [{ kind := .duty, who := "clerk of the court", what := "immediately deliver copy of petition to Secretary", quote := "clerk of the court shall immediately" },
+        { kind := .duty, who := "Secretary", what := "file record of proceedings in court", when := "upon delivery of petition copy", quote := "Secretary shall thereupon file in the court" },
+        { kind := .permission, who := "petitioner", what := "amend petition within court-determined time on notice", cond := ["Secretary amends or sets aside order beforehand"], quote := "petitioner may amend the petition within" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s228b–3», "c", some 2⟩, rules := [{ kind := .power, who := "court of appeals", what := "issue temporary injunction restraining dealer from violating order", when := "after petition is filed", quote := "court, on application of the Secretary, may" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s228b–3», "d", some 3⟩, rules := [{ kind := .effect, who := "evidence in record", what := "considered by court as evidence in case", quote := "considered by the court as the evidence" },
+        { kind := .procedure, who := "court of appeals", what := "make proceeding a preferred cause and expedite", quote := "preferred cause and shall be expedited" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s228b–3», "e", some 4⟩, rules := [{ kind := .power, who := "court of appeals", what := "affirm, modify, or set aside order of Secretary", quote := "court may affirm, modify, or set" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s228b–3», "f", some 5⟩, rules := [{ kind := .duty, who := "court of appeals", what := "order hearing reopened to take additional evidence", cond := ["just and proper disposition requires additional evidence"], quote := "court shall order the hearing to be" },
+        { kind := .power, who := "Secretary", what := "modify findings or make new findings upon additional evidence", quote := "Secretary may modify his findings" },
+        { kind := .duty, who := "Secretary", what := "file modified or new findings and recommendations with court", quote := "he shall file such modified or new" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s228b–3», "g", some 6⟩, rules := [{ kind := .effect, who := "decree of court of appeals", what := "operates as injunction restraining dealer from violating order", cond := ["court affirms or modifies order"], quote := "its decree shall operate as an injunction" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s228b–3», "h", some 7⟩, rules := [{ kind := .effect, who := "court of appeals", what := "has exclusive jurisdiction to review, affirm, modify order", when := "upon filing of record", quote := "jurisdiction which upon the filing of the" },
+        { kind := .effect, who := "decree of court of appeals", what := "final except subject to Supreme Court certiorari review", when := "writ applied for within 60 days", quote := "decree of such court shall be final" },
+        { kind := .effect, who := "writ of certiorari", what := "does not stay decree operating as injunction", exc := ["so ordered by Supreme Court"], quote := "issue of such writ shall not operate" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s228b_4 : Coverage :=
+  { sec := UsLaw.Usc.T7.«s228b–4»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s228b–4», "", none⟩, rules := [{ kind := .penalty, who := "live poultry dealer", what := "fine of $1,000 to $20,000 per day for disobeying order", cond := ["dealer fails to obey final order"], amt := "$1000 to $20000 per day", refs := [⟨UsLaw.Usc.T7.«s228b–4», "1", some 0⟩, ⟨UsLaw.Usc.T7.«s228b–4», "2", some 1⟩, ⟨UsLaw.Usc.T7.«s228b–4», "3", some 2⟩], quote := "shall on conviction be fined not less" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s228b–4», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s228b–4», "2", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s228b–4», "3", some 2⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s228c : Coverage :=
+  { sec := UsLaw.Usc.T7.«s228c»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s228c», "", none⟩, rules := [{ kind := .prohibition, who := "State or territory", what := "enforce packer bonding or prompt payment rules on compliant packers", exc := ["non-conflicting stockyard livestock payment rules", "non-covered packers"], quote := "No requirement of any State or territory" }] }],
+    worded := [none] }
+
+noncomputable def c_s228d : Coverage :=
+  { sec := UsLaw.Usc.T7.«s228d»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s228d», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s228d», "1", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "submit and publish annual report assessing cattle and hog industries", when := "not later than March 1 each year", quote := "assesses the general economic state of" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s228d», "2", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "describe changing business practices in cattle and hog industries", when := "not later than March 1 each year", quote := "describes changing business practices in those" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s228d», "3", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "identify cattle and hog market activities raising statutory concerns", when := "not later than March 1 each year", quote := "identifies market operations or activities in" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s229b : Coverage :=
+  { sec := UsLaw.Usc.T7.«s229b»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s229b», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s229b», "a/1", some 1⟩, rules := [{ kind := .definition, who := "producer", what := "person engaged in raising and caring for livestock or poultry", quote := "person engaged in the raising and caring" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s229b», "a/2", some 2⟩, rules := [{ kind := .definition, who := "processor", what := "person obtaining livestock or poultry for slaughter", quote := "person engaged in the business of obtaining" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s229b», "b", some 3⟩, rules := [{ kind := .right, who := "party to contract", what := "discuss contract terms with listed entities despite confidentiality", refs := [⟨UsLaw.Usc.T7.«s229b», "b/1", some 4⟩, ⟨UsLaw.Usc.T7.«s229b», "b/2", some 5⟩, ⟨UsLaw.Usc.T7.«s229b», "b/3", some 6⟩, ⟨UsLaw.Usc.T7.«s229b», "b/4", some 7⟩, ⟨UsLaw.Usc.T7.«s229b», "b/5", some 8⟩, ⟨UsLaw.Usc.T7.«s229b», "b/6", some 9⟩, ⟨UsLaw.Usc.T7.«s229b», "b/7", some 10⟩], quote := "party to the contract shall not be" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s229b», "b/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s229b», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s229b», "b/3", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s229b», "b/4", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s229b», "b/5", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s229b», "b/6", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s229b», "b/7", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s229b», "c", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s229b», "c/1", some 12⟩, rules := [{ kind := .effect, who := "subsection (b)", what := "does not preempt State contract confidentiality laws", exc := ["State law permits restricting discussions required permitted"], refs := [⟨UsLaw.Usc.T7.«s229b», "b", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s229b», "c/2", some 13⟩, rules := [{ kind := .effect, who := "subsection (b)", what := "does not deprive State court of jurisdiction", refs := [⟨UsLaw.Usc.T7.«s229b», "b", some 3⟩], quote := "deprive any State court of jurisdiction under" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s229b», "d", some 14⟩, rules := [{ kind := .effect, who := "section 229b", what := "applies to covered contracts entered, amended after May 13, 2002", when := "after May 13, 2002", refs := [⟨UsLaw.Usc.T7.«s229b», "b", some 3⟩], quote := "applies to each contract described in subsection" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s229c : Coverage :=
+  { sec := UsLaw.Usc.T7.«s229c»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s229c», "", none⟩, rules := [{ kind := .effect, who := "remainder of chapter", what := "remains valid if any provision is held invalid", quote := "validity of the remainder of the chapter" }] }],
+    worded := [none] }
+
+noncomputable def c_s23 : Coverage :=
+  { sec := UsLaw.Usc.T7.«s23»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s23», "a", some 0⟩, rules := [{ kind := .prohibition, who := "any person", what := "offer, enter into, or confirm prohibited standardized contracts", exc := ["authorized under subsection (b)"], refs := [⟨UsLaw.Usc.T7.«s23», "b", some 1⟩], quote := "no person shall offer to enter" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s23», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s23», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "any person", what := "enter into specified commodity transactions contrary to Commission rules", cond := ["subject to paragraph (2)"], refs := [⟨UsLaw.Usc.T7.«s23», "a", some 0⟩, ⟨UsLaw.Usc.T7.«s23», "b/2", some 3⟩], quote := "no person shall offer to enter" },
+        { kind := .power, who := "Commission", what := "prescribe rules, regulations, or orders for specified commodity transactions", quote := "Commission shall prescribe, which may include" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s23», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "any person", what := "engage in activity if not permitted on November 10, 1986", exc := ["Commission permits under subsection (c)(2) regulations"], refs := [⟨UsLaw.Usc.T7.«s23», "b/1", some 2⟩, ⟨UsLaw.Usc.T7.«s23», "c/2", some 14⟩], quote := "No person may engage in any" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s23», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s23», "c/1/A", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s23», "c/1/A/i", some 7⟩, rules := [{ kind := .duty, who := "Commission", what := "conduct survey on persons interested in specified transactions", when := "not later than 2 years after November 10, 1986", refs := [⟨UsLaw.Usc.T7.«s23», "b/1", some 2⟩], quote := "conduct a survey concerning the persons" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s23», "c/1/A/ii", some 8⟩, rules := [{ kind := .duty, who := "Commission", what := "transmit survey report to congressional committees", when := "not later than 2 years after November 10, 1986", quote := "transmit a report of the results" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s23», "c/1/B", some 9⟩, rules := [{ kind := .power, who := "Commission", what := "direct registered futures association to render assistance", refs := [⟨UsLaw.Usc.T7.«s23», "c/1/A/ii", some 8⟩], quote := "Commission may direct, by rule, regulation" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s23», "c/1/C", some 10⟩, rules := [{ kind := .duty, who := "Commission", what := "include specified findings and recommendations in survey report", refs := [⟨UsLaw.Usc.T7.«s23», "c/1/C/i", some 11⟩, ⟨UsLaw.Usc.T7.«s23», "c/1/C/ii", some 12⟩, ⟨UsLaw.Usc.T7.«s23», "c/1/C/iii", some 13⟩], quote := "Such report shall include the findings" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s23», "c/1/C/i", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s23», "c/1/C/ii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s23», "c/1/C/iii", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s23», "c/2", some 14⟩, rules := [{ kind := .duty, who := "Commission", what := "include regulations governing transactions in survey report", refs := [⟨UsLaw.Usc.T7.«s23», "c/2/A", some 15⟩, ⟨UsLaw.Usc.T7.«s23», "c/2/B", some 16⟩], quote := "report shall also include Commission regulations" },
+        { kind := .effect, who := "Commission regulations", what := "become effective after 90 congressional session calendar days", when := "after transmittal of report to Congress", quote := "regulations shall become effective on the" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s23», "c/2/A", some 15⟩, rules := [{ kind := .power, who := "Commission", what := "authorize or require futures association to perform responsibilities", quote := "may authorize or require, notwithstanding any" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s23», "c/2/B", some 16⟩, rules := [{ kind := .power, who := "Commission", what := "require permission for additional persons be given gradually", quote := "may require that permission for additional" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s23», "d", some 17⟩, rules := [{ kind := .exemption, who := "transaction subject to section", what := "section does not affect rights or obligations", when := "entered or confirmed before November 10, 1986", quote := "section shall not affect any rights" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
 
 noncomputable def c_s2301 : Coverage :=
   { sec := UsLaw.Usc.T7.«s2301»,
@@ -1034,6 +588,19 @@ noncomputable def c_s2372 : Coverage :=
         { kind := .permission, who := "Secretary", what := "refund sum paid by mistake or in excess", quote := "may refund any sum paid by" }] }],
     worded := [none] }
 
+noncomputable def c_s24 : Coverage :=
+  { sec := UsLaw.Usc.T7.«s24»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s24», "a", some 0⟩, rules := [{ kind := .power, who := "Commission", what := "provide by rule or regulation respecting debtor commodity broker", refs := [⟨UsLaw.Usc.T7.«s24», "a/1", some 1⟩, ⟨UsLaw.Usc.T7.«s24», "a/2", some 2⟩, ⟨UsLaw.Usc.T7.«s24», "a/3", some 3⟩, ⟨UsLaw.Usc.T7.«s24», "a/4", some 4⟩, ⟨UsLaw.Usc.T7.«s24», "a/5", some 5⟩], quote := "Commission may provide, with respect to" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s24», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s24», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s24», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s24», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s24», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s24», "b", some 6⟩, rules := [{ kind := .definition, who := "commodity broker, commodity contract, customer, customer property, member property, net equity, security", what := "meanings assigned for subchapter IV of chapter 7 of title 11", quote := "have the meanings assigned such terms" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s24», "c", some 7⟩, rules := [{ kind := .duty, who := "Commission", what := "ensure certain portfolio margining account securities and owners are protected", quote := "Commission shall exercise its authority to" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
 noncomputable def c_s2401 : Coverage :=
   { sec := UsLaw.Usc.T7.«s2401»,
     items := [
@@ -1099,6 +666,67 @@ noncomputable def c_s2404 : Coverage :=
         { kind := .power, who := "court", what := "allow higher remuneration rate if litigation required", quote := "higher rate may be allowed by" }] }],
     worded := [none] }
 
+noncomputable def c_s241 : Coverage :=
+  { sec := UsLaw.Usc.T7.«s241»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s241», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s241», "1", some 0⟩, rules := [{ kind := .definition, who := "agricultural product", what := "agricultural commodity including processed product as determined by Secretary", quote := "agricultural commodity, as determined by the" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s241», "2", some 1⟩, rules := [{ kind := .definition, who := "approval", what := "consent provided by Secretary to engage in chapter-authorized activity", quote := "consent provided by the Secretary for a" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s241», "3", some 2⟩, rules := [{ kind := .definition, who := "Department", what := "Department of Agriculture", quote := "Department of Agriculture" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s241», "4", some 3⟩, rules := [{ kind := .definition, who := "electronic document", what := "document generated, sent, received, or stored by electronic means", quote := "document that is generated, sent, received" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s241», "5", some 4⟩, rules := [{ kind := .definition, who := "electronic receipt", what := "receipt authorized by Secretary issued as an electronic document", quote := "receipt that is authorized by the Secretary" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s241», "6", some 5⟩, rules := [{ kind := .definition, who := "holder", what := "person having possession in fact or law of receipt", quote := "person that has possession in fact or" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s241», "7", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s241», "7/A", some 7⟩, rules := [{ kind := .definition, who := "person", what := "person as defined in cited reference", quote := "person (as defined in" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s241», "7/B", some 8⟩, rules := [{ kind := .definition, who := "person", what := "State", quote := "a State" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s241», "7/C", some 9⟩, rules := [{ kind := .definition, who := "person", what := "political subdivision of a State", quote := "a political subdivision of a State" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s241», "8", some 10⟩, rules := [{ kind := .definition, who := "receipt", what := "warehouse receipt issued per chapter, including electronic receipt", quote := "warehouse receipt issued in accordance with this" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s241», "9", some 11⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of Agriculture", quote := "Secretary of Agriculture" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s241», "10", some 12⟩, rules := [{ kind := .definition, who := "warehouse", what := "approved structure or facility storing agricultural products for commerce", quote := "structure or other approved storage facility" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s241», "11", some 13⟩, rules := [{ kind := .definition, who := "warehouse operator", what := "person lawfully engaged in storing or handling agricultural products", quote := "person that is lawfully engaged in the" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s242 : Coverage :=
+  { sec := UsLaw.Usc.T7.«s242»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s242», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s242», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "exclusive authority over warehouse operators licensed under chapter", quote := "Secretary shall have exclusive power, jurisdiction" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s242», "a/2", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "exclusive authority over persons approved under chapter", quote := "each person that has obtained an approval" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s242», "a/3", some 3⟩, rules := [{ kind := .power, who := "Secretary", what := "exclusive authority over persons claiming interests via chapter receipts", quote := "each person claiming an interest in an" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s242», "b", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "specify agricultural products eligible for warehouse license", quote := "Secretary shall specify, after an opportunity" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s242», "c", some 5⟩, rules := [{ kind := .power, who := "Secretary", what := "investigate storing, warehousing, grading, weighing, and certifying products", quote := "Secretary may investigate the storing, warehousing" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s242», "d", some 6⟩, rules := [{ kind := .power, who := "Secretary", what := "inspect licensed or applicant warehouses and persons", quote := "Secretary may inspect or cause to be" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s242», "e", some 7⟩, rules := [{ kind := .power, who := "Secretary", what := "determine warehouse suitability for proper storage of agricultural products", quote := "Secretary may determine whether a licensed warehouse" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s242», "f", some 8⟩, rules := [{ kind := .power, who := "Secretary", what := "classify licensed and applicant warehouses", quote := "Secretary may classify a licensed warehouse" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s242», "g", some 9⟩, rules := [{ kind := .power, who := "Secretary", what := "prescribe care and responsibility duties of licensed warehouse operators", quote := "Secretary may prescribe the duties of a" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s242», "h", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s242», "h/1", some 11⟩, rules := [{ kind := .power, who := "Secretary", what := "promulgate regulations governing electronic receipt and document systems", exc := ["establishing central financing systems or security rules"], refs := [⟨UsLaw.Usc.T7.«s242», "h/2", some 12⟩], quote := "Secretary may promulgate regulations governing one" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s242», "h/2", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s242», "h/2/A", some 13⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "establish central filing systems for financing statements", quote := "shall not have the authority under this" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s242», "h/2/B", some 14⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "establish rules to determine security interests", quote := "shall not have the authority under this" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s242», "i", some 15⟩, rules := [{ kind := .power, who := "Secretary", what := "conduct examination or audit upon request", refs := [⟨UsLaw.Usc.T7.«s242», "i/1", some 16⟩, ⟨UsLaw.Usc.T7.«s242», "i/2", some 17⟩, ⟨UsLaw.Usc.T7.«s242», "i/3", some 18⟩], quote := "Secretary may conduct an examination, audit" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s242», "i/1", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s242», "i/2", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s242», "i/3", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s242», "j", some 19⟩, rules := [{ kind := .power, who := "Secretary", what := "issue warehouse operation license to operator", cond := ["warehouse is suitable", "operator agrees to comply"], refs := [⟨UsLaw.Usc.T7.«s242», "j/1", some 20⟩, ⟨UsLaw.Usc.T7.«s242», "j/2", some 21⟩], quote := "Secretary may issue to any warehouse" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s242», "j/1", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s242», "j/2", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s242», "k", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s242», "k/1", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s242», "k/1/A", some 24⟩, rules := [{ kind := .power, who := "Secretary", what := "license person to inspect agricultural products in warehouse", cond := ["satisfactory proof of competency presented"], quote := "issue to any person a Federal license" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s242», "k/1/B", some 25⟩, rules := [{ kind := .power, who := "Secretary", what := "license person to sample agricultural products in warehouse", cond := ["satisfactory proof of competency presented"], quote := "to sample such an agricultural product" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s242», "k/1/C", some 26⟩, rules := [{ kind := .power, who := "Secretary", what := "license person to classify and certify agricultural products", cond := ["satisfactory proof of competency presented"], quote := "to classify such an agricultural product" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s242», "k/1/D", some 27⟩, rules := [{ kind := .power, who := "Secretary", what := "license person to weigh and certify weight of products", cond := ["satisfactory proof of competency presented"], quote := "to weigh such an agricultural product" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s242», "k/2", some 28⟩, rules := [{ kind := .duty, who := "licensee", what := "agree to comply with chapter and regulations", quote := "licensee shall agree to comply with this" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s242», "l", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s242», "l/1", some 30⟩, rules := [{ kind := .power, who := "Secretary", what := "examine and audit books and records of warehouse operator", quote := "Secretary may examine and audit, using" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s242», "l/2", some 31⟩, rules := [{ kind := .power, who := "Secretary", what := "examine and audit books and records of electronic system operator", quote := "person operating a system for the electronic" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s242», "l/3", some 32⟩, rules := [{ kind := .power, who := "Secretary", what := "examine and audit books of person issuing authorized documents", quote := "any other person issuing receipts or electronic" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s242», "m", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s242», "m/1", some 34⟩, rules := [{ kind := .power, who := "Secretary", what := "cooperate with State officers administering warehouse and grading laws", quote := "cooperate with officers and employees of a" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s242», "m/2", some 35⟩, rules := [{ kind := .power, who := "Secretary", what := "enter into cooperative agreements with States", quote := "enter into cooperative agreements with States" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35] }
+
 noncomputable def c_s2421 : Coverage :=
   { sec := UsLaw.Usc.T7.«s2421»,
     items := [
@@ -1161,6 +789,24 @@ noncomputable def c_s2427 : Coverage :=
       { loc := ⟨UsLaw.Usc.T7.«s2427», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "establish regulations for publishing pending application info upon owner request", quote := "may establish regulations for the publication" }] }],
     worded := [none] }
 
+noncomputable def c_s243 : Coverage :=
+  { sec := UsLaw.Usc.T7.«s243»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s243», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "assess fees on covered persons to cover administrative costs", quote := "Secretary shall assess persons covered by this" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s243», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "set rates for assessed fees", quote := "set at a rate determined by the" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s243», "c", some 2⟩, rules := [{ kind := .effect, who := "fees collected", what := "credited to administrative account without fiscal year limitation", quote := "credited to the account that incurs the" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s243», "d", some 3⟩, rules := [{ kind := .permission, who := "Secretary", what := "deposit collected fees in interest-bearing account", quote := "Funds collected under this section may be" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s243», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s243», "e/1", some 5⟩, rules := [{ kind := .duty, who := "Secretary", what := "seek to minimize fees by improving efficiencies and reducing costs", quote := "Secretary shall seek to minimize the fees" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s243», "e/2", some 6⟩, rules := [{ kind := .duty, who := "Secretary", what := "publish annual report on actions to minimize fees", refs := [⟨UsLaw.Usc.T7.«s243», "e/1", some 5⟩], quote := "Secretary shall publish an annual report on" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s244 : Coverage :=
+  { sec := UsLaw.Usc.T7.«s244»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s244», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "establish product quality or value standards", exc := ["standards established under other Federal law"], quote := "Secretary may establish standards for the evaluation" }] }],
+    worded := [none] }
+
 noncomputable def c_s2441 : Coverage :=
   { sec := UsLaw.Usc.T7.«s2441»,
     items := [
@@ -1183,6 +829,24 @@ noncomputable def c_s2443 : Coverage :=
         { kind := .duty, who := "Secretary", what := "seek advice of Plant Variety Protection Board before deciding appeal", quote := "Secretary shall seek the advice of" }] }],
     worded := [none] }
 
+noncomputable def c_s245 : Coverage :=
+  { sec := UsLaw.Usc.T7.«s245»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s245», "a", some 0⟩, rules := [{ kind := .duty, who := "license or approval applicant", what := "execute and file bond or financial assurance with Secretary", quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s245», "b", some 1⟩, rules := [{ kind := .effect, who := "surety or financial institution", what := "must be subject to process where warehouse is located", quote := "surety, sureties, or financial institution shall" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s245», "c", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "suspend or revoke license if insufficient bond not supplemented", quote := "Secretary may suspend or revoke the license" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s245», "d", some 3⟩, rules := [{ kind := .right, who := "injured person", what := "sue on bond in US district court for breach damages", quote := "may sue with respect to the bond" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s246 : Coverage :=
+  { sec := UsLaw.Usc.T7.«s246»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s246», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s246», "1", some 0⟩, rules := [{ kind := .duty, who := "licensed warehouse operator", what := "maintain records and make reports required by Secretary", quote := "following persons shall maintain such records" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s246», "2", some 1⟩, rules := [{ kind := .duty, who := "electronic system operator", what := "maintain records and make reports required by Secretary", quote := "following persons shall maintain such records" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s246», "3", some 2⟩, rules := [{ kind := .duty, who := "person issuing electronic receipts or transferring documents", what := "maintain records and make reports required by Secretary", quote := "following persons shall maintain such records" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
 noncomputable def c_s2461 : Coverage :=
   { sec := UsLaw.Usc.T7.«s2461»,
     items := [
@@ -1196,6 +860,23 @@ noncomputable def c_s2462 : Coverage :=
       { loc := ⟨UsLaw.Usc.T7.«s2462», "", none⟩, rules := [{ kind := .right, who := "dissatisfied applicant", what := "bring civil action against Secretary in DDC within sixty days", amt := "60 days", refs := [⟨UsLaw.Usc.T7.«s2443», "", none⟩, ⟨UsLaw.Usc.T7.«s2501», "", none⟩], quote := "remedy by civil action against the" },
         { kind := .power, who := "US District Court for District of Columbia", what := "adjudge applicant entitled to certificate of plant variety protection", quote := "court may, in the case of" }] }],
     worded := [none] }
+
+noncomputable def c_s247 : Coverage :=
+  { sec := UsLaw.Usc.T7.«s247»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s247», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s247», "a/1", some 1⟩, rules := [{ kind := .duty, who := "warehouse operator", what := "deal fairly with persons storing products customary to area", cond := ["within warehouse capacity"], quote := "warehouse operator shall deal, in a fair" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s247», "a/2", some 2⟩, rules := [{ kind := .duty, who := "warehouse operator", what := "deal fairly with persons tendering products in suitable condition", cond := ["within warehouse capacity"], quote := "warehouse operator shall deal, in a fair" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s247», "a/3", some 3⟩, rules := [{ kind := .duty, who := "warehouse operator", what := "deal fairly with persons tendering in usual course of business", cond := ["within warehouse capacity"], quote := "warehouse operator shall deal, in a fair" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s247», "b", some 4⟩, rules := [{ kind := .permission, who := "warehouse operator", what := "agree with depositor to allocate available storage space", quote := "Nothing in this section prohibits a warehouse" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s248 : Coverage :=
+  { sec := UsLaw.Usc.T7.«s248»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s248», "a", some 0⟩, rules := [{ kind := .permission, who := "warehouse operator", what := "commingle agricultural products in Secretary-approved manner", quote := "warehouse operator may commingle agricultural products" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s248», "b", some 1⟩, rules := [{ kind := .effect, who := "warehouse operator", what := "severally liable to each depositor for commingled share", quote := "warehouse operator shall be severally liable" }] }],
+    worded := [some 0, some 1] }
 
 noncomputable def c_s2481 : Coverage :=
   { sec := UsLaw.Usc.T7.«s2481»,
@@ -1230,6 +911,85 @@ noncomputable def c_s2483 : Coverage :=
       { loc := ⟨UsLaw.Usc.T7.«s2483», "c", some 12⟩, rules := [{ kind := .effect, who := "certificate term", what := "expires for failure to replenish seed or submit different name", quote := "term of plant variety protection shall" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
+noncomputable def c_s24a : Coverage :=
+  { sec := UsLaw.Usc.T7.«s24a»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "a/1/A", some 2⟩, rules := [{ kind := .prohibition, who := "any person", what := "use interstate commerce to perform swap data repository functions", exc := ["registered with Commission"], quote := "unlawful for any person, unless registered" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "a/1/B", some 3⟩, rules := [{ kind := .permission, who := "derivatives clearing organization", what := "register as swap data repository", quote := "derivatives clearing organization may register as" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "a/2", some 4⟩, rules := [{ kind := .effect, who := "registered swap data repository", what := "subject to inspection and examination by Commission representative", quote := "Each registered swap data repository shall" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "a/3", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "a/3/A", some 6⟩, rules := [{ kind := .duty, who := "swap data repository", what := "comply with requirements, core principles, and Commission rules", refs := [⟨UsLaw.Usc.T7.«s24a», "a/3/A/i", some 7⟩, ⟨UsLaw.Usc.T7.«s24a», "a/3/A/ii", some 8⟩], quote := "swap data repository shall comply with" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "a/3/A/i", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "a/3/A/ii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "a/3/B", some 9⟩, rules := [{ kind := .right, who := "swap data repository", what := "have reasonable discretion in establishing compliance manner", exc := ["otherwise determined by Commission"], refs := [⟨UsLaw.Usc.T7.«s24a», "a/3/A", some 6⟩], quote := "shall have reasonable discretion in establishing" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "b", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "b/1", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "b/1/A", some 12⟩, rules := [{ kind := .duty, who := "Commission", what := "prescribe standards specifying swap data elements for repositories", refs := [⟨UsLaw.Usc.T7.«s24a», "b/1/B", some 13⟩], quote := "Commission shall prescribe standards that specify" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "b/1/B", some 13⟩, rules := [{ kind := .duty, who := "Commission", what := "prescribe consistent data element standards", refs := [⟨UsLaw.Usc.T7.«s24a», "b/1/A", some 12⟩], quote := "Commission shall prescribe consistent data element" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "b/2", some 14⟩, rules := [{ kind := .duty, who := "Commission", what := "prescribe data collection and maintenance standards for repositories", quote := "Commission shall prescribe data collection and" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "b/3", some 15⟩, rules := [{ kind := .duty, who := "Commission", what := "ensure standards are comparable to clearing organization standards", refs := [⟨UsLaw.Usc.T7.«s24a», "b", some 10⟩], quote := "standards prescribed by the Commission under" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "c", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "c/1", some 17⟩, rules := [{ kind := .duty, who := "swap data repository", what := "accept data prescribed by Commission for each swap", refs := [⟨UsLaw.Usc.T7.«s24a», "b", some 10⟩], quote := "accept data prescribed by the Commission" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "c/2", some 18⟩, rules := [{ kind := .duty, who := "swap data repository", what := "confirm data accuracy with both counterparties", quote := "confirm with both counterparties to the" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "c/3", some 19⟩, rules := [{ kind := .duty, who := "swap data repository", what := "maintain data in required form, manner, and period", refs := [⟨UsLaw.Usc.T7.«s24a», "c/1", some 17⟩], quote := "maintain the data described in paragraph" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "c/4/A", some 21⟩, rules := [{ kind := .duty, who := "swap data repository", what := "provide direct electronic access to Commission or designee", quote := "provide direct electronic access to the" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "c/4/B", some 22⟩, rules := [{ kind := .duty, who := "swap data repository", what := "provide required swap data to comply with public reporting", refs := [⟨UsLaw.Usc.T7.«s24a», "c/1", some 17⟩], quote := "provide the information described in paragraph" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "c/5", some 23⟩, rules := [{ kind := .duty, who := "swap data repository", what := "establish automated systems for monitoring and analyzing data", when := "at direction of Commission", quote := "establish automated systems for monitoring, screening" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "c/6", some 24⟩, rules := [{ kind := .duty, who := "swap data repository", what := "maintain privacy of received swap transaction information", quote := "maintain the privacy of any and" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "c/7", some 25⟩, rules := [{ kind := .duty, who := "swap data repository", what := "make available swap data on confidential basis upon request", refs := [⟨UsLaw.Usc.T7.«s24a», "c/7/A", some 26⟩, ⟨UsLaw.Usc.T7.«s24a», "c/7/B", some 27⟩, ⟨UsLaw.Usc.T7.«s24a», "c/7/C", some 28⟩, ⟨UsLaw.Usc.T7.«s24a», "c/7/D", some 29⟩, ⟨UsLaw.Usc.T7.«s24a», "c/7/E", some 30⟩], quote := "make available swap data obtained by" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "c/7/A", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "c/7/B", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "c/7/C", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "c/7/D", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "c/7/E", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "c/7/E/i", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "c/7/E/ii", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "c/7/E/iii", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "c/7/E/iv", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "c/8", some 35⟩, rules := [{ kind := .duty, who := "swap data repository", what := "establish emergency procedures, backup facilities, and disaster plan", quote := "establish and maintain emergency procedures, backup" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "d", some 36⟩, rules := [{ kind := .prohibition, who := "swap data repository", what := "share information with specified entities without written confidentiality agreement", refs := [⟨UsLaw.Usc.T7.«s24a», "c/7", some 25⟩], quote := "swap data repository shall receive a" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "e", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "e/1", some 38⟩, rules := [{ kind := .duty, who := "swap data repository", what := "designate individual as chief compliance officer", quote := "Each swap data repository shall designate" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "e/2", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "e/2/A", some 40⟩, rules := [{ kind := .duty, who := "chief compliance officer", what := "report directly to board or senior officer", quote := "report directly to the board or" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "e/2/B", some 41⟩, rules := [{ kind := .duty, who := "chief compliance officer", what := "review compliance with requirements and core principles", quote := "review the compliance of the swap" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "e/2/C", some 42⟩, rules := [{ kind := .duty, who := "chief compliance officer", what := "resolve conflicts of interest in consultation with leadership", quote := "resolve any conflicts of interest that" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "e/2/D", some 43⟩, rules := [{ kind := .duty, who := "chief compliance officer", what := "administer each policy and procedure required under section", quote := "responsible for administering each policy and" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "e/2/E", some 44⟩, rules := [{ kind := .duty, who := "chief compliance officer", what := "ensure compliance with chapter, regulations, and rules", quote := "ensure compliance with this chapter (including" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "e/2/F", some 45⟩, rules := [{ kind := .duty, who := "chief compliance officer", what := "establish procedures for remediating identified noncompliance issues", refs := [⟨UsLaw.Usc.T7.«s24a», "e/2/F/i", some 46⟩, ⟨UsLaw.Usc.T7.«s24a», "e/2/F/ii", some 47⟩, ⟨UsLaw.Usc.T7.«s24a», "e/2/F/iii", some 48⟩, ⟨UsLaw.Usc.T7.«s24a», "e/2/F/iv", some 49⟩, ⟨UsLaw.Usc.T7.«s24a», "e/2/F/v", some 50⟩], quote := "establish procedures for the remediation of" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "e/2/F/i", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "e/2/F/ii", some 47⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "e/2/F/iii", some 48⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "e/2/F/iv", some 49⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "e/2/F/v", some 50⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "e/2/G", some 51⟩, rules := [{ kind := .duty, who := "chief compliance officer", what := "establish and follow procedures for noncompliance issues", quote := "establish and follow appropriate procedures for" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "e/3", some 52⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "e/3/A", some 53⟩, rules := [{ kind := .duty, who := "chief compliance officer", what := "annually prepare and sign compliance report", refs := [⟨UsLaw.Usc.T7.«s24a», "e/3/A/i", some 54⟩, ⟨UsLaw.Usc.T7.«s24a», "e/3/A/ii", some 55⟩], quote := "chief compliance officer shall annually prepare" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "e/3/A/i", some 54⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "e/3/A/ii", some 55⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "e/3/B", some 56⟩, rules := [{ kind := .duty, who := "chief compliance officer", what := "accompany financial report and include accurate certification", refs := [⟨UsLaw.Usc.T7.«s24a», "e/3/A", some 53⟩, ⟨UsLaw.Usc.T7.«s24a», "e/3/B/i", some 57⟩, ⟨UsLaw.Usc.T7.«s24a», "e/3/B/ii", some 58⟩], quote := "A compliance report under subparagraph (A)" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "e/3/B/i", some 57⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "e/3/B/ii", some 58⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "f", some 59⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "f/1", some 60⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "f/1/A", some 61⟩, rules := [{ kind := .prohibition, who := "swap data repository", what := "adopt rule or take action causing unreasonable trade restraint", exc := ["necessary or appropriate to achieve chapter purposes"], quote := "adopt any rule or take any" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "f/1/B", some 62⟩, rules := [{ kind := .prohibition, who := "swap data repository", what := "impose material anticompetitive burden on transactions", exc := ["necessary or appropriate to achieve chapter purposes"], quote := "impose any material anticompetitive burden on" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "f/2", some 63⟩, rules := [{ kind := .duty, who := "swap data repository", what := "establish transparent governance arrangements", refs := [⟨UsLaw.Usc.T7.«s24a», "f/2/A", some 64⟩, ⟨UsLaw.Usc.T7.«s24a», "f/2/B", some 65⟩], quote := "Each swap data repository shall establish" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "f/2/A", some 64⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "f/2/B", some 65⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "f/3", some 66⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "f/3/A", some 67⟩, rules := [{ kind := .duty, who := "swap data repository", what := "establish and enforce rules minimizing decision-making conflicts", quote := "establish and enforce rules to minimize" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "f/3/B", some 68⟩, rules := [{ kind := .duty, who := "swap data repository", what := "establish process for resolving decision-making conflicts", refs := [⟨UsLaw.Usc.T7.«s24a», "f/3/A", some 67⟩], quote := "establish a process for resolving conflicts" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "f/4", some 69⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "f/4/A", some 70⟩, rules := [{ kind := .power, who := "Commission", what := "develop additional duties for swap data repositories", quote := "Commission may develop 1 or more" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "f/4/B", some 71⟩, rules := [{ kind := .power, who := "Commission", what := "consider evolving domestic or international standards", refs := [⟨UsLaw.Usc.T7.«s24a», "f/4/A", some 70⟩], quote := "Commission may take into consideration any" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "f/4/C", some 72⟩, rules := [{ kind := .duty, who := "Commission", what := "establish additional duties for certain registrants", quote := "Commission shall establish additional duties for" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "g", some 73⟩, rules := [{ kind := .duty, who := "person required to register", what := "register with Commission regardless of other licenses", quote := "shall register with the Commission regardless" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s24a», "h", some 74⟩, rules := [{ kind := .duty, who := "Commission", what := "adopt rules governing registered persons", quote := "Commission shall adopt rules governing persons" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74] }
+
 noncomputable def c_s2484 : Coverage :=
   { sec := UsLaw.Usc.T7.«s2484»,
     items := [
@@ -1252,6 +1012,73 @@ noncomputable def c_s2486 : Coverage :=
         { kind := .duty, who := "Secretary", what := "issue a certificate accordingly", when := "upon such correction", quote := "Secretary shall issue a certificate accordingly" },
         { kind := .effect, who := "correction of named breeder", what := "not deprive any person of rights", quote := "shall not deprive any person of any" }] }],
     worded := [none] }
+
+noncomputable def c_s249 : Coverage :=
+  { sec := UsLaw.Usc.T7.«s249»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s249», "a", some 0⟩, rules := [{ kind := .permission, who := "warehouse operator", what := "transfer stored product to another warehouse per regulations", quote := "warehouse operator may transfer a stored agricultural" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s249», "b", some 1⟩, rules := [{ kind := .duty, who := "originating warehouse operator", what := "deliver rightful share to owner at original warehouse", when := "on request", quote := "warehouse operator from which agricultural products" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s25 : Coverage :=
+  { sec := UsLaw.Usc.T7.«s25»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s25», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s25», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s25», "a/1/A", some 2⟩, rules := [{ kind := .penalty, who := "person violating or aiding violation", what := "pay actual damages to fee-paying advisee", exc := ["registered entity", "registered futures association"], refs := [⟨UsLaw.Usc.T7.«s25», "a/1", some 1⟩], quote := "liable for actual damages resulting from" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s25», "a/1/B", some 3⟩, rules := [{ kind := .penalty, who := "person violating or aiding violation", what := "pay actual damages to customer or depositor", exc := ["registered entity", "registered futures association"], refs := [⟨UsLaw.Usc.T7.«s25», "a/1", some 1⟩], quote := "liable for actual damages resulting from" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s25», "a/1/C", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s25», "a/1/C/i", some 5⟩, rules := [{ kind := .penalty, who := "person violating or aiding violation", what := "pay actual damages to purchaser or seller", exc := ["registered entity", "registered futures association"], refs := [⟨UsLaw.Usc.T7.«s25», "a/1", some 1⟩], quote := "liable for actual damages resulting from" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s25», "a/1/C/ii", some 6⟩, rules := [{ kind := .penalty, who := "person violating or aiding violation", what := "pay actual damages to purchaser or seller", exc := ["registered entity", "registered futures association"], refs := [⟨UsLaw.Usc.T7.«s25», "a/1", some 1⟩], quote := "liable for actual damages resulting from" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s25», "a/1/C/iii", some 7⟩, rules := [{ kind := .penalty, who := "person violating or aiding violation", what := "pay actual damages to participant in pool", exc := ["registered entity", "registered futures association"], refs := [⟨UsLaw.Usc.T7.«s25», "a/1", some 1⟩], quote := "liable for actual damages resulting from" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s25», "a/1/C/iv", some 8⟩, rules := [{ kind := .penalty, who := "person violating or aiding violation", what := "pay actual damages to swap counterparty", exc := ["registered entity", "registered futures association"], refs := [⟨UsLaw.Usc.T7.«s25», "a/1", some 1⟩], quote := "liable for actual damages resulting from" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s25», "a/1/D", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s25», "a/1/D/i", some 10⟩, rules := [{ kind := .penalty, who := "person violating or aiding violation", what := "pay actual damages to purchaser or seller", cond := ["manipulative device or contrivance used"], exc := ["registered entity", "registered futures association"], refs := [⟨UsLaw.Usc.T7.«s25», "a/1", some 1⟩], quote := "liable for actual damages resulting from" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s25», "a/1/D/ii", some 11⟩, rules := [{ kind := .penalty, who := "person violating or aiding violation", what := "pay actual damages to purchaser or seller", cond := ["price manipulated"], exc := ["registered entity", "registered futures association"], refs := [⟨UsLaw.Usc.T7.«s25», "a/1", some 1⟩], quote := "liable for actual damages resulting from" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s25», "a/2", some 12⟩, rules := [{ kind := .effect, who := "any person", what := "remedies under subsection and specified sections are exclusive", exc := ["provided in subsection (b)"], refs := [⟨UsLaw.Usc.T7.«s25», "b", some 25⟩], quote := "shall be the exclusive remedies under" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s25», "a/3", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s25», "a/3/A", some 14⟩, rules := [{ kind := .penalty, who := "person referred to in paragraph (1)", what := "pay actual damages proximately caused by violation", quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s25», "a/3/B", some 15⟩, rules := [{ kind := .penalty, who := "person referred to in paragraph (1)", what := "pay punitive damages up to twice actual damages", cond := ["violation willful and intentional"], amt := "<= 2 * actual damages", quote := "punitive or exemplary damages equal to" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s25», "a/4", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s25», "a/4/A", some 17⟩, rules := [{ kind := .effect, who := "hybrid instrument sold to investor", what := "not void, voidable, unenforceable, or subject to rescission", quote := "No hybrid instrument sold to any" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s25», "a/4/B", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s25», "a/4/B/i", some 19⟩, rules := [{ kind := .effect, who := "agreement, contract, or transaction", what := "not void, voidable, unenforceable, or subject to rescission", quote := "No agreement, contract, or transaction between" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s25», "a/4/B/ii", some 20⟩, rules := [{ kind := .effect, who := "agreement, contract, or transaction", what := "not void, voidable, unenforceable, or subject to rescission", quote := "No agreement, contract, or transaction between" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s25», "a/5", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s25», "a/5/A", some 22⟩, rules := [{ kind := .effect, who := "Wall Street Transparency and Accountability Act of 2010", what := "not termination event or similar event under swap", exc := ["specifically reserved in swap"], quote := "shall constitute a termination event, force" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s25», "a/5/B", some 23⟩, rules := [{ kind := .exemption, who := "position acquired in good faith", what := "exempt from position limit established under Act", when := "prior to effective date of limit", quote := "shall not apply to a position" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s25», "a/6", some 24⟩, rules := [{ kind := .effect, who := "foreign futures contract", what := "not void, voidable, unenforceable, or subject to rescission", quote := "shall not be void, voidable, or" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s25», "b", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s25», "b/1/A", some 27⟩, rules := [{ kind := .penalty, who := "registered entity or licensed board", what := "liable for actual damages caused by nonenforcement", refs := [⟨UsLaw.Usc.T7.«s25», "b/4", some 30⟩], quote := "liable for actual damages sustained by" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s25», "b/2", some 28⟩, rules := [{ kind := .penalty, who := "registered futures association", what := "liable for actual damages caused by nonenforcement", refs := [⟨UsLaw.Usc.T7.«s25», "b/4", some 30⟩], quote := "liable for actual damages sustained by" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s25», "b/3", some 29⟩, rules := [{ kind := .penalty, who := "officer, director, governor, committee member, or employee", what := "liable for actual damages from aiding nonenforcement", refs := [⟨UsLaw.Usc.T7.«s25», "b/1/A", some 27⟩, ⟨UsLaw.Usc.T7.«s25», "b/2", some 28⟩, ⟨UsLaw.Usc.T7.«s25», "b/4", some 30⟩], quote := "liable for actual damages sustained by" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s25», "b/4", some 30⟩, rules := [{ kind := .procedure, who := "person seeking to enforce liability", what := "prove defendant acted in bad faith causing loss", refs := [⟨UsLaw.Usc.T7.«s25», "b/1/A", some 27⟩, ⟨UsLaw.Usc.T7.«s25», "b/2", some 28⟩, ⟨UsLaw.Usc.T7.«s25», "b/3", some 29⟩], quote := "must establish that the registered entity" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s25», "b/5", some 31⟩, rules := [{ kind := .effect, who := "any person", what := "rights of action under subsection (b) exclusive", refs := [⟨UsLaw.Usc.T7.«s25», "b/1/A", some 27⟩, ⟨UsLaw.Usc.T7.«s25», "b/2", some 28⟩], quote := "exclusive remedy under this chapter available" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s25», "c", some 32⟩, rules := [{ kind := .power, who := "United States district courts", what := "exercise exclusive jurisdiction of actions under section", quote := "exclusive jurisdiction of actions brought under" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s25», "d", some 33⟩, rules := [{ kind := .effect, who := "section", what := "effective for causes of action accruing January 11, 1983", when := "on or after January 11, 1983", quote := "effective with respect to causes of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 27, some 28, some 29, some 30, some 31, some 32, some 33] }
+
+noncomputable def c_s250 : Coverage :=
+  { sec := UsLaw.Usc.T7.«s250»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s250», "a", some 0⟩, rules := [{ kind := .duty, who := "warehouse operator", what := "issue receipt to depositor as prescribed", quote := "warehouse operator shall issue a receipt" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s250», "b", some 1⟩, rules := [{ kind := .prohibition, who := "warehouse operator", what := "not issue receipt unless product actually stored", exc := ["product actually stored in warehouse"], quote := "receipt may not be issued under" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s250», "c", some 2⟩, rules := [{ kind := .duty, who := "warehouse operator", what := "include required information in each receipt", quote := "Each receipt issued for an agricultural" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s250», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s250», "d/1", some 4⟩, rules := [{ kind := .prohibition, who := "warehouse operator", what := "not issue additional receipt for same product", exc := ["authorized by the Secretary"], quote := "additional receipt may not be issued" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s250», "d/2", some 5⟩, rules := [{ kind := .prohibition, who := "any person", what := "not transfer duplicate document in any form", exc := ["authorized by the Secretary"], quote := "no duplicate document in any form" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s250», "e", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s250», "e/1", some 7⟩, rules := [{ kind := .power, who := "Secretary", what := "authorize issuance recording transfer of electronic receipts", quote := "Secretary may promulgate regulations that authorize" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s250», "e/2", some 8⟩, rules := [{ kind := .permission, who := "warehouse operator", what := "issue record transfer electronic receipts and documents", quote := "Electronic receipts may be issued, recorded," }] },
+      { loc := ⟨UsLaw.Usc.T7.«s250», "e/3", some 9⟩, rules := [{ kind := .effect, who := "holder of electronic receipt", what := "considered in possession of receipt or document", quote := "considered to be in possession of" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s250», "e/4", some 10⟩, rules := [{ kind := .prohibition, who := "person", what := "not deny legal effect because electronic", quote := "shall not be denied legal effect" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s250», "e/5", some 11⟩, rules := [{ kind := .effect, who := "priority of security interest", what := "determined by applicable Federal or State law", cond := ["more than one security interest exists"], quote := "priority of the security interest shall" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s250», "e/6", some 12⟩, rules := [{ kind := .exemption, who := "person", what := "not required to issue receipt electronically", quote := "person shall not be required to" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s250», "e/7", some 13⟩, rules := [{ kind := .permission, who := "warehouse operator", what := "issue electronic receipts and transfer electronic documents", quote := "may, at the option of the" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s250», "e/8", some 14⟩, rules := [{ kind := .exemption, who := "warehouse operator", what := "subsection does not apply if electing out", cond := ["operator elects not to issue or"], refs := [⟨UsLaw.Usc.T7.«s250», "e/8/A", some 15⟩, ⟨UsLaw.Usc.T7.«s250», "e/8/B", some 16⟩], quote := "subsection shall not apply to a" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s250», "e/8/A", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s250», "e/8/B", some 16⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
 
 noncomputable def c_s2501 : Coverage :=
   { sec := UsLaw.Usc.T7.«s2501»,
@@ -1277,6 +1104,39 @@ noncomputable def c_s2504 : Coverage :=
         { kind := .power, who := "Secretary", what := "issue certificate of plant variety protection upon judgment", when := "on filing certified copy of judgment", quote := "authorize the Secretary to issue a certificate" }] }],
     worded := [some 0, some 1] }
 
+noncomputable def c_s251 : Coverage :=
+  { sec := UsLaw.Usc.T7.«s251»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s251», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s251», "a/1", some 1⟩, rules := [{ kind := .duty, who := "warehouse operator", what := "deliver stored product without delay on demand", exc := ["lawful excuse", "payment not made"], refs := [⟨UsLaw.Usc.T7.«s251», "b", some 3⟩], quote := "shall, without unnecessary delay, deliver" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s251», "a/2", some 2⟩, rules := [{ kind := .duty, who := "warehouse operator", what := "deliver product without delay on demand", cond := ["no receipt has been issued"], exc := ["lawful excuse", "payment not made"], refs := [⟨UsLaw.Usc.T7.«s251», "b", some 3⟩], quote := "person that deposited the product" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s251», "b", some 3⟩, rules := [{ kind := .right, who := "warehouse operator", what := "require payment of accrued charges prior delivery", quote := "payment of the accrued charges associated" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s251», "c", some 4⟩, rules := [{ kind := .duty, who := "holder of receipt", what := "surrender receipt to warehouse operator", when := "requesting delivery of agricultural product", quote := "holder shall surrender the receipt to" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s251», "d", some 5⟩, rules := [{ kind := .duty, who := "warehouse operator", what := "cancel each returned receipt upon product delivery", when := "upon delivery of agricultural product", quote := "warehouse operator shall cancel each receipt" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s252 : Coverage :=
+  { sec := UsLaw.Usc.T7.«s252»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s252», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s252», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "suspend or revoke license or approval", cond := ["material violation or failure to comply"], quote := "may suspend or revoke any license" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s252», "a/2", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "suspend or revoke license or approval", cond := ["unreasonable or exorbitant charges imposed"], quote := "unreasonable or exorbitant charges have been" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s252», "b", some 3⟩, rules := [{ kind := .power, who := "Secretary", what := "temporarily suspend license or approval before hearing", cond := ["violation or failure to comply"], quote := "may temporarily suspend a license or" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s252», "c", some 4⟩, rules := [{ kind := .power, who := "agency within the Department", what := "exclusive authority to conduct required hearings", quote := "exclusive authority to conduct any hearing" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s252», "d", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s252», "d/1", some 6⟩, rules := [{ kind := .effect, who := "district court of the United States", what := "only forum to review final administrative determination", quote := "reviewable only in a district court" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s252», "d/2", some 7⟩, rules := [{ kind := .procedure, who := "district court of the United States", what := "conduct review in accordance with standards", quote := "review shall be conducted in accordance" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s253 : Coverage :=
+  { sec := UsLaw.Usc.T7.«s253»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s253», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s253», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "release names addresses and locations of licensees", quote := "Secretary may release to the public" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s253», "a/2", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "release results and reasons for suspension revocation", quote := "results of any investigation made or" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s253», "b", some 3⟩, rules := [{ kind := .prohibition, who := "officer, employee, or agent", what := "not divulge confidential business information", exc := ["otherwise provided by law"], quote := "shall not divulge confidential business information" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
 noncomputable def c_s2531 : Coverage :=
   { sec := UsLaw.Usc.T7.«s2531»,
     items := [
@@ -1297,6 +1157,14 @@ noncomputable def c_s2532 : Coverage :=
         { kind := .exemption, who := "person", what := "State or local remedies not excluded", quote := "No remedy available by State or local" },
         { kind := .prohibition, who := "owner", what := "use notice when identical material publicly available", quote := "No such notice shall be used, or" }] }],
     worded := [none] }
+
+noncomputable def c_s254 : Coverage :=
+  { sec := UsLaw.Usc.T7.«s254»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s254», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s254», "1", some 0⟩, rules := [{ kind := .penalty, who := "person", what := "civil penalty up to $25000 per violation", cond := ["failure to comply", "product not involved"], amt := "<= $25,000", quote := "not more than $25,000 per" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s254», "2", some 1⟩, rules := [{ kind := .penalty, who := "person", what := "civil penalty up to 100 percent value", cond := ["failure to comply", "product is involved"], amt := "<= 100% value", quote := "not more than 100 percent" }] }],
+    worded := [none, some 0, some 1] }
 
 noncomputable def c_s2541 : Coverage :=
   { sec := UsLaw.Usc.T7.«s2541»,
@@ -1337,10 +1205,281 @@ noncomputable def c_s2542 : Coverage :=
       { loc := ⟨UsLaw.Usc.T7.«s2542», "", none⟩, rules := [{ kind := .right, who := "developer and producer of variety", what := "reproduce or sell variety developed over one year", quote := "right of any person, or the successor" }] }],
     worded := [none] }
 
-noncomputable def all : List Coverage := [c_s2247, c_s2247a, c_s2248, c_s2249, c_s2250, c_s2250a, c_s2250b, c_s2251, c_s2252, c_s2253, c_s2254, c_s2254a, c_s2254b, c_s2254c, c_s2255, c_s2255a, c_s2255b, c_s2256, c_s2257, c_s2258, c_s2259, c_s2261, c_s2262, c_s2262a, c_s2263, c_s2264, c_s2265, c_s2266, c_s2266a, c_s2266b, c_s2268, c_s2268a, c_s2269, c_s2270, c_s2270a, c_s2270b, c_s2270c, c_s2271, c_s2271a, c_s2272, c_s2272a, c_s2273, c_s2274, c_s2274a, c_s2276, c_s2277, c_s2278, c_s2279, c_s2279_1, c_s2279_2, c_s2279a, c_s2279b, c_s2279c, c_s2279d, c_s2279e, c_s2279f, c_s2279g, c_s2279h, c_s2279i, c_s2279j, c_s2279k, c_s2279l, c_s2281, c_s2282, c_s2283, c_s2285, c_s2286, c_s2301, c_s2302, c_s2303, c_s2304, c_s2305, c_s2306, c_s2321, c_s2322, c_s2323, c_s2324, c_s2326, c_s2327, c_s2328, c_s2329, c_s2330, c_s2331, c_s2351, c_s2352, c_s2353, c_s2354, c_s2355, c_s2356, c_s2357, c_s2371, c_s2372, c_s2401, c_s2402, c_s2403, c_s2404, c_s2421, c_s2422, c_s2423, c_s2424, c_s2425, c_s2426, c_s2427, c_s2441, c_s2442, c_s2443, c_s2461, c_s2462, c_s2481, c_s2482, c_s2483, c_s2484, c_s2485, c_s2486, c_s2501, c_s2504, c_s2531, c_s2532, c_s2541, c_s2542]
+noncomputable def c_s2543 : Coverage :=
+  { sec := UsLaw.Usc.T7.«s2543»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s2543», "", none⟩, rules := [{ kind := .right, who := "person obtaining seed with authority", what := "save and use seed on farm", exc := ["infringement under subsections (3) and (4)"], refs := [⟨UsLaw.Usc.T7.«s2541», "a/3", some 3⟩, ⟨UsLaw.Usc.T7.«s2541», "a/4", some 4⟩], quote := "not infringe any right hereunder for a" },
+        { kind := .exemption, who := "person", what := "bona fide farm sale for nonreproductive purposes", quote := "bona fide sale for other than reproductive" },
+        { kind := .effect, who := "purchaser diverting seed to seeding purposes", what := "deemed to have notice of infringement", quote := "deemed to have notice under section 2567 of this title that" }] }],
+    worded := [none] }
+
+noncomputable def c_s2544 : Coverage :=
+  { sec := UsLaw.Usc.T7.«s2544»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s2544», "", none⟩, rules := [{ kind := .exemption, who := "person", what := "use and reproduction for breeding or bona fide research", quote := "use and reproduction of a protected variety" }] }],
+    worded := [none] }
+
+noncomputable def c_s2545 : Coverage :=
+  { sec := UsLaw.Usc.T7.«s2545»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s2545», "", none⟩, rules := [{ kind := .exemption, who := "carrier or advertiser", what := "ordinary course carrier transport or advertising noninfringing", quote := "Transportation or delivery by a carrier in" }] }],
+    worded := [none] }
+
+noncomputable def c_s255 : Coverage :=
+  { sec := UsLaw.Usc.T7.«s255»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s255», "a", some 0⟩, rules := [{ kind := .effect, who := "district court of the United States", what := "exclusive jurisdiction over actions under this chapter", quote := "exclusive jurisdiction over any action brought" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s255», "b", some 1⟩, rules := [{ kind := .effect, who := "agreement to arbitrate", what := "chapter does not prevent enforceability under title 9", quote := "Nothing in this chapter prevents the" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s256 : Coverage :=
+  { sec := UsLaw.Usc.T7.«s256»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s256», "", none⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorizes necessary sums to carry out chapter", amt := "necessary sums", quote := "authorized to be appropriated such sums" }] }],
+    worded := [none] }
+
+noncomputable def c_s2561 : Coverage :=
+  { sec := UsLaw.Usc.T7.«s2561»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s2561», "", none⟩, rules := [{ kind := .right, who := "owner of plant variety protection", what := "civil action remedy for infringement", quote := "owner shall have remedy by civil action" },
+        { kind := .effect, who := "variety sold under name in certificate", what := "prima facie presumption of identity", quote := "prima facie presumption that it is the" }] }],
+    worded := [none] }
+
+noncomputable def c_s2562 : Coverage :=
+  { sec := UsLaw.Usc.T7.«s2562»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s2562», "a", some 0⟩, rules := [{ kind := .effect, who := "certificates of plant variety protection", what := "presumed valid", quote := "Certificates of plant variety protection shall be" },
+        { kind := .duty, who := "party asserting invalidity", what := "bear burden of establishing invalidity", quote := "burden of establishing invalidity of a plant" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s2562», "b", some 1⟩, rules := [{ kind := .effect, who := "defendant in infringement action", what := "pleaded defenses available", refs := [⟨UsLaw.Usc.T7.«s2562», "b", some 1⟩], quote := "following shall be defenses in any action" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s2563 : Coverage :=
+  { sec := UsLaw.Usc.T7.«s2563»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s2563», "", none⟩, rules := [{ kind := .power, who := "courts having jurisdiction", what := "grant equitable injunctions on reasonable terms", quote := "may grant injunctions in accordance with the" }] }],
+    worded := [none] }
+
+noncomputable def c_s2564 : Coverage :=
+  { sec := UsLaw.Usc.T7.«s2564»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s2564», "a", some 0⟩, rules := [{ kind := .duty, who := "court", what := "award damages adequate to compensate for infringement", amt := ">= reasonable royalty", quote := "court shall award damages adequate to compensate" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s2564», "b", some 1⟩, rules := [{ kind := .power, who := "court", what := "determine damages and increase up to three times", cond := ["damages not determined by jury"], amt := "<= 3 * determined damages", quote := "court may increase the damages up to" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s2564», "c", some 2⟩, rules := [{ kind := .power, who := "court", what := "receive expert testimony on damages or royalty", quote := "court may receive expert testimony as an" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s2564», "d", some 3⟩, rules := [{ kind := .power, who := "court", what := "exercise discretion as to pre-issuance damages", cond := ["infringer established innocent intentions"], quote := "court finding the infringer to have established" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s2565 : Coverage :=
+  { sec := UsLaw.Usc.T7.«s2565»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s2565», "", none⟩, rules := [{ kind := .power, who := "court", what := "award reasonable attorney fees to prevailing party", cond := ["exceptional cases"], quote := "court in exceptional cases may award reasonable" }] }],
+    worded := [none] }
+
+noncomputable def c_s2566 : Coverage :=
+  { sec := UsLaw.Usc.T7.«s2566»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s2566», "a", some 0⟩, rules := [{ kind := .prohibition, who := "court", what := "award recovery for infringement over six years prior", exc := ["known to owner over one year prior"], quote := "No recovery shall be had for that" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s2566», "b", some 1⟩, rules := [{ kind := .effect, who := "period of agency consideration of written claim", what := "excluded from damages limitation period", scope := "claims against United States Government", refs := [⟨UsLaw.Usc.T7.«s2566», "a", some 0⟩], quote := "shall not be counted as part of" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s2567 : Coverage :=
+  { sec := UsLaw.Usc.T7.«s2567»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s2567», "", none⟩, rules := [{ kind := .permission, who := "owners", what := "mark seed containers or variety with notice", quote := "Owners may give notice to the public" },
+        { kind := .prohibition, who := "owner", what := "recover damages without marking", exc := ["infringer had actual notice or knowledge"], quote := "no damages shall be recovered against such" },
+        { kind := .power, who := "court", what := "exercise discretion on disposal of good-faith materials", quote := "court shall have discretion to be lenient" }] }],
+    worded := [none] }
+
+noncomputable def c_s2568 : Coverage :=
+  { sec := UsLaw.Usc.T7.«s2568»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s2568», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "issue cease and desist order after hearing", refs := [⟨UsLaw.Usc.T7.«s2568», "a/1", some 1⟩, ⟨UsLaw.Usc.T7.«s2568», "a/2", some 2⟩, ⟨UsLaw.Usc.T7.«s2568», "a/3", some 3⟩, ⟨UsLaw.Usc.T7.«s2568», "a/4", some 4⟩], quote := "Secretary may, if the Secretary determines" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s2568», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "falsely use U.S. Protected Variety or equivalent", quote := "Use of the words “U.S. Protected" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s2568», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "falsely imply pending plant variety protection application", quote := "Use of any wording importing that the" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s2568», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "use propagation prohibited phrases without reasonable basis", quote := "Use of either the phrase “Unauthorized Propagation" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s2568», "a/4", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "fail to use protected variety name", exc := ["grass clover alfalfa sold without state requirement"], quote := "Failure to use the name of a" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s2568», "b", some 5⟩, rules := [{ kind := .penalty, who := "violator of order or deceptive false marker", what := "fine", amt := "$500 to $10,000", refs := [⟨UsLaw.Usc.T7.«s2568», "a", some 0⟩], quote := "fined not more than $10,000 and" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s2568», "c", some 6⟩, rules := [{ kind := .right, who := "person damaged by false marking", what := "civil action remedy", refs := [⟨UsLaw.Usc.T7.«s2568», "a", some 0⟩], quote := "may have remedy by civil action" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s2569 : Coverage :=
+  { sec := UsLaw.Usc.T7.«s2569»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s2569», "", none⟩, rules := [{ kind := .duty, who := "nonresident owner", what := "designate domestic person for process service", quote := "Every owner not residing in the United" },
+        { kind := .power, who := "United States District Court for the District of Columbia", what := "exercise jurisdiction and direct summons by publication", cond := ["designee not found or no designee"], quote := "District Court for the District of Columbia" },
+        { kind := .effect, who := "United States District Court for the District of Columbia", what := "have jurisdiction as if owner personally within", quote := "court shall have the same jurisdiction to" }] }],
+    worded := [none] }
+
+noncomputable def c_s2570 : Coverage :=
+  { sec := UsLaw.Usc.T7.«s2570»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s2570», "a", some 0⟩, rules := [{ kind := .effect, who := "State, instrumentality, officer, or employee", what := "not immune under Eleventh Amendment or sovereign immunity", quote := "shall not be immune, under the eleventh" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s2570», "b", some 1⟩, rules := [{ kind := .effect, who := "plaintiff suing State entity", what := "remedies at law and equity available equally", refs := [⟨UsLaw.Usc.T7.«s2570», "a", some 0⟩], quote := "remedies (including remedies both at law and" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s2581 : Coverage :=
+  { sec := UsLaw.Usc.T7.«s2581»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s2581», "", none⟩, rules := [{ kind := .purpose, who := "Congress", what := "provide plant protection affording encouragement for research", quote := "intent of Congress to provide the indicated" }] }],
+    worded := [none] }
+
+noncomputable def c_s2582 : Coverage :=
+  { sec := UsLaw.Usc.T7.«s2582»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s2582», "", none⟩, rules := [{ kind := .effect, who := "invalid provisions or applications of chapter", what := "remain in force as to remaining applications", quote := "remain in force as to the remaining" }] }],
+    worded := [none] }
+
+noncomputable def c_s26 : Coverage :=
+  { sec := UsLaw.Usc.T7.«s26»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s26», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "a/1", some 1⟩, rules := [{ kind := .definition, who := "covered judicial or administrative action", what := "action by Commission resulting in monetary sanctions exceeding $1,000,000", quote := "results in monetary sanctions exceeding $1,000,000" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Fund", what := "Customer Protection Fund established under subsection (g)", refs := [⟨UsLaw.Usc.T7.«s26», "g", some 49⟩], quote := "established under subsection (g)" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "a/3/A", some 4⟩, rules := [{ kind := .definition, who := "monetary sanctions", what := "monies including penalties disgorgement restitution and interest ordered paid", quote := "any monies, including penalties, disgorgement" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "a/3/B", some 5⟩, rules := [{ kind := .definition, who := "monetary sanctions", what := "monies deposited into disgorgement or other fund under cited law", quote := "deposited into a disgorgement fund" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "a/4", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "a/4/A", some 7⟩, rules := [{ kind := .definition, who := "original information", what := "information derived from independent knowledge or analysis of whistleblower", quote := "derived from the independent knowledge" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "a/4/B", some 8⟩, rules := [{ kind := .definition, who := "original information", what := "information not known to Commission unless whistleblower is original source", quote := "not known to the Commission" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "a/4/C", some 9⟩, rules := [{ kind := .definition, who := "original information", what := "information not exclusively from hearings reports audits or media unless source", quote := "not exclusively derived from an allegation" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "a/5", some 10⟩, rules := [{ kind := .definition, who := "related action", what := "action by specified entity based on whistleblower original information", refs := [⟨UsLaw.Usc.T7.«s26», "h/2/C/i", some 89⟩, ⟨UsLaw.Usc.T7.«s26», "a", some 0⟩], quote := "action brought by an entity described" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "a/6", some 11⟩, rules := [{ kind := .definition, who := "successful resolution", what := "includes any settlement of such action", quote := "includes any settlement of such action" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "a/7", some 12⟩, rules := [{ kind := .definition, who := "whistleblower", what := "individual providing information relating to violation of chapter to Commission", quote := "any individual, or 2 or more" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "b", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "b/1", some 14⟩, rules := [{ kind := .duty, who := "Commission", what := "pay awards to whistleblowers who voluntarily provided original information", amt := "10% to 30% collected sanctions", refs := [⟨UsLaw.Usc.T7.«s26», "c", some 18⟩, ⟨UsLaw.Usc.T7.«s26», "b/1/A", some 15⟩, ⟨UsLaw.Usc.T7.«s26», "b/1/B", some 16⟩], quote := "shall pay an award or awards" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "b/1/A", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "b/1/B", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "b/2", some 17⟩, rules := [{ kind := .effect, who := "amount paid", what := "paid from the Fund", refs := [⟨UsLaw.Usc.T7.«s26», "b/1", some 14⟩, ⟨UsLaw.Usc.T7.«s26», "g", some 49⟩], quote := "shall be paid from the Fund" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "c", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "c/1", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "c/1/A", some 20⟩, rules := [{ kind := .power, who := "Commission", what := "determine amount of award under subsection (b) in its discretion", refs := [⟨UsLaw.Usc.T7.«s26», "b", some 13⟩], quote := "shall be in the discretion of" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "c/1/B", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "c/1/B/i", some 22⟩, rules := [{ kind := .duty, who := "Commission", what := "take into consideration specified significance assistance interest and additional factors", refs := [⟨UsLaw.Usc.T7.«s26», "c/1/B/i/I", some 23⟩, ⟨UsLaw.Usc.T7.«s26», "c/1/B/i/II", some 24⟩, ⟨UsLaw.Usc.T7.«s26», "c/1/B/i/III", some 25⟩, ⟨UsLaw.Usc.T7.«s26», "c/1/B/i/IV", some 26⟩], quote := "shall take into consideration" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "c/1/B/i/I", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "c/1/B/i/II", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "c/1/B/i/III", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "c/1/B/i/IV", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "c/1/B/ii", some 27⟩, rules := [{ kind := .prohibition, who := "Commission", what := "take into consideration balance of the Fund", refs := [⟨UsLaw.Usc.T7.«s26», "g", some 49⟩], quote := "shall not take into consideration the" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "c/2", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "c/2/A", some 29⟩, rules := [{ kind := .prohibition, who := "Commission", what := "make award to member officer or employee of specified entities", refs := [⟨UsLaw.Usc.T7.«s26», "b", some 13⟩, ⟨UsLaw.Usc.T7.«s26», "c/2/A/i", some 30⟩, ⟨UsLaw.Usc.T7.«s26», "c/2/A/ii", some 31⟩, ⟨UsLaw.Usc.T7.«s26», "c/2/A/iii", some 32⟩, ⟨UsLaw.Usc.T7.«s26», "c/2/A/iv", some 33⟩, ⟨UsLaw.Usc.T7.«s26», "c/2/A/v", some 34⟩, ⟨UsLaw.Usc.T7.«s26», "c/2/A/vi", some 35⟩], quote := "No award under subsection (b) shall" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "c/2/A/i", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "c/2/A/ii", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "c/2/A/iii", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "c/2/A/iv", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "c/2/A/v", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "c/2/A/vi", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "c/2/B", some 36⟩, rules := [{ kind := .prohibition, who := "Commission", what := "make award to whistleblower convicted of related criminal violation", refs := [⟨UsLaw.Usc.T7.«s26», "b", some 13⟩], quote := "convicted of a criminal violation related" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "c/2/C", some 37⟩, rules := [{ kind := .prohibition, who := "Commission", what := "make award to whistleblower submitting information based on facts previously submitted", refs := [⟨UsLaw.Usc.T7.«s26», "b", some 13⟩], quote := "based on the facts underlying" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "c/2/D", some 38⟩, rules := [{ kind := .prohibition, who := "Commission", what := "make award to whistleblower failing to submit information required form", refs := [⟨UsLaw.Usc.T7.«s26», "b", some 13⟩], quote := "fails to submit information to the" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "d", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "d/1", some 40⟩, rules := [{ kind := .permission, who := "whistleblower", what := "be represented by counsel when making claim for award", refs := [⟨UsLaw.Usc.T7.«s26», "b", some 13⟩], quote := "may be represented by counsel" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "d/2", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "d/2/A", some 42⟩, rules := [{ kind := .duty, who := "whistleblower", what := "be represented by counsel if making claim anonymously", refs := [⟨UsLaw.Usc.T7.«s26», "b", some 13⟩], quote := "shall be represented by counsel if" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "d/2/B", some 43⟩, rules := [{ kind := .duty, who := "whistleblower", what := "disclose identity and provide required information prior to payment", when := "prior to payment of award", refs := [⟨UsLaw.Usc.T7.«s26», "b", some 13⟩], quote := "shall disclose the identity of the" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "e", some 44⟩, rules := [{ kind := .right, who := "whistleblower", what := "receive award without contract unless Commission requires otherwise", refs := [⟨UsLaw.Usc.T7.«s26», "b", some 13⟩], quote := "No contract with the Commission is" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "f", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "f/1", some 46⟩, rules := [{ kind := .power, who := "Commission", what := "determine whether to whom or in what amount to make awards", quote := "shall be in the discretion of" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "f/2", some 47⟩, rules := [{ kind := .right, who := "person", what := "appeal determination to appropriate court of appeals within 30 days", when := "not more than 30 days", refs := [⟨UsLaw.Usc.T7.«s26», "f/1", some 46⟩], quote := "may be appealed to the appropriate" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "f/3", some 48⟩, rules := [{ kind := .procedure, who := "court", what := "review determination made by Commission in accordance with section 706", refs := [⟨UsLaw.Usc.T5.«s706», "", none⟩], quote := "court shall review the determination made" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "g", some 49⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "g/1", some 50⟩, rules := [{ kind := .establishment, who := "United States", what := "Commodity Futures Trading Commission Customer Protection Fund revolving fund in Treasury", quote := "There is established in the Treasury" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "g/2", some 51⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "g/2/A", some 52⟩, rules := [{ kind := .appropriation, who := "Commission", what := "Fund available for payment of whistleblower awards", refs := [⟨UsLaw.Usc.T7.«s26», "a", some 0⟩, ⟨UsLaw.Usc.T7.«s26», "b", some 13⟩], quote := "payment of awards to whistleblowers" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "g/2/B", some 53⟩, rules := [{ kind := .appropriation, who := "Commission", what := "Fund available for funding customer education initiatives against fraud", quote := "funding of customer education initiatives designed" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "g/3", some 54⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "g/3/A", some 55⟩, rules := [{ kind := .effect, who := "monetary sanctions", what := "deposited into Fund unless balance exceeds $100,000,000", exc := ["balance exceeds $100,000,000"], amt := "$100,000,000", quote := "deposited into or credited to the" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "g/3/B", some 56⟩, rules := [{ kind := .effect, who := "monetary sanction", what := "deposited into Fund to satisfy award if paragraph (A) insufficient", refs := [⟨UsLaw.Usc.T7.«s26», "g/3/A", some 55⟩, ⟨UsLaw.Usc.T7.«s26», "b", some 13⟩], quote := "deposited into or credited to the" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "g/3/C", some 57⟩, rules := [{ kind := .effect, who := "investment income", what := "deposited into or credited to the Fund", refs := [⟨UsLaw.Usc.T7.«s26», "g/4", some 58⟩], quote := "All income from investments made under" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "g/4", some 58⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "g/4/A", some 59⟩, rules := [{ kind := .power, who := "Commission", what := "request Secretary of the Treasury invest portion not needed currently", quote := "may request the Secretary of the" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "g/4/B", some 60⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "invest in US obligations or guaranteed obligations suitable to Fund", quote := "Investments shall be made by the" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "g/4/C", some 61⟩, rules := [{ kind := .effect, who := "interest and proceeds", what := "credited to and form part of Fund", quote := "credited to, and form a part" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "g/5", some 62⟩, rules := [{ kind := .duty, who := "Commission", what := "transmit annual whistleblower and Fund report to specified congressional committees", when := "not later than October 30", refs := [⟨UsLaw.Usc.T7.«s26», "g/5/A", some 63⟩, ⟨UsLaw.Usc.T7.«s26», "g/5/B", some 64⟩, ⟨UsLaw.Usc.T7.«s26», "g/5/C", some 65⟩, ⟨UsLaw.Usc.T7.«s26», "g/5/D", some 66⟩, ⟨UsLaw.Usc.T7.«s26», "g/5/E", some 67⟩, ⟨UsLaw.Usc.T7.«s26», "g/5/F", some 68⟩, ⟨UsLaw.Usc.T7.«s26», "g/5/G", some 69⟩, ⟨UsLaw.Usc.T7.«s26», "g/5/H", some 70⟩, ⟨UsLaw.Usc.T7.«s26», "g/5/I", some 71⟩], quote := "transmit to the Committee on Agriculture" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "g/5/A", some 63⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "g/5/B", some 64⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "g/5/C", some 65⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "g/5/D", some 66⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "g/5/E", some 67⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "g/5/F", some 68⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "g/5/G", some 69⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "g/5/H", some 70⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "g/5/I", some 71⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "h", some 72⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "h/1", some 73⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "h/1/A", some 74⟩, rules := [{ kind := .prohibition, who := "employer", what := "discriminate against whistleblower for lawful acts providing information or assisting Commission", refs := [⟨UsLaw.Usc.T7.«s26», "h/1/A/i", some 75⟩, ⟨UsLaw.Usc.T7.«s26», "h/1/A/ii", some 76⟩], quote := "No employer may discharge, demote, suspend" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "h/1/A/i", some 75⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "h/1/A/ii", some 76⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "h/1/B", some 77⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "h/1/B/i", some 78⟩, rules := [{ kind := .right, who := "individual", what := "bring action in federal district court for discrimination relief", exc := ["employee of Federal Government"], refs := [⟨UsLaw.Usc.T7.«s26», "h/1/A", some 74⟩, ⟨UsLaw.Usc.T7.«s26», "h/1/C", some 81⟩], quote := "may bring an action under this" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "h/1/B/ii", some 79⟩, rules := [{ kind := .power, who := "court", what := "serve subpoena requiring witness attendance anywhere in United States", scope := "United States", quote := "subpoena requiring the attendance of a" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "h/1/B/iii", some 80⟩, rules := [{ kind := .procedure, who := "individual", what := "bring discrimination action within 2 years after violation", when := "not more than 2 years", refs := [⟨UsLaw.Usc.T7.«s26», "h/1/A", some 74⟩], quote := "action under this subsection may not" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "h/1/C", some 81⟩, rules := [{ kind := .right, who := "prevailing individual", what := "obtain relief including reinstatement back pay interest and special damages", refs := [⟨UsLaw.Usc.T7.«s26», "h/1/B", some 77⟩, ⟨UsLaw.Usc.T7.«s26», "h/1/C/i", some 82⟩, ⟨UsLaw.Usc.T7.«s26», "h/1/C/ii", some 83⟩, ⟨UsLaw.Usc.T7.«s26», "h/1/C/iii", some 84⟩], quote := "Relief for an individual prevailing in" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "h/1/C/i", some 82⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "h/1/C/ii", some 83⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "h/1/C/iii", some 84⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "h/2", some 85⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "h/2/A", some 86⟩, rules := [{ kind := .prohibition, who := "Commission", what := "disclose whistleblower identifying information except under 552 or in public proceeding", refs := [⟨UsLaw.Usc.T7.«s26», "h/2/B", some 87⟩, ⟨UsLaw.Usc.T7.«s26», "h/2/C", some 88⟩], quote := "shall not disclose any information, including" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "h/2/B", some 87⟩, rules := [{ kind := .effect, who := "paragraph (2)", what := "does not limit Attorney General grand jury presentation or criminal sharing", quote := "Nothing in this paragraph is intended" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "h/2/C", some 88⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "h/2/C/i", some 89⟩, rules := [{ kind := .power, who := "Commission", what := "make confidential information available to specified domestic or foreign agencies", refs := [⟨UsLaw.Usc.T7.«s26», "h/2/A", some 86⟩, ⟨UsLaw.Usc.T7.«s26», "h/2/C/ii", some 96⟩, ⟨UsLaw.Usc.T7.«s26», "h/2/C/i/I", some 90⟩, ⟨UsLaw.Usc.T7.«s26», "h/2/C/i/II", some 91⟩, ⟨UsLaw.Usc.T7.«s26», "h/2/C/i/III", some 92⟩, ⟨UsLaw.Usc.T7.«s26», "h/2/C/i/IV", some 93⟩, ⟨UsLaw.Usc.T7.«s26», "h/2/C/i/V", some 94⟩, ⟨UsLaw.Usc.T7.«s26», "h/2/C/i/VI", some 95⟩], quote := "made available to—" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "h/2/C/i/I", some 90⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "h/2/C/i/II", some 91⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "h/2/C/i/III", some 92⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "h/2/C/i/IV", some 93⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "h/2/C/i/V", some 94⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "h/2/C/i/VI", some 95⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "h/2/C/ii", some 96⟩, rules := [{ kind := .duty, who := "entity", what := "maintain received information as confidential under subparagraph (A)", refs := [⟨UsLaw.Usc.T7.«s26», "h/2/C/i", some 89⟩, ⟨UsLaw.Usc.T7.«s26», "h/2/A", some 86⟩], quote := "shall maintain information described in that" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "h/2/C/iii", some 97⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "h/2/C/iii/I", some 98⟩, rules := [{ kind := .duty, who := "Inspector General of the Commission", what := "conduct study on FOIA exemption impact and utility", refs := [⟨UsLaw.Usc.T7.«s26», "h/2/A", some 86⟩, ⟨UsLaw.Usc.T7.«s26», "h/2/C/iii/I/aa", some 99⟩, ⟨UsLaw.Usc.T7.«s26», "h/2/C/iii/I/bb", some 100⟩, ⟨UsLaw.Usc.T7.«s26», "h/2/C/iii/I/cc", some 101⟩], quote := "Inspector General of the Commission shall" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "h/2/C/iii/I/aa", some 99⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "h/2/C/iii/I/bb", some 100⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "h/2/C/iii/I/cc", some 101⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "h/2/C/iii/II", some 102⟩, rules := [{ kind := .duty, who := "Inspector General of the Commission", what := "submit report to committees and publish on website within 30 months", when := "not later than 30 months after July 21, 2010", refs := [⟨UsLaw.Usc.T7.«s26», "h/2/C/iii/I", some 98⟩, ⟨UsLaw.Usc.T7.«s26», "h/2/C/iii/II/aa", some 103⟩, ⟨UsLaw.Usc.T7.«s26», "h/2/C/iii/II/bb", some 104⟩], quote := "Inspector General shall—" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "h/2/C/iii/II/aa", some 103⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "h/2/C/iii/II/bb", some 104⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "h/3", some 105⟩, rules := [{ kind := .effect, who := "section", what := "does not diminish whistleblower rights under other law or collective agreement", quote := "Nothing in this section shall be" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "i", some 106⟩, rules := [{ kind := .power, who := "Commission", what := "issue rules and regulations necessary to implement section", quote := "authority to issue such rules and" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "j", some 107⟩, rules := [{ kind := .duty, who := "Commission", what := "issue final implementing rules within 270 days after July 21, 2010", when := "not later than 270 days after July 21, 2010", quote := "Commission shall issue final rules or" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "k", some 108⟩, rules := [{ kind := .effect, who := "information", what := "retains original information status despite submission prior to rules if post-enactment", when := "submitted after July 21, 2010", quote := "not lose its status as original" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "l", some 109⟩, rules := [{ kind := .right, who := "whistleblower", what := "receive award regardless of whether underlying violation occurred prior to enactment", when := "occurred prior to July 21, 2010", refs := [⟨UsLaw.Usc.T7.«s26», "b", some 13⟩], quote := "regardless of whether any violation of" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "m", some 110⟩, rules := [{ kind := .penalty, who := "whistleblower submitting false statements", what := "denied award under section and subject to criminal prosecution", quote := "not be entitled to an award" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "n", some 111⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "n/1", some 112⟩, rules := [{ kind := .effect, who := "whistleblower rights", what := "not waivable by agreement policy or predispute arbitration agreement", quote := "rights and remedies provided for in" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s26», "n/2", some 113⟩, rules := [{ kind := .effect, who := "predispute arbitration agreement", what := "invalid and unenforceable if requiring arbitration of dispute under section", quote := "No predispute arbitration agreement shall be" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82, some 83, some 84, some 85, some 86, some 87, some 88, some 89, some 90, some 91, some 92, some 93, some 94, some 95, some 96, some 97, some 98, some 99, some 100, some 101, some 102, some 103, some 104, some 105, some 106, some 107, some 108, some 109, some 110, some 111, some 112, some 113] }
+
+noncomputable def c_s2611 : Coverage :=
+  { sec := UsLaw.Usc.T7.«s2611»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s2611», "", none⟩, rules := [{ kind := .purpose, who := "Congress", what := "authorize assessments on potatoes and promotion program", quote := "declared policy of the Congress and the" }] }],
+    worded := [none] }
+
+noncomputable def c_s2612 : Coverage :=
+  { sec := UsLaw.Usc.T7.«s2612»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s2612», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s2612», "a", some 0⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of Agriculture", quote := "“Secretary” means the Secretary of Agriculture" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s2612», "b", some 1⟩, rules := [{ kind := .definition, who := "person", what := "individual, partnership, corporation, association, or entity", quote := "“person” means any individual, partnership, corporation" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s2612», "c", some 2⟩, rules := [{ kind := .definition, who := "potatoes", what := "all varieties of Irish potatoes described", quote := "“potatoes” means all varieties of Irish" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s2612», "d", some 3⟩, rules := [{ kind := .definition, who := "handler", what := "person handling potatoes under plan or rules", exc := ["common or contract carrier of another"], quote := "“handler” means any person (except a" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s2612», "e", some 4⟩, rules := [{ kind := .definition, who := "producer", what := "person growing five or more acres potatoes", amt := ">= 5 acres", quote := "“producer” means any person engaged in" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s2612», "f", some 5⟩, rules := [{ kind := .definition, who := "promotion", what := "action by Board presenting favorable potato image", quote := "“promotion” means any action taken by" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s2612», "g", some 6⟩, rules := [{ kind := .definition, who := "importer", what := "person importing tablestock frozen processed seed potatoes", quote := "“importer” means any person who imports" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s2613 : Coverage :=
+  { sec := UsLaw.Usc.T7.«s2613»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s2613», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "issue and amend orders applicable to handlers and importers", quote := "issue and from time to time amend" },
+        { kind := .power, who := "Secretary", what := "authorize collection of assessments on potatoes", quote := "issue orders authorizing the collection of assessments" },
+        { kind := .power, who := "Secretary", what := "authorize use of funds for potato research and promotion", quote := "authorize the use of such funds" },
+        { kind := .definition, who := "plan", what := "order issued by the Secretary under this chapter", quote := "hereinafter in this chapter be referred to" },
+        { kind := .effect, who := "plan", what := "applies to potatoes produced in US or imported", cond := ["importers are subject to plan", "potatoes are imported"], quote := "applicable to potatoes produced in the 50 States" }] }],
+    worded := [none] }
+
+noncomputable def all : List Coverage := [c_s2279a, c_s2279b, c_s2279c, c_s2279d, c_s2279e, c_s2279f, c_s2279g, c_s2279h, c_s2279i, c_s2279j, c_s2279k, c_s2279l, c_s228, c_s2281, c_s2282, c_s2283, c_s2285, c_s2286, c_s228a, c_s228b, c_s228b_1, c_s228b_2, c_s228b_3, c_s228b_4, c_s228c, c_s228d, c_s229b, c_s229c, c_s23, c_s2301, c_s2302, c_s2303, c_s2304, c_s2305, c_s2306, c_s2321, c_s2322, c_s2323, c_s2324, c_s2326, c_s2327, c_s2328, c_s2329, c_s2330, c_s2331, c_s2351, c_s2352, c_s2353, c_s2354, c_s2355, c_s2356, c_s2357, c_s2371, c_s2372, c_s24, c_s2401, c_s2402, c_s2403, c_s2404, c_s241, c_s242, c_s2421, c_s2422, c_s2423, c_s2424, c_s2425, c_s2426, c_s2427, c_s243, c_s244, c_s2441, c_s2442, c_s2443, c_s245, c_s246, c_s2461, c_s2462, c_s247, c_s248, c_s2481, c_s2482, c_s2483, c_s24a, c_s2484, c_s2485, c_s2486, c_s249, c_s25, c_s250, c_s2501, c_s2504, c_s251, c_s252, c_s253, c_s2531, c_s2532, c_s254, c_s2541, c_s2542, c_s2543, c_s2544, c_s2545, c_s255, c_s256, c_s2561, c_s2562, c_s2563, c_s2564, c_s2565, c_s2566, c_s2567, c_s2568, c_s2569, c_s2570, c_s2581, c_s2582, c_s26, c_s2611, c_s2612, c_s2613]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s2247, c_s2247a, c_s2248, c_s2249, c_s2250, c_s2250a, c_s2250b, c_s2251, c_s2252, c_s2253, c_s2254, c_s2254a, c_s2254b, c_s2254c, c_s2255, c_s2255a, c_s2255b, c_s2256, c_s2257, c_s2258, c_s2259, c_s2261, c_s2262, c_s2262a, c_s2263, c_s2264, c_s2265, c_s2266, c_s2266a, c_s2266b, c_s2268, c_s2268a, c_s2269, c_s2270, c_s2270a, c_s2270b, c_s2270c, c_s2271, c_s2271a, c_s2272, c_s2272a, c_s2273, c_s2274, c_s2274a, c_s2276, c_s2277, c_s2278, c_s2279].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s2279_1, c_s2279_2, c_s2279a, c_s2279b, c_s2279c, c_s2279d, c_s2279e, c_s2279f, c_s2279g, c_s2279h, c_s2279i, c_s2279j, c_s2279k, c_s2279l, c_s2281, c_s2282, c_s2283, c_s2285, c_s2286, c_s2301, c_s2302, c_s2303, c_s2304, c_s2305, c_s2306, c_s2321, c_s2322, c_s2323, c_s2324, c_s2326, c_s2327, c_s2328, c_s2329, c_s2330, c_s2331, c_s2351, c_s2352, c_s2353, c_s2354, c_s2355, c_s2356, c_s2357, c_s2371, c_s2372, c_s2401, c_s2402, c_s2403, c_s2404, c_s2421, c_s2422, c_s2423, c_s2424, c_s2425, c_s2426, c_s2427, c_s2441, c_s2442, c_s2443, c_s2461, c_s2462, c_s2481, c_s2482, c_s2483].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s2484, c_s2485, c_s2486, c_s2501, c_s2504, c_s2531, c_s2532, c_s2541, c_s2542].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s2279a, c_s2279b, c_s2279c, c_s2279d, c_s2279e, c_s2279f, c_s2279g, c_s2279h, c_s2279i, c_s2279j, c_s2279k, c_s2279l, c_s228, c_s2281, c_s2282, c_s2283, c_s2285, c_s2286, c_s228a, c_s228b, c_s228b_1, c_s228b_2, c_s228b_3, c_s228b_4, c_s228c, c_s228d, c_s229b, c_s229c, c_s23, c_s2301, c_s2302, c_s2303, c_s2304, c_s2305, c_s2306, c_s2321, c_s2322, c_s2323, c_s2324, c_s2326, c_s2327, c_s2328, c_s2329, c_s2330, c_s2331, c_s2351, c_s2352, c_s2353, c_s2354, c_s2355, c_s2356, c_s2357, c_s2371, c_s2372, c_s24, c_s2401].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s2402, c_s2403, c_s2404, c_s241, c_s242, c_s2421, c_s2422, c_s2423, c_s2424, c_s2425, c_s2426, c_s2427, c_s243, c_s244, c_s2441, c_s2442, c_s2443, c_s245, c_s246, c_s2461, c_s2462, c_s247, c_s248, c_s2481, c_s2482, c_s2483, c_s24a, c_s2484, c_s2485, c_s2486, c_s249, c_s25, c_s250, c_s2501, c_s2504, c_s251, c_s252, c_s253, c_s2531, c_s2532, c_s254, c_s2541].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s2542, c_s2543, c_s2544, c_s2545, c_s255, c_s256, c_s2561, c_s2562, c_s2563, c_s2564, c_s2565, c_s2566, c_s2567, c_s2568, c_s2569, c_s2570, c_s2581, c_s2582, c_s26, c_s2611, c_s2612, c_s2613].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T7.N11

@@ -1,1235 +1,23 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Cfr.T24.S0
-import UsLaw.Cfr.T24.S9
+import UsLaw.Cfr.T24.S10
 import UsLaw.Cfr.T38.S0
+import UsLaw.Cfr.T38.S1
+import UsLaw.Cfr.T38.S2
 import UsLaw.Cfr.T38.S3
-import UsLaw.Cfr.T38.S4
+import UsLaw.Cfr.T38.S5
 import UsLaw.Cfr.T38.S8
 import UsLaw.Cfr.T38.S9
-import UsLaw.Usc.T12.S2
-import UsLaw.Usc.T18.S1
-import UsLaw.Usc.T26.S1
+import UsLaw.Usc.T15.S1
+import UsLaw.Usc.T18.S0
+import UsLaw.Usc.T25.S4
 import UsLaw.Usc.T38.S0
-import UsLaw.Usc.T38.S1
 import UsLaw.Usc.T38.S2
 import UsLaw.Usc.T38.S3
-import UsLaw.Usc.T42.S21
-import UsLaw.Usc.T42.S7
+import UsLaw.Usc.T42.S15
 import UsLaw.Usc.T5.S1
 
 namespace UsLaw.Rules.Cfr.T38.N22
 open UsLaw
-
-noncomputable def c_s61_14 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s61.14»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s61.14», "a", some 0⟩, rules := [{ kind := .procedure, who := "VA", what := "conditionally select capital grant applications by ranked order", refs := [⟨UsLaw.Cfr.T38.«s61.13», "", none⟩], quote := "conditionally selected to receive a capital" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.14», "b", some 1⟩, rules := [{ kind := .procedure, who := "VA", what := "resolve applicant score ties using § 61.13(g) then (d)", refs := [⟨UsLaw.Cfr.T38.«s61.13», "d", some 20⟩, ⟨UsLaw.Cfr.T38.«s61.13», "g", some 35⟩], quote := "VA will use the score from" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.14», "c", some 2⟩, rules := [{ kind := .power, who := "VA", what := "reduce award or reject application not cost-effective", refs := [⟨UsLaw.Cfr.T38.«s61.14», "c/1", some 3⟩, ⟨UsLaw.Cfr.T38.«s61.14», "c/2", some 4⟩], quote := "VA may reject an application where" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.14», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.14», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.14», "d", some 5⟩, rules := [{ kind := .prohibition, who := "VA", what := "not reject application solely for other funding", cond := ["private nonprofit provides oversight and control"], refs := [⟨UsLaw.Cfr.T38.«s61.14», "d/1", some 6⟩, ⟨UsLaw.Cfr.T38.«s61.14», "d/2", some 10⟩, ⟨UsLaw.Cfr.T38.«s61.14», "d/3", some 11⟩], quote := "VA may not reject an application" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.14», "d/1", some 6⟩, rules := [{ kind := .definition, who := "private nonprofit organization", what := "entity meeting tax-exempt, non-inurement, and responsibility criteria", refs := [⟨UsLaw.Cfr.T38.«s61.14», "d", some 5⟩, ⟨UsLaw.Usc.T26.«s501», "c", some 2⟩], quote := "An incorporated private institution, organization, or" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.14», "d/1/i", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.14», "d/1/ii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.14», "d/1/iii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.14», "d/2", some 10⟩, rules := [{ kind := .definition, who := "private nonprofit organization", what := "entity whose sole general partner/manager is described organization", refs := [⟨UsLaw.Cfr.T38.«s61.14», "d", some 5⟩, ⟨UsLaw.Cfr.T38.«s61.14», "d/1", some 6⟩], quote := "sole general partner or manager of" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.14», "d/3", some 11⟩, rules := [{ kind := .definition, who := "private nonprofit organization", what := "corporation wholly owned and controlled by described organization", refs := [⟨UsLaw.Cfr.T38.«s61.14», "d", some 5⟩, ⟨UsLaw.Cfr.T38.«s61.14», "d/1", some 6⟩], quote := "corporation wholly owned and controlled by" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.14», "e", some 12⟩, rules := [{ kind := .power, who := "VA", what := "transfer grant to another entity without competition", refs := [⟨UsLaw.Cfr.T38.«s61.12», "h/i/3", some 15⟩], quote := "VA may transfer a capital grant" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s61_15 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s61.15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s61.15», "a", some 0⟩, rules := [{ kind := .procedure, who := "VA", what := "request conditionally selected applicant submit additional documentation", refs := [⟨UsLaw.Cfr.T38.«s61.15», "a/1", some 1⟩, ⟨UsLaw.Cfr.T38.«s61.15», "a/2", some 2⟩, ⟨UsLaw.Cfr.T38.«s61.15», "a/3", some 3⟩, ⟨UsLaw.Cfr.T38.«s61.15», "a/4", some 4⟩, ⟨UsLaw.Cfr.T38.«s61.15», "a/5", some 5⟩, ⟨UsLaw.Cfr.T38.«s61.15», "a/6", some 6⟩, ⟨UsLaw.Cfr.T38.«s61.15», "a/7", some 7⟩, ⟨UsLaw.Cfr.T38.«s61.15», "a/8", some 8⟩, ⟨UsLaw.Cfr.T38.«s61.15», "a/9", some 9⟩, ⟨UsLaw.Cfr.T38.«s61.15», "a/10", some 10⟩], quote := "requested by VA to submit additional" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.15», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.15», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.15», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.15», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.15», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.15», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.15», "a/7", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.15», "a/8", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.15», "a/9", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.15», "a/10", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.15», "b", some 11⟩, rules := [{ kind := .procedure, who := "applicant", what := "submit requested items within NOFA time frame", refs := [⟨UsLaw.Cfr.T38.«s61.15», "a", some 0⟩], quote := "Items requested under paragraph (a) of" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.15», "c", some 12⟩, rules := [{ kind := .duty, who := "VA", what := "execute agreement and make payments after receiving information", refs := [⟨UsLaw.Cfr.T38.«s61.15», "a", some 0⟩, ⟨UsLaw.Cfr.T38.«s61.15», "b", some 11⟩, ⟨UsLaw.Cfr.T38.«s61.61», "", none⟩], quote := "VA will execute an agreement and" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s61_16 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s61.16»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s61.16», "a", some 0⟩, rules := [{ kind := .prohibition, who := "VA", what := "not award capital grant exceeding 65% allowable costs", amt := "<= 65%", quote := "VA cannot award a capital grant" },
-        { kind := .duty, who := "grantee", what := "provide non-federal matching funding for remaining 35%", amt := "35%", quote := "The grantee must provide funding" },
-        { kind := .definition, who := "allowable costs", what := "costs related to portion used for supportive housing/services", quote := "Allowable costs means those related to" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.16», "b", some 1⟩, rules := [{ kind := .permission, who := "VA", what := "include application costs in capital grants", quote := "Capital grants may include application costs," },
-        { kind := .prohibition, who := "VA", what := "not include relocation costs or developer's fees", quote := "may not include relocation costs or" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.16», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.16», "c/1", some 3⟩, rules := [{ kind := .procedure, who := "applicant", what := "document donations on donor letterhead, signed and dated", refs := [⟨UsLaw.Cfr.T38.«s61.16», "a", some 0⟩, ⟨UsLaw.Cfr.T38.«s61.16», "c", some 2⟩], quote := "Donations must be on the donor's" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.16», "c/2", some 4⟩, rules := [{ kind := .procedure, who := "applicant", what := "commit cash on applicant letterhead, signed and dated", refs := [⟨UsLaw.Cfr.T38.«s61.16», "a", some 0⟩, ⟨UsLaw.Cfr.T38.«s61.16», "c", some 2⟩], quote := "The applicant's own cash must" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.16», "c/3", some 5⟩, rules := [{ kind := .prohibition, who := "applicant", what := "not place conditions on matching funds except grant award", refs := [⟨UsLaw.Cfr.T38.«s61.16», "a", some 0⟩, ⟨UsLaw.Cfr.T38.«s61.16», "c", some 2⟩], quote := "No conditions may be placed on" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.16», "c/4", some 6⟩, rules := [{ kind := .procedure, who := "applicant", what := "commit matching funds to same capital activity", refs := [⟨UsLaw.Cfr.T38.«s61.16», "a", some 0⟩, ⟨UsLaw.Cfr.T38.«s61.16», "c", some 2⟩], quote := "Funds must be committed to the" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.16», "c/5", some 7⟩, rules := [{ kind := .procedure, who := "applicant", what := "match cost included in total project cost calculation", refs := [⟨UsLaw.Cfr.T38.«s61.16», "a", some 0⟩, ⟨UsLaw.Cfr.T38.«s61.16», "c", some 2⟩], quote := "The value of matching funds must" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.16», "d", some 8⟩, rules := [{ kind := .effect, who := "applicant", what := "apply matching requirements to van capital grant applications", refs := [⟨UsLaw.Cfr.T38.«s61.16», "a", some 0⟩, ⟨UsLaw.Cfr.T38.«s61.16», "b", some 1⟩, ⟨UsLaw.Cfr.T38.«s61.16», "c", some 2⟩, ⟨UsLaw.Cfr.T38.«s61.18», "", none⟩], quote := "requirements of this section also apply" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s61_17 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s61.17»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s61.17», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "demonstrate site control through specified documents", exc := ["alternate assignment", "VA property agreement"], refs := [⟨UsLaw.Cfr.T38.«s61.17», "a/1", some 1⟩, ⟨UsLaw.Cfr.T38.«s61.17», "a/2", some 4⟩], quote := "an applicant must demonstrate site control" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.17», "a/1", some 1⟩, rules := [{ kind := .power, who := "VA", what := "permit alternate assignment", exc := ["for-profit entity", "economic benefit to assignee"], refs := [⟨UsLaw.Cfr.T38.«s61.17», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T38.«s61.17», "a/1/ii", some 3⟩], quote := "VA will permit alternate assignments except" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.17», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.17», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.17», "a/2", some 4⟩, rules := [{ kind := .exemption, who := "applicant", what := "demonstrate site control via VA agreement", cond := ["site in building or land owned by VA"], quote := "applicant has an agreement with VA" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.17», "b", some 5⟩, rules := [{ kind := .permission, who := "capital grant recipient", what := "change site to new site meeting requirements", cond := ["approved by VA under § 61.62"], refs := [⟨UsLaw.Cfr.T38.«s61.62», "", none⟩], quote := "may change the site to a new" },
-        { kind := .duty, who := "capital grant recipient", what := "provide for additional costs from site change", quote := "must demonstrate ability to provide for any" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.17», "c", some 6⟩, rules := [{ kind := .procedure, who := "grantee", what := "request reasonable extension from VA GPD office", cond := ["site control not demonstrated within 1 year"], when := "within 1 year after agreement execution", refs := [⟨UsLaw.Cfr.T38.«s61.61», "", none⟩], quote := "grantee may request a reasonable extension from" },
-        { kind := .power, who := "VA", what := "terminate grant", cond := ["site control not demonstrated within 1 year"], when := "after 1 year from agreement execution", refs := [⟨UsLaw.Cfr.T38.«s61.61», "", none⟩], quote := "or the grant may be terminated" },
-        { kind := .duty, who := "VA", what := "authorize extension request", cond := ["grantee not at fault", "project completion not affected"], quote := "VA will authorize an extension request if" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s61_18 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s61.18»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s61.18», "a", some 0⟩, rules := [{ kind := .permission, who := "capital grant recipient", what := "use grant to procure vans stated in NOFA", quote := "A capital grant may be used to" },
-        { kind := .effect, who := "capital grant", what := "cover purchase price, sales taxes, and licensing fees", quote := "grant may cover the purchase price, sales" },
-        { kind := .duty, who := "applicant", what := "vest title solely in applicant and insure van", quote := "Title to the van must vest solely" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.18», "b", some 1⟩, rules := [{ kind := .power, who := "VA", what := "award vans only to specified applicants", quote := "VA will only award vans to applicants" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.18», "c", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "demonstrate specified elements in application package", refs := [⟨UsLaw.Cfr.T38.«s61.18», "c/1", some 3⟩, ⟨UsLaw.Cfr.T38.«s61.18», "c/2", some 4⟩, ⟨UsLaw.Cfr.T38.«s61.18», "c/3", some 5⟩, ⟨UsLaw.Cfr.T38.«s61.18», "c/4", some 6⟩, ⟨UsLaw.Cfr.T38.«s61.18», "c/5", some 7⟩, ⟨UsLaw.Cfr.T38.«s61.18», "c/6", some 8⟩, ⟨UsLaw.Cfr.T38.«s61.18», "c/7", some 9⟩], quote := "the application must demonstrate the following" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.18», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.18», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.18», "c/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.18», "c/4", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.18», "c/5", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.18», "c/6", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.18», "c/7", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.18», "d", some 10⟩, rules := [{ kind := .procedure, who := "VA", what := "score applications using selection criteria", refs := [⟨UsLaw.Cfr.T38.«s61.18», "d/1", some 11⟩, ⟨UsLaw.Cfr.T38.«s61.18», "d/2", some 16⟩, ⟨UsLaw.Cfr.T38.«s61.18», "d/3", some 20⟩], quote := "Applications will be scored using the selection" },
-        { kind := .duty, who := "applicant", what := "receive at least 80 points to be eligible", amt := "80 points", quote := "must receive at least 80 points" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.18», "d/1", some 11⟩, rules := [{ kind := .power, who := "VA", what := "award up to 60 points for need", amt := "60 points", refs := [⟨UsLaw.Cfr.T38.«s61.18», "d/1/i", some 12⟩, ⟨UsLaw.Cfr.T38.«s61.18», "d/1/ii", some 13⟩, ⟨UsLaw.Cfr.T38.«s61.18», "d/1/iii", some 14⟩, ⟨UsLaw.Cfr.T38.«s61.18», "d/1/iv", some 15⟩], quote := "VA will award up to 60 points" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.18», "d/1/i", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.18», "d/1/ii", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.18», "d/1/iii", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.18», "d/1/iv", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.18», "d/2", some 16⟩, rules := [{ kind := .power, who := "VA", what := "award up to 20 points for activity", amt := "20 points", refs := [⟨UsLaw.Cfr.T38.«s61.18», "d/2/i", some 17⟩, ⟨UsLaw.Cfr.T38.«s61.18», "d/2/ii", some 18⟩, ⟨UsLaw.Cfr.T38.«s61.18», "d/2/iii", some 19⟩], quote := "VA will award up to 20 points" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.18», "d/2/i", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.18», "d/2/ii", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.18», "d/2/iii", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.18», "d/3", some 20⟩, rules := [{ kind := .power, who := "VA", what := "award up to 20 points for operator qualification", amt := "20 points", refs := [⟨UsLaw.Cfr.T38.«s61.18», "d/3/i", some 21⟩, ⟨UsLaw.Cfr.T38.«s61.18», "d/3/ii", some 22⟩], quote := "award up to 20 points based on" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.18», "d/3/i", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.18», "d/3/ii", some 22⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
-
-noncomputable def c_s61_19 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s61.19»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s61.19», "", none⟩, rules := [{ kind := .power, who := "VA", what := "transfer grant to another eligible entity without competition", cond := ["project cannot provide services/housing", "agency withdraws or terminated"], quote := "VA may transfer a capital grant or" },
-        { kind := .duty, who := "new entity", what := "meet all requirements original grantee was subject to", quote := "new entity must meet all of the" },
-        { kind := .effect, who := "new grantee", what := "entitled only to remaining funding and responsible for commitments", quote := "new grantee will only be entitled to" }] }],
-    worded := [none] }
-
-noncomputable def c_s61_2 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s61.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s61.2», "a", some 0⟩, rules := [{ kind := .duty, who := "recipients", what := "design supportive services addressing homeless veterans' needs", refs := [⟨UsLaw.Cfr.T38.«s61.2», "a/1", some 1⟩, ⟨UsLaw.Cfr.T38.«s61.2», "a/2", some 2⟩, ⟨UsLaw.Cfr.T38.«s61.2», "a/3", some 3⟩, ⟨UsLaw.Cfr.T38.«s61.2», "a/4", some 4⟩, ⟨UsLaw.Cfr.T38.«s61.2», "a/5", some 5⟩, ⟨UsLaw.Cfr.T38.«s61.2», "a/6", some 6⟩, ⟨UsLaw.Cfr.T38.«s61.2», "a/7", some 7⟩, ⟨UsLaw.Cfr.T38.«s61.2», "a/8", some 8⟩], quote := "Recipients must design supportive services." }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.2», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.2», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.2», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.2», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.2», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.2», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.2», "a/7", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.2», "a/8", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.2», "b", some 9⟩, rules := [{ kind := .effect, who := "supportive services", what := "exclude inpatient acute hospital care", quote := "Supportive services do not include inpatient" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s61_3 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s61.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s61.3», "", none⟩, rules := [{ kind := .duty, who := "VA", what := "publish Notice of Fund Availability in Federal Register", when := "funds made available", quote := "VA will publish a Notice" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.3», "a", some 0⟩, rules := [{ kind := .duty, who := "VA", what := "give location for obtaining application packages", refs := [⟨UsLaw.Cfr.T38.«s61.3», "", none⟩], quote := "Give the location for obtaining" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.3», "b", some 1⟩, rules := [{ kind := .duty, who := "VA", what := "specify date, time, and place for applications", refs := [⟨UsLaw.Cfr.T38.«s61.3», "", none⟩], quote := "Specify the date, time, and" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.3», "c", some 2⟩, rules := [{ kind := .duty, who := "VA", what := "state estimated amount and type of funding", refs := [⟨UsLaw.Cfr.T38.«s61.3», "", none⟩], quote := "State the estimated amount and" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.3», "d", some 3⟩, rules := [{ kind := .duty, who := "VA", what := "state priorities for or exclusions from funding", refs := [⟨UsLaw.Cfr.T38.«s61.3», "", none⟩, ⟨UsLaw.Usc.T38.«s2011», "", none⟩], quote := "State any priorities for or exclusions" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.3», "e", some 4⟩, rules := [{ kind := .duty, who := "VA", what := "provide other application information", refs := [⟨UsLaw.Cfr.T38.«s61.3», "", none⟩], quote := "Provide other information necessary for" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s61_30 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s61.30»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s61.30», "a", some 0⟩, rules := [{ kind := .power, who := "VA", what := "provide per diem funds to offset operating costs", refs := [⟨UsLaw.Cfr.T38.«s61.30», "a/1", some 1⟩, ⟨UsLaw.Cfr.T38.«s61.30», "a/2", some 2⟩], quote := "VA may provide per diem funds to" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.30», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.30», "a/2", some 2⟩, rules := [{ kind := .power, who := "VA", what := "provide PDO funds", cond := ["program established after November 10, 1992"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.30», "b", some 3⟩, rules := [{ kind := .permission, who := "capital grant recipient", what := "request per diem funds", when := "after project completion and site inspection", refs := [⟨UsLaw.Cfr.T38.«s61.80», "", none⟩], quote := "may request per diem funds after completion" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.30», "c", some 4⟩, rules := [{ kind := .duty, who := "PDO awardee", what := "provide supportive housing or services to homeless veterans", when := "within 180 days after award letter", quote := "must provide supportive housing or services" },
-        { kind := .duty, who := "VA", what := "terminate PDO payments", cond := ["supportive housing or services not provided timely"], when := "after 180 days", quote := "or VA will terminate the PDO payments" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s61_31 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s61.31»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s61.31», "a", some 0⟩, rules := [{ kind := .procedure, who := "capital grant recipient", what := "indicate intent on application or submit written statement", quote := "need only indicate the intent to receive" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.31», "b", some 1⟩, rules := [{ kind := .duty, who := "non-capital grant applicant", what := "obtain package and submit required information", when := "within NOFA time period", refs := [⟨UsLaw.Cfr.T38.«s61.31», "b/1", some 2⟩, ⟨UsLaw.Cfr.T38.«s61.31», "b/2", some 3⟩, ⟨UsLaw.Cfr.T38.«s61.31», "b/3", some 4⟩, ⟨UsLaw.Cfr.T38.«s61.31», "b/4", some 5⟩, ⟨UsLaw.Cfr.T38.«s61.31», "b/5", some 6⟩], quote := "must obtain from VA a non-capital" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.31», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.31», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.31», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.31», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.31», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.31», "b/5/i", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.31», "b/5/ii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.31», "b/5/iii", some 9⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s61_32 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s61.32»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s61.32», "a", some 0⟩, rules := [{ kind := .procedure, who := "VA", what := "review, group, and rank per diem only applications", cond := ["applicant scores at least 750 cumulative points"], amt := "750 points", refs := [⟨UsLaw.Cfr.T38.«s61.13», "", none⟩], quote := "will be reviewed and grouped in categories" },
-        { kind := .procedure, who := "VA", what := "conditionally select highest-ranked applications according to funding priorities", quote := "will be conditionally selected for eligibility to" },
-        { kind := .duty, who := "VA", what := "award per diem to conditional selectees meeting requirements", refs := [⟨UsLaw.Cfr.T38.«s61.80», "", none⟩], quote := "Conditional selectees will be subsequently awarded per" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.32», "b", some 1⟩, rules := [{ kind := .procedure, who := "VA", what := "use score from § 61.13(g) to break ties", refs := [⟨UsLaw.Cfr.T38.«s61.13», "g", some 35⟩], quote := "VA will use the score from § 61.13(g)" },
-        { kind := .exemption, who := "capital grant recipient", what := "rank for per diem continuation", quote := "Capital grant recipients are not required to" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.32», "c", some 2⟩, rules := [{ kind := .duty, who := "VA", what := "execute per diem agreements using capital grant procedures", refs := [⟨UsLaw.Cfr.T38.«s61.15», "", none⟩], quote := "VA will execute per diem agreements with" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s61_33 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s61.33»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s61.33», "a", some 0⟩, rules := [{ kind := .duty, who := "VA", what := "pay per diem to recipients providing bed day", refs := [⟨UsLaw.Cfr.T38.«s61.33», "a/1", some 1⟩, ⟨UsLaw.Cfr.T38.«s61.33», "a/2", some 4⟩, ⟨UsLaw.Cfr.T38.«s61.33», "a/3", some 5⟩], quote := "VA will pay per diem to recipients" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.33», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.33», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.33», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.33», "a/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.33», "a/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.33», "b", some 6⟩, rules := [{ kind := .power, who := "VA", what := "review supportive housing and services provision at any time", quote := "VA may at any time review the" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.33», "c", some 7⟩, rules := [{ kind := .effect, who := "per diem recipient", what := "rate of per diem is lesser of cost or rate", refs := [⟨UsLaw.Cfr.T38.«s61.33», "c/1", some 8⟩, ⟨UsLaw.Cfr.T38.«s61.33», "c/2", some 9⟩], quote := "rate of per diem for each veteran" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.33», "c/1", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.33», "c/2", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.33», "d", some 10⟩, rules := [{ kind := .effect, who := "service center", what := "per diem amount is 1/8 of daily rate", amt := "1/8 daily rate per hour, max 8 hours", refs := [⟨UsLaw.Cfr.T38.«s61.33», "c/1", some 8⟩, ⟨UsLaw.Cfr.T38.«s61.33», "c/2", some 9⟩], quote := "per diem amount for service centers shall" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.33», "e", some 11⟩, rules := [{ kind := .permission, who := "VA", what := "pay per diem retroactively up to 3 days", amt := "3 days", quote := "Per diem may be paid retroactively" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.33», "f", some 12⟩, rules := [{ kind := .duty, who := "VA", what := "pay per diem for absent veterans", amt := "up to 72 hours; up to 7 days", quote := "VA will pay per diem up to" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.33», "g", some 13⟩, rules := [{ kind := .prohibition, who := "VA", what := "pay per diem for supportive services", cond := ["veteran receives housing and services from same recipient"], quote := "VA will not pay a per diem" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.33», "h", some 14⟩, rules := [{ kind := .duty, who := "per diem recipient", what := "report to VA all other sources of income", when := "at time of receipt of award", refs := [⟨UsLaw.Cfr.T38.«s61.33», "c/1", some 8⟩], quote := "per diem recipient must report to VA" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s61_4 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s61.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s61.4», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.4», "a", some 0⟩, rules := [{ kind := .definition, who := "capital lease", what := "conditional sales contract effective for § 61.67(b) recovery period", refs := [⟨UsLaw.Cfr.T38.«s61.67», "b", some 1⟩], quote := "Will be in effect for all" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.4», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.4», "b/1", some 2⟩, rules := [{ kind := .definition, who := "capital lease", what := "conditional sales contract transferring ownership at expiration", quote := "transfers ownership to the lessee" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.4», "b/2", some 3⟩, rules := [{ kind := .definition, who := "capital lease", what := "conditional sales contract containing bargain purchase option", quote := "contains a bargain purchase option." }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.4», "b/3", some 4⟩, rules := [{ kind := .definition, who := "capital lease", what := "conditional sales contract where payment PV ≥ 90% FMV", amt := ">= 90%", quote := "equal to or greater than 90" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s61_40 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s61.40»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s61.40», "a", some 0⟩, rules := [{ kind := .power, who := "VA", what := "provide special need grants to public or nonprofit entities", refs := [⟨UsLaw.Cfr.T38.«s61.40», "a/1", some 1⟩, ⟨UsLaw.Cfr.T38.«s61.40», "a/2", some 2⟩, ⟨UsLaw.Cfr.T38.«s61.40», "a/3", some 3⟩, ⟨UsLaw.Cfr.T38.«s61.40», "a/4", some 4⟩, ⟨UsLaw.Cfr.T38.«s61.40», "a/5", some 5⟩], quote := "VA provides special need grants to public" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.40», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.40», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.40», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.40», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.40», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.40», "b", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "submit application package for special need grant", refs := [⟨UsLaw.Cfr.T38.«s61.13», "", none⟩], quote := "Applicants must submit an application package for" },
-        { kind := .duty, who := "capital special need applicant", what := "receive at least 800 points under § 61.13 paragraphs", amt := "800 points", refs := [⟨UsLaw.Cfr.T38.«s61.13», "", none⟩], quote := "must receive at least 800 points" },
-        { kind := .procedure, who := "VA", what := "rate non-capital special need grants under § 61.32", refs := [⟨UsLaw.Cfr.T38.«s61.32», "", none⟩], quote := "Non-capital special need grants are rated" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.40», "c", some 7⟩, rules := [{ kind := .permission, who := "grant recipient", what := "use grant amounts to provide services to dependent", quote := "may use amounts under the grant to" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.40», "d", some 8⟩, rules := [{ kind := .effect, who := "special need grant", what := "governed by specified sections", refs := [⟨UsLaw.Cfr.T38.«s61.61», "", none⟩, ⟨UsLaw.Cfr.T38.«s61.67», "", none⟩, ⟨UsLaw.Cfr.T38.«s61.80», "", none⟩, ⟨UsLaw.Cfr.T38.«s61.82», "", none⟩], quote := "The following sections apply to special need" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s61_41 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s61.41»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s61.41», "a", some 0⟩, rules := [{ kind := .procedure, who := "applicant", what := "submit special need application within NOFA time period", quote := "To apply for a special need grant" },
-        { kind := .duty, who := "applicant", what := "meet threshold requirements under § 61.12", refs := [⟨UsLaw.Cfr.T38.«s61.12», "", none⟩], quote := "must meet the same threshold requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.41», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "describe how program addresses special need populations", refs := [⟨UsLaw.Cfr.T38.«s61.41», "c", some 2⟩, ⟨UsLaw.Cfr.T38.«s61.41», "d", some 5⟩, ⟨UsLaw.Cfr.T38.«s61.41», "e", some 10⟩, ⟨UsLaw.Cfr.T38.«s61.41», "f", some 17⟩, ⟨UsLaw.Cfr.T38.«s61.41», "g", some 23⟩, ⟨UsLaw.Cfr.T38.«s61.11», "", none⟩], quote := "applicants must describe how they will address" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.41», "c", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "show program design for women", refs := [⟨UsLaw.Cfr.T38.«s61.41», "c/1", some 3⟩, ⟨UsLaw.Cfr.T38.«s61.41», "c/2", some 4⟩], quote := "Applications must show how the program design" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.41», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.41», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.41», "d", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "show program design for minor dependent caregivers", refs := [⟨UsLaw.Cfr.T38.«s61.41», "d/1", some 6⟩, ⟨UsLaw.Cfr.T38.«s61.41», "d/2", some 7⟩, ⟨UsLaw.Cfr.T38.«s61.41», "d/3", some 8⟩, ⟨UsLaw.Cfr.T38.«s61.41», "d/4", some 9⟩], quote := "Applications must show how the program design" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.41», "d/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.41», "d/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.41», "d/3", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.41», "d/4", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.41», "e", some 10⟩, rules := [{ kind := .duty, who := "applicant", what := "show program design for frail elderly", refs := [⟨UsLaw.Cfr.T38.«s61.41», "e/1", some 11⟩, ⟨UsLaw.Cfr.T38.«s61.41», "e/2", some 12⟩, ⟨UsLaw.Cfr.T38.«s61.41», "e/3", some 13⟩, ⟨UsLaw.Cfr.T38.«s61.41», "e/4", some 14⟩, ⟨UsLaw.Cfr.T38.«s61.41», "e/5", some 15⟩, ⟨UsLaw.Cfr.T38.«s61.41», "e/6", some 16⟩], quote := "Applications must show how the program design" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.41», "e/1", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.41», "e/2", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.41», "e/3", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.41», "e/4", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.41», "e/5", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.41», "e/6", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.41», "f", some 17⟩, rules := [{ kind := .duty, who := "applicant", what := "show program design for terminally ill", refs := [⟨UsLaw.Cfr.T38.«s61.41», "f/1", some 18⟩, ⟨UsLaw.Cfr.T38.«s61.41», "f/2", some 19⟩, ⟨UsLaw.Cfr.T38.«s61.41», "f/3", some 20⟩, ⟨UsLaw.Cfr.T38.«s61.41», "f/4", some 21⟩, ⟨UsLaw.Cfr.T38.«s61.41», "f/5", some 22⟩], quote := "Applications must show how the program design" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.41», "f/1", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.41», "f/2", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.41», "f/3", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.41», "f/4", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.41», "f/5", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.41», "g", some 23⟩, rules := [{ kind := .duty, who := "applicant", what := "show program design for chronically mentally ill", refs := [⟨UsLaw.Cfr.T38.«s61.41», "g/1", some 24⟩, ⟨UsLaw.Cfr.T38.«s61.41», "g/2", some 25⟩, ⟨UsLaw.Cfr.T38.«s61.41», "g/3", some 26⟩, ⟨UsLaw.Cfr.T38.«s61.41», "g/4", some 27⟩, ⟨UsLaw.Cfr.T38.«s61.41», "g/5", some 28⟩], quote := "Applications must show how the program design" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.41», "g/1", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.41», "g/2", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.41», "g/3", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.41», "g/4", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.41», "g/5", some 28⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28] }
-
-noncomputable def c_s61_44 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s61.44»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s61.44», "a", some 0⟩, rules := [{ kind := .duty, who := "VA", what := "execute agreement and make payments under § 61.61", refs := [⟨UsLaw.Cfr.T38.«s61.61», "", none⟩], quote := "VA will execute an agreement and make" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.44», "b", some 1⟩, rules := [{ kind := .effect, who := "grantee selectee", what := "eligible for special need per diem payment", refs := [⟨UsLaw.Cfr.T38.«s61.44», "b/1", some 2⟩, ⟨UsLaw.Cfr.T38.«s61.44», "b/2", some 3⟩], quote := "will be eligible for a special need" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.44», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.44», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.44», "c", some 4⟩, rules := [{ kind := .effect, who := "special need award", what := "subject to funds availability, performance, requirements, inspections", quote := "Special need awards are subject to funds" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.44», "d", some 5⟩, rules := [{ kind := .prohibition, who := "special need capital grantee", what := "receive per diem payment under § 61.33", refs := [⟨UsLaw.Cfr.T38.«s61.33», "", none⟩], quote := "are not eligible for per diem payment" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s61_5 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s61.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s61.5», "a", some 0⟩, rules := [{ kind := .effect, who := "recipient", what := "payments continue for federal award time frame", cond := ["funds available", "recipient provides housing", "meets goals and requirements"], quote := "payments will continue for the time" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.5», "b/1", some 2⟩, rules := [{ kind := .power, who := "VA", what := "terminate per diem payments after weighing factors", cond := ["limited availability of funding"], refs := [⟨UsLaw.Cfr.T38.«s61.5», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T38.«s61.5», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T38.«s61.5», "b/1/iii", some 5⟩], quote := "VA may terminate the payment" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.5», "b/1/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.5», "b/1/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.5», "b/1/iii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.5», "b/2", some 6⟩, rules := [{ kind := .prohibition, who := "VA", what := "not apply recapture provisions of 38 CFR 61.67", cond := ["agreement terminated without fault by recipient"], refs := [⟨UsLaw.Cfr.T38.«s61.5», "b/1", some 2⟩, ⟨UsLaw.Cfr.T38.«s61.67», "", none⟩], quote := "VA shall refrain from applying" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s61_50 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s61.50»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s61.50», "a", some 0⟩, rules := [{ kind := .power, who := "VA", what := "provide technical assistance grants", quote := "VA provides technical assistance grants to entities" },
-        { kind := .duty, who := "technical assistance recipient", what := "use grants to provide technical assistance to nonprofits", quote := "recipients must use the grants to provide" },
-        { kind := .prohibition, who := "current grant recipient", what := "receive technical assistance grants", quote := "are ineligible for technical assistance grants" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.50», "b", some 1⟩, rules := [{ kind := .permission, who := "technical assistance recipient", what := "use grant funds for specified allowable activities", refs := [⟨UsLaw.Cfr.T38.«s61.50», "b/1", some 2⟩, ⟨UsLaw.Cfr.T38.«s61.50», "b/2", some 10⟩, ⟨UsLaw.Cfr.T38.«s61.50», "b/3", some 11⟩, ⟨UsLaw.Cfr.T38.«s61.50», "b/4", some 15⟩], quote := "may use grant funds for the following" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.50», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.50», "b/1/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.50», "b/1/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.50», "b/1/iii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.50», "b/1/iv", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.50», "b/1/v", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.50», "b/1/vi", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.50», "b/1/vii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.50», "b/2", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.50», "b/3", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.50», "b/3/i", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.50», "b/3/ii", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.50», "b/3/iii", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.50», "b/4", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.50», "c", some 16⟩, rules := [{ kind := .prohibition, who := "technical assistance recipient", what := "use grant funds for specified unallowable activities", refs := [⟨UsLaw.Cfr.T38.«s61.50», "c/1", some 17⟩, ⟨UsLaw.Cfr.T38.«s61.50», "c/2", some 18⟩, ⟨UsLaw.Cfr.T38.«s61.50», "c/3", some 19⟩], quote := "may not use grant funds for the" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.50», "c/1", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.50», "c/2", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.50», "c/3", some 19⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s61_51 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s61.51»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s61.51», "a", some 0⟩, rules := [{ kind := .procedure, who := "applicant", what := "submit technical assistance grant application package within NOFA period", quote := "To apply for a technical assistance grant" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.51», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "provide required information and assurances", refs := [⟨UsLaw.Cfr.T38.«s61.51», "b/1", some 2⟩, ⟨UsLaw.Cfr.T38.«s61.51», "b/2", some 3⟩, ⟨UsLaw.Cfr.T38.«s61.51», "b/3", some 4⟩, ⟨UsLaw.Cfr.T38.«s61.51», "b/4", some 5⟩, ⟨UsLaw.Cfr.T38.«s61.51», "b/5", some 6⟩, ⟨UsLaw.Cfr.T38.«s61.51», "b/6", some 7⟩, ⟨UsLaw.Cfr.T38.«s61.51», "b/7", some 8⟩], quote := "application package will require the following" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.51», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.51», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.51», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.51», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.51», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.51», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.51», "b/7", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.51», "b/7/i", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.51», "b/7/ii", some 10⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s61_52 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s61.52»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s61.52», "", none⟩, rules := [{ kind := .procedure, who := "applicant", what := "meet threshold requirements or application will be rejected", refs := [⟨UsLaw.Cfr.T38.«s61.52», "a", some 0⟩, ⟨UsLaw.Cfr.T38.«s61.52», "b", some 1⟩, ⟨UsLaw.Cfr.T38.«s61.52», "c", some 2⟩, ⟨UsLaw.Cfr.T38.«s61.52», "d", some 3⟩, ⟨UsLaw.Cfr.T38.«s61.52», "e", some 4⟩, ⟨UsLaw.Cfr.T38.«s61.52», "f", some 5⟩, ⟨UsLaw.Cfr.T38.«s61.53», "", none⟩], quote := "threshold requirements for a technical assistance grant" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.52», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "submit complete application on correct form within NOFA period", quote := "application must be complete and submitted on" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.52», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "establish expertise in preparing grant applications", quote := "applicant must establish expertise in preparing" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.52», "c", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "request assistance for activities eligible under this part", quote := "activities for which assistance is requested must" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.52», "d", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "demonstrate adequate financial support will be available", quote := "applicant must demonstrate that adequate financial support" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.52», "e", some 4⟩, rules := [{ kind := .prohibition, who := "applicant", what := "have outstanding obligation to VA in arrears or overdue audit", quote := "applicant must not have an outstanding obligation" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.52», "f", some 5⟩, rules := [{ kind := .prohibition, who := "applicant", what := "have been notified by VA as being in default", quote := "applicant must not have been notified by" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s61_53 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s61.53»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s61.53», "a", some 0⟩, rules := [{ kind := .procedure, who := "VA", what := "rate applicants using criteria in paragraphs (b) and (c)", refs := [⟨UsLaw.Cfr.T38.«s61.52», "", none⟩, ⟨UsLaw.Cfr.T38.«s61.53», "b", some 1⟩, ⟨UsLaw.Cfr.T38.«s61.53», "c", some 6⟩], quote := "rated using the selection criteria listed" },
-        { kind := .effect, who := "applicant", what := "eligible for technical assistance grant", cond := ["receives at least 600 points"], amt := ">= 600 points", quote := "eligible for a technical assistance grant" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.53», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.53», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "VA", what := "award up to 400 points based on training skill increase", amt := "<= 400 points", quote := "award up to 400 points based" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.53», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "VA", what := "award points based on learning to find grant opportunities", quote := "learn to find grant opportunities" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.53», "b/3", some 4⟩, rules := [{ kind := .procedure, who := "VA", what := "award points based on monitoring and evaluation of assistance", quote := "assistance provided will be monitored" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.53», "b/4", some 5⟩, rules := [{ kind := .procedure, who := "VA", what := "award points based on timely program implementation", quote := "implemented in a timely fashion" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.53», "c", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.53», "c/1", some 7⟩, rules := [{ kind := .procedure, who := "VA", what := "award up to 400 points based on finding grants", amt := "<= 400 points", quote := "award up to 400 points based" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.53», "c/2", some 8⟩, rules := [{ kind := .procedure, who := "VA", what := "award points based on finding and offering assistance", quote := "find and offer technical assistance" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.53», "c/3", some 9⟩, rules := [{ kind := .procedure, who := "VA", what := "award points based on administering technical assistance program", quote := "administer a technical assistance program" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.53», "c/4", some 10⟩, rules := [{ kind := .procedure, who := "VA", what := "award points based on providing grant technical assistance", quote := "provide grant technical assistance" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.53», "c/5", some 11⟩, rules := [{ kind := .procedure, who := "VA", what := "award points based on evaluating program effectiveness", quote := "evaluate the overall effectiveness" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.53», "c/6", some 12⟩, rules := [{ kind := .permission, who := "VA", what := "use historical documents of past performance in scoring applications", quote := "use historical documents of past performance" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s61_54 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s61.54»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s61.54», "a", some 0⟩, rules := [{ kind := .procedure, who := "VA", what := "group applicants in categories according to NOFA funding priorities", quote := "grouped in categories according to" },
-        { kind := .procedure, who := "VA", what := "rank applicants within respective funding category", quote := "ranked within their respective funding category" },
-        { kind := .duty, who := "VA", what := "select highest-ranked applications to receive grant in ranked order", refs := [⟨UsLaw.Cfr.T38.«s61.53», "", none⟩], quote := "selected to receive a technical assistance" },
-        { kind := .duty, who := "VA", what := "conditionally select applicants in lower priority categories", cond := ["funds still available after highest priority selections"], quote := "conditionally select applicants in lower priority" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.54», "b", some 1⟩, rules := [{ kind := .procedure, who := "VA", what := "use score from § 61.53(c) to determine ranking", cond := ["tie between applicants"], refs := [⟨UsLaw.Cfr.T38.«s61.53», "c", some 6⟩], quote := "use the score from § 61.53(c)" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.54», "c", some 2⟩, rules := [{ kind := .duty, who := "VA", what := "execute agreement and make payments in accordance with § 61.61", refs := [⟨UsLaw.Cfr.T38.«s61.61», "", none⟩], quote := "execute an agreement and make payments" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.54», "d", some 3⟩, rules := [{ kind := .effect, who := "technical assistance grant", what := "amount is estimated total operational cost over life of award", quote := "estimated total operational cost of the" },
-        { kind := .permission, who := "VA", what := "make payments for no more than NOFA-specified period", quote := "no more than the period specified" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.54», "e", some 4⟩, rules := [{ kind := .prohibition, who := "VA", what := "pay for sustenance or lodging for training conference participants", quote := "not pay for sustenance or lodging" },
-        { kind := .permission, who := "grantee", what := "use grant funds to recover sustenance or lodging expenses", quote := "use grant funds to recover such" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s61_55 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s61.55»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s61.55», "", none⟩, rules := [{ kind := .duty, who := "technical assistance grantee", what := "submit quarterly report describing fund activities to VA", quote := "submit to VA a quarterly report" }] }],
-    worded := [none] }
-
-noncomputable def c_s61_61 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s61.61»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s61.61», "a", some 0⟩, rules := [{ kind := .duty, who := "VA", what := "incorporate requirements into agreement executed with applicant", when := "applicant selected for grant or per diem", quote := "incorporate the requirements of this part" },
-        { kind := .power, who := "VA", what := "make final decision on applicant selection", quote := "makes the final decision on applicant" },
-        { kind := .permission, who := "VA", what := "negotiate with applicant regarding agreement details and funding", quote := "negotiate with an applicant regarding the" },
-        { kind := .duty, who := "VA", what := "enforce agreement through appropriate action", quote := "enforce the agreement through such action" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.61», "b", some 1⟩, rules := [{ kind := .duty, who := "VA", what := "obligate funds to cover approved amount", when := "upon execution of agreement", quote := "obligate funds to cover the amount" },
-        { kind := .effect, who := "payments", what := "contingent on submission of invoices, purchase agreements, and inspections", quote := "contingent on submission of documentation in" },
-        { kind := .procedure, who := "VA", what := "make payments on own schedule to reimburse expended amounts", quote := "make payments on its own schedule" },
-        { kind := .prohibition, who := "VA", what := "increase amount obligated under part after initial obligation", exc := ["per diem rate increases"], quote := "not increase the amount obligated for" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.61», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.61», "c/1", some 3⟩, rules := [{ kind := .permission, who := "VA", what := "deobligate funds", cond := ["actual total cost is less than applied cost"], quote := "deobligate all or parts of funds" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.61», "c/2", some 4⟩, rules := [{ kind := .permission, who := "VA", what := "deobligate funds", cond := ["recipient fails to comply with requirements"], quote := "fails to comply with the requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.61», "d", some 5⟩, rules := [{ kind := .duty, who := "VA", what := "issue notice of intent to terminate payments", when := "before deobligating funds under section", quote := "issue a notice of intent to" },
-        { kind := .right, who := "recipient", what := "30 days to submit documentation opposing payment termination", quote := "30 days to submit documentation demonstrating" },
-        { kind := .duty, who := "VA", what := "issue final decision concerning termination of payment", when := "after review of submitted documentation", quote := "issue a final decision concerning termination" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.61», "e", some 6⟩, rules := [{ kind := .prohibition, who := "any person", what := "use part funds to replace previously used or designated homeless funds", quote := "No funds provided under this part" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s61_62 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s61.62»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s61.62», "a", some 0⟩, rules := [{ kind := .prohibition, who := "recipient", what := "make significant changes to project without prior written approval", exc := ["as provided in paragraphs (b) through (d)"], refs := [⟨UsLaw.Cfr.T38.«s61.62», "b", some 1⟩, ⟨UsLaw.Cfr.T38.«s61.62», "c", some 2⟩, ⟨UsLaw.Cfr.T38.«s61.62», "d", some 3⟩], quote := "not make any significant changes" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.62», "b", some 1⟩, rules := [{ kind := .duty, who := "recipient", what := "receive prior written approval for cumulative direct cost category transfers >10%", cond := ["grant involves construction and non-construction"], amt := "> 10% total approved budget", quote := "receive prior written approval from the" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.62», "c", some 2⟩, rules := [{ kind := .duty, who := "state or local government recipient", what := "receive prior written approval for construction/non-construction budget transfer", cond := ["grant involves construction and non-construction"], quote := "receive prior written approval from the" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.62», "d", some 3⟩, rules := [{ kind := .effect, who := "approval for changes", what := "contingent upon ranking remaining high enough to have been selected", quote := "contingent upon the application ranking remaining" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.62», "e", some 4⟩, rules := [{ kind := .duty, who := "recipient", what := "fully document any changes to approved program in records", quote := "fully documented in the recipient's records" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.62», "f", some 5⟩, rules := [{ kind := .duty, who := "recipient", what := "inform Program Office in writing of key position/address changes", when := "within 30 days of change", quote := "inform the VA National Grant and" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s61_63 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s61.63»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s61.63», "", none⟩, rules := [{ kind := .permission, who := "VA", what := "reconsider application in next funding round", cond := ["application would have been selected but for VA procedural error"], quote := "reconsider that application in the next" },
-        { kind := .exemption, who := "applicant", what := "new application not required for reconsideration", cond := ["no material change in information"], quote := "new application will not be required" }] }],
-    worded := [none] }
-
-noncomputable def c_s61_64 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s61.64»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s61.64», "a", some 0⟩, rules := [{ kind := .right, who := "faith-based organization", what := "eligible to participate on same basis as any other organization", quote := "eligible, on the same basis as" },
-        { kind := .duty, who := "VA", what := "make Federal financial assistance award decisions based on merit", quote := "made on the basis of merit" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.64», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.64», "b/1/i", some 3⟩, rules := [{ kind := .prohibition, who := "organization", what := "use direct financial assistance from VA for explicitly religious activities", quote := "direct financial assistance from VA under" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.64», "b/1/ii", some 4⟩, rules := [{ kind := .prohibition, who := "organization", what := "use direct financial assistance for equipment/supplies for religious activities", quote := "Equipment or supplies to be used" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.64», "b/2", some 5⟩, rules := [{ kind := .definition, who := "indirect Federal financial assistance", what := "program funds received wholly via independent private choice of beneficiary", quote := "indirect Federal financial assistance” means Federal" },
-        { kind := .definition, who := "direct Federal financial assistance", what := "Federal financial assistance received by entity selected by Government/pass-through entity", refs := [⟨UsLaw.Cfr.T38.«s50.1», "d", some 5⟩], quote := "Direct Federal financial assistance” means Federal" },
-        { kind := .effect, who := "financial assistance", what := "deemed direct Federal financial assistance", exc := ["meets definition of indirect Federal financial assistance"], refs := [⟨UsLaw.Cfr.T38.«s61.64», "b/2", some 5⟩], quote := "deemed to be references to direct" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.64», "c", some 6⟩, rules := [{ kind := .duty, who := "organization", what := "offer explicitly religious activities separately in time or location", cond := ["engaging in explicitly religious activities"], quote := "offer those services separately in time" },
-        { kind := .right, who := "beneficiaries", what := "participation in explicitly religious activities must be voluntary", quote := "participation in any of the organization's" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.64», "d", some 7⟩, rules := [{ kind := .right, who := "faith-based organization", what := "retain independence and carry out mission", cond := ["direct assistance not used for religious activities"], quote := "retain its independence from Federal, State" },
-        { kind := .permission, who := "faith-based organization", what := "use facility space for VA-funded services without removing religious symbols", quote := "use space in their facilities to" },
-        { kind := .right, who := "faith-based organization", what := "retain authority over internal governance, board selection, and mission statements", quote := "retains its authority over its internal" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.64», "e", some 8⟩, rules := [{ kind := .prohibition, who := "participating organization", what := "discriminate against program beneficiary regarding assistance on religious grounds", quote := "discriminate against a program beneficiary or" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.64», "f", some 9⟩, rules := [{ kind := .permission, who := "State or local government", what := "segregate or commingle voluntary supplemental funds", quote := "option to segregate the Federal funds" },
-        { kind := .effect, who := "commingled funds", what := "provision applies to all commingled funds", cond := ["funds are commingled"], quote := "applies to all of the commingled" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.64», "g", some 10⟩, rules := [{ kind := .exemption, who := "faith-based organization", what := "religious activity restrictions do not apply to indirect assistance", cond := ["beneficiary genuine independent private choice", "satisfies part requirements"], quote := "restrictions on explicitly religious activities set" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s61_65 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s61.65»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s61.65», "", none⟩, rules := [{ kind := .permission, who := "VA", what := "inspect facility and records of applicant or recipient", cond := ["necessary to determine compliance"], refs := [⟨UsLaw.Cfr.T38.«s61.61», "", none⟩], quote := "inspect the facility and records of" },
-        { kind := .prohibition, who := "VA", what := "manage or control applicant or recipient under inspection authority", quote := "does not authorize VA to manage" }] }],
-    worded := [none] }
-
-noncomputable def c_s61_66 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s61.66»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s61.66», "a", some 0⟩, rules := [{ kind := .duty, who := "all recipients", what := "comply with applicable requirements of 2 CFR part 200", quote := "comply with applicable requirements of the" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.66», "b", some 1⟩, rules := [{ kind := .duty, who := "assisted entities", what := "use financial management system meeting GAAP and 2 CFR part 200", quote := "use a financial management system that" },
-        { kind := .duty, who := "all recipients", what := "implement 2 CFR part 200 when determining reimbursable costs", quote := "implement the requirements of 2 CFR" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s61_67 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s61.67»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s61.67», "a", some 0⟩, rules := [{ kind := .power, who := "VA", what := "recover all grant amounts provided for project", cond := ["3 years pass and recipient withdrew, failed, or failed inspection"], when := "after 3 years after award date", quote := "recover from the grant recipient all" },
-        { kind := .permission, who := "VA", what := "extend 3-year period", cond := ["recipient has no control over delay causes"], quote := "extend the 3-year period, as" },
-        { kind := .power, who := "VA", what := "obligate recovered funds without fiscal year limitation", quote := "obligate any recovered funds without fiscal" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.67», "b", some 1⟩, rules := [{ kind := .duty, who := "VA", what := "seek prorated recovery of capital grant amount", cond := ["not subject to full recovery", "ceases services or withdraws early"], refs := [⟨UsLaw.Cfr.T38.«s61.67», "a", some 0⟩], quote := "seek recovery of the grant amount" },
-        { kind := .effect, who := "applicable period of operation", what := "begins on activation document date or placement approval date", quote := "period shall begin on the date" },
-        { kind := .effect, who := "recaptured amount", what := "grant * non-operational years / required years", quote := "equals the total amount of the" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.67», "c", some 2⟩, rules := [{ kind := .duty, who := "capital grantees", what := "dispose of real property pursuant to 2 CFR part 200", cond := ["grantee no longer provides services under grant"], refs := [⟨UsLaw.Cfr.T38.«s61.67», "a", some 0⟩, ⟨UsLaw.Cfr.T38.«s61.67», "b", some 1⟩], quote := "real property disposition as required by" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.67», "d", some 3⟩, rules := [{ kind := .duty, who := "VA", what := "seek recovery of per diem or non-capital grant funds", cond := ["funds not used in accordance with requirements"], quote := "seek to recover from the recipient" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.67», "e", some 4⟩, rules := [{ kind := .duty, who := "VA", what := "issue notice of intent to recover funds", when := "before taking action to recover funds", quote := "issue to the recipient a notice" },
-        { kind := .right, who := "recipient", what := "30 days to submit documentation opposing recovery", quote := "30 days to submit documentation demonstrating" },
-        { kind := .duty, who := "VA", what := "issue decision regarding whether action will be taken to recover", when := "after review of submitted documentation", quote := "issue a decision regarding whether action" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.67», "f", some 5⟩, rules := [{ kind := .effect, who := "vans", what := "recovery provisions apply to vans", refs := [⟨UsLaw.Cfr.T38.«s61.67», "a", some 0⟩, ⟨UsLaw.Cfr.T38.«s61.67», "b", some 1⟩], quote := "recovery provisions will apply to vans" },
-        { kind := .effect, who := "recovery period for vans", what := "7 years", amt := "7 years", quote := "period of time for recovery will" },
-        { kind := .duty, who := "grantees", what := "comply with 2 CFR part 200 disposition provisions for vans", quote := "Disposition provisions of 2 CFR part" },
-        { kind := .duty, who := "grantees", what := "notify Program Office for disposition of funded van", quote := "notify the VA National Grant and" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s61_80 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s61.80»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "a", some 0⟩, rules := [{ kind := .duty, who := "supportive housing and service centers", what := "comply with Life Safety Code and applicable local housing and safety codes", quote := "must comply with the requirements" },
-        { kind := .duty, who := "facility", what := "be protected throughout by approved automatic sprinkler system", exc := ["specifically exempted under Life Safety Code"], quote := "to be protected throughout by an approved" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "b/1", some 2⟩, rules := [{ kind := .duty, who := "supportive housing structures", what := "be structurally sound and protect residents from elements", quote := "structures must be structurally sound" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "b/2", some 3⟩, rules := [{ kind := .duty, who := "supportive housing entry and exit locations", what := "be usable without unauthorized use of other properties and provide alternate egress", quote := "must provide alternate means of egress" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "b/3", some 4⟩, rules := [{ kind := .duty, who := "buildings constructed or altered with Federal assistance", what := "be accessible to disabled persons under Architectural Barriers Act", quote := "must also be accessible to the disabled" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "b/4", some 5⟩, rules := [{ kind := .duty, who := "recipient", what := "afford each resident appropriate space, security, and compliant sleeping place", quote := "must be afforded appropriate space" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "b/5", some 6⟩, rules := [{ kind := .duty, who := "recipient", what := "provide natural or mechanical ventilation and keep air free of threatening pollutants", quote := "must be provided with natural or" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "b/6", some 7⟩, rules := [{ kind := .duty, who := "supportive housing water supply", what := "be free from contamination", quote := "water supply must be free from" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "b/7", some 8⟩, rules := [{ kind := .duty, who := "recipient", what := "provide residents access to sufficient, private, operating sanitary facilities", quote := "must have access to sufficient sanitary" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "b/8", some 9⟩, rules := [{ kind := .duty, who := "supportive housing", what := "have adequate operating heating and cooling facilities", quote := "must have adequate heating and/or cooling" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "b/9", some 10⟩, rules := [{ kind := .duty, who := "supportive housing", what := "have adequate illumination and sufficient safe electrical sources", quote := "must have adequate natural or artificial" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "b/10", some 11⟩, rules := [{ kind := .duty, who := "food preparation areas", what := "contain suitable space and equipment to store, prepare, and serve food", quote := "must contain suitable space and equipment" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "b/11", some 12⟩, rules := [{ kind := .duty, who := "supportive housing and equipment", what := "be maintained in a sanitary manner", quote := "must be maintained in a sanitary" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "b/12", some 13⟩, rules := [{ kind := .duty, who := "recipient", what := "provide meals or available meal preparation facilities for residents with disabilities", quote := "must be provided meals or meal" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "b/13", some 14⟩, rules := [{ kind := .duty, who := "recipient", what := "provide qualified residential supervision 24/7 with paid staff on call", quote := "Residential supervision from a paid staff" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "b/14", some 15⟩, rules := [{ kind := .duty, who := "recipient", what := "provide clean, sober environment free of threatening drug or alcohol use", quote := "must be provided a clean and" },
-        { kind := .duty, who := "supportive housing or service centers", what := "clearly separate detox residents from general residential population", cond := ["providing detox at same site"], quote := "clearly separated from the general residential" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "c", some 16⟩, rules := [{ kind := .duty, who := "VA", what := "provide performance goals to recipients in initial award and update annually", quote := "VA will provide performance goals" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "c/1", some 17⟩, rules := [{ kind := .duty, who := "each recipient", what := "conduct ongoing assessment of supportive housing and services needed and available", quote := "must conduct an ongoing assessment" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "c/2", some 18⟩, rules := [{ kind := .duty, who := "recipient", what := "provide VA GPD Liaison evidence of ongoing assessment showing goals progress", quote := "will provide to the VA GPD" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "c/3", some 19⟩, rules := [{ kind := .duty, who := "VA GPD Liaison", what := "provide GPD performance information to recipients", quote := "Liaison will provide the GPD performance" },
-        { kind := .duty, who := "VA", what := "incorporate assessment information into annual inspection report", quote := "VA will incorporate this assessment information" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "c/3/i", some 20⟩, rules := [{ kind := .duty, who := "VA GPD Liaison", what := "review quarterly assessment with recipient within 30 days after quarter ends", quote := "will review the quarterly assessment with" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "c/3/i/A", some 21⟩, rules := [{ kind := .duty, who := "recipient and VA GPD Liaison", what := "complete Quarter 1 assessment not later than January 30", quote := "assessment completed not later than January" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "c/3/i/B", some 22⟩, rules := [{ kind := .duty, who := "recipient and VA GPD Liaison", what := "complete Quarter 2 assessment not later than April 30", quote := "assessment completed not later than April" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "c/3/i/C", some 23⟩, rules := [{ kind := .duty, who := "recipient and VA GPD Liaison", what := "complete Quarter 3 assessment not later than July 30", quote := "assessment completed not later than July" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "c/3/i/D", some 24⟩, rules := [{ kind := .duty, who := "recipient and VA GPD Liaison", what := "complete Quarter 4 assessment not later than October 30", quote := "assessment completed not later than October" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "c/3/ii", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "c/3/ii/A", some 26⟩, rules := [{ kind := .duty, who := "valid assessment", what := "include comparison of actual accomplishments to established GPD performance goals", quote := "must include the following" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "c/3/ii/B", some 27⟩, rules := [{ kind := .duty, who := "valid assessment", what := "identify administrative and programmatic problems affecting performance and proposed solutions", quote := "Identification of administrative and programmatic problems" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "c/3/iii", some 28⟩, rules := [{ kind := .duty, who := "recipients and VA GPD Liaisons", what := "include summary of quarterly assessment in administrative records", quote := "must include a summary of the" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "c/3/iv", some 29⟩, rules := [{ kind := .duty, who := "recipient", what := "immediately inform VA GPD Liaison of significant developments affecting work", quote := "must immediately inform the VA GPD" },
-        { kind := .duty, who := "VA GPD Liaisons", what := "provide necessary technical assistance", quote := "Liaisons will provide necessary technical assistance" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "c/3/v", some 30⟩, rules := [{ kind := .power, who := "VA", what := "require recipient to create and follow performance improvement plan", cond := ["recipient falls over five percent below performance goal"], refs := [⟨UsLaw.Cfr.T38.«s61.80», "c/3/vi", some 31⟩], quote := "VA may require the recipient to" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "c/3/vi", some 31⟩, rules := [{ kind := .duty, who := "recipient", what := "submit PIP to VA GPD Liaison within 60 calendar days", cond := ["recipient deviates over five percent from goals for two consecutive quarters"], when := "within 60 calendar days after VA determination", refs := [⟨UsLaw.Cfr.T38.«s61.80», "c/3/i", some 20⟩], quote := "recipient will submit a PIP to" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "c/3/vi/A", some 32⟩, rules := [{ kind := .duty, who := "PIP", what := "identify deficient activity, describe reasons, provide corrective actions, and timetable", quote := "PIP must identify the activity which" },
-        { kind := .permission, who := "recipient", what := "propose modifying grant agreement in PIP", quote := "plan may include the recipient's intent" },
-        { kind := .duty, who := "recipient", what := "submit PIP to VA GPD Liaison", quote := "recipient will submit the PIP to" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "c/3/vi/B", some 33⟩, rules := [{ kind := .duty, who := "VA GPD Liaison", what := "forward PIP to VA National GPD Program Office", quote := "Liaison will forward the PIP to" },
-        { kind := .duty, who := "VA National GPD Program Office", what := "review PIP and notify recipient in writing of approval or disapproval", quote := "will review the PIP and notify" },
-        { kind := .duty, who := "VA GPD Liaison", what := "make suggestions for improving proposed PIP", cond := ["PIP is disapproved"], quote := "Liaison will make suggestions for improving" },
-        { kind := .permission, who := "recipient", what := "resubmit PIP to VA National GPD Program Office", cond := ["PIP was disapproved"], quote := "recipient may resubmit the PIP to" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "c/3/vii", some 34⟩, rules := [{ kind := .power, who := "VA", what := "impose enforcement actions by award revision", cond := ["recipient is not compliant after PIP"], refs := [⟨UsLaw.Cfr.T38.«s61.80», "c/3/vii/A", some 35⟩, ⟨UsLaw.Cfr.T38.«s61.80», "c/3/vii/B", some 36⟩, ⟨UsLaw.Cfr.T38.«s61.80», "c/3/vii/C", some 37⟩, ⟨UsLaw.Cfr.T38.«s61.80», "c/3/vii/D", some 38⟩], quote := "VA may impose any combination of" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "c/3/vii/A", some 35⟩, rules := [{ kind := .other, who := "VA", what := "withhold placements as enforcement action", quote := "Withhold placements" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "c/3/vii/B", some 36⟩, rules := [{ kind := .other, who := "VA", what := "withhold payment as enforcement action", quote := "Withhold payment" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "c/3/vii/C", some 37⟩, rules := [{ kind := .other, who := "VA", what := "suspend payment as enforcement action", quote := "Suspend payment" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "c/3/vii/D", some 38⟩, rules := [{ kind := .other, who := "VA", what := "terminate grant agreement as enforcement action", quote := "Terminate the grant agreement" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "d", some 39⟩, rules := [{ kind := .prohibition, who := "homeless veteran", what := "remain in supportive housing for period longer than 24 months", exc := ["permanent housing not located or additional preparation time required"], amt := "24 months", quote := "may remain in supportive housing for" },
-        { kind := .prohibition, who := "recipient", what := "allow more than half of facility veterans to reside longer than 24 months", amt := "50 percent", quote := "no more than one-half of the" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "e", some 40⟩, rules := [{ kind := .duty, who := "recipient", what := "provide for consultation and participation of homeless or formerly homeless veteran", quote := "must provide for the consultation and" },
-        { kind := .power, who := "VA", what := "waive veteran board member requirement based on approved alternative consultation plan", quote := "requirement may be waived if an" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "f", some 41⟩, rules := [{ kind := .duty, who := "recipient", what := "involve homeless veterans and families in constructing, maintaining, and operating project", scope := "to maximum extent practicable", quote := "must, to the maximum extent practicable" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "g", some 42⟩, rules := [{ kind := .duty, who := "recipient", what := "establish procedures for fiscal control and fund accounting for assistance", quote := "shall establish procedures for fiscal control" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "h", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "h/1", some 44⟩, rules := [{ kind := .duty, who := "recipient providing family violence services", what := "establish and implement procedures ensuring confidentiality of individual records", quote := "must establish and implement procedures to" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "h/2", some 45⟩, rules := [{ kind := .duty, who := "recipient providing family violence services", what := "establish and implement procedures ensuring confidentiality of service address or location", quote := "confidentially of the address or location" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "i", some 46⟩, rules := [{ kind := .duty, who := "recipient", what := "maintain confidentiality of records kept on homeless veterans receiving services", quote := "must maintain the confidentiality of records" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "j", some 47⟩, rules := [{ kind := .power, who := "VA", what := "disapprove use of recipient outpatient health services of unacceptable quality", quote := "VA may disapprove use of outpatient" },
-        { kind := .prohibition, who := "VA", what := "pay per diem where recipient services are concluded unacceptable", quote := "VA will not pay per diem where" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "k", some 48⟩, rules := [{ kind := .duty, who := "service center for homeless veterans", what := "provide services minimum 40 hours per week over minimum 5 days", amt := "40 hours per week, 5 days per week", quote := "shall provide services to homeless veterans" },
-        { kind := .duty, who := "service center for homeless veterans", what := "provide services on an as-needed, unscheduled basis", quote := "provide services on an as-needed" },
-        { kind := .effect, who := "mobile service centers average hours calculation", what := "include travel time", quote := "calculation of average hours shall include" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "k/1", some 49⟩, rules := [{ kind := .duty, who := "service center", what := "make space available by mutual agreement for VA and other agencies", quote := "Space in a service center shall" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "k/2", some 50⟩, rules := [{ kind := .duty, who := "service center", what := "be equipped to provide or assist in health, hygiene, counseling, meals, transportation", quote := "service center shall be equipped to" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "k/3", some 51⟩, rules := [{ kind := .duty, who := "service center", what := "provide other services determined necessary by VA", quote := "shall provide other services as VA" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "k/4", some 52⟩, rules := [{ kind := .permission, who := "service center", what := "be equipped and staffed for job training, placement, outreach, case management", quote := "service center may be equipped and" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "l", some 53⟩, rules := [{ kind := .duty, who := "fixed site service centers", what := "prominently post hours of operation and emergency contacts at or near entrance", quote := "prominently post at or near the" },
-        { kind := .duty, who := "mobile service centers", what := "take action reasonably calculated to provide advance tentative visit schedule", quote := "must take some action reasonably calculated" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "l/1", some 54⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "l/2", some 55⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "l/3", some 56⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "l/4", some 57⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "m", some 58⟩, rules := [{ kind := .duty, who := "recipient providing housing and services", what := "maintain written disaster plan coordinated with local emergency management", quote := "must have a written disaster plan" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "n", some 59⟩, rules := [{ kind := .duty, who := "recipient", what := "inform VA liaison within 24 hours of sentinel events", when := "within 24 hours", quote := "inform within 24 hours its VA" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "o", some 60⟩, rules := [{ kind := .duty, who := "grantee or sub-grantee", what := "provide appropriate orientation and training to staff", quote := "will provide appropriate orientation and training" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "p", some 61⟩, rules := [{ kind := .duty, who := "grantee", what := "maintain systematic participant enrollment and tracking records", quote := "will maintain systematic participant enrollment information" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "q", some 62⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "q/1", some 63⟩, rules := [{ kind := .duty, who := "grantee", what := "document family status in each participant record", quote := "document in each participant record at" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "q/2", some 64⟩, rules := [{ kind := .duty, who := "grantee", what := "document verification of veteran status in each participant record", quote := "Verification of veteran status" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "q/3", some 65⟩, rules := [{ kind := .duty, who := "grantee", what := "document education, employment history, and skills/licenses/credentials in participant record", quote := "Education, employment history, and marketable" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "q/4", some 66⟩, rules := [{ kind := .duty, who := "grantee", what := "maintain Individual Service Plan in participant case management record", refs := [⟨UsLaw.Cfr.T38.«s61.80», "q/4/i", some 67⟩, ⟨UsLaw.Cfr.T38.«s61.80», "q/4/ii", some 68⟩], quote := "Individual Service Plan (ISP) for each" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "q/4/i", some 67⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "q/4/ii", some 68⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "q/5", some 69⟩, rules := [{ kind := .duty, who := "grantee", what := "document duration and outcome of supportive service in participant record", quote := "Duration and outcome of supportive service" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "q/6", some 70⟩, rules := [{ kind := .duty, who := "grantee", what := "verify service outcomes quarterly through participant and document in file", quote := "must verify service outcomes each calendar" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.80», "r", some 71⟩, rules := [{ kind := .duty, who := "grantee", what := "ensure no more than 25 percent of grant awarded beds are non-veteran occupied", amt := "25 percent", quote := "ensure that no more than 25" },
-        { kind := .power, who := "VA", what := "decrease beds or grant amounts, or terminate grant and seek recapture", cond := ["over 25 percent of beds occupied by non-veterans"], quote := "VA may take actions as appropriate" },
-        { kind := .effect, who := "occupancy rate", what := "divide veteran bed days by total possible bed days for previous 180 days", quote := "divide the actual number of bed" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71] }
-
-noncomputable def c_s61_81 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s61.81»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s61.81», "", none⟩, rules := [{ kind := .duty, who := "recipients of capital grants and per diem", what := "use best efforts to find, engage, and assist eligible hard-to-reach veterans", quote := "must use their best efforts to" },
-        { kind := .permission, who := "recipients", what := "search for homeless veterans at shelters, soup kitchens, parks, and streets", quote := "recipients may search for homeless veterans" }] }],
-    worded := [none] }
-
-noncomputable def c_s61_82 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s61.82»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s61.82», "a", some 0⟩, rules := [{ kind := .permission, who := "recipient", what := "require supportive housing participant to pay determined participant fee", quote := "participant of supportive housing may be" },
-        { kind := .prohibition, who := "participant fee", what := "exceed 30 percent of adjusted monthly income or program/HUD FMR maximum", amt := "30 percent", quote := "participant fee may not exceed 30" },
-        { kind := .effect, who := "participant monthly income", what := "includes all income earned by or paid to participant", quote := "monthly income includes all income earned" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.82», "b", some 1⟩, rules := [{ kind := .permission, who := "recipient", what := "consider retroactive benefit payments as income in month received for fee calculation", quote := "may be considered income in the" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.82», "c", some 2⟩, rules := [{ kind := .permission, who := "recipient", what := "use participant fees for supportive housing operating costs or moving assistance", quote := "Participant fees may be used for" },
-        { kind := .duty, who := "participant fee use", what := "have a therapeutic benefit", quote := "must have a therapeutic benefit" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.82», "d", some 3⟩, rules := [{ kind := .permission, who := "recipients", what := "charge residents reasonable voluntary extracurricular fees for unrequired, non-VA services", quote := "recipients may charge residents reasonable fees" },
-        { kind := .duty, who := "extracurricular fees", what := "be voluntary on part of participant", quote := "Extracurricular fees must be voluntary on" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.82», "e", some 4⟩, rules := [{ kind := .effect, who := "costs associated with participant eviction", what := "treated by VA as unallowable", cond := ["project funded where participants sign agreements"], quote := "VA treats the costs associated with" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.82», "f", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.82», "f/1", some 6⟩, rules := [{ kind := .duty, who := "participant agreement", what := "be between grant recipient of record and program participant", quote := "Participant agreements must be between the" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.82», "f/2", some 7⟩, rules := [{ kind := .duty, who := "participant agreement", what := "be part of therapeutic plan to increase self-determination and responsibility", quote := "must be part of a therapeutic" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.82», "f/3", some 8⟩, rules := [{ kind := .duty, who := "participant agreement", what := "include clause permitting penalty-free lease break for medical or clinical necessity", quote := "must include a clause that allows" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.82», "f/4", some 9⟩, rules := [{ kind := .prohibition, who := "recipient", what := "use participant agreements to exclude homeless veterans with little or no income", quote := "may not be used to exclude" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.82», "f/5", some 10⟩, rules := [{ kind := .duty, who := "recipient", what := "fully disclose agreement and conditions and obtain written acknowledgment from both parties", quote := "must be fully disclosed to potential" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s61_90 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s61.90»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s61.90», "a", some 0⟩, rules := [{ kind := .power, who := "VA", what := "award case management services grants to non-profits and state, local, tribal governments", quote := "VA may award grants for case" },
-        { kind := .definition, who := "tribal government", what := "entity described in paragraph (2) of public entity definition in 38 CFR 61.1", refs := [⟨UsLaw.Cfr.T38.«s61.1», "", none⟩], quote := "term “tribal government” means an entity" },
-        { kind := .purpose, who := "grant program", what := "maintain permanent housing, reduce recidivism, and increase permanent housing exits", quote := "goals of the grant program are" },
-        { kind := .prohibition, who := "grantee", what := "use grant funds for veterans receiving permanent supportive housing or rapid re-housing case management", quote := "grant funds may not be used" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.90», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.90», "b/1", some 2⟩, rules := [{ kind := .effect, who := "case management services", what := "include home visits by case manager to monitor housing stability", quote := "Making home visits by the case" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.90», "b/2", some 3⟩, rules := [{ kind := .effect, who := "case management services", what := "include providing or coordinating educational activities for life skills", quote := "Providing or coordinating educational activities related" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.90», "b/3", some 4⟩, rules := [{ kind := .effect, who := "case management services", what := "include making referrals to needed medical, mental health, and employment services", quote := "Making referrals to needed services, such" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.90», "b/4", some 5⟩, rules := [{ kind := .effect, who := "case management services", what := "include participating in case conferencing with other service providers", quote := "Participating in case conferencing with other" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.90», "c", some 6⟩, rules := [{ kind := .permission, who := "grantee", what := "provide case management services to a particular veteran for up to 6 months", amt := "6 months", quote := "services may be provided for a" },
-        { kind := .permission, who := "grantee", what := "provide case management services beyond 6 months", cond := ["VA approves written request before limit expires"], quote := "unless VA receives and approves a" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s61_92 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s61.92»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s61.92», "a", some 0⟩, rules := [{ kind := .duty, who := "VA", what := "publish a NOFA in the Federal Register", cond := ["funds are available for case management grants"], refs := [⟨UsLaw.Cfr.T38.«s61.3», "", none⟩, ⟨UsLaw.Cfr.T38.«s61.90», "", none⟩, ⟨UsLaw.Cfr.T38.«s61.98», "", none⟩], quote := "VA will publish a Notice of Fund" },
-        { kind := .effect, who := "VA", what := "reject application without further consideration", exc := ["applicant meets all requirements of this paragraph"], refs := [⟨UsLaw.Cfr.T38.«s61.92», "a/1", some 1⟩, ⟨UsLaw.Cfr.T38.«s61.92», "a/2", some 2⟩, ⟨UsLaw.Cfr.T38.«s61.92», "a/3", some 3⟩, ⟨UsLaw.Cfr.T38.«s61.92», "a/4", some 4⟩, ⟨UsLaw.Cfr.T38.«s61.92», "a/5", some 5⟩, ⟨UsLaw.Cfr.T38.«s61.92», "a/6", some 6⟩, ⟨UsLaw.Cfr.T38.«s61.92», "a/7", some 7⟩, ⟨UsLaw.Cfr.T38.«s61.92», "a/8", some 8⟩], quote := "the application will be rejected without" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.92», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "submit application complying with requirements in NOFA", quote := "The applicant must submit an application" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.92», "a/2", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "include signed SF 424 containing EIN or TIN", quote := "Include a signed Application for Federal" },
-        { kind := .duty, who := "non-profit applicant", what := "provide IRS 501(c)(3) or (19) determination letter", quote := "All non-profit applicants must provide their" },
-        { kind := .duty, who := "group applicant", what := "be identified by parent EIN/TIN and provide documentation", cond := ["applying under a group EIN/TIN"], quote := "Applicants that apply under a group" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.92», "a/3", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "ensure application is received before NOFA deadline", quote := "The application must be received before" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.92», "a/4", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "be a nonprofit or State, local, tribal government", quote := "The applicant must be a nonprofit" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.92», "a/5", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "request funding only for eligible activities", refs := [⟨UsLaw.Cfr.T38.«s61.90», "", none⟩, ⟨UsLaw.Cfr.T38.«s61.98», "", none⟩], quote := "The activities for which assistance is" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.92», "a/6", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "agree to comply with requirements and demonstrate capacity", refs := [⟨UsLaw.Cfr.T38.«s61.90», "", none⟩, ⟨UsLaw.Cfr.T38.«s61.98», "", none⟩], quote := "The applicant must agree to comply" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.92», "a/7", some 7⟩, rules := [{ kind := .prohibition, who := "applicant", what := "have outstanding overdue VA obligation or unsatisfactory audit response", quote := "The applicant must not have an" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.92», "a/8", some 8⟩, rules := [{ kind := .prohibition, who := "applicant", what := "have been notified by VA as being in default", quote := "The applicant must not have been" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.92», "b", some 9⟩, rules := [{ kind := .duty, who := "applicant", what := "receive at least 750 points and points under (c)-(f)", cond := ["seeking eligibility for case management grant"], amt := "750 points", refs := [⟨UsLaw.Cfr.T38.«s61.92», "c", some 10⟩, ⟨UsLaw.Cfr.T38.«s61.92», "d", some 17⟩, ⟨UsLaw.Cfr.T38.«s61.92», "e", some 25⟩, ⟨UsLaw.Cfr.T38.«s61.92», "f", some 28⟩], quote := "an applicant must receive at least" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.92», "c", some 10⟩, rules := [{ kind := .power, who := "VA", what := "award up to 400 points based on project plan", amt := "400 points", refs := [⟨UsLaw.Cfr.T38.«s61.92», "c/1", some 11⟩, ⟨UsLaw.Cfr.T38.«s61.92», "c/2", some 12⟩, ⟨UsLaw.Cfr.T38.«s61.92», "c/3", some 13⟩, ⟨UsLaw.Cfr.T38.«s61.92», "c/4", some 14⟩, ⟨UsLaw.Cfr.T38.«s61.92», "c/5", some 15⟩, ⟨UsLaw.Cfr.T38.«s61.92», "c/6", some 16⟩], quote := "VA will award up to 400" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.92», "c/1", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.92», "c/2", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.92», "c/3", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.92», "c/4", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.92», "c/5", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.92», "c/6", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.92», "d", some 17⟩, rules := [{ kind := .power, who := "VA", what := "award up to 200 points based on applicant ability", amt := "200 points", refs := [⟨UsLaw.Cfr.T38.«s61.92», "d/1", some 18⟩, ⟨UsLaw.Cfr.T38.«s61.92», "d/2", some 19⟩, ⟨UsLaw.Cfr.T38.«s61.92», "d/3", some 20⟩, ⟨UsLaw.Cfr.T38.«s61.92», "d/4", some 21⟩, ⟨UsLaw.Cfr.T38.«s61.92», "d/5", some 22⟩, ⟨UsLaw.Cfr.T38.«s61.92», "d/6", some 23⟩, ⟨UsLaw.Cfr.T38.«s61.92», "d/7", some 24⟩], quote := "VA will award up to 200" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.92», "d/1", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.92», "d/2", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.92», "d/3", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.92», "d/4", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.92», "d/5", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.92», "d/6", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.92», "d/7", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.92», "e", some 25⟩, rules := [{ kind := .power, who := "VA", what := "award up to 150 points based on demonstrated need", amt := "150 points", refs := [⟨UsLaw.Cfr.T38.«s61.92», "e/1", some 26⟩, ⟨UsLaw.Cfr.T38.«s61.92», "e/2", some 27⟩], quote := "VA will award up to 150" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.92», "e/1", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.92», "e/2", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.92», "f", some 28⟩, rules := [{ kind := .power, who := "VA", what := "award up to 50 points based on completion confidence", amt := "50 points", quote := "VA will award up to 50" },
-        { kind := .permission, who := "VA", what := "use historical program documents in determining confidence scores", quote := "VA may use historical program documents" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.92», "g", some 29⟩, rules := [{ kind := .power, who := "VA", what := "award up to 200 points based on program coordination", amt := "200 points", refs := [⟨UsLaw.Cfr.T38.«s61.92», "g/1", some 30⟩, ⟨UsLaw.Cfr.T38.«s61.92», "g/2", some 31⟩, ⟨UsLaw.Cfr.T38.«s61.92», "g/3", some 32⟩], quote := "VA will award up to 200" },
-        { kind := .duty, who := "applicant", what := "demonstrate coordination with jurisdictional VA medical facility or regional office", quote := "Applicants are required to demonstrate that" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.92», "g/1", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.92», "g/2", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.92», "g/3", some 32⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32] }
-
-noncomputable def c_s61_94 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s61.94»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s61.94», "a", some 0⟩, rules := [{ kind := .effect, who := "VA", what := "award case management service grants by specified priority order", refs := [⟨UsLaw.Cfr.T38.«s61.94», "a/1", some 1⟩, ⟨UsLaw.Cfr.T38.«s61.94», "a/2", some 2⟩, ⟨UsLaw.Cfr.T38.«s61.94», "a/3", some 3⟩], quote := "Grants for case management services will" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.94», "a/1", some 1⟩, rules := [{ kind := .effect, who := "VA", what := "give extra priority to converted permanent housing applicants", refs := [⟨UsLaw.Usc.T42.«s1437f», "o/8/B", some 141⟩], quote := "VA will give extra priority to" },
-        { kind := .duty, who := "organization", what := "provide documentation showing permanent housing meets quality standards", cond := ["seeking extra priority"], refs := [⟨UsLaw.Usc.T42.«s1437f», "o/8/B", some 141⟩], quote := "organizations must provide documentation showing that" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.94», "a/2", some 2⟩, rules := [{ kind := .effect, who := "VA", what := "give priority to capable case management organizations", refs := [⟨UsLaw.Usc.T38.«s2012», "", none⟩, ⟨UsLaw.Usc.T38.«s2061», "", none⟩], quote := "VA will give priority to applications" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.94», "a/3", some 3⟩, rules := [{ kind := .effect, who := "VA", what := "rank third applications from other organizations without GPD grant", quote := "Applications from other organizations without a" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.94», "b", some 4⟩, rules := [{ kind := .effect, who := "VA", what := "give higher priority within priority level to higher scoring application", refs := [⟨UsLaw.Cfr.T38.«s61.92», "b", some 9⟩, ⟨UsLaw.Cfr.T38.«s61.94», "a", some 0⟩], quote := "an application with more points using" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s61_96 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s61.96»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s61.96», "a", some 0⟩, rules := [{ kind := .effect, who := "VA", what := "offer case management grants from current GPD Program budget", quote := "Grants for case management services will" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.96», "b", some 1⟩, rules := [{ kind := .permission, who := "grantee", what := "use grant funds for specified administrative purposes", refs := [⟨UsLaw.Cfr.T38.«s61.96», "b/1", some 2⟩, ⟨UsLaw.Cfr.T38.«s61.96», "b/2", some 3⟩, ⟨UsLaw.Cfr.T38.«s61.96», "b/3", some 4⟩, ⟨UsLaw.Cfr.T38.«s61.96», "b/4", some 5⟩], quote := "Grant funds may be used for" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.96», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.96», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.96», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.96», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.96», "c", some 6⟩, rules := [{ kind := .duty, who := "VA", what := "execute agreement and make payments under GPD Program rules", refs := [⟨UsLaw.Cfr.T38.«s61.61», "", none⟩], quote := "VA will execute an agreement and" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s61_98 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s61.98»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s61.98», "", none⟩, rules := [{ kind := .duty, who := "VA", what := "oversee case management service grants", refs := [⟨UsLaw.Cfr.T38.«s61.90», "", none⟩, ⟨UsLaw.Cfr.T38.«s61.98», "", none⟩], quote := "VA will oversee grants for case" },
-        { kind := .duty, who := "VA", what := "review and respond to grantee time limit extension requests", quote := "VA's oversight responsibilities include reviewing and" },
-        { kind := .duty, who := "grantee", what := "comply with referenced sections of 38 CFR", refs := [⟨UsLaw.Cfr.T38.«s61.65», "", none⟩, ⟨UsLaw.Cfr.T38.«s61.67», "d", some 3⟩, ⟨UsLaw.Cfr.T38.«s61.67», "e", some 4⟩, ⟨UsLaw.Cfr.T38.«s61.80», "c", some 16⟩, ⟨UsLaw.Cfr.T38.«s61.80», "g", some 42⟩, ⟨UsLaw.Cfr.T38.«s61.80», "h", some 43⟩, ⟨UsLaw.Cfr.T38.«s61.80», "i", some 46⟩, ⟨UsLaw.Cfr.T38.«s61.80», "n", some 59⟩, ⟨UsLaw.Cfr.T38.«s61.80», "o", some 60⟩, ⟨UsLaw.Cfr.T38.«s61.80», "p", some 61⟩, ⟨UsLaw.Cfr.T38.«s61.80», "q", some 62⟩], quote := "Grantees must also comply with the" },
-        { kind := .power, who := "VA", what := "disapprove unacceptable quality case management services", quote := "VA may disapprove of case management" },
-        { kind := .prohibition, who := "grantee", what := "use grant funds to pay for disapproved services", cond := ["VA disapproves case management services"], quote := "grant funds may not be used" }] }],
-    worded := [none] }
-
-noncomputable def c_s62_1 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s62.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s62.1», "", none⟩, rules := [{ kind := .purpose, who := "VA", what := "implement the SSVF Program for low-income veteran families", quote := "This part implements the Supportive Services" }] }],
-    worded := [none] }
-
-noncomputable def c_s62_10 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s62.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s62.10», "a", some 0⟩, rules := [{ kind := .power, who := "VA", what := "provide supportive services grants to eligible entities", quote := "VA provides supportive services grants to" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.10», "b", some 1⟩, rules := [{ kind := .duty, who := "grantee", what := "use at least 90 percent of funds for supportive services", amt := ">= 90 percent", quote := "Grantees must use at least 90" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.10», "c", some 2⟩, rules := [{ kind := .permission, who := "grantee", what := "use up to 10 percent of funds for administrative costs", amt := "<= 10 percent", refs := [⟨UsLaw.Cfr.T38.«s62.70», "", none⟩], quote := "Grantees may use up to 10" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s62_11 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s62.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s62.11», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.11», "a", some 0⟩, rules := [{ kind := .effect, who := "veteran family", what := "deemed occupying permanent housing", cond := ["residing in permanent housing and at risk under (b)(1)"], refs := [⟨UsLaw.Cfr.T38.«s62.11», "b/1", some 2⟩], quote := "Is residing in permanent housing and" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.11», "b/1", some 2⟩, rules := [{ kind := .effect, who := "veteran family", what := "deemed occupying permanent housing", cond := ["lacking fixed residence, at risk, and scheduled within 90 days"], refs := [⟨UsLaw.Cfr.T38.«s62.11», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T38.«s62.11», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T38.«s62.11», "b/1/iii", some 5⟩, ⟨UsLaw.Cfr.T38.«s62.11», "b/2", some 6⟩, ⟨UsLaw.Cfr.T38.«s62.11», "b/3", some 7⟩], quote := "Is lacking a fixed, regular, and" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.11», "b/1/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.11», "b/1/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.11», "b/1/iii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.11», "b/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.11», "b/3", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.11», "c", some 8⟩, rules := [{ kind := .effect, who := "veteran family", what := "deemed occupying permanent housing", cond := ["met conditions in (b)(1) after exiting permanent housing"], when := "within previous 90 days", refs := [⟨UsLaw.Cfr.T38.«s62.11», "b/1", some 2⟩], quote := "Has met any of the conditions" }] }],
-    worded := [none, some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s62_2 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s62.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s62.2», "", none⟩, rules := [{ kind := .definition, who := "Applicant", what := "eligible entity submitting application for supportive services grant", quote := "Applicant means an eligible entity that" },
-        { kind := .definition, who := "Area or community", what := "political subdivision with identifiable very low-income veteran family population", quote := "Area or community means a political" },
-        { kind := .definition, who := "Consumer cooperative", what := "term defined in section 202 Housing Act of 1959", refs := [⟨UsLaw.Usc.T12.«s1701q», "", none⟩], quote := "Consumer cooperative has the meaning given" },
-        { kind := .definition, who := "Date of completion", what := "earliest of specified completion, agreement, or termination dates", refs := [⟨UsLaw.Cfr.T38.«s62.2», "1", some 0⟩, ⟨UsLaw.Cfr.T38.«s62.2», "2", some 1⟩, ⟨UsLaw.Cfr.T38.«s62.2», "3", some 2⟩], quote := "Date of completion means the earliest" },
-        { kind := .definition, who := "Disallowed costs", what := "costs charged by grantee determined unallowable by VA", quote := "" },
-        { kind := .definition, who := "Eligible child care provider", what := "compensated provider legally operating and meeting state and local requirements", quote := "" },
-        { kind := .definition, who := "Eligible entity", what := "private non-profit organization or consumer cooperative", quote := "" },
-        { kind := .definition, who := "Emergency housing", what := "temporary housing under § 62.34(f) not requiring lease", refs := [⟨UsLaw.Cfr.T38.«s62.34», "f", some 45⟩], quote := "" },
-        { kind := .definition, who := "Extremely low-income veteran family", what := "veteran family with annual income not exceeding 30% area median", refs := [⟨UsLaw.Cfr.T24.«s5.609», "", none⟩], quote := "" },
-        { kind := .definition, who := "General housing stability assistance", what := "provision of goods or expenses authorized under § 62.34(e)", refs := [⟨UsLaw.Cfr.T38.«s62.34», "e", some 38⟩], quote := "" },
-        { kind := .definition, who := "Grantee", what := "eligible entity awarded supportive services grant under this part", quote := "" },
-        { kind := .definition, who := "Homeless", what := "term defined in 24 CFR 576.2", refs := [⟨UsLaw.Cfr.T24.«s576.2», "", none⟩], quote := "" },
-        { kind := .definition, who := "Notice of Fund Availability", what := "NOFA published in Federal Register under § 62.40", refs := [⟨UsLaw.Cfr.T38.«s62.40», "", none⟩], quote := "" },
-        { kind := .definition, who := "Occupying permanent housing", what := "meeting any of the conditions in § 62.11", refs := [⟨UsLaw.Cfr.T38.«s62.11», "", none⟩], quote := "" },
-        { kind := .definition, who := "Participant", what := "very low-income veteran family in permanent housing receiving services", quote := "" },
-        { kind := .definition, who := "Permanent housing", what := "community-based housing with renewable lease terminable only for cause", quote := "" },
-        { kind := .definition, who := "Private non-profit organization", what := "qualifying institution, foundation, limited partnership, corporation, or tribal entity", refs := [⟨UsLaw.Cfr.T38.«s62.2», "3/i", some 3⟩, ⟨UsLaw.Cfr.T38.«s62.2», "3/ii", some 4⟩, ⟨UsLaw.Cfr.T38.«s62.2», "3/iii", some 5⟩, ⟨UsLaw.Cfr.T38.«s62.2», "4", some 6⟩], quote := "" },
-        { kind := .definition, who := "Rapid re-housing", what := "intervention helping individuals quickly exit homelessness to permanent housing", quote := "" },
-        { kind := .definition, who := "State", what := "any State, DC, Puerto Rico, territory, or State agency", quote := "" },
-        { kind := .definition, who := "Subcontractor", what := "third party contractor of any tier working for eligible entity", quote := "" },
-        { kind := .definition, who := "Supportive services", what := "services specified under §§ 62.30 through 62.34", refs := [⟨UsLaw.Cfr.T38.«s62.30», "", none⟩, ⟨UsLaw.Cfr.T38.«s62.31», "", none⟩, ⟨UsLaw.Cfr.T38.«s62.32», "", none⟩, ⟨UsLaw.Cfr.T38.«s62.33», "", none⟩, ⟨UsLaw.Cfr.T38.«s62.34», "", none⟩], quote := "" },
-        { kind := .definition, who := "Supportive services grant", what := "grant awarded under this part", quote := "" },
-        { kind := .definition, who := "Supportive services grant agreement", what := "agreement executed between VA and grantee under § 62.50", refs := [⟨UsLaw.Cfr.T38.«s62.50», "", none⟩], quote := "" },
-        { kind := .definition, who := "Suspension", what := "VA action temporarily withdrawing grant funding pending action", quote := "" },
-        { kind := .definition, who := "VA", what := "Department of Veterans Affairs", quote := "" },
-        { kind := .definition, who := "Very low-income veteran family", what := "veteran family with annual income not exceeding 50% area median", refs := [⟨UsLaw.Cfr.T24.«s5.609», "", none⟩, ⟨UsLaw.Usc.T42.«s1437f», "", none⟩], quote := "" },
-        { kind := .definition, who := "Veteran", what := "person who served in active service and was discharged non-dishonorably", refs := [⟨UsLaw.Usc.T38.«s5303A», "", none⟩], quote := "" },
-        { kind := .definition, who := "Veteran family", what := "single veteran or family where head or spouse is veteran", quote := "" },
-        { kind := .definition, who := "Withholding", what := "non-payment of grant until adequate deficiency correction is provided", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.2», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.2», "2", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.2», "3", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.2», "3/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.2», "3/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.2», "3/iii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.2», "4", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.2», "5", some 7⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s62_20 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s62.20»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s62.20», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "submit complete application package described in NOFA", quote := "an applicant must submit to VA" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.20», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.20», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.20», "a/2/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.20», "a/2/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.20», "a/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.20», "a/4", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.20», "a/5", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.20», "a/6", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.20», "a/7", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.20», "a/7/i", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.20», "a/7/ii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.20», "a/7/iii", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.20», "a/7/iv", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.20», "a/7/v", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.20», "a/7/vi", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.20», "a/8", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.20», "b", some 17⟩, rules := [{ kind := .permission, who := "grantee", what := "submit application for renewal of supportive services grant", cond := ["grantee's program will remain substantially same"], quote := "Grantees may submit an application for" },
-        { kind := .duty, who := "grantee", what := "submit complete renewal package described in NOFA", cond := ["applying for grant renewal"], quote := "a grantee must submit to VA" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.20», "c", some 18⟩, rules := [{ kind := .power, who := "VA", what := "request in writing that applicant or grantee submit other information", quote := "VA may request in writing that" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s62_21 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s62.21»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s62.21», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.21», "a", some 0⟩, rules := [{ kind := .procedure, who := "applicant", what := "file application and provide requested information timely", refs := [⟨UsLaw.Cfr.T38.«s62.20», "c", some 18⟩], quote := "application is filed within the time" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.21», "b", some 1⟩, rules := [{ kind := .procedure, who := "applicant", what := "complete application in all parts", quote := "completed in all parts" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.21», "c", some 2⟩, rules := [{ kind := .effect, who := "applicant", what := "must be an eligible entity", quote := "applicant is an eligible entity" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.21», "d", some 3⟩, rules := [{ kind := .effect, who := "applicant", what := "ensure requested activities are eligible for funding", quote := "eligible for funding under this part" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.21», "e", some 4⟩, rules := [{ kind := .effect, who := "applicant", what := "propose participants eligible to receive supportive services", quote := "eligible to receive supportive services" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.21», "f", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "agree to comply with part requirements", quote := "agrees to comply with the requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.21», "g", some 6⟩, rules := [{ kind := .effect, who := "applicant", what := "have no arrears or overdue audit response", quote := "does not have an outstanding obligation" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.21», "h", some 7⟩, rules := [{ kind := .effect, who := "applicant", what := "not be in default on previous Federal assistance", quote := "not in default by failing" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s62_22 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s62.22»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s62.22», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.22», "a", some 0⟩, rules := [{ kind := .procedure, who := "VA", what := "award up to 35 points for background and qualifications", amt := "up to 35 points", quote := "award up to 35 points" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.22», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.22», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.22», "a/1/iii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.22», "a/2/i", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.22», "a/2/ii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.22», "a/3/i", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.22», "a/3/ii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.22», "a/3/iii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.22», "a/4/i", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.22», "a/4/ii", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.22», "a/4/iii", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.22», "b", some 16⟩, rules := [{ kind := .procedure, who := "VA", what := "award up to 25 points for program concept and plan", amt := "up to 25 points", refs := [⟨UsLaw.Cfr.T38.«s62.20», "a/2", some 2⟩], quote := "award up to 25 points" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.22», "b/1/i", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.22», "b/1/ii", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.22», "b/2/i", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.22», "b/2/ii", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.22», "b/2/iii", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.22», "b/3/i", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.22», "b/3/ii", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.22», "b/4/i", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.22», "b/4/ii", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.22», "b/5", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.22», "b/6", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.22», "b/7", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.22», "c", some 33⟩, rules := [{ kind := .procedure, who := "VA", what := "award up to 15 points for quality assurance and evaluation", amt := "up to 15 points", quote := "award up to 15 points" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.22», "c/1/i", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.22», "c/1/ii", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.22», "c/2/i", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.22», "c/2/ii", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.22», "c/2/iii", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.22», "c/3", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.22», "c/4", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.22», "d", some 43⟩, rules := [{ kind := .procedure, who := "VA", what := "award up to 15 points for financial capability and plan", amt := "up to 15 points", quote := "award up to 15 points" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.22», "d/1", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.22», "d/2/i", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.22», "d/2/ii", some 47⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.22», "e", some 48⟩, rules := [{ kind := .procedure, who := "VA", what := "award up to 10 points for area linkages and relations", amt := "up to 10 points", quote := "award up to 10 points" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.22», "e/1", some 49⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.22», "e/2", some 50⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.22», "e/3/i", some 52⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.22», "e/3/ii", some 53⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.22», "e/4", some 54⟩, rules := [] }],
-    worded := [none, some 0, some 2, some 3, some 4, some 6, some 7, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 18, some 19, some 21, some 22, some 23, some 25, some 26, some 28, some 29, some 30, some 31, some 32, some 33, some 35, some 36, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 46, some 47, some 48, some 49, some 50, some 52, some 53, some 54] }
-
-noncomputable def c_s62_23 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s62.23»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s62.23», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.23», "a", some 0⟩, rules := [{ kind := .procedure, who := "VA", what := "score applicants meeting threshold requirements using criteria", refs := [⟨UsLaw.Cfr.T38.«s62.21», "", none⟩, ⟨UsLaw.Cfr.T38.«s62.22», "", none⟩], quote := "score all applicants that meet" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.23», "b", some 1⟩, rules := [{ kind := .procedure, who := "VA", what := "group applicants within applicable funding priorities", cond := ["funding priorities are set forth in Notice"], quote := "group applicants within the applicable funding" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.23», "c", some 2⟩, rules := [{ kind := .procedure, who := "VA", what := "rank applicants receiving minimum required points from highest to lowest", quote := "rank those applicants who receive at least" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.23», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.23», "d/1", some 4⟩, rules := [{ kind := .procedure, who := "VA", what := "give preference to applicants assisting families transitioning to housing", quote := "give preference to applicants that provide" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.23», "d/2", some 5⟩, rules := [{ kind := .duty, who := "VA", what := "equitably distribute grants across geographic regions to extent practicable", quote := "ensure that supportive services grants are equitably" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.23», "e", some 6⟩, rules := [{ kind := .procedure, who := "VA", what := "fund highest-ranked applicants within priority groups to extent funding available", refs := [⟨UsLaw.Cfr.T38.«s62.23», "d", some 3⟩], quote := "fund the highest-ranked applicants for which" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s62_24 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s62.24»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s62.24», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.24», "a", some 0⟩, rules := [{ kind := .procedure, who := "VA", what := "award up to 55 points for program success", amt := "up to 55 points", quote := "award up to 55 points" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.24», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.24», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.24», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.24», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.24», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.24», "b", some 6⟩, rules := [{ kind := .procedure, who := "VA", what := "award up to 30 points for cost-effectiveness", amt := "up to 30 points", quote := "award up to 30 points" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.24», "b/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.24», "b/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.24», "c", some 9⟩, rules := [{ kind := .procedure, who := "VA", what := "award up to 15 points for compliance with program goals", amt := "up to 15 points", quote := "award up to 15 points" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.24», "c/1", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.24», "c/2", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.24», "c/3", some 12⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s62_25 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s62.25»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s62.25», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.25», "a", some 0⟩, rules := [{ kind := .procedure, who := "VA", what := "score renewal grantee using criteria", cond := ["grantee continues meeting threshold requirements"], refs := [⟨UsLaw.Cfr.T38.«s62.21», "", none⟩, ⟨UsLaw.Cfr.T38.«s62.24», "", none⟩], quote := "score the grantee using the scoring" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.25», "b", some 1⟩, rules := [{ kind := .procedure, who := "VA", what := "rank renewal grantees meeting minimum points highest to lowest", quote := "rank those grantees who receive at" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.25», "c", some 2⟩, rules := [{ kind := .procedure, who := "VA", what := "fund highest-ranked grantees for which funding is available", quote := "fund the highest-ranked grantees for which" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.25», "d", some 3⟩, rules := [{ kind := .power, who := "VA", what := "award non-renewed funds to an applicant or existing grantee", quote := "award any non-renewed funds to" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.25», "d/1", some 4⟩, rules := [{ kind := .procedure, who := "VA", what := "offer non-renewed funds first to highest-scoring proximate applicant or grantee", refs := [⟨UsLaw.Cfr.T38.«s62.25», "d/1", some 4⟩], quote := "first offer to award the non-renewed" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.25», "d/2", some 5⟩, rules := [{ kind := .procedure, who := "VA", what := "offer non-renewed funds successively down rank order if refused", refs := [⟨UsLaw.Cfr.T38.«s62.25», "d/1", some 4⟩], quote := "offer to award the funds to" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s62_30 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s62.30»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s62.30», "a", some 0⟩, rules := [{ kind := .duty, who := "Grantees", what := "provide outreach services to hard-to-reach very low-income veteran families", quote := "provide outreach services and use their" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.30», "b", some 1⟩, rules := [{ kind := .duty, who := "Grantees", what := "maintain active liaison with local VA, state, local, tribal, private agencies", quote := "include active liaison with local VA" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s62_31 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s62.31»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s62.31», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.31», "a", some 0⟩, rules := [{ kind := .duty, who := "Grantees", what := "assess participant functions and monitor case plans", quote := "Performing a careful assessment of participant" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.31», "b", some 1⟩, rules := [{ kind := .duty, who := "Grantees", what := "establish linkages with area agencies and service providers", quote := "Establishing linkages with appropriate agencies and" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.31», "c", some 2⟩, rules := [{ kind := .duty, who := "Grantees", what := "provide referrals and related activities for needed supportive services", quote := "Providing referrals to participants and related" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.31», "d", some 3⟩, rules := [{ kind := .duty, who := "Grantees", what := "decide resource allocation to participants based on need", quote := "Deciding how resources are allocated to" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.31», "e", some 4⟩, rules := [{ kind := .duty, who := "Grantees", what := "educate participants on supportive services availability and rights", quote := "Educating participants on issues, including" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.31», "f", some 5⟩, rules := [{ kind := .duty, who := "Grantees", what := "assist participants in locating, obtaining, and retaining permanent housing", quote := "Assisting participants in locating, obtaining, and" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s62_32 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s62.32»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s62.32», "a", some 0⟩, rules := [{ kind := .duty, who := "Grantees", what := "assist participants in obtaining eligible VA benefits", quote := "assist participants in obtaining any benefits" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.32», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.32», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.32», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.32», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.32», "b", some 5⟩, rules := [{ kind := .prohibition, who := "Grantees", what := "represent participants before VA regarding claims", exc := ["recognized pursuant to 38 U.S.C. 5902"], refs := [⟨UsLaw.Usc.T38.«s5902», "", none⟩], quote := "not permitted to represent participants before" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s62_33 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s62.33»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s62.33», "", none⟩, rules := [{ kind := .duty, who := "Grantees", what := "assist participants to obtain and coordinate other public benefits", refs := [⟨UsLaw.Cfr.T38.«s62.33», "a", some 0⟩, ⟨UsLaw.Cfr.T38.«s62.33», "b", some 6⟩, ⟨UsLaw.Cfr.T38.«s62.33», "c", some 7⟩, ⟨UsLaw.Cfr.T38.«s62.33», "d/1", some 9⟩, ⟨UsLaw.Cfr.T38.«s62.33», "e", some 18⟩, ⟨UsLaw.Cfr.T38.«s62.33», "f", some 19⟩, ⟨UsLaw.Cfr.T38.«s62.33», "g", some 20⟩, ⟨UsLaw.Cfr.T38.«s62.33», "h", some 21⟩, ⟨UsLaw.Cfr.T38.«s62.33», "i", some 27⟩], quote := "Grantees must assist participants to obtain and coordinate" },
-        { kind := .exemption, who := "grantee", what := "not required to obtain coordinate or provide public benefit", cond := ["public benefit not provided by agencies or eligible entity"], quote := "the grantee is not required to obtain, coordinate," },
-        { kind := .permission, who := "Grantees", what := "provide directly to participants specified public benefits", refs := [⟨UsLaw.Cfr.T38.«s62.33», "c", some 7⟩, ⟨UsLaw.Cfr.T38.«s62.33», "d/1", some 9⟩, ⟨UsLaw.Cfr.T38.«s62.33», "e", some 18⟩, ⟨UsLaw.Cfr.T38.«s62.33», "f", some 19⟩, ⟨UsLaw.Cfr.T38.«s62.33», "g", some 20⟩, ⟨UsLaw.Cfr.T38.«s62.33», "h", some 21⟩, ⟨UsLaw.Cfr.T38.«s62.33», "i", some 27⟩], quote := "Grantees may also elect to provide directly" },
-        { kind := .duty, who := "grantees", what := "comply with requirements of a third party provider", when := "directly providing specified public benefits", refs := [⟨UsLaw.Cfr.T38.«s62.33», "c", some 7⟩, ⟨UsLaw.Cfr.T38.«s62.33», "d/1", some 9⟩, ⟨UsLaw.Cfr.T38.«s62.33», "e", some 18⟩, ⟨UsLaw.Cfr.T38.«s62.33», "f", some 19⟩, ⟨UsLaw.Cfr.T38.«s62.33», "g", some 20⟩, ⟨UsLaw.Cfr.T38.«s62.33», "h", some 21⟩, ⟨UsLaw.Cfr.T38.«s62.33», "i", some 27⟩], quote := "grantees must comply with the same requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.33», "a", some 0⟩, rules := [{ kind := .definition, who := "Health care services", what := "health insurance and referrals to governmental or eligible entities", refs := [⟨UsLaw.Cfr.T38.«s62.33», "a/1", some 1⟩, ⟨UsLaw.Cfr.T38.«s62.33», "a/2", some 2⟩], quote := "Health care services, which include" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.33», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.33», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.33», "a/2/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.33», "a/2/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.33», "a/2/iii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.33», "b", some 6⟩, rules := [{ kind := .definition, who := "Daily living services", what := "referral of participant to entity providing daily self-care services", quote := "Daily living services, which may consist of" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.33», "c", some 7⟩, rules := [{ kind := .definition, who := "Personal financial planning services", what := "recommendations regarding finances and achieving budgeting and financial goals", quote := "Personal financial planning services, which include" },
-        { kind := .permission, who := "SSVF funds", what := "pay for credit counseling and household budgeting assistance services", quote := "SSVF funds may pay for credit counseling" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.33», "d/1", some 9⟩, rules := [{ kind := .permission, who := "grantee", what := "provide temporary transportation services directly to participants", cond := ["grantee determines such assistance is necessary"], quote := "grantee may provide temporary transportation services directly" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.33», "d/2", some 10⟩, rules := [{ kind := .permission, who := "applicant or grantee", what := "include vehicle lease costs in supportive services grant application", cond := ["public transportation insufficient", "applicant or grantee agrees to conditions"], refs := [⟨UsLaw.Cfr.T38.«s62.33», "d/2/i", some 11⟩, ⟨UsLaw.Cfr.T38.«s62.33», "d/2/ii", some 12⟩, ⟨UsLaw.Cfr.T38.«s62.33», "d/2/iii", some 13⟩], quote := "costs related to the lease of vehicle(s)" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.33», "d/2/i", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.33», "d/2/ii", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.33», "d/2/iii", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.33», "d/3", some 14⟩, rules := [{ kind := .permission, who := "grantee", what := "make car repair or maintenance payments on participant's behalf", cond := ["payment allows remaining in or obtaining permanent housing"], refs := [⟨UsLaw.Cfr.T38.«s62.33», "d/3/i", some 15⟩, ⟨UsLaw.Cfr.T38.«s62.33», "d/3/ii", some 16⟩, ⟨UsLaw.Cfr.T38.«s62.33», "d/3/iii", some 17⟩], quote := "grantee may make payments on behalf of" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.33», "d/3/i", some 15⟩, rules := [{ kind := .prohibition, who := "grantee", what := "pay over $1200 for car repairs per participant", amt := "$1200 per 3-year period", quote := "may not exceed $1,200 during" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.33», "d/3/ii", some 16⟩, rules := [{ kind := .duty, who := "grantee", what := "pay reasonable car repair payments directly to repairer", quote := "must be paid by the grantee directly" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.33», "d/3/iii", some 17⟩, rules := [{ kind := .permission, who := "Grantees", what := "require participants to share in cost of car repairs", quote := "Grantees may require participants to share in" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.33», "e", some 18⟩, rules := [{ kind := .definition, who := "Income support services", what := "assistance in obtaining other Federal State tribal and local assistance", quote := "Income support services, which may consist of" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.33», "f", some 19⟩, rules := [{ kind := .definition, who := "Fiduciary and representative payee services", what := "acting for participant receiving income and using and saving funds", quote := "Fiduciary and representative payee services, which may" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.33», "g", some 20⟩, rules := [{ kind := .definition, who := "Legal services", what := "legal services assisting participant to obtain retain permanent housing", quote := "Legal services, including court filing fees, to" },
-        { kind := .prohibition, who := "grantee", what := "use SSVF funds to pay court-ordered judgments or fines", refs := [⟨UsLaw.Cfr.T38.«s62.38», "", none⟩], quote := "funds may not be used to pay" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.33», "h", some 21⟩, rules := [{ kind := .definition, who := "Child care", what := "child care for children under 13 or disabled under 18", refs := [⟨UsLaw.Cfr.T38.«s62.33», "h/1", some 22⟩, ⟨UsLaw.Cfr.T38.«s62.33», "h/2", some 23⟩], quote := "Child care for children under the age" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.33», "h/1", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.33», "h/2", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.33», "h/2/i", some 24⟩, rules := [{ kind := .duty, who := "grantee", what := "pay child care payments directly to eligible child care provider", quote := "must be paid by the grantee directly" },
-        { kind := .prohibition, who := "grantee", what := "pay child care exceeding specified duration limits", exc := ["participant is extremely low-income veteran family"], amt := "6 months per 12-month period, 10 months per 2-year period", quote := "cannot exceed a maximum of 6 months" },
-        { kind := .prohibition, who := "grantee", what := "pay child care exceeding 9 months yearly or 12 months biyearly", cond := ["participant is extremely low-income veteran family"], amt := "9 months per 12-month period, 12 months per 2-year period", quote := "cannot exceed 9 months in a 12-month" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.33», "h/2/iii", some 25⟩, rules := [{ kind := .prohibition, who := "grantee", what := "provide child care payments duplicative of another subsidy program", quote := "Payments for child care services cannot be" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.33», "h/2/iv", some 26⟩, rules := [{ kind := .duty, who := "grantee", what := "help participant develop child care payment ability plan", when := "providing payments for child care services", quote := "grantee must help the participant develop a" },
-        { kind := .duty, who := "Grantees", what := "assist participant to implement child care payment plan", quote := "Grantees must assist the participant to implement" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.33», "i", some 27⟩, rules := [{ kind := .definition, who := "Housing counseling", what := "counseling education and outreach relating to stabilizing permanent housing", refs := [⟨UsLaw.Cfr.T38.«s62.33», "i/1", some 28⟩, ⟨UsLaw.Cfr.T38.«s62.33», "i/2", some 29⟩, ⟨UsLaw.Cfr.T38.«s62.33», "i/3", some 30⟩, ⟨UsLaw.Cfr.T38.«s62.33», "i/4", some 31⟩, ⟨UsLaw.Cfr.T38.«s62.33», "i/5", some 32⟩, ⟨UsLaw.Cfr.T38.«s62.33», "i/6", some 33⟩, ⟨UsLaw.Cfr.T38.«s62.33», "i/7", some 34⟩, ⟨UsLaw.Cfr.T38.«s62.33», "i/8", some 35⟩, ⟨UsLaw.Cfr.T38.«s62.33», "i/9", some 36⟩], quote := "Housing counseling, which includes the provision of" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.33», "i/1", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.33», "i/2", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.33», "i/3", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.33», "i/4", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.33», "i/5", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.33», "i/6", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.33», "i/7", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.33», "i/8", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.33», "i/9", some 36⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36] }
-
-noncomputable def c_s62_34 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s62.34»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s62.34», "", none⟩, rules := [{ kind := .permission, who := "Grantees", what := "provide services necessary for maintaining housing stability and independent living", refs := [⟨UsLaw.Cfr.T38.«s62.34», "a", some 0⟩, ⟨UsLaw.Cfr.T38.«s62.34», "b", some 19⟩, ⟨UsLaw.Cfr.T38.«s62.34», "c", some 25⟩, ⟨UsLaw.Cfr.T38.«s62.34», "d", some 32⟩, ⟨UsLaw.Cfr.T38.«s62.34», "e/1", some 39⟩, ⟨UsLaw.Cfr.T38.«s62.34», "f", some 45⟩, ⟨UsLaw.Cfr.T38.«s62.34», "g", some 51⟩], quote := "Grantees may provide the following services which" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.34», "a", some 0⟩, rules := [{ kind := .definition, who := "Rental assistance", what := "payment of rent penalties or fees to maintain or obtain housing", quote := "Rental assistance. Payment of rent, penalties or" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.34», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "participant", what := "receive rental assistance exceeding 6 months yearly or 10 months biyearly", exc := ["extremely low-income veteran family"], amt := "6 months per 12-month period, 10 months per 2-year period", quote := "cannot receive rental assistance for more than" },
-        { kind := .prohibition, who := "participant", what := "receive rental assistance exceeding 9 months yearly or 12 months biyearly", cond := ["extremely low-income veteran family"], amt := "9 months per 12-month period, 12 months per 2-year period", quote := "payments for rent cannot exceed 9 months" },
-        { kind := .effect, who := "rental assistance", what := "may be for current rent, arrears, penalties, or lease fees", quote := "rental assistance may be for rental payments" },
-        { kind := .prohibition, who := "grantee", what := "provide rental assistance", exc := ["payment directly allows remaining in or obtaining permanent housing"], quote := "rental assistance may only be provided if" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.34», "a/2", some 2⟩, rules := [{ kind := .duty, who := "grantee", what := "pay rental assistance directly to third party owed rent", quote := "Rental assistance must be paid by the grantee" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.34», "a/3", some 3⟩, rules := [{ kind := .duty, who := "grantee", what := "help participant develop reasonable future rent payment plan", when := "providing rental assistance", quote := "grantee must help the participant develop a" },
-        { kind := .duty, who := "Grantees", what := "assist participant to implement rent payment plan", quote := "Grantees must assist the participant to implement" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.34», "a/4", some 4⟩, rules := [{ kind := .duty, who := "grantee", what := "ensure rental assistance complies with rent reasonableness standard", refs := [⟨UsLaw.Cfr.T38.«s62.34», "a/4/i", some 5⟩, ⟨UsLaw.Cfr.T38.«s62.34», "a/4/ii", some 6⟩], quote := "rental assistance paid by a grantee must" },
-        { kind := .definition, who := "Rent reasonableness", what := "total unit rent reasonable relative to comparable unassisted units", quote := "“Rent reasonableness” means the total rent charged" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.34», "a/4/i", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.34», "a/4/ii", some 6⟩, rules := [{ kind := .duty, who := "grantee", what := "determine that participant penalties or fees are reasonable", when := "prior to paying penalties or fees as rental assistance", quote := "grantee must determine that such penalties or" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.34», "a/5", some 7⟩, rules := [{ kind := .duty, who := "grantee", what := "calculate shared housing rent based on private bedroom size ratio", quote := "rent charged for a participant must be" },
-        { kind := .duty, who := "grantee", what := "ensure participation in shared housing arrangements is voluntary", quote := "Participation in shared housing arrangements must be" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.34», "a/6", some 8⟩, rules := [{ kind := .prohibition, who := "grantee", what := "provide rental assistance duplicative of Federal housing subsidy program", quote := "Rental assistance payments cannot be provided on" },
-        { kind := .permission, who := "grantee", what := "provide rental assistance alongside State and local subsidies", cond := ["total subsidy received does not exceed the rent"], quote := "payments may be provided even though the" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.34», "a/7", some 9⟩, rules := [{ kind := .permission, who := "Grantees", what := "require participants to share in cost of rent", quote := "Grantees may require participants to share in" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.34», "a/8", some 10⟩, rules := [{ kind := .right, who := "eligible families", what := "eligible to receive a rental subsidy", cond := ["meeting criteria of § 62.11"], refs := [⟨UsLaw.Cfr.T38.«s62.11», "", none⟩, ⟨UsLaw.Cfr.T38.«s62.34», "a/8/i", some 11⟩, ⟨UsLaw.Cfr.T38.«s62.34», "a/8/ii", some 12⟩, ⟨UsLaw.Cfr.T38.«s62.34», "a/8/iii", some 13⟩, ⟨UsLaw.Cfr.T38.«s62.34», "a/8/iv", some 14⟩, ⟨UsLaw.Cfr.T38.«s62.34», "a/8/v", some 15⟩, ⟨UsLaw.Cfr.T38.«s62.34», "a/8/vi", some 16⟩, ⟨UsLaw.Cfr.T38.«s62.34», "a/8/vii", some 17⟩, ⟨UsLaw.Cfr.T38.«s62.34», "a/8/viii", some 18⟩], quote := "may be eligible to receive a rental" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.34», "a/8/i", some 11⟩, rules := [{ kind := .effect, who := "rental subsidy", what := "lasts for a 2-year period without recertification", quote := "For a 2-year period without recertification" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.34», "a/8/ii", some 12⟩, rules := [{ kind := .duty, who := "VA", what := "publish applicable counties for rental subsidy annually in Federal Register", quote := "applicable counties will be published annually in" },
-        { kind := .effect, who := "family", what := "must live in published applicable county to receive rental subsidy", quote := "family must live in one of these" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.34», "a/8/iii", some 13⟩, rules := [{ kind := .effect, who := "rental subsidy", what := "maximum is 50 percent of reasonable rent", amt := "50% of reasonable rent", refs := [⟨UsLaw.Cfr.T38.«s62.34», "a/4", some 4⟩], quote := "maximum amount of this rental subsidy is" },
-        { kind := .duty, who := "Grantees", what := "collaborate with local Continuum of Care to determine subsidy amounts", refs := [⟨UsLaw.Cfr.T24.«s578.3», "", none⟩], quote := "Grantees must collaborate with their local Continuum" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.34», "a/8/iv", some 14⟩, rules := [{ kind := .duty, who := "Grantees", what := "provide CoC letter of support to SSVF Program Office", when := "requesting VA approval of rental subsidy", quote := "Grantees must provide a letter of support" },
-        { kind := .duty, who := "SSVF Program Office", what := "approve all subsidy requests before subsidy is used", quote := "SSVF Program Office must approve all subsidy" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.34», "a/8/v", some 15⟩, rules := [{ kind := .right, who := "Very low-income veteran families", what := "receive rental subsidy for 2 years minus previous rental assistance months", amt := "2 years minus rental assistance months", refs := [⟨UsLaw.Cfr.T38.«s62.34», "a/1", some 1⟩], quote := "Very low-income veteran families may receive this" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.34», "a/8/vi", some 16⟩, rules := [{ kind := .right, who := "Extremely low-income veteran families", what := "receive rental subsidy for up to 2 years following rental assistance", amt := "up to 2-year period", refs := [⟨UsLaw.Cfr.T38.«s62.34», "a/1", some 1⟩], quote := "Extremely low-income veteran families may receive this" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.34», "a/8/vii", some 17⟩, rules := [{ kind := .prohibition, who := "grantee", what := "pay monthly rental payments exceeding total amount of rent", quote := "cannot be more than the total amount" },
-        { kind := .duty, who := "grantee", what := "conform rental subsidy payment to specified requirements", refs := [⟨UsLaw.Cfr.T38.«s62.34», "a/2", some 2⟩, ⟨UsLaw.Cfr.T38.«s62.34», "a/3", some 3⟩, ⟨UsLaw.Cfr.T38.«s62.34», "a/4", some 4⟩, ⟨UsLaw.Cfr.T38.«s62.34», "a/5", some 7⟩, ⟨UsLaw.Cfr.T38.«s62.34», "a/6", some 8⟩, ⟨UsLaw.Cfr.T38.«s62.34», "a/7", some 9⟩], quote := "Payment of this subsidy by a grantee" },
-        { kind := .effect, who := "rental subsidy amount", what := "does not change for veteran family in second year", quote := "rental subsidy amount will not change for" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.34», "a/8/viii", some 18⟩, rules := [{ kind := .exemption, who := "veteran family", what := "exempt from recertification as very low-income during initial 2-year period", refs := [⟨UsLaw.Cfr.T38.«s62.36», "a", some 0⟩], quote := "veteran family will not need to be" },
-        { kind := .duty, who := "family", what := "recertify every two years after initial two-year period", when := "continuing to receive rental payments", quote := "would require recertification at that time and" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.34», "b", some 19⟩, rules := [{ kind := .definition, who := "Utility-fee payment assistance", what := "payment of utility fees to remain in or obtain housing", quote := "Utility-fee payment assistance. Payment of utility fees" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.34», "b/1", some 20⟩, rules := [{ kind := .prohibition, who := "participant", what := "receive utility payments exceeding 6 months yearly or 10 months biyearly", exc := ["extremely low-income veteran family"], amt := "6 months per 12-month period, 10 months per 2-year period", quote := "cannot receive payments for utilities for more" },
-        { kind := .prohibition, who := "participant", what := "receive utility payments exceeding 9 months yearly or 12 months biyearly", cond := ["extremely low-income veteran family"], amt := "9 months per 12-month period, 12 months per 2-year period", quote := "payments for utilities cannot exceed 9 months" },
-        { kind := .effect, who := "utility payment assistance", what := "may be for current payments or arrears that maintain or obtain housing", quote := "payment for utilities may be for utility" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.34», "b/2", some 21⟩, rules := [{ kind := .duty, who := "grantee", what := "pay utility payments directly to a utility company", quote := "Payments for utilities must be paid by" },
-        { kind := .prohibition, who := "grantee", what := "pay utility payments", exc := ["household has utility account or proof of payment responsibility"], quote := "Payments for utilities only will be available" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.34», "b/3", some 22⟩, rules := [{ kind := .duty, who := "grantee", what := "help participant develop future utility payment plan", when := "providing utility payments", quote := "grantee must help the participant develop a" },
-        { kind := .duty, who := "Grantees", what := "assist participant to implement utility payment plan", quote := "Grantees must assist the participant to implement" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.34», "b/4", some 23⟩, rules := [{ kind := .prohibition, who := "grantee", what := "provide utility payments duplicative of another government program", quote := "Payments for utilities cannot be provided on" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.34», "b/5", some 24⟩, rules := [{ kind := .permission, who := "Grantees", what := "require participants to share in cost of utility payments", quote := "Grantees may require participants to share in" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.34», "c", some 25⟩, rules := [{ kind := .definition, who := "Deposits", what := "payment of security or utility deposits to maintain or obtain housing", quote := "Deposits. Payment of security deposits or utility" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.34», "c/1", some 26⟩, rules := [{ kind := .prohibition, who := "participant", what := "receive security deposit assistance more than once per 2-year period", amt := "1 time per 2-year period", quote := "maximum of one time in every 2-year" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.34», "c/2", some 27⟩, rules := [{ kind := .prohibition, who := "participant", what := "receive utility deposit assistance more than once per 2-year period", amt := "1 time per 2-year period", quote := "maximum of one time in every 2-year" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.34», "c/3", some 28⟩, rules := [{ kind := .duty, who := "grantee", what := "pay security or utility deposits directly to owed third party", quote := "must be paid by the grantee directly" },
-        { kind := .prohibition, who := "grantee", what := "pay security or utility deposit", exc := ["payment allows participant to remain in or obtain housing"], quote := "payment of such deposit must allow the" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.34», "c/4", some 29⟩, rules := [{ kind := .duty, who := "grantee", what := "help participant develop future housing stability plan", when := "providing deposit payment", quote := "grantee must help the participant develop a" },
-        { kind := .duty, who := "Grantees", what := "assist participant to implement housing stability plan", quote := "Grantees must assist the participant to implement" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.34», "c/5", some 30⟩, rules := [{ kind := .permission, who := "grantee", what := "provide deposits covering period of other housing subsidy", cond := ["deposits cover separate cost types"], quote := "Security deposits and utility deposits covering the" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.34», "c/6", some 31⟩, rules := [{ kind := .permission, who := "Grantees", what := "require participants to share in cost of deposits", quote := "Grantees may require participants to share in" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.34», "d", some 32⟩, rules := [{ kind := .definition, who := "Moving costs", what := "payment of moving costs to help participant obtain permanent housing", quote := "Moving costs. Payment of moving costs to" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.34», "d/1", some 33⟩, rules := [{ kind := .prohibition, who := "participant", what := "receive moving costs assistance more than once per 3-year period", amt := "1 time per 3-year period", quote := "maximum of one time in every 3-year" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.34», "d/2", some 34⟩, rules := [{ kind := .duty, who := "grantee", what := "pay moving costs assistance directly to a third party", quote := "Moving costs assistance must be paid by" },
-        { kind := .definition, who := "Moving costs assistance", what := "reasonable moving costs including short-term storage fees up to 3 months", quote := "Moving costs assistance includes reasonable moving costs" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.34», "d/3", some 35⟩, rules := [{ kind := .duty, who := "grantee", what := "help participant develop future housing stability plan", when := "providing moving costs assistance", quote := "grantee must help the participant develop a" },
-        { kind := .duty, who := "Grantees", what := "assist participant to implement housing stability plan", quote := "Grantees must assist the participant to implement" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.34», "d/4", some 36⟩, rules := [{ kind := .prohibition, who := "grantee", what := "provide moving costs assistance duplicative of another program", quote := "Moving costs assistance payments cannot be provided" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.34», "d/5", some 37⟩, rules := [{ kind := .permission, who := "Grantees", what := "require participants to share in cost of moving", quote := "Grantees may require participants to share in" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.34», "e/1", some 39⟩, rules := [{ kind := .permission, who := "grantee", what := "provide items necessary for life or safety temporarily | to: participant in emergency situation", quote := "grantee may provide to a participant items" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.34», "e/2", some 40⟩, rules := [{ kind := .permission, who := "grantee", what := "pay directly to third party up to $1800 per participant", amt := "$1800 per 2-year period", refs := [⟨UsLaw.Cfr.T38.«s62.34», "e/2/i", some 41⟩, ⟨UsLaw.Cfr.T38.«s62.34», "e/2/ii", some 42⟩, ⟨UsLaw.Cfr.T38.«s62.34», "e/2/iii", some 43⟩], quote := "grantee may pay directly to a third" },
-        { kind := .effect, who := "third party expense payment cap", what := "adjusted annually based on CPI-U", quote := "cap will be adjusted annually based on" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.34», "e/2/i", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.34», "e/2/ii", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.34», "e/2/iii", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.34», "e/3", some 44⟩, rules := [{ kind := .permission, who := "grantee", what := "pay reasonable broker fee directly to third party identifying permanent housing", quote := "grantee may pay directly to a third" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.34», "f", some 45⟩, rules := [{ kind := .permission, who := "grantee", what := "place participant in emergency housing", cond := ["permanent housing shelter beds and transitional housing unavailable", "subsequent rental identified"], refs := [⟨UsLaw.Cfr.T38.«s62.34», "f/1", some 46⟩, ⟨UsLaw.Cfr.T38.«s62.34», "f/2", some 47⟩, ⟨UsLaw.Cfr.T38.«s62.34», "f/3", some 48⟩, ⟨UsLaw.Cfr.T38.«s62.34», "f/4", some 49⟩, ⟨UsLaw.Cfr.T38.«s62.34», "f/5", some 50⟩], quote := "grantee may place a participant in emergency" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.34», "f/1", some 46⟩, rules := [{ kind := .prohibition, who := "grantee", what := "place single veteran in emergency housing exceeding 72 hours", exc := ["grantee certifies shelter beds and transitional housing unavailable"], amt := "72 hours", quote := "single veteran may not exceed 72" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.34», "f/2", some 47⟩, rules := [{ kind := .prohibition, who := "grantee", what := "place veteran and spouse with dependent in emergency housing over 60 days", amt := "60 days", quote := "veteran and his or her spouse with" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.34», "f/3", some 48⟩, rules := [{ kind := .prohibition, who := "grantee", what := "place participant in emergency housing more than once per 2-year period", amt := "1 time per 2-year period", quote := "placed in emergency housing only once during" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.34», "f/4", some 49⟩, rules := [{ kind := .duty, who := "grantee", what := "ensure permanent housing will be available before emergency housing placement ends", quote := "Permanent housing will be available before the" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.34», "f/5", some 50⟩, rules := [{ kind := .duty, who := "grantee", what := "ensure cost of emergency housing is reasonable", quote := "cost of the emergency housing must be" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.34», "g", some 51⟩, rules := [{ kind := .permission, who := "Applicants and grantees", what := "propose additional services in grant applications or written modification requests", refs := [⟨UsLaw.Cfr.T38.«s62.60», "", none⟩], quote := "Applicants may propose additional services in their" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51] }
-
-noncomputable def c_s62_35 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s62.35»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s62.35», "a", some 0⟩, rules := [{ kind := .effect, who := "participant", what := "retains designation as extremely low-income veteran family", cond := ["continues meeting other eligibility requirements"], quote := "will retain that designation as long" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.35», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.35», "b/1/i", some 3⟩, rules := [{ kind := .permission, who := "grantee", what := "provide supportive services to participant under § 62.11(c)", when := "until participant commences receipt of adequate housing", refs := [⟨UsLaw.Cfr.T38.«s62.11», "c", some 8⟩], quote := "may provide supportive services to a" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.35», "b/1/ii", some 4⟩, rules := [{ kind := .permission, who := "grantee", what := "provide supportive services to participant under § 62.11(c)", when := "until 90 days from exit date", refs := [⟨UsLaw.Cfr.T38.«s62.11», "c", some 8⟩], quote := "Ninety days from the date the" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.35», "b/2", some 5⟩, rules := [{ kind := .duty, who := "grantee", what := "design supportive services to support participant's housing choice", scope := "participants under § 62.11(c)", refs := [⟨UsLaw.Cfr.T38.«s62.11», "c", some 8⟩], quote := "must be designed to support the" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.35», "c", some 6⟩, rules := [{ kind := .duty, who := "grantee", what := "continue supportive services for grace period up to 1 year", cond := ["veteran becomes absent or dies"], amt := "max 1 year", refs := [⟨UsLaw.Cfr.T38.«s62.35», "a", some 0⟩, ⟨UsLaw.Cfr.T38.«s62.35», "b/1", some 2⟩, ⟨UsLaw.Cfr.T38.«s62.35», "b/2", some 5⟩], quote := "supportive services must continue for a" },
-        { kind := .duty, who := "grantee", what := "notify veteran's family member of grace period duration", quote := "must notify the veteran's family member(s)" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.35», "d", some 7⟩, rules := [{ kind := .duty, who := "grantee", what := "provide participant information on other programs or resources", cond := ["participant becomes ineligible under this section"], quote := "must provide the participant with information" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.35», "e", some 8⟩, rules := [{ kind := .permission, who := "household", what := "receive additional assistance if fleeing domestic violence", refs := [⟨UsLaw.Cfr.T38.«s62.34», "", none⟩], quote := "may receive additional assistance if it" },
-        { kind := .effect, who := "receipt of assistance", what := "resets tolling period for support limitations under § 62.34", refs := [⟨UsLaw.Cfr.T38.«s62.34», "", none⟩], quote := "resets the tolling period for the" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s62_36 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s62.36»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s62.36», "a", some 0⟩, rules := [{ kind := .duty, who := "grantee", what := "verify and document participant's eligibility before services", refs := [⟨UsLaw.Cfr.T38.«s62.11», "", none⟩], quote := "must verify and document each participant's" },
-        { kind := .duty, who := "grantee", what := "recertify participant eligibility at least once every 3 months", when := "every 3 months", quote := "must recertify the participant's eligibility as" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.36», "b", some 1⟩, rules := [{ kind := .duty, who := "grantee", what := "maintain confidentiality of participant records", quote := "must maintain the confidentiality of records" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.36», "b/1", some 2⟩, rules := [{ kind := .duty, who := "grantee", what := "ensure confidentiality of records of individuals provided services", scope := "family violence prevention or treatment", refs := [⟨UsLaw.Cfr.T38.«s62.36», "b", some 1⟩], quote := "Records pertaining to any individual provided" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.36», "b/2", some 3⟩, rules := [{ kind := .duty, who := "grantee", what := "ensure confidentiality of address where services are provided", scope := "family violence prevention or treatment", refs := [⟨UsLaw.Cfr.T38.«s62.36», "b", some 1⟩], quote := "The address or location where the" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.36», "c/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.36», "c/1/i", some 6⟩, rules := [{ kind := .duty, who := "grantee", what := "notify participant supportive services are paid by VA", when := "prior to initially providing services", quote := "The supportive services are being paid" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.36», "c/1/ii", some 7⟩, rules := [{ kind := .duty, who := "grantee", what := "notify participant of supportive services available through program", when := "prior to initially providing services", quote := "The supportive services available to the" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.36», "c/1/iii", some 8⟩, rules := [{ kind := .duty, who := "grantee", what := "notify participant of conditions or restrictions on services", when := "prior to initially providing services", quote := "Any conditions or restrictions on the" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.36», "c/2", some 9⟩, rules := [{ kind := .duty, who := "grantee", what := "provide participant satisfaction survey within 30 days pending exit", when := "within 30 days of pending exit", quote := "must provide each participant with a" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.36», "d", some 10⟩, rules := [{ kind := .duty, who := "grantee", what := "regularly assess grant fund use with other funds", quote := "must regularly assess how supportive services" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.36», "e", some 11⟩, rules := [{ kind := .duty, who := "grantee", what := "administer grant per part, agreement, and applicable laws", quote := "must ensure that supportive services grants" },
-        { kind := .duty, who := "grantee", what := "ensure subcontractors comply with this part", quote := "responsible for ensuring that any subcontractors" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.36», "f/1", some 13⟩, rules := [{ kind := .duty, who := "grantee", what := "conduct habitability inspections for participants moving into units", exc := ["alternative inspection method is used"], when := "within 3 working days", refs := [⟨UsLaw.Cfr.T38.«s62.34», "", none⟩, ⟨UsLaw.Cfr.T38.«s62.36», "f/2", some 14⟩], quote := "required to conduct initial and any" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.36», "f/2", some 14⟩, rules := [{ kind := .effect, who := "property inspection", what := "is valid under paragraph (f)", cond := ["meets federal, state, local program standards", "certified as protective if non-federal", "met quality/safety", "within past 2 years"], when := "within past 2 years", refs := [⟨UsLaw.Cfr.T38.«s62.36», "f/1", some 13⟩], quote := "An inspection of a property will" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.36», "f/2/i", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.36», "f/2/ii", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.36», "f/2/iii", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.36», "f/2/iv", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.36», "g", some 19⟩, rules := [{ kind := .duty, who := "grantee", what := "participate in Continuum of Care coordinated assessment system", refs := [⟨UsLaw.Usc.T42.«s11302», "", none⟩], quote := "must participate in the development, implementation," }] }],
-    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s62_37 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s62.37»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s62.37», "", none⟩, rules := [{ kind := .prohibition, who := "grantee", what := "charge fee to very low-income veteran families", quote := "must not charge a fee to" }] }],
-    worded := [none] }
-
-noncomputable def c_s62_38 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s62.38»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s62.38», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.38», "a", some 0⟩, rules := [{ kind := .prohibition, who := "grantee", what := "use grant funds for mortgage or homeowner refinancing costs", quote := "Mortgage costs or costs needed by" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.38», "b", some 1⟩, rules := [{ kind := .prohibition, who := "grantee", what := "use grant funds for building construction or rehabilitation", quote := "Construction or rehabilitation of buildings." }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.38», "c", some 2⟩, rules := [{ kind := .prohibition, who := "grantee", what := "use grant funds for home care or daily living aides", quote := "Home care and home health aides" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.38», "d", some 3⟩, rules := [{ kind := .prohibition, who := "grantee", what := "use grant funds for credit cards or consumer debt", quote := "Credit card bills or other consumer" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.38», "e", some 4⟩, rules := [{ kind := .prohibition, who := "grantee", what := "use grant funds for medical, dental, or medicines", quote := "Medical or dental care and medicines." }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.38», "f", some 5⟩, rules := [{ kind := .prohibition, who := "grantee", what := "use grant funds for direct cash assistance", quote := "Direct cash assistance to participants." }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.38», "g", some 6⟩, rules := [{ kind := .prohibition, who := "grantee", what := "use grant funds for court judgments or fines", exc := ["supported under § 62.34(a)(1)"], refs := [⟨UsLaw.Cfr.T38.«s62.34», "a/1", some 1⟩], quote := "Court-ordered judgments or fines, except for" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.38», "h", some 7⟩, rules := [{ kind := .prohibition, who := "grantee", what := "use grant funds for pet care", quote := "Pet care." }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.38», "h/i", some 8⟩, rules := [{ kind := .prohibition, who := "grantee", what := "use grant funds for entertainment activities", quote := "Entertainment activities." }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s62_40 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s62.40»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s62.40», "", none⟩, rules := [{ kind := .duty, who := "VA", what := "publish Notice of Fund Availability in Federal Register", when := "funds are available for grants", refs := [⟨UsLaw.Cfr.T38.«s62.40», "a", some 0⟩, ⟨UsLaw.Cfr.T38.«s62.40», "b", some 1⟩, ⟨UsLaw.Cfr.T38.«s62.40», "c", some 2⟩, ⟨UsLaw.Cfr.T38.«s62.40», "d", some 3⟩, ⟨UsLaw.Cfr.T38.«s62.40», "e", some 4⟩, ⟨UsLaw.Cfr.T38.«s62.40», "f", some 5⟩, ⟨UsLaw.Cfr.T38.«s62.40», "g", some 6⟩, ⟨UsLaw.Cfr.T38.«s62.40», "h", some 7⟩, ⟨UsLaw.Cfr.T38.«s62.40», "h/i", some 8⟩], quote := "VA will publish a Notice of" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.40», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.40», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.40», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.40», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.40», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.40», "f", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.40», "g", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.40», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.40», "h/i", some 8⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s62_50 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s62.50»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s62.50», "a", some 0⟩, rules := [{ kind := .duty, who := "VA", what := "draft grant agreement after applicant selection", refs := [⟨UsLaw.Cfr.T38.«s62.23», "", none⟩], quote := "VA will draft a supportive services" },
-        { kind := .duty, who := "VA", what := "obligate grant funds upon execution of grant agreement", cond := ["funding is available"], quote := "VA will obligate supportive services grant" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.50», "a/1", some 1⟩, rules := [{ kind := .duty, who := "grantee", what := "operate program per this part and application", quote := "Operate the program in accordance with" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.50», "a/2", some 2⟩, rules := [{ kind := .duty, who := "grantee", what := "comply with additional terms and conditions established by VA", quote := "Comply with such other terms and" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.50», "a/3", some 3⟩, rules := [{ kind := .duty, who := "grantee", what := "provide additional information deemed appropriate by VA", quote := "Provide such additional information as deemed" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.50», "b", some 4⟩, rules := [{ kind := .duty, who := "VA", what := "draft agreement and obligate funds upon renewal selection", refs := [⟨UsLaw.Cfr.T38.«s62.25», "", none⟩, ⟨UsLaw.Cfr.T38.«s62.50», "a", some 0⟩], quote := "VA will draft a supportive services" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.50», "c", some 5⟩, rules := [{ kind := .prohibition, who := "anyone", what := "use funds to replace previously used or designated funds", quote := "No funds provided under this part" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s62_51 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s62.51»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s62.51», "", none⟩, rules := [{ kind := .effect, who := "grantee payment", what := "must follow timeframes and manner in Notice of Fund Availability", quote := "Grantees are to be paid in" }] }],
-    worded := [none] }
-
-noncomputable def c_s62_60 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s62.60»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s62.60», "a", some 0⟩, rules := [{ kind := .duty, who := "grantee", what := "submit written request to VA to modify grant", cond := ["proposed significant change alters program"], quote := "must submit to VA a written request" },
-        { kind := .duty, who := "VA", what := "issue written amendment to grant agreement upon approval", cond := ["VA approves significant change"], quote := "VA will issue a written amendment" },
-        { kind := .duty, who := "grantee", what := "obtain VA approval prior to implementing significant change", quote := "must receive VA's approval prior to" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.60», "a/1", some 1⟩, rules := [{ kind := .effect, who := "VA approval of changes", what := "is contingent on amended application retaining sufficient ranking", quote := "approval of changes is contingent upon" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.60», "a/2", some 2⟩, rules := [{ kind := .duty, who := "grantee", what := "include description of revised fund use in modification request", quote := "Each supportive services grant modification request" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.60», "b", some 3⟩, rules := [{ kind := .power, who := "VA", what := "require grantee submit Corrective Action Plan for approval", cond := ["quarterly expenditures or activities vary from agreement"], quote := "VA may require that the grantee" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.60», "b/1", some 4⟩, rules := [{ kind := .duty, who := "grantee", what := "identify variance source, describe reasons, and provide timetable", scope := "Corrective Action Plan", refs := [⟨UsLaw.Cfr.T38.«s62.60», "b", some 3⟩], quote := "CAP must identify the expenditure or" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.60», "b/2", some 5⟩, rules := [{ kind := .duty, who := "VA", what := "send letter approving or disapproving CAP after receipt", refs := [⟨UsLaw.Cfr.T38.«s62.60», "b", some 3⟩], quote := "VA will send a letter to" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.60», "c", some 6⟩, rules := [{ kind := .duty, who := "grantee", what := "inform VA in writing of key personnel and address changes", when := "within 30 days of change", amt := "30 days", quote := "must inform VA in writing of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s62_61 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s62.61»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s62.61», "", none⟩, rules := [{ kind := .power, who := "VA", what := "select applicant for funding if excluded by procedural error", cond := ["funds available", "no material change in info"], quote := "VA may select that applicant for" },
-        { kind := .exemption, who := "applicant", what := "applicant need not submit new application", scope := "funding after procedural error", quote := "A new application will not be" }] }],
-    worded := [none] }
-
-noncomputable def c_s62_62 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s62.62»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s62.62», "a", some 0⟩, rules := [{ kind := .effect, who := "faith-based organization", what := "is eligible on same basis to participate", quote := "Organizations that are faith-based are eligible," },
-        { kind := .duty, who := "VA", what := "make financial assistance decisions on merit without political interference", quote := "Decisions about awards of Federal financial" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.62», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.62», "b/1/i", some 3⟩, rules := [{ kind := .prohibition, who := "organization", what := "use direct financial assistance for explicitly religious activities", quote := "No organization may use direct financial" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.62», "b/1/ii", some 4⟩, rules := [{ kind := .prohibition, who := "organization", what := "use direct assistance for equipment/supplies for religious activities", quote := "Equipment or supplies to be used" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.62», "b/2", some 5⟩, rules := [{ kind := .definition, who := "indirect Federal financial assistance", what := "assistance received wholly via beneficiary's independent private choice", quote := "“indirect Federal financial assistance” means Federal" },
-        { kind := .definition, who := "direct Federal financial assistance", what := "assistance received by government-selected or pass-through entity", refs := [⟨UsLaw.Cfr.T38.«s50.1», "d", some 5⟩], quote := "“Direct Federal financial assistance” means Federal" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.62», "c", some 6⟩, rules := [{ kind := .duty, who := "organization", what := "offer religious activities separately from direct VA-funded programs", quote := "must offer those services separately in" },
-        { kind := .effect, who := "beneficiary participation", what := "in explicitly religious activities must be voluntary", quote := "explicitly religious activities must be voluntary" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.62», "d", some 7⟩, rules := [{ kind := .effect, who := "faith-based organization", what := "retains independence and authority over mission and governance", quote := "will retain its independence from Federal," }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.62», "e", some 8⟩, rules := [{ kind := .prohibition, who := "organization", what := "discriminate against beneficiary based on religion or religious practice", quote := "shall not, in providing direct" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.62», "f", some 9⟩, rules := [{ kind := .effect, who := "commingled State or local funds", what := "subject this entire provision to commingled funds", cond := ["voluntary local/State funds are commingled"], quote := "provision applies to all of the" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.62», "g", some 10⟩, rules := [{ kind := .exemption, who := "faith-based organization", what := "religious activity restrictions do not apply to indirect assistance", refs := [⟨UsLaw.Cfr.T38.«s62.62», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T38.«s62.62», "b/1/ii", some 4⟩], quote := "restrictions on explicitly religious activities set" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s62_63 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s62.63»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s62.63», "a", some 0⟩, rules := [{ kind := .right, who := "VA", what := "visit grantee locations to review accomplishments and systems", when := "at all reasonable times", quote := "VA has the right, at all" },
-        { kind := .power, who := "VA", what := "conduct inspections of program locations and records", when := "as deemed necessary", quote := "VA may conduct inspections of all" },
-        { kind := .permission, who := "VA", what := "accompany grantee during service delivery away from business", cond := ["participant consents for home visit"], quote := "VA may accompany the grantee." },
-        { kind := .duty, who := "grantee", what := "provide reasonable facilities and assistance for VA visits", quote := "grantee must provide, and must require" },
-        { kind := .duty, who := "VA", what := "perform visits and evaluations without unduly delaying services", quote := "All visits and evaluations will be" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.63», "b", some 1⟩, rules := [{ kind := .effect, who := "inspect authority", what := "carries no authority over management or control", quote := "authority to inspect carries with it" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s62_70 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s62.70»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s62.70», "a", some 0⟩, rules := [{ kind := .duty, who := "grantee", what := "comply with 2 CFR part 200 requirements", quote := "must comply with applicable requirements of" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.70», "b", some 1⟩, rules := [{ kind := .duty, who := "grantee", what := "use financial management system meeting 2 CFR 200", quote := "must use a financial management system" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.70», "c", some 2⟩, rules := [{ kind := .effect, who := "grant payment", what := "payable only for allowable, allocable, and reasonable costs", quote := "Payment up to the amount specified" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.70», "d", some 3⟩, rules := [{ kind := .effect, who := "grantee", what := "is subject to 38 CFR Part 49", quote := "Grantees are subject to the Uniform" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.70», "e", some 4⟩, rules := [{ kind := .effect, who := "administrative costs", what := "must not exceed 10 percent of grant", amt := "max 10 percent", quote := "must not exceed 10 percent of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s62_71 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s62.71»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s62.71», "a", some 0⟩, rules := [{ kind := .power, who := "VA", what := "require grantees to provide reports, answers, or surveys", quote := "VA may require grantees to provide," }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.71», "b", some 1⟩, rules := [{ kind := .duty, who := "grantee", what := "report expenditure or activity deviations to VA quarterly", when := "quarterly", quote := "grantees must report the deviation to" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.71», "c", some 2⟩, rules := [{ kind := .duty, who := "grantee", what := "submit annual compliance and effectiveness report to VA", when := "at least once per year", quote := "each grantee must submit to VA" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.71», "d", some 3⟩, rules := [{ kind := .duty, who := "grantee", what := "relate financial data to performance and develop unit costs", quote := "Grantees must relate financial data to" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.71», "e", some 4⟩, rules := [{ kind := .duty, who := "grantee", what := "cite grant number on all pages and submit timely", quote := "All pages of the reports must" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.71», "f", some 5⟩, rules := [{ kind := .duty, who := "grantee", what := "provide VA consent to publish non-confidential report info", quote := "must provide VA with consent to" },
-        { kind := .duty, who := "grantee", what := "clearly mark confidential participant information", quote := "Grantees shall clearly mark information that" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s62_72 : Coverage :=
-  { sec := UsLaw.Cfr.T38.«s62.72»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s62.72», "", none⟩, rules := [{ kind := .duty, who := "grantee", what := "maintain records documenting compliance for at least 3 years", when := "at least 3 years", amt := "3 years", quote := "ensure that records are maintained for" },
-        { kind := .duty, who := "grantee", what := "produce compliance records at VA's request", quote := "Grantees must produce such records at" }] }],
-    worded := [none] }
 
 noncomputable def c_s62_73 : Coverage :=
   { sec := UsLaw.Cfr.T38.«s62.73»,
@@ -1340,6 +128,72 @@ noncomputable def c_s63_3 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T38.«s63.3», "b/3", some 6⟩, rules := [{ kind := .duty, who := "VA", what := "give third priority to all other veterans", quote := "All other veterans." }] },
       { loc := ⟨UsLaw.Cfr.T38.«s63.3», "c", some 7⟩, rules := [{ kind := .duty, who := "VA", what := "refer veteran to non-VA provider after determining eligibility", quote := "VA will refer a veteran to" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s7_2 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s7.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s7.2», "a", some 0⟩, rules := [{ kind := .permission, who := "VA", what := "accept CO or higher-ranking officer signed statement as service certification", quote := "statement over the signature of the Commanding" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s7.2», "b", some 1⟩, rules := [{ kind := .permission, who := "custodian of service record", what := "certify application", cond := ["insured is unavailable because of service"], quote := "application may be certified by the person" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s7.2», "c", some 2⟩, rules := [{ kind := .duty, who := "VA", what := "obtain military service evidence from service department", cond := ["application submitted by insured's designee or beneficiary"], quote := "Department of Veterans Affairs will obtain from" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s7_3 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s7.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s7.3», "a", some 0⟩, rules := [{ kind := .effect, who := "policy", what := "policy remains eligible for protection", cond := ["provision limits non-primary death benefit", "otherwise eligible for protection"], quote := "will not, because of such provision" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s7.3», "b", some 1⟩, rules := [{ kind := .permission, who := "annuity contract", what := "be included within provisions of Act", cond := ["provides substantial death benefit", "otherwise eligible"], quote := "may be included within the provisions" },
+        { kind := .prohibition, who := "group insurance", what := "not be included under the Act", exc := ["separate contract is completely released"], quote := "Group insurance will not be included" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s7.3», "c", some 2⟩, rules := [{ kind := .definition, who := "Face amount of insurance", what := "amount of insurance payable as death benefit", refs := [⟨UsLaw.Cfr.T38.«s7.3», "c", some 2⟩], quote := "will mean the amount of insurance" },
+        { kind := .prohibition, who := "insurer", what := "not use indebtedness or accruals in calculation", scope := "c", quote := "will not be used in calculating" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s7_4 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s7.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s7.4», "", none⟩, rules := [{ kind := .definition, who := "premium", what := "includes membership dues and assessments in association", quote := "shall include membership dues and assessments" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s7.4», "a", some 0⟩, rules := [{ kind := .effect, who := "premium on a policy", what := "calculated on an annual basis", quote := "will be calculated on an annual basis" },
+        { kind := .duty, who := "insurer", what := "calculate advance premiums discounted at minimum rate", cond := ["annual premium not stated on policy"], amt := "not less than 3 1/2 percent", quote := "insurer will make a calculation of" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s7.4», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Department of Veterans Affairs", what := "not guarantee premiums for additional benefits", cond := ["combined total payment exceeds $10,000", "liability restricted by military service"], amt := "$10,000", quote := "Premiums will not be guaranteed for benefits" },
+        { kind := .effect, who := "entire policy", what := "guaranteed under the law", cond := ["primary and additional premiums not separable", "policy otherwise eligible for protection"], quote := "the entire policy will be guaranteed" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s7_5 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s7.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s7.5», "a", some 0⟩, rules := [{ kind := .right, who := "applicant", what := "benefits of the Act available upon application", quote := "not available except upon application" },
+        { kind := .permission, who := "insured", what := "designate person, firm, or corporation", quote := "may designate any person, firm, or" },
+        { kind := .duty, who := "insured", what := "sign written designation and attach to application", quote := "designation must be in writing, signed" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s7.5», "b", some 1⟩, rules := [{ kind := .duty, who := "insurer", what := "report application within 30 days to Philadelphia", when := "within 30 days of receipt", quote := "report thereof will be made within 30" },
+        { kind := .permission, who := "insurer", what := "submit statement with additional facts and reasoning", quote := "insurer may submit with the report" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s7_6 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s7.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s7.6», "", none⟩, rules := [{ kind := .effect, who := "policy entitled to protection", what := "not lapse, terminate, or forfeit for nonpayment", when := "during military service plus two years", quote := "will not lapse or otherwise terminate" },
+        { kind := .effect, who := "reentrance into service", what := "deemed continuation of previous military service", cond := ["insured reenters within two years", "policy protected on reentry date"], quote := "reentrance shall be deemed to be" },
+        { kind := .effect, who := "protection under the Act", what := "continues during service and two years after", cond := ["no written instruction to contrary"], exc := ["exceeds two years after Act ceases"], quote := "protection under the Act will continue" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s7.6», "a", some 0⟩, rules := [{ kind := .duty, who := "insurer", what := "hold dividends or monetary benefits subject to VA", when := "period policy is protected by Act", quote := "will be held subject to disposal" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s7.6», "b", some 1⟩, rules := [{ kind := .effect, who := "policy", what := "not removed from protection by payment", quote := "will not be removed from the" },
+        { kind := .duty, who := "insurer", what := "apply tender of premium on statutory indebtedness", quote := "tender of a premium (in whole" },
+        { kind := .permission, who := "insured", what := "continue payment of premiums for additional benefits", quote := "nothing herein shall prevent an insured" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s7_7 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s7.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s7.7», "a", some 0⟩, rules := [{ kind := .definition, who := "maturity of a policy as a death claim or otherwise", what := "does not include disability claim termination or maturity", quote := "will not include a termination or" },
+        { kind := .effect, who := "policy", what := "continues under Act as if no maturity", when := "disability claim termination or maturity", quote := "policy will continue under the provisions" },
+        { kind := .exemption, who := "Government", what := "not liable for waived premiums", quote := "Government shall not be liable for" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s7.7», "b", some 1⟩, rules := [{ kind := .duty, who := "insurer", what := "submit complete statement of account to VA", when := "upon expiration of protection period", quote := "insurer will submit to the Department" },
+        { kind := .duty, who := "insurer", what := "include interest rate, entry dates, and information", quote := "statement of account will include the" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s7_8 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s7.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s7.8», "", none⟩, rules := [{ kind := .effect, who := "consent of beneficiary or assignee", what := "not prerequisite for placing policy under protection", quote := "not a prerequisite for placing a" }] }],
+    worded := [none] }
 
 noncomputable def c_s70_1 : Coverage :=
   { sec := UsLaw.Cfr.T38.«s70.1»,
@@ -1807,7 +661,7 @@ noncomputable def c_s71_40 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T38.«s71.40», "d/3", some 48⟩, rules := [{ kind := .effect, who := "specified caregiver benefits", what := "effective on date Family Caregiver begins providing personal care", refs := [⟨UsLaw.Cfr.T38.«s71.40», "b/6", some 14⟩, ⟨UsLaw.Cfr.T38.«s71.40», "c/3", some 18⟩, ⟨UsLaw.Cfr.T38.«s71.40», "c/4", some 19⟩], quote := "date the Family Caregiver begins providing" }] },
       { loc := ⟨UsLaw.Cfr.T38.«s71.40», "d/4", some 49⟩, rules := [{ kind := .effect, who := "specified caregiver benefits", what := "effective day after revocation or discharge of previous Primary Caregiver", cond := ["new applicant applying as Primary Family Caregiver"], refs := [⟨UsLaw.Cfr.T38.«s71.40», "b/6", some 14⟩, ⟨UsLaw.Cfr.T38.«s71.40», "c/3", some 18⟩, ⟨UsLaw.Cfr.T38.«s71.40», "c/4", some 19⟩], quote := "day after the effective date of" }] },
       { loc := ⟨UsLaw.Cfr.T38.«s71.40», "d/5", some 50⟩, rules := [{ kind := .effect, who := "specified caregiver benefits", what := "effective day after revocation or discharge of previous Secondary Caregiver", cond := ["new applicant applying as Secondary Family Caregiver"], refs := [⟨UsLaw.Cfr.T38.«s71.40», "b/6", some 14⟩, ⟨UsLaw.Cfr.T38.«s71.40», "c/3", some 18⟩, ⟨UsLaw.Cfr.T38.«s71.40», "c/4", some 19⟩], quote := "day after the effective date of revocation or discharge of a previous Secondary" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s71.40», "d/6", some 51⟩, rules := [{ kind := .effect, who := "specified caregiver benefits", what := "effective day after date of revocation, discharge, or extended benefits", cond := ["current or previous caregiver reapplying with same veteran"], refs := [⟨UsLaw.Cfr.T38.«s71.40», "b/6", some 14⟩, ⟨UsLaw.Cfr.T38.«s71.40», "c/3", some 18⟩, ⟨UsLaw.Cfr.T38.«s71.40», "c/4", some 19⟩, ⟨UsLaw.Cfr.T38.«s71.45», "", none⟩], quote := "day after the date of revocation" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s71.40», "d/6", some 51⟩, rules := [{ kind := .effect, who := "specified caregiver benefits", what := "effective day after date of revocation, discharge, or extended benefits", cond := ["current or previous caregiver reapplying with same veteran"], refs := [⟨UsLaw.Cfr.T38.«s71.40», "b/6", some 14⟩, ⟨UsLaw.Cfr.T38.«s71.40», "c/3", some 18⟩, ⟨UsLaw.Cfr.T38.«s71.40», "c/4", some 19⟩, ⟨UsLaw.Cfr.T38.«s71.45», "", none⟩, ⟨UsLaw.Cfr.T38.«s71.45», "b/1/iii", some 31⟩, ⟨UsLaw.Cfr.T38.«s71.45», "b/2/iii", some 38⟩, ⟨UsLaw.Cfr.T38.«s71.45», "b/3/iii/A", some 43⟩, ⟨UsLaw.Cfr.T38.«s71.45», "b/3/iii/B", some 44⟩, ⟨UsLaw.Cfr.T38.«s71.45», "b/4/iv", some 52⟩], quote := "day after the date of revocation" }] },
       { loc := ⟨UsLaw.Cfr.T38.«s71.40», "d/7", some 52⟩, rules := [{ kind := .effect, who := "specified caregiver benefits", what := "effective day after date joint application is denied", refs := [⟨UsLaw.Cfr.T38.«s71.40», "b/6", some 14⟩, ⟨UsLaw.Cfr.T38.«s71.40», "c/3", some 18⟩, ⟨UsLaw.Cfr.T38.«s71.40», "c/4", some 19⟩], quote := "day after the date a joint" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52] }
 
@@ -1815,26 +669,26 @@ noncomputable def c_s71_45 : Coverage :=
   { sec := UsLaw.Cfr.T38.«s71.45»,
     items := [
       { loc := ⟨UsLaw.Cfr.T38.«s71.45», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s71.45», "a/A", some 1⟩, rules := [{ kind := .duty, who := "VA", what := "revoke Family Caregiver designation for cause", cond := ["caregiver or veteran committed fraud"], quote := "will revoke the designation of a Family Caregiver" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s71.45», "a/B", some 2⟩, rules := [{ kind := .duty, who := "VA", what := "revoke Family Caregiver designation for cause", cond := ["caregiver neglected, abused, or exploited veteran"], quote := "will revoke the designation of a Family Caregiver" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s71.45», "a/C", some 3⟩, rules := [{ kind := .duty, who := "VA", what := "revoke Family Caregiver designation for cause", cond := ["personal safety issues caregiver unwilling to mitigate"], quote := "will revoke the designation of a Family Caregiver" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s71.45», "a/D", some 4⟩, rules := [{ kind := .duty, who := "VA", what := "revoke Family Caregiver designation for cause", cond := ["caregiver unwilling or fails personal care services"], quote := "will revoke the designation of a Family Caregiver" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s71.45», "ii", some 5⟩, rules := [{ kind := .duty, who := "VA", what := "revoke designation of Family Caregiver", cond := ["caregiver or veteran is noncompliant"], exc := ["provided in paragraph (f)"], refs := [⟨UsLaw.Cfr.T38.«s71.45», "ii/E/d", some 19⟩], quote := "will revoke the designation of a Family Caregiver" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s71.45», "ii/A", some 6⟩, rules := [{ kind := .definition, who := "Noncompliance", what := "eligible veteran not meeting § 71.20(a)(5), (6), or (7)", refs := [⟨UsLaw.Cfr.T38.«s71.20», "a/5", some 12⟩, ⟨UsLaw.Cfr.T38.«s71.20», "a/6", some 13⟩, ⟨UsLaw.Cfr.T38.«s71.20», "a/7", some 14⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s71.45», "ii/B", some 7⟩, rules := [{ kind := .definition, who := "Noncompliance", what := "Family Caregiver not meeting § 71.25(b)(2)", refs := [⟨UsLaw.Cfr.T38.«s71.25», "b/2", some 12⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s71.45», "ii/C", some 8⟩, rules := [{ kind := .definition, who := "Noncompliance", what := "failure to participate in reassessment under § 71.30", refs := [⟨UsLaw.Cfr.T38.«s71.30», "", none⟩], quote := "Failure of the eligible veteran or Family Caregiver to participate in any reassessment" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s71.45», "ii/D", some 9⟩, rules := [{ kind := .definition, who := "Noncompliance", what := "failure to participate in wellness contact under § 71.40(b)(2)", refs := [⟨UsLaw.Cfr.T38.«s71.40», "b/2", some 10⟩], quote := "Failure of the eligible veteran or Family Caregiver to participate in any wellness contact" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s71.45», "ii/E", some 10⟩, rules := [{ kind := .definition, who := "Noncompliance", what := "failure to meet other part requirement", exc := ["provided in paragraph (b)(1) or (2)"], refs := [⟨UsLaw.Cfr.T38.«s71.45», "ii/E/iv", some 14⟩], quote := "Failure to meet any other requirement" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s71.45», "ii/E/i", some 11⟩, rules := [{ kind := .effect, who := "VA", what := "revocation date is date fraud began or earliest known", cond := ["revocation based on fraud under (a)(1)(i)(A)"], refs := [⟨UsLaw.Cfr.T38.«s71.45», "a/A", some 1⟩], quote := "date of revocation will be the date the fraud began" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s71.45», "ii/E/ii", some 12⟩, rules := [{ kind := .effect, who := "VA", what := "revocation date is date VA determines criteria met", cond := ["revocation based on (a)(1)(i)(B) through (D)"], refs := [⟨UsLaw.Cfr.T38.«s71.45», "a/B", some 2⟩, ⟨UsLaw.Cfr.T38.«s71.45», "a/C", some 3⟩, ⟨UsLaw.Cfr.T38.«s71.45», "a/D", some 4⟩], quote := "date of revocation will be the date VA determines" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s71.45», "ii/E/iii", some 13⟩, rules := [{ kind := .effect, who := "VA", what := "revocation takes effect as of final notice effective date", cond := ["revocation based on noncompliance under (a)(1)(ii)"], when := "no earlier than 60 days after advanced notice", refs := [⟨UsLaw.Cfr.T38.«s71.45», "ii", some 5⟩], quote := "revocation takes effect as of the effective date" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s71.45», "ii/E/iv", some 14⟩, rules := [{ kind := .effect, who := "VA", what := "revocation date is date error made or earliest known", cond := ["revocation based on VA error"], refs := [⟨UsLaw.Cfr.T38.«s71.45», "ii/E", some 10⟩], quote := "date of revocation will be the date the error was made" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s71.45», "ii/E/iv/1", some 15⟩, rules := [{ kind := .effect, who := "VA", what := "discharge date is date of death of eligible veteran", cond := ["discharge based on death under (b)(1)(i)(B)"], refs := [⟨UsLaw.Cfr.T38.«s71.45», "ii/E/iv", some 14⟩], quote := "Date of death of the eligible veteran" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s71.45», "ii/E/iv/2", some 16⟩, rules := [{ kind := .effect, who := "VA", what := "discharge date is date institutionalization begins", cond := ["veteran expected institutionalized 90 or more days"], refs := [⟨UsLaw.Cfr.T38.«s71.45», "ii/E/iv", some 14⟩], quote := "Date that institutionalization begins" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s71.45», "ii/E/iv/3", some 17⟩, rules := [{ kind := .effect, who := "VA", what := "discharge date is date of 90th day institutionalization", refs := [⟨UsLaw.Cfr.T38.«s71.45», "ii/E/iv", some 14⟩], quote := "Date of the 90th day of institutionalization" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s71.45», "ii/E/c", some 18⟩, rules := [{ kind := .power, who := "VA", what := "suspend caregiver responsibilities and facilitate protective referrals", cond := ["VA suspects eligible veteran safety at risk"], quote := "VA may suspend the caregiver's responsibilities" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s71.45», "ii/E/d", some 19⟩, rules := [{ kind := .duty, who := "VA", what := "seek to recover overpayments of benefits under section", refs := [⟨UsLaw.Cfr.T38.«s71.47», "", none⟩], quote := "VA will seek to recover overpayments of benefits" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
+      { loc := ⟨UsLaw.Cfr.T38.«s71.45», "a/1/i/A", some 3⟩, rules := [{ kind := .duty, who := "VA", what := "revoke Family Caregiver designation for cause", cond := ["caregiver or veteran committed fraud"], quote := "will revoke the designation of a Family Caregiver" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s71.45», "a/1/i/B", some 4⟩, rules := [{ kind := .duty, who := "VA", what := "revoke Family Caregiver designation for cause", cond := ["caregiver neglected, abused, or exploited veteran"], quote := "will revoke the designation of a Family Caregiver" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s71.45», "a/1/i/C", some 5⟩, rules := [{ kind := .duty, who := "VA", what := "revoke Family Caregiver designation for cause", cond := ["personal safety issues caregiver unwilling to mitigate"], quote := "will revoke the designation of a Family Caregiver" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s71.45», "a/1/i/D", some 6⟩, rules := [{ kind := .duty, who := "VA", what := "revoke Family Caregiver designation for cause", cond := ["caregiver unwilling or fails personal care services"], quote := "will revoke the designation of a Family Caregiver" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s71.45», "a/1/ii", some 7⟩, rules := [{ kind := .duty, who := "VA", what := "revoke designation of Family Caregiver", cond := ["caregiver or veteran is noncompliant"], exc := ["provided in paragraph (f)"], refs := [⟨UsLaw.Cfr.T38.«s71.45», "d", some 54⟩], quote := "will revoke the designation of a Family Caregiver" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s71.45», "a/1/ii/A", some 8⟩, rules := [{ kind := .definition, who := "Noncompliance", what := "eligible veteran not meeting § 71.20(a)(5), (6), or (7)", refs := [⟨UsLaw.Cfr.T38.«s71.20», "a/5", some 12⟩, ⟨UsLaw.Cfr.T38.«s71.20», "a/6", some 13⟩, ⟨UsLaw.Cfr.T38.«s71.20», "a/7", some 14⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s71.45», "a/1/ii/B", some 9⟩, rules := [{ kind := .definition, who := "Noncompliance", what := "Family Caregiver not meeting § 71.25(b)(2)", refs := [⟨UsLaw.Cfr.T38.«s71.25», "b/2", some 12⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s71.45», "a/1/ii/C", some 10⟩, rules := [{ kind := .definition, who := "Noncompliance", what := "failure to participate in reassessment under § 71.30", refs := [⟨UsLaw.Cfr.T38.«s71.30», "", none⟩], quote := "Failure of the eligible veteran or Family Caregiver to participate in any reassessment" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s71.45», "a/1/ii/D", some 11⟩, rules := [{ kind := .definition, who := "Noncompliance", what := "failure to participate in wellness contact under § 71.40(b)(2)", refs := [⟨UsLaw.Cfr.T38.«s71.40», "b/2", some 10⟩], quote := "Failure of the eligible veteran or Family Caregiver to participate in any wellness contact" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s71.45», "a/1/ii/E", some 12⟩, rules := [{ kind := .definition, who := "Noncompliance", what := "failure to meet other part requirement", exc := ["provided in paragraph (b)(1) or (2)"], refs := [⟨UsLaw.Cfr.T38.«s71.45», "a/2/iv", some 18⟩], quote := "Failure to meet any other requirement" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s71.45», "a/2/i", some 15⟩, rules := [{ kind := .effect, who := "VA", what := "revocation date is date fraud began or earliest known", cond := ["revocation based on fraud under (a)(1)(i)(A)"], refs := [⟨UsLaw.Cfr.T38.«s71.45», "a/1/i/A", some 3⟩], quote := "date of revocation will be the date the fraud began" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s71.45», "a/2/ii", some 16⟩, rules := [{ kind := .effect, who := "VA", what := "revocation date is date VA determines criteria met", cond := ["revocation based on (a)(1)(i)(B) through (D)"], refs := [⟨UsLaw.Cfr.T38.«s71.45», "a/1/i/B", some 4⟩, ⟨UsLaw.Cfr.T38.«s71.45», "a/1/i/C", some 5⟩, ⟨UsLaw.Cfr.T38.«s71.45», "a/1/i/D", some 6⟩], quote := "date of revocation will be the date VA determines" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s71.45», "a/2/iii", some 17⟩, rules := [{ kind := .effect, who := "VA", what := "revocation takes effect as of final notice effective date", cond := ["revocation based on noncompliance under (a)(1)(ii)"], when := "no earlier than 60 days after advanced notice", refs := [⟨UsLaw.Cfr.T38.«s71.45», "a/1/ii", some 7⟩], quote := "revocation takes effect as of the effective date" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s71.45», "a/2/iv", some 18⟩, rules := [{ kind := .effect, who := "VA", what := "revocation date is date error made or earliest known", cond := ["revocation based on VA error"], refs := [⟨UsLaw.Cfr.T38.«s71.45», "a/1/ii/E", some 12⟩], quote := "date of revocation will be the date the error was made" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s71.45», "b/1/ii/B/1", some 28⟩, rules := [{ kind := .effect, who := "VA", what := "discharge date is date of death of eligible veteran", cond := ["discharge based on death under (b)(1)(i)(B)"], refs := [⟨UsLaw.Cfr.T38.«s71.45», "a/2/iv", some 18⟩], quote := "Date of death of the eligible veteran" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s71.45», "b/1/ii/B/2", some 29⟩, rules := [{ kind := .effect, who := "VA", what := "discharge date is date institutionalization begins", cond := ["veteran expected institutionalized 90 or more days"], refs := [⟨UsLaw.Cfr.T38.«s71.45», "a/2/iv", some 18⟩], quote := "Date that institutionalization begins" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s71.45», "b/1/ii/B/3", some 30⟩, rules := [{ kind := .effect, who := "VA", what := "discharge date is date of 90th day institutionalization", refs := [⟨UsLaw.Cfr.T38.«s71.45», "a/2/iv", some 18⟩], quote := "Date of the 90th day of institutionalization" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s71.45», "c", some 53⟩, rules := [{ kind := .power, who := "VA", what := "suspend caregiver responsibilities and facilitate protective referrals", cond := ["VA suspects eligible veteran safety at risk"], quote := "VA may suspend the caregiver's responsibilities" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s71.45», "d", some 54⟩, rules := [{ kind := .duty, who := "VA", what := "seek to recover overpayments of benefits under section", refs := [⟨UsLaw.Cfr.T38.«s71.47», "", none⟩], quote := "VA will seek to recover overpayments of benefits" }] }],
+    worded := [some 0, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 15, some 16, some 17, some 18, some 28, some 29, some 30, some 53, some 54] }
 
 noncomputable def c_s71_47 : Coverage :=
   { sec := UsLaw.Cfr.T38.«s71.47»,
@@ -2060,11 +914,779 @@ noncomputable def c_s74_3 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T38.«s74.3», "b/4", some 5⟩, rules := [{ kind := .effect, who := "participant", what := "continued eligibility requires CVE verification of concern and owners", refs := [⟨UsLaw.Cfr.T38.«s74.3», "b/4", some 5⟩], quote := "Continued eligibility of the participant with new" }] }],
     worded := [some 0, some 2, some 3, some 4, some 5] }
 
-noncomputable def all : List Coverage := [c_s61_14, c_s61_15, c_s61_16, c_s61_17, c_s61_18, c_s61_19, c_s61_2, c_s61_3, c_s61_30, c_s61_31, c_s61_32, c_s61_33, c_s61_4, c_s61_40, c_s61_41, c_s61_44, c_s61_5, c_s61_50, c_s61_51, c_s61_52, c_s61_53, c_s61_54, c_s61_55, c_s61_61, c_s61_62, c_s61_63, c_s61_64, c_s61_65, c_s61_66, c_s61_67, c_s61_80, c_s61_81, c_s61_82, c_s61_90, c_s61_92, c_s61_94, c_s61_96, c_s61_98, c_s62_1, c_s62_10, c_s62_11, c_s62_2, c_s62_20, c_s62_21, c_s62_22, c_s62_23, c_s62_24, c_s62_25, c_s62_30, c_s62_31, c_s62_32, c_s62_33, c_s62_34, c_s62_35, c_s62_36, c_s62_37, c_s62_38, c_s62_40, c_s62_50, c_s62_51, c_s62_60, c_s62_61, c_s62_62, c_s62_63, c_s62_70, c_s62_71, c_s62_72, c_s62_73, c_s62_80, c_s62_81, c_s63_1, c_s63_10, c_s63_15, c_s63_2, c_s63_3, c_s70_1, c_s70_10, c_s70_2, c_s70_20, c_s70_21, c_s70_3, c_s70_30, c_s70_31, c_s70_32, c_s70_4, c_s70_40, c_s70_41, c_s70_42, c_s70_50, c_s70_70, c_s70_71, c_s70_72, c_s70_73, c_s71_10, c_s71_15, c_s71_20, c_s71_25, c_s71_30, c_s71_35, c_s71_40, c_s71_45, c_s71_47, c_s71_50, c_s74_1, c_s74_10, c_s74_11, c_s74_12, c_s74_13, c_s74_14, c_s74_15, c_s74_2, c_s74_20, c_s74_21, c_s74_22, c_s74_25, c_s74_26, c_s74_27, c_s74_28, c_s74_29, c_s74_3]
+noncomputable def c_s74_4 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s74.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s74.4», "", none⟩, rules := [{ kind := .procedure, who := "CVE", what := "determine control in accordance with 13 CFR part 125", refs := [⟨UsLaw.Cfr.T38.«s74.4», "", none⟩], quote := "Control is determined in accordance with 13" },
+        { kind := .procedure, who := "CVE", what := "apply SDVOSB control criteria to firms seeking VOSB status", refs := [⟨UsLaw.Cfr.T38.«s74.4», "", none⟩], quote := "CVE applies the same control criteria" }] }],
+    worded := [none] }
+
+noncomputable def c_s74_5 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s74.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s74.5», "a", some 0⟩, rules := [{ kind := .effect, who := "CVE", what := "does not determine affiliation", refs := [⟨UsLaw.Cfr.T38.«s74.5», "a", some 0⟩], quote := "CVE does not determine affiliation" },
+        { kind := .procedure, who := "SBA", what := "determine affiliation in accordance with 13 CFR part 121", refs := [⟨UsLaw.Cfr.T38.«s74.5», "a", some 0⟩], quote := "Affiliation is determined by the SBA" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s74.5», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s74.5», "b/1", some 2⟩, rules := [{ kind := .duty, who := "joint venture", what := "demonstrate underlying VOSB is verified under this part", refs := [⟨UsLaw.Cfr.T38.«s74.5», "b/1", some 2⟩], quote := "underlying VOSB upon which eligibility is" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s74.5», "b/2", some 3⟩, rules := [{ kind := .duty, who := "joint venture", what := "demonstrate agreement complies with 13 CFR part 125", refs := [⟨UsLaw.Cfr.T38.«s74.5», "b/2", some 3⟩], quote := "joint venture agreement complies with the" },
+        { kind := .procedure, who := "CVE", what := "apply SDVOSB joint venture requirements to VOSB joint ventures", refs := [⟨UsLaw.Cfr.T38.«s74.5», "b/2", some 3⟩], quote := "CVE will apply the same requirements" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s75_111 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s75.111»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s75.111», "", none⟩, rules := [{ kind := .purpose, who := "subpart", what := "implement 38 U.S.C. 5724 and 5727 regarding data breaches", refs := [⟨UsLaw.Cfr.T38.«s75.111», "", none⟩, ⟨UsLaw.Usc.T38.«s5724», "", none⟩, ⟨UsLaw.Usc.T38.«s5727», "", none⟩], quote := "This subpart implements provisions of 38" },
+        { kind := .other, who := "subpart", what := "does not supersede other privacy and credit laws", refs := [⟨UsLaw.Cfr.T38.«s75.111», "", none⟩], quote := "subpart does not supersede the requirements" }] }],
+    worded := [none] }
+
+noncomputable def c_s75_112 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s75.112»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s75.112», "", none⟩, rules := [{ kind := .definition, who := "Confidentiality", what := "preserving authorized restrictions on access and disclosure", quote := "Confidentiality means preserving authorized restrictions" },
+        { kind := .definition, who := "Data breach", what := "loss, theft, or unauthorized access to sensitive personal data", exc := ["unauthorized access incidental to employment"], refs := [⟨UsLaw.Cfr.T38.«s75.112», "1", some 0⟩, ⟨UsLaw.Cfr.T38.«s75.112», "2", some 1⟩], quote := "Data breach means the loss or" },
+        { kind := .definition, who := "Data breach analysis", what := "process determining if data breach resulted in misuse", quote := "Data breach analysis means the process" },
+        { kind := .definition, who := "Fraud resolution services", what := "services assisting individual recovering credit after identity theft", quote := "Fraud resolution services means services to" },
+        { kind := .definition, who := "Identity theft", what := "meaning given under 15 U.S.C. 1681a", refs := [⟨UsLaw.Usc.T15.«s1681a», "", none⟩], quote := "Identity theft has the meaning given" },
+        { kind := .definition, who := "Identity theft insurance", what := "insurance policy paying benefits for identity theft costs", quote := "Identity theft insurance means any insurance" },
+        { kind := .definition, who := "Individual", what := "single human being citizen, permanent resident, military member, dependent", quote := "Individual means a single human being" },
+        { kind := .definition, who := "Information system", what := "discrete set of information resources organized for handling information", quote := "Information system means a discrete set" },
+        { kind := .definition, who := "Integrity", what := "guarding against improper information modification or destruction", quote := "Integrity means guarding against improper information" },
+        { kind := .definition, who := "Logical data access", what := "ability of a person to translate data for misuse", quote := "Logical data access means the ability" },
+        { kind := .definition, who := "Person", what := "individual, partnership, corporation, government agency, or legal entity", quote := "Person means an individual; partnership; corporation;" },
+        { kind := .definition, who := "Processed or maintained by VA", what := "created, stored, transmitted, manipulated by VA personnel or agent", quote := "Processed or maintained by VA means" },
+        { kind := .definition, who := "Secretary", what := "Secretary of Veterans Affairs or designee", quote := "Secretary means the Secretary of Veterans" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s75.112», "1", some 0⟩, rules := [{ kind := .definition, who := "Sensitive personal information", what := "information maintained by agency including education, finance, medical, criminal history", quote := "Sensitive personal information, with respect to" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s75.112», "2", some 1⟩, rules := [{ kind := .definition, who := "Sensitive personal information", what := "information used to distinguish or trace identity including name, SSN", quote := "Information that can be used to" },
+        { kind := .definition, who := "Unauthorized access incidental to the scope of employment", what := "access under policies that is inadvertent by-product of permitted use", quote := "Unauthorized access incidental to the scope" },
+        { kind := .definition, who := "VA", what := "Department of Veterans Affairs", quote := "VA means the Department of Veterans" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s75_113 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s75.113»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s75.113», "", none⟩, rules := [{ kind := .effect, who := "data breach", what := "occurs upon loss, theft, unauthorized access, or authorized user misuse", refs := [⟨UsLaw.Cfr.T38.«s75.112», "", none⟩], quote := "a data breach occurs under this" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s75.113», "a", some 0⟩, rules := [{ kind := .exemption, who := "unauthorized access incidental to employment", what := "does not constitute data breach", refs := [⟨UsLaw.Cfr.T38.«s75.112», "", none⟩], quote := "determined by the Secretary to be" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s75.113», "b", some 1⟩, rules := [{ kind := .exemption, who := "access with no possibility of compromising data", what := "does not constitute data breach", quote := "determined to have no possibility of" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s75_114 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s75.114»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s75.114», "a", some 0⟩, rules := [{ kind := .permission, who := "Secretary", what := "provide notice and offer other credit protection services", cond := ["a/1", "a/2"], refs := [⟨UsLaw.Cfr.T38.«s75.114», "a/1", some 1⟩, ⟨UsLaw.Cfr.T38.«s75.114», "a/2", some 2⟩, ⟨UsLaw.Cfr.T38.«s75.117», "", none⟩, ⟨UsLaw.Cfr.T38.«s75.118», "", none⟩], quote := "may provide notice to records subjects" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s75.114», "a/1", some 1⟩, rules := [{ kind := .effect, who := "condition for accelerated response", what := "immediate substantial risk of identity theft where timely notice mitigates", quote := "there is an immediate, substantial risk" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s75.114», "a/2", some 2⟩, rules := [{ kind := .effect, who := "condition for accelerated response", what := "private entities would be required to provide notice under federal law", quote := "Private entities would be required to" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s75.114», "a/3", some 3⟩, rules := [{ kind := .permission, who := "Secretary", what := "provide notice before risk analysis and advise on later credit services", cond := ["a/1", "a/2"], refs := [⟨UsLaw.Cfr.T38.«s75.114», "a/1", some 1⟩, ⟨UsLaw.Cfr.T38.«s75.114», "a/2", some 2⟩], quote := "may provide notice of the breach" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s75.114», "b", some 4⟩, rules := [{ kind := .procedure, who := "Secretary", what := "base decision on totality of circumstances and specified factors", cond := ["a/1"], refs := [⟨UsLaw.Cfr.T38.«s75.114», "a/1", some 1⟩, ⟨UsLaw.Cfr.T38.«s75.114», "b/1", some 5⟩, ⟨UsLaw.Cfr.T38.«s75.114», "b/2", some 6⟩, ⟨UsLaw.Cfr.T38.«s75.114», "b/3", some 7⟩, ⟨UsLaw.Cfr.T38.«s75.114», "b/4", some 8⟩, ⟨UsLaw.Cfr.T38.«s75.114», "b/5", some 9⟩, ⟨UsLaw.Cfr.T38.«s75.114», "b/6", some 10⟩, ⟨UsLaw.Cfr.T38.«s75.114», "b/7", some 11⟩], quote := "shall make the decision based upon" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s75.114», "b/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s75.114», "b/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s75.114», "b/3", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s75.114», "b/4", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s75.114», "b/5", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s75.114», "b/6", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s75.114», "b/7", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s75.114», "c", some 12⟩, rules := [{ kind := .duty, who := "VA", what := "provide notice or credit protection services as provided in regulations", refs := [⟨UsLaw.Cfr.T38.«s75.117», "", none⟩, ⟨UsLaw.Cfr.T38.«s75.118», "", none⟩], quote := "VA will provide notice and/or other" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s75_115 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s75.115»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s75.115», "", none⟩, rules := [{ kind := .duty, who := "Secretary", what := "ensure non-VA entity or OIG conducts independent risk analysis", exc := ["Secretary determined accelerated response appropriate"], when := "as soon as possible after breach", refs := [⟨UsLaw.Cfr.T38.«s75.114», "", none⟩, ⟨UsLaw.Cfr.T38.«s75.115», "a", some 0⟩, ⟨UsLaw.Cfr.T38.«s75.115», "b", some 1⟩, ⟨UsLaw.Cfr.T38.«s75.115», "c", some 10⟩, ⟨UsLaw.Cfr.T38.«s75.115», "d", some 11⟩], quote := "the Secretary shall ensure that, as" },
+        { kind := .permission, who := "non-VA entity or OIG", what := "use data mining in preparing risk analysis", quote := "preparation of the risk analysis may" },
+        { kind := .duty, who := "risk analysis", what := "include finding with supporting rationale concerning reasonable risk of misuse", quote := "risk analysis shall include a finding" },
+        { kind := .duty, who := "risk analysis", what := "contain operational recommendations", cond := ["risk analysis concludes breach presents reasonable risk"], quote := "must also contain operational recommendations for" },
+        { kind := .duty, who := "risk analysis", what := "address all relevant breach information", refs := [⟨UsLaw.Cfr.T38.«s75.115», "a", some 0⟩, ⟨UsLaw.Cfr.T38.«s75.115», "b", some 1⟩, ⟨UsLaw.Cfr.T38.«s75.115», "c", some 10⟩, ⟨UsLaw.Cfr.T38.«s75.115», "d", some 11⟩], quote := "Each risk analysis, regardless of findings" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s75.115», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s75.115», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s75.115», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s75.115», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s75.115», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s75.115», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s75.115», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s75.115», "b/6", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s75.115», "b/7", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s75.115», "b/8", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s75.115», "c", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s75.115», "d", some 11⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s75_116 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s75.116»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s75.116», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider risk analysis to determine reasonable risk of potential misuse", refs := [⟨UsLaw.Cfr.T38.«s75.115», "", none⟩], quote := "Secretary will consider the findings and" },
+        { kind := .duty, who := "Secretary", what := "take no further action under this subpart", cond := ["reasonable risk does not exist"], quote := "Secretary will take no further action" },
+        { kind := .duty, who := "Secretary", what := "take responsive action under subpart", cond := ["reasonable risk exists"], quote := "Secretary will take responsive action as" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s75.116», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider relevant factors including six specified items in making determination", refs := [⟨UsLaw.Cfr.T38.«s75.116», "b/1", some 2⟩, ⟨UsLaw.Cfr.T38.«s75.116», "b/2", some 3⟩, ⟨UsLaw.Cfr.T38.«s75.116», "b/3", some 4⟩, ⟨UsLaw.Cfr.T38.«s75.116», "b/4", some 5⟩, ⟨UsLaw.Cfr.T38.«s75.116», "b/5", some 6⟩, ⟨UsLaw.Cfr.T38.«s75.116», "b/6", some 7⟩], quote := "Secretary shall consider all factors that" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s75.116», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s75.116», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s75.116», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s75.116», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s75.116», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s75.116», "b/6", some 7⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s75_117 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s75.117»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s75.117», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "promptly provide written notification by first-class mail", refs := [⟨UsLaw.Cfr.T38.«s75.117», "a/1", some 1⟩, ⟨UsLaw.Cfr.T38.«s75.117», "a/2", some 2⟩, ⟨UsLaw.Cfr.T38.«s75.117», "a/3", some 3⟩, ⟨UsLaw.Cfr.T38.«s75.117», "a/4", some 4⟩, ⟨UsLaw.Cfr.T38.«s75.117», "a/5", some 5⟩, ⟨UsLaw.Cfr.T38.«s75.117», "a/6", some 6⟩], quote := "Secretary will promptly provide written notification" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s75.117», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s75.117», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s75.117», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s75.117», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s75.117», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s75.117», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s75.117», "b", some 7⟩, rules := [{ kind := .permission, who := "Secretary", what := "provide substitute form of notice", cond := ["insufficient or out-of-date contact information"], quote := "a substitute form of notice may" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s75.117», "c", some 8⟩, rules := [{ kind := .permission, who := "Secretary", what := "provide information by telephone or other urgent means", refs := [⟨UsLaw.Cfr.T38.«s75.117», "a", some 0⟩], quote := "may provide information to individuals by" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s75.117», "d", some 9⟩, rules := [{ kind := .permission, who := "Secretary", what := "delay notifications upon lawful written requests from federal agencies", refs := [⟨UsLaw.Cfr.T38.«s75.117», "a", some 0⟩], quote := "notifications may be delayed upon lawful" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s75_118 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s75.118»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s75.118», "a", some 0⟩, rules := [{ kind := .permission, who := "Secretary", what := "offer one or more credit protection services", refs := [⟨UsLaw.Cfr.T38.«s75.118», "a/1", some 1⟩, ⟨UsLaw.Cfr.T38.«s75.118», "a/2", some 2⟩, ⟨UsLaw.Cfr.T38.«s75.118», "a/3", some 3⟩, ⟨UsLaw.Cfr.T38.«s75.118», "a/4", some 4⟩, ⟨UsLaw.Cfr.T38.«s75.118», "b", some 5⟩, ⟨UsLaw.Cfr.T38.«s75.118», "c", some 6⟩], quote := "Secretary may offer one or more" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s75.118», "a/1", some 1⟩, rules := [{ kind := .effect, who := "credit protection service option", what := "one year of automatic daily monitoring of 3 credit reports", amt := "1 year", quote := "One year of credit monitoring services" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s75.118», "a/2", some 2⟩, rules := [{ kind := .effect, who := "credit protection service option", what := "data breach analysis", quote := "Data breach analysis;" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s75.118», "a/3", some 3⟩, rules := [{ kind := .effect, who := "credit protection service option", what := "fraud resolution services", quote := "Fraud resolution services, including writing dispute" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s75.118», "a/4", some 4⟩, rules := [{ kind := .effect, who := "credit protection service option", what := "one year of identity theft insurance", amt := "$20000.00 coverage at $0 deductible, 1 year", quote := "One year of identity theft insurance" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s75.118», "b", some 5⟩, rules := [{ kind := .duty, who := "Secretary", what := "explain in notice how to obtain services and deadlines", refs := [⟨UsLaw.Usc.T15.«s1681», "", none⟩], quote := "notice to the individual offering other" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s75.118», "c", some 6⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider five specified factors when offering credit protection services", refs := [⟨UsLaw.Cfr.T38.«s75.118», "a", some 0⟩, ⟨UsLaw.Cfr.T38.«s75.118», "c/1", some 7⟩, ⟨UsLaw.Cfr.T38.«s75.118», "c/2", some 8⟩, ⟨UsLaw.Cfr.T38.«s75.118», "c/3", some 9⟩, ⟨UsLaw.Cfr.T38.«s75.118», "c/4", some 10⟩, ⟨UsLaw.Cfr.T38.«s75.118», "c/5", some 11⟩], quote := "Secretary will consider the following:" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s75.118», "c/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s75.118», "c/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s75.118», "c/3", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s75.118», "c/4", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s75.118», "c/5", some 11⟩, rules := [{ kind := .duty, who := "Secretary", what := "obtain data mining and data breach analyses services", quote := "Secretary will take action to obtain" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s75_119 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s75.119»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s75.119», "", none⟩, rules := [{ kind := .effect, who := "determination by Secretary under subpart", what := "is a final agency decision", quote := "will be a final agency decision." }] }],
+    worded := [none] }
+
+noncomputable def c_s76_1 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s76.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s76.1», "", none⟩, rules := [{ kind := .definition, who := "Disability", what := "disability meeting November 2007 IPC criteria qualifying for USP sports", refs := [⟨UsLaw.Cfr.T38.«s76.1», "1", some 0⟩, ⟨UsLaw.Cfr.T38.«s76.1», "2", some 1⟩], quote := "Disability means a service-connected or nonservice-connected" },
+        { kind := .duty, who := "VA", what := "publish notice of change in Federal Register to enforce other edition", quote := "VA must publish notice of change" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s76.1», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s76.1», "2", some 1⟩, rules := [{ kind := .definition, who := "Paralympic Training Center", what := "specified Olympic Training Centers and designated sports facilities", quote := "Paralympic Training Center refers to the" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s76_2 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s76.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s76.2», "a", some 0⟩, rules := [{ kind := .duty, who := "VA", what := "pay allowance to veteran with disability", cond := ["a/1", "a/2"], refs := [⟨UsLaw.Cfr.T38.«s76.2», "a/1", some 1⟩, ⟨UsLaw.Cfr.T38.«s76.2», "a/2", some 2⟩, ⟨UsLaw.Cfr.T38.«s76.1», "", none⟩], quote := "VA will pay an allowance to" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s76.2», "a/1", some 1⟩, rules := [{ kind := .effect, who := "allowance qualification condition", what := "invited or selected by USP for training or competing month", refs := [⟨UsLaw.Cfr.T38.«s76.1», "", none⟩], quote := "Invited by the United States Paralympics" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s76.2», "a/2", some 2⟩, rules := [{ kind := .effect, who := "allowance qualification condition", what := "residing at USP training center in connection with training", refs := [⟨UsLaw.Cfr.T38.«s76.3», "", none⟩], quote := "Residing at a USP training center" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s76.2», "b", some 3⟩, rules := [{ kind := .duty, who := "VA", what := "periodically assess funding for allowance", quote := "VA will periodically assess funding for" },
+        { kind := .duty, who := "VA", what := "prioritize veterans with service-connected disabilities, then by application order", cond := ["funding is insufficient"], quote := "VA will first pay in full" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s76_3 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s76.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s76.3», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s76.3», "a", some 0⟩, rules := [{ kind := .duty, who := "veteran", what := "submit complete application identifying dependents for higher rate", quote := "veteran must submit a complete application" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s76.3», "b", some 1⟩, rules := [{ kind := .duty, who := "USP", what := "provide certification of veteran's participation or residence and dates", refs := [⟨UsLaw.Cfr.T38.«s76.2», "", none⟩], quote := "USP must provide certification of the" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s76_4 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s76.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s76.4», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s76.4», "a", some 0⟩, rules := [{ kind := .effect, who := "allowance amount", what := "rate paid for full-time Chapter 31 institutional program", refs := [⟨UsLaw.Cfr.T38.«s76.4», "b", some 1⟩, ⟨UsLaw.Cfr.T38.«s21.260», "", none⟩], quote := "Payment will be made at the" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s76.4», "b", some 1⟩, rules := [{ kind := .permission, who := "VA", what := "pay 1/30 monthly rate per day or monthly rate", amt := "1/30 of monthly rate per day", quote := "Payment may be made for each" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s76.4», "c", some 2⟩, rules := [{ kind := .duty, who := "VA", what := "pay allowance at Chapter 31 rate for veteran with dependents", when := "upon receipt of appropriate documentation", refs := [⟨UsLaw.Cfr.T38.«s21.260», "", none⟩], quote := "VA will pay the allowance at" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s77_1 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s77.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s77.1», "", none⟩, rules := [{ kind := .establishment, who := "VA", what := "Grants for Adaptive Sports Programs for Disabled Veterans program", quote := "This section establishes the Grants for" },
+        { kind := .power, who := "VA", what := "provide grants to eligible entities for adaptive sports programs", quote := "VA may provide grants to eligible" }] }],
+    worded := [none] }
+
+noncomputable def c_s77_10 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s77.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s77.10», "a", some 0⟩, rules := [{ kind := .power, who := "VA", what := "subject pre-applications and formal applications to peer review process", quote := "VA may subject both pre-applications and" },
+        { kind := .duty, who := "VA", what := "specify peer review method and weighting factors in NOFA", quote := "method of peer review anticipated for" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.10», "b", some 1⟩, rules := [{ kind := .duty, who := "VA staff", what := "conduct initial review to eliminate noncompliant applications from peer review", quote := "initial review will be conducted by" },
+        { kind := .duty, who := "VA", what := "specify minimum program requirements and weighting factors in NOFA", refs := [⟨UsLaw.Cfr.T38.«s77.5», "", none⟩], quote := "requirements as listed in § 77.5" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s77_11 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s77.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s77.11», "a", some 0⟩, rules := [{ kind := .duty, who := "eligible entity", what := "agree to conduct joint outreach campaign with VA", quote := "eligible entity must agree to conduct" },
+        { kind := .duty, who := "grantee", what := "provide for, facilitate, and encourage eligible participant participation", quote := "shall provide for, facilitate, and encourage" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.11», "b", some 1⟩, rules := [{ kind := .duty, who := "community grantees", what := "conduct outreach including active liaison with local entities", scope := "community level", refs := [⟨UsLaw.Cfr.T38.«s77.2», "", none⟩], quote := "outreach must include active liaison with" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.11», "c", some 2⟩, rules := [{ kind := .duty, who := "national/regional grantees", what := "conduct outreach including active liaison with national and regional entities", scope := "national and regional levels", refs := [⟨UsLaw.Cfr.T38.«s77.2», "", none⟩], quote := "outreach must include active liaison with" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s77_12 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s77.12»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s77.12», "", none⟩, rules := [{ kind := .duty, who := "VA", what := "publish NOFA in OMB-designated Web site when funds available", quote := "VA will publish a NOFA in" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.12», "a", some 0⟩, rules := [{ kind := .duty, who := "VA", what := "identify 2 CFR 200 notice requirements in NOFA", refs := [⟨UsLaw.Cfr.T38.«s77.12», "", none⟩], quote := "information required to be in notices" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.12», "b", some 1⟩, rules := [{ kind := .duty, who := "VA", what := "identify location for obtaining grant applications in NOFA", refs := [⟨UsLaw.Cfr.T38.«s77.12», "", none⟩], quote := "location for obtaining grant applications;" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.12», "c", some 2⟩, rules := [{ kind := .duty, who := "VA", what := "identify date, time, and place for submitting applications", refs := [⟨UsLaw.Cfr.T38.«s77.12», "", none⟩], quote := "date, time, and place for" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.12», "d", some 3⟩, rules := [{ kind := .duty, who := "VA", what := "identify estimated amount and type of funding available", refs := [⟨UsLaw.Cfr.T38.«s77.12», "", none⟩], quote := "estimated amount and type of grant" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.12», "e", some 4⟩, rules := [{ kind := .duty, who := "VA", what := "identify length of term for grant award in NOFA", refs := [⟨UsLaw.Cfr.T38.«s77.12», "", none⟩], quote := "length of term for the grant" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.12», "f", some 5⟩, rules := [{ kind := .duty, who := "VA", what := "identify minimum and per-mandatory-area evaluation scores in NOFA", refs := [⟨UsLaw.Cfr.T38.«s77.5», "", none⟩, ⟨UsLaw.Cfr.T38.«s77.12», "", none⟩], quote := "minimum scores and scores per mandatory" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.12», "g", some 6⟩, rules := [{ kind := .duty, who := "VA", what := "identify timeframe and manner for payments in NOFA", refs := [⟨UsLaw.Cfr.T38.«s77.12», "", none⟩], quote := "timeframe and manner for payments under" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s77_13 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s77.13»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s77.13», "a", some 0⟩, rules := [{ kind := .power, who := "VA", what := "request sole capable eligible entity to submit grant application", cond := ["entity is sole capable provider and award is warranted"], quote := "VA may request that entity to" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.13», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "VA", what := "determine adaptive sports activity is available only from one entity", refs := [⟨UsLaw.Cfr.T38.«s77.13», "a", some 0⟩], quote := "VA must determine that the adaptive" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.13», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "VA", what := "verify exclusivity via written statement from an entity", refs := [⟨UsLaw.Cfr.T38.«s77.13», "a", some 0⟩], quote := "VA must receive a written statement" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.13», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "VA", what := "verify exclusivity after receiving one or zero applications from NOFA", refs := [⟨UsLaw.Cfr.T38.«s77.13», "a", some 0⟩], quote := "After VA attempts to find competition" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.13», "b", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "obtain package from VA and submit required information within deadline", quote := "applicant must obtain from VA an" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.13», "c", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.13», "c/1", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "include program design and objective linkage in noncompetitive application", refs := [⟨UsLaw.Cfr.T38.«s77.13», "c", some 5⟩], quote := "Information regarding the program design and" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.13», "c/2", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "include applicant eligibility documentation and noncompetitive justification in application", refs := [⟨UsLaw.Cfr.T38.«s77.13», "c", some 5⟩], quote := "Documentation on the eligibility of the" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.13», "c/3", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "include description of adaptive sports activities in application", refs := [⟨UsLaw.Cfr.T38.«s77.13», "c", some 5⟩], quote := "Description of the type of adaptive" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.13», "c/4", some 9⟩, rules := [{ kind := .duty, who := "applicant", what := "include estimated operating costs and operating budget documentation in application", refs := [⟨UsLaw.Cfr.T38.«s77.13», "c", some 5⟩], quote := "Documentation concerning the estimated operating costs" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.13», "c/5", some 10⟩, rules := [{ kind := .duty, who := "applicant", what := "include documentation of needed technical expertise in application", refs := [⟨UsLaw.Cfr.T38.«s77.13», "c", some 5⟩], quote := "Documentation that the applicant has the" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.13», "c/6", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.13», "c/6/i", some 12⟩, rules := [{ kind := .duty, who := "applicant", what := "provide reasonable assurances of adequate financial/administrative support and services", refs := [⟨UsLaw.Cfr.T38.«s77.13», "c", some 5⟩], quote := "provide adequate financial and administrative support" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.13», "c/6/ii", some 13⟩, rules := [{ kind := .duty, who := "applicant", what := "provide reasonable assurances to keep records, submit reports, grant access", refs := [⟨UsLaw.Cfr.T38.«s77.13», "c", some 5⟩], quote := "keep records and submit reports as" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s77_14 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s77.14»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s77.14», "a", some 0⟩, rules := [{ kind := .duty, who := "VA", what := "draft grant agreement after grant is approved for award", quote := "VA will draft a grant agreement" },
+        { kind := .duty, who := "VA", what := "obligate grant amount upon execution of grant agreement", quote := "VA will obligate the grant amount." },
+        { kind := .duty, who := "VA", what := "include provision requiring grantee compliance with part, rules, application", quote := "grant agreement will include a provision" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.14», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.14», "b/1", some 2⟩, rules := [{ kind := .duty, who := "VA", what := "require grant agreement provide title vests in grantee or lessor", cond := ["grant funds used to procure/operate adaptive equipment"], refs := [⟨UsLaw.Cfr.T38.«s77.14», "b", some 1⟩], quote := "Title to the adaptive sports equipment" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.14», "b/2", some 3⟩, rules := [{ kind := .duty, who := "VA", what := "require grant agreement mandate grantee liability insurance on equipment", cond := ["grant funds used to procure/operate adaptive equipment"], refs := [⟨UsLaw.Cfr.T38.«s77.14», "b", some 1⟩], quote := "grantee will at a minimum, provide" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.14», "b/3", some 4⟩, rules := [{ kind := .duty, who := "VA", what := "require grant agreement mandate equipment safety and manufacturer maintenance", cond := ["grant funds used to procure/operate adaptive equipment"], refs := [⟨UsLaw.Cfr.T38.«s77.14», "b", some 1⟩], quote := "Adaptive sports equipment will be safe" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.14», "c/1", some 6⟩, rules := [{ kind := .permission, who := "eligible entity", what := "use portion of grant for administrative and personnel expenses", refs := [⟨UsLaw.Cfr.T38.«s77.14», "c/1/i", some 7⟩, ⟨UsLaw.Cfr.T38.«s77.14», "c/1/ii", some 8⟩, ⟨UsLaw.Cfr.T38.«s77.14», "c/1/iii", some 9⟩], quote := "eligible entity that receives a grant" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.14», "c/1/i", some 7⟩, rules := [{ kind := .prohibition, who := "eligible entity", what := "use over 10 percent of grant for administrative/personnel expenses", when := "activities taking place during fiscal year 2014", amt := "<= 10%", refs := [⟨UsLaw.Cfr.T38.«s77.14», "c/1", some 6⟩], quote := "In the case of a grant" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.14», "c/1/ii", some 8⟩, rules := [{ kind := .prohibition, who := "eligible entity", what := "use over 7.5 percent of grant for administrative/personnel expenses", when := "activities taking place during fiscal year 2015", amt := "<= 7.5%", refs := [⟨UsLaw.Cfr.T38.«s77.14», "c/1", some 6⟩], quote := "In the case of a grant" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.14», "c/1/iii", some 9⟩, rules := [{ kind := .prohibition, who := "eligible entity", what := "use over 5 percent of grant for administrative/personnel expenses", when := "activities during subsequent fiscal years", amt := "<= 5%", refs := [⟨UsLaw.Cfr.T38.«s77.14», "c/1", some 6⟩], quote := "In the case of a grant" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.14», "c/2", some 10⟩, rules := [{ kind := .definition, who := "personnel expenses", what := "employee costs excluding direct participant coaching or training reimbursement", refs := [⟨UsLaw.Cfr.T38.«s77.14», "c/1", some 6⟩], quote := "personnel expenses include any costs associated" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.14», "d", some 11⟩, rules := [{ kind := .permission, who := "grant agreement", what := "authorize grantees to support disabled non-veterans or non-servicemembers", quote := "grant agreement may authorize grantees to" },
+        { kind := .duty, who := "VA", what := "prohibit grant funds from supporting non-veterans and non-servicemembers", refs := [⟨UsLaw.Cfr.T38.«s77.14», "d", some 11⟩], quote := "will prohibit grant funds from being" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.14», "e", some 12⟩, rules := [{ kind := .duty, who := "VA", what := "prohibit grant funds from supporting barred veterans and former servicemembers", refs := [⟨UsLaw.Usc.T38.«s5303», "", none⟩, ⟨UsLaw.Usc.T38.«s5303A», "", none⟩, ⟨UsLaw.Cfr.T38.«s3.12», "", none⟩], quote := "grant agreement will prohibit grant funds" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s77_15 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s77.15»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s77.15», "a", some 0⟩, rules := [{ kind := .duty, who := "VA", what := "pay grantees in accordance with timeframes and manner in NOFA", quote := "Grantees are to be paid in" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.15», "b", some 1⟩, rules := [{ kind := .prohibition, who := "grantees", what := "pay subgrantees grant funds for sports non-Paralympic instruction/participation/competition", exc := ["instruction, participation, and competition in Paralympic sports"], quote := "Payments of grant funds by grantees" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s77_16 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s77.16»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s77.16», "a", some 0⟩, rules := [{ kind := .duty, who := "all grantees", what := "submit annual report setting forth specified information", when := "not later than 60 days after fiscal year end", refs := [⟨UsLaw.Cfr.T38.«s77.16», "a/1", some 1⟩, ⟨UsLaw.Cfr.T38.«s77.16», "a/2", some 2⟩, ⟨UsLaw.Cfr.T38.«s77.16», "a/3", some 3⟩, ⟨UsLaw.Cfr.T38.«s77.16», "a/4", some 4⟩, ⟨UsLaw.Cfr.T38.«s77.16», "a/5", some 5⟩, ⟨UsLaw.Cfr.T38.«s77.16», "a/6", some 6⟩], quote := "All grantees must submit to VA" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.16», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.16», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.16», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.16», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.16», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.16», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.16», "b", some 7⟩, rules := [{ kind := .duty, who := "all grantees", what := "submit quarterly report including required annual report information", when := "30 days after close of quarter", refs := [⟨UsLaw.Cfr.T38.«s77.16», "a", some 0⟩], quote := "All grantees must submit to VA" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.16», "c", some 8⟩, rules := [{ kind := .duty, who := "grantee", what := "report to VA program changes causing grant deviations", quote := "Any changes in a grantee's program" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.16», "d", some 9⟩, rules := [{ kind := .power, who := "VA", what := "request additional reporting requirements to assess effectiveness", quote := "Additional reporting requirements may be requested" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.16», "e", some 10⟩, rules := [{ kind := .effect, who := "grantee", what := "ineligible for grant for subsequent fiscal year", cond := ["grantee fails to submit required annual report"], refs := [⟨UsLaw.Cfr.T38.«s77.16», "a", some 0⟩], quote := "grantee shall not be eligible to" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s77_17 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s77.17»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s77.17», "a", some 0⟩, rules := [{ kind := .power, who := "VA", what := "recover funds not used in accordance with agreement", quote := "VA may recover from the grantee" },
+        { kind := .procedure, who := "VA and grantee", what := "issue recovery notice and submit response within 30 days", cond := ["VA decides to recover funds"], quote := "VA will issue to the grantee" },
+        { kind := .power, who := "VA", what := "determine whether action will be taken to recover funds", when := "after review of submitted documentation", quote := "VA will determine whether action will" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.17», "b", some 1⟩, rules := [{ kind := .duty, who := "VA", what := "stop further grant payments until funds recovered and resolved", when := "final decision to recover funds is made", quote := "VA must stop further payments of" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s77_18 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s77.18»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s77.18», "", none⟩, rules := [{ kind := .right, who := "VA", what := "visit grantee locations using grant funds at reasonable times", quote := "VA has the right, at all" },
+        { kind := .power, who := "VA", what := "conduct inspections of program locations and records", quote := "VA may conduct inspections of all" },
+        { kind := .permission, who := "VA", what := "accompany grantee delivering services away from business place", quote := "VA may accompany the grantee" },
+        { kind := .duty, who := "grantee", what := "provide reasonable facilities and assistance for VA visits", cond := ["VA visits premises of grantee or subcontractor"], quote := "grantee must provide, and must require" },
+        { kind := .duty, who := "VA", what := "perform visits and evaluations without unduly delaying services", quote := "All visits and evaluations will be" }] }],
+    worded := [none] }
+
+noncomputable def c_s77_19 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s77.19»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s77.19», "a", some 0⟩, rules := [{ kind := .duty, who := "all recipients", what := "comply with Single Audit Act requirements per 2 CFR 200", quote := "All recipients will comply with applicable" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.19», "b", some 1⟩, rules := [{ kind := .duty, who := "all grantees", what := "use financial management system complying with 2 CFR 200", quote := "All grantees must use a financial" },
+        { kind := .duty, who := "grantees", what := "meet applicable requirements of OMB Cost Principles", quote := "Grantees must meet the applicable requirements" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s77_2 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s77.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s77.2», "", none⟩, rules := [{ kind := .definition, who := "adaptive sports", what := "sport adapted or created specifically for disabled persons", quote := "Adaptive sports means a sport that" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.2», "1", some 0⟩, rules := [{ kind := .definition, who := "adaptive sports activities", what := "instruction, participation, and competition in adaptive sports", refs := [⟨UsLaw.Cfr.T38.«s77.2», "", none⟩], quote := "Instruction, participation, and competition in adaptive" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.2», "2", some 1⟩, rules := [{ kind := .definition, who := "adaptive sports activities", what := "training and technical assistance to administrators, coaches, therapists, employees, others", refs := [⟨UsLaw.Cfr.T38.«s77.2», "", none⟩], quote := "Training and technical assistance to program" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.2», "3", some 2⟩, rules := [{ kind := .definition, who := "adaptive sports activities", what := "coordination, classification, assessment, equipment, supplies, evaluation, implementation activities", refs := [⟨UsLaw.Cfr.T38.«s77.2», "", none⟩], quote := "Coordination, Paralympic classification of athletes" },
+        { kind := .definition, who := "adaptive sports grant", what := "grant awarded or to be awarded under this part", refs := [⟨UsLaw.Cfr.T38.«s77.2», "", none⟩], quote := "Adaptive sports grant means a grant" },
+        { kind := .definition, who := "adaptive sports grant agreement", what := "agreement executed between VA and grantee under section 77.17", refs := [⟨UsLaw.Cfr.T38.«s77.17», "", none⟩], quote := "Adaptive sports grant agreement means the agreement" },
+        { kind := .definition, who := "applicant", what := "eligible entity submitting application for adaptive sports grant", refs := [⟨UsLaw.Cfr.T38.«s77.2», "", none⟩], quote := "Applicant means an eligible entity that" },
+        { kind := .definition, who := "DoD", what := "Department of Defense", quote := "DoD means the Department of Defense." },
+        { kind := .definition, who := "eligible entity", what := "non-Federal entity with significant qualifying adaptive sports program experience", refs := [⟨UsLaw.Cfr.T38.«s77.2», "", none⟩], quote := "Eligible entity means a Non-Federal Government" },
+        { kind := .duty, who := "eligible entity", what := "provide documentation verifying partnership experience to implement proposed activities", cond := ["multiple entities engaged in adaptive sports activities"], refs := [⟨UsLaw.Cfr.T38.«s77.2», "", none⟩], quote := "entity applying for the adaptive sports" },
+        { kind := .definition, who := "grantee", what := "entity awarded adaptive sports grant under this part", refs := [⟨UsLaw.Cfr.T38.«s77.2», "", none⟩], quote := "Grantee means an entity that is" },
+        { kind := .definition, who := "International Paralympic Committee (IPC)", what := "global governing body of the Paralympic movement", quote := "International Paralympic Committee (IPC) means the" },
+        { kind := .definition, who := "large-scale adaptive sports program", what := "authorized program of NPC/NGB, externally validated, or threshold-meeting program", refs := [⟨UsLaw.Cfr.T38.«s77.2», "", none⟩], quote := "Large-scale adaptive sports program means (1)" },
+        { kind := .definition, who := "National Governing Body (NGB)", what := "organization looking after sport aspects responsible for training/competition/development", quote := "National Governing Body (NGB) means an" },
+        { kind := .definition, who := "National Paralympic Committee (NPC)", what := "national organization recognized by IPC as sole disabled athletes representative", refs := [⟨UsLaw.Cfr.T38.«s77.2», "", none⟩], quote := "National Paralympic Committee (NPC) means the" },
+        { kind := .definition, who := "notice of funding availability (NOFA)", what := "notice published on OMB Web site under specified rules", refs := [⟨UsLaw.Cfr.T38.«s77.13», "", none⟩], quote := "Notice of funding availability (NOFA) means" },
+        { kind := .definition, who := "Paralympics", what := "international contests for disabled athletes associated with Olympic Games", quote := "Paralympics means a series of international" },
+        { kind := .definition, who := "participant", what := "disabled veteran or Armed Forces member receiving grantee adaptive activities", refs := [⟨UsLaw.Cfr.T38.«s77.2», "", none⟩], quote := "Participant means a disabled veteran or" },
+        { kind := .definition, who := "partnership", what := "arrangement agreeing to cooperate not limited to legal partnership", quote := "Partnership means any type of arrangement" },
+        { kind := .definition, who := "peer review", what := "expert evaluation of grant applications based on selection criteria", refs := [⟨UsLaw.Cfr.T38.«s77.13», "", none⟩], quote := "Peer review means the technical and" },
+        { kind := .definition, who := "persons with a disability", what := "includes persons with physical and intellectual disabilities", quote := "Persons with a disability includes persons" },
+        { kind := .definition, who := "sport", what := "physical activity governed by rules aiming to improve ability/skills", quote := "Sport means a usually competitive individual" },
+        { kind := .definition, who := "VA", what := "Department of Veterans Affairs", quote := "VA means the Department of Veterans" },
+        { kind := .definition, who := "veteran", what := "person described in 38 CFR 3.1", refs := [⟨UsLaw.Cfr.T38.«s3.1», "", none⟩], quote := "Veteran means a person described in" },
+        { kind := .definition, who := "Veterans Service Organization (VSO)", what := "recognized representation organization, subgroup, or registered primary mission nonprofit", refs := [⟨UsLaw.Usc.T38.«s5902», "", none⟩], quote := "Veterans Service Organization (VSO) means an" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s77_20 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s77.20»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s77.20», "", none⟩, rules := [{ kind := .duty, who := "grantees", what := "ensure records are maintained under 2 CFR part 200", quote := "Grantees must ensure that records are" },
+        { kind := .duty, who := "grantees", what := "produce records at VA's request", quote := "Grantees must produce such records at" }] }],
+    worded := [none] }
+
+noncomputable def c_s77_21 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s77.21»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s77.21», "", none⟩, rules := [{ kind := .effect, who := "requirements in 38 CFR parts 43 and 49", what := "superseded by 2 CFR part 200 for this part", quote := "requirements in 38 CFR parts 43" }] }],
+    worded := [none] }
+
+noncomputable def c_s77_3 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s77.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s77.3», "a", some 0⟩, rules := [{ kind := .power, who := "VA", what := "award adaptive sports grants to eligible entities", quote := "VA may award adaptive sports grants" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.3», "b", some 1⟩, rules := [{ kind := .duty, who := "VA", what := "specify maximum grant amounts to be awarded in NOFA", quote := "maximum grant amounts to be awarded" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.3», "c", some 2⟩, rules := [{ kind := .exemption, who := "grantee", what := "provide matching funds as condition of receiving grant", quote := "grantee will not be required to" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.3», "d", some 3⟩, rules := [{ kind := .prohibition, who := "grantee", what := "charge participants fee for providing application adaptive sports activities", refs := [⟨UsLaw.Cfr.T38.«s77.2», "", none⟩], quote := "grantee may not charge participants a" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.3», "e", some 4⟩, rules := [{ kind := .effect, who := "Secretary decisions", what := "final and not subject to veterans benefits appeal rights", quote := "decisions of the Secretary are final" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s77_4 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s77.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s77.4», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "submit to VA complete grant application package", quote := "applicant must submit to VA a" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.4», "b", some 1⟩, rules := [{ kind := .permission, who := "grantee", what := "apply for renewal grant", cond := ["grantee's program will remain substantially the same"], when := "after receiving an initial grant", quote := "grantees may apply for a renewal" },
+        { kind := .duty, who := "grantee", what := "submit to VA complete renewal application described in NOFA", quote := "grantee must submit to VA a" },
+        { kind := .effect, who := "renewal applications", what := "competitive grants evaluated under competitive grant selection processes", quote := "renewal applications are competitive grants and" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.4», "c", some 2⟩, rules := [{ kind := .permission, who := "adaptive sports entity", what := "submit noncompetitive application meeting NOFA competitive grant format", cond := ["condition exists for noncompetitive grant"], refs := [⟨UsLaw.Cfr.T38.«s77.15», "", none⟩], quote := "adaptive sports entity may submit a" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s77_5 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s77.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s77.5», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.5», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "VA", what := "review applications on clarity of stated adaptive sports activities", refs := [⟨UsLaw.Cfr.T38.«s77.5», "a", some 0⟩], quote := "adaptive sports activities to be provided" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.5», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "VA", what := "review applications on clearly defined proposed program objectives", refs := [⟨UsLaw.Cfr.T38.«s77.5», "a", some 0⟩], quote := "objectives of the proposed program are" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.5», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "VA", what := "review applications on factual, reasoned program design linked to objectives", refs := [⟨UsLaw.Cfr.T38.«s77.5», "a", some 0⟩], quote := "program design is based on facts" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.5», "a/4", some 4⟩, rules := [{ kind := .procedure, who := "VA", what := "review applications on adequacy of program management structure", refs := [⟨UsLaw.Cfr.T38.«s77.5», "a", some 0⟩], quote := "program management structure is adequate to" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.5», "a/5", some 5⟩, rules := [{ kind := .procedure, who := "VA", what := "review applications on applicant demonstrated capability to support program", refs := [⟨UsLaw.Cfr.T38.«s77.5», "a", some 0⟩], quote := "applicant's capability (including support provided" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.5», "a/6", some 6⟩, rules := [{ kind := .procedure, who := "VA", what := "review applications on reasonable, allowable, good value budgeted costs", refs := [⟨UsLaw.Cfr.T38.«s77.5», "a", some 0⟩], quote := "Budgeted costs are reasonable, allowable and" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.5», "a/7", some 7⟩, rules := [{ kind := .procedure, who := "VA", what := "review applications on opportunities in regions with limited opportunities", refs := [⟨UsLaw.Cfr.T38.«s77.5», "a", some 0⟩], quote := "proposed program provides adaptive sports opportunities" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.5», "a/8", some 8⟩, rules := [{ kind := .procedure, who := "VA", what := "review applications on activities meeting current needs and priorities", refs := [⟨UsLaw.Cfr.T38.«s77.5», "a", some 0⟩], quote := "proposed program provides an adaptive sports" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.5», "a/9", some 9⟩, rules := [{ kind := .procedure, who := "VA", what := "review applications on inclusion of required information under 38 USC 521A(c)", refs := [⟨UsLaw.Usc.T38.«s521A», "c", some 4⟩, ⟨UsLaw.Cfr.T38.«s77.5», "a", some 0⟩], quote := "Inclusion of all required information in" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.5», "b", some 10⟩, rules := [{ kind := .permission, who := "VA", what := "clarify selection criteria in NOFA announcements", refs := [⟨UsLaw.Cfr.T38.«s77.5», "a", some 0⟩], quote := "NOFA announcements may also clarify the" },
+        { kind := .duty, who := "VA", what := "specify relative weight for each selection criterion in NOFA", refs := [⟨UsLaw.Cfr.T38.«s77.5», "a", some 0⟩], quote := "relative weight (point value) for each" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s77_6 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s77.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s77.6», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "submit revised SF 424 and 424C with narrative description", cond := ["applicant seeks to amend grant application"], quote := "applicant seeking to amend its grant" },
+        { kind := .permission, who := "applicant", what := "submit amendment after submission deadline and prior to award", exc := ["amendment changes scope of application"], quote := "applicant may submit an amendment after" },
+        { kind := .prohibition, who := "applicant", what := "increase requested grant amount by over 10 percent via amendment", when := "after deadline and prior to grant award", amt := "<= 10%", quote := "cannot increase the amount of the" }] }],
+    worded := [none] }
+
+noncomputable def c_s77_7 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s77.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s77.7», "", none⟩, rules := [{ kind := .permission, who := "applicant", what := "withdraw application by submitting written document to VA", quote := "applicant may withdraw its application by" }] }],
+    worded := [none] }
+
+noncomputable def c_s77_8 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s77.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s77.8», "a", some 0⟩, rules := [{ kind := .permission, who := "applicant", what := "submit application per NOFA instructions on or before deadline", quote := "applicant may submit, on or before" },
+        { kind := .duty, who := "applicant", what := "have application signed by authorized applicant representative", refs := [⟨UsLaw.Cfr.T38.«s77.8», "a", some 0⟩], quote := "application must be signed by the" },
+        { kind := .power, who := "VA", what := "require applicants in NOFA to submit pre-application", quote := "VA may require in the NOFA" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.8», "b/1", some 2⟩, rules := [{ kind := .permission, who := "eligible entities", what := "enter into partnerships and submit joint applications for grants", quote := "Eligible entities may enter into partnerships" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.8», "b/2", some 3⟩, rules := [{ kind := .permission, who := "applicants", what := "submit joint application with separate budgets or combined budget", quote := "joint application made by two or" },
+        { kind := .power, who := "VA", what := "make separate awards or single award with separate amounts", cond := ["joint application presents separate budgets"], refs := [⟨UsLaw.Cfr.T38.«s77.8», "b/1", some 2⟩], quote := "VA may make separate awards, or" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.8», "c", some 4⟩, rules := [{ kind := .duty, who := "VA", what := "evaluate all applications submitted", quote := "All applications submitted shall be evaluated." },
+        { kind := .power, who := "VA", what := "use additional internal evaluations or peer reviews after initial review", quote := "additional internal evaluations and/or peer reviews" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.8», "d", some 5⟩, rules := [{ kind := .power, who := "VA", what := "consider prior award noncompliance and incomplete prior submissions", cond := ["applicant previously received award from Federal agency"], quote := "applicant's noncompliance with requirements applicable" },
+        { kind := .duty, who := "VA", what := "afford applicant notice and reasonable opportunity to rebut basis", cond := ["VA proposes to deny grant based on prior award noncompliance"], quote := "VA shall do so only after" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.8», "e", some 6⟩, rules := [{ kind := .duty, who := "applicants", what := "meet and maintain standards of fiscal integrity under 2 CFR 200", quote := "Applicants must meet and maintain standards" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.8», "f", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.8», "f/1", some 8⟩, rules := [{ kind := .power, who := "VA", what := "approve application for funding in whole or in part", refs := [⟨UsLaw.Cfr.T38.«s77.8», "f", some 7⟩], quote := "Approve the application for funding, in" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.8», "f/2", some 9⟩, rules := [{ kind := .power, who := "VA", what := "disapprove acceptable quality application due to relative funding rank", refs := [⟨UsLaw.Cfr.T38.«s77.8», "f", some 7⟩], quote := "Determine that the application is of" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.8», "f/3", some 10⟩, rules := [{ kind := .power, who := "VA", what := "disapprove application for insufficient criteria score or other reason", refs := [⟨UsLaw.Cfr.T38.«s77.8», "f", some 7⟩], quote := "Disapprove the application for failure to" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.8», "f/4", some 11⟩, rules := [{ kind := .power, who := "VA", what := "defer action on application for lack of funds or review", refs := [⟨UsLaw.Cfr.T38.«s77.8», "f", some 7⟩], quote := "Defer action on the application for" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.8», "g", some 12⟩, rules := [{ kind := .duty, who := "VA", what := "notify applicant in writing of disposition of application", quote := "VA will notify the applicant in" },
+        { kind := .duty, who := "VA", what := "issue signed grant agreement form to approved applicant", quote := "signed grant agreement form will be" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s77.8», "h", some 13⟩, rules := [{ kind := .effect, who := "Federal financial assistance", what := "normally available only for obligations incurred after effective date", quote := "Federal financial assistance is normally available" },
+        { kind := .permission, who := "recipients", what := "receive reimbursement for pre-effective date costs authorized by VA", cond := ["costs authorized in NOFA, agreement, or writing, and allowable"], quote := "Recipients may be reimbursed for costs" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s77_9 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s77.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s77.9», "", none⟩, rules := [{ kind := .power, who := "VA", what := "request pre-applications in NOFA for competitive and noncompetitive applications", quote := "VA may request pre-applications for competitive" }] }],
+    worded := [none] }
+
+noncomputable def c_s78_0 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s78.0»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s78.0», "a", some 0⟩, rules := [{ kind := .purpose, who := "Staff Sergeant Parker Gordon Fox Suicide Prevention Grant Program", what := "reduce veteran suicide through suicide prevention services grants", quote := "This part implements the Staff Sergeant" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.0», "b", some 1⟩, rules := [{ kind := .effect, who := "suicide prevention services covered by this part", what := "services addressing needs and reducing suicide risk", quote := "Suicide prevention services covered by this" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s78_10 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s78.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s78.10», "a", some 0⟩, rules := [{ kind := .effect, who := "person", what := "eligible individual under this part", cond := ["at risk of suicide and meeting statutory definition"], refs := [⟨UsLaw.Cfr.T38.«s78.10», "b", some 1⟩], quote := "To be an eligible individual under" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.10», "b", some 1⟩, rules := [{ kind := .definition, who := "risk of suicide", what := "exposure to or existence of specified risk factors", refs := [⟨UsLaw.Cfr.T38.«s78.10», "b/1", some 2⟩, ⟨UsLaw.Cfr.T38.«s78.10», "b/2", some 3⟩, ⟨UsLaw.Cfr.T38.«s78.10», "b/3", some 4⟩], quote := "risk of suicide means exposure to," }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.10», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.10», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.10», "b/3", some 4⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s78_100 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s78.100»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s78.100», "", none⟩, rules := [{ kind := .prohibition, who := "Grantees", what := "charge fee to participants for grant-funded services", quote := "Grantees must not charge a fee" }] }],
+    worded := [none] }
+
+noncomputable def c_s78_105 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s78.105»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s78.105», "", none⟩, rules := [{ kind := .prohibition, who := "grantees", what := "use grant funds for direct cash assistance", refs := [⟨UsLaw.Cfr.T38.«s78.105», "a", some 0⟩], quote := "not authorized to use suicide prevention" },
+        { kind := .prohibition, who := "grantees", what := "use grant funds for prohibited legal services", refs := [⟨UsLaw.Cfr.T38.«s78.105», "b", some 1⟩, ⟨UsLaw.Cfr.T38.«s78.80», "g", some 19⟩], quote := "" },
+        { kind := .prohibition, who := "grantees", what := "use grant funds for unapproved medical or dental care", exc := ["clinical services authorized under § 78.60"], refs := [⟨UsLaw.Cfr.T38.«s78.105», "c", some 2⟩, ⟨UsLaw.Cfr.T38.«s78.60», "", none⟩], quote := "" },
+        { kind := .prohibition, who := "grantees", what := "use grant funds for activities illegal under Federal law", refs := [⟨UsLaw.Cfr.T38.«s78.105», "d", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.105», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.105», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.105», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.105», "d", some 3⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s78_110 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s78.110»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s78.110», "", none⟩, rules := [{ kind := .duty, who := "VA", what := "publish NOFO on grants.gov", when := "when funds are available", refs := [⟨UsLaw.Cfr.T38.«s78.110», "a", some 0⟩, ⟨UsLaw.Cfr.T38.«s78.110», "b", some 1⟩, ⟨UsLaw.Cfr.T38.«s78.110», "c", some 2⟩, ⟨UsLaw.Cfr.T38.«s78.110», "d", some 3⟩, ⟨UsLaw.Cfr.T38.«s78.110», "e", some 4⟩, ⟨UsLaw.Cfr.T38.«s78.110», "f", some 5⟩, ⟨UsLaw.Cfr.T38.«s78.110», "g", some 6⟩, ⟨UsLaw.Cfr.T38.«s78.110», "h", some 7⟩, ⟨UsLaw.Cfr.T38.«s78.110», "h/i", some 8⟩], quote := "VA will publish a NOFO on" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.110», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.110», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.110», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.110», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.110», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.110», "f", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.110», "g", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.110», "h", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.110», "h/i", some 8⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s78_115 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s78.115»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s78.115», "a", some 0⟩, rules := [{ kind := .duty, who := "VA", what := "draft grant agreement and obligate grant funds", when := "after applicant selected under § 78.30", refs := [⟨UsLaw.Cfr.T38.«s78.115», "a/1", some 1⟩, ⟨UsLaw.Cfr.T38.«s78.115», "a/2", some 2⟩, ⟨UsLaw.Cfr.T38.«s78.115», "a/3", some 3⟩, ⟨UsLaw.Cfr.T38.«s78.30», "", none⟩], quote := "VA will draft a suicide prevention" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.115», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.115», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.115», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.115», "b", some 4⟩, rules := [{ kind := .duty, who := "VA", what := "draft grant agreement and obligate renewal grant funds", when := "after grantee selected under § 78.40", refs := [⟨UsLaw.Cfr.T38.«s78.115», "a", some 0⟩, ⟨UsLaw.Cfr.T38.«s78.40», "", none⟩], quote := "VA will draft a suicide prevention" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.115», "c", some 5⟩, rules := [{ kind := .prohibition, who := "anyone", what := "use funds to replace previously used or designated funds", quote := "No funds provided under this part" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s78_120 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s78.120»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s78.120», "a", some 0⟩, rules := [{ kind := .effect, who := "grantee", what := "maximum grant funding is $750,000 per fiscal year", amt := "$750,000", quote := "maximum funding that a grantee may" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.120», "b", some 1⟩, rules := [{ kind := .procedure, who := "Grantees", what := "payment in accordance with NOFO timeframes and manner", quote := "Grantees are to be paid in" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s78_125 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s78.125»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s78.125», "a", some 0⟩, rules := [{ kind := .duty, who := "grantee", what := "submit written request and obtain approval for significant change", when := "prior to implementing significant change", refs := [⟨UsLaw.Cfr.T38.«s78.125», "a/1", some 1⟩, ⟨UsLaw.Cfr.T38.«s78.125», "a/2", some 2⟩], quote := "grantee must submit to VA a" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.125», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.125», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.125», "b", some 3⟩, rules := [{ kind := .power, who := "VA", what := "require grantee to submit Corrective Action Plan", cond := ["quarterly expenditures or activities vary from agreement"], refs := [⟨UsLaw.Cfr.T38.«s78.125», "b/1", some 4⟩, ⟨UsLaw.Cfr.T38.«s78.125», "b/2", some 5⟩], quote := "VA may require that the grantee" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.125», "b/1", some 4⟩, rules := [{ kind := .duty, who := "grantee", what := "include cause, variance reason, actions, and timetable in CAP", quote := "CAP must identify the expenditure or" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.125», "b/2", some 5⟩, rules := [{ kind := .duty, who := "VA", what := "send letter approving or disapproving CAP after receipt", quote := "VA will send a letter to" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.125», "c", some 6⟩, rules := [{ kind := .duty, who := "Grantees", what := "inform VA of key personnel and address changes", when := "within 30 days of change", quote := "Grantees must inform VA in writing" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s78_130 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s78.130»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s78.130», "", none⟩, rules := [{ kind := .right, who := "Organizations that are faith-based", what := "participate in SSG Fox SPGP on same basis", quote := "eligible, on the same basis as" }] }],
+    worded := [none] }
+
+noncomputable def c_s78_135 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s78.135»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s78.135», "a", some 0⟩, rules := [{ kind := .power, who := "VA", what := "visit locations and inspect program locations and records", quote := "VA has the right, at all" },
+        { kind := .duty, who := "VA", what := "obtain participant consent before accompanying grantee to participant's home", cond := ["grantee visits participant's home"], quote := "VA will only accompany the grantee" },
+        { kind := .duty, who := "grantee", what := "provide facilities and assistance for safety of VA representatives", cond := ["visit made on grantee or partner premises"], quote := "grantee must provide, and must require" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.135», "b", some 1⟩, rules := [{ kind := .effect, who := "VA inspection authority", what := "confers no authority over management or control", quote := "carries with it no authority over" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s78_140 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s78.140»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s78.140», "a", some 0⟩, rules := [{ kind := .duty, who := "Grantees", what := "comply with Uniform Administrative Requirements and Cost Principles", quote := "Grantees must comply with applicable requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.140», "b", some 1⟩, rules := [{ kind := .duty, who := "Grantees", what := "use financial management system meeting 2 CFR part 200", quote := "Grantees must use a financial management" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.140», "c", some 2⟩, rules := [{ kind := .duty, who := "grantee", what := "make payment only for allowable, allocable, reasonable costs", quote := "Payment up to the amount specified" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.140», "d", some 3⟩, rules := [{ kind := .effect, who := "grantee administrative costs", what := "consistent with 2 CFR part 200", quote := "Costs for administration by a grantee" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s78_145 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s78.145»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s78.145», "a", some 0⟩, rules := [{ kind := .power, who := "VA", what := "require grantees to provide written reports, answers, or questionnaires", quote := "VA may require grantees to provide" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.145», "b", some 1⟩, rules := [{ kind := .duty, who := "grantee", what := "submit annual report on projects, operations, and compliance", when := "at least once per year", quote := "each grantee must submit to VA" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.145», "c", some 2⟩, rules := [{ kind := .power, who := "VA", what := "request additional reports or information", quote := "VA may request additional reports or" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.145», "d", some 3⟩, rules := [{ kind := .duty, who := "grantee", what := "cite grant number on all pages and submit timely", quote := "All pages of the reports must" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.145», "e", some 4⟩, rules := [{ kind := .duty, who := "Grantees", what := "provide consent to VA to post report information", quote := "Grantees must provide VA with consent" },
+        { kind := .duty, who := "Grantees", what := "clearly mark confidential individual participant information", quote := "Grantees shall clearly mark information that" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s78_15 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s78.15»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s78.15», "a", some 0⟩, rules := [{ kind := .procedure, who := "applicant", what := "submit complete suicide prevention services grant application package", quote := "an applicant must submit to VA" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.15», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.15», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.15», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.15», "a/3/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.15», "a/3/ii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.15», "a/3/iii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.15», "a/3/iv", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.15», "a/3/v", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.15», "a/4", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.15», "a/5", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.15», "a/6", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.15», "a/7", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.15», "a/7/i", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.15», "a/7/ii", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.15», "a/7/iii", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.15», "a/7/iv", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.15», "a/7/v", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.15», "a/7/vi", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.15», "a/8", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.15», "a/9", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.15», "a/10", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.15», "a/11", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.15», "a/12", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.15», "a/13", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.15», "a/14", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.15», "a/15", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.15», "b", some 27⟩, rules := [{ kind := .permission, who := "grantee", what := "submit application for renewal of suicide prevention services grant", cond := ["program will remain substantially the same"], quote := "grantees may submit an application for" },
+        { kind := .procedure, who := "grantee", what := "submit complete grant renewal application package to apply", quote := "To apply for renewal of a" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.15», "c", some 28⟩, rules := [{ kind := .power, who := "VA", what := "request in writing other relevant information or documentation", quote := "VA may request in writing that" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28] }
+
+noncomputable def c_s78_150 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s78.150»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s78.150», "", none⟩, rules := [{ kind := .duty, who := "Grantees", what := "maintain compliance records for at least three years", amt := ">= 3 years", quote := "records are maintained for at least" },
+        { kind := .duty, who := "Grantees", what := "produce records at VA's request", quote := "Grantees must produce such records at" }] }],
+    worded := [none] }
+
+noncomputable def c_s78_155 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s78.155»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s78.155», "", none⟩, rules := [{ kind := .duty, who := "VA", what := "provide technical assistance to applicants and grantees", quote := "VA will provide technical assistance, as necessary" }] }],
+    worded := [none] }
+
+noncomputable def c_s78_160 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s78.160»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s78.160», "", none⟩, rules := [{ kind := .power, who := "VA", what := "enforce this part through appropriate actions", quote := "VA will enforce this part through" }] }],
+    worded := [none] }
+
+noncomputable def c_s78_165 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s78.165»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s78.165», "", none⟩, rules := [{ kind := .procedure, who := "VA", what := "close out grants under 2 CFR part 200", quote := "Suicide prevention services grants will be" }] }],
+    worded := [none] }
+
+noncomputable def c_s78_20 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s78.20»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s78.20», "", none⟩, rules := [{ kind := .duty, who := "VA", what := "score only applicants meeting all specified threshold requirements", refs := [⟨UsLaw.Cfr.T38.«s78.20», "a", some 0⟩, ⟨UsLaw.Cfr.T38.«s78.20», "b", some 1⟩, ⟨UsLaw.Cfr.T38.«s78.20», "c", some 2⟩, ⟨UsLaw.Cfr.T38.«s78.20», "d", some 3⟩, ⟨UsLaw.Cfr.T38.«s78.20», "e", some 4⟩, ⟨UsLaw.Cfr.T38.«s78.20», "f", some 5⟩, ⟨UsLaw.Cfr.T38.«s78.20», "g", some 6⟩], quote := "VA will only score applicants who" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.20», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.20», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.20», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.20», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.20», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.20», "f", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.20», "g", some 6⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s78_25 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s78.25»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s78.25», "", none⟩, rules := [{ kind := .duty, who := "VA", what := "score applicants applying for suicide prevention services grant", quote := "VA will score applicants" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.25», "a", some 0⟩, rules := [{ kind := .duty, who := "VA", what := "award points based on background, qualifications, experience, and past performance", quote := "VA will award points based" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.25», "a/1/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.25», "a/1/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.25», "a/1/iii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.25», "a/2/i", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.25», "a/2/ii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.25», "a/3/i", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.25», "a/3/ii", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.25», "a/3/iii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.25», "a/3/iv", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.25», "b", some 13⟩, rules := [{ kind := .duty, who := "VA", what := "award points based on program concept and services plan", quote := "VA will award points based" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.25», "b/1/i", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.25», "b/1/ii", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.25», "b/2/i", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.25», "b/2/ii", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.25», "b/2/iii", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.25», "b/3/i", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.25», "b/3/ii", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.25», "b/4/i", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.25», "b/4/ii", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.25», "b/5", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.25», "b/6", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.25», "b/7", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.25», "c", some 30⟩, rules := [{ kind := .duty, who := "VA", what := "award points based on quality assurance and evaluation plan", quote := "VA will award points based" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.25», "c/1/i", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.25», "c/1/ii", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.25», "c/2/i", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.25», "c/2/ii", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.25», "c/2/iii", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.25», "c/3", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.25», "c/4", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.25», "d", some 40⟩, rules := [{ kind := .duty, who := "VA", what := "award points based on financial capability and plan", quote := "VA will award points based" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.25», "d/1", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.25», "d/2/i", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.25», "d/2/ii", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.25», "e", some 45⟩, rules := [{ kind := .duty, who := "VA", what := "award points based on area linkages and relations", quote := "VA will award points based" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.25», "e/1", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.25», "e/2", some 47⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.25», "e/3/i", some 49⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.25», "e/3/ii", some 50⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.25», "e/4", some 51⟩, rules := [] }],
+    worded := [none, some 0, some 2, some 3, some 4, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 18, some 19, some 20, some 22, some 23, some 25, some 26, some 27, some 28, some 29, some 30, some 32, some 33, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 43, some 44, some 45, some 46, some 47, some 49, some 50, some 51] }
+
+noncomputable def c_s78_30 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s78.30»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s78.30», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.30», "a", some 0⟩, rules := [{ kind := .duty, who := "VA", what := "score all applicants meeting threshold requirements using scoring criteria", refs := [⟨UsLaw.Cfr.T38.«s78.20», "", none⟩, ⟨UsLaw.Cfr.T38.«s78.25», "", none⟩], quote := "VA will score all applicants" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.30», "b", some 1⟩, rules := [{ kind := .duty, who := "VA", what := "group applicants within applicable funding priorities", cond := ["funding priorities are in NOFO"], quote := "VA will group applicants within" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.30», "c", some 2⟩, rules := [{ kind := .duty, who := "VA", what := "rank qualifying applicants highest to lowest within priority group", quote := "VA will rank those applicants" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.30», "d", some 3⟩, rules := [{ kind := .duty, who := "VA", what := "use ranking as primary selection basis with specified considerations", refs := [⟨UsLaw.Cfr.T38.«s78.30», "d/1", some 4⟩, ⟨UsLaw.Cfr.T38.«s78.30», "d/2", some 5⟩, ⟨UsLaw.Cfr.T38.«s78.30», "d/3", some 12⟩], quote := "VA will use the applicant's" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.30», "d/1", some 4⟩, rules := [{ kind := .duty, who := "VA", what := "give preference to applicants demonstrating suicide prevention service capacity", quote := "VA will give preference to" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.30», "d/2", some 5⟩, rules := [{ kind := .permission, who := "VA", what := "prioritize distribution of grants to specified areas", quote := "VA may prioritize the distribution" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.30», "d/2/i", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.30», "d/2/ii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.30», "d/2/iii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.30», "d/2/iv", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.30», "d/2/v", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.30», "d/2/vi", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.30», "d/3", some 12⟩, rules := [{ kind := .duty, who := "VA", what := "ensure grants distribution to specified areas and applicants", quote := "VA will ensure that suicide" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.30», "d/3/i", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.30», "d/3/ii", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.30», "d/3/iii", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.30», "e", some 16⟩, rules := [{ kind := .duty, who := "VA", what := "fund highest-ranked applicants within highest priority group", refs := [⟨UsLaw.Cfr.T38.«s78.30», "d", some 3⟩], quote := "VA will fund the highest-ranked" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.30», "f", some 17⟩, rules := [{ kind := .permission, who := "VA", what := "select applicant bypassed due to procedural error", cond := ["no material change in information"], quote := "VA may select that applicant" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s78_35 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s78.35»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s78.35», "", none⟩, rules := [{ kind := .duty, who := "VA", what := "score renewal applicants using criteria with NOFO point values", quote := "VA will score grantees who" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.35», "a", some 0⟩, rules := [{ kind := .duty, who := "VA", what := "award points based on success of grantee's program", refs := [⟨UsLaw.Cfr.T38.«s78.95», "d", some 3⟩], quote := "VA will award points based" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.35», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.35», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.35», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.35», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.35», "b", some 5⟩, rules := [{ kind := .duty, who := "VA", what := "award points based on program cost-effectiveness", quote := "VA will award points based" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.35», "b/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.35», "b/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.35», "c", some 8⟩, rules := [{ kind := .duty, who := "VA", what := "award points based on compliance with goals and requirements", quote := "VA will award points based" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.35», "c/1", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.35», "c/2", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.35», "c/3", some 11⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s78_40 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s78.40»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s78.40», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.40», "a", some 0⟩, rules := [{ kind := .duty, who := "VA", what := "score renewal grantee meeting threshold requirements using renewal criteria", cond := ["grantee meets threshold requirements"], refs := [⟨UsLaw.Cfr.T38.«s78.20», "", none⟩, ⟨UsLaw.Cfr.T38.«s78.35», "", none⟩], quote := "VA will score the grantee" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.40», "b", some 1⟩, rules := [{ kind := .duty, who := "VA", what := "rank qualifying grantees from highest to lowest scores", quote := "VA will rank those grantees" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.40», "c", some 2⟩, rules := [{ kind := .duty, who := "VA", what := "fund highest-ranked grantees for which funding is available", quote := "VA will fund the highest-ranked" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.40», "d", some 3⟩, rules := [{ kind := .permission, who := "VA", what := "award non-renewed funds to applicant or existing grantee", refs := [⟨UsLaw.Cfr.T38.«s78.40», "d/1", some 4⟩, ⟨UsLaw.Cfr.T38.«s78.40», "d/2", some 5⟩], quote := "VA may award any non-renewed" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.40», "d/1", some 4⟩, rules := [{ kind := .duty, who := "VA", what := "first offer non-renewed funds to highest scoring eligible entity", cond := ["VA awards non-renewed funds"], quote := "VA will first offer to" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.40», "d/2", some 5⟩, rules := [{ kind := .duty, who := "VA", what := "offer non-renewed funds to next highest-ranked entity sequentially", cond := ["first offered entity refuses"], refs := [⟨UsLaw.Cfr.T38.«s78.40», "d/1", some 4⟩], quote := "VA will offer to award" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.40», "e", some 6⟩, rules := [{ kind := .permission, who := "VA", what := "select renewal applicant bypassed due to VA procedural error", cond := ["no material change in information"], quote := "VA may select that applicant" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s78_45 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s78.45»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s78.45», "a", some 0⟩, rules := [{ kind := .duty, who := "grantees providing outreach", what := "use best efforts to identify, engage, and serve eligible individuals", quote := "Grantees providing or coordinating the" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.45», "b", some 1⟩, rules := [{ kind := .duty, who := "grantees providing outreach", what := "include active liaison with local VA, government, and private agencies", quote := "Outreach must include active liaison" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s78_5 : Coverage :=
+  { sec := UsLaw.Cfr.T38.«s78.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T38.«s78.5», "", none⟩, rules := [{ kind := .definition, who := "Applicant", what := "eligible entity submitting suicide prevention services grant application", quote := "Applicant means an eligible entity that" },
+        { kind := .definition, who := "Direct Federal financial assistance", what := "assistance received by selected entity to provide service", refs := [⟨UsLaw.Cfr.T38.«s50.1», "d", some 5⟩], quote := "Direct Federal financial assistance means Federal" },
+        { kind := .definition, who := "Eligible child care provider", what := "compensated child care provider satisfying legal licensing requirements", refs := [⟨UsLaw.Cfr.T38.«s78.5», "1", some 0⟩, ⟨UsLaw.Cfr.T38.«s78.5», "2", some 1⟩], quote := "Eligible child care provider means a" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.5», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.5», "2", some 1⟩, rules := [{ kind := .definition, who := "Eligible entity", what := "entity meeting definition in section 201(q) Public Law 116-171", quote := "Eligible entity means an entity that" },
+        { kind := .definition, who := "Eligible individual", what := "individual meeting requirements of § 78.10(a)", refs := [⟨UsLaw.Cfr.T38.«s78.10», "a", some 0⟩], quote := "Eligible individual means an individual that" },
+        { kind := .definition, who := "Family", what := "specified relatives and any individual living with eligible individual", quote := "Family means any of the following:" },
+        { kind := .definition, who := "Grantee", what := "eligible entity awarded suicide prevention services grant", quote := "Grantee means an eligible entity that" },
+        { kind := .definition, who := "Indian tribe", what := "Indian tribe as defined in 25 U.S.C. 4103", refs := [⟨UsLaw.Usc.T25.«s4103», "", none⟩], quote := "Indian tribe means an Indian tribe" },
+        { kind := .definition, who := "Indirect Federal financial assistance", what := "assistance received through participant's genuine independent choice", quote := "Indirect Federal financial assistance means Federal" },
+        { kind := .definition, who := "Medically underserved area", what := "area designated under 42 U.S.C. 254b(b)(3)", refs := [⟨UsLaw.Usc.T42.«s254b», "b/3", some 47⟩], quote := "Medically underserved area means an" },
+        { kind := .definition, who := "Notice of Funding Opportunity (NOFO)", what := "notice published on grants.gov under § 78.110", refs := [⟨UsLaw.Cfr.T38.«s78.110», "", none⟩], quote := "Notice of Funding Opportunity (NOFO) means" },
+        { kind := .definition, who := "Participant", what := "eligible individual or family receiving eligible services", quote := "Participant means an eligible individual or" },
+        { kind := .definition, who := "Rural communities", what := "communities considered rural according to RUCA system", quote := "Rural communities means those communities considered" },
+        { kind := .definition, who := "State", what := "any State, DC, Puerto Rico, territory, or State agency", quote := "State means any of the several" },
+        { kind := .definition, who := "Suicide prevention services", what := "specified services provided to address participant needs", refs := [⟨UsLaw.Cfr.T38.«s78.5», "3", some 2⟩, ⟨UsLaw.Cfr.T38.«s78.5», "4", some 3⟩, ⟨UsLaw.Cfr.T38.«s78.5», "5", some 4⟩, ⟨UsLaw.Cfr.T38.«s78.5», "6", some 5⟩, ⟨UsLaw.Cfr.T38.«s78.5», "7", some 6⟩, ⟨UsLaw.Cfr.T38.«s78.5», "8", some 7⟩, ⟨UsLaw.Cfr.T38.«s78.5», "9", some 8⟩, ⟨UsLaw.Cfr.T38.«s78.5», "10", some 9⟩, ⟨UsLaw.Cfr.T38.«s78.45», "", none⟩, ⟨UsLaw.Cfr.T38.«s78.50», "", none⟩], quote := "Suicide prevention services includes the following" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.5», "3", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.5», "4", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.5», "5", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.5», "6", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.5», "7", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.5», "8", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.5», "9", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.5», "10", some 9⟩, rules := [{ kind := .definition, who := "Suicide prevention services grant", what := "grant awarded under this part", quote := "Suicide prevention services grant means a" },
+        { kind := .definition, who := "Suicide prevention services grant agreement", what := "agreement executed between VA and grantee under § 78.115", refs := [⟨UsLaw.Cfr.T38.«s78.115», "", none⟩], quote := "Suicide prevention services grant agreement means" },
+        { kind := .definition, who := "Suspension", what := "VA action temporarily withdrawing grant funding pending resolution", quote := "Suspension means an action by VA" },
+        { kind := .definition, who := "Territories", what := "territories of the United States including listed territories", quote := "Territories means the territories of the" },
+        { kind := .definition, who := "Veteran", what := "veteran as defined under 38 U.S.C. 101(2)", refs := [⟨UsLaw.Usc.T38.«s101», "2", some 1⟩], quote := "Veteran means a veteran as defined" },
+        { kind := .definition, who := "Veterans Crisis Line", what := "toll-free hotline established under 38 U.S.C. 1720F(h)", refs := [⟨UsLaw.Usc.T38.«s1720F», "h", some 14⟩], quote := "Veterans Crisis Line means the toll-free" },
+        { kind := .definition, who := "Withholding", what := "nonpayment of grant pending adequate documentation or corrective action", quote := "Withholding means that payment of a" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def all : List Coverage := [c_s62_73, c_s62_80, c_s62_81, c_s63_1, c_s63_10, c_s63_15, c_s63_2, c_s63_3, c_s7_2, c_s7_3, c_s7_4, c_s7_5, c_s7_6, c_s7_7, c_s7_8, c_s70_1, c_s70_10, c_s70_2, c_s70_20, c_s70_21, c_s70_3, c_s70_30, c_s70_31, c_s70_32, c_s70_4, c_s70_40, c_s70_41, c_s70_42, c_s70_50, c_s70_70, c_s70_71, c_s70_72, c_s70_73, c_s71_10, c_s71_15, c_s71_20, c_s71_25, c_s71_30, c_s71_35, c_s71_40, c_s71_45, c_s71_47, c_s71_50, c_s74_1, c_s74_10, c_s74_11, c_s74_12, c_s74_13, c_s74_14, c_s74_15, c_s74_2, c_s74_20, c_s74_21, c_s74_22, c_s74_25, c_s74_26, c_s74_27, c_s74_28, c_s74_29, c_s74_3, c_s74_4, c_s74_5, c_s75_111, c_s75_112, c_s75_113, c_s75_114, c_s75_115, c_s75_116, c_s75_117, c_s75_118, c_s75_119, c_s76_1, c_s76_2, c_s76_3, c_s76_4, c_s77_1, c_s77_10, c_s77_11, c_s77_12, c_s77_13, c_s77_14, c_s77_15, c_s77_16, c_s77_17, c_s77_18, c_s77_19, c_s77_2, c_s77_20, c_s77_21, c_s77_3, c_s77_4, c_s77_5, c_s77_6, c_s77_7, c_s77_8, c_s77_9, c_s78_0, c_s78_10, c_s78_100, c_s78_105, c_s78_110, c_s78_115, c_s78_120, c_s78_125, c_s78_130, c_s78_135, c_s78_140, c_s78_145, c_s78_15, c_s78_150, c_s78_155, c_s78_160, c_s78_165, c_s78_20, c_s78_25, c_s78_30, c_s78_35, c_s78_40, c_s78_45, c_s78_5]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s61_14, c_s61_15, c_s61_16, c_s61_17, c_s61_18, c_s61_19, c_s61_2, c_s61_3, c_s61_30, c_s61_31, c_s61_32, c_s61_33, c_s61_4, c_s61_40, c_s61_41, c_s61_44, c_s61_5, c_s61_50, c_s61_51, c_s61_52, c_s61_53, c_s61_54, c_s61_55, c_s61_61, c_s61_62, c_s61_63, c_s61_64, c_s61_65, c_s61_66, c_s61_67, c_s61_80].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s61_81, c_s61_82, c_s61_90, c_s61_92, c_s61_94, c_s61_96, c_s61_98, c_s62_1, c_s62_10, c_s62_11, c_s62_2, c_s62_20, c_s62_21, c_s62_22, c_s62_23, c_s62_24, c_s62_25, c_s62_30, c_s62_31, c_s62_32, c_s62_33, c_s62_34, c_s62_35].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s62_36, c_s62_37, c_s62_38, c_s62_40, c_s62_50, c_s62_51, c_s62_60, c_s62_61, c_s62_62, c_s62_63, c_s62_70, c_s62_71, c_s62_72, c_s62_73, c_s62_80, c_s62_81, c_s63_1, c_s63_10, c_s63_15, c_s63_2, c_s63_3, c_s70_1, c_s70_10, c_s70_2, c_s70_20, c_s70_21, c_s70_3, c_s70_30, c_s70_31, c_s70_32, c_s70_4, c_s70_40, c_s70_41, c_s70_42, c_s70_50, c_s70_70, c_s70_71, c_s70_72, c_s70_73, c_s71_10, c_s71_15, c_s71_20].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s71_25, c_s71_30, c_s71_35, c_s71_40, c_s71_45, c_s71_47, c_s71_50, c_s74_1, c_s74_10, c_s74_11, c_s74_12, c_s74_13, c_s74_14, c_s74_15, c_s74_2, c_s74_20, c_s74_21, c_s74_22, c_s74_25, c_s74_26, c_s74_27, c_s74_28, c_s74_29, c_s74_3].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s62_73, c_s62_80, c_s62_81, c_s63_1, c_s63_10, c_s63_15, c_s63_2, c_s63_3, c_s7_2, c_s7_3, c_s7_4, c_s7_5, c_s7_6, c_s7_7, c_s7_8, c_s70_1, c_s70_10, c_s70_2, c_s70_20, c_s70_21, c_s70_3, c_s70_30, c_s70_31, c_s70_32, c_s70_4, c_s70_40, c_s70_41, c_s70_42, c_s70_50, c_s70_70, c_s70_71, c_s70_72, c_s70_73, c_s71_10, c_s71_15, c_s71_20, c_s71_25, c_s71_30, c_s71_35, c_s71_40].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s71_45, c_s71_47, c_s71_50, c_s74_1, c_s74_10, c_s74_11, c_s74_12, c_s74_13, c_s74_14, c_s74_15, c_s74_2, c_s74_20, c_s74_21, c_s74_22, c_s74_25, c_s74_26, c_s74_27, c_s74_28, c_s74_29, c_s74_3, c_s74_4, c_s74_5, c_s75_111, c_s75_112, c_s75_113, c_s75_114, c_s75_115, c_s75_116, c_s75_117, c_s75_118, c_s75_119, c_s76_1, c_s76_2, c_s76_3, c_s76_4, c_s77_1, c_s77_10, c_s77_11, c_s77_12, c_s77_13, c_s77_14, c_s77_15, c_s77_16, c_s77_17, c_s77_18, c_s77_19, c_s77_2, c_s77_20, c_s77_21, c_s77_3, c_s77_4, c_s77_5, c_s77_6, c_s77_7, c_s77_8, c_s77_9, c_s78_0, c_s78_10, c_s78_100, c_s78_105, c_s78_110].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s78_115, c_s78_120, c_s78_125, c_s78_130, c_s78_135, c_s78_140, c_s78_145, c_s78_15, c_s78_150, c_s78_155, c_s78_160, c_s78_165, c_s78_20, c_s78_25, c_s78_30, c_s78_35, c_s78_40, c_s78_45, c_s78_5].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T38.N22

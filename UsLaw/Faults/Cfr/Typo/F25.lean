@@ -1,11 +1,9 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Cfr.T22.S0
-import UsLaw.Cfr.T22.S1
-import UsLaw.Cfr.T22.S4
 import UsLaw.Cfr.T22.S5
 import UsLaw.Cfr.T22.S6
 import UsLaw.Cfr.T22.S7
 import UsLaw.Cfr.T22.S8
+import UsLaw.Cfr.T22.S9
 
 namespace UsLaw.Faults.Cfr.Typo.F25
 open UsLaw
@@ -16,8 +14,8 @@ noncomputable def f_d50a0313c24c : Fault := { id := "d50a0313c24c", kind := .typ
 noncomputable def f_4c394697fd70 : Fault := { id := "4c394697fd70", kind := .typo, site := ⟨UsLaw.Cfr.T22.«s209.8», "d", some 3⟩, words := "as may be approprie.", evidence := .reading "as may be approprie." "\"approprie\" is a clear typo for \"appropriate\".", note := "\"approprie\" is a clear typo for \"appropriate\"." }
 /-- /us/cfr/t22/s211.4/c/1: 'othervise' in paragraph (c)(1) is a clear misspelling of 'otherwise'. -/
 noncomputable def f_06075e9be4ca : Fault := { id := "06075e9be4ca", kind := .typo, site := ⟨UsLaw.Cfr.T22.«s211.4», "c/1", some 7⟩, words := "Except as othervise provided in", evidence := .reading "Except as othervise provided in" "'othervise' in paragraph (c)(1) is a clear misspelling of 'otherwise'.", note := "'othervise' in paragraph (c)(1) is a clear misspelling of 'otherwise'." }
-/-- /us/cfr/t22/s211.5/ii/iii: Uses the letter 'l' instead of the digit '1' in 'paragraphs (k)(l) (i) and (ii)'. -/
-noncomputable def f_d3d88442b5f5 : Fault := { id := "d3d88442b5f5", kind := .typo, site := ⟨UsLaw.Cfr.T22.«s211.5», "ii/iii", some 16⟩, words := "paragraphs (k)(l) (i) and (ii)", evidence := .reading "paragraphs (k)(l) (i) and (ii)" "Uses the letter 'l' instead of the digit '1' in 'paragraphs (k)(l) (i) and (ii)'.", note := "Uses the letter 'l' instead of the digit '1' in 'paragraphs (k)(l) (i) and (ii)'." }
+/-- /us/cfr/t22/s211.5/k/1/iii: Uses the letter 'l' instead of the digit '1' in 'paragraphs (k)(l) (i) and (ii)'. -/
+noncomputable def f_d3d88442b5f5 : Fault := { id := "d3d88442b5f5", kind := .typo, site := ⟨UsLaw.Cfr.T22.«s211.5», "k/1/iii", some 24⟩, words := "paragraphs (k)(l) (i) and (ii)", evidence := .reading "paragraphs (k)(l) (i) and (ii)" "Uses the letter 'l' instead of the digit '1' in 'paragraphs (k)(l) (i) and (ii)'.", note := "Uses the letter 'l' instead of the digit '1' in 'paragraphs (k)(l) (i) and (ii)'." }
 /-- /us/cfr/t22/s212.15/a/1/i: Typographical error: 'no disclosure or records' should be 'no disclosure of records'. -/
 noncomputable def f_316ea9d6dc3d : Fault := { id := "316ea9d6dc3d", kind := .typo, site := ⟨UsLaw.Cfr.T22.«s212.15», "a/1/i", some 2⟩, words := "no disclosure or records.", evidence := .reading "no disclosure or records." "Typographical error: 'no disclosure or records' should be 'no disclosure of records'.", note := "Typographical error: 'no disclosure or records' should be 'no disclosure of records'." }
 /-- /us/cfr/t22/s212.5/b/3: The word 'Services' is erroneously duplicated in 'Office of Management Services Services'. -/
@@ -143,7 +141,7 @@ noncomputable def f_9811f0974c0f : Fault := { id := "9811f0974c0f", kind := .typ
 /-- /us/cfr/t22/s503.7/a: The phrase 'and also and line-by-line examination' contains a duplicated conjunction. -/
 noncomputable def f_6d1ff3235637 : Fault := { id := "6d1ff3235637", kind := .typo, site := ⟨UsLaw.Cfr.T22.«s503.7», "a", some 0⟩, words := "and also and line-by-line examination", evidence := .reading "and also and line-by-line examination" "The phrase 'and also and line-by-line examination' contains a duplicated conjunction.", note := "The phrase 'and also and line-by-line examination' contains a duplicated conjunction." }
 /-- /us/cfr/t22/s503.9/f/1/i: 'multitract' is a misspelling of 'multitrack'. -/
-noncomputable def f_02cb09f62c4e : Fault := { id := "02cb09f62c4e", kind := .typo, site := ⟨UsLaw.Cfr.T22.«s503.9», "f/1/i", some 16⟩, words := "BBG will not institute a multitract system.", evidence := .reading "BBG will not institute a multitract system." "'multitract' is a misspelling of 'multitrack'.", note := "'multitract' is a misspelling of 'multitrack'." }
+noncomputable def f_02cb09f62c4e : Fault := { id := "02cb09f62c4e", kind := .typo, site := ⟨UsLaw.Cfr.T22.«s503.9», "f/1/i", some 19⟩, words := "BBG will not institute a multitract system.", evidence := .reading "BBG will not institute a multitract system." "'multitract' is a misspelling of 'multitrack'.", note := "'multitract' is a misspelling of 'multitrack'." }
 /-- /us/cfr/t22/s505.10/d: Stray unmatched closing parenthesis after 'guardians'. -/
 noncomputable def f_bcc634a1e55b : Fault := { id := "bcc634a1e55b", kind := .typo, site := ⟨UsLaw.Cfr.T22.«s505.10», "d", some 3⟩, words := "Parents or legal guardians) of dependent minors", evidence := .reading "Parents or legal guardians) of dependent minors" "Stray unmatched closing parenthesis after 'guardians'.", note := "Stray unmatched closing parenthesis after 'guardians'." }
 /-- /us/cfr/t22/s505.10/e: Errant comma interrupts 'in accordance with'. -/
@@ -198,12 +196,12 @@ noncomputable def f_c881f13e166f : Fault := { id := "c881f13e166f", kind := .typ
 noncomputable def f_d06659532883 : Fault := { id := "d06659532883", kind := .typo, site := ⟨UsLaw.Cfr.T22.«s62.27», "c/1/ii", some 12⟩, words := "perspective exchange visitor alien physician", evidence := .reading "perspective exchange visitor alien physician" "'perspective exchange visitor alien physician' is a clear typographical error for 'prospective'.", note := "'perspective exchange visitor alien physician' is a clear typographical error for 'prospective'." }
 /-- /us/cfr/t22/s62.27/e/5/ii: 'country of his nationality or last legal permanent resident' is a typo for 'residence'. -/
 noncomputable def f_42ac15d5ef0c : Fault := { id := "42ac15d5ef0c", kind := .typo, site := ⟨UsLaw.Cfr.T22.«s62.27», "e/5/ii", some 29⟩, words := "last legal permanent resident upon completion", evidence := .reading "last legal permanent resident upon completion" "'country of his nationality or last legal permanent resident' is a typo for 'residence'.", note := "'country of his nationality or last legal permanent resident' is a typo for 'residence'." }
-/-- /us/cfr/t22/s62.31/h/7/i: "forth-eight" is a clear typo for "forty-eight". -/
-noncomputable def f_9ad425f807cd : Fault := { id := "9ad425f807cd", kind := .typo, site := ⟨UsLaw.Cfr.T22.«s62.31», "h/7/i", some 44⟩, words := "contacts the host family and au pair within forth-eight hours", evidence := .reading "contacts the host family and au pair within forth-eight hours" "\"forth-eight\" is a clear typo for \"forty-eight\".", note := "\"forth-eight\" is a clear typo for \"forty-eight\"." }
+/-- /us/cfr/t22/s62.31/i: "forth-eight" is a clear typo for "forty-eight". -/
+noncomputable def f_9ad425f807cd : Fault := { id := "9ad425f807cd", kind := .typo, site := ⟨UsLaw.Cfr.T22.«s62.31», "i", some 44⟩, words := "contacts the host family and au pair within forth-eight hours", evidence := .reading "contacts the host family and au pair within forth-eight hours" "\"forth-eight\" is a clear typo for \"forty-eight\".", note := "\"forth-eight\" is a clear typo for \"forty-eight\"." }
 /-- /us/cfr/t22/s62.45/b: Typographical error: 'of if' should be 'or if'. -/
 noncomputable def f_f95bba5d4c6c : Fault := { id := "f95bba5d4c6c", kind := .typo, site := ⟨UsLaw.Cfr.T22.«s62.45», "b", some 1⟩, words := "this section, of if the exchange visitor", evidence := .reading "this section, of if the exchange visitor" "Typographical error: 'of if' should be 'or if'.", note := "Typographical error: 'of if' should be 'or if'." }
 /-- /us/cfr/t22/s62.45/d/5: Extraneous word 'category' in 'Has the exchange visitor category been involuntarily suspended'. -/
-noncomputable def f_302a49d6a601 : Fault := { id := "302a49d6a601", kind := .typo, site := ⟨UsLaw.Cfr.T22.«s62.45», "d/5", some 22⟩, words := "Has the exchange visitor category been involuntarily", evidence := .reading "Has the exchange visitor category been involuntarily" "Extraneous word 'category' in 'Has the exchange visitor category been involuntarily suspended'.", note := "Extraneous word 'category' in 'Has the exchange visitor category been involuntarily suspended'." }
+noncomputable def f_302a49d6a601 : Fault := { id := "302a49d6a601", kind := .typo, site := ⟨UsLaw.Cfr.T22.«s62.45», "d/5", some 26⟩, words := "Has the exchange visitor category been involuntarily", evidence := .reading "Has the exchange visitor category been involuntarily" "Extraneous word 'category' in 'Has the exchange visitor category been involuntarily suspended'.", note := "Extraneous word 'category' in 'Has the exchange visitor category been involuntarily suspended'." }
 /-- /us/cfr/t22/s63.5/a: Missing "in" in "will be accordance with". -/
 noncomputable def f_4166b6fbede0 : Fault := { id := "4166b6fbede0", kind := .typo, site := ⟨UsLaw.Cfr.T22.«s63.5», "a", some 0⟩, words := "will be accordance with the provisions", evidence := .reading "will be accordance with the provisions" "Missing \"in\" in \"will be accordance with\".", note := "Missing \"in\" in \"will be accordance with\"." }
 /-- /us/cfr/t22/s63.8/b: "othewise" is a misspelling of "otherwise". -/

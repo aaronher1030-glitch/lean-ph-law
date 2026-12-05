@@ -1,8 +1,8 @@
 import UsLaw.Usc.T13.S0
-import UsLaw.Usc.T18.S4
-import UsLaw.Usc.T26.S5
-import UsLaw.Usc.T44.S1
-import UsLaw.Usc.T5.S0
+import UsLaw.Usc.T18.S3
+import UsLaw.Usc.T26.S4
+import UsLaw.Usc.T44.S0
+import UsLaw.Usc.T5.S1
 
 namespace UsLaw.Usc.T13.Refs0
 open UsLaw

@@ -1,24 +1,29 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Cfr.T7.S1
+import UsLaw.Cfr.T50.S8
+import UsLaw.Cfr.T7.A0
+import UsLaw.Cfr.T7.S13
+import UsLaw.Cfr.T7.S14
+import UsLaw.Cfr.T7.S15
+import UsLaw.Cfr.T7.S16
+import UsLaw.Cfr.T7.S17
 import UsLaw.Cfr.T7.S18
+import UsLaw.Cfr.T7.S19
 import UsLaw.Cfr.T7.S20
 import UsLaw.Cfr.T7.S21
-import UsLaw.Cfr.T7.S23
-import UsLaw.Cfr.T7.S39
-import UsLaw.Cfr.T7.S43
+import UsLaw.Cfr.T7.S33
+import UsLaw.Cfr.T7.S34
 import UsLaw.Cfr.T7.S44
-import UsLaw.Cfr.T7.S45
 import UsLaw.Cfr.T7.S46
-import UsLaw.Cfr.T7.S47
 import UsLaw.Cfr.T7.S48
-import UsLaw.Cfr.T7.S49
-import UsLaw.Cfr.T7.S50
-import UsLaw.Cfr.T7.S51
-import UsLaw.Cfr.T7.S54
+import UsLaw.Cfr.T7.S8
 
 namespace UsLaw.Faults.Cfr.RefToReserved.F6
 open UsLaw
 
+/-- /us/cfr/t50/s665.15/l: Directly cites reserved § 665.199 for MPA definitions. -/
+noncomputable def f_d4577fa5f210 : Fault := { id := "d4577fa5f210", kind := .refToReserved, site := ⟨UsLaw.Cfr.T50.«s665.15», "l", some 11⟩, words := "§ 665.99, § 665.199, § 665.399, or § 665.599", evidence := .inactive UsLaw.Cfr.T50.«s665.199» "", note := "Directly cites reserved § 665.199 for MPA definitions." }
+/-- /us/cfr/t50/s665.224/a/1/i: Directly cites reserved § 665.199 for MPA definitions. -/
+noncomputable def f_dbf2cb68a015 : Fault := { id := "dbf2cb68a015", kind := .refToReserved, site := ⟨UsLaw.Cfr.T50.«s665.224», "a/1/i", some 2⟩, words := "§ 665.199", evidence := .inactive UsLaw.Cfr.T50.«s665.199» "", note := "Directly cites reserved § 665.199 for MPA definitions." }
 /-- /us/cfr/t7/s633.15/b: 7 CFR part 13 on setoffs was removed and reserved, leaving live USDA references broken. -/
 noncomputable def f_7acb143f1ccf : Fault := { id := "7acb143f1ccf", kind := .refToReserved, site := ⟨UsLaw.Cfr.T7.«s633.15», "b", some 1⟩, words := "part 13 of this title", evidence := .reading "part 13 of this title" "the cited part is [Reserved]", note := "7 CFR part 13 on setoffs was removed and reserved, leaving live USDA references broken." }
 /-- /us/cfr/t7/s760.1713/a: 7 CFR part 13 on setoffs was removed and reserved, leaving live USDA references broken. -/
@@ -27,8 +32,8 @@ noncomputable def f_70a9e96ee94c : Fault := { id := "70a9e96ee94c", kind := .ref
 noncomputable def f_e356081b9004 : Fault := { id := "e356081b9004", kind := .refToReserved, site := ⟨UsLaw.Cfr.T7.«s760.27», "a", some 0⟩, words := "part 13 of this title", evidence := .reading "part 13 of this title" "the cited part is [Reserved]", note := "7 CFR part 13 on setoffs was removed and reserved, leaving live USDA references broken." }
 /-- /us/cfr/t7/s781.5/f: 7 CFR part 13 on setoffs was removed and reserved, leaving live USDA references broken. -/
 noncomputable def f_5dd9a3e55cf0 : Fault := { id := "5dd9a3e55cf0", kind := .refToReserved, site := ⟨UsLaw.Cfr.T7.«s781.5», "f", some 8⟩, words := "7 CFR part 13", evidence := .reading "7 CFR part 13" "the cited part is [Reserved]", note := "7 CFR part 13 on setoffs was removed and reserved, leaving live USDA references broken." }
-/-- /us/cfr/t7/s1404.2/i: Live payment list cites 7 CFR part 1492, which is reserved. -/
-noncomputable def f_f7f14fbe1721 : Fault := { id := "f7f14fbe1721", kind := .refToReserved, site := ⟨UsLaw.Cfr.T7.«s1404.2», "i", some 5⟩, words := "parts 1487, 1488, 1491, 1492, and 1493 of this title", evidence := .reading "parts 1487, 1488, 1491, 1492, and 1493 of this title" "the cited part is [Reserved]", note := "Live payment list cites 7 CFR part 1492, which is reserved." }
+/-- /us/cfr/t7/s1404.2/a/3/iii: Live payment list cites 7 CFR part 1492, which is reserved. -/
+noncomputable def f_e6bf4094e2e2 : Fault := { id := "e6bf4094e2e2", kind := .refToReserved, site := ⟨UsLaw.Cfr.T7.«s1404.2», "a/3/iii", some 6⟩, words := "parts 1487, 1488, 1491, 1492, and 1493 of this title", evidence := .reading "parts 1487, 1488, 1491, 1492, and 1493 of this title" "the cited part is [Reserved]", note := "Live payment list cites 7 CFR part 1492, which is reserved." }
 /-- /us/cfr/t7/s2.25/a/19: Live delegation of authority cites 7 CFR part 15f, which is reserved. -/
 noncomputable def f_cf6377883999 : Fault := { id := "cf6377883999", kind := .refToReserved, site := ⟨UsLaw.Cfr.T7.«s2.25», "a/19", some 37⟩, words := "part 15f of this title", evidence := .reading "part 15f of this title" "the cited part is [Reserved]", note := "Live delegation of authority cites 7 CFR part 15f, which is reserved." }
 /-- /us/cfr/t7/s1780.10/b/4: 7 CFR part 1779 was reserved and consolidated into 7 CFR part 5001, leaving stale references. -/
@@ -40,7 +45,7 @@ noncomputable def f_354429f896ad : Fault := { id := "354429f896ad", kind := .ref
 /-- /us/cfr/t7/s1980.1204/b: 7 CFR part 1779 was reserved and consolidated into 7 CFR part 5001, leaving stale references. -/
 noncomputable def f_ca9eb67e1c22 : Fault := { id := "ca9eb67e1c22", kind := .refToReserved, site := ⟨UsLaw.Cfr.T7.«s1980.1204», "b", some 1⟩, words := "7 CFR part 1779", evidence := .reading "7 CFR part 1779" "the cited part is [Reserved]", note := "7 CFR part 1779 was reserved and consolidated into 7 CFR part 5001, leaving stale references." }
 /-- /us/cfr/t7/s1955.66/h/4: Live references to subpart N of reserved part 1823. -/
-noncomputable def f_df97014ba8f6 : Fault := { id := "df97014ba8f6", kind := .refToReserved, site := ⟨UsLaw.Cfr.T7.«s1955.66», "h/4", some 31⟩, words := "part 1823 of this chapter", evidence := .reading "part 1823 of this chapter" "the cited part is [Reserved]", note := "Live references to subpart N of reserved part 1823." }
+noncomputable def f_df97014ba8f6 : Fault := { id := "df97014ba8f6", kind := .refToReserved, site := ⟨UsLaw.Cfr.T7.«s1955.66», "h/4", some 33⟩, words := "part 1823 of this chapter", evidence := .reading "part 1823 of this chapter" "the cited part is [Reserved]", note := "Live references to subpart N of reserved part 1823." }
 /-- /us/cfr/t7/s1955.9/c/2/ii/C: Live references to subpart N of reserved part 1823. -/
 noncomputable def f_1e78d6ee42b2 : Fault := { id := "1e78d6ee42b2", kind := .refToReserved, site := ⟨UsLaw.Cfr.T7.«s1955.9», "c/2/ii/C", some 12⟩, words := "part 1823 of this chapter", evidence := .reading "part 1823 of this chapter" "the cited part is [Reserved]", note := "Live references to subpart N of reserved part 1823." }
 /-- /us/cfr/t7/s1900.156/b: Live reference to 7 CFR part 1910, which is reserved. -/
@@ -116,7 +121,7 @@ noncomputable def f_c5b7cd8cb5f0 : Fault := { id := "c5b7cd8cb5f0", kind := .ref
 /-- /us/cfr/t7/s1726.18: Live references to 7 CFR part 1970, which is now reserved. -/
 noncomputable def f_8ec82d7ead40 : Fault := { id := "8ec82d7ead40", kind := .refToReserved, site := ⟨UsLaw.Cfr.T7.«s1726.18», "", none⟩, words := "7 CFR part 1970", evidence := .reading "7 CFR part 1970" "the cited part is [Reserved]", note := "Live references to 7 CFR part 1970, which is now reserved." }
 /-- /us/cfr/t7/s1734.25/j/1: Live references to 7 CFR part 1970, which is now reserved. -/
-noncomputable def f_dcfe770321c3 : Fault := { id := "dcfe770321c3", kind := .refToReserved, site := ⟨UsLaw.Cfr.T7.«s1734.25», "j/1", some 33⟩, words := "7 CFR part 1970", evidence := .reading "7 CFR part 1970" "the cited part is [Reserved]", note := "Live references to 7 CFR part 1970, which is now reserved." }
+noncomputable def f_dcfe770321c3 : Fault := { id := "dcfe770321c3", kind := .refToReserved, site := ⟨UsLaw.Cfr.T7.«s1734.25», "j/1", some 36⟩, words := "7 CFR part 1970", evidence := .reading "7 CFR part 1970" "the cited part is [Reserved]", note := "Live references to 7 CFR part 1970, which is now reserved." }
 /-- /us/cfr/t7/s1734.34/h/1: Live references to 7 CFR part 1970, which is now reserved. -/
 noncomputable def f_ef9497d78ed9 : Fault := { id := "ef9497d78ed9", kind := .refToReserved, site := ⟨UsLaw.Cfr.T7.«s1734.34», "h/1", some 38⟩, words := "7 CFR part 1970", evidence := .reading "7 CFR part 1970" "the cited part is [Reserved]", note := "Live references to 7 CFR part 1970, which is now reserved." }
 /-- /us/cfr/t7/s1734.44/h/1: Live references to 7 CFR part 1970, which is now reserved. -/
@@ -175,14 +180,14 @@ noncomputable def f_2eb4982e1084 : Fault := { id := "2eb4982e1084", kind := .ref
 noncomputable def f_4873c0ff2a11 : Fault := { id := "4873c0ff2a11", kind := .refToReserved, site := ⟨UsLaw.Cfr.T7.«s1924.106», "a/2", some 2⟩, words := "7 CFR part 1970", evidence := .reading "7 CFR part 1970" "the cited part is [Reserved]", note := "Live references to 7 CFR part 1970, which is now reserved." }
 /-- /us/cfr/t7/s1924.6/a/9: Live references to 7 CFR part 1970, which is now reserved. -/
 noncomputable def f_d76fab5e43c2 : Fault := { id := "d76fab5e43c2", kind := .refToReserved, site := ⟨UsLaw.Cfr.T7.«s1924.6», "a/9", some 40⟩, words := "7 CFR part 1970", evidence := .reading "7 CFR part 1970" "the cited part is [Reserved]", note := "Live references to 7 CFR part 1970, which is now reserved." }
-/-- /us/cfr/t7/s1940.968/h: Live references to 7 CFR part 1970, which is now reserved. -/
-noncomputable def f_37143809a907 : Fault := { id := "37143809a907", kind := .refToReserved, site := ⟨UsLaw.Cfr.T7.«s1940.968», "h", some 20⟩, words := "7 CFR part 1970", evidence := .reading "7 CFR part 1970" "the cited part is [Reserved]", note := "Live references to 7 CFR part 1970, which is now reserved." }
+/-- /us/cfr/t7/s1940.968/h/2: Live references to 7 CFR part 1970, which is now reserved. -/
+noncomputable def f_fcd5d9080218 : Fault := { id := "fcd5d9080218", kind := .refToReserved, site := ⟨UsLaw.Cfr.T7.«s1940.968», "h/2", some 22⟩, words := "7 CFR part 1970", evidence := .reading "7 CFR part 1970" "the cited part is [Reserved]", note := "Live references to 7 CFR part 1970, which is now reserved." }
 /-- /us/cfr/t7/s1942.105: Live references to 7 CFR part 1970, which is now reserved. -/
 noncomputable def f_04cc8ff90bb0 : Fault := { id := "04cc8ff90bb0", kind := .refToReserved, site := ⟨UsLaw.Cfr.T7.«s1942.105», "", none⟩, words := "7 CFR part 1970", evidence := .reading "7 CFR part 1970" "the cited part is [Reserved]", note := "Live references to 7 CFR part 1970, which is now reserved." }
 /-- /us/cfr/t7/s1942.126/l/6/i/E: Live references to 7 CFR part 1970, which is now reserved. -/
 noncomputable def f_5c1623088fd8 : Fault := { id := "5c1623088fd8", kind := .refToReserved, site := ⟨UsLaw.Cfr.T7.«s1942.126», "l/6/i/E", some 43⟩, words := "7 CFR part 1970", evidence := .reading "7 CFR part 1970" "the cited part is [Reserved]", note := "Live references to 7 CFR part 1970, which is now reserved." }
-/-- /us/cfr/t7/s1942.17/ii/7: Live references to 7 CFR part 1970, which is now reserved. -/
-noncomputable def f_b2dd1aee2fc5 : Fault := { id := "b2dd1aee2fc5", kind := .refToReserved, site := ⟨UsLaw.Cfr.T7.«s1942.17», "ii/7", some 216⟩, words := "7 CFR part 1970", evidence := .reading "7 CFR part 1970" "the cited part is [Reserved]", note := "Live references to 7 CFR part 1970, which is now reserved." }
+/-- /us/cfr/t7/s1942.17/j/7: Live references to 7 CFR part 1970, which is now reserved. -/
+noncomputable def f_1777ad50085a : Fault := { id := "1777ad50085a", kind := .refToReserved, site := ⟨UsLaw.Cfr.T7.«s1942.17», "j/7", some 272⟩, words := "7 CFR part 1970", evidence := .reading "7 CFR part 1970" "the cited part is [Reserved]", note := "Live references to 7 CFR part 1970, which is now reserved." }
 /-- /us/cfr/t7/s1942.18/d/1: Live references to 7 CFR part 1970, which is now reserved. -/
 noncomputable def f_c69ff0dcfc63 : Fault := { id := "c69ff0dcfc63", kind := .refToReserved, site := ⟨UsLaw.Cfr.T7.«s1942.18», "d/1", some 4⟩, words := "7 CFR part 1970", evidence := .reading "7 CFR part 1970" "the cited part is [Reserved]", note := "Live references to 7 CFR part 1970, which is now reserved." }
 /-- /us/cfr/t7/s1942.18/d/2: Live references to 7 CFR part 1970, which is now reserved. -/
@@ -191,12 +196,12 @@ noncomputable def f_0061932ae8fb : Fault := { id := "0061932ae8fb", kind := .ref
 noncomputable def f_a7ea4447c35e : Fault := { id := "a7ea4447c35e", kind := .refToReserved, site := ⟨UsLaw.Cfr.T7.«s1942.2», "b", some 14⟩, words := "7 CFR part 1970", evidence := .reading "7 CFR part 1970" "the cited part is [Reserved]", note := "Live references to 7 CFR part 1970, which is now reserved." }
 /-- /us/cfr/t7/s1942.30/b/3/i: Live references to 7 CFR part 1970, which is now reserved. -/
 noncomputable def f_c758d26c850c : Fault := { id := "c758d26c850c", kind := .refToReserved, site := ⟨UsLaw.Cfr.T7.«s1942.30», "b/3/i", some 21⟩, words := "7 CFR part 1970", evidence := .reading "7 CFR part 1970" "the cited part is [Reserved]", note := "Live references to 7 CFR part 1970, which is now reserved." }
-/-- /us/cfr/t7/s1942.30/ii: Live references to 7 CFR part 1970, which is now reserved. -/
-noncomputable def f_910d4faff0b4 : Fault := { id := "910d4faff0b4", kind := .refToReserved, site := ⟨UsLaw.Cfr.T7.«s1942.30», "ii", some 38⟩, words := "7 CFR part 1970", evidence := .reading "7 CFR part 1970" "the cited part is [Reserved]", note := "Live references to 7 CFR part 1970, which is now reserved." }
+/-- /us/cfr/t7/s1942.30/f/2/iii: Live references to 7 CFR part 1970, which is now reserved. -/
+noncomputable def f_6f87161b0d41 : Fault := { id := "6f87161b0d41", kind := .refToReserved, site := ⟨UsLaw.Cfr.T7.«s1942.30», "f/2/iii", some 42⟩, words := "7 CFR part 1970", evidence := .reading "7 CFR part 1970" "the cited part is [Reserved]", note := "Live references to 7 CFR part 1970, which is now reserved." }
 /-- /us/cfr/t7/s1944.410/b/1/ii: Live references to 7 CFR part 1970, which is now reserved. -/
 noncomputable def f_26d2e401131b : Fault := { id := "26d2e401131b", kind := .refToReserved, site := ⟨UsLaw.Cfr.T7.«s1944.410», "b/1/ii", some 14⟩, words := "7 CFR part 1970", evidence := .reading "7 CFR part 1970" "the cited part is [Reserved]", note := "Live references to 7 CFR part 1970, which is now reserved." }
-/-- /us/cfr/t7/s1944.410/c: Live references to 7 CFR part 1970, which is now reserved. -/
-noncomputable def f_4be1ae8e697b : Fault := { id := "4be1ae8e697b", kind := .refToReserved, site := ⟨UsLaw.Cfr.T7.«s1944.410», "c", some 22⟩, words := "7 CFR part 1970", evidence := .reading "7 CFR part 1970" "the cited part is [Reserved]", note := "Live references to 7 CFR part 1970, which is now reserved." }
+/-- /us/cfr/t7/s1944.410/c/1: Live references to 7 CFR part 1970, which is now reserved. -/
+noncomputable def f_5bfbddf15552 : Fault := { id := "5bfbddf15552", kind := .refToReserved, site := ⟨UsLaw.Cfr.T7.«s1944.410», "c/1", some 23⟩, words := "7 CFR part 1970", evidence := .reading "7 CFR part 1970" "the cited part is [Reserved]", note := "Live references to 7 CFR part 1970, which is now reserved." }
 /-- /us/cfr/t7/s1944.523: Live references to 7 CFR part 1970, which is now reserved. -/
 noncomputable def f_8954cfdc4e49 : Fault := { id := "8954cfdc4e49", kind := .refToReserved, site := ⟨UsLaw.Cfr.T7.«s1944.523», "", none⟩, words := "7 CFR part 1970", evidence := .reading "7 CFR part 1970" "the cited part is [Reserved]", note := "Live references to 7 CFR part 1970, which is now reserved." }
 /-- /us/cfr/t7/s1944.526/a/5: Live references to 7 CFR part 1970, which is now reserved. -/
@@ -215,22 +220,20 @@ noncomputable def f_3d829fae865a : Fault := { id := "3d829fae865a", kind := .ref
 noncomputable def f_0bb13fded660 : Fault := { id := "0bb13fded660", kind := .refToReserved, site := ⟨UsLaw.Cfr.T7.«s1944.66», "c", some 2⟩, words := "7 CFR part 1970", evidence := .reading "7 CFR part 1970" "the cited part is [Reserved]", note := "Live references to 7 CFR part 1970, which is now reserved." }
 /-- /us/cfr/t7/s1944.672: Live references to 7 CFR part 1970, which is now reserved. -/
 noncomputable def f_c1c0e24103d1 : Fault := { id := "c1c0e24103d1", kind := .refToReserved, site := ⟨UsLaw.Cfr.T7.«s1944.672», "", none⟩, words := "7 CFR part 1970", evidence := .reading "7 CFR part 1970" "the cited part is [Reserved]", note := "Live references to 7 CFR part 1970, which is now reserved." }
-/-- /us/cfr/t7/s1944.672/a: Live references to 7 CFR part 1970, which is now reserved. -/
-noncomputable def f_b919e5a0fb10 : Fault := { id := "b919e5a0fb10", kind := .refToReserved, site := ⟨UsLaw.Cfr.T7.«s1944.672», "a", some 0⟩, words := "7 CFR part 1970", evidence := .reading "7 CFR part 1970" "the cited part is [Reserved]", note := "Live references to 7 CFR part 1970, which is now reserved." }
-/-- /us/cfr/t7/s1944.672/d: Live references to 7 CFR part 1970, which is now reserved. -/
-noncomputable def f_9e5fdab4a6d6 : Fault := { id := "9e5fdab4a6d6", kind := .refToReserved, site := ⟨UsLaw.Cfr.T7.«s1944.672», "d", some 3⟩, words := "7 CFR part 1970", evidence := .reading "7 CFR part 1970" "the cited part is [Reserved]", note := "Live references to 7 CFR part 1970, which is now reserved." }
 
 /-- Every fault in this file sits on an existing provision, and its evidence checks. -/
-theorem ok0 : [f_7acb143f1ccf, f_70a9e96ee94c, f_e356081b9004, f_5dd9a3e55cf0, f_f7f14fbe1721, f_cf6377883999, f_ce1916373a2f, f_ff67421082ed, f_354429f896ad, f_ca9eb67e1c22].all Fault.ok = true := by decide +kernel
-theorem ok1 : [f_df97014ba8f6, f_1e78d6ee42b2, f_f1b7ab940d53, f_fa200234928f, f_59abf940ae9b, f_148b54be18e1, f_6b869213ab59, f_4da7c09f0d11, f_da74ad5d8ea1, f_4a48061745a2].all Fault.ok = true := by decide +kernel
-theorem ok2 : [f_1fef90ea4c2b, f_8a0a7041f3f8, f_54f26b6d82c2, f_fbb0307f2312, f_ef7b61552447, f_6ab657a83d41, f_f778a89d8d21, f_8bf89b18c627, f_48d4a036bce3, f_e8c0bf0c8beb].all Fault.ok = true := by decide +kernel
-theorem ok3 : [f_a8c4ecccac1b, f_ca5322e4a47c, f_d912ccee424e, f_217873cd3693, f_d757fe2668be, f_bbaafacfad74, f_71a3926da844, f_6fd67305f880, f_67b190d305dc, f_e32464fe5988].all Fault.ok = true := by decide +kernel
-theorem ok4 : [f_f928d83044b1, f_c010656ea2a0, f_a8145891d181, f_e8d89fa4a534, f_24fdf0b0c5d7, f_ee953ec31d6f, f_c5b7cd8cb5f0, f_8ec82d7ead40, f_dcfe770321c3, f_ef9497d78ed9].all Fault.ok = true := by decide +kernel
-theorem ok5 : [f_e95feca8de4e, f_f3d1f746d7ca, f_400251454495, f_8058d51f1aec, f_311423efb6cf, f_64cbdbd57da5, f_e3b67f8ea97a, f_3203b24ab91c, f_710f5fe35d04, f_182e92bae310].all Fault.ok = true := by decide +kernel
-theorem ok6 : [f_72c5e199c301, f_899a3341c681, f_72f0d898e3f2, f_e908dc4453cf, f_d6851e0612cb, f_5d918904eaf8, f_c586c75bfcbb, f_18f934f8ce8c, f_dd52153b5406, f_81597cbec516].all Fault.ok = true := by decide +kernel
-theorem ok7 : [f_cf6b7aa6ce1b, f_35d0ea3c9719, f_4a340ac63f81, f_005e7e749a06, f_1951e685fdb5, f_2eb4982e1084, f_4873c0ff2a11, f_d76fab5e43c2, f_37143809a907, f_04cc8ff90bb0].all Fault.ok = true := by decide +kernel
-theorem ok8 : [f_5c1623088fd8, f_b2dd1aee2fc5, f_c69ff0dcfc63, f_0061932ae8fb, f_a7ea4447c35e, f_c758d26c850c, f_910d4faff0b4, f_26d2e401131b, f_4be1ae8e697b, f_8954cfdc4e49].all Fault.ok = true := by decide +kernel
-theorem ok9 : [f_1a7125c1ef8c, f_67fea84ccd72, f_576e7e136043, f_df1086e4cc6b, f_f5c8a384835e, f_3d829fae865a, f_0bb13fded660, f_c1c0e24103d1, f_b919e5a0fb10, f_9e5fdab4a6d6].all Fault.ok = true := by decide +kernel
-noncomputable def all : List Fault := [f_7acb143f1ccf, f_70a9e96ee94c, f_e356081b9004, f_5dd9a3e55cf0, f_f7f14fbe1721, f_cf6377883999, f_ce1916373a2f, f_ff67421082ed, f_354429f896ad, f_ca9eb67e1c22, f_df97014ba8f6, f_1e78d6ee42b2, f_f1b7ab940d53, f_fa200234928f, f_59abf940ae9b, f_148b54be18e1, f_6b869213ab59, f_4da7c09f0d11, f_da74ad5d8ea1, f_4a48061745a2, f_1fef90ea4c2b, f_8a0a7041f3f8, f_54f26b6d82c2, f_fbb0307f2312, f_ef7b61552447, f_6ab657a83d41, f_f778a89d8d21, f_8bf89b18c627, f_48d4a036bce3, f_e8c0bf0c8beb, f_a8c4ecccac1b, f_ca5322e4a47c, f_d912ccee424e, f_217873cd3693, f_d757fe2668be, f_bbaafacfad74, f_71a3926da844, f_6fd67305f880, f_67b190d305dc, f_e32464fe5988, f_f928d83044b1, f_c010656ea2a0, f_a8145891d181, f_e8d89fa4a534, f_24fdf0b0c5d7, f_ee953ec31d6f, f_c5b7cd8cb5f0, f_8ec82d7ead40, f_dcfe770321c3, f_ef9497d78ed9, f_e95feca8de4e, f_f3d1f746d7ca, f_400251454495, f_8058d51f1aec, f_311423efb6cf, f_64cbdbd57da5, f_e3b67f8ea97a, f_3203b24ab91c, f_710f5fe35d04, f_182e92bae310, f_72c5e199c301, f_899a3341c681, f_72f0d898e3f2, f_e908dc4453cf, f_d6851e0612cb, f_5d918904eaf8, f_c586c75bfcbb, f_18f934f8ce8c, f_dd52153b5406, f_81597cbec516, f_cf6b7aa6ce1b, f_35d0ea3c9719, f_4a340ac63f81, f_005e7e749a06, f_1951e685fdb5, f_2eb4982e1084, f_4873c0ff2a11, f_d76fab5e43c2, f_37143809a907, f_04cc8ff90bb0, f_5c1623088fd8, f_b2dd1aee2fc5, f_c69ff0dcfc63, f_0061932ae8fb, f_a7ea4447c35e, f_c758d26c850c, f_910d4faff0b4, f_26d2e401131b, f_4be1ae8e697b, f_8954cfdc4e49, f_1a7125c1ef8c, f_67fea84ccd72, f_576e7e136043, f_df1086e4cc6b, f_f5c8a384835e, f_3d829fae865a, f_0bb13fded660, f_c1c0e24103d1, f_b919e5a0fb10, f_9e5fdab4a6d6]
+theorem ok0 : [f_d4577fa5f210, f_dbf2cb68a015, f_7acb143f1ccf, f_70a9e96ee94c, f_e356081b9004, f_5dd9a3e55cf0, f_e6bf4094e2e2, f_cf6377883999, f_ce1916373a2f, f_ff67421082ed].all Fault.ok = true := by decide +kernel
+theorem ok1 : [f_354429f896ad, f_ca9eb67e1c22, f_df97014ba8f6, f_1e78d6ee42b2, f_f1b7ab940d53, f_fa200234928f, f_59abf940ae9b, f_148b54be18e1, f_6b869213ab59, f_4da7c09f0d11].all Fault.ok = true := by decide +kernel
+theorem ok2 : [f_da74ad5d8ea1, f_4a48061745a2, f_1fef90ea4c2b, f_8a0a7041f3f8, f_54f26b6d82c2, f_fbb0307f2312, f_ef7b61552447, f_6ab657a83d41, f_f778a89d8d21, f_8bf89b18c627].all Fault.ok = true := by decide +kernel
+theorem ok3 : [f_48d4a036bce3, f_e8c0bf0c8beb, f_a8c4ecccac1b, f_ca5322e4a47c, f_d912ccee424e, f_217873cd3693, f_d757fe2668be, f_bbaafacfad74, f_71a3926da844, f_6fd67305f880].all Fault.ok = true := by decide +kernel
+theorem ok4 : [f_67b190d305dc, f_e32464fe5988, f_f928d83044b1, f_c010656ea2a0, f_a8145891d181, f_e8d89fa4a534, f_24fdf0b0c5d7, f_ee953ec31d6f, f_c5b7cd8cb5f0, f_8ec82d7ead40].all Fault.ok = true := by decide +kernel
+theorem ok5 : [f_dcfe770321c3, f_ef9497d78ed9, f_e95feca8de4e, f_f3d1f746d7ca, f_400251454495, f_8058d51f1aec, f_311423efb6cf, f_64cbdbd57da5, f_e3b67f8ea97a, f_3203b24ab91c].all Fault.ok = true := by decide +kernel
+theorem ok6 : [f_710f5fe35d04, f_182e92bae310, f_72c5e199c301, f_899a3341c681, f_72f0d898e3f2, f_e908dc4453cf, f_d6851e0612cb, f_5d918904eaf8, f_c586c75bfcbb, f_18f934f8ce8c].all Fault.ok = true := by decide +kernel
+theorem ok7 : [f_dd52153b5406, f_81597cbec516, f_cf6b7aa6ce1b, f_35d0ea3c9719, f_4a340ac63f81, f_005e7e749a06, f_1951e685fdb5, f_2eb4982e1084, f_4873c0ff2a11, f_d76fab5e43c2].all Fault.ok = true := by decide +kernel
+theorem ok8 : [f_fcd5d9080218, f_04cc8ff90bb0, f_5c1623088fd8, f_1777ad50085a, f_c69ff0dcfc63, f_0061932ae8fb, f_a7ea4447c35e, f_c758d26c850c, f_6f87161b0d41, f_26d2e401131b].all Fault.ok = true := by decide +kernel
+theorem ok9 : [f_5bfbddf15552, f_8954cfdc4e49, f_1a7125c1ef8c, f_67fea84ccd72, f_576e7e136043, f_df1086e4cc6b, f_f5c8a384835e, f_3d829fae865a, f_0bb13fded660, f_c1c0e24103d1].all Fault.ok = true := by decide +kernel
+noncomputable def all : List Fault := [f_d4577fa5f210, f_dbf2cb68a015, f_7acb143f1ccf, f_70a9e96ee94c, f_e356081b9004, f_5dd9a3e55cf0, f_e6bf4094e2e2, f_cf6377883999, f_ce1916373a2f, f_ff67421082ed, f_354429f896ad, f_ca9eb67e1c22, f_df97014ba8f6, f_1e78d6ee42b2, f_f1b7ab940d53, f_fa200234928f, f_59abf940ae9b, f_148b54be18e1, f_6b869213ab59, f_4da7c09f0d11, f_da74ad5d8ea1, f_4a48061745a2, f_1fef90ea4c2b, f_8a0a7041f3f8, f_54f26b6d82c2, f_fbb0307f2312, f_ef7b61552447, f_6ab657a83d41, f_f778a89d8d21, f_8bf89b18c627, f_48d4a036bce3, f_e8c0bf0c8beb, f_a8c4ecccac1b, f_ca5322e4a47c, f_d912ccee424e, f_217873cd3693, f_d757fe2668be, f_bbaafacfad74, f_71a3926da844, f_6fd67305f880, f_67b190d305dc, f_e32464fe5988, f_f928d83044b1, f_c010656ea2a0, f_a8145891d181, f_e8d89fa4a534, f_24fdf0b0c5d7, f_ee953ec31d6f, f_c5b7cd8cb5f0, f_8ec82d7ead40, f_dcfe770321c3, f_ef9497d78ed9, f_e95feca8de4e, f_f3d1f746d7ca, f_400251454495, f_8058d51f1aec, f_311423efb6cf, f_64cbdbd57da5, f_e3b67f8ea97a, f_3203b24ab91c, f_710f5fe35d04, f_182e92bae310, f_72c5e199c301, f_899a3341c681, f_72f0d898e3f2, f_e908dc4453cf, f_d6851e0612cb, f_5d918904eaf8, f_c586c75bfcbb, f_18f934f8ce8c, f_dd52153b5406, f_81597cbec516, f_cf6b7aa6ce1b, f_35d0ea3c9719, f_4a340ac63f81, f_005e7e749a06, f_1951e685fdb5, f_2eb4982e1084, f_4873c0ff2a11, f_d76fab5e43c2, f_fcd5d9080218, f_04cc8ff90bb0, f_5c1623088fd8, f_1777ad50085a, f_c69ff0dcfc63, f_0061932ae8fb, f_a7ea4447c35e, f_c758d26c850c, f_6f87161b0d41, f_26d2e401131b, f_5bfbddf15552, f_8954cfdc4e49, f_1a7125c1ef8c, f_67fea84ccd72, f_576e7e136043, f_df1086e4cc6b, f_f5c8a384835e, f_3d829fae865a, f_0bb13fded660, f_c1c0e24103d1]
+/-- These faults are proved from the official structure (their evidence is of a proving kind, and checks above), not merely recorded. -/
+theorem proved : [f_d4577fa5f210, f_dbf2cb68a015].all (fun f => f.evidence.proves) = true := by decide +kernel
 
 end UsLaw.Faults.Cfr.RefToReserved.F6

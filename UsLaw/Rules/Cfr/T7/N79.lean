@@ -1,1312 +1,1242 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Cfr.T7.S38
-import UsLaw.Usc.T5.S0
-import UsLaw.Usc.T7.S6
-import UsLaw.Usc.T7.S8
+import UsLaw.Cfr.T7.S4
+import UsLaw.Usc.T7.S7
+import UsLaw.Usc.T7.S9
 
 namespace UsLaw.Rules.Cfr.T7.N79
 open UsLaw
 
-noncomputable def c_s1260_143 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1260.143»,
+noncomputable def c_s1209_35 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1209.35»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.143», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.143», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "obtain Board nominations from certified eligible organizations", quote := "Nominations shall be obtained by the Secretary" },
-        { kind := .prohibition, who := "eligible organization", what := "submit nominations for unit where not certified", quote := "An eligible organization shall only submit nominations" },
-        { kind := .permission, who := "Secretary", what := "solicit nominations from organizations and producers in unit", cond := ["unit is not represented by eligible organization"], quote := "the Secretary may solicit nominations" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.143», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.143», "b/1", some 2⟩, rules := [{ kind := .permission, who := "organizations representing importers", what := "submit nominations for importer unit", cond := ["determined by Secretary to represent importers"], quote := "Organizations which represent importers" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.143», "b/2", some 3⟩, rules := [{ kind := .permission, who := "individual importers", what := "submit nominations for importer unit", cond := ["established to satisfaction of Secretary"], quote := "Individual importers of cattle, beef" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.143», "c", some 4⟩, rules := [{ kind := .duty, who := "Department", what := "announce when vacancy does or will exist", when := "after establishment of initial Board", quote := "the Department shall announce when a vacancy" },
-        { kind := .duty, who := "nominating entity", what := "submit subsequent nominations to Secretary", when := "not less than 60 days prior to term expiration", refs := [⟨UsLaw.Cfr.T7.«s1260.146», "", none⟩], quote := "Nominations for subsequent Board members shall be submitted" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.143», "d", some 5⟩, rules := [{ kind := .permission, who := "eligible organizations in unit", what := "caucus and jointly nominate 2 qualified persons per position", amt := "2 qualified persons per position", quote := "they may caucus and jointly nominate two" },
-        { kind := .permission, who := "eligible organization", what := "submit two nominees to Secretary per appointment", cond := ["joint agreement not reached or no caucus held"], amt := "2 nominees per appointment", quote := "each eligible organization may submit to the Secretary" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.35», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "appoint successor to fill vacancy for remainder of term", refs := [⟨UsLaw.Cfr.T7.«s1209.31», "", none⟩], quote := "" },
+        { kind := .exemption, who := "Secretary", what := "vacancy not required to be filled if unexpired term under 6 months", cond := ["unexpired term is under 6 months"], amt := "6 months", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.35», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "successor", what := "serve more than two successive 3-year terms", exc := ["under paragraph (b)(2)(ii)"], amt := "2 successive terms", refs := [⟨UsLaw.Cfr.T7.«s1209.35», "b/2/ii", some 5⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.35», "b/2/i", some 4⟩, rules := [{ kind := .permission, who := "successor", what := "serve one successive 3-year term", cond := ["serving longer than 1 year"], amt := "1 successive term", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.35», "b/2/ii", some 5⟩, rules := [{ kind := .permission, who := "successor", what := "serve two successive 3-year terms", cond := ["serving 1 year or less"], amt := "2 successive terms", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.35», "c", some 6⟩, rules := [{ kind := .power, who := "Council", what := "recommend removal of member for dishonesty, misconduct, or refusal", quote := "" },
+        { kind := .duty, who := "Secretary", what := "remove member upon Council recommendation showing adequate cause", refs := [⟨UsLaw.Cfr.T7.«s1209.35», "c", some 6⟩], quote := "" },
+        { kind := .power, who := "Secretary", what := "remove member without Council recommendation upon showing of adequate cause", quote := "" }] }],
+    worded := [some 0, some 2, some 4, some 5, some 6] }
 
-noncomputable def c_s1260_144 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1260.144»,
+noncomputable def c_s1209_36 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1209.36»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.144», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.144», "a", some 0⟩, rules := [{ kind := .duty, who := "nominated producer or importer", what := "file agreement to serve on Board if appointed", when := "at time of nomination", quote := "Serve on the Board if appointed;" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.144», "b", some 1⟩, rules := [{ kind := .duty, who := "nominated producer or importer", what := "file disclosure of relationships with beef promotion entities", when := "at time of nomination", quote := "Disclose any relationship with any beef promotion" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.36», "a", some 0⟩, rules := [{ kind := .effect, who := "Council", what := "majority of members constitutes a quorum", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.36», "b", some 1⟩, rules := [{ kind := .right, who := "Council member", what := "entitled to one vote, cast in person at assembled meetings", amt := "1 vote", quote := "" },
+        { kind := .effect, who := "Council motion", what := "motion carries if supported by simple majority of those voting", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.36», "c", some 2⟩, rules := [{ kind := .power, who := "Council", what := "take action by mail, phone, or other communication", cond := ["majority concurs and confirmed promptly in writing"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.36», "d", some 3⟩, rules := [{ kind := .permission, who := "Council", what := "conduct meetings by electronic communications with prior notice", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.36», "e", some 4⟩, rules := [{ kind := .duty, who := "Council", what := "conduct organization and procedures in accordance with Secretary-approved bylaws", quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s1209_37 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1209.37»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.37», "", none⟩, rules := [{ kind := .prohibition, who := "Council members", what := "receive compensation", quote := "" },
+        { kind := .right, who := "Council members", what := "reimbursement for necessary and reasonable expenses", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s1209_38 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1209.38»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.38», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.38», "a", some 0⟩, rules := [{ kind := .power, who := "Council", what := "evaluate, develop, budget for mushroom promotion/research programs", refs := [⟨UsLaw.Cfr.T7.«s1209.38», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.38», "b", some 1⟩, rules := [{ kind := .power, who := "Council", what := "administer provisions of subpart", refs := [⟨UsLaw.Cfr.T7.«s1209.38», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.38», "c", some 2⟩, rules := [{ kind := .power, who := "Council", what := "appoint employees, define duties, and determine compensation", refs := [⟨UsLaw.Cfr.T7.«s1209.38», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.38», "d", some 3⟩, rules := [{ kind := .power, who := "Council", what := "make rules and regulations to effectuate subpart", refs := [⟨UsLaw.Cfr.T7.«s1209.38», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.38», "e", some 4⟩, rules := [{ kind := .power, who := "Council", what := "investigate and report violations to Secretary", refs := [⟨UsLaw.Cfr.T7.«s1209.38», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.38», "f", some 5⟩, rules := [{ kind := .power, who := "Council", what := "disseminate information to producers, importers, handlers, organizations", refs := [⟨UsLaw.Cfr.T7.«s1209.38», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.38», "g", some 6⟩, rules := [{ kind := .power, who := "Council", what := "select committees, establish executive committee, and adopt bylaws", refs := [⟨UsLaw.Cfr.T7.«s1209.38», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.38», "h", some 7⟩, rules := [{ kind := .power, who := "Council", what := "establish committees including non-members and pay expenses", refs := [⟨UsLaw.Cfr.T7.«s1209.38», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.38», "i", some 8⟩, rules := [{ kind := .power, who := "Council", what := "recommend amendments to this subpart", refs := [⟨UsLaw.Cfr.T7.«s1209.38», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.38», "j", some 9⟩, rules := [{ kind := .power, who := "Council", what := "contract with producer or other organizations for authorized programs", refs := [⟨UsLaw.Cfr.T7.«s1209.38», "", none⟩, ⟨UsLaw.Cfr.T7.«s1209.40», "", none⟩], quote := "" },
+        { kind := .prohibition, who := "Council", what := "contract with producer or importer for promotion or research", refs := [⟨UsLaw.Cfr.T7.«s1209.38», "", none⟩], quote := "" },
+        { kind := .permission, who := "Council", what := "lease facilities from producer or importer for promotion or research", refs := [⟨UsLaw.Cfr.T7.«s1209.38», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.38», "j/1", some 10⟩, rules := [{ kind := .duty, who := "contractor", what := "submit program, plan, or project with budget to Council", refs := [⟨UsLaw.Cfr.T7.«s1209.38», "j", some 9⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.38», "j/2", some 11⟩, rules := [{ kind := .effect, who := "contract program", what := "becomes effective upon approval of Secretary", refs := [⟨UsLaw.Cfr.T7.«s1209.38», "j", some 9⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.38», "j/3", some 12⟩, rules := [{ kind := .duty, who := "contractor", what := "keep records, report to Council, and permit Secretary audits", refs := [⟨UsLaw.Cfr.T7.«s1209.38», "j", some 9⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.38», "j/4", some 13⟩, rules := [{ kind := .effect, who := "subcontractor", what := "subject to same provisions as contractor", refs := [⟨UsLaw.Cfr.T7.«s1209.38», "j", some 9⟩, ⟨UsLaw.Cfr.T7.«s1209.38», "j/1", some 10⟩, ⟨UsLaw.Cfr.T7.«s1209.38», "j/2", some 11⟩, ⟨UsLaw.Cfr.T7.«s1209.38», "j/3", some 12⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.38», "k", some 14⟩, rules := [{ kind := .power, who := "Council", what := "invest assessment and other funds in specified federal/state/bank obligations", refs := [⟨UsLaw.Cfr.T7.«s1209.38», "", none⟩, ⟨UsLaw.Cfr.T7.«s1209.51», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.38», "l", some 15⟩, rules := [{ kind := .power, who := "Council", what := "develop and propose good agricultural and handling practice programs", refs := [⟨UsLaw.Cfr.T7.«s1209.38», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.38», "m", some 16⟩, rules := [{ kind := .power, who := "Council", what := "exercise other powers approved by Secretary", refs := [⟨UsLaw.Cfr.T7.«s1209.38», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.38», "n", some 17⟩, rules := [{ kind := .power, who := "Council", what := "develop and propose voluntary quality and grade standards", refs := [⟨UsLaw.Cfr.T7.«s1209.38», "", none⟩], quote := "" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s1209_39 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1209.39»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.39», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.39», "a", some 0⟩, rules := [{ kind := .duty, who := "Council", what := "meet at least annually and elect officers", when := "at least annually", refs := [⟨UsLaw.Cfr.T7.«s1209.39», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.39», "b", some 1⟩, rules := [{ kind := .duty, who := "Council", what := "submit promotion, research, and information programs to Secretary", refs := [⟨UsLaw.Cfr.T7.«s1209.39», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.39», "c", some 2⟩, rules := [{ kind := .duty, who := "Council", what := "submit annual budget to Secretary at least 60 days before fiscal year", when := "at least 60 days prior", refs := [⟨UsLaw.Cfr.T7.«s1209.39», "", none⟩, ⟨UsLaw.Cfr.T7.«s1209.50», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.39», "d", some 3⟩, rules := [{ kind := .duty, who := "Council", what := "maintain records, submit reports, and account for funds", refs := [⟨UsLaw.Cfr.T7.«s1209.39», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.39», "e", some 4⟩, rules := [{ kind := .duty, who := "Council", what := "publish annual activity report and accounting of funds", when := "at least annually", refs := [⟨UsLaw.Cfr.T7.«s1209.39», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.39», "f", some 5⟩, rules := [{ kind := .duty, who := "Council", what := "have financial statements audited annually by independent CPA", when := "at least once each fiscal year", refs := [⟨UsLaw.Cfr.T7.«s1209.39», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.39», "g", some 6⟩, rules := [{ kind := .duty, who := "Council", what := "give Secretary same meeting notice as members", refs := [⟨UsLaw.Cfr.T7.«s1209.39», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.39», "h", some 7⟩, rules := [{ kind := .duty, who := "Council", what := "submit requested information to Secretary", refs := [⟨UsLaw.Cfr.T7.«s1209.39», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.39», "i", some 8⟩, rules := [{ kind := .duty, who := "Council", what := "keep minutes and books and report minutes promptly to Secretary", refs := [⟨UsLaw.Cfr.T7.«s1209.39», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.39», "j", some 9⟩, rules := [{ kind := .duty, who := "Council", what := "act as intermediary between Secretary and producer or importer", refs := [⟨UsLaw.Cfr.T7.«s1209.39», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.39», "k", some 10⟩, rules := [{ kind := .duty, who := "Council", what := "follow Department equal opportunity and civil rights policies", refs := [⟨UsLaw.Cfr.T7.«s1209.39», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.39», "l", some 11⟩, rules := [{ kind := .duty, who := "Council", what := "carry out programs strengthening mushroom industry", refs := [⟨UsLaw.Cfr.T7.«s1209.39», "", none⟩], quote := "" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s1209_4 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1209.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.4», "", none⟩, rules := [{ kind := .definition, who := "Council", what := "administrative body referred to as Mushroom Council", refs := [⟨UsLaw.Cfr.T7.«s1209.30», "", none⟩], quote := "Council means the administrative body referred" }] }],
+    worded := [none] }
+
+noncomputable def c_s1209_40 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1209.40»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.40», "a", some 0⟩, rules := [{ kind := .duty, who := "Council", what := "submit proposed programs, plans, or projects to Secretary", quote := "submit to the Secretary for approval" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.40», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Council", what := "provide for mushroom promotion, research, and information programs", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.40», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Council", what := "provide for research on mushroom marketing and use", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.40», "b", some 3⟩, rules := [{ kind := .prohibition, who := "any person", what := "implement program, plan, or project before Secretary approval", quote := "No program, plan, or project shall" },
+        { kind := .duty, who := "Council", what := "take steps to implement approved program, plan, or project", quote := "Council shall take appropriate steps" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.40», "c", some 4⟩, rules := [{ kind := .duty, who := "Council", what := "periodically review or evaluate implemented programs, plans, or projects", quote := "shall be reviewed or evaluated periodically" },
+        { kind := .duty, who := "Council", what := "terminate noncontributing program, plan, or project", cond := ["found not to contribute"], quote := "Council shall terminate such program" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.40», "d", some 5⟩, rules := [{ kind := .prohibition, who := "any person", what := "refer to brand, trade, state, or regional identification", scope := "in carrying out programs", quote := "no reference to a brand name" },
+        { kind := .prohibition, who := "any person", what := "use unfair or deceptive practices regarding competing products", scope := "in carrying out programs", quote := "no program, plan, or project shall make use" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s1209_5 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1209.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.5», "", none⟩, rules := [{ kind := .definition, who := "Department", what := "United States Department of Agriculture", quote := "Department means the United States Department" }] }],
+    worded := [none] }
+
+noncomputable def c_s1209_50 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1209.50»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.50», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Council", what := "submit annual budget covering anticipated expenses to Secretary", when := "at least 60 days before fiscal year", quote := "Council shall prepare and submit" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.50», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "Council", what := "include objectives and strategy statement in annual budget", quote := "statement of objectives and strategy" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.50», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "Council", what := "include revenue summary with comparative data in annual budget", quote := "summary of anticipated revenue" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.50», "a/1/iii", some 4⟩, rules := [{ kind := .duty, who := "Council", what := "include proposed expenditures summary in annual budget", quote := "summary of proposed expenditures" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.50», "a/1/iv", some 5⟩, rules := [{ kind := .duty, who := "Council", what := "include expense breakdowns and assessment rate in annual budget", refs := [⟨UsLaw.Cfr.T7.«s1209.51», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s1209.50», "f", some 13⟩], quote := "Staff and administrative expense breakdowns" },
+        { kind := .permission, who := "Council", what := "change assessment rate at any time", refs := [⟨UsLaw.Cfr.T7.«s1209.51», "b/5", some 6⟩], quote := "Council may change such rate" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.50», "a/2/i", some 7⟩, rules := [{ kind := .duty, who := "Council", what := "obtain Secretary approval for budget amendments or additions", exc := ["shift meets paragraph (a)(2)(ii)"], refs := [⟨UsLaw.Cfr.T7.«s1209.50», "a/2/ii", some 8⟩], quote := "must be approved by the Secretary" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.50», "a/2/ii", some 8⟩, rules := [{ kind := .exemption, who := "Council", what := "shift funds without prior Secretary approval", cond := ["approved budget not increased", "consistent with governing bylaws"], quote := "need not have prior approval" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.50», "b", some 9⟩, rules := [{ kind := .power, who := "Council", what := "incur reasonable expenses approved by Secretary", quote := "authorized to incur such expenses" },
+        { kind := .duty, who := "Council", what := "pay expenses from funds received by Council", quote := "expenses shall be paid from funds" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.50», "c", some 10⟩, rules := [{ kind := .prohibition, who := "Council", what := "use funds for expenditures related to authorizing legislation", quote := "Council shall not use funds" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.50», "d", some 11⟩, rules := [{ kind := .permission, who := "Council", what := "accept voluntary contributions for program expenses", quote := "Council may accept voluntary contributions" },
+        { kind := .duty, who := "Council", what := "retain complete control of voluntary contributions free from encumbrance", quote := "Council shall retain complete control" },
+        { kind := .permission, who := "donor", what := "recommend contribution application to ongoing program, plan, or project", quote := "donor may recommend that the whole" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.50», "e", some 12⟩, rules := [{ kind := .duty, who := "Council", what := "reimburse Secretary for administrative costs from Council funds", exc := ["salaries incurred in referenda"], quote := "Council shall reimburse the Secretary" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.50», "f", some 13⟩, rules := [{ kind := .permission, who := "Council", what := "establish operating monetary reserve and carry over excess funds", amt := "at most approximately one fiscal year's expenses", quote := "Council may establish an operating" },
+        { kind := .permission, who := "Council", what := "use reserve funds to defray authorized expenses", quote := "reserve funds may be used" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.50», "g", some 14⟩, rules := [{ kind := .power, who := "Council", what := "borrow money for administrative expenses with Secretary approval", quote := "Council may borrow money" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s1209_51 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1209.51»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.51», "a", some 0⟩, rules := [{ kind := .duty, who := "first handler", what := "collect assessment and remit to Council", quote := "collect an assessment based upon" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.51», "b", some 1⟩, rules := [{ kind := .effect, who := "rate of assessment", what := "rate specified in approved budget", refs := [⟨UsLaw.Cfr.T7.«s1209.51», "b/1", some 2⟩, ⟨UsLaw.Cfr.T7.«s1209.51», "b/2", some 3⟩, ⟨UsLaw.Cfr.T7.«s1209.51», "b/3", some 4⟩, ⟨UsLaw.Cfr.T7.«s1209.51», "b/4", some 5⟩, ⟨UsLaw.Cfr.T7.«s1209.51», "b/5", some 6⟩], quote := "rate of assessment effective during" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.51», "b/1", some 2⟩, rules := [{ kind := .effect, who := "rate of assessment", what := "rate during first year", when := "first year subpart in effect", amt := "0.25 cent per pound", quote := "shall be one-quarter of one cent" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.51», "b/2", some 3⟩, rules := [{ kind := .effect, who := "rate of assessment", what := "rate during second year", when := "second year subpart in effect", amt := "at most 0.333 cent per pound", quote := "shall not exceed one-third" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.51», "b/3", some 4⟩, rules := [{ kind := .effect, who := "rate of assessment", what := "rate during third year", when := "third year subpart in effect", amt := "at most 0.5 cent per pound", quote := "shall not exceed one-half" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.51», "b/4", some 5⟩, rules := [{ kind := .effect, who := "rate of assessment", what := "rate during fourth and subsequent years", when := "fourth and following years", amt := "at most 1 cent per pound", quote := "shall not exceed one cent" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.51», "b/5", some 6⟩, rules := [{ kind := .power, who := "Council", what := "change fiscal year assessment rate with Secretary approval", refs := [⟨UsLaw.Cfr.T7.«s1209.51», "b/1", some 2⟩, ⟨UsLaw.Cfr.T7.«s1209.51», "b/2", some 3⟩, ⟨UsLaw.Cfr.T7.«s1209.51», "b/3", some 4⟩, ⟨UsLaw.Cfr.T7.«s1209.51», "b/4", some 5⟩], quote := "Council may change the rate" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.51», "c", some 7⟩, rules := [{ kind := .duty, who := "producer marketing directly", what := "remit per-pound assessment to Council as first handler", quote := "shall be considered a first handler" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.51», "d", some 8⟩, rules := [{ kind := .duty, who := "any person", what := "pay at most one assessment on each marketed unit", quote := "Only one assessment shall be paid" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.51», "e/1", some 10⟩, rules := [{ kind := .duty, who := "importer", what := "pay assessment on imported mushrooms to Council", quote := "Each importer of mushrooms shall pay" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.51», "e/2", some 11⟩, rules := [{ kind := .effect, who := "import assessment rate", what := "same as rate for domestic mushrooms", quote := "per-pound assessment rate for imported" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.51», "e/3", some 12⟩, rules := [{ kind := .duty, who := "Secretary", what := "apply import assessment uniformly to specified tariff numbers", quote := "import assessment shall be uniformly applied" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.51», "e/4", some 13⟩, rules := [{ kind := .duty, who := "importer", what := "pay assessments when mushrooms entered or withdrawn for consumption", quote := "assessments due on imported mushrooms shall" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.51», "e/5", some 14⟩, rules := [{ kind := .duty, who := "importer", what := "pay at most one assessment on each imported unit", quote := "Only one assessment shall be paid on" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.51», "f", some 15⟩, rules := [{ kind := .procedure, who := "Secretary", what := "commence assessment collections on established date until termination", quote := "collection of assessments under this section" },
+        { kind := .power, who := "Secretary", what := "receive and hold assessments if Council is not constituted", cond := ["Council is not constituted"], quote := "Secretary shall have the authority" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.51», "g/1", some 17⟩, rules := [{ kind := .duty, who := "responsible person", what := "remit assessments monthly", when := "by 15th day of following month", refs := [⟨UsLaw.Cfr.T7.«s1209.51», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s1209.51», "c", some 7⟩, ⟨UsLaw.Cfr.T7.«s1209.51», "e/1", some 10⟩], quote := "Each person responsible for remitting" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.51», "g/2/i", some 19⟩, rules := [{ kind := .penalty, who := "non-remitting person", what := "pay prescribed late payment charge", quote := "late payment charge shall be imposed" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.51», "g/2/ii", some 20⟩, rules := [{ kind := .penalty, who := "person subject to late charge", what := "pay prescribed interest on outstanding liable amount", refs := [⟨UsLaw.Cfr.T7.«s1209.51», "g/2/i", some 19⟩], quote := "additional charge shall be imposed" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.51», "g/3", some 21⟩, rules := [{ kind := .effect, who := "overdue assessment", what := "deemed payable on original payment due date", refs := [⟨UsLaw.Cfr.T7.«s1209.51», "g/2/i", some 19⟩, ⟨UsLaw.Cfr.T7.«s1209.51», "g/2/ii", some 20⟩], quote := "considered to have been payable on" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.51», "h", some 22⟩, rules := [{ kind := .power, who := "Council", what := "contract with organizations to collect assessments with Secretary approval", quote := "Council, with the approval of the" },
+        { kind := .duty, who := "collecting organization", what := "maintain confidentiality of collection information", quote := "required to maintain the confidentiality" },
+        { kind := .duty, who := "Council", what := "base reimbursement for collection services on reasonable charges", quote := "Any reimbursement by the Council" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.51», "h/i", some 23⟩, rules := [{ kind := .power, who := "Council", what := "accept advance payment of assessments", quote := "authorized to accept advance payment" },
+        { kind := .exemption, who := "Council", what := "not obligated to pay interest on advance payments", quote := "Council shall not be obligated" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 17, some 19, some 20, some 21, some 22, some 23] }
+
+noncomputable def c_s1209_52 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1209.52»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.52», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.52», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "producer or importer of 500,000 lbs or less annually", what := "exempt from assessments under this part", amt := "500,000 pounds or less annually", quote := "exempt from assessments under this part" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.52», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.52», "b", some 3⟩, rules := [{ kind := .procedure, who := "exempt person", what := "apply to Council in prescribed form to claim exemption", refs := [⟨UsLaw.Cfr.T7.«s1209.52», "a/1", some 1⟩], quote := "apply to the Council, in the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.52», "c", some 4⟩, rules := [{ kind := .exemption, who := "exported domestic mushrooms", what := "exempt from assessment subject to safeguards", quote := "produced in the United States that" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.52», "d", some 5⟩, rules := [{ kind := .exemption, who := "processing mushrooms", what := "domestic and imported mushrooms for processing exempt from assessment", quote := "Domestic and imported mushrooms used for" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s1209_53 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1209.53»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.53», "", none⟩, rules := [{ kind := .prohibition, who := "Council", what := "use funds to influence legislation, governmental policy, or action", exc := ["recommending amendments or voluntary standards"], quote := "No funds received by the Council" }] }],
+    worded := [none] }
+
+noncomputable def c_s1209_6 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1209.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.6», "", none⟩, rules := [{ kind := .definition, who := "First handler", what := "person acquiring and marketing or marketing own mushrooms", quote := "First handler means any person who" }] }],
+    worded := [none] }
+
+noncomputable def c_s1209_60 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1209.60»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.60», "a", some 0⟩, rules := [{ kind := .duty, who := "producer marketing directly and first handler", what := "report monthly required assessment information to Council", refs := [⟨UsLaw.Cfr.T7.«s1209.51», "a", some 0⟩], quote := "shall be required to report monthly" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.60», "a/1", some 1⟩, rules := [{ kind := .duty, who := "first handler", what := "include handler name, address, and telephone number in report", quote := "first handler's name, address, and" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.60», "a/2", some 2⟩, rules := [{ kind := .duty, who := "first handler", what := "include report date and payment date in report", quote := "Date of report, which is also" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.60», "a/3", some 3⟩, rules := [{ kind := .duty, who := "first handler", what := "include period covered in report", quote := "Period covered by the report" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.60», "a/4", some 4⟩, rules := [{ kind := .duty, who := "first handler", what := "include volume of mushrooms and exemption certificates in report", refs := [⟨UsLaw.Cfr.T7.«s1209.52», "", none⟩], quote := "number of pounds of mushrooms purchased" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.60», "a/5", some 5⟩, rules := [{ kind := .duty, who := "first handler", what := "include amount of remitted assessments in report", quote := "amount of assessments remitted" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.60», "a/6", some 6⟩, rules := [{ kind := .duty, who := "first handler", what := "include basis explaining reduced remittance in report", refs := [⟨UsLaw.Cfr.T7.«s1209.60», "a/4", some 4⟩], quote := "basis, if necessary, to show" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.60», "b", some 7⟩, rules := [{ kind := .duty, who := "importer", what := "file periodic reports containing specified information", cond := ["determined necessary by Council and approved"], quote := "each importer shall file with the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.60», "b/1", some 8⟩, rules := [{ kind := .duty, who := "importer", what := "include importer name, address, and telephone number in report", quote := "importer's name, address, and telephone" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.60», "b/2", some 9⟩, rules := [{ kind := .duty, who := "importer", what := "include entered or withdrawn quantity in report", quote := "quantity of mushrooms entered or withdrawn" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.60», "b/3", some 10⟩, rules := [{ kind := .duty, who := "importer", what := "include Customs assessments paid in report", quote := "amount of assessments paid to the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.60», "c", some 11⟩, rules := [{ kind := .duty, who := "reporting person", what := "mark final report on last report of fiscal year", quote := "words final report shall be shown" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s1209_61 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1209.61»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.61», "", none⟩, rules := [{ kind := .duty, who := "person subject to subpart", what := "maintain and make available books and records for two years", when := "at least two years beyond fiscal year", quote := "shall maintain and make available for" }] }],
+    worded := [none] }
+
+noncomputable def c_s1209_62 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1209.62»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.62», "", none⟩, rules := [{ kind := .duty, who := "person possessing information", what := "keep books, records, and reports confidential", exc := ["authorized disclosure in specified proceedings"], quote := "All information obtained from books, records" },
+        { kind := .prohibition, who := "Council members, producers, importers, and first handlers", what := "access confidential books, records, or reports", quote := "shall not be available to Council" },
+        { kind := .power, who := "Secretary", what := "disclose relevant information in specified suits or administrative hearings", quote := "Only such information so obtained as" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.62», "a", some 0⟩, rules := [{ kind := .permission, who := "Secretary or Council", what := "issue nonidentifying general statements or statistical data", quote := "issuance of general statements based upon" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.62», "b", some 1⟩, rules := [{ kind := .permission, who := "Secretary", what := "publish names of persons adjudged in violation with violation statement", quote := "publication, by direction of the Secretary" }] }],
     worded := [none, some 0, some 1] }
 
-noncomputable def c_s1260_145 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1260.145»,
+noncomputable def c_s1209_7 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1209.7»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.145», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint Board members from nominations", refs := [⟨UsLaw.Cfr.T7.«s1260.141», "", none⟩, ⟨UsLaw.Cfr.T7.«s1260.143», "", none⟩], quote := "the Secretary shall appoint the members" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.145», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Federation Board director", what := "serve on the Board for a concurrent term", quote := "Producers or importers serving on the Federation" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1260_146 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1260.146»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.146», "", none⟩, rules := [{ kind := .duty, who := "Secretary", what := "request vacancy nominations from eligible organizations", quote := "the Secretary shall request that nominations" },
-        { kind := .power, who := "Secretary", what := "determine manner of vacancy nominations if no eligible organization", quote := "the Secretary shall determine the manner" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.7», "", none⟩, rules := [{ kind := .definition, who := "Fiscal year", what := "calendar year or period approved by Secretary", quote := "Fiscal year means the 12-month period" }] }],
     worded := [none] }
 
-noncomputable def c_s1260_147 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1260.147»,
+noncomputable def c_s1209_70 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1209.70»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.147», "a", some 0⟩, rules := [{ kind := .effect, who := "majority of Board members", what := "constitutes a quorum at properly convened meeting", quote := "a majority of the members shall constitute" },
-        { kind := .effect, who := "Board action at meeting", what := "requires concurring votes of majority present", quote := "require the concurring votes of at least a majority" },
-        { kind := .duty, who := "Board", what := "establish rules concerning timely notice of meetings", quote := "The Board shall establish rules concerning" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.147», "b", some 1⟩, rules := [{ kind := .permission, who := "Board", what := "take emergency action by mail, telephone, or telegraph", cond := ["chairperson deems emergency action necessary"], quote := "the Board may take action upon the concurring" },
-        { kind := .duty, who := "Board", what := "confirm telephone action promptly in writing", quote := "any such action by telephone shall be confirmed" },
-        { kind := .duty, who := "Board", what := "notify all members and provide opportunity to vote", cond := ["emergency action is taken"], quote := "all members must be notified and provided" },
-        { kind := .effect, who := "emergency action taken", what := "has same force as regular or special meeting action", quote := "Any action so taken shall have the same" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1260_148 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1260.148»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.148», "", none⟩, rules := [{ kind := .prohibition, who := "Board members", what := "receive compensation for serving", quote := "The members of the Board shall serve without compensation" },
-        { kind := .right, who := "Board members", what := "reimbursement for necessary and reasonable expenses", quote := "but shall be reimbursed for necessary and reasonable" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.70», "", none⟩, rules := [{ kind := .duty, who := "Council", what := "submit fiscal matters, projects, rules, and actions for approval", quote := "submitted to the Secretary for approval" }] }],
     worded := [none] }
 
-noncomputable def c_s1260_149 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1260.149»,
+noncomputable def c_s1209_71 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1209.71»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.149», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.149», "a", some 0⟩, rules := [{ kind := .power, who := "Cattlemen's Beef Promotion and Research Board", what := "administer the provisions of this subpart", quote := "administer the provisions of this subpart" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.149», "b", some 1⟩, rules := [{ kind := .power, who := "Cattlemen's Beef Promotion and Research Board", what := "make rules and regulations to effectuate this subpart", quote := "make rules and regulations to effectuate" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.149», "c", some 2⟩, rules := [{ kind := .power, who := "Cattlemen's Beef Promotion and Research Board", what := "receive, initiate, investigate, and report complaints of violations", quote := "receive or initiate, investigate, and report" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.149», "d", some 3⟩, rules := [{ kind := .power, who := "Cattlemen's Beef Promotion and Research Board", what := "adopt rules for the conduct of its business", quote := "adopt such rules for the conduct" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.149», "e", some 4⟩, rules := [{ kind := .power, who := "Cattlemen's Beef Promotion and Research Board", what := "recommend amendments to this subpart to Secretary", quote := "recommend to the Secretary amendments" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.149», "f", some 5⟩, rules := [{ kind := .power, who := "Cattlemen's Beef Promotion and Research Board", what := "invest assessment funds in specified governmental or bank obligations", cond := ["approved by Secretary", "pending disbursement"], refs := [⟨UsLaw.Cfr.T7.«s1260.172», "", none⟩], quote := "invest, pending disbursement pursuant to" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.71», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "terminate or suspend subpart or provision obstructing Act policy", quote := "Secretary shall terminate or suspend the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.71», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "conduct referendum among producers and importers on subpart continuation", when := "five years after subpart becomes effective", quote := "Secretary shall conduct a referendum among" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.71», "b/2", some 3⟩, rules := [{ kind := .power, who := "Secretary", what := "conduct referendum on termination upon request of 30 percent", cond := ["requested by at least 30 percent"], when := "beginning 3 years after effective date", quote := "Secretary, on request of a representative" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.71», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "suspend or terminate collections within 6 months and activities", cond := ["favored by majority producing over 50 percent volume"], refs := [⟨UsLaw.Cfr.T7.«s1209.71», "b/1", some 2⟩, ⟨UsLaw.Cfr.T7.«s1209.71», "b/2", some 3⟩, ⟨UsLaw.Cfr.T7.«s1209.71», "b/3/i", some 5⟩, ⟨UsLaw.Cfr.T7.«s1209.71», "b/3/ii", some 6⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.71», "b/3/i", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.71», "b/3/ii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.71», "b/4", some 7⟩, rules := [{ kind := .power, who := "Secretary", what := "prescribe manner for conducting referenda", quote := "Referenda conducted under this subsection shall" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7] }
 
-noncomputable def c_s1260_150 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1260.150»,
+noncomputable def c_s1209_72 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1209.72»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.150», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.150», "a", some 0⟩, rules := [{ kind := .duty, who := "Cattlemen's Beef Promotion and Research Board", what := "meet at least annually and select officers", amt := ">= 1 per year", quote := "meet not less than annually" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.150», "b", some 1⟩, rules := [{ kind := .duty, who := "Cattlemen's Beef Promotion and Research Board", what := "elect Executive Committee of 9 to 11 members", amt := "9 to 11 members", quote := "elect from its members an Executive" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.150», "c", some 2⟩, rules := [{ kind := .duty, who := "Cattlemen's Beef Promotion and Research Board", what := "delegate administration authority to Executive Committee", quote := "delegate to the Executive Committee the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.150», "d", some 3⟩, rules := [{ kind := .duty, who := "Cattlemen's Beef Promotion and Research Board", what := "elect 10 representatives to Beef Promotion Operating Committee", amt := "10 members", refs := [⟨UsLaw.Cfr.T7.«s1260.161», "", none⟩], quote := "elect from its members 10 representatives" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.150», "e", some 4⟩, rules := [{ kind := .duty, who := "Cattlemen's Beef Promotion and Research Board", what := "utilize resources of established national nonprofit industry organizations", quote := "utilize the resources, personnel, and facilities" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.150», "f", some 5⟩, rules := [{ kind := .duty, who := "Cattlemen's Beef Promotion and Research Board", what := "review and submit Committee budgets to Secretary", quote := "review and, if approved, submit" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.150», "g", some 6⟩, rules := [{ kind := .duty, who := "Cattlemen's Beef Promotion and Research Board", what := "prepare and submit overall budgets to Secretary", quote := "prepare and submit to the Secretary" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.150», "h", some 7⟩, rules := [{ kind := .duty, who := "Cattlemen's Beef Promotion and Research Board", what := "maintain records, submit reports, and account for funds", quote := "maintain such books and records" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.150», "h/i", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.150», "k", some 9⟩, rules := [{ kind := .duty, who := "Cattlemen's Beef Promotion and Research Board", what := "prepare and make public annual activities and financial report", when := "at least annually", quote := "prepare and make public, at least" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.150», "l", some 10⟩, rules := [{ kind := .duty, who := "Cattlemen's Beef Promotion and Research Board", what := "have books audited by CPA and submit audit", when := "at least once each fiscal period", quote := "cause its books to be audited" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.150», "m", some 11⟩, rules := [{ kind := .duty, who := "Cattlemen's Beef Promotion and Research Board", what := "give Secretary same meeting notice as members", quote := "give the Secretary the same notice" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.150», "n", some 12⟩, rules := [{ kind := .duty, who := "Cattlemen's Beef Promotion and Research Board", what := "review and determine State beef promotion organization applications", refs := [⟨UsLaw.Cfr.T7.«s1260.181», "", none⟩], quote := "review applications submitted by State beef" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.150», "o", some 13⟩, rules := [{ kind := .duty, who := "Cattlemen's Beef Promotion and Research Board", what := "submit requested information to Secretary", quote := "submit to the Secretary such information" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.150», "p", some 14⟩, rules := [{ kind := .duty, who := "Cattlemen's Beef Promotion and Research Board", what := "encourage coordination of beef industry promotion and research programs", quote := "encourage the coordination of programs" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.72», "a", some 0⟩, rules := [{ kind := .duty, who := "Council", what := "recommend at most five members to serve as liquidating trustees", when := "upon termination of subpart", amt := "at most 5 members", quote := "Council shall recommend not more than" },
+        { kind := .effect, who := "designated persons", what := "become trustees of Council funds, property, and claims", when := "upon designation by Secretary", quote := "shall become trustees of all the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.72», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.72», "b/1", some 2⟩, rules := [{ kind := .duty, who := "trustee", what := "continue serving until discharged by Secretary", quote := "Continue in such capacity until discharged" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.72», "b/2", some 3⟩, rules := [{ kind := .duty, who := "trustee", what := "carry out Council contractual obligations", quote := "Carry out the obligations of the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.72», "b/3", some 4⟩, rules := [{ kind := .duty, who := "trustee", what := "account for receipts and deliver property and records as directed", quote := "account for all receipts and disbursements" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.72», "b/4", some 5⟩, rules := [{ kind := .duty, who := "trustee", what := "execute instruments vesting title in persons directed by Secretary", quote := "execute such assignments or other instruments" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.72», "c", some 6⟩, rules := [{ kind := .effect, who := "transferee of funds or property", what := "subject to same obligations imposed on Council and trustees", quote := "subject to the same obligations imposed" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.72», "d", some 7⟩, rules := [{ kind := .duty, who := "trustee", what := "turn over residual liquidation funds to Secretary for programs", quote := "residual funds not required to defray" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
 
-noncomputable def c_s1260_151 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1260.151»,
+noncomputable def c_s1209_73 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1209.73»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.151», "a", some 0⟩, rules := [{ kind := .power, who := "Cattlemen's Beef Promotion and Research Board", what := "incur reasonable expenses approved by Secretary", amt := "<= 5% projected revenue", refs := [⟨UsLaw.Cfr.T7.«s1260.172», "", none⟩], quote := "authorized to incur such expenses" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.151», "b", some 1⟩, rules := [{ kind := .duty, who := "Cattlemen's Beef Promotion and Research Board", what := "reimburse Secretary for Department administrative costs from assessments", refs := [⟨UsLaw.Cfr.T7.«s1260.172», "", none⟩], quote := "reimburse the Secretary, from assessments collected" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.151», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.151», "d", some 3⟩, rules := [{ kind := .effect, who := "Cattlemen's Beef Promotion and Research Board", what := "foreign market expenditures capped at total section 1260.172(a) assessments", refs := [⟨UsLaw.Cfr.T7.«s1260.172», "a", some 0⟩], quote := "Expenditures for the maintenance and expansion" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.73», "", none⟩, rules := [{ kind := .effect, who := "termination or amendment of subpart", what := "does not affect rights, liabilities, violations, or remedies", exc := ["expressly provided by Secretary"], refs := [⟨UsLaw.Cfr.T7.«s1209.73», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s1209.73», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s1209.73», "c", some 2⟩], quote := "termination of this subpart or of" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.73», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.73», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.73», "c", some 2⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s1209_74 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1209.74»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.74», "", none⟩, rules := [{ kind := .exemption, who := "Council member or employee", what := "immune from personal liability for official acts", exc := ["dishonest act or willful misconduct"], quote := "No member or employee of the" }] }],
+    worded := [none] }
+
+noncomputable def c_s1209_75 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1209.75»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.75», "", none⟩, rules := [{ kind := .effect, who := "Council-funded intellectual property", what := "owned by US Government as represented by Council", refs := [⟨UsLaw.Cfr.T7.«s1209.72», "", none⟩], quote := "property of the United States Government" },
+        { kind := .effect, who := "intellectual property income", what := "inures to Council benefit and treated as Council funds", quote := "along with any rents, royalties" }] }],
+    worded := [none] }
+
+noncomputable def c_s1209_76 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1209.76»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.76», "", none⟩, rules := [{ kind := .permission, who := "Council, Secretary, or interested person", what := "propose amendments to this subpart", quote := "Amendments to this subpart may be" }] }],
+    worded := [none] }
+
+noncomputable def c_s1209_77 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1209.77»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.77», "", none⟩, rules := [{ kind := .effect, who := "invalid provision or application", what := "invalidity does not affect remaining provisions or applications", quote := "validity of the remainder of this" }] }],
+    worded := [none] }
+
+noncomputable def c_s1209_8 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1209.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.8», "", none⟩, rules := [{ kind := .definition, who := "Importer", what := "person importing on average over 500,000 pounds annually", amt := ">500,000 pounds", quote := "Importer means any person who imports" }] }],
+    worded := [none] }
+
+noncomputable def c_s1209_9 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1209.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.9», "", none⟩, rules := [{ kind := .definition, who := "Industry information", what := "info and programs leading to market development", quote := "Industry information means information and programs" }] }],
+    worded := [none] }
+
+noncomputable def c_s1210_301 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.301»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.301», "", none⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of Agriculture or authorized delegate", quote := "Secretary means the Secretary of" }] }],
+    worded := [none] }
+
+noncomputable def c_s1210_302 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.302»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.302», "", none⟩, rules := [{ kind := .definition, who := "Act", what := "Watermelon Research and Promotion Act of 1985", quote := "Act means the Watermelon Research" }] }],
+    worded := [none] }
+
+noncomputable def c_s1210_303 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.303»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.303», "", none⟩, rules := [{ kind := .definition, who := "Plan", what := "watermelon research and promotion Plan issued hereunder", quote := "Plan means this watermelon research" }] }],
+    worded := [none] }
+
+noncomputable def c_s1210_304 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.304»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.304», "", none⟩, rules := [{ kind := .definition, who := "Board", what := "National Watermelon Promotion Board under section 1210.320", refs := [⟨UsLaw.Cfr.T7.«s1210.320», "", none⟩], quote := "Board means the National Watermelon" }] }],
+    worded := [none] }
+
+noncomputable def c_s1210_305 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.305»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.305», "", none⟩, rules := [{ kind := .definition, who := "Watermelon", what := "all varieties of Citrullus Lanatus grown or imported", quote := "Watermelon means all varieties of" }] }],
+    worded := [none] }
+
+noncomputable def c_s1210_306 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.306»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.306», "", none⟩, rules := [{ kind := .definition, who := "Producer", what := "person growing 10 or more watermelon acres", amt := ">= 10 acres", quote := "Producer means any person engaged" }] }],
+    worded := [none] }
+
+noncomputable def c_s1210_307 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.307»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.307», "", none⟩, rules := [{ kind := .definition, who := "Handle", what := "place watermelons into current of commerce", exc := ["field run transport to handler"], quote := "Handle means to grade, pack" }] }],
+    worded := [none] }
+
+noncomputable def c_s1210_308 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.308»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.308», "", none⟩, rules := [{ kind := .definition, who := "Handler", what := "first person performing handling functions", exc := ["common or contract carrier"], quote := "Handler means any person (except" }] }],
+    worded := [none] }
+
+noncomputable def c_s1210_309 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.309»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.309», "", none⟩, rules := [{ kind := .definition, who := "Person", what := "individual, group, partnership, corporation, association, cooperative, entity", quote := "Person means any individual, group" }] }],
+    worded := [none] }
+
+noncomputable def c_s1210_310 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.310»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.310», "", none⟩, rules := [{ kind := .definition, who := "Fiscal period and marketing year", what := "calendar year or period approved by Secretary", quote := "Fiscal period and marketing year" }] }],
+    worded := [none] }
+
+noncomputable def c_s1210_311 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.311»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.311», "", none⟩, rules := [{ kind := .definition, who := "Programs and projects", what := "research, development, advertising, promotion projects under 1210.331", refs := [⟨UsLaw.Cfr.T7.«s1210.331», "", none⟩], quote := "Programs and projects mean those" }] }],
+    worded := [none] }
+
+noncomputable def c_s1210_312 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.312»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.312», "", none⟩, rules := [{ kind := .definition, who := "Promotion", what := "Board action presenting favorable watermelon image", quote := "Promotion means any action taken" }] }],
+    worded := [none] }
+
+noncomputable def c_s1210_313 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.313»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.313», "", none⟩, rules := [{ kind := .definition, who := "Research", what := "systematic study advancing watermelon image, production, or quality", quote := "Research means any type of" }] }],
+    worded := [none] }
+
+noncomputable def c_s1210_314 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.314»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.314», "", none⟩, rules := [{ kind := .definition, who := "Importer", what := "person importing watermelons into the United States", quote := "Importer means any person who" }] }],
+    worded := [none] }
+
+noncomputable def c_s1210_315 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.315»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.315», "", none⟩, rules := [{ kind := .definition, who := "United States", what := "several States and the District of Columbia", quote := "United States means each of" }] }],
+    worded := [none] }
+
+noncomputable def c_s1210_320 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.320»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.320», "a", some 0⟩, rules := [{ kind := .establishment, who := "Board", what := "National Watermelon Promotion Board established", quote := "There is hereby established a" },
+        { kind := .effect, who := "Board", what := "composed of producers, handlers, importers, public representative", quote := "The Board shall be composed" },
+        { kind := .duty, who := "producers and handlers", what := "nominate equal producer and handler representatives", refs := [⟨UsLaw.Cfr.T7.«s1210.321», "", none⟩], quote := "An equal number of producer" },
+        { kind := .duty, who := "importers", what := "nominate one or more importer representatives", quote := "The Board shall also include" },
+        { kind := .duty, who := "Board members", what := "nominate public representative as prescribed", quote := "The public representative shall be" },
+        { kind := .power, who := "Secretary", what := "appoint persons if nominees not selected", cond := ["producers, handlers, importers fail select nominees"], refs := [⟨UsLaw.Cfr.T7.«s1210.324», "", none⟩], quote := "the Secretary may appoint persons" },
+        { kind := .duty, who := "Secretary", what := "appoint public representative if Board fails", cond := ["Board fails adhere nominating procedures"], quote := "the Secretary shall appoint such" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.320», "b", some 1⟩, rules := [{ kind := .effect, who := "Board", what := "membership determined as two handlers, producers per district", quote := "Membership on the Board shall" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.320», "c", some 2⟩, rules := [{ kind := .duty, who := "Board", what := "review districts to determine realignment necessity", when := "after 2 years; every 5 years", refs := [⟨UsLaw.Cfr.T7.«s1210.320», "c/1", some 3⟩, ⟨UsLaw.Cfr.T7.«s1210.320», "c/2", some 4⟩, ⟨UsLaw.Cfr.T7.«s1210.320», "c/3", some 5⟩], quote := "the Board shall review the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.320», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.320», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.320», "c/3", some 5⟩, rules := [{ kind := .power, who := "Board", what := "realign districts subject to Secretary's approval", refs := [⟨UsLaw.Cfr.T7.«s1210.320», "c/1", some 3⟩, ⟨UsLaw.Cfr.T7.«s1210.320», "c/2", some 4⟩], quote := "the Board may realign the" },
+        { kind := .duty, who := "Board", what := "recommend realignment at least 6 months prior", when := ">= 6 months prior call date", quote := "Any such realignment shall be" },
+        { kind := .effect, who := "district realignment", what := "becomes effective at least 30 days prior", when := ">= 30 days prior call date", quote := "shall become effective at least" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.320», "d", some 6⟩, rules := [{ kind := .effect, who := "importer representation", what := "proportionate to assessment percentage, minimum one", amt := ">= 1 representative", quote := "Importer representation on the Board" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.320», "e", some 7⟩, rules := [{ kind := .duty, who := "Secretary", what := "evaluate assessments and adjust importer representation", when := "within 5 years; every 5 years", quote := "the Secretary shall evaluate the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.320», "f", some 8⟩, rules := [{ kind := .effect, who := "Board", what := "consists of 14 producers, 14 handlers, importers, public", amt := "14 producers; 14 handlers; >= 1 importer; 1 public", quote := "The Board consists of 14" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s1210_321 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.321»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.321», "", none⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint Board members from nominations", quote := "The Secretary shall appoint the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.321», "a", some 0⟩, rules := [{ kind := .effect, who := "nominations", what := "two individuals nominated for each vacant position", amt := "2 individuals per vacancy", quote := "There shall be two individuals" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.321», "b", some 1⟩, rules := [{ kind := .duty, who := "Board", what := "issue call for nominations", when := "by February 1 of election year", refs := [⟨UsLaw.Cfr.T7.«s1210.321», "b/1", some 2⟩, ⟨UsLaw.Cfr.T7.«s1210.321», "b/2", some 3⟩, ⟨UsLaw.Cfr.T7.«s1210.321», "b/3", some 4⟩, ⟨UsLaw.Cfr.T7.«s1210.321», "b/4", some 5⟩], quote := "The Board shall issue a" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.321», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.321», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.321», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.321», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.321», "c", some 6⟩, rules := [{ kind := .duty, who := "district convention", what := "nominate producer and handler positions", quote := "Nominations for producer and handler" },
+        { kind := .duty, who := "district Board members", what := "convene and publicize district convention", when := "at least 10 days prior", quote := "The responsibility for convening and" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.321», "d", some 7⟩, rules := [{ kind := .permission, who := "importers", what := "nominate positions by mail, convention, or other", quote := "Nominations for importer positions that" },
+        { kind := .duty, who := "Board", what := "provide nomination notice to all importers", quote := "The Board shall provide notice" },
+        { kind := .right, who := "all importers", what := "participate in importer nomination process", quote := "All importers may participate in" },
+        { kind := .permission, who := "producer-handler-importer", what := "serve on Board as either importer or handler", exc := ["serving on Board as both"], quote := "may participate in the nomination" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.321», "e", some 8⟩, rules := [{ kind := .right, who := "producers and handlers", what := "participate in district convention", exc := ["multiple districts elected without written notice"], refs := [⟨UsLaw.Cfr.T7.«s1210.321», "e", some 8⟩], quote := "All producers and handlers within" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.321», "f", some 9⟩, rules := [{ kind := .duty, who := "district convention chairperson", what := "conduct nominee selection process", refs := [⟨UsLaw.Cfr.T7.«s1210.321», "e", some 8⟩, ⟨UsLaw.Cfr.T7.«s1210.321», "f/1", some 10⟩, ⟨UsLaw.Cfr.T7.«s1210.321», "f/2", some 11⟩], quote := "The district convention chairperson shall" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.321», "f/1", some 10⟩, rules := [{ kind := .prohibition, who := "State", what := "have over three producer and handler representatives", amt := "<= 3 representatives", quote := "No State in a multi-State" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.321», "f/2", some 11⟩, rules := [{ kind := .right, who := "State", what := "cast one vote per position plus volume votes", refs := [⟨UsLaw.Cfr.T7.«s1210.321», "f/2", some 11⟩], quote := "Each State represented at the" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s1210_322 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.322»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.322», "a", some 0⟩, rules := [{ kind := .effect, who := "Board members", what := "term of office is three years", amt := "3 years", quote := "term of office of Board" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.322», "b", some 1⟩, rules := [{ kind := .effect, who := "term of office", what := "begins January 1 or approved date", exc := ["mid-term vacancies"], quote := "term of office shall begin" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.322», "c", some 2⟩, rules := [{ kind := .duty, who := "Board members", what := "serve for selected term until successors qualify", quote := "Board members shall serve during" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.322», "d", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "serve more than two successive terms", amt := "<= 2 successive terms", quote := "No person shall serve more" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s1260_161 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1260.161»,
+noncomputable def c_s1210_323 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.323»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.161», "a", some 0⟩, rules := [{ kind := .establishment, who := "Beef Promotion Operating Committee", what := "establish Beef Promotion Operating Committee of 20 members", amt := "20 members", quote := "established a Beef Promotion Operating Committee" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.161», "b", some 1⟩, rules := [{ kind := .effect, who := "Beef Promotion Operating Committee", what := "Board representation comprises 3 officers and 7 elected representatives", amt := "10 members", quote := "Board representation on the Committee shall" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.161», "c", some 2⟩, rules := [{ kind := .procedure, who := "Beef Promotion Operating Committee", what := "Federation selects 10 representatives subject to qualifications and certification", amt := "10 members", quote := "Federation representation on the Committee shall" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.323», "", none⟩, rules := [{ kind := .duty, who := "nominee", what := "qualify by filing written acceptance with Secretary", refs := [⟨UsLaw.Cfr.T7.«s1210.321», "", none⟩], quote := "Each person nominated for membership" }] }],
+    worded := [none] }
+
+noncomputable def c_s1210_324 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.324»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.324», "a", some 0⟩, rules := [{ kind := .effect, who := "Board position", what := "automatically vacant if member ceases category membership", quote := "such position shall automatically become" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.324», "b", some 1⟩, rules := [{ kind := .power, who := "Board", what := "recommend removal of dishonest or nonperforming member", quote := "the Board may recommend to" },
+        { kind := .duty, who := "Secretary", what := "remove member upon adequate cause shown", cond := ["Board recommendation shows adequate cause"], quote := "the Secretary shall remove such" },
+        { kind := .power, who := "Secretary", what := "remove member without Board recommendation", cond := ["continual service detrimental to Act"], quote := "a member may be removed" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.324», "c", some 2⟩, rules := [{ kind := .duty, who := "Board and Secretary", what := "nominate and select successor for vacancy", exc := ["unexpired term is under 6 months"], refs := [⟨UsLaw.Cfr.T7.«s1210.321», "", none⟩], quote := "a successor shall be nominated" },
+        { kind := .power, who := "Secretary", what := "appoint eligible persons to vacancy", cond := ["failure to provide nominees"], quote := "the Secretary may appoint other" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s1260_162 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1260.162»,
+noncomputable def c_s1210_325 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.325»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.162», "a", some 0⟩, rules := [{ kind := .effect, who := "Committee member", what := "serve term of 1 year", amt := "1 year", quote := "serve for a term of 1" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.162», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Committee member", what := "serve more than six consecutive terms", amt := "6 consecutive terms", quote := "No member shall serve more than" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.325», "a", some 0⟩, rules := [{ kind := .effect, who := "Board", what := "majority constitutes quorum; majority vote required", quote := "simple majority of Board members" },
+        { kind := .duty, who := "Board members", what := "cast all votes in person at assembled meetings", quote := "all votes shall be cast" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.325», "b", some 1⟩, rules := [{ kind := .permission, who := "Board", what := "act by majority vote via communication means", cond := ["routine, emergency, full identical explanation provided"], quote := "the Board may act upon" },
+        { kind := .duty, who := "Board members", what := "promptly confirm telephone votes in writing", quote := "Telephone votes shall be promptly" },
+        { kind := .duty, who := "Board", what := "record all votes in Board minutes", quote := "All votes shall be recorded" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s1260_163 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1260.163»,
+noncomputable def c_s1210_326 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.326»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.163», "", none⟩, rules := [{ kind := .procedure, who := "Cattlemen's Beef Promotion and Research Board or Federation", what := "submit successor name to fill Committee vacancy", refs := [⟨UsLaw.Cfr.T7.«s1260.161», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s1260.161», "c", some 2⟩], quote := "submit the name of a successor" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.326», "", none⟩, rules := [{ kind := .prohibition, who := "Board members", what := "receive compensation for service", quote := "Board members shall serve without" },
+        { kind := .right, who := "Board members", what := "reimbursement for reasonable expenses incurred", quote := "shall be reimbursed for reasonable" }] }],
     worded := [none] }
 
-noncomputable def c_s1260_164 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1260.164»,
+noncomputable def c_s1210_327 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.327»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.164», "a", some 0⟩, rules := [{ kind := .procedure, who := "Beef Promotion Operating Committee", what := "conduct business with 15-member quorum and two-thirds vote", amt := "15 members; 2/3 vote", quote := "Attendance of at least 15 members" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.164», "b", some 1⟩, rules := [{ kind := .procedure, who := "Beef Promotion Operating Committee", what := "take emergency action by two-thirds vote via mail, telephone, telegraph", cond := ["emergency action needed before meeting", "all members notified", "confirmed in writing"], amt := "2/3 members", quote := "emergency action must be taken before" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1260_165 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1260.165»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.165», "", none⟩, rules := [{ kind := .right, who := "Committee member", what := "serve without compensation and receive reimbursement for expenses", quote := "serve without compensation but shall be" }] }],
-    worded := [none] }
-
-noncomputable def c_s1260_166 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1260.166»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.166», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.166», "a", some 0⟩, rules := [{ kind := .effect, who := "chairperson of the Board", what := "serve as chairperson of the Committee", quote := "chairperson of the Board shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.166», "b", some 1⟩, rules := [{ kind := .effect, who := "chairperson of the Federation", what := "serve as vice-chairperson of the Committee", quote := "chairperson of the Federation shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.166», "c", some 2⟩, rules := [{ kind := .effect, who := "treasurer of the Board", what := "serve as treasurer of the Committee", quote := "treasurer of the Board shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.166», "d", some 3⟩, rules := [{ kind := .power, who := "Beef Promotion Operating Committee", what := "elect or appoint other necessary officers", quote := "elect or appoint such other officers" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.327», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.327», "a", some 0⟩, rules := [{ kind := .power, who := "Board", what := "administer Plan provisions", refs := [⟨UsLaw.Cfr.T7.«s1210.363», "", none⟩], quote := "To administer the provisions of" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.327», "b", some 1⟩, rules := [{ kind := .power, who := "Board", what := "make rules and regulations", refs := [⟨UsLaw.Cfr.T7.«s1210.363», "", none⟩], quote := "To make rules and regulations" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.327», "c", some 2⟩, rules := [{ kind := .power, who := "Board", what := "require employees to investigate and report violations", refs := [⟨UsLaw.Cfr.T7.«s1210.363», "", none⟩], quote := "To require its employees to" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.327», "d", some 3⟩, rules := [{ kind := .power, who := "Board", what := "recommend Plan amendments to Secretary", refs := [⟨UsLaw.Cfr.T7.«s1210.363», "", none⟩], quote := "To recommend to the Secretary" }] }],
     worded := [none, some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s1260_167 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1260.167»,
+noncomputable def c_s1210_328 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.328»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.167», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.167», "a", some 0⟩, rules := [{ kind := .power, who := "Beef Promotion Operating Committee", what := "evaluate, develop, budget, and recommend promotion and research projects", quote := "receive and evaluate, or on its" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.167», "b", some 1⟩, rules := [{ kind := .power, who := "Beef Promotion Operating Committee", what := "select member committees and adopt rules of business", quote := "select committees and subcommittees of Committee" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.167», "c", some 2⟩, rules := [{ kind := .power, who := "Beef Promotion Operating Committee", what := "establish advisory committees of nonmembers and pay expenses", quote := "establish committees of persons other than" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.328», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.328», "a", some 0⟩, rules := [{ kind := .duty, who := "Board", what := "organize, elect officers, select committees, adopt rules", quote := "To meet, organize, and select" },
+        { kind := .permission, who := "Board", what := "establish working committees of non-Board members", quote := "it may establish working committees" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.328», "b", some 1⟩, rules := [{ kind := .duty, who := "Board", what := "employ persons, set compensation, require fidelity bonds", quote := "To employ such persons as" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.328», "c", some 2⟩, rules := [{ kind := .duty, who := "Board", what := "submit recommended assessment rate and budget annually", when := "prior to fiscal period beginning", quote := "To prepare and submit for" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.328», "d", some 3⟩, rules := [{ kind := .duty, who := "Board", what := "develop programs, projects, and contracts", cond := ["approved by Secretary"], refs := [⟨UsLaw.Cfr.T7.«s1210.328», "d", some 3⟩], quote := "To develop programs and projects" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.328», "e", some 4⟩, rules := [{ kind := .duty, who := "Board", what := "keep minutes, books, and records", quote := "To keep minutes, books, and" },
+        { kind := .duty, who := "Board", what := "promptly report minutes to Secretary", quote := "Minutes of each Board meeting" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.328», "f", some 5⟩, rules := [{ kind := .duty, who := "Board", what := "submit financial accounting reports to Secretary", quote := "To prepare and submit to" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.328», "g", some 6⟩, rules := [{ kind := .duty, who := "Board", what := "cause books audited by CPA annually", when := "at least once each fiscal", quote := "To cause the books of" },
+        { kind := .duty, who := "Board", what := "furnish audit copies to Secretary and public", amt := "2 copies to Secretary", quote := "Two copies of each such" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.328», "h", some 7⟩, rules := [{ kind := .duty, who := "Board", what := "investigate violations and report to Secretary", quote := "To investigate violations of the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.328», "i", some 8⟩, rules := [{ kind := .duty, who := "Board", what := "prepare and publish periodic activity reports", quote := "To periodically prepare, make public" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.328», "j", some 9⟩, rules := [{ kind := .duty, who := "Board", what := "give Secretary same meeting notice as members", quote := "To give the Secretary the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.328», "k", some 10⟩, rules := [{ kind := .duty, who := "Board", what := "act as intermediary between Secretary and industry", quote := "To act as intermediary between" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.328», "l", some 11⟩, rules := [{ kind := .duty, who := "Board", what := "furnish requested information to Secretary", quote := "To furnish the Secretary such" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.328», "m", some 12⟩, rules := [{ kind := .duty, who := "Board", what := "notify producers, handlers, importers of meetings", quote := "To notify watermelon producers, handlers" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.328», "n", some 13⟩, rules := [{ kind := .power, who := "Board", what := "appoint and convene industry working committees", quote := "To appoint and convene, from" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.328», "o", some 14⟩, rules := [{ kind := .duty, who := "Board", what := "develop and recommend regulations to Secretary", quote := "To develop and recommend such" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s1210_330 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.330»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.330», "", none⟩, rules := [{ kind := .purpose, who := "Board", what := "carry out research, development, advertising, promotion program", refs := [⟨UsLaw.Cfr.T7.«s1210.330», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s1210.330», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s1210.330», "c", some 2⟩], quote := "It shall be the policy" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.330», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.330», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.330», "c", some 2⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2] }
 
-noncomputable def c_s1260_168 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1260.168»,
+noncomputable def c_s1210_331 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.331»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.168», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.168», "a", some 0⟩, rules := [{ kind := .duty, who := "Beef Promotion Operating Committee", what := "meet and organize", quote := "meet and to organize" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.168», "b", some 1⟩, rules := [{ kind := .duty, who := "Beef Promotion Operating Committee", what := "contract with established national nonprofit industry organizations", quote := "contract with established national nonprofit industry-governed" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.168», "c", some 2⟩, rules := [{ kind := .duty, who := "Beef Promotion Operating Committee", what := "disseminate information to Board members", quote := "disseminate information to Board members" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.168», "d", some 3⟩, rules := [{ kind := .duty, who := "Beef Promotion Operating Committee", what := "prepare and submit budgets to Board for approval", quote := "prepare and submit to the Board" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.168», "e", some 4⟩, rules := [{ kind := .duty, who := "Beef Promotion Operating Committee", what := "develop and submit plans and projects to Secretary", quote := "develop and submit to the Secretary" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.168», "f", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.168», "f/1", some 6⟩, rules := [{ kind := .duty, who := "contractor", what := "develop and submit budget to Committee", refs := [⟨UsLaw.Cfr.T7.«s1260.167», "", none⟩, ⟨UsLaw.Cfr.T7.«s1260.168», "f", some 5⟩, ⟨UsLaw.Cfr.T7.«s1260.169», "", none⟩, ⟨UsLaw.Cfr.T7.«s1260.172», "", none⟩], quote := "contractors shall develop and submit to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.168», "f/2", some 7⟩, rules := [{ kind := .effect, who := "contract plan or project", what := "becomes effective upon approval of Secretary", refs := [⟨UsLaw.Cfr.T7.«s1260.168», "f", some 5⟩], quote := "become effective upon approval of the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.168», "f/3", some 8⟩, rules := [{ kind := .duty, who := "contracting party", what := "keep records, report periodically, and submit to audit", refs := [⟨UsLaw.Cfr.T7.«s1260.168», "f", some 5⟩], quote := "keep accurate records of all of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.168», "g", some 9⟩, rules := [{ kind := .duty, who := "Beef Promotion Operating Committee", what := "prepare and make public annual activities and financial report", when := "at least annually", quote := "prepare and make public, at least" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.168», "h", some 10⟩, rules := [{ kind := .duty, who := "Beef Promotion Operating Committee", what := "give Secretary same notice of meetings as members", quote := "give the Secretary the same notice" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.168», "i", some 11⟩, rules := [{ kind := .duty, who := "Beef Promotion Operating Committee", what := "submit requested information to Board and Secretary", quote := "submit to the Board and to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.168», "j", some 12⟩, rules := [{ kind := .duty, who := "Beef Promotion Operating Committee", what := "encourage coordination of beef industry promotion and research programs", quote := "encourage the coordination of programs of" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.331», "", none⟩, rules := [{ kind := .duty, who := "Board", what := "develop and submit programs to Secretary", refs := [⟨UsLaw.Cfr.T7.«s1210.331», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s1210.331», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s1210.331», "c", some 2⟩, ⟨UsLaw.Cfr.T7.«s1210.331», "d", some 3⟩, ⟨UsLaw.Cfr.T7.«s1210.331», "e", some 4⟩, ⟨UsLaw.Cfr.T7.«s1210.331», "f", some 5⟩], quote := "The Board shall develop and" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.331», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.331», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Board", what := "conduct programs limiting producer's right to produce", quote := "shall not be conducted under" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.331», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.331», "d", some 3⟩, rules := [{ kind := .prohibition, who := "Board", what := "permit advertising with brand names or false claims", quote := "A prohibition on advertising or" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.331», "e", some 4⟩, rules := [{ kind := .duty, who := "Board", what := "evaluate programs periodically and submit to Secretary", quote := "Periodic evaluation by the Board" },
+        { kind := .duty, who := "Board or Secretary", what := "terminate program not furthering Act's purposes", cond := ["program does not further Act"], quote := "the Board or the Secretary" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.331», "f", some 5⟩, rules := [{ kind := .permission, who := "Board", what := "contract for research and promotion projects", refs := [⟨UsLaw.Cfr.T7.«s1210.341», "", none⟩], quote := "enter into contracts or make" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s1260_169 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1260.169»,
+noncomputable def c_s1210_340 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.340»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.169», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.169», "a", some 0⟩, rules := [{ kind := .effect, who := "plan or project", what := "provide for promotion, research, and information programs", quote := "establishment, issuance, effectuation, and administration" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.169», "b", some 1⟩, rules := [{ kind := .effect, who := "plan or project", what := "provide for research and studies on beef products", quote := "establishment and conduct of research and" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.169», "c", some 2⟩, rules := [{ kind := .duty, who := "Beef Promotion Operating Committee", what := "periodically review plans and terminate if not furthering Act", quote := "periodically reviewed or evaluated by the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.169», "d", some 3⟩, rules := [{ kind := .prohibition, who := "Beef Promotion Operating Committee", what := "use brand names without approval or use deceptive practices", cond := ["brand reference not approved"], quote := "no reference to a brand or" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.169», "e", some 4⟩, rules := [{ kind := .prohibition, who := "any person", what := "use Board funds to influence governmental policy or action", exc := ["recommending amendments to this part"], quote := "No funds collected by the Board" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s1260_172 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1260.172»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.172», "a/1", some 1⟩, rules := [{ kind := .duty, who := "collecting person", what := "collect assessment from producer and remit to Board or Council", amt := "$1 per head", refs := [⟨UsLaw.Cfr.T7.«s1260.172», "a/5", some 5⟩], quote := "collect an assessment from the producer" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.172», "a/2", some 2⟩, rules := [{ kind := .duty, who := "producer marketing own cattle", what := "remit assessment on beef marketed or exported", amt := "$1 per head", quote := "remit to a qualified State beef" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.172», "a/3", some 3⟩, rules := [{ kind := .right, who := "producer", what := "receive credit for contributions to qualified State beef council", amt := "<= 50 cents per head", refs := [⟨UsLaw.Cfr.T7.«s1260.172», "a", some 0⟩], quote := "receive a credit from the Board" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.172», "a/4", some 4⟩, rules := [{ kind := .procedure, who := "qualified State beef council or collecting person", what := "establish producer contribution to Council to obtain credit", refs := [⟨UsLaw.Cfr.T7.«s1260.172», "a/3", some 3⟩], quote := "establish to the satisfaction of the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.172», "a/5", some 5⟩, rules := [{ kind := .duty, who := "person responsible for remittance", what := "remit assessment under State of origin rule", when := "by 15th of following month", refs := [⟨UsLaw.Cfr.T7.«s1260.172», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s1260.172», "a/2", some 2⟩], quote := "remit the assessment to the qualified" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.172», "a/6", some 6⟩, rules := [{ kind := .effect, who := "producer subject to qualifying State assessment", what := "waives right to refund from Board for credited State assessment", amt := "> 50 cents per head", refs := [⟨UsLaw.Cfr.T7.«s1260.169», "", none⟩, ⟨UsLaw.Cfr.T7.«s1260.172», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s1260.172», "a/2", some 2⟩], quote := "waive that producer's right to receipt" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.172», "a/7", some 7⟩, rules := [{ kind := .procedure, who := "producer", what := "request redirection of assessments from Council to Board", when := "postmarked by 15th of following month", refs := [⟨UsLaw.Cfr.T7.«s1260.181», "b/8", some 9⟩, ⟨UsLaw.Cfr.T7.«s1260.181», "b/9", some 10⟩], quote := "request a redirection of assessments from" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.172», "b/1", some 9⟩, rules := [{ kind := .duty, who := "importer of cattle, beef, or beef products", what := "pay assessment to Board through Customs Service or as established", quote := "pay an assessment to the Board" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.172», "b/2", some 10⟩, rules := [{ kind := .effect, who := "imported cattle, beef, and beef products", what := "assessment rates set according to specified HTS schedules", quote := "assessment rates for imported cattle, beef" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.172», "b/3", some 11⟩, rules := [{ kind := .power, who := "Cattlemen's Beef Promotion and Research Board", what := "adjust import assessment level by regulation with Secretary approval", quote := "prescribe by regulation, with the approval" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.172», "b/4", some 12⟩, rules := [{ kind := .duty, who := "importer", what := "remit import assessments to Customs Service upon importation", quote := "remitted to the Customs Service upon" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.172», "c", some 13⟩, rules := [{ kind := .effect, who := "collection of assessments", what := "begins upon effective date and continues until terminated by Secretary", refs := [⟨UsLaw.Cfr.T7.«s1260.172», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s1260.172», "b", some 8⟩], quote := "begin with respect to cattle purchased" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.172», "d", some 14⟩, rules := [{ kind := .procedure, who := "remitter", what := "remit negotiable instruments to designated location of Board", refs := [⟨UsLaw.Cfr.T7.«s1260.201», "", none⟩], quote := "Money remitted pursuant to this subpart" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s1260_175 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1260.175»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.175», "", none⟩, rules := [{ kind := .penalty, who := "person owing unpaid assessment", what := "pay 2.0 percent monthly increase on unpaid balance", amt := "2.0% per month", refs := [⟨UsLaw.Cfr.T7.«s1260.172», "", none⟩], quote := "increased 2.0 percent each month" }] }],
-    worded := [none] }
-
-noncomputable def c_s1260_176 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1260.176»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.176», "", none⟩, rules := [{ kind := .procedure, who := "Board or Department", what := "notify person of amount due", cond := ["money is due Board or due any person"], quote := "such person shall be notified of" },
-        { kind := .duty, who := "person", what := "remit amount due Board by next remittance date", when := "by next date for remitting assessments", refs := [⟨UsLaw.Cfr.T7.«s1260.172», "", none⟩], quote := "person shall then remit any amount" },
-        { kind := .procedure, who := "Board", what := "credit overpayment against succeeding months amounts due", quote := "Overpayments shall be credited to the" },
-        { kind := .duty, who := "Board", what := "make prompt payment of overpayment", cond := ["overpayment cannot be adjusted by credit"], quote := "Board shall make prompt payment when" }] }],
-    worded := [none] }
-
-noncomputable def c_s1260_181 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1260.181»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.181», "a", some 0⟩, rules := [{ kind := .permission, who := "beef promotion entity", what := "apply for certification of qualification", refs := [⟨UsLaw.Cfr.T7.«s1260.172», "a/3", some 3⟩], quote := "may apply for certification of qualification" },
-        { kind := .duty, who := "Board", what := "review applications and determine certification of applicant", quote := "Board shall review such applications for" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.181», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.181», "b/1", some 2⟩, rules := [{ kind := .duty, who := "State beef council", what := "conduct activities intended to strengthen beef marketplace position", refs := [⟨UsLaw.Cfr.T7.«s1260.169», "", none⟩], quote := "Conduct activities as defined in § 1260.169" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.181», "b/2", some 3⟩, rules := [{ kind := .duty, who := "State beef council", what := "submit report on assessment collection and compliance procedures", quote := "Submit to the Board a report" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.181», "b/3", some 4⟩, rules := [{ kind := .duty, who := "State beef council", what := "certify collection of assessments and establishment of compliance procedures", quote := "Certify to the Board that such council" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.181», "b/4", some 5⟩, rules := [{ kind := .duty, who := "State beef council", what := "certify remittance of net assessments by 15th of month", exc := ["Board determines different remittance date"], refs := [⟨UsLaw.Cfr.T7.«s1260.172», "a/3", some 3⟩], quote := "Certify to the Board that such organization" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.181», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.181», "b/6", some 7⟩, rules := [{ kind := .duty, who := "State beef council", what := "certify furnishing annual CPA report and requested information", quote := "Certify to the Board that the council" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.181», "b/7", some 8⟩, rules := [{ kind := .prohibition, who := "State beef council", what := "use subpart funds for lobbying or deceptive practices", quote := "Not use council funds collected pursuant" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.181», "b/8", some 9⟩, rules := [{ kind := .duty, who := "State beef council", what := "certify refund requests will redirect credit amount to Board", cond := ["authorized to pay refunds of contributions"], refs := [⟨UsLaw.Cfr.T7.«s1260.172», "a/3", some 3⟩], quote := "Certify to the Board, if the Council" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.181», "b/9", some 10⟩, rules := [{ kind := .duty, who := "State beef council", what := "certify opportunity for producers to direct full assessment to Board", cond := ["State law does not require contribution"], quote := "Certify to the Board that, if the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s1260_201 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1260.201»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.201», "", none⟩, rules := [{ kind := .duty, who := "importer, marketer, or collecting person", what := "report periodically required information to the Board", refs := [⟨UsLaw.Cfr.T7.«s1260.172», "", none⟩, ⟨UsLaw.Cfr.T7.«s1260.201», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s1260.201», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s1260.201», "c", some 2⟩, ⟨UsLaw.Cfr.T7.«s1260.201», "d", some 3⟩, ⟨UsLaw.Cfr.T7.«s1260.201», "e", some 4⟩], quote := "shall report to the Board periodically" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.201», "a", some 0⟩, rules := [{ kind := .permission, who := "Board", what := "require reporting cattle numbers purchased, transferred, and transaction dates", quote := "number of cattle purchased, initially transferred" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.201», "b", some 1⟩, rules := [{ kind := .permission, who := "Board", what := "require reporting number of imported cattle or beef equivalent", quote := "number of cattle imported; or the equivalent" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.201», "c", some 2⟩, rules := [{ kind := .permission, who := "Board", what := "require reporting amount of assessment remitted", quote := "amount of assessment remitted" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.201», "d", some 3⟩, rules := [{ kind := .permission, who := "Board", what := "require reporting basis for remittance under one dollar per head", quote := "basis, if necessary, to show why" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.201», "e", some 4⟩, rules := [{ kind := .permission, who := "Board", what := "require reporting date any assessment was paid", quote := "date any assessment was paid" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s1260_202 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1260.202»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.202», "", none⟩, rules := [{ kind := .duty, who := "person subject to subpart", what := "maintain and make available required records for inspection", quote := "Each person subject to this subpart shall" }] }],
-    worded := [none] }
-
-noncomputable def c_s1260_203 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1260.203»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.203», "", none⟩, rules := [{ kind := .prohibition, who := "any person", what := "disclose confidential books, records, or reports", exc := ["Secretary deems relevant in specified legal proceedings"], quote := "shall be kept confidential by all persons" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.203», "a", some 0⟩, rules := [{ kind := .exemption, who := "Board or Department", what := "issuance of general or statistical statements not identifying persons", quote := "issuance of general statements based upon" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.203», "b", some 1⟩, rules := [{ kind := .exemption, who := "Secretary", what := "publication of name and violation of adjudged violator", quote := "publication, by direction of the Secretary" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s1260_211 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1260.211»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.211», "a", some 0⟩, rules := [{ kind := .duty, who := "Board", what := "recommend up to 11 members as liquidating trustees", when := "upon termination of subpart", quote := "Board shall recommend not more than 11" },
-        { kind := .effect, who := "designated persons", what := "become trustees of Board funds, property, and claims", when := "upon designation by Secretary", quote := "shall become trustees of all the funds" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.211», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.211», "b/1", some 2⟩, rules := [{ kind := .duty, who := "trustees", what := "continue in capacity until discharged by Secretary", quote := "Continue in such capacity until discharged" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.211», "b/2", some 3⟩, rules := [{ kind := .duty, who := "trustees", what := "carry out Board contractual obligations", refs := [⟨UsLaw.Cfr.T7.«s1260.150», "", none⟩, ⟨UsLaw.Cfr.T7.«s1260.168», "", none⟩], quote := "Carry out the obligations of the Board" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.211», "b/3", some 4⟩, rules := [{ kind := .duty, who := "trustees", what := "account for receipts and deliver property and records as directed", quote := "account for all receipts and disbursements" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.211», "b/4", some 5⟩, rules := [{ kind := .duty, who := "trustees", what := "execute assignments or instruments vesting title upon Secretary request", quote := "execute such assignments or other instruments" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.211», "c", some 6⟩, rules := [{ kind := .effect, who := "transferee of funds, property, or claims", what := "subject to obligations imposed on Board and trustees", quote := "shall be subject to the same obligation" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.211», "d", some 7⟩, rules := [{ kind := .duty, who := "liquidating trustees", what := "turn over residual funds to Secretary for authorized plans", quote := "Any residual funds not required to defray" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s1260_212 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1260.212»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.212», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.212», "a", some 0⟩, rules := [{ kind := .effect, who := "right, duty, obligation, or liability", what := "unaffected by termination or amendment unless expressly provided", exc := ["otherwise expressly provided by Secretary"], quote := "Affect or waive any right, duty" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.212», "b", some 1⟩, rules := [{ kind := .effect, who := "violation of subpart or regulation", what := "unreleased and unextinguished by termination or amendment", exc := ["otherwise expressly provided by Secretary"], quote := "Release or extinguish any violation of this" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.212», "c", some 2⟩, rules := [{ kind := .effect, who := "rights or remedies of US, Secretary, or person", what := "unaffected by termination or amendment", exc := ["otherwise expressly provided by Secretary"], quote := "Affect or impair any rights or remedies" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s1260_213 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1260.213»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.213», "", none⟩, rules := [{ kind := .permission, who := "Board or Committee", what := "recommend removal of person for cause", cond := ["person fails duties, commits dishonesty or misconduct"], quote := "may recommend to the Secretary that that" },
-        { kind := .duty, who := "Secretary", what := "remove person from office upon finding adequate cause", cond := ["Secretary finds recommendation demonstrates adequate cause"], quote := "Secretary shall remove the person from office" },
-        { kind := .power, who := "Secretary", what := "remove appointed person, certified person, or employee", cond := ["continued service detrimental to Act purposes"], quote := "may be removed by the Secretary if" }] }],
-    worded := [none] }
-
-noncomputable def c_s1260_214 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1260.214»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.214», "", none⟩, rules := [{ kind := .exemption, who := "member, employee, or agent", what := "personally liable for judgment errors, mistakes, or omissions", exc := ["acts of dishonesty or willful misconduct"], quote := "No member, employee or agent of the" }] }],
-    worded := [none] }
-
-noncomputable def c_s1260_215 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1260.215»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.215», "a", some 0⟩, rules := [{ kind := .effect, who := "patents, copyrights, inventions, publications, or income", what := "property of US Government as represented by Board", refs := [⟨UsLaw.Cfr.T7.«s1260.211», "", none⟩], quote := "shall be the property of the U.S." }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.215», "b", some 1⟩, rules := [{ kind := .duty, who := "Board and contributing party", what := "determine patent, copyright, invention, or publication rights by agreement", refs := [⟨UsLaw.Cfr.T7.«s1260.215», "a", some 0⟩], quote := "shall be determined by agreement between the" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.340», "a", some 0⟩, rules := [{ kind := .duty, who := "Board", what := "prepare and recommend budget and assessment rate", when := "prior to fiscal period beginning", refs := [⟨UsLaw.Cfr.T7.«s1210.344», "", none⟩], quote := "Board shall prepare and recommend" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.340», "b", some 1⟩, rules := [{ kind := .power, who := "Board", what := "incur authorized expenses and referendum costs", refs := [⟨UsLaw.Cfr.T7.«s1210.341», "", none⟩], quote := "Board is authorized to incur" },
+        { kind := .effect, who := "assessments", what := "pay authorized expenses under section 1210.341", refs := [⟨UsLaw.Cfr.T7.«s1210.341», "", none⟩], quote := "funds to cover such expenses" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s1260_216 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1260.216»,
+noncomputable def c_s1210_341 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.341»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.216», "", none⟩, rules := [{ kind := .permission, who := "Board, certified organization, or interested person", what := "propose amendments to subpart", quote := "Amendments to this subpart may be proposed" }] }],
-    worded := [none] }
-
-noncomputable def c_s1260_217 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1260.217»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.217», "", none⟩, rules := [{ kind := .effect, who := "remainder of subpart", what := "remains valid if any provision or application held invalid", quote := "validity of the remainder of this subpart" }] }],
-    worded := [none] }
-
-noncomputable def c_s1260_301 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1260.301»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.301», "", none⟩, rules := [{ kind := .definition, who := "terms used throughout subpart", what := "meaning given in subpart A of this part", exc := ["context otherwise requires"], quote := "terms shall have the same meaning" }] }],
-    worded := [none] }
-
-noncomputable def c_s1260_302 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1260.302»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.302», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.302», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "certified organic agricultural products", what := "exempt from payment of assessments under this part", refs := [⟨UsLaw.Cfr.T7.«s1260.302», "a/2", some 2⟩, ⟨UsLaw.Cfr.T7.«s1260.302», "a/3", some 3⟩, ⟨UsLaw.Cfr.T7.«s1260.302», "a/4", some 4⟩], quote := "eligible for exemption" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.302», "a/2", some 2⟩, rules := [{ kind := .effect, who := "organic exemption", what := "applies to all certified organic products regardless of split operations", quote := "exemption shall apply to all certified “organic”" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.302», "a/3", some 3⟩, rules := [{ kind := .duty, who := "producer", what := "maintain valid certificate of organic operation under OFPA", quote := "producer maintains a valid certificate of organic" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.302», "a/4", some 4⟩, rules := [{ kind := .duty, who := "producer", what := "pay assessments associated with non-exempt agricultural products", quote := "continue to be obligated to pay assessments" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.302», "b", some 5⟩, rules := [{ kind := .procedure, who := "producer", what := "submit Form AMS-15 initially and annually by January 1", quote := "submit a request to the Board or" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.302», "c", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.302», "c/1", some 7⟩, rules := [{ kind := .procedure, who := "applicant", what := "include contact information on exemption request", quote := "applicant's full name, company name, address" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.302», "c/2", some 8⟩, rules := [{ kind := .procedure, who := "applicant", what := "certify maintenance of valid organic operation certificate", quote := "Certification that the applicant maintains a valid" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.302», "c/3", some 9⟩, rules := [{ kind := .procedure, who := "applicant", what := "certify production of eligible organic products under NOP", quote := "Certification that the applicant produces organic products" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.302», "c/4", some 10⟩, rules := [{ kind := .procedure, who := "applicant", what := "attach copy of certificate of organic operation", quote := "attach a copy of their certificate of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.302», "c/5", some 11⟩, rules := [{ kind := .procedure, who := "applicant", what := "certify by signature and date all information is true", quote := "Certification, as evidenced by signature and date" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.302», "c/6", some 12⟩, rules := [{ kind := .procedure, who := "applicant", what := "include other information required by Board with Secretary approval", quote := "other information as may be required by" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.302», "d", some 13⟩, rules := [{ kind := .duty, who := "Board or QSBC", what := "grant exemption and issue certificate within 30 days", cond := ["producer complies with section requirements"], quote := "Board or QSBC will grant an assessment" },
-        { kind := .duty, who := "Board or QSBC", what := "notify applicant of reasons for disapproval within 30 days", cond := ["application is disapproved"], quote := "notify the applicant of the reason(s) for" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.302», "e", some 14⟩, rules := [{ kind := .duty, who := "producer", what := "provide Certificate of Exemption copy to collecting persons", quote := "producer shall provide a copy of the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.302», "f", some 15⟩, rules := [{ kind := .duty, who := "collecting person", what := "maintain records showing exempt producer details and exemption number", quote := "maintain records showing the exempt producer's name" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.302», "g", some 16⟩, rules := [{ kind := .exemption, who := "eligible organic importer", what := "exempt from assessment on certified organic cattle or beef", refs := [⟨UsLaw.Cfr.T7.«s1260.302», "c", some 6⟩], quote := "may be exempt from the payment of" },
-        { kind := .procedure, who := "importer", what := "submit Form AMS-15 initially and annually by January 1", quote := "submit documentation to the Board and request" },
-        { kind := .duty, who := "Board", what := "issue Certificate of Exemption and 1-year alphanumeric number", cond := ["importer complies with section requirements"], quote := "Board will grant the exemption and issue" },
-        { kind := .duty, who := "importer", what := "pay assessments associated with non-qualifying imported agricultural products", quote := "continue to be obligated to pay assessments under" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.302», "h", some 17⟩, rules := [{ kind := .effect, who := "organic exemption", what := "applies immediately following issuance of Certificate of Exemption", quote := "exemption will apply immediately following the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.302», "h/i", some 18⟩, rules := [{ kind := .right, who := "exempt importer", what := "reimbursement of assessments collected by Customs on organic products", refs := [⟨UsLaw.Cfr.T7.«s1260.302», "g", some 16⟩], quote := "eligible for reimbursement of assessments collected by" },
-        { kind := .duty, who := "importer", what := "submit proof of assessment payment to Secretary for reimbursement", quote := "required to submit satisfactory proof to the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s1260_310 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1260.310»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.310», "a", some 0⟩, rules := [{ kind := .duty, who := "producer", what := "pay assessment of $1.00 per head on cattle sold", amt := "$1.00 per head", refs := [⟨UsLaw.Cfr.T7.«s1260.311», "", none⟩], quote := "assessment on cattle sold shall be paid" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.310», "b", some 1⟩, rules := [{ kind := .duty, who := "producer", what := "pay assessment proportionate to share of cattle sales proceeds", cond := ["more than one producer shares sales proceeds"], quote := "each such producer is obligated to pay" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.310», "c", some 2⟩, rules := [{ kind := .effect, who := "producer", what := "not relieved of assessment obligation by collecting person's failure", refs := [⟨UsLaw.Cfr.T7.«s1260.311», "", none⟩, ⟨UsLaw.Cfr.T7.«s1260.312», "", none⟩], quote := "shall not relieve the producer of his" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s1260_311 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1260.311»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.311», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.311», "a", some 0⟩, rules := [{ kind := .duty, who := "person paying producer", what := "collect assessment and remit to QSBC or Board", exc := ["/us/cfr/t7/s1260.311/b", "/us/cfr/t7/s1260.311/c", "/us/cfr/t7/s1260.311/f"], when := "making payment or credit", amt := "$1 per head", scope := "US", refs := [⟨UsLaw.Cfr.T7.«s1260.312», "", none⟩, ⟨UsLaw.Cfr.T7.«s1260.311», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s1260.311», "c", some 2⟩, ⟨UsLaw.Cfr.T7.«s1260.311», "f", some 5⟩], quote := "" },
-        { kind := .duty, who := "person paying producer", what := "give producer receipt indicating payment of assessment", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.311», "b", some 1⟩, rules := [{ kind := .duty, who := "producer marketing own cattle", what := "remit assessment to QSBC or Cattlemen's Board", when := "upon slaughter of cattle", amt := "$1.00 per head", refs := [⟨UsLaw.Cfr.T7.«s1260.312», "", none⟩], quote := "" },
-        { kind := .effect, who := "producer marketing own cattle", what := "deemed collecting person", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.311», "c", some 2⟩, rules := [{ kind := .power, who := "state authorized inspectors", what := "collect assessments due from cattle sales", exc := ["/us/cfr/t7/s1260.311/f"], refs := [⟨UsLaw.Cfr.T7.«s1260.311», "f", some 5⟩], quote := "" },
-        { kind := .duty, who := "state authorized inspectors", what := "collect assessments due from cattle sales", exc := ["/us/cfr/t7/s1260.311/f"], refs := [⟨UsLaw.Cfr.T7.«s1260.311», "f", some 5⟩], quote := "" },
-        { kind := .exemption, who := "person paying producer", what := "exempt from collecting and remitting assessments", cond := ["inspectors responsible for collecting assessments"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.311», "d", some 3⟩, rules := [{ kind := .effect, who := "commission firm or market agency", what := "deemed collecting person for futures contracts", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.311», "e", some 4⟩, rules := [{ kind := .effect, who := "producer selling custom slaughter", what := "deemed collecting person as if slaughtered for sale", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.311», "f/1", some 6⟩, rules := [{ kind := .permission, who := "producer transporting own cattle", what := "remit assessment in advance to resident state QSBC", cond := ["fulfills requirements in f/1/i and f/1/ii"], amt := "$1 per head", refs := [⟨UsLaw.Cfr.T7.«s1260.311», "f/1/i", some 7⟩, ⟨UsLaw.Cfr.T7.«s1260.311», "f/1/ii", some 8⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.311», "f/1/i", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.311», "f/1/ii", some 8⟩, rules := [{ kind := .duty, who := "producer directing payment", what := "sign certification form and remit assessment to QSBC", when := "before or at time of transport", refs := [⟨UsLaw.Cfr.T7.«s1260.311», "f/1", some 6⟩], quote := "" },
-        { kind := .duty, who := "producer directing payment", what := "send copy of certification form to feedlot operator", when := "at time cattle delivered", quote := "" },
-        { kind := .duty, who := "feedlot operator", what := "give copy of certification form to purchaser", when := "at time of sale", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.311», "f/2", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.311», "f/2/i", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.311», "f/2/ii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.311», "f/2/iii", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.311», "f/2/iv", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.311», "f/2/v", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.311», "f/2/vi", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.311», "f/2/vii", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.311», "f/2/viii", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.311», "f/2/ix", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.311», "f/2/x", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.311», "f/3", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.311», "f/3/i", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.311», "f/3/ii", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.311», "f/3/iii", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.311», "f/4", some 24⟩, rules := [{ kind := .exemption, who := "cattle purchaser", what := "exempt from collecting and remitting assessment", cond := ["assessment directed and paid in advance"], refs := [⟨UsLaw.Cfr.T7.«s1260.311», "f/1", some 6⟩], quote := "" },
-        { kind := .duty, who := "cattle purchaser", what := "maintain copy of completed signed certification form", cond := ["assessment directed and paid in advance"], refs := [⟨UsLaw.Cfr.T7.«s1260.311», "f/1", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.311», "f/5", some 25⟩, rules := [{ kind := .duty, who := "producer, QSBC, Board, feedlot operator, purchaser", what := "maintain copy of completed certification form for 3 years", cond := ["assessment directed and paid in advance"], refs := [⟨UsLaw.Cfr.T7.«s1260.311», "f/1", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.311», "f/6", some 26⟩, rules := [{ kind := .prohibition, who := "producers", what := "must not receive assessment credit for cattle dying", refs := [⟨UsLaw.Cfr.T7.«s1260.311», "f/1", some 6⟩], quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26] }
-
-noncomputable def c_s1260_312 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1260.312»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.312», "", none⟩, rules := [{ kind := .duty, who := "responsible person", what := "transmit assessments and report to QSBC or Board", refs := [⟨UsLaw.Cfr.T7.«s1260.312», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s1260.312», "c", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.312», "a", some 0⟩, rules := [{ kind := .duty, who := "collecting person", what := "make separate report on approved forms each period", refs := [⟨UsLaw.Cfr.T7.«s1260.312», "b", some 5⟩], quote := "" },
-        { kind := .duty, who := "collecting person", what := "mail report to QSBC or Cattlemen's Board", refs := [⟨UsLaw.Cfr.T7.«s1260.312», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s1260.312», "a/2", some 2⟩, ⟨UsLaw.Cfr.T7.«s1260.312», "a/3", some 3⟩, ⟨UsLaw.Cfr.T7.«s1260.312», "a/4", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.312», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.312», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.312», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.312», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.312», "b", some 5⟩, rules := [{ kind := .definition, who := "reporting period", what := "each calendar month ending on last business day", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.312», "c", some 6⟩, rules := [{ kind := .duty, who := "remitting person", what := "remit assessments with report by 15th next month", when := "not later than 15th of next month", refs := [⟨UsLaw.Cfr.T7.«s1260.312», "a", some 0⟩], quote := "" },
-        { kind := .duty, who := "remitting person", what := "pay remittance by check or money order", quote := "" },
-        { kind := .effect, who := "remittance", what := "received subject to collection and payment at par", quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s1260_313 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1260.313»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.313», "", none⟩, rules := [{ kind := .duty, who := "collecting person", what := "give producer written evidence of assessment payment", exc := ["producer slaughtering own production for sale"], refs := [⟨UsLaw.Cfr.T7.«s1260.313», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s1260.313», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s1260.313», "c", some 2⟩, ⟨UsLaw.Cfr.T7.«s1260.313», "d", some 3⟩, ⟨UsLaw.Cfr.T7.«s1260.313», "e", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.313», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.313», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.313», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.313», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.313», "e", some 4⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s1260_314 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1260.314»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.314», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.314», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "cattle owner", what := "cattle exempt from head assessment", cond := ["only proceeds share is commission or service fee"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.314», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "cattle owner", what := "cattle exempt from head assessment", cond := ["ownership facilitates transfer", "resold within 10 days"], refs := [⟨UsLaw.Cfr.T7.«s1260.314», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T7.«s1260.314», "a/2/ii", some 4⟩, ⟨UsLaw.Cfr.T7.«s1260.314», "a/2/iii", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.314», "a/2/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.314», "a/2/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.314», "a/2/iii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.314», "b", some 6⟩, rules := [{ kind := .duty, who := "person seeking non-producer status", what := "provide statement of certification to collecting person", exc := ["/us/cfr/t7/s1260.314/c", "/us/cfr/t7/s1260.314/d"], when := "at time collecting person makes payment", refs := [⟨UsLaw.Cfr.T7.«s1260.116», "", none⟩, ⟨UsLaw.Cfr.T7.«s1260.314», "c", some 7⟩, ⟨UsLaw.Cfr.T7.«s1260.314», "d", some 8⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.314», "c", some 7⟩, rules := [{ kind := .duty, who := "absent seller claiming non-producer status", what := "deliver original certification statement within 10 business days", when := "within 10 business days of payment", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.314», "d", some 8⟩, rules := [{ kind := .duty, who := "seller claiming non-producer status", what := "provide certification statement or valid brand inspection certificate", cond := ["collecting person is brand inspector"], when := "at time physical brand inspection completed", refs := [⟨UsLaw.Cfr.T7.«s1260.311», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.314», "e", some 9⟩, rules := [{ kind := .duty, who := "collecting person", what := "forward certification statement to QSBC or Board", cond := ["requested"], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.341», "a", some 0⟩, rules := [{ kind := .duty, who := "handlers, producers, and importers", what := "Pay assessments on watermelons produced, handled, or imported", scope := "United States", quote := "assessments shall be levied on all" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.341», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "Fix assessment rates under section 1647(f) of Act", refs := [⟨UsLaw.Usc.T7.«s4906», "", none⟩], quote := "Assessment rates shall be fixed by" },
+        { kind := .exemption, who := "producers of less than 10 acres", what := "Watermelons grown are exempt from assessments", amt := "< 10 acres", quote := "No assessments shall be levied on" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.341», "c", some 2⟩, rules := [{ kind := .duty, who := "handler", what := "Pay producer and handler assessments to the Board", refs := [⟨UsLaw.Cfr.T7.«s1210.341», "e", some 4⟩], quote := "Each handler, as defined, is responsible" },
+        { kind := .permission, who := "handler", what := "Collect or deduct producer assessments from proceeds", quote := "handler may collect producer assessments" },
+        { kind := .duty, who := "handler", what := "Maintain separate records for each producer's watermelons handled", quote := "handler shall maintain separate records" },
+        { kind := .duty, who := "handler", what := "Indicate total quantity handled including exempt watermelons", quote := "handler shall indicate the total quantity" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.341», "d", some 3⟩, rules := [{ kind := .duty, who := "importer", what := "Pay assessment to Board through Customs or prescribed manner", quote := "Each importer shall be responsible for" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.341», "e", some 4⟩, rules := [{ kind := .duty, who := "producer-handlers and handlers", what := "Pay assessments to Board as directed", quote := "Producer-handlers and handlers shall pay" },
+        { kind := .power, who := "Board", what := "Provide different payment and reporting schedules for handlers", quote := "regulations may provide for different handlers" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.341», "f", some 5⟩, rules := [{ kind := .penalty, who := "handler or importer", what := "Pay late payment charge for delinquent assessments", quote := "There shall be a late" },
+        { kind := .power, who := "Board", what := "Set amount of late payment charge subject to approval", quote := "late payment charge shall be set" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.341», "g", some 6⟩, rules := [{ kind := .penalty, who := "handler or importer", what := "Pay interest on outstanding assessment amounts", quote := "There shall also be imposed on" },
+        { kind := .power, who := "Board", what := "Prescribe interest rate subject to Secretary approval", quote := "rate of such interest shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.341», "h", some 7⟩, rules := [{ kind := .permission, who := "Board", what := "Accept advance payment of assessments without interest obligation", quote := "Board is hereby authorized to accept" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.341», "i", some 8⟩, rules := [{ kind := .power, who := "Board", what := "Borrow money for administrative expenses subject to controls", quote := "Board is hereby authorized to borrow" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.341», "j", some 9⟩, rules := [{ kind := .power, who := "Board", what := "Authorize other organizations to collect assessments", quote := "Board may authorize other organizations to" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
 
-noncomputable def c_s1260_315 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1260.315»,
+noncomputable def c_s1210_342 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.342»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.315», "", none⟩, rules := [{ kind := .effect, who := "listed entities", what := "certified by Board as Qualified State Beef Councils", refs := [⟨UsLaw.Cfr.T7.«s1260.315», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s1260.315», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s1260.315», "c", some 2⟩, ⟨UsLaw.Cfr.T7.«s1260.315», "d", some 3⟩, ⟨UsLaw.Cfr.T7.«s1260.315», "e", some 4⟩, ⟨UsLaw.Cfr.T7.«s1260.315», "f", some 5⟩, ⟨UsLaw.Cfr.T7.«s1260.315», "g", some 6⟩, ⟨UsLaw.Cfr.T7.«s1260.315», "h", some 7⟩, ⟨UsLaw.Cfr.T7.«s1260.315», "i", some 8⟩, ⟨UsLaw.Cfr.T7.«s1260.315», "j", some 9⟩, ⟨UsLaw.Cfr.T7.«s1260.315», "k", some 10⟩, ⟨UsLaw.Cfr.T7.«s1260.315», "l", some 11⟩, ⟨UsLaw.Cfr.T7.«s1260.315», "m", some 12⟩, ⟨UsLaw.Cfr.T7.«s1260.315», "n", some 13⟩, ⟨UsLaw.Cfr.T7.«s1260.315», "o", some 14⟩, ⟨UsLaw.Cfr.T7.«s1260.315», "p", some 15⟩, ⟨UsLaw.Cfr.T7.«s1260.315», "q", some 16⟩, ⟨UsLaw.Cfr.T7.«s1260.315», "r", some 17⟩, ⟨UsLaw.Cfr.T7.«s1260.315», "s", some 18⟩, ⟨UsLaw.Cfr.T7.«s1260.315», "t", some 19⟩, ⟨UsLaw.Cfr.T7.«s1260.315», "u", some 20⟩, ⟨UsLaw.Cfr.T7.«s1260.315», "v", some 21⟩, ⟨UsLaw.Cfr.T7.«s1260.315», "w", some 22⟩, ⟨UsLaw.Cfr.T7.«s1260.315», "x", some 23⟩, ⟨UsLaw.Cfr.T7.«s1260.315», "y", some 24⟩, ⟨UsLaw.Cfr.T7.«s1260.315», "z", some 25⟩, ⟨UsLaw.Cfr.T7.«s1260.315», "aa", some 26⟩, ⟨UsLaw.Cfr.T7.«s1260.315», "bb", some 27⟩, ⟨UsLaw.Cfr.T7.«s1260.315», "cc", some 28⟩, ⟨UsLaw.Cfr.T7.«s1260.315», "dd", some 29⟩, ⟨UsLaw.Cfr.T7.«s1260.315», "ee", some 30⟩, ⟨UsLaw.Cfr.T7.«s1260.315», "ff", some 31⟩, ⟨UsLaw.Cfr.T7.«s1260.315», "gg", some 32⟩, ⟨UsLaw.Cfr.T7.«s1260.315», "hh", some 33⟩, ⟨UsLaw.Cfr.T7.«s1260.315», "ii", some 34⟩, ⟨UsLaw.Cfr.T7.«s1260.315», "jj", some 35⟩, ⟨UsLaw.Cfr.T7.«s1260.315», "kk", some 36⟩, ⟨UsLaw.Cfr.T7.«s1260.315», "ll", some 37⟩, ⟨UsLaw.Cfr.T7.«s1260.315», "mm", some 38⟩, ⟨UsLaw.Cfr.T7.«s1260.315», "nn", some 39⟩, ⟨UsLaw.Cfr.T7.«s1260.315», "oo", some 40⟩, ⟨UsLaw.Cfr.T7.«s1260.315», "pp", some 41⟩, ⟨UsLaw.Cfr.T7.«s1260.315», "qq", some 42⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.315», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.315», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.315», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.315», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.315», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.315», "f", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.315», "g", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.315», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.315», "i", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.315», "j", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.315», "k", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.315», "l", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.315», "m", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.315», "n", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.315», "o", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.315», "p", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.315», "q", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.315», "r", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.315», "s", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.315», "t", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.315», "u", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.315», "v", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.315», "w", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.315», "x", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.315», "y", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.315», "z", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.315», "aa", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.315», "bb", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.315», "cc", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.315», "dd", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.315», "ee", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.315», "ff", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.315», "gg", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.315», "hh", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.315», "ii", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.315», "jj", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.315», "kk", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.315», "ll", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.315», "mm", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.315», "nn", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.315», "oo", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.315», "pp", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.315», "qq", some 42⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42] }
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.342», "a", some 0⟩, rules := [{ kind := .power, who := "Board", what := "Exempt nonfood watermelons and establish adequate safeguards", quote := "Board may exempt watermelons used for" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.342», "b", some 1⟩, rules := [{ kind := .right, who := "importers of less than 150,000 pounds", what := "Apply for refund equal to domestic producer assessment rate", amt := "< 150,000 pounds per year", quote := "Importers of less than 150,000" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.342», "c", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "Adjust weight exemption quantity following notice and comment", refs := [⟨UsLaw.Cfr.T7.«s1210.342», "b", some 1⟩], quote := "Secretary may adjust the quantity of" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.342», "d", some 3⟩, rules := [{ kind := .power, who := "Board", what := "Establish rules for certifying producer status with approval", refs := [⟨UsLaw.Cfr.T7.«s1210.306», "", none⟩], quote := "Board shall have the authority to" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s1260_316 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1260.316»,
+noncomputable def c_s1210_344 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.344»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.316», "", none⟩, rules := [{ kind := .effect, who := "information collection requirements", what := "assigned OMB control number 0581-0093", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.344», "", none⟩, rules := [{ kind := .power, who := "Board", what := "Establish operating monetary reserve and carry over excess funds", quote := "Board may establish an operating monetary" },
+        { kind := .prohibition, who := "Board", what := "Exceed approximately two fiscal periods' expenses in reserve", amt := "<= 2 fiscal periods' expenses", quote := "reserve shall not exceed approximately two" },
+        { kind := .permission, who := "Board", what := "Use reserve funds to defray authorized expenses", quote := "reserve funds may be used to" }] }],
     worded := [none] }
 
-noncomputable def c_s1260_500 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1260.500»,
+noncomputable def c_s1210_350 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.350»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.500», "", none⟩, rules := [{ kind := .duty, who := "State organizations or associations", what := "be certified by Secretary to nominate Board members", quote := "" },
-        { kind := .power, who := "Secretary", what := "provide for producer nominations where no eligible organization", quote := "" },
-        { kind := .permission, who := "importer organizations or associations", what := "submit nominations for Board membership", cond := ["determined to represent importers"], quote := "" },
-        { kind := .power, who := "Secretary", what := "determine number of nominees for each allotted position", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.350», "a", some 0⟩, rules := [{ kind := .duty, who := "handler", what := "Maintain records and report necessary information to the Board", quote := "Each handler shall maintain a record" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.350», "a/1", some 1⟩, rules := [{ kind := .other, who := "handler", what := "Include in reports total watermelons handled per producer", refs := [⟨UsLaw.Cfr.T7.«s1210.350», "a", some 0⟩], quote := "Total quantity of watermelons handled for" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.350», "a/2", some 2⟩, rules := [{ kind := .other, who := "handler", what := "Include in reports quantity on which assessment collected", refs := [⟨UsLaw.Cfr.T7.«s1210.350», "a", some 0⟩], quote := "on which the producer assessment was" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.350», "a/3", some 3⟩, rules := [{ kind := .other, who := "handler", what := "Include in reports names, addresses, amounts, and collection dates", refs := [⟨UsLaw.Cfr.T7.«s1210.350», "a", some 0⟩], quote := "Name and address of each person" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.350», "a/4", some 4⟩, rules := [{ kind := .other, who := "handler", what := "Include in reports names, addresses, and exemption claims", refs := [⟨UsLaw.Cfr.T7.«s1210.350», "a", some 0⟩], quote := "claiming exemption from assessment and a" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.350», "b", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.350», "b/1", some 6⟩, rules := [{ kind := .duty, who := "importer", what := "Maintain record of total imported watermelons under Plan", refs := [⟨UsLaw.Cfr.T7.«s1210.350», "b", some 5⟩], quote := "total quantity of watermelons imported into" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.350», "b/2", some 7⟩, rules := [{ kind := .duty, who := "importer", what := "Maintain record of total exempt watermelons", refs := [⟨UsLaw.Cfr.T7.«s1210.350», "b", some 5⟩], quote := "total quantity of watermelons that are" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.350», "b/3", some 8⟩, rules := [{ kind := .duty, who := "importer", what := "Maintain record of other information prescribed by Board", refs := [⟨UsLaw.Cfr.T7.«s1210.350», "b", some 5⟩], quote := "Such other information as may be" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.350», "c", some 9⟩, rules := [{ kind := .duty, who := "importer", what := "Report necessary information to Board as prescribed", quote := "Each importer shall report to the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s1210_351 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.351»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.351», "", none⟩, rules := [{ kind := .duty, who := "handler and importer", what := "Maintain and make books and records available for inspection", when := "for 2 years beyond fiscal period", quote := "Each handler and importer subject to" }] }],
     worded := [none] }
 
-noncomputable def c_s1260_510 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1260.510»,
+noncomputable def c_s1210_352 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.352»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.510», "", none⟩, rules := [{ kind := .definition, who := "Act", what := "Beef Promotion and Research Act of 1985", refs := [⟨UsLaw.Usc.T7.«s2901», "", none⟩], quote := "" },
-        { kind := .definition, who := "Beef", what := "flesh of cattle", quote := "" },
-        { kind := .definition, who := "Beef products", what := "edible products produced from beef, exclusive of milk", quote := "" },
-        { kind := .definition, who := "Board", what := "Cattlemen's Beef Promotion and Research Board", quote := "" },
-        { kind := .definition, who := "Cattle", what := "live, domesticated bovine animals regardless of age", quote := "" },
-        { kind := .definition, who := "Department", what := "United States Department of Agriculture", quote := "" },
-        { kind := .definition, who := "Importer", what := "person importing cattle, beef, or beef products", quote := "" },
-        { kind := .definition, who := "Livestock and Seed Division", what := "Livestock and Seed Division of AMS", quote := "" },
-        { kind := .definition, who := "Producer", what := "person owning cattle, excluding person earning only commission", quote := "" },
-        { kind := .definition, who := "Secretary", what := "Secretary of Agriculture or delegated officer or employee", quote := "" },
-        { kind := .definition, who := "State", what := "each of the 50 States", scope := "US", quote := "" },
-        { kind := .definition, who := "Unit", what := "State or States with >=500,000 cattle, or importers", amt := "500000 head", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.352», "a", some 0⟩, rules := [{ kind := .duty, who := "anyone", what := "Keep books, records, and reports information confidential", exc := ["Secretary directs disclosure in hearing"], refs := [⟨UsLaw.Cfr.T7.«s1210.350», "", none⟩, ⟨UsLaw.Cfr.T7.«s1210.351», "", none⟩], quote := "All information obtained from the books" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.352», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "Board", what := "Issue general non-identifying statements based on reports", refs := [⟨UsLaw.Cfr.T7.«s1210.352», "a", some 0⟩], quote := "issuance of general statements based on" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.352», "a/2", some 2⟩, rules := [{ kind := .permission, who := "Secretary", what := "Publish names of violators and specific provisions violated", refs := [⟨UsLaw.Cfr.T7.«s1210.352», "a", some 0⟩], quote := "publication by direction of the Secretary" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.352», "b", some 3⟩, rules := [{ kind := .effect, who := "Board employee", what := "Disclosing confidential information constitutes willful misconduct", exc := ["required by law"], quote := "considered willful misconduct" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s1210_360 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.360»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.360», "", none⟩, rules := [{ kind := .duty, who := "Board", what := "Submit substantive actions to Secretary for approval", quote := "All fiscal matters, programs or projects" }] }],
     worded := [none] }
 
-noncomputable def c_s1260_520 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1260.520»,
+noncomputable def c_s1210_361 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.361»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.520», "", none⟩, rules := [{ kind := .duty, who := "Livestock and Seed Division", what := "administer provisions of this subpart", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.361», "", none⟩, rules := [{ kind := .exemption, who := "Board member or employee", what := "Immunity from personal liability for acts as member", exc := ["dishonesty or willful misconduct"], quote := "No member or employee of the" }] }],
     worded := [none] }
 
-noncomputable def c_s1260_530 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1260.530»,
+noncomputable def c_s1210_362 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.362»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.530», "a/1", some 1⟩, rules := [{ kind := .duty, who := "State organizations or associations", what := "satisfy certification criteria to nominate producer members", refs := [⟨UsLaw.Cfr.T7.«s1260.530», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T7.«s1260.530», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T7.«s1260.530», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T7.«s1260.530», "a/1/iv", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.530», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.530», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.530», "a/1/iii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.530», "a/1/iv", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.530», "a/2", some 6⟩, rules := [{ kind := .duty, who := "applicant State organizations or associations", what := "submit factual report showing compliance with criteria", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.530», "a/3", some 7⟩, rules := [{ kind := .power, who := "Secretary", what := "consider additional information deemed relevant and appropriate", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.530», "a/4", some 8⟩, rules := [{ kind := .duty, who := "Secretary", what := "certify State organization or association complying with criteria", quote := "" },
-        { kind := .effect, who := "Secretary eligibility determination", what := "final", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.530», "b", some 9⟩, rules := [{ kind := .power, who := "Secretary", what := "consider additional information deemed relevant and appropriate", refs := [⟨UsLaw.Cfr.T7.«s1260.530», "b/1", some 10⟩, ⟨UsLaw.Cfr.T7.«s1260.530», "b/2", some 11⟩, ⟨UsLaw.Cfr.T7.«s1260.530», "b/3", some 12⟩, ⟨UsLaw.Cfr.T7.«s1260.530», "b/4", some 13⟩, ⟨UsLaw.Cfr.T7.«s1260.530», "b/5", some 14⟩], quote := "" },
-        { kind := .effect, who := "Secretary eligibility determination", what := "final", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.530», "b/1", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.530», "b/2", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.530», "b/3", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.530», "b/4", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.530», "b/5", some 14⟩, rules := [] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.362», "", none⟩, rules := [{ kind := .prohibition, who := "Board", what := "Use funds to influence governmental policy or action", exc := ["recommendations to Secretary"], quote := "No funds received by the Board" }] }],
+    worded := [none] }
 
-noncomputable def c_s1260_540 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1260.540»,
+noncomputable def c_s1210_363 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.363»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.540», "a", some 0⟩, rules := [{ kind := .right, who := "qualifying State organization or association", what := "apply to Secretary for certification of nomination eligibility", refs := [⟨UsLaw.Cfr.T7.«s1260.530», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s1260.640», "", none⟩], quote := "" },
-        { kind := .duty, who := "applicant State organization or association", what := "submit completed Form LS-25 to apply", refs := [⟨UsLaw.Cfr.T7.«s1260.640», "", none⟩], quote := "" },
-        { kind := .permission, who := "any person", what := "reproduce Form LS-25", refs := [⟨UsLaw.Cfr.T7.«s1260.640», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.540», "b", some 1⟩, rules := [{ kind := .permission, who := "importer organization or association", what := "apply to Secretary for determination of nomination eligibility", refs := [⟨UsLaw.Cfr.T7.«s1260.530», "", none⟩], quote := "" },
-        { kind := .duty, who := "applicant importer organization or association", what := "submit written application containing required information", refs := [⟨UsLaw.Cfr.T7.«s1260.530», "", none⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.363», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "Terminate or suspend Plan when contrary to Act policy", quote := "Secretary shall terminate or suspend the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.363», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "Conduct referendum on termination or suspension at any time", quote := "Secretary may conduct a referendum at" },
+        { kind := .duty, who := "Secretary", what := "Hold referendum on request of Board or ten percent", quote := "shall hold a referendum on request" },
+        { kind := .duty, who := "Secretary", what := "Terminate or suspend Plan if favored by majority referendum", when := "at end of marketing year", quote := "Secretary shall suspend or terminate this" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s1260_550 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1260.550»,
+noncomputable def c_s1210_364 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.364»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.550», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "require verification of eligibility information", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.364», "a", some 0⟩, rules := [{ kind := .duty, who := "Board", what := "Recommend up to five members as trustees upon termination", amt := "<= 5 members", quote := "Board shall recommend not more than" },
+        { kind := .effect, who := "designated trustee", what := "Become trustee of all Board funds and property", quote := "shall become trustees of all funds" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.364», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.364», "b/1", some 2⟩, rules := [{ kind := .duty, who := "trustee", what := "Continue serving until discharged by the Secretary", refs := [⟨UsLaw.Cfr.T7.«s1210.364», "b", some 1⟩], quote := "Continue in such capacity until discharged" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.364», "b/2", some 3⟩, rules := [{ kind := .duty, who := "trustee", what := "Carry out Board obligations under existing contracts", refs := [⟨UsLaw.Cfr.T7.«s1210.364», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s1210.328», "d", some 3⟩], quote := "Carry out the obligations of the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.364», "b/3", some 4⟩, rules := [{ kind := .duty, who := "trustee", what := "Account for transactions and deliver property and records", refs := [⟨UsLaw.Cfr.T7.«s1210.364», "b", some 1⟩], quote := "account for all receipts and disbursements" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.364», "b/4", some 5⟩, rules := [{ kind := .duty, who := "trustee", what := "Execute instruments to vest title as Secretary requests", refs := [⟨UsLaw.Cfr.T7.«s1210.364», "b", some 1⟩], quote := "execute such assignments or other instruments" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.364», "c", some 6⟩, rules := [{ kind := .duty, who := "transferee", what := "Comply with same obligations imposed on Board and trustees", quote := "Any person to whom funds, property" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.364», "d", some 7⟩, rules := [{ kind := .duty, who := "Board or trustee", what := "Make reasonable effort to return residual funds", quote := "reasonable effort shall be made by" },
+        { kind := .power, who := "Secretary", what := "Determine disposition of impractical residual funds", quote := "disposed of in such manner as" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s1210_365 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.365»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.365», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.365», "a", some 0⟩, rules := [{ kind := .effect, who := "Plan termination or amendment", what := "Does not affect or waive prior rights, duties, liabilities", refs := [⟨UsLaw.Cfr.T7.«s1210.365», "", none⟩], quote := "Affect or waive any right, duty" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.365», "b", some 1⟩, rules := [{ kind := .effect, who := "Plan termination or amendment", what := "Does not release or extinguish any violation", refs := [⟨UsLaw.Cfr.T7.«s1210.365», "", none⟩], quote := "Release or extinguish any violation of" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.365», "c", some 2⟩, rules := [{ kind := .effect, who := "Plan termination or amendment", what := "Does not impair rights or remedies regarding violations", refs := [⟨UsLaw.Cfr.T7.«s1210.365», "", none⟩], quote := "Affect or impair any rights or" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s1210_366 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.366»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.366», "", none⟩, rules := [{ kind := .effect, who := "invalid provision", what := "Invalidity does not affect remainder of Plan", quote := "validity of the remainder of this" }] }],
     worded := [none] }
 
-noncomputable def c_s1260_560 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1260.560»,
+noncomputable def c_s1210_367 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.367»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.560», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "terminate or suspend organization or association certification", cond := ["ceases to comply with criteria"], quote := "" },
-        { kind := .power, who := "Secretary", what := "require information to ascertain continued eligibility", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.367», "", none⟩, rules := [{ kind := .effect, who := "intellectual property", what := "Property of United States as represented by Board", quote := "Any patents, copyrights, inventions, product" },
+        { kind := .effect, who := "intellectual property funds", what := "Considered Board income subject to fiscal controls", quote := "Funds generated by such patents, copyrights" },
+        { kind := .effect, who := "intellectual property", what := "Disposed under termination rules upon termination", refs := [⟨UsLaw.Cfr.T7.«s1210.364», "", none⟩], quote := "" }] }],
     worded := [none] }
 
-noncomputable def c_s1260_570 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1260.570»,
+noncomputable def c_s1210_400 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.400»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.570», "", none⟩, rules := [{ kind := .duty, who := "Livestock and Seed Division", what := "notify organizations and associations in writing of eligibility", quote := "" },
-        { kind := .duty, who := "Livestock and Seed Division", what := "furnish copy of certification or determination to organization", quote := "" },
-        { kind := .duty, who := "Livestock and Seed Division", what := "maintain determination copies on file for inspection", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.400», "", none⟩, rules := [{ kind := .definition, who := "terms used in this subpart", what := "Definitions appearing in Watermelon Research and Promotion Plan", quote := "definitions of terms used in this" }] }],
     worded := [none] }
 
-noncomputable def c_s1260_610 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1260.610»,
+noncomputable def c_s1210_401 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.401»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.610», "", none⟩, rules := [{ kind := .duty, who := "nominated producers and importers", what := "signify in writing intent to serve if appointed", quote := "" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.401», "a", some 0⟩, rules := [{ kind := .duty, who := "Board", what := "Call and open all district conventions", exc := ["initial convention in each district"], quote := "Board shall call and open all" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.401», "b", some 1⟩, rules := [{ kind := .right, who := "district", what := "Entitled to two producer and two handler Board members", refs := [⟨UsLaw.Cfr.T7.«s1210.501», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.401», "c", some 2⟩, rules := [{ kind := .effect, who := "vacant position", what := "Two individuals nominated per position; multi-State limits apply", amt := "2 individuals", quote := "There shall be two individuals nominated" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.401», "d", some 3⟩, rules := [{ kind := .permission, who := "producer or handler", what := "Participate in district convention if eligible", refs := [⟨UsLaw.Cfr.T7.«s1210.402», "", none⟩], quote := "All producers and handlers within each" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.401», "e", some 4⟩, rules := [{ kind := .procedure, who := "convention chairperson", what := "Elected pursuant to section 1210.403(b)", refs := [⟨UsLaw.Cfr.T7.«s1210.403», "b", some 5⟩], quote := "convention chairperson shall be elected as" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.401», "f", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.401», "f/1", some 6⟩, rules := [{ kind := .duty, who := "convention chairperson", what := "Provide Secretary district's two nominees for each position", refs := [⟨UsLaw.Cfr.T7.«s1210.401», "f", some 5⟩, ⟨UsLaw.Cfr.T7.«s1210.321», "", none⟩, ⟨UsLaw.Cfr.T7.«s1210.403», "", none⟩], quote := "identification of that district's two nominees" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.401», "f/2", some 7⟩, rules := [{ kind := .duty, who := "convention chairperson", what := "Provide typed copy of minutes to Board staff", when := "within 14 days of completion; by July 8", refs := [⟨UsLaw.Cfr.T7.«s1210.401», "f", some 5⟩], quote := "typed copy of the district convention's" },
+        { kind := .duty, who := "Board staff", what := "Forward convention minutes and nominee information to Secretary", when := "within 21 days of completion; by July 15", refs := [⟨UsLaw.Cfr.T7.«s1210.401», "f", some 5⟩], quote := "Board staff must forward such information" },
+        { kind := .duty, who := "nominee", what := "Qualify by submitting information to Board office", when := "within 14 days of completion; by July 8", refs := [⟨UsLaw.Cfr.T7.«s1210.401», "f", some 5⟩], quote := "each nominee shall qualify by forwarding" },
+        { kind := .duty, who := "Board staff", what := "Forward qualification statements and specified information to Secretary", when := "within 21 days of completion; by July 15", refs := [⟨UsLaw.Cfr.T7.«s1210.401», "f", some 5⟩], quote := "forward the completed qualification statements" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
 
-noncomputable def c_s1260_620 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1260.620»,
+noncomputable def c_s1210_402 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.402»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.620», "", none⟩, rules := [{ kind := .duty, who := "Department employees", what := "keep submitted or obtained documents and information confidential", exc := ["Secretary issues non-identifying general statements"], quote := "" },
-        { kind := .permission, who := "Secretary", what := "issue general statements from collected information", quote := "" },
-        { kind := .prohibition, who := "Secretary", what := "must not identify individual sources in general statements", quote := "" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.402», "a", some 0⟩, rules := [{ kind := .permission, who := "producer and handler", what := "Participate in district convention to nominate candidates", quote := "All producers and handlers within a" },
+        { kind := .duty, who := "producer-handler", what := "Meet volume thresholds to vote or run as handler", cond := ["purchases >= 25% own", "handled > 50% own"], quote := "producer who both produces and handles" },
+        { kind := .duty, who := "multi-state producer or handler", what := "Elect in writing single State or district for participation", quote := "participate within the State or district" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.402», "b", some 1⟩, rules := [{ kind := .right, who := "person", what := "Entitled to one vote, plus authorized proxy votes", amt := "1 vote", refs := [⟨UsLaw.Cfr.T7.«s1210.403», "", none⟩, ⟨UsLaw.Cfr.T7.«s1210.404», "", none⟩], quote := "entitled to only one vote, except" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.402», "c", some 2⟩, rules := [{ kind := .right, who := "attendee", what := "May be candidate for spokesperson, chairperson, or nominee", quote := "may be candidates for one or" }] }],
+    worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s1260_630 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1260.630»,
+noncomputable def c_s1210_403 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.403»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.630», "", none⟩, rules := [{ kind := .effect, who := "information collection request", what := "assigned OMB Control Number 0581-152", quote := "" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.403», "a", some 0⟩, rules := [{ kind := .permission, who := "producers and handlers", what := "cast proxy votes for nominees", refs := [⟨UsLaw.Cfr.T7.«s1210.403», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s1210.403», "a/2", some 2⟩, ⟨UsLaw.Cfr.T7.«s1210.403», "a/3", some 3⟩, ⟨UsLaw.Cfr.T7.«s1210.403», "a/4", some 4⟩], quote := "Proxy voting by producers and handlers" },
+        { kind := .prohibition, who := "producers", what := "cast proxy votes for handlers", quote := "producers may cast proxy votes for producers" },
+        { kind := .prohibition, who := "handlers", what := "cast proxy votes for producers", quote := "handlers may cast proxy votes for handlers" },
+        { kind := .prohibition, who := "any person", what := "cast proxy votes for convention chairperson", quote := "No other proxy voting, such as" },
+        { kind := .duty, who := "person wanting to cast proxy votes", what := "demonstrate authorization through specified documentation", refs := [⟨UsLaw.Cfr.T7.«s1210.403», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s1210.403», "a/2", some 2⟩, ⟨UsLaw.Cfr.T7.«s1210.403», "a/3", some 3⟩, ⟨UsLaw.Cfr.T7.«s1210.403», "a/4", some 4⟩], quote := "Any person wanting to cast proxy" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.403», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.403», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.403», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.403», "a/4", some 4⟩, rules := [{ kind := .procedure, who := "proxy voter", what := "submit proxy documentation at least two weeks before convention", when := "at least two weeks before convention", quote := "All proxy documentation must be received" },
+        { kind := .procedure, who := "proxy voter", what := "forward proxy documentation at least 72 hours before convention", when := "at least 72 hours before", scope := "initial district convention", quote := "all proxy documentation must be forwarded" },
+        { kind := .power, who := "Board or Department representative", what := "challenge and disqualify any proxy vote for cause", quote := "may challenge any proxy vote and" },
+        { kind := .effect, who := "first authorization by date", what := "allowed in case of duplicate proxy authorizations", quote := "only the first authorization, determined by" },
+        { kind := .effect, who := "proxy received first", what := "allowed in case of duplicate dates", quote := "proxy which is received first will" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.403», "b", some 5⟩, rules := [{ kind := .procedure, who := "eligible voters in attendance", what := "elect convention chairpersons by majority vote", scope := "non-multi-State districts", quote := "convention chairpersons shall be elected by" },
+        { kind := .procedure, who := "States present", what := "elect convention chairpersons by majority vote", scope := "multi-State districts", quote := "election shall be by majority vote" },
+        { kind := .right, who := "each State present", what := "cast one vote plus production volume votes", scope := "multi-State districts", quote := "Each such State is entitled to" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.403», "c", some 6⟩, rules := [{ kind := .duty, who := "convention chairperson", what := "direct producer and handler voters to caucus separately", scope := "multi-State districts", quote := "will direct the eligible producer voters" },
+        { kind := .procedure, who := "individual voters in attendance", what := "elect State spokesperson by simple majority", scope := "multi-State districts", quote := "Election of each State spokesperson shall" },
+        { kind := .permission, who := "individual voters in attendance", what := "elect State spokesperson by voice vote or hands", scope := "multi-State districts", quote := "may be elected by voice vote" },
+        { kind := .duty, who := "State spokesperson", what := "coordinate State voting and cast all State votes", scope := "multi-State districts", quote := "role of the State spokesperson is" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.403», "d", some 7⟩, rules := [{ kind := .duty, who := "convention chairperson", what := "coordinate entire producer and handler nomination process", refs := [⟨UsLaw.Cfr.T7.«s1210.403», "d/1", some 8⟩, ⟨UsLaw.Cfr.T7.«s1210.403», "d/2", some 9⟩], quote := "Convention chairpersons will coordinate the entire" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.403», "d/1", some 8⟩, rules := [{ kind := .duty, who := "convention chairperson", what := "ensure producer voting is limited to producers and handler to handlers", quote := "Voting for producer nominees is limited" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.403», "d/2", some 9⟩, rules := [{ kind := .duty, who := "convention chairperson", what := "ensure producer candidates are producers and handler candidates handlers", quote := "Producer candidates for nomination are producers" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.403», "e", some 10⟩, rules := [{ kind := .effect, who := "eligible voter", what := "entitled to one vote plus authorized proxy votes", scope := "non-multi-State districts", quote := "shall be on the basis of" },
+        { kind := .procedure, who := "eligible voters", what := "elect nominees by simple majority of eligible votes cast", scope := "non-multi-State districts", quote := "Election of nominees shall be on" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.403», "f", some 11⟩, rules := [{ kind := .procedure, who := "producers and handlers from each State", what := "caucus separately to determine nominee votes", scope := "multi-State districts", quote := "caucus separately, at the district convention" },
+        { kind := .effect, who := "each State caucus vote", what := "based on simple majority of votes cast", scope := "multi-State districts", quote := "Each State's vote(s) shall be" },
+        { kind := .right, who := "each State represented", what := "cast one vote plus volume votes per position", scope := "multi-State districts", quote := "shall have one vote for each" },
+        { kind := .duty, who := "State spokesperson", what := "cast State votes for each nominee position", scope := "multi-State districts", quote := "Each State spokesperson will cast the" },
+        { kind := .procedure, who := "States represented", what := "elect nominees by simple majority of State votes", scope := "multi-State districts", quote := "Election of nominees shall be on the basis" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.403», "g", some 12⟩, rules := [{ kind := .power, who := "district convention", what := "reduce candidates by dropping lowest recipients on tied ballot", quote := "the number of candidates may be" },
+        { kind := .procedure, who := "district convention", what := "repeat balloting until position is filled", quote := "balloting will be repeated until the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.403», "h", some 13⟩, rules := [{ kind := .effect, who := "district convention", what := "two nominees shall be elected simultaneously per position", quote := "Two nominees shall be elected for" },
+        { kind := .duty, who := "convention chairperson", what := "open floor to candidate nominations per position", quote := "convention chairperson will open the floor" },
+        { kind := .procedure, who := "district convention", what := "deal with each position separately", quote := "Each position will be dealt with" },
+        { kind := .permission, who := "eligible voter", what := "vote for two nominees on one ballot", quote := "Each eligible voter may vote for" },
+        { kind := .effect, who := "two nominees with highest votes and majority", what := "elected as Board member nominees", quote := "two nominees receiving the greatest number" },
+        { kind := .prohibition, who := "individual elected as nominee", what := "be candidate on subsequent ballots", quote := "No individual elected as a nominee" },
+        { kind := .prohibition, who := "district convention", what := "designate first and second choice nominees", quote := "There shall be no designation of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 
-noncomputable def c_s1260_640 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1260.640»,
+noncomputable def c_s1210_404 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.404»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.640», "", none⟩, rules := [{ kind := .duty, who := "eligible State organizations or associations", what := "complete and submit Form LS-25 to Department", quote := "" },
-        { kind := .permission, who := "any person", what := "reproduce Form LS-25", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s1280_101 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.101»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.101», "", none⟩, rules := [{ kind := .definition, who := "Act", what := "Commodity Promotion, Research, and Information Act of 1996", quote := "Act means the Commodity Promotion, Research," },
-        { kind := .definition, who := "Board", what := "Lamb Promotion, Research, and Information Board", refs := [⟨UsLaw.Cfr.T7.«s1280.201», "", none⟩], quote := "Board means the Lamb Promotion, Research," },
-        { kind := .definition, who := "Certified organization", what := "organization certified by Secretary to submit nominations", quote := "Certified organization means any organization which" },
-        { kind := .definition, who := "Conflict of interest", what := "direct or indirect financial interest in contractor", quote := "Conflict of interest means a situation in" },
-        { kind := .definition, who := "Department", what := "United States Department of Agriculture", quote := "Department means the United States Department" },
-        { kind := .definition, who := "Exporter", what := "person exporting domestic live lambs from United States", quote := "Exporter means any person who exports" },
-        { kind := .definition, who := "Feeder", what := "person acquiring ownership and feeding lambs to slaughter weight", quote := "Feeder means any person who acquires" },
-        { kind := .definition, who := "First handler", what := "packer or person buying lambs for slaughter", quote := "First handler means the packer or" },
-        { kind := .effect, who := "direct-marketing producer or feeder", what := "deemed first handler for own produced lambs", cond := ["markets lamb products directly to consumers"], quote := "the producer or feeder shall be considered" },
-        { kind := .definition, who := "Fiscal period and marketing year", what := "calendar year or Board-recommended Secretary-approved 12-month period", quote := "Fiscal period and marketing year mean" },
-        { kind := .definition, who := "Information", what := "programs designed to increase efficiency, markets, or image", quote := "Information means information and programs that" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.101», "1", some 0⟩, rules := [{ kind := .definition, who := "Consumer information", what := "actions informing public regarding lamb consumption, use, nutrition", quote := "Consumer information, which means any action" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.101», "2", some 1⟩, rules := [{ kind := .definition, who := "Industry information", what := "information and programs developing markets, efficiency, or image", quote := "Industry information, which means information and" },
-        { kind := .definition, who := "Lamb", what := "ovine animals of any age including ewes and rams", quote := "Lamb means ovine animals of any" },
-        { kind := .definition, who := "Lamb products", what := "products produced from lamb including pelts excluding wool", quote := "Lamb products means products produced in" },
-        { kind := .definition, who := "Market agency", what := "commission merchant, auction market, or livestock market", quote := "Market agency means commission merchant, auction" },
-        { kind := .definition, who := "Order", what := "generic promotion, research, and information order under Act", quote := "Order means an Order issued by" },
-        { kind := .definition, who := "Part", what := "Order and rules and regulations issued under Act", quote := "Part means the Lamb Promotion, Research," },
-        { kind := .effect, who := "Order", what := "Order is subpart of Part", quote := "The Order shall be a subpart" },
-        { kind := .definition, who := "Person", what := "individual or legal entity", quote := "Person means any individual, group of" },
-        { kind := .definition, who := "Producer", what := "person owning and producing lambs in U.S. for sale", quote := "Producer means any person who owns" },
-        { kind := .definition, who := "Producer information", what := "activities providing production, marketing, or demand information", quote := "Producer information means activities designed to" },
-        { kind := .definition, who := "Promotion", what := "actions presenting favorable image to stimulate lamb sales", quote := "Promotion means any action, including paid" },
-        { kind := .definition, who := "Referendum", what := "referendum conducted by Secretary regarding continuance of subpart", quote := "Referendum means a referendum to be" },
-        { kind := .definition, who := "Research", what := "tests, studies, or analysis advancing lamb products", quote := "Research means any type of test," },
-        { kind := .definition, who := "Secretary", what := "Secretary of Agriculture or delegated officer or employee", quote := "Secretary means the Secretary of Agriculture" },
-        { kind := .definition, who := "Seedstock producer", what := "lamb producer producing breeding replacements, semen, or embryos", quote := "Seedstock producer means any lamb producer" },
-        { kind := .definition, who := "State", what := "50 States and District of Columbia", quote := "State means each of the 50" },
-        { kind := .definition, who := "Suspend", what := "issue rule temporarily preventing operation of Order", refs := [⟨UsLaw.Usc.T5.«s553», "", none⟩], quote := "Suspend means to issue a rule" },
-        { kind := .definition, who := "Terminate", what := "issue rule permanently cancelling operation of Order", refs := [⟨UsLaw.Usc.T5.«s553», "", none⟩], quote := "Terminate means to issue a rule" },
-        { kind := .definition, who := "Unit", what := "State, group of States, or class designation represented", quote := "Unit means each State, group of" },
-        { kind := .definition, who := "United States", what := "50 States and District of Columbia collectively", quote := "United States means collectively the 50" },
-        { kind := .definition, who := "Wool", what := "fiber from fleece of lamb", quote := "Wool means fiber from the fleece" },
-        { kind := .definition, who := "Wool products", what := "products produced from or containing wool fiber excluding pelts", quote := "Wool products mean products produced, in" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s1280_201 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.201»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.201», "a", some 0⟩, rules := [{ kind := .establishment, who := "Lamb Promotion, Research and Information Board", what := "13-member board established", amt := "13 members", quote := "There is hereby established a Lamb" },
-        { kind := .duty, who := "Secretary", what := "appoint Board members from submitted nominations", quote := "Members of the Board shall be appointed" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.201», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint six producer representatives apportioned between two regions", amt := "6 members", refs := [⟨UsLaw.Cfr.T7.«s1280.201», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T7.«s1280.201», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T7.«s1280.201», "a/1/iii", some 4⟩], quote := "There shall be six producer representatives" },
-        { kind := .duty, who := "Secretary", what := "appoint at least two producers from each region", amt := "2 members", quote := "Each region must be represented by" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.201», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint two producers owning 100 or less lambs", amt := "2 members", quote := "Two producers appointed to the Board" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.201», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint one producer owning between 101 and 500 lambs", amt := "1 member", quote := "One producer shall own annually between" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.201», "a/1/iii", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint three producers owning more than 500 lambs", amt := "3 members", quote := "Three producers shall own more than" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.201», "a/2", some 5⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint three feeder representatives meeting specified criteria", amt := "3 members", refs := [⟨UsLaw.Cfr.T7.«s1280.201», "a/2/i", some 6⟩, ⟨UsLaw.Cfr.T7.«s1280.201», "a/2/ii", some 7⟩, ⟨UsLaw.Cfr.T7.«s1280.201», "a/2/iii", some 8⟩], quote := "There shall be three feeder representatives" },
-        { kind := .permission, who := "Secretary", what := "appoint third feeder without regard to size requirements", quote := "third feeder representative will be appointed" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.201», "a/2/i", some 6⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint at least one feeder feeding under 5,000 lambs", amt := "1 member", quote := "At least one of the feeders" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.201», "a/2/ii", some 7⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint at least one feeder feeding 5,000 or more lambs", amt := "1 member", quote := "At least one of the feeders appointed" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.201», "a/2/iii", some 8⟩, rules := [{ kind := .duty, who := "Secretary", what := "ensure appointed feeders are not all in one region", refs := [⟨UsLaw.Cfr.T7.«s1280.201», "a/1", some 1⟩], quote := "ensure that the feeders appointed to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.201», "a/3", some 9⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint three first handler representatives from nominations", amt := "3 members", quote := "There shall be three first handler" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.201», "a/4", some 10⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint one seedstock producer representative from nominations", amt := "1 member", quote := "There shall be one seedstock producer" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.201», "b", some 11⟩, rules := [{ kind := .duty, who := "Secretary", what := "request nominators identify qualifying categories", when := "soliciting nominations for Board", quote := "Secretary will request those nominating to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.201», "c", some 12⟩, rules := [{ kind := .duty, who := "Board", what := "review geographical distribution of lamb production every 5 years", when := "at least once every 5 years", quote := "Board will review the geographical distribution" },
-        { kind := .power, who := "Board", what := "recommend membership adjustment reflecting domestic lamb production changes", cond := ["warranted by geographical review"], quote := "Board will recommend to the Secretary" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.404», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "appoint importer representatives from nominations", quote := "appointed by the Secretary from nominations" },
+        { kind := .effect, who := "importer representation", what := "proportionate to percentage of assessments paid", quote := "representation on the Board shall be" },
+        { kind := .right, who := "importers", what := "at least one representative if subject to Plan", cond := ["importers are subject to the Plan"], quote := "at least one representative of importers" },
+        { kind := .procedure, who := "importers", what := "make nominations at conventions or by mail ballot", quote := "Nominations for importer positions that become" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.404», "b", some 1⟩, rules := [{ kind := .duty, who := "importers", what := "make initial nomination within 90 days of amendment", when := "not later than 90 days after", quote := "initial nomination of importer members shall" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.404», "c", some 2⟩, rules := [{ kind := .effect, who := "importers", what := "two individuals nominated for each vacant position", quote := "There shall be two individuals nominated" },
+        { kind := .effect, who := "highest vote recipient", what := "designated first choice nominee to Secretary", quote := "importer receiving the highest number of" },
+        { kind := .effect, who := "second highest vote recipient", what := "designated second choice nominee to Secretary", quote := "importer receiving the second highest number" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.404», "d", some 3⟩, rules := [{ kind := .effect, who := "watermelon producer, handler, or importer", what := "considered a person entitled to one vote", refs := [⟨UsLaw.Cfr.T7.«s1210.404», "e/1", some 5⟩], quote := "considered a person and as such" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.404», "e", some 4⟩, rules := [{ kind := .duty, who := "Board", what := "publicize conventions and give 10 days notice", cond := ["nominations are made by nomination conventions"], when := "at least 10 days notice prior", quote := "Board shall widely publicize such conventions" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.404», "e/1", some 5⟩, rules := [{ kind := .permission, who := "importers", what := "cast proxy votes at all conventions", refs := [⟨UsLaw.Cfr.T7.«s1210.404», "e/1/i", some 6⟩, ⟨UsLaw.Cfr.T7.«s1210.404», "e/1/ii", some 7⟩, ⟨UsLaw.Cfr.T7.«s1210.404», "e/1/iii", some 8⟩, ⟨UsLaw.Cfr.T7.«s1210.404», "e/1/iv", some 9⟩], quote := "Proxy voting by importers shall be" },
+        { kind := .duty, who := "person casting proxy", what := "demonstrate authorization through specified documentation", refs := [⟨UsLaw.Cfr.T7.«s1210.404», "e/1/i", some 6⟩, ⟨UsLaw.Cfr.T7.«s1210.404», "e/1/ii", some 7⟩, ⟨UsLaw.Cfr.T7.«s1210.404», "e/1/iii", some 8⟩, ⟨UsLaw.Cfr.T7.«s1210.404», "e/1/iv", some 9⟩], quote := "Any person wanting to cast proxy" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.404», "e/1/i", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.404», "e/1/ii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.404», "e/1/iii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.404», "e/1/iv", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.404», "e/2", some 10⟩, rules := [{ kind := .duty, who := "Board", what := "submit minutes and nominee qualification statements within 14 days", when := "within 14 calendar days of completion", quote := "Board shall provide to the Secretary" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.404», "f", some 11⟩, rules := [{ kind := .duty, who := "Board", what := "request nominations, print ballots, and tabulate results", cond := ["nominations are conducted by mail ballot"], refs := [⟨UsLaw.Cfr.T7.«s1210.404», "c", some 2⟩], quote := "Board shall request importers to submit" },
+        { kind := .duty, who := "importer", what := "prove individual eligibility for nomination", cond := ["nominations are conducted by mail ballot"], quote := "importer's responsibility to prove the individual's" },
+        { kind := .duty, who := "Board", what := "report results and submit nominee qualification statements within 14 days", cond := ["nominations are conducted by mail ballot"], when := "within 14 calendar days of receiving", quote := "Board shall provide the Secretary with" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.404», "g", some 12⟩, rules := [{ kind := .permission, who := "person importing and handling watermelons", what := "participate and serve as importer or handler", quote := "participate in the nomination process and" },
+        { kind := .prohibition, who := "person importing and handling watermelons", what := "participate or serve as both importer and handler", quote := "but not both" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
-noncomputable def c_s1280_202 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.202»,
+noncomputable def c_s1210_405 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.405»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.202», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.202», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "obtain nominations from certified eligible organizations", refs := [⟨UsLaw.Cfr.T7.«s1280.206», "", none⟩], quote := "Nominations shall be obtained by the" },
-        { kind := .duty, who := "certified eligible organizations", what := "submit at least two nominees for each Board seat", amt := "2 nominees", quote := "submit to the Secretary at least" },
-        { kind := .power, who := "Secretary", what := "solicit nominations from other organizations or residents", cond := ["unit not represented by certified organization"], quote := "Secretary may solicit nominations from other" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.202», "b", some 1⟩, rules := [{ kind := .duty, who := "Department", what := "announce when vacancy exists or will exist", when := "after initial Board establishment", quote := "Department shall announce when a vacancy" },
-        { kind := .duty, who := "nominating entities", what := "submit nominations at least 60 days before term expires", when := "not less than 60 days", refs := [⟨UsLaw.Cfr.T7.«s1280.202», "", none⟩], quote := "Nomination for subsequent Board members shall" },
-        { kind := .duty, who := "Secretary", what := "appoint successor members under § 1280.205", cond := ["vacancy not due to term expiration"], refs := [⟨UsLaw.Cfr.T7.«s1280.205», "", none⟩], quote := "successor Board members shall be appointed" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.202», "c", some 2⟩, rules := [{ kind := .permission, who := "organizations and persons", what := "caucus and jointly nominate two persons per seat", amt := "2 persons", quote := "they may caucus and jointly nominate," },
-        { kind := .permission, who := "eligible organization", what := "submit two nominees per appointment", cond := ["no joint agreement or no caucus held"], amt := "2 nominees", quote := "each eligible organization may submit to" }] }],
-    worded := [none, some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.405», "a", some 0⟩, rules := [{ kind := .duty, who := "Board members", what := "nominate public member", quote := "public member shall be nominated by" },
+        { kind := .prohibition, who := "public member", what := "have direct financial interest in commercial watermelons", exc := ["except as a consumer"], quote := "shall have no direct financial interest" },
+        { kind := .prohibition, who := "public member", what := "be director, stockholder, officer, or employee of firm", quote := "shall not be a director, stockholder" },
+        { kind := .duty, who := "Board", what := "nominate two individuals for public member position", quote := "Board shall nominate two individuals for" },
+        { kind := .procedure, who := "Board", what := "elect nominees by simple majority with quorum", quote := "Voting for public member nominees shall" },
+        { kind := .procedure, who := "Board", what := "hold election prior to August 1 every three years", when := "prior to August 1, 1990, and every third August first thereafter", quote := "Such election shall be held prior" },
+        { kind := .power, who := "Board", what := "prescribe additional qualifications, rules, and procedures", quote := "Board may prescribe such additional qualifications" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.405», "b", some 1⟩, rules := [{ kind := .duty, who := "public member nominee", what := "qualify by filing written acceptance within 14 days", when := "within 14 calendar days of completion", quote := "Each person nominated for the position" }] }],
+    worded := [some 0, some 1] }
 
-noncomputable def c_s1280_203 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.203»,
+noncomputable def c_s1210_500 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.500»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.203», "", none⟩, rules := [{ kind := .duty, who := "nominee", what := "file written agreement with Secretary at time of nomination", refs := [⟨UsLaw.Cfr.T7.«s1280.203», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s1280.203», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s1280.203», "c", some 2⟩], quote := "Any producer, feeder, first handler," }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.203», "a", some 0⟩, rules := [{ kind := .duty, who := "nominee", what := "agree to serve on Board if appointed", quote := "Serve on the Board if appointed;" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.203», "b", some 1⟩, rules := [{ kind := .duty, who := "nominee", what := "disclose relationship with lamb promotion or contracting entities", quote := "Disclose any relationship with any lamb" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.203», "c", some 2⟩, rules := [{ kind := .duty, who := "nominee", what := "withdraw from participation on matters concerning disclosed relationship", refs := [⟨UsLaw.Cfr.T7.«s1280.203», "b", some 1⟩], quote := "Withdraw from participation in deliberations, decision-making," }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s1280_204 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.204»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.204», "", none⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint Board members based on § 1280.201 representation", refs := [⟨UsLaw.Cfr.T7.«s1280.201», "", none⟩, ⟨UsLaw.Cfr.T7.«s1280.202», "", none⟩], quote := "Secretary shall appoint the members of" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.500», "", none⟩, rules := [{ kind := .definition, who := "terms used in subpart", what := "meanings in Watermelon Research and Promotion Plan", exc := ["otherwise defined in this subpart"], quote := "definitions of terms used in this" }] }],
     worded := [none] }
 
-noncomputable def c_s1280_205 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.205»,
+noncomputable def c_s1210_501 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.501»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.205», "", none⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint successor from recent nominations or request new nominations", refs := [⟨UsLaw.Cfr.T7.«s1280.202», "", none⟩, ⟨UsLaw.Cfr.T7.«s1280.204», "", none⟩], quote := "Secretary shall appoint a successor from" }] }],
-    worded := [none] }
-
-noncomputable def c_s1280_206 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.206»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.206», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "certify eligibility of organizations to represent groups and nominate", refs := [⟨UsLaw.Cfr.T7.«s1280.206», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s1280.206», "c", some 8⟩], quote := "participate in the making of nominations" },
-        { kind := .duty, who := "Secretary", what := "certify any organization meeting established eligibility criteria", refs := [⟨UsLaw.Cfr.T7.«s1280.206», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s1280.206», "c", some 8⟩], quote := "Secretary shall certify any organization that" },
-        { kind := .effect, who := "Secretary eligibility determination", what := "final determination", quote := "eligibility determination by the Secretary shall" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.206», "b", some 1⟩, rules := [{ kind := .procedure, who := "organization seeking certification", what := "submit factual report containing information specified by Secretary", refs := [⟨UsLaw.Cfr.T7.«s1280.206», "b/1", some 2⟩, ⟨UsLaw.Cfr.T7.«s1280.206», "b/2", some 3⟩, ⟨UsLaw.Cfr.T7.«s1280.206», "b/3", some 4⟩, ⟨UsLaw.Cfr.T7.«s1280.206», "b/4", some 5⟩, ⟨UsLaw.Cfr.T7.«s1280.206», "b/5", some 6⟩, ⟨UsLaw.Cfr.T7.«s1280.206», "b/6", some 7⟩], quote := "Certification shall be based upon, in" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.206», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.206», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.206», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.206», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.206», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.206», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.206», "c", some 8⟩, rules := [{ kind := .duty, who := "Secretary", what := "evaluate membership representation and primary purpose in determining eligibility", refs := [⟨UsLaw.Cfr.T7.«s1280.206», "c/1", some 9⟩, ⟨UsLaw.Cfr.T7.«s1280.206», "c/2", some 10⟩], quote := "primary considerations in determining the eligibility" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.206», "c/1", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.206», "c/2", some 10⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s1280_207 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.207»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.207», "a", some 0⟩, rules := [{ kind := .effect, who := "Board members", what := "serve 3-year terms", exc := ["initial Board appointed for staggered terms"], amt := "3 years", quote := "members of the Board shall serve" },
-        { kind := .effect, who := "initial Board members", what := "serve proportionately for terms of 1, 2, or 3 years", amt := "1 to 3 years", quote := "initial Board shall serve proportionately for" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.207», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Board member", what := "serve more than two consecutive 3-year terms", amt := "2 terms", quote := "No member may serve more than" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.207», "c", some 2⟩, rules := [{ kind := .duty, who := "Board member", what := "continue serving until successor appointed and accepts", quote := "Each member shall continue to serve" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s1280_208 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.208»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.208», "", none⟩, rules := [{ kind := .prohibition, who := "Board member", what := "receive compensation for serving", quote := "Board members shall serve without compensation," },
-        { kind := .right, who := "Board member", what := "reimbursement for reasonable expenses incurred", quote := "shall be reimbursed for their reasonable" }] }],
-    worded := [none] }
-
-noncomputable def c_s1280_209 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.209»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.209», "", none⟩, rules := [{ kind := .duty, who := "Secretary", what := "remove appointee failing duties, dishonest, or engaging in willful misconduct", quote := "Secretary shall remove the person from" },
-        { kind := .power, who := "Secretary", what := "remove appointee or employee detrimental to Act's purposes", quote := "removed by the Secretary if the" }] }],
-    worded := [none] }
-
-noncomputable def c_s1280_210 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.210»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.210», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.210», "a", some 0⟩, rules := [{ kind := .power, who := "Board", what := "administer subpart according to terms and provisions", quote := "administer this subpart in accordance with" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.210», "b", some 1⟩, rules := [{ kind := .power, who := "Board", what := "develop and recommend necessary bylaws to Secretary", quote := "develop and recommend to the Secretary" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.210», "c", some 2⟩, rules := [{ kind := .duty, who := "Board", what := "meet annually, organize, and select officers and committees", when := "not less than annually", quote := "meet not less than annually, organize," }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.210», "d", some 3⟩, rules := [{ kind := .duty, who := "Board", what := "prepare and submit fiscal year budgets for approval", refs := [⟨UsLaw.Cfr.T7.«s1280.212», "", none⟩], quote := "prepare and submit for the approval" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.210», "e", some 4⟩, rules := [{ kind := .power, who := "Board", what := "employ non-member personnel, determine compensation, and specify duties", quote := "employ persons, other than the members," }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.210», "f", some 5⟩, rules := [{ kind := .power, who := "Board", what := "develop plans, submit to Secretary, and enter approved contracts", quote := "enter into contracts or agreements, which" },
-        { kind := .duty, who := "Board", what := "require contractor to submit plan, keep records, and report", refs := [⟨UsLaw.Cfr.T7.«s1280.210», "f/1", some 6⟩, ⟨UsLaw.Cfr.T7.«s1280.210», "f/2", some 7⟩, ⟨UsLaw.Cfr.T7.«s1280.210», "f/3", some 8⟩, ⟨UsLaw.Cfr.T7.«s1280.210», "f/4", some 9⟩], quote := "Each contract or agreement shall provide" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.210», "f/1", some 6⟩, rules := [{ kind := .duty, who := "contractor or agreeing party", what := "submit program, plan, or project with estimated cost budget", quote := "contractor or agreeing party shall develop" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.210», "f/2", some 7⟩, rules := [{ kind := .duty, who := "contractor or agreeing party", what := "keep records, report activities, and account for funds", quote := "contractor or agreeing party shall keep" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.210», "f/3", some 8⟩, rules := [{ kind := .power, who := "Secretary", what := "audit records of contracting party periodically", quote := "Secretary may audit the records of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.210», "f/4", some 9⟩, rules := [{ kind := .effect, who := "subcontractor", what := "subject to same contract provisions as contractor", cond := ["receives or uses Board-allocated funds"], quote := "subcontractor who enters into a contract" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.210», "g", some 10⟩, rules := [{ kind := .power, who := "Board", what := "receive, investigate, and report Order violation complaints", quote := "receive, investigate, and report to the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.210», "h", some 11⟩, rules := [{ kind := .power, who := "Board", what := "recommend amendments to Order to Secretary", quote := "recommend to the Secretary such amendments" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.210», "i", some 12⟩, rules := [{ kind := .duty, who := "Board", what := "maintain records, account for funds, and submit prescribed reports", quote := "maintain such records and books and" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.210», "j", some 13⟩, rules := [{ kind := .duty, who := "Board", what := "have books audited annually and submit audit directly to Secretary", when := "end of each fiscal year", quote := "cause its books to be audited" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.210», "k", some 14⟩, rules := [{ kind := .duty, who := "Board", what := "give meeting notice and report minutes to Secretary", quote := "give the Secretary the same notice" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.210», "l", some 15⟩, rules := [{ kind := .duty, who := "Board", what := "furnish requested information or records to Secretary", quote := "furnish to the Secretary any information" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.210», "m", some 16⟩, rules := [{ kind := .duty, who := "Board", what := "conduct coordinated promotion, research, and information program", quote := "work to achieve an effective, continuous," }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.210», "n", some 17⟩, rules := [{ kind := .duty, who := "Board", what := "provide annual accounting report to industry and public", when := "not less than annually", quote := "provide not less than annually a" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.210», "o", some 18⟩, rules := [{ kind := .power, who := "Board", what := "invest funds in accordance with § 1280.213", refs := [⟨UsLaw.Cfr.T7.«s1280.213», "", none⟩], quote := "invest funds in accordance with §" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s1280_211 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.211»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.211», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.211», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Board", what := "engage in or allow employees and agents conflicts of interest", quote := "Any action that would be a" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.211», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Board", what := "use funds to influence legislation, government action, or policy", exc := ["recommending amendments to Order"], quote := "Using funds collected under the Order" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.211», "c", some 2⟩, rules := [{ kind := .prohibition, who := "Board", what := "engage in false or disparaging advertising", quote := "Any advertising, including promotion, research, and" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s1280_212 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.212»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.212», "a", some 0⟩, rules := [{ kind := .duty, who := "Board", what := "prepare and submit annual budget before fiscal year begins", when := "before beginning of each fiscal year", quote := "Board shall prepare and submit to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.212», "b", some 1⟩, rules := [{ kind := .duty, who := "Board", what := "obtain Secretary approval for budget amendments, additions, or shifts", quote := "any amendment or addition to an" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.212», "c", some 2⟩, rules := [{ kind := .power, who := "Board", what := "incur reasonable expenses approved by Secretary", quote := "Board is authorized to incur such" },
-        { kind := .duty, who := "Board", what := "pay expenses from funds received by Board", quote := "expenses shall be paid from funds" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.212», "d", some 3⟩, rules := [{ kind := .power, who := "Board", what := "borrow money for administrative expenses with Secretary approval", cond := ["approved by Secretary"], refs := [⟨UsLaw.Cfr.T7.«s1280.212», "g", some 6⟩], quote := "Board may borrow money for the" },
-        { kind := .duty, who := "Board", what := "spend borrowed funds solely for startup and capital outlays", when := "first year of operation", quote := "borrowed by the Board shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.212», "e", some 4⟩, rules := [{ kind := .permission, who := "Board", what := "accept unencumbered voluntary contributions for program expenses", quote := "Board may accept voluntary contributions, but" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.212», "f", some 5⟩, rules := [{ kind := .duty, who := "Board", what := "reimburse Secretary for all expenses and referendum costs", refs := [⟨UsLaw.Cfr.T7.«s1280.212», "g", some 6⟩], quote := "Board shall reimburse the Secretary for" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.212», "g", some 6⟩, rules := [{ kind := .prohibition, who := "Board", what := "expend over 10 percent of income for administration", exc := ["initial fiscal year", "Secretary reimbursements"], amt := "10 percent", refs := [⟨UsLaw.Cfr.T7.«s1280.212», "f", some 5⟩], quote := "not expend for administration, maintenance, and" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s1280_213 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.213»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.213», "", none⟩, rules := [{ kind := .permission, who := "Board", what := "invest pending disbursement funds only in specified obligations", quote := "Board may invest, pending disbursement, funds" },
-        { kind := .permission, who := "Board", what := "use investment income for any authorized purpose", quote := "Income from any such investment may" }] }],
-    worded := [none] }
-
-noncomputable def c_s1280_217 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.217»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.217», "a", some 0⟩, rules := [{ kind := .duty, who := "first handler or exporter", what := "collect assessment from producer, seedstock producer, or feeder", exc := ["regulations approved by Secretary provide otherwise"], refs := [⟨UsLaw.Cfr.T7.«s1280.217», "a", some 0⟩], quote := "shall collect an assessment from the producer" },
-        { kind := .duty, who := "producer, seedstock producer, or feeder", what := "pay assessment to first handler or exporter", amt := "$0.007 per pound", refs := [⟨UsLaw.Cfr.T7.«s1280.217», "a", some 0⟩], quote := "shall pay such assessment to the first" },
-        { kind := .effect, who := "assessment rate", what := "rate may be raised or lowered no more than twenty-hundredths cent", amt := "max $0.002 per year", refs := [⟨UsLaw.Cfr.T7.«s1280.217», "a", some 0⟩], quote := "raised or lowered no more than twenty-hundredths" },
-        { kind := .permission, who := "Board", what := "recommend any change in assessment rate to Department", refs := [⟨UsLaw.Cfr.T7.«s1280.217», "a", some 0⟩], quote := "Board may recommend any change in the" },
-        { kind := .duty, who := "Department", what := "publish proposed assessment rate changes in Federal Register", when := "prior to assessment rate change", refs := [⟨UsLaw.Cfr.T7.«s1280.217», "a", some 0⟩], quote := "Department will provide notice by publishing" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.217», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.217», "b/1", some 2⟩, rules := [{ kind := .exemption, who := "person", what := "deemed not producer, seedstock producer, or feeder", cond := ["only share in proceeds is commission or fee"], exc := ["otherwise specified in this subpart"], refs := [⟨UsLaw.Cfr.T7.«s1280.217», "b", some 1⟩], quote := "not be considered a producer, seedstock producer" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.217», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.217», "b/2/i", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.217», "b/2/ii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.217», "b/2/iii", some 6⟩, rules := [{ kind := .exemption, who := "person", what := "deemed not producer, seedstock producer, or feeder", cond := ["acquired lambs to facilitate transfer", "resold lambs within 10 days", "certified satisfaction of requirements"], exc := ["otherwise specified in this subpart"], refs := [⟨UsLaw.Cfr.T7.«s1280.217», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s1280.217», "b/2/i", some 4⟩, ⟨UsLaw.Cfr.T7.«s1280.217», "b/2/ii", some 5⟩], quote := "not be considered a producer, seedstock producer" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.217», "c", some 7⟩, rules := [{ kind := .duty, who := "person processing own production", what := "pay assessment on live weight at slaughter", amt := "rate under paragraph (a)", refs := [⟨UsLaw.Cfr.T7.«s1280.217», "a", some 0⟩], quote := "shall pay an assessment on such lambs" },
-        { kind := .duty, who := "person processing own production", what := "pay additional assessment of forty-two cents per head", amt := "$0.42 per head", refs := [⟨UsLaw.Cfr.T7.«s1280.219», "", none⟩], quote := "pay an additional assessment of $0.42" },
-        { kind := .duty, who := "person processing own production", what := "remit total amount of assessments to Board", refs := [⟨UsLaw.Cfr.T7.«s1280.217», "c", some 7⟩], quote := "must remit the total amount of assessments" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.217», "d", some 8⟩, rules := [{ kind := .duty, who := "market agency", what := "collect assessment and remit to Board", refs := [⟨UsLaw.Cfr.T7.«s1280.217», "d", some 8⟩], quote := "shall collect an assessment from the producer" },
-        { kind := .right, who := "person paying multiple assessments", what := "eligible for refund by submitting request form", refs := [⟨UsLaw.Cfr.T7.«s1280.217», "d", some 8⟩], quote := "may be eligible for a refund by" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.217», "e", some 9⟩, rules := [{ kind := .effect, who := "assessment collection", what := "begins on effective date and continues until terminated", refs := [⟨UsLaw.Cfr.T7.«s1280.217», "", none⟩, ⟨UsLaw.Cfr.T7.«s1280.218», "", none⟩, ⟨UsLaw.Cfr.T7.«s1280.219», "", none⟩], quote := "shall begin with respect to lambs purchased" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.217», "f", some 10⟩, rules := [{ kind := .duty, who := "remitter", what := "remit payment by negotiable instrument payable to Board", refs := [⟨UsLaw.Cfr.T7.«s1280.217», "f", some 10⟩], quote := "shall be in the form of a" },
-        { kind := .duty, who := "remitter", what := "mail remittances and reports to Board-designated location", refs := [⟨UsLaw.Cfr.T7.«s1280.223», "", none⟩, ⟨UsLaw.Cfr.T7.«s1280.225», "", none⟩], quote := "shall be mailed to the location designated" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s1280_218 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.218»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.218», "", none⟩, rules := [{ kind := .duty, who := "exporter of live lambs or products", what := "remit assessment to Board", when := "by 15th day of month following purchase", refs := [⟨UsLaw.Cfr.T7.«s1280.217», "a", some 0⟩], quote := "shall remit to the Board an assessment" }] }],
-    worded := [none] }
-
-noncomputable def c_s1280_219 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.219»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.219», "", none⟩, rules := [{ kind := .duty, who := "first handler", what := "pay assessment per head of slaughter lambs", amt := "$0.42 per head", refs := [⟨UsLaw.Cfr.T7.«s1280.217», "", none⟩], quote := "shall pay an assessment equal to forty-two" },
-        { kind := .effect, who := "first handler assessment rate", what := "increases or decreases proportionately with producer rate changes", refs := [⟨UsLaw.Cfr.T7.«s1280.217», "", none⟩], quote := "shall be increased or decreased proportionately if" },
-        { kind := .duty, who := "first handler", what := "remit first handler assessment with collected assessments", refs := [⟨UsLaw.Cfr.T7.«s1280.217», "", none⟩], quote := "shall be remitted with the assessments collected" }] }],
-    worded := [none] }
-
-noncomputable def c_s1280_220 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.220»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.220», "a", some 0⟩, rules := [{ kind := .duty, who := "first handler, market agency, and exporter", what := "remit assessments to Board", when := "by 15th day of month following purchase", refs := [⟨UsLaw.Cfr.T7.«s1280.220», "a", some 0⟩], quote := "shall remit assessments to the Board by" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.220», "b", some 1⟩, rules := [{ kind := .duty, who := "first handler marketing to consumers", what := "remit assessments to Board", exc := ["regulations prescribe otherwise"], when := "by 15th day of month following marketing", refs := [⟨UsLaw.Cfr.T7.«s1280.220», "b", some 1⟩], quote := "assessments shall be remitted to the Board" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.220», "c", some 2⟩, rules := [{ kind := .effect, who := "unpaid assessments", what := "increased 2 percent monthly until paid", amt := "2 percent per month", refs := [⟨UsLaw.Cfr.T7.«s1280.217», "", none⟩], quote := "shall be increased 2 percent each month" },
-        { kind := .effect, who := "late assessment determination", what := "deemed payable on date due if report filed timely", refs := [⟨UsLaw.Cfr.T7.«s1280.220», "c", some 2⟩], quote := "considered to have been payable by the" },
-        { kind := .effect, who := "timeliness of payment", what := "based on earlier of postmark or actual receipt date", refs := [⟨UsLaw.Cfr.T7.«s1280.220», "c", some 2⟩], quote := "based on the applicable postmark date or" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.220», "d", some 3⟩, rules := [{ kind := .penalty, who := "person failing to remit timely", what := "subject to actions under Federal debt collection procedures", refs := [⟨UsLaw.Cfr.T7.«s1280.220», "d", some 3⟩], quote := "may also be subject to actions under" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s1280_221 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.221»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.221», "", none⟩, rules := [{ kind := .prohibition, who := "Board", what := "use collected funds to influence legislation or governmental action", exc := ["recommending amendments to this subpart"], refs := [⟨UsLaw.Cfr.T7.«s1280.221», "", none⟩], quote := "No funds collected by the Board under" },
-        { kind := .prohibition, who := "plan or project", what := "make false claims or disparage competing products", refs := [⟨UsLaw.Cfr.T7.«s1280.221», "", none⟩], quote := "shall not make false or misleading claims" }] }],
-    worded := [none] }
-
-noncomputable def c_s1280_222 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.222»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.222», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.222», "a", some 0⟩, rules := [{ kind := .duty, who := "Board", what := "maintain books and records available to Secretary", refs := [⟨UsLaw.Cfr.T7.«s1280.222», "a", some 0⟩], quote := "Maintain such books and records, which shall" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.222», "b", some 1⟩, rules := [{ kind := .duty, who := "Board", what := "prepare and submit prescribed reports to Secretary", refs := [⟨UsLaw.Cfr.T7.«s1280.222», "b", some 1⟩], quote := "Prepare and submit to the Secretary, from" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.222», "c", some 2⟩, rules := [{ kind := .duty, who := "Board", what := "account for all receipt and disbursement of funds", refs := [⟨UsLaw.Cfr.T7.«s1280.222», "c", some 2⟩], quote := "Account for the receipt and disbursement of" },
-        { kind := .duty, who := "Board", what := "cause annual independent audit and submit report to Secretary", when := "end of each fiscal year", refs := [⟨UsLaw.Cfr.T7.«s1280.222», "c", some 2⟩], quote := "cause its books and records to be" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s1280_223 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.223»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.223», "", none⟩, rules := [{ kind := .duty, who := "first handler and exporter", what := "report information to Board pursuant to regulations", refs := [⟨UsLaw.Cfr.T7.«s1280.217», "", none⟩], quote := "shall report to the Board information pursuant" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.223», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.223», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.223», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.223», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.223», "e", some 4⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.501», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.501», "a", some 0⟩, rules := [{ kind := .definition, who := "District 1", what := "State of Florida", refs := [⟨UsLaw.Cfr.T7.«s1210.320», "c", some 2⟩], quote := "District 1—The State of Florida" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.501», "b", some 1⟩, rules := [{ kind := .definition, who := "District 2", what := "State of Georgia", refs := [⟨UsLaw.Cfr.T7.«s1210.320», "c", some 2⟩], quote := "District 2—The State of Georgia" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.501», "c", some 2⟩, rules := [{ kind := .definition, who := "District 3", what := "AL, AR, LA, MS, NC, OK, SC, TN, TX", refs := [⟨UsLaw.Cfr.T7.«s1210.320», "c", some 2⟩], quote := "District 3—The States of Alabama" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.501», "d", some 3⟩, rules := [{ kind := .definition, who := "District 4", what := "CT, DE, IL, IN, KY, MD, MA, ME, MI, NH, NJ, NY, OH, PA, RI, VT, VA, WV, WI, DC", refs := [⟨UsLaw.Cfr.T7.«s1210.320», "c", some 2⟩], quote := "District 4—The States of Connecticut" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.501», "g", some 4⟩, rules := [{ kind := .definition, who := "District 5", what := "AK, AZ, CA, CO, HI, ID, IA, KS, MN, MO, MT, NE, NV, NM, ND, OR, SD, UT, WA, WY", refs := [⟨UsLaw.Cfr.T7.«s1210.320», "c", some 2⟩], quote := "District 5—The States of Alaska" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s1280_224 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.224»,
+noncomputable def c_s1210_502 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.502»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.224», "", none⟩, rules := [{ kind := .duty, who := "Board", what := "authorize and fund independent effectiveness evaluation", when := "not less often than every 5 years", refs := [⟨UsLaw.Usc.T7.«s7401», "", none⟩], quote := "authorize and fund, from funds otherwise available" },
-        { kind := .duty, who := "Board", what := "submit evaluation results to Secretary and public", refs := [⟨UsLaw.Cfr.T7.«s1280.224», "", none⟩], quote := "Board shall submit to the Secretary, and" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.502», "", none⟩, rules := [{ kind := .establishment, who := "Secretary", what := "appoint 10 producers, 10 handlers, nine importers, one public member", quote := "Board consists of 10 producers, 10" }] }],
     worded := [none] }
 
-noncomputable def c_s1280_225 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.225»,
+noncomputable def c_s1210_504 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.504»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.225», "a", some 0⟩, rules := [{ kind := .duty, who := "first handler, exporter, and market agency", what := "maintain and make available required books and records", when := "at least 2 years beyond applicable period", refs := [⟨UsLaw.Cfr.T7.«s1280.225», "a", some 0⟩], quote := "shall maintain and make available for inspection" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.225», "b", some 1⟩, rules := [{ kind := .duty, who := "collector of assessment", what := "give payer written evidence of payment", refs := [⟨UsLaw.Cfr.T7.«s1280.225», "b", some 1⟩], quote := "required to give the person from whom" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.225», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.225», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.225», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.225», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.225», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.225», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.225», "b/7", some 8⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s1280_226 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.226»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.226», "", none⟩, rules := [{ kind := .duty, who := "record or report holder", what := "make information available to Secretary for Act enforcement", refs := [⟨UsLaw.Cfr.T7.«s1280.226», "", none⟩], quote := "shall be made available to the Secretary" },
-        { kind := .power, who := "Secretary", what := "authorize use of info accumulated under other laws", refs := [⟨UsLaw.Cfr.T7.«s1280.226», "", none⟩], quote := "Secretary may authorize the use, under this" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.504», "", none⟩, rules := [{ kind := .power, who := "Board", what := "enter into contracts or agreements with Secretary approval", quote := "Board, with the approval of the" },
+        { kind := .duty, who := "contractors and subcontractors", what := "comply with provisions of this part", quote := "Contractors shall agree to comply with" },
+        { kind := .effect, who := "contractor and subcontractor records", what := "subject to audit by Secretary", quote := "All records of contractors and subcontractors" }] }],
     worded := [none] }
 
-noncomputable def c_s1280_227 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.227»,
+noncomputable def c_s1210_505 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.505»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.227», "", none⟩, rules := [{ kind := .duty, who := "all persons having access", what := "keep books, records, and reports information confidential", refs := [⟨UsLaw.Cfr.T7.«s1280.227», "", none⟩], quote := "shall be kept confidential by all persons" },
-        { kind := .prohibition, who := "Board members and industry persons", what := "access confidential books, records, or reports", refs := [⟨UsLaw.Cfr.T7.«s1280.227», "", none⟩], quote := "shall not be available to Board members" },
-        { kind := .duty, who := "person possessing info", what := "disclose only relevant info in authorized proceedings", cond := ["Secretary deems relevant", "proceeding at Secretary direction"], refs := [⟨UsLaw.Cfr.T7.«s1280.227», "", none⟩], quote := "Only such information so obtained as the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.227», "a", some 0⟩, rules := [{ kind := .permission, who := "Secretary or Board", what := "issue general non-identifying statements based on reports", refs := [⟨UsLaw.Cfr.T7.«s1280.227», "a", some 0⟩], quote := "issuance of general statements based upon the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.227», "b", some 1⟩, rules := [{ kind := .permission, who := "Secretary", what := "direct publication of name and violation of violator", refs := [⟨UsLaw.Cfr.T7.«s1280.227», "b", some 1⟩], quote := "publication, by direction of the Secretary, of" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s1280_228 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.228»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.228», "", none⟩, rules := [{ kind := .duty, who := "Board", what := "submit all substantive actions to Secretary for approval", refs := [⟨UsLaw.Cfr.T7.«s1280.228», "", none⟩], quote := "shall be submitted to the Secretary for" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.505», "", none⟩, rules := [{ kind := .duty, who := "Board", what := "reimburse Department for referendum and administrative costs", refs := [⟨UsLaw.Cfr.T7.«s1210.340», "", none⟩], quote := "Board shall reimburse the Department of" },
+        { kind := .duty, who := "Board", what := "pay Department costs promptly after monthly billing", when := "promptly after the billing of such costs", refs := [⟨UsLaw.Cfr.T7.«s1210.341», "", none⟩], quote := "Board shall pay those costs incurred" },
+        { kind := .duty, who := "Department", what := "bill Board monthly", quote := "Department will bill the Board monthly" }] }],
     worded := [none] }
 
-noncomputable def c_s1280_229 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.229»,
+noncomputable def c_s1210_515 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.515»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.229», "", none⟩, rules := [{ kind := .exemption, who := "Board member or employee", what := "immune from personal liability for acts as member", exc := ["acts of dishonesty or willful misconduct"], refs := [⟨UsLaw.Cfr.T7.«s1280.229», "", none⟩], quote := "No member or employee of the Board" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.515», "a", some 0⟩, rules := [{ kind := .effect, who := "watermelons produced for human food", what := "subject to four and a half cents per cwt assessment", amt := "$0.045 per cwt", quote := "assessment of four and a half" },
+        { kind := .effect, who := "watermelons first handled for human food", what := "subject to four and a half cents per cwt assessment", amt := "$0.045 per cwt", quote := "four and a half cents per hundredweight shall be levied on all watermelons first" },
+        { kind := .effect, who := "watermelons imported for human food", what := "subject to nine cents per cwt assessment", when := "at the time of entry", amt := "$0.09 per cwt", quote := "assessment of nine cents per hundredweight" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.515», "b", some 1⟩, rules := [{ kind := .duty, who := "U.S. Customs and Border Protection", what := "collect import assessments and forward per agreement", quote := "U.S. Customs Service and Border Protection" },
+        { kind := .permission, who := "exempt importer or agent", what := "submit proof of volume handled to Board", quote := "Any importer or agent who is" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.515», "c", some 2⟩, rules := [{ kind := .exemption, who := "watermelons used for non-human food", what := "assessment requirements", refs := [⟨UsLaw.Cfr.T7.«s1210.521», "", none⟩], quote := "Watermelons used for non-human food purposes" }] }],
+    worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s1280_230 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.230»,
+noncomputable def c_s1210_516 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.516»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.230», "", none⟩, rules := [{ kind := .effect, who := "remainder of subpart", what := "remains valid if any provision held invalid", refs := [⟨UsLaw.Cfr.T7.«s1280.230», "", none⟩], quote := "validity of the remainder of this subpart" }] }],
-    worded := [none] }
-
-noncomputable def c_s1280_231 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.231»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.231», "a", some 0⟩, rules := [{ kind := .effect, who := "funded intellectual property", what := "property of US Government and inures to Board", refs := [⟨UsLaw.Cfr.T7.«s1280.231», "a", some 0⟩], quote := "shall be the property of the U.S." },
-        { kind := .effect, who := "intellectual property disposition", what := "section 1280.235 governs upon termination of subpart", refs := [⟨UsLaw.Cfr.T7.«s1280.235», "", none⟩], quote := "§ 1280.235 shall apply to determine" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.231», "b", some 1⟩, rules := [{ kind := .effect, who := "co-funded intellectual property rights", what := "determined by agreement consistent with paragraph (a)", refs := [⟨UsLaw.Cfr.T7.«s1280.231», "a", some 0⟩], quote := "shall be determined by agreement between the" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1280_232 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.232»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.232», "", none⟩, rules := [{ kind := .permission, who := "Board, Secretary, or interested person", what := "propose amendments to this subpart", refs := [⟨UsLaw.Cfr.T7.«s1280.232», "", none⟩], quote := "Amendments to this subpart may be proposed" }] }],
-    worded := [none] }
-
-noncomputable def c_s1280_233 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.233»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.233», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "conduct referendum among eligible persons subject to assessments", refs := [⟨UsLaw.Cfr.T7.«s1280.217», "", none⟩, ⟨UsLaw.Cfr.T7.«s1280.218», "", none⟩, ⟨UsLaw.Cfr.T7.«s1280.219», "", none⟩], quote := "Secretary shall conduct a referendum among persons" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.233», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "Secretary", what := "conduct referendum within 3 years after assessments begin", when := "within 3 years after assessments begin", refs := [⟨UsLaw.Cfr.T7.«s1280.233», "a", some 0⟩], quote := "conducted not later than 3 years after" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.233», "a/2", some 2⟩, rules := [{ kind := .effect, who := "approval of part", what := "requires majority of voters representing majority volume", refs := [⟨UsLaw.Cfr.T7.«s1280.233», "a", some 0⟩], quote := "approved in a referendum by a majority" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.233», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.233», "b/1", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "conduct subsequent referendum within 7 years after assessments", when := "not later than 7 years after assessments", refs := [⟨UsLaw.Cfr.T7.«s1280.233», "b", some 3⟩], quote := "Secretary shall conduct a subsequent referendum:" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.233», "b/2", some 5⟩, rules := [{ kind := .duty, who := "Secretary", what := "conduct subsequent referendum upon request of Board", refs := [⟨UsLaw.Cfr.T7.«s1280.201», "", none⟩], quote := "At the request of the Board established" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.233», "b/3", some 6⟩, rules := [{ kind := .duty, who := "Secretary", what := "conduct referendum upon request of 10 percent voters", refs := [⟨UsLaw.Cfr.T7.«s1280.233», "b", some 3⟩], quote := "request of 10 percent or more" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.233», "c", some 7⟩, rules := [{ kind := .power, who := "Secretary", what := "conduct referendum at any time regarding continuation", refs := [⟨UsLaw.Cfr.T7.«s1280.233», "c", some 7⟩], quote := "Secretary may conduct a referendum at any" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.233», "d", some 8⟩, rules := [{ kind := .duty, who := "Board", what := "reimburse Secretary for referendum expenses", refs := [⟨UsLaw.Cfr.T7.«s1280.233», "d", some 8⟩], quote := "Board shall reimburse the Secretary for any" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.233», "e", some 9⟩, rules := [{ kind := .power, who := "Secretary", what := "determine manner of conducting referendum", refs := [⟨UsLaw.Cfr.T7.«s1280.233», "e", some 9⟩], quote := "conducted in the manner determined by the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.233», "e/1", some 10⟩, rules := [{ kind := .permission, who := "eligible voter", what := "vote by mail ballot or in person", refs := [⟨UsLaw.Cfr.T7.«s1280.233», "e/1", some 10⟩], quote := "Eligible voters may vote by mail ballot" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.233», "e/2", some 11⟩, rules := [{ kind := .duty, who := "Secretary", what := "notify eligible voters of referendum voting period", when := "not later than 30 days before", refs := [⟨UsLaw.Cfr.T7.«s1280.233», "e/2", some 11⟩], quote := "Secretary shall notify the eligible voters, in" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s1280_234 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.234»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.234», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "suspend or terminate part or provision obstructing Act", cond := ["Secretary finds part obstructs Act purposes"], refs := [⟨UsLaw.Cfr.T7.«s1280.234», "a", some 0⟩], quote := "Secretary shall suspend or terminate this part" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.234», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.234», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "suspend or terminate assessment collection", cond := ["subpart not approved in referendum"], when := "within 180 days after determination", refs := [⟨UsLaw.Cfr.T7.«s1280.234», "b", some 1⟩], quote := "suspend or terminate, as the case may" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.234», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "suspend or terminate activities in orderly manner", cond := ["subpart not approved in referendum"], when := "as soon as practical", refs := [⟨UsLaw.Cfr.T7.«s1280.234», "b", some 1⟩], quote := "suspend or terminate, as the case may" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s1280_235 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.235»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.235», "a", some 0⟩, rules := [{ kind := .duty, who := "Board", what := "recommend up to five members as liquidation trustees", when := "upon termination of this subpart", refs := [⟨UsLaw.Cfr.T7.«s1280.235», "a", some 0⟩], quote := "Board shall recommend to the Secretary not" },
-        { kind := .effect, who := "designated persons", what := "become trustees of Board funds, property, and claims", when := "upon designation by Secretary", refs := [⟨UsLaw.Cfr.T7.«s1280.235», "a", some 0⟩], quote := "shall become trustees of all funds and" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.235», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.235», "b/1", some 2⟩, rules := [{ kind := .duty, who := "trustee", what := "continue serving until discharged by Secretary", refs := [⟨UsLaw.Cfr.T7.«s1280.235», "b", some 1⟩], quote := "Continue in such capacity until discharged by" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.235», "b/2", some 3⟩, rules := [{ kind := .duty, who := "trustee", what := "carry out Board obligations under contracts or agreements", refs := [⟨UsLaw.Cfr.T7.«s1280.235», "b", some 1⟩], quote := "Carry out the obligations of the Board" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.235», "b/3", some 4⟩, rules := [{ kind := .duty, who := "trustee", what := "account for receipts and deliver property to designee", refs := [⟨UsLaw.Cfr.T7.«s1280.235», "b", some 1⟩], quote := "account for all receipts and disbursements and" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.235», "b/4", some 5⟩, rules := [{ kind := .duty, who := "trustee", what := "execute assignments vesting full title upon Secretary direction", refs := [⟨UsLaw.Cfr.T7.«s1280.235», "b", some 1⟩], quote := "execute such assignments or other instruments necessary" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.235», "c", some 6⟩, rules := [{ kind := .effect, who := "transferee of property", what := "subject to same obligations imposed on Board and trustees", refs := [⟨UsLaw.Cfr.T7.«s1280.235», "c", some 6⟩], quote := "shall be subject to the same obligations" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.235», "d", some 7⟩, rules := [{ kind := .duty, who := "trustee", what := "return residual funds to contributors or USDA", refs := [⟨UsLaw.Cfr.T7.«s1280.235», "d", some 7⟩], quote := "residual funds not required to defray the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s1280_236 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.236»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.236», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.236», "a", some 0⟩, rules := [{ kind := .effect, who := "right, duty, obligation, or liability", what := "not affected or waived by termination or amendment", exc := ["expressly provided otherwise by Secretary"], refs := [⟨UsLaw.Cfr.T7.«s1280.236», "", none⟩], quote := "Affect or waive any right, duty obligation" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.236», "b", some 1⟩, rules := [{ kind := .effect, who := "violation of subpart or rule", what := "not released or extinguished by termination or amendment", exc := ["expressly provided otherwise by Secretary"], refs := [⟨UsLaw.Cfr.T7.«s1280.236», "", none⟩], quote := "Release or extinguish any violation of this" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.236», "c", some 2⟩, rules := [{ kind := .effect, who := "right or remedy of US, Secretary, or person", what := "not affected or impaired by termination or amendment", exc := ["expressly provided otherwise by Secretary"], refs := [⟨UsLaw.Cfr.T7.«s1280.236», "", none⟩], quote := "Affect or impair any rights or remedies" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s1280_237 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.237»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.237», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "prescribe rules and regulations to carry out subpart", refs := [⟨UsLaw.Cfr.T7.«s1280.237», "", none⟩], quote := "Secretary may prescribe such rules and regulations" }] }],
-    worded := [none] }
-
-noncomputable def c_s1280_238 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.238»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.238», "", none⟩, rules := [{ kind := .effect, who := "OMB control numbers", what := "control number 0581-0198 assigned, 0505-0001 for nominee background", quote := "control number for the information requirements assigned" }] }],
-    worded := [none] }
-
-noncomputable def c_s1280_401 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.401»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.401», "", none⟩, rules := [{ kind := .definition, who := "terms", what := "same meaning as defined in subpart A", refs := [⟨UsLaw.Cfr.T7.«s1280.401», "", none⟩], quote := "terms shall have the same meaning as" }] }],
-    worded := [none] }
-
-noncomputable def c_s1280_402 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.402»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.402», "a", some 0⟩, rules := [{ kind := .duty, who := "shared proceeds recipient", what := "pay assessment portion equivalent to proportionate share of proceeds", refs := [⟨UsLaw.Cfr.T7.«s1280.402», "a", some 0⟩], quote := "obligated to pay that portion of the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.402», "b", some 1⟩, rules := [{ kind := .duty, who := "market agency", what := "collect assessment and remit to Board", refs := [⟨UsLaw.Cfr.T7.«s1280.402», "b", some 1⟩], quote := "required to collect an assessment from the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.402», "c", some 2⟩, rules := [{ kind := .duty, who := "producer, feeder, or seedstock producer", what := "pay and remit assessment despite buyer failure to collect", refs := [⟨UsLaw.Cfr.T7.«s1280.402», "c", some 2⟩], quote := "Failure of a person to collect the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.402», "d", some 3⟩, rules := [{ kind := .effect, who := "estate representative or creditor agent", what := "considered producer, feeder, or seedstock producer upon incapacity", cond := ["death, bankruptcy, receivership, or incapacity occurs"], refs := [⟨UsLaw.Cfr.T7.«s1280.402», "d", some 3⟩], quote := "representative of such producer's, feeder's, seedstock" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.402», "e/1", some 5⟩, rules := [{ kind := .duty, who := "assessment remitter", what := "remit assessments and Monthly Remittance Report to Secretary", when := "by 15th of following month", refs := [⟨UsLaw.Cfr.T7.«s1280.402», "e/1", some 5⟩], quote := "Assessments shall be remitted to the Lamb" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.402», "e/2", some 6⟩, rules := [{ kind := .duty, who := "custom slaughter producer or feeder", what := "remit assessments pursuant to section 1280.219", refs := [⟨UsLaw.Cfr.T7.«s1280.219», "", none⟩], quote := "producer or feeder shall be responsible for" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.402», "e/3", some 7⟩, rules := [{ kind := .duty, who := "processor of own production", what := "remit assessments pursuant to section 1280.217(c)", refs := [⟨UsLaw.Cfr.T7.«s1280.217», "c", some 7⟩], quote := "shall be responsible for remitting the assessments" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.402», "e/4", some 8⟩, rules := [{ kind := .effect, who := "unpaid assessments", what := "increased 2 percent each month until paid", amt := "2 percent per month", refs := [⟨UsLaw.Cfr.T7.«s1280.217», "", none⟩], quote := "shall be increased 2 percent each month" },
-        { kind := .effect, who := "late assessment determination", what := "deemed payable on date due if report filed timely", refs := [⟨UsLaw.Cfr.T7.«s1280.402», "e/4", some 8⟩], quote := "considered to have been payable by the" },
-        { kind := .effect, who := "payment timeliness", what := "based on earlier of postmark or actual receipt date", refs := [⟨UsLaw.Cfr.T7.«s1280.402», "e/4", some 8⟩], quote := "based on the applicable postmark date or" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.402», "e/5", some 9⟩, rules := [{ kind := .procedure, who := "assessment remitter", what := "submit report and assessment next business day", cond := ["15th falls on weekend or federal holiday"], refs := [⟨UsLaw.Cfr.T7.«s1280.402», "e/5", some 9⟩], quote := "due the next business day in order" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.402», "f/1", some 11⟩, rules := [{ kind := .duty, who := "applicant for non-producer status", what := "provide Statement of Certification (LS-78) to remitter", refs := [⟨UsLaw.Cfr.T7.«s1280.217», "", none⟩], quote := "provide the person remitting the assessment a" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.402», "f/2", some 12⟩, rules := [{ kind := .duty, who := "assessment collector", what := "forward copy of LS-78 certification to Secretary", refs := [⟨UsLaw.Cfr.T7.«s1280.402», "f/1", some 11⟩], quote := "copy of the Statement of Certification of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 11, some 12] }
-
-noncomputable def c_s1280_404 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.404»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.404», "a", some 0⟩, rules := [{ kind := .duty, who := "first handler and exporter", what := "report information to Secretary on form LS-81", refs := [⟨UsLaw.Cfr.T7.«s1280.217», "", none⟩], quote := "shall report to the Secretary the following" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.404», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.404», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.404», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.404», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.404», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.404», "b", some 6⟩, rules := [{ kind := .effect, who := "reporting period", what := "each calendar month is reporting period for section 1280.223", refs := [⟨UsLaw.Cfr.T7.«s1280.223», "", none⟩], quote := "each calendar month shall be a reporting" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s1280_405 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.405»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.405», "a", some 0⟩, rules := [{ kind := .duty, who := "first handler, exporter of lambs, or market agency", what := "maintain and make available books and records for inspection", quote := "Each first handler, exporter of lambs," }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.405», "b", some 1⟩, rules := [{ kind := .duty, who := "person collecting assessment", what := "give payer written evidence of payment of assessments", quote := "responsible for collecting an assessment paid" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.405», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.405», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.405», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.405», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.405», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.405», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.405», "b/7", some 8⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s1280_406 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.406»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.406», "a", some 0⟩, rules := [{ kind := .exemption, who := "qualifying person", what := "be exempt from payment of assessments under this part", cond := ["conditions under paragraphs (a)(1) through (a)(4) met"], refs := [⟨UsLaw.Cfr.T7.«s1280.406», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s1280.406», "a/2", some 2⟩, ⟨UsLaw.Cfr.T7.«s1280.406», "a/3", some 3⟩, ⟨UsLaw.Cfr.T7.«s1280.406», "a/4", some 4⟩], quote := "may be exempt from the payment" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.406», "a/1", some 1⟩, rules := [{ kind := .effect, who := "agricultural products certified organic", what := "eligible for assessment exemption", quote := "Only agricultural products certified as “organic”" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.406», "a/2", some 2⟩, rules := [{ kind := .effect, who := "exemption", what := "apply to all certified products of applicant", quote := "The exemption shall apply to all" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.406», "a/3", some 3⟩, rules := [{ kind := .duty, who := "producer, handler, or exporter", what := "maintain valid certificate of organic operation under OFPA", quote := "maintains a valid certificate of organic" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.406», "a/4", some 4⟩, rules := [{ kind := .duty, who := "person exempted", what := "pay assessments associated with non-exempt agricultural products", quote := "Any person so exempted shall continue" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.406», "b", some 5⟩, rules := [{ kind := .procedure, who := "person", what := "submit request to Board on Form AMS-15", when := "initially anytime; annually by January 1", quote := "submit a request to the Board" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.406», "c", some 6⟩, rules := [{ kind := .procedure, who := "applicant", what := "include required items in request for exemption", refs := [⟨UsLaw.Cfr.T7.«s1280.406», "c/1", some 7⟩, ⟨UsLaw.Cfr.T7.«s1280.406», "c/2", some 8⟩, ⟨UsLaw.Cfr.T7.«s1280.406», "c/3", some 9⟩, ⟨UsLaw.Cfr.T7.«s1280.406», "c/4", some 10⟩, ⟨UsLaw.Cfr.T7.«s1280.406», "c/5", some 11⟩, ⟨UsLaw.Cfr.T7.«s1280.406», "c/6", some 12⟩], quote := "request for exemption shall include the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.406», "c/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.406», "c/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.406», "c/3", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.406», "c/4", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.406», "c/5", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.406», "c/6", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.406», "d", some 13⟩, rules := [{ kind := .duty, who := "Board", what := "grant exemption and issue Certificate within 30 days", cond := ["person complies with section requirements"], quote := "Board will grant an assessment exemption" },
-        { kind := .duty, who := "Board", what := "notify applicant of reasons for disapproval within 30 days", cond := ["application is disapproved"], quote := "notify the applicant of the reason(s)" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.406», "e", some 14⟩, rules := [{ kind := .duty, who := "exempt producer", what := "provide copy of Certificate of Exemption to buyer", quote := "An exempt producer shall provide a" },
-        { kind := .duty, who := "Certificate of Exemption", what := "accompany ovine animals through chain to remitting person", quote := "Certificate of Exemption must accompany the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.406», "f", some 15⟩, rules := [{ kind := .duty, who := "person", what := "maintain records showing exempt producer details", quote := "The person shall maintain records showing" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.406», "g", some 16⟩, rules := [{ kind := .effect, who := "exemption", what := "apply at first reporting period following issuance", quote := "The exemption will apply at the" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.516», "a", some 0⟩, rules := [{ kind := .exemption, who := "eligible producer or handler", what := "payment of assessments under this part", cond := ["operates under approved NOP plan", "maintains valid certificate"], refs := [⟨UsLaw.Cfr.T7.«s1210.516», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s1210.516», "a/2", some 2⟩, ⟨UsLaw.Cfr.T7.«s1210.516», "a/3", some 3⟩, ⟨UsLaw.Cfr.T7.«s1210.516», "a/4", some 4⟩], quote := "may be exempt from the payment" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.516», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.516», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.516», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.516», "a/4", some 4⟩, rules := [{ kind := .duty, who := "exempt producer or handler", what := "pay assessments associated with non-exempt agricultural products", quote := "continue to be obligated to pay" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.516», "b", some 5⟩, rules := [{ kind := .procedure, who := "eligible producer or handler", what := "submit Form AMS-15 initially and annually by January 1", when := "initially, and annually thereafter on or before January 1", quote := "submit a request to the Board" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.516», "c", some 6⟩, rules := [{ kind := .duty, who := "applicant for organic exemption", what := "include required certifications and documentation in request", refs := [⟨UsLaw.Cfr.T7.«s1210.516», "c/1", some 7⟩, ⟨UsLaw.Cfr.T7.«s1210.516», "c/2", some 8⟩, ⟨UsLaw.Cfr.T7.«s1210.516», "c/3", some 9⟩, ⟨UsLaw.Cfr.T7.«s1210.516», "c/4", some 10⟩, ⟨UsLaw.Cfr.T7.«s1210.516», "c/5", some 11⟩, ⟨UsLaw.Cfr.T7.«s1210.516», "c/6", some 12⟩], quote := "request for exemption shall include the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.516», "c/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.516», "c/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.516», "c/3", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.516», "c/4", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.516», "c/5", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.516», "c/6", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.516», "d", some 13⟩, rules := [{ kind := .duty, who := "Board", what := "grant exemption and issue Certificate of Exemption within 30 days", when := "within 30 days", quote := "Board will grant an assessment exemption" },
+        { kind := .duty, who := "Board", what := "notify applicant of reasons for disapproval within 30 days", when := "within the same timeframe", quote := "Board will notify the applicant of" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.516», "e", some 14⟩, rules := [{ kind := .duty, who := "exempt producer", what := "provide copy of Certificate to each purchasing handler", quote := "producer shall provide a copy of" },
+        { kind := .duty, who := "handler purchasing from exempt producer", what := "maintain records of producer name, address, and exemption number", quote := "handler shall maintain records showing the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.516», "f", some 15⟩, rules := [{ kind := .exemption, who := "eligible importer", what := "payment of assessments on certified organic products", refs := [⟨UsLaw.Cfr.T7.«s1210.516», "c", some 6⟩], quote := "importer who imports products that are" },
+        { kind := .procedure, who := "eligible importer", what := "submit Form AMS-15 initially and annually by January 1", when := "initially, and annually thereafter on or before January 1", refs := [⟨UsLaw.Cfr.T7.«s1210.516», "c", some 6⟩], quote := "submit documentation to the Board and" },
+        { kind := .duty, who := "Board", what := "grant exemption and issue Certificate of Exemption to importer", quote := "Board will grant the exemption and" },
+        { kind := .duty, who := "Board", what := "reimburse exempt importer assessments collected by Customs", when := "upon receipt of such assessments from Customs", quote := "Board must reimburse the exempt importer" },
+        { kind := .permission, who := "exempt importer", what := "apply to Board for reimbursement with satisfactory proof", quote := "importer may apply to the Board" },
+        { kind := .duty, who := "exempt importer", what := "pay assessments associated with non-exempt imported products", quote := "continue to be obligated to pay assessments under this part that are associated" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.516», "g", some 16⟩, rules := [{ kind := .effect, who := "organic exemption", what := "applies immediately following issuance of Certificate of Exemption", quote := "exemption will apply immediately following the" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
 
-noncomputable def c_s1280_601 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.601»,
+noncomputable def c_s1210_517 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.517»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.601», "", none⟩, rules := [{ kind := .definition, who := "terms", what := "same meaning as definition in subpart A", exc := ["context otherwise requires"], quote := "terms shall have the same meaning" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.517», "", none⟩, rules := [{ kind := .duty, who := "handler", what := "pay producer and handler assessments on watermelons handled", quote := "producer and handler assessments on each" },
+        { kind := .effect, who := "first handler", what := "responsible for payment of assessments", exc := ["otherwise provided in this section"], quote := "handler responsible for payment of assessments" },
+        { kind := .definition, who := "first handler", what := "person who initially performs handling function", quote := "first handler is the person who" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.517», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.517», "a/1", some 1⟩, rules := [{ kind := .effect, who := "purchasing handler", what := "deemed first handler responsible for assessment payment", quote := "handler, not the producer, who places" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.517», "a/2", some 2⟩, rules := [{ kind := .effect, who := "producer selling to non-handler", what := "deemed first handler", quote := "producer places the watermelons in the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.517», "a/3", some 3⟩, rules := [{ kind := .effect, who := "purchasing producer", what := "deemed first handler", quote := "producer purchasing the watermelons is the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.517», "a/4", some 4⟩, rules := [{ kind := .effect, who := "handler preparing field-run watermelons", what := "deemed first handler", quote := "handler, in this instance, is the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.517», "a/5", some 5⟩, rules := [{ kind := .effect, who := "producer receiving prepared watermelons back", what := "deemed first handler", exc := ["producer subsequently sells such watermelons to a handler"], quote := "producer in this instance, is the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.517», "a/6", some 6⟩, rules := [{ kind := .effect, who := "handler taking title from producer", what := "deemed first handler", quote := "handler who purchases such watermelons from" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.517», "a/7", some 7⟩, rules := [{ kind := .effect, who := "cooperative marketing association", what := "deemed first handler upon physical delivery", quote := "cooperative marketing association becomes the first" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.517», "a/8", some 8⟩, rules := [{ kind := .effect, who := "handler purchasing from producer's field", what := "deemed first handler", quote := "handler who purchases such watermelons from the producer is the first handler" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.517», "a/9", some 9⟩, rules := [{ kind := .effect, who := "Broker/Commission House selling in own name", what := "deemed first handler", quote := "Broker/Commission House is the first handler" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.517», "a/10", some 10⟩, rules := [{ kind := .effect, who := "producer", what := "deemed first handler when broker sells in producer's name", quote := "producer is the first handler" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.517», "a/11", some 11⟩, rules := [{ kind := .effect, who := "processor utilizing own production", what := "deemed first handler", quote := "processor is the first handler" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.517», "a/12", some 12⟩, rules := [{ kind := .effect, who := "processor purchasing from producer", what := "deemed first handler", quote := "processor is the first handler even" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.517», "b", some 13⟩, rules := [{ kind := .effect, who := "representative of handler or estate", what := "considered handler upon handler's death, bankruptcy, or incapacity", quote := "representative of the handler or the" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s1210_518 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.518»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.518», "a", some 0⟩, rules := [{ kind := .effect, who := "assessment on domestically produced watermelons", what := "becomes due when first handler handles for non-exempt purposes", quote := "assessment on domestically produced watermelons shall" },
+        { kind := .effect, who := "assessment on imported watermelons", what := "becomes due at time of entry or withdrawal", scope := "United States", quote := "assessment on imported watermelons shall become" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.518», "b/1", some 2⟩, rules := [{ kind := .duty, who := "first handler", what := "pay both producer's and handler's assessment", quote := "first handler is responsible for payment" },
+        { kind := .permission, who := "first handler", what := "collect producer assessment from producer or deduct from proceeds", quote := "handler may collect the producer's assessment" },
+        { kind := .duty, who := "first handler", what := "collect or deduct producer assessment no later than handling", quote := "Any such collection or deduction of" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.518», "b/2", some 3⟩, rules := [{ kind := .duty, who := "U.S. Customs Service", what := "collect assessments on imported watermelons from importers", quote := "U.S. Customs Service shall collect assessments" },
+        { kind := .duty, who := "importers", what := "pay assessments directly to Board", cond := ["assessments due but not collected by Customs"], scope := "United States", quote := "Importers shall be responsible for payment" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.518», "c/1", some 5⟩, rules := [{ kind := .duty, who := "each handler and importer", what := "remit required assessments directly to Board", exc := ["provided in paragraph (b) and (e)"], when := "within 30 days after month end", refs := [⟨UsLaw.Cfr.T7.«s1210.341», "", none⟩, ⟨UsLaw.Cfr.T7.«s1210.518», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s1210.518», "e", some 25⟩], quote := "each handler and importer shall remit" },
+        { kind := .procedure, who := "each handler and importer", what := "remit by check, draft, or money order with report", refs := [⟨UsLaw.Cfr.T7.«s1210.350», "", none⟩], quote := "Remittance shall be by check, draft" },
+        { kind := .procedure, who := "each handler and importer", what := "mail and postmark assessments to avoid late charges", when := "within 30 days after month end", quote := "assessments must be mailed to the Board" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.518», "c/2", some 6⟩, rules := [{ kind := .duty, who := "each handler", what := "file report with Board for each assessable month", refs := [⟨UsLaw.Cfr.T7.«s1210.350», "", none⟩, ⟨UsLaw.Cfr.T7.«s1210.518», "c/2/i", some 7⟩, ⟨UsLaw.Cfr.T7.«s1210.518», "c/2/ii", some 8⟩, ⟨UsLaw.Cfr.T7.«s1210.518», "c/2/iii", some 9⟩, ⟨UsLaw.Cfr.T7.«s1210.518», "c/2/iv", some 10⟩, ⟨UsLaw.Cfr.T7.«s1210.518», "c/2/v", some 11⟩, ⟨UsLaw.Cfr.T7.«s1210.518», "c/2/vi", some 12⟩, ⟨UsLaw.Cfr.T7.«s1210.518», "c/2/vii", some 13⟩, ⟨UsLaw.Cfr.T7.«s1210.518», "c/2/viii", some 14⟩], quote := "each handler shall file with the Board" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.518», "c/2/i", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.518», "c/2/ii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.518», "c/2/iii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.518», "c/2/iv", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.518», "c/2/v", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.518», "c/2/vi", some 12⟩, rules := [{ kind := .permission, who := "handler", what := "substitute copies of settlement sheets or computer generated reports", quote := "handler may substitute copies of settlement" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.518», "c/2/vii", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.518», "c/2/viii", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.518», "c/3", some 15⟩, rules := [{ kind := .duty, who := "handler", what := "show words \"final report\" on designated last report", quote := "words “final report” shall be shown" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.518», "c/4/i", some 17⟩, rules := [{ kind := .power, who := "Board", what := "permit handlers to make advance payment of estimated assessments", quote := "Board may permit handlers to make an" },
+        { kind := .prohibition, who := "Board", what := "pay interest on advance payment", quote := "Board shall not be obligated to pay" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.518», "c/4/ii", some 18⟩, rules := [{ kind := .duty, who := "handlers using advance payment procedures", what := "provide final annual report and remit unpaid assessments", when := "within 30 days after season or fiscal end", quote := "Handlers using such procedures shall provide" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.518», "c/4/iii", some 19⟩, rules := [{ kind := .right, who := "handlers using advance payment procedures", what := "receive reimbursement of overpayment after filing final annual report", quote := "receive a reimbursement of any overpayment" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.518», "c/4/iv", some 20⟩, rules := [{ kind := .duty, who := "handlers using advance payment procedures", what := "provide handling report on producers at request of Board", cond := ["requested to verify producer's refund claim"], quote := "provide the Board with a handling report" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.518», "c/4/v", some 21⟩, rules := [{ kind := .duty, who := "Board", what := "provide requirements, instructions, and forms on request", quote := "forms for making such advance payments shall" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.518», "d/1", some 23⟩, rules := [{ kind := .duty, who := "Board", what := "impose late payment charge on non-timely remittance", when := "not received before 40th day after month", amt := "10 percent of assessments due", quote := "late payment charge shall be imposed" },
+        { kind := .exemption, who := "handlers and importers", what := "exempt from late payment charge", cond := ["postmarked within 30 days after month end"], quote := "late payment charge will not be applied" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.518», "d/2", some 24⟩, rules := [{ kind := .duty, who := "Board", what := "add 1.5 percent per month interest to unpaid accounts", when := "not received by last day of second month", amt := "1.5 percent per month", refs := [⟨UsLaw.Cfr.T7.«s1210.518», "c/4/ii", some 18⟩], quote := "one and one-half percent per month" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.518», "e", some 25⟩, rules := [{ kind := .power, who := "Board", what := "enter into agreements authorizing cooperating agencies to collect assessments", quote := "Board may enter into agreements, subject" },
+        { kind := .duty, who := "designated handler", what := "pay assessment to cooperating agency under agreement", quote := "designated handler shall pay the assessment" },
+        { kind := .prohibition, who := "cooperating agency", what := "collect confidential information from handlers or producers", quote := "agreement shall not provide any cooperating agency" },
+        { kind := .power, who := "Board", what := "acquire evidence of payment from individual handlers", cond := ["Board requires further evidence"], quote := "it may acquire such evidence from individual" }] }],
+    worded := [some 0, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 17, some 18, some 19, some 20, some 21, some 23, some 24, some 25] }
+
+noncomputable def c_s1210_519 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.519»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.519», "", none⟩, rules := [{ kind := .penalty, who := "handler and importer failing to report or remit", what := "subject to audit, escrow account, or Secretary referral", refs := [⟨UsLaw.Cfr.T7.«s1210.518», "", none⟩, ⟨UsLaw.Cfr.T7.«s1210.519», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s1210.519», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s1210.519», "c", some 2⟩], quote := "shall be subject to appropriate action by" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.519», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.519», "b", some 1⟩, rules := [{ kind := .power, who := "Board", what := "determine frequency and schedule of escrow deposits and withdrawals", quote := "shall be determined by the Board with" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.519», "c", some 2⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s1210_520 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.520»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.520», "", none⟩, rules := [{ kind := .right, who := "importer of under 150,000 pounds", what := "apply for refund of assessments paid", amt := "amount paid by domestic producers", quote := "shall be entitled to apply for a" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.520», "a", some 0⟩, rules := [{ kind := .duty, who := "Board", what := "make available refund application form to all importers", quote := "Board shall make available to all importers" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.520», "b", some 1⟩, rules := [{ kind := .duty, who := "importer", what := "submit refund application form within 90 days of year end", when := "within 90 days of year end", refs := [⟨UsLaw.Cfr.T7.«s1210.520», "b/1", some 2⟩, ⟨UsLaw.Cfr.T7.«s1210.520», "b/2", some 3⟩, ⟨UsLaw.Cfr.T7.«s1210.520», "b/3", some 4⟩, ⟨UsLaw.Cfr.T7.«s1210.520», "b/4", some 5⟩, ⟨UsLaw.Cfr.T7.«s1210.520», "b/5", some 6⟩], quote := "refund application form shall be submitted" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.520», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.520», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.520», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.520», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.520», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.520», "c", some 7⟩, rules := [{ kind := .duty, who := "importer", what := "accompany application with satisfactory evidence of payment", quote := "Evidence of payment of assessments satisfactory to" },
+        { kind := .prohibition, who := "Board", what := "return evidence submitted with refund application", quote := "Evidence submitted with a refund application shall" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.520», "d", some 8⟩, rules := [{ kind := .duty, who := "Board", what := "remit refund to applicant immediately after receiving application", quote := "Board shall make remittance to the applicant" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s1210_521 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.521»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.521», "", none⟩, rules := [{ kind := .power, who := "Board", what := "require reports on handling, importing, and disposition of exempted watermelons", quote := "Board may require reports by handlers or" },
+        { kind := .power, who := "authorized employees of Board or Secretary", what := "inspect books and records to verify disposition reports", quote := "Authorized employees of the Board or the" }] }],
     worded := [none] }
 
-noncomputable def c_s1280_602 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.602»,
+noncomputable def c_s1210_530 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.530»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.602», "", none⟩, rules := [{ kind := .definition, who := "Administrator, AMS", what := "Administrator of AMS or delegated USDA officer or employee", quote := "Administrator, AMS, means the Administrator of" }] }],
-    worded := [none] }
-
-noncomputable def c_s1280_603 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.603»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.603», "", none⟩, rules := [{ kind := .definition, who := "Administrator, FSA", what := "Administrator of FSA or delegated USDA officer or employee", quote := "Administrator, FSA, means the Administrator, of" }] }],
-    worded := [none] }
-
-noncomputable def c_s1280_604 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.604»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.604», "", none⟩, rules := [{ kind := .definition, who := "Eligibility", what := "person subject to assessment who engaged in lamb operations", quote := "Eligibility is defined as any person" },
-        { kind := .effect, who := "intermediary person with temporary ownership or commission only", what := "not considered producer, seedstock producer, or feeder", quote := "not considered are producers, seedstock producers," },
-        { kind := .effect, who := "intermediary person with temporary ownership or commission only", what := "ineligible to participate in referendum", quote := "Such persons will not be eligible" }] }],
-    worded := [none] }
-
-noncomputable def c_s1280_605 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.605»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.605», "", none⟩, rules := [{ kind := .definition, who := "Farm Service Agency", what := "Farm Service Agency of USDA", quote := "Farm Service Agency also referred to" }] }],
-    worded := [none] }
-
-noncomputable def c_s1280_606 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.606»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.606», "", none⟩, rules := [{ kind := .definition, who := "Farm Service Agency County Committee", what := "group of persons in county elected as COC", quote := "Farm Service Agency County Committee, also" }] }],
-    worded := [none] }
-
-noncomputable def c_s1280_607 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.607»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.607», "", none⟩, rules := [{ kind := .definition, who := "Farm Service Agency County Executive Director", what := "person employed by COC to operate county office", quote := "Farm Service Agency County Executive Director," }] }],
-    worded := [none] }
-
-noncomputable def c_s1280_608 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.608»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.608», "", none⟩, rules := [{ kind := .definition, who := "Farm Service Agency State Committee", what := "group of persons in State appointed by Secretary", quote := "Farm Service Agency State Committee, also" }] }],
-    worded := [none] }
-
-noncomputable def c_s1280_609 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.609»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.609», "", none⟩, rules := [{ kind := .definition, who := "Farm Service Agency State Executive Director", what := "person appointed by Secretary to operate State Office", quote := "Farm Service Agency State Executive Director, Farm" }] }],
-    worded := [none] }
-
-noncomputable def c_s1280_610 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.610»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.610», "", none⟩, rules := [{ kind := .definition, who := "Public notice", what := "notification to voters by Secretary 30 days before referendum", quote := "Public notice means not later than" }] }],
-    worded := [none] }
-
-noncomputable def c_s1280_611 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.611»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.611», "", none⟩, rules := [{ kind := .definition, who := "Representative period", what := "period designated by Secretary pursuant to section 518", quote := "Representative period means the period designated" }] }],
-    worded := [none] }
-
-noncomputable def c_s1280_612 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.612»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.612», "a", some 0⟩, rules := [{ kind := .definition, who := "volume of production", what := "total live domestic lambs owned and produced during calendar year", scope := "producers and seedstock producers", quote := "volume of production means the total number" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.612», "b", some 1⟩, rules := [{ kind := .definition, who := "volume of production", what := "total lambs owned and fed during calendar year", scope := "feeders", quote := "volume of production means the total number" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.612», "c", some 2⟩, rules := [{ kind := .definition, who := "volume of production", what := "total lambs slaughtered during the most recent calendar year", scope := "first handlers", quote := "volume of production means the total number" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s1280_613 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.613»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.613», "", none⟩, rules := [{ kind := .definition, who := "voting period", what := "4-week period announced by Secretary for voting", quote := "The term voting period means a" }] }],
-    worded := [none] }
-
-noncomputable def c_s1280_620 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.620»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.620», "", none⟩, rules := [{ kind := .procedure, who := "eligible persons", what := "conduct referendum to determine continuance of part", quote := "referendum to determine whether eligible persons" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.620», "a", some 0⟩, rules := [{ kind := .procedure, who := "referendum", what := "be conducted at county FSA offices", quote := "referendum will be conducted at county" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.620», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "determine whether majority of voters and volume favor continuance", quote := "Secretary shall determine if at least" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.530», "", none⟩, rules := [{ kind := .duty, who := "each handler and importer", what := "maintain and retain records for at least 2 years", when := "at least 2 years beyond marketing year", refs := [⟨UsLaw.Cfr.T7.«s1210.530», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s1210.530», "b", some 1⟩], quote := "shall maintain and retain for at least" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.530», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.530», "b", some 1⟩, rules := [] }],
     worded := [none, some 0, some 1] }
 
-noncomputable def c_s1280_621 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.621»,
+noncomputable def c_s1210_531 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.531»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.621», "", none⟩, rules := [{ kind := .duty, who := "Administrator, AMS", what := "supervise process of permitting voting in referendum", quote := "Administrator, AMS, shall be responsible for" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.531», "", none⟩, rules := [{ kind := .duty, who := "each handler and importer", what := "make records available for inspection and copying during business hours", quote := "make available for inspection and copying by" }] }],
     worded := [none] }
 
-noncomputable def c_s1280_622 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.622»,
+noncomputable def c_s1210_532 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.532»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.622», "a", some 0⟩, rules := [{ kind := .right, who := "person subject to assessment engaged in lamb operations", what := "participate in the referendum", quote := "Any person subject to the assessment" },
-        { kind := .effect, who := "intermediary person with temporary ownership or commission only", what := "not considered producer, feeder, or seedstock producer", quote := "not considered are producers, seedstock producers," },
-        { kind := .effect, who := "intermediary person with temporary ownership or commission only", what := "ineligible to participate in referendum", quote := "Such persons will not be eligible" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.622», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "register by proxy", exc := ["authorized representative of eligible non-individual entity"], quote := "Proxy registration is not authorized, except" },
-        { kind := .prohibition, who := "individual", what := "vote on behalf of another individual", quote := "individual cannot vote on behalf of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.622», "b/2", some 3⟩, rules := [{ kind := .duty, who := "individual voting for entity", what := "certify authorization to vote for entity", quote := "shall certify that he or she" },
-        { kind := .duty, who := "person voting", what := "submit evidence of authority upon FSA county office request", quote := "required to submit adequate evidence of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.622», "c", some 4⟩, rules := [{ kind := .right, who := "group of individuals engaged as single entity", what := "cast only one vote", quote := "entitled to cast only one vote" },
-        { kind := .right, who := "individual member of group who is separate eligible person", what := "vote separately", quote := "eligible person separate from the group" }] }],
-    worded := [some 0, some 2, some 3, some 4] }
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.532», "", none⟩, rules := [{ kind := .duty, who := "Board and Secretary", what := "keep books, records, reports, and refund info confidential", refs := [⟨UsLaw.Cfr.T7.«s1210.352», "", none⟩], quote := "shall be kept confidential in the manner" }] }],
+    worded := [none] }
 
-noncomputable def c_s1280_623 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.623»,
+noncomputable def c_s1210_540 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.540»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.623», "a", some 0⟩, rules := [{ kind := .right, who := "eligible persons", what := "vote during 4-week period during normal business hours", quote := "opportunity to vote in the referendum" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.623», "b", some 1⟩, rules := [{ kind := .permission, who := "persons", what := "determine county FSA office location by contact or website", quote := "Persons can determine the location of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.623», "c", some 2⟩, rules := [{ kind := .duty, who := "eligible person", what := "cast ballot at designated county FSA office", quote := "Each eligible person shall cast a" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.540», "", none⟩, rules := [{ kind := .other, who := "OMB", what := "approves information collection under Control Numbers 0581-0093 and 0505-0001", quote := "information collection and recordkeeping requirements contained" }] }],
+    worded := [none] }
+
+noncomputable def c_s1210_600 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.600»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.600», "", none⟩, rules := [{ kind := .procedure, who := "Department", what := "conduct referenda regarding Plan in accordance with this subpart", quote := "Referenda to determine whether eligible producers, handlers" }] }],
+    worded := [none] }
+
+noncomputable def c_s1210_601 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.601»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.601», "", none⟩, rules := [{ kind := .definition, who := "Plan definitions", what := "apply in this subpart unless otherwise defined", quote := "definition of terms used in these procedures" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.601», "a", some 0⟩, rules := [{ kind := .definition, who := "Administrator", what := "Administrator of AMS or authorized delegate", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.601», "b", some 1⟩, rules := [{ kind := .definition, who := "Department", what := "United States Department of Agriculture", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.601», "c", some 2⟩, rules := [{ kind := .definition, who := "eligible handler", what := "person handling watermelons performing handling function under specified conditions", refs := [⟨UsLaw.Cfr.T7.«s1210.602», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s1210.601», "c/1", some 3⟩, ⟨UsLaw.Cfr.T7.«s1210.601», "c/2", some 4⟩, ⟨UsLaw.Cfr.T7.«s1210.601», "c/3", some 5⟩, ⟨UsLaw.Cfr.T7.«s1210.601», "c/4", some 6⟩, ⟨UsLaw.Cfr.T7.«s1210.601», "c/5", some 7⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.601», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.601», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.601», "c/3", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.601», "c/4", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.601», "c/5", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.601», "d", some 8⟩, rules := [{ kind := .definition, who := "eligible importer", what := "person importing 150,000 pounds or more, or non-reimbursed importer", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.601», "e", some 9⟩, rules := [{ kind := .definition, who := "eligible producer", what := "person growing 10 or more acres of watermelons", refs := [⟨UsLaw.Cfr.T7.«s1210.601», "e/1", some 10⟩, ⟨UsLaw.Cfr.T7.«s1210.601», "e/2", some 11⟩, ⟨UsLaw.Cfr.T7.«s1210.601», "e/3", some 12⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.601», "e/1", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.601», "e/2", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.601», "e/3", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.601», "f", some 13⟩, rules := [{ kind := .definition, who := "Person", what := "individual, group, partnership, corporation, association, cooperative, or other entity", refs := [⟨UsLaw.Cfr.T7.«s1210.601», "f/1", some 14⟩, ⟨UsLaw.Cfr.T7.«s1210.601», "f/2", some 15⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.601», "f/1", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.601», "f/2", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.601», "g", some 16⟩, rules := [{ kind := .definition, who := "Referendum agent or agent", what := "individual or individuals designated by Secretary to conduct referendum", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.601», "h", some 17⟩, rules := [{ kind := .definition, who := "Representative period", what := "period designated by Secretary pursuant to Act", quote := "" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s1210_602 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.602»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.602», "a", some 0⟩, rules := [{ kind := .right, who := "eligible producer, handler, or importer", what := "cast one vote in referendum", amt := "1 vote", quote := "shall be entitled to one vote in" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.602», "b", some 1⟩, rules := [{ kind := .prohibition, who := "any person", what := "vote by proxy", quote := "Proxy voting is not authorized" },
+        { kind := .permission, who := "officer, employee, administrator, executor, or trustee", what := "cast ballot on behalf of entity", quote := "may cast a ballot on behalf of" },
+        { kind := .duty, who := "individual voting for entity", what := "certify position and authority", quote := "individual so voting in a referendum shall" },
+        { kind := .duty, who := "individual voting for entity", what := "submit evidence of authority upon request", quote := "individual shall submit adequate evidence of such" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.602», "c", some 2⟩, rules := [{ kind := .procedure, who := "voters", what := "cast ballots as instructed by Secretary", quote := "All ballots are to be cast as" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s1280_624 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.624»,
+noncomputable def c_s1210_603 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.603»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.624», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.624», "a", some 0⟩, rules := [{ kind := .duty, who := "county FSA office", what := "provide secret, accessible voting place free from coercion", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.624», "b", some 1⟩, rules := [{ kind := .duty, who := "county FSA office", what := "provide arranged holding container preventing unauthorized reading", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.603», "", none⟩, rules := [{ kind := .duty, who := "referendum agent", what := "conduct referendum under supervision of Administrator", quote := "referendum agent shall conduct the referendum" },
+        { kind := .power, who := "Administrator", what := "prescribe additional consistent instructions", quote := "Administrator may prescribe additional instructions, not" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.603», "a", some 0⟩, rules := [{ kind := .duty, who := "referendum agent", what := "determine period during which ballots may be cast", quote := "Determine the period during which ballots may" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.603», "b", some 1⟩, rules := [{ kind := .duty, who := "referendum agent", what := "provide ballots and related material", quote := "Provide ballots and related material to be" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.603», "c", some 2⟩, rules := [{ kind := .duty, who := "referendum agent", what := "give reasonable public notice of referendum", refs := [⟨UsLaw.Cfr.T7.«s1210.603», "c/1", some 3⟩, ⟨UsLaw.Cfr.T7.«s1210.603», "c/2", some 4⟩], quote := "Give reasonable public notice of the referendum" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.603», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.603», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.603», "d", some 5⟩, rules := [{ kind := .duty, who := "referendum agent", what := "mail voting instructions, ballot, and summary to eligible voters", quote := "Mail to eligible producers; importers; and in" },
+        { kind := .prohibition, who := "referendum agent", what := "refuse ballot to person claiming eligibility", quote := "No person who claims to be eligible" },
+        { kind := .duty, who := "person claiming eligibility", what := "submit evidence of eligibility if required", quote := "persons may be required to submit evidence" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.603», "e", some 6⟩, rules := [{ kind := .duty, who := "referendum agent", what := "collect, open, number, review ballots and tabulate with monitor", when := "at end of voting period", quote := "collect, open, number, and review the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.603», "f", some 7⟩, rules := [{ kind := .duty, who := "referendum agent", what := "prepare report on referendum", quote := "Prepare a report on the referendum" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.603», "g", some 8⟩, rules := [{ kind := .duty, who := "referendum agent", what := "announce results to public", quote := "Announce the results to the public" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s1210_604 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.604»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.604», "", none⟩, rules := [{ kind := .power, who := "referendum agent", what := "appoint subagents to perform functions", quote := "referendum agent may appoint any individual or" }] }],
+    worded := [none] }
+
+noncomputable def c_s1210_605 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.605»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.605», "", none⟩, rules := [{ kind := .duty, who := "referendum agent and subagents", what := "accept all ballots cast", quote := "referendum agent and subagents shall accept" },
+        { kind := .duty, who := "referendum agent and subagents", what := "endorse statement above signature on questioned ballot", cond := ["ballot questioned"], quote := "endorse above their signature, on the ballot" },
+        { kind := .prohibition, who := "referendum agent and subagents", what := "count invalid ballots", quote := "Ballots invalid under this subpart shall not" }] }],
+    worded := [none] }
+
+noncomputable def c_s1210_606 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.606»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.606», "", none⟩, rules := [{ kind := .duty, who := "referendum agent", what := "submit referendum report to Administrator", exc := ["otherwise directed"], quote := "referendum agent shall prepare and submit to" }] }],
+    worded := [none] }
+
+noncomputable def c_s1210_607 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1210.607»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1210.607», "", none⟩, rules := [{ kind := .prohibition, who := "referendum agent and subagents", what := "disclose confidential referendum information", quote := "strictly confidential and shall not be disclosed" }] }],
+    worded := [none] }
+
+noncomputable def c_s1212_1 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1212.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1212.1», "", none⟩, rules := [{ kind := .definition, who := "Act", what := "Commodity Promotion, Research, and Information Act of 1996", refs := [⟨UsLaw.Usc.T7.«s7411», "", none⟩], quote := "“Act” means the Commodity Promotion, Research" }] }],
+    worded := [none] }
+
+noncomputable def c_s1212_10 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1212.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1212.10», "", none⟩, rules := [{ kind := .definition, who := "Honey products", what := "products containing at least 50 percent honey by weight", amt := "at least 50% honey", quote := "“Honey products” mean products where honey" }] }],
+    worded := [none] }
+
+noncomputable def c_s1212_100 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1212.100»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1212.100», "", none⟩, rules := [{ kind := .procedure, who := "referendum", what := "referenda regarding Honey Order conducted in accordance with subpart", quote := "Referenda to determine whether eligible first handlers and" }] }],
+    worded := [none] }
+
+noncomputable def c_s1212_101 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1212.101»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1212.101», "a", some 0⟩, rules := [{ kind := .definition, who := "Administrator", what := "Administrator of AMS or delegated USDA officer or employee", quote := "Administrator means the Administrator" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1212.101», "b", some 1⟩, rules := [{ kind := .definition, who := "Department", what := "USDA or delegated officer or employee acting for Secretary", quote := "Department means the U.S. Department" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1212.101», "c", some 2⟩, rules := [{ kind := .definition, who := "Eligible first handler", what := "person handling 250,000+ pounds domestic honey who first buys", amt := "250,000 pounds", quote := "Eligible first handler means any person" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1212.101», "d", some 3⟩, rules := [{ kind := .definition, who := "Eligible importer", what := "person importing 250,000+ pounds honey listed as importer of record", amt := "250,000 pounds", quote := "Eligible importer means any person" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1212.101», "e", some 4⟩, rules := [{ kind := .definition, who := "Handle", what := "process, package, sell, transport, purchase or place in commerce", quote := "Handle means to process, package" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1212.101», "f", some 5⟩, rules := [{ kind := .definition, who := "Honey", what := "nectar and saccharine exudations of plants stored by honeybees", quote := "Honey means the nectar and" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1212.101», "g", some 6⟩, rules := [{ kind := .definition, who := "Honey products", what := "products containing at least 50 percent honey by weight", amt := "50 percent", quote := "Honey products mean products where" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1212.101», "h", some 7⟩, rules := [{ kind := .definition, who := "Order", what := "Honey Packers and Importers Research, Promotion, Consumer Education Order", quote := "Order means the Honey Packers" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1212.101», "i", some 8⟩, rules := [{ kind := .definition, who := "Person", what := "any individual, group, partnership, corporation, association, cooperative, legal entity", quote := "Person means any individual, group" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1212.101», "i/1", some 9⟩, rules := [{ kind := .definition, who := "partnership", what := "husband and wife with interest in colonies or equipment", quote := "A husband and a wife" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1212.101», "i/2", some 10⟩, rules := [{ kind := .definition, who := "partnership", what := "joint ventures contributing land, capital, labor, management, or services", quote := "So-called “joint ventures” wherein one" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1212.101», "j", some 11⟩, rules := [{ kind := .definition, who := "Referendum agent or agent", what := "individual designated by the Department to conduct the referendum", quote := "Referendum agent or agent means" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1212.101», "k", some 12⟩, rules := [{ kind := .definition, who := "Representative period", what := "period designated by the Department", quote := "Representative period means the period" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1212.101», "l", some 13⟩, rules := [{ kind := .definition, who := "United States or U.S.", what := "50 states, DC, Puerto Rico, territories and possessions", scope := "United States", quote := "United States or U.S. means" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s1212_102 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1212.102»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1212.102», "a", some 0⟩, rules := [{ kind := .right, who := "eligible first handler and eligible importer", what := "cast only one ballot in the referendum", amt := "1 ballot", quote := "entitled to cast only one ballot" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1212.102», "b", some 1⟩, rules := [{ kind := .permission, who := "officer, employee, administrator, executor, or trustee", what := "cast ballot on behalf of eligible entity with certification", exc := ["proxy voting"], quote := "cast a ballot on behalf of" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1212.102», "c", some 2⟩, rules := [{ kind := .procedure, who := "voter", what := "cast all ballots by mail as instructed by Department", quote := "ballots are to be cast by mail" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s1212_103 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1212.103»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1212.103», "a", some 0⟩, rules := [{ kind := .effect, who := "Order", what := "effective only if favored by majority of eligible voters and volume", refs := [⟨UsLaw.Cfr.T7.«s1212.101», "c", some 2⟩, ⟨UsLaw.Cfr.T7.«s1212.101», "d", some 3⟩], quote := "Order shall not become effective unless" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1212.103», "b", some 1⟩, rules := [{ kind := .duty, who := "referendum agent", what := "conduct referendum under supervision of Administrator per subpart", quote := "referendum agent shall conduct the referendum" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1212.103», "b/1", some 2⟩, rules := [{ kind := .duty, who := "referendum agent", what := "determine the period during which ballots may be cast", quote := "Determine the period during which ballots" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1212.103», "b/2", some 3⟩, rules := [{ kind := .duty, who := "referendum agent", what := "provide ballots and related material to record essential information", quote := "Provide ballots and related material to" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1212.103», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1212.103», "b/3/i", some 5⟩, rules := [{ kind := .duty, who := "referendum agent", what := "give reasonable public notice by utilizing available media sources", quote := "utilizing available media or public information" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1212.103», "b/3/ii", some 6⟩, rules := [{ kind := .permission, who := "referendum agent", what := "give reasonable public notice by other advisable means", quote := "By such other means as the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1212.103», "b/4", some 7⟩, rules := [{ kind := .duty, who := "referendum agent", what := "mail voting instructions, ballot, and Order summary to known eligibles", quote := "Mail to eligible first handlers and" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1212.103», "b/5", some 8⟩, rules := [{ kind := .duty, who := "referendum agent", what := "collect, open, number, review ballots and tabulate with monitor", when := "end of voting period", quote := "collect, open, number, and review" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1212.103», "b/6", some 9⟩, rules := [{ kind := .duty, who := "referendum agent", what := "prepare a report on the referendum", quote := "Prepare a report on the referendum." }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1212.103», "b/7", some 10⟩, rules := [{ kind := .duty, who := "referendum agent", what := "announce the results to the public", quote := "Announce the results to the public." }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s1212_104 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1212.104»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1212.104», "", none⟩, rules := [{ kind := .power, who := "referendum agent", what := "appoint subagents to perform functions under this subpart", quote := "referendum agent may appoint any individual" }] }],
+    worded := [none] }
+
+noncomputable def c_s1212_105 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1212.105»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1212.105», "", none⟩, rules := [{ kind := .duty, who := "referendum agent and subagents", what := "accept all ballots cast and endorse challenged ballots", quote := "referendum agent and subagents shall accept" }] }],
+    worded := [none] }
+
+noncomputable def c_s1212_106 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1212.106»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1212.106», "", none⟩, rules := [{ kind := .duty, who := "referendum agent", what := "prepare and submit referendum report to Administrator", exc := ["otherwise directed"], quote := "referendum agent shall prepare and submit" }] }],
+    worded := [none] }
+
+noncomputable def c_s1212_107 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1212.107»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1212.107», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "disclosing ballots, voter list, or voter identifying information", quote := "strictly confidential and shall not be" }] }],
+    worded := [none] }
+
+noncomputable def c_s1212_108 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1212.108»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1212.108», "", none⟩, rules := [{ kind := .other, who := "OMB", what := "OMB control numbers assigned pursuant to Paperwork Reduction Act", quote := "control number assigned to the information" }] }],
+    worded := [none] }
+
+noncomputable def c_s1212_11 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1212.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1212.11», "", none⟩, rules := [{ kind := .definition, who := "Importer", what := "person importing honey/honey products for sale as importer of record", quote := "“Importer” means any person who imports" }] }],
+    worded := [none] }
+
+noncomputable def c_s1212_13 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1212.13»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1212.13», "", none⟩, rules := [{ kind := .definition, who := "Information", what := "market development, strategy, efficiency, and image enhancement activities", refs := [⟨UsLaw.Cfr.T7.«s1212.13», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s1212.13», "b", some 1⟩], quote := "“Information” means activities or programs designed" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1212.13», "a", some 0⟩, rules := [{ kind := .definition, who := "Consumer education", what := "action providing information and broadening general public understanding", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1212.13», "b", some 1⟩, rules := [{ kind := .definition, who := "Industry information", what := "information/programs for market development, efficiency, and image enhancement", quote := "" }] }],
     worded := [none, some 0, some 1] }
 
-noncomputable def c_s1280_625 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.625»,
+noncomputable def c_s1212_14 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1212.14»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.625», "", none⟩, rules := [{ kind := .duty, who := "eligible persons", what := "use Form LS-86 and provide required information", quote := "Form LS-86 shall be used to" },
-        { kind := .duty, who := "person or authorized representative", what := "sign ballot certifying engagement and production volume", quote := "person or authorized representative shall sign" }] }],
-    worded := [none] }
-
-noncomputable def c_s1280_626 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.626»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.626», "a", some 0⟩, rules := [{ kind := .right, who := "eligible person", what := "cast ballot during voting period announced by Secretary", quote := "Each eligible person shall be provided" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.626», "a/1", some 1⟩, rules := [{ kind := .duty, who := "eligible person", what := "complete Form LS-86, sign it, and provide evidence", refs := [⟨UsLaw.Cfr.T7.«s1280.626», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T7.«s1280.626», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T7.«s1280.626», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T7.«s1280.626», "a/1/iv", some 5⟩], quote := "Each eligible person shall be required" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.626», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.626», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.626», "a/1/iii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.626», "a/1/iv", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.626», "a/2", some 6⟩, rules := [{ kind := .effect, who := "ballot", what := "valid only if completed, signed, and supported by documentation", quote := "Only a completed and signed form" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.626», "b", some 7⟩, rules := [{ kind := .permission, who := "eligible persons", what := "obtain Form LS-86 in-person, by mail, fax, or internet", quote := "eligible persons may obtain form LS-86" },
-        { kind := .duty, who := "voter", what := "return Form LS-86 and documentation to appropriate FSA office", quote := "must be returned to the appropriate" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.626», "c", some 8⟩, rules := [{ kind := .permission, who := "voter", what := "return Form LS-86 and documentation in person, mail, fax", quote := "may be returned in-person, by" },
-        { kind := .effect, who := "in-person or fax ballot", what := "valid only if received prior to close on final day", quote := "must be received in the appropriate" },
-        { kind := .effect, who := "mailed ballot", what := "valid only if postmarked by final day and received within 5 days", quote := "must be postmarked no later than" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.626», "d", some 9⟩, rules := [{ kind := .permission, who := "person obtaining form in person", what := "complete and return form same day", quote := "may complete and return it the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s1280_627 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.627»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.627», "a", some 0⟩, rules := [{ kind := .duty, who := "county FSA office", what := "canvass Form LS-86 on 6th business day post-voting", quote := "Canvassing of form LS-86 shall" },
-        { kind := .power, who := "FSA State Committee or SED", what := "designate CED or employee to canvass in specified circumstances", quote := "may designate the County Executive Director" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.627», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.627», "b/1", some 2⟩, rules := [{ kind := .effect, who := "ballot meeting completion and documentation rules", what := "considered a valid ballot", quote := "ballot will be considered a valid" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.627», "b/2", some 3⟩, rules := [{ kind := .effect, who := "person lacking sufficient documentation", what := "determined to be ineligible", quote := "person shall be determined to be" },
-        { kind := .duty, who := "FSA", what := "notify ineligible persons in writing within 8 business days", quote := "FSA shall notify ineligible persons in" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.627», "c", some 4⟩, rules := [{ kind := .right, who := "person declared ineligible", what := "appeal and provide documentation within 5 business days", quote := "declared to be ineligible by FSA" },
-        { kind := .duty, who := "FSA", what := "make final eligibility decision and notify person", quote := "FSA will then make a final" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.627», "d", some 5⟩, rules := [{ kind := .effect, who := "ballot with enumerated defect", what := "invalid ballot", refs := [⟨UsLaw.Cfr.T7.«s1280.627», "d/1", some 6⟩, ⟨UsLaw.Cfr.T7.«s1280.627», "d/2", some 7⟩, ⟨UsLaw.Cfr.T7.«s1280.627», "d/3", some 8⟩, ⟨UsLaw.Cfr.T7.«s1280.627», "d/4", some 9⟩, ⟨UsLaw.Cfr.T7.«s1280.627», "d/5", some 10⟩, ⟨UsLaw.Cfr.T7.«s1280.627», "d/6", some 11⟩], quote := "An invalid ballot includes, but is" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.627», "d/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.627», "d/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.627», "d/3", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.627», "d/4", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.627», "d/5", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.627», "d/6", some 11⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s1280_628 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.628»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.628», "a", some 0⟩, rules := [{ kind := .duty, who := "county FSA office", what := "count Form LS-86 same day or within 14 days", quote := "Form LS-86 shall be counted" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.628», "b", some 1⟩, rules := [{ kind := .duty, who := "county FSA office", what := "count ballots according to enumerated categories", refs := [⟨UsLaw.Cfr.T7.«s1280.628», "b/1", some 2⟩, ⟨UsLaw.Cfr.T7.«s1280.628», "b/2", some 3⟩, ⟨UsLaw.Cfr.T7.«s1280.628», "b/3", some 4⟩, ⟨UsLaw.Cfr.T7.«s1280.628», "b/4", some 5⟩, ⟨UsLaw.Cfr.T7.«s1280.628», "b/5", some 6⟩, ⟨UsLaw.Cfr.T7.«s1280.628», "b/6", some 7⟩], quote := "Ballots shall be counted as follows" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.628», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.628», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.628», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.628», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.628», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.628», "b/6", some 7⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s1280_629 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.629»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.629», "", none⟩, rules := [{ kind := .duty, who := "CED or designee", what := "certify and submit report within 18 business days", quote := "certified as accurate and complete by" },
-        { kind := .duty, who := "county FSA office", what := "transmit results to FSA State office", quote := "Each county FSA office shall transmit" },
-        { kind := .permission, who := "county FSA office", what := "make results public upon FSA Administrator notification", quote := "results in each county may be" },
-        { kind := .duty, who := "county FSA office", what := "post report copy for 30 calendar days post-notification", quote := "copy of the report shall be" },
-        { kind := .duty, who := "county FSA office", what := "retain copy of report on file for 12 months", amt := "12 months", quote := "One copy shall be kept on" }] }],
-    worded := [none] }
-
-noncomputable def c_s1280_630 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.630»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.630», "", none⟩, rules := [{ kind := .duty, who := "FSA State office", what := "transmit summary report to FSA Administrator within 20 business days", quote := "Each FSA State office shall transmit" },
-        { kind := .duty, who := "FSA State office", what := "file State summary copy for at least 12 months", amt := "12 months", quote := "One copy of the State summary" }] }],
-    worded := [none] }
-
-noncomputable def c_s1280_631 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.631»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.631», "a", some 0⟩, rules := [{ kind := .duty, who := "Administrator, FSA", what := "submit State reports to Administrator, AMS", quote := "Administrator, FSA, shall submit to" },
-        { kind := .duty, who := "Administrator, AMS", what := "tabulate results of the ballots", quote := "Administrator, AMS, shall tabulate the" },
-        { kind := .duty, who := "USDA", what := "issue press release and publish results in Federal Register", quote := "USDA will issue an official press" },
-        { kind := .duty, who := "USDA", what := "post official results on website", quote := "USDA will post the official results" },
-        { kind := .right, who := "public", what := "inspect State reports during normal business hours upon request", quote := "State reports and related papers shall" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.631», "b", some 1⟩, rules := [{ kind := .duty, who := "designated persons", what := "reexamine and check report if deemed necessary by Secretary", quote := "report shall be reexamined and checked" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1212.14», "a", some 0⟩, rules := [{ kind := .definition, who := "Marketing", what := "sale or other disposition in any channel of commerce", quote := "“Marketing” means the sale or other" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1212.14», "b", some 1⟩, rules := [{ kind := .definition, who := "Market", what := "sell or dispose of in interstate, foreign, or intrastate commerce", quote := "“Market” means to sell or otherwise" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s1280_632 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1280.632»,
+noncomputable def c_s1212_15 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1212.15»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1280.632», "", none⟩, rules := [{ kind := .duty, who := "FSA CED", what := "place records in sealed containers in secure custody", amt := "12 months", quote := "FSA CED will place in sealed" },
-        { kind := .duty, who := "CED or designee", what := "destroy records after 12 months absent contrary notice", when := "after 12-month period", quote := "CED or designee shall destroy the" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1212.15», "", none⟩, rules := [{ kind := .definition, who := "Order", what := "Honey Packers and Importers Research, Promotion, Consumer Education and Industry Information Order", quote := "“Order” means the Honey Packers and" }] }],
     worded := [none] }
 
-noncomputable def all : List Coverage := [c_s1260_143, c_s1260_144, c_s1260_145, c_s1260_146, c_s1260_147, c_s1260_148, c_s1260_149, c_s1260_150, c_s1260_151, c_s1260_161, c_s1260_162, c_s1260_163, c_s1260_164, c_s1260_165, c_s1260_166, c_s1260_167, c_s1260_168, c_s1260_169, c_s1260_172, c_s1260_175, c_s1260_176, c_s1260_181, c_s1260_201, c_s1260_202, c_s1260_203, c_s1260_211, c_s1260_212, c_s1260_213, c_s1260_214, c_s1260_215, c_s1260_216, c_s1260_217, c_s1260_301, c_s1260_302, c_s1260_310, c_s1260_311, c_s1260_312, c_s1260_313, c_s1260_314, c_s1260_315, c_s1260_316, c_s1260_500, c_s1260_510, c_s1260_520, c_s1260_530, c_s1260_540, c_s1260_550, c_s1260_560, c_s1260_570, c_s1260_610, c_s1260_620, c_s1260_630, c_s1260_640, c_s1280_101, c_s1280_201, c_s1280_202, c_s1280_203, c_s1280_204, c_s1280_205, c_s1280_206, c_s1280_207, c_s1280_208, c_s1280_209, c_s1280_210, c_s1280_211, c_s1280_212, c_s1280_213, c_s1280_217, c_s1280_218, c_s1280_219, c_s1280_220, c_s1280_221, c_s1280_222, c_s1280_223, c_s1280_224, c_s1280_225, c_s1280_226, c_s1280_227, c_s1280_228, c_s1280_229, c_s1280_230, c_s1280_231, c_s1280_232, c_s1280_233, c_s1280_234, c_s1280_235, c_s1280_236, c_s1280_237, c_s1280_238, c_s1280_401, c_s1280_402, c_s1280_404, c_s1280_405, c_s1280_406, c_s1280_601, c_s1280_602, c_s1280_603, c_s1280_604, c_s1280_605, c_s1280_606, c_s1280_607, c_s1280_608, c_s1280_609, c_s1280_610, c_s1280_611, c_s1280_612, c_s1280_613, c_s1280_620, c_s1280_621, c_s1280_622, c_s1280_623, c_s1280_624, c_s1280_625, c_s1280_626, c_s1280_627, c_s1280_628, c_s1280_629, c_s1280_630, c_s1280_631, c_s1280_632]
+noncomputable def c_s1212_16 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1212.16»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1212.16», "", none⟩, rules := [{ kind := .definition, who := "Part", what := "Order and all rules, regulations, and supplemental orders", refs := [⟨UsLaw.Cfr.T7.«s1212.15», "", none⟩], quote := "“Part” means the Honey Packers and" },
+        { kind := .definition, who := "subpart", what := "Order", refs := [⟨UsLaw.Cfr.T7.«s1212.15», "", none⟩], quote := "Order shall be a “subpart” of" }] }],
+    worded := [none] }
+
+noncomputable def c_s1212_17 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1212.17»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1212.17», "", none⟩, rules := [{ kind := .definition, who := "Person", what := "individual, group, partnership, corporation, association, cooperative, or other entity", quote := "“Person” means any individual, group of" }] }],
+    worded := [none] }
+
+noncomputable def c_s1212_18 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1212.18»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1212.18», "", none⟩, rules := [{ kind := .definition, who := "Plans and programs", what := "research, promotion, and information programs established pursuant to Order", quote := "“Plans and programs” mean those research" }] }],
+    worded := [none] }
+
+noncomputable def c_s1212_19 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1212.19»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1212.19», "", none⟩, rules := [{ kind := .definition, who := "Producer", what := "person engaged in honey production and sale meeting specified conditions", quote := "“Producer” means any person who" }] }],
+    worded := [none] }
+
+noncomputable def c_s1212_2 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1212.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1212.2», "", none⟩, rules := [{ kind := .definition, who := "Board or National Honey Board", what := "administrative body established pursuant to § 1212.40", refs := [⟨UsLaw.Cfr.T7.«s1212.40», "", none⟩], quote := "“Board” or “National Honey Board” means" }] }],
+    worded := [none] }
+
+noncomputable def c_s1212_20 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1212.20»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1212.20», "", none⟩, rules := [{ kind := .definition, who := "Promotion", what := "action presenting favorable image for honey or honey products", quote := "“Promotion” means any action, including" }] }],
+    worded := [none] }
+
+noncomputable def c_s1212_21 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s1212.21»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s1212.21», "", none⟩, rules := [{ kind := .definition, who := "Qualified national organization representing first handler interests", what := "organization certified by Secretary to nominate first handler Board members", refs := [⟨UsLaw.Cfr.T7.«s1212.42», "", none⟩], quote := "“Qualified national organization representing first handler" }] }],
+    worded := [none] }
+
+noncomputable def all : List Coverage := [c_s1209_35, c_s1209_36, c_s1209_37, c_s1209_38, c_s1209_39, c_s1209_4, c_s1209_40, c_s1209_5, c_s1209_50, c_s1209_51, c_s1209_52, c_s1209_53, c_s1209_6, c_s1209_60, c_s1209_61, c_s1209_62, c_s1209_7, c_s1209_70, c_s1209_71, c_s1209_72, c_s1209_73, c_s1209_74, c_s1209_75, c_s1209_76, c_s1209_77, c_s1209_8, c_s1209_9, c_s1210_301, c_s1210_302, c_s1210_303, c_s1210_304, c_s1210_305, c_s1210_306, c_s1210_307, c_s1210_308, c_s1210_309, c_s1210_310, c_s1210_311, c_s1210_312, c_s1210_313, c_s1210_314, c_s1210_315, c_s1210_320, c_s1210_321, c_s1210_322, c_s1210_323, c_s1210_324, c_s1210_325, c_s1210_326, c_s1210_327, c_s1210_328, c_s1210_330, c_s1210_331, c_s1210_340, c_s1210_341, c_s1210_342, c_s1210_344, c_s1210_350, c_s1210_351, c_s1210_352, c_s1210_360, c_s1210_361, c_s1210_362, c_s1210_363, c_s1210_364, c_s1210_365, c_s1210_366, c_s1210_367, c_s1210_400, c_s1210_401, c_s1210_402, c_s1210_403, c_s1210_404, c_s1210_405, c_s1210_500, c_s1210_501, c_s1210_502, c_s1210_504, c_s1210_505, c_s1210_515, c_s1210_516, c_s1210_517, c_s1210_518, c_s1210_519, c_s1210_520, c_s1210_521, c_s1210_530, c_s1210_531, c_s1210_532, c_s1210_540, c_s1210_600, c_s1210_601, c_s1210_602, c_s1210_603, c_s1210_604, c_s1210_605, c_s1210_606, c_s1210_607, c_s1212_1, c_s1212_10, c_s1212_100, c_s1212_101, c_s1212_102, c_s1212_103, c_s1212_104, c_s1212_105, c_s1212_106, c_s1212_107, c_s1212_108, c_s1212_11, c_s1212_13, c_s1212_14, c_s1212_15, c_s1212_16, c_s1212_17, c_s1212_18, c_s1212_19, c_s1212_2, c_s1212_20, c_s1212_21]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s1260_143, c_s1260_144, c_s1260_145, c_s1260_146, c_s1260_147, c_s1260_148, c_s1260_149, c_s1260_150, c_s1260_151, c_s1260_161, c_s1260_162, c_s1260_163, c_s1260_164, c_s1260_165, c_s1260_166, c_s1260_167, c_s1260_168, c_s1260_169, c_s1260_172, c_s1260_175, c_s1260_176, c_s1260_181, c_s1260_201, c_s1260_202, c_s1260_203, c_s1260_211, c_s1260_212, c_s1260_213, c_s1260_214, c_s1260_215, c_s1260_216, c_s1260_217, c_s1260_301, c_s1260_302, c_s1260_310, c_s1260_311, c_s1260_312, c_s1260_313, c_s1260_314, c_s1260_315, c_s1260_316, c_s1260_500, c_s1260_510, c_s1260_520, c_s1260_530, c_s1260_540, c_s1260_550, c_s1260_560, c_s1260_570, c_s1260_610, c_s1260_620, c_s1260_630, c_s1260_640, c_s1280_101, c_s1280_201, c_s1280_202].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s1280_203, c_s1280_204, c_s1280_205, c_s1280_206, c_s1280_207, c_s1280_208, c_s1280_209, c_s1280_210, c_s1280_211, c_s1280_212, c_s1280_213, c_s1280_217, c_s1280_218, c_s1280_219, c_s1280_220, c_s1280_221, c_s1280_222, c_s1280_223, c_s1280_224, c_s1280_225, c_s1280_226, c_s1280_227, c_s1280_228, c_s1280_229, c_s1280_230, c_s1280_231, c_s1280_232, c_s1280_233, c_s1280_234, c_s1280_235, c_s1280_236, c_s1280_237, c_s1280_238, c_s1280_401, c_s1280_402, c_s1280_404, c_s1280_405, c_s1280_406, c_s1280_601, c_s1280_602, c_s1280_603, c_s1280_604, c_s1280_605, c_s1280_606, c_s1280_607, c_s1280_608, c_s1280_609, c_s1280_610, c_s1280_611, c_s1280_612, c_s1280_613, c_s1280_620, c_s1280_621, c_s1280_622, c_s1280_623, c_s1280_624, c_s1280_625, c_s1280_626, c_s1280_627, c_s1280_628, c_s1280_629, c_s1280_630, c_s1280_631, c_s1280_632].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s1209_35, c_s1209_36, c_s1209_37, c_s1209_38, c_s1209_39, c_s1209_4, c_s1209_40, c_s1209_5, c_s1209_50, c_s1209_51, c_s1209_52, c_s1209_53, c_s1209_6, c_s1209_60, c_s1209_61, c_s1209_62, c_s1209_7, c_s1209_70, c_s1209_71, c_s1209_72, c_s1209_73, c_s1209_74, c_s1209_75, c_s1209_76, c_s1209_77, c_s1209_8, c_s1209_9, c_s1210_301, c_s1210_302, c_s1210_303, c_s1210_304, c_s1210_305, c_s1210_306, c_s1210_307, c_s1210_308, c_s1210_309, c_s1210_310, c_s1210_311, c_s1210_312, c_s1210_313, c_s1210_314, c_s1210_315, c_s1210_320, c_s1210_321, c_s1210_322, c_s1210_323, c_s1210_324, c_s1210_325, c_s1210_326, c_s1210_327, c_s1210_328, c_s1210_330, c_s1210_331, c_s1210_340, c_s1210_341, c_s1210_342, c_s1210_344, c_s1210_350, c_s1210_351, c_s1210_352, c_s1210_360, c_s1210_361, c_s1210_362, c_s1210_363, c_s1210_364, c_s1210_365, c_s1210_366, c_s1210_367, c_s1210_400, c_s1210_401, c_s1210_402, c_s1210_403, c_s1210_404].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s1210_405, c_s1210_500, c_s1210_501, c_s1210_502, c_s1210_504, c_s1210_505, c_s1210_515, c_s1210_516, c_s1210_517, c_s1210_518, c_s1210_519, c_s1210_520, c_s1210_521, c_s1210_530, c_s1210_531, c_s1210_532, c_s1210_540, c_s1210_600, c_s1210_601, c_s1210_602, c_s1210_603, c_s1210_604, c_s1210_605, c_s1210_606, c_s1210_607, c_s1212_1, c_s1212_10, c_s1212_100, c_s1212_101, c_s1212_102, c_s1212_103, c_s1212_104, c_s1212_105, c_s1212_106, c_s1212_107, c_s1212_108, c_s1212_11, c_s1212_13, c_s1212_14, c_s1212_15, c_s1212_16, c_s1212_17, c_s1212_18, c_s1212_19, c_s1212_2, c_s1212_20, c_s1212_21].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T7.N79

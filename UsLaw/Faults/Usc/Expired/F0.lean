@@ -14,8 +14,8 @@ import UsLaw.Usc.T10.S7
 import UsLaw.Usc.T10.S8
 import UsLaw.Usc.T10.S9
 import UsLaw.Usc.T11.S0
+import UsLaw.Usc.T12.S0
 import UsLaw.Usc.T12.S1
-import UsLaw.Usc.T12.S2
 
 namespace UsLaw.Faults.Usc.Expired.F0
 open UsLaw

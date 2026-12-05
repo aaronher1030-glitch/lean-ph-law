@@ -1,1371 +1,1227 @@
 import UsLaw.Kernel.Norm
+import UsLaw.Usc.T2.S2
 import UsLaw.Usc.T2.S3
-import UsLaw.Usc.T2.S5
-import UsLaw.Usc.T34.S0
-import UsLaw.Usc.T40.S0
 import UsLaw.Usc.T5.S1
-import UsLaw.Usc.T5.S2
 
 namespace UsLaw.Rules.Usc.T2.N4
 open UsLaw
 
-noncomputable def c_s1817a : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1817a»,
+noncomputable def c_s24 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s24»,
     items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1817a», "a", some 0⟩, rules := [{ kind := .power, who := "Architect of the Capitol", what := "dispose of surplus or obsolete personal property", quote := "dispose of surplus or obsolete personal property" },
-        { kind := .effect, who := "sale proceeds", what := "credited to operations funds for two fiscal years", quote := "credited to funds available for the operations" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1817a», "b", some 1⟩, rules := [{ kind := .effect, who := "this section", what := "applies to fiscal year 2010 forward", when := "fiscal year 2010 forward", quote := "apply with respect to fiscal year 2010" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1818 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1818»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1818», "", none⟩, rules := [{ kind := .power, who := "Architect of the Capitol", what := "lease storage space beyond Capitol Grounds with approval", quote := "secure, through rental, lease, or other" }] }],
+      { loc := ⟨UsLaw.Usc.T2.«s24», "", none⟩, rules := [{ kind := .power, who := "Secretary and assistant secretary of Senate", what := "administer required oaths or affirmations to Senate officers and witnesses", quote := "shall, respectively, have power to" }] }],
     worded := [none] }
 
-noncomputable def c_s1819 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1819»,
+noncomputable def c_s25 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s25»,
     items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1819», "a", some 0⟩, rules := [{ kind := .power, who := "Architect of the Capitol", what := "acquire backup facilities for legislative branch offices", quote := "acquire (through purchase, lease, or otherwise)" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1819», "b", some 1⟩, rules := [{ kind := .effect, who := "acquisition", what := "subject to approval of specified congressional entities", refs := [⟨UsLaw.Usc.T2.«s1819», "a", some 0⟩, ⟨UsLaw.Usc.T2.«s1819», "b/1", some 2⟩, ⟨UsLaw.Usc.T2.«s1819», "b/2", some 3⟩, ⟨UsLaw.Usc.T2.«s1819», "b/3", some 4⟩], quote := "subject to the approval of" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1819», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1819», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1819», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1819», "c", some 5⟩, rules := [{ kind := .effect, who := "building or facility", what := "becomes part of Capitol Grounds subject to specified statutes", refs := [⟨UsLaw.Usc.T2.«s1819», "a", some 0⟩], quote := "shall be a part of the United" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1819», "d", some 6⟩, rules := [{ kind := .power, who := "Architect of the Capitol", what := "lease excess purchased facility space with approval", refs := [⟨UsLaw.Usc.T2.«s1819», "a", some 0⟩, ⟨UsLaw.Usc.T2.«s1819», "b", some 1⟩], quote := "enter into or assume a lease with" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1819», "e", some 7⟩, rules := [{ kind := .effect, who := "this section", what := "applies to fiscal year 2002 forward", when := "fiscal year 2002 forward", quote := "apply with respect to fiscal year 2002" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+      { loc := ⟨UsLaw.Usc.T2.«s25», "", none⟩, rules := [{ kind := .duty, who := "any House Member", what := "administer oath to Speaker at first session after general election", when := "first session of Congress after general election", quote := "oath of office shall be" },
+        { kind := .duty, who := "Speaker of House", what := "administer oath to Members, Delegates, Clerk before business, and later arrivals", when := "previous to entering on other business", quote := "by the Speaker to all" },
+        { kind := .duty, who := "Clerk of House", what := "print oaths and furnish two copies to each Member and Delegate", quote := "Clerk of the House of" },
+        { kind := .duty, who := "Member or Delegate", what := "subscribe in person and deliver two oath copies to Clerk", quote := "which shall be subscribed in" },
+        { kind := .duty, who := "Clerk of House", what := "file one oath copy in records and one in Journal/Record", quote := "one to be filed in" },
+        { kind := .effect, who := "signed or certified oath copies", what := "admissible in evidence and conclusive proof of taking oath", quote := "shall be admissible in evidence" }] }],
+    worded := [none] }
 
-noncomputable def c_s1820 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1820»,
+noncomputable def c_s25a : Coverage :=
+  { sec := UsLaw.Usc.T2.«s25a»,
     items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1820», "a", some 0⟩, rules := [{ kind := .power, who := "Architect of the Capitol", what := "acquire real property for Capitol Police with approvals", quote := "acquire (through purchase, lease, transfer from" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1820», "b", some 1⟩, rules := [{ kind := .effect, who := "real property", what := "becomes part of Capitol Grounds subject to specified statutes", refs := [⟨UsLaw.Usc.T2.«s1820», "a", some 0⟩], quote := "shall be a part of the United" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1820», "c", some 2⟩, rules := [{ kind := .effect, who := "this section", what := "applies to fiscal year 2002 forward", when := "fiscal year 2002 forward", quote := "apply with respect to fiscal year 2002" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Usc.T2.«s25a», "a", some 0⟩, rules := [{ kind := .establishment, who := "people of District of Columbia", what := "Delegate to the House of Representatives from the District of Columbia", quote := "represented in the House of" },
+        { kind := .right, who := "Delegate from District of Columbia", what := "seat in House with debate right and Article I privileges", quote := "shall have a seat in" },
+        { kind := .prohibition, who := "Delegate from District of Columbia", what := "vote in House of Representatives", quote := "but not of voting," }] },
+      { loc := ⟨UsLaw.Usc.T2.«s25a», "b", some 1⟩, rules := [{ kind := .effect, who := "Delegate from District of Columbia", what := "forfeit office upon failure to maintain subsection qualifications", refs := [⟨UsLaw.Usc.T2.«s25a», "b/1", some 2⟩, ⟨UsLaw.Usc.T2.«s25a», "b/2", some 3⟩, ⟨UsLaw.Usc.T2.«s25a», "b/3", some 4⟩, ⟨UsLaw.Usc.T2.«s25a», "b/4", some 5⟩], quote := "forfeit his office upon failure" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s25a», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "individual", what := "hold Delegate office unless qualified DC elector on election date", refs := [⟨UsLaw.Usc.T2.«s25a», "b", some 1⟩], quote := "qualified elector (as that term" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s25a», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "individual", what := "hold Delegate office unless at least twenty-five on election date", refs := [⟨UsLaw.Usc.T2.«s25a», "b", some 1⟩], quote := "at least twenty-five years of" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s25a», "b/3", some 4⟩, rules := [{ kind := .prohibition, who := "individual", what := "hold Delegate office if holding other paid public office", refs := [⟨UsLaw.Usc.T2.«s25a», "b", some 1⟩], quote := "holds no other paid public" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s25a», "b/4", some 5⟩, rules := [{ kind := .prohibition, who := "individual", what := "hold Delegate office unless continuous 3-year DC resident before election", refs := [⟨UsLaw.Usc.T2.«s25a», "b", some 1⟩], quote := "resided in the District of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s1821 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1821»,
+noncomputable def c_s26 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s26»,
     items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1821», "a", some 0⟩, rules := [{ kind := .power, who := "Architect of the Capitol", what := "use simplified purchase procedures up to $250,000", amt := "<= $250,000", quote := "utilize special simplified procedures for purchases" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1821», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Architect of the Capitol purchases", what := "referenced $25,000 threshold increased to $100,000", amt := "$100,000", quote := "were a reference to “$100,000”" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1821», "a/2", some 2⟩, rules := [{ kind := .power, who := "Architect of the Capitol", what := "procure security project services and construction efficiently", quote := "procure services, equipment, and construction for" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1821», "b", some 3⟩, rules := [{ kind := .effect, who := "this section", what := "applies to fiscal year 2003 forward", when := "fiscal year 2003 forward", quote := "apply to fiscal year 2003 and" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Usc.T2.«s26», "", none⟩, rules := [{ kind := .duty, who := "Clerk of preceding House", what := "prepare roll of regularly elected Representatives-elect", when := "before first meeting of each Congress", quote := "Clerk of the next preceding" },
+        { kind := .duty, who := "Sergeant at Arms of preceding House", what := "prepare roll if Clerk vacant, absent, or unable", cond := ["vacancy in Clerk office, absence, or inability"], quote := "duties shall devolve on the" }] }],
+    worded := [none] }
 
-noncomputable def c_s1822 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1822»,
+noncomputable def c_s27 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s27»,
     items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1822», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1822», "a/1", some 1⟩, rules := [{ kind := .appropriation, who := "Architect of the Capitol", what := "funds available for leasing authorized space beyond grounds", refs := [⟨UsLaw.Usc.T2.«s1822», "b", some 3⟩], quote := "for the leasing of space in areas" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1822», "a/2", some 2⟩, rules := [{ kind := .appropriation, who := "Architect of the Capitol", what := "funds available for expenses incidental to space leasing", refs := [⟨UsLaw.Usc.T2.«s1822», "a/1", some 1⟩], quote := "incur any necessary expense in connection" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1822», "b", some 3⟩, rules := [{ kind := .power, who := "Architect of the Capitol", what := "lease space after notice to and approval by committees", refs := [⟨UsLaw.Usc.T2.«s1822», "a/1", some 1⟩, ⟨UsLaw.Usc.T2.«s1822», "b/1", some 4⟩, ⟨UsLaw.Usc.T2.«s1822», "b/2", some 5⟩, ⟨UsLaw.Usc.T2.«s1822», "b/3", some 6⟩], quote := "lease space under subsection (a) upon" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1822», "b/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1822», "b/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1822», "b/3", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1822», "c", some 7⟩, rules := [{ kind := .effect, who := "this section", what := "applies to fiscal year 2004 forward", when := "fiscal year 2004 forward", quote := "apply with respect to fiscal year 2004" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+      { loc := ⟨UsLaw.Usc.T2.«s27», "", none⟩, rules := [{ kind := .power, who := "President", what := "convene Congress at another place by proclamation", when := "hazardous to lives or health at seat of Government", quote := "authorized, by proclamation, to convene" }] }],
+    worded := [none] }
 
-noncomputable def c_s1823 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1823»,
+noncomputable def c_s271 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s271»,
     items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1823», "1", some 0⟩, rules := [{ kind := .power, who := "Architect of the Capitol", what := "acquire real property for Senate Sergeant at Arms", cond := ["1/A", "1/B"], quote := "acquire (through purchase, lease, transfer from" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1823», "1/A", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1823», "1/B", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1823», "2", some 3⟩, rules := [{ kind := .power, who := "Secretary of the Senate", what := "transfer funds to Architect for acquired property", quote := "transfer funds for the acquisition or maintenance" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1823», "3", some 4⟩, rules := [{ kind := .effect, who := "this section", what := "applies to fiscal year 2007 forward", when := "fiscal year 2007 forward", quote := "apply with respect to fiscal year 2007" }] }],
+      { loc := ⟨UsLaw.Usc.T2.«s271», "", none⟩, rules := [{ kind := .establishment, who := "Office of the Legislative Counsel", what := "office in Senate under direction of Legislative Counsel of Senate", scope := "Senate", quote := "There shall be in the Senate" }] }],
+    worded := [none] }
+
+noncomputable def c_s272 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s272»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s272», "", none⟩, rules := [{ kind := .duty, who := "President pro tempore of Senate", what := "appoint Legislative Counsel solely on fitness without political affiliation", quote := "Legislative Counsel shall be appointed by" }] }],
+    worded := [none] }
+
+noncomputable def c_s273 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s273»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s273», "", none⟩, rules := [{ kind := .effect, who := "Legislative Counsel of Senate", what := "annual rate of compensation of $40,000", amt := "$40,000 per year", quote := "paid at an annual rate of" }] }],
+    worded := [none] }
+
+noncomputable def c_s274 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s274»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s274», "", none⟩, rules := [{ kind := .power, who := "Legislative Counsel of Senate", what := "employ staff and purchase supplies with President pro tempore approval", quote := "Legislative Counsel shall, subject to the" }] }],
+    worded := [none] }
+
+noncomputable def c_s275 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s275»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s275», "", none⟩, rules := [{ kind := .duty, who := "Office of the Legislative Counsel of Senate", what := "aid in drafting public bills and resolutions for Senate committees", quote := "Office of the Legislative Counsel shall" },
+        { kind := .power, who := "Senate Committee on Rules and Administration", what := "determine drafting request preference and approve Office rules and regulations", quote := "Committee on Rules and Administration of" },
+        { kind := .power, who := "Legislative Counsel of Senate", what := "prescribe rules and regulations for conduct of work of Office", quote := "Legislative Counsel shall, from time" }] }],
+    worded := [none] }
+
+noncomputable def c_s276 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s276»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s276», "", none⟩, rules := [{ kind := .duty, who := "Secretary of the Senate", what := "disburse all appropriations for Senate Office of Legislative Counsel", quote := "All appropriations for the Office of" }] }],
+    worded := [none] }
+
+noncomputable def c_s276a : Coverage :=
+  { sec := UsLaw.Usc.T2.«s276a»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s276a», "", none⟩, rules := [{ kind := .power, who := "Legislative Counsel of Senate", what := "make necessary expenditures with approval of President pro tempore", quote := "With the approval of the President" }] }],
+    worded := [none] }
+
+noncomputable def c_s276b : Coverage :=
+  { sec := UsLaw.Usc.T2.«s276b»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s276b», "", none⟩, rules := [{ kind := .effect, who := "Legislative Counsel of Senate", what := "travel funds subject to Rules and Administration contingent fund regulations", quote := "Funds expended by the Legislative Counsel" }] }],
+    worded := [none] }
+
+noncomputable def c_s28 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s28»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s28», "a", some 0⟩, rules := [{ kind := .duty, who := "Parliamentarian of the House of Representatives", what := "commence compilation and preparation of parliamentary precedents", when := "fifth fiscal year and every five years thereafter", quote := "shall commence the compilation and preparation" },
+        { kind := .duty, who := "Parliamentarian of the House of Representatives", what := "complete compilation by close of following fiscal year", quote := "shall be completed by the close" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s28», "b", some 1⟩, rules := [{ kind := .power, who := "Parliamentarian of the House of Representatives", what := "determine page size, type, and format of compilation", quote := "as the Parliamentarian may determine" },
+        { kind := .effect, who := "compilation", what := "be printed in numbers and distribution provided by law", quote := "shall be printed in such numbers" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s28», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s28», "c/1", some 3⟩, rules := [{ kind := .power, who := "Parliamentarian of the House of Representatives", what := "appoint personnel and fix pay with Speaker approval", quote := "appoint (as employees of the House" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s28», "c/2", some 4⟩, rules := [{ kind := .power, who := "Parliamentarian of the House of Representatives", what := "utilize services of Library of Congress and GPO personnel", quote := "utilize the services of personnel of" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s1823a : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1823a»,
+noncomputable def c_s281 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s281»,
     items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1823a», "a", some 0⟩, rules := [{ kind := .power, who := "Architect of the Capitol", what := "acquire real property by lease for Library of Congress", cond := ["a/1", "a/2"], scope := "State or District of Columbia", refs := [⟨UsLaw.Usc.T2.«s1823a», "a/1", some 1⟩, ⟨UsLaw.Usc.T2.«s1823a», "a/2", some 2⟩], quote := "may acquire real property by lease" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1823a», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "Architect of the Capitol and Librarian of Congress", what := "submit joint request to lease property to specified committees", quote := "submit a joint request for the Architect" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1823a», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "specified congressional committees", what := "approve joint request to lease property", quote := "each approve the request" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1823a», "b", some 3⟩, rules := [{ kind := .power, who := "Architect of the Capitol and Librarian of Congress", what := "transfer appropriations or funds between themselves", cond := ["approved by specified committees"], quote := "may transfer between themselves appropriations or" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1823a», "c", some 4⟩, rules := [{ kind := .prohibition, who := "Architect of the Capitol", what := "enter into obligations in advance or excess of appropriations", quote := "No obligation entered into pursuant to" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1823a», "d", some 5⟩, rules := [{ kind := .effect, who := "/us/usc/t2/s1823a", what := "applies to fiscal year 2009 and succeeding fiscal years", when := "fiscal year 2009 and succeeding", quote := "shall apply with respect to fiscal year 2009" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s1824 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1824»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1824», "a", some 0⟩, rules := [{ kind := .duty, who := "Architect of the Capitol", what := "include energy and environmental measures in Capitol Complex Master Plan", quote := "shall include energy efficiency and conservation measures" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1824», "b", some 1⟩, rules := [{ kind := .duty, who := "Architect of the Capitol", what := "submit master plan energy and environmental measures report", when := "not later than 6 months after December 19, 2007", refs := [⟨UsLaw.Usc.T2.«s1824», "a", some 0⟩], quote := "shall submit to the Committee on Transportation" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1824a : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1824a»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1824a», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1824a», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Architect of the Capitol", what := "establish recyclable materials collection and sale program", refs := [⟨UsLaw.Usc.T40.«stI», "ch5/schIII", some 11⟩], quote := "shall establish a program for the collection" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1824a», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "materials subject to other programs", what := "program does not apply to materials collected under other programs", refs := [⟨UsLaw.Usc.T2.«s1824a», "a/2/A", some 3⟩, ⟨UsLaw.Usc.T2.«s1824a», "a/2/B", some 4⟩, ⟨UsLaw.Usc.T2.«s1824a», "a/2/C", some 5⟩, ⟨UsLaw.Usc.T2.«s1824a», "a/2/D", some 6⟩], quote := "shall not apply with respect to any materials" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1824a», "a/2/A", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1824a», "a/2/B", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1824a», "a/2/C", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1824a», "a/2/D", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1824a», "b", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1824a», "b/1", some 8⟩, rules := [{ kind := .establishment, who := "Treasury", what := "revolving fund for Office of the Architect of the Capitol", refs := [⟨UsLaw.Usc.T2.«s1824a», "b/1/A", some 9⟩, ⟨UsLaw.Usc.T2.«s1824a», "b/1/B", some 10⟩], quote := "There is established in the Treasury a revolving fund" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1824a», "b/1/A", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1824a», "b/1/B", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1824a», "b/2", some 11⟩, rules := [{ kind := .right, who := "Architect of the Capitol", what := "use revolving fund amounts without fiscal year limitation", cond := ["prior notice provided to Appropriations Committees"], refs := [⟨UsLaw.Usc.T2.«s1824a», "b/1", some 8⟩, ⟨UsLaw.Usc.T2.«s1824a», "b/2/A", some 12⟩, ⟨UsLaw.Usc.T2.«s1824a», "b/2/B", some 13⟩, ⟨UsLaw.Usc.T2.«s1824a», "b/2/C", some 14⟩], quote := "shall be available without fiscal year limitation" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1824a», "b/2/A", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1824a», "b/2/B", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1824a», "b/2/C", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1824a», "c", some 15⟩, rules := [{ kind := .effect, who := "/us/usc/t2/s1824a", what := "applies to fiscal year 2009 and succeeding fiscal years", when := "fiscal year 2009 and thereafter", quote := "shall apply with respect to fiscal year 2009" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s1826 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1826»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1826», "a", some 0⟩, rules := [{ kind := .power, who := "Architect of the Capitol", what := "grant easements for rights-of-way over lands under jurisdiction", quote := "may grant, upon such terms as the Architect" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1826», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Architect of the Capitol", what := "include more land in easement than necessary", quote := "No easement granted under this section may include" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1826», "c", some 2⟩, rules := [{ kind := .establishment, who := "Treasury", what := "easement account for the Architect of the Capitol", quote := "There is established in the Treasury an easement" },
-        { kind := .duty, who := "Architect of the Capitol", what := "deposit all easement proceeds into easement account", quote := "shall deposit in the account all proceeds received" },
-        { kind := .appropriation, who := "Architect of the Capitol", what := "proceeds available in amounts and purposes provided in appropriations acts", quote := "proceeds deposited in that account shall be available" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1826», "d", some 3⟩, rules := [{ kind := .permission, who := "Architect of the Capitol", what := "accept in-kind consideration for granted easements", refs := [⟨UsLaw.Usc.T2.«s1826», "f", some 8⟩], quote := "may accept in-kind consideration instead of" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1826», "e", some 4⟩, rules := [{ kind := .power, who := "Architect of the Capitol", what := "terminate all or part of granted easement", refs := [⟨UsLaw.Usc.T2.«s1826», "e/1", some 5⟩, ⟨UsLaw.Usc.T2.«s1826», "e/2", some 6⟩, ⟨UsLaw.Usc.T2.«s1826», "e/3", some 7⟩], quote := "may terminate all or part of any easement" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1826», "e/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1826», "e/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1826», "e/3", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1826», "f", some 8⟩, rules := [{ kind := .power, who := "Architect of the Capitol", what := "grant easement upon written notice and approval by designated authorities", refs := [⟨UsLaw.Usc.T2.«s1826», "a", some 0⟩, ⟨UsLaw.Usc.T2.«s1826», "f/1", some 9⟩, ⟨UsLaw.Usc.T2.«s1826», "f/2", some 10⟩, ⟨UsLaw.Usc.T2.«s1826», "f/3", some 11⟩], quote := "may grant an easement for rights-of-way under subsection (a)" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1826», "f/1", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1826», "f/2", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1826», "f/3", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1826», "g", some 12⟩, rules := [{ kind := .effect, who := "/us/usc/t2/s1826", what := "applies to fiscal year 2008 and succeeding fiscal years", when := "fiscal year 2008 and thereafter", quote := "shall apply to fiscal year 2008 and each" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s1827 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1827»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1827», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1827», "a/1", some 1⟩, rules := [{ kind := .permission, who := "Architect of the Capitol", what := "accept comfort contributions to support on-duty employees during emergency", when := "during declared emergency involving safety or property", quote := "may accept contributions of comfort and other incidental" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1827», "a/2", some 2⟩, rules := [{ kind := .power, who := "Architect of the Capitol", what := "incur obligations and make expenditures for emergency support", when := "during declared emergency involving safety or property", quote := "may incur obligations and make expenditures out of" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1827», "b", some 3⟩, rules := [{ kind := .effect, who := "/us/usc/t2/s1827", what := "applies to fiscal year 2010 and succeeding fiscal years", when := "fiscal year 2010 and succeeding", quote := "This section shall apply with respect to fiscal" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s1828 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1828»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1828», "", none⟩, rules := [{ kind := .power, who := "Architect of the Capitol", what := "enter into cooperative agreements to support Capitol Grounds and Arboretum", cond := ["approved by Senate and House Appropriations Committees"], when := "this fiscal year and thereafter", quote := "may enter into cooperative agreements with entities" },
-        { kind := .permission, who := "Architect of the Capitol", what := "engage in plant material exchanges with specified entities", when := "this fiscal year and thereafter", quote := "may engage in plant material exchanges between" }] }],
+      { loc := ⟨UsLaw.Usc.T2.«s281», "", none⟩, rules := [{ kind := .establishment, who := "Office of the Legislative Counsel", what := "office in House of Representatives", scope := "House of Representatives", quote := "There is established in the House" }] }],
     worded := [none] }
 
-noncomputable def c_s1831 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1831»,
+noncomputable def c_s281a : Coverage :=
+  { sec := UsLaw.Usc.T2.«s281a»,
     items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1831», "a", some 0⟩, rules := [{ kind := .other, who := "/us/usc/t2/s1831", what := "cited as Architect of the Capitol Human Resources Act", quote := "may be cited as the “Architect of" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1831», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1831», "b/1", some 2⟩, rules := [{ kind := .purpose, who := "Congress", what := "findings regarding human resources management programs", quote := "Congress finds that the Office of the Architect" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1831», "b/2", some 3⟩, rules := [{ kind := .purpose, who := "Congress", what := "require personnel management system incorporating modern principles", quote := "It is the purpose of this section to" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1831», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1831», "c/1", some 5⟩, rules := [{ kind := .duty, who := "Architect of the Capitol", what := "establish and maintain a personnel management system", quote := "shall establish and maintain a personnel management system" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1831», "c/2", some 6⟩, rules := [{ kind := .duty, who := "Architect of the Capitol", what := "incorporate specified minimum requirements into personnel management system", refs := [⟨UsLaw.Usc.T2.«s1831», "c/2/A", some 7⟩, ⟨UsLaw.Usc.T2.«s1831», "c/2/B", some 8⟩, ⟨UsLaw.Usc.T2.«s1831», "c/2/C", some 9⟩, ⟨UsLaw.Usc.T2.«s1831», "c/2/D", some 10⟩, ⟨UsLaw.Usc.T2.«s1831», "c/2/E", some 11⟩, ⟨UsLaw.Usc.T2.«s1831», "c/2/F", some 12⟩, ⟨UsLaw.Usc.T2.«s1831», "c/2/G", some 13⟩, ⟨UsLaw.Usc.T2.«s1831», "c/2/H", some 14⟩], quote := "system shall at a minimum include the following" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1831», "c/2/A", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1831», "c/2/B", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1831», "c/2/C", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1831», "c/2/D", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1831», "c/2/E", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1831», "c/2/F", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1831», "c/2/G", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1831», "c/2/H", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1831», "d", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1831», "d/1", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1831», "d/1/A", some 17⟩, rules := [{ kind := .duty, who := "Architect of the Capitol", what := "develop plan for personnel management system achieving subsection c", refs := [⟨UsLaw.Usc.T2.«s1831», "c", some 4⟩], quote := "develop a plan for the establishment and" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1831», "d/1/B", some 18⟩, rules := [{ kind := .duty, who := "Architect of the Capitol", what := "submit personnel management system plan to specified congressional entities", when := "not later than 12 months after July 22, 1994", quote := "submit the plan to the Speaker of" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1831», "d/1/C", some 19⟩, rules := [{ kind := .duty, who := "Architect of the Capitol", what := "implement personnel management system plan", when := "not later than 90 days after plan submitted", refs := [⟨UsLaw.Usc.T2.«s1831», "d/1/B", some 18⟩], quote := "implement the plan not later than 90" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1831», "d/2", some 20⟩, rules := [{ kind := .duty, who := "Architect of the Capitol", what := "develop system of oversight and evaluation for personnel management system", refs := [⟨UsLaw.Usc.T2.«s1831», "c", some 4⟩], quote := "develop a system of oversight and evaluation" },
-        { kind := .duty, who := "Architect of the Capitol", what := "report evaluation results annually to specified congressional leadership", when := "annually", quote := "shall report to the Speaker of the House" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1831», "d/3", some 21⟩, rules := [{ kind := .effect, who := "/us/usc/t2/s1831", what := "does not alter or supersede other applicable laws", exc := ["expressly provided in section"], quote := "Nothing in this section shall be construed to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
-
-noncomputable def c_s1832 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1832»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1832», "", none⟩, rules := [{ kind := .power, who := "Architect of the Capitol", what := "assign or reassign personnel to buildings, facilities, grounds, or projects", when := "on and after October 12, 1979", quote := "is authorized on and after October 12, 1979" },
-        { kind := .prohibition, who := "Architect of the Capitol", what := "augment or decrease appropriations via assignment or reassignment of personnel", quote := "No assignment or reassignment of personnel by" }] }],
+      { loc := ⟨UsLaw.Usc.T2.«s281a», "", none⟩, rules := [{ kind := .purpose, who := "Office of Legislative Counsel of House", what := "advise and assist House, committees, and Members in legislative policies", quote := "The purpose of the Office shall" },
+        { kind := .duty, who := "Office of Legislative Counsel of House", what := "maintain policy impartiality and not advocate legislation unless requested", quote := "Office shall maintain impartiality as to" },
+        { kind := .duty, who := "Office of Legislative Counsel of House", what := "maintain attorney-client relationship for communications with Members or committees", quote := "Office shall maintain the attorney-client relationship" }] }],
     worded := [none] }
 
-noncomputable def c_s1833 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1833»,
+noncomputable def c_s281b : Coverage :=
+  { sec := UsLaw.Usc.T2.«s281b»,
     items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1833», "", none⟩, rules := [{ kind := .effect, who := "covered House electrical, lighting, heating, and ventilating personnel", what := "subject to orders and direction of Architect of the Capitol", quote := "shall be subject exclusively to the orders" },
-        { kind := .power, who := "Architect of the Capitol", what := "approve appointments and removals of covered House personnel", cond := ["subject to control of Speaker"], quote := "no removal or appointment shall be made except" }] }],
-    worded := [none] }
-
-noncomputable def c_s1834 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1834»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1834», "", none⟩, rules := [{ kind := .effect, who := "engineers and others heating and ventilating Senate wing", what := "subject to direction of Architect subject to Committee approval", quote := "shall be subject to the orders and in" }] }],
-    worded := [none] }
-
-noncomputable def c_s1835 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1835»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1835», "a", some 0⟩, rules := [{ kind := .power, who := "Architect of the Capitol and federal entity heads", what := "enter into joint agency agreements for detailing employees", refs := [⟨UsLaw.Usc.T2.«s1835», "a/1", some 1⟩, ⟨UsLaw.Usc.T2.«s1835», "a/2", some 2⟩], quote := "may enter into a joint agency agreement" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1835», "a/1", some 1⟩, rules := [{ kind := .permission, who := "Office of the Architect of the Capitol", what := "detail employees to department, agency, or instrumentality", quote := "employees of the Office of the Architect of the Capitol" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1835», "a/2", some 2⟩, rules := [{ kind := .permission, who := "departments, agencies, and instrumentalities", what := "detail employees to Office of the Architect of the Capitol", quote := "employees of such department, agency, or instrumentality" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1835», "b", some 3⟩, rules := [{ kind := .effect, who := "non-reimbursable detail", what := "duration limited to one year unless extension determined in public interest", amt := "1 year", quote := "duration of the detail may not exceed one" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1835», "c", some 4⟩, rules := [{ kind := .effect, who := "non-reimbursable detail", what := "detail not treated as increase or modification of recipient appropriation", quote := "shall not be treated as an increase or" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1835», "d", some 5⟩, rules := [{ kind := .effect, who := "/us/usc/t2/s1835", what := "applies to fiscal year 2019 and each succeeding fiscal year", when := "fiscal year 2019 and succeeding", quote := "shall apply with respect to fiscal year 2019" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s1841 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1841»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1841», "", none⟩, rules := [{ kind := .effect, who := "pay rate of covered employee", what := "fixed or adjusted as single per annum gross rate", refs := [⟨UsLaw.Usc.T2.«s1841», "1", some 0⟩, ⟨UsLaw.Usc.T2.«s1841», "2", some 1⟩], quote := "shall be a single per annum gross rate" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1841», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1841», "2", some 1⟩, rules := [] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s1842 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1842»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1842», "", none⟩, rules := [{ kind := .duty, who := "Architect of the Capitol", what := "convert covered employee pay rates to single per annum gross rate", quote := "shall convert, as of the effective date" }] }],
-    worded := [none] }
-
-noncomputable def c_s1843 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1843»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1843», "", none⟩, rules := [{ kind := .effect, who := "statutory provision referring to basic pay rate", what := "deemed to refer to corresponding per annum gross rate", refs := [⟨UsLaw.Usc.T2.«s1843», "1", some 0⟩, ⟨UsLaw.Usc.T2.«s1843», "1/A", some 1⟩, ⟨UsLaw.Usc.T2.«s1843», "1/B", some 2⟩, ⟨UsLaw.Usc.T2.«s1843», "1/C", some 3⟩, ⟨UsLaw.Usc.T2.«s1843», "2", some 4⟩], quote := "shall be deemed to refer, in lieu of" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1843», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1843», "1/A", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1843», "1/B", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1843», "1/C", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1843», "2", some 4⟩, rules := [] }],
+      { loc := ⟨UsLaw.Usc.T2.«s281b», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s281b», "1", some 0⟩, rules := [{ kind := .duty, who := "Office of Legislative Counsel of House", what := "assist House managers at conference and assist in conference report", cond := ["requested by House conference managers"], quote := "advise and assist the managers on" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s281b», "2", some 1⟩, rules := [{ kind := .duty, who := "Office of Legislative Counsel of House", what := "assist committee in considering and drafting legislation and reports", cond := ["requested by House or joint committee"], quote := "advise and assist the committee in" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s281b», "3", some 2⟩, rules := [{ kind := .duty, who := "Office of Legislative Counsel of House", what := "have up to two staff members attend House floor consideration", cond := ["requested by Member controlling time"], quote := "have in attendance on the floor" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s281b», "4", some 3⟩, rules := [{ kind := .duty, who := "Office of Legislative Counsel of House", what := "prepare drafts of legislation and furnish drafting advice for Member", cond := ["requested by Member", "subject to resource restrictions"], quote := "prepare drafts of legislation and to" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s281b», "5", some 4⟩, rules := [{ kind := .duty, who := "Office of Legislative Counsel of House", what := "perform legal services on behalf of House at Speaker's direction", quote := "perform on behalf of the House" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s1844 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1844»,
+noncomputable def c_s282 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s282»,
     items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1844», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1844», "1", some 0⟩, rules := [{ kind := .effect, who := "/us/usc/t2/s1841, /us/usc/t2/s1842, /us/usc/t2/s1843, /us/usc/t2/s1844, /us/usc/t2/s1845, /us/usc/t2/s1846", what := "does not limit or affect appointment or pay fixing authority", quote := "limit or otherwise affect any authority for the" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1844», "2", some 1⟩, rules := [{ kind := .effect, who := "/us/usc/t2/s1841, /us/usc/t2/s1842, /us/usc/t2/s1843, /us/usc/t2/s1844, /us/usc/t2/s1845, /us/usc/t2/s1846", what := "does not affect employment continuity or reduce pay of employees", refs := [⟨UsLaw.Usc.T2.«s1844», "1", some 0⟩], quote := "affect the continuity of employment of, or" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1844», "3", some 2⟩, rules := [{ kind := .effect, who := "/us/usc/t2/s1841, /us/usc/t2/s1842, /us/usc/t2/s1843, /us/usc/t2/s1844, /us/usc/t2/s1845, /us/usc/t2/s1846", what := "does not modify 5 U.S.C. 5504 or 6101(a)(5) for Architect", refs := [⟨UsLaw.Usc.T5.«s5504», "", none⟩, ⟨UsLaw.Usc.T5.«s6101», "a/5", some 13⟩], quote := "modify, change, supersede, or otherwise affect" }] }],
-    worded := [none, some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Usc.T2.«s282», "", none⟩, rules := [{ kind := .power, who := "Speaker of the House of Representatives", what := "appoint Legislative Counsel solely on fitness; serves at pleasure", quote := "appointed by the Speaker of the" },
+        { kind := .power, who := "Legislative Counsel of House", what := "manage, supervise, and administer Office of Legislative Counsel", quote := "management, supervision, and administration of the" }] }],
+    worded := [none] }
 
-noncomputable def c_s1845 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1845»,
+noncomputable def c_s282a : Coverage :=
+  { sec := UsLaw.Usc.T2.«s282a»,
     items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1845», "a", some 0⟩, rules := [{ kind := .effect, who := "inconsistent laws", what := "superseded to the extent of inconsistency with specified sections", refs := [⟨UsLaw.Usc.T2.«s1841», "", none⟩, ⟨UsLaw.Usc.T2.«s1842», "", none⟩, ⟨UsLaw.Usc.T2.«s1843», "", none⟩, ⟨UsLaw.Usc.T2.«s1844», "", none⟩, ⟨UsLaw.Usc.T2.«s1845», "", none⟩, ⟨UsLaw.Usc.T2.«s1846», "", none⟩], quote := "are hereby superseded to the extent of" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1845», "b", some 1⟩, rules := [{ kind := .effect, who := "/us/usc/t5/s5504, /us/usc/t5/s6101/a/5", what := "apply to House and Senate Restaurant per annum employees", refs := [⟨UsLaw.Usc.T5.«s5504», "", none⟩, ⟨UsLaw.Usc.T5.«s6101», "a/5", some 13⟩], quote := "Sections 5504 and 6101(a)(5) of title" }] }],
+      { loc := ⟨UsLaw.Usc.T2.«s282a», "a", some 0⟩, rules := [{ kind := .power, who := "Legislative Counsel of House", what := "appoint and remove employees with Speaker's approval solely on fitness", quote := "Legislative Counsel shall appoint such attorneys" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s282a», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Legislative Counsel of House", what := "designate one or more attorneys as Deputy Legislative Counsel", quote := "Legislative Counsel shall designate one or" },
+        { kind := .duty, who := "Deputy Legislative Counsel", what := "perform functions of Legislative Counsel during absence, disability, or vacancy", quote := "functions of the Legislative Counsel shall" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s282a», "b/2", some 3⟩, rules := [{ kind := .power, who := "Legislative Counsel of House", what := "delegate functions to Deputy Legislative Counsels and employees", refs := [⟨UsLaw.Usc.T2.«s282a», "a", some 0⟩], quote := "Legislative Counsel may delegate to the" }] }],
+    worded := [some 0, some 2, some 3] }
+
+noncomputable def c_s282b : Coverage :=
+  { sec := UsLaw.Usc.T2.«s282b»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s282b», "a", some 0⟩, rules := [{ kind := .effect, who := "Legislative Counsel of House", what := "gross pay equals greater of $173,900 or Speaker order rate", amt := "min $173,900 per annum", quote := "paid at a per annum gross" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s282b», "b", some 1⟩, rules := [{ kind := .power, who := "Legislative Counsel of House", what := "fix staff gross pay rates with Speaker approval within limit", quote := "Members of the staff of the" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s1846 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1846»,
+noncomputable def c_s282c : Coverage :=
+  { sec := UsLaw.Usc.T2.«s282c»,
     items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1846», "", none⟩, rules := [{ kind := .exemption, who := "covered employees under listed pay systems", what := "sections 1841 through 1846 do not apply", refs := [⟨UsLaw.Usc.T2.«s1846», "1", some 0⟩, ⟨UsLaw.Usc.T2.«s1846», "2", some 1⟩, ⟨UsLaw.Usc.T2.«s1846», "3", some 2⟩, ⟨UsLaw.Usc.T2.«s1846», "4", some 3⟩, ⟨UsLaw.Usc.T2.«s1841», "", none⟩, ⟨UsLaw.Usc.T2.«s1842», "", none⟩, ⟨UsLaw.Usc.T2.«s1843», "", none⟩, ⟨UsLaw.Usc.T2.«s1844», "", none⟩, ⟨UsLaw.Usc.T2.«s1845», "", none⟩], quote := "do not apply to any employee described" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1846», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1846», "2", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1846», "3", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1846», "4", some 3⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s1847 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1847»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1847», "", none⟩, rules := [{ kind := .power, who := "Architect of the Capitol", what := "fix basic compensation of seven specified positions at $8,200", exc := ["positions of Architect or Assistant Architect"], when := "on and after August 21, 1959", amt := "$8,200 per annum each", quote := "is authorized, without regard to chapter 51" },
-        { kind := .power, who := "Architect of the Capitol", what := "fix compensation of one Senate Office Buildings position at $8,200", when := "on and after August 21, 1959", amt := "$8,200 per annum", quote := "fix the compensation of one position under" }] }],
+      { loc := ⟨UsLaw.Usc.T2.«s282c», "", none⟩, rules := [{ kind := .power, who := "Legislative Counsel of House", what := "make necessary expenditures under policies and procedures approved by Speaker", quote := "Legislative Counsel may make such expenditures" }] }],
     worded := [none] }
 
-noncomputable def c_s1848 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1848»,
+noncomputable def c_s282d : Coverage :=
+  { sec := UsLaw.Usc.T2.«s282d»,
     items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1848», "a", some 0⟩, rules := [{ kind := .effect, who := "pay for covered positions", what := "amounts specified in appropriations Acts", refs := [⟨UsLaw.Usc.T2.«s1848», "b", some 1⟩], quote := "shall be the amounts specified for such" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1848», "b", some 1⟩, rules := [{ kind := .definition, who := "positions covered", what := "assistant position and eight positions from referenced appropriation acts", refs := [⟨UsLaw.Usc.T2.«s1848», "b/1", some 2⟩, ⟨UsLaw.Usc.T2.«s1848», "b/2", some 3⟩], quote := "positions referred to in subsection (a) are" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1848», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1848», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1848», "c", some 4⟩, rules := [{ kind := .effect, who := "pay for covered positions", what := "pay payable immediately prior to effective date subject to adjustments", refs := [⟨UsLaw.Usc.T2.«s1848», "b", some 1⟩], quote := "shall be the pay payable for such" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1848», "d", some 5⟩, rules := [{ kind := .effect, who := "/us/usc/t2/s1848", what := "applies in fiscal years after September 30, 1987", when := "pay periods after December 22, 1987", quote := "shall apply in fiscal years beginning after" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s1849 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1849»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1849», "", none⟩, rules := [{ kind := .power, who := "Architect of the Capitol", what := "fix basic pay rate for up to 32 positions", amt := "not to exceed highest SES rate", quote := "may fix the rate of basic pay" }] }],
+      { loc := ⟨UsLaw.Usc.T2.«s282d», "", none⟩, rules := [{ kind := .permission, who := "Legislative Counsel of House", what := "send official mail matter of Office as franked mail", quote := "Legislative Counsel may send the official" }] }],
     worded := [none] }
 
-noncomputable def c_s1850 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1850»,
+noncomputable def c_s282e : Coverage :=
+  { sec := UsLaw.Usc.T2.«s282e»,
     items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1850», "", none⟩, rules := [{ kind := .duty, who := "Architect of the Capitol", what := "allocate Capitol, Senate, and House registered nurse positions", when := "first pay period on or after December 27, 1974", amt := "not to exceed GS-12", quote := "shall be allocated by the Architect of" },
-        { kind := .prohibition, who := "Architect of the Capitol", what := "expend appropriated funds for non-Registered Nurse occupied nursing positions", exc := ["present incumbents of such positions"], when := "effective January 1, 1975", quote := "none of the funds appropriated to the" }] }],
+      { loc := ⟨UsLaw.Usc.T2.«s282e», "", none⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize sums necessary to carry out subchapter and increase efficiency", quote := "There are authorized to be appropriated" }] }],
     worded := [none] }
 
-noncomputable def c_s1851 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1851»,
+noncomputable def c_s285 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s285»,
     items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1851», "", none⟩, rules := [{ kind := .appropriation, who := "widow, widower, or heirs-at-law", what := "gratuity upon death of employee assigned to House duty", amt := "not exceeding Senate comparable gratuity", quote := "authorized to be paid out of the" },
-        { kind := .duty, who := "Committee on House Oversight", what := "uniform rules and regulations for death gratuity payments", quote := "shall be in accordance with uniform rules" }] }],
+      { loc := ⟨UsLaw.Usc.T2.«s285», "", none⟩, rules := [{ kind := .establishment, who := "Congress", what := "establish the Office of the Law Revision Counsel in House", quote := "There is established in the House" }] }],
     worded := [none] }
 
-noncomputable def c_s1852 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1852»,
+noncomputable def c_s285a : Coverage :=
+  { sec := UsLaw.Usc.T2.«s285a»,
     items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1852», "a", some 0⟩, rules := [{ kind := .power, who := "Architect of the Capitol", what := "enter withholding agreement with appropriate official of State", cond := ["State law provides for withholding income tax", "duty imposed generally on resident employees"], refs := [⟨UsLaw.Usc.T2.«s1852», "a/1", some 1⟩, ⟨UsLaw.Usc.T2.«s1852», "a/2", some 2⟩, ⟨UsLaw.Usc.T2.«s1852», "a/A", some 3⟩, ⟨UsLaw.Usc.T2.«s1852», "a/B", some 4⟩], quote := "is authorized, in accordance with the provisions" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1852», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1852», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1852», "a/A", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1852», "a/B", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1852», "b", some 5⟩, rules := [{ kind := .prohibition, who := "State agreement", what := "require remittances more often than once each calendar quarter", refs := [⟨UsLaw.Usc.T2.«s1852», "a", some 0⟩], quote := "shall not require the Architect to remit" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1852», "c", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1852», "c/1", some 7⟩, rules := [{ kind := .right, who := "covered employee", what := "request withholding from pay for remittance to designated State", quote := "may request the Architect to withhold sums" },
-        { kind := .procedure, who := "Architect of the Capitol", what := "withhold amounts under State law applicable generally to employers", refs := [⟨UsLaw.Usc.T2.«s1852», "c/1", some 7⟩], quote := "Amounts of withholdings shall be made in" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1852», "c/2", some 8⟩, rules := [{ kind := .prohibition, who := "covered employee", what := "have in effect more than one request at a time", quote := "may have in effect at any time" },
-        { kind := .prohibition, who := "covered employee", what := "have more than two requests for different States per year", quote := "may not have more than two such" },
-        { kind := .effect, who := "withholding request", what := "effective first day of first pay period after receipt", exc := ["initial State agreement effective date determined", "initial appointment with request at appointment"], refs := [⟨UsLaw.Usc.T2.«s1852», "c/2/A", some 9⟩, ⟨UsLaw.Usc.T2.«s1852», "c/2/B", some 10⟩], quote := "The request for withholdings is effective on" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1852», "c/2/A", some 9⟩, rules := [{ kind := .effect, who := "initial State agreement request", what := "effective on date Architect may determine", quote := "shall be effective on such date as" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1852», "c/2/B", some 10⟩, rules := [{ kind := .effect, who := "request upon appointment", what := "effective on day of appointment", cond := ["individual makes request at time of appointment"], quote := "shall be effective on the day of" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1852», "c/3", some 11⟩, rules := [{ kind := .right, who := "covered employee", what := "change designated State or revoke request for withholdings", quote := "may change the State designated by him" },
-        { kind := .effect, who := "change or revocation", what := "effective first day of first pay period after receipt", quote := "Any change in the State designated or" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1852», "c/4", some 12⟩, rules := [{ kind := .power, who := "Architect of the Capitol", what := "issue rules and regulations appropriate in carrying out subsection", refs := [⟨UsLaw.Usc.T2.«s1852», "c", some 6⟩], quote := "is authorized to issue rules and" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1852», "d", some 13⟩, rules := [{ kind := .permission, who := "Architect of the Capitol", what := "enter agreements under subsection (a) when appropriate", refs := [⟨UsLaw.Usc.T2.«s1852», "a", some 0⟩], quote := "may enter into agreements under subsection (a)" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1852», "e", some 14⟩, rules := [{ kind := .exemption, who := "United States", what := "no duty, burden, requirement, penalty, or liability imposed", exc := ["specifically provided in this section"], quote := "This section imposes no duty, burden, or" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1852», "f", some 15⟩, rules := [{ kind := .definition, who := "State", what := "any of the States of the United States", quote := "“State” means any of the States of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s1853 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1853»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1853», "", none⟩, rules := [{ kind := .permission, who := "Architect of the Capitol", what := "compensate specified employees without regard to general classification laws", refs := [⟨UsLaw.Usc.T5.«s5101», "", none⟩, ⟨UsLaw.Usc.T5.«s5331», "", none⟩], quote := "are authorized to be compensated without regard" }] }],
+      { loc := ⟨UsLaw.Usc.T2.«s285a», "", none⟩, rules := [{ kind := .purpose, who := "the Office", what := "develop and keep current official positive codification of laws", quote := "The principal purpose of the Office" },
+        { kind := .duty, who := "the Office", what := "maintain impartiality as to issues of legislative policy", quote := "The Office shall maintain impartiality as" }] }],
     worded := [none] }
 
-noncomputable def c_s1854 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1854»,
+noncomputable def c_s285b : Coverage :=
+  { sec := UsLaw.Usc.T2.«s285b»,
     items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1854», "", none⟩, rules := [{ kind := .effect, who := "per diem and per hour employees", what := "subject to sections 5544(a) and 6102 overtime provisions", refs := [⟨UsLaw.Usc.T5.«s5544», "a", some 0⟩, ⟨UsLaw.Usc.T5.«s6102», "", none⟩, ⟨UsLaw.Usc.T2.«s60e–3», "", none⟩, ⟨UsLaw.Usc.T2.«s60e–4», "", none⟩], quote := "shall be regarded as subject to the" }] }],
-    worded := [none] }
-
-noncomputable def c_s1861 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1861»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1861», "", none⟩, rules := [{ kind := .effect, who := "appropriations under Architect of the Capitol", what := "available for expenses of advertising and personal services", quote := "shall be available for expenses of advertising" }] }],
-    worded := [none] }
-
-noncomputable def c_s1862 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1862»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1862», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1862», "1", some 0⟩, rules := [{ kind := .power, who := "Architect of the Capitol", what := "transfer funds upon approval of House Appropriations Committee", when := "fiscal year 1997 and thereafter", scope := "amounts from house office buildings heading", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1862», "2", some 1⟩, rules := [{ kind := .power, who := "Architect of the Capitol", what := "transfer funds upon approval of Senate Appropriations Committee", when := "fiscal year 1997 and thereafter", scope := "amounts from senate office buildings heading", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1862», "3", some 2⟩, rules := [{ kind := .power, who := "Architect of the Capitol", what := "transfer funds upon approval of both Appropriations Committees", when := "fiscal year 1997 and thereafter", scope := "amounts from any other appropriation", quote := "the Committees on Appropriations of the Senate" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s1862a : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1862a»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1862a», "a", some 0⟩, rules := [{ kind := .duty, who := "Architect of the Capitol", what := "transfer construction funds to Capitol Police for overtime costs", when := "fiscal year 2013 and succeeding years", refs := [⟨UsLaw.Usc.T2.«s1862a», "b", some 1⟩], quote := "shall transfer amounts made available for construction" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1862a», "b", some 1⟩, rules := [{ kind := .effect, who := "this section", what := "applies to fiscal year 2013 and succeeding fiscal years", quote := "shall apply with respect to fiscal year" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1862b : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1862b»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1862b», "a", some 0⟩, rules := [{ kind := .power, who := "Architect of the Capitol", what := "transfer funds to House of Representatives Allowances and Expenses", cond := ["approved by House Committee on Appropriations"], when := "fiscal year 2019 and succeeding years", amt := "max $30,000,000 per fiscal year", refs := [⟨UsLaw.Usc.T2.«s1862b», "c", some 2⟩], quote := "may be transferred to the House of" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1862b», "b", some 1⟩, rules := [{ kind := .effect, who := "transferred amounts", what := "period of availability same as originally appropriated", quote := "The period of availability of any amounts" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1862b», "c", some 2⟩, rules := [{ kind := .prohibition, who := "Architect of the Capitol", what := "transfer aggregate exceeding $30,000,000 in any fiscal year", amt := "$30,000,000", quote := "may not exceed $30,000,000" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s1863 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1863»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1863», "", none⟩, rules := [{ kind := .appropriation, who := "Congress", what := "pay required expenditures from Contingent Expenses appropriation", quote := "shall be paid from the appropriation “Contingent" }] }],
-    worded := [none] }
-
-noncomputable def c_s1864 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1864»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1864», "", none⟩, rules := [{ kind := .permission, who := "Architect of the Capitol", what := "incur authorized expenses paid from Capitol Buildings appropriation", when := "on and after October 18, 1986", quote := "may incur expenses authorized by [ref]" }] }],
-    worded := [none] }
-
-noncomputable def c_s1865 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1865»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1865», "a", some 0⟩, rules := [{ kind := .establishment, who := "Treasury of the United States", what := "Capitol Police Buildings and Grounds account", quote := "There is hereby established in the Treasury" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1865», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1865», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Architect of the Capitol", what := "use account funds for resilience and security programs", refs := [⟨UsLaw.Usc.T2.«s1865», "a", some 0⟩], quote := "Funds in the account shall be used" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1865», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Architect of the Capitol", what := "use funds for maintenance, care, operation of facilities", refs := [⟨UsLaw.Usc.T2.«s1865», "a", some 0⟩], quote := "the maintenance, care, and operation of" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1865», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1865», "c/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1865», "c/1/A", some 6⟩, rules := [{ kind := .power, who := "Architect of the Capitol", what := "receive transfers from House office with House Appropriations approval", when := "fiscal year 2019 and succeeding years", refs := [⟨UsLaw.Usc.T2.«s1865», "c/3", some 10⟩], quote := "may receive transfers of appropriations from any" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1865», "c/1/B", some 7⟩, rules := [{ kind := .power, who := "Architect of the Capitol", what := "receive transfers from Senate office with Senate Appropriations approval", when := "fiscal year 2019 and succeeding years", refs := [⟨UsLaw.Usc.T2.«s1865», "c/3", some 10⟩], quote := "the Committee on Appropriations of the Senate," }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1865», "c/1/C", some 8⟩, rules := [{ kind := .power, who := "Architect of the Capitol", what := "receive transfers from other offices with both Committees approval", when := "fiscal year 2019 and succeeding years", refs := [⟨UsLaw.Usc.T2.«s1865», "c/3", some 10⟩], quote := "the Committees on Appropriations of the House" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1865», "c/2", some 9⟩, rules := [{ kind := .effect, who := "transferred amounts", what := "merged with and made available under this section", refs := [⟨UsLaw.Usc.T2.«s1865», "c/1", some 5⟩], quote := "Amounts transferred under this subsection shall be" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1865», "c/3", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1865», "d", some 11⟩, rules := [{ kind := .effect, who := "this section", what := "applies to fiscal year 2002 and succeeding fiscal years", quote := "This section shall apply with respect to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s1866 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1866»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1866», "", none⟩, rules := [{ kind := .exemption, who := "Architect of the Capitol", what := "no duty to certify payrolls unless obligation incurred under direction", quote := "It shall not be a duty of" }] }],
-    worded := [none] }
-
-noncomputable def c_s1867 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1867»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1867», "", none⟩, rules := [{ kind := .duty, who := "payor", what := "advance or reimburse flag flying expenses and deposit in Treasury", when := "on and after November 19, 1995", quote := "expenses, based on full cost recovery, for" }] }],
-    worded := [none] }
-
-noncomputable def c_s1868 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1868»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1868», "1", some 0⟩, rules := [{ kind := .duty, who := "Architect of the Capitol", what := "submit semiannual expenditure report within 60 days of period close", refs := [⟨UsLaw.Usc.T2.«s1868», "2", some 1⟩], quote := "shall compile and, not later than sixty" },
-        { kind := .effect, who := "semiannual report", what := "printed as a Senate document", quote := "Such report shall be printed as a" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1868», "2", some 1⟩, rules := [{ kind := .effect, who := "semiannual periods", what := "periods running October 1 to March 31 and April 1 to September 30", refs := [⟨UsLaw.Usc.T2.«s1868», "1", some 0⟩], quote := "Thereafter, the report by the Architect of" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1868a : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1868a»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1868a», "a", some 0⟩, rules := [{ kind := .duty, who := "Architect of the Capitol", what := "submit semiannual disbursement report within 60 days after period", refs := [⟨UsLaw.Usc.T2.«s1868a», "b", some 1⟩, ⟨UsLaw.Usc.T2.«s1868a», "d", some 9⟩], quote := "shall submit to Congress, with respect to" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1868a», "b", some 1⟩, rules := [{ kind := .effect, who := "disbursement report", what := "include itemized payees, prices, services, balances, and required info", refs := [⟨UsLaw.Usc.T2.«s1868a», "b/1", some 2⟩, ⟨UsLaw.Usc.T2.«s1868a», "b/2", some 3⟩, ⟨UsLaw.Usc.T2.«s1868a», "b/3", some 4⟩, ⟨UsLaw.Usc.T2.«s1868a», "b/4", some 5⟩, ⟨UsLaw.Usc.T2.«s1868a», "b/5", some 6⟩, ⟨UsLaw.Usc.T2.«s1868a», "b/6", some 7⟩], quote := "The report required by subsection (a) shall" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1868a», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1868a», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1868a», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1868a», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1868a», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1868a», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1868a», "c", some 8⟩, rules := [{ kind := .effect, who := "disbursement report", what := "printed as a House document", refs := [⟨UsLaw.Usc.T2.«s1868a», "a", some 0⟩], quote := "Each report under this section shall be" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1868a», "d", some 9⟩, rules := [{ kind := .effect, who := "this section", what := "applies to periods Jan 1–Jun 30 and Jul 1–Dec 31", refs := [⟨UsLaw.Usc.T2.«s1868a», "a", some 0⟩], quote := "This section shall apply with respect to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s1869 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1869»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1869», "", none⟩, rules := [{ kind := .permission, who := "Architect of the Capitol", what := "make advance payments for subscription services upon Committee notification", when := "fiscal year 2008 and succeeding years", quote := "may make payments in advance for obligations" }] }],
-    worded := [none] }
-
-noncomputable def c_s1870 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1870»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1870», "a", some 0⟩, rules := [{ kind := .establishment, who := "Treasury of the United States", what := "House Historic Buildings Revitalization Trust Fund", quote := "There is hereby established in the Treasury" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1870», "b", some 1⟩, rules := [{ kind := .duty, who := "Architect of the Capitol", what := "use Fund for revitalization of House historical buildings", quote := "Amounts in the Fund shall be used" },
-        { kind := .prohibition, who := "Architect of the Capitol", what := "obligate Fund amounts without House Appropriations Committee approval", quote := "except that the Architect may not obligate" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1870», "c", some 2⟩, rules := [{ kind := .effect, who := "Fund amounts", what := "remain available until expended", refs := [⟨UsLaw.Usc.T2.«s1870», "a", some 0⟩], quote := "Any amounts transferred to and merged with," }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1870», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1870», "e", some 4⟩, rules := [{ kind := .effect, who := "this section", what := "applies to fiscal year 2010 and succeeding fiscal years", quote := "This section and the amendment made by" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s1871 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1871»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1871», "a", some 0⟩, rules := [{ kind := .effect, who := "expired Architect appropriations balances", what := "available to make required Employees' Compensation Fund deposit", when := "fiscal year 2013 and thereafter", refs := [⟨UsLaw.Usc.T2.«s1871», "b", some 1⟩], quote := "available balances of expired Architect of the" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1871», "b", some 1⟩, rules := [{ kind := .effect, who := "this section", what := "applies to appropriations for fiscal year 2013 and thereafter", quote := "This section shall apply with respect to" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1872 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1872»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1872», "a", some 0⟩, rules := [{ kind := .effect, who := "expired Architect appropriations balances", what := "available to reimburse Federal Employees Compensation Account", when := "fiscal year 2017 and succeeding years", refs := [⟨UsLaw.Usc.T2.«s1872», "b", some 1⟩], quote := "Available balances of expired Architect of the" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1872», "b", some 1⟩, rules := [{ kind := .effect, who := "this section", what := "applies to fiscal year 2017 and succeeding fiscal years", quote := "This section shall apply with respect to" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1873 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1873»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1873», "a", some 0⟩, rules := [{ kind := .permission, who := "Architect of the Capitol", what := "accept non-Federal payment for employee travel expenses", quote := "may accept payment or authorize an employee" },
-        { kind := .effect, who := "accepted cash or in-kind travel payments", what := "credited to appropriation or reduces Government travel entitlement", quote := "Any cash payment so accepted shall be" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1873», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Office of the Architect or employee", what := "accept non-Federal travel payment except as authorized", refs := [⟨UsLaw.Usc.T2.«s1873», "a", some 0⟩], quote := "may not accept payment for expenses referred" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1873», "b/1", some 2⟩, rules := [{ kind := .penalty, who := "noncompliant employee", what := "repay accepted unauthorized travel amount for deposit in Treasury", refs := [⟨UsLaw.Usc.T2.«s1873», "b", some 1⟩], quote := "may be required, in addition to any" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1873», "b/2", some 3⟩, rules := [{ kind := .effect, who := "noncompliant employee", what := "not entitled to Government payment for such expenses", refs := [⟨UsLaw.Usc.T2.«s1873», "b/1", some 2⟩], quote := "shall not be entitled to any payment" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1873», "c", some 4⟩, rules := [{ kind := .effect, who := "this section", what := "applies to fiscal year 2019 and succeeding fiscal years", quote := "This section shall apply with respect to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s1881 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1881»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1881», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1881», "1", some 0⟩, rules := [{ kind := .definition, who := "Capitol-flown flag", what := "flag flown over Capitol honoring requested deceased individual", quote := "the term “Capitol-flown flag” means" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1881», "2", some 1⟩, rules := [{ kind := .definition, who := "chaplain, firefighter, law enforcement officer, rescue squad member, public agency", what := "defined as in cited statutory cross reference", refs := [⟨UsLaw.Usc.T34.«s10284», "", none⟩], quote := "have the meanings given such terms in" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1881», "3", some 2⟩, rules := [{ kind := .definition, who := "immediate family member", what := "specified relatives or person in loco parentis", refs := [⟨UsLaw.Usc.T2.«s1881», "3/A", some 3⟩, ⟨UsLaw.Usc.T2.«s1881», "3/B", some 4⟩], quote := "the term “immediate family member”, with" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1881», "3/A", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1881», "3/B", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1881», "4", some 5⟩, rules := [{ kind := .definition, who := "public safety officer", what := "individual serving public agency as officer, firefighter, or chaplain", quote := "the term “public safety officer” means" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1881», "5", some 6⟩, rules := [{ kind := .definition, who := "Representative", what := "includes a Delegate or Resident Commissioner to Congress", quote := "the term “Representative” includes a Delegate or" }] }],
+      { loc := ⟨UsLaw.Usc.T2.«s285b», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s285b», "1", some 0⟩, rules := [{ kind := .duty, who := "the Office", what := "prepare and submit title-by-title compilation, restatement, revision to Judiciary", quote := "To prepare, and submit to the" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s285b», "2", some 1⟩, rules := [{ kind := .duty, who := "the Office", what := "examine public laws periodically and recommend repeals to Judiciary", quote := "To examine periodically all of the" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s285b», "3", some 2⟩, rules := [{ kind := .duty, who := "the Office", what := "prepare and publish periodically new edition of United States Code", quote := "To prepare and publish periodically a" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s285b», "4", some 3⟩, rules := [{ kind := .duty, who := "the Office", what := "classify newly enacted provisions to positions in non-positive titles", quote := "To classify newly enacted provisions of" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s285b», "5", some 4⟩, rules := [{ kind := .duty, who := "the Office", what := "prepare and submit periodically revisions in positive law titles", quote := "To prepare and submit periodically such" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s285b», "6", some 5⟩, rules := [{ kind := .duty, who := "the Office", what := "prepare and publish DC Code editions through fifth supplement to 1973", quote := "To prepare and publish periodically new" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s285b», "7", some 6⟩, rules := [{ kind := .duty, who := "the Office", what := "provide Committee on Judiciary advice and assistance as requested", quote := "To provide the Committee on the" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s1881a : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1881a»,
+noncomputable def c_s285c : Coverage :=
+  { sec := UsLaw.Usc.T2.«s285c»,
     items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1881a», "a", some 0⟩, rules := [{ kind := .permission, who := "Representative or Senator", what := "provide Capitol-flown flag and certificate to family of fallen hero", refs := [⟨UsLaw.Usc.T2.«s1881a», "c", some 2⟩], quote := "may provide to the family a Capitol-flown" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1881a», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Representative or Senator", what := "charge fallen hero family for Capitol-flown flag", refs := [⟨UsLaw.Usc.T2.«s1881a», "a", some 0⟩], quote := "shall be provided at no cost to" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1881a», "c", some 2⟩, rules := [{ kind := .effect, who := "certificate", what := "signed by Speaker/Representative or President pro tempore/Senator expressing sympathy", quote := "The certificate described in this subsection is" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Usc.T2.«s285c», "", none⟩, rules := [{ kind := .power, who := "the Speaker", what := "appoint Law Revision Counsel without political affiliation", quote := "who shall be appointed by the" },
+        { kind := .effect, who := "Law Revision Counsel", what := "serve at pleasure of the Speaker", quote := "serve at the pleasure of the" }] }],
+    worded := [none] }
 
-noncomputable def c_s1881b : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1881b»,
+noncomputable def c_s285d : Coverage :=
+  { sec := UsLaw.Usc.T2.«s285d»,
     items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1881b», "a", some 0⟩, rules := [{ kind := .duty, who := "Architect of the Capitol", what := "issue regulations establishing flag request procedures within 30 days", when := "within 30 days after May 16, 2016", refs := [⟨UsLaw.Usc.T2.«s1881b», "b", some 1⟩], quote := "shall issue regulations for carrying out this" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1881b», "b", some 1⟩, rules := [{ kind := .effect, who := "flag regulations", what := "take effect upon approval by specified House and Senate Committees", refs := [⟨UsLaw.Usc.T2.«s1881b», "a", some 0⟩], quote := "shall take effect upon approval by the" }] }],
+      { loc := ⟨UsLaw.Usc.T2.«s285d», "1", some 0⟩, rules := [{ kind := .power, who := "Law Revision Counsel", what := "appoint necessary employees with Speaker approval", quote := "the Law Revision Counsel shall appoint" },
+        { kind := .power, who := "Law Revision Counsel", what := "remove appointed employees with Speaker approval", quote := "may be removed by the Law" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s285d», "2/A", some 2⟩, rules := [{ kind := .power, who := "Law Revision Counsel", what := "designate one appointed employee as Deputy Law Revision Counsel", quote := "designated by the Law Revision Counsel" },
+        { kind := .duty, who := "Deputy Law Revision Counsel", what := "perform functions of Counsel during absence, disability, or vacancy", quote := "the Deputy Law Revision Counsel shall" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s285d», "2/B", some 3⟩, rules := [{ kind := .power, who := "Law Revision Counsel", what := "delegate functions to Deputy Law Revision Counsel and employees", quote := "The Law Revision Counsel may delegate" }] }],
+    worded := [some 0, some 2, some 3] }
+
+noncomputable def c_s285e : Coverage :=
+  { sec := UsLaw.Usc.T2.«s285e»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s285e», "", none⟩, rules := [{ kind := .effect, who := "Law Revision Counsel", what := "receive per annum gross rate up to statutory maximum", amt := "<= max($173900, Speaker order)", quote := "The Law Revision Counsel shall be" },
+        { kind := .power, who := "Law Revision Counsel", what := "fix staff pay within limits with Speaker approval", quote := "members of the staff of the" }] }],
+    worded := [none] }
+
+noncomputable def c_s285f : Coverage :=
+  { sec := UsLaw.Usc.T2.«s285f»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s285f», "", none⟩, rules := [{ kind := .power, who := "Law Revision Counsel", what := "make necessary expenditures in accordance with approved policies", quote := "the Law Revision Counsel is authorized" }] }],
+    worded := [none] }
+
+noncomputable def c_s285g : Coverage :=
+  { sec := UsLaw.Usc.T2.«s285g»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s285g», "", none⟩, rules := [{ kind := .effect, who := "applicable accounts of House", what := "be available until funds are appropriated", quote := "the applicable accounts of the House" }] }],
+    worded := [none] }
+
+noncomputable def c_s287 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s287»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s287», "", none⟩, rules := [{ kind := .establishment, who := "Congress", what := "establish Office of the Parliamentarian in the House", quote := "There is hereby established in the" }] }],
+    worded := [none] }
+
+noncomputable def c_s287a : Coverage :=
+  { sec := UsLaw.Usc.T2.«s287a»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s287a», "", none⟩, rules := [{ kind := .power, who := "the Speaker", what := "appoint Parliamentarian without regard to political affiliation", quote := "who shall be appointed by the" },
+        { kind := .effect, who := "Parliamentarian", what := "serve at the pleasure of the Speaker", quote := "serve at the pleasure of the" }] }],
+    worded := [none] }
+
+noncomputable def c_s287b : Coverage :=
+  { sec := UsLaw.Usc.T2.«s287b»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s287b», "a", some 0⟩, rules := [{ kind := .power, who := "the Parliamentarian", what := "appoint necessary attorneys and employees with Speaker approval", quote := "the Parliamentarian shall appoint such attorneys" },
+        { kind := .power, who := "the Parliamentarian", what := "remove appointed personnel with Speaker approval", quote := "may be removed by the Parliamentarian" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s287b», "b/1", some 2⟩, rules := [{ kind := .power, who := "the Parliamentarian", what := "designate one appointed attorney as Deputy Parliamentarian", refs := [⟨UsLaw.Usc.T2.«s287b», "a", some 0⟩], quote := "designated by the Parliamentarian as Deputy" },
+        { kind := .duty, who := "Deputy Parliamentarian", what := "perform Parliamentarian functions during absence, disability, or vacancy", refs := [⟨UsLaw.Usc.T2.«s287b», "a", some 0⟩], quote := "the Deputy Parliamentarian shall perform" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s287b», "b/2", some 3⟩, rules := [{ kind := .power, who := "the Parliamentarian", what := "delegate functions to Deputy Parliamentarian and other employees", refs := [⟨UsLaw.Usc.T2.«s287b», "a", some 0⟩], quote := "The Parliamentarian may delegate to" }] }],
+    worded := [some 0, some 2, some 3] }
+
+noncomputable def c_s287c : Coverage :=
+  { sec := UsLaw.Usc.T2.«s287c»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s287c», "a", some 0⟩, rules := [{ kind := .effect, who := "the Parliamentarian", what := "receive per annum gross rate up to statutory maximum", amt := "<= max($173900, Speaker order)", quote := "The Parliamentarian shall be paid at" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s287c», "b", some 1⟩, rules := [{ kind := .power, who := "the Parliamentarian", what := "fix staff pay with Speaker approval within limits", quote := "Members of the staff of the" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s1881c : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1881c»,
+noncomputable def c_s287d : Coverage :=
+  { sec := UsLaw.Usc.T2.«s287d»,
     items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1881c», "", none⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize sums for fiscal years 2017 through 2028", when := "fiscal years 2017 through 2028", amt := "max $40,000", quote := "There are authorized to be appropriated for" }] }],
+      { loc := ⟨UsLaw.Usc.T2.«s287d», "", none⟩, rules := [{ kind := .power, who := "the Parliamentarian", what := "make necessary expenditures under policies approved by Speaker", quote := "the Parliamentarian may make such expenditures" }] }],
     worded := [none] }
 
-noncomputable def c_s1881d : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1881d»,
+noncomputable def c_s288 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s288»,
     items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1881d», "", none⟩, rules := [{ kind := .effect, who := "subchapter", what := "effective May 16, 2016, flag provision delayed until regulations effective", refs := [⟨UsLaw.Usc.T2.«s1881a», "", none⟩, ⟨UsLaw.Usc.T2.«s1881b», "a", some 0⟩, ⟨UsLaw.Usc.T2.«s1881b», "b", some 1⟩], quote := "This subchapter shall take effect on May" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Usc.T2.«s288», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s288», "a/1", some 1⟩, rules := [{ kind := .establishment, who := "Congress", what := "establish the Office of Senate Legal Counsel", quote := "There is established, as an office" },
+        { kind := .duty, who := "Deputy Senate Legal Counsel", what := "perform assigned duties and serve as Acting Counsel", quote := "who shall perform such duties as" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288», "a/2", some 2⟩, rules := [{ kind := .power, who := "President pro tempore of the Senate", what := "appoint Counsel and Deputy Counsel upon leader recommendations", quote := "appointed by the President pro tempore" },
+        { kind := .prohibition, who := "Counsel and Deputy Counsel", what := "not engage in other business during appointment term", quote := "shall not engage in any other" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288», "a/3/A", some 4⟩, rules := [{ kind := .effect, who := "Senate", what := "appointments effective upon resolution approval; removable by resolution", refs := [⟨UsLaw.Usc.T2.«s288», "a/2", some 2⟩], quote := "become effective upon approval by resolution" },
+        { kind := .permission, who := "President pro tempore of the Senate", what := "reappoint Counsel and Deputy Counsel at term termination", refs := [⟨UsLaw.Usc.T2.«s288», "a/2", some 2⟩], quote := "may be reappointed at the termination" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288», "a/3/B", some 5⟩, rules := [{ kind := .procedure, who := "President pro tempore of the Senate", what := "appoint and approve Counsel within specified deadlines", when := "within 30 or 60 days", quote := "thereafter the Counsel and Deputy Counsel" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288», "b", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s288», "b/1", some 7⟩, rules := [{ kind := .power, who := "the Counsel", what := "select and fix pay of Assistant Counsels and personnel", quote := "The Counsel shall select and fix" },
+        { kind := .prohibition, who := "Assistant Counsel", what := "not engage in other business during term of service", quote := "shall not engage in any other" },
+        { kind := .power, who := "the Counsel", what := "remove any individual appointed under paragraph", refs := [⟨UsLaw.Usc.T2.«s288», "b/1", some 7⟩], quote := "The Counsel may remove any individual" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288», "b/2", some 8⟩, rules := [{ kind := .effect, who := "personnel of the Office", what := "treated as Senate employees for pay and benefits", quote := "all personnel of the Office shall" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288», "c", some 9⟩, rules := [{ kind := .power, who := "the Counsel", what := "procure temporary or intermittent consultant services", quote := "the Counsel may procure the temporary" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288», "d", some 10⟩, rules := [{ kind := .power, who := "the Counsel", what := "establish policies and procedures to carry out chapter", quote := "The Counsel may establish such policies" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288», "e", some 11⟩, rules := [{ kind := .power, who := "the Counsel", what := "delegate authority for performance of chapter functions", exc := ["function imposed under [ref]"], quote := "may delegate authority for the performance" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288», "f", some 12⟩, rules := [{ kind := .duty, who := "Counsel and Office employees", what := "maintain attorney-client relationship for communications with Senate", quote := "shall maintain the attorney-client relationship with" }] }],
+    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
-noncomputable def c_s1901 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1901»,
+noncomputable def c_s288a : Coverage :=
+  { sec := UsLaw.Usc.T2.«s288a»,
     items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1901», "", none⟩, rules := [{ kind := .establishment, who := "Congress", what := "Capitol Police headed by Chief appointed by Capitol Police Board", quote := "There shall be a Capitol police" }] }],
-    worded := [none] }
-
-noncomputable def c_s1901a : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1901a»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1901a», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1901a», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "Capitol Police Board", what := "oversee and support Capitol Police and advance coordination", quote := "The purpose of the Capitol Police Board" },
-        { kind := .duty, who := "Capitol Police Board", what := "establish general goals and objectives for major functions", quote := "the Capitol Police Board shall establish general" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1901a», "a/2", some 2⟩, rules := [{ kind := .effect, who := "Capitol Police Board", what := "composed of Sergeants at Arms, Chief, and Architect", quote := "The Capitol Police Board shall consist of" },
-        { kind := .effect, who := "Chief of Capitol Police", what := "ex-officio non-voting member of Capitol Police Board", quote := "Chief of Capitol Police shall serve in" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1901a», "b", some 3⟩, rules := [{ kind := .duty, who := "Capitol Police Board", what := "examine mission, assess statutory functions, and submit report", when := "not later than 180 days after February 20, 2003", refs := [⟨UsLaw.Usc.T2.«s1901a», "b/1", some 4⟩, ⟨UsLaw.Usc.T2.«s1901a», "b/2", some 5⟩, ⟨UsLaw.Usc.T2.«s1901a», "b/3", some 6⟩], quote := "Not later than 180 days after" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1901a», "b/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1901a», "b/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1901a», "b/3", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1901a», "c", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1901a», "c/1", some 8⟩, rules := [{ kind := .establishment, who := "Capitol Police", what := "Executive Assistant for the Capitol Police Board", quote := "There shall be established in the Capitol" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1901a», "c/2", some 9⟩, rules := [{ kind := .power, who := "Chief of the Capitol Police", what := "appoint Executive Assistant in consultation with Sergeants at Arms", refs := [⟨UsLaw.Usc.T2.«s1901a», "c/1", some 8⟩], quote := "The Executive Assistant shall be appointed by" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1901a», "c/3", some 10⟩, rules := [{ kind := .duty, who := "Executive Assistant", what := "report to Chairman and assist Board with assigned processes", refs := [⟨UsLaw.Usc.T2.«s1901a», "c/1", some 8⟩], quote := "The Executive Assistant shall be assigned to," }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1901a», "d", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1901a», "d/1", some 12⟩, rules := [{ kind := .duty, who := "Capitol Police Board", what := "document functions, processes, and policies and make available", refs := [⟨UsLaw.Usc.T2.«s1901a», "a/1", some 1⟩, ⟨UsLaw.Usc.T2.«s1901a», "b", some 3⟩], quote := "The Capitol Police Board shall document its" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1901a», "d/2", some 13⟩, rules := [{ kind := .duty, who := "Capitol Police Board", what := "document Board meetings and make available for distribution", quote := "The Capitol Police Board shall document Board" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1901a», "e", some 14⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "provide assistance to Capitol Police Board upon request", quote := "the Comptroller General shall provide assistance to" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1901a», "f", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1901a», "f/1", some 16⟩, rules := [{ kind := .effect, who := "reference to Capitol Police Board", what := "deemed to refer to Board as composed under subsection (a)(2)", refs := [⟨UsLaw.Usc.T2.«s1901a», "a/2", some 2⟩], quote := "shall be deemed to refer to the" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1901a», "f/2", some 17⟩, rules := [{ kind := .effect, who := "Capitol Police Board", what := "jurisdiction, powers, or prerogatives unaffected unless specifically provided", quote := "Nothing in this section shall be construed" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s1901b : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1901b»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1901b», "a", some 0⟩, rules := [{ kind := .power, who := "Committees", what := "jointly conduct oversight hearings regarding Capitol Police Board", quote := "authorized to jointly conduct oversight hearings" },
-        { kind := .power, who := "Committees", what := "request attendance of Capitol Police Board members at hearing", quote := "may request the attendance of all members" },
-        { kind := .duty, who := "Members of Capitol Police Board", what := "attend joint hearing under this section as requested", quote := "shall attend a joint hearing under this" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1901b», "b", some 1⟩, rules := [{ kind := .power, who := "Committees", what := "conduct oversight hearings as determined appropriate", quote := "may conduct oversight hearings under this section" },
-        { kind := .duty, who := "Committees", what := "conduct not less than one oversight hearing each Congress", quote := "shall conduct not less than one oversight" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1902 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1902»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1902», "", none⟩, rules := [{ kind := .effect, who := "Chief of the Capitol Police", what := "pay equals Executive Schedule level II annual rate", quote := "shall be the amount equal to" }] }],
-    worded := [none] }
-
-noncomputable def c_s1903 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1903»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1903», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1903», "a/1", some 1⟩, rules := [{ kind := .establishment, who := "Office of Administration", what := "headed by Chief Administrative Officer reporting to Chief", quote := "There shall be within the United States" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1903», "a/2", some 2⟩, rules := [{ kind := .power, who := "Chief of Capitol Police", what := "appoint Chief Administrative Officer solely on fitness", quote := "shall be appointed by the Chief" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1903», "a/3", some 3⟩, rules := [{ kind := .effect, who := "Chief Administrative Officer", what := "pay equals Chief pay minus $1,000", amt := "-$1000", quote := "amount equal to $1,000 less" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1903», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1903», "b/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1903», "b/1/A", some 6⟩, rules := [{ kind := .duty, who := "Chief Administrative Officer", what := "prepare and submit annual budget to Board", refs := [⟨UsLaw.Usc.T2.«s1903», "b/1", some 5⟩], quote := "prepare and submit to the Capitol Police" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1903», "b/1/B", some 7⟩, rules := [{ kind := .duty, who := "Chief Administrative Officer", what := "execute budget and monitor execution through periodic examinations", refs := [⟨UsLaw.Usc.T2.«s1903», "b/1", some 5⟩], quote := "execute the budget and monitor through" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1903», "b/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1903», "b/2/A", some 9⟩, rules := [{ kind := .duty, who := "Chief Administrative Officer", what := "oversee Capitol Police financial management activities", refs := [⟨UsLaw.Usc.T2.«s1903», "b/2", some 8⟩], quote := "oversee all financial management activities" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1903», "b/2/B", some 10⟩, rules := [{ kind := .duty, who := "Chief Administrative Officer", what := "develop and maintain integrated accounting and financial system", refs := [⟨UsLaw.Usc.T2.«s1903», "b/2", some 8⟩], quote := "develop and maintain an integrated accounting" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1903», "b/2/B/i", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1903», "b/2/B/ii", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1903», "b/2/B/iii", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1903», "b/2/B/iii/I", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1903», "b/2/B/iii/II", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1903», "b/2/B/iii/III", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1903», "b/2/B/iii/IV", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1903», "b/2/C", some 18⟩, rules := [{ kind := .duty, who := "Chief Administrative Officer", what := "direct and oversee financial management personnel and activities", refs := [⟨UsLaw.Usc.T2.«s1903», "b/2", some 8⟩], quote := "direct, manage, and provide policy guidance" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1903», "b/2/C/i", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1903», "b/2/C/ii", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1903», "b/2/D", some 21⟩, rules := [{ kind := .duty, who := "Chief Administrative Officer", what := "prepare annual financial statements for Capitol Police", refs := [⟨UsLaw.Usc.T2.«s1903», "b/2", some 8⟩], quote := "Prepare annual financial statements" },
-        { kind := .duty, who := "Inspector General of Capitol Police", what := "audit financial statements or determine public accountant audit", refs := [⟨UsLaw.Usc.T2.«s1903», "b/2", some 8⟩], quote := "shall be audited by the Inspector" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1903», "b/3", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1903», "b/3/A", some 23⟩, rules := [{ kind := .duty, who := "Chief Administrative Officer", what := "direct and oversee Capitol Police information technology", refs := [⟨UsLaw.Usc.T2.«s1903», "b/3", some 22⟩], quote := "direct, coordinate, and oversee the acquisition" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1903», "b/3/B", some 24⟩, rules := [{ kind := .duty, who := "Chief Administrative Officer", what := "promote and oversee information technology use", refs := [⟨UsLaw.Usc.T2.«s1903», "b/3", some 22⟩], quote := "promote and oversee the use of" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1903», "b/3/C", some 25⟩, rules := [{ kind := .duty, who := "Chief Administrative Officer", what := "establish and enforce information technology principles and architecture", refs := [⟨UsLaw.Usc.T2.«s1903», "b/3", some 22⟩], quote := "establish and enforce information technology principles" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1903», "b/4", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1903», "b/4/A", some 27⟩, rules := [{ kind := .duty, who := "Chief Administrative Officer", what := "direct and oversee human resources management activities", refs := [⟨UsLaw.Usc.T2.«s1903», "b/4", some 26⟩], quote := "direct, coordinate, and oversee human resources" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1903», "b/4/B", some 28⟩, rules := [{ kind := .duty, who := "Chief Administrative Officer", what := "develop and monitor payroll and attendance systems", refs := [⟨UsLaw.Usc.T2.«s1903», "b/4", some 26⟩], quote := "develop and monitor payroll and time" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1903», "b/4/C", some 29⟩, rules := [{ kind := .duty, who := "Chief Administrative Officer", what := "develop and monitor recruiting, selecting, appraising, promoting processes", refs := [⟨UsLaw.Usc.T2.«s1903», "b/4", some 26⟩], quote := "develop and monitor processes for recruiting" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29] }
-
-noncomputable def c_s1904 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1904»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1904», "a", some 0⟩, rules := [{ kind := .duty, who := "Chief Administrative Officer or Chief", what := "appoint certifying officers to certify all payment vouchers", quote := "shall appoint certifying officers to certify" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1904», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1904», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1904», "b/1/A", some 3⟩, rules := [{ kind := .duty, who := "authorized officer or employee", what := "be responsible for correctness of facts and legality", refs := [⟨UsLaw.Usc.T2.«s1904», "a", some 0⟩, ⟨UsLaw.Usc.T2.«s1904», "b/1", some 2⟩], quote := "be held responsible for the existence" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1904», "b/1/B", some 4⟩, rules := [{ kind := .duty, who := "authorized officer or employee", what := "be responsible and accountable for computation correctness", refs := [⟨UsLaw.Usc.T2.«s1904», "a", some 0⟩, ⟨UsLaw.Usc.T2.«s1904», "b/1", some 2⟩], quote := "be held responsible and accountable for" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1904», "b/1/C", some 5⟩, rules := [{ kind := .duty, who := "authorized officer or employee", what := "make good illegal, improper, incorrect, or prohibited payments", refs := [⟨UsLaw.Usc.T2.«s1904», "a", some 0⟩, ⟨UsLaw.Usc.T2.«s1904», "b/1", some 2⟩], quote := "be held accountable for and required" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1904», "b/2", some 6⟩, rules := [{ kind := .power, who := "Comptroller General", what := "relieve certifying officer or employee of liability", refs := [⟨UsLaw.Usc.T2.«s1904», "b/2/A", some 7⟩, ⟨UsLaw.Usc.T2.«s1904», "b/2/B", some 8⟩], quote := "may, at the Comptroller General’s discretion" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1904», "b/2/A", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1904», "b/2/B", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1904», "c", some 9⟩, rules := [{ kind := .effect, who := "liability of certifying officers", what := "enforced as provided for disbursing and accountable officers", quote := "shall be enforced in the same manner" },
-        { kind := .right, who := "certifying officers", what := "apply for and obtain Comptroller General legal decision", quote := "shall have the right to apply" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s1905 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1905»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1905», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Capitol Police", what := "deposit law enforcement assistance reimbursements into designated Treasury appropriations", quote := "shall be deposited in the United States" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1905», "a/2", some 2⟩, rules := [{ kind := .power, who := "Chief of Capitol Police", what := "expend deposited reimbursement funds for authorized purposes", refs := [⟨UsLaw.Usc.T2.«s1905», "a/1", some 1⟩], quote := "may be expended by the Chief" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1905», "b", some 3⟩, rules := [{ kind := .effect, who := "§", what := "applies to fiscal year 2001 and thereafter", when := "after 2001-07-24", quote := "shall take effect on July 24" }] }],
-    worded := [some 1, some 2, some 3] }
-
-noncomputable def c_s1905a : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1905a»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1905a», "", none⟩, rules := [{ kind := .power, who := "Chief of the Capitol Police", what := "receive FLETC salary reimbursements from Treasury Department", quote := "authorized to receive moneys from the" },
-        { kind := .duty, who := "Chief of the Capitol Police", what := "deposit FLETC reimbursement moneys as miscellaneous receipts", quote := "Moneys so received shall be deposited" }] }],
-    worded := [none] }
-
-noncomputable def c_s1905b : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1905b»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1905b», "a", some 0⟩, rules := [{ kind := .duty, who := "Chief of Capitol Police", what := "provide written notice to Committees before qualifying obligations", when := "starting 2022-03-15", amt := ">=$100,000", quote := "shall provide written notice to the" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1905b», "b", some 1⟩, rules := [{ kind := .effect, who := "§", what := "applies to fiscal year 2022 and thereafter", quote := "shall apply with respect to fiscal" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1906 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1906»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1906», "a", some 0⟩, rules := [{ kind := .power, who := "Capitol Police", what := "dispose of surplus, obsolete, or unclaimed property", quote := "may dispose of surplus or obsolete" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1906», "b", some 1⟩, rules := [{ kind := .effect, who := "amounts received", what := "credited to general expenses account and available two years", refs := [⟨UsLaw.Usc.T2.«s1906», "a", some 0⟩], quote := "shall be credited to the account" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1906», "c", some 2⟩, rules := [{ kind := .effect, who := "§", what := "applies to fiscal year 2003 and thereafter", quote := "shall apply to fiscal year 2003" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s1907 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1907»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1907», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1907», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Chief of the Capitol Police", what := "serves as disbursing officer for Capitol Police", quote := "shall be the disbursing officer for" },
-        { kind := .effect, who := "references in law", what := "deemed to refer to Chief of Capitol Police", when := "before 2003-02-20", quote := "shall be deemed to refer to" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1907», "a/2", some 2⟩, rules := [{ kind := .effect, who := "statutory disbursing functions", what := "transfer to Chief of Capitol Police", quote := "shall transfer to the Chief of" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1907», "a/3", some 3⟩, rules := [{ kind := .duty, who := "House and Senate", what := "continue disbursing authority until Chief gives transition notice", quote := "shall continue to serve as the" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1907», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1907», "b/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1907», "b/1/A", some 6⟩, rules := [{ kind := .establishment, who := "salaries account", what := "Treasury separate account for Capitol Police salary appropriations", quote := "There is established in the Treasury" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1907», "b/1/B", some 7⟩, rules := [{ kind := .power, who := "Chief of Capitol Police", what := "transfer account amounts to House and Senate during transition", refs := [⟨UsLaw.Usc.T2.«s1907», "a/3", some 3⟩], quote := "shall have the authority to transfer" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1907», "b/2", some 8⟩, rules := [{ kind := .establishment, who := "general expenses account", what := "Treasury separate account for Capitol Police general expenses", quote := "There is established in the Treasury" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1907», "c", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1907», "c/1", some 10⟩, rules := [{ kind := .duty, who := "House CAO and Secretary of Senate", what := "transfer funds, assets, accounts, records to Chief", refs := [⟨UsLaw.Usc.T2.«s1907», "b", some 4⟩], quote := "authorized and directed to transfer to" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1907», "c/2", some 11⟩, rules := [{ kind := .effect, who := "transfer authority", what := "existing transfer authority transferred to Chief of Capitol Police", when := "before 2003-02-20", quote := "shall be transferred to the Chief" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1907», "d", some 12⟩, rules := [{ kind := .effect, who := "unexpended appropriations balances", what := "withdrawn September 30 of fifth fiscal year following", when := "starting fiscal year 2003", quote := "shall be withdrawn as of September" },
-        { kind := .effect, who := "unpaid obligations", what := "liquidated from available appropriations for same general purpose", quote := "shall be liquidated from any appropriations" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1907», "e", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1907», "e/1", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1907», "e/1/A", some 15⟩, rules := [{ kind := .power, who := "Chief of the Capitol Police", what := "appoint, hire, suspend, discipline, discharge, and set terms", quote := "authorized to appoint, hire, suspend with" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1907», "e/1/B", some 16⟩, rules := [{ kind := .power, who := "Chief of the Capitol Police", what := "terminate employee only upon notice and Capitol Police Board approval", quote := "may terminate an officer, member, or" },
-        { kind := .effect, who := "Capitol Police Board", what := "deemed to approve termination if not disapproved within 30 days", quote := "Board shall be deemed to have" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1907», "e/1/C", some 17⟩, rules := [{ kind := .duty, who := "Chief of the Capitol Police", what := "provide notice or receive approval as required by Committees", refs := [⟨UsLaw.Usc.T2.«s1907», "e/1/A", some 15⟩], quote := "shall provide notice or receive approval" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1907», "e/1/C/i", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1907», "e/1/C/ii", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1907», "e/2", some 20⟩, rules := [{ kind := .right, who := "Capitol Police employees", what := "entitled to same benefits as House of Representatives employees", quote := "subject to the same type of" },
-        { kind := .right, who := "Capitol Police employees", what := "retain rights, protections, pay, benefits until changed", when := "serving as of 2003-02-20", quote := "shall be subject to the same" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1907», "f", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1907», "g", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1907», "g/1", some 23⟩, rules := [{ kind := .effect, who := "provisions of section", what := "cannot reduce pay or benefits of pre-2003 employees", when := "before 2003-02-20", quote := "shall not be construed to reduce" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1907», "g/2", some 24⟩, rules := [{ kind := .effect, who := "conflicting laws", what := "superseded to extent of inconsistency", quote := "All provisions of law inconsistent with" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1907», "h", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1907», "i", some 26⟩, rules := [{ kind := .effect, who := "§", what := "effective February 20, 2003, and applies thereafter", when := "starting 2003-02-20", quote := "shall take effect on February 20" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26] }
-
-noncomputable def c_s1907a : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1907a»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1907a», "", none⟩, rules := [{ kind := .power, who := "Capitol Police", what := "transfer appropriations between salaries and general expenses upon approval", when := "fiscal year 2014 and thereafter", quote := "may transfer amounts appropriated for the" }] }],
-    worded := [none] }
-
-noncomputable def c_s1907b : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1907b»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1907b», "", none⟩, rules := [{ kind := .effect, who := "expired appropriation balances", what := "available to Capitol Police for Employees' Compensation Fund deposit", quote := "shall be available to the Capitol" }] }],
-    worded := [none] }
-
-noncomputable def c_s1908 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1908»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1908», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1908», "a/1", some 1⟩, rules := [{ kind := .power, who := "counsel", what := "enter appearance in federal, state, or local proceedings", exc := ["b/2"], refs := [⟨UsLaw.Usc.T2.«s1908», "a/2", some 2⟩], quote := "enter an appearance in any proceeding" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1908», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1908», "a/2/A", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1908», "a/2/B", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1908», "a/2/C", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1908», "a/2/D", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1908», "a/2/E", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1908», "b", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1908», "b/1", some 9⟩, rules := [{ kind := .effect, who := "entrance of appearance", what := "subject to direction of Capitol Police Board", refs := [⟨UsLaw.Usc.T2.«s1908», "a/1", some 1⟩], quote := "shall be subject to the direction" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1908», "b/2", some 10⟩, rules := [{ kind := .exemption, who := "counsel", what := "appearance authority excludes United States Supreme Court admission", refs := [⟨UsLaw.Usc.T2.«s1908», "a/1", some 1⟩], quote := "shall not apply with respect to" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1908», "c", some 11⟩, rules := [{ kind := .effect, who := "§", what := "applies to fiscal year 2004 and thereafter", quote := "shall apply to fiscal year 2004" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s1909 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1909»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1909», "a", some 0⟩, rules := [{ kind := .establishment, who := "Office of the Inspector General", what := "established in the United States Capitol Police", quote := "There is established in the United" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1909», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1909», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Capitol Police Board", what := "appoint Inspector General under general supervision", quote := "Inspector General shall be appointed by" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1909», "b/2", some 3⟩, rules := [{ kind := .effect, who := "Inspector General", what := "serve term of 5 years; reappointable twice", quote := "serve for a term of 5" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1909», "b/3", some 4⟩, rules := [{ kind := .power, who := "Capitol Police Board", what := "remove Inspector General only by unanimous vote", quote := "may be removed from office prior" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1909», "b/4", some 5⟩, rules := [{ kind := .effect, who := "Inspector General", what := "paid $1,000 less than Chief's annual rate", amt := "-$1000", quote := "paid at an annual rate equal" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1909», "b/5", some 6⟩, rules := [{ kind := .duty, who := "Capitol Police Board", what := "appoint first Inspector General within 180 days", when := "within 180 days after August 2, 2005", quote := "appoint the first Inspector General under" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1909», "c", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1909», "c/1", some 8⟩, rules := [{ kind := .duty, who := "Inspector General", what := "carry out same duties as executive branch IG", quote := "carry out the same duties and" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1909», "c/2", some 9⟩, rules := [{ kind := .duty, who := "Inspector General", what := "prepare and submit semiannual reports under 5 USC 405", quote := "prepare and submit semiannual reports summarizing" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1909», "c/3", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1909», "c/3/A", some 11⟩, rules := [{ kind := .permission, who := "Inspector General", what := "receive and investigate complaints from Capitol Police personnel", quote := "receive and investigate complaints or information" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1909», "c/3/B", some 12⟩, rules := [{ kind := .prohibition, who := "Inspector General", what := "disclose complainant's identity without consent", exc := ["required by law", "unavoidable during investigation"], quote := "shall not, after receipt of a" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1909», "c/3/C", some 13⟩, rules := [{ kind := .prohibition, who := "employee or member of Capitol Police", what := "take reprisal against employee for IG disclosure", exc := ["complaint made knowing false or reckless"], quote := "shall not, with respect to such" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1909», "c/4", some 14⟩, rules := [{ kind := .prohibition, who := "Capitol Police Board, Chief, or personnel", what := "prevent Inspector General from carrying out duties", quote := "may prevent or prohibit the Inspector" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1909», "d", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1909», "d/1", some 16⟩, rules := [{ kind := .power, who := "Inspector General", what := "exercise authorities of executive branch IG", quote := "exercise the same authorities with respect" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1909», "d/2", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1909», "d/2/A", some 18⟩, rules := [{ kind := .power, who := "Inspector General", what := "appoint and fix pay of Office personnel", refs := [⟨UsLaw.Usc.T2.«s1909», "b/4", some 5⟩], quote := "appoint and fix the pay of" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1909», "d/2/B", some 19⟩, rules := [{ kind := .power, who := "Inspector General", what := "procure temporary and intermittent expert services", quote := "procure temporary and intermittent services under" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1909», "d/2/C", some 20⟩, rules := [{ kind := .prohibition, who := "individual", what := "carry out Office duties unless appointed by IG", quote := "No individual may carry out any" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1909», "d/2/D", some 21⟩, rules := [{ kind := .exemption, who := "personnel of the Office", what := "exempt from Capitol Police personnel regulations", exc := ["agreed to by the Inspector General"], refs := [⟨UsLaw.Usc.T2.«s1909», "d/2/A", some 18⟩, ⟨UsLaw.Usc.T2.«s1909», "d/2/B", some 19⟩, ⟨UsLaw.Usc.T2.«s1909», "d/2/C", some 20⟩], quote := "None of the regulations governing the" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1909», "d/3", some 22⟩, rules := [{ kind := .duty, who := "Chief of the Capitol Police", what := "provide Office space, equipment, supplies, maintenance", quote := "provide the Office with appropriate and" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1909», "e", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1909», "e/1", some 24⟩, rules := [{ kind := .effect, who := "functions of Capitol Police entity", what := "transferred to Office upon first IG appointment", quote := "functions of such office or entity" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1909», "e/2", some 25⟩, rules := [{ kind := .effect, who := "employee of transferred office", what := "transfer shall not reduce pay or benefits", exc := ["required under subsection (d)(2)(A)"], refs := [⟨UsLaw.Usc.T2.«s1909», "d/2/A", some 18⟩], quote := "may not result in a reduction" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1909», "f", some 26⟩, rules := [{ kind := .effect, who := "section", what := "effective on August 2, 2005", when := "August 2, 2005", quote := "effective on August 2, 2005" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26] }
-
-noncomputable def c_s1910 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1910»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1910», "a", some 0⟩, rules := [{ kind := .duty, who := "Chief of the Capitol Police", what := "submit semiannual itemized report of disbursements", when := "not later than 60 days after semiannual period", quote := "submit to Congress, with respect to" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1910», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1910», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Chief of the Capitol Police", what := "include payee names and payment amounts", refs := [⟨UsLaw.Usc.T2.«s1910», "a", some 0⟩], quote := "name of each person or entity" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1910», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Chief of the Capitol Police", what := "include description of rendered services and dates", refs := [⟨UsLaw.Usc.T2.«s1910», "a", some 0⟩], quote := "description of any service rendered to" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1910», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Chief of the Capitol Police", what := "include statement of appropriations, receipts, expenditures, balances", refs := [⟨UsLaw.Usc.T2.«s1910», "a", some 0⟩], quote := "statement of all amounts appropriated to" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1910», "b/4", some 5⟩, rules := [{ kind := .duty, who := "Chief of the Capitol Police", what := "include additional information required by committee regulation", refs := [⟨UsLaw.Usc.T2.«s1910», "a", some 0⟩], quote := "such additional information as may be" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1910», "c", some 6⟩, rules := [{ kind := .effect, who := "report under this section", what := "printed as a House document", quote := "printed as a House document" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1910», "d", some 7⟩, rules := [{ kind := .effect, who := "section", what := "applies to semiannual periods each year", quote := "apply with respect to the semiannual" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s1911 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1911»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1911», "1", some 0⟩, rules := [{ kind := .establishment, who := "General Counsel", what := "established within Capitol Police, serving at Chief's pleasure", quote := "There shall be within the United" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1911», "2", some 1⟩, rules := [{ kind := .duty, who := "Chief of the Capitol Police", what := "appoint General Counsel after consulting Board", quote := "appointed by the Chief of the" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1911», "3", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1911», "3/A", some 3⟩, rules := [{ kind := .power, who := "Chief of the Capitol Police", what := "fix annual pay rate for General Counsel", refs := [⟨UsLaw.Usc.T2.«s1911», "3/B", some 4⟩], quote := "annual rate of pay for the" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1911», "3/B", some 4⟩, rules := [{ kind := .effect, who := "General Counsel", what := "pay capped at $1,000 less Chief's pay", amt := "-$1000", quote := "annual rate equal to $1,000 less" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1911», "4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1911», "5", some 6⟩, rules := [{ kind := .effect, who := "section", what := "status of incumbent General Counsel unaffected", when := "as of March 4, 2010", quote := "Nothing in this section or the" }] }],
+      { loc := ⟨UsLaw.Usc.T2.«s288a», "a", some 0⟩, rules := [{ kind := .duty, who := "the Office", what := "be directly accountable to Joint Leadership Group", quote := "The Office shall be directly accountable" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288a», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s288a», "b/1", some 2⟩, rules := [{ kind := .effect, who := "President pro tempore of the Senate", what := "be member of Joint Leadership Group", quote := "The President pro tempore (or if" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288a», "b/2", some 3⟩, rules := [{ kind := .effect, who := "Senate leaders", what := "be members of Joint Leadership Group", quote := "The majority and minority leaders of" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288a», "b/3", some 4⟩, rules := [{ kind := .effect, who := "Senate Judiciary Chair and ranking member", what := "be members of Joint Leadership Group", quote := "The Chairman and ranking minority Member" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288a», "b/4", some 5⟩, rules := [{ kind := .effect, who := "contingent fund committee Chair and ranking member", what := "be members of Joint Leadership Group", quote := "The Chairman and ranking minority Member" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288a», "c", some 6⟩, rules := [{ kind := .duty, who := "Secretary of the Senate", what := "assist Joint Leadership Group in performing duties", quote := "The Joint Leadership Group shall be" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s1912 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1912»,
+noncomputable def c_s288b : Coverage :=
+  { sec := UsLaw.Usc.T2.«s288b»,
     items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1912», "a", some 0⟩, rules := [{ kind := .power, who := "Chief of the Capitol Police", what := "accept unpaid religious chaplain services for employees", quote := "authority to accept unpaid religious chaplain" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1912», "b", some 1⟩, rules := [{ kind := .prohibition, who := "chaplain or employee", what := "required to perform or receive conscience-compromising rite", cond := ["doing so would compromise conscience"], quote := "Chaplains shall not be required to" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1912», "c", some 2⟩, rules := [{ kind := .effect, who := "section", what := "applies to fiscal year 2023 forward", quote := "apply with respect to fiscal year" }] }],
+      { loc := ⟨UsLaw.Usc.T2.«s288b», "a", some 0⟩, rules := [{ kind := .duty, who := "the Counsel", what := "defend Senate parties only when directed by two-thirds or resolution", quote := "The Counsel shall defend the Senate" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288b», "b", some 1⟩, rules := [{ kind := .duty, who := "the Counsel", what := "bring civil action to enforce subpena only when directed", quote := "The Counsel shall bring a civil" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288b», "c", some 2⟩, rules := [{ kind := .duty, who := "the Counsel", what := "intervene or appear as amicus curiae only when directed", quote := "The Counsel shall intervene or appear" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288b», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s288b», "d/1", some 4⟩, rules := [{ kind := .duty, who := "the Counsel", what := "serve as representative to obtain immunity order upon majority vote", quote := "the Senate when directed to do" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288b», "d/2", some 5⟩, rules := [{ kind := .duty, who := "the Counsel", what := "serve as representative to obtain immunity order upon committee vote", quote := "a committee or subcommittee of the" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288b», "e", some 6⟩, rules := [{ kind := .prohibition, who := "the Office", what := "make no recommendation on considering resolution under section", refs := [⟨UsLaw.Usc.T2.«s288b», "a", some 0⟩, ⟨UsLaw.Usc.T2.«s288b», "b", some 1⟩, ⟨UsLaw.Usc.T2.«s288b», "c", some 2⟩], quote := "The Office shall make no recommendation" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s288c : Coverage :=
+  { sec := UsLaw.Usc.T2.«s288c»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s288c», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s288c», "a/1", some 1⟩, rules := [{ kind := .duty, who := "the Counsel", what := "defend Senate parties in civil action when directed", exc := ["subsection (b) applies"], refs := [⟨UsLaw.Usc.T2.«s288c», "b", some 3⟩], quote := "defend the Senate, a committee, subcommittee" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288c», "a/2", some 2⟩, rules := [{ kind := .duty, who := "the Counsel", what := "defend Senate parties in subpena/order proceeding when directed", exc := ["subsection (b) applies"], refs := [⟨UsLaw.Usc.T2.«s288c», "b", some 3⟩], quote := "defend the Senate or a committee" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288c», "b", some 3⟩, rules := [{ kind := .duty, who := "the Counsel", what := "undertake representation of individual only upon their consent", refs := [⟨UsLaw.Usc.T2.«s288c», "a", some 0⟩], quote := "undertaken by the Counsel only upon" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s288d : Coverage :=
+  { sec := UsLaw.Usc.T2.«s288d»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s288d», "a", some 0⟩, rules := [{ kind := .duty, who := "the Counsel", what := "bring civil action to enforce subpena or order when directed", quote := "the Counsel shall bring a civil" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288d», "b", some 1⟩, rules := [{ kind := .effect, who := "committee or subcommittee directive", what := "constitute statutory authorization to bring action", refs := [⟨UsLaw.Usc.T2.«s288d», "a", some 0⟩], quote := "Any directive to the Counsel to" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288d», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s288d», "c/1", some 3⟩, rules := [{ kind := .prohibition, who := "the Senate", what := "not consider resolution directing action unless properly reported", refs := [⟨UsLaw.Usc.T2.«s288d», "a", some 0⟩], quote := "It shall not be in order" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288d», "c/2", some 4⟩, rules := [{ kind := .prohibition, who := "the Senate", what := "not consider resolution unless filed report contains required statement", refs := [⟨UsLaw.Usc.T2.«s288d», "a", some 0⟩, ⟨UsLaw.Usc.T2.«s288d», "c/2/A", some 5⟩, ⟨UsLaw.Usc.T2.«s288d», "c/2/B", some 6⟩, ⟨UsLaw.Usc.T2.«s288d», "c/2/C", some 7⟩, ⟨UsLaw.Usc.T2.«s288d», "c/2/D", some 8⟩], quote := "the report filed by such committee" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288d», "c/2/A", some 5⟩, rules := [{ kind := .procedure, who := "committee", what := "report procedure followed in issuing subpena", refs := [⟨UsLaw.Usc.T2.«s288d», "c", some 2⟩], quote := "the procedure followed in issuing" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288d», "c/2/B", some 6⟩, rules := [{ kind := .procedure, who := "committee", what := "report extent to which subpenaed party complied", refs := [⟨UsLaw.Usc.T2.«s288d», "c", some 2⟩], quote := "the extent to which the party" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288d», "c/2/C", some 7⟩, rules := [{ kind := .procedure, who := "committee", what := "report objections or privileges raised by subpenaed party", refs := [⟨UsLaw.Usc.T2.«s288d», "c", some 2⟩], quote := "any objections or privileges raised" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288d», "c/2/D", some 8⟩, rules := [{ kind := .procedure, who := "committee", what := "report comparative effectiveness of available enforcement proceedings", refs := [⟨UsLaw.Usc.T2.«s288d», "c", some 2⟩], quote := "the comparative effectiveness of bringing" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288d», "d", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s288d», "d/1", some 10⟩, rules := [{ kind := .effect, who := "Congress", what := "enact subsection (c) as exercise of Senate rulemaking power", refs := [⟨UsLaw.Usc.T2.«s288d», "c", some 2⟩], quote := "The provisions of subsection (c) are" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288d», "d/2", some 11⟩, rules := [{ kind := .effect, who := "the Senate", what := "retain constitutional right to change procedural rules", refs := [⟨UsLaw.Usc.T2.«s288d», "c", some 2⟩], quote := "with full recognition of the constitutional" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288d», "e", some 12⟩, rules := [{ kind := .effect, who := "report filed under subsection (c)(2)", what := "not receivable in court of law to extent compliant", refs := [⟨UsLaw.Usc.T2.«s288d», "c/2", some 4⟩], quote := "A report filed pursuant to subsection" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288d», "f", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s288d», "g", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s288d», "g/1", some 15⟩, rules := [{ kind := .effect, who := "section", what := "not limit President pro tempore discretion regarding contempt certification", quote := "Nothing in this section shall limit" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288d», "g/2", some 16⟩, rules := [{ kind := .effect, who := "section", what := "not limit Senate discretion to hold entity in contempt", quote := "the Senate to hold any individual" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s288e : Coverage :=
+  { sec := UsLaw.Usc.T2.«s288e»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s288e», "a", some 0⟩, rules := [{ kind := .duty, who := "the Counsel", what := "intervene or appear as amicus curiae when directed", cond := ["standing exists under Article III"], quote := "the Counsel shall intervene or appear" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288e», "b", some 1⟩, rules := [{ kind := .duty, who := "the Counsel", what := "notify Joint Leadership Group of prospective intervention or appearance", refs := [⟨UsLaw.Usc.T2.«s288e», "a", some 0⟩], quote := "The Counsel shall notify the Joint" },
+        { kind := .duty, who := "Joint Leadership Group", what := "cause Counsel notification to be published in Congressional Record", refs := [⟨UsLaw.Usc.T2.«s288e», "b", some 1⟩], quote := "The Joint Leadership Group shall cause" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288e», "c", some 2⟩, rules := [{ kind := .duty, who := "the Counsel", what := "limit intervention or amicus appearance to powers/responsibilities of Congress", quote := "The Counsel shall limit any intervention" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s1921a : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1921a»,
+noncomputable def c_s288f : Coverage :=
+  { sec := UsLaw.Usc.T2.«s288f»,
     items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1921a», "a", some 0⟩, rules := [{ kind := .power, who := "Capitol Police Board and Chief of Police", what := "sole authority to determine pay and amounts", refs := [⟨UsLaw.Usc.T2.«s1921a», "a/1", some 1⟩, ⟨UsLaw.Usc.T2.«s1921a», "a/2", some 2⟩, ⟨UsLaw.Usc.T2.«s1921a», "a/3", some 3⟩, ⟨UsLaw.Usc.T2.«s1921a», "a/4", some 4⟩, ⟨UsLaw.Usc.T2.«s1921a», "a/5", some 5⟩], quote := "sole and exclusive authority to determine" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1921a», "a/1", some 1⟩, rules := [{ kind := .power, who := "Capitol Police Board and Chief of Police", what := "determine basic, premium, specialty, and merit pay", refs := [⟨UsLaw.Usc.T2.«s1921a», "a", some 0⟩], quote := "rate of basic pay (including the" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1921a», "a/2", some 2⟩, rules := [{ kind := .power, who := "Capitol Police Board and Chief of Police", what := "determine cost-of-living, comparability, locality adjustments", refs := [⟨UsLaw.Usc.T2.«s1921a», "a", some 0⟩], quote := "rate of cost-of-living adjustments, comparability" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1921a», "a/3", some 3⟩, rules := [{ kind := .power, who := "Capitol Police Board and Chief of Police", what := "determine recruitment and relocation bonuses", refs := [⟨UsLaw.Usc.T2.«s1921a», "a", some 0⟩], quote := "amount for recruitment and relocation bonuses" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1921a», "a/4", some 4⟩, rules := [{ kind := .power, who := "Capitol Police Board and Chief of Police", what := "determine retention allowances", refs := [⟨UsLaw.Usc.T2.«s1921a», "a", some 0⟩], quote := "amount for retention allowances" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1921a», "a/5", some 5⟩, rules := [{ kind := .power, who := "Capitol Police Board and Chief of Police", what := "determine educational assistance payments", refs := [⟨UsLaw.Usc.T2.«s1921a», "a", some 0⟩], quote := "amount for educational assistance payments" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1921a», "b", some 6⟩, rules := [{ kind := .effect, who := "determination under subsection (a)", what := "not subject to review or appeal", refs := [⟨UsLaw.Usc.T2.«s1921a», "a", some 0⟩], quote := "not be subject to review or" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1921a», "c", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1921a», "c/1", some 8⟩, rules := [{ kind := .effect, who := "section", what := "does not affect legislative branch review authority", refs := [⟨UsLaw.Usc.T2.«s1921a», "a", some 0⟩], quote := "Nothing in this section may be" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1921a», "c/2", some 9⟩, rules := [{ kind := .effect, who := "section", what := "does not affect statutory rates or amounts", refs := [⟨UsLaw.Usc.T2.«s1921a», "a", some 0⟩], quote := "any rate or amount described in" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1921a», "c/3", some 10⟩, rules := [{ kind := .effect, who := "section", what := "does not affect collective bargaining agreements", quote := "terms of any collective bargaining agreement" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1921a», "d", some 11⟩, rules := [{ kind := .effect, who := "section", what := "applies to fiscal year 2005 forward", quote := "apply with respect to fiscal year" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s1922 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1922»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1922», "", none⟩, rules := [{ kind := .duty, who := "Capitol Police Board", what := "provide unified payroll administration by single authority", quote := "Payroll administration for the Capitol Police" }] }],
+      { loc := ⟨UsLaw.Usc.T2.«s288f», "", none⟩, rules := [{ kind := .duty, who := "the Counsel", what := "serve as representative in requesting immunity order when directed", quote := "the Counsel shall serve as the" }] }],
     worded := [none] }
 
-noncomputable def c_s1923 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1923»,
+noncomputable def c_s288g : Coverage :=
+  { sec := UsLaw.Usc.T2.«s288g»,
     items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1923», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1923», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Capitol Police Board", what := "establish unified basic pay schedules for personnel", quote := "establish and maintain unified schedules of" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1923», "a/2", some 2⟩, rules := [{ kind := .power, who := "Capitol Police Board", what := "adjust basic pay schedules for comparability", refs := [⟨UsLaw.Usc.T2.«s1923», "a/1", some 1⟩], quote := "adjust any schedule established under paragraph" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1923», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "schedule under (1) or (2)", what := "effective only upon approval by congressional committees", refs := [⟨UsLaw.Usc.T2.«s1923», "a/1", some 1⟩, ⟨UsLaw.Usc.T2.«s1923», "a/2", some 2⟩], quote := "take effect only upon approval by" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1923», "a/4", some 4⟩, rules := [{ kind := .effect, who := "approved schedule", what := "has force and effect of law", refs := [⟨UsLaw.Usc.T2.«s1923», "a/3", some 3⟩], quote := "have the force and effect of" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1923», "b", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1923», "b/1", some 6⟩, rules := [{ kind := .duty, who := "Capitol Police Board", what := "prescribe unified leave system regulation for personnel", refs := [⟨UsLaw.Usc.T2.«s1923», "b/1/A", some 7⟩, ⟨UsLaw.Usc.T2.«s1923», "b/1/B", some 8⟩, ⟨UsLaw.Usc.T2.«s1923», "b/1/C", some 9⟩, ⟨UsLaw.Usc.T2.«s1923», "b/1/D", some 10⟩, ⟨UsLaw.Usc.T2.«s1923», "b/1/E", some 11⟩, ⟨UsLaw.Usc.T2.«s1923», "b/1/F", some 12⟩, ⟨UsLaw.Usc.T2.«s1923», "b/1/G", some 13⟩, ⟨UsLaw.Usc.T2.«s1923», "b/1/H", some 14⟩, ⟨UsLaw.Usc.T2.«s1923», "b/1/I", some 15⟩, ⟨UsLaw.Usc.T2.«s1923», "b/1/J", some 16⟩, ⟨UsLaw.Usc.T2.«s1923», "b/1/K", some 17⟩, ⟨UsLaw.Usc.T2.«s1923», "b/1/L", some 18⟩], quote := "prescribe, by regulation, a unified leave" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1923», "b/1/A", some 7⟩, rules := [{ kind := .duty, who := "Capitol Police Board", what := "include annual leave based on service years", refs := [⟨UsLaw.Usc.T2.«s1923», "b/1", some 6⟩], quote := "annual leave, based on years of" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1923», "b/1/B", some 8⟩, rules := [{ kind := .duty, who := "Capitol Police Board", what := "include sick leave provisions", refs := [⟨UsLaw.Usc.T2.«s1923», "b/1", some 6⟩], quote := "sick leave" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1923», "b/1/C", some 9⟩, rules := [{ kind := .duty, who := "Capitol Police Board", what := "include administrative leave provisions", refs := [⟨UsLaw.Usc.T2.«s1923», "b/1", some 6⟩], quote := "administrative leave" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1923», "b/1/D", some 10⟩, rules := [{ kind := .duty, who := "Capitol Police Board", what := "include Family and Medical Leave Act provisions", refs := [⟨UsLaw.Usc.T2.«s1923», "b/1", some 6⟩], quote := "leave under the Family and Medical" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1923», "b/1/E", some 11⟩, rules := [{ kind := .duty, who := "Capitol Police Board", what := "include leave without or reduced pay provisions", refs := [⟨UsLaw.Usc.T2.«s1923», "b/1", some 6⟩], quote := "leave without pay and leave with" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1923», "b/1/F", some 12⟩, rules := [{ kind := .duty, who := "Capitol Police Board", what := "include leave approval by Chief or designee", refs := [⟨UsLaw.Usc.T2.«s1923», "b/1", some 6⟩], quote := "approval of all leave by the" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1923», "b/1/G", some 13⟩, rules := [{ kind := .duty, who := "Capitol Police Board", what := "include order for categories of leave used", refs := [⟨UsLaw.Usc.T2.«s1923», "b/1", some 6⟩], quote := "order in which categories of leave" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1923», "b/1/H", some 14⟩, rules := [{ kind := .duty, who := "Capitol Police Board", what := "include use, accrual, carryover rules and limitations", refs := [⟨UsLaw.Usc.T2.«s1923», "b/1", some 6⟩], quote := "use, accrual, and carryover rules" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1923», "b/1/I", some 15⟩, rules := [{ kind := .duty, who := "Capitol Police Board", what := "include advance annual or sick leave rules", refs := [⟨UsLaw.Usc.T2.«s1923», "b/1", some 6⟩], quote := "advance of annual leave or sick" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1923», "b/1/J", some 16⟩, rules := [{ kind := .duty, who := "Capitol Police Board", what := "include leave buy back for duty injury", refs := [⟨UsLaw.Usc.T2.«s1923», "b/1", some 6⟩], quote := "buy back of annual leave or" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1923», "b/1/K", some 17⟩, rules := [{ kind := .duty, who := "Capitol Police Board", what := "include pre-termination leave and lump sum payment", refs := [⟨UsLaw.Usc.T2.«s1923», "b/1", some 6⟩], quote := "use of accrued leave before termination" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1923», "b/1/L", some 18⟩, rules := [{ kind := .duty, who := "Capitol Police Board", what := "include leave-sharing program", refs := [⟨UsLaw.Usc.T2.«s1923», "b/1", some 6⟩], quote := "a leave-sharing program" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1923», "b/2", some 19⟩, rules := [{ kind := .prohibition, who := "leave system", what := "provide annual or sick leave accrual during LWOP", quote := "may not provide for the accrual" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1923», "b/3", some 20⟩, rules := [{ kind := .procedure, who := "leave system", what := "subject to committee approval and takes legal force", quote := "subject to the approval of the" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1923», "c", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1923», "c/1", some 22⟩, rules := [{ kind := .permission, who := "separated member or civilian employee", what := "receive lump sum payment for accrued annual leave", cond := ["approved by Capitol Police Board"], quote := "paid a lump sum payment for" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1923», "c/2", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1923», "c/2/A", some 24⟩, rules := [{ kind := .effect, who := "lump sum payment", what := "equals pay employee would have received", refs := [⟨UsLaw.Usc.T2.«s1923», "c/1", some 22⟩], quote := "shall equal the pay the member" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1923», "c/2/B", some 25⟩, rules := [{ kind := .effect, who := "lump sum payment", what := "paid from Capitol Police appropriated amounts", refs := [⟨UsLaw.Usc.T2.«s1923», "c/1", some 22⟩], quote := "paid from amounts appropriated to the" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1923», "c/2/C", some 26⟩, rules := [{ kind := .effect, who := "lump sum payment", what := "based on basic pay rate on separation day", refs := [⟨UsLaw.Usc.T2.«s1923», "c/1", some 22⟩], quote := "based on the rate of basic" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1923», "c/2/D", some 27⟩, rules := [{ kind := .effect, who := "lump sum payment", what := "not calculated by extending leave by holidays", refs := [⟨UsLaw.Usc.T2.«s1923», "c/1", some 22⟩, ⟨UsLaw.Usc.T2.«s1923», "c/2/A", some 24⟩], quote := "shall not be calculated on the" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1923», "c/2/E", some 28⟩, rules := [{ kind := .effect, who := "lump sum payment", what := "considered pay for taxation purposes only", refs := [⟨UsLaw.Usc.T2.«s1923», "c/1", some 22⟩], quote := "considered pay for taxation purposes only" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1923», "c/2/F", some 29⟩, rules := [{ kind := .procedure, who := "lump sum payment", what := "paid only after Board Chairman certifies leave", refs := [⟨UsLaw.Usc.T2.«s1923», "c/1", some 22⟩], quote := "paid only after the Chairman of" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1923», "c/3", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1923», "c/3/A", some 31⟩, rules := [{ kind := .right, who := "member or civilian employee", what := "receive lump sum leave payment upon active duty", quote := "receive a lump sum payment for" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1923», "c/3/B", some 32⟩, rules := [{ kind := .right, who := "member or civilian employee", what := "retain accrued leave credit until returning active duty", quote := "elect to have the leave remain" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1923», "c/4", some 33⟩, rules := [{ kind := .power, who := "Capitol Police Board", what := "prescribe regulations for lump sum payments", quote := "prescribe regulations to carry out this" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1923», "d", some 34⟩, rules := [{ kind := .effect, who := "section", what := "appointing authority of congressional officers unaffected", quote := "Nothing in this section shall be" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34] }
+      { loc := ⟨UsLaw.Usc.T2.«s288g», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s288g», "a/1", some 1⟩, rules := [{ kind := .duty, who := "the Counsel", what := "advise, consult, and cooperate with US Attorney for DC", quote := "the United States Attorney for the" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288g», "a/2", some 2⟩, rules := [{ kind := .duty, who := "the Counsel", what := "advise, consult, and cooperate with designated Senate committee", quote := "the committee of the Senate with" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288g», "a/3", some 3⟩, rules := [{ kind := .duty, who := "the Counsel", what := "advise, consult, and cooperate with specified congressional agencies", quote := "the Comptroller General, the Government Accountability" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288g», "a/4", some 4⟩, rules := [{ kind := .duty, who := "the Counsel", what := "advise, consult, and cooperate regarding private counsel", quote := "any Member, officer, or employee" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288g», "a/5", some 5⟩, rules := [{ kind := .duty, who := "the Counsel", what := "advise, consult, and cooperate on Senate privilege questions", quote := "the President pro tempore of the" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288g», "a/6", some 6⟩, rules := [{ kind := .duty, who := "the Counsel", what := "advise, consult, and cooperate with committees on investigation rules", quote := "any committee or subcommittee of the" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288g», "b", some 7⟩, rules := [{ kind := .duty, who := "the Counsel", what := "compile and maintain legal research files from court proceedings", quote := "The Counsel shall compile and maintain" },
+        { kind := .duty, who := "the Counsel", what := "make public court papers and research memoranda available", quote := "Public court papers and other research" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288g», "c", some 8⟩, rules := [{ kind := .duty, who := "the Counsel", what := "perform other consistent duties as directed by Senate", quote := "The Counsel shall perform such other" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
-noncomputable def c_s1926 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1926»,
+noncomputable def c_s288h : Coverage :=
+  { sec := UsLaw.Usc.T2.«s288h»,
     items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1926», "a", some 0⟩, rules := [{ kind := .power, who := "Chief of the Capitol Police", what := "establish educational assistance program for employees", refs := [⟨UsLaw.Usc.T2.«s1926», "a/1", some 1⟩, ⟨UsLaw.Usc.T2.«s1926», "a/2", some 2⟩], quote := "establish an educational assistance program for" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1926», "a/1", some 1⟩, rules := [{ kind := .permission, who := "Capitol Police", what := "agree to repay student loan for employee", refs := [⟨UsLaw.Usc.T2.«s1926», "a", some 0⟩], quote := "to repay (by direct payments on" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1926», "a/2", some 2⟩, rules := [{ kind := .permission, who := "Capitol Police", what := "make direct tuition payments or reimburse expenses", refs := [⟨UsLaw.Usc.T2.«s1926», "a", some 0⟩], quote := "to make direct payments to an" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1926», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1926», "b/1", some 4⟩, rules := [{ kind := .power, who := "Chief of the Capitol Police", what := "apply executive branch student loan repayment regulations", refs := [⟨UsLaw.Usc.T2.«s1926», "a/1", some 1⟩], quote := "make applicable such provisions of" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1926», "b/2", some 5⟩, rules := [{ kind := .prohibition, who := "Capitol Police", what := "reimburse repayments made prior to program agreement", refs := [⟨UsLaw.Usc.T2.«s1926», "a/1", some 1⟩], quote := "may not reimburse any individual under" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1926», "b/3", some 6⟩, rules := [{ kind := .effect, who := "repaid or recovered amount", what := "credited to available salaries or general expenses", refs := [⟨UsLaw.Usc.T2.«s1926», "a/1", some 1⟩], quote := "credited to the appropriation account available" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1926», "c", some 7⟩, rules := [{ kind := .effect, who := "payments under section", what := "total payments per individual capped at $80,000", amt := "$80,000", quote := "may not exceed $80,000" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1926», "d", some 8⟩, rules := [{ kind := .effect, who := "determination under program", what := "not reviewable or appealable in any manner", quote := "not be reviewable or appealable in" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1926», "e", some 9⟩, rules := [{ kind := .effect, who := "section", what := "applies to fiscal year 2003 forward", quote := "apply with respect to fiscal year" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+      { loc := ⟨UsLaw.Usc.T2.«s288h», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s288h», "1", some 0⟩, rules := [{ kind := .duty, who := "the Counsel", what := "vigorously defend Speech or Debate Clause constitutional privilege", quote := "the constitutional privilege from arrest or" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288h», "2", some 1⟩, rules := [{ kind := .duty, who := "the Counsel", what := "vigorously defend Senate constitutional power over elections and members", quote := "the constitutional power of the Senate to" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288h», "3", some 2⟩, rules := [{ kind := .duty, who := "the Counsel", what := "vigorously defend Senate constitutional power over journal secrecy", quote := "the constitutional power of the Senate to" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288h», "4", some 3⟩, rules := [{ kind := .duty, who := "the Counsel", what := "vigorously defend Senate power to determine proceeding rules", quote := "the constitutional power of the Senate to" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288h», "5", some 4⟩, rules := [{ kind := .duty, who := "the Counsel", what := "vigorously defend Necessary and Proper Clause power", quote := "the constitutional power of Congress to" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288h», "6", some 5⟩, rules := [{ kind := .duty, who := "the Counsel", what := "vigorously defend other constitutional powers and responsibilities", quote := "all other constitutional powers and responsibilities" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288h», "7", some 6⟩, rules := [{ kind := .duty, who := "the Counsel", what := "vigorously defend constitutionality of Acts and joint resolutions", quote := "the constitutionality of Acts and joint" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s1927 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1927»,
+noncomputable def c_s288i : Coverage :=
+  { sec := UsLaw.Usc.T2.«s288i»,
     items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1927», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1927», "a/1", some 1⟩, rules := [{ kind := .power, who := "Capitol Police Board", what := "authorize bonus payments", refs := [⟨UsLaw.Usc.T2.«s1927», "a/2", some 2⟩, ⟨UsLaw.Usc.T2.«s1927», "a/3", some 3⟩, ⟨UsLaw.Usc.T2.«s1927», "a/4", some 4⟩, ⟨UsLaw.Usc.T2.«s1927», "a/5", some 5⟩], quote := "may authorize the Chief of the" },
-        { kind := .power, who := "Chief of the Capitol Police", what := "pay recruitment and relocation bonuses", cond := ["Chief determines bonus assists recruitment efforts"], quote := "to pay a bonus to an" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1927», "a/2", some 2⟩, rules := [{ kind := .power, who := "Capitol Police Board", what := "determine bonus amount by regulations", quote := "shall be determined by regulations of" },
-        { kind := .effect, who := "bonus under subsection (a)", what := "capped at 25 percent annual basic pay", amt := "<= 25% annual basic pay", quote := "may not exceed 25 percent of" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1927», "a/3", some 3⟩, rules := [{ kind := .duty, who := "newly appointed individual", what := "enter employment agreement to receive bonus", quote := "contingent upon the individual entering into" },
-        { kind := .duty, who := "separated individual", what := "repay bonus on pro rata basis", cond := ["voluntarily fails or separated for cause"], quote := "shall repay the bonus on a" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1927», "a/4", some 4⟩, rules := [{ kind := .effect, who := "bonus under subsection (a)", what := "paid lump sum and not basic pay", quote := "shall be paid as a lump" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1927», "a/5", some 5⟩, rules := [{ kind := .permission, who := "Chief of the Capitol Police", what := "pay bonus before individual enters on duty", quote := "may be paid to a newly-hired" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1927», "a/6", some 6⟩, rules := [{ kind := .effect, who := "Chief's determination under subsection (a)", what := "not appealable or reviewable in any manner", quote := "shall not be appealable or reviewable" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1927», "b", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1927», "b/1", some 8⟩, rules := [{ kind := .power, who := "Capitol Police Board", what := "authorize Chief to pay retention allowances", refs := [⟨UsLaw.Usc.T2.«s1927», "b/2", some 9⟩, ⟨UsLaw.Usc.T2.«s1927», "b/3", some 10⟩, ⟨UsLaw.Usc.T2.«s1927», "b/4", some 11⟩], quote := "may authorize the Chief to pay" },
-        { kind := .power, who := "Chief of the Capitol Police", what := "pay retention allowance to officer or employee", cond := ["Chief determines bonus assists retention efforts"], quote := "to pay an allowance to an" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1927», "b/2", some 9⟩, rules := [{ kind := .effect, who := "retention allowance", what := "capped at 25 percent basic pay rate", amt := "<= 25% basic pay", quote := "may not exceed 25 percent of" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1927», "b/3", some 10⟩, rules := [{ kind := .effect, who := "retention allowance", what := "not considered part of basic pay", quote := "may not be considered to be" },
-        { kind := .effect, who := "Chief's determination or allowance reduction", what := "not appealable or reviewable in any manner", quote := "shall not be appealable or reviewable" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1927», "b/4", some 11⟩, rules := [{ kind := .duty, who := "Chief of the Capitol Police", what := "pay retention allowance same time as basic", quote := "shall be paid at the same" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1927», "c", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1927», "c/1", some 13⟩, rules := [{ kind := .power, who := "Capitol Police Board", what := "pay incentive or merit bonus", quote := "may pay an incentive or merit" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1927», "c/2", some 14⟩, rules := [{ kind := .effect, who := "bonus under subsection (c)", what := "paid lump sum and not basic pay", quote := "shall be paid as a lump" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1927», "d", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1927», "d/1", some 16⟩, rules := [{ kind := .power, who := "Chief of the Capitol Police", what := "advance meritorious officer one service step", quote := "may be advanced in compensation to" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1927», "d/2", some 17⟩, rules := [{ kind := .power, who := "Chief of the Capitol Police", what := "advance extraordinary officer two service steps", quote := "may be advanced in compensation to" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1927», "e", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1927», "e/1", some 19⟩, rules := [{ kind := .duty, who := "Capitol Police Board", what := "prescribe regulations for payments under section", quote := "shall be carried out in accordance" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1927», "e/2", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1927», "f", some 21⟩, rules := [{ kind := .effect, who := "section 1927", what := "applies to fiscal year 2002 forward", when := "FY 2002 and succeeding fiscal years", quote := "shall apply with respect to fiscal" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
-
-noncomputable def c_s1930 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1930»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1930», "a", some 0⟩, rules := [{ kind := .effect, who := "rate of basic pay upon appointment", what := "must be within minimum and maximum rates", quote := "shall be at a rate within" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1930», "b", some 1⟩, rules := [{ kind := .effect, who := "section 1930", what := "applies to fiscal year 2003 forward", when := "FY 2003 and thereafter", quote := "shall apply to fiscal year 2003" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1931 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1931»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1931», "a", some 0⟩, rules := [{ kind := .power, who := "Chief of the Capitol Police", what := "establish positions designated for specialty assignments", quote := "may establish and determine, from time" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1931», "b", some 1⟩, rules := [{ kind := .right, who := "designated employee", what := "receive additional compensation determined by Chief", amt := "<= 25% annual rate of basic pay; <= Level II Executive Schedule total", refs := [⟨UsLaw.Usc.T2.«s1931», "b/1", some 2⟩, ⟨UsLaw.Usc.T2.«s1931», "b/2", some 3⟩], quote := "shall receive an amount determined by" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1931», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1931», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1931», "c", some 4⟩, rules := [{ kind := .duty, who := "Chief of the Capitol Police", what := "determine manner of paying additional compensation", exc := ["employee ceases specialty assignment or proficiency"], quote := "shall be paid to an employee" },
-        { kind := .effect, who := "loss of additional compensation", what := "does not constitute adverse action", quote := "shall not constitute an adverse action" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1931», "d", some 5⟩, rules := [{ kind := .effect, who := "determination under subsection (a)", what := "not appealable or reviewable in any manner", refs := [⟨UsLaw.Usc.T2.«s1931», "a", some 0⟩], quote := "shall not be appealable or reviewable" }] }],
+      { loc := ⟨UsLaw.Usc.T2.«s288i», "a", some 0⟩, rules := [{ kind := .duty, who := "Counsel", what := "notify Joint Leadership Group and affected parties of conflicts", quote := "the Counsel shall notify the Joint Leadership Group" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288i», "b", some 1⟩, rules := [{ kind := .duty, who := "members of the Joint Leadership Group", what := "recommend action to resolve conflict or inconsistency", when := "upon receipt of notification", refs := [⟨UsLaw.Usc.T2.«s288i», "a", some 0⟩], quote := "the members of the Joint Leadership Group shall recommend" },
+        { kind := .duty, who := "Counsel", what := "take steps necessary to resolve conflict as recommended", cond := ["recommendation is made by two-thirds vote"], refs := [⟨UsLaw.Usc.T2.«s288i», "b", some 1⟩], quote := "Counsel shall take such steps as may be necessary" },
+        { kind := .duty, who := "members of the Joint Leadership Group", what := "publish notification and recommendation in Congressional Record", exc := ["recommendation made by two-thirds vote"], refs := [⟨UsLaw.Usc.T2.«s288i», "b", some 1⟩], quote := "shall cause the notification of conflict or inconsistency and recommendation" },
+        { kind := .duty, who := "Counsel", what := "take action necessary to resolve conflict as recommended", exc := ["Senate directs Counsel otherwise within fifteen days from publication"], refs := [⟨UsLaw.Usc.T2.«s288i», "b", some 1⟩], quote := "Counsel shall take such action as may be necessary" },
+        { kind := .effect, who := "instruction or determination under subsection", what := "not reviewable in any court of law", refs := [⟨UsLaw.Usc.T2.«s288i», "b", some 1⟩], quote := "shall not be reviewable in any court of law" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288i», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s288i», "c/1", some 3⟩, rules := [{ kind := .definition, who := "continuity of session", what := "broken only by an adjournment of Congress sine die", scope := "computation under subsection (b)", refs := [⟨UsLaw.Usc.T2.«s288i», "b", some 1⟩], quote := "continuity of session is broken only" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288i», "c/2", some 4⟩, rules := [{ kind := .effect, who := "computation of fifteen day period", what := "exclude days Senate adjourned over three days to date certain", scope := "subsection (b)", refs := [⟨UsLaw.Usc.T2.«s288i», "b", some 1⟩], quote := "days on which the Senate is not in session" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288i», "d", some 5⟩, rules := [{ kind := .permission, who := "Senate", what := "authorize reimbursement by resolution for representation fees and costs", quote := "Senate may by resolution authorize the reimbursement" },
+        { kind := .effect, who := "reimbursement", what := "paid from funds appropriated to Senate contingent fund", refs := [⟨UsLaw.Usc.T2.«s288i», "d", some 5⟩], quote := "Such reimbursement shall be from funds appropriated" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s1932 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1932»,
+noncomputable def c_s288j : Coverage :=
+  { sec := UsLaw.Usc.T2.«s288j»,
     items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1932», "a", some 0⟩, rules := [{ kind := .duty, who := "Chief of the Capitol Police", what := "apply premium pay limits on annual basis", quote := "shall be applied by the Chief" },
-        { kind := .effect, who := "determination under subsection (a)", what := "not reviewable or appealable in any manner", quote := "shall not be reviewable or appealable" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1932», "b", some 1⟩, rules := [{ kind := .effect, who := "subsection (a)", what := "applies to duty hours on/after Sept 11, 2001", when := "on or after September 11, 2001", refs := [⟨UsLaw.Usc.T2.«s1932», "a", some 0⟩], quote := "shall apply with respect to hours" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1933 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1933»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1933», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1933», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "terminated Capitol Police officer or employee", what := "receive lump-sum for accrued compensatory time", quote := "No officer or employee of the" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1933», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1933», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1933», "b/1", some 4⟩, rules := [{ kind := .power, who := "Chief of the Capitol Police", what := "compensate overtime work of exempt individuals", cond := ["special circumstances", "monetary value established", "within annual compensation cap"], when := "on or after March 4, 2010", refs := [⟨UsLaw.Usc.T2.«s1933», "b/1/A", some 5⟩, ⟨UsLaw.Usc.T2.«s1933», "b/1/B", some 6⟩, ⟨UsLaw.Usc.T2.«s1933», "b/1/C", some 7⟩], quote := "may provide for the compensation of" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1933», "b/1/A", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1933», "b/1/B", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1933», "b/1/C", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1933», "b/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1933», "b/2/A", some 9⟩, rules := [{ kind := .definition, who := "exempt individual", what := "officer or employee exempt from FLSA provisions", quote := "is classified under regulations issued pursuant" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1933», "b/2/B", some 10⟩, rules := [{ kind := .definition, who := "exempt individual", what := "individual whose annual pay rate not specifically established", quote := "whose annual rate of pay is" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1933», "b/3", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1933», "b/3/A", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1933», "b/3/B", some 13⟩, rules := [{ kind := .effect, who := "subparagraph (A)", what := "effective as if enacted in FY2003", exc := ["overtime work performed prior to 2010-03-04"], refs := [⟨UsLaw.Usc.T2.«s1933», "b/3/A", some 12⟩], quote := "shall take effect as if included" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s1934 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1934»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1934», "a", some 0⟩, rules := [{ kind := .power, who := "Chief of the Capitol Police", what := "waive claim arising from erroneous pay", cond := ["joint approval given", "collection against equity and conscience"], refs := [⟨UsLaw.Usc.T2.«s1934», "c/1", some 3⟩, ⟨UsLaw.Usc.T2.«s1934», "c/2", some 4⟩], quote := "may waive in whole or in" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1934», "b", some 1⟩, rules := [{ kind := .duty, who := "Chief of the Capitol Police", what := "investigate waiver application and submit report", quote := "shall investigate each application for the" },
-        { kind := .permission, who := "Comptroller General", what := "investigate application and submit written report", cond := ["aggregate claim exceeds $1,500"], amt := "> $1,500", quote := "may also investigate the application and" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1934», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1934», "c/1", some 3⟩, rules := [{ kind := .prohibition, who := "Chief of the Capitol Police", what := "waive claim if fraud or bad faith", refs := [⟨UsLaw.Usc.T2.«s1934», "a", some 0⟩], quote := "may not exercise the authority to" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1934», "c/2", some 4⟩, rules := [{ kind := .prohibition, who := "Chief of the Capitol Police", what := "waive claim if applied after 3 years", when := "after 3-year period expires", refs := [⟨UsLaw.Usc.T2.«s1934», "a", some 0⟩], quote := "may not exercise the authority to" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1934», "d", some 5⟩, rules := [{ kind := .effect, who := "accountable officer or official", what := "full credit given for waived collection amounts", refs := [⟨UsLaw.Usc.T2.«s1934», "a", some 0⟩], quote := "full credit shall be given for" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1934», "e", some 6⟩, rules := [{ kind := .effect, who := "erroneous payment waived under subsection (a)", what := "deemed valid payment for all purposes", refs := [⟨UsLaw.Usc.T2.«s1934», "a", some 0⟩], quote := "is deemed a valid payment for" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1934», "f", some 7⟩, rules := [{ kind := .effect, who := "section 1934", what := "does not affect other claim compromise authorities", quote := "does not affect any authority under" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1934», "g", some 8⟩, rules := [{ kind := .duty, who := "Chief of the Capitol Police", what := "promulgate rules and regulations", cond := ["approved by House CAO and Senate Secretary"], quote := "shall promulgate rules and regulations to" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1934», "h", some 9⟩, rules := [{ kind := .effect, who := "section 1934", what := "applies after Chief became disbursing officer", quote := "shall apply with respect to payments" }] }],
+      { loc := ⟨UsLaw.Usc.T2.«s288j», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s288j», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "Senate", what := "resolution not referred to committee, with exceptions", exc := ["otherwise required under referenced authority"], quote := "shall not be referred to a committee" },
+        { kind := .procedure, who := "Senate", what := "motion to proceed in order upon introduction or report", quote := "it shall at any time thereafter be in order" },
+        { kind := .procedure, who := "Senate", what := "motion to proceed is highly privileged and not debatable", quote := "highly privileged and not debatable" },
+        { kind := .prohibition, who := "Senate", what := "not amend motion to proceed or move to reconsider", quote := "An amendment to such motion shall not be in order" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288j», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s288j», "a/2/A", some 3⟩, rules := [{ kind := .procedure, who := "Senate", what := "debate limited to ten hours equally divided and controlled", cond := ["motion to proceed to consideration agreed to"], refs := [⟨UsLaw.Usc.T2.«s288j», "a/1", some 1⟩], quote := "debate thereon shall be limited to not more" },
+        { kind := .procedure, who := "Senate", what := "motion further to limit debate is not debatable", quote := "motion further to limit debate shall not be debatable" },
+        { kind := .prohibition, who := "Senate", what := "not amend resolution, move recommit, or move reconsider vote", quote := "No amendment to the resolution shall be in order" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288j», "a/2/B", some 4⟩, rules := [{ kind := .procedure, who := "Senate", what := "decide postponement or other business motions without debate", quote := "shall be decided without debate" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288j», "a/2/C", some 5⟩, rules := [{ kind := .procedure, who := "Senate", what := "decide appeals from Chair relating to rules without debate", quote := "All appeals from the decisions of the Chair" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288j», "b", some 6⟩, rules := [{ kind := .definition, who := "committee", what := "includes Senate standing, select, and special committees", quote := "term “committee” includes standing, select, and special" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288j», "c", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s288j», "c/1", some 8⟩, rules := [{ kind := .effect, who := "provisions of section", what := "considered part of Senate rules superseding inconsistent rules", quote := "considered as part of the rules of the Senate" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288j», "c/2", some 9⟩, rules := [{ kind := .right, who := "Senate", what := "change rules at any time constitutional right recognized", quote := "constitutional right of the Senate to change such rules" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
 
-noncomputable def c_s1941 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1941»,
+noncomputable def c_s288k : Coverage :=
+  { sec := UsLaw.Usc.T2.«s288k»,
     items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1941», "", none⟩, rules := [{ kind := .duty, who := "Capitol Police Board", what := "select and regulate uniform pattern and furnish arms", quote := "shall select and regulate the pattern" },
-        { kind := .duty, who := "member of Capitol Police", what := "carry furnished or authorized arms as prescribed", quote := "shall be carried by each officer" }] }],
-    worded := [none] }
-
-noncomputable def c_s1942 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1942»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1942», "a", some 0⟩, rules := [{ kind := .duty, who := "covered police officer or member", what := "wear uniform bearing US flag or colors", quote := "shall bear a distinctive patch, pin" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1942», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary of Interior", what := "prescribe flag patch regulations for Park Police", quote := "shall prescribe such regulations as may" },
-        { kind := .duty, who := "Secretary of the Treasury", what := "prescribe flag patch regulations for Uniformed Division", quote := "shall prescribe such regulations as may" },
-        { kind := .duty, who := "Capitol Police Board", what := "prescribe flag patch regulations for Capitol Police", quote := "shall prescribe such regulations as may" },
-        { kind := .duty, who := "Mayor of the District of Columbia", what := "prescribe flag patch regulations for Metropolitan Police", quote := "shall prescribe such regulations as may" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1944 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1944»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1944», "", none⟩, rules := [{ kind := .duty, who := "Capitol police officer, private, or watchman", what := "wear regulation uniform when on duty", when := "on duty", quote := "shall, when on duty, wear" }] }],
-    worded := [none] }
-
-noncomputable def c_s1951 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1951»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1951», "", none⟩, rules := [{ kind := .establishment, who := "United States Capitol Police Memorial Fund", what := "established in Treasury of United States", quote := "There is hereby established in the" },
-        { kind := .duty, who := "Capitol Police Board", what := "deposit designated receipts into the Fund", quote := "shall be deposited into the Fund" }] }],
-    worded := [none] }
-
-noncomputable def c_s1952 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1952»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1952», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1952», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Capitol Police Board", what := "pay 50 percent of Fund to Gibson family", exc := ["used or reserved under subsection (b)"], amt := "50%", refs := [⟨UsLaw.Usc.T2.«s1952», "b", some 3⟩], quote := "Fifty percent of such amounts shall" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1952», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Capitol Police Board", what := "pay 50 percent of Fund to Chestnut family", exc := ["used or reserved under subsection (b)"], amt := "50%", refs := [⟨UsLaw.Usc.T2.«s1952», "b", some 3⟩], quote := "Fifty percent of such amounts shall" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1952», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1952», "b/1", some 4⟩, rules := [{ kind := .permission, who := "Capitol Police Board", what := "pay amounts to families of killed employees", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1952», "b/2", some 5⟩, rules := [{ kind := .permission, who := "Capitol Police Board", what := "pay amounts to employees sustaining serious injuries", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s1953 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1953»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1953», "a", some 0⟩, rules := [{ kind := .effect, who := "contribution or gift to Fund", what := "treated as public contribution under title 26", quote := "shall be treated as a contribution" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1953», "b", some 1⟩, rules := [{ kind := .exemption, who := "payment from Fund", what := "exempt from Federal State and local taxes", quote := "shall not be subject to any" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1953», "c", some 2⟩, rules := [{ kind := .exemption, who := "United States Capitol Police Memorial Fund", what := "exempt from tax under title 26", quote := "shall be treated as described in" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s1954 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1954»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1954», "a", some 0⟩, rules := [{ kind := .duty, who := "Capitol Police Board", what := "administer and manage the Fund under regulations", cond := ["approved by Senate Rules and House Oversight"], quote := "shall administer and manage the Fund" },
-        { kind := .duty, who := "Capitol Police Board", what := "pay remaining balance to Gibson and Chestnut families", when := "upon expiration of 6-month period", quote := "shall pay any balance remaining in" },
-        { kind := .duty, who := "Capitol Police Board", what := "appoint financial adviser or trustee for families", quote := "a financial adviser or trustee, as" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1954», "b", some 1⟩, rules := [{ kind := .duty, who := "Capitol Police Board", what := "issue regulations governing line-of-duty payments", refs := [⟨UsLaw.Usc.T2.«s1954», "b/1", some 2⟩, ⟨UsLaw.Usc.T2.«s1954», "b/2", some 3⟩, ⟨UsLaw.Usc.T2.«s1954», "b/3", some 4⟩], quote := "shall issue specific regulations governing the" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1954», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1954», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1954», "b/3", some 4⟩, rules := [] }],
+      { loc := ⟨UsLaw.Usc.T2.«s288k», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s288k», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Attorney General", what := "relieved of responsibility for representational service", when := "upon written notice Counsel undertakes representational service", quote := "relieved of any responsibility with respect to" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288k», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "Attorney General", what := "perform representational service in action or proceeding", exc := ["at request or with approval of Senate"], when := "upon written notice Counsel undertakes representational service", quote := "have no authority to perform such service" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288k», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Attorney General", what := "transfer all materials relevant to authorized representation to Counsel", when := "upon written notice Counsel undertakes representational service", quote := "transfer all materials relevant to the representation" },
+        { kind := .right, who := "Attorney General", what := "intervene or appear as amicus curiae under existing law", quote := "nothing in this subsection shall limit any right" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288k», "b", some 4⟩, rules := [{ kind := .duty, who := "Attorney General", what := "notify Counsel as required by referenced authority", quote := "Attorney General shall notify Counsel as required" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s1961 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1961»,
+noncomputable def c_s288l : Coverage :=
+  { sec := UsLaw.Usc.T2.«s288l»,
     items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1961», "a", some 0⟩, rules := [{ kind := .duty, who := "Capitol Police", what := "police Capitol Buildings and Grounds", quote := "shall police the United States Capitol" },
-        { kind := .power, who := "Capitol Police", what := "enforce laws and make arrests within Grounds", quote := "shall have the power to enforce" },
-        { kind := .power, who := "Capitol Police", what := "make arrests for crimes of violence in DC", quote := "additional authority to make arrests within" },
-        { kind := .power, who := "Metropolitan Police force of District of Columbia", what := "make arrests within Capitol Buildings and Grounds", exc := ["entering buildings or patrolling without Board consent"], quote := "are authorized to make arrests within" },
-        { kind := .definition, who := "grounds", what := "House parking and Capitol property in DC", quote := "the word “grounds” shall include" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1961», "b", some 1⟩, rules := [{ kind := .definition, who := "the United States Capitol Buildings and Grounds", what := "includes facilities acquired by Senate Sergeant at Arms", quote := "shall include any building or facility" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1961», "c", some 2⟩, rules := [{ kind := .definition, who := "the United States Capitol Buildings and Grounds", what := "includes facilities acquired by House CAO", quote := "shall include any building or facility" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1961», "d", some 3⟩, rules := [{ kind := .definition, who := "United States Capitol Buildings and Grounds", what := "includes Library of Congress buildings and grounds", quote := "shall include the Library of Congress" },
-        { kind := .power, who := "local police force", what := "exercise arrest authority on non-DC Library grounds", quote := "authority granted to the Metropolitan Police" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Usc.T2.«s288l», "a", some 0⟩, rules := [{ kind := .right, who := "applicant for intervention", what := "intervention as party or appearance as amicus curiae", exc := ["court finds untimeliness with delay or lack of standing"], quote := "shall be of right and may be denied" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288l», "b", some 1⟩, rules := [{ kind := .right, who := "Counsel, Deputy Counsel, Assistant Counsel, or special counsel", what := "enter appearance in federal or state court without admission", exc := ["admission to practice before United States Supreme Court"], quote := "entitled, for the purpose of performing his functions" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s288l», "c", some 2⟩, rules := [{ kind := .effect, who := "this chapter", what := "confers no standing or jurisdiction against Congress, members, or staff", quote := "Nothing in this chapter shall be construed to confer standing" }] }],
+    worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s1962 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1962»,
+noncomputable def c_s288m : Coverage :=
+  { sec := UsLaw.Usc.T2.«s288m»,
     items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1962», "", none⟩, rules := [{ kind := .power, who := "Capitol Police Board", what := "detail police for duty on Capitol grounds", quote := "is authorized to detail police from" }] }],
+      { loc := ⟨UsLaw.Usc.T2.«s288m», "", none⟩, rules := [{ kind := .procedure, who := "Office expenses", what := "paid from Senate contingent fund upon vouchers approved by Counsel", quote := "expenses of the Office shall be paid from" }] }],
     worded := [none] }
 
-noncomputable def c_s1963 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1963»,
+noncomputable def c_s288n : Coverage :=
+  { sec := UsLaw.Usc.T2.«s288n»,
     items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1963», "", none⟩, rules := [{ kind := .duty, who := "Capitol police", what := "prevent grounds and terraces from misuse", when := "on and after April 29, 1876", quote := "duty of the Capitol police on" }] }],
+      { loc := ⟨UsLaw.Usc.T2.«s288n», "", none⟩, rules := [{ kind := .effect, who := "travel and related expenses funds", what := "subject to Senate Rules and Administration Committee regulations and limitations", quote := "Funds expended by the Senate Legal Counsel" }] }],
     worded := [none] }
 
-noncomputable def c_s1964 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1964»,
+noncomputable def c_s28a : Coverage :=
+  { sec := UsLaw.Usc.T2.«s28a»,
     items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1964», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1964», "a/1", some 1⟩, rules := [{ kind := .effect, who := "unexpended balances", what := "transferred to general expenses appropriation for Capitol Police", when := "October 1, 1995", refs := [⟨UsLaw.Usc.T2.«s1964», "a/2", some 2⟩], quote := "unexpended balances of appropriations specified" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1964», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1964», "a/2/A", some 3⟩, rules := [{ kind := .definition, who := "unexpended balances referred to in paragraph (1)", what := "includes unexpended balance of appropriations for security installations", quote := "unexpended balance of appropriations for" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1964», "a/2/B", some 4⟩, rules := [{ kind := .definition, who := "unexpended balances referred to in paragraph (1)", what := "includes unexpended balance of appropriation for improved security plan", quote := "unexpended balance of the appropriation" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1964», "b", some 5⟩, rules := [{ kind := .effect, who := "responsibility for design and installation", what := "transferred from Architect of the Capitol to Capitol Police Board", when := "October 1, 1995", quote := "responsibility for design and installation" },
-        { kind := .permission, who := "Architect of the Capitol", what := "may approve alterations required for a security system", when := "on and after October 1, 1995", quote := "carried out only with the approval" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1964», "c", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1964», "c/1", some 7⟩, rules := [{ kind := .effect, who := "specified positions and individuals", what := "transferred to the Capitol Police", when := "October 1, 1995", refs := [⟨UsLaw.Usc.T2.«s1964», "c/2", some 8⟩], quote := "all positions specified in paragraph" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1964», "c/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1964», "c/2/A", some 9⟩, rules := [{ kind := .definition, who := "positions referred to in paragraph (1)", what := "positions under the Architect of the Capitol", when := "immediately before October 1, 1995", refs := [⟨UsLaw.Usc.T2.«s1964», "c/2/B", some 10⟩, ⟨UsLaw.Usc.T2.«s1964», "c/2/C", some 11⟩], quote := "under the Architect of the Capitol" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1964», "c/2/B", some 10⟩, rules := [{ kind := .definition, who := "positions referred to in paragraph (1)", what := "positions within Electronics Engineering Division of AOC", when := "immediately before October 1, 1995", refs := [⟨UsLaw.Usc.T2.«s1964», "c/2/A", some 9⟩, ⟨UsLaw.Usc.T2.«s1964», "c/2/C", some 11⟩], quote := "within the Electronics Engineering Division" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1964», "c/2/C", some 11⟩, rules := [{ kind := .definition, who := "positions referred to in paragraph (1)", what := "positions related to design or installation of security systems", when := "immediately before October 1, 1995", refs := [⟨UsLaw.Usc.T2.«s1964», "c/2/A", some 9⟩, ⟨UsLaw.Usc.T2.«s1964», "c/2/B", some 10⟩], quote := "related to the design or installation" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1964», "c/3", some 12⟩, rules := [{ kind := .right, who := "transferred individual", what := "entitled to credit of annual and sick leave without adjustment", refs := [⟨UsLaw.Usc.T2.«s1964», "c/1", some 7⟩], quote := "All annual leave and sick leave" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s1965 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1965»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1965», "a", some 0⟩, rules := [{ kind := .effect, who := "responsibility for maintenance", what := "transferred from Architect of the Capitol to Capitol Police Board", when := "October 1, 1996", quote := "responsibility for maintenance of security systems" },
-        { kind := .permission, who := "Architect of the Capitol", what := "may approve alterations required for security system maintenance", when := "on and after October 1, 1996", quote := "carried out only with the approval" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1965», "b/1", some 2⟩, rules := [{ kind := .effect, who := "specified positions and individuals", what := "transferred to the Capitol Police", when := "October 1, 1996", refs := [⟨UsLaw.Usc.T2.«s1965», "b/2", some 3⟩], quote := "all positions specified in paragraph" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1965», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1965», "b/2/A", some 4⟩, rules := [{ kind := .definition, who := "positions referred to in paragraph (1)", what := "positions under the Architect of the Capitol", when := "immediately before October 1, 1996", refs := [⟨UsLaw.Usc.T2.«s1965», "b/2/B", some 5⟩, ⟨UsLaw.Usc.T2.«s1965», "b/2/C", some 6⟩], quote := "under the Architect of the Capitol" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1965», "b/2/B", some 5⟩, rules := [{ kind := .definition, who := "positions referred to in paragraph (1)", what := "positions within Electronics Engineering Division of AOC", when := "immediately before October 1, 1996", refs := [⟨UsLaw.Usc.T2.«s1965», "b/2/A", some 4⟩, ⟨UsLaw.Usc.T2.«s1965», "b/2/C", some 6⟩], quote := "within the Electronics Engineering Division" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1965», "b/2/C", some 6⟩, rules := [{ kind := .definition, who := "positions referred to in paragraph (1)", what := "positions related to maintenance of security systems", when := "immediately before October 1, 1996", refs := [⟨UsLaw.Usc.T2.«s1965», "b/2/A", some 4⟩, ⟨UsLaw.Usc.T2.«s1965», "b/2/B", some 5⟩], quote := "related to the maintenance of security" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1965», "b/3", some 7⟩, rules := [{ kind := .right, who := "transferred individual", what := "entitled to credit of annual and sick leave without adjustment", refs := [⟨UsLaw.Usc.T2.«s1965», "b/1", some 2⟩], quote := "All annual leave and sick leave" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s1965a : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1965a»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1965a», "", none⟩, rules := [{ kind := .prohibition, who := "anyone", what := "must not use funds to install permanent above-ground fencing", scope := "perimeter of US Capitol Grounds", quote := "None of the funds made available" }] }],
+      { loc := ⟨UsLaw.Usc.T2.«s28a», "", none⟩, rules := [{ kind := .duty, who := "Speaker of the House of Representatives", what := "prepare updated compilation of House precedents every two years", quote := "prepare an updated compilation of such" },
+        { kind := .effect, who := "Copies of the Compilation of Precedents", what := "be printed in quantity available to Members and committees", quote := "printed in sufficient quantity to be" }] }],
     worded := [none] }
 
-noncomputable def c_s1966 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1966»,
+noncomputable def c_s28b : Coverage :=
+  { sec := UsLaw.Usc.T2.«s28b»,
     items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1966», "a", some 0⟩, rules := [{ kind := .power, who := "United States Capitol Police", what := "protect Member, officer, or immediate family member", cond := ["Capitol Police Board determines protection necessary"], scope := "any area of the United States", quote := "authorized to protect, in any area" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1966», "b", some 1⟩, rules := [{ kind := .power, who := "Capitol Police Board or designee", what := "detail members of US Capitol Police to provide protection", quote := "authorized, in accordance with regulations issued" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1966», "c", some 2⟩, rules := [{ kind := .power, who := "member of the United States Capitol Police", what := "arrest without warrant or utilize Capitol Police equipment and property", scope := "in performance of protective duties", quote := "authorized (1) to make arrests without" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1966», "d", some 3⟩, rules := [{ kind := .penalty, who := "whoever", what := "fine up to $300 or imprisonment up to one year, or both", cond := ["knowingly and willfully obstructs protective member"], amt := "$300 fine, 1 year imprisonment", quote := "shall be fined not more than" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1966», "e", some 4⟩, rules := [{ kind := .effect, who := "section", what := "does not supersede other Federal or MPD protective authority", quote := "Nothing contained in this section shall" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1966», "f", some 5⟩, rules := [{ kind := .definition, who := "United States", what := "several States, District of Columbia, territories and possessions", quote := "the term “United States” means each" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+      { loc := ⟨UsLaw.Usc.T2.«s28b», "a", some 0⟩, rules := [{ kind := .effect, who := "two thousand sets of the Precedents", what := "be printed and bound as a public document", amt := "2000 sets", quote := "There shall be printed and bound" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s28b», "b", some 1⟩, rules := [{ kind := .effect, who := "number of sets authorized", what := "be in lieu of usual copies for binding and distribution", refs := [⟨UsLaw.Usc.T2.«s28b», "", none⟩, ⟨UsLaw.Usc.T2.«s28e», "", none⟩], quote := "shall be in lieu of the usual" }] }],
+    worded := [some 0, some 1] }
 
-noncomputable def c_s1966a : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1966a»,
+noncomputable def c_s28c : Coverage :=
+  { sec := UsLaw.Usc.T2.«s28c»,
     items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1966a», "", none⟩, rules := [{ kind := .duty, who := "United States Capitol Police", what := "perform threat assessment for former Speakers of the House", quote := "United States Capitol Police shall perform" },
-        { kind := .right, who := "former Speaker of the House", what := "receive Capitol Police protective detail for up to one year", cond := ["warranted", "former Speaker does not decline"], amt := "up to 1 year", quote := "former Speaker shall receive a United" },
-        { kind := .permission, who := "former Speaker of the House", what := "may decline protective detail at any time", quote := "option to decline such protective detail" },
-        { kind := .duty, who := "United States Capitol Police", what := "perform threat assessment to determine whether extension is warranted", when := "at conclusion of one year period", quote := "shall perform a threat assessment to" },
-        { kind := .power, who := "United States Capitol Police", what := "extend protective detail beyond initial one year period", cond := ["concurrence of former Speaker", "determined warranted"], quote := "may be extended beyond the initial" },
-        { kind := .power, who := "United States Capitol Police", what := "enter into MOUs with state and local law enforcement agencies", quote := "authorized to enter into Memoranda of" }] }],
+      { loc := ⟨UsLaw.Usc.T2.«s28c», "a", some 0⟩, rules := [{ kind := .duty, who := "Director of the Government Publishing Office", what := "deliver one set of Precedents to each 95th Congress Member", amt := "1 set", quote := "shall deliver one set of the" },
+        { kind := .duty, who := "Director of the Government Publishing Office", what := "stamp recipient Member name on front cover of each volume", quote := "shall be legibly stamped on the" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s28c», "b", some 1⟩, rules := [{ kind := .right, who := "Member of Congress following 95th Congress", what := "receive one set of Precedents upon written request", exc := ["Member theretofore received a set"], amt := "1 set", quote := "shall be entitled to receive one" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s28c», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s28c», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Director of the Government Publishing Office", what := "distribute five sets each to Vice President, Speaker, President pro tempore", amt := "5 sets", quote := "each, five sets;" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s28c», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Director of the Government Publishing Office", what := "distribute three sets each to House majority and minority leaders", amt := "3 sets", quote := "each, three sets;" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s28c», "c/3", some 5⟩, rules := [{ kind := .duty, who := "Director of the Government Publishing Office", what := "distribute sixty sets to House Parliamentarian", amt := "60 sets", quote := "to the Parliamentarian of the House of Representatives, sixty sets;" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s28c», "c/4", some 6⟩, rules := [{ kind := .duty, who := "Director of the Government Publishing Office", what := "distribute five sets to Senate Parliamentarian", amt := "5 sets", quote := "to the Parliamentarian of the Senate, five sets;" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s28c», "c/5", some 7⟩, rules := [{ kind := .duty, who := "Director of the Government Publishing Office", what := "distribute two sets each to House Clerk and Sergeant at Arms", amt := "2 sets", quote := "each two sets;" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s28c», "c/6", some 8⟩, rules := [{ kind := .duty, who := "Director of the Government Publishing Office", what := "distribute two sets each to Senate Secretary and Sergeant at Arms", amt := "2 sets", quote := "each, two sets;" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s28c», "c/7", some 9⟩, rules := [{ kind := .duty, who := "Director of the Government Publishing Office", what := "distribute two sets to superintendent of House document room", amt := "2 sets", quote := "to the superintendent of the House document room, two sets;" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s28c», "c/8", some 10⟩, rules := [{ kind := .duty, who := "Director of the Government Publishing Office", what := "distribute two sets to superintendent of Senate document room", amt := "2 sets", quote := "to the superintendent of the Senate document room, two sets;" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s28c», "c/9", some 11⟩, rules := [{ kind := .duty, who := "Director of the Government Publishing Office", what := "distribute one hundred fifty sets to Library of Congress", amt := "150 sets", quote := "one hundred and fifty sets;" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s28c», "c/10", some 12⟩, rules := [{ kind := .duty, who := "Director of the Government Publishing Office", what := "distribute three sets to National Archives", amt := "3 sets", quote := "to the National Archives, three sets;" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s28c», "c/11", some 13⟩, rules := [{ kind := .duty, who := "Director of the Government Publishing Office", what := "distribute twelve sets to District of Columbia government", amt := "12 sets", quote := "to the government of the District of Columbia, twelve sets;" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s28c», "c/12", some 14⟩, rules := [{ kind := .duty, who := "Director of the Government Publishing Office", what := "distribute two sets to Smithsonian Institute", amt := "2 sets", quote := "to the Smithsonian Institute, two sets;" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s28c», "c/13", some 15⟩, rules := [{ kind := .duty, who := "Director of the Government Publishing Office", what := "distribute one set to each State, territory, or possession legislative library", amt := "1 set", quote := "possession of the United States, one set;" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s28c», "c/14", some 16⟩, rules := [{ kind := .duty, who := "Director of the Government Publishing Office", what := "distribute eight hundred sixteen sets to Superintendent of Documents", amt := "816 sets", quote := "eight hundred and sixteen sets for" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s28d : Coverage :=
+  { sec := UsLaw.Usc.T2.«s28d»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s28d», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s28d», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Director of the Government Publishing Office", what := "distribute four sets to each standing or joint committee of Congress", amt := "4 sets", quote := "four sets;" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s28d», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Director of the Government Publishing Office", what := "distribute five sets to House Legislative Counsel", amt := "5 sets", quote := "to the office of the Legislative Counsel of the House of Representatives, five sets;" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s28d», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Director of the Government Publishing Office", what := "distribute five sets to Senate Legislative Counsel", amt := "5 sets", quote := "to the office of the Legislative Counsel of the Senate, five sets;" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s28d», "a/4", some 4⟩, rules := [{ kind := .duty, who := "Director of the Government Publishing Office", what := "distribute four sets to House library", amt := "4 sets", quote := "to the library of the House of Representatives, four sets;" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s28d», "a/5", some 5⟩, rules := [{ kind := .duty, who := "Director of the Government Publishing Office", what := "distribute two sets to Senate library", amt := "2 sets", quote := "to the library of the Senate, two sets;" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s28d», "a/6", some 6⟩, rules := [{ kind := .duty, who := "Director of the Government Publishing Office", what := "distribute nine sets to Supreme Court library", amt := "9 sets", quote := "to the library of the Supreme Court of the United States, nine sets;" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s28d», "a/7", some 7⟩, rules := [{ kind := .duty, who := "Director of the Government Publishing Office", what := "distribute three sets to House Official Reporter of Debates", amt := "3 sets", quote := "three sets; and" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s28d», "a/8", some 8⟩, rules := [{ kind := .duty, who := "Director of the Government Publishing Office", what := "distribute three sets to Senate Official Reporter of Debates", amt := "3 sets", quote := "to the office of the Official Reporter of Debates of the Senate, three sets." }] },
+      { loc := ⟨UsLaw.Usc.T2.«s28d», "b", some 9⟩, rules := [{ kind := .effect, who := "set of Precedents distributed under subsection (a)", what := "be for official use and stamped Property of United States Government", refs := [⟨UsLaw.Usc.T2.«s28d», "a", some 0⟩], quote := "shall be for official use. Each" },
+        { kind := .effect, who := "set of Precedents distributed under subsection (a)", what := "remain United States property upon delivery", refs := [⟨UsLaw.Usc.T2.«s28d», "a", some 0⟩], quote := "shall become and remain the property" },
+        { kind := .prohibition, who := "person", what := "remove distributed set from building where designated library or office located", refs := [⟨UsLaw.Usc.T2.«s28d», "a", some 0⟩], quote := "may not be removed from the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s28e : Coverage :=
+  { sec := UsLaw.Usc.T2.«s28e»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s28e», "a", some 0⟩, rules := [{ kind := .duty, who := "Joint Committee on Printing", what := "direct distribution of surplus sets of Precedents", refs := [⟨UsLaw.Usc.T2.«s28b», "a", some 0⟩], quote := "shall be distributed under the direction" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s28e», "b", some 1⟩, rules := [{ kind := .power, who := "Joint Committee on Printing", what := "authorize printing, binding, and distribution of additional sets of Precedents", quote := "may from time to time authorize" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s29 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s29»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s29», "", none⟩, rules := [{ kind := .duty, who := "Parliamentarian of the House of Representatives", what := "prepare, compile, and maintain cumulative condensed version of House precedents", quote := "shall prepare, compile, and maintain on" },
+        { kind := .duty, who := "Parliamentarian of the House of Representatives", what := "have condensed version printed for each Congress", quote := "shall have such matter printed for" },
+        { kind := .duty, who := "Parliamentarian of the House of Representatives", what := "provide printed copy to each Member in each Congress", quote := "shall provide a printed copy thereof" },
+        { kind := .permission, who := "Parliamentarian of the House of Representatives", what := "distribute additional printed copies as considered advisable", quote := "may make such other distribution of" },
+        { kind := .power, who := "Parliamentarian of the House of Representatives", what := "appoint and fix pay of personnel", quote := "may appoint and fix the pay" },
+        { kind := .power, who := "Parliamentarian of the House of Representatives", what := "utilize services of Library of Congress and GPO personnel", quote := "utilize the services of personnel of" }] }],
     worded := [none] }
 
-noncomputable def c_s1967 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1967»,
+noncomputable def c_s291 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s291»,
     items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1967», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1967», "a/1", some 1⟩, rules := [{ kind := .power, who := "member of the Capitol Police", what := "arrest and enforce laws for crime of violence", scope := "within District of Columbia", refs := [⟨UsLaw.Usc.T2.«s1967», "d", some 12⟩], quote := "authority to make arrests and otherwise" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1967», "a/2", some 2⟩, rules := [{ kind := .power, who := "member of the Capitol Police", what := "arrest and enforce laws for crime of violence in member's presence", cond := ["member in performance of official duties"], scope := "within District of Columbia", refs := [⟨UsLaw.Usc.T2.«s1967», "d", some 12⟩], quote := "within the District of Columbia, with" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1967», "a/3", some 3⟩, rules := [{ kind := .power, who := "member of the Capitol Police", what := "arrest and enforce to prevent imminent loss of life or injury", cond := ["officer in performance of official duties"], scope := "within District of Columbia", quote := "to prevent imminent loss of life" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1967», "a/4", some 4⟩, rules := [{ kind := .power, who := "member of the Capitol Police", what := "arrest and enforce laws", scope := "area described under subsection (b)(1)", refs := [⟨UsLaw.Usc.T2.«s1967», "b/1", some 9⟩], quote := "within the area described under subsection" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1967», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1967», "a/5/A", some 6⟩, rules := [{ kind := .power, who := "member of the Capitol Police", what := "arrest and enforce laws for crime of violence in member's presence", cond := ["member in performance of official duties"], scope := "area described under subsection (b)(2)", refs := [⟨UsLaw.Usc.T2.«s1967», "b/2", some 10⟩, ⟨UsLaw.Usc.T2.«s1967», "d", some 12⟩], quote := "with respect to any crime of" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1967», "a/5/B", some 7⟩, rules := [{ kind := .power, who := "member of the Capitol Police", what := "arrest and enforce to prevent imminent loss of life or injury", cond := ["officer in performance of official duties"], scope := "area described under subsection (b)(2)", refs := [⟨UsLaw.Usc.T2.«s1967», "b/2", some 10⟩], quote := "to prevent imminent loss of life" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1967», "b", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1967», "b/1", some 9⟩, rules := [{ kind := .definition, who := "area referred to in subsection (a)(4)", what := "boundary from H St, 7th St, M St, to 3rd St", refs := [⟨UsLaw.Usc.T2.«s1967», "a/4", some 4⟩], quote := "area referred to in subsection (a)(4)" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1967», "b/2", some 10⟩, rules := [{ kind := .definition, who := "area referred to under subsection (a)(5)", what := "boundary from Constitution Ave, 3rd St, Independence Ave, 14th St", refs := [⟨UsLaw.Usc.T2.«s1967», "a/5", some 5⟩], quote := "area referred to under subsection (a)(5)" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1967», "c", some 11⟩, rules := [{ kind := .effect, who := "section", what := "does not affect authority of Metropolitan Police force", scope := "area described in subsection (b)", refs := [⟨UsLaw.Usc.T2.«s1967», "b", some 8⟩], quote := "This section does not affect the" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1967», "d", some 12⟩, rules := [{ kind := .definition, who := "crime of violence", what := "has the meaning given that term in cited section", quote := "term “crime of violence” has the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+      { loc := ⟨UsLaw.Usc.T2.«s291», "", none⟩, rules := [{ kind := .purpose, who := "Congress", what := "provide classification system for equitable compensation and efficient personnel utilization", quote := "purpose of this chapter to provide a classification system" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s291», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s291», "1/A", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s291», "1/B", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s291», "2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s291», "3", some 4⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s1968 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1968»,
+noncomputable def c_s292 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s292»,
     items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1968», "a", some 0⟩, rules := [{ kind := .power, who := "Chief of the Capitol Police", what := "designate member of Capitol Police for citation release", cond := ["approved by Capitol Police Board"], quote := "may designate a member of the" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1968», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1968», "b/1", some 2⟩, rules := [{ kind := .power, who := "Superior Court of the District of Columbia", what := "appoint designated Capitol Police member to take bail or collateral", refs := [⟨UsLaw.Usc.T2.«s1968», "a", some 0⟩], quote := "Superior Court of the District of" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1968», "b/1/A", some 3⟩, rules := [{ kind := .power, who := "member of the Capitol Police", what := "exercise citation power under DC Code section 23-1110(b)", refs := [⟨UsLaw.Usc.T2.«s1968», "b/1", some 2⟩], quote := "citation power described in subsection (b)" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1968», "b/1/B", some 4⟩, rules := [{ kind := .effect, who := "DC Code section 23-1110(b)(4)", what := "applies with respect to citations under subparagraph (A)", refs := [⟨UsLaw.Usc.T2.«s1968», "b/1/A", some 3⟩], quote := "paragraph (4) of subsection (b)" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1968», "b/2", some 5⟩, rules := [{ kind := .power, who := "United States District Court for the District of Columbia", what := "authorize designated Capitol Police member to take bond", refs := [⟨UsLaw.Usc.T2.«s1968», "a", some 0⟩], quote := "power to authorize the member of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+      { loc := ⟨UsLaw.Usc.T2.«s292», "", none⟩, rules := [{ kind := .effect, who := "chapter", what := "applies to specified House positions", quote := "chapter shall apply to" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s292», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s292», "2", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s292», "3", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s292», "4", some 3⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s1969 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1969»,
+noncomputable def c_s293 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s293»,
     items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1969», "a", some 0⟩, rules := [{ kind := .power, who := "Capitol Police Board", what := "regulate vehicular and other traffic and make regulations therefor", scope := "within United States Capitol Grounds", quote := "exclusive charge and control of the" },
-        { kind := .power, who := "Capitol Police Board", what := "prescribe penalties up to $300 fine or 90 days imprisonment", amt := "$300 fine, 90 days imprisonment", quote := "prescribe penalties for violation of such" },
-        { kind := .effect, who := "District of Columbia Traffic Act of 1925", what := "provisions with specific penalties apply to Capitol Grounds", scope := "United States Capitol Grounds", quote := "provisions of the District of Columbia" },
-        { kind := .procedure, who := "Corporation Counsel of the District of Columbia", what := "prosecute violations in Superior Court upon information", scope := "Superior Court of DC", quote := "Prosecutions for violation of such regulations" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1969», "b", some 1⟩, rules := [{ kind := .duty, who := "Capitol Police Board", what := "promulgate regulations under this section", quote := "Regulations authorized to be promulgated under" },
-        { kind := .effect, who := "District of Columbia traffic regulations", what := "apply to Capitol Grounds until Board regulations become effective", scope := "United States Capitol Grounds", quote := "traffic regulations of the District of" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1969», "c", some 2⟩, rules := [{ kind := .procedure, who := "Capitol Police Board", what := "print adopted regulations in daily newspapers", scope := "District of Columbia", quote := "printed in one or more of" },
-        { kind := .effect, who := "regulations", what := "effective ten days after publication date", exc := ["Board makes immediate parking, diverting, or closing regulation"], quote := "not become effective until the expiration" },
-        { kind := .effect, who := "parking, diverting, or closing regulation", what := "effective immediately upon placing conspicuous signs", cond := ["Capitol Police Board deems advisable"], quote := "effective immediately upon placing at the" },
-        { kind := .appropriation, who := "expenses incurred under this subsection", what := "payable from Uniforms and Equipment, Capitol Police appropriation", quote := "payable from the appropriation “Uniforms and" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1969», "d", some 3⟩, rules := [{ kind := .duty, who := "Mayor of the District of Columbia", what := "cooperate with Board in preparing regulations upon request", quote := "duty of the Mayor of the" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Usc.T2.«s293», "a/1", some 1⟩, rules := [{ kind := .power, who := "Committee on House Oversight", what := "establish, maintain, and revise House Employees Schedule", quote := "committee”) shall establish and maintain, and" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s293», "a/1/A", some 2⟩, rules := [{ kind := .power, who := "Committee on House Oversight", what := "determine number of compensation levels in HS schedule", refs := [⟨UsLaw.Usc.T2.«s293», "a/1", some 1⟩], quote := "composed of such number of compensation levels" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s293», "a/1/B", some 3⟩, rules := [{ kind := .effect, who := "compensation level", what := "consists of twelve compensation steps", refs := [⟨UsLaw.Usc.T2.«s293», "a/1", some 1⟩], quote := "Each compensation level shall consist of twelve" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s293», "a/1/C", some 4⟩, rules := [{ kind := .power, who := "Committee on House Oversight", what := "determine per annum rate for each step within statutory maximum", refs := [⟨UsLaw.Usc.T2.«s293», "a/1", some 1⟩], quote := "shall be in such amount as the committee deems" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s293», "a/2", some 5⟩, rules := [{ kind := .duty, who := "House of Representatives", what := "pay compensation for HS positions in accordance with schedule", refs := [⟨UsLaw.Usc.T2.«s293», "a/1", some 1⟩], quote := "rates of compensation for such positions shall be" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s293», "b", some 6⟩, rules := [{ kind := .power, who := "Committee on House Oversight", what := "establish, maintain, and revise prevailing-rate House Wage Schedule", quote := "committee shall establish and maintain, and" },
+        { kind := .duty, who := "House of Representatives", what := "pay compensation for HWS positions in accordance with schedule", refs := [⟨UsLaw.Usc.T2.«s293», "b", some 6⟩], quote := "rates of compensation for such positions shall be" },
+        { kind := .effect, who := "positions under Chief Administrative Officer", what := "include Capitol telephone exchange positions for HWS adjustments", exc := ["memorandum of understanding described in ref is in effect"], when := "2002 and succeeding years", refs := [⟨UsLaw.Usc.T2.«s293», "b", some 6⟩], quote := "positions under the Chief Administrative Officer shall include" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s1970 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1970»,
+noncomputable def c_s294 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s294»,
     items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1970», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1970», "a/1", some 1⟩, rules := [{ kind := .permission, who := "Executive departments and agencies", what := "provide services, equipment, and facilities on temporary reimbursable basis", cond := ["requested by Capitol Police Board or under (a)(4)"], refs := [⟨UsLaw.Usc.T2.«s1970», "a/4", some 6⟩], quote := "may assist the United States Capitol" },
-        { kind := .permission, who := "Executive departments and agencies", what := "provide services, equipment, and facilities on permanent reimbursable basis", cond := ["advance written request of Capitol Police Board"], quote := "permanent and reimbursable basis upon advance" },
-        { kind := .permission, who := "Department of Defense and Coast Guard", what := "provide protective assistance on temporary basis without reimbursement", quote := "Department of Defense and the Coast" },
-        { kind := .duty, who := "Capitol Police Board", what := "consult with leadership Members of Congress before requesting", exc := ["in an emergency"], quote := "Capitol Police Board shall consult with" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1970», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "persons other than duly authorized federal officers or employees", what := "must not order, purchase, lease, or procure services or equipment", quote := "No services (including personnel), equipment, or" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1970», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1970», "a/3/A", some 4⟩, rules := [{ kind := .exemption, who := "Department of Defense or Coast Guard", what := "may expend appropriated funds for temporary protective assistance", refs := [⟨UsLaw.Usc.T2.«s1970», "a/3", some 3⟩], quote := "expenditures made by the Department of" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1970», "a/3/B", some 5⟩, rules := [{ kind := .exemption, who := "Executive departments and agencies", what := "may expend funds for assistance reimbursed by Capitol Police", refs := [⟨UsLaw.Usc.T2.«s1970», "a/3", some 3⟩], quote := "expenditures made by Executive departments and" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1970», "a/4", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1970», "a/4/A", some 7⟩, rules := [{ kind := .procedure, who := "assisting entity", what := "provide assistance consistent with sections 1961 and 1966 authority", refs := [⟨UsLaw.Usc.T2.«s1961», "", none⟩, ⟨UsLaw.Usc.T2.«s1966», "", none⟩], quote := "consistent with the authority of the" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1970», "a/4/B", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1970», "a/4/B/i", some 9⟩, rules := [{ kind := .procedure, who := "assisting entity", what := "provide assistance upon written request of Capitol Police Board", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1970», "a/4/B/ii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1970», "a/4/B/ii/I", some 11⟩, rules := [{ kind := .procedure, who := "assisting entity", what := "provide assistance upon written request of Senate Sergeant at Arms", cond := ["in an emergency relating to Senate"], quote := "Sergeant at Arms and Doorkeeper of" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1970», "a/4/B/ii/II", some 12⟩, rules := [{ kind := .procedure, who := "assisting entity", what := "provide assistance upon written request of House Sergeant at Arms", cond := ["in an emergency relating to House"], quote := "Sergeant at Arms of the House" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1970», "a/4/B/ii/III", some 13⟩, rules := [{ kind := .procedure, who := "assisting entity", what := "provide assistance upon written request of Chief of Capitol Police", cond := ["Chief determines necessary to prevent disruption"], refs := [⟨UsLaw.Usc.T2.«s1961», "", none⟩], quote := "Chief of the Capitol Police, if" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1970», "a/4/C/i", some 15⟩, rules := [{ kind := .procedure, who := "assisting entity", what := "provide assistance on temporary and reimbursable basis", quote := "on a temporary and reimbursable basis" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1970», "a/4/C/ii", some 16⟩, rules := [{ kind := .procedure, who := "assisting entity", what := "provide assistance on permanent reimbursable basis upon advance request", quote := "permanent reimbursable basis upon advance written" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1970», "a/4/C/iii", some 17⟩, rules := [{ kind := .procedure, who := "Department of Defense and Coast Guard", what := "provide assistance on temporary basis without reimbursement", refs := [⟨UsLaw.Usc.T2.«s1970», "a/1", some 1⟩], quote := "temporary basis without reimbursement by the" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1970», "a/5", some 18⟩, rules := [{ kind := .power, who := "Capitol Police Board", what := "revoke assistance request made under paragraph (4)(B)(ii)(III)", refs := [⟨UsLaw.Usc.T2.«s1970», "a/4/B/ii/III", some 13⟩], quote := "Capitol Police Board may revoke a" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1970», "b", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1970», "b/1", some 20⟩, rules := [{ kind := .duty, who := "head of assisting Executive department or agency", what := "submit annual expenditure report to Chairman of Board", when := "not later than 90 days after FY end", quote := "head of that department or agency" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1970», "b/2", some 21⟩, rules := [{ kind := .procedure, who := "head of assisting Executive department or agency", what := "include detailed account of expenditures in report", refs := [⟨UsLaw.Usc.T2.«s1970», "b/1", some 20⟩], quote := "report submitted under paragraph (1) shall" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1970», "b/3", some 22⟩, rules := [{ kind := .duty, who := "Chairman of the Capitol Police Board", what := "submit summary of reports to House and Senate Appropriations", when := "after receipt of all reports", refs := [⟨UsLaw.Usc.T2.«s1970», "b/2", some 21⟩], quote := "Chairman of the Capitol Police Board" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1970», "c", some 23⟩, rules := [{ kind := .effect, who := "section", what := "takes effect January 10, 2002", when := "January 10, 2002", quote := "section shall take effect on January" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
+      { loc := ⟨UsLaw.Usc.T2.«s294», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Committee on House Oversight", what := "prescribe, revise, and maintain current position standards", quote := "duty of the committee to prescribe, revise" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s294», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s294», "a/2/A", some 3⟩, rules := [{ kind := .duty, who := "position standards", what := "provide for separation of positions into classes", refs := [⟨UsLaw.Usc.T2.«s294», "a/1", some 1⟩], quote := "provide for the separation of such positions" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s294», "a/2/B", some 4⟩, rules := [{ kind := .duty, who := "position standards", what := "govern placement of positions into compensation levels", refs := [⟨UsLaw.Usc.T2.«s294», "a/1", some 1⟩], quote := "govern the placement of such positions in" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s294», "b/1", some 6⟩, rules := [{ kind := .duty, who := "Clerk, Sergeant at Arms, CAO, and Inspector General", what := "prepare, revise, and maintain current position descriptions", quote := "shall prepare, revise, and (on a current basis)" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s294», "b/1/A", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s294», "b/1/B", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s294», "b/1/C", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s294», "b/2", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s294», "b/2/A", some 11⟩, rules := [{ kind := .duty, who := "position descriptions", what := "describe in detail duties, responsibilities, and qualifications", refs := [⟨UsLaw.Usc.T2.«s294», "b/1", some 6⟩], quote := "describe in detail the actual duties" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s294», "b/2/B", some 12⟩, rules := [{ kind := .duty, who := "position descriptions", what := "provide accurate position titles", refs := [⟨UsLaw.Usc.T2.«s294», "b/1", some 6⟩], quote := "provide a position title for such position" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s294», "b/2/C", some 13⟩, rules := [{ kind := .duty, who := "position descriptions", what := "govern placement of position in its appropriate class", refs := [⟨UsLaw.Usc.T2.«s294», "b/1", some 6⟩], quote := "govern the placement of such position in" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s294», "c", some 14⟩, rules := [{ kind := .duty, who := "Clerk, Sergeant at Arms, CAO, and Inspector General", what := "transmit position descriptions and pertinent information to committee", refs := [⟨UsLaw.Usc.T2.«s294», "b/1", some 6⟩], quote := "transmit to the committee, at such times" },
+        { kind := .duty, who := "Committee on House Oversight", what := "keep transmitted information on file", refs := [⟨UsLaw.Usc.T2.«s294», "c", some 14⟩], quote := "transmitted shall be kept on file in the committee" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s294», "d", some 15⟩, rules := [{ kind := .power, who := "Committee on House Oversight", what := "conduct surveys and studies of organization units and positions", quote := "conduct surveys and studies of all organization" },
+        { kind := .power, who := "Committee on House Oversight", what := "ascertain duties, responsibilities, and qualification facts", quote := "ascertain on a current basis the facts" },
+        { kind := .power, who := "Committee on House Oversight", what := "prepare and revise position descriptions", quote := "prepare and revise the position description of" },
+        { kind := .power, who := "Committee on House Oversight", what := "place positions in appropriate classes and levels", quote := "place any such position in its appropriate" },
+        { kind := .power, who := "Committee on House Oversight", what := "decide whether positions are in appropriate classes and levels", quote := "decide whether any such position is in" },
+        { kind := .power, who := "Committee on House Oversight", what := "reclassify positions when facts warrant", quote := "change any such position from one class" },
+        { kind := .power, who := "Committee on House Oversight", what := "prescribe organization and position titles", quote := "prescribe such organization and position titles as" },
+        { kind := .effect, who := "committee actions under subsection", what := "binding on House officers and units and basis for payment", refs := [⟨UsLaw.Usc.T2.«s294», "d", some 15⟩], quote := "actions of the committee shall be binding" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s294», "d/1", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s294», "d/2", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s294», "d/3", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s294», "d/4", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s294», "d/5", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s294», "d/6", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s294», "d/7", some 22⟩, rules := [] }],
+    worded := [some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
 
-noncomputable def c_s1971 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1971»,
+noncomputable def c_s295 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s295»,
     items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1971», "", none⟩, rules := [{ kind := .permission, who := "United States Capitol Police", what := "accept contributions of meals and refreshments during emergency", when := "on or after November 12, 2001", quote := "United States Capitol Police may accept" }] }],
+      { loc := ⟨UsLaw.Usc.T2.«s295», "", none⟩, rules := [{ kind := .duty, who := "Committee on House Oversight", what := "place positions in appropriate class and level under standards", refs := [⟨UsLaw.Usc.T2.«s294», "", none⟩], quote := "committee shall place each position (in existence" },
+        { kind := .power, who := "Committee on House Oversight", what := "change position class or compensation level when circumstances warrant", quote := "committee is authorized, when circumstances so warrant" },
+        { kind := .effect, who := "committee actions under section", what := "binding on House officer and unit and basis for compensation", quote := "actions of the committee under this section shall be binding" }] }],
     worded := [none] }
 
-noncomputable def c_s1972 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1972»,
+noncomputable def c_s296 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s296»,
     items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1972», "", none⟩, rules := [{ kind := .permission, who := "Capitol Police Board", what := "accept comfort and incidental items and services during emergencies", when := "on or after January 10, 2002", quote := "Capitol Police Board may accept contributions" }] }],
-    worded := [none] }
-
-noncomputable def c_s1973 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1973»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1973», "", none⟩, rules := [{ kind := .power, who := "Capitol Police Board", what := "incur obligations and make expenditures for emergency meals and support", when := "on or after November 12, 2001", quote := "Capitol Police Board may incur obligations" }] }],
-    worded := [none] }
-
-noncomputable def c_s1974 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1974»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1974», "a", some 0⟩, rules := [{ kind := .power, who := "Chief of the Capitol Police", what := "appoint special officers during emergency", cond := ["emergency determined by Board, concurrent resolution, or Chief"], refs := [⟨UsLaw.Usc.T2.«s1974», "a/1", some 1⟩, ⟨UsLaw.Usc.T2.«s1974», "a/2", some 2⟩], quote := "Chief of the Capitol Police may" },
-        { kind := .effect, who := "appointment by Chief of Capitol Police", what := "remains in effect for period of emergency", exc := ["Capitol Police Board revokes request for assistance"], refs := [⟨UsLaw.Usc.T2.«s1970», "a/4/B/ii/III", some 13⟩, ⟨UsLaw.Usc.T2.«s1970», "a/5", some 18⟩], quote := "appointment under this section due to" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1974», "a/1", some 1⟩, rules := [{ kind := .permission, who := "Chief of the Capitol Police", what := "appoint available law enforcement officer as special officer", refs := [⟨UsLaw.Usc.T2.«s1974», "a", some 0⟩], quote := "law enforcement officer from any Federal" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1974», "a/2", some 2⟩, rules := [{ kind := .permission, who := "Chief of the Capitol Police", what := "appoint available uniformed services member as special officer", refs := [⟨UsLaw.Usc.T2.«s1974», "a", some 0⟩], quote := "member of the uniformed services, including" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1974», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1974», "b/1", some 4⟩, rules := [{ kind := .prohibition, who := "special officer", what := "must not receive pay for service as special officer", exc := ["pay received from employing agency or service"], quote := "serve without pay for service performed" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1974», "b/2", some 5⟩, rules := [{ kind := .duty, who := "special officer", what := "serve no longer than period specified at appointment", quote := "serve as a special officer no" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1974», "b/3", some 6⟩, rules := [{ kind := .exemption, who := "special officer", what := "not a Federal employee by reason of service", exc := ["as provided under paragraph (4)"], refs := [⟨UsLaw.Usc.T2.«s1974», "b/4", some 7⟩], quote := "not be a Federal employee by" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1974», "b/4", some 7⟩, rules := [{ kind := .effect, who := "special officer", what := "deemed Government employee for 28 U.S.C. ch. 171 purposes", cond := ["acting within scope of office or employment"], quote := "shall be an employee of the" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1974», "c", some 8⟩, rules := [{ kind := .permission, who := "Capitol Police", what := "enter into reimbursement agreements with agencies", quote := "Nothing in this section shall prohibit" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1974», "d", some 9⟩, rules := [{ kind := .power, who := "Capitol Police Board", what := "prescribe regulations to carry out section", cond := ["approved jointly by Speaker and Majority Leader"], quote := "Capitol Police Board may prescribe regulations" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1974», "e", some 10⟩, rules := [{ kind := .effect, who := "section", what := "takes effect February 20, 2003", when := "February 20, 2003", quote := "section shall take effect on February" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s1975 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1975»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1975», "a", some 0⟩, rules := [{ kind := .definition, who := "United States", what := "States, DC, territories and possessions of US", quote := "the term “United States” means" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1975», "b", some 1⟩, rules := [{ kind := .permission, who := "member of the Capitol Police", what := "travel outside of the United States", cond := ["travel with or preparing for Senator", "performing security advisory and liaison functions", "prior approval from Sergeant at Arms"], refs := [⟨UsLaw.Usc.T2.«s1975», "b/1", some 2⟩, ⟨UsLaw.Usc.T2.«s1975», "b/2", some 3⟩, ⟨UsLaw.Usc.T2.«s1975», "b/3", some 4⟩], quote := "may travel outside of the United States" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1975», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1975», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1975», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1975», "c", some 5⟩, rules := [{ kind := .effect, who := "subsection (b)", what := "does not authorize performance of law enforcement functions", refs := [⟨UsLaw.Usc.T2.«s1975», "b", some 1⟩], quote := "Subsection (b) shall not be construed" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1975», "d", some 6⟩, rules := [{ kind := .right, who := "Capitol Police", what := "reimbursement for overtime pay, travel, and related expenses", quote := "Capitol Police shall be reimbursed" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1975», "e", some 7⟩, rules := [{ kind := .effect, who := "amounts received", what := "credited to Capitol Police accounts and available for two years", refs := [⟨UsLaw.Usc.T2.«s1975», "d", some 6⟩], quote := "credited to the accounts established" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1975», "f", some 8⟩, rules := [{ kind := .effect, who := "this section", what := "applies to fiscal year 2005 and thereafter", quote := "apply to fiscal year 2005" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s1975a : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1975a»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1975a», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1975a», "a/1", some 1⟩, rules := [{ kind := .permission, who := "member of the Capitol Police", what := "travel outside of United States for official duty", cond := ["travel with or preparing House Leadership", "prior approval of Sergeant at Arms"], refs := [⟨UsLaw.Usc.T2.«s1975a», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T2.«s1975a», "a/1/B", some 3⟩], quote := "may travel outside of the United States" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1975a», "a/1/A", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1975a», "a/1/B", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1975a», "a/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1975a», "a/2/A", some 5⟩, rules := [{ kind := .definition, who := "House Leadership office", what := "office with appropriation under heading House Leadership Offices", quote := "the term “House Leadership office” means" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1975a», "a/2/B", some 6⟩, rules := [{ kind := .definition, who := "Member of the House of Representatives", what := "includes Delegate or Resident Commissioner to Congress", quote := "includes a Delegate or Resident Commissioner" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1975a», "a/2/C", some 7⟩, rules := [{ kind := .definition, who := "United States", what := "States, DC, territories and possessions of US", quote := "the term “United States” means" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1975a», "b", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1975a», "b/1", some 9⟩, rules := [{ kind := .duty, who := "Sergeant at Arms of House", what := "reimburse Capitol Police for overtime, travel, related expenses", quote := "shall reimburse the Capitol Police" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1975a», "b/2", some 10⟩, rules := [{ kind := .effect, who := "amounts received", what := "credited to Capitol Police accounts and available for two years", refs := [⟨UsLaw.Usc.T2.«s1975a», "b/1", some 9⟩], quote := "credited to the accounts established" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1975a», "c", some 11⟩, rules := [{ kind := .effect, who := "this section", what := "applies to fiscal year 2017 and thereafter", quote := "apply with respect to fiscal year 2017" }] }],
+      { loc := ⟨UsLaw.Usc.T2.«s296», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s296», "a/1", some 1⟩, rules := [{ kind := .duty, who := "House of Representatives", what := "advance employee to steps 2-4 after one year satisfactory service", quote := "to steps 2, 3, and 4" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s296», "a/2", some 2⟩, rules := [{ kind := .duty, who := "House of Representatives", what := "advance employee to steps 5-7 after two years satisfactory service", quote := "to steps 5, 6, and 7" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s296», "a/3", some 3⟩, rules := [{ kind := .duty, who := "House of Representatives", what := "advance employee to steps 8-10 after three years satisfactory service", quote := "to steps 8, 9, and 10" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s296», "a/4", some 4⟩, rules := [{ kind := .duty, who := "House of Representatives", what := "advance employee to steps 11-12 after five years satisfactory service", quote := "to steps 11 and 12" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s296», "b", some 5⟩, rules := [{ kind := .effect, who := "employee compensation increase", what := "causes new full waiting period to commence for step increase", refs := [⟨UsLaw.Usc.T2.«s296», "a", some 0⟩], quote := "receipt of an increase in compensation during" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s296», "c", some 6⟩, rules := [{ kind := .exemption, who := "increase granted by law or schedule adjustment", what := "not considered compensation increase restarting waiting period", refs := [⟨UsLaw.Usc.T2.«s296», "b", some 5⟩], quote := "shall not be held or considered to be an increase" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s296», "d", some 7⟩, rules := [{ kind := .right, who := "employee with Armed Forces service", what := "preserve successive step increase benefit under committee regulations", refs := [⟨UsLaw.Usc.T2.«s296», "a", some 0⟩], quote := "benefit of successive step increases under subsection (a)" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s296», "e", some 8⟩, rules := [{ kind := .power, who := "Committee on House Oversight", what := "establish, maintain, and revise automatic advancement system for HWS", quote := "committee shall establish and maintain, and" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s296», "e/1", some 9⟩, rules := [{ kind := .power, who := "Committee on House Oversight", what := "prescribe regulation restarting waiting period upon compensation increase", refs := [⟨UsLaw.Usc.T2.«s296», "e", some 8⟩], quote := "receipt of an increase in compensation during" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s296», "e/2", some 10⟩, rules := [{ kind := .power, who := "Committee on House Oversight", what := "prescribe regulation exempting general pay increases from restarting waiting period", refs := [⟨UsLaw.Usc.T2.«s296», "e/1", some 9⟩], quote := "any increase in compensation granted by law" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s296», "e/3", some 11⟩, rules := [{ kind := .power, who := "Committee on House Oversight", what := "prescribe regulations preserving step increase benefits during military service", refs := [⟨UsLaw.Usc.T2.«s296», "e", some 8⟩], quote := "benefit of successive step increases under such system" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
-noncomputable def c_s1976 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1976»,
+noncomputable def c_s297 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s297»,
     items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1976», "a", some 0⟩, rules := [{ kind := .permission, who := "Capitol Police", what := "accept donation of animals for canine units", quote := "may accept the donation of animals" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1976», "b", some 1⟩, rules := [{ kind := .effect, who := "this section", what := "applies to fiscal year 2005 and thereafter", quote := "apply with respect to fiscal year 2005" }] }],
+      { loc := ⟨UsLaw.Usc.T2.«s297», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s297», "a/1", some 1⟩, rules := [{ kind := .right, who := "employee promoted or reclassified to higher HS level", what := "receive lowest step matching two steps above prior step", refs := [⟨UsLaw.Usc.T2.«s297», "a", some 0⟩], quote := "at the rate of the lowest step for which the rate of compensation equals" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s297», "a/2", some 2⟩, rules := [{ kind := .right, who := "employee promoted or reclassified to higher HS level", what := "receive lowest step exceeding prior rate by two steps", exc := ["a/1 applies"], refs := [⟨UsLaw.Usc.T2.«s297», "a", some 0⟩], quote := "at the rate of the lowest step for which the rate of compensation exceeds" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s297», "a/3", some 3⟩, rules := [{ kind := .right, who := "employee promoted or reclassified to higher HS level", what := "receive highest step rate or prior rate, whichever higher", exc := ["a/1 or a/2 applies"], refs := [⟨UsLaw.Usc.T2.«s297», "a", some 0⟩], quote := "highest step of such higher compensation level" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s297», "b", some 4⟩, rules := [{ kind := .power, who := "Committee on House Oversight", what := "provide regulations for HWS promotions and reclassifications", quote := "committee may provide by regulations for the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s298 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s298»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s298», "", none⟩, rules := [{ kind := .power, who := "Committee on House Oversight", what := "place demoted or reclassified employee in appropriate lower step", quote := "placed by the committee in such step" }] }],
+    worded := [none] }
+
+noncomputable def c_s29a : Coverage :=
+  { sec := UsLaw.Usc.T2.«s29a»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s29a», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s29a», "a/1", some 1⟩, rules := [{ kind := .power, who := "majority leader or minority leader of the House of Representatives", what := "call caucus or conference of reelected Members and Members-elect", when := "even-numbered year", quote := "may at any time during any" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s29a», "a/2", some 2⟩, rules := [{ kind := .duty, who := "majority leader or minority leader of the House of Representatives", what := "file notice with Clerk designating caucus or conference date", cond := ["leader calls caucus or conference"], refs := [⟨UsLaw.Usc.T2.«s29a», "a/1", some 1⟩], quote := "he or she shall file with" },
+        { kind := .duty, who := "Clerk of the House of Representatives", what := "furnish Member-elect written notification of caucus or conference", when := "as soon as possible after election", quote := "the Clerk shall furnish each Member-elect" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s29a», "a/3", some 3⟩, rules := [{ kind := .power, who := "chairman of party caucus or conference", what := "call organizational caucus or conference", cond := ["vacancy occurs in leader office"], refs := [⟨UsLaw.Usc.T2.«s29a», "a/1", some 1⟩, ⟨UsLaw.Usc.T2.«s29a», "a/2", some 2⟩], quote := "may call an organizational caucus or" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s29a», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s29a», "b/1/A", some 6⟩, rules := [{ kind := .right, who := "Member-elect or reelected Member", what := "be paid for one round trip between residence and Washington, D.C.", amt := "1 round trip", refs := [⟨UsLaw.Usc.T2.«s29a», "a", some 0⟩], quote := "shall be paid for one round" },
+        { kind := .duty, who := "Finance Office of the House", what := "issue transportation request form before caucus or conference", quote := "Payment shall be made through the" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s29a», "b/1/B", some 7⟩, rules := [{ kind := .right, who := "Member-elect", what := "be reimbursed on per diem or other basis for attendance expenses", exc := ["incumbent Member reelected to ensuing Congress"], refs := [⟨UsLaw.Usc.T2.«s29a», "a", some 0⟩], quote := "shall in addition be reimbursed on" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s29a», "b/2", some 8⟩, rules := [{ kind := .effect, who := "payments and reimbursements under paragraph (1)", what := "be made pursuant to Committee on House Oversight regulations", refs := [⟨UsLaw.Usc.T2.«s29a», "b/1/A", some 6⟩, ⟨UsLaw.Usc.T2.«s29a», "b/1/B", some 7⟩], quote := "shall be made as provided (with" },
+        { kind := .effect, who := "reimbursements", what := "be paid on special voucher forms prescribed by Committee", quote := "Reimbursements shall be paid on special" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s29a», "c", some 9⟩, rules := [{ kind := .effect, who := "applicable accounts of the House of Representatives", what := "be available to carry out section", quote := "are made available to carry out" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s29a», "d", some 10⟩, rules := [{ kind := .effect, who := "subsections (b) and (c)", what := "apply to orientation program attendance with party leader approval", refs := [⟨UsLaw.Usc.T2.«s29a», "b", some 4⟩, ⟨UsLaw.Usc.T2.«s29a», "c", some 9⟩], quote := "subsections (b) and (c) shall apply" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s30 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s30»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s30», "", none⟩, rules := [{ kind := .effect, who := "term of Member or Senator as trustee or director", what := "continue until two months after first meeting of next Congress", quote := "shall continue until the expiration of" }] }],
+    worded := [none] }
+
+noncomputable def c_s300 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s300»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s300», "", none⟩, rules := [{ kind := .power, who := "Committee on House Oversight", what := "authorize additional positions permanently or temporarily up to six months", quote := "committee may authorize the establishment of additional" },
+        { kind := .appropriation, who := "applicable accounts of House of Representatives", what := "pays compensation for additional authorized positions", quote := "compensation of each such position may be paid" },
+        { kind := .prohibition, who := "House of Representatives", what := "not establish additional position without committee authorization", quote := "additional position of the kind to which this chapter applies shall not be established" }] }],
+    worded := [none] }
+
+noncomputable def c_s301 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s301»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s301», "", none⟩, rules := [{ kind := .effect, who := "chapter", what := "does not affect non-covered position creation or appointing authorities", quote := "This chapter shall not be held or considered" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s301», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s301», "2", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s302 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s302»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s302», "", none⟩, rules := [{ kind := .power, who := "Committee on House Oversight", what := "prescribe regulations to carry out chapter", quote := "committee is authorized to prescribe such regulations" }] }],
+    worded := [none] }
+
+noncomputable def c_s303 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s303»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s303», "", none⟩, rules := [{ kind := .effect, who := "basic compensation rate for dual compensation laws", what := "equals rate that with general additions equals schedule per annum rate", quote := "rate of basic compensation of each employee" }] }],
+    worded := [none] }
+
+noncomputable def c_s30a : Coverage :=
+  { sec := UsLaw.Usc.T2.«s30a»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s30a», "a", some 0⟩, rules := [{ kind := .exemption, who := "elected official of legislative branch", what := "need not serve on Federal, State, or local jury", quote := "no elected official of the legislative" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s30a», "b", some 1⟩, rules := [{ kind := .definition, who := "Elected official of the legislative branch", what := "Member of House, Senator, specified Delegates, and Resident Commissioner", quote := "“Elected official of the legislative branch” shall" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s1977 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1977»,
+noncomputable def c_s30b : Coverage :=
+  { sec := UsLaw.Usc.T2.«s30b»,
     items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1977», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1977», "a/1", some 1⟩, rules := [{ kind := .power, who := "Chief of the Capitol Police", what := "settle tort claims against United States", exc := ["claim by Member or employee of Congress"], refs := [⟨UsLaw.Usc.T2.«s1977», "a/2", some 2⟩], quote := "may consider, ascertain, determine, compromise, adjust" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1977», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1977», "a/2/A", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1977», "a/2/A/i", some 4⟩, rules := [{ kind := .duty, who := "Chief of the Capitol Police", what := "notify applicable Committee Chairman within 14 days of claim", when := "not later than 14 days after receipt", quote := "notify the Chairman of the applicable Committee" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1977», "a/2/A/ii", some 5⟩, rules := [{ kind := .duty, who := "Chief of the Capitol Police", what := "submit claim resolution proposal for Chairman approval", when := "not later than 90 days after receipt", quote := "submit a proposal for the resolution" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1977», "a/2/B", some 6⟩, rules := [{ kind := .power, who := "Chairman of applicable Committee", what := "extend 90-day period up to 90 days for good cause", refs := [⟨UsLaw.Usc.T2.«s1977», "a/2/A/ii", some 5⟩], quote := "may be extended for an additional period" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1977», "a/2/C", some 7⟩, rules := [{ kind := .other, who := "Chairman of applicable Committee", what := "approval must be consistent with FTCA terms", quote := "Nothing in this paragraph may be construed" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1977», "a/2/D", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1977», "a/2/D/i", some 9⟩, rules := [{ kind := .definition, who := "applicable Committee", what := "Senate Rules and Administration Committee for Senate claims", quote := "the Committee on Rules and Administration" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1977», "a/2/D/ii", some 10⟩, rules := [{ kind := .definition, who := "applicable Committee", what := "House Administration Committee for House claims", quote := "the Committee on House Administration" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1977», "a/3", some 11⟩, rules := [{ kind := .effect, who := "Chief of the Capitol Police", what := "deemed head of Federal agency for Capitol Police", quote := "shall be the head of a Federal" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1977», "a/4", some 12⟩, rules := [{ kind := .power, who := "Capitol Police Board", what := "prescribe regulations to carry out subsection (a)", refs := [⟨UsLaw.Usc.T2.«s1977», "a", some 0⟩], quote := "prescribe regulations to carry out this subsection" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1977», "b", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1977», "b/1", some 14⟩, rules := [{ kind := .power, who := "Capitol Police Board", what := "prescribe regulations applying property loss settlement provisions", quote := "may prescribe regulations to apply the provisions" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1977», "b/2", some 15⟩, rules := [{ kind := .prohibition, who := "Capitol Police Board", what := "settlements must not exceed statutory claim limits", refs := [⟨UsLaw.Usc.T2.«s1977», "b/1", some 14⟩], quote := "No settlement and payment of a claim" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1977», "c", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1977», "c/1", some 17⟩, rules := [{ kind := .effect, who := "this section", what := "does not affect judgments or settlements under cited provision", quote := "Nothing in this section may be construed" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1977», "c/2", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1977», "c/2/A", some 19⟩, rules := [{ kind := .effect, who := "this section", what := "does not affect authority for settlements under cited provision", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1977», "c/2/B", some 20⟩, rules := [{ kind := .effect, who := "this section", what := "does not affect authority for payments under cited provision", quote := "payment under" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1977», "d", some 21⟩, rules := [{ kind := .effect, who := "this section", what := "applies to fiscal year 2005 and thereafter", quote := "apply to fiscal year 2005" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
+      { loc := ⟨UsLaw.Usc.T2.«s30b», "a", some 0⟩, rules := [{ kind := .duty, who := "Majority and Minority Leaders of the Senate", what := "recognize Senator notice of intent to object only upon specified submissions", refs := [⟨UsLaw.Usc.T2.«s30b», "a/1", some 1⟩, ⟨UsLaw.Usc.T2.«s30b», "a/2", some 2⟩], quote := "shall recognize a notice of intent" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s30b», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "Senator", what := "submit notice of intent in writing to leader or designee", quote := "submits the notice of intent in" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s30b», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "Senator", what := "submit notice for Congressional Record and calendar within 6 session days", when := "not later than 6 session days", refs := [⟨UsLaw.Usc.T2.«s30b», "b", some 3⟩], quote := "submits for inclusion in the Congressional" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s30b», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s30b», "b/1", some 4⟩, rules := [{ kind := .duty, who := "Secretary of the Senate", what := "establish Notice of Intent to Object to Proceeding calendar section", quote := "shall establish for both the Senate" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s30b», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s30b», "b/2/A", some 6⟩, rules := [{ kind := .duty, who := "Secretary of the Senate", what := "include name of each Senator filing notice in section", refs := [⟨UsLaw.Usc.T2.«s30b», "a/2", some 2⟩, ⟨UsLaw.Usc.T2.«s30b», "b/1", some 4⟩], quote := "the name of each Senator filing" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s30b», "b/2/B", some 7⟩, rules := [{ kind := .duty, who := "Secretary of the Senate", what := "include objected measure or matter in section", refs := [⟨UsLaw.Usc.T2.«s30b», "b/1", some 4⟩], quote := "the measure or matter covered by" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s30b», "b/2/C", some 8⟩, rules := [{ kind := .duty, who := "Secretary of the Senate", what := "include date objection was filed in section", refs := [⟨UsLaw.Usc.T2.«s30b», "b/1", some 4⟩], quote := "the date the objection was filed." }] },
+      { loc := ⟨UsLaw.Usc.T2.«s30b», "b/3", some 9⟩, rules := [{ kind := .exemption, who := "Senator", what := "need not submit notification if objection withdrawn within 6 session days", refs := [⟨UsLaw.Usc.T2.«s30b», "a/2", some 2⟩], quote := "is not required to submit a" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s30b», "c", some 10⟩, rules := [{ kind := .permission, who := "Senator", what := "have calendar item removed by submitting notice for Congressional Record", refs := [⟨UsLaw.Usc.T2.«s30b», "b", some 3⟩], quote := "may have an item with respect" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
-noncomputable def c_s1978 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1978»,
+noncomputable def c_s351 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s351»,
     items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1978», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Chief of the Capitol Police", what := "deploy officers outside jurisdiction without prior notice and approval", exc := ["responding to threat", "intelligence", "protective services"], refs := [⟨UsLaw.Usc.T2.«s1978», "a/1", some 1⟩, ⟨UsLaw.Usc.T2.«s1978», "a/2", some 2⟩, ⟨UsLaw.Usc.T2.«s1978», "b", some 3⟩], quote := "may not deploy any officer outside" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1978», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1978», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1978», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1978», "b/1", some 4⟩, rules := [{ kind := .exemption, who := "Chief of the Capitol Police", what := "deployment permitted to respond to imminent threat or emergency", refs := [⟨UsLaw.Usc.T2.«s1978», "a", some 0⟩], quote := "Responding to an imminent threat or emergency" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1978», "b/2", some 5⟩, rules := [{ kind := .exemption, who := "Chief of the Capitol Police", what := "deployment permitted for intelligence gathering", refs := [⟨UsLaw.Usc.T2.«s1978», "a", some 0⟩], quote := "Intelligence gathering." }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1978», "b/3", some 6⟩, rules := [{ kind := .exemption, who := "Chief of the Capitol Police", what := "deployment permitted to provide protective services", refs := [⟨UsLaw.Usc.T2.«s1978», "a", some 0⟩], quote := "Providing protective services." }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1978», "c", some 7⟩, rules := [{ kind := .effect, who := "this section", what := "applies to fiscal year 2005 and thereafter", quote := "apply with respect to fiscal year 2005" }] }],
+      { loc := ⟨UsLaw.Usc.T2.«s351», "", none⟩, rules := [{ kind := .establishment, who := "Citizens' Commission on Public Service and Compensation", what := "commission established", quote := "established a commission to be known as" }] }],
+    worded := [none] }
+
+noncomputable def c_s352 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s352»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s352», "1", some 0⟩, rules := [{ kind := .establishment, who := "Commission", what := "consist of 11 members appointed from private life", quote := "Commission shall be composed of 11" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s352», "1/A", some 1⟩, rules := [{ kind := .power, who := "President", what := "appoint 2 members to Commission", refs := [⟨UsLaw.Usc.T2.«s352», "1", some 0⟩], quote := "2 appointed by the President" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s352», "1/B", some 2⟩, rules := [{ kind := .power, who := "President pro tempore of the Senate", what := "appoint 1 member upon majority and minority leaders recommendation", refs := [⟨UsLaw.Usc.T2.«s352», "1", some 0⟩], quote := "1 appointed by the President pro" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s352», "1/C", some 3⟩, rules := [{ kind := .power, who := "Speaker of the House of Representatives", what := "appoint 1 member to Commission", refs := [⟨UsLaw.Usc.T2.«s352», "1", some 0⟩], quote := "1 appointed by the Speaker" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s352», "1/D", some 4⟩, rules := [{ kind := .power, who := "Chief Justice of the United States", what := "appoint 2 members to Commission", refs := [⟨UsLaw.Usc.T2.«s352», "1", some 0⟩], quote := "2 appointed by the Chief" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s352», "1/E", some 5⟩, rules := [{ kind := .power, who := "Administrator of General Services", what := "appoint 5 members in accordance with paragraph (4)", refs := [⟨UsLaw.Usc.T2.«s352», "1", some 0⟩, ⟨UsLaw.Usc.T2.«s352», "4", some 11⟩], quote := "5 appointed by the Administrator" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s352», "2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s352», "2/A", some 7⟩, rules := [{ kind := .prohibition, who := "officer or employee of the Federal Government", what := "serve as a member of the Commission", refs := [⟨UsLaw.Usc.T2.«s352», "2", some 6⟩], quote := "No person shall serve" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s352», "2/B", some 8⟩, rules := [{ kind := .prohibition, who := "person registered or required to register under Lobbying Act", what := "serve as a member of the Commission", refs := [⟨UsLaw.Usc.T2.«s352», "2", some 6⟩], quote := "No person shall serve" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s352», "2/C", some 9⟩, rules := [{ kind := .prohibition, who := "parent, sibling, spouse, child, or dependent relative", what := "serve as Commission member if relative barred", refs := [⟨UsLaw.Usc.T2.«s352», "2", some 6⟩, ⟨UsLaw.Usc.T2.«s352», "2/A", some 7⟩, ⟨UsLaw.Usc.T2.«s352», "2/B", some 8⟩], quote := "No person shall serve" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s352», "3", some 10⟩, rules := [{ kind := .duty, who := "appointing authorities under (1)(A)-(D)", what := "select members without regard to political affiliation", refs := [⟨UsLaw.Usc.T2.«s352», "1/A", some 1⟩, ⟨UsLaw.Usc.T2.«s352», "1/B", some 2⟩, ⟨UsLaw.Usc.T2.«s352», "1/C", some 3⟩, ⟨UsLaw.Usc.T2.«s352», "1/D", some 4⟩], quote := "selected without regard to political affiliation" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s352», "4", some 11⟩, rules := [{ kind := .duty, who := "Administrator of General Services", what := "establish regulations for selecting appointments under paragraph (1)(E)", refs := [⟨UsLaw.Usc.T2.«s352», "1/E", some 5⟩], quote := "Administrator of General Services shall by" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s352», "4/A", some 12⟩, rules := [{ kind := .duty, who := "Administrator of General Services", what := "design procedures to provide maximum practicable geographic diversity", refs := [⟨UsLaw.Usc.T2.«s352», "4", some 11⟩, ⟨UsLaw.Usc.T2.«s352», "1/E", some 5⟩], quote := "provide for the maximum degree" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s352», "4/B", some 13⟩, rules := [{ kind := .duty, who := "Administrator of General Services", what := "include provisions to choose members by lot from voter lists", refs := [⟨UsLaw.Usc.T2.«s352», "4", some 11⟩, ⟨UsLaw.Usc.T2.«s352», "1/E", some 5⟩], quote := "chosen by lot from among names" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s352», "4/C", some 14⟩, rules := [{ kind := .duty, who := "Administrator of General Services", what := "comply with applicable provisions of this section", refs := [⟨UsLaw.Usc.T2.«s352», "4", some 11⟩], quote := "comply with applicable provisions of this" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s352», "5", some 15⟩, rules := [{ kind := .power, who := "President", what := "designate chairperson of the Commission", quote := "chairperson shall be designated by the" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s352», "6", some 16⟩, rules := [{ kind := .procedure, who := "appointing authorities", what := "fill vacancy in manner original appointment was made", quote := "vacancy in the membership of the" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s352», "7", some 17⟩, rules := [{ kind := .right, who := "member of the Commission", what := "receive $100 per day engaged plus travel expenses", amt := "$100/day", quote := "paid at the rate of $100" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s352», "8/A", some 19⟩, rules := [{ kind := .duty, who := "Commission members", what := "serve 1993 fiscal year term beginning by February 14, 1993", when := "1993 fiscal year", quote := "terms of office of persons first" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s352», "8/B", some 20⟩, rules := [{ kind := .procedure, who := "appointing authorities", what := "appoint members for every fourth fiscal year following 1993", quote := "persons shall be appointed as members" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s352», "8/C/i", some 22⟩, rules := [{ kind := .permission, who := "member of the Commission", what := "continue to serve after fiscal year close until report submitted", cond := ["President designates submission date after fiscal year"], quote := "members of the Commission may continue" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s352», "8/C/ii", some 23⟩, rules := [{ kind := .effect, who := "Commission", what := "authority remains available after fiscal year while members serve", quote := "authority under such section shall remain" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 19, some 20, some 22, some 23] }
+
+noncomputable def c_s353 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s353»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s353», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s353», "1/A", some 1⟩, rules := [{ kind := .power, who := "Commission", what := "appoint Executive Director and fix pay at Executive Schedule level V", refs := [⟨UsLaw.Usc.T5.«s5316», "", none⟩], quote := "Commission is authorized to appoint an" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s353», "1/B", some 2⟩, rules := [{ kind := .power, who := "Executive Director", what := "appoint and fix pay of necessary additional personnel", refs := [⟨UsLaw.Usc.T5.«s5332», "", none⟩], quote := "Executive Director is authorized to appoint" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s353», "2", some 3⟩, rules := [{ kind := .power, who := "head of any department, agency, or establishment", what := "detail personnel to assist Commission on reimbursable basis", quote := "authorized to detail, on a reimbursable" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s354 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s354»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s354», "", none⟩, rules := [{ kind := .permission, who := "Commission", what := "use United States mails under same conditions as departments", quote := "Commission may use the United States" }] }],
+    worded := [none] }
+
+noncomputable def c_s355 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s355»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s355», "", none⟩, rules := [{ kind := .duty, who := "Administrator of General Services", what := "provide administrative support services on reimbursable basis", quote := "Administrator of General Services shall provide" }] }],
+    worded := [none] }
+
+noncomputable def c_s356 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s356»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s356», "", none⟩, rules := [{ kind := .duty, who := "Commission", what := "conduct pay review in specified fiscal years", refs := [⟨UsLaw.Usc.T2.«s352», "8/A", some 19⟩, ⟨UsLaw.Usc.T2.«s352», "8/B", some 20⟩], quote := "Commission shall conduct, in each of" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s356», "A", some 0⟩, rules := [{ kind := .other, who := "Commission", what := "include Vice President, Members of Congress, and leaders in review", refs := [⟨UsLaw.Usc.T2.«s356», "", none⟩], quote := "Vice President of the United States" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s356», "B", some 1⟩, rules := [{ kind := .other, who := "Commission", what := "include specified legislative branch offices in review", refs := [⟨UsLaw.Usc.T2.«s356», "", none⟩], quote := "offices and positions in the legislative" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s356», "C", some 2⟩, rules := [{ kind := .other, who := "Commission", what := "include judicial branch personnel except bankruptcy judges in review", refs := [⟨UsLaw.Usc.T2.«s356», "", none⟩], quote := "justices, judges, and other personnel" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s356», "D", some 3⟩, rules := [{ kind := .other, who := "Commission", what := "include Executive Schedule offices and positions in review", refs := [⟨UsLaw.Usc.T2.«s356», "", none⟩], quote := "offices and positions under the Executive" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s356», "E", some 4⟩, rules := [{ kind := .other, who := "Commission", what := "include Postal Service Governors in review", refs := [⟨UsLaw.Usc.T2.«s356», "", none⟩], quote := "Governors of the Board of Governors" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s356», "i", some 5⟩, rules := [{ kind := .purpose, who := "Commission", what := "determine appropriate pay levels and relationships among covered positions", refs := [⟨UsLaw.Usc.T2.«s356», "", none⟩], quote := "appropriate pay levels and relationships between" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s356», "ii", some 6⟩, rules := [{ kind := .purpose, who := "Commission", what := "determine appropriate pay relationships with General Schedule positions", refs := [⟨UsLaw.Usc.T2.«s356», "", none⟩], quote := "appropriate pay relationships between such offices" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s357 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s357»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s357», "", none⟩, rules := [{ kind := .duty, who := "Commission", what := "submit pay review report and recommendations to President by December 15", refs := [⟨UsLaw.Usc.T2.«s356», "A", some 0⟩, ⟨UsLaw.Usc.T2.«s356», "B", some 1⟩, ⟨UsLaw.Usc.T2.«s356», "C", some 2⟩, ⟨UsLaw.Usc.T2.«s356», "D", some 3⟩], quote := "Commission shall submit to the President" }] }],
+    worded := [none] }
+
+noncomputable def c_s358 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s358»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s358», "1", some 0⟩, rules := [{ kind := .duty, who := "President", what := "transmit to Congress recommendations on exact pay rates for covered offices", refs := [⟨UsLaw.Usc.T2.«s356», "A", some 0⟩, ⟨UsLaw.Usc.T2.«s356», "B", some 1⟩, ⟨UsLaw.Usc.T2.«s356», "C", some 2⟩, ⟨UsLaw.Usc.T2.«s356», "D", some 3⟩, ⟨UsLaw.Usc.T2.«s357», "", none⟩], quote := "President shall transmit to Congress his" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s358», "2", some 1⟩, rules := [{ kind := .procedure, who := "President", what := "transmit recommendations on first Monday after January 3 following report", refs := [⟨UsLaw.Usc.T2.«s358», "1", some 0⟩, ⟨UsLaw.Usc.T2.«s357», "", none⟩], quote := "transmit his recommendations under this section" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s359 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s359»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s359», "1", some 0⟩, rules := [{ kind := .effect, who := "President recommendations", what := "have no effect unless approved under paragraph (2)", refs := [⟨UsLaw.Usc.T2.«s359», "2", some 1⟩], quote := "None of the President’s recommendations" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s359», "2/A", some 2⟩, rules := [{ kind := .effect, who := "President recommendations", what := "considered approved if entire recommendations enacted by recorded vote", refs := [⟨UsLaw.Usc.T2.«s359», "1", some 0⟩], quote := "recommendations of the President under" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s359», "2/B/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s359», "2/B/i/I", some 5⟩, rules := [{ kind := .effect, who := "Congress", what := "rules enacted as exercise of congressional rulemaking power", refs := [⟨UsLaw.Usc.T2.«s359», "2/B/ii", some 7⟩], quote := "exercise of the rulemaking power" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s359», "2/B/i/II", some 6⟩, rules := [{ kind := .right, who := "House of Congress", what := "change House rules at any time", refs := [⟨UsLaw.Usc.T2.«s359», "2/B/ii", some 7⟩], quote := "right of either House to change" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s359», "2/B/ii", some 7⟩, rules := [{ kind := .procedure, who := "House of Congress", what := "privileged consideration of approval bill within 60 calendar days", quote := "matter of highest privilege in each" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s359», "3", some 8⟩, rules := [{ kind := .effect, who := "pay adjustment", what := "takes effect on date proposed by President", exc := ["paragraph (4) applies"], refs := [⟨UsLaw.Usc.T2.«s359», "2", some 1⟩, ⟨UsLaw.Usc.T2.«s359», "4", some 9⟩], quote := "take effect as of the date" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s359», "4/A", some 10⟩, rules := [{ kind := .prohibition, who := "pay recommendations", what := "take effect unless election of Representatives intervenes", refs := [⟨UsLaw.Usc.T2.«s359», "2", some 1⟩, ⟨UsLaw.Usc.T2.«s359», "4/B", some 11⟩], quote := "none of those recommendations shall take" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s359», "4/B", some 11⟩, rules := [{ kind := .definition, who := "election of Representatives", what := "election on Tuesday after first Monday of November in even year", refs := [⟨UsLaw.Usc.T2.«s359», "4/A", some 10⟩], quote := "term “election of Representatives” means an" }] }],
+    worded := [some 0, some 2, some 4, some 5, some 6, some 7, some 8, some 10, some 11] }
+
+noncomputable def c_s360 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s360»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s360», "", none⟩, rules := [{ kind := .effect, who := "President recommendations", what := "modify, supersede, or render inapplicable inconsistent laws and prior recommendations", refs := [⟨UsLaw.Usc.T2.«s360», "A", some 0⟩, ⟨UsLaw.Usc.T2.«s360», "B", some 1⟩, ⟨UsLaw.Usc.T2.«s359», "", none⟩], quote := "held and considered to modify, supersede" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s360», "A", some 0⟩, rules := [{ kind := .other, who := "President recommendations", what := "supersede prior laws except those enacted during approval period", refs := [⟨UsLaw.Usc.T2.«s360», "", none⟩], quote := "all provisions of law enacted prior" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s360», "B", some 1⟩, rules := [{ kind := .other, who := "President recommendations", what := "supersede prior recommendations taking effect under this chapter", refs := [⟨UsLaw.Usc.T2.«s360», "", none⟩], quote := "any prior recommendations of the President" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s361 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s361»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s361», "", none⟩, rules := [{ kind := .duty, who := "Archivist of the United States", what := "print effective recommendations in Statutes at Large, Register, and CFR", quote := "recommendations of the President which take" }] }],
+    worded := [none] }
+
+noncomputable def c_s362 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s362»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s362», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s362», "1", some 0⟩, rules := [{ kind := .duty, who := "Commission and President", what := "specify proposed effective date for any recommended pay adjustment", refs := [⟨UsLaw.Usc.T2.«s362», "", none⟩], quote := "Any recommended pay adjustment shall specify" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s362», "2", some 1⟩, rules := [{ kind := .prohibition, who := "Commission and President", what := "propose pay adjustment effective date outside specified statutory window", refs := [⟨UsLaw.Usc.T2.«s362», "", none⟩, ⟨UsLaw.Usc.T2.«s356», "", none⟩], quote := "proposed effective date of a pay" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s362», "3/A/i", some 4⟩, rules := [{ kind := .duty, who := "Commission and President", what := "recommend equal pay for Speaker, Vice President, and Chief Justice", refs := [⟨UsLaw.Usc.T2.«s362», "", none⟩], quote := "Speaker of the House of Representatives" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s362», "3/A/ii", some 5⟩, rules := [{ kind := .duty, who := "Commission and President", what := "recommend equal pay for congressional leaders and Executive Schedule level I", refs := [⟨UsLaw.Usc.T2.«s362», "", none⟩, ⟨UsLaw.Usc.T5.«s5312», "", none⟩], quote := "majority and minority leaders of the" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s362», "3/A/iii", some 6⟩, rules := [{ kind := .duty, who := "Commission and President", what := "recommend equal pay for legislators, judges, and Executive Schedule level II", refs := [⟨UsLaw.Usc.T2.«s362», "", none⟩, ⟨UsLaw.Usc.T5.«s5313», "", none⟩], quote := "Senator, a Member of the House" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s362», "3/B", some 7⟩, rules := [{ kind := .other, who := "President", what := "not required to recommend same rate as Commission", refs := [⟨UsLaw.Usc.T2.«s362», "", none⟩, ⟨UsLaw.Usc.T2.«s357», "", none⟩, ⟨UsLaw.Usc.T2.«s358», "", none⟩], quote := "Nothing in this section shall be" }] }],
+    worded := [none, some 0, some 1, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s363 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s363»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s363», "", none⟩, rules := [{ kind := .duty, who := "Commission", what := "conduct review of recruitment, retention, and ethical issues during pay review", refs := [⟨UsLaw.Usc.T2.«s356», "", none⟩, ⟨UsLaw.Usc.T2.«s357», "", none⟩], quote := "Commission shall, whenever it conducts a" }] }],
+    worded := [none] }
+
+noncomputable def c_s364 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s364»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s364», "1", some 0⟩, rules := [{ kind := .prohibition, who := "Congress", what := "pay increase law taking effect before beginning of following Congress", refs := [⟨UsLaw.Usc.T2.«s356», "A", some 0⟩, ⟨UsLaw.Usc.T2.«s356», "B", some 1⟩, ⟨UsLaw.Usc.T2.«s356», "C", some 2⟩, ⟨UsLaw.Usc.T2.«s356», "D", some 3⟩], quote := "shall not take effect before the" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s364», "2", some 1⟩, rules := [{ kind := .effect, who := "provision of law", what := "enacted post-election considered enacted during first session of following Congress", quote := "considered to have been enacted during" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s364», "3", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s364», "3/A", some 3⟩, rules := [{ kind := .exemption, who := "pay increase under this chapter", what := "section 364 does not apply", refs := [⟨UsLaw.Usc.T2.«s364», "1", some 0⟩], quote := "Nothing in this section shall be" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s364», "3/B", some 4⟩, rules := [{ kind := .exemption, who := "pay increase based on Employment Cost Index", what := "section 364 does not apply", refs := [⟨UsLaw.Usc.T2.«s364», "1", some 0⟩], quote := "which is based on a change" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s364», "3/C", some 5⟩, rules := [{ kind := .exemption, who := "pay increase under Ethics Reform Act sections 702 or 703", what := "section 364 does not apply", refs := [⟨UsLaw.Usc.T2.«s364», "1", some 0⟩], quote := "which takes effect under section 702" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s381 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s381»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s381», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s381», "1", some 0⟩, rules := [{ kind := .definition, who := "election", what := "official general or special election for House Representative, Delegate, or Commissioner", quote := "term “election” means an official general" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s381», "2", some 1⟩, rules := [{ kind := .definition, who := "candidate", what := "individual on official ballot or qualified write-in candidate", quote := "term “candidate” means an individual" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s381», "3", some 2⟩, rules := [{ kind := .definition, who := "contestant", what := "individual who contests election of Member of House", quote := "term “contestant” means an individual who" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s381», "4", some 3⟩, rules := [{ kind := .definition, who := "contestee", what := "Member of House whose election is contested", quote := "term “contestee” means a Member of" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s381», "5", some 4⟩, rules := [{ kind := .definition, who := "Member of the House of Representatives", what := "incumbent or member-elect Representative, Delegate, or Resident Commissioner", quote := "term “Member of the House of" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s381», "6", some 5⟩, rules := [{ kind := .definition, who := "Clerk", what := "Clerk of the House of Representatives", quote := "term “Clerk” means the Clerk of" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s381», "7", some 6⟩, rules := [{ kind := .definition, who := "committee", what := "Committee on House Oversight of House of Representatives", quote := "term “committee” means the Committee on" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s381», "8", some 7⟩, rules := [{ kind := .definition, who := "State", what := "State of United States and any territory or possession", quote := "term “State” means a State of" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s381», "9", some 8⟩, rules := [{ kind := .definition, who := "write-in vote", what := "vote cast by writing name on ballot or lawful method", quote := "term “write-in vote” means a vote" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s382 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s382»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s382», "a", some 0⟩, rules := [{ kind := .procedure, who := "candidate contesting election", what := "file with Clerk and serve contestee notice within 30 days", quote := "file with the Clerk and serve" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s382», "b", some 1⟩, rules := [{ kind := .procedure, who := "contestant", what := "state particular grounds and required 30-day answer in verified notice", refs := [⟨UsLaw.Usc.T2.«s383», "", none⟩], quote := "notice shall state with particularity the" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s382», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s382», "c/1", some 3⟩, rules := [{ kind := .procedure, who := "contestant", what := "serve notice of contest by personal delivery to contestee", refs := [⟨UsLaw.Usc.T2.«s382», "c", some 2⟩], quote := "delivering a copy to him personally" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s382», "c/2", some 4⟩, rules := [{ kind := .procedure, who := "contestant", what := "serve notice by leaving copy at abode with suitable person", refs := [⟨UsLaw.Usc.T2.«s382», "c", some 2⟩], quote := "leaving a copy at his dwelling" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s382», "c/3", some 5⟩, rules := [{ kind := .procedure, who := "contestant", what := "serve notice by leaving copy at principal office with person in charge", refs := [⟨UsLaw.Usc.T2.«s382», "c", some 2⟩], quote := "leaving a copy at his principal" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s382», "c/4", some 6⟩, rules := [{ kind := .procedure, who := "contestant", what := "serve notice by delivery to authorized agent", refs := [⟨UsLaw.Usc.T2.«s382», "c", some 2⟩], quote := "delivering a copy to an agent" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s382», "c/5", some 7⟩, rules := [{ kind := .procedure, who := "contestant", what := "serve notice by mailing registered or certified mail", refs := [⟨UsLaw.Usc.T2.«s382», "c", some 2⟩], quote := "mailing a copy by registered or" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s382», "c/6", some 8⟩, rules := [{ kind := .procedure, who := "server of notice", what := "file verified return or postal receipt proof promptly with Clerk", refs := [⟨UsLaw.Usc.T2.«s382», "c", some 2⟩], quote := "verified return by the person so" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s383 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s383»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s383», "a", some 0⟩, rules := [{ kind := .duty, who := "contestee", what := "serve verified answer within 30 days after service of notice", refs := [⟨UsLaw.Usc.T2.«s382», "", none⟩], quote := "within thirty days after the service" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s383», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s383», "b/1", some 2⟩, rules := [{ kind := .permission, who := "contestee", what := "move to dismiss for insufficient service prior to answer", refs := [⟨UsLaw.Usc.T2.«s383», "b", some 1⟩], quote := "Insufficiency of service of notice of" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s383», "b/2", some 3⟩, rules := [{ kind := .permission, who := "contestee", what := "move to dismiss for contestant lack of standing prior to answer", refs := [⟨UsLaw.Usc.T2.«s383», "b", some 1⟩], quote := "Lack of standing of contestant" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s383», "b/3", some 4⟩, rules := [{ kind := .permission, who := "contestee", what := "move to dismiss for failure to state sufficient grounds", refs := [⟨UsLaw.Usc.T2.«s383», "b", some 1⟩], quote := "Failure of notice of contest to" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s383», "b/4", some 5⟩, rules := [{ kind := .permission, who := "contestee", what := "move to dismiss for failure to claim right to seat", refs := [⟨UsLaw.Usc.T2.«s383», "b", some 1⟩], quote := "Failure of contestant to claim right" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s383», "c", some 6⟩, rules := [{ kind := .power, who := "contestee and committee", what := "move for more definite statement; committee may dismiss if disobeyed", quote := "move for a more definite statement" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s383», "d", some 7⟩, rules := [{ kind := .procedure, who := "contestee", what := "serve answer within 10 days of motion disposition or statement", refs := [⟨UsLaw.Usc.T2.«s383», "b", some 1⟩, ⟨UsLaw.Usc.T2.«s383», "c", some 6⟩], quote := "answer shall be served within ten" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
 
-noncomputable def c_s1979 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1979»,
+noncomputable def c_s384 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s384»,
     items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1979», "a", some 0⟩, rules := [{ kind := .definition, who := "security information", what := "sensitive information concerning policing, protection, emergency preparedness", refs := [⟨UsLaw.Usc.T2.«s1979», "a/1", some 1⟩, ⟨UsLaw.Usc.T2.«s1979», "a/2", some 2⟩], quote := "the term “security information” means" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1979», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1979», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1979», "b", some 3⟩, rules := [{ kind := .prohibition, who := "Capitol Police", what := "release security information to another entity", exc := ["Board determines release will not compromise security"], quote := "may be released by the Capitol Police" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1979», "c", some 4⟩, rules := [{ kind := .effect, who := "this section", what := "does not affect congressional access to Capitol Police information", quote := "Nothing in this section may be construed" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1979», "d", some 5⟩, rules := [{ kind := .power, who := "Capitol Police Board", what := "promulgate regulations with approval of congressional committees", quote := "may promulgate regulations to carry out this" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1979», "e", some 6⟩, rules := [{ kind := .effect, who := "this section", what := "takes effect December 8, 2004, applying FY2004/2005 onward", refs := [⟨UsLaw.Usc.T2.«s1979», "e/1", some 7⟩, ⟨UsLaw.Usc.T2.«s1979», "e/2", some 8⟩], quote := "shall take effect on December 8, 2004" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1979», "e/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s1979», "e/2", some 8⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+      { loc := ⟨UsLaw.Usc.T2.«s384», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s384», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "party or attorney", what := "serve papers other than notice by personal delivery", refs := [⟨UsLaw.Usc.T2.«s384», "a", some 0⟩], quote := "delivering a copy to him personally" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s384», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "party or attorney", what := "serve papers at office or abode with suitable person", refs := [⟨UsLaw.Usc.T2.«s384», "a", some 0⟩], quote := "leaving it at his principal office" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s384», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "party or attorney", what := "serve papers by mailing to residence or principal office", refs := [⟨UsLaw.Usc.T2.«s384», "a", some 0⟩], quote := "mailing it addressed to the person" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s384», "b", some 4⟩, rules := [{ kind := .procedure, who := "party serving paper", what := "file papers subsequent to notice of contest with Clerk", refs := [⟨UsLaw.Usc.T2.«s382», "", none⟩], quote := "filed with the Clerk either before" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s384», "c", some 5⟩, rules := [{ kind := .procedure, who := "party filing paper", what := "accompany filing with proof of service affidavit or certificate", refs := [⟨UsLaw.Usc.T2.«s384», "b", some 4⟩], quote := "accompanied by proof of service showing" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s1980 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1980»,
+noncomputable def c_s385 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s385»,
     items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1980», "a", some 0⟩, rules := [{ kind := .prohibition, who := "United States Capitol Police", what := "operate a mounted horse unit", when := "during FY2006 or thereafter", quote := "may not operate a mounted horse unit" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1980», "b", some 1⟩, rules := [{ kind := .duty, who := "Chief of the Capitol Police", what := "transfer mounted horse unit assets to Park Police", when := "not later than 60 days after enactment", quote := "shall transfer to the Chief" }] }],
+      { loc := ⟨UsLaw.Usc.T2.«s385», "", none⟩, rules := [{ kind := .effect, who := "contestee failure to answer", what := "not deemed admission; contestant must prove entitlement to seat", refs := [⟨UsLaw.Usc.T2.«s383», "", none⟩], quote := "failure of contestee to answer the" }] }],
+    worded := [none] }
+
+noncomputable def c_s386 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s386»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s386», "a", some 0⟩, rules := [{ kind := .permission, who := "either party", what := "take testimony of any person by deposition upon oral examination", quote := "Either party may take the testimony" },
+        { kind := .duty, who := "parties", what := "take depositions only within prescribed time limits", quote := "Depositions shall be taken only within" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s386», "b", some 1⟩, rules := [{ kind := .permission, who := "parties", what := "examine witnesses regarding any relevant, non-privileged matter", quote := "Witnesses may be examined regarding any" },
+        { kind := .permission, who := "opposing party", what := "cross examine witness after examining party concludes", quote := "opposing party may cross examine." }] },
+      { loc := ⟨UsLaw.Usc.T2.«s386», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s386», "c/1", some 3⟩, rules := [{ kind := .permission, who := "contestant", what := "take testimony within 30 days after answer served or expired", quote := "Contestant may take testimony within thirty" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s386», "c/2", some 4⟩, rules := [{ kind := .permission, who := "contestee", what := "take testimony within 30 days after contestant's time expires", quote := "Contestee may take testimony within thirty" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s386», "c/3", some 5⟩, rules := [{ kind := .permission, who := "contestant", what := "take rebuttal testimony within 10 days after contestee's time expires", cond := ["contestee has taken testimony or filed affidavits"], refs := [⟨UsLaw.Usc.T2.«s386», "c/2", some 4⟩], quote := "contestant may take rebuttal testimony within" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s386», "d", some 6⟩, rules := [{ kind := .duty, who := "parties", what := "take testimony before officer authorized to administer oaths", quote := "Testimony shall be taken before an" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s386», "e", some 7⟩, rules := [{ kind := .effect, who := "attendance of witnesses", what := "be compelled by subpena", quote := "Attendance of witnesses may be compelled" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s386», "f", some 8⟩, rules := [{ kind := .permission, who := "a party", what := "appear and act in person, or by agent or attorney", quote := "party may appear and act in" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s386», "g", some 9⟩, rules := [{ kind := .duty, who := "officer before whom testimony is taken", what := "put witness under oath and record testimony personally or directed", quote := "put the witness under oath and" },
+        { kind := .duty, who := "officer before whom testimony is taken", what := "take testimony stenographically and transcribe it", quote := "testimony shall be taken stenographically and" },
+        { kind := .duty, who := "officer before whom testimony is taken", what := "note all objections made upon the deposition", quote := "shall be noted by the officer" },
+        { kind := .duty, who := "parties", what := "take evidence objected to subject to the objections", quote := "Evidence objected to shall be taken" },
+        { kind := .permission, who := "party served with notice of deposition", what := "transmit written interrogatories to officer in lieu of oral examination", quote := "party served with a notice of" },
+        { kind := .duty, who := "officer before whom testimony is taken", what := "propound interrogatories to witness and record answers verbatim", quote := "propound them to the witness and" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s386», "h", some 10⟩, rules := [{ kind := .duty, who := "officer before whom testimony is taken", what := "submit fully transcribed deposition to witness for examination and reading", exc := ["waived by witness and parties"], quote := "deposition shall be submitted to the" },
+        { kind := .duty, who := "officer before whom testimony is taken", what := "enter desired changes and reasons given upon the deposition", quote := "Any changes in the form or" },
+        { kind := .duty, who := "witness", what := "sign deposition", exc := ["waived by stipulation or witness ill, missing, or refuses"], quote := "deposition shall be signed by the" },
+        { kind := .duty, who := "officer before whom testimony is taken", what := "sign deposition and note reason if witness does not sign", cond := ["deposition is not signed by witness"], quote := "officer shall sign it and note" },
+        { kind := .effect, who := "unsigned deposition", what := "be used as fully as though signed", exc := ["committee orders rejection on motion to suppress"], quote := "deposition may then be used as" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s387 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s387»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s387», "a", some 0⟩, rules := [{ kind := .duty, who := "party desiring to take deposition", what := "serve written notice on opposing party at least two days prior", quote := "serve written notice on the opposing" },
+        { kind := .duty, who := "party desiring to take deposition", what := "state in notice time, place, and names and addresses", quote := "notice shall state the time and" },
+        { kind := .duty, who := "party desiring to take deposition", what := "attach copy of notice and proof of service to deposition", quote := "copy of such notice, together with" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s387», "b", some 1⟩, rules := [{ kind := .permission, who := "parties", what := "take deposition of witness without notice by written stipulation", quote := "deposition of a witness may be" },
+        { kind := .duty, who := "parties", what := "attach copy of stipulation to deposition filed with Clerk", quote := "copy of such stipulation shall be" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s387», "c", some 2⟩, rules := [{ kind := .permission, who := "parties", what := "file testimony by affidavit or agreed testimony by written stipulation", quote := "testimony of any witness of either" },
+        { kind := .duty, who := "parties", what := "file testimonial affidavits or stipulations within prescribed time limits", quote := "testimonial affidavits or stipulations shall be" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s388 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s388»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s388», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s388», "a/1", some 1⟩, rules := [{ kind := .duty, who := "judge or clerk of federal district court", what := "issue subpena for attendance at deposition upon application", quote := "subpena for attendance at a deposition" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s388», "a/2", some 2⟩, rules := [{ kind := .duty, who := "judge or clerk of State court of record", what := "issue subpena for attendance at deposition upon application", quote := "subpena for attendance at a deposition" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s388», "a/3", some 3⟩, rules := [{ kind := .duty, who := "judge or clerk of county court of record", what := "issue subpena for attendance at deposition upon application", quote := "subpena for attendance at a deposition" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s388», "b", some 4⟩, rules := [{ kind := .duty, who := "serving person", what := "serve subpena upon witness at least three days before attendance", quote := "Service of the subpena shall be" },
+        { kind := .permission, who := "nonparty at least eighteen years of age", what := "serve subpena", quote := "subpena may be served by any" },
+        { kind := .duty, who := "serving person", what := "deliver copy of subpena and tender attendance fee and mileage", quote := "delivering a copy thereof to such" },
+        { kind := .duty, who := "serving person", what := "file written proof of service under oath with the Clerk", quote := "Written proof of service shall be" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s388», "c", some 5⟩, rules := [{ kind := .duty, who := "witness", what := "attend examination only within specified county or forty miles of service", quote := "witness may be required to attend" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s388», "d", some 6⟩, rules := [{ kind := .duty, who := "issuing officer", what := "include officer title, case title, and command to attend", quote := "Every subpena shall state the name" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s388», "e", some 7⟩, rules := [{ kind := .permission, who := "issuing officer", what := "command production of designated books, papers, documents, or things", quote := "subpena may also command the person" },
+        { kind := .power, who := "committee", what := "quash, modify, or condition denial of motion regarding subpena", quote := "committee, upon motion promptly made and" },
+        { kind := .permission, who := "subpoenaed person", what := "produce certified copies of public records in lieu of originals", quote := "copies thereof, certified by the person" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s389 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s389»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s389», "a", some 0⟩, rules := [{ kind := .right, who := "judge, clerk, officer, or process server", what := "receive fees allowed for similar services in federal district courts", quote := "shall be entitled to receive from" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s389», "b", some 1⟩, rules := [{ kind := .right, who := "deposition witness", what := "receive fees and travel allowance paid to House witnesses", quote := "Witnesses whose depositions are taken shall" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s1981 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1981»,
+noncomputable def c_s390 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s390»,
     items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1981», "", none⟩, rules := [{ kind := .power, who := "Chief of the Capitol Police", what := "make advance payments for subscription services", cond := ["prior committee notification", "prompt, efficient, or economical"], when := "FY2008 and thereafter", quote := "may make payments in advance for obligations" }] }],
+      { loc := ⟨UsLaw.Usc.T2.«s390», "", none⟩, rules := [{ kind := .penalty, who := "person subpoenaed", what := "misdemeanor punishable by fine, imprisonment, or both", cond := ["willfully defaults or refuses to answer pertinent question"], amt := "$100 to $1,000 fine, 1 to 12 months imprisonment", quote := "deemed guilty of a misdemeanor punishable" }] }],
     worded := [none] }
 
-noncomputable def c_s1982 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s1982»,
+noncomputable def c_s391 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s391»,
     items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1982», "", none⟩, rules := [{ kind := .permission, who := "United States Capitol Police", what := "accept surplus or obsolete property from Federal entities", cond := ["upon notifying Appropriations Committees"], quote := "may accept surplus or obsolete property" }] }],
+      { loc := ⟨UsLaw.Usc.T2.«s391», "a", some 0⟩, rules := [{ kind := .duty, who := "officer before whom deposition is taken", what := "certify that witness was sworn and deposition is true record", quote := "officer before whom any deposition is" },
+        { kind := .duty, who := "officer before whom deposition is taken", what := "securely seal deposition, papers, and notice or stipulation in envelope", quote := "securely seal the deposition, together with" },
+        { kind := .duty, who := "officer before whom deposition is taken", what := "file sealed deposition with Clerk within thirty days after testimony", quote := "file it with the Clerk." }] },
+      { loc := ⟨UsLaw.Usc.T2.«s391», "b", some 1⟩, rules := [{ kind := .duty, who := "officer before whom deposition is taken", what := "promptly notify parties of deposition filing", quote := "officer shall promptly notify the parties" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s391», "c", some 2⟩, rules := [{ kind := .duty, who := "officer before whom deposition is taken", what := "furnish copy of deposition to party or deponent upon payment", quote := "officer shall furnish a copy of" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s392 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s392»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s392», "a", some 0⟩, rules := [{ kind := .procedure, who := "committee", what := "hear contested election cases on filed papers, depositions, and exhibits", quote := "Contested election cases shall be heard" },
+        { kind := .effect, who := "papers, depositions, and exhibits", what := "constitute the record of the case", quote := "shall constitute the record of the" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s392», "b", some 1⟩, rules := [{ kind := .duty, who := "contestant", what := "print desired and prescribed portions of record as brief appendix", quote := "Contestant shall print as an appendix" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s392», "c", some 2⟩, rules := [{ kind := .duty, who := "contestee", what := "print desired remaining portions of record as brief appendix", quote := "Contestee shall print as an appendix" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s392», "d", some 3⟩, rules := [{ kind := .duty, who := "contestant", what := "serve brief and appendix on contestee within 45 days", quote := "contestant shall serve on contestee his" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s392», "e", some 4⟩, rules := [{ kind := .duty, who := "contestee", what := "serve brief and appendix on contestant within 30 days", quote := "contestee shall serve on contestant his" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s392», "f", some 5⟩, rules := [{ kind := .permission, who := "contestant", what := "serve printed reply brief within 10 days of service", quote := "contestant may serve on contestee a" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s392», "g", some 6⟩, rules := [{ kind := .procedure, who := "parties", what := "conform briefs and appendixes to rules prescribed by committee", quote := "form and length of the briefs," }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s393 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s393»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s393», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s393», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "filer", what := "deliver copy of filing to House Clerk or staff", quote := "delivering a copy thereof to the" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s393», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "filer", what := "mail copy of filing by registered or certified mail", quote := "mailing a copy thereof, by registered" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s393», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "filer", what := "deliver or mail additional copies prescribed by committee rule", quote := "delivering or mailing, simultaneously with the" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s393», "b", some 4⟩, rules := [{ kind := .duty, who := "Clerk of the House of Representatives", what := "promptly transmit all filed papers to the committee", quote := "shall be promptly transmitted by him" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s394 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s394»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s394», "a", some 0⟩, rules := [{ kind := .procedure, who := "anyone computing time", what := "exclude first day and include last day unless weekend or holiday", quote := "day of the act, event, or" },
+        { kind := .procedure, who := "anyone computing time", what := "exclude intermediate weekends and holidays if period is under seven days", quote := "When the period of time prescribed" },
+        { kind := .definition, who := "legal holiday", what := "specified federal holidays and days appointed by President or Congress", quote := "“legal holiday” shall mean New Year’s" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s394», "b", some 1⟩, rules := [{ kind := .effect, who := "prescribed period", what := "add three days when paper is served by mail", quote := "three days shall be added to" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s394», "c", some 2⟩, rules := [{ kind := .power, who := "committee", what := "enlarge time period or permit late act for good cause", exc := ["extending time for notice of contest"], quote := "committee, for good cause shown, may" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s395 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s395»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s395», "", none⟩, rules := [{ kind := .effect, who := "contested election case", what := "abate upon death of contestant", quote := "contested election case shall abate." }] }],
     worded := [none] }
 
-noncomputable def c_s2001 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s2001»,
+noncomputable def c_s396 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s396»,
     items := [
-      { loc := ⟨UsLaw.Usc.T2.«s2001», "", none⟩, rules := [{ kind := .power, who := "Architect of the Capitol", what := "control and supervise House Office Building and services", cond := ["subject to approval and direction of commission"], quote := "under the control and supervision of the Architect" }] }],
+      { loc := ⟨UsLaw.Usc.T2.«s396», "", none⟩, rules := [{ kind := .power, who := "committee", what := "allow party reimbursement of reasonable expenses and attorney fees", quote := "committee may allow any party reimbursement" }] }],
     worded := [none] }
 
-noncomputable def c_s2002 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s2002»,
+noncomputable def c_s4101 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s4101»,
     items := [
-      { loc := ⟨UsLaw.Usc.T2.«s2002», "a", some 0⟩, rules := [{ kind := .power, who := "Chief Administrative Officer of House", what := "acquire buildings and facilities for House during emergency", cond := ["subject to appropriations", "approved by commission"], quote := "may acquire buildings and facilities" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s2002», "b", some 1⟩, rules := [{ kind := .power, who := "Chief Administrative Officer of House", what := "enter agreements relating to emergency acquired facilities", refs := [⟨UsLaw.Usc.T2.«s2002», "a", some 0⟩, ⟨UsLaw.Usc.T2.«s2002», "b/1", some 2⟩, ⟨UsLaw.Usc.T2.«s2002», "b/2", some 3⟩], quote := "enter into such agreements related to" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s2002», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s2002», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s2002», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s2002», "c/1", some 5⟩, rules := [{ kind := .power, who := "Architect of the Capitol", what := "carry out emergency facility agreement with CAO", refs := [⟨UsLaw.Usc.T2.«s2002», "b", some 1⟩], quote := "take any action necessary to carry out" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s2002», "c/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s2002», "d", some 7⟩, rules := [{ kind := .power, who := "Architect of the Capitol", what := "transfer maintenance funds to CAO for facility acquisition", cond := ["approved by House Appropriations Committee"], refs := [⟨UsLaw.Usc.T2.«s2002», "a", some 0⟩], quote := "may transfer to the Chief Administrative Officer" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s2002», "e", some 8⟩, rules := [{ kind := .effect, who := "this section", what := "applies to fiscal year 2002 and thereafter", quote := "apply with respect to fiscal year 2002" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+      { loc := ⟨UsLaw.Usc.T2.«s4101», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s4101», "a/1", some 1⟩, rules := [{ kind := .power, who := "officer of the Congress", what := "determine qualifications of individual before appointment as employee", quote := "determine, before the appointment of" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s4101», "a/2", some 2⟩, rules := [{ kind := .power, who := "officer of the Congress", what := "remove or otherwise discipline any employee under supervision", quote := "remove or otherwise discipline any employee" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s4101», "b", some 3⟩, rules := [{ kind := .definition, who := "officer of the Congress", what := "elected non-Member Senate/House officer and Architect of Capitol", refs := [⟨UsLaw.Usc.T2.«s4101», "b/1", some 4⟩, ⟨UsLaw.Usc.T2.«s4101», "b/2", some 5⟩], quote := "term “officer of the Congress”" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s4101», "b/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s4101», "b/2", some 5⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s2003 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s2003»,
+noncomputable def c_s4102 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s4102»,
     items := [
-      { loc := ⟨UsLaw.Usc.T2.«s2003», "", none⟩, rules := [{ kind := .right, who := "Speaker", what := "continue as member of commission until successor elected or term expires", quote := "The Speaker shall continue a member" }] }],
+      { loc := ⟨UsLaw.Usc.T2.«s4102», "", none⟩, rules := [{ kind := .permission, who := "Senate and House of Representatives", what := "purchase supplies under Administrator of General Services contract schedule", quote := "Supplies for use of the Senate" }] }],
     worded := [none] }
 
-noncomputable def c_s2004 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s2004»,
+noncomputable def c_s4103 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s4103»,
     items := [
-      { loc := ⟨UsLaw.Usc.T2.«s2004», "", none⟩, rules := [{ kind := .prohibition, who := "Representative", what := "allow assigned office room to be used for other purpose", refs := [⟨UsLaw.Usc.T2.«s2005», "", none⟩, ⟨UsLaw.Usc.T2.«s2006», "", none⟩, ⟨UsLaw.Usc.T2.«s2007», "", none⟩, ⟨UsLaw.Usc.T2.«s2008», "", none⟩, ⟨UsLaw.Usc.T2.«s2009», "", none⟩, ⟨UsLaw.Usc.T2.«s2010», "", none⟩, ⟨UsLaw.Usc.T2.«s2011», "", none⟩], quote := "no Representative shall allow his office room" }] }],
+      { loc := ⟨UsLaw.Usc.T2.«s4103», "", none⟩, rules := [{ kind := .permission, who := "person contracting with Federal Government", what := "sell or lease property, supplies, services to Congress at different terms", quote := "person may sell or lease" }] }],
     worded := [none] }
 
-noncomputable def c_s2005 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s2005»,
+noncomputable def c_s4104 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s4104»,
     items := [
-      { loc := ⟨UsLaw.Usc.T2.«s2005», "", none⟩, rules := [{ kind := .duty, who := "Architect of the Capitol", what := "assign vacant room by priority of service or request timing", quote := "the room shall be assigned as requested" }] }],
+      { loc := ⟨UsLaw.Usc.T2.«s4104», "", none⟩, rules := [{ kind := .duty, who := "Secretary of Senate and CAO of House", what := "purchase only articles grown and manufactured in United States", cond := ["procurable on equal terms as foreign goods"], quote := "purchase only articles the growth" }] }],
     worded := [none] }
 
-noncomputable def c_s2006 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s2006»,
+noncomputable def c_s4105 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s4105»,
     items := [
-      { loc := ⟨UsLaw.Usc.T2.«s2006», "", none⟩, rules := [{ kind := .prohibition, who := "Representative or Representative-elect", what := "have pending more than one vacant room request", quote := "no one shall have pending at the" }] }],
+      { loc := ⟨UsLaw.Usc.T2.«s4105», "", none⟩, rules := [{ kind := .permission, who := "stationery rooms of Senate and House", what := "purchase paper, envelopes, blank books from GPO Director at cost", quote := "purchased from the Director of" }] }],
     worded := [none] }
 
-noncomputable def c_s2007 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s2007»,
+noncomputable def c_s4106 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s4106»,
     items := [
-      { loc := ⟨UsLaw.Usc.T2.«s2007», "", none⟩, rules := [{ kind := .permission, who := "Representatives", what := "exchange assigned rooms with each other", cond := ["both continuously remain Members or Members-elect"], quote := "may exchange rooms one with another" }] }],
+      { loc := ⟨UsLaw.Usc.T2.«s4106», "", none⟩, rules := [{ kind := .duty, who := "Committee on House Oversight and Senate Rules Committee", what := "make and issue regulations specifying purchasable classes of articles", quote := "make and issue regulations specifying" }] }],
     worded := [none] }
 
-noncomputable def all : List Coverage := [c_s1817a, c_s1818, c_s1819, c_s1820, c_s1821, c_s1822, c_s1823, c_s1823a, c_s1824, c_s1824a, c_s1826, c_s1827, c_s1828, c_s1831, c_s1832, c_s1833, c_s1834, c_s1835, c_s1841, c_s1842, c_s1843, c_s1844, c_s1845, c_s1846, c_s1847, c_s1848, c_s1849, c_s1850, c_s1851, c_s1852, c_s1853, c_s1854, c_s1861, c_s1862, c_s1862a, c_s1862b, c_s1863, c_s1864, c_s1865, c_s1866, c_s1867, c_s1868, c_s1868a, c_s1869, c_s1870, c_s1871, c_s1872, c_s1873, c_s1881, c_s1881a, c_s1881b, c_s1881c, c_s1881d, c_s1901, c_s1901a, c_s1901b, c_s1902, c_s1903, c_s1904, c_s1905, c_s1905a, c_s1905b, c_s1906, c_s1907, c_s1907a, c_s1907b, c_s1908, c_s1909, c_s1910, c_s1911, c_s1912, c_s1921a, c_s1922, c_s1923, c_s1926, c_s1927, c_s1930, c_s1931, c_s1932, c_s1933, c_s1934, c_s1941, c_s1942, c_s1944, c_s1951, c_s1952, c_s1953, c_s1954, c_s1961, c_s1962, c_s1963, c_s1964, c_s1965, c_s1965a, c_s1966, c_s1966a, c_s1967, c_s1968, c_s1969, c_s1970, c_s1971, c_s1972, c_s1973, c_s1974, c_s1975, c_s1975a, c_s1976, c_s1977, c_s1978, c_s1979, c_s1980, c_s1981, c_s1982, c_s2001, c_s2002, c_s2003, c_s2004, c_s2005, c_s2006, c_s2007]
+noncomputable def c_s4107 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s4107»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s4107», "", none⟩, rules := [{ kind := .duty, who := "Secretary of Senate and CAO of House", what := "withdraw unexpended balances of appropriations by September 30 second fiscal year", quote := "shall be withdrawn as of September" }] }],
+    worded := [none] }
+
+noncomputable def c_s4108 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s4108»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s4108», "1", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Senate and CAO of House", what := "submit semiannual expenditure report to respective House within sixty days", quote := "submit to the Senate and House" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s4108», "2", some 1⟩, rules := [{ kind := .procedure, who := "Secretary of the Senate", what := "report for semiannual periods ending March 31 and September 30", refs := [⟨UsLaw.Usc.T2.«s4108», "1", some 0⟩], quote := "Thereafter, the report by the Secretary" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s4108», "3", some 2⟩, rules := [{ kind := .exemption, who := "Senate", what := "reporting requirement relating to quantity does not apply", refs := [⟨UsLaw.Usc.T2.«s4108», "1", some 0⟩], quote := "does not apply with respect to" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s4108», "4", some 3⟩, rules := [{ kind := .duty, who := "Secretary of the Senate", what := "include separate summary of Senate accounts statement for each office", refs := [⟨UsLaw.Usc.T2.«s4108», "1", some 0⟩, ⟨UsLaw.Usc.T2.«s4108», "4/A", some 4⟩, ⟨UsLaw.Usc.T2.«s4108», "4/B", some 5⟩, ⟨UsLaw.Usc.T2.«s4108», "4/C", some 6⟩, ⟨UsLaw.Usc.T2.«s4108», "4/D", some 7⟩], quote := "separate summary of Senate accounts statement" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s4108», "4/A", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s4108», "4/B", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s4108», "4/C", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s4108», "4/D", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s4108», "5/A", some 9⟩, rules := [{ kind := .duty, who := "Secretary of the Senate", what := "compile report at summary level for each obligating office", exc := ["expenditures under subparagraph (B)"], refs := [⟨UsLaw.Usc.T2.«s4108», "5/B", some 10⟩], quote := "compiled at a summary level" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s4108», "5/B", some 10⟩, rules := [{ kind := .exemption, who := "Secretary of the Senate", what := "itemize personnel compensation, travel, contractual services, and assets", refs := [⟨UsLaw.Usc.T2.«s4108», "5/A", some 9⟩], quote := "Subparagraph (A) shall not apply" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s4108», "5/C", some 11⟩, rules := [{ kind := .power, who := "Secretary of the Senate", what := "apply Standard Federal Object Classification of Expenses", refs := [⟨UsLaw.Usc.T2.«s4108», "5/A", some 9⟩], quote := "apply the Standard Federal Object Classification" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s4108», "6", some 12⟩, rules := [{ kind := .duty, who := "Secretary of the Senate", what := "publicly post electronic report online in searchable, itemized format", quote := "publicly post on-line on the website" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s4109 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s4109»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s4109», "", none⟩, rules := [{ kind := .duty, who := "Secretary of the Senate and Chief Administrative Officer", what := "report full statement of receipts and expenditures to Congress", when := "first day of regular session and term expiration", quote := "shall report to Congress on the first" }] }],
+    worded := [none] }
+
+noncomputable def c_s4110 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s4110»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s4110», "", none⟩, rules := [{ kind := .duty, who := "Sergeant at Arms of the Senate or House", what := "have granite monument with inscriptions erected for deceased Member", cond := ["deceased Senator or Member interred in Congressional Cemetery"], quote := "duty of the Sergeant at Arms" }] }],
+    worded := [none] }
+
+noncomputable def c_s4111 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s4111»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s4111», "a", some 0⟩, rules := [{ kind := .duty, who := "Comptroller General of the United States", what := "submit annual report on cybersecurity and surveillance threats to Congress", when := "not later than 180 days after 2019-12-20, annually thereafter", quote := "shall submit to the congressional intelligence committees" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s4111», "b", some 1⟩, rules := [{ kind := .duty, who := "Comptroller General of the United States", what := "include statistics on cyber attacks and surveillance in report", refs := [⟨UsLaw.Usc.T2.«s4111», "a", some 0⟩], quote := "Each report submitted under subsection (a) shall" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s4111», "c", some 2⟩, rules := [{ kind := .duty, who := "Comptroller General of the United States", what := "consult with specified officials in preparing report", refs := [⟨UsLaw.Usc.T2.«s4111», "a", some 0⟩], quote := "Comptroller General shall consult with" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s4111», "d", some 3⟩, rules := [{ kind := .duty, who := "Comptroller General of the United States", what := "submit report in unclassified form with optional classified annex", refs := [⟨UsLaw.Usc.T2.«s4111», "a", some 0⟩, ⟨UsLaw.Usc.T2.«s4111», "b", some 1⟩], quote := "report under subsection (a), including the contents" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s4112 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s4112»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s4112», "a", some 0⟩, rules := [{ kind := .effect, who := "this section", what := "may be cited as Intragovernmental Cybersecurity and Counterintelligence Information Sharing Act", quote := "This section may be cited as" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s4112», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s4112», "b/1", some 2⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds legislative branch is targeted by adversary cyber actors", quote := "legislative branch, as a separate and equal" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s4112», "b/2", some 3⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds legislative branch relies on executive branch for tactical information", quote := "legislative branch relies on the executive branch" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s4112», "b/3", some 4⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds legislative branch not receiving information timely", quote := "legislative branch currently is not receiving" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s4112», "c", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s4112», "c/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s4112», "c/1/A", some 7⟩, rules := [{ kind := .definition, who := "congressional leadership", what := "Majority and Minority Leader of the Senate for Senate agreements", scope := "/us/usc/t2/s4112", refs := [⟨UsLaw.Usc.T2.«s4112», "d/2/A/i", some 18⟩, ⟨UsLaw.Usc.T2.«s4112», "d/2/A/ii", some 19⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s4112», "c/1/B", some 8⟩, rules := [{ kind := .definition, who := "congressional leadership", what := "Speaker and Minority Leader of House for House agreements", scope := "/us/usc/t2/s4112", refs := [⟨UsLaw.Usc.T2.«s4112», "d/2/A/iii", some 20⟩, ⟨UsLaw.Usc.T2.«s4112», "d/2/A/iv", some 21⟩], quote := "Speaker and Minority Leader of the House" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s4112», "c/2", some 9⟩, rules := [{ kind := .definition, who := "cybersecurity threat and security vulnerability", what := "meanings given those terms in referenced provision", scope := "/us/usc/t2/s4112", quote := "“cybersecurity threat” and “security vulnerability” have" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s4112», "d", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s4112», "d/1", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s4112», "d/1/A", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s4112», "d/1/A/i", some 13⟩, rules := [{ kind := .duty, who := "President", what := "designate Senate-confirmed single point of contact for cybersecurity", when := "not later than 30 days after 2022-12-23", quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s4112», "d/1/A/ii", some 14⟩, rules := [{ kind := .duty, who := "President", what := "designate Senate-confirmed single point of contact for counterintelligence", when := "not later than 30 days after 2022-12-23", quote := "individual appointed by the President, by and with" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s4112», "d/1/B", some 15⟩, rules := [{ kind := .duty, who := "designated individuals", what := "coordinate with appropriate Executive agencies in entering agreements", refs := [⟨UsLaw.Usc.T2.«s4112», "d/1/A", some 12⟩, ⟨UsLaw.Usc.T2.«s4112», "d/2", some 16⟩], quote := "designated by the President under subparagraph (A) shall" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s4112», "d/2", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s4112», "d/2/A", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s4112», "d/2/A/i", some 18⟩, rules := [{ kind := .duty, who := "designated individuals", what := "enter cybersecurity sharing agreement with Senate Sergeant at Arms", when := "not later than 90 days after 2022-12-23", refs := [⟨UsLaw.Usc.T2.«s4112», "d/1/A", some 12⟩, ⟨UsLaw.Usc.T2.«s4112», "c/1/A", some 7⟩], quote := "enter into 1 or more information sharing" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s4112», "d/2/A/ii", some 19⟩, rules := [{ kind := .duty, who := "designated individuals", what := "enter counterintelligence sharing agreement with Secretary of Senate", when := "not later than 90 days after 2022-12-23", refs := [⟨UsLaw.Usc.T2.«s4112», "d/1/A", some 12⟩, ⟨UsLaw.Usc.T2.«s4112», "c/1/A", some 7⟩], quote := "Secretary of the Senate with respect to" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s4112», "d/2/A/iii", some 20⟩, rules := [{ kind := .duty, who := "designated individuals", what := "enter cybersecurity sharing agreement with House Chief Administrative Officer", when := "not later than 90 days after 2022-12-23", refs := [⟨UsLaw.Usc.T2.«s4112», "d/1/A", some 12⟩, ⟨UsLaw.Usc.T2.«s4112», "c/1/B", some 8⟩], quote := "Chief Administrative Officer of the House" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s4112», "d/2/A/iv", some 21⟩, rules := [{ kind := .duty, who := "designated individuals", what := "enter counterintelligence sharing agreement with House Sergeant at Arms", when := "not later than 90 days after 2022-12-23", refs := [⟨UsLaw.Usc.T2.«s4112», "d/1/A", some 12⟩, ⟨UsLaw.Usc.T2.«s4112», "c/1/B", some 8⟩], quote := "Sergeant at Arms of the House of Representatives" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s4112», "d/2/B", some 22⟩, rules := [{ kind := .purpose, who := "information sharing agreements", what := "establish procedures for timely sharing of threat and counterintelligence info", refs := [⟨UsLaw.Usc.T2.«s4112», "d/2/A", some 17⟩], quote := "agreements described in subparagraph (A) shall establish" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s4112», "d/3", some 23⟩, rules := [{ kind := .duty, who := "designated individuals", what := "meet semiannually with specified officers and committee chairs and ranking members", when := "semiannually during 3-year period beginning 2022-12-23", refs := [⟨UsLaw.Usc.T2.«s4112», "d/1/A", some 12⟩, ⟨UsLaw.Usc.T2.«s4112», "d/2/A", some 17⟩], quote := "shall meet with the officers referenced" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s4112», "e", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s4112», "e/1", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s4112», "e/1/A", some 26⟩, rules := [{ kind := .duty, who := "parties to information sharing agreement", what := "include applicable specified elements for Senate agreements", refs := [⟨UsLaw.Usc.T2.«s4112», "d/2/A/i", some 18⟩, ⟨UsLaw.Usc.T2.«s4112», "d/2/A/ii", some 19⟩, ⟨UsLaw.Usc.T2.«s4112», "e/2", some 28⟩], quote := "shall, at a minimum, include the applicable" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s4112», "e/1/B", some 27⟩, rules := [{ kind := .permission, who := "parties to information sharing agreement", what := "include applicable specified elements for House agreements", refs := [⟨UsLaw.Usc.T2.«s4112», "d/2/A/iii", some 20⟩, ⟨UsLaw.Usc.T2.«s4112», "d/2/A/iv", some 21⟩, ⟨UsLaw.Usc.T2.«s4112», "e/2", some 28⟩], quote := "may include the applicable elements specified" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s4112», "e/2", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s4112», "e/2/A", some 29⟩, rules := [{ kind := .other, who := "specified element", what := "direct and timely sharing of cyber technical indicators and contextual information", scope := "/us/usc/t2/s4112", refs := [⟨UsLaw.Usc.T2.«s4112», "e/1", some 25⟩], quote := "direct and timely sharing of technical indicators" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s4112», "e/2/B", some 30⟩, rules := [{ kind := .other, who := "specified element", what := "direct and timely sharing of counterintelligence threats and vulnerabilities", scope := "/us/usc/t2/s4112", refs := [⟨UsLaw.Usc.T2.«s4112», "e/1", some 25⟩], quote := "direct and timely sharing of counterintelligence threats" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s4112», "e/2/C", some 31⟩, rules := [{ kind := .other, who := "specified element", what := "identification by position of officials responsible for daily management", scope := "/us/usc/t2/s4112", refs := [⟨UsLaw.Usc.T2.«s4112», "e/1", some 25⟩], quote := "identification, by position, of the officials" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s4112», "e/2/D", some 32⟩, rules := [{ kind := .other, who := "specified element", what := "ability to seat legislative cybersecurity personnel at executive operations centers", scope := "/us/usc/t2/s4112", refs := [⟨UsLaw.Usc.T2.«s4112», "e/1", some 25⟩], quote := "ability to seat cybersecurity personnel" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s4112», "e/2/E", some 33⟩, rules := [{ kind := .other, who := "specified element", what := "any other elements the parties find appropriate", scope := "/us/usc/t2/s4112", refs := [⟨UsLaw.Usc.T2.«s4112», "e/1", some 25⟩], quote := "any other elements the parties find appropriate" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33] }
+
+noncomputable def c_s4121 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s4121»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s4121», "", none⟩, rules := [{ kind := .effect, who := "Office of Attending Physician Revolving Fund", what := "abolished with monies deposited in Treasury as miscellaneous receipts", when := "on November 21, 1989", quote := "Office of the Attending Physician Revolving Fund" }] }],
+    worded := [none] }
+
+noncomputable def c_s4122 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s4122»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s4122», "a", some 0⟩, rules := [{ kind := .establishment, who := "Congress", what := "subaccount in House appropriation account for fees received for Attending Physician", quote := "There is established a subaccount in the" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s4122», "b", some 1⟩, rules := [{ kind := .effect, who := "this section", what := "effective at beginning of first month after October 1992", when := "November 1, 1992", quote := "section shall take effect at the beginning" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s4123 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s4123»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s4123», "a", some 0⟩, rules := [{ kind := .power, who := "Attending Physician to Congress", what := "oversee and coordinate medical assets, enact quarantine, and declare death", scope := "Capitol Buildings or United States Capitol Grounds", quote := "authority and responsibility for overseeing and coordinating" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s4123», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s4123», "b/1", some 2⟩, rules := [{ kind := .definition, who := "Capitol Buildings", what := "meaning given in referenced statute", scope := "/us/usc/t2/s4123", quote := "“Capitol Buildings” has the meaning given" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s4123», "b/2", some 3⟩, rules := [{ kind := .definition, who := "United States Capitol Grounds", what := "meaning given in referenced statute", scope := "/us/usc/t2/s4123", quote := "“United States Capitol Grounds” has the meaning" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s4123», "c", some 4⟩, rules := [{ kind := .effect, who := "a", what := "effective on January 23, 2004", when := "January 23, 2004", refs := [⟨UsLaw.Usc.T2.«s4123», "a", some 0⟩], quote := "Subsection (a) shall take effect on" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s4131 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s4131»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s4131», "a", some 0⟩, rules := [{ kind := .establishment, who := "Congress", what := "House Recording Studio, Senate Recording Studio, and Senate Photographic Studio", quote := "There is established the House Recording Studio" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s4131», "b", some 1⟩, rules := [{ kind := .duty, who := "House Recording Studio", what := "assist Members of House in making recordings for their exclusive use", quote := "House Recording Studio shall assist Members" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s4131», "c", some 2⟩, rules := [{ kind := .power, who := "committee and Senate Rules Committee", what := "operate studios through officers and issue rules and regulations", refs := [⟨UsLaw.Usc.T2.«s4131», "a", some 0⟩], quote := "operated by the Chief Administrative Officer" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s4131», "d", some 3⟩, rules := [{ kind := .power, who := "House Chief Administrative Officer and Senate Rules Committee", what := "set recording prices, with funds collected by respective officers", refs := [⟨UsLaw.Usc.T2.«s4131», "c", some 2⟩], quote := "set the price of making disk, film" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s4131», "e", some 4⟩, rules := [{ kind := .prohibition, who := "any person", what := "expend or obligate studio moneys without required approval", refs := [⟨UsLaw.Usc.T2.«s4131», "c", some 2⟩], quote := "No moneys shall be expended or obligated" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s4131», "f", some 5⟩, rules := [{ kind := .power, who := "Chief Administrative Officer of House", what := "appoint Director and employees of House Recording Studio with committee approval", refs := [⟨UsLaw.Usc.T2.«s4131», "c", some 2⟩], quote := "appoint a Director of the House Recording" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s4131», "g", some 6⟩, rules := [{ kind := .establishment, who := "Congress", what := "revolving funds in Treasury for House studio and Senate studios", quote := "established in the Treasury of the United States" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s4131», "h", some 7⟩, rules := [{ kind := .duty, who := "Chief Administrative Officer and Sergeant at Arms", what := "deposit receipts in revolving funds and disburse upon vouchers", refs := [⟨UsLaw.Usc.T2.«s4131», "g", some 6⟩], quote := "All moneys received by the House Recording" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s4131», "i", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s4131», "i/1", some 9⟩, rules := [{ kind := .effect, who := "Joint Senate and House Recording Facility Revolving Fund", what := "equity distributed equally to Senate and House based on GAO audit", when := "no later than September 30, 1956", quote := "equity of the Joint Senate and House" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s4131», "i/2", some 10⟩, rules := [{ kind := .duty, who := "Senate Sergeant at Arms and House Clerk", what := "assign facilities and transfer equipment subject to committee approval", refs := [⟨UsLaw.Usc.T2.«s4131», "c", some 2⟩], quote := "Sergeant at Arms of the Senate and" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s4131», "i/3", some 11⟩, rules := [{ kind := .effect, who := "accounts receivable", what := "transferred to Senate Studio or House Studio respectively", when := "effective date of liquidation", refs := [⟨UsLaw.Usc.T2.«s4131», "a", some 0⟩], quote := "Accounts receivable, which on the effective date" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s4131», "i/4", some 12⟩, rules := [{ kind := .duty, who := "Joint Senate and House Recording Facility Revolving Fund", what := "set aside sufficient reserve to liquidate outstanding accounts payable", quote := "sufficient reserve shall be set aside from" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s4131», "i/5", some 13⟩, rules := [{ kind := .effect, who := "Joint Senate and House Recording Facility Revolving Fund", what := "remaining balance distributed equally to Senate and House revolving funds", refs := [⟨UsLaw.Usc.T2.«s4131», "g", some 6⟩], quote := "balance in the Joint Senate and House" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s4131», "j", some 14⟩, rules := [{ kind := .permission, who := "both studios", what := "use present services and facilities pending acquisition of necessary equipment", refs := [⟨UsLaw.Usc.T2.«s4131», "a", some 0⟩], quote := "present services and facilities shall be made" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s4131», "k", some 15⟩, rules := [{ kind := .prohibition, who := "officer or employee of studios", what := "engage in similar outside employment unless approved in writing", refs := [⟨UsLaw.Usc.T2.«s4131», "c", some 2⟩], quote := "No person shall be an officer or" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s4131», "l", some 16⟩, rules := [{ kind := .effect, who := "Joint Recording Facility positions and salaries", what := "abolished", quote := "Joint Recording Facility positions and salaries established" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s4131», "m", some 17⟩, rules := [{ kind := .effect, who := "joint resolution approved August 7, 1953", what := "repealed effective upon completion of subsection (i) transfer", refs := [⟨UsLaw.Usc.T2.«s4131», "i", some 8⟩], quote := "approved August 7, 1953, is repealed" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s4131», "n", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s4131», "o", some 19⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorizes necessary appropriations to carry out section", quote := "Such sums as may be necessary to" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
+
+noncomputable def c_s4132 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s4132»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s4132», "a", some 0⟩, rules := [{ kind := .establishment, who := "Congress", what := "Senate Recording Studio and Senate Photographic Studio succeeding prior joint entity", when := "April 1, 1991", quote := "established in its stead the following two" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s4132», "b/1", some 2⟩, rules := [{ kind := .power, who := "Sergeant at Arms and Doorkeeper of the Senate", what := "promulgate rules, regulations, and fees for Photographic Studio", quote := "Sergeant at Arms and Doorkeeper of the" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s4132», "b/2", some 3⟩, rules := [] }],
+    worded := [some 0, some 2, some 3] }
+
+noncomputable def all : List Coverage := [c_s24, c_s25, c_s25a, c_s26, c_s27, c_s271, c_s272, c_s273, c_s274, c_s275, c_s276, c_s276a, c_s276b, c_s28, c_s281, c_s281a, c_s281b, c_s282, c_s282a, c_s282b, c_s282c, c_s282d, c_s282e, c_s285, c_s285a, c_s285b, c_s285c, c_s285d, c_s285e, c_s285f, c_s285g, c_s287, c_s287a, c_s287b, c_s287c, c_s287d, c_s288, c_s288a, c_s288b, c_s288c, c_s288d, c_s288e, c_s288f, c_s288g, c_s288h, c_s288i, c_s288j, c_s288k, c_s288l, c_s288m, c_s288n, c_s28a, c_s28b, c_s28c, c_s28d, c_s28e, c_s29, c_s291, c_s292, c_s293, c_s294, c_s295, c_s296, c_s297, c_s298, c_s29a, c_s30, c_s300, c_s301, c_s302, c_s303, c_s30a, c_s30b, c_s351, c_s352, c_s353, c_s354, c_s355, c_s356, c_s357, c_s358, c_s359, c_s360, c_s361, c_s362, c_s363, c_s364, c_s381, c_s382, c_s383, c_s384, c_s385, c_s386, c_s387, c_s388, c_s389, c_s390, c_s391, c_s392, c_s393, c_s394, c_s395, c_s396, c_s4101, c_s4102, c_s4103, c_s4104, c_s4105, c_s4106, c_s4107, c_s4108, c_s4109, c_s4110, c_s4111, c_s4112, c_s4121, c_s4122, c_s4123, c_s4131, c_s4132]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s1817a, c_s1818, c_s1819, c_s1820, c_s1821, c_s1822, c_s1823, c_s1823a, c_s1824, c_s1824a, c_s1826, c_s1827, c_s1828, c_s1831, c_s1832, c_s1833, c_s1834, c_s1835, c_s1841, c_s1842, c_s1843, c_s1844, c_s1845, c_s1846, c_s1847, c_s1848, c_s1849, c_s1850, c_s1851, c_s1852, c_s1853, c_s1854, c_s1861, c_s1862, c_s1862a, c_s1862b, c_s1863, c_s1864, c_s1865, c_s1866, c_s1867, c_s1868, c_s1868a, c_s1869, c_s1870, c_s1871, c_s1872, c_s1873, c_s1881, c_s1881a, c_s1881b, c_s1881c, c_s1881d, c_s1901, c_s1901a, c_s1901b, c_s1902, c_s1903, c_s1904, c_s1905, c_s1905a, c_s1905b, c_s1906, c_s1907].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s1907a, c_s1907b, c_s1908, c_s1909, c_s1910, c_s1911, c_s1912, c_s1921a, c_s1922, c_s1923, c_s1926, c_s1927, c_s1930, c_s1931, c_s1932, c_s1933, c_s1934, c_s1941, c_s1942, c_s1944, c_s1951, c_s1952, c_s1953, c_s1954, c_s1961, c_s1962, c_s1963, c_s1964, c_s1965, c_s1965a, c_s1966, c_s1966a, c_s1967, c_s1968, c_s1969, c_s1970, c_s1971, c_s1972, c_s1973, c_s1974, c_s1975, c_s1975a].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s1976, c_s1977, c_s1978, c_s1979, c_s1980, c_s1981, c_s1982, c_s2001, c_s2002, c_s2003, c_s2004, c_s2005, c_s2006, c_s2007].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s24, c_s25, c_s25a, c_s26, c_s27, c_s271, c_s272, c_s273, c_s274, c_s275, c_s276, c_s276a, c_s276b, c_s28, c_s281, c_s281a, c_s281b, c_s282, c_s282a, c_s282b, c_s282c, c_s282d, c_s282e, c_s285, c_s285a, c_s285b, c_s285c, c_s285d, c_s285e, c_s285f, c_s285g, c_s287, c_s287a, c_s287b, c_s287c, c_s287d, c_s288, c_s288a, c_s288b, c_s288c, c_s288d, c_s288e, c_s288f, c_s288g, c_s288h, c_s288i, c_s288j, c_s288k, c_s288l, c_s288m, c_s288n, c_s28a, c_s28b, c_s28c, c_s28d, c_s28e, c_s29, c_s291, c_s292, c_s293, c_s294, c_s295, c_s296, c_s297, c_s298, c_s29a, c_s30, c_s300, c_s301, c_s302, c_s303, c_s30a, c_s30b, c_s351, c_s352].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s353, c_s354, c_s355, c_s356, c_s357, c_s358, c_s359, c_s360, c_s361, c_s362, c_s363, c_s364, c_s381, c_s382, c_s383, c_s384, c_s385, c_s386, c_s387, c_s388, c_s389, c_s390, c_s391, c_s392, c_s393, c_s394, c_s395, c_s396, c_s4101, c_s4102, c_s4103, c_s4104, c_s4105, c_s4106, c_s4107, c_s4108, c_s4109, c_s4110, c_s4111, c_s4112, c_s4121, c_s4122, c_s4123, c_s4131, c_s4132].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T2.N4

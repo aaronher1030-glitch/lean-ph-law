@@ -1,1329 +1,1996 @@
 import UsLaw.Kernel.Norm
 import UsLaw.Cfr.T19.S0
+import UsLaw.Cfr.T19.S1
+import UsLaw.Cfr.T19.S10
 import UsLaw.Cfr.T19.S2
 import UsLaw.Cfr.T19.S3
+import UsLaw.Cfr.T19.S4
 import UsLaw.Cfr.T19.S5
 import UsLaw.Cfr.T19.S6
 import UsLaw.Cfr.T19.S7
 import UsLaw.Cfr.T19.S8
-import UsLaw.Cfr.T31.S3
-import UsLaw.Usc.T15.S2
-import UsLaw.Usc.T18.S1
+import UsLaw.Cfr.T19.S9
 import UsLaw.Usc.T19.S0
-import UsLaw.Usc.T19.S1
 import UsLaw.Usc.T19.S3
-import UsLaw.Usc.T21.S1
-import UsLaw.Usc.T28.S1
-import UsLaw.Usc.T28.S2
-import UsLaw.Usc.T31.S0
-import UsLaw.Usc.T31.S1
-import UsLaw.Usc.T5.S0
+import UsLaw.Usc.T19.S4
+import UsLaw.Usc.T5.S1
 
 namespace UsLaw.Rules.Cfr.T19.N19
 open UsLaw
 
-noncomputable def c_s163_12 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s163.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s163.12», "a", some 0⟩, rules := [{ kind := .effect, who := "certified recordkeepers", what := "may be eligible for alternatives to penalties under § 163.6", refs := [⟨UsLaw.Cfr.T19.«s163.6», "", none⟩, ⟨UsLaw.Cfr.T19.«s163.12», "d", some 9⟩], quote := "" },
-        { kind := .effect, who := "CBP", what := "authority to compel production of records is not limited", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.12», "b", some 1⟩, rules := [{ kind := .permission, who := "person described in § 163.2(a)", what := "apply to participate in the Recordkeeping Compliance Program", refs := [⟨UsLaw.Cfr.T19.«s163.2», "a", some 0⟩], quote := "" },
-        { kind := .procedure, who := "applicant", what := "submit application to Regulatory Audit in Charlotte North Carolina", quote := "" },
-        { kind := .procedure, who := "applicant", what := "submit application in accordance with CBP Recordkeeping Compliance Handbook", quote := "" },
-        { kind := .power, who := "CBP", what := "certify recordkeeper as participant in Recordkeeping Compliance Program", quote := "" },
-        { kind := .duty, who := "recordkeeper", what := "comply with all applicable laws and regulations to be certified", quote := "" },
-        { kind := .duty, who := "CBP", what := "consider size, volume, and workload constraints before certifying", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.12», "b/i", some 2⟩, rules := [{ kind := .duty, who := "recordkeeper", what := "demonstrate understanding of legal requirements for recordkeeping", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.12», "b/ii", some 3⟩, rules := [{ kind := .duty, who := "recordkeeper", what := "have procedures explaining requirements to involved employees", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.12», "b/iii", some 4⟩, rules := [{ kind := .duty, who := "recordkeeper", what := "have procedures for preparation, maintenance, and production of records", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.12», "b/iv", some 5⟩, rules := [{ kind := .duty, who := "recordkeeper", what := "designate dependable individual responsible for compliance", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.12», "b/v", some 6⟩, rules := [{ kind := .duty, who := "recordkeeper", what := "maintain acceptable original record procedure or § 163.5(b) alternative", refs := [⟨UsLaw.Cfr.T19.«s163.5», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.12», "b/vi", some 7⟩, rules := [{ kind := .duty, who := "recordkeeper", what := "maintain procedures for notifying CBP of variance or violation", quote := "" },
-        { kind := .definition, who := "variance", what := "deviation from program not involving record failure or section violation", quote := "" },
-        { kind := .definition, who := "violation", what := "deviation involving failure to maintain or produce records or section failure", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.12», "c", some 8⟩, rules := [{ kind := .duty, who := "Charlotte regulatory audit field office", what := "process application and coordinate with appropriate CBP officials", quote := "" },
-        { kind := .power, who := "Charlotte regulatory audit field office", what := "initiate on-site verification prior to approval and certification", quote := "" },
-        { kind := .duty, who := "Charlotte regulatory audit field office", what := "inform applicant if on-site visit is warranted", cond := ["on-site visit is warranted"], quote := "" },
-        { kind := .duty, who := "CBP", what := "notify applicant if additional information is necessary", cond := ["additional information is necessary"], quote := "" },
-        { kind := .power, who := "Director of Charlotte regulatory audit field office", what := "issue certification with applicable conditions stated therein", cond := ["CBP determines application should be approved"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.12», "d", some 9⟩, rules := [{ kind := .duty, who := "CBP", what := "issue written notice of violation in lieu of penalty", cond := ["record not produced", "general compliance", "not willful", "not repeat"], refs := [⟨UsLaw.Cfr.T19.«s163.6», "b", some 1⟩, ⟨UsLaw.Cfr.T19.«s163.12», "d/i", some 10⟩, ⟨UsLaw.Cfr.T19.«s163.12», "d/ii", some 11⟩, ⟨UsLaw.Cfr.T19.«s163.12», "d/iii", some 12⟩], quote := "" },
-        { kind := .penalty, who := "certified participant", what := "issuance of penalties and removal of certification", cond := ["willful or repeated failure to produce records"], refs := [⟨UsLaw.Cfr.T19.«s163.6», "b", some 1⟩, ⟨UsLaw.Cfr.T19.«s163.13», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.12», "d/i", some 10⟩, rules := [{ kind := .duty, who := "CBP", what := "state that recordkeeper has violated recordkeeping requirements", scope := "notice of violation", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.12», "d/ii", some 11⟩, rules := [{ kind := .duty, who := "CBP", what := "identify demanded record or information not produced", scope := "notice of violation", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.12», "d/iii", some 12⟩, rules := [{ kind := .duty, who := "CBP", what := "warn recordkeeper of potential monetary penalties and program removal", scope := "notice of violation", quote := "" },
-        { kind := .duty, who := "recordkeeper", what := "notify CBP of steps taken to prevent recurrence", when := "within a reasonable time after notice", refs := [⟨UsLaw.Cfr.T19.«s163.12», "d", some 9⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s163_13 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s163.13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s163.13», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.13», "a/1", some 1⟩, rules := [{ kind := .right, who := "applicant", what := "appeal and obtain administrative review of certification denial", refs := [⟨UsLaw.Cfr.T19.«s163.13», "b", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.13», "a/2", some 2⟩, rules := [{ kind := .right, who := "participant", what := "appeal and obtain administrative review of certification removal", refs := [⟨UsLaw.Cfr.T19.«s163.13», "c", some 7⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.13», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.13», "b/i", some 4⟩, rules := [{ kind := .power, who := "Customs", what := "deny certification if applicant fails to meet § 163.12(b)(3) requirements", refs := [⟨UsLaw.Cfr.T19.«s163.12», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.13», "b/ii", some 5⟩, rules := [{ kind := .power, who := "Customs", what := "deny certification if circumstances justify certification removal action", refs := [⟨UsLaw.Cfr.T19.«s163.13», "c", some 7⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.13», "b/iii", some 6⟩, rules := [{ kind := .power, who := "Customs", what := "deny certification if applicant appears noncompliant with Customs laws", quote := "" },
-        { kind := .duty, who := "Director of Miami regulatory audit field office", what := "issue written notice of denial with reasons and appeal rights", cond := ["Director determines certification should not be granted"], refs := [⟨UsLaw.Cfr.T19.«s163.13», "d", some 14⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.13», "c", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.13», "c/i", some 8⟩, rules := [{ kind := .power, who := "Customs", what := "remove certification obtained through fraud or mistake of fact", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.13», "c/ii", some 9⟩, rules := [{ kind := .power, who := "Customs", what := "remove certification if participant no longer has valid bond", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.13», "c/iii", some 10⟩, rules := [{ kind := .power, who := "Customs", what := "remove certification if participant recurringly fails to provide entry records", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.13», "c/iv", some 11⟩, rules := [{ kind := .power, who := "Customs", what := "remove certification if participant willfully refuses to produce record", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.13», "c/v", some 12⟩, rules := [{ kind := .power, who := "Customs", what := "remove certification if participant is noncompliant with laws or requirements", refs := [⟨UsLaw.Cfr.T19.«s163.12», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.13», "c/vi", some 13⟩, rules := [{ kind := .power, who := "Customs", what := "remove certification if participant convicted of felony or theft-connected crime", quote := "" },
-        { kind := .duty, who := "Director of Miami regulatory audit field office", what := "serve written notice of removal stating grounds and appeal rights", cond := ["Customs determines certification should be removed"], refs := [⟨UsLaw.Cfr.T19.«s163.13», "d", some 14⟩], quote := "" },
-        { kind := .effect, who := "certification removal", what := "effective immediately", cond := ["willfulness or required by public health, interest, or safety"], quote := "" },
-        { kind := .effect, who := "certification removal", what := "effective upon notice receipt and no appeal or appeal upholds removal", exc := ["willfulness or public health, interest, or safety"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.13», "d", some 14⟩, rules := [{ kind := .procedure, who := "person", what := "appeal certification denial in writing to Executive Director Regulatory Audit", when := "within 30 calendar days after denial notice", quote := "" },
-        { kind := .duty, who := "Executive Director Regulatory Audit", what := "respond with written decision within 30 calendar days", exc := ["circumstances require a delay"], when := "within 30 days after receipt", quote := "" },
-        { kind := .duty, who := "Executive Director Regulatory Audit", what := "advise appellant of delay reasons, further actions, and anticipated date", cond := ["decision cannot issue within 30 days"], quote := "" },
-        { kind := .procedure, who := "certified recordkeeper", what := "appeal certification removal in writing to Executive Director Regulatory Audit", when := "within 30 calendar days after removal notice", quote := "" },
-        { kind := .duty, who := "Executive Director Regulatory Audit", what := "consider allegations and responses and render written decision within 30 days", when := "within 30 calendar days after receipt", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s163_2 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s163.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s163.2», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.2», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.2», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "specified person", what := "maintain and render records for examination and inspection", exc := ["under paragraph b or e"], refs := [⟨UsLaw.Cfr.T19.«s163.2», "b", some 6⟩, ⟨UsLaw.Cfr.T19.«s163.2», "e", some 11⟩], quote := "the following persons shall maintain records" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.2», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "specified person", what := "maintain and render records for examination and inspection", exc := ["under paragraph b or e"], refs := [⟨UsLaw.Cfr.T19.«s163.2», "b", some 6⟩, ⟨UsLaw.Cfr.T19.«s163.2», "e", some 11⟩], quote := "the following persons shall maintain records" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.2», "a/2", some 4⟩, rules := [{ kind := .duty, who := "agent of described person", what := "maintain and render records for examination and inspection", exc := ["under paragraph b or e"], refs := [⟨UsLaw.Cfr.T19.«s163.2», "a/1", some 1⟩, ⟨UsLaw.Cfr.T19.«s163.2», "b", some 6⟩, ⟨UsLaw.Cfr.T19.«s163.2», "e", some 11⟩], quote := "An agent of any person described" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.2», "a/3", some 5⟩, rules := [{ kind := .duty, who := "person filing declaration or entry", what := "maintain and render records for examination and inspection", exc := ["under paragraph b or e"], refs := [⟨UsLaw.Cfr.T19.«s163.2», "b", some 6⟩, ⟨UsLaw.Cfr.T19.«s163.2», "e", some 11⟩], quote := "A person whose activities require the" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.2», "b", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.2», "b/1", some 7⟩, rules := [{ kind := .effect, who := "orderer of imported merchandise", what := "knowingly causes merchandise to be imported", cond := ["terms and conditions controlled by orderer"], refs := [⟨UsLaw.Cfr.T19.«s163.2», "a/1/ii", some 3⟩], quote := "knowingly causes merchandise to be imported" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.2», "b/2", some 8⟩, rules := [{ kind := .effect, who := "orderer of imported merchandise", what := "knowingly causes merchandise to be imported", cond := ["orderer furnishes specified production assistance"], refs := [⟨UsLaw.Cfr.T19.«s163.2», "a/1/ii", some 3⟩], quote := "knowingly causes merchandise to be imported" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.2», "c", some 9⟩, rules := [{ kind := .duty, who := "NAFTA exporter", what := "maintain records in accordance with part 181", quote := "must also maintain records in accordance" },
-        { kind := .duty, who := "USMCA exporter or producer", what := "maintain records in accordance with part 182", quote := "must maintain records in accordance with" },
-        { kind := .duty, who := "US rough diamond exporter", what := "retain Kimberley Process Certificate for five years", amt := "5 years", refs := [⟨UsLaw.Cfr.T19.«s12.152», "b/5", some 6⟩], quote := "must retain a copy of the" },
-        { kind := .penalty, who := "non-compliant diamond exporter", what := "penalties under 19 U.S.C. 3907", refs := [⟨UsLaw.Usc.T19.«s3907», "", none⟩], quote := "may be subject to penalties under" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.2», "d", some 10⟩, rules := [{ kind := .duty, who := "customs broker", what := "make and maintain records under part 111", quote := "must also make and maintain records" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.2», "e", some 11⟩, rules := [{ kind := .exemption, who := "cleared traveler", what := "maintenance of supporting records for personal-exemption merchandise", quote := "will not be required to maintain" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s163_3 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s163.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s163.3», "", none⟩, rules := [{ kind := .duty, who := "person described in § 163.2(a)", what := "be prepared to produce or transmit entry records", refs := [⟨UsLaw.Cfr.T19.«s163.2», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s163.6», "a", some 0⟩], quote := "shall be prepared to produce or" },
-        { kind := .duty, who := "person described in § 163.2(a)", what := "continue to maintain entry records returned or waived", cond := ["submitted records returned or waived by Customs"], quote := "shall continue to maintain those entry" },
-        { kind := .duty, who := "person described in § 163.2(a)", what := "maintain entry records kept in ordinary course", quote := "must be maintained by such person" }] }],
-    worded := [none] }
-
-noncomputable def c_s163_4 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s163.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s163.4», "a", some 0⟩, rules := [{ kind := .duty, who := "recordkeeper", what := "keep required record for 5 years", exc := ["under paragraph b"], amt := "5 years", refs := [⟨UsLaw.Cfr.T19.«s163.2», "", none⟩, ⟨UsLaw.Cfr.T19.«s163.4», "b", some 1⟩], quote := "shall be kept for 5 years" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.4», "b/1", some 2⟩, rules := [{ kind := .duty, who := "recordkeeper", what := "keep drawback claim record until third payment anniversary", amt := "3 years", quote := "shall be kept until the third" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.4», "b/2", some 3⟩, rules := [{ kind := .duty, who := "recordkeeper", what := "retain packing lists for 60 calendar days", amt := "60 calendar days", quote := "Packing lists shall be retained for" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.4», "b/3", some 4⟩, rules := [{ kind := .duty, who := "appointed consignee", what := "keep informal entry record for 2 years", amt := "2 years", quote := "shall keep a record pertaining to" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.4», "b/4", some 5⟩, rules := [{ kind := .duty, who := "recordkeeper", what := "keep specified duty-free or cargo records 2 years", amt := "2 years", refs := [⟨UsLaw.Usc.T19.«s1321», "a/2", some 2⟩, ⟨UsLaw.Cfr.T19.«s10.151», "", none⟩, ⟨UsLaw.Cfr.T19.«s10.153», "", none⟩], quote := "shall be kept for 2 years" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.4», "b/5", some 6⟩, rules := [{ kind := .effect, who := "other provision", what := "controls over general retention period if differing", quote := "that other provision controls" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s163_5 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s163.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s163.5», "a", some 0⟩, rules := [{ kind := .duty, who := "person listed in § 163.2", what := "maintain required records as original paper or electronic", exc := ["alternative storage methods adopted"], refs := [⟨UsLaw.Cfr.T19.«s163.2», "", none⟩, ⟨UsLaw.Cfr.T19.«s163.5», "b", some 1⟩], quote := "must maintain all records required by" },
-        { kind := .duty, who := "person listed in § 163.2", what := "ensure records are capable of retrieval upon request", quote := "must be capable of being retrieved" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.5», "b", some 1⟩, rules := [{ kind := .permission, who := "person listed in § 163.2", what := "maintain records in alternative format", exc := ["required original under other laws", "prohibited by Director"], refs := [⟨UsLaw.Cfr.T19.«s163.2», "", none⟩], quote := "may maintain any records, other than" },
-        { kind := .duty, who := "person using alternative storage", what := "give written notice 30 days before implementation", when := "30 days before implementation", amt := "30 calendar days", refs := [⟨UsLaw.Cfr.T19.«s163.5», "b/i", some 2⟩], quote := "written notice to the Director of" },
-        { kind := .power, who := "CBP office", what := "instruct person that specific records remain original", cond := ["records involve seizure, detention, inquiry, or proceeding"], quote := "appropriate CBP office may instruct the" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.5», "b/i", some 2⟩, rules := [{ kind := .duty, who := "recordkeeper using alternative storage", what := "have operational and written procedures ensuring record integrity", quote := "Operational and written procedures are in" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.5», "b/ii", some 3⟩, rules := [{ kind := .duty, who := "recordkeeper using alternative storage", what := "maintain effective labeling, naming, filing, and indexing system", quote := "There is an effective labeling, naming" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.5», "b/iii", some 4⟩, rules := [{ kind := .duty, who := "importer", what := "maintain entry records in original format 120 days", exc := ["packing lists"], amt := "120 calendar days", refs := [⟨UsLaw.Cfr.T19.«s163.4», "b/2", some 3⟩], quote := "entry records must be maintained by" },
-        { kind := .exemption, who := "customs broker", what := "original-format 120-day retention requirement", cond := ["not importer of record", "maintaining electronic records"], exc := ["document required by law as paper"], quote := "are exempted from this requirement" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.5», "b/iv", some 5⟩, rules := [{ kind := .duty, who := "recordkeeper using alternative storage", what := "perform internal testing of system yearly", quote := "internal testing of the system must" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.5», "b/v", some 6⟩, rules := [{ kind := .duty, who := "recordkeeper using alternative storage", what := "bear cost and capability for hard-copy reproductions", quote := "recordkeeper must have the capability to" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.5», "b/vi", some 7⟩, rules := [{ kind := .duty, who := "recordkeeper using alternative storage", what := "retain one working copy and one secure backup", refs := [⟨UsLaw.Cfr.T19.«s163.4», "", none⟩], quote := "recordkeeper must retain and keep available" },
-        { kind := .duty, who := "recordkeeper using alternative storage", what := "notify Director in writing 30 days before changes", amt := "30 calendar days", quote := "No changes to alternative recordkeeping procedures" },
-        { kind := .penalty, who := "alternative storage user", what := "penalties under § 163.6 or sanctions under §§ 163.9–10", cond := ["failing to maintain or produce records"], refs := [⟨UsLaw.Cfr.T19.«s163.2», "", none⟩, ⟨UsLaw.Cfr.T19.«s163.6», "", none⟩, ⟨UsLaw.Cfr.T19.«s163.9», "", none⟩, ⟨UsLaw.Cfr.T19.«s163.10», "", none⟩], quote := "subject to penalties pursuant to § 163.6" },
-        { kind := .power, who := "CBP", what := "direct discontinuance of noncompliant alternative storage method", cond := ["person uses noncompliant alternative storage"], amt := "30 calendar days", refs := [⟨UsLaw.Cfr.T19.«s163.2», "", none⟩], quote := "CBP may issue a written notice" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s163_6 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s163.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s163.6», "a", some 0⟩, rules := [{ kind := .power, who := "Customs officer", what := "require production of entry records by notice", refs := [⟨UsLaw.Cfr.T19.«s163.2», "a", some 0⟩], quote := "any Customs officer may require the" },
-        { kind := .duty, who := "Customs officer", what := "follow oral demand with written or electronic demand", quote := "Any oral demand for entry records" },
-        { kind := .duty, who := "demanded person", what := "produce entry records within 30 days or prescribed", amt := "30 calendar days", quote := "entry records shall be produced within" },
-        { kind := .permission, who := "demanded person", what := "submit request to Customs for additional production time", when := "before applicable due date", quote := "such person may submit a written" },
-        { kind := .duty, who := "Customs", what := "advise requesting person whether additional time is approved", quote := "Customs will promptly advise the requesting" },
-        { kind := .exemption, who := "demanded person", what := "penalty for late production if extension approved produced", cond := ["request approved and records timely produced"], quote := "no such penalty or other sanction" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.6», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.6», "b/i", some 2⟩, rules := [{ kind := .penalty, who := "non-compliant person", what := "penalty up to $100,000 or 75% appraised value", cond := ["willful failure to maintain, store, or retrieve"], amt := "$100,000 or 75%", refs := [⟨UsLaw.Cfr.T19.«s163.6», "ii", some 6⟩], quote := "subject to a penalty, for each" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.6», "b/ii", some 3⟩, rules := [{ kind := .penalty, who := "non-compliant person", what := "penalty up to $10,000 or 40% appraised value", cond := ["negligent failure to maintain, store, or retrieve"], amt := "$10,000 or 40%", refs := [⟨UsLaw.Cfr.T19.«s163.6», "ii", some 6⟩], quote := "subject to a penalty, for each" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.6», "b/ii/A", some 4⟩, rules := [{ kind := .effect, who := "entry of merchandise", what := "liquidated at HTSUS column 1 general rate", cond := ["demanded entry record relates to column 1 special"], exc := ["under paragraph b/2/ii"], refs := [⟨UsLaw.Cfr.T19.«s163.6», "ii", some 6⟩], quote := "shall be liquidated at the applicable" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.6», "b/ii/B", some 5⟩, rules := [{ kind := .effect, who := "entry of merchandise", what := "reliquidated at HTSUS column 1 general rate", cond := ["liquidated within 2-year period preceding demand"], exc := ["under paragraph b/2/ii"], amt := "2 years", refs := [⟨UsLaw.Usc.T19.«s1514», "", none⟩, ⟨UsLaw.Usc.T19.«s1520», "", none⟩, ⟨UsLaw.Cfr.T19.«s163.6», "ii", some 6⟩], quote := "shall be reliquidated, notwithstanding the time" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.6», "ii", some 6⟩, rules := [{ kind := .effect, who := "liquidation or reliquidation", what := "liquidated or reliquidated at HTSUS column 2 rate", cond := ["Customs demonstrates merchandise should be dutiable there"], refs := [⟨UsLaw.Cfr.T19.«s163.6», "b/ii/A", some 4⟩, ⟨UsLaw.Cfr.T19.«s163.6», "b/ii/B", some 5⟩], quote := "shall be at the applicable HTSUS" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.6», "ii/i", some 7⟩, rules := [{ kind := .exemption, who := "non-compliant person", what := "penalty under paragraph (b)(1)", cond := ["record loss caused by act of God"], refs := [⟨UsLaw.Cfr.T19.«s163.6», "b/i", some 2⟩, ⟨UsLaw.Cfr.T19.«s163.6», "b/ii", some 3⟩], quote := "No penalty may be assessed under" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.6», "ii/ii", some 8⟩, rules := [{ kind := .exemption, who := "non-compliant person", what := "penalty under paragraph (b)(1)", cond := ["demand was substantially complied with"], refs := [⟨UsLaw.Cfr.T19.«s163.6», "b/i", some 2⟩, ⟨UsLaw.Cfr.T19.«s163.6», "b/ii", some 3⟩], quote := "No penalty may be assessed under" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.6», "ii/iii", some 9⟩, rules := [{ kind := .exemption, who := "non-compliant person", what := "penalty under paragraph (b)(1)", cond := ["record was previously presented to and retained"], refs := [⟨UsLaw.Cfr.T19.«s163.6», "b/i", some 2⟩, ⟨UsLaw.Cfr.T19.«s163.6», "b/ii", some 3⟩], quote := "No penalty may be assessed under" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.6», "ii/iv", some 10⟩, rules := [{ kind := .exemption, who := "non-compliant person", what := "penalty under paragraph (b)(1)", cond := ["certified participant", "generally compliant", "first non-willful violation"], refs := [⟨UsLaw.Cfr.T19.«s163.6», "b/i", some 2⟩, ⟨UsLaw.Cfr.T19.«s163.6», "b/ii", some 3⟩, ⟨UsLaw.Cfr.T19.«s163.12», "", none⟩], quote := "No penalty may be assessed under" },
-        { kind := .effect, who := "penalty under paragraph (b)(1)", what := "cumulative with other penalties except specified statutory exceptions", refs := [⟨UsLaw.Cfr.T19.«s163.6», "b/i", some 2⟩, ⟨UsLaw.Cfr.T19.«s163.6», "b/ii", some 3⟩, ⟨UsLaw.Usc.T19.«s1592», "", none⟩, ⟨UsLaw.Usc.T19.«s1641», "", none⟩], quote := "shall be in addition to any" },
-        { kind := .power, who := "Customs", what := "remit or mitigate penalty under 19 U.S.C. 1618", refs := [⟨UsLaw.Usc.T19.«s1618», "", none⟩], quote := "may be remitted or mitigated under" },
-        { kind := .effect, who := "penalty assessment", what := "does not limit issuance or enforcement of summons", quote := "shall not limit or preclude the" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.6», "ii/c", some 11⟩, rules := [{ kind := .power, who := "Customs", what := "initiate investigation, audit, or inquiry for compliance", quote := "Customs may initiate an investigation, audit" },
-        { kind := .power, who := "Customs officer", what := "examine relevant records upon reasonable notice", when := "during normal business hours", refs := [⟨UsLaw.Cfr.T19.«s163.6», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s163.6», "b", some 1⟩], quote := "may examine, or cause to be" },
-        { kind := .power, who := "Customs", what := "issue and enforce summons to compel records production", refs := [⟨UsLaw.Cfr.T19.«s163.7», "", none⟩, ⟨UsLaw.Cfr.T19.«s163.9», "", none⟩, ⟨UsLaw.Cfr.T19.«s163.10», "", none⟩], quote := "Customs may issue a summons pursuant" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s163_7 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s163.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s163.7», "a", some 0⟩, rules := [{ kind := .power, who := "Commissioner of Customs or designee", what := "issue summons to appear and produce records or testify", cond := ["designee not below port director or equivalent"], refs := [⟨UsLaw.Cfr.T19.«s163.7», "a/1", some 1⟩, ⟨UsLaw.Cfr.T19.«s163.7», "a/2", some 2⟩, ⟨UsLaw.Cfr.T19.«s163.7», "a/3", some 3⟩, ⟨UsLaw.Cfr.T19.«s163.7», "a/4", some 4⟩, ⟨UsLaw.Cfr.T19.«s163.7», "a/5", some 5⟩, ⟨UsLaw.Cfr.T19.«s163.7», "a/6", some 6⟩, ⟨UsLaw.Cfr.T19.«s163.7», "a/7", some 7⟩], quote := "may issue a summons requiring a" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.7», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.7», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.7», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.7», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.7», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.7», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.7», "a/7", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.7», "b", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.7», "b/i", some 9⟩, rules := [{ kind := .duty, who := "issuing Customs officer", what := "state officer name, title, and phone in summons", quote := "summons issued under this section to" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.7», "b/ii", some 10⟩, rules := [{ kind := .duty, who := "issuing Customs officer", what := "state address within 100 miles of service", amt := "100 miles", quote := "address within the customs territory of" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.7», "b/iii", some 11⟩, rules := [{ kind := .duty, who := "issuing Customs officer", what := "state time of appearance in summons", quote := "The time of appearance; and" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.7», "b/iv", some 12⟩, rules := [{ kind := .duty, who := "issuing Customs officer", what := "state issuing officer contact info in summons", quote := "name, address, and telephone number of" },
-        { kind := .duty, who := "issuing Customs officer", what := "describe required records with reasonable specificity in summons", cond := ["summons requires production of records"], refs := [⟨UsLaw.Cfr.T19.«s163.7», "b/i", some 9⟩, ⟨UsLaw.Cfr.T19.«s163.7», "b/ii", some 10⟩, ⟨UsLaw.Cfr.T19.«s163.7», "b/iii", some 11⟩, ⟨UsLaw.Cfr.T19.«s163.7», "b/iv", some 12⟩], quote := "shall also describe the records in" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.7», "c", some 13⟩, rules := [{ kind := .power, who := "designated Customs officer", what := "serve summons issued under this section", quote := "authorized to serve a summons issued" },
-        { kind := .procedure, who := "Customs officer", what := "serve natural person by personal delivery", quote := "Service upon a natural person shall" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.7», "ii", some 14⟩, rules := [{ kind := .procedure, who := "Customs officer", what := "serve entity by delivery to officer or agent", quote := "Service shall be made upon a" },
-        { kind := .effect, who := "certificate of service", what := "prima facie evidence of facts stated therein", quote := "certificate of service signed by the" },
-        { kind := .permission, who := "Customs officer", what := "take summons testimony under oath and record it", quote := "Testimony of any person taken pursuant" },
-        { kind := .duty, who := "Customs officer", what := "make transcript copy available to witness upon request", exc := ["good cause shown under 5 U.S.C. 555"], refs := [⟨UsLaw.Usc.T5.«s555», "", none⟩], quote := "copy shall be made available on" },
-        { kind := .right, who := "witness denied transcript copy", what := "inspect official transcript of testimony", quote := "witness shall be limited to inspection" },
-        { kind := .permission, who := "person examined", what := "provide testimony or transcript as written sworn statement", quote := "may be in the form of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s163_8 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s163.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s163.8», "a", some 0⟩, rules := [{ kind := .duty, who := "Customs officer", what := "provide notice of summons to identified person", exc := ["f"], refs := [⟨UsLaw.Cfr.T19.«s163.8», "f", some 8⟩, ⟨UsLaw.Cfr.T19.«s163.7», "", none⟩], quote := "notice of the summons shall be provided" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.8», "b", some 1⟩, rules := [{ kind := .duty, who := "issuing officer", what := "provide notice at least 10 business days before production date", refs := [⟨UsLaw.Cfr.T19.«s163.8», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s163.7», "c", some 13⟩], quote := "in no event shall notice be given less" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.8», "c", some 2⟩, rules := [{ kind := .duty, who := "issuing officer", what := "include summons copy and specified information in notice", refs := [⟨UsLaw.Cfr.T19.«s163.8», "c/1", some 3⟩, ⟨UsLaw.Cfr.T19.«s163.8», "c/2", some 4⟩, ⟨UsLaw.Cfr.T19.«s163.8», "c/3", some 5⟩], quote := "The issuing officer shall ensure" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.8», "c/1", some 3⟩, rules := [{ kind := .other, who := "issuing officer", what := "inform that compliance may be stayed by written direction", refs := [⟨UsLaw.Cfr.T19.«s163.8», "c", some 2⟩], quote := "compliance with the summons may be stayed" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.8», "c/2", some 4⟩, rules := [{ kind := .other, who := "issuing officer", what := "inform that copy of direction and summons must be mailed", refs := [⟨UsLaw.Cfr.T19.«s163.8», "c", some 2⟩], quote := "a copy of any such direction" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.8», "c/3", some 5⟩, rules := [{ kind := .other, who := "issuing officer", what := "inform that stay actions must occur before examination date", refs := [⟨UsLaw.Cfr.T19.«s163.8», "c", some 2⟩, ⟨UsLaw.Cfr.T19.«s163.8», "c/1", some 3⟩, ⟨UsLaw.Cfr.T19.«s163.8», "c/2", some 4⟩], quote := "actions under paragraphs (c)(1) and (c)(2)" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.8», "d", some 6⟩, rules := [{ kind := .duty, who := "Customs officer", what := "serve notice as prescribed or by certified or registered mail", refs := [⟨UsLaw.Cfr.T19.«s163.8», "a", some 0⟩], quote := "The Customs officer who issues the summons" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.8», "e", some 7⟩, rules := [{ kind := .prohibition, who := "Customs officer", what := "not examine records before summons date or without consent/order", refs := [⟨UsLaw.Cfr.T19.«s163.8», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s163.8», "c", some 2⟩], quote := "no record may be examined before" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.8», "f", some 8⟩, rules := [{ kind := .exemption, who := "Customs officer", what := "need not give notice or stay compliance", refs := [⟨UsLaw.Cfr.T19.«s163.8», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s163.8», "c", some 2⟩, ⟨UsLaw.Cfr.T19.«s163.8», "f/i", some 9⟩, ⟨UsLaw.Cfr.T19.«s163.8», "f/ii", some 10⟩, ⟨UsLaw.Cfr.T19.«s163.8», "f/iii", some 11⟩], quote := "The notice provisions of paragraph (a)" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.8», "f/i", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.8», "f/ii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s163.8», "f/iii", some 11⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s163_9 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s163.9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s163.9», "", none⟩, rules := [{ kind := .permission, who := "issuing officer", what := "request U.S. attorney to seek compliance order", quote := "the issuing officer may request" },
-        { kind := .right, who := "person entitled to notice", what := "intervene in summons enforcement proceeding", refs := [⟨UsLaw.Cfr.T19.«s163.8», "a", some 0⟩], quote := "shall have a right to intervene" }] }],
-    worded := [none] }
-
-noncomputable def c_s165_0 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s165.0»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s165.0», "", none⟩, rules := [{ kind := .purpose, who := "CBP", what := "govern EAPA allegations, investigations, and administrative review", refs := [⟨UsLaw.Usc.T19.«s4301», "", none⟩], quote := "relates to allegations by the public" },
-        { kind := .other, who := "CBP", what := "investigate evasion under other non-exclusive procedures", quote := "procedures under this part are not" },
-        { kind := .effect, who := "EAPA investigation", what := "does not preclude other government investigations or proceedings", refs := [⟨UsLaw.Usc.T19.«s1592», "", none⟩], quote := "does not preclude CBP or any" }] }],
-    worded := [none] }
-
-noncomputable def c_s165_1 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s165.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s165.1», "", none⟩, rules := [{ kind := .definition, who := "allegation", what := "filing under § 165.11 alleging AD/CVD order evasion", refs := [⟨UsLaw.Cfr.T19.«s165.11», "", none⟩], quote := "" },
-        { kind := .definition, who := "AD", what := "antidumping duty under Tariff Act section 736", refs := [⟨UsLaw.Usc.T19.«s1673e», "", none⟩], quote := "" },
-        { kind := .definition, who := "AD/CVD", what := "antidumping/countervailing duty as defined in this section", quote := "" },
-        { kind := .definition, who := "business day", what := "weekday excluding national holidays specified in § 101.6(a)", refs := [⟨UsLaw.Cfr.T19.«s101.6», "a", some 0⟩], quote := "" },
-        { kind := .definition, who := "covered merchandise", what := "merchandise subject to CVD or AD order", refs := [⟨UsLaw.Usc.T19.«s1671e», "", none⟩, ⟨UsLaw.Usc.T19.«s1673e», "", none⟩], quote := "" },
-        { kind := .definition, who := "CVD", what := "countervailing duty under Tariff Act section 706", refs := [⟨UsLaw.Usc.T19.«s1671e», "", none⟩], quote := "" },
-        { kind := .definition, who := "enter or entry", what := "entry or withdrawal for consumption or duty-deferral withdrawal", refs := [⟨UsLaw.Cfr.T19.«s101.1», "", none⟩, ⟨UsLaw.Cfr.T19.«s141.0a», "f", some 8⟩, ⟨UsLaw.Cfr.T19.«s181.53», "", none⟩], quote := "" },
-        { kind := .definition, who := "evade or evasion", what := "entry by material false act/omission reducing AD/CVD duties", quote := "" },
-        { kind := .definition, who := "investigation", what := "formal CBP administrative process under subpart C", refs := [⟨UsLaw.Usc.T19.«s1592», "c/4", some 33⟩], quote := "" },
-        { kind := .definition, who := "parties to the investigation", what := "interested party alleging evasion and alleged evading importer", refs := [⟨UsLaw.Cfr.T19.«s165.13», "", none⟩], quote := "" },
-        { kind := .definition, who := "Regulations and Rulings", what := "Executive Director, Regulations and Rulings, or designee", quote := "" },
-        { kind := .definition, who := "TRLED", what := "Trade Remedy Law Enforcement Directorate, Office of Trade", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.1», "1", some 0⟩, rules := [{ kind := .definition, who := "interested party", what := "foreign producer, exporter, importer, or related association", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.1», "2", some 1⟩, rules := [{ kind := .definition, who := "interested party", what := "US manufacturer, producer, or wholesaler of domestic like product", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.1», "3", some 2⟩, rules := [{ kind := .definition, who := "interested party", what := "union representing domestic like product manufacturing or wholesaling", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.1», "4", some 3⟩, rules := [{ kind := .definition, who := "interested party", what := "trade association of domestic like product producers or wholesalers", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.1», "5", some 4⟩, rules := [{ kind := .definition, who := "interested party", what := "association composed mostly of domestic interested parties", refs := [⟨UsLaw.Cfr.T19.«s165.1», "2", some 1⟩, ⟨UsLaw.Cfr.T19.«s165.1», "3", some 2⟩, ⟨UsLaw.Cfr.T19.«s165.1», "4", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.1», "6", some 5⟩, rules := [{ kind := .definition, who := "interested party", what := "coalition or association of agricultural processors, producers, growers", refs := [⟨UsLaw.Usc.T19.«s1677», "4/E", some 16⟩], quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s165_11 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s165.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s165.11», "a", some 0⟩, rules := [{ kind := .permission, who := "interested party", what := "file allegation that importer has evaded AD/CVD orders", refs := [⟨UsLaw.Cfr.T19.«s165.1», "", none⟩, ⟨UsLaw.Cfr.T19.«s165.11», "b", some 1⟩, ⟨UsLaw.Cfr.T19.«s165.11», "c", some 8⟩, ⟨UsLaw.Cfr.T19.«s165.11», "d", some 9⟩], quote := "" },
-        { kind := .duty, who := "interested party", what := "file allegation electronically and limit each allegation to one importer", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.11», "b", some 1⟩, rules := [{ kind := .duty, who := "interested party", what := "include listed information in allegation of evasion", refs := [⟨UsLaw.Cfr.T19.«s165.1», "", none⟩, ⟨UsLaw.Cfr.T19.«s165.11», "b/1", some 2⟩, ⟨UsLaw.Cfr.T19.«s165.11», "b/2", some 3⟩, ⟨UsLaw.Cfr.T19.«s165.11», "b/3", some 4⟩, ⟨UsLaw.Cfr.T19.«s165.11», "b/4", some 5⟩, ⟨UsLaw.Cfr.T19.«s165.11», "b/5", some 6⟩, ⟨UsLaw.Cfr.T19.«s165.11», "b/6", some 7⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.11», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.11», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.11», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.11», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.11», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.11», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.11», "c", some 8⟩, rules := [{ kind := .duty, who := "submitting person", what := "accompany allegation with required certifications and consent statement", refs := [⟨UsLaw.Cfr.T19.«s165.5», "b", some 1⟩, ⟨UsLaw.Cfr.T19.«s165.11», "b/1", some 2⟩, ⟨UsLaw.Cfr.T19.«s165.11», "b/2", some 3⟩, ⟨UsLaw.Cfr.T19.«s165.11», "b/3", some 4⟩, ⟨UsLaw.Cfr.T19.«s165.11», "b/4", some 5⟩, ⟨UsLaw.Cfr.T19.«s165.11», "b/5", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.11», "d", some 9⟩, rules := [{ kind := .duty, who := "person signing allegation", what := "include name, position, contact info electronically", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.11», "e", some 10⟩, rules := [{ kind := .duty, who := "CBP", what := "provide technical assistance and guidance for allegation preparation", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.11», "e/i", some 11⟩, rules := [{ kind := .right, who := "small business", what := "obtain technical assistance upon request", refs := [⟨UsLaw.Usc.T15.«s632», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.11», "e/ii", some 12⟩, rules := [{ kind := .permission, who := "CBP", what := "provide technical assistance to other parties if resources available", quote := "" },
-        { kind := .procedure, who := "party requesting technical assistance", what := "submit request via designated email address or CBP method", quote := "" },
-        { kind := .effect, who := "technical assistance", what := "not part of record and does not compel initiation", refs := [⟨UsLaw.Cfr.T19.«s165.15», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s165_12 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s165.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s165.12», "a", some 0⟩, rules := [{ kind := .definition, who := "date of receipt", what := "date CBP provides acknowledgment with control number to filer", refs := [⟨UsLaw.Cfr.T19.«s165.11», "", none⟩], quote := "" },
-        { kind := .duty, who := "CBP", what := "determine whether to initiate investigation", when := "within 15 business days from date of receipt", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.12», "b", some 1⟩, rules := [{ kind := .permission, who := "party filing allegation", what := "withdraw allegation by submitting request to designated email address", quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s165_13 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s165.13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s165.13», "a", some 0⟩, rules := [{ kind := .power, who := "CBP", what := "consolidate multiple allegations into a single investigation", when := "prior to evasion determination", quote := "may be consolidated into a single investigation" },
-        { kind := .effect, who := "date of receipt of first properly filed allegation", what := "start time period for deadline to initiate investigation", cond := ["multiple allegations consolidated prior to initiation"], refs := [⟨UsLaw.Cfr.T19.«s165.15», "", none⟩], quote := "will start the time period" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.13», "b", some 1⟩, rules := [{ kind := .power, who := "CBP", what := "consolidate multiple allegations based on consideration of certain factors", quote := "may consolidate multiple allegations if warranted" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.13», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.13», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.13», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.13», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.13», "c", some 6⟩, rules := [{ kind := .duty, who := "CBP", what := "promptly transmit notice of consolidation to all parties", cond := ["consolidation occurs after ongoing investigation notice"], quote := "Notice of consolidation will be promptly transmitted" },
-        { kind := .duty, who := "CBP", what := "notify parties no later than five business days after day 90", exc := ["consolidation occurs after ongoing investigation notice"], quote := "parties will be notified no later than" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.13», "d", some 7⟩, rules := [{ kind := .duty, who := "parties to consolidated investigation", what := "serve public documents on newly added parties within five business days", when := "upon notification of consolidation", quote := "must serve on the newly added parties" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s165_14 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s165.14»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s165.14», "a", some 0⟩, rules := [{ kind := .permission, who := "any other Federal agency", what := "request an investigation under this part", quote := "may request an investigation under this part" },
-        { kind := .duty, who := "CBP", what := "initiate an investigation", cond := ["agency provided info suggesting entry through evasion"], exc := ["agency submits request to withdraw"], quote := "CBP will initiate an investigation if" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.14», "b", some 1⟩, rules := [{ kind := .duty, who := "Federal agency", what := "include required information in request for an investigation", quote := "must be included in the request" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.14», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.14», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.14», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.14», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.14», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.14», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.14», "c", some 8⟩, rules := [{ kind := .duty, who := "Federal agency", what := "file requests electronically via e-Allegations or approved method", quote := "must be filed electronically via CBP's online" },
-        { kind := .definition, who := "date of receipt", what := "date CBP transmits notice of assigned control number", quote := "The date of receipt is the date" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.14», "d", some 9⟩, rules := [{ kind := .duty, who := "CBP", what := "treat information required by paragraphs (b)(1) through (3) as public", quote := "will treat the information required by" },
-        { kind := .duty, who := "CBP", what := "create public summary of information required by (b)(4) and (6)", quote := "will create a public summary of" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.14», "e", some 10⟩, rules := [{ kind := .effect, who := "Federal agency", what := "not be party to investigation, not receive notice or service", quote := "is not a party to the investigation" },
-        { kind := .right, who := "parties to the investigation", what := "receive notice, service, and administrative and judicial review", quote := "Only the parties to the investigation will" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s165_15 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s165.15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s165.15», "a", some 0⟩, rules := [{ kind := .duty, who := "CBP", what := "determine whether to initiate investigation within 15 business days", refs := [⟨UsLaw.Cfr.T19.«s165.12», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s165.14», "", none⟩], quote := "will make a determination as to whether" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.15», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.15», "b/1", some 2⟩, rules := [{ kind := .duty, who := "CBP", what := "initiate investigation", cond := ["covered merchandise is within scope of AD/CVD order"], refs := [⟨UsLaw.Cfr.T19.«s165.16», "", none⟩], quote := "will initiate an investigation under subpart C" },
-        { kind := .duty, who := "CBP", what := "refer matter to Department of Commerce", cond := ["CBP lacks sufficient scope determination information"], refs := [⟨UsLaw.Cfr.T19.«s165.16», "", none⟩], quote := "will refer the matter to the Department" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.15», "b/2", some 3⟩, rules := [{ kind := .effect, who := "initiation criterion", what := "information reasonably suggests entry through evasion", refs := [⟨UsLaw.Cfr.T19.«s165.1», "", none⟩], quote := "reasonably suggests that the covered merchandise" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.15», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.15», "c/1", some 5⟩, rules := [{ kind := .prohibition, who := "CBP", what := "initiate an investigation for clerical error", refs := [⟨UsLaw.Usc.T19.«s1517», "a/5/B", some 9⟩], quote := "will not initiate an investigation" },
-        { kind := .duty, who := "CBP", what := "ensure AD/CVD duties are assessed and collected", cond := ["clerical error exists"], quote := "will take appropriate actions to ensure" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.15», "c/2", some 6⟩, rules := [{ kind := .permission, who := "interested party or Federal agency", what := "withdraw allegation or request for investigation", refs := [⟨UsLaw.Cfr.T19.«s165.12», "b", some 1⟩, ⟨UsLaw.Cfr.T19.«s165.14», "a", some 0⟩], quote := "may be withdrawn pursuant to the requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.15», "d", some 7⟩, rules := [{ kind := .duty, who := "CBP", what := "notify filing interested party within five business days", cond := ["CBP determines not to initiate investigation"], quote := "will notify the interested party who filed" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.15», "d/1", some 8⟩, rules := [{ kind := .duty, who := "CBP", what := "issue notice of decision to initiate investigation", when := "no later than 5 business days after day 90", refs := [⟨UsLaw.Cfr.T19.«s165.24», "", none⟩], quote := "will issue a notice of its decision" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.15», "d/2", some 9⟩, rules := [{ kind := .duty, who := "CBP", what := "notify interested party filing post-initiation of initiation date", when := "upon notice of consolidation", refs := [⟨UsLaw.Cfr.T19.«s165.13», "c", some 6⟩], quote := "will be notified by CBP of the date" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.15», "e", some 10⟩, rules := [{ kind := .effect, who := "pre-initiation information", what := "be part of administrative record", cond := ["investigation is initiated"], refs := [⟨UsLaw.Cfr.T19.«s165.21», "", none⟩], quote := "will be part of the administrative record" },
-        { kind := .duty, who := "CBP", what := "serve pre-notice submitted documents on parties to investigation", quote := "will be served by CBP on the parties" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s165_16 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s165.16»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s165.16», "a", some 0⟩, rules := [{ kind := .duty, who := "CBP", what := "refer matter to Department of Commerce", cond := ["cannot determine if merchandise is within order scope"], quote := "A referral is required if at any" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.16», "b", some 1⟩, rules := [{ kind := .permission, who := "CBP", what := "include in referral any available necessary information", quote := "may contain any necessary information available" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.16», "c", some 2⟩, rules := [{ kind := .duty, who := "TRLED", what := "promptly notify parties to investigation of referral date", quote := "will promptly notify the parties to the" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.16», "d", some 3⟩, rules := [{ kind := .effect, who := "referral time period", what := "not count toward initiation, interim measures, or evasion deadlines", refs := [⟨UsLaw.Cfr.T19.«s165.15», "", none⟩, ⟨UsLaw.Cfr.T19.«s165.24», "", none⟩, ⟨UsLaw.Cfr.T19.«s165.27», "", none⟩], quote := "will not be counted toward the deadlines" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.16», "e", some 4⟩, rules := [{ kind := .duty, who := "CBP", what := "place Commerce determination on record and electronically notify parties", quote := "will place the determination by the Department" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s165_2 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s165.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s165.2», "", none⟩, rules := [{ kind := .effect, who := "entries subject to allegation", what := "entries of covered merchandise made within one year", refs := [⟨UsLaw.Cfr.T19.«s165.11», "", none⟩, ⟨UsLaw.Cfr.T19.«s165.14», "", none⟩], quote := "" },
-        { kind := .power, who := "CBP", what := "investigate other entries of such covered merchandise", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s165_21 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s165.21»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s165.21», "a", some 0⟩, rules := [{ kind := .duty, who := "CBP", what := "maintain administrative record for evasion determination and administrative review", refs := [⟨UsLaw.Cfr.T19.«s165.27», "", none⟩, ⟨UsLaw.Cfr.T19.«s165.46», "", none⟩], quote := "will maintain a record for purposes of" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.21», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.21», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.21», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.21», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.21», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.21», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.21», "b", some 7⟩, rules := [{ kind := .duty, who := "CBP", what := "maintain administrative record of each investigation or review", quote := "will maintain the administrative record of each" },
-        { kind := .duty, who := "CBP", what := "place properly filed information on administrative record", refs := [⟨UsLaw.Cfr.T19.«s165.4», "", none⟩, ⟨UsLaw.Cfr.T19.«s165.5», "", none⟩], quote := "will be placed on the administrative record" },
-        { kind := .prohibition, who := "CBP", what := "consider or include on administrative record improperly filed information", quote := "will not consider in its determinations or" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s165_22 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s165.22»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s165.22», "a", some 0⟩, rules := [{ kind := .duty, who := "CBP", what := "make evasion determination within 300 calendar days of initiation", exc := ["deadline extended or referral made"], refs := [⟨UsLaw.Cfr.T19.«s165.15», "", none⟩, ⟨UsLaw.Cfr.T19.«s165.16», "", none⟩, ⟨UsLaw.Cfr.T19.«s165.27», "", none⟩, ⟨UsLaw.Cfr.T19.«s165.22», "c", some 2⟩], quote := "will make a determination under § 165.27" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.22», "b", some 1⟩, rules := [{ kind := .effect, who := "date of receipt of first properly filed allegation", what := "used for initiation timing on consolidated allegations", refs := [⟨UsLaw.Cfr.T19.«s165.13», "", none⟩, ⟨UsLaw.Cfr.T19.«s165.15», "", none⟩, ⟨UsLaw.Cfr.T19.«s165.22», "a", some 0⟩], quote := "will be used for the purposes of" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.22», "c", some 2⟩, rules := [{ kind := .power, who := "CBP", what := "extend determination deadline by not more than 60 calendar days", cond := ["investigation extraordinarily complicated and additional time necessary"], amt := "<= 60 calendar days", quote := "may extend the time to make a" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.22», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.22», "c/1/i", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.22», "c/1/ii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.22», "c/1/iii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.22», "c/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.22», "d", some 8⟩, rules := [{ kind := .duty, who := "CBP", what := "notify parties of extension within 300 calendar days of initiation", refs := [⟨UsLaw.Cfr.T19.«s165.15», "", none⟩], quote := "will notify all parties to the investigation" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s165_23 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s165.23»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s165.23», "", none⟩, rules := [{ kind := .duty, who := "submitters", what := "comply with §§ 165.4, 165.5, and this section for factual information", refs := [⟨UsLaw.Cfr.T19.«s165.4», "", none⟩, ⟨UsLaw.Cfr.T19.«s165.5», "", none⟩], quote := "All submissions of factual information to CBP" },
-        { kind := .duty, who := "CBP", what := "place factual information submissions on administrative record", quote := "submissions will be placed on the administrative" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.23», "a", some 0⟩, rules := [{ kind := .power, who := "CBP", what := "require additional necessary information from relevant persons", refs := [⟨UsLaw.Cfr.T19.«s165.27», "", none⟩], quote := "may require additional information as is necessary" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.23», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.23», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.23», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.23», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.23», "b", some 5⟩, rules := [{ kind := .permission, who := "parties to the investigation", what := "submit additional factual information supporting, negating, or clarifying allegation", quote := "may submit additional information in order to" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.23», "c", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.23», "ii", some 7⟩, rules := [{ kind := .right, who := "parties to the investigation", what := "have 10 calendar days to provide rebuttal information", cond := ["rebutted information placed within 200 days or extension"], refs := [⟨UsLaw.Cfr.T19.«s165.15», "", none⟩], quote := "will have 10 calendar days from" },
-        { kind := .power, who := "CBP", what := "request oral discussion in-person or by teleconference", quote := "may request oral discussion either in-person" },
-        { kind := .duty, who := "CBP", what := "memorialize oral discussions in written summary and place on record", quote := "will memorialize such discussions with a" },
-        { kind := .duty, who := "CBP", what := "place public version of summary on record if confidential", quote := "will also place a public version on" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s165_24 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s165.24»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s165.24», "a", some 0⟩, rules := [{ kind := .duty, who := "CBP", what := "take interim measures within 90 calendar days of initiation", cond := ["reasonable suspicion importer entered covered merchandise through evasion"], refs := [⟨UsLaw.Cfr.T19.«s165.15», "", none⟩], quote := "will take interim measures if there is" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.24», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.24», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.24», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "CBP", what := "suspend liquidation of unliquidated entries entered on or after initiation", refs := [⟨UsLaw.Cfr.T19.«s165.15», "", none⟩], quote := "Suspend the liquidation of each unliquidated" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.24», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "CBP", what := "extend liquidation period for unliquidated entries entered before initiation", refs := [⟨UsLaw.Usc.T19.«s1504», "b", some 12⟩, ⟨UsLaw.Cfr.T19.«s165.15», "", none⟩], quote := "Extend the period for liquidating each unliquidated" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.24», "b/1/iii", some 5⟩, rules := [{ kind := .duty, who := "CBP", what := "take additional measures necessary to protect revenue", refs := [⟨UsLaw.Usc.T19.«s1623», "", none⟩], quote := "Take such additional measures as CBP determines" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.24», "b/2", some 6⟩, rules := [{ kind := .power, who := "CBP", what := "initiate or continue appropriate separate measures for liquidated entries", quote := "may initiate or continue any appropriate measures" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.24», "c", some 7⟩, rules := [{ kind := .duty, who := "CBP", what := "issue notice of decision within 5 business days of measures", cond := ["CBP decides reasonable suspicion exists"], quote := "will issue a notice of this decision" },
-        { kind := .duty, who := "CBP", what := "provide public version of record within 10 business days of notice", quote := "will also provide parties to the investigation" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s165_25 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s165.25»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s165.25», "a", some 0⟩, rules := [{ kind := .power, who := "CBP", what := "verify information collected under § 165.23 prior to determination", refs := [⟨UsLaw.Cfr.T19.«s165.23», "", none⟩, ⟨UsLaw.Cfr.T19.«s165.27», "", none⟩], quote := "may in its discretion verify information in" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.25», "b", some 1⟩, rules := [{ kind := .power, who := "CBP", what := "conduct verifications before and after voluntary factual submission deadline", refs := [⟨UsLaw.Cfr.T19.«s165.23», "", none⟩], quote := "may conduct verifications before and after" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.25», "c", some 2⟩, rules := [{ kind := .duty, who := "CBP", what := "place verification report on administrative record", quote := "will place a report about the verification" },
-        { kind := .duty, who := "verified party", what := "place verification exhibits on administrative record", quote := "will require the party that underwent the" },
-        { kind := .duty, who := "CBP and verified party", what := "provide public versions of verification documents and serve on parties", refs := [⟨UsLaw.Cfr.T19.«s165.4», "", none⟩], quote := "will provide public versions of their verification" },
-        { kind := .prohibition, who := "CBP", what := "accept voluntary new factual information at verification after deadline", refs := [⟨UsLaw.Cfr.T19.«s165.23», "", none⟩], quote := "will not accept voluntary submissions of" },
-        { kind := .prohibition, who := "parties to the investigation", what := "submit rebuttal information to verification report or exhibits", quote := "cannot submit rebuttal information to either" },
-        { kind := .permission, who := "parties to the investigation", what := "submit written arguments regarding verification report and exhibits", refs := [⟨UsLaw.Cfr.T19.«s165.26», "", none⟩], quote := "may submit to CBP written arguments in" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.25», "d", some 3⟩, rules := [{ kind := .duty, who := "CBP", what := "place new factual info on record and allow rebuttal submissions", cond := ["info discovered during verification is relevant and new"], refs := [⟨UsLaw.Cfr.T19.«s165.23», "", none⟩], quote := "will place it on the administrative record" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s165_26 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s165.26»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s165.26», "", none⟩, rules := [{ kind := .duty, who := "submitters", what := "comply with §§ 165.4, 165.5, and this section for written arguments", refs := [⟨UsLaw.Cfr.T19.«s165.4», "", none⟩, ⟨UsLaw.Cfr.T19.«s165.5», "", none⟩], quote := "All written arguments submitted to CBP pursuant" },
-        { kind := .duty, who := "CBP", what := "place written argument submissions on administrative record", quote := "submissions will be placed on the administrative" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.26», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.26», "a/1", some 1⟩, rules := [{ kind := .permission, who := "parties to the investigation", what := "submit relevant written arguments based solely upon record facts", quote := "May submit to CBP written arguments that" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.26», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "parties to the investigation", what := "submit written arguments to designated email or approved method", quote := "Submitted to the designated email address" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.26», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "parties to the investigation", what := "submit written arguments no later than 230 calendar days post-initiation", exc := ["extended by CBP"], refs := [⟨UsLaw.Cfr.T19.«s165.15», "", none⟩, ⟨UsLaw.Cfr.T19.«s165.22», "c", some 2⟩], quote := "Submitted no later than 230 calendar" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.26», "a/2", some 4⟩, rules := [{ kind := .duty, who := "parties to the investigation", what := "serve public version of arguments on parties same day as filing", refs := [⟨UsLaw.Cfr.T19.«s165.4», "", none⟩], quote := "Must serve a public version of the" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.26», "b", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.26», "b/1", some 6⟩, rules := [{ kind := .permission, who := "parties to the investigation", what := "submit written response to argument filed by another party", quote := "May submit to CBP a response to" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.26», "b/1/i", some 7⟩, rules := [{ kind := .duty, who := "parties to the investigation", what := "submit response within 15 calendar days after argument filed", exc := ["extended by CBP"], quote := "no later than 15 calendar days" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.26», "b/1/ii", some 8⟩, rules := [{ kind := .duty, who := "parties to the investigation", what := "limit response to issues raised in written argument", quote := "must be limited to the issues raised" },
-        { kind := .prohibition, who := "CBP", what := "consider response portion outside scope of issues raised", quote := "will not be considered" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.26», "b/2", some 9⟩, rules := [{ kind := .duty, who := "parties to the investigation", what := "serve public version of response on parties same day as filing", refs := [⟨UsLaw.Cfr.T19.«s165.4», "", none⟩], quote := "Must serve a public version of the" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.26», "c", some 10⟩, rules := [{ kind := .power, who := "CBP", what := "request written arguments on any issue at any time", quote := "may request written arguments on any issue" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.26», "d", some 11⟩, rules := [{ kind := .duty, who := "submitting party", what := "format written argument and response to specified margins, font, and length", amt := "<= 50 pages", quote := "must be double-spaced, with headings and" },
-        { kind := .duty, who := "submitting party", what := "include required content in written argument and response", quote := "must contain:" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.26», "d/1", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.26», "d/2", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.26», "d/3", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.26», "d/4", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.26», "d/5", some 16⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s165_27 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s165.27»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s165.27», "a", some 0⟩, rules := [{ kind := .duty, who := "CBP", what := "make determination on substantial evidence regarding evasion", when := "upon conclusion of investigation", quote := "will make a determination based on substantial" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.27», "b", some 1⟩, rules := [{ kind := .duty, who := "CBP", what := "send summary of determination to parties within 5 business days", when := "after making determination", quote := "will send via an email message or" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.27», "c", some 2⟩, rules := [{ kind := .duty, who := "CBP", what := "cease interim measures and liquidate entries in normal course", cond := ["determination that merchandise was not entered through evasion"], refs := [⟨UsLaw.Cfr.T19.«s165.24», "", none⟩], quote := "will cease applying any interim measures taken" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s165_28 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s165.28»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s165.28», "a", some 0⟩, rules := [{ kind := .duty, who := "CBP", what := "initiate or continue appropriate actions separate from proceeding", cond := ["entries already liquidated", "affirmative determination of evasion"], refs := [⟨UsLaw.Cfr.T19.«s165.27», "", none⟩], quote := "CBP will initiate or continue any" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.28», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "CBP", what := "suspend liquidation of unliquidated entries of covered merchandise", cond := ["entered on or after investigation initiation date"], refs := [⟨UsLaw.Cfr.T19.«s165.15», "", none⟩], quote := "CBP will suspend the liquidation of" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.28», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "CBP", what := "continue to suspend liquidation of entries", cond := ["liquidation already suspended pursuant to § 165.24"], refs := [⟨UsLaw.Cfr.T19.«s165.24», "", none⟩], quote := "CBP will continue to suspend their" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.28», "a/2/i", some 5⟩, rules := [{ kind := .duty, who := "CBP", what := "extend period for liquidating unliquidated entries", cond := ["liquidation is not suspended"], refs := [⟨UsLaw.Usc.T19.«s1504», "b", some 12⟩], quote := "CBP will extend the period for" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.28», "a/2/ii", some 6⟩, rules := [{ kind := .duty, who := "CBP", what := "continue to extend period for liquidating entries", cond := ["liquidation period already extended under § 165.24"], refs := [⟨UsLaw.Cfr.T19.«s165.24», "", none⟩], quote := "CBP will continue to extend the" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.28», "b", some 7⟩, rules := [{ kind := .duty, who := "CBP", what := "notify Commerce of determination and make requests", cond := ["determination of evasion under § 165.27"], refs := [⟨UsLaw.Cfr.T19.«s165.27», "", none⟩], quote := "CBP will notify the Department of" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.28», "b/1", some 8⟩, rules := [{ kind := .duty, who := "Department of Commerce", what := "identify applicable duty assessment rates for covered merchandise", refs := [⟨UsLaw.Cfr.T19.«s165.28», "b", some 7⟩], quote := "Identify the applicable antidumping or countervailing" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.28», "b/2", some 9⟩, rules := [{ kind := .duty, who := "Department of Commerce", what := "identify applicable cash deposit rate and provide assessment rate later", cond := ["no assessment rate available at the time"], refs := [⟨UsLaw.Cfr.T19.«s165.28», "b", some 7⟩], quote := "identify the applicable cash deposit rate" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.28», "c", some 10⟩, rules := [{ kind := .duty, who := "CBP", what := "require cash deposits and assess duties per Commerce instructions", refs := [⟨UsLaw.Cfr.T19.«s165.28», "b", some 7⟩], quote := "CBP will require the posting of" }] }],
-    worded := [some 0, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s165_3 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s165.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s165.3», "a", some 0⟩, rules := [{ kind := .permission, who := "person acting as agent", what := "file submission for principal under power of attorney", quote := "" },
-        { kind := .duty, who := "power of attorney", what := "specifically authorize filing submission or grant unlimited authority", cond := ["submission made by agent or attorney in fact"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.3», "b", some 1⟩, rules := [{ kind := .exemption, who := "attorney at law", what := "need not file power of attorney to act", quote := "" },
-        { kind := .effect, who := "signing by attorney at law", what := "deemed declaration of active good standing and authorization", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.3», "c", some 2⟩, rules := [{ kind := .duty, who := "person executing power of attorney", what := "execute power of attorney per corporate, partnership, or individual rules", refs := [⟨UsLaw.Cfr.T19.«s165.3», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.3», "d", some 3⟩, rules := [{ kind := .effect, who := "power of attorney", what := "subject to revocation upon written notice received by CBP", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.3», "e", some 4⟩, rules := [{ kind := .duty, who := "CBP", what := "require proof of execution on agent's first submission", refs := [⟨UsLaw.Cfr.T19.«s165.3», "c", some 2⟩], quote := "" },
-        { kind := .power, who := "CBP", what := "require proof of authority to execute power of attorney", refs := [⟨UsLaw.Cfr.T19.«s165.3», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.3», "f", some 5⟩, rules := [{ kind := .duty, who := "CBP", what := "reject submission if proof of execution not timely provided", cond := ["proof not provided within 5 business days", "proof of authority not provided on request"], refs := [⟨UsLaw.Cfr.T19.«s165.3», "c", some 2⟩, ⟨UsLaw.Cfr.T19.«s165.3», "e", some 4⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s165_4 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s165.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s165.4», "a", some 0⟩, rules := [{ kind := .permission, who := "interested party", what := "request business confidential treatment for submission parts", exc := ["information specified in paragraph (c)"], refs := [⟨UsLaw.Cfr.T19.«s165.4», "c", some 10⟩], quote := "" },
-        { kind := .duty, who := "CBP", what := "grant confidential treatment and issue protective order", cond := ["requirements satisfied and information qualifies under 5 USC 552(b)(4)"], refs := [⟨UsLaw.Cfr.T19.«s165.4», "f", some 18⟩, ⟨UsLaw.Usc.T5.«s552», "b/4", some 127⟩], quote := "" },
-        { kind := .duty, who := "submitting entity", what := "serve documents on all parties after notice of initiation", refs := [⟨UsLaw.Cfr.T19.«s165.4», "a/2", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.4», "a/1", some 1⟩, rules := [{ kind := .duty, who := "interested party submitting information", what := "bracket confidential information, mark first page, and explain entitlement", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.4», "a/2", some 2⟩, rules := [{ kind := .duty, who := "interested party filing submission", what := "file public version with summary on same date", refs := [⟨UsLaw.Cfr.T19.«s165.4», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.4», "b", some 3⟩, rules := [{ kind := .duty, who := "CBP", what := "reject nonconforming submission and exclude from administrative record", refs := [⟨UsLaw.Cfr.T19.«s165.4», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s165.4», "b/2", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.4», "b/1", some 4⟩, rules := [{ kind := .duty, who := "CBP", what := "treat relevant portion as confidential until action or rejection", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.4», "b/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.4», "b/2/i", some 6⟩, rules := [{ kind := .permission, who := "submitting interested party", what := "correct problems and resubmit within two business days", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.4», "b/2/ii", some 7⟩, rules := [{ kind := .permission, who := "submitting interested party", what := "agree to treat information as public within two business days", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.4», "b/2/iii", some 8⟩, rules := [{ kind := .permission, who := "submitting interested party", what := "submit other material in lieu of rejected information", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.4», "b/3", some 9⟩, rules := [{ kind := .duty, who := "CBP", what := "exclude rejected submission and potentially draw adverse inferences", cond := ["interested party takes none of the actions"], refs := [⟨UsLaw.Cfr.T19.«s165.4», "b/2", some 5⟩, ⟨UsLaw.Cfr.T19.«s165.6», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.4», "c", some 10⟩, rules := [{ kind := .effect, who := "listed allegation information", what := "will not be protected as business confidential information", refs := [⟨UsLaw.Cfr.T19.«s165.11», "c", some 8⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.4», "c/1", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.4», "c/2", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.4», "c/3", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.4», "c/4", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.4», "c/5", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.4», "d", some 16⟩, rules := [{ kind := .duty, who := "interested parties", what := "certify information is own or publicly obtained when filing public version", refs := [⟨UsLaw.Cfr.T19.«s165.4», "a/2", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.4», "e", some 17⟩, rules := [{ kind := .duty, who := "CBP", what := "include public summary for nonparty confidential information placed on record", refs := [⟨UsLaw.Cfr.T19.«s165.4», "a/2", some 2⟩], quote := "" },
-        { kind := .duty, who := "CBP", what := "require nonparties to conform to submission requirements", refs := [⟨UsLaw.Cfr.T19.«s165.4», "b", some 3⟩, ⟨UsLaw.Cfr.T19.«s165.5», "", none⟩, ⟨UsLaw.Cfr.T19.«s165.5», "b/4", some 8⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.4», "f", some 18⟩, rules := [{ kind := .duty, who := "CBP", what := "issue administrative protective order allowing representatives access to confidential info", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s165_41 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s165.41»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s165.41», "a", some 0⟩, rules := [{ kind := .duty, who := "party to the investigation", what := "submit request for review electronically to Regulations and Rulings", refs := [⟨UsLaw.Cfr.T19.«s165.3», "", none⟩, ⟨UsLaw.Cfr.T19.«s165.27», "", none⟩], quote := "Requests for administrative review of the" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.41», "b", some 1⟩, rules := [{ kind := .duty, who := "party to the investigation", what := "comply with release of information requirements in § 165.4", refs := [⟨UsLaw.Cfr.T19.«s165.4», "", none⟩], quote := "Requests for review must comply with" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.41», "c", some 2⟩, rules := [{ kind := .duty, who := "filing party", what := "provide other parties to investigation with public version", refs := [⟨UsLaw.Cfr.T19.«s165.4», "", none⟩], quote := "Each party who files a request" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.41», "d", some 3⟩, rules := [{ kind := .duty, who := "party seeking review", what := "file request for review within 30 business days", when := "no later than 30 business days", quote := "Requests for review must be filed" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.41», "e", some 4⟩, rules := [{ kind := .duty, who := "party seeking review", what := "accompany request with certifications required under § 165.5", refs := [⟨UsLaw.Cfr.T19.«s165.5», "", none⟩], quote := "All requests must be accompanied by" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.41», "f", some 5⟩, rules := [{ kind := .duty, who := "party seeking review", what := "base request solely on administrative record and format per specifications", amt := "max 30 pages", quote := "Each request for review must be" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.41», "f/1", some 6⟩, rules := [{ kind := .duty, who := "party seeking review", what := "set forth allegation control number assigned by CBP", refs := [⟨UsLaw.Cfr.T19.«s165.41», "f", some 5⟩], quote := "The allegation control number assigned by" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.41», "f/2", some 7⟩, rules := [{ kind := .duty, who := "party seeking review", what := "set forth name, address, and email of party and agent", refs := [⟨UsLaw.Cfr.T19.«s165.41», "f", some 5⟩], quote := "The name, address and email address" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.41», "f/3", some 8⟩, rules := [{ kind := .duty, who := "party seeking review", what := "set forth procedural history and facts identified by record page", refs := [⟨UsLaw.Cfr.T19.«s165.41», "f", some 5⟩], quote := "A statement of the procedural history" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.41», "f/4", some 9⟩, rules := [{ kind := .duty, who := "party seeking review", what := "set forth concise summary of argument", refs := [⟨UsLaw.Cfr.T19.«s165.41», "f", some 5⟩], quote := "A concise summary of the argument" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.41», "f/5", some 10⟩, rules := [{ kind := .duty, who := "party seeking review", what := "set forth argument expressing points of fact and law", refs := [⟨UsLaw.Cfr.T19.«s165.41», "f", some 5⟩], quote := "The argument expressing clearly and accurately" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.41», "f/6", some 11⟩, rules := [{ kind := .duty, who := "party seeking review", what := "set forth conclusion whether determination should be affirmed or reversed", refs := [⟨UsLaw.Cfr.T19.«s165.41», "f", some 5⟩], quote := "A conclusion specifying whether the determination" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.41», "f/7", some 12⟩, rules := [{ kind := .duty, who := "party seeking business confidential treatment", what := "comply with requirements in § 165.4", refs := [⟨UsLaw.Cfr.T19.«s165.4», "", none⟩], quote := "Each party seeking business confidential treatment" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.41», "g", some 13⟩, rules := [{ kind := .duty, who := "CBP", what := "review submission and assign tracking case number", cond := ["submission timely and properly filed"], quote := "a case number will be assigned" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.41», "h", some 14⟩, rules := [{ kind := .power, who := "CBP", what := "consolidate multiple requests under same allegation control number", quote := "Multiple requests under the same allegation" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.41», "h/i", some 15⟩, rules := [{ kind := .effect, who := "60 business-day review period", what := "commences when CBP accepts last request and transmits case number", quote := "The 60 business-day review period will" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s165_42 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s165.42»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s165.42», "", none⟩, rules := [{ kind := .permission, who := "party to the investigation", what := "submit written response to filed requests for review", exc := ["party responds to own submission"], when := "within 10 business days", amt := "max 30 pages", refs := [⟨UsLaw.Cfr.T19.«s165.4», "", none⟩, ⟨UsLaw.Cfr.T19.«s165.5», "", none⟩, ⟨UsLaw.Cfr.T19.«s165.41», "f", some 5⟩], quote := "Any party to the investigation, regardless" }] }],
-    worded := [none] }
-
-noncomputable def c_s165_43 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s165.43»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s165.43», "", none⟩, rules := [{ kind := .prohibition, who := "party to the investigation", what := "withdraw requests for review or responses to requests", quote := "remain part of the administrative record" }] }],
-    worded := [none] }
-
-noncomputable def c_s165_44 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s165.44»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s165.44», "", none⟩, rules := [{ kind := .power, who := "CBP", what := "request additional written information from parties at any time", refs := [⟨UsLaw.Cfr.T19.«s165.4», "", none⟩, ⟨UsLaw.Cfr.T19.«s165.6», "", none⟩], quote := "CBP may request additional written information" }] }],
-    worded := [none] }
-
-noncomputable def c_s165_45 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s165.45»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s165.45», "", none⟩, rules := [{ kind := .procedure, who := "CBP", what := "apply de novo standard of review and complete review within 60 days", when := "within 60 business days", refs := [⟨UsLaw.Cfr.T19.«s165.44», "", none⟩], quote := "CBP will apply a de novo" }] }],
-    worded := [none] }
-
-noncomputable def c_s165_46 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s165.46»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s165.46», "a", some 0⟩, rules := [{ kind := .procedure, who := "Regulations and Rulings", what := "issue written final administrative determination setting forth conclusion reached", quote := "The final administrative determination issued by" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.46», "b", some 1⟩, rules := [{ kind := .duty, who := "CBP", what := "take appropriate actions consistent with administrative review", cond := ["administrative review reverses determination as to evasion"], quote := "CBP will take appropriate actions consistent" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s165_47 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s165.47»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s165.47», "", none⟩, rules := [{ kind := .power, who := "CBP and other government agencies", what := "undertake additional investigations, assess penalties, or take other enforcement actions", quote := "CBP and other government agencies reserve" }] }],
-    worded := [none] }
-
-noncomputable def c_s165_5 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s165.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s165.5», "a", some 0⟩, rules := [{ kind := .power, who := "CBP", what := "employ any means authorized by law to obtain information", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.5», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.5», "b/1", some 2⟩, rules := [{ kind := .duty, who := "submitting party", what := "submit in English or with translation, in writing electronically", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.5», "b/2", some 3⟩, rules := [{ kind := .duty, who := "submitting person", what := "accompany written submission with specified certifications", refs := [⟨UsLaw.Cfr.T19.«s165.4», "", none⟩, ⟨UsLaw.Cfr.T19.«s165.5», "", none⟩, ⟨UsLaw.Cfr.T19.«s165.5», "b/2/i", some 4⟩, ⟨UsLaw.Cfr.T19.«s165.5», "b/2/ii", some 5⟩, ⟨UsLaw.Cfr.T19.«s165.5», "b/2/iii", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.5», "b/2/i", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.5», "b/2/ii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.5», "b/2/iii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.5», "b/3", some 7⟩, rules := [{ kind := .penalty, who := "interested party", what := "subject to adverse inferences and prosecution for false statements", refs := [⟨UsLaw.Cfr.T19.«s165.6», "", none⟩, ⟨UsLaw.Usc.T18.«s1001», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.5», "b/4", some 8⟩, rules := [{ kind := .duty, who := "CBP", what := "reject nonconforming submission and exclude from administrative record", refs := [⟨UsLaw.Cfr.T19.«s165.5», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.5», "c", some 9⟩, rules := [{ kind := .power, who := "CBP", what := "extend regulatory time limit or deadline for good cause", quote := "" },
-        { kind := .duty, who := "party requesting extension", what := "submit separate request at least three business days prior", exc := ["extraordinary circumstances"], quote := "" },
-        { kind := .duty, who := "CBP", what := "exclude untimely filed submission from administrative record and apply adverse inferences", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s165_6 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s165.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s165.6», "a", some 0⟩, rules := [{ kind := .power, who := "CBP", what := "apply adverse inference against uncooperative party in making determination", refs := [⟨UsLaw.Cfr.T19.«s165.27», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.6», "b", some 1⟩, rules := [{ kind := .effect, who := "adverse inference", what := "may include reliance on allegation or prior CBP determination", refs := [⟨UsLaw.Cfr.T19.«s165.6», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.6», "c", some 2⟩, rules := [{ kind := .power, who := "CBP", what := "apply adverse inference regardless of other party providing information", quote := "" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s165_7 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s165.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s165.7», "a", some 0⟩, rules := [{ kind := .duty, who := "interested party", what := "promptly notify CBP of consumer health or safety risks", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.7», "b", some 1⟩, rules := [{ kind := .duty, who := "CBP", what := "consider health or safety risks and transmit info to agencies", refs := [⟨UsLaw.Cfr.T19.«s165.7», "a", some 0⟩], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s171_0 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s171.0»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s171.0», "", none⟩, rules := [{ kind := .purpose, who := "part 171", what := "governs petitions for relief from fines, forfeitures, penalties, and restoration", refs := [⟨UsLaw.Cfr.T19.«s113.64», "", none⟩], quote := "This part contains provisions relating to" }] }],
-    worded := [none] }
-
-noncomputable def c_s171_1 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s171.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s171.1», "a", some 0⟩, rules := [{ kind := .duty, who := "petitioner", what := "address petition for remission or mitigation to designated Fines, Penalties, Officer", quote := "Petitions for the remission or mitigation" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.1», "b", some 1⟩, rules := [{ kind := .duty, who := "petitioner", what := "sign petition or have designated representative sign", quote := "petition for remission or mitigation must" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.1», "c", some 2⟩, rules := [{ kind := .duty, who := "petitioner", what := "include description, date, place, facts, and proof of interest", quote := "The petition must set forth the" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.1», "c/1", some 3⟩, rules := [{ kind := .duty, who := "petitioner", what := "set forth description of property involved", cond := ["seizure"], refs := [⟨UsLaw.Cfr.T19.«s171.1», "c", some 2⟩], quote := "A description of the property involved" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.1», "c/2", some 4⟩, rules := [{ kind := .duty, who := "petitioner", what := "set forth date and place of violation or seizure", refs := [⟨UsLaw.Cfr.T19.«s171.1», "c", some 2⟩], quote := "The date and place of the" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.1», "c/3", some 5⟩, rules := [{ kind := .duty, who := "petitioner", what := "set forth facts and circumstances relied upon to justify relief", refs := [⟨UsLaw.Cfr.T19.«s171.1», "c", some 2⟩], quote := "The facts and circumstances relied upon" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.1», "c/4", some 6⟩, rules := [{ kind := .duty, who := "petitioner", what := "set forth proof of petitionable interest in seized property", cond := ["seizure case"], refs := [⟨UsLaw.Cfr.T19.«s171.1», "c", some 2⟩], quote := "proof of a petitionable interest in" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.1», "d", some 7⟩, rules := [{ kind := .penalty, who := "petitioner", what := "prosecution under 18 U.S.C. 1001 for false statement", refs := [⟨UsLaw.Usc.T18.«s1001», "", none⟩], quote := "subject the petitioner to prosecution under" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s171_11 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s171.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s171.11», "a", some 0⟩, rules := [{ kind := .power, who := "Fines, Penalties, and Forfeitures Officer", what := "remit or mitigate on appropriate terms and conditions", refs := [⟨UsLaw.Usc.T19.«s1618», "", none⟩, ⟨UsLaw.Usc.T31.«s5321», "c", some 32⟩], quote := "is empowered to remit or mitigate" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.11», "b", some 1⟩, rules := [{ kind := .power, who := "Fines, Penalties, and Forfeitures Officer", what := "cancel claim when determining act or omission did not occur", quote := "is always empowered to cancel any" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.11», "c", some 2⟩, rules := [{ kind := .power, who := "Fines, Penalties, and Forfeitures Officer", what := "remit penalty without payment if violation resulted from vessel distress", quote := "may remit without payment any penalty" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s171_12 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s171.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s171.12», "", none⟩, rules := [{ kind := .duty, who := "Fines, Penalties, and Forfeitures Officer", what := "refer petition outside delegated authority to Chief, Penalties Branch", refs := [⟨UsLaw.Usc.T19.«s1618», "", none⟩, ⟨UsLaw.Usc.T31.«s5321», "c", some 32⟩], quote := "will refer that petition to the" }] }],
-    worded := [none] }
-
-noncomputable def c_s171_13 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s171.13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s171.13», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Customs", what := "take action on petition after referral to DOJ for proceedings", quote := "No action will be taken on" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.13», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Customs", what := "consider petition for remission of conveyance forfeited for official use", exc := ["filed before final disposition of property"], refs := [⟨UsLaw.Usc.T19.«s1613», "", none⟩], quote := "No petition for remission of forfeiture" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s171_14 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s171.14»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s171.14», "", none⟩, rules := [{ kind := .permission, who := "alleged violator or CBP officer", what := "seek advice of Director, Border Security and Trade Compliance Division", quote := "advice of the Director, Border Security" }] }],
-    worded := [none] }
-
-noncomputable def c_s171_2 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s171.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s171.2», "a", some 0⟩, rules := [{ kind := .duty, who := "petitioner", what := "file petition for relief with designated Fines, Penalties, office", quote := "A petition for relief must be" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.2», "b", some 1⟩, rules := [{ kind := .duty, who := "petitioner", what := "file petition within 30 days for seizures or 60 for penalties", when := "30 days for seizures, 60 days for penalties", quote := "Petitions for relief from seizures must" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.2», "c", some 2⟩, rules := [{ kind := .power, who := "Fines, Penalties, and Forfeitures Officer", what := "grant extensions of time to file petitions", quote := "is empowered to grant extensions of" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.2», "d", some 3⟩, rules := [{ kind := .duty, who := "petitioner", what := "file petition in duplicate", exc := ["filed electronically"], quote := "The petition must be filed in" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.2», "e", some 4⟩, rules := [{ kind := .power, who := "Fines, Penalties, and Forfeitures Officer", what := "specify reasonable filing period not less than 7 working days", cond := ["less than 180 days remain before limitations defense"], amt := "min 7 working days", quote := "may specify in the seizure or" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s171_21 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s171.21»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s171.21», "", none⟩, rules := [{ kind := .duty, who := "Customs", what := "provide petitioner with written statement of decision, findings, and conclusions", cond := ["petition relates to section 592, 593A, or 641 violation"], refs := [⟨UsLaw.Usc.T19.«s1592», "", none⟩, ⟨UsLaw.Usc.T19.«s1593a», "", none⟩, ⟨UsLaw.Usc.T19.«s1641», "", none⟩], quote := "petitioner will be provided with a" }] }],
-    worded := [none] }
-
-noncomputable def c_s171_22 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s171.22»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s171.22», "", none⟩, rules := [{ kind := .effect, who := "decision to mitigate penalty or remit forfeiture", what := "effective for not more than 60 days from notice", when := "max 60 days", quote := "effective for not more than 60" }] }],
-    worded := [none] }
-
-noncomputable def c_s171_23 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s171.23»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s171.23», "a", some 0⟩, rules := [{ kind := .exemption, who := "decision to remit forfeiture or mitigate penalty", what := "exempt from protest under 19 U.S.C. 1514", refs := [⟨UsLaw.Usc.T19.«s1514», "", none⟩], quote := "is not a protestable decision as" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.23», "b", some 1⟩, rules := [{ kind := .effect, who := "payment of mitigated amount", what := "constitutes accord and satisfaction of Government claim and election of proceedings", quote := "Payment of a mitigated amount will" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s171_24 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s171.24»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s171.24», "", none⟩, rules := [{ kind := .effect, who := "person who accepts remission or mitigation decision", what := "not deemed to have substantially prevailed for collecting fees, costs, interest", refs := [⟨UsLaw.Usc.T19.«s1618», "", none⟩, ⟨UsLaw.Usc.T31.«s5321», "", none⟩], quote := "will not be considered to have" }] }],
-    worded := [none] }
-
-noncomputable def c_s171_3 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s171.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s171.3», "a", some 0⟩, rules := [{ kind := .right, who := "person named in notice", what := "make oral presentation seeking relief", cond := ["penalty incurred for section 592 or 593A violation"], refs := [⟨UsLaw.Usc.T19.«s1592», "", none⟩, ⟨UsLaw.Usc.T19.«s1593a», "", none⟩], quote := "may make an oral presentation seeking" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.3», "b", some 1⟩, rules := [{ kind := .permission, who := "official of Customs Service or Treasury", what := "allow oral presentations other than those in paragraph (a)", refs := [⟨UsLaw.Cfr.T19.«s171.3», "a", some 0⟩], quote := "Oral presentations other than those provided" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s171_31 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s171.31»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s171.31», "", none⟩, rules := [{ kind := .duty, who := "offeror", what := "state offer submitted per section 617 and deposit amount", refs := [⟨UsLaw.Cfr.T19.«s161.5», "", none⟩, ⟨UsLaw.Usc.T19.«s1617», "", none⟩], quote := "Offers in compromise submitted pursuant to" }] }],
-    worded := [none] }
-
-noncomputable def c_s171_32 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s171.32»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s171.32», "", none⟩, rules := [{ kind := .effect, who := "offer in compromise", what := "considered accepted only when offeror notified in writing", quote := "considered accepted only when the offeror" }] }],
-    worded := [none] }
-
-noncomputable def c_s171_41 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s171.41»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s171.41», "", none⟩, rules := [{ kind := .effect, who := "subpart A general provisions", what := "apply to petitions for restoration of proceeds of sale", quote := "general provisions of subpart A of" }] }],
-    worded := [none] }
-
-noncomputable def c_s171_42 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s171.42»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s171.42», "", none⟩, rules := [{ kind := .duty, who := "petitioner", what := "file petition for restoration of proceeds within 3 months", when := "within 3 months after sale", refs := [⟨UsLaw.Usc.T19.«s1613», "", none⟩], quote := "must be filed within 3 months" }] }],
-    worded := [none] }
-
-noncomputable def c_s171_43 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s171.43»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s171.43», "", none⟩, rules := [{ kind := .duty, who := "petitioner", what := "show property interest and lack of knowledge of seizure", refs := [⟨UsLaw.Usc.T19.«s1613», "", none⟩], quote := "must show the interest of the" }] }],
-    worded := [none] }
-
-noncomputable def c_s171_44 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s171.44»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s171.44», "", none⟩, rules := [{ kind := .effect, who := "retention or delivery for official use", what := "regarded as sale for purposes of section 613", refs := [⟨UsLaw.Usc.T19.«s1613», "", none⟩], quote := "retention or delivery will be regarded" }] }],
-    worded := [none] }
-
-noncomputable def c_s171_51 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s171.51»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s171.51», "a", some 0⟩, rules := [{ kind := .purpose, who := "Congress", what := "establish procedures for expedited release of property seized for controlled substances", quote := "designed to establish and implement procedures" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.51», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.51», "b/1", some 2⟩, rules := [{ kind := .definition, who := "Appraised value", what := "has meaning given in 19 CFR 162.43(a)", refs := [⟨UsLaw.Cfr.T19.«s162.43», "a", some 0⟩], quote := "“Appraised value” has the meaning given" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.51», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.51», "b/2/i", some 4⟩, rules := [{ kind := .definition, who := "Commercial fishing industry vessel", what := "vessel commercially catching or harvesting fish or expecting to do so", quote := "Commercially engages in the catching, taking" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.51», "b/2/ii", some 5⟩, rules := [{ kind := .definition, who := "Commercial fishing industry vessel", what := "vessel commercially preparing fish beyond gutting, decapitating, skinning, icing, freezing", quote := "Commercially prepares fish or fish products" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.51», "b/2/iii", some 6⟩, rules := [{ kind := .definition, who := "Commercial fishing industry vessel", what := "vessel commercially supplying, storing, refrigerating, transporting fish or fishing materials", quote := "Commercially supplies, stores, refrigerates, or transports" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.51», "b/3", some 7⟩, rules := [{ kind := .definition, who := "Controlled substance", what := "has meaning given in 21 USC 802", refs := [⟨UsLaw.Usc.T21.«s802», "", none⟩], quote := "“Controlled substance” has the meaning given" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.51», "b/4", some 8⟩, rules := [{ kind := .definition, who := "Normal and customary manner", what := "inquiry suggested by facts customarily undertaken by reasonably prudent individual", quote := "inquiry suggested by particular facts and circumstances" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.51», "b/5", some 9⟩, rules := [{ kind := .definition, who := "Owner or interested party", what := "person with legal and possessory interest or legal possession and entitlement", quote := "one having a legal and possessory interest" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.51», "b/6", some 10⟩, rules := [{ kind := .definition, who := "Personal use quantities", what := "possession with no evidence of intent to distribute or facilitate manufacture", refs := [⟨UsLaw.Cfr.T19.«s171.51», "b/6/i/A", some 12⟩, ⟨UsLaw.Cfr.T19.«s171.51», "b/6/i/B", some 13⟩, ⟨UsLaw.Cfr.T19.«s171.51», "b/6/i/C", some 18⟩, ⟨UsLaw.Cfr.T19.«s171.51», "b/6/i/D", some 19⟩, ⟨UsLaw.Cfr.T19.«s171.51», "b/6/i/E", some 20⟩, ⟨UsLaw.Cfr.T19.«s171.51», "b/6/i/F", some 21⟩, ⟨UsLaw.Cfr.T19.«s171.51», "b/6/i/G", some 22⟩, ⟨UsLaw.Cfr.T19.«s171.51», "b/6/ii", some 23⟩], quote := "possession of controlled substances in circumstances where" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.51», "b/6/i/A", some 12⟩, rules := [{ kind := .definition, who := "Personal use quantities", what := "one gram of mixture containing detectable amount of heroin", quote := "One gram of a mixture of substance" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.51», "b/6/i/B", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.51», "b/6/i/B/1", some 14⟩, rules := [{ kind := .definition, who := "Personal use quantities", what := "one gram of mixture containing coca leaves, except decocainized leaves", quote := "Coca leaves, except coca leaves and extracts" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.51», "b/6/i/B/2", some 15⟩, rules := [{ kind := .definition, who := "Personal use quantities", what := "one gram of mixture containing cocaine or its salts or isomers", quote := "Cocaine, its salts, optional and geometric" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.51», "b/6/i/B/3", some 16⟩, rules := [{ kind := .definition, who := "Personal use quantities", what := "one gram of mixture containing ecgonine or its derivatives or salts", quote := "Ecgonine, its derivatives, their salts, isomers" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.51», "b/6/i/B/4", some 17⟩, rules := [{ kind := .definition, who := "Personal use quantities", what := "one gram of compound containing referenced cocaine or ecgonine substances", refs := [⟨UsLaw.Cfr.T19.«s171.51», "b/6/i/B/1", some 14⟩, ⟨UsLaw.Cfr.T19.«s171.51», "b/6/i/B/2", some 15⟩, ⟨UsLaw.Cfr.T19.«s171.51», "b/6/i/B/3", some 16⟩], quote := "Any compound, mixture, or preparation which contains" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.51», "b/6/i/C", some 18⟩, rules := [{ kind := .definition, who := "Personal use quantities", what := "1/10th gram of mixture described in paragraph (b)(6)(i)(B) containing cocaine base", refs := [⟨UsLaw.Cfr.T19.«s171.51», "b/6/i/B", some 13⟩], quote := "1/10th gram of a mixture of" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.51», "b/6/i/D", some 19⟩, rules := [{ kind := .definition, who := "Personal use quantities", what := "1/10th gram of mixture containing detectable amount of phencyclidine", quote := "1/10th gram of mixture of substance" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.51», "b/6/i/E", some 20⟩, rules := [{ kind := .definition, who := "Personal use quantities", what := "500 micrograms of mixture containing detectable amount of LSD", quote := "500 micrograms of a mixture of substance" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.51», "b/6/i/F", some 21⟩, rules := [{ kind := .definition, who := "Personal use quantities", what := "one ounce of mixture containing detectable amount of marihuana", quote := "One ounce of a mixture of substance" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.51», "b/6/i/G", some 22⟩, rules := [{ kind := .definition, who := "Personal use quantities", what := "one gram of methamphetamine or mixture containing detectable methamphetamine", quote := "One gram of methamphetamine, its salts, isomers" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.51», "b/6/ii", some 23⟩, rules := [{ kind := .effect, who := "personal use status", what := "quantities are not for personal use if sweepings or other evidence exists", refs := [⟨UsLaw.Cfr.T19.«s171.51», "b/6/ii/A", some 24⟩, ⟨UsLaw.Cfr.T19.«s171.51», "b/6/ii/B", some 25⟩, ⟨UsLaw.Cfr.T19.«s171.51», "b/6/ii/C", some 26⟩, ⟨UsLaw.Cfr.T19.«s171.51», "b/6/ii/D", some 27⟩, ⟨UsLaw.Cfr.T19.«s171.51», "b/6/ii/E", some 28⟩, ⟨UsLaw.Cfr.T19.«s171.51», "b/6/ii/F", some 29⟩], quote := "Quantities shall not be considered to be" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.51», "b/6/ii/A", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.51», "b/6/ii/B", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.51», "b/6/ii/C", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.51», "b/6/ii/D", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.51», "b/6/ii/E", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.51», "b/6/ii/F", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.51», "b/7", some 30⟩, rules := [{ kind := .definition, who := "Property", what := "property subject to forfeiture under 19 USC 1595a", refs := [⟨UsLaw.Usc.T19.«s1595a», "", none⟩], quote := "property subject to forfeiture under 19 U.S.C." }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.51», "b/8", some 31⟩, rules := [{ kind := .definition, who := "Seizing agency", what := "Federal agency seizing property or adopting seizure and responsible for administrative forfeiture", quote := "Federal agency which has seized the property" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.51», "b/9", some 32⟩, rules := [{ kind := .definition, who := "Sworn to", what := "oath provided by 28 USC 1746 or notarized under state law", refs := [⟨UsLaw.Usc.T28.«s1746», "", none⟩], quote := "refers to the oath as provided by" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32] }
-
-noncomputable def c_s171_52 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s171.52»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s171.52», "a", some 0⟩, rules := [{ kind := .permission, who := "owner or interested party", what := "file petition seeking expedited procedures for release of property", cond := ["property seized under 19 USC 1595a for personal use quantities"], refs := [⟨UsLaw.Usc.T19.«s1595a», "", none⟩, ⟨UsLaw.Cfr.T19.«s171.52», "c/1", some 3⟩, ⟨UsLaw.Cfr.T19.«s171.52», "d", some 8⟩], quote := "a petition may be filed pursuant to" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.52», "b", some 1⟩, rules := [{ kind := .duty, who := "Customs", what := "issue summons to appear in lieu of physical seizure", cond := ["commercial fishing vessel subject to administrative forfeiture for personal use"], refs := [⟨UsLaw.Usc.T19.«s1605», "", none⟩, ⟨UsLaw.Cfr.T19.«s171.52», "a", some 0⟩], quote := "a summons to appear shall be issued" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.52», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.52», "c/1/i", some 4⟩, rules := [{ kind := .procedure, who := "petitioner", what := "establish valid good faith interest in seized property", refs := [⟨UsLaw.Cfr.T19.«s171.52», "c/1", some 3⟩], quote := "petitioner has a valid, good faith interest" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.52», "c/1/ii", some 5⟩, rules := [{ kind := .procedure, who := "petitioner", what := "establish reasonable attempt to ascertain property's use in customary manner", refs := [⟨UsLaw.Cfr.T19.«s171.52», "c/1", some 3⟩], quote := "petitioner reasonably attempted to ascertain the use" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.52», "c/1/iii", some 6⟩, rules := [{ kind := .procedure, who := "petitioner", what := "establish lack of knowledge and consent or reasonable preventive actions", refs := [⟨UsLaw.Cfr.T19.«s171.52», "c/1", some 3⟩], quote := "petitioner did not know or consent to" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.52», "c/2", some 7⟩, rules := [{ kind := .permission, who := "petitioner", what := "submit evidence establishing statutory rights or judicial forfeiture defenses", quote := "petitioner may submit evidence to establish that" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.52», "d", some 8⟩, rules := [{ kind := .procedure, who := "petitioner", what := "file sworn petition in triplicate within 20 days", refs := [⟨UsLaw.Cfr.T19.«s171.52», "b", some 1⟩], quote := "must be filed in a timely manner" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.52», "e", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.52», "e/1", some 10⟩, rules := [{ kind := .procedure, who := "petitioner", what := "include complete description of property, violation, and seizure", refs := [⟨UsLaw.Cfr.T19.«s171.52», "e", some 9⟩], quote := "A complete description of the property, including" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.52», "e/2", some 11⟩, rules := [{ kind := .procedure, who := "petitioner", what := "include description and documentary evidence of petitioner's interest", refs := [⟨UsLaw.Cfr.T19.«s171.52», "e", some 9⟩], quote := "A description of the petitioner's interest in" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.52», "e/3", some 12⟩, rules := [{ kind := .procedure, who := "petitioner", what := "include statement of facts and evidence justifying expedited return", refs := [⟨UsLaw.Cfr.T19.«s171.52», "e", some 9⟩], quote := "A statement of the facts and circumstances" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s171_53 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s171.53»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s171.53», "a", some 0⟩, rules := [{ kind := .duty, who := "Customs", what := "determine whether final administrative determination can be made within 21 days", when := "upon receipt of petition under 19 CFR 171.52", refs := [⟨UsLaw.Cfr.T19.«s171.52», "", none⟩], quote := "Customs shall determine first whether a final" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.53», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.53», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Customs", what := "terminate administrative proceedings and release property or dismiss summons", cond := ["factors listed in 19 CFR 171.52(c) established", "no 21-day final determination"], exc := ["property is evidence of violation of law"], when := "within 20 days after receipt of petition", refs := [⟨UsLaw.Cfr.T19.«s171.52», "c", some 2⟩, ⟨UsLaw.Cfr.T19.«s171.53», "a", some 0⟩], quote := "it shall terminate the administrative proceedings and" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.53», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Customs", what := "proceed with administrative forfeiture", cond := ["factors in 19 CFR 171.52(c) not established", "no 21-day final determination"], when := "within 20 days after receipt of petition", refs := [⟨UsLaw.Cfr.T19.«s171.52», "c", some 2⟩, ⟨UsLaw.Cfr.T19.«s171.53», "a", some 0⟩], quote := "it shall proceed with the administrative forfeiture" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s171_54 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s171.54»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s171.54», "a", some 0⟩, rules := [{ kind := .right, who := "owner or interested party", what := "post appraised value to obtain release of seized property", exc := ["property is evidence or suited for illegal activities"], quote := "may offer to post an amount equal" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.54», "b", some 1⟩, rules := [{ kind := .effect, who := "substitute res", what := "forfeited in lieu of property", cond := ["substitute res posted and administrative forfeiture determined"], refs := [⟨UsLaw.Cfr.T19.«s171.54», "a", some 0⟩], quote := "res will be forfeited in lieu of" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s171_55 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s171.55»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s171.55», "a", some 0⟩, rules := [{ kind := .duty, who := "Customs", what := "provide written notice of expedited procedures to possessor", when := "at time of seizure of property", refs := [⟨UsLaw.Cfr.T19.«s171.51», "", none⟩], quote := "written notice must be provided to the" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.55», "b", some 1⟩, rules := [{ kind := .duty, who := "Customs", what := "provide notice required by 19 USC 1607 to owner or interested party", when := "earliest practicable opportunity after determining ownership", refs := [⟨UsLaw.Usc.T19.«s1607», "", none⟩], quote := "notice as required by section 1607" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s171_61 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s171.61»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s171.61», "", none⟩, rules := [{ kind := .right, who := "petitioner", what := "file supplemental petition with Fines, Penalties, and Forfeitures Officer", cond := ["dissatisfied with decision on original petition"], when := "within 60 days of notice or decision", refs := [⟨UsLaw.Cfr.T19.«s171.64», "", none⟩], quote := "a supplemental petition may be filed with" }] }],
-    worded := [none] }
-
-noncomputable def c_s171_62 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s171.62»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s171.62», "a", some 0⟩, rules := [{ kind := .duty, who := "Fines, Penalties, and Forfeitures Officer", what := "review supplemental petition and grant additional relief or forward for decision", refs := [⟨UsLaw.Usc.T19.«s1641», "", none⟩], quote := "will be initially reviewed by that official" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s171.62», "b", some 1⟩, rules := [{ kind := .duty, who := "CBP Headquarters", what := "forward supplemental petition to Director, Border Security and Trade Compliance Division", cond := ["original decision made by Chief, Penalties Branch"], quote := "will be forwarded to the Director, Border" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s171_64 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s171.64»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s171.64», "", none⟩, rules := [{ kind := .power, who := "deciding Customs official", what := "require waiver of statute of limitations before accepting supplemental petition", cond := ["less than one year remains before statute available"], refs := [⟨UsLaw.Cfr.T19.«s171.61», "", none⟩], quote := "reserves the right to require a waiver" }] }],
-    worded := [none] }
-
-noncomputable def c_s172_0 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s172.0»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s172.0», "", none⟩, rules := [{ kind := .purpose, who := "Customs", what := "prescribe rules for bond-secured liquidated damages and penalty petitions", refs := [⟨UsLaw.Cfr.T19.«s113.64», "", none⟩, ⟨UsLaw.Usc.T19.«s1613», "", none⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s172_1 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s172.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s172.1», "a", some 0⟩, rules := [{ kind := .duty, who := "Customs", what := "notify principal in writing of liability and demand payment", when := "bond failure or bond-secured penalty occurs", quote := "" },
-        { kind := .duty, who := "Customs", what := "notify sureties in writing of liability", when := "at the same time principal notified", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s172.1», "b", some 1⟩, rules := [{ kind := .duty, who := "Customs", what := "inform principal of right to petition for relief", scope := "notice under paragraph (a)", quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s172_11 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s172.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s172.11», "a", some 0⟩, rules := [{ kind := .power, who := "Fines, Penalties, and Forfeitures Officer", what := "mitigate penalty or cancel liquidated damages claim", refs := [⟨UsLaw.Usc.T19.«s1618», "", none⟩, ⟨UsLaw.Usc.T19.«s1623», "", none⟩], quote := "empowered to mitigate any penalty or cancel" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s172.11», "b", some 1⟩, rules := [{ kind := .power, who := "Fines, Penalties, and Forfeitures Officer", what := "cancel case without payment of mitigated amount", cond := ["violation act or omission definitely did not occur"], quote := "empowered to cancel any case without payment" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s172_12 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s172.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s172.12», "", none⟩, rules := [{ kind := .duty, who := "Fines, Penalties, and Forfeitures Officer", what := "refer outside-authority petition to Chief, Penalties Branch", refs := [⟨UsLaw.Usc.T19.«s1618», "", none⟩, ⟨UsLaw.Usc.T19.«s1623», "", none⟩], quote := "will refer that petition to the Chief" },
-        { kind := .power, who := "Chief, Penalties Branch", what := "mitigate penalties or cancel bond claims", quote := "empowered, notwithstanding any other law or regulation" }] }],
-    worded := [none] }
-
-noncomputable def c_s172_13 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s172.13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s172.13», "a", some 0⟩, rules := [{ kind := .prohibition, who := "CBP", what := "take action on petition referred to Department of Justice", cond := ["civil liability referred to DOJ"], quote := "No action will be taken on any" },
-        { kind := .procedure, who := "CBP", what := "forward petition to Department of Justice", cond := ["civil liability referred to DOJ"], quote := "petition will be forwarded to the Department" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s172.13», "b", some 1⟩, rules := [{ kind := .prohibition, who := "CBP", what := "act on petition received after show cause notice issued", refs := [⟨UsLaw.Cfr.T19.«s113.38», "c/3", some 5⟩], quote := "No action will be taken on any" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s172_14 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s172.14»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s172.14», "", none⟩, rules := [{ kind := .permission, who := "bond principal, surety, or CBP officer", what := "seek advice of Director, Regulations and Rulings", exc := ["actual duty loss tenders under prior disclosure"], refs := [⟨UsLaw.Cfr.T19.«s162.74», "c", some 6⟩], quote := "advice of the Director, Border Security and" },
-        { kind := .power, who := "Fines, Penalties, and Forfeitures Officer", what := "refuse to forward request failing to qualify or seek counsel", quote := "retains the authority to refuse to forward" }] }],
-    worded := [none] }
-
-noncomputable def c_s172_2 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s172.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s172.2», "a", some 0⟩, rules := [{ kind := .duty, who := "petitioner", what := "address petition to designated Fines Penalties Forfeitures Officer", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s172.2», "b", some 1⟩, rules := [{ kind := .duty, who := "petitioner", what := "sign petition by petitioner counsel broker or corporate official", quote := "" },
-        { kind := .power, who := "Customs deciding officer", what := "require proof of representation with articulable cause", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s172.2», "c", some 2⟩, rules := [{ kind := .power, who := "Customs", what := "require petition and supporting documents be in English", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s172.2», "c/1", some 3⟩, rules := [{ kind := .duty, who := "petitioner", what := "set forth date and place of violation", scope := "petition", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s172.2», "c/2", some 4⟩, rules := [{ kind := .duty, who := "petitioner", what := "set forth facts and circumstances relied upon", scope := "petition", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s172.2», "d", some 5⟩, rules := [{ kind := .penalty, who := "petitioner", what := "prosecution for false statement under 18 U.S.C. 1001", refs := [⟨UsLaw.Usc.T18.«s1001», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s172_21 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s172.21»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s172.21», "", none⟩, rules := [{ kind := .effect, who := "decision to mitigate penalty or cancel claim", what := "effective for not more than 60 days from notice", exc := ["decision prescribes a different effective period"], amt := "60 days", quote := "effective for not more than 60 days" },
-        { kind := .effect, who := "full penalty or liquidated damages claim", what := "deemed applicable and enforced upon failure of payment or petition", cond := ["payment not made and petition not filed"], exc := ["Commissioner of Customs directs other action"], quote := "full penalty or claim for liquidated damages" }] }],
-    worded := [none] }
-
-noncomputable def c_s172_22 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s172.22»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s172.22», "a", some 0⟩, rules := [{ kind := .effect, who := "mitigation or cancellation decision", what := "not a protestable decision under 19 U.S.C. 1514", refs := [⟨UsLaw.Usc.T19.«s1514», "", none⟩], quote := "not a protestable decision as defined under" },
-        { kind := .effect, who := "payment under mitigation or cancellation decision", what := "not a charge, exaction, or protestable action", refs := [⟨UsLaw.Usc.T19.«s1514», "", none⟩], quote := "not a charge or exaction and therefore" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s172.22», "b", some 1⟩, rules := [{ kind := .effect, who := "payment of mitigated or cancellation amount", what := "accords and satisfies claim and disposes of case", quote := "act as an accord and satisfaction of" },
-        { kind := .right, who := "paying party", what := "file supplemental petition for relief despite payment", quote := "never serve as a bar to filing" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s172_3 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s172.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s172.3», "a", some 0⟩, rules := [{ kind := .duty, who := "bond principal", what := "file petition for relief with specified FP&F office", quote := "A petition for relief must be filed" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s172.3», "b", some 1⟩, rules := [{ kind := .procedure, who := "petitioner", what := "file petition within 60 days from notice mailing date", when := "within 60 days from notice mailing", quote := "Petitions for relief must be filed within" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s172.3», "c", some 2⟩, rules := [{ kind := .power, who := "Fines, Penalties, and Forfeitures Officer", what := "grant extensions of time to file petitions", cond := ["circumstances so warrant"], quote := "empowered to grant extensions of time" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s172.3», "d", some 3⟩, rules := [{ kind := .procedure, who := "petitioner", what := "file petition in duplicate", exc := ["filed electronically"], quote := "must be filed in duplicate unless filed" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s172.3», "e", some 4⟩, rules := [{ kind := .power, who := "Fines, Penalties, and Forfeitures Officer", what := "specify reasonable period for filing petition", cond := ["fewer than 180 days remain before limitations defense"], amt := "not less than 7 working days", quote := "may specify in the notice a reasonable" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s172_31 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s172.31»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s172.31», "", none⟩, rules := [{ kind := .duty, who := "offeror", what := "state offer is submitted under 19 U.S.C. 1617", refs := [⟨UsLaw.Usc.T19.«s1617», "", none⟩], quote := "must expressly state that they are being" },
-        { kind := .procedure, who := "offeror", what := "deposit offer amount with Customs under § 161.5", refs := [⟨UsLaw.Cfr.T19.«s161.5», "", none⟩], quote := "amount of the offer must be deposited" }] }],
-    worded := [none] }
-
-noncomputable def c_s172_32 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s172.32»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s172.32», "", none⟩, rules := [{ kind := .power, who := "deciding official", what := "accept offers in compromise subject to Treasury General Counsel recommendation", quote := "authority to accept offers in compromise, subject" },
-        { kind := .power, who := "designated Headquarters official", what := "accept offers on bonds subject to show cause letter", quote := "will reside with the designated Headquarters official" }] }],
-    worded := [none] }
-
-noncomputable def c_s172_33 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s172.33»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s172.33», "", none⟩, rules := [{ kind := .effect, who := "offer in compromise", what := "accepted only when offeror is notified in writing", quote := "considered accepted only when the offeror is" },
-        { kind := .power, who := "Customs", what := "require collateral agreement or security as condition of acceptance", quote := "offeror may be required to enter into" }] }],
-    worded := [none] }
-
-noncomputable def c_s172_4 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s172.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s172.4», "", none⟩, rules := [{ kind := .duty, who := "Customs", what := "demand payment on surety", cond := ["principal fails to file petition or comply with decision"], quote := "Customs will make a demand for payment" },
-        { kind := .right, who := "surety", what := "file petition for relief within 60 days of demand", when := "within 60 days from date of demand", quote := "surety will then have 60 days from" }] }],
-    worded := [none] }
-
-noncomputable def c_s172_41 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s172.41»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s172.41», "", none⟩, rules := [{ kind := .permission, who := "petitioner", what := "file supplemental petition with FP&F Officer", cond := ["petitioner is dissatisfied with original petition decision"], quote := "supplemental petition may be filed with the" },
-        { kind := .procedure, who := "petitioner", what := "file supplemental petition within specified 60-day deadline", when := "within 60 days of notice or decision", amt := "60 days", quote := "petitioner must file such a supplemental petition" },
-        { kind := .permission, who := "petitioner", what := "file supplemental petition whether or not designated amount paid", quote := "supplemental petition may be filed whether or" }] }],
-    worded := [none] }
-
-noncomputable def c_s172_42 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s172.42»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s172.42», "a", some 0⟩, rules := [{ kind := .duty, who := "Fines, Penalties, and Forfeitures Officer", what := "initially review supplemental petition on own original decision", quote := "Supplemental petitions filed on cases where the" },
-        { kind := .power, who := "Fines, Penalties, and Forfeitures Officer", what := "grant additional relief to petitioner", quote := "may choose to grant more relief and" },
-        { kind := .procedure, who := "CBP", what := "forward supplemental petition to designated field Headquarters official", cond := ["petitioner dissatisfied or FP&F Officer grants no relief"], quote := "supplemental petition will be forwarded to a" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s172.42», "b", some 1⟩, rules := [{ kind := .procedure, who := "CBP", what := "forward supplemental petition to Director, Regulations and Rulings", cond := ["original decision made by Chief, Penalties Branch"], quote := "will be forwarded to the Director, Border" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s172.42», "c", some 2⟩, rules := [{ kind := .power, who := "Executive Director, Regulations and Rulings", what := "exercise any Headquarters official authority under this part", quote := "authority given to any Headquarters official by" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s172_43 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s172.43»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s172.43», "", none⟩, rules := [{ kind := .power, who := "deciding Customs official", what := "require waiver of limitations period before accepting supplemental petition", cond := ["less than one year remains before statute available"], amt := "1 year", quote := "reserves the right to require a waiver" }] }],
-    worded := [none] }
-
-noncomputable def c_s173_0 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s173.0»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s173.0», "", none⟩, rules := [{ kind := .purpose, who := "Part 173", what := "deals with review, voluntary reliquidation, and clerical error correction", quote := "This part deals with the general authority" }] }],
-    worded := [none] }
-
-noncomputable def c_s173_1 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s173.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s173.1», "", none⟩, rules := [{ kind := .power, who := "Center director", what := "review transactions for correct duty rate and legal compliance", quote := "Center directors have broad responsibility and authority" }] }],
-    worded := [none] }
-
-noncomputable def c_s173_2 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s173.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s173.2», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s173.2», "a", some 0⟩, rules := [{ kind := .power, who := "Center director", what := "review and correct errors at liquidation of entry", quote := "Liquidation of an entry" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s173.2», "b", some 1⟩, rules := [{ kind := .power, who := "Center director", what := "review and correct errors at voluntary reliquidation within 90 days", amt := "90 days", quote := "Voluntary reliquidation completed within 90 days" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s173.2», "c", some 2⟩, rules := [{ kind := .power, who := "Center director", what := "review and voluntarily correct exaction within 90 days", amt := "90 days", quote := "Voluntary correction of an exaction within" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s173.2», "d", some 3⟩, rules := [{ kind := .power, who := "Center director", what := "review and correct errors at reliquidation pursuant to protest", quote := "Reliquidation made pursuant to a valid protest" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s173.2», "e", some 4⟩, rules := [{ kind := .power, who := "Center director", what := "modify non-liquidation transaction pursuant to valid protest", quote := "Modification, pursuant to a valid protest, of" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s173_3 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s173.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s173.3», "a", some 0⟩, rules := [{ kind := .power, who := "Center director", what := "voluntarily reliquidate entry or reliquidation to correct errors", when := "within 90 days from liquidation notice", amt := "90 days", quote := "Center director may reliquidate on his" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s173.3», "b", some 1⟩, rules := [{ kind := .duty, who := "CBP", what := "give notice of voluntary reliquidation as for original liquidation", quote := "Notice of a voluntary reliquidation will be" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s173_4 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s173.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s173.4», "a", some 0⟩, rules := [{ kind := .power, who := "Center director", what := "correct clerical error, mistake, or inadvertence by reliquidation", cond := ["merchandise entered or withdrawn before December 18, 2004"], quote := "may correct pursuant to section 520(c)(1)" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s173.4», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s173.4», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s173.4», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s173.4», "a/1/iii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s173.4», "a/2", some 5⟩, rules := [{ kind := .procedure, who := "applicant", what := "bring error to attention of CBP within 1 year", when := "within 1 year after liquidation or exaction", amt := "1 year", refs := [⟨UsLaw.Cfr.T19.«s173.4», "a/1", some 1⟩], quote := "must be brought to the attention of" },
-        { kind := .duty, who := "party requesting reliquidation", what := "state drawback status or certificate reference for entry", refs := [⟨UsLaw.Cfr.T19.«s181.50», "b", some 1⟩, ⟨UsLaw.Cfr.T19.«s191.81», "b", some 3⟩], quote := "party requesting reliquidation under this section" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s173.4», "b", some 6⟩, rules := [{ kind := .prohibition, who := "CBP", what := "reliquidate entry to correct clerical error absent valid protest", cond := ["entered or withdrawn on or after December 18, 2004"], refs := [⟨UsLaw.Cfr.T19.«s174.11», "", none⟩], quote := "CBP does not have the authority, in" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s173.4», "c", some 7⟩, rules := [{ kind := .definition, who := "Liquidation", what := "includes reliquidation of an entry", scope := "this section", quote := "“Liquidation,” as used in this section, includes" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s173_4a : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s173.4a»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s173.4a», "", none⟩, rules := [{ kind := .power, who := "Center director", what := "refund excess duties, fees, charges, or exactions before liquidation", refs := [⟨UsLaw.Usc.T19.«s1520», "a/4", some 4⟩], quote := "may, prior to liquidation of an entry" }] }],
-    worded := [none] }
-
-noncomputable def c_s173_5 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s173.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s173.5», "", none⟩, rules := [{ kind := .power, who := "port director", what := "correct liquidation error on household or personal effects", cond := ["entry made before Dec 18, 2004", "application filed within 1 year"], amt := "1 year", quote := "may be corrected by the port director" },
-        { kind := .procedure, who := "port director", what := "refer refund application to Commissioner of CBP", cond := ["port director lacks authority to grant required waiver"], quote := "application will be referred to the Commissioner" }] }],
-    worded := [none] }
-
-noncomputable def c_s174_0 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s174.0»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s174.0», "", none⟩, rules := [{ kind := .purpose, who := "Part 174", what := "governs administrative review and protests of port and Center decisions", quote := "This part deals with the administrative review" }] }],
-    worded := [none] }
-
-noncomputable def c_s174_1 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s174.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s174.1», "", none⟩, rules := [{ kind := .definition, who := "Further review", what := "review of protest decision by higher-level or non-participating officers", scope := "this part", quote := "“Further review” means review of the decision" }] }],
-    worded := [none] }
-
-noncomputable def c_s174_11 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s174.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s174.11», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.11», "a", some 0⟩, rules := [{ kind := .right, who := "importer", what := "protest adverse clerical error, mistake of fact, or inadvertence", exc := ["/us/usc/t19/s1501", "/us/usc/t19/s1516", "/us/usc/t19/s1520"], refs := [⟨UsLaw.Usc.T19.«s1501», "", none⟩, ⟨UsLaw.Usc.T19.«s1516», "", none⟩, ⟨UsLaw.Usc.T19.«s1520», "", none⟩, ⟨UsLaw.Cfr.T19.«s173.4», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.11», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.11», "b/1", some 2⟩, rules := [{ kind := .right, who := "protestant", what := "protest CBP administrative decision involving merchandise appraised value", refs := [⟨UsLaw.Usc.T19.«s1514», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.11», "b/2", some 3⟩, rules := [{ kind := .right, who := "protestant", what := "protest CBP decision involving classification, rate, and amount of duties", refs := [⟨UsLaw.Usc.T19.«s1514», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.11», "b/3", some 4⟩, rules := [{ kind := .right, who := "protestant", what := "protest CBP decision involving charges or exactions within jurisdiction", refs := [⟨UsLaw.Usc.T19.«s1514», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.11», "b/4", some 5⟩, rules := [{ kind := .right, who := "protestant", what := "protest exclusion or demand for redelivery to CBP custody", exc := ["determination appealed under 19 USC 1337"], refs := [⟨UsLaw.Usc.T19.«s1337», "", none⟩, ⟨UsLaw.Usc.T19.«s1514», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.11», "b/5", some 6⟩, rules := [{ kind := .right, who := "protestant", what := "protest liquidation, reliquidation, or modification of an entry", refs := [⟨UsLaw.Usc.T19.«s1514», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.11», "b/6", some 7⟩, rules := [{ kind := .right, who := "protestant", what := "protest refusal to pay claim for drawback", refs := [⟨UsLaw.Usc.T19.«s1514», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.11», "b/7", some 8⟩, rules := [{ kind := .right, who := "protestant", what := "protest refusal to reliquidate pre-December 18, 2004 entry under 1520(c)", refs := [⟨UsLaw.Usc.T19.«s1514», "", none⟩, ⟨UsLaw.Usc.T19.«s1520», "c", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.11», "b/8", some 9⟩, rules := [{ kind := .right, who := "protestant", what := "protest refusal to reliquidate entry under 19 USC 1520(d)", refs := [⟨UsLaw.Usc.T19.«s1514», "", none⟩, ⟨UsLaw.Usc.T19.«s1520», "d", some 7⟩], quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s174_12 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s174.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s174.12», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.12», "a/1", some 1⟩, rules := [{ kind := .permission, who := "importer, consignee, or sureties", what := "file protest against CBP decision", refs := [⟨UsLaw.Usc.T19.«s1514», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.12», "a/2", some 2⟩, rules := [{ kind := .permission, who := "person paying or receiving refund", what := "file protest against charge or exaction", refs := [⟨UsLaw.Usc.T19.«s1514», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.12», "a/3", some 3⟩, rules := [{ kind := .permission, who := "person seeking entry or delivery", what := "file protest against CBP decision", refs := [⟨UsLaw.Usc.T19.«s1514», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.12», "a/4", some 4⟩, rules := [{ kind := .permission, who := "person filing drawback claim", what := "file protest against CBP decision", refs := [⟨UsLaw.Usc.T19.«s1514», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.12», "a/5", some 5⟩, rules := [{ kind := .permission, who := "exporter or producer", what := "file protest regarding origin determination under subpart G", cond := ["completed and signed Certificate of Origin"], refs := [⟨UsLaw.Cfr.T19.«s181.11», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.12», "a/6", some 6⟩, rules := [{ kind := .permission, who := "exporter or producer", what := "file protest regarding origin determination under part 182", cond := ["completed and signed certification of origin"], refs := [⟨UsLaw.Cfr.T19.«s182.12», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.12», "a/7", some 7⟩, rules := [{ kind := .permission, who := "authorized agent", what := "file protest for authorized persons", refs := [⟨UsLaw.Cfr.T19.«s174.3», "", none⟩, ⟨UsLaw.Cfr.T19.«s174.12», "a/1", some 1⟩, ⟨UsLaw.Cfr.T19.«s174.12», "a/2", some 2⟩, ⟨UsLaw.Cfr.T19.«s174.12», "a/3", some 3⟩, ⟨UsLaw.Cfr.T19.«s174.12», "a/4", some 4⟩, ⟨UsLaw.Cfr.T19.«s174.12», "a/5", some 5⟩, ⟨UsLaw.Cfr.T19.«s174.12», "a/6", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.12», "b", some 8⟩, rules := [{ kind := .procedure, who := "protest filer", what := "file written protest and attachments in quadruplicate or transmit electronically", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.12», "c", some 9⟩, rules := [{ kind := .procedure, who := "protest filer", what := "note identity of filer, agent, or attorney on protest", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.12», "d", some 10⟩, rules := [{ kind := .procedure, who := "protest filer", what := "file protest with CBP at port or electronically", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.12», "e", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.12», "e/1", some 12⟩, rules := [{ kind := .procedure, who := "protest filer", what := "file protest within statutory period after date of liquidation notice", when := "within 90 or 180 days", refs := [⟨UsLaw.Usc.T19.«s1514», "", none⟩, ⟨UsLaw.Cfr.T19.«s159.9», "", none⟩, ⟨UsLaw.Cfr.T19.«s159.10», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.12», "e/2", some 13⟩, rules := [{ kind := .procedure, who := "protest filer", what := "file protest within statutory period after date of non-liquidation decision", when := "within 90 or 180 days", refs := [⟨UsLaw.Usc.T19.«s1514», "", none⟩, ⟨UsLaw.Usc.T19.«s1520», "d", some 7⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.12», "e/3", some 14⟩, rules := [{ kind := .procedure, who := "surety", what := "file protest within statutory period after demand notice mailing date", when := "within 90 or 180 days", refs := [⟨UsLaw.Usc.T19.«s1514», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.12», "f", some 15⟩, rules := [{ kind := .effect, who := "protest filer", what := "protest deemed filed on date received by Customs officer", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.12», "g", some 16⟩, rules := [{ kind := .duty, who := "CBP", what := "record receipt date and protest number and return fifth copy", cond := ["fifth copy of protest presented"], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s174_13 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s174.13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s174.13», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.13», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "protestant", what := "include name and address of protestant and agent or attorney", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.13», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "protestant", what := "include importer number of protestant and agent if applicable", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.13», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "protestant", what := "include number and date of entry", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.13», "a/4", some 4⟩, rules := [{ kind := .procedure, who := "protestant", what := "include date of liquidation or date of non-liquidation decision", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.13», "a/5", some 5⟩, rules := [{ kind := .procedure, who := "protestant", what := "include specific description of affected merchandise", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.13», "a/6", some 6⟩, rules := [{ kind := .procedure, who := "protestant", what := "state nature of and justification for objection distinctly and specifically", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.13», "a/7", some 7⟩, rules := [{ kind := .procedure, who := "protestant", what := "state date and number of previously filed protest pending review", cond := ["requesting disposition in accordance with previous protest"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.13», "a/8", some 8⟩, rules := [{ kind := .procedure, who := "surety", what := "certify protest is not filed collusively to extend time", cond := ["another party has not filed timely protest"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.13», "a/9", some 9⟩, rules := [{ kind := .procedure, who := "protestant", what := "declare whether entry is subject or potentially subject to drawback", refs := [⟨UsLaw.Cfr.T19.«s181.50», "", none⟩, ⟨UsLaw.Cfr.T19.«s182.50», "", none⟩, ⟨UsLaw.Cfr.T19.«s190.81», "", none⟩, ⟨UsLaw.Cfr.T19.«s191.81», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.13», "b", some 10⟩, rules := [{ kind := .permission, who := "protesting party", what := "file single protest for multiple entries", cond := ["same party, category of merchandise, and common decisions"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.13», "c", some 11⟩, rules := [{ kind := .permission, who := "importer or consignee", what := "append optional statement designating agent for electronic refunds", refs := [⟨UsLaw.Usc.T31.«s3332», "", none⟩, ⟨UsLaw.Cfr.T31.«s208.4», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s174_14 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s174.14»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s174.14», "a", some 0⟩, rules := [{ kind := .permission, who := "protesting party", what := "amend protest prior to expiration of protest filing period", refs := [⟨UsLaw.Cfr.T19.«s174.12», "e", some 11⟩, ⟨UsLaw.Cfr.T19.«s174.28», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.14», "b", some 1⟩, rules := [{ kind := .procedure, who := "protesting party", what := "file non-electronic amendment in quadruplicate or amend electronically", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.14», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.14», "c/1", some 3⟩, rules := [{ kind := .procedure, who := "protesting party", what := "include name, address, and importer number of party and agent", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.14», "c/2", some 4⟩, rules := [{ kind := .procedure, who := "protesting party", what := "include number and date of filing of original protest", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.14», "c/3", some 5⟩, rules := [{ kind := .procedure, who := "protesting party", what := "include specific description of merchandise affected by amendment", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.14», "c/4", some 6⟩, rules := [{ kind := .procedure, who := "protesting party", what := "set forth nature and justification for objection raised by amendment", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.14», "c/5", some 7⟩, rules := [{ kind := .procedure, who := "protesting party", what := "include date and number of pending protest involving same issues", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.14», "d", some 8⟩, rules := [{ kind := .permission, who := "original filer or agent", what := "file amendment to protest noting identity of filer", refs := [⟨UsLaw.Cfr.T19.«s174.3», "", none⟩, ⟨UsLaw.Cfr.T19.«s174.12», "c", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.14», "e", some 9⟩, rules := [{ kind := .effect, who := "protesting party", what := "amendment deemed filed on date received by Customs officer", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.14», "f", some 10⟩, rules := [{ kind := .duty, who := "CBP", what := "record receipt date and return fifth copy of amendment", cond := ["fifth copy presented"], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s174_15 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s174.15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s174.15», "a", some 0⟩, rules := [{ kind := .effect, who := "protestant", what := "separate protests relating to one category of merchandise considered single", exc := ["paragraph (b) applies"], refs := [⟨UsLaw.Cfr.T19.«s174.15», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.15», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.15», "b/1", some 2⟩, rules := [{ kind := .effect, who := "interested parties", what := "deemed to waive business confidentiality rights upon requesting consolidation", cond := ["written requests received from all interested parties"], refs := [⟨UsLaw.Cfr.T19.«s181.121», "", none⟩, ⟨UsLaw.Cfr.T19.«s182.2», "", none⟩, ⟨UsLaw.Cfr.T19.«s174.15», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.15», "b/2", some 3⟩, rules := [{ kind := .effect, who := "interested parties", what := "no waiver of confidentiality deemed to take place", cond := ["consolidated without specific written requests from all parties"], refs := [⟨UsLaw.Cfr.T19.«s181.121», "", none⟩, ⟨UsLaw.Cfr.T19.«s182.2», "", none⟩, ⟨UsLaw.Cfr.T19.«s174.15», "a", some 0⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s174_16 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s174.16»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s174.16», "", none⟩, rules := [{ kind := .prohibition, who := "protestant", what := "protest reliquidation decision on any question not involved in reliquidation", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s174_2 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s174.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s174.2», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.2», "a/1", some 1⟩, rules := [{ kind := .effect, who := "this part", what := "applies to protests on articles handled on or after October 1, 1970", scope := "this part", quote := "Articles excluded from entry or entered or" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.2», "a/2", some 2⟩, rules := [{ kind := .effect, who := "this part", what := "applies to non-final pre-October 1, 1970 appraisements", scope := "this part", quote := "appraisement has not become final by October" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.2», "a/3", some 3⟩, rules := [{ kind := .effect, who := "this part", what := "applies to final pre-October 1, 1970 appraisements not liquidated", scope := "this part", quote := "entry has not been liquidated prior to" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.2», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.2», "a/4/i", some 5⟩, rules := [{ kind := .effect, who := "this part", what := "applies to pre-October 1, 1970 liquidations where filing unexpired", scope := "this part", quote := "time for filing a protest has not" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.2», "a/4/ii", some 6⟩, rules := [{ kind := .effect, who := "this part", what := "applies to pre-October 1, 1970 liquidations with pending protest", scope := "this part", quote := "protest has been filed and has not" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.2», "a/5", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.2», "a/5/i", some 8⟩, rules := [{ kind := .effect, who := "this part", what := "applies to pre-October 1, 1970 exclusions where filing unexpired", scope := "this part", quote := "Articles excluded from entry before October 1" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.2», "a/5/ii", some 9⟩, rules := [{ kind := .effect, who := "this part", what := "applies to pre-October 1, 1970 exclusions with pending protest", scope := "this part", quote := "protest has been filed and has not" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.2», "b", some 10⟩, rules := [{ kind := .effect, who := "protest filed after reappraisement decision", what := "excludes issues raised or raisable on appeal", cond := ["appraisement not final by October 1, 1970"], scope := "this part", quote := "shall not include issues which were raised" },
-        { kind := .effect, who := "protest filed after post-October 1, 1970 liquidation", what := "excludes issues raisable on reappraisement appeal", cond := ["appraisement became final before October 1, 1970"], scope := "this part", quote := "protest filed in accordance with the provisions" },
-        { kind := .effect, who := "this part", what := "applies to pre-October 1, 1970 pending protests from filing date", scope := "this part", quote := "provisions of this part shall be applicable" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s174_21 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s174.21»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s174.21», "a", some 0⟩, rules := [{ kind := .duty, who := "Center director", what := "review and act on protest within 2 years from filing", exc := ["paragraph (b) applies"], when := "within 2 years", refs := [⟨UsLaw.Usc.T19.«s1514», "", none⟩, ⟨UsLaw.Cfr.T19.«s174.15», "", none⟩, ⟨UsLaw.Cfr.T19.«s174.21», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.21», "b", some 1⟩, rules := [{ kind := .duty, who := "Center director", what := "review and act on exclusion protest within 30 days", when := "within 30 days", refs := [⟨UsLaw.Usc.T19.«s1514», "a/4", some 4⟩, ⟨UsLaw.Usc.T28.«s1581», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s174_22 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s174.22»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s174.22», "a", some 0⟩, rules := [{ kind := .right, who := "protest filer", what := "obtain accelerated disposition of protest by written request", exc := ["protest involves vehicle LVC requirements under 182.105(e)"], refs := [⟨UsLaw.Usc.T19.«s1514», "", none⟩, ⟨UsLaw.Cfr.T19.«s182.105», "e", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.22», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.22», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "applicant", what := "state name, address, and importer number in accelerated disposition request", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.22», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "applicant", what := "state date of filing and protest number in accelerated request", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.22», "c", some 4⟩, rules := [{ kind := .duty, who := "Center director", what := "review protest within 30 days from mailing of accelerated request", when := "within 30 days", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.22», "d", some 5⟩, rules := [{ kind := .effect, who := "Center director", what := "protest deemed denied after 30 days from request mailing date", cond := ["Center director fails to allow or deny"], when := "close of 30th day", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.22», "e", some 6⟩, rules := [{ kind := .effect, who := "protesting parties", what := "accelerated request by one party treated as request by all", cond := ["multiple protests treated as single under 174.15"], refs := [⟨UsLaw.Cfr.T19.«s174.15», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s174_23 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s174.23»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s174.23», "", none⟩, rules := [{ kind := .right, who := "protesting party", what := "seek further review of protest in lieu of Center director", refs := [⟨UsLaw.Cfr.T19.«s174.12», "", none⟩, ⟨UsLaw.Cfr.T19.«s174.25», "", none⟩, ⟨UsLaw.Cfr.T19.«s174.26», "", none⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s174_24 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s174.24»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s174.24», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.24», "a", some 0⟩, rules := [{ kind := .right, who := "applicant", what := "receive further review if decision inconsistent with ruling or decision", cond := ["application meets requirements of 174.25"], refs := [⟨UsLaw.Cfr.T19.«s174.25», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.24», "b", some 1⟩, rules := [{ kind := .right, who := "applicant", what := "receive further review if decision involves unruled legal or factual questions", cond := ["application meets requirements of 174.25"], refs := [⟨UsLaw.Cfr.T19.«s174.25», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.24», "c", some 2⟩, rules := [{ kind := .right, who := "applicant", what := "receive further review if unconsidered facts or legal arguments presented", cond := ["application meets requirements of 174.25"], refs := [⟨UsLaw.Cfr.T19.«s174.25», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.24», "d", some 3⟩, rules := [{ kind := .right, who := "applicant", what := "receive further review if Headquarters refused internal advice request", cond := ["application meets requirements of 174.25"], refs := [⟨UsLaw.Cfr.T19.«s174.25», "", none⟩], quote := "" }] }],
+noncomputable def c_s181_42 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s181.42»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s181.42», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.42», "a", some 0⟩, rules := [{ kind := .exemption, who := "antidumping and countervailing duties", what := "exempt from drawback under this subpart", quote := "Antidumping and countervailing duties" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.42», "b", some 1⟩, rules := [{ kind := .exemption, who := "restriction or quota premium", what := "exempt from drawback under this subpart", quote := "A premium offered or collected" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.42», "c", some 2⟩, rules := [{ kind := .exemption, who := "Agricultural Adjustment Act section 22 fees", what := "exempt from drawback under this subpart", quote := "Fees applied under section 22" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.42», "d", some 3⟩, rules := [{ kind := .exemption, who := "unused merchandise substitution drawback", what := "exempt from drawback under this subpart", refs := [⟨UsLaw.Usc.T19.«s1313», "j/2", some 39⟩], quote := "Customs duties paid or owed under unused" },
+        { kind := .prohibition, who := "Customs", what := "pay substitution drawback under 1313(j)(2)", when := "exported to CA or MX after 1994-01-01", refs := [⟨UsLaw.Usc.T19.«s1313», "j/2", some 39⟩], quote := "There shall be no payment of such drawback" }] }],
     worded := [none, some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s174_25 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s174.25»,
+noncomputable def c_s181_43 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s181.43»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s174.25», "a", some 0⟩, rules := [{ kind := .procedure, who := "applicant", what := "file further review application on Form 19 in quadruplicate", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.25», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.25», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "applicant", what := "identify protest, protesting party, and importer number in application", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.25», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.25», "b/2/i", some 4⟩, rules := [{ kind := .procedure, who := "applicant", what := "allege no adverse decision received nor pending for same claim", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.25», "b/2/ii", some 5⟩, rules := [{ kind := .procedure, who := "applicant", what := "allege no final adverse decision nor pending action before courts", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.25», "b/3", some 6⟩, rules := [{ kind := .procedure, who := "applicant", what := "state unrecorded facts or legal arguments and 174.24 criterion", refs := [⟨UsLaw.Cfr.T19.«s174.24», "", none⟩, ⟨UsLaw.Cfr.T19.«s174.24», "c", some 2⟩, ⟨UsLaw.Cfr.T19.«s174.25», "b/2", some 3⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+      { loc := ⟨UsLaw.Cfr.T19.«s181.43», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.43», "a", some 0⟩, rules := [{ kind := .right, who := "imported good", what := "eligible for drawback upon direct export", refs := [⟨UsLaw.Usc.T19.«s1313», "j/1", some 34⟩], quote := "Subsequently exported to Canada or Mexico" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.43», "b", some 1⟩, rules := [{ kind := .right, who := "imported good", what := "eligible for drawback when used in production", refs := [⟨UsLaw.Usc.T19.«s1313», "a", some 0⟩], quote := "Used as a material in the production" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.43», "c", some 2⟩, rules := [{ kind := .right, who := "imported good", what := "eligible for drawback when substituted in production", refs := [⟨UsLaw.Cfr.T19.«s181.44», "c", some 4⟩, ⟨UsLaw.Usc.T19.«s1313», "b", some 1⟩], quote := "Substituted by a good of the same" }] }],
+    worded := [none, some 0, some 1, some 2] }
 
-noncomputable def c_s174_26 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s174.26»,
+noncomputable def c_s181_44 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s181.44»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s174.26», "a", some 0⟩, rules := [{ kind := .duty, who := "Center director", what := "allow protest if satisfied claim is valid upon examination", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.26», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.26», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Commissioner of Customs", what := "review protest raising specified issues under delegation order", refs := [⟨UsLaw.Cfr.T19.«s174.26», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T19.«s174.26», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T19.«s174.26», "b/1/iii", some 5⟩, ⟨UsLaw.Cfr.T19.«s174.26», "b/1/iv", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.26», "b/1/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.26», "b/1/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.26», "b/1/iii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.26», "b/1/iv", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.26», "b/2", some 7⟩, rules := [{ kind := .duty, who := "Center director designee", what := "review all other protests", cond := ["designee did not participate directly in protested decision"], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+      { loc := ⟨UsLaw.Cfr.T19.«s181.44», "a", some 0⟩, rules := [{ kind := .power, who := "United States", what := "grant drawback on the lesser amount", exc := ["good specified in § 181.45"], refs := [⟨UsLaw.Cfr.T19.«s181.44», "a/1", some 1⟩, ⟨UsLaw.Cfr.T19.«s181.44», "a/2", some 2⟩, ⟨UsLaw.Cfr.T19.«s181.45», "", none⟩], quote := "drawback of the duties previously paid" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.44», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.44», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.44», "b", some 3⟩, rules := [{ kind := .procedure, who := "United States", what := "determine relative value and comparison separately per good", refs := [⟨UsLaw.Cfr.T19.«s181.44», "a/1", some 1⟩, ⟨UsLaw.Cfr.T19.«s181.44», "a/2", some 2⟩], quote := "relative value shall be determined" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.44», "c", some 4⟩, rules := [{ kind := .effect, who := "drawback claimant", what := "direct identification drawback capped at 99 percent", amt := "<= 99%", refs := [⟨UsLaw.Usc.T19.«s1313», "a", some 0⟩], quote := "refunded shall not exceed 99 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.44», "d", some 5⟩, rules := [{ kind := .effect, who := "drawback claimant", what := "substitution manufacturing drawback matches actual imported good basis", refs := [⟨UsLaw.Usc.T19.«s1313», "b", some 1⟩], quote := "the amount of drawback is the same" },
+        { kind := .definition, who := "same kind and quality", what := "means identical or similar good under NAFTA 303", refs := [⟨UsLaw.Cfr.T19.«s191.2», "x/1", some 38⟩, ⟨UsLaw.Usc.T19.«s1313», "b", some 1⟩], quote := "shall have the same meaning as" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.44», "e", some 6⟩, rules := [{ kind := .right, who := "meats cured with imported salt", what := "eligible for drawback", cond := ["salt duties paid >= $100"], amt := ">= $100", refs := [⟨UsLaw.Usc.T19.«s1313», "f", some 27⟩], quote := "eligible for drawback in aggregate amounts" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.44», "f", some 7⟩, rules := [{ kind := .right, who := "jet aircraft engines", what := "eligible for drawback of duties on parts", cond := ["aggregate duties paid >= $100"], amt := ">= $100", refs := [⟨UsLaw.Usc.T19.«s1313», "h", some 29⟩], quote := "eligible for drawback of duties paid" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.44», "g", some 8⟩, rules := [{ kind := .right, who := "unused goods changed in condition", what := "eligible for drawback under this section", exc := ["shipment not an exportation under 1313(j)(4)"], refs := [⟨UsLaw.Cfr.T19.«s181.45», "b/1", some 5⟩, ⟨UsLaw.Usc.T19.«s1313», "j/1", some 34⟩, ⟨UsLaw.Usc.T19.«s1313», "j/4", some 50⟩], quote := "may be eligible for drawback under this section" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
-noncomputable def c_s174_27 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s174.27»,
+noncomputable def c_s181_45 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s181.45»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s174.27», "", none⟩, rules := [{ kind := .duty, who := "reviewing authority", what := "return protest and documents to Center director with disposition directions", when := "upon completion of further review", quote := "" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T19.«s181.45», "a", some 0⟩, rules := [{ kind := .right, who := "Canadian or Mexican originating good", what := "eligible for full drawback without s181.44 limitation", refs := [⟨UsLaw.Cfr.T19.«s181.45», "a/1", some 1⟩, ⟨UsLaw.Cfr.T19.«s181.45», "a/2", some 2⟩, ⟨UsLaw.Cfr.T19.«s181.45», "a/3", some 3⟩, ⟨UsLaw.Cfr.T19.«s181.44», "", none⟩], quote := "eligible for drawback without regard to" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.45», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.45», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.45», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.45», "b", some 4⟩, rules := [{ kind := .right, who := "imported good", what := "eligible for full drawback in same condition", refs := [⟨UsLaw.Cfr.T19.«s181.44», "", none⟩, ⟨UsLaw.Usc.T19.«s1313», "j/1", some 34⟩], quote := "eligible for drawback under 19 U.S.C. 1313(j)(1)" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.45», "b/1", some 5⟩, rules := [{ kind := .definition, who := "same condition", what := "operations not materially altering good characteristics", refs := [⟨UsLaw.Cfr.T19.«s181.45», "b/1/i", some 6⟩, ⟨UsLaw.Cfr.T19.«s181.45», "b/1/ii", some 7⟩, ⟨UsLaw.Cfr.T19.«s181.45», "b/1/iii", some 8⟩, ⟨UsLaw.Cfr.T19.«s181.45», "b/1/iv", some 9⟩, ⟨UsLaw.Cfr.T19.«s181.45», "b/1/v", some 10⟩, ⟨UsLaw.Cfr.T19.«s181.45», "b/1/vi", some 11⟩], quote := "includes a good that has been subjected" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.45», "b/1/i", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.45», "b/1/ii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.45», "b/1/iii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.45», "b/1/iv", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.45», "b/1/v", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.45», "b/1/vi", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.45», "b/2", some 12⟩, rules := [{ kind := .permission, who := "claimant", what := "commingle fungible goods in inventory", cond := ["inventory method in appendix to part used"], quote := "Commingling of fungible originating and non-originating" },
+        { kind := .duty, who := "claimant", what := "identify entries using s190.14 or s191.14", cond := ["all goods in inventory non-originating"], refs := [⟨UsLaw.Cfr.T19.«s190.14», "", none⟩, ⟨UsLaw.Cfr.T19.«s191.14», "", none⟩], quote := "identification of entries for designation for same" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.45», "b/2/ii", some 16⟩, rules := [{ kind := .prohibition, who := "person", what := "commingle Mexican agricultural goods for same condition drawback", scope := "United States", quote := "Agricultural goods imported from Mexico may not" },
+        { kind := .right, who := "nonconforming or unconsented good", what := "eligible for full drawback under 1313(c)", refs := [⟨UsLaw.Cfr.T19.«s181.44», "", none⟩, ⟨UsLaw.Usc.T19.«s1313», "c", some 15⟩], quote := "eligible for drawback under 19 U.S.C. 1313(c)" },
+        { kind := .right, who := "goods in Annex 303.6 exported to Canada", what := "eligible for full drawback without s181.44 limitation", refs := [⟨UsLaw.Cfr.T19.«s181.44», "", none⟩], quote := "eligible for drawback without regard to" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 16] }
 
-noncomputable def c_s174_28 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s174.28»,
+noncomputable def c_s181_46 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s181.46»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s174.28», "", none⟩, rules := [{ kind := .power, who := "reviewing officer", what := "consider alternative claims and additional arguments submitted timely in writing", quote := "" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T19.«s181.46», "a", some 0⟩, rules := [{ kind := .duty, who := "claimant", what := "file drawback claim within 3 years of export", exc := ["customs officer responsible for delay"], when := "within 3 years after export date", quote := "drawback claim under this subpart shall be filed" },
+        { kind := .effect, who := "drawback claimant", what := "drawback allowed only if exported within 5 years", when := "within 5 years after importation", quote := "Drawback shall be allowed only if" },
+        { kind := .duty, who := "claimant", what := "export same condition good within 3 years of importation", when := "before close of 3-year period", quote := "must be exported before the close" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.46», "b", some 1⟩, rules := [{ kind := .duty, who := "claimant", what := "file drawback claim at manufacturing contract office", quote := "A drawback claim must be filed at" },
+        { kind := .duty, who := "claimant", what := "notify Customs at least 2 working days before exportation", when := "at least 2 working days in advance", quote := "Customs must be notified at least 2 working days" }] }],
+    worded := [some 0, some 1] }
 
-noncomputable def c_s174_29 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s174.29»,
+noncomputable def c_s181_47 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s181.47»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s174.29», "", none⟩, rules := [{ kind := .duty, who := "Center director", what := "allow or deny protest in whole or in part", when := "within 2 years from filing date", quote := "Center director shall allow or deny" },
-        { kind := .duty, who := "Center director", what := "remit or refund excess duties or pay drawback", cond := ["protest allowed in whole or part"], quote := "shall remit or refund any duties" },
-        { kind := .duty, who := "Center director", what := "refund excess monies collected to party who paid", cond := ["protest under § 174.12(a)(5) or (a)(6) allowed"], refs := [⟨UsLaw.Cfr.T19.«s174.12», "a/5", some 5⟩, ⟨UsLaw.Cfr.T19.«s174.12», "a/6", some 6⟩], quote := "monies found to have been collected" },
-        { kind := .duty, who := "Center director", what := "give notice of denial under § 174.30", cond := ["protest denied in whole or part"], refs := [⟨UsLaw.Cfr.T19.«s174.30», "", none⟩], quote := "shall give notice of the denial" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T19.«s181.47», "a", some 0⟩, rules := [{ kind := .effect, who := "drawback claim", what := "granted upon submission of compliance and payment evidence", refs := [⟨UsLaw.Cfr.T19.«s181.46», "", none⟩], quote := "A claim for drawback will be granted" },
+        { kind := .procedure, who := "drawback claimant", what := "follow procedures in part 190 or 191", exc := ["otherwise provided in this subpart"], quote := "must be in accordance with the provisions" },
+        { kind := .duty, who := "drawback claimant", what := "file NAFTA drawback claim separately from part 191", quote := "must be filed separately from any part 191" },
+        { kind := .effect, who := "drawback claim", what := "considered abandoned if not completed within 3 years", refs := [⟨UsLaw.Cfr.T19.«s181.46», "", none⟩], quote := "will be considered abandoned" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.47», "b", some 1⟩, rules := [{ kind := .duty, who := "drawback claimant", what := "submit completed entry form, exportation evidence, certificates, and certification", quote := "A complete drawback claim under this subpart" },
+        { kind := .duty, who := "drawback claimant", what := "conspicuously mark entry form NAFTA at top", quote := "must be conspicuously marked at the top" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.47», "b/2/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.47», "b/2/i/A", some 5⟩, rules := [{ kind := .duty, who := "manufacturing drawback claimant", what := "submit completed CBP Form 331", quote := "A completed CBP Form 331" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.47», "b/2/i/B", some 6⟩, rules := [{ kind := .duty, who := "manufacturing drawback claimant", what := "submit CBP Form 7501 or entry number", quote := "CBP Form 7501, or its electronic equivalent" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.47», "b/2/i/C", some 7⟩, rules := [{ kind := .duty, who := "manufacturing drawback claimant", what := "include entry number and duties paid in exporter summary", cond := ["exporter summary procedure applies"], quote := "exporter summary procedure must include the Canadian" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.47», "b/2/i/D", some 8⟩, rules := [{ kind := .duty, who := "manufacturing drawback claimant", what := "submit evidence of exportation and duties paid", refs := [⟨UsLaw.Cfr.T19.«s181.47», "c", some 29⟩], quote := "Evidence of exportation and satisfactory evidence" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.47», "b/2/i/E", some 9⟩, rules := [{ kind := .duty, who := "manufacturing drawback claimant", what := "submit written waivers from importer, manufacturer, and intervening persons", cond := ["exporter was not importer or manufacturer"], quote := "written waivers executed by the importer or manufacturer" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.47», "b/2/i/F", some 10⟩, rules := [{ kind := .duty, who := "manufacturing drawback claimant", what := "submit specified affidavit regarding claims and Certificate of Origin", quote := "An affidavit of the party claiming drawback" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.47», "b/2/ii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.47», "b/2/ii/A", some 12⟩, rules := [{ kind := .duty, who := "same condition drawback claimant", what := "submit completed CBP Form 7551 with classification", refs := [⟨UsLaw.Usc.T19.«s1313», "j/1", some 34⟩], quote := "A completed CBP Form 7551" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.47», "b/2/ii/B", some 13⟩, rules := [{ kind := .duty, who := "same condition drawback claimant", what := "submit CBP Form 7501 showing specified entry details", quote := "CBP Form 7501, or its electronic equivalent" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.47», "b/2/ii/C", some 14⟩, rules := [{ kind := .duty, who := "same condition drawback claimant", what := "submit CBP Form 7505", cond := ["applicable to trace movement"], quote := "CBP Form 7505, if applicable" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.47», "b/2/ii/D", some 15⟩, rules := [{ kind := .duty, who := "same condition drawback claimant", what := "submit certificate of delivery on Form 7552", cond := ["claimant is not original importer"], quote := "certificate of delivery on CBP Form 7552" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.47», "b/2/ii/E", some 16⟩, rules := [{ kind := .duty, who := "same condition drawback claimant", what := "submit in-bond application under part 18", cond := ["examined at one port and exported elsewhere"], exc := ["examination is waived"], quote := "In-bond application submitted pursuant to part 18" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.47», "b/2/ii/F", some 17⟩, rules := [{ kind := .duty, who := "same condition drawback claimant", what := "submit notification of intent to export or waiver", quote := "Notification of intent to export or waiver" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.47», "b/2/ii/G", some 18⟩, rules := [{ kind := .duty, who := "same condition drawback claimant", what := "submit documentary evidence of exportation", quote := "Evidence of exportation. Acceptable documentary evidence" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.47», "b/2/ii/H", some 19⟩, rules := [{ kind := .duty, who := "same condition drawback claimant", what := "submit written waivers from importer and intermediate persons", cond := ["exporter was not the importer"], quote := "written waiver from the importer and from each" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.47», "b/2/ii/I", some 20⟩, rules := [{ kind := .duty, who := "same condition drawback claimant", what := "submit affidavit that no other claim was made", quote := "An affidavit of the party claiming drawback" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.47», "b/2/iii", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.47», "b/2/iii/A", some 22⟩, rules := [{ kind := .duty, who := "nonconforming goods drawback claimant", what := "submit completed Form 7551 when returned to custody", refs := [⟨UsLaw.Usc.T19.«s1313», "c", some 15⟩], quote := "CBP Form 7551, completed and submitted" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.47», "b/2/iii/B", some 23⟩, rules := [{ kind := .duty, who := "nonconforming goods drawback claimant", what := "submit CBP Form 7501", refs := [⟨UsLaw.Cfr.T19.«s181.48», "c", some 2⟩], quote := "CBP Form 7501, or its electronic equivalent" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.47», "b/2/iii/C", some 24⟩, rules := [{ kind := .duty, who := "nonconforming goods drawback claimant", what := "submit documentary evidence supporting nonconformity or lack of consent", quote := "Documentary evidence to support the claim" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.47», "b/2/iii/D", some 25⟩, rules := [{ kind := .duty, who := "nonconforming goods drawback claimant", what := "submit CBP Form 7512", cond := ["applicable"], quote := "CBP Form 7512, if applicable" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.47», "b/2/iii/E", some 26⟩, rules := [{ kind := .duty, who := "nonconforming goods drawback claimant", what := "submit evidence of exportation under paragraph (b)(2)(ii)(G)", refs := [⟨UsLaw.Cfr.T19.«s181.47», "b/2/ii/G", some 18⟩], quote := "Evidence of exportation, as provided in paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.47», "b/2/iv", some 27⟩, rules := [{ kind := .effect, who := "cured meat drawback claim", what := "governed by manufacturing drawback rules with modified forms", refs := [⟨UsLaw.Cfr.T19.«s181.47», "b/2/i", some 4⟩], quote := "provisions of paragraph (b)(2)(i) of this section" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.47», "b/2/v", some 28⟩, rules := [{ kind := .effect, who := "jet engine drawback claim", what := "governed by manufacturing drawback rules and part 191", refs := [⟨UsLaw.Cfr.T19.«s181.47», "b/2/i", some 4⟩], quote := "provisions of paragraph (b)(2)(i) of this section" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.47», "c", some 29⟩, rules := [{ kind := .effect, who := "drawback claimant", what := "establish exportation and payment by specified documentation", quote := "must consist of one of the following" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.47», "c/1", some 30⟩, rules := [{ kind := .effect, who := "Canada exportation evidence", what := "consists of Canadian entry document and statement with receipt", quote := "In the case of Canada, the Canadian" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.47», "c/2", some 31⟩, rules := [{ kind := .effect, who := "Mexico exportation evidence", what := "consists of the Mexican entry document pedimento", quote := "In the case of Mexico, the Mexican" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.47», "c/3", some 32⟩, rules := [{ kind := .effect, who := "exportation evidence", what := "consists of final customs duty determination or copy", quote := "The final customs duty determination of Canada" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.47», "c/4", some 33⟩, rules := [{ kind := .effect, who := "exportation evidence", what := "consists of claimant's affidavit based on importer information", quote := "An affidavit, from the person claiming drawback" }] }],
+    worded := [some 0, some 1, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33] }
 
-noncomputable def c_s174_3 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s174.3»,
+noncomputable def c_s181_48 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s181.48»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s174.3», "a", some 0⟩, rules := [{ kind := .procedure, who := "agent or attorney in fact", what := "file power of attorney authorizing protest filing", exc := ["attorney at law or customhouse broker"], quote := "shall have been filed or shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.3», "a/1", some 1⟩, rules := [{ kind := .effect, who := "attorney at law signing protest", what := "constitutes declaration of bar membership and authorization", quote := "shall be considered a declaration by him" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.3», "a/2", some 2⟩, rules := [{ kind := .effect, who := "broker or employee signing protest", what := "constitutes declaration of authorization to file protest", quote := "shall be considered a declaration by the" },
-        { kind := .duty, who := "customhouse broker", what := "have general power of attorney on Customs Form 5291", quote := "customhouse broker shall have, however, a" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.3», "b", some 3⟩, rules := [{ kind := .procedure, who := "corporation", what := "have authorized officer or employee sign corporate power of attorney", refs := [⟨UsLaw.Cfr.T19.«s141.37», "", none⟩], quote := "signed by a duly authorized officer or" },
-        { kind := .power, who := "Center director", what := "waive § 141.37 compliance if satisfied of officer authority", refs := [⟨UsLaw.Cfr.T19.«s141.37», "", none⟩], quote := "compliance with the requirements of § 141.37" },
-        { kind := .procedure, who := "partnership", what := "sign power by one member naming all members", quote := "signed by one member in the name" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.3», "c", some 4⟩, rules := [{ kind := .effect, who := "partnership power of attorney", what := "limited to maximum 2 years from receipt", amt := "2 years", quote := "limited to a period not to exceed" },
-        { kind := .effect, who := "non-partnership power of attorney", what := "may be granted for an unlimited period", quote := "All other powers of attorney may be" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.3», "d", some 5⟩, rules := [{ kind := .right, who := "principal", what := "revoke power of attorney at any time by written notice", quote := "subject to revocation at any time by" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s174_30 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s174.30»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s174.30», "a", some 0⟩, rules := [{ kind := .duty, who := "CBP", what := "mail notice of denial of protest to filing person", exc := ["accelerated disposition requested and no action within 30 days"], quote := "Notice of denial of a protest" },
-        { kind := .duty, who := "CBP", what := "include statement of reasons and right to civil action", quote := "notice shall include a statement of" },
-        { kind := .effect, who := "date appearing on notice", what := "be deemed date notice was mailed", refs := [⟨UsLaw.Usc.T19.«s1515», "a", some 0⟩], quote := "deemed the date on which such" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.30», "b", some 1⟩, rules := [{ kind := .permission, who := "importer of record or consignee", what := "give notice instructing denial notice be mailed to designated person", quote := "may give notice to CBP" },
-        { kind := .procedure, who := "importer of record or consignee", what := "file substitution notice in quadruplicate identifying protest number and receipt date", quote := "notice of substitution shall be filed" },
-        { kind := .duty, who := "CBP", what := "mail denial notice to substituted person", cond := ["substitution notice received prior to protest denial"], quote := "shall be mailed to the substituted" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.30», "c", some 2⟩, rules := [{ kind := .duty, who := "Center director", what := "note payment of liquidated duties on protest denial notice", cond := ["has actual knowledge of payment at denial"], quote := "Center director shall note on the" }] }],
+      { loc := ⟨UsLaw.Cfr.T19.«s181.48», "a", some 0⟩, rules := [{ kind := .effect, who := "named exporter", what := "considered exporter and entitled to manufacturing drawback", exc := ["manufacturer or producer reserves right"], quote := "shall be considered the exporter and entitled" },
+        { kind := .right, who := "manufacturer or producer", what := "claim and receive drawback upon showing consented reservation", cond := ["right reserved with exporter's knowledge and consent"], quote := "may claim drawback, and he shall receive" },
+        { kind := .permission, who := "Customs", what := "grant drawback to agent or designated person", quote := "Drawback also may be granted to the agent" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.48», "b", some 1⟩, rules := [{ kind := .right, who := "importer of record or actual owner or agent", what := "claim drawback on nonconforming goods", refs := [⟨UsLaw.Usc.T19.«s1313», "c", some 15⟩], quote := "Only the importer of record or the actual" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.48», "c", some 2⟩, rules := [{ kind := .right, who := "importer of record on consumption entry", what := "claim same condition drawback", exc := ["right waived in writing"], refs := [⟨UsLaw.Usc.T19.«s1313», "j/1", some 34⟩], quote := "entitled to claim same condition drawback under 19" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s174_31 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s174.31»,
+noncomputable def c_s181_49 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s181.49»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s174.31», "", none⟩, rules := [{ kind := .right, who := "person whose protest was denied", what := "contest denial by filing civil action in CIT", when := "within 180 days after triggering date", refs := [⟨UsLaw.Usc.T28.«s2632», "", none⟩, ⟨UsLaw.Cfr.T19.«s174.31», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s174.31», "b", some 1⟩, ⟨UsLaw.Cfr.T19.«s174.31», "c", some 2⟩], quote := "may contest the denial by filing" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.31», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.31», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s174.31», "c", some 2⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s174_32 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s174.32»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s174.32», "", none⟩, rules := [{ kind := .duty, who := "CBP", what := "publish protest review decision or make available for inspection", when := "within 90 calendar days after issuing", quote := "CBP will publish the decision in" }] }],
+      { loc := ⟨UsLaw.Cfr.T19.«s181.49», "", none⟩, rules := [{ kind := .duty, who := "exporter, importer, manufacturer, producer, or other recordkeeper", what := "retain manufacturing drawback records at least three years", when := "after payment of claims", refs := [⟨UsLaw.Cfr.T19.«s190.15», "", none⟩, ⟨UsLaw.Cfr.T19.«s191.15», "", none⟩], quote := "shall be retained for at least three years" },
+        { kind := .duty, who := "drawback certificate issuer", what := "keep records from issue through three years post-payment", when := "commencing on date certificate issued", quote := "shall keep records in support of that certificate" }] }],
     worded := [none] }
 
-noncomputable def c_s175_0 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s175.0»,
+noncomputable def c_s181_50 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s181.50»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s175.0», "", none⟩, rules := [{ kind := .purpose, who := "part 175", what := "set forth procedures for domestic interested party requests and petitions", quote := "This part sets forth the procedures" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T19.«s181.50», "a", some 0⟩, rules := [{ kind := .procedure, who := "Customs", what := "liquidate entry under section 181.44 or regular calculation", when := "claim completed and exportation and duties established", refs := [⟨UsLaw.Cfr.T19.«s181.44», "", none⟩], quote := "entry will be liquidated to determine the proper" },
+        { kind := .procedure, who := "Customs", what := "follow liquidation procedures in part 190 or 191", quote := "liquidation procedures of subpart H of part 190" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.50», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Customs", what := "liquidate claim before protest waiver or final import liquidation", refs := [⟨UsLaw.Usc.T19.«s1514», "", none⟩], quote := "drawback claim shall not be liquidated until" },
+        { kind := .prohibition, who := "Customs", what := "liquidate drawback claim within 3 years of entry", exc := ["goods covered by section 181.45"], refs := [⟨UsLaw.Cfr.T19.«s181.45», "", none⟩], quote := "shall not be liquidated for a period of" },
+        { kind := .power, who := "Customs", what := "adjust drawback claim after import entry liquidation becomes final", quote := "drawback claim may be adjusted pursuant to 19" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.50», "c", some 2⟩, rules := [{ kind := .procedure, who := "Customs", what := "apply accelerated drawback payment procedures", refs := [⟨UsLaw.Cfr.T19.«s190.92», "", none⟩, ⟨UsLaw.Cfr.T19.«s191.92», "", none⟩], quote := "Accelerated drawback payment procedures shall apply as" },
+        { kind := .duty, who := "drawback recipient", what := "repay accelerated duties if claim adversely affected thereafter", cond := ["NAFTA drawback claim is adversely affected thereafter"], quote := "shall repay the duties paid if a NAFTA" }] }],
+    worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s175_1 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s175.1»,
+noncomputable def c_s181_51 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s181.51»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s175.1», "", none⟩, rules := [{ kind := .procedure, who := "domestic interested party", what := "submit written request in triplicate to Commissioner of Customs", refs := [⟨UsLaw.Usc.T19.«s1516», "", none⟩], quote := "shall be submitted in triplicate to" }] }],
-    worded := [none] }
-
-noncomputable def c_s175_11 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s175.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s175.11», "a", some 0⟩, rules := [{ kind := .procedure, who := "domestic interested party", what := "submit petition under 19 U.S.C. 1516 to Commissioner in triplicate", refs := [⟨UsLaw.Usc.T19.«s1516», "", none⟩], quote := "shall be submitted to the Commissioner" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s175.11», "b", some 1⟩, rules := [{ kind := .permission, who := "domestic interested party", what := "file petition directly or through authorized attorneys or agents", quote := "Petitions may be filed by the" },
-        { kind := .duty, who := "petitioner", what := "have corporate officer or partner sign petition", cond := ["filed by corporation or partnership"], quote := "petition filed by a corporation shall" }] }],
+      { loc := ⟨UsLaw.Cfr.T19.«s181.51», "a", some 0⟩, rules := [{ kind := .duty, who := "drawback claimant", what := "certify no earlier payment received on same entry", quote := "drawback claimant shall certify to Customs that" },
+        { kind := .duty, who := "drawback claimant", what := "repay amount paid on second claim", cond := ["earlier payment was made"], quote := "claimant shall repay any amount paid on the" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.51», "b", some 1⟩, rules := [{ kind := .duty, who := "drawback claimant", what := "submit statement regarding Certificate of Origin", when := "within 30 days after filing claim", refs := [⟨UsLaw.Cfr.T19.«s181.11», "a", some 0⟩], quote := "submit to Customs a written statement as" },
+        { kind := .duty, who := "drawback claimant", what := "disclose subsequent preparation or knowledge of Certificate of Origin", when := "within 30 days after learning thereof", quote := "within 30 calendar days thereafter, disclose that" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s175_12 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s175.12»,
+noncomputable def c_s181_52 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s181.52»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s175.12», "", none⟩, rules := [{ kind := .duty, who := "petitioner", what := "itemize petition and include required name, similarity statement, and statutory details", refs := [⟨UsLaw.Usc.T19.«s1516», "", none⟩, ⟨UsLaw.Cfr.T19.«s175.12», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s175.12», "b", some 1⟩, ⟨UsLaw.Cfr.T19.«s175.12», "c", some 2⟩], quote := "petition shall be itemized as to" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s175.12», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s175.12», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s175.12», "c", some 2⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s175_2 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s175.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s175.2», "", none⟩, rules := [{ kind := .duty, who := "person requesting information", what := "include name, business place, merchandise designation, and similarity showing", refs := [⟨UsLaw.Cfr.T19.«s175.2», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s175.2», "b", some 1⟩, ⟨UsLaw.Cfr.T19.«s175.2», "c", some 2⟩], quote := "request for information shall contain" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s175.2», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s175.2», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s175.2», "c", some 2⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s175_21 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s175.21»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s175.21», "a", some 0⟩, rules := [{ kind := .duty, who := "Commissioner of Customs", what := "publish notice of filed petition inviting written submissions", scope := "Federal Register", quote := "notice shall be published in the" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s175.21», "b", some 1⟩, rules := [{ kind := .duty, who := "CBP", what := "make domestic interested party petition available for inspection", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "will be made available for inspection" },
-        { kind := .prohibition, who := "petitioner or interested party", what := "inspect importer of record documents exempted by 5 U.S.C. 552(b)(4)", refs := [⟨UsLaw.Usc.T5.«s552», "b/4", some 127⟩], quote := "neither a petitioner nor other interested" },
-        { kind := .prohibition, who := "CBP", what := "delete identifying data from section 516 petitions", refs := [⟨UsLaw.Usc.T19.«s1516», "", none⟩], quote := "Identifying data is not to be" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s175_22 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s175.22»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s175.22», "a", some 0⟩, rules := [{ kind := .duty, who := "Commissioner of Customs", what := "inform petitioner and publish proper value, classification, or rate", cond := ["value, classification, or rate found incorrect"], quote := "Commissioner of Customs shall so inform" },
-        { kind := .duty, who := "CBP", what := "appraise, classify, or assess merchandise in accordance with published decision", when := "entered or withdrawn >30 days after publication", quote := "shall be appraised, classified, or assessed" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s175.22», "b", some 1⟩, rules := [{ kind := .duty, who := "Commissioner of Customs", what := "notify petitioner of decision without publishing", cond := ["value, classification, or rate found correct"], quote := "Commissioner of Customs shall so notify" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s175_23 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s175.23»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s175.23», "", none⟩, rules := [{ kind := .permission, who := "petitioner", what := "file notice desiring to contest decision within 30 days", cond := ["dissatisfied with decision that rate is correct"], refs := [⟨UsLaw.Usc.T19.«s1516», "", none⟩], quote := "may file with the Commissioner of" },
-        { kind := .duty, who := "petitioner", what := "designate import ports where protest is desired in contest notice", quote := "notice shall designate the port or" }] }],
+      { loc := ⟨UsLaw.Cfr.T19.«s181.52», "", none⟩, rules := [{ kind := .duty, who := "appropriate Customs officer", what := "reliquidate claim and obtain refund of excess drawback", cond := ["post-importation refund allowed under NAFTA Article 502(3)"], refs := [⟨UsLaw.Cfr.T19.«s181.44», "", none⟩], quote := "shall reliquidate the drawback claim and obtain" }] }],
     worded := [none] }
 
-noncomputable def c_s175_24 : Coverage :=
-  { sec := UsLaw.Cfr.T19.«s175.24»,
+noncomputable def c_s181_53 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s181.53»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s175.24», "", none⟩, rules := [{ kind := .duty, who := "Commissioner of Customs", what := "publish notice of decision and petitioner's desire to contest", scope := "Federal Register and weekly Customs Bulletin", quote := "Commissioner of Customs shall cause to" }] }],
+      { loc := ⟨UsLaw.Cfr.T19.«s181.53», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.53», "a/1/i", some 2⟩, rules := [{ kind := .definition, who := "Date of exportation", what := "date of importation into Canada or Mexico", quote := "“Date of exportation” means the date" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.53», "a/1/ii", some 3⟩, rules := [{ kind := .definition, who := "Duty-deferral program", what := "measure postponing duty payment upon arrival in US until exported or transferred", quote := "“duty-deferral program” means any measure" },
+        { kind := .effect, who := "required documentation", what := "constitute entry or withdrawal for consumption and subject good to assessed duty", cond := ["good imported under duty-deferral program", "withdrawn for export to Canada or Mexico", "good subject to NAFTA drawback", "good not described in § 181.45"], refs := [⟨UsLaw.Usc.T19.«s3333», "", none⟩, ⟨UsLaw.Cfr.T19.«s181.45», "", none⟩, ⟨UsLaw.Cfr.T19.«s181.53», "b/4/i", some 29⟩], quote := "shall, for purposes of this chapter," },
+        { kind := .effect, who := "required documentation", what := "constitute entry or withdrawal for consumption and subject good to assessed duty", cond := ["good imported under duty-deferral program", "withdrawn and entered into Canadian or Mexican duty-deferral program", "good subject to NAFTA drawback", "good not described in § 181.45"], refs := [⟨UsLaw.Usc.T19.«s3333», "", none⟩, ⟨UsLaw.Cfr.T19.«s181.45», "", none⟩, ⟨UsLaw.Cfr.T19.«s181.53», "b/4/i", some 29⟩], quote := "shall, for purposes of this chapter," },
+        { kind := .effect, who := "duty assessment", what := "include specified duties and fees without refund, waiver, reduction, or drawback", refs := [⟨UsLaw.Cfr.T19.«s181.42», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s181.42», "b", some 1⟩, ⟨UsLaw.Cfr.T19.«s181.42», "c", some 2⟩, ⟨UsLaw.Cfr.T19.«s24.23», "", none⟩], quote := "Any assessment of duty under this" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.53», "a/2/ii", some 9⟩, rules := [{ kind := .procedure, who := "Customs", what := "apply § 142.4 reading release from custody as exportation to Canada or Mexico", refs := [⟨UsLaw.Cfr.T19.«s142.4», "", none⟩], quote := "provisions of § 142.4 of this" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.53», "a/2/iii/A/1", some 12⟩, rules := [{ kind := .duty, who := "person with right to withdraw goods", what := "file documentation on withdrawal from warehouse", quote := "the person who has the right" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.53», "a/2/iii/A/2", some 13⟩, rules := [{ kind := .duty, who := "TIB importer", what := "file documentation for temporary importation under bond", exc := ["§ 10.31(h) applies"], refs := [⟨UsLaw.Cfr.T19.«s10.31», "h", some 13⟩], quote := "the TIB importer whether or not" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.53», "a/2/iii/A/3", some 14⟩, rules := [{ kind := .duty, who := "person with right to make entry", what := "file documentation on withdrawal from foreign trade zone", quote := "the person who has the right" },
+        { kind := .duty, who := "zone operator", what := "pay any duty due", cond := ["zone operator permits removal and person fails to comply with regulations"], refs := [⟨UsLaw.Cfr.T19.«s146.67», "", none⟩, ⟨UsLaw.Cfr.T19.«s146.68», "", none⟩], quote := "zone operator shall be responsible for" },
+        { kind := .duty, who := "required person", what := "file Customs Form 7501 or electronic equivalent", when := "within 10 working days after exportation or entry into program", quote := "person required to file shall file" },
+        { kind := .duty, who := "required person", what := "deposit estimated duty with Customs", when := "60 calendar days after exportation", refs := [⟨UsLaw.Cfr.T19.«s181.53», "b/4/i", some 29⟩], quote := "estimated to be due under paragraph" },
+        { kind := .duty, who := "required person", what := "deposit estimated duty without waiver or reduction with Customs", when := "60 calendar days after entry into program", refs := [⟨UsLaw.Cfr.T19.«s181.53», "b/4/i", some 29⟩], quote := "shall be deposited with Customs 60" },
+        { kind := .duty, who := "Customs", what := "waive or reduce duties paid or owed in accordance with paragraph (b)", cond := ["claim filed within 60-day timeframe with required evidence"], exc := ["duties and fees under §§ 181.42(a)-(c) or § 24.23"], refs := [⟨UsLaw.Cfr.T19.«s181.42», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s181.42», "b", some 1⟩, ⟨UsLaw.Cfr.T19.«s181.42», "c", some 2⟩, ⟨UsLaw.Cfr.T19.«s24.23», "", none⟩, ⟨UsLaw.Cfr.T19.«s181.47», "c", some 29⟩, ⟨UsLaw.Cfr.T19.«s181.53», "b/4/i", some 29⟩], quote := "Customs shall waive or reduce the" },
+        { kind := .procedure, who := "claimant", what := "make claim on Form 7501 with specified details and deposit reduced duties", quote := "claim for a waiver or reduction" },
+        { kind := .permission, who := "person who filed Form 7501", what := "file claim for drawback", cond := ["goods withdrawn from Canadian or Mexican program within 5 years of original US import"], refs := [⟨UsLaw.Cfr.T19.«s181.44», "", none⟩], quote := "may file a claim for drawback" },
+        { kind := .duty, who := "Customs", what := "determine final duties due and post bulletin notice of liquidation", cond := ["no claim for waiver or reduction filed"], refs := [⟨UsLaw.Cfr.T19.«s159.9», "", none⟩], quote := "Customs shall determine the final duties" },
+        { kind := .effect, who := "entry", what := "deemed liquidated by operation of law in amount asserted", cond := ["no claim filed", "Customs fails to liquidate or extend within 1 year"], when := "upon expiration of 1-year period", quote := "entry shall be deemed liquidated by" },
+        { kind := .procedure, who := "protestant", what := "file protest within 90 days from date of posting notice of liquidation", refs := [⟨UsLaw.Usc.T19.«s1514», "", none⟩], quote := "protest under section 514, Tariff Act" },
+        { kind := .effect, who := "liquidation of entry", what := "extended for period not to exceed 3 years from filing date", cond := ["claim for waiver or reduction of duties filed"], quote := "extension of liquidation of the entry" },
+        { kind := .duty, who := "Customs", what := "liquidate entry and post bulletin notice before close of extension period", cond := ["claim for waiver or reduction of duties filed"], refs := [⟨UsLaw.Cfr.T19.«s159.9», "", none⟩], quote := "Before the close of the extension" },
+        { kind := .effect, who := "entry", what := "deemed liquidated by operation of law in amount asserted", cond := ["claim filed", "Customs fails to liquidate within 4 years from entry date"], when := "upon expiration of 4-year period", quote := "entry shall be deemed liquidated by" },
+        { kind := .procedure, who := "protestant", what := "file protest within 90 days from date of posting notice of liquidation", refs := [⟨UsLaw.Usc.T19.«s1514», "", none⟩], quote := "protest under section 514, Tariff Act" },
+        { kind := .duty, who := "importer", what := "pay duty assessed on manipulated good upon withdrawal within 60 calendar days", refs := [⟨UsLaw.Usc.T19.«s1562», "", none⟩], quote := "duty shall be assessed on the" },
+        { kind := .duty, who := "importer", what := "pay duty assessed on materials at time of importation within 60 calendar days", refs := [⟨UsLaw.Usc.T19.«s1311», "", none⟩], quote := "duty shall be assessed on the" },
+        { kind := .duty, who := "importer", what := "pay duty assessed on imported materials within 60 calendar days", refs := [⟨UsLaw.Usc.T19.«s1312», "", none⟩], quote := "duty shall be assessed on the" },
+        { kind := .duty, who := "importer", what := "pay duty assessed under paragraph (b)(4)(i) or (ii) within 60 calendar days", refs := [⟨UsLaw.Usc.T19.«s81c», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s181.53», "b/4/i", some 29⟩, ⟨UsLaw.Cfr.T19.«s181.53», "b/4/ii", some 30⟩], quote := "duty assessed, as calculated under paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.53», "b/4/i", some 29⟩, rules := [{ kind := .effect, who := "nonprivileged foreign status good", what := "duty assessed in condition, quantity, and weight at time of exportation", quote := "duty is assessed on the good" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.53», "b/4/ii", some 30⟩, rules := [{ kind := .effect, who := "privileged foreign status good", what := "duty assessed in condition, quantity, and weight at time privileged status granted", quote := "duty is assessed on the good" },
+        { kind := .duty, who := "importer", what := "pay duty assessed on TIB good on condition at importation within 60 calendar days", exc := ["good imported from Canada or Mexico for repair or alteration"], quote := "duty shall be assessed on the" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.53», "c", some 32⟩, rules := [{ kind := .duty, who := "claimant", what := "maintain required valuation and exportation records and evidence of customs duties paid", refs := [⟨UsLaw.Cfr.T19.«s181.47», "c", some 29⟩], quote := "that person shall maintain records concerning" },
+        { kind := .penalty, who := "claimant", what := "denial of claim for waiver or reduction of duty", cond := ["claimant fails to maintain adequate records"], quote := "Failure to maintain adequate records will" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.53», "d", some 33⟩, rules := [{ kind := .penalty, who := "required person or FTZ operator", what := "liability for full duties assessed without waiver or reduction", cond := ["failure to file proper claim within 60-day period"], quote := "will be liable for payment of" },
+        { kind := .power, who := "Customs", what := "reliquidate entry pursuant to 19 U.S.C. 1508(b)(2)(B)(iii) after final liquidation", cond := ["claim for refund allowed by Canadian or Mexican customs administration"], quote := "Customs may reliquidate the entry" }] }],
+    worded := [some 0, some 2, some 3, some 9, some 12, some 13, some 14, some 29, some 30, some 32, some 33] }
+
+noncomputable def c_s181_54 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s181.54»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s181.54», "", none⟩, rules := [{ kind := .effect, who := "claim for drawback, waiver or reduction of duties", what := "subject to verification deemed necessary by Customs", quote := "shall be subject to such verification" }] }],
     worded := [none] }
 
-noncomputable def all : List Coverage := [c_s163_12, c_s163_13, c_s163_2, c_s163_3, c_s163_4, c_s163_5, c_s163_6, c_s163_7, c_s163_8, c_s163_9, c_s165_0, c_s165_1, c_s165_11, c_s165_12, c_s165_13, c_s165_14, c_s165_15, c_s165_16, c_s165_2, c_s165_21, c_s165_22, c_s165_23, c_s165_24, c_s165_25, c_s165_26, c_s165_27, c_s165_28, c_s165_3, c_s165_4, c_s165_41, c_s165_42, c_s165_43, c_s165_44, c_s165_45, c_s165_46, c_s165_47, c_s165_5, c_s165_6, c_s165_7, c_s171_0, c_s171_1, c_s171_11, c_s171_12, c_s171_13, c_s171_14, c_s171_2, c_s171_21, c_s171_22, c_s171_23, c_s171_24, c_s171_3, c_s171_31, c_s171_32, c_s171_41, c_s171_42, c_s171_43, c_s171_44, c_s171_51, c_s171_52, c_s171_53, c_s171_54, c_s171_55, c_s171_61, c_s171_62, c_s171_64, c_s172_0, c_s172_1, c_s172_11, c_s172_12, c_s172_13, c_s172_14, c_s172_2, c_s172_21, c_s172_22, c_s172_3, c_s172_31, c_s172_32, c_s172_33, c_s172_4, c_s172_41, c_s172_42, c_s172_43, c_s173_0, c_s173_1, c_s173_2, c_s173_3, c_s173_4, c_s173_4a, c_s173_5, c_s174_0, c_s174_1, c_s174_11, c_s174_12, c_s174_13, c_s174_14, c_s174_15, c_s174_16, c_s174_2, c_s174_21, c_s174_22, c_s174_23, c_s174_24, c_s174_25, c_s174_26, c_s174_27, c_s174_28, c_s174_29, c_s174_3, c_s174_30, c_s174_31, c_s174_32, c_s175_0, c_s175_1, c_s175_11, c_s175_12, c_s175_2, c_s175_21, c_s175_22, c_s175_23, c_s175_24]
+noncomputable def c_s181_61 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s181.61»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s181.61», "", none⟩, rules := [{ kind := .purpose, who := "subpart", what := "set rules for duty-free commercial samples and re-entry after repair or alteration", quote := "This subpart sets forth the rules" }] }],
+    worded := [none] }
+
+noncomputable def c_s181_62 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s181.62»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s181.62», "a", some 0⟩, rules := [{ kind := .definition, who := "commercial samples of negligible value", what := "commercial samples valued at not over US$1 or unsuitable for sale or non-sample use", amt := "not more than US$1", quote := "“commercial samples of negligible value” means" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.62», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.62», "b/1", some 2⟩, rules := [{ kind := .effect, who := "commercial samples of negligible value", what := "qualify for duty-free entry under subheading 9811.00.60, HTSUS", cond := ["imported solely to solicit orders for foreign goods"], refs := [⟨UsLaw.Cfr.T19.«s181.62», "b/2", some 3⟩], quote := "qualify for duty-free entry under" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.62», "b/2", some 3⟩, rules := [{ kind := .effect, who := "commercial samples of negligible value", what := "qualify for duty-free entry under subheading 9811.00.60, HTSUS", cond := ["properly marked, torn, perforated, or treated prior to arrival"], when := "valued over US$1", amt := "over US$1", refs := [⟨UsLaw.Cfr.T19.«s181.62», "b/1", some 2⟩], quote := "If valued over US$1, the" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s181_64 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s181.64»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s181.64», "a", some 0⟩, rules := [{ kind := .effect, who := "goods returned after Mexican repair or alteration", what := "eligible for duty-free treatment", cond := ["requirements of section are met"], refs := [⟨UsLaw.Cfr.T19.«s181.64», "c", some 2⟩], quote := "are eligible for duty-free treatment" },
+        { kind := .effect, who := "goods returned after Canadian warranty repair or alteration", what := "eligible for duty-free treatment", cond := ["requirements of section are met"], refs := [⟨UsLaw.Cfr.T19.«s181.64», "c", some 2⟩], quote := "are eligible for duty-free treatment, provided" },
+        { kind := .effect, who := "goods returned after Canadian non-warranty repair or alteration", what := "subject to duty upon value of repairs", cond := ["requirements of section are met"], refs := [⟨UsLaw.Cfr.T19.«s10.301», "", none⟩, ⟨UsLaw.Cfr.T19.«s181.64», "c", some 2⟩], quote := "subject to duty upon the value" },
+        { kind := .definition, who := "repairs or alterations", what := "restoration, addition, renovation, redyeing, cleaning, resterilizing, or non-transforming treatment", quote := "“repairs or alterations” means restoration, addition" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.64», "b", some 1⟩, rules := [{ kind := .exemption, who := "goods incomplete when exported from United States", what := "duty-free or reduced-duty treatment does not apply", cond := ["processing in Canada or Mexico is standard finished manufacturing"], refs := [⟨UsLaw.Cfr.T19.«s181.64», "a", some 0⟩], quote := "shall not apply to goods which" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.64», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.64», "c/1/i", some 4⟩, rules := [{ kind := .duty, who := "person entering returned repaired or altered goods", what := "file declaration from person who performed repairs or alterations", exc := ["submission waived under paragraph (c)(3)"], refs := [⟨UsLaw.Cfr.T19.«s181.64», "c/1/ii", some 5⟩], quote := "A declaration from the person who" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.64», "c/1/ii", some 5⟩, rules := [{ kind := .duty, who := "person entering returned repaired or altered goods", what := "file declaration by owner, importer, consignee, or knowledgeable agent", exc := ["submission waived under paragraph (c)(3)"], refs := [⟨UsLaw.Cfr.T19.«s181.64», "c/1/ii", some 5⟩], quote := "A declaration by the owner, importer" },
+        { kind := .power, who := "Center director", what := "require additional documentation proving actual exportation of goods", quote := "Center director may require such additional" },
+        { kind := .power, who := "Center director", what := "waive submission of declarations required under paragraph (c)(1)", cond := ["satisfied requirements of section are met"], refs := [⟨UsLaw.Cfr.T19.«s181.64», "c/1/i", some 4⟩, ⟨UsLaw.Cfr.T19.«s181.64», "c/1/ii", some 5⟩], quote := "he may waive submission of the" },
+        { kind := .duty, who := "Center director", what := "require deposit of estimated duties on non-warranty Canadian repairs", cond := ["goods returned after repair in Canada other than warranty"], quote := "Center director shall require a deposit" }] }],
+    worded := [some 0, some 1, some 2, some 4, some 5] }
+
+noncomputable def c_s181_71 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s181.71»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s181.71», "", none⟩, rules := [{ kind := .prohibition, who := "Customs", what := "deny preferential treatment or post-importation refund claim", exc := ["origin verification results in negative origin determination", "Certificate of Origin missing or uncorrected", "pattern of conduct under § 181.76(c)"], refs := [⟨UsLaw.Cfr.T19.«s181.22», "b", some 1⟩, ⟨UsLaw.Cfr.T19.«s181.22», "c", some 9⟩, ⟨UsLaw.Cfr.T19.«s181.23», "", none⟩, ⟨UsLaw.Cfr.T19.«s181.72», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s181.76», "c", some 6⟩], quote := "Customs shall deny preferential tariff treatment" }] }],
+    worded := [none] }
+
+noncomputable def c_s181_72 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s181.72»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s181.72», "a", some 0⟩, rules := [{ kind := .power, who := "Customs", what := "initiate verification whether imported good qualifies as originating", exc := ["prohibited during net cost calculation under paragraph (e)(1)"], refs := [⟨UsLaw.Cfr.T19.«s181.72», "d/2/ii", some 23⟩], quote := "Customs may initiate a verification" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.72», "a/1", some 1⟩, rules := [{ kind := .permission, who := "Customs", what := "verify origin of material used in production of good", refs := [⟨UsLaw.Cfr.T19.«s181.72», "", none⟩], quote := "May also involve a verification" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.72», "a/2", some 2⟩, rules := [{ kind := .permission, who := "Customs", what := "verify applicable duty rate or determine qualifying good status", quote := "May include verification of the applicable" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.72», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.72», "a/3/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.72», "a/3/i/A", some 5⟩, rules := [{ kind := .permission, who := "Customs", what := "send verification letter by certified or receipt-confirming method", quote := "By certified or registered mail, or" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.72», "a/3/i/B", some 6⟩, rules := [{ kind := .permission, who := "Customs", what := "send verification letter by other method without proof of receipt", quote := "By any other method, regardless of" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.72», "a/3/ii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.72», "a/3/ii/A", some 8⟩, rules := [{ kind := .permission, who := "Customs", what := "send written questionnaire by certified or receipt-confirming method", quote := "May be sent by certified or" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.72», "a/3/ii/B", some 9⟩, rules := [{ kind := .permission, who := "Customs", what := "send written questionnaire by other method without proof of receipt", quote := "May be sent by any other" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.72», "a/3/ii/C", some 10⟩, rules := [{ kind := .permission, who := "Canadian or Mexican exporter or producer", what := "complete questionnaire in English or in home country language", quote := "May be completed by the Canadian" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.72», "a/3/iii", some 11⟩, rules := [{ kind := .permission, who := "Customs", what := "visit exporter or producer premises to review records and facilities", refs := [⟨UsLaw.Cfr.T19.«s181.12», "", none⟩], quote := "Visits to the premises of an" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.72», "a/3/iv", some 12⟩, rules := [{ kind := .effect, who := "information obtained by other method", what := "may form basis for negative origin determination", cond := ["information is in writing and signed by exporter or producer"], refs := [⟨UsLaw.Cfr.T19.«s181.75», "b", some 4⟩], quote := "may form a basis for a" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.72», "b", some 13⟩, rules := [{ kind := .duty, who := "Customs", what := "apply Generally Accepted Accounting Principles of producing or exporting country", when := "conducting origin verification where GAAP relevant", quote := "Customs will apply and accept the" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.72», "c", some 14⟩, rules := [{ kind := .effect, who := "inquiries or requests to importer", what := "requested info from foreign producer provided voluntarily only", quote := "such information shall be requested by" },
+        { kind := .effect, who := "importer failure or refusal to provide information", what := "does not constitute ground for denying preferential tariff treatment", quote := "shall not constitute a ground for" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.72», "d", some 15⟩, rules := [{ kind := .duty, who := "Customs", what := "send follow-up verification letter or questionnaire to exporter or producer", cond := ["exporter or producer fails to respond within 30 days"], when := "within 30 days or longer period specified", refs := [⟨UsLaw.Cfr.T19.«s181.72», "a/3/i", some 4⟩, ⟨UsLaw.Cfr.T19.«s181.72», "a/3/ii", some 7⟩], quote := "Customs shall send a follow-up verification" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.72», "d/1/i", some 17⟩, rules := [{ kind := .permission, who := "Customs", what := "include written determination in follow-up letter or questionnaire", exc := ["verification letter only involved material origin to material producer"], refs := [⟨UsLaw.Cfr.T19.«s181.75», "", none⟩], quote := "may include the written determination referred" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.72», "d/1/ii", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.72», "d/1/ii/A", some 19⟩, rules := [{ kind := .duty, who := "Customs", what := "send follow-up letter by certified or receipt-confirming method", cond := ["requested by customs administration of Canada or Mexico"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.72», "d/1/ii/B", some 20⟩, rules := [{ kind := .power, who := "Customs", what := "consider material non-originating if producer fails to respond", cond := ["producer of material fails to respond to follow-up"], quote := "Customs may consider the material to" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.72», "d/2/ii", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.72», "d/2/ii/A", some 24⟩, rules := [{ kind := .power, who := "Customs", what := "consider good non-originating and deny preferential tariff treatment", cond := ["written determination included and exporter or producer fails to respond"], refs := [⟨UsLaw.Cfr.T19.«s181.72», "d/1/i", some 17⟩], quote := "Customs may consider the good to" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.72», "d/2/ii/A/1", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.72», "d/2/ii/A/2", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.72», "d/2/ii/B", some 27⟩, rules := [{ kind := .power, who := "Customs", what := "consider good non-originating and deny preferential tariff treatment", cond := ["no written determination included and exporter/producer fails to respond"], refs := [⟨UsLaw.Cfr.T19.«s181.75», "", none⟩, ⟨UsLaw.Cfr.T19.«s181.76», "", none⟩], quote := "Provided that the procedures set forth" },
+        { kind := .prohibition, who := "Customs", what := "conduct verification of regional value content under net cost method", when := "during time period over which net cost is calculated", refs := [⟨UsLaw.Cfr.T19.«s181.72», "a", some 0⟩], quote := "Customs may not, during the time" },
+        { kind := .power, who := "Customs", what := "request written cost submission from motor vehicle producer", cond := ["producer elects to average regional value content over fiscal year"], refs := [⟨UsLaw.Cfr.T19.«s181.72», "a/3/i", some 4⟩], quote := "Customs may request, in writing, that" },
+        { kind := .duty, who := "motor vehicle producer", what := "submit requested cost submission to Customs", when := "within 180 days post-fiscal year or 60 days post-request", quote := "cost submission shall be submitted to" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.72», "d/2/ii/B/1", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.72», "d/2/ii/B/2", some 29⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 17, some 18, some 19, some 20, some 23, some 24, some 25, some 26, some 27, some 28, some 29] }
+
+noncomputable def c_s181_73 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s181.73»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s181.73», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.73», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Customs", what := "deliver written notice of verification visit by receipt-confirming method", refs := [⟨UsLaw.Cfr.T19.«s181.72», "a/3/iii", some 11⟩], quote := "Customs shall give written notification of" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.73», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Customs", what := "deliver written notice to customs administration of host country", quote := "To the customs administration of the" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.73», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Customs", what := "deliver written notice to embassy of host country", cond := ["requested by country in which visit is to occur"], quote := "to the embassy of that country" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.73», "b", some 4⟩, rules := [{ kind := .duty, who := "Customs", what := "include required details and consent request in visit notification", refs := [⟨UsLaw.Cfr.T19.«s181.73», "a", some 0⟩], quote := "notification referred to in paragraph (a)" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.73», "b/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.73», "b/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.73», "b/3", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.73», "b/4", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.73», "b/5", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.73», "b/6", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.73», "b/7", some 11⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s181_74 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s181.74»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s181.74», "a", some 0⟩, rules := [{ kind := .duty, who := "CBP", what := "obtain written consent of foreign exporter or producer before visit", refs := [⟨UsLaw.Cfr.T19.«s181.72», "a/3/iii", some 11⟩], quote := "CBP shall obtain the written consent" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.74», "b", some 1⟩, rules := [{ kind := .procedure, who := "foreign exporter or producer", what := "deliver written consent by reliable receipt method to notifying officer", refs := [⟨UsLaw.Cfr.T19.«s181.73», "", none⟩, ⟨UsLaw.Cfr.T19.«s181.74», "a", some 0⟩], quote := "written consent provided for in paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.74», "c", some 2⟩, rules := [{ kind := .power, who := "CBP", what := "deny preferential treatment or treat material as non-originating", cond := ["written consent not given within 30 days of notification"], refs := [⟨UsLaw.Cfr.T19.«s181.73», "", none⟩, ⟨UsLaw.Cfr.T19.«s181.74», "d", some 3⟩], quote := "CBP may deny preferential tariff treatment" },
+        { kind := .effect, who := "failure to maintain or provide records or cooperate during visit", what := "means verification visit never took place", quote := "failure on the part of the" },
+        { kind := .power, who := "CBP", what := "deny preferential treatment solely for GAAP failure", cond := ["producer fails to conform records within 60 days after notice"], quote := "CBP may deny preferential tariff treatment on" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.74», "d", some 3⟩, rules := [{ kind := .power, who := "Canadian or Mexican customs administration", what := "postpone proposed verification visit for up to 60 days", when := "within 15 calendar days of receiving notification", refs := [⟨UsLaw.Cfr.T19.«s181.73», "", none⟩], quote := "administration may, within 15 calendar days" },
+        { kind := .prohibition, who := "CBP", what := "deny preferential treatment or treat material non-originating solely on postponement", refs := [⟨UsLaw.Cfr.T19.«s181.74», "c", some 2⟩], quote := "shall not otherwise by itself constitute" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.74», "d/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.74», "d/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.74», "e", some 6⟩, rules := [{ kind := .duty, who := "Canadian or Mexican customs administration", what := "send visit notification to specified CBP Office of International Trade", quote := "notification shall be sent to U.S." },
+        { kind := .power, who := "CBP", what := "postpone proposed foreign verification visit in United States", when := "within 15 calendar days of receiving notification", amt := "up to 60 calendar days", quote := "CBP may, within 15 calendar days" },
+        { kind := .right, who := "U.S. exporter or producer", what := "designate two passive observers to be present during visit", quote := "allowed to designate two observers to" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.74», "e/3/i", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.74», "e/3/ii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.74», "e/3/iii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.74», "e/3/iv", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.74», "e/3/v", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.74», "e/3/vi", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.74», "e/3/vii", some 16⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s181_75 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s181.75»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s181.75», "a", some 0⟩, rules := [{ kind := .duty, who := "Customs", what := "provide written origin determination to exporter or producer", exc := ["pattern of conduct under § 181.76(c)"], when := "prior to denying preferential tariff treatment", refs := [⟨UsLaw.Cfr.T19.«s181.76», "c", some 6⟩, ⟨UsLaw.Cfr.T19.«s181.72», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s181.75», "b", some 4⟩, ⟨UsLaw.Cfr.T19.«s181.75», "a/1", some 1⟩, ⟨UsLaw.Cfr.T19.«s181.75», "a/2", some 2⟩, ⟨UsLaw.Cfr.T19.«s181.75», "a/3", some 3⟩], quote := "Customs shall provide the exporter or producer" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.75», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Customs", what := "include description of good and export/import document identifiers", refs := [⟨UsLaw.Cfr.T19.«s181.75», "a", some 0⟩], quote := "A description of the good that was" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.75», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Customs", what := "include statement of findings of fact", exc := ["negative determination lacking facts from failure to respond"], refs := [⟨UsLaw.Cfr.T19.«s181.131», "", none⟩, ⟨UsLaw.Cfr.T19.«s181.72», "", none⟩, ⟨UsLaw.Cfr.T19.«s181.75», "a", some 0⟩], quote := "a statement setting forth the findings" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.75», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Customs", what := "include legal basis referencing General Note 12 and appendix", refs := [⟨UsLaw.Cfr.T19.«s181.75», "a", some 0⟩], quote := "the legal basis for the determination." }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.75», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.75», "b/1", some 5⟩, rules := [{ kind := .duty, who := "Customs", what := "send negative determination by certified, registered, or receipt-confirmed method", cond := ["requested by Canadian or Mexican customs administration"], refs := [⟨UsLaw.Cfr.T19.«s181.75», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s181.72», "a", some 0⟩], quote := "Shall be sent by certified or registered" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.75», "b/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.75», "b/2/i", some 7⟩, rules := [{ kind := .duty, who := "Customs", what := "include notice of intent to deny preferential treatment", refs := [⟨UsLaw.Cfr.T19.«s181.75», "b", some 4⟩], quote := "A notice of intent to deny preferential" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.75», "b/2/ii", some 8⟩, rules := [{ kind := .duty, who := "Customs", what := "include specific date after which preferential treatment is denied", refs := [⟨UsLaw.Cfr.T19.«s181.75», "b", some 4⟩], quote := "The specific date after which preferential tariff" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.75», "b/2/iii", some 9⟩, rules := [{ kind := .duty, who := "Customs", what := "include period for exporter or producer comments", refs := [⟨UsLaw.Cfr.T19.«s181.75», "b", some 4⟩], quote := "The period, established in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.75», "b/2/iv", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.75», "b/2/iv/A", some 11⟩, rules := [{ kind := .duty, who := "Customs", what := "advise right to protest within 90 days of liquidation notice", refs := [⟨UsLaw.Usc.T19.«s1514», "", none⟩, ⟨UsLaw.Cfr.T19.«s181.75», "b/2/iv", some 10⟩], quote := "Within 90 days after notice of" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.75», "b/2/iv/B", some 12⟩, rules := [{ kind := .duty, who := "Customs", what := "advise right to protest within 90 days of determination issuance", cond := ["negative determination does not result in liquidation"], refs := [⟨UsLaw.Usc.T19.«s1514», "", none⟩, ⟨UsLaw.Cfr.T19.«s181.75», "b/2/iv", some 10⟩], quote := "within 90 days after the date" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s181_76 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s181.76»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s181.76», "a", some 0⟩, rules := [{ kind := .permission, who := "Customs", what := "apply origin determination upon issuance under § 181.75", exc := ["otherwise provided in this section"], refs := [⟨UsLaw.Cfr.T19.«s181.75», "", none⟩], quote := "an origin determination may be applied" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.76», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.76», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.76», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "Customs", what := "deny preferential treatment no earlier than 30 days after confirmed receipt", cond := ["request under § 181.75(b)(1) was made"], refs := [⟨UsLaw.Cfr.T19.«s181.75», "b", some 4⟩, ⟨UsLaw.Cfr.T19.«s181.75», "b/1", some 5⟩], quote := "no earlier than 30 calendar days" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.76», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "Customs", what := "deny preferential treatment no earlier than 30 days after sending determination", cond := ["no request under § 181.75(b)(1) was made"], refs := [⟨UsLaw.Cfr.T19.«s181.75», "b", some 4⟩, ⟨UsLaw.Cfr.T19.«s181.75», "b/1", some 5⟩], quote := "The written determination is sent by Customs" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.76», "b/2", some 5⟩, rules := [{ kind := .duty, who := "Customs", what := "consider exporter or producer comments or information before denying preferential treatment", refs := [⟨UsLaw.Cfr.T19.«s181.76», "b/1", some 2⟩], quote := "Customs shall take into account any comments" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.76», "c", some 6⟩, rules := [{ kind := .permission, who := "Customs", what := "deny subsequent preferential tariff treatment claims on identical goods | until: compliance established with originating rules", cond := ["multiple verifications show pattern of conduct", "advance written notice given"], refs := [⟨UsLaw.Cfr.T19.«s181.72», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s181.75», "", none⟩], quote := "Customs may deny subsequent claims for preferential" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.76», "d", some 7⟩, rules := [{ kind := .effect, who := "determination", what := "does not become effective until written notification provided to importer and certifier", cond := ["originating failure based on differing material tariff classification or value"], refs := [⟨UsLaw.Cfr.T19.«s181.72», "a", some 0⟩], quote := "determination shall not become effective until Customs" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.76», "e", some 8⟩, rules := [{ kind := .prohibition, who := "Customs", what := "apply differing determination to importations prior to effective date", cond := ["foreign customs issued ruling or consistent treatment relied upon"], refs := [⟨UsLaw.Cfr.T19.«s181.76», "d", some 7⟩, ⟨UsLaw.Cfr.T19.«s181.76», "e/1", some 9⟩, ⟨UsLaw.Cfr.T19.«s181.76», "e/2", some 10⟩], quote := "Customs shall not apply a determination made" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.76», "e/1", some 9⟩, rules := [{ kind := .definition, who := "ruling on which a person is entitled to rely", what := "ruling issued under specified Canadian or Mexican legal authorities", scope := "paragraph (e)", refs := [⟨UsLaw.Cfr.T19.«s181.76», "e", some 8⟩], quote := "A “ruling” on which a person" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.76», "e/2", some 10⟩, rules := [{ kind := .definition, who := "consistent treatment", what := "established Canadian or Mexican customs application substantiated by continued acceptance", scope := "paragraph (e)", refs := [⟨UsLaw.Cfr.T19.«s181.76», "e", some 8⟩, ⟨UsLaw.Cfr.T19.«s181.76», "e/2/i", some 11⟩, ⟨UsLaw.Cfr.T19.«s181.76», "e/2/ii", some 12⟩], quote := "“Consistent treatment” means the established application" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.76», "e/2/i", some 11⟩, rules := [{ kind := .duty, who := "reliance claimant", what := "establish materials were not subject of foreign verification, review, or appeal", refs := [⟨UsLaw.Cfr.T19.«s181.76», "e/2", some 10⟩, ⟨UsLaw.Cfr.T19.«s181.76», "d", some 7⟩], quote := "The tariff classification or value of the" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.76», "e/2/ii", some 12⟩, rules := [{ kind := .duty, who := "reliance claimant", what := "establish materials were not accorded different tariff classification or value", refs := [⟨UsLaw.Cfr.T19.«s181.76», "e/2", some 10⟩, ⟨UsLaw.Cfr.T19.«s181.76», "d", some 7⟩], quote := "The materials had not been accorded" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.76», "f", some 13⟩, rules := [{ kind := .duty, who := "Customs", what := "postpone application of differing determination for up to 90 calendar days", cond := ["detrimental reliance on foreign classification or value demonstrated"], amt := "<= 90 calendar days", refs := [⟨UsLaw.Cfr.T19.«s181.76», "d", some 7⟩], quote := "Customs shall postpone the application of the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s181_81 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s181.81»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s181.81», "", none⟩, rules := [{ kind := .effect, who := "penalties", what := "customs and related penalties apply to NAFTA violations", exc := ["otherwise provided in § 181.82"], refs := [⟨UsLaw.Cfr.T19.«s181.82», "", none⟩], quote := "all criminal, civil or administrative penalties" }] }],
+    worded := [none] }
+
+noncomputable def c_s181_82 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s181.82»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s181.82», "a", some 0⟩, rules := [{ kind := .exemption, who := "U.S. importer", what := "civil or administrative penalties for incorrect declaration", cond := ["corrected declaration was voluntarily made"], refs := [⟨UsLaw.Cfr.T19.«s181.21», "b", some 1⟩, ⟨UsLaw.Cfr.T19.«s181.82», "b", some 1⟩], quote := "shall not be subject to civil or" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.82», "b", some 1⟩, rules := [{ kind := .effect, who := "corrected declaration or notification", what := "deemed voluntarily done if meeting specified timing, content, and tender rules", refs := [⟨UsLaw.Cfr.T19.«s181.82», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s181.82», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T19.«s181.82», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T19.«s181.82», "b/1/iii", some 5⟩, ⟨UsLaw.Cfr.T19.«s181.82», "b/1/iv", some 6⟩, ⟨UsLaw.Cfr.T19.«s181.82», "b/1/v", some 7⟩], quote := "will be deemed to have been done" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.82», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "person correcting", what := "make correction before formal investigation commences", refs := [⟨UsLaw.Cfr.T19.«s181.82», "b", some 1⟩], quote := "Done before the commencement of a" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.82», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "person correcting", what := "make correction before events specified in § 162.74(i) occur", refs := [⟨UsLaw.Cfr.T19.«s181.82», "b", some 1⟩, ⟨UsLaw.Cfr.T19.«s162.74», "i/1/i", some 21⟩], quote := "Done before any of the events specified" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.82», "b/1/iii", some 5⟩, rules := [{ kind := .duty, who := "person correcting", what := "make correction within 30 days of reason to believe incorrect", refs := [⟨UsLaw.Cfr.T19.«s181.82», "b", some 1⟩], quote := "Done within 30 calendar days after" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.82», "b/1/iv", some 6⟩, rules := [{ kind := .duty, who := "person correcting", what := "accompany correction with written statement under paragraph (b)(3)", refs := [⟨UsLaw.Cfr.T19.«s181.82», "b", some 1⟩, ⟨UsLaw.Cfr.T19.«s181.82», "b/3/ii", some 11⟩], quote := "Accompanied by a written statement setting" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.82», "b/1/v", some 7⟩, rules := [{ kind := .duty, who := "U.S. importer", what := "accompany or follow corrected declaration with tender of actual loss", refs := [⟨UsLaw.Cfr.T19.«s181.82», "b", some 1⟩, ⟨UsLaw.Cfr.T19.«s181.82», "b/4/ii", some 16⟩], quote := "accompanied or followed by a tender of" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.82», "b/3/i", some 10⟩, rules := [{ kind := .duty, who := "person correcting", what := "identify class or kind of good in written statement", refs := [⟨UsLaw.Cfr.T19.«s181.82», "b/1/iv", some 6⟩], quote := "Identifies the class or kind of good" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.82», "b/3/ii", some 11⟩, rules := [{ kind := .duty, who := "person correcting", what := "provide transaction, port, date, and diligence information in written statement", refs := [⟨UsLaw.Cfr.T19.«s181.82», "b/1/iv", some 6⟩, ⟨UsLaw.Cfr.T19.«s181.82», "b/4/i", some 15⟩, ⟨UsLaw.Cfr.T19.«s181.82», "b/4/ii", some 16⟩], quote := "Identifies each import or export transaction" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.82», "b/4/i", some 15⟩, rules := [{ kind := .effect, who := "correction", what := "deemed voluntary despite nonconforming statement", cond := ["provided before formal investigation", "includes substantially same information"], refs := [⟨UsLaw.Cfr.T19.«s181.82», "b/3/ii", some 11⟩, ⟨UsLaw.Cfr.T19.«s181.82», "b/4/ii", some 16⟩], quote := "shall be deemed to have voluntarily corrected" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.82», "b/4/ii", some 16⟩, rules := [{ kind := .duty, who := "U.S. importer", what := "tender actual loss of duties with declaration or within allowed period", amt := "within 30 calendar days", refs := [⟨UsLaw.Cfr.T19.«s181.82», "b/1/v", some 7⟩, ⟨UsLaw.Usc.T19.«s1592», "c/4", some 33⟩], quote := "tender any actual loss of duties at" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 10, some 11, some 15, some 16] }
+
+noncomputable def c_s181_91 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s181.91»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s181.91», "", none⟩, rules := [{ kind := .effect, who := "subpart rules", what := "govern issuance, application, and review of NAFTA advance rulings", refs := [⟨UsLaw.Cfr.T19.«s181.92», "b/6", some 19⟩], quote := "This subpart sets forth the rules which" }] }],
+    worded := [none] }
+
+noncomputable def c_s181_92 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s181.92»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s181.92», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.92», "a/1", some 1⟩, rules := [{ kind := .definition, who := "advance ruling", what := "written statement interpreting and applying NAFTA to specific facts", refs := [⟨UsLaw.Cfr.T19.«s181.92», "b/6", some 19⟩], quote := "An advance ruling is a written statement" },
+        { kind := .definition, who := "advance ruling letter", what := "advance ruling issued in response to a written request in a letter", quote := "advance ruling letter” is an advance ruling" },
+        { kind := .definition, who := "published advance ruling", what := "advance ruling published in full text in the Customs Bulletin", quote := "published advance ruling” is an advance ruling" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.92», "a/2", some 2⟩, rules := [{ kind := .definition, who := "authorized agent", what := "person expressly authorized by a principal to act on their behalf", quote := "An authorized agent is a person expressly" },
+        { kind := .duty, who := "agent requesting advance ruling", what := "include statement describing authority under which request is made", exc := ["employer representative", "corporate officer or director"], quote := "must include a statement describing the authority" },
+        { kind := .power, who := "Customs", what := "require agent appearing before Customs to present evidence of authority", exc := ["known attorney", "employer representative", "corporate officer"], quote := "may be required to present evidence of" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.92», "a/3", some 3⟩, rules := [{ kind := .definition, who := "Headquarters Office", what := "Regulations and Rulings, Office of International Trade at Headquarters, CBP", quote := "Headquarters Office, means the Regulations and Rulings" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.92», "a/4", some 4⟩, rules := [{ kind := .definition, who := "information letter", what := "written statement calling attention to well-established NAFTA interpretation without applying facts", quote := "An information letter is a written statement" },
+        { kind := .permission, who := "Customs", what := "issue information letter in response to advance ruling request", cond := ["general info sought, request incomplete, or cannot issue ruling"], quote := "an information letter may be issued in" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.92», "a/4/i", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.92», "a/4/ii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.92», "a/4/iii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.92», "a/5", some 8⟩, rules := [{ kind := .definition, who := "NAFTA transaction", what := "act or activity to which NAFTA provisions apply", quote := "A NAFTA transaction is an act or" },
+        { kind := .definition, who := "prospective NAFTA transaction", what := "transaction contemplated or undertaken not yet under Customs office jurisdiction", quote := "prospective” NAFTA transaction is one that is" },
+        { kind := .definition, who := "current NAFTA transaction", what := "transaction presently under consideration by a Customs field office", quote := "current” NAFTA transaction is one which is" },
+        { kind := .definition, who := "completed NAFTA transaction", what := "transaction acted upon by Customs with final determination subject to review", quote := "completed” NAFTA transaction is one which has" },
+        { kind := .definition, who := "ongoing NAFTA transaction", what := "series of identical recurring transactions consisting of current, completed, and contemplated transactions", quote := "ongoing” NAFTA transaction is a series of" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.92», "a/6", some 9⟩, rules := [{ kind := .definition, who := "National Commodity Specialist Division", what := "National Commodity Specialist Division, CBP, New York, New York", quote := "National Commodity Specialist Division means the National" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.92», "b", some 10⟩, rules := [{ kind := .permission, who := "requester", what := "request advance ruling with respect to prospective NAFTA transactions", quote := "An advance ruling may be requested under" },
+        { kind := .effect, who := "advance ruling", what := "based on facts and circumstances presented by requester", quote := "will be based on the facts and" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.92», "b/1", some 11⟩, rules := [{ kind := .duty, who := "Customs", what := "give full consideration to written advance ruling requests from qualified persons", quote := "Customs will give full and careful consideration" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.92», "b/2", some 12⟩, rules := [{ kind := .duty, who := "Customs field office", what := "resolve question regarding current or ongoing transaction per Headquarters precedents", quote := "will be resolved by that office in" },
+        { kind := .permission, who := "Customs field office", what := "forward unresolved question to Headquarters Office for consideration", quote := "field office may, if it believes it" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.92», "b/3", some 13⟩, rules := [{ kind := .prohibition, who := "person", what := "request advance ruling regarding completed NAFTA transaction or liquidated entry", quote := "may not be the subject of an" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.92», "b/4", some 14⟩, rules := [{ kind := .prohibition, who := "Customs", what := "issue advance ruling in response to oral request", quote := "Customs will not issue an advance ruling" },
+        { kind := .effect, who := "oral advice", what := "oral opinions or advice of Customs personnel are not binding", quote := "Oral opinions or advice of Customs personnel" },
+        { kind := .permission, who := "person", what := "make oral inquiries regarding existing advance rulings, scope, types, and procedures", quote := "oral inquiries may be made to Customs" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.92», "b/5", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.92», "b/5/i", some 16⟩, rules := [{ kind := .right, who := "importer in the United States", what := "request advance ruling if having direct and demonstrable interest", quote := "An importer in the United States" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.92», "b/5/ii", some 17⟩, rules := [{ kind := .right, who := "Canadian or Mexican exporter or producer", what := "request advance ruling if having direct and demonstrable interest", quote := "An exporter or a producer of a" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.92», "b/5/iii", some 18⟩, rules := [{ kind := .right, who := "Canadian or Mexican material producer", what := "request advance ruling regarding material and specified matters", refs := [⟨UsLaw.Cfr.T19.«s181.92», "b/6/i", some 20⟩, ⟨UsLaw.Cfr.T19.«s181.92», "b/6/ii", some 21⟩, ⟨UsLaw.Cfr.T19.«s181.92», "b/6/iii", some 22⟩, ⟨UsLaw.Cfr.T19.«s181.92», "b/6/iv", some 23⟩, ⟨UsLaw.Cfr.T19.«s181.92», "b/6/v", some 24⟩, ⟨UsLaw.Cfr.T19.«s181.92», "b/6/vii", some 26⟩], quote := "A Canadian or Mexican producer of a" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.92», "b/6", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.92», "b/6/i", some 20⟩, rules := [{ kind := .duty, who := "Customs", what := "issue advance ruling on tariff classification change of non-originating materials", refs := [⟨UsLaw.Cfr.T19.«s181.92», "b/6", some 19⟩], quote := "Whether materials imported from a country other" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.92», "b/6/ii", some 21⟩, rules := [{ kind := .duty, who := "Customs", what := "issue advance ruling on regional value-content under transaction or net cost method", refs := [⟨UsLaw.Cfr.T19.«s181.92», "b/6", some 19⟩], quote := "Whether a good satisfies a regional value-content" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.92», "b/6/iii", some 22⟩, rules := [{ kind := .duty, who := "Customs", what := "issue advance ruling on basis or method for calculating transaction value", refs := [⟨UsLaw.Cfr.T19.«s181.92», "b/6", some 19⟩], quote := "appropriate basis or method for value to" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.92», "b/6/iv", some 23⟩, rules := [{ kind := .duty, who := "Customs", what := "issue advance ruling on cost allocation basis or method for net cost", refs := [⟨UsLaw.Cfr.T19.«s181.92», "b/6", some 19⟩], quote := "appropriate basis or method for reasonably allocating" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.92», "b/6/v", some 24⟩, rules := [{ kind := .duty, who := "Customs", what := "issue advance ruling on whether good qualifies as originating good", refs := [⟨UsLaw.Cfr.T19.«s181.92», "b/6", some 19⟩], quote := "Whether a good qualifies as an originating" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.92», "b/6/vi", some 25⟩, rules := [{ kind := .duty, who := "Customs", what := "issue advance ruling on repair or alteration duty-free qualification upon re-entry", refs := [⟨UsLaw.Cfr.T19.«s181.64», "", none⟩, ⟨UsLaw.Cfr.T19.«s181.92», "b/6", some 19⟩], quote := "Whether a good that re-enters the United" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.92», "b/6/vii", some 26⟩, rules := [{ kind := .duty, who := "Customs", what := "issue advance ruling on compliance with country of origin marking requirements", refs := [⟨UsLaw.Cfr.T19.«s181.92», "b/6", some 19⟩], quote := "Whether the proposed or actual marking of" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.92», "b/6/viii", some 27⟩, rules := [{ kind := .duty, who := "Customs", what := "issue advance ruling on whether originating good qualifies as Canadian or Mexican good", refs := [⟨UsLaw.Cfr.T19.«s181.92», "b/6", some 19⟩], quote := "Whether an originating good qualifies as a" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.92», "b/6/ix", some 28⟩, rules := [{ kind := .duty, who := "Customs", what := "issue advance ruling on whether good is qualifying good under Chapter Seven", refs := [⟨UsLaw.Cfr.T19.«s181.92», "b/6", some 19⟩], quote := "Whether a good is a qualifying good" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28] }
+
+noncomputable def c_s181_93 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s181.93»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s181.93», "a", some 0⟩, rules := [{ kind := .permission, who := "person requesting advance ruling", what := "direct request to Commissioner or National Commodity Specialist Division", cond := ["subject matter under specified subdivisions"], refs := [⟨UsLaw.Cfr.T19.«s181.92», "b/6/i", some 20⟩, ⟨UsLaw.Cfr.T19.«s181.92», "b/6/v", some 24⟩, ⟨UsLaw.Cfr.T19.«s181.92», "b/6/vi", some 25⟩, ⟨UsLaw.Cfr.T19.«s181.92», "b/6/vii", some 26⟩, ⟨UsLaw.Cfr.T19.«s181.92», "b/6/viii", some 27⟩, ⟨UsLaw.Cfr.T19.«s181.92», "b/6/ix", some 28⟩], quote := "" },
+        { kind := .duty, who := "person requesting advance ruling", what := "direct request to Commissioner of Customs and Border Protection", cond := ["subject matter under specified subdivisions"], refs := [⟨UsLaw.Cfr.T19.«s181.92», "b/6/ii", some 21⟩, ⟨UsLaw.Cfr.T19.«s181.92», "b/6/iii", some 22⟩, ⟨UsLaw.Cfr.T19.«s181.92», "b/6/iv", some 23⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.93», "b", some 1⟩, rules := [{ kind := .duty, who := "person requesting advance ruling", what := "include specified identifying facts, statements, and transaction description", refs := [⟨UsLaw.Cfr.T19.«s181.92», "b/6", some 19⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.93», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "person requesting advance ruling", what := "include copy of prior tariff classification ruling from CBP", cond := ["relevant to issue", "prior ruling issued by CBP"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.93», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "person requesting advance ruling", what := "provide sufficient information to enable CBP classification of good", cond := ["relevant to issue", "no prior CBP ruling issued"], quote := "" },
+        { kind := .duty, who := "person requesting advance ruling", what := "describe prospective Customs transaction in sufficient detail", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.93», "b/2/ii", some 7⟩, rules := [{ kind := .duty, who := "person requesting advance ruling", what := "limit advance ruling request to five same-class merchandise items", quote := "" },
+        { kind := .prohibition, who := "CBP", what := "issue tariff classification rulings not involving NAFTA under subpart", refs := [⟨UsLaw.Cfr.T19.«s181.93», "", none⟩], quote := "" },
+        { kind := .duty, who := "person requesting advance ruling", what := "list each material used in production of good", cond := ["ruling involves change in tariff classification of material"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.93», "b/2/ii/B/1", some 10⟩, rules := [{ kind := .duty, who := "person requesting advance ruling", what := "identify and describe each claimed originating material and basis", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.93», "b/2/ii/B/2", some 11⟩, rules := [{ kind := .duty, who := "person requesting advance ruling", what := "identify and describe non-originating or unknown origin material", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.93», "b/2/ii/B/3", some 12⟩, rules := [{ kind := .duty, who := "person requesting advance ruling", what := "describe processing operations, locations, and sequence", quote := "" },
+        { kind := .duty, who := "person requesting advance ruling", what := "specify each method under which regional value content sought", cond := ["ruling involves regional value content requirement"], quote := "" },
+        { kind := .duty, who := "person requesting advance ruling", what := "include specified value and material information", cond := ["transaction value method specified"], refs := [⟨UsLaw.Cfr.T19.«s181.93», "", none⟩], quote := "" },
+        { kind := .duty, who := "person requesting advance ruling", what := "include specified cost lists, calculation info, and period", cond := ["net cost method specified"], refs := [⟨UsLaw.Cfr.T19.«s181.93», "", none⟩], quote := "" },
+        { kind := .duty, who := "person requesting advance ruling", what := "contain sufficient information to determine origin and value", cond := ["ruling involves intermediate material under Article 402(10)"], quote := "" },
+        { kind := .duty, who := "person requesting advance ruling", what := "submit copy of document related to questions presented", cond := ["questions relate to invoice, contract, or document"], quote := "" },
+        { kind := .duty, who := "person requesting advance ruling", what := "set forth relevant facts from documents and their bearing", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.93», "b/5/i/A", some 19⟩, rules := [{ kind := .duty, who := "person requesting advance ruling", what := "state whether transaction or issue was or is considered", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.93», "b/5/i/B", some 20⟩, rules := [{ kind := .duty, who := "person requesting advance ruling", what := "state whether issue was or is subject of reviews", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.93», "b/5/i/B/4", some 24⟩, rules := [{ kind := .duty, who := "person requesting advance ruling", what := "state whether subject to prior advance ruling request", refs := [⟨UsLaw.Cfr.T19.«s181.76», "e/1", some 9⟩], quote := "" },
+        { kind := .duty, who := "person requesting advance ruling", what := "state status or disposition of affirmative matter", refs := [⟨UsLaw.Cfr.T19.«s181.93», "b", some 1⟩], quote := "" },
+        { kind := .duty, who := "person requesting advance ruling", what := "state whether transaction is one of related transactions", quote := "" },
+        { kind := .duty, who := "person submitting request", what := "notify processing office if prospective transaction becomes current", quote := "" },
+        { kind := .duty, who := "person requesting advance ruling", what := "include statement setting forth basis and supporting authorities", cond := ["request asks for particular determination or conclusion"], quote := "" },
+        { kind := .duty, who := "person requesting advance ruling", what := "identify claimed confidential information and state nondisclosure reasons", quote := "" },
+        { kind := .prohibition, who := "CBP", what := "issue advance ruling until trade secret issues resolved", refs := [⟨UsLaw.Cfr.T19.«s181.99», "a/3", some 3⟩], quote := "" },
+        { kind := .duty, who := "person requesting advance ruling", what := "ensure request is signed by authorized person", refs := [⟨UsLaw.Cfr.T19.«s181.92», "b/5", some 15⟩], quote := "" },
+        { kind := .permission, who := "principal or authorized agent", what := "direct that advance ruling letter be addressed to other", quote := "" },
+        { kind := .duty, who := "person requesting special consideration", what := "submit signed original within 14 calendar days", cond := ["request made by telegram or electronic transmission"], when := "within 14 calendar days of submission", quote := "" },
+        { kind := .prohibition, who := "CBP", what := "issue advance rulings by telegram or electronic transmission", quote := "" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 7, some 10, some 11, some 12, some 19, some 20, some 24] }
+
+noncomputable def c_s181_94 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s181.94»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s181.94», "", none⟩, rules := [{ kind := .duty, who := "Customs", what := "notify person in writing pointing out unmet requirements", cond := ["advance ruling request does not comply"], quote := "" },
+        { kind := .right, who := "person submitting nonconforming request", what := "receive 30 calendar days or longer to conform", amt := "30 calendar days", quote := "" },
+        { kind := .effect, who := "noncomplying request", what := "administratively closed and removed from active consideration", exc := ["brought into compliance within allowed period"], quote := "" },
+        { kind := .permission, who := "Customs", what := "treat removed advance ruling request as withdrawn", quote := "" },
+        { kind := .effect, who := "noncomplying advance ruling request", what := "rejected with notice specifying deficiencies", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s181_95 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s181.95»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s181.95», "a", some 0⟩, rules := [{ kind := .permission, who := "Customs personnel", what := "schedule conference to orally discuss issues", cond := ["helpful or contrary determination contemplated"], quote := "" },
+        { kind := .exemption, who := "parties", what := "not bound by conference arguments or positions", exc := ["party subsequently agrees in writing"], quote := "" },
+        { kind := .prohibition, who := "Customs", what := "conclude conference with issuance of advance ruling letter", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.95», "b", some 1⟩, rules := [{ kind := .duty, who := "Customs", what := "notify requester of time and place of conference", cond := ["request for conference granted"], quote := "" },
+        { kind := .prohibition, who := "Customs", what := "schedule more than one conference for request", exc := ["personnel consider additional conferences necessary"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.95», "c", some 2⟩, rules := [{ kind := .right, who := "person granted conference", what := "be accompanied by counsel or designate representative", quote := "" },
+        { kind := .permission, who := "person granted conference", what := "designate representative to attend in their place", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.95», "d", some 3⟩, rules := [{ kind := .duty, who := "person submitting advance ruling request", what := "provide written record of additional conference materials", quote := "" },
+        { kind := .effect, who := "conference information, documents, and exhibits", what := "considered only if received within 30 calendar days", when := "within 30 calendar days following conference", amt := "30 calendar days", quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s181_96 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s181.96»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s181.96», "", none⟩, rules := [{ kind := .duty, who := "person submitting advance ruling request", what := "immediately advise Customs in writing of transaction status change", when := "upon becoming aware of the change", quote := "" },
+        { kind := .duty, who := "person engaged in NAFTA transaction", what := "advise Customs field office of prior advance ruling request", cond := ["transaction comes under field office jurisdiction"], quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s181_97 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s181.97»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s181.97», "", none⟩, rules := [{ kind := .right, who := "person submitting advance ruling request", what := "withdraw request before issuance or final disposition", when := "before issuance of advance ruling letter", quote := "" },
+        { kind := .effect, who := "submitted correspondence, documents, and exhibits", what := "retained in Customs file and not returned", quote := "" },
+        { kind := .permission, who := "Headquarters Office", what := "forward views and information to jurisdictional field offices", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s181_98 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s181.98»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s181.98», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Customs", what := "issue advance ruling letter for noncomplying request", quote := "" },
+        { kind := .prohibition, who := "Customs", what := "issue advance ruling letter for completed transaction", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.98», "b", some 1⟩, rules := [{ kind := .power, who := "Customs", what := "decline to issue requested advance ruling", cond := ["issue under verification or administrative review"], quote := "" },
+        { kind := .prohibition, who := "Customs", what := "issue advance ruling letter on issue pending before courts", quote := "" },
+        { kind := .effect, who := "litigation before other court", what := "does not preclude advance ruling letter issuance", exc := ["Customs, officers, or agents named as party"], quote := "" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s181_99 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s181.99»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s181.99», "a", some 0⟩, rules := [{ kind := .duty, who := "Customs", what := "issue NAFTA advance ruling letter in English", exc := ["paragraph (a)(2) applies", "not in sound administration"], when := "within 120 days of request receipt", refs := [⟨UsLaw.Cfr.T19.«s181.99», "a/1", some 1⟩, ⟨UsLaw.Cfr.T19.«s181.99», "a/2", some 2⟩], quote := "Customs will, within 120 calendar days" },
+        { kind := .duty, who := "Customs", what := "issue information or no-advance-ruling letter", cond := ["advance ruling letter not issued"], refs := [⟨UsLaw.Cfr.T19.«s181.99», "a/1", some 1⟩], quote := "Otherwise, a request for an advance" },
+        { kind := .power, who := "Customs", what := "solicit supplemental information from ruling requester", refs := [⟨UsLaw.Cfr.T19.«s181.99», "a/1", some 1⟩], quote := "Customs may solicit supplemental information" },
+        { kind := .effect, who := "time for response", what := "extended by supplemental info, agency info, or lab analysis", refs := [⟨UsLaw.Cfr.T19.«s181.99», "a/1", some 1⟩], quote := "submission of supplemental information will extend" },
+        { kind := .duty, who := "importer", what := "attach advance ruling copy or indicate receipt", refs := [⟨UsLaw.Cfr.T19.«s181.99», "a/2", some 2⟩], quote := "either must ensure that a copy" },
+        { kind := .duty, who := "person receiving advance ruling", what := "set forth determination in subsequent entry documents", refs := [⟨UsLaw.Cfr.T19.«s181.99», "a/2", some 2⟩], quote := "must set forth such determination in" },
+        { kind := .penalty, who := "person receiving advance ruling", what := "rejection of entry and penalties", cond := ["determination omitted in subsequent entry documents"], refs := [⟨UsLaw.Cfr.T19.«s181.99», "a/2", some 2⟩], quote := "failure to do so may result" },
+        { kind := .duty, who := "person receiving advance ruling", what := "bring later ruling to field office attention immediately", refs := [⟨UsLaw.Cfr.T19.«s181.99», "a/2", some 2⟩], quote := "must immediately be brought to the" },
+        { kind := .effect, who := "advance ruling letter", what := "not deemed privileged, confidential, or exempt", exc := ["clearly identified and valid basis set forth"], refs := [⟨UsLaw.Cfr.T19.«s181.99», "a/3", some 3⟩, ⟨UsLaw.Usc.T5.«s552», "", none⟩, ⟨UsLaw.Cfr.T19.«s181.121», "", none⟩, ⟨UsLaw.Cfr.T19.«s181.93», "b/7", some 29⟩], quote := "No part of the advance ruling" },
+        { kind := .duty, who := "Customs", what := "notify requester of adverse nondisclosure decision", refs := [⟨UsLaw.Cfr.T19.«s181.99», "a/3", some 3⟩], quote := "person submitting the advance ruling request" },
+        { kind := .right, who := "requester", what := "withdraw advance ruling request", when := "within 10 working days of notification", refs := [⟨UsLaw.Cfr.T19.«s181.99», "a/3", some 3⟩], quote := "will, upon written request to Customs" },
+        { kind := .duty, who := "Customs", what := "decline to issue advance ruling", cond := ["confidentiality impasse exists and request not withdrawn"], refs := [⟨UsLaw.Cfr.T19.«s181.99», "a/3", some 3⟩], quote := "Customs will decline to issue the" },
+        { kind := .right, who := "any person", what := "inspect and copy advance ruling letters", refs := [⟨UsLaw.Cfr.T19.«s181.99», "a/3", some 3⟩], quote := "will be available, upon written request" },
+        { kind := .penalty, who := "person issued advance ruling", what := "subject to penalties", cond := ["ruling based on incorrect information"], exc := ["demonstrated reasonable care and good faith"], refs := [⟨UsLaw.Cfr.T19.«s181.99», "a/4", some 4⟩], quote := "may be subject to appropriate penalties" },
+        { kind := .power, who := "Customs", what := "apply warranted measures", cond := ["person failed to act under ruling terms"], refs := [⟨UsLaw.Cfr.T19.«s181.99», "a/4", some 4⟩], quote := "Customs may apply such measures as" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s181.99», "b", some 5⟩, rules := [{ kind := .power, who := "Headquarters Office", what := "issue external advice and guidance on NAFTA", refs := [⟨UsLaw.Cfr.T19.«s181.99», "b", some 5⟩], quote := "Headquarters Office may on its own" },
+        { kind := .duty, who := "Customs", what := "publish widespread NAFTA advice in Customs Bulletin", refs := [⟨UsLaw.Cfr.T19.«s181.99», "b", some 5⟩, ⟨UsLaw.Cfr.T19.«s181.101», "", none⟩], quote := "are published in the Customs Bulletin" },
+        { kind := .permission, who := "Customs", what := "issue advice and guidance to field offices", refs := [⟨UsLaw.Cfr.T19.«s181.99», "b", some 5⟩], quote := "Nothing in this subpart shall preclude" }] }],
+    worded := [some 0, some 5] }
+
+noncomputable def c_s182_0 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s182.0»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s182.0», "", none⟩, rules := [{ kind := .purpose, who := "CBP", what := "implement USMCA duty preference and customs provisions under the Act", quote := "implements the duty preference and related" }] }],
+    worded := [none] }
+
+noncomputable def c_s182_1 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s182.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s182.1», "", none⟩, rules := [{ kind := .definition, who := "Alternative staging regime", what := "application of Appendix A section 19 requirements to covered vehicle production", quote := "Alternative staging regime means the application" },
+        { kind := .definition, who := "Automotive good", what := "covered vehicle or part listed in specified Appendix A tables", quote := "Automotive good means either a covered" },
+        { kind := .definition, who := "Canada", what := "territory of Canada as defined in Appendix A", quote := "Canada, when used in a geographical" },
+        { kind := .definition, who := "Claim for preferential tariff treatment", what := "claim that good is entitled to USMCA rate and MPF exemption", quote := "Claim for preferential tariff treatment means" },
+        { kind := .definition, who := "Commercial importation", what := "importation of good into USMCA countries for sale or commercial use", quote := "Commercial importation means the importation of" },
+        { kind := .definition, who := "Corporate level", what := "total purchases or expenditures by value in USMCA countries", quote := "Corporate level. For an independent producer" },
+        { kind := .definition, who := "Covered vehicle", what := "passenger vehicle, light truck, or heavy truck", quote := "Covered vehicle means a passenger vehicle" },
+        { kind := .definition, who := "Customs duty", what := "duty, charge, surtax, or surcharge on or in connection with importation", exc := ["1", "2", "3", "4"], quote := "Customs duty includes a duty or" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.1», "1", some 0⟩, rules := [{ kind := .exemption, who := "Customs duty", what := "excludes internal tax equivalent charge consistent with GATT 1994 Article III:2", refs := [⟨UsLaw.Cfr.T19.«s182.1», "", none⟩], quote := "Charge equivalent to an internal tax" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.1», "2", some 1⟩, rules := [{ kind := .exemption, who := "Customs duty", what := "excludes fee commensurate with cost of services rendered", refs := [⟨UsLaw.Cfr.T19.«s182.1», "", none⟩], quote := "Fee or other charge in connection" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.1», "3", some 2⟩, rules := [{ kind := .exemption, who := "Customs duty", what := "excludes antidumping or countervailing duty", refs := [⟨UsLaw.Cfr.T19.«s182.1», "", none⟩], quote := "Antidumping or countervailing duty; and" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.1», "4", some 3⟩, rules := [{ kind := .exemption, who := "Customs duty", what := "excludes premium offered or collected from quantitative restriction tendering system", refs := [⟨UsLaw.Cfr.T19.«s182.1», "", none⟩], quote := "Premium offered or collected on an" },
+        { kind := .definition, who := "Customs offenses", what := "acts committed to avoid USMCA importation, exportation, or transit laws", quote := "Customs offenses means any act committed" },
+        { kind := .definition, who := "Customs Valuation Agreement", what := "Agreement on Implementation of Article VII of GATT 1994", quote := "Customs Valuation Agreement means the Agreement" },
+        { kind := .definition, who := "Days", what := "calendar days, including Saturdays, Sundays, and holidays", quote := "Days means calendar days, and includes" },
+        { kind := .definition, who := "DOL", what := "United States Department of Labor", quote := "DOL means the United States Department" },
+        { kind := .definition, who := "Enterprise", what := "entity constituted or organized under applicable law", quote := "Enterprise means an entity constituted or" },
+        { kind := .definition, who := "Exporter", what := "exporter in USMCA country required to maintain exportation records", quote := "Exporter means an exporter located in" },
+        { kind := .definition, who := "GATT 1994", what := "General Agreement on Tariffs and Trade 1994", quote := "GATT 1994 means the General Agreement" },
+        { kind := .definition, who := "Goods", what := "merchandise, product, article, or material", quote := "Goods means merchandise, product, article, or" },
+        { kind := .definition, who := "Goods of a USMCA country", what := "domestic products under GATT 1994 or agreed, including originating goods", quote := "Goods of a USMCA country means" },
+        { kind := .definition, who := "Heavy truck", what := "vehicle of specified HTSUS subheadings not solely or principally off-road", quote := "Heavy truck means a vehicle other" },
+        { kind := .definition, who := "HTSUS", what := "Harmonized Tariff Schedule of the United States", quote := "HTSUS means the Harmonized Tariff Schedule" },
+        { kind := .definition, who := "Identical goods", what := "goods same in all respects irrespective of minor appearance differences", quote := "Identical goods means goods that are" },
+        { kind := .definition, who := "Importer", what := "importer in USMCA country required to maintain importation records", quote := "Importer means an importer located in" },
+        { kind := .definition, who := "Indirect material", what := "material used or consumed in production but not physically incorporated", quote := "Indirect material means a material used" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.1», "5", some 4⟩, rules := [{ kind := .definition, who := "Indirect material", what := "includes gloves, glasses, footwear, clothing, safety equipment, and supplies", refs := [⟨UsLaw.Cfr.T19.«s182.1», "4", some 3⟩], quote := "Gloves, glasses, footwear, clothing, safety" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.1», "6", some 5⟩, rules := [{ kind := .definition, who := "Indirect material", what := "includes testing or inspecting equipment, devices, and supplies", refs := [⟨UsLaw.Cfr.T19.«s182.1», "4", some 3⟩], quote := "Equipment, devices and supplies used or" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.1», "7", some 6⟩, rules := [{ kind := .definition, who := "Indirect material", what := "includes catalysts and solvents", refs := [⟨UsLaw.Cfr.T19.«s182.1», "4", some 3⟩], quote := "Catalysts and solvents, and" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.1», "8", some 7⟩, rules := [{ kind := .definition, who := "Indirect material", what := "includes unincorporated material reasonably demonstrated as part of production", refs := [⟨UsLaw.Cfr.T19.«s182.1», "4", some 3⟩], quote := "Any other material that is not" },
+        { kind := .definition, who := "Light truck", what := "vehicle of HTSUS 8704.21 or 8704.31 except solely or principally off-road", quote := "Light truck means a vehicle of" },
+        { kind := .definition, who := "Material", what := "good used in production of another good, including part or ingredient", quote := "Material means a good that is" },
+        { kind := .definition, who := "Mexico", what := "territory of Mexico as defined in Appendix A", quote := "Mexico, when used in a geographical" },
+        { kind := .definition, who := "Originating", what := "qualifying as originating under General Note 11 HTSUS and Appendix A", quote := "Originating, when used with regard to" },
+        { kind := .definition, who := "Passenger vehicle", what := "vehicle of HTSUS 8703.21-8703.90 except specified diesel, off-road, or special types", quote := "Passenger vehicle means a vehicle of" },
+        { kind := .definition, who := "Person", what := "natural person or enterprise", quote := "Person means a natural person or an" },
+        { kind := .definition, who := "Post-importation duty refund claim", what := "claim for refund of excess duties filed within one year post-importation", quote := "Post-importation duty refund claim means a" },
+        { kind := .definition, who := "Preferential tariff treatment", what := "customs duty rate applicable under USMCA to originating good", quote := "Preferential tariff treatment means the customs" },
+        { kind := .definition, who := "Producer", what := "person who engages in production of a good", quote := "Producer means a person who engages" },
+        { kind := .definition, who := "Series of importations", what := "two or more entries arriving same day, same exporter, same consignee", quote := "Series of importations means two or" },
+        { kind := .definition, who := "Tariff preference level", what := "quantitative limit for certain non-originating textile or apparel goods", refs := [⟨UsLaw.Cfr.T19.«s182.82», "", none⟩], quote := "Tariff preference level means a quantitative" },
+        { kind := .definition, who := "Textile or apparel good", what := "textile or apparel good classified in specified HTSUS provisions", quote := "Textile or apparel good means a textile" },
+        { kind := .definition, who := "United States", what := "territory of United States as defined in Appendix A", quote := "United States, when used in a" },
+        { kind := .definition, who := "Used", what := "used or consumed in the production of a good", quote := "Used means used or consumed in" },
+        { kind := .definition, who := "USMCA", what := "Agreement between United States, Mexico, and Canada entered July 1, 2020", quote := "USMCA means the Agreement between the" },
+        { kind := .definition, who := "USMCA country", what := "Party to the USMCA", quote := "USMCA country means a Party to" },
+        { kind := .definition, who := "USMCA drawback", what := "drawback, waiver, or reduction of U.S. customs duty under subpart E", quote := "USMCA drawback means any drawback, waiver" },
+        { kind := .definition, who := "Value", what := "value of good or material for calculating duties or applying part", quote := "Value means the value of a" },
+        { kind := .definition, who := "Vehicle certifications", what := "LVC, steel, and aluminum purchasing certifications required by specified sections", refs := [⟨UsLaw.Cfr.T19.«s182.95», "", none⟩, ⟨UsLaw.Cfr.T19.«s182.96», "", none⟩, ⟨UsLaw.Cfr.T19.«s182.97», "", none⟩], quote := "Vehicle certifications means the labor value" },
+        { kind := .definition, who := "Wool apparel", what := "apparel meeting specified wool content thresholds by weight", quote := "Wool apparel means apparel predominantly of" },
+        { kind := .definition, who := "WTO", what := "World Trade Organization", quote := "WTO means the World Trade Organization" },
+        { kind := .definition, who := "WTO Agreement", what := "Marrakesh Agreement Establishing the World Trade Organization", quote := "WTO Agreement means the Marrakesh Agreement" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s182_100 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s182.100»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s182.100», "a", some 0⟩, rules := [{ kind := .permission, who := "producer of a covered vehicle", what := "elect to average the RVC calculation", quote := "may elect to average the RVC" },
+        { kind := .duty, who := "producer of a covered vehicle", what := "comply with RVC averaging provisions in section 16 of Appendix A", cond := ["producer elects RVC averaging"], quote := "must comply with all the RVC" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.100», "a/1", some 1⟩, rules := [{ kind := .permission, who := "producer of a covered vehicle", what := "elect to average RVC calculation using section 16(1) categories", refs := [⟨UsLaw.Cfr.T19.«s182.100», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T19.«s182.100», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T19.«s182.100», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T19.«s182.100», "a/1/iv", some 5⟩], quote := "may elect to average its RVC" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.100», "a/1/i", some 2⟩, rules := [{ kind := .other, who := "producer of a covered vehicle", what := "average across same model line in same class in same plant", scope := "category", quote := "same model line of motor vehicles" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.100», "a/1/ii", some 3⟩, rules := [{ kind := .other, who := "producer of a covered vehicle", what := "average across same class produced in same plant", scope := "category", quote := "same class of motor vehicles produced" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.100», "a/1/iii", some 4⟩, rules := [{ kind := .other, who := "producer of a covered vehicle", what := "average across same model line or class in USMCA country", scope := "category", quote := "same model line or same class" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.100», "a/1/iv", some 5⟩, rules := [{ kind := .other, who := "producer of a covered vehicle", what := "average across any other category decided by USMCA countries", scope := "category", quote := "Any other category as the USMCA" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.100», "a/2", some 6⟩, rules := [{ kind := .permission, who := "producer of a covered vehicle", what := "average RVC calculation over producer's fiscal year", quote := "calculation may be averaged over the" },
+        { kind := .permission, who := "producer of a covered vehicle", what := "base RVC calculation from July 1, 2020 through following fiscal year", cond := ["fiscal year begins after July 1, 2020, before July 1, 2021"], quote := "base the RVC calculation over the" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.100», "a/2/i", some 7⟩, rules := [{ kind := .permission, who := "producer of a covered vehicle", what := "base RVC calculation over specified periods through June 30, 2023", refs := [⟨UsLaw.Cfr.T19.«s182.100», "a/2/i/A", some 8⟩, ⟨UsLaw.Cfr.T19.«s182.100», "a/2/i/B", some 9⟩, ⟨UsLaw.Cfr.T19.«s182.100», "a/2/i/C", some 10⟩, ⟨UsLaw.Cfr.T19.«s182.100», "a/2/i/D", some 11⟩], quote := "may base the RVC calculation over" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.100», "a/2/i/A", some 8⟩, rules := [{ kind := .effect, who := "RVC calculation period", what := "span July 1, 2020 to June 30, 2021", quote := "July 1, 2020 to June" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.100», "a/2/i/B", some 9⟩, rules := [{ kind := .effect, who := "RVC calculation period", what := "span July 1, 2021 to June 30, 2022", quote := "July 1, 2021 to June" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.100», "a/2/i/C", some 10⟩, rules := [{ kind := .effect, who := "RVC calculation period", what := "span July 1, 2022 to June 30, 2023", quote := "July 1, 2022 to June" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.100», "a/2/i/D", some 11⟩, rules := [{ kind := .effect, who := "RVC calculation period", what := "span July 1, 2023 to end of producer's fiscal year", quote := "July 1, 2023 to the" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.100», "a/2/ii", some 12⟩, rules := [{ kind := .permission, who := "producer of a heavy truck", what := "base RVC calculation over additional specified calculation periods", refs := [⟨UsLaw.Cfr.T19.«s182.100», "a/2/ii/A", some 13⟩, ⟨UsLaw.Cfr.T19.«s182.100», "a/2/ii/B", some 14⟩, ⟨UsLaw.Cfr.T19.«s182.100», "a/2/ii/C", some 15⟩, ⟨UsLaw.Cfr.T19.«s182.100», "a/2/ii/D", some 16⟩, ⟨UsLaw.Cfr.T19.«s182.100», "a/2/ii/E", some 17⟩], quote := "may base the RVC calculation of" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.100», "a/2/ii/A", some 13⟩, rules := [{ kind := .effect, who := "RVC calculation period", what := "span July 1, 2023 to June 30, 2024", quote := "July 1, 2023 to June" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.100», "a/2/ii/B", some 14⟩, rules := [{ kind := .effect, who := "RVC calculation period", what := "span July 1, 2024 to June 30, 2025", quote := "July 1, 2024 to June" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.100», "a/2/ii/C", some 15⟩, rules := [{ kind := .effect, who := "RVC calculation period", what := "span July 1, 2025 to June 30, 2026", quote := "July 1, 2025 to June" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.100», "a/2/ii/D", some 16⟩, rules := [{ kind := .effect, who := "RVC calculation period", what := "span July 1, 2026 to June 30, 2027", quote := "July 1, 2026 to June" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.100», "a/2/ii/E", some 17⟩, rules := [{ kind := .effect, who := "RVC calculation period", what := "span July 1, 2027 to end of producer's fiscal year", quote := "July 1, 2027 to the" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.100», "a/3", some 18⟩, rules := [{ kind := .duty, who := "producer of a covered vehicle", what := "file an averaging election with CBP pursuant to paragraph (c)", cond := ["producer elects to average RVC calculation"], refs := [⟨UsLaw.Cfr.T19.«s182.100», "c", some 23⟩], quote := "must file an averaging election with" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.100», "b", some 19⟩, rules := [{ kind := .permission, who := "producer of a covered vehicle", what := "elect to average the LVC calculation", quote := "may elect to average the LVC" },
+        { kind := .duty, who := "producer of a covered vehicle", what := "comply with all LVC averaging provisions in section 18 of Appendix A", cond := ["producer elects LVC averaging"], quote := "must comply with all the LVC" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.100», "b/1", some 20⟩, rules := [{ kind := .permission, who := "producer of a covered vehicle", what := "elect to average LVC calculation using section 18(15) categories", quote := "may elect to average its LVC" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.100», "b/2", some 21⟩, rules := [{ kind := .permission, who := "producer of a covered vehicle", what := "average LVC calculation over periods described in § 182.93(d) and (e)", refs := [⟨UsLaw.Cfr.T19.«s182.93», "d", some 3⟩, ⟨UsLaw.Cfr.T19.«s182.93», "e", some 9⟩], quote := "calculation may be averaged over the" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.100», "b/3", some 22⟩, rules := [{ kind := .duty, who := "producer of a covered vehicle", what := "file an averaging election with CBP pursuant to paragraph (c)", cond := ["producer elects to average LVC calculation"], refs := [⟨UsLaw.Cfr.T19.«s182.100», "c", some 23⟩], quote := "must file an averaging election with" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.100», "c", some 23⟩, rules := [{ kind := .procedure, who := "producer of a covered vehicle", what := "file averaging election with CBP via EDI at least 10 days prior", cond := ["producer elects to average RVC or LVC"], quote := "must file an RVC or LVC" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.100», "d", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.100», "d/1", some 25⟩, rules := [{ kind := .procedure, who := "RVC averaging election", what := "include producer name, address, email, and telephone number", refs := [⟨UsLaw.Cfr.T19.«s182.100», "c", some 23⟩], quote := "producer of the covered vehicle's name" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.100», "d/2", some 26⟩, rules := [{ kind := .procedure, who := "RVC averaging election", what := "include averaging period including starting and ending dates", refs := [⟨UsLaw.Cfr.T19.«s182.100», "a/2", some 6⟩, ⟨UsLaw.Cfr.T19.«s182.100», "c", some 23⟩], quote := "period with respect to which the" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.100», "d/3", some 27⟩, rules := [{ kind := .procedure, who := "RVC averaging election", what := "include chosen averaging category", refs := [⟨UsLaw.Cfr.T19.«s182.100», "a/1", some 1⟩, ⟨UsLaw.Cfr.T19.«s182.100», "c", some 23⟩], quote := "averaging category chosen by the producer" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.100», "d/4", some 28⟩, rules := [{ kind := .procedure, who := "RVC averaging election", what := "include model name, model line if applicable, class, and tariff classification", refs := [⟨UsLaw.Cfr.T19.«s182.100», "c", some 23⟩], quote := "model name, the model line" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.100», "d/5", some 29⟩, rules := [{ kind := .procedure, who := "RVC averaging election", what := "include plant locations where vehicles are produced", refs := [⟨UsLaw.Cfr.T19.«s182.100», "c", some 23⟩], quote := "location(s) of the plant at which" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.100», "d/6", some 30⟩, rules := [{ kind := .procedure, who := "RVC averaging election", what := "state whether basis is all vehicles or only exported vehicles", refs := [⟨UsLaw.Cfr.T19.«s182.100», "c", some 23⟩], quote := "Whether the basis of the calculation" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.100», "d/7", some 31⟩, rules := [{ kind := .procedure, who := "RVC averaging election", what := "include basis of calculation in determining estimated RVC", refs := [⟨UsLaw.Cfr.T19.«s182.100», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s182.100», "c", some 23⟩], quote := "basis of the calculation in determining" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.100», "d/8", some 32⟩, rules := [{ kind := .procedure, who := "RVC averaging election", what := "include authorized officer name, title, contact details, signature, and date", refs := [⟨UsLaw.Cfr.T19.«s182.100», "c", some 23⟩], quote := "authorized officer's name, title, address" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.100», "e", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.100», "e/1", some 34⟩, rules := [{ kind := .procedure, who := "LVC averaging election", what := "include producer name, address, email, and telephone number", refs := [⟨UsLaw.Cfr.T19.«s182.100», "c", some 23⟩], quote := "producer's name, address (including country)" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.100», "e/2", some 35⟩, rules := [{ kind := .procedure, who := "LVC averaging election", what := "include averaging period including starting and ending dates", refs := [⟨UsLaw.Cfr.T19.«s182.100», "b/2", some 21⟩, ⟨UsLaw.Cfr.T19.«s182.100», "c", some 23⟩], quote := "period with respect to which the" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.100», "e/3", some 36⟩, rules := [{ kind := .procedure, who := "LVC averaging election", what := "include chosen averaging category", refs := [⟨UsLaw.Cfr.T19.«s182.100», "b/1", some 20⟩, ⟨UsLaw.Cfr.T19.«s182.100», "c", some 23⟩], quote := "averaging category chosen by the producer" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.100», "e/4", some 37⟩, rules := [{ kind := .procedure, who := "LVC averaging election", what := "include model name, model line if applicable, class, and tariff classification", refs := [⟨UsLaw.Cfr.T19.«s182.100», "c", some 23⟩], quote := "model name, the model line" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.100», "e/5", some 38⟩, rules := [{ kind := .procedure, who := "LVC averaging election", what := "include plant locations where vehicles are produced", refs := [⟨UsLaw.Cfr.T19.«s182.100», "c", some 23⟩], quote := "location(s) of the plant at which" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.100», "e/6", some 39⟩, rules := [{ kind := .procedure, who := "LVC averaging election", what := "state whether basis is all vehicles or only exported vehicles", refs := [⟨UsLaw.Cfr.T19.«s182.100», "c", some 23⟩], quote := "Whether the basis of the calculation" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.100», "e/7", some 40⟩, rules := [{ kind := .procedure, who := "LVC averaging election", what := "include estimated LVC and net cost with respect to calculation basis", refs := [⟨UsLaw.Cfr.T19.«s182.100», "c", some 23⟩], quote := "estimated LVC and net cost of" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.100», "e/8", some 41⟩, rules := [{ kind := .procedure, who := "LVC averaging election", what := "include authorized officer name, title, contact details, signature, and date", refs := [⟨UsLaw.Cfr.T19.«s182.100», "c", some 23⟩], quote := "authorized officer's name, title, address" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.100», "f", some 42⟩, rules := [{ kind := .duty, who := "producer of a covered vehicle", what := "submit cost submission reflecting actual costs upon CBP request", cond := ["producer files RVC or LVC averaging election"], refs := [⟨UsLaw.Cfr.T19.«s182.100», "c", some 23⟩], quote := "must submit, at the request of" },
+        { kind := .procedure, who := "producer of a covered vehicle", what := "submit requested cost submission within 180 days post-fiscal-year or 60 days post-request", when := "later of 180 days after fiscal year or 60 days after request", quote := "within 180 calendar days after the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42] }
+
+noncomputable def c_s182_101 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s182.101»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s182.101», "a", some 0⟩, rules := [{ kind := .permission, who := "producer of the automotive good", what := "average RVC calculation pursuant to sections 16(5) and 16(10) of Appendix A", quote := "may average its RVC calculation pursuant" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.101», "b", some 1⟩, rules := [{ kind := .permission, who := "producer of the automotive good", what := "average RVC calculation pursuant to sections 16(5) and 20(6) of Appendix A", quote := "may average its RVC calculation pursuant" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.101», "c", some 2⟩, rules := [{ kind := .exemption, who := "producer of the automotive good", what := "not required to file RVC averaging election with CBP", quote := "not required to file an RVC" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s182_102 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s182.102»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s182.102», "a/1", some 1⟩, rules := [{ kind := .duty, who := "producer of a covered vehicle", what := "reconcile estimated RVC or LVC to actual costs at fiscal year-end", cond := ["RVC or LVC calculated on basis of estimated costs"], refs := [⟨UsLaw.Cfr.T19.«s182.100», "", none⟩], quote := "must conduct a reconciliation at the" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.102», "a/2", some 2⟩, rules := [{ kind := .duty, who := "producer of a covered vehicle", what := "reconcile estimated steel and aluminum purchases to actual purchases at fiscal year-end", cond := ["purchases calculated on basis of estimates"], quote := "must conduct a reconciliation at the" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.102», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.102», "b/1", some 4⟩, rules := [{ kind := .duty, who := "producer of a covered vehicle", what := "provide written notification to CBP that vehicle is non-originating", when := "within 30 days of determination", quote := "Provide written notification to CBP that" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.102», "b/2", some 5⟩, rules := [{ kind := .duty, who := "producer of a covered vehicle", what := "inform certification or statement recipients that vehicle is non-originating", when := "within 30 days of determination", quote := "Inform any person to whom the" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s182_103 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s182.103»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s182.103», "a", some 0⟩, rules := [{ kind := .duty, who := "producer of a covered vehicle", what := "keep vehicle certifications, records, and supporting documents for minimum five years", when := "minimum of five years from submission date", quote := "must make and keep, for a" },
+        { kind := .duty, who := "producer of a covered vehicle", what := "maintain and produce high-wage component records to DOL upon request", quote := "must also maintain any records related" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.103», "b", some 1⟩, rules := [{ kind := .duty, who := "exporter completing certification of origin", what := "keep certifications, records, and supporting documents for minimum five years", when := "minimum of five years from completion date", quote := "must keep, for a minimum of" },
+        { kind := .duty, who := "exporter completing certification of origin", what := "maintain and produce high-wage component records to DOL upon request", quote := "must also maintain any records related" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s182_104 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s182.104»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s182.104», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.104», "a/1", some 1⟩, rules := [{ kind := .duty, who := "importer", what := "maintain in-possession records relating to LVC and metal certifications", cond := ["claim based on exporter or producer certification of origin"], when := "minimum five years from importation date", quote := "must maintain, for a minimum of" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.104», "a/2", some 2⟩, rules := [{ kind := .duty, who := "importer", what := "maintain certifications and supporting records for LVC and metal requirements", cond := ["claim based on importer certification of origin"], when := "minimum five years from importation date", quote := "must maintain, for a minimum of" },
+        { kind := .duty, who := "importer", what := "maintain and produce high-wage component records to DOL upon request", cond := ["claim based on importer certification of origin"], quote := "must also maintain any records related" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.104», "b", some 3⟩, rules := [{ kind := .procedure, who := "importer", what := "maintain records as provided in § 163.5", refs := [⟨UsLaw.Cfr.T19.«s182.104», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s163.5», "", none⟩], quote := "must be maintained by importers as" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.104», "c", some 4⟩, rules := [{ kind := .other, who := "§ 182.104", what := "not preclude compliance with other applicable recordkeeping or reporting requirements", quote := "Nothing in this section precludes compliance" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s182_105 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s182.105»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s182.105», "a", some 0⟩, rules := [{ kind := .procedure, who := "CBP", what := "initiate verifications of automotive goods pursuant to § 182.72(a)", refs := [⟨UsLaw.Cfr.T19.«s182.72», "a", some 0⟩], quote := "CBP will initiate all verifications of" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.105», "b", some 1⟩, rules := [{ kind := .power, who := "CBP", what := "verify parts, components, or materials used in production of covered vehicle", refs := [⟨UsLaw.Cfr.T19.«s182.72», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s182.105», "d/1", some 6⟩], quote := "CBP may conduct a verification of" },
+        { kind := .definition, who := "producer", what := "applies to covered vehicle producer or part, component, or material producer", quote := "References to the term “producer” in" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.105», "c", some 2⟩, rules := [{ kind := .duty, who := "importer, exporter, and producer", what := "make required records available for inspection by CBP or DOL official", refs := [⟨UsLaw.Cfr.T19.«s182.103», "", none⟩, ⟨UsLaw.Cfr.T19.«s182.104», "", none⟩], quote := "must make all records that they" },
+        { kind := .exemption, who := "importer", what := "only make in-possession records available if claim based on exporter/producer certification", refs := [⟨UsLaw.Cfr.T19.«s182.104», "", none⟩], quote := "must only make those records in" },
+        { kind := .power, who := "CBP", what := "deny preferential tariff treatment for failure to maintain or provide access", quote := "CBP may deny the claim for" },
+        { kind := .duty, who := "part, component, or material producer", what := "make in-possession origin records available for inspection during verification", quote := "any records in the part, component" },
+        { kind := .power, who := "CBP", what := "consider part, component, or material non-originating if denied access to records", quote := "CBP may consider the part, component" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.105», "d", some 5⟩, rules := [{ kind := .procedure, who := "CBP", what := "conduct high-wage LVC verification in conjunction with DOL", refs := [⟨UsLaw.Usc.T19.«s4532», "e", some 99⟩], quote := "will conduct the verification in conjunction" },
+        { kind := .power, who := "DOL", what := "verify and determine compliance with high-wage components of LVC requirement", refs := [⟨UsLaw.Usc.T19.«s4532», "e", some 99⟩], quote := "DOL is responsible, pursuant to 19" },
+        { kind := .power, who := "CBP", what := "verify other LVC aspects and ultimately determine preferential treatment eligibility", refs := [⟨UsLaw.Usc.T19.«s4532», "e", some 99⟩], quote := "CBP is responsible for verifying all" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.105», "d/1", some 6⟩, rules := [{ kind := .duty, who := "CBP", what := "notify producer of verification and advise whether DOL will verify", refs := [⟨UsLaw.Cfr.T19.«s182.2», "", none⟩, ⟨UsLaw.Cfr.T19.«s182.73», "d/2", some 18⟩], quote := "CBP will notify the producer of" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.105», "d/2", some 7⟩, rules := [{ kind := .procedure, who := "CBP", what := "determine LVC compliance based in part on DOL determination and findings", refs := [⟨UsLaw.Cfr.T19.«s182.75», "", none⟩], quote := "CBP will determine whether the covered" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.105», "e", some 8⟩, rules := [{ kind := .right, who := "importer, exporter, or producer", what := "protest CBP determination of origin under part 174", refs := [⟨UsLaw.Cfr.T19.«s174.12», "a/6", some 6⟩], quote := "may protest a CBP determination of" },
+        { kind := .prohibition, who := "importer, exporter, or producer", what := "not obtain accelerated disposition of protest involving DOL high-wage review", cond := ["protest involves DOL analysis of high-wage LVC"], refs := [⟨UsLaw.Cfr.T19.«s174.22», "", none⟩], quote := "accelerated disposition of the protest will" },
+        { kind := .power, who := "DOL", what := "conduct administrative review of initial analysis and provide determination to CBP", refs := [⟨UsLaw.Usc.T19.«s4532», "e/6/A", some 116⟩], quote := "DOL is responsible, pursuant to 19" },
+        { kind := .duty, who := "CBP", what := "review and act on protest pursuant to part 174", quote := "CBP will review and act on" }] }],
+    worded := [some 0, some 1, some 2, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s182_106 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s182.106»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s182.106», "a", some 0⟩, rules := [{ kind := .effect, who := "covered vehicle", what := "originating pursuant to alternative staging regime", cond := ["conditions under paragraphs (a)(1) through (a)(5) are met"], refs := [⟨UsLaw.Cfr.T19.«s182.106», "a/1", some 1⟩, ⟨UsLaw.Cfr.T19.«s182.106», "a/2", some 2⟩, ⟨UsLaw.Cfr.T19.«s182.106», "a/3", some 3⟩, ⟨UsLaw.Cfr.T19.«s182.106», "a/4", some 4⟩, ⟨UsLaw.Cfr.T19.«s182.106», "a/5", some 5⟩], quote := "covered vehicle may be originating pursuant" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.106», "a/1", some 1⟩, rules := [{ kind := .effect, who := "covered vehicle", what := "must have alternative staging regime use authorized by USTR", quote := "Use of the alternative staging regime" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.106», "a/2", some 2⟩, rules := [{ kind := .effect, who := "covered vehicle", what := "must not have USTR determination of failure under 19 U.S.C. 4532(d)(5)", refs := [⟨UsLaw.Usc.T19.«s4532», "d/5", some 91⟩], quote := "USTR has not made a determination" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.106», "a/3", some 3⟩, rules := [{ kind := .effect, who := "covered vehicle", what := "alternative staging regime period must be in effect", quote := "alternative staging regime period is in" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.106», "a/4", some 4⟩, rules := [{ kind := .effect, who := "covered vehicle", what := "terms of alternative staging regime petition authorized by USTR are met", quote := "terms of the alternative staging regime" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.106», "a/5", some 5⟩, rules := [{ kind := .effect, who := "covered vehicle", what := "must meet part requirements unless regime explicitly exempts or modifies", exc := ["terms of regime specifically exempt or contain different requirements"], quote := "covered vehicle meets the requirements in" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.106», "b", some 6⟩, rules := [{ kind := .procedure, who := "CBP", what := "verify covered vehicle under alternative staging regime pursuant to § 182.105", refs := [⟨UsLaw.Cfr.T19.«s182.105», "", none⟩], quote := "CBP will conduct a verification of" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.106», "c", some 7⟩, rules := [{ kind := .duty, who := "producer", what := "submit vehicle certification covering only vehicles subject to alternative staging regime", cond := ["alternative staging regime exempts or modifies LVC or metal requirements"], refs := [⟨UsLaw.Cfr.T19.«s182.106», "c/1", some 8⟩, ⟨UsLaw.Cfr.T19.«s182.106», "c/2", some 9⟩, ⟨UsLaw.Cfr.T19.«s182.106», "c/3", some 10⟩, ⟨UsLaw.Cfr.T19.«s182.95», "", none⟩, ⟨UsLaw.Cfr.T19.«s182.96», "", none⟩, ⟨UsLaw.Cfr.T19.«s182.97», "", none⟩], quote := "producer must submit to CBP a" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.106», "c/1", some 8⟩, rules := [{ kind := .procedure, who := "vehicle certification", what := "include list of vehicles covered by alternative staging regime", quote := "list of the vehicles covered by" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.106», "c/2", some 9⟩, rules := [{ kind := .procedure, who := "vehicle certification", what := "include description of applicable exemption or different requirements", quote := "description of the applicable exemption or" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.106», "c/3", some 10⟩, rules := [{ kind := .procedure, who := "vehicle certification", what := "include authorized signature, date, and specified certifying statement", quote := "authorized signature, date, and the following" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s182_107 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s182.107»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s182.107», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.107», "a", some 0⟩, rules := [{ kind := .power, who := "CBP", what := "deny claim for preferential tariff treatment", cond := ["good fails LVC steel or aluminum requirements"], refs := [⟨UsLaw.Cfr.T19.«s182.93», "", none⟩, ⟨UsLaw.Cfr.T19.«s182.94», "", none⟩], quote := "CBP may deny any claim" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.107», "b", some 1⟩, rules := [{ kind := .power, who := "CBP", what := "deny claim for preferential tariff treatment", cond := ["producer fails submitting required certifications"], refs := [⟨UsLaw.Cfr.T19.«s182.95», "", none⟩, ⟨UsLaw.Cfr.T19.«s182.96», "", none⟩, ⟨UsLaw.Cfr.T19.«s182.97», "", none⟩], quote := "CBP may deny any claim" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.107», "c", some 2⟩, rules := [{ kind := .power, who := "CBP", what := "deny claim for preferential tariff treatment", cond := ["certification is not properly filed"], refs := [⟨UsLaw.Cfr.T19.«s182.95», "", none⟩, ⟨UsLaw.Cfr.T19.«s182.96», "", none⟩, ⟨UsLaw.Cfr.T19.«s182.97», "", none⟩], quote := "CBP may deny any claim" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.107», "d", some 3⟩, rules := [{ kind := .power, who := "CBP", what := "deny claim for preferential tariff treatment", cond := ["certification is invalid after properly filed"], quote := "CBP may deny any claim" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.107», "e", some 4⟩, rules := [{ kind := .power, who := "CBP", what := "deny claim for preferential tariff treatment", cond := ["person fails maintaining vehicle records"], refs := [⟨UsLaw.Cfr.T19.«s182.103», "", none⟩, ⟨UsLaw.Cfr.T19.«s182.104», "", none⟩], quote := "CBP may deny any claim" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.107», "f", some 5⟩, rules := [{ kind := .power, who := "CBP", what := "deny claim for preferential tariff treatment", cond := ["person fails providing records to official"], refs := [⟨UsLaw.Cfr.T19.«s182.105», "c", some 2⟩], quote := "CBP may deny any claim" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.107», "g", some 6⟩, rules := [{ kind := .power, who := "CBP", what := "deny claim for preferential tariff treatment", cond := ["any other reason in 182.75(c)(2) applies"], refs := [⟨UsLaw.Cfr.T19.«s182.75», "c/2", some 7⟩], quote := "CBP may deny any claim" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s182_11 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s182.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s182.11», "a", some 0⟩, rules := [{ kind := .permission, who := "importer", what := "make USMCA preferential tariff treatment claim based on valid certification", refs := [⟨UsLaw.Cfr.T19.«s182.12», "", none⟩], quote := "An importer may make a claim" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.11», "b", some 1⟩, rules := [{ kind := .procedure, who := "importer", what := "make claim by prefixing HTSUS subheading with S or S+", quote := "The claim is made by including" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.11», "c", some 2⟩, rules := [{ kind := .duty, who := "importer", what := "promptly and voluntarily correct claim, pay duties due, and submit statement", cond := ["certification is based on inaccurate information or invalid"], refs := [⟨UsLaw.Cfr.T19.«s182.122», "", none⟩, ⟨UsLaw.Cfr.T19.«s182.124», "", none⟩], quote := "importer must promptly and voluntarily correct" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s182_111 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s182.111»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s182.111», "a", some 0⟩, rules := [{ kind := .definition, who := "commercial samples of negligible value", what := "commercial samples under one dollar or marked unsuitable", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.111», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.111», "b/1", some 2⟩, rules := [{ kind := .effect, who := "commercial samples of negligible value", what := "qualify for duty-free entry", cond := ["imported solely to solicit orders", "properly marked if valued over one dollar"], refs := [⟨UsLaw.Cfr.T19.«s182.111», "b/2", some 3⟩], quote := "will qualify for duty-free entry" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.111», "b/2", some 3⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s182_112 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s182.112»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s182.112», "a", some 0⟩, rules := [{ kind := .definition, who := "repairs or alterations", what := "restoration renovation or other non-essential-changing treatment", quote := "" },
+        { kind := .right, who := "good returned after repair or alteration", what := "eligible for duty-free treatment", exc := ["ineligible under paragraph b"], refs := [⟨UsLaw.Cfr.T19.«s182.112», "b", some 1⟩], quote := "are eligible for duty-free treatment" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.112», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.112», "b/1", some 2⟩, rules := [{ kind := .effect, who := "good incomplete as exported", what := "not eligible for duty-free treatment", quote := "will not apply to goods" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.112», "b/2", some 3⟩, rules := [{ kind := .effect, who := "duty-deferral good not re-imported under duty-deferral", what := "not eligible for duty-free treatment", quote := "will not apply to goods" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.112», "c", some 4⟩, rules := [{ kind := .procedure, who := "person entering returned repaired goods", what := "follow documentary requirements of section 10.8", refs := [⟨UsLaw.Cfr.T19.«s10.8», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s10.8», "b", some 3⟩, ⟨UsLaw.Cfr.T19.«s10.8», "c", some 4⟩], quote := "will apply in connection with the entry" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s182_12 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s182.12»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s182.12», "a", some 0⟩, rules := [{ kind := .duty, who := "importer", what := "submit copy of certification of origin upon CBP request", cond := ["claim made pursuant to § 182.11(b)"], refs := [⟨UsLaw.Cfr.T19.«s182.11», "b", some 1⟩], quote := "must submit, at the request of" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.12», "a/1", some 1⟩, rules := [{ kind := .duty, who := "certifier", what := "provide certification of origin in writing or electronically via authorized means", quote := "must be in writing or must" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.12», "a/2", some 2⟩, rules := [{ kind := .permission, who := "certifier", what := "provide certification on invoice or other document", exc := ["issued in non-USMCA country territory"], quote := "May be provided on an invoice" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.12», "a/3", some 3⟩, rules := [{ kind := .duty, who := "importer", what := "possess certification of origin when making claim for preferential treatment", quote := "Must be in the possession of" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.12», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.12», "a/4/i", some 5⟩, rules := [{ kind := .duty, who := "certifier", what := "state whether certifier is importer, exporter, or producer", quote := "Whether the certifier is the importer" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.12», "a/4/ii", some 6⟩, rules := [{ kind := .duty, who := "certifier", what := "include certifier's name, title, address, telephone number, and email address", quote := "certifier's name, title, address (including" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.12», "a/4/iii", some 7⟩, rules := [{ kind := .duty, who := "certifier", what := "include exporter's name, address, email address, and telephone number", cond := ["different from certifier"], exc := ["producer certifier does not know exporter identity"], quote := "exporter's name, address (including country)" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.12», "a/4/iv", some 8⟩, rules := [{ kind := .duty, who := "certifier", what := "include producer's identifying details, Various, or list of producers", cond := ["different from certifier or exporter"], refs := [⟨UsLaw.Cfr.T19.«s182.12», "c", some 22⟩], quote := "producer's name, address (including country)" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.12», "a/4/v", some 9⟩, rules := [{ kind := .duty, who := "certifier", what := "include importer's name, address, email, and phone, or Various/list", cond := ["known"], quote := "If known, the importer's name" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.12», "a/4/vi", some 10⟩, rules := [{ kind := .duty, who := "certifier", what := "include details of responsible official or authorized agent signing certification", quote := "legal name, address (including country), telephone" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.12», "a/4/vii", some 11⟩, rules := [{ kind := .duty, who := "certifier", what := "include sufficiently detailed description of good relating to invoice and HS", quote := "description of the good for which" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.12», "a/4/viii", some 12⟩, rules := [{ kind := .duty, who := "certifier", what := "include HTSUS tariff classification to six or more digits", quote := "HTSUS tariff classification, to six or" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.12», "a/4/ix", some 13⟩, rules := [{ kind := .duty, who := "certifier", what := "include applicable General Note 11 HTSUS rule of origin", quote := "applicable rule of origin set forth" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.12», "a/4/x", some 14⟩, rules := [{ kind := .duty, who := "certifier", what := "include specified Schedule II statement", cond := ["good listed in Schedule II of Appendix A"], quote := "following statement must be included: “Schedule" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.12», "a/4/xi", some 15⟩, rules := [{ kind := .duty, who := "certifier", what := "include invoice number related to exportation", cond := ["single shipment and known"], quote := "invoice number related to the exportation" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.12», "a/4/xii", some 16⟩, rules := [{ kind := .duty, who := "certifier", what := "specify blanket period not exceeding 12 months", cond := ["blanket certification for multiple shipments"], quote := "period that the certification covers" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.12», "a/5", some 17⟩, rules := [{ kind := .duty, who := "certifier", what := "include required certification and recordkeeping statement", quote := "Must include the following statement: “I" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.12», "b", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.12», "b/1", some 19⟩, rules := [{ kind := .effect, who := "exporter address", what := "deemed place of export in USMCA country territory", refs := [⟨UsLaw.Cfr.T19.«s182.12», "a/4/iii", some 7⟩], quote := "is the place of export of" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.12», "b/2", some 20⟩, rules := [{ kind := .effect, who := "producer address", what := "deemed place of production in USMCA country territory", refs := [⟨UsLaw.Cfr.T19.«s182.12», "a/4/iv", some 8⟩], quote := "is the place of production of" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.12», "b/3", some 21⟩, rules := [{ kind := .duty, who := "certifier", what := "provide importer address located in USMCA country territory", refs := [⟨UsLaw.Cfr.T19.«s182.12», "a/4/v", some 9⟩], quote := "address of the importer provided under" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.12», "c", some 22⟩, rules := [{ kind := .permission, who := "person", what := "state Available upon request by the importing authorities for producer info", cond := ["person wishes producer information to remain confidential"], refs := [⟨UsLaw.Cfr.T19.«s182.12», "a/4/iv", some 8⟩], quote := "person that wishes for this information" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.12», "d", some 23⟩, rules := [{ kind := .duty, who := "certifier", what := "have responsible official or authorized agent sign and date certification", refs := [⟨UsLaw.Cfr.T19.«s182.12», "a", some 0⟩], quote := "must be signed and dated by" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.12», "e", some 24⟩, rules := [{ kind := .duty, who := "certifier", what := "complete certification of origin in English, French, or Spanish", quote := "must be completed in English, French" },
+        { kind := .power, who := "CBP", what := "require importer to submit English translation of non-English certification", cond := ["certification of origin is not in English"], quote := "CBP may require the importer to" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.12», "f/1", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.12», "f/1/i", some 27⟩, rules := [{ kind := .permission, who := "certifier", what := "complete certification on basis of having information demonstrating good originates", quote := "having information, including documents, that demonstrate" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.12», "f/1/ii", some 28⟩, rules := [{ kind := .permission, who := "exporter", what := "complete certification based on reasonable reliance on producer written representation", cond := ["exporter is not the producer"], quote := "reasonable reliance on the producer's written" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.12», "f/2", some 29⟩, rules := [{ kind := .prohibition, who := "CBP", what := "require exporter or producer to complete or provide certification or representation", quote := "CBP may not require that an" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.12», "g", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.12», "g/1", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.12», "g/1/i", some 32⟩, rules := [{ kind := .permission, who := "certifier", what := "apply certification to single shipment resulting in one or more entries", quote := "single shipment of goods that results" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.12», "g/1/ii", some 33⟩, rules := [{ kind := .permission, who := "certifier", what := "apply certification to multiple shipments resulting in one entry", quote := "More than one shipment of goods" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.12», "g/2", some 34⟩, rules := [{ kind := .permission, who := "certifier", what := "apply blanket certification to multiple shipments within specified 12-month period", quote := "Multiple shipments of identical goods into" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.12», "h", some 35⟩, rules := [{ kind := .effect, who := "certification of origin", what := "valid for four years following completion date", cond := ["properly completed, signed, and dated"], quote := "accepted as valid for four years" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35] }
+
+noncomputable def c_s182_121 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s182.121»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s182.121», "", none⟩, rules := [{ kind := .effect, who := "penalties for customs violations", what := "apply to violations relating to USMCA", quote := "will also apply to U.S. importers" }] }],
+    worded := [none] }
+
+noncomputable def c_s182_122 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s182.122»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s182.122», "", none⟩, rules := [{ kind := .exemption, who := "importer making corrected claim", what := "exempt from penalties under 19 USC 1592", cond := ["corrected claim promptly voluntarily made"], refs := [⟨UsLaw.Cfr.T19.«s182.11», "c", some 2⟩, ⟨UsLaw.Cfr.T19.«s182.124», "", none⟩, ⟨UsLaw.Usc.T19.«s1592», "", none⟩], quote := "will not be subject to civil" }] }],
+    worded := [none] }
+
+noncomputable def c_s182_123 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s182.123»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s182.123», "", none⟩, rules := [{ kind := .exemption, who := "exporter or producer completing certification", what := "exempt from penalties under 19 USC 1592", cond := ["provides written notification promptly and voluntarily"], refs := [⟨UsLaw.Cfr.T19.«s182.21», "b", some 1⟩, ⟨UsLaw.Cfr.T19.«s182.124», "", none⟩, ⟨UsLaw.Usc.T19.«s1592», "", none⟩], quote := "will not be imposed on an exporter" }] }],
+    worded := [none] }
+
+noncomputable def c_s182_124 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s182.124»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s182.124», "a", some 0⟩, rules := [{ kind := .definition, who := "promptly and voluntarily", what := "action meeting timing statement and tender requirements", exc := ["exception under paragraph b applies"], refs := [⟨UsLaw.Cfr.T19.«s182.124», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T19.«s182.124», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T19.«s182.124», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T19.«s182.124», "a/2", some 5⟩, ⟨UsLaw.Cfr.T19.«s182.124», "a/3", some 6⟩, ⟨UsLaw.Cfr.T19.«s182.124», "b", some 7⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.124», "a/1/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.124», "a/1/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.124», "a/1/iii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.124», "a/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.124», "a/3", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.124», "b", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.124», "c", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.124», "c/1", some 11⟩, rules := [{ kind := .procedure, who := "person making corrected claim", what := "identify class or kind of good", refs := [⟨UsLaw.Cfr.T19.«s182.124», "c", some 10⟩], quote := "Identifies the class or kind" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.124», "c/2", some 12⟩, rules := [{ kind := .procedure, who := "importer making corrected claim", what := "identify each affected import transaction", refs := [⟨UsLaw.Cfr.T19.«s182.124», "c", some 10⟩], quote := "identifies each affected import transaction" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.124», "c/3", some 13⟩, rules := [{ kind := .procedure, who := "exporter or producer providing notification", what := "identify each affected export transaction", refs := [⟨UsLaw.Cfr.T19.«s182.124», "c", some 10⟩], quote := "identifies each affected export transaction" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.124», "c/4", some 14⟩, rules := [{ kind := .procedure, who := "person making corrected claim", what := "specify nature of incorrect statements or omissions", refs := [⟨UsLaw.Cfr.T19.«s182.124», "c", some 10⟩], quote := "Specifies the nature of the incorrect" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.124», "c/5", some 15⟩, rules := [{ kind := .procedure, who := "person making corrected claim", what := "set forth true information and agree to supplement", refs := [⟨UsLaw.Cfr.T19.«s182.124», "c", some 10⟩], quote := "Sets forth, to the best" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.124», "d", some 16⟩, rules := [{ kind := .duty, who := "importer making corrected claim", what := "tender actual loss of duties", when := "at claim or within 30 days", quote := "must tender any actual loss" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.124», "b/1", some 8⟩, rules := [{ kind := .prohibition, who := "person who acted fraudulently", what := "make voluntary correction of claim or certification", quote := "may not make a voluntary correction" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.124», "b/2", some 9⟩, rules := [{ kind := .prohibition, who := "importer aware of invalidity", what := "make voluntary correction of subsequent claims", quote := "may not make a voluntary correction" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s182_13 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s182.13»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s182.13», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.13», "a/1", some 1⟩, rules := [{ kind := .effect, who := "importer", what := "deemed to state good originates based on valid certification of origin", cond := ["importer claims USMCA preferential tariff treatment"], quote := "deemed to have made a statement" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.13», "a/2", some 2⟩, rules := [{ kind := .duty, who := "importer", what := "maintain responsibility for truthfulness of claim and certification data", cond := ["importer claims USMCA preferential tariff treatment"], refs := [⟨UsLaw.Cfr.T19.«s182.12», "", none⟩], quote := "responsible for the truthfulness of the" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.13», "a/3", some 3⟩, rules := [{ kind := .duty, who := "importer", what := "submit requested supporting documents or arrange direct submission by certifier", cond := ["CBP requests supporting documents"], quote := "responsible for submitting supporting documents requested" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.13», "b", some 4⟩, rules := [{ kind := .exemption, who := "importer", what := "exempt from 19 U.S.C. 1592 penalties for incorrect claim or certification", cond := ["promptly and voluntarily corrects, pays fees, submits statement"], refs := [⟨UsLaw.Cfr.T19.«s182.122», "", none⟩, ⟨UsLaw.Cfr.T19.«s182.124», "", none⟩], quote := "will not be subject to civil" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s182_14 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s182.14»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s182.14», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.14», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "importer", what := "exempt from submitting copy of certification of origin for non-commercial importation", exc := ["b"], refs := [⟨UsLaw.Cfr.T19.«s182.14», "b", some 3⟩, ⟨UsLaw.Cfr.T19.«s182.12», "", none⟩], quote := "non-commercial importation of a good" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.14», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "importer", what := "exempt from submitting certification copy for commercial importation value <= $2,500", exc := ["b"], amt := "<= $2,500", refs := [⟨UsLaw.Cfr.T19.«s182.14», "b", some 3⟩, ⟨UsLaw.Cfr.T19.«s182.12», "", none⟩], quote := "value of the originating goods does" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.14», "b", some 3⟩, rules := [{ kind := .duty, who := "CBP", what := "notify importer to submit certification copy for evasive series importations", cond := ["importation is part of evasive series"], refs := [⟨UsLaw.Cfr.T19.«s182.14», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s182.12», "", none⟩], quote := "CBP will notify the importer that" },
+        { kind := .duty, who := "importer", what := "submit copy of certification of origin within 30 days of notice", when := "within 30 days from notice date", quote := "importer must submit such a copy" },
+        { kind := .penalty, who := "importer", what := "denial of preferential tariff treatment claim", cond := ["failure to timely submit certification copy"], quote := "will result in denial of the" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s182_15 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s182.15»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s182.15», "a", some 0⟩, rules := [{ kind := .duty, who := "importer", what := "maintain records demonstrating USMCA qualification for at least five years", when := "minimum of 5 years post-importation", quote := "maintain for a minimum of five" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.15», "b", some 1⟩, rules := [{ kind := .duty, who := "importer", what := "maintain USMCA records and documents as provided in § 163.5", refs := [⟨UsLaw.Cfr.T19.«s182.15», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s163.5», "", none⟩], quote := "must be maintained by importers as" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s182_16 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s182.16»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s182.16», "a", some 0⟩, rules := [{ kind := .power, who := "CBP", what := "deny preferential tariff treatment to imported good", cond := ["importer fails to comply with subpart requirements"], refs := [⟨UsLaw.Cfr.T19.«s182.12», "", none⟩, ⟨UsLaw.Cfr.T19.«s182.14», "", none⟩], quote := "CBP may deny preferential tariff treatment" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.16», "b", some 1⟩, rules := [{ kind := .power, who := "CBP", what := "deny preferential tariff treatment to transported good", cond := ["good transported outside USMCA and transshipment evidence unsatisfied"], quote := "CBP nevertheless may deny preferential tariff" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s182_2 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s182.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s182.2», "a", some 0⟩, rules := [{ kind := .duty, who := "CBP", what := "maintain confidentiality of trade secrets, PII, and privileged commercial info", exc := ["b"], refs := [⟨UsLaw.Cfr.T19.«s182.2», "b", some 1⟩], quote := "CBP must maintain the confidentiality of" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.2», "b", some 1⟩, rules := [{ kind := .power, who := "CBP", what := "disclose confidential information to third parties and USMCA countries", cond := ["for customs administration or enforcement", "or authorized by law"], quote := "CBP may only disclose the confidential" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s182_21 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s182.21»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s182.21», "a", some 0⟩, rules := [{ kind := .duty, who := "exporter or producer", what := "provide copy of certification of origin to CBP", when := "upon request", quote := "must provide a copy of the certification" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.21», "b", some 1⟩, rules := [{ kind := .duty, who := "exporter or producer", what := "promptly and voluntarily notify recipient of error in writing", cond := ["believes certification contains or based on incorrect information"], refs := [⟨UsLaw.Cfr.T19.«s182.124», "", none⟩], quote := "must promptly and voluntarily notify every person" },
+        { kind := .duty, who := "exporter or producer", what := "give notification of incorrect certification to CBP", cond := ["believes certification contains or based on incorrect information"], refs := [⟨UsLaw.Cfr.T19.«s182.124», "", none⟩], quote := "Notification of an incorrect certification must also" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.21», "c", some 2⟩, rules := [{ kind := .duty, who := "exporter or producer", what := "maintain all records and supporting documents relating to origin", when := "at least 5 years after certification date", refs := [⟨UsLaw.Cfr.T19.«s182.21», "c/1/i", some 4⟩, ⟨UsLaw.Cfr.T19.«s182.21», "c/1/ii", some 5⟩, ⟨UsLaw.Cfr.T19.«s182.21», "c/1/iii", some 6⟩], quote := "must maintain, for a period of at" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.21», "c/1/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.21», "c/1/ii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.21», "c/1/iii", some 6⟩, rules := [{ kind := .procedure, who := "exporter or producer", what := "maintain records as provided in § 163.5", refs := [⟨UsLaw.Cfr.T19.«s163.5», "", none⟩], quote := "must be maintained as provided in § 163.5" },
+        { kind := .duty, who := "exporter or producer", what := "store and make records available to CBP official", quote := "must be stored and made available for examination" }] }],
+    worded := [some 0, some 1, some 2, some 4, some 5, some 6] }
+
+noncomputable def c_s182_31 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s182.31»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s182.31», "", none⟩, rules := [{ kind := .right, who := "importer", what := "file claim for refund of excess customs duties", when := "within 1 year after importation date", refs := [⟨UsLaw.Cfr.T19.«s182.32», "", none⟩, ⟨UsLaw.Usc.T19.«s1520», "d", some 7⟩], quote := "may file a claim for a refund" },
+        { kind := .power, who := "CBP", what := "refund excess customs duties by liquidation or reliquidation", exc := ["importer fails to comply with applicable requirements"], refs := [⟨UsLaw.Cfr.T19.«s182.33», "", none⟩], quote := "CBP may refund any excess customs duties" }] }],
+    worded := [none] }
+
+noncomputable def c_s182_32 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s182.32»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s182.32», "a", some 0⟩, rules := [{ kind := .procedure, who := "claimant", what := "file post-importation refund claim with CBP port or electronically", quote := "must be filed with CBP, either at" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.32», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.32», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "claimant", what := "present declaration stating good was originating at importation", refs := [⟨UsLaw.Cfr.T19.«s182.32», "b", some 1⟩], quote := "stating that the good was an originating" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.32», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "claimant", what := "present copy of certification of origin demonstrating qualification", refs := [⟨UsLaw.Cfr.T19.«s182.32», "b", some 1⟩, ⟨UsLaw.Cfr.T19.«s182.12», "", none⟩], quote := "copy of a written or electronic certification" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.32», "b/3", some 4⟩, rules := [{ kind := .procedure, who := "claimant", what := "present statement whether importer provided entry summary to others", refs := [⟨UsLaw.Cfr.T19.«s182.32», "b", some 1⟩], quote := "statement indicating whether the importer of the" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.32», "b/4", some 5⟩, rules := [{ kind := .procedure, who := "claimant", what := "present statement indicating whether protest, petition, or reliquidation filed", refs := [⟨UsLaw.Cfr.T19.«s182.32», "b", some 1⟩], quote := "statement indicating whether or not any person" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s182_33 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s182.33»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s182.33», "a", some 0⟩, rules := [{ kind := .duty, who := "CBP", what := "determine whether entry has been liquidated and final", refs := [⟨UsLaw.Cfr.T19.«s182.32», "", none⟩], quote := "CBP will determine whether the entry covering" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.33», "b", some 1⟩, rules := [{ kind := .duty, who := "CBP", what := "suspend action on claim until protest or review final", cond := ["protest, petition, reliquidation request, or summons pending"], refs := [⟨UsLaw.Cfr.T19.«s182.32», "", none⟩], quote := "CBP will suspend action on the claim" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.33», "c", some 2⟩, rules := [{ kind := .duty, who := "CBP", what := "consider refund claim in connection with unliquidated entry liquidation", cond := ["claim should be allowed", "entry unliquidated"], refs := [⟨UsLaw.Cfr.T19.«s182.32», "", none⟩], quote := "CBP will take into account the claim" },
+        { kind := .duty, who := "CBP", what := "reliquidate entry to effect refund of customs duties", cond := ["claim should be allowed", "entry liquidated"], refs := [⟨UsLaw.Cfr.T19.«s182.32», "", none⟩], quote := "the entry must be reliquidated in order" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.33», "d", some 5⟩, rules := [{ kind := .power, who := "CBP", what := "deny refund claim for untimeliness, noncompliance, or origin failure", refs := [⟨UsLaw.Cfr.T19.«s182.32», "", none⟩], quote := "CBP may deny a claim for a" },
+        { kind := .duty, who := "CBP", what := "deny claim during liquidation and give notice of denial", cond := ["claim denied", "entry unliquidated"], refs := [⟨UsLaw.Cfr.T19.«s182.32», "", none⟩], quote := "CBP will deny the claim in connection" },
+        { kind := .permission, who := "CBP", what := "deny claim without reliquidation or in reliquidation", cond := ["claim denied", "entry liquidated"], refs := [⟨UsLaw.Cfr.T19.«s182.32», "", none⟩], quote := "claim may be denied without reliquidation" }] }],
+    worded := [some 0, some 1, some 2, some 5] }
+
+noncomputable def c_s182_41 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s182.41»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s182.41», "", none⟩, rules := [{ kind := .effect, who := "USMCA drawback provisions", what := "apply to goods entered or withdrawn on or after 2020-07-01", when := "on or after July 1, 2020", refs := [⟨UsLaw.Usc.T19.«s4534», "", none⟩], quote := "apply to goods which are entered for" }] }],
+    worded := [none] }
+
+noncomputable def c_s182_42 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s182.42»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s182.42», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.42», "a", some 0⟩, rules := [{ kind := .prohibition, who := "CBP", what := "grant drawback on antidumping and countervailing duties", quote := "Antidumping and countervailing duties" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.42», "b", some 1⟩, rules := [{ kind := .prohibition, who := "CBP", what := "grant drawback on premium collected regarding quantitative import restrictions", quote := "A premium offered or collected on a" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.42», "c", some 2⟩, rules := [{ kind := .prohibition, who := "CBP", what := "grant payment under unused merchandise substitution drawback for petroleum derivatives", refs := [⟨UsLaw.Cfr.T19.«s190.173», "", none⟩, ⟨UsLaw.Usc.T19.«s1313», "c/2", some 23⟩, ⟨UsLaw.Usc.T19.«s1313», "j/2", some 39⟩, ⟨UsLaw.Usc.T19.«s1313», "p", some 126⟩], quote := "There will be no payment of such" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s182_43 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s182.43»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s182.43», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.43», "a", some 0⟩, rules := [{ kind := .permission, who := "importer", what := "receive drawback on entered good subsequently exported to Canada or Mexico", exc := ["otherwise provided in this subpart"], quote := "drawback is authorized for an imported good" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.43», "b", some 1⟩, rules := [{ kind := .permission, who := "importer", what := "receive drawback on entered good used to produce exported good", exc := ["otherwise provided in this subpart"], quote := "Used as a material in the production" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.43», "c", some 2⟩, rules := [{ kind := .permission, who := "importer", what := "receive drawback on entered good substituted and used to produce exported good", exc := ["otherwise provided in this subpart"], refs := [⟨UsLaw.Cfr.T19.«s182.44», "d", some 5⟩], quote := "Substituted by a good of the same" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s182_44 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s182.44»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s182.44», "a", some 0⟩, rules := [{ kind := .power, who := "United States", what := "grant drawback on lesser of US duties or export-country duties", exc := ["goods specified in § 182.45"], refs := [⟨UsLaw.Cfr.T19.«s182.44», "a/1", some 1⟩, ⟨UsLaw.Cfr.T19.«s182.44», "a/2", some 2⟩, ⟨UsLaw.Cfr.T19.«s182.45», "", none⟩], quote := "drawback of the duties previously paid upon" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.44», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.44», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.44», "b", some 3⟩, rules := [{ kind := .procedure, who := "CBP", what := "determine relative value and duty comparison separately per individual exported good", refs := [⟨UsLaw.Cfr.T19.«s182.44», "a/1", some 1⟩, ⟨UsLaw.Cfr.T19.«s182.44», "a/2", some 2⟩], quote := "will be made, separately with reference" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.44», "c", some 4⟩, rules := [{ kind := .effect, who := "drawback under 19 U.S.C. 1313(a)", what := "not exceed 99 percent of duty paid into US", refs := [⟨UsLaw.Usc.T19.«s1313», "a", some 0⟩], quote := "may not exceed 99 percent of" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.44», "d", some 5⟩, rules := [{ kind := .effect, who := "drawback under 19 U.S.C. 1313(b)", what := "equal amount allowed had substituted merchandise been imported", refs := [⟨UsLaw.Usc.T19.«s1313», "b", some 1⟩], quote := "is the same as that which would" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.44», "d/1", some 6⟩, rules := [{ kind := .definition, who := "same kind and quality", what := "8-digit HTSUS substitution standard under 19 U.S.C. 1313(b)(1)", refs := [⟨UsLaw.Cfr.T19.«s190.2», "", none⟩, ⟨UsLaw.Cfr.T19.«s190.22», "a/1/i", some 2⟩, ⟨UsLaw.Usc.T19.«s1313», "b/1", some 2⟩], quote := "term “same kind and quality” has the" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.44», "d/2", some 7⟩, rules := [{ kind := .definition, who := "same kind and quality", what := "8-digit HTSUS substitution standard under 19 U.S.C. 1313(b)(4)", scope := "sought chemical elements", refs := [⟨UsLaw.Cfr.T19.«s190.22», "a/2", some 11⟩, ⟨UsLaw.Usc.T19.«s1313», "b/4", some 10⟩], quote := "term “same kind and quality” has the" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.44», "e", some 8⟩, rules := [{ kind := .right, who := "claimant", what := "receive drawback of duties paid on imported salt", cond := ["cured meats exported to Canada or Mexico"], amt := "not less than $100", refs := [⟨UsLaw.Usc.T19.«s1313», "f", some 27⟩], quote := "eligible for drawback in aggregate amounts" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.44», "f", some 9⟩, rules := [{ kind := .right, who := "claimant", what := "receive drawback of duties paid on imported parts", cond := ["overhauled jet aircraft engine exported to Canada or Mexico"], amt := "not less than $100", refs := [⟨UsLaw.Usc.T19.«s1313», "h", some 29⟩], quote := "eligible for drawback of duties paid" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.44», "g", some 10⟩, rules := [{ kind := .permission, who := "claimant", what := "receive drawback on unused good shipped in changed condition", exc := ["shipment does not constitute exportation under § 1313(j)(4)"], refs := [⟨UsLaw.Cfr.T19.«s182.45», "b/1", some 5⟩, ⟨UsLaw.Usc.T19.«s1313», "j/1", some 34⟩, ⟨UsLaw.Usc.T19.«s1313», "j/4", some 50⟩], quote := "may be eligible for drawback under" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.44», "h", some 11⟩, rules := [{ kind := .effect, who := "drawback under 19 U.S.C. 1313(p)", what := "not exceed drawback attributable to manufactured derivative", refs := [⟨UsLaw.Cfr.T19.«s190.174», "", none⟩, ⟨UsLaw.Usc.T19.«s1313», "a", some 0⟩, ⟨UsLaw.Usc.T19.«s1313», "b", some 1⟩, ⟨UsLaw.Usc.T19.«s1313», "p", some 126⟩], quote := "may not exceed the amount of" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.44», "h/i", some 12⟩, rules := [{ kind := .effect, who := "drawback under 19 U.S.C. 1313(c)(1)(C)(ii)", what := "not exceed 99 percent of duty paid into US", refs := [⟨UsLaw.Cfr.T19.«s182.42», "c", some 2⟩, ⟨UsLaw.Usc.T19.«s1313», "c/1/C/ii", some 21⟩, ⟨UsLaw.Usc.T19.«s1313», "c/2", some 23⟩], quote := "may not exceed 99 percent of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s182_45 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s182.45»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s182.45», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.45», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.45», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.45», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.45», "b", some 4⟩, rules := [{ kind := .right, who := "claimant", what := "receive full drawback under 19 U.S.C. 1313(j)(1)", cond := ["imported good exported to Canada or Mexico same condition"], refs := [⟨UsLaw.Cfr.T19.«s182.44», "", none⟩, ⟨UsLaw.Usc.T19.«s1313», "j/1", some 34⟩], quote := "eligible for drawback under 19 U.S.C." }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.45», "b/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.45», "b/1/i", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.45», "b/1/ii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.45», "b/1/iii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.45», "b/1/iv", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.45», "b/1/v", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.45», "b/1/vi", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.45», "b/2", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.45», "b/2/ii", some 16⟩, rules := [{ kind := .prohibition, who := "claimant", what := "commingle Mexican agricultural goods with fungible US agricultural goods", scope := "same condition drawback", quote := "Agricultural goods imported from Mexico may not" },
+        { kind := .right, who := "claimant", what := "receive full drawback on nonconforming goods or unauthorized shipment", cond := ["good exported to Canada or Mexico"], refs := [⟨UsLaw.Cfr.T19.«s182.44», "", none⟩, ⟨UsLaw.Usc.T19.«s1313», "c/1/C/i", some 20⟩], quote := "eligible for drawback under 19 U.S.C." },
+        { kind := .right, who := "claimant", what := "receive full drawback on qualifying sugar goods", cond := ["exported to Canada or Mexico"], refs := [⟨UsLaw.Cfr.T19.«s182.44», "", none⟩], quote := "eligible for drawback without regard to" },
+        { kind := .right, who := "claimant", what := "receive full drawback on goods under USMCA 2.5.6(g)", cond := ["exported to Canada"], refs := [⟨UsLaw.Cfr.T19.«s182.44», "", none⟩, ⟨UsLaw.Usc.T19.«s4534», "a/7", some 24⟩, ⟨UsLaw.Usc.T19.«s4534», "a/8", some 25⟩], quote := "eligible for drawback without regard to" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.45», "f/1", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.45», "f/2", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.45», "f/3", some 23⟩, rules := [{ kind := .right, who := "claimant", what := "receive full drawback upon exportation of delivered goods", refs := [⟨UsLaw.Cfr.T19.«s182.44», "", none⟩, ⟨UsLaw.Cfr.T19.«s182.45», "f/1", some 21⟩, ⟨UsLaw.Cfr.T19.«s182.45», "f/2", some 22⟩], quote := "eligible upon exportation for drawback without" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 16, some 21, some 22, some 23] }
+
+noncomputable def c_s182_46 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s182.46»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s182.46», "a", some 0⟩, rules := [{ kind := .procedure, who := "claimant", what := "file drawback claim within 5 years after importation", exc := ["CBP official responsible for untimely filing"], when := "within 5 years after date of importation", quote := "must be filed within 5 years" },
+        { kind := .effect, who := "drawback", what := "allowed only if good exported within 5 years after importation", when := "within 5 years after importation", quote := "Drawback will be allowed only if" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.46», "b", some 1⟩, rules := [{ kind := .procedure, who := "claimant", what := "file drawback claim electronically through CBP-authorized system", refs := [⟨UsLaw.Cfr.T19.«s190.51», "", none⟩], quote := "must be filed electronically through a CBP-authorized" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s182_47 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s182.47»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s182.47», "a", some 0⟩, rules := [{ kind := .effect, who := "drawback claim", what := "be granted", refs := [⟨UsLaw.Cfr.T19.«s182.46», "", none⟩], quote := "A claim for drawback will be granted" },
+        { kind := .duty, who := "drawback claimant", what := "follow part 190 procedures", exc := ["otherwise provided in this subpart"], quote := "must be in accordance with the provisions" },
+        { kind := .duty, who := "drawback claimant", what := "file drawback claim separately from part 190 claims", quote := "must be filed separately from any part" },
+        { kind := .effect, who := "drawback claim", what := "be considered abandoned", cond := ["inappropriately filed or not completed timely"], refs := [⟨UsLaw.Cfr.T19.«s182.46», "", none⟩], quote := "will be considered abandoned" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.47», "b", some 1⟩, rules := [{ kind := .duty, who := "drawback claimant", what := "include completed drawback entry, export evidence, supporting documents", quote := "must consist of the filing of the" },
+        { kind := .duty, who := "drawback claimant", what := "file entry using indicator USMCA Drawback", quote := "must be filed using the indicator “USMCA" },
+        { kind := .effect, who := "drawback claim", what := "be incomplete", cond := ["missing documentation or incorrect customs forms"], quote := "will result in an incomplete drawback claim" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.47», "b/2/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.47», "b/2/i/A", some 5⟩, rules := [{ kind := .duty, who := "drawback claimant", what := "submit manufacturing drawback ruling number", scope := "manufacturing drawback claim", refs := [⟨UsLaw.Cfr.T19.«s182.47», "b/2/i", some 4⟩], quote := "A manufacturing drawback ruling number" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.47», "b/2/i/B", some 6⟩, rules := [{ kind := .duty, who := "drawback claimant", what := "submit CBP Form 7501 or entry number", scope := "manufacturing drawback claim", refs := [⟨UsLaw.Cfr.T19.«s182.47», "b/2/i", some 4⟩], quote := "CBP Form 7501, or its electronic" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.47», "b/2/i/C", some 7⟩, rules := [{ kind := .duty, who := "drawback claimant", what := "submit export evidence and duty payment evidence", scope := "manufacturing drawback claim", refs := [⟨UsLaw.Cfr.T19.«s182.47», "b/2/i", some 4⟩], quote := "Evidence of exportation and satisfactory evidence" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.47», "b/2/i/D", some 8⟩, rules := [{ kind := .duty, who := "drawback claimant", what := "submit written waivers executed by importer or manufacturer", cond := ["exporter was not importer or manufacturer"], scope := "manufacturing drawback claim", refs := [⟨UsLaw.Cfr.T19.«s182.47», "b/2/i", some 4⟩], quote := "written waivers executed by the importer or" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.47», "b/2/i/E", some 9⟩, rules := [{ kind := .duty, who := "drawback claimant", what := "submit affidavit on designated goods and origin certification", scope := "manufacturing drawback claim", refs := [⟨UsLaw.Cfr.T19.«s182.47», "b/2/i", some 4⟩], quote := "An affidavit of the party claiming drawback" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.47», "b/2/ii", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.47», "b/2/ii/A", some 11⟩, rules := [{ kind := .duty, who := "drawback claimant", what := "submit foreign entry information and same condition certification", scope := "unused merchandise drawback", refs := [⟨UsLaw.Usc.T19.«s1313», "j/1", some 34⟩, ⟨UsLaw.Cfr.T19.«s182.47», "b/2/ii", some 10⟩], quote := "The foreign entry number and date of" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.47», "b/2/ii/B", some 12⟩, rules := [{ kind := .duty, who := "drawback claimant", what := "submit information tracing movement of imported goods", scope := "unused merchandise drawback", refs := [⟨UsLaw.Usc.T19.«s1313», "j/1", some 34⟩, ⟨UsLaw.Cfr.T19.«s182.47», "b/2/ii", some 10⟩], quote := "Information sufficient to trace the movement" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.47», "b/2/ii/C", some 13⟩, rules := [{ kind := .duty, who := "drawback claimant", what := "submit in-bond application pursuant to part 18", cond := ["examined at one port but exported outside"], exc := ["examination is waived"], scope := "unused merchandise drawback", refs := [⟨UsLaw.Usc.T19.«s1313», "j/1", some 34⟩, ⟨UsLaw.Cfr.T19.«s182.47», "b/2/ii", some 10⟩], quote := "In-bond application submitted pursuant to part" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.47», "b/2/ii/D", some 14⟩, rules := [{ kind := .duty, who := "drawback claimant", what := "notify CBP at least five business days before", scope := "unused merchandise drawback", refs := [⟨UsLaw.Cfr.T19.«s190.35», "", none⟩, ⟨UsLaw.Usc.T19.«s1313», "j/1", some 34⟩, ⟨UsLaw.Cfr.T19.«s182.47», "b/2/ii", some 10⟩], quote := "CBP must be notified at least five" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.47», "b/2/ii/E", some 15⟩, rules := [{ kind := .permission, who := "drawback claimant", what := "submit carrier-issued documents as export evidence", scope := "unused merchandise drawback", refs := [⟨UsLaw.Usc.T19.«s1313», "j/1", some 34⟩, ⟨UsLaw.Cfr.T19.«s182.47», "b/2/ii", some 10⟩], quote := "Acceptable documentary evidence of exportation to Canada" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.47», "b/2/ii/F", some 16⟩, rules := [{ kind := .duty, who := "drawback claimant", what := "submit written waivers from importer and intermediate persons", cond := ["exporter was not the importer"], scope := "unused merchandise drawback", refs := [⟨UsLaw.Usc.T19.«s1313», "j/1", some 34⟩, ⟨UsLaw.Cfr.T19.«s182.47», "b/2/ii", some 10⟩], quote := "a written waiver from the importer and" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.47», "b/2/ii/G", some 17⟩, rules := [{ kind := .duty, who := "drawback claimant", what := "submit affidavit that no other claim was made", scope := "unused merchandise drawback", refs := [⟨UsLaw.Usc.T19.«s1313», "j/1", some 34⟩, ⟨UsLaw.Cfr.T19.«s182.47», "b/2/ii", some 10⟩], quote := "An affidavit of the party claiming drawback" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.47», "b/2/iii", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.47», "b/2/iii/A", some 19⟩, rules := [{ kind := .duty, who := "drawback claimant", what := "submit CBP Form 7501 or electronic equivalent", scope := "nonconforming or improperly shipped goods", refs := [⟨UsLaw.Cfr.T19.«s182.48», "c", some 2⟩, ⟨UsLaw.Usc.T19.«s1313», "c/1/C/i", some 20⟩, ⟨UsLaw.Cfr.T19.«s182.47», "b/2/iii", some 18⟩], quote := "CBP Form 7501, or its electronic" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.47», "b/2/iii/B", some 20⟩, rules := [{ kind := .duty, who := "drawback claimant", what := "submit documentary evidence supporting nonconformity or lack consent", scope := "nonconforming or improperly shipped goods", refs := [⟨UsLaw.Usc.T19.«s1313», "c/1/C/i", some 20⟩, ⟨UsLaw.Cfr.T19.«s182.47», "b/2/iii", some 18⟩], quote := "Documentary evidence to support the claim that" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.47», "b/2/iii/C", some 21⟩, rules := [{ kind := .duty, who := "drawback claimant", what := "submit CBP Form 7512 if applicable", scope := "nonconforming or improperly shipped goods", refs := [⟨UsLaw.Usc.T19.«s1313», "c/1/C/i", some 20⟩, ⟨UsLaw.Cfr.T19.«s182.47», "b/2/iii", some 18⟩], quote := "CBP Form 7512, or its electronic" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.47», "b/2/iii/D", some 22⟩, rules := [{ kind := .duty, who := "drawback claimant", what := "notify CBP at least five business days before", scope := "nonconforming or improperly shipped goods", refs := [⟨UsLaw.Cfr.T19.«s190.42», "", none⟩, ⟨UsLaw.Usc.T19.«s1313», "c/1/C/i", some 20⟩, ⟨UsLaw.Cfr.T19.«s182.47», "b/2/iii", some 18⟩], quote := "CBP must be notified at least five" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.47», "b/2/iii/E", some 23⟩, rules := [{ kind := .duty, who := "drawback claimant", what := "submit evidence of exportation under paragraph (b)(2)(ii)(E)", scope := "nonconforming or improperly shipped goods", refs := [⟨UsLaw.Usc.T19.«s1313», "c/1/C/i", some 20⟩, ⟨UsLaw.Cfr.T19.«s182.47», "b/2/ii/E", some 15⟩, ⟨UsLaw.Cfr.T19.«s182.47», "b/2/iii", some 18⟩], quote := "Evidence of exportation, as provided in paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.47», "b/2/iv", some 24⟩, rules := [{ kind := .effect, who := "provisions of paragraph (b)(2)(i)", what := "apply to cured meat drawback claims", refs := [⟨UsLaw.Cfr.T19.«s182.47», "b/2/i", some 4⟩], quote := "will apply to claims for drawback on" },
+        { kind := .duty, who := "drawback claimant", what := "modify forms to show salt duty refund claim", scope := "meats cured with imported salt", refs := [⟨UsLaw.Cfr.T19.«s182.47», "b/2/i", some 4⟩], quote := "forms referred to in that paragraph must" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.47», "b/2/v", some 25⟩, rules := [{ kind := .effect, who := "provisions of paragraph (b)(2)(i)", what := "apply to jet aircraft engine drawback claims", refs := [⟨UsLaw.Cfr.T19.«s182.47», "b/2/i", some 4⟩], quote := "will apply to claims for drawback on" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.47», "b/2/vi", some 26⟩, rules := [{ kind := .effect, who := "provisions of paragraph (b)(2)(i)", what := "apply to manufactured petroleum derivative drawback claims", refs := [⟨UsLaw.Cfr.T19.«s190.174», "", none⟩, ⟨UsLaw.Usc.T19.«s1313», "a", some 0⟩, ⟨UsLaw.Usc.T19.«s1313», "b", some 1⟩, ⟨UsLaw.Usc.T19.«s1313», "p", some 126⟩, ⟨UsLaw.Cfr.T19.«s182.47», "b/2/i", some 4⟩], quote := "will apply to claims for drawback on" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.47», "b/2/vii", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.47», "b/2/vii/A", some 28⟩, rules := [{ kind := .duty, who := "drawback claimant", what := "submit CBP Form 7501 or electronic equivalent", scope := "returned retail goods drawback", refs := [⟨UsLaw.Cfr.T19.«s182.48», "c", some 2⟩, ⟨UsLaw.Usc.T19.«s1313», "c/1/C/ii", some 21⟩, ⟨UsLaw.Cfr.T19.«s182.47», "b/2/vii", some 27⟩], quote := "CBP Form 7501, or its electronic" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.47», "b/2/vii/B", some 29⟩, rules := [{ kind := .duty, who := "drawback claimant", what := "submit documentary evidence supporting retail sale and return", scope := "returned retail goods drawback", refs := [⟨UsLaw.Usc.T19.«s1313», "c/1/C/ii", some 21⟩, ⟨UsLaw.Cfr.T19.«s182.47», "b/2/vii", some 27⟩], quote := "Documentary evidence to support the claim that" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.47», "b/2/vii/C", some 30⟩, rules := [{ kind := .duty, who := "drawback claimant", what := "submit CBP Form 7512 if applicable", scope := "returned retail goods drawback", refs := [⟨UsLaw.Usc.T19.«s1313», "c/1/C/ii", some 21⟩, ⟨UsLaw.Cfr.T19.«s182.47», "b/2/vii", some 27⟩], quote := "CBP Form 7512, or its electronic" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.47», "b/2/vii/D", some 31⟩, rules := [{ kind := .duty, who := "drawback claimant", what := "notify CBP at least five business days before", scope := "returned retail goods drawback", refs := [⟨UsLaw.Cfr.T19.«s190.42», "", none⟩, ⟨UsLaw.Usc.T19.«s1313», "c/1/C/ii", some 21⟩, ⟨UsLaw.Cfr.T19.«s182.47», "b/2/vii", some 27⟩], quote := "CBP must be notified at least five" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.47», "b/2/vii/E", some 32⟩, rules := [{ kind := .duty, who := "drawback claimant", what := "submit evidence of exportation under paragraph (b)(2)(ii)(E)", scope := "returned retail goods drawback", refs := [⟨UsLaw.Usc.T19.«s1313», "c/1/C/ii", some 21⟩, ⟨UsLaw.Cfr.T19.«s182.47», "b/2/ii/E", some 15⟩, ⟨UsLaw.Cfr.T19.«s182.47», "b/2/vii", some 27⟩], quote := "Evidence of exportation, as provided in paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.47», "c", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.47», "c/1", some 34⟩, rules := [{ kind := .effect, who := "Canadian entry document with statement", what := "constitute evidence of exportation and duties paid", cond := ["accompanied by valid receipt"], scope := "Canada", refs := [⟨UsLaw.Cfr.T19.«s182.47», "c", some 33⟩], quote := "In the case of Canada, the Canadian" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.47», "c/2", some 35⟩, rules := [{ kind := .effect, who := "Mexican pedimento", what := "constitute evidence of exportation and duties paid", scope := "Mexico", refs := [⟨UsLaw.Cfr.T19.«s182.47», "c", some 33⟩], quote := "In the case of Mexico, the Mexican" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.47», "c/3", some 36⟩, rules := [{ kind := .effect, who := "final customs duty determination", what := "constitute evidence of exportation and duties paid", refs := [⟨UsLaw.Cfr.T19.«s182.47», "c", some 33⟩], quote := "The final customs duty determination of Canada" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.47», "c/4", some 37⟩, rules := [{ kind := .effect, who := "claimant affidavit based on foreign importer info", what := "constitute evidence of exportation and duties paid", refs := [⟨UsLaw.Cfr.T19.«s182.47», "c", some 33⟩], quote := "An affidavit, from the person claiming drawback" }] }],
+    worded := [some 0, some 1, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37] }
+
+noncomputable def c_s182_48 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s182.48»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s182.48», "a", some 0⟩, rules := [{ kind := .effect, who := "person named as exporter", what := "be considered exporter and entitled to drawback", quote := "will be considered the exporter and entitled" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.48», "b", some 1⟩, rules := [{ kind := .right, who := "person named as exporter", what := "claim manufacturing drawback", exc := ["manufacturer or producer reserves right"], refs := [⟨UsLaw.Cfr.T19.«s182.48», "a", some 0⟩], quote := "is entitled to claim manufacturing drawback, unless" },
+        { kind := .right, who := "manufacturer or producer reserving right", what := "claim drawback and receive payment", refs := [⟨UsLaw.Cfr.T19.«s182.48», "a", some 0⟩], quote := "may claim drawback, will receive payment upon" },
+        { kind := .permission, who := "CBP", what := "grant drawback to agent or designated person", quote := "Drawback also may be granted to the" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.48», "c", some 2⟩, rules := [{ kind := .right, who := "person named as exporter", what := "claim rejected merchandise drawback", refs := [⟨UsLaw.Usc.T19.«s1313», "c/1/C/i", some 20⟩, ⟨UsLaw.Usc.T19.«s1313», "c/1/C/ii", some 21⟩], quote := "is entitled to claim rejected merchandise drawback" },
+        { kind := .duty, who := "claimant", what := "submit signed non-claim statement from prior owners", cond := ["claimant was not importer or agent"], refs := [⟨UsLaw.Cfr.T19.«s190.42», "b", some 1⟩], quote := "claimant must submit a statement signed by" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.48», "d", some 3⟩, rules := [{ kind := .right, who := "person named as exporter", what := "claim unused merchandise drawback", exc := ["exporter waived right in writing"], refs := [⟨UsLaw.Cfr.T19.«s190.33», "", none⟩, ⟨UsLaw.Usc.T19.«s1313», "j/1", some 34⟩], quote := "is entitled to claim drawback under 19" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s182_49 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s182.49»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s182.49», "", none⟩, rules := [{ kind := .duty, who := "exporter, importer, manufacturer, producer, or complementer", what := "retain records for at least three years", when := "from date of liquidation of claims", refs := [⟨UsLaw.Cfr.T19.«s190.10», "", none⟩, ⟨UsLaw.Cfr.T19.«s190.15», "", none⟩, ⟨UsLaw.Cfr.T19.«s190.175», "c", some 7⟩, ⟨UsLaw.Cfr.T19.«s190.38», "", none⟩], quote := "must be retained for at least three" }] }],
+    worded := [none] }
+
+noncomputable def c_s182_50 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s182.50»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s182.50», "a", some 0⟩, rules := [{ kind := .effect, who := "entry", what := "be liquidated to determine drawback amount", when := "claim completed and export and duty established", refs := [⟨UsLaw.Cfr.T19.«s182.44», "", none⟩], quote := "the entry will be liquidated to determine" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.50», "b", some 1⟩, rules := [{ kind := .prohibition, who := "CBP", what := "liquidate drawback claim", exc := ["waiver of protest filed or liquidation final"], refs := [⟨UsLaw.Usc.T19.«s1514», "", none⟩], quote := "will not be liquidated until either a" },
+        { kind := .prohibition, who := "CBP", what := "liquidate drawback claim for three years", exc := ["covered by § 182.45"], when := "after date of foreign entry", refs := [⟨UsLaw.Cfr.T19.«s182.45», "", none⟩], quote := "must not be liquidated for a period" },
+        { kind := .permission, who := "CBP", what := "adjust drawback claim pursuant to 19 U.S.C. 4534(e)(1)", refs := [⟨UsLaw.Usc.T19.«s4534», "e/1", some 36⟩], quote := "drawback claim may be adjusted pursuant to" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.50», "c", some 2⟩, rules := [{ kind := .effect, who := "accelerated drawback payment procedures of § 190.92", what := "apply as set forth in § 190.92", refs := [⟨UsLaw.Cfr.T19.«s190.92», "", none⟩], quote := "Accelerated drawback payment procedures will apply" },
+        { kind := .duty, who := "recipient of accelerated drawback", what := "repay duties paid", cond := ["USMCA drawback claim is adversely affected"], quote := "must repay the duties paid if a" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s182_51 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s182.51»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s182.51», "a", some 0⟩, rules := [{ kind := .duty, who := "drawback claimant", what := "certify no earlier payment received on import entry", quote := "The drawback claimant must certify to CBP" },
+        { kind := .duty, who := "drawback claimant", what := "repay amount paid on second claim", cond := ["earlier payment was made"], quote := "claimant must repay any amount paid on" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.51», "b", some 1⟩, rules := [{ kind := .duty, who := "drawback claimant", what := "submit written statement regarding certification of origin", when := "within 30 days after filing claim", refs := [⟨UsLaw.Cfr.T19.«s182.12», "", none⟩], quote := "must, within 30 calendar days after" },
+        { kind := .duty, who := "drawback claimant", what := "disclose certification of origin to CBP", when := "within 30 days after learning thereof", refs := [⟨UsLaw.Cfr.T19.«s182.12», "", none⟩], quote := "must, within 30 calendar days thereafter" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s182_52 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s182.52»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s182.52», "", none⟩, rules := [{ kind := .duty, who := "appropriate CBP official", what := "reliquidate claim and obtain refund of excess drawback", cond := ["foreign refund allowed after drawback granted"], refs := [⟨UsLaw.Cfr.T19.«s182.44», "", none⟩], quote := "appropriate CBP official must reliquidate the" }] }],
+    worded := [none] }
+
+noncomputable def c_s182_53 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s182.53»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s182.53», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.53», "a/1/i", some 2⟩, rules := [{ kind := .definition, who := "Date of exportation", what := "date of importation into Canada or Mexico on entry document", refs := [⟨UsLaw.Cfr.T19.«s182.47», "c/1", some 34⟩, ⟨UsLaw.Cfr.T19.«s182.47», "c/2", some 35⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.53», "a/1/ii", some 3⟩, rules := [{ kind := .definition, who := "Duty-deferral program", what := "measure postponing duty payment until withdrawal for export or deferral", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.53», "a/2/i/A", some 6⟩, rules := [{ kind := .effect, who := "documentation filed", what := "constitutes USMCA entry or withdrawal for consumption and duty assessed", cond := ["good imported under deferral and withdrawn for export", "good subject to USMCA drawback", "good not described in § 182.45"], refs := [⟨UsLaw.Usc.T19.«s4534», "", none⟩, ⟨UsLaw.Cfr.T19.«s182.45», "", none⟩, ⟨UsLaw.Cfr.T19.«s182.53», "b", some 24⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.53», "a/2/i/B", some 7⟩, rules := [{ kind := .effect, who := "documentation filed", what := "constitutes USMCA entry or withdrawal for consumption and duty assessed", cond := ["good imported under deferral and entered into partner deferral", "good subject to USMCA drawback", "good not described in § 182.45"], refs := [⟨UsLaw.Usc.T19.«s4534», "", none⟩, ⟨UsLaw.Cfr.T19.«s182.45», "", none⟩, ⟨UsLaw.Cfr.T19.«s182.53», "b", some 24⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.53», "a/2/i/C", some 8⟩, rules := [{ kind := .duty, who := "CBP", what := "include duties and fees of § 182.42 and § 24.23 without refund", refs := [⟨UsLaw.Cfr.T19.«s182.42», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s182.42», "b", some 1⟩, ⟨UsLaw.Cfr.T19.«s24.23», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.53», "a/2/ii", some 9⟩, rules := [{ kind := .procedure, who := "CBP", what := "apply § 142.4 reading release as exportation to Canada or Mexico", refs := [⟨UsLaw.Cfr.T19.«s142.4», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.53», "a/2/iii/A/1", some 12⟩, rules := [{ kind := .duty, who := "person with right to withdraw goods", what := "file required documentation upon warehouse withdrawal", refs := [⟨UsLaw.Cfr.T19.«s144.31», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.53», "a/2/iii/A/2", some 13⟩, rules := [{ kind := .duty, who := "TIB importer", what := "file required documentation upon TIB withdrawal", exc := ["§ 10.31(h) applies"], refs := [⟨UsLaw.Cfr.T19.«s10.31», "h", some 13⟩, ⟨UsLaw.Cfr.T19.«s182.53», "b/5", some 31⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.53», "a/2/iii/A/3", some 14⟩, rules := [{ kind := .duty, who := "person with right to make entry", what := "file required documentation upon withdrawal from FTZ", refs := [⟨UsLaw.Cfr.T19.«s146.62», "", none⟩], quote := "" },
+        { kind := .effect, who := "zone operator", what := "liable for duty if permitting removal and other person fails", refs := [⟨UsLaw.Cfr.T19.«s146.67», "", none⟩, ⟨UsLaw.Cfr.T19.«s146.68», "", none⟩], quote := "" },
+        { kind := .duty, who := "person required to file", what := "file CBP Form 7501 or electronic equivalent", when := "within 10 working days of export or deferral", refs := [⟨UsLaw.Cfr.T19.«s141.62», "", none⟩, ⟨UsLaw.Cfr.T19.«s141.63», "", none⟩, ⟨UsLaw.Cfr.T19.«s144.38», "", none⟩], quote := "" },
+        { kind := .duty, who := "person required to file", what := "deposit estimated duty with CBP", when := "60 calendar days after exportation or partner deferral", refs := [⟨UsLaw.Cfr.T19.«s182.53», "b", some 24⟩], quote := "" },
+        { kind := .power, who := "CBP", what := "waive or reduce duties paid or owed under paragraph (a)(2)", cond := ["claim filed within 60 days with proof"], exc := ["duties and fees under § 182.42 or § 24.23"], refs := [⟨UsLaw.Cfr.T19.«s182.53», "a/2", some 4⟩, ⟨UsLaw.Cfr.T19.«s182.53», "b", some 24⟩, ⟨UsLaw.Cfr.T19.«s182.47», "c", some 33⟩, ⟨UsLaw.Cfr.T19.«s182.42», "", none⟩, ⟨UsLaw.Cfr.T19.«s24.23», "", none⟩], quote := "" },
+        { kind := .duty, who := "claimant", what := "file claim on Form 7501 and deposit reduced duties", when := "when claim is filed", quote := "" },
+        { kind := .permission, who := "person filing Form 7501", what := "file claim for drawback", cond := ["goods withdrawn within five years from original importation"], refs := [⟨UsLaw.Cfr.T19.«s182.44», "", none⟩], quote := "" },
+        { kind := .duty, who := "CBP", what := "determine final duties and post notice of liquidation", cond := ["no waiver or reduction claim filed"], refs := [⟨UsLaw.Cfr.T19.«s159.9», "", none⟩, ⟨UsLaw.Cfr.T19.«s182.53», "a/2/i", some 5⟩], quote := "" },
+        { kind := .effect, who := "entry", what := "deemed liquidated by operation of law at asserted amount", cond := ["no claim filed and CBP fails to liquidate within year"], quote := "" },
+        { kind := .duty, who := "protestant", what := "file protest within 180 days from date of liquidation", refs := [⟨UsLaw.Usc.T19.«s1514», "", none⟩], quote := "" },
+        { kind := .effect, who := "entry", what := "liquidation extension takes effect for up to three years", cond := ["claim for waiver or reduction is filed"], quote := "" },
+        { kind := .duty, who := "CBP", what := "liquidate entry and post bulletin of liquidation", when := "before close of extension period", refs := [⟨UsLaw.Cfr.T19.«s159.9», "", none⟩], quote := "" },
+        { kind := .effect, who := "entry", what := "deemed liquidated by operation of law at asserted amount", cond := ["claim filed and CBP fails to liquidate within four years"], quote := "" },
+        { kind := .duty, who := "person liable", what := "pay assessed duty no later than 60 calendar days", cond := ["goods withdrawn from bonded warehouse after manipulation"], refs := [⟨UsLaw.Usc.T19.«s1562», "", none⟩, ⟨UsLaw.Cfr.T19.«s182.53», "a/3", some 17⟩], quote := "" },
+        { kind := .duty, who := "person liable", what := "pay assessed duty no later than 60 calendar days", cond := ["goods manufactured in bonded warehouse and withdrawn"], refs := [⟨UsLaw.Usc.T19.«s1311», "", none⟩, ⟨UsLaw.Cfr.T19.«s182.53», "a/3", some 17⟩], quote := "" },
+        { kind := .duty, who := "person liable", what := "pay assessed duty and cancel bond charges within 60 days", cond := ["metal-bearing materials withdrawn or transferred"], refs := [⟨UsLaw.Usc.T19.«s1312», "", none⟩, ⟨UsLaw.Cfr.T19.«s182.53», "a/3", some 17⟩], quote := "" },
+        { kind := .duty, who := "person liable", what := "pay assessed duty within 60 calendar days", cond := ["good manufactured or changed in foreign trade zone"], refs := [⟨UsLaw.Usc.T19.«s81c», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s182.53», "a/3", some 17⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.53», "b/4/i", some 29⟩, rules := [{ kind := .effect, who := "nonprivileged foreign status good", what := "duty assessed on condition, quantity, weight at export or deferral", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.53», "b/4/ii", some 30⟩, rules := [{ kind := .effect, who := "privileged foreign status good", what := "duty assessed on condition, quantity, weight when status elected", quote := "" },
+        { kind := .duty, who := "person liable", what := "pay assessed duty within 60 calendar days", cond := ["temporary importation under bond good exported"], exc := ["good imported from Canada or Mexico for repair or alteration"], refs := [⟨UsLaw.Cfr.T19.«s182.53», "a/3", some 17⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.53», "c", some 32⟩, rules := [{ kind := .duty, who := "claimant", what := "maintain records of value and evidence of export and duties", refs := [⟨UsLaw.Cfr.T19.«s182.47», "c", some 33⟩], quote := "" },
+        { kind := .penalty, who := "CBP", what := "deny claim for waiver or reduction of duty", cond := ["claimant fails to maintain adequate records"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.53», "d", some 33⟩, rules := [{ kind := .effect, who := "person liable or FTZ operator", what := "liable for full assessed duties without waiver or reduction", cond := ["person fails to file proper claim within 60 days"], refs := [⟨UsLaw.Cfr.T19.«s182.53», "a/2/iii/A/3", some 14⟩], quote := "" },
+        { kind := .power, who := "CBP", what := "reliquidate entry even after final liquidation", cond := ["partner customs allows post-importation refund claim"], refs := [⟨UsLaw.Usc.T19.«s4534», "e", some 35⟩], quote := "" }] }],
+    worded := [some 0, some 2, some 3, some 6, some 7, some 8, some 9, some 12, some 13, some 14, some 29, some 30, some 32, some 33] }
+
+noncomputable def c_s182_54 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s182.54»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s182.54», "", none⟩, rules := [{ kind := .effect, who := "claim for drawback, waiver, or reduction", what := "subject to verification CBP deems necessary", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s182_55 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s182.55»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s182.55», "a", some 0⟩, rules := [{ kind := .duty, who := "importer or agent", what := "notify CBP that good is not subject to USMCA drawback", refs := [⟨UsLaw.Usc.T19.«s4534», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.55», "a/1", some 1⟩, rules := [{ kind := .effect, who := "importer or agent", what := "notification permitted at importation and admission into deferral program", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.55», "a/2", some 2⟩, rules := [{ kind := .effect, who := "importer or agent", what := "notification permitted at filing documentation under § 182.53(a)(2)(iii)(B)", refs := [⟨UsLaw.Cfr.T19.«s182.53», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.55», "b", some 3⟩, rules := [{ kind := .duty, who := "person", what := "maintain records and make available for CBP inspection", refs := [⟨UsLaw.Usc.T19.«s4534», "", none⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s182_61 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s182.61»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s182.61», "", none⟩, rules := [{ kind := .effect, who := "USMCA rules of origin", what := "contained in Appendix A to this part", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s182_71 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s182.71»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s182.71», "", none⟩, rules := [{ kind := .effect, who := "subpart", what := "applies origin verification provisions to claims under § 182.11(b) or § 182.32", refs := [⟨UsLaw.Cfr.T19.«s182.11», "b", some 1⟩, ⟨UsLaw.Cfr.T19.«s182.32», "", none⟩, ⟨UsLaw.Cfr.T19.«s182.83», "", none⟩], quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s182_72 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s182.72»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s182.72», "a", some 0⟩, rules := [{ kind := .effect, who := "claim for preferential tariff treatment", what := "subject to verification as CBP deems necessary", refs := [⟨UsLaw.Cfr.T19.«s182.11», "b", some 1⟩, ⟨UsLaw.Cfr.T19.«s182.32», "", none⟩], quote := "" },
+        { kind := .power, who := "CBP", what := "initiate verification with importer, exporter, or producer", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.72», "a/1", some 1⟩, rules := [{ kind := .effect, who := "CBP", what := "verification may be conducted by requests for information", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.72», "a/2", some 2⟩, rules := [{ kind := .effect, who := "CBP", what := "verification may be conducted by visits to Mexico or Canada", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.72», "a/3", some 3⟩, rules := [{ kind := .effect, who := "CBP", what := "verification may be conducted by agreed procedure", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.72», "b", some 4⟩, rules := [{ kind := .power, who := "CBP", what := "conduct verification of material used in production of good", exc := ["§§ 182.73(c) and 182.75"], refs := [⟨UsLaw.Cfr.T19.«s182.72», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s182.73», "c", some 15⟩, ⟨UsLaw.Cfr.T19.«s182.75», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.72», "c", some 5⟩, rules := [{ kind := .duty, who := "CBP", what := "accept information directly from importer, exporter, or producer", when := "during a verification", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.72», "d", some 6⟩, rules := [{ kind := .duty, who := "CBP", what := "apply GAAP of production/export country or inventory method", quote := "" },
+        { kind := .duty, who := "CBP", what := "provide importer, exporter, or producer 30 days to record costs", cond := ["records were not maintained accordingly"], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s182_73 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s182.73»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s182.73», "a", some 0⟩, rules := [{ kind := .duty, who := "CBP", what := "send request for info or questionnaire to importer, exporter or producer", when := "conducting verification under § 182.72(a)(1)", refs := [⟨UsLaw.Cfr.T19.«s182.72», "a/1", some 1⟩], quote := "CBP will send the importer, exporter" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.73», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.73», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "written request or questionnaire", what := "contain objective and scope of verification and specific issue", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.73», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "written request or questionnaire", what := "contain sufficient information to identify good or material", quote := "Sufficient information to identify the good" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.73», "a/2", some 4⟩, rules := [{ kind := .duty, who := "importer, exporter, or producer", what := "make maintained records available for CBP verification inspection", quote := "must make the records, which are" },
+        { kind := .power, who := "CBP", what := "deny claim for preferential tariff treatment for failure to provide records", quote := "CBP may deny the claim for" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.73», "a/2/ii", some 6⟩, rules := [{ kind := .duty, who := "material producer", what := "make originating records available for inspection during material verification", quote := "any records in the material producer's" },
+        { kind := .power, who := "CBP", what := "consider material non-originating if official denied access to records", quote := "CBP may consider the material that" },
+        { kind := .duty, who := "CBP", what := "provide notification of intent to conduct verification visit", when := "prior to visit in Canada or Mexico", refs := [⟨UsLaw.Cfr.T19.«s182.73», "b/7", some 14⟩], quote := "CBP will provide the exporter or" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.73», "b/1", some 8⟩, rules := [{ kind := .duty, who := "verification visit notification", what := "contain objective and scope of verification and specific issue", quote := "The objective and scope of the" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.73», "b/2", some 9⟩, rules := [{ kind := .duty, who := "verification visit notification", what := "contain sufficient info to identify good or material", quote := "Sufficient information to identify the good" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.73», "b/3", some 10⟩, rules := [{ kind := .duty, who := "verification visit notification", what := "contain request for written consent of exporter or producer", quote := "A request for the written consent" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.73», "b/4", some 11⟩, rules := [{ kind := .duty, who := "verification visit notification", what := "contain legal authority for visit", quote := "The legal authority for the visit" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.73», "b/5", some 12⟩, rules := [{ kind := .duty, who := "verification visit notification", what := "contain proposed date and location of visit", quote := "The proposed date and location of" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.73», "b/6", some 13⟩, rules := [{ kind := .duty, who := "verification visit notification", what := "contain specific purpose of visit", quote := "The specific purpose of the visit" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.73», "b/7", some 14⟩, rules := [{ kind := .duty, who := "verification visit notification", what := "contain names and titles of US officials conducting visit", quote := "The names and titles of the" },
+        { kind := .duty, who := "CBP", what := "notify importer of verification initiation subject to § 182.2", when := "sending request, questionnaire, or visit notice", refs := [⟨UsLaw.Cfr.T19.«s182.2», "", none⟩], quote := "CBP will notify the importer claiming" },
+        { kind := .effect, who := "CBP", what := "contact info in certification of origin is sufficient for communication", quote := "it is sufficient for CBP to" },
+        { kind := .duty, who := "CBP", what := "send all communication to exporter or producer with confirmation", quote := "CBP will send all communication to" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.73», "d/2/i", some 19⟩, rules := [{ kind := .effect, who := "communication means", what := "electronic mail produces confirmation of receipt", quote := "Electronic mail;" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.73», "d/2/ii", some 20⟩, rules := [{ kind := .effect, who := "communication means", what := "international courier services produce confirmation of receipt", quote := "International courier services;" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.73», "d/2/iii", some 21⟩, rules := [{ kind := .effect, who := "communication means", what := "certified or registered mail services produce confirmation of receipt", quote := "Certified or registered mail services; or" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.73», "d/2/iv", some 22⟩, rules := [{ kind := .effect, who := "communication means", what := "CBP-authorized electronic data interchange system produces confirmation", quote := "A CBP-authorized electronic data interchange" },
+        { kind := .procedure, who := "time periods", what := "begin at confirmation of receipt for exporter/producer, or sending for importer", quote := "Any time periods specified in this" },
+        { kind := .procedure, who := "importer, exporter, or producer", what := "respond and provide documentation within 30 days of notice date", quote := "will have 30 days from the" },
+        { kind := .power, who := "CBP", what := "deny preference or deem material non-originating for failure to respond", refs := [⟨UsLaw.Cfr.T19.«s182.75», "c/1", some 6⟩], quote := "CBP may deny the claim for" },
+        { kind := .procedure, who := "exporter or producer", what := "consent to or deny verification visit within 30 days of notice", quote := "will have 30 days from the" },
+        { kind := .power, who := "CBP", what := "deny preference or deem material non-originating for failure to consent", exc := ["postponement requested under § 182.74(b)"], refs := [⟨UsLaw.Cfr.T19.«s182.74», "b", some 1⟩], quote := "CBP may deny the claim for" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 19, some 20, some 21, some 22] }
+
+noncomputable def c_s182_74 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s182.74»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s182.74», "a", some 0⟩, rules := [{ kind := .duty, who := "CBP", what := "obtain written consent of exporter or producer prior to visit", when := "prior to visit in Canada or Mexico", quote := "CBP must obtain the written consent" },
+        { kind := .duty, who := "exporter or producer", what := "submit written consent to CBP within time in § 182.73(f)(2)", exc := ["postponement requested under paragraph (b)"], refs := [⟨UsLaw.Cfr.T19.«s182.73», "b/3", some 10⟩, ⟨UsLaw.Cfr.T19.«s182.73», "d/2", some 18⟩, ⟨UsLaw.Cfr.T19.«s182.73», "f/2", some 26⟩, ⟨UsLaw.Cfr.T19.«s182.74», "b", some 1⟩], quote := "must submit this written consent, requested" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.74», "b", some 1⟩, rules := [{ kind := .permission, who := "exporter or producer", what := "request postponement of verification visit for up to 30 days", when := "within 15 days of confirmed receipt", refs := [⟨UsLaw.Cfr.T19.«s182.73», "d/2", some 18⟩], quote := "may, on a single occasion, using" },
+        { kind := .duty, who := "CBP", what := "notify exporter or producer of postponement request receipt and new date", quote := "CBP will notify the exporter or" },
+        { kind := .permission, who := "Mexican or Canadian customs administration", what := "postpone verification visit for 60 days or longer period", when := "within 15 days of confirmed receipt", quote := "may also, within 15 days of" },
+        { kind := .duty, who := "CBP", what := "notify exporter or producer if visit postponed by foreign customs", quote := "CBP will notify the exporter or" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.74», "c", some 4⟩, rules := [{ kind := .duty, who := "exporter or producer", what := "make records and facilities available for inspection during visit", quote := "must make the records, which are" },
+        { kind := .power, who := "CBP", what := "deny claim for preferential tariff treatment for failure to provide records", quote := "CBP may deny the claim for" },
+        { kind := .duty, who := "material producer", what := "make originating records available for inspection during verification of material", quote := "any records in the material producer's" },
+        { kind := .power, who := "CBP", what := "consider material non-originating if official denied access to records", quote := "CBP may consider the material that" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.74», "d", some 7⟩, rules := [{ kind := .permission, who := "exporter or producer", what := "designate up to two observers to be present during visit", cond := ["observers only observe", "no postponement caused", "observers identified"], refs := [⟨UsLaw.Cfr.T19.«s182.74», "d/1", some 8⟩, ⟨UsLaw.Cfr.T19.«s182.74», "d/2", some 9⟩, ⟨UsLaw.Cfr.T19.«s182.74», "d/3", some 10⟩], quote := "may designate up to two observers" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.74», "d/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.74», "d/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.74», "d/3", some 10⟩, rules := [] }],
+    worded := [some 0, some 1, some 4, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s182_75 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s182.75»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s182.75», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.75», "a/1", some 1⟩, rules := [{ kind := .duty, who := "determination of origin", what := "set forth description of good subject to verification", quote := "will issue a determination of origin" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.75», "a/2", some 2⟩, rules := [{ kind := .duty, who := "determination of origin", what := "set forth findings of facts upon which determination is based", quote := "A statement setting forth the findings" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.75», "a/3", some 3⟩, rules := [{ kind := .duty, who := "determination of origin", what := "set forth legal basis for determination", quote := "The legal basis for the determination." }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.75», "b", some 4⟩, rules := [{ kind := .duty, who := "CBP", what := "issue determination of origin to importer and qualified exporter or producer", when := "within 120 days or 210 days", refs := [⟨UsLaw.Cfr.T19.«s182.2», "", none⟩], quote := "CBP will issue the determination of" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.75», "c", some 5⟩, rules := [{ kind := .duty, who := "CBP", what := "send request for info to exporter/producer prior to negative determination", cond := ["claim based on their certification", "importer information insufficient"], refs := [⟨UsLaw.Cfr.T19.«s182.2», "", none⟩], quote := "CBP will send a written request" },
+        { kind := .power, who := "CBP", what := "deny claim for preferential tariff treatment on specified grounds", refs := [⟨UsLaw.Cfr.T19.«s182.75», "c/2/i", some 8⟩, ⟨UsLaw.Cfr.T19.«s182.75», "c/2/ii", some 9⟩, ⟨UsLaw.Cfr.T19.«s182.75», "c/2/iii", some 10⟩, ⟨UsLaw.Cfr.T19.«s182.75», "c/2/iv", some 11⟩, ⟨UsLaw.Cfr.T19.«s182.75», "c/2/v", some 12⟩, ⟨UsLaw.Cfr.T19.«s182.75», "c/2/vi", some 13⟩, ⟨UsLaw.Cfr.T19.«s182.75», "c/2/vii", some 14⟩, ⟨UsLaw.Cfr.T19.«s182.75», "c/2/viii", some 15⟩, ⟨UsLaw.Cfr.T19.«s182.75», "c/2/ix", some 16⟩, ⟨UsLaw.Cfr.T19.«s182.75», "c/2/x", some 17⟩, ⟨UsLaw.Cfr.T19.«s182.75», "c/2/xi", some 18⟩, ⟨UsLaw.Cfr.T19.«s182.75», "c/2/xii", some 19⟩, ⟨UsLaw.Cfr.T19.«s182.75», "c/2/xiii", some 20⟩, ⟨UsLaw.Cfr.T19.«s182.75», "c/2/xiv", some 21⟩], quote := "CBP may deny the claim for" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.75», "c/2/i", some 8⟩, rules := [{ kind := .effect, who := "denial reason", what := "certification of origin or eligibility certificate not submitted upon request", refs := [⟨UsLaw.Cfr.T19.«s182.12», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s182.82», "d", some 14⟩], quote := "The certification of origin is not" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.75», "c/2/ii", some 9⟩, rules := [{ kind := .effect, who := "denial reason", what := "claim or certification invalid or inaccurate and not timely corrected", refs := [⟨UsLaw.Cfr.T19.«s182.11», "c", some 2⟩], quote := "The claim or certification of origin" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.75», "c/2/iii", some 10⟩, rules := [{ kind := .effect, who := "denial reason", what := "failure to provide sufficient information to substantiate claim", quote := "failed to provide sufficient information to" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.75», "c/2/iv", some 11⟩, rules := [{ kind := .effect, who := "denial reason", what := "good does not qualify for preferential tariff treatment or TPL", refs := [⟨UsLaw.Cfr.T19.«s182.82», "", none⟩], quote := "CBP determines that the good does" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.75», "c/2/v", some 12⟩, rules := [{ kind := .effect, who := "denial reason", what := "failure to respond to request for information", refs := [⟨UsLaw.Cfr.T19.«s182.73», "f/1", some 25⟩, ⟨UsLaw.Cfr.T19.«s182.75», "c", some 5⟩], quote := "fails to respond to the request" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.75», "c/2/vi", some 13⟩, rules := [{ kind := .effect, who := "denial reason", what := "failure to respond to questionnaire", refs := [⟨UsLaw.Cfr.T19.«s182.73», "f/1", some 25⟩], quote := "fails to respond to the questionnaire" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.75», "c/2/vii", some 14⟩, rules := [{ kind := .effect, who := "denial reason", what := "failure to consent to verification visit", refs := [⟨UsLaw.Cfr.T19.«s182.74», "", none⟩], quote := "fails to consent to a verification" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.75», "c/2/viii", some 15⟩, rules := [{ kind := .effect, who := "denial reason", what := "failure to maintain records demonstrating good qualifies", quote := "fails to maintain records demonstrating that" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.75», "c/2/ix", some 16⟩, rules := [{ kind := .effect, who := "denial reason", what := "denial of access to records or documentation requested by CBP", quote := "denies access, as requested by CBP," }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.75», "c/2/x", some 17⟩, rules := [{ kind := .effect, who := "denial reason", what := "denial of access to records, documentation, or facilities during visit", quote := "denies access to records or documentation" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.75», "c/2/xi", some 18⟩, rules := [{ kind := .effect, who := "denial reason", what := "CBP finds pattern of conduct", refs := [⟨UsLaw.Cfr.T19.«s182.76», "", none⟩, ⟨UsLaw.Cfr.T19.«s182.83», "g", some 27⟩], quote := "CBP finds a pattern of conduct" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.75», "c/2/xii", some 19⟩, rules := [{ kind := .effect, who := "denial reason", what := "site visit denial reason under § 182.83(e) applies to textiles/apparel", refs := [⟨UsLaw.Cfr.T19.«s182.83», "", none⟩, ⟨UsLaw.Cfr.T19.«s182.83», "e", some 18⟩], quote := "CBP determines, pursuant to a site" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.75», "c/2/xiii", some 20⟩, rules := [{ kind := .effect, who := "denial reason", what := "automotive goods denial reason under § 182.107 applies", refs := [⟨UsLaw.Cfr.T19.«s182.107», "", none⟩], quote := "CBP determines, for automotive goods, that" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.75», "c/2/xiv", some 21⟩, rules := [{ kind := .effect, who := "denial reason", what := "any other reason to deny claim under this part applies", quote := "CBP determines that any other reason" },
+        { kind := .duty, who := "CBP", what := "inform importer and exporter/producer of intent to deny preference", when := "prior to issuing negative determination", refs := [⟨UsLaw.Cfr.T19.«s182.2», "", none⟩], quote := "CBP will inform the importer, and" },
+        { kind := .duty, who := "intent to deny", what := "contain preliminary results, effective date, and 30-day notice", quote := "This intent to deny will contain" },
+        { kind := .duty, who := "CBP", what := "issue negative determination of origin to specified parties", cond := ["denial reason continues at least 30 days post-receipt"], refs := [⟨UsLaw.Cfr.T19.«s182.75», "b", some 4⟩, ⟨UsLaw.Cfr.T19.«s182.75», "c", some 5⟩], quote := "CBP will issue a negative determination" },
+        { kind := .duty, who := "negative determination of origin", what := "provide exporter or producer info necessary to file protest", refs := [⟨UsLaw.Usc.T19.«s1514», "e", some 26⟩], quote := "will provide the exporter or producer" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
+
+noncomputable def c_s182_76 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s182.76»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s182.76», "", none⟩, rules := [{ kind := .power, who := "CBP", what := "withhold USMCA preferential tariff treatment for entries of identical goods", cond := ["verification reveals pattern of conduct of false representations"], quote := "CBP may withhold preferential tariff treatment" }] }],
+    worded := [none] }
+
+noncomputable def c_s182_81 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s182.81»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s182.81», "", none⟩, rules := [{ kind := .effect, who := "subpart", what := "applies only to textile or apparel goods", quote := "This subpart applies only to textile" },
+        { kind := .effect, who := "subpart", what := "contains provisions for TPL preference claims and site visits", quote := "This subpart contains the provisions for" },
+        { kind := .effect, who := "part requirements and procedures", what := "apply to TPLs", exc := ["§§ 182.11, 182.12, 182.14, 182.16, subpart D, or App. A"], refs := [⟨UsLaw.Cfr.T19.«s182.11», "", none⟩, ⟨UsLaw.Cfr.T19.«s182.12», "", none⟩, ⟨UsLaw.Cfr.T19.«s182.14», "", none⟩, ⟨UsLaw.Cfr.T19.«s182.16», "", none⟩], quote := "the relevant requirements and procedures set" },
+        { kind := .power, who := "CBP", what := "conduct verification via subpart G general procedures or site visit", quote := "CBP has the discretion to conduct" },
+        { kind := .exemption, who := "site visit", what := "subpart G requirements and procedures do not apply to site visit", exc := ["otherwise specified in this subpart"], quote := "the requirements and procedures set forth" }] }],
+    worded := [none] }
+
+noncomputable def c_s182_82 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s182.82»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s182.82», "a", some 0⟩, rules := [{ kind := .permission, who := "importer", what := "claim USMCA preference under TPL including merchandise processing fee exemption", cond := ["eligible under paragraph (b)", "limit not reached", "certificate obtained"], refs := [⟨UsLaw.Cfr.T19.«s182.82», "a/1", some 1⟩, ⟨UsLaw.Cfr.T19.«s182.82», "a/2", some 2⟩, ⟨UsLaw.Cfr.T19.«s182.82», "a/3", some 3⟩, ⟨UsLaw.Cfr.T19.«s182.82», "b", some 4⟩, ⟨UsLaw.Cfr.T19.«s182.82», "d", some 14⟩], quote := "An importer, who cannot make a" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.82», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.82», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.82», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.82», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.82», "b/1", some 5⟩, rules := [{ kind := .effect, who := "cotton or man-made fiber apparel of USMCA country", what := "eligible for TPL claim", cond := ["described in U.S. Notes", "assembled in USMCA country"], quote := "Cotton or man-made fiber apparel goods" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.82», "b/2", some 6⟩, rules := [{ kind := .effect, who := "wool apparel goods of USMCA country", what := "eligible for TPL claim", cond := ["described in U.S. Note 11", "meet applicable conditions"], quote := "Wool apparel goods described in U.S." }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.82», "b/3", some 7⟩, rules := [{ kind := .effect, who := "cotton or man-made fiber fabrics and made-up goods", what := "eligible for TPL claim", cond := ["described in U.S. Note 11", "meet applicable conditions"], quote := "Fabrics and made-up goods described in" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.82», "b/4", some 8⟩, rules := [{ kind := .effect, who := "cotton or man-made fiber spun yarn", what := "eligible for TPL claim", cond := ["described in U.S. Note 11", "meets applicable conditions"], quote := "Yarn described in U.S. Note 11(a)(iii)" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.82», "c", some 9⟩, rules := [{ kind := .procedure, who := "importer", what := "make TPL claim via entry summary or EDI with subheadings and certificate", refs := [⟨UsLaw.Cfr.T19.«s182.82», "c/1", some 10⟩, ⟨UsLaw.Cfr.T19.«s182.82», "c/2", some 11⟩, ⟨UsLaw.Cfr.T19.«s182.82», "c/3", some 12⟩, ⟨UsLaw.Cfr.T19.«s182.82», "c/4", some 13⟩], quote := "A claim for preferential tariff treatment" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.82», "c/1", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.82», "c/2", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.82», "c/3", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.82», "c/4", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.82», "d", some 14⟩, rules := [{ kind := .duty, who := "importer claiming TPL", what := "submit government-issued certificate of eligibility at request of CBP", refs := [⟨UsLaw.Cfr.T19.«s182.82», "c", some 9⟩], quote := "must submit, at the request of" },
+        { kind := .duty, who := "certificate of eligibility", what := "contain information demonstrating eligibility and track allocation and use", refs := [⟨UsLaw.Cfr.T19.«s182.82», "b", some 4⟩], quote := "The certificate of eligibility must contain" },
+        { kind := .duty, who := "certificate of eligibility", what := "transmit electronically pursuant to means authorized by CBP", quote := "The certificate of eligibility must be" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.82», "e/1", some 16⟩, rules := [{ kind := .right, who := "importer", what := "file claim for refund of excess duties within one year of import", cond := ["good qualified at import", "no claim made under (c)"], refs := [⟨UsLaw.Cfr.T19.«s182.82», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s182.82», "c", some 9⟩, ⟨UsLaw.Cfr.T19.«s182.82», "e/2", some 17⟩], quote := "the importer of that good may" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.82», "e/2", some 17⟩, rules := [{ kind := .procedure, who := "importer", what := "file post-importation claim with certificate of eligibility for acceptance year", quote := "must be filed with the certificate" },
+        { kind := .prohibition, who := "CBP", what := "grant post-importation claims if quantitative limits are already met", refs := [⟨UsLaw.Cfr.T19.«s182.82», "b", some 4⟩], quote := "Post-importation claims will not be" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.82», "f", some 18⟩, rules := [{ kind := .power, who := "CBP", what := "deny preferential tariff treatment to textile or apparel good", cond := ["importer fails to comply or good not eligible"], refs := [⟨UsLaw.Cfr.T19.«s182.82», "b", some 4⟩, ⟨UsLaw.Cfr.T19.«s182.82», "d", some 14⟩], quote := "CBP may deny preferential tariff treatment" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.82», "g", some 19⟩, rules := [{ kind := .duty, who := "CBP", what := "conduct verification of TPL goods under subpart G or § 182.83", refs := [⟨UsLaw.Cfr.T19.«s182.83», "", none⟩], quote := "CBP will conduct a verification of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 16, some 17, some 18, some 19] }
+
+noncomputable def c_s182_83 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s182.83»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s182.83», "a", some 0⟩, rules := [{ kind := .power, who := "CBP", what := "conduct verification of textile or apparel goods", refs := [⟨UsLaw.Cfr.T19.«s182.72», "a", some 0⟩], quote := "CBP may conduct a verification for purposes" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.83», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.83», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.83», "b", some 3⟩, rules := [{ kind := .power, who := "CBP", what := "conduct verification of material used in production of good", refs := [⟨UsLaw.Cfr.T19.«s182.75», "", none⟩], quote := "CBP may conduct a verification of the" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.83», "c/1", some 5⟩, rules := [{ kind := .duty, who := "CBP", what := "obtain consent and inform exporter or producer of visit details", quote := "CBP must obtain the consent of the" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.83», "c/1/i", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.83», "c/1/ii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.83», "c/1/iii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.83», "c/2/i", some 10⟩, rules := [{ kind := .procedure, who := "CBP", what := "conduct site visit on following business day", exc := ["CBP agrees otherwise", "valid reason acceptable to CBP substantiated"], quote := "the site visit will be conducted on" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.83», "c/2/i/A", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.83», "c/2/i/B", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.83», "c/2/ii", some 13⟩, rules := [{ kind := .power, who := "CBP", what := "consider alternative dates and deem consent denied", quote := "CBP will consider any reasonable alternative proposed" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.83», "c/3", some 14⟩, rules := [{ kind := .power, who := "CBP", what := "request access to relevant records and facilities during visit", quote := "CBP may request access to" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.83», "c/3/i", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.83», "c/3/ii", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.83», "d", some 17⟩, rules := [{ kind := .right, who := "exporter or producer", what := "request CBP written report of site visit results", refs := [⟨UsLaw.Cfr.T19.«s182.2», "", none⟩], quote := "The exporter or producer may request CBP's" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.83», "e", some 18⟩, rules := [{ kind := .power, who := "CBP", what := "deny preferential tariff treatment to textile or apparel good", refs := [⟨UsLaw.Cfr.T19.«s182.82», "", none⟩, ⟨UsLaw.Cfr.T19.«s182.75», "c/2", some 7⟩, ⟨UsLaw.Cfr.T19.«s182.83», "c/3", some 14⟩], quote := "CBP may deny preferential tariff treatment to" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.83», "e/1", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.83», "e/2", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.83», "e/3", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.83», "e/4", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.83», "e/5", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.83», "e/6", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.83», "e/7", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.83», "f", some 26⟩, rules := [{ kind := .duty, who := "CBP", what := "issue origin determination and prior intent to deny", refs := [⟨UsLaw.Cfr.T19.«s182.75», "", none⟩, ⟨UsLaw.Cfr.T19.«s182.75», "c/1", some 6⟩, ⟨UsLaw.Cfr.T19.«s182.75», "c/3", some 22⟩], quote := "CBP will issue a determination of origin" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.83», "g", some 27⟩, rules := [{ kind := .power, who := "CBP", what := "withhold preferential tariff treatment upon finding pattern of conduct", quote := "CBP may withhold preferential tariff treatment to" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
+
+noncomputable def c_s182_91 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s182.91»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s182.91», "", none⟩, rules := [{ kind := .purpose, who := "automotive goods", what := "apply additional requirements and procedures to automotive goods claiming USMCA", refs := [⟨UsLaw.Cfr.T19.«s182.11», "b", some 1⟩, ⟨UsLaw.Cfr.T19.«s182.32», "", none⟩], quote := "This subpart contains the additional requirements and" }] }],
+    worded := [none] }
+
+noncomputable def c_s182_92 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s182.92»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s182.92», "a", some 0⟩, rules := [{ kind := .right, who := "importer", what := "claim USMCA preferential tariff treatment for covered vehicle", cond := ["all applicable part and subpart requirements met"], refs := [⟨UsLaw.Cfr.T19.«s182.11», "b", some 1⟩, ⟨UsLaw.Cfr.T19.«s182.32», "", none⟩, ⟨UsLaw.Cfr.T19.«s182.12», "", none⟩, ⟨UsLaw.Cfr.T19.«s182.93», "", none⟩, ⟨UsLaw.Cfr.T19.«s182.94», "", none⟩, ⟨UsLaw.Cfr.T19.«s182.95», "", none⟩, ⟨UsLaw.Cfr.T19.«s182.96», "", none⟩, ⟨UsLaw.Cfr.T19.«s182.97», "", none⟩], quote := "An importer may make a claim for" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.92», "b", some 1⟩, rules := [{ kind := .duty, who := "importer", what := "include assigned unique identifiers for LVC, steel, and aluminum", refs := [⟨UsLaw.Cfr.T19.«s182.11», "b", some 1⟩, ⟨UsLaw.Cfr.T19.«s182.32», "", none⟩], quote := "must include on the entry summary or" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s182_93 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s182.93»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s182.93», "a", some 0⟩, rules := [{ kind := .effect, who := "covered vehicle", what := "eligible for USMCA preference only if LVC requirement met", quote := "A covered vehicle is eligible for USMCA" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.93», "b", some 1⟩, rules := [{ kind := .power, who := "DOL and CBP", what := "administer, certify, verify, and exchange information on LVC", refs := [⟨UsLaw.Cfr.T19.«s182.2», "", none⟩], quote := "CBP and DOL may exchange information as" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.93», "c", some 2⟩, rules := [{ kind := .duty, who := "producer of covered vehicle", what := "calculate LVC requirement pursuant to specified notes and regulations", quote := "the producer of the covered vehicle must" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.93», "d", some 3⟩, rules := [{ kind := .permission, who := "producer of covered vehicle", what := "base LVC calculation over specified calculation periods", refs := [⟨UsLaw.Cfr.T19.«s182.93», "e", some 9⟩], quote := "The producer of a covered vehicle may" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.93», "d/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.93», "d/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.93», "d/3", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.93», "d/4", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.93», "d/5", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.93», "e", some 9⟩, rules := [{ kind := .permission, who := "producer of covered vehicle", what := "base LVC calculation over additional specified periods", cond := ["fiscal year begins between 2020-07-01 and 2021-07-01"], quote := "the producer may base the LVC calculation" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.93», "e/1", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.93», "e/1/i", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.93», "e/1/ii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.93», "e/1/iii", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.93», "e/1/iv", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.93», "e/2", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.93», "e/2/i", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.93», "e/2/ii", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.93», "e/2/iii", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.93», "e/2/iv", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.93», "e/2/v", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.93», "e/3", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.93», "e/3/i", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.93», "e/3/ii", some 23⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
+
+noncomputable def c_s182_94 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s182.94»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s182.94», "a", some 0⟩, rules := [{ kind := .effect, who := "covered vehicle", what := "eligible for USMCA preference only if purchasing requirements met", quote := "A covered vehicle is eligible for USMCA" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.94», "b", some 1⟩, rules := [{ kind := .duty, who := "producer of covered vehicle", what := "calculate steel and aluminum requirements pursuant to specified provisions", quote := "the producer must calculate the steel and" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.94», "c", some 2⟩, rules := [{ kind := .permission, who := "producer of covered vehicle", what := "calculate steel or aluminum purchases over specified calculation periods", refs := [⟨UsLaw.Cfr.T19.«s182.94», "d", some 8⟩], quote := "The producer of a covered vehicle may" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.94», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.94», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.94», "c/3", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.94», "c/4", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.94», "c/5", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.94», "d", some 8⟩, rules := [{ kind := .permission, who := "producer of covered vehicle", what := "calculate steel and aluminum purchases over additional periods", cond := ["fiscal year begins between 2020-07-01 and 2021-07-01"], quote := "the producer of a covered vehicle may" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.94», "d/1", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.94», "d/1/i", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.94», "d/1/ii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.94», "d/1/iii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.94», "d/1/iv", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.94», "d/2", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.94», "d/2/i", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.94», "d/2/ii", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.94», "d/2/iii", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.94», "d/2/iv", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.94», "d/2/v", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.94», "d/3", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.94», "d/3/i", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.94», "d/3/ii", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.94», "e", some 23⟩, rules := [{ kind := .permission, who := "producer of covered vehicle", what := "choose different calculation periods for steel and aluminum", quote := "The producer of a covered vehicle may" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
+
+noncomputable def c_s182_95 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s182.95»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s182.95», "a", some 0⟩, rules := [{ kind := .effect, who := "covered vehicle", what := "eligible for USMCA preferential tariff treatment", cond := ["producer certified production meets LVC requirement"], refs := [⟨UsLaw.Cfr.T19.«s182.93», "", none⟩], quote := "eligible for USMCA preferential tariff treatment" },
+        { kind := .duty, who := "producer of the covered vehicle", what := "hold information proving accuracy of calculations relied on for LVC certification", refs := [⟨UsLaw.Cfr.T19.«s182.103», "a", some 0⟩], quote := "must have information in its possession" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.95», "b", some 1⟩, rules := [{ kind := .duty, who := "producer of the covered vehicle", what := "submit to CBP an LVC certification covering only alternative staging vehicles", cond := ["alternative staging regime exempts or alters LVC requirement"], refs := [⟨UsLaw.Cfr.T19.«s182.93», "", none⟩, ⟨UsLaw.Cfr.T19.«s182.106», "c", some 7⟩], quote := "must submit to CBP a LVC certification" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.95», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.95», "c/1", some 3⟩, rules := [{ kind := .duty, who := "certifying vehicle producer", what := "include producer name, address, identifier, and contact in LVC certification", quote := "certifying vehicle producer's name, corporate address" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.95», "c/2", some 4⟩, rules := [{ kind := .duty, who := "certifying vehicle producer", what := "include certifier name, title, address, phone, and email in certification", quote := "name, title, address (including country)" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.95», "c/3", some 5⟩, rules := [{ kind := .duty, who := "certifying vehicle producer", what := "include LVC calculation and resulting LVC percentage in LVC certification", refs := [⟨UsLaw.Cfr.T19.«s182.95», "c/4", some 6⟩, ⟨UsLaw.Cfr.T19.«s182.93», "c", some 2⟩], quote := "The calculation used to determine" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.95», "c/4", some 6⟩, rules := [{ kind := .duty, who := "certifying vehicle producer", what := "include vehicle class, model line, or category in LVC certification", quote := "vehicle class, model line, and/or" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.95», "c/5", some 7⟩, rules := [{ kind := .duty, who := "certifying vehicle producer", what := "include calculation period in LVC certification", refs := [⟨UsLaw.Cfr.T19.«s182.95», "c/3", some 5⟩, ⟨UsLaw.Cfr.T19.«s182.93», "d", some 3⟩, ⟨UsLaw.Cfr.T19.«s182.93», "e", some 9⟩], quote := "calculation period over which the calculation" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.95», "c/6", some 8⟩, rules := [{ kind := .duty, who := "certifying vehicle producer", what := "include plant or facility information relied on for LVC expenditures", refs := [⟨UsLaw.Cfr.T19.«s182.95», "c/3", some 5⟩], quote := "for each plant or facility the producer" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.95», "c/7", some 9⟩, rules := [{ kind := .duty, who := "certifying vehicle producer", what := "state plant average hourly base wage rate meets or exceeds $16", amt := "$16 per hour", refs := [⟨UsLaw.Cfr.T19.«s182.95», "c/6", some 8⟩], quote := "average hourly base wage rate, calculated" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.95», "c/8", some 10⟩, rules := [{ kind := .duty, who := "certifying vehicle producer", what := "state high-wage transportation costs and identify companies used", cond := ["producer uses high-wage transportation or related costs"], refs := [⟨UsLaw.Cfr.T19.«s182.95», "c/3", some 5⟩], quote := "identify the company name, address" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.95», "c/9", some 11⟩, rules := [{ kind := .duty, who := "certifying vehicle producer", what := "state high-wage technology expenditures credit and identify percentage claimed", cond := ["producer uses high-wage technology expenditures credit"], refs := [⟨UsLaw.Cfr.T19.«s182.95», "c/3", some 5⟩], quote := "identify the percentage the producer is claiming" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.95», "c/10", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.95», "c/10/i", some 13⟩, rules := [{ kind := .duty, who := "certifying vehicle producer", what := "identify assembly plant name, address, and identifier", cond := ["producer uses high-wage assembly expenditures credit"], refs := [⟨UsLaw.Cfr.T19.«s182.95», "c/3", some 5⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.95», "c/10/ii", some 14⟩, rules := [{ kind := .duty, who := "certifying vehicle producer", what := "state assembly plant average hourly base wage rate meets or exceeds $16", cond := ["producer uses high-wage assembly expenditures credit"], amt := "$16 per hour", quote := "meets or exceeds US $16 per hour" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.95», "c/11", some 15⟩, rules := [{ kind := .duty, who := "certifier", what := "sign, date, and include specified certifying statement", refs := [⟨UsLaw.Cfr.T19.«s182.93», "", none⟩], quote := "must be signed and dated by the" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.95», "d", some 16⟩, rules := [{ kind := .duty, who := "responsible official or agent", what := "sign and date LVC certification", quote := "must be signed and dated by a" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.95», "e", some 17⟩, rules := [{ kind := .duty, who := "producer", what := "complete LVC certification in English, French, or Spanish", quote := "must be completed in English, French" },
+        { kind := .power, who := "CBP", what := "require producer to submit English translation of certification", cond := ["LVC certification is not in English"], quote := "may require the producer to submit" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.95», "f", some 18⟩, rules := [{ kind := .duty, who := "producer of the covered vehicle", what := "submit LVC certification to CBP via EDI or specified means", when := "at least 90 days before period", refs := [⟨UsLaw.Cfr.T19.«s182.95», "j/1", some 31⟩, ⟨UsLaw.Cfr.T19.«s182.95», "j/2", some 32⟩, ⟨UsLaw.Cfr.T19.«s182.95», "j/3", some 33⟩, ⟨UsLaw.Cfr.T19.«s182.95», "j/4", some 34⟩, ⟨UsLaw.Cfr.T19.«s182.95», "j/5", some 35⟩], quote := "must submit the LVC certification to CBP" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.95», "g", some 19⟩, rules := [{ kind := .procedure, who := "DOL and CBP", what := "review LVC certification for omissions and errors", refs := [⟨UsLaw.Cfr.T19.«s182.95», "f", some 18⟩, ⟨UsLaw.Cfr.T19.«s182.95», "i", some 26⟩], quote := "will be reviewed for omissions and errors" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.95», "g/1", some 20⟩, rules := [{ kind := .duty, who := "DOL", what := "review LVC certification for omissions and errors in consultation with CBP", refs := [⟨UsLaw.Cfr.T19.«s182.95», "g", some 19⟩], quote := "DOL, in consultation with CBP, will review" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.95», "g/2", some 21⟩, rules := [{ kind := .duty, who := "CBP", what := "notify producer certification contains no omissions or errors and is effective", cond := ["LVC certification contains no omissions or errors"], refs := [⟨UsLaw.Cfr.T19.«s182.95», "j/1", some 31⟩, ⟨UsLaw.Cfr.T19.«s182.95», "j/2", some 32⟩, ⟨UsLaw.Cfr.T19.«s182.95», "j/3", some 33⟩, ⟨UsLaw.Cfr.T19.«s182.95», "j/4", some 34⟩, ⟨UsLaw.Cfr.T19.«s182.95», "j/5", some 35⟩], quote := "will provide written or electronic notification" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.95», "g/3", some 22⟩, rules := [{ kind := .duty, who := "CBP", what := "notify producer of omission or error description and right to revise", cond := ["LVC certification contains an omission or error"], quote := "will provide written or electronic notification" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.95», "g/3/i", some 23⟩, rules := [{ kind := .duty, who := "producer", what := "submit revised certification or explanation to CBP", when := "within 5 business days of notification", refs := [⟨UsLaw.Cfr.T19.«s182.95», "g/3", some 22⟩], quote := "must submit a revised certification or an" },
+        { kind := .duty, who := "CBP", what := "notify producer certification has not been properly filed", cond := ["no revised certification is submitted within five business days"], quote := "will provide written or electronic notification" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.95», "g/3/ii", some 24⟩, rules := [{ kind := .duty, who := "CBP", what := "notify producer revised certification is properly filed and effective", cond := ["revised LVC certification contains no omissions or errors"], refs := [⟨UsLaw.Cfr.T19.«s182.95», "j/1", some 31⟩, ⟨UsLaw.Cfr.T19.«s182.95», "j/2", some 32⟩, ⟨UsLaw.Cfr.T19.«s182.95», "j/3", some 33⟩, ⟨UsLaw.Cfr.T19.«s182.95», "j/4", some 34⟩, ⟨UsLaw.Cfr.T19.«s182.95», "j/5", some 35⟩], quote := "will provide written or electronic notification" },
+        { kind := .duty, who := "CBP", what := "notify producer revised LVC certification was not properly filed", cond := ["revised LVC certification contains an omission or error"], quote := "will provide written or electronic notification" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.95», "h", some 25⟩, rules := [{ kind := .permission, who := "importer", what := "claim USMCA preferential tariff treatment for covered vehicles", cond := ["LVC certification was filed by required date"], exc := ["producer received notice certification not properly filed"], refs := [⟨UsLaw.Cfr.T19.«s182.95», "f", some 18⟩, ⟨UsLaw.Cfr.T19.«s182.95», "g", some 19⟩, ⟨UsLaw.Cfr.T19.«s182.95», "g/3/ii", some 24⟩, ⟨UsLaw.Cfr.T19.«s182.11», "b", some 1⟩, ⟨UsLaw.Cfr.T19.«s182.32», "", none⟩], quote := "may make a claim for USMCA" },
+        { kind := .duty, who := "producer", what := "notify known importers and CBP that certification was not properly filed", cond := ["producer receives notice certification was not properly filed"], when := "within 30 days of CBP notice", refs := [⟨UsLaw.Cfr.T19.«s182.95», "g/3/ii", some 24⟩], quote := "must send a notification, with a copy" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.95», "i", some 26⟩, rules := [{ kind := .permission, who := "producer of the covered vehicle", what := "resubmit new LVC certification to CBP", cond := ["notified certification not properly filed"], when := "within 10 business days of notification", refs := [⟨UsLaw.Cfr.T19.«s182.95», "g/3/ii", some 24⟩], quote := "may, within 10 business days of" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.95», "i/1", some 27⟩, rules := [{ kind := .duty, who := "producer", what := "resubmit new LVC certification to CBP pursuant to paragraph (f)", refs := [⟨UsLaw.Cfr.T19.«s182.95», "f", some 18⟩, ⟨UsLaw.Cfr.T19.«s182.95», "g", some 19⟩], quote := "must resubmit a new LVC certification" },
+        { kind := .procedure, who := "CBP", what := "use omissions and errors review process to evaluate resubmitted certification", refs := [⟨UsLaw.Cfr.T19.«s182.95», "g", some 19⟩], quote := "will use the review of omissions" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.95», "i/2", some 28⟩, rules := [{ kind := .permission, who := "producer", what := "resubmit new LVC certification for same category and period up to twice", amt := "2 times", quote := "resubmit a new LVC certification for the" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.95», "i/3", some 29⟩, rules := [{ kind := .duty, who := "importer of the covered vehicle", what := "refrain from submitting claims for USMCA preferential tariff treatment", cond := ["producer chooses to resubmit new LVC certification"], exc := ["producer received notice new certification properly filed"], refs := [⟨UsLaw.Cfr.T19.«s182.11», "b", some 1⟩, ⟨UsLaw.Cfr.T19.«s182.32», "", none⟩], quote := "should not submit claims for USMCA" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.95», "j/1", some 31⟩, rules := [{ kind := .effect, who := "LVC certification", what := "effective for covered vehicles produced or exported during following fiscal year", cond := ["based on previous fiscal year and properly filed"], refs := [⟨UsLaw.Cfr.T19.«s182.93», "d/1", some 4⟩], quote := "certification period begins on the first day" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.95», "j/2", some 32⟩, rules := [{ kind := .effect, who := "LVC certification", what := "effective for covered vehicles produced or exported during following calendar year", cond := ["based on previous calendar year and properly filed"], refs := [⟨UsLaw.Cfr.T19.«s182.93», "d/2", some 5⟩], quote := "certification period begins on the first day" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.95», "j/3", some 33⟩, rules := [{ kind := .effect, who := "LVC certification", what := "effective for covered vehicles produced or exported during that calculation period", cond := ["based on other calculation period and properly filed"], refs := [⟨UsLaw.Cfr.T19.«s182.93», "d", some 3⟩], quote := "certification period begins on the first day" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.95», "j/4", some 34⟩, rules := [{ kind := .effect, who := "LVC certification", what := "effective for covered vehicles produced or exported during specified 1-year period", cond := ["based on additional calculation period and properly filed"], refs := [⟨UsLaw.Cfr.T19.«s182.93», "e/1/iv", some 14⟩, ⟨UsLaw.Cfr.T19.«s182.93», "e/2/v", some 20⟩, ⟨UsLaw.Cfr.T19.«s182.93», "e/3/i", some 22⟩], quote := "certification period begins on first day of" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.95», "j/5", some 35⟩, rules := [{ kind := .effect, who := "LVC certification", what := "effective for covered vehicles produced or exported during specified calculation period", cond := ["based on additional calculation period and properly filed"], refs := [⟨UsLaw.Cfr.T19.«s182.93», "e/1/iv", some 14⟩, ⟨UsLaw.Cfr.T19.«s182.93», "e/2/v", some 20⟩, ⟨UsLaw.Cfr.T19.«s182.93», "e/3/ii", some 23⟩], quote := "certification period begins on the first day" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.95», "k", some 36⟩, rules := [{ kind := .duty, who := "producer of the covered vehicle", what := "request modification of properly filed LVC certification upon validity-affecting material change", quote := "must request a modification of a properly" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.95», "k/1", some 37⟩, rules := [{ kind := .duty, who := "producer", what := "submit modification request, new certification, list of changes, and explanation", refs := [⟨UsLaw.Cfr.T19.«s182.95», "f", some 18⟩], quote := "must submit a modification request to CBP" },
+        { kind := .procedure, who := "DOL", what := "review new LVC certification in consultation with CBP", cond := ["CBP grants modification request"], refs := [⟨UsLaw.Cfr.T19.«s182.95», "g", some 19⟩], quote := "DOL, in consultation with CBP, will" },
+        { kind := .duty, who := "CBP", what := "notify producer of the covered vehicle in writing or electronically", cond := ["CBP denies modification request"], quote := "CBP will provide written or electronic notification" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.95», "k/2", some 38⟩, rules := [{ kind := .permission, who := "producer", what := "resubmit new certification up to two times", cond := ["determined new certification was not properly filed"], amt := "2 times", refs := [⟨UsLaw.Cfr.T19.«s182.95», "i", some 26⟩, ⟨UsLaw.Cfr.T19.«s182.95», "i/2", some 28⟩], quote := "may resubmit the new certification, pursuant" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.95», "k/3", some 39⟩, rules := [{ kind := .effect, who := "new LVC certification", what := "supersedes former certification and is effective for period in paragraph (j)", cond := ["CBP determines new certification is properly filed"], refs := [⟨UsLaw.Cfr.T19.«s182.95», "g", some 19⟩, ⟨UsLaw.Cfr.T19.«s182.95», "i", some 26⟩, ⟨UsLaw.Cfr.T19.«s182.95», "j/1", some 31⟩, ⟨UsLaw.Cfr.T19.«s182.95», "j/2", some 32⟩, ⟨UsLaw.Cfr.T19.«s182.95», "j/3", some 33⟩, ⟨UsLaw.Cfr.T19.«s182.95», "j/4", some 34⟩, ⟨UsLaw.Cfr.T19.«s182.95», "j/5", some 35⟩], quote := "new certification supersedes the former certification" },
+        { kind := .duty, who := "producer", what := "notify known importers and CBP that new certification was properly filed", when := "within 30 days of notice", quote := "must send a notification, with a copy" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39] }
+
+noncomputable def c_s182_96 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s182.96»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s182.96», "a", some 0⟩, rules := [{ kind := .effect, who := "covered vehicle", what := "eligible for USMCA preferential tariff treatment", cond := ["producer certified production meets requirement", "producer has proving info in possession"], refs := [⟨UsLaw.Cfr.T19.«s182.94», "", none⟩, ⟨UsLaw.Cfr.T19.«s182.103», "a", some 0⟩], quote := "eligible for USMCA preferential tariff treatment" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.96», "b", some 1⟩, rules := [{ kind := .duty, who := "producer", what := "submit steel purchasing certification covering only alternative staging regime vehicles", cond := ["vehicles qualify under alternative staging regime", "regime has exempt or different requirements"], refs := [⟨UsLaw.Cfr.T19.«s182.94», "", none⟩, ⟨UsLaw.Cfr.T19.«s182.106», "c", some 7⟩], quote := "must submit to CBP a steel" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.96», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.96», "c/1", some 3⟩, rules := [{ kind := .procedure, who := "steel purchasing certification", what := "include producer name, address, email, telephone, MID, EIN, or IOR", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.96», "c/2", some 4⟩, rules := [{ kind := .procedure, who := "steel purchasing certification", what := "include certifier name, title, address, telephone number, and email", quote := "The name, title, address (including country)" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.96», "c/3", some 5⟩, rules := [{ kind := .procedure, who := "steel purchasing certification", what := "include steel purchases calculation under General Note 11(k)(v) and Appendix A", quote := "The calculation used to determine that" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.96», "c/4", some 6⟩, rules := [{ kind := .procedure, who := "steel purchasing certification", what := "include vehicle category as specified in Appendix A section 17(9)", quote := "the vehicle category for which the" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.96», "c/5", some 7⟩, rules := [{ kind := .procedure, who := "steel purchasing certification", what := "include calculation period as specified in § 182.94(c) and (d)", refs := [⟨UsLaw.Cfr.T19.«s182.94», "c", some 2⟩, ⟨UsLaw.Cfr.T19.«s182.94», "d", some 8⟩], quote := "the calculation period over which the" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.96», "c/6", some 8⟩, rules := [{ kind := .procedure, who := "steel purchasing certification", what := "include name, address, and identifiers for relied steel entities", quote := "The name and address (including country)" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.96», "c/7", some 9⟩, rules := [{ kind := .procedure, who := "steel purchasing certification", what := "be signed, dated, and contain specified certifying statement", quote := "must be signed and dated by" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.96», "d", some 10⟩, rules := [{ kind := .procedure, who := "steel purchasing certification", what := "be signed and dated by responsible official or authorized agent", quote := "must be signed and dated by" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.96», "e", some 11⟩, rules := [{ kind := .procedure, who := "steel purchasing certification", what := "be completed in English, French, or Spanish", quote := "must be completed in English, French," },
+        { kind := .power, who := "CBP", what := "require producer to submit an English translation of certification", cond := ["certification is not in English"], quote := "CBP may require the producer to" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.96», "f", some 12⟩, rules := [{ kind := .duty, who := "producer", what := "submit certification through electronic data interchange at least 90 days prior", when := "at least 90 days prior to period", refs := [⟨UsLaw.Cfr.T19.«s182.96», "j/1", some 24⟩], quote := "must submit the steel purchasing certification" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.96», "g", some 13⟩, rules := [{ kind := .duty, who := "CBP", what := "review certification for errors or omissions to determine proper filing", refs := [⟨UsLaw.Cfr.T19.«s182.96», "f", some 12⟩, ⟨UsLaw.Cfr.T19.«s182.96», "i", some 19⟩], quote := "CBP will review the certification for" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.96», "g/1", some 14⟩, rules := [{ kind := .duty, who := "CBP", what := "notify producer that certification is properly filed and effective", cond := ["certification contains no omissions or errors"], refs := [⟨UsLaw.Cfr.T19.«s182.96», "j/1", some 24⟩], quote := "CBP will provide written or electronic" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.96», "g/2", some 15⟩, rules := [{ kind := .duty, who := "CBP", what := "notify producer of discovered omission or error and resubmission right", cond := ["certification contains an omission or error"], quote := "CBP will provide written or electronic" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.96», "g/2/i", some 16⟩, rules := [{ kind := .duty, who := "producer", what := "submit revised certification or explanation within five business days", when := "within five business days of notification", quote := "producer must submit a revised certification" },
+        { kind := .duty, who := "CBP", what := "notify producer that certification has not been properly filed", cond := ["no revised certification submitted within five business days"], quote := "CBP will provide written or electronic" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.96», "g/2/ii", some 17⟩, rules := [{ kind := .duty, who := "CBP", what := "notify producer certification properly filed and effective", cond := ["revised certification contains no omissions or errors"], refs := [⟨UsLaw.Cfr.T19.«s182.96», "j/1", some 24⟩], quote := "CBP will provide written or electronic" },
+        { kind := .duty, who := "CBP", what := "notify producer certification was not properly filed", cond := ["revised certification contains an omission or error"], quote := "CBP will provide written or electronic" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.96», "h", some 18⟩, rules := [{ kind := .permission, who := "importer", what := "claim USMCA preferential tariff treatment during review period", cond := ["certification filed by required date"], exc := ["producer received notice certification not properly filed"], refs := [⟨UsLaw.Cfr.T19.«s182.11», "b", some 1⟩, ⟨UsLaw.Cfr.T19.«s182.32», "", none⟩, ⟨UsLaw.Cfr.T19.«s182.96», "f", some 12⟩, ⟨UsLaw.Cfr.T19.«s182.96», "g", some 13⟩, ⟨UsLaw.Cfr.T19.«s182.96», "g/2/ii", some 17⟩], quote := "importer may make a claim for" },
+        { kind := .duty, who := "producer", what := "notify known importers and CBP within 30 days of notice", cond := ["producer receives notice of improper filing"], when := "within 30 days of receipt", refs := [⟨UsLaw.Cfr.T19.«s182.96», "g/2/ii", some 17⟩], quote := "producer must send a notification, with" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.96», "i", some 19⟩, rules := [{ kind := .permission, who := "producer", what := "resubmit new steel purchasing certification to CBP within 10 business days", when := "within 10 business days of notification", refs := [⟨UsLaw.Cfr.T19.«s182.96», "g/2/ii", some 17⟩], quote := "may, within 10 business days" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.96», "i/1", some 20⟩, rules := [{ kind := .duty, who := "producer", what := "resubmit new certification pursuant to paragraph (f) means", refs := [⟨UsLaw.Cfr.T19.«s182.96», "f", some 12⟩, ⟨UsLaw.Cfr.T19.«s182.96», "g", some 13⟩], quote := "producer must resubmit a new steel" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.96», "i/2", some 21⟩, rules := [{ kind := .permission, who := "producer", what := "resubmit new certification up to two times per certification period", amt := "2 times", quote := "may resubmit a new steel purchasing" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.96», "i/3", some 22⟩, rules := [{ kind := .duty, who := "importer", what := "not submit claims for preferential tariff treatment until proper filing notice", cond := ["producer chooses to resubmit new certification"], refs := [⟨UsLaw.Cfr.T19.«s182.11», "b", some 1⟩, ⟨UsLaw.Cfr.T19.«s182.32», "", none⟩, ⟨UsLaw.Cfr.T19.«s182.96», "h", some 18⟩], quote := "should not submit claims for USMCA" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.96», "j/1", some 24⟩, rules := [{ kind := .effect, who := "certification period", what := "begins on first day of following fiscal year of producer", cond := ["calculation based on previous fiscal year"], refs := [⟨UsLaw.Cfr.T19.«s182.94», "c/1", some 3⟩], quote := "certification period begins on the first" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.96», "j/2", some 25⟩, rules := [{ kind := .effect, who := "certification period", what := "begins on first day of following calendar year", cond := ["calculation based on previous calendar year"], refs := [⟨UsLaw.Cfr.T19.«s182.94», "c/2", some 4⟩], quote := "certification period begins on the first" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.96», "j/3", some 26⟩, rules := [{ kind := .effect, who := "certification period", what := "begins on first day of that calculation period", cond := ["calculation period pursuant to § 182.94(c) other"], refs := [⟨UsLaw.Cfr.T19.«s182.94», "c", some 2⟩], quote := "certification period begins on the first" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.96», "j/4", some 27⟩, rules := [{ kind := .effect, who := "certification period", what := "begins July 1 and ends June 30 of following year", cond := ["calculation pursuant to § 182.94(d)(3)(i)"], exc := ["additional calculation period in § 182.94(d)(1)(iv) or (d)(2)(v)"], refs := [⟨UsLaw.Cfr.T19.«s182.94», "d/3/i", some 21⟩, ⟨UsLaw.Cfr.T19.«s182.94», "d/1/iv", some 13⟩, ⟨UsLaw.Cfr.T19.«s182.94», "d/2/v", some 19⟩], quote := "certification period begins on first day" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.96», "j/5", some 28⟩, rules := [{ kind := .effect, who := "certification period", what := "begins July 1 and ends last day of calculation period", cond := ["calculation pursuant to § 182.94(d)(3)(ii)"], exc := ["additional calculation period in § 182.94(d)(1)(iv) or (d)(2)(v)"], refs := [⟨UsLaw.Cfr.T19.«s182.94», "d/3/ii", some 22⟩, ⟨UsLaw.Cfr.T19.«s182.94», "d/1/iv", some 13⟩, ⟨UsLaw.Cfr.T19.«s182.94», "d/2/v", some 19⟩], quote := "certification period begins on the first" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.96», "k", some 29⟩, rules := [{ kind := .duty, who := "producer", what := "request modification of properly filed certification upon material changes", quote := "must request a modification of a" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.96», "k/1", some 30⟩, rules := [{ kind := .duty, who := "producer", what := "submit modification request with new certification, changes list, and explanation", refs := [⟨UsLaw.Cfr.T19.«s182.96», "f", some 12⟩], quote := "producer must submit a modification request" },
+        { kind := .duty, who := "CBP", what := "review new certification or notify producer of denial", refs := [⟨UsLaw.Cfr.T19.«s182.96», "g", some 13⟩], quote := "CBP will review the new steel" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.96», "k/2", some 31⟩, rules := [{ kind := .permission, who := "producer", what := "resubmit new certification up to two times pursuant to paragraph (i)", amt := "2 times", refs := [⟨UsLaw.Cfr.T19.«s182.96», "i", some 19⟩, ⟨UsLaw.Cfr.T19.«s182.96», "i/2", some 21⟩], quote := "producer may resubmit the new certification," }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.96», "k/3", some 32⟩, rules := [{ kind := .effect, who := "new certification", what := "supersedes former certification and is effective for period in paragraph (j)", cond := ["CBP determines new certification properly filed"], refs := [⟨UsLaw.Cfr.T19.«s182.96», "g", some 13⟩, ⟨UsLaw.Cfr.T19.«s182.96», "i", some 19⟩, ⟨UsLaw.Cfr.T19.«s182.96», "j/1", some 24⟩], quote := "new certification supersedes the former certification" },
+        { kind := .duty, who := "producer", what := "notify known importers and CBP within 30 days of notice", when := "within 30 days of receiving notice", quote := "producer must send a notification, with" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32] }
+
+noncomputable def c_s182_97 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s182.97»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s182.97», "a", some 0⟩, rules := [{ kind := .effect, who := "covered vehicle", what := "eligible for USMCA preferential tariff treatment", cond := ["producer certified vehicle meets purchasing requirement"], refs := [⟨UsLaw.Cfr.T19.«s182.94», "", none⟩], quote := "covered vehicle is eligible for USMCA" },
+        { kind := .duty, who := "producer of covered vehicle", what := "have information proving accuracy of certification calculations", refs := [⟨UsLaw.Cfr.T19.«s182.103», "a", some 0⟩], quote := "must have information in its possession" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.97», "b", some 1⟩, rules := [{ kind := .duty, who := "producer of covered vehicle", what := "submit aluminum purchasing certification covering alternative staging vehicles", cond := ["alternative staging regime contains different requirements"], refs := [⟨UsLaw.Cfr.T19.«s182.94», "", none⟩, ⟨UsLaw.Cfr.T19.«s182.106», "c", some 7⟩], quote := "must submit to CBP an aluminum" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.97», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.97», "c/1", some 3⟩, rules := [{ kind := .duty, who := "certifier", what := "include specified producer details and production address", refs := [⟨UsLaw.Cfr.T19.«s182.97», "c", some 2⟩], quote := "The aluminum purchasing certification must include" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.97», "c/2", some 4⟩, rules := [{ kind := .duty, who := "certifier", what := "include certifier identifying and contact information", refs := [⟨UsLaw.Cfr.T19.«s182.97», "c", some 2⟩], quote := "name, title, address (including country)" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.97», "c/3", some 5⟩, rules := [{ kind := .duty, who := "certifier", what := "include aluminum purchasing calculation under rules of origin", refs := [⟨UsLaw.Cfr.T19.«s182.97», "c", some 2⟩], quote := "calculation used to determine that the" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.97», "c/4", some 6⟩, rules := [{ kind := .duty, who := "certifier", what := "include vehicle category for the calculation", refs := [⟨UsLaw.Cfr.T19.«s182.97», "c", some 2⟩, ⟨UsLaw.Cfr.T19.«s182.97», "c/3", some 5⟩], quote := "vehicle category for which the purchases" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.97», "c/5", some 7⟩, rules := [{ kind := .duty, who := "certifier", what := "include calculation period over which purchases made", refs := [⟨UsLaw.Cfr.T19.«s182.97», "c", some 2⟩, ⟨UsLaw.Cfr.T19.«s182.97», "c/3", some 5⟩, ⟨UsLaw.Cfr.T19.«s182.94», "c", some 2⟩, ⟨UsLaw.Cfr.T19.«s182.94», "d", some 8⟩], quote := "calculation period over which the purchases" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.97», "c/6", some 8⟩, rules := [{ kind := .duty, who := "certifier", what := "include aluminum entity details relied upon in calculation", refs := [⟨UsLaw.Cfr.T19.«s182.97», "c", some 2⟩, ⟨UsLaw.Cfr.T19.«s182.97», "c/3", some 5⟩], quote := "name and address (including country) for" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.97», "c/7", some 9⟩, rules := [{ kind := .duty, who := "certifier", what := "sign, date, and include specified certifying statement", refs := [⟨UsLaw.Cfr.T19.«s182.97», "c", some 2⟩, ⟨UsLaw.Cfr.T19.«s182.94», "", none⟩], quote := "must be signed and dated by" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.97», "d", some 10⟩, rules := [{ kind := .duty, who := "responsible official or authorized agent", what := "sign and date aluminum purchasing certification", quote := "must be signed and dated by" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.97», "e", some 11⟩, rules := [{ kind := .duty, who := "producer of covered vehicle", what := "complete certification in English, French, or Spanish", quote := "must be completed in English, French," },
+        { kind := .power, who := "CBP", what := "require producer submit English translation of certification", cond := ["certification is not in English"], quote := "CBP may require the producer to" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.97», "f", some 12⟩, rules := [{ kind := .duty, who := "producer of covered vehicle", what := "submit aluminum purchasing certification at least 90 days prior", when := "at least 90 days prior", refs := [⟨UsLaw.Cfr.T19.«s182.97», "j/1", some 24⟩], quote := "must submit the aluminum purchasing certification" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.97», "g", some 13⟩, rules := [{ kind := .duty, who := "CBP", what := "review certification for errors or omissions", when := "after producer submits certification", refs := [⟨UsLaw.Cfr.T19.«s182.97», "f", some 12⟩, ⟨UsLaw.Cfr.T19.«s182.97», "i", some 19⟩], quote := "CBP will review the certification for" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.97», "g/1", some 14⟩, rules := [{ kind := .duty, who := "CBP", what := "notify producer that certification is properly filed", cond := ["certification contains no omissions or errors"], refs := [⟨UsLaw.Cfr.T19.«s182.97», "j/1", some 24⟩], quote := "CBP will provide written or electronic" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.97», "g/2", some 15⟩, rules := [{ kind := .duty, who := "CBP", what := "notify producer of discovered omission or error", cond := ["certification contains an omission or error"], quote := "CBP will provide written or electronic" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.97», "g/2/i", some 16⟩, rules := [{ kind := .duty, who := "producer of covered vehicle", what := "submit revised certification or explanation to CBP", when := "within five business days of notice", refs := [⟨UsLaw.Cfr.T19.«s182.97», "g/2", some 15⟩], quote := "producer must submit a revised certification" },
+        { kind := .duty, who := "CBP", what := "notify producer that certification was not properly filed", cond := ["no revised certification submitted within deadline"], when := "within five business days", refs := [⟨UsLaw.Cfr.T19.«s182.97», "g/2", some 15⟩], quote := "CBP will provide written or electronic" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.97», "g/2/ii", some 17⟩, rules := [{ kind := .duty, who := "CBP", what := "notify producer whether revised certification properly filed", refs := [⟨UsLaw.Cfr.T19.«s182.97», "j/1", some 24⟩], quote := "CBP will provide written or electronic" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.97», "h", some 18⟩, rules := [{ kind := .right, who := "importer", what := "make claim for USMCA preferential tariff treatment", cond := ["certification filed by required date"], exc := ["producer received notice certification not properly filed"], refs := [⟨UsLaw.Cfr.T19.«s182.97», "f", some 12⟩, ⟨UsLaw.Cfr.T19.«s182.97», "g", some 13⟩, ⟨UsLaw.Cfr.T19.«s182.97», "g/2/ii", some 17⟩, ⟨UsLaw.Cfr.T19.«s182.11», "b", some 1⟩, ⟨UsLaw.Cfr.T19.«s182.32», "", none⟩], quote := "importer may make a claim for" },
+        { kind := .duty, who := "producer of covered vehicle", what := "notify known importers that certification not properly filed", cond := ["producer receives notice under paragraph (g)(2)(ii)"], when := "within 30 days of notice", refs := [⟨UsLaw.Cfr.T19.«s182.97», "g/2/ii", some 17⟩], quote := "producer must send a notification, with" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.97», "i", some 19⟩, rules := [{ kind := .permission, who := "producer of covered vehicle", what := "resubmit new aluminum purchasing certification to CBP", when := "within 10 business days of notification", refs := [⟨UsLaw.Cfr.T19.«s182.97», "g/2/ii", some 17⟩], quote := "producer of the covered vehicle may," }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.97», "i/1", some 20⟩, rules := [{ kind := .procedure, who := "producer of covered vehicle", what := "resubmit new certification per paragraph (f) procedures", refs := [⟨UsLaw.Cfr.T19.«s182.97», "f", some 12⟩, ⟨UsLaw.Cfr.T19.«s182.97», "g", some 13⟩], quote := "producer must resubmit a new aluminum" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.97», "i/2", some 21⟩, rules := [{ kind := .right, who := "producer of covered vehicle", what := "resubmit certification up to two times per period", amt := "2 times", quote := "producer may resubmit a new aluminum" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.97», "i/3", some 22⟩, rules := [{ kind := .duty, who := "importer of covered vehicle", what := "refrain from submitting preferential tariff treatment claims", when := "until producer receives notice of proper filing", refs := [⟨UsLaw.Cfr.T19.«s182.97», "h", some 18⟩, ⟨UsLaw.Cfr.T19.«s182.11», "b", some 1⟩, ⟨UsLaw.Cfr.T19.«s182.32», "", none⟩], quote := "importer of the covered vehicle should" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.97», "j/1", some 24⟩, rules := [{ kind := .effect, who := "aluminum purchasing certification", what := "effective for vehicles produced during certification period", refs := [⟨UsLaw.Cfr.T19.«s182.94», "c/1", some 3⟩], quote := "certification period begins on the first" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.97», "j/2", some 25⟩, rules := [{ kind := .effect, who := "aluminum purchasing certification", what := "effective for vehicles produced during certification period", refs := [⟨UsLaw.Cfr.T19.«s182.94», "c/2", some 4⟩], quote := "certification period begins on the first" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.97», "j/3", some 26⟩, rules := [{ kind := .effect, who := "aluminum purchasing certification", what := "effective for vehicles exported during certification period", refs := [⟨UsLaw.Cfr.T19.«s182.94», "c", some 2⟩], quote := "certification period begins on the first" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.97», "j/4", some 27⟩, rules := [{ kind := .effect, who := "aluminum purchasing certification", what := "effective for vehicles produced during certification period", refs := [⟨UsLaw.Cfr.T19.«s182.94», "d/3/i", some 21⟩, ⟨UsLaw.Cfr.T19.«s182.94», "d/1/iv", some 13⟩, ⟨UsLaw.Cfr.T19.«s182.94», "d/2/v", some 19⟩], quote := "certification period begins on first day" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.97», "j/5", some 28⟩, rules := [{ kind := .effect, who := "aluminum purchasing certification", what := "effective for vehicles exported during certification period", refs := [⟨UsLaw.Cfr.T19.«s182.94», "d/3/ii", some 22⟩, ⟨UsLaw.Cfr.T19.«s182.94», "d/1/iv", some 13⟩, ⟨UsLaw.Cfr.T19.«s182.94», "d/2/v", some 19⟩], quote := "certification period begins on the first" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.97», "k", some 29⟩, rules := [{ kind := .duty, who := "producer of covered vehicle", what := "request modification of properly filed certification", when := "upon material changes affecting validity", quote := "producer of the covered vehicle must" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.97», "k/1", some 30⟩, rules := [{ kind := .duty, who := "producer of covered vehicle", what := "submit modification request with changes list and explanation", refs := [⟨UsLaw.Cfr.T19.«s182.97», "f", some 12⟩], quote := "producer must submit a modification request" },
+        { kind := .duty, who := "CBP", what := "review new certification or notify producer of denial", refs := [⟨UsLaw.Cfr.T19.«s182.97», "g", some 13⟩], quote := "CBP will review the new aluminum" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.97», "k/2", some 31⟩, rules := [{ kind := .permission, who := "producer of covered vehicle", what := "resubmit new certification up to two times", amt := "2 times", refs := [⟨UsLaw.Cfr.T19.«s182.97», "i", some 19⟩, ⟨UsLaw.Cfr.T19.«s182.97», "i/2", some 21⟩], quote := "producer may resubmit the new certification," }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.97», "k/3", some 32⟩, rules := [{ kind := .effect, who := "new aluminum purchasing certification", what := "supersedes former certification and is effective for period", refs := [⟨UsLaw.Cfr.T19.«s182.97», "g", some 13⟩, ⟨UsLaw.Cfr.T19.«s182.97», "i", some 19⟩, ⟨UsLaw.Cfr.T19.«s182.97», "j/1", some 24⟩], quote := "new certification supersedes the former certification" },
+        { kind := .duty, who := "producer of covered vehicle", what := "notify known importers that new certification properly filed", when := "within 30 days of notice", quote := "producer must send a notification, with" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32] }
+
+noncomputable def c_s182_98 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s182.98»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s182.98», "a", some 0⟩, rules := [{ kind := .right, who := "producer of covered vehicle", what := "file written appeal of not properly filed determination", cond := ["utilized both resubmissions and received notification"], exc := ["protest under part 174"], refs := [⟨UsLaw.Cfr.T19.«s182.95», "i/2", some 28⟩, ⟨UsLaw.Cfr.T19.«s182.96», "i/2", some 21⟩, ⟨UsLaw.Cfr.T19.«s182.97», "i/2", some 21⟩, ⟨UsLaw.Cfr.T19.«s182.95», "g/3/ii", some 24⟩, ⟨UsLaw.Cfr.T19.«s182.96», "g/2/ii", some 17⟩, ⟨UsLaw.Cfr.T19.«s182.97», "g/2/ii", some 17⟩], quote := "producer of the covered vehicle may" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.98», "b", some 1⟩, rules := [{ kind := .procedure, who := "producer of covered vehicle", what := "file appeal to CBP Trade Policy and Programs", when := "within 14 days of receiving notification", refs := [⟨UsLaw.Cfr.T19.«s182.95», "i/2", some 28⟩, ⟨UsLaw.Cfr.T19.«s182.96», "i/2", some 21⟩, ⟨UsLaw.Cfr.T19.«s182.97», "i/2", some 21⟩], quote := "producer of the covered vehicle may" },
+        { kind := .duty, who := "Office of Trade", what := "review determination and render written decision on appeal", when := "within 30 days after receipt", quote := "Office of Trade will review the" },
+        { kind := .duty, who := "CBP", what := "coordinate with DOL regarding appeal as necessary", cond := ["appeal involves DOL's review of certification"], quote := "CBP will coordinate with DOL regarding" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s182.98», "c", some 2⟩, rules := [{ kind := .prohibition, who := "importer of covered vehicle", what := "submit claims for USMCA preferential tariff treatment", when := "until producer receives notice certification properly filed", refs := [⟨UsLaw.Cfr.T19.«s182.11», "b", some 1⟩, ⟨UsLaw.Cfr.T19.«s182.32», "", none⟩], quote := "importer of the covered vehicle may" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s19_1 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s19.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s19.1», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.1», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Class 1 warehouse", what := "Government owned or leased premises used for examination or seizure", quote := "Class 1. Premises that may be" },
+        { kind := .effect, who := "merchandise", what := "be stored in Class 1 premises only at Customs direction", quote := "stored in such premises only at" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.1», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Class 2 warehouse", what := "importers' private bonded warehouses for proprietor's goods", quote := "Class 2. Importers' private bonded" },
+        { kind := .definition, who := "private bonded warehouse", what := "class 4 or 5 warehouse bonded exclusively for proprietor's goods", quote := "shall be known as a private" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.1», "a/3", some 3⟩, rules := [{ kind := .definition, who := "Class 3 warehouse", what := "public bonded warehouses used exclusively for imported merchandise storage", quote := "Class 3. Public bonded warehouses" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.1», "a/4", some 4⟩, rules := [{ kind := .definition, who := "Class 4 warehouse", what := "bonded yards, sheds, stables, pens, or bulk liquid tanks", quote := "Class 4. Bonded yards or" },
+        { kind := .duty, who := "proprietor", what := "enclose yards with substantial secured fences", cond := ["port director deems it necessary"], quote := "yards shall be enclosed by substantial" },
+        { kind := .duty, who := "proprietor", what := "secure tank inlets and outlets with seals or locks", quote := "inlets and outlets to tanks shall" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.1», "a/5", some 5⟩, rules := [{ kind := .definition, who := "Class 5 warehouse", what := "bonded bins or parts of buildings/elevators for grain", quote := "Class 5. Bonded bins or" },
+        { kind := .duty, who := "proprietor", what := "effectively separate bonded portions from rest of building", quote := "bonded portions shall be effectively separated" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.1», "a/6", some 6⟩, rules := [{ kind := .definition, who := "Class 6 warehouse", what := "warehouses for manufacturing in bond for export or cigars", quote := "Class 6. Warehouses for the" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.1», "a/7", some 7⟩, rules := [{ kind := .definition, who := "Class 7 warehouse", what := "warehouses bonded for smelting and refining imported metal-bearing materials", quote := "Class 7. Warehouses bonded for" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.1», "a/8", some 8⟩, rules := [{ kind := .definition, who := "Class 8 warehouse", what := "bonded warehouses for cleaning, sorting, repacking, or altering merchandise", quote := "Class 8. Bonded warehouses established" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.1», "a/9", some 9⟩, rules := [{ kind := .definition, who := "Class 9 warehouse", what := "duty-free stores and distribution warehouses for duty-free merchandise", refs := [⟨UsLaw.Usc.T19.«s1555», "b/8/C", some 34⟩], quote := "Class 9. Bonded warehouse, known" },
+        { kind := .definition, who := "Customs territory", what := "Customs territory of U.S. and foreign trade zones", scope := "duty-free stores", refs := [⟨UsLaw.Usc.T19.«s1555», "b/8/C", some 34⟩], quote := "Customs territory”, for purposes of" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.1», "a/10", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.1», "a/11", some 11⟩, rules := [{ kind := .definition, who := "Class 11 warehouse", what := "bonded general order warehouses established exclusively for general order merchandise", refs := [⟨UsLaw.Cfr.T19.«s127.1», "", none⟩], quote := "Class 11. Bonded warehouses, known" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.1», "b", some 12⟩, rules := [{ kind := .power, who := "port director", what := "designate warehouse of class 1-7 or 11 as class 8", when := "exigencies of the service so require", quote := "may be designated a constructive manipulation" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.1», "c", some 13⟩, rules := [{ kind := .permission, who := "proprietor", what := "store and dispose of general order merchandise in warehouse", cond := ["certified as meeting class 11 criteria"], refs := [⟨UsLaw.Cfr.T19.«s127.1», "", none⟩, ⟨UsLaw.Cfr.T19.«s19.2», "", none⟩], quote := "may be stored and disposed of" },
+        { kind := .permission, who := "proprietor", what := "rent or lease additional suitable premises for general order", cond := ["no space available and approved by port director"], quote := "may rent or lease additional" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s19_10 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s19.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s19.10», "", none⟩, rules := [{ kind := .duty, who := "port director", what := "return examination packages to bonded warehouse for delivery", exc := ["proprietor endorses permit authorizing delivery to another"], quote := "shall be returned by the port" }] }],
+    worded := [none] }
+
+noncomputable def c_s19_11 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s19.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s19.11», "a", some 0⟩, rules := [{ kind := .effect, who := "manipulation places", what := "general regulations governing bonded warehouses apply", quote := "general provisions of the regulations governing" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.11», "b", some 1⟩, rules := [{ kind := .permission, who := "importer", what := "enter merchandise to be manipulated and send to storage-manipulation warehouse", refs := [⟨UsLaw.Usc.T19.«s1562», "", none⟩], quote := "may be entered on Customs Form" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.11», "c", some 2⟩, rules := [{ kind := .prohibition, who := "warehouse proprietor", what := "allow manipulation of merchandise without prior permit", exc := ["as provided in paragraph (h)"], refs := [⟨UsLaw.Cfr.T19.«s19.11», "h", some 7⟩], quote := "Warehouse proprietors shall not allow manipulation" },
+        { kind := .permission, who := "importer", what := "transfer entered merchandise between specified warehouses before or after manipulation", quote := "Merchandise entered for warehouse may be" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.11», "d", some 3⟩, rules := [{ kind := .procedure, who := "applicant", what := "file application to manipulate describing contemplated manipulation on Form 3499", refs := [⟨UsLaw.Usc.T19.«s1562», "", none⟩], quote := "application to manipulate, which shall be" },
+        { kind := .power, who := "port director", what := "issue permit to manipulate on Customs Form 3499", quote := "he may issue a permit on" },
+        { kind := .power, who := "port director", what := "approve blanket application to manipulate for up to one year", quote := "port director may approve a blanket" },
+        { kind := .duty, who := "warehouse proprietor", what := "maintain running record of manipulations performed under blanket application", quote := "warehouse proprietor must maintain a running" },
+        { kind := .power, who := "port director", what := "revoke blanket approval to manipulate and require individual applications", quote := "authorized to revoke a blanket approval" },
+        { kind := .effect, who := "manipulation", what := "not precluded by section 562 if resulting in lower duty", refs := [⟨UsLaw.Usc.T19.«s1562», "", none⟩], quote := "not precluded by the provisions of" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.11», "e", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "manipulate merchandise outside bonded warehouse", exc := ["entered for consumption/warehouse and entitled to warehousing privilege"], refs := [⟨UsLaw.Usc.T19.«s1557», "", none⟩], quote := "No merchandise shall be manipulated elsewhere" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.11», "f", some 5⟩, rules := [{ kind := .permission, who := "person", what := "further manipulate merchandise before withdrawal", cond := ["compliance with paragraph (d)", "port director satisfied"], refs := [⟨UsLaw.Cfr.T19.«s19.11», "d", some 3⟩], quote := "manipulated merchandise may be further manipulated" },
+        { kind := .duty, who := "warehouse proprietor", what := "properly repack merchandise remaining in warehouse after manipulation", quote := "remaining in the warehouse shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.11», "g", some 6⟩, rules := [{ kind := .permission, who := "person", what := "withdraw manipulated merchandise under any form of withdrawal", exc := ["as provided in § 144.38", "less than entire repacked package"], refs := [⟨UsLaw.Cfr.T19.«s144.38», "", none⟩], quote := "manipulated merchandise may be withdrawn under" },
+        { kind := .duty, who := "withdrawer", what := "include summary statement of warehouse quantities on each withdrawal filed", quote := "Each type of withdrawal filed shall" },
+        { kind := .procedure, who := "withdrawer", what := "file consumption withdrawal of outside-manipulated goods on Form 7501", refs := [⟨UsLaw.Cfr.T19.«s159.9», "", none⟩], quote := "withdrawal shall be on Customs Form" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.11», "h", some 7⟩, rules := [{ kind := .exemption, who := "Class 9 warehouse proprietor", what := "unpack merchandise into smallest irreducible sale unit without prior permit", quote := "may be unpacked into its smallest" },
+        { kind := .power, who := "port director", what := "issue blanket permit to duty-free store to destroy nonsaleable merchandise", amt := "< 5% of entry value or $1,250", quote := "may issue a blanket permit to" },
+        { kind := .power, who := "port director", what := "revoke blanket destruction permit in favor of individual permit", quote := "permit may be revoked in favor" },
+        { kind := .duty, who := "warehouse proprietor", what := "maintain record of unpacking and destruction in inventory/accounting records", quote := "proprietor shall maintain a record of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s19_12 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s19.12»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s19.12», "a", some 0⟩, rules := [{ kind := .duty, who := "proprietor of a class 11 warehouse", what := "maintain automated inventory control and recordkeeping system", refs := [⟨UsLaw.Cfr.T19.«s19.1», "", none⟩], quote := "must have an automated inventory control" },
+        { kind := .duty, who := "proprietors of class 3, 4, 5 warehouses", what := "maintain automated inventory control for general order merchandise", when := "after December 9, 2004", refs := [⟨UsLaw.Cfr.T19.«s19.1», "", none⟩], quote := "must have automated inventory control and" },
+        { kind := .permission, who := "other warehouse proprietors", what := "maintain manual, automated, or combined inventory systems", quote := "have a choice of maintaining manual" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.12», "a/1", some 1⟩, rules := [{ kind := .duty, who := "inventory control and recordkeeping system", what := "account for all merchandise handled and provide audit trail", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.12», "a/2", some 2⟩, rules := [{ kind := .duty, who := "inventory control and recordkeeping system", what := "produce accurate and timely reports and documents", quote := "Producing accurate and timely reports and" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.12», "a/3", some 3⟩, rules := [{ kind := .duty, who := "inventory control and recordkeeping system", what := "identify shortages and overages in sufficient detail", quote := "Identifying shortages and overages of merchandise" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.12», "b/1", some 5⟩, rules := [{ kind := .duty, who := "proprietor", what := "maintain English copy of procedures manual at warehouse", quote := "must have available at the warehouse" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.12», "b/2", some 6⟩, rules := [{ kind := .duty, who := "proprietor", what := "keep procedures manual current and submit new certification", when := "upon system change", quote := "must keep current its procedures manual" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.12», "c", some 7⟩, rules := [{ kind := .duty, who := "proprietor", what := "receipt collected merchandise and record entries accurately", refs := [⟨UsLaw.Cfr.T19.«s19.6», "a", some 0⟩], quote := "shall be receipted. In addition, all" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.12», "d", some 11⟩, rules := [{ kind := .duty, who := "warehouse inventory records", what := "identify merchandise and specify location, value, and balances", refs := [⟨UsLaw.Cfr.T19.«s19.4», "b/8", some 14⟩], quote := "The inventory records will specify by" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.12», "d/2/i", some 14⟩, rules := [{ kind := .duty, who := "inventory records", what := "specify location of merchandise within the warehouse", quote := "The location of the merchandise within" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.12», "d/2/ii", some 15⟩, rules := [{ kind := .duty, who := "inventory records", what := "specify cost or value of merchandise", exc := ["general order", "records maintained and available"], quote := "Except for merchandise in general order," }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.12», "d/2/iii", some 16⟩, rules := [{ kind := .duty, who := "inventory records", what := "record balances, receipts, withdrawals, adjustments, destructions by date", quote := "The beginning balance, cumulative receipts and" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.12», "d/3/ii", some 19⟩, rules := [{ kind := .duty, who := "proprietor", what := "report, record, and pay duties on discrepancies", refs := [⟨UsLaw.Cfr.T19.«s19.35», "c", some 5⟩, ⟨UsLaw.Cfr.T19.«s19.4», "b/8/ii", some 16⟩], quote := "must be immediately brought to the" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.12», "f/3/i", some 31⟩, rules := [{ kind := .prohibition, who := "proprietor", what := "apply FIFO to merchandise under foreign trade restrictions", quote := "FIFO procedures cannot be applied to" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.12», "f/3/ii", some 32⟩, rules := [{ kind := .prohibition, who := "proprietor", what := "apply FIFO to textile products of different categories", quote := "Textile and textile products of different" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.12», "f/3/iii", some 33⟩, rules := [{ kind := .prohibition, who := "proprietor", what := "apply FIFO to merchandise with different classifications", exc := ["difference within merchandise", "conditions on withdrawal"], quote := "Merchandise with different tariff classifications or" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.12», "f/3/iv", some 34⟩, rules := [{ kind := .prohibition, who := "proprietor", what := "apply FIFO to merchandise with different legal markings", quote := "Merchandise with different legal requirements for" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.12», "f/3/v", some 35⟩, rules := [{ kind := .prohibition, who := "proprietor", what := "apply FIFO to merchandise with different trademarks", quote := "Merchandise with different trademarks;" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.12», "f/3/vi", some 36⟩, rules := [{ kind := .prohibition, who := "proprietor", what := "apply FIFO to merchandise of different grades or qualities", quote := "Merchandise of different grades or qualities;" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.12», "f/3/vii", some 37⟩, rules := [{ kind := .prohibition, who := "proprietor", what := "apply FIFO to merchandise with different importers of record", quote := "Merchandise with different importers of record;" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.12», "f/3/viii", some 38⟩, rules := [{ kind := .prohibition, who := "prohibition", what := "apply FIFO to damaged or deteriorated merchandise", quote := "Damaged or deteriorated merchandise;" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.12», "f/3/ix", some 39⟩, rules := [{ kind := .prohibition, who := "proprietor", what := "apply FIFO to restricted merchandise", quote := "Restricted merchandise; or" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.12», "f/3/x", some 40⟩, rules := [{ kind := .prohibition, who := "proprietor", what := "apply FIFO to general order, abandoned, or seized merchandise", quote := "General order, abandoned or seized merchandise." }] }],
+    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 11, some 14, some 15, some 16, some 19, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40] }
+
+noncomputable def c_s19_13 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s19.13»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s19.13», "a", some 0⟩, rules := [{ kind := .power, who := "port director", what := "designate buildings as bonded manufacturing warehouses", cond := ["location construction arrangement afford adequate protection"], quote := "may be designated as bonded manufacturing" },
+        { kind := .prohibition, who := "bonded manufacturing warehouse", what := "not be used except solely for bonded purpose", quote := "used solely and exclusively for the" },
+        { kind := .effect, who := "general bonded storage warehouse provisions", what := "apply to bonded manufacturing warehouses so far as relevant", quote := "shall, so far as relevant, apply to" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.13», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "apply to port director detailing premises manufacture and materials", quote := "Application for the establishment of such a" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.13», "c", some 2⟩, rules := [{ kind := .procedure, who := "applicant", what := "follow procedure in § 19.2 for bonding premises", refs := [⟨UsLaw.Cfr.T19.«s19.2», "", none⟩], quote := "procedure outlined in § 19.2 with respect" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.13», "d", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "file with port director list of articles intended", quote := "list of all articles intended to be" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.13», "e", some 4⟩, rules := [{ kind := .duty, who := "warehouse proprietor", what := "conform strictly to formulas filed with bond or subsequently", quote := "required to conform strictly to the formulas" },
+        { kind := .prohibition, who := "anyone", what := "manufacture or withdraw non-conforming articles from warehouse", quote := "in no instance shall an article be" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.13», "f", some 5⟩, rules := [{ kind := .duty, who := "warehouse proprietor", what := "mark manufactured articles with trade name of goods", quote := "Manufactured articles shall be marked with the" },
+        { kind := .permission, who := "warehouse proprietor", what := "mark articles with formulas and purchaser insignia", exc := ["conflicts with formula or creates misleading impression"], quote := "may be marked, in addition, with" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.13», "g", some 6⟩, rules := [{ kind := .duty, who := "warehouse proprietor", what := "maintain secured separated storage areas and mark packages", refs := [⟨UsLaw.Cfr.T19.«s19.4», "b/6", some 12⟩], quote := "Each bonded manufacturing warehouse shall have" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.13», "h", some 7⟩, rules := [{ kind := .duty, who := "importer", what := "enter and pay duties on imported machinery or equipment", quote := "Entry shall be made and duties paid" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s19_13a : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s19.13a»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s19.13a», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.13a», "a", some 0⟩, rules := [{ kind := .duty, who := "warehouse proprietor", what := "record transfers between storage and manufacturing areas in inventory", refs := [⟨UsLaw.Cfr.T19.«s19.4», "b", some 1⟩, ⟨UsLaw.Cfr.T19.«s19.12», "", none⟩], quote := "Record all transfers from any storage area" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.13a», "b", some 1⟩, rules := [{ kind := .duty, who := "warehouse proprietor", what := "take annual physical inventory of merchandise", refs := [⟨UsLaw.Cfr.T19.«s19.12», "d/5", some 25⟩, ⟨UsLaw.Cfr.T19.«s19.12», "g", some 47⟩], quote := "Take an annual physical inventory of the" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.13a», "c", some 2⟩, rules := [{ kind := .duty, who := "warehouse proprietor", what := "record all manufacturing operations with sufficient detail for audit", quote := "Record all manufacturing operations performed within the" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s19_14 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s19.14»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s19.14», "a", some 0⟩, rules := [{ kind := .duty, who := "importer", what := "enter imported merchandise on Customs Form 7501 in quintuplicate", refs := [⟨UsLaw.Cfr.T19.«s141.61», "e", some 13⟩], quote := "shall be entered on Customs Form 7501" },
+        { kind := .permission, who := "importer", what := "forward merchandise from another port under IT or withdrawal", quote := "may be forwarded to the port at" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.14», "b", some 1⟩, rules := [{ kind := .duty, who := "importer", what := "provide bond on Customs Form 301 before transfer", refs := [⟨UsLaw.Cfr.T19.«s113.62», "", none⟩], quote := "Before the transfer of the merchandise to" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.14», "c", some 2⟩, rules := [{ kind := .duty, who := "warehouse proprietor", what := "submit specified application to port director for domestic merchandise", quote := "an application in the following form shall" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.14», "d", some 3⟩, rules := [{ kind := .duty, who := "importer", what := "provide bond on Customs Form 301 for spirits/wine", refs := [⟨UsLaw.Cfr.T19.«s113.62», "", none⟩], quote := "a bond on Customs Form 301," }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.14», "e", some 4⟩, rules := [{ kind := .duty, who := "warehouse proprietor", what := "file monthly statement of imported untaxed merchandise used", when := "at end of each month", quote := "proprietor shall file with the port director" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s19_15 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s19.15»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s19.15», "a", some 0⟩, rules := [{ kind := .prohibition, who := "warehouse proprietor", what := "withdraw or remove merchandise except for direct or transportation exportation", exc := ["cigars manufactured in bond", "supplies for vessels"], quote := "no articles or materials received into a" },
+        { kind := .duty, who := "Customs", what := "supervise every exportation or shipment", quote := "exportation or shipment shall in every case" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.15», "b", some 1⟩, rules := [{ kind := .definition, who := "coverings or containers of imported articles", what := "not articles or materials under section 311 Tariff Act", quote := "are not “articles or materials” within" },
+        { kind := .permission, who := "warehouse proprietor", what := "withdraw coverings or containers for consumption upon duty payment", quote := "may be withdrawn from the warehouse for" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.15», "c", some 2⟩, rules := [{ kind := .definition, who := "imported labels coverings and empty containers", what := "articles or materials under section 311 Tariff Act", cond := ["subject to duty or tax"], quote := "constitute “articles or materials” within the meaning" },
+        { kind := .permission, who := "warehouse proprietor", what := "withdraw labels coverings and containers upon duties and taxes", quote := "may be withdrawn for consumption upon payment" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.15», "d", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "use modified Form 7501 describing waste or byproduct", quote := "Customs Form 7501, or its electronic" },
+        { kind := .effect, who := "waste or byproduct", what := "appraised at wholesale value in principal country-of-import markets", quote := "appraised at its wholesale value at the" },
+        { kind := .duty, who := "port director", what := "issue withdrawal permit and credit bond upon duty payment", quote := "withdrawal permit shall be issued for delivery" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.15», "e", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "include summary inventory statement on consumption withdrawal", quote := "Each withdrawal covering the items which are" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.15», "f", some 5⟩, rules := [{ kind := .procedure, who := "applicant", what := "follow general warehouse withdrawal procedure for exportation", quote := "general procedure covering warehouse withdrawals for exportation" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.15», "g/1", some 7⟩, rules := [{ kind := .permission, who := "applicant", what := "withdraw articles for transportation to exterior port bonded warehouse", exc := ["distilled spirits"], quote := "Articles may be withdrawn for transportation and" },
+        { kind := .permission, who := "applicant", what := "withdraw distilled spirits to any bonded warehouse or under 1309(a)", refs := [⟨UsLaw.Usc.T19.«s1309», "a", some 0⟩, ⟨UsLaw.Usc.T19.«s1311», "", none⟩], quote := "distilled spirits which may be withdrawn under" },
+        { kind := .procedure, who := "applicant", what := "file in-bond application and rewarehouse entry with bond", refs := [⟨UsLaw.Cfr.T19.«s113.63», "", none⟩, ⟨UsLaw.Cfr.T19.«s144.34», "b", some 1⟩, ⟨UsLaw.Cfr.T19.«s144.36», "", none⟩], quote := "To make a withdrawal an in-bond application" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.15», "g/2", some 8⟩, rules := [{ kind := .procedure, who := "applicant", what := "rewarehouse domestic distilled spirits per paragraph (g)(1) procedure", refs := [⟨UsLaw.Cfr.T19.«s19.15», "g/1", some 7⟩, ⟨UsLaw.Cfr.T19.«s144.15», "", none⟩, ⟨UsLaw.Usc.T19.«s1311», "", none⟩], quote := "shall be rewarehoused in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.15», "h", some 9⟩, rules := [{ kind := .prohibition, who := "anyone", what := "withdraw manufactured goods without manufacturer written authorization", exc := ["person is the manufacturer"], quote := "No merchandise manufactured in a bonded manufacturing" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.15», "i", some 10⟩, rules := [{ kind := .procedure, who := "applicant", what := "follow § 7.1 when withdrawing spirits/wines for Puerto Rico", refs := [⟨UsLaw.Cfr.T19.«s7.1», "", none⟩], quote := "procedure outlined in § 7.1 of this" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.15», "j", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "file certified statement proving manufacture and exportation", when := "within 6 months from demand", quote := "manufacturer, within 6 months from the date" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.15», "k", some 12⟩, rules := [{ kind := .procedure, who := "manufacturer", what := "provide same proofs of exportation as other warehouse withdrawals", quote := "same proofs of exportation shall be required" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.15», "l", some 13⟩, rules := [{ kind := .duty, who := "port director", what := "cancel manufacturer bond or charges upon proof of exportation", quote := "bond given by the manufacturer, or the" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.15», "m", some 14⟩, rules := [{ kind := .duty, who := "bonded carrier", what := "be charged for shortage irregular delivery or nondelivery", quote := "shall be charged against the bonded carrier" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s19_17 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s19.17»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s19.17», "a", some 0⟩, rules := [{ kind := .duty, who := "manufacturer", what := "apply to nearest port director to bond smelting/refining plant", refs := [⟨UsLaw.Usc.T19.«s1202», "", none⟩], quote := "Application for the bonding of a plant" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.17», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.17», "c", some 2⟩, rules := [{ kind := .permission, who := "warehouse proprietor", what := "discontinue bonded status of warehouse at any time", cond := ["port director approves and proprietor complies with directions"], quote := "bonded status of the warehouse may be" },
+        { kind := .effect, who := "blanket smelting and refining bond", what := "reduced by discontinuance without necessitating new bond", quote := "number of warehouses covered by a blanket" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.17», "d", some 3⟩, rules := [{ kind := .permission, who := "importer", what := "forward imported metal-bearing materials under IT entry", quote := "may be forwarded under an immediate transportation" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.17», "e", some 4⟩, rules := [{ kind := .duty, who := "importer", what := "enter metal-bearing materials for warehouse and file bond", refs := [⟨UsLaw.Cfr.T19.«s113.62», "", none⟩], quote := "it shall be entered for warehouse. A" },
+        { kind := .duty, who := "port director", what := "issue permit to send materials to bonded warehouse", when := "entry and bond filed", quote := "port director shall thereupon issue a permit" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.17», "f", some 5⟩, rules := [{ kind := .duty, who := "warehouse proprietor", what := "keep bonded materials separate until sampled and weighed", quote := "Bonded metal-bearing materials shall be kept" },
+        { kind := .duty, who := "warehouse proprietor", what := "retain sampling, weighing, and assay reports for 5 years", when := "5 years after liquidation", quote := "maintain a report of sampling, weighing, and" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.17», "g", some 6⟩, rules := [{ kind := .duty, who := "bond principal", what := "maintain monthly overall statement by 28th of month", when := "by 28th of each month", quote := "overall statement must be prepared and maintained" },
+        { kind := .power, who := "port director", what := "verify accuracy of inventory report within director's jurisdiction", quote := "port director may choose to verify the" },
+        { kind := .duty, who := "port director", what := "report unreconciled discrepancies to Customs Headquarters", quote := "discrepancies which cannot be reconciled by the" },
+        { kind := .duty, who := "port director", what := "collect duties for aggregate dutiable metal quantity deficient", cond := ["Headquarters finds deficient dutiable metal"], quote := "duties shall be collected for the quantity" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s19_18 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s19.18»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s19.18», "a", some 0⟩, rules := [{ kind := .duty, who := "Customs", what := "allow actual percentage loss by weight in entry liquidation", cond := ["more than 90 percent lost in processing"], exc := ["absolute deductions allowed under Chapter 26 Note 1"], refs := [⟨UsLaw.Cfr.T19.«s151.55», "", none⟩, ⟨UsLaw.Cfr.T19.«s19.18», "a/1", some 1⟩], quote := "actual percentage of losses by weight shall" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.18», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.18», "b", some 2⟩, rules := [{ kind := .duty, who := "Customs", what := "collect duty on metal withdrawn for consumption without wastage", exc := ["transferred to other Customs warehouse and withdrawn"], refs := [⟨UsLaw.Cfr.T19.«s19.22», "", none⟩], quote := "duty shall be collected thereon without the" },
+        { kind := .permission, who := "importer", what := "file duty-paid warehouse withdrawals before products fully refined", quote := "duty-paid warehouse withdrawals for consumption may" },
+        { kind := .duty, who := "importer", what := "have equivalent quantity of dutiable metal on hand", when := "at time of filing withdrawals", quote := "dutiable metal equivalent to the smelted or" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s19_19 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s19.19»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s19.19», "a", some 0⟩, rules := [{ kind := .duty, who := "manufacturer", what := "immediately notify nearest port director of material/method changes", quote := "immediately notify the director of the port" },
+        { kind := .duty, who := "manufacturer", what := "maintain complete smelting and refining records for 5 years", when := "not less than 5 years", quote := "maintain complete smelting and refining records showing" },
+        { kind := .duty, who := "manufacturer", what := "make records available to port director for inspection", quote := "records shall be made available to the" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.19», "b", some 1⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit annual fiscal year statement to nearest port director", when := "not later than 60 days after fiscal year", refs := [⟨UsLaw.Cfr.T19.«s19.12», "", none⟩], quote := "must prepare and submit to the port" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s19_2 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s19.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s19.2», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "submit written application to nearest port director", quote := "shall make written application to the" },
+        { kind := .duty, who := "applicant", what := "provide list of officers, officials, and financial interest holders", cond := ["required by the port director"], quote := "applicant shall provide a list of" },
+        { kind := .duty, who := "applicant", what := "state whether operated only for applicant or as public warehouse", exc := ["class 2 or class 7 warehouse"], quote := "application shall state whether the warehouse" },
+        { kind := .duty, who := "applicant", what := "state character of merchandise and estimate maximum duties/taxes", cond := ["operated as private bonded warehouse"], quote := "application also shall state the general" },
+        { kind := .duty, who := "applicant", what := "prepare and have available inventory procedures manual at warehouse", quote := "applicant must prepare and have available" },
+        { kind := .duty, who := "applicant", what := "submit certification that inventory system meets § 19.12", refs := [⟨UsLaw.Cfr.T19.«s19.12», "", none⟩], quote := "certification by the proprietor that the" },
+        { kind := .duty, who := "applicant", what := "ensure physical security of facility meets port director approval", quote := "physical security of the facility must" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.2», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "submit evidence of fire insurance or two insurance certificates", quote := "applicant shall submit evidence of fire" },
+        { kind := .duty, who := "applicant", what := "submit blueprint showing measurements, openings, and space details", quote := "accompanied by a blueprint showing measurements" },
+        { kind := .duty, who := "applicant", what := "certify blueprint and submit certified gauge table for tank", cond := ["warehouse to be bonded is a tank"], quote := "blueprint shall show all outlets" },
+        { kind := .duty, who := "applicant", what := "provide detailed description of materials and construction of partitions", cond := ["parts of building used as warehouse"], quote := "detailed description of the materials and" },
+        { kind := .duty, who := "lessee applicant", what := "furnish surety-concurred stipulation agreeing to transfer or pay duties", when := "lease expires without renewal", quote := "furnish a stipulation concurred in by" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.2», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Class 9 applicant", what := "furnish map showing facilities, port of entry, and exit points", quote := "map showing the location of the" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.2», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Class 9 applicant", what := "furnish description of procedures in manual assuring exportation", quote := "description of the store's procedures, which" },
+        { kind := .duty, who := "Class 9 proprietor", what := "furnish procedures manual and changes to port director", cond := ["requested"], quote := "manual and subsequent changes therein must" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.2», "b/3", some 4⟩, rules := [{ kind := .duty, who := "airport duty-free applicant", what := "furnish description of procedures restricting sales to personal-use quantities", quote := "description of the store's procedures for" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.2», "b/4", some 5⟩, rules := [{ kind := .duty, who := "Class 9 applicant", what := "furnish statement by governmental authority or non-jurisdiction statement", quote := "statement by an authorized official of" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.2», "c", some 6⟩, rules := [{ kind := .duty, who := "approved applicant", what := "execute bond on Customs Form 301 under § 113.63", exc := ["class 1 warehouse"], refs := [⟨UsLaw.Cfr.T19.«s113.63», "", none⟩], quote := "bond shall be executed on Customs" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.2», "d", some 7⟩, rules := [{ kind := .power, who := "port director", what := "impose minimum space requirements for general order warehouse application", quote := "minimum space requirements imposed by the" },
+        { kind := .exemption, who := "applicant", what := "minimum space requirements posted after application filing", quote := "not be subject to any minimum" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.2», "e", some 8⟩, rules := [{ kind := .duty, who := "warehouse proprietor", what := "furnish new bond on Form 301 within 10 days", cond := ["required on 10 days' notice"], refs := [⟨UsLaw.Cfr.T19.«s113.63», "", none⟩], quote := "required on 10 days' notice" },
+        { kind := .effect, who := "warehouse and proprietor", what := "receive no more goods and remove existing goods", cond := ["proprietor fails to furnish new bond"], quote := "no more goods shall be sent" },
+        { kind := .duty, who := "warehouse proprietor", what := "furnish new bond", when := "warehouse is substantially altered or rebuilt", quote := "new bond is required if the" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.2», "f", some 9⟩, rules := [{ kind := .power, who := "port director", what := "order inquiry into applicant qualifications and facility security", quote := "port director may order an inquiry" },
+        { kind := .power, who := "port director", what := "require applicant or business entity employees to submit fingerprints", quote := "require an individual applicant to submit" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.2», "g", some 10⟩, rules := [{ kind := .duty, who := "port director", what := "promptly notify applicant in writing of approval or denial", quote := "port director shall promptly notify the" },
+        { kind := .duty, who := "port director", what := "state grounds for denial in notification", cond := ["application is denied"], quote := "notification shall state the grounds for" },
+        { kind := .effect, who := "port director decision", what := "be final Customs administrative determination in the matter", quote := "final Customs administrative determination in the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s19_20 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s19.20»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s19.20», "a", some 0⟩, rules := [{ kind := .procedure, who := "applicant", what := "follow general warehouse withdrawal procedure for exportation", quote := "general procedure governing warehouse withdrawals for exportation" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.20», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "applicant", what := "bear risk and expense and follow general warehouse transfer rules", quote := "Withdrawal for transfer to another bonded warehouse" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.20», "b/2", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "specify metal quantity, wastage, imported source, and dutiable metal", scope := "transportation to another port", quote := "transportation entry shall show the quantity of" }] }],
+    worded := [some 0, some 2, some 3] }
+
+noncomputable def c_s19_21 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s19.21»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s19.21», "a", some 0⟩, rules := [{ kind := .permission, who := "warehouse proprietor", what := "remove smelted unrefined products for bonded refining warehouse", cond := ["smelting and refining in separate establishments"], refs := [⟨UsLaw.Cfr.T19.«s19.4», "", none⟩], quote := "may be removed therefrom for shipment" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.21», "b", some 1⟩, rules := [{ kind := .duty, who := "warehouse proprietor", what := "weigh, sample, and assay products before withdrawal", when := "transfer to bonded refining warehouse another port", refs := [⟨UsLaw.Cfr.T19.«s19.4», "", none⟩], quote := "shall be weighed, sampled, and assayed" },
+        { kind := .duty, who := "warehouse proprietor", what := "maintain sampling, weight, and assay report 5 years", when := "after liquidation of warehouse entry", quote := "shall be maintained for 5 years" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.21», "c", some 2⟩, rules := [{ kind := .duty, who := "warehouse proprietor", what := "show weight, dutiable metal, wastage, and duties", scope := "withdrawal for transportation", quote := "withdrawal for transportation shall show" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.21», "d", some 3⟩, rules := [{ kind := .duty, who := "warehouse proprietor", what := "make rewarehouse entry using withdrawal weights and duties", scope := "bonded refining warehouse", quote := "rewarehouse entry covering the smelted" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.21», "e", some 4⟩, rules := [{ kind := .effect, who := "warehouse account", what := "credited with withdrawn metal, prescribed wastages, and lost metals", when := "upon withdrawal for export", quote := "warehouse account of the refining warehouse" },
+        { kind := .duty, who := "Customs", what := "collect duty on equivalent imported metal-bearing materials", when := "metal withdrawn for consumption", quote := "duty shall be collected on an amount" },
+        { kind := .prohibition, who := "Customs", what := "allow smelting or refining wastage", exc := ["withdrawn from non-smelting refining Customs warehouse"], when := "metal withdrawn for consumption", quote := "No allowance for either smelting or refining" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s19_22 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s19.22»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s19.22», "", none⟩, rules := [{ kind := .effect, who := "warehouse account", what := "credited with withdrawn metal, wastages, and lost metals", when := "withdrawal for exportation", quote := "warehouse account shall be credited" },
+        { kind := .prohibition, who := "Customs", what := "allow wastage upon withdrawal for consumption", exc := ["withdrawal from non-smelting refining bonded warehouse"], when := "withdrawal of refined metal for consumption", quote := "no allowance shall be made for wastage" }] }],
+    worded := [none] }
+
+noncomputable def c_s19_23 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s19.23»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s19.23», "", none⟩, rules := [{ kind := .procedure, who := "person exporting", what := "follow general warehouse export withdrawal procedure", quote := "general procedure covering warehouse withdrawals" },
+        { kind := .duty, who := "plant proprietor", what := "prepare sufficient Customs Form 7512 copies", quote := "proprietor of the plant from which" },
+        { kind := .duty, who := "plant proprietor", what := "designate receiving plants, entries, and dutiable metal quantity", scope := "withdrawals on Customs Form 7512", quote := "withdrawals shall designate the plant" },
+        { kind := .duty, who := "plant proprietor", what := "endorse withdrawal with words final withdrawal", when := "withdrawal represents last withdrawal against entry", quote := "words “final withdrawal” shall be shown" },
+        { kind := .duty, who := "plant proprietor", what := "prepare sufficient copies covering each plant and entry", when := "two or more nearest plants designated", quote := "sufficient copies of the withdrawals shall" },
+        { kind := .permission, who := "warehouse proprietor", what := "postpone Form 7512 copies up to 30 days", cond := ["entries, plants, or metallic content unknown"], refs := [⟨UsLaw.Cfr.T19.«s144.37», "", none⟩], quote := "preparation of the before-mentioned copies" },
+        { kind := .permission, who := "warehouse proprietor", what := "use memorandum withdrawal to obtain Customs record", cond := ["Form 7512 preparation postponed"], refs := [⟨UsLaw.Cfr.T19.«s144.37», "", none⟩], quote := "memorandum withdrawal, in the number" },
+        { kind := .duty, who := "warehouse proprietor", what := "conspicuously endorse memorandum withdrawals Memorandum Withdrawal", quote := "All memorandum withdrawals shall be conspicuously" }] }],
+    worded := [none] }
+
+noncomputable def c_s19_24 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s19.24»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s19.24», "a", some 0⟩, rules := [{ kind := .permission, who := "person transferring", what := "transfer metal between ports without physical shipment", cond := ["enough like metal on hand for obligations"], quote := "Transfer may be made from one port" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.24», "b", some 1⟩, rules := [{ kind := .duty, who := "transferor", what := "show original plant wastage allowance on transfer withdrawal", quote := "wastage allowance established for the plant" },
+        { kind := .effect, who := "wastage allowance", what := "govern allowance upon metal withdrawal from theoretical rewarehousing plant", quote := "Such wastage shall govern and be" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s19_25 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s19.25»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s19.25», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.25», "a/1", some 1⟩, rules := [{ kind := .effect, who := "warehouse entry account", what := "credited with quantity of dutiable metal exported", quote := "quantity of dutiable metal exported." }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.25», "a/2", some 2⟩, rules := [{ kind := .effect, who := "warehouse entry account", what := "credited with initial treatment plant entry date wastage", quote := "wastage in effect on the date" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.25», "a/3", some 3⟩, rules := [{ kind := .effect, who := "warehouse entry account", what := "credited with proportion of lost dutiable metals", quote := "proportion of any other dutiable metals" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.25», "b", some 4⟩, rules := [{ kind := .effect, who := "warehouse entry account", what := "apply wastages set up with theoretical transfer", cond := ["credit applied to theoretical transfer charge"], refs := [⟨UsLaw.Cfr.T19.«s19.24», "", none⟩], quote := "wastages to be applied shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.25», "c", some 5⟩, rules := [{ kind := .effect, who := "plant entry account", what := "credited per paragraph (a) upon bonded storage transfer", refs := [⟨UsLaw.Cfr.T19.«s19.25», "a", some 0⟩], quote := "credit shall be applied at the plant" },
+        { kind := .effect, who := "storage warehouse account", what := "charged with credit applied at transferor plant", scope := "bonded storage warehouse", quote := "charge so credited at the plant" },
+        { kind := .effect, who := "plant entry account", what := "credited per paragraph (a) upon manufacturing warehouse transfer", refs := [⟨UsLaw.Cfr.T19.«s19.25», "a", some 0⟩], quote := "credit shall be applied in the same" },
+        { kind := .effect, who := "manufacturing warehouse account", what := "charged limited to transferred dutiable metal quantity", scope := "bonded manufacturing warehouse", quote := "charge set upon the warehouse entry" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s19_29 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s19.29»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s19.29», "", none⟩, rules := [{ kind := .duty, who := "warehouse proprietor", what := "seal wheat bonded space outlets with locks or seals", refs := [⟨UsLaw.Cfr.T19.«s19.4», "", none⟩, ⟨UsLaw.Cfr.T19.«s101.2», "c", some 2⟩], quote := "outlets to all bins or other space" }] }],
+    worded := [none] }
+
+noncomputable def c_s19_3 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s19.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s19.3», "a", some 0⟩, rules := [{ kind := .permission, who := "warehouse proprietor", what := "alter or relocate warehouse", refs := [⟨UsLaw.Cfr.T19.«s19.3», "a", some 0⟩], quote := "Alterations to or relocation of a warehouse" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.3», "b", some 1⟩, rules := [{ kind := .power, who := "port director", what := "temporarily suspend bonded warehouse use", cond := ["no bonded goods in the area"], amt := "not to exceed 1 year", refs := [⟨UsLaw.Cfr.T19.«s19.3», "b", some 1⟩], quote := "suspended by the port director of" },
+        { kind := .permission, who := "warehouse proprietor", what := "reuse premises for bonded goods", cond := ["written application submitted", "all nonbonded goods removed"], refs := [⟨UsLaw.Cfr.T19.«s19.3», "b", some 1⟩], quote := "premises may again be used" },
+        { kind := .duty, who := "port director", what := "indicate approval by endorsement on application", cond := ["application is approved"], refs := [⟨UsLaw.Cfr.T19.«s19.3», "b", some 1⟩], quote := "indicate the approval by endorsement" },
+        { kind := .exemption, who := "warehouse proprietor", what := "rebonding warehouse", cond := ["original bond remains in force"], refs := [⟨UsLaw.Cfr.T19.«s19.3», "b", some 1⟩], quote := "Rebonding will not be necessary as" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.3», "c", some 2⟩, rules := [{ kind := .duty, who := "warehouse proprietor", what := "make written application to port director", cond := ["proprietor wishes to discontinue bonded status"], refs := [⟨UsLaw.Cfr.T19.«s19.3», "c", some 2⟩], quote := "shall make written application to the" },
+        { kind := .prohibition, who := "port director", what := "approve discontinuance application", exc := ["all goods transferred to another warehouse"], refs := [⟨UsLaw.Cfr.T19.«s19.3», "c", some 2⟩], quote := "shall not approve the application until" },
+        { kind := .duty, who := "warehouse proprietor", what := "make and receive application approval", cond := ["reestablishing the bonded warehouse"], refs := [⟨UsLaw.Cfr.T19.«s19.2», "", none⟩], quote := "application shall be made and approved" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.3», "d", some 3⟩, rules := [{ kind := .power, who := "port director", what := "demand written list of employed persons", refs := [⟨UsLaw.Cfr.T19.«s19.3», "d", some 3⟩], quote := "make a written demand upon the" },
+        { kind := .duty, who := "warehouse proprietor", what := "submit written list of employed persons", when := "within 30 days after demand date", refs := [⟨UsLaw.Cfr.T19.«s19.3», "d", some 3⟩], quote := "submit, within 30 days after" },
+        { kind := .duty, who := "warehouse proprietor", what := "advise port director of new personnel", when := "within 10 days after employment", refs := [⟨UsLaw.Cfr.T19.«s19.3», "d", some 3⟩], quote := "advise the port director in writing" },
+        { kind := .effect, who := "independent contractor officer or employee", what := "not deemed employed by warehouse proprietor", scope := "this part", refs := [⟨UsLaw.Cfr.T19.«s19.3», "d", some 3⟩], quote := "shall not be deemed to be" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.3», "e", some 4⟩, rules := [{ kind := .power, who := "port director", what := "revoke or suspend bonded status for cause", refs := [⟨UsLaw.Cfr.T19.«s19.3», "f", some 14⟩], quote := "revoke or suspend for cause the" },
+        { kind := .duty, who := "port director", what := "take suspension or revocation action", refs := [⟨UsLaw.Cfr.T19.«s19.3», "f", some 14⟩], quote := "shall be taken in accordance with" },
+        { kind := .duty, who := "port director", what := "require transfer of goods without expense", cond := ["bonded status revoked or suspended"], refs := [⟨UsLaw.Cfr.T19.«s19.3», "e", some 4⟩], quote := "require all goods in the warehouse" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.3», "e/1", some 5⟩, rules := [{ kind := .effect, who := "warehouse bonded status", what := "revocable or suspendable for cause", cond := ["approval obtained through fraud or misstatement"], refs := [⟨UsLaw.Cfr.T19.«s19.3», "e", some 4⟩], quote := "approval of the application to bond" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.3», "e/2", some 6⟩, rules := [{ kind := .effect, who := "warehouse bonded status", what := "revocable or suspendable for cause", cond := ["proprietor refuses or neglects proper order"], refs := [⟨UsLaw.Cfr.T19.«s19.3», "e", some 4⟩], quote := "refuses or neglects to obey any" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.3», "e/3", some 7⟩, rules := [{ kind := .effect, who := "warehouse bonded status", what := "revocable or suspendable for cause", cond := ["proprietor or corporate officer convicted"], refs := [⟨UsLaw.Cfr.T19.«s19.3», "e", some 4⟩], quote := "convicted of or has committed acts" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.3», "e/4", some 8⟩, rules := [{ kind := .effect, who := "warehouse bonded status", what := "revocable or suspendable for cause", cond := ["proprietor does not provide secured facilities"], refs := [⟨UsLaw.Cfr.T19.«s19.3», "e", some 4⟩], quote := "does not provide secured facilities or" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.3», "e/5", some 9⟩, rules := [{ kind := .effect, who := "warehouse bonded status", what := "revocable or suspendable for cause", cond := ["proprietor fails to furnish required list"], refs := [⟨UsLaw.Cfr.T19.«s19.3», "d", some 3⟩], quote := "fails to furnish a current list" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.3», "e/6", some 10⟩, rules := [{ kind := .effect, who := "warehouse bonded status", what := "revocable or suspendable for cause", cond := ["required bond insufficient and not replaced"], refs := [⟨UsLaw.Cfr.T19.«s19.2», "c", some 6⟩, ⟨UsLaw.Cfr.T19.«s19.2», "d", some 7⟩], quote := "bond required by § 19.2(c) or" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.3», "e/7", some 11⟩, rules := [{ kind := .effect, who := "warehouse bonded status", what := "revocable or suspendable for cause", cond := ["bonded merchandise not stored for 2 years"], amt := "2 years", refs := [⟨UsLaw.Cfr.T19.«s19.3», "e", some 4⟩], quote := "not been stored in the warehouse" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.3», "e/8", some 12⟩, rules := [{ kind := .effect, who := "warehouse bonded status", what := "revocable or suspendable for cause", cond := ["proprietor or employee discloses proprietary information"], refs := [⟨UsLaw.Cfr.T19.«s19.3», "e", some 4⟩], quote := "discloses proprietary information in, or proprietary" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.3», "e/9", some 13⟩, rules := [{ kind := .effect, who := "warehouse bonded status", what := "revocable or suspendable for cause", cond := ["Class 9 proprietor fails export assurance"], refs := [⟨UsLaw.Cfr.T19.«s19.3», "e", some 4⟩], quote := "unable to provide reasonable assurance that" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.3», "f", some 14⟩, rules := [{ kind := .power, who := "port director", what := "serve notice to show cause", refs := [⟨UsLaw.Cfr.T19.«s19.3», "f", some 14⟩], quote := "serve notice in writing upon any" },
+        { kind := .duty, who := "port director", what := "advise grounds and afford response opportunity", amt := "30 days", refs := [⟨UsLaw.Cfr.T19.«s19.3», "f", some 14⟩], quote := "advise the proprietor of the grounds" },
+        { kind := .duty, who := "port director", what := "consider allegations and responses", exc := ["proprietor requests a hearing"], refs := [⟨UsLaw.Cfr.T19.«s19.3», "f", some 14⟩], quote := "port director shall consider the allegations" },
+        { kind := .duty, who := "Commissioner of Customs or designee", what := "designate hearing officer and hold hearing", cond := ["hearing requested"], when := "within 30 days of request", refs := [⟨UsLaw.Cfr.T19.«s19.3», "f", some 14⟩], quote := "held before a hearing officer designated" },
+        { kind := .right, who := "warehouse proprietor", what := "representation by counsel at hearing", refs := [⟨UsLaw.Cfr.T19.«s19.3», "f", some 14⟩], quote := "proprietor may be represented by counsel" },
+        { kind := .right, who := "parties", what := "present evidence and cross-examine witnesses", refs := [⟨UsLaw.Cfr.T19.«s19.3», "f", some 14⟩], quote := "right of cross-examination to both parties" },
+        { kind := .duty, who := "hearing officer", what := "make record and deliver copy", refs := [⟨UsLaw.Cfr.T19.«s19.3», "f", some 14⟩], quote := "A stenographic record of any such" },
+        { kind := .duty, who := "hearing officer", what := "transmit papers, record, and recommendation", when := "at conclusion of hearing", refs := [⟨UsLaw.Cfr.T19.«s19.3», "f", some 14⟩], quote := "promptly transmit all papers and the" },
+        { kind := .permission, who := "warehouse proprietor", what := "submit additional views or arguments", when := "within 10 days after record delivery", refs := [⟨UsLaw.Cfr.T19.«s19.3», "f", some 14⟩], quote := "submit in writing additional views or" },
+        { kind := .duty, who := "Assistant Commissioner or designee", what := "render written decision stating reasons", refs := [⟨UsLaw.Cfr.T19.«s19.3», "f", some 14⟩], quote := "render his decision in writing, stating" },
+        { kind := .duty, who := "Assistant Commissioner or designee", what := "serve decision on warehouse proprietor", refs := [⟨UsLaw.Cfr.T19.«s19.3», "f", some 14⟩], quote := "decision shall be served on the" },
+        { kind := .effect, who := "written decision", what := "constitutes final administrative action", refs := [⟨UsLaw.Cfr.T19.«s19.3», "f", some 14⟩], quote := "considered the final administrative action" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.3», "g", some 15⟩, rules := [{ kind := .right, who := "adversely affected proprietor", what := "appeal decision in Court of International Trade", refs := [⟨UsLaw.Cfr.T19.«s19.3», "g", some 15⟩], quote := "appeal the decision in the Court" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s19_30 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s19.30»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s19.30», "", none⟩, rules := [{ kind := .prohibition, who := "warehouse proprietor", what := "permit domestic wheat in imported wheat bonded space", quote := "presence of domestic wheat in space" }] }],
+    worded := [none] }
+
+noncomputable def c_s19_31 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s19.31»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s19.31», "", none⟩, rules := [{ kind := .duty, who := "warehouse proprietor", what := "store wheat by class and grade in identified spaces", quote := "All wheat shall be stored by class" },
+        { kind := .prohibition, who := "warehouse proprietor", what := "mix or commingle different classes or grades of wheat", quote := "There shall be no mixing or commingling" },
+        { kind := .duty, who := "warehouse proprietor", what := "mark and place bagged wheat to preserve identity", cond := ["wheat stored in bags or transportation containers"], quote := "bags or containers shall be so marked" }] }],
+    worded := [none] }
+
+noncomputable def c_s19_32 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s19.32»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s19.32», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person handling wheat", what := "mix or commingle imported and domestic wheat", quote := "mixing, blending, or commingling of imported" },
+        { kind := .power, who := "Customs", what := "approve wheat manipulation application", cond := ["applicant furnishes concurrence of interested Federal agencies"], quote := "approved only after the concurrence of all" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.32», "b", some 1⟩, rules := [{ kind := .duty, who := "warehouse proprietor", what := "submit written application to port director", cond := ["wheat manipulation operations essential for condition"], quote := "proprietor of the warehouse shall submit" },
+        { kind := .duty, who := "warehouse proprietor", what := "perform wheat operations under Customs supervision", quote := "All such operations shall be performed" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s19_33 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s19.33»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s19.33», "", none⟩, rules := [{ kind := .effect, who := "imported wheat premises", what := "subject to §§ 19.29 through 19.32", cond := ["stored in general-order status or pending exportation"], refs := [⟨UsLaw.Cfr.T19.«s19.29», "", none⟩, ⟨UsLaw.Cfr.T19.«s19.30», "", none⟩, ⟨UsLaw.Cfr.T19.«s19.31», "", none⟩, ⟨UsLaw.Cfr.T19.«s19.32», "", none⟩], quote := "provisions of §§ 19.29 through 19.32" }] }],
+    worded := [none] }
+
+noncomputable def c_s19_34 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s19.34»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s19.34», "", none⟩, rules := [{ kind := .duty, who := "port director", what := "exercise supervision to prevent unauthorized access or commingling", refs := [⟨UsLaw.Cfr.T19.«s19.29», "", none⟩, ⟨UsLaw.Cfr.T19.«s19.30», "", none⟩, ⟨UsLaw.Cfr.T19.«s19.31», "", none⟩, ⟨UsLaw.Cfr.T19.«s19.32», "", none⟩], quote := "Port directors shall exercise such supervision" },
+        { kind := .duty, who := "handler of imported wheat", what := "maintain handling and custody verification records", quote := "shall maintain such records as will" },
+        { kind := .duty, who := "handler of imported wheat", what := "retain records for 5 years from transaction date", quote := "records shall be retained for a period" },
+        { kind := .power, who := "port director", what := "request Customs officer examine wheat custody records", quote := "Port directors shall from time to time" }] }],
+    worded := [none] }
+
+noncomputable def c_s19_35 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s19.35»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s19.35», "a", some 0⟩, rules := [{ kind := .permission, who := "person establishing", what := "establish class 9 warehouse for conditionally duty-free exportation", refs := [⟨UsLaw.Cfr.T19.«s19.36», "", none⟩, ⟨UsLaw.Cfr.T19.«s19.37», "", none⟩, ⟨UsLaw.Cfr.T19.«s19.38», "", none⟩, ⟨UsLaw.Cfr.T19.«s19.39», "", none⟩], quote := "class 9 warehouse (duty-free store) may" },
+        { kind := .duty, who := "departing individual", what := "have articles accompany person or departing conveyance", quote := "articles must accompany the individual on his" },
+        { kind := .definition, who := "conditionally duty-free merchandise", what := "duty-free store merchandise without paid duties or taxes", quote := "“Conditionally duty-free merchandise” means merchandise sold" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.35», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.35», "b/1", some 2⟩, rules := [{ kind := .permission, who := "person establishing", what := "establish duty-free store within departure port of entry", scope := "duty-free store", quote := "Within the same port of entry from" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.35», "b/2", some 3⟩, rules := [{ kind := .permission, who := "person establishing", what := "establish duty-free store within 25 miles from exit", scope := "duty-free store", quote := "Within 25 statute miles from the" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.35», "b/3", some 4⟩, rules := [{ kind := .permission, who := "person establishing", what := "establish airport duty-free store within 25 miles of port", scope := "airport store", quote := "within any staffed port of entry" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.35», "c", some 5⟩, rules := [{ kind := .power, who := "Customs", what := "treat noncontiguous sales and crib locations as one", cond := ["c/1", "c/2"], refs := [⟨UsLaw.Cfr.T19.«s19.35», "c/1", some 6⟩, ⟨UsLaw.Cfr.T19.«s19.35», "c/2", some 7⟩, ⟨UsLaw.Cfr.T19.«s19.37», "a", some 0⟩], quote := "may be treated by Customs as one" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.35», "c/1", some 6⟩, rules := [{ kind := .duty, who := "proprietor", what := "provide proper on-hand balance of each inventory item", quote := "proprietor can provide Customs upon demand" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.35», "c/2", some 7⟩, rules := [{ kind := .duty, who := "proprietor", what := "maintain centralized recordkeeping or update records daily", quote := "recordkeeping system is centralized up to" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.35», "d", some 8⟩, rules := [{ kind := .definition, who := "exit point", what := "area near exit with reasonable export assurance", refs := [⟨UsLaw.Cfr.T19.«s19.35», "b", some 1⟩], quote := "exit point referred to in paragraph (b)" },
+        { kind := .effect, who := "port director decision", what := "final regarding exit point or export assurance", quote := "port director's decision as to what" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.35», "e", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.35», "e/1", some 10⟩, rules := [{ kind := .duty, who := "proprietor", what := "display sign stating merchandise subject to no US tax", scope := "class 9 warehouse", quote := "Has not been subjected to any U.S." }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.35», "e/2", some 11⟩, rules := [{ kind := .duty, who := "proprietor", what := "display sign stating returned merchandise must be declared", scope := "class 9 warehouse", quote := "If brought back to the United States" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.35», "e/3", some 12⟩, rules := [{ kind := .duty, who := "proprietor", what := "display sign stating foreign customs laws apply", scope := "class 9 warehouse", quote := "Is subject to the customs laws" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.35», "f", some 13⟩, rules := [{ kind := .duty, who := "port director", what := "apply § 19.4(b)(6) security requirements to sales rooms", refs := [⟨UsLaw.Cfr.T19.«s19.4», "b/6", some 12⟩], quote := "physical and procedural security requirements of" },
+        { kind := .duty, who := "proprietor", what := "establish procedures to safeguard merchandise in sales areas", scope := "class 9 warehouse", quote := "proprietor shall establish procedures to safeguard" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.35», "g", some 14⟩, rules := [{ kind := .prohibition, who := "duty-free store operator", what := "withdraw and transfer merchandise through facility", cond := ["required authority approval not demonstrated to director"], quote := "merchandise incident to such operation may not" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s19_36 : Coverage :=
+  { sec := UsLaw.Cfr.T19.«s19.36»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T19.«s19.36», "a", some 0⟩, rules := [{ kind := .duty, who := "duty-free store proprietor", what := "deliver sales ticket merchandise only to departing individuals", refs := [⟨UsLaw.Cfr.T19.«s144.37», "h", some 9⟩], quote := "may be delivered only to individuals departing" },
+        { kind := .permission, who := "warehouse proprietor", what := "make other withdrawals only under approved permit", refs := [⟨UsLaw.Cfr.T19.«s144.39», "", none⟩], quote := "Withdrawals of other kinds may be made" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.36», "b", some 1⟩, rules := [{ kind := .duty, who := "duty-free store", what := "maintain and follow written export assurance procedures", quote := "store must establish, maintain, and follow" },
+        { kind := .duty, who := "duty-free store", what := "provide copy of procedure changes before implementation", quote := "copy of any change in the procedure" },
+        { kind := .duty, who := "port director", what := "ensure enterprise establishes and complies with guidelines", quote := "port director is responsible for ensuring" },
+        { kind := .power, who := "port director", what := "require changes in export assurance procedures", quote := "port director may at any time require" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.36», "c", some 2⟩, rules := [{ kind := .duty, who := "duty-free store", what := "enforce written personal-use restrictions at airport exits", scope := "airport exit point store", quote := "establish, maintain, and enforce written restrictions" },
+        { kind := .definition, who := "personal-use quantities", what := "quantities suitable only for uses other than resale", quote := "Personal-use quantities means quantities that are" },
+        { kind := .prohibition, who := "proprietor", what := "knowingly sell conditionally duty-free merchandise for resale", quote := "Proprietors will not knowingly sell or deliver" },
+        { kind := .duty, who := "duty-free store", what := "provide copy of restrictions before implementation", quote := "copy of the restrictions and of any" },
+        { kind := .power, who := "port director", what := "require changes in personal-use restrictions", quote := "port director may require any change in" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.36», "d", some 3⟩, rules := [{ kind := .exemption, who := "purchaser", what := "exemption from duty or tax upon reimportation", quote := "not eligible for exemption from duty, or" },
+        { kind := .power, who := "port director", what := "require distinguishing identifier on pattern merchandise", cond := ["pattern of undeclared reimportations disclosed"], quote := "port director may require the proprietor to" },
+        { kind := .definition, who := "pattern of undeclared reimportations", what := "multiple instances over time, not isolated unrelated violations", quote := "pattern of undeclared reimportations means a" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.36», "e", some 4⟩, rules := [{ kind := .permission, who := "duty-free store proprietor", what := "warehouse conditionally duty-free and other merchandise together", quote := "can be warehoused in a duty-free store" },
+        { kind := .duty, who := "duty-free store proprietor", what := "physically segregate conditionally duty-free from other merchandise", exc := ["marked under (2) or electronic system under (3)"], quote := "conditionally duty-free merchandise and other merchandise" },
+        { kind := .permission, who := "duty-free store proprietor", what := "identify or mark other merchandise instead of segregating", quote := "Merchandise may be identified or marked “DUTY-PAID”" },
+        { kind := .permission, who := "duty-free store proprietor", what := "omit physical segregation and marking with qualifying inventory", quote := "proprietor need not physically separate conditionally duty-free" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.36», "f", some 8⟩, rules := [{ kind := .duty, who := "duty-free store proprietor", what := "sell conditionally duty-free merchandise only to ticketed departures", scope := "airport or seaport exit points", quote := "may be sold and delivered only to" }] },
+      { loc := ⟨UsLaw.Cfr.T19.«s19.36», "g", some 9⟩, rules := [{ kind := .duty, who := "duty-free store proprietor", what := "maintain current inventory separated by area and entry", refs := [⟨UsLaw.Cfr.T19.«s19.12», "d", some 11⟩, ⟨UsLaw.Cfr.T19.«s19.12», "e", some 26⟩, ⟨UsLaw.Cfr.T19.«s19.12», "f", some 27⟩], quote := "proprietors must maintain, at the duty-free store" },
+        { kind := .duty, who := "duty-free store proprietor", what := "assure ready CBP access and separated facility transactions", refs := [⟨UsLaw.Cfr.T19.«s19.6», "d", some 7⟩, ⟨UsLaw.Cfr.T19.«s19.12», "", none⟩, ⟨UsLaw.Cfr.T19.«s19.37», "d", some 3⟩, ⟨UsLaw.Cfr.T19.«s19.39», "d", some 19⟩, ⟨UsLaw.Cfr.T19.«s144.37», "h/3", some 18⟩], quote := "Proprietors must assure that CBP has ready" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 8, some 9] }
+
+noncomputable def all : List Coverage := [c_s181_42, c_s181_43, c_s181_44, c_s181_45, c_s181_46, c_s181_47, c_s181_48, c_s181_49, c_s181_50, c_s181_51, c_s181_52, c_s181_53, c_s181_54, c_s181_61, c_s181_62, c_s181_64, c_s181_71, c_s181_72, c_s181_73, c_s181_74, c_s181_75, c_s181_76, c_s181_81, c_s181_82, c_s181_91, c_s181_92, c_s181_93, c_s181_94, c_s181_95, c_s181_96, c_s181_97, c_s181_98, c_s181_99, c_s182_0, c_s182_1, c_s182_100, c_s182_101, c_s182_102, c_s182_103, c_s182_104, c_s182_105, c_s182_106, c_s182_107, c_s182_11, c_s182_111, c_s182_112, c_s182_12, c_s182_121, c_s182_122, c_s182_123, c_s182_124, c_s182_13, c_s182_14, c_s182_15, c_s182_16, c_s182_2, c_s182_21, c_s182_31, c_s182_32, c_s182_33, c_s182_41, c_s182_42, c_s182_43, c_s182_44, c_s182_45, c_s182_46, c_s182_47, c_s182_48, c_s182_49, c_s182_50, c_s182_51, c_s182_52, c_s182_53, c_s182_54, c_s182_55, c_s182_61, c_s182_71, c_s182_72, c_s182_73, c_s182_74, c_s182_75, c_s182_76, c_s182_81, c_s182_82, c_s182_83, c_s182_91, c_s182_92, c_s182_93, c_s182_94, c_s182_95, c_s182_96, c_s182_97, c_s182_98, c_s19_1, c_s19_10, c_s19_11, c_s19_12, c_s19_13, c_s19_13a, c_s19_14, c_s19_15, c_s19_17, c_s19_18, c_s19_19, c_s19_2, c_s19_20, c_s19_21, c_s19_22, c_s19_23, c_s19_24, c_s19_25, c_s19_29, c_s19_3, c_s19_30, c_s19_31, c_s19_32, c_s19_33, c_s19_34, c_s19_35, c_s19_36]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s163_12, c_s163_13, c_s163_2, c_s163_3, c_s163_4, c_s163_5, c_s163_6, c_s163_7, c_s163_8, c_s163_9, c_s165_0, c_s165_1, c_s165_11, c_s165_12, c_s165_13, c_s165_14, c_s165_15, c_s165_16, c_s165_2, c_s165_21, c_s165_22, c_s165_23, c_s165_24, c_s165_25, c_s165_26, c_s165_27, c_s165_28, c_s165_3, c_s165_4, c_s165_41, c_s165_42, c_s165_43, c_s165_44, c_s165_45, c_s165_46, c_s165_47, c_s165_5, c_s165_6, c_s165_7, c_s171_0, c_s171_1, c_s171_11, c_s171_12, c_s171_13].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s171_14, c_s171_2, c_s171_21, c_s171_22, c_s171_23, c_s171_24, c_s171_3, c_s171_31, c_s171_32, c_s171_41, c_s171_42, c_s171_43, c_s171_44, c_s171_51, c_s171_52, c_s171_53, c_s171_54, c_s171_55, c_s171_61, c_s171_62, c_s171_64, c_s172_0, c_s172_1, c_s172_11, c_s172_12, c_s172_13, c_s172_14, c_s172_2, c_s172_21, c_s172_22, c_s172_3, c_s172_31, c_s172_32, c_s172_33, c_s172_4, c_s172_41, c_s172_42, c_s172_43, c_s173_0, c_s173_1, c_s173_2, c_s173_3, c_s173_4, c_s173_4a, c_s173_5, c_s174_0, c_s174_1, c_s174_11, c_s174_12, c_s174_13, c_s174_14, c_s174_15, c_s174_16, c_s174_2, c_s174_21, c_s174_22, c_s174_23, c_s174_24, c_s174_25, c_s174_26, c_s174_27, c_s174_28, c_s174_29, c_s174_3, c_s174_30, c_s174_31, c_s174_32, c_s175_0, c_s175_1, c_s175_11, c_s175_12, c_s175_2, c_s175_21, c_s175_22, c_s175_23, c_s175_24].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s181_42, c_s181_43, c_s181_44, c_s181_45, c_s181_46, c_s181_47, c_s181_48, c_s181_49, c_s181_50, c_s181_51, c_s181_52, c_s181_53, c_s181_54, c_s181_61, c_s181_62, c_s181_64, c_s181_71, c_s181_72, c_s181_73, c_s181_74, c_s181_75, c_s181_76, c_s181_81, c_s181_82, c_s181_91, c_s181_92, c_s181_93, c_s181_94, c_s181_95, c_s181_96, c_s181_97, c_s181_98, c_s181_99, c_s182_0, c_s182_1, c_s182_100, c_s182_101, c_s182_102].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s182_103, c_s182_104, c_s182_105, c_s182_106, c_s182_107, c_s182_11, c_s182_111, c_s182_112, c_s182_12, c_s182_121, c_s182_122, c_s182_123, c_s182_124, c_s182_13, c_s182_14, c_s182_15, c_s182_16, c_s182_2, c_s182_21, c_s182_31, c_s182_32, c_s182_33, c_s182_41, c_s182_42, c_s182_43, c_s182_44, c_s182_45, c_s182_46, c_s182_47, c_s182_48, c_s182_49, c_s182_50, c_s182_51, c_s182_52, c_s182_53, c_s182_54, c_s182_55, c_s182_61, c_s182_71, c_s182_72, c_s182_73, c_s182_74, c_s182_75, c_s182_76, c_s182_81, c_s182_82].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s182_83, c_s182_91, c_s182_92, c_s182_93, c_s182_94, c_s182_95, c_s182_96, c_s182_97, c_s182_98, c_s19_1, c_s19_10, c_s19_11, c_s19_12, c_s19_13, c_s19_13a, c_s19_14, c_s19_15, c_s19_17, c_s19_18, c_s19_19, c_s19_2, c_s19_20, c_s19_21, c_s19_22, c_s19_23, c_s19_24, c_s19_25].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s19_29, c_s19_3, c_s19_30, c_s19_31, c_s19_32, c_s19_33, c_s19_34, c_s19_35, c_s19_36].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T19.N19

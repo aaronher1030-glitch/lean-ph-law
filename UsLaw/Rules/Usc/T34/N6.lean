@@ -1,8 +1,8 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Usc.T25.S7
-import UsLaw.Usc.T26.S1
+import UsLaw.Usc.T25.S6
+import UsLaw.Usc.T26.S3
 import UsLaw.Usc.T34.S2
-import UsLaw.Usc.T5.S0
+import UsLaw.Usc.T5.S1
 
 namespace UsLaw.Rules.Usc.T34.N6
 open UsLaw
@@ -923,7 +923,7 @@ noncomputable def c_s60541 : Coverage :=
       { loc := ⟨UsLaw.Usc.T34.«s60541», "g/1", some 45⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T34.«s60541», "g/1/A", some 46⟩, rules := [{ kind := .duty, who := "Attorney General", what := "conduct pilot program evaluating home detention for eligible elderly and terminally-ill offenders", refs := [⟨UsLaw.Usc.T34.«s60541», "g/1", some 45⟩, ⟨UsLaw.Usc.T34.«s60541», "g/5/A", some 53⟩, ⟨UsLaw.Usc.T34.«s60541», "g/5/D", some 63⟩], quote := "The Attorney General shall conduct a pilot program" }] },
       { loc := ⟨UsLaw.Usc.T34.«s60541», "g/1/B", some 47⟩, rules := [{ kind := .permission, who := "Attorney General", what := "release eligible elderly or terminally ill offenders to home detention upon request", cond := ["written request from Bureau or offender"], refs := [⟨UsLaw.Usc.T34.«s60541», "g/1/A", some 46⟩, ⟨UsLaw.Usc.T34.«s60541», "g/5/A", some 53⟩, ⟨UsLaw.Usc.T34.«s60541», "g/5/D", some 63⟩], quote := "may release some or all eligible elderly offenders" }] },
-      { loc := ⟨UsLaw.Usc.T34.«s60541», "g/1/C", some 48⟩, rules := [{ kind := .power, who := "Attorney General", what := "waive statutory home detention limits to release eligible offenders under pilot program", refs := [⟨UsLaw.Usc.T34.«s60541», "g/1", some 45⟩], quote := "authorized to waive the requirements of [ref]" }] },
+      { loc := ⟨UsLaw.Usc.T34.«s60541», "g/1/C", some 48⟩, rules := [{ kind := .power, who := "Attorney General", what := "waive statutory home detention limits to release eligible offenders under pilot program", refs := [⟨UsLaw.Usc.T34.«s60541», "g/1", some 45⟩], quote := "authorized to waive the requirements of section 3624 of title 18" }] },
       { loc := ⟨UsLaw.Usc.T34.«s60541», "g/2", some 49⟩, rules := [{ kind := .effect, who := "violation of home detention terms", what := "results in removal from home detention and return to prison institution", refs := [⟨UsLaw.Usc.T34.«s60541», "g/1", some 45⟩], quote := "shall result in the removal of that offender" }] },
       { loc := ⟨UsLaw.Usc.T34.«s60541», "g/3", some 50⟩, rules := [{ kind := .duty, who := "Attorney General", what := "conduct pilot program through designated BOP facilities during fiscal years 2019-2023", when := "during fiscal years 2019 through 2023", refs := [⟨UsLaw.Usc.T34.«s60541», "g/1", some 45⟩], quote := "shall be conducted through Bureau of Prisons facilities" }] },
       { loc := ⟨UsLaw.Usc.T34.«s60541», "g/4", some 51⟩, rules := [{ kind := .duty, who := "Attorney General", what := "monitor and evaluate offenders placed on home detention and report to Congress", when := "at the end of period described in paragraph (3)", refs := [⟨UsLaw.Usc.T34.«s60541», "g/1", some 45⟩, ⟨UsLaw.Usc.T34.«s60541», "g/3", some 50⟩], quote := "monitor and evaluate each eligible elderly offender" },

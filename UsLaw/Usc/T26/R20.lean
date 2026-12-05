@@ -1,6 +1,6 @@
-import UsLaw.Usc.T15.S4
+import UsLaw.Usc.T15.S1
 import UsLaw.Usc.T18.S1
-import UsLaw.Usc.T18.S2
+import UsLaw.Usc.T18.S4
 import UsLaw.Usc.T26.S0
 import UsLaw.Usc.T26.S1
 import UsLaw.Usc.T26.S2

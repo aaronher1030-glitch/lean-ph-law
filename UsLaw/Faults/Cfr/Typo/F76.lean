@@ -1,9 +1,8 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Cfr.T40.S71
-import UsLaw.Cfr.T40.S76
-import UsLaw.Cfr.T40.S77
-import UsLaw.Cfr.T40.S78
-import UsLaw.Cfr.T40.S79
+import UsLaw.Cfr.T40.S67
+import UsLaw.Cfr.T40.S68
+import UsLaw.Cfr.T40.S69
+import UsLaw.Cfr.T40.S70
 
 namespace UsLaw.Faults.Cfr.Typo.F76
 open UsLaw

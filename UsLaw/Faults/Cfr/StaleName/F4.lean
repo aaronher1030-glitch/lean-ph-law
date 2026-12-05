@@ -1,50 +1,52 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Cfr.T32.S1
-import UsLaw.Cfr.T32.S9
+import UsLaw.Cfr.T32.S11
+import UsLaw.Cfr.T32.S12
+import UsLaw.Cfr.T33.A0
 import UsLaw.Cfr.T33.S0
 import UsLaw.Cfr.T33.S1
 import UsLaw.Cfr.T33.S10
+import UsLaw.Cfr.T33.S11
+import UsLaw.Cfr.T33.S12
 import UsLaw.Cfr.T33.S13
-import UsLaw.Cfr.T33.S14
+import UsLaw.Cfr.T33.S3
 import UsLaw.Cfr.T33.S4
-import UsLaw.Cfr.T33.S6
+import UsLaw.Cfr.T33.S5
 import UsLaw.Cfr.T33.S8
-import UsLaw.Cfr.T34.S0
-import UsLaw.Cfr.T34.S10
+import UsLaw.Cfr.T34.S5
+import UsLaw.Cfr.T34.S6
 import UsLaw.Cfr.T34.S7
 import UsLaw.Cfr.T34.S8
-import UsLaw.Cfr.T34.S9
-import UsLaw.Cfr.T36.S2
-import UsLaw.Cfr.T36.S3
-import UsLaw.Cfr.T36.S4
+import UsLaw.Cfr.T36.S1
+import UsLaw.Cfr.T36.S10
 import UsLaw.Cfr.T36.S5
 import UsLaw.Cfr.T36.S6
 import UsLaw.Cfr.T36.S8
+import UsLaw.Cfr.T36.S9
 import UsLaw.Cfr.T38.S0
 import UsLaw.Cfr.T38.S1
 import UsLaw.Cfr.T38.S2
-import UsLaw.Cfr.T38.S3
 import UsLaw.Cfr.T38.S4
 import UsLaw.Cfr.T38.S6
 import UsLaw.Cfr.T38.S7
 import UsLaw.Cfr.T38.S8
+import UsLaw.Cfr.T38.S9
 import UsLaw.Cfr.T39.S0
-import UsLaw.Cfr.T4.S0
+import UsLaw.Cfr.T4.A0
+import UsLaw.Cfr.T40.A0
 import UsLaw.Cfr.T40.S0
 import UsLaw.Cfr.T40.S10
-import UsLaw.Cfr.T40.S2
-import UsLaw.Cfr.T40.S33
-import UsLaw.Cfr.T40.S41
-import UsLaw.Cfr.T40.S47
-import UsLaw.Cfr.T40.S48
-import UsLaw.Cfr.T40.S5
-import UsLaw.Cfr.T40.S50
-import UsLaw.Cfr.T40.S69
-import UsLaw.Cfr.T40.S80
+import UsLaw.Cfr.T40.S11
+import UsLaw.Cfr.T40.S14
+import UsLaw.Cfr.T40.S23
+import UsLaw.Cfr.T40.S4
+import UsLaw.Cfr.T40.S42
+import UsLaw.Cfr.T40.S49
+import UsLaw.Cfr.T40.S62
+import UsLaw.Cfr.T40.S74
 import UsLaw.Cfr.T41.S0
-import UsLaw.Cfr.T41.S1
-import UsLaw.Cfr.T41.S3
-import UsLaw.Cfr.T41.S5
+import UsLaw.Cfr.T41.S2
+import UsLaw.Cfr.T41.S4
+import UsLaw.Cfr.T41.S7
 import UsLaw.Cfr.T41.S8
 import UsLaw.Cfr.T41.S9
 
@@ -106,7 +108,7 @@ noncomputable def f_4bd357263c38 : Fault := { id := "4bd357263c38", kind := .sta
 /-- /us/cfr/t34/s648.40/a/8/iii: The Immigration and Naturalization Service was abolished in 2003, with functions transferred to DHS. -/
 noncomputable def f_aee0e3cac1d7 : Fault := { id := "aee0e3cac1d7", kind := .staleName, site := ⟨UsLaw.Cfr.T34.«s648.40», "a/8/iii", some 11⟩, words := "Immigration and Naturalization Service", evidence := .reading "Immigration and Naturalization Service" "The Immigration and Naturalization Service was abolished in 2003, with functions transferred to DHS.", note := "The Immigration and Naturalization Service was abolished in 2003, with functions transferred to DHS." }
 /-- /us/cfr/t34/s668.23/b/2/i: The General Accounting Office was renamed the Government Accountability Office in 2004. -/
-noncomputable def f_19bd3b0f810f : Fault := { id := "19bd3b0f810f", kind := .staleName, site := ⟨UsLaw.Cfr.T34.«s668.23», "b/2/i", some 6⟩, words := "General Accounting Office's (GAO's) Government Auditing Standards", evidence := .reading "General Accounting Office's (GAO's) Government Auditing Standards" "The General Accounting Office was renamed the Government Accountability Office in 2004.", note := "The General Accounting Office was renamed the Government Accountability Office in 2004." }
+noncomputable def f_19bd3b0f810f : Fault := { id := "19bd3b0f810f", kind := .staleName, site := ⟨UsLaw.Cfr.T34.«s668.23», "b/2/i", some 11⟩, words := "General Accounting Office's (GAO's) Government Auditing Standards", evidence := .reading "General Accounting Office's (GAO's) Government Auditing Standards" "The General Accounting Office was renamed the Government Accountability Office in 2004.", note := "The General Accounting Office was renamed the Government Accountability Office in 2004." }
 /-- /us/cfr/t34/s668.33/a/2: The Immigration and Naturalization Service was abolished in 2003, with its functions transferred to the Department of Homeland Security. -/
 noncomputable def f_fd2c2c95912b : Fault := { id := "fd2c2c95912b", kind := .staleName, site := ⟨UsLaw.Cfr.T34.«s668.33», "a/2", some 2⟩, words := "U.S. Immigration and Naturalization Service", evidence := .reading "U.S. Immigration and Naturalization Service" "The Immigration and Naturalization Service was abolished in 2003, with its functions transferred to the Department of Homeland Security.", note := "The Immigration and Naturalization Service was abolished in 2003, with its functions transferred to the Department of Homeland Security." }
 /-- /us/cfr/t34/s674.35/c/5/i: The Internal Revenue Code of 1954 was renamed the Internal Revenue Code of 1986 by Pub. L. 99-514. -/
@@ -165,10 +167,10 @@ noncomputable def f_3eea87609c31 : Fault := { id := "3eea87609c31", kind := .sta
 noncomputable def f_ddaca1427e5b : Fault := { id := "ddaca1427e5b", kind := .staleName, site := ⟨UsLaw.Cfr.T38.«s21.7045», "b/1/iii/B", some 17⟩, words := "Secretary of Transportation provides with respect", evidence := .reading "Secretary of Transportation provides with respect" "Coast Guard authority transferred from Secretary of Transportation to Secretary of Homeland Security in 2003 under the Homeland Security Act of 2002.", note := "Coast Guard authority transferred from Secretary of Transportation to Secretary of Homeland Security in 2003 under the Homeland Security Act of 2002." }
 /-- /us/cfr/t38/s21.7046/b/5: Coast Guard authority transferred from Department of Transportation to Department of Homeland Security in 2003 under the Homeland Security Act of 2002. -/
 noncomputable def f_29235a954755 : Fault := { id := "29235a954755", kind := .staleName, site := ⟨UsLaw.Cfr.T38.«s21.7046», "b/5", some 22⟩, words := "Department of Transportation under regulations described", evidence := .reading "Department of Transportation under regulations described" "Coast Guard authority transferred from Department of Transportation to Department of Homeland Security in 2003 under the Homeland Security Act of 2002.", note := "Coast Guard authority transferred from Department of Transportation to Department of Homeland Security in 2003 under the Homeland Security Act of 2002." }
-/-- /us/cfr/t38/s3.551/h/i: Chief Medical Director was renamed Under Secretary for Health by Pub. L. 102-405 in 1992. -/
-noncomputable def f_de4a2d253a51 : Fault := { id := "de4a2d253a51", kind := .staleName, site := ⟨UsLaw.Cfr.T38.«s3.551», "h/i", some 28⟩, words := "Chief Medical Director, or designee", evidence := .reading "Chief Medical Director, or designee" "Chief Medical Director was renamed Under Secretary for Health by Pub. L. 102-405 in 1992.", note := "Chief Medical Director was renamed Under Secretary for Health by Pub. L. 102-405 in 1992." }
-/-- /us/cfr/t38/s3.551/ii: Chief Medical Director was renamed Under Secretary for Health by Pub. L. 102-405 in 1992. -/
-noncomputable def f_296070f98c23 : Fault := { id := "296070f98c23", kind := .staleName, site := ⟨UsLaw.Cfr.T38.«s3.551», "ii", some 31⟩, words := "Chief Medical Director, or designee", evidence := .reading "Chief Medical Director, or designee" "Chief Medical Director was renamed Under Secretary for Health by Pub. L. 102-405 in 1992.", note := "Chief Medical Director was renamed Under Secretary for Health by Pub. L. 102-405 in 1992." }
+/-- /us/cfr/t38/s3.551/h/1/i: Chief Medical Director was renamed Under Secretary for Health by Pub. L. 102-405 in 1992. -/
+noncomputable def f_de4a2d253a51 : Fault := { id := "de4a2d253a51", kind := .staleName, site := ⟨UsLaw.Cfr.T38.«s3.551», "h/1/i", some 29⟩, words := "Chief Medical Director, or designee", evidence := .reading "Chief Medical Director, or designee" "Chief Medical Director was renamed Under Secretary for Health by Pub. L. 102-405 in 1992.", note := "Chief Medical Director was renamed Under Secretary for Health by Pub. L. 102-405 in 1992." }
+/-- /us/cfr/t38/s3.551/h/2/ii: Chief Medical Director was renamed Under Secretary for Health by Pub. L. 102-405 in 1992. -/
+noncomputable def f_296070f98c23 : Fault := { id := "296070f98c23", kind := .staleName, site := ⟨UsLaw.Cfr.T38.«s3.551», "h/2/ii", some 33⟩, words := "Chief Medical Director, or designee", evidence := .reading "Chief Medical Director, or designee" "Chief Medical Director was renamed Under Secretary for Health by Pub. L. 102-405 in 1992.", note := "Chief Medical Director was renamed Under Secretary for Health by Pub. L. 102-405 in 1992." }
 /-- /us/cfr/t38/s3.808/e/2: The VA Chief Medical Director was redesignated as Under Secretary for Health by Pub. L. 102-405 in 1992. -/
 noncomputable def f_029ca68688ae : Fault := { id := "029ca68688ae", kind := .staleName, site := ⟨UsLaw.Cfr.T38.«s3.808», "e/2", some 14⟩, words := "Chief Medical Director may, by directive", evidence := .reading "Chief Medical Director may, by directive" "The VA Chief Medical Director was redesignated as Under Secretary for Health by Pub. L. 102-405 in 1992.", note := "The VA Chief Medical Director was redesignated as Under Secretary for Health by Pub. L. 102-405 in 1992." }
 /-- /us/cfr/t38/s3.808/e/3: The VA Chief Medical Director was redesignated as Under Secretary for Health by Pub. L. 102-405 in 1992. -/
@@ -211,8 +213,8 @@ noncomputable def f_39989b758d02 : Fault := { id := "39989b758d02", kind := .sta
 noncomputable def f_5631bfa8c723 : Fault := { id := "5631bfa8c723", kind := .staleName, site := ⟨UsLaw.Cfr.T40.«s201.1», "", none⟩, words := "Interstate Commerce Commission", evidence := .reading "Interstate Commerce Commission" "The Interstate Commerce Commission was abolished by the ICC Termination Act of 1995.", note := "The Interstate Commerce Commission was abolished by the ICC Termination Act of 1995." }
 /-- /us/cfr/t40/s35.2005/b/41: The Trust Territory of the Pacific Islands was dissolved in 1994. -/
 noncomputable def f_4eef24fa53ac : Fault := { id := "4eef24fa53ac", kind := .staleName, site := ⟨UsLaw.Cfr.T40.«s35.2005», "b/41", some 59⟩, words := "Trust Territory of the Pacific Islands", evidence := .reading "Trust Territory of the Pacific Islands" "The Trust Territory of the Pacific Islands was dissolved in 1994.", note := "The Trust Territory of the Pacific Islands was dissolved in 1994." }
-/-- /us/cfr/t40/s55.7/ii: The Minerals Management Service was renamed in 2010 and dissolved into BOEM and BSEE in 2011. -/
-noncomputable def f_dde153cf994c : Fault := { id := "dde153cf994c", kind := .staleName, site := ⟨UsLaw.Cfr.T40.«s55.7», "ii", some 2⟩, words := "Minerals Management Service of the U.S.", evidence := .reading "Minerals Management Service of the U.S." "The Minerals Management Service was renamed in 2010 and dissolved into BOEM and BSEE in 2011.", note := "The Minerals Management Service was renamed in 2010 and dissolved into BOEM and BSEE in 2011." }
+/-- /us/cfr/t40/s55.7/b/4/ii: The Minerals Management Service was renamed in 2010 and dissolved into BOEM and BSEE in 2011. -/
+noncomputable def f_dde153cf994c : Fault := { id := "dde153cf994c", kind := .staleName, site := ⟨UsLaw.Cfr.T40.«s55.7», "b/4/ii", some 7⟩, words := "Minerals Management Service of the U.S.", evidence := .reading "Minerals Management Service of the U.S." "The Minerals Management Service was renamed in 2010 and dissolved into BOEM and BSEE in 2011.", note := "The Minerals Management Service was renamed in 2010 and dissolved into BOEM and BSEE in 2011." }
 /-- /us/cfr/t40/s55.8/d: The Minerals Management Service was renamed in 2010 and dissolved into BOEM and BSEE in 2011. -/
 noncomputable def f_314f5c29aeef : Fault := { id := "314f5c29aeef", kind := .staleName, site := ⟨UsLaw.Cfr.T40.«s55.8», "d", some 3⟩, words := "Minerals Management Service", evidence := .reading "Minerals Management Service" "The Minerals Management Service was renamed in 2010 and dissolved into BOEM and BSEE in 2011.", note := "The Minerals Management Service was renamed in 2010 and dissolved into BOEM and BSEE in 2011." }
 /-- /us/cfr/t40/s55.9/c: The Minerals Management Service was renamed in 2010 and dissolved into BOEM and BSEE in 2011. -/

@@ -7,10 +7,6 @@ namespace UsLaw.Cfr.T1.Coarse0
 open UsLaw
 
 noncomputable def c0 : List Ref := [
-  ⟨⟨UsLaw.Cfr.T1.«s304.9», "c", some 10⟩, ⟨UsLaw.Cfr.T1.«s304.9», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T1.«s304.9», "ii/i/1", some 28⟩, ⟨UsLaw.Cfr.T1.«s304.9», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T1.«s304.9», "ii/i/4", some 31⟩, ⟨UsLaw.Cfr.T1.«s304.9», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T1.«s304.9», "ii/iii/B", some 37⟩, ⟨UsLaw.Cfr.T1.«s304.9», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T1.«s426.208», "a/2", some 2⟩, ⟨UsLaw.Cfr.T1.«s426.209», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T1.«s426.208», "a/3", some 3⟩, ⟨UsLaw.Cfr.T1.«s426.209», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T1.«s602.3», "", none⟩, ⟨UsLaw.Cfr.T1.«s602.7», "", none⟩⟩,

@@ -1,56 +1,11 @@
-/-! Every section number of the title (in force or not), as printed in the official edition, grouped by leading number:
-`«bK»` holds every section number whose leading number is K, `keys` every leading number that has a section. -/
+import UsLaw.Usc.T4.S0
+
+/-! The index of every section number of the title (in force or not), joined from the parts in its structure files (`IndexPart`), checked when this file is built to run from the title's first section to its last with no file left out. -/
 
 namespace UsLaw.Usc.T4.Idx
+open UsLaw
 
-noncomputable def «b1» : List String := ["1"]
-noncomputable def «b10» : List String := ["10"]
-noncomputable def «b101» : List String := ["101"]
-noncomputable def «b102» : List String := ["102"]
-noncomputable def «b103» : List String := ["103"]
-noncomputable def «b104» : List String := ["104"]
-noncomputable def «b105» : List String := ["105"]
-noncomputable def «b106» : List String := ["106"]
-noncomputable def «b107» : List String := ["107"]
-noncomputable def «b108» : List String := ["108"]
-noncomputable def «b109» : List String := ["109"]
-noncomputable def «b110» : List String := ["110"]
-noncomputable def «b111» : List String := ["111"]
-noncomputable def «b112» : List String := ["112"]
-noncomputable def «b113» : List String := ["113"]
-noncomputable def «b114» : List String := ["114"]
-noncomputable def «b115» : List String := ["115"]
-noncomputable def «b116» : List String := ["116"]
-noncomputable def «b117» : List String := ["117"]
-noncomputable def «b118» : List String := ["118"]
-noncomputable def «b119» : List String := ["119"]
-noncomputable def «b120» : List String := ["120"]
-noncomputable def «b121» : List String := ["121"]
-noncomputable def «b122» : List String := ["122"]
-noncomputable def «b123» : List String := ["123"]
-noncomputable def «b124» : List String := ["124"]
-noncomputable def «b125» : List String := ["125"]
-noncomputable def «b126» : List String := ["126"]
-noncomputable def «b141» : List String := ["141"]
-noncomputable def «b142» : List String := ["142"]
-noncomputable def «b143» : List String := ["143"]
-noncomputable def «b144» : List String := ["144"]
-noncomputable def «b145» : List String := ["145"]
-noncomputable def «b146» : List String := ["146"]
-noncomputable def «b2» : List String := ["2"]
-noncomputable def «b3» : List String := ["3"]
-noncomputable def «b4» : List String := ["4"]
-noncomputable def «b41» : List String := ["41"]
-noncomputable def «b42» : List String := ["42"]
-noncomputable def «b5» : List String := ["5"]
-noncomputable def «b6» : List String := ["6"]
-noncomputable def «b7» : List String := ["7"]
-noncomputable def «b71» : List String := ["71"]
-noncomputable def «b72» : List String := ["72"]
-noncomputable def «b73» : List String := ["73"]
-noncomputable def «b8» : List String := ["8"]
-noncomputable def «b9» : List String := ["9"]
-
-noncomputable def keys : List String := ["1", "10", "101", "102", "103", "104", "105", "106", "107", "108", "109", "110", "111", "112", "113", "114", "115", "116", "117", "118", "119", "120", "121", "122", "123", "124", "125", "126", "141", "142", "143", "144", "145", "146", "2", "3", "4", "41", "42", "5", "6", "7", "71", "72", "73", "8", "9"]
+noncomputable def index : Index := ⟨false, "/us/usc/t4/s",
+  [UsLaw.Usc.T4.S0.index], by decide +kernel⟩
 
 end UsLaw.Usc.T4.Idx

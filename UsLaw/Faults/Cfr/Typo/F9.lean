@@ -1,20 +1,15 @@
 import UsLaw.Kernel.Fault
+import UsLaw.Cfr.T14.S14
+import UsLaw.Cfr.T14.S15
 import UsLaw.Cfr.T14.S16
 import UsLaw.Cfr.T14.S17
 import UsLaw.Cfr.T14.S18
 import UsLaw.Cfr.T14.S19
-import UsLaw.Cfr.T14.S4
-import UsLaw.Cfr.T14.S5
-import UsLaw.Cfr.T14.S6
-import UsLaw.Cfr.T14.S7
-import UsLaw.Cfr.T14.S8
+import UsLaw.Cfr.T14.S20
+import UsLaw.Cfr.T14.S21
+import UsLaw.Cfr.T15.A0
 import UsLaw.Cfr.T15.S0
 import UsLaw.Cfr.T15.S1
-import UsLaw.Cfr.T15.S3
-import UsLaw.Cfr.T15.S5
-import UsLaw.Cfr.T15.S6
-import UsLaw.Cfr.T15.S7
-import UsLaw.Cfr.T15.S8
 
 namespace UsLaw.Faults.Cfr.Typo.F9
 open UsLaw
@@ -94,7 +89,7 @@ noncomputable def f_c5acde4fe5d2 : Fault := { id := "c5acde4fe5d2", kind := .typ
 /-- /us/cfr/t14/s406.127/a: 'filling a complaint' is a clear typo for 'filing a complaint'. -/
 noncomputable def f_bfca746f556a : Fault := { id := "bfca746f556a", kind := .typo, site := ⟨UsLaw.Cfr.T14.«s406.127», "a", some 0⟩, words := "instead of filling a complaint", evidence := .reading "instead of filling a complaint" "'filling a complaint' is a clear typo for 'filing a complaint'.", note := "'filling a complaint' is a clear typo for 'filing a complaint'." }
 /-- /us/cfr/t14/s406.143/l/1: Extraneous 'is' in 'admission is not later than 30 days' breaks the sentence grammar. -/
-noncomputable def f_49a63bc259fc : Fault := { id := "49a63bc259fc", kind := .typo, site := ⟨UsLaw.Cfr.T14.«s406.143», "l/1", some 29⟩, words := "is not later than 30 days", evidence := .reading "is not later than 30 days" "Extraneous 'is' in 'admission is not later than 30 days' breaks the sentence grammar.", note := "Extraneous 'is' in 'admission is not later than 30 days' breaks the sentence grammar." }
+noncomputable def f_49a63bc259fc : Fault := { id := "49a63bc259fc", kind := .typo, site := ⟨UsLaw.Cfr.T14.«s406.143», "l/1", some 32⟩, words := "is not later than 30 days", evidence := .reading "is not later than 30 days" "Extraneous 'is' in 'admission is not later than 30 days' breaks the sentence grammar.", note := "Extraneous 'is' in 'admission is not later than 30 days' breaks the sentence grammar." }
 /-- /us/cfr/t14/s420.71/a/1: The heading misspells 'lightning' as 'lighting'. -/
 noncomputable def f_12009ecbd3cf : Fault := { id := "12009ecbd3cf", kind := .typo, site := ⟨UsLaw.Cfr.T14.«s420.71», "a/1", some 1⟩, words := "Elements of a lighting protection system.", evidence := .reading "Elements of a lighting protection system." "The heading misspells 'lightning' as 'lighting'.", note := "The heading misspells 'lightning' as 'lighting'." }
 /-- /us/cfr/t14/s43.11/b: Typo uses plural 'that persons' instead of singular 'that person'. -/
@@ -184,13 +179,13 @@ noncomputable def f_11b610b7ba45 : Fault := { id := "11b610b7ba45", kind := .typ
 /-- /us/cfr/t15/s2002.2/a: Amendatory instruction text and a duplicated sentence were erroneously merged into the codified paragraph. -/
 noncomputable def f_7e885cfd97b0 : Fault := { id := "7e885cfd97b0", kind := .typo, site := ⟨UsLaw.Cfr.T15.«s2002.2», "a", some 0⟩, words := "Economic Policy,” so that the sentence reads:", evidence := .reading "Economic Policy,” so that the sentence reads:" "Amendatory instruction text and a duplicated sentence were erroneously merged into the codified paragraph.", note := "Amendatory instruction text and a duplicated sentence were erroneously merged into the codified paragraph." }
 /-- /us/cfr/t15/s2004.22/f/2: Missing preposition "to" in "for access records or information". -/
-noncomputable def f_fad9b5d6cd03 : Fault := { id := "fad9b5d6cd03", kind := .typo, site := ⟨UsLaw.Cfr.T15.«s2004.22», "f/2", some 7⟩, words := "for access records or information", evidence := .reading "for access records or information" "Missing preposition \"to\" in \"for access records or information\".", note := "Missing preposition \"to\" in \"for access records or information\"." }
-/-- /us/cfr/t15/s2004.4/c/ii: Missing preposition "under" between "disclosure" and "exemption 4". -/
-noncomputable def f_3bc67ce0345e : Fault := { id := "3bc67ce0345e", kind := .typo, site := ⟨UsLaw.Cfr.T15.«s2004.4», "c/ii", some 6⟩, words := "protected from disclosure exemption 4 of", evidence := .reading "protected from disclosure exemption 4 of" "Missing preposition \"under\" between \"disclosure\" and \"exemption 4\".", note := "Missing preposition \"under\" between \"disclosure\" and \"exemption 4\"." }
-/-- /us/cfr/t15/s2004.7/d/iv: Subparagraph designator (iv) is duplicated instead of continuing to (v). -/
-noncomputable def f_d7eec7803061 : Fault := { id := "d7eec7803061", kind := .typo, site := ⟨UsLaw.Cfr.T15.«s2004.7», "d/iv", some 7⟩, words := "OGIS; and (iv) Your right to", evidence := .reading "OGIS; and (iv) Your right to" "Subparagraph designator (iv) is duplicated instead of continuing to (v).", note := "Subparagraph designator (iv) is duplicated instead of continuing to (v)." }
-/-- /us/cfr/t15/s2004.8: "heighted" is a typo for "heightened". -/
-noncomputable def f_99984481b195 : Fault := { id := "99984481b195", kind := .typo, site := ⟨UsLaw.Cfr.T15.«s2004.8», "", none⟩, words := "delivery delays caused by heighted security", evidence := .reading "delivery delays caused by heighted security" "\"heighted\" is a typo for \"heightened\".", note := "\"heighted\" is a typo for \"heightened\"." }
+noncomputable def f_fad9b5d6cd03 : Fault := { id := "fad9b5d6cd03", kind := .typo, site := ⟨UsLaw.Cfr.T15.«s2004.22», "f/2", some 9⟩, words := "for access records or information", evidence := .reading "for access records or information" "Missing preposition \"to\" in \"for access records or information\".", note := "Missing preposition \"to\" in \"for access records or information\"." }
+/-- /us/cfr/t15/s2004.4/c/1/ii: Missing preposition "under" between "disclosure" and "exemption 4". -/
+noncomputable def f_3bc67ce0345e : Fault := { id := "3bc67ce0345e", kind := .typo, site := ⟨UsLaw.Cfr.T15.«s2004.4», "c/1/ii", some 7⟩, words := "protected from disclosure exemption 4 of", evidence := .reading "protected from disclosure exemption 4 of" "Missing preposition \"under\" between \"disclosure\" and \"exemption 4\".", note := "Missing preposition \"under\" between \"disclosure\" and \"exemption 4\"." }
+/-- /us/cfr/t15/s2004.7/d/2/iv: Subparagraph designator (iv) is duplicated instead of continuing to (v). -/
+noncomputable def f_d7eec7803061 : Fault := { id := "d7eec7803061", kind := .typo, site := ⟨UsLaw.Cfr.T15.«s2004.7», "d/2/iv", some 9⟩, words := "OGIS; and (iv) Your right to", evidence := .reading "OGIS; and (iv) Your right to" "Subparagraph designator (iv) is duplicated instead of continuing to (v).", note := "Subparagraph designator (iv) is duplicated instead of continuing to (v)." }
+/-- /us/cfr/t15/s2004.8/a/2: "heighted" is a typo for "heightened". -/
+noncomputable def f_99984481b195 : Fault := { id := "99984481b195", kind := .typo, site := ⟨UsLaw.Cfr.T15.«s2004.8», "a/2", some 2⟩, words := "delivery delays caused by heighted security", evidence := .reading "delivery delays caused by heighted security" "\"heighted\" is a typo for \"heightened\".", note := "\"heighted\" is a typo for \"heightened\"." }
 /-- /us/cfr/t15/s2007.1/b/7: The phrase 'firm on firms' is a clear typo for 'firm or firms'. -/
 noncomputable def f_c484fb86d17b : Fault := { id := "c484fb86d17b", kind := .typo, site := ⟨UsLaw.Cfr.T15.«s2007.1», "b/7", some 13⟩, words := "Profitability of firm on firms producing", evidence := .reading "Profitability of firm on firms producing" "The phrase 'firm on firms' is a clear typo for 'firm or firms'.", note := "The phrase 'firm on firms' is a clear typo for 'firm or firms'." }
 /-- /us/cfr/t15/s2007.1/c/3: Clearly a typo for 'if', as confirmed by parallel phrasing in paragraph (c)(4). -/

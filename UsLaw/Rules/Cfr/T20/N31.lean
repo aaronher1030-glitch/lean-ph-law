@@ -1,1320 +1,1342 @@
 import UsLaw.Kernel.Norm
 import UsLaw.Cfr.T20.S3
 import UsLaw.Cfr.T20.S4
-import UsLaw.Usc.T5.S0
+import UsLaw.Usc.T18.S1
+import UsLaw.Usc.T31.S0
+import UsLaw.Usc.T42.S29
+import UsLaw.Usc.T5.S2
 
 namespace UsLaw.Rules.Cfr.T20.N31
 open UsLaw
 
-noncomputable def c_s319_1 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s319.1»,
+noncomputable def c_s30_215 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.215»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s319.1», "", none⟩, rules := [{ kind := .effect, who := "benefits awarded based on denied employer status pay", what := "paid subject to right of recovery", quote := "paid to such claimant subject to a right" },
-        { kind := .duty, who := "Board", what := "designate officer or employee to receive evidence and report", quote := "Board shall thereupon designate one of its" },
-        { kind := .power, who := "Board", what := "designate officer or employee regarding contribution refund or liability", quote := "Board may also designate one of its" },
-        { kind := .duty, who := "Board or designee", what := "notify properly interested parties of right to participate", quote := "notify all parties properly interested of their" },
-        { kind := .duty, who := "Board", what := "provide for hearing upon properly interested party's request", quote := "At the request of any party properly" },
-        { kind := .duty, who := "Board", what := "prescribe regulations governing proceedings and decisions", quote := "Board shall prescribe regulations governing the proceedings" },
-        { kind := .duty, who := "Board", what := "communicate final decision to claimant and interested parties", when := "within 15 days after made", quote := "communicated to the claimant and to the" },
-        { kind := .right, who := "properly interested party", what := "obtain review of decision under subsection (f)", quote := "obtain a review of any such decision" },
-        { kind := .right, who := "aggrieved party", what := "obtain court review by filing petition within 90 days", when := "within 90 days after mailing of notice", quote := "obtain a review of any final decision" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s30.215», "", none⟩, rules := [{ kind := .procedure, who := "claimant", what := "establish consequential condition with physician's fully rationalized medical report", refs := [⟨UsLaw.Cfr.T20.«s30.210», "", none⟩], quote := "must be established with a fully" }] }],
     worded := [none] }
 
-noncomputable def c_s319_2 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s319.2»,
+noncomputable def c_s30_220 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.220»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s319.2», "a", some 0⟩, rules := [{ kind := .power, who := "Board", what := "designate examiner to receive evidence and report", quote := "Board may designate one of its officers" },
-        { kind := .power, who := "examiner", what := "hold hearings, compel witnesses, administer oaths, take testimony", quote := "examiner shall have power to hold hearings" },
-        { kind := .duty, who := "Board", what := "provide for hearing before examiner upon party's request", quote := "Board shall provide for a hearing before" },
-        { kind := .duty, who := "examiner", what := "notify properly interested parties of right to participate", quote := "examiner shall, by publication or otherwise, notify" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s319.2», "b", some 1⟩, rules := [{ kind := .duty, who := "examiner", what := "preserve all evidence and argument as part of record", quote := "preserved and shall constitute a part of" },
-        { kind := .duty, who := "Board", what := "make record available for examination by interested party", quote := "record at any time shall be available" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s319.2», "c", some 2⟩, rules := [{ kind := .duty, who := "examiner", what := "render report to Board and send copies to parties", when := "within 5 days after making report", quote := "render a report to the Board as soon" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s319.2», "d", some 3⟩, rules := [{ kind := .permission, who := "party", what := "file and serve written exceptions to examiner's report", when := "within 20 days after mailing of report", quote := "file with the Board, and serve upon" },
-        { kind := .permission, who := "party", what := "file replies to exceptions taken by other parties", when := "within 10 days after receipt of exceptions", quote := "Each party shall have ten days after" },
-        { kind := .power, who := "Board", what := "extend time for filing and serving exceptions or replies", quote := "Board may, upon the application of any" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s319.2», "e", some 4⟩, rules := [{ kind := .duty, who := "Board", what := "render decision upon record, examiner's report, exceptions, replies", quote := "Board will render its decision upon the" },
-        { kind := .duty, who := "Board", what := "communicate decision to all parties", when := "within 15 days after made", quote := "communicated to all parties to the proceeding" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s319.2», "f", some 5⟩, rules := [{ kind := .effect, who := "Board decision", what := "final, conclusive, and conclusively establishes rights and obligations", quote := "final and conclusive for all purposes" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s319.2», "g", some 6⟩, rules := [{ kind := .right, who := "properly interested party", what := "obtain judicial review by filing petition within 90 days", when := "within 90 days after mailing of notice", quote := "obtain judicial review of a final decision" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s319.2», "h", some 7⟩, rules := [{ kind := .procedure, who := "Board", what := "follow §§ 250.7 to 250.16 in proceeding under section", quote := "provisions of §§ 250.7 to 250.16" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s320_1 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s320.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s320.1», "", none⟩, rules := [{ kind := .purpose, who := "Railroad Retirement Board", what := "explain adjudicating offices, determinations, notices, and appeals under RUIA", quote := "This part explains which units of the" }] }],
-    worded := [none] }
-
-noncomputable def c_s320_10 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s320.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s320.10», "a", some 0⟩, rules := [{ kind := .right, who := "claimant", what := "request reconsideration of initial determination", refs := [⟨UsLaw.Cfr.T20.«s320.5», "", none⟩], quote := "right to request reconsideration of an initial determination" },
-        { kind := .right, who := "claimant", what := "request reconsideration of overpayment notice", refs := [⟨UsLaw.Cfr.T20.«s320.9», "", none⟩], quote := "right to request reconsideration of a notice" },
-        { kind := .right, who := "base-year employer", what := "request reconsideration of initial determination", refs := [⟨UsLaw.Cfr.T20.«s320.5», "", none⟩], quote := "right to request reconsideration of an initial determination" },
-        { kind := .procedure, who := "party requesting reconsideration", what := "file written request with adjudicating office", when := "within 60 days of notice", quote := "received by the adjudicating office no later" },
-        { kind := .permission, who := "railroad employer", what := "fulfill written request requirement electronically", quote := "fulfill the written request requirement by using" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.10», "b", some 1⟩, rules := [{ kind := .right, who := "party requesting reconsideration", what := "review all evidence pertaining to determination", quote := "opportunity to review all evidence and documents" },
-        { kind := .duty, who := "Board", what := "make reasonable efforts to protect source identity", quote := "made all reasonable efforts to protect" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.10», "c", some 2⟩, rules := [{ kind := .duty, who := "adjudicating office", what := "render decision on request for reconsideration", quote := "render a decision on the request" },
-        { kind := .procedure, who := "adjudicating office", what := "refer decision sustaining initial determination to Field Service-Headquarters", quote := "referred to the appropriate Field Service-Headquarters staff" },
-        { kind := .duty, who := "adjudicating office", what := "notify party of reconsideration decision", when := "within 15 days or 7 days", refs := [⟨UsLaw.Cfr.T20.«s320.12», "", none⟩], quote := "notified, in writing, of the decision" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.10», "d", some 3⟩, rules := [{ kind := .effect, who := "party seeking review", what := "forfeit right to further review", exc := ["timely filed", "good cause shown"], refs := [⟨UsLaw.Cfr.T20.«s320.5», "", none⟩, ⟨UsLaw.Cfr.T20.«s320.9», "", none⟩], quote := "forfeited unless a written request for reconsideration" },
-        { kind := .permission, who := "railroad employer", what := "fulfill written request requirement electronically", quote := "fulfill the written request requirement by using" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.10», "e", some 4⟩, rules := [{ kind := .duty, who := "adjudicating office", what := "consider circumstances preventing timely filing and Board actions", quote := "adjudicating office shall consider the circumstances" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.10», "e/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.10», "e/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.10», "e/3", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.10», "e/4", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.10», "e/5", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.10», "e/6", some 10⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s320_11 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s320.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s320.11», "a", some 0⟩, rules := [{ kind := .procedure, who := "claimant", what := "file written request for waiver", exc := ["erroneous payment not subject to waiver"], when := "within 60 days of notification", refs := [⟨UsLaw.Cfr.T20.«s340.10», "e", some 25⟩], quote := "have 60 days from the date" },
-        { kind := .duty, who := "claimant", what := "submit evidence and argument supporting waiver case", quote := "submit any evidence and argument which he" },
-        { kind := .effect, who := "request solely for overpayment reconsideration", what := "treated as request under § 320.10", refs := [⟨UsLaw.Cfr.T20.«s320.10», "", none⟩], quote := "treated as a request for reconsideration" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.11», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Board", what := "recover erroneous payment by setoff prior to decision", exc := ["b/1", "b/2", "b/3", "b/4"], quote := "no action will be taken to recover" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.11», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.11», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.11», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.11», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.11», "c", some 6⟩, rules := [{ kind := .right, who := "claimant", what := "review evidence pertaining to erroneous payment determination", quote := "opportunity to review all evidence and documents" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.11», "d", some 7⟩, rules := [{ kind := .duty, who := "Debt Recovery Manager", what := "decide on waiver request and notify claimant", quote := "make a decision on the claimant's request" },
-        { kind := .procedure, who := "adjudicating office", what := "wait 15 days before recovering payment", cond := ["Manager decides waiver is not appropriate"], when := "after notification of waiver decision", quote := "wait 15 days from the date" },
-        { kind := .duty, who := "Board", what := "refund previously recovered amount", cond := ["Manager decides recovery should be waived"], quote := "shall be refunded to the claimant" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.11», "e", some 8⟩, rules := [{ kind := .right, who := "claimant", what := "appeal waiver decision", cond := ["Manager decides waiver is not appropriate"], refs := [⟨UsLaw.Cfr.T20.«s320.12», "", none⟩], quote := "right to appeal such decision as provided" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.11», "f", some 9⟩, rules := [{ kind := .effect, who := "waiver request filed after 60 days", what := "considered without deferring recovery; prior recoveries not waivable", quote := "waiver of recovery will not be considered" },
-        { kind := .effect, who := "tendering payment or choosing repayment method", what := "not prejudice request for waiver", quote := "not be considered that a claimant prejudices" },
-        { kind := .prohibition, who := "Board", what := "consider waiver for debt settled by compromise", quote := "no waiver consideration shall be given to" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.11», "g", some 10⟩, rules := [{ kind := .duty, who := "Debt Recovery Manager", what := "consider all record evidence in waiver decision", refs := [⟨UsLaw.Cfr.T20.«s320.11», "d", some 7⟩], quote := "consider all evidence of record including any" },
-        { kind := .duty, who := "Debt Recovery Manager", what := "notify employers of right to submit information", when := "within 30 days of notice", quote := "notify his or her base-year employer(s)" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s320_12 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s320.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s320.12», "a", some 0⟩, rules := [{ kind := .right, who := "aggrieved party", what := "appeal decision to Bureau of Hearings and Appeals", refs := [⟨UsLaw.Cfr.T20.«s320.10», "", none⟩, ⟨UsLaw.Cfr.T20.«s320.11», "", none⟩], quote := "may appeal such decision to the Bureau" },
-        { kind := .procedure, who := "aggrieved party", what := "file appeal form with Bureau", when := "within 60 days of notice mailing", quote := "appeal must be filed with the Bureau" },
-        { kind := .effect, who := "written request stating intent to appeal", what := "protect right to appeal under specified deadlines", quote := "protect the claimant's or base-year employer's right" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.12», "b", some 1⟩, rules := [{ kind := .effect, who := "decision of adjudicating office", what := "considered final without further review", exc := ["appeal filed", "good cause found"], refs := [⟨UsLaw.Cfr.T20.«s320.10», "", none⟩, ⟨UsLaw.Cfr.T20.«s320.11», "", none⟩], quote := "considered final and no further review of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.12», "c", some 2⟩, rules := [{ kind := .prohibition, who := "Board", what := "commence erroneous payment recovery by benefit suspension", when := "until waiver appeal decision made and mailed", quote := "Board shall not commence recovery of the" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s320_18 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s320.18»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s320.18», "", none⟩, rules := [{ kind := .duty, who := "Director of Hearings and Appeals", what := "appoint impartial hearings officer", when := "within reasonable time after appeal", quote := "appoint a hearings officer to act" },
-        { kind := .prohibition, who := "hearings officer", what := "have interest in parties, outcome, or determination", quote := "shall not have any interest in the" },
-        { kind := .duty, who := "hearings officer", what := "receive evidence and report recommendations to Board", cond := ["employee status or compensation creditability issue"], quote := "receive evidence and report to the Board" },
-        { kind := .duty, who := "hearings officer", what := "consider and decide appeal", exc := ["employee status or compensation creditability issue"], quote := "consider and decide the appeal" },
-        { kind := .right, who := "parties", what := "hearing", cond := ["hearings officer determines factual issue exists"], quote := "parties shall have the right to a" }] }],
-    worded := [none] }
-
-noncomputable def c_s320_19 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s320.19»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s320.19», "a", some 0⟩, rules := [{ kind := .duty, who := "hearings officer", what := "notify base-year employer of claimant's appeal", refs := [⟨UsLaw.Cfr.T20.«s320.12», "", none⟩], quote := "notify the claimant's base-year employer(s)" },
-        { kind := .right, who := "base-year employer", what := "be present at hearing and submit evidence", quote := "right to be present at any hearing" },
-        { kind := .procedure, who := "base-year employer", what := "provide written statement summarizing evidence and representation", when := "within 30 days of notice", quote := "provide the hearings officer with a statement" },
-        { kind := .penalty, who := "base-year employer", what := "barred from participation and forfeit review rights", cond := ["employer fails to respond timely"], quote := "barred from further participation in the appeal" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.19», "b", some 1⟩, rules := [{ kind := .duty, who := "hearings officer", what := "notify claimant of base-year employer's appeal", refs := [⟨UsLaw.Cfr.T20.«s320.12», "", none⟩], quote := "notify the claimant that such an appeal" },
-        { kind := .right, who := "claimant", what := "be present at hearing and submit evidence", quote := "right to be present at any hearing" },
-        { kind := .procedure, who := "claimant", what := "file election to participate in appeal", when := "within 30 days of notice", quote := "file with the hearings officer an election" },
-        { kind := .penalty, who := "claimant", what := "barred from participation and forfeit review rights", cond := ["claimant fails to file timely election"], quote := "barred from further participation in the appeal" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s320_2 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s320.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s320.2», "", none⟩, rules := [{ kind := .definition, who := "Base-year employer", what := "employer for whom claimant worked and earned creditable compensation", quote := "Base-year employer means the railroad employer(s)" },
-        { kind := .definition, who := "base year", what := "calendar year immediately preceding benefit year", quote := "base year is the calendar year" },
-        { kind := .definition, who := "benefit year", what := "period July 1 through the following June 30", quote := "benefit year is generally the period" },
-        { kind := .definition, who := "Party", what := "claimant, base-year employer, or person designated under part", quote := "Party means the claimant, the base-year" }] }],
-    worded := [none] }
-
-noncomputable def c_s320_20 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s320.20»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s320.20», "", none⟩, rules := [{ kind := .power, who := "hearings officer", what := "hold hearings, compel witnesses, oaths, take testimony", quote := "power to hold hearings, require and compel" }] }],
-    worded := [none] }
-
-noncomputable def c_s320_22 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s320.22»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s320.22», "a", some 0⟩, rules := [{ kind := .power, who := "hearings officer", what := "conduct hearing in person, telephone, or videoconference", refs := [⟨UsLaw.Cfr.T20.«s320.25», "d", some 6⟩], quote := "may be held in person, by telephone" },
-        { kind := .duty, who := "hearings officer", what := "promptly notify parties of hearing time and place", quote := "promptly notify the party or parties" },
-        { kind := .duty, who := "hearings officer", what := "make every effort to hold hearing within 150 days", quote := "make every effort to hold the hearing" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.22», "b", some 1⟩, rules := [{ kind := .permission, who := "party to proceeding", what := "object to time, place, or stated issues", when := "at least 5 business days prior", quote := "object to the time and place of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.22», "c", some 2⟩, rules := [{ kind := .duty, who := "hearings officer", what := "rule on timely objection and notify party", quote := "rule on any objection timely filed" },
-        { kind := .power, who := "hearings officer", what := "reschedule hearing or modify issues", quote := "reschedule the time and/or place of" },
-        { kind := .duty, who := "hearings officer", what := "reschedule from video to telephone or in-person", cond := ["individual objects to video teleconferencing"], quote := "reschedule the hearing for a time or" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.22», "d", some 3⟩, rules := [{ kind := .effect, who := "non-appearing party", what := "deemed to waive right to oral hearing", exc := ["timely objection pending", "good-cause motion filed"], when := "motion within 10 days of hearing", quote := "deemed to have waived his or her" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.22», "e", some 4⟩, rules := [{ kind := .duty, who := "hearings officer", what := "reschedule hearing upon good cause finding", quote := "hearings officer shall reschedule the hearing" },
-        { kind := .duty, who := "hearings officer", what := "notify party in writing if hearing not rescheduled", quote := "notify the party in writing" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s320_25 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s320.25»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s320.25», "a", some 0⟩, rules := [{ kind := .procedure, who := "hearings officer", what := "conduct informal, fair, and impartial non-public hearing", quote := "informal, fair, and impartial, and shall" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.25», "b/1", some 2⟩, rules := [{ kind := .right, who := "party", what := "present evidence, examine witnesses, and present argument", quote := "afforded full opportunity to present evidence upon" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.25», "b/2", some 3⟩, rules := [{ kind := .effect, who := "formal rules of evidence", what := "not apply to appeal hearing", quote := "formal rules of evidence shall not apply" },
-        { kind := .power, who := "hearings officer", what := "exclude and describe irrelevant or repetitious evidence", quote := "exclude evidence which he or she finds" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.25», "b/3", some 4⟩, rules := [{ kind := .power, who := "hearings officer", what := "obtain available relevant evidence on own initiative", quote := "obtain such evidence upon his or her" },
-        { kind := .duty, who := "hearings officer", what := "provide parties copy of new post-hearing evidence", quote := "provide the parties or their representatives with" },
-        { kind := .right, who := "party", what := "30 days to submit rebuttal or supplemental hearing", quote := "have 30 days to submit rebuttal evidence" },
-        { kind := .power, who := "hearings officer", what := "grant motion for extension to submit rebuttal", cond := ["showing of good cause"], quote := "grant the motion upon a showing of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.25», "c", some 5⟩, rules := [{ kind := .right, who := "party", what := "submit written argument without oral hearing", cond := ["appeal presents purely legal issues"], quote := "full opportunity to submit written argument in" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.25», "d", some 6⟩, rules := [{ kind := .power, who := "hearings officer", what := "conduct hearing by telephone or video teleconferencing", refs := [⟨UsLaw.Cfr.T20.«s320.22», "a", some 0⟩], quote := "may determine the hearing should be conducted" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s320_28 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s320.28»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s320.28», "", none⟩, rules := [{ kind := .duty, who := "hearings officer", what := "make record of material evidence", quote := "make a record of the material evidence" },
-        { kind := .duty, who := "hearings officer", what := "base decision on the record", quote := "decision will be based on the record" },
-        { kind := .right, who := "party", what := "examine entire record during appeal pendency", quote := "available for examination by any party" }] }],
-    worded := [none] }
-
-noncomputable def c_s320_30 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s320.30»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s320.30», "", none⟩, rules := [{ kind := .duty, who := "hearings officer", what := "render decision or submit report to Board", quote := "render his decision, or submit his report" },
-        { kind := .procedure, who := "hearings officer", what := "include required statements, findings, and conclusions", quote := "decision or report shall be based on" },
-        { kind := .duty, who := "hearings officer", what := "mail decision or report to parties", when := "within 15 days after rendition/submission", quote := "copy of the decision or report shall" }] }],
-    worded := [none] }
-
-noncomputable def c_s320_32 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s320.32»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s320.32», "", none⟩, rules := [{ kind := .effect, who := "hearings officer decision", what := "binding upon adjudicating office and all parties", scope := "a, b", quote := "binding upon any adjudicating office and" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.32», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.32», "b", some 1⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s30.220», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.220», "a", some 0⟩, rules := [{ kind := .right, who := "employee or survivor", what := "eligibility for chronic silicosis Part B benefits", amt := "250 workdays", refs := [⟨UsLaw.Cfr.T20.«s30.220», "", none⟩, ⟨UsLaw.Cfr.T20.«s30.5», "y", some 55⟩, ⟨UsLaw.Cfr.T20.«s30.5», "k", some 21⟩], quote := "The employee is a civilian DOE" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.220», "b", some 1⟩, rules := [{ kind := .right, who := "employee or survivor", what := "eligibility for consequential condition of accepted chronic silicosis", refs := [⟨UsLaw.Cfr.T20.«s30.220», "", none⟩], quote := "The employee has been diagnosed with" }] }],
     worded := [none, some 0, some 1] }
 
-noncomputable def c_s320_35 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s320.35»,
+noncomputable def c_s30_221 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.221»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s320.35», "", none⟩, rules := [{ kind := .power, who := "Board", what := "review hearings officer decision and designate hearing employee", quote := "review a decision of the hearings officer" }] }],
-    worded := [none] }
-
-noncomputable def c_s320_38 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s320.38»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s320.38», "", none⟩, rules := [{ kind := .right, who := "aggrieved claimant or participating base-year employer", what := "appeal hearings officer decision to Board", quote := "may appeal to the Board for review" }] }],
-    worded := [none] }
-
-noncomputable def c_s320_39 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s320.39»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s320.39», "a", some 0⟩, rules := [{ kind := .procedure, who := "party", what := "file appeal on Board form", when := "within 60 days of decision mailing", quote := "appeal shall be filed within 60" },
-        { kind := .effect, who := "party", what := "forfeit review right unless formal appeal timely filed", quote := "forfeited unless formal final appeal is filed" },
-        { kind := .effect, who := "written request of intent to appeal", what := "protect claimant's right to appeal", when := "received within 60 days", quote := "protect the claimant's right to appeal" },
-        { kind := .power, who := "Board", what := "waive timely appeal filing requirement for good cause", refs := [⟨UsLaw.Cfr.T20.«s320.10», "e", some 4⟩], quote := "Board may waive this requirement if" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.39», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Board", what := "commence erroneous payment recovery by benefit suspension", when := "until waiver appeal decision made and mailed", quote := "Board shall not commence recovery of the" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s320_40 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s320.40»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s320.40», "", none⟩, rules := [{ kind := .duty, who := "Secretary to the Board", what := "notify all parties that appeal has been filed", when := "upon filing of appeal to Board", quote := "Secretary to the Board shall notify" },
-        { kind := .prohibition, who := "parties", what := "submit additional evidence", refs := [⟨UsLaw.Cfr.T20.«s320.40», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s320.40», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s320.40», "c", some 2⟩], quote := "parties shall not have the right" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.40», "a", some 0⟩, rules := [{ kind := .power, who := "Board", what := "permit submission of additional evidence upon showing", quote := "Board may permit the submission" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.40», "b", some 1⟩, rules := [{ kind := .power, who := "Board", what := "request submission of additional evidence", quote := "Board may request the submission" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.40», "c", some 2⟩, rules := [{ kind := .power, who := "Board", what := "designate employee to take additional evidence and report", quote := "Board may designate any employee" },
-        { kind := .procedure, who := "person submitting additional evidence", what := "submit additional evidence as Board indicates for inclusion in record", quote := "shall be submitted in such manner" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.40», "d", some 3⟩, rules := [{ kind := .permission, who := "party", what := "submit additional argument in writing with appeal to Board", quote := "party may submit additional argument" },
-        { kind := .prohibition, who := "party", what := "make oral presentation before Board", exc := ["Board so permits"], quote := "No party shall have the right" },
-        { kind := .power, who := "Board", what := "limit oral presentation in form, subject, length, and time", quote := "presentation may be limited in form" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s320_41 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s320.41»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s320.41», "a", some 0⟩, rules := [{ kind := .permission, who := "party", what := "file and serve written exceptions to hearings officer report", when := "within 20 days after mailing", quote := "party to the proceeding may, within" },
-        { kind := .procedure, who := "party taking exception", what := "specifically designate finding or conclusion and detail grounds", quote := "Each exception shall specifically designate" },
-        { kind := .effect, who := "general exceptions or non-specific exceptions", what := "will not be considered", quote := "will not be considered" },
-        { kind := .procedure, who := "party", what := "file replies to exceptions with Board", when := "within 10 days after receipt", quote := "Each party shall have ten days" },
-        { kind := .power, who := "Board", what := "extend time for filing and serving exceptions or replies", quote := "Board may, upon the application" },
-        { kind := .effect, who := "hearings officer's report", what := "is advisory but presumed correct", quote := "report shall be advisory but shall" },
-        { kind := .effect, who := "unexcepted findings of fact", what := "stand confirmed subject only to Board rejection or modification", quote := "Findings of fact to which no" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.41», "b", some 1⟩, rules := [{ kind := .prohibition, who := "party", what := "present further argument", exc := ["valid inability shown or Board requests elaboration"], quote := "Further argument will not be permitted" },
-        { kind := .procedure, who := "party presenting further argument", what := "submit orally or in writing subject to Board restrictions", quote := "further argument shall be submitted orally" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s320_42 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s320.42»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s320.42», "", none⟩, rules := [{ kind := .procedure, who := "Board", what := "decide upon basis of established record", quote := "decision of the Board, whether on" },
-        { kind := .duty, who := "Board", what := "mail notice of decision, findings, and conclusions", when := "within 15 days from decision", quote := "shall, within 15 days from" },
-        { kind := .effect, who := "decision of Board", what := "final and conclusive for all purposes subject to review", refs := [⟨UsLaw.Cfr.T20.«s320.45», "", none⟩, ⟨UsLaw.Cfr.T20.«s320.42», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s320.42», "b", some 1⟩], quote := "decision of the Board shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.42», "a", some 0⟩, rules := [{ kind := .effect, who := "Board decision", what := "final and conclusive with respect to initial determination", exc := ["subject to judicial review under § 320.45"], refs := [⟨UsLaw.Cfr.T20.«s320.42», "", none⟩, ⟨UsLaw.Cfr.T20.«s320.45», "", none⟩], quote := "With respect to the initial determination involved" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.42», "b", some 1⟩, rules := [{ kind := .effect, who := "decision of Board", what := "conclusively establish rights and obligations under Act", when := "after hearings officer report involving status or compensation", quote := "decision of the Board on all" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s320_45 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s320.45»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s320.45», "", none⟩, rules := [{ kind := .right, who := "aggrieved party", what := "obtain judicial review in appropriate Court of Appeals", when := "within 90 days after notice mailed", quote := "aggrieved party may obtain judicial review" }] }],
-    worded := [none] }
-
-noncomputable def c_s320_48 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s320.48»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s320.48», "", none⟩, rules := [{ kind := .duty, who := "party desiring representation", what := "file signed power of attorney naming representative", exc := ["representative designated by railway labor organization"], when := "prior to time of representation", quote := "he shall file with the Board" },
-        { kind := .power, who := "Board", what := "recognize railway labor organization designee without power of attorney", quote := "Board may recognize as the duly" }] }],
-    worded := [none] }
-
-noncomputable def c_s320_49 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s320.49»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s320.49», "a", some 0⟩, rules := [{ kind := .effect, who := "document or form", what := "filed on day received by Board office or authorized employee", exc := ["paragraph (b) applies"], refs := [⟨UsLaw.Cfr.T20.«s320.49», "b", some 1⟩], quote := "document or form is filed on" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.49», "b", some 1⟩, rules := [{ kind := .effect, who := "document or form", what := "filed on date mailed by US mail", cond := ["receipt date would cause loss of rights"], quote := "Board will also accept as the" },
-        { kind := .procedure, who := "Board", what := "use US postmark date or consider other mailing evidence", quote := "date shown by a U.S. postmark" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.49», "c", some 2⟩, rules := [{ kind := .permission, who := "base-year employer and Board", what := "transmit required documents or notices by electronic mail", cond := ["agreed between employer and Board"], quote := "may be transmitted by electronic mail" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s320_5 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s320.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s320.5», "", none⟩, rules := [{ kind := .duty, who := "appropriate adjudicating office", what := "make initial determination on unemployment or sickness benefits claim", refs := [⟨UsLaw.Cfr.T20.«s320.6», "", none⟩], quote := "initial determination shall be made with respect" },
-        { kind := .duty, who := "Board", what := "notify base-year and most recent employer before determination", quote := "Board shall provide the claimant's base-year" },
-        { kind := .duty, who := "Director of Policy and Systems", what := "issue instructions regarding adjudication and initial determination", quote := "Director of Policy and Systems shall issue" },
-        { kind := .duty, who := "adjudicating office", what := "make partial payment prior to final decision", cond := ["only part of benefits claimed may be paid"], quote := "partial payment shall be made prior to" }] }],
-    worded := [none] }
-
-noncomputable def c_s320_6 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s320.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s320.6», "a", some 0⟩, rules := [{ kind := .definition, who := "adjudicating office", what := "subordinate Board office authorized to make determinations and decisions", quote := "adjudicating office” means any subordinate office" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.6», "b", some 1⟩, rules := [{ kind := .power, who := "Field offices", what := "make initial determinations on listed eligibility issues", refs := [⟨UsLaw.Cfr.T20.«s320.6», "b/1", some 2⟩, ⟨UsLaw.Cfr.T20.«s320.6», "b/2", some 3⟩, ⟨UsLaw.Cfr.T20.«s320.6», "b/3", some 4⟩, ⟨UsLaw.Cfr.T20.«s320.6», "b/4", some 5⟩, ⟨UsLaw.Cfr.T20.«s320.6», "b/5", some 6⟩, ⟨UsLaw.Cfr.T20.«s320.6», "b/6", some 7⟩, ⟨UsLaw.Cfr.T20.«s320.6», "b/7", some 8⟩, ⟨UsLaw.Cfr.T20.«s320.6», "b/8", some 9⟩], quote := "Field offices are authorized to make initial" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.6», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.6», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.6», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.6», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.6», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.6», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.6», "b/7", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.6», "b/8", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.6», "c", some 10⟩, rules := [{ kind := .power, who := "Field Service-Headquarters staff", what := "make determinations on paragraph (b) issues and additional issues", refs := [⟨UsLaw.Cfr.T20.«s320.6», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s320.6», "c/1", some 11⟩, ⟨UsLaw.Cfr.T20.«s320.6», "c/2", some 12⟩, ⟨UsLaw.Cfr.T20.«s320.6», "c/3", some 13⟩], quote := "authorized to make determinations on any" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.6», "c/1", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.6», "c/2", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.6», "c/3", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.6», "d", some 14⟩, rules := [{ kind := .power, who := "Director of Operations", what := "make determinations on all eligibility issues not reserved to DPS", refs := [⟨UsLaw.Cfr.T20.«s320.6», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s320.6», "c", some 10⟩, ⟨UsLaw.Cfr.T20.«s320.6», "e", some 15⟩], quote := "Director of Operations is authorized to make" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.6», "e", some 15⟩, rules := [{ kind := .duty, who := "Director of Policy and Systems", what := "adjudicate strike disqualifications and nongovernmental plan qualifications", refs := [⟨UsLaw.Cfr.T20.«s320.6», "e/1", some 16⟩, ⟨UsLaw.Cfr.T20.«s320.6», "e/2", some 17⟩], quote := "Director of Policy and Systems shall adjudicate" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.6», "e/1", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.6», "e/2", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.6», "f", some 18⟩, rules := [{ kind := .duty, who := "Debt Recovery Manager", what := "adjudicate overpayment waiver requests and debt compromise offers", refs := [⟨UsLaw.Cfr.T20.«s320.6», "f/1", some 19⟩, ⟨UsLaw.Cfr.T20.«s320.6», "f/2", some 20⟩], quote := "Debt Recovery Manager shall adjudicate" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.6», "f/1", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.6», "f/2", some 20⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
-
-noncomputable def c_s320_8 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s320.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s320.8», "a", some 0⟩, rules := [{ kind := .duty, who := "adjudicating office", what := "send notice of award to base-year employers", cond := ["benefits are payable for claim"], quote := "notice of the award will be sent" },
-        { kind := .duty, who := "adjudicating office", what := "certify amount of benefits due to Treasury for payment", cond := ["benefits are payable for claim"], quote := "amount of benefits due will be certified" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.8», "b", some 1⟩, rules := [{ kind := .duty, who := "adjudicating office", what := "issue notice of denial within 15 days of determination", cond := ["claim denied in whole or in part"], when := "within 15 days of determination", quote := "issue a notice of the denial within" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.8», "c", some 2⟩, rules := [{ kind := .effect, who := "denial notice", what := "deemed communicated on date mailed to claimant's record address", quote := "considered that notice of the denial has" },
-        { kind := .duty, who := "adjudicating office", what := "send copy of denial notice to claimant's representative", cond := ["notified claimant has representative"], quote := "copy of the denial notice shall be" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s320_9 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s320.9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s320.9», "a", some 0⟩, rules := [{ kind := .duty, who := "adjudicating office", what := "issue notice of erroneous payment to claimant", cond := ["benefits determined paid erroneously"], quote := "office shall issue to the claimant a" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s320.9», "b", some 1⟩, rules := [{ kind := .effect, who := "erroneous payment notice", what := "deemed communicated on date mailed to claimant's record address", quote := "considered that notice of the erroneous payment" },
-        { kind := .duty, who := "adjudicating office", what := "send copy of erroneous payment notice to representative", cond := ["notified claimant has representative"], quote := "copy of the erroneous payment notice shall" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s321_1 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s321.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s321.1», "a", some 0⟩, rules := [{ kind := .permission, who := "applicant", what := "file application electronically through Board website using credentials", quote := "application for benefits under the Railroad" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s321.1», "b", some 1⟩, rules := [{ kind := .procedure, who := "Board", what := "adjudicate electronically filed applications under part procedures", quote := "adjudicated in accordance with the procedures" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s321.1», "c", some 2⟩, rules := [{ kind := .effect, who := "application filed electronically", what := "date of filing is acceptance date by electronic system", quote := "Date of filing for an application" },
-        { kind := .duty, who := "claimant", what := "submit another application", when := "attempt to file application is rejected", quote := "claimant must submit another application" },
-        { kind := .effect, who := "subsequent application", what := "filing date established as date rejected application was attempted", when := "received within 30 days of rejection", quote := "Board will establish the filing date" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s321_2 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s321.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s321.2», "a", some 0⟩, rules := [{ kind := .permission, who := "claimant", what := "file claim for benefits electronically through Board website", quote := "claim for benefits under the Railroad" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s321.2», "b", some 1⟩, rules := [{ kind := .procedure, who := "Board", what := "adjudicate electronically filed claim under part procedures", quote := "adjudicated in accordance with the procedures" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s321.2», "c", some 2⟩, rules := [{ kind := .effect, who := "claim filed electronically", what := "date of filing is acceptance date by electronic system", quote := "Date of filing for a claim" },
-        { kind := .duty, who := "claimant", what := "submit another claim for benefits", when := "electronic filing attempt is rejected", quote := "claimant must submit another claim" },
-        { kind := .effect, who := "subsequent claim", what := "filing date established as date rejected claim was attempted", when := "received within 30 days of rejection", quote := "Board will establish the filing date" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s322_1 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s322.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s322.1», "", none⟩, rules := [{ kind := .prohibition, who := "Board", what := "count day with payable or accrued remuneration toward benefits", refs := [⟨UsLaw.Cfr.T20.«s322.2», "", none⟩], quote := "Board will not count any day" }] }],
-    worded := [none] }
-
-noncomputable def c_s322_2 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s322.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s322.2», "a/1", some 1⟩, rules := [{ kind := .definition, who := "remuneration", what := "pay for services for hire, pay for time lost, earned income", refs := [⟨UsLaw.Cfr.T20.«s322.6», "", none⟩], quote := "Remuneration includes pay for services" },
-        { kind := .definition, who := "earned income", what := "payable or accrued in consideration of services rendered", quote := "Income is “earned” if it is" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s322.2», "a/2", some 2⟩, rules := [{ kind := .effect, who := "commodity, service, or privilege", what := "included in remuneration if value agreed before service", quote := "Remuneration includes income in the form" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s322.2», "a/3", some 3⟩, rules := [{ kind := .effect, who := "remuneration for cross-midnight working day", what := "deemed earned on first of two days", quote := "deemed to have been earned on" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s322.2», "b", some 4⟩, rules := [{ kind := .exemption, who := "subsidiary remuneration", what := "excluded from remuneration and does not prevent unemployment day", refs := [⟨UsLaw.Cfr.T20.«s322.9», "", none⟩], quote := "remuneration does not include subsidiary remuneration" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s322.2», "c", some 5⟩, rules := [{ kind := .exemption, who := "nongovernmental unemployment or sickness plan payments", what := "excluded from remuneration", quote := "term remuneration does not include money" },
-        { kind := .effect, who := "employer sick pay payments", what := "are remuneration unless under nongovernmental plan", quote := "Employer payments of sick pay to" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s322_3 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s322.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s322.3», "a", some 0⟩, rules := [{ kind := .procedure, who := "Board", what := "consider specified factors in determining whether remuneration payable or accrues", refs := [⟨UsLaw.Cfr.T20.«s322.3», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s322.3», "a/2", some 2⟩, ⟨UsLaw.Cfr.T20.«s322.3», "a/3", some 3⟩, ⟨UsLaw.Cfr.T20.«s322.3», "a/4", some 4⟩, ⟨UsLaw.Cfr.T20.«s322.3», "a/5", some 5⟩, ⟨UsLaw.Cfr.T20.«s322.3», "a/6", some 6⟩], quote := "consideration shall be given to such" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s322.3», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s322.3», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s322.3», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s322.3», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s322.3», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s322.3», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s322.3», "b", some 7⟩, rules := [{ kind := .effect, who := "layover days", what := "not regarded as remuneration payable solely from designation", refs := [⟨UsLaw.Cfr.T20.«s332.6», "", none⟩], quote := "Remuneration shall not be regarded as" },
-        { kind := .prohibition, who := "layover day", what := "considered as day of unemployment or sickness", refs := [⟨UsLaw.Cfr.T20.«s332.6», "", none⟩], quote := "no such “layover” day may" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s322.3», "c", some 8⟩, rules := [{ kind := .effect, who := "guaranteed earnings payment", what := "remuneration with respect to each day in specified period", quote := "payment under a plan which guarantees" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s322.3», "d", some 9⟩, rules := [{ kind := .effect, who := "compressed schedule rest days", what := "employee does not earn remuneration on additional rest days", refs := [⟨UsLaw.Cfr.T20.«s327.10», "d", some 3⟩], quote := "does not earn remuneration with respect" },
-        { kind := .effect, who := "compressed schedule employee", what := "not considered available for work on rest days", refs := [⟨UsLaw.Cfr.T20.«s327.10», "d", some 3⟩], quote := "will not be considered to be" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s322_4 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s322.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s322.4», "a", some 0⟩, rules := [{ kind := .effect, who := "claimant certification of no work and no income", what := "sufficient initial evidence that no remuneration is payable", exc := ["employer reports work or conflicting evidence exists"], quote := "certification that he or she did" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s322.4», "b", some 1⟩, rules := [{ kind := .duty, who := "Board", what := "investigate when question arises whether remuneration payable", quote := "investigation shall be made with a" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s322_5 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s322.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s322.5», "a", some 0⟩, rules := [{ kind := .procedure, who := "Board", what := "consider agreements, practices, interpretations, and actions", quote := "In ascertaining the accrual of remuneration" },
-        { kind := .effect, who := "vacation agreement payment", what := "considered remuneration for assigned days absent contrary evidence", quote := "considered to be remuneration with respect" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s322.5», "b", some 1⟩, rules := [{ kind := .effect, who := "vacation payment under agreement", what := "remuneration for days in vacation period", quote := "payment for such vacation shall constitute" },
-        { kind := .effect, who := "employee", what := "regarded as taking vacation in enumerated circumstances", quote := "employee shall be regarded as taking" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s322.5», "c", some 2⟩, rules := [{ kind := .effect, who := "payment in lieu of vacation", what := "not remuneration with respect to particular days", refs := [⟨UsLaw.Cfr.T20.«s322.5», "c/1", some 3⟩, ⟨UsLaw.Cfr.T20.«s322.5», "c/2", some 4⟩, ⟨UsLaw.Cfr.T20.«s322.5», "c/3", some 5⟩], quote := "payment in lieu of vacation is" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s322.5», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s322.5», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s322.5», "c/3", some 5⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s30.221», "a", some 0⟩, rules := [{ kind := .procedure, who := "claimant", what := "prove tunnel mining employment and presence by submitting trustworthy records", quote := "Proof of the employee's employment and" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.221», "b", some 1⟩, rules := [{ kind := .power, who := "OWCP", what := "request DOE information and determine whether to enlarge facility timeframe", quote := "OWCP may request that DOE provide" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.221», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.221», "c/1", some 3⟩, rules := [{ kind := .permission, who := "OWCP", what := "consider government records as evidence of employment or presence", refs := [⟨UsLaw.Cfr.T20.«s30.221», "c", some 2⟩], quote := "Records or documents created by any" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.221», "c/2", some 4⟩, rules := [{ kind := .permission, who := "OWCP", what := "consider business activity or DOE contractor records as evidence", refs := [⟨UsLaw.Cfr.T20.«s30.221», "c", some 2⟩], quote := "Records or documents created as a" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.221», "d", some 5⟩, rules := [{ kind := .permission, who := "claimant", what := "aggregate service days at more than one qualifying site", amt := "250 workdays", refs := [⟨UsLaw.Cfr.T20.«s30.220», "a", some 0⟩], quote := "claimant may aggregate the days of" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s322_6 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s322.6»,
+noncomputable def c_s30_222 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.222»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s322.6», "a", some 0⟩, rules := [{ kind := .definition, who := "pay for time lost", what := "payment for period absent from active service", quote := "pay for time lost” means any" },
-        { kind := .effect, who := "personal injury payment", what := "entire amount is pay for time lost unless agreement specifies", quote := "entire amount paid to an employee" },
-        { kind := .effect, who := "amount allocated to time lost", what := "remuneration for every day in period of time lost", quote := "amount allocated to time lost is" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s322.6», "b", some 1⟩, rules := [{ kind := .effect, who := "pay for time lost", what := "not deemed earned after resignation or termination", quote := "not be deemed to have been" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s322.6», "c", some 2⟩, rules := [{ kind := .effect, who := "report of pay for time lost", what := "sufficient absent contrary evidence to find remuneration payable", quote := "considered sufficient for a finding that" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T20.«s30.222», "a", some 0⟩, rules := [{ kind := .procedure, who := "claimant", what := "establish chronic silicosis by physician's diagnosis and specified medical finding", refs := [⟨UsLaw.Cfr.T20.«s30.222», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s30.222», "a/2", some 2⟩, ⟨UsLaw.Cfr.T20.«s30.222», "a/3", some 3⟩, ⟨UsLaw.Cfr.T20.«s30.5», "k", some 21⟩], quote := "A written diagnosis of the employee's" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.222», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.222», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.222», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.222», "b", some 4⟩, rules := [{ kind := .procedure, who := "claimant", what := "establish consequential condition with physician's fully rationalized medical report", refs := [⟨UsLaw.Cfr.T20.«s30.220», "a", some 0⟩], quote := "must be established with a fully" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s322_7 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s322.7»,
+noncomputable def c_s30_225 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.225»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s322.7», "a", some 0⟩, rules := [{ kind := .effect, who := "coordination or dismissal allowance", what := "remuneration for each day in payable period", quote := "Such pay is remuneration with respect" },
-        { kind := .effect, who := "employer", what := "liable to Board for recoverable benefits paid", quote := "employer shall be held liable to" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s322.7», "b", some 1⟩, rules := [{ kind := .effect, who := "separation allowance or severance payment", what := "not remuneration for day after employment relationship severed", quote := "not remuneration with respect to any" },
-        { kind := .effect, who := "employee paid separation allowance", what := "disqualified from benefits for period needed to earn allowance", quote := "disqualified by section 4(a-1)(iii) of" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T20.«s30.225», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.225», "a", some 0⟩, rules := [{ kind := .right, who := "claimant", what := "Part B benefits upon Attorney General RECA section 5 determination", amt := "100,000 USD", refs := [⟨UsLaw.Cfr.T20.«s30.225», "", none⟩, ⟨UsLaw.Usc.T42.«s7384u», "e", some 4⟩], quote := "The Attorney General has determined that" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.225», "b", some 1⟩, rules := [{ kind := .right, who := "claimant", what := "Part B benefits for consequential condition of compensated RECA condition", amt := "100,000 USD", refs := [⟨UsLaw.Cfr.T20.«s30.225», "", none⟩], quote := "The covered uranium employee has been" }] }],
+    worded := [none, some 0, some 1] }
 
-noncomputable def c_s322_8 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s322.8»,
+noncomputable def c_s30_226 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.226»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s322.8», "a", some 0⟩, rules := [{ kind := .procedure, who := "Board", what := "consider services and expenses for self-employment income", quote := "consideration shall be given to whether" },
-        { kind := .effect, who := "individual farm or mercantile establishment services income", what := "ordinarily not remuneration with respect to any day", quote := "ordinarily is not remuneration with respect" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s322.8», "b", some 1⟩, rules := [{ kind := .exemption, who := "investment income not coupled with personal services", what := "not regarded as remuneration", quote := "not be regarded as remuneration" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s322.8», "c", some 2⟩, rules := [{ kind := .effect, who := "commissions on sales", what := "remuneration with respect to day sales are made", quote := "Commissions on sales shall be regarded" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s322.8», "d", some 3⟩, rules := [{ kind := .procedure, who := "Board", what := "consider listed factors for public official income remuneration", refs := [⟨UsLaw.Cfr.T20.«s322.8», "d/1", some 4⟩, ⟨UsLaw.Cfr.T20.«s322.8», "d/2", some 5⟩, ⟨UsLaw.Cfr.T20.«s322.8», "d/3", some 6⟩, ⟨UsLaw.Cfr.T20.«s322.8», "d/4", some 7⟩, ⟨UsLaw.Cfr.T20.«s322.8», "d/5", some 8⟩, ⟨UsLaw.Cfr.T20.«s322.8», "d/6", some 9⟩], quote := "consideration shall be given to such" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s322.8», "d/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s322.8», "d/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s322.8», "d/3", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s322.8», "d/4", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s322.8», "d/5", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s322.8», "d/6", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s322.8», "e", some 10⟩, rules := [{ kind := .effect, who := "local lodge official payment", what := "regarded as subsidiary remuneration", exc := ["work requires substantially full time or conflicts"], amt := "$15 a day", quote := "regarded as subsidiary remuneration if such" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s322.8», "f", some 11⟩, rules := [{ kind := .exemption, who := "public relief payments made in consideration of need", what := "not regarded as remuneration", quote := "Public relief payments made in consideration" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s322_9 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s322.9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s322.9», "a", some 0⟩, rules := [{ kind := .definition, who := "subsidiary remuneration", what := "remuneration averaging at most $15 daily satisfying work criteria", amt := "$15 per day", quote := "“subsidiary remuneration” means remuneration not in excess" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s322.9», "a/1", some 1⟩, rules := [{ kind := .effect, who := "subsidiary remuneration", what := "work requires substantially less than full time by prevailing standards", quote := "requires substantially less than full time" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s322.9», "a/2", some 2⟩, rules := [{ kind := .effect, who := "subsidiary remuneration", what := "work is performable consistently with holding normal full-time employment", quote := "susceptible of performance at such times" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s322.9», "b", some 3⟩, rules := [{ kind := .effect, who := "claimant remuneration", what := "compensation is not subsidiary without specified base year compensation amount", exc := ["claimant had base year compensation from different position"], amt := "2.5 times monthly compensation base", quote := "such remuneration is not subsidiary unless" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s322.9», "c", some 4⟩, rules := [{ kind := .effect, who := "remuneration", what := "period for averaging depends on employment terms and payment rate", quote := "The “period” of time used" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s322.9», "d", some 5⟩, rules := [{ kind := .definition, who := "substantially less than full time", what := "employment of not more than four hours per day", amt := "4 hours per day", quote := "means employment of not more than" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s322.9», "e", some 6⟩, rules := [{ kind := .effect, who := "work", what := "performable secondary employment done at convenience during railroad job is compatible", quote := "Work is considered to be susceptible" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s322.9», "f", some 7⟩, rules := [{ kind := .duty, who := "Board", what := "determine whether remuneration is subsidiary by applying section standards", quote := "The Board shall make a determination" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s322.9», "g", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s322.9», "g/1", some 9⟩, rules := [{ kind := .other, who := "local lodge secretary-treasurer", what := "salary averaging at most $15 daily is subsidiary remuneration", amt := "$350 per month, $15 per day", quote := "is, therefore, subsidiary remuneration." }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s322.9», "g/2", some 10⟩, rules := [{ kind := .other, who := "family insurance worker", what := "insurance earnings of $15 daily were subsidiary remuneration", amt := "$15 per day, $5 per hour", quote := "earnings of $15 per day were" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s322.9», "g/3", some 11⟩, rules := [{ kind := .other, who := "school bus driver", what := "bus driver pay was not subsidiary remuneration due to incompatibility", quote := "was not subsidiary remuneration because" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s323_1 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s323.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s323.1», "a", some 0⟩, rules := [{ kind := .effect, who := "benefit payments", what := "nongovernmental plan benefit payments are not remuneration under RUIA", quote := "Benefit payments under such plans are" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s323.1», "b", some 1⟩, rules := [{ kind := .exemption, who := "private insurance and strike relief plans", what := "part does not apply to non-employer insurance or strike relief", quote := "This part does not have any" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s323_2 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s323.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s323.2», "", none⟩, rules := [{ kind := .definition, who := "nongovernmental plan for unemployment or sickness insurance", what := "employer-designed insurance plan supplementing employee benefits under RUIA", quote := "A nongovernmental plan for unemployment or" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s30.226», "", none⟩, rules := [{ kind := .procedure, who := "claimant", what := "establish consequential condition with physician's fully rationalized medical report", refs := [⟨UsLaw.Cfr.T20.«s30.225», "a", some 0⟩], quote := "must be established with a fully" }] }],
     worded := [none] }
 
-noncomputable def c_s323_3 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s323.3»,
+noncomputable def c_s30_230 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.230»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s323.3», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s323.3», "a", some 0⟩, rules := [{ kind := .effect, who := "nongovernmental plan", what := "plan must be written and communicated before inception to qualify", quote := "The plan is in writing and" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s323.3», "b", some 1⟩, rules := [{ kind := .effect, who := "nongovernmental plan", what := "benefits are payable only for involuntary layoff, separation, illness, injury", quote := "Benefits under the plan are payable" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s323.3», "c", some 2⟩, rules := [{ kind := .effect, who := "nongovernmental plan", what := "benefit payments must condition upon RUIA eligibility conditions", refs := [⟨UsLaw.Cfr.T20.«s323.3», "c/1", some 3⟩, ⟨UsLaw.Cfr.T20.«s323.3», "c/2", some 4⟩, ⟨UsLaw.Cfr.T20.«s323.3», "c/3", some 5⟩], quote := "Payment of benefits under the plan" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s323.3», "c/1", some 3⟩, rules := [{ kind := .exemption, who := "nongovernmental plan", what := "plan may provide benefits during any RUIA waiting period", quote := "Provides benefits during any waiting period" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s323.3», "c/2", some 4⟩, rules := [{ kind := .exemption, who := "nongovernmental plan", what := "plan may provide benefits after exhaustion of RUIA benefit rights", quote := "Provides benefits after an employee has" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s323.3», "c/3", some 5⟩, rules := [{ kind := .exemption, who := "nongovernmental plan", what := "plan may provide benefits when employee is not qualified employee", quote := "Provides benefits during a period when" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s323.3», "d", some 6⟩, rules := [{ kind := .effect, who := "nongovernmental plan", what := "benefit payments must coordinate with employee's RUIA benefit payments", quote := "Payment of benefits under the plan" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s323.3», "e", some 7⟩, rules := [{ kind := .effect, who := "nongovernmental plan", what := "plan must confer enforceable right to benefits without management discretion", quote := "The plan confers upon covered employees" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s323.3», "f", some 8⟩, rules := [{ kind := .prohibition, who := "nongovernmental plan", what := "must not provide benefits exceeding wages or salary when employed", quote := "The plan may not provide benefits" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s323.3», "g", some 9⟩, rules := [{ kind := .effect, who := "nongovernmental plan", what := "plan must incorporate 323.4 features and have Director approval", refs := [⟨UsLaw.Cfr.T20.«s323.4», "", none⟩], quote := "The plan incorporates the features set" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s30.230», "", none⟩, rules := [{ kind := .procedure, who := "employee or survivor", what := "prove covered illness under Part E by establishing paragraph (a), (b), (c), or (d)", refs := [⟨UsLaw.Cfr.T20.«s30.230», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s30.230», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s30.230», "c", some 2⟩, ⟨UsLaw.Cfr.T20.«s30.230», "d/1", some 4⟩], quote := "must show one of the following" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.230», "a", some 0⟩, rules := [{ kind := .procedure, who := "employee or survivor", what := "show OWCP Part B DOE contractor determination and occupational illness compensation award", refs := [⟨UsLaw.Cfr.T20.«s30.5», "x", some 49⟩], quote := "That OWCP has determined under Part B" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.230», "b", some 1⟩, rules := [{ kind := .procedure, who := "employee or survivor", what := "show Attorney General determination of entitlement to $100,000 compensation under RECA section 5", amt := "$100,000", quote := "That the Attorney General has determined" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.230», "c", some 2⟩, rules := [{ kind := .procedure, who := "employee or survivor", what := "show Secretary accepted positive Physicians Panel determination or found significant contrary evidence", quote := "Secretary of Energy has accepted a positive" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.230», "d/1", some 4⟩, rules := [{ kind := .procedure, who := "employee or survivor", what := "show status as civilian DOE contractor employee or covered uranium miner/mill/transport worker", refs := [⟨UsLaw.Cfr.T20.«s30.5», "x", some 49⟩, ⟨UsLaw.Cfr.T20.«s30.230», "d/1/i", some 5⟩, ⟨UsLaw.Cfr.T20.«s30.230», "d/1/ii", some 6⟩, ⟨UsLaw.Cfr.T20.«s30.230», "d/1/iii", some 7⟩], quote := "That the employee is a civilian DOE" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.230», "d/1/i", some 5⟩, rules := [{ kind := .procedure, who := "employee or survivor", what := "show diagnosis with an illness", quote := "Has been diagnosed with an illness" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.230», "d/1/ii", some 6⟩, rules := [{ kind := .procedure, who := "employee or survivor", what := "show toxic substance exposure at DOE or RECA facility was likely significant factor", quote := "at least as likely as not that exposure" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.230», "d/1/iii", some 7⟩, rules := [{ kind := .procedure, who := "employee or survivor", what := "show exposure to toxic substance was likely related to covered facility employment", quote := "exposure to such toxic substance was related" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.230», "d/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.230», "d/2/i", some 9⟩, rules := [{ kind := .procedure, who := "OWCP", what := "consider nature, frequency, and duration of exposure to alleged toxic substance", refs := [⟨UsLaw.Cfr.T20.«s30.230», "d/1/ii", some 6⟩], quote := "nature, frequency and duration of exposure" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.230», "d/2/ii", some 10⟩, rules := [{ kind := .procedure, who := "OWCP", what := "consider evidence of carcinogenic or pathogenic properties of alleged toxic substance", refs := [⟨UsLaw.Cfr.T20.«s30.230», "d/1/ii", some 6⟩], quote := "carcinogenic or pathogenic properties of the alleged" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.230», "d/2/iii", some 11⟩, rules := [{ kind := .procedure, who := "OWCP", what := "consider opinion of qualified physician with expertise in illness claimed", refs := [⟨UsLaw.Cfr.T20.«s30.230», "d/1/ii", some 6⟩], quote := "opinion of a qualified physician with expertise" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.230», "d/2/iv", some 12⟩, rules := [{ kind := .procedure, who := "OWCP", what := "consider any other evidence determined to have demonstrated relevance", refs := [⟨UsLaw.Cfr.T20.«s30.230», "d/1/ii", some 6⟩], quote := "Any other evidence that OWCP determines" }] }],
+    worded := [none, some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s30_231 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.231»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.231», "", none⟩, rules := [{ kind := .procedure, who := "employee or survivor", what := "prove facility employment and toxic substance exposure in course of employment", refs := [⟨UsLaw.Cfr.T20.«s30.230», "d", some 3⟩], quote := "must prove that the employee was employed" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.231», "a", some 0⟩, rules := [{ kind := .procedure, who := "claimant", what := "establish employment and dates by trustworthy records", refs := [⟨UsLaw.Cfr.T20.«s30.111», "", none⟩], quote := "Proof of employment may be established by" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.231», "b", some 1⟩, rules := [{ kind := .procedure, who := "claimant", what := "establish toxic exposure by document or information showing presence and contact", cond := ["proof of employment established"], refs := [⟨UsLaw.Cfr.T20.«s30.231», "b/1", some 2⟩, ⟨UsLaw.Cfr.T20.«s30.231», "b/2", some 3⟩, ⟨UsLaw.Cfr.T20.«s30.231», "b/3", some 4⟩], quote := "proof of exposure to a toxic substance" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.231», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "OWCP", what := "consider information from DOE, Former Worker Program, or DOE contractor/subcontractor", quote := "from DOE, a DOE-sponsored Former Worker" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.231», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "OWCP", what := "consider OWCP's Site Exposure Matrices", quote := "OWCP's Site Exposure Matrices" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.231», "b/3", some 4⟩, rules := [{ kind := .procedure, who := "OWCP", what := "consider reliable information from any other deemed entity", quote := "Any other entity deemed by OWCP" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s30_232 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.232»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.232», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.232», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "employee or survivor", what := "provide written medical diagnosis of covered illness and physician's causation reasoning", refs := [⟨UsLaw.Cfr.T20.«s30.5», "s", some 39⟩, ⟨UsLaw.Cfr.T20.«s30.230», "d", some 3⟩], quote := "Written medical evidence containing a physician's" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.232», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "employee or survivor", what := "provide other evidence deemed necessary by OWCP regarding toxic exposure illness", refs := [⟨UsLaw.Cfr.T20.«s30.230», "d", some 3⟩], quote := "Any other evidence OWCP may deem necessary" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.232», "b", some 3⟩, rules := [{ kind := .procedure, who := "claimant", what := "establish consequential injury, illness, impairment, or disease with fully rationalized medical report", refs := [⟨UsLaw.Cfr.T20.«s30.5», "s", some 39⟩], quote := "must be established with a fully rationalized" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s30_3 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.3», "", none⟩, rules := [{ kind := .purpose, who := "part 30", what := "governs administration of claims filed with OWCP", quote := "sets forth the regulations governing administration" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.3», "a", some 0⟩, rules := [{ kind := .purpose, who := "Subpart A", what := "contains general statutory and administrative framework for processing claims", quote := "general statutory and administrative framework for" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.3», "b", some 1⟩, rules := [{ kind := .purpose, who := "Subpart B", what := "contains rules for filing claims, evidence standards, forms, procedures", quote := "rules for filing claims for entitlement" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.3», "c", some 2⟩, rules := [{ kind := .purpose, who := "Subpart C", what := "contains eligibility criteria for occupational illnesses and covered illnesses", quote := "eligibility criteria for occupational illnesses and" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.3», "d", some 3⟩, rules := [{ kind := .purpose, who := "Subpart D", what := "contains rules governing adjudication, decisions, hearing, and reopening", quote := "rules governing the adjudication process leading" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.3», "e", some 4⟩, rules := [{ kind := .purpose, who := "Subpart E", what := "contains rules governing medical care, examinations, evaluations, treatment, billing", quote := "rules governing medical care, second opinion" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.3», "f", some 5⟩, rules := [{ kind := .purpose, who := "Subpart F", what := "contains rules relating to payment of monetary compensation", quote := "rules relating to the payment of" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.3», "g", some 6⟩, rules := [{ kind := .purpose, who := "Subpart G", what := "contains rules concerning representation, subrogation, tort suits, benefit coordination", quote := "rules concerning the representation of claimants" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.3», "h", some 7⟩, rules := [{ kind := .purpose, who := "Subpart H", what := "contains information and rules for medical providers and fee schedule", quote := "Information for medical providers. It includes" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.3», "i", some 8⟩, rules := [{ kind := .purpose, who := "Subpart I", what := "contains rules relating to adjudication of Part E wage-loss", quote := "rules relating to the adjudication of alleged periods of wage-loss" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.3», "j", some 9⟩, rules := [{ kind := .purpose, who := "Subpart J", what := "contains rules relating to adjudication of permanent impairment", quote := "rules relating to the adjudication of alleged permanent impairment" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
 
-noncomputable def c_s323_4 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s323.4»,
+noncomputable def c_s30_300 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.300»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s323.4», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s323.4», "a", some 0⟩, rules := [{ kind := .effect, who := "nongovernmental plan", what := "plan should contain title", quote := "The title of the plan (e.g.," }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s323.4», "b", some 1⟩, rules := [{ kind := .effect, who := "nongovernmental plan", what := "plan should contain statement of purpose supplementing RUIA benefits", quote := "A statement of purpose, such as" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s323.4», "c", some 2⟩, rules := [{ kind := .effect, who := "nongovernmental plan", what := "plan should specify covered class, craft, or group of employees", quote := "A statement as to which class" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s323.4», "d", some 3⟩, rules := [{ kind := .effect, who := "nongovernmental plan", what := "plan should state criteria governing covered employee's eligibility", quote := "The criteria governing a particular covered" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s323.4», "e", some 4⟩, rules := [{ kind := .effect, who := "nongovernmental plan", what := "plan should state supplemental benefit amounts, duration, computation, disqualifications", quote := "The dollar amount of supplemental benefits" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s323.4», "f", some 5⟩, rules := [{ kind := .effect, who := "nongovernmental plan", what := "plan should identify administrator and claims and appeals procedures", quote := "The identity of the plan administrator" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s323_5 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s323.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s323.5», "", none⟩, rules := [{ kind := .duty, who := "employer", what := "submit proposed plan or revision to Director of Unemployment and Sickness", quote := "An employer shall submit each proposed" },
-        { kind := .duty, who := "Director of Unemployment and Sickness Insurance", what := "determine whether plan or revision conforms to part and advise employer", quote := "The Director shall determine whether the" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s30.300», "", none⟩, rules := [{ kind := .procedure, who := "OWCP district offices", what := "issue recommended decisions on entitlement claims under Part B or Part E", quote := "OWCP district offices will issue recommended" }] }],
     worded := [none] }
 
-noncomputable def c_s323_6 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s323.6»,
+noncomputable def c_s30_301 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.301»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s323.6», "", none⟩, rules := [{ kind := .effect, who := "benefit payments", what := "approved plan benefits are not compensation or subject to contribution", quote := "Benefit payments under nongovernmental plans approved" }] }],
-    worded := [none] }
-
-noncomputable def c_s323_7 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s323.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s323.7», "a", some 0⟩, rules := [{ kind := .exemption, who := "approved plan", what := "part does not apply to plans approved prior to effective date", exc := ["proposed revision to such plan"], quote := "This part shall not apply to" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s323.7», "b", some 1⟩, rules := [{ kind := .effect, who := "existing unapproved plan", what := "plan in effect without approval is considered a proposed plan", refs := [⟨UsLaw.Cfr.T20.«s323.5», "", none⟩], quote := "Any plan in effect on the" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s325_1 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s325.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s325.1», "a", some 0⟩, rules := [{ kind := .definition, who := "day of unemployment", what := "calendar day employee is unemployed, ready to work, registered, unpaid", quote := "A “day of unemployment” is a" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s325.1», "b", some 1⟩, rules := [{ kind := .definition, who := "registration period", what := "period of 14 consecutive days beginning with first registered day", refs := [⟨UsLaw.Cfr.T20.«s325.1», "b/1", some 2⟩, ⟨UsLaw.Cfr.T20.«s325.1», "b/2", some 3⟩], quote := "a “registration period” means a period" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s325.1», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s325.1», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s325.1», "c", some 4⟩, rules := [{ kind := .right, who := "qualified employee", what := "benefits for days over seven in initial, over four subsequently", refs := [⟨UsLaw.Cfr.T20.«s325.1», "d", some 5⟩], quote := "Benefits are payable to any qualified" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s325.1», "d", some 5⟩, rules := [{ kind := .effect, who := "qualified employee", what := "strike work stoppage denies first 14 days, pays excess over four", quote := "no benefits are payable for his" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s325.1», "e", some 6⟩, rules := [{ kind := .definition, who := "period of continuing unemployment", what := "single or series of periods with over four unemployment days", quote := "A “period of continuing unemployment” means" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s325.1», "f", some 7⟩, rules := [{ kind := .other, who := "employee", what := "computation of compensable days illustrated by three examples", refs := [⟨UsLaw.Cfr.T20.«s325.1», "c", some 4⟩, ⟨UsLaw.Cfr.T20.«s325.1», "d", some 5⟩], quote := "Computation of compensable days—(1) Example 1." }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s325.1», "g/1", some 9⟩, rules := [{ kind := .prohibition, who := "qualified employee", what := "no benefits payable if registration period remuneration exceeds monthly compensation base", quote := "No benefits are payable to any" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s325.1», "g/2", some 10⟩, rules := [{ kind := .effect, who := "noncompensable days", what := "noncompensable days count toward waiting period and period of continuing unemployment", refs := [⟨UsLaw.Cfr.T20.«s325.1», "g/1", some 9⟩, ⟨UsLaw.Cfr.T20.«s325.1», "c", some 4⟩], quote := "Days of unemployment which are not" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s325.1», "h", some 11⟩, rules := [{ kind := .right, who := "employee", what := "claim benefits while pursuing claim for time lost or remuneration", quote := "An employee may claim unemployment benefits" },
-        { kind := .power, who := "Board", what := "recover unemployment benefits paid for days awarded pay for time lost", quote := "the Board will recover the amount" },
-        { kind := .duty, who := "employee", what := "notify Board of filing or intent to file time lost claim", quote := "It is the employee's responsibility" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11] }
-
-noncomputable def c_s325_2 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s325.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s325.2», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s325.2», "a/1", some 1⟩, rules := [{ kind := .duty, who := "employee", what := "apply for unemployment benefits and employment service under § 325.3", refs := [⟨UsLaw.Cfr.T20.«s325.3», "", none⟩], quote := "Apply for unemployment benefits and employment" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s325.2», "a/2", some 2⟩, rules := [{ kind := .duty, who := "employee", what := "file claim in accordance with § 325.4", refs := [⟨UsLaw.Cfr.T20.«s325.4», "", none⟩], quote := "File a claim in accordance with" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s325.2», "a/3", some 3⟩, rules := [{ kind := .duty, who := "employee", what := "provide other information Board needs to adjudicate unemployment benefits right", quote := "Provide any other information that the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s325.2», "b", some 4⟩, rules := [{ kind := .prohibition, who := "Board", what := "pay unemployment benefits or allow waiting period credit without registration", refs := [⟨UsLaw.Cfr.T20.«s325.2», "a", some 0⟩], quote := "No unemployment benefits shall be paid" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s325.2», "c", some 5⟩, rules := [{ kind := .permission, who := "employee", what := "claim benefits for any calendar day unemployed and believed eligible", quote := "When registering for unemployment benefits, an" },
-        { kind := .prohibition, who := "employee", what := "begin registration period on day with respect to received remuneration", quote := "However, a registration period may not" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s325_3 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s325.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s325.3», "a", some 0⟩, rules := [{ kind := .duty, who := "unemployed employee", what := "apply for benefits on form prescribed by Board", quote := "shall apply for such benefits" },
-        { kind := .effect, who := "application form", what := "constitutes application for employment service", quote := "also constitute an application for employment" },
-        { kind := .duty, who := "unemployed employee", what := "file application at beginning of each period", exc := ["/us/cfr/t20/s325.3/a/1", "/us/cfr/t20/s325.3/a/2"], quote := "An application will be required" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s325.3», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "employee", what := "need not file new application in same year", refs := [⟨UsLaw.Cfr.T20.«s325.3», "a", some 0⟩], quote := "filed an application for an initial" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s325.3», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "employee", what := "need not file application when period continued", refs := [⟨UsLaw.Cfr.T20.«s325.3», "a", some 0⟩], quote := "continued into the next ensuing benefit" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s325.3», "b", some 3⟩, rules := [{ kind := .purpose, who := "Board", what := "three purposes of application document stated", quote := "serves three purposes" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s325.3», "c", some 4⟩, rules := [{ kind := .permission, who := "employee", what := "deliver or mail application to any Board office", quote := "may deliver or mail his or" },
-        { kind := .duty, who := "employee", what := "ensure application received within 30 calendar days", quote := "must be received at a Board" },
-        { kind := .prohibition, who := "Board", what := "not pay unemployment benefits for days before receipt", quote := "may not be paid unemployment benefits" },
-        { kind := .exemption, who := "employee", what := "need not file new application upon return to work", refs := [⟨UsLaw.Cfr.T20.«s325.4», "", none⟩], quote := "not required to file a new" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s325.3», "d", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s325.3», "d/1", some 6⟩, rules := [{ kind := .effect, who := "Board", what := "treat application as timely filed on reasonable effort", cond := ["/us/cfr/t20/s325.3/d/2"], refs := [⟨UsLaw.Cfr.T20.«s325.3», "c", some 4⟩], quote := "made a reasonable effort to file" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s325.3», "d/2", some 7⟩, rules := [{ kind := .effect, who := "Board", what := "treat application as timely filed within one year", cond := ["/us/cfr/t20/s325.3/d/1"], refs := [⟨UsLaw.Cfr.T20.«s325.3», "c", some 4⟩], quote := "files an application within one year" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s325_4 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s325.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s325.4», "a", some 0⟩, rules := [{ kind := .duty, who := "unemployed employee", what := "claim day of unemployment by registering on form", refs := [⟨UsLaw.Cfr.T20.«s325.3», "", none⟩], quote := "shall claim a day as a" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s325.4», "b", some 1⟩, rules := [{ kind := .effect, who := "claim for unemployment benefits", what := "covers 14 consecutive calendar days as registration period", quote := "cover a period of 14 consecutive" },
-        { kind := .duty, who := "employee", what := "provide information and file claim under paragraph (c)", refs := [⟨UsLaw.Cfr.T20.«s325.4», "c", some 2⟩], quote := "shall provide the information called for" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s325.4», "c", some 2⟩, rules := [{ kind := .duty, who := "employee", what := "file claim within 15 calendar days of specified dates", refs := [⟨UsLaw.Cfr.T20.«s325.3», "d", some 5⟩, ⟨UsLaw.Cfr.T20.«s325.4», "b", some 1⟩], quote := "shall be filed at any Board" },
-        { kind := .effect, who := "untimeliness", what := "days in untimely claim not considered days of unemployment", quote := "None of the days included in" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s325.4», "d", some 3⟩, rules := [{ kind := .permission, who := "employee", what := "initiate subsequent claim by requesting claim form", cond := ["employee complied with application requirement"], when := "within 30 days of first day", refs := [⟨UsLaw.Cfr.T20.«s325.3», "", none⟩, ⟨UsLaw.Cfr.T20.«s325.3», "d", some 5⟩], quote := "may initiate a claim for benefits" },
-        { kind := .duty, who := "district office", what := "provide claim form showing registration period dates", refs := [⟨UsLaw.Cfr.T20.«s325.3», "d", some 5⟩], quote := "district office shall provide the employee" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s325.4», "e", some 4⟩, rules := [{ kind := .right, who := "employee", what := "file claims within 30 days of notice of reversal", cond := ["initial denial reversed on review"], quote := "employee shall have 30 days from" },
-        { kind := .duty, who := "reviewing official", what := "notify employee of 30-day time limit", quote := "reviewing official, as appropriate, shall notify" },
-        { kind := .permission, who := "employee", what := "continue claiming additional days believed eligible", quote := "may continue to claim any additional" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s325.4», "f", some 5⟩, rules := [{ kind := .duty, who := "employee", what := "file claim for non-compensable waiting period", exc := ["Director waives requirement"], refs := [⟨UsLaw.Cfr.T20.«s325.1», "d", some 5⟩], quote := "includes a requirement to file a" },
-        { kind := .power, who := "Director of Unemployment and Sickness Insurance", what := "waive claim requirement for labor dispute unemployment", quote := "may waive such requirement in connection" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s325.4», "g", some 6⟩, rules := [{ kind := .permission, who := "employee", what := "withdraw claim by written statement and repaying benefits", exc := ["claim was intentionally false or fraudulent"], quote := "may withdraw his or her claim" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s30.301», "a", some 0⟩, rules := [{ kind := .power, who := "OWCP district office or FAB reviewer", what := "issue subpoenas on own initiative for witnesses and documents under Part B", quote := "may, at their own initiative, issue" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.301», "b", some 1⟩, rules := [{ kind := .right, who := "claimant", what := "request subpoena under Part B only from FAB reviewer", refs := [⟨UsLaw.Cfr.T20.«s30.301», "b/1", some 2⟩, ⟨UsLaw.Cfr.T20.«s30.301», "b/2", some 3⟩, ⟨UsLaw.Cfr.T20.«s30.301», "b/3", some 4⟩], quote := "may only be made to a FAB" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.301», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "requestor", what := "submit subpoena request in writing no later than 30 days after hearing request", when := "within 30 days after original hearing request", quote := "no later than 30 days" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.301», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "requestor", what := "explain why testimony or evidence is directly relevant and material", quote := "directly relevant and material to the issues" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.301», "b/3", some 4⟩, rules := [{ kind := .procedure, who := "requestor", what := "establish subpoena is best method because no other means available", quote := "subpoena is the best method or opportunity" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.301», "c", some 5⟩, rules := [{ kind := .prohibition, who := "OWCP or FAB reviewer", what := "issue subpoena for OWCP/NIOSH official-capacity decisionmakers or for written-record hearing witnesses", quote := "No subpoena will be issued for attendance" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.301», "d", some 6⟩, rules := [{ kind := .procedure, who := "FAB reviewer", what := "issue subpoena under own name for service in person or certified mail", quote := "FAB reviewer will issue the subpoena under" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s325_5 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s325.5»,
+noncomputable def c_s30_302 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.302»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s325.5», "", none⟩, rules := [{ kind := .permission, who := "beneficiary under section 2(g) of the Act", what := "file required forms on behalf of deceased employee", when := "within time prescribed in § 325.3", refs := [⟨UsLaw.Cfr.T20.«s325.3», "", none⟩], quote := "form or forms may be filed" },
-        { kind := .definition, who := "employee", what := "includes individual filing on behalf of deceased employee", quote := "word “employee”, as used in this" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s30.302», "a", some 0⟩, rules := [{ kind := .right, who := "non-federal witness", what := "receive District Court witness fees and mileage, subject to local customary expert fee limit", quote := "shall be paid the same fees and" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.302», "b", some 1⟩, rules := [{ kind := .duty, who := "OWCP or claimant", what := "pay witness fees and mileage based on who requested witness or evidence", quote := "OWCP shall pay the fees and mileage" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s30_303 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.303»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.303», "", none⟩, rules := [{ kind := .duty, who := "DOE or contractor", what := "provide requested information or documents in connection with Part E claim", quote := "must provide to OWCP information or documents" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.303», "a", some 0⟩, rules := [{ kind := .duty, who := "requested party", what := "respond to OWCP request within 90 days with documents or sworn statement", when := "within 90 days of request", refs := [⟨UsLaw.Cfr.T20.«s30.303», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s30.303», "a/2", some 2⟩], quote := "must respond to OWCP within 90" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.303», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.303», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.303», "b", some 3⟩, rules := [{ kind := .duty, who := "DOE or DOE contractor", what := "query third parties under its control to acquire requested information or documents", quote := "must query third parties under its control" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.303», "c", some 4⟩, rules := [{ kind := .duty, who := "DOE or DOE contractor", what := "preserve organization and provide description and indexing considered appropriate by OWCP", quote := "must preserve the current organization of the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.303», "d", some 5⟩, rules := [{ kind := .effect, who := "OWCP information request", what := "includes data developed, acquired, or maintained by DOE or DOE contractor", quote := "Information or document requests may include, but" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s30_305 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.305»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.305», "a", some 0⟩, rules := [{ kind := .procedure, who := "OWCP", what := "consider claim, factual and medical evidence, NIOSH dose reconstruction, DOE report, and investigation", quote := "In reaching a recommended decision with respect" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.305», "b", some 1⟩, rules := [{ kind := .duty, who := "OWCP claims staff", what := "apply law, regulations, and procedures when evaluating medical evidence and facts", quote := "OWCP claims staff applies the law" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s30_306 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.306»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.306», "", none⟩, rules := [{ kind := .duty, who := "OWCP district office", what := "include findings of fact, conclusions of law, recommendation, and FAB notice", quote := "recommended decision shall include a discussion of" }] }],
     worded := [none] }
 
-noncomputable def c_s325_6 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s325.6»,
+noncomputable def c_s30_307 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.307»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s325.6», "", none⟩, rules := [{ kind := .duty, who := "Board", what := "include pre-payment and post-payment verification procedures", quote := "will include both pre-payment and post-payment" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s325.6», "a", some 0⟩, rules := [{ kind := .procedure, who := "Board", what := "conduct pre-payment contacts with railroad employers", quote := "Pre-payment contacts with railroad employers" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s325.6», "b", some 1⟩, rules := [{ kind := .procedure, who := "Board", what := "conduct computer matching programs with state agencies", quote := "Computer matching programs with state agencies" }] }],
-    worded := [none, some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T20.«s30.307», "a", some 0⟩, rules := [{ kind := .procedure, who := "OWCP", what := "determine entitlement of multiple survivor claimants for same employee in same recommended decision", exc := ["b"], quote := "entitlement of all of those individuals shall" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.307», "b", some 1⟩, rules := [{ kind := .exemption, who := "OWCP", what := "omit earlier claimants from recommended decision if recommending denial of subsequent survivor claim", cond := ["subsequent survivor claim recommended denied"], refs := [⟨UsLaw.Cfr.T20.«s30.307», "a", some 0⟩], quote := "will not address the entitlement of the" }] }],
+    worded := [some 0, some 1] }
 
-noncomputable def c_s327_1 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s327.1»,
+noncomputable def c_s30_308 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.308»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s327.1», "", none⟩, rules := [{ kind := .purpose, who := "Railroad Unemployment Insurance Act", what := "payment of unemployment benefits conditional on work availability", quote := "provides for the payment of unemployment" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s30.308», "a", some 0⟩, rules := [{ kind := .duty, who := "OWCP", what := "mail copy of recommended decision to claimant's last address and representative", quote := "copy of the recommended decision will be" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.308», "b", some 1⟩, rules := [{ kind := .duty, who := "OWCP district office", what := "forward record and any post-issuance new evidence to FAB", quote := "will forward the record of such claim" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s30_310 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.310»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.310», "a", some 0⟩, rules := [{ kind := .duty, who := "claimant", what := "state in writing within 60 days any objections and whether hearing desired", when := "within 60 days from recommended decision date", quote := "Within 60 days from the date" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.310», "b", some 1⟩, rules := [{ kind := .effect, who := "written statement", what := "considered filed on earliest determinable date of mailing or actual receipt", refs := [⟨UsLaw.Cfr.T20.«s30.310», "a", some 0⟩], quote := "considered to be “filed” on the" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s30_311 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.311»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.311», "a", some 0⟩, rules := [{ kind := .power, who := "FAB", what := "issue final decision accepting district office recommendation", cond := ["claimant files no timely objection or hearing request"], refs := [⟨UsLaw.Cfr.T20.«s30.310», "", none⟩, ⟨UsLaw.Cfr.T20.«s30.316», "", none⟩], quote := "FAB may issue a final decision accepting" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.311», "b", some 1⟩, rules := [{ kind := .power, who := "FAB", what := "issue final decision upon receiving written notice waiving objection to recommended decision", quote := "FAB may issue a final decision at" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s30_312 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.312»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.312», "", none⟩, rules := [{ kind := .duty, who := "FAB", what := "review written record if claimant objects within deadline without requesting hearing", refs := [⟨UsLaw.Cfr.T20.«s30.310», "", none⟩, ⟨UsLaw.Cfr.T20.«s30.316», "", none⟩], quote := "FAB will consider any objections by means" }] }],
     worded := [none] }
 
-noncomputable def c_s327_10 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s327.10»,
+noncomputable def c_s30_313 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.313»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s327.10», "a", some 0⟩, rules := [{ kind := .effect, who := "claimant", what := "initially considered available for work absent contrary evidence", quote := "initially be considered available for work" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s327.10», "b", some 1⟩, rules := [{ kind := .duty, who := "claimant", what := "submit evidence of availability upon contrary information", quote := "required to submit evidence of his" },
-        { kind := .prohibition, who := "Board", what := "not pay benefits without sufficient evidence of availability", quote := "no benefits shall thereafter be paid" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s327.10», "c", some 2⟩, rules := [{ kind := .effect, who := "employee retiring voluntarily", what := "presumed not eligible for unemployment benefits", quote := "presumed not to be eligible for" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s327.10», "d/1", some 4⟩, rules := [{ kind := .effect, who := "claimant continuously employed full-time equivalent", what := "not considered available for work on non-work days", quote := "not be considered available for work" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s327.10», "d/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s327.10», "e/1", some 7⟩, rules := [{ kind := .effect, who := "claimant voluntarily leaving work for school", what := "presumed not available for work", quote := "presumed not to be available for" },
-        { kind := .right, who := "claimant attending school", what := "opportunity to establish readiness and willingness to work", quote := "given an opportunity to establish that" },
-        { kind := .effect, who := "claimant in vocational training", what := "considered available for work under specified conditions", quote := "considered available for work if his" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s327.10», "e/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s327.10», "f/1", some 10⟩, rules := [{ kind := .effect, who := "train and engine service employee", what := "not available when voluntarily laying off for mileage", quote := "not be considered available for work" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s327.10», "f/2", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s327.10», "g", some 12⟩, rules := [{ kind := .effect, who := "confined claimant", what := "not considered available for work", exc := ["released on bail, probation, or parole"], quote := "not be considered available for work" },
-        { kind := .effect, who := "furloughed prisoner", what := "not available for work on temporary leave days", quote := "not be considered available for work on those" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s327.10», "h", some 13⟩, rules := [{ kind := .effect, who := "pool service employee", what := "not ready to work on missed turn day", refs := [⟨UsLaw.Cfr.T20.«s327.5», "c", some 8⟩], quote := "not be considered as ready to" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 7, some 8, some 10, some 11, some 12, some 13] }
+      { loc := ⟨UsLaw.Cfr.T20.«s30.313», "a", some 0⟩, rules := [{ kind := .procedure, who := "FAB reviewer", what := "consider written record, additional evidence/argument from claimant, and conduct necessary investigation", quote := "FAB reviewer will consider the written record" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.313», "b", some 1⟩, rules := [{ kind := .procedure, who := "claimant", what := "submit all evidence and argument with objection statement or by specified date", quote := "claimant should submit, with his or" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.313», "c", some 2⟩, rules := [{ kind := .effect, who := "unpresented objection", what := "deemed waived for all purposes", quote := "deemed waived for all purposes" }] }],
+    worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s327_15 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s327.15»,
+noncomputable def c_s30_314 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.314»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s327.15», "a", some 0⟩, rules := [{ kind := .duty, who := "claimant", what := "show reasonable efforts to obtain work when required", exc := ["good prospects or efforts fruitless"], refs := [⟨UsLaw.Cfr.T20.«s325.3», "", none⟩], quote := "required at any time to show" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s327.15», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Board", what := "not pay benefits on failure to show reasonable efforts", refs := [⟨UsLaw.Cfr.T20.«s327.15», "a", some 0⟩], quote := "no benefits shall be paid with" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s327.15», "c", some 2⟩, rules := [{ kind := .definition, who := "reasonable efforts", what := "claimant takes steps toward obtaining work appropriate to circumstances", refs := [⟨UsLaw.Cfr.T20.«s327.15», "c/1", some 3⟩, ⟨UsLaw.Cfr.T20.«s327.15», "c/2", some 4⟩, ⟨UsLaw.Cfr.T20.«s327.15», "c/3", some 5⟩, ⟨UsLaw.Cfr.T20.«s327.15», "c/4", some 6⟩, ⟨UsLaw.Cfr.T20.«s327.15», "c/5", some 7⟩, ⟨UsLaw.Cfr.T20.«s327.15», "c/6", some 8⟩], quote := "making reasonable efforts to obtain work" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s327.15», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s327.15», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s327.15», "c/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s327.15», "c/4", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s327.15», "c/5", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s327.15», "c/6", some 8⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s30.314», "a", some 0⟩, rules := [{ kind := .power, who := "FAB reviewer", what := "set time, place, allotment, and electronic format of hearing", refs := [⟨UsLaw.Cfr.T20.«s30.314», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s30.314», "a/2", some 2⟩], quote := "retains complete discretion to set the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.314», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "claimant", what := "travel roundtrip up to 200 miles to attend hearing if required", quote := "claimant may be required to travel a" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.314», "a/2", some 2⟩, rules := [{ kind := .duty, who := "OWCP", what := "reimburse reasonable and necessary travel expenses exceeding 200 miles roundtrip", cond := ["written reimbursement request with documentation submitted"], quote := "OWCP will reimburse the claimant for reasonable" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.314», "b", some 3⟩, rules := [{ kind := .duty, who := "FAB reviewer", what := "mail hearing notice at least 30 days before scheduled hearing date", exc := ["claimant or representative waives 30-day notice in writing"], when := "at least 30 days before hearing", refs := [⟨UsLaw.Cfr.T20.«s30.316», "", none⟩], quote := "mail a notice of the time and" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.314», "c", some 4⟩, rules := [{ kind := .procedure, who := "FAB reviewer", what := "conduct informal hearing not bound by formal rules of evidence or procedure", quote := "hearing is an informal process, and the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.314», "d", some 5⟩, rules := [{ kind := .procedure, who := "FAB reviewer", what := "record and transcribe testimony and ensure oral testimony is under oath", quote := "Testimony at hearings is recorded, then transcribed" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.314», "e", some 6⟩, rules := [{ kind := .right, who := "claimant", what := "receive hearing transcript and submit comments within 20 days of sending", when := "within 20 days from date sent", quote := "has 20 days from the date" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.314», "f", some 7⟩, rules := [{ kind := .right, who := "claimant", what := "submit additional evidence or argument within 30 days after hearing", exc := ["reviewer grants single extension"], when := "within 30 days after hearing", quote := "will have 30 days after the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.314», "g", some 8⟩, rules := [{ kind := .power, who := "FAB reviewer", what := "determine conduct of hearing and terminate it for misbehavior or complete evidence", quote := "reviewer determines the conduct of the hearing" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
-noncomputable def c_s327_5 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s327.5»,
+noncomputable def c_s30_315 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.315»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s327.5», "a", some 0⟩, rules := [{ kind := .definition, who := "available for work", what := "claimant is willing and ready to work", quote := "available for work if he is" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s327.5», "b", some 1⟩, rules := [{ kind := .definition, who := "willing to work", what := "willing to accept and perform reasonably appropriate work", refs := [⟨UsLaw.Cfr.T20.«s327.5», "b/1", some 2⟩, ⟨UsLaw.Cfr.T20.«s327.5», "b/2", some 3⟩, ⟨UsLaw.Cfr.T20.«s327.5», "b/3", some 4⟩, ⟨UsLaw.Cfr.T20.«s327.5», "b/4", some 5⟩, ⟨UsLaw.Cfr.T20.«s327.5», "b/5", some 6⟩, ⟨UsLaw.Cfr.T20.«s327.5», "b/6", some 7⟩], quote := "willing to accept and perform for" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s327.5», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s327.5», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s327.5», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s327.5», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s327.5», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s327.5», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s327.5», "c", some 8⟩, rules := [{ kind := .definition, who := "ready to work", what := "claimant can receive notice and be prepared with equipment", refs := [⟨UsLaw.Cfr.T20.«s327.5», "c/1", some 9⟩, ⟨UsLaw.Cfr.T20.«s327.5», "c/2", some 10⟩], quote := "ready to work if he" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s327.5», "c/1", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s327.5», "c/2", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s327.5», "d", some 11⟩, rules := [{ kind := .effect, who := "claimant", what := "deemed available for work during public health order", when := "March 1, 2020 until December 31, 2020", quote := "deemed to be available for work" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+      { loc := ⟨UsLaw.Cfr.T20.«s30.315», "a", some 0⟩, rules := [{ kind := .procedure, who := "FAB", what := "schedule hearing at discretion and deny postponement except under paragraph (b)", refs := [⟨UsLaw.Cfr.T20.«s30.315», "b", some 1⟩], quote := "once the hearing has been scheduled and" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.315», "b", some 1⟩, rules := [{ kind := .power, who := "FAB", what := "grant postponement for medical reason or death/illness of immediate family", cond := ["claimant gives 24 hours notice and reasonable explanation"], quote := "postponement may be granted in the discretion" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.315», "c", some 2⟩, rules := [{ kind := .right, who := "claimant", what := "change request to review of written record by written request to FAB", quote := "claimant can request a change to a" }] }],
+    worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s330_1 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s330.1»,
+noncomputable def c_s30_316 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.316»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s330.1», "", none⟩, rules := [{ kind := .purpose, who := "Railroad Unemployment Insurance Act", what := "daily benefits payable to qualified employees subject to daily maximum", quote := "provides for the payment of benefits" },
-        { kind := .definition, who := "daily benefit rate", what := "amount of benefits receivable for each compensable day", quote := "“daily benefit rate” for an employee" }] }],
-    worded := [none] }
-
-noncomputable def c_s330_2 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s330.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s330.2», "a", some 0⟩, rules := [{ kind := .effect, who := "daily benefit rate", what := "0.60 * daily_rate_of_compensation", amt := "min $12.70 per day, max <= /us/cfr/t20/s330.2/b", refs := [⟨UsLaw.Cfr.T20.«s330.2», "b", some 1⟩], quote := "equal to 60 percent of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s330.2», "b", some 1⟩, rules := [{ kind := .effect, who := "maximum daily benefit rate", what := "0.05 * monthly_compensation_base rounded down to nearest $1.00", quote := "product of the monthly compensation base" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s330.2», "c", some 2⟩, rules := [{ kind := .effect, who := "rate increase", what := "applies to registration periods beginning after June 30", refs := [⟨UsLaw.Cfr.T20.«s330.2», "b", some 1⟩], quote := "will apply to days of unemployment" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s330.2», "d", some 3⟩, rules := [{ kind := .duty, who := "Board", what := "publish notice in Federal Register by June 1", when := "annually", refs := [⟨UsLaw.Cfr.T20.«s330.2», "b", some 1⟩], quote := "publish a notice in the Federal" },
-        { kind := .duty, who := "Board", what := "notify each employer of maximum daily benefit rate", refs := [⟨UsLaw.Cfr.T20.«s330.2», "b", some 1⟩], quote := "notify each employer of the maximum" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s330.2», "e", some 4⟩, rules := [{ kind := .procedure, who := "Board", what := "rely on employee and last employer base year information", quote := "rely on information furnished by the" },
-        { kind := .effect, who := "non-covered earnings", what := "excluded in computing daily benefit rate", quote := "not considered in computing his or" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s30.316», "a", some 0⟩, rules := [{ kind := .power, who := "FAB", what := "issue final decision accepting recommended decision if no timely objection or waiver", refs := [⟨UsLaw.Cfr.T20.«s30.310», "", none⟩, ⟨UsLaw.Cfr.T20.«s30.311», "", none⟩, ⟨UsLaw.Cfr.T20.«s30.312», "", none⟩, ⟨UsLaw.Cfr.T20.«s30.314», "b", some 3⟩], quote := "FAB may issue a final decision accepting" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.316», "b", some 1⟩, rules := [{ kind := .duty, who := "FAB reviewer", what := "issue final decision after hearing or record review following claimant's objection", quote := "FAB reviewer will issue a final decision" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.316», "c", some 2⟩, rules := [{ kind := .effect, who := "recommended decision", what := "considered final FAB decision after one year pending hearing, review, or reopen", when := "on one-year anniversary of triggering date", refs := [⟨UsLaw.Cfr.T20.«s30.310», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s30.311», "", none⟩, ⟨UsLaw.Cfr.T20.«s30.320», "a", some 0⟩], quote := "considered a final decision of the FAB" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.316», "d", some 3⟩, rules := [{ kind := .effect, who := "FAB decision", what := "final upon issuance date unless timely request for reconsideration is filed", refs := [⟨UsLaw.Cfr.T20.«s30.319», "", none⟩, ⟨UsLaw.Cfr.T20.«s30.316», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s30.316», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s30.316», "c", some 2⟩], quote := "final upon the date of issuance of" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.316», "e", some 4⟩, rules := [{ kind := .duty, who := "FAB", what := "mail copy of final decision to claimant's last address and representative", quote := "copy of the final decision of the" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s330_3 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s330.3»,
+noncomputable def c_s30_317 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.317»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s330.3», "a", some 0⟩, rules := [{ kind := .definition, who := "daily rate of compensation", what := "straight-time pay rate including cost-of-living allowance", refs := [⟨UsLaw.Cfr.T20.«s330.4», "", none⟩, ⟨UsLaw.Cfr.T20.«s330.5», "", none⟩], quote := "straight-time rate of pay, including" },
-        { kind := .duty, who := "Board", what := "convert reported non-daily rate to daily rate", quote := "Board will convert it to a" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s330.3», "b", some 1⟩, rules := [{ kind := .effect, who := "daily rate of compensation", what := "hourly_rate * hours_in_working_day", quote := "multiplying such hourly rate by the" },
-        { kind := .effect, who := "daily rate of compensation", what := "weekly_or_monthly_rate / working_days_in_week_or_month", quote := "dividing such rate by the number" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s330.3», "c", some 2⟩, rules := [{ kind := .effect, who := "daily rate of compensation", what := "rate of pay for miles in basic day plus allowances", quote := "rate of pay for the number" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s330.3», "d", some 3⟩, rules := [{ kind := .effect, who := "daily rate of compensation", what := "average full-time earnings per day during last two pay periods", quote := "computing the employee's average earnings per" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s330.3», "e", some 4⟩, rules := [{ kind := .effect, who := "daily rate of commissions", what := "average net commissions per day in last two pay periods", quote := "computing the employee's average net commissions" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s330.3», "f", some 5⟩, rules := [{ kind := .effect, who := "employee in international service", what := "daily rate computed as if all service rendered in US", quote := "determined in the same manner as" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s330_4 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s330.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s330.4», "", none⟩, rules := [{ kind := .definition, who := "last railroad employment in the applicable base year", what := "employee's last service performed as an employee", refs := [⟨UsLaw.Cfr.T20.«s330.2», "a", some 0⟩], quote := "" },
-        { kind := .effect, who := "qualifying compensation employment", what := "deemed last railroad employment in base year", cond := ["no service performed in base year", "qualifying compensation received"], quote := "" },
-        { kind := .effect, who := "qualifying compensation daily rate", what := "deemed employee's daily rate of compensation", cond := ["no service performed in base year", "qualifying compensation received"], quote := "" },
-        { kind := .duty, who := "Board", what := "disregard casual or temporary work daily rate", cond := ["last employment casual or temporary during furlough", "produces lower daily benefit rate"], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s30.317», "", none⟩, rules := [{ kind := .power, who := "FAB", what := "request additional evidence or argument or return claim", when := "before issuance of final decision", refs := [⟨UsLaw.Cfr.T20.«s30.317», "", none⟩], quote := "the FAB may request that the claimant" }] }],
     worded := [none] }
 
-noncomputable def c_s330_5 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s330.5»,
+noncomputable def c_s30_318 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.318»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s330.5», "a", some 0⟩, rules := [{ kind := .duty, who := "employer", what := "furnish daily rate of compensation information", quote := "" },
-        { kind := .permission, who := "employer", what := "report daily rate of compensation as $99.99", cond := ["last daily rate is $99.99 or more"], amt := "$99.99", quote := "" },
-        { kind := .effect, who := "employer-reported daily rate", what := "used to compute qualified employee daily benefit rate", exc := ["evidence to contrary", "challenge by employee"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s330.5», "b", some 1⟩, rules := [{ kind := .duty, who := "Board", what := "afford employee opportunity to establish daily rate", cond := ["employer failed to report", "employee challenges reported rate"], quote := "" },
-        { kind := .effect, who := "employee-reported daily rate", what := "used provisionally to compute daily benefit rate", exc := ["deemed unreasonable"], refs := [⟨UsLaw.Cfr.T20.«s330.5», "c", some 2⟩], quote := "" },
-        { kind := .duty, who := "Board", what := "disregard employee report and verify last pay rate", cond := ["employee report deemed unreasonable", "no employer report provided"], refs := [⟨UsLaw.Cfr.T20.«s330.5», "c", some 2⟩], quote := "" },
-        { kind := .effect, who := "daily benefit rate", what := "set at $12.70 pending verification receipt", when := "pending receipt of verification", amt := "$12.70", quote := "" },
-        { kind := .duty, who := "Board", what := "redetermine daily benefit rate and apply redetermined rate", when := "unverified pay rate verified or corrected", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s330.5», "c", some 2⟩, rules := [{ kind := .duty, who := "Board", what := "request base year employer verify rate within 30 days", when := "employee establishes rate under paragraph b", refs := [⟨UsLaw.Cfr.T20.«s330.5», "b", some 1⟩], quote := "" },
-        { kind := .effect, who := "daily rate of compensation", what := "based on other reasonable evidence gathered by Board", cond := ["verification not received within 30 days", "evidence reasonable in light of reported rates"], quote := "" },
-        { kind := .prohibition, who := "Board", what := "establish daily benefit rate exceeding maximum daily rate", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s330.5», "d", some 3⟩, rules := [{ kind := .right, who := "employee", what := "contest daily benefit rate computation", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s332_1 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s332.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s332.1», "", none⟩, rules := [{ kind := .definition, who := "day of unemployment", what := "calendar day able and available without remuneration", quote := "" },
-        { kind := .definition, who := "day of sickness", what := "calendar day unable to work without remuneration", quote := "" },
-        { kind := .exemption, who := "day of unemployment or day of sickness", what := "day lacking remuneration solely from restriction or standby", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s332_2 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s332.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s332.2», "a", some 0⟩, rules := [{ kind := .effect, who := "lack of remuneration", what := "presumed not due solely to restriction", cond := ["employee in other than listed services"], scope := "other service claims", quote := "" },
-        { kind := .effect, who := "lack of remuneration", what := "presumed not due solely to standby or layover", cond := ["employee in other than listed services"], scope := "other service claims", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s332.2», "b", some 1⟩, rules := [{ kind := .exemption, who := "employee", what := "not considered to lack remuneration solely from restrictions", cond := ["held not able to work from injury illness or disease"], scope := "sickness claims", refs := [⟨UsLaw.Cfr.T20.«s332.1», "", none⟩], quote := "" },
-        { kind := .exemption, who := "female employee", what := "not considered to lack remuneration solely from restrictions", cond := ["unable to work due to pregnancy or childbirth"], scope := "sickness claims", refs := [⟨UsLaw.Cfr.T20.«s332.1», "", none⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s30.318», "a", some 0⟩, rules := [{ kind := .power, who := "FAB reviewer", what := "consult with NIOSH regarding radiation dose objection", refs := [⟨UsLaw.Cfr.T20.«s30.317», "", none⟩], quote := "the FAB reviewer has the discretion to consult" },
+        { kind := .duty, who := "FAB", what := "adhere to HHS dose reconstruction regulation", quote := "regulation, which provides guidance for the technical methods developed and used by NIOSH to provide a reasonable estimate of the radiation dose received by an employee, is binding on FAB" },
+        { kind := .duty, who := "FAB reviewer", what := "document consultation with NIOSH in case", cond := ["consultation takes place"], quote := "the FAB reviewer will properly document it" },
+        { kind := .power, who := "FAB reviewer", what := "return case to district office for NIOSH referral", refs := [⟨UsLaw.Cfr.T20.«s30.317», "", none⟩], quote := "the FAB reviewer may decide to return" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.318», "b", some 1⟩, rules := [{ kind := .power, who := "FAB reviewer", what := "consider if OWCP used incorrect factual information", quote := "the FAB reviewer has the discretion to consider" },
+        { kind := .duty, who := "OWCP", what := "use methodology established by HHS at 42 CFR part 81", quote := "statute requires that OWCP use a particular methodology" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s332_3 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s332.3»,
+noncomputable def c_s30_319 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.319»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s332.3», "", none⟩, rules := [{ kind := .exemption, who := "day of unemployment or day of sickness", what := "day lacking remuneration solely from agreed restriction", refs := [⟨UsLaw.Cfr.T20.«s332.2», "b", some 1⟩], quote := "" },
-        { kind := .exemption, who := "overtime or premium pay provisions", what := "not regarded as work restrictions", quote := "" },
-        { kind := .effect, who := "mileage or work restrictions", what := "applicable when employee out of service reaching maximums", quote := "" },
-        { kind := .effect, who := "performance of other work", what := "does not make mileage or work restriction inapplicable", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s332_4 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s332.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s332.4», "", none⟩, rules := [{ kind := .effect, who := "mileage or work restrictions", what := "considered to exist in extra board pool service", cond := ["arrangement adjusts workforce based on work available"], quote := "" },
-        { kind := .effect, who := "lack of remuneration", what := "considered due solely to mileage or work restriction", cond := ["arrangement provides equivalent of full-time work"], refs := [⟨UsLaw.Cfr.T20.«s332.2», "b", some 1⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s332_5 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s332.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s332.5», "", none⟩, rules := [{ kind := .prohibition, who := "employee", what := "receive unemployment benefits for non-work days", cond := ["employee has equivalent of full-time work"], quote := "" },
-        { kind := .effect, who := "Board", what := "consider employee had equivalent of full-time work", cond := ["credited miles or hours at least 10 times basic day"], quote := "" },
-        { kind := .procedure, who := "Board", what := "add unearned missed turns and penalty miles", scope := "full-time work determination", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s332_6 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s332.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s332.6», "", none⟩, rules := [{ kind := .exemption, who := "day of unemployment or day of sickness", what := "day lacking remuneration solely from standby or layover", refs := [⟨UsLaw.Cfr.T20.«s332.2», "b", some 1⟩], quote := "" },
-        { kind := .effect, who := "employee", what := "may be regarded standing by only if holding regular assignment", quote := "" },
-        { kind := .exemption, who := "employee separated from regular assignment", what := "not regarded standing by or laying over", quote := "" },
-        { kind := .effect, who := "employee", what := "deemed separated upon suspension discharge displacement abolition", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s332_7 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s332.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s332.7», "", none⟩, rules := [{ kind := .duty, who := "employee", what := "furnish information on restrictions lay-over or stand-by", quote := "" },
-        { kind := .effect, who := "employee statement", what := "accepted as sufficient finding on restriction or standby", exc := ["evidence to the contrary"], quote := "" },
-        { kind := .effect, who := "employee report of miles or hours", what := "accepted as correct regarding full-time work equivalent", exc := ["evidence to the contrary"], quote := "" },
-        { kind := .exemption, who := "employee failing to report miles or hours", what := "no additional information necessary", cond := ["clearly not employed on enough days"], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s335_1 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s335.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s335.1», "a", some 0⟩, rules := [{ kind := .right, who := "qualified railroad employee", what := "receive payment of sickness benefits", refs := [⟨UsLaw.Cfr.T20.«s335.1», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s335.1», "c", some 2⟩, ⟨UsLaw.Cfr.T20.«s335.2», "", none⟩], quote := "" },
-        { kind := .duty, who := "qualified employee", what := "have at least 4 consecutive sickness days per period", scope := "establish basic eligibility for sickness benefits", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s335.1», "b", some 1⟩, rules := [{ kind := .definition, who := "day of sickness", what := "calendar day employee cannot work due to illness", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s335.1», "c/1", some 3⟩, rules := [{ kind := .definition, who := "period of continuing sickness", what := "period unable to work on account of illness", refs := [⟨UsLaw.Cfr.T20.«s335.1», "c/1/i", some 4⟩, ⟨UsLaw.Cfr.T20.«s335.1», "c/1/ii", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s335.1», "c/1/i", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s335.1», "c/1/ii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s335.1», "c/2", some 6⟩, rules := [{ kind := .definition, who := "consecutive days of sickness", what := "days occurring continuously without non-sickness day interruption", quote := "" },
-        { kind := .definition, who := "successive days of sickness", what := "sickness days following sickness day with non-sickness interval", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s335.1», "c/3", some 7⟩, rules := [{ kind := .effect, who := "period of continuing sickness", what := "begins with first consecutive or qualifying successive day", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s335.1», "c/4", some 8⟩, rules := [{ kind := .effect, who := "period of continuing sickness", what := "ends upon 91 elapsed non-sickness days or new infirmity", refs := [⟨UsLaw.Cfr.T20.«s335.1», "c/4/i", some 9⟩, ⟨UsLaw.Cfr.T20.«s335.1», "c/4/ii", some 10⟩], quote := "" },
-        { kind := .effect, who := "end of a benefit year", what := "does not end a period of continuing sickness", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s335.1», "c/4/i", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s335.1», "c/4/ii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s335.1», "c/5", some 11⟩, rules := [{ kind := .effect, who := "period of continuing sickness", what := "may be interrupted for not more than 90 days", refs := [⟨UsLaw.Cfr.T20.«s335.1», "c/5/i", some 12⟩, ⟨UsLaw.Cfr.T20.«s335.1», "c/5/ii", some 13⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s335.1», "c/5/i", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s335.1», "c/5/ii", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s335.1», "d", some 14⟩, rules := [{ kind := .definition, who := "registration period", what := "14-day period beginning with filed sickness statement", refs := [⟨UsLaw.Cfr.T20.«s335.1», "d/1", some 15⟩, ⟨UsLaw.Cfr.T20.«s335.1», "d/2", some 16⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s335.1», "d/1", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s335.1», "d/2", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s335.1», "e", some 17⟩, rules := [{ kind := .right, who := "Board", what := "receive reimbursement for sickness benefits from personal injury recovery", quote := "" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s335_2 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s335.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s335.2», "a", some 0⟩, rules := [{ kind := .duty, who := "employee", what := "file required sickness benefit claim forms", refs := [⟨UsLaw.Cfr.T20.«s335.2», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s335.2», "a/2", some 2⟩, ⟨UsLaw.Cfr.T20.«s335.2», "a/3", some 3⟩, ⟨UsLaw.Cfr.T20.«s335.2», "a/4", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s335.2», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s335.2», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s335.2», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s335.2», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s335.2», "b", some 5⟩, rules := [{ kind := .permission, who := "employee", what := "mail or deliver forms to any Board office", refs := [⟨UsLaw.Cfr.T20.«s335.2», "a", some 0⟩], quote := "" },
-        { kind := .permission, who := "Board", what := "accept forms executed by someone on employee's behalf", cond := ["employee too sick or injured to execute"], refs := [⟨UsLaw.Cfr.T20.«s335.2», "a", some 0⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s30.319», "a", some 0⟩, rules := [{ kind := .right, who := "claimant", what := "request reconsideration of final decision of FAB", when := "within 30 days from date of issuance", refs := [⟨UsLaw.Cfr.T20.«s30.316», "d", some 3⟩], quote := "A claimant may request reconsideration of a final" },
+        { kind := .effect, who := "FAB decision", what := "ceases to be considered final", cond := ["timely request for reconsideration is made"], refs := [⟨UsLaw.Cfr.T20.«s30.316», "d", some 3⟩], quote := "will no longer be considered “final” under § 30.316(d)" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.319», "b", some 1⟩, rules := [{ kind := .effect, who := "reconsideration request", what := "considered filed on earliest determinable mailing or receipt date", refs := [⟨UsLaw.Cfr.T20.«s30.319», "a", some 0⟩], quote := "request will be considered to be “filed”" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.319», "c", some 2⟩, rules := [{ kind := .prohibition, who := "claimant", what := "obtain hearing as part of reconsideration process", quote := "A hearing is not available as part of" },
+        { kind := .duty, who := "FAB", what := "consider written record again and issue new final decision", cond := ["FAB grants request for reconsideration"], quote := "it will consider the written record of the" },
+        { kind := .effect, who := "new final decision", what := "final upon date of issuance", cond := ["issued after request for reconsideration granted"], quote := "will be “final” upon the date of issuance" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.319», "c/1", some 3⟩, rules := [{ kind := .power, who := "FAB", what := "return claim to district office for further development", cond := ["request for reconsideration is granted"], refs := [⟨UsLaw.Cfr.T20.«s30.317», "", none⟩], quote := "FAB may return the claim to the district" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.319», "c/2", some 4⟩, rules := [{ kind := .effect, who := "FAB decision", what := "final upon date request for reconsideration is denied", cond := ["FAB denies request for reconsideration"], quote := "will be considered “final” upon the date the request is denied" },
+        { kind := .prohibition, who := "claimant", what := "file further reconsideration requests for that final decision", cond := ["FAB denies request for reconsideration"], quote := "no further requests for reconsideration of that particular" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.319», "d", some 5⟩, rules := [{ kind := .prohibition, who := "claimant", what := "seek judicial review under EEOICPA before final decision", refs := [⟨UsLaw.Cfr.T20.«s30.316», "d", some 3⟩, ⟨UsLaw.Cfr.T20.«s30.319», "c", some 2⟩], quote := "A claimant may not seek judicial review of" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s335_3 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s335.3»,
+noncomputable def c_s30_320 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.320»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s335.3», "a", some 0⟩, rules := [{ kind := .duty, who := "individuals listed", what := "execute statement of sickness and supplemental doctor statement", refs := [⟨UsLaw.Cfr.T20.«s335.3», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s335.3», "a/2", some 2⟩, ⟨UsLaw.Cfr.T20.«s335.3», "a/3", some 3⟩, ⟨UsLaw.Cfr.T20.«s335.3», "a/4", some 4⟩, ⟨UsLaw.Cfr.T20.«s335.3», "a/5", some 5⟩, ⟨UsLaw.Cfr.T20.«s335.3», "a/6", some 6⟩, ⟨UsLaw.Cfr.T20.«s335.3», "a/7", some 7⟩, ⟨UsLaw.Cfr.T20.«s335.3», "a/8", some 8⟩, ⟨UsLaw.Cfr.T20.«s335.3», "a/9", some 9⟩, ⟨UsLaw.Cfr.T20.«s335.3», "a/10", some 10⟩, ⟨UsLaw.Cfr.T20.«s335.3», "a/11", some 11⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s335.3», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s335.3», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s335.3», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s335.3», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s335.3», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s335.3», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s335.3», "a/7", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s335.3», "a/8", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s335.3», "a/9", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s335.3», "a/10", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s335.3», "a/11", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s335.3», "b", some 12⟩, rules := [{ kind := .duty, who := "executing individual", what := "complete statements on Board forms or qualifying standard forms", refs := [⟨UsLaw.Cfr.T20.«s335.3», "a", some 0⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+      { loc := ⟨UsLaw.Cfr.T20.«s30.320», "a", some 0⟩, rules := [{ kind := .power, who := "Director for Energy Employees Occupational Illness Compensation", what := "reopen claim and return to FAB or district office", refs := [⟨UsLaw.Cfr.T20.«s30.316», "", none⟩], quote := "may reopen a claim and return it to" },
+        { kind := .power, who := "Director for Energy Employees Occupational Illness Compensation", what := "vacate any other type of decision issued by FAB", quote := "The Director may also vacate any other type" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.320», "b", some 1⟩, rules := [{ kind := .right, who := "claimant", what := "file written request to reopen claim", refs := [⟨UsLaw.Cfr.T20.«s30.316», "", none⟩], quote := "claimant may file a written request that the" },
+        { kind := .duty, who := "Director for Energy Employees Occupational Illness Compensation", what := "reopen claim and return to district office", cond := ["Director concludes submitted evidence or matter is material"], quote := "Director will reopen the claim and return it" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.320», "c", some 2⟩, rules := [{ kind := .effect, who := "reopening decision", what := "solely within discretion of Director and not reviewable", quote := "solely within the discretion of the Director" },
+        { kind := .effect, who := "new recommended decision", what := "subject to adjudicatory process in subpart", cond := ["claim reopened and returned to district office"], refs := [⟨UsLaw.Cfr.T20.«s30.320», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s30.320», "b", some 1⟩], quote := "resulting new recommended decision will be subject to" },
+        { kind := .prohibition, who := "district office or FAB", what := "consider objection to Director's decision to reopen claim", quote := "neither the district office nor the FAB can" }] }],
+    worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s335_4 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s335.4»,
+noncomputable def c_s30_400 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.400»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s335.4», "a", some 0⟩, rules := [{ kind := .duty, who := "claimant", what := "file statements of sickness and claims timely", exc := ["/us/cfr/t20/s335.4/e applies"], quote := "" },
-        { kind := .effect, who := "claimant", what := "denial of benefits for untimely filed days", cond := ["timely statements and claims not filed"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s335.4», "b", some 1⟩, rules := [{ kind := .duty, who := "employee", what := "file statement of sickness within 10 days", when := "within 10 days of first day", refs := [⟨UsLaw.Cfr.T20.«s335.4», "d/3", some 6⟩, ⟨UsLaw.Cfr.T20.«s335.4», "d/4", some 7⟩, ⟨UsLaw.Cfr.T20.«s335.4», "d/5", some 8⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s335.4», "c", some 2⟩, rules := [{ kind := .duty, who := "employee", what := "file claim within 30 days", when := "within 30 days of ending or mailing", quote := "" },
-        { kind := .effect, who := "employee", what := "payment of sickness benefits barred", cond := ["employee fails to comply"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s335.4», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s335.4», "d/1", some 4⟩, rules := [{ kind := .effect, who := "statement or claim", what := "considered timely filed", cond := ["received in Board office within prescribed time"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s335.4», "d/2", some 5⟩, rules := [{ kind := .effect, who := "statement or claim", what := "considered timely filed", cond := ["mailed per instructions and received"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s335.4», "d/3", some 6⟩, rules := [{ kind := .effect, who := "statement or claim", what := "considered timely filed", cond := ["prevented by circumstances beyond control", "received within reasonable time"], quote := "" },
-        { kind := .definition, who := "circumstances beyond his or her control", what := "excludes forgetfulness, lack of knowledge, or diligence", quote := "" },
-        { kind := .effect, who := "employee", what := "presumed reasonable effort made", cond := ["received within 30 days of first day"], exc := ["affirmative evidence delay not beyond control"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s335.4», "d/4", some 7⟩, rules := [{ kind := .effect, who := "statement of sickness", what := "considered timely filed", cond := ["mistakenly registered for unemployment", "received within reasonable time after denial"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s335.4», "d/5", some 8⟩, rules := [{ kind := .prohibition, who := "Board", what := "treat claim as timely filed", cond := ["not filed within two years of days"], amt := "2 years", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s335.4», "e", some 9⟩, rules := [{ kind := .effect, who := "statement of sickness", what := "not deemed filed", cond := ["not qualified employee or exhausted rights"], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s30.400», "a", some 0⟩, rules := [{ kind := .right, who := "covered Part B employee or covered Part E employee", what := "receive necessary medical services appliances or supplies", refs := [⟨UsLaw.Cfr.T20.«s30.700», "", none⟩], quote := "is entitled to receive all medical services" },
+        { kind := .effect, who := "secondary cancer treatment", what := "may include treatment of underlying primary cancer", quote := "such treatment may include treatment of the underlying" },
+        { kind := .effect, who := "payment for primary cancer treatment", what := "does not determine primary cancer is covered under Part E", quote := "does not constitute a determination by OWCP that" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.400», "b", some 1⟩, rules := [{ kind := .right, who := "claimant", what := "utilize subpart D adjudicatory process", cond := ["claimant disagrees with medical necessity decision"], refs := [⟨UsLaw.Cfr.T20.«s30.400», "a", some 0⟩], quote := "may choose to utilize the adjudicatory process" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.400», "c", some 2⟩, rules := [{ kind := .permission, who := "qualified physician", what := "provide medical services appliances and supplies", quote := "Any qualified physician may provide medical services" },
+        { kind := .permission, who := "hospital or provider", what := "furnish appropriate services drugs supplies and appliances", exc := ["provider lacks applicable licenses or is excluded under subpart H"], quote := "may furnish appropriate services, drugs, supplies and" },
+        { kind := .power, who := "OWCP", what := "apply cost-effectiveness test offset rentals or provide refurbished appliances", quote := "OWCP may apply a test of cost-effectiveness" },
+        { kind := .power, who := "OWCP", what := "authorize payment for durable medical equipment and modifications", quote := "OWCP may authorize payment for durable medical" },
+        { kind := .power, who := "OWCP", what := "require use of generic equivalent medications", quote := "OWCP may require the use of generic" },
+        { kind := .power, who := "OWCP", what := "contract with specific providers for non-physician services", quote := "OWCP may contract with a specific provider" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.400», "d", some 3⟩, rules := [{ kind := .duty, who := "OWCP", what := "pay for medical treatment for accepted illnesses retroactive", cond := ["employee dies and survivor claim accepted"], quote := "OWCP will pay for medical treatment for" },
+        { kind := .duty, who := "OWCP", what := "pay only provider or employee's estate for post-filing treatment", cond := ["employee dies before claim accepted"], quote := "OWCP shall only pay either the provider(s)" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s30_401 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.401»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.401», "a", some 0⟩, rules := [{ kind := .effect, who := "reimbursable chiropractor services", what := "limited to treatment to correct spinal subluxation", quote := "are limited to treatment to correct a spinal" },
+        { kind := .effect, who := "chiropractor diagnostic test costs", what := "payable to diagnose spinal subluxation", quote := "laboratory tests performed by or required by a chiropractor to diagnose such a subluxation are also payable" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.401», "b", some 1⟩, rules := [{ kind := .effect, who := "chiropractor bill payment", what := "conditioned on diagnosis of spinal subluxation by x-ray", quote := "must appear in the chiropractor's report before" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.401», "c", some 2⟩, rules := [{ kind := .permission, who := "chiropractor", what := "interpret x-rays to same extent as other physicians", quote := "chiropractor may interpret his or her x-rays" },
+        { kind := .duty, who := "chiropractor", what := "state in medical report that x-rays support subluxation", quote := "medical report must state that x-rays support" },
+        { kind := .duty, who := "claimant or chiropractor", what := "maintain x-ray report available for submission on request", quote := "report must be available for submission on request" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.401», "d", some 3⟩, rules := [{ kind := .permission, who := "chiropractor", what := "provide physical therapy services under qualified physician direction", quote := "chiropractor may also provide services in the nature" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s30_402 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.402»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.402», "", none⟩, rules := [{ kind := .permission, who := "clinical psychologist", what := "serve as physician within scope under state law", quote := "clinical psychologist may serve as a physician" },
+        { kind := .prohibition, who := "clinical psychologist", what := "serve as physician for physical conditions", exc := ["state law allows clinical psychologists to treat physical conditions"], quote := "may not serve as a physician for" },
+        { kind := .permission, who := "clinical psychologist", what := "perform testing evaluation and services under physician direction", quote := "may also perform testing, evaluation, and other" }] }],
+    worded := [none] }
+
+noncomputable def c_s30_403 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.403»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.403», "a", some 0⟩, rules := [{ kind := .duty, who := "OWCP", what := "authorize and pay for medically necessary home health care", refs := [⟨UsLaw.Cfr.T20.«s30.403», "c", some 2⟩], quote := "OWCP will authorize and pay for home" },
+        { kind := .duty, who := "OWCP", what := "pay approved care periods by nurse aide or trained individual", refs := [⟨UsLaw.Cfr.T20.«s30.403», "c", some 2⟩], quote := "OWCP will pay for approved periods of" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.403», "b", some 1⟩, rules := [{ kind := .duty, who := "OWCP", what := "authorize and pay for medically necessary nursing home services", refs := [⟨UsLaw.Cfr.T20.«s30.403», "c", some 2⟩], quote := "OWCP will also authorize and pay for" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.403», "c", some 2⟩, rules := [{ kind := .duty, who := "beneficiary", what := "submit Form EE-17A and identify treating physician", when := "to file initial claim for services", quote := "beneficiary must submit Form EE-17A to" },
+        { kind := .duty, who := "OWCP", what := "provide treating physician with Form EE-17B", when := "beneficiary submits Form EE-17A", quote := "OWCP then provides the treating physician with" },
+        { kind := .procedure, who := "beneficiary", what := "follow pre-authorization process for initial claim only", quote := "process must be followed only for the initial" },
+        { kind := .right, who := "claimant", what := "utilize subpart D adjudicatory process", cond := ["claimant disagrees with medical necessity decision"], quote := "may utilize the adjudicatory process described in" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s30_404 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.404»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.404», "a", some 0⟩, rules := [{ kind := .right, who := "employee", what := "reimbursement for reasonable necessary medical travel expenses", quote := "employee is entitled to reimbursement for reasonable" },
+        { kind := .effect, who := "reasonable travel distance", what := "generally considered roundtrip distance up to 200 miles", amt := "200 miles", quote := "roundtrip distance of up to 200 miles" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.404», "b", some 1⟩, rules := [{ kind := .duty, who := "employee", what := "submit written request to OWCP for prior authorization", cond := ["travel exceeds 200 miles air or overnight needed"], amt := "200 miles", quote := "employee must submit a written request to" },
+        { kind := .duty, who := "OWCP", what := "approve travel authorization request", cond := ["travel expenses are reasonable necessary and incident to care"], quote := "OWCP will approve the request if it" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.404», "c", some 2⟩, rules := [{ kind := .right, who := "claimant", what := "utilize subpart D adjudicatory process", cond := ["claimant disagrees with travel expense decision"], quote := "he or she may utilize the adjudicatory" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.404», "d", some 3⟩, rules := [{ kind := .duty, who := "employee", what := "use Form OWCP-957 for medical travel refund requests", quote := "must be used to seek reimbursement under" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s30_405 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.405»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.405», "a", some 0⟩, rules := [{ kind := .duty, who := "OWCP", what := "provide employee opportunity to designate treating physician", when := "OWCP accepts claim", quote := "OWCP will provide the employee with an" },
+        { kind := .exemption, who := "employee", what := "consult OWCP for approval", cond := ["treating physician refers employee to specialist"], quote := "employee need not consult OWCP for approval" },
+        { kind := .duty, who := "employee", what := "submit written request with reasons for physician change", exc := ["referral by treating physician to specialist"], quote := "employee must submit a written request to" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.405», "b", some 1⟩, rules := [{ kind := .duty, who := "OWCP", what := "approve physician change request", cond := ["reasons are credible and supported by probative evidence"], quote := "OWCP will approve the request if it" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.405», "c", some 2⟩, rules := [{ kind := .power, who := "OWCP", what := "deny requested change of physician", cond := ["reasons not credible and supported by probative evidence"], quote := "OWCP may deny a requested change of" },
+        { kind := .right, who := "claimant", what := "utilize subpart D adjudicatory process", cond := ["claimant disagrees with informal denial"], quote := "may utilize the adjudicatory process described in" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s30_406 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.406»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.406», "", none⟩, rules := [{ kind := .power, who := "OWCP", what := "authorize medical treatment other than stated in subpart", cond := ["cases involve emergencies or unusual circumstances"], quote := "OWCP may authorize treatment in a manner" }] }],
+    worded := [none] }
+
+noncomputable def c_s30_410 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.410»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.410», "a", some 0⟩, rules := [{ kind := .duty, who := "employee", what := "submit to examination by qualified physician", when := "as often, when, where OWCP considers necessary", quote := "employee must submit to examination by a" },
+        { kind := .power, who := "OWCP", what := "send case file for second opinion review", cond := ["examination not needed or employee deceased"], quote := "OWCP may send a case file for" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.410», "b", some 1⟩, rules := [{ kind := .duty, who := "OWCP", what := "schedule another examination with different qualified physician", cond := ["initial examination disrupted by someone accompanying employee"], quote := "OWCP will schedule another examination with a" },
+        { kind := .prohibition, who := "employee", what := "have anyone present at subsequent examination", exc := ["OWCP decides exceptional circumstances exist"], quote := "employee will not be entitled to have" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.410», "c", some 2⟩, rules := [{ kind := .power, who := "OWCP", what := "administratively close claim and suspend pending matters", cond := ["employee refuses to attend second opinion examination"], quote := "OWCP may administratively close the claim" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s30_411 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.411»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.411», "a", some 0⟩, rules := [{ kind := .duty, who := "OWCP", what := "base coverage determination on medical opinion with greatest value", quote := "OWCP will base its determination of coverage" },
+        { kind := .definition, who := "conflict in medical opinion", what := "difference between two reports of virtually equal weight and opposing conclusions", quote := "difference in medical opinion sufficient to be considered" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.411», "b", some 1⟩, rules := [{ kind := .duty, who := "OWCP", what := "appoint third physician to make examination or evaluation", cond := ["conflict exists between employee physician and OWCP physician"], refs := [⟨UsLaw.Cfr.T20.«s30.905», "", none⟩], quote := "OWCP shall appoint a third physician who" },
+        { kind := .duty, who := "OWCP", what := "select qualified physician with no prior case connection", quote := "OWCP will select a physician who is" },
+        { kind := .power, who := "OWCP", what := "send case file for referee medical review", cond := ["actual examination unnecessary or employee deceased"], quote := "case file may be sent to a" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.411», "c", some 2⟩, rules := [{ kind := .duty, who := "OWCP", what := "schedule another examination or evaluation with different physician", cond := ["initial referee examination disrupted"], quote := "OWCP will schedule another examination or impairment" },
+        { kind := .prohibition, who := "employee", what := "have anyone present at subsequent referee examination", exc := ["OWCP decides exceptional circumstances exist"], quote := "employee will not be entitled to have anyone" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.411», "d", some 3⟩, rules := [{ kind := .power, who := "OWCP", what := "administratively close claim and suspend pending matters", cond := ["employee refuses to attend referee medical examination"], quote := "OWCP may administratively close the claim" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s30_412 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.412»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.412», "", none⟩, rules := [{ kind := .duty, who := "OWCP", what := "pay second opinion and referee medical specialists directly", quote := "OWCP will pay second opinion and referee" },
+        { kind := .duty, who := "OWCP", what := "reimburse employee for reasonable expenses and lost wages", quote := "OWCP will also reimburse the employee" }] }],
+    worded := [none] }
+
+noncomputable def c_s30_415 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.415»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.415», "", none⟩, rules := [{ kind := .procedure, who := "attending physician", what := "include listed items in medical reports", refs := [⟨UsLaw.Cfr.T20.«s30.415», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s30.415», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s30.415», "c", some 2⟩, ⟨UsLaw.Cfr.T20.«s30.415», "d", some 3⟩, ⟨UsLaw.Cfr.T20.«s30.415», "e", some 4⟩, ⟨UsLaw.Cfr.T20.«s30.415», "f", some 5⟩, ⟨UsLaw.Cfr.T20.«s30.415», "g", some 6⟩, ⟨UsLaw.Cfr.T20.«s30.415», "h", some 7⟩, ⟨UsLaw.Cfr.T20.«s30.415», "h/i", some 8⟩], quote := "medical reports from the employee's attending physician" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.415», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.415», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.415», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.415», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.415», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.415», "f", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.415», "g", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.415», "h", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.415», "h/i", some 8⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s30_416 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.416»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.416», "a", some 0⟩, rules := [{ kind := .procedure, who := "physician", what := "submit initial and subsequent reports in narrative form on letterhead", quote := "initial medical report (and any subsequent reports)" },
+        { kind := .procedure, who := "physician", what := "use Form EE-7 as guide for initial report", quote := "physician should use the Form EE-7" },
+        { kind := .duty, who := "physician", what := "sign medical report with handwritten or electronic signature", quote := "report should bear the physician's handwritten" },
+        { kind := .power, who := "OWCP", what := "require original signature on medical report", quote := "OWCP may require an original signature" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.416», "b", some 1⟩, rules := [{ kind := .duty, who := "employee or physician", what := "submit report directly to OWCP as soon as possible", quote := "report shall be submitted directly to OWCP" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s30_417 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.417»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.417», "", none⟩, rules := [{ kind := .duty, who := "OWCP", what := "request detailed narrative periodic reports from attending physician", cond := ["case requires hospital treatment or prolonged care"], quote := "OWCP will request detailed narrative reports" }] }],
+    worded := [none] }
+
+noncomputable def c_s30_420 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.420»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.420», "", none⟩, rules := [{ kind := .procedure, who := "employee", what := "submit Form OWCP-915 for out-of-pocket medical reimbursement", refs := [⟨UsLaw.Cfr.T20.«s30.702», "", none⟩], quote := "must submit a Form OWCP-915 and" }] }],
+    worded := [none] }
+
+noncomputable def c_s30_421 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.421»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.421», "", none⟩, rules := [{ kind := .duty, who := "medical provider or employee", what := "submit bills and reimbursement requests before calendar year deadline", when := "by end of calendar year after expense incurred or claim accepted", quote := "bills and reimbursement requests must be submitted" }] }],
+    worded := [none] }
+
+noncomputable def c_s30_422 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.422»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.422», "a", some 0⟩, rules := [{ kind := .effect, who := "employee reimbursement", what := "may be partial if provider charge exceeds fee schedule", quote := "employee may be only partially reimbursed for" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.422», "b", some 1⟩, rules := [{ kind := .duty, who := "OWCP", what := "advise employee of maximum allowable charge and refund responsibility", cond := ["provider charge exceeds maximum allowable charge"], refs := [⟨UsLaw.Cfr.T20.«s30.422», "a", some 0⟩], quote := "employee will be advised of the maximum" },
+        { kind := .right, who := "provider", what := "request reconsideration of fee determination", refs := [⟨UsLaw.Cfr.T20.«s30.712», "", none⟩], quote := "provider that the employee paid, but not" },
+        { kind := .prohibition, who := "employee", what := "request reconsideration of fee determination", refs := [⟨UsLaw.Cfr.T20.«s30.712», "", none⟩], quote := "but not the employee, may request" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.422», "c", some 2⟩, rules := [{ kind := .procedure, who := "employee", what := "submit documentation of attempt to obtain refund or credit", cond := ["provider fails to refund or credit excess"], quote := "employee should submit documentation of the attempt" },
+        { kind := .power, who := "OWCP", what := "authorize reasonable reimbursement to employee", cond := ["provider does not refund or credit excess charge"], quote := "OWCP may authorize reasonable reimbursement to the" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s30_5 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "a", some 0⟩, rules := [{ kind := .definition, who := "Act or EEOICPA", what := "Energy Employees Occupational Illness Compensation Program Act of 2000", quote := "Act or EEOICPA means the Energy" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "b", some 1⟩, rules := [{ kind := .definition, who := "Atomic weapon", what := "any device utilizing atomic energy per defined weapon purpose", quote := "Atomic weapon means any device utilizing" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "c/1", some 3⟩, rules := [{ kind := .definition, who := "Atomic weapons employee", what := "individual employed by atomic weapons employer during processing period", refs := [⟨UsLaw.Cfr.T20.«s30.5», "d", some 8⟩, ⟨UsLaw.Cfr.T20.«s30.5», "e", some 11⟩], quote := "An individual employed by an atomic" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "c/2/i", some 5⟩, rules := [{ kind := .definition, who := "Atomic weapons employee", what := "individual employed at facility with residual contamination outside period", cond := ["facility reported by NIOSH", "owner or operator covered", "during reported contamination period"], refs := [⟨UsLaw.Cfr.T20.«s30.5», "c/1", some 3⟩, ⟨UsLaw.Cfr.T20.«s30.5», "c/2/ii", some 6⟩, ⟨UsLaw.Cfr.T20.«s30.5», "c/2/iii", some 7⟩], quote := "An individual employed at a facility" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "c/2/ii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "c/2/iii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "d", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "d/1", some 9⟩, rules := [{ kind := .definition, who := "Atomic weapons employer", what := "non-US entity that processed or produced radiation-emitting material", cond := ["designated by Secretary of Energy"], refs := [⟨UsLaw.Cfr.T20.«s30.5», "d/2", some 10⟩], quote := "Atomic weapons employer means any entity" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "d/2", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "e", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "e/1", some 12⟩, rules := [{ kind := .definition, who := "Atomic weapons employer facility", what := "facility owned by atomic weapons employer used for production", cond := ["designated in Federal Register list"], refs := [⟨UsLaw.Cfr.T20.«s30.5», "d/1", some 9⟩, ⟨UsLaw.Cfr.T20.«s30.5», "e/2", some 13⟩], quote := "Atomic weapons employer facility means any" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "e/2", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "f", some 14⟩, rules := [{ kind := .definition, who := "Attorney General", what := "Attorney General of the United States or DOJ", quote := "Attorney General means the Attorney General" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "g", some 15⟩, rules := [{ kind := .definition, who := "Benefit or Compensation", what := "money Department pays from Energy Employees Compensation Fund", refs := [⟨UsLaw.Usc.T42.«s7385f», "b", some 1⟩, ⟨UsLaw.Usc.T42.«s7384s», "a/1", some 1⟩, ⟨UsLaw.Usc.T42.«s7384u», "a", some 0⟩], quote := "Benefit or Compensation means the money" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "h", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "h/1", some 17⟩, rules := [{ kind := .definition, who := "Beryllium sensitization or sensitivity", what := "abnormal beryllium LPT on blood or lung lavage cells", quote := "Beryllium sensitization or sensitivity means that" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "h/2", some 18⟩, rules := [{ kind := .definition, who := "Beryllium sensitization or sensitivity", what := "three borderline beryllium LPTs on blood over 3 years", quote := "Three borderline beryllium LPTs performed on" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "i", some 19⟩, rules := [{ kind := .definition, who := "Beryllium vendor", what := "specific corporations listed in section 7384l(6) and designated entities", refs := [⟨UsLaw.Usc.T42.«s7384l», "6", some 15⟩], quote := "Beryllium vendor means the specific corporations" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "j", some 20⟩, rules := [{ kind := .definition, who := "Beryllium vendor facility", what := "facility owned and operated by a beryllium vendor", refs := [⟨UsLaw.Cfr.T20.«s30.5», "i", some 19⟩], quote := "Beryllium vendor facility means a facility" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "k", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "k/1", some 22⟩, rules := [{ kind := .definition, who := "Chronic silicosis", what := "non-malignant lung disease with initial exposure 10+ years prior", cond := ["written diagnosis by licensed physician with imaging or biopsy"], refs := [⟨UsLaw.Cfr.T20.«s30.5», "k/2", some 23⟩], quote := "Chronic silicosis means a non-malignant" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "k/2", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "k/2/i", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "k/2/ii", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "k/2/iii", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "l", some 27⟩, rules := [{ kind := .definition, who := "Claim", what := "written assertion to OWCP of entitlement to EEOICPA benefits", quote := "Claim means a written assertion to" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "m", some 28⟩, rules := [{ kind := .definition, who := "Claimant", what := "individual alleged to satisfy criteria for compensation under Act", quote := "Claimant means the individual who is" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "n", some 29⟩, rules := [{ kind := .definition, who := "Compensation fund or fund", what := "fund on Treasury books for EEOICPA benefits and compensation", quote := "Compensation fund or fund means the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "o", some 30⟩, rules := [{ kind := .definition, who := "Contemporaneous record", what := "document created at or around time of recorded event", quote := "Contemporaneous record means any document created" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "p", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "p/1", some 32⟩, rules := [{ kind := .definition, who := "Covered beryllium illness", what := "beryllium sensitivity established by abnormal or borderline LPT", refs := [⟨UsLaw.Cfr.T20.«s30.5», "p/1/i", some 33⟩, ⟨UsLaw.Cfr.T20.«s30.5», "p/1/ii", some 34⟩], quote := "Covered beryllium illness means any of" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "p/1/i", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "p/1/ii", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "p/2", some 35⟩, rules := [{ kind := .definition, who := "Covered beryllium illness", what := "established chronic beryllium disease", refs := [⟨UsLaw.Cfr.T20.«s30.207», "c", some 4⟩], quote := "Established chronic beryllium disease (see §" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "p/3", some 36⟩, rules := [{ kind := .definition, who := "Covered beryllium illness", what := "consequence injury illness impairment or disability from covered beryllium illness", refs := [⟨UsLaw.Cfr.T20.«s30.5», "p/1", some 32⟩, ⟨UsLaw.Cfr.T20.«s30.5», "p/2", some 35⟩], quote := "Any injury, illness, impairment, or disability" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "q", some 37⟩, rules := [{ kind := .definition, who := "Covered Part E employee", what := "DOE contractor employee or RECA uranium worker contracting illness", refs := [⟨UsLaw.Cfr.T20.«s30.5», "s", some 39⟩, ⟨UsLaw.Cfr.T20.«s30.5», "x", some 49⟩, ⟨UsLaw.Cfr.T20.«s30.5», "y/1", some 56⟩], quote := "Covered Part E employee means, under" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "r", some 38⟩, rules := [{ kind := .definition, who := "Covered Part B employee", what := "covered beryllium cancer silicosis or uranium employee under Part B", refs := [⟨UsLaw.Cfr.T20.«s30.5», "t", some 40⟩, ⟨UsLaw.Cfr.T20.«s30.205», "", none⟩, ⟨UsLaw.Cfr.T20.«s30.210», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s30.220», "", none⟩], quote := "Covered Part B employee means, under" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "s", some 39⟩, rules := [{ kind := .definition, who := "Covered illness", what := "illness or death from toxic substance exposure under Part E", refs := [⟨UsLaw.Cfr.T20.«s30.5», "kk", some 105⟩], quote := "Covered illness means, under Part E" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "t", some 40⟩, rules := [{ kind := .definition, who := "Covered uranium employee", what := "individual determined by DOJ entitled under RECA section 5", quote := "Covered uranium employee means, under Part" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "u", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "u/1", some 42⟩, rules := [{ kind := .definition, who := "Current or former employee", what := "civil officer or employee in federal government or instrumentality", refs := [⟨UsLaw.Usc.T5.«s8101», "1", some 0⟩, ⟨UsLaw.Cfr.T20.«s30.205», "a/1", some 1⟩], quote := "A civil officer or employee in" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "u/2", some 43⟩, rules := [{ kind := .definition, who := "Current or former employee", what := "individual rendering authorized personal service to US without pay", refs := [⟨UsLaw.Usc.T5.«s8101», "1", some 0⟩, ⟨UsLaw.Cfr.T20.«s30.205», "a/1", some 1⟩], quote := "An individual rendering personal service to" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "u/3", some 44⟩, rules := [{ kind := .definition, who := "Current or former employee", what := "individual employed on Menominee Indian Reservation in timber operations", refs := [⟨UsLaw.Usc.T5.«s8101», "1", some 0⟩, ⟨UsLaw.Cfr.T20.«s30.205», "a/1", some 1⟩], quote := "An individual, other than an independent" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "u/4", some 45⟩, rules := [{ kind := .definition, who := "Current or former employee", what := "individual appointed to office staff of a former President", refs := [⟨UsLaw.Usc.T5.«s8101», "1", some 0⟩, ⟨UsLaw.Cfr.T20.«s30.205», "a/1", some 1⟩], quote := "An individual appointed to a position" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "u/5", some 46⟩, rules := [{ kind := .definition, who := "Current or former employee", what := "individual selected and serving as Federal petit or grand juror", refs := [⟨UsLaw.Usc.T5.«s8101», "1", some 0⟩, ⟨UsLaw.Cfr.T20.«s30.205», "a/1", some 1⟩], quote := "An individual selected and serving as" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "v", some 47⟩, rules := [{ kind := .definition, who := "Department", what := "United States Department of Labor", quote := "Department means the United States Department" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "w", some 48⟩, rules := [{ kind := .definition, who := "Department of Energy or DOE", what := "DOE and predecessor agencies back to August 13, 1942", quote := "Department of Energy or DOE includes" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "x", some 49⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "x/1", some 50⟩, rules := [{ kind := .definition, who := "Department of Energy contractor employee", what := "researcher in residence at DOE facility for 24+ months", refs := [⟨UsLaw.Cfr.T20.«s30.5», "y/1", some 56⟩], quote := "An individual who is or was" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "x/2", some 51⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "x/2/i", some 52⟩, rules := [{ kind := .definition, who := "Department of Energy contractor employee", what := "employee at DOE facility by M&O, M&I, or remediation contractor", refs := [⟨UsLaw.Cfr.T20.«s30.5», "y/1", some 56⟩], quote := "An entity that contracted with the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "x/2/ii", some 53⟩, rules := [{ kind := .definition, who := "Department of Energy contractor employee", what := "employee at DOE facility by services contractor or subcontractor", refs := [⟨UsLaw.Cfr.T20.«s30.5», "y/1", some 56⟩], quote := "A contractor or subcontractor that provided" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "x/2/iii", some 54⟩, rules := [{ kind := .definition, who := "Department of Energy contractor employee", what := "civilian government employee providing compensated non-statutory contracted services to DOE", refs := [⟨UsLaw.Cfr.T20.«s30.5», "y/1", some 56⟩], quote := "A civilian employee of a state" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "y/1", some 56⟩, rules := [{ kind := .definition, who := "Department of Energy facility", what := "property with DOE operations and proprietary or contracting interest", exc := ["covered by EO 12344"], refs := [⟨UsLaw.Cfr.T20.«s30.5», "y/1/i", some 57⟩, ⟨UsLaw.Cfr.T20.«s30.5», "y/1/ii", some 58⟩], quote := "Department of Energy facility means, as" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "y/1/i", some 57⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "y/1/ii", some 58⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "y/1/ii/A", some 59⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "y/1/ii/B", some 60⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "y/2", some 61⟩, rules := [{ kind := .effect, who := "DOL", what := "adopts DOE facility list and may periodically publish revisions", quote := "DOL has adopted the determinations of" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "z", some 62⟩, rules := [{ kind := .definition, who := "Disability", what := "determination by OWCP of chronic beryllium disease cancer or silicosis", refs := [⟨UsLaw.Usc.T42.«s7384s», "a/1", some 1⟩], quote := "Disability means, for purposes of determining" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "aa", some 63⟩, rules := [{ kind := .definition, who := "Eligible surviving beneficiary", what := "individual entitled to receive payment on behalf of deceased employee", refs := [⟨UsLaw.Usc.T42.«s7384s», "e", some 8⟩, ⟨UsLaw.Usc.T42.«s7384u», "e", some 4⟩, ⟨UsLaw.Usc.T42.«s7385s–3», "c", some 7⟩, ⟨UsLaw.Usc.T42.«s7385s–3», "d", some 13⟩], quote := "Eligible surviving beneficiary means any individual" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "bb", some 64⟩, rules := [{ kind := .definition, who := "Employee", what := "current or former employee", quote := "Employee means either a current or" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "cc", some 65⟩, rules := [{ kind := .definition, who := "Occupational illness", what := "Part B covered beryllium, cancer, silicosis, or RECA-awarded illness", refs := [⟨UsLaw.Cfr.T20.«s30.210», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s30.5», "gg", some 69⟩, ⟨UsLaw.Cfr.T20.«s30.5», "p", some 31⟩], quote := "Occupational illness means, under Part B" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "dd", some 66⟩, rules := [{ kind := .definition, who := "OWCP", what := "Office of Workers' Compensation Programs United States Department of Labor", quote := "OWCP means the Office of Workers'" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "ee", some 67⟩, rules := [{ kind := .definition, who := "Physician", what := "surgeons, podiatrists, dentists, psychologists, optometrists, chiropractors, and osteopaths within state scope", exc := ["physician assistant or nurse practitioner"], quote := "Physician includes surgeons, podiatrists, dentists," }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "ff", some 68⟩, rules := [{ kind := .effect, who := "qualified physician", what := "deemed designated or approved by OWCP", exc := ["excluded under subpart H"], refs := [⟨UsLaw.Cfr.T20.«s30.5», "ee", some 67⟩], quote := "a qualified physician shall be deemed" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "gg", some 69⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "gg/1", some 70⟩, rules := [{ kind := .definition, who := "Specified cancer", what := "leukemia other than CLL with onset 2+ years after exposure", quote := "Leukemia (other than chronic lymphocytic leukemia)" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "gg/2", some 71⟩, rules := [{ kind := .definition, who := "Specified cancer", what := "lung cancer other than in situ discovered post-mortem", quote := "Lung cancer (other than in situ" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "gg/3", some 72⟩, rules := [{ kind := .definition, who := "Specified cancer", what := "bone cancer", quote := "Bone cancer;" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "gg/4", some 73⟩, rules := [{ kind := .definition, who := "Specified cancer", what := "renal cancers", quote := "Renal cancers; or" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "gg/5", some 74⟩, rules := [{ kind := .definition, who := "Specified cancer", what := "designated cancers with onset at least 5 years after exposure", refs := [⟨UsLaw.Cfr.T20.«s30.5», "gg/5/i", some 75⟩, ⟨UsLaw.Cfr.T20.«s30.5», "gg/5/ii", some 76⟩, ⟨UsLaw.Cfr.T20.«s30.5», "gg/5/iii", some 77⟩], quote := "The following diseases, provided onset was" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "gg/5/i", some 75⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "gg/5/ii", some 76⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "gg/5/iii", some 77⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "gg/5/iii/A", some 78⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "gg/5/iii/B", some 79⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "gg/5/iii/C", some 80⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "gg/5/iii/D", some 81⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "gg/5/iii/E", some 82⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "gg/5/iii/F", some 83⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "gg/5/iii/G", some 84⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "gg/5/iii/H", some 85⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "gg/5/iii/I", some 86⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "gg/5/iii/J", some 87⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "gg/5/iii/K", some 88⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "gg/5/iii/L", some 89⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "gg/5/iii/M", some 90⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "gg/5/iii/N", some 91⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "gg/5/iii/O", some 92⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "gg/6", some 93⟩, rules := [{ kind := .effect, who := "specified diseases", what := "interpreted under National Cancer Institute names or accepted nomenclature", refs := [⟨UsLaw.Cfr.T20.«s30.5», "gg/1", some 70⟩, ⟨UsLaw.Cfr.T20.«s30.5», "gg/2", some 71⟩, ⟨UsLaw.Cfr.T20.«s30.5», "gg/3", some 72⟩, ⟨UsLaw.Cfr.T20.«s30.5», "gg/4", some 73⟩, ⟨UsLaw.Cfr.T20.«s30.5», "gg/5", some 74⟩], quote := "The specified diseases designated in this" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "hh", some 94⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "hh/1", some 95⟩, rules := [{ kind := .definition, who := "Survivor", what := "surviving spouse child parent grandchild and grandparent under Part B", refs := [⟨UsLaw.Cfr.T20.«s30.5», "hh/3", some 97⟩], quote := "For claims under Part B of" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "hh/2", some 96⟩, rules := [{ kind := .definition, who := "Survivor", what := "surviving spouse and child under Part E", refs := [⟨UsLaw.Cfr.T20.«s30.5», "hh/3", some 97⟩], quote := "For claims under Part E of" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "hh/3", some 97⟩, rules := [{ kind := .effect, who := "survivor", what := "excludes individuals not living at time OWCP makes lump-sum payment", refs := [⟨UsLaw.Cfr.T20.«s30.5», "hh/1", some 95⟩, ⟨UsLaw.Cfr.T20.«s30.5», "hh/2", some 96⟩], quote := "Those individuals listed in paragraphs (gg)(1)" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "ii", some 98⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "ii/1", some 99⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "ii/1/i", some 100⟩, rules := [{ kind := .definition, who := "Time of injury", what := "last date employee exposed to beryllium or silica in duty", refs := [⟨UsLaw.Usc.T42.«s7384n», "a", some 0⟩, ⟨UsLaw.Usc.T42.«s7384r», "c", some 2⟩], quote := "In regard to a claim arising" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "ii/1/ii", some 101⟩, rules := [{ kind := .definition, who := "Time of injury", what := "last date Part B employee exposed to radiation or employed", refs := [⟨UsLaw.Usc.T42.«s7384n», "b", some 3⟩], quote := "In regard to a claim arising out of exposure to radiation" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "ii/1/iii", some 102⟩, rules := [{ kind := .definition, who := "Time of injury", what := "last date Part E employee employed at facility where exposed", refs := [⟨UsLaw.Cfr.T20.«s30.5», "q", some 37⟩], quote := "In regard to a claim arising out of exposure to a toxic" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "ii/2", some 103⟩, rules := [{ kind := .definition, who := "Time of injury", what := "date of employee's death for survivor's claim", refs := [⟨UsLaw.Cfr.T20.«s30.5», "hh/1", some 95⟩, ⟨UsLaw.Cfr.T20.«s30.5», "hh/2", some 96⟩], quote := "For a survivor's claim, the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "jj", some 104⟩, rules := [{ kind := .definition, who := "Time of payment or payment", what := "date paper check received or electronic funds transfer made", quote := "Time of payment or payment means" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "kk", some 105⟩, rules := [{ kind := .definition, who := "Toxic substance", what := "material with potential to cause illness or death from nature", quote := "Toxic substance means any material that" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.5», "ll", some 106⟩, rules := [{ kind := .definition, who := "Workday", what := "single workshift whether or not occurring on multiple calendar days", quote := "Workday means a single workshift whether" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82, some 83, some 84, some 85, some 86, some 87, some 88, some 89, some 90, some 91, some 92, some 93, some 94, some 95, some 96, some 97, some 98, some 99, some 100, some 101, some 102, some 103, some 104, some 105, some 106] }
+
+noncomputable def c_s30_500 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.500»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.500», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.500», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Surviving spouse", what := "spouse married to deceased employee for 365 days immediately prior", amt := "365 days", quote := "Surviving spouse means the wife or husband" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.500», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Child", what := "biological child, stepchild, or adopted child of deceased employee", quote := "Child of a deceased covered Part B" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.500», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.500», "b/1", some 4⟩, rules := [{ kind := .definition, who := "Parent", what := "father or mother of deceased Part B employee through adoption", scope := "Part B", quote := "Parent includes fathers and mothers of" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.500», "b/2", some 5⟩, rules := [{ kind := .definition, who := "Grandchild", what := "child of a child of deceased Part B employee", scope := "Part B", quote := "Grandchild means a child of a child" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.500», "b/3", some 6⟩, rules := [{ kind := .definition, who := "Grandparent", what := "parent of a parent of deceased Part B employee", scope := "Part B", quote := "Grandparent means a parent of a parent" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.500», "c", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.500», "c/1", some 8⟩, rules := [{ kind := .definition, who := "Covered child", what := "child under 18, student under 23, or incapable of self-support", amt := "18 years, 23 years", scope := "Part E", refs := [⟨UsLaw.Cfr.T20.«s30.500», "c/2", some 9⟩], quote := "Covered child means a child that is" },
+        { kind := .effect, who := "child eligibility under Part E", what := "unaffected by child marital status or dependency on employee", scope := "Part E", quote := "child's marital status or dependency on the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.500», "c/2", some 9⟩, rules := [{ kind := .definition, who := "Incapable of self-support", what := "physically or mentally incapable of self-support at employee's death", scope := "Part E", quote := "Incapable of self-support means that the child" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
 
-noncomputable def c_s335_5 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s335.5»,
+noncomputable def c_s30_501 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.501»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s335.5», "", none⟩, rules := [{ kind := .permission, who := "person entitled under RUIA section 2(g)", what := "file required form or forms", cond := ["employee dies before filing"], refs := [⟨UsLaw.Cfr.T20.«s335.4», "", none⟩], quote := "" },
-        { kind := .duty, who := "person filing", what := "file forms within prescribed time", refs := [⟨UsLaw.Cfr.T20.«s335.4», "", none⟩], quote := "" },
-        { kind := .definition, who := "employee", what := "includes individual filing on deceased employee's behalf", refs := [⟨UsLaw.Cfr.T20.«s335.4», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s335.4», "d/3", some 6⟩], quote := "" },
-        { kind := .effect, who := "unpaid benefits", what := "distributed per RRB annuity order of distribution", refs := [⟨UsLaw.Cfr.T20.«s234.31», "", none⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s30.501», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.501», "a/1", some 1⟩, rules := [{ kind := .duty, who := "OWCP", what := "pay compensation to surviving spouse", cond := ["there is surviving spouse"], refs := [⟨UsLaw.Cfr.T20.«s30.501», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s30.5», "hh/3", some 97⟩], quote := "the compensation shall be paid" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.501», "a/2", some 2⟩, rules := [{ kind := .duty, who := "OWCP", what := "pay compensation equally to children", cond := ["no surviving spouse"], refs := [⟨UsLaw.Cfr.T20.«s30.501», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s30.5», "hh/3", some 97⟩], quote := "paid in equal shares to all children" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.501», "a/3", some 3⟩, rules := [{ kind := .duty, who := "OWCP", what := "pay compensation equally to parents", cond := ["no surviving spouse", "no children"], refs := [⟨UsLaw.Cfr.T20.«s30.501», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s30.5», "hh/3", some 97⟩], quote := "paid in equal shares to the parents" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.501», "a/4", some 4⟩, rules := [{ kind := .duty, who := "OWCP", what := "pay compensation equally to grandchildren", cond := ["no surviving spouse, children, parents"], refs := [⟨UsLaw.Cfr.T20.«s30.501», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s30.5», "hh/3", some 97⟩], quote := "paid in equal shares to all grandchildren" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.501», "a/5", some 5⟩, rules := [{ kind := .duty, who := "OWCP", what := "pay compensation equally to grandparents", cond := ["no surviving spouse, children, parents, grandchildren"], refs := [⟨UsLaw.Cfr.T20.«s30.501», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s30.5», "hh/3", some 97⟩], quote := "paid in equal shares to the grandparents" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.501», "a/6", some 6⟩, rules := [{ kind := .duty, who := "OWCP", what := "split compensation between spouse and minor children", cond := ["surviving spouse and non-joint minor child"], refs := [⟨UsLaw.Cfr.T20.«s30.501», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s30.501», "a/2", some 2⟩, ⟨UsLaw.Cfr.T20.«s30.501», "a/3", some 3⟩, ⟨UsLaw.Cfr.T20.«s30.501», "a/4", some 4⟩, ⟨UsLaw.Cfr.T20.«s30.501», "a/5", some 5⟩], quote := "half of the compensation shall be paid" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.501», "b", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.501», "b/1", some 8⟩, rules := [{ kind := .duty, who := "OWCP", what := "pay compensation to surviving spouse", cond := ["there is surviving spouse"], refs := [⟨UsLaw.Cfr.T20.«s30.501», "b", some 7⟩, ⟨UsLaw.Cfr.T20.«s30.5», "hh/3", some 97⟩], quote := "the compensation shall be paid" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.501», "b/2", some 9⟩, rules := [{ kind := .duty, who := "OWCP", what := "pay compensation equally to covered children", cond := ["no surviving spouse"], refs := [⟨UsLaw.Cfr.T20.«s30.501», "b", some 7⟩, ⟨UsLaw.Cfr.T20.«s30.5», "hh/3", some 97⟩], quote := "paid in equal shares to all “covered” children" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.501», "b/3", some 10⟩, rules := [{ kind := .duty, who := "OWCP", what := "split compensation between spouse and covered children", cond := ["surviving spouse and non-joint living covered child"], refs := [⟨UsLaw.Cfr.T20.«s30.501», "b/1", some 8⟩, ⟨UsLaw.Cfr.T20.«s30.501», "b/2", some 9⟩], quote := "half of such payment shall be made" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s30_502 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.502»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.502», "", none⟩, rules := [{ kind := .effect, who := "survivor lump-sum entitlement", what := "determined as of payment time", exc := ["covered children under Part E"], refs := [⟨UsLaw.Cfr.T20.«s30.500», "c/1", some 8⟩], quote := "determined as of the time OWCP makes" }] }],
     worded := [none] }
 
-noncomputable def c_s335_6 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s335.6»,
+noncomputable def c_s30_505 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.505»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s335.6», "a", some 0⟩, rules := [{ kind := .effect, who := "qualified employee", what := "sickness benefits payable after 4th consecutive day", exc := ["excluded 4 days in registration period"], refs := [⟨UsLaw.Cfr.T20.«s335.1», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s335.6», "b", some 1⟩, rules := [{ kind := .effect, who := "qualified employee", what := "benefits payable for sickness days exceeding seven", cond := ["first registration period in initial sickness period"], quote := "" },
-        { kind := .definition, who := "first registration period in a period of continuing sickness", what := "period beginning with 4 consecutive sick days", quote := "" },
-        { kind := .effect, who := "period of continuing sickness", what := "ends on last day of benefit year", cond := ["employee exhausts rights to sickness benefits"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s335.6», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s335.6», "d", some 3⟩, rules := [{ kind := .effect, who := "Board", what := "sickness benefits equal compensable days times daily rate", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s30.505», "a", some 0⟩, rules := [{ kind := .duty, who := "OWCP", what := "determine offset and verify identity before payment", refs := [⟨UsLaw.Cfr.T20.«s30.620», "", none⟩], quote := "OWCP shall take all necessary steps" },
+        { kind := .power, who := "OWCP", what := "investigate and require affidavits or records", quote := "OWCP may conduct any investigation" },
+        { kind := .effect, who := "claimant failure to provide records", what := "deemed rejection of payment", exc := ["lacking legal authority to provide records"], quote := "such failure or refusal may be deemed" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.505», "b", some 1⟩, rules := [{ kind := .duty, who := "claimant", what := "provide affidavit reporting litigation payments", quote := "OWCP shall require the covered Part B employee" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.505», "b/1", some 2⟩, rules := [{ kind := .definition, who := "litigation seeking damages", what := "demand for money for covered exposure injuries", quote := "“litigation seeking damages” refers to any request" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.505», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.505», "b/2/i", some 4⟩, rules := [{ kind := .procedure, who := "OWCP", what := "value litigation payment including damages and medicals", quote := "OWCP will first determine the value" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.505», "b/2/ii", some 5⟩, rules := [{ kind := .procedure, who := "OWCP", what := "deduct reasonable attorney fees and costs", quote := "OWCP will then make certain deductions" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.505», "b/2/iii", some 6⟩, rules := [{ kind := .duty, who := "OWCP", what := "reduce lump-sum and future medical benefits", quote := "OWCP will reduce such benefits" },
+        { kind := .prohibition, who := "OWCP", what := "not act as first payer for third-party medicals", quote := "OWCP will not be the first payer" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.505», "b/3", some 7⟩, rules := [{ kind := .exemption, who := "EEOICPA benefits", what := "exempt from reduction if already fully offset", quote := "reduction of EEOICPA benefits will not occur" },
+        { kind := .duty, who := "OWCP", what := "reduce benefits by surplus litigation payment remaining", cond := ["prior reduction did not reflect full amount"], quote := "OWCP will reduce currently payable EEOICPA benefits" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.505», "c", some 8⟩, rules := [{ kind := .duty, who := "OWCP", what := "notify claimant and require Form EN-20", exc := ["/us/cfr/t20/s30.506/b applies"], refs := [⟨UsLaw.Cfr.T20.«s30.506», "b", some 1⟩], quote := "OWCP shall notify every claimant" },
+        { kind := .duty, who := "claimant", what := "return signed Form EN-20 within 60 days", when := "within 60 days of form date", quote := "Such form shall be signed and returned" },
+        { kind := .effect, who := "failure to return Form EN-20", what := "deemed rejection of payment", quote := "may be deemed to be a rejection" },
+        { kind := .duty, who := "payment recipient", what := "return payment to OWCP if claimant died", cond := ["claimant dies before payment received"], quote := "shall return it to OWCP for redetermination" },
+        { kind := .prohibition, who := "OWCP", what := "not pay until survivor determination completed", quote := "No payment shall be made until OWCP" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.505», "d", some 9⟩, rules := [{ kind := .effect, who := "Part E compensation", what := "capped at $250,000 for covered employee exposure", amt := "$250,000", quote := "shall not be more than $250,000" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s30_506 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.506»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.506», "a", some 0⟩, rules := [{ kind := .duty, who := "OWCP", what := "pay employee, guardian, or attorney-in-fact", exc := ["beryllium sensitivity", "employee deceased"], refs := [⟨UsLaw.Usc.T42.«s7384s», "e", some 8⟩, ⟨UsLaw.Usc.T42.«s7384u», "e", some 4⟩, ⟨UsLaw.Usc.T42.«s7385s–3», "c", some 7⟩, ⟨UsLaw.Usc.T42.«s7385s–3», "d", some 13⟩], quote := "payment shall be made to the covered" },
+        { kind := .duty, who := "OWCP", what := "pay eligible surviving beneficiaries if employee deceased", cond := ["employee deceased at payment time"], refs := [⟨UsLaw.Usc.T42.«s7384s», "e", some 8⟩, ⟨UsLaw.Usc.T42.«s7384u», "e", some 4⟩, ⟨UsLaw.Usc.T42.«s7385s–3», "c", some 7⟩, ⟨UsLaw.Usc.T42.«s7385s–3», "d", some 13⟩], quote := "payment shall be made to the eligible" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.506», "b", some 1⟩, rules := [{ kind := .effect, who := "Part B consequential injury compensation", what := "limited to medical benefits", quote := "limited to payment of medical benefits" },
+        { kind := .effect, who := "Part E consequential injury compensation", what := "includes medical and monetary benefits", refs := [⟨UsLaw.Cfr.T20.«s30.505», "d", some 9⟩], quote := "consists of medical benefits for that injury" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.506», "c", some 2⟩, rules := [{ kind := .prohibition, who := "OWCP", what := "not distribute rejected payments to other beneficiaries", quote := "Rejected compensation payments, or shares of compensation" },
+        { kind := .duty, who := "OWCP", what := "return rejected compensation payments to Fund", quote := "shall be returned to the Fund" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.506», "d", some 3⟩, rules := [{ kind := .prohibition, who := "covered Part B employee", what := "not receive multiple lump sums for illnesses", quote := "No covered Part B employee may receive" },
+        { kind := .permission, who := "individual", what := "receive lump sum for each deceased employee", quote := "may receive one lump-sum payment for each" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s336_1 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s336.1»,
+noncomputable def c_s30_507 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.507»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s336.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "RRB", what := "explain normal unemployment or sickness benefit duration", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s336.1», "b", some 1⟩, rules := [{ kind := .definition, who := "base year compensation", what := "compensation possibly including excess over monthly base", refs := [⟨UsLaw.Cfr.T20.«s336.4», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s336.1», "c", some 2⟩, rules := [{ kind := .duty, who := "Board", what := "disregard recovered days when determining benefit exhaustion", when := "benefits recovered for one or more days", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s30.507», "", none⟩, rules := [{ kind := .prohibition, who := "covered Part B employee", what := "not receive lump-sum for beryllium sensitivity", quote := "establishment of beryllium sensitivity does not entitle" },
+        { kind := .right, who := "covered Part B employee", what := "receive monitoring and medical benefits", refs := [⟨UsLaw.Cfr.T20.«s30.400», "", none⟩], quote := "shall receive beryllium sensitivity monitoring, as well" }] }],
+    worded := [none] }
+
+noncomputable def c_s30_508 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.508»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.508», "", none⟩, rules := [{ kind := .definition, who := "beryllium sensitivity monitoring", what := "medical examinations confirming sensitivity and detecting CBD", quote := "Beryllium sensitivity monitoring shall consist of" }] }],
+    worded := [none] }
+
+noncomputable def c_s30_509 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.509»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.509», "a", some 0⟩, rules := [{ kind := .right, who := "survivor", what := "choose survivor benefits or employee monetary benefits", cond := ["employee died before payment", "non-covered cause"], quote := "survivor can choose to receive either" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.509», "b", some 1⟩, rules := [{ kind := .definition, who := "death from a cause other than a covered illness", what := "death solely caused by non-covered illnesses", quote := "death “from a cause other than a covered illness” refers" },
+        { kind := .prohibition, who := "survivor", what := "not elect employee benefits if illness contributed", cond := ["covered illness contributed to death"], refs := [⟨UsLaw.Cfr.T20.«s30.509», "a", some 0⟩], quote := "cannot choose to receive the monetary benefits" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.509», "c", some 2⟩, rules := [{ kind := .duty, who := "OWCP", what := "base impairment determinations on rationalized evidence", quote := "OWCP only makes impairment determinations based" },
+        { kind := .duty, who := "OWCP", what := "determine deceased employee impairment only if sufficient", quote := "OWCP will only make an impairment determination" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s336_10 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s336.10»,
+noncomputable def c_s30_510 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.510»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s336.10», "a", some 0⟩, rules := [{ kind := .right, who := "employee", what := "receive extended unemployment or sickness benefits", cond := ["/us/cfr/t20/s336.10/a/1", "/us/cfr/t20/s336.10/a/2", "/us/cfr/t20/s336.10/a/3"], exc := ["/us/cfr/t20/s336.10/b applies"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s336.10», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s336.10», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s336.10», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s336.10», "b", some 4⟩, rules := [{ kind := .effect, who := "employee", what := "ineligible for extended sickness benefits", cond := ["voluntarily retired or attained age 65"], quote := "" },
-        { kind := .effect, who := "employee", what := "ineligible for extended unemployment benefits", cond := ["voluntarily left work without good cause or retired"], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s30.510», "a", some 0⟩, rules := [{ kind := .duty, who := "OWCP", what := "indicate reason for payment on check", quote := "OWCP includes on each check a clear" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.510», "b", some 1⟩, rules := [{ kind := .duty, who := "recipient", what := "notify OWCP if payment amount differs", cond := ["amount received differs from notice"], quote := "recipient is responsible for notifying OWCP" },
+        { kind := .effect, who := "recipient", what := "presumed to have received payment notice", exc := ["affirmative evidence to contrary"], quote := "recipient will be presumed to have received" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s30_511 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.511»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.511», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.511», "a", some 0⟩, rules := [{ kind := .definition, who := "overpayment", what := "payment where no amount is payable", refs := [⟨UsLaw.Usc.T42.«s7384s», "", none⟩, ⟨UsLaw.Usc.T42.«s7384t», "", none⟩, ⟨UsLaw.Usc.T42.«s7384u», "", none⟩, ⟨UsLaw.Usc.T42.«s7385s–2», "", none⟩, ⟨UsLaw.Usc.T42.«s7385s–3», "", none⟩], quote := "Payment where no amount is payable under" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.511», "b", some 1⟩, rules := [{ kind := .definition, who := "overpayment", what := "payment in excess of correct amount", refs := [⟨UsLaw.Usc.T42.«s7384s», "", none⟩, ⟨UsLaw.Usc.T42.«s7384t», "", none⟩, ⟨UsLaw.Usc.T42.«s7384u», "", none⟩, ⟨UsLaw.Usc.T42.«s7385s–2», "", none⟩, ⟨UsLaw.Usc.T42.«s7385s–3», "", none⟩], quote := "Payment in excess of the correct amount" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s30_512 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.512»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.512», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.512», "a", some 0⟩, rules := [{ kind := .duty, who := "OWCP", what := "advise recipient in writing of overpayment amount", when := "before seeking recovery or adjusting benefits", quote := "advise the recipient of the overpayment in" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.512», "b", some 1⟩, rules := [{ kind := .duty, who := "OWCP", what := "advise recipient in writing of preliminary fault", when := "before seeking recovery or adjusting benefits", quote := "preliminary finding shows either that the recipient" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.512», "c", some 2⟩, rules := [{ kind := .right, who := "recipient", what := "inspect and copy overpayment records", quote := "right to inspect and copy OWCP records" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.512», "d", some 3⟩, rules := [{ kind := .right, who := "recipient", what := "present written evidence and request waiver", when := "within 30 days of notice", quote := "right to present written evidence which challenges" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s30_513 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.513»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.513», "a", some 0⟩, rules := [{ kind := .power, who := "OWCP", what := "waive recovery of overpayment", cond := ["recipient was not at fault"], quote := "OWCP may consider waiving recovery of" },
+        { kind := .duty, who := "recipient", what := "show good faith and exercise care", quote := "recipient must show good faith and exercise" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.513», "a/1", some 1⟩, rules := [{ kind := .effect, who := "recipient making incorrect material statement", what := "deemed at fault for overpayment", quote := "found to be at fault with respect" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.513», "a/2", some 2⟩, rules := [{ kind := .effect, who := "recipient failing to provide material information", what := "deemed at fault for overpayment", quote := "Failed to provide information which he or" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.513», "a/3", some 3⟩, rules := [{ kind := .effect, who := "recipient accepting known incorrect payment", what := "deemed at fault for overpayment", quote := "Accepted a payment which he or she" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.513», "b", some 4⟩, rules := [{ kind := .effect, who := "fault determination", what := "dependent on circumstances and recipient capacity", quote := "Whether or not OWCP determines that" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s336_11 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s336.11»,
+noncomputable def c_s30_514 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.514»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s336.11», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s336.11», "a", some 0⟩, rules := [{ kind := .effect, who := "employee", what := "considered to have exhausted normal unemployment benefits", cond := ["received unemployment benefits for 130 days"], amt := "130 days", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s336.11», "b", some 1⟩, rules := [{ kind := .effect, who := "employee", what := "considered to have exhausted normal unemployment benefits", cond := ["received benefits equal to base year compensation"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s336.11», "c", some 2⟩, rules := [{ kind := .effect, who := "employee", what := "considered to have exhausted normal unemployment benefits", cond := ["received less than maximum and unqualified next year"], quote := "" }] }],
-    worded := [none, some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T20.«s30.514», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.514», "a", some 0⟩, rules := [{ kind := .exemption, who := "recipient", what := "exempt from repayment if defeating purpose", cond := ["recipient not at fault", "recovery defeats purpose"], refs := [⟨UsLaw.Cfr.T20.«s30.516», "", none⟩], quote := "Adjustment or recovery of the overpayment would" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.514», "b", some 1⟩, rules := [{ kind := .exemption, who := "recipient", what := "exempt from repayment if against equity", cond := ["recipient not at fault", "against equity"], refs := [⟨UsLaw.Cfr.T20.«s30.517», "", none⟩], quote := "would be against equity and good conscience" }] }],
+    worded := [none, some 0, some 1] }
 
-noncomputable def c_s336_12 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s336.12»,
+noncomputable def c_s30_515 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.515»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s336.12», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s336.12», "a", some 0⟩, rules := [{ kind := .effect, who := "employee", what := "considered to have exhausted normal sickness benefits", cond := ["received sickness benefits for 130 days"], amt := "130 days", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s336.12», "b", some 1⟩, rules := [{ kind := .effect, who := "employee", what := "considered to have exhausted normal sickness benefits", cond := ["received benefits equal to base year compensation"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s336.12», "c", some 2⟩, rules := [{ kind := .effect, who := "employee", what := "considered to have exhausted normal sickness benefits", cond := ["received less than maximum and unqualified next year"], quote := "" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s336_13 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s336.13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s336.13», "a", some 0⟩, rules := [{ kind := .effect, who := "employee", what := "not eligible for extended benefits", exc := ["employee has at least 10 service years"], amt := "10 years", quote := "" },
-        { kind := .effect, who := "employee", what := "considered to have 10 years railroad service", cond := ["employee has 120 service months"], amt := "120 months", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s336.13», "b", some 1⟩, rules := [{ kind := .power, who := "Board", what := "determine 10 years railroad service from reports", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s336.13», "c", some 2⟩, rules := [{ kind := .effect, who := "employee", what := "acquires 10 years service on first creditable day", when := "first day creditable in 120th month", quote := "" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s336_14 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s336.14»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s336.14», "a", some 0⟩, rules := [{ kind := .definition, who := "extended benefit period", what := "seven consecutive 14-day registration periods", amt := "7 periods", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s336.14», "b", some 1⟩, rules := [{ kind := .effect, who := "extended benefit period", what := "begins first day after normal benefits exhausted", cond := ["within same benefit year", "after 10 years service"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s336.14», "c", some 2⟩, rules := [{ kind := .effect, who := "extended benefit period", what := "ends on 97th day after beginning", amt := "97 days", quote := "" },
-        { kind := .effect, who := "extended sickness benefit period", what := "terminates day before employee attains age 65", exc := ["continuing to pay unemployment benefits"], when := "employee attains age 65", quote := "" },
-        { kind := .right, who := "employee", what := "receive normal sickness benefits", cond := ["extended period terminates at 65", "rights exist"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s336.14», "d", some 3⟩, rules := [{ kind := .right, who := "employee", what := "receive extended benefits up to 65 days", amt := "65 days", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s30.515», "a", some 0⟩, rules := [{ kind := .effect, who := "OWCP error", what := "does not relieve at-fault recipient", quote := "does not by itself relieve the recipient" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.515», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.515», "b/1", some 2⟩, rules := [{ kind := .power, who := "OWCP", what := "find recipient not at fault", cond := ["recipient relied on written OWCP misinformation"], quote := "OWCP may find that the recipient was" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.515», "b/2", some 3⟩, rules := [{ kind := .power, who := "OWCP", what := "find recipient not at fault", cond := ["OWCP erred calculating impairment or wage-loss"], quote := "OWCP erred in calculating either the percentage" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s336_15 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s336.15»,
+noncomputable def c_s30_516 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.516»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s336.15», "", none⟩, rules := [{ kind := .permission, who := "employee", what := "claim extended benefits on normal claim forms", cond := ["employee has 10 years service", "exhausted normal"], quote := "" },
-        { kind := .exemption, who := "employee", what := "exempted from special application and waiting period", scope := "extended benefits", quote := "" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T20.«s30.516», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.516», "a", some 0⟩, rules := [{ kind := .effect, who := "recovery", what := "defeats purpose of Act", cond := ["recipient needs income for living expenses", "assets <= 2 months"], refs := [⟨UsLaw.Cfr.T20.«s30.516», "b", some 1⟩], quote := "Recovery of an overpayment will defeat the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.516», "b", some 1⟩, rules := [{ kind := .effect, who := "recovery", what := "defeats purpose of Act", cond := ["recipient assets <= 2 months' expenditures", "needs income"], refs := [⟨UsLaw.Cfr.T20.«s30.516», "a", some 0⟩], quote := "recipient's assets do not exceed two months'" }] }],
+    worded := [none, some 0, some 1] }
 
-noncomputable def c_s336_16 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s336.16»,
+noncomputable def c_s30_517 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.517»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s336.16», "", none⟩, rules := [{ kind := .duty, who := "Board", what := "notify employee of extended period dates", when := "upon determining employee is eligible", quote := "" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T20.«s30.517», "a", some 0⟩, rules := [{ kind := .effect, who := "recovery", what := "against equity if causing severe financial hardship", quote := "Recovery of an overpayment is considered to" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.517», "b", some 1⟩, rules := [{ kind := .effect, who := "recovery", what := "against equity if recipient detrimentally relied", quote := "gives up a valuable right or changes" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.517», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "recipient", what := "establish valuable right relinquished", quote := "To establish that a valuable right has" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.517», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "recipient", what := "establish position changed for worse", quote := "To establish that a recipient's position has" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s336_2 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s336.2»,
+noncomputable def c_s30_518 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.518»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s336.2», "a", some 0⟩, rules := [{ kind := .right, who := "qualified employee", what := "receive benefits for up to 130 days", cond := ["waiting period satisfied"], amt := "130 days", refs := [⟨UsLaw.Cfr.T20.«s336.2», "b", some 1⟩], quote := "" },
-        { kind := .right, who := "qualified employee", what := "receive benefits for unemployment days exceeding four", when := "after waiting period and before next year", amt := "up to 10 days per registration period", quote := "" },
-        { kind := .effect, who := "qualified employee", what := "benefit amount is daily benefit rate per day", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s336.2», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Board", what := "pay benefits exceeding base year compensation", refs := [⟨UsLaw.Cfr.T20.«s336.4», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s336.2», "c", some 2⟩, rules := [{ kind := .effect, who := "employee", what := "apply limitations to strike unemployment", cond := ["unemployment due to strike work stoppage"], refs := [⟨UsLaw.Cfr.T20.«s336.2», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s336.2», "b", some 1⟩], quote := "" },
-        { kind := .prohibition, who := "Board", what := "pay benefits for first 14 strike days", amt := "14 days", quote := "" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s336_3 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s336.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s336.3», "", none⟩, rules := [{ kind := .right, who := "qualified employee", what := "receive normal sickness benefits up to 130 days", cond := ["waiting period satisfied", "otherwise eligible"], amt := "130 days", refs := [⟨UsLaw.Cfr.T20.«s336.2», "", none⟩, ⟨UsLaw.Cfr.T20.«s336.4», "", none⟩], quote := "" },
-        { kind := .effect, who := "qualified employee", what := "sickness benefits capped at base year compensation", refs := [⟨UsLaw.Cfr.T20.«s336.4», "", none⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s336_4 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s336.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s336.4», "a", some 0⟩, rules := [{ kind := .effect, who := "employee", what := "base year compensation formula applied: X = $775(A/$600)", amt := "$775 * (A / $600)", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s336.4», "b", some 1⟩, rules := [{ kind := .duty, who := "base year employer", what := "report employee monthly compensation exceeding monthly base", exc := ["reported compensation reaches 130 times daily rate"], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s30.518», "a", some 0⟩, rules := [{ kind := .duty, who := "recipient", what := "provide financial information specified by OWCP", quote := "recipient of the overpayment is responsible for" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.518», "b", some 1⟩, rules := [{ kind := .effect, who := "failure to submit financial info", what := "waiver denied until info furnished", when := "within 30 days of request", quote := "Failure to submit this requested information within" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s336_5 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s336.5»,
+noncomputable def c_s30_519 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.519»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s336.5», "", none⟩, rules := [{ kind := .duty, who := "Board", what := "notify employee of impending normal benefit exhaustion", quote := "" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T20.«s30.519», "a", some 0⟩, rules := [{ kind := .duty, who := "OWCP", what := "issue and send final overpayment decision", refs := [⟨UsLaw.Cfr.T20.«s30.512», "d", some 3⟩], quote := "OWCP will issue a final decision on" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.519», "b", some 1⟩, rules := [{ kind := .exemption, who := "overpayment recovery decision", what := "exempt from subpart D provisions", quote := "provisions of subpart D of this part" }] }],
+    worded := [some 0, some 1] }
 
-noncomputable def c_s340_1 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s340.1»,
+noncomputable def c_s30_520 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.520»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s340.1», "a", some 0⟩, rules := [{ kind := .power, who := "Board", what := "recover overpayments by adjustments in subsequent payments", quote := "recovery by adjustments in subsequent payments" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s340.1», "b", some 1⟩, rules := [{ kind := .effect, who := "remuneration", what := "held to be a special fund in trust", cond := ["notice of benefit payment received before remuneration paid"], quote := "shall be held to be a special" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s340.1», "c", some 2⟩, rules := [{ kind := .effect, who := "benefits", what := "recoverable by Board or diminished", cond := ["employee receives other social insurance payments"], quote := "shall be recoverable by the Board" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s340.1», "d", some 3⟩, rules := [{ kind := .right, who := "Board", what := "reimbursement from sum or damages paid or payable", quote := "shall be entitled to reimbursement" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s340.1», "e", some 4⟩, rules := [{ kind := .power, who := "head of an agency", what := "compromise or suspend/terminate claims under $20,000", quote := "may (1) compromise any such claim" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s30.520», "a", some 0⟩, rules := [{ kind := .duty, who := "recipient", what := "refund overpayment amount to OWCP", cond := ["overpaid recipient entitled to further payments"], when := "error discovered or attention called", quote := "the recipient shall refund to OWCP" },
+        { kind := .duty, who := "OWCP", what := "reduce further lump-sum payments to recover overpayment", cond := ["overpaid recipient entitled to further payments", "no refund is made"], quote := "OWCP shall recover the overpayment by" },
+        { kind := .duty, who := "OWCP", what := "decrease later EEOICPA payments with respect to illness", cond := ["recipient dies before collection completed"], quote := "further collection shall be made by" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.520», "b", some 1⟩, rules := [{ kind := .duty, who := "recipient", what := "refund overpayment amount to OWCP", cond := ["OWCP unable to reduce current compensation"], when := "error discovered or attention called", refs := [⟨UsLaw.Usc.T31.«s3701», "", none⟩], quote := "the recipient shall refund to OWCP" },
+        { kind := .permission, who := "OWCP", what := "report overpayment to Internal Revenue Service as income", cond := ["OWCP unable to reduce current compensation"], quote := "may be reported to the Internal" },
+        { kind := .power, who := "OWCP", what := "recover overpayment through available means or referral", cond := ["recipient fails to make refund"], quote := "OWCP may recover the overpayment through" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s30_600 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.600»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.600», "a", some 0⟩, rules := [{ kind := .permission, who := "claimant", what := "appoint one individual in writing to represent interests", quote := "a claimant may appoint one individual" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.600», "b", some 1⟩, rules := [{ kind := .prohibition, who := "OWCP", what := "recognize another representative | until: claimant withdraws authorization of first individual", refs := [⟨UsLaw.Cfr.T20.«s30.601», "", none⟩], quote := "OWCP will not recognize another individual" },
+        { kind := .definition, who := "representative", what := "does not include person having only power of attorney", scope := "/us/cfr/t20/s30.600/b", quote := "“representative” does not include a person" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.600», "c", some 2⟩, rules := [{ kind := .power, who := "representative", what := "make request or give direction regarding claims process", cond := ["properly appointed and recognized by OWCP"], quote := "may make a request or give" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.600», "c/1", some 3⟩, rules := [{ kind := .effect, who := "notice requirement", what := "fully satisfied if served on properly appointed representative", refs := [⟨UsLaw.Cfr.T20.«s30.600», "c", some 2⟩], quote := "fully satisfied if served on the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.600», "c/2", some 4⟩, rules := [{ kind := .prohibition, who := "representative", what := "sign Form EE-1, Form EE-2, or Form EN-20", refs := [⟨UsLaw.Cfr.T20.«s30.100», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s30.101», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s30.505», "c", some 8⟩], quote := "does not have authority to sign" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s340_2 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s340.2»,
+noncomputable def c_s30_601 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.601»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s340.2», "", none⟩, rules := [{ kind := .definition, who := "amount recoverable", what := "unemployment, sickness, or maternity benefits recoverable under RUIA", refs := [⟨UsLaw.Cfr.T20.«s340.2», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s340.2», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s340.2», "c", some 2⟩, ⟨UsLaw.Cfr.T20.«s340.2», "d", some 3⟩], quote := "an “amount recoverable” is an amount" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s340.2», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s340.2», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s340.2», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s340.2», "d", some 3⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T20.«s30.601», "", none⟩, rules := [{ kind := .permission, who := "claimant", what := "authorize any individual to represent claimant under EEOICPA", exc := ["representation violates law or OWCP conflict standards"], refs := [⟨UsLaw.Usc.T18.«s205», "", none⟩, ⟨UsLaw.Usc.T18.«s208», "", none⟩], quote := "A claimant may authorize any individual" },
+        { kind := .prohibition, who := "authorized representatives", what := "have private non-representational financial interests in client claims", quote := "prohibited from having private, non-representational financial" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.601», "a", some 0⟩, rules := [{ kind := .permission, who := "Federal employee", what := "act as representative for immediate family members", cond := ["no fee or gratuity charged"], quote := "A Federal employee may act as" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.601», "b", some 1⟩, rules := [{ kind := .permission, who := "Federal employee", what := "act as representative while acting as union representative", cond := ["no fee or gratuity charged"], quote := "While acting as a union representative" }] }],
+    worded := [none, some 0, some 1] }
 
-noncomputable def c_s340_3 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s340.3»,
+noncomputable def c_s30_602 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.602»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s340.3», "", none⟩, rules := [{ kind := .duty, who := "Board", what := "recover amounts recoverable", exc := ["recovery waived or compromise approved"], refs := [⟨UsLaw.Cfr.T20.«s340.10», "", none⟩, ⟨UsLaw.Cfr.T20.«s340.13», "", none⟩], quote := "Amounts recoverable shall be recovered in" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s30.602», "", none⟩, rules := [{ kind := .permission, who := "representative", what := "charge claimant fee for services and associated costs", quote := "A representative may charge the claimant" },
+        { kind := .effect, who := "fee and other costs", what := "claimant solely responsible for paying; OWCP not liable", quote := "The claimant is solely responsible for" }] }],
     worded := [none] }
 
-noncomputable def c_s340_4 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s340.4»,
+noncomputable def c_s30_603 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.603»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s340.4», "", none⟩, rules := [{ kind := .permission, who := "Board", what := "recover by methods described in §§ 340.5 through 340.8", refs := [⟨UsLaw.Cfr.T20.«s340.5», "", none⟩, ⟨UsLaw.Cfr.T20.«s340.6», "", none⟩, ⟨UsLaw.Cfr.T20.«s340.7», "", none⟩, ⟨UsLaw.Cfr.T20.«s340.8», "", none⟩], quote := "may be recovered by any one" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s30.603», "a", some 0⟩, rules := [{ kind := .prohibition, who := "representative", what := "receive fees exceeding percentage limits of lump-sum payment", refs := [⟨UsLaw.Cfr.T20.«s30.603», "b", some 1⟩], quote := "representative may not receive, for services" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.603», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.603», "b/1", some 2⟩, rules := [{ kind := .effect, who := "fee percentage limit", what := "2 percent for filing initial claim with OWCP", cond := ["representative retained prior to initial claim filing"], amt := "2%", quote := "2 percent for the filing of" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.603», "b/2", some 3⟩, rules := [{ kind := .effect, who := "fee percentage limit", what := "10 percent of difference regarding objections to recommended decision", amt := "10%", quote := "10 percent of the difference between" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.603», "c/1", some 5⟩, rules := [{ kind := .penalty, who := "representative", what := "fine of not more than $5,000 for violating section", amt := "<=$5000", quote := "shall be fined not more than" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.603», "c/2", some 6⟩, rules := [{ kind := .power, who := "Department of Justice", what := "prosecute violations of representative fee limitation", quote := "The authority to prosecute violations of" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.603», "d", some 7⟩, rules := [{ kind := .exemption, who := "representative", what := "fee limitations do not apply to District Court review proceedings", refs := [⟨UsLaw.Cfr.T20.«s30.316», "d", some 3⟩], quote := "fee limitations described in this section" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7] }
+
+noncomputable def c_s30_605 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.605»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.605», "", none⟩, rules := [{ kind := .effect, who := "United States", what := "subrogated to individual's right or claim against liable third parties", cond := ["illness caused by non-exempt person or entity"], quote := "United States is subrogated for the" }] }],
     worded := [none] }
 
-noncomputable def c_s340_5 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s340.5»,
+noncomputable def c_s30_606 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.606»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s340.5», "", none⟩, rules := [{ kind := .right, who := "Board", what := "require amounts recoverable be immediately repaid in cash", quote := "right to require that amounts recoverable" },
-        { kind := .right, who := "debtor", what := "repay amount recoverable immediately and fully in cash", quote := "debtor shall have the absolute right" },
-        { kind := .permission, who := "Board", what := "accept payment in regular installments", cond := ["debtor financially unable to pay lump sum"], quote := "payment may be accepted in regular" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s30.606», "", none⟩, rules := [{ kind := .duty, who := "person", what := "notify OWCP of receipt of money or property from settlement", cond := ["accepted EEOICPA claim or received EEOICPA benefits"], quote := "is required to notify OWCP of" }] }],
     worded := [none] }
 
-noncomputable def c_s340_6 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s340.6»,
+noncomputable def c_s30_607 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.607»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s340.6», "", none⟩, rules := [{ kind := .permission, who := "Board", what := "recover amount recoverable by setoff against subsequent payments", quote := "may be recovered by setoff against" },
-        { kind := .duty, who := "Board", what := "recover balance from estate or heirs", cond := ["individual dies before recovery completed"], quote := "such recovery shall be made from" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s30.607», "", none⟩, rules := [{ kind := .effect, who := "structured settlement recovery", what := "present value of right to receive all scheduled payments", quote := "recovery to be reported is the" }] }],
     worded := [none] }
 
-noncomputable def c_p401_app_Appendix_A_to_Part_401 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«p401/app-Appendix-A-to-Part-401»,
+noncomputable def c_s30_608 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.608»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«p401/app-Appendix-A-to-Part-401», "a", some 0⟩, rules := [{ kind := .duty, who := "SSA employee", what := "be aware of Privacy Act responsibilities", refs := [⟨UsLaw.Usc.T5.«s552a», "", none⟩], quote := "" },
-        { kind := .duty, who := "SSA", what := "provide Privacy Act instruction to all new employees", quote := "" },
-        { kind := .duty, who := "supervisor", what := "ensure employees using record systems know responsibilities and updates", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«p401/app-Appendix-A-to-Part-401», "b/1", some 2⟩, rules := [{ kind := .duty, who := "employee", what := "guard against improper disclosure of Privacy Act records", quote := "" },
-        { kind := .penalty, who := "employee", what := "disciplinary action or criminal prosecution for Privacy Act violations", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«p401/app-Appendix-A-to-Part-401», "b/2", some 3⟩, rules := [{ kind := .effect, who := "SSA", what := "civil liability for specified record actions", refs := [⟨UsLaw.Cfr.T20.«s401.65», "", none⟩, ⟨UsLaw.Cfr.T20.«s401.70», "", none⟩, ⟨UsLaw.Cfr.T20.«p401/app-Appendix-A-to-Part-401», "c", some 4⟩, ⟨UsLaw.Cfr.T20.«p401/app-Appendix-A-to-Part-401», "d", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«p401/app-Appendix-A-to-Part-401», "c", some 4⟩, rules := [{ kind := .effect, who := "SSA", what := "civil liability for adverse determination based on inaccurate records", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«p401/app-Appendix-A-to-Part-401», "d", some 5⟩, rules := [{ kind := .effect, who := "SSA", what := "civil liability for noncompliance having adverse effect on individual", refs := [⟨UsLaw.Usc.T5.«s552a», "", none⟩], quote := "" },
-        { kind := .penalty, who := "officer or employee", what := "misdemeanor fine up to $5,000 for willful unauthorized disclosure", amt := "$5000", refs := [⟨UsLaw.Usc.T5.«s552a», "i", some 112⟩], quote := "" },
-        { kind := .penalty, who := "officer or employee", what := "misdemeanor fine up to $5,000 for willful unnotified system maintenance", amt := "$5000", refs := [⟨UsLaw.Usc.T5.«s552a», "i", some 112⟩], quote := "" },
-        { kind := .prohibition, who := "employee", what := "disclose records without specific supervisor authorization", exc := ["public record or FOIA available"], refs := [⟨UsLaw.Cfr.T20.«p401/app-Appendix-A-to-Part-401», "d/1", some 6⟩, ⟨UsLaw.Cfr.T20.«p401/app-Appendix-A-to-Part-401», "d/2", some 7⟩, ⟨UsLaw.Cfr.T20.«p401/app-Appendix-A-to-Part-401», "d/3", some 8⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«p401/app-Appendix-A-to-Part-401», "d/1", some 6⟩, rules := [{ kind := .effect, who := "record", what := "name and title of individual are public record", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«p401/app-Appendix-A-to-Part-401», "d/2", some 7⟩, rules := [{ kind := .effect, who := "record", what := "grade classification and annual salary rate are public record", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«p401/app-Appendix-A-to-Part-401», "d/3", some 8⟩, rules := [{ kind := .effect, who := "record", what := "position description is public record", quote := "" },
-        { kind := .duty, who := "employee", what := "disclose records listed in FOI regulation and refer other requests", quote := "" },
-        { kind := .duty, who := "Systems Employee", what := "be informed of duties and report misuses to supervisors", quote := "" },
-        { kind := .duty, who := "Systems Employee", what := "disclose SSA records only to employees with need to know", quote := "" },
-        { kind := .duty, who := "Systems Employee", what := "maintain records as accurately as practicable", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«p401/app-Appendix-A-to-Part-401», "e", some 9⟩, rules := [{ kind := .duty, who := "Systems Employee", what := "consult supervisor when in doubt regarding Privacy Act compliance", quote := "" },
-        { kind := .prohibition, who := "Systems Employee", what := "disclose system records without consent or § 401.110 permission", refs := [⟨UsLaw.Cfr.T20.«s401.110», "", none⟩], quote := "" },
-        { kind := .prohibition, who := "Systems Employee", what := "permit unauthorized individuals in controlled areas", quote := "" },
-        { kind := .prohibition, who := "Systems Employee", what := "knowingly or willfully take action risking civil liability", quote := "" },
-        { kind := .prohibition, who := "Systems Employee", what := "arrange system of records without reasonable maintenance efforts", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«p401/app-Appendix-A-to-Part-401», "e/1", some 10⟩, rules := [{ kind := .prohibition, who := "Contracting Officer", what := "contract for system without ensuring Privacy Act compliance capability", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«p401/app-Appendix-A-to-Part-401», "e/2", some 11⟩, rules := [{ kind := .duty, who := "Contracting Officer", what := "review proposed system operation contracts and include Privacy Act provisions", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«p401/app-Appendix-A-to-Part-401», "e/3", some 12⟩, rules := [{ kind := .duty, who := "Contracting Officer", what := "determine appropriateness of misuse prevention provisions in service contracts", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«p401/app-Appendix-A-to-Part-401», "f", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«p401/app-Appendix-A-to-Part-401», "f/1", some 14⟩, rules := [{ kind := .duty, who := "system manager", what := "respond to notification, access, disclosure, or amendment requests timely", refs := [⟨UsLaw.Cfr.T20.«s401.40», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«p401/app-Appendix-A-to-Part-401», "f/2", some 15⟩, rules := [{ kind := .duty, who := "system manager", what := "make record amendments accurately and timely", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«p401/app-Appendix-A-to-Part-401», "f/3", some 16⟩, rules := [{ kind := .duty, who := "system manager", what := "inform prior recipients of record correction", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«p401/app-Appendix-A-to-Part-401», "f/4", some 17⟩, rules := [{ kind := .duty, who := "system manager", what := "associate disagreement statement with record and transmit to recipients", quote := "" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s340_10 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s340.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s340.10», "a", some 0⟩, rules := [{ kind := .permission, who := "Board", what := "waive recovery of erroneous payments", cond := ["individual without fault", "recovery contrary to purpose or inequitable"], refs := [⟨UsLaw.Cfr.T20.«s340.10», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s340.10», "a/2", some 2⟩], quote := "there shall be no recovery in" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s340.10», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s340.10», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s340.10», "b/1", some 4⟩, rules := [{ kind := .definition, who := "Fault", what := "defect of judgment or conduct from inattention/bad faith", quote := "Fault means a defect of judgment" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s340.10», "b/2", some 5⟩, rules := [{ kind := .procedure, who := "Board", what := "consider all circumstances surrounding erroneous payments", quote := "factors the Board will consider are" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s340.10», "b/3", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s340.10», "b/3/i", some 7⟩, rules := [{ kind := .effect, who := "individual", what := "found at fault for failure to furnish material information", quote := "Failure to furnish information which the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s340.10», "b/3/ii", some 8⟩, rules := [{ kind := .effect, who := "individual", what := "found at fault for knowing incorrect statement", quote := "An incorrect statement made by the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s340.10», "b/3/iii", some 9⟩, rules := [{ kind := .effect, who := "individual", what := "found at fault for failure to return incorrect payment", quote := "Failure to return a payment which" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s340.10», "c/1", some 11⟩, rules := [{ kind := .effect, who := "purpose of the Act", what := "defeated when recovered from income/resources needed for living expenses", quote := "purpose of the Act is defeated" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s340.10», "c/2", some 12⟩, rules := [{ kind := .definition, who := "income", what := "funds reasonably considered available for individual's use", quote := "income includes any funds which may" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s340.10», "c/2/i", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s340.10», "c/2/ii", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s340.10», "c/2/iii", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s340.10», "c/2/iv", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s340.10», "c/3", some 17⟩, rules := [{ kind := .definition, who := "resources", what := "liquid assets including cash, stocks, bonds, accounts, accruals", quote := "resources include, but are not limited" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s340.10», "c/4", some 18⟩, rules := [{ kind := .procedure, who := "Board", what := "consider discretionary nature of expenses in reasonableness review", quote := "Board will consider the discretionary nature" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s340.10», "c/4/i", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s340.10», "c/4/ii", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s340.10», "c/4/iii", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s340.10», "c/4/iv", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s340.10», "c/5", some 23⟩, rules := [{ kind := .effect, who := "recovery of lesser amount", what := "does not defeat purpose if living expenses covered", quote := "recovery of the lesser amount does" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s340.10», "d", some 24⟩, rules := [{ kind := .effect, who := "recovery", what := "against equity or good conscience if debtor detrimentally relied", quote := "Recovery is considered to be against" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s340.10», "e/1", some 26⟩, rules := [{ kind := .exemption, who := "debtor", what := "denied waiver if sought from non-employee under 2(f)/12(o)", quote := "no right to waiver of recovery" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s340.10», "e/2", some 27⟩, rules := [{ kind := .exemption, who := "amount recoverable", what := "not subject to waiver if under 10x daily rate", amt := "<= 10 times daily rate", quote := "amount recoverable is not subject to" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s340.10», "e/3", some 28⟩, rules := [{ kind := .exemption, who := "amount recoverable", what := "not subject to waiver when offset against RRA accruals", quote := "amount recoverable is not subject to" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s340.10», "e/4", some 29⟩, rules := [{ kind := .exemption, who := "amount recoverable", what := "not subject to waiver up to accumulated Federal benefits", quote := "is not subject to waiver. Any" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 26, some 27, some 28, some 29] }
-
-noncomputable def c_s340_11 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s340.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s340.11», "", none⟩, rules := [{ kind := .power, who := "Board", what := "waive specific recovery methods while retaining others", cond := ["individual without fault", "waived methods inequitable"], quote := "Board may waive any right to" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s30.608», "", none⟩, rules := [{ kind := .effect, who := "subrogated amount", what := "total OWCP payments less medical file reviews and certain exams", quote := "subrogated amount of a specific claim" }] }],
     worded := [none] }
 
-noncomputable def c_s340_12 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s340.12»,
+noncomputable def c_s30_609 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.609»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s340.12», "", none⟩, rules := [{ kind := .effect, who := "waiver", what := "is within judgment of Board and not a right", refs := [⟨UsLaw.Cfr.T20.«s340.10», "", none⟩, ⟨UsLaw.Cfr.T20.«s340.11», "", none⟩], quote := "waiver under § 340.10 or §" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s30.609», "", none⟩, rules := [{ kind := .effect, who := "medical malpractice recovery", what := "treated as recovery that must be reported to OWCP", quote := "treated as a recovery that must" }] }],
     worded := [none] }
 
-noncomputable def c_s340_13 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s340.13»,
+noncomputable def c_s30_610 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.610»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s340.13», "", none⟩, rules := [{ kind := .power, who := "Board or designee", what := "compromise an amount recoverable", exc := ["indication of fraud, false claim, or misrepresentation"], amt := "<= $100,000", quote := "Board or its designee may compromise" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s30.610», "", none⟩, rules := [{ kind := .effect, who := "insurance policy payments", what := "not considered recovery that must be reported to OWCP", cond := ["policy purchased by someone other than liable third party"], quote := "not considered a recovery that must" }] }],
     worded := [none] }
 
-noncomputable def c_s340_14 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s340.14»,
+noncomputable def c_s30_611 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.611»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s340.14», "", none⟩, rules := [{ kind := .procedure, who := "Board", what := "consider listed factors in approving a compromise", refs := [⟨UsLaw.Cfr.T20.«s340.14», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s340.14», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s340.14», "c", some 2⟩, ⟨UsLaw.Cfr.T20.«s340.14», "d", some 3⟩], quote := "following indicate the character of reasons" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s340.14», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s340.14», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s340.14», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s340.14», "d", some 3⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s340_15 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s340.15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s340.15», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s340.15», "a", some 0⟩, rules := [{ kind := .permission, who := "Board", what := "suspend collection action temporarily under specified conditions", quote := "Collection action on a Board claim" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s340.15», "b", some 1⟩, rules := [{ kind := .permission, who := "Board", what := "terminate collection action under specified conditions", refs := [⟨UsLaw.Cfr.T20.«s340.15», "b/1", some 2⟩, ⟨UsLaw.Cfr.T20.«s340.15», "b/2", some 3⟩, ⟨UsLaw.Cfr.T20.«s340.15», "b/3", some 4⟩, ⟨UsLaw.Cfr.T20.«s340.15», "b/4", some 5⟩], quote := "Collection action may be terminated when" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s340.15», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s340.15», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s340.15», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s340.15», "b/4", some 5⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s340_16 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s340.16»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s340.16», "a", some 0⟩, rules := [{ kind := .duty, who := "Associate Executive Director", what := "take steps to collect delinquent debts due under Act", exc := ["debt classed as uncollectible"], when := "not later than July 1, 1985", quote := "shall take steps to collect all" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s340.16», "b", some 1⟩, rules := [{ kind := .duty, who := "employer or payer", what := "remit reimbursement due within 30 days of payment", when := "within 30 days", quote := "shall be the duty of every" },
-        { kind := .penalty, who := "employer or payer", what := "liable for interest and penalties for failure to remit", when := "after 30 days", quote := "subject the employer or other person" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s30.611», "a", some 0⟩, rules := [{ kind := .effect, who := "accepted medical conditions", what := "treated as same illness for offset computation, excluding medical malpractice", quote := "treated as the same illness for" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.611», "b", some 1⟩, rules := [{ kind := .power, who := "OWCP", what := "determine whether third-party recoveries attribute to separate conditions", cond := ["illness caused under legal liability of multiple non-exempt persons"], quote := "OWCP will determine whether recoveries received" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s340_7 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s340.7»,
+noncomputable def c_s30_615 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.615»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s340.7», "", none⟩, rules := [{ kind := .duty, who := "Board", what := "deduct all unrecovered amounts recoverable from gross residual", scope := "residual lump sum computation", quote := "Board shall include in the benefits" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s30.615», "a", some 0⟩, rules := [{ kind := .effect, who := "claimant", what := "disqualified from Part B benefits by tort suit against covered entities", exc := ["claim terminated per §§ 30.616 through 30.619"], refs := [⟨UsLaw.Cfr.T20.«s30.616», "", none⟩, ⟨UsLaw.Cfr.T20.«s30.617», "", none⟩, ⟨UsLaw.Cfr.T20.«s30.618», "", none⟩, ⟨UsLaw.Cfr.T20.«s30.619», "", none⟩], quote := "will disqualify that otherwise eligible individual" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.615», "b", some 1⟩, rules := [{ kind := .definition, who := "claim arising out of employee's exposure", what := "includes claims derivative of employment-related exposure like loss of consortium", quote := "used in paragraph (a) of this" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.615», "c", some 2⟩, rules := [{ kind := .effect, who := "remaining tort suit", what := "proceeding with non-exposure portion does not disqualify claimant", cond := ["exposure claims terminated per §§ 30.616 through 30.619"], refs := [⟨UsLaw.Cfr.T20.«s30.616», "", none⟩, ⟨UsLaw.Cfr.T20.«s30.617», "", none⟩, ⟨UsLaw.Cfr.T20.«s30.618», "", none⟩, ⟨UsLaw.Cfr.T20.«s30.619», "", none⟩], quote := "will not disqualify an otherwise eligible" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s30_616 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.616»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.616», "a", some 0⟩, rules := [{ kind := .exemption, who := "claimant", what := "not disqualified from EEOICPA benefits if pre-10/30/2000 suit terminated", cond := ["suit described in § 30.615 terminated prior to 12/28/2001"], refs := [⟨UsLaw.Cfr.T20.«s30.615», "", none⟩], quote := "will not be disqualified from receiving" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.616», "b", some 1⟩, rules := [{ kind := .effect, who := "claimant", what := "disqualified from Part B benefits if pending suit not timely dismissed", cond := ["pre-10/30/2000 suit pending as of 12/28/2001"], exc := ["exposure claims dismissed prior to 12/31/2003"], refs := [⟨UsLaw.Cfr.T20.«s30.615», "", none⟩], quote := "will be disqualified from receiving any" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s30_617 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.617»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.617», "a", some 0⟩, rules := [{ kind := .effect, who := "claimant", what := "disqualified from Part B benefits unless exposure claims timely dismissed", cond := ["§ 30.615 tort suit filed between 10/30/2000 and 12/28/2001"], exc := ["exposure claims dismissed on or before permissible date"], refs := [⟨UsLaw.Cfr.T20.«s30.615», "", none⟩, ⟨UsLaw.Cfr.T20.«s30.617», "b", some 1⟩], quote := "will be disqualified from receiving any" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.617», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.617», "b/1", some 2⟩, rules := [{ kind := .effect, who := "last permissible date", what := "April 30, 2003", quote := "April 30, 2003; or" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.617», "b/2", some 3⟩, rules := [{ kind := .effect, who := "last permissible date", what := "30 months after first awareness of illness connection", quote := "date that is 30 months after" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s30_618 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.618»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.618», "a", some 0⟩, rules := [{ kind := .effect, who := "claimant", what := "disqualified from Part B benefits if judgment entered against them", cond := ["§ 30.615 tort suit filed after 12/28/2001"], refs := [⟨UsLaw.Cfr.T20.«s30.615», "", none⟩], quote := "disqualified from receiving any benefits under" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.618», "b", some 1⟩, rules := [{ kind := .effect, who := "claimant", what := "disqualified from Part B benefits unless exposure claims dismissed prior to judgment", cond := ["§ 30.615 tort suit filed after 12/28/2001"], exc := ["exposure claims dismissed on or before permissible date"], refs := [⟨UsLaw.Cfr.T20.«s30.615», "", none⟩, ⟨UsLaw.Cfr.T20.«s30.618», "c", some 2⟩], quote := "also be disqualified from receiving any" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.618», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.618», "c/1", some 3⟩, rules := [{ kind := .effect, who := "last permissible date", what := "April 30, 2003", quote := "April 30, 2003; or" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.618», "c/2", some 4⟩, rules := [{ kind := .effect, who := "last permissible date", what := "30 months after first awareness of illness connection", quote := "date that is 30 months after" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s30_619 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.619»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.619», "", none⟩, rules := [{ kind := .effect, who := "non-beneficiary parties to tort suit", what := "not required to comply with termination requirements of §§ 30.616–30.618", refs := [⟨UsLaw.Cfr.T20.«s30.615», "", none⟩, ⟨UsLaw.Cfr.T20.«s30.616», "", none⟩, ⟨UsLaw.Cfr.T20.«s30.617», "", none⟩, ⟨UsLaw.Cfr.T20.«s30.618», "", none⟩], quote := "would not have to comply with" }] }],
     worded := [none] }
 
-noncomputable def c_s340_8 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s340.8»,
+noncomputable def c_s30_620 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.620»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s340.8», "", none⟩, rules := [{ kind := .permission, who := "Board", what := "recover by permanently reducing annuity payable under RRA", quote := "Recovery under this part may be" },
-        { kind := .prohibition, who := "Board", what := "require individual to take actuarial adjustment", quote := "Board cannot require any individual to" },
-        { kind := .effect, who := "actuarial adjustment", what := "effective upon negotiation of first adjusted annuity check", quote := "does not become effective until the" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s30.620», "", none⟩, rules := [{ kind := .duty, who := "OWCP", what := "require claimant affidavit regarding qualifying tort suit prior to Part B payment", quote := "OWCP will require each claimant to" },
+        { kind := .power, who := "OWCP", what := "require submission of supporting evidence to confirm affidavit particulars", quote := "OWCP may also require the submission" }] }],
     worded := [none] }
 
-noncomputable def c_s340_9 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s340.9»,
+noncomputable def c_s30_625 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.625»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s340.9», "", none⟩, rules := [{ kind := .effect, who := "adjustment", what := "constitutes recovery of the amount recoverable", refs := [⟨UsLaw.Cfr.T20.«s340.8», "", none⟩], quote := "Adjustment by the method described in" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s30.625», "", none⟩, rules := [{ kind := .definition, who := "coordination of benefits", what := "reduction of Part E compensation reflecting state workers' compensation benefits", refs := [⟨UsLaw.Usc.T42.«s7385s–11», "", none⟩], quote := "“coordination of benefits” under Part E" }] }],
     worded := [none] }
 
-noncomputable def c_s341_1 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s341.1»,
+noncomputable def c_s30_626 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.626»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s341.1», "", none⟩, rules := [{ kind := .effect, who := "Board", what := "acquires lien upon sum or damages paid or payable", when := "after notice in accordance with part", quote := "Board shall have a lien upon" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s30.626», "a", some 0⟩, rules := [{ kind := .duty, who := "OWCP", what := "reduce Part E compensation by state workers' compensation benefits minus costs", quote := "OWCP will reduce the compensation payable" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.626», "b", some 1⟩, rules := [{ kind := .duty, who := "OWCP", what := "require Part E claimants to provide affidavits reporting state benefits", quote := "OWCP shall require the covered Part" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.626», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.626», "c/1", some 3⟩, rules := [{ kind := .procedure, who := "OWCP", what := "determine dollar value of state benefits excluding medical and rehab", quote := "OWCP will first determine the dollar" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.626», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.626», "c/2/i", some 5⟩, rules := [{ kind := .effect, who := "allowable deductions", what := "reasonable costs incurred obtaining state benefits including attorney's fees and costs", quote := "Allowable deductions consist of reasonable costs" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.626», "c/2/ii", some 6⟩, rules := [{ kind := .procedure, who := "OWCP", what := "reduce unpaid monetary payments and future medical benefits dollar-for-dollar", quote := "OWCP will reduce such benefits on" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.626», "c/3", some 7⟩, rules := [{ kind := .exemption, who := "Part E compensation", what := "coordination of benefits does not apply if covered and non-covered benefits mixed", quote := "coordination of benefits will not occur" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s30_627 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.627»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.627», "", none⟩, rules := [{ kind := .power, who := "OWCP", what := "waive requirement to coordinate Part E benefits with state benefits", cond := ["administrative costs and burdens justify waiver"], quote := "waiver to the requirement to coordinate" }] }],
     worded := [none] }
 
-noncomputable def c_s341_2 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s341.2»,
+noncomputable def c_s30_700 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.700»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s341.2», "a", some 0⟩, rules := [{ kind := .definition, who := "sum or damages paid or payable", what := "money recovered by employee on claim of liability", quote := "term “sum or damages paid or" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s341.2», "b", some 1⟩, rules := [{ kind := .exemption, who := "sum or damages paid or payable", what := "excludes property loss, lost time, wrongful death, and insurance", refs := [⟨UsLaw.Cfr.T20.«s341.2», "b/1", some 2⟩, ⟨UsLaw.Cfr.T20.«s341.2», "b/2", some 3⟩, ⟨UsLaw.Cfr.T20.«s341.2», "b/3", some 4⟩, ⟨UsLaw.Cfr.T20.«s341.2», "b/4", some 5⟩, ⟨UsLaw.Cfr.T20.«s341.2», "b/5", some 6⟩], quote := "term “sum or damages paid or" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s341.2», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s341.2», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s341.2», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s341.2», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s341.2», "b/5", some 6⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s30.700», "a", some 0⟩, rules := [{ kind := .duty, who := "all providers", what := "enroll with OWCP to access authorization system and submit bills", quote := "All providers must enroll with OWCP" },
+        { kind := .duty, who := "provider", what := "maintain documentary evidence of satisfying licensure and regulatory requirements", quote := "provider must maintain documentary evidence indicating" },
+        { kind := .duty, who := "provider", what := "notify OWCP immediately if enrollment information changes", quote := "required to notify OWCP immediately if" },
+        { kind := .duty, who := "medical officers, physicians, and hospitals", what := "keep records of all EEOICPA cases treated | until: information supplied to OWCP or 10 years after creation", quote := "required to keep records of all" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.700», "b", some 1⟩, rules := [{ kind := .duty, who := "medical provider", what := "request prior authorization from OWCP where required for procedure", quote := "authorization must be requested from OWCP" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.700», "c", some 2⟩, rules := [{ kind := .duty, who := "provider", what := "submit bills via portal including Provider Number/ID after enrollment", quote := "provider must submit all medical bills" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s30_701 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.701»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.701», "a", some 0⟩, rules := [{ kind := .duty, who := "provider", what := "support charges with medical evidence", exc := ["treatment and supplies provided by nursing homes"], refs := [⟨UsLaw.Cfr.T20.«s30.700», "", none⟩], quote := "All charges for medical and surgical treatment" },
+        { kind := .power, who := "OWCP", what := "withhold payment for services", when := "report or evidence is not provided", quote := "OWCP may withhold payment for services" },
+        { kind := .duty, who := "physician or provider", what := "itemize charges and submit form promptly", quote := "The physician or provider shall itemize" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.701», "b", some 1⟩, rules := [{ kind := .duty, who := "provider", what := "identify each service performed using designated code", quote := "The provider shall identify each service" },
+        { kind := .power, who := "OWCP", what := "determine which codes may be utilized", quote := "OWCP has discretion to determine" },
+        { kind := .power, who := "OWCP", what := "create and supply specific procedure codes", quote := "OWCP also has the authority" },
+        { kind := .prohibition, who := "provider", what := "not use OWCP-created code for unauthorized services", quote := "A provider may not use" },
+        { kind := .effect, who := "OWCP", what := "return or deny bill when no code submitted", cond := ["no code is submitted"], quote := "When no code is submitted" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.701», "c", some 2⟩, rules := [{ kind := .duty, who := "provider", what := "state diagnosed condition and ICD-9-CM diagnostic code", cond := ["professional charges billed on Form OWCP-1500"], quote := "For professional charges billed on Form" },
+        { kind := .duty, who := "provider", what := "submit separate bill when discharged or monthly", cond := ["treatment necessary for over 30 days"], quote := "A separate bill shall be submitted" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.701», "c/1/i", some 4⟩, rules := [{ kind := .duty, who := "hospitals", what := "submit charges promptly on specified forms", quote := "Hospitals shall submit charges for both" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.701», "c/1/ii", some 5⟩, rules := [{ kind := .power, who := "OWCP", what := "adopt Home Health Prospective Payment System", quote := "OWCP may adopt a Home Health" },
+        { kind := .duty, who := "home health care providers", what := "submit bills on Form OWCP-04 or UB-04", cond := ["OWCP adopts HHPPS"], quote := "home health care providers will be required" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.701», "c/2", some 6⟩, rules := [{ kind := .duty, who := "pharmacies", what := "itemize charges on bills and submit promptly", quote := "Pharmacies shall itemize charges for prescription" },
+        { kind := .duty, who := "pharmacies", what := "include all required data elements in bills", quote := "Bills for prescription medications must include" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.701», "c/3", some 7⟩, rules := [{ kind := .duty, who := "nursing homes", what := "itemize charges on billhead stationery and submit", quote := "Nursing homes shall itemize charges for" },
+        { kind := .effect, who := "charges", what := "subject to applicable OWCP fee schedule", quote := "Such charges shall be subject to" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.701», "d", some 8⟩, rules := [{ kind := .effect, who := "provider", what := "signifies service was performed, necessary, and properly billed", when := "submitting bill or accepting payment", quote := "By submitting a bill and/or accepting" },
+        { kind := .duty, who := "provider", what := "comply with all subpart regulations", when := "submitting bill or accepting payment", quote := "provider thereby agrees to comply" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.701», "e", some 9⟩, rules := [{ kind := .duty, who := "provider", what := "itemize, sign, and identify procedures by code", quote := "bills submitted by providers must: Be" },
+        { kind := .power, who := "OWCP", what := "deny bill lacking required items", quote := "Otherwise, OWCP may deny the bill" },
+        { kind := .duty, who := "provider", what := "correct and resubmit denied bill", quote := "provider must correct and resubmit the" },
+        { kind := .effect, who := "OWCP payment decision", what := "final when issued and not subject to appeal", quote := "The decision of OWCP whether to" }] }],
+    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s30_702 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.702»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.702», "a", some 0⟩, rules := [{ kind := .duty, who := "employee", what := "submit reimbursement request on Form OWCP-915", cond := ["employee paid bills for covered services"], refs := [⟨UsLaw.Cfr.T20.«s30.700», "", none⟩], quote := "he or she must submit a" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.702», "a/1", some 1⟩, rules := [{ kind := .duty, who := "provider", what := "state diagnosed condition and HCPCS/CPT code", quote := "The provider of such service shall" },
+        { kind := .effect, who := "reimbursement request", what := "denied if no code or description received", cond := ["no code or description received"], quote := "OWCP will deny the reimbursement request" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.702», "a/2", some 2⟩, rules := [{ kind := .duty, who := "employee", what := "accompany request with evidence of payment to provider", quote := "The reimbursement request must be accompanied" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.702», "b", some 3⟩, rules := [{ kind := .duty, who := "employee", what := "use Form OWCP-915 and submit payment evidence", cond := ["pharmacy or nursing home services paid"], refs := [⟨UsLaw.Cfr.T20.«s30.701», "a", some 0⟩], quote := "the employee must also use Form" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.702», "c", some 4⟩, rules := [{ kind := .power, who := "OWCP", what := "waive requirements of paragraphs (a) and (b)", cond := ["extensive delays make obtaining information difficult"], quote := "OWCP may waive the requirements of" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.702», "d", some 5⟩, rules := [{ kind := .duty, who := "employee", what := "submit copies bearing signature and payment evidence", quote := "Copies of bills submitted for reimbursement" },
+        { kind := .effect, who := "payment", what := "limited to maximum allowable charge", refs := [⟨UsLaw.Cfr.T20.«s30.705», "", none⟩], quote := "Payment for medical and surgical treatment" },
+        { kind := .duty, who := "OWCP", what := "issue letter decision on reimbursement", quote := "OWCP will issue a letter decision" },
+        { kind := .right, who := "claimant", what := "request formal recommended decision", cond := ["claimant disagrees with letter decision"], quote := "A claimant who disagrees with OWCP's" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.702», "e", some 6⟩, rules := [{ kind := .effect, who := "employee", what := "partially reimbursed if paid amount exceeds schedule maximum", quote := "An employee will be only partially" },
+        { kind := .duty, who := "OWCP", what := "advise employee of maximum charge and refund responsibility", cond := ["paid amount exceeds maximum allowable charge"], quote := "OWCP shall advise the employee of" },
+        { kind := .right, who := "provider", what := "request reconsideration of fee determination", refs := [⟨UsLaw.Cfr.T20.«s30.712», "", none⟩], quote := "The provider that the employee paid" },
+        { kind := .prohibition, who := "employee", what := "may not request reconsideration of fee determination", refs := [⟨UsLaw.Cfr.T20.«s30.712», "", none⟩], quote := "but not the employee, may request" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.702», "f", some 7⟩, rules := [{ kind := .duty, who := "OWCP", what := "initiate exclusion procedures", cond := ["provider fails to refund within 60 days"], refs := [⟨UsLaw.Cfr.T20.«s30.715», "", none⟩], quote := "OWCP will initiate exclusion procedures as" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.702», "g", some 8⟩, rules := [{ kind := .duty, who := "employee", what := "submit documentation of attempt to obtain refund", cond := ["provider does not refund excess amount"], quote := "the employee should submit documentation of" },
+        { kind := .power, who := "OWCP", what := "authorize reasonable reimbursement to employee", quote := "OWCP may authorize reasonable reimbursement to" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s30_703 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.703»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.703», "", none⟩, rules := [{ kind := .duty, who := "OWCP", what := "pay providers and reimburse employees promptly", quote := "OWCP will pay providers and reimburse" },
+        { kind := .prohibition, who := "OWCP", what := "not pay bill submitted over one year late", quote := "no bill will be paid for expenses" }] }],
+    worded := [none] }
+
+noncomputable def c_s30_705 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.705»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.705», "a", some 0⟩, rules := [{ kind := .effect, who := "payment", what := "shall not exceed maximum allowable charge", exc := ["except as provided in this section"], quote := "Payment for medical and other health services" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.705», "b", some 1⟩, rules := [{ kind := .exemption, who := "services provided in nursing homes", what := "schedule of maximum allowable charges does not apply", quote := "The schedule of maximum allowable charges does" },
+        { kind := .effect, who := "treatment in nursing home by physician", what := "schedule of maximum allowable charges applies", quote := "but it does apply to charges" },
+        { kind := .power, who := "OWCP", what := "implement fee schedule for nursing home services", quote := "OWCP may also decide to implement" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.705», "c", some 2⟩, rules := [{ kind := .exemption, who := "federal medical facility services", what := "schedule of maximum allowable charges does not apply", quote := "schedule of maximum allowable charges also does" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s30_706 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.706»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.706», "", none⟩, rules := [{ kind := .duty, who := "OWCP", what := "maintain schedule of maximum allowable professional fees", quote := "OWCP shall maintain a schedule of" }] }],
+    worded := [none] }
+
+noncomputable def c_s30_707 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.707»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.707», "", none⟩, rules := [{ kind := .effect, who := "payment", what := "not exceed RVU times GPCI times conversion factor", quote := "Payment for a procedure, service or device" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.707», "a", some 0⟩, rules := [{ kind := .definition, who := "locality", what := "defined by Bureau of Census Metropolitan Statistical Areas", quote := "The “locality” which serves as a" },
+        { kind := .duty, who := "OWCP", what := "base per capita cost on CMS data", quote := "OWCP shall base the determination of" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.707», "b", some 1⟩, rules := [{ kind := .duty, who := "OWCP", what := "assign published CMS RVUs to services", quote := "OWCP shall assign the RVUs published" },
+        { kind := .power, who := "OWCP", what := "develop and assign RVUs where none assigned", quote := "OWCP may develop and assign any" },
+        { kind := .effect, who := "geographic adjustment factor", what := "designated by CMS GPCI values for MSAs", quote := "The geographic adjustment factor shall be" },
+        { kind := .duty, who := "OWCP", what := "devise conversion factors using internal data", quote := "OWCP will devise conversion factors for" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.707», "c", some 2⟩, rules := [{ kind := .effect, who := "maximum allowable charge calculation", what := "calculation formula illustrated by example", quote := "then the maximum allowable charge for" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s30_708 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.708»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.708», "", none⟩, rules := [{ kind := .power, who := "OWCP", what := "choose not to assign relative value", when := "time, effort, and skill vary widely", quote := "OWCP may choose not to assign" },
+        { kind := .effect, who := "allowable charge", what := "set individually based on reports and evidence", cond := ["OWCP assigns no relative value"], quote := "the allowable charge for the procedure" },
+        { kind := .power, who := "OWCP", what := "set fees without regard to schedule limits", quote := "OWCP may set fees without regard" }] }],
+    worded := [none] }
+
+noncomputable def c_s30_709 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.709»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.709», "", none⟩, rules := [{ kind := .effect, who := "drug payment", what := "not exceed average wholesale price times quantity plus fee", exc := ["otherwise specified by OWCP"], quote := "payment for medicinal drugs prescribed by" },
+        { kind := .power, who := "OWCP", what := "contract for or require specific drug providers", quote := "OWCP may, in its discretion, contract" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.709», "a", some 0⟩, rules := [{ kind := .duty, who := "OWCP", what := "assign average wholesale price from surveys", quote := "All prescription medications identified by NDC" },
+        { kind := .duty, who := "OWCP", what := "establish dispensing fee unaffected by provider type", quote := "OWCP will establish the dispensing fee" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.709», "b", some 1⟩, rules := [{ kind := .duty, who := "OWCP", what := "review and update NDC numbers, prices, fees", quote := "The NDC numbers, the average wholesale" },
+        { kind := .power, who := "OWCP", what := "update NDC numbers, prices, and dispensing fees", quote := "updated as necessary" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.709», "c", some 2⟩, rules := [{ kind := .power, who := "OWCP", what := "require use of available generic equivalents", quote := "OWCP may require the use of" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s30_710 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.710»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.710», "a", some 0⟩, rules := [{ kind := .duty, who := "OWCP", what := "pay for inpatient services under CMS IPPS", quote := "OWCP will pay for inpatient medical" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.710», "a/1", some 1⟩, rules := [{ kind := .duty, who := "OWCP", what := "classify hospital discharges according to CMS DRGs", quote := "All inpatient hospital discharges will be" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.710», "a/2", some 2⟩, rules := [{ kind := .effect, who := "provider-specific factors", what := "provided by CMS in IPPS Pricer program", quote := "The provider-specific factors will be provided" },
+        { kind := .power, who := "OWCP", what := "devise price adjustment factors", quote := "OWCP may devise price adjustment factors" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.710», "a/3", some 3⟩, rules := [{ kind := .duty, who := "OWCP", what := "base payments to IPPS-excluded facilities on reports", quote := "OWCP will base payments to facilities" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.710», "a/4", some 4⟩, rules := [{ kind := .duty, who := "OWCP", what := "review pre-determined hospital rates at least annually", quote := "OWCP shall review the pre-determined hospital" },
+        { kind := .power, who := "OWCP", what := "adjust pre-determined hospital rate components", quote := "may adjust any or all components" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.710», "b", some 5⟩, rules := [{ kind := .duty, who := "OWCP", what := "review schedule of fees at least annually", quote := "OWCP shall review the schedule of" },
+        { kind := .power, who := "OWCP", what := "adjust fee schedule or its components", quote := "may adjust the schedule or any" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s30_711 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.711»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.711», "a", some 0⟩, rules := [{ kind := .duty, who := "OWCP", what := "pay for outpatient services under CMS APC", quote := "OWCP will pay for outpatient medical" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.711», "b", some 1⟩, rules := [{ kind := .duty, who := "OWCP", what := "classify outpatient medical services according to APC", quote := "All outpatient medical services will be" },
+        { kind := .effect, who := "payment rate", what := "calculated using scaled relative weight, conversion, wage index", quote := "Each payment is derived by multiplying" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.711», "c", some 2⟩, rules := [{ kind := .effect, who := "payment", what := "derived from OWCP Medical Fee Schedule", cond := ["payable service has no assigned APC"], quote := "the payment will be derived from" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.711», "d", some 3⟩, rules := [{ kind := .duty, who := "OWCP", what := "review outpatient rates at least annually", quote := "OWCP shall review the pre-determined outpatient" },
+        { kind := .power, who := "OWCP", what := "adjust outpatient hospital rate components", quote := "may adjust any or all components" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s30_712 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.712»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.712», "a", some 0⟩, rules := [{ kind := .duty, who := "OWCP", what := "accept provider code if consistent with evidence", quote := "OWCP shall accept a provider's designation" },
+        { kind := .effect, who := "payment", what := "no more than maximum allowable fee", quote := "will pay no more than the" },
+        { kind := .effect, who := "bill", what := "returned to provider for correction and resubmission", cond := ["code inconsistent or missing"], quote := "the bill will be returned to" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.712», "b", some 1⟩, rules := [{ kind := .duty, who := "OWCP", what := "pay allowed amount and notify provider of reduction", cond := ["submitted charge exceeds maximum amount"], quote := "OWCP shall pay the amount allowed" },
+        { kind := .duty, who := "OWCP", what := "notify provider of method for requesting reconsideration", cond := ["submitted charge exceeds maximum amount"], quote := "OWCP shall also notify the provider" },
+        { kind := .effect, who := "OWCP reduction decision", what := "final when issued and not subject to appeal", quote := "The decision of OWCP to pay" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s30_713 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.713»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.713», "a", some 0⟩, rules := [{ kind := .right, who := "provider", what := "request reconsideration of fee determination", when := "within 30 days", quote := "may, within 30 days, request reconsideration" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.713», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "provider", what := "request reconsideration to district office with required evidence", quote := "The provider should make such a" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.713», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "anyone", what := "obtain list of district offices from DOL", quote := "A list of district offices and" },
+        { kind := .duty, who := "district office", what := "respond in writing within 30 days", when := "within 30 days of receiving request", quote := "the district office shall respond in" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.713», "b", some 3⟩, rules := [{ kind := .right, who := "provider", what := "apply to Regional Director for review", cond := ["district office disallows contested amount"], when := "within 30 days of decision date", quote := "provider may apply to the Regional" },
+        { kind := .duty, who := "Regional Director", what := "issue written decision within 60 days of receipt", when := "within 60 days of receipt", quote := "the Regional Director shall issue a" },
+        { kind := .effect, who := "Regional Director decision", what := "final and not subject to further review", quote := "This decision is final, and shall" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s30_714 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.714»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.714», "", none⟩, rules := [{ kind := .prohibition, who := "provider", what := "not request payment from employee for unpaid balance", quote := "shall not request payment from the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.714», "a", some 0⟩, rules := [{ kind := .duty, who := "provider", what := "bill at lower rate if public fee lower", quote := "the provider shall bill at the" },
+        { kind := .effect, who := "fee", what := "considered charge substantially in excess of customary charges", cond := ["higher than fee to general public"], refs := [⟨UsLaw.Cfr.T20.«s30.715», "d", some 3⟩], quote := "will be considered a charge “substantially" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.714», "b", some 1⟩, rules := [{ kind := .penalty, who := "provider", what := "subject to exclusion procedures", cond := ["collects excess and fails to refund timely"], refs := [⟨UsLaw.Cfr.T20.«s30.715», "h", some 7⟩], quote := "shall be subject to the exclusion" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s30_715 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.715»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.715», "", none⟩, rules := [{ kind := .penalty, who := "physician, hospital, or provider", what := "excluded from payment under this part", cond := ["meets any exclusion ground"], quote := "shall be excluded from payment under" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.715», "a", some 0⟩, rules := [{ kind := .effect, who := "physician, hospital, or provider", what := "be excluded from payment under this part", cond := ["convicted of fraudulent activities in Federal/state program"], scope := "/us/cfr/t20/pt30", quote := "excluded from payment under this part" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.715», "b", some 1⟩, rules := [{ kind := .effect, who := "physician, hospital, or provider", what := "be excluded from payment under this part", cond := ["excluded, suspended, or resigned in lieu thereof"], scope := "/us/cfr/t20/pt30", refs := [⟨UsLaw.Cfr.T20.«s30.715», "a", some 0⟩], quote := "excluded or suspended, or has resigned" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.715», "c", some 2⟩, rules := [{ kind := .effect, who := "physician, hospital, or provider", what := "be excluded from payment under this part", cond := ["knowingly made false statement or misrepresentation"], scope := "/us/cfr/t20/pt30", quote := "Knowingly made, or caused to be made" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.715», "d", some 3⟩, rules := [{ kind := .effect, who := "physician, hospital, or provider", what := "be excluded from payment under this part", cond := ["submitted three or more substantially excessive bills"], exc := ["OWCP finds good cause"], scope := "/us/cfr/t20/pt30", quote := "three or more bills or requests" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.715», "e", some 4⟩, rules := [{ kind := .effect, who := "physician, hospital, or provider", what := "be excluded from payment under this part", cond := ["knowingly failed to timely reimburse employees"], scope := "/us/cfr/t20/pt30", quote := "knowingly failed to timely reimburse employees" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.715», "f", some 5⟩, rules := [{ kind := .effect, who := "physician, hospital, or provider", what := "be excluded from payment under this part", cond := ["failed on three or more occasions to submit reports"], scope := "/us/cfr/t20/pt30", refs := [⟨UsLaw.Cfr.T20.«s30.700», "", none⟩], quote := "three or more occasions during a 12-month" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.715», "g", some 6⟩, rules := [{ kind := .effect, who := "physician, hospital, or provider", what := "be excluded from payment under this part", cond := ["knowingly furnished excessive or substandard care"], scope := "/us/cfr/t20/pt30", quote := "furnished treatment, services or supplies which" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.715», "h", some 7⟩, rules := [{ kind := .effect, who := "physician, hospital, or provider", what := "be excluded from payment under this part", cond := ["collected excess amounts and failed to refund"], scope := "/us/cfr/t20/pt30", quote := "amount in excess of the charge allowed" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.715», "i", some 8⟩, rules := [{ kind := .effect, who := "physician, hospital, or provider", what := "be excluded from payment under this part", cond := ["failed to inform OWCP of status change"], scope := "/us/cfr/t20/pt30", refs := [⟨UsLaw.Cfr.T20.«s30.700», "", none⟩], quote := "inform OWCP of any change in their" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.715», "j", some 9⟩, rules := [{ kind := .effect, who := "physician, hospital, or provider", what := "be excluded from payment under this part", cond := ["engaged in misleading, deceptive, or unfair conduct"], scope := "/us/cfr/t20/pt30", quote := "misleading, deceptive or unfair" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s30_716 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.716»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.716», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.716», "a/1", some 1⟩, rules := [{ kind := .duty, who := "OWCP", what := "automatically exclude provider", refs := [⟨UsLaw.Cfr.T20.«s30.715», "a", some 0⟩], quote := "OWCP shall automatically exclude a physician" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.716», "a/2", some 2⟩, rules := [{ kind := .duty, who := "OWCP", what := "automatically exclude provider", quote := "OWCP shall automatically exclude a physician" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.716», "b", some 3⟩, rules := [{ kind := .other, who := "OWCP", what := "exclusion applies to participation and payment", quote := "The exclusion applies to participating" },
+        { kind := .procedure, who := "provider", what := "prove conviction exclusion suspension or resignation", quote := "Proof of the conviction, exclusion, suspension" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.716», "c", some 4⟩, rules := [{ kind := .permission, who := "provider", what := "be excluded on a voluntary basis", quote := "A provider may be excluded on" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s30_717 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.717»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.717», "a", some 0⟩, rules := [{ kind := .duty, who := "OWCP", what := "forward information to DOL OIG", refs := [⟨UsLaw.Cfr.T20.«s30.715», "", none⟩], quote := "OWCP will forward that information to" },
+        { kind := .duty, who := "DOL OIG", what := "notify OWCP and implement appropriate action", exc := ["notification compromises sources or criminal investigation"], quote := "DOL OIG will notify OWCP of" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.717», "b", some 1⟩, rules := [{ kind := .duty, who := "DOL OIG", what := "conduct necessary action and report to OWCP", refs := [⟨UsLaw.Cfr.T20.«s30.717», "c", some 2⟩], quote := "DOL OIG will conduct such action" },
+        { kind := .power, who := "OWCP", what := "determine whether to initiate exclusion procedures", quote := "OWCP will then determine whether to" },
+        { kind := .duty, who := "DOL OIG", what := "promptly notify OWCP of non-action determination", quote := "it will promptly notify OWCP of" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.717», "c", some 2⟩, rules := [{ kind := .duty, who := "DOL OIG", what := "prepare written report and forward to OWCP", cond := ["reasonable cause of § 30.715 violations"], refs := [⟨UsLaw.Cfr.T20.«s30.715», "", none⟩], quote := "it shall, when appropriate, prepare a" },
+        { kind := .procedure, who := "DOL OIG", what := "format report as single memorandum with attachments", quote := "The report shall be in the form" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.717», "c/1", some 3⟩, rules := [{ kind := .procedure, who := "DOL OIG", what := "include required elements in report", refs := [⟨UsLaw.Cfr.T20.«s30.717», "c/1/i", some 4⟩, ⟨UsLaw.Cfr.T20.«s30.717», "c/1/ii", some 5⟩, ⟨UsLaw.Cfr.T20.«s30.717», "c/1/iii", some 6⟩, ⟨UsLaw.Cfr.T20.«s30.717», "c/1/iv", some 7⟩, ⟨UsLaw.Cfr.T20.«s30.717», "c/1/v", some 8⟩, ⟨UsLaw.Cfr.T20.«s30.717», "c/1/vi", some 9⟩], quote := "The report should contain all of" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.717», "c/1/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.717», "c/1/ii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.717», "c/1/iii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.717», "c/1/iv", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.717», "c/1/v", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.717», "c/1/vi", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.717», "c/2", some 10⟩, rules := [{ kind := .procedure, who := "DOL OIG", what := "provide easily referenced attachments to report", quote := "The attachments to the report should" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s30_718 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.718»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.718», "", none⟩, rules := [{ kind := .power, who := "OWCP", what := "determine whether reasonable basis exists for exclusion", quote := "OWCP will determine if there exists" },
+        { kind := .duty, who := "OWCP", what := "initiate exclusion process by sending letter", cond := ["reasonable basis exists to exclude"], refs := [⟨UsLaw.Cfr.T20.«s30.718», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s30.718», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s30.718», "c", some 2⟩, ⟨UsLaw.Cfr.T20.«s30.718», "d", some 5⟩, ⟨UsLaw.Cfr.T20.«s30.718», "e", some 6⟩, ⟨UsLaw.Cfr.T20.«s30.718», "f", some 7⟩], quote := "OWCP shall initiate the exclusion process" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.718», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.718», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.718», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.718», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.718», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.718», "d", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.718», "e", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.718», "f", some 7⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s30_719 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.719»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.719», "a", some 0⟩, rules := [{ kind := .procedure, who := "provider", what := "submit written response answering voluntary resignation invitation", quote := "The provider's response shall be in" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.719», "b", some 1⟩, rules := [{ kind := .power, who := "deciding official", what := "deem allegations true and order exclusion", when := "provider fails to respond within 60 days", quote := "the deciding official may deem the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.719», "c", some 2⟩, rules := [{ kind := .permission, who := "provider", what := "inspect or request copies of record information", when := "requested within 20 days of receipt", quote := "The provider may inspect or request" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.719», "d", some 3⟩, rules := [{ kind := .procedure, who := "OWCP", what := "answer provider response", when := "within 30 days", quote := "OWCP shall have 30 days to" },
+        { kind := .procedure, who := "provider", what := "reply to OWCP answer", when := "within 15 days", quote := "who shall then have 15 days" },
+        { kind := .permission, who := "OWCP", what := "forward provider response to DOL OIG", quote := "Any response from the provider may" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.719», "e", some 4⟩, rules := [{ kind := .definition, who := "deciding official", what := "Regional Director unless otherwise specified by Director", quote := "The deciding official shall be the Regional" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.719», "f", some 5⟩, rules := [{ kind := .duty, who := "deciding official", what := "issue written decision and send copy", refs := [⟨UsLaw.Cfr.T20.«s30.720», "", none⟩], quote := "The deciding official shall issue his" },
+        { kind := .effect, who := "provider", what := "hearing request stays effectiveness of exclusion decision", when := "filed within 30 days of decision", quote := "The filing of a request for" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s30_720 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.720»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.720», "", none⟩, rules := [{ kind := .procedure, who := "excluded provider", what := "send hearing request to deciding official", refs := [⟨UsLaw.Cfr.T20.«s30.720», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s30.720», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s30.720», "c", some 2⟩], quote := "A request for a hearing shall" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.720», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.720», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.720», "c", some 2⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s30_721 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.721»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.721», "a", some 0⟩, rules := [{ kind := .duty, who := "deciding official", what := "refer hearing request to Chief ALJ", cond := ["timely request for hearing received"], quote := "he or she shall refer the" },
+        { kind := .duty, who := "Chief Administrative Law Judge of the Department of Labor", what := "assign hearing request for expedited hearing", quote := "who shall assign it for an" },
+        { kind := .duty, who := "administrative law judge", what := "consider request act on it and issue notice", refs := [⟨UsLaw.Cfr.T20.«s30.721», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s30.721», "a/2", some 2⟩, ⟨UsLaw.Cfr.T20.«s30.721», "a/3", some 3⟩], quote := "The administrative law judge assigned to" },
+        { kind := .duty, who := "administrative law judge", what := "serve hearing notice by certified mail", quote := "A copy of the hearing notice" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.721», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.721», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.721», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.721», "b", some 4⟩, rules := [{ kind := .right, who := "provider", what := "be heard on matters placed in issue", quote := "The provider is entitled to be" },
+        { kind := .procedure, who := "provider", what := "specifically designate issues for affirmative defenses", quote := "However, a specific designation of issues" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s30_722 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.722»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.722», "a", some 0⟩, rules := [{ kind := .permission, who := "provider", what := "apply to ALJ for subpoenas upon good cause", scope := "medical services under Part B of Act", quote := "the provider may apply to the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.722», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.722», "b/1", some 2⟩, rules := [{ kind := .power, who := "administrative law judge", what := "certify request for advisory opinion", cond := ["properly designated and not unduly delaying"], quote := "in the sound discretion of the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.722», "b/2", some 3⟩, rules := [{ kind := .power, who := "OWCP", what := "certify request for advisory opinion on own motion", quote := "By OWCP on its own motion" },
+        { kind := .effect, who := "administrative law judge", what := "rendered opinion is advisory only and not binding", quote := "The opinion, if rendered by the" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s30_723 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.723»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.723», "a", some 0⟩, rules := [{ kind := .procedure, who := "administrative law judge", what := "govern exclusion proceedings under 29 CFR part 18", quote := "proceedings before the administrative law judge" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.723», "b", some 1⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "receive relevant evidence adduced at hearing", quote := "The administrative law judge shall receive" },
+        { kind := .definition, who := "Parties to the hearing", what := "provider and OWCP", quote := "Parties to the hearing are the" },
+        { kind := .procedure, who := "Parties to the hearing", what := "present evidence under oath orally or in writing", quote := "Evidence shall be presented under oath" },
+        { kind := .power, who := "administrative law judge", what := "consider notices responses claims and other necessary evidence", quote := "The administrative law judge shall consider" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.723», "c", some 2⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "record hearings and keep complete transcript", quote := "All hearings shall be recorded and" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.723», "d", some 3⟩, rules := [{ kind := .power, who := "administrative law judge", what := "administer oaths and examine witnesses", refs := [⟨UsLaw.Cfr.T20.«s30.723», "d/1", some 4⟩, ⟨UsLaw.Cfr.T20.«s30.723», "d/2", some 5⟩], quote := "the administrative law judge may" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.723», "d/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.723», "d/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.723», "e", some 6⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "issue written decision and serve on parties", when := "at conclusion of hearing", quote := "the administrative law judge shall issue" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s341_3 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s341.3»,
+noncomputable def c_s30_724 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.724»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s341.3», "a", some 0⟩, rules := [{ kind := .duty, who := "Board", what := "mail Notice of Lien to liable person or company", refs := [⟨UsLaw.Cfr.T20.«s341.3», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s341.3», "a/2", some 2⟩, ⟨UsLaw.Cfr.T20.«s341.3», "a/3", some 3⟩], quote := "mail a “Notice of Lien”" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s341.3», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Board", what := "include employee's name, address, and SSN", refs := [⟨UsLaw.Cfr.T20.«s341.3», "a", some 0⟩], quote := "employee's name, address and social security" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s341.3», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Board", what := "include date and place of the accident", refs := [⟨UsLaw.Cfr.T20.«s341.3», "a", some 0⟩], quote := "date and place of the accident" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s341.3», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Board", what := "include employee's occupation", cond := ["injured on duty"], refs := [⟨UsLaw.Cfr.T20.«s341.3», "a", some 0⟩], quote := "employee's occupation, if injured on duty" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s341.3», "b", some 4⟩, rules := [{ kind := .duty, who := "Board", what := "send repayment notice to employee naming non-railroad tortfeasor", quote := "shall be sent to an employee" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s341.3», "c", some 5⟩, rules := [{ kind := .duty, who := "Board", what := "report amount of lien upon request", quote := "amount of the Board's lien shall" },
-        { kind := .permission, who := "Board", what := "furnish list showing sickness benefits paid for each claim period", when := "requested", quote := "list showing the sickness benefits paid" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+      { loc := ⟨UsLaw.Cfr.T20.«s30.724», "a", some 0⟩, rules := [{ kind := .permission, who := "provider", what := "state written objections to recommended decision", when := "within 30 days from decision issuance", quote := "the provider may state, in writing" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.724», "b", some 1⟩, rules := [{ kind := .effect, who := "provider", what := "objection deemed filed on mailing or receipt date", refs := [⟨UsLaw.Cfr.T20.«s30.724», "a", some 0⟩], quote := "the statement will be considered to" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.724», "c", some 2⟩, rules := [{ kind := .procedure, who := "provider", what := "file objections upon specified grounds", refs := [⟨UsLaw.Cfr.T20.«s30.724», "c/1", some 3⟩, ⟨UsLaw.Cfr.T20.«s30.724», "c/2", some 4⟩, ⟨UsLaw.Cfr.T20.«s30.724», "c/3", some 5⟩, ⟨UsLaw.Cfr.T20.«s30.724», "c/4", some 6⟩, ⟨UsLaw.Cfr.T20.«s30.724», "c/5", some 7⟩], quote := "Written statements objecting to the recommended" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.724», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.724», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.724», "c/3", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.724», "c/4", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.724», "c/5", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.724», "d", some 8⟩, rules := [{ kind := .procedure, who := "provider", what := "format each objection issue and provide citations", quote := "Each issue shall be separately numbered" },
+        { kind := .prohibition, who := "provider", what := "rely on question not afforded to ALJ", exc := ["good cause shown"], quote := "no assignment of error by the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.724», "e", some 9⟩, rules := [{ kind := .duty, who := "Director for Energy Employees Occupational Illness Compensation", what := "review timely filed written objection", quote := "Director for Energy Employees Occupational Illness" },
+        { kind := .duty, who := "Director for Energy Employees Occupational Illness Compensation", what := "forward objection to DOL OIG", quote := "The Director will forward the written" },
+        { kind := .procedure, who := "DOL OIG", what := "respond to forwarded objection", when := "within 14 calendar days", quote := "which will have 14 calendar days" },
+        { kind := .duty, who := "Director for Energy Employees Occupational Illness Compensation", what := "forward DOL OIG response to provider", quote := "Any response from DOL OIG will" },
+        { kind := .procedure, who := "provider", what := "reply to DOL OIG response", when := "within 14 calendar days", quote := "which will have 14 calendar days" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.724», "f", some 10⟩, rules := [{ kind := .duty, who := "Director for Energy Employees Occupational Illness Compensation", what := "consider record and issue written final decision", quote := "will then issue a written, final" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.724», "g", some 11⟩, rules := [{ kind := .duty, who := "Director for Energy Employees Occupational Illness Compensation", what := "issue written final decision accepting ALJ recommendation", cond := ["no timely written objection filed"], quote := "Director for Energy Employees Occupational Illness" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.724», "h", some 12⟩, rules := [{ kind := .effect, who := "Director for Energy Employees Occupational Illness Compensation", what := "decision is final and unreviewable", quote := "The decision of the Director for" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
-noncomputable def c_s341_4 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s341.4»,
+noncomputable def c_s30_725 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.725»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s341.4», "a", some 0⟩, rules := [{ kind := .duty, who := "employee", what := "report alleged tortfeasor's name, address, and reasonably needed details", when := "applying for sickness benefits", quote := "shall report the name and address" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s341.4», "b", some 1⟩, rules := [{ kind := .duty, who := "employee", what := "tell Board whether and from whom damages were collected", when := "upon request", quote := "tell the Board whether and from" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T20.«s30.725», "a", some 0⟩, rules := [{ kind := .duty, who := "OWCP", what := "give notice of provider exclusion", refs := [⟨UsLaw.Cfr.T20.«s30.725», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s30.725», "a/2", some 2⟩, ⟨UsLaw.Cfr.T20.«s30.725», "a/3", some 3⟩, ⟨UsLaw.Cfr.T20.«s30.725», "a/4", some 4⟩], quote := "OWCP shall give notice of the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.725», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.725», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.725», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.725», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.725», "b", some 5⟩, rules := [{ kind := .prohibition, who := "OWCP", what := "refuse employee reimbursement for medical treatment", cond := ["emergency rendered or employee lacked notice"], refs := [⟨UsLaw.Cfr.T20.«s30.725», "b/1", some 6⟩, ⟨UsLaw.Cfr.T20.«s30.725», "b/2", some 7⟩], quote := "OWCP shall not refuse an employee" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.725», "b/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.725», "b/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.725», "c", some 8⟩, rules := [{ kind := .right, who := "employee", what := "select qualified physician upon notification of exclusion", quote := "An employee who is notified that" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
-noncomputable def c_s341_5 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s341.5»,
+noncomputable def c_s30_726 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.726»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s341.5», "a", some 0⟩, rules := [{ kind := .effect, who := "Board", what := "receive lesser of benefits paid or net damages", refs := [⟨UsLaw.Cfr.T20.«s341.5», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s341.5», "a/2", some 2⟩], quote := "receive as reimbursement the lesser of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s341.5», "a/1", some 1⟩, rules := [{ kind := .effect, who := "amount", what := "sickness benefits paid to employee for the infirmity", refs := [⟨UsLaw.Cfr.T20.«s341.5», "a", some 0⟩], quote := "amount of sickness benefits paid to" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s341.5», "a/2", some 2⟩, rules := [{ kind := .effect, who := "amount", what := "net damages paid minus paragraph (b) expenses", refs := [⟨UsLaw.Cfr.T20.«s341.5», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s341.5», "b", some 3⟩], quote := "net amount of the sum or" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s341.5», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s341.5», "b/1", some 4⟩, rules := [{ kind := .effect, who := "medical and hospital expenses", what := "deductible from damages recovered", exc := ["unpaid by insurance and paid directly by railroad"], refs := [⟨UsLaw.Cfr.T20.«s341.5», "a/2", some 2⟩], quote := "medical and hospital expenses that the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s341.5», "b/2", some 5⟩, rules := [{ kind := .effect, who := "cost of litigation", what := "deductible from damages recovered", refs := [⟨UsLaw.Cfr.T20.«s341.5», "a/2", some 2⟩], quote := "cost of litigation. This includes both" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s341_6 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s341.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s341.6», "a", some 0⟩, rules := [{ kind := .duty, who := "person or company", what := "notify Board in writing of settlement or final judgment", when := "within five days of settlement or judgment", refs := [⟨UsLaw.Cfr.T20.«s341.6», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s341.6», "a/2", some 2⟩, ⟨UsLaw.Cfr.T20.«s341.6», "a/3", some 3⟩], quote := "shall notify the Board of the" },
-        { kind := .permission, who := "railroad employer", what := "fulfill written notice requirement via electronic message", refs := [⟨UsLaw.Cfr.T20.«s341.6», "a", some 0⟩], quote := "sending an electronic message in the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s341.6», "a/1", some 1⟩, rules := [{ kind := .duty, who := "person or company", what := "include amount of settlement or final judgment", refs := [⟨UsLaw.Cfr.T20.«s341.6», "a", some 0⟩], quote := "amount of the settlement or final" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s341.6», "a/2", some 2⟩, rules := [{ kind := .duty, who := "person or company", what := "include date of settlement or final judgment", refs := [⟨UsLaw.Cfr.T20.«s341.6», "a", some 0⟩], quote := "date of the settlement or final" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s341.6», "a/3", some 3⟩, rules := [{ kind := .duty, who := "person or company", what := "include amount withheld to satisfy Board's lien", refs := [⟨UsLaw.Cfr.T20.«s341.6», "a", some 0⟩], quote := "amount withheld from the settlement or" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s341.6», "b", some 4⟩, rules := [{ kind := .duty, who := "person or company", what := "deliver payment due Board", when := "within 30 days after settlement or judgment", quote := "shall be delivered to the Board" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s341.6», "c", some 5⟩, rules := [{ kind := .duty, who := "person or company", what := "immediately notify Board if damages payable directly to court", cond := ["damages payable directly to court"], quote := "immediately notify the Board of the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s341_7 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s341.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s341.7», "a", some 0⟩, rules := [{ kind := .effect, who := "person or company paying damages", what := "liable to Board for reimbursement computed under § 341.5", refs := [⟨UsLaw.Cfr.T20.«s341.3», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s341.5», "", none⟩, ⟨UsLaw.Cfr.T20.«s341.7», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s341.7», "a/2", some 2⟩], quote := "liable to the Board for the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s341.7», "a/1", some 1⟩, rules := [{ kind := .permission, who := "person or company paying damages", what := "relieve liability by withholding reimbursable amount and paying Board", refs := [⟨UsLaw.Cfr.T20.«s341.7», "a", some 0⟩], quote := "Withholding the amount reimbursable to the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s341.7», "a/2", some 2⟩, rules := [{ kind := .permission, who := "person or company paying damages", what := "relieve liability by including Board as payee on check", refs := [⟨UsLaw.Cfr.T20.«s341.7», "a", some 0⟩], quote := "Including the U.S. Railroad Retirement Board" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s341.7», "b", some 3⟩, rules := [{ kind := .effect, who := "person or company paying damages", what := "remain liable until Board reimbursed in full", cond := ["Board's lien not protected under paragraph (a)"], refs := [⟨UsLaw.Cfr.T20.«s341.7», "a", some 0⟩], quote := "shall remain liable to the Board" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s30.726», "a", some 0⟩, rules := [{ kind := .effect, who := "provider", what := "automatically reinstated upon notice underlying basis reversed", refs := [⟨UsLaw.Cfr.T20.«s30.716», "", none⟩], quote := "the provider excluded will automatically be" },
+        { kind := .power, who := "OWCP", what := "institute exclusion proceedings based on underlying facts", quote := "an automatic reinstatement shall not preclude" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.726», "b", some 1⟩, rules := [{ kind := .permission, who := "provider", what := "apply for reinstatement after one year", exc := ["order provides for shorter period"], when := "one year after exclusion order", quote := "may apply for reinstatement one year" },
+        { kind := .procedure, who := "provider", what := "submit application to Director with statement", quote := "An application for reinstatement shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.726», "c", some 2⟩, rules := [{ kind := .permission, who := "provider", what := "request oral presentation with reinstatement request", quote := "A request for reinstatement may be" },
+        { kind := .effect, who := "Director for Energy Employees Occupational Illness Compensation", what := "allow oral presentations only in unusual circumstances", quote := "Oral presentations will be allowed only" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.726», "d", some 3⟩, rules := [{ kind := .power, who := "Director for Energy Employees Occupational Illness Compensation", what := "order reinstatement consistent with program goals", cond := ["provider provides reasonable assurances"], quote := "The Director for Energy Employees Occupational" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s341_8 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s341.8»,
+noncomputable def c_s30_800 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.800»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s341.8», "a", some 0⟩, rules := [{ kind := .duty, who := "Board", what := "pay sickness benefits without regard to third-party liability", quote := "shall be paid without regard to" },
-        { kind := .duty, who := "Board", what := "terminate payment of sickness benefits upon report of settlement", quote := "will terminate the payment of sickness" },
-        { kind := .permission, who := "railroad employer", what := "file required report by sending prescribed electronic message", refs := [⟨UsLaw.Cfr.T20.«s341.8», "a", some 0⟩], quote := "file the required report by sending" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s341.8», "b", some 1⟩, rules := [{ kind := .duty, who := "person reporting settlement", what := "make report to Sickness and Unemployment Benefits Section", refs := [⟨UsLaw.Cfr.T20.«s341.6», "", none⟩], quote := "shall be made to the Sickness" },
-        { kind := .duty, who := "Board", what := "inform oral informant that written confirmation is due within 5 days", cond := ["oral report from non-employee and non-representative"], refs := [⟨UsLaw.Cfr.T20.«s341.6», "", none⟩], quote := "informant shall be told that written" },
-        { kind := .permission, who := "railroad employer", what := "fulfill written report requirement by sending electronic message", refs := [⟨UsLaw.Cfr.T20.«s341.8», "b", some 1⟩], quote := "fulfill the written report requirement by" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s341.8», "c", some 2⟩, rules := [{ kind := .duty, who := "Sickness and Unemployment Benefits Section", what := "take steps to verify settlement within five additional working days", cond := ["oral report confirmation not received within 5 days"], refs := [⟨UsLaw.Cfr.T20.«s341.8», "b", some 1⟩], quote := "take steps within five additional working" },
-        { kind := .duty, who := "Board", what := "reinstate payment of sickness benefits", cond := ["no settlement or final judgment"], refs := [⟨UsLaw.Cfr.T20.«s341.8», "c", some 2⟩], quote := "payment of sickness benefits shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s341.8», "d", some 3⟩, rules := [{ kind := .duty, who := "Board", what := "inform employee of report of settlement or judgment", when := "within five days of notification", refs := [⟨UsLaw.Cfr.T20.«s341.8», "d", some 3⟩], quote := "Board shall inform the employee of" },
-        { kind := .duty, who := "adjudicating office", what := "determine future benefit rights within 10 days of statement", cond := ["employee states no settlement or judgment"], refs := [⟨UsLaw.Cfr.T20.«s341.8», "d", some 3⟩], quote := "make a determination as to the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s341.8», "e", some 4⟩, rules := [{ kind := .right, who := "employee", what := "appeal determination of recoverable sickness benefits", quote := "right to appeal from the determination" },
-        { kind := .right, who := "employee", what := "appeal termination of sickness benefits", refs := [⟨UsLaw.Cfr.T20.«s341.8», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s341.8», "c", some 2⟩, ⟨UsLaw.Cfr.T20.«s341.8», "d", some 3⟩], quote := "right to appeal the termination of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
+      { loc := ⟨UsLaw.Cfr.T20.«s30.800», "", none⟩, rules := [{ kind := .right, who := "covered Part E employee", what := "receive compensation for pre-retirement wage-loss years", refs := [⟨UsLaw.Cfr.T20.«s30.800», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s30.800», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s30.800», "c", some 2⟩], quote := "Years of wage-loss occurring prior to" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.800», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.800», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.800», "c", some 2⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2] }
 
-noncomputable def c_s341_9 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s341.9»,
+noncomputable def c_s30_801 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.801»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s341.9», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Board", what := "participate in prosecution or encourage/discourage personal-injury damages claim", quote := "shall not participate in the prosecution" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s341.9», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Board", what := "be a party in damages action brought by employee", exc := ["apparent that intervention required to protect reimbursement"], quote := "shall not be a party in" },
-        { kind := .effect, who := "Board's reimbursement right", what := "not give right of subrogation or damages cause of action", quote := "not be construed as giving the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s341.9», "c", some 2⟩, rules := [{ kind := .exemption, who := "Board", what := "liability for attorney's fees or litigation expenses", quote := "shall not be liable for the" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T20.«s30.801», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.801», "a", some 0⟩, rules := [{ kind := .definition, who := "Average annual wage", what := "12 times average monthly wage excluding unemployed months", amt := "12 * average monthly wage", refs := [⟨UsLaw.Cfr.T20.«s30.801», "c", some 2⟩], quote := "Average annual wage means 12 times" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.801», "b", some 1⟩, rules := [{ kind := .definition, who := "Normal retirement age", what := "age employee first eligible for unreduced OASDI benefits", quote := "Normal retirement age means the age" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.801», "c", some 2⟩, rules := [{ kind := .definition, who := "Month during which the employee was unemployed", what := "month employee had $250 or less wages", exc := ["employee was retired"], amt := "$250", quote := "Month during which the employee was" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.801», "d", some 3⟩, rules := [{ kind := .definition, who := "Quarter", what := "specified three-month calendar period", quote := "Quarter means the three-month period January" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.801», "e", some 4⟩, rules := [{ kind := .definition, who := "Quarter during which the employee was unemployed", what := "quarter employee had $750 or less wages", exc := ["employee was retired"], amt := "$750", quote := "Quarter during which the employee was" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.801», "f", some 5⟩, rules := [{ kind := .definition, who := "Trigger month", what := "calendar month employee first experienced covered wage-loss", quote := "Trigger month means the calendar month" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.801», "g", some 6⟩, rules := [{ kind := .definition, who := "Wages", what := "monetary payments earned from employment taxed as income", quote := "Wages mean all monetary payments that" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.801», "h", some 7⟩, rules := [{ kind := .definition, who := "Year of wage-loss", what := "calendar year employee earnings were below average wage", quote := "Year of wage-loss means a calendar" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
 
-noncomputable def c_s345_101 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s345.101»,
+noncomputable def c_s30_805 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.805»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s345.101», "", none⟩, rules := [{ kind := .duty, who := "employer", what := "pay contribution to RRB on monthly employee compensation", amt := "gross compensation up to MCB", quote := "shall pay to the Railroad Retirement" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s30.805», "a", some 0⟩, rules := [{ kind := .procedure, who := "claimant", what := "satisfy burden of proof for wage-loss criteria", refs := [⟨UsLaw.Cfr.T20.«s30.805», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s30.805», "a/2", some 2⟩, ⟨UsLaw.Cfr.T20.«s30.805», "a/3", some 3⟩, ⟨UsLaw.Cfr.T20.«s30.805», "a/4", some 4⟩, ⟨UsLaw.Cfr.T20.«s30.805», "a/5", some 5⟩, ⟨UsLaw.Cfr.T20.«s30.805», "a/6", some 6⟩, ⟨UsLaw.Cfr.T20.«s30.805», "a/7", some 7⟩, ⟨UsLaw.Cfr.T20.«s30.805», "a/8", some 8⟩], quote := "a claimant seeking benefits for calendar" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.805», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.805», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.805», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.805», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.805», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.805», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.805», "a/7", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.805», "a/8", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.805», "b", some 9⟩, rules := [{ kind := .duty, who := "OWCP", what := "discontinue development and recommend denying request", cond := ["claimant unable to meet burden"], refs := [⟨UsLaw.Cfr.T20.«s30.805», "a", some 0⟩], quote := "OWCP will discontinue development of a" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s30_806 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.806»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.806», "", none⟩, rules := [{ kind := .procedure, who := "claimant", what := "submit rationalized probative medical evidence of wage-loss", refs := [⟨UsLaw.Cfr.T20.«s30.805», "a/3", some 3⟩], quote := "OWCP requires the submission of rationalized" }] }],
     worded := [none] }
 
-noncomputable def c_s345_102 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s345.102»,
+noncomputable def c_s30_807 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.807»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s345.102», "a", some 0⟩, rules := [{ kind := .exemption, who := "employers", what := "contributions on aggregate monthly employee compensation exceeding MCB", quote := "shall not apply to any amount" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s345.102», "b", some 1⟩, rules := [{ kind := .effect, who := "employer", what := "liable for proportional contribution based on compensation paid", exc := ["subordinate unit of national labor organization"], refs := [⟨UsLaw.Cfr.T20.«s345.102», "a", some 0⟩], quote := "liable for that portion of the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s345.102», "c", some 2⟩, rules := [{ kind := .effect, who := "subordinate unit", what := "liable for portion of additional contribution", cond := ["aggregate compensation paid is less than MCB"], refs := [⟨UsLaw.Cfr.T20.«s345.102», "a", some 0⟩], quote := "liable for such portion of any" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s345_103 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s345.103»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s345.103», "a", some 0⟩, rules := [{ kind := .duty, who := "Board", what := "compute experience-rated contribution rate for employer", quote := "Each employer will have an experience-rated" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s345.103», "b", some 1⟩, rules := [{ kind := .duty, who := "Board", what := "compute contribution rate under section 8(a)(1)(D)", cond := ["employer first becomes subject after December 31, 1989"], quote := "rate of contribution applicable to an" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s30.807», "a", some 0⟩, rules := [{ kind := .permission, who := "OWCP", what := "rely on SSA wage information", refs := [⟨UsLaw.Cfr.T20.«s30.810», "", none⟩, ⟨UsLaw.Cfr.T20.«s30.811», "", none⟩, ⟨UsLaw.Cfr.T20.«s30.801», "g", some 6⟩], quote := "OWCP may rely on annual or" },
+        { kind := .permission, who := "OWCP", what := "rely on other probative wage evidence", quote := "OWCP may also rely on other" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.807», "b", some 1⟩, rules := [{ kind := .permission, who := "claimant", what := "submit ordinary course business records to rebut evidence", refs := [⟨UsLaw.Cfr.T20.«s30.807», "a", some 0⟩], quote := "A claimant who disagrees with the" },
+        { kind := .power, who := "OWCP", what := "determine average annual wage and wage-loss", quote := "The average annual wage and/or wage-loss" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s345_104 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s345.104»,
+noncomputable def c_s30_810 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.810»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s345.104», "", none⟩, rules := [{ kind := .prohibition, who := "employer", what := "deduct contribution from employee compensation", quote := "shall not be deducted from an" },
-        { kind := .effect, who := "agreement", what := "void if employee assumes liability for employer contributions", quote := "Board will not recognize any agreement" },
-        { kind := .exemption, who := "employee representative", what := "payment of contributions under this part", quote := "not liable for payment of contributions" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s30.810», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.810», "a", some 0⟩, rules := [{ kind := .procedure, who := "OWCP", what := "aggregate wages for 36 months preceding trigger month", refs := [⟨UsLaw.Cfr.T20.«s30.810», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s30.801», "a", some 0⟩], quote := "Aggregate the wages for the 36 months" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.810», "b", some 1⟩, rules := [{ kind := .procedure, who := "OWCP", what := "add additional wages earned during same months", refs := [⟨UsLaw.Cfr.T20.«s30.810», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s30.807», "", none⟩], quote := "Add any additional wages earned by the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.810», "c", some 2⟩, rules := [{ kind := .procedure, who := "OWCP", what := "divide sum of paragraphs (a) and (b) by adjusted months", refs := [⟨UsLaw.Cfr.T20.«s30.810», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s30.810», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s30.810», "c", some 2⟩], quote := "Divide the sum of paragraphs (a) and" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.810», "d", some 3⟩, rules := [{ kind := .procedure, who := "OWCP", what := "multiply figure by 12 to calculate average annual wage", refs := [⟨UsLaw.Cfr.T20.«s30.810», "c", some 2⟩, ⟨UsLaw.Cfr.T20.«s30.810», "d", some 3⟩], quote := "Multiply this figure by 12 to calculate" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s30_811 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.811»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.811», "a", some 0⟩, rules := [{ kind := .procedure, who := "OWCP", what := "compare calendar-year wages with average annual wage", refs := [⟨UsLaw.Cfr.T20.«s30.801», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s30.805», "", none⟩, ⟨UsLaw.Cfr.T20.«s30.806», "", none⟩, ⟨UsLaw.Cfr.T20.«s30.807», "", none⟩, ⟨UsLaw.Cfr.T20.«s30.810», "", none⟩], quote := "compare the calendar-year wages for the covered" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.811», "b", some 1⟩, rules := [{ kind := .procedure, who := "OWCP", what := "aggregate separately calendar years of wage-loss by percentage tiers", refs := [⟨UsLaw.Cfr.T20.«s30.810», "", none⟩], quote := "aggregate separately the number of calendar years" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.811», "c", some 2⟩, rules := [{ kind := .duty, who := "OWCP", what := "pay employee $15,000 for each <=50% calendar year", cond := ["wages did not exceed 50 percent"], amt := "$15,000", refs := [⟨UsLaw.Cfr.T20.«s30.811», "b", some 1⟩], quote := "OWCP will pay the employee $15,000" },
+        { kind := .duty, who := "OWCP", what := "pay employee $10,000 for each 50-75% calendar year", cond := ["wages exceeded 50% but not 75%"], amt := "$10,000", refs := [⟨UsLaw.Cfr.T20.«s30.811», "b", some 1⟩], quote := "OWCP will pay the employee $10,000" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s30_812 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.812»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s30.812», "", none⟩, rules := [{ kind := .permission, who := "covered Part E employee", what := "file for additional compensation for subsequent wage-loss periods", refs := [⟨UsLaw.Cfr.T20.«s30.811», "", none⟩], quote := "may file for additional compensation for wage-loss" },
+        { kind := .prohibition, who := "OWCP", what := "award wage-loss compensation following normal retirement age year", refs := [⟨UsLaw.Cfr.T20.«s30.801», "b", some 1⟩], quote := "no compensation for wage-loss shall be awarded" }] }],
     worded := [none] }
 
-noncomputable def c_s345_105 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s345.105»,
+noncomputable def c_s30_815 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s30.815»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s345.105», "a", some 0⟩, rules := [{ kind := .definition, who := "Chief Financial Officer", what := "Chief Financial Officer, RRB, Chicago, Illinois", quote := "References in this part to the" },
-        { kind := .duty, who := "Chief Financial Officer", what := "assess, collect, and deposit employer contributions", quote := "Chief Financial Officer shall be responsible" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s345.105», "b", some 1⟩, rules := [{ kind := .definition, who := "monthly compensation base", what := "maximum monthly employee compensation subject to contribution", quote := "monthly compensation base (MCB) is" },
-        { kind := .duty, who := "Board", what := "compute MCB and publish notice in Federal Register", when := "on or before December 1 each year", quote := "compute the amount of the MCB" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s345.105», "c/1", some 3⟩, rules := [{ kind := .definition, who := "month", what := "each succeeding calendar month or fraction thereof", cond := ["filing/paying date is last day of month"], quote := "each succeeding calendar month or fraction" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s345.105», "c/2", some 4⟩, rules := [{ kind := .definition, who := "month", what := "period terminating on numerically corresponding date in succeeding month", cond := ["filing/paying date not last day of month"], quote := "period that terminates with the date" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s345.105», "c/3", some 5⟩, rules := [{ kind := .effect, who := "month calculation", what := "weekend or holiday due date immaterial to number of months", quote := "Saturday, Sunday, or a legal holiday" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s345.105», "d", some 6⟩, rules := [{ kind := .effect, who := "reference to forms", what := "includes forms prescribed in substitution", quote := "includes a reference to any other" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s345.105», "e", some 7⟩, rules := [{ kind := .effect, who := "reasonable cause", what := "established if employer exercised ordinary business care and prudence", quote := "delay is due to reasonable cause" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7] }
+      { loc := ⟨UsLaw.Cfr.T20.«s30.815», "a", some 0⟩, rules := [{ kind := .effect, who := "OWCP", what := "presume employee experienced wage-loss for years after death", scope := "survivor claims", quote := "will presume that such employee experienced wage-loss" },
+        { kind := .effect, who := "OWCP", what := "presume deceased employee wages did not exceed 50 percent", scope := "survivor claims", refs := [⟨UsLaw.Cfr.T20.«s30.810», "", none⟩], quote := "will also presume that the deceased covered" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.815», "b", some 1⟩, rules := [{ kind := .procedure, who := "OWCP", what := "calculate deceased employee wage-loss under specified sections", exc := ["provided in paragraph (a) of this section"], refs := [⟨UsLaw.Cfr.T20.«s30.815», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s30.800», "", none⟩, ⟨UsLaw.Cfr.T20.«s30.811», "", none⟩], quote := "OWCP will calculate the wage-loss of a" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.815», "c", some 2⟩, rules := [{ kind := .duty, who := "OWCP", what := "pay eligible surviving beneficiaries additional $25,000", cond := ["aggregate >=10 years <=50 percent average earnings"], amt := "$25,000", quote := "pay the eligible surviving beneficiary(s) additional compensation" },
+        { kind := .duty, who := "OWCP", what := "pay eligible surviving beneficiaries additional $50,000", cond := ["aggregate >=20 years <=50 percent average earnings"], amt := "$50,000", quote := "pay the eligible surviving beneficiary(s) additional compensation in the amount of $50,000" }] }],
+    worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s345_110 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s345.110»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s345.110», "", none⟩, rules := [{ kind := .effect, who := "part 209", what := "applicable to reporting compensation under RUIA", quote := "provisions of part 209 of this" }] }],
-    worded := [none] }
-
-noncomputable def c_s345_111 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s345.111»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s345.111», "a/1", some 1⟩, rules := [{ kind := .duty, who := "employer", what := "prepare quarterly contribution report on Form DC-1 in duplicate", exc := ["Form DC-1 filed electronically"], refs := [⟨UsLaw.Cfr.T20.«s345.111», "a/2", some 2⟩], quote := "prepare a contribution report, in duplicate" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s345.111», "a/2", some 2⟩, rules := [{ kind := .duty, who := "employer", what := "include weekly payroll weeks with major part in quarter", cond := ["required by State law to pay weekly"], refs := [⟨UsLaw.Cfr.T20.«s345.111», "a/1", some 1⟩], quote := "Contribution reports of employers who are" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s345.111», "b", some 3⟩, rules := [{ kind := .duty, who := "employer", what := "enter gross creditable compensation on Form DC-1 before adjustments", refs := [⟨UsLaw.Cfr.T20.«s345.111», "a/1", some 1⟩], quote := "enter on the employer's quarterly contribution" }] }],
-    worded := [some 1, some 2, some 3] }
-
-noncomputable def c_s345_112 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s345.112»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s345.112», "", none⟩, rules := [{ kind := .duty, who := "terminating employer", what := "check Final Report and file Form DC-1 within 60 days", when := "on or before 60th day after final date", quote := "" },
-        { kind := .duty, who := "terminating employer", what := "state record-keeping address and records custodian", quote := "executed as part of each such" }] }],
-    worded := [none] }
-
-noncomputable def all : List Coverage := [c_s319_1, c_s319_2, c_s320_1, c_s320_10, c_s320_11, c_s320_12, c_s320_18, c_s320_19, c_s320_2, c_s320_20, c_s320_22, c_s320_25, c_s320_28, c_s320_30, c_s320_32, c_s320_35, c_s320_38, c_s320_39, c_s320_40, c_s320_41, c_s320_42, c_s320_45, c_s320_48, c_s320_49, c_s320_5, c_s320_6, c_s320_8, c_s320_9, c_s321_1, c_s321_2, c_s322_1, c_s322_2, c_s322_3, c_s322_4, c_s322_5, c_s322_6, c_s322_7, c_s322_8, c_s322_9, c_s323_1, c_s323_2, c_s323_3, c_s323_4, c_s323_5, c_s323_6, c_s323_7, c_s325_1, c_s325_2, c_s325_3, c_s325_4, c_s325_5, c_s325_6, c_s327_1, c_s327_10, c_s327_15, c_s327_5, c_s330_1, c_s330_2, c_s330_3, c_s330_4, c_s330_5, c_s332_1, c_s332_2, c_s332_3, c_s332_4, c_s332_5, c_s332_6, c_s332_7, c_s335_1, c_s335_2, c_s335_3, c_s335_4, c_s335_5, c_s335_6, c_s336_1, c_s336_10, c_s336_11, c_s336_12, c_s336_13, c_s336_14, c_s336_15, c_s336_16, c_s336_2, c_s336_3, c_s336_4, c_s336_5, c_s340_1, c_s340_2, c_s340_3, c_s340_4, c_s340_5, c_s340_6, c_p401_app_Appendix_A_to_Part_401, c_s340_10, c_s340_11, c_s340_12, c_s340_13, c_s340_14, c_s340_15, c_s340_16, c_s340_7, c_s340_8, c_s340_9, c_s341_1, c_s341_2, c_s341_3, c_s341_4, c_s341_5, c_s341_6, c_s341_7, c_s341_8, c_s341_9, c_s345_101, c_s345_102, c_s345_103, c_s345_104, c_s345_105, c_s345_110, c_s345_111, c_s345_112]
+noncomputable def all : List Coverage := [c_s30_215, c_s30_220, c_s30_221, c_s30_222, c_s30_225, c_s30_226, c_s30_230, c_s30_231, c_s30_232, c_s30_3, c_s30_300, c_s30_301, c_s30_302, c_s30_303, c_s30_305, c_s30_306, c_s30_307, c_s30_308, c_s30_310, c_s30_311, c_s30_312, c_s30_313, c_s30_314, c_s30_315, c_s30_316, c_s30_317, c_s30_318, c_s30_319, c_s30_320, c_s30_400, c_s30_401, c_s30_402, c_s30_403, c_s30_404, c_s30_405, c_s30_406, c_s30_410, c_s30_411, c_s30_412, c_s30_415, c_s30_416, c_s30_417, c_s30_420, c_s30_421, c_s30_422, c_s30_5, c_s30_500, c_s30_501, c_s30_502, c_s30_505, c_s30_506, c_s30_507, c_s30_508, c_s30_509, c_s30_510, c_s30_511, c_s30_512, c_s30_513, c_s30_514, c_s30_515, c_s30_516, c_s30_517, c_s30_518, c_s30_519, c_s30_520, c_s30_600, c_s30_601, c_s30_602, c_s30_603, c_s30_605, c_s30_606, c_s30_607, c_s30_608, c_s30_609, c_s30_610, c_s30_611, c_s30_615, c_s30_616, c_s30_617, c_s30_618, c_s30_619, c_s30_620, c_s30_625, c_s30_626, c_s30_627, c_s30_700, c_s30_701, c_s30_702, c_s30_703, c_s30_705, c_s30_706, c_s30_707, c_s30_708, c_s30_709, c_s30_710, c_s30_711, c_s30_712, c_s30_713, c_s30_714, c_s30_715, c_s30_716, c_s30_717, c_s30_718, c_s30_719, c_s30_720, c_s30_721, c_s30_722, c_s30_723, c_s30_724, c_s30_725, c_s30_726, c_s30_800, c_s30_801, c_s30_805, c_s30_806, c_s30_807, c_s30_810, c_s30_811, c_s30_812, c_s30_815]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s319_1, c_s319_2, c_s320_1, c_s320_10, c_s320_11, c_s320_12, c_s320_18, c_s320_19, c_s320_2, c_s320_20, c_s320_22, c_s320_25, c_s320_28, c_s320_30, c_s320_32, c_s320_35, c_s320_38, c_s320_39, c_s320_40, c_s320_41, c_s320_42, c_s320_45, c_s320_48, c_s320_49, c_s320_5, c_s320_6, c_s320_8, c_s320_9, c_s321_1, c_s321_2, c_s322_1, c_s322_2, c_s322_3, c_s322_4, c_s322_5, c_s322_6, c_s322_7, c_s322_8, c_s322_9, c_s323_1, c_s323_2, c_s323_3, c_s323_4, c_s323_5, c_s323_6, c_s323_7, c_s325_1, c_s325_2, c_s325_3, c_s325_4, c_s325_5, c_s325_6, c_s327_1, c_s327_10, c_s327_15, c_s327_5, c_s330_1, c_s330_2, c_s330_3, c_s330_4, c_s330_5, c_s332_1, c_s332_2, c_s332_3, c_s332_4, c_s332_5, c_s332_6, c_s332_7, c_s335_1, c_s335_2].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s335_3, c_s335_4, c_s335_5, c_s335_6, c_s336_1, c_s336_10, c_s336_11, c_s336_12, c_s336_13, c_s336_14, c_s336_15, c_s336_16, c_s336_2, c_s336_3, c_s336_4, c_s336_5, c_s340_1, c_s340_2, c_s340_3, c_s340_4, c_s340_5, c_s340_6, c_p401_app_Appendix_A_to_Part_401, c_s340_10, c_s340_11, c_s340_12, c_s340_13, c_s340_14, c_s340_15, c_s340_16, c_s340_7, c_s340_8, c_s340_9, c_s341_1, c_s341_2, c_s341_3, c_s341_4, c_s341_5, c_s341_6, c_s341_7, c_s341_8, c_s341_9, c_s345_101, c_s345_102, c_s345_103, c_s345_104, c_s345_105, c_s345_110, c_s345_111, c_s345_112].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s30_215, c_s30_220, c_s30_221, c_s30_222, c_s30_225, c_s30_226, c_s30_230, c_s30_231, c_s30_232, c_s30_3, c_s30_300, c_s30_301, c_s30_302, c_s30_303, c_s30_305, c_s30_306, c_s30_307, c_s30_308, c_s30_310, c_s30_311, c_s30_312, c_s30_313, c_s30_314, c_s30_315, c_s30_316, c_s30_317, c_s30_318, c_s30_319, c_s30_320, c_s30_400, c_s30_401, c_s30_402, c_s30_403, c_s30_404, c_s30_405, c_s30_406, c_s30_410, c_s30_411, c_s30_412, c_s30_415, c_s30_416, c_s30_417, c_s30_420, c_s30_421, c_s30_422, c_s30_5, c_s30_500, c_s30_501, c_s30_502, c_s30_505, c_s30_506].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s30_507, c_s30_508, c_s30_509, c_s30_510, c_s30_511, c_s30_512, c_s30_513, c_s30_514, c_s30_515, c_s30_516, c_s30_517, c_s30_518, c_s30_519, c_s30_520, c_s30_600, c_s30_601, c_s30_602, c_s30_603, c_s30_605, c_s30_606, c_s30_607, c_s30_608, c_s30_609, c_s30_610, c_s30_611, c_s30_615, c_s30_616, c_s30_617, c_s30_618, c_s30_619, c_s30_620, c_s30_625, c_s30_626, c_s30_627, c_s30_700, c_s30_701, c_s30_702, c_s30_703, c_s30_705, c_s30_706, c_s30_707, c_s30_708, c_s30_709, c_s30_710, c_s30_711, c_s30_712, c_s30_713, c_s30_714, c_s30_715, c_s30_716, c_s30_717, c_s30_718, c_s30_719, c_s30_720, c_s30_721, c_s30_722, c_s30_723, c_s30_724, c_s30_725, c_s30_726, c_s30_800, c_s30_801, c_s30_805, c_s30_806, c_s30_807, c_s30_810, c_s30_811, c_s30_812, c_s30_815].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T20.N31

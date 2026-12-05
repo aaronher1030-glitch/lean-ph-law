@@ -1,1551 +1,2160 @@
 import UsLaw.Kernel.Norm
+import UsLaw.Cfr.T26.S19
+import UsLaw.Cfr.T26.S2
 import UsLaw.Cfr.T29.S11
-import UsLaw.Cfr.T29.S12
-import UsLaw.Cfr.T29.S14
-import UsLaw.Cfr.T29.S6
-import UsLaw.Usc.T10.S0
-import UsLaw.Usc.T15.S0
-import UsLaw.Usc.T19.S1
-import UsLaw.Usc.T19.S3
-import UsLaw.Usc.T2.S3
-import UsLaw.Usc.T21.S1
+import UsLaw.Cfr.T29.S4
+import UsLaw.Usc.T15.S8
+import UsLaw.Usc.T15.S9
+import UsLaw.Usc.T26.S1
+import UsLaw.Usc.T26.S2
+import UsLaw.Usc.T26.S3
+import UsLaw.Usc.T26.S6
 import UsLaw.Usc.T29.S0
-import UsLaw.Usc.T29.S1
-import UsLaw.Usc.T29.S2
-import UsLaw.Usc.T38.S2
-import UsLaw.Usc.T42.S21
-import UsLaw.Usc.T7.S0
+import UsLaw.Usc.T5.S0
+import UsLaw.Usc.T5.S2
+import UsLaw.Usc.T5.S3
 
 namespace UsLaw.Rules.Cfr.T29.N9
 open UsLaw
 
-noncomputable def c_s801_10 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s801.10»,
+noncomputable def c_s2550_407d_5 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2550.407d-5»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s801.10», "a", some 0⟩, rules := [{ kind := .exemption, who := "United States, State, local government, or interstate governmental agency", what := "excluded from Act's coverage when acting as employer", quote := "exclusion from the Act's coverage for" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.10», "b", some 1⟩, rules := [{ kind := .definition, who := "United States Government", what := "any agency or instrumentality of executive, legislative, or judicial branches", quote := "United States Government means any agency" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.10», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.10», "c/1", some 3⟩, rules := [{ kind := .definition, who := "political subdivision of State or local government", what := "entity created directly by state or local government", refs := [⟨UsLaw.Cfr.T29.«s801.10», "c", some 2⟩], quote := "Created directly by a state or" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.10», "c/2", some 4⟩, rules := [{ kind := .definition, who := "political subdivision of State or local government", what := "entity administered by individuals responsible to public officials or electorate", refs := [⟨UsLaw.Cfr.T29.«s801.10», "c", some 2⟩], quote := "Administered by individuals who are responsible" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.10», "d", some 5⟩, rules := [{ kind := .other, who := "public sector exclusion", what := "applies only to public entities with respect to own employees", refs := [⟨UsLaw.Cfr.T29.«s801.10», "a", some 0⟩, ⟨UsLaw.Cfr.T29.«s801.11», "", none⟩], quote := "applies only to the Federal, State" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s801_11 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s801.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s801.11», "a", some 0⟩, rules := [{ kind := .other, who := "national defense exemptions", what := "apply only to Federal Government, not private employers", refs := [⟨UsLaw.Cfr.T29.«s801.11», "b", some 1⟩, ⟨UsLaw.Cfr.T29.«s801.11», "c", some 2⟩, ⟨UsLaw.Cfr.T29.«s801.11», "d", some 3⟩, ⟨UsLaw.Cfr.T29.«s801.11», "e", some 4⟩], quote := "apply only to the Federal Government" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.11», "b", some 1⟩, rules := [{ kind := .exemption, who := "Federal Government", what := "administer lie detector in counterintelligence to defense or energy contractors", quote := "nothing in the Act shall be construed to prohibit the administration of any lie detector test by the Federal Government, in the performance of any counterintelligence function, to any expert, consultant or employee of any contractor under contract with the Department of Defense" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.11», "c", some 2⟩, rules := [{ kind := .exemption, who := "Federal Government", what := "administer lie detector to intelligence agency personnel, applicants, or contractors", quote := "in the performance of any intelligence" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.11», "d", some 3⟩, rules := [{ kind := .exemption, who := "Federal Government", what := "administer lie detector to top secret or special access contractors", quote := "duties involve access to information that" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.11», "e", some 4⟩, rules := [{ kind := .exemption, who := "Federal Government", what := "administer lie detector in counterintelligence to FBI contractors", quote := "to any employee of a contractor" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.11», "f", some 5⟩, rules := [{ kind := .definition, who := "Counterintelligence", what := "information and activities protecting against espionage, sabotage, terrorism, assassinations", quote := "Counterintelligence for purposes of the above" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.11», "g", some 6⟩, rules := [{ kind := .procedure, who := "United States Government", what := "administer lie detector tests under applicable DOD or US directives", refs := [⟨UsLaw.Cfr.T29.«s801.11», "b", some 1⟩, ⟨UsLaw.Cfr.T29.«s801.11», "c", some 2⟩, ⟨UsLaw.Cfr.T29.«s801.11», "d", some 3⟩, ⟨UsLaw.Cfr.T29.«s801.11», "e", some 4⟩], quote := "administered in accordance with applicable Department" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s801_12 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s801.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s801.12», "a", some 0⟩, rules := [{ kind := .permission, who := "employer", what := "request employee to submit to a polygraph test", cond := ["a/1", "a/2", "a/3", "a/4", "a/5"], refs := [⟨UsLaw.Cfr.T29.«s801.20», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.22», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.23», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.24», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.25», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.26», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.35», "", none⟩], quote := "An employer may request an employee" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.12», "a/1", some 1⟩, rules := [{ kind := .effect, who := "test", what := "is administered in ongoing economic loss or injury investigation", quote := "The test is administered in connection with" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.12», "a/2", some 2⟩, rules := [{ kind := .effect, who := "employee", what := "had access to property subject to investigation", quote := "The employee had access to the property" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.12», "a/3", some 3⟩, rules := [{ kind := .effect, who := "employer", what := "has reasonable suspicion employee was involved", quote := "The employer has a reasonable suspicion that" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.12», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.12», "a/4/i", some 5⟩, rules := [{ kind := .duty, who := "employer", what := "provide examinee statement identifying specific economic loss or injury", when := "prior to the test", quote := "provides the examinee with a statement" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.12», "a/4/ii", some 6⟩, rules := [{ kind := .duty, who := "employer", what := "provide examinee statement describing employee's access to property", when := "prior to the test", quote := "A description of the employee's access" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.12», "a/4/iii", some 7⟩, rules := [{ kind := .duty, who := "employer", what := "provide examinee statement detailing basis of reasonable suspicion", when := "prior to the test", quote := "A description in detail of the basis" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.12», "a/4/iv", some 8⟩, rules := [{ kind := .duty, who := "employer", what := "provide examinee statement signed by authorized person", when := "prior to the test", quote := "Signature of a person (other than a" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.12», "a/5", some 9⟩, rules := [{ kind := .duty, who := "employer", what := "retain statement and proof of service 3 years", amt := "3 years", refs := [⟨UsLaw.Cfr.T29.«s801.30», "a", some 0⟩], quote := "retains a copy of the statement and" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.12», "b", some 10⟩, rules := [{ kind := .prohibition, who := "employer", what := "request polygraph to determine whether thefts occurred", quote := "an employer may not request that an" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.12», "c/1/i", some 13⟩, rules := [{ kind := .definition, who := "economic loss or injury to the employer's business", what := "direct and indirect economic loss or injury", quote := "The terms economic loss or injury" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.12», "c/1/ii", some 14⟩, rules := [{ kind := .effect, who := "direct loss or injury", what := "includes loss from theft, embezzlement, or trade secret misappropriation", quote := "Direct loss or injury includes losses or" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.12», "c/1/iii", some 15⟩, rules := [{ kind := .effect, who := "indirect loss or injury", what := "includes using employer's business operations to commit crime", quote := "Indirect loss or injury includes the use" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.12», "c/1/iv", some 16⟩, rules := [{ kind := .effect, who := "indirect loss or injury", what := "includes theft of property under employer's custody or responsibility", quote := "Indirect loss or injury also includes theft" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.12», "c/1/v", some 17⟩, rules := [{ kind := .effect, who := "theft or injury to client firm", what := "is indirect loss only if employer has custody or responsibility", quote := "A theft or injury to a client" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.12», "c/1/vi", some 18⟩, rules := [{ kind := .effect, who := "indirect loss or injury", what := "excludes merely threatened or potential loss or injury", quote := "Indirect loss or injury does not include" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.12», "c/2", some 19⟩, rules := [{ kind := .effect, who := "economic loss or injury requirement", what := "excludes unintentional or lawful conduct losses or union activity", quote := "Economic losses or injuries which are the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.12», "c/3", some 20⟩, rules := [{ kind := .effect, who := "economic loss or injury requirement", what := "requires employer's business to suffer loss or injury", quote := "It is the business of the employer" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.12», "d", some 21⟩, rules := [{ kind := .prohibition, who := "employer", what := "use polygraph under section 7(d) to detect drug or alcohol use", refs := [⟨UsLaw.Cfr.T29.«s801.12», "a", some 0⟩], quote := "the section 7(d) exemption does not" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.12», "e", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.12», "e/1", some 23⟩, rules := [{ kind := .definition, who := "access", what := "opportunity to cause, aid, or abet specific loss or injury", quote := "The word access, as used in" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.12», "e/2", some 24⟩, rules := [{ kind := .definition, who := "property", what := "specifically identifiable property, valuable data, and trade secrets", quote := "property refers to specifically identifiable property" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.12», "f/1", some 26⟩, rules := [{ kind := .definition, who := "reasonable suspicion", what := "observable, articulable factual basis indicating employee involvement in loss", quote := "the term reasonable suspicion refers to" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.12», "f/2", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.12», "f/3", some 28⟩, rules := [{ kind := .duty, who := "employer", what := "establish tested individuals are reasonably suspected of involvement", quote := "The employer has the burden of establishing" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.12», "g/1", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.12», "g/2", some 31⟩, rules := [{ kind := .duty, who := "employer", what := "ensure statement received by employee at least 48 hours prior", when := "at least 48 hours prior", refs := [⟨UsLaw.Cfr.T29.«s801.12», "a/4", some 4⟩], quote := "must be received by the employee at" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.12», "g/3", some 32⟩, rules := [{ kind := .duty, who := "employer", what := "set forth with particularity specific incident and testing basis", refs := [⟨UsLaw.Cfr.T29.«s801.12», "a/4", some 4⟩], quote := "The statement to be provided to the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.12», "g/4", some 33⟩, rules := [{ kind := .duty, who := "employer", what := "ensure statement signed by legally authorized representative, not examiner", refs := [⟨UsLaw.Cfr.T29.«s801.12», "a/4", some 4⟩], quote := "statement provided to the examinee be signed" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.12», "h", some 34⟩, rules := [{ kind := .effect, who := "exemption", what := "applies only if limitations and requirements are satisfied", refs := [⟨UsLaw.Cfr.T29.«s801.20», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.22», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.23», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.24», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.25», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.26», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.35», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.42», "", none⟩], quote := "the exemption will apply only if certain" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 26, some 27, some 28, some 30, some 31, some 32, some 33, some 34] }
-
-noncomputable def c_s801_13 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s801.13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s801.13», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.13», "a/1", some 1⟩, rules := [{ kind := .permission, who := "employer authorized to handle controlled substances", what := "administer polygraph tests to prospective employee", cond := ["prospective employee has direct access", "subject to sections 8 and 10"], refs := [⟨UsLaw.Usc.T21.«s812», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.21», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.22», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.23», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.24», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.25», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.26», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.35», "", none⟩], quote := "permits the administration of polygraph tests" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.13», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.13», "a/2/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.13», "a/2/ii", some 4⟩, rules := [{ kind := .permission, who := "employer authorized to handle controlled substances", what := "administer polygraph tests to current employee", cond := ["administered in ongoing investigation of misconduct", "misconduct involves loss or injury to controlled substance", "employee had access to subject person or property"], refs := [⟨UsLaw.Usc.T21.«s812», "", none⟩], quote := "permits the administration of polygraph tests" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.13», "b/1", some 6⟩, rules := [{ kind := .definition, who := "manufacture, distribute, distribution, dispense, storage, and sale", what := "construed within meaning of Controlled Substances Act", refs := [⟨UsLaw.Usc.T21.«s812», "", none⟩], quote := "construed within the meaning of" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.13», "b/2", some 7⟩, rules := [{ kind := .exemption, who := "employer authorized by DEA to handle controlled substances", what := "polygraph test prohibition exemption applies", cond := ["employer authorized by DEA"], refs := [⟨UsLaw.Usc.T21.«s812», "", none⟩], quote := "applies only to employers who are authorized" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.13», "c", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.13», "c/1", some 9⟩, rules := [{ kind := .definition, who := "direct access", what := "applicant position responsibilities include contact or affecting disposition", quote := "prospective employee would have “direct access”" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.13», "c/2", some 10⟩, rules := [{ kind := .definition, who := "access", what := "access to specific person or property investigated", refs := [⟨UsLaw.Cfr.T29.«s801.12», "e", some 22⟩], quote := "would have “access” within the meaning" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.13», "d", some 11⟩, rules := [{ kind := .definition, who := "prospective employee", what := "includes current employee applying for position with direct access", quote := "term prospective employee, for the purposes" },
-        { kind := .prohibition, who := "employer", what := "take adverse action against current position based on test", cond := ["current employee tested as prospective employee"], quote := "may not affect the employee's employment" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.13», "e", some 12⟩, rules := [{ kind := .exemption, who := "employer under section 7(f) exemption", what := "provide written statement prior to polygraph testing", refs := [⟨UsLaw.Cfr.T29.«s801.12», "a/4", some 4⟩], quote := "not required to furnish a written statement" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.13», "f", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.13», "f/1", some 14⟩, rules := [{ kind := .prohibition, who := "employer", what := "use exemption for continuing investigations or random testing", quote := "precluded from using the exemption in connection" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.13», "f/2", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.13», "f/2/i", some 16⟩, rules := [{ kind := .effect, who := "economic loss to noncontrolled substances", what := "does not constitute basis for section 7(f) exemption", quote := "would not constitute a basis of applicability" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.13», "f/2/ii", some 17⟩, rules := [{ kind := .effect, who := "section 7(f) exemption", what := "limited solely to losses or injury associated with controlled substances", refs := [⟨UsLaw.Cfr.T29.«s801.12», "", none⟩], quote := "limited solely to losses or injury associated" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.13», "g", some 18⟩, rules := [{ kind := .effect, who := "failure to satisfy specified requirements", what := "nullifies statutory authority and subjects employer to penalties", refs := [⟨UsLaw.Cfr.T29.«s801.21», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.22», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.23», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.24», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.25», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.26», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.35», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.40», "", none⟩], quote := "Failure to satisfy any of the specified" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s801_14 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s801.14»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s801.14», "a", some 0⟩, rules := [{ kind := .exemption, who := "certain security employers", what := "use polygraph tests on certain prospective employees", refs := [⟨UsLaw.Cfr.T29.«s801.21», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.22», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.23», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.24», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.25», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.26», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.35», "", none⟩], quote := "permits the use of polygraph tests" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.14», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.14», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.14», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.14», "a/1/iii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.14», "a/1/iv", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.14», "a/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.14», "b/1", some 8⟩, rules := [{ kind := .permission, who := "security service employers", what := "administer polygraph tests to prospective employees", quote := "permits the administration of polygraph tests" },
-        { kind := .permission, who := "security service employers", what := "administer polygraph tests to current employees", cond := ["ongoing investigation"], refs := [⟨UsLaw.Cfr.T29.«s801.12», "", none⟩], quote := "may administer polygraph tests to current" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.14», "b/2", some 9⟩, rules := [{ kind := .definition, who := "prospective employee", what := "individual not currently employed being considered for employment", quote := "prospective employee generally refers to an" },
-        { kind := .effect, who := "current employee", what := "deemed prospective employee", cond := ["under consideration for transfer to exempt position", "initially hired for non-exempt position"], refs := [⟨UsLaw.Cfr.T29.«s801.13», "d", some 11⟩], quote := "also includes current employees under circumstances" },
-        { kind := .prohibition, who := "employer", what := "take adverse action affecting employee's current position", cond := ["based partly on polygraph test"], quote := "may not affect the employee's employment" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.14», "c", some 10⟩, rules := [{ kind := .definition, who := "primary business purpose", what := "at least 50% of annual dollar volume", scope := "diversified firms", quote := "primary business purpose shall mean that" },
-        { kind := .effect, who := "annual dollar volume test", what := "applied to the subsidiary corporation legal entity", cond := ["parent includes subsidiary providing security services"], quote := "applied to the legal entity (or entities)" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.14», "d/1", some 12⟩, rules := [{ kind := .definition, who := "facilities, materials, or operations", what := "includes electric or nuclear plants, water, waste, transit", quote := "facilities, materials, or operations having a" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.14», "d/2", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.14», "d/2/i", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.14», "d/2/i/A", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.14», "d/2/i/B", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.14», "d/2/i/C", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.14», "d/2/i/D", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.14», "d/2/i/E", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.14», "d/2/i/F", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.14», "d/2/ii", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.14», "d/2/ii/A", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.14», "d/2/ii/B", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.14», "d/2/ii/C", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.14», "d/2/iii", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.14», "d/2/iii/A", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.14», "d/2/iii/B", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.14», "d/2/iii/C", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.14», "d/2/iii/D", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.14», "d/2/iv", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.14», "d/2/iv/A", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.14», "d/2/iv/B", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.14», "d/2/iv/C", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.14», "d/2/iv/D", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.14», "d/2/iv/E", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.14», "d/2/iv/F", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.14», "d/2/v", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.14», "d/2/vi", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.14», "d/2/vii", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.14», "d/2/viii", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.14», "d/3", some 41⟩, rules := [{ kind := .procedure, who := "employer", what := "file request for ruling with Administrator", quote := "request for a ruling may be" },
-        { kind := .duty, who := "employer", what := "obtain Administrator ruling before polygraph test", cond := ["facilities, materials, or operations not listed"], quote := "ruling that such “facilities, materials, or" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.14», "e/1", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.14», "e/2", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.14», "f", some 45⟩, rules := [{ kind := .effect, who := "employer", what := "qualifies if operations include protection of qualifying facilities", cond := ["primary business purpose met"], refs := [⟨UsLaw.Cfr.T29.«s801.14», "c", some 10⟩, ⟨UsLaw.Cfr.T29.«s801.14», "d", some 11⟩, ⟨UsLaw.Cfr.T29.«s801.14», "e", some 42⟩], quote := "employer's operations then must simply “include”" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.14», "g/1", some 47⟩, rules := [{ kind := .exemption, who := "employer", what := "security service polygraph exemption inapplicable", cond := ["employee not employed to protect qualifying facilities"], refs := [⟨UsLaw.Cfr.T29.«s801.14», "d", some 11⟩, ⟨UsLaw.Cfr.T29.«s801.14», "e", some 42⟩], quote := "exemption shall not apply if a" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.14», "g/2", some 48⟩, rules := [{ kind := .definition, who := "employed to protect", what := "job applicant likely protecting security of qualifying facilities", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.14», "g/3", some 49⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.14», "g/4", some 50⟩, rules := [{ kind := .effect, who := "position with opportunity to cause security breach", what := "deemed employed to protect the facility", quote := "deemed to be “employed to protect”" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.14», "g/4/i", some 51⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.14», "g/4/ii", some 52⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.14», "g/5", some 53⟩, rules := [{ kind := .effect, who := "applicant likely employed via systematic assignment process", what := "deemed employed to protect qualifying facilities", quote := "included within the exemption." },
-        { kind := .effect, who := "applicant with only remote possibility of protective functions", what := "excluded from the exemption", quote := "would be excluded from the exemption." }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.14», "h", some 54⟩, rules := [{ kind := .effect, who := "failure to satisfy specified requirements", what := "nullifies statutory authority for polygraph test administration", refs := [⟨UsLaw.Cfr.T29.«s801.42», "", none⟩], quote := "nullifies the statutory authority for polygraph" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 43, some 44, some 45, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54] }
-
-noncomputable def c_s801_2 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s801.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s801.2», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.2», "a", some 0⟩, rules := [{ kind := .definition, who := "Act or EPPA", what := "Employee Polygraph Protection Act of 1988", quote := "Act or EPPA means the Employee Polygraph" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.2», "b", some 1⟩, rules := [{ kind := .definition, who := "commerce", what := "trade, commerce, transportation, transmission, or communication among States", quote := "As so defined, commerce means trade" },
-        { kind := .definition, who := "State", what := "any fifty States, DC, or US Territory", quote := "State means any of the fifty States" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.2», "c", some 2⟩, rules := [{ kind := .definition, who := "employer", what := "person acting directly or indirectly in interest of employer", quote := "employer means any person acting directly" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.2», "d", some 3⟩, rules := [{ kind := .definition, who := "lie detector", what := "polygraph, deceptograph, voice stress analyzer, or similar diagnostic device", quote := "lie detector means a polygraph, deceptograph" },
-        { kind := .exemption, who := "medical, honesty, or graphology tests", what := "lie detector definition does not include bodily fluid or written tests", quote := "lie detector does not include medical tests" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.2», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.2», "e/1", some 5⟩, rules := [{ kind := .definition, who := "polygraph", what := "instrument recording cardiovascular, respiratory, electrodermal patterns, and diagnosing honesty", refs := [⟨UsLaw.Cfr.T29.«s801.2», "e/2", some 6⟩], quote := "Records continuously, visually, permanently, and simultaneously" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.2», "e/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.2», "f", some 7⟩, rules := [{ kind := .definition, who := "manufacture, dispense, distribute, and deliver", what := "meanings set forth in Controlled Substances Act 21 USC 812", refs := [⟨UsLaw.Usc.T21.«s812», "", none⟩], quote := "meanings set forth in the Controlled" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.2», "g", some 8⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of Labor or authorized representative", quote := "Secretary means the Secretary of Labor" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.2», "h", some 9⟩, rules := [{ kind := .definition, who := "Wage and Hour Division", what := "DOL organizational unit assigned EPPA enforcement and administration", quote := "Wage and Hour Division means the organizational" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.2», "h/i", some 10⟩, rules := [{ kind := .definition, who := "Administrator", what := "Administrator of the Wage and Hour Division or representative", quote := "Administrator means the Administrator of the Wage" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s801_20 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s801.20»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s801.20», "a", some 0⟩, rules := [{ kind := .effect, who := "ongoing investigations exemption", what := "inapplicable", cond := ["adverse action based on test chart or refusal without supporting evidence"], refs := [⟨UsLaw.Cfr.T29.«s801.12», "", none⟩], quote := "exemption in section 7(d) of the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.20», "b", some 1⟩, rules := [{ kind := .definition, who := "additional supporting evidence", what := "evidence of access, reasonable suspicion, or admissions", quote := "Additional supporting evidence”, for purposes of" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.20», "b/1/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.20», "b/1/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.20», "b/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.20», "c", some 6⟩, rules := [{ kind := .prohibition, who := "employer", what := "base adverse action on chart or refusal", exc := ["employer observes all requirements"], refs := [⟨UsLaw.Cfr.T29.«s801.12», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.22», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.23», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.24», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.25», "", none⟩], quote := "may not serve as a basis" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s801_21 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s801.21»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s801.21», "a", some 0⟩, rules := [{ kind := .effect, who := "security and controlled substance exemptions", what := "inapplicable", cond := ["adverse action based solely on test chart or refusal"], refs := [⟨UsLaw.Cfr.T29.«s801.13», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.14», "", none⟩], quote := "shall not apply if an employer" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.21», "b", some 1⟩, rules := [{ kind := .permission, who := "employer", what := "base adverse action partly on test chart or refusal", cond := ["adverse action also based on another bona fide reason"], quote := "may serve as one basis for" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.21», "c", some 2⟩, rules := [{ kind := .prohibition, who := "employer", what := "base adverse action on test chart or refusal", exc := ["employer observes all specified requirements"], refs := [⟨UsLaw.Cfr.T29.«s801.13», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.14», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.22», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.23», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.24», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.25», "", none⟩], quote := "may not serve as a basis" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s801_22 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s801.22»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s801.22», "a", some 0⟩, rules := [{ kind := .exemption, who := "employer", what := "exemptions under section 7(d), (e), and (f) apply", exc := ["requirements of §§ 801.22 through 801.25 are met"], refs := [⟨UsLaw.Cfr.T29.«s801.12», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.13», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.14», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.23», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.24», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.25», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.22», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.22», "b/1", some 2⟩, rules := [{ kind := .right, who := "examinee", what := "terminate the polygraph test at any time", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.22», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "examiner", what := "ask questions in a degrading or unnecessarily intrusive manner", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.22», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.22», "b/3/i", some 5⟩, rules := [{ kind := .prohibition, who := "examiner", what := "ask questions dealing with religious beliefs or affiliations", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.22», "b/3/ii", some 6⟩, rules := [{ kind := .prohibition, who := "examiner", what := "ask questions dealing with racial beliefs or opinions", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.22», "b/3/iii", some 7⟩, rules := [{ kind := .prohibition, who := "examiner", what := "ask questions dealing with political beliefs or affiliations", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.22», "b/3/iv", some 8⟩, rules := [{ kind := .prohibition, who := "examiner", what := "ask questions dealing with sexual preferences or behavior", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.22», "b/3/v", some 9⟩, rules := [{ kind := .prohibition, who := "examiner", what := "ask questions dealing with union beliefs, affiliations, or activities", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.22», "b/4", some 10⟩, rules := [{ kind := .prohibition, who := "examiner", what := "test examinee when sufficient written evidence of medical condition exists", refs := [⟨UsLaw.Cfr.T29.«s801.22», "b/4", some 10⟩], quote := "" },
-        { kind := .definition, who := "“Sufficient written evidence”", what := "minimum statement by physician describing condition and basis for opinion", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.22», "b/5", some 11⟩, rules := [{ kind := .effect, who := "employee or prospective employee", what := "adverse action permitted only on same basis as test refusal", cond := ["terminates test or not tested for medical reasons"], refs := [⟨UsLaw.Cfr.T29.«s801.20», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.21», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.22», "c", some 12⟩, rules := [{ kind := .procedure, who := "polygraph examination", what := "consist of pretest, testing, and post-test phases", refs := [⟨UsLaw.Cfr.T29.«s801.23», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.24», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.25», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s801_23 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s801.23»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s801.23», "a", some 0⟩, rules := [{ kind := .definition, who := "pretest phase", what := "questioning and preparation of examinee before instrument use", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.23», "a/1", some 1⟩, rules := [{ kind := .duty, who := "examiner or employer", what := "provide written notice of time, place, and right to counsel", when := "at least 48 hours before examination", refs := [⟨UsLaw.Cfr.T29.«s801.23», "a/1", some 1⟩], quote := "" },
-        { kind := .permission, who := "prospective employee", what := "consent to test within 48 hours but after 24 hours", quote := "" },
-        { kind := .duty, who := "examiner or employer", what := "set forth receipt time and date verified by signature", quote := "" },
-        { kind := .duty, who := "examiner or employer", what := "provide convenient place on premises for private consultation", quote := "" },
-        { kind := .permission, who := "examiner", what := "exclude attorney or representative during actual testing phase", when := "during actual testing phase", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.23», "a/2", some 2⟩, rules := [{ kind := .duty, who := "examiner", what := "inform examinee orally and in writing of instrument and procedure", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.23», "a/3", some 3⟩, rules := [{ kind := .duty, who := "examiner or employer", what := "provide written notice read to and signed by examinee", when := "prior to testing phase", refs := [⟨UsLaw.Cfr.T29.«s801.23», "a/3/i", some 4⟩, ⟨UsLaw.Cfr.T29.«s801.23», "a/3/ii", some 5⟩, ⟨UsLaw.Cfr.T29.«s801.23», "a/3/iii", some 6⟩, ⟨UsLaw.Cfr.T29.«s801.23», "a/3/iv", some 7⟩, ⟨UsLaw.Cfr.T29.«s801.23», "a/3/v", some 8⟩, ⟨UsLaw.Cfr.T29.«s801.23», "a/3/vi", some 9⟩, ⟨UsLaw.Cfr.T29.«s801.23», "a/3/vii", some 10⟩, ⟨UsLaw.Cfr.T29.«s801.23», "a/3/viii", some 11⟩, ⟨UsLaw.Cfr.T29.«s801.23», "a/3/ix", some 12⟩, ⟨UsLaw.Cfr.T29.«s801.23», "a/3/x", some 13⟩, ⟨UsLaw.Cfr.T29.«s801.23», "a/3/xi/A", some 15⟩, ⟨UsLaw.Cfr.T29.«s801.23», "a/3/xi/B", some 16⟩, ⟨UsLaw.Cfr.T29.«s801.23», "a/3/xii", some 17⟩, ⟨UsLaw.Cfr.T29.«s801.23», "a/3/xiii", some 23⟩, ⟨UsLaw.Cfr.T29.«s801.23», "a/3/xiv", some 24⟩, ⟨UsLaw.Cfr.T29.«s801.23», "a/3/xv", some 25⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.23», "a/3/i", some 4⟩, rules := [{ kind := .duty, who := "examiner or employer", what := "disclose presence of two-way mirror, camera, or observation device", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.23», "a/3/ii", some 5⟩, rules := [{ kind := .duty, who := "examiner or employer", what := "disclose whether recording or other devices will be used", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.23», "a/3/iii", some 6⟩, rules := [{ kind := .duty, who := "examiner or employer", what := "notify of right of examinee and employer to record examination", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.23», "a/3/iv", some 7⟩, rules := [{ kind := .duty, who := "examiner or employer", what := "notify of right to terminate test at any time", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.23», "a/3/v", some 8⟩, rules := [{ kind := .duty, who := "examiner or employer", what := "notify of right to review all test questions", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.23», "a/3/vi", some 9⟩, rules := [{ kind := .duty, who := "examiner or employer", what := "notify that questions degrading or needlessly intruding are barred", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.23», "a/3/vii", some 10⟩, rules := [{ kind := .duty, who := "examiner or employer", what := "notify that prohibited question topics may not be asked", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.23», "a/3/viii", some 11⟩, rules := [{ kind := .duty, who := "examiner or employer", what := "notify test barred if sufficient written physician evidence exists", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.23», "a/3/ix", some 12⟩, rules := [{ kind := .duty, who := "examiner or employer", what := "notify test cannot be required as employment condition", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.23», "a/3/x", some 13⟩, rules := [{ kind := .duty, who := "examiner or employer", what := "notify adverse action prohibited without additional supporting evidence", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.23», "a/3/xi/A", some 15⟩, rules := [{ kind := .duty, who := "examiner or employer", what := "notify ongoing investigation additional evidence requirements", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.23», "a/3/xi/B", some 16⟩, rules := [{ kind := .duty, who := "examiner or employer", what := "notify statements may serve as supporting evidence or be transmitted", refs := [⟨UsLaw.Cfr.T29.«s801.23», "a/3/x", some 13⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.23», "a/3/xii", some 17⟩, rules := [{ kind := .duty, who := "examiner or employer", what := "notify test information disclosure restrictions", refs := [⟨UsLaw.Cfr.T29.«s801.23», "a/3/xii/A", some 18⟩, ⟨UsLaw.Cfr.T29.«s801.23», "a/3/xii/B", some 19⟩, ⟨UsLaw.Cfr.T29.«s801.23», "a/3/xii/C", some 20⟩, ⟨UsLaw.Cfr.T29.«s801.23», "a/3/xii/D", some 21⟩, ⟨UsLaw.Cfr.T29.«s801.23», "a/3/xii/E", some 22⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.23», "a/3/xii/A", some 18⟩, rules := [{ kind := .duty, who := "examiner or employer", what := "notify disclosure permitted to examinee or written designee", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.23», "a/3/xii/B", some 19⟩, rules := [{ kind := .duty, who := "examiner or employer", what := "notify disclosure permitted to employer requesting test", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.23», "a/3/xii/C", some 20⟩, rules := [{ kind := .duty, who := "examiner or employer", what := "notify disclosure permitted pursuant to court order", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.23», "a/3/xii/D", some 21⟩, rules := [{ kind := .duty, who := "examiner or employer", what := "notify disclosure permitted to Labor official designated by examinee", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.23», "a/3/xii/E", some 22⟩, rules := [{ kind := .duty, who := "examiner or employer", what := "notify disclosure of criminal admissions permitted without court order", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.23», "a/3/xiii", some 23⟩, rules := [{ kind := .duty, who := "examiner or employer", what := "notify of right to file complaint, remedies, and penalties", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.23», "a/3/xiv", some 24⟩, rules := [{ kind := .duty, who := "examiner or employer", what := "notify of right to counsel and room exclusion rule", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.23», "a/3/xv", some 25⟩, rules := [{ kind := .duty, who := "examiner or employer", what := "notify examinee rights cannot be waived except by written settlement", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.23», "b", some 26⟩, rules := [{ kind := .duty, who := "examiner", what := "provide opportunity to review all test questions in writing", when := "prior to testing phase", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26] }
-
-noncomputable def c_s801_24 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s801.24»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s801.24», "a", some 0⟩, rules := [{ kind := .definition, who := "actual testing phase", what := "period examiner administers polygraph instrument and analyzes charts", quote := "" },
-        { kind := .prohibition, who := "examiner", what := "ask question not presented in writing prior to testing phase", when := "during actual testing phase", refs := [⟨UsLaw.Cfr.T29.«s801.24», "a", some 0⟩], quote := "" },
-        { kind := .permission, who := "examiner", what := "recess testing phase and return to pre-test phase", quote := "" },
-        { kind := .duty, who := "examiner", what := "ensure relevant questions pertain to ongoing investigation", cond := ["in ongoing investigation"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.24», "b", some 1⟩, rules := [{ kind := .prohibition, who := "examiner", what := "conduct testing period less than ninety minutes in length", exc := ["examinee voluntarily terminates test before completion"], amt := "90 minutes", refs := [⟨UsLaw.Cfr.T29.«s801.23», "a/2", some 2⟩, ⟨UsLaw.Cfr.T29.«s801.25», "", none⟩], quote := "" },
-        { kind := .prohibition, who := "examiner", what := "render opinion on truthfulness if examinee voluntarily terminates test early", cond := ["examinee voluntarily terminates test before completion"], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s801_25 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s801.25»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s801.25», "a", some 0⟩, rules := [{ kind := .definition, who := "post-test phase", what := "questioning or communication following instrument use, including reviewing results", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.25», "a/1", some 1⟩, rules := [{ kind := .duty, who := "employer", what := "further interview examinee on basis of test results", when := "before any adverse employment action", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.25», "a/2", some 2⟩, rules := [{ kind := .duty, who := "employer", what := "give examinee written copy of conclusions, questions, and charted responses", when := "before any adverse employment action", refs := [⟨UsLaw.Cfr.T29.«s801.25», "a/2", some 2⟩], quote := "" },
-        { kind := .definition, who := "“corresponding charted responses”", what := "copies of entire examination charts recording physiological responses", quote := "" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s801_26 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s801.26»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s801.26», "a", some 0⟩, rules := [{ kind := .exemption, who := "person conducting examination", what := "exemptions under section 7(d), (e), and (f) apply", exc := ["examiner meets specified qualifications and requirements"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.26», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.26», "b/1", some 2⟩, rules := [{ kind := .duty, who := "examiner", what := "have valid current license if required by State", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.26», "b/2", some 3⟩, rules := [{ kind := .duty, who := "examiner", what := "carry minimum $50,000 bond or equivalent professional liability coverage", amt := "$50,000", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.26», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.26», "c/1", some 5⟩, rules := [{ kind := .duty, who := "examiner", what := "observe all rights of examinees under §§ 801.22 through 801.25", refs := [⟨UsLaw.Cfr.T29.«s801.22», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.23», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.24», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.25», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.30», "c", some 8⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.26», "c/2", some 6⟩, rules := [{ kind := .prohibition, who := "examiner", what := "administer more than five polygraph examinations in one calendar day", amt := "5 examinations", refs := [⟨UsLaw.Cfr.T29.«s801.30», "c", some 8⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.26», "c/3", some 7⟩, rules := [{ kind := .prohibition, who := "examiner", what := "administer polygraph examination less than ninety minutes in duration", amt := "90 minutes", refs := [⟨UsLaw.Cfr.T29.«s801.24», "b", some 1⟩, ⟨UsLaw.Cfr.T29.«s801.30», "c", some 8⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.26», "c/4", some 8⟩, rules := [{ kind := .duty, who := "examiner", what := "render truthfulness opinion in writing based solely on test results", refs := [⟨UsLaw.Cfr.T29.«s801.30», "c", some 8⟩], quote := "" },
-        { kind := .prohibition, who := "examiner", what := "include extraneous information or employment recommendation in written report", refs := [⟨UsLaw.Cfr.T29.«s801.30», "c", some 8⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.26», "c/5", some 9⟩, rules := [{ kind := .duty, who := "examiner", what := "maintain all opinions, reports, charts, questions, and records for 3 years", when := "3 years from examination date", amt := "3 years", refs := [⟨UsLaw.Cfr.T29.«s801.23», "a/3", some 3⟩, ⟨UsLaw.Cfr.T29.«s801.30», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.30», "c", some 8⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s801_3 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s801.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s801.3», "a", some 0⟩, rules := [{ kind := .effect, who := "employer", what := "deemed subject to Act unless exempt under 7a-c", refs := [⟨UsLaw.Cfr.T29.«s801.10», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.11», "", none⟩], quote := "virtually all employers are deemed subject" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.3», "b", some 1⟩, rules := [{ kind := .effect, who := "Act", what := "extends to covered employees, foreign corporations, and domestic testing actions", quote := "extends to all employees of covered employers" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s801_30 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s801.30»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s801.30», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.30», "a/1", some 1⟩, rules := [{ kind := .duty, who := "employer", what := "retain copy of statement setting forth incident and testing basis", when := "for 3 years", amt := "3 years", refs := [⟨UsLaw.Cfr.T29.«s801.12», "a/4", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.30», "a/2", some 2⟩, rules := [{ kind := .duty, who := "employer", what := "retain records identifying controlled substance loss and employee access", when := "for 3 years", amt := "3 years", refs := [⟨UsLaw.Cfr.T29.«s801.13», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.30», "a/3", some 3⟩, rules := [{ kind := .duty, who := "employer", what := "retain written statement of test time, place, and right to counsel", when := "for 3 years", amt := "3 years", refs := [⟨UsLaw.Cfr.T29.«s801.12», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.13», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.14», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.23», "a/1", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.30», "a/4", some 4⟩, rules := [{ kind := .duty, who := "employer", what := "identify examinees in writing to examiner and retain copy", when := "for 3 years", amt := "3 years", refs := [⟨UsLaw.Cfr.T29.«s801.12», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.13», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.14», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.30», "a/5", some 5⟩, rules := [{ kind := .duty, who := "employer", what := "maintain copies of all opinions and reports furnished by examiner", when := "for 3 years", amt := "3 years", refs := [⟨UsLaw.Cfr.T29.«s801.12», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.13», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.14», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.30», "a/6", some 6⟩, rules := [{ kind := .duty, who := "examiner", what := "maintain all opinions, records, daily test counts, and test durations", when := "for 3 years", amt := "3 years", refs := [⟨UsLaw.Cfr.T29.«s801.30», "a/4", some 4⟩, ⟨UsLaw.Cfr.T29.«s801.24», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.30», "b", some 7⟩, rules := [{ kind := .duty, who := "employer", what := "keep records safe and accessible at work or central office", refs := [⟨UsLaw.Cfr.T29.«s801.30», "b", some 7⟩], quote := "" },
-        { kind := .duty, who := "employer", what := "make central records available within 72 hours of notice", when := "within 72 hours following notice", amt := "72 hours", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.30», "c", some 8⟩, rules := [{ kind := .duty, who := "examiner", what := "keep records safe and accessible at business or central office", refs := [⟨UsLaw.Cfr.T29.«s801.30», "c", some 8⟩], quote := "" },
-        { kind := .duty, who := "examiner", what := "make central records available within 72 hours of notice", when := "within 72 hours following notice", amt := "72 hours", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.30», "d", some 9⟩, rules := [{ kind := .duty, who := "employer and examiner", what := "make all records available for inspection and copying", refs := [⟨UsLaw.Cfr.T29.«s801.35», "", none⟩], quote := "" },
-        { kind := .permission, who := "employer and examiner", what := "disclose restricted information to Secretary upon written designation or court order", refs := [⟨UsLaw.Cfr.T29.«s801.35», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s801_35 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s801.35»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s801.35», "", none⟩, rules := [{ kind := .prohibition, who := "any person other than examinee", what := "disclose information obtained during polygraph test", exc := ["authorized under paragraphs (a), (b), or (c)"], refs := [⟨UsLaw.Cfr.T29.«s801.35», "a", some 0⟩, ⟨UsLaw.Cfr.T29.«s801.35», "b", some 5⟩, ⟨UsLaw.Cfr.T29.«s801.35», "c", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.35», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.35», "a/1", some 1⟩, rules := [{ kind := .permission, who := "examiner or employer", what := "disclose polygraph information to examinee or written designee", refs := [⟨UsLaw.Cfr.T29.«s801.35», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.35», "a/2", some 2⟩, rules := [{ kind := .permission, who := "examiner or employer", what := "disclose polygraph information to requesting employer", refs := [⟨UsLaw.Cfr.T29.«s801.35», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.35», "a/3", some 3⟩, rules := [{ kind := .permission, who := "examiner or employer", what := "disclose polygraph information pursuant to court order", refs := [⟨UsLaw.Cfr.T29.«s801.35», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.35», "a/4", some 4⟩, rules := [{ kind := .permission, who := "examiner or employer", what := "disclose polygraph information to Secretary designated in writing by examinee", refs := [⟨UsLaw.Cfr.T29.«s801.35», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.35», "b", some 5⟩, rules := [{ kind := .permission, who := "employer", what := "disclose test information admitting criminal conduct to governmental agency", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.35», "c", some 6⟩, rules := [{ kind := .permission, who := "examiner", what := "disclose test charts without identifying information to another examiner", cond := ["sole purpose is consultation and other examiner has no interest"], quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s801_4 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s801.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s801.4», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.4», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "covered employer", what := "requiring, requesting, suggesting, or causing lie detector test", exc := ["exempt under section 7"], refs := [⟨UsLaw.Cfr.T29.«s801.4», "a", some 0⟩, ⟨UsLaw.Cfr.T29.«s801.10», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.14», "", none⟩], quote := "Requiring, requesting, suggesting or causing, directly" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.4», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "covered employer", what := "using, accepting, or inquiring about lie detector results", exc := ["exempt under section 7"], refs := [⟨UsLaw.Cfr.T29.«s801.4», "a", some 0⟩, ⟨UsLaw.Cfr.T29.«s801.10», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.14», "", none⟩], quote := "Using, accepting, or inquiring about the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.4», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "covered employer", what := "discharging, disciplining, discriminating, or threatening for test refusal or rights", exc := ["exempt under section 7"], refs := [⟨UsLaw.Cfr.T29.«s801.4», "a", some 0⟩, ⟨UsLaw.Cfr.T29.«s801.10», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.14», "", none⟩], quote := "Discharging, disciplining, discriminating against, denying" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.4», "b", some 4⟩, rules := [{ kind := .effect, who := "employer", what := "passive cooperation with police theft investigation is not prohibited", refs := [⟨UsLaw.Cfr.T29.«s801.4», "a", some 0⟩], quote := "not engaged in conduct subject to" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.4», "c", some 5⟩, rules := [{ kind := .prohibition, who := "employer", what := "receiving polygraph information from police investigation", refs := [⟨UsLaw.Cfr.T29.«s801.4», "a/2", some 2⟩], quote := "The receipt by an employer of" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.4», "d", some 6⟩, rules := [{ kind := .prohibition, who := "covered employer", what := "simulated use of polygraph instrument", refs := [⟨UsLaw.Cfr.T29.«s801.4», "a", some 0⟩], quote := "simulated use of a polygraph instrument" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s801_40 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s801.40»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s801.40», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.40», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "petition District Court for temporary or permanent injunctive relief", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.40», "a/2", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "assess civil penalty up to $10,000 against employer for each violation", amt := "not more than $10,000", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.40», "a/3", some 3⟩, rules := [{ kind := .power, who := "Secretary", what := "refer unpaid final civil penalty order to Attorney General", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.40», "b/1", some 5⟩, rules := [{ kind := .effect, who := "employer", what := "liability to affected employee for legal or equitable relief", cond := ["employer violates Act"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.40», "b/2", some 6⟩, rules := [{ kind := .right, who := "employee or prospective employee", what := "maintain action against employer in Federal or State court", when := "within 3 years after alleged violation", amt := "3 years", quote := "" },
-        { kind := .power, who := "court", what := "allow reasonable costs including attorney fees to prevailing party", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.40», "c", some 7⟩, rules := [{ kind := .effect, who := "Secretary", what := "taking one action does not bar concurrent taking of other actions", refs := [⟨UsLaw.Cfr.T29.«s801.40», "a", some 0⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7] }
-
-noncomputable def c_s801_41 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s801.41»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s801.41», "a", some 0⟩, rules := [{ kind := .power, who := "Solicitor of Labor", what := "represent Secretary in civil litigation under section 6 of Act", exc := ["Supreme Court litigation under 28 U.S.C. 518(a)"], refs := [⟨UsLaw.Cfr.T29.«s801.40», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.41», "b", some 1⟩, rules := [{ kind := .duty, who := "Solicitor of Labor", what := "represent Administrator in administrative hearings under section 6 of Act", quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s801_42 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s801.42»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s801.42», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.42», "a/1", some 1⟩, rules := [{ kind := .penalty, who := "employer", what := "civil money penalty assessed", amt := "not to exceed $26,262", refs := [⟨UsLaw.Cfr.T29.«s801.42», "a", some 0⟩], quote := "civil money penalty in an amount" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.42», "a/2", some 2⟩, rules := [{ kind := .penalty, who := "employer", what := "civil money penalty assessed", amt := "not to exceed $26,262", refs := [⟨UsLaw.Cfr.T29.«s801.42», "a", some 0⟩], quote := "Taking an adverse action or discriminating" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.42», "a/3", some 3⟩, rules := [{ kind := .penalty, who := "employer", what := "civil money penalty assessed", amt := "not to exceed $26,262", refs := [⟨UsLaw.Cfr.T29.«s801.42», "a", some 0⟩], quote := "Discriminating or retaliating against an employee" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.42», "a/4", some 4⟩, rules := [{ kind := .penalty, who := "employer", what := "civil money penalty assessed", amt := "not to exceed $26,262", refs := [⟨UsLaw.Cfr.T29.«s801.42», "a", some 0⟩], quote := "Disclosing information obtained during a" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.42», "a/5", some 5⟩, rules := [{ kind := .penalty, who := "employer", what := "civil money penalty assessed", amt := "not to exceed $26,262", refs := [⟨UsLaw.Cfr.T29.«s801.42», "a", some 0⟩], quote := "Failing to maintain the records required" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.42», "a/6", some 6⟩, rules := [{ kind := .penalty, who := "employer", what := "civil money penalty assessed", amt := "not to exceed $26,262", refs := [⟨UsLaw.Cfr.T29.«s801.42», "a", some 0⟩], quote := "Resisting, opposing, impeding, intimidating, or" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.42», "a/7", some 7⟩, rules := [{ kind := .penalty, who := "employer", what := "civil money penalty assessed", amt := "not to exceed $26,262", refs := [⟨UsLaw.Cfr.T29.«s801.42», "a", some 0⟩], quote := "Violating any other provision of the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.42», "b", some 8⟩, rules := [{ kind := .duty, who := "Administrator", what := "consider previous compliance record, gravity, and pertinent factors", quote := "Administrator will consider the previous record" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.42», "b/1", some 9⟩, rules := [{ kind := .permission, who := "Administrator", what := "consider previous history of investigations or violations", refs := [⟨UsLaw.Cfr.T29.«s801.42», "b", some 8⟩], quote := "Previous history of investigation(s) or violation(s)" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.42», "b/2", some 10⟩, rules := [{ kind := .permission, who := "Administrator", what := "consider number of employees or prospective employees affected", refs := [⟨UsLaw.Cfr.T29.«s801.42», "b", some 8⟩], quote := "number of employees or prospective employees" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.42», "b/3", some 11⟩, rules := [{ kind := .permission, who := "Administrator", what := "consider seriousness of violation or violations", refs := [⟨UsLaw.Cfr.T29.«s801.42», "b", some 8⟩], quote := "seriousness of the violation or violations" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.42», "b/4", some 12⟩, rules := [{ kind := .permission, who := "Administrator", what := "consider good faith efforts made to comply", refs := [⟨UsLaw.Cfr.T29.«s801.42», "b", some 8⟩], quote := "Efforts made in good faith to" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.42», "b/5", some 13⟩, rules := [{ kind := .permission, who := "Administrator", what := "consider employer steps ensuring examiner compliance and foreseeability", refs := [⟨UsLaw.Cfr.T29.«s801.42», "b", some 8⟩], quote := "steps taken by the employer to" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.42», "b/6", some 14⟩, rules := [{ kind := .permission, who := "Administrator", what := "consider employer explanation including bona fide legal dispute", refs := [⟨UsLaw.Cfr.T29.«s801.42», "b", some 8⟩], quote := "explanation of the employer, including whether" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.42», "b/7", some 15⟩, rules := [{ kind := .permission, who := "Administrator", what := "consider extent employee suffered loss or damage", refs := [⟨UsLaw.Cfr.T29.«s801.42», "b", some 8⟩], quote := "extent to which the employee(s) or" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.42», "b/8", some 16⟩, rules := [{ kind := .permission, who := "Administrator", what := "consider commitment to future compliance and prior violations", refs := [⟨UsLaw.Cfr.T29.«s801.42», "b", some 8⟩], quote := "Commitment to future compliance, taking into" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s801_43 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s801.43»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s801.43», "", none⟩, rules := [{ kind := .effect, who := "penalty", what := "immediately due and payable to Department of Labor", when := "assessment directed in final order", quote := "amount of the penalty is immediately" },
-        { kind := .duty, who := "person assessed", what := "remit promptly finally determined amount to Secretary", when := "assessment directed in final order", quote := "shall remit promptly the amount thereof" },
-        { kind := .procedure, who := "person assessed", what := "pay by certified check, money order, electronic portal, or approved method", quote := "Payment shall be made by certified" }] }],
-    worded := [none] }
-
-noncomputable def c_s801_5 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s801.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s801.5», "a", some 0⟩, rules := [{ kind := .effect, who := "EPPA", what := "does not preempt more restrictive State/local law or collective bargaining", exc := ["section 7(a), (b), or (c) applies"], quote := "does not preempt any provision of" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.5», "b/1", some 2⟩, rules := [{ kind := .effect, who := "nonpreemption rule", what := "applies to all aspects of lie detector use and safeguards", refs := [⟨UsLaw.Cfr.T29.«s801.5», "a", some 0⟩], quote := "This provision applies to all aspects" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.5», "b/2", some 3⟩, rules := [{ kind := .effect, who := "State law or agreement", what := "more protective state prohibitions, agreements, or licensing requirements apply", refs := [⟨UsLaw.Cfr.T29.«s801.5», "a", some 0⟩], quote := "collective bargaining agreement that provides greater" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.5», "b/3", some 4⟩, rules := [{ kind := .effect, who := "EPPA exemptions", what := "preempt less restrictive industry exemptions established by State law", refs := [⟨UsLaw.Cfr.T29.«s801.5», "a", some 0⟩], quote := "industry exemptions and applicable restrictions thereon" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.5», "c", some 5⟩, rules := [{ kind := .effect, who := "EPPA", what := "does not impede State and local public employee lie detector laws", quote := "EPPA does not impede the ability" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.5», "d", some 6⟩, rules := [{ kind := .effect, who := "Federal Government", what := "section 10 does not restrict testing federal employees or contractors", refs := [⟨UsLaw.Cfr.T29.«s801.11», "", none⟩], quote := "Nothing in section 10 of the" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s801_50 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s801.50»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s801.50», "", none⟩, rules := [{ kind := .purpose, who := "procedures and rules", what := "prescribe administrative process for assessment of civil money penalties", quote := "prescribe the administrative process for assessment" }] }],
-    worded := [none] }
-
-noncomputable def c_s801_51 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s801.51»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s801.51», "", none⟩, rules := [{ kind := .duty, who := "Administrator", what := "notify person assessed in writing of penalty determination", when := "Administrator determines to assess penalty", quote := "shall be notified in writing of" },
-        { kind := .procedure, who := "Administrator", what := "serve notice in person or by certified mail", quote := "notice shall be served in person" }] }],
-    worded := [none] }
-
-noncomputable def c_s801_52 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s801.52»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s801.52», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.52», "a", some 0⟩, rules := [{ kind := .duty, who := "Administrator", what := "set forth determination and reasons in notice", refs := [⟨UsLaw.Cfr.T29.«s801.52», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.51», "", none⟩], quote := "Set forth the determination of the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.52», "b", some 1⟩, rules := [{ kind := .duty, who := "Administrator", what := "set forth violation description and amount assessed in notice", refs := [⟨UsLaw.Cfr.T29.«s801.52», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.51», "", none⟩], quote := "Set forth a description of each" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.52», "c", some 2⟩, rules := [{ kind := .duty, who := "Administrator", what := "set forth right to request hearing on determination", refs := [⟨UsLaw.Cfr.T29.«s801.52», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.51», "", none⟩], quote := "Set forth the right to request" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.52», "d", some 3⟩, rules := [{ kind := .duty, who := "Administrator", what := "inform affected persons determination becomes final absent timely hearing request", refs := [⟨UsLaw.Cfr.T29.«s801.52», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.51», "", none⟩], quote := "Inform any affected person or persons" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.52», "e", some 4⟩, rules := [{ kind := .duty, who := "Administrator", what := "set forth time, method, and procedures for requesting hearing", refs := [⟨UsLaw.Cfr.T29.«s801.52», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.51», "", none⟩, ⟨UsLaw.Cfr.T29.«s801.53», "", none⟩], quote := "Set forth the time and method" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s801_53 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s801.53»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s801.53», "a", some 0⟩, rules := [{ kind := .procedure, who := "person desiring hearing", what := "request hearing in writing to issuing official", when := "within 30 days after receiving notice", refs := [⟨UsLaw.Cfr.T29.«s801.51», "", none⟩], quote := "make such request in writing to" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.53», "b", some 1⟩, rules := [{ kind := .procedure, who := "person desiring hearing", what := "ensure Administrator receives hearing request at notice address", when := "within 30 days after receiving notice", refs := [⟨UsLaw.Cfr.T29.«s801.53», "a", some 0⟩, ⟨UsLaw.Cfr.T29.«s801.52», "", none⟩], quote := "request for hearing must be received" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.53», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.53», "c/1", some 3⟩, rules := [{ kind := .procedure, who := "person requesting hearing", what := "submit typewritten or legibly written hearing request", refs := [⟨UsLaw.Cfr.T29.«s801.53», "c", some 2⟩], quote := "Be typewritten or legibly written" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.53», "c/2", some 4⟩, rules := [{ kind := .procedure, who := "person requesting hearing", what := "specify issues in determination notice giving rise to request", refs := [⟨UsLaw.Cfr.T29.«s801.53», "c", some 2⟩], quote := "Specify the issue or issues stated" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.53», "c/3", some 5⟩, rules := [{ kind := .procedure, who := "person requesting hearing", what := "state specific reasons why determination is in error", refs := [⟨UsLaw.Cfr.T29.«s801.53», "c", some 2⟩], quote := "State the specific reason or reasons" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.53», "c/4", some 6⟩, rules := [{ kind := .procedure, who := "person requesting hearing", what := "sign request personally or by authorized representative", refs := [⟨UsLaw.Cfr.T29.«s801.53», "c", some 2⟩], quote := "Be signed by the person making" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.53», "c/5", some 7⟩, rules := [{ kind := .procedure, who := "person requesting hearing", what := "include address for receiving further communications", refs := [⟨UsLaw.Cfr.T29.«s801.53», "c", some 2⟩], quote := "Include the address at which such" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s801_58 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s801.58»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s801.58», "", none⟩, rules := [{ kind := .procedure, who := "administrative proceedings", what := "apply 29 CFR part 18 rules of practice", exc := ["provided in or conflicting with subpart"], quote := "29 CFR part 18 shall apply" }] }],
-    worded := [none] }
-
-noncomputable def c_s801_59 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s801.59»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s801.59», "a", some 0⟩, rules := [{ kind := .procedure, who := "serving party", what := "serve documents personally or by mail to last known address", quote := "Service of documents under this subpart" },
-        { kind := .effect, who := "service by certified mail", what := "complete upon mailing", quote := "certified mail, service is complete upon" },
-        { kind := .effect, who := "service by regular mail", what := "complete upon receipt by addressee", quote := "regular mail, service is complete upon" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.59», "b", some 1⟩, rules := [{ kind := .duty, who := "party serving documents", what := "serve two copies on Department of Labor attorneys", quote := "Two (2) copies of all" },
-        { kind := .procedure, who := "party serving documents", what := "serve one copy on Associate Solicitor and one on Department attorney", quote := "One copy shall be served on" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.59», "c", some 2⟩, rules := [{ kind := .procedure, who := "computing party", what := "compute time starting day after action through last day", exc := ["Saturday, Sunday, or federally-observed holiday"], quote := "Time will be computed beginning with" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.59», "d", some 3⟩, rules := [{ kind := .effect, who := "prescribed hearing request period", what := "five days added to prescribed period", when := "request for hearing served by mail", quote := "five (5) days shall be added" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s801_6 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s801.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s801.6», "", none⟩, rules := [{ kind := .duty, who := "employer subject to EPPA", what := "post and keep posted prominent notice explaining the Act", refs := [⟨UsLaw.Cfr.T29.«s801.2», "a", some 0⟩], quote := "Every employer subject to EPPA shall" }] }],
-    worded := [none] }
-
-noncomputable def c_s801_60 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s801.60»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s801.60», "", none⟩, rules := [{ kind := .effect, who := "administrative proceeding", what := "commences upon receipt of timely request for hearing", refs := [⟨UsLaw.Cfr.T29.«s801.53», "", none⟩], quote := "commenced upon receipt of a timely" }] }],
-    worded := [none] }
-
-noncomputable def c_s801_61 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s801.61»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s801.61», "a", some 0⟩, rules := [{ kind := .procedure, who := "proceeding record", what := "identify by number preceded by year and letters EPPA", quote := "identified of record by a number" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.61», "b", some 1⟩, rules := [{ kind := .duty, who := "party filing formal document", what := "clearly display number, letter, and designation on document", refs := [⟨UsLaw.Cfr.T29.«s801.61», "a", some 0⟩], quote := "clearly displayed on each pleading, motion" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s801_62 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s801.62»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s801.62», "a", some 0⟩, rules := [{ kind := .procedure, who := "proceeding", what := "caption in name of person requesting hearing styled as Respondent", quote := "captioned in the name of the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.62», "b", some 1⟩, rules := [{ kind := .definition, who := "Secretary of Labor", what := "identified as plaintiff in administrative proceeding", quote := "“Secretary of Labor” shall be identified" },
-        { kind := .definition, who := "respondent", what := "person requesting hearing named as respondent", quote := "person requesting such hearing shall be" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s801_63 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s801.63»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s801.63», "a", some 0⟩, rules := [{ kind := .duty, who := "Administrator", what := "promptly refer determination and hearing request to Chief ALJ", when := "upon receipt of timely hearing request", refs := [⟨UsLaw.Cfr.T29.«s801.53», "", none⟩], quote := "shall by Order of Reference, promptly" },
-        { kind := .effect, who := "notice and request", what := "given effect of complaint and answer in administrative proceeding", quote := "given the effect of a complaint" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.63», "b", some 1⟩, rules := [{ kind := .duty, who := "counsel for the Secretary", what := "serve Order of Reference copy and part copy on requester", quote := "served by counsel for the Secretary" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s801_64 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s801.64»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s801.64», "", none⟩, rules := [{ kind := .duty, who := "Chief Administrative Law Judge", what := "promptly notify parties of docketing of each matter", quote := "promptly notify the parties of the" }] }],
-    worded := [none] }
-
-noncomputable def c_s801_65 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s801.65»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s801.65», "", none⟩, rules := [{ kind := .power, who := "Associate Solicitor or Regional Solicitor", what := "represent Department in any proceeding under part", quote := "Regional Solicitor shall represent the Department" }] }],
-    worded := [none] }
-
-noncomputable def c_s801_66 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s801.66»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s801.66», "a", some 0⟩, rules := [{ kind := .permission, who := "party", what := "move to defer evidence receipt to negotiate consent findings", when := "after proceeding commences but before evidence received", quote := "party may move to defer the" },
-        { kind := .power, who := "Administrative Law Judge", what := "allow deferment and determine duration at discretion", quote := "allowance of such deferment and the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.66», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.66», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "agreement", what := "provide order has same effect as order after full hearing", refs := [⟨UsLaw.Cfr.T29.«s801.66», "b", some 1⟩], quote := "order shall have the same force" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.66», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "agreement", what := "provide entire record consists solely of determination notice and agreement", refs := [⟨UsLaw.Cfr.T29.«s801.66», "b", some 1⟩], quote := "entire record on which any order" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.66», "b/3", some 4⟩, rules := [{ kind := .procedure, who := "agreement", what := "provide waiver of further procedural steps before ALJ", refs := [⟨UsLaw.Cfr.T29.«s801.66», "b", some 1⟩], quote := "waiver of any further procedural steps" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.66», "b/4", some 5⟩, rules := [{ kind := .procedure, who := "agreement", what := "provide waiver of right to contest findings and order", refs := [⟨UsLaw.Cfr.T29.«s801.66», "b", some 1⟩], quote := "waiver of any right to challenge" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.66», "c", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.66», "c/1", some 7⟩, rules := [{ kind := .permission, who := "parties", what := "submit proposed agreement for consideration by ALJ", when := "on or before expiration of negotiation time", refs := [⟨UsLaw.Cfr.T29.«s801.66», "c", some 6⟩], quote := "Submit the proposed agreement for consideration" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.66», "c/2", some 8⟩, rules := [{ kind := .permission, who := "parties", what := "inform ALJ that agreement cannot be reached", when := "on or before expiration of negotiation time", refs := [⟨UsLaw.Cfr.T29.«s801.66», "c", some 6⟩], quote := "Inform the Administrative Law Judge that" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.66», "d", some 9⟩, rules := [{ kind := .duty, who := "Administrative Law Judge", what := "accept agreement by issuing decision if satisfied with form", when := "within 30 days after agreement submitted", refs := [⟨UsLaw.Cfr.T29.«s801.66», "c/1", some 7⟩], quote := "Administrative Law Judge, within thirty (30)" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s801_67 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s801.67»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s801.67», "a", some 0⟩, rules := [{ kind := .duty, who := "Administrative Law Judge", what := "prepare decision on issues referred by Secretary", when := "promptly after expiration of filing time", quote := "Administrative Law Judge shall prepare, as" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.67», "b", some 1⟩, rules := [{ kind := .effect, who := "decision of ALJ", what := "limited to violation determination and appropriateness of remedies", quote := "decision of the Administrative Law Judge" },
-        { kind := .prohibition, who := "Administrative Law Judge", what := "render determinations on regulatory legality or statutory constitutionality", quote := "Administrative Law Judge shall not render" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.67», "c", some 2⟩, rules := [{ kind := .effect, who := "decision of ALJ", what := "limited to attorney fees and litigation expenses under EAJA", scope := "/us/usc/t5/s504", refs := [⟨UsLaw.Cfr.T29.«s801.53», "", none⟩], quote := "limited to determinations of attorney fees" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.67», "d", some 3⟩, rules := [{ kind := .procedure, who := "Administrative Law Judge", what := "include findings, conclusions, reasons, and appropriate order in decision", quote := "include a statement of findings and" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.67», "e", some 4⟩, rules := [{ kind := .duty, who := "Administrative Law Judge", what := "serve copies of decision on each party", quote := "serve copies of the decision on" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.67», "f", some 5⟩, rules := [{ kind := .procedure, who := "party desiring review", what := "file petition for Notice of Intent", refs := [⟨UsLaw.Cfr.T29.«s801.69», "", none⟩], quote := "petition for issuance of a Notice" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.67», "g", some 6⟩, rules := [{ kind := .effect, who := "decision of ALJ", what := "constitutes final order of Secretary", exc := ["Secretary issues Notice of Intent to Modify or Vacate"], refs := [⟨UsLaw.Cfr.T29.«s801.70», "", none⟩], quote := "decision of the Administrative Law Judge" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s801_68 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s801.68»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s801.68», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "modify or vacate ALJ Decision and Order", refs := [⟨UsLaw.Cfr.T29.«s801.68», "a/1", some 1⟩, ⟨UsLaw.Cfr.T29.«s801.68», "a/2", some 2⟩, ⟨UsLaw.Cfr.T29.«s801.68», "a/3", some 3⟩, ⟨UsLaw.Cfr.T29.«s801.68», "a/4", some 4⟩], quote := "Secretary may modify or vacate the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.68», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Secretary", what := "may modify or vacate order inconsistent with Department precedent", refs := [⟨UsLaw.Cfr.T29.«s801.68», "a", some 0⟩], quote := "inconsistent with a policy or precedent" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.68», "a/2", some 2⟩, rules := [{ kind := .effect, who := "Secretary", what := "may modify or vacate order exceeding ALJ authority", refs := [⟨UsLaw.Cfr.T29.«s801.68», "a", some 0⟩], quote := "determinations not within the scope of" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.68», "a/3", some 3⟩, rules := [{ kind := .effect, who := "Secretary", what := "may modify or vacate unjustified or excessive EAJA fee award", refs := [⟨UsLaw.Cfr.T29.«s801.68», "a", some 0⟩], quote := "attorney fees and/or other litigation" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.68», "a/4", some 4⟩, rules := [{ kind := .effect, who := "Secretary", what := "may modify or vacate order otherwise warranting modification", refs := [⟨UsLaw.Cfr.T29.«s801.68», "a", some 0⟩], quote := "Otherwise warrants modifying or vacating" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.68», "b", some 5⟩, rules := [{ kind := .power, who := "Secretary", what := "modify or vacate finding of fact", cond := ["Secretary determines finding is clearly erroneous"], quote := "modify or vacate a finding of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s801_69 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s801.69»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s801.69», "a", some 0⟩, rules := [{ kind := .permission, who := "party desiring review", what := "file original and two copies of petition with Secretary", when := "within 20 days after ALJ decision", refs := [⟨UsLaw.Cfr.T29.«s801.70», "", none⟩], quote := "may file with the Secretary an" },
-        { kind := .procedure, who := "petitioner", what := "state grounds concisely and attach ALJ Decision and Order", quote := "petition shall be in writing and" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.69», "b", some 1⟩, rules := [{ kind := .duty, who := "petitioner", what := "serve copies of petition on all parties and Chief ALJ", quote := "Copies of the petition shall be" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s801_7 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s801.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s801.7», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.7», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "issue necessary or appropriate rules and regulations", refs := [⟨UsLaw.Cfr.T29.«s801.7», "a", some 0⟩], quote := "Issue such rules and regulations as" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.7», "a/2", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "cooperate with agencies and furnish technical assistance", refs := [⟨UsLaw.Cfr.T29.«s801.7», "a", some 0⟩], quote := "Cooperate with regional, State, local, and" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.7», "a/3", some 3⟩, rules := [{ kind := .power, who := "Secretary", what := "make investigations, inspections, question persons, and inspect records", refs := [⟨UsLaw.Cfr.T29.«s801.7», "a", some 0⟩], quote := "Make investigations and inspections as necessary" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.7», "a/4", some 4⟩, rules := [{ kind := .power, who := "Secretary", what := "require keeping of records necessary for administration", refs := [⟨UsLaw.Cfr.T29.«s801.7», "a", some 0⟩], quote := "Require the keeping of records necessary" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.7», "b", some 5⟩, rules := [{ kind := .power, who := "Secretary", what := "issue subpoenas, administer oaths, examine witnesses, and receive evidence", refs := [⟨UsLaw.Usc.T15.«s49», "", none⟩, ⟨UsLaw.Usc.T15.«s50», "", none⟩], quote := "authority to issue subpoenas requiring the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.7», "c", some 6⟩, rules := [{ kind := .power, who := "Secretary", what := "invoke US District Court aid to enforce subpoena", refs := [⟨UsLaw.Cfr.T29.«s801.7», "b", some 5⟩], quote := "invoke the aid of a United" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.7», "d", some 7⟩, rules := [{ kind := .permission, who := "person", what := "report violation of Act or regulations to Secretary", quote := "Any person may report a violation" },
-        { kind := .procedure, who := "Wage and Hour Division", what := "refer violation report to appropriate regional or area office", quote := "shall refer it to the appropriate" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.7», "e", some 8⟩, rules := [{ kind := .duty, who := "Secretary", what := "conduct investigations protecting complainant confidentiality to extent practicable", quote := "Secretary shall conduct investigations in a" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.7», "f", some 9⟩, rules := [{ kind := .prohibition, who := "person", what := "resist, oppose, impede, intimidate, or interfere with DOL official", quote := "violation of these regulations for any" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s801_70 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s801.70»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s801.70», "a", some 0⟩, rules := [{ kind := .effect, who := "review by Secretary", what := "not a matter of right but of sound discretion", quote := "Review of the Decision and Order" },
-        { kind := .power, who := "Secretary", what := "issue Notice of Intent to modify or vacate Decision", when := "within 30 days after ALJ decision issuance", quote := "issue a Notice of Intent to" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.70», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "specify issues, submission form, and closely limited presentation time", quote := "Notice of Intent to Modify or" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.70», "c", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "issue Notice of Intent within 30 days after decision date", quote := "Notice of Intent shall be issued" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.70», "d", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "serve Notice of Intent on parties and Chief ALJ", quote := "Service of the Notice of Intent" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s801_71 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s801.71»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s801.71», "a", some 0⟩, rules := [{ kind := .procedure, who := "submitting party", what := "file all documents with Secretary of Labor in Washington DC", quote := "filed with the Secretary of Labor" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.71», "b", some 1⟩, rules := [{ kind := .procedure, who := "filing party", what := "file original and two copies of all documents", quote := "original and two copies of all" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.71», "c", some 2⟩, rules := [{ kind := .effect, who := "documents", what := "not deemed filed until actually received by Secretary", quote := "not deemed filed with the Secretary" },
-        { kind := .prohibition, who := "party acting on document", what := "receive additional time when service of document made by mail", quote := "No additional time shall be added" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.71», "d", some 3⟩, rules := [{ kind := .duty, who := "filing party", what := "serve copy of filed documents upon all other parties", quote := "copy of all documents filed with" },
-        { kind := .procedure, who := "serving party", what := "serve by personal delivery or by mail", quote := "Service under this section shall be" },
-        { kind := .effect, who := "service by mail", what := "deemed effected at time of mailing to last address", quote := "deemed effected at the time of" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s801_72 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s801.72»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s801.72», "", none⟩, rules := [{ kind := .duty, who := "Chief Administrative Law Judge", what := "forward complete hearing record copy to Secretary", when := "within 15 days of receiving Notice of Intent", quote := "within fifteen (15) days, forward" }] }],
-    worded := [none] }
-
-noncomputable def c_s801_73 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s801.73»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s801.73», "", none⟩, rules := [{ kind := .duty, who := "Secretary", what := "serve final Decision and Order on parties and Chief ALJ", quote := "final Decision and Order shall be" }] }],
-    worded := [none] }
-
-noncomputable def c_s801_74 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s801.74»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s801.74», "", none⟩, rules := [{ kind := .duty, who := "Chief Administrative Law Judge", what := "maintain and file official record of completed administrative hearing", quote := "official record of every completed administrative" }] }],
-    worded := [none] }
-
-noncomputable def c_s801_75 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s801.75»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s801.75», "", none⟩, rules := [{ kind := .duty, who := "Chief Administrative Law Judge", what := "certify and file full record copy with District Court", when := "upon receipt of timely notice of appeal", quote := "promptly certify and file with the" }] }],
-    worded := [none] }
-
-noncomputable def c_s801_8 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s801.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s801.8», "a", some 0⟩, rules := [{ kind := .definition, who := "employer", what := "person acting directly or indirectly in interest of employer", quote := "any person acting directly or indirectly" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.8», "b", some 1⟩, rules := [{ kind := .effect, who := "employment agencies and recruiting firms", what := "subject to EPPA but not liable without reason to know", quote := "not liable for EPPA violations, however" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.8», "c", some 2⟩, rules := [{ kind := .effect, who := "employer", what := "prohibited from discriminating against former employees", refs := [⟨UsLaw.Cfr.T29.«s801.4», "a/3", some 3⟩], quote := "prohibitions against discrimination apply to former" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s810_1 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s810.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s810.1», "", none⟩, rules := [{ kind := .purpose, who := "Department of Labor", what := "provide rules implementing USMCA labor value content high-wage components", quote := "provides the Department of Labor's rules" }] }],
-    worded := [none] }
-
-noncomputable def c_s810_100 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s810.100»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s810.100», "a", some 0⟩, rules := [{ kind := .purpose, who := "subpart", what := "addresses calculation of high-wage material and manufacturing expenditures", refs := [⟨UsLaw.Cfr.T29.«s810.100», "", none⟩], quote := "This subpart addresses calculation of the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.100», "b", some 1⟩, rules := [{ kind := .purpose, who := "subpart regulations", what := "describe meeting average hourly base wage rate of US$16", amt := "US$16 per hour", refs := [⟨UsLaw.Cfr.T29.«s810.100», "", none⟩], quote := "The regulations in this subpart describe" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s810_105 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s810.105»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s810.105», "a", some 0⟩, rules := [{ kind := .effect, who := "average hourly base wage rate", what := "total direct production base wages divided by direct production hours", quote := "calculated by dividing the total base" },
-        { kind := .duty, who := "producer", what := "pay average hourly base wage rate of at least US$16", amt := "US$16 per hour", quote := "must be at least US$16 per" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.105», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.105», "b/1", some 2⟩, rules := [{ kind := .definition, who := "Hourly base wage rate", what := "compensation rate paid to worker per direct production hour", quote := "Hourly base wage rate is the rate" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.105», "b/1/i", some 3⟩, rules := [{ kind := .effect, who := "hourly base wage rate", what := "excludes benefits, bonuses, premium payments, incentive pay, overtime", quote := "are excluded from the hourly base" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.105», "b/1/ii", some 4⟩, rules := [{ kind := .permission, who := "producer", what := "include reasonable worker deductions in hourly base wage rate", quote := "may be included in the hourly" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.105», "b/2", some 5⟩, rules := [{ kind := .definition, who := "Hours worked in direct production", what := "time personally involved in production or direct tool maintenance", quote := "Hours worked in direct production means" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.105», "b/2/i", some 6⟩, rules := [{ kind := .effect, who := "worker total work hours", what := "counted as direct production hours", cond := ["direct production hours are at least 85 percent", "not described in § 810.130"], refs := [⟨UsLaw.Cfr.T29.«s810.130», "", none⟩], quote := "total work hours are considered hours" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.105», "b/2/ii", some 7⟩, rules := [{ kind := .effect, who := "worker hours", what := "only direct production hours included", cond := ["direct production hours are under 85 percent", "not described in § 810.130"], refs := [⟨UsLaw.Cfr.T29.«s810.130», "", none⟩], quote := "only the worker's hours worked in" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.105», "b/3", some 8⟩, rules := [{ kind := .procedure, who := "producer", what := "calculate total base wages using two-step process", refs := [⟨UsLaw.Cfr.T29.«s810.105», "d", some 10⟩], quote := "Total base wages is calculated using" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.105», "c", some 9⟩, rules := [{ kind := .duty, who := "producer", what := "include all facility direct production hours, excluding § 810.130 workers", refs := [⟨UsLaw.Cfr.T29.«s810.130», "", none⟩], quote := "producer must include all hours worked" },
-        { kind := .effect, who := "third-party worker wage", what := "only wages received by worker are included in calculation", quote := "only the wages received by the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.105», "d", some 10⟩, rules := [{ kind := .duty, who := "producer", what := "elect one specified calculation period", refs := [⟨UsLaw.Cfr.T29.«s810.105», "d/1", some 11⟩, ⟨UsLaw.Cfr.T29.«s810.105», "d/2", some 12⟩, ⟨UsLaw.Cfr.T29.«s810.105», "d/3", some 13⟩, ⟨UsLaw.Cfr.T29.«s810.105», "d/4", some 14⟩, ⟨UsLaw.Cfr.T29.«s810.105», "d/5", some 15⟩], quote := "producer must elect one of the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.105», "d/1", some 11⟩, rules := [{ kind := .permission, who := "producer", what := "elect producer's previous fiscal year", quote := "The producer's previous fiscal year;" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.105», "d/2", some 12⟩, rules := [{ kind := .permission, who := "producer", what := "elect previous calendar year", quote := "The previous calendar year;" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.105», "d/3", some 13⟩, rules := [{ kind := .permission, who := "producer", what := "elect quarter or month to date of production/export", quote := "The quarter or month to date" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.105», "d/4", some 14⟩, rules := [{ kind := .permission, who := "producer", what := "elect producer's fiscal year to date of production/export", quote := "The producer's fiscal year to date" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.105», "d/5", some 15⟩, rules := [{ kind := .permission, who := "producer", what := "elect calendar year to date of production/export", quote := "The calendar year to date in" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.407d-5», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.407d-5», "a/1", some 1⟩, rules := [{ kind := .definition, who := "qualifying employer security", what := "employer security which is stock", refs := [⟨UsLaw.Cfr.T29.«s2550.407d-5», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.407d-5», "a/2", some 2⟩, rules := [{ kind := .definition, who := "qualifying employer security", what := "marketable obligation as defined in paragraph (b)", refs := [⟨UsLaw.Cfr.T29.«s2550.407d-5», "b", some 3⟩], quote := "A marketable obligation, as defined in paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.407d-5», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.407d-5», "b/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.407d-5», "b/1/i", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.407d-5», "b/1/i/A", some 6⟩, rules := [{ kind := .effect, who := "marketable obligation", what := "acquired on market at registered national securities exchange price", cond := ["b/2/i", "b/2/ii", "b/3"], refs := [⟨UsLaw.Cfr.T29.«s2550.407d-5», "b/2/i", some 13⟩, ⟨UsLaw.Cfr.T29.«s2550.407d-5», "b/2/ii", some 14⟩, ⟨UsLaw.Cfr.T29.«s2550.407d-5», "b/3", some 15⟩], quote := "At the price of the obligation prevailing" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.407d-5», "b/1/i/B", some 7⟩, rules := [{ kind := .effect, who := "marketable obligation", what := "acquired on market at independent offering price", cond := ["not traded on registered exchange", "b/2/i", "b/2/ii", "b/3"], refs := [⟨UsLaw.Cfr.T29.«s2550.407d-5», "b/2/i", some 13⟩, ⟨UsLaw.Cfr.T29.«s2550.407d-5», "b/2/ii", some 14⟩, ⟨UsLaw.Cfr.T29.«s2550.407d-5», "b/3", some 15⟩], quote := "not less favorable to the plan than" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.407d-5», "b/1/ii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.407d-5», "b/1/ii/A", some 9⟩, rules := [{ kind := .effect, who := "marketable obligation", what := "acquired from underwriter at not over prospectus price", cond := ["b/1/ii/B", "b/2/i", "b/2/ii", "b/3"], refs := [⟨UsLaw.Cfr.T29.«s2550.407d-5», "b/1/ii/B", some 10⟩, ⟨UsLaw.Cfr.T29.«s2550.407d-5», "b/2/i", some 13⟩, ⟨UsLaw.Cfr.T29.«s2550.407d-5», "b/2/ii", some 14⟩, ⟨UsLaw.Cfr.T29.«s2550.407d-5», "b/3", some 15⟩], quote := "Not in excess of the public offering" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.407d-5», "b/1/ii/B", some 10⟩, rules := [{ kind := .effect, who := "marketable obligation", what := "acquired from underwriter where independent persons acquire substantial portion", cond := ["b/1/ii/A", "b/2/i", "b/2/ii", "b/3"], refs := [⟨UsLaw.Cfr.T29.«s2550.407d-5», "b/1/ii/A", some 9⟩, ⟨UsLaw.Cfr.T29.«s2550.407d-5», "b/2/i", some 13⟩, ⟨UsLaw.Cfr.T29.«s2550.407d-5», "b/2/ii", some 14⟩, ⟨UsLaw.Cfr.T29.«s2550.407d-5», "b/3", some 15⟩], quote := "substantial portion of the same issue is" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.407d-5», "b/1/iii", some 11⟩, rules := [{ kind := .effect, who := "marketable obligation", what := "acquired from issuer at independent offering price", cond := ["b/2/i", "b/2/ii", "b/3"], refs := [⟨UsLaw.Cfr.T29.«s2550.407d-5», "b/2/i", some 13⟩, ⟨UsLaw.Cfr.T29.«s2550.407d-5», "b/2/ii", some 14⟩, ⟨UsLaw.Cfr.T29.«s2550.407d-5», "b/3", some 15⟩], quote := "Directly from the issuer at a price" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.407d-5», "b/2", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.407d-5», "b/2/i", some 13⟩, rules := [{ kind := .effect, who := "marketable obligation", what := "plan holds not over 25 percent of issue", when := "immediately following acquisition", refs := [⟨UsLaw.Cfr.T29.«s2550.407d-5», "b", some 3⟩], quote := "Not more than 25 percent of the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.407d-5», "b/2/ii", some 14⟩, rules := [{ kind := .effect, who := "marketable obligation", what := "independent persons hold at least 50 percent of issue", when := "immediately following acquisition", refs := [⟨UsLaw.Cfr.T29.«s2550.407d-5», "b", some 3⟩], quote := "At least 50 percent of the aggregate" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.407d-5», "b/3", some 15⟩, rules := [{ kind := .effect, who := "marketable obligation", what := "not over 25 percent plan assets in employer obligations", when := "immediately following acquisition", refs := [⟨UsLaw.Cfr.T29.«s2550.407d-5», "b", some 3⟩], quote := "not more than 25 percent of the" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
 
-noncomputable def c_s810_110 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s810.110»,
+noncomputable def c_s2550_407d_6 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2550.407d-6»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s810.110», "a", some 0⟩, rules := [{ kind := .definition, who := "Direct production work", what := "vehicle/parts production, setup, operation, tool maintenance, handling, inspection, training", quote := "Direct production work includes production of" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.110», "b", some 1⟩, rules := [{ kind := .effect, who := "supervisor training or relief time", what := "constitutes direct production work", exc := ["worker is described in § 810.130"], refs := [⟨UsLaw.Cfr.T29.«s810.130», "", none⟩], quote := "direct production duties is direct production" },
-        { kind := .effect, who := "managing or supervising workers time", what := "is not direct production work", quote := "managing or supervising workers is not" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.407d-6», "a", some 0⟩, rules := [{ kind := .effect, who := "plan", what := "constitutes ESOP only if meeting this section", quote := "To be an “ESOP” (employee stock ownership" },
+        { kind := .duty, who := "plan", what := "must be formally designated as ESOP in document", quote := "must be formally designated as such in the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.407d-6», "a/3/i", some 4⟩, rules := [{ kind := .effect, who := "plan", what := "meets requirements retroactively if amended within 12 months", quote := "12 months after the date on which" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.407d-6», "a/3/ii", some 5⟩, rules := [{ kind := .effect, who := "plan", what := "meets requirements retroactively if amended within 90 days after determination", cond := ["determination requested within 12 months of designation"], refs := [⟨UsLaw.Cfr.T29.«s2550.407d-6», "a/3/i", some 4⟩], quote := "90 days after a determination letter is" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.407d-6», "a/3/iii", some 6⟩, rules := [{ kind := .effect, who := "plan", what := "meets requirements retroactively if amended by approved later date", quote := "A later date approved by the Internal" },
+        { kind := .permission, who := "ESOP", what := "may form portion of qualified plan", quote := "ESOP may form a portion of a" },
+        { kind := .effect, who := "conversion to ESOP", what := "subject to fiduciary and exclusive benefit rules", quote := "requirements of section 404 of the Act" },
+        { kind := .prohibition, who := "ESOP", what := "not create put options except under cited rules", refs := [⟨UsLaw.Cfr.T29.«s2550.408b-3», "j", some 29⟩, ⟨UsLaw.Cfr.T29.«s2550.408b-3», "k", some 30⟩, ⟨UsLaw.Cfr.T29.«s2550.408b-3», "l", some 33⟩], quote := "must not provide for the issuance of" },
+        { kind := .prohibition, who := "ESOP", what := "not obligate self to acquire securities at indefinite time", quote := "must not otherwise obligate itself to acquire" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.407d-6», "a/6/ii", some 11⟩, rules := [{ kind := .effect, who := "plan", what := "constitutes ESOP only if designed to invest primarily in securities", quote := "plan constitutes an ESOP only if the" },
+        { kind := .permission, who := "stock bonus plan or money purchase pension plan", what := "may invest part of assets in other investments", scope := "constituting an ESOP", quote := "may invest part of its assets in" },
+        { kind := .effect, who := "plan", what := "constitutes ESOP only if meeting Treasury regulations under 4975(e)(7)", scope := "for a plan year", refs := [⟨UsLaw.Usc.T26.«s4975», "e/7", some 132⟩], quote := "plan constitutes an ESOP for a plan" }] }],
+    worded := [some 0, some 4, some 5, some 6, some 11] }
 
-noncomputable def c_s810_115 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s810.115»,
+noncomputable def c_s2550_408b_1 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2550.408b-1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s810.115», "", none⟩, rules := [{ kind := .effect, who := "paid meal and break time", what := "counted as direct production work", cond := ["determining if direct production is at least 85%"], quote := "Paid meal time and paid break" },
-        { kind := .effect, who := "paid meal and break time", what := "excluded from average hourly base wage rate calculation", cond := ["direct production work is under 85 percent"], quote := "paid meal time and paid break" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-1», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "plan", what := "loans to participant/beneficiary parties in interest exempt from 406(a), 406(b)(1), 406(b)(2)", cond := ["a/1/i", "a/1/ii", "a/1/iii", "a/1/iv", "a/1/v"], refs := [⟨UsLaw.Usc.T29.«s1106», "a", some 0⟩, ⟨UsLaw.Usc.T29.«s1106», "b/1", some 9⟩, ⟨UsLaw.Usc.T29.«s1106», "b/2", some 10⟩, ⟨UsLaw.Usc.T29.«s1108», "b/1", some 5⟩, ⟨UsLaw.Cfr.T29.«s2550.408b-1», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T29.«s2550.408b-1», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T29.«s2550.408b-1», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T29.«s2550.408b-1», "a/1/iv", some 5⟩, ⟨UsLaw.Cfr.T29.«s2550.408b-1», "a/1/v", some 6⟩], quote := "exempts from the prohibitions of section 406(a)" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-1», "a/1/i", some 2⟩, rules := [{ kind := .other, who := "plan", what := "loans available to participants and beneficiaries on reasonably equivalent basis", quote := "available to all such participants and beneficiaries" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-1», "a/1/ii", some 3⟩, rules := [{ kind := .other, who := "plan", what := "loans not available to highly compensated employees in greater amounts", refs := [⟨UsLaw.Usc.T26.«s414», "q", some 238⟩], quote := "not made available to highly compensated employees" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-1», "a/1/iii", some 4⟩, rules := [{ kind := .other, who := "plan", what := "loans made in accordance with specific plan provisions", quote := "accordance with specific provisions regarding such loans" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-1», "a/1/iv", some 5⟩, rules := [{ kind := .other, who := "plan", what := "loans bear a reasonable rate of interest", quote := "Bear a reasonable rate of interest" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-1», "a/1/v", some 6⟩, rules := [{ kind := .other, who := "plan", what := "loans are adequately secured", refs := [⟨UsLaw.Usc.T26.«s4975», "d/1", some 20⟩, ⟨UsLaw.Usc.T29.«s1108», "b/1", some 5⟩], quote := "Are adequately secured" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-1», "a/2", some 7⟩, rules := [{ kind := .effect, who := "plan", what := "loan involving 406(b)(3) act is separate non-exempt transaction", refs := [⟨UsLaw.Usc.T29.«s1106», "b/3", some 11⟩, ⟨UsLaw.Usc.T29.«s1108», "b/1", some 5⟩, ⟨UsLaw.Usc.T29.«s1108», "d", some 188⟩], quote := "constitutes a separate transaction which is not" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-1», "a/3/i", some 9⟩, rules := [{ kind := .definition, who := "participant loan", what := "loan arranged and approved primarily in interest of the participant", refs := [⟨UsLaw.Usc.T29.«s1108», "b/1", some 5⟩], quote := "term “participant loan” refers to a loan" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-1», "a/3/ii", some 10⟩, rules := [{ kind := .definition, who := "loan", what := "includes any renewal or modification of an existing loan agreement", refs := [⟨UsLaw.Usc.T29.«s1108», "b/1", some 5⟩], quote := "term “loan” will include any renewal" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-1», "a/4", some 11⟩, rules := [{ kind := .other, who := "participant loan program", what := "examples illustrating general statutory exemption and loan requirements", refs := [⟨UsLaw.Cfr.T29.«s2550.408b-1», "a", some 0⟩, ⟨UsLaw.Usc.T29.«s1108», "b/1", some 5⟩], quote := "The following examples illustrate the provisions" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-1», "b/1", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-1», "b/1/i", some 14⟩, rules := [{ kind := .other, who := "plan", what := "loans available without regard to race, color, religion, sex, age, national origin", quote := "without regard to any individual's race" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-1», "b/1/ii", some 15⟩, rules := [{ kind := .other, who := "plan", what := "loan decisions consider only commercial factors including creditworthiness and need", quote := "consideration has been given only to those" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-1», "b/1/iii", some 16⟩, rules := [{ kind := .other, who := "plan", what := "loans not unreasonably withheld from any applicant in actual practice", quote := "in actual practice, loans are not unreasonably" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-1», "b/2", some 17⟩, rules := [{ kind := .effect, who := "participant loan program", what := "minimum loan amount up to $1,000 permitted", cond := ["loans meet requirements of f"], amt := "$1,000", refs := [⟨UsLaw.Cfr.T29.«s2550.408b-1», "b/1", some 13⟩, ⟨UsLaw.Cfr.T29.«s2550.408b-1», "c", some 19⟩, ⟨UsLaw.Cfr.T29.«s2550.408b-1», "f", some 35⟩], quote := "establishes a minimum loan amount of up" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-1», "b/3", some 18⟩, rules := [{ kind := .other, who := "participant loan program", what := "examples illustrating reasonably equivalent basis requirement", refs := [⟨UsLaw.Cfr.T29.«s2550.408b-1», "b/1", some 13⟩], quote := "The following examples illustrate the provisions of § 2550.408b-1(b)(1)" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-1», "c/1", some 20⟩, rules := [{ kind := .effect, who := "plan", what := "loans not treated as favoring highly compensated if program does not exclude large numbers", refs := [⟨UsLaw.Usc.T26.«s414», "q", some 238⟩], quote := "will not be considered to be made" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-1», "c/2", some 21⟩, rules := [{ kind := .effect, who := "participant loan program", what := "maximum dollar limit or maximum vested accrued benefit percentage permitted", refs := [⟨UsLaw.Cfr.T29.«s2550.408b-1», "c/1", some 20⟩], quote := "will not fail to meet the requirement" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-1», "c/3", some 22⟩, rules := [{ kind := .effect, who := "participant loan program", what := "varying maximum loan amount directly with accrued benefit is permissible", refs := [⟨UsLaw.Cfr.T29.«s2550.408b-1», "c/2", some 21⟩], quote := "will not fail to meet this requirement" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-1», "c/4", some 23⟩, rules := [{ kind := .other, who := "participant loan program", what := "examples illustrating highly compensated employee loan limitations", refs := [⟨UsLaw.Cfr.T29.«s2550.408b-1», "c", some 19⟩], quote := "The following examples illustrate the provisions of § 2550.408b-1(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-1», "d", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-1», "d/1", some 25⟩, rules := [{ kind := .other, who := "plan provisions", what := "contain explicit authorization for investment fiduciary to establish loan program", when := "granted or renewed before last day of first plan year on or after 1989-01-01", refs := [⟨UsLaw.Usc.T29.«s1108», "b/1", some 5⟩], quote := "contain (at a minimum) an explicit authorization" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-1», "d/2", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-1», "d/2/i", some 27⟩, rules := [{ kind := .duty, who := "participant loan program", what := "identify person or positions authorized to administer program", when := "granted or renewed on or after last day of first plan year on or after 1989-01-01", quote := "The identity of the person or positions" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-1», "d/2/ii", some 28⟩, rules := [{ kind := .duty, who := "participant loan program", what := "include procedure for applying for loans", when := "granted or renewed on or after last day of first plan year on or after 1989-01-01", quote := "A procedure for applying for loans" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-1», "d/2/iii", some 29⟩, rules := [{ kind := .duty, who := "participant loan program", what := "specify basis on which loans will be approved or denied", when := "granted or renewed on or after last day of first plan year on or after 1989-01-01", quote := "The basis on which loans will be" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-1», "d/2/iv", some 30⟩, rules := [{ kind := .duty, who := "participant loan program", what := "specify limitations on types and amount of loans offered", when := "granted or renewed on or after last day of first plan year on or after 1989-01-01", quote := "Limitations (if any) on the types" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-1», "d/2/v", some 31⟩, rules := [{ kind := .duty, who := "participant loan program", what := "include procedure for determining reasonable interest rate", when := "granted or renewed on or after last day of first plan year on or after 1989-01-01", quote := "procedure under the program for determining a" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-1», "d/2/vi", some 32⟩, rules := [{ kind := .duty, who := "participant loan program", what := "specify types of collateral which may secure loan", when := "granted or renewed on or after last day of first plan year on or after 1989-01-01", quote := "The types of collateral which may secure" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-1», "d/2/vii", some 33⟩, rules := [{ kind := .duty, who := "participant loan program", what := "state default events and steps to preserve plan assets upon default", when := "granted or renewed on or after last day of first plan year on or after 1989-01-01", quote := "events constituting default and the steps that" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-1», "e", some 34⟩, rules := [{ kind := .effect, who := "loan", what := "reasonable rate means return commensurate with commercial lender rates under similar circumstances", quote := "return commensurate with the interest rates charged" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-1», "f/1", some 36⟩, rules := [{ kind := .effect, who := "loan", what := "adequate security requires disposable pledge preventing loss and arm's-length commercial adequacy", quote := "adequately secured if the security posted for" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-1», "f/2", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-1», "f/2/i", some 38⟩, rules := [{ kind := .prohibition, who := "plan", what := "consider more than 50% of vested accrued benefit present value as security", amt := "50%", quote := "No more than 50% of the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-1», "f/2/ii", some 39⟩, rules := [{ kind := .effect, who := "plan", what := "compliant if 50% limit met immediately after loan origination", refs := [⟨UsLaw.Cfr.T29.«s2550.408b-1», "f/2/i", some 38⟩], quote := "immediately after the origination of each participant" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-1», "f/2/iii", some 40⟩, rules := [{ kind := .other, who := "loan", what := "loan secured by vested accrued benefit must satisfy general adequate security standard", refs := [⟨UsLaw.Cfr.T29.«s2550.408b-1», "f/1", some 36⟩], quote := "must also meet the requirements of paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-1», "g", some 41⟩, rules := [{ kind := .effect, who := "§", what := "applies to loans after 1989-10-18; d/2 applies from last day of 1989 plan year", when := "after 1989-10-18", refs := [⟨UsLaw.Cfr.T29.«s2550.408b-1», "d/2", some 26⟩], quote := "effective for all participant loans granted or" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 17, some 18, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 36, some 37, some 38, some 39, some 40, some 41] }
+
+noncomputable def c_s2550_408b_19 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2550.408b-19»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-19», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "investment manager", what := "cross-trade securities under statutory exemption", cond := ["adopts and effects cross-trades under policies and procedures"], refs := [⟨UsLaw.Cfr.T29.«s2550.408b-19», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T29.«s2550.408b-19», "a/1/ii", some 3⟩], quote := "exempts from the prohibitions of section 406(a)(1)(A)" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-19», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "investment manager", what := "include pricing policies and procedures in written policies", refs := [⟨UsLaw.Cfr.T29.«s2550.408b-19», "a/1", some 1⟩], quote := "A description of the investment manager's pricing" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-19», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "investment manager", what := "include objective allocation policies and procedures in written policies", refs := [⟨UsLaw.Cfr.T29.«s2550.408b-19», "a/1", some 1⟩], quote := "The investment manager's policies and procedures for" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-19», "a/2", some 4⟩, rules := [{ kind := .effect, who := "reference to section 408(b)(19)", what := "includes reference to parallel provisions of Code section 4975(d)(22)", quote := "all references herein to section 408(b)(19)" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-19», "a/3", some 5⟩, rules := [{ kind := .duty, who := "plan fiduciary", what := "receive advance disclosure including written cross-trading policies", quote := "receive in advance of any cross-trades disclosure" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-19», "a/4", some 6⟩, rules := [{ kind := .other, who := "this section", what := "applies solely to determine content requirements of written policies", quote := "apply solely for purposes of determining whether" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-19», "b/1", some 8⟩, rules := [{ kind := .purpose, who := "paragraph (b)", what := "specifies required content of written policies and procedures", refs := [⟨UsLaw.Cfr.T29.«s2550.408b-19», "b/2", some 9⟩, ⟨UsLaw.Cfr.T29.«s2550.408b-19», "b/3", some 10⟩], quote := "This paragraph specifies the content of the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-19», "b/2", some 9⟩, rules := [{ kind := .duty, who := "investment manager", what := "write clear, concise policies detailed enough for compliance review", quote := "content of the policies and procedures required" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-19», "b/3", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-19», "b/3/i/A", some 12⟩, rules := [{ kind := .duty, who := "investment manager", what := "include statement of policy on beneficial execution criteria", refs := [⟨UsLaw.Cfr.T29.«s2550.408b-19», "b/3", some 10⟩], quote := "A statement of policy which describes the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-19», "b/3/i/B", some 13⟩, rules := [{ kind := .duty, who := "investment manager", what := "describe determination of independent current market price", refs := [⟨UsLaw.Cfr.T29.«s2550.408b-19», "b/3", some 10⟩], quote := "A description of how the investment manager" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-19», "b/3/i/C", some 14⟩, rules := [{ kind := .duty, who := "investment manager", what := "describe procedures for ensuring compliance with $100,000,000 asset requirement", amt := "$100,000,000", refs := [⟨UsLaw.Cfr.T29.«s2550.408b-19», "b/3", some 10⟩], quote := "A description of the procedures for ensuring" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-19», "b/3/i/D", some 15⟩, rules := [{ kind := .duty, who := "investment manager", what := "state conflicting loyalties and describe mitigation of conflicts", refs := [⟨UsLaw.Cfr.T29.«s2550.408b-19», "b/3", some 10⟩], quote := "A statement that any investment manager participating" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-19», "b/3/i/E", some 16⟩, rules := [{ kind := .duty, who := "investment manager", what := "require objective allocation and describe available allocation methods", refs := [⟨UsLaw.Cfr.T29.«s2550.408b-19», "b/3", some 10⟩], quote := "A requirement that the investment manager allocate" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-19», "b/3/i/F", some 17⟩, rules := [{ kind := .duty, who := "investment manager", what := "identify compliance officer and state compliance officer qualifications", refs := [⟨UsLaw.Cfr.T29.«s2550.408b-19», "b/3", some 10⟩], quote := "Identification of the compliance officer responsible for" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-19», "b/3/i/G", some 18⟩, rules := [{ kind := .duty, who := "investment manager", what := "state statutory exemption requires satisfaction of several objective conditions", refs := [⟨UsLaw.Cfr.T29.«s2550.408b-19», "b/3", some 10⟩], quote := "A statement that the cross-trading statutory exemption" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-19», "b/3/i/H", some 19⟩, rules := [{ kind := .duty, who := "investment manager", what := "specifically describe scope of annual review by compliance officer", refs := [⟨UsLaw.Cfr.T29.«s2550.408b-19», "b/3", some 10⟩], quote := "A statement which specifically describes the scope" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-19», "b/3/ii", some 20⟩, rules := [{ kind := .permission, who := "investment manager", what := "include other policies and procedures not required by regulation", quote := "Nothing herein is intended to preclude an" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-19», "c/1", some 22⟩, rules := [{ kind := .definition, who := "account", what := "includes any single customer or pooled fund or account", quote := "The term “account” includes any single customer" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-19», "c/2", some 23⟩, rules := [{ kind := .definition, who := "compliance officer", what := "designated individual responsible for periodically reviewing plan cross-trades", quote := "The term “compliance officer” means an individual" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-19», "c/3", some 24⟩, rules := [{ kind := .definition, who := "plan fiduciary", what := "ERISA section 3(21)(A) fiduciary authorized to approve participation", quote := "The term “plan fiduciary” means a person" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-19», "c/4", some 25⟩, rules := [{ kind := .definition, who := "investment manager", what := "person described in section 3(38) of Act", quote := "The term “investment manager” means a person" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-19», "c/5", some 26⟩, rules := [{ kind := .definition, who := "plan", what := "ERISA Title I employee benefit plan or Code 4975 plan", quote := "The term “plan” means any employee benefit" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-19», "c/6", some 27⟩, rules := [{ kind := .definition, who := "cross-trade", what := "purchase and sale of security between managed plan and account", quote := "The term “cross-trade” means the purchase and" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 22, some 23, some 24, some 25, some 26, some 27] }
+
+noncomputable def c_s2550_408b_2 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2550.408b-2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-2», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-2», "a", some 0⟩, rules := [{ kind := .exemption, who := "plan", what := "pay party in interest for necessary office space or services", cond := ["a/1", "a/2", "a/3"], refs := [⟨UsLaw.Cfr.T29.«s2550.408b-2», "a/1", some 1⟩, ⟨UsLaw.Cfr.T29.«s2550.408b-2», "a/2", some 2⟩, ⟨UsLaw.Cfr.T29.«s2550.408b-2», "a/3", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-2», "a/1", some 1⟩, rules := [{ kind := .effect, who := "office space or service", what := "condition that it is necessary for establishment or operation", refs := [⟨UsLaw.Cfr.T29.«s2550.408b-2», "b", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-2», "a/2", some 2⟩, rules := [{ kind := .effect, who := "contract or arrangement", what := "condition that it is reasonable", refs := [⟨UsLaw.Cfr.T29.«s2550.408b-2», "c", some 5⟩, ⟨UsLaw.Cfr.T29.«s2550.408b-2», "c/1/ix/D/9", some 76⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-2», "a/3", some 3⟩, rules := [{ kind := .effect, who := "compensation", what := "condition that no more than reasonable compensation is paid", refs := [⟨UsLaw.Cfr.T29.«s2550.408b-2», "c/1/ix/D/9", some 76⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-2», "b", some 4⟩, rules := [{ kind := .definition, who := "necessary service", what := "service appropriate and helpful to plan in carrying out purposes", refs := [⟨UsLaw.Cfr.T29.«s2550.408b-2», "a/1", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-2», "c", some 5⟩, rules := [{ kind := .effect, who := "contract or arrangement", what := "unreasonable unless paragraph c 1 requirements are satisfied", refs := [⟨UsLaw.Cfr.T29.«s2550.408b-2», "c/1/ii", some 8⟩, ⟨UsLaw.Cfr.T29.«s2550.408b-2», "c/1/ix/D/9", some 76⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-2», "c/1/ii", some 8⟩, rules := [{ kind := .definition, who := "covered plan", what := "employee pension benefit plan under Act section 3 2 A", exc := ["simplified employee pension or IRA or certain 403 b"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-2», "c/1/iii/A/1", some 11⟩, rules := [{ kind := .definition, who := "covered service provider", what := "service provider directly to plan as fiduciary expecting 1000 dollars", amt := "$1000", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-2», "c/1/iii/A/2", some 12⟩, rules := [{ kind := .definition, who := "covered service provider", what := "fiduciary to plan equity investment holding plan assets expecting 1000 dollars", amt := "$1000", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-2», "c/1/iii/A/3", some 13⟩, rules := [{ kind := .definition, who := "covered service provider", what := "registered investment adviser directly to covered plan expecting 1000 dollars", amt := "$1000", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-2», "c/1/iii/B", some 14⟩, rules := [{ kind := .definition, who := "covered service provider", what := "provider of designated investment alternative recordkeeping or brokerage expecting 1000 dollars", amt := "$1000", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-2», "c/1/iii/C", some 15⟩, rules := [{ kind := .definition, who := "covered service provider", what := "provider of specified plan services reasonably expecting indirect compensation", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-2», "c/1/iii/D", some 16⟩, rules := [{ kind := .effect, who := "person or entity", what := "not covered service provider solely by providing certain affiliate subcontractor services", refs := [⟨UsLaw.Cfr.T29.«s2550.408b-2», "c/1/iii/D/1", some 17⟩, ⟨UsLaw.Cfr.T29.«s2550.408b-2», "c/1/iii/D/2", some 18⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-2», "c/1/iii/D/1", some 17⟩, rules := [{ kind := .exemption, who := "affiliate or subcontractor", what := "not covered service provider solely by performing services under plan contract", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-2», "c/1/iii/D/2", some 18⟩, rules := [{ kind := .duty, who := "covered service provider", what := "disclose in writing described services status direct and indirect compensation", refs := [⟨UsLaw.Cfr.T29.«s2550.408b-2», "c/1/iv/C/3", some 25⟩, ⟨UsLaw.Cfr.T29.«s2550.408b-2», "c/1/iv/C/4", some 26⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-2», "c/1/iv/C/3", some 25⟩, rules := [{ kind := .duty, who := "covered service provider", what := "disclose compensation paid among related parties", exc := ["employee compensation from employer for work performed"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-2», "c/1/iv/C/4", some 26⟩, rules := [{ kind := .duty, who := "covered service provider", what := "disclose termination compensation and calculation of refunds and recordkeeping compensation", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-2», "c/1/iv/E", some 30⟩, rules := [{ kind := .duty, who := "covered service provider", what := "disclose direct investment fees and operating expenses for fiduciary services", exc := ["disclosed by recordkeeping or brokerage covered service provider"], refs := [⟨UsLaw.Cfr.T29.«s2550.408b-2», "c/1/iii/A/2", some 12⟩, ⟨UsLaw.Cfr.T29.«s2550.408b-2», "c/1/iv/E/1", some 31⟩, ⟨UsLaw.Cfr.T29.«s2550.408b-2», "c/1/iv/E/2", some 32⟩, ⟨UsLaw.Cfr.T29.«s2550.408b-2», "c/1/iv/E/3", some 33⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-2», "c/1/iv/E/1", some 31⟩, rules := [{ kind := .duty, who := "covered service provider", what := "disclose compensation charged directly against investment not in annual operating expenses", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-2», "c/1/iv/E/2", some 32⟩, rules := [{ kind := .duty, who := "covered service provider", what := "disclose annual operating expenses and ongoing expenses or total annual expenses", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-2», "c/1/iv/E/3", some 33⟩, rules := [{ kind := .duty, who := "covered service provider", what := "disclose available information required for plan administrator compliance under 29 CFR 2550.404a-5", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-2», "c/1/iv/F/1", some 35⟩, rules := [{ kind := .duty, who := "covered service provider", what := "disclose investment information for recordkeeping or brokerage services", refs := [⟨UsLaw.Cfr.T29.«s2550.408b-2», "c/1/iii/B", some 14⟩, ⟨UsLaw.Cfr.T29.«s2550.408b-2», "c/1/iv/E", some 30⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-2», "c/1/iv/F/2", some 36⟩, rules := [{ kind := .permission, who := "covered service provider", what := "satisfy disclosure by providing current issuer disclosure materials", cond := ["ii/F/2/i", "ii/F/2/ii", "ii/F/2/iii"], refs := [⟨UsLaw.Cfr.T29.«s2550.408b-2», "c/1/iv/F/2/i", some 37⟩, ⟨UsLaw.Cfr.T29.«s2550.408b-2», "c/1/iv/F/2/ii", some 38⟩, ⟨UsLaw.Cfr.T29.«s2550.408b-2», "c/1/iv/F/2/iii", some 39⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-2», "c/1/iv/F/2/i", some 37⟩, rules := [{ kind := .effect, who := "issuer", what := "condition that issuer is not an affiliate", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-2», "c/1/iv/F/2/ii", some 38⟩, rules := [{ kind := .effect, who := "issuer", what := "condition that issuer is registered regulated or publicly traded entity", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-2», "c/1/iv/F/2/iii", some 39⟩, rules := [{ kind := .effect, who := "covered service provider", what := "condition that provider acts in good faith without knowing materials inaccurate", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-2», "c/1/iv/G", some 40⟩, rules := [{ kind := .duty, who := "covered service provider", what := "describe manner in which compensation will be received", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-2», "c/1/iv/H", some 41⟩, rules := [{ kind := .duty, who := "covered service provider", what := "disclose initial requirements reasonably in advance of entering contract", exc := ["ii/H/1", "ii/H/2"], refs := [⟨UsLaw.Cfr.T29.«s2550.408b-2», "c/1/v/A/1", some 44⟩, ⟨UsLaw.Cfr.T29.«s2550.408b-2», "c/1/v/A/2", some 45⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-2», "c/1/v/A/1", some 44⟩, rules := [{ kind := .procedure, who := "covered service provider", what := "disclose within 30 days of knowing investment entity holds plan assets", when := "within 30 days of knowledge", amt := "30 days", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-2», "c/1/v/A/2", some 45⟩, rules := [{ kind := .procedure, who := "covered service provider", what := "disclose investment alternative information no later than designation date", when := "no later than designation date", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-2», "c/1/viii/B/3", some 58⟩, rules := [{ kind := .permission, who := "covered service provider", what := "express compensation or cost as monetary amount formula percentage or estimate", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-2», "c/1/ix/D/4", some 71⟩, rules := [{ kind := .effect, who := "notice to Department of Labor", what := "must include responsible plan fiduciary name address and telephone number", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-2», "c/1/ix/D/5", some 72⟩, rules := [{ kind := .effect, who := "notice to Department of Labor", what := "must include covered service provider name address phone number and EIN", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-2», "c/1/ix/D/6", some 73⟩, rules := [{ kind := .effect, who := "notice to Department of Labor", what := "must include description of services provided to covered plan", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-2», "c/1/ix/D/7", some 74⟩, rules := [{ kind := .effect, who := "notice to Department of Labor", what := "must include description of information covered service provider failed to disclose", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-2», "c/1/ix/D/8", some 75⟩, rules := [{ kind := .effect, who := "notice to Department of Labor", what := "must include date written request was made to covered service provider", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-2», "c/1/ix/D/9", some 76⟩, rules := [{ kind := .effect, who := "contract or arrangement", what := "unreasonable if not permitting plan termination on short notice without penalty", quote := "" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 8, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 25, some 26, some 30, some 31, some 32, some 33, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 44, some 45, some 58, some 71, some 72, some 73, some 74, some 75, some 76] }
+
+noncomputable def c_s2550_408b_22 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2550.408b-22»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-22», "", none⟩, rules := [] }],
     worded := [none] }
 
-noncomputable def c_s810_120 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s810.120»,
+noncomputable def c_s2550_408b_3 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2550.408b-3»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s810.120», "a", some 0⟩, rules := [{ kind := .effect, who := "part-time, temporary, seasonal worker hours", what := "treated same as full-time worker hours", quote := "treated the same as hours of" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.120», "b", some 1⟩, rules := [{ kind := .effect, who := "worker hours", what := "included in calculation regardless of producer employment relationship", quote := "includes workers' hours regardless of whether" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-3», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-3», "a/1", some 1⟩, rules := [{ kind := .definition, who := "ESOP", what := "employee stock ownership plan meeting specified ERISA requirements", refs := [⟨UsLaw.Usc.T29.«s1107», "d/6", some 56⟩, ⟨UsLaw.Cfr.T29.«s2550.407d-6», "", none⟩], quote := "" },
+        { kind := .effect, who := "ESOP qualification", what := "not adversely affected merely by engaging in non-exempt loan", refs := [⟨UsLaw.Usc.T26.«s401», "a", some 0⟩, ⟨UsLaw.Cfr.T26.«s54.4975-11», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-3», "a/2", some 2⟩, rules := [{ kind := .definition, who := "loan", what := "loan made or guaranteed by a party in interest", quote := "" },
+        { kind := .effect, who := "loan amendment", what := "qualifying amendment is not a refinancing or new loan", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-3», "a/3", some 3⟩, rules := [{ kind := .definition, who := "exempt loan", what := "loan that satisfies provisions of this section", refs := [⟨UsLaw.Cfr.T29.«s2550.408b-3», "", none⟩], quote := "" },
+        { kind := .definition, who := "non-exempt loan", what := "loan that fails to satisfy provisions of this section", refs := [⟨UsLaw.Cfr.T29.«s2550.408b-3», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-3», "a/4", some 4⟩, rules := [{ kind := .definition, who := "publicly traded", what := "security listed on registered exchange or national quotation system", refs := [⟨UsLaw.Usc.T15.«s78f», "", none⟩, ⟨UsLaw.Usc.T15.«s78o», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-3», "a/5", some 5⟩, rules := [{ kind := .definition, who := "qualifying employer security", what := "security described in 29 CFR 2550.407d-5", refs := [⟨UsLaw.Cfr.T29.«s2550.407d-5», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-3», "b", some 6⟩, rules := [{ kind := .effect, who := "section 408(b)(3) statutory exemption", what := "exempts from sections 406(a), 406(b)(1), and 406(b)(2)", refs := [⟨UsLaw.Usc.T29.«s1106», "a", some 0⟩, ⟨UsLaw.Usc.T29.«s1106», "b/1", some 9⟩, ⟨UsLaw.Usc.T29.«s1106», "b/2", some 10⟩, ⟨UsLaw.Usc.T29.«s1108», "b/3", some 102⟩], quote := "" },
+        { kind := .duty, who := "Department of Labor", what := "subject covered transactions to special scrutiny", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-3», "c", some 9⟩, rules := [{ kind := .duty, who := "ESOP loan", what := "be primarily for benefit of participants and beneficiaries", refs := [⟨UsLaw.Cfr.T29.«s2550.408b-3», "c", some 9⟩, ⟨UsLaw.Cfr.T29.«s2550.408b-3», "d", some 13⟩, ⟨UsLaw.Cfr.T29.«s2550.408b-3», "e", some 17⟩, ⟨UsLaw.Cfr.T29.«s2550.408b-3», "f", some 21⟩], quote := "" },
+        { kind := .duty, who := "ESOP loan", what := "be at least as favorable as arm's-length loan", when := "at time loan is made", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-3», "d", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-3», "d/1", some 14⟩, rules := [{ kind := .duty, who := "borrowing ESOP", what := "use exempt loan proceeds to acquire qualifying employer securities", when := "within a reasonable time after receipt", refs := [⟨UsLaw.Cfr.T29.«s2550.408b-3», "d", some 13⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-3», "d/2", some 15⟩, rules := [{ kind := .duty, who := "borrowing ESOP", what := "use exempt loan proceeds to repay such loan", when := "within a reasonable time after receipt", refs := [⟨UsLaw.Cfr.T29.«s2550.408b-3», "d", some 13⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-3», "d/3", some 16⟩, rules := [{ kind := .duty, who := "borrowing ESOP", what := "use exempt loan proceeds to repay prior exempt loan", when := "within a reasonable time after receipt", refs := [⟨UsLaw.Cfr.T29.«s2550.408b-3», "d", some 13⟩], quote := "" },
+        { kind := .prohibition, who := "acquired security", what := "not be subject to put, call, option, or buy-sell", exc := ["provided in paragraphs (i) and (j)", "required by applicable law"], refs := [⟨UsLaw.Cfr.T29.«s2550.408b-3», "i", some 28⟩, ⟨UsLaw.Cfr.T29.«s2550.408b-3», "j", some 29⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-3», "e", some 17⟩, rules := [{ kind := .prohibition, who := "exempt loan", what := "not have recourse against the ESOP", quote := "" },
+        { kind := .prohibition, who := "ESOP", what := "not give collateral other than specified qualifying employer securities", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-3», "e/1", some 18⟩, rules := [{ kind := .prohibition, who := "person entitled to payment", what := "not have right to assets other than specified collateral", refs := [⟨UsLaw.Cfr.T29.«s2550.408b-3», "e", some 17⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-3», "e/2", some 19⟩, rules := [{ kind := .right, who := "person entitled to payment", what := "have right to specified contributions made to meet loan obligations", refs := [⟨UsLaw.Cfr.T29.«s2550.408b-3», "e", some 17⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-3», "e/3", some 20⟩, rules := [{ kind := .right, who := "person entitled to payment", what := "have right to earnings on collateral and invested contributions", refs := [⟨UsLaw.Cfr.T29.«s2550.408b-3», "e", some 17⟩], quote := "" },
+        { kind := .prohibition, who := "ESOP", what := "not make loan payments exceeding specified contributions and earnings", quote := "" },
+        { kind := .duty, who := "ESOP", what := "account for contributions and earnings separately until loan repaid", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-3», "f", some 21⟩, rules := [{ kind := .prohibition, who := "plan", what := "not transfer assets exceeding amount of default", when := "in the event of default", quote := "" },
+        { kind := .duty, who := "loan", what := "provide asset transfer upon default only per payment schedule failure", cond := ["lender is a party in interest"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-3», "g", some 22⟩, rules := [{ kind := .prohibition, who := "loan", what := "not exceed a reasonable rate of interest", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-3», "h", some 23⟩, rules := [{ kind := .duty, who := "exempt loan", what := "provide for release from encumbrance of collateral", refs := [⟨UsLaw.Cfr.T29.«s2550.408b-3», "h", some 23⟩], quote := "" },
+        { kind := .effect, who := "securities released", what := "equals held encumbered securities multiplied by principal and interest fraction", refs := [⟨UsLaw.Cfr.T29.«s2550.408b-3», "h", some 23⟩], quote := "" },
+        { kind := .permission, who := "loan", what := "determine securities released solely with reference to principal payments", cond := ["payments satisfy 10-year cumulative rate requirement", "amortized interest disregarded", "duration with extensions does not exceed 10 years"], refs := [⟨UsLaw.Cfr.T29.«s2550.408b-3», "h", some 23⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-3», "i", some 28⟩, rules := [{ kind := .permission, who := "qualifying employer securities", what := "be subject to a right of first refusal", cond := ["securities not publicly traded", "right meets paragraph requirements"], refs := [⟨UsLaw.Cfr.T29.«s2550.408b-3», "i", some 28⟩, ⟨UsLaw.Cfr.T26.«s54.4975-11», "d/5", some 33⟩], quote := "" },
+        { kind := .duty, who := "right of first refusal", what := "lapse no later than 14 days after written notice", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-3», "j", some 29⟩, rules := [{ kind := .duty, who := "qualifying employer security", what := "be subject to put option if not publicly traded or restricted", cond := ["acquired with exempt loan proceeds after September 30, 1976"], when := "distributed by ESOP", refs := [⟨UsLaw.Cfr.T29.«s2550.408b-3», "j", some 29⟩], quote := "" },
+        { kind := .prohibition, who := "put option", what := "not bind the ESOP", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-3», "k", some 30⟩, rules := [{ kind := .duty, who := "put option", what := "be exercisable at least during a 15-month period", when := "beginning date distributed by ESOP", refs := [⟨UsLaw.Cfr.T29.«s2550.408b-3», "k", some 30⟩], quote := "" },
+        { kind := .duty, who := "employer", what := "notify each holder in writing within 10 days of trading cessation", when := "security ceases to be publicly traded within 15 months", refs := [⟨UsLaw.Cfr.T29.«s2550.408b-3», "j", some 29⟩, ⟨UsLaw.Cfr.T29.«s2550.408b-3», "k", some 30⟩, ⟨UsLaw.Cfr.T29.«s2550.408b-3», "l", some 33⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-3», "l", some 33⟩, rules := [{ kind := .procedure, who := "holder", what := "exercise put option by notifying employer in writing", refs := [⟨UsLaw.Cfr.T29.«s2550.408b-3», "l", some 33⟩], quote := "" },
+        { kind := .effect, who := "put option duration", what := "excludes time distributee is unable to exercise due to legal prohibition", refs := [⟨UsLaw.Cfr.T29.«s2550.408b-3», "l", some 33⟩], quote := "" },
+        { kind := .duty, who := "put option", what := "be exercisable at value determined under 26 CFR 54.4975-11(d)(5)", refs := [⟨UsLaw.Cfr.T26.«s54.4975-11», "d/5", some 33⟩], quote := "" },
+        { kind := .duty, who := "put option payment provisions", what := "be reasonable and generally not extend beyond 5 years", exc := ["extended up to earlier of 10 years or loan repayment"], refs := [⟨UsLaw.Cfr.T29.«s2550.408b-3», "l", some 33⟩], quote := "" },
+        { kind := .prohibition, who := "put option payment", what := "not be restricted by loan provisions or other arrangements", exc := ["loan made before November 1, 1977", "required by state law"], refs := [⟨UsLaw.Cfr.T29.«s2550.408b-3», "l", some 33⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-3», "m", some 39⟩, rules := [{ kind := .duty, who := "exempt loan", what := "be for a specific term", quote := "" },
+        { kind := .prohibition, who := "exempt loan", what := "not be payable at demand of any person", exc := ["in the case of default"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-3», "n", some 40⟩, rules := [{ kind := .duty, who := "loan", what := "be made to a plan that is an ESOP", quote := "" },
+        { kind := .effect, who := "noncompliant loan", what := "exempt as of loan date if plan amended retroactively", refs := [⟨UsLaw.Usc.T26.«s401», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s401», "b", some 338⟩, ⟨UsLaw.Cfr.T26.«s54.4975-11», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-3», "o", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-3», "o/1/i", some 43⟩, rules := [{ kind := .exemption, who := "loan", what := "exempt from last sentence of paragraph (d)", cond := ["made before January 1, 1976 or under binding agreement"], refs := [⟨UsLaw.Cfr.T29.«s2550.408b-3», "d", some 13⟩, ⟨UsLaw.Cfr.T29.«s2550.408b-3», "o/1/i", some 43⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-3», "o/1/ii", some 44⟩, rules := [{ kind := .exemption, who := "loan", what := "exempt from paragraphs (e), (f), and (h)(1) and (2)", cond := ["made before January 1, 1976 or under binding agreement"], refs := [⟨UsLaw.Cfr.T29.«s2550.408b-3», "e", some 17⟩, ⟨UsLaw.Cfr.T29.«s2550.408b-3», "f", some 21⟩, ⟨UsLaw.Cfr.T29.«s2550.408b-3», "h", some 23⟩, ⟨UsLaw.Cfr.T29.«s2550.408b-3», "o/1/ii", some 44⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-3», "o/1/iii", some 45⟩, rules := [{ kind := .exemption, who := "loan", what := "exempt from paragraphs (i) through (m)", cond := ["made before January 1, 1976 or under binding agreement"], refs := [⟨UsLaw.Cfr.T29.«s2550.408b-3», "i", some 28⟩, ⟨UsLaw.Cfr.T29.«s2550.408b-3», "j", some 29⟩, ⟨UsLaw.Cfr.T29.«s2550.408b-3», "k", some 30⟩, ⟨UsLaw.Cfr.T29.«s2550.408b-3», "l", some 33⟩, ⟨UsLaw.Cfr.T29.«s2550.408b-3», "m", some 39⟩, ⟨UsLaw.Cfr.T29.«s2550.408b-3», "o/1/iii", some 45⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-3», "o/2/ii", some 48⟩, rules := [{ kind := .exemption, who := "loan", what := "exempt from paragraph (f), paragraph (h)(2), and paragraph (i)", cond := ["made after December 31, 1975 but before November 1, 1977"], refs := [⟨UsLaw.Cfr.T29.«s2550.408b-3», "f", some 21⟩, ⟨UsLaw.Cfr.T29.«s2550.408b-3», "h", some 23⟩, ⟨UsLaw.Cfr.T29.«s2550.408b-3», "i", some 28⟩, ⟨UsLaw.Cfr.T29.«s2550.408b-3», "o/2/ii", some 48⟩], quote := "" },
+        { kind := .duty, who := "loan", what := "comply with paragraph (h) by November 1, 1977", cond := ["proceeds used to acquire securities after November 1, 1977"], refs := [⟨UsLaw.Cfr.T29.«s2550.408b-3», "h", some 23⟩, ⟨UsLaw.Cfr.T29.«s2550.408b-3», "o/2/ii", some 48⟩], quote := "" },
+        { kind := .duty, who := "party in interest loan", what := "satisfy requirements of paragraph (f)", refs := [⟨UsLaw.Cfr.T29.«s2550.408b-3», "f", some 21⟩, ⟨UsLaw.Cfr.T29.«s2550.408b-3», "o/2/ii", some 48⟩], quote := "" },
+        { kind := .effect, who := "put option provisions", what := "deemed satisfied as of distribution date", cond := ["security distributed before November 1, 1977 and subject to option by December 31, 1977"], refs := [⟨UsLaw.Cfr.T29.«s2550.408b-3», "j", some 29⟩, ⟨UsLaw.Cfr.T29.«s2550.408b-3», "k", some 30⟩, ⟨UsLaw.Cfr.T29.«s2550.408b-3», "l", some 33⟩, ⟨UsLaw.Cfr.T29.«s2550.408b-3», "o/2/ii", some 48⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 9, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 28, some 29, some 30, some 33, some 39, some 40, some 41, some 43, some 44, some 45, some 48] }
 
-noncomputable def c_s810_125 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s810.125»,
+noncomputable def c_s2550_408b_4 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2550.408b-4»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s810.125», "a", some 0⟩, rules := [{ kind := .duty, who := "producer", what := "convert non-hourly compensation to hourly equivalent multiplied by direct hours", quote := "hourly base wage rate shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.125», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "producer", what := "divide pay period compensation by total pay period hours", when := "wage paid on weekly or bi-weekly basis", quote := "total salary, piece-rate, or day-rate compensation" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.125», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "producer", what := "multiply by 24, divide by 52, divide by weekly hours", when := "wage paid on semi-monthly pay period basis", quote := "multiplying the compensation by 24 (semi-monthly" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.125», "b/3", some 4⟩, rules := [{ kind := .procedure, who := "producer", what := "multiply by 12, divide by 52, divide by weekly hours", when := "wage paid on monthly pay period basis", quote := "multiplying the compensation by 12 (monthly" }] }],
-    worded := [some 0, some 2, some 3, some 4] }
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-4», "a", some 0⟩, rules := [{ kind := .exemption, who := "plan", what := "plan assets may be invested in certain bank deposits", cond := ["conditions of b/1 or b/2 met"], refs := [⟨UsLaw.Cfr.T29.«s2550.408b-4», "b/1", some 2⟩, ⟨UsLaw.Cfr.T29.«s2550.408b-4», "b/2", some 3⟩], quote := "exempts from the prohibitions of section 406" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-4», "b/1", some 2⟩, rules := [{ kind := .permission, who := "plan", what := "make investment in bank deposits", cond := ["plan covers only bank or affiliate employees"], quote := "Such investment may be made if" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-4», "b/2", some 3⟩, rules := [{ kind := .permission, who := "plan", what := "make investment in bank deposits", cond := ["expressly authorized by plan or independent fiduciary"], quote := "Such investment may be made if the investment" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-4», "b/3", some 4⟩, rules := [{ kind := .effect, who := "plan", what := "authorization is sufficient for plan investment in deposits", refs := [⟨UsLaw.Cfr.T29.«s2550.408b-4», "b/2", some 3⟩], quote := "The authorization is sufficient for the plan" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-4», "c/1", some 6⟩, rules := [{ kind := .definition, who := "bank or similar financial institution", what := "includes Code s581 bank, s7701(a)(19) association, FCUA credit union", quote := "The term bank or similar financial institution includes" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-4», "c/2", some 7⟩, rules := [{ kind := .definition, who := "affiliate of a bank or similar financial institution", what := "member of same controlled group under Code section 414", quote := "A person is an affiliate of a bank" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-4», "c/3", some 8⟩, rules := [{ kind := .definition, who := "deposits", what := "includes any account paying reasonable interest, including CD", quote := "The term deposits includes any account" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 6, some 7, some 8] }
 
-noncomputable def c_s810_130 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s810.130»,
+noncomputable def c_s2550_408b_6 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2550.408b-6»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s810.130», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.130», "a", some 0⟩, rules := [{ kind := .exemption, who := "executive or management staff hours", what := "excluded from average hourly base wage rate", quote := "Executive or management staff who generally" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.130», "b", some 1⟩, rules := [{ kind := .exemption, who := "research and development worker hours", what := "excluded from average hourly base wage rate", quote := "Workers engaged in research and development;" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.130», "c", some 2⟩, rules := [{ kind := .exemption, who := "engineer, mechanic, technician hours", what := "excluded from average hourly base wage rate", exc := ["responsible for production line or tools operation"], quote := "Engineers, mechanics, or technicians, if such" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s810_135 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s810.135»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s810.135», "", none⟩, rules := [{ kind := .exemption, who := "uncompensated intern, student, or trainee hours", what := "excluded from direct production work and wage calculation", quote := "not considered hours worked in direct" }] }],
-    worded := [none] }
-
-noncomputable def c_s810_140 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s810.140»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s810.140», "a", some 0⟩, rules := [{ kind := .permission, who := "producer", what := "use high-wage transportation/shipping costs to calculate expenditures", exc := ["otherwise included in annual purchase value"], quote := "costs for shipping a high-wage part" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.140», "b", some 1⟩, rules := [{ kind := .permission, who := "producer", what := "claim high-wage transportation costs for qualifying US$16-wage providers", cond := ["requirements of paragraph (a) are met"], amt := "US$16 per hour", refs := [⟨UsLaw.Cfr.T29.«s810.140», "a", some 0⟩], quote := "producer may claim in its calculation" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s810_145 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s810.145»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s810.145», "", none⟩, rules := [{ kind := .effect, who := "high-wage material and manufacturing expenditures component", what := "expressed in U.S. dollars at US$16 per hour", amt := "US$16 per hour", refs := [⟨UsLaw.Cfr.T29.«s810.300», "", none⟩], quote := "is expressed in U.S. dollars—US$16" }] }],
-    worded := [none] }
-
-noncomputable def c_s810_150 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s810.150»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s810.150», "", none⟩, rules := [{ kind := .duty, who := "WHD", what := "publish notice of adjusted wage rate in Federal Register", cond := ["USMCA Countries agree to adjust rate"], quote := "WHD will publish a notice of" },
-        { kind := .effect, who := "adjusted wage rate", what := "applies in same manner as US$16 per hour rate", amt := "US$16 per hour", quote := "regulations in this part will apply" }] }],
-    worded := [none] }
-
-noncomputable def c_s810_2 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s810.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s810.2», "a", some 0⟩, rules := [{ kind := .purpose, who := "USMCA", what := "replace NAFTA and promote labor rights and regulatory practices", quote := "USMCA replaces the 1994 North" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.2», "b", some 1⟩, rules := [{ kind := .purpose, who := "USMCA Implementation Act", what := "implement USMCA labor value content requirements for preferential tariffs", refs := [⟨UsLaw.Usc.T19.«s4532», "", none⟩], quote := "purpose of the USMCA Implementation Act" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s810_200 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s810.200»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s810.200», "a", some 0⟩, rules := [{ kind := .right, who := "producer", what := "receive 10 percent credit towards total LVC requirement", cond := ["R&D and IT wages equal at least 10% of production wages"], amt := "10 percent", quote := "receive a 10 percent credit" },
-        { kind := .right, who := "producer", what := "receive credit equal to actual percentage of production wages", cond := ["R&D and IT wages are under 10% of production wages"], quote := "eligible for a credit equal to" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.200», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.200», "b/1", some 2⟩, rules := [{ kind := .definition, who := "Annual expenditures in North America on wages for research and development", what := "total corporate spending in North America on R&D wages", quote := "Annual expenditures in North America on" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.200», "b/2", some 3⟩, rules := [{ kind := .definition, who := "Annual expenditures in North America on wages for information technology", what := "total corporate spending in North America on IT wages", quote := "Annual expenditures in North America on" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.200», "b/3", some 4⟩, rules := [{ kind := .definition, who := "Annual expenditures on production wages in North America", what := "total corporate spending on North America vehicle production wages", quote := "Annual expenditures on production wages in" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-6», "a", some 0⟩, rules := [{ kind := .exemption, who := "bank or similar financial institution", what := "provide certain ancillary services to a plan", cond := ["conditions of s2550.408b-6(b) are met"], refs := [⟨UsLaw.Cfr.T29.«s2550.408b-6», "b", some 1⟩], quote := "exempts from the prohibitions of section 406" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-6», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-6», "b/1", some 2⟩, rules := [{ kind := .duty, who := "bank or similar financial institution", what := "provide ancillary service at not more than reasonable compensation", refs := [⟨UsLaw.Cfr.T29.«s2550.408b-6», "a", some 0⟩], quote := "At not more than reasonable compensation" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-6», "b/2", some 3⟩, rules := [{ kind := .duty, who := "bank or similar financial institution", what := "provide ancillary service under adequate internal safeguards", refs := [⟨UsLaw.Cfr.T29.«s2550.408b-6», "a", some 0⟩], quote := "Under adequate internal safeguards which assure" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408b-6», "b/3", some 4⟩, rules := [{ kind := .duty, who := "bank or similar financial institution", what := "provide ancillary service subject to specific bank guidelines", refs := [⟨UsLaw.Cfr.T29.«s2550.408b-6», "a", some 0⟩], quote := "subject to specific guidelines issued by the bank" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s810_3 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s810.3»,
+noncomputable def c_s2550_408c_2 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2550.408c-2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s810.3», "", none⟩, rules := [{ kind := .definition, who := "Administrative law judge", what := "Department of Labor official appointed pursuant to 5 U.S.C. 3105", quote := "Administrative law judge means a Department" },
-        { kind := .definition, who := "Administrator", what := "Administrator of the Wage and Hour Division and authorized representatives", quote := "Administrator means the Administrator of" },
-        { kind := .definition, who := "Alternative staging regime", what := "alternative to standard staging regime with different phase-in and time", quote := "Alternative staging regime means the alternative" },
-        { kind := .definition, who := "Annual purchase value", what := "sum of high-wage material values purchased annually by producer", quote := "Annual purchase value, as defined in" },
-        { kind := .definition, who := "Automotive Appendix", what := "Appendix to Annex 4-B of the USMCA", quote := "Automotive Appendix means the Appendix to" },
-        { kind := .definition, who := "Automotive good", what := "covered vehicle or part, component, or material in Automotive Appendix", quote := "Automotive good means a covered vehicle" },
-        { kind := .definition, who := "CBP", what := "United States Customs and Border Protection, including its Commissioner", quote := "CBP means United States Customs and" },
-        { kind := .definition, who := "Covered vehicle", what := "passenger vehicle, light truck, or heavy truck", quote := "Covered vehicle means a passenger vehicle," },
-        { kind := .definition, who := "Department", what := "United States Department of Labor", quote := "Department means the United States Department" },
-        { kind := .definition, who := "High-wage components of the LVC requirements", what := "high-wage material, manufacturing, IT, and assembly expenditures components", quote := "High-wage components of the LVC requirements" },
-        { kind := .definition, who := "LVC", what := "labor value content", quote := "LVC means labor value content." },
-        { kind := .definition, who := "Plant and/or Facility", what := "terms used interchangeably invoking USMCA, Uniform Regulations, CBP meanings", quote := "Plant and/or Facility. These terms are" },
-        { kind := .definition, who := "Producer", what := "individual or entity engaging in automotive goods production or assembly", quote := "Producer means an individual or entity" },
-        { kind := .definition, who := "Secretary", what := "Secretary of Labor or the Secretary's designee", quote := "Secretary means the Secretary of Labor" },
-        { kind := .definition, who := "Uniform Regulations", what := "trilateral regulations agreed upon pursuant to USMCA Article 5.16", quote := "Uniform Regulations means the regulations agreed" },
-        { kind := .definition, who := "USMCA", what := "Agreement between United States, United Mexican States, and Canada", quote := "USMCA means the Agreement between the" },
-        { kind := .definition, who := "USMCA Country(ies)", what := "United States, United Mexican States, Canada, or any combination", quote := "USMCA Country means the United States" },
-        { kind := .definition, who := "USMCA Implementation Act", what := "United States-Mexico-Canada Agreement Implementation Act, Public Law 116-113", quote := "USMCA Implementation Act means the United" },
-        { kind := .definition, who := "WHD", what := "Wage and Hour Division of the U.S. Department of Labor", quote := "WHD means the Wage and Hour Division" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408c-2», "a", some 0⟩, rules := [{ kind := .purpose, who := "section 408(c)(2) of the Act", what := "clarify what constitutes reasonable compensation for services", refs := [⟨UsLaw.Cfr.T29.«s2550.408c-2», "b/1", some 2⟩, ⟨UsLaw.Cfr.T29.«s2550.408c-2», "b/4", some 5⟩], quote := "clarify what constitutes reasonable compensation for" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408c-2», "b/1", some 2⟩, rules := [{ kind := .effect, who := "reasonable compensation", what := "depends on particular facts and circumstances of each case", quote := "whether compensation is “reasonable” under sections" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408c-2», "b/2", some 3⟩, rules := [{ kind := .effect, who := "reasonable compensation", what := "excludes compensation to fiduciary already receiving full-time pay", exc := ["reimbursement of direct expenses properly and actually incurred"], quote := "reasonable compensation” does not include any compensation" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408c-2», "b/3", some 4⟩, rules := [{ kind := .effect, who := "direct expense", what := "excludes overhead or expenses sustained had service not occurred", quote := "An expense is not a direct expense" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408c-2», "b/4", some 5⟩, rules := [{ kind := .effect, who := "reasonable compensation", what := "includes reasonable advance to fiduciary or employee for direct expenses", cond := ["amount is reasonable", "recipient accounts to plan at period end"], refs := [⟨UsLaw.Cfr.T29.«s2550.408c-2», "b/4/i", some 6⟩, ⟨UsLaw.Cfr.T29.«s2550.408c-2», "b/4/ii", some 7⟩], quote := "reasonable compensation,” as applied to a fiduciary" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408c-2», "b/4/i", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408c-2», "b/4/ii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408c-2», "b/5", some 8⟩, rules := [{ kind := .effect, who := "reasonable compensation", what := "excludes compensation considered excessive under 26 CFR 1.162-7", quote := "excessive under 26 CFR 1.162-7 (Income Tax" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
-noncomputable def c_s810_300 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s810.300»,
+noncomputable def c_s2550_408e : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2550.408e»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s810.300», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.300», "a/1", some 1⟩, rules := [{ kind := .right, who := "producer", what := "receive single five percent credit towards LVC requirement", cond := ["operates or long term contracts qualifying high-wage engine plant"], amt := "5 percent", refs := [⟨UsLaw.Cfr.T29.«s810.300», "b", some 4⟩, ⟨UsLaw.Cfr.T29.«s810.300», "c", some 5⟩, ⟨UsLaw.Cfr.T29.«s810.300», "d", some 6⟩], quote := "receive a single credit of five" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.300», "a/2", some 2⟩, rules := [{ kind := .right, who := "producer", what := "receive single five percent credit towards LVC requirement", cond := ["operates or long term contracts qualifying high-wage transmission plant"], amt := "5 percent", refs := [⟨UsLaw.Cfr.T29.«s810.300», "b", some 4⟩, ⟨UsLaw.Cfr.T29.«s810.300», "c", some 5⟩, ⟨UsLaw.Cfr.T29.«s810.300», "d", some 6⟩], quote := "Operation of (or a long term" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.300», "a/3", some 3⟩, rules := [{ kind := .right, who := "producer", what := "receive single five percent credit towards LVC requirement", cond := ["operates or long term contracts qualifying high-wage battery plant"], amt := "5 percent", refs := [⟨UsLaw.Cfr.T29.«s810.300», "b", some 4⟩, ⟨UsLaw.Cfr.T29.«s810.300», "c", some 5⟩, ⟨UsLaw.Cfr.T29.«s810.300», "d", some 6⟩], quote := "Operation of (or a long term" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.300», "b", some 4⟩, rules := [{ kind := .effect, who := "plant", what := "is high-wage if average hourly base wage rate is at least US$16", amt := "US$16 per hour", refs := [⟨UsLaw.Cfr.T29.«s810.105», "", none⟩], quote := "average hourly base wage rate of" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.300», "c", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.300», "d", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.300», "e", some 7⟩, rules := [{ kind := .permission, who := "producer", what := "use qualifying material/manufacturing plant for high-wage assembly credit", cond := ["plant meets requirements of paragraph (a)"], refs := [⟨UsLaw.Cfr.T29.«s810.300», "a", some 0⟩], quote := "producer may use that plant to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s810_400 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s810.400»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s810.400», "", none⟩, rules := [{ kind := .duty, who := "Secretary", what := "ensure vehicle producer's LVC certification contains no omissions or errors", quote := "Secretary, in consultation with CBP, to" }] }],
-    worded := [none] }
-
-noncomputable def c_s810_405 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s810.405»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s810.405», "a", some 0⟩, rules := [{ kind := .duty, who := "WHD", what := "review producer's submitted high-wage LVC certification information for omissions or errors", refs := [⟨UsLaw.Cfr.T29.«s810.405», "a/1", some 1⟩, ⟨UsLaw.Cfr.T29.«s810.405», "a/2", some 2⟩, ⟨UsLaw.Cfr.T29.«s810.405», "a/3", some 3⟩, ⟨UsLaw.Cfr.T29.«s810.405», "a/4", some 4⟩, ⟨UsLaw.Cfr.T29.«s810.405», "a/5", some 5⟩, ⟨UsLaw.Cfr.T29.«s810.405», "a/6", some 6⟩, ⟨UsLaw.Cfr.T29.«s810.405», "a/7", some 7⟩, ⟨UsLaw.Cfr.T29.«s810.405», "a/8", some 8⟩], quote := "WHD will review for omissions or" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.405», "a/1", some 1⟩, rules := [{ kind := .duty, who := "covered vehicle producer", what := "submit certifying producer identification and contact information to CBP", quote := "The certifying vehicle producer's name, corporate" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.405», "a/2", some 2⟩, rules := [{ kind := .duty, who := "covered vehicle producer", what := "submit vehicle class, model line, or category to CBP", quote := "The vehicle class, model line, and/or" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.405», "a/3", some 3⟩, rules := [{ kind := .duty, who := "covered vehicle producer", what := "submit LVC calculation time period to CBP", refs := [⟨UsLaw.Cfr.T29.«s810.105», "d", some 10⟩], quote := "time period the producer of the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.405», "a/4", some 4⟩, rules := [{ kind := .duty, who := "covered vehicle producer", what := "submit identifying information for each relied-upon plant or facility to CBP", quote := "The name, address, and Federal Employer" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.405», "a/5", some 5⟩, rules := [{ kind := .duty, who := "covered vehicle producer", what := "submit statement that plant average hourly base wage meets US$16", amt := "US$16 per hour", refs := [⟨UsLaw.Cfr.T29.«s810.105», "", none⟩, ⟨UsLaw.Cfr.T29.«s810.405», "a/4", some 4⟩], quote := "statement that the average hourly base" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.405», "a/6", some 6⟩, rules := [{ kind := .duty, who := "covered vehicle producer", what := "submit transportation cost statement and identifying info for transportation providers", cond := ["using high-wage transportation or related costs"], quote := "statement that the producer is using" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.405», "a/7", some 7⟩, rules := [{ kind := .duty, who := "covered vehicle producer", what := "submit technology credit statement and claimed credit percentage", cond := ["using high-wage technology expenditures credit"], quote := "statement that the producer is using" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.405», "a/8", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.405», "a/8/i", some 9⟩, rules := [{ kind := .duty, who := "covered vehicle producer", what := "submit identification information for assembly plant", cond := ["using high-wage assembly expenditures credit"], quote := "name, address, and Federal Employer Identification" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.405», "a/8/ii", some 10⟩, rules := [{ kind := .duty, who := "covered vehicle producer", what := "submit statement that assembly plant average base wage meets US$16", cond := ["using high-wage assembly expenditures credit"], amt := "US$16 per hour", refs := [⟨UsLaw.Cfr.T29.«s810.105», "", none⟩, ⟨UsLaw.Cfr.T29.«s810.300», "", none⟩], quote := "statement that the average hourly base" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.405», "b", some 11⟩, rules := [{ kind := .duty, who := "covered vehicle producer", what := "ensure records are kept supporting calculations and provide upon request", refs := [⟨UsLaw.Cfr.T29.«s810.405», "a/5", some 5⟩, ⟨UsLaw.Cfr.T29.«s810.405», "a/7", some 7⟩, ⟨UsLaw.Cfr.T29.«s810.405», "a/8/ii", some 10⟩, ⟨UsLaw.Cfr.T29.«s810.600», "c", some 2⟩], quote := "ensure that records are kept of" },
-        { kind := .permission, who := "covered vehicle producer", what := "have records physically maintained by supplier or contractor", quote := "records may be physically maintained by" },
-        { kind := .duty, who := "Department", what := "accept records directly from supplier or contractor", quote := "Department will accept records directly from" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.405», "c", some 12⟩, rules := [{ kind := .effect, who := "section", what := "applies during and after alternative staging regime period", refs := [⟨UsLaw.Cfr.T29.«s810.405», "", none⟩], quote := "applies to all producers of covered" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s810_410 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s810.410»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s810.410», "a", some 0⟩, rules := [{ kind := .duty, who := "Administrator", what := "review information submitted under § 810.405(a) for omissions or errors", refs := [⟨UsLaw.Cfr.T29.«s810.405», "a", some 0⟩], quote := "Administrator will review the information submitted" },
-        { kind := .duty, who := "WHD", what := "notify CBP high-wage components have been properly filed", cond := ["Administrator determines high-wage components contain no omissions"], quote := "WHD will notify CBP that the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.410», "b", some 1⟩, rules := [{ kind := .duty, who := "WHD", what := "provide written or electronic notice of deficiency to CBP", cond := ["Administrator determines high-wage components contain omission or error"], quote := "WHD will provide written or electronic" },
-        { kind := .duty, who := "CBP", what := "require producer to respond with modified certification or otherwise", quote := "CBP will require the producer of" },
-        { kind := .duty, who := "WHD", what := "notify CBP high-wage components have been properly filed", cond := ["Administrator determines response contains no errors or omissions"], quote := "WHD will notify CBP that the" },
-        { kind := .duty, who := "WHD", what := "notify CBP high-wage components not properly filed", cond := ["Administrator finds omission or error or no response"], quote := "WHD will provide written or electronic" },
-        { kind := .right, who := "producer", what := "appeal Administrator determination pursuant to § 810.700", refs := [⟨UsLaw.Cfr.T29.«s810.700», "", none⟩], quote := "producer may appeal the Administrator's determination" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s810_500 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s810.500»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s810.500», "", none⟩, rules := [{ kind := .purpose, who := "Secretary", what := "verify covered vehicle compliance with high-wage components of LVC", quote := "role in conducting verifications is limited" }] }],
-    worded := [none] }
-
-noncomputable def c_s810_505 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s810.505»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s810.505», "a", some 0⟩, rules := [{ kind := .power, who := "Administrator", what := "verify through investigation compliance with high-wage components of LVC", quote := "Administrator may verify, through investigation, whether" },
-        { kind := .duty, who := "producer", what := "maintain compliance with high-wage components of LVC at facilities", quote := "producer is responsible for all aspects" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.505», "a/1", some 1⟩, rules := [{ kind := .power, who := "Administrator", what := "verify average hourly base wage rate meets US$16 requirement", quote := "Administrator may verify whether the average" },
-        { kind := .power, who := "Administrator", what := "verify transportation provider meets US$16 per hour requirement", cond := ["producer certification includes transportation or related costs"], quote := "Administrator may verify whether any transportation" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.505», "a/2", some 2⟩, rules := [{ kind := .power, who := "Administrator", what := "verify producer properly claimed high-wage technology expenditures credit", quote := "Administrator may verify that a producer" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.505», "a/3", some 3⟩, rules := [{ kind := .power, who := "Administrator", what := "verify assembly facility has average wage at least US$16", quote := "Administrator may verify whether an engine" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.505», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.505», "b/1", some 5⟩, rules := [{ kind := .power, who := "Administrator", what := "examine described records upon 30-day notice", refs := [⟨UsLaw.Cfr.T29.«s810.505», "b", some 4⟩], quote := "Examine, or cause to be examined" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.505», "b/2", some 6⟩, rules := [{ kind := .power, who := "Administrator", what := "request relevant information from producer officer, worker, or agent", refs := [⟨UsLaw.Cfr.T29.«s810.505», "b", some 4⟩], quote := "Request information from any officer, worker" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.505», "c", some 7⟩, rules := [{ kind := .power, who := "Administrator", what := "request and examine records relating to wages, hours, responsibilities", quote := "Administrator is authorized to request and" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.505», "d", some 8⟩, rules := [{ kind := .duty, who := "Administrator", what := "conduct verification consistent with USMCA Article 5.9 timelines", quote := "Administrator will conduct its verification consistent" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s810_510 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s810.510»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s810.510», "", none⟩, rules := [{ kind := .duty, who := "CBP", what := "notify producer that verification of LVC compliance is initiated", quote := "CBP will notify a producer that" }] }],
-    worded := [none] }
-
-noncomputable def c_s810_515 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s810.515»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s810.515», "", none⟩, rules := [{ kind := .duty, who := "Administrator", what := "conduct verifications as appropriate including inspections and questioning persons", quote := "Administrator shall conduct verifications as may" },
-        { kind := .duty, who := "employer", what := "make records, information, persons, and places available to Administrator", when := "requested by Administrator", quote := "shall make available to the Administrator" },
-        { kind := .duty, who := "Administrator", what := "coordinate with CBP and other federal agencies during verifications", quote := "Administrator will coordinate with CBP and" }] }],
-    worded := [none] }
-
-noncomputable def c_s810_520 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s810.520»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s810.520», "", none⟩, rules := [{ kind := .duty, who := "Administrator", what := "protect confidentiality of person providing information in confidence", scope := "to full extent of law", quote := "Administrator shall, to the full extent" }] }],
-    worded := [none] }
-
-noncomputable def c_s810_525 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s810.525»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s810.525», "", none⟩, rules := [{ kind := .duty, who := "Administrator", what := "provide verification findings and analysis to CBP", quote := "Administrator will provide verification findings and" }] }],
-    worded := [none] }
-
-noncomputable def c_s810_530 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s810.530»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s810.530», "", none⟩, rules := [{ kind := .effect, who := "subpart verification procedures", what := "apply to producers whether subject to alternative staging regime", quote := "verification procedures outlined in this subpart" }] }],
-    worded := [none] }
-
-noncomputable def c_s810_600 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s810.600»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s810.600», "a", some 0⟩, rules := [{ kind := .power, who := "Administrator", what := "require producer to make, keep, and render LVC records", quote := "Administrator is authorized by section 206(b)(4)(B)" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.600», "b", some 1⟩, rules := [{ kind := .permission, who := "producer", what := "maintain records in any medium without particular form", quote := "records may be maintained in any" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.600», "c", some 2⟩, rules := [{ kind := .duty, who := "producer", what := "make records available to Department representative for inspection", when := "upon written request", quote := "records described in this section must" },
-        { kind := .duty, who := "party receiving request", what := "provide requested records within 30 days of written request", exc := ["extension obtained at Department discretion"], quote := "party receiving the request will have" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.600», "d", some 3⟩, rules := [{ kind := .duty, who := "importer", what := "ensure specified records kept 5 years from vehicle importation", amt := "5 years", quote := "Importers must ensure that records specified" },
-        { kind := .duty, who := "exporter and producer", what := "ensure specified records kept 5 years from certification completion", exc := ["USMCA Countries specify longer period"], amt := "5 years", quote := "exporters and producers must ensure that" },
-        { kind := .duty, who := "producer", what := "be able to provide records upon request by Department", refs := [⟨UsLaw.Cfr.T29.«s810.600», "c", some 2⟩], quote := "Producers must be able to provide" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.600», "e", some 4⟩, rules := [{ kind := .duty, who := "producer", what := "maintain listed records for specified direct production workers", refs := [⟨UsLaw.Cfr.T29.«s516.2», "", none⟩], quote := "records and information listed in this" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.600», "e/1", some 5⟩, rules := [{ kind := .duty, who := "producer", what := "maintain full name, job title, address, and contact information", refs := [⟨UsLaw.Cfr.T29.«s810.600», "e", some 4⟩], quote := "Full name (and identifying symbol or" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.600», "e/2", some 6⟩, rules := [{ kind := .duty, who := "producer", what := "maintain total daily and weekly hours worked", refs := [⟨UsLaw.Cfr.T29.«s810.600», "e", some 4⟩], quote := "total number of daily and weekly" },
-        { kind := .permission, who := "producer", what := "maintain fixed schedule of daily and weekly hours", refs := [⟨UsLaw.Cfr.T29.«s810.600», "e", some 4⟩], quote := "producer may instead maintain records that" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.600», "e/3", some 7⟩, rules := [{ kind := .duty, who := "producer", what := "maintain detailed payroll records and wage payment data", refs := [⟨UsLaw.Cfr.T29.«s810.600», "e", some 4⟩, ⟨UsLaw.Cfr.T29.«s810.105», "", none⟩], quote := "Payroll records showing the date wages" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.600», "e/4", some 8⟩, rules := [{ kind := .duty, who := "producer", what := "maintain agreements, plans, contracts, or memoranda for direct production", refs := [⟨UsLaw.Cfr.T29.«s810.600», "e", some 4⟩], quote := "Any collective bargaining agreements, written agreements" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.600», "e/5", some 9⟩, rules := [{ kind := .duty, who := "producer", what := "maintain record of all hours worked in direct production", refs := [⟨UsLaw.Cfr.T29.«s810.600», "e", some 4⟩, ⟨UsLaw.Cfr.T29.«s810.105», "b/2", some 5⟩], quote := "record of all hours that workers" },
-        { kind := .permission, who := "producer", what := "record only total work hours worked during relevant period", cond := ["at least 85 percent of hours are direct production"], refs := [⟨UsLaw.Cfr.T29.«s810.600», "e", some 4⟩], quote := "producer may simply record such workers'" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.600», "e/6", some 10⟩, rules := [{ kind := .duty, who := "producer", what := "maintain records relied upon to establish direct production shipping wages", refs := [⟨UsLaw.Cfr.T29.«s810.600», "e", some 4⟩], quote := "Producers must maintain any records relied" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.600», "f", some 11⟩, rules := [{ kind := .duty, who := "producer", what := "maintain record of total wages paid for R&D or IT", cond := ["using high-wage technology expenditures credit"], refs := [⟨UsLaw.Cfr.T29.«s810.200», "b/1", some 2⟩, ⟨UsLaw.Cfr.T29.«s810.200», "b/2", some 3⟩, ⟨UsLaw.Cfr.T29.«s810.200», "b/3", some 4⟩], quote := "producer must maintain a record of" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.600», "g", some 12⟩, rules := [{ kind := .duty, who := "producer", what := "maintain additional records relied on to support LVC calculations", refs := [⟨UsLaw.Cfr.T29.«s810.600», "e", some 4⟩, ⟨UsLaw.Cfr.T29.«s810.600», "f", some 11⟩], quote := "Producers must also maintain any additional" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.600», "h", some 13⟩, rules := [{ kind := .effect, who := "§ 810.600", what := "does not excuse compliance with other recordkeeping or reporting", quote := "Nothing in this section shall excuse" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s810_700 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s810.700»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s810.700», "a", some 0⟩, rules := [{ kind := .duty, who := "Department", what := "conduct administrative review of initial analysis", when := "upon receipt from CBP of protest notice", refs := [⟨UsLaw.Usc.T19.«s1514», "", none⟩], quote := "Department will conduct an administrative review" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.700», "b", some 1⟩, rules := [{ kind := .duty, who := "Administrator or designee", what := "conduct review of Department analysis as presiding official", quote := "Review of the Department's analysis will" },
-        { kind := .duty, who := "Administrator", what := "designate presiding official ranking higher than issuing official", cond := ["presiding official is designated by Administrator"], quote := "official must rank higher than the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.700», "c", some 2⟩, rules := [{ kind := .power, who := "presiding official", what := "refer disputed fact questions to Chief ALJ", cond := ["presiding official determines appropriate and disputed facts exist"], quote := "presiding official may refer those questions" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.700», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Chief Administrative Law Judge", what := "designate ALJ to hear disputed questions of fact", when := "upon receipt from Administrator", quote := "Chief Administrative Law Judge shall designate" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.700», "c/2", some 4⟩, rules := [{ kind := .procedure, who := "Department", what := "conduct hearings under practice rules in 29 CFR part 18", quote := "Hearings held under this subpart shall" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.700», "c/3", some 5⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "issue recommended decision within 120 days of referral", exc := ["longer with consent of parties"], amt := "120 days", quote := "recommended decision of the administrative law" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.700», "c/4", some 6⟩, rules := [{ kind := .effect, who := "recommended decision of ALJ", what := "be limited to factual questions and include findings", quote := "recommended decision shall be limited to" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.700», "c/5", some 7⟩, rules := [{ kind := .power, who := "Administrator", what := "accept or reject findings of ALJ in full or part", quote := "Administrator shall have discretion to accept" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.700», "d", some 8⟩, rules := [{ kind := .power, who := "presiding official", what := "consider relevant evidence and request additional information or verification", refs := [⟨UsLaw.Cfr.T29.«s810.700», "b", some 1⟩], quote := "presiding official, in a review under" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.700», "e", some 9⟩, rules := [{ kind := .duty, who := "Administrator", what := "strive to issue decision within 1 year from protest notice", amt := "1 year", quote := "Administrator will strive to issue a" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.700», "f", some 10⟩, rules := [{ kind := .duty, who := "Administrator", what := "provide determination results of administrative review to CBP", quote := "Administrator shall provide a determination containing" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s810_800 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s810.800»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s810.800», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.800», "a/1/i", some 2⟩, rules := [{ kind := .prohibition, who := "any person", what := "discriminate against any person", cond := ["person disclosed information relating to LVC compliance"], refs := [⟨UsLaw.Cfr.T29.«s810.800», "a/1", some 1⟩], quote := "It is unlawful to intimidate, threaten" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.800», "a/1/ii", some 3⟩, rules := [{ kind := .prohibition, who := "any person", what := "discriminate against any person", cond := ["person cooperated in LVC compliance verification"], refs := [⟨UsLaw.Cfr.T29.«s810.800», "a/1", some 1⟩], quote := "Cooperated or sought to cooperate" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.800», "b/1", some 5⟩, rules := [{ kind := .right, who := "any person", what := "file complaint alleging discrimination in violation of section", quote := "may file a complaint alleging such" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.800», "b/2", some 6⟩, rules := [{ kind := .procedure, who := "complainant", what := "file complaint with WHD", quote := "The complaint shall be filed with" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.800», "b/3", some 7⟩, rules := [{ kind := .right, who := "any person", what := "file discrimination complaint within 12 months after act", when := "within 12 months after act", quote := "may file, or have filed" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.800», "b/4", some 8⟩, rules := [{ kind := .duty, who := "WHD official", what := "reduce oral complaint to writing", cond := ["complaint is oral"], quote := "complaint shall be reduced to writing" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.800», "b/5", some 9⟩, rules := [{ kind := .duty, who := "Administrator", what := "conduct investigation and issue determination within 30 days", cond := ["investigation determined warranted"], when := "within 30 calendar days of filing", quote := "an investigation shall be conducted and" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.800», "c/1", some 11⟩, rules := [{ kind := .duty, who := "Administrator", what := "issue and serve written determination following investigation", refs := [⟨UsLaw.Cfr.T29.«s810.800», "c/1", some 11⟩], quote := "Administrator shall issue a written determination" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.800», "c/2", some 12⟩, rules := [{ kind := .duty, who := "Administrator", what := "file complaint and determination copy with Chief ALJ", quote := "Administrator shall file with the Chief" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.800», "c/3", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.800», "c/3/i", some 14⟩, rules := [{ kind := .duty, who := "Administrator", what := "set forth determination, reasons, and remedies in determination", amt := "up to $60,614 per violation", refs := [⟨UsLaw.Cfr.T29.«s810.800», "c/3", some 13⟩], quote := "Set forth the determination of the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.800», "c/3/ii", some 15⟩, rules := [{ kind := .duty, who := "Administrator", what := "inform interested parties of right to request hearing", refs := [⟨UsLaw.Cfr.T29.«s810.800», "c/3", some 13⟩, ⟨UsLaw.Cfr.T29.«s810.800», "d", some 18⟩], quote := "Inform the interested parties that they" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.800», "c/3/iii", some 16⟩, rules := [{ kind := .duty, who := "Administrator", what := "inform parties determination becomes final absent timely hearing request", when := "within 15 calendar days", refs := [⟨UsLaw.Cfr.T29.«s810.800», "c/3", some 13⟩], quote := "Inform the interested parties that in" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.800», "c/3/iv", some 17⟩, rules := [{ kind := .duty, who := "Administrator", what := "set forth hearing procedure and relevant official addresses", refs := [⟨UsLaw.Cfr.T29.«s810.800», "c/3", some 13⟩], quote := "Set forth the procedure for requesting" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.800», "d/1", some 19⟩, rules := [{ kind := .duty, who := "party", what := "request administrative hearing in writing to Chief ALJ", cond := ["desiring review of determination"], refs := [⟨UsLaw.Cfr.T29.«s810.800», "c", some 10⟩], quote := "shall make a request for such" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.800», "d/2", some 20⟩, rules := [{ kind := .duty, who := "requestor", what := "ensure hearing request received within 15 calendar days", when := "no later than 15 calendar days", refs := [⟨UsLaw.Cfr.T29.«s810.800», "c", some 10⟩], quote := "request for such hearing shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.800», "d/3", some 21⟩, rules := [{ kind := .duty, who := "requestor", what := "send request copies to WHD, Solicitor, and parties", quote := "Copies of the request for a" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.800», "d/4", some 22⟩, rules := [{ kind := .procedure, who := "administrative law judge", what := "conduct hearing in accordance with 29 CFR part 18", quote := "hearing shall be conducted in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.800», "d/5", some 23⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "issue decision within 60 calendar days of hearing", when := "within 60 calendar days after hearing", quote := "administrative law judge shall issue a" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.800», "e", some 24⟩, rules := [{ kind := .permission, who := "party", what := "appeal ALJ decision to Administrative Review Board", when := "within 30 days of decision", quote := "may appeal that decision by filing" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s810.800», "f", some 25⟩, rules := [{ kind := .effect, who := "order of the Administrative Review Board", what := "subject to discretionary review by the Secretary of Labor", quote := "is subject to discretionary review by" }] }],
-    worded := [some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
-
-noncomputable def c_s825_100 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s825.100»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s825.100», "a", some 0⟩, rules := [{ kind := .right, who := "eligible employee", what := "take up to 12 workweeks unpaid leave", cond := ["qualifying family or medical reason applies"], amt := "up to 12 workweeks", refs := [⟨UsLaw.Cfr.T29.«s825.200», "b", some 6⟩], quote := "allows eligible employees of a covered" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.100», "b", some 1⟩, rules := [{ kind := .right, who := "employee on FMLA leave", what := "have health benefits maintained while on leave", quote := "entitled to have health benefits maintained" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.100», "c", some 2⟩, rules := [{ kind := .right, who := "employee", what := "return to same or equivalent position at conclusion", quote := "right to return to the same" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.100», "d", some 3⟩, rules := [{ kind := .permission, who := "employer", what := "require employee to submit medical certification", refs := [⟨UsLaw.Cfr.T29.«s825.312», "", none⟩, ⟨UsLaw.Cfr.T29.«s825.313», "", none⟩], quote := "employer may require an employee to" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s825_101 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s825.101»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s825.101», "a", some 0⟩, rules := [{ kind := .purpose, who := "Congress", what := "allow employees to balance work and family life", quote := "FMLA is intended to allow employees" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.101», "b", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "meet needs of American workforce and organizations", quote := "predicated on two fundamental concerns" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.101», "c", some 2⟩, rules := [{ kind := .purpose, who := "Congress", what := "benefit employers as well as their employees", quote := "intended and expected to benefit employers" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s825_102 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s825.102»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s825.102», "", none⟩, rules := [{ kind := .definition, who := "Act or FMLA", what := "Family and Medical Leave Act of 1993", refs := [⟨UsLaw.Usc.T29.«s2601», "", none⟩], quote := "Act or FMLA means the Family" },
-        { kind := .definition, who := "ADA", what := "Americans With Disabilities Act", refs := [⟨UsLaw.Usc.T42.«s12101», "", none⟩], quote := "ADA means the Americans With Disabilities" },
-        { kind := .definition, who := "Administrator", what := "Administrator of the Wage and Hour Division", quote := "Administrator means the Administrator of the" },
-        { kind := .definition, who := "Airline flight crew employee", what := "airline flight crewmember or flight attendant defined in FAA regulations", refs := [⟨UsLaw.Cfr.T29.«s825.800», "a", some 0⟩], quote := "Airline flight crew employee means an airline" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.102», "1", some 0⟩, rules := [{ kind := .definition, who := "Applicable monthly guarantee", what := "minimum scheduled hours agreed for airline flight crew line holder", quote := "minimum number of hours for which" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.102», "2", some 1⟩, rules := [{ kind := .definition, who := "Applicable monthly guarantee", what := "hours agreed to pay airline flight crew on reserve status", refs := [⟨UsLaw.Cfr.T29.«s825.801», "b/1", some 2⟩], quote := "number of hours for which an employer" },
-        { kind := .definition, who := "COBRA", what := "continuation coverage requirements of Title X of COBRA", refs := [⟨UsLaw.Usc.T29.«s1161», "", none⟩], quote := "COBRA means the continuation coverage requirements" },
-        { kind := .definition, who := "Commerce and industry or activity affecting commerce", what := "activity or industry affecting commerce defined in LMRA sections", refs := [⟨UsLaw.Usc.T29.«s142», "1", some 0⟩, ⟨UsLaw.Usc.T29.«s142», "3", some 2⟩], quote := "Commerce and industry or activity affecting" },
-        { kind := .definition, who := "Contingency operation", what := "military operation designated by Secretary or resulting in active duty calls", refs := [⟨UsLaw.Cfr.T29.«s825.126», "a/2", some 2⟩], quote := "Contingency operation means a military operation" },
-        { kind := .definition, who := "Continuing treatment by a health care provider", what := "period of incapacity exceeding three days with qualifying treatment", quote := "Continuing treatment by a health care provider" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.102», "2/i", some 2⟩, rules := [{ kind := .effect, who := "Continuing treatment by a health care provider", what := "requires treatment two or more times within 30 days", exc := ["extenuating circumstances exist"], refs := [⟨UsLaw.Cfr.T29.«s825.102», "2", some 1⟩], quote := "Treatment two or more times, within" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.102», "2/ii", some 3⟩, rules := [{ kind := .effect, who := "Continuing treatment by a health care provider", what := "requires treatment on at least one occasion resulting in regimen", refs := [⟨UsLaw.Cfr.T29.«s825.102», "2", some 1⟩], quote := "Treatment by a health care provider" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.102», "2/iii", some 4⟩, rules := [{ kind := .duty, who := "employee", what := "must have first in-person treatment visit within seven days of incapacity", when := "within seven days of first day", refs := [⟨UsLaw.Cfr.T29.«s825.102», "2/i", some 2⟩, ⟨UsLaw.Cfr.T29.«s825.102», "2/ii", some 3⟩], quote := "first in-person treatment visit must take" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.102», "2/iv", some 5⟩, rules := [{ kind := .power, who := "health care provider", what := "determine whether additional treatment visits or regimen are necessary", refs := [⟨UsLaw.Cfr.T29.«s825.102», "2", some 1⟩], quote := "Whether additional treatment visits or a" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.102», "2/v", some 6⟩, rules := [{ kind := .definition, who := "extenuating circumstances", what := "circumstances beyond employee's control preventing planned follow-up visit", refs := [⟨UsLaw.Cfr.T29.«s825.115», "a/5", some 5⟩, ⟨UsLaw.Cfr.T29.«s825.102», "2/i", some 2⟩], quote := "extenuating circumstances” in paragraph (i) means" },
-        { kind := .definition, who := "Continuing treatment by a health care provider", what := "any period of incapacity due to pregnancy or prenatal care", refs := [⟨UsLaw.Cfr.T29.«s825.120», "", none⟩], quote := "Any period of incapacity due to pregnancy" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.102», "3", some 7⟩, rules := [{ kind := .definition, who := "Continuing treatment by a health care provider", what := "period of incapacity or treatment due to chronic serious condition", quote := "Any period of incapacity or treatment for" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.102», "3/i", some 8⟩, rules := [{ kind := .effect, who := "chronic serious health condition", what := "requires periodic visits for treatment at least twice a year", refs := [⟨UsLaw.Cfr.T29.«s825.102», "3", some 7⟩], quote := "Requires periodic visits (defined as at" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.102», "3/ii", some 9⟩, rules := [{ kind := .effect, who := "chronic serious health condition", what := "continues over an extended period of time", refs := [⟨UsLaw.Cfr.T29.«s825.102», "3", some 7⟩], quote := "Continues over an extended period of" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.102», "3/iii", some 10⟩, rules := [{ kind := .effect, who := "chronic serious health condition", what := "may cause episodic rather than continuing periods of incapacity", refs := [⟨UsLaw.Cfr.T29.«s825.102», "3", some 7⟩], quote := "May cause episodic rather than a" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.102», "4", some 11⟩, rules := [{ kind := .definition, who := "Continuing treatment by a health care provider", what := "permanent or long-term incapacity under continuing health care supervision", quote := "Permanent or long-term conditions. A period" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.102», "5", some 12⟩, rules := [{ kind := .definition, who := "Continuing treatment by a health care provider", what := "period of absence to receive multiple treatments for specified conditions", quote := "Conditions requiring multiple treatments. Any period" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.102», "5/i", some 13⟩, rules := [{ kind := .effect, who := "Conditions requiring multiple treatments", what := "includes absence for restorative surgery after accident or injury", refs := [⟨UsLaw.Cfr.T29.«s825.102», "5", some 12⟩], quote := "Restorative surgery after an accident or" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.102», "5/ii", some 14⟩, rules := [{ kind := .effect, who := "Conditions requiring multiple treatments", what := "includes condition likely resulting in incapacity over three days untreated", refs := [⟨UsLaw.Cfr.T29.«s825.102», "5", some 12⟩], quote := "condition that would likely result in" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.102», "6", some 15⟩, rules := [{ kind := .right, who := "employee", what := "take FMLA leave for pregnancy or chronic condition without treatment", refs := [⟨UsLaw.Cfr.T29.«s825.102», "2/v", some 6⟩, ⟨UsLaw.Cfr.T29.«s825.102», "3", some 7⟩], quote := "qualify for FMLA leave even though" },
-        { kind := .definition, who := "Covered active duty or call to covered active duty status", what := "deployment of Regular or Reserve Armed Forces to foreign country", refs := [⟨UsLaw.Usc.T10.«s101», "a/13/B", some 26⟩, ⟨UsLaw.Cfr.T29.«s825.126», "a", some 0⟩], quote := "Covered active duty or call to" },
-        { kind := .definition, who := "Covered servicemember", what := "current member or covered veteran undergoing treatment for serious injury", quote := "Covered servicemember means: (1) A current" },
-        { kind := .definition, who := "Covered veteran", what := "veteran discharged non-dishonorably within five years before employee's leave", refs := [⟨UsLaw.Cfr.T29.«s825.127», "b/2", some 3⟩], quote := "Covered veteran means an individual who" },
-        { kind := .definition, who := "Eligible employee", what := "employee employed at least 12 months by employer", refs := [⟨UsLaw.Cfr.T29.«s825.102», "6/i", some 16⟩, ⟨UsLaw.Cfr.T29.«s825.102», "6/ii", some 17⟩], quote := "Eligible employee means: (1) An employee" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.102», "6/i", some 16⟩, rules := [{ kind := .duty, who := "employer", what := "count USERRA-covered service toward 12-month employment requirement", refs := [⟨UsLaw.Usc.T38.«s4301», "", none⟩, ⟨UsLaw.Cfr.T29.«s825.102», "6", some 15⟩], quote := "period of absence from work due" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.102», "6/ii", some 17⟩, rules := [{ kind := .effect, who := "Eligible employee", what := "count previous employment over seven years ago if rehire agreement", refs := [⟨UsLaw.Cfr.T29.«s825.102», "6", some 15⟩], quote := "written agreement, including a collective bargaining" },
-        { kind := .definition, who := "Eligible employee", what := "employee meeting 1,250 hours requirement and employed in US territory", refs := [⟨UsLaw.Cfr.T29.«s825.801», "b", some 1⟩], quote := "Who, on the date on which" },
-        { kind := .exemption, who := "Eligible employee", what := "excludes federal civil service, congressional employees, and worksites under 50", refs := [⟨UsLaw.Usc.T2.«s1301», "", none⟩], quote := "Excludes any Federal officer or employee" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.102», "7", some 18⟩, rules := [{ kind := .exemption, who := "Eligible employee", what := "excludes any employee employed outside United States or US territories", quote := "Excludes any employee employed in any" },
-        { kind := .definition, who := "Employ", what := "suffer or permit to work", quote := "Employ means to suffer or permit" },
-        { kind := .definition, who := "Employee", what := "individual employed by employer as defined under FLSA", refs := [⟨UsLaw.Usc.T29.«s203», "e", some 4⟩], quote := "Employee has the meaning given the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.102», "7/i", some 19⟩, rules := [{ kind := .effect, who := "Employee", what := "includes federal civilian employees except those excluded under Title 5", refs := [⟨UsLaw.Cfr.T29.«s825.102», "7/i/A", some 20⟩, ⟨UsLaw.Cfr.T29.«s825.102», "7/i/B", some 21⟩, ⟨UsLaw.Cfr.T29.«s825.102», "7/i/C", some 22⟩, ⟨UsLaw.Cfr.T29.«s825.102», "7/i/D", some 23⟩], quote := "Any individual employed by the Government" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.102», "7/i/A", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.102», "7/i/B", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.102», "7/i/C", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.102», "7/i/D", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.102», "7/ii", some 24⟩, rules := [{ kind := .effect, who := "Employee", what := "includes individuals employed by Postal Service or Postal Regulatory Commission", quote := "Any individual employed by the United" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.102», "7/iii", some 25⟩, rules := [{ kind := .effect, who := "Employee", what := "includes state and local public employees subject to civil service", refs := [⟨UsLaw.Cfr.T29.«s825.102», "7/iii/A", some 26⟩, ⟨UsLaw.Cfr.T29.«s825.102», "7/iii/B", some 27⟩], quote := "Any individual employed by a State," }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.102», "7/iii/A", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.102», "7/iii/B", some 27⟩, rules := [{ kind := .exemption, who := "Employee", what := "excludes elected officials, personal staff, policymaking appointees, and advisers", refs := [⟨UsLaw.Cfr.T29.«s825.102», "7/iii", some 25⟩], quote := "" },
-        { kind := .definition, who := "Employee employed in an instructional capacity", what := "teacher as defined in this section", refs := [⟨UsLaw.Cfr.T29.«s825.102», "7/v", some 29⟩], quote := "Employee employed in an instructional capacity. See" },
-        { kind := .definition, who := "Employer", what := "person in commerce employing 50 or more employees 20 workweeks", quote := "Employer means any person engaged in" },
-        { kind := .definition, who := "Employment benefits", what := "all benefits provided to employees including insurance, leave, and pensions", refs := [⟨UsLaw.Usc.T29.«s1002», "3", some 11⟩, ⟨UsLaw.Cfr.T29.«s825.209», "a", some 0⟩], quote := "Employment benefits means all benefits provided" },
-        { kind := .definition, who := "FLSA", what := "Fair Labor Standards Act", refs := [⟨UsLaw.Usc.T29.«s201», "", none⟩], quote := "FLSA means the Fair Labor Standards" },
-        { kind := .definition, who := "Group health plan", what := "employer plan to provide health care to employees or families", quote := "Group health plan means any plan" },
-        { kind := .definition, who := "Health care provider", what := "doctor of medicine, osteopathy, or other authorized practitioner", quote := "Health care provider means: (1) The" },
-        { kind := .prohibition, who := "employee", what := "object to second or third certification examination by non-Christian-Science provider", exc := ["otherwise provided by state law or agreement"], quote := "employee may not object to any" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.102», "7/iv", some 28⟩, rules := [{ kind := .effect, who := "Health care provider", what := "includes provider accepted by employer or plan benefits manager", refs := [⟨UsLaw.Cfr.T29.«s825.102», "7/iii/B", some 27⟩], quote := "Any health care provider from whom" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.102», "7/v", some 29⟩, rules := [{ kind := .effect, who := "Health care provider", what := "includes authorized foreign practitioner performing within scope of law", refs := [⟨UsLaw.Cfr.T29.«s825.102», "7/iii/B", some 27⟩], quote := "health care provider listed above who" },
-        { kind := .definition, who := "Incapable of self-care", what := "requiring active assistance or supervision in daily living activities", quote := "Incapable of self-care means that the" },
-        { kind := .definition, who := "Instructional employee", what := "teacher as defined in this section", refs := [⟨UsLaw.Cfr.T29.«s825.102», "7/v", some 29⟩], quote := "Instructional employee: See the definition of" },
-        { kind := .definition, who := "Intermittent leave", what := "leave taken in separate periods of time for single condition", quote := "Intermittent leave means leave taken in" },
-        { kind := .definition, who := "Invitational travel authorization (ITA) or Invitational travel order (ITO)", what := "orders issued by Armed Forces to join servicemember bedside", refs := [⟨UsLaw.Cfr.T29.«s825.310», "e", some 34⟩], quote := "Invitational travel authorization (ITA) or Invitational" },
-        { kind := .definition, who := "Key employee", what := "salaried eligible employee among highest paid 10 percent within 75 miles", refs := [⟨UsLaw.Cfr.T29.«s825.217», "", none⟩], quote := "Key employee means a salaried FMLA-eligible" },
-        { kind := .definition, who := "Mental disability", what := "physical or mental disability as defined in this section", refs := [⟨UsLaw.Cfr.T29.«s825.102», "7/v", some 29⟩], quote := "Mental disability: See the definition of" },
-        { kind := .definition, who := "Military caregiver leave", what := "leave taken to care for covered servicemember under FMLA", refs := [⟨UsLaw.Cfr.T29.«s825.127», "", none⟩], quote := "Military caregiver leave means leave taken" },
-        { kind := .definition, who := "Next of kin of a covered servicemember", what := "nearest blood relative other than spouse, parent, son, daughter", refs := [⟨UsLaw.Cfr.T29.«s825.127», "d/3", some 15⟩], quote := "Next of kin of a covered" },
-        { kind := .definition, who := "Outpatient status", what := "status of servicemember assigned to medical outpatient facility or unit", refs := [⟨UsLaw.Cfr.T29.«s825.127», "b/1", some 2⟩], quote := "Outpatient status means, with respect to" },
-        { kind := .definition, who := "Parent", what := "biological, adoptive, step, foster parent, or loco parentis; excludes in-law", quote := "Parent means a biological, adoptive, step" },
-        { kind := .definition, who := "Parent of a covered servicemember", what := "biological, adoptive, step, foster parent, or in loco parentis", refs := [⟨UsLaw.Cfr.T29.«s825.127», "d/2", some 14⟩], quote := "Parent of a covered servicemember means" },
-        { kind := .definition, who := "Person", what := "individual, entity, legal representative, or public agency", quote := "Person means an individual, partnership, association" },
-        { kind := .definition, who := "Physical or mental disability", what := "impairment substantially limiting one or more major life activities", refs := [⟨UsLaw.Usc.T42.«s12101», "", none⟩], quote := "Physical or mental disability means a" },
-        { kind := .definition, who := "Public agency", what := "federal, state, local government, or postal agency", quote := "Public agency means the government of" },
-        { kind := .definition, who := "Reduced leave schedule", what := "leave schedule reducing usual hours per workweek or workday", quote := "Reduced leave schedule means a leave" },
-        { kind := .definition, who := "Reserve components of the Armed Forces", what := "specified reserve branches and recalled retirees supporting contingency operations", refs := [⟨UsLaw.Cfr.T29.«s825.126», "a/2/i", some 3⟩], quote := "Reserve components of the Armed Forces" },
-        { kind := .definition, who := "Secretary", what := "Secretary of Labor or authorized representative", quote := "Secretary means the Secretary of Labor" },
-        { kind := .definition, who := "Serious health condition", what := "illness, injury, or impairment involving inpatient care or continuing treatment", refs := [⟨UsLaw.Cfr.T29.«s825.113», "", none⟩, ⟨UsLaw.Cfr.T29.«s825.114», "", none⟩, ⟨UsLaw.Cfr.T29.«s825.115», "", none⟩], quote := "Serious health condition means an illness" },
-        { kind := .definition, who := "Serious injury or illness", what := "qualifying active-duty or aggravated injury of servicemember or veteran", refs := [⟨UsLaw.Cfr.T29.«s825.127», "c", some 5⟩], quote := "Serious injury or illness means: (1)" },
-        { kind := .definition, who := "Son or daughter", what := "biological, adopted, foster, stepchild, ward, or child in loco parentis", quote := "Son or daughter means a biological" },
-        { kind := .definition, who := "Son or daughter of a covered servicemember", what := "child or person under in loco parentis of any age", refs := [⟨UsLaw.Cfr.T29.«s825.127», "d/1", some 13⟩], quote := "Son or daughter of a covered" },
-        { kind := .definition, who := "Son or daughter on covered active duty or call to covered active duty status", what := "child on covered active duty status of any age", refs := [⟨UsLaw.Cfr.T29.«s825.126», "a/5", some 7⟩], quote := "Son or daughter on covered active" },
-        { kind := .definition, who := "Spouse", what := "husband or wife recognized under state or applicable marriage law", quote := "Spouse, as defined in the statute" },
-        { kind := .definition, who := "State", what := "any State of the United States, DC, or territory", quote := "State means any State of the" },
-        { kind := .definition, who := "Teacher", what := "employee employed principally in instructional capacity by school or educational agency", quote := "Teacher (or employee employed in an" },
-        { kind := .definition, who := "TRICARE", what := "health care program serving active servicemembers, reservists, retirees, families", quote := "TRICARE is the health care program" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29] }
-
-noncomputable def c_s825_104 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s825.104»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s825.104», "a", some 0⟩, rules := [{ kind := .definition, who := "employer covered by FMLA", what := "person in commerce employing 50 or more employees", amt := "50 employees, 20 calendar workweeks", refs := [⟨UsLaw.Cfr.T29.«s825.600», "", none⟩], quote := "An employer covered by FMLA is" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.104», "b", some 1⟩, rules := [{ kind := .effect, who := "employers meeting 50-employee coverage test", what := "deemed engaged in commerce or industry affecting commerce", refs := [⟨UsLaw.Cfr.T29.«s825.102», "", none⟩], quote := "deemed to be engaged in commerce" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.104», "c", some 2⟩, rules := [{ kind := .effect, who := "corporation", what := "single employer rather than its separate establishments", quote := "a corporation is a single employer" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.104», "c/1", some 3⟩, rules := [{ kind := .effect, who := "corporation owning another corporation", what := "separate employer", exc := ["meets joint employment or integrated employer test"], refs := [⟨UsLaw.Cfr.T29.«s825.104», "c/2", some 4⟩, ⟨UsLaw.Cfr.T29.«s825.106», "", none⟩], quote := "it is a separate employer unless" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.104», "c/2", some 4⟩, rules := [{ kind := .effect, who := "separate entities", what := "deemed parts of a single employer under integrated employer test", refs := [⟨UsLaw.Cfr.T29.«s825.104», "c/2/i", some 5⟩, ⟨UsLaw.Cfr.T29.«s825.104», "c/2/ii", some 6⟩, ⟨UsLaw.Cfr.T29.«s825.104», "c/2/iii", some 7⟩, ⟨UsLaw.Cfr.T29.«s825.104», "c/2/iv", some 8⟩], quote := "deemed to be parts of a single" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.104», "c/2/i", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.104», "c/2/ii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.104», "c/2/iii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.104», "c/2/iv", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.104», "d", some 9⟩, rules := [{ kind := .penalty, who := "individuals acting in the interest of an employer", what := "individually liable for any violations of FMLA requirements", quote := "are individually liable for any violations" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408e», "a", some 0⟩, rules := [{ kind := .exemption, who := "plan", what := "acquire, sell, or lease qualifying employer securities or property", cond := ["adequate consideration", "no commission charged", "complies with section 407(a)"], refs := [⟨UsLaw.Cfr.T29.«s2550.408e», "a/1", some 1⟩, ⟨UsLaw.Cfr.T29.«s2550.408e», "a/2", some 2⟩, ⟨UsLaw.Cfr.T29.«s2550.408e», "a/3", some 3⟩], quote := "exempts from the prohibitions of section 406(a)" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408e», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408e», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408e», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408e», "b", some 4⟩, rules := [{ kind := .definition, who := "acquisition", what := "includes purchase, exchange, warrant exercise, conversion, default, contribution", exc := ["acquisition resulted from stock dividend or split"], quote := "an acquisition by a plan of qualifying" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408e», "c", some 5⟩, rules := [{ kind := .definition, who := "sale", what := "includes any disposition for value", quote := "a sale of qualifying employer real property" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408e», "d", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408e», "d/1", some 7⟩, rules := [{ kind := .definition, who := "adequate consideration", what := "price under section 407(e)(1) of the Act", scope := "marketable obligation", quote := "In the case of a marketable obligation" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408e», "d/2", some 8⟩, rules := [{ kind := .definition, who := "adequate consideration", what := "price under section 3(18) of the Act", scope := "all cases other than marketable obligations", quote := "In all other cases, a price not" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408e», "e", some 9⟩, rules := [{ kind := .definition, who := "commission", what := "includes fee or charge paid in connection with transaction", exc := ["charge incurred to evaluate desirability, like appraisal fee"], quote := "the term “commission” includes any fee" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
 
-noncomputable def c_s825_105 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s825.105»,
+noncomputable def c_s2550_408g_1 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2550.408g-1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s825.105», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.105», "a", some 0⟩, rules := [{ kind := .definition, who := "employ", what := "includes to suffer or permit to work", quote := "employ for purposes of FMLA is" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.105», "b", some 1⟩, rules := [{ kind := .effect, who := "employee on employer's payroll", what := "considered employed each working day of calendar week", scope := "United States, DC, territories or possessions", quote := "considered employed each working day of" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.105», "c", some 2⟩, rules := [{ kind := .effect, who := "employees on paid or unpaid leave", what := "counted if reasonable expectation employee will return", quote := "counted as long as the employer" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.105», "d", some 3⟩, rules := [{ kind := .effect, who := "employee starting after first day or ending before last", what := "not considered employed on each working day of week", quote := "not considered employed on each working" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.105», "e", some 4⟩, rules := [{ kind := .effect, who := "private employer", what := "covered if maintained 50 or more employees on payroll", cond := ["during 20 or more calendar workweeks"], amt := "50 employees, 20 workweeks", quote := "A private employer is covered if" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.105», "f", some 5⟩, rules := [{ kind := .effect, who := "covered private employer", what := "remains covered until failing 50 employees/20 workweeks threshold", amt := "50 employees, 20 workweeks", quote := "employer remains covered until it reaches" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-1», "a/1", some 1⟩, rules := [{ kind := .effect, who := "this section", what := "implements statutory exemption for investment advice to participants", scope := "paragraph (b)", refs := [⟨UsLaw.Usc.T29.«s1106», "", none⟩, ⟨UsLaw.Usc.T26.«s4975», "", none⟩, ⟨UsLaw.Usc.T29.«s1108», "b/14", some 127⟩, ⟨UsLaw.Usc.T29.«s1108», "g/1", some 209⟩, ⟨UsLaw.Usc.T26.«s4975», "d/17", some 60⟩, ⟨UsLaw.Usc.T26.«s4975», "f/8", some 164⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-1», "a/2", some 2⟩, rules := [{ kind := .other, who := "plan fiduciary or other party", what := "is not obligated to offer or make available investment advice", refs := [⟨UsLaw.Usc.T29.«s1108», "g/1", some 209⟩, ⟨UsLaw.Usc.T26.«s4975», "f/8", some 164⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-1», "a/3", some 3⟩, rules := [{ kind := .other, who := "prior guidance", what := "is not invalidated or affected by this regulation", refs := [⟨UsLaw.Usc.T29.«s1108», "g/1", some 209⟩, ⟨UsLaw.Usc.T26.«s4975», "f/8", some 164⟩, ⟨UsLaw.Usc.T29.«s1106», "", none⟩, ⟨UsLaw.Usc.T26.«s4975», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-1», "b", some 4⟩, rules := [{ kind := .definition, who := "eligible investment advice arrangement", what := "arrangement meeting requirements of paragraph (b)(3) or (b)(4)", refs := [⟨UsLaw.Usc.T29.«s1108», "g/1", some 209⟩, ⟨UsLaw.Usc.T26.«s4975», "f/8", some 164⟩, ⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/3/i/A", some 9⟩, ⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/3/ii", some 13⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/3/i/A", some 9⟩, rules := [{ kind := .duty, who := "fiduciary adviser", what := "base investment advice on generally accepted investment theories", refs := [⟨UsLaw.Cfr.T29.«s2550.408g-1», "b", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/3/i/B", some 10⟩, rules := [{ kind := .duty, who := "fiduciary adviser", what := "take into account investment management and other fees and expenses", refs := [⟨UsLaw.Cfr.T29.«s2550.408g-1», "b", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/3/i/C", some 11⟩, rules := [{ kind := .duty, who := "fiduciary adviser", what := "request relevant participant information and consider furnished information", refs := [⟨UsLaw.Cfr.T29.«s2550.408g-1», "b", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/3/i/D", some 12⟩, rules := [{ kind := .prohibition, who := "fiduciary adviser", what := "receive compensation that varies depending on selection of investment option", refs := [⟨UsLaw.Cfr.T29.«s2550.408g-1», "b", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/3/ii", some 13⟩, rules := [{ kind := .definition, who := "eligible investment advice arrangement", what := "arrangement where computer model generates all advice meeting specified requirements", refs := [⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/4/i", some 15⟩, ⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/4/ii", some 29⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/4/i", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/4/i/A", some 16⟩, rules := [{ kind := .duty, who := "computer model", what := "apply generally accepted investment theories accounting for historic risks", refs := [⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/3/ii", some 13⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/4/i/B", some 17⟩, rules := [{ kind := .duty, who := "computer model", what := "take into account investment management and other fees and expenses", refs := [⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/3/ii", some 13⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/4/i/C", some 18⟩, rules := [{ kind := .duty, who := "computer model", what := "appropriately weight factors used in estimating future returns", refs := [⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/3/ii", some 13⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/4/i/D", some 19⟩, rules := [{ kind := .duty, who := "computer model", what := "request and utilize furnished participant age, risk, and preference information", refs := [⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/3/ii", some 13⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/4/i/E", some 20⟩, rules := [{ kind := .duty, who := "computer model", what := "utilize appropriate objective criteria to provide asset allocation portfolios", refs := [⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/3/ii", some 13⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/4/i/F", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/4/i/F/1", some 22⟩, rules := [{ kind := .duty, who := "computer model", what := "avoid recommendations inappropriately favoring options of fiduciary adviser or affiliate", refs := [⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/3/ii", some 13⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/4/i/F/2", some 23⟩, rules := [{ kind := .duty, who := "computer model", what := "avoid recommendations inappropriately favoring options generating greater income for adviser", refs := [⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/3/ii", some 13⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/4/i/G/1", some 25⟩, rules := [{ kind := .duty, who := "computer model", what := "take into account all available designated investment options", exc := ["i/G/2"], refs := [⟨UsLaw.Cfr.T29.«s2550.408g-1», "c/1", some 91⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/4/i/G/2", some 26⟩, rules := [{ kind := .exemption, who := "computer model", what := "need not recommend excluded annuity options or participant-excluded options", refs := [⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/4/i/G/1", some 25⟩, ⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/4/i/G/2/i", some 27⟩, ⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/4/i/G/2/ii", some 28⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/4/i/G/2/i", some 27⟩, rules := [{ kind := .permission, who := "computer model", what := "omit annuity option recommendations if contemporaneous general description is furnished", refs := [⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/4/i/G/2", some 26⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/4/i/G/2/ii", some 28⟩, rules := [{ kind := .permission, who := "computer model", what := "omit recommendations for investment options participant requests to exclude", refs := [⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/4/i/G/2", some 26⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/4/ii", some 29⟩, rules := [{ kind := .duty, who := "fiduciary adviser", what := "obtain written certification from eligible investment expert prior to utilization", refs := [⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/4/iv/A", some 32⟩, ⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/4/iv/B", some 33⟩, ⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/4/iv/C", some 39⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/4/iv/A", some 32⟩, rules := [{ kind := .duty, who := "eligible investment expert", what := "make certification in writing", refs := [⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/4/ii", some 29⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/4/iv/B", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/4/iv/B/1", some 34⟩, rules := [{ kind := .duty, who := "eligible investment expert", what := "identify methodologies applied to determine model compliance", refs := [⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/4/ii", some 29⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/4/iv/B/2", some 35⟩, rules := [{ kind := .duty, who := "eligible investment expert", what := "explain how methodologies demonstrated model compliance", refs := [⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/4/ii", some 29⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/4/iv/B/3", some 36⟩, rules := [{ kind := .duty, who := "eligible investment expert", what := "describe any limitations imposed on selection or application of methodologies", refs := [⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/4/ii", some 29⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/4/iv/B/4", some 37⟩, rules := [{ kind := .duty, who := "eligible investment expert", what := "represent methodologies were applied by qualified persons", refs := [⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/4/ii", some 29⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/4/iv/B/5", some 38⟩, rules := [{ kind := .duty, who := "eligible investment expert", what := "certify that computer model meets requirements of paragraph (b)(4)(i)", refs := [⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/4/ii", some 29⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/4/iv/C", some 39⟩, rules := [{ kind := .duty, who := "fiduciary adviser", what := "obtain annual independent audit and written report within 60 days", amt := "60 days", refs := [⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/6/i/B/1", some 49⟩, ⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/6/i/B/2", some 50⟩, ⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/6/i/B/3", some 51⟩, ⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/6/i/B/4", some 52⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/6/i/B/1", some 49⟩, rules := [{ kind := .duty, who := "independent auditor", what := "identify the fiduciary adviser in audit report", refs := [⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/4/iv/C", some 39⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/6/i/B/2", some 50⟩, rules := [{ kind := .duty, who := "independent auditor", what := "indicate type of advice arrangement in audit report", refs := [⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/4/iv/C", some 39⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/6/i/B/3", some 51⟩, rules := [{ kind := .duty, who := "independent auditor", what := "indicate model certification date and expert if model is used", refs := [⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/4/iv/C", some 39⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/6/i/B/4", some 52⟩, rules := [{ kind := .duty, who := "independent auditor", what := "set forth findings regarding compliance and fulfill reporting duties", refs := [⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/4/iv/C", some 39⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/7/i/D", some 67⟩, rules := [{ kind := .duty, who := "fiduciary adviser", what := "notify participants of material affiliation in security or property", refs := [⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/6/i/B/4", some 52⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/7/i/E", some 68⟩, rules := [{ kind := .duty, who := "fiduciary adviser", what := "notify participants how participant information will be used or disclosed", refs := [⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/6/i/B/4", some 52⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/7/i/F", some 69⟩, rules := [{ kind := .duty, who := "fiduciary adviser", what := "notify participants of types of services provided", refs := [⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/6/i/B/4", some 52⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/7/i/G", some 70⟩, rules := [{ kind := .duty, who := "fiduciary adviser", what := "notify participants that adviser acts as plan fiduciary", refs := [⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/6/i/B/4", some 52⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/7/i/H", some 71⟩, rules := [{ kind := .duty, who := "fiduciary adviser", what := "notify participants they may arrange for advice by unaffiliated adviser", refs := [⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/6/i/B/4", some 52⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/8/i", some 82⟩, rules := [{ kind := .duty, who := "fiduciary adviser", what := "provide notice of intent to comply with statutory exemption", refs := [⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/7/i/H", some 71⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/8/ii", some 83⟩, rules := [{ kind := .duty, who := "fiduciary adviser", what := "provide notice that arrangement will be audited annually", refs := [⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/7/i/H", some 71⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/8/iii", some 84⟩, rules := [{ kind := .duty, who := "fiduciary adviser", what := "provide notice that auditor will furnish findings within 60 days", amt := "60 days", refs := [⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/7/i/H", some 71⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/9/iv", some 89⟩, rules := [{ kind := .duty, who := "fiduciary adviser", what := "ensure terms of sale or holding are at least arm's length", refs := [⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/8/iii", some 84⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-1», "c", some 90⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-1», "c/1", some 91⟩, rules := [{ kind := .definition, who := "designated investment option", what := "investment option designated by plan for participant account direction", refs := [⟨UsLaw.Cfr.T29.«s2550.404a-5», "h", some 77⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-1», "c/3", some 101⟩, rules := [{ kind := .definition, who := "registered representative", what := "person described in 15 USC 78c(a)(18) or 80b-2(a)(17) substituting entity", refs := [⟨UsLaw.Usc.T15.«s78c», "a/18", some 112⟩, ⟨UsLaw.Usc.T15.«s80b–2», "a/17", some 17⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-1», "c/4", some 102⟩, rules := [{ kind := .definition, who := "Individual Retirement Account", what := "IRA described in Code sections 408, 220, 223, or 530", refs := [⟨UsLaw.Usc.T26.«s408», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s408», "b", some 7⟩, ⟨UsLaw.Usc.T26.«s220», "d", some 64⟩, ⟨UsLaw.Usc.T26.«s223», "d", some 87⟩, ⟨UsLaw.Usc.T26.«s530», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-1», "c/5", some 111⟩, rules := [{ kind := .definition, who := "affiliate", what := "person with 5 percent voting interest, control, or specified officer", amt := "5 percent", refs := [⟨UsLaw.Cfr.T29.«s2550.408g-1», "c/8", some 126⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-1», "c/7", some 125⟩, rules := [{ kind := .definition, who := "material contractual relationship", what := "relationship where inter-party payments exceed 10 percent of gross revenue", amt := "10 percent", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-1», "c/8", some 126⟩, rules := [{ kind := .definition, who := "Control", what := "power to exercise controlling influence over management or policies", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-1», "d", some 127⟩, rules := [{ kind := .duty, who := "fiduciary adviser", what := "maintain compliance records for not less than 6 years", amt := "6 years", refs := [⟨UsLaw.Usc.T29.«s1106», "", none⟩], quote := "" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 25, some 26, some 27, some 28, some 29, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 49, some 50, some 51, some 52, some 67, some 68, some 69, some 70, some 71, some 82, some 83, some 84, some 89, some 90, some 91, some 101, some 102, some 111, some 125, some 126, some 127] }
 
-noncomputable def c_s825_106 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s825.106»,
+noncomputable def c_s2550_408g_2 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2550.408g-2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s825.106», "a", some 0⟩, rules := [{ kind := .effect, who := "businesses exercising control over employee's working conditions", what := "may be joint employers under FMLA", refs := [⟨UsLaw.Cfr.T29.«s825.106», "a/1", some 1⟩, ⟨UsLaw.Cfr.T29.«s825.106», "a/2", some 2⟩, ⟨UsLaw.Cfr.T29.«s825.106», "a/3", some 3⟩], quote := "businesses may be joint employers under" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.106», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.106», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.106», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.106», "b/1", some 5⟩, rules := [{ kind := .procedure, who := "Department or court", what := "determine joint employment based on entire relationship in totality", quote := "entire relationship is to be viewed" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.106», "b/2", some 6⟩, rules := [{ kind := .effect, who := "PEO", what := "joint employer only if having right to hire/fire/direct or benefiting", quote := "PEO does not enter into a" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.106», "c", some 7⟩, rules := [{ kind := .duty, who := "primary employer", what := "give required notices, provide FMLA leave, maintain health benefits", quote := "only the primary employer is responsible" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.106», "d", some 8⟩, rules := [{ kind := .duty, who := "joint employers", what := "count jointly employed employees for coverage and eligibility", refs := [⟨UsLaw.Cfr.T29.«s825.111», "a/3", some 3⟩], quote := "must be counted by both employers" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.106», "e", some 9⟩, rules := [{ kind := .duty, who := "secondary employer", what := "accept returning employee, comply with prohibited acts provisions", refs := [⟨UsLaw.Cfr.T29.«s825.220», "a", some 0⟩], quote := "secondary employer is responsible for accepting" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9] }
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-2», "a", some 0⟩, rules := [{ kind := .purpose, who := "Secretary of Labor", what := "prescribe rules where one fiduciary adviser elects fiduciary treatment", quote := "sets forth requirements that must" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-2», "b/1", some 2⟩, rules := [{ kind := .effect, who := "person identified in election", what := "sole fiduciary adviser treated as fiduciary for arrangement", cond := ["election meets requirements in paragraph (b)(2)"], refs := [⟨UsLaw.Cfr.T29.«s2550.408g-2», "b/2", some 3⟩], quote := "shall be the sole fiduciary adviser" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-2», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-2», "b/2/i", some 4⟩, rules := [{ kind := .duty, who := "person making election", what := "identify investment advice arrangement and person offering it", scope := "writing", refs := [⟨UsLaw.Cfr.T29.«s2550.408g-2», "b/2", some 3⟩], quote := "Identifies the investment advice arrangement" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-2», "b/2/ii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-2», "b/2/ii/A", some 6⟩, rules := [{ kind := .duty, who := "person making election", what := "identify person described in 29 CFR 2550.408g-1(c)(2)(i)(A)-(E)", scope := "writing", refs := [⟨UsLaw.Cfr.T29.«s2550.408g-2», "b/2", some 3⟩, ⟨UsLaw.Cfr.T29.«s2550.408g-1», "c/2/i/A", some 94⟩], quote := "Is described in any of" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-2», "b/2/ii/B", some 7⟩, rules := [{ kind := .duty, who := "person making election", what := "identify person developing or marketing model or program", scope := "writing", refs := [⟨UsLaw.Cfr.T29.«s2550.408g-2», "b/2", some 3⟩, ⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/4", some 14⟩], quote := "Develops the computer model, or" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-2», "b/2/ii/C", some 8⟩, rules := [{ kind := .duty, who := "person making election", what := "identify person acknowledging election to be only fiduciary", scope := "writing", refs := [⟨UsLaw.Cfr.T29.«s2550.408g-2», "b/2", some 3⟩], quote := "Acknowledges that it elects to" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-2», "b/2/iii", some 9⟩, rules := [{ kind := .duty, who := "person identified in paragraph (b)(2)(ii)", what := "sign the written election", scope := "writing", refs := [⟨UsLaw.Cfr.T29.«s2550.408g-2», "b/2/ii", some 5⟩], quote := "Is signed by the person" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-2», "b/2/iv", some 10⟩, rules := [{ kind := .duty, who := "person making election", what := "furnish writing to person who authorized arrangement", scope := "writing", refs := [⟨UsLaw.Cfr.T29.«s2550.408g-1», "b/5", some 41⟩], quote := "Is furnished to the person" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.408g-2», "b/2/v", some 11⟩, rules := [{ kind := .duty, who := "person making election", what := "maintain writing in accordance with 29 CFR 2550.408g-1(d)", scope := "writing", refs := [⟨UsLaw.Cfr.T29.«s2550.408g-1», "d", some 127⟩], quote := "Is maintained in accordance with" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
-noncomputable def c_s825_107 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s825.107»,
+noncomputable def c_s2550_412_1 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2550.412-1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s825.107», "a", some 0⟩, rules := [{ kind := .procedure, who := "Department or court", what := "consider Title VII and VEVRAA factors to determine successor", refs := [⟨UsLaw.Cfr.T29.«s825.107», "a/1", some 1⟩, ⟨UsLaw.Cfr.T29.«s825.107», "a/2", some 2⟩, ⟨UsLaw.Cfr.T29.«s825.107», "a/3", some 3⟩, ⟨UsLaw.Cfr.T29.«s825.107», "a/4", some 4⟩, ⟨UsLaw.Cfr.T29.«s825.107», "a/5", some 5⟩, ⟨UsLaw.Cfr.T29.«s825.107», "a/6", some 6⟩, ⟨UsLaw.Cfr.T29.«s825.107», "a/7", some 7⟩, ⟨UsLaw.Cfr.T29.«s825.107», "a/8", some 8⟩], quote := "factors to be considered include" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.107», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.107», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.107», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.107», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.107», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.107», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.107», "a/7", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.107», "a/8", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.107», "b", some 9⟩, rules := [{ kind := .procedure, who := "Department or court", what := "determine successor in interest from entire circumstances in totality", quote := "entire circumstances are to be viewed" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.107», "c", some 10⟩, rules := [{ kind := .effect, who := "employees of successor in interest", what := "entitled to same rights as continuous employment by single employer", quote := "employees' entitlements are the same as" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.412-1», "a", some 0⟩, rules := [{ kind := .effect, who := "plan official", what := "deemed in compliance with ERISA bonding requirements", when := "pending issuance of permanent regulations", quote := "shall be deemed to be in" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.412-1», "b", some 1⟩, rules := [{ kind := .effect, who := "Secretary of Labor", what := "construe bond reference to WPPDA as referring to Act", cond := ["surety company so agrees"], quote := "will be construed by the Secretary" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.412-1», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.412-1», "c/1", some 3⟩, rules := [{ kind := .effect, who := "reference to WPPDA section 13", what := "deemed to refer to section 412 of Act", quote := "deemed to refer to section 412" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.412-1», "c/2", some 4⟩, rules := [{ kind := .effect, who := "phrases in Act", what := "substituted by operation of law for nonidentical WPPDA phrases", quote := "substituted by operation of law" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.412-1», "c/3", some 5⟩, rules := [{ kind := .effect, who := "phrases identical in Act and WPPDA", what := "meaning given by Act governs over WPPDA meaning", quote := "meaning given such phrases by the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2550.412-1», "d", some 6⟩, rules := [{ kind := .effect, who := "requirements of paragraphs (a) through (c)", what := "remain in effect pending permanent regulations by Secretary", refs := [⟨UsLaw.Cfr.T29.«s2550.412-1», "a", some 0⟩, ⟨UsLaw.Cfr.T29.«s2550.412-1», "b", some 1⟩, ⟨UsLaw.Cfr.T29.«s2550.412-1», "c", some 2⟩], quote := "shall remain in effect pending the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s825_108 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s825.108»,
+noncomputable def c_s2560_502_1 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2560.502-1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s825.108», "a", some 0⟩, rules := [{ kind := .definition, who := "employer under FMLA", what := "includes any public agency", quote := "An employer under FMLA includes" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.108», "b", some 1⟩, rules := [{ kind := .procedure, who := "Department or court", what := "determine public agency by taxing authority or elected leadership", quote := "determined by whether the agency has" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.108», "c/1", some 3⟩, rules := [{ kind := .effect, who := "State or political subdivision of a State", what := "constitutes a single public agency and single employer", quote := "constitutes a single public agency and" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.108», "c/2", some 4⟩, rules := [{ kind := .other, who := "public", what := "obtain Census of Governments publications from designated offices", quote := "Copies of Volume I, Government Organization" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.108», "d", some 5⟩, rules := [{ kind := .effect, who := "public agencies", what := "covered by FMLA regardless of number of employees", quote := "covered by the FMLA regardless of" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5] }
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502-1», "a", some 0⟩, rules := [{ kind := .procedure, who := "participants, beneficiaries, and fiduciaries", what := "file written enforcement request containing sufficient identifying information", refs := [⟨UsLaw.Usc.T29.«s1132», "a/5", some 7⟩], quote := "shall be in writing and shall" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502-1», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary of Labor", what := "commence enforcement proceedings upon request under section 502(a)(5)", cond := ["violation affects or protects claims to benefits"], refs := [⟨UsLaw.Cfr.T29.«s2560.502-1», "a", some 0⟩, ⟨UsLaw.Usc.T29.«s1132», "a/5", some 7⟩], quote := "retains discretion to determine whether any" }] }],
+    worded := [some 0, some 1] }
 
-noncomputable def c_s825_109 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s825.109»,
+noncomputable def c_s2560_502c_2 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2560.502c-2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s825.109», "a", some 0⟩, rules := [{ kind := .effect, who := "most U.S. government employees", what := "covered under Title II of FMLA administered by OPM", quote := "covered under Title II of the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.109», "b", some 1⟩, rules := [{ kind := .effect, who := "listed Federal Executive Branch employees", what := "within jurisdiction of these regulations", refs := [⟨UsLaw.Cfr.T29.«s825.109», "b/1", some 2⟩, ⟨UsLaw.Cfr.T29.«s825.109», "b/2", some 3⟩, ⟨UsLaw.Cfr.T29.«s825.109», "b/3", some 4⟩, ⟨UsLaw.Cfr.T29.«s825.109», "b/4", some 5⟩], quote := "Federal Executive Branch employees within the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.109», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.109», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.109», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.109», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.109», "c", some 6⟩, rules := [{ kind := .effect, who := "employees of other Federal executive agencies", what := "covered by these regulations unless covered by Title II", quote := "covered by these regulations if they" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.109», "d", some 7⟩, rules := [{ kind := .effect, who := "employees of U.S. judicial branch", what := "covered by these regulations only if unit has competitive service", quote := "covered by these regulations only if" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.109», "e", some 8⟩, rules := [{ kind := .effect, who := "U.S. Government", what := "constitutes single employer for determining employee eligibility", amt := "50 employees", quote := "U.S. Government constitutes a single" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-2», "a/1", some 1⟩, rules := [{ kind := .penalty, who := "plan administrator", what := "liable for civil penalties for failure to file annual report", refs := [⟨UsLaw.Usc.T29.«s1021», "b/1", some 4⟩, ⟨UsLaw.Usc.T29.«s1132», "c/2", some 24⟩], quote := "shall be liable for civil penalties" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-2», "a/2", some 2⟩, rules := [{ kind := .definition, who := "failure or refusal to file annual report", what := "failure to file section 103 info at prescribed time", refs := [⟨UsLaw.Usc.T29.«s1021», "b/1", some 4⟩, ⟨UsLaw.Usc.T29.«s1023», "", none⟩], quote := "failure or refusal to file the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-2», "b/1", some 4⟩, rules := [{ kind := .penalty, who := "Department of Labor", what := "determine penalty amount not exceeding $1,000 per day", amt := "max $1000 per day", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-2», "b/2", some 5⟩], quote := "shall not exceed $1,000 a" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-2», "b/2", some 5⟩, rules := [{ kind := .exemption, who := "plan administrator", what := "no penalty assessed from notice date until determination notice date", cond := ["administrator files statement of reasonable cause"], refs := [⟨UsLaw.Cfr.T29.«s2560.502c-2», "c", some 7⟩, ⟨UsLaw.Cfr.T29.«s2560.502c-2», "e", some 9⟩, ⟨UsLaw.Cfr.T29.«s2560.502c-2», "g", some 11⟩], quote := "penalty shall not be assessed for" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-2», "b/3", some 6⟩, rules := [{ kind := .effect, who := "date administrator failed to file", what := "due date of annual report without regard to extension", refs := [⟨UsLaw.Usc.T29.«s1024», "a/4", some 8⟩], quote := "shall be the date on which" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-2», "c", some 7⟩, rules := [{ kind := .duty, who := "Department of Labor", what := "provide written notice of intent to assess penalty", when := "prior to assessment of penalty", quote := "Department shall provide to the administrator" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-2», "d", some 8⟩, rules := [{ kind := .power, who := "Department of Labor", what := "determine penalty in notice shall not be assessed", cond := ["administrator shows compliance or mitigating circumstances"], refs := [⟨UsLaw.Cfr.T29.«s2560.502c-2», "c", some 7⟩], quote := "Department may determine that all or" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-2», "e", some 9⟩, rules := [{ kind := .duty, who := "plan administrator", what := "file written statement under perjury within 30 days", when := "within 30 days from date of service", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-2», "d", some 8⟩, ⟨UsLaw.Cfr.T29.«s2560.502c-2», "i/1", some 16⟩], quote := "shall have thirty (30) days" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-2», "f", some 10⟩, rules := [{ kind := .effect, who := "failure to file statement of reasonable cause", what := "deemed waiver of contest, admission, notice becomes final order", when := "45 days from date of service", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-2», "e", some 9⟩, ⟨UsLaw.Cfr.T29.«s2570.61», "g", some 6⟩], quote := "deemed to constitute a waiver of" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-2», "g/1", some 12⟩, rules := [{ kind := .duty, who := "Department of Labor", what := "notify administrator in writing of determination on penalty", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-2», "c", some 7⟩, ⟨UsLaw.Cfr.T29.«s2570.61», "m", some 12⟩], quote := "shall notify the administrator, in writing" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-2», "g/2", some 13⟩, rules := [{ kind := .effect, who := "notice of determination", what := "becomes final order 45 days after service", exc := ["administrator requests hearing under paragraph (h)"], when := "45 days from date of service", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-2», "g/1", some 12⟩, ⟨UsLaw.Cfr.T29.«s2560.502c-2», "h", some 14⟩, ⟨UsLaw.Cfr.T29.«s2570.61», "g", some 6⟩], quote := "shall become a final order, within" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-2», "h", some 14⟩, rules := [{ kind := .right, who := "plan administrator", what := "prevent notice becoming final order by filing hearing request", when := "within 30 days from date of service", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-2», "g/1", some 12⟩, ⟨UsLaw.Cfr.T29.«s2570.62», "", none⟩], quote := "will not become a final order" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-2», "i/1", some 16⟩, rules := [{ kind := .procedure, who := "Department of Labor", what := "serve notice under (c) or (g) by delivery, leaving, or mail", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-2», "c", some 7⟩, ⟨UsLaw.Cfr.T29.«s2560.502c-2», "g/1", some 12⟩, ⟨UsLaw.Cfr.T29.«s2560.502c-2», "i/1/i", some 17⟩], quote := "Service of a notice for purposes" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-2», "i/1/i", some 17⟩, rules := [{ kind := .procedure, who := "Department of Labor", what := "deliver, leave, or mail copy to administrator or representative", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-2», "i/1", some 16⟩], quote := "By delivering a copy to the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-2», "i/1/ii", some 18⟩, rules := [{ kind := .procedure, who := "Department of Labor", what := "serve by mail; add 5 days for certified mail", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-2», "c", some 7⟩, ⟨UsLaw.Cfr.T29.«s2560.502c-2», "g/1", some 12⟩], quote := "If service is accomplished by certified" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-2», "i/3/i", some 22⟩, rules := [{ kind := .effect, who := "statement of reasonable cause", what := "considered filed upon mailing if USPS certified or Express Mail", quote := "Upon mailing, if accomplished using United" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-2», "i/3/ii", some 23⟩, rules := [{ kind := .effect, who := "statement of reasonable cause", what := "considered filed upon receipt by designated private delivery service", refs := [⟨UsLaw.Usc.T26.«s7502», "f", some 23⟩], quote := "Upon receipt by the delivery service" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-2», "i/3/iii", some 24⟩, rules := [{ kind := .effect, who := "statement of reasonable cause", what := "considered filed upon transmittal if method specified in notice", quote := "Upon transmittal, if transmitted in a" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-2», "i/3/iv", some 25⟩, rules := [{ kind := .effect, who := "statement of reasonable cause", what := "considered filed upon receipt by Department; multiple administrators jointly liable", refs := [⟨UsLaw.Cfr.T29.«s2570.61», "g", some 6⟩], quote := "In the case of any other" }] }],
+    worded := [some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 16, some 17, some 18, some 22, some 23, some 24, some 25] }
 
-noncomputable def c_s825_110 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s825.110»,
+noncomputable def c_s2560_502c_4 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2560.502c-4»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s825.110», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.110», "a/1", some 1⟩, rules := [{ kind := .definition, who := "eligible employee", what := "employee employed by employer for at least 12 months", refs := [⟨UsLaw.Cfr.T29.«s825.110», "a/2", some 2⟩, ⟨UsLaw.Cfr.T29.«s825.110», "a/3", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.110», "a/2", some 2⟩, rules := [{ kind := .definition, who := "eligible employee", what := "employee working 1,250 hours in prior 12 months", refs := [⟨UsLaw.Cfr.T29.«s825.110», "a/1", some 1⟩, ⟨UsLaw.Cfr.T29.«s825.110», "a/3", some 3⟩, ⟨UsLaw.Cfr.T29.«s825.801», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.110», "a/3", some 3⟩, rules := [{ kind := .definition, who := "eligible employee", what := "employee at worksite with 50 employees within 75 miles", refs := [⟨UsLaw.Cfr.T29.«s825.110», "a/1", some 1⟩, ⟨UsLaw.Cfr.T29.«s825.110», "a/2", some 2⟩, ⟨UsLaw.Cfr.T29.«s825.105», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.110», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.110», "b/1", some 5⟩, rules := [{ kind := .effect, who := "prior employment", what := "periods before break of 7+ years need not count", exc := ["b/2"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.110», "b/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.110», "b/2/i", some 7⟩, rules := [{ kind := .effect, who := "prior employment", what := "periods before 7+ year break count if USERRA-related", refs := [⟨UsLaw.Usc.T38.«s4301», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.110», "b/2/ii", some 8⟩, rules := [{ kind := .effect, who := "prior employment", what := "periods before 7+ year break count if rehire agreement", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.110», "b/3", some 9⟩, rules := [{ kind := .effect, who := "week of employment", what := "week on payroll for any part counts as week", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.110», "b/4", some 10⟩, rules := [{ kind := .permission, who := "employer", what := "may consider employment prior to continuous break over 7 years", cond := ["employer recognizes prior employment uniformly for all employees"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.110», "c/1", some 12⟩, rules := [{ kind := .procedure, who := "employer", what := "determine 1,250 hours of service using FLSA principles", exc := ["c/2", "/us/cfr/t29/s825.801"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.110», "c/2", some 13⟩, rules := [{ kind := .effect, who := "employee", what := "credit hours that would have been performed during USERRA service", refs := [⟨UsLaw.Cfr.T29.«s825.801», "c", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.110», "c/3", some 14⟩, rules := [{ kind := .duty, who := "employer", what := "prove employee did not work requisite hours if inaccurate records", refs := [⟨UsLaw.Cfr.T29.«s825.801», "d", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.110», "d", some 15⟩, rules := [{ kind := .procedure, who := "employer", what := "determine hours and 12-month requirements when leave starts", refs := [⟨UsLaw.Cfr.T29.«s825.300», "b", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.110», "e", some 16⟩, rules := [{ kind := .procedure, who := "employer", what := "determine 50-employee threshold when employee gives notice of leave", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16] }
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-4», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-4», "a/1/i", some 2⟩, rules := [{ kind := .penalty, who := "administrator", what := "liable for civil penalties assessed under ERISA 502(c)(4)", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-4», "a/1", some 1⟩], quote := "administrator (within the meaning of section" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-4», "a/1/ii", some 3⟩, rules := [{ kind := .penalty, who := "administrator", what := "liable for civil penalties assessed under ERISA 502(c)(4)", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-4», "a/1", some 1⟩], quote := "Actuarial, financial or funding information in" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-4», "a/1/iii", some 4⟩, rules := [{ kind := .penalty, who := "administrator", what := "liable for civil penalties assessed under ERISA 502(c)(4)", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-4», "a/1", some 1⟩], quote := "Notice of potential withdrawal liability in" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-4», "a/1/iv", some 5⟩, rules := [{ kind := .penalty, who := "administrator", what := "liable for civil penalties assessed under ERISA 502(c)(4)", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-4», "a/1", some 1⟩], quote := "Notice of rights and obligations under" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-4», "a/2", some 6⟩, rules := [{ kind := .definition, who := "failure or refusal to furnish items", what := "failing to furnish required items at times and manners prescribed", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-4», "a/1", some 1⟩], quote := "failure or refusal to furnish the items" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-4», "b/1", some 8⟩, rules := [{ kind := .power, who := "Department of Labor", what := "determine penalty amount considering degree or willfulness of failure", amt := "max $1000/day", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-4», "a", some 0⟩], quote := "amount assessed under section 502(c)(4) of" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-4», "b/2", some 9⟩, rules := [{ kind := .effect, who := "failure or refusal to furnish item", what := "treated as separate violation for each entitled person", quote := "treated as a separate violation under" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-4», "c", some 10⟩, rules := [{ kind := .duty, who := "Department", what := "provide written notice of intent to assess penalty", when := "prior to assessment", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-4», "b/1", some 8⟩], quote := "Department shall provide to the administrator" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-4», "d", some 11⟩, rules := [{ kind := .power, who := "Department", what := "determine not to assess all or part of penalty", cond := ["showing of compliance or mitigating circumstances"], refs := [⟨UsLaw.Cfr.T29.«s2560.502c-4», "c", some 10⟩], quote := "Department may determine that all or" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-4», "e", some 12⟩, rules := [{ kind := .right, who := "administrator", what := "file statement of reasonable cause for reduction or nonassessment", when := "within 30 days of service", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-4», "d", some 11⟩, ⟨UsLaw.Cfr.T29.«s2560.502c-4», "i/1", some 19⟩], quote := "administrator shall have thirty (30) days" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-4», "f", some 13⟩, rules := [{ kind := .effect, who := "failure to file statement", what := "waives right to contest facts and penalty becomes final", when := "45 days from service of notice", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-4», "e", some 12⟩, ⟨UsLaw.Cfr.T29.«s2570.131», "g", some 6⟩], quote := "deemed to constitute a waiver of" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-4», "g/1", some 15⟩, rules := [{ kind := .duty, who := "Department", what := "notify administrator in writing of determination on reasonable cause", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-4», "e", some 12⟩, ⟨UsLaw.Cfr.T29.«s2560.502c-4», "c", some 10⟩, ⟨UsLaw.Cfr.T29.«s2570.131», "m", some 12⟩], quote := "notify the administrator, in writing, of" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-4», "g/2", some 16⟩, rules := [{ kind := .effect, who := "notice of determination", what := "becomes final order unless hearing requested", when := "45 days from service of notice", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-4», "g/1", some 15⟩, ⟨UsLaw.Cfr.T29.«s2560.502c-4», "h", some 17⟩, ⟨UsLaw.Cfr.T29.«s2570.131», "g", some 6⟩], quote := "shall become a final order, within" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-4», "h", some 17⟩, rules := [{ kind := .procedure, who := "administrator", what := "prevent notice becoming final order by filing hearing request", when := "within 30 days from service", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-4», "g/1", some 15⟩, ⟨UsLaw.Cfr.T29.«s2570.131», "g", some 6⟩], quote := "files a request for a hearing" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-4», "i/1", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-4», "i/1/i", some 20⟩, rules := [{ kind := .procedure, who := "Department", what := "serve notice by delivering copy to administrator or representative", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-4», "c", some 10⟩, ⟨UsLaw.Cfr.T29.«s2560.502c-4», "g/1", some 15⟩], quote := "By delivering a copy to the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-4», "i/1/ii", some 21⟩, rules := [{ kind := .procedure, who := "Department", what := "serve notice, compute service date, and extend filing time", amt := "5 days added for certified mail", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-4», "c", some 10⟩, ⟨UsLaw.Cfr.T29.«s2560.502c-4», "g/1", some 15⟩], quote := "By leaving a copy at the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-4», "i/3/i", some 25⟩, rules := [{ kind := .procedure, who := "administrator", what := "consider statement filed upon mailing if USPS certified/express mail", quote := "Upon mailing, if accomplished using United" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-4», "i/3/ii", some 26⟩, rules := [{ kind := .procedure, who := "administrator", what := "consider statement filed upon receipt by designated delivery service", refs := [⟨UsLaw.Usc.T26.«s7502», "f", some 23⟩], quote := "Upon receipt by the delivery service" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-4», "i/3/iii", some 27⟩, rules := [{ kind := .procedure, who := "administrator", what := "consider statement filed upon transmittal specified in notice", quote := "Upon transmittal, if transmitted in a" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-4», "i/3/iv", some 28⟩, rules := [{ kind := .procedure, who := "administrator", what := "consider statement filed upon receipt by Department, establish liabilities", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-4», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T29.«s2570.131», "g", some 6⟩], quote := "upon receipt by the Department at" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-4», "k/2/v", some 39⟩, rules := [{ kind := .effect, who := "procedural rules", what := "construe cross references to section 2560.502c-7 as 2560.502c-4", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-4», "g/1", some 15⟩, ⟨UsLaw.Cfr.T29.«s2560.502c-4», "h", some 17⟩, ⟨UsLaw.Cfr.T29.«s2570.134», "", none⟩], quote := "Reference to §§ 2560.502c-7(g) and 2560.502c-7(h)" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17, some 19, some 20, some 21, some 25, some 26, some 27, some 28, some 39] }
 
-noncomputable def c_s825_111 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s825.111»,
+noncomputable def c_s2560_502c_5 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2560.502c-5»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s825.111», "a", some 0⟩, rules := [{ kind := .definition, who := "worksite", what := "single location, group of contiguous locations, or reporting site", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.111», "a/1", some 1⟩, rules := [{ kind := .effect, who := "separate buildings", what := "constitute single worksite if in reasonable proximity, same purpose", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.111», "a/2", some 2⟩, rules := [{ kind := .definition, who := "worksite", what := "home base, assigned site, or reporting site", scope := "employees with no fixed worksite", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.111», "a/3", some 3⟩, rules := [{ kind := .definition, who := "worksite", what := "primary employer site unless physically worked one year at secondary", scope := "jointly employed employees", refs := [⟨UsLaw.Cfr.T29.«s825.106», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.111», "b", some 4⟩, rules := [{ kind := .procedure, who := "employer", what := "measure 75 miles by shortest surface transportation route", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.111», "c", some 5⟩, rules := [{ kind := .procedure, who := "employer", what := "determine employee count based on number maintained on payroll", refs := [⟨UsLaw.Cfr.T29.«s825.105», "c", some 2⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-5», "a/1", some 1⟩, rules := [{ kind := .penalty, who := "MEWA administrator", what := "liable for civil penalties for failure to file report", refs := [⟨UsLaw.Cfr.T29.«s2520.101-2», "", none⟩], quote := "administrator of a multiple employer welfare" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-5», "a/2", some 2⟩, rules := [{ kind := .definition, who := "failure or refusal to file report", what := "failure to file report information at required time/manner", refs := [⟨UsLaw.Cfr.T29.«s2520.101-2», "", none⟩], quote := "failure or refusal to file the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-5», "b/1", some 4⟩, rules := [{ kind := .power, who := "Department of Labor", what := "determine penalty amount taking into account degree or willfulness", amt := "max $1000/day", refs := [⟨UsLaw.Cfr.T29.«s2520.101-2», "", none⟩], quote := "amount assessed under section 502(c)(5)" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-5», "b/2", some 5⟩, rules := [{ kind := .effect, who := "penalty", what := "not assessed from service of notice until after determination", cond := ["administrator files statement of reasonable cause"], refs := [⟨UsLaw.Cfr.T29.«s2560.502c-5», "c", some 7⟩, ⟨UsLaw.Cfr.T29.«s2560.502c-5», "e", some 9⟩, ⟨UsLaw.Cfr.T29.«s2560.502c-5», "g/1", some 12⟩], quote := "penalty shall not be assessed for" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-5», "b/3", some 6⟩, rules := [{ kind := .effect, who := "failure date", what := "due date without extension; rejection without refiling constitutes failure", amt := "45 days", refs := [⟨UsLaw.Cfr.T29.«s2520.101-2», "", none⟩], quote := "date on which the administrator failed" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-5», "c", some 7⟩, rules := [{ kind := .duty, who := "Department", what := "provide written notice of intent to assess penalty", when := "prior to assessment", quote := "Department shall provide to the administrator" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-5», "d", some 8⟩, rules := [{ kind := .power, who := "Department", what := "determine not to assess all or part of penalty", cond := ["showing of compliance or mitigating circumstances"], refs := [⟨UsLaw.Cfr.T29.«s2560.502c-5», "c", some 7⟩], quote := "Department may determine that all or" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-5», "e", some 9⟩, rules := [{ kind := .right, who := "administrator", what := "file statement of reasonable cause for reduction or nonassessment", when := "within 30 days from service", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-5», "d", some 8⟩, ⟨UsLaw.Cfr.T29.«s2560.502c-5», "i/1", some 16⟩], quote := "administrator shall have thirty (30) days" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-5», "f", some 10⟩, rules := [{ kind := .effect, who := "failure to file statement", what := "waives right to contest facts and penalty becomes final", when := "45 days from service of notice", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-5», "e", some 9⟩, ⟨UsLaw.Cfr.T29.«s2570.91», "g", some 6⟩], quote := "deemed to constitute a waiver of" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-5», "g/1", some 12⟩, rules := [{ kind := .duty, who := "Department", what := "notify administrator in writing of determination on reasonable cause", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-5», "e", some 9⟩, ⟨UsLaw.Cfr.T29.«s2560.502c-5», "c", some 7⟩, ⟨UsLaw.Cfr.T29.«s2570.91», "m", some 12⟩], quote := "notify the administrator, in writing, of" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-5», "g/2", some 13⟩, rules := [{ kind := .effect, who := "notice of determination", what := "becomes final order unless hearing requested", when := "45 days from service of notice", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-5», "g/1", some 12⟩, ⟨UsLaw.Cfr.T29.«s2560.502c-5», "h", some 14⟩, ⟨UsLaw.Cfr.T29.«s2570.91», "g", some 6⟩], quote := "shall become a final order, within" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-5», "h", some 14⟩, rules := [{ kind := .procedure, who := "administrator", what := "prevent notice becoming final order by filing hearing request", when := "within 30 days from service", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-5», "g/1", some 12⟩, ⟨UsLaw.Cfr.T29.«s2570.90», "", none⟩, ⟨UsLaw.Cfr.T29.«s2570.92», "", none⟩], quote := "files a request for a hearing" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-5», "i/1", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-5», "i/1/i", some 17⟩, rules := [{ kind := .procedure, who := "Department", what := "serve notice by delivering copy to administrator or representative", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-5», "c", some 7⟩, ⟨UsLaw.Cfr.T29.«s2560.502c-5», "g/1", some 12⟩], quote := "By delivering a copy to the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-5», "i/1/ii", some 18⟩, rules := [{ kind := .procedure, who := "Department", what := "serve notice, compute service date, and extend filing time", amt := "5 days added for certified mail", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-5», "c", some 7⟩, ⟨UsLaw.Cfr.T29.«s2560.502c-5», "g/1", some 12⟩], quote := "By leaving a copy at the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-5», "i/3/i", some 22⟩, rules := [{ kind := .procedure, who := "administrator", what := "consider statement filed upon mailing if USPS certified/Express Mail", quote := "Upon mailing, if accomplished using United" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-5», "i/3/ii", some 23⟩, rules := [{ kind := .procedure, who := "administrator", what := "consider statement filed upon receipt by designated delivery service", refs := [⟨UsLaw.Usc.T26.«s7502», "f", some 23⟩], quote := "Upon receipt by the delivery service" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-5», "i/3/iii", some 24⟩, rules := [{ kind := .procedure, who := "administrator", what := "consider statement filed upon transmittal specified in notice", quote := "Upon transmittal, if transmitted in a" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-5», "i/3/iv", some 25⟩, rules := [{ kind := .procedure, who := "administrator", what := "consider statement filed upon receipt by Department, establish liabilities", refs := [⟨UsLaw.Cfr.T29.«s2570.91», "g", some 6⟩, ⟨UsLaw.Cfr.T29.«s2570.90», "", none⟩], quote := "upon receipt by the Department at" }] }],
+    worded := [some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 16, some 17, some 18, some 22, some 23, some 24, some 25] }
 
-noncomputable def c_s825_112 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s825.112»,
+noncomputable def c_s2560_502c_6 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2560.502c-6»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s825.112», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.112», "a/1", some 1⟩, rules := [{ kind := .duty, who := "covered employer", what := "grant leave for birth and newborn child care", refs := [⟨UsLaw.Cfr.T29.«s825.120», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.112», "a/2", some 2⟩, rules := [{ kind := .duty, who := "covered employer", what := "grant leave for child adoption or foster care placement", refs := [⟨UsLaw.Cfr.T29.«s825.121», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.112», "a/3", some 3⟩, rules := [{ kind := .duty, who := "covered employer", what := "grant leave to care for family serious health condition", refs := [⟨UsLaw.Cfr.T29.«s825.113», "", none⟩, ⟨UsLaw.Cfr.T29.«s825.122», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.112», "a/4", some 4⟩, rules := [{ kind := .duty, who := "covered employer", what := "grant leave for employee serious health condition", refs := [⟨UsLaw.Cfr.T29.«s825.113», "", none⟩, ⟨UsLaw.Cfr.T29.«s825.123», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.112», "a/5", some 5⟩, rules := [{ kind := .duty, who := "covered employer", what := "grant leave for qualifying exigency from military covered active duty", refs := [⟨UsLaw.Cfr.T29.«s825.122», "", none⟩, ⟨UsLaw.Cfr.T29.«s825.126», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.112», "a/6", some 6⟩, rules := [{ kind := .duty, who := "covered employer", what := "grant leave to care for covered servicemember injury/illness", refs := [⟨UsLaw.Cfr.T29.«s825.122», "", none⟩, ⟨UsLaw.Cfr.T29.«s825.127», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.112», "b", some 7⟩, rules := [{ kind := .right, who := "employee", what := "take leave equally regardless of male or female sex", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.112», "c", some 8⟩, rules := [{ kind := .right, who := "eligible employee", what := "immediately entitled to leave upon recall or re-employment", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-6», "a/1", some 1⟩, rules := [{ kind := .penalty, who := "administrator of an employee benefit plan", what := "liable for civil penalties assessed under section 502(c)(6)", cond := ["failure or refusal to furnish requested documents"], refs := [⟨UsLaw.Cfr.T29.«s2560.502c-6», "a/2", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-6», "a/2", some 2⟩, rules := [{ kind := .definition, who := "failure or refusal to furnish documents", what := "failure or refusal to furnish requested documents timely and properly", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-6», "a/1", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-6», "b/1", some 4⟩, rules := [{ kind := .power, who := "Department of Labor", what := "determine penalty amount considering degree and willfulness", amt := "up to $100 per day or $1,000 per request", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-6», "b/2", some 5⟩, rules := [{ kind := .effect, who := "date of failure or refusal", what := "not earlier than 30th day after service of request", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-6», "b/1", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-6», "c", some 6⟩, rules := [{ kind := .duty, who := "Department of Labor", what := "provide written notice of intent to assess a penalty", when := "prior to assessment of penalty", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-6», "e", some 8⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-6», "d", some 7⟩, rules := [{ kind := .power, who := "Department of Labor", what := "determine not to assess all or part of penalty", cond := ["administrator complied or showed mitigating circumstances"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-6», "e", some 8⟩, rules := [{ kind := .right, who := "administrator", what := "file written statement of reasonable cause under penalties of perjury", when := "within 30 days of service of notice", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-6», "c", some 6⟩, ⟨UsLaw.Cfr.T29.«s2560.502c-6», "d", some 7⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-6», "f", some 9⟩, rules := [{ kind := .effect, who := "failure to file statement of reasonable cause", what := "waives right to contest facts and notice becomes final order", when := "45 days from service of notice", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-6», "e", some 8⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-6», "g/1", some 11⟩, rules := [{ kind := .duty, who := "Department of Labor", what := "notify administrator in writing of determination regarding penalty", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-6», "c", some 6⟩, ⟨UsLaw.Cfr.T29.«s2560.502c-6», "e", some 8⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-6», "g/2", some 12⟩, rules := [{ kind := .effect, who := "notice of determination to assess penalty", what := "becomes final order 45 days from service of notice", exc := ["administrator timely requests administrative hearing"], refs := [⟨UsLaw.Cfr.T29.«s2560.502c-6», "h", some 13⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-6», "h", some 13⟩, rules := [{ kind := .right, who := "administrator", what := "request hearing under 29 CFR 2570.110-121 and file answer", when := "within 30 days of service of notice", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-6», "g/1", some 11⟩, ⟨UsLaw.Cfr.T29.«s2560.502c-6», "g/2", some 12⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-6», "i/1", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-6», "i/1/i", some 16⟩, rules := [{ kind := .procedure, who := "Department of Labor", what := "serve notice by personal delivery, office/residence delivery, or mailing", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-6», "c", some 6⟩, ⟨UsLaw.Cfr.T29.«s2560.502c-6», "g/1", some 11⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-6», "i/1/ii", some 17⟩, rules := [{ kind := .procedure, who := "Department of Labor", what := "compute service completion and add 5 days for certified mail", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-6», "i/3/i", some 21⟩, rules := [{ kind := .procedure, who := "administrator", what := "consider statement filed upon mailing via certified or Express Mail", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-6», "e", some 8⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-6», "i/3/ii", some 22⟩, rules := [{ kind := .procedure, who := "administrator", what := "consider statement filed upon receipt by designated delivery service", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-6», "e", some 8⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-6», "i/3/iii", some 23⟩, rules := [{ kind := .procedure, who := "administrator", what := "consider statement filed upon transmittal via specified method", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-6», "e", some 8⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-6», "i/3/iv", some 24⟩, rules := [{ kind := .procedure, who := "administrator", what := "consider statement filed upon receipt by Department of Labor", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-6», "e", some 8⟩], quote := "" },
+        { kind := .effect, who := "multiple administrators", what := "jointly and severally liable for failure to furnish documents", quote := "all such persons shall be jointly and severally liable" },
+        { kind := .penalty, who := "assessed administrator", what := "personally liable for payment of penalty under final order", quote := "personally liable for the payment of such penalty" },
+        { kind := .other, who := "person", what := "consult 29 CFR 2570.110 through 2570.121 for hearing procedures", quote := "See §§ 2570.110 through 2570.121 of this chapter" }] }],
+    worded := [some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 15, some 16, some 17, some 21, some 22, some 23, some 24] }
 
-noncomputable def c_s825_113 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s825.113»,
+noncomputable def c_s2560_502c_7 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2560.502c-7»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s825.113», "a", some 0⟩, rules := [{ kind := .definition, who := "serious health condition", what := "condition involving inpatient care or continuing treatment", refs := [⟨UsLaw.Cfr.T29.«s825.114», "", none⟩, ⟨UsLaw.Cfr.T29.«s825.115», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.113», "b", some 1⟩, rules := [{ kind := .definition, who := "incapacity", what := "inability to work, attend school, or daily activities", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.113», "c", some 2⟩, rules := [{ kind := .definition, who := "treatment", what := "evaluations and examinations determining if serious condition exists", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.113», "d", some 3⟩, rules := [{ kind := .effect, who := "cosmetic treatments", what := "not serious health condition unless inpatient care or complications", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-7», "a/1", some 1⟩, rules := [{ kind := .penalty, who := "administrator of an individual account plan", what := "liable for civil penalties under section 502(c)(7)", cond := ["failure to provide blackout or diversification notice"], refs := [⟨UsLaw.Cfr.T29.«s2560.502c-7», "a/2", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-7», "a/2", some 2⟩, rules := [{ kind := .definition, who := "failure or refusal to provide notice", what := "failure or refusal to provide required notice timely and properly", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-7», "a/1", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-7», "b/1", some 4⟩, rules := [{ kind := .power, who := "Department of Labor", what := "determine penalty amount for each violation considering willfulness", amt := "up to $100 per day", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-7», "b/2", some 5⟩, rules := [{ kind := .effect, who := "failure or refusal to provide notice", what := "treated as separate violation for each single participant or beneficiary", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-7», "b/1", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-7», "c", some 6⟩, rules := [{ kind := .duty, who := "Department of Labor", what := "provide written notice of intent to assess penalty", when := "prior to assessment of penalty", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-7», "e", some 8⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-7», "d", some 7⟩, rules := [{ kind := .power, who := "Department of Labor", what := "determine not to assess all or part of penalty", cond := ["administrator complied or showed mitigating circumstances"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-7», "e", some 8⟩, rules := [{ kind := .right, who := "administrator", what := "file written statement of reasonable cause under penalties of perjury", when := "within 30 days of service of notice", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-7», "c", some 6⟩, ⟨UsLaw.Cfr.T29.«s2560.502c-7», "d", some 7⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-7», "f", some 9⟩, rules := [{ kind := .effect, who := "failure to file statement of reasonable cause", what := "waives right to contest facts and notice becomes final order", when := "45 days from service of notice", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-7», "e", some 8⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-7», "g/1", some 11⟩, rules := [{ kind := .duty, who := "Department of Labor", what := "notify administrator in writing of determination regarding penalty", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-7», "c", some 6⟩, ⟨UsLaw.Cfr.T29.«s2560.502c-7», "e", some 8⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-7», "g/2", some 12⟩, rules := [{ kind := .effect, who := "notice of determination to assess penalty", what := "becomes final order 45 days from service of notice", exc := ["administrator timely requests administrative hearing"], refs := [⟨UsLaw.Cfr.T29.«s2560.502c-7», "h", some 13⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-7», "h", some 13⟩, rules := [{ kind := .right, who := "administrator", what := "request hearing under 29 CFR 2570.130-141 and file answer", when := "within 30 days of service of notice", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-7», "g/1", some 11⟩, ⟨UsLaw.Cfr.T29.«s2560.502c-7», "g/2", some 12⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-7», "i/1", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-7», "i/1/i", some 16⟩, rules := [{ kind := .procedure, who := "Department of Labor", what := "serve notice by personal delivery, office/residence delivery, or mailing", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-7», "c", some 6⟩, ⟨UsLaw.Cfr.T29.«s2560.502c-7», "g/1", some 11⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-7», "i/1/ii", some 17⟩, rules := [{ kind := .procedure, who := "Department of Labor", what := "compute service completion and add 5 days for certified mail", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-7», "i/3/i", some 21⟩, rules := [{ kind := .procedure, who := "administrator", what := "consider statement filed upon mailing via certified or Express Mail", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-7», "e", some 8⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-7», "i/3/ii", some 22⟩, rules := [{ kind := .procedure, who := "administrator", what := "consider statement filed upon receipt by designated delivery service", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-7», "e", some 8⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-7», "i/3/iii", some 23⟩, rules := [{ kind := .procedure, who := "administrator", what := "consider statement filed upon transmittal via specified method", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-7», "e", some 8⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-7», "i/3/iv", some 24⟩, rules := [{ kind := .procedure, who := "administrator", what := "consider statement filed upon receipt by Department of Labor", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-7», "e", some 8⟩], quote := "" },
+        { kind := .effect, who := "multiple administrators", what := "jointly and severally liable for failure to provide notice", quote := "all such persons shall be jointly and severally liable" },
+        { kind := .penalty, who := "assessed administrator", what := "personally liable for payment of penalty under final order", quote := "personally liable for the payment of such penalty" },
+        { kind := .other, who := "person", what := "consult 29 CFR 2570.130 through 2570.141 for hearing procedures", quote := "See §§ 2570.130 through 2570.141 of this chapter" }] }],
+    worded := [some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 15, some 16, some 17, some 21, some 22, some 23, some 24] }
 
-noncomputable def c_s825_114 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s825.114»,
+noncomputable def c_s2560_502c_8 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2560.502c-8»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s825.114», "", none⟩, rules := [{ kind := .definition, who := "inpatient care", what := "overnight stay in hospital, hospice, or residential facility", refs := [⟨UsLaw.Cfr.T29.«s825.113», "b", some 1⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-8», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-8», "a/1/i", some 2⟩, rules := [{ kind := .penalty, who := "plan sponsor", what := "liable for civil penalties for violation of funding plan adoption requirement", refs := [⟨UsLaw.Usc.T29.«s1085», "", none⟩, ⟨UsLaw.Usc.T29.«s1132», "c/8", some 30⟩], quote := "the plan sponsor (within the meaning" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-8», "a/1/ii", some 3⟩, rules := [{ kind := .penalty, who := "plan sponsor", what := "liable for civil penalties for failure to meet applicable benchmarks", refs := [⟨UsLaw.Usc.T29.«s1085», "", none⟩, ⟨UsLaw.Usc.T29.«s1132», "c/8", some 30⟩], quote := "In the case of a plan" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-8», "a/2", some 4⟩, rules := [{ kind := .definition, who := "violations or failures", what := "failure or refusal to adopt plan or meet benchmarks under section 305", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-8», "a/1", some 1⟩, ⟨UsLaw.Usc.T29.«s1085», "", none⟩], quote := "violations or failures referred to in" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-8», "b", some 5⟩, rules := [{ kind := .penalty, who := "plan sponsor", what := "assessed amount determined considering degree/willfulness, max $1,100/day adjusted for inflation", amt := "max $1,100 per day", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-8», "a", some 0⟩, ⟨UsLaw.Usc.T29.«s1132», "c/8", some 30⟩], quote := "The amount assessed under section 502(c)(8)" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-8», "c", some 6⟩, rules := [{ kind := .duty, who := "Department", what := "provide written notice of intent to assess penalty to plan sponsor", refs := [⟨UsLaw.Usc.T29.«s1132», "c/8", some 30⟩], quote := "the Department shall provide to the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-8», "d", some 7⟩, rules := [{ kind := .power, who := "Department", what := "determine all or part of penalty shall not be assessed", refs := [⟨UsLaw.Usc.T29.«s1085», "", none⟩], quote := "The Department may determine that all" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-8», "e", some 8⟩, rules := [{ kind := .procedure, who := "plan sponsor", what := "file written statement of reasonable cause under penalties of perjury", when := "within 30 days of service", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-8», "d", some 7⟩, ⟨UsLaw.Cfr.T29.«s2560.502c-8», "i/1", some 15⟩], quote := "the plan sponsor shall have thirty" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-8», "f", some 9⟩, rules := [{ kind := .effect, who := "notice of intent", what := "constitutes final order of Secretary, deemed waiver and admission", cond := ["failure to file timely reasonable cause statement"], when := "45 days from service date", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-8», "e", some 8⟩, ⟨UsLaw.Cfr.T29.«s2570.161», "g", some 6⟩], quote := "Failure to file a statement of" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-8», "g/1", some 11⟩, rules := [{ kind := .duty, who := "Department", what := "notify plan sponsor in writing of determination on reasonable cause statement", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-8», "c", some 6⟩, ⟨UsLaw.Cfr.T29.«s2570.161», "m", some 12⟩], quote := "The Department, following a review of" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-8», "g/2", some 12⟩, rules := [{ kind := .effect, who := "notice of determination", what := "becomes final order 45 days from service date", exc := ["hearing requested under paragraph (h)"], refs := [⟨UsLaw.Cfr.T29.«s2560.502c-8», "g/1", some 11⟩, ⟨UsLaw.Cfr.T29.«s2560.502c-8», "h", some 13⟩, ⟨UsLaw.Cfr.T29.«s2570.161», "g", some 6⟩], quote := "a notice issued pursuant to paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-8», "h", some 13⟩, rules := [{ kind := .right, who := "plan sponsor", what := "prevent final order by filing hearing request and answer", when := "within 30 days of service", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-8», "g", some 10⟩, ⟨UsLaw.Cfr.T29.«s2570.160», "", none⟩, ⟨UsLaw.Cfr.T29.«s2570.162», "", none⟩], quote := "A notice issued pursuant to paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-8», "i/1", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-8», "i/1/i", some 16⟩, rules := [{ kind := .procedure, who := "Department", what := "serve notice by delivery, leaving at office/business/residence, or mailing", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-8», "c", some 6⟩, ⟨UsLaw.Cfr.T29.«s2560.502c-8», "g", some 10⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-8», "i/1/ii", some 17⟩, rules := [{ kind := .effect, who := "service and filing deadlines", what := "service complete on mailing if certified, receipt if regular; five days added", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-8», "c", some 6⟩, ⟨UsLaw.Cfr.T29.«s2560.502c-8», "g", some 10⟩], quote := "If service is accomplished by certified" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-8», "i/3/i", some 21⟩, rules := [{ kind := .effect, who := "statement of reasonable cause", what := "considered filed upon mailing if certified or express mail", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-8», "e", some 8⟩], quote := "Upon mailing, if accomplished using United" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-8», "i/3/ii", some 22⟩, rules := [{ kind := .effect, who := "statement of reasonable cause", what := "considered filed upon receipt by designated private delivery service", refs := [⟨UsLaw.Usc.T26.«s7502», "f", some 23⟩], quote := "Upon receipt by the delivery service" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-8», "i/3/iii", some 23⟩, rules := [{ kind := .effect, who := "statement of reasonable cause", what := "considered filed upon transmittal if specified in notice of intent", quote := "Upon transmittal, if transmitted in a" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502c-8», "i/3/iv", some 24⟩, rules := [{ kind := .effect, who := "statement of reasonable cause", what := "considered filed upon receipt by Department; sponsors jointly, severally, personally liable", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-8», "a", some 0⟩, ⟨UsLaw.Cfr.T29.«s2570.161», "g", some 6⟩], quote := "In the case of any other" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 15, some 16, some 17, some 21, some 22, some 23, some 24] }
+
+noncomputable def c_s2560_502i_1 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2560.502i-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502i-1», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of Labor", what := "assess civil penalty on party in interest engaging in prohibited transaction", amt := "5 percent or 100 percent", refs := [⟨UsLaw.Usc.T26.«s4975», "e/1", some 101⟩, ⟨UsLaw.Usc.T29.«s1132», "i", some 82⟩], quote := "permits the Secretary of Labor to" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502i-1», "b", some 1⟩, rules := [{ kind := .definition, who := "amount involved", what := "determined applying principles set out at 26 CFR 53.4941(e)-1(b)", refs := [⟨UsLaw.Cfr.T26.«s53.4941(e)-1», "b", some 8⟩, ⟨UsLaw.Usc.T26.«s4975», "f/4", some 146⟩], quote := "Accordingly, the Department of Labor will" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502i-1», "c", some 2⟩, rules := [{ kind := .definition, who := "correction", what := "determined applying principles set out in 26 CFR 53.4941(e)-1(c)", refs := [⟨UsLaw.Cfr.T26.«s53.4941(e)-1», "c", some 18⟩, ⟨UsLaw.Usc.T26.«s4975», "f/5", some 149⟩], quote := "Accordingly, the Department of Labor will" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502i-1», "d/1", some 4⟩, rules := [{ kind := .definition, who := "correction period", what := "period beginning on transaction date and ending 90 days after final order", refs := [⟨UsLaw.Usc.T29.«s1132», "i", some 82⟩], quote := "the “correction period” begins on the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502i-1», "d/2", some 5⟩, rules := [{ kind := .effect, who := "correction period", what := "ends 90 days after final order entry in judicial action", cond := ["party seeks judicial review within 90 days"], refs := [⟨UsLaw.Usc.T29.«s1132», "i", some 82⟩], quote := "When a party in interest seeks" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502i-1», "d/3", some 6⟩, rules := [{ kind := .other, who := "Department", what := "examples illustrating operation of paragraph (d)", refs := [⟨UsLaw.Cfr.T29.«s2560.502i-1», "d/1", some 4⟩, ⟨UsLaw.Cfr.T29.«s2560.502i-1», "d/2", some 5⟩, ⟨UsLaw.Cfr.T29.«s2570.5», "", none⟩, ⟨UsLaw.Cfr.T29.«s2570.10», "a", some 0⟩, ⟨UsLaw.Cfr.T29.«s2570.12», "b", some 1⟩], quote := "The following examples illustrate the operation" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502i-1», "e/1", some 8⟩, rules := [{ kind := .effect, who := "civil penalty", what := "computed applying applicable percentage to aggregate amount involved; continuing transactions separate", refs := [⟨UsLaw.Cfr.T29.«s2560.502i-1», "a", some 0⟩], quote := "the civil penalty under section 502(i)" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502i-1», "e/2", some 9⟩, rules := [{ kind := .other, who := "Department", what := "examples illustrating computation of section 502(i) penalty", refs := [⟨UsLaw.Cfr.T29.«s2560.502i-1», "e/1", some 8⟩, ⟨UsLaw.Cfr.T26.«s53.4941(e)-1», "b", some 8⟩], quote := "The following examples illustrate the computation" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.502i-1», "f", some 10⟩, rules := [{ kind := .other, who := "Department", what := "cross-reference to procedural rules in 29 CFR 2570.1-2570.12", refs := [⟨UsLaw.Cfr.T29.«s2570.1», "", none⟩], quote := "See §§ 2570.1-2570.12 of this chapter" }] }],
+    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 8, some 9, some 10] }
+
+noncomputable def c_s2560_503_1 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2560.503-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "a", some 0⟩, rules := [{ kind := .purpose, who := "employee benefit plan procedures", what := "sets forth minimum requirements for benefit claims", quote := "sets forth minimum requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "b", some 1⟩, rules := [{ kind := .duty, who := "employee benefit plan", what := "establish and maintain reasonable claims procedures", quote := "shall establish and maintain reasonable" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "b/1", some 2⟩, rules := [{ kind := .effect, who := "claims procedures", what := "deemed reasonable only if complying with specified paragraphs", exc := ["deemed to comply pursuant to (b)(6)"], refs := [⟨UsLaw.Cfr.T29.«s2560.503-1», "b/6", some 7⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "c", some 13⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "d", some 29⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "e", some 30⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "f", some 31⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "g", some 45⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "h", some 65⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "h/3/i", some 73⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "j", some 99⟩], quote := "will be deemed to be reasonable" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "b/2", some 3⟩, rules := [{ kind := .effect, who := "claims procedures", what := "deemed reasonable only if description included in summary plan description", refs := [⟨UsLaw.Cfr.T29.«s2520.102-3», "", none⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "m/6", some 141⟩], quote := "included as part of a summary" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "b/3", some 4⟩, rules := [{ kind := .effect, who := "claims procedures", what := "deemed reasonable only if not unduly inhibiting initiation or processing", quote := "do not contain any provision" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "b/4", some 5⟩, rules := [{ kind := .effect, who := "claims procedures", what := "deemed reasonable only if not precluding authorized claimant representative", refs := [⟨UsLaw.Cfr.T29.«s2560.503-1», "m/1/i", some 130⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "m/7", some 142⟩], quote := "do not preclude an authorized representative" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "b/5", some 6⟩, rules := [{ kind := .effect, who := "claims procedures", what := "deemed reasonable only if containing safeguards ensuring consistent lawful determinations", refs := [⟨UsLaw.Cfr.T29.«s2560.503-1», "m/8/iii", some 146⟩], quote := "contain administrative processes and safeguards" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "b/6", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "b/6/i", some 8⟩, rules := [{ kind := .effect, who := "plan", what := "deemed to comply with paragraphs (c) through (j)", cond := ["collective bargaining agreement incorporates filing and grievance procedures"], refs := [⟨UsLaw.Cfr.T29.«s2560.503-1», "b/6/i/A", some 9⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "b/6/i/B", some 10⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "c", some 13⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "d", some 29⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "e", some 30⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "f", some 31⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "g", some 45⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "h", some 65⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "h/3/i", some 73⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "j", some 99⟩], quote := "will be deemed to comply with" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "b/6/i/A", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "b/6/i/B", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "b/6/ii", some 11⟩, rules := [{ kind := .effect, who := "plan", what := "deemed to comply with paragraphs (h), (i), and (j) only", cond := ["collective bargaining agreement incorporates grievance procedure without initial filing"], refs := [⟨UsLaw.Cfr.T29.«s2560.503-1», "c", some 13⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "d", some 29⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "e", some 30⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "f", some 31⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "g", some 45⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "h", some 65⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "h/3/i", some 73⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "j", some 99⟩], quote := "will be deemed to comply with" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "b/7", some 12⟩, rules := [{ kind := .duty, who := "plan providing disability benefits", what := "ensure claims and appeals are adjudicated independently and impartially", quote := "must ensure that all claims" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "c", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "c/1/i", some 15⟩, rules := [{ kind := .duty, who := "group health plan", what := "notify claimant of pre-service filing failure and proper procedures", when := "within 5 days or 24 hours", refs := [⟨UsLaw.Cfr.T29.«s2560.503-1», "c/1/ii", some 16⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "m/2", some 135⟩], quote := "claimant or representative shall be notified" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "c/1/ii", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "c/1/ii/A", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "c/1/ii/B", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "c/2", some 19⟩, rules := [{ kind := .effect, who := "group health plan claims procedures", what := "deemed reasonable only if requiring at most two appeals", quote := "do not contain any provision" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "c/3", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "c/3/i", some 21⟩, rules := [{ kind := .duty, who := "plan offering voluntary appeal levels", what := "waive right to assert failure to exhaust administrative remedies", refs := [⟨UsLaw.Cfr.T29.«s2560.503-1», "c/2", some 19⟩], quote := "plan waives any right to assert" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "c/3/ii", some 22⟩, rules := [{ kind := .duty, who := "plan offering voluntary appeal levels", what := "agree that limitations defenses are tolled during voluntary appeal", quote := "plan agrees that any statute of" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "c/3/iii", some 23⟩, rules := [{ kind := .effect, who := "voluntary level of appeal procedures", what := "permit submission only after exhausting mandatory appeals", refs := [⟨UsLaw.Cfr.T29.«s2560.503-1», "c/2", some 19⟩], quote := "may elect to submit a benefit" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "c/3/iv", some 24⟩, rules := [{ kind := .duty, who := "plan offering voluntary appeal levels", what := "provide claimant upon request sufficient information regarding appeal", quote := "plan provides to any claimant" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "c/3/v", some 25⟩, rules := [{ kind := .prohibition, who := "plan offering voluntary appeal levels", what := "impose fees or costs on claimant for voluntary appeal", quote := "No fees or costs are imposed" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "c/4", some 26⟩, rules := [{ kind := .prohibition, who := "group health plan", what := "provide for mandatory arbitration of adverse benefit determinations", exc := ["arbitration is one of two appeals and judicial challenge preserved"], refs := [⟨UsLaw.Cfr.T29.«s2560.503-1», "c/4/i", some 27⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "c/4/ii", some 28⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "c/2", some 19⟩], quote := "do not contain any provision for" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "c/4/i", some 27⟩, rules := [{ kind := .procedure, who := "group health plan", what := "conduct mandatory arbitration as one of two permitted appeals", refs := [⟨UsLaw.Cfr.T29.«s2560.503-1», "c/2", some 19⟩], quote := "arbitration is conducted as one of" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "c/4/ii", some 28⟩, rules := [{ kind := .right, who := "claimant", what := "challenge mandatory arbitration decision under section 502(a)", quote := "claimant is not precluded from challenging" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "d", some 29⟩, rules := [{ kind := .effect, who := "disability benefit plan claims procedures", what := "deemed reasonable only if complying with specified paragraphs", refs := [⟨UsLaw.Cfr.T29.«s2560.503-1», "b", some 1⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "c/2", some 19⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "c/3", some 20⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "c/4", some 26⟩], quote := "will be deemed to be reasonable" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "e", some 30⟩, rules := [{ kind := .definition, who := "claim for benefits", what := "request for a plan benefit made under reasonable procedures", refs := [⟨UsLaw.Cfr.T29.«s2560.503-1», "m/2", some 135⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "m/3", some 136⟩], quote := "claim for benefits is a request" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "f", some 31⟩, rules := [{ kind := .duty, who := "plan administrator", what := "notify claimant of adverse benefit determination within 90 days", exc := ["administrator determines special circumstances require extension up to 90 days"], refs := [⟨UsLaw.Cfr.T29.«s2560.503-1», "f/2/i", some 34⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "f/2/ii", some 37⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "f/2/iii", some 40⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "g/1", some 46⟩], quote := "plan administrator shall notify the claimant" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "f/2/i", some 34⟩, rules := [{ kind := .duty, who := "plan administrator", what := "notify claimant of urgent care determination within 72 hours", exc := ["claimant fails to provide sufficient information"], when := "within 72 hours of receipt", refs := [⟨UsLaw.Cfr.T29.«s2560.503-1», "f/2/i/A", some 35⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "f/2/i/B", some 36⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "g/1", some 46⟩], quote := "plan administrator shall notify the claimant" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "f/2/i/A", some 35⟩, rules := [{ kind := .procedure, who := "plan administrator", what := "notify claimant within 48 hours of receiving specified information", refs := [⟨UsLaw.Cfr.T29.«s2560.503-1», "f/2/i", some 34⟩], quote := "The plan's receipt of the specified" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "f/2/i/B", some 36⟩, rules := [{ kind := .procedure, who := "plan administrator", what := "notify claimant within 48 hours of end of period", refs := [⟨UsLaw.Cfr.T29.«s2560.503-1», "f/2/i", some 34⟩], quote := "The end of the period afforded" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "f/2/ii", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "f/2/ii/A", some 38⟩, rules := [{ kind := .effect, who := "group health plan ongoing treatment reduction", what := "constitutes adverse benefit determination requiring advance notice before reduction", refs := [⟨UsLaw.Cfr.T29.«s2560.503-1», "g/1", some 46⟩], quote := "shall constitute an adverse benefit determination" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "f/2/ii/B", some 39⟩, rules := [{ kind := .duty, who := "plan administrator", what := "decide urgent request to extend treatment within 24 hours", cond := ["claim made at least 24 hours prior to expiration"], refs := [⟨UsLaw.Cfr.T29.«s2560.503-1», "g/1", some 46⟩], quote := "shall notify the claimant of the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "f/2/iii", some 40⟩, rules := [{ kind := .duty, who := "plan administrator", what := "notify claimant of benefit determination under (f)(2)(iii)(A) or (B)", exc := ["claim under (f)(2)(i) or (ii)"], refs := [⟨UsLaw.Cfr.T29.«s2560.503-1», "f/2/iii", some 40⟩], quote := "notify the claimant of the plan's" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "f/2/iii/A", some 41⟩, rules := [{ kind := .duty, who := "plan administrator", what := "notify claimant of pre-service determination within 15 days", when := "within 15 days of receipt", refs := [⟨UsLaw.Cfr.T29.«s2560.503-1», "g/1", some 46⟩], quote := "plan administrator shall notify the claimant" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "f/2/iii/B", some 42⟩, rules := [{ kind := .duty, who := "plan administrator", what := "notify claimant of post-service determination within 30 days", when := "within 30 days of receipt", refs := [⟨UsLaw.Cfr.T29.«s2560.503-1», "g/1", some 46⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "f/3", some 43⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "f/4", some 44⟩], quote := "plan administrator shall notify the claimant" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "g/1", some 46⟩, rules := [{ kind := .duty, who := "plan administrator", what := "provide written or electronic notice of adverse benefit determination", refs := [⟨UsLaw.Cfr.T29.«s2560.503-1», "g/1/i", some 47⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "g/1/ii", some 48⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "g/1/iii", some 49⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "g/1/iv", some 50⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "g/2", some 64⟩, ⟨UsLaw.Cfr.T29.«s2520.104b-1», "c/1/i", some 10⟩, ⟨UsLaw.Cfr.T29.«s2520.104b-31», "", none⟩], quote := "plan administrator shall provide a claimant" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "g/1/i", some 47⟩, rules := [{ kind := .procedure, who := "adverse benefit determination notice", what := "set forth specific reason or reasons for determination", quote := "specific reason or reasons for the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "g/1/ii", some 48⟩, rules := [{ kind := .procedure, who := "adverse benefit determination notice", what := "reference specific plan provisions on which determination is based", quote := "Reference to the specific plan provisions" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "g/1/iii", some 49⟩, rules := [{ kind := .procedure, who := "adverse benefit determination notice", what := "describe additional material necessary to perfect claim", quote := "description of any additional material or" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "g/1/iv", some 50⟩, rules := [{ kind := .procedure, who := "adverse benefit determination notice", what := "describe review procedures and statement of right to sue", quote := "description of the plan's review" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "g/1/v", some 51⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "g/1/v/A", some 52⟩, rules := [{ kind := .procedure, who := "group health plan adverse notice", what := "disclose relied-upon internal rule or state copy available free", quote := "specific rule, guideline, protocol, or" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "g/1/v/B", some 53⟩, rules := [{ kind := .procedure, who := "group health plan adverse notice", what := "explain clinical judgment for exclusion or offer free explanation", quote := "explanation of the scientific or clinical" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "g/1/vi", some 54⟩, rules := [{ kind := .procedure, who := "urgent care adverse notice", what := "describe expedited review process applicable to urgent care claims", quote := "description of the expedited review process" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "g/1/vii", some 55⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "g/1/vii/A", some 56⟩, rules := [{ kind := .procedure, who := "disability adverse notice", what := "discuss basis for disagreeing with claimant professionals or SSA", refs := [⟨UsLaw.Cfr.T29.«s2560.503-1», "g/1/vii/A/i", some 57⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "g/1/vii/A/ii", some 58⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "g/1/vii/A/iii", some 59⟩], quote := "explanation of the basis for disagreeing" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "g/1/vii/A/i", some 57⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "g/1/vii/A/ii", some 58⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "g/1/vii/A/iii", some 59⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "g/1/vii/B", some 60⟩, rules := [{ kind := .procedure, who := "disability adverse notice", what := "explain clinical judgment for exclusion or state available free", quote := "explanation of the scientific or clinical" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "g/1/vii/C", some 61⟩, rules := [{ kind := .procedure, who := "disability adverse notice", what := "disclose specific internal criteria relied upon or state none exist", quote := "specific internal rules, guidelines, protocols" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "g/1/vii/D", some 62⟩, rules := [{ kind := .procedure, who := "disability adverse notice", what := "state claimant is entitled to free access to relevant documents", refs := [⟨UsLaw.Cfr.T29.«s2560.503-1», "m/8", some 143⟩], quote := "statement that the claimant is entitled" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "g/1/viii", some 63⟩, rules := [{ kind := .procedure, who := "disability adverse notice", what := "provide notification in culturally and linguistically appropriate manner", refs := [⟨UsLaw.Cfr.T29.«s2560.503-1», "m/8/iv", some 147⟩], quote := "provided in a culturally and linguistically" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "g/2", some 64⟩, rules := [{ kind := .permission, who := "group health plan", what := "provide urgent care adverse notification orally within prescribed time", cond := ["written notification is furnished within 3 days"], refs := [⟨UsLaw.Cfr.T29.«s2560.503-1», "f/2/i", some 34⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "g/1", some 46⟩], quote := "information described in paragraph (g)(1)" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "h", some 65⟩, rules := [{ kind := .duty, who := "employee benefit plan", what := "establish full and fair appeal procedure for adverse determinations", refs := [⟨UsLaw.Cfr.T29.«s2560.503-1», "h/2/i", some 68⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "h/2/ii", some 69⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "h/2/iii", some 70⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "h/2/iv", some 71⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "h/3/i", some 73⟩], quote := "Every employee benefit plan shall establish" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "h/2/i", some 68⟩, rules := [{ kind := .effect, who := "plan claims procedures", what := "deemed full and fair only if allowing 60 days to appeal", quote := "Provide claimants at least 60 days" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "h/2/ii", some 69⟩, rules := [{ kind := .effect, who := "plan claims procedures", what := "deemed full and fair only if allowing submission of written comments", quote := "submit written comments, documents, records" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "h/2/iii", some 70⟩, rules := [{ kind := .effect, who := "plan claims procedures", what := "deemed full and fair only if providing free access to relevant documents", refs := [⟨UsLaw.Cfr.T29.«s2560.503-1», "m/8", some 143⟩], quote := "provided, upon request and free" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "h/2/iv", some 71⟩, rules := [{ kind := .effect, who := "plan claims procedures", what := "deemed full and fair only if review considers all claimant information", quote := "takes into account all comments" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "h/3/i", some 73⟩, rules := [{ kind := .effect, who := "group health plan claims procedures", what := "deemed full and fair only if allowing 180 days to appeal", refs := [⟨UsLaw.Cfr.T29.«s2560.503-1», "h/3/ii", some 74⟩], quote := "Provide claimants at least 180 days" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "h/3/ii", some 74⟩, rules := [{ kind := .effect, who := "group health plan claims procedures", what := "deemed full and fair only if satisfying specified review criteria", refs := [⟨UsLaw.Cfr.T29.«s2560.503-1», "h/3/vi/A", some 79⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "h/3/vi/B", some 80⟩], quote := "review that does not afford deference" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "h/3/vi/A", some 79⟩, rules := [{ kind := .procedure, who := "claimant", what := "submit request for expedited appeal orally or in writing", quote := "request for an expedited appeal of" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "h/3/vi/B", some 80⟩, rules := [{ kind := .duty, who := "plan and claimant", what := "transmit urgent care information by expeditious method", refs := [⟨UsLaw.Cfr.T29.«s2560.503-1», "h/4/i", some 82⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "h/4/ii", some 83⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "j/1", some 100⟩], quote := "All necessary information, including the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "h/4/i", some 82⟩, rules := [{ kind := .duty, who := "plan administrator", what := "provide claimant free new evidence before adverse disability review decision", refs := [⟨UsLaw.Cfr.T29.«s2560.503-1», "h/4/ii", some 83⟩], quote := "plan administrator shall provide the claimant" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "h/4/ii", some 83⟩, rules := [{ kind := .duty, who := "plan administrator", what := "provide claimant free new rationale before adverse disability review decision", refs := [⟨UsLaw.Cfr.T29.«s2560.503-1», "j/1", some 100⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "j/2", some 101⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "j/3", some 102⟩], quote := "plan administrator shall provide the claimant" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "j/1", some 100⟩, rules := [{ kind := .procedure, who := "adverse benefit determination review notice", what := "set forth specific reason or reasons for determination", quote := "specific reason or reasons for the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "j/2", some 101⟩, rules := [{ kind := .procedure, who := "adverse benefit determination review notice", what := "reference specific plan provisions on which determination is based", quote := "Reference to the specific plan provisions" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "j/3", some 102⟩, rules := [{ kind := .procedure, who := "adverse benefit determination review notice", what := "state entitlement to free access to relevant documents and rights", refs := [⟨UsLaw.Cfr.T29.«s2560.503-1», "m/8", some 143⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "c/3/iv", some 24⟩], quote := "statement that the claimant is entitled" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "j/5", some 106⟩, rules := [{ kind := .procedure, who := "group health plan review notice", what := "disclose criteria, clinical judgment, and ADR options statement", refs := [⟨UsLaw.Cfr.T29.«s2560.503-1», "j/6", some 110⟩], quote := "internal rule, guideline, protocol, or" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "j/6", some 110⟩, rules := [{ kind := .procedure, who := "disability adverse review notice", what := "discuss decision disagreeing with experts or Social Security", refs := [⟨UsLaw.Cfr.T29.«s2560.503-1», "j/6/i/C", some 114⟩], quote := "discussion of the decision, including" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "j/6/i/C", some 114⟩, rules := [{ kind := .procedure, who := "disability adverse review notice", what := "disclose criteria, SSA findings, or state rules do not exist", refs := [⟨UsLaw.Cfr.T29.«s2560.503-1», "m/1/i", some 130⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "m/2", some 135⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "m/3", some 136⟩], quote := "disability determination regarding the claimant presented" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "m/1/i", some 130⟩, rules := [{ kind := .definition, who := "claim involving urgent care", what := "medical claim where standard timeframes could jeopardize life or cause severe pain", refs := [⟨UsLaw.Cfr.T29.«s2560.503-1», "m/1/ii", some 133⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "m/1/iii", some 134⟩], quote := "claim for medical care or treatment" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "m/1/ii", some 133⟩, rules := [{ kind := .power, who := "individual acting on behalf of plan", what := "determine urgent care claim status using prudent layperson judgment", exc := ["treating physician determines claim involves urgent care"], refs := [⟨UsLaw.Cfr.T29.«s2560.503-1», "m/1/i", some 130⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "m/1/iii", some 134⟩], quote := "applying the judgment of a prudent" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "m/1/iii", some 134⟩, rules := [{ kind := .effect, who := "claim determined urgent by physician", what := "treated as claim involving urgent care for all purposes", refs := [⟨UsLaw.Cfr.T29.«s2560.503-1», "m/1/i", some 130⟩], quote := "shall be treated as a “claim" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "m/2", some 135⟩, rules := [{ kind := .definition, who := "pre-service claim", what := "group health claim conditioning receipt on approval in advance", quote := "condition receipt of the benefit, in" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "m/3", some 136⟩, rules := [{ kind := .definition, who := "post-service claim", what := "group health plan benefit claim that is not pre-service", refs := [⟨UsLaw.Cfr.T29.«s2560.503-1», "m/2", some 135⟩], quote := "claim for a benefit under a" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "m/4", some 137⟩, rules := [{ kind := .definition, who := "adverse benefit determination", what := "denial, reduction, termination, failure to pay, or coverage rescission", refs := [⟨UsLaw.Cfr.T29.«s2560.503-1», "m/4/i", some 138⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "m/4/ii", some 139⟩], quote := "denial, reduction, or termination of" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "m/4/i", some 138⟩, rules := [{ kind := .effect, who := "adverse benefit determination", what := "includes denials based on eligibility, utilization review, or experimental status", quote := "based on a determination of a" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "m/4/ii", some 139⟩, rules := [{ kind := .definition, who := "rescission", what := "cancellation or discontinuance of coverage having retroactive effect", exc := ["attributable to failure to timely pay required premiums"], quote := "cancellation or discontinuance of coverage that" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "m/5", some 140⟩, rules := [{ kind := .definition, who := "notice", what := "delivery or furnishing of information satisfying 29 CFR 2520.104b-1(b)", refs := [⟨UsLaw.Cfr.T29.«s2520.104b-1», "b", some 1⟩], quote := "delivery or furnishing of information to" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "m/6", some 141⟩, rules := [{ kind := .definition, who := "group health plan", what := "employee welfare benefit plan providing medical care under ERISA 733(a)", quote := "employee welfare benefit plan within the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "m/7", some 142⟩, rules := [{ kind := .definition, who := "health care professional", what := "physician or licensed health care professional under State law", quote := "physician or other health care professional" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "m/8", some 143⟩, rules := [{ kind := .effect, who := "document, record, or information", what := "considered relevant to claim if meeting any specified criteria", refs := [⟨UsLaw.Cfr.T29.«s2560.503-1», "m/8/i", some 144⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "m/8/ii", some 145⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "m/8/iii", some 146⟩, ⟨UsLaw.Cfr.T29.«s2560.503-1», "m/8/iv", some 147⟩], quote := "considered “relevant” to a claimant's" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "m/8/i", some 144⟩, rules := [{ kind := .effect, who := "document, record, or information", what := "considered relevant if relied upon in making benefit determination", quote := "relied upon in making the benefit" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "m/8/ii", some 145⟩, rules := [{ kind := .effect, who := "document, record, or information", what := "considered relevant if submitted, considered, or generated during determination", quote := "submitted, considered, or generated in the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "m/8/iii", some 146⟩, rules := [{ kind := .effect, who := "document, record, or information", what := "considered relevant if demonstrating compliance with administrative processes", refs := [⟨UsLaw.Cfr.T29.«s2560.503-1», "b/5", some 6⟩], quote := "Demonstrates compliance with the administrative processes" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.503-1», "m/8/iv", some 147⟩, rules := [{ kind := .effect, who := "document, record, or information", what := "considered relevant if stating policy or guidance regarding diagnosis", refs := [⟨UsLaw.Cfr.T29.«s2560.503-1», "m/1/i", some 130⟩], quote := "constitutes a statement of policy or" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 68, some 69, some 70, some 71, some 73, some 74, some 79, some 80, some 82, some 83, some 100, some 101, some 102, some 106, some 110, some 114, some 130, some 133, some 134, some 135, some 136, some 137, some 138, some 139, some 140, some 141, some 142, some 143, some 144, some 145, some 146, some 147] }
+
+noncomputable def c_s2560_521_1 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2560.521-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-1», "a", some 0⟩, rules := [{ kind := .purpose, who := "Secretary of Labor", what := "sets standards and procedures for orders and review", quote := "This section sets forth standards" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-1», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-1», "b/1", some 2⟩, rules := [{ kind := .definition, who := "multiple employer welfare arrangement (MEWA)", what := "arrangement defined in ERISA section 3(40) meeting specified criteria", refs := [⟨UsLaw.Usc.T29.«s1002», "40", some 146⟩, ⟨UsLaw.Usc.T29.«s1191b», "b/1", some 7⟩], quote := "Multiple employer welfare arrangement (MEWA) is an arrangement" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-1», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-1», "b/2/i", some 4⟩, rules := [{ kind := .definition, who := "fraudulent", what := "conduct meeting specified intent and deceptive subject-matter standards", quote := "The conduct of a MEWA is fraudulent" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-1», "b/2/i/A", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-1», "b/2/i/B", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-1», "b/2/i/C", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-1», "b/2/i/D", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-1», "b/2/i/E", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-1», "b/2/ii", some 10⟩, rules := [{ kind := .definition, who := "fraudulent conduct", what := "includes knowing or reckless false statements and knowing concealments", refs := [⟨UsLaw.Cfr.T29.«s2560.521-1», "b/2/i/A", some 5⟩, ⟨UsLaw.Cfr.T29.«s2560.521-1», "b/2/i/B", some 6⟩, ⟨UsLaw.Cfr.T29.«s2560.521-1», "b/2/i/C", some 7⟩, ⟨UsLaw.Cfr.T29.«s2560.521-1», "b/2/i/D", some 8⟩, ⟨UsLaw.Cfr.T29.«s2560.521-1», "b/2/i/E", some 9⟩], quote := "Fraudulent conduct includes any false statement" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-1», "b/3", some 11⟩, rules := [{ kind := .definition, who := "creates an immediate danger to the public safety or welfare", what := "conduct impairing or threatening ability to pay claims", quote := "creates an immediate danger to the public safety or welfare" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-1», "b/4", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-1», "b/4/i", some 13⟩, rules := [{ kind := .effect, who := "conduct of a MEWA", what := "causes or reasonably expects significant imminent irreparable public injury", cond := ["having significant imminent negative effect on specified entities", "not reasonably expected to be fully repaired"], quote := "The conduct of a MEWA is causing" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-1», "b/4/i/A", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-1», "b/4/i/B", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-1», "b/4/i/C", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-1», "b/4/ii", some 17⟩, rules := [{ kind := .effect, who := "unreasonable compensation or payments", what := "includes compensation excessive under 26 CFR 1.162-7", refs := [⟨UsLaw.Cfr.T26.«s1.162-7», "", none⟩], quote := "compensation that would be excessive under" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-1», "b/5", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-1», "b/5/i", some 19⟩, rules := [{ kind := .definition, who := "financially hazardous condition", what := "MEWA unable to pay claims or facing significant asset loss", quote := "in a financially hazardous condition if" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-1», "b/5/i/A", some 20⟩, rules := [{ kind := .definition, who := "financially hazardous condition", what := "MEWA is or imminently unable to pay benefit claims due", refs := [⟨UsLaw.Cfr.T29.«s2560.521-1», "b/5", some 18⟩, ⟨UsLaw.Cfr.T29.«s2560.521-1», "b/5/i", some 19⟩], quote := "unable to pay benefit claims as" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-1», "b/5/i/B", some 21⟩, rules := [{ kind := .definition, who := "financially hazardous condition", what := "MEWA has or imminently sustains significant loss of assets", refs := [⟨UsLaw.Cfr.T29.«s2560.521-1», "b/5", some 18⟩, ⟨UsLaw.Cfr.T29.«s2560.521-1», "b/5/i", some 19⟩], quote := "significant loss of assets; or" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-1», "b/5/ii", some 22⟩, rules := [{ kind := .definition, who := "financially hazardous condition", what := "person managing MEWA assets is subject of cease and desist order", quote := "person responsible for management, control, or administration" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-1», "b/6", some 23⟩, rules := [{ kind := .definition, who := "person", what := "individual, partnership, corporation, employee welfare benefit plan, association, or entity", quote := "A person, for purposes of this section" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-1», "c/1/i", some 26⟩, rules := [{ kind := .power, who := "Secretary of Labor", what := "issue temporary cease and desist order", cond := ["reasonable cause to believe specified problematic conduct occurred"], refs := [⟨UsLaw.Cfr.T29.«s2560.521-1», "c/1/i/A", some 27⟩, ⟨UsLaw.Cfr.T29.«s2560.521-1», "c/1/i/B", some 28⟩, ⟨UsLaw.Cfr.T29.«s2560.521-1», "c/1/i/C", some 29⟩], quote := "Secretary may issue a temporary cease" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-1», "c/1/i/A", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-1», "c/1/i/B", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-1», "c/1/i/C", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-1», "c/1/ii", some 30⟩, rules := [{ kind := .effect, who := "temporary cease and desist order", what := "single act or omission may form basis for order", quote := "A single act or omission may be" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-1», "c/2", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-1», "c/2/i", some 32⟩, rules := [{ kind := .power, who := "temporary cease and desist order", what := "prohibit specific conduct or transaction of MEWA business", quote := "Prohibit specific conduct or prohibit the transaction" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-1», "c/2/ii", some 33⟩, rules := [{ kind := .power, who := "temporary cease and desist order", what := "prohibit specified actions, authority, or control over funds or property", quote := "Prohibit any person from taking specified actions" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-1», "c/2/iii", some 34⟩, rules := [{ kind := .power, who := "temporary cease and desist order", what := "bar person from providing management, administrative, or other services", quote := "Bar any person either directly or indirectly" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-1», "c/3", some 35⟩, rules := [{ kind := .power, who := "Secretary of Labor", what := "require documentation verifying compliance from subject of order", quote := "Secretary may require documentation from the subject" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-1», "d", some 36⟩, rules := [{ kind := .effect, who := "Secretary of Labor", what := "issuance of order does not foreclose seeking additional ERISA remedies", quote := "issuance of a temporary or final cease and desist" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-1», "e/1", some 38⟩, rules := [{ kind := .effect, who := "temporary cease and desist order", what := "becomes final order 30 days after notice", exc := ["person requests hearing within 30 days"], when := "30 days after person receives notice", quote := "shall become a final order as to" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-1», "e/2", some 39⟩, rules := [{ kind := .duty, who := "person requesting a hearing", what := "file written request and answer under part 2571 and § 18.4", quote := "person requesting a hearing must file a written" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-1», "e/3", some 40⟩, rules := [{ kind := .procedure, who := "Office of Administrative Law Judges", what := "hold hearing expeditiously following receipt of request", exc := ["parties mutually consent in writing to later date"], quote := "hearing shall be held expeditiously following" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-1», "e/4", some 41⟩, rules := [{ kind := .procedure, who := "administrative law judge", what := "issue decision expeditiously after conclusion of hearing", quote := "decision of the administrative law judge shall" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-1», "e/5", some 42⟩, rules := [{ kind := .duty, who := "Secretary of Labor", what := "offer evidence supporting reasonable cause findings", refs := [⟨UsLaw.Cfr.T29.«s2560.521-1», "c/1", some 25⟩], quote := "Secretary must offer evidence supporting the findings" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-1», "e/6", some 43⟩, rules := [{ kind := .duty, who := "person requesting a hearing", what := "prove MEWA did not engage in conduct or order arbitrary", refs := [⟨UsLaw.Cfr.T29.«s2560.521-1», "c/1", some 25⟩], quote := "person requesting the hearing has the burden" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-1», "e/7", some 44⟩, rules := [{ kind := .effect, who := "temporary cease and desist order", what := "remains in effect and enforceable pending completion of proceedings", exc := ["stayed by Secretary, administrative law judge, or court"], quote := "shall remain in effect and enforceable, pending" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-1», "e/8", some 45⟩, rules := [{ kind := .power, who := "Secretary of Labor", what := "require hearing and evidence be treated as confidential", quote := "Secretary may require that the hearing and all" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-1», "f/1", some 47⟩, rules := [{ kind := .power, who := "Secretary of Labor", what := "issue summary seizure order upon probable cause of financially hazardous condition", refs := [⟨UsLaw.Cfr.T29.«s2560.521-1», "f/2", some 48⟩, ⟨UsLaw.Cfr.T29.«s2560.521-1», "f/3", some 49⟩], quote := "Secretary may issue a summary seizure order" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-1», "f/2", some 48⟩, rules := [{ kind := .duty, who := "Secretary of Labor", what := "obtain judicial authorization before issuing summary seizure order", exc := ["delay likely results in removal, dissipation, or concealment"], refs := [⟨UsLaw.Cfr.T29.«s2560.521-1», "f/3", some 49⟩, ⟨UsLaw.Cfr.T29.«s2560.521-1», "f/5", some 51⟩], quote := "Secretary, before issuing a summary seizure order" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-1», "f/3", some 49⟩, rules := [{ kind := .power, who := "Secretary of Labor", what := "issue summary seizure order before seeking court authorization", cond := ["delay likely causes removal, dissipation, or concealment of assets"], refs := [⟨UsLaw.Cfr.T29.«s2560.521-1», "f/5", some 51⟩], quote := "Secretary may issue and serve a summary" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-1», "f/4", some 50⟩, rules := [{ kind := .power, who := "summary seizure order", what := "authorize taking possession of books, records, accounts, and property", quote := "summary seizure order may authorize the Secretary" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-1», "f/5", some 51⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-1», "f/5/i", some 52⟩, rules := [{ kind := .power, who := "Secretary of Labor", what := "secure court appointment of receiver or independent fiduciary", quote := "Secure court appointment of a receiver or independent" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-1», "f/5/ii", some 53⟩, rules := [{ kind := .power, who := "Secretary of Labor", what := "obtain court authorization to seize, secure, maintain, or preserve assets", quote := "Obtain court authorization for the Secretary, the receiver" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-1», "f/5/iii", some 54⟩, rules := [{ kind := .power, who := "Secretary of Labor", what := "obtain other appropriate relief available under ERISA", quote := "Obtain such other appropriate relief available under" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-1», "g", some 55⟩, rules := [{ kind := .effect, who := "cease and desist and summary seizure orders", what := "effective immediately upon issuance until modified or set aside", quote := "orders are effective immediately upon issuance" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-1», "h/1", some 57⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-1», "h/1/i", some 58⟩, rules := [{ kind := .procedure, who := "Secretary of Labor", what := "serve order by delivering copy to subject or authorized representative", quote := "By delivering a copy to the person" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-1», "h/1/ii", some 59⟩, rules := [{ kind := .procedure, who := "Secretary of Labor", what := "serve order by leaving copy at principal office, business, residence", quote := "By leaving a copy at the principal" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-1», "h/1/iii", some 60⟩, rules := [{ kind := .procedure, who := "Secretary of Labor", what := "serve order by mailing copy to last known address", quote := "By mailing a copy to the last" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-1», "h/2", some 61⟩, rules := [{ kind := .effect, who := "service of order", what := "complete upon mailing for certified mail; upon receipt for regular mail", quote := "service is complete upon mailing. If service" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-1», "h/3", some 62⟩, rules := [{ kind := .duty, who := "Secretary of Labor", what := "include statement of findings and court authorization in service of order", quote := "Service of a temporary or final cease" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 57, some 58, some 59, some 60, some 61, some 62] }
+
+noncomputable def c_s2560_521_2 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2560.521-2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-2», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Labor", what := "make final orders, modifications, and terminations available to public", refs := [⟨UsLaw.Cfr.T29.«s2560.521-1», "e/8", some 45⟩], quote := "Secretary shall make available to the public" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-2», "b", some 1⟩, rules := [{ kind := .permission, who := "Secretary of Labor", what := "disclose orders and proceeding information to enforcement authorities", exc := ["prohibited by applicable law"], quote := "Secretary may disclose the issuance of a temporary" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-2», "c", some 2⟩, rules := [{ kind := .effect, who := "Secretary of Labor", what := "sharing documents or information does not waive privilege or confidentiality", quote := "sharing of such documents, material, or other" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s2560_521_3 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2560.521-3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-3», "", none⟩, rules := [{ kind := .effect, who := "Secretary of Labor", what := "ERISA section 521 authority does not limit other enforcement authority", refs := [⟨UsLaw.Usc.T29.«s1151», "", none⟩], quote := "authority under section 521 shall not be" }] }],
     worded := [none] }
 
-noncomputable def c_s825_115 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s825.115»,
+noncomputable def c_s2560_521_4 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2560.521-4»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s825.115», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.115», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.115», "a/1", some 1⟩, rules := [{ kind := .effect, who := "continuing treatment", what := "incapacity over 3 days plus 2+ treatments within 30 days", refs := [⟨UsLaw.Cfr.T29.«s825.115», "a/3", some 3⟩, ⟨UsLaw.Cfr.T29.«s825.115», "a/5", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.115», "a/2", some 2⟩, rules := [{ kind := .effect, who := "continuing treatment", what := "incapacity over 3 days plus 1 treatment with continuing regimen", refs := [⟨UsLaw.Cfr.T29.«s825.115», "a/3", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.115», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "employee", what := "complete first in-person treatment within 7 days of incapacity", refs := [⟨UsLaw.Cfr.T29.«s825.115», "a/1", some 1⟩, ⟨UsLaw.Cfr.T29.«s825.115», "a/2", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.115», "a/4", some 4⟩, rules := [{ kind := .power, who := "health care provider", what := "determine whether additional visits or continuing regimen are necessary", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.115», "a/5", some 5⟩, rules := [{ kind := .definition, who := "extenuating circumstances", what := "circumstances beyond employee control preventing planned follow-up visit", refs := [⟨UsLaw.Cfr.T29.«s825.115», "a/1", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.115», "b", some 6⟩, rules := [{ kind := .effect, who := "continuing treatment", what := "any period of incapacity due to pregnancy or prenatal care", refs := [⟨UsLaw.Cfr.T29.«s825.120», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.115», "c", some 7⟩, rules := [{ kind := .effect, who := "continuing treatment", what := "incapacity or treatment due to a chronic serious health condition", refs := [⟨UsLaw.Cfr.T29.«s825.115», "c/1", some 8⟩, ⟨UsLaw.Cfr.T29.«s825.115», "c/2", some 9⟩, ⟨UsLaw.Cfr.T29.«s825.115», "c/3", some 10⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.115», "c/1", some 8⟩, rules := [{ kind := .definition, who := "periodic visits", what := "visits at least twice a year", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.115», "c/2", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.115», "c/3", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.115», "d", some 11⟩, rules := [{ kind := .effect, who := "continuing treatment", what := "permanent or long-term incapacity under continuing supervision of provider", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.115», "e", some 12⟩, rules := [{ kind := .effect, who := "continuing treatment", what := "multiple treatments for restorative surgery or potential severe incapacity", refs := [⟨UsLaw.Cfr.T29.«s825.115», "e/1", some 13⟩, ⟨UsLaw.Cfr.T29.«s825.115», "e/2", some 14⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.115», "e/1", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.115», "e/2", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.115», "f", some 15⟩, rules := [{ kind := .effect, who := "absence", what := "qualifies without provider treatment during absence or 3-day duration", refs := [⟨UsLaw.Cfr.T29.«s825.115», "b", some 6⟩, ⟨UsLaw.Cfr.T29.«s825.115», "c", some 7⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s2560.521-4», "", none⟩, rules := [{ kind := .other, who := "person", what := "refers to 29 CFR 2571.1 through 2571.13 for hearing rules", refs := [⟨UsLaw.Cfr.T29.«s2571.1», "", none⟩, ⟨UsLaw.Cfr.T29.«s2571.13», "", none⟩], quote := "See 29 CFR 2571.1 through 2571.13" }] }],
+    worded := [none] }
+
+noncomputable def c_s2570_1 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.1», "", none⟩, rules := [{ kind := .effect, who := "prohibited transaction penalty proceedings", what := "part applies to proceedings under ERISA section 502(i)", refs := [⟨UsLaw.Usc.T29.«s1132», "i", some 82⟩, ⟨UsLaw.Cfr.T29.«s2570.2», "o", some 14⟩], quote := "rules of practice set forth in this" }] }],
+    worded := [none] }
+
+noncomputable def c_s2570_10 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.10», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "review decision of administrative law judge", cond := ["party files notice of appeal within 20 days"], quote := "Secretary may review a decision of" },
+        { kind := .effect, who := "decision of administrative law judge", what := "becomes final agency action under 5 U.S.C. 704", exc := ["notice of appeal filed within 20 days"], refs := [⟨UsLaw.Usc.T5.«s704», "", none⟩], quote := "decision of the administrative law judge" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.10», "b", some 1⟩, rules := [{ kind := .duty, who := "party appealing", what := "state issues with specificity and serve notice on all parties", quote := "notice of appeal to the Secretary" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.10», "c", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "request Chief Administrative Law Judge submit copy of entire record", when := "upon receipt of notice of appeal", quote := "Secretary shall request the Chief Administrative" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s2570_100 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.100»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.100», "", none⟩, rules := [{ kind := .procedure, who := "Secretary", what := "review record established before administrative law judge without oral argument", quote := "review of the record established before" }] }],
+    worded := [none] }
+
+noncomputable def c_s2570_101 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.101»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.101», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish briefing schedule served on all parties", when := "upon receipt of notice of appeal", quote := "the Secretary shall establish a briefing" },
+        { kind := .power, who := "Secretary", what := "permit submission of reply briefs upon motion", quote := "Secretary may, in his or her" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.101», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "issue decision with statement of reasons as promptly as possible", quote := "The Secretary shall issue a decision" },
+        { kind := .power, who := "Secretary", what := "affirm modify or set aside decision on appeal", quote := "The Secretary may affirm, modify, or" },
+        { kind := .effect, who := "Secretary decision", what := "constitutes final agency action", refs := [⟨UsLaw.Usc.T5.«s704», "", none⟩], quote := "Such decision by the Secretary shall" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s2570_11 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.11», "", none⟩, rules := [{ kind := .effect, who := "review of the Secretary", what := "record review before administrative law judge, not de novo", quote := "review of the Secretary shall not" },
+        { kind := .prohibition, who := "parties", what := "oral argument in review before Secretary", quote := "There shall be no opportunity for" }] }],
+    worded := [none] }
+
+noncomputable def c_s2570_110 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.110»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.110», "", none⟩, rules := [{ kind := .procedure, who := "parties and administrative law judge", what := "apply rules to 502(c)(6) proceedings and avoid delay", refs := [⟨UsLaw.Cfr.T29.«s2570.111», "n", some 13⟩], quote := "The rules of practice set forth" }] }],
+    worded := [none] }
+
+noncomputable def c_s2570_111 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.111»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.111», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.111», "a", some 0⟩, rules := [{ kind := .definition, who := "adjudicatory proceeding", what := "judicial-type proceeding before ALJ leading to final order", quote := "Adjudicatory proceeding means a judicial-type proceeding" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.111», "b", some 1⟩, rules := [{ kind := .definition, who := "administrative law judge", what := "administrative law judge appointed pursuant to 5 U.S.C. 3105", refs := [⟨UsLaw.Usc.T5.«s3105», "", none⟩], quote := "Administrative law judge means an administrative" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.111», "c", some 2⟩, rules := [{ kind := .definition, who := "answer", what := "written statement referencing circumstances surrounding notice of determination", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-6», "g", some 10⟩], quote := "Answer means a written statement that" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.111», "d", some 3⟩, rules := [{ kind := .definition, who := "commencement of proceeding", what := "filing of an answer by respondent", quote := "Commencement of proceeding is the filing" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.111», "e", some 4⟩, rules := [{ kind := .definition, who := "consent agreement", what := "written document containing specified proposed remedy acceptable to parties", quote := "Consent agreement means any written document" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.111», "f", some 5⟩, rules := [{ kind := .definition, who := "ERISA", what := "Employee Retirement Income Security Act of 1974 as amended", quote := "ERISA means the Employee Retirement Income" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.111», "g", some 6⟩, rules := [{ kind := .definition, who := "final order", what := "final decision or action of Department concerning penalty assessment", refs := [⟨UsLaw.Usc.T5.«s704», "", none⟩, ⟨UsLaw.Cfr.T29.«s2560.502c-6», "e", some 8⟩], quote := "Final order means the final decision" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.111», "h", some 7⟩, rules := [{ kind := .definition, who := "hearing", what := "part of proceeding involving submission of evidence to ALJ", quote := "Hearing means that part of a" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.111», "i", some 8⟩, rules := [{ kind := .definition, who := "order", what := "whole or part of final procedural or substantive disposition", quote := "Order means the whole or any" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.111», "j", some 9⟩, rules := [{ kind := .definition, who := "party", what := "person or agency named or admitted as party", quote := "Party includes a person or agency" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.111», "k", some 10⟩, rules := [{ kind := .definition, who := "person", what := "individual partnership corporation employee benefit plan association exchange or entity", quote := "Person includes an individual, partnership, corporation" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.111», "l", some 11⟩, rules := [{ kind := .definition, who := "petition", what := "written request by person or party for affirmative action", quote := "Petition means a written request, made" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.111», "m", some 12⟩, rules := [{ kind := .definition, who := "pleading", what := "notice answer supplement amendment and permitted reply", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-6», "g", some 10⟩], quote := "Pleading means the notice as defined" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.111», "n", some 13⟩, rules := [{ kind := .definition, who := "502(c)(6) civil penalty proceeding", what := "adjudicatory proceeding relating to civil penalty assessment under 502(c)(6)", quote := "502(c)(6) civil penalty proceeding means an" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.111», "o", some 14⟩, rules := [{ kind := .definition, who := "respondent", what := "party against whom Department seeks civil sanction under 502(c)(6)", quote := "Respondent means the party against whom" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.111», "p", some 15⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of Labor and authorized delegates", quote := "Secretary means the Secretary of Labor" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.111», "q", some 16⟩, rules := [{ kind := .definition, who := "Solicitor", what := "Solicitor of Labor or delegate", quote := "Solicitor means the Solicitor of Labor" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s2570_112 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.112»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.112», "", none⟩, rules := [{ kind := .procedure, who := "parties and administrative law judge", what := "apply this section in lieu of 29 CFR 18.3", scope := "502(c)(6) penalty proceedings", quote := "this section shall apply in lieu" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.112», "a", some 0⟩, rules := [{ kind := .duty, who := "person filing", what := "serve copies on parties and deliver or mail to OALJ", quote := "Copies of all documents shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.112», "b", some 1⟩, rules := [{ kind := .duty, who := "party", what := "file documents with OALJ and serve copy on other parties", quote := "All motions, petitions, pleadings, briefs" },
+        { kind := .procedure, who := "person serving", what := "serve attorney if represented and certify manner and date of service", quote := "The person serving the document shall" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.112», "c", some 2⟩, rules := [{ kind := .duty, who := "Office of Administrative Law Judges", what := "serve orders decisions and documents by regular mail", quote := "Service of orders, decisions and all" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.112», "d/1", some 4⟩, rules := [{ kind := .duty, who := "person filing", what := "include agency name title docket number designation address and phone number", quote := "Every pleading shall contain information indicating" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.112», "d/2", some 5⟩, rules := [{ kind := .prohibition, who := "Office of Administrative Law Judges", what := "do not accept illegible documents", quote := "Illegible documents, whether handwritten, typewritten, photocopied" }] }],
+    worded := [none, some 0, some 1, some 2, some 4, some 5] }
+
+noncomputable def c_s2570_113 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.113»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.113», "", none⟩, rules := [{ kind := .procedure, who := "administrative law judge", what := "apply this section in lieu of 29 CFR 18.10", scope := "502(c)(6) civil penalty proceedings", refs := [⟨UsLaw.Cfr.T29.«s18.10», "", none⟩], quote := "this section shall apply in lieu" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.113», "a", some 0⟩, rules := [{ kind := .definition, who := "party", what := "natural person corporation benefit plan association firm partnership trustee receiver or agency", quote := "The term “party” wherever used in" },
+        { kind := .effect, who := "party against whom penalty sought", what := "designated as respondent", quote := "shall be designated as “respondent”." },
+        { kind := .effect, who := "Department", what := "designated as complainant", quote := "Department shall be designated as the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.113», "b", some 1⟩, rules := [{ kind := .permission, who := "administrative law judge", what := "permit other persons or organizations to participate as parties", quote := "Other persons or organizations shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.113», "c", some 2⟩, rules := [{ kind := .procedure, who := "non-respondent petitioner", what := "submit petition to ALJ within 15 days of knowledge", when := "within 15 days after knowledge", quote := "shall submit a petition to the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.113», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.113», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.113», "c/3", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.113», "c/4", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.113», "c/5", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.113», "d", some 8⟩, rules := [{ kind := .permission, who := "party", what := "file objections to petition within 15 days of filing", when := "within 15 days of filing", quote := "Objections to the petition may be" },
+        { kind := .duty, who := "administrative law judge", what := "determine party interest and give written notice of decision", quote := "the administrative law judge shall then" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s2570_114 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.114»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.114», "", none⟩, rules := [{ kind := .procedure, who := "administrative law judge", what := "apply this section in lieu of 29 CFR 18.5(a) and (b)", scope := "502(c)(6) civil penalty proceedings", quote := "this section shall apply in lieu" },
+        { kind := .effect, who := "respondent", what := "failure to answer waives contest right and admits facts", cond := ["respondent fails to file answer within 30 days"], refs := [⟨UsLaw.Cfr.T29.«s2560.502c-6», "g", some 10⟩, ⟨UsLaw.Cfr.T29.«s2560.502c-6», "h", some 13⟩], quote := "deemed to constitute a waiver of" },
+        { kind := .effect, who := "notice of determination", what := "becomes final order of Secretary 45 days after service", when := "45 days from date of service", refs := [⟨UsLaw.Cfr.T29.«s2570.111», "g", some 6⟩], quote := "notice shall then become the final" }] }],
+    worded := [none] }
+
+noncomputable def c_s2570_115 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.115»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.115», "", none⟩, rules := [{ kind := .procedure, who := "administrative law judge", what := "apply this section in lieu of 29 CFR 18.9", scope := "502(c)(6) civil penalty proceedings", quote := "following shall apply in lieu of" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.115», "a", some 0⟩, rules := [{ kind := .permission, who := "parties", what := "move jointly to defer hearing to negotiate settlement", when := "at least 5 days prior to hearing", quote := "parties jointly may move to defer" },
+        { kind := .power, who := "administrative law judge", what := "grant hearing deferral in judge's discretion", quote := "allowance of such a deferral and" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.115», "b", some 1⟩, rules := [{ kind := .duty, who := "parties", what := "include prescribed terms in consent agreement", refs := [⟨UsLaw.Cfr.T29.«s2570.115», "b/1", some 2⟩, ⟨UsLaw.Cfr.T29.«s2570.115», "b/2", some 3⟩, ⟨UsLaw.Cfr.T29.«s2570.115», "b/3", some 4⟩, ⟨UsLaw.Cfr.T29.«s2570.115», "b/4", some 5⟩, ⟨UsLaw.Cfr.T29.«s2570.115», "b/5", some 6⟩], quote := "Any agreement containing consent findings and" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.115», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.115», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.115», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.115», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.115», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.115», "c", some 7⟩, rules := [{ kind := .permission, who := "parties", what := "submit agreement notify of settlement or inform agreement cannot be reached", when := "at least 5 days prior to hearing", refs := [⟨UsLaw.Cfr.T29.«s2570.115», "c/1", some 8⟩, ⟨UsLaw.Cfr.T29.«s2570.115», "c/2", some 9⟩, ⟨UsLaw.Cfr.T29.«s2570.115», "c/3", some 10⟩], quote := "parties or their authorized representative or" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.115», "c/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.115», "c/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.115», "c/3", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.115», "d", some 11⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "issue decision incorporating settlement findings within 30 days of receipt", when := "within 30 days of receipt", refs := [⟨UsLaw.Usc.T5.«s704», "", none⟩], quote := "administrative law judge shall issue a" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.115», "e", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.115», "e/1", some 13⟩, rules := [{ kind := .duty, who := "consenting parties", what := "provide notice and copy of proposed settlement to non-consenting parties", when := "at time submitted to ALJ", quote := "non-consenting parties must receive notice" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.115», "e/2", some 14⟩, rules := [{ kind := .right, who := "non-consenting party", what := "file objections to proposed settlement within 15 days", when := "within 15 days", quote := "Any non-consenting party shall have" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.115», "e/3", some 15⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "decide within 30 days whether to sign or reject settlement", when := "within 30 days after receipt", quote := "administrative law judge shall decide within" },
+        { kind := .power, who := "administrative law judge", what := "establish procedures for receiving additional evidence", cond := ["record lacks substantial evidence or genuine issue exists"], quote := "administrative law judge may establish procedures" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.115», "e/4", some 16⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "incorporate consent agreement into decision", refs := [⟨UsLaw.Cfr.T29.«s2570.115», "d", some 11⟩], quote := "administrative law judge shall incorporate" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s2570_116 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.116»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.116», "", none⟩, rules := [{ kind := .procedure, who := "administrative law judge", what := "apply this section in lieu of 29 CFR 18.14", scope := "502(c)(6) civil penalty proceedings", refs := [⟨UsLaw.Cfr.T29.«s18.14», "", none⟩], quote := "this section shall apply in lieu" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.116», "a", some 0⟩, rules := [{ kind := .permission, who := "party", what := "file motion to conduct discovery with administrative law judge", quote := "A party may file a motion" },
+        { kind := .duty, who := "administrative law judge", what := "grant discovery only upon good cause and expressly limit scope", quote := "motion for discovery shall be granted" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.116», "b", some 1⟩, rules := [{ kind := .permission, who := "party", what := "discover hearing preparation materials upon showing substantial need and undue hardship", quote := "A party may obtain discovery of" },
+        { kind := .duty, who := "administrative law judge", what := "protect against disclosure of mental impressions and opinions of attorney", quote := "administrative law judge shall protect against" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s2570_117 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.117»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.117», "", none⟩, rules := [{ kind := .procedure, who := "administrative law judge", what := "apply this section in lieu of 29 CFR 18.41", scope := "502(c)(6) civil penalty proceedings", refs := [⟨UsLaw.Cfr.T29.«s18.41», "", none⟩], quote := "this section shall apply in lieu" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.117», "a/1", some 1⟩, rules := [{ kind := .power, who := "administrative law judge", what := "issue decision becoming final order absent appeal", cond := ["no issue of material fact is raised"], refs := [⟨UsLaw.Cfr.T29.«s2570.119», "", none⟩, ⟨UsLaw.Cfr.T29.«s2570.120», "", none⟩, ⟨UsLaw.Cfr.T29.«s2570.121», "", none⟩], quote := "administrative law judge may issue a" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.117», "a/2", some 2⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "include findings conclusions reasons and terms in paragraph (a) decision", refs := [⟨UsLaw.Cfr.T29.«s2570.117», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T29.«s2570.117», "a/2/ii", some 4⟩], quote := "A decision made under this paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.117», "a/2/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.117», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.117», "a/3", some 5⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "serve copy of paragraph (a) decision on each party", quote := "A copy of any decision under" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.117», "b", some 6⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "set case for evidentiary hearing when genuine material fact issue raised", cond := ["genuine question of material fact raised"], quote := "administrative law judge shall, and in" },
+        { kind := .power, who := "administrative law judge", what := "set case for evidentiary hearing in any other case", exc := ["genuine question of material fact raised"], quote := "and in any other case may" }] }],
+    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s2570_118 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.118»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.118», "", none⟩, rules := [{ kind := .procedure, who := "administrative law judge", what := "apply this section in lieu of 29 CFR 18.57", scope := "502(c)(6) civil penalty proceedings", refs := [⟨UsLaw.Cfr.T29.«s18.57», "", none⟩], quote := "this section shall apply in lieu" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.118», "a", some 0⟩, rules := [{ kind := .permission, who := "party", what := "file proposed findings conclusions order and brief within 20 days", when := "within 20 days of transcript filing", quote := "each party may file with the" },
+        { kind := .duty, who := "party", what := "serve proposals and briefs on all parties referencing record", quote := "Such proposals and briefs shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.118», "b", some 1⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "make decision based on whole record", refs := [⟨UsLaw.Cfr.T29.«s2570.119», "", none⟩, ⟨UsLaw.Cfr.T29.«s2570.120», "", none⟩, ⟨UsLaw.Cfr.T29.«s2570.121», "", none⟩], quote := "the administrative law judge shall make" },
+        { kind := .effect, who := "administrative law judge decision", what := "becomes final agency action unless appealed", exc := ["appeal is made pursuant to procedures"], refs := [⟨UsLaw.Cfr.T29.«s2570.119», "", none⟩, ⟨UsLaw.Cfr.T29.«s2570.120», "", none⟩, ⟨UsLaw.Cfr.T29.«s2570.121», "", none⟩], quote := "shall become final agency action within" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s2570_119 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.119»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.119», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "review decision of administrative law judge", cond := ["party files notice of appeal within 20 days"], quote := "The Secretary may review a decision" },
+        { kind := .effect, who := "administrative law judge decision", what := "becomes final agency action", exc := ["party files notice of appeal within 20 days"], quote := "decision of the administrative law judge" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.119», "b", some 1⟩, rules := [{ kind := .duty, who := "party appealing", what := "state issues with specificity and serve notice on all parties", quote := "notice of appeal to the Secretary" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.119», "c", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "request copy of entire record from Chief Administrative Law Judge", when := "upon receipt of notice of appeal", quote := "the Secretary shall request the Chief" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s2570_12 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.12»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.12», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish briefing schedule served on all parties", when := "upon receipt of notice of appeal", quote := "Secretary shall establish a briefing schedule" },
+        { kind := .power, who := "Secretary", what := "permit submission of reply briefs in Secretary's discretion", cond := ["upon motion of one or more parties"], quote := "Secretary may, in his discretion," }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.12», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "issue decision with statement of reasons and bases", when := "as promptly as possible after briefs", refs := [⟨UsLaw.Usc.T5.«s704», "", none⟩], quote := "Secretary shall issue a decision as" },
+        { kind := .power, who := "Secretary", what := "affirm, modify, or set aside decision on appeal", quote := "Secretary may affirm, modify, or set" },
+        { kind := .effect, who := "decision by the Secretary", what := "final agency action within meaning of 5 U.S.C. 704", refs := [⟨UsLaw.Usc.T5.«s704», "", none⟩], quote := "decision by the Secretary shall be" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s2570_120 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.120»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.120», "", none⟩, rules := [{ kind := .procedure, who := "Secretary", what := "review record established before administrative law judge without oral argument", quote := "review of the record established before" }] }],
+    worded := [none] }
+
+noncomputable def c_s2570_121 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.121»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.121», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish briefing schedule served on all parties", when := "upon receipt of notice of appeal", quote := "the Secretary shall establish a briefing" },
+        { kind := .power, who := "Secretary", what := "permit submission of reply briefs upon motion", quote := "Secretary may, in his or her" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.121», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "issue decision with statement of reasons as promptly as possible", quote := "The Secretary shall issue a decision" },
+        { kind := .power, who := "Secretary", what := "affirm modify or set aside decision on appeal", quote := "The Secretary may affirm, modify, or" },
+        { kind := .effect, who := "Secretary decision", what := "constitutes final agency action", refs := [⟨UsLaw.Usc.T5.«s704», "", none⟩], quote := "Such decision by the Secretary shall" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s2570_130 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.130»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.130», "", none⟩, rules := [{ kind := .effect, who := "rules of practice", what := "apply to 502(c)(7) civil penalty proceedings", scope := "502(c)(7) proceedings", refs := [⟨UsLaw.Cfr.T29.«s2570.131», "n", some 13⟩], quote := "" },
+        { kind := .effect, who := "Part 18 rules", what := "apply except as modified by this subpart", quote := "" },
+        { kind := .duty, who := "parties", what := "make every effort to avoid delay", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s2570_131 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.131»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.131», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.131», "a", some 0⟩, rules := [{ kind := .definition, who := "Adjudicatory proceeding", what := "judicial-type proceeding before administrative law judge leading to final order", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.131», "b", some 1⟩, rules := [{ kind := .definition, who := "Administrative law judge", what := "administrative law judge appointed pursuant to 5 U.S.C. 3105", refs := [⟨UsLaw.Usc.T5.«s3105», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.131», "c", some 2⟩, rules := [{ kind := .definition, who := "Answer", what := "written statement supported by reference to specific circumstances or facts", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-7», "g", some 10⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.131», "d", some 3⟩, rules := [{ kind := .definition, who := "Commencement of proceeding", what := "filing of an answer by the respondent", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.131», "e", some 4⟩, rules := [{ kind := .definition, who := "Consent agreement", what := "written document containing specified proposed remedy or relief acceptable to Department", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.131», "f", some 5⟩, rules := [{ kind := .definition, who := "ERISA", what := "Employee Retirement Income Security Act of 1974, as amended", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.131», "g", some 6⟩, rules := [{ kind := .definition, who := "Final order", what := "final decision or action of Department concerning penalty assessment", refs := [⟨UsLaw.Usc.T5.«s704», "", none⟩, ⟨UsLaw.Cfr.T29.«s2560.502c-7», "e", some 8⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.131», "h", some 7⟩, rules := [{ kind := .definition, who := "Hearing", what := "proceeding part involving submission of evidence to administrative law judge", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.131», "i", some 8⟩, rules := [{ kind := .definition, who := "Order", what := "whole or part of final disposition under ERISA 502(c)(7)", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.131», "j", some 9⟩, rules := [{ kind := .definition, who := "Party", what := "person or agency named or admitted as party to proceeding", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.131», "k", some 10⟩, rules := [{ kind := .definition, who := "Person", what := "individual, partnership, corporation, employee benefit plan, association, or entity", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.131», "l", some 11⟩, rules := [{ kind := .definition, who := "Petition", what := "written request made by person or party for affirmative action", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.131», "m", some 12⟩, rules := [{ kind := .definition, who := "Pleading", what := "notice, answer, supplement, amendment, and permitted reply", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-7», "g", some 10⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.131», "n", some 13⟩, rules := [{ kind := .definition, who := "502(c)(7) civil penalty proceeding", what := "adjudicatory proceeding relating to ERISA 502(c)(7) civil penalty assessment", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.131», "o", some 14⟩, rules := [{ kind := .definition, who := "Respondent", what := "party against whom Department seeks civil sanction under ERISA 502(c)(7)", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.131», "p", some 15⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of Labor and authorized delegates", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.131», "q", some 16⟩, rules := [{ kind := .definition, who := "Solicitor", what := "Solicitor of Labor or delegate", quote := "" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s2570_132 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.132»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.132», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.132», "a", some 0⟩, rules := [{ kind := .procedure, who := "filer", what := "deliver or mail documents to Chief Docket Clerk or Regional Office", quote := "" },
+        { kind := .duty, who := "server", what := "serve copies of all documents on all parties of record", quote := "" },
+        { kind := .duty, who := "filer", what := "ensure each document filed is clear and legible", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.132», "b", some 1⟩, rules := [{ kind := .procedure, who := "party", what := "file documents with OALJ with copy to all other parties", quote := "" },
+        { kind := .duty, who := "server", what := "serve represented party upon the attorney", cond := ["party is represented by attorney"], quote := "" },
+        { kind := .permission, who := "server", what := "serve party by personal delivery or mailing to last known address", quote := "" },
+        { kind := .procedure, who := "server", what := "deliver service on Department to Associate Solicitor, Plan Benefits Security Division", quote := "" },
+        { kind := .duty, who := "person serving document", what := "certify to manner and date of service", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.132», "c", some 2⟩, rules := [{ kind := .procedure, who := "Office of Administrative Law Judges", what := "serve orders, decisions, and documents by regular mail", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.132», "d/1", some 4⟩, rules := [{ kind := .duty, who := "filer", what := "include specified agency, title, docket number, designation, signature, address, phone", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.132», "d/2", some 5⟩, rules := [{ kind := .prohibition, who := "Office of Administrative Law Judges", what := "accept illegible documents", quote := "" },
+        { kind := .permission, who := "filer", what := "reproduce papers by any duplicating process yielding clear legible copies", quote := "" }] }],
+    worded := [none, some 0, some 1, some 2, some 4, some 5] }
+
+noncomputable def c_s2570_133 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.133»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.133», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.133», "a", some 0⟩, rules := [{ kind := .definition, who := "party", what := "natural person, corporation, benefit plan, association, firm, partnership, trustee, agency", quote := "" },
+        { kind := .effect, who := "target of penalty", what := "designated as respondent", quote := "" },
+        { kind := .effect, who := "Department", what := "designated as complainant", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.133», "b", some 1⟩, rules := [{ kind := .power, who := "administrative law judge", what := "permit other persons or organizations to participate as parties", cond := ["directly adversely affected", "contribute materially", "interest not adequately represented"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.133», "c", some 2⟩, rules := [{ kind := .procedure, who := "non-respondent applicant", what := "submit petition to participate within 15 days of knowing proceeding", when := "within 15 days of knowledge", refs := [⟨UsLaw.Cfr.T29.«s2570.133», "c/1", some 3⟩, ⟨UsLaw.Cfr.T29.«s2570.133», "c/2", some 4⟩, ⟨UsLaw.Cfr.T29.«s2570.133», "c/3", some 5⟩, ⟨UsLaw.Cfr.T29.«s2570.133», "c/4", some 6⟩, ⟨UsLaw.Cfr.T29.«s2570.133», "c/5", some 7⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.133», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.133», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.133», "c/3", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.133», "c/4", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.133», "c/5", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.133», "d", some 8⟩, rules := [{ kind := .procedure, who := "party", what := "file objections to petition within 15 days of filing", when := "within 15 days of filing", quote := "" },
+        { kind := .duty, who := "administrative law judge", what := "determine petitioner interest and permit or deny participation", cond := ["objections to petition are filed"], refs := [⟨UsLaw.Cfr.T29.«s2570.133», "b", some 1⟩], quote := "" },
+        { kind := .power, who := "administrative law judge", what := "request petitioners designate single representative or recognize one or more", quote := "" },
+        { kind := .duty, who := "administrative law judge", what := "give written notice of decision with reasons or grounds", quote := "" },
+        { kind := .duty, who := "administrative law judge", what := "treat denied petition as request for participation as amicus curiae", cond := ["petition is denied"], quote := "" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s2570_134 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.134»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.134», "", none⟩, rules := [{ kind := .effect, who := "respondent failure to answer", what := "waives right to appear and admits alleged facts", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-7», "g", some 10⟩, ⟨UsLaw.Cfr.T29.«s2560.502c-7», "h", some 13⟩], quote := "" },
+        { kind := .effect, who := "notice of determination", what := "becomes final order of Secretary 45 days after service", when := "45 days from service date", refs := [⟨UsLaw.Cfr.T29.«s2570.131», "g", some 6⟩], quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s2570_135 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.135»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.135», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.135», "a", some 0⟩, rules := [{ kind := .permission, who := "parties", what := "jointly move to defer hearing for settlement negotiation", when := "at least 5 days before hearing", quote := "" },
+        { kind := .power, who := "administrative law judge", what := "allow and set duration of hearing deferral in discretion", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.135», "b", some 1⟩, rules := [{ kind := .duty, who := "consenting parties", what := "include specified waiver, record, effect, and finality provisions in agreement", refs := [⟨UsLaw.Cfr.T29.«s2570.135», "b/1", some 2⟩, ⟨UsLaw.Cfr.T29.«s2570.135», "b/2", some 3⟩, ⟨UsLaw.Cfr.T29.«s2570.135», "b/3", some 4⟩, ⟨UsLaw.Cfr.T29.«s2570.135», "b/4", some 5⟩, ⟨UsLaw.Cfr.T29.«s2570.135», "b/5", some 6⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.135», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.135», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.135», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.135», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.135», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.135», "c", some 7⟩, rules := [{ kind := .permission, who := "parties or counsel", what := "submit proposed agreement, notify of settlement, or report impasse", when := "at least 5 days before hearing", refs := [⟨UsLaw.Cfr.T29.«s2570.135», "c/1", some 8⟩, ⟨UsLaw.Cfr.T29.«s2570.135», "c/2", some 9⟩, ⟨UsLaw.Cfr.T29.«s2570.135», "c/3", some 10⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.135», "c/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.135», "c/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.135», "c/3", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.135», "d", some 11⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "issue decision incorporating findings and agreement within 30 days", when := "within 30 days of receipt", refs := [⟨UsLaw.Usc.T5.«s704», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.135», "e", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.135», "e/1", some 13⟩, rules := [{ kind := .duty, who := "submitting parties", what := "provide notice and copy of proposed settlement to non-consenting parties", when := "at time submitted to ALJ", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.135», "e/2", some 14⟩, rules := [{ kind := .right, who := "non-consenting party", what := "file objections to proposed settlement within 15 days", when := "within 15 days", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.135», "e/3", some 15⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "decide whether to sign or reject proposed settlement within 30 days", when := "within 30 days after objections", quote := "" },
+        { kind := .power, who := "administrative law judge", what := "establish procedures to receive additional evidence", cond := ["record lacks substantial evidence", "genuine material fact issue"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.135», "e/4", some 16⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "incorporate consent agreement into decision", cond := ["no objections or ALJ signs after reviewing objections"], refs := [⟨UsLaw.Cfr.T29.«s2570.135», "d", some 11⟩], quote := "" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s2570_136 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.136»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.136», "", none⟩, rules := [{ kind := .effect, who := "discovery scope", what := "applies in lieu of 29 CFR 18.14 for 502(c)(7) proceedings", refs := [⟨UsLaw.Cfr.T29.«s18.14», "", none⟩], quote := "this section shall apply in lieu" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.136», "a", some 0⟩, rules := [{ kind := .permission, who := "party", what := "file motion to conduct discovery with administrative law judge", quote := "" },
+        { kind := .duty, who := "administrative law judge", what := "grant discovery motion only upon showing of good cause", quote := "" },
+        { kind := .duty, who := "administrative law judge", what := "expressly limit discovery scope and terms to good cause shown", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.136», "b", some 1⟩, rules := [{ kind := .permission, who := "party", what := "obtain work product discovery only upon showing substantial need and hardship", quote := "" },
+        { kind := .duty, who := "administrative law judge", what := "protect against disclosure of mental impressions, conclusions, opinions, legal theories", quote := "" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s2570_137 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.137»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.137», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.137», "a/1", some 1⟩, rules := [{ kind := .power, who := "administrative law judge", what := "issue summary decision when no material fact issue raised", refs := [⟨UsLaw.Cfr.T29.«s2570.139», "", none⟩, ⟨UsLaw.Cfr.T29.«s2570.141», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.137», "a/2", some 2⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "include findings, conclusions, reasons, and order terms in summary decision", refs := [⟨UsLaw.Cfr.T29.«s2570.137», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T29.«s2570.137», "a/2/ii", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.137», "a/2/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.137», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.137», "a/3", some 5⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "serve copy of summary decision on each party", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.137», "b", some 6⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "set case for evidentiary hearing when genuine material fact issue raised", quote := "" },
+        { kind := .power, who := "administrative law judge", what := "set case for evidentiary hearing in any other case", quote := "" }] }],
+    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s2570_138 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.138»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.138», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.138», "a", some 0⟩, rules := [{ kind := .permission, who := "party", what := "file proposed findings, conclusions, order, and supporting brief", when := "within 20 days of transcript", quote := "" },
+        { kind := .duty, who := "filing party", what := "serve proposals and briefs on all parties", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.138», "b", some 1⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "make decision based upon whole record with findings and reasons", when := "within reasonable time or 30 days", refs := [⟨UsLaw.Usc.T5.«s704», "", none⟩, ⟨UsLaw.Cfr.T29.«s2570.139», "", none⟩, ⟨UsLaw.Cfr.T29.«s2570.141», "", none⟩], quote := "" },
+        { kind := .effect, who := "civil penalty", what := "limited to penalty expressly provided in ERISA 502(c)(7)", scope := "contested case", quote := "" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s2570_139 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.139»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.139», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "review decision of administrative law judge", cond := ["party appeals within 20 days"], refs := [⟨UsLaw.Usc.T5.«s704», "", none⟩], quote := "" },
+        { kind := .effect, who := "administrative law judge decision", what := "becomes final agency action unless appealed within 20 days", refs := [⟨UsLaw.Usc.T5.«s704», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.139», "b", some 1⟩, rules := [{ kind := .duty, who := "appellant", what := "state specific issues for review and serve notice on all parties", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.139», "c", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "request Chief Administrative Law Judge submit copy of entire record", when := "upon receipt of notice of appeal", quote := "" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s2570_140 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.140»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.140», "", none⟩, rules := [{ kind := .effect, who := "Secretary review", what := "limited to review of record without de novo proceeding", quote := "" },
+        { kind := .prohibition, who := "Secretary and parties", what := "hold oral argument", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s2570_141 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.141»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.141», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish and serve briefing schedule on all parties", when := "upon receipt of notice", quote := "" },
+        { kind := .power, who := "Secretary", what := "permit submission of reply briefs upon motion", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.141», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "promptly issue decision affirming, modifying, or setting aside ALJ decision", refs := [⟨UsLaw.Usc.T5.«s704», "", none⟩], quote := "" },
+        { kind := .power, who := "Secretary", what := "affirm, modify, or set aside decision on appeal", quote := "" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s2570_150 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.150»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.150», "", none⟩, rules := [{ kind := .effect, who := "subpart H rules", what := "apply to section 3(40) Finding Proceedings", scope := "ERISA section 3(40) matters", refs := [⟨UsLaw.Cfr.T29.«s2570.152», "g", some 10⟩], quote := "" },
+        { kind := .duty, who := "parties", what := "make every effort to avoid delay", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s2570_151 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.151»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.151», "", none⟩, rules := [{ kind := .permission, who := "plan or arrangement", what := "petition Secretary for finding under ERISA 3(40)(A)(i)", cond := ["attempt to assert state jurisdiction or apply state law"], refs := [⟨UsLaw.Usc.T29.«s1002», "40/A/i", some 148⟩, ⟨UsLaw.Usc.T29.«s1003», "", none⟩], quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s2570_152 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.152»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.152», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.152», "a", some 0⟩, rules := [{ kind := .definition, who := "ERISA", what := "Employee Retirement Income Security Act of 1974, et seq., as amended", refs := [⟨UsLaw.Usc.T29.«s1001», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.152», "b", some 1⟩, rules := [{ kind := .definition, who := "Order", what := "whole or part of final disposition by ALJ under ERISA 3(40)", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.152», "c", some 2⟩, rules := [{ kind := .definition, who := "Petition", what := "written request for finding by Secretary under ERISA 3(40)", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.152», "d", some 3⟩, rules := [{ kind := .definition, who := "Petitioner", what := "plan or arrangement filing petition", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.152», "e", some 4⟩, rules := [{ kind := .definition, who := "Respondent", what := "state entity, jurisdiction assertor, Secretary of Labor, or intervening state", refs := [⟨UsLaw.Cfr.T29.«s2570.153», "", none⟩, ⟨UsLaw.Cfr.T29.«s2570.153», "b", some 1⟩, ⟨UsLaw.Cfr.T29.«s2570.152», "e/1", some 5⟩, ⟨UsLaw.Cfr.T29.«s2570.152», "e/2", some 6⟩, ⟨UsLaw.Cfr.T29.«s2570.152», "e/3", some 7⟩, ⟨UsLaw.Cfr.T29.«s2570.152», "e/4", some 8⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.152», "e/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.152», "e/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.152», "e/3", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.152», "e/4", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.152», "f", some 9⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of Labor and authorized EBSA delegates", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.152», "g", some 10⟩, rules := [{ kind := .definition, who := "Section 3(40) Finding Proceeding", what := "OALJ proceeding relating to finding collective bargaining agreement status", quote := "" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s2570_153 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.153»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.153», "", none⟩, rules := [{ kind := .effect, who := "/us/cfr/t29/s2570.153", what := "apply instead of 29 CFR 18.10", scope := "section 3(40) Finding Proceedings", refs := [⟨UsLaw.Cfr.T29.«s18.10», "", none⟩], quote := "this section shall apply instead of" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.153», "a", some 0⟩, rules := [{ kind := .definition, who := "party", what := "petitioner and respondents", scope := "Section 3(40) Finding Proceeding", quote := "means the petitioner and the respondents" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.153», "b", some 1⟩, rules := [{ kind := .permission, who := "states not named in petition", what := "participate as parties", when := "prior to response filing date", quote := "may participate as parties in a" },
+        { kind := .permission, who := "state not named in petition", what := "intervene as a party", cond := ["all parties consent or ordered by ALJ"], when := "after date for service of responses", quote := "may intervene as a party only with" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.153», "c", some 2⟩, rules := [{ kind := .duty, who := "petitioner", what := "name Secretary of Labor as respondent", scope := "all actions", quote := "Secretary of Labor shall be named as" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.153», "d", some 3⟩, rules := [{ kind := .power, who := "ALJ", what := "deny opportunity to present evidence", cond := ["party fails to comply with order"], quote := "result in the denial of the opportunity" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s2570_154 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.154»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.154», "a", some 0⟩, rules := [{ kind := .duty, who := "person seeking finding under ERISA section 3(40)", what := "file written petition with Chief Docket Clerk OALJ", refs := [⟨UsLaw.Usc.T29.«s1002», "40", some 146⟩], quote := "must file a written petition by delivering" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.154», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.154», "b/1", some 2⟩, rules := [{ kind := .duty, who := "petitioner", what := "provide name and address of entity", quote := "Provide the name and address of the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.154», "b/2", some 3⟩, rules := [{ kind := .duty, who := "petitioner", what := "provide names and addresses of plan administrator and sponsor", quote := "Provide the names and addresses of the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.154», "b/3", some 4⟩, rules := [{ kind := .duty, who := "petitioner", what := "identify asserted states and provide official names and addresses", quote := "Identify the state or states whose law" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.154», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.154», "b/4/i", some 6⟩, rules := [{ kind := .duty, who := "petitioner", what := "include evidence showing state jurisdiction asserted or process commenced", quote := "State jurisdiction has been asserted over" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.154», "b/4/ii", some 7⟩, rules := [{ kind := .duty, who := "petitioner", what := "include evidence showing petitioner is covered employee welfare benefit plan", refs := [⟨UsLaw.Usc.T29.«s1002», "1", some 0⟩, ⟨UsLaw.Cfr.T29.«s2510.3-1», "", none⟩, ⟨UsLaw.Usc.T29.«s1003», "", none⟩], quote := "petitioner is an employee welfare benefit plan" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.154», "b/4/iii", some 8⟩, rules := [{ kind := .duty, who := "petitioner", what := "include evidence showing petitioner provides benefits to employees of multiple employers", refs := [⟨UsLaw.Usc.T29.«s1002», "1", some 0⟩], quote := "petitioner is established or maintained for the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.154», "b/4/iv", some 9⟩, rules := [{ kind := .duty, who := "petitioner", what := "include evidence showing petitioner satisfies criteria in 29 CFR 2510.3-40(b)", refs := [⟨UsLaw.Cfr.T29.«s2510.3-40», "b", some 1⟩], quote := "satisfies the criteria in 29 CFR" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.154», "b/4/v", some 10⟩, rules := [{ kind := .duty, who := "petitioner", what := "include evidence showing service made under § 2570.155", refs := [⟨UsLaw.Cfr.T29.«s2570.155», "", none⟩], quote := "Service has been made as provided in" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.154», "b/5", some 11⟩, rules := [{ kind := .duty, who := "affiant", what := "set forth admissible facts and show competence to testify", refs := [⟨UsLaw.Cfr.T29.«s2570.154», "b/4", some 5⟩], quote := "affidavits shall set forth such facts as" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s2570_155 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.155»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.155», "", none⟩, rules := [{ kind := .effect, who := "/us/cfr/t29/s2570.155", what := "apply instead of 29 CFR 18.3", scope := "section 3(40) proceedings", quote := "this section shall apply instead of" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.155», "a", some 0⟩, rules := [{ kind := .duty, who := "person filing", what := "serve copies of all documents on all parties of record", quote := "Copies of all documents shall be served" },
+        { kind := .procedure, who := "person filing", what := "deliver or mail documents to Chief Docket Clerk OALJ", quote := "delivered or mailed to the Chief Docket" },
+        { kind := .duty, who := "person filing", what := "ensure each document filed is clear and legible", quote := "Each document filed shall be clear and" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.155», "b", some 1⟩, rules := [{ kind := .duty, who := "party filing", what := "file documents with OALJ and serve copy on all parties", quote := "All motions, petitions, pleadings, briefs, or" },
+        { kind := .duty, who := "person serving", what := "serve attorney when party is represented by attorney", cond := ["party is represented by attorney"], quote := "service shall be made upon the attorney" },
+        { kind := .permission, who := "person serving", what := "serve party by personal delivery or prepaid first class mail", quote := "may be made by personal delivery or" },
+        { kind := .duty, who := "person serving", what := "serve Secretary by delivery to Associate Solicitor Plan Benefits Security Division", quote := "Secretary shall be served by delivery to" },
+        { kind := .duty, who := "person serving", what := "certify manner and date of service", quote := "person serving the document shall certify to" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.155», "c", some 2⟩, rules := [{ kind := .duty, who := "Office of Administrative Law Judges", what := "serve orders decisions and documents by regular mail", quote := "Service of orders, decisions and all other" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.155», "d", some 3⟩, rules := [{ kind := .duty, who := "person preparing pleading", what := "include required agency name, proceeding title, docket number, and type", quote := "Every pleading shall contain information indicating the" },
+        { kind := .duty, who := "person preparing pleading", what := "sign pleading and include address and telephone number", quote := "pleading or paper shall be signed and" },
+        { kind := .prohibition, who := "Office of Administrative Law Judges", what := "accept illegible documents", quote := "Illegible documents, whether handwritten, typewritten, photocopies," },
+        { kind := .permission, who := "person preparing pleading", what := "reproduce papers by any duplicating process", cond := ["all copies are clear and legible"], quote := "Papers may be reproduced by any duplicating" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s2570_156 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.156»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.156», "", none⟩, rules := [{ kind := .effect, who := "/us/cfr/t29/s2570.156", what := "apply instead of 29 CFR 18.42", scope := "section 3(40) Finding Proceedings", refs := [⟨UsLaw.Cfr.T29.«s18.42», "", none⟩], quote := "this section shall apply instead of" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.156», "a", some 0⟩, rules := [{ kind := .permission, who := "party", what := "move to advance scheduling of proceeding and discovery", when := "at any time after commencement", quote := "any party may move to advance the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.156», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.156», "b/1", some 2⟩, rules := [{ kind := .duty, who := "party filing motion", what := "make motion in writing", exc := ["proceedings directed by Chief ALJ or ALJ"], refs := [⟨UsLaw.Cfr.T29.«s2570.156», "b", some 1⟩], quote := "Make the motion in writing" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.156», "b/2", some 3⟩, rules := [{ kind := .duty, who := "party filing motion", what := "describe circumstances justifying advancement", exc := ["proceedings directed by Chief ALJ or ALJ"], refs := [⟨UsLaw.Cfr.T29.«s2570.156», "b", some 1⟩], quote := "Describe the circumstances justifying advancement" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.156», "b/3", some 4⟩, rules := [{ kind := .duty, who := "party filing motion", what := "describe irreparable harm resulting from non-grant", exc := ["proceedings directed by Chief ALJ or ALJ"], refs := [⟨UsLaw.Cfr.T29.«s2570.156», "b", some 1⟩], quote := "Describe the irreparable harm that would result" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.156», "b/4", some 5⟩, rules := [{ kind := .duty, who := "party filing motion", what := "incorporate affidavits supporting representations of fact", exc := ["proceedings directed by Chief ALJ or ALJ"], refs := [⟨UsLaw.Cfr.T29.«s2570.156», "b", some 1⟩], quote := "Incorporate in the motion affidavits to" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.156», "c", some 6⟩, rules := [{ kind := .procedure, who := "party moving", what := "serve motion by personal delivery or facsimile followed by mail", quote := "Service of a motion under this section" },
+        { kind := .effect, who := "service of motion", what := "complete upon personal delivery or mailing", quote := "Service is complete upon personal delivery or" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.156», "d", some 7⟩, rules := [{ kind := .right, who := "party to proceeding", what := "ten days from service to file opposition to motion", exc := ["proceedings required or otherwise directed by ALJ"], amt := "10 days", quote := "shall have ten (10) days from" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.156», "e", some 8⟩, rules := [{ kind := .power, who := "administrative law judge", what := "advance pleading schedules discovery prehearing conferences and hearing", when := "following timely receipt of response statements", quote := "administrative law judge may advance pleading schedules" },
+        { kind := .prohibition, who := "administrative law judge", what := "schedule hearing on merits with under five working days notice", exc := ["all parties consent to earlier hearing"], amt := "5 working days", quote := "shall not be scheduled with less than" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.156», "f", some 9⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "issue decision within twenty days", when := "within 20 days after transcript receipt", amt := "20 days", quote := "decision of the administrative law judge shall" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s2570_157 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.157»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.157», "", none⟩, rules := [{ kind := .effect, who := "petitioner", what := "burden of proof as to meeting 29 CFR 2510.3-40", scope := "final decision under § 2570.158 or § 2570.159", refs := [⟨UsLaw.Cfr.T29.«s2570.158», "", none⟩, ⟨UsLaw.Cfr.T29.«s2570.159», "", none⟩, ⟨UsLaw.Cfr.T29.«s2510.3-40», "", none⟩], quote := "petitioner shall have the burden of proof" }] }],
+    worded := [none] }
+
+noncomputable def c_s2570_158 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.158»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.158», "", none⟩, rules := [{ kind := .effect, who := "/us/cfr/t29/s2570.158", what := "apply instead of 29 CFR 18.57", scope := "section 3(40) finding proceedings", refs := [⟨UsLaw.Cfr.T29.«s18.57», "", none⟩], quote := "this section shall apply instead of" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.158», "a", some 0⟩, rules := [{ kind := .permission, who := "party", what := "file proposed findings conclusions order and brief", when := "within 20 days of transcript filing", amt := "20 days", refs := [⟨UsLaw.Cfr.T29.«s18.55», "", none⟩], quote := "each party may file with the administrative" },
+        { kind := .duty, who := "party filing proposals", what := "serve proposals and brief on all parties", quote := "Such proposals and brief shall be served" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.158», "b", some 1⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "notify parties of wish to hear oral argument", cond := ["written briefs or findings believed unnecessary"], when := "at opening of hearing or soon thereafter", quote := "administrative law judge shall notify the parties" },
+        { kind := .duty, who := "administrative law judge", what := "issue decision at close of argument or within 30 days", when := "at close or within 30 days", amt := "30 days", quote := "shall issue his or her decision at" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.158», "c", some 2⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "make decision based on whole record", when := "within 30 days or soon after", amt := "30 days", refs := [⟨UsLaw.Cfr.T29.«s2510.3-40», "", none⟩, ⟨UsLaw.Usc.T29.«s1002», "40", some 146⟩], quote := "administrative law judge shall make his or" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s2570_159 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.159»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.159», "a", some 0⟩, rules := [{ kind := .right, who := "party", what := "request review by Secretary of appealable ALJ decision", quote := "A request for review by the Secretary" },
+        { kind := .procedure, who := "party requesting review", what := "file request within 20 days of final decision", amt := "20 days", refs := [⟨UsLaw.Usc.T5.«s701», "", none⟩], quote := "must be filed within 20 days of" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.159», "b", some 1⟩, rules := [{ kind := .duty, who := "party requesting review", what := "state issues with specificity and serve on all parties", quote := "request for review by the Secretary shall" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.159», "c", some 2⟩, rules := [{ kind := .procedure, who := "Secretary", what := "review record established by administrative law judge without de novo proceeding", quote := "review by the Secretary shall not be" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.159», "d", some 3⟩, rules := [{ kind := .power, who := "Secretary", what := "allow submission of supplemental briefs by parties", quote := "Secretary may, in his or her discretion," }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.159», "e", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "issue decision affirming, modifying, or setting aside ALJ decision", refs := [⟨UsLaw.Usc.T5.«s704», "", none⟩], quote := "Secretary shall issue a decision as promptly" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s2570_160 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.160»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.160», "", none⟩, rules := [{ kind := .effect, who := "/us/cfr/t29/pt2570/sbptI", what := "apply to 502(c)(8) civil penalty proceedings", refs := [⟨UsLaw.Cfr.T29.«s2570.161», "n", some 13⟩, ⟨UsLaw.Usc.T29.«s1132», "c/8", some 30⟩], quote := "rules of practice set forth in this" },
+        { kind := .duty, who := "parties", what := "make every effort to avoid delay", scope := "502(c)(8) civil penalty proceedings", quote := "parties shall make every effort to avoid" }] }],
+    worded := [none] }
+
+noncomputable def c_s2570_161 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.161»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.161», "", none⟩, rules := [{ kind := .effect, who := "/us/cfr/t29/s2570.161", what := "apply in lieu of 29 CFR 18.2", scope := "502(c)(8) civil penalty proceedings", quote := "this section shall apply in lieu of" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.161», "a", some 0⟩, rules := [{ kind := .definition, who := "Adjudicatory proceeding", what := "judicial-type proceeding before ALJ leading to final order", quote := "Adjudicatory proceeding means a judicial-type proceeding" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.161», "b", some 1⟩, rules := [{ kind := .definition, who := "Administrative law judge", what := "administrative law judge appointed pursuant to 5 U.S.C. 3105", refs := [⟨UsLaw.Usc.T5.«s3105», "", none⟩], quote := "Administrative law judge means an administrative law" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.161», "c", some 2⟩, rules := [{ kind := .definition, who := "Answer", what := "written statement supported by reference to determination notice facts", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-8», "g", some 10⟩], quote := "Answer means a written statement that is" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.161», "d", some 3⟩, rules := [{ kind := .definition, who := "Commencement of proceeding", what := "filing of an answer by respondent", quote := "Commencement of proceeding is the filing of" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.161», "e", some 4⟩, rules := [{ kind := .definition, who := "Consent agreement", what := "written document containing proposed remedy acceptable to Department and parties", quote := "Consent agreement means any written document containing" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.161», "f", some 5⟩, rules := [{ kind := .definition, who := "ERISA", what := "Employee Retirement Income Security Act of 1974, as amended", quote := "ERISA means the Employee Retirement Income Security" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.161», "g", some 6⟩, rules := [{ kind := .definition, who := "Final order", what := "final decision or action of Department regarding civil penalty assessment", refs := [⟨UsLaw.Usc.T29.«s1132», "c/8", some 30⟩, ⟨UsLaw.Cfr.T29.«s2560.502c-8», "e", some 8⟩, ⟨UsLaw.Usc.T5.«s704», "", none⟩], quote := "Final order means the final decision or" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.161», "h", some 7⟩, rules := [{ kind := .definition, who := "Hearing", what := "proceeding part involving evidence submission to ALJ", quote := "Hearing means that part of a proceeding" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.161», "i", some 8⟩, rules := [{ kind := .definition, who := "Order", what := "whole or part of final disposition under ERISA 502(c)(8)", refs := [⟨UsLaw.Usc.T29.«s1132», "c/8", some 30⟩], quote := "Order means the whole or any part" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.161», "j", some 9⟩, rules := [{ kind := .definition, who := "Party", what := "person or agency named or admitted as proceeding party", quote := "Party includes a person or agency named" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.161», "k", some 10⟩, rules := [{ kind := .definition, who := "Person", what := "individual, partnership, corporation, employee benefit plan, or other entity", quote := "Person includes an individual, partnership, corporation," }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.161», "l", some 11⟩, rules := [{ kind := .definition, who := "Petition", what := "written request by person or party for affirmative action", quote := "Petition means a written request, made by" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.161», "m", some 12⟩, rules := [{ kind := .definition, who := "Pleading", what := "determination notice, answer, supplement, amendment, and permitted replies", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-8», "g", some 10⟩], quote := "Pleading means the notice as defined in" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.161», "n", some 13⟩, rules := [{ kind := .definition, who := "502(c)(8) civil penalty proceeding", what := "adjudicatory proceeding relating to civil penalty under ERISA 502(c)(8)", refs := [⟨UsLaw.Usc.T29.«s1132», "c/8", some 30⟩], quote := "502(c)(8) civil penalty proceeding means an" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.161», "o", some 14⟩, rules := [{ kind := .definition, who := "Respondent", what := "party against whom Department seeks civil sanction under ERISA 502(c)(8)", refs := [⟨UsLaw.Usc.T29.«s1132», "c/8", some 30⟩], quote := "Respondent means the party against whom the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.161», "p", some 15⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of Labor and designated officials", quote := "Secretary means the Secretary of Labor and" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.161», "q", some 16⟩, rules := [{ kind := .definition, who := "Solicitor", what := "Solicitor of Labor or delegate", quote := "Solicitor means the Solicitor of Labor or" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s2570_162 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.162»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.162», "", none⟩, rules := [{ kind := .effect, who := "/us/cfr/t29/s2570.162", what := "apply in lieu of 29 CFR 18.3", scope := "502(c)(8) penalty proceedings", quote := "this section shall apply in lieu of" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.162», "a", some 0⟩, rules := [{ kind := .duty, who := "person filing", what := "serve copies of all documents on all parties of record", quote := "Copies of all documents shall be served" },
+        { kind := .procedure, who := "person filing", what := "deliver or mail documents to Chief Docket Clerk OALJ", quote := "delivered or mailed to the Chief Docket" },
+        { kind := .duty, who := "person filing", what := "ensure each document filed is clear and legible", quote := "Each document filed shall be clear and" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.162», "b", some 1⟩, rules := [{ kind := .duty, who := "party filing", what := "file documents with OALJ with copies to all parties", quote := "All motions, petitions, pleadings, briefs, or" },
+        { kind := .duty, who := "person serving", what := "serve attorney when party is represented by attorney", cond := ["party is represented by attorney"], quote := "service shall be made upon the attorney" },
+        { kind := .permission, who := "person serving", what := "serve document by personal delivery or mailing", quote := "may be made by personal delivery or" },
+        { kind := .duty, who := "person serving", what := "serve Department by delivery to Associate Solicitor Plan Benefits Security Division", refs := [⟨UsLaw.Usc.T29.«s1132», "c/8", some 30⟩], quote := "Department shall be served by delivery to" },
+        { kind := .duty, who := "person serving", what := "certify manner and date of service", quote := "person serving the document shall certify to" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.162», "c", some 2⟩, rules := [{ kind := .duty, who := "Office of Administrative Law Judges", what := "serve orders decisions and documents by regular mail", quote := "Service of orders, decisions and all other" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.162», "d/1", some 4⟩, rules := [{ kind := .duty, who := "person preparing pleading", what := "include required agency name, proceeding title, docket number, and type", quote := "Every pleading shall contain information indicating the" },
+        { kind := .duty, who := "person preparing pleading", what := "sign pleading and include address and telephone number", quote := "pleading or paper shall be signed and" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.162», "d/2", some 5⟩, rules := [{ kind := .prohibition, who := "Office of Administrative Law Judges", what := "accept illegible documents", quote := "Illegible documents, whether handwritten, typewritten, photocopied," },
+        { kind := .permission, who := "person preparing pleading", what := "reproduce papers by any duplicating process", cond := ["all copies are clear and legible"], quote := "Papers may be reproduced by any duplicating" }] }],
+    worded := [none, some 0, some 1, some 2, some 4, some 5] }
+
+noncomputable def c_s2570_163 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.163»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.163», "", none⟩, rules := [{ kind := .effect, who := "/us/cfr/t29/s2570.163", what := "apply in lieu of 29 CFR 18.10", scope := "502(c)(8) civil penalty proceedings", refs := [⟨UsLaw.Cfr.T29.«s18.10», "", none⟩], quote := "this section shall apply in lieu of" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.163», "a", some 0⟩, rules := [{ kind := .definition, who := "party", what := "entity against whom penalty sought or Department", scope := "502(c)(8) civil penalty proceedings", quote := "party” wherever used in this subpart" },
+        { kind := .effect, who := "target of civil penalty", what := "designated as respondent", scope := "502(c)(8) civil penalty proceedings", quote := "penalty is sought shall be designated as" },
+        { kind := .effect, who := "Department", what := "designated as complainant", scope := "502(c)(8) civil penalty proceedings", quote := "Department shall be designated as the “complainant" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.163», "b", some 1⟩, rules := [{ kind := .permission, who := "other persons or organizations", what := "participate as parties", cond := ["ALJ makes required adverse effect, contribution, and adequacy findings"], quote := "permitted to participate as parties only if" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.163», "c", some 2⟩, rules := [{ kind := .procedure, who := "non-respondent wishing to participate", what := "file petition with ALJ within 15 days of knowledge", amt := "15 days", refs := [⟨UsLaw.Cfr.T29.«s2570.163», "c/1", some 3⟩, ⟨UsLaw.Cfr.T29.«s2570.163», "c/2", some 4⟩, ⟨UsLaw.Cfr.T29.«s2570.163», "c/3", some 5⟩, ⟨UsLaw.Cfr.T29.«s2570.163», "c/4", some 6⟩, ⟨UsLaw.Cfr.T29.«s2570.163», "c/5", some 7⟩], quote := "submit a petition to the administrative law" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.163», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.163», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.163», "c/3", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.163», "c/4", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.163», "c/5", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.163», "d", some 8⟩, rules := [{ kind := .right, who := "party", what := "file objections to petition within 15 days of filing", amt := "15 days", quote := "Objections to the petition may be filed" },
+        { kind := .power, who := "administrative law judge", what := "determine party participation and request single representative for common interests", refs := [⟨UsLaw.Cfr.T29.«s2570.163», "b", some 1⟩], quote := "administrative law judge shall then determine" },
+        { kind := .duty, who := "administrative law judge", what := "give written notice of decision and treat denied petition as amicus", quote := "give each such petitioner, as well as" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s2570_164 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.164»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.164», "", none⟩, rules := [{ kind := .effect, who := "/us/cfr/t29/s2570.164", what := "apply in lieu of 29 CFR 18.5(a) and (b)", scope := "502(c)(8) civil penalty proceedings", quote := "apply in lieu of § 18.5(a)" },
+        { kind := .effect, who := "respondent", what := "failure to answer waives contest rights and admits alleged facts", cond := ["respondent fails to file timely answer"], refs := [⟨UsLaw.Cfr.T29.«s2560.502c-8», "g", some 10⟩, ⟨UsLaw.Cfr.T29.«s2560.502c-8», "h", some 13⟩, ⟨UsLaw.Usc.T29.«s1132», "c/8", some 30⟩], quote := "deemed to constitute a waiver of his" },
+        { kind := .effect, who := "notice of determination", what := "becomes final order of Secretary 45 days after service", cond := ["respondent fails to file timely answer"], amt := "45 days", refs := [⟨UsLaw.Cfr.T29.«s2570.161», "g", some 6⟩], quote := "notice shall then become the final order" }] }],
+    worded := [none] }
+
+noncomputable def c_s2570_165 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.165»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.165», "", none⟩, rules := [{ kind := .effect, who := "29 CFR 2570.165", what := "applies in lieu of 29 CFR 18.9", scope := "502(c)(8) civil penalty proceedings", quote := "following shall apply in lieu of § 18.9" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.165», "a", some 0⟩, rules := [{ kind := .permission, who := "parties", what := "move jointly to defer hearing for settlement negotiations", when := ">= 5 days before hearing date", scope := "502(c)(8) civil penalty proceedings", quote := "parties jointly may move to defer" },
+        { kind := .power, who := "administrative law judge", what := "allow deferral of hearing and determine duration", scope := "502(c)(8) civil penalty proceedings", quote := "allowance of such a deferral and the duration" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.165», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.165», "b/1", some 2⟩, rules := [{ kind := .duty, who := "agreement containing consent findings and order", what := "provide order has force of order after hearing", scope := "502(c)(8) civil penalty proceedings", refs := [⟨UsLaw.Cfr.T29.«s2570.165», "b", some 1⟩], quote := "order shall have the same force and effect" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.165», "b/2", some 3⟩, rules := [{ kind := .duty, who := "agreement containing consent findings and order", what := "provide record consists solely of notice and agreement", scope := "502(c)(8) civil penalty proceedings", refs := [⟨UsLaw.Cfr.T29.«s2570.165», "b", some 1⟩], quote := "entire record on which any order may be based" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.165», "b/3", some 4⟩, rules := [{ kind := .duty, who := "agreement containing consent findings and order", what := "provide waiver of further procedural steps before ALJ", scope := "502(c)(8) civil penalty proceedings", refs := [⟨UsLaw.Cfr.T29.«s2570.165», "b", some 1⟩], quote := "waiver of any further procedural steps" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.165», "b/4", some 5⟩, rules := [{ kind := .duty, who := "agreement containing consent findings and order", what := "provide waiver of right to contest validity of order", scope := "502(c)(8) civil penalty proceedings", refs := [⟨UsLaw.Cfr.T29.«s2570.165», "b", some 1⟩], quote := "waiver of any right to challenge or contest" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.165», "b/5", some 6⟩, rules := [{ kind := .duty, who := "agreement containing consent findings and order", what := "provide order and decision shall be final agency action", scope := "502(c)(8) civil penalty proceedings", refs := [⟨UsLaw.Cfr.T29.«s2570.165», "b", some 1⟩], quote := "order and decision of the administrative law judge" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.165», "c", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.165», "c/1", some 8⟩, rules := [{ kind := .permission, who := "parties or counsel", what := "submit proposed agreement containing consent findings and order", when := "on or before negotiation expiration, >= 5 days prehearing", scope := "502(c)(8) civil penalty proceedings", refs := [⟨UsLaw.Cfr.T29.«s2570.165», "c", some 7⟩], quote := "Submit the proposed agreement containing consent findings" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.165», "c/2", some 9⟩, rules := [{ kind := .permission, who := "parties or counsel", what := "notify ALJ of full settlement and agreement to dismiss", when := "on or before negotiation expiration, >= 5 days prehearing", scope := "502(c)(8) civil penalty proceedings", refs := [⟨UsLaw.Cfr.T29.«s2570.165», "c", some 7⟩], quote := "Notify the administrative law judge that the parties" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.165», "c/3", some 10⟩, rules := [{ kind := .permission, who := "parties or counsel", what := "inform ALJ that agreement cannot be reached", when := "on or before negotiation expiration, >= 5 days prehearing", scope := "502(c)(8) civil penalty proceedings", refs := [⟨UsLaw.Cfr.T29.«s2570.165», "c", some 7⟩], quote := "Inform the administrative law judge that agreement cannot" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.165», "d", some 11⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "issue decision incorporating settlement agreement within 30 days", cond := ["settlement agreement submitted within allowed time"], scope := "502(c)(8) civil penalty proceedings", quote := "administrative law judge shall issue a decision" },
+        { kind := .duty, who := "administrative law judge", what := "incorporate all findings, terms, and conditions of settlement", scope := "502(c)(8) civil penalty proceedings", quote := "shall incorporate all of the findings, terms" },
+        { kind := .effect, who := "decision of administrative law judge", what := "becomes final agency action under 5 U.S.C. 704", scope := "502(c)(8) civil penalty proceedings", refs := [⟨UsLaw.Usc.T5.«s704», "", none⟩], quote := "decision shall become final agency action" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.165», "e", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.165», "e/1", some 13⟩, rules := [{ kind := .duty, who := "non-consenting parties", what := "receive notice and copy of proposed settlement upon submission", cond := ["non-consenting parties exist"], scope := "502(c)(8) civil penalty proceedings", refs := [⟨UsLaw.Cfr.T29.«s2570.165», "e", some 12⟩], quote := "non-consenting parties must receive notice, and a copy" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.165», "e/2", some 14⟩, rules := [{ kind := .right, who := "non-consenting party", what := "file objections within 15 days of submission", scope := "502(c)(8) civil penalty proceedings", refs := [⟨UsLaw.Cfr.T29.«s2570.165», "e", some 12⟩], quote := "non-consenting party shall have fifteen (15) days" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.165», "e/3", some 15⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "decide whether to sign or reject settlement within 30 days", cond := ["party submits objection"], scope := "502(c)(8) civil penalty proceedings", refs := [⟨UsLaw.Cfr.T29.«s2570.165», "e", some 12⟩], quote := "administrative law judge shall decide within 30 days" },
+        { kind := .power, who := "administrative law judge", what := "establish procedures to receive additional evidence", cond := ["record lacks substantial evidence or genuine issue exists"], scope := "502(c)(8) civil penalty proceedings", refs := [⟨UsLaw.Cfr.T29.«s2570.165», "e", some 12⟩], quote := "may establish procedures for the purpose of receiving" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.165», "e/4", some 16⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "incorporate consent agreement into decision per paragraph (d)", cond := ["no objections or ALJ decides to sign settlement"], scope := "502(c)(8) civil penalty proceedings", refs := [⟨UsLaw.Cfr.T29.«s2570.165», "d", some 11⟩, ⟨UsLaw.Cfr.T29.«s2570.165», "e", some 12⟩], quote := "administrative law judge shall incorporate the consent agreement" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s2570_166 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.166»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.166», "", none⟩, rules := [{ kind := .effect, who := "29 CFR 2570.166", what := "applies in lieu of 29 CFR 18.14", scope := "502(c)(8) civil penalty proceedings", refs := [⟨UsLaw.Cfr.T29.«s18.14», "", none⟩], quote := "this section shall apply in lieu of § 18.14" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.166», "a", some 0⟩, rules := [{ kind := .permission, who := "party", what := "file motion to conduct discovery with administrative law judge", scope := "502(c)(8) civil penalty proceedings", quote := "party may file a motion to conduct discovery" },
+        { kind := .duty, who := "administrative law judge", what := "grant discovery motion only upon showing of good cause", scope := "502(c)(8) civil penalty proceedings", quote := "motion for discovery shall be granted by the administrative" },
+        { kind := .definition, who := "good cause", what := "showing discovery relates to genuine issue of relevant material fact", scope := "502(c)(8) civil penalty proceedings", quote := "In order to establish “good cause”" },
+        { kind := .duty, who := "administrative law judge", what := "expressly limit scope and terms to good cause shown", scope := "502(c)(8) civil penalty proceedings", quote := "order of the administrative law judge shall expressly limit" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.166», "b", some 1⟩, rules := [{ kind := .permission, who := "party", what := "discover hearing preparation materials of other party's representative", cond := ["substantial need and unable to obtain equivalent without undue hardship"], scope := "502(c)(8) civil penalty proceedings", refs := [⟨UsLaw.Cfr.T29.«s2570.166», "a", some 0⟩], quote := "party may obtain discovery of documents and tangible things" },
+        { kind := .duty, who := "administrative law judge", what := "protect against disclosure of mental impressions, opinions, or legal theories", scope := "502(c)(8) civil penalty proceedings", quote := "administrative law judge shall protect against disclosure of" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s2570_167 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.167»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.167», "", none⟩, rules := [{ kind := .effect, who := "29 CFR 2570.167", what := "applies in lieu of 29 CFR 18.41", scope := "502(c)(8) civil penalty proceedings", refs := [⟨UsLaw.Cfr.T29.«s18.41», "", none⟩], quote := "this section shall apply in lieu of § 18.41" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.167», "a/1", some 1⟩, rules := [{ kind := .power, who := "administrative law judge", what := "issue decision when no genuine issue of material fact raised", scope := "502(c)(8) civil penalty proceedings", refs := [⟨UsLaw.Cfr.T29.«s2570.169», "", none⟩, ⟨UsLaw.Cfr.T29.«s2570.171», "", none⟩], quote := "administrative law judge may issue a decision which" },
+        { kind := .effect, who := "decision under paragraph (a)(1)", what := "becomes final order absent appeal", scope := "502(c)(8) civil penalty proceedings", refs := [⟨UsLaw.Cfr.T29.«s2570.169», "", none⟩, ⟨UsLaw.Cfr.T29.«s2570.171», "", none⟩], quote := "shall become a final order" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.167», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.167», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "include statement of findings of fact, conclusions, and reasons", scope := "502(c)(8) civil penalty proceedings", refs := [⟨UsLaw.Cfr.T29.«s2570.167», "a/2", some 2⟩], quote := "Findings of fact and conclusions of law" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.167», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "include statement of any terms and conditions of rule or order", scope := "502(c)(8) civil penalty proceedings", refs := [⟨UsLaw.Cfr.T29.«s2570.167», "a/2", some 2⟩], quote := "Any terms and conditions of the rule" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.167», "a/3", some 5⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "serve copy of decision on each party", scope := "502(c)(8) civil penalty proceedings", quote := "copy of any decision under this paragraph shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.167», "b", some 6⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "set case for evidentiary hearing when genuine question raised", scope := "502(c)(8) civil penalty proceedings", quote := "administrative law judge shall, and in any other" },
+        { kind := .power, who := "administrative law judge", what := "set case for evidentiary hearing in any other case", scope := "502(c)(8) civil penalty proceedings", quote := "and in any other case may, set the" }] }],
+    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s2570_168 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.168»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.168», "", none⟩, rules := [{ kind := .effect, who := "29 CFR 2570.168", what := "applies in lieu of 29 CFR 18.57", scope := "502(c)(8) civil penalty proceedings", refs := [⟨UsLaw.Cfr.T29.«s18.57», "", none⟩], quote := "this section shall apply in lieu of § 18.57" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.168», "a", some 0⟩, rules := [{ kind := .permission, who := "party", what := "file proposed findings, conclusions, order, and brief with ALJ", when := "within 20 days of transcript filing or judge extension", scope := "502(c)(8) civil penalty proceedings", quote := "each party may file with the administrative law" },
+        { kind := .duty, who := "party", what := "serve proposals and briefs on all parties referencing record and authorities", scope := "502(c)(8) civil penalty proceedings", quote := "Such proposals and briefs shall be served on all" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.168», "b", some 1⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "make decision after time for proposals or within 30 days of consent", scope := "502(c)(8) civil penalty proceedings", quote := "administrative law judge shall make his or her decision" },
+        { kind := .duty, who := "administrative law judge", what := "include findings and conclusions with reasons on each material issue", scope := "502(c)(8) civil penalty proceedings", quote := "include findings of fact and conclusions of law" },
+        { kind := .duty, who := "administrative law judge", what := "base decision upon whole record and support by reliable evidence", scope := "502(c)(8) civil penalty proceedings", quote := "decision of the administrative law judge shall be based" },
+        { kind := .duty, who := "administrative law judge", what := "limit penalty in contested case to section 502(c)(8) of ERISA", scope := "502(c)(8) civil penalty proceedings", refs := [⟨UsLaw.Usc.T29.«s1132», "c/8", some 30⟩], quote := "penalty (if any) which may be included" },
+        { kind := .effect, who := "decision of administrative law judge", what := "becomes final agency action under 5 U.S.C. 704 unless appealed", scope := "502(c)(8) civil penalty proceedings", refs := [⟨UsLaw.Usc.T5.«s704», "", none⟩, ⟨UsLaw.Cfr.T29.«s2570.169», "", none⟩, ⟨UsLaw.Cfr.T29.«s2570.171», "", none⟩], quote := "shall become final agency action within the meaning" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s2570_169 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.169»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.169», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "review decision of administrative law judge", cond := ["party files notice of appeal within 20 days"], scope := "502(c)(8) civil penalty proceedings", quote := "Secretary may review a decision of an administrative" },
+        { kind := .effect, who := "decision of administrative law judge", what := "becomes final agency action under 5 U.S.C. 704 absent timely appeal", scope := "502(c)(8) civil penalty proceedings", refs := [⟨UsLaw.Usc.T5.«s704», "", none⟩], quote := "decision of the administrative law judge shall become final" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.169», "b", some 1⟩, rules := [{ kind := .duty, who := "party filing appeal", what := "state with specificity the issues on which review is sought", scope := "502(c)(8) civil penalty proceedings", quote := "notice of appeal to the Secretary shall state" },
+        { kind := .duty, who := "party filing appeal", what := "serve notice of appeal on all parties of record", scope := "502(c)(8) civil penalty proceedings", quote := "notice of appeal must be served on all" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.169», "c", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "request Chief ALJ to submit copy of entire record", when := "upon receipt of notice of appeal", scope := "502(c)(8) civil penalty proceedings", quote := "Secretary shall request the Chief Administrative Law Judge" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s2570_170 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.170»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.170», "", none⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "conduct de novo review", scope := "502(c)(8) civil penalty proceedings", quote := "review of the Secretary shall not be a de novo" },
+        { kind := .duty, who := "Secretary", what := "review the record established before administrative law judge", scope := "502(c)(8) civil penalty proceedings", quote := "but rather a review of the record established" },
+        { kind := .prohibition, who := "parties", what := "present oral argument on Secretary's review", scope := "502(c)(8) civil penalty proceedings", quote := "There shall be no opportunity for oral argument" }] }],
+    worded := [none] }
+
+noncomputable def c_s2570_171 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.171»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.171», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish briefing schedule and serve on all parties of record", when := "upon receipt of notice of appeal", scope := "502(c)(8) civil penalty proceedings", quote := "Secretary shall establish a briefing schedule which shall" },
+        { kind := .power, who := "Secretary", what := "permit submission of reply briefs upon motion of party", scope := "502(c)(8) civil penalty proceedings", quote := "Secretary may, in his or her discretion, permit" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.171», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "issue decision as promptly as possible after receiving briefs", scope := "502(c)(8) civil penalty proceedings", quote := "Secretary shall issue a decision as promptly as" },
+        { kind := .power, who := "Secretary", what := "affirm, modify, or set aside decision on appeal", scope := "502(c)(8) civil penalty proceedings", quote := "Secretary may affirm, modify, or set aside" },
+        { kind := .duty, who := "Secretary", what := "issue statement of reasons and bases for actions taken", scope := "502(c)(8) civil penalty proceedings", quote := "shall issue a statement of reasons and bases" },
+        { kind := .effect, who := "decision by Secretary", what := "constitutes final agency action within meaning of 5 U.S.C. 704", scope := "502(c)(8) civil penalty proceedings", refs := [⟨UsLaw.Usc.T5.«s704», "", none⟩], quote := "decision by the Secretary shall be final agency" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s2570_2 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.2», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.2», "a", some 0⟩, rules := [{ kind := .definition, who := "adjudicatory proceeding", what := "judicial-type proceeding leading to formulation of final order", quote := "Adjudicatory proceeding means a judicial-type proceeding" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.2», "b", some 1⟩, rules := [{ kind := .definition, who := "administrative law judge", what := "administrative law judge appointed pursuant to 5 U.S.C. 3105", refs := [⟨UsLaw.Usc.T5.«s3105», "", none⟩], quote := "Administrative law judge means an administrative law judge" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.2», "c", some 2⟩, rules := [{ kind := .definition, who := "answer", what := "defined for proceedings as set forth in § 18.5(d)(2)", quote := "Answer is defined for these proceedings as" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.2», "d", some 3⟩, rules := [{ kind := .definition, who := "commencement of proceeding", what := "filing of an answer by respondent", quote := "Commencement of proceeding is the filing of" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.2», "e", some 4⟩, rules := [{ kind := .definition, who := "consent agreement", what := "written document containing specified proposed remedy acceptable to Department", quote := "Consent agreement means any written document containing" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.2», "f", some 5⟩, rules := [{ kind := .definition, who := "ERISA", what := "Employee Retirement Income Security Act of 1974, as amended", quote := "ERISA means the Employee Retirement Income Security" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.2», "g", some 6⟩, rules := [{ kind := .definition, who := "final order", what := "final decision or action concerning civil sanction under ERISA 502(i)", refs := [⟨UsLaw.Usc.T29.«s1132», "i", some 82⟩, ⟨UsLaw.Usc.T5.«s704», "", none⟩], quote := "Final order means the final decision or" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.2», "h", some 7⟩, rules := [{ kind := .definition, who := "hearing", what := "part of proceeding involving submission of evidence to administrative judge", quote := "Hearing means that part of a proceeding" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.2», "i", some 8⟩, rules := [{ kind := .definition, who := "notice", what := "document issued by Department initiating adjudicatory proceeding under 502(i)", refs := [⟨UsLaw.Usc.T29.«s1132», "i", some 82⟩], quote := "Notice means any document, however designated" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.2», "j", some 9⟩, rules := [{ kind := .definition, who := "order", what := "whole or part of final disposition under ERISA section 502(i)", refs := [⟨UsLaw.Usc.T29.«s1132», "i", some 82⟩], quote := "Order means the whole or any part" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.2», "k", some 10⟩, rules := [{ kind := .definition, who := "party", what := "person or agency named or admitted as party to proceeding", quote := "Party includes a person or agency named" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.2», "l", some 11⟩, rules := [{ kind := .definition, who := "person", what := "individual, partnership, corporation, employee benefit plan, association, exchange, or entity", quote := "Person includes an individual, partnership, corporation" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.2», "m", some 12⟩, rules := [{ kind := .definition, who := "petition", what := "written request made by person or party for affirmative action", quote := "Petition means a written request, made by" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.2», "n", some 13⟩, rules := [{ kind := .definition, who := "pleading", what := "notice, answer, supplements, amendments, and permitted replies", quote := "Pleading means the notice, the answer" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.2», "o", some 14⟩, rules := [{ kind := .definition, who := "prohibited transaction penalty proceeding", what := "proceeding relating to assessment of civil penalty under ERISA 502(i)", refs := [⟨UsLaw.Usc.T29.«s1132», "i", some 82⟩], quote := "Prohibited transaction penalty proceeding means a proceeding" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.2», "p", some 15⟩, rules := [{ kind := .definition, who := "respondent", what := "party against whom Department seeks civil sanction under ERISA 502(i)", refs := [⟨UsLaw.Usc.T29.«s1132», "i", some 82⟩], quote := "Respondent means the party against whom the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.2», "q", some 16⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of Labor and authorized delegates", quote := "Secretary means the Secretary of Labor and" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.2», "r", some 17⟩, rules := [{ kind := .definition, who := "Solicitor", what := "Solicitor of Labor or delegate", quote := "Solicitor means the Solicitor of Labor or" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s2570_3 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.3», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.3», "a", some 0⟩, rules := [{ kind := .duty, who := "party", what := "serve copies of all documents on all parties of record", quote := "Copies of all documents shall be served" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.3», "b", some 1⟩, rules := [{ kind := .duty, who := "party", what := "file documents with OALJ with copy served on parties", quote := "All motions, petitions, pleadings, briefs or" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.3», "c", some 2⟩, rules := [{ kind := .procedure, who := "Office of Administrative Law Judges", what := "serve orders, decisions, and documents by regular mail to address", quote := "Service of orders, decisions and all other" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.3», "d/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.3», "d/1/i", some 5⟩, rules := [{ kind := .procedure, who := "Department of Labor", what := "serve notice by delivering copy to individual, partner, officer, attorney", quote := "By delivering a copy to the individual" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.3», "d/1/ii", some 6⟩, rules := [{ kind := .procedure, who := "Department of Labor", what := "serve notice by leaving copy at principal office, business, residence", quote := "By leaving a copy at the principal" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.3», "d/1/iii", some 7⟩, rules := [{ kind := .procedure, who := "Department of Labor", what := "serve notice by mailing copy to last known address", quote := "By mailing a copy to the last" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.3», "d/2", some 8⟩, rules := [{ kind := .effect, who := "service of notices", what := "complete upon mailing for certified mail; upon receipt for regular mail", quote := "service is complete upon mailing. If done" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.3», "e/1", some 10⟩, rules := [{ kind := .duty, who := "party", what := "include required caption, signature, and contact information in pleadings", quote := "Every pleading shall contain information indicating the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.3», "e/2", some 11⟩, rules := [{ kind := .prohibition, who := "Office of Administrative Law Judges", what := "illegible documents will not be accepted", quote := "Illegible documents, whether handwritten, typewritten, photocopied" }] }],
+    worded := [none, some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 10, some 11] }
+
+noncomputable def c_s2570_30 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.30»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.30», "a", some 0⟩, rules := [{ kind := .effect, who := "/us/cfr/t29/s2570/subpart/B", what := "applies to applications for prohibited transaction exemptions", refs := [⟨UsLaw.Usc.T29.«s1108», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s4975», "c/2", some 10⟩, ⟨UsLaw.Usc.T5.«s8477», "c/3", some 43⟩], quote := "rules of procedure set forth in" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.30», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.30», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.30», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.30», "b", some 4⟩, rules := [{ kind := .power, who := "Department", what := "conditionally or unconditionally exempt fiduciaries or transactions", refs := [⟨UsLaw.Usc.T29.«s1106», "", none⟩], quote := "Department may conditionally or unconditionally exempt" },
+        { kind := .permission, who := "applicant", what := "obtain retroactive relief for past prohibited transactions", cond := ["safeguards in place and no participants harmed"], quote := "applicant may obtain retroactive relief for" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.30», "c", some 5⟩, rules := [{ kind := .effect, who := "/us/cfr/t29/s2570/subpart/B", what := "governs filing and processing individual and class exemption applications", refs := [⟨UsLaw.Cfr.T29.«s2570.30», "a", some 0⟩], quote := "rules in this subpart govern the" },
+        { kind := .power, who := "Department", what := "propose and grant exemptions on its own motion", quote := "Department may also propose and grant" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.30», "d", some 6⟩, rules := [{ kind := .effect, who := "administrative exemption", what := "does not relieve fiduciary from other statutory provisions", refs := [⟨UsLaw.Usc.T26.«s401», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s404», "", none⟩], quote := "does not relieve a fiduciary or" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.30», "e", some 7⟩, rules := [{ kind := .prohibition, who := "Department", what := "propose, issue, or grant exemptions upon oral request alone", quote := "Department will not propose or issue" },
+        { kind := .right, who := "applicant", what := "request and receive nonbinding oral feedback from Department employees", quote := "applicant for an administrative exemption may" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.30», "f", some 8⟩, rules := [{ kind := .effect, who := "Department", what := "treats single-statute application as filed under ERISA and Code", cond := ["plan and transaction subject to both statutes"], refs := [⟨UsLaw.Usc.T29.«s1108», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s4975», "c/2", some 10⟩], quote := "Department will generally treat any exemption" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.30», "g", some 9⟩, rules := [{ kind := .power, who := "Department", what := "issue administrative exemptions at its sole discretion", refs := [⟨UsLaw.Usc.T29.«s1108», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s4975», "c/2", some 10⟩], quote := "Department issues an administrative exemption at" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s2570_31 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.31»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.31», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.31», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.31», "a/1", some 1⟩, rules := [{ kind := .definition, who := "affiliate of a person", what := "person controlling, controlled by, or under common control", refs := [⟨UsLaw.Cfr.T29.«s2570.31», "a", some 0⟩], quote := "controlling, controlled by, or under common control" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.31», "a/2", some 2⟩, rules := [{ kind := .definition, who := "affiliate of a person", what := "officer, director, partner, employee, or relative of person", refs := [⟨UsLaw.Cfr.T29.«s2570.31», "a", some 0⟩], quote := "officer, director, partner, employee, or relative" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.31», "a/3", some 3⟩, rules := [{ kind := .definition, who := "affiliate of a person", what := "entity where person is officer, partner, or 5% owner", refs := [⟨UsLaw.Cfr.T29.«s2570.31», "a", some 0⟩], quote := "corporation, partnership, trust, or unincorporated enterprise" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.31», "b", some 4⟩, rules := [{ kind := .definition, who := "class exemption", what := "administrative exemption applying to specified class of transactions and parties", quote := "administrative exemption, granted under ERISA section 408(a)" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.31», "c", some 5⟩, rules := [{ kind := .definition, who := "Department", what := "U.S. Department of Labor including Secretary or delegate", quote := "U.S. Department of Labor and includes" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.31», "d", some 6⟩, rules := [{ kind := .definition, who := "exemption transaction", what := "transaction or transactions for which an exemption is requested", quote := "transaction or transactions for which an exemption" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.31», "e", some 7⟩, rules := [{ kind := .definition, who := "individual exemption", what := "administrative exemption applying only to specific named parties and transactions", quote := "administrative exemption, granted under ERISA section 408(a)" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.31», "f", some 8⟩, rules := [{ kind := .definition, who := "party in interest", what := "person described in ERISA 3(14), 8477(a)(4), or disqualified person", quote := "person described in ERISA section 3(14)" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.31», "g", some 9⟩, rules := [{ kind := .definition, who := "pooled fund", what := "account or fund for collective investment of unrelated plans' assets", quote := "account or fund for the collective investment" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.31», "h", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.31», "h/1", some 11⟩, rules := [{ kind := .definition, who := "qualified appraisal report", what := "appraisal report prepared by qualified independent appraiser meeting regulatory requirements", refs := [⟨UsLaw.Cfr.T29.«s2570.31», "h", some 10⟩, ⟨UsLaw.Cfr.T29.«s2570.31», "h/2", some 12⟩, ⟨UsLaw.Cfr.T29.«s2570.34», "c/5", some 55⟩], quote := "prepared by a qualified independent appraiser" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.31», "h/2", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.31», "i", some 13⟩, rules := [{ kind := .definition, who := "qualified independent appraiser", what := "trained, experienced, equipped appraiser independent of parties in interest", quote := "individual or entity with appropriate training" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.31», "j", some 14⟩, rules := [{ kind := .definition, who := "qualified independent fiduciary", what := "trained, experienced, equipped fiduciary independent of parties in interest", quote := "individual or entity with appropriate training" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.31», "k", some 15⟩, rules := [{ kind := .definition, who := "pre-submission applicant", what := "party contacting Department about need and conditions for exemption application", quote := "party that contacts the Department, either orally" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
 
-noncomputable def c_s825_119 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s825.119»,
+noncomputable def c_s2570_32 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.32»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s825.119», "a", some 0⟩, rules := [{ kind := .effect, who := "substance abuse", what := "serious health condition only for treatment by or under provider", refs := [⟨UsLaw.Cfr.T29.«s825.113», "", none⟩, ⟨UsLaw.Cfr.T29.«s825.114», "", none⟩, ⟨UsLaw.Cfr.T29.«s825.115», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.119», "b", some 1⟩, rules := [{ kind := .permission, who := "employer", what := "terminate employee for substance abuse under established non-discriminatory policy", exc := ["action taken because employee exercised FMLA rights"], quote := "" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.32», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.32», "a/1", some 1⟩, rules := [{ kind := .right, who := "party in interest to a plan", what := "may apply for an exemption", cond := ["party to the exemption transaction"], refs := [⟨UsLaw.Cfr.T29.«s2570.32», "a", some 0⟩], quote := "Any party in interest to a plan" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.32», "a/2", some 2⟩, rules := [{ kind := .right, who := "plan", what := "may apply for an exemption", cond := ["party to the exemption transaction"], refs := [⟨UsLaw.Cfr.T29.«s2570.32», "a", some 0⟩], quote := "Any plan which is a party" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.32», "a/3", some 3⟩, rules := [{ kind := .right, who := "association or organization", what := "may apply for class exemption on behalf of represented parties", refs := [⟨UsLaw.Cfr.T29.«s2570.32», "a", some 0⟩], quote := "association or organization representing parties in interest" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.32», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.32», "b/1", some 5⟩, rules := [{ kind := .procedure, who := "authorized representative", what := "must submit proof of authority as power of attorney", refs := [⟨UsLaw.Cfr.T29.«s2570.32», "b", some 4⟩], quote := "A power of attorney" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.32», "b/2", some 6⟩, rules := [{ kind := .procedure, who := "authorized representative", what := "must submit written certification of authority from applicant", refs := [⟨UsLaw.Cfr.T29.«s2570.32», "b", some 4⟩], quote := "A written certification from the applicant" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.32», "c", some 7⟩, rules := [{ kind := .duty, who := "Department", what := "direct correspondence to representative with proof of authority", exc := ["requested otherwise by applicant"], refs := [⟨UsLaw.Cfr.T29.«s2570.32», "b", some 4⟩], quote := "Department will direct all correspondence and inquiries" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.32», "d/1", some 9⟩, rules := [{ kind := .effect, who := "administrative record", what := "is open for public inspection", when := "from date application submitted to OED", refs := [⟨UsLaw.Cfr.T29.«s2570.51», "a", some 0⟩], quote := "open for public inspection, pursuant to § 2570.51(a)" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.32», "d/2", some 10⟩, rules := [{ kind := .definition, who := "administrative record", what := "initial application, modifications, correspondence, applicant information, comments, and testimony", quote := "administrative record includes, but is not limited" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.32», "d/3", some 11⟩, rules := [{ kind := .effect, who := "administrative record", what := "includes pre-submission material documents and excludes unrelated or unfiled communications", quote := "includes any material documents or supporting information" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.32», "d/4", some 12⟩, rules := [{ kind := .permission, who := "applicant or Department", what := "may provide required written documents by mail or electronically", exc := ["otherwise indicated by Department"], quote := "documents may be provided either by mail" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12] }
 
-noncomputable def c_s825_120 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s825.120»,
+noncomputable def c_s2570_33 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.33»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s825.120», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.120», "a/1", some 1⟩, rules := [{ kind := .right, who := "both parents", what := "take FMLA leave for the birth of their child", quote := "Both parents are entitled to FMLA leave" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.120», "a/2", some 2⟩, rules := [{ kind := .right, who := "both parents", what := "take FMLA leave for bonding with healthy newborn", when := "during 12-month period beginning on birth date", quote := "entitled to FMLA leave to be with" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.120», "a/3", some 3⟩, rules := [{ kind := .effect, who := "spouses employed by same covered employer", what := "combined FMLA leave limited to 12 weeks", cond := ["taken for birth, bonding, placement, or parent care"], amt := "12 weeks", quote := "limited to a combined total of 12" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.120», "a/4", some 4⟩, rules := [{ kind := .right, who := "expectant mother", what := "take FMLA leave for pregnancy, prenatal care, or recovery", quote := "entitled to FMLA leave for incapacity due" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.120», "a/5", some 5⟩, rules := [{ kind := .right, who := "spouse", what := "take FMLA leave to care for pregnant or postpartum spouse", refs := [⟨UsLaw.Cfr.T29.«s825.124», "", none⟩], quote := "spouse is entitled to FMLA leave if" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.120», "a/6", some 6⟩, rules := [{ kind := .right, who := "both parents", what := "take FMLA leave to care for child with serious health condition", refs := [⟨UsLaw.Cfr.T29.«s825.122», "d", some 5⟩], quote := "entitled to FMLA leave if needed to" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.120», "b", some 7⟩, rules := [{ kind := .permission, who := "eligible employee", what := "use intermittent or reduced schedule leave after birth", cond := ["employer agrees"], exc := ["required by serious health condition"], quote := "use intermittent or reduced schedule leave after" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s825_121 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s825.121»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s825.121», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.121», "a/1", some 1⟩, rules := [{ kind := .right, who := "employee", what := "take FMLA leave before actual placement or adoption", cond := ["absence from work is required for placement"], quote := "may take FMLA leave before the actual" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.121», "a/2", some 2⟩, rules := [{ kind := .effect, who := "employee", what := "entitlement to leave for adoption or foster care expires", when := "end of 12-month period beginning on placement", quote := "entitlement to leave for adoption or foster" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.121», "a/3", some 3⟩, rules := [{ kind := .effect, who := "spouses employed by same covered employer", what := "combined FMLA leave limited to 12 weeks", cond := ["taken for placement, care, birth, or parent care"], amt := "12 weeks", quote := "limited to a combined total of 12" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.121», "a/4", some 4⟩, rules := [{ kind := .right, who := "eligible employee", what := "take FMLA leave to care for adopted or foster child", cond := ["child has serious health condition"], refs := [⟨UsLaw.Cfr.T29.«s825.122», "d", some 5⟩], quote := "entitled to FMLA leave in order to" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.121», "b", some 5⟩, rules := [{ kind := .permission, who := "eligible employee", what := "use intermittent or reduced schedule leave after placement", cond := ["employer agrees"], exc := ["required by serious health condition of child"], quote := "use intermittent or reduced schedule leave after" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.33», "a", some 0⟩, rules := [{ kind := .procedure, who := "Department", what := "ordinarily will not consider application failing to include required information", refs := [⟨UsLaw.Cfr.T29.«s2570.34», "", none⟩, ⟨UsLaw.Cfr.T29.«s2570.35», "", none⟩], quote := "ordinarily will not consider an application" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.33», "b", some 1⟩, rules := [{ kind := .procedure, who := "Department", what := "ordinarily will not consider individual application when related class exemption considered", exc := ["class exemption not imminent and time constraints necessitate consideration"], quote := "ordinarily will not be considered if the Department" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.33», "c", some 2⟩, rules := [{ kind := .prohibition, who := "Department", what := "must not process application containing confidential designation | until: applicant withdraws claim of confidentiality", exc := ["applicant is Federal, state, or governmental entity"], refs := [⟨UsLaw.Cfr.T29.«s2570.51», "", none⟩], quote := "will not process the application unless and until" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.33», "d", some 3⟩, rules := [{ kind := .prohibition, who := "Department", what := "must not engage pre-submission applicant not describing transaction and prohibitions", refs := [⟨UsLaw.Cfr.T29.«s2570.33», "d/1", some 4⟩, ⟨UsLaw.Cfr.T29.«s2570.33», "d/2", some 5⟩], quote := "will not engage a pre-submission applicant" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.33», "d/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.33», "d/2", some 5⟩, rules := [] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s825_122 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s825.122»,
+noncomputable def c_s2570_34 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.34»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s825.122», "a", some 0⟩, rules := [{ kind := .definition, who := "covered servicemember", what := "current member or covered veteran undergoing treatment for serious injury", refs := [⟨UsLaw.Cfr.T29.«s825.127», "b/2", some 3⟩], quote := "Covered servicemember means: (1) A current" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.122», "b", some 1⟩, rules := [{ kind := .definition, who := "spouse", what := "husband or wife in marriage recognized under state law or validly entered", quote := "Spouse, as defined in the statute, means" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.122», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.122», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.122», "c", some 4⟩, rules := [{ kind := .definition, who := "parent", what := "biological, adoptive, step, foster parent, or person in loco parentis", refs := [⟨UsLaw.Cfr.T29.«s825.122», "d", some 5⟩], quote := "Parent means a biological, adoptive, step" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.122», "d", some 5⟩, rules := [{ kind := .definition, who := "son or daughter", what := "child under 18 or disabled adult incapable of self-care", quote := "son or daughter means a biological, adopted" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.122», "d/1", some 6⟩, rules := [{ kind := .definition, who := "incapable of self-care", what := "requiring active assistance or supervision in three or more daily activities", quote := "Incapable of self-care means that the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.122», "d/2", some 7⟩, rules := [{ kind := .definition, who := "physical or mental disability", what := "impairment substantially limiting one or more major life activities", refs := [⟨UsLaw.Cfr.T29.«s1630.2», "h", some 12⟩], quote := "Physical or mental disability means a physical" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.122», "d/3", some 8⟩, rules := [{ kind := .definition, who := "persons in loco parentis", what := "persons with day-to-day responsibilities to care for and financially support", quote := "Persons who are “in loco parentis”" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.122», "e", some 9⟩, rules := [{ kind := .definition, who := "next of kin of a covered servicemember", what := "nearest blood relative or specifically designated blood relative", refs := [⟨UsLaw.Cfr.T29.«s825.127», "d/3", some 15⟩], quote := "Next of kin of a covered servicemember" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.122», "f", some 10⟩, rules := [{ kind := .definition, who := "adoption", what := "legally and permanently assuming responsibility of raising a child", refs := [⟨UsLaw.Cfr.T29.«s825.121», "", none⟩], quote := "Adoption means legally and permanently assuming" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.122», "g", some 11⟩, rules := [{ kind := .definition, who := "foster care", what := "24-hour care for children in substitution for parents by State", refs := [⟨UsLaw.Cfr.T29.«s825.121», "", none⟩], quote := "Foster care means 24-hour care" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.122», "h", some 12⟩, rules := [{ kind := .definition, who := "son or daughter on covered active duty or call to covered active duty status", what := "child of employee on covered active duty of any age", refs := [⟨UsLaw.Cfr.T29.«s825.126», "a/5", some 7⟩], quote := "Son or daughter on covered active duty" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.122», "i", some 13⟩, rules := [{ kind := .definition, who := "son or daughter of a covered servicemember", what := "child of covered servicemember of any age", refs := [⟨UsLaw.Cfr.T29.«s825.127», "d/1", some 13⟩], quote := "Son or daughter of a covered servicemember" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.122», "j", some 14⟩, rules := [{ kind := .definition, who := "parent of a covered servicemember", what := "biological, adoptive, step, foster parent or in loco parentis", refs := [⟨UsLaw.Cfr.T29.«s825.127», "d/2", some 14⟩], quote := "Parent of a covered servicemember means" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.122», "k", some 15⟩, rules := [{ kind := .power, who := "employer", what := "require reasonable documentation or statement of family relationship", quote := "employer may require the employee giving notice" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "include contact information in application", quote := "All applications for exemptions must contain" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "a/2", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "include detailed description of exemption transaction", quote := "A detailed description of the exemption" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "a/3", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "identify representatives for affected plans and parties", quote := "The identity, address, phone number" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "a/4/i", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "describe reasons for engaging in transaction", quote := "The reason(s) for engaging in" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "a/4/ii", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "describe material benefits to parties in interest", quote := "Any material benefit that may be" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "a/4/iii", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "describe costs and benefits to affected plans", quote := "The costs and benefits of the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "a/5", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "describe non-prohibited alternatives considered and reasons not pursued", quote := "A description of the alternatives to" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "a/6", some 9⟩, rules := [{ kind := .duty, who := "applicant", what := "identify prohibited transaction provisions and reason for violation", quote := "The prohibited transaction provisions from which" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "a/7", some 10⟩, rules := [{ kind := .duty, who := "applicant", what := "describe conflicts of interest or self-dealing permitted", quote := "A description of each conflict of" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "a/8", some 11⟩, rules := [{ kind := .duty, who := "applicant", what := "state whether transaction was subject of investigation", quote := "Whether the exemption transaction is or" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "a/9", some 12⟩, rules := [{ kind := .duty, who := "applicant", what := "describe hardship or economic loss from denial", quote := "The hardship or economic loss, if" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "a/10", some 13⟩, rules := [{ kind := .duty, who := "applicant", what := "state affiliate definition applicability or justification for difference", quote := "either a statement that the definition" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "b", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "b/1", some 15⟩, rules := [{ kind := .duty, who := "applicant", what := "state why exemption meets ERISA section 408(a) requirements", refs := [⟨UsLaw.Cfr.T29.«s2570.34», "b/1/i", some 16⟩, ⟨UsLaw.Cfr.T29.«s2570.34», "b/1/ii", some 17⟩, ⟨UsLaw.Cfr.T29.«s2570.34», "b/1/iii", some 18⟩], quote := "A statement explaining why the requested" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "b/1/i", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "b/1/ii", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "b/1/iii", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "b/2", some 19⟩, rules := [{ kind := .duty, who := "applicant", what := "provide best interest statements or explain inapplicability", refs := [⟨UsLaw.Cfr.T29.«s2570.34», "b/2/i/A", some 21⟩, ⟨UsLaw.Cfr.T29.«s2570.34», "b/2/i/B", some 22⟩, ⟨UsLaw.Cfr.T29.«s2570.34», "b/2/i/C", some 23⟩, ⟨UsLaw.Cfr.T29.«s2570.34», "b/2/ii", some 24⟩], quote := "A statement that either" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "b/2/i/A", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "b/2/i/B", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "b/2/i/C", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "b/2/ii", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "b/2/iii", some 25⟩, rules := [{ kind := .definition, who := "in the best interest of a plan", what := "prudent person determination by plan fiduciary", refs := [⟨UsLaw.Cfr.T29.«s2570.34», "b/2", some 19⟩], quote := "an exemption transaction is in the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "b/3", some 26⟩, rules := [{ kind := .duty, who := "applicant", what := "include notice description, manner, and time estimate", refs := [⟨UsLaw.Cfr.T29.«s2570.43», "", none⟩, ⟨UsLaw.Cfr.T29.«s2570.34», "b/3/i", some 27⟩, ⟨UsLaw.Cfr.T29.«s2570.34», "b/3/ii", some 28⟩, ⟨UsLaw.Cfr.T29.«s2570.34», "b/3/iii", some 29⟩], quote := "With respect to the notification of" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "b/3/i", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "b/3/ii", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "b/3/iii", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "b/4", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "b/4/i", some 31⟩, rules := [{ kind := .duty, who := "applicant", what := "provide copy of concluded advisory opinion or guidance", quote := "A copy of the opinion, letter" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "b/4/ii", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "b/4/ii/A", some 33⟩, rules := [{ kind := .duty, who := "applicant", what := "provide copy or date of pending request and control number", quote := "A copy of the request or" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "b/4/ii/B", some 34⟩, rules := [{ kind := .duty, who := "applicant", what := "explain effect of requested advisory opinion or guidance", quote := "An explanation of the effect the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "b/5", some 35⟩, rules := [{ kind := .duty, who := "applicant", what := "identify signing individual and basis of familiarity", refs := [⟨UsLaw.Cfr.T29.«s2570.34», "b/5/i", some 36⟩, ⟨UsLaw.Cfr.T29.«s2570.34», "b/5/ii", some 37⟩], quote := "If the application is to be" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "b/5/i", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "b/5/ii", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "b/6/i", some 39⟩, rules := [{ kind := .procedure, who := "applicant", what := "include specified certification declaration", quote := "A declaration in the following form" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "b/6/ii", some 40⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "b/6/ii/A", some 41⟩, rules := [{ kind := .duty, who := "applicant", what := "date and sign certification in individual capacity", when := "individual party in interest applicant", quote := "The applicant, in its individual capacity" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "b/6/ii/B", some 42⟩, rules := [{ kind := .duty, who := "corporate officer or partner", what := "date and sign certification", when := "applicant is corporation or partnership", quote := "A corporate officer or partner if" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "b/6/ii/C", some 43⟩, rules := [{ kind := .duty, who := "designated officer or official", what := "date and sign certification", when := "applicant is unincorporated enterprise", quote := "A designated officer or official if" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "b/6/ii/D", some 44⟩, rules := [{ kind := .duty, who := "plan fiduciary", what := "date and sign certification", when := "applicant is a plan", quote := "The plan fiduciary that has the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "b/7", some 45⟩, rules := [{ kind := .duty, who := "applicant", what := "state dates and persons of prior Department communications", cond := ["applicant communicated before submitting application"], quote := "a statement setting forth the date(s)" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "c", some 46⟩, rules := [{ kind := .duty, who := "qualified independent appraiser, auditor, or accountant", what := "provide statement of consent acknowledging Department submission", quote := "must be accompanied by a statement" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "c/1", some 47⟩, rules := [{ kind := .duty, who := "qualified independent appraiser, auditor, or accountant", what := "provide signed and dated truthfulness certification", quote := "A signed and dated certification stating" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "c/2", some 48⟩, rules := [{ kind := .duty, who := "applicant", what := "submit engagement letter and plan contract", refs := [⟨UsLaw.Cfr.T29.«s2570.34», "c/2/i", some 49⟩, ⟨UsLaw.Cfr.T29.«s2570.34», "c/2/ii", some 52⟩], quote := "A copy of the qualified independent" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "c/2/i", some 49⟩, rules := [{ kind := .prohibition, who := "plan", what := "include indemnification or reimbursement of appraiser, auditor, or accountant", exc := ["permitted reimbursement of legal expenses"], refs := [⟨UsLaw.Cfr.T29.«s2570.34», "c/2/i/A", some 50⟩, ⟨UsLaw.Cfr.T29.«s2570.34», "c/2/i/B", some 51⟩], quote := "The letter or contract may not:" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "c/2/i/A", some 50⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "c/2/i/B", some 51⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "c/2/ii", some 52⟩, rules := [{ kind := .prohibition, who := "plan", what := "waive rights, claims, or remedies against appraiser, auditor, or accountant", quote := "Waive any rights, claims, or remedies" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "c/3", some 53⟩, rules := [{ kind := .duty, who := "qualified independent appraiser, auditor, or accountant", what := "provide summary of qualifications", quote := "A summary of the qualified independent" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "c/4", some 54⟩, rules := [{ kind := .duty, who := "qualified independent appraiser, auditor, or accountant", what := "describe relationships with plan and parties in interest", quote := "A detailed description of any relationship" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "c/5", some 55⟩, rules := [{ kind := .duty, who := "qualified independent appraiser", what := "provide written fair market value appraisal report", refs := [⟨UsLaw.Cfr.T29.«s2570.34», "c/5/i", some 56⟩, ⟨UsLaw.Cfr.T29.«s2570.34», "c/5/ii", some 57⟩, ⟨UsLaw.Cfr.T29.«s2570.34», "c/5/iii", some 58⟩], quote := "A written appraisal report prepared by" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "c/5/i", some 56⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "c/5/ii", some 57⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "c/5/iii", some 58⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "c/6", some 59⟩, rules := [{ kind := .duty, who := "qualified independent appraiser", what := "represent membership in sanction-capable professional organization", when := "subject is real property", quote := "qualified independent appraiser shall submit a" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "c/7", some 60⟩, rules := [{ kind := .duty, who := "qualified independent appraiser", what := "represent prior experience valuing same asset type", when := "subject is not real property", quote := "qualified independent appraiser shall submit a" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "c/8", some 61⟩, rules := [{ kind := .duty, who := "qualified independent appraiser", what := "represent current revenue percentage derived from party in interest", refs := [⟨UsLaw.Cfr.T29.«s2570.34», "c/8/i", some 62⟩, ⟨UsLaw.Cfr.T29.«s2570.34», "c/8/ii", some 63⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "c/8/i", some 62⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "c/8/ii", some 63⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "d", some 64⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "d/1", some 65⟩, rules := [{ kind := .duty, who := "applicant", what := "represent prudent selection of appraiser by independent fiduciary", quote := "A representation that the independent fiduciary" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "d/2", some 66⟩, rules := [{ kind := .duty, who := "applicant", what := "represent appraiser independence", refs := [⟨UsLaw.Cfr.T29.«s2570.31», "i", some 13⟩], quote := "A representation that the appraiser is" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "d/3", some 67⟩, rules := [{ kind := .duty, who := "applicant", what := "represent independent appraiser has appropriate technical training", quote := "A representation that the independent appraiser" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "e", some 68⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "e/1", some 69⟩, rules := [{ kind := .duty, who := "applicant", what := "represent prudent selection of independent fiduciary by appropriate fiduciary", quote := "A representation that an appropriate fiduciary" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "e/2", some 70⟩, rules := [{ kind := .duty, who := "applicant", what := "represent fiduciary is independent", refs := [⟨UsLaw.Cfr.T29.«s2570.31», "j", some 14⟩], quote := "A representation that the fiduciary retained" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "e/3", some 71⟩, rules := [{ kind := .duty, who := "applicant", what := "represent independent fiduciary has appropriate technical training", refs := [⟨UsLaw.Cfr.T29.«s2570.34», "e/3/i", some 72⟩, ⟨UsLaw.Cfr.T29.«s2570.34», "e/3/ii", some 73⟩], quote := "A representation that the independent fiduciary" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "e/3/i", some 72⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "e/3/ii", some 73⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "f", some 74⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "f/1", some 75⟩, rules := [{ kind := .duty, who := "qualified independent fiduciary", what := "provide signed and dated certification of truthfulness", quote := "A signed and dated certification that" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "f/2", some 76⟩, rules := [{ kind := .duty, who := "applicant", what := "submit fiduciary engagement letter and plan contract", refs := [⟨UsLaw.Cfr.T29.«s2570.34», "f/2/i", some 77⟩, ⟨UsLaw.Cfr.T29.«s2570.34», "f/2/ii", some 78⟩, ⟨UsLaw.Cfr.T29.«s2570.34», "f/2/iii", some 81⟩], quote := "A copy of the qualified independent" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "f/2/i", some 77⟩, rules := [{ kind := .prohibition, who := "plan", what := "include contract provisions violating ERISA section 410", quote := "Contain any provisions that violate ERISA" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "f/2/ii", some 78⟩, rules := [{ kind := .prohibition, who := "plan", what := "include indemnification or reimbursement of independent fiduciary", exc := ["permitted reimbursement of legal expenses"], refs := [⟨UsLaw.Cfr.T29.«s2570.34», "f/2/ii/A", some 79⟩, ⟨UsLaw.Cfr.T29.«s2570.34», "f/2/ii/B", some 80⟩], quote := "Include any provision that provides for" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "f/2/ii/A", some 79⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "f/2/ii/B", some 80⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "f/2/iii", some 81⟩, rules := [{ kind := .prohibition, who := "plan", what := "waive rights, claims, or remedies against independent fiduciary", quote := "Waive any rights, claims, or remedies" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "f/3/i", some 83⟩, rules := [{ kind := .duty, who := "qualified independent fiduciary", what := "describe fiduciary liability insurance policy", refs := [⟨UsLaw.Cfr.T29.«s2570.34», "f/3/i/A", some 84⟩, ⟨UsLaw.Cfr.T29.«s2570.34», "f/3/i/B", some 85⟩], quote := "A description of any fiduciary liability" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "f/3/i/A", some 84⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "f/3/i/B", some 85⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "f/4", some 86⟩, rules := [{ kind := .duty, who := "qualified independent fiduciary", what := "explain bases for qualification and describe qualifications", quote := "An explanation of the bases for" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "f/5", some 87⟩, rules := [{ kind := .duty, who := "qualified independent fiduciary", what := "describe relationships with plan and parties in interest", quote := "A detailed description of any relationship" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "f/6", some 88⟩, rules := [{ kind := .duty, who := "qualified independent fiduciary", what := "acknowledge duties, fiduciary status, lack of conflicts, and non-agency", quote := "An acknowledgement by the qualified independent" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "f/7", some 89⟩, rules := [{ kind := .duty, who := "qualified independent fiduciary", what := "provide opinion and reasons on transaction interests and protections", refs := [⟨UsLaw.Cfr.T29.«s2570.34», "b/2/i/A", some 21⟩, ⟨UsLaw.Cfr.T29.«s2570.34», "b/2/i/B", some 22⟩, ⟨UsLaw.Cfr.T29.«s2570.34», "b/2/i/C", some 23⟩], quote := "The qualified independent fiduciary's opinion on" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "f/8", some 90⟩, rules := [{ kind := .duty, who := "qualified independent fiduciary", what := "declare authorization and ongoing monitoring and enforcement obligations", when := "exemption transaction is continuing", refs := [⟨UsLaw.Cfr.T29.«s2570.34», "f/8/i", some 91⟩, ⟨UsLaw.Cfr.T29.«s2570.34», "f/8/ii", some 92⟩, ⟨UsLaw.Cfr.T29.«s2570.34», "f/8/iii", some 93⟩], quote := "a declaration by the qualified independent" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "f/8/i", some 91⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "f/8/ii", some 92⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "f/8/iii", some 93⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "f/9", some 94⟩, rules := [{ kind := .duty, who := "qualified independent fiduciary", what := "represent revenue percentage derived from parties in interest", refs := [⟨UsLaw.Cfr.T29.«s2570.34», "f/9/i", some 95⟩, ⟨UsLaw.Cfr.T29.«s2570.34», "f/9/ii", some 96⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "f/9/i", some 95⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "f/9/ii", some 96⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "f/10", some 97⟩, rules := [{ kind := .duty, who := "qualified independent fiduciary", what := "state lack of conflicts affecting best fiduciary judgment", quote := "A statement that the independent fiduciary" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "f/11", some 98⟩, rules := [{ kind := .duty, who := "qualified independent fiduciary", what := "state absence of 5-year investigations or describe them", refs := [⟨UsLaw.Cfr.T29.«s2570.34», "f/11/i", some 99⟩, ⟨UsLaw.Cfr.T29.«s2570.34», "f/11/ii", some 105⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "f/11/i", some 99⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "f/11/i/A", some 100⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "f/11/i/B", some 101⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "f/11/i/C", some 102⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "f/11/i/D", some 103⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "f/11/i/E", some 104⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "f/11/ii", some 105⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "f/12/i/A", some 108⟩, rules := [{ kind := .duty, who := "qualified independent fiduciary", what := "state absence of 13-year convictions or imprisonment", refs := [⟨UsLaw.Cfr.T29.«s2570.34», "f/12/i/A/1", some 109⟩, ⟨UsLaw.Cfr.T29.«s2570.34», "f/12/i/A/2", some 110⟩], quote := "Either a statement that, within the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "f/12/i/A/1", some 109⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "f/12/i/A/2", some 110⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "f/12/i/B", some 111⟩, rules := [{ kind := .duty, who := "qualified independent fiduciary", what := "describe applicable conviction or release from imprisonment", refs := [⟨UsLaw.Cfr.T29.«s2570.34», "f/12/i/A", some 108⟩], quote := "A statement describing a conviction or" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "f/12/ii", some 112⟩, rules := [{ kind := .effect, who := "person", what := "deemed convicted from date of trial court judgment", scope := "paragraph (f)", refs := [⟨UsLaw.Cfr.T29.«s2570.34», "f", some 74⟩], quote := "a person shall be deemed to" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "g", some 113⟩, rules := [{ kind := .duty, who := "third-party expert", what := "accompany statement with consent acknowledging Department submission", refs := [⟨UsLaw.Cfr.T29.«s2570.34», "g/1", some 114⟩, ⟨UsLaw.Cfr.T29.«s2570.34», "g/2", some 115⟩, ⟨UsLaw.Cfr.T29.«s2570.34», "g/3", some 116⟩], quote := "must be accompanied by a statement" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "g/1", some 114⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "g/2", some 115⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "g/3", some 116⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.34», "h", some 117⟩, rules := [{ kind := .permission, who := "applicant", what := "include draft of requested exemption in application", quote := "An application for exemption may also" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 83, some 84, some 85, some 86, some 87, some 88, some 89, some 90, some 91, some 92, some 93, some 94, some 95, some 96, some 97, some 98, some 99, some 100, some 101, some 102, some 103, some 104, some 105, some 108, some 109, some 110, some 111, some 112, some 113, some 114, some 115, some 116, some 117] }
 
-noncomputable def c_s825_123 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s825.123»,
+noncomputable def c_s2570_35 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.35»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s825.123», "a", some 0⟩, rules := [{ kind := .definition, who := "unable to perform the functions of the position", what := "unable to work or perform any essential function of position", quote := "unable to perform the functions of the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.123», "b", some 1⟩, rules := [{ kind := .permission, who := "employer", what := "provide statement of essential functions for provider review", refs := [⟨UsLaw.Cfr.T29.«s825.306», "", none⟩], quote := "An employer has the option, in requiring" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant for individual exemption", what := "include name, address, email, phone, and plan type", exc := ["/us/cfr/t29/s2570.35/c"], refs := [⟨UsLaw.Cfr.T29.«s2570.34», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "a/2", some 2⟩, rules := [{ kind := .duty, who := "applicant for individual exemption", what := "include EIN and plan number used in reporting", exc := ["/us/cfr/t29/s2570.35/c"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "a/3", some 3⟩, rules := [{ kind := .duty, who := "applicant for individual exemption", what := "describe any investigations or violations of listed statutory provisions", exc := ["/us/cfr/t29/s2570.35/c"], refs := [⟨UsLaw.Usc.T26.«s401», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s4975», "c/1", some 3⟩, ⟨UsLaw.Usc.T5.«s8477», "c/3", some 43⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "a/4", some 4⟩, rules := [{ kind := .duty, who := "applicant for individual exemption", what := "state whether statutory exemption relief was requested or provided", exc := ["/us/cfr/t29/s2570.35/c"], refs := [⟨UsLaw.Usc.T26.«s4975», "c/2", some 10⟩, ⟨UsLaw.Usc.T5.«s8477», "c/3", some 43⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "a/5", some 5⟩, rules := [{ kind := .duty, who := "applicant for individual exemption", what := "disclose lawsuits or criminal actions within last 5 years", exc := ["/us/cfr/t29/s2570.35/c"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "a/6/i", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "a/6/i/A", some 8⟩, rules := [{ kind := .duty, who := "applicant for individual exemption", what := "disclose qualifying felony or ERISA 411 convictions within 13 years", exc := ["/us/cfr/t29/s2570.35/c"], refs := [⟨UsLaw.Cfr.T29.«s2570.34», "b/6/ii", some 40⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "a/6/i/B", some 9⟩, rules := [{ kind := .duty, who := "applicant for individual exemption", what := "disclose equivalent foreign convictions within 13 years and circumstances", exc := ["/us/cfr/t29/s2570.35/c"], refs := [⟨UsLaw.Cfr.T29.«s2570.35», "a/6/i/A", some 8⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "a/6/ii", some 10⟩, rules := [{ kind := .definition, who := "convicted", what := "judgment date of US or equivalent foreign trial court", scope := "a", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "a/7", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "a/7/i", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "a/7/ii", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "a/7/iii", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "a/7/iv", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "a/7/v", some 16⟩, rules := [{ kind := .duty, who := "applicant for individual exemption", what := "provide statement describing investigation, examination, litigation, or controversy", cond := ["subject to investigation or controversy under listed provisions within 5 years"], exc := ["/us/cfr/t29/s2570.35/c"], refs := [⟨UsLaw.Cfr.T29.«s2570.35», "a/7", some 11⟩, ⟨UsLaw.Cfr.T29.«s2570.35», "a/7/i", some 12⟩, ⟨UsLaw.Cfr.T29.«s2570.35», "a/7/ii", some 13⟩, ⟨UsLaw.Cfr.T29.«s2570.35», "a/7/iii", some 14⟩, ⟨UsLaw.Cfr.T29.«s2570.35», "a/7/iv", some 15⟩], quote := "" },
+        { kind := .power, who := "Department of Labor", what := "require production of additional information concerning paragraph (a)(7) matters", refs := [⟨UsLaw.Cfr.T29.«s2570.35», "a/7", some 11⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "a/8", some 17⟩, rules := [{ kind := .duty, who := "applicant for individual exemption", what := "describe ERISA 4043 reportable events experienced by affected plan", exc := ["/us/cfr/t29/s2570.35/c"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "a/9", some 18⟩, rules := [{ kind := .duty, who := "applicant for individual exemption", what := "describe circumstances if ERISA 4041 termination notice was filed", exc := ["/us/cfr/t29/s2570.35/c"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "a/10", some 19⟩, rules := [{ kind := .duty, who := "applicant for individual exemption", what := "provide contact info of parties in interest involved", exc := ["/us/cfr/t29/s2570.35/c"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "a/11", some 20⟩, rules := [{ kind := .duty, who := "applicant for individual exemption", what := "provide estimated participants and beneficiaries in each affected plan", exc := ["/us/cfr/t29/s2570.35/c"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "a/12", some 21⟩, rules := [{ kind := .duty, who := "applicant for individual exemption", what := "provide percentage of total assets involved in transaction", exc := ["/us/cfr/t29/s2570.35/c"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "a/13", some 22⟩, rules := [{ kind := .duty, who := "applicant for individual exemption", what := "state whether transaction is consummated or conditional on grant", exc := ["/us/cfr/t29/s2570.35/c"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "a/14", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "a/14/i", some 24⟩, rules := [{ kind := .duty, who := "applicant for individual exemption", what := "state circumstances causing premature consummation before obtaining exemption", cond := ["transaction has already been consummated"], exc := ["/us/cfr/t29/s2570.35/c"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "a/14/ii", some 25⟩, rules := [{ kind := .duty, who := "applicant for individual exemption", what := "state whether consummated transaction has been terminated", cond := ["transaction has already been consummated"], exc := ["/us/cfr/t29/s2570.35/c"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "a/14/iii", some 26⟩, rules := [{ kind := .duty, who := "applicant for individual exemption", what := "state whether transaction was corrected under Code 4975(f)(5)", cond := ["transaction has already been consummated"], exc := ["/us/cfr/t29/s2570.35/c"], refs := [⟨UsLaw.Usc.T26.«s4975», "f/5", some 149⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "a/14/iv", some 27⟩, rules := [{ kind := .duty, who := "applicant for individual exemption", what := "state whether Form 5330 was filed with IRS", cond := ["transaction has already been consummated"], exc := ["/us/cfr/t29/s2570.35/c"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "a/14/v", some 28⟩, rules := [{ kind := .duty, who := "applicant for individual exemption", what := "state whether excise taxes or civil penalties were paid", cond := ["transaction has already been consummated"], exc := ["/us/cfr/t29/s2570.35/c"], refs := [⟨UsLaw.Usc.T26.«s4975», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s4975», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "a/15", some 29⟩, rules := [{ kind := .duty, who := "applicant for individual exemption", what := "list persons with authority over assets and their relationships", exc := ["/us/cfr/t29/s2570.35/c"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "a/16", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "a/16/i", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "a/16/ii", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "a/16/iii", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "a/16/iii/A", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "a/16/iii/B", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "a/16/iii/C", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "a/16/iii/D", some 37⟩, rules := [{ kind := .duty, who := "applicant for individual exemption", what := "provide statement specifying investment type, value, percentage, and exemption", cond := ["assets invested in loans, leases, or securities of parties in interest"], exc := ["/us/cfr/t29/s2570.35/c"], refs := [⟨UsLaw.Cfr.T29.«s2570.35», "a/16/i", some 31⟩, ⟨UsLaw.Cfr.T29.«s2570.35», "a/16/ii", some 32⟩, ⟨UsLaw.Cfr.T29.«s2570.35», "a/16/iii", some 33⟩, ⟨UsLaw.Cfr.T29.«s2570.35», "a/16/iii/A", some 34⟩, ⟨UsLaw.Cfr.T29.«s2570.35», "a/16/iii/B", some 35⟩, ⟨UsLaw.Cfr.T29.«s2570.35», "a/16/iii/C", some 36⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "a/17", some 38⟩, rules := [{ kind := .duty, who := "applicant for individual exemption", what := "state aggregate fair market value of affected plans' assets", exc := ["/us/cfr/t29/s2570.35/c"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "a/18", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "a/18/i", some 40⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "a/18/ii", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "a/18/iii", some 42⟩, rules := [{ kind := .duty, who := "applicant for individual exemption", what := "identify person bearing application, transaction, and notification costs", exc := ["/us/cfr/t29/s2570.35/c"], refs := [⟨UsLaw.Cfr.T29.«s2570.35», "a/18", some 39⟩, ⟨UsLaw.Cfr.T29.«s2570.35», "a/18/i", some 40⟩, ⟨UsLaw.Cfr.T29.«s2570.35», "a/18/ii", some 41⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "a/19", some 43⟩, rules := [{ kind := .duty, who := "applicant for individual exemption", what := "state if independent fiduciary involved and who pays their fee", exc := ["/us/cfr/t29/s2570.35/c"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "a/20", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "a/20/i", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "a/20/ii", some 46⟩, rules := [{ kind := .duty, who := "applicant for individual exemption", what := "disclose prior transactions between plan/sponsor and parties in interest", exc := ["/us/cfr/t29/s2570.35/c"], refs := [⟨UsLaw.Cfr.T29.«s2570.35», "a/20", some 44⟩, ⟨UsLaw.Cfr.T29.«s2570.35», "a/20/i", some 45⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "b", some 47⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "b/1", some 48⟩, rules := [{ kind := .duty, who := "applicant for individual exemption", what := "include true copies of relevant contracts, deeds, and documents", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "b/2", some 49⟩, rules := [{ kind := .duty, who := "applicant for individual exemption", what := "include factual discussion and analysis of submitted transaction documents", refs := [⟨UsLaw.Cfr.T29.«s2570.35», "b/1", some 48⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "b/3", some 50⟩, rules := [{ kind := .duty, who := "applicant for individual exemption", what := "include recent financial statements of each affected plan", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "b/4", some 51⟩, rules := [{ kind := .duty, who := "applicant for individual exemption", what := "include net worth statement for personal guarantors of transaction", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "c", some 52⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "c/1", some 53⟩, rules := [{ kind := .exemption, who := "applicant for individual exemption", what := "paragraphs (a)(8) through (12) do not apply", scope := "pooled funds", refs := [⟨UsLaw.Cfr.T29.«s2570.35», "a/8", some 17⟩, ⟨UsLaw.Cfr.T29.«s2570.35», "a/9", some 18⟩, ⟨UsLaw.Cfr.T29.«s2570.35», "a/10", some 19⟩, ⟨UsLaw.Cfr.T29.«s2570.35», "a/11", some 20⟩, ⟨UsLaw.Cfr.T29.«s2570.35», "a/12", some 21⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "c/2", some 54⟩, rules := [{ kind := .duty, who := "applicant for individual exemption", what := "furnish designated information referencing pooled fund rather than plans", scope := "pooled funds", refs := [⟨UsLaw.Cfr.T29.«s2570.35», "a/1", some 1⟩, ⟨UsLaw.Cfr.T29.«s2570.35», "a/7", some 11⟩, ⟨UsLaw.Cfr.T29.«s2570.35», "a/13", some 22⟩, ⟨UsLaw.Cfr.T29.«s2570.35», "a/19", some 43⟩, ⟨UsLaw.Cfr.T29.«s2570.35», "b/1", some 48⟩, ⟨UsLaw.Cfr.T29.«s2570.35», "b/3", some 50⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "c/3", some 55⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "c/3/i", some 56⟩, rules := [{ kind := .duty, who := "applicant for individual exemption", what := "furnish estimated number of participating plans in pooled fund", scope := "pooled funds", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "c/3/ii", some 57⟩, rules := [{ kind := .duty, who := "applicant for individual exemption", what := "furnish minimum and maximum investment limits imposed by pooled fund", scope := "pooled funds", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "c/4", some 58⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "c/4/i", some 59⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "c/4/i/A", some 60⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "c/4/i/B", some 61⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "c/4/i/B/1", some 62⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "c/4/i/B/2", some 63⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "c/4/ii", some 64⟩, rules := [{ kind := .duty, who := "applicant for individual exemption", what := "furnish designated info referenced to plan's investment in pooled fund", cond := ["plan invests >20% of fund or covers fund sponsor/fiduciary employees"], scope := "pooled funds", refs := [⟨UsLaw.Cfr.T29.«s2570.35», "a/1", some 1⟩, ⟨UsLaw.Cfr.T29.«s2570.35», "a/3", some 3⟩, ⟨UsLaw.Cfr.T29.«s2570.35», "a/5", some 5⟩, ⟨UsLaw.Cfr.T29.«s2570.35», "a/7", some 11⟩, ⟨UsLaw.Cfr.T29.«s2570.35», "a/10", some 19⟩, ⟨UsLaw.Cfr.T29.«s2570.35», "a/12", some 21⟩, ⟨UsLaw.Cfr.T29.«s2570.35», "a/16", some 30⟩, ⟨UsLaw.Cfr.T29.«s2570.35», "a/18", some 39⟩, ⟨UsLaw.Cfr.T29.«s2570.35», "a/19", some 43⟩, ⟨UsLaw.Cfr.T29.«s2570.35», "c/4/i", some 59⟩, ⟨UsLaw.Cfr.T29.«s2570.35», "c/4/i/A", some 60⟩, ⟨UsLaw.Cfr.T29.«s2570.35», "c/4/i/B", some 61⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "c/4/iii", some 65⟩, rules := [{ kind := .effect, who := "information required under (c)(4)", what := "required in addition to pooled fund information under (c)(2)-(3)", refs := [⟨UsLaw.Cfr.T29.«s2570.35», "c/2", some 54⟩, ⟨UsLaw.Cfr.T29.«s2570.35», "c/3", some 55⟩, ⟨UsLaw.Cfr.T29.«s2570.35», "c/4", some 58⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "c/5", some 66⟩, rules := [{ kind := .exemption, who := "applicant for individual exemption", what := "paragraphs (c)(1) through (4) do not apply to pooled fund investment requests", cond := ["request is solely for investment by a plan in pooled fund"], refs := [⟨UsLaw.Cfr.T29.«s2570.35», "a", some 0⟩, ⟨UsLaw.Cfr.T29.«s2570.35», "b", some 47⟩, ⟨UsLaw.Cfr.T29.«s2570.35», "c/1", some 53⟩, ⟨UsLaw.Cfr.T29.«s2570.35», "c/4", some 58⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "d/1", some 68⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "d/1/i", some 69⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "d/1/ii", some 70⟩, rules := [{ kind := .duty, who := "Department of Labor", what := "consider retroactive relief only if safeguards existed and no plan harm", refs := [⟨UsLaw.Cfr.T29.«s2570.35», "d/1", some 68⟩, ⟨UsLaw.Cfr.T29.«s2570.35», "d/1/i", some 69⟩], quote := "" },
+        { kind := .duty, who := "applicant for retroactive exemption", what := "demonstrate responsible fiduciaries acted in good faith to protect plan", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "d/2", some 71⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "d/2/i", some 72⟩, rules := [{ kind := .power, who := "Department of Labor", what := "consider retrospective review after transaction completion due to exigent circumstances", refs := [⟨UsLaw.Cfr.T29.«s2570.35», "d/2", some 71⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "d/2/ii", some 73⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "d/2/iii", some 74⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "d/2/iv", some 75⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "d/2/v", some 76⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "d/2/vi", some 77⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "d/2/vii", some 78⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "d/2/viii", some 79⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.35», "d/3", some 80⟩, rules := [{ kind := .prohibition, who := "Department of Labor", what := "consider retroactive exemption requests if transaction resulted in plan loss", quote := "" },
+        { kind := .prohibition, who := "Department of Labor", what := "consider exemption requests if transactions violate general fiduciary provisions", refs := [⟨UsLaw.Usc.T26.«s401», "a", some 0⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80] }
+
+noncomputable def c_s2570_36 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.36»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.36», "", none⟩, rules := [{ kind := .permission, who := "applicant", what := "submit exemption application by email to e-OED@dol.gov", quote := "" },
+        { kind := .exemption, who := "applicant", what := "submission of paper copy is not required if electronic copy submitted", cond := ["electronic copy is submitted"], quote := "" },
+        { kind := .permission, who := "applicant", what := "submit paper application by first-class mail or private carrier", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s2570_37 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.37»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.37», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "promptly notify Department in writing of inaccurate, changed, or omitted facts", when := "during Department consideration or following exemption grant", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.37», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.37», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.37», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.37», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.37», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.37», "b/5", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "promptly notify Department if applicant or participant becomes subject of investigation", when := "during pendency of an exemption application", refs := [⟨UsLaw.Cfr.T29.«s2570.37», "b", some 1⟩, ⟨UsLaw.Cfr.T29.«s2570.37», "b/1", some 2⟩, ⟨UsLaw.Cfr.T29.«s2570.37», "b/2", some 3⟩, ⟨UsLaw.Cfr.T29.«s2570.37», "b/3", some 4⟩, ⟨UsLaw.Cfr.T29.«s2570.37», "b/4", some 5⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.37», "c", some 7⟩, rules := [{ kind := .power, who := "Department of Labor", what := "require applicant to provide documentation to verify application statements", quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s2570_38 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.38»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.38», "a", some 0⟩, rules := [{ kind := .duty, who := "Department of Labor", what := "notify applicant in writing with reasons upon tentative denial conclusion", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.38», "b", some 1⟩, rules := [{ kind := .right, who := "applicant", what := "20 days from tentative denial date to request conference or submit info", exc := ["Department extends time period at sole discretion"], refs := [⟨UsLaw.Cfr.T29.«s2570.39», "", none⟩, ⟨UsLaw.Cfr.T29.«s2570.40», "", none⟩], quote := "" },
+        { kind := .duty, who := "Department of Labor", what := "issue final denial letter pursuant to § 2570.41", cond := ["conference request or notice of intent not received within 20 days"], refs := [⟨UsLaw.Cfr.T29.«s2570.41», "", none⟩], quote := "" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s825_124 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s825.124»,
+noncomputable def c_s2570_39 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.39»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s825.124», "a", some 0⟩, rules := [{ kind := .definition, who := "needed to care for a family member or covered servicemember", what := "encompassing physical and psychological care for basic needs or comfort", quote := "needed to care for a family member" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.124», "b", some 1⟩, rules := [{ kind := .effect, who := "needed to care for a family member or covered servicemember", what := "includes substituting for normal caregivers or arranging changes in care", quote := "substitute for others who normally care" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.124», "c", some 2⟩, rules := [{ kind := .effect, who := "intermittent leave or reduced leave schedule", what := "includes situations where employee is only needed intermittently", refs := [⟨UsLaw.Cfr.T29.«s825.202», "", none⟩], quote := "where the employee is only needed intermittently" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.39», "a", some 0⟩, rules := [{ kind := .permission, who := "applicant", what := "notify Department of intent to submit additional info by phone, mail, email", refs := [⟨UsLaw.Cfr.T29.«s2570.38», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.39», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "provide certified additional info in writing within 40 days of tentative denial", exc := ["Department extends time period at sole discretion"], refs := [⟨UsLaw.Cfr.T29.«s2570.34», "b/6", some 38⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.39», "c", some 2⟩, rules := [{ kind := .permission, who := "applicant", what := "request extension of time to furnish information before expiration of period", refs := [⟨UsLaw.Cfr.T29.«s2570.39», "b", some 1⟩], quote := "" },
+        { kind := .power, who := "Department of Labor", what := "grant extension of time in unusual circumstances at sole discretion", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.39», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.39», "d/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.39», "d/2", some 5⟩, rules := [{ kind := .duty, who := "Department of Labor", what := "issue final denial letter denying exemption without further notice", cond := ["additional info not timely received and conference was not requested"], refs := [⟨UsLaw.Cfr.T29.«s2570.39», "b", some 1⟩, ⟨UsLaw.Cfr.T29.«s2570.39», "c", some 2⟩, ⟨UsLaw.Cfr.T29.«s2570.39», "d", some 3⟩, ⟨UsLaw.Cfr.T29.«s2570.39», "d/1", some 4⟩, ⟨UsLaw.Cfr.T29.«s2570.38», "b", some 1⟩, ⟨UsLaw.Cfr.T29.«s2570.41», "", none⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s825_125 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s825.125»,
+noncomputable def c_s2570_4 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.4»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s825.125», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.125», "a/1", some 1⟩, rules := [{ kind := .definition, who := "health care provider", what := "doctor of medicine or osteopathy authorized to practice", quote := "doctor of medicine or osteopathy who is" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.125», "a/2", some 2⟩, rules := [{ kind := .definition, who := "health care provider", what := "person determined by Secretary capable of providing health care services", quote := "person determined by the Secretary to be" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.125», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.125», "b/1", some 4⟩, rules := [{ kind := .effect, who := "health care provider", what := "includes authorized podiatrists, dentists, clinical psychologists, optometrists, and chiropractors", quote := "Podiatrists, dentists, clinical psychologists, optometrists" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.125», "b/2", some 5⟩, rules := [{ kind := .effect, who := "health care provider", what := "includes authorized nurse practitioners, nurse-midwives, clinical social workers, physician assistants", quote := "Nurse practitioners, nurse-midwives, clinical social" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.125», "b/3", some 6⟩, rules := [{ kind := .effect, who := "health care provider", what := "includes Christian Science Practitioners listed with First Church of Christ, Scientist", quote := "Christian Science Practitioners listed with the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.125», "b/4", some 7⟩, rules := [{ kind := .effect, who := "health care provider", what := "includes provider accepted by employer or group health plan manager", quote := "health care provider from whom an employer" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.125», "b/5", some 8⟩, rules := [{ kind := .effect, who := "health care provider", what := "includes authorized provider practicing in country other than United States", quote := "practices in a country other than the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.125», "c", some 9⟩, rules := [{ kind := .definition, who := "authorized to practice in the State", what := "authorized to diagnose and treat physical or mental health conditions", quote := "authorized to practice in the State as" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.4», "", none⟩, rules := [{ kind := .effect, who := "/us/cfr/t29/s2570.4", what := "section applies in lieu of 29 CFR 18.10", scope := "prohibited transaction penalty proceedings", refs := [⟨UsLaw.Cfr.T29.«s18.10», "", none⟩], quote := "this section shall apply in lieu" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.4», "a", some 0⟩, rules := [{ kind := .definition, who := "party", what := "any natural person, entity, trustee, receiver, agency, or organization", refs := [⟨UsLaw.Cfr.T29.«s2570.4», "a", some 0⟩], quote := "The term party wherever used" },
+        { kind := .effect, who := "party against whom sanction sought", what := "designated as respondent", quote := "shall be designated as “respondent.”" },
+        { kind := .effect, who := "Department", what := "designated as complainant", quote := "The Department shall be designated" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.4», "b", some 1⟩, rules := [{ kind := .permission, who := "administrative law judge", what := "permit other persons or organizations to participate as parties", cond := ["decision directly and adversely affects them", "materially contributes to disposition", "interest not adequately represented", "participation appropriate in ALJ discretion"], quote := "shall be permitted to participate as" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.4», "c", some 2⟩, rules := [{ kind := .duty, who := "person or organization not named as respondent", what := "submit petition to administrative law judge and serve parties", when := "within 15 days of knowing proceeding", refs := [⟨UsLaw.Cfr.T29.«s2570.4», "c/1", some 3⟩, ⟨UsLaw.Cfr.T29.«s2570.4», "c/2", some 4⟩, ⟨UsLaw.Cfr.T29.«s2570.4», "c/3", some 5⟩, ⟨UsLaw.Cfr.T29.«s2570.4», "c/4", some 6⟩, ⟨UsLaw.Cfr.T29.«s2570.4», "c/5", some 7⟩], quote := "shall submit a petition to the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.4», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.4», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.4», "c/3", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.4», "c/4", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.4», "c/5", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.4», "d", some 8⟩, rules := [{ kind := .permission, who := "party", what := "file objections to petition", when := "within 15 days of petition filing", quote := "Objections to the petition may be" },
+        { kind := .duty, who := "administrative law judge", what := "determine party interest and permit or deny participation", cond := ["objections to petition are filed"], refs := [⟨UsLaw.Cfr.T29.«s2570.4», "b", some 1⟩], quote := "administrative law judge shall then determine" },
+        { kind := .power, who := "administrative law judge", what := "request designation of single representative or recognize petitioners", cond := ["petitions made by individuals or groups with common interests"], quote := "administrative law judge may request" },
+        { kind := .duty, who := "administrative law judge", what := "give petitioner and parties written notice of decision", quote := "shall give each such petitioner as" },
+        { kind := .duty, who := "administrative law judge", what := "provide brief statement of basis of decision", cond := ["petition granted"], quote := "administrative law judge shall provide" },
+        { kind := .duty, who := "administrative law judge", what := "state grounds for denial and treat petition as amicus curiae request", cond := ["petition denied"], quote := "shall briefly state the grounds for" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s2570_40 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.40»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.40», "a", some 0⟩, rules := [{ kind := .procedure, who := "Department", what := "hold exemption conference in Washington DC", exc := ["telephone or electronic conference requested"], scope := "Washington, DC", quote := "Any conference between the Department" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.40», "b", some 1⟩, rules := [{ kind := .right, who := "applicant", what := "entitled to one conference per exemption application", exc := ["hearing held under 2570.46 or 2570.47"], refs := [⟨UsLaw.Cfr.T29.«s2570.46», "", none⟩, ⟨UsLaw.Cfr.T29.«s2570.47», "", none⟩], quote := "entitled to only one conference" },
+        { kind := .power, who := "Department", what := "hold additional conferences at its sole discretion", quote := "hold additional conferences at its" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.40», "c", some 2⟩, rules := [{ kind := .procedure, who := "Department", what := "schedule joint conference with all applicants present", cond := ["c/1", "c/2", "c/3", "c/4"], refs := [⟨UsLaw.Cfr.T29.«s2570.40», "c/1", some 3⟩, ⟨UsLaw.Cfr.T29.«s2570.40», "c/2", some 4⟩, ⟨UsLaw.Cfr.T29.«s2570.40», "c/3", some 5⟩, ⟨UsLaw.Cfr.T29.«s2570.40», "c/4", some 6⟩], quote := "conferences will be scheduled as joint" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.40», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.40», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.40», "c/3", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.40», "c/4", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.40», "d", some 7⟩, rules := [{ kind := .procedure, who := "Department", what := "schedule conference within twenty days or later discretionary date", cond := ["conference and additional information requested", "not prepared to propose exemption"], when := "within 20 days after notification", refs := [⟨UsLaw.Cfr.T29.«s2570.38», "b", some 1⟩, ⟨UsLaw.Cfr.T29.«s2570.39», "", none⟩], quote := "Department will schedule a conference under" },
+        { kind := .permission, who := "applicant", what := "request extension of time for scheduling conference", cond := ["unable to attend beyond its control"], when := "before expiration of time limit", quote := "applicant may request an extension" },
+        { kind := .power, who := "Department", what := "grant scheduling extension in unusual circumstances briefly", quote := "will only grant such an extension" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.40», "e", some 8⟩, rules := [{ kind := .procedure, who := "Department", what := "schedule conference within forty days or later discretionary date", cond := ["conference requested without intent for additional information"], when := "within 40 days after tentative denial", refs := [⟨UsLaw.Cfr.T29.«s2570.38», "a", some 0⟩, ⟨UsLaw.Cfr.T29.«s2570.38», "b", some 1⟩, ⟨UsLaw.Cfr.T29.«s2570.39», "", none⟩], quote := "Department will schedule a conference under" },
+        { kind := .permission, who := "applicant", what := "request extension of time for scheduling conference", cond := ["unable to attend beyond its control"], when := "before expiration of time limit", quote := "applicant may request an extension" },
+        { kind := .power, who := "Department", what := "grant scheduling extension in unusual circumstances briefly", quote := "will only grant such an extension" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.40», "f", some 9⟩, rules := [{ kind := .procedure, who := "Department", what := "schedule conference within sixty days or later discretionary date", cond := ["conference requested and information withheld forty days"], when := "within 60 days after tentative denial", refs := [⟨UsLaw.Cfr.T29.«s2570.38», "a", some 0⟩, ⟨UsLaw.Cfr.T29.«s2570.38», "b", some 1⟩, ⟨UsLaw.Cfr.T29.«s2570.39», "", none⟩], quote := "Department will schedule a conference under" },
+        { kind := .permission, who := "applicant", what := "request extension of time to schedule conference", cond := ["unable to attend beyond its control"], when := "before expiration of time limit", quote := "applicant may request an extension" },
+        { kind := .power, who := "Department", what := "grant scheduling extension in unusual circumstances briefly", quote := "will only grant such an extension" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.40», "g", some 10⟩, rules := [{ kind := .effect, who := "applicant", what := "deemed to waive conference right", cond := ["fails to timely schedule or appear"], quote := "deemed to have waived its right" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.40», "h", some 11⟩, rules := [{ kind := .permission, who := "applicant", what := "submit additional written data discussed at conference", when := "within 20 days after conference", quote := "applicant may submit to the Department" },
+        { kind := .permission, who := "applicant", what := "request extension of time to furnish information", cond := ["unable to submit beyond its control"], when := "before expiration of time limit", quote := "applicant may request an extension" },
+        { kind := .power, who := "Department", what := "grant information extension in unusual circumstances briefly", quote := "will only grant such an extension" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.40», "h/i", some 12⟩, rules := [{ kind := .power, who := "Department", what := "hold conference with any party without applicant", refs := [⟨UsLaw.Cfr.T29.«s2570.40», "b", some 1⟩], quote := "may hold a conference with any" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s2570_41 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.41»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.41», "", none⟩, rules := [{ kind := .duty, who := "Department", what := "issue final denial letter denying requested exemption", cond := ["a", "b", "c", "d", "or e"], refs := [⟨UsLaw.Cfr.T29.«s2570.41», "a", some 0⟩, ⟨UsLaw.Cfr.T29.«s2570.41», "b", some 4⟩, ⟨UsLaw.Cfr.T29.«s2570.41», "c", some 5⟩, ⟨UsLaw.Cfr.T29.«s2570.41», "d", some 6⟩, ⟨UsLaw.Cfr.T29.«s2570.41», "e", some 7⟩], quote := "Department will issue a final denial" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.41», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.41», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.41», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.41», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.41», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.41», "c", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.41», "d", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.41», "e", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.41», "e/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.41», "e/2", some 9⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s2570_42 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.42»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.42», "", none⟩, rules := [{ kind := .duty, who := "Department", what := "publish notice of proposed exemption in Federal Register", cond := ["tentatively decides administrative exemption is warranted"], quote := "publish a notice of a proposed" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.42», "a", some 0⟩, rules := [{ kind := .procedure, who := "Department", what := "explain transaction and summarize reasons in proposed notice", refs := [⟨UsLaw.Cfr.T29.«s2570.42», "", none⟩], quote := "Explain the exemption transaction and summarize" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.42», "b", some 1⟩, rules := [{ kind := .procedure, who := "Department", what := "describe scope of relief and conditions in notice", refs := [⟨UsLaw.Cfr.T29.«s2570.42», "", none⟩], quote := "Describe the scope of relief and" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.42», "c", some 2⟩, rules := [{ kind := .procedure, who := "Department", what := "inform of comment right and deadline in notice", refs := [⟨UsLaw.Cfr.T29.«s2570.42», "", none⟩], quote := "Inform interested persons of their right" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.42», "d", some 3⟩, rules := [{ kind := .procedure, who := "Department", what := "inform of hearing right and deadline in notice", cond := ["relief includes 406(b), 4975(c)(1)(E)-(F), or 8477(c)(2)"], refs := [⟨UsLaw.Cfr.T29.«s2570.46», "", none⟩], quote := "inform interested persons who are materially" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s2570_43 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.43»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.43», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "notify interested persons of pendency of proposed exemption", cond := ["notice published under 2570.42"], refs := [⟨UsLaw.Cfr.T29.«s2570.42», "", none⟩, ⟨UsLaw.Cfr.T29.«s2570.43», "a/1", some 1⟩, ⟨UsLaw.Cfr.T29.«s2570.43», "a/2", some 2⟩], quote := "applicant must notify interested persons of" },
+        { kind := .duty, who := "applicant", what := "obtain Department consent on notification manner and period", cond := ["Department determines notification would be inadequate"], quote := "applicant must obtain the Department's consent" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.43», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.43», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.43», "b", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "furnish notice reasonably calculated to ensure actual receipt", quote := "must be reasonably calculated to ensure" },
+        { kind := .duty, who := "applicant", what := "prove entire class able to receive electronic notice", cond := ["elects to furnish notice electronically"], quote := "must provide satisfactory proof that the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.43», "c", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "provide written statement confirming notice furnished with certification", refs := [⟨UsLaw.Cfr.T29.«s2570.43», "b", some 3⟩, ⟨UsLaw.Cfr.T29.«s2570.34», "b/6", some 38⟩], quote := "provide the Department with a written" },
+        { kind := .prohibition, who := "Department", what := "grant exemption", exc := ["applicant furnishes certification to Department"], quote := "No exemption will be granted until" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.43», "d", some 5⟩, rules := [{ kind := .power, who := "Department", what := "require applicant to furnish Summary of Proposed Exemption", refs := [⟨UsLaw.Cfr.T29.«s2570.43», "d/1", some 6⟩, ⟨UsLaw.Cfr.T29.«s2570.43», "d/2", some 7⟩, ⟨UsLaw.Cfr.T29.«s2570.43», "d/3", some 8⟩, ⟨UsLaw.Cfr.T29.«s2570.43», "d/4", some 9⟩], quote := "may also require an applicant to" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.43», "d/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.43», "d/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.43», "d/3", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.43», "d/4", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.43», "e", some 10⟩, rules := [{ kind := .duty, who := "applicant", what := "furnish Summary of Proposed Exemption for review beforehand", cond := ["required to provide summary under paragraph (d)"], refs := [⟨UsLaw.Cfr.T29.«s2570.43», "d", some 5⟩], quote := "shall furnish the Department with a" },
+        { kind := .duty, who := "applicant", what := "confirm summary furnished within written statement and declaration", cond := ["required to provide summary under paragraph (d)"], refs := [⟨UsLaw.Cfr.T29.«s2570.43», "c", some 4⟩, ⟨UsLaw.Cfr.T29.«s2570.43», "d", some 5⟩], quote := "shall also provide confirmation to the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s2570_44 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.44»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.44», "a", some 0⟩, rules := [{ kind := .permission, who := "applicant", what := "withdraw exemption application at any time", quote := "applicant may withdraw an application for" },
+        { kind := .effect, who := "withdrawn application", what := "not prejudice subsequent application for same exemption transaction", quote := "shall not prejudice any subsequent applications" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.44», "b", some 1⟩, rules := [{ kind := .duty, who := "Department", what := "issue final denial letter and terminate individual proceedings", when := "upon receiving notice of withdrawal", refs := [⟨UsLaw.Cfr.T29.«s2570.41», "e", some 7⟩], quote := "Department will issue a final denial" },
+        { kind := .duty, who := "Department", what := "publish notice in Federal Register withdrawing proposed exemption", cond := ["notice of proposed exemption was published"], when := "upon receiving notice of withdrawal", quote := "publish a notice in the Federal" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.44», "c", some 2⟩, rules := [{ kind := .duty, who := "Department", what := "inform other applicants of withdrawal and continue processing", when := "upon receiving notice of withdrawal", quote := "Department will inform any other applicants" },
+        { kind := .power, who := "Department", what := "terminate proceedings or propose class exemption on motion", cond := ["all applicants for class exemption withdraw"], quote := "terminate all proceedings relating to the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.44», "d", some 3⟩, rules := [{ kind := .permission, who := "applicant", what := "request Department to reinstate withdrawn exemption application", refs := [⟨UsLaw.Cfr.T29.«s2570.39», "", none⟩], quote := "request the Department to reinstate the" },
+        { kind := .duty, who := "applicant", what := "accompany request with outstanding information and updates", cond := ["reapplying for withdrawn application"], refs := [⟨UsLaw.Cfr.T29.«s2570.39», "", none⟩], quote := "that information must accompany the request" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.44», "e", some 4⟩, rules := [{ kind := .duty, who := "Department", what := "grant reinstatement request and resume processing application", cond := ["request submitted in accordance with paragraph (d)"], refs := [⟨UsLaw.Cfr.T29.«s2570.44», "d", some 3⟩], quote := "will be granted by the Department" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.44», "f", some 5⟩, rules := [{ kind := .effect, who := "administrative record", what := "remains subject to public inspection and copy", when := "following withdrawal of exemption application", refs := [⟨UsLaw.Cfr.T29.«s2570.51», "", none⟩], quote := "administrative record will remain subject to" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s2570_45 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.45»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.45», "a", some 0⟩, rules := [{ kind := .duty, who := "Department", what := "entertain one request for reconsideration of denied application", cond := ["a/1", "or a/2"], refs := [⟨UsLaw.Cfr.T29.«s2570.41», "", none⟩, ⟨UsLaw.Cfr.T29.«s2570.45», "a/1", some 1⟩, ⟨UsLaw.Cfr.T29.«s2570.45», "a/2", some 2⟩], quote := "Department will entertain one request for" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.45», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.45», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.45», "b", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "submit reconsideration request with denial letter and statement", when := "within 180 days after denial letter", quote := "must submit a request for reconsideration" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.45», "c", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "accompany reconsideration request with truth certification", refs := [⟨UsLaw.Cfr.T29.«s2570.34», "b/6", some 38⟩], quote := "accompanied by a certification that the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.45», "d", some 5⟩, rules := [{ kind := .duty, who := "Department", what := "send letter to applicant reaffirming denial decision", cond := ["decides facts and arguments do not warrant reversal"], quote := "send a letter to the applicant" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.45», "e", some 6⟩, rules := [{ kind := .duty, who := "Department", what := "notify applicant of intent to reconsider application", cond := ["decides to reconsider final denial letter"], quote := "notify the applicant of its intent" },
+        { kind := .duty, who := "Department", what := "complete remaining steps to process exemption application", cond := ["decides to reconsider final denial letter"], quote := "take whatever steps remained to be" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.45», "f", some 7⟩, rules := [{ kind := .duty, who := "Department", what := "issue letter affirming final denial", cond := ["decides again that exemption is unwarranted"], quote := "issue a letter to the applicant" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.45», "g", some 8⟩, rules := [{ kind := .effect, who := "reinstatement request", what := "not considered request for reconsideration under this section", refs := [⟨UsLaw.Cfr.T29.«s2570.44», "d", some 3⟩], quote := "does not consider a request for" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.45», "h", some 9⟩, rules := [{ kind := .duty, who := "Department", what := "reconsider cured application under paragraph (e)", cond := ["application finally denied under 2570.41(a)(1)-(2) cured"], refs := [⟨UsLaw.Cfr.T29.«s2570.45», "e", some 6⟩, ⟨UsLaw.Cfr.T29.«s2570.41», "a/1", some 1⟩, ⟨UsLaw.Cfr.T29.«s2570.41», "a/2", some 2⟩], quote := "Department will reconsider the application under" },
+        { kind := .procedure, who := "Department", what := "hold conference or issue tentative denial", cond := ["concludes exemption unwarranted upon reconsideration"], refs := [⟨UsLaw.Cfr.T29.«s2570.38», "", none⟩, ⟨UsLaw.Cfr.T29.«s2570.40», "", none⟩], quote := "hold a conference with the applicant" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
 
-noncomputable def c_s825_126 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s825.126»,
+noncomputable def c_s2570_46 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.46»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s825.126», "a", some 0⟩, rules := [{ kind := .permission, who := "eligible employees", what := "take FMLA leave for qualifying exigency", cond := ["covered active duty or call status"], refs := [⟨UsLaw.Cfr.T29.«s825.126», "a/1", some 1⟩, ⟨UsLaw.Cfr.T29.«s825.126», "a/2", some 2⟩, ⟨UsLaw.Cfr.T29.«s825.126», "a/5", some 7⟩], quote := "Eligible employees may take FMLA leave" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.126», "a/1", some 1⟩, rules := [{ kind := .definition, who := "covered active duty or call to covered active duty status", what := "duty during deployment with Armed Forces to foreign country", scope := "member of Regular Armed Forces", quote := "duty during the deployment of the member" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.126», "a/2", some 2⟩, rules := [{ kind := .definition, who := "covered active duty or call to covered active duty status", what := "duty during foreign deployment under contingency call or order", scope := "member of Reserve components", refs := [⟨UsLaw.Usc.T10.«s101», "a/13/B", some 26⟩], quote := "under a Federal call or order to" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.126», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "Reserve components of the Armed Forces", what := "specified national guards, reserves, and certain called-up retired members", refs := [⟨UsLaw.Cfr.T29.«s825.126», "a/2", some 2⟩], quote := "Reserve components of the Armed Forces include" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.126», "a/2/ii", some 4⟩, rules := [{ kind := .effect, who := "active duty orders", what := "generally specify contingency support and foreign deployment", scope := "member of Reserve components", quote := "orders of a member of the Reserve" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.126», "a/3", some 5⟩, rules := [{ kind := .definition, who := "deployment of the member with the Armed Forces to a foreign country", what := "deployment outside US, DC, or territories, including international waters", quote := "deployment to areas outside of the United" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.126», "a/4", some 6⟩, rules := [{ kind := .definition, who := "call to covered active duty", what := "Federal call to active duty", exc := ["State call under Presidential order under (a)(2)"], refs := [⟨UsLaw.Cfr.T29.«s825.126», "a/2", some 2⟩], quote := "refers to a Federal call to active" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.126», "a/5", some 7⟩, rules := [{ kind := .definition, who := "son or daughter on covered active duty or call", what := "employee's child or loco parentis relation of any age", quote := "Son or daughter on covered active duty" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.126», "b", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.126», "b/1/i", some 10⟩, rules := [{ kind := .permission, who := "eligible employee", what := "take leave to address short-notice deployment issues", cond := ["notified seven or less days prior"], refs := [⟨UsLaw.Cfr.T29.«s825.126», "b", some 8⟩], quote := "address any issue that arises from the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.126», "b/1/ii", some 11⟩, rules := [{ kind := .effect, who := "leave for short-notice deployment", what := "usable for seven calendar days beginning on notification date", amt := "7 calendar days", refs := [⟨UsLaw.Cfr.T29.«s825.126», "b/1/i", some 10⟩], quote := "used for a period of seven calendar" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.126», "b/2/i", some 13⟩, rules := [{ kind := .permission, who := "eligible employee", what := "take leave to attend military-sponsored official ceremony or event", refs := [⟨UsLaw.Cfr.T29.«s825.126», "b", some 8⟩], quote := "attend any official ceremony, program, or event" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.126», "b/2/ii", some 14⟩, rules := [{ kind := .permission, who := "eligible employee", what := "take leave to attend family support programs and informational briefings", refs := [⟨UsLaw.Cfr.T29.«s825.126», "b", some 8⟩], quote := "attend family support or assistance programs and" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.126», "b/3", some 15⟩, rules := [{ kind := .definition, who := "child of the military member", what := "specified child under 18 or incapable of self-care", scope := "(b)(3)(i) through (iv)", refs := [⟨UsLaw.Cfr.T29.«s825.126», "b/3/i", some 16⟩, ⟨UsLaw.Cfr.T29.«s825.126», "b/3/ii", some 17⟩, ⟨UsLaw.Cfr.T29.«s825.126», "b/3/iii", some 18⟩, ⟨UsLaw.Cfr.T29.«s825.126», "b/3/iv", some 19⟩], quote := "child of the military member must be" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.126», "b/3/i", some 16⟩, rules := [{ kind := .permission, who := "eligible employee", what := "take leave to arrange alternative childcare for member's child", cond := ["active duty status necessitates change"], refs := [⟨UsLaw.Cfr.T29.«s825.126», "b", some 8⟩, ⟨UsLaw.Cfr.T29.«s825.126», "b/3", some 15⟩], quote := "arrange for alternative childcare for a child" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.126», "b/3/ii", some 17⟩, rules := [{ kind := .permission, who := "eligible employee", what := "take leave to provide urgent non-routine childcare for member's child", cond := ["need arises from covered active duty"], refs := [⟨UsLaw.Cfr.T29.«s825.126», "b", some 8⟩, ⟨UsLaw.Cfr.T29.«s825.126», "b/3", some 15⟩], quote := "provide childcare for a child of the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.126», "b/3/iii", some 18⟩, rules := [{ kind := .permission, who := "eligible employee", what := "take leave to enroll or transfer member's child in school/daycare", cond := ["necessitated by covered active duty status"], refs := [⟨UsLaw.Cfr.T29.«s825.126», "b", some 8⟩, ⟨UsLaw.Cfr.T29.«s825.126», "b/3", some 15⟩], quote := "enroll in or transfer to a new" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.126», "b/3/iv", some 19⟩, rules := [{ kind := .permission, who := "eligible employee", what := "take leave to attend school or daycare staff meetings for child", cond := ["necessary due to covered active duty status"], refs := [⟨UsLaw.Cfr.T29.«s825.126», "b", some 8⟩, ⟨UsLaw.Cfr.T29.«s825.126», "b/3", some 15⟩], quote := "attend meetings with staff at a school" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.126», "b/4/i", some 21⟩, rules := [{ kind := .permission, who := "eligible employee", what := "take leave to make or update member's financial/legal arrangements", refs := [⟨UsLaw.Cfr.T29.«s825.126», "b", some 8⟩], quote := "make or update financial or legal arrangements" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.126», "b/4/ii", some 22⟩, rules := [{ kind := .permission, who := "eligible employee", what := "take leave to act as member's representative for benefits", when := "active duty through 90 days post-termination", amt := "90 days", refs := [⟨UsLaw.Cfr.T29.«s825.126», "b", some 8⟩], quote := "act as the military member's representative" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.126», "b/5", some 23⟩, rules := [{ kind := .permission, who := "eligible employee", what := "take leave to attend non-healthcare provider counseling", cond := ["need arises from covered active duty"], refs := [⟨UsLaw.Cfr.T29.«s825.126», "b", some 8⟩], quote := "attend counseling provided by someone other than" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.126», "b/6/i", some 25⟩, rules := [{ kind := .permission, who := "eligible employee", what := "take leave to spend time with member on R&R", refs := [⟨UsLaw.Cfr.T29.«s825.126», "b", some 8⟩], quote := "spend time with the military member who" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.126», "b/6/ii", some 26⟩, rules := [{ kind := .effect, who := "leave for Rest and Recuperation", what := "usable for 15 calendar days beginning on R&R date", amt := "15 calendar days", refs := [⟨UsLaw.Cfr.T29.«s825.126», "b/6/i", some 25⟩], quote := "used for a period of 15 calendar" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.126», "b/7/i", some 28⟩, rules := [{ kind := .permission, who := "eligible employee", what := "take leave to attend post-deployment ceremonies and events", when := "within 90 days following duty termination", amt := "90 days", refs := [⟨UsLaw.Cfr.T29.«s825.126», "b", some 8⟩], quote := "attend arrival ceremonies, reintegration briefings and" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.126», "b/7/ii", some 29⟩, rules := [{ kind := .permission, who := "eligible employee", what := "take leave to address issues arising from member's death", refs := [⟨UsLaw.Cfr.T29.«s825.126», "b", some 8⟩], quote := "address issues that arise from the death" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.126», "b/8", some 30⟩, rules := [{ kind := .definition, who := "parent incapable of self-care", what := "parent requiring active assistance in 3+ daily living activities", scope := "(b)(8)(i) through (iv)", refs := [⟨UsLaw.Cfr.T29.«s825.126», "b/8/i", some 31⟩, ⟨UsLaw.Cfr.T29.«s825.126», "b/8/ii", some 32⟩, ⟨UsLaw.Cfr.T29.«s825.126», "b/8/iii", some 33⟩, ⟨UsLaw.Cfr.T29.«s825.126», "b/8/iv", some 34⟩], quote := "parent who is incapable of self-care means" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.126», "b/8/i", some 31⟩, rules := [{ kind := .permission, who := "eligible employee", what := "take leave to arrange alternative care for member's parent", cond := ["parent incapable of self-care", "duty necessitates change"], refs := [⟨UsLaw.Cfr.T29.«s825.126», "b", some 8⟩, ⟨UsLaw.Cfr.T29.«s825.126», "b/8", some 30⟩], quote := "arrange for alternative care for a parent" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.126», "b/8/ii", some 32⟩, rules := [{ kind := .permission, who := "eligible employee", what := "take leave to provide urgent care for member's parent", cond := ["parent incapable of self-care", "need arises from duty"], refs := [⟨UsLaw.Cfr.T29.«s825.126», "b", some 8⟩, ⟨UsLaw.Cfr.T29.«s825.126», "b/8", some 30⟩], quote := "provide care for a parent of the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.126», "b/8/iii", some 33⟩, rules := [{ kind := .permission, who := "eligible employee", what := "take leave to admit or transfer member's parent to facility", cond := ["parent incapable of self-care", "duty necessitates"], refs := [⟨UsLaw.Cfr.T29.«s825.126», "b", some 8⟩, ⟨UsLaw.Cfr.T29.«s825.126», "b/8", some 30⟩], quote := "admit to or transfer to a care" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.126», "b/8/iv", some 34⟩, rules := [{ kind := .permission, who := "eligible employee", what := "take leave to attend care facility staff meetings for parent", cond := ["parent incapable", "necessary due to duty", "non-routine"], refs := [⟨UsLaw.Cfr.T29.«s825.126», "b", some 8⟩, ⟨UsLaw.Cfr.T29.«s825.126», "b/8", some 30⟩], quote := "attend meetings with staff at a care" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.126», "b/9", some 35⟩, rules := [{ kind := .permission, who := "eligible employee", what := "take leave to address other events arising from duty", cond := ["employer and employee agree on exigency/timing/duration"], refs := [⟨UsLaw.Cfr.T29.«s825.126», "b", some 8⟩], quote := "address other events which arise out of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 21, some 22, some 23, some 25, some 26, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35] }
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.46», "a", some 0⟩, rules := [{ kind := .permission, who := "person materially affected", what := "request hearing before Department on proposed exemption", when := "within time period in Federal Register notice", refs := [⟨UsLaw.Cfr.T29.«s2570.46», "a/1", some 1⟩, ⟨UsLaw.Cfr.T29.«s2570.46», "a/2", some 2⟩, ⟨UsLaw.Cfr.T29.«s2570.46», "a/3", some 3⟩], quote := "may request a hearing before the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.46», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.46», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.46», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.46», "b", some 4⟩, rules := [{ kind := .duty, who := "Department", what := "grant hearing request and publish Federal Register notice", cond := ["hearing necessary to explore material factual issues"], exc := ["b/1", "b/2", "b/3"], refs := [⟨UsLaw.Cfr.T29.«s2570.46», "a", some 0⟩, ⟨UsLaw.Cfr.T29.«s2570.46», "b/1", some 5⟩, ⟨UsLaw.Cfr.T29.«s2570.46», "b/2", some 6⟩, ⟨UsLaw.Cfr.T29.«s2570.46», "b/3", some 7⟩], quote := "Department will grant a request for" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.46», "b/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.46», "b/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.46», "b/3", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.46», "c", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "notify interested persons if Department schedules hearing", quote := "must notify interested persons if the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.46», "d", some 9⟩, rules := [{ kind := .duty, who := "applicant", what := "submit statement confirming hearing notice accompanied by certification", refs := [⟨UsLaw.Cfr.T29.«s2570.46», "c", some 8⟩, ⟨UsLaw.Cfr.T29.«s2570.34», "b/6", some 38⟩], quote := "submit a statement confirming that notice" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
 
-noncomputable def c_s825_127 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s825.127»,
+noncomputable def c_s2570_47 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.47»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s825.127», "a", some 0⟩, rules := [{ kind := .right, who := "eligible employees", what := "FMLA leave to care for covered servicemember", refs := [⟨UsLaw.Cfr.T29.«s825.127», "b", some 1⟩, ⟨UsLaw.Cfr.T29.«s825.127», "c", some 5⟩], quote := "Eligible employees are entitled to FMLA leave" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.127», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.127», "b/1", some 2⟩, rules := [{ kind := .definition, who := "covered servicemember", what := "current Armed Forces member undergoing treatment/recuperation/therapy/outpatient/TDRL for serious injury/illness", quote := "current member of the Armed Forces, including" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.127», "b/2", some 3⟩, rules := [{ kind := .definition, who := "covered servicemember", what := "covered veteran undergoing treatment, recuperation, or therapy", refs := [⟨UsLaw.Cfr.T29.«s825.127», "e/1", some 17⟩], quote := "covered veteran who is undergoing medical treatment" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.127», "b/2/i", some 4⟩, rules := [{ kind := .effect, who := "period between October 28, 2009 and effective date", what := "not counted in five-year period for covered veteran status", scope := "discharged under other than dishonorable conditions", refs := [⟨UsLaw.Cfr.T29.«s825.127», "b/2", some 3⟩], quote := "shall not count towards the determination of" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.127», "c", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.127», "c/1", some 6⟩, rules := [{ kind := .definition, who := "serious injury or illness", what := "line-of-duty injury/aggravation rendering member medically unfit for duty", scope := "current member of Armed Forces", quote := "injury or illness that was incurred by" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.127», "c/2", some 7⟩, rules := [{ kind := .definition, who := "serious injury or illness", what := "line-of-duty injury/aggravation manifesting before or after veteran status", scope := "covered veteran", refs := [⟨UsLaw.Cfr.T29.«s825.127», "c/2/i", some 8⟩, ⟨UsLaw.Cfr.T29.«s825.127», "c/2/ii", some 9⟩, ⟨UsLaw.Cfr.T29.«s825.127», "c/2/iii", some 10⟩, ⟨UsLaw.Cfr.T29.«s825.127», "c/2/iv", some 11⟩], quote := "injury or illness that was incurred by the member" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.127», "c/2/i", some 8⟩, rules := [{ kind := .effect, who := "condition", what := "satisfies serious injury or illness definition for covered veteran", cond := ["continuation rendering servicemember unfit for duty"], refs := [⟨UsLaw.Cfr.T29.«s825.127», "c/2", some 7⟩], quote := "continuation of a serious injury or illness" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.127», "c/2/ii", some 9⟩, rules := [{ kind := .effect, who := "condition", what := "satisfies serious injury or illness definition for covered veteran", cond := ["VASRD rating of 50 percent or greater"], amt := "50%", refs := [⟨UsLaw.Cfr.T29.«s825.127», "c/2", some 7⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.127», "c/2/iii", some 10⟩, rules := [{ kind := .effect, who := "condition", what := "satisfies serious injury or illness definition for covered veteran", cond := ["substantially impairs ability to secure gainful occupation"], refs := [⟨UsLaw.Cfr.T29.«s825.127», "c/2", some 7⟩], quote := "substantially impairs the covered veteran's ability" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.127», "c/2/iv", some 11⟩, rules := [{ kind := .effect, who := "injury", what := "satisfies serious injury or illness definition for covered veteran", cond := ["enrolled in VA Comprehensive Assistance Family Caregivers"], refs := [⟨UsLaw.Cfr.T29.«s825.127», "c/2", some 7⟩], quote := "enrolled in the Department of Veterans Affairs" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.127», "d", some 12⟩, rules := [{ kind := .duty, who := "eligible employee", what := "be spouse, son, daughter, parent, or next of kin", refs := [⟨UsLaw.Cfr.T29.«s825.127», "d/1", some 13⟩, ⟨UsLaw.Cfr.T29.«s825.127», "d/2", some 14⟩, ⟨UsLaw.Cfr.T29.«s825.127», "d/3", some 15⟩], quote := "In order to care for a covered" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.127», "d/1", some 13⟩, rules := [{ kind := .definition, who := "son or daughter of a covered servicemember", what := "biological, adopted, foster child, stepchild, ward, loco parentis of any age", quote := "Son or daughter of a covered servicemember" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.127», "d/2", some 14⟩, rules := [{ kind := .definition, who := "parent of a covered servicemember", what := "biological, adoptive, step, foster parent, or loco parentis excluding in-law", quote := "Parent of a covered servicemember means" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.127», "d/3", some 15⟩, rules := [{ kind := .definition, who := "next of kin of a covered servicemember", what := "nearest blood relative in specified order unless written designation made", refs := [⟨UsLaw.Cfr.T29.«s825.122», "k", some 15⟩], quote := "Next of kin of a covered servicemember" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.127», "e", some 16⟩, rules := [{ kind := .right, who := "eligible employee", what := "26 workweeks of leave in single 12-month period", amt := "26 workweeks", refs := [⟨UsLaw.Cfr.T29.«s825.127», "e/1", some 17⟩], quote := "entitled to 26 workweeks of leave" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.127», "e/1", some 17⟩, rules := [{ kind := .effect, who := "single 12-month period", what := "begins first day of caregiver leave and ends 12 months later", refs := [⟨UsLaw.Cfr.T29.«s825.127», "e", some 16⟩], quote := "begins on the first day the eligible" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.127», "e/2", some 18⟩, rules := [{ kind := .effect, who := "leave entitlement", what := "applied on per-covered-servicemember, per-injury basis up to 26 workweeks per period", amt := "26 workweeks", refs := [⟨UsLaw.Cfr.T29.«s825.127», "e", some 16⟩, ⟨UsLaw.Cfr.T29.«s825.127», "e/1", some 17⟩], quote := "applied on a per-covered-servicemember, per-injury basis" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.127», "e/3", some 19⟩, rules := [{ kind := .effect, who := "combined leave total", what := "maximum 26 workweeks for any FMLA reason in single period", amt := "26 workweeks", refs := [⟨UsLaw.Cfr.T29.«s825.127», "e", some 16⟩], quote := "entitled to a combined total of 26" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.127», "e/4", some 20⟩, rules := [{ kind := .duty, who := "employer", what := "designate FMLA leave and give notice", refs := [⟨UsLaw.Cfr.T29.«s825.300», "", none⟩, ⟨UsLaw.Cfr.T29.«s825.301», "d", some 3⟩], quote := "employer is responsible for designating leave" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.127», "f", some 21⟩, rules := [{ kind := .effect, who := "eligible spouses employed by same covered employer", what := "limited to combined 26 workweeks during single 12-month period", amt := "26 workweeks", refs := [⟨UsLaw.Cfr.T29.«s825.127», "e", some 16⟩], quote := "limited to a combined total of 26" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
-
-noncomputable def c_s825_200 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s825.200»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s825.200», "a", some 0⟩, rules := [{ kind := .right, who := "eligible employee", what := "take up to 12 workweeks FMLA leave per 12-month period", exc := ["caring for covered servicemember with serious injury"], amt := "12 workweeks", quote := "leave entitlement is limited to a total of" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.200», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.200», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.200», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.200», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.200», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.200», "b", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.200», "b/1", some 7⟩, rules := [{ kind := .power, who := "employer", what := "determine 12-month period by calendar year", refs := [⟨UsLaw.Cfr.T29.«s825.200», "a", some 0⟩, ⟨UsLaw.Cfr.T29.«s825.200», "b", some 6⟩], quote := "(1) The calendar year;" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.200», "b/2", some 8⟩, rules := [{ kind := .power, who := "employer", what := "determine 12-month period by fixed 12-month leave year", refs := [⟨UsLaw.Cfr.T29.«s825.200», "a", some 0⟩, ⟨UsLaw.Cfr.T29.«s825.200», "b", some 6⟩], quote := "(2) Any fixed 12-month leave year" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.200», "b/3", some 9⟩, rules := [{ kind := .power, who := "employer", what := "determine 12-month period measured forward from first FMLA leave", refs := [⟨UsLaw.Cfr.T29.«s825.200», "a", some 0⟩, ⟨UsLaw.Cfr.T29.«s825.200», "b", some 6⟩], quote := "measured forward from the date any employee's" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.200», "b/4", some 10⟩, rules := [{ kind := .power, who := "employer", what := "determine 12-month period rolling backward from leave usage date", refs := [⟨UsLaw.Cfr.T29.«s825.200», "a", some 0⟩, ⟨UsLaw.Cfr.T29.«s825.200», "b", some 6⟩], quote := "rolling” 12-month period measured backward" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.200», "c", some 11⟩, rules := [{ kind := .effect, who := "employee leave entitlement", what := "calculated according to chosen paragraph (b) method", refs := [⟨UsLaw.Cfr.T29.«s825.200», "b/1", some 7⟩, ⟨UsLaw.Cfr.T29.«s825.200», "b/2", some 8⟩, ⟨UsLaw.Cfr.T29.«s825.200», "b/3", some 9⟩, ⟨UsLaw.Cfr.T29.«s825.200», "b/4", some 10⟩], quote := "remaining leave entitlement would be any balance" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.200», "d/1", some 13⟩, rules := [{ kind := .duty, who := "employer", what := "apply chosen alternative consistently and uniformly to all employees", refs := [⟨UsLaw.Cfr.T29.«s825.200», "a", some 0⟩, ⟨UsLaw.Cfr.T29.«s825.200», "b", some 6⟩], quote := "applied consistently and uniformly to all employees" },
-        { kind := .duty, who := "employer", what := "give at least 60 days notice before changing alternative", when := "changing to another alternative", quote := "give at least 60 days notice" },
-        { kind := .duty, who := "employer", what := "transition methods preserving 12 weeks under most beneficial method", when := "changing to another alternative", quote := "retain the full benefit of 12 weeks" },
-        { kind := .prohibition, who := "employer", what := "implement new method to avoid Act leave requirements", quote := "avoid the Act's leave requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.200», "d/2", some 14⟩, rules := [{ kind := .permission, who := "multi-State employer", what := "comply with State leave period method within that State", refs := [⟨UsLaw.Cfr.T29.«s825.200», "a", some 0⟩, ⟨UsLaw.Cfr.T29.«s825.200», "d/1", some 13⟩], quote := "comply with the State provision for all" },
-        { kind := .permission, who := "multi-State employer", what := "use uniform federal regulation method for employees outside that State", refs := [⟨UsLaw.Cfr.T29.«s825.200», "a", some 0⟩, ⟨UsLaw.Cfr.T29.«s825.200», "d/1", some 13⟩], quote := "uniformly use another method provided by this" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.200», "e", some 15⟩, rules := [{ kind := .effect, who := "12-month period method", what := "defaults to option providing most beneficial outcome for employee", cond := ["employer fails to select paragraph (b) option"], refs := [⟨UsLaw.Cfr.T29.«s825.200», "a", some 0⟩, ⟨UsLaw.Cfr.T29.«s825.200», "b", some 6⟩], quote := "option that provides the most beneficial outcome" },
-        { kind := .power, who := "employer", what := "select option by providing 60-day notice to all employees", cond := ["employer previously failed to select option"], quote := "select an option only by providing the" },
-        { kind := .right, who := "employee needing FMLA leave", what := "use option providing most beneficial outcome", when := "during running of 60-day notice period", quote := "use the option providing the most beneficial" },
-        { kind := .power, who := "employer", what := "implement selected option", when := "at conclusion of 60-day notice period", quote := "implement the selected option" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.200», "f", some 16⟩, rules := [{ kind := .right, who := "eligible employee", what := "take up to 26 workweeks leave to care for servicemember", amt := "26 workweeks", refs := [⟨UsLaw.Cfr.T29.«s825.127», "e/1", some 17⟩], quote := "limited to a total of 26 workweeks" },
-        { kind := .duty, who := "employer", what := "measure servicemember leave 12-month period forward from first leave", refs := [⟨UsLaw.Cfr.T29.«s825.127», "e/1", some 17⟩], quote := "measured forward from the date an employee's" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.200», "g", some 17⟩, rules := [{ kind := .effect, who := "eligible employee", what := "FMLA leave limited to combined 26 workweeks in single period", amt := "26 workweeks", refs := [⟨UsLaw.Cfr.T29.«s825.200», "f", some 16⟩, ⟨UsLaw.Cfr.T29.«s825.127», "e/3", some 19⟩], quote := "limited to a combined total of 26" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s825.200», "h", some 18⟩, rules := [{ kind := .effect, who := "holiday during full week FMLA leave", what := "counted as week of FMLA leave", quote := "holiday may occur within the week taken" },
-        { kind := .effect, who := "holiday during partial-week FMLA leave", what := "does not count against entitlement", exc := ["employee was scheduled and expected to work holiday"], quote := "holiday will not count against the employee's" },
-        { kind := .effect, who := "temporary business cessation days", what := "do not count against employee FMLA leave entitlement", cond := ["employees generally not expected to work"], quote := "do not count against the employee's FMLA" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_p1440_app_Appendix_to_Part_1440 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«p1440/app-Appendix-to-Part-1440»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«p1440/app-Appendix-to-Part-1440», "", none⟩, rules := [{ kind := .effect, who := "arbitration rules", what := "apply as published unless modified by FMCS", exc := ["modified by FMCS"], quote := "rules shall apply as published in the Federal Register" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«p1440/app-Appendix-to-Part-1440», "1", some 0⟩, rules := [{ kind := .definition, who := "AAA", what := "American Arbitration Association", quote := "AAA means the American Arbitration Association." }] },
-      { loc := ⟨UsLaw.Cfr.T29.«p1440/app-Appendix-to-Part-1440», "2", some 1⟩, rules := [{ kind := .definition, who := "Act or FIFRA", what := "Federal Insecticide, Fungicide, and Rodenticide Act", refs := [⟨UsLaw.Usc.T7.«s136», "", none⟩], quote := "Act or FIFRA means the Federal Insecticide, Fungicide, and Rodenticide Act" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«p1440/app-Appendix-to-Part-1440», "3", some 2⟩, rules := [{ kind := .definition, who := "EPA", what := "United States Environmental Protection Agency", quote := "EPA means the United States Environmental Protection Agency." }] },
-      { loc := ⟨UsLaw.Cfr.T29.«p1440/app-Appendix-to-Part-1440», "4", some 3⟩, rules := [{ kind := .definition, who := "Arbitrator(s)", what := "person appointed to tribunal for settlement of dispute", quote := "Arbitrator(s) means the person or persons appointed" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«p1440/app-Appendix-to-Part-1440», "5", some 4⟩, rules := [{ kind := .definition, who := "Claimant", what := "person asserting claim for compensation or data development", quote := "Claimant means a person asserting a claim" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«p1440/app-Appendix-to-Part-1440», "6", some 5⟩, rules := [{ kind := .definition, who := "Compulsory arbitration", what := "arbitration invoked under section 3(c)(1)(D) or 3(c)(2)(B)(iii)", refs := [⟨UsLaw.Usc.T7.«s136a», "c/1/D", some 9⟩, ⟨UsLaw.Usc.T7.«s136a», "c/2/B/iii", some 28⟩], quote := "Compulsory arbitration means arbitration invoked under" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«p1440/app-Appendix-to-Part-1440», "7", some 6⟩, rules := [{ kind := .definition, who := "Voluntary arbitration", what := "arbitration voluntarily agreed under section 3(c)(1)(D) or 3(c)(2)(B)(iii)", refs := [⟨UsLaw.Usc.T7.«s136a», "c/1/D", some 9⟩, ⟨UsLaw.Usc.T7.«s136a», "c/2/B/iii", some 28⟩], quote := "Voluntary arbitration means arbitration voluntarily agreed to" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«p1440/app-Appendix-to-Part-1440», "8", some 7⟩, rules := [{ kind := .definition, who := "Director", what := "Director of Registration Division, Office of Pesticide Programs", quote := "Director means Director, Registration Division, Office of Pesticide Programs" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«p1440/app-Appendix-to-Part-1440», "9", some 8⟩, rules := [{ kind := .definition, who := "Administator", what := "AAA, Tribunal Administrators, or designated officers or committees", quote := "Administator means the AAA, its Tribunal Administrators" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«p1440/app-Appendix-to-Part-1440», "10", some 9⟩, rules := [{ kind := .definition, who := "Roster", what := "Commercial Arbitration Roster of AAA", quote := "Roster means the Commercial Arbitration Roster" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«p1440/app-Appendix-to-Part-1440», "11", some 10⟩, rules := [{ kind := .definition, who := "FMCS or Service", what := "Federal Mediation and Conciliation Service", quote := "FMCS or Service means the Federal Mediation and Conciliation Service." }] },
-      { loc := ⟨UsLaw.Cfr.T29.«p1440/app-Appendix-to-Part-1440», "12", some 11⟩, rules := [{ kind := .definition, who := "Party", what := "claimant or respondent", quote := "Party means claimant or respondent." }] },
-      { loc := ⟨UsLaw.Cfr.T29.«p1440/app-Appendix-to-Part-1440», "13", some 12⟩, rules := [{ kind := .definition, who := "Person", what := "individual, partnership, association, corporation, or organized group", quote := "Person means any individual, partnership, association" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«p1440/app-Appendix-to-Part-1440», "14", some 13⟩, rules := [{ kind := .definition, who := "Respondent", what := "person against whom a claim is made under Act", refs := [⟨UsLaw.Usc.T7.«s136a», "c/1/D", some 9⟩, ⟨UsLaw.Usc.T7.«s136a», "c/2/B/iii", some 28⟩], quote := "Respondent means the person against whom a claim" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«p1440/app-Appendix-to-Part-1440», "14/a", some 14⟩, rules := [{ kind := .duty, who := "Service", what := "appoint arbitrator upon request of qualified party", cond := ["party qualified under FIFRA requests arbitrator"], refs := [⟨UsLaw.Cfr.T29.«s1440.1», "a", some 0⟩], quote := "the Service will appoint an arbitrator in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«p1440/app-Appendix-to-Part-1440», "14/b", some 15⟩, rules := [{ kind := .permission, who := "parties to dispute", what := "commence arbitration by filing two copies of submission", quote := "Parties to any existing dispute may commence an arbitration" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«p1440/app-Appendix-to-Part-1440», "14/c", some 16⟩, rules := [{ kind := .permission, who := "arbitrator", what := "request Director to supplement file with additional information", cond := ["requested by a party", "respondent statement filed"], quote := "arbitrator may, upon request by a party, request the Director" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«p1440/app-Appendix-to-Part-1440», "14/d", some 17⟩, rules := [{ kind := .duty, who := "each party", what := "disclose witness names, summaries, and exhibits to other parties", when := "at least thirty days prior to hearing", quote := "each party shall make available to each other party the names" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«p1440/app-Appendix-to-Part-1440», "14/d/i", some 18⟩, rules := [{ kind := .other, who := "arbitrator", what := "consider possibility of settlement of the case", quote := "(i) The possibility of settlement of the case;" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«p1440/app-Appendix-to-Part-1440», "14/d/ii", some 19⟩, rules := [{ kind := .other, who := "arbitrator", what := "consider simplification of issues and factual stipulations", quote := "(ii) The simplification of issues and stipulation of facts" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«p1440/app-Appendix-to-Part-1440», "14/d/iii", some 20⟩, rules := [{ kind := .other, who := "arbitrator", what := "consider necessity or desirability of amending documents", quote := "(iii) The necessity or desirability of amending" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«p1440/app-Appendix-to-Part-1440», "14/d/iv", some 21⟩, rules := [{ kind := .permission, who := "arbitrator", what := "consider obtaining admissions or stipulations of fact and documents", when := "at prehearing conference", quote := "obtaining admissions or stipulations of fact" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«p1440/app-Appendix-to-Part-1440», "14/d/v", some 22⟩, rules := [{ kind := .other, who := "arbitrator", what := "consider limitation of number of witnesses", quote := "(v) The limitation of the number of expert" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«p1440/app-Appendix-to-Part-1440», "14/d/vi", some 23⟩, rules := [{ kind := .other, who := "arbitrator", what := "consider setting time and place for hearing", quote := "(vi) The setting of a time and place" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«p1440/app-Appendix-to-Part-1440», "14/d/vii", some 24⟩, rules := [{ kind := .other, who := "arbitrator", what := "consider any other matters expediting proceeding disposition", quote := "(vii) Any other matters as may expedite" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«p1440/app-Appendix-to-Part-1440», "14/d/c", some 25⟩, rules := [{ kind := .duty, who := "offering party", what := "file original and two copies of each exhibit", exc := ["arbitrator finds it impracticable"], quote := "an original and two copies of each exhibit shall be filed" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«p1440/app-Appendix-to-Part-1440», "14/d/d", some 26⟩, rules := [{ kind := .permission, who := "arbitrator", what := "take official notice of matter judicially noticed in Federal courts", quote := "Official notice may be taken of any matter" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26] }
-
-noncomputable def c_s1201_1 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s1201.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s1201.1», "", none⟩, rules := [{ kind := .definition, who := "carrier", what := "express company, sleeping car company, railroad, or controlled railroad-service subsidiary", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s1201_2 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s1201.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s1201.2», "a", some 0⟩, rules := [{ kind := .definition, who := "carrier", what := "excludes electric railway unless operating as part of general steam-railroad system", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s1201.2», "b", some 1⟩, rules := [{ kind := .definition, who := "carrier", what := "excludes companies engaged in coal mining or delivery not beyond tipple", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.47», "a", some 0⟩, rules := [{ kind := .power, who := "Department", what := "schedule hearing on own motion and publish notice", scope := "Federal Register", quote := "may schedule a hearing on its" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.47», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "notify interested persons of scheduled hearing", refs := [⟨UsLaw.Cfr.T29.«s2570.46», "c", some 8⟩], quote := "must notify interested persons of any" },
+        { kind := .duty, who := "applicant", what := "submit certification subscribed as true and correct", refs := [⟨UsLaw.Cfr.T29.«s2570.46», "d", some 9⟩], quote := "submit a certification subscribed as true" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s1201_3 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s1201.3»,
+noncomputable def c_s2570_48 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.48»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s1201.3», "", none⟩, rules := [{ kind := .power, who := "Interstate Commerce Commission", what := "determine after hearing whether line operated by electric power falls within part", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.48», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Department", what := "grant exemption", exc := ["findings under a/1, a/2, and a/3"], refs := [⟨UsLaw.Cfr.T29.«s2570.48», "a/1", some 1⟩, ⟨UsLaw.Cfr.T29.«s2570.48», "a/2", some 2⟩, ⟨UsLaw.Cfr.T29.«s2570.48», "a/3", some 3⟩], quote := "Department may not grant an exemption" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.48», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.48», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.48», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.48», "b", some 4⟩, rules := [{ kind := .duty, who := "Department", what := "publish notice in Federal Register summarizing transaction and conditions", cond := ["determines to grant exemption"], scope := "Federal Register", quote := "publish a notice in the Federal" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s2570_49 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.49»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.49», "a", some 0⟩, rules := [{ kind := .effect, who := "exemption", what := "does not take effect", exc := ["material facts and representations true and complete"], quote := "does not take effect with respect" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.49», "b", some 1⟩, rules := [{ kind := .effect, who := "exemption", what := "effective only for specified period and under set conditions", quote := "effective only for the period of" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.49», "c", some 2⟩, rules := [{ kind := .right, who := "specific parties granted relief", what := "rely on exemption", exc := ["notice does not limit relief to specific parties"], quote := "Only the specific parties to whom" },
+        { kind := .right, who := "all transaction parties", what := "rely on exemption", cond := ["notice granting exemption does not limit relief"], quote := "all parties to the exemption transaction" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.49», "d", some 3⟩, rules := [{ kind := .effect, who := "continuing exemption", what := "ceases to be effective", cond := ["material changes occur or conditions cease met"], quote := "exemption ceases to be effective if" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.49», "e", some 4⟩, rules := [{ kind := .power, who := "Department", what := "determine whether statement constitutes material fact or representation", quote := "made by the Department in its" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s2570_5 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.5», "", none⟩, rules := [{ kind := .effect, who := "/us/cfr/t29/s2570.5", what := "section applies in lieu of 29 CFR 18.5(b)", scope := "prohibited transaction penalty proceedings", quote := "this section shall apply in lieu" },
+        { kind := .effect, who := "respondent", what := "failure to answer waives right to contest notice", cond := ["failure to file answer within 30 days"], quote := "deemed to constitute a waiver of" },
+        { kind := .effect, who := "respondent", what := "failure to answer deemed admission of facts alleged", cond := ["failure to file answer within 30 days"], quote := "deemed to be an admission of" },
+        { kind := .effect, who := "notice", what := "becomes final order of Secretary", cond := ["failure to file answer within 30 days"], exc := ["ALJ sets aside default for defective notice"], quote := "notice shall then become the final" },
+        { kind := .power, who := "administrative law judge", what := "set aside default entered under this provision", cond := ["proof of defective notice"], quote := "administrative law judge may set aside" }] }],
     worded := [none] }
 
-noncomputable def c_s1201_4 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s1201.4»,
+noncomputable def c_s2570_50 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.50»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s1201.4», "", none⟩, rules := [{ kind := .definition, who := "employee", what := "every person in carrier service performing defined employee or subordinate official work", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s1201_5 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s1201.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s1201.5», "", none⟩, rules := [{ kind := .definition, who := "employee", what := "does not include individual engaged in specified physical coal operations", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s1201_6 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s1201.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s1201.6», "", none⟩, rules := [{ kind := .definition, who := "representative", what := "person, union, organization, or corporation designated by carrier or employees", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s1202_1 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s1202.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s1202.1», "", none⟩, rules := [{ kind := .permission, who := "parties or either party to dispute", what := "invoke mediation services of National Mediation Board", quote := "" },
-        { kind := .power, who := "National Mediation Board", what := "proffer services if labor emergency is found to exist", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s1202_10 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s1202.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s1202.10», "", none⟩, rules := [{ kind := .duty, who := "National Mediation Board", what := "appoint neutral referee and fix compensation when Adjustment Board division deadlocks", refs := [⟨UsLaw.Cfr.T29.«s1202.9», "", none⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s1202_11 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s1202.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s1202.11», "", none⟩, rules := [{ kind := .duty, who := "National Mediation Board", what := "notify President if dispute threatens essential transportation service", quote := "" },
-        { kind := .power, who := "President", what := "create emergency board to investigate and report on dispute", quote := "" },
-        { kind := .prohibition, who := "persons designated by President", what := "have pecuniary or other interest in employee organization or carrier", quote := "" },
-        { kind := .power, who := "President", what := "fix compensation of emergency board members", quote := "" },
-        { kind := .duty, who := "emergency board", what := "investigate dispute facts and report to President within 30 days", when := "within 30 days from creation", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s1202_12 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s1202.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s1202.12», "", none⟩, rules := [{ kind := .power, who := "National Mediation Board", what := "direct air carriers and labor organizations to select four representatives", quote := "" },
-        { kind := .duty, who := "air carriers and labor organizations", what := "select two members each for National Air Transport Adjustment Board", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s1202_13 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s1202.13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s1202.13», "", none⟩, rules := [{ kind := .effect, who := "title I of Railway Labor Act", what := "extends to covered common carriers by air and their employees", exc := ["section 3"], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s1202_14 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s1202.14»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s1202.14», "", none⟩, rules := [{ kind := .duty, who := "Secretary of Labor", what := "investigate claim of national labor organization and notify Mediation Board", cond := ["claim has merit"], quote := "" },
-        { kind := .duty, who := "National Mediation Board", what := "request qualified national labor organizations select representative within 10 days", when := "within 10 days after receipt", quote := "" },
-        { kind := .duty, who := "board of three", what := "investigate claims and decide qualification within 30 days after appointment", when := "within 30 days after appointment", quote := "" },
-        { kind := .effect, who := "findings of board of three", what := "final and binding", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s1202_15 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s1202.15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s1202.15», "a", some 0⟩, rules := [{ kind := .prohibition, who := "participant", what := "exceed 50 pages for principal briefs or 25 for reply", cond := ["briefs authorized"], exc := ["waiver requested within 5 days"], amt := "50 pages; 25 pages", quote := "" },
-        { kind := .power, who := "National Mediation Board", what := "require filing of suitably paragraphed summary of argument", cond := ["waiver requested"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s1202.15», "b", some 1⟩, rules := [{ kind := .effect, who := "page limitations", what := "exclude table of contents, citations, and copies of cited decisions", refs := [⟨UsLaw.Cfr.T29.«s1202.15», "", none⟩], quote := "" },
-        { kind := .duty, who := "brief submitter", what := "submit briefs on standard 8 1/2 x 11 paper double spaced", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s1202.15», "c", some 2⟩, rules := [{ kind := .effect, who := "noncomplying briefs", what := "returned promptly to initiators", refs := [⟨UsLaw.Cfr.T29.«s1202.15», "", none⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.50», "a", some 0⟩, rules := [{ kind := .power, who := "Department", what := "revoke or modify the exemption", cond := ["material changes in facts occur", "after exemption takes effect"], quote := "may take steps to revoke or" },
+        { kind := .duty, who := "applicant", what := "notify Department of fiduciary resignation, termination, or conviction", cond := ["qualified independent fiduciary resigns, terminated, convicted"], when := "within 30 days of resignation, termination, conviction", refs := [⟨UsLaw.Cfr.T29.«s2570.34», "e", some 68⟩, ⟨UsLaw.Cfr.T29.«s2570.34», "f", some 74⟩], quote := "applicant must notify the Department within" },
+        { kind := .right, who := "Department", what := "request applicant provide information required under § 2570.34(e) and (f)", refs := [⟨UsLaw.Cfr.T29.«s2570.34», "e", some 68⟩, ⟨UsLaw.Cfr.T29.«s2570.34», "f", some 74⟩], quote := "reserves the right to request the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.50», "b", some 1⟩, rules := [{ kind := .duty, who := "Department", what := "publish notice of proposed action in Federal Register", when := "before revoking or modifying an exemption", quote := "will publish a notice of its" },
+        { kind := .duty, who := "Department", what := "provide interested persons opportunity to comment on proposed action", when := "before revoking or modifying an exemption", quote := "provide interested persons with an opportunity" },
+        { kind := .duty, who := "Department", what := "notify applicant of proposed action and reasons therefor", when := "before Department publishes such notice", quote := "it will notify the applicant of" },
+        { kind := .right, who := "applicant", what := "comment on proposed revocation or modification", when := "after publication of the notice", quote := "applicant will have the opportunity to" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.50», "c", some 2⟩, rules := [{ kind := .effect, who := "revocation or modification of exemption", what := "have prospective effect only", quote := "will have prospective effect only" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s1202_2 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s1202.2»,
+noncomputable def c_s2570_51 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.51»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s1202.2», "", none⟩, rules := [{ kind := .permission, who := "party to mediation agreement", what := "apply to National Mediation Board for interpretation of agreement", quote := "" },
-        { kind := .duty, who := "National Mediation Board", what := "give interpretation within 30 days after hearing both sides", when := "within 30 days after hearing", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.51», "a", some 0⟩, rules := [{ kind := .effect, who := "administrative record of each exemption", what := "open for public inspection and copying", when := "from date record established under § 2570.32(d)", scope := "EBSA Public Disclosure Room, Washington, DC", refs := [⟨UsLaw.Cfr.T29.«s2570.32», "d", some 8⟩], quote := "will be open for public inspection" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.51», "b", some 1⟩, rules := [{ kind := .duty, who := "staff of Public Disclosure Room", what := "furnish photocopies of administrative record for specified charge", when := "upon request", quote := "will furnish photocopies of an administrative" },
+        { kind := .permission, who := "Department", what := "provide administrative record electronically for specified charge", when := "upon request", quote := "provide the administrative record electronically for" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s2570_52 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.52»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.52», "", none⟩, rules := [{ kind := .effect, who := "this subpart", what := "effective for exemptions filed or initiated on or after April 8, 2024", when := "on or after April 8, 2024", quote := "effective with respect to all exemptions" },
+        { kind := .effect, who := "exemption applications filed between December 27, 2011 and April 8, 2024", what := "governed by 29 CFR part 2570 revised December 27, 2011", when := "filed on or after December 27, 2011, but before April 8, 2024", quote := "are governed by 29 CFR part" }] }],
     worded := [none] }
 
-noncomputable def c_s1202_3 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s1202.3»,
+noncomputable def c_s2570_6 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.6»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s1202.3», "", none⟩, rules := [{ kind := .duty, who := "National Mediation Board", what := "investigate representation dispute and certify authorized representatives in writing", cond := ["request of either party to dispute"], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.6», "", none⟩, rules := [{ kind := .effect, who := "/us/cfr/t29/s2570.6", what := "section applies in lieu of 29 CFR 18.9", scope := "prohibited transaction penalty proceedings", quote := "following shall apply in lieu of" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.6», "a", some 0⟩, rules := [{ kind := .permission, who := "parties", what := "jointly move to defer hearing for settlement negotiation", when := "at least 5 days prior to hearing", quote := "parties jointly may move to defer" },
+        { kind := .power, who := "administrative law judge", what := "allow deferment and determine duration in ALJ discretion", quote := "allowance of such deferment and the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.6», "b", some 1⟩, rules := [{ kind := .duty, who := "agreement containing consent findings", what := "provide specified terms, waivers, and final agency action status", refs := [⟨UsLaw.Cfr.T29.«s2570.6», "b/1", some 2⟩, ⟨UsLaw.Cfr.T29.«s2570.6», "b/2", some 3⟩, ⟨UsLaw.Cfr.T29.«s2570.6», "b/3", some 4⟩, ⟨UsLaw.Cfr.T29.«s2570.6», "b/4", some 5⟩, ⟨UsLaw.Cfr.T29.«s2570.6», "b/5", some 6⟩], quote := "shall also provide:" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.6», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.6», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.6», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.6», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.6», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.6», "c", some 7⟩, rules := [{ kind := .permission, who := "parties", what := "submit proposed agreement, notify of settlement, or report impasse", when := "at least 5 days prior to hearing", refs := [⟨UsLaw.Cfr.T29.«s2570.6», "c/1", some 8⟩, ⟨UsLaw.Cfr.T29.«s2570.6», "c/2", some 9⟩, ⟨UsLaw.Cfr.T29.«s2570.6», "c/3", some 10⟩], quote := "parties or their authorized representative or" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.6», "c/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.6», "c/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.6», "c/3", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.6», "d", some 11⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "issue decision incorporating findings and agreement", cond := ["settlement agreement submitted within time allowed"], when := "within 30 days of receipt", refs := [⟨UsLaw.Usc.T5.«s704», "", none⟩], quote := "administrative law judge shall issue a" },
+        { kind := .effect, who := "decision of administrative law judge", what := "becomes final agency action under 5 U.S.C. 704", refs := [⟨UsLaw.Usc.T5.«s704», "", none⟩], quote := "decision shall become final agency action" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.6», "e", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.6», "e/1", some 13⟩, rules := [{ kind := .duty, who := "non-consenting parties", what := "receive notice and copy of proposed settlement", when := "at time submitted to ALJ", quote := "non-consenting parties must receive notice," }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.6», "e/2", some 14⟩, rules := [{ kind := .right, who := "non-consenting party", what := "file objections with administrative law judge and all parties", when := "within 15 days", quote := "Any non-consenting party shall have" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.6», "e/3", some 15⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "decide whether to sign or reject proposed settlement", cond := ["party submits objection"], when := "within 30 days after receipt", quote := "administrative law judge shall decide within" },
+        { kind := .power, who := "administrative law judge", what := "establish procedures for receiving additional evidence", cond := ["record lacks substantial evidence or genuine factual issue"], quote := "administrative law judge may establish procedures" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.6», "e/4", some 16⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "incorporate consent agreement into decision", cond := ["no objections or ALJ decides to sign"], refs := [⟨UsLaw.Cfr.T29.«s2570.6», "d", some 11⟩], quote := "administrative law judge shall incorporate" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s2570_60 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.60»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.60», "", none⟩, rules := [{ kind := .effect, who := "rules of practice in this subpart", what := "apply to 502(c)(2) civil penalty proceedings under ERISA section 502(c)(2)", refs := [⟨UsLaw.Cfr.T29.«s2570.61», "n", some 13⟩], quote := "rules of practice set forth in" },
+        { kind := .effect, who := "29 CFR part 18 rules of procedure", what := "apply to matters arising under ERISA section 502(c)(2) except as modified", quote := "part 18 of this title will" },
+        { kind := .procedure, who := "proceedings", what := "conducted as expeditiously as possible", quote := "proceedings shall be conducted as expeditiously" },
+        { kind := .duty, who := "parties", what := "make every effort to avoid delay at each stage", quote := "parties shall make every effort to" }] }],
     worded := [none] }
 
-noncomputable def c_s1202_4 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s1202.4»,
+noncomputable def c_s2570_61 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.61»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s1202.4», "", none⟩, rules := [{ kind := .power, who := "National Mediation Board", what := "take secret ballot or utilize other appropriate method of ascertaining representatives", quote := "" },
-        { kind := .duty, who := "National Mediation Board", what := "determine choice of representative based on majority of valid ballots cast", exc := ["unusual or extraordinary circumstances"], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.61», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.61», "a", some 0⟩, rules := [{ kind := .definition, who := "Adjudicatory proceeding", what := "judicial-type proceeding before administrative law judge leading to final order", quote := "Adjudicatory proceeding means a judicial-type" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.61», "b", some 1⟩, rules := [{ kind := .definition, who := "Administrative law ludge", what := "administrative law judge appointed pursuant to 5 U.S.C. 3105", refs := [⟨UsLaw.Usc.T5.«s3105», "", none⟩], quote := "Administrative law ludge means an administrative" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.61», "c", some 2⟩, rules := [{ kind := .definition, who := "Answer", what := "written statement supported by reference to facts surrounding determination notice", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-2», "g", some 11⟩], quote := "Answer means a written statement that" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.61», "d", some 3⟩, rules := [{ kind := .definition, who := "Commencement of proceeding", what := "filing of an answer by respondent", quote := "Commencement of proceeding is the filing" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.61», "e", some 4⟩, rules := [{ kind := .definition, who := "Consent agreement", what := "written document containing specified proposed remedy acceptable to consenting parties", quote := "Consent agreement means any written document" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.61», "f", some 5⟩, rules := [{ kind := .definition, who := "ERISA", what := "Employee Retirement Income Security Act of 1974, as amended", quote := "ERISA means the Employee Retirement Income" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.61», "g", some 6⟩, rules := [{ kind := .definition, who := "Final Order", what := "final decision of Department concerning civil penalty assessment under 502(c)(2)", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-2», "e", some 9⟩, ⟨UsLaw.Usc.T5.«s704», "", none⟩], quote := "Final Order means the final decision" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.61», "h", some 7⟩, rules := [{ kind := .definition, who := "Hearing", what := "part of proceeding involving submission of evidence to administrative law judge", quote := "Hearing means that part of a" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.61», "i", some 8⟩, rules := [{ kind := .definition, who := "Order", what := "whole or part of final procedural or substantive disposition", quote := "Order means the whole or any" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.61», "j", some 9⟩, rules := [{ kind := .definition, who := "Party", what := "person or agency named or admitted as party to proceeding", quote := "Party includes a person or agency" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.61», "k", some 10⟩, rules := [{ kind := .definition, who := "Person", what := "individual, partnership, corporation, employee benefit plan, or other entity", quote := "Person includes an individual, partnership, corporation" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.61», "l", some 11⟩, rules := [{ kind := .definition, who := "Petition", what := "written request made by person or party for affirmative action", quote := "Petition means a written request, made" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.61», "m", some 12⟩, rules := [{ kind := .definition, who := "Pleading", what := "notice, answer, supplement, amendment, and permitted reply", refs := [⟨UsLaw.Cfr.T29.«s2560.502c-2», "g", some 11⟩], quote := "Pleading means the notice as defined" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.61», "n", some 13⟩, rules := [{ kind := .definition, who := "502(c)(2) civil penalty proceeding", what := "adjudicatory proceeding relating to civil penalty assessment under ERISA 502(c)(2)", quote := "502(c)(2) civil penalty proceeding means an" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.61», "o", some 14⟩, rules := [{ kind := .definition, who := "Respondent", what := "party against whom Department seeks civil sanction under ERISA 502(c)(2)", quote := "Respondent means the party against whom" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.61», "p", some 15⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of Labor and authorized delegates", quote := "Secretary means the Secretary of Labor" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.61», "q", some 16⟩, rules := [{ kind := .definition, who := "Solicitor", what := "Solicitor of Labor or his or her delegate", quote := "Solicitor means the Solicitor of Labor" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s2570_62 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.62»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.62», "", none⟩, rules := [{ kind := .effect, who := "this section", what := "applies in lieu of 29 CFR 18.3 for 502(c)(2) proceedings", quote := "section shall apply in lieu of" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.62», "a", some 0⟩, rules := [{ kind := .duty, who := "parties", what := "serve copies of all documents on all parties of record", quote := "Copies of all documents shall be" },
+        { kind := .duty, who := "filing party", what := "deliver or mail documents to Chief Docket Clerk or Regional Office", quote := "All documents to be filed shall" },
+        { kind := .duty, who := "filing party", what := "file clear and legible documents", quote := "Each document filed shall be clear" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.62», "b", some 1⟩, rules := [{ kind := .duty, who := "parties", what := "file motions, petitions, pleadings, briefs with OALJ and serve copies", quote := "shall be filed with the Office" },
+        { kind := .duty, who := "serving party", what := "serve represented party upon attorney", cond := ["party is represented by an attorney"], quote := "service shall be made upon the" },
+        { kind := .permission, who := "serving party", what := "serve document by personal delivery or mailing to last known address", quote := "may be made by personal delivery" },
+        { kind := .duty, who := "serving party", what := "serve Department at Associate Solicitor, Plan Benefits Security Division address", quote := "Department shall be served by delivery" },
+        { kind := .duty, who := "person serving document", what := "certify manner and date of service", quote := "person serving the document shall certify" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.62», "c", some 2⟩, rules := [{ kind := .duty, who := "Office of Administrative Law Judges", what := "serve orders, decisions, and documents by regular mail to address", quote := "Service of orders, decisions and all" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.62», "d/1", some 4⟩, rules := [{ kind := .duty, who := "pleading", what := "contain agency name, proceeding title, docket number, and pleading designation", quote := "Every pleading shall contain information indicating" },
+        { kind := .duty, who := "pleading or paper", what := "be signed and contain address and telephone number", quote := "pleading or paper shall be signed" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.62», "d/2", some 5⟩, rules := [{ kind := .prohibition, who := "Office of Administrative Law Judges", what := "accept illegible documents", quote := "Illegible documents, whether handwritten, typewritten" },
+        { kind := .permission, who := "parties", what := "reproduce papers by any duplicating process if copies are clear", quote := "Papers may be reproduced by any" }] }],
+    worded := [none, some 0, some 1, some 2, some 4, some 5] }
+
+noncomputable def c_s2570_63 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.63»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.63», "", none⟩, rules := [{ kind := .effect, who := "this section", what := "applies in lieu of 29 CFR 18.10 for 502(c)(2) proceedings", refs := [⟨UsLaw.Cfr.T29.«s18.10», "", none⟩], quote := "section shall apply in lieu of" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.63», "a", some 0⟩, rules := [{ kind := .definition, who := "party", what := "natural person, corporation, plan, association, firm, partnership, agency, or organization", quote := "term “party” wherever used in these" },
+        { kind := .effect, who := "party against whom civil penalty is sought", what := "designated as respondent", quote := "designated as “respondent.” The Department shall" },
+        { kind := .effect, who := "Department", what := "designated as complainant", quote := "Department shall be designated as the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.63», "b", some 1⟩, rules := [{ kind := .permission, who := "administrative law judge", what := "permit other persons or organizations to participate as parties", cond := ["final decision could directly affect them", "they contribute materially", "participation appropriate"], quote := "permitted to participate as parties only" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.63», "c", some 2⟩, rules := [{ kind := .duty, who := "person or organization", what := "submit petition to participate as party within 15 days", cond := ["not named as respondent wishing to participate as party"], when := "within 15 days of knowing or should have known", quote := "shall submit a petition to the" },
+        { kind := .duty, who := "petitioner", what := "file petition with administrative law judge and serve existing parties", quote := "petition shall be filed with the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.63», "c/1", some 3⟩, rules := [{ kind := .duty, who := "petitioner", what := "concisely state petitioner's interest in proceeding", quote := "Petitioner's interest in the proceeding" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.63», "c/2", some 4⟩, rules := [{ kind := .duty, who := "petitioner", what := "state how participation will contribute materially to disposition", quote := "contribute materially to the disposition of" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.63», "c/3", some 5⟩, rules := [{ kind := .duty, who := "petitioner", what := "state who will appear for petitioner", quote := "Who will appear for petitioner" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.63», "c/4", some 6⟩, rules := [{ kind := .duty, who := "petitioner", what := "state issues on which petitioner wishes to participate", quote := "issues on which petitioner wishes to" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.63», "c/5", some 7⟩, rules := [{ kind := .duty, who := "petitioner", what := "state whether petitioner intends to present witnesses", quote := "Whether petitioner intends to present witnesses" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.63», "d", some 8⟩, rules := [{ kind := .permission, who := "party", what := "file objections to petition within 15 days of filing", when := "within fifteen (15) days of filing", quote := "Objections to the petition may be" },
+        { kind := .duty, who := "administrative law judge", what := "determine interest and permit or deny participation accordingly", cond := ["objections to petition are filed"], refs := [⟨UsLaw.Cfr.T29.«s2570.63», "b", some 1⟩], quote := "administrative law judge shall then determine" },
+        { kind := .power, who := "administrative law judge", what := "request petitioners designate single representative or recognize one or more", cond := ["petitions made by individuals with common interests"], quote := "administrative law judge may request all" },
+        { kind := .duty, who := "administrative law judge", what := "give written notice of decision on petition to petitioner and parties", quote := "administrative law judge shall give each" },
+        { kind := .duty, who := "administrative law judge", what := "provide brief statement of basis for granting petition", cond := ["petition granted"], quote := "shall provide a brief statement of" },
+        { kind := .duty, who := "administrative law judge", what := "state grounds for denial and treat petition as amicus curiae request", cond := ["petition is denied"], quote := "shall briefly state the grounds for" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s2570_64 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.64»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.64», "", none⟩, rules := [{ kind := .effect, who := "this section", what := "applies in lieu of 29 CFR 18.5(a) and (b)", quote := "apply in lieu of § 18.5(a)" },
+        { kind := .effect, who := "failure to timely answer notice of determination", what := "deemed waiver of right to contest allegations and admission of facts", cond := ["respondent fails to file answer within 30 days"], refs := [⟨UsLaw.Cfr.T29.«s2560.502c-2», "g", some 11⟩, ⟨UsLaw.Cfr.T29.«s2560.502c-2», "h", some 14⟩], quote := "deemed to constitute a waiver of" },
+        { kind := .effect, who := "notice of determination", what := "becomes final order of Secretary 45 days after service", cond := ["respondent fails to file timely answer"], when := "forty-five (45) days from service", refs := [⟨UsLaw.Cfr.T29.«s2570.61», "g", some 6⟩], quote := "notice shall then become the final" }] }],
     worded := [none] }
 
-noncomputable def c_s1202_5 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s1202.5»,
+noncomputable def c_s2570_65 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.65»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s1202.5», "", none⟩, rules := [{ kind := .duty, who := "National Mediation Board", what := "designate election participants and establish election rules, or appoint three-person committee", quote := "" },
-        { kind := .duty, who := "committee of three neutral persons", what := "designate participating employees within 10 days after hearing", cond := ["appointed by Board"], when := "within 10 days after hearing", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.65», "", none⟩, rules := [{ kind := .effect, who := "this section", what := "applies in lieu of 29 CFR 18.9 for 502(c)(2) proceedings", quote := "following shall apply in lieu of" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.65», "a", some 0⟩, rules := [{ kind := .permission, who := "parties", what := "jointly move to defer hearing to negotiate settlement", when := "after commencement and at least 5 days prior to hearing", quote := "parties jointly may move to defer" },
+        { kind := .power, who := "administrative law judge", what := "allow and set duration of deferral in judge's discretion", quote := "allowance of such and the duration" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.65», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.65», "b/1", some 2⟩, rules := [{ kind := .duty, who := "agreement containing consent findings", what := "provide order has same effect as order after full hearing", quote := "order shall have the same force" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.65», "b/2", some 3⟩, rules := [{ kind := .duty, who := "agreement containing consent findings", what := "provide entire record consists solely of notice and agreement", quote := "entire record on which any order" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.65», "b/3", some 4⟩, rules := [{ kind := .duty, who := "agreement containing consent findings", what := "provide waiver of further procedural steps before administrative law judge", quote := "waiver of any further procedural steps" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.65», "b/4", some 5⟩, rules := [{ kind := .duty, who := "agreement containing consent findings", what := "provide waiver of right to challenge or contest validity", quote := "waiver of any right to challenge" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.65», "b/5", some 6⟩, rules := [{ kind := .duty, who := "agreement containing consent findings", what := "provide order and decision of administrative law judge is final", quote := "order and decision of the administrative" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.65», "c", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.65», "c/1", some 8⟩, rules := [{ kind := .permission, who := "parties", what := "submit proposed agreement containing consent findings and order to judge", when := "at least 5 days prior to hearing date", quote := "Submit the proposed agreement containing consent" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.65», "c/2", some 9⟩, rules := [{ kind := .permission, who := "parties", what := "notify judge that parties reached full settlement and agreed to dismissal", when := "at least 5 days prior to hearing date", quote := "Notify the administrative law judge that" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.65», "c/3", some 10⟩, rules := [{ kind := .permission, who := "parties", what := "inform administrative law judge that agreement cannot be reached", when := "at least 5 days prior to hearing date", quote := "Inform the administrative law judge that" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.65», "d", some 11⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "issue decision incorporating findings and agreement within 30 days", cond := ["settlement agreement submitted within time allowed"], when := "within thirty (30) days of receipt", quote := "administrative law judge shall issue a" },
+        { kind := .duty, who := "decision of administrative law judge", what := "incorporate all findings, terms, and conditions of agreement", quote := "decision of the administrative law judge" },
+        { kind := .effect, who := "decision of administrative law judge", what := "becomes final agency action under 5 U.S.C. 704", refs := [⟨UsLaw.Usc.T5.«s704», "", none⟩], quote := "become final agency action within the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.65», "e", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.65», "e/1", some 13⟩, rules := [{ kind := .duty, who := "non-consenting parties", what := "receive notice and copy of proposed settlement at submission time", cond := ["some but not all parties submit consent agreement"], quote := "non-consenting parties must receive notice" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.65», "e/2", some 14⟩, rules := [{ kind := .right, who := "non-consenting party", what := "file objections to proposed settlement within 15 days", when := "within fifteen (15) days of submission", quote := "non-consenting party shall have fifteen" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.65», "e/3", some 15⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "decide whether to sign or reject proposed settlement within 30 days", cond := ["party submits objection to proposed settlement"], when := "within thirty (30) days after receipt", quote := "administrative law judge shall decide within" },
+        { kind := .power, who := "administrative law judge", what := "establish procedures to receive additional evidence on contested issues", cond := ["record lacks substantial evidence or genuine fact issue exists"], quote := "administrative law judge may establish procedures" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.65», "e/4", some 16⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "incorporate consent agreement into decision under paragraph (d)", cond := ["no objections filed or judge decides to sign"], refs := [⟨UsLaw.Cfr.T29.«s2570.65», "d", some 11⟩], quote := "administrative law judge shall incorporate the" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s2570_66 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.66»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.66», "", none⟩, rules := [{ kind := .effect, who := "this section", what := "applies in lieu of 29 CFR 18.14 for 502(c)(2) proceedings", refs := [⟨UsLaw.Cfr.T29.«s18.14», "", none⟩], quote := "section shall apply in lieu of" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.66», "a", some 0⟩, rules := [{ kind := .permission, who := "party", what := "file motion to conduct discovery with administrative law judge", quote := "party may file a motion to" },
+        { kind := .duty, who := "administrative law judge", what := "grant discovery motion only upon showing of good cause", quote := "motion for discovery shall be granted" },
+        { kind := .duty, who := "party", what := "show requested discovery relates to genuine issue of material fact", cond := ["seeking to establish good cause"], quote := "party must show that the discovery" },
+        { kind := .duty, who := "administrative law judge", what := "expressly limit scope and terms of discovery in order", quote := "order of the administrative law judge" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.66», "b", some 1⟩, rules := [{ kind := .right, who := "party", what := "obtain discovery of hearing preparation materials of another party's representative", cond := ["party shows substantial need and inability to obtain equivalent without hardship"], refs := [⟨UsLaw.Cfr.T29.«s2570.66», "a", some 0⟩], quote := "party may obtain discovery of documents" },
+        { kind := .duty, who := "administrative law judge", what := "protect against disclosure of mental impressions, conclusions, opinions, legal theories", cond := ["ordering discovery of hearing preparation materials"], quote := "administrative law judge shall protect against" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s2570_67 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.67»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.67», "", none⟩, rules := [{ kind := .effect, who := "this section", what := "applies in lieu of 29 CFR 18.41 for 502(c)(2) proceedings", refs := [⟨UsLaw.Cfr.T29.«s18.41», "", none⟩], quote := "section shall apply in lieu of" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.67», "a/1", some 1⟩, rules := [{ kind := .power, who := "administrative law judge", what := "issue decision where no issue of material fact is raised", cond := ["no issue of material fact is raised"], refs := [⟨UsLaw.Cfr.T29.«s2570.69», "", none⟩, ⟨UsLaw.Cfr.T29.«s2570.70», "", none⟩, ⟨UsLaw.Cfr.T29.«s2570.71», "", none⟩], quote := "administrative law judge may issue a" },
+        { kind := .effect, who := "summary decision of administrative law judge", what := "becomes final order absent appeal", exc := ["appealed under §§ 2570.69 through 2570.71"], refs := [⟨UsLaw.Cfr.T29.«s2570.69», "", none⟩, ⟨UsLaw.Cfr.T29.«s2570.70», "", none⟩, ⟨UsLaw.Cfr.T29.«s2570.71», "", none⟩], quote := "shall become a final order" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.67», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.67», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "decision under paragraph (a)", what := "include findings of fact, conclusions of law, and reasons", quote := "Findings of fact and conclusions of" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.67», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "decision under paragraph (a)", what := "include any terms and conditions of rule or order", quote := "Any terms and conditions of the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.67», "a/3", some 5⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "serve copy of summary decision on each party", quote := "copy of any decision under this" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.67», "b", some 6⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "set case for evidentiary hearing", cond := ["genuine question of material fact is raised"], quote := "administrative law judge shall, and in" },
+        { kind := .permission, who := "administrative law judge", what := "set case for evidentiary hearing", cond := ["genuine question of material fact not raised"], quote := "and in any other case may" }] }],
+    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s2570_68 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.68»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.68», "", none⟩, rules := [{ kind := .effect, who := "this section", what := "applies in lieu of 29 CFR 18.57 for 502(c)(2) proceedings", refs := [⟨UsLaw.Cfr.T29.«s18.57», "", none⟩], quote := "section shall apply in lieu of" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.68», "a", some 0⟩, rules := [{ kind := .permission, who := "each party", what := "file proposed findings of fact, conclusions, order, and brief", when := "within 20 days of transcript filing or allowed time", quote := "each party may file with the" },
+        { kind := .duty, who := "filing party", what := "serve proposals and briefs on all parties", quote := "Such proposals and briefs shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.68», "b", some 1⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "make decision upon each material issue of fact or law", when := "within reasonable time after proposals or 30 days after consent", quote := "administrative law judge shall make his" },
+        { kind := .duty, who := "administrative law judge", what := "base decision upon whole record and reliable evidence", quote := "decision of the administrative law judge" },
+        { kind := .effect, who := "civil penalty in contested decision", what := "limited to penalty expressly provided in ERISA 502(c)(2)", scope := "contested 502(c)(2) civil penalty proceeding", quote := "penalty (if any) which may be" },
+        { kind := .effect, who := "decision of administrative law judge", what := "becomes final agency action under 5 U.S.C. 704", exc := ["appealed pursuant to §§ 2570.69 through 2570.71"], refs := [⟨UsLaw.Cfr.T29.«s2570.69», "", none⟩, ⟨UsLaw.Cfr.T29.«s2570.70», "", none⟩, ⟨UsLaw.Cfr.T29.«s2570.71», "", none⟩, ⟨UsLaw.Usc.T5.«s704», "", none⟩], quote := "become final agency action within the" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s2570_69 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.69»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.69», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "review decision of administrative law judge", cond := ["party files notice of appeal within 20 days"], quote := "Secretary may review a decision of" },
+        { kind := .effect, who := "decision of administrative law judge", what := "becomes final agency action under 5 U.S.C. 704", exc := ["notice of appeal filed within 20 days of issuance"], refs := [⟨UsLaw.Usc.T5.«s704», "", none⟩], quote := "decision of the administrative law judge" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.69», "b", some 1⟩, rules := [{ kind := .duty, who := "notice of appeal", what := "state with specificity issues on which party seeks review", quote := "notice of appeal to the Secretary" },
+        { kind := .duty, who := "appellant", what := "serve notice of appeal on all parties of record", quote := "notice of appeal must be served" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.69», "c", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "request Chief Administrative Law Judge submit copy of entire record", when := "upon receipt of notice of appeal", quote := "Secretary shall request the Chief Administrative" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s2570_7 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.7», "", none⟩, rules := [{ kind := .effect, who := "/us/cfr/t29/s2570.7", what := "section applies in lieu of 29 CFR 18.14", scope := "prohibited transaction penalty proceedings", refs := [⟨UsLaw.Cfr.T29.«s18.14», "", none⟩], quote := "this section shall apply in lieu" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.7», "a", some 0⟩, rules := [{ kind := .permission, who := "party", what := "file motion to conduct discovery with administrative law judge", quote := "party may file a motion to" },
+        { kind := .duty, who := "administrative law judge", what := "grant discovery motion only upon showing of good cause", quote := "motion for discovery shall be granted" },
+        { kind := .duty, who := "administrative law judge", what := "expressly limit scope and terms of discovery", quote := "order of the administrative law judge" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.7», "b", some 1⟩, rules := [{ kind := .permission, who := "party", what := "discover materials prepared in anticipation of hearing by representative", cond := ["substantial need and unable to obtain equivalent"], refs := [⟨UsLaw.Cfr.T29.«s2570.7», "a", some 0⟩], quote := "party may obtain discovery of documents" },
+        { kind := .duty, who := "administrative law judge", what := "protect mental impressions, conclusions, opinions, or legal theories", cond := ["discovery of such materials ordered"], quote := "administrative law judge shall protect against" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s2570_70 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.70»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.70», "", none⟩, rules := [{ kind := .effect, who := "review of Secretary", what := "is review of record rather than de novo proceeding", quote := "review of the Secretary shall not" },
+        { kind := .prohibition, who := "parties", what := "present oral argument on review before Secretary", quote := "There shall be no opportunity for" }] }],
     worded := [none] }
 
-noncomputable def c_s1202_6 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s1202.6»,
+noncomputable def c_s2570_71 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s2570.71»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s1202.6», "", none⟩, rules := [{ kind := .right, who := "National Mediation Board", what := "access and copy carrier books and records to fulfill duties", quote := "" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.71», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish briefing schedule and serve all parties of record", when := "upon receipt of notice of appeal", quote := "Secretary shall establish a briefing schedule" },
+        { kind := .power, who := "Secretary", what := "permit submission of reply briefs upon motion of party", quote := "Secretary may, in his or her" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.71», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "issue decision as promptly as possible after receiving briefs", quote := "Secretary shall issue a decision as" },
+        { kind := .power, who := "Secretary", what := "affirm, modify, or set aside decision on appeal", quote := "Secretary may affirm, modify, or set" },
+        { kind := .duty, who := "Secretary", what := "issue statement of reasons and bases for action taken", quote := "shall issue a statement of reasons" },
+        { kind := .effect, who := "decision by Secretary", what := "constitutes final agency action under 5 U.S.C. 704", refs := [⟨UsLaw.Usc.T5.«s704», "", none⟩], quote := "decision by the Secretary shall be" }] }],
+    worded := [some 0, some 1] }
 
-noncomputable def all : List Coverage := [c_s801_10, c_s801_11, c_s801_12, c_s801_13, c_s801_14, c_s801_2, c_s801_20, c_s801_21, c_s801_22, c_s801_23, c_s801_24, c_s801_25, c_s801_26, c_s801_3, c_s801_30, c_s801_35, c_s801_4, c_s801_40, c_s801_41, c_s801_42, c_s801_43, c_s801_5, c_s801_50, c_s801_51, c_s801_52, c_s801_53, c_s801_58, c_s801_59, c_s801_6, c_s801_60, c_s801_61, c_s801_62, c_s801_63, c_s801_64, c_s801_65, c_s801_66, c_s801_67, c_s801_68, c_s801_69, c_s801_7, c_s801_70, c_s801_71, c_s801_72, c_s801_73, c_s801_74, c_s801_75, c_s801_8, c_s810_1, c_s810_100, c_s810_105, c_s810_110, c_s810_115, c_s810_120, c_s810_125, c_s810_130, c_s810_135, c_s810_140, c_s810_145, c_s810_150, c_s810_2, c_s810_200, c_s810_3, c_s810_300, c_s810_400, c_s810_405, c_s810_410, c_s810_500, c_s810_505, c_s810_510, c_s810_515, c_s810_520, c_s810_525, c_s810_530, c_s810_600, c_s810_700, c_s810_800, c_s825_100, c_s825_101, c_s825_102, c_s825_104, c_s825_105, c_s825_106, c_s825_107, c_s825_108, c_s825_109, c_s825_110, c_s825_111, c_s825_112, c_s825_113, c_s825_114, c_s825_115, c_s825_119, c_s825_120, c_s825_121, c_s825_122, c_s825_123, c_s825_124, c_s825_125, c_s825_126, c_s825_127, c_s825_200, c_p1440_app_Appendix_to_Part_1440, c_s1201_1, c_s1201_2, c_s1201_3, c_s1201_4, c_s1201_5, c_s1201_6, c_s1202_1, c_s1202_10, c_s1202_11, c_s1202_12, c_s1202_13, c_s1202_14, c_s1202_15, c_s1202_2, c_s1202_3, c_s1202_4, c_s1202_5, c_s1202_6]
+noncomputable def all : List Coverage := [c_s2550_407d_5, c_s2550_407d_6, c_s2550_408b_1, c_s2550_408b_19, c_s2550_408b_2, c_s2550_408b_22, c_s2550_408b_3, c_s2550_408b_4, c_s2550_408b_6, c_s2550_408c_2, c_s2550_408e, c_s2550_408g_1, c_s2550_408g_2, c_s2550_412_1, c_s2560_502_1, c_s2560_502c_2, c_s2560_502c_4, c_s2560_502c_5, c_s2560_502c_6, c_s2560_502c_7, c_s2560_502c_8, c_s2560_502i_1, c_s2560_503_1, c_s2560_521_1, c_s2560_521_2, c_s2560_521_3, c_s2560_521_4, c_s2570_1, c_s2570_10, c_s2570_100, c_s2570_101, c_s2570_11, c_s2570_110, c_s2570_111, c_s2570_112, c_s2570_113, c_s2570_114, c_s2570_115, c_s2570_116, c_s2570_117, c_s2570_118, c_s2570_119, c_s2570_12, c_s2570_120, c_s2570_121, c_s2570_130, c_s2570_131, c_s2570_132, c_s2570_133, c_s2570_134, c_s2570_135, c_s2570_136, c_s2570_137, c_s2570_138, c_s2570_139, c_s2570_140, c_s2570_141, c_s2570_150, c_s2570_151, c_s2570_152, c_s2570_153, c_s2570_154, c_s2570_155, c_s2570_156, c_s2570_157, c_s2570_158, c_s2570_159, c_s2570_160, c_s2570_161, c_s2570_162, c_s2570_163, c_s2570_164, c_s2570_165, c_s2570_166, c_s2570_167, c_s2570_168, c_s2570_169, c_s2570_170, c_s2570_171, c_s2570_2, c_s2570_3, c_s2570_30, c_s2570_31, c_s2570_32, c_s2570_33, c_s2570_34, c_s2570_35, c_s2570_36, c_s2570_37, c_s2570_38, c_s2570_39, c_s2570_4, c_s2570_40, c_s2570_41, c_s2570_42, c_s2570_43, c_s2570_44, c_s2570_45, c_s2570_46, c_s2570_47, c_s2570_48, c_s2570_49, c_s2570_5, c_s2570_50, c_s2570_51, c_s2570_52, c_s2570_6, c_s2570_60, c_s2570_61, c_s2570_62, c_s2570_63, c_s2570_64, c_s2570_65, c_s2570_66, c_s2570_67, c_s2570_68, c_s2570_69, c_s2570_7, c_s2570_70, c_s2570_71]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s801_10, c_s801_11, c_s801_12, c_s801_13, c_s801_14, c_s801_2, c_s801_20, c_s801_21, c_s801_22, c_s801_23, c_s801_24, c_s801_25, c_s801_26, c_s801_3, c_s801_30, c_s801_35, c_s801_4, c_s801_40, c_s801_41, c_s801_42, c_s801_43, c_s801_5, c_s801_50, c_s801_51, c_s801_52, c_s801_53, c_s801_58, c_s801_59, c_s801_6, c_s801_60, c_s801_61, c_s801_62, c_s801_63, c_s801_64, c_s801_65, c_s801_66, c_s801_67, c_s801_68].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s801_69, c_s801_7, c_s801_70, c_s801_71, c_s801_72, c_s801_73, c_s801_74, c_s801_75, c_s801_8, c_s810_1, c_s810_100, c_s810_105, c_s810_110, c_s810_115, c_s810_120, c_s810_125, c_s810_130, c_s810_135, c_s810_140, c_s810_145, c_s810_150, c_s810_2, c_s810_200, c_s810_3, c_s810_300, c_s810_400, c_s810_405, c_s810_410, c_s810_500, c_s810_505, c_s810_510, c_s810_515, c_s810_520, c_s810_525, c_s810_530, c_s810_600, c_s810_700, c_s810_800, c_s825_100, c_s825_101, c_s825_102, c_s825_104, c_s825_105, c_s825_106, c_s825_107, c_s825_108, c_s825_109, c_s825_110, c_s825_111, c_s825_112, c_s825_113, c_s825_114, c_s825_115].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s825_119, c_s825_120, c_s825_121, c_s825_122, c_s825_123, c_s825_124, c_s825_125, c_s825_126, c_s825_127, c_s825_200, c_p1440_app_Appendix_to_Part_1440, c_s1201_1, c_s1201_2, c_s1201_3, c_s1201_4, c_s1201_5, c_s1201_6, c_s1202_1, c_s1202_10, c_s1202_11, c_s1202_12, c_s1202_13, c_s1202_14, c_s1202_15, c_s1202_2, c_s1202_3, c_s1202_4, c_s1202_5, c_s1202_6].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s2550_407d_5, c_s2550_407d_6, c_s2550_408b_1, c_s2550_408b_19, c_s2550_408b_2, c_s2550_408b_22, c_s2550_408b_3, c_s2550_408b_4, c_s2550_408b_6, c_s2550_408c_2, c_s2550_408e, c_s2550_408g_1, c_s2550_408g_2, c_s2550_412_1, c_s2560_502_1, c_s2560_502c_2, c_s2560_502c_4, c_s2560_502c_5].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s2560_502c_6, c_s2560_502c_7, c_s2560_502c_8, c_s2560_502i_1, c_s2560_503_1, c_s2560_521_1, c_s2560_521_2, c_s2560_521_3, c_s2560_521_4, c_s2570_1, c_s2570_10, c_s2570_100, c_s2570_101, c_s2570_11, c_s2570_110, c_s2570_111, c_s2570_112, c_s2570_113, c_s2570_114, c_s2570_115, c_s2570_116, c_s2570_117, c_s2570_118, c_s2570_119, c_s2570_12, c_s2570_120].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s2570_121, c_s2570_130, c_s2570_131, c_s2570_132, c_s2570_133, c_s2570_134, c_s2570_135, c_s2570_136, c_s2570_137, c_s2570_138, c_s2570_139, c_s2570_140, c_s2570_141, c_s2570_150, c_s2570_151, c_s2570_152, c_s2570_153, c_s2570_154, c_s2570_155, c_s2570_156, c_s2570_157, c_s2570_158, c_s2570_159, c_s2570_160, c_s2570_161, c_s2570_162, c_s2570_163, c_s2570_164, c_s2570_165, c_s2570_166, c_s2570_167, c_s2570_168, c_s2570_169, c_s2570_170, c_s2570_171, c_s2570_2, c_s2570_3, c_s2570_30, c_s2570_31, c_s2570_32, c_s2570_33, c_s2570_34].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s2570_35, c_s2570_36, c_s2570_37, c_s2570_38, c_s2570_39, c_s2570_4, c_s2570_40, c_s2570_41, c_s2570_42, c_s2570_43, c_s2570_44, c_s2570_45, c_s2570_46, c_s2570_47, c_s2570_48, c_s2570_49, c_s2570_5, c_s2570_50, c_s2570_51, c_s2570_52, c_s2570_6, c_s2570_60, c_s2570_61, c_s2570_62, c_s2570_63, c_s2570_64, c_s2570_65, c_s2570_66, c_s2570_67, c_s2570_68, c_s2570_69, c_s2570_7, c_s2570_70, c_s2570_71].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T29.N9

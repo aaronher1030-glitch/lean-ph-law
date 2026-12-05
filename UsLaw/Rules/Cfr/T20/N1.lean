@@ -1,14 +1,343 @@
 import UsLaw.Kernel.Norm
 import UsLaw.Cfr.T20.S0
-import UsLaw.Cfr.T29.S1
-import UsLaw.Usc.T10.S4
-import UsLaw.Usc.T18.S0
-import UsLaw.Usc.T28.S1
-import UsLaw.Usc.T5.S0
+import UsLaw.Cfr.T29.S10
+import UsLaw.Usc.T18.S1
+import UsLaw.Usc.T18.S2
+import UsLaw.Usc.T28.S0
+import UsLaw.Usc.T42.S27
+import UsLaw.Usc.T5.S1
 import UsLaw.Usc.T5.S2
+import UsLaw.Usc.T5.S3
 
 namespace UsLaw.Rules.Cfr.T20.N1
 open UsLaw
+
+noncomputable def c_s10_416 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s10.416»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s10.416», "", none⟩, rules := [{ kind := .effect, who := "compensation payable to remaining beneficiaries", what := "may be reapportioned", cond := ["compensation terminated or posthumous child born"], quote := "" },
+        { kind := .duty, who := "parent or child representative", what := "promptly notify OWCP of birth and submit birth certificate", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s10_417 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s10.417»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s10.417», "a", some 0⟩, rules := [{ kind := .duty, who := "OWCP", what := "continue compensation payable on behalf of dependent reaching 18", cond := ["not married", "student or incapable of self-support"], refs := [⟨UsLaw.Usc.T5.«s8101», "17", some 35⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.417», "b", some 1⟩, rules := [{ kind := .duty, who := "OWCP", what := "ask beneficiary for proof of continuing student entitlement annually", quote := "" },
+        { kind := .duty, who := "beneficiary", what := "report any changes to student status in interim", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.417», "c", some 2⟩, rules := [{ kind := .duty, who := "OWCP", what := "ask beneficiary or guardian annually for medical report", exc := ["permanency established under paragraph (d)"], refs := [⟨UsLaw.Cfr.T20.«s10.417», "d", some 3⟩], quote := "" },
+        { kind := .duty, who := "beneficiary or legal guardian", what := "immediately report change in medical condition to OWCP", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.417», "d", some 3⟩, rules := [{ kind := .permission, who := "beneficiary or legal guardian", what := "establish permanency of disability by submitting medical report", quote := "" },
+        { kind := .prohibition, who := "OWCP", what := "seek further information regarding permanent condition", cond := ["permanency of condition established by report"], quote := "" },
+        { kind := .duty, who := "beneficiary or legal guardian", what := "immediately report change in condition to OWCP", cond := ["condition changes"], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s10_420 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s10.420»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s10.420», "a", some 0⟩, rules := [{ kind := .right, who := "beneficiary", what := "receive cost-of-living adjustments under 5 USC 8146a", cond := ["disability began over one year prior to effective date"], refs := [⟨UsLaw.Usc.T5.«s8146a», "", none⟩, ⟨UsLaw.Usc.T5.«s8118», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.420», "b", some 1⟩, rules := [{ kind := .right, who := "beneficiary", what := "receive cost-of-living adjustments under 5 USC 8146a", cond := ["permanent impairment award began over one year prior"], refs := [⟨UsLaw.Usc.T5.«s8146a», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.420», "c", some 2⟩, rules := [{ kind := .right, who := "beneficiary", what := "receive cost-of-living adjustments under 5 USC 8146a", cond := ["recurrent pay rate effective date began over one year prior"], refs := [⟨UsLaw.Usc.T5.«s8146a», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.420», "d", some 3⟩, rules := [{ kind := .right, who := "survivors", what := "receive cost-of-living adjustments beginning over one year post-death", refs := [⟨UsLaw.Usc.T5.«s8146a», "", none⟩], quote := "" },
+        { kind := .effect, who := "death compensation", what := "increased by percentage of COLA paid for prior disability period", cond := ["death preceded by period of injury-related disability"], refs := [⟨UsLaw.Usc.T5.«s8146a», "", none⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s10_421 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s10.421»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s10.421», "a", some 0⟩, rules := [{ kind := .prohibition, who := "beneficiary", what := "receive wage-loss compensation concurrently with Federal annuity", refs := [⟨UsLaw.Usc.T5.«s8116», "a", some 0⟩], quote := "" },
+        { kind := .duty, who := "beneficiary", what := "elect benefit wished to receive", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.421», "b", some 1⟩, rules := [{ kind := .permission, who := "employee", what := "receive compensation concurrently with military retired or retainer pay", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.421», "c", some 2⟩, rules := [{ kind := .prohibition, who := "employee", what := "receive total disability compensation concurrently with severance or separation pay", quote := "" },
+        { kind := .permission, who := "employee", what := "receive partial disability or schedule award compensation concurrently with severance", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.421», "d", some 3⟩, rules := [{ kind := .permission, who := "beneficiary", what := "receive FECA compensation concurrently with Title II Social Security benefits", refs := [⟨UsLaw.Usc.T5.«s8116», "d", some 7⟩], quote := "" },
+        { kind := .duty, who := "OWCP", what := "reduce compensation by Social Security benefits attributable to Federal service", refs := [⟨UsLaw.Usc.T5.«s8116», "d", some 7⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.421», "e", some 4⟩, rules := [{ kind := .power, who := "OWCP", what := "require employee to submit affidavit regarding Federally funded benefits", quote := "" },
+        { kind := .duty, who := "OWCP", what := "suspend right to compensation", cond := ["employee fails to submit affidavit within 30 days"], when := "within 30 days of request", quote := "" },
+        { kind := .duty, who := "OWCP", what := "reinstate compensation retroactive to suspension date", cond := ["requested affidavit or statement received", "employee entitled"], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s10_422 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s10.422»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s10.422», "a", some 0⟩, rules := [{ kind := .prohibition, who := "OWCP", what := "make lump-sum payments to persons entitled to wage-loss benefits", refs := [⟨UsLaw.Usc.T5.«s8135», "a", some 0⟩, ⟨UsLaw.Usc.T5.«s8105», "", none⟩, ⟨UsLaw.Usc.T5.«s8106», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.422», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.422», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.422», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.422», "b", some 4⟩, rules := [{ kind := .power, who := "OWCP", what := "pay lump sum for schedule award", cond := ["payment is in employee's best interest"], refs := [⟨UsLaw.Usc.T5.«s8107», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.422», "c", some 5⟩, rules := [{ kind := .other, who := "OWCP", what := "note lump-sum rules for surviving spouses and non-citizens", refs := [⟨UsLaw.Usc.T5.«s8135», "b", some 4⟩, ⟨UsLaw.Usc.T5.«s8137», "", none⟩, ⟨UsLaw.Usc.T5.«s8135», "", none⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s10_423 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s10.423»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s10.423», "a", some 0⟩, rules := [{ kind := .exemption, who := "compensation and claims", what := "exempt from claims of private creditors", quote := "" },
+        { kind := .effect, who := "assignment of FECA claim", what := "null and void", quote := "" },
+        { kind := .permission, who := "creditor", what := "garnish FECA benefits for overdue alimony and child support", refs := [⟨UsLaw.Usc.T42.«s659», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.423», "b", some 1⟩, rules := [{ kind := .procedure, who := "applicant", what := "request garnishment by providing State agency or court order", quote := "" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s10_424 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s10.424»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s10.424», "", none⟩, rules := [{ kind := .power, who := "OWCP", what := "approve person as representative payee", cond := ["beneficiary incapable of managing benefits", "no court-appointed guardian"], quote := "" },
+        { kind := .duty, who := "OWCP", what := "recognize court-appointed guardian or party as representative payee", cond := ["guardian appointed by authorized court or administrative body"], quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s10_425 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s10.425»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s10.425», "", none⟩, rules := [{ kind := .right, who := "employee", what := "claim compensation for restorable annual and sick leave", quote := "" },
+        { kind := .effect, who := "leave donated by leave bank", what := "not restorable leave", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s10_430 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s10.430»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s10.430», "a", some 0⟩, rules := [{ kind := .duty, who := "OWCP", what := "include payment period on check or send supplemental statement", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.430», "b", some 1⟩, rules := [{ kind := .duty, who := "recipient", what := "notify OWCP if received amount differs from notice", cond := ["amount received differs from notice or bank statement"], quote := "" },
+        { kind := .effect, who := "beneficiary", what := "presumed to have received notice of payment", exc := ["affirmative evidence to the contrary"], quote := "" },
+        { kind := .effect, who := "OWCP", what := "entitled to presume receipt and acceptance of EFT payment", when := "recipient had opportunity to receive financial statement", quote := "" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s10_431 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s10.431»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s10.431», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.431», "a", some 0⟩, rules := [{ kind := .duty, who := "OWCP", what := "advise beneficiary in writing of overpayment existence and amount", when := "before seeking recovery or adjusting benefits", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.431», "b", some 1⟩, rules := [{ kind := .duty, who := "OWCP", what := "advise beneficiary in writing of preliminary fault finding", when := "before seeking recovery or adjusting benefits", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.431», "c", some 2⟩, rules := [{ kind := .duty, who := "OWCP", what := "advise beneficiary in writing of right to copy records", when := "before seeking recovery or adjusting benefits", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.431», "d", some 3⟩, rules := [{ kind := .duty, who := "OWCP", what := "advise beneficiary of rights to challenge finding and request waiver", when := "before seeking recovery or adjusting benefits", quote := "" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s10_432 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s10.432»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s10.432», "", none⟩, rules := [{ kind := .permission, who := "individual", what := "present evidence in writing or at pre-recoupment hearing", quote := "" },
+        { kind := .procedure, who := "individual", what := "present evidence or request hearing within 30 days of notice", when := "within 30 days of notice", quote := "" },
+        { kind := .effect, who := "right to hearing", what := "waived if not requested within 30 days", when := "after 30 days of written notice", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s10_433 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s10.433»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s10.433», "a", some 0⟩, rules := [{ kind := .power, who := "OWCP", what := "consider waiving overpayment", cond := ["individual was not at fault"], quote := "" },
+        { kind := .duty, who := "recipient of compensation", what := "show good faith and exercise high degree of care", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.433», "a/1", some 1⟩, rules := [{ kind := .effect, who := "recipient", what := "found at fault for incorrect statement known to be incorrect", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.433», "a/2", some 2⟩, rules := [{ kind := .effect, who := "recipient", what := "found at fault for failing to provide material information", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.433», "a/3", some 3⟩, rules := [{ kind := .effect, who := "recipient", what := "found at fault for accepting payment known to be incorrect", scope := "overpaid individual", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.433», "b", some 4⟩, rules := [{ kind := .other, who := "OWCP", what := "determine fault based on circumstances and individual capacity", quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s10_434 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s10.434»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s10.434», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.434», "a", some 0⟩, rules := [{ kind := .duty, who := "overpaid recipient", what := "repay overpayment", exc := ["adjustment or recovery defeats purpose of FECA", "adjustment or recovery against equity and good conscience"], refs := [⟨UsLaw.Cfr.T20.«s10.436», "", none⟩, ⟨UsLaw.Cfr.T20.«s10.437», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.434», "b", some 1⟩, rules := [{ kind := .duty, who := "overpaid recipient", what := "repay overpayment", exc := ["recovery defeats FECA purpose", "recovery against equity and good conscience"], refs := [⟨UsLaw.Cfr.T20.«s10.436», "", none⟩, ⟨UsLaw.Cfr.T20.«s10.437», "", none⟩], quote := "" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s10_435 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s10.435»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s10.435», "a", some 0⟩, rules := [{ kind := .effect, who := "agency error", what := "does not relieve individual from liability if at fault", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.435», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.435», "b/1", some 2⟩, rules := [{ kind := .power, who := "OWCP", what := "find individual not at fault", cond := ["relied on written misinformation by OWCP or agency"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.435», "b/2", some 3⟩, rules := [{ kind := .power, who := "OWCP", what := "find individual not at fault", cond := ["OWCP erred in calculating increases, award, or capacity"], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s10_436 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s10.436»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s10.436», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.436», "a", some 0⟩, rules := [{ kind := .effect, who := "recovery of overpayment", what := "defeats purpose of FECA", cond := ["beneficiary needs substantially all current income for expenses", "beneficiary assets do not exceed specified amount"], refs := [⟨UsLaw.Cfr.T20.«s10.436», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.436», "b", some 1⟩, rules := [{ kind := .power, who := "OWCP", what := "determine specified asset ceiling from BLS data", quote := "" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s10_437 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s10.437»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s10.437», "a", some 0⟩, rules := [{ kind := .effect, who := "recovery of overpayment", what := "against equity and good conscience", cond := ["individual would experience severe financial hardship repaying"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.437», "b", some 1⟩, rules := [{ kind := .effect, who := "recovery of overpayment", what := "against equity and good conscience", cond := ["individual gave up valuable right or worsened position"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.437», "b/1", some 2⟩, rules := [{ kind := .definition, who := "relinquishment of valuable right", what := "valuable non-regainable right given up in reliance on payments", exc := ["donations or gratuitous transfers"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.437», "b/2", some 3⟩, rules := [{ kind := .definition, who := "change of position for worse", what := "decision resulting in loss not made but for benefits", quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s10_438 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s10.438»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s10.438», "a", some 0⟩, rules := [{ kind := .duty, who := "overpaid individual", what := "provide information about income, expenses and assets specified", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.438», "b", some 1⟩, rules := [{ kind := .duty, who := "OWCP", what := "deny waiver", cond := ["requested information not submitted within 30 days"], when := "within 30 days of request", quote := "" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s10_439 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s10.439»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s10.439», "", none⟩, rules := [{ kind := .duty, who := "OWCP representative", what := "consider all issues on which formal decision issued", scope := "pre-recoupment hearing", refs := [⟨UsLaw.Usc.T5.«s8124», "b", some 3⟩], quote := "" },
+        { kind := .procedure, who := "OWCP", what := "conduct pre-recoupment hearings pursuant to § 10.615 through § 10.622", refs := [⟨UsLaw.Cfr.T20.«s10.615», "", none⟩, ⟨UsLaw.Cfr.T20.«s10.622», "", none⟩], quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s10_440 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s10.440»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s10.440», "a", some 0⟩, rules := [{ kind := .duty, who := "OWCP", what := "send final decision copy to individual, representative, and agency", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.440», "b", some 1⟩, rules := [{ kind := .effect, who := "final overpayment decision review", what := "exclusive appeal is to Employees' Compensation Appeals Board", refs := [⟨UsLaw.Usc.T5.«s8124», "b", some 3⟩, ⟨UsLaw.Usc.T5.«s8128», "a", some 0⟩], quote := "" },
+        { kind := .duty, who := "OWCP", what := "restore collected monies to beneficiary", cond := ["ECAB reverses final overpayment decision"], quote := "" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s10_441 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s10.441»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s10.441», "a", some 0⟩, rules := [{ kind := .duty, who := "overpaid individual", what := "refund overpayment to OWCP as soon as discovered", cond := ["entitled to further payments"], quote := "" },
+        { kind := .duty, who := "OWCP", what := "decrease later compensation payments to minimize hardship", cond := ["no refund made"], quote := "" },
+        { kind := .duty, who := "OWCP", what := "collect overpayment by decreasing death payments", cond := ["individual dies before collection completed"], quote := "" },
+        { kind := .power, who := "OWCP", what := "file claim with estate or refer debt to Treasury", cond := ["no further benefits payable on death"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.441», "b", some 1⟩, rules := [{ kind := .duty, who := "overpaid individual", what := "refund overpayment to OWCP as soon as discovered", cond := ["not entitled to further payments"], quote := "" },
+        { kind := .power, who := "OWCP", what := "recover overpayment through offset or debt referral", cond := ["individual fails to make refund"], quote := "" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s10_5 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s10.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "a", some 0⟩, rules := [{ kind := .definition, who := "Benefits or Compensation", what := "money paid to beneficiary from Compensation Fund", refs := [⟨UsLaw.Usc.T5.«s8101», "12", some 22⟩, ⟨UsLaw.Usc.T5.«s8111», "", none⟩, ⟨UsLaw.Usc.T5.«s8134», "", none⟩, ⟨UsLaw.Usc.T5.«s8118», "", none⟩], quote := "money OWCP pays to or on" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "b", some 1⟩, rules := [{ kind := .definition, who := "Beneficiary", what := "individual entitled to benefit under FECA", quote := "individual who is entitled to a" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "c", some 2⟩, rules := [{ kind := .definition, who := "Claim", what := "written assertion of entitlement to FECA benefits", quote := "written assertion of an individual's entitlement" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "d", some 3⟩, rules := [{ kind := .definition, who := "Claimant", what := "individual whose claim has been filed", quote := "individual whose claim has been filed" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "e", some 4⟩, rules := [{ kind := .definition, who := "Director", what := "Director of OWCP or designated person", quote := "Director of OWCP or a person" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "f", some 5⟩, rules := [{ kind := .definition, who := "Disability", what := "employment injury incapacity to earn pre-injury wages", quote := "incapacity, because of an employment injury" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "g", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "g/1", some 7⟩, rules := [{ kind := .definition, who := "Earnings from employment or self-employment", what := "gross earnings before deductions including in-kind remuneration", quote := "Gross earnings or wages before any" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "g/2", some 8⟩, rules := [{ kind := .definition, who := "Earnings from employment or self-employment", what := "reasonable estimate of cost for unremunerated duties", quote := "reasonable estimate of the cost to" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "h", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "h/1", some 10⟩, rules := [{ kind := .definition, who := "Employee", what := "civil officer or employee in federal branch", refs := [⟨UsLaw.Usc.T5.«s8101», "1/A", some 1⟩], quote := "civil officer or employee in any" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "h/2", some 11⟩, rules := [{ kind := .definition, who := "Employee", what := "individual rendering personal service without or nominal pay", refs := [⟨UsLaw.Usc.T5.«s8101», "1/B", some 2⟩], quote := "individual rendering personal service to the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "h/3", some 12⟩, rules := [{ kind := .definition, who := "Employee", what := "individual employed on Menominee Indian Reservation operations", refs := [⟨UsLaw.Usc.T5.«s8101», "1/C", some 3⟩], quote := "employed on the Menominee Indian Reservation" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "h/4", some 13⟩, rules := [{ kind := .definition, who := "Employee", what := "individual appointed to former President's office staff", refs := [⟨UsLaw.Usc.T5.«s8101», "1/E", some 5⟩], quote := "appointed to a position on the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "h/5", some 14⟩, rules := [{ kind := .definition, who := "Employee", what := "individual serving as Federal juror", refs := [⟨UsLaw.Usc.T5.«s8101», "1/F", some 6⟩], quote := "individual selected and serving as a" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "i", some 15⟩, rules := [{ kind := .definition, who := "Employer or Agency", what := "civil federal agency or employing entity", quote := "civil agency or instrumentality of the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "j", some 16⟩, rules := [{ kind := .definition, who := "Entitlement", what := "entitlement to benefits determined by OWCP", quote := "entitlement to benefits as determined by" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "k", some 17⟩, rules := [{ kind := .definition, who := "FECA", what := "Federal Employees' Compensation Act, as amended", quote := "Federal Employees' Compensation Act, as amended" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "l", some 18⟩, rules := [{ kind := .definition, who := "Hospital services", what := "services and supplies provided by licensed hospitals", quote := "services and supplies provided by hospitals" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "m", some 19⟩, rules := [{ kind := .definition, who := "Impairment", what := "anatomic or functional abnormality or loss", quote := "any anatomic or functional abnormality or" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "n", some 20⟩, rules := [{ kind := .definition, who := "Knowingly", what := "with knowledge, consciously, willfully or intentionally", quote := "with knowledge, consciously, willfully or intentionally" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "o", some 21⟩, rules := [{ kind := .definition, who := "Medical services", what := "services and supplies provided by physician", quote := "services and supplies provided by or" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "p", some 22⟩, rules := [{ kind := .definition, who := "Medical support services", what := "services, drugs, supplies provided non-physician non-hospital", quote := "services, drugs, supplies and appliances provided" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "q", some 23⟩, rules := [{ kind := .definition, who := "Occupational disease or illness", what := "condition produced by work environment over shift", quote := "condition produced by the work environment" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "r", some 24⟩, rules := [{ kind := .definition, who := "OWCP", what := "Office of Workers' Compensation Programs", quote := "Office of Workers' Compensation Programs" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "s", some 25⟩, rules := [{ kind := .definition, who := "Pay rate for compensation purposes", what := "employee pay rate determined under section 8114", refs := [⟨UsLaw.Usc.T5.«s8114», "", none⟩, ⟨UsLaw.Usc.T5.«s8113», "", none⟩], quote := "employee's pay, as determined under" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "t", some 26⟩, rules := [{ kind := .definition, who := "Physician", what := "individual defined in section 8101(2) holding license", exc := ["license suspended or revoked"], refs := [⟨UsLaw.Usc.T5.«s8101», "2", some 12⟩], quote := "individual defined as such in 5" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "u", some 27⟩, rules := [{ kind := .definition, who := "Qualified hospital", what := "state-licensed hospital not excluded under subpart I", quote := "hospital licensed as such under State" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "v", some 28⟩, rules := [{ kind := .definition, who := "Qualified physician", what := "physician not excluded under subpart I", quote := "physician who has not been excluded" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "w", some 29⟩, rules := [{ kind := .definition, who := "Qualified provider of medical support services or supplies", what := "licensed non-physician provider not excluded under subpart", quote := "person, other than a physician or" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "x", some 30⟩, rules := [{ kind := .definition, who := "Recurrence of disability", what := "post-return inability to work without intervening injury", refs := [⟨UsLaw.Usc.T5.«s8115», "", none⟩], quote := "inability to work after an employee" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "y", some 31⟩, rules := [{ kind := .definition, who := "Recurrence of medical condition", what := "documented need for further treatment without stoppage", quote := "documented need for further medical treatment" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "z", some 32⟩, rules := [{ kind := .definition, who := "Representative", what := "individual or law firm authorized by claimant", quote := "individual or law firm properly authorized" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "aa", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "aa/1", some 34⟩, rules := [{ kind := .definition, who := "Additional type of educational or training institution", what := "accredited or licensed trade, technical, or professional school", refs := [⟨UsLaw.Usc.T5.«s8101», "17", some 35⟩], quote := "technical, trade, vocational, business or" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "aa/2", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "aa/2/i", some 36⟩, rules := [{ kind := .definition, who := "Year beyond the high school level", what := "12-month period beginning month after graduation", cond := ["indicated intention within four months"], refs := [⟨UsLaw.Usc.T5.«s8101», "17", some 35⟩], quote := "12-month period beginning the month after" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "aa/2/ii", some 37⟩, rules := [{ kind := .definition, who := "Year beyond the high school level", what := "12-month period beginning month entering school", cond := ["no four-month intention indicated"], refs := [⟨UsLaw.Usc.T5.«s8101», "17", some 35⟩], quote := "12-month period beginning with the month" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "bb", some 38⟩, rules := [{ kind := .definition, who := "Subluxation", what := "demonstrable incomplete dislocation or abnormal vertebra spacing", quote := "incomplete dislocation, off-centering, misalignment, fixation" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "cc", some 39⟩, rules := [{ kind := .definition, who := "Surviving spouse", what := "spouse living with or dependent upon deceased", refs := [⟨UsLaw.Usc.T5.«s8102a», "", none⟩], quote := "husband or wife living with or" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "dd", some 40⟩, rules := [{ kind := .definition, who := "Temporary aggravation of a pre-existing condition", what := "employment-caused temporary worsening leaving no greater impairment", quote := "directly caused that condition to be" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "ee", some 41⟩, rules := [{ kind := .definition, who := "Traumatic injury", what := "body condition caused by single-shift event", quote := "condition of the body caused by" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41] }
+
+noncomputable def c_s10_500 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s10.500»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s10.500», "a", some 0⟩, rules := [{ kind := .effect, who := "employee", what := "benefits available only while effects of work-related condition continue", quote := "Benefits are available only while the" },
+        { kind := .effect, who := "employee", what := "wage-loss compensation available only when condition prevents pre-injury earnings", quote := "Compensation for wage loss due to disability" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.500», "b", some 1⟩, rules := [{ kind := .duty, who := "disabled employee", what := "perform such work as he or she can", quote := "Each disabled employee is obligated to" },
+        { kind := .power, who := "OWCP", what := "determine qualifying wage-earning capacity work considering relevant factors", refs := [⟨UsLaw.Usc.T5.«s8115», "", none⟩], quote := "In determining what work qualifies under" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.500», "c", some 2⟩, rules := [{ kind := .effect, who := "disabled employee", what := "loses compensation entitlement if refusing suitable employment", refs := [⟨UsLaw.Usc.T5.«s8106», "c/2", some 6⟩], quote := "refuses to seek or accept suitable employment" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.500», "d", some 3⟩, rules := [{ kind := .effect, who := "employee", what := "medical benefits available for all necessary treatment", quote := "Payment of medical benefits is available for" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s10_501 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s10.501»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s10.501», "a", some 0⟩, rules := [{ kind := .duty, who := "employee", what := "provide sufficient medical evidence justifying compensation", quote := "The employee is responsible for providing" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.501», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "employee", what := "submit narrative rationalized medical evidence when requested or annually", quote := "narrative medical evidence must be submitted" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.501», "a/2", some 2⟩, rules := [{ kind := .power, who := "OWCP", what := "require less frequent documentation but ordinarily not less than triennially", cond := ["condition serious not improving or employee over 65"], quote := "OWCP may require less frequent documentation" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.501», "a/3", some 3⟩, rules := [{ kind := .effect, who := "physician", what := "medical opinion must meet factual certainty and objective findings standards", refs := [⟨UsLaw.Cfr.T20.«s10.330», "", none⟩], quote := "The physician's opinion must be based" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.501», "b", some 4⟩, rules := [{ kind := .power, who := "OWCP", what := "require non-invasive testing or second opinion or referee examination", refs := [⟨UsLaw.Cfr.T20.«s10.320», "", none⟩, ⟨UsLaw.Cfr.T20.«s10.321», "", none⟩], quote := "OWCP may require any kind of" },
+        { kind := .penalty, who := "employee", what := "benefits suspended for failure to undergo required testing", quote := "Failure to undergo such testing will result" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s10_502 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s10.502»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s10.502», "", none⟩, rules := [{ kind := .procedure, who := "OWCP", what := "weigh medical evidence using weight of medical evidence for determination", quote := "OWCP will weigh the probative value" },
+        { kind := .duty, who := "OWCP", what := "direct employee to undergo third impartial referee examination", cond := ["equally well-reasoned medical reports support inconsistent determinations"], quote := "OWCP will direct the employee to undergo" }] }],
+    worded := [none] }
+
+noncomputable def c_s10_503 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s10.503»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s10.503», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.503», "a", some 0⟩, rules := [{ kind := .power, who := "OWCP", what := "reduce or terminate benefits if disability has ceased", quote := "The disability for which compensation was paid" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.503», "b", some 1⟩, rules := [{ kind := .power, who := "OWCP", what := "reduce or terminate benefits if condition not causally related", quote := "disabling condition is no longer causally related" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.503», "c", some 2⟩, rules := [{ kind := .power, who := "OWCP", what := "reduce or terminate benefits if employee only partially disabled", quote := "The employee is only partially disabled" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.503», "d", some 3⟩, rules := [{ kind := .power, who := "OWCP", what := "reduce or terminate benefits if employee returned to work", quote := "The employee has returned to work" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.503», "e", some 4⟩, rules := [{ kind := .power, who := "OWCP", what := "reduce or terminate benefits if FECA fraud convicted or incarcerated", quote := "beneficiary was convicted of fraud in connection" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.503», "f", some 5⟩, rules := [{ kind := .power, who := "OWCP", what := "reduce or terminate benefits if initial decision was in error", quote := "OWCP's initial decision was in error" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s10_505 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s10.505»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s10.505», "", none⟩, rules := [{ kind := .duty, who := "employer", what := "advise employee in writing of obligation to return to work", when := "upon authorizing medical care", refs := [⟨UsLaw.Cfr.T20.«s10.210», "", none⟩], quote := "employer should advise the employee in writing" },
+        { kind := .definition, who := "return to work", what := "returning to work at normal worksite, other locations, or positions", scope := "subpart", quote := "term “return to work” as used" },
+        { kind := .duty, who := "employer", what := "make all reasonable placement efforts in former or equivalent position", cond := ["employee fully recovered after one year"], refs := [⟨UsLaw.Usc.T5.«s8151», "b/2", some 3⟩], quote := "employer should make all reasonable efforts" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.505», "a", some 0⟩, rules := [{ kind := .duty, who := "employer", what := "advise employee in writing of specific duties and physical requirements", cond := ["specific alternative positions available for partially disabled"], quote := "employer should advise the employee in writing" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.505», "b", some 1⟩, rules := [{ kind := .duty, who := "employer", what := "advise employee of accommodations agency can make", cond := ["no alternative positions available for restricted duty employee"], quote := "employer should advise the employee of any" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s10_506 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s10.506»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s10.506», "", none⟩, rules := [{ kind := .permission, who := "employer", what := "monitor employee medical progress and duty status through periodic reports", quote := "employer may monitor the employee's medical" },
+        { kind := .permission, who := "employer", what := "contact employee physician in writing concerning work limitations and assignments", quote := "employer may also contact the employee's" },
+        { kind := .prohibition, who := "employer", what := "contact employee physician by telephone or personal visit", quote := "employer shall not contact the physician" },
+        { kind := .duty, who := "employer", what := "send copy of physician correspondence and response to OWCP and employee", when := "written contact made with physician", quote := "employer shall send a copy of any" },
+        { kind := .permission, who := "employer", what := "contact employee at reasonable intervals to request periodic medical reports", quote := "employer may also contact the employee at" }] }],
+    worded := [none] }
+
+noncomputable def c_s10_507 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s10.507»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s10.507», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.507», "a", some 0⟩, rules := [{ kind := .duty, who := "employer", what := "notify employee in writing immediately of position date of availability", cond := ["employee can perform specific alternative position in agency"], quote := "employer shall notify the employee in writing" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.507», "b", some 1⟩, rules := [{ kind := .duty, who := "employer", what := "advise employee in writing of modified duties, requirements, and availability", cond := ["restricted duties available or existing job modified"], quote := "employer shall advise the employee in writing" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.507», "c", some 2⟩, rules := [{ kind := .duty, who := "employer", what := "provide verbal job offer in writing within two business days", cond := ["job offer made verbally"], quote := "employer must make any job offer in" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.507», "d", some 3⟩, rules := [{ kind := .duty, who := "employer", what := "include duties, physical requirements, and response date in job offer", quote := "offer must include a description of the" },
+        { kind := .duty, who := "employer", what := "send complete copy of job offer to OWCP when sent", quote := "employer must send a complete copy" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s10_508 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s10.508»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s10.508», "", none⟩, rules := [{ kind := .permission, who := "employer", what := "offer suitable reemployment at former duty station or other location", cond := ["offering reemployment at current residence not practical"], quote := "employer may offer suitable reemployment at" },
+        { kind := .power, who := "OWCP", what := "pay reasonable and necessary relocation expenses", cond := ["job at least 50 miles away", "employee terminated from agency rolls"], quote := "OWCP may pay such relocation expenses" },
+        { kind := .duty, who := "OWCP", what := "notify employee relocation expenses payable upon finding job suitable", quote := "OWCP will notify the employee that relocation" },
+        { kind := .procedure, who := "OWCP", what := "use Federal travel regulations as guide for relocation expense determinations", quote := "OWCP shall use as a guide the" }] }],
+    worded := [none] }
+
+noncomputable def c_s10_509 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s10.509»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s10.509», "", none⟩, rules := [{ kind := .effect, who := "employee", what := "elimination of light-duty position in downsizing is not compensable recurrence", refs := [⟨UsLaw.Cfr.T20.«s10.5», "x", some 30⟩], quote := "employee will not be considered to have" },
+        { kind := .power, who := "OWCP", what := "determine wage-earning capacity based on actual light-duty earnings", cond := ["earnings fairly represent capacity", "agency confirms no employment"], quote := "OWCP will determine the employee's wage-earning" }] }],
+    worded := [none] }
+
+noncomputable def c_s10_510 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s10.510»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s10.510», "", none⟩, rules := [{ kind := .effect, who := "light-duty position", what := "forms basis of wage-earning capacity if classified, formally reassigned, conforming", quote := "may form the basis of a loss" },
+        { kind := .effect, who := "employee", what := "assumed engaged in non-competitive makeshift employment absent qualifying light-duty position", quote := "OWCP will assume that the employee was" }] }],
+    worded := [none] }
 
 noncomputable def c_s10_511 : Coverage :=
   { sec := UsLaw.Cfr.T20.«s10.511»,
@@ -688,8 +1017,8 @@ noncomputable def c_s10_801 : Coverage :=
         { kind := .effect, who := "bill submitted without appropriate code", what := "returned to provider and/or denied", quote := "bill will be returned to the provider" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s10.801», "c", some 2⟩, rules := [{ kind := .duty, who := "provider", what := "state diagnosed condition and ICD-9-CM diagnostic code", cond := ["billing professional charges on OWCP-1500/CMS-1500"], quote := "provider shall also state each diagnosed condition" },
         { kind := .duty, who := "provider", what := "submit separate bill upon discharge or monthly for ongoing treatment", quote := "separate bill shall be submitted when the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.801», "c/1", some 3⟩, rules := [{ kind := .duty, who := "hospitals", what := "submit inpatient charges promptly on Form OWCP-04 or UB-04", quote := "Hospitals shall submit charges for inpatient medical" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.801», "ii", some 4⟩, rules := [{ kind := .duty, who := "outpatient provider", what := "identify each service performed using RCCs and HCPCS/CPT codes", quote := "provider shall identify each service performed, using" },
+      { loc := ⟨UsLaw.Cfr.T20.«s10.801», "c/1", some 3⟩, rules := [{ kind := .duty, who := "hospitals", what := "submit inpatient charges promptly on Form OWCP-04 or UB-04", quote := "Hospitals shall submit charges for inpatient medical" },
+        { kind := .duty, who := "outpatient provider", what := "identify each service performed using RCCs and HCPCS/CPT codes", quote := "provider shall identify each service performed, using" },
         { kind := .power, who := "OWCP", what := "adopt Outpatient Prospective Payment System", quote := "OWCP may adopt an Outpatient Prospective" },
         { kind := .duty, who := "hospital providers", what := "submit outpatient bills on current UB form under OWCP OPPS", when := "once OWCP OPPS is adopted", quote := "hospital providers shall submit outpatient hospital bills" },
         { kind := .duty, who := "pharmacies", what := "itemize charges for medications, appliances, or supplies and submit promptly", quote := "Pharmacies shall itemize charges for prescription medications" },
@@ -697,7 +1026,7 @@ noncomputable def c_s10_801 : Coverage :=
         { kind := .duty, who := "provider", what := "certify service performed as described, necessary, and properly billed", when := "submitting bill or accepting payment", quote := "provider signifies that the service for which" },
         { kind := .duty, who := "provider", what := "comply with subpart regulations and payment limitations", when := "submitting bill or accepting payment", quote := "provider thereby agrees to comply with all" },
         { kind := .power, who := "OWCP", what := "deny bill if items not itemized, signed, or coded", quote := "OWCP may deny the bill, and the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
+    worded := [some 0, some 1, some 2, some 3] }
 
 noncomputable def c_s10_802 : Coverage :=
   { sec := UsLaw.Cfr.T20.«s10.802»,
@@ -916,434 +1245,9 @@ noncomputable def c_s10_821 : Coverage :=
         { kind := .duty, who := "provider", what := "specifically designate issues for affirmative defenses, subpoenas, or advisory questions", quote := "However, a specific designation of issues is" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s10_822 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s10.822»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s10.822», "a", some 0⟩, rules := [{ kind := .permission, who := "provider", what := "apply to ALJ for subpoenas upon showing good cause", quote := "The provider may apply to the administrative" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.822», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.822», "b/1", some 2⟩, rules := [{ kind := .power, who := "administrative law judge", what := "certify request for advisory opinion on properly designated issue", exc := ["request will unduly delay proceedings"], quote := "in the sound discretion of the administrative" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.822», "b/2", some 3⟩, rules := [{ kind := .power, who := "OWCP", what := "request certification of advisory opinion on own motion", quote := "By OWCP on its own motion either" },
-        { kind := .duty, who := "OWCP", what := "make advisory results available to provider", quote := "the results thereof shall be made available" },
-        { kind := .effect, who := "advisory opinion", what := "is advisory only and not binding on administrative law judge", quote := "is advisory only and not binding on" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s10_823 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s10.823»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s10.823», "a", some 0⟩, rules := [{ kind := .procedure, who := "administrative law judge", what := "govern proceedings by 29 CFR part 18 to extent appropriate", quote := "proceedings before the administrative law judge shall" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.823», "b", some 1⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "receive relevant evidence adduced at hearing", quote := "The administrative law judge shall receive such" },
-        { kind := .effect, who := "parties to hearing", what := "are provider and OWCP", quote := "Parties to the hearing are the provider" },
-        { kind := .procedure, who := "parties", what := "present evidence under oath orally or via written statements", quote := "Evidence shall be presented under oath, orally" },
-        { kind := .duty, who := "administrative law judge", what := "consider Notice, Response, accompanying documents, and pertinent provider/claim evidence", quote := "The administrative law judge shall consider the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.823», "c", some 2⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "record all hearings and make transcript permanent part of record", quote := "All hearings shall be recorded and the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.823», "d", some 3⟩, rules := [{ kind := .power, who := "administrative law judge", what := "issue subpoenas, administer oaths, and examine witnesses", refs := [⟨UsLaw.Usc.T5.«s8126», "", none⟩], quote := "the administrative law judge may issue subpoenas" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.823», "e", some 4⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "issue recommended decision and serve on parties, representatives, and Director", when := "at conclusion of hearing", quote := "the administrative law judge shall issue a" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s10_824 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s10.824»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s10.824», "a", some 0⟩, rules := [{ kind := .right, who := "each party", what := "file written statement objecting to recommended decision", when := "within 30 days of issuance date", refs := [⟨UsLaw.Cfr.T20.«s10.824», "b", some 1⟩], quote := "each party may state, in writing" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.824», "b", some 1⟩, rules := [{ kind := .effect, who := "written statement", what := "considered filed on postmarked mailing date or receipt date, whichever earlier", quote := "the statement will be considered to be" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.824», "c", some 2⟩, rules := [{ kind := .procedure, who := "party", what := "file written objections upon one or more enumerated grounds", refs := [⟨UsLaw.Cfr.T20.«s10.824», "c/1", some 3⟩, ⟨UsLaw.Cfr.T20.«s10.824», "c/2", some 4⟩, ⟨UsLaw.Cfr.T20.«s10.824», "c/3", some 5⟩, ⟨UsLaw.Cfr.T20.«s10.824», "c/4", some 6⟩, ⟨UsLaw.Cfr.T20.«s10.824», "c/5", some 7⟩], quote := "Written statements objecting to the recommended decision" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.824», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.824», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.824», "c/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.824», "c/4", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.824», "c/5", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.824», "d", some 8⟩, rules := [{ kind := .procedure, who := "party", what := "separately number, concisely state issues, and support with citations", quote := "Each issue shall be separately numbered and" },
-        { kind := .prohibition, who := "party", what := "rely on fact/law question not presented to ALJ", exc := ["good cause shown"], quote := "no assignment of error by any party" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.824», "e", some 9⟩, rules := [{ kind := .duty, who := "Director of OWCP", what := "review objection and forward to DOL OIG", cond := ["written objection filed within allotted period"], quote := "the Director will review the objection" },
-        { kind := .duty, who := "DOL OIG", what := "respond to written objection within 14 calendar days", when := "within 14 calendar days from forwarding", quote := "which will have 14 calendar days from" },
-        { kind := .duty, who := "Director of OWCP", what := "forward DOL OIG response to provider", quote := "Any response from DOL OIG will be" },
-        { kind := .right, who := "provider", what := "reply within 14 calendar days to DOL OIG response", when := "within 14 calendar days from forwarding", quote := "which will have 14 calendar days from" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.824», "f", some 10⟩, rules := [{ kind := .duty, who := "Director of OWCP", what := "consider record and issue written final decision upholding or reversing", quote := "will then issue a written, final decision" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.824», "g", some 11⟩, rules := [{ kind := .duty, who := "Director of OWCP", what := "issue written final decision accepting ALJ recommendation", cond := ["no timely written objection filed"], quote := "Director of OWCP will issue a written" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.824», "h", some 12⟩, rules := [{ kind := .effect, who := "decision of Director of OWCP", what := "final as to program participation and not subject to further review", quote := "The decision of the Director of OWCP" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s10_825 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s10.825»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s10.825», "a", some 0⟩, rules := [{ kind := .permission, who := "OWCP", what := "give notice of provider exclusion to listed entities", refs := [⟨UsLaw.Cfr.T20.«s10.825», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s10.825», "a/2", some 2⟩, ⟨UsLaw.Cfr.T20.«s10.825», "a/3", some 3⟩, ⟨UsLaw.Cfr.T20.«s10.825», "a/4", some 4⟩], quote := "OWCP may give notice of the exclusion" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.825», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.825», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.825», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.825», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.825», "b", some 5⟩, rules := [{ kind := .prohibition, who := "OWCP", what := "refuse employee reimbursement for reimbursable treatment from excluded provider", cond := ["rendered in emergency or employee could not reasonably know"], refs := [⟨UsLaw.Cfr.T20.«s10.825», "b/1", some 6⟩, ⟨UsLaw.Cfr.T20.«s10.825», "b/2", some 7⟩], quote := "OWCP shall not refuse an employee reimbursement" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.825», "b/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.825», "b/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.825», "c", some 8⟩, rules := [{ kind := .right, who := "employee", what := "select new qualified physician", when := "notified that attending physician is excluded", quote := "have a new right to select a" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s10_826 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s10.826»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s10.826», "a", some 0⟩, rules := [{ kind := .effect, who := "automatically excluded provider", what := "automatically reinstated upon notice underlying conviction/exclusion reversed or withdrawn", refs := [⟨UsLaw.Cfr.T20.«s10.816», "", none⟩], quote := "the provider excluded will automatically be reinstated" },
-        { kind := .power, who := "OWCP", what := "institute exclusion proceedings based upon underlying facts", quote := "shall not preclude OWCP from instituting" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.826», "b", some 1⟩, rules := [{ kind := .right, who := "excluded provider", what := "apply for reinstatement one year after exclusion order", exc := ["order expressly provides for shorter period"], quote := "may apply for reinstatement one year after" },
-        { kind := .procedure, who := "excluded provider", what := "address application to Director with concise statement, supporting documents, and affidavits", quote := "An application for reinstatement shall be addressed" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.826», "c", some 2⟩, rules := [{ kind := .permission, who := "excluded provider", what := "accompany reinstatement request with request for oral presentation", quote := "A request for reinstatement may be accompanied" },
-        { kind := .permission, who := "Director of OWCP", what := "allow oral presentation in unusual circumstances", quote := "Oral presentations will be allowed only in" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.826», "d", some 3⟩, rules := [{ kind := .power, who := "Director of OWCP", what := "order reinstatement", cond := ["clearly consistent with protecting FECA and provider gives reasonable assurances"], quote := "The Director of OWCP shall order reinstatement" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s10_900 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s10.900»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s10.900», "a", some 0⟩, rules := [{ kind := .definition, who := "death gratuity", what := "payment under 5 U.S.C. 8102a to eligible survivor or designated alternate", refs := [⟨UsLaw.Usc.T5.«s8102a», "", none⟩, ⟨UsLaw.Cfr.T20.«s10.906», "", none⟩, ⟨UsLaw.Cfr.T20.«s10.907», "", none⟩, ⟨UsLaw.Cfr.T20.«s10.908», "", none⟩, ⟨UsLaw.Cfr.T20.«s10.909», "", none⟩], quote := "The death gratuity authorized by 5 U.S.C." },
-        { kind := .definition, who := "Armed Force", what := "Army, Navy, Air Force, Marine Corps, and Coast Guard", scope := "/us/cfr/t20/chI/subchA", quote := "the term “Armed Force” means the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.900», "b", some 1⟩, rules := [{ kind := .effect, who := "death gratuity payment", what := "is FECA benefit defined by § 10.5(a) subject to part provisions", refs := [⟨UsLaw.Cfr.T20.«s10.5», "a", some 0⟩], quote := "This death gratuity payment is a FECA" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s10_901 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s10.901»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s10.901», "", none⟩, rules := [{ kind := .definition, who := "employee", what := "employees in 5 U.S.C. 8101, § 10.5, and non-appropriated fund employees", scope := "/us/cfr/t20/s10/subpartJ", refs := [⟨UsLaw.Usc.T5.«s8101», "", none⟩, ⟨UsLaw.Cfr.T20.«s10.5», "", none⟩, ⟨UsLaw.Usc.T10.«s1587», "a/1", some 1⟩], quote := "the term “employee” means all employees" }] }],
-    worded := [none] }
-
-noncomputable def c_s10_902 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s10.902»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s10.902», "", none⟩, rules := [{ kind := .effect, who := "contingency operation armed force service deaths", what := "qualify for death gratuity", cond := ["death occurs on or after January 28, 2008"], when := "on or after January 28, 2008", quote := "All such deaths that occur on or" }] }],
-    worded := [none] }
-
-noncomputable def c_s10_903 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s10.903»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s10.903», "", none⟩, rules := [{ kind := .effect, who := "employee death", what := "qualifies for death gratuity", cond := ["occurred October 7, 2001 to January 28, 2008 in OEF/OIF theater"], when := "on or after October 7, 2001, and before January 28, 2008", quote := "An employee's death qualifies for the" }] }],
-    worded := [none] }
-
-noncomputable def c_s10_904 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s10.904»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s10.904», "", none⟩, rules := [{ kind := .definition, who := "injury", what := "defined as in 5 U.S.C. 8101(5), including employment-caused disease", scope := "/us/cfr/t20/s10/subpartJ", refs := [⟨UsLaw.Usc.T5.«s8101», "5", some 15⟩], quote := "the word “injury” is defined as" },
-        { kind := .effect, who := "occupational disease death incurred in contingency operation service", what := "qualifies for payment of death gratuity", quote := "death results from an occupational disease incurred" }] }],
-    worded := [none] }
-
-noncomputable def c_s10_905 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s10.905»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s10.905», "", none⟩, rules := [{ kind := .effect, who := "employee death resulting from contingency service injury", what := "qualifies for death gratuity regardless of delay before death", quote := "qualifies for the death gratuity of this" }] }],
-    worded := [none] }
-
-noncomputable def c_s10_906 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s10.906»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s10.906», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.906», "a", some 0⟩, rules := [{ kind := .definition, who := "Surviving spouse", what := "person legally married to deceased employee at time of death", scope := "/us/cfr/t20/s10/subpartJ", quote := "“Surviving spouse” means the person who" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.906», "b", some 1⟩, rules := [{ kind := .definition, who := "Children", what := "natural children, adopted children, and household stepchildren of decedent", scope := "/us/cfr/t20/s10/subpartJ", quote := "“Children” means, without regard to age" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.906», "b/1", some 2⟩, rules := [{ kind := .effect, who := "stepchild", what := "considered part of household if shared abode in prior year", quote := "considered part of the decedent's household" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.906», "b/2", some 3⟩, rules := [{ kind := .effect, who := "illegitimate natural child of male decedent", what := "included as children if paternity proved under (i)-(iv)", refs := [⟨UsLaw.Cfr.T20.«s10.906», "b/2/i", some 4⟩, ⟨UsLaw.Cfr.T20.«s10.906», "b/2/ii", some 5⟩, ⟨UsLaw.Cfr.T20.«s10.906», "b/2/iii", some 6⟩, ⟨UsLaw.Cfr.T20.«s10.906», "b/2/iv", some 7⟩], quote := "A natural child who is an illegitimate" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.906», "b/2/i", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.906», "b/2/ii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.906», "b/2/iii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.906», "b/2/iv", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.906», "c", some 8⟩, rules := [{ kind := .definition, who := "Parent or parents", what := "natural or adoptive parents, and persons in loco parentis >=1 year", scope := "/us/cfr/t20/s10/subpartJ", quote := "“Parent” or “parents” mean the deceased" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.906», "c/1", some 9⟩, rules := [{ kind := .effect, who := "person", what := "stood in loco parentis when assuming parent status toward decedent", quote := "A person stood in loco parentis when" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.906», "c/2", some 10⟩, rules := [{ kind := .effect, who := "recognition of parents", what := "limited to one father and one mother or loco parentis counterparts", quote := "Only one father and one mother, or" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.906», "c/3", some 11⟩, rules := [{ kind := .effect, who := "parental preference", what := "given to those exercising parental relationship most recently before employment", quote := "Preference will be given to those who" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.906», "d", some 12⟩, rules := [{ kind := .definition, who := "Brother and sister", what := "natural, half, or adopted brother or sister, excluding step-siblings", scope := "/us/cfr/t20/s10/subpartJ", quote := "“Brother” and “sister” mean any person" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s10_907 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s10.907»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s10.907», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.907», "a", some 0⟩, rules := [{ kind := .right, who := "employee's surviving spouse", what := "receive death gratuity payment", cond := ["OWCP determines death qualifies"], refs := [⟨UsLaw.Cfr.T20.«s10.907», "", none⟩], quote := "The employee's surviving spouse." }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.907», "b", some 1⟩, rules := [{ kind := .right, who := "employee's children", what := "receive death gratuity in equal shares", cond := ["OWCP determines death qualifies", "no surviving spouse"], refs := [⟨UsLaw.Cfr.T20.«s10.907», "", none⟩], quote := "The employee's children, in equal shares." }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.907», "c", some 2⟩, rules := [{ kind := .right, who := "employee's parents, brothers, and sisters", what := "receive death gratuity as designated", cond := ["OWCP determines death qualifies", "no prior living survivors", "designated by employee under § 10.909"], refs := [⟨UsLaw.Cfr.T20.«s10.907», "", none⟩, ⟨UsLaw.Cfr.T20.«s10.909», "", none⟩], quote := "The employee's parents, brothers, and sisters" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.907», "d", some 3⟩, rules := [{ kind := .right, who := "employee's parents", what := "receive death gratuity in equal shares", cond := ["OWCP determines death qualifies", "no prior living survivors"], refs := [⟨UsLaw.Cfr.T20.«s10.907», "", none⟩], quote := "The employee's parents, in equal shares." }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.907», "e", some 4⟩, rules := [{ kind := .right, who := "employee's brothers and sisters", what := "receive death gratuity in equal shares", cond := ["OWCP determines death qualifies", "no prior living survivors"], refs := [⟨UsLaw.Cfr.T20.«s10.907», "", none⟩], quote := "The employee's brothers and sisters" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s10_908 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s10.908»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s10.908», "", none⟩, rules := [{ kind := .permission, who := "employee", what := "designate person to receive death gratuity", amt := "up to 50 percent", refs := [⟨UsLaw.Cfr.T20.«s10.909», "", none⟩], quote := "may designate another person or persons" },
-        { kind := .prohibition, who := "employee", what := "designate non-living person or legal entity", refs := [⟨UsLaw.Cfr.T20.«s10.908», "", none⟩], quote := "Only living persons, rather than trusts" },
-        { kind := .duty, who := "OWCP", what := "pay balance per order of precedence", refs := [⟨UsLaw.Cfr.T20.«s10.907», "", none⟩], quote := "balance of the death gratuity will" }] }],
-    worded := [none] }
-
-noncomputable def c_s10_909 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s10.909»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s10.909», "a", some 0⟩, rules := [{ kind := .procedure, who := "employee", what := "use Form CA-40 for designations", refs := [⟨UsLaw.Cfr.T20.«s10.907», "", none⟩, ⟨UsLaw.Cfr.T20.«s10.908», "", none⟩], quote := "Form CA-40 must be used" },
-        { kind := .permission, who := "employee", what := "make designation before death", when := "before employee's death", quote := "designation may be made at any" },
-        { kind := .effect, who := "designation form", what := "is invalid", exc := ["signed by employee", "signed by supervisor or agency official"], when := "prior to death of employee", quote := "form will not be valid unless" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.909», "b", some 1⟩, rules := [{ kind := .effect, who := "executed paper", what := "serves as valid alternate beneficiary designation", cond := ["executed prior to regulation's effective date", "in writing and signed before death"], when := "completed before employee's death", quote := "paper executed prior to the effective" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.909», "c", some 2⟩, rules := [{ kind := .effect, who := "death gratuity", what := "disbursed to designated survivors equally", cond := ["designated under § 10.907(c)", "employee omitted portions"], refs := [⟨UsLaw.Cfr.T20.«s10.907», "c", some 2⟩], quote := "death gratuity will be disbursed to" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.909», "d", some 3⟩, rules := [{ kind := .duty, who := "employee", what := "indicate percentage in 10 percent increments", amt := "up to 50 percent", refs := [⟨UsLaw.Cfr.T20.«s10.908», "", none⟩], quote := "must indicate the percentage of the" },
-        { kind := .prohibition, who := "employee", what := "designate more than five alternate beneficiaries", amt := "5 alternate beneficiaries", quote := "No more than five alternate beneficiaries" },
-        { kind := .effect, who := "alternate beneficiary designation", what := "is invalid", cond := ["designation fails to indicate percentage"], quote := "designation to that person will be" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s10_910 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s10.910»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s10.910», "a", some 0⟩, rules := [{ kind := .duty, who := "OWCP", what := "pay portion to other living survivors", cond := ["entitled person dies before receiving gratuity"], refs := [⟨UsLaw.Cfr.T20.«s10.907», "", none⟩], quote := "portion will be paid to the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.910», "b", some 1⟩, rules := [{ kind := .duty, who := "OWCP", what := "pay portion to next living survivors", cond := ["§ 10.907(c) survivor dies before receipt"], refs := [⟨UsLaw.Cfr.T20.«s10.907», "c", some 2⟩], quote := "survivor's designated portion will be paid" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.910», "c", some 2⟩, rules := [{ kind := .effect, who := "alternate beneficiary designation", what := "has no effect", cond := ["alternate beneficiary dies before receipt"], refs := [⟨UsLaw.Cfr.T20.«s10.908», "", none⟩], quote := "designation to that person will have" },
-        { kind := .duty, who := "OWCP", what := "pay portion according to § 10.907", cond := ["alternate beneficiary dies before receipt"], refs := [⟨UsLaw.Cfr.T20.«s10.907», "", none⟩], quote := "portion designated to that person will" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.910», "d", some 3⟩, rules := [{ kind := .prohibition, who := "OWCP", what := "pay death gratuity", cond := ["no living survivors or alternate beneficiaries"], quote := "death gratuity will not be paid." }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s10_911 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s10.911»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s10.911», "a", some 0⟩, rules := [{ kind := .permission, who := "employing agency or claimant", what := "initiate death gratuity payment process", quote := "Either the employing agency or a" },
-        { kind := .duty, who := "claimant", what := "file claim with OWCP", cond := ["process initiated by agency notice"], quote := "each claimant must file a claim" },
-        { kind := .permission, who := "legal representative or guardian", what := "file on minor child's behalf", quote := "legal representative or guardian of any" },
-        { kind := .duty, who := "employing agency", what := "complete and submit death notification form", cond := ["claimant initiates process"], quote := "employing agency must complete a death" },
-        { kind := .duty, who := "other claimants", what := "file claim for their gratuity portion", quote := "Other claimants must also file a" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.911», "b", some 1⟩, rules := [{ kind := .duty, who := "employing agency", what := "notify OWCP immediately on learning death", refs := [⟨UsLaw.Cfr.T20.«s10.911», "b/1", some 2⟩, ⟨UsLaw.Cfr.T20.«s10.911», "b/2", some 3⟩], quote := "employing agency must notify OWCP immediately" },
-        { kind := .duty, who := "employing agency", what := "submit employee designation forms and info", quote := "agency must also submit to OWCP" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.911», "b/1", some 2⟩, rules := [{ kind := .duty, who := "OWCP", what := "contact identified living survivors or beneficiaries", quote := "OWCP will then contact any living" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.911», "b/2", some 3⟩, rules := [{ kind := .duty, who := "OWCP", what := "furnish form CA-41 and instructions", quote := "OWCP will furnish claim form CA-41" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.911», "c", some 4⟩, rules := [{ kind := .permission, who := "claimant", what := "file claim for death gratuity", quote := "any claimant may file a claim" },
-        { kind := .duty, who := "claimant", what := "disclose other beneficiaries and employment info", quote := "claimant must disclose, in addition to" },
-        { kind := .duty, who := "OWCP", what := "contact employing agency for form CA-42", cond := ["claimant files claim"], quote := "OWCP will then contact the employing" },
-        { kind := .duty, who := "OWCP", what := "contact other survivors and furnish CA-41", cond := ["claimant files claim"], quote := "OWCP will also contact any other" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.911», "d", some 5⟩, rules := [{ kind := .duty, who := "employing agency", what := "promptly transmit received claim to OWCP", quote := "agency must promptly transmit the claim" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s10_912 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s10.912»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s10.912», "", none⟩, rules := [{ kind := .procedure, who := "claimant", what := "bear burden of proof for claim", quote := "claimant bears the burden of proof" },
-        { kind := .permission, who := "OWCP", what := "send request for additional evidence", quote := "OWCP may send any request for" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.912», "a", some 0⟩, rules := [{ kind := .duty, who := "claimant", what := "file claim within statutory limits", refs := [⟨UsLaw.Cfr.T20.«s10.911», "", none⟩], quote := "claim was filed within the time" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.912», "b", some 1⟩, rules := [{ kind := .duty, who := "claimant", what := "prove employee status at injury time", refs := [⟨UsLaw.Cfr.T20.«s10.5», "h", some 9⟩], quote := "injured person, at the time he" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.912», "c", some 2⟩, rules := [{ kind := .duty, who := "claimant", what := "establish injury caused employee's death", quote := "injury or disease occurred and that" },
-        { kind := .duty, who := "claimant", what := "provide employee death certificate", quote := "death certificate of the employee must" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.912», "d", some 3⟩, rules := [{ kind := .duty, who := "claimant", what := "establish injury in contingency operation", quote := "employee incurred the injury or disease" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.912», "d/1", some 4⟩, rules := [{ kind := .definition, who := "contingency operation", what := "operation including humanitarian and peacekeeping operations", refs := [⟨UsLaw.Cfr.T20.«s10.912», "d/1/i", some 5⟩], quote := "defines “contingency operation” to include humanitarian" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.912», "d/1/i", some 5⟩, rules := [{ kind := .definition, who := "contingency operation", what := "military operation designated or ordered under law", refs := [⟨UsLaw.Cfr.T20.«s10.912», "d/1/i/A", some 6⟩, ⟨UsLaw.Cfr.T20.«s10.912», "d/1/i/B", some 7⟩], quote := "“contingency operation” is defined by 10" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.912», "d/1/i/A", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.912», "d/1/i/B", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.912», "d/1/ii", some 8⟩, rules := [{ kind := .definition, who := "humanitarian or peacekeeping operation", what := "military operation supporting humanitarian or peacekeeping", quote := "“humanitarian or peacekeeping operation” is defined" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.912», "d/1/iii", some 9⟩, rules := [{ kind := .definition, who := "humanitarian assistance", what := "medical, transport, sanitation, and public repair", quote := "“Humanitarian assistance” is defined by 10" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.912», "d/2", some 10⟩, rules := [{ kind := .effect, who := "National Guard operations", what := "qualify as contingency operations", cond := ["called into service by specified authority"], exc := ["called into service by State Governor"], quote := "National Guard are only considered “contingency" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.912», "d/3", some 11⟩, rules := [{ kind := .duty, who := "claimant", what := "show injury in performance of duty", quote := "claim must show that the employee" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.912», "d/4/i", some 13⟩, rules := [{ kind := .effect, who := "OWCP", what := "find foreign regional injury connected", cond := ["contingency operation occurs outside United States"], exc := ["conclusive evidence service did not support"], scope := "outside United States", refs := [⟨UsLaw.Cfr.T20.«s10.912», "d/4/ii", some 14⟩], quote := "OWCP will find that an employee's" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.912», "d/4/ii", some 14⟩, rules := [{ kind := .effect, who := "development projects", what := "considered supporting Armed Force's operation", quote := "development projects, including service on Provincial" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.912», "d/5", some 15⟩, rules := [{ kind := .duty, who := "claimant", what := "establish employee service supported Armed Force", quote := "claimant will be required to establish" },
-        { kind := .exemption, who := "Federal employees", what := "death gratuity coverage", cond := ["domestic service does not support operation"], scope := "within the United States", quote := "death gratuity does not cover Federal" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.912», "e", some 16⟩, rules := [{ kind := .duty, who := "claimant", what := "establish relationship to deceased employee", refs := [⟨UsLaw.Cfr.T20.«s10.907», "", none⟩], quote := "claimant must establish his or her" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s10_913 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s10.913»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s10.913», "a", some 0⟩, rules := [{ kind := .effect, who := "OWCP", what := "consider injury incurred in contingency operation", cond := ["condition (1) or (2) met"], refs := [⟨UsLaw.Cfr.T20.«s10.913», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s10.913», "a/2", some 2⟩], quote := "OWCP will consider that an employee" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.913», "a/1", some 1⟩, rules := [{ kind := .effect, who := "employee", what := "incurred injury in contingency operation", cond := ["serving under Armed Force official direction"], quote := "serving under the direction or supervision" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.913», "a/2", some 2⟩, rules := [{ kind := .effect, who := "employee", what := "incurred injury in contingency operation", cond := ["riding in Armed Force deployed vehicle"], quote := "riding with members of an Armed" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.913», "b", some 3⟩, rules := [{ kind := .power, who := "OWCP", what := "determine additional contingency operation injury situations", quote := "Additional situations will be determined by" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s10_914 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s10.914»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s10.914», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.914», "a", some 0⟩, rules := [{ kind := .duty, who := "employing agency", what := "fill out form CA-42 immediately", when := "upon learning of qualifying death", refs := [⟨UsLaw.Cfr.T20.«s10.914», "a", some 0⟩], quote := "agency must completely fill out form" },
-        { kind := .duty, who := "employing agency", what := "complete form CA-42 promptly", when := "notified by OWCP of claim", quote := "complete form CA-42 as promptly" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.914», "b", some 1⟩, rules := [{ kind := .duty, who := "employing agency", what := "promptly transmit received CA-41s to OWCP", quote := "agency must promptly transmit any form" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.914», "c", some 2⟩, rules := [{ kind := .duty, who := "employing agency", what := "maintain designations in personnel records", quote := "agency must maintain any designations completed" },
-        { kind := .duty, who := "employing agency", what := "forward designation forms to OWCP", when := "submitting form CA-42", quote := "agency must forward any such forms" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.914», "d", some 3⟩, rules := [{ kind := .duty, who := "employing agency", what := "determine paternity evidence sufficiency", cond := ["requested by OWCP"], quote := "employing agency must determine whether a" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.914», "e", some 4⟩, rules := [{ kind := .duty, who := "employing agency", what := "notify OWCP of other death gratuities", quote := "agency must notify OWCP of any" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.914», "f", some 5⟩, rules := [{ kind := .duty, who := "non-appropriated fund instrumentalities", what := "fulfill employing agency requirements under subpart", quote := "Non-appropriated fund instrumentalities must fulfill" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s10_915 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s10.915»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s10.915», "a", some 0⟩, rules := [{ kind := .duty, who := "OWCP", what := "identify potential claimants and provide CA-41", cond := ["process initiated by agency CA-42"], quote := "OWCP will identify living potential claimants." }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.915», "b", some 1⟩, rules := [{ kind := .duty, who := "OWCP", what := "prompt agency and identify eligible beneficiaries", cond := ["process initiated by claimant"], quote := "OWCP will contact the employing agency" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.915», "c", some 2⟩, rules := [{ kind := .duty, who := "OWCP", what := "notify claimant of deficient evidence", cond := ["evidence insufficient to meet burden"], quote := "OWCP will notify the claimant of" },
-        { kind := .right, who := "claimant", what := "submit additional evidence", when := "at least 30 days", quote := "claimant will be allowed at least" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.915», "d", some 3⟩, rules := [{ kind := .duty, who := "OWCP", what := "determine whether claim satisfies § 10.912", refs := [⟨UsLaw.Cfr.T20.«s10.912», "", none⟩], quote := "OWCP will review the information provided" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.915», "e", some 4⟩, rules := [{ kind := .duty, who := "OWCP", what := "calculate gratuity and pay accepted beneficiaries", when := "as soon as possible after accepting", quote := "OWCP will calculate the amount of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s10_916 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s10.916»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s10.916», "", none⟩, rules := [{ kind := .effect, who := "death gratuity payment", what := "equals $100,000 minus other death gratuities", amt := "$100,000", quote := "payment under this subpart equals $100,000" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.916», "a", some 0⟩, rules := [{ kind := .effect, who := "death gratuity", what := "reduced by Foreign Service Act payment", quote := "reduced by the amount of the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.916», "b", some 1⟩, rules := [{ kind := .duty, who := "OWCP", what := "calculate gratuity before disbursement", refs := [⟨UsLaw.Cfr.T20.«s10.916», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s10.909», "", none⟩], quote := "amount of the death gratuity under" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.916», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.916», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.916», "b/3", some 4⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s25_1 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s25.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s25.1», "", none⟩, rules := [{ kind := .purpose, who := "OWCP", what := "describe compensation for non-citizen non-resident employees", quote := "describes how OWCP pays compensation under" },
-        { kind := .effect, who := "special schedule", what := "applies to non-citizen non-resident employees", cond := ["neither hired nor employed in US"], when := "injury occurring after August 29, 2011", quote := "special schedule applies to any non-citizen" }] }],
-    worded := [none] }
-
-noncomputable def c_s25_100 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s25.100»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s25.100», "a", some 0⟩, rules := [{ kind := .definition, who := "terms used in this subpart", what := "definitions of terms in the FECA apply", quote := "definitions of terms in the FECA, as" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.100», "b", some 1⟩, rules := [{ kind := .effect, who := "FECA provisions", what := "apply whenever possible in application of this subpart", exc := ["modified by this subpart or otherwise inapplicable"], quote := "shall be applied whenever possible in the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.100», "c", some 2⟩, rules := [{ kind := .effect, who := "FECA regulations", what := "apply in administration of compensation under this subpart", when := "reasonably applied", quote := "shall apply in the administration of compensation" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s25_101 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s25.101»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s25.101», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.101», "a", some 0⟩, rules := [{ kind := .right, who := "injured employee", what := "receive 50 percent of monthly pay during temporary disability", when := "disabled less than two years", amt := "50% monthly pay", quote := "receive 50 percent of the monthly pay" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.101», "b", some 1⟩, rules := [{ kind := .right, who := "injured employee", what := "receive proportional compensation for temporary total disability", amt := "proportional", refs := [⟨UsLaw.Cfr.T20.«s25.101», "a", some 0⟩], quote := "receive during the period of disability, that" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.101», "c", some 2⟩, rules := [{ kind := .right, who := "injured employee", what := "deemed permanently disabled and receive lump sum settlement", when := "disabled greater than two years", refs := [⟨UsLaw.Usc.T5.«s8135», "", none⟩], quote := "receive a lump sum settlement based on" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.101», "d", some 3⟩, rules := [{ kind := .right, who := "injured employee", what := "receive schedule compensation at 50 percent of monthly pay", amt := "50% monthly pay", refs := [⟨UsLaw.Usc.T5.«s8135», "", none⟩, ⟨UsLaw.Cfr.T20.«s25.101», "d/1", some 4⟩, ⟨UsLaw.Cfr.T20.«s25.101», "d/2", some 5⟩, ⟨UsLaw.Cfr.T20.«s25.101», "d/3", some 6⟩, ⟨UsLaw.Cfr.T20.«s25.101», "d/4", some 7⟩, ⟨UsLaw.Cfr.T20.«s25.101», "d/5", some 8⟩, ⟨UsLaw.Cfr.T20.«s25.101», "d/6", some 9⟩, ⟨UsLaw.Cfr.T20.«s25.101», "d/7", some 10⟩, ⟨UsLaw.Cfr.T20.«s25.101», "d/8", some 11⟩, ⟨UsLaw.Cfr.T20.«s25.101», "d/9", some 12⟩, ⟨UsLaw.Cfr.T20.«s25.101», "d/10", some 13⟩, ⟨UsLaw.Cfr.T20.«s25.101», "d/11", some 14⟩, ⟨UsLaw.Cfr.T20.«s25.101», "d/12", some 15⟩, ⟨UsLaw.Cfr.T20.«s25.101», "d/13", some 16⟩, ⟨UsLaw.Cfr.T20.«s25.101», "d/14", some 17⟩, ⟨UsLaw.Cfr.T20.«s25.101», "d/15", some 18⟩, ⟨UsLaw.Cfr.T20.«s25.101», "d/16", some 19⟩, ⟨UsLaw.Cfr.T20.«s25.101», "d/17", some 20⟩, ⟨UsLaw.Cfr.T20.«s25.101», "d/18", some 21⟩, ⟨UsLaw.Cfr.T20.«s25.101», "d/19", some 22⟩, ⟨UsLaw.Cfr.T20.«s25.101», "d/20", some 23⟩, ⟨UsLaw.Cfr.T20.«s25.101», "d/21", some 24⟩, ⟨UsLaw.Cfr.T20.«s25.101», "d/22", some 25⟩, ⟨UsLaw.Cfr.T20.«s25.101», "d/23", some 26⟩], quote := "entitled to schedule compensation at 50 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.101», "d/1", some 4⟩, rules := [{ kind := .effect, who := "compensation", what := "312 weeks' compensation for arm lost", amt := "312 weeks", refs := [⟨UsLaw.Cfr.T20.«s25.101», "d", some 3⟩], quote := "Arm lost: 312 weeks' compensation." }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.101», "d/2", some 5⟩, rules := [{ kind := .effect, who := "compensation", what := "288 weeks' compensation for leg lost", amt := "288 weeks", refs := [⟨UsLaw.Cfr.T20.«s25.101», "d", some 3⟩], quote := "Leg lost: 288 weeks' compensation." }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.101», "d/3", some 6⟩, rules := [{ kind := .effect, who := "compensation", what := "244 weeks' compensation for hand lost", amt := "244 weeks", refs := [⟨UsLaw.Cfr.T20.«s25.101», "d", some 3⟩], quote := "Hand lost: 244 weeks' compensation." }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.101», "d/4", some 7⟩, rules := [{ kind := .effect, who := "compensation", what := "205 weeks' compensation for foot lost", amt := "205 weeks", refs := [⟨UsLaw.Cfr.T20.«s25.101», "d", some 3⟩], quote := "Foot lost: 205 weeks' compensation." }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.101», "d/5", some 8⟩, rules := [{ kind := .effect, who := "compensation", what := "160 weeks' compensation for eye lost", amt := "160 weeks", refs := [⟨UsLaw.Cfr.T20.«s25.101», "d", some 3⟩], quote := "Eye lost: 160 weeks' compensation." }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.101», "d/6", some 9⟩, rules := [{ kind := .effect, who := "compensation", what := "75 weeks' compensation for thumb lost", amt := "75 weeks", refs := [⟨UsLaw.Cfr.T20.«s25.101», "d", some 3⟩], quote := "Thumb lost: 75 weeks' compensation." }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.101», "d/7", some 10⟩, rules := [{ kind := .effect, who := "compensation", what := "46 weeks' compensation for first finger lost", amt := "46 weeks", refs := [⟨UsLaw.Cfr.T20.«s25.101», "d", some 3⟩], quote := "First finger lost: 46 weeks' compensation." }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.101», "d/8", some 11⟩, rules := [{ kind := .effect, who := "compensation", what := "38 weeks' compensation for great toe lost", amt := "38 weeks", refs := [⟨UsLaw.Cfr.T20.«s25.101», "d", some 3⟩], quote := "Great toe lost: 38 weeks' compensation." }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.101», "d/9", some 12⟩, rules := [{ kind := .effect, who := "compensation", what := "30 weeks' compensation for second finger lost", amt := "30 weeks", refs := [⟨UsLaw.Cfr.T20.«s25.101», "d", some 3⟩], quote := "Second finger lost: 30 weeks' compensation." }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.101», "d/10", some 13⟩, rules := [{ kind := .effect, who := "compensation", what := "25 weeks' compensation for third finger lost", amt := "25 weeks", refs := [⟨UsLaw.Cfr.T20.«s25.101», "d", some 3⟩], quote := "Third finger lost: 25 weeks' compensation." }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.101», "d/11", some 14⟩, rules := [{ kind := .effect, who := "compensation", what := "16 weeks' compensation for toe other than great toe lost", amt := "16 weeks", refs := [⟨UsLaw.Cfr.T20.«s25.101», "d", some 3⟩], quote := "other than great toe, lost: 16" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.101», "d/12", some 15⟩, rules := [{ kind := .effect, who := "compensation", what := "15 weeks' compensation for fourth finger lost", amt := "15 weeks", refs := [⟨UsLaw.Cfr.T20.«s25.101», "d", some 3⟩], quote := "Fourth finger lost: 15 weeks' compensation." }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.101», "d/13", some 16⟩, rules := [{ kind := .effect, who := "compensation", what := "52 weeks' compensation for one ear, 200 for both", amt := "52 or 200 weeks", refs := [⟨UsLaw.Cfr.T20.«s25.101», "d", some 3⟩], quote := "One ear, 52 weeks' compensation; both" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.101», "d/14", some 17⟩, rules := [{ kind := .effect, who := "compensation", what := "52 weeks' compensation for breast lost", amt := "52 weeks", refs := [⟨UsLaw.Cfr.T20.«s25.101», "d", some 3⟩], quote := "Breast (one) lost: 52 weeks' compensation." }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.101», "d/15", some 18⟩, rules := [{ kind := .effect, who := "compensation", what := "156 weeks' compensation for kidney lost", amt := "156 weeks", refs := [⟨UsLaw.Cfr.T20.«s25.101», "d", some 3⟩], quote := "Kidney (one) lost: 156 weeks' compensation." }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.101», "d/16", some 19⟩, rules := [{ kind := .effect, who := "compensation", what := "160 weeks' compensation for larynx lost", amt := "160 weeks", refs := [⟨UsLaw.Cfr.T20.«s25.101», "d", some 3⟩], quote := "Larynx lost: 160 weeks' compensation." }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.101», "d/17", some 20⟩, rules := [{ kind := .effect, who := "compensation", what := "156 weeks' compensation for lung lost", amt := "156 weeks", refs := [⟨UsLaw.Cfr.T20.«s25.101», "d", some 3⟩], quote := "Lung (one) lost: 156 weeks' compensation." }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.101», "d/18", some 21⟩, rules := [{ kind := .effect, who := "compensation", what := "205 weeks' compensation for penis lost", amt := "205 weeks", refs := [⟨UsLaw.Cfr.T20.«s25.101», "d", some 3⟩], quote := "Penis lost: 205 weeks' compensation." }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.101», "d/19", some 22⟩, rules := [{ kind := .effect, who := "compensation", what := "52 weeks' compensation for testicle lost", amt := "52 weeks", refs := [⟨UsLaw.Cfr.T20.«s25.101», "d", some 3⟩], quote := "Testicle (one) lost: 52 weeks' compensation." }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.101», "d/20", some 23⟩, rules := [{ kind := .effect, who := "compensation", what := "160 weeks' compensation for tongue lost", amt := "160 weeks", refs := [⟨UsLaw.Cfr.T20.«s25.101», "d", some 3⟩], quote := "Tongue lost: 160 weeks' compensation." }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.101», "d/21", some 24⟩, rules := [{ kind := .effect, who := "compensation", what := "52 weeks' compensation for ovary lost", amt := "52 weeks", refs := [⟨UsLaw.Cfr.T20.«s25.101», "d", some 3⟩], quote := "Ovary (one) lost: 52 weeks' compensation." }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.101», "d/22", some 25⟩, rules := [{ kind := .effect, who := "compensation", what := "205 weeks' compensation for uterus, cervix, vulva, or vagina lost", amt := "205 weeks", refs := [⟨UsLaw.Cfr.T20.«s25.101», "d", some 3⟩], quote := "and vulva/vagina lost: 205 weeks'" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.101», "d/23", some 26⟩, rules := [{ kind := .effect, who := "compensation", what := "205 weeks' compensation for skin", amt := "205 weeks", refs := [⟨UsLaw.Cfr.T20.«s25.101», "d", some 3⟩], quote := "Skin: 205 weeks' compensation." }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.101», "d/24", some 27⟩, rules := [{ kind := .effect, who := "compensation", what := "entire digit for multiple phalanges, half for first phalanx", refs := [⟨UsLaw.Cfr.T20.«s25.101», "d", some 3⟩], quote := "Compensation for loss of more than one" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.101», "d/25", some 28⟩, rules := [{ kind := .effect, who := "compensation", what := "limb loss depends on amputation site", refs := [⟨UsLaw.Cfr.T20.«s25.101», "d", some 3⟩], quote := "Compensation for an arm or a leg" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.101», "d/26", some 29⟩, rules := [{ kind := .effect, who := "compensation", what := "binocular or 80 percent loss equals eye loss", refs := [⟨UsLaw.Cfr.T20.«s25.101», "d", some 3⟩, ⟨UsLaw.Cfr.T20.«s25.101», "d/5", some 8⟩], quote := "Compensation for loss of binocular vision, or" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.101», "d/27", some 30⟩, rules := [{ kind := .effect, who := "compensation", what := "multiple digits proportioned to hand or foot loss", refs := [⟨UsLaw.Cfr.T20.«s25.101», "d", some 3⟩], quote := "may be proportioned to the loss of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.101», "d/28", some 31⟩, rules := [{ kind := .effect, who := "compensation", what := "permanent total loss of use equals member loss", refs := [⟨UsLaw.Cfr.T20.«s25.101», "d", some 3⟩], quote := "permanent total loss of use of a" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.101», "d/29", some 32⟩, rules := [{ kind := .effect, who := "compensation", what := "permanent partial loss may be proportioned to member loss", refs := [⟨UsLaw.Cfr.T20.«s25.101», "d", some 3⟩], quote := "may be for proportionate loss of use" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.101», "d/30", some 33⟩, rules := [{ kind := .effect, who := "compensation", what := "consecutive awards for multiple members", refs := [⟨UsLaw.Cfr.T20.«s25.101», "d", some 3⟩], quote := "which awards shall run consecutively." }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.101», "d/31", some 34⟩, rules := [{ kind := .effect, who := "compensation", what := "proportionate permanent total disability compensation for other cases", refs := [⟨UsLaw.Cfr.T20.«s25.101», "c", some 2⟩, ⟨UsLaw.Cfr.T20.«s25.101», "d", some 3⟩], quote := "shall be that proportion of compensation for" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.101», "d/32", some 35⟩, rules := [{ kind := .effect, who := "compensation", what := "permanent partial awards run consecutively to temporary disability", refs := [⟨UsLaw.Cfr.T20.«s25.101», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s25.101», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s25.101», "d", some 3⟩], quote := "shall run consecutively." }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.101», "e", some 36⟩, rules := [{ kind := .power, who := "Director", what := "pay compensation under home country law", cond := ["beneficiary demonstrates schedule pays demonstrably less", "requirements met"], refs := [⟨UsLaw.Cfr.T20.«s25.101», "e/1", some 37⟩, ⟨UsLaw.Cfr.T20.«s25.101», "e/2", some 38⟩], quote := "retains the discretion to pay that amount" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.101», "e/1", some 37⟩, rules := [{ kind := .procedure, who := "beneficiary", what := "submit translated copies of applicable local statute and rules", refs := [⟨UsLaw.Cfr.T20.«s25.101», "e", some 36⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.101», "e/2", some 38⟩, rules := [{ kind := .procedure, who := "beneficiary", what := "submit translated legal opinion explaining payable benefits", refs := [⟨UsLaw.Cfr.T20.«s25.101», "e", some 36⟩], quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38] }
-
-noncomputable def c_s25_102 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s25.102»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s25.102», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.102», "a", some 0⟩, rules := [{ kind := .right, who := "undertaker or person entitled to reimbursement", what := "reasonable funeral expenses", amt := "not exceeding $800", quote := "reasonable funeral expenses not exceeding $800." }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.102», "b", some 1⟩, rules := [{ kind := .right, who := "surviving spouse", what := "30 percent monthly pay until death or remarriage", cond := ["there is no child"], amt := "30% monthly pay", refs := [⟨UsLaw.Usc.T5.«s8135», "", none⟩], quote := "30 percent of the monthly pay" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.102», "c", some 2⟩, rules := [{ kind := .right, who := "surviving spouse", what := "spouse compensation plus 10 percent for each child", cond := ["there is a child"], amt := "not to exceed 50% monthly", refs := [⟨UsLaw.Cfr.T20.«s25.102», "b", some 1⟩, ⟨UsLaw.Usc.T5.«s8135», "", none⟩], quote := "10 percent of the monthly wage" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.102», "d", some 3⟩, rules := [{ kind := .right, who := "children", what := "25 percent monthly pay plus 10 percent additional", cond := ["no surviving spouse"], amt := "not to exceed 50% monthly", refs := [⟨UsLaw.Usc.T5.«s8135», "", none⟩], quote := "25 percent of the monthly pay" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.102», "e", some 4⟩, rules := [{ kind := .right, who := "parents", what := "20 percent or 10 percent monthly pay", cond := ["dependent upon deceased employee"], amt := "up to 20% monthly pay", refs := [⟨UsLaw.Usc.T5.«s8135», "", none⟩], quote := "20 percent of the monthly pay;" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.102», "f", some 5⟩, rules := [{ kind := .right, who := "brothers, sisters, grandparents, and grandchildren", what := "10 to 30 percent monthly pay", cond := ["dependent upon deceased employee"], amt := "up to 30% monthly pay", refs := [⟨UsLaw.Usc.T5.«s8135», "", none⟩], quote := "20 percent of the monthly pay" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.102», "g", some 6⟩, rules := [{ kind := .effect, who := "compensation entitlement", what := "ceases upon death, marriage, majority, or self-support", refs := [⟨UsLaw.Cfr.T20.«s25.102», "e", some 4⟩, ⟨UsLaw.Cfr.T20.«s25.102», "f", some 5⟩], quote := "shall be paid until he or she" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.102», "h", some 7⟩, rules := [{ kind := .effect, who := "continuing compensation", what := "remains at the same rate upon cessation of other's", quote := "shall remain the same so that the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.102», "i", some 8⟩, rules := [{ kind := .power, who := "Director", what := "modify apportionments of death compensation to meet requirements", quote := "may in his or her discretion modify" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.102», "j", some 9⟩, rules := [{ kind := .procedure, who := "Director", what := "pay death compensation in lump sum where practicable", refs := [⟨UsLaw.Usc.T5.«s8135», "", none⟩], quote := "paid where practicable in a lump sum" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.102», "k", some 10⟩, rules := [{ kind := .power, who := "Director", what := "pay death compensation under home country law", cond := ["beneficiary demonstrates schedule pays demonstrably less", "requirements met"], refs := [⟨UsLaw.Cfr.T20.«s25.102», "k/1", some 11⟩, ⟨UsLaw.Cfr.T20.«s25.102», "k/2", some 12⟩], quote := "retains the discretion to pay that amount" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.102», "k/1", some 11⟩, rules := [{ kind := .procedure, who := "beneficiary", what := "submit translated copies of local statute, regulations, and policies", refs := [⟨UsLaw.Cfr.T20.«s25.102», "k", some 10⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.102», "k/2", some 12⟩, rules := [{ kind := .procedure, who := "beneficiary", what := "submit translated legal opinion explaining payable benefits", refs := [⟨UsLaw.Cfr.T20.«s25.102», "k", some 10⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.102», "l", some 13⟩, rules := [{ kind := .right, who := "beneficiary", what := "FECA death gratuity", cond := ["death incurred in Armed Force contingency operation"], amt := "$65,000", quote := "death gratuity of $65,000 may be" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s25_2 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s25.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s25.2», "a", some 0⟩, rules := [{ kind := .establishment, who := "Director", what := "special schedule established for non-citizen non-resident employees", refs := [⟨UsLaw.Usc.T5.«s8137», "a/2", some 2⟩, ⟨UsLaw.Cfr.T20.«s25.2», "b", some 1⟩], quote := "a special schedule is established by subpart B" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.2», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.2», "b/1", some 2⟩, rules := [{ kind := .exemption, who := "injured employee", what := "special schedule does not apply", cond := ["employee receives compensation under separate government agreement"], refs := [⟨UsLaw.Cfr.T20.«s25.2», "b", some 1⟩], quote := "receives compensation pursuant to a specific separate" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.2», "b/2", some 3⟩, rules := [{ kind := .exemption, who := "employee", what := "special schedule does not apply", cond := ["receives compensation under subpart C special schedule"], refs := [⟨UsLaw.Cfr.T20.«s25.2», "b", some 1⟩], quote := "receives compensation pursuant to the special schedule" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.2», "b/3", some 4⟩, rules := [{ kind := .exemption, who := "employee", what := "special schedule does not apply", cond := ["establishes entitlement under local law"], refs := [⟨UsLaw.Cfr.T20.«s25.2», "b", some 1⟩], quote := "establishes entitlement to compensation under local law" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.2», "c", some 5⟩, rules := [{ kind := .effect, who := "compensation", what := "deemed compromised and paid under 5 U.S.C. 8137", when := "paid and closed prior to August 29, 2011", refs := [⟨UsLaw.Usc.T5.«s8137», "", none⟩], quote := "deemed compromised and paid under 5 U.S.C. 8137" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.2», "d", some 6⟩, rules := [{ kind := .effect, who := "compensation", what := "exclusive measure of compensation", refs := [⟨UsLaw.Usc.T5.«s8137», "", none⟩, ⟨UsLaw.Cfr.T20.«s25.2», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s25.2», "b", some 1⟩], quote := "is the exclusive measure of compensation in" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.2», "e", some 7⟩, rules := [{ kind := .effect, who := "compensation", what := "shall not exceed compensation generally payable under FECA", scope := "outside the United States", quote := "shall in no event exceed that generally" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s25_200 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s25.200»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s25.200», "a", some 0⟩, rules := [{ kind := .effect, who := "special schedule", what := "applies in Republic of Philippines with modifications", exc := ["direct-hire covered by specified 1982 agreement"], refs := [⟨UsLaw.Cfr.T20.«s25.200», "b", some 3⟩, ⟨UsLaw.Cfr.T20.«s25.200», "c", some 4⟩, ⟨UsLaw.Cfr.T20.«s25.200», "d", some 9⟩, ⟨UsLaw.Cfr.T20.«s25.200», "e", some 10⟩, ⟨UsLaw.Cfr.T20.«s25.200», "f", some 11⟩, ⟨UsLaw.Cfr.T20.«s25.200», "g", some 12⟩, ⟨UsLaw.Cfr.T20.«s25.200», "h", some 13⟩, ⟨UsLaw.Cfr.T20.«s25.200», "i", some 14⟩, ⟨UsLaw.Cfr.T20.«s25.200», "j", some 15⟩, ⟨UsLaw.Cfr.T20.«s25.200», "k", some 16⟩, ⟨UsLaw.Cfr.T20.«s25.200», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s25.200», "a/2", some 2⟩], quote := "shall apply, with the modifications or" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.200», "a/1", some 1⟩, rules := [{ kind := .effect, who := "temporary disability benefits", what := "payable at modified special schedule rates", when := "injuries occurred on/after July 1, 1968", quote := "shall be payable at the rates in" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.200», "a/2", some 2⟩, rules := [{ kind := .effect, who := "permanent disability and death benefits", what := "payable at modified rates if adjustment criteria met", refs := [⟨UsLaw.Cfr.T20.«s25.200», "", none⟩], quote := "payable at the rates specified in the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.200», "b", some 3⟩, rules := [{ kind := .right, who := "eligible survivors", what := "400 weeks' compensation at two-thirds weekly wage rate", amt := "400 weeks at 2/3 wage", quote := "400 weeks' compensation at two-thirds of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.200», "c", some 4⟩, rules := [{ kind := .effect, who := "death benefits", what := "payable to survivors in specified order of priority", refs := [⟨UsLaw.Cfr.T20.«s25.200», "c/1", some 5⟩, ⟨UsLaw.Cfr.T20.«s25.200», "c/2", some 6⟩, ⟨UsLaw.Cfr.T20.«s25.200», "c/3", some 7⟩, ⟨UsLaw.Cfr.T20.«s25.200», "c/4", some 8⟩], quote := "Benefits are payable to the survivors in" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.200», "c/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.200», "c/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.200», "c/3", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.200», "c/4", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.200», "d", some 9⟩, rules := [{ kind := .right, who := "eligible survivor", what := "burial allowance", amt := "lesser of 14 weeks' wages or $400", quote := "14 weeks' wages or $400, whichever" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.200», "e", some 10⟩, rules := [{ kind := .right, who := "injured employee", what := "400 weeks' compensation at two-thirds weekly wage rate", amt := "400 weeks at 2/3 wage", quote := "400 weeks' compensation at two-thirds of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.200», "f", some 11⟩, rules := [{ kind := .right, who := "injured employee", what := "permanent partial disability compensation", amt := "up to 400 weeks", refs := [⟨UsLaw.Cfr.T20.«s25.101», "d/1", some 4⟩, ⟨UsLaw.Cfr.T20.«s25.200», "e", some 10⟩], quote := "Where applicable, the compensation provided in" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.200», "g", some 12⟩, rules := [{ kind := .right, who := "injured employee", what := "two-thirds of weekly loss of wage-earning capacity", amt := "2/3 weekly loss", quote := "Two-thirds of the weekly loss of wage-earning" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.200», "h", some 13⟩, rules := [{ kind := .effect, who := "compensation for temporary disability", what := "payable for a maximum period of 80 weeks", amt := "max 80 weeks", quote := "payable for a maximum period of 80" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.200», "i", some 14⟩, rules := [{ kind := .effect, who := "compensation", what := "total aggregate compensation shall not exceed $8,000", amt := "aggregate $8,000; weekly $35", quote := "shall not exceed $8,000, exclusive of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.200», "j", some 15⟩, rules := [{ kind := .procedure, who := "Director", what := "pay temporary disability periodically and permanent/death in full", quote := "Only compensation for temporary disability shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.200», "k", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.200», "k/1", some 17⟩, rules := [{ kind := .power, who := "Director", what := "reapportion death benefits for equity", refs := [⟨UsLaw.Cfr.T20.«s25.200», "k", some 16⟩], quote := "Reapportioning death benefits, for the sake" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.200», "k/2", some 18⟩, rules := [{ kind := .power, who := "Director", what := "exclude unavailable potential death beneficiaries from consideration", refs := [⟨UsLaw.Cfr.T20.«s25.200», "k", some 16⟩], quote := "Excluding from consideration potential death beneficiaries" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.200», "k/3", some 19⟩, rules := [{ kind := .power, who := "Director", what := "pay permanent disability or death compensation periodically", refs := [⟨UsLaw.Cfr.T20.«s25.200», "k", some 16⟩], quote := "Paying compensation for permanent disability or death" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s25_201 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s25.201»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s25.201», "a", some 0⟩, rules := [{ kind := .effect, who := "special schedule", what := "applies in Australia with modifications", when := "injury occurred December 8, 1941 to December 31, 1961", refs := [⟨UsLaw.Cfr.T20.«s25.201», "b", some 1⟩, ⟨UsLaw.Usc.T5.«s8137», "", none⟩], quote := "shall apply in Australia with the modifications" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.201», "b", some 1⟩, rules := [{ kind := .effect, who := "compensation", what := "total aggregate not to exceed $4,000; monthly $50", amt := "aggregate $4,000; monthly $50", scope := "under paragraph (a)", refs := [⟨UsLaw.Cfr.T20.«s25.201», "a", some 0⟩], quote := "shall not exceed the sum of $4,000" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.201», "c", some 2⟩, rules := [{ kind := .effect, who := "benefit amounts", what := "Commonwealth Employees' Compensation Act 1930-1964 applies as exclusive measure", when := "injury occurring on/after January 1, 1962", quote := "shall apply as of January 1, 1962" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s25_202 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s25.202»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s25.202», "a", some 0⟩, rules := [{ kind := .effect, who := "special schedule of compensation", what := "applies to Japanese seamen outside US or Canada", when := "as of November 1, 1971", refs := [⟨UsLaw.Cfr.T20.«s25.202», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s25.202», "c", some 2⟩, ⟨UsLaw.Cfr.T20.«s25.202», "d", some 3⟩, ⟨UsLaw.Cfr.T20.«s25.202», "e", some 4⟩, ⟨UsLaw.Cfr.T20.«s25.202», "f", some 19⟩, ⟨UsLaw.Cfr.T20.«s25.202», "g", some 24⟩, ⟨UsLaw.Cfr.T20.«s25.202», "h", some 25⟩, ⟨UsLaw.Cfr.T20.«s25.202», "i", some 26⟩], quote := "special schedule of compensation established by subpart" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.202», "b", some 1⟩, rules := [{ kind := .effect, who := "weekly compensation", what := "paid at 75 percent of weekly wage rate", amt := "75% weekly wage rate", quote := "Weekly compensation shall be paid at" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.202», "c", some 2⟩, rules := [{ kind := .effect, who := "weekly compensation", what := "paid at 75 percent of loss of wage-earning capacity", amt := "75% weekly wage-earning capacity loss", quote := "Weekly compensation shall be paid at" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.202», "d", some 3⟩, rules := [{ kind := .effect, who := "compensation", what := "paid in lump sum equivalent to 360 weeks wages", amt := "360 weeks wages", quote := "Compensation shall be paid in a" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.202», "e/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.202», "e/1/i", some 6⟩, rules := [{ kind := .effect, who := "compensation", what := "allowed for 312 weeks", amt := "312 weeks", refs := [⟨UsLaw.Cfr.T20.«s25.101», "d", some 3⟩], quote := "Arm lost: 312 weeks." }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.202», "e/1/ii", some 7⟩, rules := [{ kind := .effect, who := "compensation", what := "allowed for 288 weeks", amt := "288 weeks", refs := [⟨UsLaw.Cfr.T20.«s25.101», "d", some 3⟩], quote := "Leg lost: 288 weeks." }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.202», "e/1/iii", some 8⟩, rules := [{ kind := .effect, who := "compensation", what := "allowed for 244 weeks", amt := "244 weeks", refs := [⟨UsLaw.Cfr.T20.«s25.101», "d", some 3⟩], quote := "Hand lost: 244 weeks." }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.202», "e/1/iv", some 9⟩, rules := [{ kind := .effect, who := "compensation", what := "allowed for 205 weeks", amt := "205 weeks", refs := [⟨UsLaw.Cfr.T20.«s25.101», "d", some 3⟩], quote := "Foot lost: 205 weeks." }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.202», "e/1/v", some 10⟩, rules := [{ kind := .effect, who := "compensation", what := "allowed for 160 weeks", amt := "160 weeks", refs := [⟨UsLaw.Cfr.T20.«s25.101», "d", some 3⟩], quote := "Eye lost: 160 weeks." }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.202», "e/1/vi", some 11⟩, rules := [{ kind := .effect, who := "compensation", what := "allowed for 75 weeks", amt := "75 weeks", refs := [⟨UsLaw.Cfr.T20.«s25.101», "d", some 3⟩], quote := "Thumb lost: 75 weeks." }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.202», "e/1/vii", some 12⟩, rules := [{ kind := .effect, who := "compensation", what := "allowed for 46 weeks", amt := "46 weeks", refs := [⟨UsLaw.Cfr.T20.«s25.101», "d", some 3⟩], quote := "First finger lost: 46 weeks." }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.202», "e/1/viii", some 13⟩, rules := [{ kind := .effect, who := "compensation", what := "allowed for 30 weeks", amt := "30 weeks", refs := [⟨UsLaw.Cfr.T20.«s25.101», "d", some 3⟩], quote := "Second finger lost: 30 weeks." }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.202», "e/1/ix", some 14⟩, rules := [{ kind := .effect, who := "compensation", what := "allowed for 25 weeks", amt := "25 weeks", refs := [⟨UsLaw.Cfr.T20.«s25.101», "d", some 3⟩], quote := "Third finger lost: 25 weeks." }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.202», "e/1/x", some 15⟩, rules := [{ kind := .effect, who := "compensation", what := "allowed for 15 weeks", amt := "15 weeks", refs := [⟨UsLaw.Cfr.T20.«s25.101», "d", some 3⟩], quote := "Fourth finger lost: 15 weeks." }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.202», "e/1/xi", some 16⟩, rules := [{ kind := .effect, who := "compensation", what := "allowed for 38 weeks", amt := "38 weeks", refs := [⟨UsLaw.Cfr.T20.«s25.101», "d", some 3⟩], quote := "Great toe lost: 38 weeks." }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.202», "e/1/xii", some 17⟩, rules := [{ kind := .effect, who := "compensation", what := "allowed for 16 weeks", amt := "16 weeks", refs := [⟨UsLaw.Cfr.T20.«s25.101», "d", some 3⟩], quote := "Toe, other than great toe lost:" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.202», "e/2", some 18⟩, rules := [{ kind := .effect, who := "compensation", what := "proportion of permanent total disability based on physical impairment percentage", refs := [⟨UsLaw.Cfr.T20.«s25.202», "d", some 3⟩], quote := "that proportion of the compensation provided" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.202», "f", some 19⟩, rules := [{ kind := .effect, who := "compensation", what := "paid equivalent to 360 or 300 weeks wages", amt := "360 or 300 weeks wages", refs := [⟨UsLaw.Cfr.T20.«s25.202», "f/1", some 20⟩, ⟨UsLaw.Cfr.T20.«s25.202», "f/2", some 21⟩, ⟨UsLaw.Cfr.T20.«s25.202», "f/3", some 22⟩, ⟨UsLaw.Cfr.T20.«s25.202», "f/4", some 23⟩], quote := "compensation equivalent to 360 weeks'" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.202», "f/1", some 20⟩, rules := [{ kind := .definition, who := "eligible survivor", what := "includes spouse who lived with or was dependent on employee", refs := [⟨UsLaw.Cfr.T20.«s25.202», "f", some 19⟩], quote := "Spouse who lived with or was" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.202», "f/2", some 21⟩, rules := [{ kind := .definition, who := "eligible survivor", what := "includes unmarried children under 21 lived with or dependent", refs := [⟨UsLaw.Cfr.T20.«s25.202», "f", some 19⟩], quote := "Unmarried children under 21 who lived" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.202», "f/3", some 22⟩, rules := [{ kind := .definition, who := "eligible survivor", what := "includes dependent adult children with physical or mental disability", refs := [⟨UsLaw.Cfr.T20.«s25.202», "f", some 19⟩], quote := "Adult children who were dependent upon" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.202», "f/4", some 23⟩, rules := [{ kind := .definition, who := "eligible survivor", what := "includes dependent parents, grandparents, and grandchildren", refs := [⟨UsLaw.Cfr.T20.«s25.202», "f", some 19⟩], quote := "Dependent parents, grandparents and grandchildren." }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.202», "g", some 24⟩, rules := [{ kind := .effect, who := "burial allowance", what := "1000 dollars payable to survivor or for actual expenses", amt := "$1,000", quote := "$1,000 payable to the eligible" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.202», "h", some 25⟩, rules := [{ kind := .effect, who := "compensation", what := "payable periodically for temporary disability, lump sum for permanent or death", quote := "Only compensation for temporary disability shall" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.202», "i", some 26⟩, rules := [{ kind := .effect, who := "maximum weekly benefit", what := "capped at 130 dollars and aggregate 51000 dollars adjusted", exc := ["cases of permanent total disability and death"], amt := "$130 weekly; $51,000 aggregate", refs := [⟨UsLaw.Usc.T5.«s8146a», "", none⟩], quote := "maximum weekly benefit shall be $130." }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s25.202», "j", some 27⟩, rules := [{ kind := .effect, who := "benefits", what := "paid under 1971 regulations for injury or death before November 1971", cond := ["injury or death occurred prior to November 1, 1971"], when := "prior to November 1, 1971", quote := "benefits will be paid in accordance" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
-
-noncomputable def c_s25_203 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s25.203»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s25.203», "", none⟩, rules := [{ kind := .effect, who := "special schedule of compensation", what := "applies to non-resident alien employees recruited abroad for Guam", exc := ["employee who becomes bona fide permanent resident"], when := "on or after August 29, 2011", scope := "Territory of Guam", refs := [⟨UsLaw.Cfr.T20.«s25.5», "", none⟩], quote := "special schedule of compensation established by subpart" }] }],
-    worded := [none] }
-
-noncomputable def all : List Coverage := [c_s10_511, c_s10_515, c_s10_516, c_s10_517, c_s10_518, c_s10_519, c_s10_520, c_s10_521, c_s10_525, c_s10_526, c_s10_527, c_s10_528, c_s10_529, c_s10_535, c_s10_536, c_s10_537, c_s10_540, c_s10_541, c_s10_6, c_s10_600, c_s10_605, c_s10_606, c_s10_607, c_s10_608, c_s10_609, c_s10_610, c_s10_615, c_s10_616, c_s10_617, c_s10_618, c_s10_619, c_s10_620, c_s10_621, c_s10_622, c_s10_625, c_s10_626, c_s10_7, c_s10_700, c_s10_701, c_s10_702, c_s10_703, c_s10_704, c_s10_705, c_s10_706, c_s10_707, c_s10_708, c_s10_709, c_s10_710, c_s10_711, c_s10_712, c_s10_713, c_s10_714, c_s10_715, c_s10_716, c_s10_717, c_s10_718, c_s10_719, c_s10_725, c_s10_726, c_s10_727, c_s10_730, c_s10_731, c_s10_735, c_s10_736, c_s10_737, c_s10_738, c_s10_739, c_s10_740, c_s10_741, c_s10_800, c_s10_801, c_s10_802, c_s10_803, c_s10_805, c_s10_806, c_s10_807, c_s10_808, c_s10_809, c_s10_810, c_s10_811, c_s10_812, c_s10_813, c_s10_815, c_s10_816, c_s10_817, c_s10_818, c_s10_819, c_s10_820, c_s10_821, c_s10_822, c_s10_823, c_s10_824, c_s10_825, c_s10_826, c_s10_900, c_s10_901, c_s10_902, c_s10_903, c_s10_904, c_s10_905, c_s10_906, c_s10_907, c_s10_908, c_s10_909, c_s10_910, c_s10_911, c_s10_912, c_s10_913, c_s10_914, c_s10_915, c_s10_916, c_s25_1, c_s25_100, c_s25_101, c_s25_102, c_s25_2, c_s25_200, c_s25_201, c_s25_202, c_s25_203]
+noncomputable def all : List Coverage := [c_s10_416, c_s10_417, c_s10_420, c_s10_421, c_s10_422, c_s10_423, c_s10_424, c_s10_425, c_s10_430, c_s10_431, c_s10_432, c_s10_433, c_s10_434, c_s10_435, c_s10_436, c_s10_437, c_s10_438, c_s10_439, c_s10_440, c_s10_441, c_s10_5, c_s10_500, c_s10_501, c_s10_502, c_s10_503, c_s10_505, c_s10_506, c_s10_507, c_s10_508, c_s10_509, c_s10_510, c_s10_511, c_s10_515, c_s10_516, c_s10_517, c_s10_518, c_s10_519, c_s10_520, c_s10_521, c_s10_525, c_s10_526, c_s10_527, c_s10_528, c_s10_529, c_s10_535, c_s10_536, c_s10_537, c_s10_540, c_s10_541, c_s10_6, c_s10_600, c_s10_605, c_s10_606, c_s10_607, c_s10_608, c_s10_609, c_s10_610, c_s10_615, c_s10_616, c_s10_617, c_s10_618, c_s10_619, c_s10_620, c_s10_621, c_s10_622, c_s10_625, c_s10_626, c_s10_7, c_s10_700, c_s10_701, c_s10_702, c_s10_703, c_s10_704, c_s10_705, c_s10_706, c_s10_707, c_s10_708, c_s10_709, c_s10_710, c_s10_711, c_s10_712, c_s10_713, c_s10_714, c_s10_715, c_s10_716, c_s10_717, c_s10_718, c_s10_719, c_s10_725, c_s10_726, c_s10_727, c_s10_730, c_s10_731, c_s10_735, c_s10_736, c_s10_737, c_s10_738, c_s10_739, c_s10_740, c_s10_741, c_s10_800, c_s10_801, c_s10_802, c_s10_803, c_s10_805, c_s10_806, c_s10_807, c_s10_808, c_s10_809, c_s10_810, c_s10_811, c_s10_812, c_s10_813, c_s10_815, c_s10_816, c_s10_817, c_s10_818, c_s10_819, c_s10_820, c_s10_821]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s10_511, c_s10_515, c_s10_516, c_s10_517, c_s10_518, c_s10_519, c_s10_520, c_s10_521, c_s10_525, c_s10_526, c_s10_527, c_s10_528, c_s10_529, c_s10_535, c_s10_536, c_s10_537, c_s10_540, c_s10_541, c_s10_6, c_s10_600, c_s10_605, c_s10_606, c_s10_607, c_s10_608, c_s10_609, c_s10_610, c_s10_615, c_s10_616, c_s10_617, c_s10_618, c_s10_619, c_s10_620, c_s10_621, c_s10_622, c_s10_625, c_s10_626, c_s10_7, c_s10_700, c_s10_701, c_s10_702, c_s10_703, c_s10_704, c_s10_705, c_s10_706, c_s10_707, c_s10_708, c_s10_709, c_s10_710, c_s10_711, c_s10_712, c_s10_713, c_s10_714, c_s10_715, c_s10_716, c_s10_717, c_s10_718, c_s10_719, c_s10_725, c_s10_726, c_s10_727, c_s10_730, c_s10_731, c_s10_735, c_s10_736, c_s10_737, c_s10_738, c_s10_739, c_s10_740, c_s10_741, c_s10_800, c_s10_801, c_s10_802, c_s10_803, c_s10_805, c_s10_806, c_s10_807, c_s10_808, c_s10_809, c_s10_810, c_s10_811, c_s10_812, c_s10_813, c_s10_815, c_s10_816, c_s10_817, c_s10_818, c_s10_819, c_s10_820, c_s10_821].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s10_822, c_s10_823, c_s10_824, c_s10_825, c_s10_826, c_s10_900, c_s10_901, c_s10_902, c_s10_903, c_s10_904, c_s10_905, c_s10_906, c_s10_907, c_s10_908, c_s10_909, c_s10_910, c_s10_911, c_s10_912, c_s10_913, c_s10_914, c_s10_915, c_s10_916, c_s25_1, c_s25_100, c_s25_101, c_s25_102, c_s25_2, c_s25_200, c_s25_201, c_s25_202, c_s25_203].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s10_416, c_s10_417, c_s10_420, c_s10_421, c_s10_422, c_s10_423, c_s10_424, c_s10_425, c_s10_430, c_s10_431, c_s10_432, c_s10_433, c_s10_434, c_s10_435, c_s10_436, c_s10_437, c_s10_438, c_s10_439, c_s10_440, c_s10_441, c_s10_5, c_s10_500, c_s10_501, c_s10_502, c_s10_503, c_s10_505, c_s10_506, c_s10_507, c_s10_508, c_s10_509, c_s10_510, c_s10_511, c_s10_515, c_s10_516, c_s10_517, c_s10_518, c_s10_519, c_s10_520, c_s10_521, c_s10_525, c_s10_526, c_s10_527, c_s10_528, c_s10_529, c_s10_535, c_s10_536, c_s10_537, c_s10_540, c_s10_541, c_s10_6, c_s10_600, c_s10_605, c_s10_606, c_s10_607, c_s10_608, c_s10_609, c_s10_610, c_s10_615, c_s10_616, c_s10_617, c_s10_618, c_s10_619, c_s10_620, c_s10_621, c_s10_622, c_s10_625, c_s10_626, c_s10_7, c_s10_700, c_s10_701, c_s10_702, c_s10_703, c_s10_704, c_s10_705, c_s10_706, c_s10_707, c_s10_708, c_s10_709, c_s10_710, c_s10_711, c_s10_712, c_s10_713, c_s10_714, c_s10_715].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s10_716, c_s10_717, c_s10_718, c_s10_719, c_s10_725, c_s10_726, c_s10_727, c_s10_730, c_s10_731, c_s10_735, c_s10_736, c_s10_737, c_s10_738, c_s10_739, c_s10_740, c_s10_741, c_s10_800, c_s10_801, c_s10_802, c_s10_803, c_s10_805, c_s10_806, c_s10_807, c_s10_808, c_s10_809, c_s10_810, c_s10_811, c_s10_812, c_s10_813, c_s10_815, c_s10_816, c_s10_817, c_s10_818, c_s10_819, c_s10_820, c_s10_821].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T20.N1
